@@ -1,0 +1,12 @@
+=== twenty-third k02 adoption reaudit external tamper battery ===
+2026-11-28T18:14:59Z
+T1-scen-verdict-flip rc=1 ABORT-BEFORE-WRITE PASS
+T1 restore byte-identical
+T2-base-closure-tamper rc=1 ABORT-BEFORE-WRITE PASS
+T2 restore byte-identical
+T3-manifest-tamper rc=1 ABORT-BEFORE-WRITE PASS
+T3 restore byte-identical
+T4-worklist-row-delete rc=1 ABORT-BEFORE-WRITE PASS
+T4 restore byte-identical
+clean-control rc=0 census-json byte-identical to 3-run pin PASS
+=== battery done ===
