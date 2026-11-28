@@ -1,0 +1,18 @@
+PASS V1 group order 372000
+PASS V1 calibration 13 reps 
+PASS V2 C-plane line masks 31/31 C=31 py=31
+PASS V3a orbit-14 rep in famA 
+PASS V3b 15-2 rep in famB (unique) 
+PASS V3c 15-0 rep in famB (unique) 
+PASS V3d 15-4 rep in famB (mult 3) 
+PASS V3e famA = orbit14 exactly (372000 distinct, unique cfg) 
+PASS V3f famB distribution {"15-0": 186000, "15-2": 93000, "15-4": 15500}
+PASS V3g grid family classification 
+PASS V3h AG k=9 
+PASS V3i AG k=10 15-0 
+PASS V3j 3+3 family 
+PASS V4 famA byte-identical rerun 
+PASS V4 famB byte-identical rerun 
+famA sha: d362cbed24f2ea5671f3990555b1ceec80207e0ac10a7e5d86d9862b5558476a
+famB sha: 3822e3fae471306ab69486f6e7dcf1eef444d55a55eeadd16a7736693a92b3f0
+ALL: PASS
