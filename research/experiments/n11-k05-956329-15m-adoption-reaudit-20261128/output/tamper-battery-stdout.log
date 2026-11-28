@@ -1,0 +1,6 @@
+PASS MT1-scen-verdict-flip: exit=1, no census json, abort tail: AssertionError
+PASS MT2-base-closure-tamper: exit=1, no census json, abort tail: AssertionError: base_closure
+PASS MT3-manifest-tamper: exit=1, no census json, abort tail: AssertionError
+PASS MT4-worklist-row-delete: exit=1, no census json, abort tail: AssertionError: {'sha256': '9946244ddf3299307fcc280d2b18870cf92849270340d3d0430858c05e7eeb30', 'size': 3713448
+PASS clean control: exit=0, census json byte-identical to accepted pin
+BATTERY COMPLETE: 4/4 fail-closed + clean control PASS
