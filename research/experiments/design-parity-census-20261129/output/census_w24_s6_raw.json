@@ -1,0 +1,32 @@
+{
+  "board": "board_w24.txt",
+  "game": "W_24 s=6",
+  "dodecads": 2576,
+  "checks": {
+    "golay_span_4096": true,
+    "dodecad_list_matches_origin_main": true,
+    "dodecad_octad_profile_uniform_132_495_132": true,
+    "per_dodec_bad": 0,
+    "dodecad_subsets_all_safe": true,
+    "unsafe_dodecad_subsets": 0,
+    "terminals_equal_dodecads": true,
+    "terminals_not_dodecad": 0,
+    "dodecads_not_terminal": 0,
+    "oct_cross_total": {"2": 340032, "4": 1275120, "6": 340032}
+  },
+  "per_k": [
+    {"k": 0, "safe": 1, "D_distinct": 1, "safe_eq_D": true, "g_by_class": {"nonD": {}, "D": {"0": 1}}, "multiplicity_hist": {"2576": 1}, "g_by_multiplicity": {"63": {"0": 1}}},
+    {"k": 1, "safe": 24, "D_distinct": 24, "safe_eq_D": true, "g_by_class": {"nonD": {}, "D": {"1": 24}}, "multiplicity_hist": {"1288": 24}, "g_by_multiplicity": {"63": {"1": 24}}},
+    {"k": 2, "safe": 276, "D_distinct": 276, "safe_eq_D": true, "g_by_class": {"nonD": {}, "D": {"0": 276}}, "multiplicity_hist": {"616": 276}, "g_by_multiplicity": {"63": {"0": 276}}},
+    {"k": 3, "safe": 2024, "D_distinct": 2024, "safe_eq_D": true, "g_by_class": {"nonD": {}, "D": {"1": 2024}}, "multiplicity_hist": {"280": 2024}, "g_by_multiplicity": {"63": {"1": 2024}}},
+    {"k": 4, "safe": 10626, "D_distinct": 10626, "safe_eq_D": true, "g_by_class": {"nonD": {}, "D": {"0": 10626}}, "multiplicity_hist": {"120": 10626}, "g_by_multiplicity": {"63": {"0": 10626}}},
+    {"k": 5, "safe": 42504, "D_distinct": 42504, "safe_eq_D": true, "g_by_class": {"nonD": {}, "D": {"1": 42504}}, "multiplicity_hist": {"48": 42504}, "g_by_multiplicity": {"48": {"1": 42504}}},
+    {"k": 6, "safe": 134596, "D_distinct": 134596, "safe_eq_D": true, "g_by_class": {"nonD": {}, "D": {"0": 134596}}, "multiplicity_hist": {"16": 21252, "18": 113344}, "g_by_multiplicity": {"16": {"0": 21252}, "18": {"0": 113344}}},
+    {"k": 7, "safe": 340032, "D_distinct": 340032, "safe_eq_D": true, "g_by_class": {"nonD": {}, "D": {"1": 340032}}, "multiplicity_hist": {"6": 340032}, "g_by_multiplicity": {"6": {"1": 340032}}},
+    {"k": 8, "safe": 637560, "D_distinct": 637560, "safe_eq_D": true, "g_by_class": {"nonD": {}, "D": {"0": 637560}}, "multiplicity_hist": {"2": 637560}, "g_by_multiplicity": {"2": {"0": 637560}}},
+    {"k": 9, "safe": 566720, "D_distinct": 566720, "safe_eq_D": true, "g_by_class": {"nonD": {}, "D": {"1": 566720}}, "multiplicity_hist": {"1": 566720}, "g_by_multiplicity": {"1": {"1": 566720}}},
+    {"k": 10, "safe": 170016, "D_distinct": 170016, "safe_eq_D": true, "g_by_class": {"nonD": {}, "D": {"0": 170016}}, "multiplicity_hist": {"1": 170016}, "g_by_multiplicity": {"1": {"0": 170016}}},
+    {"k": 11, "safe": 30912, "D_distinct": 30912, "safe_eq_D": true, "g_by_class": {"nonD": {}, "D": {"1": 30912}}, "multiplicity_hist": {"1": 30912}, "g_by_multiplicity": {"1": {"1": 30912}}},
+    {"k": 12, "safe": 2576, "D_distinct": 2576, "safe_eq_D": true, "g_by_class": {"nonD": {}, "D": {"0": 2576}}, "multiplicity_hist": {"1": 2576}, "g_by_multiplicity": {"1": {"0": 2576}}}
+  ]
+}
