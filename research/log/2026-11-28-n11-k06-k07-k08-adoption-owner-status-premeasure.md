@@ -40,7 +40,7 @@ back: adoption only adds WIN rows).
   (34912 and serving 34269 pre-excluded on both sides).
 - **k07 (s5 958080) IF adopted WIN: exactly TWO flips [34255, 34266]
   unknown -> excluded_now** (serving 34269 pre-excluded).
-- **k08 (³5 958143) IF adopted WIN: ZERO flips** - its entire owner
+- **k08 (s5 958143) IF adopted WIN: ZERO flips** - its entire owner
   union [34269, 34912] is ALREADY excluded_now at d1d68c24
   (shared-owner pre-exclusion on both sides; first potential
   zero-flip adoption in this chain).
