@@ -65,3 +65,11 @@ artifacts:
 - 仮番号 K1376 (items dir は contents API 1000件 cap で衝突 check が不完全なため、統合時再採番判定)。
 - 標準 11×11 空盤・19 central-reply roots・二石 root {60,27}・第三手 {100,108}・S2・
   全 closure class は全時点 UNKNOWN・verdict 不消費。
+
+## 追記 (2026-11-28 conic-invariant addendum・同日第2commit)
+
+- **(line_hist, conic数) の組は13軌道の完全不変量**: 全13 rep で組が相異なる
+  (hist 同値は 15-2/15-3 のみ・conic 数 20/22 で分離。他は hist で分離済み)。
+  conic 数単独では不十分 (15-1=15-3=22・15-2=15-4=20)。
+  軌道内定数性は PGL 同変性。JS/Python 独立実装で全13値一致
+  (research/experiments/pg25-s4-orbit-structure-20261128/out/conic-invariant-addendum.md)。
