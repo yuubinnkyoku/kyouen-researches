@@ -1,0 +1,57 @@
+=== enum.c regen (calibration) ===
+q=5 s=4 N=31 nodes=668359659 dumped=1587975
+maximal_safe 13: 15500
+maximal_safe 14: 372000
+maximal_safe 15: 604500
+minimal_blocking 15: 595975
+maximal_safe 16: 595975
+minimal_blocking 16: 604500
+minimal_blocking 17: 372000
+minimal_blocking 18: 15500
+total maximal=1587975 total blocking=1587975
+
+=== orbits.js regen ===
+(reclassification identical to published orbits25s4.json; see out/results.json)
+
+=== construct13.js ===
+frames (4-arcs): 15500
+construction failures: 0
+distinct S(F): 15500
+rep in results? YES frame=6,8,16,18
+dumped size-13 masks: 15500
+in dump but not constructed: 0  / constructed but not in dump: 0
+BIJECTION frames <-> size-13 orbit: PASS
+sampled 2000 : exactly-one-frame reproduces S: 2000  other: 0
+FULL uniqueness: exactly-one = 15500 other = 0
+side-count failures (expect 0): 0
+
+=== char154.js ===
+(l,v,X) triples: 15500 safe: 15500 maximal: 15500 distinct maximal sets: 15500
+orbit membership of distinct constructed sets: [{"rep":"0x211359cf","size":15500,"distinct_sets":15500}]
+representation multiplicity hist: [[1,15500]]
+orbit15-4 rep 0x006b5f27 constructed? true
+orbit15-4 (rep 0x006b5f27) total members: 15500  constructed distinct in that orbit: 15500
+15-2 rep invariants: {"profCount":{"0,1,0,1,4,0":5,"0,0,2,0,4,0":4,"0,0,0,4,2,0":2,"0,0,1,2,3,0":4},"triples":59,"arcs4":696,"arcs5":346,"arcs6":20,"p4":78}
+15-3 rep invariants: {"profCount":{"0,1,0,1,4,0":5,"0,0,1,2,3,0":6,"0,0,2,0,4,0":3,"0,0,0,4,2,0":1},"triples":59,"arcs4":696,"arcs5":345,"arcs6":22,"p4":78}
+separating? triples false arcs4 false arcs5 true arcs6 true p4 false
+
+=== check152153.js ===
+15-2 sample conic counts (300 members): [20] all 20? true
+15-3 sample conic counts (300 members): [22] all 22? true
+
+=== verify_indep.py (no map) ===
+frames: 15500
+A: distinct S(F): 15500 all safe+maximal: OK
+B: (l,v,X) triples: 15500 distinct: 15500 all safe+maximal OK
+ALL_PY_CHECKS_PASS
+
+=== verify_indep.py labelmap.json ===
+frames: 15500
+A: distinct S(F): 15500 all safe+maximal: OK
+B: (l,v,X) triples: 15500 distinct: 15500 all safe+maximal OK
+labeling line-image check: PASS (31/31)
+C: 15-2 safe+max: True conics(6-arcs) contained: 20
+C: 15-3 safe+max: True conics(6-arcs) contained: 22
+C: 15-4 safe+max: True conics(6-arcs) contained: 20
+C: 13 safe+max: True conics(6-arcs) contained: 10
+ALL_PY_CHECKS_PASS
