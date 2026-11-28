@@ -1,0 +1,725 @@
+{
+ "board": "../design-kyouen-witt-20261125/output/board_w24.txt",
+ "seed": 2483617551,
+ "total_positions": 6661168,
+ "caps_per_k": {
+  "9": 1295360,
+  "10": 1870176,
+  "11": 2071104,
+  "12": 1393616,
+  "13": 30912
+ },
+ "mechanism": [
+  {
+   "class": "D9",
+   "k": 9,
+   "n": 566720,
+   "G": 2,
+   "children_cc": {
+    "D10": 3,
+    "N10": 12
+   },
+   "children_cg": {
+    "0": 12,
+    "1": 3
+   },
+   "nchildren": 15,
+   "mex": 2,
+   "terminal": false,
+   "st12_t13": [
+    180,
+    21
+   ]
+  },
+  {
+   "class": "N9",
+   "k": 9,
+   "n": 728640,
+   "G": 1,
+   "children_cc": {
+    "N10": 14
+   },
+   "children_cg": {
+    "0": 14
+   },
+   "nchildren": 14,
+   "mex": 1,
+   "terminal": false,
+   "st12_t13": [
+    168,
+    14
+   ]
+  },
+  {
+   "class": "D10",
+   "k": 10,
+   "n": 170016,
+   "G": 1,
+   "children_cc": {
+    "D11": 2,
+    "N11": 12
+   },
+   "children_cg": {
+    "0": 2,
+    "2": 12
+   },
+   "nchildren": 14,
+   "mex": 1,
+   "terminal": false,
+   "st12_t13": [
+    36,
+    12
+   ]
+  },
+  {
+   "class": "N10",
+   "k": 10,
+   "n": 1700160,
+   "G": 0,
+   "children_cc": {
+    "N11": 12
+   },
+   "children_cg": {
+    "2": 12
+   },
+   "nchildren": 12,
+   "mex": 0,
+   "terminal": false,
+   "st12_t13": [
+    36,
+    4
+   ]
+  },
+  {
+   "class": "D11",
+   "k": 11,
+   "n": 30912,
+   "G": 0,
+   "children_cc": {
+    "DOD12": 1,
+    "NM12": 12
+   },
+   "children_cg": {
+    "1": 13
+   },
+   "nchildren": 13,
+   "mex": 0,
+   "terminal": false,
+   "st12_t13": [
+    0,
+    12
+   ]
+  },
+  {
+   "class": "N11",
+   "k": 11,
+   "n": 2040192,
+   "G": 2,
+   "children_cc": {
+    "NM12": 2,
+    "MAX12": 6
+   },
+   "children_cg": {
+    "0": 6,
+    "1": 2
+   },
+   "nchildren": 8,
+   "mex": 2,
+   "terminal": false,
+   "st12_t13": [
+    6,
+    1
+   ]
+  },
+  {
+   "class": "DOD12",
+   "k": 12,
+   "n": 2576,
+   "G": 1,
+   "children_cc": {
+    "MAX13": 12
+   },
+   "children_cg": {
+    "0": 12
+   },
+   "nchildren": 12,
+   "mex": 1,
+   "terminal": false,
+   "st12_t13": [
+    0,
+    12
+   ]
+  },
+  {
+   "class": "NM12",
+   "k": 12,
+   "n": 370944,
+   "G": 1,
+   "children_cc": {
+    "MAX13": 1
+   },
+   "children_cg": {
+    "0": 1
+   },
+   "nchildren": 1,
+   "mex": 1,
+   "terminal": false,
+   "st12_t13": [
+    0,
+    1
+   ]
+  },
+  {
+   "class": "MAX12",
+   "k": 12,
+   "n": 1020096,
+   "G": 0,
+   "children_cc": {},
+   "children_cg": {},
+   "nchildren": 0,
+   "mex": 0,
+   "terminal": false,
+   "st12_t13": [
+    1,
+    0
+   ]
+  },
+  {
+   "class": "MAX13",
+   "k": 13,
+   "n": 30912,
+   "G": 0,
+   "children_cc": {},
+   "children_cg": {},
+   "nchildren": 0,
+   "mex": 0,
+   "terminal": true,
+   "st12_t13": null
+  }
+ ],
+ "audit": {
+  "all_checks_pass": true,
+  "n_checks": 99,
+  "n_fail": 0,
+  "checks": [
+   {
+    "check": "caps_9",
+    "ok": true,
+    "detail": "1295360 vs published 1295360"
+   },
+   {
+    "check": "caps_10",
+    "ok": true,
+    "detail": "1870176 vs published 1870176"
+   },
+   {
+    "check": "caps_11",
+    "ok": true,
+    "detail": "2071104 vs published 2071104"
+   },
+   {
+    "check": "caps_12",
+    "ok": true,
+    "detail": "1393616 vs published 1393616"
+   },
+   {
+    "check": "caps_13",
+    "ok": true,
+    "detail": "30912 vs published 30912"
+   },
+   {
+    "check": "total_positions",
+    "ok": true,
+    "detail": "6661168"
+   },
+   {
+    "check": "size_D9",
+    "ok": true,
+    "detail": "566720 vs 566720"
+   },
+   {
+    "check": "class_single_D9",
+    "ok": true,
+    "detail": "g_hist {2: 566720}"
+   },
+   {
+    "check": "published_g_D9",
+    "ok": true,
+    "detail": "{2: 566720} vs published {2: 566720}"
+   },
+   {
+    "check": "size_N9",
+    "ok": true,
+    "detail": "728640 vs 728640"
+   },
+   {
+    "check": "class_single_N9",
+    "ok": true,
+    "detail": "g_hist {1: 728640}"
+   },
+   {
+    "check": "published_g_N9",
+    "ok": true,
+    "detail": "{1: 728640} vs published {1: 728640}"
+   },
+   {
+    "check": "size_D10",
+    "ok": true,
+    "detail": "170016 vs 170016"
+   },
+   {
+    "check": "class_single_D10",
+    "ok": true,
+    "detail": "g_hist {1: 170016}"
+   },
+   {
+    "check": "published_g_D10",
+    "ok": true,
+    "detail": "{1: 170016} vs published {1: 170016}"
+   },
+   {
+    "check": "size_N10",
+    "ok": true,
+    "detail": "1700160 vs 1700160"
+   },
+   {
+    "check": "class_single_N10",
+    "ok": true,
+    "detail": "g_hist {0: 1700160}"
+   },
+   {
+    "check": "published_g_N10",
+    "ok": true,
+    "detail": "{0: 1700160} vs published {0: 1700160}"
+   },
+   {
+    "check": "size_D11",
+    "ok": true,
+    "detail": "30912 vs 30912"
+   },
+   {
+    "check": "class_single_D11",
+    "ok": true,
+    "detail": "g_hist {0: 30912}"
+   },
+   {
+    "check": "published_g_D11",
+    "ok": true,
+    "detail": "{0: 30912} vs published {0: 30912}"
+   },
+   {
+    "check": "size_N11",
+    "ok": true,
+    "detail": "2040192 vs 2040192"
+   },
+   {
+    "check": "class_single_N11",
+    "ok": true,
+    "detail": "g_hist {2: 2040192}"
+   },
+   {
+    "check": "published_g_N11",
+    "ok": true,
+    "detail": "{2: 2040192} vs published {2: 2040192}"
+   },
+   {
+    "check": "size_DOD12",
+    "ok": true,
+    "detail": "2576 vs 2576"
+   },
+   {
+    "check": "class_single_DOD12",
+    "ok": true,
+    "detail": "g_hist {1: 2576}"
+   },
+   {
+    "check": "published_g_DOD12",
+    "ok": true,
+    "detail": "{1: 2576} vs published {1: 2576}"
+   },
+   {
+    "check": "size_NM12",
+    "ok": true,
+    "detail": "370944 vs 370944"
+   },
+   {
+    "check": "class_single_NM12",
+    "ok": true,
+    "detail": "g_hist {1: 370944}"
+   },
+   {
+    "check": "published_g_NM12",
+    "ok": true,
+    "detail": "{1: 370944} vs published {1: 370944}"
+   },
+   {
+    "check": "size_MAX12",
+    "ok": true,
+    "detail": "1020096 vs 1020096"
+   },
+   {
+    "check": "class_single_MAX12",
+    "ok": true,
+    "detail": "g_hist {0: 1020096}"
+   },
+   {
+    "check": "published_g_MAX12",
+    "ok": true,
+    "detail": "{0: 1020096} vs published {0: 1020096}"
+   },
+   {
+    "check": "size_MAX13",
+    "ok": true,
+    "detail": "30912 vs 30912"
+   },
+   {
+    "check": "class_single_MAX13",
+    "ok": true,
+    "detail": "g_hist {0: 30912}"
+   },
+   {
+    "check": "published_g_MAX13",
+    "ok": true,
+    "detail": "{0: 30912} vs published {0: 30912}"
+   },
+   {
+    "check": "uniform_D9",
+    "ok": true,
+    "detail": "1 profiles, counts [566720] vs n=566720"
+   },
+   {
+    "check": "mex_mismatch_zero_D9",
+    "ok": true,
+    "detail": "0"
+   },
+   {
+    "check": "uniform_N9",
+    "ok": true,
+    "detail": "1 profiles, counts [728640] vs n=728640"
+   },
+   {
+    "check": "mex_mismatch_zero_N9",
+    "ok": true,
+    "detail": "0"
+   },
+   {
+    "check": "uniform_D10",
+    "ok": true,
+    "detail": "1 profiles, counts [170016] vs n=170016"
+   },
+   {
+    "check": "mex_mismatch_zero_D10",
+    "ok": true,
+    "detail": "0"
+   },
+   {
+    "check": "uniform_N10",
+    "ok": true,
+    "detail": "1 profiles, counts [1700160] vs n=1700160"
+   },
+   {
+    "check": "mex_mismatch_zero_N10",
+    "ok": true,
+    "detail": "0"
+   },
+   {
+    "check": "uniform_D11",
+    "ok": true,
+    "detail": "1 profiles, counts [30912] vs n=30912"
+   },
+   {
+    "check": "mex_mismatch_zero_D11",
+    "ok": true,
+    "detail": "0"
+   },
+   {
+    "check": "uniform_N11",
+    "ok": true,
+    "detail": "1 profiles, counts [2040192] vs n=2040192"
+   },
+   {
+    "check": "mex_mismatch_zero_N11",
+    "ok": true,
+    "detail": "0"
+   },
+   {
+    "check": "uniform_DOD12",
+    "ok": true,
+    "detail": "1 profiles, counts [2576] vs n=2576"
+   },
+   {
+    "check": "mex_mismatch_zero_DOD12",
+    "ok": true,
+    "detail": "0"
+   },
+   {
+    "check": "uniform_NM12",
+    "ok": true,
+    "detail": "1 profiles, counts [370944] vs n=370944"
+   },
+   {
+    "check": "mex_mismatch_zero_NM12",
+    "ok": true,
+    "detail": "0"
+   },
+   {
+    "check": "uniform_MAX12",
+    "ok": true,
+    "detail": "1 profiles, counts [1020096] vs n=1020096"
+   },
+   {
+    "check": "mex_mismatch_zero_MAX12",
+    "ok": true,
+    "detail": "0"
+   },
+   {
+    "check": "uniform_MAX13",
+    "ok": true,
+    "detail": "terminal k=13 class must have no child profile, got []"
+   },
+   {
+    "check": "mex_mismatch_zero_MAX13",
+    "ok": true,
+    "detail": "0"
+   },
+   {
+    "check": "mex_D9",
+    "ok": true,
+    "detail": "mex 2 vs G 2"
+   },
+   {
+    "check": "mex_N9",
+    "ok": true,
+    "detail": "mex 1 vs G 1"
+   },
+   {
+    "check": "mex_D10",
+    "ok": true,
+    "detail": "mex 1 vs G 1"
+   },
+   {
+    "check": "mex_N10",
+    "ok": true,
+    "detail": "mex 0 vs G 0"
+   },
+   {
+    "check": "mex_D11",
+    "ok": true,
+    "detail": "mex 0 vs G 0"
+   },
+   {
+    "check": "mex_N11",
+    "ok": true,
+    "detail": "mex 2 vs G 2"
+   },
+   {
+    "check": "mex_DOD12",
+    "ok": true,
+    "detail": "mex 1 vs G 1"
+   },
+   {
+    "check": "mex_NM12",
+    "ok": true,
+    "detail": "mex 1 vs G 1"
+   },
+   {
+    "check": "mex_MAX12",
+    "ok": true,
+    "detail": "mex 0 vs G 0"
+   },
+   {
+    "check": "mex_MAX13",
+    "ok": true,
+    "detail": "terminal, G must be 0"
+   },
+   {
+    "check": "st_uniform_D9",
+    "ok": true,
+    "detail": "[{'s12': 180, 't13': 21, 'count': 566720}] vs n=566720"
+   },
+   {
+    "check": "st_value_D9",
+    "ok": true,
+    "detail": "[{'s12': 180, 't13': 21, 'count': 566720}] vs K1349 (180, 21)"
+   },
+   {
+    "check": "st_uniform_N9",
+    "ok": true,
+    "detail": "[{'s12': 168, 't13': 14, 'count': 728640}] vs n=728640"
+   },
+   {
+    "check": "st_value_N9",
+    "ok": true,
+    "detail": "[{'s12': 168, 't13': 14, 'count': 728640}] vs K1349 (168, 14)"
+   },
+   {
+    "check": "st_uniform_D10",
+    "ok": true,
+    "detail": "[{'s12': 36, 't13': 12, 'count': 170016}] vs n=170016"
+   },
+   {
+    "check": "st_value_D10",
+    "ok": true,
+    "detail": "[{'s12': 36, 't13': 12, 'count': 170016}] vs K1349 (36, 12)"
+   },
+   {
+    "check": "st_uniform_N10",
+    "ok": true,
+    "detail": "[{'s12': 36, 't13': 4, 'count': 1700160}] vs n=1700160"
+   },
+   {
+    "check": "st_value_N10",
+    "ok": true,
+    "detail": "[{'s12': 36, 't13': 4, 'count': 1700160}] vs K1349 (36, 4)"
+   },
+   {
+    "check": "st_uniform_D11",
+    "ok": true,
+    "detail": "[{'s12': 0, 't13': 12, 'count': 30912}] vs n=30912"
+   },
+   {
+    "check": "st_value_D11",
+    "ok": true,
+    "detail": "[{'s12': 0, 't13': 12, 'count': 30912}] vs K1349 (0, 12)"
+   },
+   {
+    "check": "st_uniform_N11",
+    "ok": true,
+    "detail": "[{'s12': 6, 't13': 1, 'count': 2040192}] vs n=2040192"
+   },
+   {
+    "check": "st_value_N11",
+    "ok": true,
+    "detail": "[{'s12': 6, 't13': 1, 'count': 2040192}] vs K1349 (6, 1)"
+   },
+   {
+    "check": "st_uniform_DOD12",
+    "ok": true,
+    "detail": "[{'s12': 0, 't13': 12, 'count': 2576}] vs n=2576"
+   },
+   {
+    "check": "st_value_DOD12",
+    "ok": true,
+    "detail": "[{'s12': 0, 't13': 12, 'count': 2576}] vs K1349 (0, 12)"
+   },
+   {
+    "check": "st_uniform_NM12",
+    "ok": true,
+    "detail": "[{'s12': 0, 't13': 1, 'count': 370944}] vs n=370944"
+   },
+   {
+    "check": "st_value_NM12",
+    "ok": true,
+    "detail": "[{'s12': 0, 't13': 1, 'count': 370944}] vs K1349 (0, 1)"
+   },
+   {
+    "check": "st_uniform_MAX12",
+    "ok": true,
+    "detail": "[{'s12': 1, 't13': 0, 'count': 1020096}] vs n=1020096"
+   },
+   {
+    "check": "st_value_MAX12",
+    "ok": true,
+    "detail": "[{'s12': 1, 't13': 0, 'count': 1020096}] vs K1349 (1, 0)"
+   },
+   {
+    "check": "identity_9_10",
+    "ok": true,
+    "detail": "18701760 vs 18701760"
+   },
+   {
+    "check": "identity_10_11",
+    "ok": true,
+    "detail": "22782144 vs 22782144"
+   },
+   {
+    "check": "identity_11_12",
+    "ok": true,
+    "detail": "16723392 vs 16723392"
+   },
+   {
+    "check": "identity_12_13",
+    "ok": true,
+    "detail": "401856 vs 401856"
+   },
+   {
+    "check": "terminal_max12_max13",
+    "ok": true,
+    "detail": "{'max12_direct': 'PASS', 'max13_direct': 'PASS', 'size14_caps': 0}"
+   },
+   {
+    "check": "recursion_crosscheck",
+    "ok": true,
+    "detail": "{'samples': 1000, 'mismatches': 0}"
+   },
+   {
+    "check": "recursion_samples",
+    "ok": true,
+    "detail": "{'samples': 1000, 'mismatches': 0}"
+   },
+   {
+    "check": "valve_profile_N9",
+    "ok": true,
+    "detail": "{'N10': 14} vs {'N10': 14}"
+   },
+   {
+    "check": "valve_profile_N10",
+    "ok": true,
+    "detail": "{'N11': 12} vs {'N11': 12}"
+   },
+   {
+    "check": "valve_profile_D9",
+    "ok": true,
+    "detail": "{'D10': 3, 'N10': 12} vs {'D10': 3, 'N10': 12}"
+   },
+   {
+    "check": "valve_profile_D10",
+    "ok": true,
+    "detail": "{'D11': 2, 'N11': 12} vs {'D11': 2, 'N11': 12}"
+   },
+   {
+    "check": "valve_profile_D11",
+    "ok": true,
+    "detail": "{'DOD12': 1, 'NM12': 12} vs {'DOD12': 1, 'NM12': 12}"
+   },
+   {
+    "check": "valve_profile_N11",
+    "ok": true,
+    "detail": "{'NM12': 2, 'MAX12': 6} vs {'MAX12': 6, 'NM12': 2}"
+   },
+   {
+    "check": "valve_profile_DOD12",
+    "ok": true,
+    "detail": "{'MAX13': 12} vs {'MAX13': 12}"
+   },
+   {
+    "check": "valve_profile_NM12",
+    "ok": true,
+    "detail": "{'MAX13': 1} vs {'MAX13': 1}"
+   }
+  ],
+  "published_anchors": {
+   "per_class_g": "research/experiments/w24-s7-size-ladder-20261128/output/dpverify_raw.json (origin/main, fetched 2026-11-28)",
+   "st_profiles": "K1349 / research/experiments/w24-s7-max12-structure-20261128 (origin/main, fetched 2026-11-28)"
+  }
+ },
+ "incident_edges": {
+  "9_10": 18701760,
+  "10_11": 22782144,
+  "11_12": 16723392,
+  "12_13": 401856,
+  "expected_9_10": 18701760,
+  "expected_10_11": 22782144,
+  "expected_11_12": 16723392,
+  "expected_12_13": 401856
+ },
+ "recursion_crosscheck": {
+  "samples": 1000,
+  "mismatches": 0
+ },
+ "terminal_checks": {
+  "max12_direct": "PASS",
+  "max13_direct": "PASS",
+  "size14_caps": 0
+ }
+}
