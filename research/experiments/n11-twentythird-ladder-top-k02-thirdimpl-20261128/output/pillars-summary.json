@@ -1,0 +1,34 @@
+{
+ "schema": "n11-twentythird-ladder-top-k02-pillars-summary-v1",
+ "declaration_commit": "7e5a4896ae4bc85c5c61fd7ffa12aa26025bcf0c",
+ "row": "k02",
+ "key": "1152921573344149504:68719476736",
+ "class_index": 34269,
+ "s5_index": 900276,
+ "legal": 82,
+ "escalation": {
+  "implementation": "jsreplay replica 84585617 (twenty-third escalation kit 9aeaa74c)",
+  "result": 1,
+  "nodes": 3036572,
+  "budget": 15000000,
+  "pair": "node-identical (wall_s 14/15)"
+ },
+ "cppgate": {
+  "implementation": "C++ standalone exact-replay gate, source 9193f5b6 @154f3b7a + headers, zig 0.13.0 c++ -std=c++20 -O2 (d45312e6)",
+  "result": "GATE-PASS 82,15000000,1,3036572",
+  "pair": "fresh cold pair node-exact, wall_s p1/p2 in raws",
+  "anchors": "at2m/aj001/af039 all GATE-PASS node-exact vs the published twenty-second kit pins (pre-declaration scratch, disclosed)",
+  "tamper_battery": "4/4 fail-closed (T1 expected tamper->G2, T2 raw node tamper->G2, T3 input pin tamper->G0, T4 status-log line removal->G1) + clean control re-PASS byte-identical (summary sha256 20f788f4...)"
+ },
+ "third_impl": {
+  "implementation": "third_impl 08ea958f",
+  "result": 1,
+  "expansions": 3467061,
+  "nodes": 1974801,
+  "ttOverwrites": 112062,
+  "pair": "x2 identical (result + expansions + nodes + ttOverwrites; wall_s 10.07/10.94 host-differs)",
+  "verdict": "CORROBORATION-PASS"
+ },
+ "pillars_complete": "three implementations agree on WIN(1): jsreplay escalation + C++ gate + third_impl",
+ "status_guard": "pillar bookkeeping only; NO verdict consumed; the k02 row is NOT adopted by this Part (separate adoption Part required); 11x11 empty board, all 19 central-reply roots, two-stone root {60,27}, third-move pair {100,108} and every closure class (34269 included) remain UNKNOWN"
+}
