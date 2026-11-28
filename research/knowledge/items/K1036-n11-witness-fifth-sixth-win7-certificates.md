@@ -57,7 +57,7 @@ artifacts:
   note: 同上（55 subroots）
 - path: research/experiments/n11-head1410-fifth-sixth-witness-win7-certificates-20261119/scripts/extract_root_rec_20261119.mjs
   role: source
-  note:抽出driver。生存手規約の独立recheckつき・resumable・決定的
+  note: 抽出driver。生存手規約の独立recheckつき・resumable・決定的
 - path: research/experiments/n11-head1410-fifth-sixth-witness-win7-certificates-20261119/scripts/verify_win_roots_rec_20261119.mjs
   role: verifier
   note: 二重独立検証driver。BigInt/Bareiss・状態流量一致・union監査の全gate
