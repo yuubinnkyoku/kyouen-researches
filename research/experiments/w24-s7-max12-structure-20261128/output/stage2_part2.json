@@ -1,0 +1,43 @@
+{
+  "stage": 2, "part": 2, "nparts": 4,
+  "weight_distribution": {"0": 1, "8": 759, "12": 2576, "16": 759, "24": 1},
+  "caps2": 30912, "caps_nonmax13": 0,
+  "bitmap13_sample": 512, "bitmap13_mismatch": 0,
+  "lists": {"max_order_bad": 0, "max_pc_bad": 0, "nonmax_order_bad": 0, "nonmax_pc_bad": 0},
+  "defscan": {"safe12": 1393616, "unsafe12": 1310540, "defmax": 1020096, "defnonmax": 373520,
+    "bitmap12_sample": 272, "bitmap12_mismatch": 0, "max_xor_bad": 0, "nonmax_xor_bad": 0},
+  "dodecad_extras": {"add_hist": {"12": 0}, "bad": 0},
+  "task4_part": {"caps_processed": 255024, "imax_ge11": 0, "sum_nmax": 1530144, "sum_inter": 3941650944,
+    "ihist": {"10": 255024}, "histc": {"2": 1530144, "3": 10200960, "4": 61205760, "5": 153014400, "6": 205039296, "7": 153014400, "8": 61205760, "9": 10200960, "10": 1530144}, "pairhist": [{"imax": 10, "nmax": 6, "cnt": 255024}]},
+  "classes": [{"imax": 10, "nmax": 6, "n10": 6, "n9": 40, "n8": 240, "cnt": 255024}],
+  "profiles": [
+    {"k": 9, "class": "dodecad", "pop": 138600, "sum12": 24948000, "sum13": 2910600,
+     "hist12": {"180": 138600}, "hist13": {"21": 138600}, "pairs": [{"12": 180, "13": 21, "cnt": 138600}]}
+    ,
+{"k": 9, "class": "nondodecad", "pop": 178200, "sum12": 29937600, "sum13": 2494800,
+     "hist12": {"168": 178200}, "hist13": {"14": 178200}, "pairs": [{"12": 168, "13": 14, "cnt": 178200}]}
+    ,
+{"k": 10, "class": "dodecad", "pop": 43120, "sum12": 1552320, "sum13": 517440,
+     "hist12": {"36": 43120}, "hist13": {"12": 43120}, "pairs": [{"12": 36, "13": 12, "cnt": 43120}]}
+    ,
+{"k": 10, "class": "nondodecad", "pop": 431200, "sum12": 15523200, "sum13": 1724800,
+     "hist12": {"36": 431200}, "hist13": {"4": 431200}, "pairs": [{"12": 36, "13": 4, "cnt": 431200}]}
+    ,
+{"k": 11, "class": "dodecad", "pop": 8008, "sum12": 0, "sum13": 96096,
+     "hist12": {"0": 8008}, "hist13": {"12": 8008}, "pairs": [{"12": 0, "13": 12, "cnt": 8008}]}
+    ,
+{"k": 11, "class": "nondodecad", "pop": 528528, "sum12": 3171168, "sum13": 528528,
+     "hist12": {"6": 528528}, "hist13": {"1": 528528}, "pairs": [{"12": 6, "13": 1, "cnt": 528528}]}
+    ,
+{"k": 12, "class": "dodecad", "pop": 672, "sum12": 0, "sum13": 8064,
+     "hist12": {"0": 672}, "hist13": {"12": 672}, "pairs": [{"12": 0, "13": 12, "cnt": 672}]}
+    ,
+{"k": 12, "class": "nonmax_nondodecad", "pop": 96768, "sum12": 0, "sum13": 96768,
+     "hist12": {"0": 96768}, "hist13": {"1": 96768}, "pairs": [{"12": 0, "13": 1, "cnt": 96768}]}
+    ,
+{"k": 12, "class": "maximal", "pop": 266112, "sum12": 266112, "sum13": 0,
+     "hist12": {"1": 266112}, "hist13": {"0": 266112}, "pairs": [{"12": 1, "13": 0, "cnt": 266112}]}
+  ],
+  "pairs_overflow": 0, "hist_overflow": 0,
+  "seconds": 26.57
+}

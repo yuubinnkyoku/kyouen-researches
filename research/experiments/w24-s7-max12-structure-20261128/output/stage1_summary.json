@@ -1,0 +1,48 @@
+{
+  "stage": 1,
+  "board": "C:/Users/yuubi/ghq/github.com/yuubinnkyoku/kyouen-researches/research/experiments/design-kyouen-witt-20261125/output/board_w24.txt",
+  "span": 4096, "weight_distribution": {"0": 1, "8": 759, "12": 2576, "16": 759, "24": 1},
+  "dodecads": 2576, "d11": 30912, "max13caps": 30912,
+  "caps_nonmaximal13": 0,
+  "task1": {"binom24_12": 2704156, "unsafe12": 1310540, "safe12": 1393616, "maximal12": 1020096, "nonmaximal12": 373520, "dodecad12": 2576,
+    "bitmap_sample": 27874, "bitmap_sample_mismatch": 0},
+  "task3": {"dodecad_ext_hist": {"12": 2576}, "nondodecad_ext_hist": {"1": 370944},
+    "dodecad_d11_hist": {"12": 2576}, "nondodecad_d11_hist": {"1": 370944},
+    "ext_vs_tcnt_mismatch": 0,
+    "bij_pairs": 370944, "bij_distinct": 370944, "bij_bad": 0, "bij_set_equal": true},
+  "d11_extras": {"ext_hist": {"13": 30912}, "bad": 0},
+  "crosscheck": {"sup12_mismatch": 0, "sup13_mismatch": 0, "sum_inter_dod_side": 15766603776,
+    "maxpt": [510048, 510048, 510048, 510048, 510048, 510048, 510048, 510048, 510048, 510048, 510048, 510048, 510048, 510048, 510048, 510048, 510048, 510048, 510048, 510048, 510048, 510048, 510048, 510048]},
+  "unsafe_pop": {"9": 12144, "10": 91080, "11": 425040, "12": 1310540},
+  "profiles": [
+    {"k": 9, "class": "dodecad", "pop": 566720, "sum12": 102009600, "sum13": 11901120,
+     "hist12": {"180": 566720}, "hist13": {"21": 566720}, "pairs": [{"12": 180, "13": 21, "cnt": 566720}]}
+    ,
+{"k": 9, "class": "nondodecad", "pop": 728640, "sum12": 122411520, "sum13": 10200960,
+     "hist12": {"168": 728640}, "hist13": {"14": 728640}, "pairs": [{"12": 168, "13": 14, "cnt": 728640}]}
+    ,
+{"k": 10, "class": "dodecad", "pop": 170016, "sum12": 6120576, "sum13": 2040192,
+     "hist12": {"36": 170016}, "hist13": {"12": 170016}, "pairs": [{"12": 36, "13": 12, "cnt": 170016}]}
+    ,
+{"k": 10, "class": "nondodecad", "pop": 1700160, "sum12": 61205760, "sum13": 6800640,
+     "hist12": {"36": 1700160}, "hist13": {"4": 1700160}, "pairs": [{"12": 36, "13": 4, "cnt": 1700160}]}
+    ,
+{"k": 11, "class": "dodecad", "pop": 30912, "sum12": 0, "sum13": 370944,
+     "hist12": {"0": 30912}, "hist13": {"12": 30912}, "pairs": [{"12": 0, "13": 12, "cnt": 30912}]}
+    ,
+{"k": 11, "class": "nondodecad", "pop": 2040192, "sum12": 12241152, "sum13": 2040192,
+     "hist12": {"6": 2040192}, "hist13": {"1": 2040192}, "pairs": [{"12": 6, "13": 1, "cnt": 2040192}]}
+    ,
+{"k": 12, "class": "dodecad", "pop": 2576, "sum12": 0, "sum13": 30912,
+     "hist12": {"0": 2576}, "hist13": {"12": 2576}, "pairs": [{"12": 0, "13": 12, "cnt": 2576}]}
+    ,
+{"k": 12, "class": "nonmax_nondodecad", "pop": 370944, "sum12": 0, "sum13": 370944,
+     "hist12": {"0": 370944}, "hist13": {"1": 370944}, "pairs": [{"12": 0, "13": 1, "cnt": 370944}]}
+    ,
+{"k": 12, "class": "maximal", "pop": 1020096, "sum12": 1020096, "sum13": 0,
+     "hist12": {"1": 1020096}, "hist13": {"0": 1020096}, "pairs": [{"12": 1, "13": 0, "cnt": 1020096}]}
+  ],
+  "pairs_overflow": 0, "hist_overflow": 0,
+  "checks_ok": true,
+  "seconds": 31.95
+}

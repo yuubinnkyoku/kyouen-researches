@@ -1,0 +1,9 @@
+{
+  "board": "../design-kyouen-witt-20261125/output/board_w22.txt",
+  "hexad_code": {"rank": 11, "words": 2048, "weight_distribution": {"0": 1, "6": 77, "8": 330, "10": 616, "12": 616, "14": 330, "16": 77, "22": 1}},
+  "s4_game": {"safe_by_size": {"0": 1, "1": 22, "2": 231, "3": 1540, "4": 7315, "5": 25872, "6": 67144, "7": 113872, "8": 88770, "9": 6160, "10": 616}, "maximal_by_size": {"8": 61050, "10": 616}},
+  "blocking7": {"all": 352, "exposed": 352, "intersection_profile_rows": [{"hexad_int_profile": {"1": 42, "2": 0, "3": 35, "4": 0, "5": 0, "6": 0}, "count": 352}], "exposed_total": 352},
+  "blocking7_mutual_intersections": {"0": 2640, "1": 12320, "2": 22176, "3": 18480, "4": 6160},
+  "blocking_by_size": {"7": {"all": 352, "exposed": 352}, "8": {"all": 5280, "exposed": 0}, "9": {"all": 36960, "exposed": 0}, "10": {"all": 176176, "exposed": 22176}, "11": {"all": 396816, "exposed": 1344}},
+  "note": "exposed = every point of B lies in a hexad meeting B only there; complement is then a terminal cap of the s=5 game"
+}
