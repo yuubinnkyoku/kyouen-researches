@@ -1,0 +1,70 @@
+PASS V1a E1 == g*d^2*(t^2+t+1) 
+PASS V1a E2 == -g*d*(t^2+t+1) 
+PASS V1a E3 == g*d*(t^2+t+1) 
+PASS V1b random-integer evaluation of the 3 identities (200 pts) 
+PASS V2 9 automatic designated dets identically 0 
+PASS V3 72 dets = monomial * unit with |norm(unit)| = 1 (never vanish, any char) 
+PASS V4a pairs with a never-vanishing component of 36; others -> prime check
+PASS V4b exhaustive p in {2,3,7} for pairs without norm-1 component pairs: []
+PASS V5a 12 triples cover 36 pairs exactly once 
+PASS V5b AGL(2,3) trivial stabilizer of ordered non-collinear triple stab=1
+PASS V5b AGL(2,3) transitive: orbit = all 432 ordered non-collinear triples |orbit|=432 |noncoll|=432
+
+ALL PASS
+q=3    q%3=0 m=1 total=13
+q=4    q%3=1 m=2 total=280
+q=5    q%3=2 m=0 total=0
+q=7    q%3=1 m=2 total=26068
+q=8    q%3=2 m=0 total=0
+q=9    q%3=0 m=1 total=98280
+q=11   q%3=2 m=0 total=0
+q=13   q%3=1 m=2 total=3752476
+q=16   q%3=1 m=2 total=19801600
+q=17   q%3=2 m=0 total=0
+q=19   q%3=1 m=2 total=78398370
+q=23   q%3=2 m=0 total=0
+q=25   q%3=1 m=2 total=705250000
+q=27   q%3=0 m=1 total=652842099
+q=32   q%3=2 m=0 total=0
+q=49   q%3=1 m=2 total=153790772800
+q=64   q%3=1 m=2 total=1302801776640
+q=81   q%3=0 m=1 total=4288736743200
+q=121  q%3=1 m=2 total=212715581016400
+q=169  q%3=1 m=2 total=3080523950205520
+q=3 anchored=4 uniform=True counts=[1] m=1 total=13  [matches K1383 published 13]
+q=4 anchored=18 uniform=True counts=[2] m=2 total=280  [matches K1383 published 280]
+q=5 anchored=0 uniform=True counts=[0] m=0 total=0  [matches K1383 published 0]
+q=7 anchored=72 uniform=True counts=[2] m=2 total=26068  [matches K1383 published 26068]
+q=8 anchored=0 uniform=True counts=[0] m=0 total=0  [matches K1383 published 0]
+q=9 anchored=64 uniform=True counts=[1] m=1 total=98280  [matches K1383 published 98280]
+q=11 anchored=0 uniform=True counts=[0] m=0 total=0  [matches K1383 published 0]
+q=13 anchored=288 uniform=True counts=[2] m=2 total=3752476  [matches K1383 published 3752476]
+q=16 anchored=450 uniform=True counts=[2] m=2 total=19801600
+q=17 anchored=0 uniform=True counts=[0] m=0 total=0
+q=19 anchored=648 uniform=True counts=[2] m=2 total=78398370
+q=23 anchored=0 uniform=True counts=[0] m=0 total=0
+q=25 anchored=1152 uniform=True counts=[2] m=2 total=705250000
+q=27 anchored=676 uniform=True counts=[1] m=1 total=652842099
+q=32 anchored=0 uniform=True counts=[0] m=0 total=0
+written sweep_results.json
+PASS rows concurrent: X0 on z=0
+PASS rows concurrent: X0 on line(d,e) and line(g,i)
+PASS X0 not in S (not proportional to any of 9)
+PASS cols concurrent: X1 on y=0
+PASS diag+ concurrent: X2 on line(a,e)
+PASS diag- concurrent: X3 on line(a,f)
+PASS X0!=X1
+PASS X0!=X2
+PASS X0!=X3
+PASS X1!=X2
+PASS X1!=X3
+PASS X2!=X3
+PASS X2 on l_inf
+PASS X3 on l_inf
+PASS 13 lines each with exactly 4 of the 13 points
+PASS 78 pairs each on exactly one line
+PASS 13 points pairwise distinct
+
+char-3 closure ALL PASS
+{"GF16":{"q":16,"anchored":450,"uniform":true,"counts":[2]},"GF27":{"q":27,"anchored":676,"uniform":true,"counts":[1]}}
+JS cross-check PASS: GF(16) anchored=450 uniform m=2; GF(27) anchored=676 uniform m=1
