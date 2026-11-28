@@ -16,7 +16,7 @@ relations:
   target: K1298
   note: 全極大サイズが奇数であるため parity-graded 補題が Grundy ∈{0,1} を説明
 - type: related
-  target: K1274
+  target: K1391
   note: 多重ブロッキング集合のスペクトル τ_d と、その補集合としての K_3 の関係
 artifacts:
 - path: research/experiments/projective-blocking-kyouen-20261125/report.md

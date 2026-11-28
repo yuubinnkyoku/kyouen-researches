@@ -10,10 +10,10 @@ aliases:
 - elementary moment proof of the Bruen-Rothschild blocking bound
 relations:
 - type: related
-  target: K1274
+  target: K1391
   note: 双対 K_q = q²+1−τ_1 を通じてスペクトル上界と結びつく
 - type: related
-  target: K1275
+  target: K1392
   note: q=4,5 の厳密値 K_q=(q−1)² は τ_1=2q を意味し、等号例を与える
 - type: related
   target: K1291
@@ -83,5 +83,5 @@ evidence: ブロッキング集合 X（m=|X|）は t_0=0。Q(r)=(r−1)(r−3)(r
   この方法では `2q` に届かない。BR の q≥9 と一致するのは偶然ではなく、
   `W` の因子 `(q−8)` がその境界を与える。
 - q=4,5 では SAT がサイズ `2q` のブロッキング集合を発見し、
-  `τ_1(4)=8`, `τ_1(5)=10` を独立に確認（K1275 の `K_q=(q−1)²` と整合）。
+  `τ_1(4)=8`, `τ_1(5)=10` を独立に確認（K1392 の `K_q=(q−1)²` と整合）。
 - q=7,8,9 の `2q` 集合の存在は未解決。SAT は今回は UNSAT を確定できなかった。
