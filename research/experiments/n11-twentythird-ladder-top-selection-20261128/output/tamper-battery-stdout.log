@@ -1,0 +1,8 @@
+T1: rc=1 overall=FAIL failed_gates=['P2:closure-unknown-recomputed-797', 'P2:top5-ladder-rows'] -> FAIL-CLOSED
+T2: rc=1 overall=FAIL failed_gates=['P2:closure-unknown-recomputed-797', 'P3:class34269-adopted', 'P4:selection-class', 'P4:selection-keys', 'P4:selection-s5-index'] -> FAIL-CLOSED
+T3: rc=1 overall=FAIL failed_gates=['P3:class34269-adopted', 'P4:selection-class', 'P4:selection-keys', 'P4:selection-s5-index'] -> FAIL-CLOSED
+T4: rc=1 overall=FAIL failed_gates=['P2:closure-unknown-recomputed-797', 'P4:selection-keys', 'P4:selection-s5-index'] -> FAIL-CLOSED
+T5: rc=1 overall=FAIL failed_gates=['P2:closure-unknown-recomputed-797'] -> FAIL-CLOSED
+restored: head de640809 graph 54f9c364 u8 b658290a closure b5a0675b
+clean-control: PASS byte-identical: True
+BATTERY: ALL FAIL-CLOSED + CLEAN PASS
