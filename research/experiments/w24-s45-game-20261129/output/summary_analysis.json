@@ -1,0 +1,273 @@
+{
+ "board": "W_24 = S(5,8,24), 24 points, 759 octads",
+ "census_checks": {
+  "4": {
+   "family": "all 4-point subsets (octad constraint never binds: lambda_5 = 1)",
+   "family_members_not_terminal": 0,
+   "identification_two_way": true,
+   "lambda5_every_5set_in_unique_octad": true,
+   "no_g_split_by_moves": true,
+   "no_g_split_by_mult": true,
+   "safe_total_matches_dp": true,
+   "safe_total_recomputed": 12951,
+   "terminal_popcount_uniform": true,
+   "terminals_outside_family": 0
+  },
+  "5": {
+   "clique_partition_cover_bad": 0,
+   "dodecad_containment_in_octad_uniform_16": true,
+   "dodecad_containment_terminal_uniform_18": true,
+   "f5_uniform_6": true,
+   "family": "6-point subsets contained in no octad",
+   "identification_two_way": true,
+   "in_octad_all_unsafe": true,
+   "in_octad_six_unique_octad": true,
+   "lambda5_every_5set_in_unique_octad": true,
+   "move_counts_uniform": true,
+   "mult6_uniform_per_layer": true,
+   "no_g_split_by_moves": true,
+   "no_g_split_by_mult": true,
+   "octad_profile_uniform_45_198_285_180_45": true,
+   "safe_total_matches_dp": true,
+   "safe_total_recomputed": 168799,
+   "seven_set_coverage_hist": {
+    "1": 340032,
+    "7": 6072
+   },
+   "seven_set_uncovered": 0,
+   "terminal_popcount_uniform": true,
+   "transversal_bad": 0
+  }
+ },
+ "experiment": "w24-s45-game-20261129",
+ "game": "position meets every octad in <= s points, move adds one point, normal play",
+ "layers": {
+  "4": [
+   {
+    "g_uniform": "0",
+    "k": 0,
+    "moves": {
+     "24": 1
+    },
+    "safe": 1,
+    "terminal": 0
+   },
+   {
+    "g_uniform": "1",
+    "k": 1,
+    "moves": {
+     "23": 24
+    },
+    "safe": 24,
+    "terminal": 0
+   },
+   {
+    "g_uniform": "0",
+    "k": 2,
+    "moves": {
+     "22": 276
+    },
+    "safe": 276,
+    "terminal": 0
+   },
+   {
+    "g_uniform": "1",
+    "k": 3,
+    "moves": {
+     "21": 2024
+    },
+    "safe": 2024,
+    "terminal": 0
+   },
+   {
+    "g_uniform": "0",
+    "k": 4,
+    "moves": {
+     "0": 10626
+    },
+    "safe": 10626,
+    "terminal": 10626
+   }
+  ],
+  "5": [
+   {
+    "g_uniform": "0",
+    "k": 0,
+    "moves": {
+     "24": 1
+    },
+    "safe": 1,
+    "terminal": 0
+   },
+   {
+    "g_uniform": "1",
+    "k": 1,
+    "moves": {
+     "23": 24
+    },
+    "safe": 24,
+    "terminal": 0
+   },
+   {
+    "g_uniform": "0",
+    "k": 2,
+    "moves": {
+     "22": 276
+    },
+    "safe": 276,
+    "terminal": 0
+   },
+   {
+    "g_uniform": "1",
+    "k": 3,
+    "moves": {
+     "21": 2024
+    },
+    "safe": 2024,
+    "terminal": 0
+   },
+   {
+    "g_uniform": "0",
+    "k": 4,
+    "moves": {
+     "20": 10626
+    },
+    "safe": 10626,
+    "terminal": 0
+   },
+   {
+    "g_uniform": "1",
+    "k": 5,
+    "moves": {
+     "16": 42504
+    },
+    "safe": 42504,
+    "terminal": 0
+   },
+   {
+    "g_uniform": "0",
+    "k": 6,
+    "moves": {
+     "0": 113344
+    },
+    "safe": 113344,
+    "terminal": 113344
+   }
+  ]
+ },
+ "parity_law": {
+  "4": {
+   "all_rows_fit": true,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "gsingle_per_k": true,
+   "root": 0,
+   "rule": "G = (4 - |S|) mod 2"
+  },
+  "5": {
+   "all_rows_fit": true,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "gsingle_per_k": true,
+   "root": 0,
+   "rule": "G = (6 - |S|) mod 2"
+  }
+ },
+ "predicted_dp_numbers": {
+  "s4": {
+   "gsize_rule": "G = k mod 2",
+   "safe": 12951,
+   "safe_expected": 12951,
+   "terminals": {
+    "4": 10626
+   }
+  },
+  "s5": {
+   "gsize_rule": "G = k mod 2",
+   "safe": 168799,
+   "safe_expected": 168799,
+   "terminals": {
+    "6": 113344
+   }
+  }
+ },
+ "prediction_ledger": {
+  "P1_design_parameters": {
+   "detail": null,
+   "verdict": "PASS"
+  },
+  "P2_golay_code": {
+   "detail": null,
+   "verdict": "PASS"
+  },
+  "P3_octad_pair_intersections": {
+   "detail": null,
+   "verdict": "PASS"
+  },
+  "P4_s4_terminal_family": {
+   "detail": null,
+   "verdict": "PASS"
+  },
+  "P5_s5_terminal_family": {
+   "detail": null,
+   "verdict": "PASS"
+  },
+  "P6_dodecad_containment": {
+   "detail": null,
+   "verdict": "PASS"
+  },
+  "P7_clique_triple_transversal": {
+   "detail": null,
+   "verdict": "PASS"
+  },
+  "P8_mult6_layer_uniformity": {
+   "detail": null,
+   "verdict": "PASS"
+  },
+  "P9_parity": {
+   "detail": null,
+   "verdict": "PASS"
+  }
+ },
+ "predictions_all_pass_pre_dp": true,
+ "published_match": {
+  "s4": {
+   "dp_maximal": 10626,
+   "dp_safe": 12951,
+   "match": true,
+   "published_maximal": 10626,
+   "published_safe": 12951
+  },
+  "s5": {
+   "dp_maximal": 113344,
+   "dp_safe": 168799,
+   "match": true,
+   "published_maximal": 113344,
+   "published_safe": 168799
+  },
+  "source": "K1343 (design-kyouen-witt-20261125 / witt-s-spectrum-20261125)"
+ },
+ "two_implementations": {
+  "4": {
+   "dp_vs_published_all_rows": true,
+   "misere_root_win": true
+  },
+  "5": {
+   "dp_vs_published_all_rows": true,
+   "misere_root_win": true
+  }
+ },
+ "verdicts": {
+  "no_g_split_anywhere": true,
+  "parity_theorem_full_fit": true,
+  "predictions_9_all_pass": true,
+  "published_counts_reproduced": true,
+  "structure_predictions_confirmed": true,
+  "terminal_families_mask_level_identified": true,
+  "two_implementations_match": true
+ }
+}

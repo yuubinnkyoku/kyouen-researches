@@ -1,0 +1,242 @@
+{
+ "all_pass": true,
+ "board": {
+  "blocks": 759,
+  "n": 24
+ },
+ "checks": {
+  "all_blocks_size8": true,
+  "blocks_distinct": true
+ },
+ "predicted_dp": {
+  "s4": {
+   "gsize_rule": "G = k mod 2",
+   "safe": 12951,
+   "safe_expected": 12951,
+   "terminals": {
+    "4": 10626
+   }
+  },
+  "s5": {
+   "gsize_rule": "G = k mod 2",
+   "safe": 168799,
+   "safe_expected": 168799,
+   "terminals": {
+    "6": 113344
+   }
+  }
+ },
+ "predictions": {
+  "P1_design_parameters": {
+   "lambda": {
+    "1": {
+     "expected_subsets": 24,
+     "lambda": 253,
+     "subsets_covered": 24,
+     "uniform": true
+    },
+    "2": {
+     "expected_subsets": 276,
+     "lambda": 77,
+     "subsets_covered": 276,
+     "uniform": true
+    },
+    "3": {
+     "expected_subsets": 2024,
+     "lambda": 21,
+     "subsets_covered": 2024,
+     "uniform": true
+    },
+    "4": {
+     "expected_subsets": 10626,
+     "lambda": 5,
+     "subsets_covered": 10626,
+     "uniform": true
+    },
+    "5": {
+     "expected_subsets": 42504,
+     "lambda": 1,
+     "subsets_covered": 42504,
+     "uniform": true
+    }
+   },
+   "verdict": "PASS"
+  },
+  "P2_golay_code": {
+   "dim": 12,
+   "dodecads": 2576,
+   "expected_weight_dist": {
+    "0": 1,
+    "8": 759,
+    "12": 2576,
+    "16": 759,
+    "24": 1
+   },
+   "no_weight11": true,
+   "num_words": 4096,
+   "octads_in_code": 759,
+   "verdict": "PASS",
+   "weight_dist": {
+    "0": 1,
+    "8": 759,
+    "12": 2576,
+    "16": 759,
+    "24": 1
+   }
+  },
+  "P3_octad_pair_intersections": {
+   "expected": {
+    "0": 11385,
+    "2": 170016,
+    "4": 106260
+   },
+   "hist": {
+    "0": 11385,
+    "2": 170016,
+    "4": 106260
+   },
+   "verdict": "PASS"
+  },
+  "P4_s4_terminal_family": {
+   "count": 10626,
+   "expected": 10626,
+   "family": "all 4-point subsets (free game)",
+   "mechanism": "lambda_5=1 => every 5-set lies in a unique octad, so the s=4 constraint never binds before size 5",
+   "verdict": "PASS"
+  },
+  "P5_s5_terminal_family": {
+   "expected_coverage_hist": {
+    "1": 340032,
+    "7": 6072
+   },
+   "f5_hist_on_terminals": {
+    "6": 113344
+   },
+   "f5_nonzero_on_in_octad": 0,
+   "family": "6-point subsets contained in no octad",
+   "seven_set_coverage_hist": {
+    "1": 340032,
+    "7": 6072
+   },
+   "seven_sets_uncovered": 0,
+   "six_set_counts": {
+    "containing_octads_hist": {
+     "1": 21252
+    },
+    "expected": {
+     "in_octad": 21252,
+     "non_octad_terminal": 113344
+    },
+    "in_octad": 21252,
+    "non_octad_terminal": 113344
+   },
+   "verdict": "PASS"
+  },
+  "P6_dodecad_containment": {
+   "in_octad_hist": {
+    "16": 21252
+   },
+   "in_octad_uniform16_derived": true,
+   "note": "in-octad 16 is derived (77 - 15*4 - 1); terminal average is 18 by double count but uniformity is a genuine prediction",
+   "terminal_hist": {
+    "18": 113344
+   },
+   "terminal_uniform18_predicted": true,
+   "verdict": "PASS"
+  },
+  "P7_clique_triple_transversal": {
+   "bad_clique_or_partition": 0,
+   "dodecads_not_transversal": 0,
+   "note": "every terminal 6-set T determines 6 octads meeting T in 5 points (pairwise intersection 4), whose remainders C_x=T-less triples partition the 18 complement points; every dodecad containing T picks exactly one point of each C_x",
+   "terminals_checked": 113344,
+   "verdict": "PASS"
+  },
+  "P8_mult6_layer_uniformity": {
+   "per_layer": {
+    "0": {
+     "expected_uniform": 113344,
+     "hist": {
+      "113344": 1
+     },
+     "positions": 1,
+     "uniform": true
+    },
+    "1": {
+     "expected_uniform": 28336,
+     "hist": {
+      "28336": 24
+     },
+     "positions": 24,
+     "uniform": true
+    },
+    "2": {
+     "expected_uniform": 6160,
+     "hist": {
+      "6160": 276
+     },
+     "positions": 276,
+     "uniform": true
+    },
+    "3": {
+     "expected_uniform": 1120,
+     "hist": {
+      "1120": 2024
+     },
+     "positions": 2024,
+     "uniform": true
+    },
+    "4": {
+     "expected_uniform": 160,
+     "hist": {
+      "160": 10626
+     },
+     "positions": 10626,
+     "uniform": true
+    },
+    "5": {
+     "expected_uniform": 16,
+     "hist": {
+      "16": 42504
+     },
+     "positions": 42504,
+     "uniform": true
+    }
+   },
+   "verdict": "PASS"
+  },
+  "P9_parity": {
+   "grundy_values_subset_of": [
+    0,
+    1
+   ],
+   "s4": {
+    "G_root": 0,
+    "misere_root": "first player wins",
+    "rule": "G = (4 - |S|) mod 2 = |S| mod 2",
+    "terminal_size": 4
+   },
+   "s5": {
+    "G_root": 0,
+    "misere_root": "first player wins",
+    "rule": "G = (6 - |S|) mod 2 = |S| mod 2",
+    "terminal_size": 6
+   },
+   "verdict": "PASS"
+  }
+ },
+ "published_reference": {
+  "s4": {
+   "maximal": {
+    "4": 10626
+   },
+   "safe": 12951
+  },
+  "s5": {
+   "maximal": {
+    "6": 113344
+   },
+   "safe": 168799
+  },
+  "source": "K1343 (witt-s-spectrum-20261125 spectrum.json)"
+ }
+}
