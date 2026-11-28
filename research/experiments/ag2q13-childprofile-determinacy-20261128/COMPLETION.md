@@ -65,3 +65,38 @@ S2・全closure class は全時点 UNKNOWN・verdict 不消費 (本成果は boo
   verify_addendum.py の初稿に手計算由来の誤定数 (110,457) を書き込んだが、
   実行の fail-closed で即検出し scratch 実測値に修正してから出版した
   (短縮shaや手計算でなく実測を登録する既知教訓の再確認)。
+
+## 第2環境による縮退witness独立検証 (同日)
+
+- 自作C実装 `scripts/witverify_independent.c` (zig cc 0.13.0 pin) が
+  `out/deg13.json` の縮退witness全33件 (k衝突2群の4 witness 含む) を検証:
+  F={0,1,13}⊆S・|S|=k・cap・G・nc・縮退性 (全子同一profile)・
+  profile vector が出版 `profile_vectors` と完全一致・M bitmask・
+  単一Mパリティ則 G=(t−k) mod 2 — **33/33 PASS** (checker exit=0, bad=0)。
+  出力: `out/witverify_independent.log`。
+- profile は2つの独立方法で一致: (a) 割り算漸化式
+  Σ_p profile(S+p)[t] = (t−k)·profile(S)[t] (fail-closed 整除検査,
+  divViol=0, profile呼び出し4,129・状態1,463), (b) 子0の順序自由
+  全列挙 + mask重複排除による真極大の直接計数 — 33/33 agree。
+- K3崩壊の4 witness (6|2|8 G0 / 6|2|9 G1 / 6|4|8 G0 / 6|4|9 G1) は
+  子profile多重集合 {10:1}² と {10:1}⁴ の (k=8, k=9) 横断同一性と
+  G の k パリティ分岐 (M={10}, G=(10−k) mod 2) を直接確認。
+  5126/2/904,344 の機構は witness level で正当。
+- 開示: 並走の別計算環境 (C実装) による全錐計算は出版 cq13.json と
+  cone_size・signature_g 93/33/1,589,600・maximal_counts・I=5134・
+  K4=4908・較正 q=5..11 全項目で一致したが、K3 のみ 5128/0 を返した。
+  本検証により出版値 5126/2/904,344 が正しいと確定した
+  (当該実装の K3 キー構成の誤り: cross-kM 衝突群を分離できていなかった)。
+  出版結果への影響なし。
+- 教訓 (第2環境):
+  1. 汎用ハッシュ (22bit mask) をサイズ違い (21bit) の重複排除表に
+     流用すると h が表を超え領域外アクセス→ヒープ破壊
+     (dedup計数デバッグprintf出力で特定、表を22bitに揃えて修復)。
+  2. 「追加順制限付き」極大列挙は last 以上の候補がない局所終端を
+     真の極大と誤計数する。真の極大は addable 空で再判定するか、
+     順序自由列挙 + mask 重複排除を使う。
+  3. コマンド引数内のカンマは区切り文字と衝突する
+     (profile "9:6,10:17,12:1" が切れる; '+' 区切りに変更)。
+- verdict: 標準 11×11 空盤・19 central-reply roots・二石root {60,27}・
+  第三手 {100,108}・S2・全closure class は全時点 UNKNOWN・verdict 不消費
+  (本成果は bookkeeping のみ)。

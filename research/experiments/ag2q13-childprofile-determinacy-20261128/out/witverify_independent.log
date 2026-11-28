@@ -1,0 +1,40 @@
+# witverify_independent.log — K1407/addendum 縮退witness 33件の独立検証 (第2環境・自作実装 witverify_independent.c)
+# run: ./witverify <name,k,nc,g,hex,prof> x33  (args: deg13.json の全 degenerate_children_profile witness + profile_vectors)
+# checker exit=0 (bad=0), 33/33 PASS: F⊆S, k/G/nc一致, cap, degen(全子同一profile), profile一致(出版vector),
+# M bitmask, 単一Mパリティ則 G=(t-k) mod 2, 割り算漸化式 divViol=0, 子0の二独立方法一致 (漸化式 vs 順序自由全列挙+mask重複排除)
+
+6|2|9: k=9 G=1 nc=2 degen=1 prof_match=YES brute0(nodes=1,agree=1,brute={10:1},rec={10:1}) M={10} parity(10-k)mod2=1 OK [profstates=2]
+6|4|8: k=8 G=0 nc=4 degen=1 prof_match=YES brute0(nodes=2,agree=1,brute={10:1},rec={10:1}) M={10} parity(10-k)mod2=0 OK [profstates=8]
+6|4|9: k=9 G=1 nc=4 degen=1 prof_match=YES brute0(nodes=1,agree=1,brute={10:1},rec={10:1}) M={10} parity(10-k)mod2=1 OK [profstates=4]
+6|3|9: k=9 G=1 nc=3 degen=1 prof_match=YES brute0(nodes=1,agree=1,brute={10:1},rec={10:1}) M={10} parity(10-k)mod2=1 OK [profstates=3]
+7|4|8: k=8 G=1 nc=4 degen=1 prof_match=YES brute0(nodes=1,agree=1,brute={9:1},rec={9:1}) M={9} parity(9-k)mod2=1 OK [profstates=4]
+7|3|8: k=8 G=1 nc=3 degen=1 prof_match=YES brute0(nodes=1,agree=1,brute={9:1},rec={9:1}) M={9} parity(9-k)mod2=1 OK [profstates=3]
+6|2|8: k=8 G=0 nc=2 degen=1 prof_match=YES brute0(nodes=2,agree=1,brute={10:1},rec={10:1}) M={10} parity(10-k)mod2=0 OK [profstates=4]
+7|5|8: k=8 G=1 nc=5 degen=1 prof_match=YES brute0(nodes=1,agree=1,brute={9:1},rec={9:1}) M={9} parity(9-k)mod2=1 OK [profstates=5]
+7|2|8: k=8 G=1 nc=2 degen=1 prof_match=YES brute0(nodes=1,agree=1,brute={9:1},rec={9:1}) M={9} parity(9-k)mod2=1 OK [profstates=2]
+8|4|8: k=8 G=0 nc=4 degen=1 prof_match=YES brute0(nodes=4,agree=1,brute={10:3},rec={10:3}) M={10} parity(10-k)mod2=0 OK [profstates=16]
+9|6|8: k=8 G=0 nc=6 degen=1 prof_match=YES brute0(nodes=3,agree=1,brute={10:2},rec={10:2}) M={10} parity(10-k)mod2=0 OK [profstates=18]
+9|4|8: k=8 G=0 nc=4 degen=1 prof_match=YES brute0(nodes=3,agree=1,brute={10:2},rec={10:2}) M={10} parity(10-k)mod2=0 OK [profstates=12]
+56|3|8: k=8 G=1 nc=3 degen=1 prof_match=YES brute0(nodes=5,agree=1,brute={11:1},rec={11:1}) M={11} parity(11-k)mod2=1 OK [profstates=12]
+56|2|9: k=9 G=0 nc=2 degen=1 prof_match=YES brute0(nodes=2,agree=1,brute={11:1},rec={11:1}) M={11} parity(11-k)mod2=0 OK [profstates=2]
+9|3|8: k=8 G=0 nc=3 degen=1 prof_match=YES brute0(nodes=3,agree=1,brute={10:2},rec={10:2}) M={10} parity(10-k)mod2=0 OK [profstates=9]
+6|6|8: k=8 G=0 nc=6 degen=1 prof_match=YES brute0(nodes=2,agree=1,brute={10:1},rec={10:1}) M={10} parity(10-k)mod2=0 OK [profstates=12]
+128|4|8: k=8 G=0 nc=4 degen=1 prof_match=YES brute0(nodes=16,agree=1,brute={12:1},rec={12:1}) M={12} parity(12-k)mod2=0 OK [profstates=32]
+128|3|9: k=9 G=1 nc=3 degen=1 prof_match=YES brute0(nodes=5,agree=1,brute={12:1},rec={12:1}) M={12} parity(12-k)mod2=1 OK [profstates=3]
+128|2|10: k=10 G=0 nc=2 degen=1 prof_match=YES brute0(nodes=2,agree=1,brute={12:1},rec={12:1}) M={12} parity(12-k)mod2=0 OK [profstates=2]
+6|8|8: k=8 G=0 nc=8 degen=1 prof_match=YES brute0(nodes=2,agree=1,brute={10:1},rec={10:1}) M={10} parity(10-k)mod2=0 OK [profstates=16]
+7|6|8: k=8 G=1 nc=6 degen=1 prof_match=YES brute0(nodes=1,agree=1,brute={9:1},rec={9:1}) M={9} parity(9-k)mod2=1 OK [profstates=6]
+128|8|8: k=8 G=0 nc=8 degen=1 prof_match=YES brute0(nodes=16,agree=1,brute={12:1},rec={12:1}) M={12} parity(12-k)mod2=0 OK [profstates=64]
+128|6|9: k=9 G=1 nc=6 degen=1 prof_match=YES brute0(nodes=5,agree=1,brute={12:1},rec={12:1}) M={12} parity(12-k)mod2=1 OK [profstates=24]
+596|5|9: k=9 G=1 nc=5 degen=1 prof_match=YES brute0(nodes=65,agree=1,brute={14:1},rec={14:1}) M={14} parity(14-k)mod2=1 OK [profstates=80]
+596|4|10: k=10 G=0 nc=4 degen=1 prof_match=YES brute0(nodes=16,agree=1,brute={14:1},rec={14:1}) M={14} parity(14-k)mod2=0 OK [profstates=4]
+596|3|11: k=11 G=1 nc=3 degen=1 prof_match=YES brute0(nodes=5,agree=1,brute={14:1},rec={14:1}) M={14} parity(14-k)mod2=1 OK [profstates=3]
+596|2|12: k=12 G=0 nc=2 degen=1 prof_match=YES brute0(nodes=2,agree=1,brute={14:1},rec={14:1}) M={14} parity(14-k)mod2=0 OK [profstates=2]
+596|6|8: k=8 G=0 nc=6 degen=1 prof_match=YES brute0(nodes=326,agree=1,brute={14:1},rec={14:1}) M={14} parity(14-k)mod2=0 OK [profstates=180]
+1678|4|9: k=9 G=0 nc=4 degen=1 prof_match=YES brute0(nodes=16,agree=1,brute={13:1},rec={13:1}) M={13} parity(13-k)mod2=0 OK [profstates=32]
+1678|3|10: k=10 G=1 nc=3 degen=1 prof_match=YES brute0(nodes=5,agree=1,brute={13:1},rec={13:1}) M={13} parity(13-k)mod2=1 OK [profstates=3]
+1678|2|11: k=11 G=0 nc=2 degen=1 prof_match=YES brute0(nodes=2,agree=1,brute={13:1},rec={13:1}) M={13} parity(13-k)mod2=0 OK [profstates=2]
+1678|5|8: k=8 G=1 nc=5 degen=1 prof_match=YES brute0(nodes=65,agree=1,brute={13:1},rec={13:1}) M={13} parity(13-k)mod2=1 OK [profstates=68]
+263|36|6: k=6 G=0 nc=36 degen=1 prof_match=YES brute0(nodes=512,agree=1,brute={9:6+10:17+12:1},rec={9:6+10:17+12:1}) M={9,10,12} M-multi(no parity rule) [profstates=3492]
+
+profileCalls=4129 divViol=0 profstates=1463 bad=0
