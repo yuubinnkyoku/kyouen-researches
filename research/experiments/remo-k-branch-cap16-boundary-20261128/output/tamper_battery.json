@@ -1,0 +1,105 @@
+{
+ "all_caught": true,
+ "battery": "tamper_battery_cap16",
+ "control": "primary run of the untampered verifier in the real experiment dir (AUDIT PASSED, committed audit JSON)",
+ "date": "2026-11-29",
+ "results": [
+  {
+   "case": "verifier_sha256",
+   "sha256": "07a0b5a42ddcc0498d674191f8c5577fab49c26b5185a61048fc9273e9946b84"
+  },
+  {
+   "case": "T1 committed_records_part_byte_flip",
+   "caught": true,
+   "exit_code": 1,
+   "how": "system-exit",
+   "ng_checks": [],
+   "stderr_tail": [
+    "pinned sha256 mismatch: C:\\Users\\yuubi\\AppData\\Local\\Temp\\cap16-tamper-t1\\remo-k-branch-cap16-boundary-20261128\\scripts\\..\\output\\js_cap16_r3.packed.jsonl.part3of6"
+   ]
+  },
+  {
+   "case": "T2 record_states_tamper_with_repin",
+   "caught": true,
+   "exit_code": 1,
+   "how": "audit-failed",
+   "ng_checks": [
+    "cap15_census_reproduced_in_d16",
+    "census_totals",
+    "k0883_cross_records",
+    "k0886_cross_records"
+   ],
+   "stderr_tail": []
+  },
+  {
+   "case": "T3 record_order_swap_with_repin",
+   "caught": true,
+   "exit_code": 1,
+   "how": "audit-failed",
+   "ng_checks": [
+    "FL_lemma_cap16",
+    "branch_size_stats",
+    "cap15_census_reproduced_in_d16",
+    "census_totals",
+    "committed_records_format",
+    "k0886_audit_partition",
+    "k0886_cross_records",
+    "mixed_keys_are_exactly_theorem_H15_110"
+   ],
+   "stderr_tail": []
+  },
+  {
+   "case": "T4 verifier_constant_tamper",
+   "caught": true,
+   "exit_code": 1,
+   "how": "audit-failed",
+   "ng_checks": [
+    "committed_packed_sha256",
+    "enumeration_cap16"
+   ],
+   "stderr_tail": []
+  },
+  {
+   "case": "T5 verifier_cross_pin_tamper",
+   "caught": true,
+   "exit_code": 1,
+   "how": "audit-failed",
+   "ng_checks": [
+    "k0886_cross_records"
+   ],
+   "stderr_tail": []
+  },
+  {
+   "case": "T6 verifier_logic_tamper",
+   "caught": true,
+   "exit_code": 1,
+   "how": "audit-failed",
+   "ng_checks": [
+    "census_totals"
+   ],
+   "stderr_tail": []
+  },
+  {
+   "case": "T7 cross_artifact_cap15_part_flip",
+   "caught": true,
+   "exit_code": 1,
+   "how": "system-exit",
+   "ng_checks": [],
+   "stderr_tail": [
+    "pinned sha256 mismatch: C:\\Users\\yuubi\\AppData\\Local\\Temp\\cap16-tamper-t7\\remo-k-branch-cap16-boundary-20261128\\scripts\\..\\..\\remo-k-branch-cap15-boundary-20261116\\output\\js_cap15_r3.packed.jsonl.part1of3"
+   ]
+  },
+  {
+   "case": "T8 cross_artifact_cap15_audit_tamper",
+   "caught": true,
+   "exit_code": 1,
+   "how": "system-exit",
+   "ng_checks": [],
+   "stderr_tail": [
+    "pinned sha256 mismatch: C:\\Users\\yuubi\\AppData\\Local\\Temp\\cap16-tamper-t8\\remo-k-branch-cap16-boundary-20261128\\scripts\\..\\..\\remo-k-branch-cap15-boundary-20261116\\output\\remo_k_branch_cap15_boundary_audit.json"
+   ]
+  }
+ ],
+ "verifier": "research/experiments/remo-k-branch-cap16-boundary-20261128/scripts/verify_remo_k_branch_cap16_boundary.py",
+ "verifier_sha256": "07a0b5a42ddcc0498d674191f8c5577fab49c26b5185a61048fc9273e9946b84"
+}
