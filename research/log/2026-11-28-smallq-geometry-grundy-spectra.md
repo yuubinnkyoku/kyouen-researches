@@ -80,3 +80,17 @@
   長期レーン候補。
 - 幾何盤Grundyシリーズの残り: PG(2,7) s=3 の AG(2,7) s=3 隣接盤 (K1368
   レジュームに記載済み・長期レーン)。
+
+## addendum: AG(2,5) s=2 の G=2 4-キャップ特徴付け 完了 (同日)
+
+宣言 `225c2396` (publish-then-execute) → fresh 実行・出版。K1386 の次の課題を解決:
+
+- 全 6,500 個の 4-キャップの三分類: **both (極大5-キャップ拡大 ∧ 6-キャップ
+  拡大) = 3,000・6only = 3,500・max5only/neither = 0**。事前登録値と
+  fresh 実行が完全一致 (mismatches 0/6,500)。
+- **G=2 ⟺ both** (K1336 機構「子に G0/G1 混在」の全数確認)。
+  **AG(2,5) の全 4-キャップは 6-キャップへ拡大可能**・6only は G=0。
+- 6-キャップ全て極大・非極大5-キャップは全て 6-キャップへ拡大可能
+  (K1386 sizeGTable と整合)。
+- files: scripts/characterize_g2.py・out/characterize_g2.txt・K1386 更新。
+- 11×11 は UNKNOWN のまま・verdict 不消費。

@@ -47,6 +47,10 @@ artifacts:
   role: solver
 - path: research/experiments/smallq-geometry-grundy-spectra-20261128/scripts/cross_check.py
   role: verifier
+- path: research/experiments/smallq-geometry-grundy-spectra-20261128/scripts/characterize_g2.py
+  role: solver
+- path: research/experiments/smallq-geometry-grundy-spectra-20261128/out/characterize_g2.txt
+  role: data
 scope: 6盤 (n≤25点) の全安全局面の完全列挙DP。有限全数。一般qへの外挿なし。
 evidence: publish-then-execute (宣言 b58aaa99・HEAD pin 84006a12・宣言前scratch開示・
   事前登録値と fresh 再実行が byte-identical)。3独立実装 (Node フルDP・
@@ -96,11 +100,24 @@ evidence: publish-then-execute (宣言 b58aaa99・HEAD pin 84006a12・宣言前s
 一様奇 (PG(2,4) s=3 7,9) の5盤は G∈{0,1}。混在盤 AG(2,5) s=2 (5,6) は
 maxG=2。予測どおり (宣言で事前登録)。
 
+## AG(2,5) s=2 の G=2 特徴付け (addendum・2026-11-28)
+
+宣言 `225c2396` (publish-then-execute・事前登録値と fresh 実行完全一致)。
+全 6,500 個の 4-キャップ C について (characterize_g2.py・全数):
+
+- **AG(2,5) の全 4-キャップは 6-キャップへ拡大可能** (max5only=neither=0)。
+- **三分類: both (極大5-キャップ拡大 ∧ 6-キャップ拡大) = 3,000・
+  6only = 3,500。**
+- **G(C)=2 ⟺ both** (DP ground truth と 6,500/6,500 一致・不一致 0)。
+  both は「子に G=0 (極大5-キャップ) と G=1 (非極大5-キャップ) が混在」
+  そのもの (K1336 機構の全数確認)。
+- 6only の 4-キャップは子がすべて非極大 (G=1) なので **G=0**。
+- 6-キャップは全て極大・非極大 5-キャップは全て 6-キャップへ拡大可能
+  (サイズ別表 size5 {G0:600, G1:6000} と整合)。
+
 ## 限界
 
 - 6盤の有限全数のみ。PG(2,5) s=4 (31点) や PG(2,5) s=2 などは本項の対象外
   (2^31 スケール・長期レーン)。
-- AG(2,5) s=2 の G=2 位置の幾何学的特徴付け (どの 4-キャップが 3000/6500 か)
-  は本項では計数のみ (K1336 機構との詳細照合は次の課題)。
 - 標準11×11空盤・19 central-reply roots・二石root {60,27}・第三手 {100,108}・
   S2・全closure class は全時点 UNKNOWN・verdict 不消費 (bookkeeping のみ)。
