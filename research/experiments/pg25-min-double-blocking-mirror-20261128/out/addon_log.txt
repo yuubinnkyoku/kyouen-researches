@@ -1,0 +1,6 @@
+GF(4) plane: 21 points, 21 lines (assert 21/21)
+PASS A1 q=4: all 1120 triangle unions are distinct minDB of size 3q=12
+PASS A2 PGL(3,4) order = 60,480 (fail-closed)
+PASS A3 triangle-union stabilizer = 54 (S3 x diagonal (q-1)^2=9), orbit = 60,480/54 = 1,120 = the published 1,120 orbit of 12-point minDBs (K1372)
+GF(9) plane: 91 points, 91 lines (assert 91/91)
+PASS B1 q=9: 200 sampled conics: exterior sets (45 pts) are 2-blocking, NOT minimal (all 45 removals keep blocking, no 2-point line); line profile tangent 9 / secant 4 / exterior-line 5; line types 10/45/36

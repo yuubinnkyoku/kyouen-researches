@@ -45,9 +45,20 @@ PG(2,5) (t=2, s=4) では、minDB は size 15: 595,975 / 16: 604,500 / 17: 372,0
    q=5 は3,100 conic 全数で、q=3 は234 conic 全数で、q=7 は200 conic サンプルで
    機械確認 (線型プロファイル 5/2/3 (q=5)・7/3/4 (q=7) も一致)。
 
-## 検証 (out/verify_log.txt・ALL PASS)
+## アドオン (同日・GF(4)/(2,9) 拡張・out/addon_log.txt ALL PASS)
 
-- G0: PGL(3,5) 位数 372,000 (fail-closed assert)。
+- **q=4 (偶数・GF(4) t²+t+1)**: 三角形定理を全数確認 — 1,120個 (個数式 C(21,3)−21·C(5,3)
+  = 1,120) すべて size 12 の minDB。PGL(3,4) 60,480 全群で三角形和集合の安定化群は
+  54 (= S3 × 対角 (q−1)² = 6·9)・軌道 60,480/54 = 1,120 = **K1372 の出版 1,120軌道
+  (12点minDB 3軌道のひとつ) と一致**。三角形定理は偶数qでも成立 (証明は奇偶不問)。
+- **q=9 (GF(9) t²+1)**: conic exterior の三段階の q≥7 側を機械確認 — 200サンプル
+  conic: 線型 10/45/36・exterior 45点・tangent 9 / secant 4 / exterior線 5 の
+  exterior 点数・すべて2重ブロッキングかつ非極小 (全45点の除去でブロッキング維持・
+  2点直線なし)。証明の預言どおり。
+- 決定性: addon 2走 byte-identical (`out/addon-results.json` sha256 `5b7073cb...`・
+  `out/addon_log.txt` sha256 `4630ae90...`)。
+
+## 検証 (out/verify_log.txt・ALL PASS)- G0: PGL(3,5) 位数 372,000 (fail-closed assert)。
 - V1: 出版 orbits25s4.json の 13 rep と line_hist・popcount・safe・極大・安定化群位数・
   軌道サイズが全一致 (較正)。
 - V2: 13 rep の補集合がすべて2重ブロッキングかつ極小 (各点除去全数)。
@@ -69,7 +80,7 @@ PG(2,5) (t=2, s=4) では、minDB は size 15: 595,975 / 16: 604,500 / 17: 372,0
 
 ## ファイル
 
-- `scripts/verify.js`: 全検証 (Node.js・単一実装・GF(p) 直接構成)。
+- `scripts/verify.js`, `scripts/addon.js`: 全検証 (Node.js・単一実装・GF 直接構成)。
 - `scripts/orbits25s4.json`: 出版13 rep (入力pin・census kit と同一bytes)。
 - `out/results.json`, `out/verify_log.txt`: 出力。
 - `MANIFEST-sha256.txt`: sha256 署名。
