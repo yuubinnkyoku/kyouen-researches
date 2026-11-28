@@ -38,3 +38,25 @@
 
 multiplayer REMO 有限センサス。標準 11×11 空盤・全 closure class は
 全時点 UNKNOWN・verdict 不消費・順位決定性は扱わない・r≥4 は対象外。
+
+## 実行結果（2026-11-29、sweep 段階）
+
+- 正準プロファイル列挙: **285,252**（direct_constrained(16)、Burnside
+  fix=(1,624,314, 28,770, 444)、(1,624,314 + 3×28,770 + 2×444)/6 = 285,252
+  と一致）。
+- sweep 2 走（`node mask_engine_fast.js profs16.json 3 out_sweepN.jsonl`）:
+  285,252 レコードずつ、sha256 **`3db0ebb4…`** で **byte-identical PASS**
+  （受入条件 1）。
+- packing: `pack_records_cap16.py` で [i, sv, fl, states] 形式 5,079,025 B、
+  joined sha256 `7fe1ea79…`、**6 部分分割**（各 47,542 レコード・約 800KB、
+  cap15 の 3 部分約 1.07MB の pushable サイズ慣例を踏襲）。
+- 部分列再現（受入条件 2 の予備検証）: `check_subsequence_cap15.py` —
+  K0886 出版 cap15 レコード 189,864 件が cap16 正準列挙の順序保存部分列
+  として全件出現、**(sv, fl, states) 不一致 0**
+  （`output/subsequence_check.json`）。cap15 検証器の direct_constrained(15)
+  を byte-clone から使用。
+- CNF/profs は再生成可能（非出版、size policy）。
+
+残り（wave 5）: キー (sorted sizes, γ) センサス、cap14 レコードの D_14 部分列
+全件再現の形式検証込み実装、fail-closed 検証器の機械変換、tamper 電池、
+K 項目（暫定 K1346 は使用済みのため再採番）。
