@@ -1,0 +1,35 @@
+# n11 k04 941211 15M canonical adoption increment
+#   (n11-k04-941211-15m-adoption-20261128, 2026-11-28) -
+#   fresh 1-row increment: 1 WIN (k04 1152921504624689152:68719476736,
+#   s5 index 941211, serving class 34269).  The canonical head of
+#   record advances from merged-exact-s5-chain-plus-k03-900687-15m
+#   (sha256 251b04c8..., 6,911 rows WIN 229 / LOSS 6,682) by consuming
+#   exactly the 1 published k04 941211 15M WIN row.  Sources of
+#   record (all re-verified live by this maker against published
+#   bytes): the twenty-third remainder k04 reescalation kit (replica
+#   15M cold pair WIN(1) nodes 14,853,857 = 99.0% of budget), the
+#   C++ scrutiny gate kit (GATE-PASS with live runner re-run at the
+#   15M budget, anchors 3/3) and the third-impl corroboration kit
+#   (third_impl.js pin 08ea958f, WIN(1) expansions 9,585,707, nodes
+#   17,423,363 x2 identical; the published k04 ti line lists nodes
+#   before expansions, the maker parses positions 6/7 accordingly).
+# Every adopted key is fresh to BASE 251b04c8... (absent from the
+#   canonical head), quarantine-free and canonical-safe per
+#   s5_evidence_policy; adopted node total 14,853,857
+#   (bookkeeping, never verdicts).
+# NO root verdict is consumed. This adoption resolves one
+#   cost-unknown of the serving class 34269 (unknown_now 5 -> 4
+#   expected, ladder stay expected, NO class exit), so the follow-up
+#   flip-census reaudit measures the k04 owner-class flips
+#   (owner union precheck [32720, 32748, 32861, 34269], INHERITED
+#   from the published twenty-third remainder k04 reescalation
+#   batch-summary - graph-invariant from the frozen graph 54f9c364,
+#   NOT recomputed on this host; the BASE-side census statuses of
+#   the non-serving owners 32720 / 32748 / 32861 are UNKNOWN here
+#   and MUST be measured at the reaudit before the naive flip
+#   prediction is registered; the shared-owner pre-exclusion
+#   caveat applies); nodes are bookkeeping, never verdicts;
+#   the standard 11x11 empty board, every central-reply root, the
+#   two-stone root {60,27} and its remaining third moves
+#   {100,108} stay UNKNOWN.
+s5verdict,1152921504624689152,68719476736,5,1,14853857
