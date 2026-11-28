@@ -83,3 +83,15 @@ q=27 で 13×50,218,623 = 652,842,099 が掃引と一致)。
 標準11×11空盤・19 central-reply roots・二石root {60,27}・第三手 {100,108}・S2・
 全closure class は全時点 **UNKNOWN**・verdict 不消費。本実行は bookkeeping のみで
 11×11 の勝敗は一切進んでいない。
+## 補記 (fetch-back 検証での転写腐敗の検出と修正・同日)
+
+fetch-back 検証 (raw fetch + MANIFEST-sha256/git blob sha 照合) の結果、
+base64 手写し転写で push していた symderiv.py・fields.py・js_cross_check.js の3本に
+文字単位の転写腐敗 (例: Q→q、括弧・空白のズレ) が残っていたことを検出した。
+生テキスト埋め込みで再 push し、さらに末尾改行の欠落を修正、
+最終的に全11ファイル (scripts 6本・out 3ファイル・README・MANIFEST) が
+git blob sha レベルで byte 一致 (MANIFEST-sha256.txt と完全一致) になった点を
+あらためて確認済み。out/ 2ファイル (fresh_run.log・sweep_results.json) も
+末尾改行の過不足を修正して byte 一致。再実行で symderiv.py・fields.py・
+js_cross_check.js すべて正常動作 (E1/E2/E3 出力・field selftest・JS cross-check PASS)。
+教訓: 長いファイルの push は生テキスト埋め込み + fetch-back sha 検証が必須。
