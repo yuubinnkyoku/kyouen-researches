@@ -1,0 +1,27 @@
+== python q5 start 21:27:00
+{"E_kM_sechist": {"classes": 6, "mixed_classes": 0, "mixed_positions": 0}, "F_k_sechist": {"classes": 4, "mixed_classes": 2, "mixed_positions": 46}, "G_kM_sechist_childM": {"classes": 7, "mixed_classes": 0, "mixed_positions": 0}, "H_kM_sechist_profile": {"classes": 7, "mixed_classes": 0, "mixed_positions": 0}, "I_kM_childProfile": {"classes": 7, "mixed_classes": 0, "mixed_positions": 0}, "J_kM_childM_childProfile": {"classes": 7, "mixed_classes": 0, "mixed_positions": 0}, "kM": {"classes": 6, "mixed_classes": 0, "mixed_positions": 0}}
+== python q5 wall 1 s
+== python q7 start 21:27:01
+{"E_kM_sechist": {"classes": 12, "mixed_classes": 0, "mixed_positions": 0}, "F_k_sechist": {"classes": 6, "mixed_classes": 3, "mixed_positions": 940}, "G_kM_sechist_childM": {"classes": 15, "mixed_classes": 0, "mixed_positions": 0}, "H_kM_sechist_profile": {"classes": 15, "mixed_classes": 0, "mixed_positions": 0}, "I_kM_childProfile": {"classes": 15, "mixed_classes": 0, "mixed_positions": 0}, "J_kM_childM_childProfile": {"classes": 15, "mixed_classes": 0, "mixed_positions": 0}, "kM": {"classes": 12, "mixed_classes": 0, "mixed_positions": 0}}
+== python q7 wall 0 s
+== python q9 start 21:27:01
+{"E_kM_sechist": {"classes": 29, "mixed_classes": 1, "mixed_positions": 75}, "F_k_sechist": {"classes": 8, "mixed_classes": 5, "mixed_positions": 21259}, "G_kM_sechist_childM": {"classes": 46, "mixed_classes": 0, "mixed_positions": 0}, "H_kM_sechist_profile": {"classes": 46, "mixed_classes": 0, "mixed_positions": 0}, "I_kM_childProfile": {"classes": 46, "mixed_classes": 0, "mixed_positions": 0}, "J_kM_childM_childProfile": {"classes": 46, "mixed_classes": 0, "mixed_positions": 0}, "kM": {"classes": 29, "mixed_classes": 1, "mixed_positions": 75}}
+== python q9 wall 1 s
+== python q11 start 21:27:02
+{"E_kM_sechist": {"classes": 45, "mixed_classes": 7, "mixed_positions": 38092}, "F_k_sechist": {"classes": 10, "mixed_classes": 7, "mixed_positions": 476573}, "G_kM_sechist_childM": {"classes": 318, "mixed_classes": 1, "mixed_positions": 90}, "H_kM_sechist_profile": {"classes": 387, "mixed_classes": 7, "mixed_positions": 1680}, "I_kM_childProfile": {"classes": 424, "mixed_classes": 0, "mixed_positions": 0}, "J_kM_childM_childProfile": {"classes": 424, "mixed_classes": 0, "mixed_positions": 0}, "kM": {"classes": 45, "mixed_classes": 7, "mixed_positions": 38092}}
+== python q11 wall 48 s
+== node q5 start 21:27:50
+{"q":5,"cone_size":57,"sechist_fn_of_kM":true,"summary":{"kM":[6,0,0],"E_kM_sechist":[6,0,0],"G_kM_sechist_childM":[7,0,0],"H_kM_sechist_profile":[7,0,0],"I_kM_childProfile":[7,0,0],"J_kM_childM_childProfile":[7,0,0]}}
+== node q5 wall 0 s
+== node q7 start 21:27:50
+{"q":7,"cone_size":993,"sechist_fn_of_kM":true,"summary":{"kM":[12,0,0],"E_kM_sechist":[12,0,0],"G_kM_sechist_childM":[15,0,0],"H_kM_sechist_profile":[15,0,0],"I_kM_childProfile":[15,0,0],"J_kM_childM_childProfile":[15,0,0]}}
+== node q7 wall 0 s
+== node q9 start 21:27:50
+{"q":9,"cone_size":21353,"sechist_fn_of_kM":true,"summary":{"kM":[29,1,75],"E_kM_sechist":[29,1,75],"G_kM_sechist_childM":[46,0,0],"H_kM_sechist_profile":[46,0,0],"I_kM_childProfile":[46,0,0],"J_kM_childM_childProfile":[46,0,0]}}
+== node q9 wall 1 s
+== node q11 start 21:27:51
+{"q":11,"cone_size":476720,"sechist_fn_of_kM":true,"summary":{"kM":[45,7,38092],"E_kM_sechist":[45,7,38092],"G_kM_sechist_childM":[318,1,90],"H_kM_sechist_profile":[387,7,1680],"I_kM_childProfile":[424,0,0],"J_kM_childM_childProfile":[424,0,0]}}
+== node q11 wall 81 s
+== obstacle q11 start 21:29:12
+{"child_profiles_total": 147, "counts": {"1": 90, "2": 270}, "separating": 124}
+== obstacle wall 11 s

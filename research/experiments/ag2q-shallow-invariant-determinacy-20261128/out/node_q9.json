@@ -1,0 +1,107 @@
+{
+ "impl": "node-shallow2",
+ "q": 9,
+ "F": [
+  0,
+  1,
+  9
+ ],
+ "cone_size": 21353,
+ "lines": 90,
+ "submask_work": 605440,
+ "maximal_counts": {
+  "6": 92,
+  "7": 1050,
+  "8": 1659,
+  "9": 7,
+  "10": 36
+ },
+ "max_g": 3,
+ "results": {
+  "kM": {
+   "classes": 29,
+   "mixed_classes": 1,
+   "mixed_positions": 75,
+   "mixed_detail": {
+    "5|7.8.9": {
+     "1": 15,
+     "3": 60
+    }
+   }
+  },
+  "E_kM_sechist": {
+   "classes": 29,
+   "mixed_classes": 1,
+   "mixed_positions": 75,
+   "mixed_detail": {
+    "5|7.8.9|1:30.2:10": {
+     "1": 15,
+     "3": 60
+    }
+   }
+  },
+  "F_k_sechist": {
+   "classes": 8,
+   "mixed_classes": 5,
+   "mixed_positions": 21259,
+   "mixed_detail": {
+    "5|1:30.2:10": {
+     "1": 1011,
+     "3": 60
+    },
+    "6|1:30.2:15": {
+     "0": 3142,
+     "1": 20,
+     "2": 3600
+    },
+    "7|1:28.2:21": {
+     "0": 1155,
+     "1": 9555
+    },
+    "8|1:24.2:28": {
+     "0": 2415,
+     "1": 42
+    },
+    "9|1:18.2:36": {
+     "0": 7,
+     "1": 252
+    }
+   }
+  },
+  "G_kM_sechist_childM": {
+   "classes": 46,
+   "mixed_classes": 0,
+   "mixed_positions": 0,
+   "mixed_detail": {}
+  },
+  "H_kM_sechist_profile": {
+   "classes": 46,
+   "mixed_classes": 0,
+   "mixed_positions": 0,
+   "mixed_detail": {}
+  },
+  "I_kM_childProfile": {
+   "classes": 46,
+   "mixed_classes": 0,
+   "mixed_positions": 0,
+   "mixed_detail": {}
+  },
+  "J_kM_childM_childProfile": {
+   "classes": 46,
+   "mixed_classes": 0,
+   "mixed_positions": 0,
+   "mixed_detail": {}
+  }
+ },
+ "sechist_fn_of_kM": true,
+ "mechanism_E_mixed": {
+  "5|7.8.9|1:30.2:10": {
+   "1": {
+    "0,0,0,0,0,0,0,0,2,2,2,2,2,2,2,2,2,2,2,2": 15
+   },
+   "3": {
+    "0,0,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2": 60
+   }
+  }
+ }
+}

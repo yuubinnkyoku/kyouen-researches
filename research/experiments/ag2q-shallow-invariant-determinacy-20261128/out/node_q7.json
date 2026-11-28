@@ -1,0 +1,77 @@
+{
+ "impl": "node-shallow2",
+ "q": 7,
+ "F": [
+  0,
+  1,
+  7
+ ],
+ "cone_size": 993,
+ "lines": 56,
+ "submask_work": 27136,
+ "maximal_counts": {
+  "6": 330,
+  "7": 5,
+  "8": 21
+ },
+ "max_g": 2,
+ "results": {
+  "kM": {
+   "classes": 12,
+   "mixed_classes": 0,
+   "mixed_positions": 0,
+   "mixed_detail": {}
+  },
+  "E_kM_sechist": {
+   "classes": 12,
+   "mixed_classes": 0,
+   "mixed_positions": 0,
+   "mixed_detail": {}
+  },
+  "F_k_sechist": {
+   "classes": 6,
+   "mixed_classes": 3,
+   "mixed_positions": 940,
+   "mixed_detail": {
+    "5|1:20.2:10": {
+     "1": 240,
+     "2": 30
+    },
+    "6|1:18.2:15": {
+     "0": 540,
+     "1": 20
+    },
+    "7|1:14.2:21": {
+     "0": 5,
+     "1": 105
+    }
+   }
+  },
+  "G_kM_sechist_childM": {
+   "classes": 15,
+   "mixed_classes": 0,
+   "mixed_positions": 0,
+   "mixed_detail": {}
+  },
+  "H_kM_sechist_profile": {
+   "classes": 15,
+   "mixed_classes": 0,
+   "mixed_positions": 0,
+   "mixed_detail": {}
+  },
+  "I_kM_childProfile": {
+   "classes": 15,
+   "mixed_classes": 0,
+   "mixed_positions": 0,
+   "mixed_detail": {}
+  },
+  "J_kM_childM_childProfile": {
+   "classes": 15,
+   "mixed_classes": 0,
+   "mixed_positions": 0,
+   "mixed_detail": {}
+  }
+ },
+ "sechist_fn_of_kM": true,
+ "mechanism_E_mixed": {}
+}
