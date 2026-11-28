@@ -1,6 +1,6 @@
 ---
 id: K1383
-title: AG(2,3) (=Hesse配置 9₄12₃) の PG(2,q) 埋め込み: q≤13 全数・計数公式・q ≢ 2 mod 3 予想 (q=5,8,11 非存在)
+title: AG(2,3) (=Hesse配置 9₄12₃) の PG(2,q) 埋め込み: 一般q計数公式の全称証明 (総数 = m·|PGL(3,q)|/432・存在 ⟺ q ≢ 2 mod 3)
 kind: proposition
 status: proved
 topics: [steiner-triple-system, ag23-embedding, hesse-configuration, finite-geometry, general-q]
@@ -27,12 +27,24 @@ artifacts:
   role: data
 - path: research/experiments/ag23-hesse-independent-verification-20261128/scripts/ag23_independent_verification.js
   role: solver
-scope: q ≤ 13 の8素体冪は有限全数 (機械)。一般qの存在条件 (⟺ q ≢ 2 mod 3) は文献定理+相関移行で解決
-  (2026-11-28 追記・下記文献照合)。計数公式の一般q拡張と退化解ゼロの一般q証明は予想のまま。
-evidence: 宣言 (99c706f3・publish-then-execute・宣言前scratch開示) 後の fresh 機械検証
-  (native Node・exit 0・design検査 fail-closed・q=4 で K1382 出版値 280 と較正一致)。
-  一般q予想は m(q) の一様性 (全 (c,g) 対がちょうど m 個) と GF(q) の1の原始3乗根との
-  整合に基づく heuristic であり、全称証明ではない。
+- path: research/experiments/hesse-embedding-q-mod3-theorem-20261128/README.md
+  role: document
+- path: research/experiments/hesse-embedding-q-mod3-theorem-20261128/out/verification_theorem.json
+  role: data
+- path: research/experiments/hesse-embedding-q-mod3-theorem-20261128/out/sweep_results.json
+  role: data
+- path: research/experiments/hesse-embedding-q-mod3-theorem-20261128/scripts/verify_theorem.py
+  role: solver
+- path: research/experiments/hesse-embedding-q-mod3-theorem-20261128/scripts/sweep.py
+  role: solver
+scope: 一般q (q = p^k ≥ 3) の計数公式・一様性・退化解ゼロ・char 3 分類まで全称証明
+  (2026-11-28・Hesse埋め込み定理)。q ≤ 32 の15素体冪は掃引で直接検証。
+  存在条件は文献定理 (L-B&W 2019) とも独立な自己完結証明。
+evidence: 3段階の独立した機械検証: (1) 元掃引 (宣言 99c706f3・fresh Node)、
+  (2) 独立検証レーン (方法A 部分集合列挙 + 方法B 独立コード路)、
+  (3) Hesse埋め込み定理 (宣言 a6e8dc77・publish-then-execute・fresh Python/JS):
+  E1/E2/E3 の ℤ 上因数分解の記号恒等式 (V1a/V1b)・72行列式の norm-1 単元分解 (V3/V4)
+  による退化解ゼロの全称証明・15 field 掃引 (V6 は q≤169 の式照合)・JS 独立実装。
 ---
 
 # AG(2,3) (Hesse配置) の PG(2,q) 埋め込み
@@ -43,67 +55,76 @@ S ⊆ PG(2,q) が AG(2,3) 埋め込みであるとは、9点からなり、12本
 ちょうど3点をもち、それら12 triple が S の点対をちょうど1回覆う (STS(9)) こと。
 全直線が S を {0,1,3} 点で刺す (非退化・K1382 型IIIの性質)。
 
-## 主結果 (q ≤ 13・有限全数)
+## 定理 (Hesse埋め込み定理・2026-11-28・全称証明)
 
-| q | 総数 | 備考 |
-|---|---|---|
-| 3 | 13 | m=1 |
-| 4 | 280 | K1382 型III軌道と較正一致・m=2 |
-| 5 | 0 | 非存在 |
-| 7 | 26,068 | m=2 |
-| 8 | 0 | 非存在 |
-| 9 | 98,280 | m=1 |
-| 11 | 0 | 非存在 |
-| 13 | 3,752,476 | m=2 |
+**PG(2,q) (q = p^k ≥ 3) への AG(2,3) 埋め込みの総数は m(q)·|PGL(3,q)|/432。**
+m(q) = 2 (q ≡ 1 mod 3), 1 (q ≡ 0 mod 3), 0 (q ≡ 2 mod 3)。
 
-計数公式 (機械検証): **総数 = m(q)·(q−1)²·q²·(q²+q+1)·(q²+q)/432**、
-m(q) = 2 (q ≡ 1 mod 3)・1 (q ≡ 0 mod 3)・非存在 (q ≡ 2 mod 3)。
+さらに:
+1. **一様性**: 錨 (A,B,D)=(e1,e2,e3) 固定のもと、c ∈ line(A,B)∖{A,B} と
+   g ∈ line(A,D)∖{A,D} の任意の組 (γ,δ) に対し、有効な第4点はちょうど m(q) 個。
+   退化解 (3条件成立だが非退化検査に落ちる解) は全 q で恒等的に 0 (全称証明)。
+2. **char 3 分類**: q = 3^k では、埋め込み9点+12直線に ℓ∞ 上の相異なる共点
+   X_0..X_3 (4並行クラスの共点) を足した13点13直線はちょうど PG(2,3) 部分平面で、
+   **全埋め込み = 全 PG(2,3) 部分平面のアフィン部分**。総数 = 13·#subplanes
+   (q=9: 13×7,560 = 98,280 ✓、q=27: 13×50,218,623 = 652,842,099 ✓)。
+3. **存在条件 ⟺ q ≢ 2 mod 3** は従 (文献 L-B&W 2019 による定理化と独立)。
 
-一様性 (機械検証): 錨 (A,B,D)=(e1,e2,e3) を固定したとき、c ∈ line(A,B)∖{A,B}・
-g ∈ line(A,D)∖{A,D} の各 (q−1)² 組に対し、有効な e ∈ line(c,g) は**ちょうど m(q) 個**で
-ある (q=5,8,11 では0個)。導出 (f = line(B,g)∩line(D,e) 等の決定的交点) の後の
-非退化検査に落ちる解 (退化解) は全 q で 0。
+証明の骨格 (詳細は実験キット README): 錨付きパラメータ化
+a=(1,0,0), b=(0,1,0), d=(0,0,1), c=(1,γ,0), g=(1,0,δ), e=(1+t,γ,tδ),
+f,h,i は決定的交点、の残る3条件の行列式が ℤ 上で
+**E1 = γδ²(t²+t+1), E2 = −γδ(t²+t+1), E3 = γδ(t²+t+1)** に因数分解され、
+t²+t+1=0 上で残る72個のtriple行列式がすべて γ^iδ^j×(norm-1 単元 {±1,±t,±(1+t)})
+となり任意標性で非零、36対の cross 条件も同様。char ≠ 3 では t²+t+1=0 が根をもつ ⟺
+3 | (q−1)、char 3 では t=1 が一意、q ≡ 2 mod 3 では根なし (非存在)。
+計数は AGL(2,3) の sharply transitive 性 (432 = 9·8·6) で仕上げる。
 
-計数の導
-出: 錨付き解数 × N(N−1)(N−q−1)/432。AGL(2,3) は AG(2,3) の非共点順序3点対上で
-sharply transitive (|AGL(2,3)| = 432 = 9·8·6) なので、各埋め込みは PG 非共点順序3点対を
-ちょうど432個もつ (追加共線は「単一PG直線が S の4点を含む」形のみで、これは型検査で排除)。
+## 有限掃引 (q ≤ 32・15素体冪)
 
-## 一般q予想 (全称主張ではない)
+| q | 総数 | m | 備考 |
+|---|---|---|---|
+| 3 | 13 | 1 | 全埋め込み = 13直線の補集合 |
+| 4 | 280 | 2 | K1382 型III軌道と較正一致 |
+| 5 | 0 | 0 | 非存在 (定理どおり) |
+| 7 | 26,068 | 2 | |
+| 8 | 0 | 0 | 非存在 |
+| 9 | 98,280 | 1 | 13×#subplanes(7,560) |
+| 11 | 0 | 0 | 非存在 |
+| 13 | 3,752,476 | 2 | |
+| 16 | 19,801,600 | 2 | 新規 (定理キット) |
+| 17 | 0 | 0 | 非存在 |
+| 19 | 78,398,370 | 2 | 新規 |
+| 23 | 0 | 0 | 非存在 |
+| 25 | 705,250,000 | 2 | 新規 |
+| 27 | 652,842,099 | 1 | 13×#subplanes(50,218,623) |
+| 32 | 0 | 0 | 非存在 |
 
-**AG(2,3) は PG(2,q) に埋め込める ⟺ q ≢ 2 (mod 3) (q ≥ 3)。**
-m=2 ⟺ GF(q)* が位数3の元をもつ (q ≡ 1 mod 3)、m=1 は標性3 (q ≡ 0 mod 3) での
-方程式の退化に整合する。q ≡ 2 mod 3 では GF(q) が1の原始3乗根を含まず、
-錨付き探索の全候補が失敗する (q=5,8,11 で機械確認)。
-Hesse配置 (非特異3次曲面の9変曲点+12変曲線・9₄12₃) として古典的に既知の
-可能性があるが、文献照合は本項の範囲外とする。
+全 field で一様性 (各 (γ,δ) がちょうど m 個)・退化解 0・total = m·|PGL|/432 を確認。
+V6 は q ≤ 169 の素体冪 (49,64,81,121,169) まで式照合。
 
-## 文献照合 (2026-11-28 追記・長期レーン・予想の解決)
+## 文献照合 (2026-11-28・長期レーン)
 
-上記一般q予想の存在条件は、文献定理により**解決済み**である (詳細は
-research/experiments/ag23-hesse-independent-verification-20261128/README.md と
-research/log/2026-11-28-ag23-hesse-litcheck-and-independent-verification.md):
+- Lampa-Baczyńska & Wójcik, "On the dual Hesse arrangement", AAG 3 (Łódź 2019)
+  169–177, DOI 10.18778/8142-814-9.12: Thm 1 (標数0: Fermat 型・1の原始3乗根必須)、
+  Thm 2 (正標数: 標数3必須)。相関移行と合わせると存在 ⟺ q ≢ 2 mod 3。
+- Bruen–Hirschfeld–Wehlau (arXiv:1107.4387, Thm 3.5): q ≡ 1 mod 3 の K9 変曲点構成
+  (存在方向の古典的根拠)。
+- 詳細は research/log/2026-11-28-ag23-hesse-litcheck-and-independent-verification.md
+  と research/experiments/ag23-hesse-independent-verification-20261128/。
 
-- Lampa-Baczyńska & Wójcik, "On the dual Hesse arrangement",
-  Analytic and Algebraic Geometry 3 (Łódź Univ. Press 2019) 169–177, DOI 10.18778/8142-814-9.12。
-  Thm 1: 標数0の体上の (12₃,9₄) 配置は Fermat 型 (x³−y³)(y³−z³)(z³−x³) に射影同値
-  (特に1の原始3乗根が必要)。Thm 2: 正標数では P²(F₃) 鉛筆除去型 (特に標数3)。
-  証明は12点以上の任意の体で成立する要素的コード化。有限体では:
-  存在 ⟺ 標数3 または ω ∈ F_q。
-- 相関 (correlation) による (9₄,12₃) ⇔ (12₃,9₄) 移行と q=2 の自明的不可能を合わせると
-  **AG(2,3) は PG(2,q) (q ≥ 3) に埋め込める ⟺ q ≢ 2 (mod 3) が定理**。
-- Bruen–Hirschfeld–Wehlau (arXiv:1107.4387, Thm 3.5) は q ≡ 1 mod 3 の存在方向の
-  古典的根拠 (非特異3次曲線の9変曲点 = AG(2,3))。標性3の埋め込みは変曲点由来ではなく
-  L-B&W Thm 2 の F₃ 型で、本項の m=1 と整合。
-- 計数公式 (m(q) の一般q拡張) と退化解ゼロは q ≤ 13 の機械結果のまま一般q証明なし
-  (独立検証実験で2方法・全値再現済み)。
+## 推移の経緯
+
+1. 元掃引 (宣言 99c706f3): q ≤ 13 の8素体冪で有限全数・計数公式の観察。
+2. 独立検証 (長期レーン): 方法A/B で全値再現 + 文献照合で存在条件を定理化。
+3. **Hesse埋め込み定理 (本項目・宣言 a6e8dc77)**: E1/E2/E3 因数分解により
+   計数公式・一様性・退化解ゼロを全称証明、char 3 分類を追加、q ≤ 32 で検証。
+   宣言の事前登録表の q=19/25 の anchored 列 (578/1,176) は転記ミスで、
+   fresh 値 (648/1,152 = m·(q−1)²) が定理の恒等式と整合 (total は全15 field 完全一致)。
+   差異の記録は research/log/2026-11-28-hesse-embedding-theorem.md。
 
 ## 限界
 
 - q=2 は自明に不可能 (PG(2,2) は7点 < 9)。
-- q ≥ 16 (特に q=16,17,19 で予想の追加検証) は未実行。PG(2,16) は273点で
-  掃引コストは構築 ~1-2分と見積もられる (長期レーン向き)。
-- 「⟺ q ≢ 2 mod 3」は文献定理により解決 (上記文献照合)。退化解ゼロの一般q証明は依然なし
-  (q ≤ 13 で機械確認 + 2方法独立検証)。
+- 証明は要素的 (多項式恒等式 + 有限体の1の原始3乗根の存在判定) で、Lean 形式化候補。
 - 標準11×11空盤・19 central-reply roots・二石root {60,27}・第三手 {100,108}・S2・
   全closure class は全時点 UNKNOWN・verdict 不消費。
