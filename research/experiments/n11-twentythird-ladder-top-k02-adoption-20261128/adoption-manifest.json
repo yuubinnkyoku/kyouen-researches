@@ -1,0 +1,33 @@
+{
+ "schema": "n11-twentythird-ladder-top-k02-win-adoption-manifest-v1",
+ "base": {
+  "path": "merged-exact-s5-chain-plus-twenty-second-k02-20261128.cache",
+  "sha256": "de640809a27f67572cb9390d7d2ab3721587ca07339e689120dca12cdc9e0eea",
+  "rows": 6908,
+  "win": 226,
+  "loss": 6682
+ },
+ "rows": [
+  {
+   "name": "k02",
+   "key": "1152921573344149504:68719476736",
+   "result": 1,
+   "nodes": 3036572,
+   "class_index": 34269
+  }
+ ],
+ "expected_merged_shape": {
+  "rows": 6909,
+  "win": 227,
+  "loss": 6682
+ },
+ "merger_sha256": "907119610034fb2aebfde012550a4129dfa3b086c6de11194e856747ac74606a",
+ "kits": {
+  "replica": "n11-twentythird-ladder-top-escalation-20261128 (d0e27719/9aeaa74c)",
+  "cppgate": "n11-twentythird-ladder-top-k02-win-cppgate-20261128 (7e5a4896/0453be3b)",
+  "thirdimpl": "n11-twentythird-ladder-top-k02-thirdimpl-20261128 (7e5a4896/0453be3b; flat thirdimpl-summary v1 format)"
+ },
+ "owner_union_precheck": "[30322, 34269] re-derived from the frozen graph in the twenty-third escalation Part; caveat: shared-owner pre-exclusion (other owner classes may already be excluded_now on BASE); this adoption resolves one cost-unknown of the serving class 34269 (unknown_now 8 -> 7, ladder stay expected, NO class exit), so the follow-up reaudit measures the k02 owner-class flips",
+ "nodes_total_bookkeeping": 3036572,
+ "status_guard": "adoption bookkeeping only; NO verdict consumed; 11x11 UNKNOWN"
+}

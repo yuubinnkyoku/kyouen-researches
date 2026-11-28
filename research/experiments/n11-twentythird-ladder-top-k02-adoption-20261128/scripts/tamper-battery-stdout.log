@@ -1,0 +1,10 @@
+N1-replica-norepin: rc=1 FAIL-CLOSED :: GATE FAILED: kit MANIFEST mismatch: n11-twentythird-ladder-top-escalation-20261128/raws/at15m-k02-p2.raw
+N2-gate-norepin: rc=1 FAIL-CLOSED :: GATE FAILED: kit MANIFEST mismatch: n11-twentythird-ladder-top-k02-win-cppgate-20261128/output/raw/k02.p1.out
+N3-ti-norepin: rc=1 FAIL-CLOSED :: GATE FAILED: kit MANIFEST mismatch: n11-twentythird-ladder-top-k02-thirdimpl-20261128/output/ti/k02.p2.txt
+T1-replica-pair: rc=1 FAIL-CLOSED :: GATE FAILED: replica pair mismatch k02
+T2-ti-pair: rc=1 FAIL-CLOSED :: GATE FAILED: third-impl pair mismatch k02
+T3-livegate: rc=1 FAIL-CLOSED :: GATE FAILED: live gate raw != published raw k02
+T4-quarantine: rc=1 FAIL-CLOSED :: GATE FAILED: quarantined key k02
+T5-freshness: rc=1 FAIL-CLOSED :: GATE FAILED: freshness: k02 present in BASE
+clean-control: PASS kitout byte-identical: True
+BATTERY: ALL 8 FAIL-CLOSED + CLEAN PASS (9/9)
