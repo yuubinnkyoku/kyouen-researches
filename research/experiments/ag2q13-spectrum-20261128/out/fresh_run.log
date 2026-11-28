@@ -1,0 +1,46 @@
+# Fresh re-run for declaration ag2q13-spectrum-20261128 (published 6a237d4c, HEAD pin 90c9addb)
+# Environment: rebuilt after TWO sandbox resets (disclosed in COMPLETION.md);
+# zig 0.13.0 tarball sha256 d45312e61ebcc48032b77bc4cf7fd6915c11fa16e4aad116b66c9468211230ea
+# re-verified = repo pin each time. All commands run from kit root;
+# builds: ./zig/zig cc -O2 -o <bin> scripts/<src>.c
+
+$ ./cone192 5 0,1,5 /tmp/c192_5.json    -> jq -S 'del(.impl,.F)' byte-cmp vs published cone_ag2q5_py.json
+q=5 F=0,1,5 cone=57 maxg=2 viol=0         -> CALIB-PASS
+$ ./cone192 7 0,1,7 /tmp/c192_7.json
+q=7 F=0,1,7 cone=993 maxg=2 viol=0         -> CALIB-PASS
+$ ./cone192 9 0,1,9 /tmp/c192_9.json
+q=9 F=0,1,9 cone=21353 maxg=3 viol=0       -> CALIB-PASS
+$ ./cone192 11 0,1,11 /tmp/c192_11.json
+q=11 F=0,1,11 cone=476720 maxg=3 viol=0   -> CALIB-PASS
+
+$ ./cone192 13 0,1,13 out/cone_ag2q13_c192.json
+q=13 F=0,1,13 cone=10845290 maxg=5 viol=0
+$ ./cone192 13 0,2,13 out/cone_ag2q13_c192_F2.json
+q=13 F=0,2,13 cone=10845290 maxg=5 viol=0
+$ ./cone192 13 1,3,14 out/cone_ag2q13_c192_F3.json
+q=13 F=1,3,14 cone=10845290 maxg=5 viol=0
+$ ./count_cone 13 0,1,13
+q=13 F=0,1,13 cone=10845290
+$ ./count_maximal 13 0,1,13
+q=13 F=0,1,13 maximal: 8:11028 9:1090152 10:531300 11:495 12:1540 13:11 14:78
+$ python3 scripts/finalize13.py
+{"N3": 738192, "board_G_totals": {"0": 33316215192, "1": 39517579608, "2": 41388949056,
+ "3": 21605403456, "4": 487206720, "5": 57578976},
+ "board_maximal_cap_counts": {"8": 145371096, "9": 9580255776, "10": 3268345080,
+ "11": 2214576, "12": 5167344, "13": 28392, "14": 158184},
+ "board_total_triangle_positions": 136372933008, "cone_invariance_F2_F3": true,
+ "cone_size": 10845290, "max_g": 5, "mixed_signature_count": 33, "signature_count": 93,
+ "uniform_parity_violations": 0}
+(integrality: all per-class exact, fail-closed asserts not triggered)
+
+$ node scripts/cone_node13b.js 11 0,1,11 out/cone_ag2q11_node2.json
+q=11 F=0,1,11 cone=476720 maxg=3 viol=0   (rss=132MB)
+-> jq -S 'del(.impl,.F)' byte-cmp vs published cone_ag2q11_py.json = NODE2-Q11-CALIB-PASS
+$ node scripts/cone_node13b.js 13 0,1,13 out/cone_ag2q13_node2.json
+q=13 F=0,1,13 cone=10845290 maxg=5 viol=0  (rss=432MB)
+-> jq -S 'del(.impl,.F)' byte-cmp vs cone_ag2q13_c192.json = GATE6-ALL-ITEMS-PASS
+(node2 also calibrated at q=5 and q=7 against published py JSONs: PASS)
+
+Supplementary (detached runs, see out/refined_q13.log, out/sig7_analysis.json):
+$ ./refined_check 13 0,1,13 /dev/null   (K1404 key C determinacy check over all cone positions)
+$ ./dump_sig 13 0,1,13 out/sig7_9_10_11.txt   (5-valued mixed class dump)
