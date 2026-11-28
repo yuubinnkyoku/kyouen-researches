@@ -1,0 +1,30 @@
+W_22 s=4 game: 41 checks, all pass = True
+
+SAFE 311543, G(0/1) {0: 164077, 1: 147466}, G(empty)=0 (second player win)
+
+SIZE/GRUNDY (uniform parity G = k mod 2 everywhere):
+  k= 0 count=      1 maximal=     0 G=0
+  k= 1 count=     22 maximal=     0 G=1
+  k= 2 count=    231 maximal=     0 G=0
+  k= 3 count=   1540 maximal=     0 G=1
+  k= 4 count=   7315 maximal=     0 G=0
+  k= 5 count=  25872 maximal=     0 G=1
+  k= 6 count=  67144 maximal=     0 G=0
+  k= 7 count= 113872 maximal=     0 G=1
+  k= 8 count=  88770 maximal= 61050 G=0
+  k= 9 count=   6160 maximal=     0 G=1
+  k=10 count=    616 maximal=   616 G=0
+
+Layer descriptions:
+  k=8  G0 (88,770) = terminal 8-caps 61,050 (in no W10 word)
+                  + W10 8-subsets 27,720 = 616*C(10,8) [children {G1:2} -> mex{1}=0]
+  k=9  G1 (6,160) = W10 9-subsets = 616*C(10,9) [single child = the W10 word]
+  k=10 G0 (616)   = W10 words = terminal caps
+  k=0..7 parity, no split by family membership; profile splits inside uniform G:
+    k=4 {G1:18}x6160 + {G1:16}x1155 (both mex{1}=0)
+    k=5 {G0:15}x18480 + {G0:17}x7392 (both mex{0}=1)
+    k=6 {G1:12}x55440 + {G1:10}x9240 + {G1:16}x2464
+    k=7 {G0:6}x73920 + {G0:7}x36960 + {G0:1}x2640 + {G0:15}x352 (352 = heptads)
+
+W10 family: 3-(22,10,48) design (membership 616/280/120/48 for k=0..3);
+k=4 membership split 18/16, k=6 split 2/0 correlated with child-count classes.
