@@ -1,0 +1,82 @@
+{
+  "plane": "PG(2,q)",
+  "date": "2026-11-28",
+  "declaration": "d2dc51ce (research/log/2026-11-28-pg25-min-double-blocking-mirror-declaration.md)",
+  "impl": "nodejs single impl",
+  "claims": {},
+  "verification": {
+    "group_order_5": 372000,
+    "V1_calibration": "13/13 PASS",
+    "V2_complements_minDB": "13/13 PASS",
+    "V3_mirror_orbits": "PASS",
+    "mirror_census": {
+      "15": 595975,
+      "16": 604500,
+      "17": 372000,
+      "18": 15500
+    },
+    "V4a_triangles_q5": "PASS",
+    "V4b_conic_exterior_q5": "PASS",
+    "V4c_triangles_q3": {
+      "count": 234,
+      "minDB_all": true
+    },
+    "V4c_triangles_q7": {
+      "count": 26068,
+      "minDB_all": true
+    },
+    "V4d_conic_exterior_q3": {
+      "conics": 234,
+      "none_2blocking": true
+    },
+    "V4d_conic_exterior_q7": {
+      "sample": 200,
+      "blocking_not_minimal": true
+    },
+    "V5_structural_mirrors": "PASS",
+    "V5_notes": {
+      "16-0": {
+        "zero_secants": 1,
+        "kC": 9,
+        "affine_blocking": true
+      },
+      "16-1": {
+        "zero_secants": 1,
+        "kC": 9,
+        "affine_blocking": true
+      },
+      "15-0": {
+        "zero_secants": 1,
+        "kC": 10,
+        "affine_blocking": true
+      },
+      "16-3": {
+        "complement": "{v} ∪ ℓ1 ∪ ℓ2 ∪ {4 excluded points}"
+      },
+      "16-4": {
+        "complement": "{v} ∪ ℓ1 ∪ ℓ2 ∪ {4 excluded points}"
+      },
+      "15-1": {
+        "anchor": 1,
+        "complement": "{v} ∪ E(3) ∪ (3 single-lines minus singles)"
+      },
+      "15-3": {
+        "anchor": 1,
+        "complement": "{v} ∪ E(3) ∪ (3 single-lines minus singles)"
+      },
+      "15-4": {
+        "anchor": 1,
+        "complement": "{v} ∪ E(3) ∪ (3 single-lines minus singles)"
+      },
+      "15-2": {
+        "anchors": 1,
+        "complement": "{v} ∪ (excluded points on used pencil lines)"
+      },
+      "14-0": {
+        "anchors": 1,
+        "complement": "{v} ∪ (excluded points on used pencil lines)"
+      }
+    },
+    "V6_duality_spotcheck": "20000 PASS"
+  }
+}
