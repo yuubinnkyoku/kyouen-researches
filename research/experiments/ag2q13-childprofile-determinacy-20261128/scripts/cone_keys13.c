@@ -188,7 +188,10 @@ static int cmpent(const void*a,const void*b){ const Ent*x=a,*y=b;
   return strcmp(sx,sy); }
 
 int main(int argc,char**argv){
-  if(argc<4){fprintf(stderr,"usage: %s q F0,F1,F2 out.json\n",argv[0]);return 2;}
+  int degenMode = 0;
+  if(argc<4){fprintf(stderr,"usage: %s q F0,F1,F2 out.json [degen]\n",argv[0]);return 2;}
+  if(argc==5 && !strcmp(argv[4],"degen")) degenMode = 1;
+  else if(argc>4){fprintf(stderr,"bad mode\n");return 2;}
   Q=atoi(argv[1]);
   if(Q==9){gadd=g9_add;gsub=g9_sub;gmul=g9_mul;}
   else {gadd=p_add;gsub=p_sub;gmul=p_mul;}
@@ -262,6 +265,80 @@ int main(int argc,char**argv){
     Mid[s]=(u8)id; }
   for(int s=0;s<NPOS;s++) Pid[s]=prof_id(&Prof[(size_t)s*NSLOT]);
   fprintf(stderr,"ids done: profiles=%d Ms=%d\n",PT_n,MT_n);
+
+  /* ---- degen mode: positions whose children all share one profile ---- */
+  if(degenMode){
+    KeyTab dg; keytab_init(&dg,1<<12);
+    { u32 chP[160]; u32 cand[8];
+      for(int s=0;s<NPOS;s++){
+        const u32*m=&KM[(size_t)s*NW]; int k=Kd[s]; int g=Gd[s]&7;
+        cands_of(m,cand);
+        int nc=0;
+        for(int p=0;p<N;p++){ if(!getbit(cand,p)) continue;
+          u32 cm[8]; memset(cm,0,sizeof cm);
+          for(int w=0;w<NW;w++) cm[w]=m[w];
+          setbit(cm,p);
+          int ch=findpos(cm); if(ch<0) die("child missing in degen pass");
+          chP[nc++]=Pid[ch]; }
+        if(nc<2) continue;
+        isort_u32(chP,nc);
+        if(chP[0]!=chP[nc-1]) continue;
+        kb_begin(); kb_u(chP[0]); kb_ch('|'); kb_u((u32)nc); kb_ch('|'); kb_u((u32)k);
+        { Cls*c=keytab_get(&dg,KB,kbp); c->cnt[g]++;
+          if(!c->nwit[g]){ memcpy(c->wit[g],m,24); c->nwit[g]=(u8)NW; } } } }
+    /* brute submask verification still applies (in-place) */
+    { int bits[32];
+      for(int s=0;s<NPOS;s++){ if(!(Gd[s]&0x80)) continue;
+        const u32*m=&KM[(size_t)s*NW]; int t=Kd[s]; int nb=0;
+        for(int p=0;p<N;p++) if(getbit(m,p)&&!getbit(Fmask,p)) bits[nb++]=p;
+        for(long sub=0; sub<(1L<<nb); sub++){
+          u32 sm[8]; memset(sm,0,sizeof sm);
+          for(int w=0;w<NW;w++) sm[w]=Fmask[w];
+          for(int b=0;b<nb;b++) if(sub>>b&1) setbit(sm,bits[b]);
+          int id=findpos(sm); if(id<0){ bruteMissing++; continue; }
+          Prof[(size_t)id*NSLOT+(t-TMIN)]--; submaskWork++; } }
+      for(size_t i=0;i<(size_t)NPOS*NSLOT;i++) if(Prof[i]) bruteViol++; }
+    FILE*o=fopen(outpath,"w");
+    if(!o) die("open out");
+    fprintf(o,"{\n \"impl\": \"c-keys13-degen\",\n \"q\": %d,\n \"F\": [%d,%d,%d],\n",Q,Fp[0],Fp[1],Fp[2]);
+    fprintf(o," \"cone_size\": %d,\n \"distinct_profiles\": %d,\n",NPOS,PT_n);
+    fprintf(o," \"profile_vectors\": [");
+    { u32 (*pv)[16]=calloc((size_t)PT_n,4*16);
+      for(int h=0;h<PT_slots;h++) if(PT_occ[h])
+        memcpy(pv[PT_id[h]],&PT_key[(size_t)h*NSLOT],4*(size_t)NSLOT);
+      int first=1;
+      for(int i=0;i<PT_n;i++){ fprintf(o,"%s[",first?"":", "); first=0;
+        for(int j=0;j<NSLOT;j++) fprintf(o,"%s%u",j?",":"",pv[i][j]);
+        fprintf(o,"]"); }
+      fprintf(o,"],\n"); }
+    fprintf(o," \"submask_work\": %lld,\n",submaskWork);
+    fprintf(o," \"profile_bruteforce_violations\": %lld,\n",bruteViol);
+    fprintf(o," \"profile_divisibility_violations\": %lld,\n",divViol);
+    fprintf(o," \"degenerate_children_profile\": {");
+    { int first=1;
+      for(size_t c=0;c<dg.n;c++){
+        fprintf(o,"%s\"",first?"":", "); first=0;
+        for(size_t b=0;b<dg.a[c].len;b++) fputc(dg.arena[dg.a[c].off+b],o);
+        fprintf(o,"\": {");
+        int fg=1; for(int g=0;g<8;g++) if(dg.a[c].cnt[g]){
+          fprintf(o,"%s\"%d\": %u",fg?"":", ",g,dg.a[c].cnt[g]); fg=0; }
+        int anywit=0; for(int g=0;g<8;g++) if(dg.a[c].nwit[g]) anywit=1;
+        if(anywit){ fprintf(o,", \"witness\": {");
+          int fw=1;
+          for(int g=0;g<8;g++) if(dg.a[c].nwit[g]){
+            fprintf(o,"%s\"%d\": \"",fw?"":", ",g); fw=0;
+            for(int w=0;w<dg.a[c].nwit[g];w++)
+              fprintf(o,"%08x",__builtin_bswap32(dg.a[c].wit[g][w]));
+            fprintf(o,"\""); }
+          fprintf(o,"}"); }
+        fprintf(o,"}"); }
+      fprintf(o,"}\n}\n"); }
+    fclose(o);
+    fprintf(stderr,"degen: q=%d cone=%d work=%lld divViol=%lld bruteViol=%lld classes=%zu\n",
+      Q,NPOS,submaskWork,divViol,bruteViol,dg.n);
+    if(divViol||bruteViol||bruteMissing) return 4;
+    return 0;
+  }
 
   /* ---- sechist (lines at q<=11, formula check) ---- */
   int nlines=0; u32 *lm=NULL;

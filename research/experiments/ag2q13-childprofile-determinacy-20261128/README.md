@@ -80,3 +80,18 @@ q=13 (錐 10,845,290 位置・max_g 5) で K1405 の子profile決定性を検査
 7. V8 セカント閉形式 vs 直線掃引 (q≤11 全位置) — PASS
 
 標準 11×11 盤の verdict は消費しない (全時点 UNKNOWN)。
+
+## Addendum (同日): 縮退「全子同一profile」配置の掃引 (宣言 `DECLARATION-addendum.md`)
+
+「全ての子が同一 profile をもつ」縮退配置を q=5,7,9,11,13 で掃引
+(`scripts/cone_keys13.c` の `degen` モード・`scripts/verify_addendum.py`):
+
+- 縮退配置は **q=5 から存在する** (2/2/9/15 群・7/240/4,471/107,457 位置) が、
+  q≤11 では各 (profile,nc) 群が **単一 k** (k 衝突 0) → K3 は純粋。
+- **q=13 で初めて k 衝突が発生**: 31 群・1,829,283 位置のうち
+  ちょうど 2 群 (ともに子 profile {10:1}) が (k=8, G=0) と (k=9, G=1) の
+  衝突を持ち、計 904,344 位置 = 本体の K3 混合 2 クラスの全体と正確一致。
+- **K3 崩壊の完全な機構**: 「縮退配置内の初めての k 衝突」であり、
+  G の分岐は単一Mパリティ則 (K1298) G=(10−k)%2。
+- fresh 2連続実行 byte-identical・profile 全検証 0 違反
+  (q13 brute 139,215,232 lookups)・verify_addendum.py 全ゲート PASS。

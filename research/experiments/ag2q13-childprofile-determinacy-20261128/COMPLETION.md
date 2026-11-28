@@ -51,3 +51,17 @@
 標準 11×11 空盤・19 central-reply roots・二石root {60,27}・第三手 {100,108}・
 S2・全closure class は全時点 UNKNOWN・verdict 不消費 (本成果は bookkeeping のみ)。
 有限錐計算の主張であり一般 q への外挿はない。
+
+## Addendum (同日)
+
+- 宣言 `DECLARATION-addendum.md` (縮退「全子同一profile」掃引) →
+  fresh 2連続実行 (q=5,7,9,11,13) が全出力 byte-identical・
+  scratch とも byte-identical。
+- verify_addendum.py 全ゲート PASS
+  (A: q≤11 縮退群 2/2/9/15・位置 7/240/4,471/107,457・k 衝突 0。
+  B: q13 31 群・1,829,283 位置・k 衝突群ちょうど 2 (profile {10:1})・
+  904,344 位置・(k=8,G=0)/(k=9,G=1) 分割。C: profile 全検証 0 違反)。
+- 開示: 宣言の事前登録値 (107,457) は scratch 実測からの機械取得で正しかった。
+  verify_addendum.py の初稿に手計算由来の誤定数 (110,457) を書き込んだが、
+  実行の fail-closed で即検出し scratch 実測値に修正してから出版した
+  (短縮shaや手計算でなく実測を登録する既知教訓の再確認)。

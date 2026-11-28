@@ -48,8 +48,20 @@
       = 単一Mパリティ衝突 が手がかり)。
   (c) maxG 系列 (1,1,2,2,3,3,5) の q=17 (別実装・長期寄与)。
 - K1407 は仮採番 (統合時に衝突解消)。
-- 作業tree `/home/user/work/kfast13/` は環境リセットで消滅し得る
+- 作業tree `/
+home/user/work/kfast13/` は環境リセットで消滅し得る
   (kit は main `0435ef4f`・MANIFEST sha で再取得可能・
   cone_keys13.c から約2分+各q数秒で全出力再生成)。
 - 標準11×11空盤・19 central-reply roots・二石root {60,27}・第三手 {100,108}・
   S2・全closure class は全時点 UNKNOWN・verdict 不消費 (本成果は bookkeeping のみ)。
+
+## Addendum (同日追記)
+
+- アドオン宣言 `DECLARATION-addendum.md` (`9bf66fb5`) → kit追記 + K1407更新 +
+  本追記。縮退「全子同一profile」掃引: q≤11 は 2/2/9/15 群
+  (7/240/4,471/107,457 位置) で **k 衝突 0**、q=13 は 31 群
+  (1,829,283 位置) 中 **ちょうど 2 群が初めて k 衝突** (子 profile {10:1}・
+  (k=8,G=0)/(k=9,G=1)・904,344 位置 = K3 混合 2 クラスの全体)。
+  K3 崩壊の機構が「縮退配置内の初めての k 衝突」として完成。
+  fresh 2連続実行 byte-identical・verify_addendum.py 全ゲート PASS
+  (宣言の事前登録値と完全一致)。

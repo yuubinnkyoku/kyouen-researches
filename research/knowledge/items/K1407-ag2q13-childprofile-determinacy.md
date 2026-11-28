@@ -6,6 +6,7 @@ status: proved
 topics: [grundy, geometry]
 aliases:
 - child-profile multiset determinacy collapses at q=13 (K3)
+- K3 collapse mechanism = first k-collision among degenerate all-children-identical-profile configurations
 - (k,M) plus child-profile multiset or set fully determines G at q=13
 - secant histogram is a function of k alone for cap positions in AG(2,q)
 - division-recurrence computation of position profiles (exact, brute-verified)
@@ -38,6 +39,9 @@ artifacts:
 - path: research/experiments/ag2q13-childprofile-determinacy-20261128/DECLARATION.md
   role: certificate
   note: 事前登録宣言 (publish-then-execute・fresh再実行と完全一致)
+- path: research/experiments/ag2q13-childprofile-determinacy-20261128/out/deg13.json
+  role: data
+  note: アドオン: 縮退「全子同一profile」掃引 q=5..13 (q<=11 は k 衝突 0・q13 はちょうど2群が初衝突)
 scope: AG(2,q) (q=5,7,9,11,13) の s=2 キャップゲーム錐 (F={0,1,q}) 全位置における浅い不変量キー族の決定性の q=13 検査。有限全計算による主張で一般 q への外挿ではない。
 evidence: 単一実装C (zig cc 0.13.0 pin) が q=5,7,9,11 で出版 K1405 kit (py/node) の12キー全項目と完全一致較正。q=13 は cone_size 10,845,290・signature_g 93クラス・positions_by_k_g・mixed_signatures 33 が出版 q13 スペクトラム kit node2 出力と完全一致。profile は割り算漸化式 (Σ_p profile(S+p)[t] = (t−k)·profile(S)[t]) で計算し、出版サブマスク全列挙法 (139,215,232 lookups) の in-place 減算で全位置 0 違反・非整除 0 (fail-closed)。sechist 閉形式 (hist[2]=C(k,2), hist[1]=k(q+1)−2C(k,2)) は q≤11 全位置で直線掃引と一致。publish-then-execute (宣言 d9e51f97・事前登録値と fresh 2連続実行が byte-identical)。
 ---
@@ -96,3 +100,16 @@ evidence: 単一実装C (zig cc 0.13.0 pin) が q=5,7,9,11 で出版 K1405 kit (
   整列はID順)。文字列辞書順との差は partition 不変で、q≤11 の
   出版12キーと全項目一致で検証済み。
 - 標準 11×11 盤の verdict は消費しない (全時点 UNKNOWN)。
+
+## Addendum (同日): 縮退配置掃引による機構の完成
+
+「全ての子が同一 profile をもつ」縮退配置を q=5,7,9,11,13 で掃引
+(宣言 `DECLARATION-addendum.md`・`out/deg{q}.json`・`scripts/verify_addendum.py`):
+
+- 縮退配置は q=5 から存在する (2/2/9/15 群・7/240/4,471/107,457 位置) が、
+  **q≤11 では各 (profile,nc) 群が単一 k (k 衝突 0)** — K3 が純粋だった理由。
+- **q=13 で初めて k 衝突**: 31 群・1,829,283 位置のうちちょうど 2 群
+  (ともに子 profile {10:1}) が (k=8,G=0) と (k=9,G=1) の衝突を持ち、
+  計 904,344 位置が本体の K3 混合 2 クラスの全体と正確一致。
+- よって **K3 崩壊 = 縮退配置内の初めての k 衝突** という完全な機構。
+  子profileは k をエンコードせず、単一Mパリティ (K1298) が G を与える。
