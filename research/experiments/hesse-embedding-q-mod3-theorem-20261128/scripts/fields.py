@@ -82,7 +82,7 @@ class ExtField:
             if c == 0:
                 continue
             for i in range(self.k + 1):
-                res[d - self.k + i]  = (res[d - self.k + i] - c * self.irr[i]) % self.p
+                res[d - self.k + i] = (res[d - self.k + i] - c * self.irr[i]) % self.p
         return self._trim(res[:self.k] + [0] * max(0, self.k - len(res)))
 
     def inv(self, x):
@@ -116,12 +116,12 @@ class ExtField:
         return self._trim(q), self._trim(a)
 
     def elts(self):
-        # all k-tuples, first nonzero coefficient canonicz: enumerate all (0..p-1)^k with trim
+        # all k-tuples, first nonzero coefficient canonic: enumerate all (0..p-1)^k with trim
         import itertools
         for tup in itertools.product(range(self.p), repeat=self.k):
             if any(v != 0 for v in tup):
                 yield tup
-            yield (0,)
+        yield (0,)
 
     def is_zero(self, x):
         return not any(v != 0 for v in x)
@@ -131,11 +131,11 @@ class ExtField:
 def selftest():
     import itertools, random
     cases = [(2, (1, 1, 0, 1)),   # GF(8), x^3+x+1
-                 (2, (1, 1, 0, 0, 1)),  # GF(16), x^4+x+1
-                  (2, (1, 0, 1, 0, 0, 1)),  # GF(32), x^5+x^2+1
-                  (3, (1, 0, 1)),     # GG(9), x^2+1
-                   (3, (1, 2, 0, 1)),   # GF(27), x^3+2x+1
-                    (5, (2, 0, 1))]      # GF(25), x^2+2
+             (2, (1, 1, 0, 0, 1)),  # GF(16), x^4+x+1
+             (2, (1, 0, 1, 0, 0, 1)),  # GF(32), x^5+x^2+1
+             (3, (1, 0, 1)),     # GF(9), x^2+1
+             (3, (1, 2, 0, 1)),   # GF(27), x^3+2x+1
+             (5, (2, 0, 1))]      # GF(25), x^2+2
     for p, irr in cases:
         F = ExtField(p, irr)
         elts = list(F.elts())
@@ -148,8 +148,9 @@ def selftest():
             y = F.inv(x)
             z = F.mul(x, y)
             z = F._trim(z) if not isinstance(z, tuple) else z
-                zr = F._trim(list(z))
-              assert zr == (1,), ("inv", p, irr, x)
+            zt = F._trim(list(z))
+            one = (1,) if isinstance(z[0], int) else None
+            assert F._trim(list(z)) == (1,), ("inv", p, irr, x)
         # random distributivity
         rng = random.Random(1234)
         for _ in range(200):
@@ -157,7 +158,7 @@ def selftest():
             assert F.mul(x, F.add(y, w)) == F.add(F.mul(x, y), F.mul(x, w))
             assert F.mul(x, y) == F.mul(y, x)
         # verify x^(p^k - 1) = 1 by repeated squaring for a generator-ish element
-        print("field OK: GF('%^d)^%d) size %d" % (p, F.k, F.size))
+        print("field OK: GF(%d^%d) size %d" % (p, F.k, F.size))
     for p in [2, 3, 5, 7, 11, 13, 17, 19, 23]:
         F = PrimeField(p)
         assert F.size == p

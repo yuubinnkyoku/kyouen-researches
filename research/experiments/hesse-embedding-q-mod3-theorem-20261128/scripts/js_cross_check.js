@@ -16,12 +16,12 @@ function makeGF(p, irr) {
     return a;
   };
   const add = (x, y) => x.map((c, i) => (c + y[i]) % p);
-  const sub = (x, y) => x.map((c, i) => (c - y[i] + p) % p;
-  const mullod = (x, y) => {
+  const sub = (x, y) => x.map((c, i) => (c - y[i] + p) % p);
+  const mulmod = (x, y) => {
     if (k === 1) return [ (x[0] * y[0]) % p ];
     const r = new Array(2 * k - 1).fill(0);
     for (let i = 0; i < k; i++) for (let j = 0; j < k; j++)
-      r(i + j] = (r(i + j] + x[i] * y[j]) % p;
+      r[i + j] = (r[i + j] + x[i] * y[j]) % p;
     for (let d = 2 * k - 2; d >= k; d--) {
       const c = r[d]; if (!c) continue;
       for (let i = 0; i <= k; i++) r[d - k + i] = (r[d - k + i] - c * irr[i] + p * 1000) % p;
@@ -30,7 +30,7 @@ function makeGF(p, irr) {
     return r.slice(0, k);
   };
   const isZero = (x) => x.every(c => c === 0);
-  const pow_ = (x, e) => { let acc = fromInt(1); while (e) { if (e & 1) acc = mullod(acc, x); x = mullod(x, x); e >>>= 1; } return acc; };
+  const pow_ = (x, e) => { let acc = fromInt(1); while (e) { if (e & 1) acc = mulmod(acc, x); x = mulmod(x, x); e >>= 1; } return acc; };
   const inv = (x) => pow_(x, size - 2);
   const elts = [];
   for (let v = 0; v < size; v++) elts.push(fromInt(v));

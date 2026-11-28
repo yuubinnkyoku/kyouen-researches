@@ -23,7 +23,7 @@ STS(9) labeling check (Z/3^2, a=(0,0), b=(1,0), d=(0,1)):
 """
 from fractions import Fraction
 
-# ---------- exact multivariate polynomials over q in vars (G=gamma, D=delta, T=t) ----------
+# ---------- exact multivariate polynomials over Q in vars (G=gamma, D=delta, T=t) ----------
 VNAMES = ("G", "D", "T")
 VIDX = {v: i for i, v in enumerate(VNAMES)}
 ZERO = ()
@@ -104,7 +104,7 @@ def pdet(P, Q, R):
             k = 3 - i - j
             sgn = 1 if (i, j, k) in [(0, 1, 2), (1, 2, 0), (2, 0, 1)] else -1
             t = padd(t, pmul(pmul(P[i], Q[j]), R[k]) if sgn == 1 else
-                     pneg(pmul(P[i], Q[j]), R[k])))
+                     pneg(pmul(pmul(P[i], Q[j]), R[k])))
     return t
 
 
@@ -118,14 +118,14 @@ def pstr(p):
             terms.append(str(c))
             continue
         v = "*".join(VNAMES[k] + ("^%d" % m[k] if m[k] > 1 else "")
-                        for k in range(3) if m[k] > 0)
+                     for k in range(3) if m[k] > 0)
         coef = "" if abs(c) == 1 else str(abs(c))
         sign = "-" if c < 0 else ""
         terms.append(sign + (coef + "*" + v if coef else v))
     return " + ".join(terms)
 
 
-# --------- the anchored construction ----------
+# ---------- the anchored construction ----------
 G = (const(1), (1, 0, 0) in () and 0 or {(1, 0, 0): 1}, {})  # gamma symbol
 def sym(i):
     return {(0 if j != i else 1, 0 if j != i else 0, 0): 1 for j in [i]}  # not used
