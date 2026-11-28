@@ -1,0 +1,83 @@
+{
+ "batch_summary_schema": "n11-twentythird-remainder-reescalation-summary-v1",
+ "calibration": {
+  "budget": 2000000,
+  "forbidden_quadruples": 95670,
+  "key": "1153485622925590528:0",
+  "nodes": 2000000,
+  "published_value_agreement": "values identical to the published sixteenth/twentieth/twenty-first/twenty-second/twenty-third/twenty-third-remainder kit calibrations (result 0, nodes 2,000,000, fq 95,670); pre-declaration scratch run disclosed in the declaration; wall_s 10 on this host vs 9 in the published raws (host-dependent bookkeeping; raw sha 0ba6ce24 differs from the published 05ce2090 only in wall_s)",
+  "result": 0,
+  "wall_s": 10
+ },
+ "claim_status": "escalation bookkeeping only; no verdict claimed or consumed; 11x11 empty board, all 19 central-reply roots, two-stone root {60,27}, third-move pair {100,108} and every closure class (34269 included) remain UNKNOWN",
+ "declaration_commit": "f758531f77df1848632cc5b72a4a2c12673a7cac",
+ "disclosures": [
+  "stage-1 was not repeated: the published twentieth escalation kit 44290797 stage-1 2M cold pairs remain the standing stage-1 record for all six keys",
+  "pre-declaration scratch calibration disclosed in the declaration (values match; wall_s host difference)",
+  "input rows byte-identical to the published twenty-third escalation kit (MANIFEST sha match: k03 2382757d, k04 6ad97f89, k05 cda90fe6, k06 c852ac2a, k07 6ab85ee0, k08 9413c81e, cal-u01 52d79efc)",
+  "the head basis of this Part is 56586289 (6909/227/6682, twenty-third k02 adoption); the concurrently-owned k01 355050 adoption / twenty-third k02 reaudit / twenty-fourth selection lanes may move the head in parallel - path-independent of this Part",
+  "owner unions inherited from the published twenty-third escalation batch-summary (graph-invariant, recomputed there from graph 54f9c364), not recomputed on this host"
+ ],
+ "head_basis": {
+  "loss": 6682,
+  "rows": 6909,
+  "sha256": "56586289",
+  "win": 227
+ },
+ "keys": {
+  "k03": {
+   "at15m": {
+    "nodes": 2593751,
+    "pair": "node-identical",
+    "result": 1,
+    "wall_s_pair": ["11", "12"]
+   },
+   "key": "1152921504624672768:68720525312",
+   "legal": 80,
+   "owner_union": ["30341", "34269"],
+   "s5_index": 900687,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  },
+  "k04": {
+   "at15m": "not escalated (WIN-stop fired at k03)",
+   "key": "1152921504624689152:68719476736",
+   "legal": 83,
+   "owner_union": ["32720", "32748", "32861", "34269"],
+   "s5_index": 941211,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  },
+  "k05": {
+   "at15m": "not escalated (WIN-stop fired at k03)",
+   "key": "1152921504624672770:68719476736",
+   "legal": 84,
+   "owner_union": ["34080", "34081", "34269", "34903"],
+   "s5_index": 956329,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  },
+  "k06": {
+   "at15m": "not escalated (WIN-stop fired at k03)",
+   "key": "1152921504624676864:68719476736",
+   "legal": 88,
+   "owner_union": ["34207", "34269", "34912"],
+   "s5_index": 957713,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  },
+  "k07": {
+   "at15m": "not escalated (WIN-stop fired at k03)",
+   "key": "1152921508919640064:68719476736",
+   "legal": 76,
+   "owner_union": ["34255", "34266", "34269"],
+   "s5_index": 958080,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  },
+  "k08": {
+   "at15m": "not escalated (WIN-stop fired at k03)",
+   "key": "1152921504607899648:73014444032",
+   "legal": 76,
+   "owner_union": ["34269", "34912"],
+   "s5_index": 958143,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  }
+ },
+ "runner": "jsreplay replica sha256 84585617 (C++ standalone exact-replay path at commit 154f3b7a), fresh cold solver per row, budget-pinned --only=5 --memo=22"
+}
