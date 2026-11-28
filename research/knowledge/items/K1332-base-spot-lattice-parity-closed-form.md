@@ -5,7 +5,7 @@ kind: proposition
 status: proved
 topics: [grundy, residual-games]
 aliases:
-  - "Base-spot lattice parity lemma: for every z >= 11, v(2z-10; z; 2z-4) = z (mod 2), where (R;X;z) = (2z-4; (z-5,z-5); z) is the base-spot lattice position of slice z (T-Zz numbering R=m+z+1 at m=z-5, sum(X)=2z-10). Proof engine-free from the published K0832 single-token closed form: with x=2z-10, (i) 1 <= z <= x-1=2z-11 holds iff z>=11 (middle regime); (ii) q_odd(z) <= z < R=2z-4 for z>4; (iii) R < x+z=3z-10 iff z>6; hence the middle branch applies and v=(R+z)%2=(3z-4)%2=z (mod 2). COROLLARY (proved slices): for each z in {15..19} the published strip theorem T-Zz (K1320 z=15 min>=10, K1322 z=16 min>=11, K1325 z=17 min>=12, K1328 z=18 min>=13, K1330 z=19 min>=14; universal claim H(m+z+1;X;z)=v(sumX;z,m+z+1) at min(X)=m>=z-5) covers X=(z-5,z-5), so the base-spot value is a THEOREM COROLLARY (z=15..19 values 1,0,1,0,1): four points (z=16..19) of the published base-spot z-parity sequence are promoted from observations to corollaries and the z=15 point (=1) is newly fixed as a corollary. The z=20/21 points (0, 1) agree on the collapse side; absorption (base-spot H = collapse) at z=20/21 is a census observation pair (cross-run verified 2026-11-25: both published census kits vs an independent re-measurement kit, full-row agreement), to become a corollary once T-Z20/T-Z21 are declared. The same-day z22-min17 census kit (commit 115c0bb9) measured H(40;(17,17);22)=0=v(34,22,40), the seventh observation point, matching the lemma prediction. Predictions: z=23 base spot 1, z=24 base spot 0 (collapse side closed-form for all z>=11; absorption side conditional on the slice proofs)."
+  - "Base-spot lattice parity lemma: for every z >= 11, v(2z-10; z; 2z-4) = z (mod 2), where (R;X;z) = (2z-4; (z-5,z-5); z) is the base-spot lattice position of slice z (T-Zz numbering R=m+z+1 at m=z-5, sum(X)=2z-10). Proof engine-free from the published K0832 single-token closed form: with x=2z-10, (i) 1 <= z <= x-1=2z-11 holds iff z>=11 (middle regime); (ii) q_odd(z) <= z < R=2z-4 for z>4; (iii) R < x+z=3z-10 iff z>6; hence the middle branch applies and v=(R+z)%2=(3z-4)%2=z (mod 2). COROLLARY (proved slices): for each z in {15..19} the published strip theorem T-Zz (K1320 z=15 min>=10, K1322 z=16 min>=11, K1325 z=17 min>=12, K1328 z=18 min>=13, K1395 z=19 min>=14; universal claim H(m+z+1;X;z)=v(sumX;z,m+z+1) at min(X)=m>=z-5) covers X=(z-5,z-5), so the base-spot value is a THEOREM COROLLARY (z=15..19 values 1,0,1,0,1): four points (z=16..19) of the published base-spot z-parity sequence are promoted from observations to corollaries and the z=15 point (=1) is newly fixed as a corollary. The z=20/21 points (0, 1) agree on the collapse side; absorption (base-spot H = collapse) at z=20/21 is a census observation pair (cross-run verified 2026-11-25: both published census kits vs an independent re-measurement kit, full-row agreement), to become a corollary once T-Z20/T-Z21 are declared. The same-day z22-min17 census kit (commit 115c0bb9) measured H(40;(17,17);22)=0=v(34,22,40), the seventh observation point, matching the lemma prediction. Predictions: z=23 base spot 1, z=24 base spot 0 (collapse side closed-form for all z>=11; absorption side conditional on the slice proofs)."
 relations:
 - type: depends_on
   target: K0832
@@ -23,7 +23,7 @@ relations:
   target: K1328
   note: "系の z=18 側: T-Z18 (min>=13) が X=(13,13), R=32 を含み H=0 が corollary。"
 - type: depends_on
-  target: K1330
+  target: K1395
   note: "系の z=19 側: T-Z19 (min>=14) が X=(14,14), R=34 を含み H=1 が corollary。z=20/21 の base-spot 観測 (0, 1) は同日 cross-run 検証 (本項 artifacts) で再確認済み。"
 - type: related
   target: K1138
@@ -75,7 +75,7 @@ artifacts:
   (T-Zz 番号 R=m+z+1 の底 m=z−5、ΣX=2z−10)。v は K0832 単一
   トークン閉形式 (崩壊値)。
 - **系 (証明済みスライス z=15..19)**: T-Zz (K1320/K1322/K1325/
-  K1328/K1330) の全称主張は min(X)=m>=z−5 を含むので、各 z∈{15..19}
+  K1328/K1395) の全称主張は min(X)=m>=z−5 を含むので、各 z∈{15..19}
   に対し H(2z−4; (z−5,z−5); z) = z (mod 2) が定理系として確定する
   (値列 z=15..19: 1, 0, 1, 0, 1)。出版 base-spot z-parity 観測列
   (0/1/0/1/0/1 at z=16..21) のうち z=16..19 の 4 点は観測から系へ
@@ -132,8 +132,8 @@ z∈{11..200} 全 190 行: 各行で value == z%2 と枝不変量 4 種
 ## honest 記録
 
 - **K 番号 1332 は仮** (並走レーン運用のため。items/ には既に
-  K1330 の二重採番が存在: K1330-strip-z19-min14.md と
-  K1330-pg2q8-pgammal-cap-orbits.md)。統合時に再採番予定。
+  K1395 の二重採番が存在: K1395-strip-z19-min14.md と
+  K1395-pg2q8-pgammal-cap-orbits.md)。統合時に再採番予定。
 - **採番の経緯 (索引遅延の教訓)**: 当初 K1331 を採番したが、push
   直前の実パス確認で research/knowledge/items/
   K1331-pg2q9-cap-structure.md (PG(2,9) レーン・19:11Z 出版) が

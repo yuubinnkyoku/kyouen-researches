@@ -144,7 +144,7 @@ B 側一様部は K1334 補題 S の格子線事実の m=d−1 インスタン�
   "dshift" 0 件・"d-shift"/"two-supply" は登録元 log と
   z18 kit の無関係な chain 記述のみ・K1334 は d=1 のみを
   対象とし、d>=2 の先行は不存在を確認の上で着手した。
-  paper-first 順序 (K1320/K1321/K1325/K1334 と同一): 全
+  paper-first 順序 (K1320/K1394/K1325/K1334 と同一): 全
   場合分けを紙面導出後に凍結初走で機体接触 (d1_Instantiation
   を含む全照合が初走以降)。
 - **統合環境の制約の開示**: 本項の出版は hand-written YAML
