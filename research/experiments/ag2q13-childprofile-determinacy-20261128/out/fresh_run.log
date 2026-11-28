@@ -1,0 +1,31 @@
+fresh run (post-declaration d9e51f97), 2 consecutive executions per q, all byte-identical
+
+== q=5 run a ==
+== q=7 run a ==
+== q=9 run a ==
+== q=11 run a ==
+== q=13 run a ==
+[q5..q11 logs identical to cq*.log patterns]
+q=13 DFS start
+DFS done NPOS=10845290
+NSLOT=7 TMIN=8 TMAX=14
+profile pass done
+ids done: profiles=2508 Ms=46
+sechist done
+key pass done
+brute done work=139215232 viol=0
+q=13 cone=10845290 maxg=5 work=139215232 divViol=0 bruteViol=0 miss=0 sechistMismatch=0
+== q=13 run b ==
+q=13 DFS start
+DFS done NPOS=10845290
+NSLOT=7 TMIN=8 TMAX=14
+profile pass done
+ids done: profiles=2508 Ms=46
+sechist done
+key pass done
+brute done work=139215232 viol=0
+q=13 cone=10845290 maxg=5 work=139215232 divViol=0 bruteViol=0 miss=0 sechistMismatch=0
+
+byte comparisons:
+cmp out/fresh{q}_a.json out/fresh{q}_b.json : identical (q=5,7,9,11,13)
+cmp out/fresh{q}_a.json out/cq{q}.json (scratch) : identical (q=5,7,9,11,13)
