@@ -23,6 +23,10 @@ relations:
   target: K1375
   note: PG(2,5) では line_hist が完全不変量でなかった (同値対 15-2/15-3) のに対し
     PG(2,4) size-9 では hist が完全不変量 (3軌道すべて hist 相異なる)。
+- type: related
+  target: K1383
+  note: 型III (AG(2,3) 埋め込み) の一般q掃引・計数公式・q ≢ 2 mod 3 予想。
+    本項の280軌道は q=4 較正として使用された。
 artifacts:
 - path: research/experiments/pg24-size9-orbit-structure-20261128/README.md
   role: document
@@ -86,7 +90,8 @@ T = ℓ1∪ℓ2∪E (10,080)・三角形3辺和 (1,120)・AG(2,3) 埋め込み�
   この埋め込みは体の包含を経由しない (PG(2,4) 直線21本のうち12本で AG(2,3) の
   incidence が実現される)。
 - 280 という計数は、STS(9) 埋め込みの個数として導かれた (全数掃引)。
-  一般 q での AG(2,3) ⊂ PG(2,q) 埋め込み可能条件は本項では決定しない (未決課題)。
+  一般 q での AG(2,3) ⊂ PG(2,q) 埋め込み可能条件は本項では決定しなかったが、
+  K1383 が q≤13 の全数掃引と「q ≢ 2 mod 3 ⟺ 存在」予想を与えた。
 
 ## 限界
 
