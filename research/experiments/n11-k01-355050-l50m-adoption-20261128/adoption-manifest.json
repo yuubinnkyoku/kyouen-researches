@@ -1,0 +1,33 @@
+{
+ "schema": "n11-k01-355050-l50m-win-adoption-manifest-v1",
+ "base": {
+  "path": "merged-exact-s5-chain-plus-twenty-third-k02-20261128.cache",
+  "sha256": "56586289eef9fc4cf9f3996c93d73a97074d0ecf9d6cc5bf2c93453c63d802f0",
+  "rows": 6909,
+  "win": 227,
+  "loss": 6682
+ },
+ "rows": [
+  {
+   "name": "k01",
+   "key": "1152921504624738304:68719476736",
+   "result": 1,
+   "nodes": 18182847,
+   "class_index": 34269
+  }
+ ],
+ "expected_merged_shape": {
+  "rows": 6910,
+  "win": 228,
+  "loss": 6682
+ },
+ "merger_sha256": "907119610034fb2aebfde012550a4129dfa3b086c6de11194e856747ac74606a",
+ "kits": {
+  "replica": "n11-k01-355050-l50m-escalation-20261128 (d0e27719/9aeaa74c)",
+  "cppgate": "n11-k01-355050-l50m-win-cppgate-20261128 (7e5a4896/0453be3b)",
+  "thirdimpl": "n11-k01-355050-l50m-thirdimpl-20261128 (7e5a4896/0453be3b; flat thirdimpl-summary v1 format)"
+ },
+ "owner_union_precheck": "[10153, 10691, 34269] recomputed on the adoption host from the frozen graph AND inherited from the published twenty-second escalation batch-summary with exact agreement; measured at BASE: 10153 and 10691 unknown, 34269 already excluded_now (pre-exclusion); this adoption resolves one cost-unknown of the serving class 34269 (unknown_now 7 -> 6, ladder stay expected, NO class exit), so the follow-up reaudit measures the k01 owner-class flips (naive prediction: exactly 2 flips, 10153 and 10691 unknown -> excluded_now; the measured census replaces the naive prediction)",
+ "nodes_total_bookkeeping": 18182847,
+ "status_guard": "adoption bookkeeping only; NO verdict consumed; 11x11 UNKNOWN"
+}
