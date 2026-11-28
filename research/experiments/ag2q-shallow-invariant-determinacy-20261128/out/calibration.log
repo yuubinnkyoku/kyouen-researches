@@ -1,2 +1,5 @@
 {"checks": "V1..V7", "fails": []}
 VERIFY-PASS
+{"checks": "V1..V7", "fails": ["q5 node out != scratch", "q7 node out != scratch", "q9 node out != scratch", "q11 node out != scratch"]}
+{"checks": "V1..V7", "fails": []}
+VERIFY-PASS

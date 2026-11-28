@@ -8,6 +8,7 @@ aliases:
 - secant histogram is a function of (k, M) in AG(2,q) s=2 cones
 - child-profile multiset determinacy for AG(2,q) s=2
 - depth-0 line invariants cannot refine Grundy determinacy
+- children's profile multiset alone determines G for AG(2,q) s=2 (q=5,7,9,11)
 relations:
 - type: related
   target: K1404
@@ -82,6 +83,21 @@ evidence: 2独立実装 (python int mask 再帰メモDP / node BigInt mask workl
    q=11 の 5|8.9.10.12 (360 位置): G=1 ⟺ 子に G=1 がいない
    (子G hist {0:1470, 3:2100})、G=2 ⟺ 子に G=1 がいる
    ({0:3600, 1:1140, 3:5940})。子 profile は 147 種中 124 種が g-群分離。
+
+## Addendum (同日): 子profileキーの最小性
+
+宣言 `DECLARATION-addendum.md` (commit c8e16022・HEAD pin c0fc95d8・publish-then-execute・fresh再実行が事前登録値と完全一致・py==node 全キー同一)。
+
+| q | K1=(k,子prof多重集合) | K2=(M,同) | **K3=子prof多重集合のみ** | **K4=(k,M,子prof集合)** | K5=J対照 |
+|---:|---|---|---|---|---|
+| 5 | 7/0/0 | 7/0/0 | **6/0/0** | **6/0/0** | 7/0/0 |
+| 7 | 15/0/0 | 15/0/0 | **13/0/0** | **13/0/0** | 15/0/0 |
+| 9 | 46/0/0 | 46/0/0 | **42/0/0** | **40/0/0** | 46/0/0 |
+| 11 | 424/0/0 | 424/0/0 | **419/0/0** | **382/0/0** | 424/0/0 |
+
+**子の profile の多重集合のみ (k も M(S) も不要) で G が全4盤混合 0 で決定**
+(q=11: 476,720位置を419クラスに分離)。さらに**多重数を落とした集合でも**
+混合 0 (382クラス)。
 
 ## 注意
 

@@ -55,6 +55,24 @@ invariant, unlike the artificial ordered keys rejected in K1404).
 - verify_cross.py is fail-closed (exit 1 on any mismatch) and passed with
   zero fails on the published fresh run (out/calibration.log).
 
+## Addendum (same day): minimality of the child-profile key
+
+The new depth-2 key is far from minimal. Fresh declaration
+(`DECLARATION-addendum.md`), engines extended with keys K1..K5:
+
+| q | K1=(k,childProf-ms) | K2=(M,childProf-ms) | K3=childProf-ms alone | K4=(k,M,childProf-SET) | K5=J control |
+|---:|---|---|---|---|---|
+| 5 | 7/0/0 | 7/0/0 | **6/0/0** | **6/0/0** | 7/0/0 |
+| 7 | 15/0/0 | 15/0/0 | **13/0/0** | **13/0/0** | 15/0/0 |
+| 9 | 46/0/0 | 46/0/0 | **42/0/0** | **40/0/0** | 46/0/0 |
+| 11 | 424/0/0 | 424/0/0 | **419/0/0** | **382/0/0** | 424/0/0 |
+
+**The multiset of the children's profiles ALONE (no k, no M(S)) determines G
+with zero mixed classes at all four boards** (q=11: 419 classes over 476,720
+positions), and even the SET of children's profiles (multiplicities dropped)
+suffices (382 classes). The python and node engines agree identically
+(out/min_q*.json, out/node_q*.json).
+
 ## Reproduce
 
 ```sh

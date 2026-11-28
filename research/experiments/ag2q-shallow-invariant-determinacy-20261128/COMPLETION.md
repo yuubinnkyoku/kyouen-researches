@@ -53,6 +53,24 @@ See README.md. Head lines:
 - Mechanism census for all (k,M)-mixed classes (childG multisets per g-group)
   and the 5|8.9.10.12 drill-down (G=1 ⟺ no child with G=1).
 
+## Addendum completion (same day)
+
+- Declared: `DECLARATION-addendum.md` commit `c8e16022488f20786e4f94db1759bb3bf5ccfbc5`
+  (HEAD pin `c0fc95d8e942334aac02a360b396bcd592c49de6`, our own K1405
+  publication, no parallel commits in between), scratch disclosed.
+- Fresh run (appended to out/fresh_run.log): minimality_keys.py q5..q11
+  (walls 0/0/2/32 s) and the node engine extended with keys K1..K5
+  (q11 81 s). All pre-registered values reproduced exactly; py == node
+  identical on all five keys at all four boards (ACCEPT 1-3 PASS).
+- verify_cross.py rerun after the addendum: VERIFY-PASS, zero fails.
+- Headline: the children's profile multiset ALONE (K3, 419 classes at q=11)
+  and even the children's profile SET (K4, 382 classes) determine G with
+  zero mixed classes at all four boards.
+- Disclosure: the node engine was extended post-main-publication with the
+  K1..K5 keys; its previously published values (kM/E/F/G/H/I/J) are unchanged
+  (the addendum fresh run regenerated out/node_q*.json and every old value
+  matched).
+
 ## Non-claims
 
 - Finite computation for q=5,7,9,11 only; no general-q extrapolation.

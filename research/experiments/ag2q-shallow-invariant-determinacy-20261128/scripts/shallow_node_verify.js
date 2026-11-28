@@ -174,6 +174,8 @@ function main() {
   const mk = (name) => { res[name] = { cls: new Map(), }; };
   mk('kM'); mk('E_kM_sechist'); mk('F_k_sechist'); mk('G_kM_sechist_childM');
   mk('H_kM_sechist_profile'); mk('I_kM_childProfile'); mk('J_kM_childM_childProfile');
+  mk('K1_k_childProfile'); mk('K2_M_childProfile'); mk('K3_childProfile');
+  mk('K4_kM_childProfileSet'); mk('K5_kM_childMP');
   const mech = new Map(); // Ekey -> g -> Map(childG -> count)
   const histCache = new Map();
   for (const [m, r] of memo.entries()) {
@@ -205,7 +207,12 @@ function main() {
         ['G_kM_sechist_childM', `${ekey}|${cms.join(',')}`],
         ['H_kM_sechist_profile', `${ekey}|${profstr(m)}`],
         ['I_kM_childProfile', `${k}|${Ms}|${cps.join(',')}`],
-        ['J_kM_childM_childProfile', `${k}|${Ms}|${cmps.join(',')}`]]) {
+        ['J_kM_childM_childProfile', `${k}|${Ms}|${cmps.join(',')}`],
+        ['K1_k_childProfile', `${k}|${cps.join(',')}`],
+        ['K2_M_childProfile', `${Ms}|${cps.join(',')}`],
+        ['K3_childProfile', cps.join(',')],
+        ['K4_kM_childProfileSet', `${k}|${Ms}|${[...new Set(cps)].join(',')}`],
+        ['K5_kM_childMP', `${k}|${Ms}|${cmps.join(',')}`]]) {
       let d = res[name].cls.get(key);
       if (!d) { d = new Map(); res[name].cls.set(key, d); }
       d.set(r.g, (d.get(r.g) || 0) + 1);

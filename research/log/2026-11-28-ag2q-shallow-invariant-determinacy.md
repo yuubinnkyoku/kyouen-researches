@@ -48,6 +48,14 @@
   独立実装の design assert が効いた好例。
 - (c) node の `Math.max(...476k引数)` は stack overflow する — ループで集計。
 
+## 同日 addendum — 子profileキーの最小性 (宣言 c8e16022・fresh一致・py==node)
+
+K1405 の I キーが最小かを追加検定したところ、さらに強い結果:
+**子の profile 多重集合のみ (k・M なし) で4盤とも混合 0** (K3・q11: 419クラス)、
+**多重数を落とした集合でも混合 0** (K4・q11: 382クラス)。out/min_q*.json・
+node engine に K1..K5 を追加して再検証 (全キー py==node 同一・
+verify_cross 再RUN PASS・事前登録値と fresh 完全一致)。
+
 ## レジューム
 
 - (a) 次候補: ①q=13 錐 DP (>u128 mask・C 実装) での K1405 補題と
