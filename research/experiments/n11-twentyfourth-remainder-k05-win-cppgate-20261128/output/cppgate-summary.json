@@ -1,0 +1,21 @@
+{
+ "schema": "n11-twentyfourth-remainder-k05-cppgate-summary-v1",
+ "declaration_commit": "a4ac3b2d",
+ "gate": "GATE-PASS",
+ "results": {
+  "k05": "84,15000000,1,10959413",
+  "anchor-at2m": "98,2000000,0,2000000",
+  "anchor-aj001": "84,30000000,2,5156075",
+  "anchor-af039": "89,30000000,2,19234232"
+ },
+ "runner_pair_determinism": true,
+ "tamper_battery": "5/5 fail-closed (T1 expected tamper exit 43 + GATE-FAIL audit line; T2 raw node tamper determinism mismatch exit 42; T3 input legal-field tamper exit 43 - the C++ driver echoes the tampered legal field rather than cross-checking it, the runner expected-row pin catches it fail-closed; T4 status-log GATE-PASS line deletion detected by the battery integrity check; clean control re-PASS), all restores byte-verified",
+ "gate_source_sha256": {
+  "kyouen_dfpn_root.cpp": "9193f5b6065e0fbcad2ef7c65f386187701cafa1f5b718cc35a5cbb0d138f92e",
+  "kyouen_residual_micro.hpp": "5976935dcfccb9b5a26fa68f8de20868ce45363dd8c372dcd67d9b841167e7f5",
+  "n11_s5_quarantine.hpp": "2e36d69481fafcde7aede8ae4fedf3d5477f91ee9846bcd4ae2975f32a4ba1a5",
+  "build": "zig 0.13.0 c++ -std=c++20 -O2 (tarball pin d45312e61ebcc48032b77bc4cf7fd6915c11fa16e4aad116b66c9468211230ea)"
+ },
+ "status_guard": "pillar bookkeeping only; NO verdict consumed; 11x11 UNKNOWN",
+ "k05_raw_pair_node_exact": "raws differ ONLY in the wall_s fields (22/23, host-dependent bookkeeping); all replay-row fields byte-equal"
+}
