@@ -1,0 +1,33 @@
+{
+ "schema": "n11-k03-900687-15m-win-adoption-manifest-v1",
+ "base": {
+  "path": "merged-exact-s5-chain-plus-k01-355050-l50m-20261128.cache",
+  "sha256": "3b83d82a67ec4ab2bf1f7e5b8919ae30ca9575d2e9e3267bc5d2fade4672ca74",
+  "rows": 6910,
+  "win": 228,
+  "loss": 6682
+ },
+ "rows": [
+  {
+   "name": "k03",
+   "key": "1152921504624672768:68720525312",
+   "result": 1,
+   "nodes": 2593751,
+   "class_index": 34269
+  }
+ ],
+ "expected_merged_shape": {
+  "rows": 6911,
+  "win": 229,
+  "loss": 6682
+ },
+ "merger_sha256": "907119610034fb2aebfde012550a4129dfa3b086c6de11194e856747ac74606a",
+ "kits": {
+  "replica": "n11-twentythird-remainder-reescalation-20261128 (84006a12)",
+  "cppgate": "n11-twentythird-remainder-k03-win-cppgate-20261128 (54cfe9d3)",
+  "thirdimpl": "n11-twentythird-remainder-k03-thirdimpl-20261128 (54cfe9d3; flat thirdimpl-summary v1 format; ti line lists nodes before expansions)"
+ },
+ "owner_union_precheck": "[30341, 34269] recomputed on the adoption host from the frozen graph AND inherited from the published twenty-third remainder reescalation batch-summary with exact agreement; measured at BASE 3b83d82a on this host (graph 54f9c364 + update8 b658290a + head cache; census recount 34,344/176/39/390 identical to the published k01 355050 adoption reaudit SCEN census): 30341 unknown, 34269 already excluded_now (pre-exclusion); this adoption resolves one cost-unknown of the serving class 34269 (unknown_now 6 -> 5, ladder stay expected, NO class exit), so the follow-up reaudit measures the k03 owner-class flips (naive prediction: exactly 1 flip, 30341 unknown -> excluded_now; the measured census replaces the naive prediction)",
+ "nodes_total_bookkeeping": 2593751,
+ "status_guard": "adoption bookkeeping only; NO verdict consumed; 11x11 UNKNOWN"
+}

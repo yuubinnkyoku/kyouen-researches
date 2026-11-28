@@ -1,0 +1,18 @@
+N1-replica-norepin: rc=1 FAIL-CLOSED :: GATE FAILED: kit MANIFEST mismatch: n11-twentythird-remainder-reescalation-20261128/raws/raws-at15m-k03-p2.raw
+BATTERY CASE N1 : PASS
+N2-gate-norepin: rc=1 FAIL-CLOSED :: GATE FAILED: kit MANIFEST mismatch: n11-twentythird-remainder-k03-win-cppgate-20261128/output/raw/k03.p1.out
+BATTERY CASE N2 : PASS
+N3-ti-norepin: rc=1 FAIL-CLOSED :: GATE FAILED: kit MANIFEST mismatch: n11-twentythird-remainder-k03-thirdimpl-20261128/output/ti/k03.p2.txt
+BATTERY CASE N3 : PASS
+T1-replica-pair: rc=1 FAIL-CLOSED :: GATE FAILED: replica pair mismatch k03
+BATTERY CASE T1 : PASS
+T2-ti-pair: rc=1 FAIL-CLOSED :: GATE FAILED: third-impl pair mismatch k03
+BATTERY CASE T2 : PASS
+T3-livegate: rc=1 FAIL-CLOSED :: GATE FAILED: live gate raw != published raw k03
+BATTERY CASE T3 : PASS
+T4-quarantine: rc=1 FAIL-CLOSED :: GATE FAILED: quarantined key k03
+BATTERY CASE T4 : PASS
+T5-freshness: rc=1 FAIL-CLOSED :: GATE FAILED: freshness: k03 present in BASE
+BATTERY CASE T5 : PASS
+clean-control: PASS kitout byte-identical: True
+BATTERY CASE C : PASS
