@@ -1,10 +1,19 @@
 #!/bin/sh
 # Deterministic regeneration of all outputs. Requires zig 0.13.0 (zig c++ -std=c++20 -O2) and python3.
+# ZIG can be supplied via env var; otherwise a zig on PATH or next to the kit root is used.
 set -e
-cd "$(dirname "$0")"
-ZIG=${ZIG:-../../zig-linux-x86_64-0.13.0/zig}
-$ZIG c++ -std=c++20 -O2 -o dircover dircover.cc
-cd ..
+KITROOT="$(cd "$(dirname "$0")/.." && pwd)"
+if [ -z "$ZIG" ]; then
+  if command -v zig >/dev/null 2>&1; then ZIG=zig; fi
+fi
+if [ -z "$ZIG" ]; then
+  for c in "$KITROOT/zig-linux-x86_64-0.13.0/zig" "$KITROOT/../zig-linux-x86_64-0.13.0/zig" "$HOME/zig/zig-linux-x86_64-0.13.0/zig"; do
+    if [ -x "$c" ]; then ZIG="$c"; break; fi
+  done
+fi
+if [ -z "$ZIG" ]; then echo "zig not found; set ZIG=/path/to/zig" >&2; exit 1; fi
+cd "$KITROOT"
+$ZIG c++ -std=c++20 -O2 -o scripts/dircover scripts/dircover.cc
 mkdir -p out
 ./scripts/dircover enum 2 > out/out_enum_q4.json
 ./scripts/dircover enum 3 > out/out_enum_q8.json
