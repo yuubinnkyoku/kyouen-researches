@@ -1,0 +1,37 @@
+# n11 k06 957713 15M canonical adoption increment
+#   (n11-k06-957713-15m-adoption-20261129, 2026-11-29) -
+#   fresh 1-row increment: 1 WIN (k06 1152921504624676864:68719476736,
+#   s5 index 957713, serving class 34269).  The canonical head of
+#   record advances from merged-exact-s5-chain-plus-k05-956329-15m
+#   (sha256 dadd3d4d..., 6,913 rows WIN 231 / LOSS 6,682) by consuming
+#   exactly the 1 published k06 957713 15M WIN row.  Sources of
+#   record (all re-verified live by this maker against published
+#   bytes): the k06 957713 15M reescalation kit (replica
+#   15M cold pair WIN(1) nodes 2,530,544 = 16.9% of budget), the
+#   C++ scrutiny gate kit (GATE-PASS with live runner re-run at the
+#   15M budget, anchors 3/3) and the third-impl corroboration kit
+#   (third_impl.js pin 08ea958f, WIN(1) expansions 1,605,193, nodes
+#   2,921,465 x2 identical; the published ti line lists nodes
+#   before expansions, the maker parses positions 6/7 accordingly).
+# Every adopted key is fresh to BASE dadd3d4d... (absent from the
+#   canonical head), quarantine-free and canonical-safe per
+#   s5_evidence_policy; adopted node total 2,530,544
+#   (bookkeeping, never verdicts).
+# NO root verdict is consumed. This adoption resolves one
+#   cost-unknown of the serving class 34269 (unknown_now 4 -> 3
+#   expected, ladder stay expected, NO class exit), so the follow-up
+#   flip-census reaudit measures the k06 owner-class flips
+#   (owner union precheck [34207, 34269, 34912], INHERITED
+#   from the published k06 957713 15M reescalation batch-summary -
+#   graph-invariant from the frozen graph 54f9c364, NOT recomputed
+#   on this host; the published owner-status premeasure commit
+#   192331f3 measured at BASE d1d68c24: class 34207 unknown, class
+#   34912 pre-excluded, serving class 34269 excluded_now with
+#   ladder unknown_now 4 -> 3 expected - naive 1-flip prediction
+#   [34207] to be confirmed by the reaudit; the shared-owner
+#   pre-exclusion caveat applies); nodes are bookkeeping, never
+#   verdicts;
+#   the standard 11x11 empty board, every central-reply root, the
+#   two-stone root {60,27} and its remaining third moves
+#   {100,108} stay UNKNOWN.
+s5verdict,1152921504624676864,68719476736,5,1,2530544
