@@ -9,6 +9,7 @@ first-admissible-k values 12/13/15/18/18/18/20 for q=49/64/81/121/125/128/169.
 import json, functools, sys
 from math import comb
 
+
 def maxsum(q, k, M):
     h = k // 2
     C = q + 1
