@@ -1,0 +1,38 @@
+# n11 k08 958143 15M canonical adoption increment
+#   (n11-k08-958143-15m-adoption-20261129, 2026-11-29) -
+#   fresh 1-row increment: 1 WIN (k08 1152921504607899648:73014444032,
+#   s5 index 958143, serving class 34269).  The canonical head of
+#   record advances from merged-exact-s5-chain-plus-k07-958080-15m
+#   (sha256 5a4234a1..., 6,915 rows WIN 233 / LOSS 6,682) by consuming
+#   exactly the 1 published k08 958143 15M WIN row.  Sources of
+#   record (all re-verified live by this maker against published
+#   bytes): the k08 958143 15M reescalation kit (fresh replica
+#   15M cold pair WIN(1) nodes 2,236,690 = 14.9% of budget, pair
+#   node-identical, batch-summary cross-checked G2b, scratch-
+#   disclosed pair byte-identical to the fresh p2 raw G2c) and the
+#   C++ scrutiny gate evidence kit (GATE-PASS with live runner
+#   re-run at the 15M budget; 2-implementation node-exact WIN
+#   agreement, k06 adoption precedent; NO third implementation
+#   exists for k08, disclosed).
+# Every adopted key is fresh to BASE 5a4234a1... (absent from the
+#   canonical head), quarantine-free and canonical-safe per
+#   s5_evidence_policy; adopted node total 2,236,690
+#   (bookkeeping, never verdicts).
+# NO root verdict is consumed. This adoption resolves the LAST
+#   cost-unknown of the serving class 34269 (unknown_now 1 -> 0
+#   expected), the FIRST serving-class closure ladder EXIT,
+#   triggering the 25th fresh closure-ladder-top selection; the
+#   owner union precheck [34269, 34912] is INHERITED from the
+#   published k08 15M reescalation batch-summary - graph-invariant
+#   from the frozen graph 54f9c364, NOT recomputed on this host;
+#   the published owner-status premeasure (commit 3a72c647,
+#   measured fresh at head 5a4234a1) says BOTH owners are
+#   pre-excluded -> naive ZERO status flips on WIN adoption, with
+#   34912 unknown_now 55 -> 54 via its OWN row (k06-precedent
+#   rank-region churn watch) to be confirmed by the follow-up
+#   flip-census reaudit; update8 resolved 301 -> 302 expected;
+#   nodes are bookkeeping, never verdicts;
+#   the standard 11x11 empty board, every central-reply root, the
+#   two-stone root {60,27} and its remaining third moves
+#   {100,108} stay UNKNOWN.
+s5verdict,1152921504607899648,73014444032,5,1,2236690
