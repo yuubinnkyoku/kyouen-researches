@@ -1,0 +1,56 @@
+{
+ "experiment": "ag2q-nc6-closed-form-20261129",
+ "declaration_commit": "609d58eaec746f5da96824f1a85a78cf645c55ca",
+ "head_pin": "3790bd1e82f618b0ce1aa0511bf93ffeb3d6303f",
+ "provenance": {
+  "verify_stab_independent.py": "verbatim copy (GFx class reuse) from research/experiments/ag2q-pg9-complete-6arc-stabilizer-isomorphism-20261129/ (K1431 kit, commit b5fadc13), with out2->out path normalization only in this kit copy"
+ },
+ "files": [
+  {
+   "path": "nc6_closed_form.py",
+   "sha256": "8c0fd1a5ac5ea6482ea864064d43785cfa503d2cd857582aab7f1aeadb5f8f5f",
+   "bytes": 4977
+  },
+  {
+   "path": "verify_nc6_independent.py",
+   "sha256": "f6e92dc1c03f2e70c9ba0c0b51cdf8a91f5840c8379620e97c7b4f890fcd1adc",
+   "bytes": 10117
+  },
+  {
+   "path": "verify_stab_independent.py",
+   "sha256": "58e8361be05afa7c690e50244b766afa285b126d389e7cb04884e5e4eaf4c005",
+   "bytes": 13618
+  },
+  {
+   "path": "PROOF.md",
+   "sha256": "f966bacde3deb982bc4701b82f3a21de2ac6267e0ca0366b5c4aaa29b660e425",
+   "bytes": 4133
+  },
+  {
+   "path": "README.md",
+   "sha256": "d062a9c6238f2cd6037796a1838a35ca2dfbcb10703c43ed21e5a4ecbd13b99c",
+   "bytes": 1601
+  },
+  {
+   "path": "fresh_run.sh",
+   "sha256": "e90ef17d8b6de4942a2c40e5183c1f47b8f2a062631d27507d2c817771857e4f",
+   "bytes": 638
+  },
+  {
+   "path": "DECLARATION.md",
+   "sha256": "1d5704d66c150ae0f9536f1a790dca18f28c8de4d4ac7661eb48937dc5a639fd",
+   "bytes": 2454
+  },
+  {
+   "path": "out/nc6_closed_form.json",
+   "sha256": "82ace8cf34ff67e60a5aa0facbe628b887cf11547127cd2b9fb677430879c0cc",
+   "bytes": 5625
+  },
+  {
+   "path": "out/verify_nc6_independent.json",
+   "sha256": "2ff7bd770c2ac5883675e820909d96543b9e81ae55a044ded2b7f1e72a5137c7",
+   "bytes": 2394
+  }
+ ],
+ "note": "MANIFEST.json itself is not pinned (added last)."
+}

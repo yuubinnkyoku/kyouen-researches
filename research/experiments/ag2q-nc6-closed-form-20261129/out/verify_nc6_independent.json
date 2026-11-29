@@ -1,0 +1,165 @@
+{
+ "all_pass": true,
+ "total": 5,
+ "failed": 0,
+ "checks": [
+  {
+   "check": "V1_conic_bruteforce_Ni_and_conic_type",
+   "pass": true,
+   "detail": {
+    "4": {
+     "N": [
+      288,
+      240,
+      480
+     ],
+     "expected": [
+      288,
+      240,
+      480
+     ],
+     "conic_type": 0
+    },
+    "5": {
+     "N": [
+      1000,
+      600,
+      1500
+     ],
+     "expected": [
+      1000,
+      600,
+      1500
+     ],
+     "conic_type": 1000
+    },
+    "7": {
+     "N": [
+      6174,
+      2352,
+      8232
+     ],
+     "expected": [
+      6174,
+      2352,
+      8232
+     ],
+     "conic_type": 197568
+    },
+    "8": {
+     "N": [
+      12544,
+      4032,
+      16128
+     ],
+     "expected": [
+      12544,
+      4032,
+      16128
+     ],
+     "conic_type": 1279488
+    },
+    "9": {
+     "N": [
+      23328,
+      6480,
+      29160
+     ],
+     "expected": [
+      23328,
+      6480,
+      29160
+     ],
+     "conic_type": 6259680
+    }
+   }
+  },
+  {
+   "check": "V2_ag7_six_caps_dfs",
+   "pass": true,
+   "detail": {
+    "count": 460992,
+    "expected": 460992,
+    "note": "independent DFS re-derives #AG6(7); with Lemma C ratio gives PG6=1094856 vs K1430"
+   }
+  },
+  {
+   "check": "V3_lemmaC_q7_consistency",
+   "pass": true,
+   "detail": {
+    "pg6_from_AG7_and_LemmaC": 1094856,
+    "published_K1430": 1094856
+   }
+  },
+  {
+   "check": "V4_pg7_six_arcs_dfs",
+   "pass": true,
+   "detail": {
+    "count": 1094856,
+    "expected": 1094856,
+    "note": "independent PG(2,7) DFS directly re-derives K1430 Theorem 1 at q=7"
+   }
+  },
+  {
+   "check": "V5_nc6_q7_from_scratch",
+   "pass": true,
+   "detail": {
+    "ag7": 460992,
+    "conic_type7": 197568,
+    "nc6_7": 263424,
+    "expected": 263424
+   }
+  }
+ ],
+ "conic_censuses": {
+  "4": {
+   "N": [
+    288,
+    240,
+    480
+   ],
+   "n_conics": 1008,
+   "conic_type_direct": 0
+  },
+  "5": {
+   "N": [
+    1000,
+    600,
+    1500
+   ],
+   "n_conics": 3100,
+   "conic_type_direct": 1000
+  },
+  "7": {
+   "N": [
+    6174,
+    2352,
+    8232
+   ],
+   "n_conics": 16758,
+   "conic_type_direct": 197568
+  },
+  "8": {
+   "N": [
+    12544,
+    4032,
+    16128
+   ],
+   "n_conics": 32704,
+   "conic_type_direct": 1279488
+  },
+  "9": {
+   "N": [
+    23328,
+    6480,
+    29160
+   ],
+   "n_conics": 58968,
+   "conic_type_direct": 6259680
+  }
+ },
+ "ag7_six_caps": 460992,
+ "pg7_six_arcs": 1094856,
+ "conic_type7": 197568,
+ "nc6_7": 263424
+}
