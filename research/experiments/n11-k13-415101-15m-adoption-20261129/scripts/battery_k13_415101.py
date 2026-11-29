@@ -109,8 +109,8 @@ if CASE in ("ALL", "T5"):
         repin(d/ESC/"MANIFEST-sha256.txt", "batch-summary.json", sha(b))
         m = d/"make_adoption_k13_415101.py"
         src = m.read_text().replace('BASE_SHA = "ad76f55218f8556f56f972fa568e983cd51dc35543295d6e9f467d51e1a27864"',
-                                f'BASE_SHA = "{sha(h)}"').replace("BASE_ROWS, BASE_WIN, BASE_LOSS = 6920, 234, 6886",
-                                "BASE_ROWS, BASE_WIN, BASE_LOSS = 6921, 234, 6887")
+                                f'BASE_SHA = "{sha(h)}"').replace("BASE_ROWS, BASE_WIN, BASE_LOSS = 6920, 234, 6686",
+                                "BASE_ROWS, BASE_WIN, BASE_LOSS = 6921, 234, 6687")
         m.write_text(src)
         return expect_fail("T5-freshness", d, "freshness: k13 present in BASE")
     do("T5", c)
