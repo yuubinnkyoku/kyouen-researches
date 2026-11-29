@@ -1,0 +1,248 @@
+{
+ "F": [
+  0,
+  1,
+  8
+ ],
+ "M_bitmasks": [
+  64,
+  256,
+  1024,
+  1088,
+  1344
+ ],
+ "cone_maximal_counts": {
+  "10": 40,
+  "6": 510,
+  "8": 30
+ },
+ "cone_size": 5564,
+ "degenerate_groups": {
+  "[[0, 0, 0, 0, 1], 2, 8]": {
+   "0": 840
+  },
+  "[[0, 0, 0, 0, 1], 3, 7]": {
+   "1": 1400
+  },
+  "[[0, 0, 0, 0, 1], 4, 6]": {
+   "0": 1400
+  },
+  "[[0, 0, 1, 0, 0], 2, 6]": {
+   "0": 300
+  },
+  "[[3, 0, 1, 0, 1], 24, 4]": {
+   "0": 1
+  }
+ },
+ "distinct_M": 5,
+ "distinct_profiles": 10,
+ "impl": "py-cone-even",
+ "max_g": 1,
+ "minM_parity_violations": 0,
+ "mixed_signatures": [],
+ "positions_by_k_g": {
+  "10": {
+   "0": 40
+  },
+  "3": {
+   "1": 1
+  },
+  "4": {
+   "0": 43
+  },
+  "5": {
+   "1": 570
+  },
+  "6": {
+   "0": 2210
+  },
+  "7": {
+   "1": 1550
+  },
+  "8": {
+   "0": 870
+  },
+  "9": {
+   "1": 280
+  }
+ },
+ "profile_vectors": [
+  [
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   2,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
+   3,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
+   3,
+   0,
+   1,
+   0,
+   1
+  ],
+  [
+   35,
+   0,
+   4,
+   0,
+   6
+  ],
+  [
+   36,
+   0,
+   3,
+   0,
+   7
+  ],
+  [
+   36,
+   0,
+   6,
+   0,
+   4
+  ],
+  [
+   510,
+   0,
+   30,
+   0,
+   40
+  ]
+ ],
+ "q": 8,
+ "results": {
+  "E_kM_sechist": {
+   "classes": 13,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "F_k_sechist": {
+   "classes": 8,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "G_kM_sechist_childM": {
+   "classes": 16,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "H_kM_sechist_profile": {
+   "classes": 16,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "I_kM_childProfile": {
+   "classes": 16,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "J_kM_childM_childProfile": {
+   "classes": 16,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "K1_k_childProfile": {
+   "classes": 16,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "K2_M_childProfile": {
+   "classes": 16,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "K3_childProfile": {
+   "classes": 14,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "K4_kM_childProfileSet": {
+   "classes": 14,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "K5_kM_childMP": {
+   "classes": 16,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "kM": {
+   "classes": 13,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  }
+ },
+ "sechist_formula_mismatches": 0,
+ "signature_g": {
+  "10|10": {
+   "0": 40
+  },
+  "3|6.8.10": {
+   "1": 1
+  },
+  "4|6.8.10": {
+   "0": 43
+  },
+  "5|6.10": {
+   "1": 270
+  },
+  "5|6.8.10": {
+   "1": 300
+  },
+  "6|10": {
+   "0": 1400
+  },
+  "6|6": {
+   "0": 510
+  },
+  "6|8": {
+   "0": 300
+  },
+  "7|10": {
+   "1": 1400
+  },
+  "7|8": {
+   "1": 150
+  },
+  "8|10": {
+   "0": 840
+  },
+  "8|8": {
+   "0": 30
+  },
+  "9|10": {
+   "1": 280
+  }
+ },
+ "submask_work": 10160,
+ "uniform_parity_violations": 0
+}

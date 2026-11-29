@@ -1,0 +1,224 @@
+{
+ "F": [
+  0,
+  1,
+  7
+ ],
+ "M_bitmasks": [
+  64,
+  128,
+  192,
+  256,
+  320,
+  448
+ ],
+ "cone_maximal_counts": {
+  "6": 330,
+  "7": 5,
+  "8": 21
+ },
+ "cone_size": 993,
+ "degenerate_groups": {
+  "[[0, 0, 1], 2, 6]": {
+   "0": 210
+  },
+  "[[1, 0, 0], 5, 5]": {
+   "1": 30
+  }
+ },
+ "distinct_M": 6,
+ "distinct_profiles": 12,
+ "impl": "py-cone-even",
+ "max_g": 2,
+ "minM_parity_violations": 30,
+ "mixed_signatures": [],
+ "positions_by_k_g": {
+  "3": {
+   "1": 1
+  },
+  "4": {
+   "0": 31
+  },
+  "5": {
+   "1": 240,
+   "2": 30
+  },
+  "6": {
+   "0": 540,
+   "1": 20
+  },
+  "7": {
+   "0": 5,
+   "1": 105
+  },
+  "8": {
+   "0": 21
+  }
+ },
+ "profile_vectors": [
+  [
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   1,
+   0
+  ],
+  [
+   1,
+   0,
+   0
+  ],
+  [
+   3,
+   0,
+   1
+  ],
+  [
+   4,
+   0,
+   1
+  ],
+  [
+   4,
+   1,
+   0
+  ],
+  [
+   5,
+   0,
+   0
+  ],
+  [
+   30,
+   0,
+   3
+  ],
+  [
+   31,
+   1,
+   3
+  ],
+  [
+   33,
+   0,
+   4
+  ],
+  [
+   33,
+   2,
+   3
+  ],
+  [
+   330,
+   5,
+   21
+  ]
+ ],
+ "q": 7,
+ "results": {
+  "E_kM_sechist": {
+   "classes": 12,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "F_k_sechist": {
+   "classes": 6,
+   "mixed_classes": 3,
+   "mixed_positions": 940
+  },
+  "G_kM_sechist_childM": {
+   "classes": 15,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "H_kM_sechist_profile": {
+   "classes": 15,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "I_kM_childProfile": {
+   "classes": 15,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "J_kM_childM_childProfile": {
+   "classes": 15,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "K1_k_childProfile": {
+   "classes": 15,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "K2_M_childProfile": {
+   "classes": 15,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "K3_childProfile": {
+   "classes": 13,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "K4_kM_childProfileSet": {
+   "classes": 13,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "K5_kM_childMP": {
+   "classes": 15,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "kM": {
+   "classes": 12,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  }
+ },
+ "sechist_formula_mismatches": 0,
+ "signature_g": {
+  "3|6.7.8": {
+   "1": 1
+  },
+  "4|6.7.8": {
+   "0": 16
+  },
+  "4|6.8": {
+   "0": 15
+  },
+  "5|6": {
+   "1": 30
+  },
+  "5|6.7": {
+   "2": 30
+  },
+  "5|6.8": {
+   "1": 210
+  },
+  "6|6": {
+   "0": 330
+  },
+  "6|7": {
+   "1": 20
+  },
+  "6|8": {
+   "0": 210
+  },
+  "7|7": {
+   "0": 5
+  },
+  "7|8": {
+   "1": 105
+  },
+  "8|8": {
+   "0": 21
+  }
+ },
+ "submask_work": 3392,
+ "uniform_parity_violations": 0
+}
