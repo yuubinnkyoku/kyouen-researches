@@ -1,0 +1,58 @@
+{
+ "kit": "ag2q-pg-6arc-counting-trichotomy-20261129",
+ "K": "K1430",
+ "declaration": "research/log/2026-11-29-ag2q-pg-6arc-counting-trichotomy-K1430-declaration.md",
+ "declaration_commit": "14c71183",
+ "rerun": "./fresh_run.sh (~50 s total: 22 s python, 18 s node, 13 s verify)",
+ "note": "census_dfs.json and pg_census_dfs.json each carry failed=1: the q=9 pre-registered conjecture-based expectations, refuted by the machine (documented refutation, see PROOF.md 8.1 and 10). All calibrations (q=5,7,8 published values, q=9 totals vs Theorem 1 / Lemma C) pass.",
+ "files": {
+  "gfpg.py": {
+   "sha256": "cb502306fabb4aef53705fb2fdc0a13dc0e5fdb36522d3e263f51ddbfc91631f",
+   "bytes": 9671
+  },
+  "exp_pg6arc.py": {
+   "sha256": "5341ca43a980fc84da87d2748b424cdca4963d3bfdb5bb035403ddd9792b25f0",
+   "bytes": 32652
+  },
+  "census_dfs.js": {
+   "sha256": "0917d812169ffed9ddcef7d2d8137ed27769261bce762df45982671eed35aa31",
+   "bytes": 5684
+  },
+  "pg_census_dfs.js": {
+   "sha256": "1715325e9e94b4e476f38c4916f42eb04fd24346a416823ee67450c9b28ad883",
+   "bytes": 6517
+  },
+  "verify_independent.py": {
+   "sha256": "afce06a22d004c713678fbb99dc81b43987139786ee6819535f3fb357b66309c",
+   "bytes": 8279
+  },
+  "PROOF.md": {
+   "sha256": "1a625593c4dc43fc5dd4fab17e5fe07c3379dfacb85bb392a46f901b673929a8",
+   "bytes": 13033
+  },
+  "README.md": {
+   "sha256": "800bc3dfbd7e4524bb78d0f73b779e117ad9f731dc75490595c1702541142eb1",
+   "bytes": 3430
+  },
+  "fresh_run.sh": {
+   "sha256": "47cbb457726b317dae3e30de7873d7e1bcdce338d648cca8032a837f2b13510c",
+   "bytes": 353
+  },
+  "out/exp_pg6arc.json": {
+   "sha256": "7c43df4905688a779da927f401ff9714785a4c4d531bfe99c2d3ce60f2e5d980",
+   "bytes": 7538
+  },
+  "out/census_dfs.json": {
+   "sha256": "6695b07c83b664face69ba4d62c0a45cb9f0bb8c11995cb07d30cd3ef82557be",
+   "bytes": 1179
+  },
+  "out/pg_census_dfs.json": {
+   "sha256": "1c39820e5ae04a314d6022a5ccbd8fd2e9109380554e548b7ab62bab824b1d59",
+   "bytes": 1363
+  },
+  "out/verify_independent.json": {
+   "sha256": "f0d7f81825c129259cd4bf0fe67d788a3d2950b071f8194b2d440a7b8c5504c6",
+   "bytes": 1715
+  }
+ }
+}

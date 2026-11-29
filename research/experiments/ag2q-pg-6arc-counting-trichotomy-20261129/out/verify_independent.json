@@ -1,0 +1,110 @@
+{
+ "all_pass": true,
+ "total": 7,
+ "failed": 0,
+ "checks": [
+  {
+   "check": "V_pg_census_q5",
+   "pass": true,
+   "detail": {
+    "q": 5,
+    "total": 3100,
+    "complete6": 3100,
+    "expect": [
+     3100,
+     3100
+    ],
+    "wall_s": 0.0
+   }
+  },
+  {
+   "check": "V_pg_census_q7",
+   "pass": true,
+   "detail": {
+    "q": 7,
+    "total": 1094856,
+    "complete6": 625632,
+    "expect": [
+     1094856,
+     625632
+    ],
+    "wall_s": 2.9
+   }
+  },
+  {
+   "check": "V_conic_dist_q5",
+   "pass": true,
+   "detail": {
+    "q": 5,
+    "n_conics": 3100,
+    "k_dist": {
+     "4": 1500,
+     "5": 600,
+     "6": 1000
+    },
+    "pg_conic_type": 3100,
+    "ag_conic_type": 1000
+   }
+  },
+  {
+   "check": "V_conic_dist_q7",
+   "pass": true,
+   "detail": {
+    "q": 7,
+    "n_conics": 16758,
+    "k_dist": {
+     "6": 8232,
+     "7": 2352,
+     "8": 6174
+    },
+    "pg_conic_type": 469224,
+    "ag_conic_type": 197568
+   }
+  },
+  {
+   "check": "V_conic_dist_q9",
+   "pass": true,
+   "detail": {
+    "q": 9,
+    "n_conics": 58968,
+    "k_dist": {
+     "8": 29160,
+     "9": 6480,
+     "10": 23328
+    },
+    "pg_conic_type": 12383280,
+    "ag_conic_type": 6259680
+   }
+  },
+  {
+   "check": "V_pg9_sample",
+   "pass": true,
+   "detail": {
+    "trials": 40000,
+    "conic_type": 9522,
+    "conic_complete": 0,
+    "exp_frac": 0.2381,
+    "got_frac": 0.2381,
+    "nonconic_complete": 514,
+    "exp_nc_frac": 0.0179,
+    "got_nc_frac": 0.0169
+   }
+  },
+  {
+   "check": "V_pg9_complete_stab",
+   "pass": true,
+   "detail": {
+    "samples": 5,
+    "stabs": [
+     60,
+     60,
+     60,
+     60,
+     60
+    ],
+    "hyp": "707616*60=|PGL(3,9)| -> consistent with single orbit, setwise stab 60"
+   }
+  }
+ ],
+ "wall_s": 13.2
+}
