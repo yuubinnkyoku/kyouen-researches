@@ -1,0 +1,103 @@
+{
+  "generated_by": "nc_probe_q9.js",
+  "kind": "[HEURISTIC] random cap sampling at q=9 (GF(9), seeded, deterministic)",
+  "q": 9,
+  "field": "GF(9)=GF(3)[t]/(t^2+1)",
+  "point_id": "y*9+x with GF(9) elements encoded 3*e0+e1",
+  "results": {
+    "t6": {
+      "size": 6,
+      "samples": 20000,
+      "conic_contained": 4787,
+      "nonconic": 15213,
+      "cap_check_failures": 0,
+      "nc_fraction": 0.76065,
+      "joint_nc_conic_complete_u": {
+        "NC_comp0_u0": 6924,
+        "CONIC_comp0_u1": 1495,
+        "CONIC_comp0_u0": 2459,
+        "NC_comp0_u1": 6892,
+        "CONIC_comp0_u2": 833,
+        "NC_comp1_u0": 256,
+        "NC_comp0_u2": 1141
+      },
+      "witness": [
+        17,
+        35,
+        48,
+        52,
+        54,
+        68
+      ],
+      "witness_cap_ok": true,
+      "witness_complete": {
+        "complete": false,
+        "uncovered": 13
+      },
+      "witness_u": 0,
+      "witness_conic_contained": false
+    },
+    "t7": {
+      "size": 7,
+      "samples": 20000,
+      "conic_contained": 2764,
+      "nonconic": 17236,
+      "cap_check_failures": 0,
+      "nc_fraction": 0.8618,
+      "joint_nc_conic_complete_u": {
+        "NC_comp0_u0": 15211,
+        "CONIC_comp0_u0": 2267,
+        "NC_comp1_u1": 1235,
+        "CONIC_comp0_u1": 221,
+        "CONIC_comp0_u2": 276,
+        "NC_comp1_u0": 790
+      },
+      "witness": [
+        2,
+        3,
+        13,
+        22,
+        42,
+        69,
+        80
+      ],
+      "witness_cap_ok": true,
+      "witness_complete": {
+        "complete": false,
+        "uncovered": 20
+      },
+      "witness_u": 0,
+      "witness_conic_contained": false
+    },
+    "t8": {
+      "size": 8,
+      "samples": 20000,
+      "conic_contained": 3141,
+      "nonconic": 16859,
+      "cap_check_failures": 0,
+      "nc_fraction": 0.84295,
+      "joint_nc_conic_complete_u": {
+        "NC_comp1_u0": 16859,
+        "CONIC_comp0_u0": 2571,
+        "CONIC_comp1_u2": 322,
+        "CONIC_comp0_u1": 248
+      },
+      "witness": [
+        6,
+        12,
+        28,
+        30,
+        43,
+        52,
+        64,
+        67
+      ],
+      "witness_cap_ok": true,
+      "witness_complete": {
+        "complete": true
+      },
+      "witness_u": 0,
+      "witness_conic_contained": false
+    }
+  }
+}

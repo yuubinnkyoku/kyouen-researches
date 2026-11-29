@@ -1,0 +1,350 @@
+{
+  "checks": [
+    {
+      "name": "V1 q=5 #3-caps",
+      "ok": true,
+      "detail": "py=2000 expected=2000"
+    },
+    {
+      "name": "V1 q=5 #3-caps JS match",
+      "ok": true,
+      "detail": "js=2000 py=2000"
+    },
+    {
+      "name": "V1 q=5 #4-caps",
+      "ok": true,
+      "detail": "py=6500 expected=6500"
+    },
+    {
+      "name": "V1 q=5 #4-caps JS match",
+      "ok": true,
+      "detail": "js=6500 py=6500"
+    },
+    {
+      "name": "V1 q=5 #5-caps",
+      "ok": true,
+      "detail": "py=6600 expected=6600"
+    },
+    {
+      "name": "V1 q=5 #5-caps JS match",
+      "ok": true,
+      "detail": "js=6600 py=6600"
+    },
+    {
+      "name": "V1 q=5 direct-3caps",
+      "ok": true,
+      "detail": "2000 vs 2000"
+    },
+    {
+      "name": "V1 q=7 #3-caps",
+      "ok": true,
+      "detail": "py=16464 expected=16464"
+    },
+    {
+      "name": "V1 q=7 #3-caps JS match",
+      "ok": true,
+      "detail": "js=16464 py=16464"
+    },
+    {
+      "name": "V1 q=7 #4-caps",
+      "ok": true,
+      "detail": "py=127596 expected=127596"
+    },
+    {
+      "name": "V1 q=7 #4-caps JS match",
+      "ok": true,
+      "detail": "js=127596 py=127596"
+    },
+    {
+      "name": "V1 q=7 #5-caps",
+      "ok": true,
+      "detail": "py=444528 expected=444528"
+    },
+    {
+      "name": "V1 q=7 #5-caps JS match",
+      "ok": true,
+      "detail": "js=444528 py=444528"
+    },
+    {
+      "name": "V1 q=7 direct-3caps",
+      "ok": true,
+      "detail": "16464 vs 16464"
+    },
+    {
+      "name": "V1 q=9 #3-caps",
+      "ok": true,
+      "detail": "py=77760 expected=77760"
+    },
+    {
+      "name": "V1 q=9 #3-caps JS match",
+      "ok": true,
+      "detail": "js=77760 py=77760"
+    },
+    {
+      "name": "V1 q=9 #4-caps",
+      "ok": true,
+      "detail": "py=1108080 expected=1108080"
+    },
+    {
+      "name": "V1 q=9 #4-caps JS match",
+      "ok": true,
+      "detail": "js=1108080 py=1108080"
+    },
+    {
+      "name": "V1 q=9 #5-caps",
+      "ok": true,
+      "detail": "py=8328096 expected=8328096"
+    },
+    {
+      "name": "V1 q=9 #5-caps JS match",
+      "ok": true,
+      "detail": "js=8328096 py=8328096"
+    },
+    {
+      "name": "V1 q=9 direct-3caps",
+      "ok": true,
+      "detail": "77760 vs 77760"
+    },
+    {
+      "name": "V2 q=5 N_i",
+      "ok": true,
+      "detail": "py=[1000, 600, 1500] closedform=[1000, 600, 1500] (prefilter=False)"
+    },
+    {
+      "name": "V2 q=5 total = q^5-q^2",
+      "ok": true,
+      "detail": "3100"
+    },
+    {
+      "name": "V2 q=5 JS match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V2 q=7 N_i",
+      "ok": true,
+      "detail": "py=[6174, 2352, 8232] closedform=[6174, 2352, 8232] (prefilter=False)"
+    },
+    {
+      "name": "V2 q=7 total = q^5-q^2",
+      "ok": true,
+      "detail": "16758"
+    },
+    {
+      "name": "V2 q=7 JS match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V2 q=9 N_i",
+      "ok": true,
+      "detail": "py=[23328, 6480, 29160] closedform=[23328, 6480, 29160] (prefilter=True)"
+    },
+    {
+      "name": "V2 q=9 total = q^5-q^2",
+      "ok": true,
+      "detail": "58968"
+    },
+    {
+      "name": "V2 q=9 JS match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V3 q=5 m3",
+      "ok": true,
+      "detail": "count=16 expected=16"
+    },
+    {
+      "name": "V3 q=5 m4",
+      "ok": true,
+      "detail": "count=3 expected=3"
+    },
+    {
+      "name": "V3 q=5 m5",
+      "ok": true,
+      "detail": "count=1 expected=1"
+    },
+    {
+      "name": "V3 q=7 m3",
+      "ok": true,
+      "detail": "count=36 expected=36"
+    },
+    {
+      "name": "V3 q=7 m4",
+      "ok": true,
+      "detail": "count=5 expected=5"
+    },
+    {
+      "name": "V3 q=7 m5",
+      "ok": true,
+      "detail": "count=1 expected=1"
+    },
+    {
+      "name": "V3 q=9 m3",
+      "ok": true,
+      "detail": "count=64 expected=64"
+    },
+    {
+      "name": "V3 q=9 m4",
+      "ok": true,
+      "detail": "count=7 expected=7"
+    },
+    {
+      "name": "V3 q=9 m5",
+      "ok": true,
+      "detail": "count=1 expected=1"
+    },
+    {
+      "name": "V4 q=5 #5-caps = 6600 (K1423 census)",
+      "ok": true,
+      "detail": "6600"
+    },
+    {
+      "name": "V4 q=5 #6-caps = 1000 (K1423 census)",
+      "ok": true,
+      "detail": "1000"
+    },
+    {
+      "name": "V4 q=7 conic(6) = 197568 (K1427 Thm C)",
+      "ok": true,
+      "detail": "197568"
+    },
+    {
+      "name": "V4 q=7 #7-caps = 51744 (K1427 census)",
+      "ok": true,
+      "detail": "51744"
+    },
+    {
+      "name": "V4 q=7 #8-caps = 6174 (K1423/K1427)",
+      "ok": true,
+      "detail": "6174"
+    },
+    {
+      "name": "V4 q=11 #11-caps = 813120 (K1422)",
+      "ok": true,
+      "detail": "813120"
+    },
+    {
+      "name": "V4 q=11 #12-caps = 66550 (K1422)",
+      "ok": true,
+      "detail": "66550"
+    },
+    {
+      "name": "V4 q=5 3-caps divisibility",
+      "ok": true,
+      "detail": "2000"
+    },
+    {
+      "name": "V4 q=5 4-caps divisibility",
+      "ok": true,
+      "detail": "6500"
+    },
+    {
+      "name": "V4 q=7 3-caps divisibility",
+      "ok": true,
+      "detail": "16464"
+    },
+    {
+      "name": "V4 q=7 4-caps divisibility",
+      "ok": true,
+      "detail": "127596"
+    },
+    {
+      "name": "V4 q=9 3-caps divisibility",
+      "ok": true,
+      "detail": "77760"
+    },
+    {
+      "name": "V4 q=9 4-caps divisibility",
+      "ok": true,
+      "detail": "1108080"
+    },
+    {
+      "name": "V4 q=11 3-caps divisibility",
+      "ok": true,
+      "detail": "266200"
+    },
+    {
+      "name": "V4 q=11 4-caps divisibility",
+      "ok": true,
+      "detail": "6056050"
+    },
+    {
+      "name": "V4 NC_6(7) = 263424",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V4 q=7 E6+P6 = 189336",
+      "ok": true,
+      "detail": "189336"
+    },
+    {
+      "name": "V5 t6 witness cap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V5 t6 witness nonconic",
+      "ok": true,
+      "detail": "contained=False"
+    },
+    {
+      "name": "V5 t6 witness complete",
+      "ok": true,
+      "detail": "py=False js=False"
+    },
+    {
+      "name": "V5 t6 witness u",
+      "ok": true,
+      "detail": "py=0 js=0"
+    },
+    {
+      "name": "V5 t7 witness cap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V5 t7 witness nonconic",
+      "ok": true,
+      "detail": "contained=False"
+    },
+    {
+      "name": "V5 t7 witness complete",
+      "ok": true,
+      "detail": "py=False js=False"
+    },
+    {
+      "name": "V5 t7 witness u",
+      "ok": true,
+      "detail": "py=0 js=0"
+    },
+    {
+      "name": "V5 t8 witness cap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V5 t8 witness nonconic",
+      "ok": true,
+      "detail": "contained=False"
+    },
+    {
+      "name": "V5 t8 witness complete",
+      "ok": true,
+      "detail": "py=True js=True"
+    },
+    {
+      "name": "V5 t8 witness u",
+      "ok": true,
+      "detail": "py=0 js=0"
+    },
+    {
+      "name": "V5 t8 sampled NC 8-caps all complete u0",
+      "ok": true,
+      "detail": "['NC_comp1_u0']"
+    }
+  ],
+  "ALL_OK": true
+}
