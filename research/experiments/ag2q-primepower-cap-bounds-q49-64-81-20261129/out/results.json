@@ -1,0 +1,234 @@
+{
+ "bounds": {
+  "AG(2,49)": {
+   "lower": 12,
+   "lower_reason": "field-free lemmas A/B2/C (first_admissible_k=12)",
+   "upper": 19,
+   "upper_reason": "verified complete 19-cap witness (greedy terminal, both implementations)",
+   "status": "bounds only (exact minimum open)"
+  },
+  "PG(2,49)": {
+   "lower": 12,
+   "lower_reason": "D4 external-line reduction (every complete arc of this size range has an external line; deleting it gives an AG complete cap)",
+   "upper": 19,
+   "upper_reason": "D2: witness covers all q+1 directions, so cap + line at infinity is a complete arc",
+   "pg_external_lines_at_upper": 1672,
+   "status": "bounds only (exact minimum open)"
+  },
+  "AG(2,64)": {
+   "lower": 13,
+   "lower_reason": "field-free lemmas A/B2/C (first_admissible_k=13)",
+   "upper": 23,
+   "upper_reason": "verified complete 23-cap witness (greedy terminal, both implementations)",
+   "status": "bounds only (exact minimum open)"
+  },
+  "PG(2,64)": {
+   "lower": 13,
+   "lower_reason": "D4 external-line reduction (every complete arc of this size range has an external line; deleting it gives an AG complete cap)",
+   "upper": 23,
+   "upper_reason": "D2: witness covers all q+1 directions, so cap + line at infinity is a complete arc",
+   "pg_external_lines_at_upper": 2919,
+   "status": "bounds only (exact minimum open)"
+  },
+  "AG(2,81)": {
+   "lower": 15,
+   "lower_reason": "field-free lemmas A/B2/C (first_admissible_k=15)",
+   "upper": 27,
+   "upper_reason": "verified complete 27-cap witness (greedy terminal, both implementations)",
+   "status": "bounds only (exact minimum open)"
+  },
+  "PG(2,81)": {
+   "lower": 15,
+   "lower_reason": "D4 external-line reduction (every complete arc of this size range has an external line; deleting it gives an AG complete cap)",
+   "upper": 27,
+   "upper_reason": "D2: witness covers all q+1 directions, so cap + line at infinity is a complete arc",
+   "pg_external_lines_at_upper": 4780,
+   "status": "bounds only (exact minimum open)"
+  }
+ },
+ "witnesses": {
+  "q49_k19": [
+   0,
+   46,
+   113,
+   144,
+   208,
+   324,
+   514,
+   532,
+   640,
+   1077,
+   1448,
+   1463,
+   1473,
+   1743,
+   1780,
+   1962,
+   2138,
+   2151,
+   2335
+  ],
+  "q64_k23": [
+   1,
+   27,
+   78,
+   84,
+   528,
+   581,
+   725,
+   755,
+   1164,
+   1312,
+   1323,
+   1405,
+   1419,
+   1638,
+   2075,
+   2137,
+   2196,
+   2241,
+   2680,
+   2693,
+   2768,
+   3127,
+   3159
+  ],
+  "q81_k27": [
+   6,
+   23,
+   117,
+   384,
+   490,
+   801,
+   1526,
+   1667,
+   1672,
+   2168,
+   2583,
+   2840,
+   3200,
+   3220,
+   3615,
+   3723,
+   4044,
+   4340,
+   4370,
+   4477,
+   4657,
+   4845,
+   5001,
+   5889,
+   6034,
+   6213,
+   6466
+  ]
+ },
+ "verification": {
+  "q49_k19": {
+   "census_C": {
+    "k": 19,
+    "sec": 171,
+    "tan": 608,
+    "ext": 1671,
+    "lines": 2450,
+    "maxcnt": 2,
+    "unatt": 0,
+    "dirs": 50
+   },
+   "pyverifier": {
+    "p": 7,
+    "e": 2,
+    "q": 49,
+    "k": 19,
+    "sec": 171,
+    "tan": 608,
+    "ext": 1671,
+    "lines": 2450,
+    "dirs_covered": 50,
+    "all_dirs": true,
+    "cap": true,
+    "complete": true
+   },
+   "gate": "GATE-OK (both implementations agree)"
+  },
+  "q64_k23": {
+   "census_C": {
+    "k": 23,
+    "sec": 253,
+    "tan": 989,
+    "ext": 2918,
+    "lines": 4160,
+    "maxcnt": 2,
+    "unatt": 0,
+    "dirs": 65
+   },
+   "pyverifier": {
+    "p": 2,
+    "e": 6,
+    "q": 64,
+    "k": 23,
+    "sec": 253,
+    "tan": 989,
+    "ext": 2918,
+    "lines": 4160,
+    "dirs_covered": 65,
+    "all_dirs": true,
+    "cap": true,
+    "complete": true
+   },
+   "gate": "GATE-OK (both implementations agree)"
+  },
+  "q81_k27": {
+   "census_C": {
+    "k": 27,
+    "sec": 351,
+    "tan": 1512,
+    "ext": 4779,
+    "lines": 6642,
+    "maxcnt": 2,
+    "unatt": 0,
+    "dirs": 82
+   },
+   "pyverifier": {
+    "p": 3,
+    "e": 4,
+    "q": 81,
+    "k": 27,
+    "sec": 351,
+    "tan": 1512,
+    "ext": 4779,
+    "lines": 6642,
+    "dirs_covered": 82,
+    "all_dirs": true,
+    "cap": true,
+    "complete": true
+   },
+   "gate": "GATE-OK (both implementations agree)"
+  }
+ },
+ "greedy_hist": {
+  "q49_greedy40_seed1": "HIST 19:3 20:23 21:14 min=19",
+  "q64_greedy40_seed1": "HIST 23:8 24:19 25:5 26:2 27:6 min=23",
+  "q81_greedy40_seed1": "HIST 27:11 28:20 29:7 30:2 min=27"
+ },
+ "fields": {
+  "49": {
+   "p": 7,
+   "e": 2,
+   "modulus_lowdeg_first": "1,0,1 (verified irreducible by gfcap selftest)"
+  },
+  "64": {
+   "p": 2,
+   "e": 6,
+   "modulus_lowdeg_first": "1,1,0,0,0,0,1 (verified irreducible by gfcap selftest)"
+  },
+  "81": {
+   "p": 3,
+   "e": 4,
+   "modulus_lowdeg_first": "2,1,0,0,1 (verified irreducible by gfcap selftest)"
+  }
+ },
+ "heuristic_negative_search": {
+  "note": "SA NOTFOUND at k = greedy_min - 1 and below, terminal-subset and random init, multiple seeds/t0; search-effort context only, NOT a nonexistence claim."
+ }
+}
