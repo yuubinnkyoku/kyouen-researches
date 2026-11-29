@@ -1,0 +1,61 @@
+{
+ "experiment": "ag2q-evenchar-conic-cap-counting-charfree-20261129",
+ "declaration_commit": "d967484e",
+ "head_pin": "e4fe024215656df1fed8dd871c636e4241c744b4",
+ "date": "2026-11-29",
+ "note": "out/*.json は kit/fresh_run.sh 2回実行で byte 一致 (sha256 照合済み) を確認。",
+ "files": {
+  "DECLARATION.md": {
+   "sha256": "0fc681254a220a5a204aaf5e3f335751720821727bf36ae0810b99b3de4b8026",
+   "bytes": 5057
+  },
+  "PROOF.md": {
+   "sha256": "5696662190e90559e3f4d8f3aacd91af44faef151f2105bb75970aaf997cb4ce",
+   "bytes": 9408
+  },
+  "README.md": {
+   "sha256": "f0d61e36d418774223bcaf9587e5b161354ee19f820310bff5a8595f773c75db",
+   "bytes": 1989
+  },
+  "census.js": {
+   "sha256": "5c831d5ae0eb68d3880cddc3e60df4ae51c82c764df67a9b8da06cf368dbb630",
+   "bytes": 2213
+  },
+  "check.js": {
+   "sha256": "764173e67d4dc297d0a37984add1f4dfd79532c258717d053c1dd7c9a9387b96",
+   "bytes": 4070
+  },
+  "classify6.js": {
+   "sha256": "41afc77787ba43480739f2627ccbbffdd62d12ab1c39bb72771d6120199c6bd2",
+   "bytes": 7357
+  },
+  "conic_enum.js": {
+   "sha256": "8f83324fc30b72bc38bf6c34b71d5b4451ea5455cabb4a2f51eb1093637f039e",
+   "bytes": 3273
+  },
+  "fresh_run.sh": {
+   "sha256": "1fe4ef9a9346c9f386369bced981eb5ebfecb1a525a2bc8622aed85e48b28bfe",
+   "bytes": 1081
+  },
+  "gf.js": {
+   "sha256": "cb7a00195f31e0983ae1cf79734490eeaab572b795ee1435d55bb8101ab9237b",
+   "bytes": 660
+  },
+  "mult_check.js": {
+   "sha256": "6049cda8db86ff17d24ed36c761d05eb6b1c7237d168f888b4404bcbe964daba",
+   "bytes": 2504
+  },
+  "normal_forms.js": {
+   "sha256": "19adf10d08d2b53ccd232d1b5ad5b3f77e0ac566db91454d9bab2d669ce2b1a6",
+   "bytes": 3300
+  },
+  "sample_q8.js": {
+   "sha256": "84850734084fd52a278d699795db17cebd7a290deeb591ee03cf8e36f1979fb9",
+   "bytes": 2913
+  },
+  "verify_k1429.py": {
+   "sha256": "8d1e320e4cc1df643864fcef9358c6cc933ef462209c7cc361e7b621dac67986",
+   "bytes": 13811
+  }
+ }
+}
