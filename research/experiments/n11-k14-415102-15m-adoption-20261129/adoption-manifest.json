@@ -1,0 +1,32 @@
+{
+ "schema": "n11-k14-415102-15m-loss-adoption-manifest-v1",
+ "base": {
+  "path": "merged-exact-s5-chain-plus-k13-415101-15m-20261129.cache",
+  "sha256": "a53b5863975bca1a0704d0f02852ba8fd3ab14fa0839ea3732534b4308fbd939",
+  "rows": 6921,
+  "win": 234,
+  "loss": 6687
+ },
+ "rows": [
+  {
+   "name": "k14",
+   "key": "1152921504615236641:0",
+   "result": 2,
+   "nodes": 4440435,
+   "class_index": 12264
+  }
+ ],
+ "expected_merged_shape": {
+  "rows": 6922,
+  "win": 234,
+  "loss": 6688
+ },
+ "expected_merged_sha256": "2aa66d044d71ac018d0a0afb0427e0cebbb9484d1caf0fc23fb61de5f5f1db28",
+ "merge_procedure": "hand-merge (AMENDMENT): the pinned merger s5_union_merge.py (sha256 90711961...) is NOT republished in main and not reconstructible in this environment; G6 runs the hand-merge procedure calibrated byte-exact three times against published bytes (k10 head 4dced109 + k11 increment -> published k11 head dd36b1df; k11 head dd36b1df + k12 increment -> published k12 head ad76f552; k12 head ad76f552 + k13 increment -> published k13 head a53b5863)",
+ "kits": {
+  "reescalation": "n11-twentyfifth-remainder-k14-415102-15m-reescalation-20261129 (926572e6; C++ scrutiny gate fresh pair + kit raws-at15m pair byte-identical 46094590; batch-summary cross-checked G2b; scratch-disclosed pair byte-identity G2c; third_impl.js 08ea958f republished, G2d result-level corroboration LOSS(2) nodes 5168826; jsreplay runner not republished, amendment)"
+ },
+ "premeasure": "k14 LOSS-row adoption premeasure commit 51075bfc (SCEN scratch cache 2aa66d04 measured fresh at head a53b5863): ZERO class-status flips, ladder 796 stay, class 12264 rank-1 unknown_now 28 -> 27 via its OWN row, worklist 64,233 -> 64,232 (new head s5 415103 legal 78), update8 resolved 307 -> 308 at index 123 inside baseline, joint greedy 43,170 -> 43,169, exactly 1 per-root reroute (root 5); graph owner union [12264, 12277, 12278, 34336] (only 12264 shared with the k13 row's union), only 12264 inside the current closure ladder; the premeasure SCEN cache is byte-identical to this maker's hand-merge output (expected_merged_sha256) - hand-merge calibrated on k10->k11, k11->k12 and k12->k13 (published heads reproduced byte-exact) and reproduced pre-declaration",
+ "nodes_total_bookkeeping": 4440435,
+ "status_guard": "adoption bookkeeping only; NO verdict consumed; LOSS row, not a class verdict, not a win-hit, not a coverage event; 11x11 UNKNOWN"
+}
