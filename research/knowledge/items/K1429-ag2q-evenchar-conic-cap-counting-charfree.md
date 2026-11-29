@@ -33,7 +33,7 @@ artifacts:
   note: 定理A/B 証明方針・正規形機械検査・三分岐・witness・バグ開示5件・開放問題
 - path: research/experiments/ag2q-evenchar-conic-cap-counting-charfree-20261129/out/summary.json
   role: data
-  note: 事前登録値との全照合 24 checks PASS
+  note: 事前登録値との全照合 28 checks PASS
 - path: research/experiments/ag2q-evenchar-conic-cap-counting-charfree-20261129/out/classify6_q8.json
   role: data
   note: q=8 6-cap 全数三分岐 + witness 5件の検証結果

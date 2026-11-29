@@ -5,7 +5,7 @@
 - 実験dir: `research/experiments/ag2q-evenchar-conic-cap-counting-charfree-20261129/`
 - knowledge item: `research/knowledge/items/K1429-ag2q-evenchar-conic-cap-counting-charfree.md`
 
-## 結果 (宣言値との照合、24 checks 全PASS)
+## 結果 (宣言値との照合、28 checks 全PASS)
 
 1. **定理A [PROVEN・標数自由・全素数冪 q≥3]**: N_0=q³(q−1)²/2, N_1=q²(q²−1),
    N_2=q³(q²−1)/2 が全素数冪で成立。N_1 正規形 X²+dXZ+eYZ+fZ² の非退化⟺e≠0、

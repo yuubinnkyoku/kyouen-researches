@@ -16,7 +16,7 @@ K1429: AG(2,q) 円錐pencil cap 計数の偶数q拡張・標数自由化。
   - `sample_q8.js`: [HEURISTIC] 非conic 6-cap 標本 (seed 42, n=10000)
   - `verify_k1429.py`: Python 独立検証器 (桁ごと多項式環 GF、零点数 q+1 + 二重直線排除、
     DFS なし直接計数) V1..V5
-  - `check.js`: 事前登録値との全照合 (24 checks)
+  - `check.js`: 事前登録値との全照合 (28 checks)
   - `fresh_run.sh`: 全ステップ実行 (`./fresh_run.sh` 約90秒)
 - `out/` — `fresh_run.sh` 生成物 (byte 再現性検証済み、sha256 は `MANIFEST.json`)
 - `DECLARATION.md` — 宣言のコピー
