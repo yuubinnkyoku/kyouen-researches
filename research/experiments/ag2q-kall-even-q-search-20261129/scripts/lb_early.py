@@ -23,6 +23,7 @@ def maxsum(q, k, M):
 
     return f(M, C)
 
+
 def first_admissible_k(q, cap=400):
     for k in range(2, cap + 1):
         M = comb(k, 2)
@@ -37,6 +38,7 @@ def first_admissible_k(q, cap=400):
             continue  # excluded by C
         return k
     return None
+
 
 if __name__ == "__main__":
     qs = [int(x) for x in sys.argv[1].split(',')] if len(sys.argv) > 1 else [49, 64, 81, 121, 125, 128, 169, 256]
