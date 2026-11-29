@@ -13,3 +13,5 @@ python3 src/nc_t_census.py work/hyperovals.txt out/nc_t_census.json > out/stdout
 cat out/stdout.txt
 sha256sum out/nc_t_census.json out/stdout.txt
 sha256sum -c expected_sha256.txt
+python3 src/t10_check.py work/hyperovals.txt > out/t10_check.txt
+grep -q 'T10 ALL=PASS' out/t10_check.txt || { echo "t10 failed"; exit 1; }

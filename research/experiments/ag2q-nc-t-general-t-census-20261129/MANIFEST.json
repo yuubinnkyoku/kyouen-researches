@@ -1,13 +1,15 @@
 {
  "files": {
-  "PROOF.md": "38e5a6b8172afb5baad7869ca8f307d9ab7edf774193d0f56d70ef6ddf6af5f5",
-  "README.md": "4b3d586ad674a438d17ee31881c68250e8e9e4b215b019a74f9ca103aaa01a0c",
-  "fresh_run.sh": "0968bd45f7fd70ce5aa8046ccf850f1b1090155aaa92a5f1ed499a33a3c95bbd",
-  "src/nc_t_census.py": "a861f78e6f9f38d6932cbec0306b3200c96243631d7d271b37cc43a2cde88a4c",
+  "PROOF.md": "7db0f895fd8266f7a3192edd800fde062593e6bbe159dac1ec113d1d2e03f287",
+  "README.md": "50555addd60f048115d806d5551f0693b7ed9d42c4f3954045a00c65c44c0d45",
+  "expected_sha256.txt": "5cb1749c57651341cae344b953b222be59b09d8b8d1eed1771f8bc412540281b",
+  "fresh_run.sh": "e6520c4fe8dffd6244ea28fafd03ec554cf4b1d2962ecf63ed0b959389e8e8e0",
   "out/nc_t_census.json": "79e1ddfdee56ceec53bfe92a8c1cbe0c9df5a0b4c6fe61075039e2aa89ca0b9e",
   "out/stdout.txt": "9e1a7538c0c95860f6f24134e5d848f845e0e3f0a7815f57396c62f144770e59",
-  "expected_sha256.txt": "46daa8db83cf12710fa7b40d482092ed73a048fd415a8efb61376bb3bbd4167f"
+  "out/t10_check.txt": "288a0a8ff86bb4113f4da1fe0a08df4fd80f8ce471a5b7e7ccd9173cae71476c",
+  "src/nc_t_census.py": "a861f78e6f9f38d6932cbec0306b3200c96243631d7d271b37cc43a2cde88a4c",
+  "src/t10_check.py": "130e0e74e5653a69351e47919ef9fb1d2d17f6e189ad0b8cd74f1e18b00d6c98"
  },
  "kit": "ag2q-nc-t-general-t-census-20261129",
- "note": "MANIFEST.json itself excluded. Input hyperovals.txt fetched by fresh_run.sh from raw CDN pin b9e1543e (sha 5079a533...)."
+ "note": "MANIFEST.json itself excluded. Input hyperovals.txt fetched by fresh_run.sh from raw CDN pin b9e1543e (sha 5079a533...). Addendum (commit 3): t10_check.py + out/t10_check.txt (t=q+2=10 exhaustive, 12544 fully-affine hyperovals)."
 }

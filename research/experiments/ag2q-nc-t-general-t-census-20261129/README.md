@@ -32,3 +32,10 @@ byte再現性: 2連続実行で byte-identical 確認済み。
 ## 11×11
 
 直接の関係なし・bookkeepingのみ。標準11×11空盤・19 roots・二石root・第三手・S2・全closure class は全時点 UNKNOWN・verdict 不消費。
+
+## Addendum (t=10 + q=16 正則分)
+
+- `src/t10_check.py` + `out/t10_check.txt`: [EXHAUSTIVE q=8・t=q+2=10] NC_10^hyp(8)=12,544
+  (完全アフィンhyperoval そのもの・多重度1)。一般式の適用範囲は 6≤t≤q+2。
+- q=16 正則分の予測 NC_t^hyp,reg(16) = 522,240·C(15,t−1)+460,800·C(17,t−1) を
+  PROOF.md §7 に table 化 (q=16 census lane の較正目標)。
