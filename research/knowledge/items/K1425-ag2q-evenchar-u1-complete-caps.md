@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K1419
   note: q=16 サイズ18 (q+2) 完全 cap 全部 u=0 (hyperoval 外部切断) の再現較正。
+- type: refuted-by
+  target: K1426
+  note: 予想C1' は K1426 (AG(2,64) の u=3 完全 cap witness 3件・独立検証) で反例により閉じる。
 artifacts:
 - path: research/experiments/ag2q-evenchar-u1-complete-caps-20261129/PROOF.md
   role: proof
@@ -55,10 +58,11 @@ p∉S が加可能 ⟺ p を通る全直線が S と ≤1 点 ⟺ p がどの se
 - K1424 定理A/B (u=0/2 ⟺ PG 完全 arc 対応) は無傷。u=1 型は対応の外の
   第3の経路として実在が確定。
 
-## 予想C1' [OPEN]
+## 予想C1' [REFUTED by K1426]
 
-AG(2,2^h) の完全 cap は u≤2。q=4,8 全数で u∈{0,2}・q=16 標本 u∈{0,1,2}
-(20,000 restarts)・q=32 標本 u∈{0,1} (4,000 restarts)・u≥3 はゼロ標本。
+AG(2,2^h) の完全 cap は u≤2、と予想した。q=4,8 全数で u∈{0,2}・q=16 標本
+u∈{0,1,2}・q=32 標本 u∈{0,1} であったが、**K1426 が AG(2,64) の u=3 完全 cap
+(witness 3件・独立検証) を発見し反例で閉じた**。残る開放は u_max(h) の挙動と u≥4。
 
 ## [HEURISTIC] 統計・較正
 
