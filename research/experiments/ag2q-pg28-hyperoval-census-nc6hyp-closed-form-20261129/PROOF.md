@@ -118,3 +118,18 @@ AG(2,11) は奇数標数で hyperoval は存在しない。q=8 閉形式に 11×
 - 独立検証: pure Python (`verify_indep.py`, 別GF表・frozenset直線・5段 V1..V4)。AG6 DFS 全数 23s。
 - 2連続 fresh run で全ピン対象 (7+1ファイル) が byte-identical (`expected_sha256.txt`・
   wall_s 系の計時行を除く)。chunk中間ファイル (out/chunk_*.json, res_*.json) は非出版・fresh_runで再生成。
+
+## 11. Addendum: 補題L1のq=16全数確認 [EXHAUSTIVE]
+
+`src/l1_q16.cpp` (GF(16)=GF(2)[x]/(x⁴+x+1), mod 0x13)。PG(2,16) の全 1,048,320 conic
+(= q²(q−1)(q²+q+1) = 256·15·273 = 1,048,320 ✓、2次形式スカラー違い1,118,481本から零点17個・非二重直線で特定) について:
+
+- k = |C∩AG| ∈ {15,16,17}: 522,240 / 65,280 / 460,800 — **K1429 char-free N_i の q=16 出版値と完全一致**。
+- **nucleus ∈ ℓ∞ ⟺ |C∩ℓ∞| = 1 が全conicで成立**: kinf=1 の conic 65,280 個はすべて nucleus が ℓ∞ 上、
+  kinf≠1 の 983,040 個はすべて nucleus がアフィン。tangency/on-conic/norm の各failはゼロ。
+
+これにより L1(c) の機械確認は **q=4, 8, 16 (偶数q ≤ 16 の全素数冪)** で全数成立。L1自体は標数2の全称証明 (§1)。
+
+開発バグ (addendum分・1件): 初版は GF(16) の modulus に 0x25 (これは GF(2^5) 用) を誤用し、
+体になっていない演算表で conic 13,056 個という不正計数を出して fail-close 検出。
+正しい 0x13 (x⁴+x+1) に修正後に上記の全数PASS。GF modulus pin (e4:0x13/e5:0x25) の知識通り。

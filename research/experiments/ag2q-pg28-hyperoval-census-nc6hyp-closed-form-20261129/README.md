@@ -41,3 +41,10 @@ byte再現性: 2連続実行で全 pin 対象が byte-identical 確認済み。�
 
 AG(2,11) は奇数標数で hyperoval 非存在。直接適用なし・bookkeepingのみ。
 標準11×11空盤・19 roots・二石root・第三手・S2・全closure class は全時点 UNKNOWN・verdict 不消費。
+
+## Addendum (2026-11-29, L1 q=16 全数確認)
+
+- `src/l1_q16.cpp` + `out/l1_q16.txt`: 補題L1のq=16全数機械確認 (PG(2,16) conic 1,048,320個 = q²(q−1)(q²+q+1)。
+  N₀/N₁/N₂ = 460,800/65,280/522,240 (|C∩AG|=17/16/15) がK1429出版q16値と完全一致。
+  nucleus∈ℓ∞ ⟺ |C∩ℓ∞|=1 が全conicで成立 (kinf=1の65,280個すべて nucleus ∈ ℓ∞・他の983,040個すべてアフィン)。
+  開示: 初版はGF(16)のmodulusを誤って0x25 (GF(32)用・正しくは0x13=x⁴+x+1) とし、fail-close (conic 13,056個・計数不一致) で検出。

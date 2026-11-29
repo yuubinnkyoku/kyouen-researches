@@ -43,6 +43,9 @@ print('hyperovals.txt written', len(lines))
 PY
 python3 src/claims.py out/nc6hyp_closed_form.json
 python3 src/q4_contrast.py out/q4_contrast.json > out/q4_contrast_stdout.txt
-echo "FRESH-RUN OK"
+echo "FRESH-RUN OK (incl. L1 q16 addendum)"
 sha256sum out/hyperovals.bin out/census_counts.txt out/classify_summary.txt \
   out/verify_indep.json out/ag6_chunks_merged.json out/nc6hyp_closed_form.json out/q4_contrast.json
+$ZIG c++ -O2 -std=c++20 -o bin_l1q16 src/l1_q16.cpp
+./bin_l1q16 > out/l1_q16.txt
+grep -q 'L1-Q16 ALL=PASS' out/l1_q16.txt || { echo "l1_q16 failed"; exit 1; }

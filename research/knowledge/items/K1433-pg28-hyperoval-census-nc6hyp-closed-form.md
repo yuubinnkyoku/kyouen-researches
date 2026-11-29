@@ -12,6 +12,7 @@ aliases:
 - [EXHAUSTIVE q=8]: AG(2,8) 6-cap 4,158,336 = conic型 1,279,488 + hyperoval(nucleus)型 1,919,232 + 完全 959,616 (すべてu=0・PG完全) + 中間層0。完全アフィンhyperoval 12,544 = 完全サイズ10 cap。
 - [EXHAUSTIVE q=4]: hyperoval 168・conic 1,008・表現多重度6 (各hyperovalが6通りの(conic,nucleus)表現を持つ)・完全アフィンhyperoval 48 = #AG6(4)。項の和=集合数となる一意性はq=8で初めて成立。
 - 条件つき一般偶数q式: NC_6^hyp(q) = q^3(q−1)^2/2·C(q+1,5) + q^3(q^2−1)/2·C(q−1,5)。「全hyperoval正則+hyperoval内conic一意+包含一意」の下で導出。q≥16は不正則hyperoval存在のため適用外。
+- Addendum [EXHAUSTIVE q=16]: PG(2,16) 全1,048,320 conicでL1 (nucleus∈ℓ∞ ⟺ |C∩ℓ∞|=1) 全数成立・|C∩AG|別個数 522,240/65,280/460,800 がK1429出版q16 N_i値と完全一致。
 relations:
 - type: closes
   target: K1432
@@ -44,8 +45,8 @@ artifacts:
 - path: research/experiments/ag2q-pg28-hyperoval-census-nc6hyp-closed-form-20261129/MANIFEST.json
   role: data
   note: 出版19 file sha256ピン・fetch-back byte-exact (hyperovals.txt 936,320B含む)
-scope: census・正則性・一意性・AG6 partition は q=8 の有限全数検査 [EXHAUSTIVE]。補題L1 は標数2の全称証明 (全数機械確認は q=4,8)。一般偶数q閉形式は「全hyperoval正則+一意性」条件つきで q≥16 には主張しない (不正則hyperovalの既知存在)。nucleus型がconicを含まないことの一意性はBézoutによる一般証明+全数機械確認。
-evidence: 主実装 C++ (zig 0.13.0) と独立 pure Python 検証器 (別GF表・frozenset直線・AG6 DFS全数23秒) の2実装で全数値一致。2連続fresh runで決定的出力8 file byte-identical。出版20 file fetch-back byte-exact。宣言 (0a40ab98・事前登録1〜10) からの偏差ゼロ。devバグ2件 (normId正規化・fread型) はfail-close検出・PROOF.md §8に開示。標準11×11空盤・19 roots・二石root・第三手・S2・全closure class は全時点UNKNOWN・verdict不消費。
+scope: census・正則性・一意性・AG6 partition は q=8 の有限全数検査 [EXHAUSTIVE]。補題L1 は標数2の全称証明 (全数機械確認は q=4,8,16・偶数q≤16の全素数冪)。一般偶数q閉形式は「全hyperoval正則+一意性」条件つきで q≥16 には主張しない (不正則hyperovalの既知存在)。nucleus型がconicを含まないことの一意性はBézoutによる一般証明+全数機械確認。
+evidence: 主実装 C++ (zig 0.13.0) と独立 pure Python 検証器 (別GF表・frozenset直線・AG6 DFS全数23秒) の2実装で全数値一致。2連続fresh runで決定的出力8 file byte-identical。出版20 file fetch-back byte-exact。宣言 (0a40ab98・事前登録1〜10) からの偏差ゼロ。devバグ2件 (normId正規化・fread型) はfail-close検出・PROOF.md §8に開示。 addendum (l1_q16): GF(16) modulus誤用 (0x25→正0x13) をfail-close検出・開示。標準11×11空盤・19 roots・二石root・第三手・S2・全closure class は全時点UNKNOWN・verdict不消費。
 ---
 
 # PG(2,8) hyperoval全数census と NC_6^hyp(8) 閉形式
