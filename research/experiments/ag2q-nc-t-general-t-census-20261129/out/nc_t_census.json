@@ -1,0 +1,99 @@
+{
+ "overall": "ALL=PASS",
+ "q4": {
+  "conics": 1008,
+  "hyperovals": 168,
+  "q": 4,
+  "regular_representation_total": 1008,
+  "representation_multiplicity_all6": true,
+  "t=4": {
+   "PASS": true,
+   "conic_type_unique": 840,
+   "counted_with_multiplicity": 3360,
+   "intersection_with_conic_type": 840,
+   "unique": 840
+  },
+  "t=5": {
+   "PASS": true,
+   "conic_type_unique": 288,
+   "counted_with_multiplicity": 1440,
+   "intersection_with_conic_type": 288,
+   "unique": 288
+  },
+  "t=6": {
+   "PASS": true,
+   "conic_type_unique": 0,
+   "counted_with_multiplicity": 288,
+   "intersection_with_conic_type": 0,
+   "unique": 48
+  }
+ },
+ "q8": {
+  "class_counts": {
+   "7": 16128,
+   "8": 4032,
+   "9": 12544
+  },
+  "expected_class_counts": {
+   "7": 16128,
+   "8": 4032,
+   "9": 12544
+  },
+  "hyperovals": 32704,
+  "nucleus_affine_by_class": {
+   "7": 16128,
+   "8": 0,
+   "9": 12544
+  },
+  "nucleus_expected_affine": {
+   "7": 16128,
+   "8": 0,
+   "9": 12544
+  },
+  "q": 8,
+  "t=6": {
+   "PASS": true,
+   "conic_type_counted": 1279488,
+   "conic_type_unique": 1279488,
+   "counted_with_multiplicity": 1919232,
+   "expected_conic": 1279488,
+   "expected_nc": 1919232,
+   "intersection_with_conic_type": 0,
+   "max_multiplicity": 1,
+   "unique_nucleus_type": 1919232
+  },
+  "t=7": {
+   "PASS": true,
+   "conic_type_counted": 499968,
+   "conic_type_unique": 499968,
+   "counted_with_multiplicity": 1166592,
+   "expected_conic": 499968,
+   "expected_nc": 1166592,
+   "intersection_with_conic_type": 0,
+   "max_multiplicity": 1,
+   "unique_nucleus_type": 1166592
+  },
+  "t=8": {
+   "PASS": true,
+   "conic_type_counted": 116928,
+   "conic_type_unique": 116928,
+   "counted_with_multiplicity": 467712,
+   "expected_conic": 116928,
+   "expected_nc": 467712,
+   "intersection_with_conic_type": 0,
+   "max_multiplicity": 1,
+   "unique_nucleus_type": 467712
+  },
+  "t=9": {
+   "PASS": true,
+   "conic_type_counted": 12544,
+   "conic_type_unique": 12544,
+   "counted_with_multiplicity": 112896,
+   "expected_conic": 12544,
+   "expected_nc": 112896,
+   "intersection_with_conic_type": 0,
+   "max_multiplicity": 1,
+   "unique_nucleus_type": 112896
+  }
+ }
+}
