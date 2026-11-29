@@ -1,0 +1,32 @@
+{
+ "schema": "n11-k15-415103-15m-loss-adoption-manifest-v1",
+ "base": {
+  "path": "merged-exact-s5-chain-plus-k14-415102-15m-20261129.cache",
+  "sha256": "2aa66d044d71ac018d0a0afb0427e0cebbb9484d1caf0fc23fb61de5f5f1db28",
+  "rows": 6922,
+  "win": 234,
+  "loss": 6688
+ },
+ "rows": [
+  {
+   "name": "k15",
+   "key": "1152921504623625249:0",
+   "result": 2,
+   "nodes": 2042919,
+   "class_index": 12264
+  }
+ ],
+ "expected_merged_shape": {
+  "rows": 6923,
+  "win": 234,
+  "loss": 6689
+ },
+ "expected_merged_sha256": "54aaa7968c1855d7c3be1908dca7aa6262d1f4e79834c94ec7ddbe09a4f03df0",
+ "merge_procedure": "hand-merge (AMENDMENT): the pinned merger s5_union_merge.py (sha256 90711961...) is NOT republished in main and not reconstructible in this environment; G6 runs the hand-merge procedure calibrated byte-exact three times against published bytes (k10 head 4dced109 + k11 increment -> published k11 head dd36b1df; k12 head ad76f552 + k13 increment -> published k13 head a53b5863; k13 head a53b5863 + k14 increment -> published k14 head 2aa66d04)",
+ "kits": {
+  "reescalation": "n11-twentyfifth-remainder-k15-415103-15m-reescalation-20261129 (f3309e02; C++ scrutiny gate fresh pair + kit raws-at15m pair byte-identical e12483ed; batch-summary cross-checked G2b; scratch-disclosed pair byte-identity G2c; third_impl.js 08ea958f republished, G2d result-level corroboration LOSS(2) nodes 2308800; jsreplay runner not republished, amendment)"
+ },
+ "premeasure": "k15 LOSS-row adoption premeasure commit 3606a1df (SCEN scratch cache 54aaa796 measured fresh at head 2aa66d04): ZERO class-status flips, ladder 796 with ONE membership swap at rank 471 (32191 OUT, 12279 IN via 98 -> 97), class 12264 rank-1 unknown_now 27 -> 26 via its OWN row, worklist 64,232 -> 64,231 (new head s5 415104 legal 85), update8 resolved 308 -> 309 at index 124 inside baseline, joint greedy 43,169 -> 43,163 (first multi-item drop), exactly 1 per-root reroute (root 5); graph owner union [12264, 12279, 12280, 34055] (only 12264 shared with the k14 row's union), only 12264 inside the current closure ladder; the premeasure SCEN cache is byte-identical to this maker's hand-merge output (expected_merged_sha256) - hand-merge calibrated on k10->k11, k12->k13 and k13->k14 (published heads reproduced byte-exact) and reproduced pre-declaration",
+ "nodes_total_bookkeeping": 2042919,
+ "status_guard": "adoption bookkeeping only; NO verdict consumed; LOSS row, not a class verdict, not a win-hit, not a coverage event; 11x11 UNKNOWN"
+}
