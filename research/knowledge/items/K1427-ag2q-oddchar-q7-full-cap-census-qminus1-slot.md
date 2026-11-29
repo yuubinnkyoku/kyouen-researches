@@ -10,6 +10,7 @@ aliases:
 - Theorem B (odd q>=7): incomplete size-(q-1) caps are exactly proper subsets of conic cuts (parabola cut minus 1, external cut minus 2); complete = secant cuts (u=2) plus non-conic caps
 - q=7 size-6 slot partition into 4 families with exact (u,complete) correspondence: E6 172872 (u0 incomplete), P6 16464 (u1 incomplete), S6 8232 (u2 complete), NC 263424 (u0 complete, new dominant family)
 - q=5 boundary: all 6500 size-4 caps are conic-contained, none complete
+- Theorem C (odd q>=7): closed-form counts of conic-contained size-(q-1) caps: E=(q+1)q^4(q-1)^2/4, P=(q+1)q^3(q-1), S=(q+1)q^3(q-1)/2; incomplete total = (q+1)q^3(q-1)(q^2-q+4)/4 (q=7: 189336 exhaustive match)
 relations:
 - type: depends_on
   target: K1422
@@ -33,6 +34,9 @@ artifacts:
 - path: research/experiments/ag2q-oddchar-q7-full-cap-census-qminus1-slot-20261129/out/verify_q7_out.json
   role: data
   note: 独立検証 V1..V5 ALL_OK
+- path: research/experiments/ag2q-oddchar-q7-full-cap-census-qminus1-slot-20261129/ADDENDUM-counting.md
+  role: proof
+  note: 定理C (奇数q≥7 conic包含サイズq−1 cap の閉形式計数) と系・q=7全数一致表
 - path: research/experiments/ag2q-oddchar-q7-full-cap-census-qminus1-slot-20261129/out/secant_cuts_size6.txt
   role: data
   note: secant切断8,232個全リスト
@@ -70,6 +74,10 @@ evidence: JS/Python 二重独立実装 (V1..V5 ALL_OK)・K1422 dfs7_caps.txt 集
 ## 帰結
 
 - m(7)=6 の正体: secant切断 8,232 + 非conic 6-cap 263,424 (後者が主体・新族)。
+- 定理C [PROVEN・奇数q≥7]: conic包含サイズq−1 cap の計数は閉形式
+  (E=(q+1)q⁴(q−1)²/4・P=(q+1)q³(q−1)・S=(q+1)q³(q−1)/2・
+  不完全総数=(q+1)q³(q−1)(q²−q+4)/4・conic包含総数=(q+1)q³(q−1)(q²−q+6)/4)。
+  q=7 で全数一致 (189,336 / 197,568)。非conic (NC) 個数の一般公式は開放。
 - K1423 の残課題 (サイズq−1 slot の構造と計数・AG(2,7) census) は完了。
 - 奇数 q≥7 で m(q) ≤ q−1 (secant切断が完全cap)。
 
