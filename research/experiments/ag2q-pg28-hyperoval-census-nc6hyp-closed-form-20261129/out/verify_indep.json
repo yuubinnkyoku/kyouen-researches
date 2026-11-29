@@ -1,0 +1,34 @@
+{
+ "v1_all_distinct_10arcs": true,
+ "v1_census_hyperovals": 32704,
+ "v2_conics": 32704,
+ "v2_forms_up_to_scalar": 37449,
+ "v2_k_count": {
+  "7": 16128,
+  "8": 4032,
+  "9": 12544
+ },
+ "v2_nucleus_affine": {
+  "7": 16128,
+  "8": 0,
+  "9": 12544
+ },
+ "v2_regular_hyperovals_distinct": 32704,
+ "v2_set_equality": true,
+ "v3_disjoint": true,
+ "v3_fully_affine_hyperovals": 12544,
+ "v3_identity": 1919232,
+ "v3_s_conic": 1279488,
+ "v3_s_nuc": 1919232,
+ "v3_sample_cap_checks": 40000,
+ "v4_ag6_census": {
+  "chunk_files": 8,
+  "complete": 959616,
+  "complete_but_pg_ext": 0,
+  "conic": 1279488,
+  "hyperoval_nuc": 1919232,
+  "middle": 0,
+  "mode": "8 chunks merged; per-chunk files in out/chunk_*.json",
+  "total": 4158336
+ }
+}

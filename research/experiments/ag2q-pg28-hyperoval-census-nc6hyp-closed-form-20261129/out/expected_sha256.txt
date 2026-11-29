@@ -1,0 +1,11 @@
+# K1433 deterministic output pins (wall_s timing lines excluded from pinned text files).
+# out/hyperovals.bin is a fresh_run-regenerated artifact (byte-reproduced each run); the
+# published archival form is out/hyperovals.txt. Verify with: sha256sum -c expected_sha256.txt
+413520401a740e87741a69ef3edb2cddcc2953f8730ee52822e379f51a04c279  out/hyperovals.bin
+5079a5336a1462298c352c83b1a56a76340fee07909c806938f2beb28cb41d4c  out/hyperovals.txt
+b171c7f9be55165fce76f944a3715c387e7a26e0ae25cbbe7ab9907096bbb36f  out/census_counts.txt
+0aefcac495a5aee4ac27e3d6538ca73294476374714226565e5f1c9a39cbb5c4  out/classify_summary.txt
+1a060e0748ddca2cbfb5ce2b0404b55eaa5c0bae7825dd806da6bcee26c324d7  out/verify_indep.json
+54f796c4c649e9808460e0890a9d005400683c5fa9a6e449421fd939b39ddbe5  out/ag6_chunks_merged.json
+967c87741008c676ebf04d7c517b16001b7f4fd5b521dd3b4710c749517f00c5  out/nc6hyp_closed_form.json
+a66016d81a6f9694b4c0a108c367405da1608895af210b10a309c6d5e38beae5  out/q4_contrast.json
