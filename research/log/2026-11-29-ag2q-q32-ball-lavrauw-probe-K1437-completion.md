@@ -27,7 +27,7 @@
 - Python 独立検証器 `verify_q32.py` (GF(32) を多項式乗算で独自構築・
   共線判定は斉次座標 3×3 行列式・JS の line 表に非依存・self-test で
   共線 3 点を reject する失敗能力を確認): **4127 checks ALL_OK**。
-- 決定性: Part A/B/D2 は 2 走 byte-identical (md5 一致)。
+- 決定性: 全 5 part (A,B,C,D,D2) は 2 走 byte-identical (md5 一致・C/D は kit push 後の追試で確認)。
 - fetch-back: kit commit 0ab68e87 から 3 ファイル (PROOF.md・verify_q32.py・
   part_C.json) を取得し byte-exact 確認。
 

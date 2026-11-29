@@ -34,7 +34,7 @@ artifacts:
   role: verifier
   note: 独立実装 (多項式乗算 GF(32)・行列式共線)・4127 checks ALL_OK
 scope: T2/T3/T4 は全称 [PROVEN] (T3 は原典定理文への依存を明記)。Part B/C/D/D2 は標本 [HEURISTIC]。AG(2,32) 完全 cap の 23..26 帯の (非)存在は未解決。u の t<q/2+2 側は未決定。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
-evidence: 宣言 1ee1672a (HEAD pin 5e63ac33・事前登録表) → kit 0ab68e87 (fetch-back 3/3 byte-exact) → 完了log。probe (Node) Part A/B/D2 2走 byte-identical・公式 SEED=73001。Python 独立 verifier 4127 checks ALL_OK (self-test で失敗能力確認)。開発バグ 6 件は宣言で事前開示。実行順序の開示: 環境リセットにより公式 seed 実行が宣言 push に先行したことを宣言に明記。
+evidence: 宣言 1ee1672a (HEAD pin 5e63ac33・事前登録表) → kit 0ab68e87 (fetch-back 3/3 byte-exact) → 完了log。probe (Node) 全 5 part 2走 byte-identical・公式 SEED=73001。Python 独立 verifier 4127 checks ALL_OK (self-test で失敗能力確認)。開発バグ 6 件は宣言で事前開示。実行順序の開示: 環境リセットにより公式 seed 実行が宣言 push に先行したことを宣言に明記。
 ---
 
 # K1437: u=|H∩ℓ∞| 補題・完全 cap 包含則・q=32 ギャップ

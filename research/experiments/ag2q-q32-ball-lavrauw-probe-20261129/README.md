@@ -45,8 +45,8 @@ python3 verify_q32.py out
 # checks=4127 / ALL_OK
 ```
 
-決定性: Part A/B/D2 の 2 走 md5 一致 (Part C/D は時間制約で 1 走 +
-検証器による全 record 再検査)。
+決定性: 全 5 part (A,B,C,D,D2) の 2 走 md5 一致。
+検証器による全 record 再検査も実施済み)。
 
 ## スコープ外
 
