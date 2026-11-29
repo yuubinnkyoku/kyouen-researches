@@ -1,0 +1,43 @@
+# n11 k12 415100 15M canonical LOSS-row adoption increment
+#   (n11-k12-415100-15m-adoption-20261129, 2026-11-29) -
+#   fresh 1-row increment: 1 LOSS (k12 1152921504606852129:0, s5 index
+#   415100, serving class 12264).  The canonical head of record
+#   advances from merged-exact-s5-chain-plus-k11-415099-15m
+#   (sha256 dd36b1df..., 6,919 rows WIN 234 / LOSS 6,685) by consuming
+#   exactly the 1 published k12 415100 15M LOSS row - the FOURTH
+#   worklist-head LOSS of the k01-k12 chain (WIN-stop did not fire;
+#   WIN-specific mechanism).  Sources of record (all re-verified live
+#   by this maker against published bytes): the k12 415100 15M
+#   reescalation kit 9b652393 (fresh C++ scrutiny-gate 15M cold pair
+#   LOSS(2) nodes 2,367,729 = 15.8% of budget, pair node-identical and
+#   byte-identical to the kit raws-at15m pair, batch-summary
+#   cross-checked G2b, scratch-disclosed p1/p2 byte-identical to the
+#   fresh pair G2c e317c1e0) and the independent second implementation
+#   third_impl.js 08ea958f (republished in the kit scripts/, fresh pair
+#   LOSS(2) nodes 2,697,131 / expansions 1,618,196 / ttOverwrites
+#   15,303 / quads 95,670, pair identical on all node-level fields,
+#   legalDerived 78 == legalIn, G2d; node-exact jsreplay agreement is
+#   NOT available - the jsreplay runner 84585617 is not republished in
+#   main and not reconstructible in this environment, amendment
+#   disclosed in kit 49621ffa/9b652393 and superseded if a later lane
+#   republishes it).
+# Every adopted key is fresh to BASE dd36b1df... (absent from the
+#   canonical head), quarantine-free and canonical-safe per
+#   s5_evidence_policy; adopted node total 2,367,729
+#   (bookkeeping, never verdicts).
+# NO root verdict is consumed. The published k12 LOSS-adoption
+#   premeasure (commit c5708906, measured fresh at head dd36b1df)
+#   predicts: ZERO class-status flips (census 34,334/186/39/390
+#   unchanged), serving class 12264 rank-1 unknown_now 30 -> 29
+#   via its OWN row, worklist 64,235 -> 64,234 (new head s5 415101,
+#   key 1152921504611042337:0, legal 87), update8 resolved 305 -> 306
+#   at index 121 inside baseline, joint greedy 43,172 -> 43,171,
+#   exactly 1 per-root reroute (root 5); the graph-level owner union of
+#   s5 415100 is [12264, 12267, 12268, 34880] (only 12264 is inside
+#   the current closure ladder) - to be confirmed by the follow-up
+#   flip-census reaudit; LOSS rows do NOT drive owner-class exclusion
+#   in the update8/refresh machinery; nodes are bookkeeping, never
+#   verdicts; the standard 11x11 empty board, every central-reply
+#   root, the two-stone root {60,27} and its remaining third moves
+#   {100,108} stay UNKNOWN.
+s5verdict,1152921504606852129,0,5,2,2367729
