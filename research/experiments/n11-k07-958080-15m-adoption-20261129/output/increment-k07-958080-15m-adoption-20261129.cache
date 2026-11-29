@@ -1,0 +1,38 @@
+# n11 k07 958080 15M canonical adoption increment
+#   (n11-k07-958080-15m-adoption-20261129, 2026-11-29) -
+#   fresh 1-row increment: 1 WIN (k07 1152921508919640064:68719476736,
+#   s5 index 958080, serving class 34269).  The canonical head of
+#   record advances from merged-exact-s5-chain-plus-k06-957713-15m
+#   (sha256 30c2e418..., 6,914 rows WIN 232 / LOSS 6,682) by consuming
+#   exactly the 1 published k07 958080 15M WIN row.  Sources of
+#   record (all re-verified live by this maker against published
+#   bytes): the k07 958080 15M reescalation kit (replica
+#   15M cold pair WIN(1) nodes 4,701,704 = 31.3% of budget), the
+#   C++ scrutiny gate kit (GATE-PASS with live runner re-run at the
+#   15M budget, anchors 3/3) and the third-impl corroboration kit
+#   (third_impl.js pin 08ea958f, WIN(1) expansions 3,063,352, nodes
+#   5,427,297 x2 identical; the published ti line lists nodes
+#   before expansions, the maker parses positions 6/7 accordingly).
+# Every adopted key is fresh to BASE 30c2e418... (absent from the
+#   canonical head), quarantine-free and canonical-safe per
+#   s5_evidence_policy; adopted node total 4,701,704
+#   (bookkeeping, never verdicts).
+# NO root verdict is consumed. This adoption resolves one
+#   cost-unknown of the serving class 34269 (unknown_now 2 -> 1
+#   expected, ladder stay expected, NO class exit), so the follow-up
+#   flip-census reaudit measures the k07 owner-class flips
+#   (owner union precheck [34255, 34266, 34269], INHERITED
+#   from the published k07 958080 15M reescalation batch-summary -
+#   graph-invariant from the frozen graph 54f9c364, NOT recomputed
+#   on this host; the published owner-status + SCEN scratch
+#   premeasure (commit 51134e4f, measured fresh at head 30c2e418)
+#   says classes 34255 and 34266 are unknown, serving class 34269
+#   excluded_now with ladder unknown_now 2 -> 1 expected - naive
+#   2-flip prediction [34255, 34266] with ZERO ladder churn
+#   (SCEN scratch measured) to be confirmed by the reaudit; the
+#   shared-owner pre-exclusion caveat applies); nodes are
+#   bookkeeping, never verdicts;
+#   the standard 11x11 empty board, every central-reply root, the
+#   two-stone root {60,27} and its remaining third moves
+#   {100,108} stay UNKNOWN.
+s5verdict,1152921508919640064,68719476736,5,1,4701704

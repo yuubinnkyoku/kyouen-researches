@@ -1,0 +1,33 @@
+{
+ "schema": "n11-k07-958080-15m-win-adoption-manifest-v1",
+ "base": {
+  "path": "merged-exact-s5-chain-plus-k06-957713-15m-20261129.cache",
+  "sha256": "30c2e41864c071739938a4cfca97d77924b08fb4b1a60cb371e645580d08e117",
+  "rows": 6914,
+  "win": 232,
+  "loss": 6682
+ },
+ "rows": [
+  {
+   "name": "k07",
+   "key": "1152921508919640064:68719476736",
+   "result": 1,
+   "nodes": 4701704,
+   "class_index": 34269
+  }
+ ],
+ "expected_merged_shape": {
+  "rows": 6915,
+  "win": 233,
+  "loss": 6682
+ },
+ "merger_sha256": "907119610034fb2aebfde012550a4129dfa3b086c6de11194e856747ac74606a",
+ "kits": {
+  "replica": "n11-k07-958080-15m-reescalation-20261129 (fe663686)",
+  "cppgate": "n11-k07-958080-win-cppgate-20261129 (84838311)",
+  "thirdimpl": "n11-k07-958080-thirdimpl-20261129 (84838311; flat thirdimpl-summary v1 format; ti line lists nodes before expansions)"
+ },
+ "owner_union_precheck": "[34255, 34266, 34269] INHERITED from the published k07 958080 15M reescalation batch-summary (graph-invariant from the frozen graph 54f9c364), NOT recomputed on this host; the published owner-status + SCEN scratch premeasure (commit 51134e4f, measured fresh at head 30c2e418 after the k06 reaudit ladder churn) says classes 34255 and 34266 are unknown, serving class 34269 excluded_now with ladder unknown_now 2 -> 1 expected - naive 2-flip prediction [34255, 34266] with ZERO ladder churn (SCEN scratch measured: no entry, no exit, no rank-churn cells) to be confirmed at the follow-up reaudit (shared-owner pre-exclusion caveat applies)",
+ "nodes_total_bookkeeping": 4701704,
+ "status_guard": "adoption bookkeeping only; NO verdict consumed; 11x11 UNKNOWN"
+}
