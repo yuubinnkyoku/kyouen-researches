@@ -1,0 +1,16 @@
+PY q4 census: total=65536 complete=168 kall=6
+C  q4 enum  : total=1792 complete=168 kall=6
+q4 census match: PASS
+out/out_greedy_q16.json witness q=16 k=9: arc=True complete=True D=17 all_dirs=True -> PASS
+out/out_greedy_q32.json witness q=32 k=15: arc=True complete=True D=33 all_dirs=True -> PASS
+out/out_greedy_q64.json witness q=64 k=24: arc=True complete=True D=65 all_dirs=True -> PASS
+out/out_greedy_q128.json witness q=128 k=38: arc=True complete=True D=129 all_dirs=True -> PASS
+out/out_greedy2_q64.json witness q=64 k=24: arc=True complete=True D=65 all_dirs=True -> PASS
+out/out_greedy2_q128.json: no witness (expected for greedy2 q128 kmax=37)
+parabola q=4: arc=True complete=True D=3 missing=[0, 1] -> PASS
+parabola q=8: arc=True complete=True D=7 missing=[0, 1] -> PASS
+parabola q=16: arc=True complete=True D=15 missing=[0, 1] -> PASS
+parabola q=32: arc=True complete=True D=31 missing=[0, 1] -> PASS
+parabola q=64: arc=True complete=True D=63 missing=[0, 1] -> PASS
+parabola q=128: arc=True complete=True D=127 missing=[0, 1] -> PASS
+ALL: PASS
