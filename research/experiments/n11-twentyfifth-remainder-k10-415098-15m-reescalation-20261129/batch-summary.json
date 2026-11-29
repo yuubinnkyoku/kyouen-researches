@@ -1,0 +1,44 @@
+{
+ "batch_summary_schema": "n11-25th-selection-k10-415098-15m-reescalation-summary-v1",
+ "calibration": "none this Part; the runner sha 84585617 is byte-identical to the published k09 reescalation kit's pinned runner, whose calibration lineage stands",
+ "claim_status": "escalation bookkeeping only; no verdict claimed or consumed; 11x11 empty board, all 19 central-reply roots, two-stone root {60,27}, third-move pair {100,108} and every closure class (12264, 34269 included) remain UNKNOWN",
+ "declaration_commit": "d2dabdebf01edee97ac6b437ed2e2a16ae094152",
+ "disclosures": [
+  "fresh selection row: there is NO earlier stage-1 2M record for k10; the fresh pairs of this Part are the first published record for this row",
+  "pre-declaration scratch pair disclosed in the declaration and republished here (raws/scratch-k10-at15m-disclosed-p1.raw 9ddb7f44, -p2.raw 9ddb7f44, byte-identical including wall_s 18/18); the fresh post-publication pair reproduces the scratch values exactly (result 2, nodes 3787250); fresh p2 byte-identical to scratch, fresh p1 differs only in wall_s (19 vs 18)",
+  "C++ scrutiny gate cross-check (pre-declaration scratch pair AND fresh post-publication pair, 4 passes total): p1 = p2 = LOSS(2) nodes 3787250 wall_s 7/7, raws byte-identical 255af8f9 both pairs - 2-implementation node-exact LOSS agreement with the jsreplay replica; GATE-PASS 85,15000000,2,3787250 on the fresh pair, FAIL-closed gate_runner.sh",
+  "gate binary sha256 febd3167 is host-dependent bookkeeping; the gate sources are pinned by sha at commit 154f3b7a (root 9193f5b6, residual micro 5976935d, quarantine 2e36d694) and rebuilt with zig 0.13.0 tarball d45312e6 via 'zig c++ -std=c++20 -O2'",
+  "the head basis of this Part is f532e6ed (6917/234/6683, k09 415097 15M LOSS-row adoption kit 97390d06, reaudit kit 2fb0350c, completion log 9e49f34a); concurrently-owned lanes may move the head in parallel - path-independent of this Part",
+  "k10 is the SECOND consecutive worklist-head row of the k01-k10 chain to resolve LOSS(2) (k09 was the first and is canonically adopted); WIN-stop did NOT fire (WIN-specific); the row is recorded as an experiment fact about one s5 position, NOT a class verdict, NOT a win-hit, NOT a coverage event; LOSS rows do not drive owner-class exclusion in the update8/refresh machinery",
+  "k10 resolved at nodes 3787250 = 25.2% of the 15M budget (chain so far: k01 36.4% @50M-budget lane, k02 53.6%, k03 17.3%, k04 99.0%, k05 73.1%, k06 16.9%, k07 31.3%, k08 14.9%, k09 15.8% first LOSS, k10 25.2% second LOSS); recorded as an experiment fact, not a prediction about any later row",
+  "adoption-side premeasure for the LATER adoption Part is NOT yet published: the k10 LOSS row's canonical adoption effects (census unknown/loss-known deltas, serving class 12264 unknown_now 32 -> 31 expectation, ladder membership) MUST be pre-measured fresh at the then-current head before any adoption declaration"
+ ],
+ "head_basis": {
+  "loss": 6683,
+  "rows": 6917,
+  "sha256": "f532e6ed",
+  "win": 234
+ },
+ "keys": {
+  "k10": {
+   "at15m": {
+    "cpp_gate_crosscheck": "LOSS(2) nodes 3787250 wall_s 7/7, raws 255af8f9 byte-identical across the scratch and fresh pairs (4 passes), GATE-PASS 85,15000000,2,3787250",
+    "nodes": 3787250,
+    "pair": "node-identical",
+    "result": 2,
+    "wall_s_pair": [
+     "19",
+     "18"
+    ]
+   },
+   "key": "1152921504606880801:0",
+   "legal": 85,
+   "result_class": "LOSS - SECOND consecutive worklist-head LOSS of the k01-k10 chain; WIN-stop not fired",
+   "s5_index": 415098,
+   "serving_class": 12264,
+   "selection": "25th fresh closure-ladder-top selection, second probe (new worklist head after the k09 LOSS-row adoption per the reaudit kit 2fb0350c: worklist 64238 -> 64237, serving class 12264 rank 1 unknown_now 32)",
+   "stage1_2m": "none (fresh selection row; this Part is the first published record)"
+  }
+ },
+ "runner": "jsreplay replica sha256 84585617 (byte-identical to the published k09 reescalation kit's pinned runner on this host), fresh cold solver per row, budget-pinned --only=5 --memo=22"
+}
