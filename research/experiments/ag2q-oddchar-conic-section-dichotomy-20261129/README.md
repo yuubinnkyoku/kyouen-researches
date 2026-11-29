@@ -31,9 +31,11 @@ all 51,744 size-7 caps). Full proofs: PROOF.md.
 ## Standard board status
 
 The standard 11×11 empty board and all standard positions remain UNKNOWN;
-this kit consumes no verdicts and makes no claims about them. No lemma here
-bears on 11×11 pruning (different parity regime; noted for the long lane: if
-ever needed, the size-q structure lemmas are for odd q boards only).
+this kit consumes no verdicts and makes no game claims about them. Note
+however that 11×11 IS the q=11 odd case, so these theorems apply directly to
+its geometry (e.g. size-11 caps have u ≤ 1; #size-11 caps = 813,120; #complete
+= 14,520): recorded as a possible pruning-lemma source for the long lane,
+unused here.
 
 ## Calibration vs. prior kits (non-duplication)
 
