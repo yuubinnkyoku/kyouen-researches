@@ -1,0 +1,156 @@
+{
+ "mode": "enum",
+ "q": 8,
+ "e": 3,
+ "field_poly": "0xb",
+ "nodes_incl_empty": 9136801,
+ "total_caps": 9136800,
+ "check_sum_per_k": 9136800,
+ "complete_caps": 992320,
+ "per_k": [
+  {
+   "k": 1,
+   "caps": 64,
+   "complete": 0
+  },
+  {
+   "k": 2,
+   "caps": 2016,
+   "complete": 0
+  },
+  {
+   "k": 3,
+   "caps": 37632,
+   "complete": 0
+  },
+  {
+   "k": 4,
+   "caps": 404544,
+   "complete": 0
+  },
+  {
+   "k": 5,
+   "caps": 2145024,
+   "complete": 0
+  },
+  {
+   "k": 6,
+   "caps": 4158336,
+   "complete": 959616
+  },
+  {
+   "k": 7,
+   "caps": 1666560,
+   "complete": 0
+  },
+  {
+   "k": 8,
+   "caps": 584640,
+   "complete": 20160
+  },
+  {
+   "k": 9,
+   "caps": 125440,
+   "complete": 0
+  },
+  {
+   "k": 10,
+   "caps": 12544,
+   "complete": 12544
+  }
+ ],
+ "kq_u_hist": [
+  564480,
+  0,
+  20160,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "kq_joint": [
+  [
+   564480,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   20160
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   0
+  ]
+ ],
+ "u0_witnesses": [
+  {
+   "pts": [
+    0,
+    1,
+    8,
+    9,
+    20,
+    22,
+    34,
+    38
+   ],
+   "cap": true,
+   "complete": false,
+   "u": 0
+  }
+ ],
+ "u2_witnesses": [
+  {
+   "pts": [
+    0,
+    1,
+    8,
+    9,
+    20,
+    21,
+    28,
+    29
+   ],
+   "cap": true,
+   "complete": true,
+   "u": 2
+  }
+ ],
+ "u2_witness_undetermined_dirs": [
+  4,
+  8
+ ],
+ "violation": "none",
+ "violation_witness": null
+}

@@ -1,0 +1,43 @@
+PASS q4 total caps 1792 vs 1792
+PASS q4 per_k caps/complete 
+PASS q4 joint (u,complete) u=0 py [720, 0] vs js [720, 0]
+PASS q4 joint u=1 zero 
+PASS q4 joint u=2 py [0, 120] vs js [0, 120]
+PASS q4 u>=3 zero 
+PASS out/out_enum_q4.json u0 witness cap 
+PASS out/out_enum_q4.json u0 witness u=0 
+PASS out/out_enum_q4.json u0 witness incomplete 
+PASS out/out_enum_q4.json u2 witness cap 
+PASS out/out_enum_q4.json u2 witness u=2 
+PASS out/out_enum_q4.json u2 witness complete 
+PASS out/out_enum_q4.json u2 witness S_bar is (q+2)-arc 
+PASS out/out_enum_q4.json u2 witness S_bar line census 0/2 only bad=0
+PASS out/out_enum_q8.json u0 witness cap 
+PASS out/out_enum_q8.json u0 witness u=0 
+PASS out/out_enum_q8.json u0 witness incomplete 
+PASS out/out_enum_q8.json u2 witness cap 
+PASS out/out_enum_q8.json u2 witness u=2 
+PASS out/out_enum_q8.json u2 witness complete 
+PASS out/out_enum_q8.json u2 witness S_bar is (q+2)-arc 
+PASS out/out_enum_q8.json u2 witness S_bar line census 0/2 only bad=0
+PASS out/out_sample_q16_s2.json u0 witness cap 
+PASS out/out_sample_q16_s2.json u0 witness u=0 
+PASS out/out_sample_q16_s2.json u0 witness incomplete 
+PASS out/out_sample_q16_s2.json u2 witness cap 
+PASS out/out_sample_q16_s2.json u2 witness u=2 
+PASS out/out_sample_q16_s2.json u2 witness complete 
+PASS out/out_sample_q16_s2.json u2 witness S_bar is (q+2)-arc 
+PASS out/out_sample_q16_s2.json u2 witness S_bar line census 0/2 only bad=0
+PASS out/out_sample_q16_s7.json u0 witness cap 
+PASS out/out_sample_q16_s7.json u0 witness u=0 
+PASS out/out_sample_q16_s7.json u0 witness incomplete 
+PASS out/out_sample_q16_s7.json u2 witness cap 
+PASS out/out_sample_q16_s7.json u2 witness u=2 
+PASS out/out_sample_q16_s7.json u2 witness complete 
+PASS out/out_sample_q16_s7.json u2 witness S_bar is (q+2)-arc 
+PASS out/out_sample_q16_s7.json u2 witness S_bar line census 0/2 only bad=0
+PASS samax-from-u2 best is cap 
+PASS samax-from-u2 best u<=2 (Thm A corroboration) u=2
+PASS samax-from-u0 best is cap 
+PASS samax-from-u0 best u<=2 u=0
+ALL: PASS
