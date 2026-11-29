@@ -1,0 +1,13 @@
+{
+ "schema": "n11-hand-merge-audit-run2-v1",
+ "procedure": "calibrated hand-merge (pinned merger s5_union_merge.py 90711961 NOT republished in main; amendment disclosed in the declaration)",
+ "calibration": [
+  "k10 head 4dced109 + k11 increment -> published k11 head of record dd36b1df (byte-exact, k12 premeasure commit c5708906)",
+  "k11 head dd36b1df + k12 increment -> published k12 head of record ad76f552 (byte-exact, re-verified live on this host before this Part)"
+ ],
+ "base_sha256": "ad76f55218f8556f56f972fa568e983cd51dc35543295d6e9f467d51e1a27864",
+ "increment_sha256": "5388a8283a4df2236ccab0d68885ace35daf5425da567faf5bb392d927372bca",
+ "rows_in": 6921,
+ "rows_out": 6921,
+ "out_sha256": "a53b5863975bca1a0704d0f02852ba8fd3ab14fa0839ea3732534b4308fbd939"
+}

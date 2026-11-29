@@ -1,0 +1,32 @@
+{
+ "schema": "n11-k13-415101-15m-loss-adoption-manifest-v1",
+ "base": {
+  "path": "merged-exact-s5-chain-plus-k12-415100-15m-20261129.cache",
+  "sha256": "ad76f55218f8556f56f972fa568e983cd51dc35543295d6e9f467d51e1a27864",
+  "rows": 6920,
+  "win": 234,
+  "loss": 6686
+ },
+ "rows": [
+  {
+   "name": "k13",
+   "key": "1152921504611042337:0",
+   "result": 2,
+   "nodes": 3565863,
+   "class_index": 12264
+  }
+ ],
+ "expected_merged_shape": {
+  "rows": 6921,
+  "win": 234,
+  "loss": 6687
+ },
+ "expected_merged_sha256": "a53b5863975bca1a0704d0f02852ba8fd3ab14fa0839ea3732534b4308fbd939",
+ "merge_procedure": "hand-merge (AMENDMENT): the pinned merger s5_union_merge.py (sha256 90711961...) is NOT republished in main and not reconstructible in this environment; G6 runs the hand-merge procedure calibrated byte-exact twice against published bytes (k10 head 4dced109 + k11 increment -> published k11 head dd36b1df; k11 head dd36b1df + k12 increment -> published k12 head ad76f552)",
+ "kits": {
+  "reescalation": "n11-twentyfifth-remainder-k13-415101-15m-reescalation-20261129 (ed1ac668; C++ scrutiny gate fresh pair + kit raws-at15m pair byte-identical dddafcc2; batch-summary cross-checked G2b; scratch-disclosed pair byte-identity G2c; third_impl.js 08ea958f republished, G2d result-level corroboration LOSS(2) nodes 4131156; jsreplay runner not republished, amendment)"
+ },
+ "premeasure": "k13 LOSS-row adoption premeasure commit 548d959f (SCEN scratch cache a53b5863 measured fresh at head ad76f552): ZERO class-status flips, ladder 796 stay, class 12264 rank-1 unknown_now 29 -> 28 via its OWN row, worklist 64,234 -> 64,233 (new head s5 415102 legal 92), update8 resolved 306 -> 307 at index 122 inside baseline, joint greedy 43,171 -> 43,170, exactly 1 per-root reroute (root 5); graph owner union [12264, 12275, 12276, 34702], only 12264 inside the current closure ladder; the premeasure SCEN cache is byte-identical to this maker's hand-merge output (expected_merged_sha256) - hand-merge calibrated on k10->k11 (published head dd36b1df reproduced byte-exact) and k11->k12 (published head ad76f552 reproduced byte-exact) and reproduced pre-declaration",
+ "nodes_total_bookkeeping": 3565863,
+ "status_guard": "adoption bookkeeping only; NO verdict consumed; LOSS row, not a class verdict, not a win-hit, not a coverage event; 11x11 UNKNOWN"
+}
