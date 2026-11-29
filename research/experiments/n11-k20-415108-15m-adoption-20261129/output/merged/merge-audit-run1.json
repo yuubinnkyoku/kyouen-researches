@@ -1,0 +1,19 @@
+{
+ "schema": "n11-hand-merge-audit-run1-v1",
+ "procedure": "calibrated hand-merge (pinned merger s5_union_merge.py 90711961 NOT republished in main; amendment disclosed in the declaration)",
+ "calibration": [
+  "k10 head 4dced109 + k11 increment -> published k11 head of record dd36b1df (byte-exact, re-verified live on this host before this Part)",
+  "k12 head ad76f552 + k13 increment -> published k13 head of record a53b5863 (byte-exact, re-verified live on this host before this Part)",
+  "k13 head a53b5863 + k14 increment -> published k14 head of record 2aa66d04 (byte-exact, re-verified live on this host before this Part)",
+  "k14 head 2aa66d04 + k15 increment -> published k15 head of record 54aaa796 (byte-exact, re-verified live on this host before this Part)",
+  "k15 head 54aaa796 + k16 increment -> published k16 head of record a0aeb868 (byte-exact, re-verified live on this host before this Part)",
+  "k16 head a0aeb868 + k17 increment -> published k17 head of record 5d4106a5 (byte-exact, re-verified live on this host before this Part)",
+  "k17 head 5d4106a5 + k18 increment -> published k18 head of record 0efa02ca (byte-exact, re-verified live on this host before this Part by the published k19 premeasure commit 2efe38c6)",
+  "k18 head 0efa02ca + k19 increment -> published k19 head of record eb147098 (byte-exact, re-verified live on this host before this Part by the published k20 premeasure commit 9834c621)"
+ ],
+ "base_sha256": "eb147098cd7a18a06889d630119e2caa4be5c565bd444db406728853a7f2d966",
+ "increment_sha256": "3a29d80e5dacd8fc24a25d9432c2fecef3d8d4ca30c48fbc7f930a860a30119a",
+ "rows_in": 6928,
+ "rows_out": 6928,
+ "out_sha256": "a6dfdd15854850dbfa28efdbe08b72472ed09f6ad8aa342adbd204a32469a5b5"
+}
