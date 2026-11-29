@@ -1,0 +1,10 @@
+N1-replica-norepin: rc=1 FAIL-CLOSED :: GATE FAILED: kit MANIFEST mismatch: n11-twentyfifth-remainder-k10-415098-15m-reescalation-20261129/raws/raws-a
+N2-gate-norepin: rc=1 FAIL-CLOSED :: GATE FAILED: kit MANIFEST mismatch: n11-twentyfifth-remainder-k10-415098-15m-reescalation-20261129/raws/gate-a
+N3-batchsummary-norepin: rc=1 FAIL-CLOSED :: GATE FAILED: kit MANIFEST mismatch: n11-twentyfifth-remainder-k10-415098-15m-reescalation-20261129/batch-summa
+T1-replica-pair: rc=1 FAIL-CLOSED :: GATE FAILED: replica pair mismatch k10
+T2-scratchdisclosed: rc=1 FAIL-CLOSED :: GATE FAILED: scratch-disclosed sha k10
+T3-livegate: rc=1 FAIL-CLOSED :: GATE FAILED: live gate raw != published raw k10
+T4-quarantine: rc=1 FAIL-CLOSED :: GATE FAILED: quarantined key k10
+T5-freshness: rc=1 FAIL-CLOSED :: GATE FAILED: freshness: k10 present in BASE
+clean-control: PASS kitout byte-identical: True
+BATTERY CASE ALL : PASS

@@ -1,0 +1,38 @@
+# n11 k10 415098 15M canonical LOSS-row adoption increment
+#   (n11-k10-415098-15m-adoption-20261129, 2026-11-29) -
+#   fresh 1-row increment: 1 LOSS (k10 1152921504606880801:0, s5 index
+#   415098, serving class 12264).  The canonical head of record
+#   advances from merged-exact-s5-chain-plus-k09-415097-15m
+#   (sha256 f532e6ed..., 6,917 rows WIN 234 / LOSS 6,683) by consuming
+#   exactly the 1 published k10 415098 15M LOSS row - the SECOND
+#   worklist-head LOSS of the k01-k10 chain (WIN-stop did not fire;
+#   WIN-specific mechanism).  Sources of record (all re-verified live
+#   by this maker against published bytes): the k10 415098 15M
+#   reescalation kit 759a839e (fresh replica 15M cold pair LOSS(2)
+#   nodes 3,787,250 = 25.2% of budget, pair node-identical,
+#   batch-summary cross-checked G2b, scratch-disclosed p1/p2
+#   byte-identical to the fresh p2 raw G2c 9ddb7f44) and the C++
+#   scrutiny gate evidence in the same kit (GATE-PASS with live
+#   runner re-run at the 15M budget; 2-implementation node-exact
+#   LOSS agreement, raws 255af8f9; NO third implementation exists
+#   for k10, disclosed).
+# Every adopted key is fresh to BASE f532e6ed... (absent from the
+#   canonical head), quarantine-free and canonical-safe per
+#   s5_evidence_policy; adopted node total 3,787,250
+#   (bookkeeping, never verdicts).
+# NO root verdict is consumed. The published k10 LOSS-adoption
+#   premeasure (commit 49950cd1, measured fresh at head f532e6ed)
+#   predicts: ZERO class-status flips (census 34,334/186/39/390
+#   unchanged), serving class 12264 rank-1 unknown_now 32 -> 31
+#   via its OWN row, worklist 64,237 -> 64,236 (new head s5 415099,
+#   key 1152921504606856225:0, legal 91), update8 resolved 303 ->
+#   304 inside baseline, joint greedy 43,174 -> 43,173, exactly 1
+#   per-root reroute; the graph-level owner union of s5 415098 is
+#   [12264, 12273, 12274, 24674] (only 12264 is inside the current
+#   closure ladder) - to be confirmed by the follow-up flip-census
+#   reaudit; LOSS rows do NOT drive owner-class exclusion in the
+#   update8/refresh machinery; nodes are bookkeeping, never
+#   verdicts; the standard 11x11 empty board, every central-reply
+#   root, the two-stone root {60,27} and its remaining third moves
+#   {100,108} stay UNKNOWN.
+s5verdict,1152921504606880801,0,5,2,3787250
