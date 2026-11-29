@@ -167,17 +167,29 @@ AG-level refinement [EXHAUSTIVE]:
   non-conic AG 6-caps are incomplete. AG dichotomy FALSE at q=9.
 - AG-complete fraction: q=5: 100%, q=7: 59.0%, q=8: 23.1%, q=9: 1.36%.
 
-### 8.2 Complete 6-arcs of PG(2,9): census + stabilizer [EXHAUSTIVE count,
-   HEURISTIC orbit claim]
+### 8.2 Complete 6-arcs of PG(2,9): single PGL(3,9)-orbit, stabilizer 60 [PROVEN]
 
-Exactly 707,616 complete 6-arcs [EXHAUSTIVE]. Since
-707,616 * 60 = 42,456,960 = |PGL(3,9)| exactly, and 5 sampled complete
-6-arcs each have setwise projective stabilizer of order exactly 60
-(machine-computed, out/verify_independent.json V5), the data are consistent
-with a single PGL(3,9)-orbit with stabilizer of order 60 (structure
-presumably isomorphic to A5 in its degree-6 action). Single-orbit status
-remains [HEURISTIC] until all complete arcs are shown conjugate (resume
-item). The declaration predicted a much larger complete class (20,030,976
+Exactly 707,616 complete 6-arcs [EXHAUSTIVE census]. Proof of single orbit
+(pg9_complete_single_orbit.py, out/pg9_single_orbit.json):
+- PGL(3,q) is sharply transitive on ordered frames; #unordered frames =
+  |PGL(3,9)|/24 = 1,769,040. Counting (arc, frame-subset) incidences,
+  each frame lies in exactly 707,616*15/1,769,040 = 6 complete 6-arcs.
+- Machine: the standard frame F0 lies in exactly 6 complete 6-arcs
+  (enumerated), confirming the incidence arithmetic.
+- For a complete arc A let canon(A) be the set of sorted pairs {u,v} with
+  F0+{u,v} conjugate to A (computed via the 360 ordered-frame
+  normalizations of A). canon sets of the 6 arcs through F0 partition those
+  6 pairs; #distinct canon sets = #PGL(3,9)-orbits of complete 6-arcs.
+- Machine: all 6 arcs through F0 have the SAME canon set (size 6, equal to
+  the set of all 6 pairs): they are mutually conjugate. Since every complete
+  arc is conjugate to one of the 6 (map any 4-subset to F0), ALL 707,616
+  complete 6-arcs form ONE PGL(3,9)-orbit.
+- Setwise stabilizer: orbit size |PGL|/stab forces stab = 60; direct
+  machine computation on a witness gives setwise stab exactly 60
+  (consistent with a group of order 60 acting transitively on the 6 points;
+  identification of the isomorphism type, e.g. A5 in its degree-6 action,
+  is left as structure bookkeeping).
+The declaration predicted a much larger complete class (20,030,976
 formula-prose / "all non-conic"): REFUTED.
 
 ### 8.3 q=8 complete-class cross-validation [EXHAUSTIVE]

@@ -14,7 +14,7 @@ aliases:
 - AG census [EXHAUSTIVE]: q=7 460,992/271,656/189,336、q=8 4,158,336/959,616 (K1423/K1427/K1429と一致)、q=9 26,290,656/357,696/25,932,960
 - 奇数q円錐二分法: q=7で全数二重実装で成立 (不完全469,224=conic型C(8,6)×16,758と厳密一致)、q=9で反例 (非conic不完全38,918,880; AG版19,673,280)。完全率は100%/57%/28%/1.4% (PG q=5/7/8/9) でq=7→9間に相転移、小フィールド現象
 - AG q=7例外構造 [EXHAUSTIVE]: AG不完全189,336 = conic型197,568 − 8,232 (k=6円錐の全アフィン点=cap は完全)。NC_6(7)=263,424を回収
-- q=9: NC_6(9)=20,030,976 (K1428ヒューリスティック76%が76.13%と確定)。PG(2,9)完全6-arc 707,616=|PGL(3,9)|/60、サンプル安定化群60 (5/5) [HEURISTIC単一軌道・A5作用]
+- q=9: NC_6(9)=20,030,976 (K1428ヒューリスティック76%が76.13%と確定)。PG(2,9)完全6-arc 707,616=|PGL(3,9)|/60、**全707,616個がPGL(3,9)単一軌道 (setwise安定化群60)** [PROVED: フレームincidences計算 (各フレームを含む完全6-arcはちょうど6個) + canon集合共役性 (F0を含む6個のcanon集合が完全一致)]。安定化群の同型類型 (A5次数6作用か) は未同定
 relations:
 - type: depends_on
   target: K1422
@@ -47,10 +47,13 @@ artifacts:
 - path: research/experiments/ag2q-pg-6arc-counting-trichotomy-20261129/out/verify_independent.json
   role: data
   note: Python独立実装: PG(2,5)/(2,7)再census・円錐k分布・q=9標本一貫・完全arc安定化群60 (7 checks ALL_PASS)
+- path: research/experiments/ag2q-pg-6arc-counting-trichotomy-20261129/out/pg9_single_orbit.json
+  role: data
+  note: PG(2,9)完全6-arc単一軌道証明の出力 (6 canon集合一致・stab60)
 - path: research/experiments/ag2q-pg-6arc-counting-trichotomy-20261129/MANIFEST.json
   role: data
-  note: 13ファイルsha256ピン・fetch-back byte-exact
-scope: Theorem 1/Lemma A/B/C は全素体q≥4の全称。q=8軌道分類はq=8のみ。censusはq≤9の有限全数。二分法はq=5,7で有限全数成立・q=9で有限反例 (一般奇数qは未決定)。PG(2,9)完全arc単一軌道はHEURISTIC。q≥16は15(q+1)<q²+q+1より完全6-arc不存在のみ全称。
+  note: 14ファイルsha256ピン・fetch-back byte-exact
+scope: Theorem 1/Lemma A/B/C は全素体q≥4の全称。q=8軌道分類はq=8のみ。censusはq≤9の有限全数。二分法はq=5,7で有限全数成立・q=9で有限反例 (一般奇数qは未決定)。PG(2,9)完全arc単一軌道・安定化群60はPROVED (同型類型は未同定)。q≥16は15(q+1)<q²+q+1より完全6-arc不存在のみ全称。
 evidence: Node/Python二重独立実装 (PG(2,5)/(2,7)両実装で同一census)。較正: K1423/K1427/K1429公表値と全一致、K1428のq=9 3/4/5-cap・N_iと全一致、NC_6(7)回収。fresh_run ~50s byte再現・fetch-back 13/13 byte-exact・宣言からの算術誤り5件と反例1件を開示 (PROOF.md 10-11)。
 ---
 
@@ -79,7 +82,7 @@ evidence: Node/Python二重独立実装 (PG(2,5)/(2,7)両実装で同一census)�
 ## 限界
 
 - 二分法の一般奇数qでの成立範囲は未決定 (q=7成立・q=9反例のみ確定)。
-- PG(2,9) 完全6-arcの単一軌道性・A5構造の同定は未完。
+- PG(2,9) 完全6-arc安定化群 (位数60) の群論的同型類型 (A5次数6作用か) は未同定。
 - q≥11 のcensusは実行不可 (Theorem 1の計数値のみ: q=11 913,438,680)。
 - q≥16 では union bound 15(q+1)<q²+q+1 により完全6-arcは存在し得ない
   [PROVED・自明]、trichotomyは conic/hyperoval/不完全のみ。

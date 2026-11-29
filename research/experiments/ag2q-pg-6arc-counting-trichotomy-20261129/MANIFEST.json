@@ -3,7 +3,8 @@
  "K": "K1430",
  "declaration": "research/log/2026-11-29-ag2q-pg-6arc-counting-trichotomy-K1430-declaration.md",
  "declaration_commit": "14c71183",
- "rerun": "./fresh_run.sh (~50 s total: 22 s python, 18 s node, 13 s verify)",
+ "addendum": "single-orbit proof added (PROVEN: all 707,616 complete 6-arcs of PG(2,9) form one PGL(3,9)-orbit, setwise stab 60)",
+ "rerun": "./fresh_run.sh (~60 s total)",
  "note": "census_dfs.json and pg_census_dfs.json each carry failed=1: the q=9 pre-registered conjecture-based expectations, refuted by the machine (documented refutation, see PROOF.md 8.1 and 10). All calibrations (q=5,7,8 published values, q=9 totals vs Theorem 1 / Lemma C) pass.",
  "files": {
   "gfpg.py": {
@@ -26,33 +27,41 @@
    "sha256": "afce06a22d004c713678fbb99dc81b43987139786ee6819535f3fb357b66309c",
    "bytes": 8279
   },
+  "pg9_complete_single_orbit.py": {
+   "sha256": "511c8cd6bbd14a871762b46ff40424bbd3b43b889e450e688b7bfd5491fe0a7d",
+   "bytes": 4382
+  },
   "PROOF.md": {
-   "sha256": "1a625593c4dc43fc5dd4fab17e5fe07c3379dfacb85bb392a46f901b673929a8",
-   "bytes": 13033
+   "sha256": "6a0a1d6de0a68ffcbb77a22bc7474ca9003e89a14334001ef330738794a47390",
+   "bytes": 13867
   },
   "README.md": {
-   "sha256": "800bc3dfbd7e4524bb78d0f73b779e117ad9f731dc75490595c1702541142eb1",
-   "bytes": 3430
+   "sha256": "439c8d09762cd1e91edadc8e095eb20483aca3bead8fd2db37ce24b3650c6539",
+   "bytes": 3657
   },
   "fresh_run.sh": {
-   "sha256": "47cbb457726b317dae3e30de7873d7e1bcdce338d648cca8032a837f2b13510c",
-   "bytes": 353
+   "sha256": "deee9885bf3f78cd49b00c63fb0cffee71ec19057535c13142e95bc313fde408",
+   "bytes": 416
   },
   "out/exp_pg6arc.json": {
-   "sha256": "7c43df4905688a779da927f401ff9714785a4c4d531bfe99c2d3ce60f2e5d980",
+   "sha256": "8c913f7a252b167ebc96b594a023e95d79d2910b7624f5090d820308878f9df3",
    "bytes": 7538
   },
   "out/census_dfs.json": {
-   "sha256": "6695b07c83b664face69ba4d62c0a45cb9f0bb8c11995cb07d30cd3ef82557be",
+   "sha256": "291be775a469df50e6eeb3dfcbabc110e96515055299de989bd4f78aa4650d32",
    "bytes": 1179
   },
   "out/pg_census_dfs.json": {
-   "sha256": "1c39820e5ae04a314d6022a5ccbd8fd2e9109380554e548b7ab62bab824b1d59",
+   "sha256": "42e80ccf98ca04a1b6ac0b324fe8cc1b8d025c7a9a4a209babed4bcaf8227019",
    "bytes": 1363
   },
   "out/verify_independent.json": {
-   "sha256": "f0d7f81825c129259cd4bf0fe67d788a3d2950b071f8194b2d440a7b8c5504c6",
+   "sha256": "ca20ce6497c7fe2614d5c0f6332bf51177666aa1d5222194da1cd56fd14eb2fc",
    "bytes": 1715
+  },
+  "out/pg9_single_orbit.json": {
+   "sha256": "0e6bbb576a92b7be62dacdef5f9256c5d06214fb089561e19951d8593fc9ee8b",
+   "bytes": 1300
   }
  }
 }

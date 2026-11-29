@@ -19,9 +19,9 @@ odd-q conic dichotomy. High-speed lane, publish-then-execute; declaration:
   q=7 by exhaustive double-implemented census (incomplete 469,224 = conic-type
   exactly), TRUE vacuously at q=5, REFUTED at q=9 (51,302,160 incomplete vs
   12,383,280 conic-type: 38,918,880 non-conic incomplete 6-arcs).
-- PG(2,9) complete 6-arcs: 707,616 = |PGL(3,9)|/60 [EXHAUSTIVE]; sampled
-  complete arcs have setwise stabilizer 60 (5/5), consistent with a single
-  orbit [HEURISTIC].
+- PG(2,9) complete 6-arcs: 707,616 = |PGL(3,9)|/60, and ALL of them form a
+  SINGLE PGL(3,9)-orbit with setwise stabilizer 60 [PROVEN: frame-incidence
+  bookkeeping + canon-set conjugacy, pg9_complete_single_orbit.py].
 - AG(2,9) exhaustive census [EXHAUSTIVE]: 26,290,656 6-caps, 357,696 complete,
   25,932,960 incomplete; conic-type 6,259,680 (exactly), all incomplete.
 - AG dichotomy at q=7 [EXHAUSTIVE]: incomplete 189,336 = conic-type 197,568
@@ -42,7 +42,10 @@ odd-q conic dichotomy. High-speed lane, publish-then-execute; declaration:
 - `verify_independent.py` - independent Python verification: exhaustive
   PG(2,5)/(2,7) re-census, conic k-distributions q=5,7,9, PG(2,9) sampled
   consistency, complete-arc stabilizers. Writes `out/verify_independent.json`
-  (~9 s).
+  (~13 s).
+- `pg9_complete_single_orbit.py` - proof that the complete 6-arcs of PG(2,9)
+  form one PGL(3,9)-orbit with setwise stabilizer 60. Writes
+  `out/pg9_single_orbit.json` (~8 s).
 - `PROOF.md` - proofs, census tables, refutation, all disclosed deviations
   and dev bugs.
 - `fresh_run.sh` - byte-reproducible rerun of everything (~50 s total).
