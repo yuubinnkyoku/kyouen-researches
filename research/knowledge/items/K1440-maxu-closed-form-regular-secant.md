@@ -19,6 +19,9 @@ relations:
 - type: related
   target: K1438
   note: C3 は K1438 T5 (hinf=0 側シャープネス) の secant 側対応で、t₀ での最大値 q/2+2 を与える。
+- type: related
+  target: K1441
+  note: 残務 (a′) external chart (hinf=0) の一般式を K1441 が一部前進させる (平行四辺形構造 L1・予想 B/D)。K1440 の外部バッテリ (external・monomial8・LS の表) は K1441 kit の較正入力。
 artifacts:
 - path: research/experiments/ag2q-regular-secant-maxu-closed-form-20261130/PROOF.md
   role: proof
@@ -38,7 +41,7 @@ artifacts:
 - path: research/experiments/ag2q-regular-secant-maxu-closed-form-20261130/fresh_run.sh
   role: reproduce
   note: FRESH-RUN OK・約 17 秒で probe+verifier+決定性双対を全再現
-scope: C1 は regular (conic ∪ nucleus) × secant chart (hinf=2) に限る。external chart (hinf=0) と非正則 hyperoval への拡張は未解決 (LS secant は t=7,8 で 6 < 10 で閉形式が偽、LS external は t=4 で 14 vs regular 12)。q=32 secant は t ≤ 7 のみ全列挙 (t ≥ 8 は C1 の全称証明が担保)。T2 の等号達成集合の分類は未実施。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
+scope: C1 は regular (conic ∪ nucleus) × secant chart (hinf=2) に限る。external chart (hinf=0) は K1441 で一部前進 (t=4 の全称特徴づけ L1・2t−3 則の予想 B・h 奇偶の予想 D) するが一般式は未解決。非正則 hyperoval への拡張は未解決 (LS secant は t=7,8 で 6 < 10 で閉形式が偽、LS external は t=4 で 14 vs regular 12)。q=32 secant は t ≤ 7 のみ全列挙 (t ≥ 8 は C1 の全称証明が担保)。T2 の等号達成集合の分類は未実施。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
 evidence: 宣言 ffe84fa9 (HEAD pin 0e4b4a41・事前登録表・事前実行の開示つき) → kit b9f384378 (8 file fetch-back byte-exact) → 完了log + 本 item。probe 2 走 byte 一致・verifier 2 走 byte 一致・独立 verifier 36/36 ALL_OK・K1439 出版 8 パート max_u 表の較正完全一致・宣言の事前登録表と実測の偏差ゼロ。
 ---
 
@@ -66,7 +69,7 @@ evidence: 宣言 ffe84fa9 (HEAD pin 0e4b4a41・事前登録表・事前実行の
   q+2−|T+T| が 0 不一致。q=32 は t ≤ 7 の最大 witness で確認。
 - C1: q=4,8,16 全列挙・q=32 t ≤ 7 全組合せ。全セル一致。
 - T2: h=2,3,4 全列挙 (0 ∈ T 正規化, h=4 で 32,768 集合)、h=5 t ≤ 8。
-  構成は F₂^4・F₂^5 の全 t で達成。
+  構成は F₂^4/F₂^5 の全 t で達成。
 - 較正: K1439 出版 probe (1a644a7d…) の 8 パート max_u 表を完全再現。
 - 独立 verifier 36 checks ALL_OK (別 GF 実装・別ジオメトリ実装)。
 
@@ -82,8 +85,11 @@ evidence: 宣言 ffe84fa9 (HEAD pin 0e4b4a41・事前登録表・事前実行の
 
 ## 残務
 
-- external chart (hinf=0) の一般式 (q 依存の相違を含む)。
+- external chart (hinf=0) の一般式: K1441 が t=4 を L1 で全称特徴づけし、
+  平行四辺形自由則 2t−3 (予想 B) と h 奇偶 (予想 D) を予想化。
+  残る一般証明は K1441 参照。
 - 非正則 hyperoval (LS・Subiacco・Adelaide) の secant chart 一般式
   (LS は t=7,8 で 6: universal 上界 q+2−t (t 偶) との差の理論化)。
 - T2 の等号達成集合の分類。
-- max_u 表の (hyperoval, chart) 分類不変量としての体系的利用。
+- max_u 表の (hyperoval, chart) 分類不変量としての体系的利用
+  (K1441 の LS external line 多軌道観察を含む)。
