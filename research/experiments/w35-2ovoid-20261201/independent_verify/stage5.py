@@ -1,3 +1,7 @@
+# SUPERSEDED: this stage used a realisation test that ignored the square-class
+# condition on the multiplier c (g^T BM g = c*BM), and thus wrongly reported
+# |Stab| = 8 / orbit = 585000.  Authoritative: result.json (|Stab| = 4,
+# orbit = 1170000).  Kept only as an audit trail.
 """Stage 5 (focused): exact stabiliser with audited frame code + final assembly.
 
 Aut(induced graph) is enumerated exhaustively once (backtracking with adjacency
@@ -260,3 +264,4 @@ print(json.dumps(out, indent=1))
 with open(os.path.join(HERE, "stage5.json"), "w") as fh:
     json.dump(out, fh, indent=1)
 print(f"total {time.time()-T0:.1f}s")
+
