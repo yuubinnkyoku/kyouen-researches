@@ -1,0 +1,2124 @@
+{
+ "checks": [
+  {
+   "name": "S1-par4-sumform-d2",
+   "pass": true
+  },
+  {
+   "name": "S1-par4-sumform-d4",
+   "pass": true
+  },
+  {
+   "name": "S1-par4-sumform-d6",
+   "pass": true
+  },
+  {
+   "name": "S1-par4-sumform-d8",
+   "pass": true
+  },
+  {
+   "name": "S2-par3N-sumform-d2",
+   "pass": true
+  },
+  {
+   "name": "S2-par3INF-sumform-d2",
+   "pass": true
+  },
+  {
+   "name": "S2-par2-sumform-d2",
+   "pass": true
+  },
+  {
+   "name": "S2-par3N-sumform-d4",
+   "pass": true
+  },
+  {
+   "name": "S2-par3INF-sumform-d4",
+   "pass": true
+  },
+  {
+   "name": "S2-par2-sumform-d4",
+   "pass": true
+  },
+  {
+   "name": "S2-par3N-sumform-d6",
+   "pass": true
+  },
+  {
+   "name": "S2-par3INF-sumform-d6",
+   "pass": true
+  },
+  {
+   "name": "S2-par2-sumform-d6",
+   "pass": true
+  },
+  {
+   "name": "S2-par3N-sumform-d8",
+   "pass": true
+  },
+  {
+   "name": "S2-par3INF-sumform-d8",
+   "pass": true
+  },
+  {
+   "name": "S2-par2-sumform-d8",
+   "pass": true
+  },
+  {
+   "name": "S3-par4-d2-recovery",
+   "pass": true
+  },
+  {
+   "name": "S3-par3INF-d2-recovery",
+   "pass": true
+  },
+  {
+   "name": "S3-par3N-d2-recovery",
+   "pass": true
+  },
+  {
+   "name": "N1-hyperoval-h3-d2",
+   "pass": true
+  },
+  {
+   "name": "N1-hyperoval-h3-d4",
+   "pass": true
+  },
+  {
+   "name": "N1-hyperoval-h3-d6",
+   "pass": true
+  },
+  {
+   "name": "N1-hyperoval-h4-d8",
+   "pass": true
+  },
+  {
+   "name": "N1-hyperoval-h5-d2",
+   "pass": true
+  },
+  {
+   "name": "N1-hyperoval-h5-d4",
+   "pass": true
+  },
+  {
+   "name": "N1-hyperoval-h5-d6",
+   "pass": true
+  },
+  {
+   "name": "N1-hyperoval-h5-d8",
+   "pass": true
+  },
+  {
+   "name": "N1-hyperoval-h5-d16",
+   "pass": true
+  },
+  {
+   "name": "N1-hyperoval-h7-d2",
+   "pass": true
+  },
+  {
+   "name": "N1-hyperoval-h7-d4",
+   "pass": true
+  },
+  {
+   "name": "N1-hyperoval-h7-d6",
+   "pass": true
+  },
+  {
+   "name": "N1-hyperoval-h7-d8",
+   "pass": true
+  },
+  {
+   "name": "N1-hyperoval-h7-d16",
+   "pass": true
+  },
+  {
+   "name": "N1-hyperoval-h7-d32",
+   "pass": true
+  },
+  {
+   "name": "N1-hyperoval-h7-d64",
+   "pass": true
+  },
+  {
+   "detail": {
+    "bad": 0,
+    "n": 70
+   },
+   "name": "N2-par4-brutef-h3-d4",
+   "pass": true
+  },
+  {
+   "detail": {
+    "bad": 0,
+    "n": 70
+   },
+   "name": "N2-par4-brutef-h3-d6",
+   "pass": true
+  },
+  {
+   "detail": {
+    "par2": {
+     "S_hit": 0,
+     "class_hist": {
+      "ext": 28
+     },
+     "delta_zero": 0,
+     "distinct": 28,
+     "perline_hist": {
+      "1": 28
+     },
+     "total": 28
+    },
+    "par3INF": {
+     "S_hit": 0,
+     "class_hist": {
+      "Nsec": 56
+     },
+     "delta_zero": 0,
+     "distinct": 8,
+     "perline_hist": {
+      "7": 8
+     },
+     "total": 56
+    },
+    "par3N": {
+     "S_hit": 0,
+     "class_hist": {
+      "ext": 56
+     },
+     "delta_zero": 0,
+     "distinct": 28,
+     "perline_hist": {
+      "2": 28
+     },
+     "total": 56
+    },
+    "par4": {
+     "S_hit": 0,
+     "class_hist": {
+      "Nsec": 56,
+      "Z0": 14
+     },
+     "delta_zero": 0,
+     "distinct": 9,
+     "perline_hist": {
+      "7": 8,
+      "14": 1
+     },
+     "total": 70
+    }
+   },
+   "name": "N3-Vprime-h3-d2",
+   "pass": true
+  },
+  {
+   "detail": {
+    "par2": {
+     "S_hit": 0,
+     "class_hist": {
+      "ext": 28
+     },
+     "delta_zero": 0,
+     "distinct": 28,
+     "perline_hist": {
+      "1": 28
+     },
+     "total": 28
+    },
+    "par3INF": {
+     "S_hit": 0,
+     "class_hist": {
+      "ext": 56
+     },
+     "delta_zero": 0,
+     "distinct": 28,
+     "perline_hist": {
+      "2": 28
+     },
+     "total": 56
+    },
+    "par3N": {
+     "S_hit": 0,
+     "class_hist": {
+      "INFsec": 56
+     },
+     "delta_zero": 0,
+     "distinct": 8,
+     "perline_hist": {
+      "7": 8
+     },
+     "total": 56
+    },
+    "par4": {
+     "S_hit": 0,
+     "class_hist": {
+      "INFsec": 56,
+      "Z0": 14
+     },
+     "delta_zero": 0,
+     "distinct": 9,
+     "perline_hist": {
+      "7": 8,
+      "14": 1
+     },
+     "total": 70
+    }
+   },
+   "name": "N3-Vprime-h3-d4",
+   "pass": true
+  },
+  {
+   "detail": {
+    "par2": {
+     "S_hit": 0,
+     "class_hist": {
+      "ext": 7,
+      "secant2": 21
+     },
+     "delta_zero": 0,
+     "distinct": 14,
+     "perline_hist": {
+      "1": 7,
+      "3": 7
+     },
+     "total": 28
+    },
+    "par3INF": {
+     "S_hit": 0,
+     "class_hist": {
+      "Nsec": 7,
+      "ext": 21,
+      "secant2": 28
+     },
+     "delta_zero": 0,
+     "distinct": 29,
+     "perline_hist": {
+      "1": 21,
+      "4": 7,
+      "7": 1
+     },
+     "total": 56
+    },
+    "par3N": {
+     "S_hit": 0,
+     "class_hist": {
+      "INFsec": 7,
+      "ext": 21,
+      "secant2": 28
+     },
+     "delta_zero": 0,
+     "distinct": 29,
+     "perline_hist": {
+      "1": 21,
+      "4": 7,
+      "7": 1
+     },
+     "total": 56
+    },
+    "par4": {
+     "S_hit": 0,
+     "class_hist": {
+      "INFsec": 7,
+      "Nsec": 7,
+      "ext": 35,
+      "secant2": 21
+     },
+     "delta_zero": 0,
+     "distinct": 37,
+     "perline_hist": {
+      "1": 21,
+      "2": 7,
+      "3": 7,
+      "7": 2
+     },
+     "total": 70
+    }
+   },
+   "name": "N3-Vprime-h3-d6",
+   "pass": true
+  },
+  {
+   "detail": {
+    "par2": {
+     "S_hit": 0,
+     "class_hist": {
+      "secant2": 120
+     },
+     "delta_zero": 0,
+     "distinct": 120,
+     "perline_hist": {
+      "1": 120
+     },
+     "total": 120
+    },
+    "par3INF": {
+     "S_hit": 0,
+     "class_hist": {
+      "Nsec": 80,
+      "secant2": 480
+     },
+     "delta_zero": 0,
+     "distinct": 136,
+     "perline_hist": {
+      "4": 120,
+      "5": 16
+     },
+     "total": 560
+    },
+    "par3N": {
+     "S_hit": 0,
+     "class_hist": {
+      "INFsec": 560
+     },
+     "delta_zero": 0,
+     "distinct": 16,
+     "perline_hist": {
+      "35": 16
+     },
+     "total": 560
+    },
+    "par4": {
+     "S_hit": 0,
+     "class_hist": {
+      "INFsec": 1680,
+      "Z0": 140
+     },
+     "delta_zero": 0,
+     "distinct": 17,
+     "perline_hist": {
+      "105": 16,
+      "140": 1
+     },
+     "total": 1820
+    }
+   },
+   "name": "N3-Vprime-h4-d8",
+   "pass": true
+  },
+  {
+   "detail": {
+    "par2": {
+     "S_hit": 0,
+     "class_hist": {
+      "ext": 496
+     },
+     "delta_zero": 0,
+     "distinct": 496,
+     "perline_hist": {
+      "1": 496
+     },
+     "total": 496
+    },
+    "par3INF": {
+     "S_hit": 0,
+     "class_hist": {
+      "Nsec": 4960
+     },
+     "delta_zero": 0,
+     "distinct": 32,
+     "perline_hist": {
+      "155": 32
+     },
+     "total": 4960
+    },
+    "par3N": {
+     "S_hit": 0,
+     "class_hist": {
+      "ext": 4960
+     },
+     "delta_zero": 0,
+     "distinct": 496,
+     "perline_hist": {
+      "10": 496
+     },
+     "total": 4960
+    },
+    "par4": {
+     "S_hit": 0,
+     "class_hist": {
+      "Nsec": 34720,
+      "Z0": 1240
+     },
+     "delta_zero": 0,
+     "distinct": 33,
+     "perline_hist": {
+      "1085": 32,
+      "1240": 1
+     },
+     "total": 35960
+    }
+   },
+   "name": "N3-Vprime-h5-d2",
+   "pass": true
+  },
+  {
+   "detail": {
+    "par2": {
+     "S_hit": 0,
+     "class_hist": {
+      "ext": 496
+     },
+     "delta_zero": 0,
+     "distinct": 496,
+     "perline_hist": {
+      "1": 496
+     },
+     "total": 496
+    },
+    "par3INF": {
+     "S_hit": 0,
+     "class_hist": {
+      "secant2": 4960
+     },
+     "delta_zero": 0,
+     "distinct": 496,
+     "perline_hist": {
+      "10": 496
+     },
+     "total": 4960
+    },
+    "par3N": {
+     "S_hit": 0,
+     "class_hist": {
+      "secant2": 4960
+     },
+     "delta_zero": 0,
+     "distinct": 496,
+     "perline_hist": {
+      "10": 496
+     },
+     "total": 4960
+    },
+    "par4": {
+     "S_hit": 0,
+     "class_hist": {
+      "Z0": 1240,
+      "ext": 19840,
+      "secant2": 14880
+     },
+     "delta_zero": 0,
+     "distinct": 993,
+     "perline_hist": {
+      "30": 496,
+      "40": 496,
+      "1240": 1
+     },
+     "total": 35960
+    }
+   },
+   "name": "N3-Vprime-h5-d4",
+   "pass": true
+  },
+  {
+   "detail": {
+    "par2": {
+     "S_hit": 0,
+     "class_hist": {
+      "ext": 186,
+      "secant2": 310
+     },
+     "delta_zero": 0,
+     "distinct": 341,
+     "perline_hist": {
+      "1": 186,
+      "2": 155
+     },
+     "total": 496
+    },
+    "par3INF": {
+     "S_hit": 0,
+     "class_hist": {
+      "Nsec": 155,
+      "ext": 2480,
+      "secant2": 2325
+     },
+     "delta_zero": 0,
+     "distinct": 992,
+     "perline_hist": {
+      "2": 310,
+      "4": 155,
+      "5": 186,
+      "7": 155,
+      "9": 155,
+      "10": 31
+     },
+     "total": 4960
+    },
+    "par3N": {
+     "S_hit": 0,
+     "class_hist": {
+      "INFsec": 310,
+      "ext": 2480,
+      "secant2": 2170
+     },
+     "delta_zero": 0,
+     "distinct": 837,
+     "perline_hist": {
+      "3": 155,
+      "5": 186,
+      "6": 155,
+      "7": 155,
+      "8": 155,
+      "10": 31
+     },
+     "total": 4960
+    },
+    "par4": {
+     "S_hit": 0,
+     "class_hist": {
+      "INFsec": 930,
+      "Nsec": 1085,
+      "ext": 19840,
+      "secant2": 14105
+     },
+     "delta_zero": 0,
+     "distinct": 1054,
+     "perline_hist": {
+      "25": 186,
+      "29": 155,
+      "30": 31,
+      "32": 155,
+      "34": 155,
+      "35": 31,
+      "37": 155,
+      "40": 155,
+      "85": 31
+     },
+     "total": 35960
+    }
+   },
+   "name": "N3-Vprime-h5-d6",
+   "pass": true
+  },
+  {
+   "detail": {
+    "par2": {
+     "S_hit": 0,
+     "class_hist": {
+      "ext": 496
+     },
+     "delta_zero": 0,
+     "distinct": 496,
+     "perline_hist": {
+      "1": 496
+     },
+     "total": 496
+    },
+    "par3INF": {
+     "S_hit": 0,
+     "class_hist": {
+      "secant2": 4960
+     },
+     "delta_zero": 0,
+     "distinct": 496,
+     "perline_hist": {
+      "10": 496
+     },
+     "total": 4960
+    },
+    "par3N": {
+     "S_hit": 0,
+     "class_hist": {
+      "secant2": 4960
+     },
+     "delta_zero": 0,
+     "distinct": 496,
+     "perline_hist": {
+      "10": 496
+     },
+     "total": 4960
+    },
+    "par4": {
+     "S_hit": 0,
+     "class_hist": {
+      "Z0": 1240,
+      "ext": 19840,
+      "secant2": 14880
+     },
+     "delta_zero": 0,
+     "distinct": 993,
+     "perline_hist": {
+      "30": 496,
+      "40": 496,
+      "1240": 1
+     },
+     "total": 35960
+    }
+   },
+   "name": "N3-Vprime-h5-d8",
+   "pass": true
+  },
+  {
+   "detail": {
+    "par2": {
+     "S_hit": 0,
+     "class_hist": {
+      "ext": 496
+     },
+     "delta_zero": 0,
+     "distinct": 496,
+     "perline_hist": {
+      "1": 496
+     },
+     "total": 496
+    },
+    "par3INF": {
+     "S_hit": 0,
+     "class_hist": {
+      "ext": 4960
+     },
+     "delta_zero": 0,
+     "distinct": 496,
+     "perline_hist": {
+      "10": 496
+     },
+     "total": 4960
+    },
+    "par3N": {
+     "S_hit": 0,
+     "class_hist": {
+      "INFsec": 4960
+     },
+     "delta_zero": 0,
+     "distinct": 32,
+     "perline_hist": {
+      "155": 32
+     },
+     "total": 4960
+    },
+    "par4": {
+     "S_hit": 0,
+     "class_hist": {
+      "INFsec": 34720,
+      "Z0": 1240
+     },
+     "delta_zero": 0,
+     "distinct": 33,
+     "perline_hist": {
+      "1085": 32,
+      "1240": 1
+     },
+     "total": 35960
+    }
+   },
+   "name": "N3-Vprime-h5-d16",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "ext": 28
+     },
+     "distinct": 28,
+     "perline_hist": {
+      "1": 28
+     }
+    },
+    "want": {
+     "class_hist": {
+      "ext": 28
+     },
+     "distinct": 28,
+     "perline_hist": {
+      "1": 28
+     }
+    }
+   },
+   "name": "N4-h3-d4-par2",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "ext": 56
+     },
+     "distinct": 28,
+     "perline_hist": {
+      "2": 28
+     }
+    },
+    "want": {
+     "class_hist": {
+      "ext": 56
+     },
+     "distinct": 28,
+     "perline_hist": {
+      "2": 28
+     }
+    }
+   },
+   "name": "N4-h3-d4-par3INF",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "INFsec": 56
+     },
+     "distinct": 8,
+     "perline_hist": {
+      "7": 8
+     }
+    },
+    "want": {
+     "class_hist": {
+      "INFsec": 56
+     },
+     "distinct": 8,
+     "perline_hist": {
+      "7": 8
+     }
+    }
+   },
+   "name": "N4-h3-d4-par3N",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "INFsec": 56,
+      "Z0": 14
+     },
+     "distinct": 9,
+     "perline_hist": {
+      "14": 1,
+      "7": 8
+     }
+    },
+    "want": {
+     "class_hist": {
+      "INFsec": 56,
+      "Z0": 14
+     },
+     "distinct": 9,
+     "perline_hist": {
+      "14": 1,
+      "7": 8
+     }
+    }
+   },
+   "name": "N4-h3-d4-par4",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "ext": 7,
+      "secant2": 21
+     },
+     "distinct": 14,
+     "perline_hist": {
+      "1": 7,
+      "3": 7
+     }
+    },
+    "want": {
+     "class_hist": {
+      "ext": 7,
+      "secant2": 21
+     },
+     "distinct": 14,
+     "perline_hist": {
+      "1": 7,
+      "3": 7
+     }
+    }
+   },
+   "name": "N4-h3-d6-par2",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "Nsec": 7,
+      "ext": 21,
+      "secant2": 28
+     },
+     "distinct": 29,
+     "perline_hist": {
+      "1": 21,
+      "4": 7,
+      "7": 1
+     }
+    },
+    "want": {
+     "class_hist": {
+      "Nsec": 7,
+      "ext": 21,
+      "secant2": 28
+     },
+     "distinct": 29,
+     "perline_hist": {
+      "1": 21,
+      "4": 7,
+      "7": 1
+     }
+    }
+   },
+   "name": "N4-h3-d6-par3INF",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "INFsec": 7,
+      "ext": 21,
+      "secant2": 28
+     },
+     "distinct": 29,
+     "perline_hist": {
+      "1": 21,
+      "4": 7,
+      "7": 1
+     }
+    },
+    "want": {
+     "class_hist": {
+      "INFsec": 7,
+      "ext": 21,
+      "secant2": 28
+     },
+     "distinct": 29,
+     "perline_hist": {
+      "1": 21,
+      "4": 7,
+      "7": 1
+     }
+    }
+   },
+   "name": "N4-h3-d6-par3N",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "INFsec": 7,
+      "Nsec": 7,
+      "ext": 35,
+      "secant2": 21
+     },
+     "distinct": 37,
+     "perline_hist": {
+      "1": 21,
+      "2": 7,
+      "3": 7,
+      "7": 2
+     }
+    },
+    "want": {
+     "class_hist": {
+      "INFsec": 7,
+      "Nsec": 7,
+      "ext": 35,
+      "secant2": 21
+     },
+     "distinct": 37,
+     "perline_hist": {
+      "1": 21,
+      "2": 7,
+      "3": 7,
+      "7": 2
+     }
+    }
+   },
+   "name": "N4-h3-d6-par4",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "secant2": 120
+     },
+     "distinct": 120,
+     "perline_hist": {
+      "1": 120
+     }
+    },
+    "want": {
+     "class_hist": {
+      "secant2": 120
+     },
+     "distinct": 120,
+     "perline_hist": {
+      "1": 120
+     }
+    }
+   },
+   "name": "N4-h4-d8-par2",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "Nsec": 80,
+      "secant2": 480
+     },
+     "distinct": 136,
+     "perline_hist": {
+      "4": 120,
+      "5": 16
+     }
+    },
+    "want": {
+     "class_hist": {
+      "Nsec": 80,
+      "secant2": 480
+     },
+     "distinct": 136,
+     "perline_hist": {
+      "4": 120,
+      "5": 16
+     }
+    }
+   },
+   "name": "N4-h4-d8-par3INF",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "INFsec": 560
+     },
+     "distinct": 16,
+     "perline_hist": {
+      "35": 16
+     }
+    },
+    "want": {
+     "class_hist": {
+      "INFsec": 560
+     },
+     "distinct": 16,
+     "perline_hist": {
+      "35": 16
+     }
+    }
+   },
+   "name": "N4-h4-d8-par3N",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "INFsec": 1680,
+      "Z0": 140
+     },
+     "distinct": 17,
+     "perline_hist": {
+      "105": 16,
+      "140": 1
+     }
+    },
+    "want": {
+     "class_hist": {
+      "INFsec": 1680,
+      "Z0": 140
+     },
+     "distinct": 17,
+     "perline_hist": {
+      "105": 16,
+      "140": 1
+     }
+    }
+   },
+   "name": "N4-h4-d8-par4",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "ext": 496
+     },
+     "distinct": 496,
+     "perline_hist": {
+      "1": 496
+     }
+    },
+    "want": {
+     "class_hist": {
+      "ext": 496
+     },
+     "distinct": 496,
+     "perline_hist": {
+      "1": 496
+     }
+    }
+   },
+   "name": "N4-h5-d4-par2",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "secant2": 4960
+     },
+     "distinct": 496,
+     "perline_hist": {
+      "10": 496
+     }
+    },
+    "want": {
+     "class_hist": {
+      "secant2": 4960
+     },
+     "distinct": 496,
+     "perline_hist": {
+      "10": 496
+     }
+    }
+   },
+   "name": "N4-h5-d4-par3INF",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "secant2": 4960
+     },
+     "distinct": 496,
+     "perline_hist": {
+      "10": 496
+     }
+    },
+    "want": {
+     "class_hist": {
+      "secant2": 4960
+     },
+     "distinct": 496,
+     "perline_hist": {
+      "10": 496
+     }
+    }
+   },
+   "name": "N4-h5-d4-par3N",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "Z0": 1240,
+      "ext": 19840,
+      "secant2": 14880
+     },
+     "distinct": 993,
+     "perline_hist": {
+      "1240": 1,
+      "30": 496,
+      "40": 496
+     }
+    },
+    "want": {
+     "class_hist": {
+      "Z0": 1240,
+      "ext": 19840,
+      "secant2": 14880
+     },
+     "distinct": 993,
+     "perline_hist": {
+      "1240": 1,
+      "30": 496,
+      "40": 496
+     }
+    }
+   },
+   "name": "N4-h5-d4-par4",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "ext": 186,
+      "secant2": 310
+     },
+     "distinct": 341,
+     "perline_hist": {
+      "1": 186,
+      "2": 155
+     }
+    },
+    "want": {
+     "class_hist": {
+      "ext": 186,
+      "secant2": 310
+     },
+     "distinct": 341,
+     "perline_hist": {
+      "1": 186,
+      "2": 155
+     }
+    }
+   },
+   "name": "N4-h5-d6-par2",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "Nsec": 155,
+      "ext": 2480,
+      "secant2": 2325
+     },
+     "distinct": 992,
+     "perline_hist": {
+      "10": 31,
+      "2": 310,
+      "4": 155,
+      "5": 186,
+      "7": 155,
+      "9": 155
+     }
+    },
+    "want": {
+     "class_hist": {
+      "Nsec": 155,
+      "ext": 2480,
+      "secant2": 2325
+     },
+     "distinct": 992,
+     "perline_hist": {
+      "10": 31,
+      "2": 310,
+      "4": 155,
+      "5": 186,
+      "7": 155,
+      "9": 155
+     }
+    }
+   },
+   "name": "N4-h5-d6-par3INF",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "INFsec": 310,
+      "ext": 2480,
+      "secant2": 2170
+     },
+     "distinct": 837,
+     "perline_hist": {
+      "10": 31,
+      "3": 155,
+      "5": 186,
+      "6": 155,
+      "7": 155,
+      "8": 155
+     }
+    },
+    "want": {
+     "class_hist": {
+      "INFsec": 310,
+      "ext": 2480,
+      "secant2": 2170
+     },
+     "distinct": 837,
+     "perline_hist": {
+      "10": 31,
+      "3": 155,
+      "5": 186,
+      "6": 155,
+      "7": 155,
+      "8": 155
+     }
+    }
+   },
+   "name": "N4-h5-d6-par3N",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "INFsec": 930,
+      "Nsec": 1085,
+      "ext": 19840,
+      "secant2": 14105
+     },
+     "distinct": 1054,
+     "perline_hist": {
+      "25": 186,
+      "29": 155,
+      "30": 31,
+      "32": 155,
+      "34": 155,
+      "35": 31,
+      "37": 155,
+      "40": 155,
+      "85": 31
+     }
+    },
+    "want": {
+     "class_hist": {
+      "INFsec": 930,
+      "Nsec": 1085,
+      "ext": 19840,
+      "secant2": 14105
+     },
+     "distinct": 1054,
+     "perline_hist": {
+      "25": 186,
+      "29": 155,
+      "30": 31,
+      "32": 155,
+      "34": 155,
+      "35": 31,
+      "37": 155,
+      "40": 155,
+      "85": 31
+     }
+    }
+   },
+   "name": "N4-h5-d6-par4",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "ext": 496
+     },
+     "distinct": 496,
+     "perline_hist": {
+      "1": 496
+     }
+    },
+    "want": {
+     "class_hist": {
+      "ext": 496
+     },
+     "distinct": 496,
+     "perline_hist": {
+      "1": 496
+     }
+    }
+   },
+   "name": "N4-h5-d8-par2",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "secant2": 4960
+     },
+     "distinct": 496,
+     "perline_hist": {
+      "10": 496
+     }
+    },
+    "want": {
+     "class_hist": {
+      "secant2": 4960
+     },
+     "distinct": 496,
+     "perline_hist": {
+      "10": 496
+     }
+    }
+   },
+   "name": "N4-h5-d8-par3INF",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "secant2": 4960
+     },
+     "distinct": 496,
+     "perline_hist": {
+      "10": 496
+     }
+    },
+    "want": {
+     "class_hist": {
+      "secant2": 4960
+     },
+     "distinct": 496,
+     "perline_hist": {
+      "10": 496
+     }
+    }
+   },
+   "name": "N4-h5-d8-par3N",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": {
+     "class_hist": {
+      "Z0": 1240,
+      "ext": 19840,
+      "secant2": 14880
+     },
+     "distinct": 993,
+     "perline_hist": {
+      "1240": 1,
+      "30": 496,
+      "40": 496
+     }
+    },
+    "want": {
+     "class_hist": {
+      "Z0": 1240,
+      "ext": 19840,
+      "secant2": 14880
+     },
+     "distinct": 993,
+     "perline_hist": {
+      "1240": 1,
+      "30": 496,
+      "40": 496
+     }
+    }
+   },
+   "name": "N4-h5-d8-par4",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": [
+     {
+      "ext": 8128
+     },
+     8128,
+     {
+      "1": 8128
+     }
+    ],
+    "want": [
+     {
+      "ext": 8128
+     },
+     8128,
+     {
+      "1": 8128
+     }
+    ]
+   },
+   "name": "N5-h7-d2-par2",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": [
+     {
+      "Nsec": 341376
+     },
+     128,
+     {
+      "2667": 128
+     }
+    ],
+    "want": [
+     {
+      "Nsec": 341376
+     },
+     128,
+     {
+      "2667": 128
+     }
+    ]
+   },
+   "name": "N5-h7-d2-par3INF",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": [
+     {
+      "ext": 341376
+     },
+     8128,
+     {
+      "42": 8128
+     }
+    ],
+    "want": [
+     {
+      "ext": 341376
+     },
+     8128,
+     {
+      "42": 8128
+     }
+    ]
+   },
+   "name": "N5-h7-d2-par3N",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": [
+     {
+      "ext": 8128
+     },
+     8128,
+     {
+      "1": 8128
+     }
+    ],
+    "want": [
+     {
+      "ext": 8128
+     },
+     8128,
+     {
+      "1": 8128
+     }
+    ]
+   },
+   "name": "N5-h7-d4-par2",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": [
+     {
+      "ext": 227584,
+      "secant2": 113792
+     },
+     16256,
+     {
+      "14": 8128,
+      "28": 8128
+     }
+    ],
+    "want": [
+     {
+      "ext": 227584,
+      "secant2": 113792
+     },
+     16256,
+     {
+      "14": 8128,
+      "28": 8128
+     }
+    ]
+   },
+   "name": "N5-h7-d4-par3INF",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": [
+     {
+      "ext": 227584,
+      "secant2": 113792
+     },
+     16256,
+     {
+      "14": 8128,
+      "28": 8128
+     }
+    ],
+    "want": [
+     {
+      "ext": 227584,
+      "secant2": 113792
+     },
+     16256,
+     {
+      "14": 8128,
+      "28": 8128
+     }
+    ]
+   },
+   "name": "N5-h7-d4-par3N",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": [
+     {
+      "ext": 3683,
+      "secant2": 4445
+     },
+     7239,
+     {
+      "1": 6350,
+      "2": 889
+     }
+    ],
+    "want": [
+     {
+      "ext": 3683,
+      "secant2": 4445
+     },
+     7239,
+     {
+      "1": 6350,
+      "2": 889
+     }
+    ]
+   },
+   "name": "N5-h7-d6-par2",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": [
+     {
+      "Nsec": 2667,
+      "ext": 172466,
+      "secant2": 166243
+     },
+     16383,
+     {
+      "14": 127,
+      "15": 889,
+      "17": 1778,
+      "18": 1778,
+      "19": 889,
+      "20": 889,
+      "21": 2794,
+      "22": 2667,
+      "23": 889,
+      "24": 1778,
+      "25": 889,
+      "26": 889,
+      "28": 127
+     }
+    ],
+    "want": [
+     {
+      "Nsec": 2667,
+      "ext": 172466,
+      "secant2": 166243
+     },
+     16383,
+     {
+      "14": 127,
+      "15": 889,
+      "17": 1778,
+      "18": 1778,
+      "19": 889,
+      "20": 889,
+      "21": 2794,
+      "22": 2667,
+      "23": 889,
+      "24": 1778,
+      "25": 889,
+      "26": 889,
+      "28": 127
+     }
+    ]
+   },
+   "name": "N5-h7-d6-par3INF",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": [
+     {
+      "INFsec": 3556,
+      "ext": 167132,
+      "secant2": 170688
+     },
+     16383,
+     {
+      "11": 889,
+      "13": 889,
+      "14": 127,
+      "16": 889,
+      "17": 889,
+      "19": 1778,
+      "20": 1778,
+      "21": 2667,
+      "22": 1778,
+      "25": 1778,
+      "26": 889,
+      "27": 889,
+      "28": 1016,
+      "35": 127
+     }
+    ],
+    "want": [
+     {
+      "INFsec": 3556,
+      "ext": 167132,
+      "secant2": 170688
+     },
+     16383,
+     {
+      "11": 889,
+      "13": 889,
+      "14": 127,
+      "16": 889,
+      "17": 889,
+      "19": 1778,
+      "20": 1778,
+      "21": 2667,
+      "22": 1778,
+      "25": 1778,
+      "26": 889,
+      "27": 889,
+      "28": 1016,
+      "35": 127
+     }
+    ]
+   },
+   "name": "N5-h7-d6-par3N",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": [
+     {
+      "ext": 8128
+     },
+     8128,
+     {
+      "1": 8128
+     }
+    ],
+    "want": [
+     {
+      "ext": 8128
+     },
+     8128,
+     {
+      "1": 8128
+     }
+    ]
+   },
+   "name": "N5-h7-d8-par2",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": [
+     {
+      "ext": 227584,
+      "secant2": 113792
+     },
+     16256,
+     {
+      "14": 8128,
+      "28": 8128
+     }
+    ],
+    "want": [
+     {
+      "ext": 227584,
+      "secant2": 113792
+     },
+     16256,
+     {
+      "14": 8128,
+      "28": 8128
+     }
+    ]
+   },
+   "name": "N5-h7-d8-par3INF",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": [
+     {
+      "ext": 227584,
+      "secant2": 113792
+     },
+     16256,
+     {
+      "14": 8128,
+      "28": 8128
+     }
+    ],
+    "want": [
+     {
+      "ext": 227584,
+      "secant2": 113792
+     },
+     16256,
+     {
+      "14": 8128,
+      "28": 8128
+     }
+    ]
+   },
+   "name": "N5-h7-d8-par3N",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": [
+     {
+      "INFsec": 113792,
+      "Z0": 85344,
+      "ext": 5234432,
+      "secant2": 5234432
+     },
+     {
+      "INFsec": {
+       "889": 128
+      },
+      "Z0": {
+       "85344": 1
+      },
+      "ext": {
+       "644": 8128
+      },
+      "secant2": {
+       "644": 8128
+      }
+     },
+     16385,
+     199136,
+     85344
+    ],
+    "want": [
+     {
+      "INFsec": 113792,
+      "Z0": 85344,
+      "ext": 5234432,
+      "secant2": 5234432
+     },
+     {
+      "INFsec": {
+       "889": 128
+      },
+      "Z0": {
+       "85344": 1
+      },
+      "ext": {
+       "644": 8128
+      },
+      "secant2": {
+       "644": 8128
+      }
+     },
+     16385,
+     199136,
+     85344
+    ]
+   },
+   "name": "N6-h7-d4-par4",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": [
+     {
+      "INFsec": 88011,
+      "Nsec": 83566,
+      "ext": 5330444,
+      "secant2": 5165979
+     },
+     {
+      "INFsec": {
+       "686": 127,
+       "889": 1
+      },
+      "Nsec": {
+       "658": 127
+      },
+      "ext": {
+       "620": 889,
+       "630": 1016,
+       "635": 889,
+       "655": 889,
+       "658": 889,
+       "661": 889,
+       "662": 889,
+       "686": 889,
+       "699": 889
+      },
+      "secant2": {
+       "539": 127,
+       "616": 889,
+       "625": 889,
+       "628": 889,
+       "633": 889,
+       "635": 889,
+       "637": 889,
+       "639": 889,
+       "645": 889,
+       "676": 889
+      }
+     },
+     16511,
+     88011,
+     83566
+    ],
+    "want": [
+     {
+      "INFsec": 88011,
+      "Nsec": 83566,
+      "ext": 5330444,
+      "secant2": 5165979
+     },
+     {
+      "INFsec": {
+       "686": 127,
+       "889": 1
+      },
+      "Nsec": {
+       "658": 127
+      },
+      "ext": {
+       "620": 889,
+       "630": 1016,
+       "635": 889,
+       "655": 889,
+       "658": 889,
+       "661": 889,
+       "662": 889,
+       "686": 889,
+       "699": 889
+      },
+      "secant2": {
+       "539": 127,
+       "616": 889,
+       "625": 889,
+       "628": 889,
+       "633": 889,
+       "635": 889,
+       "637": 889,
+       "639": 889,
+       "645": 889,
+       "676": 889
+      }
+     },
+     16511,
+     88011,
+     83566
+    ]
+   },
+   "name": "N6-h7-d6-par4",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": [
+     {
+      "Nsec": 113792,
+      "Z0": 85344,
+      "ext": 5234432,
+      "secant2": 5234432
+     },
+     {
+      "Nsec": {
+       "889": 128
+      },
+      "Z0": {
+       "85344": 1
+      },
+      "ext": {
+       "644": 8128
+      },
+      "secant2": {
+       "644": 8128
+      }
+     },
+     16385,
+     85344,
+     199136
+    ],
+    "want": [
+     {
+      "Nsec": 113792,
+      "Z0": 85344,
+      "ext": 5234432,
+      "secant2": 5234432
+     },
+     {
+      "Nsec": {
+       "889": 128
+      },
+      "Z0": {
+       "85344": 1
+      },
+      "ext": {
+       "644": 8128
+      },
+      "secant2": {
+       "644": 8128
+      }
+     },
+     16385,
+     85344,
+     199136
+    ]
+   },
+   "name": "N6-h7-d8-par4",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": [
+     {
+      "INFsec": 113792,
+      "Z0": 85344,
+      "ext": 5234432,
+      "secant2": 5234432
+     },
+     {
+      "INFsec": {
+       "889": 128
+      },
+      "Z0": {
+       "85344": 1
+      },
+      "ext": {
+       "644": 8128
+      },
+      "secant2": {
+       "644": 8128
+      }
+     },
+     16385,
+     199136,
+     85344
+    ],
+    "want": [
+     {
+      "INFsec": 113792,
+      "Z0": 85344,
+      "ext": 5234432,
+      "secant2": 5234432
+     },
+     {
+      "INFsec": {
+       "889": 128
+      },
+      "Z0": {
+       "85344": 1
+      },
+      "ext": {
+       "644": 8128
+      },
+      "secant2": {
+       "644": 8128
+      }
+     },
+     16385,
+     199136,
+     85344
+    ]
+   },
+   "name": "N6-h7-d16-par4",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": [
+     {
+      "Nsec": 113792,
+      "Z0": 85344,
+      "ext": 5234432,
+      "secant2": 5234432
+     },
+     {
+      "Nsec": {
+       "889": 128
+      },
+      "Z0": {
+       "85344": 1
+      },
+      "ext": {
+       "644": 8128
+      },
+      "secant2": {
+       "644": 8128
+      }
+     },
+     16385,
+     85344,
+     199136
+    ],
+    "want": [
+     {
+      "Nsec": 113792,
+      "Z0": 85344,
+      "ext": 5234432,
+      "secant2": 5234432
+     },
+     {
+      "Nsec": {
+       "889": 128
+      },
+      "Z0": {
+       "85344": 1
+      },
+      "ext": {
+       "644": 8128
+      },
+      "secant2": {
+       "644": 8128
+      }
+     },
+     16385,
+     85344,
+     199136
+    ]
+   },
+   "name": "N6-h7-d32-par4",
+   "pass": true
+  },
+  {
+   "detail": {
+    "got": [
+     {
+      "INFsec": 10582656,
+      "Z0": 85344
+     },
+     {
+      "INFsec": {
+       "82677": 128
+      },
+      "Z0": {
+       "85344": 1
+      }
+     },
+     129,
+     10668000,
+     85344
+    ],
+    "want": [
+     {
+      "INFsec": 10582656,
+      "Z0": 85344
+     },
+     {
+      "INFsec": {
+       "82677": 128
+      },
+      "Z0": {
+       "85344": 1
+      }
+     },
+     129,
+     10668000,
+     85344
+    ]
+   },
+   "name": "N6-h7-d64-par4",
+   "pass": true
+  }
+ ],
+ "fail": 0,
+ "ok": 88,
+ "status": "ALL_PASS"
+}
