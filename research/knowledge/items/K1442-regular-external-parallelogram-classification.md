@@ -36,7 +36,7 @@ artifacts:
 - path: research/experiments/ag2q-regular-external-parallelogram-classification-20261130/fresh_run.sh
   role: reproduce
   note: FRESH-RUN OK (probe 再生成 JSON 同一 + verifier ALL OK)
-scope: 定理は正規形 (conic+nucleus) hyperoval の external chart に限る。他の hyperoval (LS・monomial) や内部チャートへの拡張は残務。max_u(4) の q=64:60・q=128:126 は有限実測 (bookkeeping) で全称主張ではない。ψ 軌道の σ 全列挙は q≤2048、ブルートフォースは q≤128。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費・nodes/wall は bookkeeping。
+scope: 定理は正規形 (conic+nucleus) hyperoval の external chart に限る。他の hyperoval (LS・monomial) への拡張は残務 (内部チャート (hinf=2) の分類は K1443 で解決)。max_u(4) の q=64:60・q=128:126 は有限実測 (bookkeeping) で全称主張ではない。ψ 軌道の σ 全列挙は q≤2048、ブルートフォースは q≤128。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費・nodes/wall は bookkeeping。
 evidence: 宣言 56e37a8e (HEAD pin 7ff06deb・事前登録表 q=2..2048・宣言前 draft/probe 実行の開示つき) → kit 9fb312dd (7 files) → 完了log + 本 item。probe 2 走 byte 一致・独立 verifier 56/56 ALL_OK (2 走 byte 同一)・fresh_run 再実行 JSON byte 同一・宣言の事前登録表と実測の偏差ゼロ・K1441 出版値 (q=8: 3, q=32: 11, q=64: 0) と完全一致。
 ---
 
@@ -77,7 +77,7 @@ evidence: 宣言 56e37a8e (HEAD pin 7ff06deb・事前登録表 q=2..2048・宣�
   補強された (平行四辺形不在が全称で確定)。
 - LS・monomial hyperoval への拡張: LS q=16 の 8 個・第 2 軌道 14 個の
   型分類 (型A/B 類似の構造があるか)。
-- 内部チャート (hinf≠0) の平行四辺形分類。
+- 内部チャート (hinf≠0) の平行四辺形分類 → **K1443 で解決** (tangent chart: 零和 u-集合・計数 q(q−1)(q−2)/24 全 h、conic-secant chart: μ₃-コセット ∪ {N}・計数 (q−1)/3 ⟺ h 偶数、いずれも全称証明)。
 - max_u(4) の q=64:60 の位置づけ (2t−3 則では 5、平行四辺形則では
   q−2=62; 60 は両方と違い、h 偶数特有の構造か)。
 
