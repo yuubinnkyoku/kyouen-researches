@@ -1,0 +1,55 @@
+{
+ "checks": [
+  {
+   "desc": "second irreducible polynomials found programmatically (independent of probe's fixed table)",
+   "detail": "{'h3': '0xd', 'h4': '0x19', 'h5': '0x29', 'h6': '0x49', 'h7': '0x89'}",
+   "id": "V0",
+   "status": "PASS"
+  },
+  {
+   "desc": "Theorem V (hyperoval iff gcd(i,h)=1) and Theorem T (T=q(q-1)(2^g-2)/6) via independent line-incidence counting (h=3..7, all i)",
+   "detail": "{'h3d2': 'maxk=2 T=0 predT=0', 'h3d4': 'maxk=2 T=0 predT=0', 'h4d2': 'maxk=2 T=0 predT=0', 'h4d4': 'maxk=4 T=80 predT=80', 'h4d8': 'maxk=2 T=0 predT=0', 'h5d2': 'maxk=2 T=0 predT=0', 'h5d4': 'maxk=2 T=0 predT=0', 'h5d8': 'maxk=2 T=0 predT=0', 'h5d16': 'maxk=2 T=0 predT=0', 'h6d2': 'maxk=2 T=0 predT=0', 'h6d4': 'maxk=4 T=1344 predT=1344', 'h6d8': 'maxk=8 T=4032 predT=4032', 'h6d16': 'maxk=4 T=1344 predT=1344', 'h6d32': 'maxk=2 T=0 predT=0', 'h7d2': 'maxk=2 T=0 predT=0', 'h7d4': 'maxk=2 T=0 predT=0', 'h7d8': 'maxk=2 T=0 predT=0', 'h7d16': 'maxk=2 T=0 predT=0', 'h7d32': 'maxk=2 T=0 predT=0', 'h7d64': 'maxk=2 T=0 predT=0'}",
+   "id": "V1",
+   "status": "PASS"
+  },
+  {
+   "desc": "K1458 N5a table reproduced by the independent line-incidence method, incl. q16d8=VALID (item prose erratum)",
+   "detail": "{'q8d2': 'VALID', 'q8d4': 'VALID', 'q8d6': 'VALID', 'q16d2': 'VALID', 'q16d4': 'dup=0,col=80', 'q16d6': 'dup=0,col=80', 'q16d8': 'VALID', 'q32d2': 'VALID', 'q32d4': 'VALID', 'q32d6': 'VALID', 'q32d8': 'VALID', 'q32d16': 'VALID', 'q64d4': 'dup=0,col=1344', 'q64d8': 'dup=0,col=4032', 'q64d16': 'dup=0,col=1344', 'q64d32': 'VALID', 'q128d4': 'VALID', 'q128d6': 'VALID', 'q128d8': 'VALID', 'q128d16': 'VALID', 'q128d32': 'VALID', 'q128d64': 'VALID'}",
+   "id": "V2",
+   "status": "PASS"
+  },
+  {
+   "desc": "kernel of x^(2^i)+x equals {t : t^(2^g)=t} and nonzero roots of x^(2^i-1)=1 equal F_{2^g}^* (second fields, h=3..7)",
+   "detail": "",
+   "id": "V3",
+   "status": "PASS"
+  },
+  {
+   "desc": "Corollary L: 2^g-point v=0 lines exactly for u in im(x^(2^i-1)), count (q-1)/(2^g-1), others single point (second fields)",
+   "detail": "{'h4i2': 'image=5 big_lines=5', 'h6i2': 'image=21 big_lines=21', 'h6i3': 'image=9 big_lines=9', 'h6i4': 'image=21 big_lines=21'}",
+   "id": "V4",
+   "status": "PASS"
+  },
+  {
+   "desc": "integer identity gcd(2^i-1,2^h-1)=2^gcd(i,h)-1 via math.gcd (h<=24), cross-checked set-theoretically in V3",
+   "detail": "",
+   "id": "V5",
+   "status": "PASS"
+  },
+  {
+   "desc": "mirror M_{2^i} = tau(M_{2^{h-i}}) (second fields, h=4..7)",
+   "detail": "",
+   "id": "V6",
+   "status": "PASS"
+  },
+  {
+   "desc": "d=1: all P(t) on one line (maxk=q), triples C(q,3)=56 at q=8, N/INF outside",
+   "detail": "ndist=10 maxk=8 T=56",
+   "id": "V7",
+   "status": "PASS"
+  }
+ ],
+ "experiment": "ag2q-2power-hyperoval-validity-20261130",
+ "kit": "verify_k1459.py",
+ "summary": "8/8 ALL_OK"
+}
