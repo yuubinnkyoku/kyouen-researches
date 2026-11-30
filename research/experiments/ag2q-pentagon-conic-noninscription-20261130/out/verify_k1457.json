@@ -1,0 +1,64 @@
+{
+ "checks": [
+  {
+   "desc": "quintic identity D(sigma)==Delta5 proven by exhaustive GF(16) multisets (deg 10<16)",
+   "detail": "15504/15504",
+   "id": "V1",
+   "status": "PASS"
+  },
+  {
+   "desc": "quartic identity R(sigma)==Delta4 proven by exhaustive GF(16)+GF(32) multisets",
+   "detail": "3876/3876 52360/52360",
+   "id": "V2",
+   "status": "PASS"
+  },
+  {
+   "desc": "mixed det6(Veronese)==Delta4^2 proven by exhaustive GF(16) multisets (deg 12<16)",
+   "detail": "3876/3876",
+   "id": "V3",
+   "status": "PASS"
+  },
+  {
+   "desc": "par5: det of 7x7 system == Delta5 (numeric re-derivation, 500 each at q=16/32/64)",
+   "detail": "500/500 500/500 500/500",
+   "id": "V4",
+   "status": "PASS"
+  },
+  {
+   "desc": "mixed: det of 5x5 system == Delta4 (numeric re-derivation, 500 each at q=16/32/64)",
+   "detail": "500/500 500/500 500/500",
+   "id": "V5",
+   "status": "PASS"
+  },
+  {
+   "desc": "q=8/16 full (2nd moduli, rank-6 test): no form vanishes on all six points",
+   "detail": "q8 56/0+70/0 q16 4368/0+1820/0",
+   "id": "V6",
+   "status": "PASS"
+  },
+  {
+   "desc": "q=32 full (2nd moduli): no form (par5 201376 + mixed 35960)",
+   "detail": "201376/0 35960/0",
+   "id": "V7",
+   "status": "PASS"
+  },
+  {
+   "desc": "q=64 (2nd moduli): full mixed 635376 + par5 20000 samples, rank 6 always",
+   "detail": "mixed 635376/0 par5 20000/20000",
+   "id": "V8",
+   "status": "PASS"
+  }
+ ],
+ "experiment": "ag2q-pentagon-conic-noninscription-20261130",
+ "kit": "verify_k1457.py",
+ "summary": {
+  "checks_passed": 8,
+  "checks_total": 8,
+  "independent_routes": [
+   "exhaustive multiset identity proofs over GF(16)/GF(32)",
+   "numeric 7x7/5x5 determinant re-derivations",
+   "second irreducible moduli",
+   "RREF rank instead of determinant"
+  ]
+ }
+}

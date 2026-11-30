@@ -1,0 +1,142 @@
+{
+ "checks": [
+  {
+   "desc": "par5: G(t)=F(w(t)) with b=0 has t-degree 6 and t^6 coeff u1",
+   "detail": "",
+   "id": "S1",
+   "status": "PASS"
+  },
+  {
+   "desc": "par5: raw eq6==u1+al and eq5==u3+be+al*e1",
+   "detail": "",
+   "id": "S2a",
+   "status": "PASS"
+  },
+  {
+   "desc": "par5: reduced eq4==u4+al*(e2+e1^2)+be*e1",
+   "detail": "",
+   "id": "S2b",
+   "status": "PASS"
+  },
+  {
+   "desc": "par5: reduced eq3==u5+al*(e3+e1^3)+be*(e2+e1^2)",
+   "detail": "",
+   "id": "S2c",
+   "status": "PASS"
+  },
+  {
+   "desc": "par5: reduced eq2==u2+al*(e4+e1*e3+e1^4)+be*(e1*e2+e1^3)",
+   "detail": "",
+   "id": "S2d",
+   "status": "PASS"
+  },
+  {
+   "desc": "par5: triangular elimination zeroes eq6..eq2",
+   "detail": "",
+   "id": "S3",
+   "status": "PASS"
+  },
+  {
+   "desc": "par5: final system eq1=al*P1+be*Q1, eq0=al*P2+be*Q2 with closed forms",
+   "detail": "",
+   "id": "S4",
+   "status": "PASS"
+  },
+  {
+   "desc": "par5: D = P1Q2+Q1P2 collapses to 6-term form",
+   "detail": "terms=6",
+   "id": "S5",
+   "status": "PASS"
+  },
+  {
+   "desc": "par5: D(sigma(a..e)) == Delta5 = prod_{i<j}(a_i+a_j) EXACT (120 monomials)",
+   "detail": "terms=120/120",
+   "id": "S6",
+   "status": "PASS"
+  },
+  {
+   "desc": "mixed: eq4 auto, eq3=U3+U1*s1, eq2=U4+U1*(s2+s1^2) closed forms",
+   "detail": "",
+   "id": "S7",
+   "status": "PASS"
+  },
+  {
+   "desc": "mixed: elimination zeroes eq3..eq0",
+   "detail": "",
+   "id": "S8",
+   "status": "PASS"
+  },
+  {
+   "desc": "mixed: F(v4) == U1 * (s3^2+s1*s2*s3+s1^2*s4)",
+   "detail": "R terms=3",
+   "id": "S9",
+   "status": "PASS"
+  },
+  {
+   "desc": "mixed: R(sigma(a..d)) == Delta4 = prod_{i<j}(a_i+a_j) EXACT (24 monomials)",
+   "detail": "terms=24/24",
+   "id": "S10",
+   "status": "PASS"
+  },
+  {
+   "desc": "q=4: unique mixed hexagon (full H, params 0,1,2,3) has det6 != 0",
+   "detail": "",
+   "id": "N1",
+   "status": "PASS"
+  },
+  {
+   "desc": "q=8 full: no conic through pentagon image (par5 56 + mixed 70)",
+   "detail": "par5 56/0 mixed 70/0",
+   "id": "N2",
+   "status": "PASS"
+  },
+  {
+   "desc": "q=16 full: no conic (par5 4368 + mixed 1820)",
+   "detail": "par5 4368/0 mixed 1820/0",
+   "id": "N3",
+   "status": "PASS"
+  },
+  {
+   "desc": "q=32 full: no conic (par5 201376 + mixed 35960) [K1456 mixed-q32 residual closed]",
+   "detail": "par5 201376/0 mixed 35960/0",
+   "id": "N4",
+   "status": "PASS"
+  },
+  {
+   "desc": "q=64: full mixed 635376 no conic + par5 20000 LCG samples no conic",
+   "detail": "mixed 635376/0 par5 20000/0",
+   "id": "N5",
+   "status": "PASS"
+  },
+  {
+   "desc": "mixed: det6 == Delta4^2 numeric (q=32/64, 3000+3000 samples)",
+   "detail": "3000/3000 3000/3000",
+   "id": "N6",
+   "status": "PASS"
+  },
+  {
+   "desc": "collision iff-direction: repeated parameter => nonzero form exists (100+100 at q=32)",
+   "detail": "par5 100/100 mixed 100/100",
+   "id": "N7",
+   "status": "PASS"
+  },
+  {
+   "desc": "enumeration counts equal C(q,5)/C(q,4)",
+   "detail": "",
+   "id": "N8",
+   "status": "PASS"
+  }
+ ],
+ "experiment": "ag2q-pentagon-conic-noninscription-20261130",
+ "kit": "probe_k1457.py",
+ "summary": {
+  "checks_passed": 21,
+  "checks_total": 21,
+  "key_identities": [
+   "D5 = P1Q2+Q1P2 = Delta5(a..e)",
+   "R = s3^2+s1*s2*s3+s1^2*s4 = Delta4(a..d)",
+   "mixed det6(Veronese) = Delta4^2"
+  ],
+  "theorem": "pentagon image of a hexagon in the regular hyperoval is never co-conic (universal, char 2)"
+ }
+}
