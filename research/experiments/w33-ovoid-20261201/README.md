@@ -37,4 +37,5 @@ python research/experiments/w33-ovoid-20261201/scripts/w33_s1_game.py
 python research/experiments/w33-ovoid-20261201/scripts/w33_identify.py
 ```
 
-決定的。所要時間は数秒。
+決定的。2026-12-01 の実測で `w33_s1_game.py` が 1.1 秒、`w33_identify.py` が 0.9 秒
+（Python 3.12、単一実行）。

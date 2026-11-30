@@ -49,6 +49,9 @@ artifacts:
 - path: research/experiments/gq22-spread-blocking-20261201/independent_desc/result.json
   role: certificate
   note: 極大安全集合と極小ブロッキング集合の記述（三角形 2 個・星＋三角形・固定 2 元集合・E(K_5)・K_{3,3}）の集合一致検査
+- path: research/experiments/gq22-spread-blocking-20261201/independent_kitem_audit/AUDIT.md
+  role: verifier
+  note: K1461–K1463 の数値主張 123 件の成果物照合（初回の食い違い 5 件は修正済み）
 - path: research/experiments/gq22-spread-blocking-20261201/independent_scan/SCAN.md
   role: data
   note: リポジトリ全体の盤カタログ走査（最小 Grundy 2/3/4 盤と未記録の穴）
@@ -75,9 +78,10 @@ s=2 は「どの直線も 3 点すべてを含まない」ゲームで、K1365 �
 - Grundy の総数は g=0 が 3,017、g=1 が 3,008、g=2 が 960、g=3 が 960。
 - **最大 Grundy は 3** で、サイズ 5–7 で現れる。g=2 と g=3 の個数が等しいのは偶然ではない
   （g=3 の 960 個はいずれもサイズ 6、g=2 はサイズ 5 が 720・サイズ 7 が 240）。
-- k ≤ 4 では各サイズ層の Grundy が単一値（0, 1, 0, 1, 0 の順）だが、k ≥ 5 では
-  同一サイズ内に複数の Grundy 値が混在する。極大サイズが 6, 8, 10（偶数）と 9（奇数）で
-  混在するため、K1298 の定理は「Grundy 2 以上が存在する」ことしか保証せず、値は 3 まで上がる。
+- k ≤ 4 では各サイズ層の Grundy が単一値（0, 1, 0, 1, 0 の順）。k = 5 から 9 までは
+  同一サイズ内に複数の Grundy 値が混在し、極大集合しかない k = 10 で再び単一値（0）に戻る。
+  極大サイズが 6, 8, 10（偶数）と 9（奇数）で混在するため、K1298 の定理は
+  「Grundy 2 以上が存在する」ことしか保証せず、値は 3 まで上がる。
   なお k=0–3 では `E(S)` 自体がパリティ混在なので、単一値であることはパリティ一様性の
   帰結ではなく mex の結果である（拡大サイズ分布は `output/doily_signature.json`）。
 - 極大安全集合は計 91 個。サイズ 6 が 10、8 が 60、9 が 15、10 が 6。
@@ -125,7 +129,7 @@ s=2 は「どの直線も 3 点すべてを含まない」ゲームで、K1365 �
 | doily | 15 | 15 | 1 | 192 | 3 (20), 5 (6) | 1 |
 | doily | 15 | 15 | 2 | 7,945 | 6 (10), 8 (60), 9 (15), 10 (6) | **3** |
 
-3x3 rook 盤は 9 セル上に 3 行と 3 列の 6 直線を置いた盤（1 点 2 直線、共線対 12+12）。
+3x3 rook 盤は 9 セル上に 3 行と 3 列の 6 直線を置いた盤（1 点 2 直線、共線対 18＝行 9 + 列 9）。
 
 このカタログは**点と直線からなる幾何盤**（ブロックサイズ一様な線形空間）だけを扱う。
 整数格子盤（直線と円をブロックにする古典 Kyouen 盤）は別族で、8 点盤が Grundy 2、
@@ -149,8 +153,11 @@ s=2 は「どの直線も 3 点すべてを含まない」ゲームで、K1365 �
 - `scripts/doily_game.py` が s=1, s=2 の完全スペクトル、`scripts/doily_signature.py` が
   極大拡大サイズの分布、`scripts/doily_identify.py` が極大集合の同定と補集合の極小性、
   `scripts/small_boards.py` が小盤カタログを出力する。
-- 独立実装 3 本がすべての表を再現した（`independent_s1`、`independent_s2`、`independent_grid33`）。
-  とくに s=2 は 7,945 位置・Grundy 総数まで一致し、極大集合 91 個の同定も一致した。
+- 独立実装がすべてのサイズ別 Grundy 表を再現した。`independent_s1` と `independent_s2` が
+  doily の s=1/s=2、`independent_grid33` が 3x3 rook 盤の s=1/s=2 を担当し、
+  とくに s=2 は 7,945 位置・Grundy 総数・極大集合 91 個の同定まで一致した。
+  極小ブロッキング集合と極大集合の構造表は `independent_structure` と `independent_desc` が
+  集合一致で確認した。PG(2,2) と AG(2,3) の行は本実験の `scripts/small_boards.py` のみが出力する。
 - 拡大サイズの uniformly-parity な 3,433 位置では K1298 の局所形
   `G(S) = (M − |S|) mod 2` が例外 0 で成立した（`output/doily_signature.json`）。
 
