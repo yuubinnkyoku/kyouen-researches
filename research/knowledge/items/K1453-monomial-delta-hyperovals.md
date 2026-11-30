@@ -23,6 +23,9 @@ relations:
 - type: related
   target: K1445
   note: 対角点共線性の par4 構成的証明が monomial 系 (d>2) でも閉形式 (定理A′) 経由で従う。
+- type: related
+  target: K1464
+  note: 定理A′ の δ 閉形式が pentagon 写像 (K1464 定理PM) の構成部品として合成され、定理B ミラーが pentagon レベルへ昇格 (Wp^(d)↔Wi^(d') 輸送)。i≡−1 (d=2^{h−1}) 行は {P(t)}∪{N} が conic X²+YZ (nucleus INF) 上という K1464 定理CT で構造化。
 artifacts:
 - path: research/experiments/ag2q-monomial-delta-20261130/PROOF.md
   role: proof

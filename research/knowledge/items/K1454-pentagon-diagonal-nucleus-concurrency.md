@@ -34,6 +34,9 @@ relations:
 - type: related
   target: K1456
   note: 系H の閉形式をもとに K1456 が定理I (N∈S なら C(S)∩H=S・S⊆C₀ なら C(S)=C₀。レジューム (a) 系H 交点計数を閉鎖) と定理W (H 内非退化 6-subset の pentagon 6-arc) を全称証明。D6 逆方向の H 内別証明 (補題Pair 経由) も K1456 実験に記録。
+- type: related
+  target: K1464
+  note: 系H の monomial 一般化 (K1464 定理PM: M_d 4 カテゴリ 5-subset の pentagon 閉形式・D=2 で系H に正確帰着)。d=2^{h−1} では {P(t)}∪{N} が conic X²+YZ (nucleus INF) 上 (K1464 定理CT) で、H の {P(t)}∪{INF}⊂XZ+Y² (nucleus N) とミラー対応。
 artifacts:
 - path: research/experiments/ag2q-pentagon-nucleus-concurrency-20261130/PROOF.md
   role: proof
@@ -53,7 +56,7 @@ artifacts:
 - path: research/log/2026-11-30-k1453-pentagon-nucleus-concurrency.md
   role: completion
   note: 経緯 (六角形塔の停止から C(q+1,6) 一致による発見)・検証・訂正 (K1454 改番)・残務
-scope: PG(2,q) 標数2・任意 q=2^h の全称命題 (q=2 は 5-arc 不存在で空虚的、q=4 は完全全列挙+全称証明)。標数奇数では対角点が非共線 (Fano) で δ が定まらないため対象外。D6 の逆方向 (退化⟹conic上) は K1455 で全称証明済み。非退化 6 点の非共線は EXHAUSTIVE q≤16 の観察であり全称主張しない (H 内非退化六角形に限れば K1456 で全称証明済み)。LS/monomial hyperoval の pentagon は残務 (5-subset は一般に conic 上でない)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
+scope: PG(2,q) 標数2・任意 q=2^h の全称命題 (q=2 は 5-arc 不存在で空虚的、q=4 は完全全列挙+全称証明)。標数奇数では対角点が非共線 (Fano) で δ が定まらないため対象外。D6 の逆方向 (退化⟹conic上) は K1455 で全称証明済み。非退化 6 点の非共線は EXHAUSTIVE q≤16 の観察であり全称主張しない (H 内非退化六角形に限れば K1456 で全称証明済み)。LS/monomial hyperoval の pentagon は K1464 定理PM で閉鎖 (d=2^{h−1} の {P(t)}∪{N} が conic X²+YZ 上に載る K1464 定理CT の場合を除き、5-subset は一般に conic 上でない)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
 ---
 
 # K1454: 五角形の対角線共点定理
@@ -98,7 +101,7 @@ PG(2,q)、q=2^h、標数2。任意の 5-arc S (5 点・3 点共線なし) の
 
 - D6 の逆方向は K1455 で全称証明 (同値確定)。非退化非共線は q≤16 EXHAUSTIVE の観察
   (H 内非退化六角形は K1456 で全称証明済み)。
-- LS/monomial hyperoval の 5-subset (conic に乗らない五角形) への拡張は未着手。
+- LS/monomial hyperoval の 5-subset (conic に乗らない五角形を含む) への拡張は K1464 定理PM で閉鎖。
 - 標数奇数は対象外 (対角点非共線)。
 
 ## 命名の訂正 (2026-11-30)

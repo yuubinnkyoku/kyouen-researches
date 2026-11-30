@@ -1,0 +1,49 @@
+{
+ "all_ok": true,
+ "checks": [
+  {
+   "desc": "independent field constructions h=3..7 (second irreducible moduli + primitive roots)",
+   "detail": "{\"h3\": \"0xd g=2\", \"h4\": \"0x19 g=2\", \"h5\": \"0x29 g=2\", \"h6\": \"0x43 g=2\", \"h7\": \"0x89 g=2\"}",
+   "id": "V1",
+   "ok": true
+  },
+  {
+   "desc": "exhaustive GF(8)^5: all five quadrant diagonal lines concurrent for all four 5-subset types (3-line determinants, d=4; degenerate tuples counted)",
+   "detail": "tuples_checked=70144 bad=0 degenerate={\"par3IN\": 176, \"par4I\": 2416, \"par4N\": 19328, \"par5\": 26048}",
+   "id": "V2",
+   "ok": true
+  },
+  {
+   "desc": "samples (q=32 d=2,4,6,8,16; q=64 d=2,32; q=128 d=2,4,6,8,16,32,64): delta-route pentagon lies on all five lines and equals the tangent-intersection nucleus",
+   "detail": "{\"q128d16\": \"checked=600 nondef=0 bad=0\", \"q128d2\": \"checked=600 nondef=0 bad=0\", \"q128d32\": \"checked=600 nondef=0 bad=0\", \"q128d4\": \"checked=600 nondef=0 bad=0\", \"q128d6\": \"checked=600 nondef=0 bad=0\", \"q128d64\": \"checked=600 nondef=0 bad=0\", \"q128d8\": \"checked=600 nondef=0 bad=0\", \"q32d16\": \"checked=600 nondef=0 bad=0\", \"q32d2\": \"checked=600 nondef=0 bad=0\", \"q32d4\": \"checked=600 nondef=0 bad=0\", \"q32d6\": \"checked=600 nondef=0 bad=0\", \"q32d8\": \"checked=600 nondef=0 bad=0\", \"q64d2\": \"checked=600 nondef=0 bad=0\", \"q64d32\": \"checked=600 nondef=0 bad=0\"}",
+   "id": "V3",
+   "ok": true
+  },
+  {
+   "desc": "d=2 collapse at q=16 (second modulus): par4+N prop (s3,s2,s1), par4+INF prop N, par3+INF+N prop (s2',s1',1), par5 prop N",
+   "detail": "{\"match\": 300, \"other\": 0}",
+   "id": "V4",
+   "ok": true
+  },
+  {
+   "desc": "mirror: tau(pentagon of {P_d(t_i),N}) == pentagon of {P_{d'}(t_i^d),INF}, d'=2^h/d",
+   "detail": "{\"q128d16dp8\": \"checked=150 bad=0\", \"q128d2dp64\": \"checked=150 bad=0\", \"q128d32dp4\": \"checked=150 bad=0\", \"q128d4dp32\": \"checked=150 bad=0\", \"q128d64dp2\": \"checked=150 bad=0\", \"q128d8dp16\": \"checked=150 bad=0\", \"q32d16dp2\": \"checked=150 bad=0\", \"q32d2dp16\": \"checked=150 bad=0\", \"q32d4dp8\": \"checked=150 bad=0\", \"q32d8dp4\": \"checked=150 bad=0\", \"q64d2dp32\": \"checked=150 bad=0\", \"q64d32dp2\": \"checked=150 bad=0\"}",
+   "id": "V5",
+   "ok": true
+  },
+  {
+   "desc": "d=2^(h-1): X^2+YZ=0 contains all P(t) and N, all tangents pass through INF, and every hexagon {P(t1..t5),N} has all six pentagon points = INF (q=8 exhaustive, q=16..128 samples)",
+   "detail": "{\"q128\": \"hexagons=100\", \"q16\": \"hexagons=100\", \"q32\": \"hexagons=100\", \"q64\": \"hexagons=100\", \"q8\": \"hexagons=56\"}",
+   "id": "V6",
+   "ok": true
+  },
+  {
+   "desc": "hexagon {P(t1..t5),N}: all six delta-route pentagon points equal tangent-intersection nuclei (exhaustive q=8 d=6; samples incl. regular d=2)",
+   "detail": "{\"q128d32\": \"checked=100 nondef=0 bad=0\", \"q128d4\": \"checked=100 nondef=0 bad=0\", \"q128d6\": \"checked=100 nondef=0 bad=0\", \"q16d2\": \"checked=200 nondef=0 bad=0\", \"q32d4\": \"checked=150 nondef=0 bad=0\", \"q32d6\": \"checked=150 nondef=0 bad=0\", \"q32d8\": \"checked=150 nondef=0 bad=0\", \"q64d32\": \"checked=150 nondef=0 bad=0\", \"q8d6\": \"checked=56 nondef=0 bad=0\"}",
+   "id": "V7",
+   "ok": true
+  }
+ ],
+ "kit": "K1464 monomial pentagon maps (verifier)",
+ "seed": 1998398240
+}
