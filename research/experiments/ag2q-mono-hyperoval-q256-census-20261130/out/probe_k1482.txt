@@ -1,0 +1,39 @@
+CHECK 01 gf(2^3) poly=0xb primitive g=2 order-verified (prime factors 7): OK
+CHECK 02 gf(2^4) poly=0x13 primitive g=2 order-verified (prime factors 3,5): OK
+CHECK 03 gf(2^5) poly=0x25 primitive g=2 order-verified (prime factors 31): OK
+CHECK 04 gf(2^6) poly=0x43 primitive g=2 order-verified (prime factors 3,7): OK
+CHECK 05 gf(2^7) poly=0x83 primitive g=2 order-verified (prime factors 127): OK
+CHECK 06 gf(2^8) poly=0x11b primitive g=3 order-verified (prime factors 3,5,17): OK
+CHECK 07 census q=8 matches K1481 published (3 exponents): OK
+CHECK 08 census q=16 matches K1481 published (3 exponents): OK
+CHECK 09 census q=32 matches K1481 published (11 exponents): OK
+CHECK 10 census q=64 matches K1481 published (3 exponents): OK
+CHECK 11 census q=128 matches K1481 published (23 exponents): OK
+CENSUS q=256 exponents (9): 2,8,32,74,128,182,224,248,254
+CHECK 12 inverse closure q=8 (3 exponents, closed under exponent d -> d^-1 mod q-1): OK
+CHECK 13 inverse closure q=16 (3 exponents, closed under exponent d -> d^-1 mod q-1): OK
+CHECK 14 inverse closure q=32 (11 exponents, closed under exponent d -> d^-1 mod q-1): OK
+CHECK 15 inverse closure q=64 (3 exponents, closed under exponent d -> d^-1 mod q-1): OK
+CHECK 16 inverse closure q=128 (23 exponents, closed under exponent d -> d^-1 mod q-1): OK
+CHECK 17 inverse closure q=256 (9 exponents, closed under exponent d -> d^-1 mod q-1): OK
+CHECK 18 slope==det equivalence q=32 d=2 on 5000 random distinct triples: OK
+CHECK 19 slope==det equivalence q=32 d=4 on 5000 random distinct triples: OK
+CHECK 20 slope==det equivalence q=32 d=6 on 5000 random distinct triples: OK
+CHECK 21 slope==det equivalence q=32 d=10 on 5000 random distinct triples: OK
+CHECK 22 slope==det equivalence q=32 d=22 on 5000 random distinct triples: OK
+CHECK 23 slope==det equivalence q=32 d=31 on 5000 random distinct triples: OK
+CHECK 24 translation 2^i membership q=8 matches K1459 (gcd(i,h)=1 iff member): OK
+CHECK 25 translation 2^i membership q=16 matches K1459 (gcd(i,h)=1 iff member): OK
+CHECK 26 translation 2^i membership q=32 matches K1459 (gcd(i,h)=1 iff member): OK
+CHECK 27 translation 2^i membership q=64 matches K1459 (gcd(i,h)=1 iff member): OK
+CHECK 28 translation 2^i membership q=128 matches K1459 (gcd(i,h)=1 iff member): OK
+CHECK 29 translation 2^i membership q=256 matches K1459 (gcd(i,h)=1 iff member): OK
+CHECK 30 CN3 exponent q-2=6 present q=8: OK
+CHECK 31 CN3 exponent q-2=14 present q=16: OK
+CHECK 32 CN3 exponent q-2=30 present q=32: OK
+CHECK 33 CN3 exponent q-2=62 present q=64: OK
+CHECK 34 CN3 exponent q-2=126 present q=128: OK
+CHECK 35 CN3 exponent q-2=254 present q=256: OK
+CHECK 36 q=256: d=6 (Segre, gcd(6,255)=3) correctly absent: OK
+OBS q=256 member count = 9; known families present: translations {2,8,32,128}, CN3 {254}
+PROBE K1482 ALL_OK checks=36

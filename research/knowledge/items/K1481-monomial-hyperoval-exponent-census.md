@@ -7,7 +7,7 @@
 - **depends_on**: K1458, K1459, K1460, K1469, K1477, K1480
 - **artifacts**: research/experiments/ag2q-m2i-affine-triple-census-20261130/
 - **scope**: char-2 PG(2,q), q ∈ {8,16,32,64,128}; monomial sets M_d = {(t^d,t,1)} ∪ {N,INF}; exhaustive over ALL exponents d ∈ 2..q−1 (not a restricted list); status of each exponent as hyperoval/not
-- **relations**: extends K1459 (translation hyperovals appear and no others among 2^i); extends K1469 (CN3 d=q−2 exponents 6,14,30,62,126 appear); extends K1477 (observation (5) d=10,h=5 resolved: M_10∪{N,INF} is a hyperoval of PG(2,32)); addresses completeness gap of K1458 validity table (restricted-list enumeration)
+- **relations**: extends K1459 (translation hyperovals appear and no others among 2^i); extends K1469 (CN3 d=q−2 exponents 6,14,30,62,126 appear); extends K1477 (observation (5) d=10,h=5 resolved: M_10∪{N,INF} is a hyperoval of PG(2,32)); addresses completeness gap of K1458 validity table (restricted-list enumeration); extended_by K1482 (q=256 census: 9 exponents {2,8,32,74,128,182,224,248,254}, 4 exponents {74,224,182,248} beyond classical families at even h=8)
 
 ## センサス表 (EXHAUSTIVE)
 
@@ -18,6 +18,7 @@
 | 32 | {2, 4, 6, 8, 10, 16, 22, 24, 26, 28, 30} |
 | 64 | {2, 32, 62} |
 | 128 | {2, 4, 6, 8, 16, 18, 20, 22, 32, 42, 52, 64, 76, 86, 96, 106, 108, 110, 112, 120, 122, 124, 126} |
+| 256 | {2, 8, 32, 74, 128, 182, 224, 248, 254} (K1482) |
 
 ## 判定補題 (証明済)
 
@@ -60,5 +61,5 @@ probe_k1478.py・verify_k1478.py (2 独立 GF 実装・全指数完全列挙・
 
 ## 限界
 
-- 有限 q ∈ {8,16,32,64,128} の EXHAUSTIVE 計算。q=256+ は未実施。
+- 有限 q ∈ {8,16,32,64,128} の EXHAUSTIVE 計算。q=256 は K1482 で実施済み (9 指数・新規 4 指数は文献同定が残務)。
 - 追加5組の文献同定は未完; 本項が主張するのは計算的事実のみ。
