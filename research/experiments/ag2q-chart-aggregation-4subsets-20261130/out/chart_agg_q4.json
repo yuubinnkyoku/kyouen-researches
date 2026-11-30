@@ -1,0 +1,71 @@
+{
+ "all_pass": true,
+ "c_external": 2,
+ "checks": [
+  {
+   "detail": "total=1 C(|C|,4)=1 bad_u_held=0",
+   "id": "C1-tangent",
+   "pass": true
+  },
+  {
+   "detail": "N3=1 formula=1 N6=0",
+   "id": "C2-tangent",
+   "pass": true
+  },
+  {
+   "detail": "total=1 C(|C|,4)=1 bad_u_held=0",
+   "id": "C1-secant",
+   "pass": true
+  },
+  {
+   "detail": "parity=even N3=1/1 N5=0/0 N6=0/0",
+   "id": "C3-secant",
+   "pass": true
+  },
+  {
+   "detail": "case_hist={0: {3: 0, 5: 0, 6: 0}, 1: {3: 0, 5: 0, 6: 0}, 2: {3: 1, 5: 0, 6: 0}} expected={0: {5: 0}, 1: {5: 0, 3: 0}, 2: {5: 0, 3: 1}}",
+   "id": "C4-secant-cases",
+   "pass": true
+  },
+  {
+   "detail": "cases total=1",
+   "id": "C4b-secant-case-sum",
+   "pass": true
+  },
+  {
+   "detail": "total=15 C(|C|,4)=15 bad_u_held=0",
+   "id": "C1-external",
+   "pass": true
+  },
+  {
+   "detail": "N4=0 N3=0 formula=0 (N5/N6 data: {5: 15})",
+   "id": "C5-external",
+   "pass": true
+  }
+ ],
+ "external": {
+  "hist": {
+   "5": 15
+  },
+  "n_C": 6
+ },
+ "h": 2,
+ "q": 4,
+ "secant": {
+  "hist": {
+   "3": 1
+  },
+  "n_C": 4
+ },
+ "secant_cases": {
+  "2": {
+   "3": 1
+  }
+ },
+ "tangent": {
+  "hist": {
+   "3": 1
+  },
+  "n_C": 4
+ }
+}

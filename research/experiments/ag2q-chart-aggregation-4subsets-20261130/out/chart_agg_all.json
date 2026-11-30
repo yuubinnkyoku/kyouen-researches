@@ -1,0 +1,539 @@
+[
+ {
+  "all_pass": true,
+  "c_external": 1,
+  "checks": [
+   {
+    "detail": "total=0 C(|C|,4)=0 bad_u_held=0",
+    "id": "C1-tangent",
+    "pass": true
+   },
+   {
+    "detail": "total=0 C(|C|,4)=0 bad_u_held=0",
+    "id": "C1-secant",
+    "pass": true
+   },
+   {
+    "detail": "total=1 C(|C|,4)=1 bad_u_held=0",
+    "id": "C1-external",
+    "pass": true
+   },
+   {
+    "detail": "N4=0 N3=1 formula=1 (N5/N6 data: {})",
+    "id": "C5-external",
+    "pass": true
+   }
+  ],
+  "external": {
+   "hist": {
+    "3": 1
+   },
+   "n_C": 4
+  },
+  "h": 1,
+  "q": 2,
+  "secant": {
+   "hist": {},
+   "n_C": 2
+  },
+  "tangent": {
+   "hist": {},
+   "n_C": 2
+  }
+ },
+ {
+  "all_pass": true,
+  "c_external": 2,
+  "checks": [
+   {
+    "detail": "total=1 C(|C|,4)=1 bad_u_held=0",
+    "id": "C1-tangent",
+    "pass": true
+   },
+   {
+    "detail": "N3=1 formula=1 N6=0",
+    "id": "C2-tangent",
+    "pass": true
+   },
+   {
+    "detail": "total=1 C(|C|,4)=1 bad_u_held=0",
+    "id": "C1-secant",
+    "pass": true
+   },
+   {
+    "detail": "parity=even N3=1/1 N5=0/0 N6=0/0",
+    "id": "C3-secant",
+    "pass": true
+   },
+   {
+    "detail": "case_hist={0: {3: 0, 5: 0, 6: 0}, 1: {3: 0, 5: 0, 6: 0}, 2: {3: 1, 5: 0, 6: 0}} expected={0: {5: 0}, 1: {5: 0, 3: 0}, 2: {5: 0, 3: 1}}",
+    "id": "C4-secant-cases",
+    "pass": true
+   },
+   {
+    "detail": "cases total=1",
+    "id": "C4b-secant-case-sum",
+    "pass": true
+   },
+   {
+    "detail": "total=15 C(|C|,4)=15 bad_u_held=0",
+    "id": "C1-external",
+    "pass": true
+   },
+   {
+    "detail": "N4=0 N3=0 formula=0 (N5/N6 data: {5: 15})",
+    "id": "C5-external",
+    "pass": true
+   }
+  ],
+  "external": {
+   "hist": {
+    "5": 15
+   },
+   "n_C": 6
+  },
+  "h": 2,
+  "q": 4,
+  "secant": {
+   "hist": {
+    "3": 1
+   },
+   "n_C": 4
+  },
+  "secant_cases": {
+   "2": {
+    "3": 1
+   }
+  },
+  "tangent": {
+   "hist": {
+    "3": 1
+   },
+   "n_C": 4
+  }
+ },
+ {
+  "all_pass": true,
+  "c_external": 1,
+  "checks": [
+   {
+    "detail": "total=70 C(|C|,4)=70 bad_u_held=0",
+    "id": "C1-tangent",
+    "pass": true
+   },
+   {
+    "detail": "N3=14 formula=14 N6=56",
+    "id": "C2-tangent",
+    "pass": true
+   },
+   {
+    "detail": "total=70 C(|C|,4)=70 bad_u_held=0",
+    "id": "C1-secant",
+    "pass": true
+   },
+   {
+    "detail": "parity=odd N3=0/0 N5=42/42 N6=28/28",
+    "id": "C3-secant",
+    "pass": true
+   },
+   {
+    "detail": "case_hist={0: {3: 0, 5: 9, 6: 6}, 1: {3: 0, 5: 24, 6: 16}, 2: {3: 0, 5: 9, 6: 6}} expected={0: {5: 9}, 1: {5: 24, 3: 0}, 2: {5: 9, 3: 0}}",
+    "id": "C4-secant-cases",
+    "pass": true
+   },
+   {
+    "detail": "cases total=70",
+    "id": "C4b-secant-case-sum",
+    "pass": true
+   },
+   {
+    "detail": "total=210 C(|C|,4)=210 bad_u_held=0",
+    "id": "C1-external",
+    "pass": true
+   },
+   {
+    "detail": "N4=0 N3=3 formula=3 (N5/N6 data: {5: 81, 6: 126})",
+    "id": "C5-external",
+    "pass": true
+   }
+  ],
+  "external": {
+   "hist": {
+    "3": 3,
+    "5": 81,
+    "6": 126
+   },
+   "n_C": 10
+  },
+  "h": 3,
+  "q": 8,
+  "secant": {
+   "hist": {
+    "5": 42,
+    "6": 28
+   },
+   "n_C": 8
+  },
+  "secant_cases": {
+   "0": {
+    "5": 9,
+    "6": 6
+   },
+   "1": {
+    "5": 24,
+    "6": 16
+   },
+   "2": {
+    "5": 9,
+    "6": 6
+   }
+  },
+  "tangent": {
+   "hist": {
+    "3": 14,
+    "6": 56
+   },
+   "n_C": 8
+  }
+ },
+ {
+  "all_pass": true,
+  "c_external": 8,
+  "checks": [
+   {
+    "detail": "total=1820 C(|C|,4)=1820 bad_u_held=0",
+    "id": "C1-tangent",
+    "pass": true
+   },
+   {
+    "detail": "N3=140 formula=140 N6=1680",
+    "id": "C2-tangent",
+    "pass": true
+   },
+   {
+    "detail": "total=1820 C(|C|,4)=1820 bad_u_held=0",
+    "id": "C1-secant",
+    "pass": true
+   },
+   {
+    "detail": "parity=even N3=5/5 N5=405/405 N6=1410/1410",
+    "id": "C3-secant",
+    "pass": true
+   },
+   {
+    "detail": "case_hist={0: {3: 0, 5: 231, 6: 770}, 1: {3: 4, 5: 156, 6: 568}, 2: {3: 1, 5: 18, 6: 72}} expected={0: {5: 231}, 1: {5: 156, 3: 4}, 2: {5: 18, 3: 1}}",
+    "id": "C4-secant-cases",
+    "pass": true
+   },
+   {
+    "detail": "cases total=1820",
+    "id": "C4b-secant-case-sum",
+    "pass": true
+   },
+   {
+    "detail": "total=3060 C(|C|,4)=3060 bad_u_held=0",
+    "id": "C1-external",
+    "pass": true
+   },
+   {
+    "detail": "N4=0 N3=0 formula=0 (N5/N6 data: {5: 612, 6: 2448})",
+    "id": "C5-external",
+    "pass": true
+   }
+  ],
+  "external": {
+   "hist": {
+    "5": 612,
+    "6": 2448
+   },
+   "n_C": 18
+  },
+  "h": 4,
+  "q": 16,
+  "secant": {
+   "hist": {
+    "3": 5,
+    "5": 405,
+    "6": 1410
+   },
+   "n_C": 16
+  },
+  "secant_cases": {
+   "0": {
+    "5": 231,
+    "6": 770
+   },
+   "1": {
+    "3": 4,
+    "5": 156,
+    "6": 568
+   },
+   "2": {
+    "3": 1,
+    "5": 18,
+    "6": 72
+   }
+  },
+  "tangent": {
+   "hist": {
+    "3": 140,
+    "6": 1680
+   },
+   "n_C": 16
+  }
+ },
+ {
+  "all_pass": true,
+  "c_external": 1,
+  "checks": [
+   {
+    "detail": "total=35960 C(|C|,4)=35960 bad_u_held=0",
+    "id": "C1-tangent",
+    "pass": true
+   },
+   {
+    "detail": "N3=1240 formula=1240 N6=34720",
+    "id": "C2-tangent",
+    "pass": true
+   },
+   {
+    "detail": "total=35960 C(|C|,4)=35960 bad_u_held=0",
+    "id": "C1-secant",
+    "pass": true
+   },
+   {
+    "detail": "parity=odd N3=0/0 N5=3720/3720 N6=32240/32240",
+    "id": "C3-secant",
+    "pass": true
+   },
+   {
+    "detail": "case_hist={0: {3: 0, 5: 2835, 6: 24570}, 1: {3: 0, 5: 840, 6: 7280}, 2: {3: 0, 5: 45, 6: 390}} expected={0: {5: 2835}, 1: {5: 840, 3: 0}, 2: {5: 45, 3: 0}}",
+    "id": "C4-secant-cases",
+    "pass": true
+   },
+   {
+    "detail": "cases total=35960",
+    "id": "C4b-secant-case-sum",
+    "pass": true
+   },
+   {
+    "detail": "total=46376 C(|C|,4)=46376 bad_u_held=0",
+    "id": "C1-external",
+    "pass": true
+   },
+   {
+    "detail": "N4=0 N3=11 formula=11 (N5/N6 data: {5: 4455, 6: 41910})",
+    "id": "C5-external",
+    "pass": true
+   }
+  ],
+  "external": {
+   "hist": {
+    "3": 11,
+    "5": 4455,
+    "6": 41910
+   },
+   "n_C": 34
+  },
+  "h": 5,
+  "q": 32,
+  "secant": {
+   "hist": {
+    "5": 3720,
+    "6": 32240
+   },
+   "n_C": 32
+  },
+  "secant_cases": {
+   "0": {
+    "5": 2835,
+    "6": 24570
+   },
+   "1": {
+    "5": 840,
+    "6": 7280
+   },
+   "2": {
+    "5": 45,
+    "6": 390
+   }
+  },
+  "tangent": {
+   "hist": {
+    "3": 1240,
+    "6": 34720
+   },
+   "n_C": 32
+  }
+ },
+ {
+  "all_pass": true,
+  "c_external": 32,
+  "checks": [
+   {
+    "detail": "total=635376 C(|C|,4)=635376 bad_u_held=0",
+    "id": "C1-tangent",
+    "pass": true
+   },
+   {
+    "detail": "N3=10416 formula=10416 N6=624960",
+    "id": "C2-tangent",
+    "pass": true
+   },
+   {
+    "detail": "total=635376 C(|C|,4)=635376 bad_u_held=0",
+    "id": "C1-secant",
+    "pass": true
+   },
+   {
+    "detail": "parity=even N3=21/21 N5=31185/31185 N6=604170/604170",
+    "id": "C3-secant",
+    "pass": true
+   },
+   {
+    "detail": "case_hist={0: {3: 0, 5: 27435, 6: 530410}, 1: {3: 20, 5: 3660, 6: 71960}, 2: {3: 1, 5: 90, 6: 1800}} expected={0: {5: 27435}, 1: {5: 3660, 3: 20}, 2: {5: 90, 3: 1}}",
+    "id": "C4-secant-cases",
+    "pass": true
+   },
+   {
+    "detail": "cases total=635376",
+    "id": "C4b-secant-case-sum",
+    "pass": true
+   },
+   {
+    "detail": "total=720720 C(|C|,4)=720720 bad_u_held=0",
+    "id": "C1-external",
+    "pass": true
+   },
+   {
+    "detail": "N4=0 N3=0 formula=0 (N5/N6 data: {5: 34320, 6: 686400})",
+    "id": "C5-external",
+    "pass": true
+   }
+  ],
+  "external": {
+   "hist": {
+    "5": 34320,
+    "6": 686400
+   },
+   "n_C": 66
+  },
+  "h": 6,
+  "q": 64,
+  "secant": {
+   "hist": {
+    "3": 21,
+    "5": 31185,
+    "6": 604170
+   },
+   "n_C": 64
+  },
+  "secant_cases": {
+   "0": {
+    "5": 27435,
+    "6": 530410
+   },
+   "1": {
+    "3": 20,
+    "5": 3660,
+    "6": 71960
+   },
+   "2": {
+    "3": 1,
+    "5": 90,
+    "6": 1800
+   }
+  },
+  "tangent": {
+   "hist": {
+    "3": 10416,
+    "6": 624960
+   },
+   "n_C": 64
+  }
+ },
+ {
+  "all_pass": true,
+  "c_external": 1,
+  "checks": [
+   {
+    "detail": "total=10668000 C(|C|,4)=10668000 bad_u_held=0",
+    "id": "C1-tangent",
+    "pass": true
+   },
+   {
+    "detail": "N3=85344 formula=85344 N6=10582656",
+    "id": "C2-tangent",
+    "pass": true
+   },
+   {
+    "detail": "total=10668000 C(|C|,4)=10668000 bad_u_held=0",
+    "id": "C1-secant",
+    "pass": true
+   },
+   {
+    "detail": "parity=odd N3=0/0 N5=256032/256032 N6=10411968/10411968",
+    "id": "C3-secant",
+    "pass": true
+   },
+   {
+    "detail": "case_hist={0: {3: 0, 5: 240219, 6: 9768906}, 1: {3: 0, 5: 15624, 6: 635376}, 2: {3: 0, 5: 189, 6: 7686}} expected={0: {5: 240219}, 1: {5: 15624, 3: 0}, 2: {5: 189, 3: 0}}",
+    "id": "C4-secant-cases",
+    "pass": true
+   },
+   {
+    "detail": "cases total=10668000",
+    "id": "C4b-secant-case-sum",
+    "pass": true
+   },
+   {
+    "detail": "total=11358880 C(|C|,4)=11358880 bad_u_held=0",
+    "id": "C1-external",
+    "pass": true
+   },
+   {
+    "detail": "N4=0 N3=43 formula=43 (N5/N6 data: {5: 268191, 6: 11090646})",
+    "id": "C5-external",
+    "pass": true
+   }
+  ],
+  "external": {
+   "hist": {
+    "3": 43,
+    "5": 268191,
+    "6": 11090646
+   },
+   "n_C": 130
+  },
+  "h": 7,
+  "q": 128,
+  "secant": {
+   "hist": {
+    "5": 256032,
+    "6": 10411968
+   },
+   "n_C": 128
+  },
+  "secant_cases": {
+   "0": {
+    "5": 240219,
+    "6": 9768906
+   },
+   "1": {
+    "5": 15624,
+    "6": 635376
+   },
+   "2": {
+    "5": 189,
+    "6": 7686
+   }
+  },
+  "tangent": {
+   "hist": {
+    "3": 85344,
+    "6": 10582656
+   },
+   "n_C": 128
+  }
+ }
+]
