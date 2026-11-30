@@ -1,0 +1,85 @@
+{
+ "witness29": {
+  "size": 29,
+  "E_collinear_pairs": 26,
+  "cherries": 27,
+  "Q": 2357,
+  "total": 2384,
+  "rhs": 2384,
+  "identity_holds": true,
+  "line_histogram": {
+   "1": 145,
+   "2": 5,
+   "3": 5,
+   "4": 1
+  },
+  "T": 56,
+  "m_x_histogram": {
+   "6": 100,
+   "7": 15,
+   "8": 10,
+   "14": 1,
+   "19": 1
+  }
+ },
+ "witness29_minus_1": {
+  "size": 28,
+  "E_collinear_pairs": 24,
+  "cherries": 24,
+  "Q": 2196,
+  "total": 2220,
+  "rhs": 2220,
+  "identity_holds": true,
+  "line_histogram": {
+   "0": 5,
+   "1": 140,
+   "2": 6,
+   "3": 4,
+   "4": 1
+  },
+  "T": 24,
+  "m_x_histogram": {
+   "2": 1,
+   "5": 20,
+   "6": 85,
+   "7": 12,
+   "8": 8,
+   "14": 1,
+   "18": 1
+  }
+ },
+ "witness29_minus_19": {
+  "size": 28,
+  "E_collinear_pairs": 24,
+  "cherries": 24,
+  "Q": 2196,
+  "total": 2220,
+  "rhs": 2220,
+  "identity_holds": true,
+  "line_histogram": {
+   "0": 5,
+   "1": 140,
+   "2": 6,
+   "3": 4,
+   "4": 1
+  },
+  "T": 24,
+  "m_x_histogram": {
+   "2": 1,
+   "5": 20,
+   "6": 85,
+   "7": 12,
+   "8": 8,
+   "14": 1,
+   "18": 1
+  }
+ },
+ "random_27_identity_all_hold": true,
+ "no_triple_contradiction": {
+  "E": 6,
+  "T": 24,
+  "required_cherries_plus_Q": 39,
+  "geometric_upper_bound": 15,
+  "contradiction": true
+ }
+}

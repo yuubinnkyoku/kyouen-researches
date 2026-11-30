@@ -1,0 +1,20 @@
+{
+ "K1": 18,
+ "alpha_H": 17,
+ "alpha_H_ilp_seconds": 38.96,
+ "alpha_H_ilp_status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "count_18_lower_bound": 400,
+ "lp_optimum": 26.0,
+ "lp_status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "lp_vertex_uniform": true,
+ "reduction": "alpha(G) = 1 + alpha(H), H = induced graph on the 125 non-neighbours of a point",
+ "seconds": 41.03,
+ "theta": 26.0,
+ "theta_eig_multiplicities": {
+  "0": 90,
+  "1/6": 1,
+  "1/78": 65
+ },
+ "theta_psd_min_eig": -5.898059818321144e-17,
+ "witness_18_valid": true
+}

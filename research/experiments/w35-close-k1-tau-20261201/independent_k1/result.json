@@ -1,0 +1,121 @@
+{
+ "K1": 18,
+ "count_18": 2989,
+ "count_18_exact": false,
+ "count_18_kind": "lower_bound",
+ "count_18_note": "at least this many distinct 18-ovoids were constructed explicitly; the collision rate of 3000 random symplectic images suggests the true count is ~4e5; any exact count must be a multiple of 26 since 18*N = 156*M with M the number of 17-independent sets in H",
+ "environment": {
+  "numpy": "2.5.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.13",
+  "scipy": "1.18.0"
+ },
+ "ilp_detail": {
+  "18": {
+   "h": {
+    "seconds": 0.07,
+    "status": "feasible",
+    "status_code": 0,
+    "time_limit": 120.0
+   }
+  },
+  "19": {
+   "full": {
+    "seconds": 27.97,
+    "status": "infeasible",
+    "status_code": 2,
+    "time_limit": 120.0
+   },
+   "h": {
+    "seconds": 26.4,
+    "status": "infeasible",
+    "status_code": 2,
+    "time_limit": 120.0
+   }
+  },
+  "20": {
+   "h": {
+    "seconds": 9.86,
+    "status": "infeasible",
+    "status_code": 2,
+    "time_limit": 120.0
+   }
+  },
+  "21": {
+   "h": {
+    "seconds": 4.57,
+    "status": "infeasible",
+    "status_code": 2,
+    "time_limit": 120.0
+   }
+  },
+  "22": {
+   "h": {
+    "seconds": 10.32,
+    "status": "infeasible",
+    "status_code": 2,
+    "time_limit": 120.0
+   }
+  },
+  "23": {
+   "h": {
+    "seconds": 2.61,
+    "status": "infeasible",
+    "status_code": 2,
+    "time_limit": 120.0
+   }
+  },
+  "24": {
+   "h": {
+    "seconds": 3.91,
+    "status": "infeasible",
+    "status_code": 2,
+    "time_limit": 120.0
+   }
+  },
+  "25": {
+   "h": {
+    "seconds": 3.79,
+    "status": "infeasible",
+    "status_code": 2,
+    "time_limit": 120.0
+   }
+  }
+ },
+ "ilp_full_156_var_k19": {
+  "seconds": 27.97,
+  "status": "infeasible",
+  "status_code": 2,
+  "time_limit": 120.0
+ },
+ "ilp_per_k": {
+  "18": "feasible",
+  "19": "infeasible",
+  "20": "infeasible",
+  "21": "infeasible",
+  "22": "infeasible",
+  "23": "infeasible",
+  "24": "infeasible",
+  "25": "infeasible"
+ },
+ "lp_detail": {
+  "dual_certificate": "y_L = 1/6 for all 156 lines; every point is on 6 lines; value 26",
+  "highs_vertex_max_abs_x_minus_1_6": 0.4762,
+  "optimal_face": "all optimal solutions satisfy sum_{p in L} x_p = 1 for every line",
+  "primal_certificate": "x_p = 1/6 for all p; every line sums to 1; value 26"
+ },
+ "lp_optimum": 26.0,
+ "proof": {
+  "caveat": "computer-assisted: relies on HiGHS MILP optimality/infeasibility certificates (complete branch-and-bound, no timeouts); LP/theta bounds do not suffice",
+  "lower": "explicit 18-point partial ovoid (verified pairwise non-collinear)",
+  "therefore": "18 <= K(1) <= 18",
+  "upper": "alpha(G) = 1 + alpha(H), H = graph on the 125 points not collinear with a fixed point; alpha(H) = 17 by exact MILP (HiGHS, optimal, no time limit); all H_p are isomorphic because Aut(W(3,5)) is transitive on points (verified by explicit symplectic transvections: orbit 156/156)"
+ },
+ "proved": true,
+ "seconds": 130.53,
+ "theta": 26.0,
+ "theta_detail": {
+  "equals_hoffman": true,
+  "method": "SDP theta(G)=max<J,X>, tr X=1, X=0 on edges, X>=0; averaging over a transitive Aut(G) yields an invariant optimum in span{I, A, J-I-A} (Sp(4,5) is rank 3 on W(3,5)); maximising over the 3 parameters gives X=(1/156)I+(1/780)(J-I-A), PSD with eigenvalues 0 (x90), 1/78 (x65), 1/6 (x1), value 26"
+ }
+}

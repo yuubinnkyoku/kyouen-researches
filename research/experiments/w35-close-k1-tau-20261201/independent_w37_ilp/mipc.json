@@ -1,0 +1,27 @@
+{
+ "stage": "mipb",
+ "objective": "min total violation F = 1200 - 8*sum x, subject to A x <= 3",
+ "board_build_seconds": 2.987,
+ "seconds": 110.08,
+ "time_limit": 110.0,
+ "status": 1,
+ "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+ "fun": -138.0,
+ "mip_dual_bound": -149.99999999999991,
+ "mip_gap": 0.08695652173912982,
+ "mip_node_count": 813,
+ "solution_found": false,
+ "solution": null,
+ "F_lower_bound": 6.821210263296962e-13,
+ "sum_x_incumbent": 138.0,
+ "F_incumbent": 96.0,
+ "x_integral": true,
+ "sum_x": 138,
+ "violation_F": 96,
+ "line_sums_hist": {
+  "1": 5,
+  "2": 86,
+  "3": 309
+ },
+ "max_line_sum": 3
+}

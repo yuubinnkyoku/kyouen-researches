@@ -431,6 +431,8 @@ def stage_report(args):
         if mipa.get("mip_dual_bound") is not None:
             cand.append(max(0.0, 1200.0 - 8.0 * float(mipa["mip_dual_bound"])))
         dual = max(cand)
+        if dual < 1e-9:
+            dual = 0.0
         if lp.get("fixed_status") == 0 and lp.get("fixed_residual", 1) < 1e-7:
             dual = max(dual, 0.0)
 
@@ -572,28 +574,28 @@ def write_summary(result, lp, mipa, mipb, dfs, mipc, dfsc, board):
 
 def verify_point_transitivity(points):
     """Explicit transitivity check for the transvection subgroup (rigorous)."""
+    from board_w37 import canon, B
     idx = {p: i for i, p in enumerate(points)}
     n = len(points)
+    basis = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]
     gens = []
     for v in points:
-        img = []
-        for x in points:
-            b = (x[0]*v[1]-x[1]*v[0]+x[2]*v[3]-x[3]*v[2]) % 7
-            y = tuple((x[k] + b*v[k]) % 7 for k in range(4))
-            from board_w37 import canon
-            img.append(idx[canon(y)])
-        gens.append(img)
-    # check each generator preserves B on the standard basis (hence symplectic)
-    basis = [(1,0,0,0),(0,1,0,0),(0,0,1,0),(0,0,0,1)]
-    from board_w37 import B
-    for gi, img in enumerate(gens):
-        # linear map is x -> x + B(x,v)v; check B on basis images
+        # check symplecticity on the standard basis using the raw (un-normalised) images
+        imgs = []
+        for x in basis:
+            b = B(x, v)
+            imgs.append(tuple((x[k] + b * v[k]) % 7 for k in range(4)))
         for a in range(4):
             for c in range(4):
-                pa = basis[a]; pc = basis[c]
-                ia = img[idx[canon(pa)]]; ic = img[idx[canon(pc)]]
-                if B(points[ia], points[ic]) != B(pa, pc):
+                if B(imgs[a], imgs[c]) != B(basis[a], basis[c]):
                     raise AssertionError("transvection is not symplectic")
+        # projective action on the 400 points
+        img = []
+        for x in points:
+            b = B(x, v)
+            y = tuple((x[k] + b * v[k]) % 7 for k in range(4))
+            img.append(idx[canon(y)])
+        gens.append(img)
     # orbit BFS from index 0
     start = 0
     seen = {start}

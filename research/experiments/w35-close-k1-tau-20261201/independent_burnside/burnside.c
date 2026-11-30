@@ -427,6 +427,22 @@ int main(int argc, char **argv) {
 
     buildGens();
     printf("generators: %d symplectic transvections verified (bijective, M^T J M = J, collineation)\n", nGens);
+
+    if (argc > 1 && strcmp(argv[1], "id") == 0) {
+        /* self-test: count ALL 3-ovoids (identity orbits = singleton points) */
+        unsigned char idp[NP];
+        for (int i = 0; i < NP; i++) idp[i] = (unsigned char)i;
+        setupOrbits(idp);
+        sortVars();
+        solCount = 0; nodeCount = 0;
+        nodeCap = (argc > 2) ? atoll(argv[2]) : 4000000000LL;
+        timeCapDefault = (argc > 3) ? atof(argv[3]) : 600.0;
+        tStart = now(); tCap = timeCapDefault; aborted = 0;
+        dfs(0);
+        printf("SELFTEST identity: 3-ovoids = %llu  (nodes %lld, %.1fs, aborted %d)\n",
+               solCount, nodeCount, now() - tStart, aborted);
+        return 0;
+    }
     double tg = enumerateGroup(useGens);
     printf("group order = %llu (expected %llu) using %d generators, %.2fs\n",
            (unsigned long long)nelem, (unsigned long long)EXP_ORDER, useGens, tg);

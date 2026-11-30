@@ -212,10 +212,13 @@ Eisfeld bound to q=5.
    generalized quadrangle of even order*, **Des. Codes Cryptogr. 79 (2016) 163–170**, DOI
    `10.1007/s10623-015-0040-3`, prove (abstract snippet, `snippet-only`): *"for q > 2, any blocking set
    of PG(3,q) with respect to the hyperbolic lines of W(q) contains at least q²+q+1 points and equality
-   holds if and only if it is a hyperplane of PG(3,q)"*. The "hyperbolic lines" here are the lines of
-   PG(3,q) that are **not** lines of W(q) (non-isotropic), so this is *not* τ; any ovoid of W(q) (q even,
-   q²+1 < q²+q+1 points) would contradict it if it were. `abstract-only`/`snippet-only`, used only as a
-   warning.
+   holds if and only if it is a hyperplane of PG(3,q)"*. This is a **different line system**, so it is
+   not τ: it cannot be the system of GQ lines, because an ovoid of W(q) (q even, q²+1 < q²+q+1 points,
+   meeting every GQ line exactly once) would then contradict the theorem. Note also that "hyperbolic
+   line" already has a *third* meaning in this literature — BLP §4: *"a hyperbolic line is a set of
+   points of the form {P,Q}^⊥⊥ for some pair of non-collinear points P and Q"* — so the term must not
+   be guessed at. The Sahoo–Sastry definition itself is **unread** (abstract only); the item is listed
+   purely as a warning.
 3. **"Generator blocking sets".** De Beule–Hallez–Metsch–Storme, *Sets of generators blocking all
    generators in finite classical polar spaces*, arXiv:1202.4143 (JCTA): a generalisation of maximal
    partial spreads in rank ≥ 3 polar spaces; its W(3,q) remark is not about point blocking sets.
@@ -291,10 +294,10 @@ the generalized quadrangles W(q) and Q(4,q)*, European J. Combin. (2007).
 * **18 is not in the literature.** It is the repo's explicit witness (`ladder_bounds_check.py`,
   `independent_ladders234`, K1477: 18 points, line histogram {0:48, 1:108}). It is therefore a
   good unpublished lower bound, not a "known value".
-* A *maximal* partial ovoid of size 2q+1 = 11 exists (Tallini; Cimráková et al.), so 11 is the weakest
-  published lower bound for q=5. Whether anything between 11 and 21 is published for q=5 specifically
-  is **not-found** (Cimráková's thesis 2006 and her searches are cited by DKMS as suggesting 2q+1 is the
-  *second smallest* maximal partial ovoid — again about small, not large, examples).
+* A *maximal* partial ovoid of size 2q+1 = 11 exists (Tallini; Cimráková et al.), and it is the only
+  published lower bound for q=5 that I could verify. Whether anything between 11 and 21 is published for
+  q=5 specifically is **not-found** (Cimráková's thesis 2006 and her searches are cited by DKMS as
+  suggesting 2q+1 is the *second smallest* maximal partial ovoid — again about small, not large, examples).
 
 ---
 

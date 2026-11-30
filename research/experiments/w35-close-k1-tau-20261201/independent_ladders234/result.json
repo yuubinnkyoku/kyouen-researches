@@ -1,0 +1,480 @@
+{
+ "board": {
+  "definition": "points = 1-dimensional subspaces of GF(q)^4; lines = totally isotropic 2-spaces for B(x,y) = x0*y1 - x1*y0 + x2*y3 - x3*y2",
+  "fields": {
+   "2": "GF(2)",
+   "3": "GF(3)",
+   "4": "GF(4) = {0,1,w,w+1}, w^2 = w+1, implemented via the table a+b = a xor b, multiplication by the polynomial basis (a+bw)(c+dw) = (ac+bd) + ((ad+bc+bd)w)"
+  },
+  "verified_structure": {
+   "collinearity": "distinct p,r are collinear iff B(p,r)=0, so the collinearity graph is read off the form directly",
+   "line_size": {
+    "q2": 3,
+    "q3": 4,
+    "q4": 5
+   },
+   "lines": {
+    "q2": 15,
+    "q3": 40,
+    "q4": 85
+   },
+   "lines_formula": "(q+1)(q^2+1)",
+   "point_degree": {
+    "q2": 3,
+    "q3": 4,
+    "q4": 5
+   },
+   "points": {
+    "q2": 15,
+    "q3": 40,
+    "q4": 85
+   }
+  }
+ },
+ "cross_checks": [
+  {
+   "agrees": true,
+   "independent_check": "exhaustive enumeration of all 2^15 subsets of the 15 points (brute_force in the q=2 record) reproduces K = 0,5,10,15 for s=0..3, tau = 5, max partial ovoid = 5 and exactly 6 maximum partial ovoids; the branch and bound and the hitting-set enumerator return the same numbers",
+   "target": "q=2 ladder 0,5,10,15"
+  },
+  {
+   "agrees": true,
+   "computed": {
+    "K(1)": 7,
+    "count_max_partial_ovoids": 2880
+   },
+   "record": "research/experiments/w33-ovoid-20261201/output/w33_s1_spectrum.json and w33-hemisystem-20261201/output/w33_ladder.json (K = 7, count 2880, attained false)",
+   "target": "q=3, K(1) = 7, count 2880"
+  },
+  {
+   "agrees": true,
+   "computed": {
+    "K(3)": 29,
+    "count_minimum_blocking": 360,
+    "tau": 11
+   },
+   "record": "research/experiments/w33-blocking-20261201/output/w33_blocking_family.json (tau = 11, K = 29, count_minimum = 360, maximum partial ovoid 7)",
+   "target": "q=3, K(3) = 29, tau = 11, count 360"
+  },
+  {
+   "agrees": true,
+   "computed": {
+    "K(2)": 20,
+    "witness": "2-ovoid of 20 points found and verified (exactly 2 per line)"
+   },
+   "record": "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem.json (432 hemisystems, every line exactly 2)",
+   "target": "q=3, K(2) = 20 hemisystem"
+  },
+  {
+   "agrees": true,
+   "computed": {
+    "count_max_partial_ovoids (= 1-ovoids)": 120,
+    "count_minimum_blocking": 120,
+    "ovoid_size": 17
+   },
+   "note": "the 1-ovoid count 120 matches the m=1 entry of the census; my independent min-blocking-set count is also 120, which is the expected duality (blocking sets of size q^2+1 are 1-blocking sets, dual to spreads, and in W(3,q) the dual of an ovoid is a spread, so both families have 120 members)",
+   "record": "research/experiments/w35-2ovoid-class-20261201/independent_audit/audit.json quoting independent_w34/result.json: complete CIS of W(3,4) = (1, 120, 28,800, 28,800, 120, 1) for m = 0..5",
+   "target": "q=4 census"
+  }
+ ],
+ "date": "2026-12-01",
+ "experiment": "w35-close-k1-tau-20261201/independent_ladders234",
+ "ladder_tables": {
+  "q2": {
+   "0": {
+    "K": 0,
+    "attained": true,
+    "ceiling": 0
+   },
+   "1": {
+    "K": 5,
+    "attained": true,
+    "ceiling": 5
+   },
+   "2": {
+    "K": 10,
+    "attained": true,
+    "ceiling": 10
+   },
+   "3": {
+    "K": 15,
+    "attained": true,
+    "ceiling": 15
+   }
+  },
+  "q3": {
+   "0": {
+    "K": 0,
+    "attained": true,
+    "ceiling": 0
+   },
+   "1": {
+    "K": 7,
+    "attained": false,
+    "ceiling": 10
+   },
+   "2": {
+    "K": 20,
+    "attained": true,
+    "ceiling": 20
+   },
+   "3": {
+    "K": 29,
+    "attained": false,
+    "ceiling": 30
+   },
+   "4": {
+    "K": 40,
+    "attained": true,
+    "ceiling": 40
+   }
+  },
+  "q4": {
+   "0": {
+    "K": 0,
+    "attained": true,
+    "ceiling": 0
+   },
+   "1": {
+    "K": 17,
+    "attained": true,
+    "ceiling": 17
+   },
+   "2": {
+    "K": 34,
+    "attained": true,
+    "ceiling": 34
+   },
+   "3": {
+    "K": 51,
+    "attained": true,
+    "ceiling": 51
+   },
+   "4": {
+    "K": 68,
+    "attained": true,
+    "ceiling": 68
+   },
+   "5": {
+    "K": 85,
+    "attained": true,
+    "ceiling": 85
+   }
+  }
+ },
+ "method": {
+  "K(q)_T2": "S is q-moderate iff P \\ S is a blocking set, so K(q) = |P| - tau.",
+  "K(s)": "K(s) = max{|S| : |S cap L| <= s for every line L}",
+  "ceiling_T1": "each point of an s-moderate S lies on q+1 lines and distinct points use disjoint line stars, so |S|(q+1) <= s*|L| = s(q+1)(q^2+1); hence |S| <= s(q^2+1) =: ceiling(s). The ceiling is thus always an upper bound and K(s) = ceiling(s) iff a witness of that size exists.",
+  "exactness": "all reported K(s) are exact: upper bound = ceiling (T1) or K(q) = |P| - tau (T2), lower bound = explicit verified witness; the two non-attained values (q=3, s=1 and s=3) are certified by the exhaustive maximum partial ovoid search and by tau = 11 respectively.",
+  "m_ovoid_witnesses": "min-conflicts local search for a set of size m(q^2+1) with at most m points on every line (seeded, deterministic); every witness is verified exactly (size and all line counts) before it is reported, and never used to bound anything above the ceiling.",
+  "max_partial_ovoid": "K(1) = maximum independent set of the collinearity graph = maximum clique of its complement; exact branch and bound with greedy colouring bounds (colour classes are cliques of the collinearity graph, so their number bounds the ovoid size). For q = 4 the search stops at the a-priori bound q^2+1 = 17, which the line-star count proves optimal; for q = 2,3 the search runs to completion and proves the maximum.",
+  "tau": "exact minimum hitting set on the uncovered-line bitmask, branching on the smallest uncovered line and committing all points of that line that the final set uses at once (every other point of the line becomes forbidden in that branch), so each blocking set is generated exactly once; pruned with ceil(uncovered/(q+1)) and a greedy packing of pairwise point-disjoint uncovered lines; iterative deepening from the packing lower bound."
+ },
+ "question": "complete the K(s) ladder and the blocking number tau of W(3,q) for q = 2,3,4",
+ "records": {
+  "q2": {
+   "blocking_search": {
+    "ceil_lb": 5,
+    "complete": true,
+    "count": 6,
+    "disjoint_lines_lb": 5,
+    "seconds": 0.001,
+    "tau": 5,
+    "tau_lower_bound": 5
+   },
+   "brute_force": {
+    "count_max_partial_ovoids": 6,
+    "count_min_blocking": 6,
+    "independent_sets_by_size": [
+     1,
+     15,
+     60,
+     80,
+     30,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ladder_by_s": {
+     "0": {
+      "K": 0,
+      "ceiling": 0
+     },
+     "1": {
+      "K": 5,
+      "ceiling": 5
+     },
+     "10": {
+      "K": 15,
+      "ceiling": 50
+     },
+     "11": {
+      "K": 15,
+      "ceiling": 55
+     },
+     "12": {
+      "K": 15,
+      "ceiling": 60
+     },
+     "13": {
+      "K": 15,
+      "ceiling": 65
+     },
+     "14": {
+      "K": 15,
+      "ceiling": 70
+     },
+     "15": {
+      "K": 15,
+      "ceiling": 75
+     },
+     "2": {
+      "K": 10,
+      "ceiling": 10
+     },
+     "3": {
+      "K": 15,
+      "ceiling": 15
+     },
+     "4": {
+      "K": 15,
+      "ceiling": 20
+     },
+     "5": {
+      "K": 15,
+      "ceiling": 25
+     },
+     "6": {
+      "K": 15,
+      "ceiling": 30
+     },
+     "7": {
+      "K": 15,
+      "ceiling": 35
+     },
+     "8": {
+      "K": 15,
+      "ceiling": 40
+     },
+     "9": {
+      "K": 15,
+      "ceiling": 45
+     }
+    },
+    "max_partial_ovoid": 5,
+    "tau": 5
+   },
+   "ceiling": "s*(q^2+1)",
+   "count_max_partial_ovoids": 6,
+   "count_max_partial_ovoids_search": {
+    "complete": true,
+    "nodes": 31,
+    "seconds": 0.0
+   },
+   "count_minimum_blocking": 6,
+   "ladder": {
+    "0": {
+     "K": 0,
+     "attained": true,
+     "ceiling": 0,
+     "count": 1,
+     "witness": "empty set"
+    },
+    "1": {
+     "K": 5,
+     "attained": true,
+     "ceiling": 5,
+     "count": 6,
+     "source": "max clique of the non-collinearity graph",
+     "witness": "maximum partial ovoid (5 points)"
+    },
+    "2": {
+     "K": 10,
+     "attained": true,
+     "ceiling": 10,
+     "count": 6,
+     "source": "K(q) = |P| - tau",
+     "witness": "complement of minimum blocking set (5 points)"
+    },
+    "3": {
+     "K": 15,
+     "attained": true,
+     "ceiling": 15,
+     "count": 1,
+     "witness": "whole point set"
+    }
+   },
+   "line_size": 3,
+   "lines": 15,
+   "max_partial_ovoid": 5,
+   "max_partial_ovoid_search": {
+    "nodes": 5,
+    "proved": true,
+    "seconds": 0.0
+   },
+   "point_degree": 3,
+   "points": 15,
+   "q": 2,
+   "seconds": 0.466,
+   "tau": 5
+  },
+  "q3": {
+   "blocking_search": {
+    "ceil_lb": 10,
+    "complete": true,
+    "count": 360,
+    "disjoint_lines_lb": 10,
+    "seconds": 1.305,
+    "tau": 11,
+    "tau_lower_bound": 10
+   },
+   "ceiling": "s*(q^2+1)",
+   "count_max_partial_ovoids": 2880,
+   "count_max_partial_ovoids_search": {
+    "complete": true,
+    "nodes": 8740,
+    "seconds": 0.049
+   },
+   "count_minimum_blocking": 360,
+   "ladder": {
+    "0": {
+     "K": 0,
+     "attained": true,
+     "ceiling": 0,
+     "count": 1,
+     "witness": "empty set"
+    },
+    "1": {
+     "K": 7,
+     "attained": false,
+     "ceiling": 10,
+     "count": 2880,
+     "source": "max clique of the non-collinearity graph",
+     "witness": "maximum partial ovoid (7 points)"
+    },
+    "2": {
+     "K": 20,
+     "attained": true,
+     "ceiling": 20,
+     "source": "explicit witness, verified",
+     "witness": "2-ovoid: 20 points, exactly 2 on every line"
+    },
+    "3": {
+     "K": 29,
+     "attained": false,
+     "ceiling": 30,
+     "count": 360,
+     "source": "K(q) = |P| - tau",
+     "witness": "complement of minimum blocking set (11 points)"
+    },
+    "4": {
+     "K": 40,
+     "attained": true,
+     "ceiling": 40,
+     "count": 1,
+     "witness": "whole point set"
+    }
+   },
+   "line_size": 4,
+   "lines": 40,
+   "max_partial_ovoid": 7,
+   "max_partial_ovoid_search": {
+    "nodes": 1131,
+    "proved": true,
+    "seconds": 0.013
+   },
+   "point_degree": 4,
+   "points": 40,
+   "q": 3,
+   "seconds": 1.386,
+   "tau": 11
+  },
+  "q4": {
+   "blocking_search": {
+    "ceil_lb": 17,
+    "complete": true,
+    "count": 120,
+    "disjoint_lines_lb": 17,
+    "seconds": 7.04,
+    "tau": 17,
+    "tau_lower_bound": 17
+   },
+   "ceiling": "s*(q^2+1)",
+   "count_max_partial_ovoids": 120,
+   "count_max_partial_ovoids_search": {
+    "complete": true,
+    "nodes": 5700,
+    "seconds": 0.227
+   },
+   "count_minimum_blocking": 120,
+   "ladder": {
+    "0": {
+     "K": 0,
+     "attained": true,
+     "ceiling": 0,
+     "count": 1,
+     "witness": "empty set"
+    },
+    "1": {
+     "K": 17,
+     "attained": true,
+     "ceiling": 17,
+     "count": 120,
+     "source": "max clique of the non-collinearity graph",
+     "witness": "maximum partial ovoid (17 points)"
+    },
+    "2": {
+     "K": 34,
+     "attained": true,
+     "ceiling": 34,
+     "source": "explicit witness, verified",
+     "witness": "2-ovoid: 34 points, exactly 2 on every line"
+    },
+    "3": {
+     "K": 51,
+     "attained": true,
+     "ceiling": 51,
+     "source": "explicit witness, verified",
+     "witness": "3-ovoid: 51 points, exactly 3 on every line"
+    },
+    "4": {
+     "K": 68,
+     "attained": true,
+     "ceiling": 68,
+     "count": 120,
+     "source": "K(q) = |P| - tau",
+     "witness": "complement of minimum blocking set (17 points)"
+    },
+    "5": {
+     "K": 85,
+     "attained": true,
+     "ceiling": 85,
+     "count": 1,
+     "witness": "whole point set"
+    }
+   },
+   "line_size": 5,
+   "lines": 85,
+   "max_partial_ovoid": 17,
+   "max_partial_ovoid_search": {
+    "nodes": 27,
+    "proved": true,
+    "seconds": 0.001
+   },
+   "point_degree": 5,
+   "points": 85,
+   "q": 4,
+   "seconds": 101.848,
+   "tau": 17
+  }
+ }
+}

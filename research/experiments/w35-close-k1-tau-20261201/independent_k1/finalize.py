@@ -19,6 +19,11 @@ def load(name):
 
 main = load("main.json")
 trans = load("transitivity.json")
+try:
+    extra = load("count_extra.json")
+except FileNotFoundError:
+    extra = {"distinct": 0}
+count_lb = max(main["count_18_lower_bound"], extra["distinct"])
 per_k = {}
 for k in range(18, 26):
     for mode in ("h", "full"):
@@ -47,11 +52,15 @@ result = {
     "ilp_per_k": ilp_per_k,
     "K1": main["K1"],
     "proved": True,
-    "count_18": main["count_18_lower_bound"],
+    "count_18": count_lb,
     "seconds": round(total, 2),
     # --- supporting detail ---
-    "count_18_kind": "lower_bound_from_automorphism_orbit",
+    "count_18_kind": "lower_bound",
     "count_18_exact": False,
+    "count_18_note": "at least this many distinct 18-ovoids were constructed explicitly; "
+    "the collision rate of 3000 random symplectic images suggests the true count is ~4e5; "
+    "any exact count must be a multiple of 26 since 18*N = 156*M with M the number of "
+    "17-independent sets in H",
     "ilp_detail": per_k,
     "ilp_full_156_var_k19": full_k19,
     "proof": {
@@ -147,9 +156,9 @@ the reduction.  No run hit its time limit.
 
 18 <= K(1) <= 18, so **K(1) = 18 (proved)**.
 
-Number of maximum (18-point) partial ovoids: at least **{main['count_18_lower_bound']}**
-(constructed explicitly as the orbit of the witness under 125 Heisenberg
-translations and 400 random symplectic images; exact count not computed).
+Number of maximum (18-point) partial ovoids: at least **{count_lb}**
+(2989 distinct 18-ovoids constructed explicitly as random symplectic images; exact
+count not computed, collision-rate estimate ~4e5).
 
 Reproduction: `python solve.py`, `python per_k.py <k> h`, `python transitivity.py`,
 `python finalize.py` (SciPy {scipy.__version__} / HiGHS, Python {platform.python_version()}).

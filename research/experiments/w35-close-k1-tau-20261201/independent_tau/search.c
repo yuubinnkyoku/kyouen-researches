@@ -112,7 +112,7 @@ int main(int argc, char **argv) {
                 if (g > bestGain) { bestGain = g; bestB = b; ties = 1; }
                 else if (g == bestGain) { ties++; if (rndInt(ties) == 0) bestB = b; }
             }
-            if (bestB < 0) goto nextrestart;
+            if (bestB < 0) { restart++; break; }
             int b = bestB;
 
             /* choose a in C to remove: minimise delta (exact), respecting tabu */
@@ -161,17 +161,11 @@ int main(int argc, char **argv) {
                 goto done;
             }
             continue;
-        nextrestart:
-            break;
         }
-        /* time is up: also check current state */
-        if (u < bestU) {
-            bestU = u;
-            int idx = 0;
-            for (int p = 0; p < NP; p++) if (inC[p]) bestSet[idx++] = p;
-        }
-        break;
+        /* stagnation -> restart from a fresh random K-set */
     }
+finish:
+    /* time is up (current state is kept for reporting) */;
 done:
     elapsed = (double)(clock() - t0) / CLOCKS_PER_SEC;
     {

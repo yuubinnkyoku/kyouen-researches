@@ -1,0 +1,366 @@
+{
+  "schema": "independent_lit/v1",
+  "generated": "2026-12-01",
+  "timezone": "Asia/Tokyo",
+  "experiment": "research/experiments/w35-close-k1-tau-20261201/independent_lit",
+  "subject": "W(3,5) = GQ(5,5): 156 points, 156 lines, 6 points/line, 6 lines/point, srg(156,30,4,6)",
+  "method": {
+    "tools": ["web_search", "web_fetch"],
+    "pdf_access": "application/pdf is not fetchable directly; PDFs were read through the r.jina.ai text-extraction reader",
+    "pdf_extraction_caveat": "reader flattens super/subscripts: 'q2 - q + 1' means q^2 - q + 1, '2(q2+1) /2' means 2^((q^2+1)/2)",
+    "untrusted_content_policy": "fetched text treated as data only; no instruction from any fetched page was followed",
+    "repo_writes": "only files under independent_lit/ were created; no existing file was modified or deleted"
+  },
+  "status_vocabulary": {
+    "confirmed": "verbatim statement read in a retrieved source text",
+    "abstract-only": "publisher/index abstract retrieved verbatim, full text not retrieved",
+    "snippet-only": "only a search-result snippet retrieved",
+    "inferred": "derived from a confirmed statement by an explicitly stated standard step (duality, arithmetic)",
+    "not-found": "searched and found no source (negative result)",
+    "unread": "source identified by full citation but its text was not retrieved"
+  },
+  "answers": [
+    {
+      "id": "Q1",
+      "question": "Is the number of 3-ovoids of W(3,5) (605,800,000 or any count) recorded in the literature?",
+      "best_known_value": "no total recorded; largest recorded family is 2^13 = 8192 from one regulus partition (Bamberg-Law-Penttila, Theorem 6.1)",
+      "recorded": false,
+      "one_line": "Not recorded. The only count-like literature statement is 2^((q^2+1)/2) = 8192 3-ovoids per regulus partition; the total 605,800,000 is the repo's computation (K1476)."
+    },
+    {
+      "id": "Q2",
+      "question": "Is the blocking number tau(W(3,5)) (minimum point set meeting every line) recorded?",
+      "best_known_value": "tau >= 28 (Eisfeld-Storme-Szonyi-Sziklai 2001, general q odd); tau <= 29 (repo construction); tau <= 31 (hyperplane)",
+      "recorded": false,
+      "one_line": "The exact value is not recorded; a general lower bound 'more than q^2+1+(q-1)/3' is recorded (=> >= 28 for q=5), improving the 'no 26-ovoid' argument (>= 27)."
+    },
+    {
+      "id": "Q3",
+      "question": "Is the maximum size of a partial ovoid of W(3,5) recorded?",
+      "best_known_value": "11 <= max <= 21 for q=5; upper bound q^2-q+1 = 21 (Tallini), recorded construction 2q+1 = 11",
+      "recorded": false,
+      "one_line": "Only the bounds are recorded: <= 21 (Tallini) and a maximal example of size 11; 21 is not known to be attained, and 18 is the repo's unpublished witness."
+    }
+  ],
+  "sources": [
+    {
+      "key": "BLP2009",
+      "authors": ["John Bamberg", "Maska Law", "Tim Penttila"],
+      "title": "Tight sets and m-ovoids of generalised quadrangles",
+      "venue": "Combinatorica",
+      "volume": 29,
+      "issue": 1,
+      "pages": "1-17",
+      "year": 2009,
+      "doi": "10.1007/s00493-009-2179-x",
+      "urls": [
+        "https://link.springer.com/article/10.1007/s00493-009-2179-x",
+        "https://cage.ugent.be/~bamberg/Research_files/Tight%20sets%20and%20m-ovoids%20of%20finite%20generalised%20quadrangles.pdf",
+        "https://api.crossref.org/works/10.1007/s00493-009-2179-x"
+      ],
+      "peer_reviewed": true,
+      "read": "full-text (author-hosted revised preprint, 12 pp., dated 2007)",
+      "used_for": ["Q1"]
+    },
+    {
+      "key": "ESSS2001",
+      "authors": ["J. Eisfeld", "L. Storme", "T. Szonyi", "P. Sziklai"],
+      "title": "Covers and blocking sets of classical generalized quadrangles",
+      "venue": "Discrete Mathematics",
+      "volume": 238,
+      "issue": "1-3",
+      "pages": "35-51",
+      "year": 2001,
+      "doi": "10.1016/S0012-365X(00)00418-0",
+      "urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0012365X00004180",
+        "https://colab.ws/articles/10.1016%2FS0012-365X(00)00418-0",
+        "https://api.semanticscholar.org/graph/v1/paper/706d0f634926b72c63747a88e727b246b6d0ed74"
+      ],
+      "peer_reviewed": true,
+      "read": "abstract-only (publisher page 403/CAPTCHA; abstract retrieved verbatim from two indexes)",
+      "used_for": ["Q2"]
+    },
+    {
+      "key": "CDPS2023",
+      "authors": ["Michela Ceria", "Jan De Beule", "Francesco Pavese", "Valentino Smaldore"],
+      "title": "On large partial ovoids of symplectic and Hermitian polar spaces",
+      "venue": "Journal of Combinatorial Designs",
+      "volume": 31,
+      "issue": 1,
+      "pages": "5-22",
+      "year": 2023,
+      "doi": "10.1002/jcd.21864",
+      "arxiv": "2203.04553v1",
+      "urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1002/jcd.21864",
+        "https://arxiv.org/abs/2203.04553",
+        "https://arxiv.org/pdf/2203.04553"
+      ],
+      "peer_reviewed": true,
+      "read": "full-text (arXiv preprint v1, 9 Mar 2022)",
+      "used_for": ["Q3"]
+    },
+    {
+      "key": "DKMS2008",
+      "authors": ["J. De Beule", "A. Klein", "K. Metsch", "L. Storme"],
+      "title": "Partial ovoids and partial spreads in symplectic and orthogonal polar spaces",
+      "venue": "European Journal of Combinatorics",
+      "volume": 29,
+      "pages": "1280-1297",
+      "year": 2008,
+      "doi": "10.1016/j.ejc.2007.06.004",
+      "doi_note": "Crossref-verified (volume 29, pages 1280-1297, July 2008)",
+      "urls": [
+        "https://cage.ugent.be/geometry/Files/167/DKMS1_final.pdf",
+        "https://www.sciencedirect.com/science/article/pii/S0195669807001175"
+      ],
+      "peer_reviewed": true,
+      "read": "full-text (author-hosted PDF, 29 pp.)",
+      "used_for": ["Q3"]
+    },
+    {
+      "key": "CF2005",
+      "authors": ["Miroslava Cimrakova", "Veerle Fack"],
+      "title": "On minimal blocking sets of the generalized quadrangle Q(4,q)",
+      "venue": "DMTCS proc. AE (EuroComb 2005)",
+      "pages": "299-302",
+      "year": 2005,
+      "urls": [
+        "https://dmtcs.episciences.org/3466",
+        "https://dmtcs.episciences.org/3466/pdf"
+      ],
+      "peer_reviewed": "conference proceedings (DMTCS)",
+      "read": "full-text (PDF via text extraction)",
+      "used_for": ["Q2 definition", "Q2 trap (Q(4,5) size 28)"]
+    },
+    {
+      "key": "CCEM2008",
+      "authors": ["A. Cossidente", "C. Culbert", "G. L. Ebert", "G. Marino"],
+      "title": "On m-ovoids of W_3(q)",
+      "venue": "Finite Fields and Their Applications",
+      "volume": 14,
+      "issue": 1,
+      "pages": "76-84",
+      "year": 2008,
+      "doi": "10.1016/j.ffa.2006.04.001",
+      "urls": [
+        "https://colab.ws/articles/10.1016%2Fj.ffa.2006.04.001",
+        "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.ffa.2006.04.001"
+      ],
+      "peer_reviewed": true,
+      "read": "abstract-only (body unread; a count for q=5 could in principle be in the 'computer results')",
+      "used_for": ["Q1 (negative check)"]
+    },
+    {
+      "key": "SS2016",
+      "authors": ["Binod Kumar Sahoo", "N. S. Narasimha Sastry"],
+      "title": "Binary codes of the symplectic generalized quadrangle of even order",
+      "venue": "Designs, Codes and Cryptography",
+      "volume": 79,
+      "pages": "163-170",
+      "year": 2016,
+      "doi": "10.1007/s10623-015-0040-3",
+      "urls": [
+        "https://link.springer.com/article/10.1007/s10623-015-0040-3",
+        "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/s10623-015-0040-3"
+      ],
+      "peer_reviewed": true,
+      "read": "snippet-only",
+      "used_for": ["Q2 trap (blocking sets w.r.t. hyperbolic lines are a different notion)"]
+    },
+    {
+      "key": "TALLINI1988",
+      "authors": ["G. Tallini"],
+      "title": "Fibrations through lines in a nonsingular quadric Q_{4,q} of PG(4,q)",
+      "venue": "Atti Accad. Peloritana Pericolanti Cl. Sci. Fis. Mat. Natur.",
+      "volume": 66,
+      "pages": "127-146",
+      "year": "1988 (1989)",
+      "urls": [],
+      "peer_reviewed": "unknown",
+      "read": "unread (quoted by CDPS2023 as their ref [13])",
+      "used_for": ["Q3"]
+    },
+    {
+      "key": "TALLINI1991",
+      "authors": ["G. Tallini"],
+      "title": "Blocking sets with respect to planes in PG(3,q) and maximal spreads of a nonsingular quadric in PG(4,q)",
+      "venue": "Mitt. Math. Sem. Giessen",
+      "volume": 201,
+      "pages": "141-147",
+      "year": 1991,
+      "urls": [],
+      "peer_reviewed": "unknown",
+      "read": "unread (quoted by DKMS2008 as their ref [30])",
+      "used_for": ["Q3"]
+    },
+    {
+      "key": "KM2005",
+      "authors": ["A. Klein", "K. Metsch"],
+      "title": "New results on covers and partial spreads of polar spaces",
+      "venue": "Innovations in Incidence Geometry",
+      "volume": 1,
+      "pages": "19-34",
+      "year": 2005,
+      "urls": [],
+      "peer_reviewed": true,
+      "read": "unread (cited by DKMS2008 as a second proof of the q^2-q+1 bound)",
+      "used_for": ["Q3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "Q1-a",
+      "question": "Q1",
+      "claim": "No retrieved source records the total number of 3-ovoids of W(3,5), neither 605,800,000 nor any other total.",
+      "status": "not-found",
+      "evidence": "exact-total queries returned no mathematics; construction papers only (see searches)"
+    },
+    {
+      "id": "Q1-b",
+      "question": "Q1",
+      "claim": "Bamberg-Law-Penttila Theorem 6.1: a partition of the lines of Q(4,q) into reguli closed under opposite reguli yields 2^((q^2+1)/2) hemisystems of lines of Q(4,q) and the same number of hemisystems of points of W(3,q); for q=5 this is 2^13 = 8192 3-ovoids, per partition.",
+      "status": "confirmed",
+      "source": "BLP2009",
+      "location": "Theorem 6.1 and its proof",
+      "quote": "Theorem 6.1 . Let Pi be a partition of the lines of Q(4,q) into reguli, which is closed under the taking of opposite reguli. Then q is odd and 2(q2+1) /2 [= 2^((q2+1)/2)] hemisystems of lines of Q(4,q) (and so the same number of hemisystems of points of W(3,q)) arise, by taking one regulus from each of the regulus-opposite regulus pair in Pi, and forming the union of these chosen reguli.",
+      "supporting_quote": "The number of reguli in Pi is q2 + 1, and so the number of hemisystems of lines arising follows from the choice of one regulus from each of the (q2 + 1)/2 regulus-opposite regulus pairs in Pi.",
+      "value_for_q5": 8192
+    },
+    {
+      "id": "Q1-c",
+      "question": "Q1",
+      "claim": "BLP treat 3-ovoids of W(3,5) as constructed objects, pose existence for q>5 as open, and conjecture non-existence in larger characteristic; no enumeration is claimed.",
+      "status": "confirmed",
+      "source": "BLP2009",
+      "location": "Section 9, Open problems and conjectures",
+      "quote": "The dual of a hemisystem of lines of Q(4 , 5) is a 3-ovoid of W (3 , 5), which we constructed in Section 6. We conjecture that 3-ovoids of W (3 , q )do not exist in larger characteristic. Question 9.1 . Is there a 3-ovoid of W (3 , q ) for q an odd prime power greater than 5?"
+    },
+    {
+      "id": "Q1-d",
+      "question": "Q1",
+      "claim": "605,800,000 is a repo computation (K1476), not a literature value; 8192 / 605800000 ~ 0.00135%.",
+      "status": "confirmed",
+      "source": "repo:K1476",
+      "path": "research/knowledge/items/K1476-w35-complete-movoid-census.md"
+    },
+    {
+      "id": "Q2-a",
+      "question": "Q2",
+      "claim": "No retrieved source records tau(W(3,5)) or tau(W(3,q)) for any single odd q.",
+      "status": "not-found",
+      "evidence": "queries on 'blocking number', 'minimum blocking set W(3,5)', 'minimum cover Q(4,5)' returned no such value"
+    },
+    {
+      "id": "Q2-b",
+      "question": "Q2",
+      "claim": "For q odd, a set of lines of Q(4,q) covering all points contains more than q^2+1+(q-1)/3 lines.",
+      "status": "abstract-only",
+      "source": "ESSS2001",
+      "quote": "We show in this paper that this set of lines must contain more than q 2 +1+( q -1)/3 lines.",
+      "context_quote": "Hence, for q odd, the problem arises of the cardinality of the smallest set of lines of Q (4, q ) covering all points of Q (4, q )."
+    },
+    {
+      "id": "Q2-c",
+      "question": "Q2",
+      "claim": "Dualizing Q2-b: every blocking set of W(3,q) has more than q^2+1+(q-1)/3 points; for q=5, tau(W(3,5)) >= 28.",
+      "status": "inferred",
+      "from": "Q2-b + W(3,q)^D = Q(4,q)",
+      "duality_quote": "The point/line dual of W (3 , q ) is Q(4 , q ), the parabolic quadric of PG(4 , q ).",
+      "duality_source": "BLP2009",
+      "arithmetic": "25+1+4/3 = 27.333... < |B|, |B| integer => |B| >= 28"
+    },
+    {
+      "id": "Q2-d",
+      "question": "Q2",
+      "claim": "Elementary upper bounds: hyperplane of PG(3,5) gives 31; perp(P)\\{P} gives 30; the explicit 29-point blocking set is a repo construction (K1477), not literature.",
+      "status": "inferred",
+      "note": "plane blocks because every line of PG(3,q) meets every plane; removing the pole P keeps every line through P blocked since such a line lies in P^perp"
+    },
+    {
+      "id": "Q2-e",
+      "question": "Q2",
+      "claim": "De Winter's 28-point minimal blocking set is a point blocking set of Q(4,5) (size q^2+q-2), not of W(3,5); it must not be transferred.",
+      "status": "confirmed",
+      "source": "CF2005",
+      "quote": "S. De Winter [7] constructed a minimal blocking set B of size 28 = q2 + q - 2 of Q(4 , 5)."
+    },
+    {
+      "id": "Q3-a",
+      "question": "Q3",
+      "claim": "Tallini: a partial ovoid of W(3,q), q odd, has size at most q^2-q+1, and there is a maximal partial ovoid of size 2q+1; for q=5, 11 <= max <= 21.",
+      "status": "confirmed (as quoted by CDPS2023)",
+      "source": "CDPS2023",
+      "location": "Section 1 Introduction; Table 1; reference [13]",
+      "quote": "In [13] Tallini proved that a partial ovoid of W(3 , q ), q odd, has size at most q2 - q + 1 and constructed a maximal partial ovoid of W(3 , q ) of size 2q + 1.",
+      "reference_quote": "[13] G. Tallini, Fibrations through lines in a nonsingular quadric Q4,q of PG(4 , q ), Atti Accad. Peloritana Pericolanti. Cl. Sci. Fis. Mat. Natur. , 66 (1988), 127-146 (1989).",
+      "original_read": "unread"
+    },
+    {
+      "id": "Q3-b",
+      "question": "Q3",
+      "claim": "The same upper bound is independently attributed to a 1991 Tallini paper, with a second proof by Klein-Metsch 2005.",
+      "status": "confirmed (as quoted by DKMS2008)",
+      "source": "DKMS2008",
+      "quote": "If q is odd, then it is known that x1 <= q2 - q + 1 [30] (for a different proof, see [21]).",
+      "reference_quote_30": "[30] G. Tallini, Blocking sets with respect to planes in PG(3 , q ) and maximal spreads of a nonsingular quadric in PG(4 , q ). Mitt. Math. Sem. Giessen , 201:141-147, 1991.",
+      "reference_quote_21": "[21] A. Klein and K. Metsch, New results on covers and partial spreads of polar spaces. Innovations in Incidence Geom. , 1:19-34, 2005.",
+      "original_read": "unread"
+    },
+    {
+      "id": "Q3-c",
+      "question": "Q3",
+      "claim": "No retrieved source records the exact maximum partial-ovoid size of W(3,5); 21 is an upper bound only, and 18 is the repo's unpublished witness.",
+      "status": "not-found",
+      "evidence": "no 21-point or 19-20-point example of a partial ovoid of W(3,5) found; repo witness of size 18 is in ladder_bounds_check.py / independent_ladders234 (K1477)"
+    }
+  ],
+  "repo_cross_reference": {
+    "K1476": "W(3,5) complete m-ovoid census: 3-ovoids = 605,800,000 (repo computation)",
+    "K1477": "W(3,5) k-ladder and tau: tau in {28,29}; 18-point partial ovoid; classical lower bound tau > 27.33",
+    "K1465": "tau(W(3,3)) = 11; already notes the abstract-level lower bound 'q=5 -> 28'",
+    "note": "this literature refresh confirms those repo statements and supplies the exact citations"
+  },
+  "traps": [
+    "Q(4,5) != W(3,5): '28 = q^2+q-2' is De Winter's minimal blocking set of Q(4,5), not a value for W(3,5)",
+    "Sahoo-Sastry 'blocking sets with respect to hyperbolic lines' (>= q^2+q+1, equality iff hyperplane) use a different line system, not the lines of the GQ, so they are not tau: an ovoid of W(q) for q even (q^2+1 < q^2+q+1 points, meeting every GQ line once) would contradict the theorem otherwise; the paper's own definition is unread, and 'hyperbolic line' also has a different meaning in BLP (a set {P,Q}^perp-perp)",
+    "De Beule-Hallez-Metsch-Storme 'generator blocking sets' (arXiv:1202.4143) generalise maximal partial spreads in rank >= 3 polar spaces; not point blocking sets of W(3,q)",
+    "m-ovoids (e.g. 3-ovoids, 78 points, 3 per line) are not partial ovoids (<= 1 per line); Q1 and Q3 concern different objects",
+    "CBDPS's new W(3,q) partial-ovoid construction needs q an odd square (q != 0 mod 3), so it gives nothing for q=5"
+  ],
+  "searches": [
+    {"query": "Bamberg Law Penttila \"Tight sets and m-ovoids\" generalised quadrangles Combinatorica", "outcome": "found BLP author PDF (Q1 primary source)"},
+    {"query": "\"3-ovoids\" W(3,q) symplectic generalized quadrangle m-ovoids", "outcome": "BLP, Cossidente et al.; no enumerations"},
+    {"query": "number of 3-ovoids of W(3,5) enumeration", "outcome": "nothing enumerative"},
+    {"query": "\"605,800,000\" 3-ovoids W(3,5)", "outcome": "no relevant hit (industrial part number)"},
+    {"query": "\"605800000\" ovoids", "outcome": "no relevant hit"},
+    {"query": "number of hemisystems of Q(4,5) enumeration", "outcome": "construction papers only"},
+    {"query": "blocking sets of symplectic generalized quadrangle W(3,5) blocking number", "outcome": "ESSS2001 indexes; no q=5 value"},
+    {"query": "Eisfeld Storme Szonyi Sziklai blocking sets generalized quadrangles", "outcome": "ESSS2001 abstract; Cimrakova-Fack"},
+    {"query": "\"blocking number\" generalized quadrangle tau minimum blocking set", "outcome": "nothing on tau(W(3,5))"},
+    {"query": "\"blocking number\" \"W(3,q)\" symplectic quadrangle cover lines minimum", "outcome": "nothing"},
+    {"query": "\"minimum cover\" \"Q(4,5)\" lines cover all points generalized quadrangle", "outcome": "nothing"},
+    {"query": "\"partial ovoid\" W(3,q) maximum size upper bound q^2-q+1", "outcome": "arXiv:2203.04553 (Q3 primary quoting source)"},
+    {"query": "De Beule Klein Metsch Storme \"Partial ovoids and partial spreads\" symplectic orthogonal polar spaces", "outcome": "DKMS author PDF"},
+    {"query": "maximum partial ovoid generalized quadrangle W(3,5) GQ(5,5)", "outcome": "nothing specific"},
+    {"query": "\"partial ovoid\" \"W(3,5)\" size largest known", "outcome": "nothing specific (Q(4,5) material only)"},
+    {"query": "\"blocking set\" \"W(3,5)\" symplectic quadrangle", "outcome": "nothing specific"},
+    {"query": "Cimrakova Fack \"Searching for maximal partial ovoids and spreads in generalized quadrangles\" W(3,5)", "outcome": "paper located, PDF behind iframe; not used"},
+    {"query": "Cossidente Culbert Ebert Marino \"On m-ovoids of W_3(q)\" pdf", "outcome": "abstract only; body inaccessible"},
+    {"query": "Ceria De Beule Pavese Smaldore \"On large partial ovoids\" journal published 2023", "outcome": "J. Combin. Des. 31(1) 5-22 confirmed"}
+  ],
+  "access_failures": [
+    "sciencedirect.com: HTTP 403 / CAPTCHA",
+    "dl.acm.org, link.springer.com (direct), zbmath.org, ouci.dntb.gov.ua, academia.edu, researchgate.net, scispace.com: 403 / Cloudflare / cross-origin redirect",
+    "api.semanticscholar.org: intermittent HTTP 429",
+    "doi.org via reader proxy: blocked (AbuseAlleviationError)",
+    "web_fetch on application/pdf: unsupported content type (used r.jina.ai text extraction instead)"
+  ],
+  "caveats": [
+    "not-found is a statement about my searches, not a proof of absence from the literature",
+    "BLP was read in its author-hosted revised preprint; theorem numbering is expected to match the Combinatorica version but this was not verified against the journal PDF",
+    "ESSS2001 full text is unread: the theorem's exact hypotheses (restrictions on q, and whether an upper-bound construction for q odd is given) could not be checked",
+    "Tallini 1988/89 and Tallini 1991, Klein-Metsch 2005, Cimrakova-De Winter-Fack-Storme 2007 are all unread; they appear only as quotations/citations inside sources that were read"
+  ]
+}
