@@ -1,0 +1,145 @@
+{
+ "all_pass": true,
+ "checks": [
+  {
+   "g": 2,
+   "id": "P0-3",
+   "name": "GF(2^3) sanity (poly 0b1011, primitive g=2)",
+   "pass": true,
+   "poly": "0b1011"
+  },
+  {
+   "g": 2,
+   "id": "P0-4",
+   "name": "GF(2^4) sanity (poly 0b10011, primitive g=2)",
+   "pass": true,
+   "poly": "0b10011"
+  },
+  {
+   "g": 2,
+   "id": "P0-5",
+   "name": "GF(2^5) sanity (poly 0b100101, primitive g=2)",
+   "pass": true,
+   "poly": "0b100101"
+  },
+  {
+   "g": 2,
+   "id": "P0-6",
+   "name": "GF(2^6) sanity (poly 0b1000011, primitive g=2)",
+   "pass": true,
+   "poly": "0b1000011"
+  },
+  {
+   "id": "P1-3",
+   "n": 10,
+   "name": "hyperoval q=8 no-3-collinear",
+   "pass": true
+  },
+  {
+   "id": "P1-4",
+   "n": 18,
+   "name": "hyperoval q=16 no-3-collinear",
+   "pass": true
+  },
+  {
+   "id": "P1-5",
+   "n": 34,
+   "name": "hyperoval q=32 no-3-collinear",
+   "pass": true
+  },
+  {
+   "id": "P2-3",
+   "name": "Lemma N4: pencil nucleus map injective on 4-arc (q=8, 200 samples)",
+   "pass": true
+  },
+  {
+   "id": "P2-4",
+   "name": "Lemma N4: pencil nucleus map injective on 4-arc (q=16, 150 samples)",
+   "pass": true
+  },
+  {
+   "id": "P2-5",
+   "name": "Lemma N4: pencil nucleus map injective on 4-arc (q=32, 100 samples)",
+   "pass": true
+  },
+  {
+   "id": "P2-6",
+   "name": "Lemma N4: pencil nucleus map injective on 4-arc (q=64, 60 samples)",
+   "pass": true
+  },
+  {
+   "id": "P3-3",
+   "name": "conic 6-subset => all six pentagon points = nucleus (q=8, 60 cases)",
+   "pass": true,
+   "positive_cases": 60
+  },
+  {
+   "id": "P3-4",
+   "name": "conic 6-subset => all six pentagon points = nucleus (q=16, 50 cases)",
+   "pass": true,
+   "positive_cases": 50
+  },
+  {
+   "id": "P3-5",
+   "name": "conic 6-subset => all six pentagon points = nucleus (q=32, 40 cases)",
+   "pass": true,
+   "positive_cases": 40
+  },
+  {
+   "id": "P3-6",
+   "name": "conic 6-subset => all six pentagon points = nucleus (q=64, 30 cases)",
+   "pass": true,
+   "positive_cases": 30
+  },
+  {
+   "id": "P4-4",
+   "name": "6-arc: any pentagon-point coincidence <=> on conic; else 6 distinct (q=16)",
+   "off_conic": 728,
+   "on_conic": 72,
+   "pass": true,
+   "samples": 800
+  },
+  {
+   "id": "P4-5",
+   "name": "6-arc: any pentagon-point coincidence <=> on conic; else 6 distinct (q=32)",
+   "off_conic": 391,
+   "on_conic": 9,
+   "pass": true,
+   "samples": 400
+  },
+  {
+   "id": "P4-6",
+   "name": "6-arc: any pentagon-point coincidence <=> on conic; else 6 distinct (q=64)",
+   "off_conic": 246,
+   "on_conic": 4,
+   "pass": true,
+   "samples": 250
+  },
+  {
+   "degenerate": 84,
+   "expected": 84,
+   "id": "P5-3",
+   "name": "exhaustive H q=8: degenerate count = C(q+1,6), degenerate pt=N, else 6 distinct",
+   "nondeg_allcollinear": 0,
+   "nondeg_distinct": 126,
+   "pass": true,
+   "subsets": 210
+  },
+  {
+   "degenerate": 12376,
+   "expected": 12376,
+   "id": "P5-4",
+   "name": "exhaustive H q=16: degenerate count = C(q+1,6), degenerate pt=N, else 6 distinct",
+   "nondeg_allcollinear": 0,
+   "nondeg_distinct": 6188,
+   "pass": true,
+   "subsets": 18564
+  },
+  {
+   "id": "P7-4",
+   "name": "q=4 exhaustive: all 168 6-arcs (hyperovals) have 6 distinct pentagon points, no 6-subset on a conic",
+   "pass": true,
+   "six_arcs": 168
+  }
+ ]
+}

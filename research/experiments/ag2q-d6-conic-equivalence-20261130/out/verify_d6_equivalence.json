@@ -1,0 +1,89 @@
+{
+ "all_pass": true,
+ "checks": [
+  {
+   "g": 2,
+   "id": "V1-3",
+   "name": "GF(2^3) sanity (poly 0b1101)",
+   "pass": true,
+   "poly": "0b1101"
+  },
+  {
+   "g": 2,
+   "id": "V1-4",
+   "name": "GF(2^4) sanity (poly 0b11001)",
+   "pass": true,
+   "poly": "0b11001"
+  },
+  {
+   "g": 2,
+   "id": "V1-5",
+   "name": "GF(2^5) sanity (poly 0b101001)",
+   "pass": true,
+   "poly": "0b101001"
+  },
+  {
+   "g": 2,
+   "id": "V1-6",
+   "name": "GF(2^6) sanity (poly 0b1100001)",
+   "pass": true,
+   "poly": "0b1100001"
+  },
+  {
+   "id": "V2-3",
+   "name": "Lemma N4: pencil (via line-pair basis) nucleus map injective (q=8)",
+   "pass": true
+  },
+  {
+   "id": "V2-4",
+   "name": "Lemma N4: pencil (via line-pair basis) nucleus map injective (q=16)",
+   "pass": true
+  },
+  {
+   "id": "V2-5",
+   "name": "Lemma N4: pencil (via line-pair basis) nucleus map injective (q=32)",
+   "pass": true
+  },
+  {
+   "id": "V3-3",
+   "name": "conic 6-subset => six pentagon points = nucleus (q=8)",
+   "pass": true
+  },
+  {
+   "id": "V3-4",
+   "name": "conic 6-subset => six pentagon points = nucleus (q=16)",
+   "pass": true
+  },
+  {
+   "id": "V3-5",
+   "name": "conic 6-subset => six pentagon points = nucleus (q=32)",
+   "pass": true
+  },
+  {
+   "id": "V4-4",
+   "name": "6-arc: any coincidence <=> on conic (q=16)",
+   "on_conic": 44,
+   "pass": true,
+   "samples": 400
+  },
+  {
+   "id": "V4-5",
+   "name": "6-arc: any coincidence <=> on conic (q=32)",
+   "on_conic": 6,
+   "pass": true,
+   "samples": 200
+  },
+  {
+   "degenerate": 84,
+   "id": "V5-8",
+   "name": "exhaustive H q=8: degenerate=84=C(9,6), deg pt=N, else distinct",
+   "pass": true
+  },
+  {
+   "id": "V6-4",
+   "name": "q=4 exhaustive: 168 6-arcs, six distinct pentagon points each",
+   "pass": true,
+   "six_arcs": 168
+  }
+ ]
+}
