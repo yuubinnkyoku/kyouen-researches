@@ -1,0 +1,76 @@
+{
+  "board": {
+    "name": "Kyouen 3x3 grid (rows and columns)",
+    "n_points": 9,
+    "points": "cells (r,c), r,c in {0,1,2}",
+    "geometry": "9 cells; lines are the 3 rows and the 3 columns",
+    "line_count": 6,
+    "line_size": 3,
+    "s": 1,
+    "safe_condition": "every line L satisfies |S intersect L| <= 1",
+    "move_rule": "add one point while remaining safe; normal play (last move wins)",
+    "line_masks": {
+      "row0": 7,
+      "row1": 56,
+      "row2": 448,
+      "col0": 73,
+      "col1": 146,
+      "col2": 292
+    }
+  },
+  "n_safe": 34,
+  "N_by_size": {
+    "0": 1,
+    "1": 9,
+    "2": 18,
+    "3": 6
+  },
+  "M_by_size_grundy": {
+    "0": {
+      "0": 0,
+      "1": 1
+    },
+    "1": {
+      "0": 9,
+      "1": 0
+    },
+    "2": {
+      "0": 0,
+      "1": 18
+    },
+    "3": {
+      "0": 6,
+      "1": 0
+    }
+  },
+  "maximal_by_size": {
+    "3": 6
+  },
+  "grundy_values": [
+    0,
+    1
+  ],
+  "max_grundy": 1,
+  "parity_class_by_size": {
+    "0": {
+      "all-even": 0,
+      "all-odd": 1,
+      "mixed": 0
+    },
+    "1": {
+      "all-even": 0,
+      "all-odd": 9,
+      "mixed": 0
+    },
+    "2": {
+      "all-even": 0,
+      "all-odd": 18,
+      "mixed": 0
+    },
+    "3": {
+      "all-even": 0,
+      "all-odd": 6,
+      "mixed": 0
+    }
+  }
+}

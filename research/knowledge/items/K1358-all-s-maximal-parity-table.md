@@ -21,6 +21,9 @@ relations:
   target: K1300
   note: s-パラメータ表
 artifacts:
+- path: research/experiments/gq22-spread-blocking-20261201/independent_meta/META.md
+  role: verifier
+  note: 63 レコードの独立メタ分析（パリティ判定の反例 0、幅と最大値の非相関）
 - path: research/experiments/design-kyouen-witt-20261125/output/grundy_w22_s5.txt
   role: data
   note: W_22 s=5（grundy_general.json には W 盤は含まれない）
@@ -69,3 +72,11 @@ evidence: 各盤のデータより極大サイズと Grundy 分布を整理。�
 - **混在盤は最大 2 以上**（定理の必要性）。上限は盤依存（2, 3, 4）。
 - 混在の「幅」（極大サイズの種類数）と最大 Grundy は単純比例しない
   （AG(2,4) s=3 は 8,9 で最大 2、AG(2,5) s=3 は 9,10,11 で最大 4）。
+- **2026-12-01 の独立メタ分析で 63 レコードに拡張**: 極大サイズ分布と Grundy 値集合の
+  両方が記録された 63 個の (盤, s) を再解析した結果、パリティ一様 42 件はすべて最大 1、
+  混在 21 件はすべて最大 2 以上で**反例 0**（`independent_meta/META.md`）。
+  一様側で極大サイズが 2 種類以上ある 10 件（PG(2,7) の 6/8、AG(2,4) の 4/6 など）も
+  すべて最大 1 で、判定は「サイズ一様」ではなく「パリティ一様」であることが確定した。
+  混在側の最大 Grundy は 2/3/4/5 で、最大値は AG(2,9) の円盤 s=3（5 種類の極大サイズ）。
+  極大サイズの種類数・幅と最大 Grundy の順位相関は ρ≈0.49 で、大きさは
+  ブロック構造で決まり幅では決まらない（M(8) と Sz(8) は同サイズ・同極大分布で最大 2 と 3）。

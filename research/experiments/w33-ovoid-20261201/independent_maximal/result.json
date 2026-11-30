@@ -1,0 +1,25 @@
+{
+  "board": {
+    "points": 40,
+    "lines": 40,
+    "points_per_line": 4,
+    "lines_per_point": 4,
+    "max_lines_through_point_pair": 1,
+    "collinear_partners_per_point": 12,
+    "noncollinear_partners_per_point": 27,
+    "alternating": true,
+    "bilinear": true,
+    "nondegenerate": true
+  },
+  "maximal_by_size": {
+    "4": 90,
+    "7": 2880
+  },
+  "total_maximal": 2970,
+  "max_size": 7,
+  "parities_present": [
+    0,
+    1
+  ],
+  "all_same_parity": false
+}

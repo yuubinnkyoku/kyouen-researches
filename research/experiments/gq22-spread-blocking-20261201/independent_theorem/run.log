@@ -1,0 +1,88 @@
+## Board
+
+```json
+{
+ "points": 15,
+ "lines": 15,
+ "points_per_line": [
+  3
+ ],
+ "lines_per_point": [
+  3
+ ],
+ "max_common_lines_through_point_pair": 1,
+ "distinct_blocks": 15,
+ "s": 2
+}
+```
+
+Safe sets: **7945** of 32768 subsets. Maximal safe sets: **91** with sizes {'6': 10, '8': 60, '9': 15, '10': 6}.
+
+## Per-size localised audit (L1 = the claim of step 4)
+
+| k | safe S | E(S) all even | E(S) all odd | E(S) mixed | L1 failures | L2 failures | L3 failures | mixed but G(S)<=1 | max-size reading failures |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 0 |
+| 1 | 15 | 0 | 0 | 15 | 0 | 0 | 0 | 15 | 0 |
+| 2 | 105 | 0 | 0 | 105 | 0 | 0 | 0 | 105 | 0 |
+| 3 | 440 | 0 | 0 | 440 | 0 | 0 | 0 | 440 | 0 |
+| 4 | 1185 | 60 | 0 | 1125 | 0 | 0 | 0 | 1125 | 150 |
+| 5 | 2058 | 492 | 0 | 1566 | 0 | 0 | 0 | 846 | 936 |
+| 6 | 2215 | 1015 | 180 | 1020 | 0 | 0 | 0 | 60 | 1020 |
+| 7 | 1380 | 840 | 300 | 240 | 0 | 0 | 0 | 0 | 240 |
+| 8 | 465 | 330 | 135 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 9 | 75 | 60 | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 10 | 6 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 12 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 13 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+## Grundy by size
+
+| k | G=0 | G=1 | G=2 | G=3 |
+|---:|---:|---:|---:|---:|
+| 0 | 1 | 0 | 0 | 0 |
+| 1 | 0 | 15 | 0 | 0 |
+| 2 | 105 | 0 | 0 | 0 |
+| 3 | 0 | 440 | 0 | 0 |
+| 4 | 1185 | 0 | 0 | 0 |
+| 5 | 0 | 1338 | 720 | 0 |
+| 6 | 1075 | 180 | 0 | 960 |
+| 7 | 300 | 840 | 240 | 0 |
+| 8 | 330 | 135 | 0 | 0 |
+| 9 | 15 | 60 | 0 | 0 |
+| 10 | 6 | 0 | 0 | 0 |
+
+## Uniform-parity S whose maximal extensions have differing sizes
+
+| E(S) | count |
+|---|---:|
+| {6,8} | 60 |
+| {6,8,10} | 60 |
+| {8,10} | 855 |
+
+## Totals
+
+{
+ "subsets": 32768,
+ "safe_sets": 7945,
+ "maximal_safe_sets": 91,
+ "uniform_parity_E": 3433,
+ "mixed_parity_E": 4512,
+ "failures_L1": 0,
+ "failures_L2": 0,
+ "failures_L3": 0,
+ "mixed_with_G_le_1": 2592,
+ "max_reading_failures": 2346
+}
+
+## Consistency check G(S) = 0 <=> losing (normal play)
+
+{
+ "safe_sets": 7945,
+ "grundy_zero": 3017,
+ "losing_or_win": 3017,
+ "mismatch_G0_vs_losing": 0
+}

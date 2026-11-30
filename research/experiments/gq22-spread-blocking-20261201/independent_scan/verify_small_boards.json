@@ -1,0 +1,868 @@
+{
+ "script": "research/experiments/gq22-spread-blocking-20261201/independent_scan/verify_small_boards.py",
+ "all_pass": true,
+ "results": [
+  {
+   "n_points": 1,
+   "n_forbidden_sets": 0,
+   "n_safe": 2,
+   "max_safe_size": 1,
+   "grundy_dist": {
+    "0": 1,
+    "1": 1
+   },
+   "max_grundy": 1,
+   "layer_max_grundy": {
+    "0": 1,
+    "1": 0
+   },
+   "root_grundy": 1,
+   "board": "1x1  q=4",
+   "family": "integer lattice w x m, q-point collinear/cocircular forbidden",
+   "w": 1,
+   "m": 1,
+   "q": 4,
+   "recorded_max": 1,
+   "recorded_safe": 2
+  },
+  {
+   "n_points": 4,
+   "n_forbidden_sets": 1,
+   "n_safe": 15,
+   "max_safe_size": 3,
+   "grundy_dist": {
+    "0": 8,
+    "1": 7
+   },
+   "max_grundy": 1,
+   "layer_max_grundy": {
+    "0": 1,
+    "1": 0,
+    "2": 1,
+    "3": 0
+   },
+   "root_grundy": 1,
+   "board": "2x2  q=4",
+   "family": "integer lattice w x m, q-point collinear/cocircular forbidden",
+   "w": 2,
+   "m": 2,
+   "q": 4,
+   "recorded_max": 1,
+   "recorded_safe": 15
+  },
+  {
+   "n_points": 6,
+   "n_forbidden_sets": 3,
+   "n_safe": 54,
+   "max_safe_size": 4,
+   "grundy_dist": {
+    "0": 28,
+    "1": 26
+   },
+   "max_grundy": 1,
+   "layer_max_grundy": {
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 0
+   },
+   "root_grundy": 0,
+   "board": "2x3  q=4",
+   "family": "integer lattice w x m, q-point collinear/cocircular forbidden",
+   "w": 2,
+   "m": 3,
+   "q": 4,
+   "recorded_max": 1,
+   "recorded_safe": 54
+  },
+  {
+   "n_points": 8,
+   "n_forbidden_sets": 10,
+   "n_safe": 169,
+   "max_safe_size": 5,
+   "grundy_dist": {
+    "0": 56,
+    "1": 81,
+    "2": 32
+   },
+   "max_grundy": 2,
+   "layer_max_grundy": {
+    "0": 1,
+    "1": 0,
+    "2": 1,
+    "3": 2,
+    "4": 1,
+    "5": 0
+   },
+   "root_grundy": 1,
+   "board": "2x4  q=4",
+   "family": "integer lattice w x m, q-point collinear/cocircular forbidden",
+   "w": 2,
+   "m": 4,
+   "q": 4,
+   "recorded_max": 2,
+   "recorded_safe": 169
+  },
+  {
+   "n_points": 10,
+   "n_forbidden_sets": 26,
+   "n_safe": 470,
+   "max_safe_size": 6,
+   "grundy_dist": {
+    "0": 171,
+    "1": 189,
+    "2": 58,
+    "3": 52
+   },
+   "max_grundy": 3,
+   "layer_max_grundy": {
+    "0": 1,
+    "1": 2,
+    "2": 1,
+    "3": 3,
+    "4": 2,
+    "5": 1,
+    "6": 0
+   },
+   "root_grundy": 1,
+   "board": "2x5  q=4",
+   "family": "integer lattice w x m, q-point collinear/cocircular forbidden",
+   "w": 2,
+   "m": 5,
+   "q": 4,
+   "recorded_max": 3,
+   "recorded_safe": 470
+  },
+  {
+   "n_points": 9,
+   "n_forbidden_sets": 14,
+   "n_safe": 298,
+   "max_safe_size": 5,
+   "grundy_dist": {
+    "0": 149,
+    "1": 149
+   },
+   "max_grundy": 1,
+   "layer_max_grundy": {
+    "0": 1,
+    "1": 0,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 0
+   },
+   "root_grundy": 1,
+   "board": "3x3  q=4",
+   "family": "integer lattice w x m, q-point collinear/cocircular forbidden",
+   "w": 3,
+   "m": 3,
+   "q": 4,
+   "recorded_max": 1,
+   "recorded_safe": 298
+  },
+  {
+   "n_points": 5,
+   "n_forbidden_sets": 5,
+   "n_safe": 26,
+   "max_safe_size": 3,
+   "grundy_dist": {
+    "0": 15,
+    "1": 11
+   },
+   "max_grundy": 1,
+   "layer_max_grundy": {
+    "0": 1,
+    "1": 0,
+    "2": 1,
+    "3": 0
+   },
+   "root_grundy": 1,
+   "board": "1x5  q=4",
+   "family": "integer lattice w x m, q-point collinear/cocircular forbidden",
+   "w": 1,
+   "m": 5,
+   "q": 4,
+   "recorded_max": 1,
+   "recorded_safe": 26
+  },
+  {
+   "n_points": 12,
+   "n_forbidden_sets": 59,
+   "n_safe": 1167,
+   "max_safe_size": 6,
+   "grundy_dist": {
+    "0": 349,
+    "1": 386,
+    "2": 276,
+    "3": 156
+   },
+   "max_grundy": 3,
+   "layer_max_grundy": {
+    "0": 0,
+    "1": 3,
+    "2": 2,
+    "3": 3,
+    "4": 2,
+    "5": 1,
+    "6": 0
+   },
+   "root_grundy": 0,
+   "board": "2x6  q=4",
+   "family": "integer lattice w x m, q-point collinear/cocircular forbidden",
+   "w": 2,
+   "m": 6,
+   "q": 4,
+   "recorded_max": 3,
+   "recorded_safe": 1167
+  },
+  {
+   "n_points": 12,
+   "n_forbidden_sets": 57,
+   "n_safe": 1199,
+   "max_safe_size": 6,
+   "grundy_dist": {
+    "0": 367,
+    "1": 433,
+    "2": 271,
+    "3": 128
+   },
+   "max_grundy": 3,
+   "layer_max_grundy": {
+    "0": 2,
+    "1": 3,
+    "2": 2,
+    "3": 3,
+    "4": 2,
+    "5": 1,
+    "6": 0
+   },
+   "root_grundy": 2,
+   "board": "3x4  q=4",
+   "family": "integer lattice w x m, q-point collinear/cocircular forbidden",
+   "w": 3,
+   "m": 4,
+   "q": 4,
+   "recorded_max": 3,
+   "recorded_safe": 1199
+  },
+  {
+   "n_points": 12,
+   "n_forbidden_sets": 12,
+   "n_safe": 3308,
+   "max_safe_size": 10,
+   "grundy_dist": {
+    "0": 1062,
+    "1": 1062,
+    "2": 592,
+    "3": 592
+   },
+   "max_grundy": 3,
+   "layer_max_grundy": {
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "3": 3,
+    "4": 3,
+    "5": 3,
+    "6": 3,
+    "7": 3,
+    "8": 2,
+    "9": 1,
+    "10": 0
+   },
+   "root_grundy": 0,
+   "board": "3x4  q=5",
+   "family": "integer lattice w x m, q-point collinear/cocircular forbidden",
+   "w": 3,
+   "m": 4,
+   "q": 5,
+   "recorded_max": 3,
+   "recorded_safe": 3308
+  },
+  {
+   "n_points": 12,
+   "n_forbidden_sets": 2,
+   "n_safe": 3972,
+   "max_safe_size": 11,
+   "grundy_dist": {
+    "0": 1378,
+    "1": 1378,
+    "2": 608,
+    "3": 608
+   },
+   "max_grundy": 3,
+   "layer_max_grundy": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 3,
+    "5": 3,
+    "6": 3,
+    "7": 2,
+    "8": 3,
+    "9": 2,
+    "10": 1,
+    "11": 0
+   },
+   "root_grundy": 0,
+   "board": "3x4  q=6",
+   "family": "integer lattice w x m, q-point collinear/cocircular forbidden",
+   "w": 3,
+   "m": 4,
+   "q": 6,
+   "recorded_max": 3,
+   "recorded_safe": 3972
+  },
+  {
+   "n_points": 14,
+   "n_forbidden_sets": 117,
+   "n_safe": 2674,
+   "max_safe_size": 6,
+   "grundy_dist": {
+    "0": 1124,
+    "1": 1294,
+    "2": 224,
+    "3": 32
+   },
+   "max_grundy": 3,
+   "layer_max_grundy": {
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "3": 3,
+    "4": 2,
+    "5": 1,
+    "6": 0
+   },
+   "root_grundy": 0,
+   "board": "2x7  q=4",
+   "family": "integer lattice w x m, q-point collinear/cocircular forbidden",
+   "w": 2,
+   "m": 7,
+   "q": 4,
+   "recorded_max": 3,
+   "recorded_safe": 2674
+  },
+  {
+   "n_points": 15,
+   "n_forbidden_sets": 118,
+   "n_safe": 4672,
+   "max_safe_size": 7,
+   "grundy_dist": {
+    "0": 1475,
+    "1": 1663,
+    "2": 856,
+    "3": 640,
+    "4": 36,
+    "5": 2
+   },
+   "max_grundy": 5,
+   "layer_max_grundy": {
+    "0": 0,
+    "1": 1,
+    "2": 5,
+    "3": 4,
+    "4": 3,
+    "5": 2,
+    "6": 1,
+    "7": 0
+   },
+   "root_grundy": 0,
+   "board": "3x5  q=4",
+   "family": "integer lattice w x m, q-point collinear/cocircular forbidden",
+   "w": 3,
+   "m": 5,
+   "q": 4,
+   "recorded_max": 5,
+   "recorded_safe": 4672
+  },
+  {
+   "n_points": 15,
+   "n_forbidden_sets": 27,
+   "n_safe": 21125,
+   "max_safe_size": 11,
+   "grundy_dist": {
+    "0": 6749,
+    "1": 6654,
+    "2": 3207,
+    "3": 3401,
+    "4": 580,
+    "5": 478,
+    "6": 44,
+    "7": 12
+   },
+   "max_grundy": 7,
+   "layer_max_grundy": {
+    "0": 0,
+    "1": 2,
+    "2": 7,
+    "3": 6,
+    "4": 7,
+    "5": 6,
+    "6": 5,
+    "7": 4,
+    "8": 3,
+    "9": 2,
+    "10": 1,
+    "11": 0
+   },
+   "root_grundy": 0,
+   "board": "3x5  q=5",
+   "family": "integer lattice w x m, q-point collinear/cocircular forbidden",
+   "w": 3,
+   "m": 5,
+   "q": 5,
+   "recorded_max": 7,
+   "recorded_safe": 21125
+  },
+  {
+   "n_points": 15,
+   "n_forbidden_sets": 4,
+   "n_safe": 30866,
+   "max_safe_size": 13,
+   "grundy_dist": {
+    "0": 9749,
+    "1": 9749,
+    "2": 5412,
+    "3": 5412,
+    "4": 272,
+    "5": 272
+   },
+   "max_grundy": 5,
+   "layer_max_grundy": {
+    "0": 1,
+    "1": 2,
+    "2": 3,
+    "3": 3,
+    "4": 5,
+    "5": 5,
+    "6": 5,
+    "7": 4,
+    "8": 3,
+    "9": 3,
+    "10": 3,
+    "11": 2,
+    "12": 1,
+    "13": 0
+   },
+   "root_grundy": 1,
+   "board": "3x5  q=6",
+   "family": "integer lattice w x m, q-point collinear/cocircular forbidden",
+   "w": 3,
+   "m": 5,
+   "q": 6,
+   "recorded_max": 5,
+   "recorded_safe": 30866
+  },
+  {
+   "n_points": 18,
+   "n_forbidden_sets": 212,
+   "n_safe": 16992,
+   "max_safe_size": 8,
+   "grundy_dist": {
+    "0": 4747,
+    "1": 5439,
+    "2": 3020,
+    "3": 2822,
+    "4": 744,
+    "5": 216,
+    "6": 4
+   },
+   "max_grundy": 6,
+   "layer_max_grundy": {
+    "0": 1,
+    "1": 2,
+    "2": 6,
+    "3": 5,
+    "4": 4,
+    "5": 3,
+    "6": 2,
+    "7": 1,
+    "8": 0
+   },
+   "root_grundy": 1,
+   "board": "3x6  q=4",
+   "family": "integer lattice w x m, q-point collinear/cocircular forbidden",
+   "w": 3,
+   "m": 6,
+   "q": 4,
+   "recorded_max": 6,
+   "recorded_safe": 16992
+  },
+  {
+   "n_points": 18,
+   "n_forbidden_sets": 54,
+   "n_safe": 126508,
+   "max_safe_size": 12,
+   "grundy_dist": {
+    "0": 32580,
+    "1": 32528,
+    "2": 24232,
+    "3": 24508,
+    "4": 5560,
+    "5": 5616,
+    "6": 1192,
+    "7": 260,
+    "8": 32
+   },
+   "max_grundy": 8,
+   "layer_max_grundy": {
+    "0": 0,
+    "1": 4,
+    "2": 7,
+    "3": 8,
+    "4": 8,
+    "5": 7,
+    "6": 6,
+    "7": 5,
+    "8": 4,
+    "9": 3,
+    "10": 2,
+    "11": 1,
+    "12": 0
+   },
+   "root_grundy": 0,
+   "board": "3x6  q=5",
+   "family": "integer lattice w x m, q-point collinear/cocircular forbidden",
+   "w": 3,
+   "m": 6,
+   "q": 5,
+   "recorded_max": 8,
+   "recorded_safe": 126508
+  },
+  {
+   "n_points": 18,
+   "n_forbidden_sets": 9,
+   "n_safe": 231312,
+   "max_safe_size": 15,
+   "grundy_dist": {
+    "0": 65130,
+    "1": 65362,
+    "2": 39948,
+    "3": 38896,
+    "4": 10374,
+    "5": 9868,
+    "6": 1382,
+    "7": 332,
+    "8": 20
+   },
+   "max_grundy": 8,
+   "layer_max_grundy": {
+    "0": 1,
+    "1": 0,
+    "2": 8,
+    "3": 8,
+    "4": 8,
+    "5": 7,
+    "6": 7,
+    "7": 7,
+    "8": 7,
+    "9": 6,
+    "10": 5,
+    "11": 4,
+    "12": 3,
+    "13": 2,
+    "14": 1,
+    "15": 0
+   },
+   "root_grundy": 1,
+   "board": "3x6  q=6",
+   "family": "integer lattice w x m, q-point collinear/cocircular forbidden",
+   "w": 3,
+   "m": 6,
+   "q": 6,
+   "recorded_max": 8,
+   "recorded_safe": 231312
+  },
+  {
+   "n_points": 9,
+   "n_forbidden_sets": 18,
+   "n_safe": 34,
+   "max_safe_size": 3,
+   "grundy_dist": {
+    "0": 15,
+    "1": 19
+   },
+   "max_grundy": 1,
+   "layer_max_grundy": {
+    "0": 1,
+    "1": 0,
+    "2": 1,
+    "3": 0
+   },
+   "root_grundy": 1,
+   "board": "3x3 rook (rows+columns) s=1",
+   "family": "linear space",
+   "recorded_max": 1,
+   "recorded_safe": 34
+  },
+  {
+   "n_points": 9,
+   "n_forbidden_sets": 6,
+   "n_safe": 265,
+   "max_safe_size": 6,
+   "grundy_dist": {
+    "0": 85,
+    "1": 90,
+    "2": 54,
+    "3": 36
+   },
+   "max_grundy": 3,
+   "layer_max_grundy": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 2,
+    "5": 1,
+    "6": 0
+   },
+   "root_grundy": 0,
+   "board": "3x3 rook (rows+columns) s=2",
+   "family": "linear space",
+   "recorded_max": 3,
+   "recorded_safe": 265
+  },
+  {
+   "n_points": 7,
+   "n_forbidden_sets": 21,
+   "n_safe": 8,
+   "max_safe_size": 1,
+   "grundy_dist": {
+    "0": 7,
+    "1": 1
+   },
+   "max_grundy": 1,
+   "layer_max_grundy": {
+    "0": 1,
+    "1": 0
+   },
+   "root_grundy": 1,
+   "board": "PG(2,2) s=1",
+   "family": "linear space",
+   "recorded_max": 1,
+   "recorded_safe": 8
+  },
+  {
+   "n_points": 7,
+   "n_forbidden_sets": 7,
+   "n_safe": 64,
+   "max_safe_size": 4,
+   "grundy_dist": {
+    "0": 29,
+    "1": 35
+   },
+   "max_grundy": 1,
+   "layer_max_grundy": {
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 0
+   },
+   "root_grundy": 0,
+   "board": "PG(2,2) s=2",
+   "family": "linear space",
+   "recorded_max": 1,
+   "recorded_safe": 64
+  },
+  {
+   "n_points": 9,
+   "n_forbidden_sets": 36,
+   "n_safe": 10,
+   "max_safe_size": 1,
+   "grundy_dist": {
+    "0": 9,
+    "1": 1
+   },
+   "max_grundy": 1,
+   "layer_max_grundy": {
+    "0": 1,
+    "1": 0
+   },
+   "root_grundy": 1,
+   "board": "AG(2,3) s=1",
+   "family": "linear space",
+   "recorded_max": 1,
+   "recorded_safe": 10,
+   "n_blocks": 12
+  },
+  {
+   "n_points": 9,
+   "n_forbidden_sets": 12,
+   "n_safe": 172,
+   "max_safe_size": 4,
+   "grundy_dist": {
+    "0": 91,
+    "1": 81
+   },
+   "max_grundy": 1,
+   "layer_max_grundy": {
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 0
+   },
+   "root_grundy": 0,
+   "board": "AG(2,3) s=2",
+   "family": "linear space",
+   "recorded_max": 1,
+   "recorded_safe": 172,
+   "n_blocks": 12
+  },
+  {
+   "n_points": 13,
+   "n_forbidden_sets": 52,
+   "n_safe": 560,
+   "max_safe_size": 4,
+   "grundy_dist": {
+    "0": 313,
+    "1": 247
+   },
+   "max_grundy": 1,
+   "layer_max_grundy": {
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 0
+   },
+   "root_grundy": 0,
+   "board": "PG(2,3) s=2",
+   "family": "linear space",
+   "recorded_max": 1,
+   "recorded_safe": 560,
+   "n_blocks": 13
+  },
+  {
+   "n_points": 13,
+   "n_forbidden_sets": 13,
+   "n_safe": 4330,
+   "max_safe_size": 9,
+   "grundy_dist": {
+    "0": 2184,
+    "1": 2146
+   },
+   "max_grundy": 1,
+   "layer_max_grundy": {
+    "0": 1,
+    "1": 0,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 0,
+    "6": 1,
+    "7": 0,
+    "8": 1,
+    "9": 0
+   },
+   "root_grundy": 1,
+   "board": "PG(2,3) s=3",
+   "family": "linear space",
+   "recorded_max": 1,
+   "recorded_safe": 4330,
+   "n_blocks": 13
+  },
+  {
+   "n_points": 15,
+   "n_forbidden_sets": 45,
+   "n_safe": 192,
+   "max_safe_size": 5,
+   "grundy_dist": {
+    "0": 101,
+    "1": 91
+   },
+   "max_grundy": 1,
+   "layer_max_grundy": {
+    "0": 1,
+    "1": 0,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 0
+   },
+   "root_grundy": 1,
+   "board": "doily GQ(2,2) s=1",
+   "family": "linear space",
+   "recorded_max": 1,
+   "recorded_safe": 192,
+   "n_blocks": 15
+  },
+  {
+   "n_points": 15,
+   "n_forbidden_sets": 15,
+   "n_safe": 7945,
+   "max_safe_size": 10,
+   "grundy_dist": {
+    "0": 3017,
+    "1": 3008,
+    "2": 960,
+    "3": 960
+   },
+   "max_grundy": 3,
+   "layer_max_grundy": {
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 2,
+    "6": 3,
+    "7": 2,
+    "8": 1,
+    "9": 1,
+    "10": 0
+   },
+   "root_grundy": 0,
+   "board": "doily GQ(2,2) s=2",
+   "family": "linear space",
+   "recorded_max": 3,
+   "recorded_safe": 7945,
+   "n_blocks": 15
+  },
+  {
+   "n_points": 8,
+   "n_forbidden_sets": 14,
+   "n_safe": 149,
+   "max_safe_size": 4,
+   "grundy_dist": {
+    "0": 85,
+    "1": 64
+   },
+   "max_grundy": 1,
+   "layer_max_grundy": {
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 0
+   },
+   "root_grundy": 0,
+   "board": "AG(3,2)/S(3,4,8) s=3",
+   "family": "design",
+   "recorded_max": 1,
+   "recorded_safe": 149,
+   "n_blocks": 42
+  }
+ ],
+ "answers": {
+  "ge2": {
+   "board": "2x4  q=4",
+   "n_points": 8,
+   "max_grundy": 2
+  },
+  "ge3": {
+   "board": "3x3 rook (rows+columns) s=2",
+   "n_points": 9,
+   "max_grundy": 3
+  },
+  "ge4": {
+   "board": "3x5  q=5",
+   "n_points": 15,
+   "max_grundy": 7
+  }
+ }
+}

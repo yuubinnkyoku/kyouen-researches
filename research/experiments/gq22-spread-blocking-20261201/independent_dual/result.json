@@ -1,0 +1,703 @@
+{
+  "experiment": "gq22-spread-blocking-20261201/independent_dual",
+  "description": "Self-duality test of the Kyouen safety game on the doily GQ(2,2). Primal points are 2-subsets of {1..6}; primal lines are partitions into three pairs. Dual points are the 15 lines; dual blocks are the 15 pencils. Safety parameter s in {1,2}.",
+  "geometry": {
+    "n_points": 15,
+    "n_blocks": 15,
+    "block_sizes": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "point_degrees": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "collinear_pairs": 45,
+    "checks": {
+      "15_points": true,
+      "15_blocks": true,
+      "all_blocks_size_3": true,
+      "each_point_on_3_blocks": true,
+      "any_two_points_on_at_most_one_block": true,
+      "any_two_lines_meet_in_at_most_one_point": true
+    }
+  },
+  "duality": {
+    "found": true,
+    "method": "backtracking graph isomorphism on collinearity graphs, then direct incidence verification",
+    "search_nodes": 16,
+    "search_seconds": 0.001588,
+    "polarity_order_2": true,
+    "mapping": [
+      {
+        "primal_point_index": 0,
+        "primal_point": "1-2",
+        "dual_point_index": 0,
+        "dual_point_as_primal_line": "12|34|56"
+      },
+      {
+        "primal_point_index": 1,
+        "primal_point": "1-3",
+        "dual_point_index": 5,
+        "dual_point_as_primal_line": "13|26|45"
+      },
+      {
+        "primal_point_index": 2,
+        "primal_point": "1-4",
+        "dual_point_index": 7,
+        "dual_point_as_primal_line": "14|25|36"
+      },
+      {
+        "primal_point_index": 3,
+        "primal_point": "1-5",
+        "dual_point_index": 9,
+        "dual_point_as_primal_line": "15|23|46"
+      },
+      {
+        "primal_point_index": 4,
+        "primal_point": "1-6",
+        "dual_point_index": 13,
+        "dual_point_as_primal_line": "16|24|35"
+      },
+      {
+        "primal_point_index": 5,
+        "primal_point": "2-3",
+        "dual_point_index": 10,
+        "dual_point_as_primal_line": "15|24|36"
+      },
+      {
+        "primal_point_index": 6,
+        "primal_point": "2-4",
+        "dual_point_index": 12,
+        "dual_point_as_primal_line": "16|23|45"
+      },
+      {
+        "primal_point_index": 7,
+        "primal_point": "2-5",
+        "dual_point_index": 8,
+        "dual_point_as_primal_line": "14|26|35"
+      },
+      {
+        "primal_point_index": 8,
+        "primal_point": "2-6",
+        "dual_point_index": 4,
+        "dual_point_as_primal_line": "13|25|46"
+      },
+      {
+        "primal_point_index": 9,
+        "primal_point": "3-4",
+        "dual_point_index": 1,
+        "dual_point_as_primal_line": "12|35|46"
+      },
+      {
+        "primal_point_index": 10,
+        "primal_point": "3-5",
+        "dual_point_index": 14,
+        "dual_point_as_primal_line": "16|25|34"
+      },
+      {
+        "primal_point_index": 11,
+        "primal_point": "3-6",
+        "dual_point_index": 6,
+        "dual_point_as_primal_line": "14|23|56"
+      },
+      {
+        "primal_point_index": 12,
+        "primal_point": "4-5",
+        "dual_point_index": 3,
+        "dual_point_as_primal_line": "13|24|56"
+      },
+      {
+        "primal_point_index": 13,
+        "primal_point": "4-6",
+        "dual_point_index": 11,
+        "dual_point_as_primal_line": "15|26|34"
+      },
+      {
+        "primal_point_index": 14,
+        "primal_point": "5-6",
+        "dual_point_index": 2,
+        "dual_point_as_primal_line": "12|36|45"
+      }
+    ],
+    "line_to_block_point": {
+      "12|34|56": "1-2",
+      "12|35|46": "3-4",
+      "12|36|45": "5-6",
+      "13|24|56": "4-5",
+      "13|25|46": "2-6",
+      "13|26|45": "1-3",
+      "14|23|56": "3-6",
+      "14|25|36": "1-4",
+      "14|26|35": "2-5",
+      "15|23|46": "1-5",
+      "15|24|36": "2-3",
+      "15|26|34": "4-6",
+      "16|23|45": "2-4",
+      "16|24|35": "1-6",
+      "16|25|34": "3-5"
+    },
+    "checks": {
+      "bijection": true,
+      "adjacency_preserved": true,
+      "lines_map_onto_blocks": true,
+      "incidence_preserved": true,
+      "polarity_order_2": true
+    }
+  },
+  "s1": {
+    "primal": {
+      "s": 1,
+      "n_points": 15,
+      "n_blocks": 15,
+      "N": [
+        1,
+        15,
+        60,
+        80,
+        30,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "M": [
+        [
+          0,
+          1
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          60
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          0,
+          30
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "max_safe_size": 5,
+      "max_grundy": 1,
+      "total_positions": 192,
+      "grundy_distribution": {
+        "0": 101,
+        "1": 91
+      },
+      "inclusion_maximal_by_size": {
+        "3": 20,
+        "5": 6
+      },
+      "maximal_safe_size_distribution": {
+        "3": 20,
+        "5": 6
+      },
+      "inclusion_maximal_total": 26,
+      "number_of_maximum_size_safe_sets": 6,
+      "elapsed_seconds": 0.019126
+    },
+    "dual": {
+      "s": 1,
+      "n_points": 15,
+      "n_blocks": 15,
+      "N": [
+        1,
+        15,
+        60,
+        80,
+        30,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "M": [
+        [
+          0,
+          1
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          60
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          0,
+          30
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "max_safe_size": 5,
+      "max_grundy": 1,
+      "total_positions": 192,
+      "grundy_distribution": {
+        "0": 101,
+        "1": 91
+      },
+      "inclusion_maximal_by_size": {
+        "3": 20,
+        "5": 6
+      },
+      "maximal_safe_size_distribution": {
+        "3": 20,
+        "5": 6
+      },
+      "inclusion_maximal_total": 26,
+      "number_of_maximum_size_safe_sets": 6,
+      "elapsed_seconds": 0.020307
+    },
+    "identical": true,
+    "comparison": {
+      "N_identical": true,
+      "M_identical": true,
+      "max_safe_size_identical": true,
+      "max_grundy_identical": true,
+      "total_positions_identical": true,
+      "grundy_distribution_identical": true,
+      "inclusion_maximal_by_size_identical": true
+    }
+  },
+  "s2": {
+    "primal": {
+      "s": 2,
+      "n_points": 15,
+      "n_blocks": 15,
+      "N": [
+        1,
+        15,
+        105,
+        440,
+        1185,
+        2058,
+        2215,
+        1380,
+        465,
+        75,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "M": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          105,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          440,
+          0,
+          0
+        ],
+        [
+          1185,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1338,
+          720,
+          0
+        ],
+        [
+          1075,
+          180,
+          0,
+          960
+        ],
+        [
+          300,
+          840,
+          240,
+          0
+        ],
+        [
+          330,
+          135,
+          0,
+          0
+        ],
+        [
+          15,
+          60,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "max_safe_size": 10,
+      "max_grundy": 3,
+      "total_positions": 7945,
+      "grundy_distribution": {
+        "0": 3017,
+        "1": 3008,
+        "2": 960,
+        "3": 960
+      },
+      "inclusion_maximal_by_size": {
+        "6": 10,
+        "8": 60,
+        "9": 15,
+        "10": 6
+      },
+      "maximal_safe_size_distribution": {
+        "6": 10,
+        "8": 60,
+        "9": 15,
+        "10": 6
+      },
+      "inclusion_maximal_total": 91,
+      "number_of_maximum_size_safe_sets": 6,
+      "elapsed_seconds": 0.082097
+    },
+    "dual": {
+      "s": 2,
+      "n_points": 15,
+      "n_blocks": 15,
+      "N": [
+        1,
+        15,
+        105,
+        440,
+        1185,
+        2058,
+        2215,
+        1380,
+        465,
+        75,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "M": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          105,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          440,
+          0,
+          0
+        ],
+        [
+          1185,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1338,
+          720,
+          0
+        ],
+        [
+          1075,
+          180,
+          0,
+          960
+        ],
+        [
+          300,
+          840,
+          240,
+          0
+        ],
+        [
+          330,
+          135,
+          0,
+          0
+        ],
+        [
+          15,
+          60,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "max_safe_size": 10,
+      "max_grundy": 3,
+      "total_positions": 7945,
+      "grundy_distribution": {
+        "0": 3017,
+        "1": 3008,
+        "2": 960,
+        "3": 960
+      },
+      "inclusion_maximal_by_size": {
+        "6": 10,
+        "8": 60,
+        "9": 15,
+        "10": 6
+      },
+      "maximal_safe_size_distribution": {
+        "6": 10,
+        "8": 60,
+        "9": 15,
+        "10": 6
+      },
+      "inclusion_maximal_total": 91,
+      "number_of_maximum_size_safe_sets": 6,
+      "elapsed_seconds": 0.080467
+    },
+    "identical": true,
+    "comparison": {
+      "N_identical": true,
+      "M_identical": true,
+      "max_safe_size_identical": true,
+      "max_grundy_identical": true,
+      "total_positions_identical": true,
+      "grundy_distribution_identical": true,
+      "inclusion_maximal_by_size_identical": true
+    }
+  },
+  "total_elapsed_seconds": 0.20697
+}

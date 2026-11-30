@@ -1,0 +1,434 @@
+{
+ "board": {
+  "points": 15,
+  "lines": 15,
+  "points_per_line": [
+   3
+  ],
+  "lines_per_point": [
+   3
+  ],
+  "max_common_lines_through_point_pair": 1,
+  "distinct_blocks": 15,
+  "s": 2
+ },
+ "totals": {
+  "subsets": 32768,
+  "safe_sets": 7945,
+  "maximal_safe_sets": 91,
+  "uniform_parity_E": 3433,
+  "mixed_parity_E": 4512,
+  "failures_L1": 0,
+  "failures_L2": 0,
+  "failures_L3": 0,
+  "mixed_with_G_le_1": 2592,
+  "max_reading_failures": 2346
+ },
+ "maximal_sizes": {
+  "6": 10,
+  "8": 60,
+  "9": 15,
+  "10": 6
+ },
+ "maximal_parity_classes": [
+  0,
+  1
+ ],
+ "grundy_values": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "grundy_by_size": {
+  "0": {
+   "0": 1
+  },
+  "1": {
+   "1": 15
+  },
+  "2": {
+   "0": 105
+  },
+  "3": {
+   "1": 440
+  },
+  "4": {
+   "0": 1185
+  },
+  "5": {
+   "1": 1338,
+   "2": 720
+  },
+  "6": {
+   "0": 1075,
+   "1": 180,
+   "3": 960
+  },
+  "7": {
+   "0": 300,
+   "1": 840,
+   "2": 240
+  },
+  "8": {
+   "0": 330,
+   "1": 135
+  },
+  "9": {
+   "0": 15,
+   "1": 60
+  },
+  "10": {
+   "0": 6
+  }
+ },
+ "per_size": {
+  "0": {
+   "n_safe": 1,
+   "uniform_even": 0,
+   "uniform_odd": 0,
+   "mixed": 1,
+   "fail_L1": 0,
+   "fail_L2": 0,
+   "fail_L3": 0,
+   "L4_mixed_but_G_le_1": 1,
+   "max_reading_fail": 0
+  },
+  "1": {
+   "n_safe": 15,
+   "uniform_even": 0,
+   "uniform_odd": 0,
+   "mixed": 15,
+   "fail_L1": 0,
+   "fail_L2": 0,
+   "fail_L3": 0,
+   "L4_mixed_but_G_le_1": 15,
+   "max_reading_fail": 0
+  },
+  "2": {
+   "n_safe": 105,
+   "uniform_even": 0,
+   "uniform_odd": 0,
+   "mixed": 105,
+   "fail_L1": 0,
+   "fail_L2": 0,
+   "fail_L3": 0,
+   "L4_mixed_but_G_le_1": 105,
+   "max_reading_fail": 0
+  },
+  "3": {
+   "n_safe": 440,
+   "uniform_even": 0,
+   "uniform_odd": 0,
+   "mixed": 440,
+   "fail_L1": 0,
+   "fail_L2": 0,
+   "fail_L3": 0,
+   "L4_mixed_but_G_le_1": 440,
+   "max_reading_fail": 0
+  },
+  "4": {
+   "n_safe": 1185,
+   "uniform_even": 60,
+   "uniform_odd": 0,
+   "mixed": 1125,
+   "fail_L1": 0,
+   "fail_L2": 0,
+   "fail_L3": 0,
+   "L4_mixed_but_G_le_1": 1125,
+   "max_reading_fail": 150
+  },
+  "5": {
+   "n_safe": 2058,
+   "uniform_even": 492,
+   "uniform_odd": 0,
+   "mixed": 1566,
+   "fail_L1": 0,
+   "fail_L2": 0,
+   "fail_L3": 0,
+   "L4_mixed_but_G_le_1": 846,
+   "max_reading_fail": 936
+  },
+  "6": {
+   "n_safe": 2215,
+   "uniform_even": 1015,
+   "uniform_odd": 180,
+   "mixed": 1020,
+   "fail_L1": 0,
+   "fail_L2": 0,
+   "fail_L3": 0,
+   "L4_mixed_but_G_le_1": 60,
+   "max_reading_fail": 1020
+  },
+  "7": {
+   "n_safe": 1380,
+   "uniform_even": 840,
+   "uniform_odd": 300,
+   "mixed": 240,
+   "fail_L1": 0,
+   "fail_L2": 0,
+   "fail_L3": 0,
+   "L4_mixed_but_G_le_1": 0,
+   "max_reading_fail": 240
+  },
+  "8": {
+   "n_safe": 465,
+   "uniform_even": 330,
+   "uniform_odd": 135,
+   "mixed": 0,
+   "fail_L1": 0,
+   "fail_L2": 0,
+   "fail_L3": 0,
+   "L4_mixed_but_G_le_1": 0,
+   "max_reading_fail": 0
+  },
+  "9": {
+   "n_safe": 75,
+   "uniform_even": 60,
+   "uniform_odd": 15,
+   "mixed": 0,
+   "fail_L1": 0,
+   "fail_L2": 0,
+   "fail_L3": 0,
+   "L4_mixed_but_G_le_1": 0,
+   "max_reading_fail": 0
+  },
+  "10": {
+   "n_safe": 6,
+   "uniform_even": 6,
+   "uniform_odd": 0,
+   "mixed": 0,
+   "fail_L1": 0,
+   "fail_L2": 0,
+   "fail_L3": 0,
+   "L4_mixed_but_G_le_1": 0,
+   "max_reading_fail": 0
+  },
+  "11": {
+   "n_safe": 0,
+   "uniform_even": 0,
+   "uniform_odd": 0,
+   "mixed": 0,
+   "fail_L1": 0,
+   "fail_L2": 0,
+   "fail_L3": 0,
+   "L4_mixed_but_G_le_1": 0,
+   "max_reading_fail": 0
+  },
+  "12": {
+   "n_safe": 0,
+   "uniform_even": 0,
+   "uniform_odd": 0,
+   "mixed": 0,
+   "fail_L1": 0,
+   "fail_L2": 0,
+   "fail_L3": 0,
+   "L4_mixed_but_G_le_1": 0,
+   "max_reading_fail": 0
+  },
+  "13": {
+   "n_safe": 0,
+   "uniform_even": 0,
+   "uniform_odd": 0,
+   "mixed": 0,
+   "fail_L1": 0,
+   "fail_L2": 0,
+   "fail_L3": 0,
+   "L4_mixed_but_G_le_1": 0,
+   "max_reading_fail": 0
+  },
+  "14": {
+   "n_safe": 0,
+   "uniform_even": 0,
+   "uniform_odd": 0,
+   "mixed": 0,
+   "fail_L1": 0,
+   "fail_L2": 0,
+   "fail_L3": 0,
+   "L4_mixed_but_G_le_1": 0,
+   "max_reading_fail": 0
+  },
+  "15": {
+   "n_safe": 0,
+   "uniform_even": 0,
+   "uniform_odd": 0,
+   "mixed": 0,
+   "fail_L1": 0,
+   "fail_L2": 0,
+   "fail_L3": 0,
+   "L4_mixed_but_G_le_1": 0,
+   "max_reading_fail": 0
+  }
+ },
+ "consistency": {
+  "safe_sets": 7945,
+  "grundy_zero": 3017,
+  "losing_or_win": 3017,
+  "mismatch_G0_vs_losing": 0
+ },
+ "E_profile": {
+  "6": 10,
+  "8": 420,
+  "9": 630,
+  "10": 1398,
+  "6,8": 60,
+  "8,9": 1416,
+  "8,10": 855,
+  "9,10": 120,
+  "6,8,9": 90,
+  "6,8,10": 60,
+  "8,9,10": 2565,
+  "6,8,9,10": 321
+ },
+ "uniform_multiple_sizes": {
+  "8,10": 855,
+  "6,8,10": 60,
+  "6,8": 60
+ },
+ "examples": {
+  "fail_L1": [],
+  "fail_L2": [],
+  "fail_L3": [],
+  "mixed_but_G_le_1": [
+   {
+    "mask": 0,
+    "k": 0,
+    "E(S)": [
+     6,
+     8,
+     9,
+     10
+    ],
+    "G(S)": 0
+   },
+   {
+    "mask": 1,
+    "k": 1,
+    "E(S)": [
+     6,
+     8,
+     9,
+     10
+    ],
+    "G(S)": 1
+   },
+   {
+    "mask": 2,
+    "k": 1,
+    "E(S)": [
+     6,
+     8,
+     9,
+     10
+    ],
+    "G(S)": 1
+   },
+   {
+    "mask": 3,
+    "k": 2,
+    "E(S)": [
+     6,
+     8,
+     9,
+     10
+    ],
+    "G(S)": 0
+   },
+   {
+    "mask": 4,
+    "k": 1,
+    "E(S)": [
+     6,
+     8,
+     9,
+     10
+    ],
+    "G(S)": 1
+   },
+   {
+    "mask": 5,
+    "k": 2,
+    "E(S)": [
+     6,
+     8,
+     9,
+     10
+    ],
+    "G(S)": 0
+   },
+   {
+    "mask": 6,
+    "k": 2,
+    "E(S)": [
+     6,
+     8,
+     9,
+     10
+    ],
+    "G(S)": 0
+   },
+   {
+    "mask": 7,
+    "k": 3,
+    "E(S)": [
+     8,
+     9,
+     10
+    ],
+    "G(S)": 1
+   }
+  ],
+  "max_reading_failures": [
+   {
+    "mask": 31,
+    "k": 5,
+    "E(S)": [
+     8,
+     9
+    ],
+    "G(S)": 1,
+    "predicted": 0
+   },
+   {
+    "mask": 60,
+    "k": 4,
+    "E(S)": [
+     8,
+     9
+    ],
+    "G(S)": 0,
+    "predicted": 1
+   },
+   {
+    "mask": 61,
+    "k": 5,
+    "E(S)": [
+     8,
+     9
+    ],
+    "G(S)": 1,
+    "predicted": 0
+   },
+   {
+    "mask": 62,
+    "k": 5,
+    "E(S)": [
+     8,
+     9
+    ],
+    "G(S)": 1,
+    "predicted": 0
+   },
+   {
+    "mask": 63,
+    "k": 6,
+    "E(S)": [
+     8,
+     9
+    ],
+    "G(S)": 0,
+    "predicted": 1
+   }
+  ]
+ }
+}

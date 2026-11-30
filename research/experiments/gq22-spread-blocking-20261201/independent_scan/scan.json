@@ -1,0 +1,2980 @@
+{
+ "generated_by": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\gq22-spread-blocking-20261201\\independent_scan/build_scan.py",
+ "scope": "Finite point-line (Kyouen) boards recorded in this repository: integer lattices with q collinear/cocircular points forbidden, PG(2,q), AG(2,q), Witt/Steiner designs, inversive planes, GQ(2,2), and the 3x3 row+column board. Abstract hypergraph games are out of scope (see gaps).",
+ "parameter_convention": "s = the largest number of points a block may hold (safe iff |S cap L| <= s). For the integer lattices the repo's parameter is q, the forbidden number of collinear/cocircular points, and s = q - 1.",
+ "n_rows": 137,
+ "answers": {
+  "ge2": {
+   "threshold": 2,
+   "n_points": 8,
+   "boards": [
+    {
+     "board": "2x4 lattice, q=4",
+     "s": 3,
+     "max_grundy": 2,
+     "n_positions": 169,
+     "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+     "evidence_locator": "cases[w=2,m=4,q=4] (vertices, safe_sets, maximum_grundy)"
+    },
+    {
+     "board": "2x2x2 cube, 4 coplanar forbidden",
+     "s": 4,
+     "max_grundy": 2,
+     "n_positions": 159,
+     "evidence_path": "research/experiments/cube-coplanar-q4-20261024/results.json",
+     "evidence_locator": "layers.*.normal, maximum 2"
+    }
+   ]
+  },
+  "ge3": {
+   "threshold": 3,
+   "n_points": 9,
+   "boards": [
+    {
+     "board": "3x3 rook (rows+columns)",
+     "s": 2,
+     "max_grundy": 3,
+     "n_positions": 265,
+     "evidence_path": "research/experiments/gq22-spread-blocking-20261201/independent_grid33/result_s2.json",
+     "evidence_locator": "n_safe / max_grundy"
+    }
+   ]
+  },
+  "ge4": {
+   "threshold": 4,
+   "n_points": 15,
+   "boards": [
+    {
+     "board": "3x5 lattice, q=5",
+     "s": 4,
+     "max_grundy": 7,
+     "n_positions": 21125,
+     "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+     "evidence_locator": "cases[w=3,m=5,q=5] (vertices, safe_sets, maximum_grundy)"
+    },
+    {
+     "board": "3x5 lattice, q=4",
+     "s": 3,
+     "max_grundy": 5,
+     "n_positions": 4672,
+     "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+     "evidence_locator": "cases[w=3,m=5,q=4] (vertices, safe_sets, maximum_grundy)"
+    },
+    {
+     "board": "3x5 lattice, q=6",
+     "s": 5,
+     "max_grundy": 5,
+     "n_positions": 30866,
+     "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+     "evidence_locator": "cases[w=3,m=5,q=6] (vertices, safe_sets, maximum_grundy)"
+    }
+   ]
+  },
+  "ge5": {
+   "threshold": 5,
+   "n_points": 15,
+   "boards": [
+    {
+     "board": "3x5 lattice, q=5",
+     "s": 4,
+     "max_grundy": 7,
+     "n_positions": 21125,
+     "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+     "evidence_locator": "cases[w=3,m=5,q=5] (vertices, safe_sets, maximum_grundy)"
+    },
+    {
+     "board": "3x5 lattice, q=4",
+     "s": 3,
+     "max_grundy": 5,
+     "n_positions": 4672,
+     "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+     "evidence_locator": "cases[w=3,m=5,q=4] (vertices, safe_sets, maximum_grundy)"
+    },
+    {
+     "board": "3x5 lattice, q=6",
+     "s": 5,
+     "max_grundy": 5,
+     "n_positions": 30866,
+     "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+     "evidence_locator": "cases[w=3,m=5,q=6] (vertices, safe_sets, maximum_grundy)"
+    }
+   ]
+  },
+  "ge6": {
+   "threshold": 6,
+   "n_points": 15,
+   "boards": [
+    {
+     "board": "3x5 lattice, q=5",
+     "s": 4,
+     "max_grundy": 7,
+     "n_positions": 21125,
+     "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+     "evidence_locator": "cases[w=3,m=5,q=5] (vertices, safe_sets, maximum_grundy)"
+    }
+   ]
+  },
+  "ge7": {
+   "threshold": 7,
+   "n_points": 15,
+   "boards": [
+    {
+     "board": "3x5 lattice, q=5",
+     "s": 4,
+     "max_grundy": 7,
+     "n_positions": 21125,
+     "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+     "evidence_locator": "cases[w=3,m=5,q=5] (vertices, safe_sets, maximum_grundy)"
+    }
+   ]
+  },
+  "ge8": {
+   "threshold": 8,
+   "n_points": 18,
+   "boards": [
+    {
+     "board": "3x6 lattice, q=5",
+     "s": 4,
+     "max_grundy": 8,
+     "n_positions": 126508,
+     "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+     "evidence_locator": "cases[w=3,m=6,q=5] (vertices, safe_sets, maximum_grundy)"
+    },
+    {
+     "board": "3x6 lattice, q=6",
+     "s": 5,
+     "max_grundy": 8,
+     "n_positions": 231312,
+     "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+     "evidence_locator": "cases[w=3,m=6,q=6] (vertices, safe_sets, maximum_grundy)"
+    }
+   ]
+  },
+  "ge9": {
+   "threshold": 9,
+   "n_points": 49,
+   "boards": [
+    {
+     "board": "7x7 lattice, q=4",
+     "s": 3,
+     "max_grundy": 10,
+     "n_positions": 179810350,
+     "evidence_path": "research/knowledge/items/K0042-n7-grundy-saturation-layer.md",
+     "evidence_locator": "line 26: max-Grundy column [0,1,5,7,10,9,8,7,6,5,4,3,2,1,0]"
+    }
+   ]
+  },
+  "ge10": {
+   "threshold": 10,
+   "n_points": 49,
+   "boards": [
+    {
+     "board": "7x7 lattice, q=4",
+     "s": 3,
+     "max_grundy": 10,
+     "n_positions": 179810350,
+     "evidence_path": "research/knowledge/items/K0042-n7-grundy-saturation-layer.md",
+     "evidence_locator": "line 26: max-Grundy column [0,1,5,7,10,9,8,7,6,5,4,3,2,1,0]"
+    }
+   ]
+  },
+  "ge11": {
+   "threshold": 11,
+   "n_points": 64,
+   "boards": [
+    {
+     "board": "8x8 lattice, q=4",
+     "s": 3,
+     "max_grundy": 11,
+     "n_positions": 6700711937,
+     "evidence_path": "research/knowledge/items/K0183-saturation-missing-nimber-contiguity-open.md",
+     "evidence_locator": "line 78: M_8(k)=[0,3,4,6,11,10,...] (max 11 at k=4)"
+    }
+   ]
+  }
+ },
+ "rows": [
+  {
+   "board": "1x1 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 1,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 2,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=1,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "independent DP in this scan reproduces the recorded position count and maximum",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "1x1 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 1,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 2,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=1,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "1x1 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 1,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 2,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=1,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "1x2 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 2,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 4,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=2,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "1x2 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 2,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 4,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=2,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "1x2 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 2,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 4,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=2,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "2x1 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 2,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 4,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=1,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "2x1 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 2,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 4,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=1,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "2x1 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 2,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 4,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=1,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "1x3 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 3,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 8,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=3,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "1x3 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 3,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 8,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=3,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "1x3 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 3,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 8,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=3,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "3x1 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 3,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 8,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=3,m=1,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "3x1 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 3,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 8,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=3,m=1,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "3x1 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 3,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 8,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=3,m=1,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "AG(2,2)",
+   "family": "affine plane",
+   "n_points": 4,
+   "s": 2,
+   "n_blocks": 6,
+   "block_size": 2,
+   "n_forbidden": null,
+   "n_positions": 16,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/s-parameter-kyouen-20261125/output/grundy_general.json",
+   "evidence_locator": "game AG2(2)_s2",
+   "verification": "two implementations",
+   "note": ""
+  },
+  {
+   "board": "1x4 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 4,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 1,
+   "n_positions": 15,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=4,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "1x4 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 4,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 16,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=4,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "1x4 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 4,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 16,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=4,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "2x2 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 4,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 1,
+   "n_positions": 15,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=2,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "independent DP in this scan reproduces the recorded position count and maximum",
+   "note": ""
+  },
+  {
+   "board": "2x2 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 4,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 16,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=2,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "2x2 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 4,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 16,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=2,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "1x5 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 5,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 5,
+   "n_positions": 26,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=5,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "independent DP in this scan reproduces the recorded position count and maximum",
+   "note": ""
+  },
+  {
+   "board": "1x5 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 5,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 1,
+   "n_positions": 31,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=5,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "1x5 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 5,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 32,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=5,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "1x6 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 6,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 15,
+   "n_positions": 42,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=6,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "1x6 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 6,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 6,
+   "n_positions": 57,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=6,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "1x6 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 6,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 1,
+   "n_positions": 63,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=6,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "2x3 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 6,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 3,
+   "n_positions": 54,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=3,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "independent DP in this scan reproduces the recorded position count and maximum",
+   "note": ""
+  },
+  {
+   "board": "2x3 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 6,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 64,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=3,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "2x3 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 6,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 64,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=3,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "3x2 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 6,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 3,
+   "n_positions": 54,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=3,m=2,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "3x2 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 6,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 64,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=3,m=2,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "3x2 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 6,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 64,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=3,m=2,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "1x7 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 7,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 21,
+   "n_positions": 99,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=7,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "1x7 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 7,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 7,
+   "n_positions": 120,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=7,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "PG(2,2)",
+   "family": "projective plane",
+   "n_points": 7,
+   "s": 1,
+   "n_blocks": 7,
+   "block_size": 3,
+   "n_forbidden": null,
+   "n_positions": 8,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/gq22-spread-blocking-20261201/output/small_boards.json",
+   "evidence_locator": "key 'PG(2,2)|s=1'",
+   "verification": "independent DP (this scan reproduces 8)",
+   "note": ""
+  },
+  {
+   "board": "PG(2,2)",
+   "family": "projective plane",
+   "n_points": 7,
+   "s": 2,
+   "n_blocks": 7,
+   "block_size": 3,
+   "n_forbidden": null,
+   "n_positions": 64,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/s-parameter-kyouen-20261125/output/grundy_general.json",
+   "evidence_locator": "game PG2(2)_s2",
+   "verification": "two implementations (this scan reproduces 64)",
+   "note": ""
+  },
+  {
+   "board": "2x2x2 cube, 4 coplanar forbidden",
+   "family": "3D coplanar variant",
+   "n_points": 8,
+   "s": 4,
+   "n_blocks": 12,
+   "block_size": 4,
+   "n_forbidden": null,
+   "n_positions": 159,
+   "grundy_values": [
+    0,
+    1,
+    2
+   ],
+   "max_grundy": 2,
+   "evidence_path": "research/experiments/cube-coplanar-q4-20261024/results.json",
+   "evidence_locator": "layers.*.normal, maximum 2",
+   "verification": "full enumeration + independent C++ (K0526)",
+   "note": ""
+  },
+  {
+   "board": "AG(3,2) = S(3,4,8)",
+   "family": "Steiner 3-design",
+   "n_points": 8,
+   "s": 3,
+   "n_blocks": 14,
+   "block_size": 4,
+   "n_forbidden": null,
+   "n_positions": 149,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_ag32.txt",
+   "evidence_locator": "GRUNDY lines (line 10)",
+   "verification": "full DP (this scan reproduces 149)",
+   "note": ""
+  },
+  {
+   "board": "1x8 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 8,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 28,
+   "n_positions": 219,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=1,m=8,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "2x4 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 8,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 10,
+   "n_positions": 169,
+   "grundy_values": [
+    0,
+    1,
+    2
+   ],
+   "max_grundy": 2,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=4,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "independent DP in this scan reproduces the recorded position count and maximum",
+   "note": ""
+  },
+  {
+   "board": "2x4 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 8,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 256,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=4,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "2x4 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 8,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 256,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=4,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "AG(2,3) lines+circles",
+   "family": "AG(2,q) line+circle board",
+   "n_points": 9,
+   "s": 3,
+   "n_blocks": 30,
+   "block_size": null,
+   "n_forbidden": null,
+   "n_positions": 274,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/finite-field-kyouen-20261120/output/ag2_grundy.json",
+   "evidence_locator": "entry q=3 (points 9, blocks 30)",
+   "verification": "full enumeration + two geometry predicates",
+   "note": ""
+  },
+  {
+   "board": "AG(2,3)",
+   "family": "affine plane",
+   "n_points": 9,
+   "s": 1,
+   "n_blocks": 12,
+   "block_size": 3,
+   "n_forbidden": null,
+   "n_positions": 10,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/gq22-spread-blocking-20261201/output/small_boards.json",
+   "evidence_locator": "key 'AG(2,3)|s=1'",
+   "verification": "independent DP (this scan reproduces 10)",
+   "note": ""
+  },
+  {
+   "board": "AG(2,3)",
+   "family": "affine plane",
+   "n_points": 9,
+   "s": 2,
+   "n_blocks": 12,
+   "block_size": 3,
+   "n_forbidden": null,
+   "n_positions": 172,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/s-parameter-kyouen-20261125/output/grundy_general.json",
+   "evidence_locator": "game AG2(3)_s2",
+   "verification": "two implementations (this scan reproduces 172)",
+   "note": ""
+  },
+  {
+   "board": "AG(2,3)",
+   "family": "affine plane",
+   "n_points": 9,
+   "s": 3,
+   "n_blocks": 12,
+   "block_size": 3,
+   "n_forbidden": null,
+   "n_positions": 512,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/gq22-spread-blocking-20261201/independent_luniform/output/bruteforce_results.json",
+   "evidence_locator": "ag2q3_s3",
+   "verification": "independent brute force",
+   "note": "s >= block size: all subsets safe"
+  },
+  {
+   "board": "3x3 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 9,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 14,
+   "n_positions": 298,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=3,m=3,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "independent DP in this scan reproduces the recorded position count and maximum",
+   "note": ""
+  },
+  {
+   "board": "3x3 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 9,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 512,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=3,m=3,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "3x3 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 9,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 512,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=3,m=3,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "3x3 rook (rows+columns)",
+   "family": "partial linear space (6 lines)",
+   "n_points": 9,
+   "s": 1,
+   "n_blocks": 6,
+   "block_size": 3,
+   "n_forbidden": null,
+   "n_positions": 34,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/gq22-spread-blocking-20261201/independent_grid33/result_s1.json",
+   "evidence_locator": "n_safe / max_grundy",
+   "verification": "two implementations (small_boards.py, compute_grid33.py; this scan reproduces 34)",
+   "note": ""
+  },
+  {
+   "board": "3x3 rook (rows+columns)",
+   "family": "partial linear space (6 lines)",
+   "n_points": 9,
+   "s": 2,
+   "n_blocks": 6,
+   "block_size": 3,
+   "n_forbidden": null,
+   "n_positions": 265,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "max_grundy": 3,
+   "evidence_path": "research/experiments/gq22-spread-blocking-20261201/independent_grid33/result_s2.json",
+   "evidence_locator": "n_safe / max_grundy",
+   "verification": "two implementations (this scan reproduces 265)",
+   "note": ""
+  },
+  {
+   "board": "2x5 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 10,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 26,
+   "n_positions": 470,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "max_grundy": 3,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=5,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "independent DP in this scan reproduces the recorded position count and maximum",
+   "note": ""
+  },
+  {
+   "board": "2x5 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 10,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 2,
+   "n_positions": 961,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=5,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "2x5 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 10,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 0,
+   "n_positions": 1024,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=5,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": "no forbidden set: all subsets safe, parity game"
+  },
+  {
+   "board": "inversive plane M(3)",
+   "family": "inversive plane (circle game)",
+   "n_points": 10,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": null,
+   "n_positions": 428,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/finite-field-kyouen-20261120/output/grundy_q3.txt",
+   "evidence_locator": "GRUNDY lines (line 11)",
+   "verification": "full DP, q=3/5 cross-checked against published values (K1253)",
+   "note": ""
+  },
+  {
+   "board": "W_11 = S(4,5,11)",
+   "family": "Witt design",
+   "n_points": 11,
+   "s": 3,
+   "n_blocks": 66,
+   "block_size": 5,
+   "n_forbidden": null,
+   "n_positions": 232,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w11_s3.txt",
+   "evidence_locator": "GRUNDY lines (line 9)",
+   "verification": "full DP + independent recomputation (K1293)",
+   "note": ""
+  },
+  {
+   "board": "W_11 = S(4,5,11)",
+   "family": "Witt design",
+   "n_points": 11,
+   "s": 4,
+   "n_blocks": 66,
+   "block_size": 5,
+   "n_forbidden": null,
+   "n_positions": 1024,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w11_s4.txt",
+   "evidence_locator": "GRUNDY lines (line 12)",
+   "verification": "full DP",
+   "note": "no forbidden set is reachable from 4 points in a 4-design"
+  },
+  {
+   "board": "W_12 = S(5,6,12)",
+   "family": "Witt design",
+   "n_points": 12,
+   "s": 3,
+   "n_blocks": 132,
+   "block_size": 6,
+   "n_forbidden": null,
+   "n_positions": 299,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w12_s3.txt",
+   "evidence_locator": "GRUNDY lines (line 9)",
+   "verification": "full DP + independent recomputation (K1293)",
+   "note": ""
+  },
+  {
+   "board": "W_12 = S(5,6,12)",
+   "family": "Witt design",
+   "n_points": 12,
+   "s": 4,
+   "n_blocks": 132,
+   "block_size": 6,
+   "n_forbidden": null,
+   "n_positions": 794,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w12_s4.txt",
+   "evidence_locator": "GRUNDY lines (line 10)",
+   "verification": "full DP",
+   "note": ""
+  },
+  {
+   "board": "W_12 = S(5,6,12)",
+   "family": "Witt design",
+   "n_points": 12,
+   "s": 5,
+   "n_blocks": 132,
+   "block_size": 6,
+   "n_forbidden": null,
+   "n_positions": 2378,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w12_s5.txt",
+   "evidence_locator": "GRUNDY lines (line 12)",
+   "verification": "full DP",
+   "note": ""
+  },
+  {
+   "board": "2x6 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 12,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 59,
+   "n_positions": 1167,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "max_grundy": 3,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=6,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "independent DP in this scan reproduces the recorded position count and maximum",
+   "note": ""
+  },
+  {
+   "board": "2x6 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 12,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 12,
+   "n_positions": 3249,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=6,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "2x6 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 12,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 2,
+   "n_positions": 3969,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=6,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "3x4 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 12,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 57,
+   "n_positions": 1199,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "max_grundy": 3,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=3,m=4,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "independent DP in this scan reproduces the recorded position count and maximum",
+   "note": ""
+  },
+  {
+   "board": "3x4 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 12,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 12,
+   "n_positions": 3308,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "max_grundy": 3,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=3,m=4,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "independent DP in this scan reproduces the recorded position count and maximum",
+   "note": ""
+  },
+  {
+   "board": "3x4 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 12,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 2,
+   "n_positions": 3972,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "max_grundy": 3,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=3,m=4,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "independent DP in this scan reproduces the recorded position count and maximum",
+   "note": ""
+  },
+  {
+   "board": "PG(2,3)",
+   "family": "projective plane",
+   "n_points": 13,
+   "s": 2,
+   "n_blocks": 13,
+   "block_size": 4,
+   "n_forbidden": null,
+   "n_positions": 560,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/s-parameter-kyouen-20261125/output/grundy_general.json",
+   "evidence_locator": "game PG2(3)_s2",
+   "verification": "two implementations (this scan reproduces 560)",
+   "note": ""
+  },
+  {
+   "board": "PG(2,3)",
+   "family": "projective plane",
+   "n_points": 13,
+   "s": 3,
+   "n_blocks": 13,
+   "block_size": 4,
+   "n_forbidden": null,
+   "n_positions": 4330,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/knowledge/items/K1356-pg2q3-s3-complete-spectrum.md",
+   "evidence_locator": "line 34 evidence (4,330 positions, G0 2,184 / G1 2,146)",
+   "verification": "cone DP + frame double counting, checked by full 2^13 DP (this scan reproduces 4,330)",
+   "note": ""
+  },
+  {
+   "board": "PG(2,3)",
+   "family": "projective plane",
+   "n_points": 13,
+   "s": 4,
+   "n_blocks": 13,
+   "block_size": 4,
+   "n_forbidden": null,
+   "n_positions": 8192,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/gq22-spread-blocking-20261201/independent_luniform/output/bruteforce_results.json",
+   "evidence_locator": "pg2q3_s4",
+   "verification": "independent brute force",
+   "note": "s >= block size: all subsets safe"
+  },
+  {
+   "board": "2x7 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 14,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 117,
+   "n_positions": 2674,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "max_grundy": 3,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=7,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "independent DP in this scan reproduces the recorded position count and maximum",
+   "note": ""
+  },
+  {
+   "board": "2x7 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 14,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 42,
+   "n_positions": 9801,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=7,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "2x7 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 14,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 14,
+   "n_positions": 14400,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=7,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "doily = GQ(2,2)",
+   "family": "generalized quadrangle",
+   "n_points": 15,
+   "s": 1,
+   "n_blocks": 15,
+   "block_size": 3,
+   "n_forbidden": null,
+   "n_positions": 192,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/gq22-spread-blocking-20261201/output/doily_spectrum.json",
+   "evidence_locator": "s1.n_safe / s1.max_grundy",
+   "verification": "two independent implementations (doily_game.py, independent_s1; this scan reproduces 192)",
+   "note": ""
+  },
+  {
+   "board": "doily = GQ(2,2)",
+   "family": "generalized quadrangle",
+   "n_points": 15,
+   "s": 2,
+   "n_blocks": 15,
+   "block_size": 3,
+   "n_forbidden": null,
+   "n_positions": 7945,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "max_grundy": 3,
+   "evidence_path": "research/experiments/gq22-spread-blocking-20261201/output/doily_spectrum.json",
+   "evidence_locator": "s2.n_safe / s2.max_grundy",
+   "verification": "three independent implementations (doily_game.py, independent_s2, independent_dual; this scan reproduces 7,945)",
+   "note": ""
+  },
+  {
+   "board": "3x5 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 15,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 118,
+   "n_positions": 4672,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "max_grundy": 5,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=3,m=5,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "independent DP in this scan reproduces the recorded position count and maximum",
+   "note": ""
+  },
+  {
+   "board": "3x5 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 15,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 27,
+   "n_positions": 21125,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "max_grundy": 7,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=3,m=5,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "independent DP in this scan reproduces the recorded position count and maximum",
+   "note": ""
+  },
+  {
+   "board": "3x5 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 15,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 4,
+   "n_positions": 30866,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "max_grundy": 5,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=3,m=5,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "independent DP in this scan reproduces the recorded position count and maximum",
+   "note": ""
+  },
+  {
+   "board": "AG(4,2) = S(3,4,16)",
+   "family": "Steiner 3-design",
+   "n_points": 16,
+   "s": 3,
+   "n_blocks": 140,
+   "block_size": 4,
+   "n_forbidden": null,
+   "n_positions": 5513,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_ag42.txt",
+   "evidence_locator": "GRUNDY lines (line 12)",
+   "verification": "full DP + independent recomputation (K1293)",
+   "note": ""
+  },
+  {
+   "board": "AG(2,4)",
+   "family": "affine plane",
+   "n_points": 16,
+   "s": 2,
+   "n_blocks": 20,
+   "block_size": 5,
+   "n_forbidden": null,
+   "n_positions": 1793,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/s-parameter-kyouen-20261125/output/grundy_general.json",
+   "evidence_locator": "game AG2(4)_s2",
+   "verification": "two implementations",
+   "note": ""
+  },
+  {
+   "board": "AG(2,4)",
+   "family": "affine plane",
+   "n_points": 16,
+   "s": 3,
+   "n_blocks": 20,
+   "block_size": 5,
+   "n_forbidden": null,
+   "n_positions": 26073,
+   "grundy_values": [
+    0,
+    1,
+    2
+   ],
+   "max_grundy": 2,
+   "evidence_path": "research/experiments/s-parameter-kyouen-20261125/output/grundy_general.json",
+   "evidence_locator": "game AG2(4)_s3",
+   "verification": "two implementations",
+   "note": ""
+  },
+  {
+   "board": "2x8 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 16,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 212,
+   "n_positions": 5635,
+   "grundy_values": null,
+   "max_grundy": 2,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=8,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "2x8 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 16,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 112,
+   "n_positions": 26569,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=8,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "2x8 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 16,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 56,
+   "n_positions": 47961,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=8,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "4x4 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 16,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": null,
+   "n_positions": 5811,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "max_grundy": 5,
+   "evidence_path": "research/experiments/original-claims/output/ceil_n4.json",
+   "evidence_locator": "max_g (top-level), K_global 7",
+   "verification": "single full enumeration + independent reference implementation",
+   "note": "same board as the repo's n=4 standard board"
+  },
+  {
+   "board": "4x4 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 16,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 80,
+   "n_positions": 31298,
+   "grundy_values": null,
+   "max_grundy": 5,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=4,m=4,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "inversive plane M(4)",
+   "family": "inversive plane (circle game)",
+   "n_points": 17,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": null,
+   "n_positions": 4914,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/finite-field-kyouen-20261120/output/inv_grundy_q34.json",
+   "evidence_locator": "entry q=4 (points 17, safe_sets 4914, max_grundy 1)",
+   "verification": "full enumeration",
+   "note": ""
+  },
+  {
+   "board": "2x9 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 18,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 356,
+   "n_positions": 11130,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=9,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "2x9 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 18,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 252,
+   "n_positions": 65536,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=9,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "2x9 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 18,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 168,
+   "n_positions": 145924,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=2,m=9,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "single full enumeration (two geometry predicates agree)",
+   "note": ""
+  },
+  {
+   "board": "3x6 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 18,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 212,
+   "n_positions": 16992,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "max_grundy": 6,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=3,m=6,q=4] (vertices, safe_sets, maximum_grundy)",
+   "verification": "independent DP in this scan reproduces the recorded position count and maximum",
+   "note": ""
+  },
+  {
+   "board": "3x6 lattice, q=5",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 18,
+   "s": 4,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 54,
+   "n_positions": 126508,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "max_grundy": 8,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=3,m=6,q=5] (vertices, safe_sets, maximum_grundy)",
+   "verification": "independent DP in this scan reproduces the recorded position count and maximum",
+   "note": ""
+  },
+  {
+   "board": "3x6 lattice, q=6",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 18,
+   "s": 5,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": 9,
+   "n_positions": 231312,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "max_grundy": 8,
+   "evidence_path": "research/experiments/fixed-width/output/q_point_fixed_width.json",
+   "evidence_locator": "cases[w=3,m=6,q=6] (vertices, safe_sets, maximum_grundy)",
+   "verification": "independent DP in this scan reproduces the recorded position count and maximum",
+   "note": ""
+  },
+  {
+   "board": "PG(2,4)",
+   "family": "projective plane",
+   "n_points": 21,
+   "s": 2,
+   "n_blocks": 21,
+   "block_size": 5,
+   "n_forbidden": null,
+   "n_positions": 5048,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/s-parameter-kyouen-20261125/output/grundy_general.json",
+   "evidence_locator": "game PG2(4)_s2",
+   "verification": "two implementations",
+   "note": ""
+  },
+  {
+   "board": "PG(2,4)",
+   "family": "projective plane",
+   "n_points": 21,
+   "s": 3,
+   "n_blocks": 21,
+   "block_size": 5,
+   "n_forbidden": null,
+   "n_positions": 180058,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/knowledge/items/K1355-pg2q4-s3-complete-spectrum.md",
+   "evidence_locator": "line 3 scope: 180,058 positions; table lines 39-50",
+   "verification": "full enumeration + independent recomputation",
+   "note": ""
+  },
+  {
+   "board": "PG(2,4)",
+   "family": "projective plane",
+   "n_points": 21,
+   "s": 4,
+   "n_blocks": 21,
+   "block_size": 5,
+   "n_forbidden": null,
+   "n_positions": 1234016,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "max_grundy": 3,
+   "evidence_path": "research/experiments/s-parameter-kyouen-20261125/output/grundy_general.json",
+   "evidence_locator": "game PG2(4)_s4",
+   "verification": "two implementations",
+   "note": ""
+  },
+  {
+   "board": "W_22 = S(3,6,22)",
+   "family": "Witt design",
+   "n_points": 22,
+   "s": 3,
+   "n_blocks": 77,
+   "block_size": 6,
+   "n_forbidden": null,
+   "n_positions": 18162,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w22.txt",
+   "evidence_locator": "GRUNDY lines (line 13)",
+   "verification": "full DP + independent recomputation (K1293)",
+   "note": ""
+  },
+  {
+   "board": "W_22 = S(3,6,22)",
+   "family": "Witt design",
+   "n_points": 22,
+   "s": 4,
+   "n_blocks": 77,
+   "block_size": 6,
+   "n_forbidden": null,
+   "n_positions": 311543,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w22_s4.txt",
+   "evidence_locator": "GRUNDY lines (line 16)",
+   "verification": "full DP",
+   "note": ""
+  },
+  {
+   "board": "W_22 = S(3,6,22)",
+   "family": "Witt design",
+   "n_points": 22,
+   "s": 5,
+   "n_blocks": 77,
+   "block_size": 6,
+   "n_forbidden": null,
+   "n_positions": 2168521,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "max_grundy": 3,
+   "evidence_path": "research/experiments/s-parameter-kyouen-20261125/output/stats_w22_s5.txt",
+   "evidence_locator": "GRUNDY lines (line 21)",
+   "verification": "full DP + separate layer study",
+   "note": ""
+  },
+  {
+   "board": "W_23 = S(4,7,23)",
+   "family": "Witt design",
+   "n_points": 23,
+   "s": 3,
+   "n_blocks": 253,
+   "block_size": 7,
+   "n_forbidden": null,
+   "n_positions": 2048,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w23.txt",
+   "evidence_locator": "GRUNDY lines (line 9)",
+   "verification": "full DP + independent recomputation (K1293)",
+   "note": ""
+  },
+  {
+   "board": "W_23 = S(4,7,23)",
+   "family": "Witt design",
+   "n_points": 23,
+   "s": 5,
+   "n_blocks": 253,
+   "block_size": 7,
+   "n_forbidden": null,
+   "n_positions": 727928,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w23_s5.txt",
+   "evidence_locator": "GRUNDY lines (line 17)",
+   "verification": "full DP",
+   "note": ""
+  },
+  {
+   "board": "W_23 = S(4,7,23)",
+   "family": "Witt design",
+   "n_points": 23,
+   "s": 6,
+   "n_blocks": 253,
+   "block_size": 7,
+   "n_forbidden": null,
+   "n_positions": 4211048,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w23_s6.txt",
+   "evidence_locator": "GRUNDY lines (line 22)",
+   "verification": "full DP",
+   "note": ""
+  },
+  {
+   "board": "W_24 = S(5,8,24)",
+   "family": "Witt design",
+   "n_points": 24,
+   "s": 1,
+   "n_blocks": 759,
+   "block_size": 8,
+   "n_forbidden": null,
+   "n_positions": 25,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w24_s1.txt",
+   "evidence_locator": "GRUNDY lines (line 7)",
+   "verification": "full DP + independent recomputation (K1293, K1379)",
+   "note": ""
+  },
+  {
+   "board": "W_24 = S(5,8,24)",
+   "family": "Witt design",
+   "n_points": 24,
+   "s": 2,
+   "n_blocks": 759,
+   "block_size": 8,
+   "n_forbidden": null,
+   "n_positions": 301,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w24_s2.txt",
+   "evidence_locator": "GRUNDY lines (line 8)",
+   "verification": "full DP + independent recomputation (K1293, K1379)",
+   "note": ""
+  },
+  {
+   "board": "W_24 = S(5,8,24)",
+   "family": "Witt design",
+   "n_points": 24,
+   "s": 3,
+   "n_blocks": 759,
+   "block_size": 8,
+   "n_forbidden": null,
+   "n_positions": 2325,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w24_s3.txt",
+   "evidence_locator": "GRUNDY lines (line 9)",
+   "verification": "full DP + independent recomputation (K1293, K1379)",
+   "note": ""
+  },
+  {
+   "board": "W_24 = S(5,8,24)",
+   "family": "Witt design",
+   "n_points": 24,
+   "s": 4,
+   "n_blocks": 759,
+   "block_size": 8,
+   "n_forbidden": null,
+   "n_positions": 12951,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w24_s4.txt",
+   "evidence_locator": "GRUNDY lines (line 10)",
+   "verification": "full DP + independent recomputation (K1293, K1379)",
+   "note": ""
+  },
+  {
+   "board": "W_24 = S(5,8,24)",
+   "family": "Witt design",
+   "n_points": 24,
+   "s": 5,
+   "n_blocks": 759,
+   "block_size": 8,
+   "n_forbidden": null,
+   "n_positions": 168799,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w24_s5.txt",
+   "evidence_locator": "GRUNDY lines (line 12)",
+   "verification": "full DP + independent recomputation (K1293, K1379)",
+   "note": ""
+  },
+  {
+   "board": "W_24 = S(5,8,24)",
+   "family": "Witt design",
+   "n_points": 24,
+   "s": 6,
+   "n_blocks": 759,
+   "block_size": 8,
+   "n_forbidden": null,
+   "n_positions": 1937867,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w24_s6.txt",
+   "evidence_locator": "GRUNDY lines (line 18)",
+   "verification": "full DP + independent recomputation (K1293, K1379)",
+   "note": ""
+  },
+  {
+   "board": "W_24 = S(5,8,24)",
+   "family": "Witt design",
+   "n_points": 24,
+   "s": 7,
+   "n_blocks": 759,
+   "block_size": 8,
+   "n_forbidden": null,
+   "n_positions": 7932035,
+   "grundy_values": [
+    0,
+    1,
+    2
+   ],
+   "max_grundy": 2,
+   "evidence_path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w24_s7.txt",
+   "evidence_locator": "GRUNDY lines (line 19)",
+   "verification": "full DP + independent recomputation (K1293, K1379)",
+   "note": ""
+  },
+  {
+   "board": "W_24 = S(5,8,24)",
+   "family": "Witt design",
+   "n_points": 24,
+   "s": 8,
+   "n_blocks": 759,
+   "block_size": 8,
+   "n_forbidden": null,
+   "n_positions": 16777216,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/knowledge/items/K1293-design-kyouen-witt.md",
+   "evidence_locator": "line 124: s=8, 16,777,216 safe sets (= 2^24), max Grundy 1",
+   "verification": "parity theorem (all subsets safe at s=8)",
+   "note": ""
+  },
+  {
+   "board": "AG(2,5) lines+circles",
+   "family": "AG(2,q) line+circle board",
+   "n_points": 25,
+   "s": 3,
+   "n_blocks": 155,
+   "block_size": null,
+   "n_forbidden": null,
+   "n_positions": 29226,
+   "grundy_values": [
+    0,
+    1,
+    2
+   ],
+   "max_grundy": 2,
+   "evidence_path": "research/experiments/finite-field-kyouen-20261120/output/ag2_grundy.json",
+   "evidence_locator": "entry q=5 (points 25, blocks 155)",
+   "verification": "full enumeration + two geometry predicates",
+   "note": ""
+  },
+  {
+   "board": "AG(2,5)",
+   "family": "affine plane",
+   "n_points": 25,
+   "s": 2,
+   "n_blocks": 30,
+   "block_size": 6,
+   "n_forbidden": null,
+   "n_positions": 16426,
+   "grundy_values": [
+    0,
+    1,
+    2
+   ],
+   "max_grundy": 2,
+   "evidence_path": "research/experiments/s-parameter-kyouen-20261125/output/grundy_general.json",
+   "evidence_locator": "game AG2(5)_s2",
+   "verification": "two implementations",
+   "note": ""
+  },
+  {
+   "board": "AG(2,5)",
+   "family": "affine plane",
+   "n_points": 25,
+   "s": 3,
+   "n_blocks": 30,
+   "block_size": 6,
+   "n_forbidden": null,
+   "n_positions": 1365826,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_grundy": 4,
+   "evidence_path": "research/experiments/s-parameter-kyouen-20261125/output/grundy_general.json",
+   "evidence_locator": "game AG2(5)_s3",
+   "verification": "two implementations",
+   "note": ""
+  },
+  {
+   "board": "AG(2,5)",
+   "family": "affine plane",
+   "n_points": 25,
+   "s": 4,
+   "n_blocks": 30,
+   "block_size": 6,
+   "n_forbidden": null,
+   "n_positions": 16249926,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "max_grundy": 3,
+   "evidence_path": "research/experiments/ag2q5-s4-20261128/output/gsize_ag2q5_s4.txt",
+   "evidence_locator": "GRUNDY lines (line 22)",
+   "verification": "full DP + independent report (K1364)",
+   "note": ""
+  },
+  {
+   "board": "5x5 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 25,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": null,
+   "n_positions": 151394,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "max_grundy": 6,
+   "evidence_path": "research/experiments/original-claims/output/ceil_n5.json",
+   "evidence_locator": "max_g (top-level), K_global 9",
+   "verification": "single full enumeration",
+   "note": ""
+  },
+  {
+   "board": "inversive plane M(5)",
+   "family": "inversive plane (circle game)",
+   "n_points": 26,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": null,
+   "n_positions": 47152,
+   "grundy_values": [
+    0,
+    1,
+    2
+   ],
+   "max_grundy": 2,
+   "evidence_path": "research/experiments/finite-field-kyouen-20261120/output/grundy_q5_recheck.txt",
+   "evidence_locator": "GRUNDY lines (line 12)",
+   "verification": "full DP, q=3/5 cross-checked against published values (K1253)",
+   "note": ""
+  },
+  {
+   "board": "PG(2,5)",
+   "family": "projective plane",
+   "n_points": 31,
+   "s": 2,
+   "n_blocks": 31,
+   "block_size": 6,
+   "n_forbidden": null,
+   "n_positions": 41572,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/s-parameter-kyouen-20261125/output/grundy_general.json",
+   "evidence_locator": "game PG2(5)_s2",
+   "verification": "two implementations",
+   "note": ""
+  },
+  {
+   "board": "PG(2,5)",
+   "family": "projective plane",
+   "n_points": 31,
+   "s": 3,
+   "n_blocks": 31,
+   "block_size": 6,
+   "n_forbidden": null,
+   "n_positions": 7906892,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "max_grundy": 4,
+   "evidence_path": "research/experiments/s-parameter-kyouen-20261125/output/grundy_pg2q5_s3.txt",
+   "evidence_locator": "GRUNDY lines (line 17)",
+   "verification": "three implementations agree (K1361)",
+   "note": ""
+  },
+  {
+   "board": "6x6 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 36,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": null,
+   "n_positions": 5081289,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "max_grundy": 8,
+   "evidence_path": "research/experiments/structural-discovery/output/cycle5-grundy-n6-cap14.json",
+   "evidence_locator": "max_g / nimbers_seen",
+   "verification": "full enumeration, independent re-run",
+   "note": ""
+  },
+  {
+   "board": "AG(2,7) lines+circles",
+   "family": "AG(2,q) line+circle board",
+   "n_points": 49,
+   "s": 3,
+   "n_blocks": 350,
+   "block_size": null,
+   "n_forbidden": null,
+   "n_positions": 2276002,
+   "grundy_values": [
+    0,
+    1,
+    2
+   ],
+   "max_grundy": 2,
+   "evidence_path": "research/experiments/finite-field-kyouen-20261120/output/grundy_ag_q7.txt",
+   "evidence_locator": "GRUNDY lines (line 12)",
+   "verification": "full DP",
+   "note": ""
+  },
+  {
+   "board": "AG(2,7)",
+   "family": "affine plane",
+   "n_points": 49,
+   "s": 2,
+   "n_blocks": 56,
+   "block_size": 8,
+   "n_forbidden": null,
+   "n_positions": 1108724,
+   "grundy_values": [
+    0,
+    1,
+    2
+   ],
+   "max_grundy": 2,
+   "evidence_path": "research/experiments/s-parameter-kyouen-20261125/output/stats_ag2q7_s2.txt",
+   "evidence_locator": "GRUNDY lines (line 14)",
+   "verification": "two implementations + 76-check verification (K1300)",
+   "note": ""
+  },
+  {
+   "board": "7x7 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 49,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": null,
+   "n_positions": 179810350,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "max_grundy": 10,
+   "evidence_path": "research/knowledge/items/K0042-n7-grundy-saturation-layer.md",
+   "evidence_locator": "line 26: max-Grundy column [0,1,5,7,10,9,8,7,6,5,4,3,2,1,0]",
+   "verification": "two independent full enumerations (Round28 audit)",
+   "note": ""
+  },
+  {
+   "board": "inversive plane M(7)",
+   "family": "inversive plane (circle game)",
+   "n_points": 50,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": null,
+   "n_positions": 2551236,
+   "grundy_values": [
+    0,
+    1,
+    2
+   ],
+   "max_grundy": 2,
+   "evidence_path": "research/experiments/finite-field-kyouen-20261120/output/grundy_q7.txt",
+   "evidence_locator": "GRUNDY lines (line 12)",
+   "verification": "full DP, q=3/5 cross-checked against published values (K1253)",
+   "note": ""
+  },
+  {
+   "board": "PG(2,7)",
+   "family": "projective plane",
+   "n_points": 57,
+   "s": 2,
+   "n_blocks": 57,
+   "block_size": 8,
+   "n_forbidden": null,
+   "n_positions": 2446460,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/pg2q7-cap-game-20261125/output/grundy_pg2q7_s2.txt",
+   "evidence_locator": "GRUNDY 0/1 (line 14)",
+   "verification": "full DP + 76-check independent verification (K1300)",
+   "note": ""
+  },
+  {
+   "board": "AG(2,8) lines+circles",
+   "family": "AG(2,q) line+circle board",
+   "n_points": 64,
+   "s": 3,
+   "n_blocks": 548,
+   "block_size": null,
+   "n_forbidden": null,
+   "n_positions": 10892513,
+   "grundy_values": [
+    0,
+    1,
+    2
+   ],
+   "max_grundy": 2,
+   "evidence_path": "research/experiments/finite-field-kyouen-20261120/output/grundy_ag_q8.txt",
+   "evidence_locator": "GRUNDY lines (line 14)",
+   "verification": "full DP (128-bit masks)",
+   "note": ""
+  },
+  {
+   "board": "AG(2,8)",
+   "family": "affine plane",
+   "n_points": 64,
+   "s": 2,
+   "n_blocks": 72,
+   "block_size": 9,
+   "n_forbidden": null,
+   "n_positions": 9136801,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/pg2q8-cap-game-20261125/output/census_ag2q8.txt",
+   "evidence_locator": "SIZE lines: maximal sizes 6, 8, 10 (all even)",
+   "verification": "census + parity theorem (K1298)",
+   "note": ""
+  },
+  {
+   "board": "8x8 lattice, q=4",
+   "family": "integer lattice (q-point collinear/cocircular forbidden)",
+   "n_points": 64,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": null,
+   "n_positions": 6700711937,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "max_grundy": 11,
+   "evidence_path": "research/knowledge/items/K0183-saturation-missing-nimber-contiguity-open.md",
+   "evidence_locator": "line 78: M_8(k)=[0,3,4,6,11,10,...] (max 11 at k=4)",
+   "verification": "full streaming DP over all safe positions, independent re-run",
+   "note": ""
+  },
+  {
+   "board": "inversive plane M(8)",
+   "family": "inversive plane (circle game)",
+   "n_points": 65,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": null,
+   "n_positions": 15665794,
+   "grundy_values": [
+    0,
+    1,
+    2
+   ],
+   "max_grundy": 2,
+   "evidence_path": "research/experiments/finite-field-kyouen-20261120/output/grundy_q8.txt",
+   "evidence_locator": "GRUNDY lines (line 13)",
+   "verification": "full DP, q=3/5 cross-checked against published values (K1253)",
+   "note": ""
+  },
+  {
+   "board": "Suzuki-Tits inversive plane, order 8",
+   "family": "non-Miquelian inversive plane",
+   "n_points": 65,
+   "s": 3,
+   "n_blocks": 520,
+   "block_size": null,
+   "n_forbidden": null,
+   "n_positions": 15694914,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "max_grundy": 3,
+   "evidence_path": "research/experiments/finite-field-kyouen-20261120/output/grundy_tits_q8.txt",
+   "evidence_locator": "GRUNDY lines (line 13)",
+   "verification": "full DP (K1254)",
+   "note": ""
+  },
+  {
+   "board": "PG(2,8)",
+   "family": "projective plane",
+   "n_points": 73,
+   "s": 2,
+   "n_blocks": 73,
+   "block_size": 9,
+   "n_forbidden": null,
+   "n_positions": 19550350,
+   "grundy_values": [
+    0,
+    1
+   ],
+   "max_grundy": 1,
+   "evidence_path": "research/experiments/pg2q8-cap-game-20261125/output/census_pg2q8.txt",
+   "evidence_locator": "SIZE lines: maximal sizes 6 (2,060,352) and 10 (32,704), both even",
+   "verification": "census + parity theorem (K1298): no Grundy >= 2 is possible, max 1 without a full DP",
+   "note": ""
+  },
+  {
+   "board": "AG(2,9) lines+circles",
+   "family": "AG(2,q) line+circle board",
+   "n_points": 81,
+   "s": 3,
+   "n_blocks": 819,
+   "block_size": null,
+   "n_forbidden": null,
+   "n_positions": 76540114,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "max_grundy": 5,
+   "evidence_path": "research/experiments/finite-field-kyouen-20261120/output/grundy_ag_q9.txt",
+   "evidence_locator": "GRUNDY lines (line 15)",
+   "verification": "full DP (combinatorial-rank tables)",
+   "note": ""
+  },
+  {
+   "board": "AG(2,9)",
+   "family": "affine plane",
+   "n_points": 81,
+   "s": 2,
+   "n_blocks": 90,
+   "block_size": 10,
+   "n_forbidden": null,
+   "n_positions": 63277282,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "max_grundy": 3,
+   "evidence_path": "research/experiments/ag2q9-cap-game-20261128/output/ag2q9_spectrum.json",
+   "evidence_locator": "sizes.5.N_g = {1: 7861536, 3: 466560}; max 3; positions = sum of sizes.*.N",
+   "verification": "cone DP + AGL transitivity double counting, independently re-run (K1354)",
+   "note": ""
+  },
+  {
+   "board": "inversive plane M(9)",
+   "family": "inversive plane (circle game)",
+   "n_points": 82,
+   "s": 3,
+   "n_blocks": null,
+   "block_size": null,
+   "n_forbidden": null,
+   "n_positions": 88504364,
+   "grundy_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "max_grundy": 3,
+   "evidence_path": "research/experiments/finite-field-kyouen-20261120/output/grundy_q9.txt",
+   "evidence_locator": "GRUNDY lines (line 26)",
+   "verification": "full DP, q=3/5 cross-checked against published values (K1253)",
+   "note": ""
+  },
+  {
+   "board": "PG(2,9)",
+   "family": "projective plane",
+   "n_points": 91,
+   "s": 2,
+   "n_blocks": 91,
+   "block_size": 10,
+   "n_forbidden": null,
+   "n_positions": 128917712,
+   "grundy_values": [
+    0,
+    1,
+    2
+   ],
+   "max_grundy": 2,
+   "evidence_path": "research/knowledge/items/K1352-pg2q9-complete-size-classification.md",
+   "evidence_locator": "lines 36-48 (k=6 is 0/2, all other layers 0/1)",
+   "verification": "cone DP + frame double counting, independent full-size checks",
+   "note": ""
+  },
+  {
+   "board": "AG(2,11)",
+   "family": "affine plane",
+   "n_points": 121,
+   "s": 2,
+   "n_blocks": 132,
+   "block_size": 12,
+   "n_forbidden": null,
+   "n_positions": null,
+   "grundy_values": null,
+   "max_grundy": 3,
+   "evidence_path": "research/experiments/ag2q13-childprofile-determinacy-20261128/out/cq11.json",
+   "evidence_locator": "max_g = 3",
+   "verification": "cone DP + child-profile determinacy",
+   "note": "spectrum not tabulated here"
+  },
+  {
+   "board": "AG(2,13)",
+   "family": "affine plane",
+   "n_points": 169,
+   "s": 2,
+   "n_blocks": 182,
+   "block_size": 14,
+   "n_forbidden": null,
+   "n_positions": null,
+   "grundy_values": null,
+   "max_grundy": 5,
+   "evidence_path": "research/experiments/ag2q13-childprofile-determinacy-20261128/out/cq13.json",
+   "evidence_locator": "max_g = 5",
+   "verification": "cone DP + child-profile determinacy",
+   "note": "spectrum not tabulated here"
+  }
+ ],
+ "gaps": [
+  {
+   "board": "9x9 lattice (q=4), 81 points",
+   "exists": "research/experiments/original-claims (n=9 board is solved for winner/K_9=18 but no full Grundy spectrum)",
+   "why": "full Grundy spectrum not computed (2^81 state space)"
+  },
+  {
+   "board": "10x10 lattice (q=4), 100 points",
+   "exists": "results/10x10/* (search/loss experiments only)",
+   "why": "no Grundy spectrum or maximum"
+  },
+  {
+   "board": "PG(2,11), PG(2,13), ... (q >= 11), any s",
+   "exists": "no PG(2,q) board file for q >= 11 in the repo (the q=11/13 board files are AG(2,q) blocks, not PG)",
+   "why": "no Grundy computation anywhere"
+  },
+  {
+   "board": "PG(2,q) s=1 for q=3,4,5 (partial spread game), 13/21/31 points",
+   "exists": "board_pg2q3.txt, board_pg2q4.txt, board_pg2q5.txt",
+   "why": "s=1 was only computed for PG(2,2), AG(2,3) and the doily"
+  },
+  {
+   "board": "AG(2,q) s=1 for q=4,5; AG(2,11)/AG(2,13) s>=3",
+   "exists": "board_ag2q4.txt, board_ag2q5.txt",
+   "why": "not computed"
+  },
+  {
+   "board": "AG(2,9) s=3 and s=4, 81 points",
+   "exists": "board_ag2q9.txt",
+   "why": "only s=2 was computed"
+  },
+  {
+   "board": "PG(2,7) s=3/s=4, 57 points",
+   "exists": "board_pg2q7.txt (PG board published with s=2 stats)",
+   "why": "not computed"
+  },
+  {
+   "board": "W_22 s=1, s=2; W_23 s=1,2,4; W_11 s=1,2",
+   "exists": "board_w22.txt, board_w23.txt, board_w11.txt",
+   "why": "only s>=3 (and the s listed above) were computed"
+  },
+  {
+   "board": "AG(3,2) s=4, AG(4,2) s=4 (vacuous games)",
+   "exists": "board_ag32.txt, board_ag42.txt",
+   "why": "not recorded, but the game is trivial (all subsets safe -> max 1) for s >= block size"
+  },
+  {
+   "board": "PG(2,2) s>=3, PG(2,3) s>=5, AG(2,3) s>=4 (vacuous games)",
+   "exists": "the boards above",
+   "why": "not recorded; trivial by parity (max 1)"
+  },
+  {
+   "board": "inversive plane M(q) for q >= 10",
+   "exists": "finite-field-kyouen-20261120 (arc counts only)",
+   "why": "88M positions at q=9 already; q>=10 out of reach"
+  },
+  {
+   "board": "2x2x3 ... 2x2xm coplanar prisms (12+ points)",
+   "exists": "coplanar-prism-2x2xm-20261024",
+   "why": "parity law max 1 for m>=3 (proved); m=2 is the 2x2x2 row above"
+  },
+  {
+   "board": "3x3x3 cube (27 points) and other 3D coplanar boards",
+   "exists": "cube/prism experiments",
+   "why": "empty-board Grundy is recorded (e.g. 2 for 3x3x3) but not the maximum over all positions in one table"
+  },
+  {
+   "board": "abstract residual hypergraph / graph games (NOT point-line boards)",
+   "exists": "K0437, K0482, K0686 and the minimum-vertex experiments; converse_test.json contains 300 random small hypergraph games",
+   "why": "these are not Kyouen boards, but they are recorded data: a 4-vertex graph reaches Grundy 3 (K0437), a 5-vertex tree reaches 3 (K0482), a 7-point pure-triple family reaches 3 (K0686), and converse_test.json has a 6-vertex 3-edge hypergraph with Grundy 3. So the 9-point answer is only valid inside the geometric point-line board family."
+  }
+ ]
+}

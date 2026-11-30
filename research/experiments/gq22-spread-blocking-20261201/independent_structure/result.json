@@ -1,0 +1,489 @@
+{
+  "board": {
+    "points": 15,
+    "lines": 15,
+    "points_per_line": 3,
+    "lines_per_point": 3,
+    "collinear_iff": "disjoint pairs",
+    "universe_subsets": 32768,
+    "model": "points = edges of K6, lines = 1-factors (perfect matchings) of K6",
+    "point_graph": "Kneser graph K(6,2) = srg(15,6,1,3), complement of L(K6)",
+    "line_pair_meet_sizes": {
+      "0": 60,
+      "1": 45
+    },
+    "lines_disjoint_from_a_given_line": 8,
+    "note": "two lines may be disjoint (their union is a 6-cycle), so a single line is NOT a blocking set"
+  },
+  "partial_spreads_by_size": {
+    "0": 1,
+    "1": 15,
+    "2": 60,
+    "3": 80,
+    "4": 30,
+    "5": 6,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0,
+    "12": 0,
+    "13": 0,
+    "14": 0,
+    "15": 0
+  },
+  "maximal_partial_spreads_by_size": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 20,
+    "4": 0,
+    "5": 6,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0,
+    "12": 0,
+    "13": 0,
+    "14": 0,
+    "15": 0
+  },
+  "maximal_partial_spreads_by_kind": {
+    "3:triangle": 20,
+    "5:star": 6
+  },
+  "extendable_partial_spreads_by_kind": {
+    "2:star": 60,
+    "3:star": 60,
+    "4:star": 30
+  },
+  "every_partial_spread_extends_to_a_spread": false,
+  "extendable_partial_spreads_by_size": {
+    "0": 1,
+    "1": 15,
+    "2": 60,
+    "3": 60,
+    "4": 30,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0,
+    "12": 0,
+    "13": 0,
+    "14": 0,
+    "15": 0
+  },
+  "blocking_sets_by_size": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 6,
+    "6": 75,
+    "7": 465,
+    "8": 1380,
+    "9": 2215,
+    "10": 2058,
+    "11": 1185,
+    "12": 440,
+    "13": 105,
+    "14": 15,
+    "15": 1
+  },
+  "minimal_blocking_sets_by_size": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 6,
+    "6": 15,
+    "7": 60,
+    "8": 0,
+    "9": 10,
+    "10": 0,
+    "11": 0,
+    "12": 0,
+    "13": 0,
+    "14": 0,
+    "15": 0
+  },
+  "blocking_number": 5,
+  "minimal_blocking_sets_of_size_5_are_the_spreads": true,
+  "minimal_blocking_structure": {
+    "5": {
+      "count": 6,
+      "description": "the 6 stars E(star_v): all 5 edges at one vertex (= the spreads / ovoids)"
+    },
+    "6": {
+      "count": 15,
+      "description": "the 15 edge sets E(K4): all edges inside a 4-set"
+    },
+    "7": {
+      "count": 60,
+      "description": "the 60 sets E(K5) - E(K3): all edges inside a 5-set except those of a triangle (6 isolated-vertex choices x 10 triangles)"
+    },
+    "9": {
+      "count": 10,
+      "description": "the 10 complete bipartite graphs K_{3,3}: all edges across a 3+3 split of the 6 elements"
+    },
+    "method": "explicit subgraph families compared as SETS with the enumerated minimal blocking sets (asserted in census.py)"
+  },
+  "maximal_bounded_structure": {
+    "6": {
+      "count": 10,
+      "description": "the 10 unions of two edge-disjoint triangles (10 = ways to split 6 elements into two 3-sets)"
+    },
+    "8": {
+      "count": 60,
+      "description": "the 60 sets star_v + triangle on 3 of the other 5 elements"
+    },
+    "9": {
+      "count": 15,
+      "description": "the 15 sets of all edges meeting a fixed 2-set {u,v} (K_{2,4} plus uv)"
+    },
+    "10": {
+      "count": 6,
+      "description": "the 6 edge sets E(K5) of a 5-set (= complements of the spreads)"
+    }
+  },
+  "duality_check": [
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      15,
+      15
+    ],
+    [
+      2,
+      105,
+      105
+    ],
+    [
+      3,
+      440,
+      440
+    ],
+    [
+      4,
+      1185,
+      1185
+    ],
+    [
+      5,
+      2058,
+      2058
+    ],
+    [
+      6,
+      2215,
+      2215
+    ],
+    [
+      7,
+      1380,
+      1380
+    ],
+    [
+      8,
+      465,
+      465
+    ],
+    [
+      9,
+      75,
+      75
+    ],
+    [
+      10,
+      6,
+      6
+    ],
+    [
+      11,
+      0,
+      0
+    ],
+    [
+      12,
+      0,
+      0
+    ],
+    [
+      13,
+      0,
+      0
+    ],
+    [
+      14,
+      0,
+      0
+    ],
+    [
+      15,
+      0,
+      0
+    ]
+  ],
+  "duality_all_sizes_equal": true,
+  "maximal_bounded_vs_minimal_blocking": {
+    "per_size": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0
+      ],
+      [
+        6,
+        10,
+        10
+      ],
+      [
+        7,
+        0,
+        0
+      ],
+      [
+        8,
+        60,
+        60
+      ],
+      [
+        9,
+        15,
+        15
+      ],
+      [
+        10,
+        6,
+        6
+      ],
+      [
+        11,
+        0,
+        0
+      ],
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        13,
+        0,
+        0
+      ],
+      [
+        14,
+        0,
+        0
+      ],
+      [
+        15,
+        0,
+        0
+      ]
+    ],
+    "all_sizes_equal": true,
+    "pointwise_complement_bijection": true
+  },
+  "spreads": 6,
+  "spreads_are_exactly_maximal_partial_spreads_of_size_5": true,
+  "spread_pairwise_intersections": {
+    "0": 0,
+    "1": 15,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0
+  },
+  "spreads_through_point": {
+    "0": 0,
+    "1": 0,
+    "2": 15,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0,
+    "12": 0,
+    "13": 0,
+    "14": 0,
+    "15": 0
+  },
+  "spreads_through_noncollinear_pair": {
+    "0": 0,
+    "1": 60,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0,
+    "12": 0,
+    "13": 0,
+    "14": 0,
+    "15": 0
+  },
+  "spreads_through_collinear_pair": {
+    "0": 45,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0,
+    "12": 0,
+    "13": 0,
+    "14": 0,
+    "15": 0
+  },
+  "design_parameters": {
+    "num_spreads": 6,
+    "block_size": 5,
+    "num_points": 15,
+    "pairs_noncollinear": 60,
+    "pairs_collinear": 45,
+    "lambda_noncollinear": [
+      1
+    ],
+    "lambda_collinear": [
+      0
+    ],
+    "pair_intersection_sizes": [
+      1
+    ],
+    "uniform_replication": true,
+    "uniform_pair_intersection": true,
+    "is_2_design_on_all_pairs": false
+  },
+  "spread_centers": {
+    "0": 1,
+    "1": 2,
+    "2": 3,
+    "3": 4,
+    "4": 5,
+    "5": 6
+  },
+  "spread_point_sets": [
+    [
+      "{1,2}",
+      "{1,3}",
+      "{1,4}",
+      "{1,5}",
+      "{1,6}"
+    ],
+    [
+      "{1,2}",
+      "{2,3}",
+      "{2,4}",
+      "{2,5}",
+      "{2,6}"
+    ],
+    [
+      "{1,3}",
+      "{2,3}",
+      "{3,4}",
+      "{3,5}",
+      "{3,6}"
+    ],
+    [
+      "{1,4}",
+      "{2,4}",
+      "{3,4}",
+      "{4,5}",
+      "{4,6}"
+    ],
+    [
+      "{1,5}",
+      "{2,5}",
+      "{3,5}",
+      "{4,5}",
+      "{5,6}"
+    ],
+    [
+      "{1,6}",
+      "{2,6}",
+      "{3,6}",
+      "{4,6}",
+      "{5,6}"
+    ]
+  ],
+  "line_spreads": 6,
+  "line_spreads_note": "the other sense of 'spread': 5 pairwise disjoint lines covering all 15 points = one 1-factorization of K6. There are also 6 of these, but they are a different family from the 6 point spreads; the task's 'spreads' below are always the 5-point/ovoid version.",
+  "reinterpretation": {
+    "points": "edges of K6 (15)",
+    "lines": "perfect matchings / 1-factors of K6 (15, 3 edges each)",
+    "partial_spread": "clique of the line graph L(K6): pairwise intersecting edges = star or triangle",
+    "spread": "star at one vertex = maximum clique of L(K6), size 5",
+    "bounded_set": "edge set containing no perfect matching (S contains no line)",
+    "blocking_set": "edge set meeting every perfect matching (a transversal of the 15 1-factors)"
+  },
+  "cross_checks": {
+    "spreads_by_five_set_enumeration": 6,
+    "blocking_sets_by_coverage_dp": 7945,
+    "blocking_sets_by_hitting_search": 7945,
+    "hitting_search_leaves": 6043,
+    "blocking_histograms_agree": true,
+    "blocking_sets_identical_across_methods": true,
+    "minimal_blocking_two_methods_agree": true,
+    "spread_meets_every_line_exactly_once": true,
+    "spreads_are_stars_of_K6": true
+  },
+  "totals": {
+    "sum_partial_spreads": 192,
+    "sum_maximal_partial_spreads": 26,
+    "sum_blocking_sets": 7945,
+    "sum_minimal_blocking_sets": 91
+  }
+}

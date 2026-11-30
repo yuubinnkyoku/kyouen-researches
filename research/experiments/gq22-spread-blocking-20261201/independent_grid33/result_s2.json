@@ -1,0 +1,123 @@
+{
+  "board": {
+    "name": "Kyouen 3x3 grid (rows and columns)",
+    "n_points": 9,
+    "points": "cells (r,c), r,c in {0,1,2}",
+    "geometry": "9 cells; lines are the 3 rows and the 3 columns",
+    "line_count": 6,
+    "line_size": 3,
+    "s": 2,
+    "safe_condition": "every line L satisfies |S intersect L| <= 2",
+    "move_rule": "add one point while remaining safe; normal play (last move wins)",
+    "line_masks": {
+      "row0": 7,
+      "row1": 56,
+      "row2": 448,
+      "col0": 73,
+      "col1": 146,
+      "col2": 292
+    }
+  },
+  "n_safe": 265,
+  "N_by_size": {
+    "0": 1,
+    "1": 9,
+    "2": 36,
+    "3": 78,
+    "4": 90,
+    "5": 45,
+    "6": 6
+  },
+  "M_by_size_grundy": {
+    "0": {
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "1": {
+      "0": 0,
+      "1": 9,
+      "2": 0,
+      "3": 0
+    },
+    "2": {
+      "0": 18,
+      "1": 0,
+      "2": 18,
+      "3": 0
+    },
+    "3": {
+      "0": 6,
+      "1": 36,
+      "2": 0,
+      "3": 36
+    },
+    "4": {
+      "0": 45,
+      "1": 9,
+      "2": 36,
+      "3": 0
+    },
+    "5": {
+      "0": 9,
+      "1": 36,
+      "2": 0,
+      "3": 0
+    },
+    "6": {
+      "0": 6,
+      "1": 0,
+      "2": 0,
+      "3": 0
+    }
+  },
+  "maximal_by_size": {
+    "5": 9,
+    "6": 6
+  },
+  "grundy_values": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "max_grundy": 3,
+  "parity_class_by_size": {
+    "0": {
+      "all-even": 0,
+      "all-odd": 0,
+      "mixed": 1
+    },
+    "1": {
+      "all-even": 0,
+      "all-odd": 0,
+      "mixed": 9
+    },
+    "2": {
+      "all-even": 0,
+      "all-odd": 0,
+      "mixed": 36
+    },
+    "3": {
+      "all-even": 0,
+      "all-odd": 0,
+      "mixed": 78
+    },
+    "4": {
+      "all-even": 45,
+      "all-odd": 9,
+      "mixed": 36
+    },
+    "5": {
+      "all-even": 36,
+      "all-odd": 9,
+      "mixed": 0
+    },
+    "6": {
+      "all-even": 6,
+      "all-odd": 0,
+      "mixed": 0
+    }
+  }
+}
