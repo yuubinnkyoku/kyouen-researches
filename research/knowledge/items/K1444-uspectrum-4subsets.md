@@ -27,6 +27,9 @@ relations:
 - type: related
   target: K1449
   note: 残務「secant/external の u-ヒストグラム {5,6} 内訳閉形式」の secant 側を K1449 が閉形式化・PROVEN で閉鎖。external 側は q≤128 全列挙データとして K1449 kit に記録 (閉形式は残務)。
+- type: related
+  target: K1450
+  note: external 側の残務 (N5/N6 内訳閉形式) は K1450 で PROVEN・閉鎖 (secant 一様性ルート)。補題L の λ-ラベルは K1450 の σ 別証明面として使用。これで本項の集計セルは全チャート族で閉形式が揃い残務ゼロ。
 artifacts:
 - path: research/experiments/ag2q-uspectrum-4subsets-20261130/PROOF.md
   role: proof
@@ -46,7 +49,7 @@ artifacts:
 - path: research/experiments/ag2q-uspectrum-4subsets-20261130/fresh_run.sh
   role: reproduce
   note: FRESH-RUN OK (probe+verifier・約2分・全決定性)
-scope: 定理 A/B/C/L は正規形 hyperoval のチャートに限る (LS・monomial への拡張は残務)。観察D (external u=4 不在) は q≤64 の完全列挙に限り全称主張ではない (K1445 で全称証明・閉鎖)。secant 側の u-ヒストグラム {5,6} 内訳閉形式は K1449 で PROVEN・閉鎖 (h 奇偶両方・ケース別内訳つき)。external 側は q≤128 全列挙データとして K1449 kit に記録 (閉形式は残務)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費 (本成果は有限幾何 bookkeeping のみ)。
+scope: 定理 A/B/C/L は正規形 hyperoval のチャートに限る (LS・monomial への拡張は残務)。観察D (external u=4 不在) は q≤64 の完全列挙に限り全称主張ではない (K1445 で全称証明・閉鎖)。secant 側の u-ヒストグラム {5,6} 内訳閉形式は K1449 で PROVEN・閉鎖 (h 奇偶両方・ケース別内訳つき)。external 側の閉形式は K1450 で PROVEN・閉鎖 (secant 一様性ルート・残務ゼロ)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費 (本成果は有限幾何 bookkeeping のみ)。
 evidence: 宣言 ac5a8fe5 (HEAD pin f8dfbb89・事前登録表・事前実行の開示つき) → kit db5d0aad (8 file fetch-back byte-exact) → 完了log + 本 item。probe 2 走 byte 一致・独立 verifier ALL_OK (2 走 byte 同一)・fresh_run 再実行で同一ハッシュ・宣言の事前登録表と実測の偏差ゼロ。
 ---
 

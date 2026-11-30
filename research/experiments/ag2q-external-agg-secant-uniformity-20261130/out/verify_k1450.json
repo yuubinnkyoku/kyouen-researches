@@ -1,0 +1,404 @@
+{
+ "all_ok": true,
+ "checks": [
+  {
+   "detail": {
+    "n_checks": 57
+   },
+   "name": "probe_pass_flag",
+   "ok": true
+  },
+  {
+   "detail": null,
+   "name": "V_field_selfcheck_q2",
+   "ok": true
+  },
+  {
+   "detail": {
+    "closed": [
+     1,
+     0,
+     0
+    ],
+    "verifier": [
+     1,
+     0,
+     0
+    ]
+   },
+   "name": "V1_external_brute_matches_closed_q2",
+   "ok": true
+  },
+  {
+   "detail": {
+    "probe": [
+     1,
+     0,
+     0
+    ],
+    "verifier": [
+     1,
+     0,
+     0
+    ]
+   },
+   "name": "V1b_matches_probe_q2",
+   "ok": true
+  },
+  {
+   "detail": {
+    "R_formula": 3,
+    "R_grouped": 3,
+    "n_dirs": 3,
+    "sigma_max": 2,
+    "sigma_min": 2
+   },
+   "name": "V2_R_grouping_q2",
+   "ok": true
+  },
+  {
+   "detail": {
+    "R": 0,
+    "k1449": [
+     0,
+     0
+    ],
+    "verifier": [
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "V3_secant_chart_q2",
+   "ok": true
+  },
+  {
+   "detail": {
+    "R": 0,
+    "verifier": [
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "V4_tangent_chart_q2",
+   "ok": true
+  },
+  {
+   "detail": null,
+   "name": "V_field_selfcheck_q4",
+   "ok": true
+  },
+  {
+   "detail": {
+    "closed": [
+     0,
+     15,
+     0
+    ],
+    "verifier": [
+     0,
+     15,
+     0
+    ]
+   },
+   "name": "V1_external_brute_matches_closed_q4",
+   "ok": true
+  },
+  {
+   "detail": {
+    "probe": [
+     0,
+     15,
+     0
+    ],
+    "verifier": [
+     0,
+     15,
+     0
+    ]
+   },
+   "name": "V1b_matches_probe_q4",
+   "ok": true
+  },
+  {
+   "detail": {
+    "R_formula": 15,
+    "R_grouped": 15,
+    "n_dirs": 5,
+    "sigma_max": 3,
+    "sigma_min": 3
+   },
+   "name": "V2_R_grouping_q4",
+   "ok": true
+  },
+  {
+   "detail": {
+    "R": 3,
+    "k1449": [
+     1,
+     0
+    ],
+    "verifier": [
+     1,
+     0,
+     0
+    ]
+   },
+   "name": "V3_secant_chart_q4",
+   "ok": true
+  },
+  {
+   "detail": {
+    "R": 3,
+    "verifier": [
+     1,
+     0,
+     0
+    ]
+   },
+   "name": "V4_tangent_chart_q4",
+   "ok": true
+  },
+  {
+   "detail": null,
+   "name": "V_field_selfcheck_q8",
+   "ok": true
+  },
+  {
+   "detail": {
+    "closed": [
+     3,
+     81,
+     126
+    ],
+    "verifier": [
+     3,
+     81,
+     126
+    ]
+   },
+   "name": "V1_external_brute_matches_closed_q8",
+   "ok": true
+  },
+  {
+   "detail": {
+    "probe": [
+     3,
+     81,
+     126
+    ],
+    "verifier": [
+     3,
+     81,
+     126
+    ]
+   },
+   "name": "V1b_matches_probe_q8",
+   "ok": true
+  },
+  {
+   "detail": {
+    "R_formula": 90,
+    "R_grouped": 90,
+    "n_dirs": 9,
+    "sigma_max": 5,
+    "sigma_min": 5
+   },
+   "name": "V2_R_grouping_q8",
+   "ok": true
+  },
+  {
+   "detail": {
+    "R": 42,
+    "k1449": [
+     0,
+     42
+    ],
+    "verifier": [
+     0,
+     42,
+     28
+    ]
+   },
+   "name": "V3_secant_chart_q8",
+   "ok": true
+  },
+  {
+   "detail": {
+    "R": 42,
+    "verifier": [
+     14,
+     0,
+     56
+    ]
+   },
+   "name": "V4_tangent_chart_q8",
+   "ok": true
+  },
+  {
+   "detail": null,
+   "name": "V_field_selfcheck_q16",
+   "ok": true
+  },
+  {
+   "detail": {
+    "closed": [
+     0,
+     612,
+     2448
+    ],
+    "verifier": [
+     0,
+     612,
+     2448
+    ]
+   },
+   "name": "V1_external_brute_matches_closed_q16",
+   "ok": true
+  },
+  {
+   "detail": {
+    "probe": [
+     0,
+     612,
+     2448
+    ],
+    "verifier": [
+     0,
+     612,
+     2448
+    ]
+   },
+   "name": "V1b_matches_probe_q16",
+   "ok": true
+  },
+  {
+   "detail": {
+    "R_formula": 612,
+    "R_grouped": 612,
+    "n_dirs": 17,
+    "sigma_max": 9,
+    "sigma_min": 9
+   },
+   "name": "V2_R_grouping_q16",
+   "ok": true
+  },
+  {
+   "detail": {
+    "R": 420,
+    "k1449": [
+     5,
+     405
+    ],
+    "verifier": [
+     5,
+     405,
+     1410
+    ]
+   },
+   "name": "V3_secant_chart_q16",
+   "ok": true
+  },
+  {
+   "detail": {
+    "R": 420,
+    "verifier": [
+     140,
+     0,
+     1680
+    ]
+   },
+   "name": "V4_tangent_chart_q16",
+   "ok": true
+  },
+  {
+   "detail": null,
+   "name": "V_field_selfcheck_q32",
+   "ok": true
+  },
+  {
+   "detail": {
+    "closed": [
+     11,
+     4455,
+     41910
+    ],
+    "verifier": [
+     11,
+     4455,
+     41910
+    ]
+   },
+   "name": "V1_external_brute_matches_closed_q32",
+   "ok": true
+  },
+  {
+   "detail": {
+    "probe": [
+     11,
+     4455,
+     41910
+    ],
+    "verifier": [
+     11,
+     4455,
+     41910
+    ]
+   },
+   "name": "V1b_matches_probe_q32",
+   "ok": true
+  },
+  {
+   "detail": {
+    "R_formula": 4488,
+    "R_grouped": 4488,
+    "n_dirs": 33,
+    "sigma_max": 17,
+    "sigma_min": 17
+   },
+   "name": "V2_R_grouping_q32",
+   "ok": true
+  },
+  {
+   "detail": {
+    "R": 3720,
+    "k1449": [
+     0,
+     3720
+    ],
+    "verifier": [
+     0,
+     3720,
+     32240
+    ]
+   },
+   "name": "V3_secant_chart_q32",
+   "ok": true
+  },
+  {
+   "detail": {
+    "R": 3720,
+    "verifier": [
+     1240,
+     0,
+     34720
+    ]
+   },
+   "name": "V4_tangent_chart_q32",
+   "ok": true
+  },
+  {
+   "detail": null,
+   "name": "V5_published_table_vs_closed_forms",
+   "ok": true
+  },
+  {
+   "detail": null,
+   "name": "V6_k1449_secant_R_identity",
+   "ok": true
+  }
+ ],
+ "n_checks": 33,
+ "n_pass": 33
+}
