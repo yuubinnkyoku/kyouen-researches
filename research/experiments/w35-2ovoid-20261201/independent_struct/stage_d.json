@@ -1,0 +1,171 @@
+{
+ "spread_search": {
+  "count": 3,
+  "nodes": 605,
+  "sols": [
+   [
+    0,
+    7,
+    14,
+    21,
+    28,
+    35,
+    58,
+    62,
+    66,
+    75,
+    79,
+    83,
+    87,
+    91,
+    100,
+    104,
+    108,
+    112,
+    116,
+    125,
+    129,
+    133,
+    137,
+    141,
+    150,
+    154
+   ],
+   [
+    0,
+    7,
+    14,
+    21,
+    28,
+    35,
+    59,
+    63,
+    67,
+    71,
+    80,
+    84,
+    88,
+    92,
+    96,
+    105,
+    109,
+    113,
+    117,
+    121,
+    130,
+    134,
+    138,
+    142,
+    146,
+    155
+   ],
+   [
+    0,
+    7,
+    15,
+    23,
+    26,
+    34,
+    56,
+    64,
+    67,
+    75,
+    78,
+    81,
+    89,
+    92,
+    100,
+    103,
+    106,
+    114,
+    117,
+    125,
+    128,
+    131,
+    139,
+    142,
+    150,
+    153
+   ]
+  ],
+  "timeout": false,
+  "hit_cap": false,
+  "complete": true,
+  "seconds": 0.0
+ },
+ "max_partial_spread": {
+  "n_meeting_pairs": 2340,
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "optimum": 26.0,
+  "size": 26,
+  "lines": [
+   4,
+   6,
+   14,
+   21,
+   29,
+   31,
+   36,
+   43,
+   50,
+   52,
+   62,
+   70,
+   71,
+   79,
+   88,
+   94,
+   96,
+   102,
+   113,
+   120,
+   124,
+   126,
+   137,
+   143,
+   150,
+   151
+  ],
+  "point_cover": 156,
+  "pairwise_skew": true
+ },
+ "split_of_2ovoid": {
+  "n_edges": 156,
+  "n_vertices": 52,
+  "degrees": [
+   6
+  ],
+  "bipartite": false,
+  "n_components": 1,
+  "odd_cycle_example": [
+   87,
+   117
+  ],
+  "n_proper_2colorings": 0,
+  "class_sizes": {
+   "0": 23,
+   "1": 29
+  },
+  "class_line_hist": {
+   "0": {
+    "0": 32,
+    "1": 110,
+    "2": 14
+   },
+   "1": {
+    "0": 14,
+    "1": 110,
+    "2": 32
+   }
+  }
+ },
+ "counting": {
+  "points": 156,
+  "lines": 156,
+  "points_per_line": 6,
+  "spread_would_need": 26,
+  "incidence_bound": 156
+ },
+ "seconds_total": 0.95
+}

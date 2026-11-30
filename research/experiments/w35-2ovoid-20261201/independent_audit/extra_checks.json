@@ -1,0 +1,119 @@
+{
+ "w35_characterisation": {
+  "size": 52,
+  "line_histogram": {
+   "2": 156
+  },
+  "planes_total": 156,
+  "plane_histogram_two_valued": true,
+  "plane_intersection_histogram": {
+   "7": 52,
+   "12": 104
+  },
+  "plane_histogram_on_S_points": {
+   "7": 52
+  },
+  "plane_histogram_off_S_points": {
+   "12": 104
+  },
+  "sum_over_planes_of_intersection": 1612,
+  "52_times_31": 1612,
+  "52_times_7_plus_104_times_12": 1612,
+  "collinear_partner_histogram": {
+   "6": 52
+  },
+  "induced_graph": {
+   "vertices": 52,
+   "edges": 156,
+   "triangles": 0,
+   "edge_formula": 156
+  },
+  "matches_artifact": true,
+  "artifact_diffs": {}
+ },
+ "w33_hemisystem": {
+  "found": true,
+  "nodes": 19,
+  "size": 20,
+  "line_histogram": {
+   "2": 40
+  },
+  "planes": {
+   "histogram": {
+    "5": 20,
+    "8": 20
+   },
+   "inside": {
+    "5": 20
+   },
+   "outside": {
+    "8": 20
+   }
+  },
+  "size_formula": 20,
+  "sum_check": {
+   "20_times_13": 260,
+   "20_times_5_plus_20_times_8": 260
+  }
+ },
+ "w37": {
+  "v": 400,
+  "b": 400,
+  "line_size_set": [
+   8
+  ],
+  "point_degree_set": [
+   8
+  ],
+  "srg": {
+   "lambda_set": [
+    6
+   ],
+   "mu_set": [
+    8
+   ],
+   "degree_set": [
+    56
+   ],
+   "is_srg": true
+  },
+  "spectrum": {
+   "eigenvalues": [
+    56,
+    6,
+    -8
+   ],
+   "multiplicities": [
+    1,
+    224,
+    175
+   ],
+   "trace": 0,
+   "sum_sq": 22400,
+   "vk": 22400
+  },
+  "rank_from_srg": 225,
+  "corank_from_srg": 175,
+  "closed_form_rank": 225,
+  "closed_form_corank": 175,
+  "artifact_rank": 225,
+  "artifact_corank": 175,
+  "ovoid_size": 200,
+  "ovoid_distinct": 200,
+  "ovoid_in_range": true,
+  "ovoid_line_histogram": {
+   "4": 400
+  },
+  "ovoid_is_4_ovoid": true,
+  "complement_size": 200,
+  "complement_line_histogram": {
+   "4": 400
+  },
+  "size_formula_m_q2plus1": 200,
+  "artifact_line_histogram": {
+   "4": 400
+  },
+  "artifact_m": 4,
+  "artifact_size": 200
+ }
+}

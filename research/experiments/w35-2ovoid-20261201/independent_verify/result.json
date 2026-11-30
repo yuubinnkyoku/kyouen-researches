@@ -1,0 +1,133 @@
+{
+ "ordering_matched": true,
+ "verified": true,
+ "size": 52,
+ "line_histogram": {
+  "2": 156
+ },
+ "plane_histogram": {
+  "7": 52,
+  "12": 104
+ },
+ "plane_values": [
+  7,
+  12
+ ],
+ "two_intersection_set": true,
+ "collinear_partners_histogram": {
+  "6": 52
+ },
+ "induced_graph": {
+  "vertices": 52,
+  "edges": 156,
+  "degrees": {
+   "6": 52
+  },
+  "degree_sequence": [
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "regular": true,
+  "triangles": 0,
+  "bipartite": false,
+  "components": 1,
+  "component_sizes": [
+   52
+  ],
+  "colouring_classes": null
+ },
+ "complement_size": 104,
+ "complement_line_histogram": {
+  "4": 156
+ },
+ "lines_inside": 0,
+ "two_space_intersections": {
+  "all_2spaces": {
+   "0": 88,
+   "1": 168,
+   "2": 294,
+   "3": 168,
+   "4": 88
+  },
+  "isotropic": {
+   "2": 156
+  },
+  "nonisotropic": {
+   "0": 88,
+   "1": 168,
+   "2": 138,
+   "3": 168,
+   "4": 88
+  },
+  "nonisotropic_full": 0
+ },
+ "orbit_size": "at least 400001",
+ "orbit_lower_bound": 400001,
+ "stabiliser_order": "at most 11",
+ "group": "PSp(4,5)",
+ "order_psp": 4680000,
+ "orbit_complete": false,
+ "random_lower_bound": 2994,
+ "lower_bound_stabiliser": 11,
+ "group_order_sp": 9360000,
+ "group_order_psp": 4680000,
+ "seconds": 20.48,
+ "source_claim": {
+  "size": 52,
+  "histogram": {
+   "2": 156
+  },
+  "t": 2
+ },
+ "indexing": "points = sorted canonical reps (first nonzero coord = 1) of 1D subspaces of F_5^4, lexicographic order"
+}

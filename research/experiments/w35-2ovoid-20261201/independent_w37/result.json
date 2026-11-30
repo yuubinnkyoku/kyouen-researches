@@ -1,0 +1,318 @@
+{
+ "board": {
+  "point_set": "1-dim subspaces of F_7^4 (400 points)",
+  "line_set": "totally isotropic 2-spaces for B(x,y)=x0*y1-x1*y0+x2*y3-x3*y2 (400 lines)",
+  "points": 400,
+  "lines": 400,
+  "points_per_line": [
+   8
+  ],
+  "lines_per_point": [
+   8
+  ],
+  "collinear_pairs": 11200,
+  "collinearity_graph": "SRG(400,56,6,8)",
+  "max_point_index": 399,
+  "index_convention": "points sorted lexicographically as normalized 4-tuples over F_7"
+ },
+ "rank_A": 225,
+ "corank": 175,
+ "found": true,
+ "m": 4,
+ "size": 200,
+ "ovoid": [
+  2,
+  7,
+  8,
+  9,
+  11,
+  14,
+  16,
+  17,
+  18,
+  22,
+  23,
+  24,
+  26,
+  27,
+  28,
+  30,
+  31,
+  35,
+  39,
+  42,
+  43,
+  47,
+  49,
+  50,
+  53,
+  58,
+  59,
+  62,
+  63,
+  65,
+  66,
+  68,
+  69,
+  70,
+  71,
+  73,
+  74,
+  75,
+  78,
+  79,
+  80,
+  83,
+  84,
+  85,
+  87,
+  90,
+  91,
+  92,
+  93,
+  94,
+  97,
+  98,
+  100,
+  103,
+  104,
+  106,
+  108,
+  111,
+  112,
+  115,
+  119,
+  121,
+  123,
+  124,
+  127,
+  132,
+  134,
+  135,
+  139,
+  141,
+  142,
+  145,
+  146,
+  149,
+  150,
+  151,
+  152,
+  154,
+  155,
+  157,
+  158,
+  161,
+  165,
+  166,
+  167,
+  168,
+  170,
+  174,
+  176,
+  177,
+  178,
+  179,
+  181,
+  182,
+  183,
+  184,
+  189,
+  190,
+  191,
+  193,
+  195,
+  204,
+  205,
+  207,
+  209,
+  211,
+  213,
+  218,
+  219,
+  221,
+  223,
+  224,
+  226,
+  227,
+  230,
+  231,
+  232,
+  234,
+  235,
+  236,
+  240,
+  242,
+  243,
+  252,
+  253,
+  254,
+  255,
+  259,
+  260,
+  262,
+  264,
+  265,
+  269,
+  271,
+  276,
+  279,
+  281,
+  284,
+  285,
+  289,
+  291,
+  292,
+  295,
+  296,
+  297,
+  298,
+  299,
+  303,
+  304,
+  305,
+  307,
+  311,
+  313,
+  314,
+  317,
+  318,
+  322,
+  323,
+  324,
+  325,
+  326,
+  327,
+  328,
+  330,
+  331,
+  332,
+  333,
+  334,
+  335,
+  337,
+  339,
+  340,
+  341,
+  344,
+  346,
+  348,
+  349,
+  351,
+  354,
+  355,
+  357,
+  363,
+  365,
+  371,
+  373,
+  374,
+  377,
+  380,
+  381,
+  382,
+  383,
+  385,
+  386,
+  387,
+  389,
+  391,
+  392,
+  393,
+  394,
+  398
+ ],
+ "line_histogram": {
+  "4": 400
+ },
+ "method": "randomised tabu search (C, 16-core) on the penalty F = sum over the 400 lines of (sum_{p in L} z_p)^2 with z = 2x-1 in {+1,-1}^400 (equivalent to a max-cut instance with target value 6400); unit-flip moves with incremental line sums, tabu tenure 6-24, aspiration, random perturbation on stagnation. Each candidate verified exactly from scratch (independent board rebuild, all 400 line sums recomputed in integer arithmetic, plus M^T x = 4*1 and z in ker N^T).",
+ "seconds": 0.1,
+ "best_penalty": 0,
+ "penalty_definition": "F = sum_L (|L cap S| - 4)^2 summed over the 400 lines (0 iff 4-ovoid)",
+ "valid_solution_file": "sol_1.txt",
+ "seeds_tried": 21,
+ "seeds_solved": 21,
+ "distinct_4_ovoids_found": 21,
+ "all_candidates_verified": {
+  "sol_1.txt": {
+   "4": 400
+  },
+  "sol_2.txt": {
+   "4": 400
+  },
+  "sol_3.txt": {
+   "4": 400
+  },
+  "sol_4.txt": {
+   "4": 400
+  },
+  "sol_5.txt": {
+   "4": 400
+  },
+  "sol_6.txt": {
+   "4": 400
+  },
+  "sol_7.txt": {
+   "4": 400
+  },
+  "sol_8.txt": {
+   "4": 400
+  },
+  "sol_9.txt": {
+   "4": 400
+  },
+  "sol_10.txt": {
+   "4": 400
+  },
+  "sol_11.txt": {
+   "4": 400
+  },
+  "sol_12.txt": {
+   "4": 400
+  },
+  "sol_13.txt": {
+   "4": 400
+  },
+  "sol_14.txt": {
+   "4": 400
+  },
+  "sol_15.txt": {
+   "4": 400
+  },
+  "sol_16.txt": {
+   "4": 400
+  },
+  "sol_17.txt": {
+   "4": 400
+  },
+  "sol_18.txt": {
+   "4": 400
+  },
+  "sol_19.txt": {
+   "4": 400
+  },
+  "sol_20.txt": {
+   "4": 400
+  },
+  "sol_21.txt": {
+   "4": 400
+  }
+ },
+ "tabu_steps_to_first_solution": 2333,
+ "rank_certificate": {
+  "rank_mod_p_exact_elimination": {
+   "2147483647": 225,
+   "1000000007": 225,
+   "1000003": 225,
+   "65521": 225
+  },
+  "kernel_dim_proved_by_group_orbit_of_ovoids": 175,
+  "argument": "rank_Q >= rank_p = 225 for p in {2147483647, 1000000007, 1000003, 65521} (reduction mod p can only lower the rank), and rank_Q <= 400-175 = 225 because 175 independent integer vectors in ker(N^T) are exhibited (four 4-ovoids and their images under the 400 Sp(4,7) transvections tau_a(x)=x+B(x,a)a; F_p-rank of that integer family is exactly 175, a lower bound for its Q-rank).  Hence rank_Q = 225, corank = 175.",
+  "spectrum_collinearity_graph": {
+   "-8.0": 175,
+   "6.0": 224,
+   "56.0": 1
+  }
+ },
+ "wall_clock_total_seconds": 3.81
+}

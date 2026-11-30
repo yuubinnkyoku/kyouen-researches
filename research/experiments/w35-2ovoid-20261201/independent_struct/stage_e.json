@@ -1,0 +1,200 @@
+{
+ "generators": [
+  "tau_e0",
+  "tau_e1",
+  "tau_e2",
+  "tau_e3",
+  "tau_e0+e2",
+  "tau_e1+e3",
+  "D1",
+  "D2",
+  "S",
+  "W"
+ ],
+ "all_generators_symplectic": true,
+ "order_Sp45_formula": 9360000,
+ "point_orbit_size": 156,
+ "n_neighbours_of_point": 30,
+ "ordered_pair_orbit_size": 156,
+ "point_stabiliser_orbit_sizes": [
+  156
+ ],
+ "point_stabiliser_orbit_representatives": {
+  "156": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "two_ovoid": {
+  "name": "stored_2ovoid",
+  "size": 52,
+  "line_hist": {
+   "2": 156
+  },
+  "n_words_tested": 2488,
+  "n_words_stabilising": 1,
+  "order_of_generated_stabiliser_lower_bound": 1,
+  "stabiliser_subgroup_complete": true,
+  "word_test_seconds": 1.68,
+  "orbit_lower_bound": 90702,
+  "orbit_complete": false,
+  "orbit_seconds": 2.93,
+  "stabiliser_order_upper_bound": 103.195,
+  "members_of_orbit": null,
+  "which_others_in_orbit": []
+ },
+ "three_ovoid": {
+  "name": "3ovoid",
+  "size": 78,
+  "line_hist": {
+   "3": 156
+  },
+  "n_words_tested": 2488,
+  "n_words_stabilising": 1,
+  "order_of_generated_stabiliser_lower_bound": 1,
+  "stabiliser_subgroup_complete": true,
+  "word_test_seconds": 2.54,
+  "orbit_lower_bound": 93812,
+  "orbit_complete": false,
+  "orbit_seconds": 5.61,
+  "stabiliser_order_upper_bound": 99.774,
+  "members_of_orbit": null,
+  "which_others_in_orbit": []
+ },
+ "invariants_of_2ovoids": [
+  {
+   "index": "stored",
+   "degrees": [
+    6
+   ],
+   "n_edges": 156,
+   "common_neighbour_hist": {
+    "0": 684,
+    "1": 504,
+    "2": 138
+   },
+   "triangles": 0
+  },
+  {
+   "index": "new1",
+   "degrees": [
+    6
+   ],
+   "n_edges": 156,
+   "common_neighbour_hist": {
+    "0": 684,
+    "1": 504,
+    "2": 138
+   },
+   "triangles": 0
+  },
+  {
+   "index": "new2",
+   "degrees": [
+    6
+   ],
+   "n_edges": 156,
+   "common_neighbour_hist": {
+    "0": 720,
+    "1": 432,
+    "2": 174
+   },
+   "triangles": 0
+  },
+  {
+   "index": "new3",
+   "degrees": [
+    6
+   ],
+   "n_edges": 156,
+   "common_neighbour_hist": {
+    "0": 684,
+    "1": 504,
+    "2": 138
+   },
+   "triangles": 0
+  },
+  {
+   "index": "new4",
+   "degrees": [
+    6
+   ],
+   "n_edges": 156,
+   "common_neighbour_hist": {
+    "0": 684,
+    "1": 504,
+    "2": 138
+   },
+   "triangles": 0
+  },
+  {
+   "index": "new5",
+   "degrees": [
+    6
+   ],
+   "n_edges": 156,
+   "common_neighbour_hist": {
+    "0": 684,
+    "1": 504,
+    "2": 138
+   },
+   "triangles": 0
+  }
+ ],
+ "set_comparison": [
+  {
+   "index": 0,
+   "size_inter": 26,
+   "line_hist_of_inter": {
+    "0": 29,
+    "1": 98,
+    "2": 29
+   },
+   "equal_sets": false
+  },
+  {
+   "index": 1,
+   "size_inter": 22,
+   "line_hist_of_inter": {
+    "0": 41,
+    "1": 98,
+    "2": 17
+   },
+   "equal_sets": false
+  },
+  {
+   "index": 2,
+   "size_inter": 26,
+   "line_hist_of_inter": {
+    "0": 27,
+    "1": 102,
+    "2": 27
+   },
+   "equal_sets": false
+  },
+  {
+   "index": 3,
+   "size_inter": 28,
+   "line_hist_of_inter": {
+    "0": 22,
+    "1": 100,
+    "2": 34
+   },
+   "equal_sets": false
+  },
+  {
+   "index": 4,
+   "size_inter": 28,
+   "line_hist_of_inter": {
+    "0": 21,
+    "1": 102,
+    "2": 33
+   },
+   "equal_sets": false
+  }
+ ],
+ "n_new_2ovoids_found": 5
+}

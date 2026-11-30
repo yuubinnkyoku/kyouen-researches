@@ -1,0 +1,26 @@
+{
+ "order_2_4": {
+  "order": [
+   2,
+   4
+  ],
+  "status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "want_points": 27,
+  "want_lines": 45,
+  "solution": null,
+  "seconds": 0.02
+ },
+ "order_4_2": {
+  "order": [
+   4,
+   2
+  ],
+  "status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "want_points": 45,
+  "want_lines": 27,
+  "solution": null,
+  "seconds": 0.02
+ }
+}

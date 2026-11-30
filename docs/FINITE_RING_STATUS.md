@@ -266,8 +266,9 @@ K(13)≥10（K1058 訂正）、s(13)=7 はランダム測定値。
   GQ では `A A^T = A_coll + (q+1)I` から**余階数 = 固有値 −(q+1) の重複度**。
   **`W(3,5)` の CIS は {0,2,3,4,6}（K1473）**: t=1 は 0 解（ovoid 無し）、t=2 に 52 点の集合を構成し、
   全 156 直線とちょうど 2 点で交わることを確認（補集合は 104 点の 4-ovoid）。
-  文献では奇 q の非自明値は m=(q+1)/2 のみが知られ BLP 2009 の問い 9.3(a) が未解決とされるため、
-  m=2,4 の既知性は要確認として扱う。
+  奇 q では m=2 とすべての偶数 m が存在する（Bamberg–Law–Penttila, Combinatorica 29 (2009) 定理 5.1・系 5.2）。
+  未解決なのは奇数 m > (q+1)/2 のみ（同論文の問い 9.3(a)）。本計算の 52 点はその明示証明書。
+  W(3,7) でも 200 点の 4-ovoid を構成（偶数 m は BLT により存在、m=3,5 が未解決）。
 - 実験: [s-parameter-kyouen-20261125](../research/experiments/s-parameter-kyouen-20261125/report.md)・[parity-characterization-20261125](../research/experiments/parity-characterization-20261125/report.md)・[GQ(2,2)](../research/experiments/gq22-spread-blocking-20261201/README.md)・[W(3,3)](../research/experiments/w33-ovoid-20261201/README.md)・[W(3,3) blocking](../research/experiments/w33-blocking-20261201/README.md)・[W(3,3) hemisystem](../research/experiments/w33-hemisystem-20261201/README.md)・[CIS](../research/experiments/cis-constant-intersection-20261201/README.md)
 
 ## 0c. 高速な反転平面構成（新）

@@ -1,0 +1,78 @@
+{
+ "polar_planes": {
+  "planes_with_7": 52,
+  "planes_with_12": 104,
+  "radical_in_S_and_7": 52,
+  "radical_not_in_S_and_12": 104,
+  "other_combinations": {},
+  "note": "the 52 planes meeting S in 7 points are exactly the polars p^perp, p in S"
+ },
+ "orthogonal_in_S_including_self": {
+  "7": 52
+ },
+ "span_dimension": 4,
+ "lambda_distribution": {
+  "0": 156
+ },
+ "mu_distribution": {
+  "0": 528,
+  "1": 504,
+  "2": 138
+ },
+ "strongly_regular": false,
+ "girth": 4,
+ "bipartite": false,
+ "colour_classes": [
+  8,
+  25
+ ],
+ "four_cycles": 138,
+ "spectrum": {
+  "-4.13694": 1,
+  "-4.027179": 2,
+  "-3.97512": 1,
+  "-3.376947": 1,
+  "-3.235906": 2,
+  "-3.086255": 1,
+  "-2.950279": 1,
+  "-2.859523": 1,
+  "-2.698414": 1,
+  "-2.511029": 2,
+  "-1.970046": 2,
+  "-1.582767": 1,
+  "-1.07534": 1,
+  "-1.0": 4,
+  "-0.315731": 1,
+  "-0.183": 1,
+  "-0.113615": 2,
+  "0.0": 1,
+  "0.040681": 2,
+  "0.381966": 1,
+  "0.90383": 1,
+  "1.040539": 1,
+  "1.056743": 2,
+  "1.368134": 1,
+  "1.425859": 1,
+  "1.578776": 1,
+  "1.61636": 2,
+  "2.0": 1,
+  "2.410697": 2,
+  "2.608074": 2,
+  "2.618034": 1,
+  "2.687945": 1,
+  "2.727939": 1,
+  "3.034816": 1,
+  "3.038813": 1,
+  "3.125219": 2,
+  "3.433665": 1,
+  "6.0": 1
+ },
+ "wl_classes": 1,
+ "aut_trivial_from_1wl": false,
+ "graph_aut_order": 8,
+ "orbit_size": null,
+ "stabiliser_order": null,
+ "stabiliser_exact": false,
+ "orbit_reasoning": "Aut(induced graph)=1 and S spans F_5^4 => pointwise stabiliser trivial => Stab(S)=1 => orbit=|PSp(4,5)|",
+ "seconds": 41.41
+}

@@ -1,0 +1,40 @@
+{
+ "board": {
+  "v": 156,
+  "b": 156,
+  "k": 6,
+  "r": 6,
+  "lines": 156,
+  "checks": {
+   "v_156": true,
+   "b_156": true,
+   "all_lines_size_6": true,
+   "r_6": true,
+   "pairs_at_most_one_line": true,
+   "num_collinear_pairs": 2340,
+   "num_all_pairs": 12090,
+   "total_incidences_936": true,
+   "points_covered": true
+  },
+  "num_collinear_pairs": 2340,
+  "num_all_pairs": 12090
+ },
+ "identity_NNt_eq_A_plus_6I": true,
+ "identity_srg_156_30_4_6": true,
+ "edges": 2340,
+ "spectrum": {
+  "30": 1,
+  "4": 90,
+  "-6": 65
+ },
+ "rank_A_collinearity": 156,
+ "rank_A_plus_6I": 91,
+ "rank_incidence_N": 91,
+ "rank_mod_crosscheck": {
+  "A": 156,
+  "A+6I": 91,
+  "N": 91
+ },
+ "eigenvalue_minus6_multiplicity": 65,
+ "seconds": 5.91
+}
