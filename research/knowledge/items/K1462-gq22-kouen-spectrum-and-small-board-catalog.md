@@ -46,6 +46,9 @@ artifacts:
 - path: research/experiments/gq22-spread-blocking-20261201/independent_structure/result.json
   role: certificate
   note: 極小ブロッキング集合と極大安全集合の集合レベルの同定、双対性の全サイズ検査
+- path: research/experiments/gq22-spread-blocking-20261201/independent_desc/result.json
+  role: certificate
+  note: 極大安全集合と極小ブロッキング集合の記述（三角形 2 個・星＋三角形・固定 2 元集合・E(K_5)・K_{3,3}）の集合一致検査
 - path: research/experiments/gq22-spread-blocking-20261201/independent_scan/SCAN.md
   role: data
   note: リポジトリ全体の盤カタログ走査（最小 Grundy 2/3/4 盤と未記録の穴）
