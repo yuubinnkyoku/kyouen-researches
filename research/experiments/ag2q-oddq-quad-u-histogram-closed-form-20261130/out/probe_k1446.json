@@ -1,0 +1,708 @@
+{
+ "kit": "K1446",
+ "generated_by": "probe_k1446.js (phased)",
+ "deterministic": "LCG seed 0x12345678, fixed iteration orders, no Date/random in data paths",
+ "all_pass": true,
+ "n_checks": 30,
+ "checks": [
+  {
+   "id": "C1-3",
+   "desc": "exhaustive arc count == closed form N_quad(q)",
+   "pass": true,
+   "payload": {
+    "n": 234,
+    "expected": 234
+   }
+  },
+  {
+   "id": "C2-3",
+   "desc": "diagonal points distinct & non-collinear & sides avoid vertices (all arcs)",
+   "pass": true,
+   "payload": {
+    "bad_distinct": 0,
+    "bad_noncollinear": 0,
+    "bad_side_avoid": 0
+   }
+  },
+  {
+   "id": "C3-3",
+   "desc": "per-arc histogram {3, 3(q-3), (q-3)^2} + S-avoiding line count + u=6-held (full sweep, every arc)",
+   "pass": true,
+   "payload": {
+    "T4": 702,
+    "T5": 0,
+    "T6": 0
+   }
+  },
+  {
+   "id": "C4-3",
+   "desc": "totals T4/T5/T6 == closed forms",
+   "pass": true,
+   "payload": {
+    "T4": 702,
+    "T5": 0,
+    "T6": 0
+   }
+  },
+  {
+   "id": "C1-5",
+   "desc": "exhaustive arc count == closed form N_quad(q)",
+   "pass": true,
+   "payload": {
+    "n": 15500,
+    "expected": 15500
+   }
+  },
+  {
+   "id": "C2-5",
+   "desc": "diagonal points distinct & non-collinear & sides avoid vertices (all arcs)",
+   "pass": true,
+   "payload": {
+    "bad_distinct": 0,
+    "bad_noncollinear": 0,
+    "bad_side_avoid": 0
+   }
+  },
+  {
+   "id": "C3-5",
+   "desc": "per-arc histogram {3, 3(q-3), (q-3)^2} + S-avoiding line count + u=6-held (full sweep, every arc)",
+   "pass": true,
+   "payload": {
+    "T4": 46500,
+    "T5": 93000,
+    "T6": 62000
+   }
+  },
+  {
+   "id": "C4-5",
+   "desc": "totals T4/T5/T6 == closed forms",
+   "pass": true,
+   "payload": {
+    "T4": 46500,
+    "T5": 93000,
+    "T6": 62000
+   }
+  },
+  {
+   "id": "C1-7",
+   "desc": "exhaustive arc count == closed form N_quad(q)",
+   "pass": true,
+   "payload": {
+    "n": 234612,
+    "expected": 234612
+   }
+  },
+  {
+   "id": "C2-7",
+   "desc": "diagonal points distinct & non-collinear & sides avoid vertices (all arcs)",
+   "pass": true,
+   "payload": {
+    "bad_distinct": 0,
+    "bad_noncollinear": 0,
+    "bad_side_avoid": 0
+   }
+  },
+  {
+   "id": "C3-7",
+   "desc": "per-arc histogram {3, 3(q-3), (q-3)^2} + S-avoiding line count + u=6-held (full sweep, every arc)",
+   "pass": true,
+   "payload": {
+    "T4": 703836,
+    "T5": 2815344,
+    "T6": 3753792
+   }
+  },
+  {
+   "id": "C4-7",
+   "desc": "totals T4/T5/T6 == closed forms",
+   "pass": true,
+   "payload": {
+    "T4": 703836,
+    "T5": 2815344,
+    "T6": 3753792
+   }
+  },
+  {
+   "id": "C5",
+   "desc": "T4(5)=46500 and T4(7)=703836 match K1445 published contrast counts",
+   "pass": true,
+   "payload": {
+    "q5": 46500,
+    "q7": 703836
+   }
+  },
+  {
+   "id": "C6-9",
+   "desc": "exhaustive arc count == N_quad(q) + diagonal facts (distinct / non-collinear / sides avoid vertices)",
+   "pass": true,
+   "payload": {
+    "q": 9,
+    "n_arcs": 1769040,
+    "n_arcs_expected": 1769040,
+    "arcs_match": true,
+    "bad_distinct": 0,
+    "bad_noncollinear": 0,
+    "bad_side_avoid": 0
+   }
+  },
+  {
+   "id": "C6-11",
+   "desc": "exhaustive arc count == N_quad(q) + diagonal facts (distinct / non-collinear / sides avoid vertices)",
+   "pass": true,
+   "payload": {
+    "q": 11,
+    "n_arcs": 8851150,
+    "n_arcs_expected": 8851150,
+    "arcs_match": true,
+    "bad_distinct": 0,
+    "bad_noncollinear": 0,
+    "bad_side_avoid": 0
+   }
+  },
+  {
+   "id": "C7-9",
+   "desc": "sampled per-arc histogram {3, 3(q-3), (q-3)^2} + u=6-held",
+   "pass": true,
+   "payload": {
+    "q": 9,
+    "samples": 20000,
+    "bad_histogram": 0,
+    "u_direct_mismatch": 0
+   }
+  },
+  {
+   "id": "C7-11",
+   "desc": "sampled per-arc histogram {3, 3(q-3), (q-3)^2} + u=6-held",
+   "pass": true,
+   "payload": {
+    "q": 11,
+    "samples": 20000,
+    "bad_histogram": 0,
+    "u_direct_mismatch": 0
+   }
+  },
+  {
+   "id": "C7-13",
+   "desc": "sampled per-arc histogram {3, 3(q-3), (q-3)^2} + u=6-held",
+   "pass": true,
+   "payload": {
+    "q": 13,
+    "samples": 20000,
+    "bad_histogram": 0,
+    "u_direct_mismatch": 0
+   }
+  },
+  {
+   "id": "C7-17",
+   "desc": "sampled per-arc histogram {3, 3(q-3), (q-3)^2} + u=6-held",
+   "pass": true,
+   "payload": {
+    "q": 17,
+    "samples": 5000,
+    "bad_histogram": 0,
+    "u_direct_mismatch": 0
+   }
+  },
+  {
+   "id": "C7-19",
+   "desc": "sampled per-arc histogram {3, 3(q-3), (q-3)^2} + u=6-held",
+   "pass": true,
+   "payload": {
+    "q": 19,
+    "samples": 3000,
+    "bad_histogram": 0,
+    "u_direct_mismatch": 0
+   }
+  },
+  {
+   "id": "C7-23",
+   "desc": "sampled per-arc histogram {3, 3(q-3), (q-3)^2} + u=6-held",
+   "pass": true,
+   "payload": {
+    "q": 23,
+    "samples": 2000,
+    "bad_histogram": 0,
+    "u_direct_mismatch": 0
+   }
+  },
+  {
+   "id": "C7-25",
+   "desc": "sampled per-arc histogram {3, 3(q-3), (q-3)^2} + u=6-held",
+   "pass": true,
+   "payload": {
+    "q": 25,
+    "samples": 2000,
+    "bad_histogram": 0,
+    "u_direct_mismatch": 0
+   }
+  },
+  {
+   "id": "C8-5",
+   "desc": "conic route: #nondegenerate conics == q^2(q^3-1), conics through a 4-arc == q-2, N routes match",
+   "pass": true,
+   "payload": {
+    "q": 5,
+    "conics": 3100,
+    "conics_expected": 3100,
+    "conics_match": true,
+    "arcs_through_ok": 500,
+    "arcs_through_bad": 0,
+    "N_conic_route": 15500,
+    "N_ordered_route": 15500,
+    "N_match": true
+   }
+  },
+  {
+   "id": "C8-7",
+   "desc": "conic route: #nondegenerate conics == q^2(q^3-1), conics through a 4-arc == q-2, N routes match",
+   "pass": true,
+   "payload": {
+    "q": 7,
+    "conics": 16758,
+    "conics_expected": 16758,
+    "conics_match": true,
+    "arcs_through_ok": 200,
+    "arcs_through_bad": 0,
+    "N_conic_route": 234612,
+    "N_ordered_route": 234612,
+    "N_match": true
+   }
+  },
+  {
+   "id": "C9-4",
+   "desc": "char2: diagonal points collinear 100%, held=2 lines absent, u=6-held (K1445 Thm D re-derivation)",
+   "pass": true,
+   "payload": {
+    "q": 4,
+    "samples": 5000,
+    "bad": 0,
+    "diag_collinear_bad": 0,
+    "held2_lines": 0,
+    "u_direct_mismatch": 0
+   }
+  },
+  {
+   "id": "C9-8",
+   "desc": "char2: diagonal points collinear 100%, held=2 lines absent, u=6-held (K1445 Thm D re-derivation)",
+   "pass": true,
+   "payload": {
+    "q": 8,
+    "samples": 5000,
+    "bad": 0,
+    "diag_collinear_bad": 0,
+    "held2_lines": 0,
+    "u_direct_mismatch": 0
+   }
+  },
+  {
+   "id": "C9-16",
+   "desc": "char2: diagonal points collinear 100%, held=2 lines absent, u=6-held (K1445 Thm D re-derivation)",
+   "pass": true,
+   "payload": {
+    "q": 16,
+    "samples": 5000,
+    "bad": 0,
+    "diag_collinear_bad": 0,
+    "held2_lines": 0,
+    "u_direct_mismatch": 0
+   }
+  },
+  {
+   "id": "C9-32",
+   "desc": "char2: diagonal points collinear 100%, held=2 lines absent, u=6-held (K1445 Thm D re-derivation)",
+   "pass": true,
+   "payload": {
+    "q": 32,
+    "samples": 5000,
+    "bad": 0,
+    "diag_collinear_bad": 0,
+    "held2_lines": 0,
+    "u_direct_mismatch": 0
+   }
+  },
+  {
+   "id": "C10a",
+   "desc": "polynomial identity: ordered-route numerator x (q-2) == conic-route numerator x (q-2) [exact integer coefficients]",
+   "pass": true,
+   "payload": null
+  },
+  {
+   "id": "C10b",
+   "desc": "N_quad(q) integer for all odd prime powers <= 64 (24 | numerator)",
+   "pass": true,
+   "payload": 21
+  }
+ ],
+ "data": {
+  "phase1": {
+   "exhaustive_sweep": [
+    {
+     "q": 3,
+     "n_arcs": 234,
+     "n_arcs_expected": 234,
+     "arcs_match": true,
+     "bad_distinct": 0,
+     "bad_noncollinear": 0,
+     "bad_side_avoid": 0,
+     "full_sweep": true,
+     "sweep_histogram_const": true,
+     "u_direct_match": true,
+     "T4": 702,
+     "T5": 0,
+     "T6": 0,
+     "T4_expected": 702,
+     "T5_expected": 0,
+     "T6_expected": 0,
+     "avoid_per_arc": 3
+    },
+    {
+     "q": 5,
+     "n_arcs": 15500,
+     "n_arcs_expected": 15500,
+     "arcs_match": true,
+     "bad_distinct": 0,
+     "bad_noncollinear": 0,
+     "bad_side_avoid": 0,
+     "full_sweep": true,
+     "sweep_histogram_const": true,
+     "u_direct_match": true,
+     "T4": 46500,
+     "T5": 93000,
+     "T6": 62000,
+     "T4_expected": 46500,
+     "T5_expected": 93000,
+     "T6_expected": 62000,
+     "avoid_per_arc": 13
+    },
+    {
+     "q": 7,
+     "n_arcs": 234612,
+     "n_arcs_expected": 234612,
+     "arcs_match": true,
+     "bad_distinct": 0,
+     "bad_noncollinear": 0,
+     "bad_side_avoid": 0,
+     "full_sweep": true,
+     "sweep_histogram_const": true,
+     "u_direct_match": true,
+     "T4": 703836,
+     "T5": 2815344,
+     "T6": 3753792,
+     "T4_expected": 703836,
+     "T5_expected": 2815344,
+     "T6_expected": 3753792,
+     "avoid_per_arc": 31
+    }
+   ],
+   "k1445_consistency": {
+    "q5": 46500,
+    "q7": 703836
+   }
+  },
+  "phase2": {
+   "exhaustive_facts": [
+    {
+     "q": 9,
+     "n_arcs": 1769040,
+     "n_arcs_expected": 1769040,
+     "arcs_match": true,
+     "bad_distinct": 0,
+     "bad_noncollinear": 0,
+     "bad_side_avoid": 0
+    },
+    {
+     "q": 11,
+     "n_arcs": 8851150,
+     "n_arcs_expected": 8851150,
+     "arcs_match": true,
+     "bad_distinct": 0,
+     "bad_noncollinear": 0,
+     "bad_side_avoid": 0
+    }
+   ]
+  },
+  "phase3": {
+   "sampled_sweep": [
+    {
+     "q": 9,
+     "samples": 20000,
+     "bad_histogram": 0,
+     "u_direct_mismatch": 0
+    },
+    {
+     "q": 11,
+     "samples": 20000,
+     "bad_histogram": 0,
+     "u_direct_mismatch": 0
+    },
+    {
+     "q": 13,
+     "samples": 20000,
+     "bad_histogram": 0,
+     "u_direct_mismatch": 0
+    },
+    {
+     "q": 17,
+     "samples": 5000,
+     "bad_histogram": 0,
+     "u_direct_mismatch": 0
+    },
+    {
+     "q": 19,
+     "samples": 3000,
+     "bad_histogram": 0,
+     "u_direct_mismatch": 0
+    },
+    {
+     "q": 23,
+     "samples": 2000,
+     "bad_histogram": 0,
+     "u_direct_mismatch": 0
+    },
+    {
+     "q": 25,
+     "samples": 2000,
+     "bad_histogram": 0,
+     "u_direct_mismatch": 0
+    }
+   ]
+  },
+  "phase4": {
+   "conic_route": [
+    {
+     "q": 5,
+     "conics": 3100,
+     "conics_expected": 3100,
+     "conics_match": true,
+     "arcs_through_ok": 500,
+     "arcs_through_bad": 0,
+     "N_conic_route": 15500,
+     "N_ordered_route": 15500,
+     "N_match": true
+    },
+    {
+     "q": 7,
+     "conics": 16758,
+     "conics_expected": 16758,
+     "conics_match": true,
+     "arcs_through_ok": 200,
+     "arcs_through_bad": 0,
+     "N_conic_route": 234612,
+     "N_ordered_route": 234612,
+     "N_match": true
+    }
+   ]
+  },
+  "phase5": {
+   "char2_contrast": [
+    {
+     "q": 4,
+     "samples": 5000,
+     "bad": 0,
+     "diag_collinear_bad": 0,
+     "held2_lines": 0,
+     "u_direct_mismatch": 0
+    },
+    {
+     "q": 8,
+     "samples": 5000,
+     "bad": 0,
+     "diag_collinear_bad": 0,
+     "held2_lines": 0,
+     "u_direct_mismatch": 0
+    },
+    {
+     "q": 16,
+     "samples": 5000,
+     "bad": 0,
+     "diag_collinear_bad": 0,
+     "held2_lines": 0,
+     "u_direct_mismatch": 0
+    },
+    {
+     "q": 32,
+     "samples": 5000,
+     "bad": 0,
+     "diag_collinear_bad": 0,
+     "held2_lines": 0,
+     "u_direct_mismatch": 0
+    }
+   ]
+  },
+  "phase6": {
+   "closed_form": {
+    "identity_routes": true,
+    "table": [
+     {
+      "q": 3,
+      "N": "234",
+      "T4": "702",
+      "T5": "0",
+      "T6": "0",
+      "integer": true
+     },
+     {
+      "q": 5,
+      "N": "15500",
+      "T4": "46500",
+      "T5": "93000",
+      "T6": "62000",
+      "integer": true
+     },
+     {
+      "q": 7,
+      "N": "234612",
+      "T4": "703836",
+      "T5": "2815344",
+      "T6": "3753792",
+      "integer": true
+     },
+     {
+      "q": 9,
+      "N": "1769040",
+      "T4": "5307120",
+      "T5": "31842720",
+      "T6": "63685440",
+      "integer": true
+     },
+     {
+      "q": 11,
+      "N": "8851150",
+      "T4": "26553450",
+      "T5": "212427600",
+      "T6": "566473600",
+      "integer": true
+     },
+     {
+      "q": 13,
+      "N": "33772284",
+      "T4": "101316852",
+      "T5": "1013168520",
+      "T6": "3377228400",
+      "integer": true
+     },
+     {
+      "q": 17,
+      "N": "289591872",
+      "T4": "868775616",
+      "T5": "12162858624",
+      "T6": "56760006912",
+      "integer": true
+     },
+     {
+      "q": 19,
+      "N": "705585330",
+      "T4": "2116755990",
+      "T5": "33868095840",
+      "T6": "180629844480",
+      "integer": true
+     },
+     {
+      "q": 23,
+      "N": "3256521884",
+      "T4": "9769565652",
+      "T5": "195391313040",
+      "T6": "1302608753600",
+      "integer": true
+     },
+     {
+      "q": 25,
+      "N": "6347250000",
+      "T4": "19041750000",
+      "T5": "418918500000",
+      "T6": "3072069000000",
+      "integer": true
+     },
+     {
+      "q": 27,
+      "N": "11751157782",
+      "T4": "35253473346",
+      "T5": "846083360304",
+      "T6": "6768666882432",
+      "integer": true
+     },
+     {
+      "q": 29,
+      "N": "20817962620",
+      "T4": "62453887860",
+      "T5": "1623801084360",
+      "T6": "14072942731120",
+      "integer": true
+     },
+     {
+      "q": 31,
+      "N": "35498955600",
+      "T4": "106496866800",
+      "T5": "2981912270400",
+      "T6": "27831181190400",
+      "integer": true
+     },
+     {
+      "q": 37,
+      "N": "146243518092",
+      "T4": "438730554276",
+      "T5": "14916838845384",
+      "T6": "169057506914352",
+      "integer": true
+     },
+     {
+      "q": 41,
+      "N": "332502472400",
+      "T4": "997507417200",
+      "T5": "37905281853600",
+      "T6": "480133570145600",
+      "integer": true
+     },
+     {
+      "q": 43,
+      "N": "486738832734",
+      "T4": "1460216498202",
+      "T5": "58408659928080",
+      "T6": "778782132374400",
+      "integer": true
+     },
+     {
+      "q": 47,
+      "N": "991678258552",
+      "T4": "2975034775656",
+      "T5": "130901530128864",
+      "T6": "1919889108556672",
+      "integer": true
+     },
+     {
+      "q": 49,
+      "N": "1384116955200",
+      "T4": "4152350865600",
+      "T5": "191008139817600",
+      "T6": "2928791477203200",
+      "integer": true
+     },
+     {
+      "q": 53,
+      "N": "2593212833484",
+      "T4": "7779638500452",
+      "T5": "388981925022600",
+      "T6": "6483032083710000",
+      "integer": true
+     },
+     {
+      "q": 59,
+      "N": "6116147597990",
+      "T4": "18348442793970",
+      "T5": "1027512796462320",
+      "T6": "19180238867296640",
+      "integer": true
+     },
+     {
+      "q": 61,
+      "N": "7985622843900",
+      "T4": "23956868531700",
+      "T5": "1389498374838600",
+      "T6": "26863635246879600",
+      "integer": true
+     }
+    ]
+   }
+  }
+ }
+}
