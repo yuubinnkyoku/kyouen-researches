@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K1442
   note: external 平行四辺形分類・計数 (q+1)/3 と整合 (count3 再照合)。λ-ラベル簡約は external 系の matching 方程式をスカラー化する道具。
+- type: related
+  target: K1445
+  note: 観察D (external u=4 不在) と定理C の external h 偶数セル (q−4) は K1445 の対角線定理・定理E で全称証明され閉鎖。
 artifacts:
 - path: research/experiments/ag2q-uspectrum-4subsets-20261130/PROOF.md
   role: proof
@@ -40,7 +43,7 @@ artifacts:
 - path: research/experiments/ag2q-uspectrum-4subsets-20261130/fresh_run.sh
   role: reproduce
   note: FRESH-RUN OK (probe+verifier・約2分・全決定性)
-scope: 定理 A/B/C/L は正規形 hyperoval のチャートに限る (LS・monomial への拡張は残務)。観察D (external u=4 不在) は q≤64 の完全列挙に限り全称主張ではない。secant/external の u-ヒストグラム {5,6} 内訳の閉形式は未提出 (データとして kit に記録)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費 (本成果は有限幾何 bookkeeping のみ)。
+scope: 定理 A/B/C/L は正規形 hyperoval のチャートに限る (LS・monomial への拡張は残務)。観察D (external u=4 不在) は q≤64 の完全列挙に限り全称主張ではない (K1445 で全称証明・閉鎖)。secant/external の u-ヒストグラム {5,6} 内訳の閉形式は未提出 (データとして kit に記録)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費 (本成果は有限幾何 bookkeeping のみ)。
 evidence: 宣言 ac5a8fe5 (HEAD pin f8dfbb89・事前登録表・事前実行の開示つき) → kit db5d0aad (8 file fetch-back byte-exact) → 完了log + 本 item。probe 2 走 byte 一致・独立 verifier ALL_OK (2 走 byte 同一)・fresh_run 再実行で同一ハッシュ・宣言の事前登録表と実測の偏差ゼロ。
 ---
 
