@@ -1,0 +1,60 @@
+{
+  "C1_board": {
+    "checks": {
+      "n_points": 400,
+      "n_lines": 400,
+      "row_sums_all_8": true,
+      "col_sums_all_8": true,
+      "line_size_8": true,
+      "N_symmetric": false,
+      "N1_eq_8": true,
+      "graph_k": 56,
+      "graph_regular": true,
+      "srg_400_56_6_8": true,
+      "NNT_eq_8I_plus_A": true,
+      "collinear_pairs_unique": true,
+      "n_collinear_pairs": 11200,
+      "expected_collinear_pairs": 11200,
+      "graph_nondegree": 343
+    },
+    "N_sha256": "5ef1a1dd23dd6ce743fa7aa682b67ec74ec50ce9a63c58291782968bb3d5e7cc"
+  },
+  "C2_rank": {
+    "rank_mod_p": {
+      "2": 225,
+      "1000003": 225,
+      "998244353": 225,
+      "2147483647": 225
+    },
+    "rank_Q_lower_bound": 225,
+    "argument": "rank over GF(p) <= rank over Q for every prime p, and rank is the size of a non-vanishing minor, so rank(N) = 225 over Q follows once some maximal minor is shown nonzero (reduction mod p of a nonzero determinant stays nonzero).",
+    "kernel_dim_Q": 175
+  },
+  "C3_gf2": {
+    "consistent": true,
+    "gf2_rank": 225,
+    "affine_dimension": 175,
+    "particular_x0_hex": "000000000000000000000003ffffffffff01010101010101fe",
+    "particular_x0_weight": 56,
+    "particular_solution_verified": true,
+    "nullspace_basis_size": 175,
+    "nullspace_basis_sha256": "6d9cfd835fb05778937b00c9c1e8a5adae3a82ad187e41471581dbd85690e257",
+    "nullspace_basis_verified": true,
+    "enumeration_feasible": false,
+    "enumeration_note": "2^175 candidates; ~5.7e52, not enumerable"
+  },
+  "C4_lp": {
+    "N_times_ones_eq_8": true,
+    "argument": "N*1 = 8*1 => N*(3/8)*1 = 3*1 exactly; 0 < 3/8 < 1, so (3/8)*1 is a strictly interior feasible point: the LP is feasible and its feasible region has dimension 175, so LP infeasibility is impossible.",
+    "lp_infeasibility_possible": false
+  },
+  "C5_necessary_condition": {
+    "statement": "for any 0/1 solution x, z := 8x - 3*1 satisfies N z = 0 exactly, z_p in {-3, +5}, and #{p : z_p = +5} = 150",
+    "proof": "N z = 8 N x - 3 N 1 = 24*1 - 24*1 = 0; z_p = 8x_p - 3 in {-3,5}; sum_p z_p = 8*sum x - 3*400, and sum x = 150 because sum over lines of (N x)_l = 8 * sum_p x_p = 3*400.",
+    "density_consequence": "each p in S has exactly 16 collinear partners in S; the number of collinear pairs inside S is 1200 = 150*16/2; these are consistent (no contradiction), so no counting obstruction exists"
+  },
+  "verdict": {
+    "proved_infeasible": false,
+    "reason": "GF(2) affine dimension is 175 (2^175 candidates, cannot enumerate); the LP is strictly feasible with a 175-dimensional solution set; cutting planes were searched and do not separate x* = (3/8)1. Not decided."
+  }
+}

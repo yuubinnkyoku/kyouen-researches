@@ -1,0 +1,33 @@
+{
+  "m2_tabu_sanity": {
+    "best_F": 16,
+    "steps": 140653
+  },
+  "m3_tabu": {
+    "best_F": 8,
+    "steps": 138460,
+    "found": false,
+    "best_description": {
+      "size": 151,
+      "line_sum_histogram": {
+        "3": 392,
+        "4": 8
+      },
+      "penalty_F": 8,
+      "all_lines_equal_m": false,
+      "xAx": 2448,
+      "expected_xAx": 2400,
+      "E1sq": 57.0025,
+      "w6sq": 0.5600000000000002,
+      "E8sq": 93.4375,
+      "r_sum": -98
+    }
+  },
+  "m3_milp": {
+    "status": 1,
+    "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+    "seconds": 45.16,
+    "success": false
+  },
+  "seconds": 106.35
+}

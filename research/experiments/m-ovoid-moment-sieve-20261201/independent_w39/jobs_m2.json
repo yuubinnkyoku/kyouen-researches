@@ -1,0 +1,552 @@
+{
+ "jobs": [
+  {
+   "name": "tune_m2_base_100",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "100",
+    "1",
+    "3000000",
+    "tune_m2_base_100.log",
+    "tune_m2_base_100.bin"
+   ],
+   "env": {}
+  },
+  {
+   "name": "tune_m2_base_101",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "101",
+    "1",
+    "3000000",
+    "tune_m2_base_101.log",
+    "tune_m2_base_101.bin"
+   ],
+   "env": {}
+  },
+  {
+   "name": "tune_m2_base_102",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "102",
+    "1",
+    "3000000",
+    "tune_m2_base_102.log",
+    "tune_m2_base_102.bin"
+   ],
+   "env": {}
+  },
+  {
+   "name": "tune_m2_base_103",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "103",
+    "1",
+    "3000000",
+    "tune_m2_base_103.log",
+    "tune_m2_base_103.bin"
+   ],
+   "env": {}
+  },
+  {
+   "name": "tune_m2_nokick_100",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "100",
+    "1",
+    "3000000",
+    "tune_m2_nokick_100.log",
+    "tune_m2_nokick_100.bin"
+   ],
+   "env": {
+    "KICK_MIN": 0,
+    "KICK_MAX": 0
+   }
+  },
+  {
+   "name": "tune_m2_nokick_101",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "101",
+    "1",
+    "3000000",
+    "tune_m2_nokick_101.log",
+    "tune_m2_nokick_101.bin"
+   ],
+   "env": {
+    "KICK_MIN": 0,
+    "KICK_MAX": 0
+   }
+  },
+  {
+   "name": "tune_m2_nokick_102",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "102",
+    "1",
+    "3000000",
+    "tune_m2_nokick_102.log",
+    "tune_m2_nokick_102.bin"
+   ],
+   "env": {
+    "KICK_MIN": 0,
+    "KICK_MAX": 0
+   }
+  },
+  {
+   "name": "tune_m2_nokick_103",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "103",
+    "1",
+    "3000000",
+    "tune_m2_nokick_103.log",
+    "tune_m2_nokick_103.bin"
+   ],
+   "env": {
+    "KICK_MIN": 0,
+    "KICK_MAX": 0
+   }
+  },
+  {
+   "name": "tune_m2_kick1_100",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "100",
+    "1",
+    "3000000",
+    "tune_m2_kick1_100.log",
+    "tune_m2_kick1_100.bin"
+   ],
+   "env": {
+    "KICK_MIN": 1,
+    "KICK_MAX": 3
+   }
+  },
+  {
+   "name": "tune_m2_kick1_101",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "101",
+    "1",
+    "3000000",
+    "tune_m2_kick1_101.log",
+    "tune_m2_kick1_101.bin"
+   ],
+   "env": {
+    "KICK_MIN": 1,
+    "KICK_MAX": 3
+   }
+  },
+  {
+   "name": "tune_m2_kick1_102",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "102",
+    "1",
+    "3000000",
+    "tune_m2_kick1_102.log",
+    "tune_m2_kick1_102.bin"
+   ],
+   "env": {
+    "KICK_MIN": 1,
+    "KICK_MAX": 3
+   }
+  },
+  {
+   "name": "tune_m2_kick1_103",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "103",
+    "1",
+    "3000000",
+    "tune_m2_kick1_103.log",
+    "tune_m2_kick1_103.bin"
+   ],
+   "env": {
+    "KICK_MIN": 1,
+    "KICK_MAX": 3
+   }
+  },
+  {
+   "name": "tune_m2_ten4_100",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "100",
+    "1",
+    "3000000",
+    "tune_m2_ten4_100.log",
+    "tune_m2_ten4_100.bin"
+   ],
+   "env": {
+    "TEN_MIN": 4,
+    "TEN_MAX": 10
+   }
+  },
+  {
+   "name": "tune_m2_ten4_101",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "101",
+    "1",
+    "3000000",
+    "tune_m2_ten4_101.log",
+    "tune_m2_ten4_101.bin"
+   ],
+   "env": {
+    "TEN_MIN": 4,
+    "TEN_MAX": 10
+   }
+  },
+  {
+   "name": "tune_m2_ten4_102",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "102",
+    "1",
+    "3000000",
+    "tune_m2_ten4_102.log",
+    "tune_m2_ten4_102.bin"
+   ],
+   "env": {
+    "TEN_MIN": 4,
+    "TEN_MAX": 10
+   }
+  },
+  {
+   "name": "tune_m2_ten4_103",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "103",
+    "1",
+    "3000000",
+    "tune_m2_ten4_103.log",
+    "tune_m2_ten4_103.bin"
+   ],
+   "env": {
+    "TEN_MIN": 4,
+    "TEN_MAX": 10
+   }
+  },
+  {
+   "name": "tune_m2_ten20_100",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "100",
+    "1",
+    "3000000",
+    "tune_m2_ten20_100.log",
+    "tune_m2_ten20_100.bin"
+   ],
+   "env": {
+    "TEN_MIN": 15,
+    "TEN_MAX": 40
+   }
+  },
+  {
+   "name": "tune_m2_ten20_101",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "101",
+    "1",
+    "3000000",
+    "tune_m2_ten20_101.log",
+    "tune_m2_ten20_101.bin"
+   ],
+   "env": {
+    "TEN_MIN": 15,
+    "TEN_MAX": 40
+   }
+  },
+  {
+   "name": "tune_m2_ten20_102",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "102",
+    "1",
+    "3000000",
+    "tune_m2_ten20_102.log",
+    "tune_m2_ten20_102.bin"
+   ],
+   "env": {
+    "TEN_MIN": 15,
+    "TEN_MAX": 40
+   }
+  },
+  {
+   "name": "tune_m2_ten20_103",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "103",
+    "1",
+    "3000000",
+    "tune_m2_ten20_103.log",
+    "tune_m2_ten20_103.bin"
+   ],
+   "env": {
+    "TEN_MIN": 15,
+    "TEN_MAX": 40
+   }
+  },
+  {
+   "name": "tune_m2_stag_100",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "100",
+    "1",
+    "3000000",
+    "tune_m2_stag_100.log",
+    "tune_m2_stag_100.bin"
+   ],
+   "env": {
+    "STAG_MIN": 3000,
+    "STAG_MAX": 8000
+   }
+  },
+  {
+   "name": "tune_m2_stag_101",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "101",
+    "1",
+    "3000000",
+    "tune_m2_stag_101.log",
+    "tune_m2_stag_101.bin"
+   ],
+   "env": {
+    "STAG_MIN": 3000,
+    "STAG_MAX": 8000
+   }
+  },
+  {
+   "name": "tune_m2_stag_102",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "102",
+    "1",
+    "3000000",
+    "tune_m2_stag_102.log",
+    "tune_m2_stag_102.bin"
+   ],
+   "env": {
+    "STAG_MIN": 3000,
+    "STAG_MAX": 8000
+   }
+  },
+  {
+   "name": "tune_m2_stag_103",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "103",
+    "1",
+    "3000000",
+    "tune_m2_stag_103.log",
+    "tune_m2_stag_103.bin"
+   ],
+   "env": {
+    "STAG_MIN": 3000,
+    "STAG_MAX": 8000
+   }
+  },
+  {
+   "name": "tune_m2_restart_100",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "100",
+    "1",
+    "3000000",
+    "tune_m2_restart_100.log",
+    "tune_m2_restart_100.bin"
+   ],
+   "env": {
+    "RESTART_MODE": 1,
+    "STAG_MIN": 2000,
+    "STAG_MAX": 4000
+   }
+  },
+  {
+   "name": "tune_m2_restart_101",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "101",
+    "1",
+    "3000000",
+    "tune_m2_restart_101.log",
+    "tune_m2_restart_101.bin"
+   ],
+   "env": {
+    "RESTART_MODE": 1,
+    "STAG_MIN": 2000,
+    "STAG_MAX": 4000
+   }
+  },
+  {
+   "name": "tune_m2_restart_102",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "102",
+    "1",
+    "3000000",
+    "tune_m2_restart_102.log",
+    "tune_m2_restart_102.bin"
+   ],
+   "env": {
+    "RESTART_MODE": 1,
+    "STAG_MIN": 2000,
+    "STAG_MAX": 4000
+   }
+  },
+  {
+   "name": "tune_m2_restart_103",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "103",
+    "1",
+    "3000000",
+    "tune_m2_restart_103.log",
+    "tune_m2_restart_103.bin"
+   ],
+   "env": {
+    "RESTART_MODE": 1,
+    "STAG_MIN": 2000,
+    "STAG_MAX": 4000
+   }
+  },
+  {
+   "name": "tune_m2_pbest_100",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "100",
+    "1",
+    "3000000",
+    "tune_m2_pbest_100.log",
+    "tune_m2_pbest_100.bin"
+   ],
+   "env": {
+    "PERTURB_BEST": 1,
+    "STAG_MIN": 150,
+    "STAG_MAX": 300,
+    "KICK_MIN": 4,
+    "KICK_MAX": 10
+   }
+  },
+  {
+   "name": "tune_m2_pbest_101",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "101",
+    "1",
+    "3000000",
+    "tune_m2_pbest_101.log",
+    "tune_m2_pbest_101.bin"
+   ],
+   "env": {
+    "PERTURB_BEST": 1,
+    "STAG_MIN": 150,
+    "STAG_MAX": 300,
+    "KICK_MIN": 4,
+    "KICK_MAX": 10
+   }
+  },
+  {
+   "name": "tune_m2_pbest_102",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "102",
+    "1",
+    "3000000",
+    "tune_m2_pbest_102.log",
+    "tune_m2_pbest_102.bin"
+   ],
+   "env": {
+    "PERTURB_BEST": 1,
+    "STAG_MIN": 150,
+    "STAG_MAX": 300,
+    "KICK_MIN": 4,
+    "KICK_MAX": 10
+   }
+  },
+  {
+   "name": "tune_m2_pbest_103",
+   "args": [
+    "search.exe",
+    "board.txt",
+    "2",
+    "103",
+    "1",
+    "3000000",
+    "tune_m2_pbest_103.log",
+    "tune_m2_pbest_103.bin"
+   ],
+   "env": {
+    "PERTURB_BEST": 1,
+    "STAG_MIN": 150,
+    "STAG_MAX": 300,
+    "KICK_MIN": 4,
+    "KICK_MAX": 10
+   }
+  }
+ ]
+}

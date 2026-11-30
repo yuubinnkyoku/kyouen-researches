@@ -1,0 +1,146 @@
+| q | m | |S| | t3 | t3 int | t3>=Pi*C(m,3) | t3<=C(|S|,3) | M4 | LB4 | LB4<=M4 | slack M4-LB4 | flag |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3 | 1 | 10 | 0 | yes | yes (0) | yes | 30 | 0 | yes | 30 | - |
+| 3 | 2 | 20 | 60 | yes | yes (0) | yes | 1500 | 0 | yes | 1500 | - |
+| 3 | 3 | 30 | 220 | yes | yes (40) | yes | 8730 | 1080 | yes | 7650 | - |
+| 3 | 4 | 40 | 520 | yes | yes (160) | yes | 28600 | 5800 | yes | 22800 | - |
+| 5 | 1 | 26 | 0 | yes | yes (0) | yes | 1950 | 0 | yes | 1950 | - |
+| 5 | 2 | 52 | 520 | yes | yes (0) | yes | 53300 | 0 | yes | 53300 | - |
+| 5 | 3 | 78 | 1976 | yes | yes (156) | yes | 294450 | 11700 | yes | 282750 | - |
+| 5 | 4 | 104 | 4784 | yes | yes (624) | yes | 955656 | 62556 | yes | 893100 | - |
+| 5 | 5 | 130 | 9360 | yes | yes (1560) | yes | 2357030 | 195780 | yes | 2161250 | - |
+| 5 | 6 | 156 | 16120 | yes | yes (3120) | yes | 4908540 | 470340 | yes | 4438200 | - |
+| 7 | 1 | 50 | 0 | yes | yes (0) | yes | 24500 | 0 | yes | 24500 | - |
+| 7 | 2 | 100 | 2100 | yes | yes (0) | yes | 558600 | 0 | yes | 558600 | - |
+| 7 | 3 | 150 | 8100 | yes | yes (400) | yes | 3013500 | 58800 | yes | 2954700 | - |
+| 7 | 4 | 200 | 19800 | yes | yes (1600) | yes | 9722000 | 314000 | yes | 9408000 | - |
+| 7 | 5 | 250 | 39000 | yes | yes (4000) | yes | 23938500 | 982000 | yes | 22956500 | - |
+| 7 | 6 | 300 | 67500 | yes | yes (8000) | yes | 49839000 | 2358000 | yes | 47481000 | - |
+| 7 | 7 | 350 | 107100 | yes | yes (14000) | yes | 92521100 | 4816000 | yes | 87705100 | - |
+| 7 | 8 | 400 | 159600 | yes | yes (22400) | yes | 158004000 | 8808800 | yes | 149195200 | - |
+| 9 | 1 | 82 | 0 | yes | yes (0) | yes | 154980 | 0 | yes | 154980 | - |
+| 9 | 2 | 164 | 5904 | yes | yes (0) | yes | 3232440 | 0 | yes | 3232440 | - |
+| 9 | 3 | 246 | 22960 | yes | yes (820) | yes | 17202780 | 199260 | yes | 17003520 | - |
+| 9 | 4 | 328 | 56416 | yes | yes (3280) | yes | 55284400 | 1063540 | yes | 54220860 | - |
+| 9 | 5 | 410 | 111520 | yes | yes (8200) | yes | 135943700 | 3325100 | yes | 132618600 | - |
+| 9 | 6 | 492 | 193520 | yes | yes (16400) | yes | 282895080 | 7982700 | yes | 274912380 | - |
+| 9 | 7 | 574 | 307664 | yes | yes (28700) | yes | 525100940 | 16301600 | yes | 508799340 | - |
+| 9 | 8 | 656 | 459200 | yes | yes (45920) | yes | 896771680 | 29813560 | yes | 866958120 | - |
+| 9 | 9 | 738 | 653376 | yes | yes (68880) | yes | 1437365700 | 50316840 | yes | 1387048860 | - |
+| 9 | 10 | 820 | 895440 | yes | yes (98400) | yes | 2191589400 | 79876200 | yes | 2111713200 | - |
+| 11 | 1 | 122 | 0 | yes | yes (0) | yes | 664290 | 0 | yes | 664290 | - |
+| 11 | 2 | 244 | 13420 | yes | yes (0) | yes | 13138180 | 0 | yes | 13138180 | - |
+| 11 | 3 | 366 | 52460 | yes | yes (1464) | yes | 69307590 | 531432 | yes | 68776158 | - |
+| 11 | 4 | 488 | 129320 | yes | yes (5856) | yes | 222140040 | 2835768 | yes | 219304272 | - |
+| 11 | 5 | 610 | 256200 | yes | yes (14640) | yes | 545684650 | 8864520 | yes | 536820130 | - |
+| 11 | 6 | 732 | 445300 | yes | yes (29280) | yes | 1135072140 | 21279240 | yes | 1113792900 | - |
+| 11 | 7 | 854 | 708820 | yes | yes (51240) | yes | 2106514830 | 43451520 | yes | 2063063310 | - |
+| 11 | 8 | 976 | 1058960 | yes | yes (81984) | yes | 3597306640 | 79462992 | yes | 3517843648 | - |
+| 11 | 9 | 1098 | 1507920 | yes | yes (122976) | yes | 5765823090 | 134105328 | yes | 5631717762 | - |
+| 11 | 10 | 1220 | 2067900 | yes | yes (175680) | yes | 8791521300 | 212880240 | yes | 8578641060 | - |
+| 11 | 11 | 1342 | 2751100 | yes | yes (241560) | yes | 12874939990 | 321999480 | yes | 12552940510 | - |
+| 11 | 12 | 1464 | 3569720 | yes | yes (322080) | yes | 18237699480 | 468384840 | yes | 17769314640 | - |
+
+flags: []
+M1/M2 identities ok: True | t3 integral: True | t3 bounds ok: True
+concrete W(3,3): {
+ "constructed": true,
+ "n_points": 40,
+ "n_wlines": 40,
+ "n_pglines": 130,
+ "n_planes": 40,
+ "checks": {
+  "m1": {
+   "search": "exhaustive exact-cover over the 40 W-lines (each line exactly 1 point)",
+   "ovoid_found": false,
+   "note": "no 10-point set meets all 40 lines exactly once; matches the classical fact that W(3,q) has no ovoids for q odd"
+  },
+  "m3": {
+   "equivalent_to_m1_by_complement": true,
+   "note": "a 3-ovoid of W(3,3) has exactly the complement of a 1-ovoid; since no 1-ovoid exists, no 3-ovoid exists"
+  },
+  "m2": {
+   "search": "stochastic local search (swap moves, cost = sum_L (|S cap L|-2)^2)",
+   "two_ovoid_found": true,
+   "structure": {
+    "m": 2,
+    "n": 20,
+    "plane_size_distribution": [
+     5,
+     8
+    ],
+    "plane_size_ok": true,
+    "M1..M4": [
+     260,
+     760,
+     1320,
+     1500
+    ],
+    "moment_formula_ok": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "t3_actual": 60,
+    "t3_formula": 60,
+    "t3_ok": true,
+    "N4_coplanar": 1470,
+    "C4_four_collinear": 10,
+    "E3_exactly_three_collinear": 980,
+    "B0_coplanar_no_three_collinear": 480,
+    "identity_M4_eq_N4_plus_qC4": true,
+    "LB4_exact_count_ge3_on_Wline": 0,
+    "LB4_formula": 0,
+    "LB4_ok": true,
+    "M4_minus_LB4": 1500,
+    "decomposition_ok": true,
+    "E3_nonisotropic": 980,
+    "C4_nonisotropic": 10,
+    "slack_refined": 1500
+   }
+  },
+  "m4": {
+   "m": 4,
+   "n": 40,
+   "plane_size_distribution": [
+    13
+   ],
+   "plane_size_ok": true,
+   "M1..M4": [
+    520,
+    3120,
+    11440,
+    28600
+   ],
+   "moment_formula_ok": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "t3_actual": 520,
+   "t3_formula": 520,
+   "t3_ok": true,
+   "N4_coplanar": 28210,
+   "C4_four_collinear": 130,
+   "E3_exactly_three_collinear": 18720,
+   "B0_coplanar_no_three_collinear": 9360,
+   "identity_M4_eq_N4_plus_qC4": true,
+   "LB4_exact_count_ge3_on_Wline": 5800,
+   "LB4_formula": 5800,
+   "LB4_ok": true,
+   "M4_minus_LB4": 22800,
+   "decomposition_ok": true,
+   "E3_nonisotropic": 12960,
+   "C4_nonisotropic": 90,
+   "slack_refined": 22680
+  }
+ },
+ "summary": {
+  "m1_exists": false,
+  "m2_exists": true,
+  "m3_exists": false,
+  "m4_exists": true
+ }
+}

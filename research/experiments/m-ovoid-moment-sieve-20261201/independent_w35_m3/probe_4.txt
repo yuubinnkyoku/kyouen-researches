@@ -1,0 +1,16 @@
+board: points=156 lines=156 verify=OK
+generators=19
+group order (on points, as permutations)=30000
+orbits=228  (BFS 3.18s)
+orbit size sum=1000000 (should be 1000000)
+orbit size histogram: [300 x2] [500 x2] [600 x4] [1000 x8] [2000 x8] [3000 x84] [6000 x120]
+PROBE idx=384617 oid=20 size=6000 count=0 nodes=87450
+PROBE idx=196636 oid=187 size=3000 count=275 nodes=197851
+PROBE idx=364576 oid=154 size=6000 count=345 nodes=288163
+PROBE idx=577090 oid=202 size=3000 count=425 nodes=371899
+PROBE idx=564370 oid=100 size=6000 count=435 nodes=451463
+PROBE idx=857186 oid=23 size=6000 count=315 nodes=530950
+PROBE idx=185025 oid=69 size=6000 count=340 nodes=633996
+PROBE idx=28928 oid=145 size=3000 count=350 nodes=736141
+PROBE idx=102811 oid=69 size=6000 count=340 nodes=821318
+PROBE idx=65050 oid=74 size=6000 count=435 nodes=927497

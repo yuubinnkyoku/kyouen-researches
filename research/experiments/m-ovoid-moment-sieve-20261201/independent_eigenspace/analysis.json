@@ -1,0 +1,174 @@
+{
+  "checks": {
+    "N_one_equals_8_one (8 points per line)": true,
+    "one_N_equals_8_one (8 lines per point)": true,
+    "NtN_equals_A_plus_8I": true,
+    "NNt_equals_Aline_plus_8I": true,
+    "Aline_is_srg": true,
+    "A_srg_relation": true
+  },
+  "spectrum": {
+    "eigenvalues": {
+      "56": 1,
+      "6": 224,
+      "-8": 175
+    },
+    "computed_A": {
+      "56": 1,
+      "6": 224,
+      "-8": 175
+    },
+    "computed_dual": {
+      "56": 1,
+      "6": 224,
+      "-8": 175
+    }
+  },
+  "projectors": {
+    "A_B6_equals_6_B6": true,
+    "A_B8_equals_minus8_B8": true,
+    "B6_B8_equals_0": true,
+    "B6_squared_equals_700_B6": true,
+    "B8_squared_equals_896_B8": true,
+    "B6_one_equals_0": true,
+    "B8_one_equals_0": true,
+    "E1_plus_E6_plus_E8_equals_I": true
+  },
+  "identity_check": {
+    "S_weight": 150,
+    "E1_norm_squared": "225/4",
+    "E8_norm_squared": "375/4 - t",
+    "parent_expression": "14*t + 2400",
+    "coefficient_of_t": "14",
+    "xAx_equals": "14*t + 2400",
+    "clean_form": "x^T(A+8I)x = 64||E1x||^2 + 14||E6x||^2 = 3600 + 14t,  while x^T(A+8I)x = ||Nx||^2 = 3600",
+    "identity_in_t": false,
+    "forces_w_zero": true,
+    "verdict": "The chain is NOT an identity in |w|.  The coefficient of |w|^2 is +14, so x^T A x = 2400 forces |w|^2 = 0, i.e. E6 x = 0.  Both forms give the same: the quadratic constraint is satisfied iff w = 0, which is exactly step 4.",
+    "numerical_solutions": [
+      {
+        "Nx_equals_3one": true,
+        "sum_x": 150.0,
+        "norm2": 105864248.25,
+        "E1sq": 56.25,
+        "w6sq": 9.066951096722279e-24,
+        "E8sq": 105864192.0,
+        "xAx": -846910386.0,
+        "clean_lhs_64E1sq_plus_14w6": 3600.0,
+        "xAx_equals_Nx_sq_minus_8_norm2": true
+      },
+      {
+        "Nx_equals_3one": true,
+        "sum_x": 150.0,
+        "norm2": 150936632.25,
+        "E1sq": 56.25,
+        "w6sq": 1.8601088498482693e-23,
+        "E8sq": 150936576.0,
+        "xAx": -1207489458.0,
+        "clean_lhs_64E1sq_plus_14w6": 3600.0,
+        "xAx_equals_Nx_sq_minus_8_norm2": true
+      },
+      {
+        "Nx_equals_3one": true,
+        "sum_x": 150.0,
+        "norm2": 136364088.25,
+        "E1sq": 56.25,
+        "w6sq": 1.0606927490571288e-23,
+        "E8sq": 136364032.0,
+        "xAx": -1090909106.0,
+        "clean_lhs_64E1sq_plus_14w6": 3600.0,
+        "xAx_equals_Nx_sq_minus_8_norm2": true
+      },
+      {
+        "Nx_equals_3one": true,
+        "sum_x": 150.0,
+        "norm2": 115634232.25,
+        "E1sq": 56.25,
+        "w6sq": 1.2206321282231996e-23,
+        "E8sq": 115634176.0,
+        "xAx": -925070258.0,
+        "clean_lhs_64E1sq_plus_14w6": 3600.0,
+        "xAx_equals_Nx_sq_minus_8_norm2": true
+      }
+    ],
+    "w6_max_over_solutions": 1.8601088498482693e-23
+  },
+  "lattice": {
+    "rank": 175,
+    "rank_A_plus_8I_over_Q": 225,
+    "nullity": 175,
+    "A_plus_8I_times_basis_is_zero": true,
+    "N_times_basis_is_zero": true,
+    "basis_entries": [
+      -56,
+      8,
+      392
+    ],
+    "basis_from_integer_minimal_polynomial": "columns of (A-56I)(A-6I) = 896*E-8",
+    "independence_prime": 1000003,
+    "rank_A_plus_8I_mod_p": 225
+  },
+  "z_formulation": {
+    "Nz_equals_8Nx_minus_24one": true,
+    "Nx_equals_3one_iff_Nz_equals_0": true,
+    "ker_N_equals_E_minus8": true,
+    "dim_ker_N": 175,
+    "x_in_01_iff_z_in_-3_5": true,
+    "number_of_5s_forced_to_150": true,
+    "numerical": {
+      "x=(3/8)1": {
+        "Nz_norm": 0.0,
+        "Aplus8_z_norm": 0.0
+      },
+      "x=(3/8)1+v1": {
+        "Nz_norm": 0.0,
+        "Aplus8_z_norm": 0.0
+      }
+    },
+    "exact_z_in_lattice": true
+  },
+  "affine_r": {
+    "particular_solution": "-1/4 * 1",
+    "check_particular": 0.0,
+    "affine_dimension": 175,
+    "general_solution": "r = -(1/4) 1 + v,  v in ker(A+8I) = E-8   (dim 175)",
+    "check_Nr_equals_minus2one": 0.0,
+    "check_scaled": true,
+    "equivalence_proof": "(A+8I)r = -16*1  <=>  N^T(Nr+2*1) = 0  <=>  Nr+2*1 in ker N^T = (im N)^perp; but Nr+2*1 is always in im N, hence Nr+2*1 = 0.  So the affine space is exactly the signed-indicator space of 3-ovoids."
+  },
+  "modular_checks": {
+    "GF(2)_Nx=3one": {
+      "rank": 225,
+      "consistent": true
+    },
+    "GF(3)_Nx=3one": {
+      "rank": 225,
+      "consistent": true
+    },
+    "GF(5)_Nx=3one": {
+      "rank": 225,
+      "consistent": true
+    },
+    "GF(7)_Nx=3one": {
+      "rank": 225,
+      "consistent": true
+    },
+    "GF(11)_Nx=3one": {
+      "rank": 225,
+      "consistent": true
+    },
+    "GF(13)_Nx=3one": {
+      "rank": 225,
+      "consistent": true
+    },
+    "GF(2)_Ns=1 (r=1+2s necessary)": {
+      "rank": 225,
+      "consistent": true
+    },
+    "z_congruence": {
+      "z_mod_8": "5*1 (entries -3 and 5 are both 5 mod 8)",
+      "Aplus8I_times_5one_mod_8": true
+    }
+  },
+  "seconds_stage1": 10.783
+}
