@@ -244,7 +244,18 @@ K(13)≥10（K1058 訂正）、s(13)=7 はランダム測定値。
   q=2..5 で全数確認。最小ブロッキング集合は「交わる 2 直線」だけではなく、q=4 では
   1,120 個のうち 960 個が「直線 + 各平行線の 1 点」型、q=5 では 28,375 個のうち
   **10,000 個が直線を 1 本も含まない**（24 個の AGL(2,5) 軌道、2 プロファイル）。
-- 実験: [s-parameter-kyouen-20261125](../research/experiments/s-parameter-kyouen-20261125/report.md)・[parity-characterization-20261125](../research/experiments/parity-characterization-20261125/report.md)・[GQ(2,2)](../research/experiments/gq22-spread-blocking-20261201/README.md)・[W(3,3)](../research/experiments/w33-ovoid-20261201/README.md)・[W(3,3) blocking](../research/experiments/w33-blocking-20261201/README.md)
+  **GQ の天井補題とラダー（K1468, K1469）**: `GQ(q,q)` では各点が `q+1` 直線上にあるので
+  `(q+1)|S| = Σ_L |S ∩ L| <= s(q+1)(q²+1)`、すなわち `|S| <= s(q²+1)`、等号は全直線が
+  ちょうど `s` 点を含む場合に限る。W(3,3) のラダーは **K(0..4) = 0, 7, 20, 29, 40**
+  （天井 `10s` = 0, 10, 20, 30, 40）で、**中間の s=2 だけが天井 20 を達成**し、
+  極値は **432 個のヘミシステム**（全 40 直線とちょうど 2 点で交わる 20 点集合）。
+  `s=1` と `s=3` の不足はどちらも「サイズ 10 の ovoid が無い」ことに帰着する
+  （`t=1,2,3` の厳密列挙が 0, 432, 0）。432 個は単一 `Sp(4,3)` 軌道で固定群は **A5**
+  （`432·60 = 25,920`）、内部共線グラフは 20 頂点 4 正則・三角形なし、
+  スペクトル `4, 2^5, (−1)^8, (−1±√5)^3`。doily（q=2）は両端の天井 5, 10 が達成され
+  （ovoid 6 個）、中間は定義されない。**q の偶奇が「どの天井が達成されるか」を決める。**
+  q=5 では中間の天井 `78 = 156/2` を MILP で構成済み。
+- 実験: [s-parameter-kyouen-20261125](../research/experiments/s-parameter-kyouen-20261125/report.md)・[parity-characterization-20261125](../research/experiments/parity-characterization-20261125/report.md)・[GQ(2,2)](../research/experiments/gq22-spread-blocking-20261201/README.md)・[W(3,3)](../research/experiments/w33-ovoid-20261201/README.md)・[W(3,3) blocking](../research/experiments/w33-blocking-20261201/README.md)・[W(3,3) hemisystem](../research/experiments/w33-hemisystem-20261201/README.md)
 
 ## 0c. 高速な反転平面構成（新）
 

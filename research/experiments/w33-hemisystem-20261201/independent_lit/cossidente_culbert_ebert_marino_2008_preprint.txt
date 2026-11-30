@@ -1,0 +1,531 @@
+                      On m–ovoids of W3(q)
+ A. Cossidente, C. Culbert, G. L. Ebert∗, and G. Marino
+
+
+                                        Abstract
+             We show that the generalized quadrangle W3 (q) for odd q has
+          exponentially many 21 (q+1)–ovoids, thus implying that the generalized
+          quadrangle Q(4, q) has exponentially many hemisystems for odd q.
+          For q even, we show that W3 (q) has m–ovoids for all integers m,
+          1 ≤ m ≤ q. Stabilizers are determined, and some computer results
+          are given.
+
+Keywords: symplectic generalized quadrangle, Singer cycle, m–ovoid.
+Proposed Running Head: m–ovoids
+
+
+1         Introduction
+Let S = (P, B, I) be a generalized quadrangle of order (s, t). An m–ovoid
+O of S is a subset of P such that each line in B contains exactly m points
+of O. Of course, if O is an m–ovoid of S, then its complement in P is an
+(s + 1 − m)–ovoid of S. A 1–ovoid of S is called an ovoid of S. For details
+and results on ovoids, see [11] and [15]. If m = (t + 1)/2, then the dual of an
+m–ovoid is also called a hemisystem of the dual of S. It is easily seen that if
+O is an m–ovoid of S then |O| = m(st + 1) (see [14, Lemma 1]). Moreover,
+m–ovoids of generalized quadrangles are very important objects because of
+their connection with strongly regular graphs (see [6], [14] and [13]).
+    The notion of hemisystem first appeared in the celebrated paper [12] of B.
+Segre completely devoted to the geometry of Hermitian varieties. Segre was
+interested in hemisystems of the Hermitian surface, which is a generalized
+quadrangle of order (q 2 , q). In particular, he constructed a hemisystem of
+    ∗
+        This author gratefully acknowledges the support of NSA grant MDA 904-03-1-0099
+
+
+                                             1
+H(3, 9). In [8], Cossidente and Penttila found an infinite family of hemisys-
+tems of H(3, q 2 ), q odd, invariant under the orthogonal group P Ω− (4, q),
+which includes Segre’s example.
+     In this paper we are interested in m–ovoids of the symplectic generalized
+quadrangle W3 (q), which has order (q, q). It is well known (see [11]) that
+W3 (q), q odd, has no ovoids, which makes it interesting in this case to look
+for m–ovoids, with m > 1. Since W3 (q) is isomorphic to the dual of Q(4, q),
+a 12 (q + 1)–ovoid of W3 (q) for odd q corresponds to a hemisystem of Q(4, q).
+     Here we construct several infinite families of 12 (q + 1)–ovoids of W3 (q)
+(hence infinite families of hemisystems of Q(4, q)) based on the existence of
+certain line–spreads of P G(3, q), q odd. Some computational results for small
+q are also provided. In addition, we show that for q even, m–ovoids of W3 (q)
+admitting the semidirect product of a cyclic group of order q 2 + 1 by a cyclic
+group of order 4 exist for all integers m, 1 ≤ m ≤ q.
+
+      1
+2     2 (q + 1)–ovoids of W3 (q), q odd
+Let δ denote a polarity of Σ = P G(3, q), where q is an odd prime power.
+A spread S of Σ will be called polarity–paired with respect to δ provided S
+consists of 21 (q 2 + 1) δ−conjugate skew pairs of lines. That is, S is left invari-
+ant by δ, but δ fixes no line of S and hence S contains no totally isotropic
+lines. In this paper we will be concerned with the case when δ is symplectic,
+although the general situation is certainly of interest. For instance, we have
+found a polarity pairing for 15 of the 21 projectively inequivalent spreads of
+P G(3, 5), although only one of the pairings arises from a symplectic polarity.
+    In this section W3 (q) will denote the generalized quadrangle consisting of
+all points of Σ and the totally isotropic lines of some symplectic polarity δ.
+If A is any subspace of Σ, we will often denote Aδ by A⊥ .
+
+Theorem 2.1. A polarity–paired spread S of Σ with respect to a symplectic
+                            2
+polarity δ gives rise to 2(q +1)/2 21 (q + 1)–ovoids of W3 (q) (hemisystems of
+Q(4, q)).
+
+Proof. Since S is polarity–paired, we can express S as a union of 21 (q 2 + 1)
+conjugate skew pairs of lines. Let H be a subset of S of size 12 (q 2 +1) obtained
+by selecting one line from each of these conjugate skew pairs, and let O denote
+                                                                     2
+the set of points covered by the lines in H. Thus there are 2(q +1)/2 ways of
+constructing O. Let W3 (q) denote the generalized quadrangle associated
+
+                                         2
+with the the symplectic polarity δ. We claim that O is a 21 (q + 1)–ovoid of
+W3 (q).
+    Let r be any totally isotropic line of δ. Then r is not in the spread S, and
+hence meets q + 1 lines of S in one point each. But if r meets the spread line
+`, then r necessarily meets `⊥ as well. Since {`, `⊥ } is one of the conjugate
+skew pairs comprising S, precisely one of these spread lines is in the subset
+H. Thus r meets O in exactly 21 (q + 1) points, proving the result.
+
+    We now construct several infinite families of symplectically–paired spreads
+of Σ. We begin by looking at André spreads. Using left–normalized ho-
+mogeneous coordinates for Σ, let `(x,y) = h(1, 0, x, y), (0, 1, wy, x)i for any
+x, y ∈ GF (q), where w is some primitive element (hence a nonsquare) in
+GF (q). Let `∞ = h(0, 0, 0, 1), (0, 0, 1, 0)i. Then S0 = {`∞ } ∪ {`(x,y) : x, y ∈
+GF (q)} is a regular spread of Σ. Moreover, Rt = {`(x,y) : x2 − wy 2 = −t}
+is a regulus contained in S0 for each t ∈ GF (q)∗ = GF (q) \ {0}. In fact,
+{Rt : t ∈ GF (q)∗ } is a linear set of q − 1 mutually disjoint reguli in S0
+with carriers `(0,0) and `∞ (see [5]). Straightforward computations show that
+Ropp
+  t    = {m(x,y) : x2 − wy 2 = −t} is the opposite regulus to Rt , where
+m(x,y) = h(1, 0, x, y), (0, 1, −wy, −x)i.
+    Now consider the symplecticpolarity δk represented by the skew–symmetric
+                    0 k 0 0
+                −k 0 0 0                                        ∗
+matrix Ak =     0 0 0 1, for some fixed k ∈ GF (q) . Straightfor-
+                                   
+
+                    0 0 −1 0
+ward computations show that for this symplectic polarity, `⊥     (0,0) = `∞ and
+ ⊥
+`(x,y) = `( −kx , −ky ) for any (x, y) 6= (0, 0). Thus δk leaves invariant the
+          x2 −wy 2 x2 −wy 2
+regular spread S0 , maps the regulus Rt to the regulus R k2 , and thus leaves
+                                                             t
+invariant the regulus Rt if and only if t = k or t = −k. More precisely,
+the regulus Rk is fixed linewise, while the q + 1 lines of the regulus R−k are
+paired off by δk (no lines of R−k are fixed). The remaining q − 3 reguli Rt
+in the above linear set are paired off by δk . As m⊥(x,y) = m( kx , ky ) , we
+                                                              x2 −wy 2 x2 −wy 2
+see that δk maps the regulus Ropp
+                              t   to the regulus Ropp
+                                                  k2
+                                                      . Thus Ropp
+                                                              k   and Ropp
+                                                                       −k
+                                                      t
+are left invariant, but this time Ropp                                       opp
+                                    −k is fixed linewise while all lines of Rk
+are paired off.
+    Recall that an André spread of Σ is obtained by reversing a linear set of j
+mutually disjoint reguli in a regular spread, where reversing a regulus means
+replacing the lines of the regulus by the lines of its opposite regulus, and a
+
+                                       3
+set of reguli in a regular spread is called linear if the associated hyperbolic
+quadrics have a common conjugate pair of skew lines. Such an André spread
+is said to have index j. In general, not all André spreads of a given index j
+are projectively equivalent. A Hall spread of Σ is an André spread of index
+1, and it is uniquely determined up to projective equivalence. Since reversing
+a linear set of q − 1 disjoint reguli in a regular spread yields another regular
+spread, without loss of generality one only studies André spreads of index j
+for 1 ≤ j ≤ 12 (q − 1).
+Theorem 2.2. For every odd index j, with 1 ≤ j ≤ 12 (q − 1), there is an
+André spread of index j which is symplectically–paired.
+Proof. Using the above notation, consider the symplectic polarity δk for
+some fixed k ∈ GF (q)∗ . Construct an André spread S by starting with
+the above regular spread S0 and reversing the regulus Rk and also reversing
+each regulus in a collection of j−1
+                                 2
+                                    pairs of reguli {Rt , R k2 }, where t 6= ±k.
+                                                             t
+The action of δk described above implies that the André spread S of index
+j will indeed be left invariant by δk with no fixed lines. That is, S will be
+symplectically–paired.
+
+Corollary 2.3. The Hall spread is symplectically–paired.
+Corollary 2.4. If q ≡ 3 (mod 4), then the regular nearfield spread of Σ is
+symplectically-paired.
+Proof. The regular nearfield spread of Σ is obtained by reversing a linear
+subset of q−1
+           2
+               reguli Rt in a regular spread S0 , where the subscripts t are all
+the nonsquares (or, equivalently, all the nonzero squares) of GF (q). Since
+q ≡ 3 (mod 4), we have that q−1  2
+                                    is odd. If we choose k to be a nonsquare
+in GF (q), then δk will pair the regulus Rt , where t is a nonsquare, with the
+                       2
+regulus R k2 , where kt is also a nonsquare. Note that −k will be a nonzero
+           t
+square since q ≡ 3 (mod 4). Hence, using the technique described in the
+proof of Theorem 2.2, we see that the regular nearfield spread obtained by
+reversing all reguli Rt with t a nonsquare in GF (q) is symplectically-paired
+by δk .
+
+    We next consider spreads of Σ corresponding to non–Desarguesian flag–
+transitive affine planes of odd order q 2 . We will describe such spreads in terms
+of the field model. That is, we view GF (q 4 ) as a 4–dimensional vector space
+
+                                        4
+over its subfield GF (q), and use this vector space to model Σ. The points of
+                                                                       3   2
+Σ are identified with the field elements β 0 , β 1 , β 2 , . . . , β q +q +q , where β is a
+                                                          3   2
+primitive element of GF (q 4 ) and thus w = β q +q +q+1 is a primitive element
+of the subfield GF (q). Multiplication by β induces a Singer cycle on the
+points and planes of Σ, and we will let [L] denote the orbit of the line L
+under the Singer subgroup of order 21 (q 2 + 1) induced by multiplication by
+β 2(q+1) . Moreover, we let β d Lq denote the image of the line L under the
+collineation of Σ induced by the mapping x 7→ β d xq for some positive integer
+d. Finally, we let Ls denote the line hβ 0 , β s(q+1) i, for any integer s with
+1 ≤ s ≤ q2.
+     As discussed in [4], for every odd integer s with 1 ≤ s ≤ q 2 and s 6=
+1 2
+2
+  (q + 1), there is an odd integer d (which is unique modulo q + 1) such that
+[Ls ] ∪ [β d Lqs ] is a non–regular spread of Σ admitting a transitive collineation
+group and hence corresponds to a non–Desarguesian flag–transitive affine
+plane of (odd) order q 2 . In fact, the collineation φ induced by the map
+x 7→ β d xq joins the above two half–spreads and thus gives the transitive
+action on the resulting spread. Moreover, as shown in [3], for q ≡ 3 (mod 4)
+there is a unique equivalence class of such spreads in which Lqs = β t Ls for
+some positive integer t. Hence the resulting spread, called “special” in [3],
+looks like Ss = [Ls ] ∪ [β t+d Ls ] where s and d are odd integers. In fact, since
+φ2 (Ls ) = β d (β d Lqs )q = β d (β t+d Ls )q = β (t+d)(q+1) Ls ∈ [Ls ], necessarily t + d is
+even and thus t must also be an odd integer.
+     To show that this “special” spread is symplectically–paired, we need some
+technical lemmas. In what follows, T will denote the trace from GF (q 4 ) to
+GF (q).
+
+Lemma 2.5. Using the above notation, there exists some integer j such that
+z = β 2j(q+1)+(t+d) ∈ GF (q 2 )∗ .
+                     2
+Proof. Since β q +1 is a primitive element of GF (q 2 ), we must find some
+integer j such that 2j(q + 1) + (t + d) ≡ 0 (mod q 2 + 1). As shown above,
+t + d is an even integer. Hence the above congruence may be rewritten as
+j(q + 1) ≡ − 21 (t + d) (mod 12 (q 2 + 1)). Since gcd(q + 1, 21 (q 2 + 1)) = 1, there
+is a solution for j, which is unique modulo 12 (q 2 + 1).
+
+Lemma 2.6. Using the above notation, let γ = β s(q+1) and let z denote the
+nonzero element of GF (q 2 ) guaranteed to exist by Lemma 2.5. Then there
+                                                                 2
+exists some nonzero element a ∈ GF (q 4 ) such that T (az(γ − γ q )) = 0.
+
+
+                                             5
+                             2
+Proof. Let g = γ − γ q . Since s 6= 12 (q 2 + 1), we know γ 6∈ GF (q 2 ) and thus
+                                                                               x
+g 6= 0. Choose any nonzero x in GF (q 4 ) such that T (x) = 0. Then a = zg
+satisfies the conditions stated in the lemma.
+
+    Note that there are many choices for the element a in the above lemma.
+We now consider the alternating bilinear form defined on the vector space
+                                                                       2           2
+GF (q 4 ) over its subfield GF (q) given by B(x, y) = T (a(xq y − xy q )), where
+a is some nonzero element of GF (q 4 ) satisfying the condition in Lemma 2.6.
+Then B induces a symplectic polarity δa on Σ. We wish to show that δa leaves
+the “special” spread Ss = [Ls ] ∪ [β t+d Ls ] invariant without fixing any of its
+lines. Using all the above notation, the lines of [Ls ] are hβ 2i(q+1) , β 2i(q+1) γi for
+i = 0, 1, 2, . . . , 21 (q 2 − 1), and the lines of [β t+d Ls ] are hzβ 2i(q+1) , γzβ (2i(q+1) i
+for i = 0, 1, 2, . . . , 21 (q 2 − 1).
+Theorem 2.7. The spread Ss is symplectically–paired by the polarity δa .
+Proof. Temporarily fix the integer i, where i ∈ {0, 1, 2, . . . , 12 (q 2 − 1)}. To
+                                                         2
+simplify the notation, we let x = β 2i(q+1) , and thus xq +1 = w2i ∈ GF (q).
+It follows from our above description of Ss that it suffices to show δa maps
+the line hx, xγi to the line hzx, γzxi. To accomplish this we must show
+that B(x, zx) = B(x, γzx) = B(xγ, zx) = B(xγ, γzx) = 0. But these four
+computations follow immediately from Lemma 2.5, Lemma 2.6, and the fact
+that w2i ∈ GF (q).
+Corollary 2.8. For any prime power q with q ≡ 3 (mod 4), there is a
+1
+2
+  (q + 1)–ovoid of W3 (q) which admits a cyclic group of order q 2 + 1.
+Proof. Let W3 (q) be the incidence structure consisting of the points of Σ
+and the totally isotropic lines with respect to the symplectic polarity δa of
+Theorem 2.7, and let Os denote the set of points covered by the lines in the
+half–spread [Ls ] of Ss . The proof of Theorem 2.7, together with Theorem 2.1,
+show that Os is indeed a 21 (q + 1)–ovoid in W3 (q). Let G denote the subgroup
+of P GL(4, q) leaving invariant the set of isotropic lines of δa . We view G as the
+automorphism group of W3 (q) (note that it is slightly larger than P Sp(4, q)).
+Straightforward computations show that Singer cyclic subgroup G of order
+q 2 + 1 induced by multiplication by β q+1 is a subgroup of G. Moreover G
+leaves Os invariant since Os is a union of G–orbits, as described in [4].
+                                                                                              2
+    It should be noted that the collineation in G induced by the map x 7→ xq
+also leaves Os invariant, and thus Os has a stabilizer of order at least 2(q 2 +1).
+
+                                               6
+For q = 7, 11 and 19 this subgroup of order 2(q 2 + 1) is the full stabilizer
+of Os , as verified by Magma [7] computations. It seems likely that this is
+always the case for q > 3 and q ≡ 3 (mod 4).
+    Using Theorems 2.2 and 2.7, we now have several infinite families of
+symplectically–paired spreads of Σ, each such spread yielding exponentially
+many 21 (q + 1)–ovoids of W3 (q) by Theorem 2.1. For small values of q, we are
+able to sort out the projective equivalences among these ovoids, as we now
+do.
+    For q = 3, there is only one non–regular spread of Σ up to projec-
+tive equivalence, namely the Hall spread. We know that this spread is
+symplectically–paired by Corollary 2.3 (or by Theorem 2.7, as it turns out).
+Taking such a symplectic polarity, one can construct 25 2–ovoids of W3 (3)
+as indicated by Theorem 2.1. Magma [7] computations show that all such
+2–ovoids are projectively equivalent under the group G. The full stabilizer in
+G of such a 2–ovoid is isomorphic to the symmetric group of degree 5. This
+stabilizer acts transitively on the points of the 2–ovoid and has two orbits
+on the lines of W3 (3), one of size 10 (which is a regular spread of W3 (3))
+and one of size 30. However, it should be noted that the Hall spread of
+P G(3, 3) is a sporadic example in that this spread admits a non–solvable
+group acting transitively on its lines, and hence the stabilizer of this 2–ovoid
+is undoubtedly atypical.
+    For q = 5, the Hall spread of Σ yields 213 3–ovoids of W3 (5) as above.
+Magma [7] computations show that under the group G one obtains 16 pro-
+jectively distinct 3–ovoids; namely, one with a trivial stabilizer, four with a
+stabilizer of order 2, two with a stabilizer of order 3, five with a stabilizer of
+order 6, one with a stabilizer of order 9, one with a stabilizer of order 10, one
+with a stabilizer of order 18, and one with a stabilizer of order 30.
+    For q = 7, Theorems 2.2 and 2.7 allow us to work with the Hall spread,
+the regular nearfield spread, a non–nearfield André spread of index 3, and
+the “special” transitive spread of Σ. These symplectically–paired spreads are
+mutually inequivalent, and each spread yields 225 4–ovoids of W3 (7). There
+are two (complementary) 4–ovoids obtained from the “special” spread that
+have a stabilizer of order 100 (a semidirect product of a cyclic group of
+order 50 by a cyclic group of order 2) as in Corollary 2.8, but most of the
+other 4–ovoids have very small stabilizers. Starting with the Hall spread of
+P G(3, 7), extensive (but not exhaustive) searching with Magma [7] found 4–
+ovoids with stabilizers of orders 1, 2, 3, 4 and 6. For the other symplectically–
+
+
+                                        7
+paired spreads of P G(3, 7), random searching found 4–ovoids with stabilizers
+only of size 1 or 2. It should also be noted that most of these 4–ovoids are
+mutually inequivalent under the group G, independent of the starting spread.
+In random samples of size 100 for a given spread, typically 99 or all 100 were
+found to be mutually inequivalent.
+
+
+3     m–ovoids of W3(q), q even
+For q even it is well known that W3 (q) possesses ovoids. From [1], no two
+disjoint ovoids of W3 (q) exist and hence there is no hope of glueing together
+ovoids to form m–ovoids. Nonetheless, in [9] it is shown (dually) that 2–
+ovoids of W3 (q) exist for all even q. We now show the existence of m–ovoids
+in W3 (q), q even, for all integers m, with 1 ≤ m ≤ q.
+    Again we use the field model for P G(3, q), as described in Section 2.
+We also use the Singer subgroup G of order q 2 + 1 induced by multiplica-
+tion by β q+1 . As described in [10], the G–orbits (on points) partition the
+points of Σ = P G(3, q) into q + 1 elliptic quadrics. Label these G–orbits
+as Ω0 , Ω1 , Ω2 , . . . , Ωq , where Ωi denotes the points of Σ corresponding to the
+field elements β s(q+1)+i for s = 0, 1, 2, . . . , q 2 . Recall that two nonzero field
+elements from GF (q 4 ) represent the same projective point if and only if they
+are GF (q)–scalar multiples of one another. As shown in [10], for even q,
+every line of Σ is either tangent to each of these G–orbits or else tangent to
+exactly one of them and hence secant to 2q of them. There are precisely q 2 + 1
+lines of Σ tangent to each of the G–orbits, and they form a regular spread S0
+                                                                              2
+of Σ. In fact, in this setting, S0 is represented by L, βL, β 2 L, . . . , β q L, where
+L = GF (q 2 ) is the unique subfield of order q 2 . We begin with a technical
+lemma, where again trace will always mean the trace from GF (q 4 ) to GF (q),
+and this trace will be denoted by T .
+Lemma 3.1. Using the above notation with q even, the field elements which
+are powers of ξ = β q+1 and have trace 0 are precisely the nonzero elements
+of the subfield GF (q).
+Proof. Suppose T (ξ b ) = 0 for some integer b. Letting y = ξ b , we have
+           2    3                   2         2
+y +y q +y q +y q = 0 and thus y +y q = (y +y q )q since q is even. This implies
+             2                 2      2         b                      2
+that y + y q ∈ GF (q). Now y q = β bq (q+1) = wy , where w = β (q+1)(q +1) is a
+                                               b     2   b
+primitive element of GF (q). Hence y + wy = y +w
+                                               y
+                                                   ∈ GF (q) and y satisfies
+some monic quadratic polynomial with coefficients in GF (q). Therefore y =
+
+                                          8
+ξ b = β b(q+1) ∈ GF (q 2 ) and (q 2 +1) | b(q+1). As q is even, gcd(q+1, q 2 +1) = 1
+and (q 2 + 1) | b. That is, y = ξ b ∈ GF (q)∗ . As every element of GF (q) has
+trace 0 for q even, the result follows.
+
+    We now show that the only tangent lines to Ω0 which meet Ωi and Ωq+1−i ,
+for some i ∈ {1, 2, 3, . . . , 2q }, are the lines of the regular spread S0 .
+
+Lemma 3.2. Consider the line ` = hβ t(q+1)+q+1−i , β s(q+1)+i i meeting the
+ovoid Ωi and the ovoid Ωq+1−i in at least one point each, for some i ∈
+{1, 2, 3, . . . , 2q } and some s, t ∈ {0, 1, 2, . . . , q 2 }. Then ` is tangent to Ω0
+if and only if ` ∈ S0 .
+
+Proof. A point hβ t(q+1)+q+1−i + aβ s(q+1)+i i of `, for some a ∈ GF (q)∗ , lies
+                                                     2
+in Ω0 if and only if (β t(q+1)+q+1−i + aβ s(q+1)+i )q +1 ∈ GF (q). Expanding, we
+                                           t+1            2
+obtain the equivalent condition that wγ i + (ζ + ζ q )a + γ i ws a2 ∈ GF (q),
+                2                                                       2
+where γ = β q +1 is a primitive element of GF (q 2 ), w = β (q+1)(q +1) is a
+                                                   2
+primitive element of GF (q), and ζ = β ((t+1)q −i(q−1)+s)(q+1) . Using the fact
+that q is even, this condition is in turn equivalent to the equation
+                                                     1    1
+                 (γ i + γ iq )ws a2 + T (ζ)a + wt+1 ( i + iq ) = 0.
+                                                     γ   γ
+
+Since 1 ≤ i ≤ q, we know γ i 6∈ GF (q) and this is a quadratic equation in the
+“variable” a with coefficients in GF (q) and nonzero constant term. Hence
+there is a unique solution for a ∈ GF (q)∗ if and only T (ζ) = 0.
+    It follows from Lemma 3.1 that T (ζ) = 0 if and only if ζ ∈ GF (q), which is
+equivalent to (t + 1)q 2 − i(q − 1) + s ≡ 0 (mod q 2 + 1) or (s + i) − (t + 1) ≡ iq
+(mod q 2 + 1). On the other hand ` ∈ S0 if and only if β (t+1−s)(q+1)−2i ∈
+                                                                   2i
+L = GF (q 2 ), which in turn is equivalent to t − s + 1 ≡ q+1          ≡ (1 − q)i
+         2
+(mod q + 1) for q even. It is now easy to see that the above two congruences
+are equivalent, and hence the line ` is tangent to Ω0 if and only if ` ∈ S0 .
+
+   Since Ω0 is an ovoid in Σ for q even, the points of Σ together with the
+tangent lines to Ω0 form a generalized quadrangle W3 (q). We again let G
+denote the subgroup of P GL(4, q) leaving invariant the lines of W3 (q) (for
+q even G is isomorphic to P Sp(4, q)), and consider G as the automorphism
+group of W3 (q). We now partition the points of Σ \ Ω0 into 2–ovoids of this
+W3 (q).
+
+
+                                          9
+Theorem 3.3. For even q and any integer i ∈ {1, 2, 3, . . . , 2q }, the set Oi =
+Ωi ∪ Ωq+1−i is a 2–ovoid of W3 (q) admitting the semidirect product of a cyclic
+group of order q 2 + 1 by a cyclic group of order 4.
+Proof. The lines of S0 , which are lines of W3 (q), are tangent to each
+G–orbit, and hence meet Oi in precisely two points. Any other line of
+W3 (q) cannot meet both Ωi and Ωq+1−i by Theorem 3.2, for any integer
+i ∈ {1, 2, 3, . . . , 2q } . But every such line is secant to exactly 2q of the ovoids
+Ω1 , Ω2 , Ω3 , . . . , Ωq and is disjoint from the other 2q of these ovoids. So it must
+be the case that any such line is secant to one ovoid from the pair {Ωi , Ωq+1−i }
+and disjoint from the other, for each integer i ∈ {1, 2, 3, . . . , 2q }. Thus Oi is
+a 2–ovoid of W3 (q) for each integer i ∈ {1, 2, 3, . . . , 2q }.
+     By definition of our W3 (q), the Singer subgroup G of order q 2 + 1 is a
+subgroup of G that leaves each Oi invariant. Moreover, the Frobenious map
+x 7→ xq induces a collineation θ of order 4 that leaves the G–orbit Ω0 invariant
+and interchanges the G–orbits Ωi and Ωq+1−i . Thus θ ∈ G and θ stabilizes
+each 2–ovoid Oi . As the cyclic subgroup generated by θ meets G trivially,
+the result now follows.
+Corollary 3.4. For q even, m–ovoids of W3 (q) admitting the semidirect
+product of a cyclic group of order q 2 + 1 by a cyclic group of order 4 exist for
+all integers m, with 1 ≤ m ≤ q.
+Proof. Since the 2–ovoids Oi of Theorem 3.3, for i ∈ {1, 2, 3, . . . , 2q }, are
+mutually disjoint, taking unions we obtain m–ovoids of W3 (q) for all even m
+between 2 and q. The result now follows by also including the complementary
+(q + 1 − m)–ovoids, since all these m–ovoids admit the group described in
+Theorem 3.3.
+                                                                                  q
+   It should be noted that the above corollary implies the existence of k2
+2k–ovoids (and (q +1−2k)–ovoids) of W3 (q) for k = 1, 2, 3, . . . , 2q . In practice
+these are all mutually inequivalent under G, as verified by Magma [7] for
+q = 4, 8 and 16.
+
+
+4     A generalization of Payne–Thas derivation
+A hyperbolic pair {`, `⊥ } of W3 (q) is a partial 2–ovoid. Indeed, any isotropic
+line meeting ` must meet `⊥ . In fact, one can check that this partial 2–ovoid
+is complete. In particular, a 2–ovoid cannot contain a hyperbolic pair.
+
+                                          10
+    Using this observation, one can extend the Payne–Thas derivation [11]
+introduced for the construction of non–classical ovoids of the Hermitian sur-
+face to the case of m–ovoids of W3 (q), q odd, when m = (q + 1)/2. If the
+(q + 1)/2–ovoid O of W3 (q) contains a hyperbolic line `, then O \ {`} ∪ {`⊥ }
+is again a (q + 1)/2–ovoid. Indeed, suppose that an m–ovoid O contains the
+hyperbolic line `. Since ` ∪ `⊥ is a 2–tight set [2, Section 2], it meets any
+m–ovoid in 2m points, and by assumption meets an m–ovoid in q + 1 points,
+implying that m = (q + 1)/2. In this case O meets ` ∪ `⊥ at 2m = q + 1
+points, and contains `. Hence O is disjoint from `⊥ and O \ {`} ∪ {`⊥ } is a
+(q + 1)/2–ovoid as desired.
+
+Acknowledgements: The authors would like to thank Tim Penttila for
+very helpful suggestions and comments, and in particular for pointing out
+reference [2]. While some of the independently obtained results in this paper
+overlap work done in [2], the approaches are completely different.
+
+
+References
+ [1] B. Bagchi and N. S. Sastry Narasimha, Intersection pattern of the clas-
+     sical ovoids in symplectic 3–space of even order, J. Algebra 126 (1989),
+     147–160.
+
+ [2] J. Bamberg, M. Law, and Tim Penttila, Tight sets and m–ovoids of
+     generalized quadrangles, submitted.
+
+ [3] R. D. Baker and G. L. Ebert, Enumeration of two–dimensional flag–
+     transitive planes, Algebras Groups Geom. 3 (1985), 248–257.
+
+ [4] R. D. Baker and G. L. Ebert, Two–dimensional flag–transitive planes
+     revisited, Geom. Dedicata 63 (1996), 1–15.
+
+ [5] R. H. Bruck, Construction problems of finite projective planes, in Com-
+     binatorial Mathematics and Its Applications, ed. R. C. Bose and T. A.
+     Dowling, Univ. of North Carolina Press, Chapel Hill, 1969, pp. 426–514.
+
+ [6] P. J. Cameron, P. Delsarte, and J. M. Goethals, Hemisystems, orthog-
+     onal configurations, and dissipative conference matrices, Philips J. Res.
+     34 (1979), 147–162.
+
+
+                                     11
+ [7] J. Cannon and C. Playoust, An introduction to MAGMA, University of
+     Sydney Press, Sydney, 1993.
+
+ [8] A. Cossidente and Tim Penttila, Hemisystems on the Hermitian surface,
+     J. London Math. Soc. (2) 72 (2005), 731–741.
+
+ [9] K. Drudge, Proper 2–covers of P G(3, q), q even, Geom. Dedicata 80
+     (2000), 59–64.
+
+[10] G. L. Ebert, Partitioning projective geometries into caps, Canad. J.
+     Math. XXXVII (1985), 1163–1175.
+
+[11] S. E. Payne and J. A. Thas, Finite Generalized Quadrangles, Research
+     Notes in Mathematics 110, Pitman, 1984.
+
+[12] B. Segre, Forme e geometrie hermitiane con particolare riguardo al caso
+     finito, Ann. Mat. Pura Appl. 70 (1965), 1–201.
+
+[13] J. A. Thas, Ovoids and spreads of finite classical polar spaces, Geom.
+     Dedicata 10 (1981), 135–144.
+
+[14] J. A. Thas, Interesting pointsets in generalized quadrangles and partial
+     geometries, Linear Algebra Appl. 114/115 (1989), 103–131.
+
+[15] J. A. Thas, Ovoids, spreads and m–systems of finite classical polar
+     spaces, in Surveys in Combinatorics, LMS Lecture Note Series 288,
+     Cambridge Univ. Press, 2001, pp. 241–267.
+
+
+
+ A. Cossidente                              C. Culbert
+ Dipartimento di Matematica                 Department of Mathematics
+ Università degli Studi della Basilicata   Anne Arundel Community College
+ 85100 Potenza, Italy                       Arnold, MD 21002, U.S.A.
+ cossidente@unibas.it                       cwculbert@aacc.edu
+
+ G. L. Ebert                                G. Marino
+ Department of Mathematical Sciences        Dipartimento di Matematica e Appl.
+ University of Delaware                     Università di Napoli “Federico II”
+ Newark, DE 19716, U.S.A.                   80126 Napoli, Italy
+ ebert@math.udel.edu                        giuseppe.marino@unina2.it
+
+                                      12
+Corresponding Author:
+Antonio Cossidente
+Dipartimento di Matematica
+Università della Basilicata
+Contrada Macchia Romana
+85100 Potenza - Italy
+cossidente@unibas.it
+
+
+
+
+                               13
+

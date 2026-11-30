@@ -1,0 +1,26 @@
+==========================================================================
+BOARD VERIFICATION TABLE  --  W(3,5) = GQ(5,5)
+==========================================================================
+  points (1D subspaces of F_5^4)                   156
+  lines (totally isotropic 2-spaces)               156
+  points per line (min,max)                        (6, 6)
+  lines per point (min,max)                        (6, 6)
+  max #lines through a pair of distinct points     1
+  collinear point pairs                            2340
+  total point pairs C(156,2)                       12090
+  points collinear with a given point              30
+  point graph lambda (collinear pairs)             4
+  point graph mu (non-collinear pairs)             6
+  SRG parameters (v,k,lambda,mu)                   [156, 30, 4, 6]
+  (each point is on 6 lines x 5 other points per line = 30 collinear points;
+   156*30/2 = 2340 collinear pairs = 156 lines * C(6,2) = 2340)
+==========================================================================
+
+FOUND hemisystem (tried 24 order-13 element(s)).
+  size = 78
+  line-intersection histogram: {3: 156}
+  indices = [0, 1, 2, 3, 4, 7, 9, 12, 14, 15, 16, 17, 19, 20, 22, 23, 26, 30, 33, 35, 36, 37, 38, 40, 41, 42, 43, 44, 45, 48, 53, 57, 60, 61, 63, 64, 66, 68, 69, 72, 73, 74, 77, 78, 82, 83, 87, 89, 91, 92, 93, 94, 95, 97, 98, 101, 102, 109, 110, 112, 113, 114, 115, 116, 119, 121, 122, 127, 128, 130, 131, 133, 139, 140, 146, 147, 152, 155]
+  method = exact mixed-integer program (SciPy/HiGHS): 156 binary variables, 156 incidence equalities A x = 3, x in {0,1}^156; stage-1 order-13 symmetry reduction over random order-13 elements of Sp(4,5) found no invariant solution; the MILP solution was then verified by direct counting on all 156 lines
+  solve time = 5.147s, total = 5.837s
+
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w33-hemisystem-20261201\independent_q5\result.json

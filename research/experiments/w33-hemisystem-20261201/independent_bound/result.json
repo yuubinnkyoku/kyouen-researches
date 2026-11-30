@@ -1,0 +1,181 @@
+{
+ "statement": "Let (P, L) be a generalized quadrangle GQ(q,q): |P| = |L| = (q+1)(q^2+1), every line carries q+1 points, every point lies on q+1 lines, and two distinct points lie on at most one common line. For an integer s >= 0 call S subset of P s-SAFE if |S cap L| <= s for every line L (no line carries more than s points of S). Then (q+1)|S| = sum_{L in L} |S cap L| <= s (q+1)(q^2+1), hence |S| <= s (q^2+1); and equality |S| = s(q^2+1) holds if and only if EVERY line meets S in exactly s points. Consequently the equality case is an s-regular point set (an s-fold blocking set relative to the lines); in particular for odd q and s = (q+1)/2 the equality case is exactly a hemisystem of the GQ, of size |P|/2 = (q+1)(q^2+1)/2.",
+ "proof_steps": [
+  {
+   "step": 1,
+   "claim": "Board counts: v := |P| = (q+1)(q^2+1) and b := |L| = (q+1)(q^2+1).",
+   "justification": "Fix a line L, so |L| = q+1. If p is not on L, the GQ axioms give exactly one line through p meeting L (existence: the q+1 lines through p cannot all avoid L pairwise, since each meets L in at most one point and distinct lines through p are disjoint off p, so the q+1 lines through p must hit the q+1 points of L bijectively). Counting the points outside L through lines meeting L: each of the q+1 points y of L lies on q lines other than L, each carrying q points outside L, and these points are all distinct (two points are on at most one common line). So v = (q+1) + (q+1) q q = (q+1)(q^2+1). Total point-line incidences are (q+1) v by summing line sizes and (q+1) b by summing point degrees, hence b = v = (q+1)(q^2+1). The claim in the task statement is thus exactly the standard GQ(q,q) counting."
+  },
+  {
+   "step": 2,
+   "claim": "Double count the incidence set I(S) = { (p,L) : p in S, p in L }.",
+   "justification": "I(S) is a subset of the full incidence set. Count by points and by lines; both counts are finite since P and L are finite."
+  },
+  {
+   "step": 3,
+   "claim": "Counting by points: |I(S)| = (q+1)|S|.",
+   "justification": "Each p in S lies on exactly q+1 lines of the GQ (regularity in points, part of the GQ(q,q) definition), and the lines through distinct points are counted separately, so the contributions add to (q+1)|S|."
+  },
+  {
+   "step": 4,
+   "claim": "Counting by lines: |I(S)| = sum_{L in L} |S cap L|.",
+   "justification": "Grouping the incidences by their line, a line L contributes exactly one incidence per point of S cap L, i.e. |S cap L|."
+  },
+  {
+   "step": 5,
+   "claim": "(q+1)|S| = sum_{L in L} |S cap L| <= s (q+1)(q^2+1), hence |S| <= s(q^2+1).",
+   "justification": "Steps 3 and 4 give the identity. Each of the b = (q+1)(q^2+1) summands is at most s because S is s-safe, so the sum is at most s b = s (q+1)(q^2+1). Divide by q+1 > 0."
+  },
+  {
+   "step": 6,
+   "claim": "Equality: |S| = s(q^2+1) if and only if |S cap L| = s for every line L.",
+   "justification": "The sum in step 5 has b nonnegative terms, each at most s. The sum equals the maximum s b exactly when no term is strictly below s, i.e. when every term equals s; conversely if every line carries exactly s points of S then (q+1)|S| = s (q+1)(q^2+1) and division by q+1 gives |S| = s(q^2+1). No other hypothesis is used, so the equivalence is exact (no slack, no exceptional cases)."
+  },
+  {
+   "step": 7,
+   "claim": "Specialisation s = (q+1)/2 (odd q): the ceiling is |P|/2 and the equality case is a hemisystem.",
+   "justification": "Put s = (q+1)/2 in |S| <= s(q^2+1): |S| <= (q+1)(q^2+1)/2 = v/2. Equality means every line carries exactly (q+1)/2 points of S, i.e. S contains exactly half of the points of every line with respect to a fixed polarization-free notion of 'half' = half the line size. That is precisely the classical definition of a hemisystem of the (odd-q) generalized quadrangle, and by step 6 such an S has exactly v/2 = (q+1)(q^2+1)/2 points."
+  },
+  {
+   "step": 8,
+   "claim": "Scope remark: the counting bound uses only point-regularity (q+1 lines per point) and line-regularity (q+1 points per line) plus the total number of lines; the GQ axiom 'two points on at most one common line' enters only through b = (q+1)(q^2+1) (step 1). The bound therefore also holds verbatim for any point-line incidence structure that is (q+1)-regular on both sides with (q+1)(q^2+1) lines.",
+   "justification": "Inspection of steps 2-6: the only structure-specific inputs are 'q+1 lines through a point' and 'b lines'."
+  }
+ ],
+ "ceiling_table": [
+  {
+   "board": "doily GQ(2,2)",
+   "q": 2,
+   "s": 1,
+   "points": 15,
+   "lines": 15,
+   "line_size": 3,
+   "ceiling": 5,
+   "actual_K": 5,
+   "attained": true,
+   "source_path": "research/experiments/gq22-spread-blocking-20261201/output/doily_spectrum.json",
+   "source_detail": "s1.maximal_by_size = {\"3\": 20, \"5\": 6}; largest maximal size 5",
+   "note": "6 examples, all at the ceiling: the 6 ovoids of the doily (every line exactly 1 point)."
+  },
+  {
+   "board": "doily GQ(2,2)",
+   "q": 2,
+   "s": 2,
+   "points": 15,
+   "lines": 15,
+   "line_size": 3,
+   "ceiling": 10,
+   "actual_K": 10,
+   "attained": true,
+   "source_path": "research/experiments/gq22-spread-blocking-20261201/output/doily_spectrum.json",
+   "source_detail": "s2.maximal_by_size = {\"6\": 10, \"8\": 60, \"9\": 15, \"10\": 6}; largest maximal size 10",
+   "note": "6 examples at the ceiling; each is the complement of a 5-point ovoid, so every line carries exactly 2 of its points."
+  },
+  {
+   "board": "doily GQ(2,2)",
+   "q": 2,
+   "s": 3,
+   "points": 15,
+   "lines": 15,
+   "line_size": 3,
+   "ceiling": 15,
+   "actual_K": "not recorded",
+   "attained": null,
+   "source_path": "research/experiments/gq22-spread-blocking-20261201/output/doily_spectrum.json",
+   "source_detail": "file contains only s1 and s2 blocks; no s=3 spectrum",
+   "note": "At s = q+1 = 3 the ceiling equals |P| = 15 and is attained trivially by S = P (every line has exactly 3 points); no spectrum record exists in the repo file, so actual_K is marked not recorded rather than inferred."
+  },
+  {
+   "board": "W(3,3)",
+   "q": 3,
+   "s": 1,
+   "points": 40,
+   "lines": 40,
+   "line_size": 4,
+   "ceiling": 10,
+   "actual_K": 7,
+   "attained": false,
+   "source_path": "research/experiments/w33-ovoid-20261201/output/w33_s1_spectrum.json",
+   "source_detail": "maximal_by_size = {\"4\": 90, \"7\": 2880}; largest maximal size 7",
+   "note": "Equality would need an ovoid of size q^2+1 = 10 (every line exactly 1 point); the maximum partial ovoid is 7, so the ceiling is not attained. Gap 3."
+  },
+  {
+   "board": "W(3,3)",
+   "q": 3,
+   "s": 2,
+   "points": 40,
+   "lines": 40,
+   "line_size": 4,
+   "ceiling": 20,
+   "actual_K": "not recorded",
+   "attained": null,
+   "source_path": "not recorded",
+   "source_detail": "no s=2 spectrum for W(3,3) found in the repo (searched research/experiments/*/output)",
+   "note": "s = (q+1)/2 = 2, so the ceiling 20 is exactly |P|/2: this is the hemisystem row. The counting bound asserts only K <= 20; existence of a 20-point hemisystem is a separate question and is not recorded in the repo."
+  },
+  {
+   "board": "W(3,3)",
+   "q": 3,
+   "s": 3,
+   "points": 40,
+   "lines": 40,
+   "line_size": 4,
+   "ceiling": 30,
+   "actual_K": 29,
+   "attained": false,
+   "source_path": "research/experiments/w33-blocking-20261201/output/w33_blocking_family.json",
+   "source_detail": "K = 29, tau = 11, count_maximum_line_free = 360, complements_line_free_verified = true",
+   "note": "K = |P| - tau = 40 - 11 = 29, so K <= 30 and the ceiling is not attained. Attaining 30 would mean every line exactly 3, equivalently its 10-point complement meets every line exactly once, i.e. an ovoid of size 10 - impossible since the maximum partial ovoid is 7."
+  }
+ ],
+ "parity_obstruction": "The half-size ceiling s(q^2+1) with s = (q+1)/2 equals (q+1)(q^2+1)/2, and it is an integer exactly when q is odd. For odd q both q+1 and q^2+1 are even and the product is divisible by 4, so (q+1)(q^2+1)/2 is an integer (q=3: 20, q=5: 78, q=7: 200). For even q, q+1 and q^2+1 are both odd, so v = (q+1)(q^2+1) is odd and v/2 is half-integral (q=2: 7.5, q=4: 42.5, q=6: 129.5); equivalently (q+1)/2 is not an integer, so the condition 'every line contains exactly (q+1)/2 points of S' cannot even be stated for integral point sets. The obstruction is therefore pure parity of |P| = (q+1)(q^2+1): a hemisystem - a set containing exactly half of the points of every line, hence exactly half of all points - can exist only when |P| is even, which for GQ(q,q) happens exactly for odd q. For even q every s-safe set has size at most s(q^2+1) with s <= q an integer, and the largest feasible s is q, giving the trivial ceiling |P|.",
+ "notes": [
+  "Lemma shape: the inequality |S| <= s(q^2+1) is a pure double count; no divisibility, design or eigenvalue input is used, so it holds for every s and every subset, and it is sharp exactly when the line-count function L -> |S cap L| is constant on the line set.",
+  "Numerical verification (this directory, verify_ceiling.py, run log verify_log.txt): both boards were rebuilt from scratch - the doily as the 15 pairs of a 6-set with the 15 partitions as lines, and W(3,3) as the 40 one-dimensional subspaces of F_3^4 with the 40 totally isotropic 2-spaces for x0y1 - x1y0 + x2y3 - x3y2 - and their profiles match the recorded board data exactly (15/15/3/3 and 40/40/4/4, collinear pairs 45 and 240, at most one line per point pair).",
+  "The double-count identity (q+1)|S| = sum_L |S cap L| was checked on 2000 random subsets of each board: exact equality in all 4000 cases.",
+  "Exhaustive re-enumeration of s-safe sets reproduced the recorded spectra exactly: doily s=1 has 192 safe sets with size histogram 1,15,60,80,30,6 and K=5; doily s=2 has 7945 safe sets and K=10; W(3,3) s=1 has 40055 safe sets with histogram 1,40,540,3240,9450,13824,10080,2880 and K=7. In every case where the ceiling is attained, the number of ceiling-size safe sets equals the number of safe sets meeting every line in exactly s points (doily s=1: 6; doily s=2: 6), confirming the equality condition; where the ceiling is not attained (W(3,3) s=1) there is no set at all with every line exactly s.",
+  "Ceiling versus actual: doily s=1 (5 vs 5) and s=2 (10 vs 10) meet the ceiling; W(3,3) s=1 (10 vs 7) and s=3 (30 vs 29) fall short; doily s=3 and W(3,3) s=2 have no recorded spectrum and are marked not recorded. No K value here was invented: every number in ceiling_table.actual_K is read from the cited JSON.",
+  "Derived consistency check for W(3,3) s=3: since equality at 30 is equivalent to the existence of a 10-point ovoid, and the blocking file records max_partial_ovoid = 7, the ceiling cannot be attained there - independently of the recorded K = 29.",
+  "Relation to the Kyouen game: an s-safe set is exactly a position of the Kyouen game in which the second player cannot immediately complete a line with a (s+1)-st token, so the ceiling is the absolute size limit of any such position on GQ(q,q); the equality case is the only way to reach it, and for odd q at s=(q+1)/2 it forces the position to be a hemisystem (half of every line)."
+ ],
+ "arithmetic_check": {
+  "doily_GQ(2,2)": {
+   "q": 2,
+   "v": 15,
+   "b": 15,
+   "line_size": 3,
+   "q2_plus_1": 5,
+   "ceilings": {"s=1": "1*5 = 5", "s=2": "2*5 = 10", "s=3": "3*5 = 15"},
+   "identity_check": "(q+1)*|S| = 3*|S| = sum over the 15 lines of |S cap L|; checked on 2000 random S"
+  },
+  "W33": {
+   "q": 3,
+   "v": 40,
+   "b": 40,
+   "line_size": 4,
+   "q2_plus_1": 10,
+   "ceilings": {"s=1": "1*10 = 10", "s=2": "2*10 = 20 (hemisystem row, = |P|/2)", "s=3": "3*10 = 30"},
+   "identity_check": "(q+1)*|S| = 4*|S| = sum over the 40 lines of |S cap L|; checked on 2000 random S"
+  },
+  "parity_scan_q_2_to_8": [
+   {"q": 2, "v": 15, "v_over_2": 7.5, "s_half": 1.5, "q2_plus_1_odd": true},
+   {"q": 3, "v": 40, "v_over_2": 20.0, "s_half": 2.0, "q2_plus_1_odd": false},
+   {"q": 4, "v": 85, "v_over_2": 42.5, "s_half": 2.5, "q2_plus_1_odd": true},
+   {"q": 5, "v": 156, "v_over_2": 78.0, "s_half": 3.0, "q2_plus_1_odd": false},
+   {"q": 6, "v": 259, "v_over_2": 129.5, "s_half": 3.5, "q2_plus_1_odd": true},
+   {"q": 7, "v": 400, "v_over_2": 200.0, "s_half": 4.0, "q2_plus_1_odd": false},
+   {"q": 8, "v": 585, "v_over_2": 292.5, "s_half": 4.5, "q2_plus_1_odd": true}
+  ]
+ },
+ "sources": [
+  "research/experiments/gq22-spread-blocking-20261201/output/doily_spectrum.json",
+  "research/experiments/w33-ovoid-20261201/output/w33_s1_spectrum.json",
+  "research/experiments/w33-blocking-20261201/output/w33_blocking_family.json"
+ ],
+ "verification": {
+  "script": "research/experiments/w33-hemisystem-20261201/independent_bound/verify_ceiling.py",
+  "log": "research/experiments/w33-hemisystem-20261201/independent_bound/verify_log.txt",
+  "machine_output": "research/experiments/w33-hemisystem-20261201/independent_bound/verify_output.json",
+  "status": "ALL CHECKS PASS"
+ }
+}

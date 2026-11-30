@@ -1,0 +1,53 @@
+{
+ "board": {
+  "ceiling_formula": "s*(q^2+1) = 10s",
+  "line_size": 4,
+  "lines": 40,
+  "name": "W(3,3)",
+  "points": 40,
+  "q": 3
+ },
+ "deficit_note": "s=1 needs an ovoid of 10 points, s=3 needs a 30-point set whose complement is an ovoid of 10 points; no ovoid exists, so both ceilings fail while the middle one (s=2, a hemisystem) is attained",
+ "ladder": {
+  "0": {
+   "K": 0,
+   "attained": true,
+   "ceiling": 0,
+   "count": 1,
+   "source": "trivial",
+   "witness": "empty set"
+  },
+  "1": {
+   "K": 7,
+   "attained": false,
+   "ceiling": 10,
+   "count": 2880,
+   "source": "research/experiments/w33-ovoid-20261201/output/w33_s1_spectrum.json",
+   "witness": "partial ovoid of size 7"
+  },
+  "2": {
+   "K": 20,
+   "attained": true,
+   "ceiling": 20,
+   "count": 432,
+   "source": "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem.json",
+   "witness": "hemisystem (every line exactly 2)"
+  },
+  "3": {
+   "K": 29,
+   "attained": false,
+   "ceiling": 30,
+   "count": 360,
+   "source": "research/experiments/w33-blocking-20261201/output/w33_blocking_family.json",
+   "witness": "complement of a minimum blocking set of size 11"
+  },
+  "4": {
+   "K": 40,
+   "attained": true,
+   "ceiling": 40,
+   "count": 1,
+   "source": "trivial",
+   "witness": "the whole point set"
+  }
+ }
+}

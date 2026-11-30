@@ -1,0 +1,191 @@
+{
+ "stabiliser": {
+  "order_in_PSp43_acting_on_40_points": 60,
+  "order_in_Sp43": 120,
+  "element_order_profile": {
+   "1": 1,
+   "2": 15,
+   "3": 20,
+   "5": 24
+  },
+  "isomorphic_to_A5": true,
+  "orbits_on_S": [
+   20
+  ],
+  "transitive_on_S": true,
+  "point_stabiliser_order": 3,
+  "point_stabiliser_orbits_on_S": [
+   1,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   1
+  ],
+  "point_stabiliser_orbits_on_4_neighbours": [
+   [
+    10,
+    19,
+    31
+   ],
+   [
+    28
+   ]
+  ],
+  "num_g_swapping_S_with_complement": 60,
+  "setwise_stabiliser_of_pair_order": 120,
+  "setwise_stabiliser_order_profile": {
+   "1": 1,
+   "2": 25,
+   "3": 20,
+   "4": 30,
+   "5": 24,
+   "6": 20
+  }
+ },
+ "induced_collinearity_graph_on_S": {
+  "vertices": 20,
+  "edges": 40,
+  "regular_degree": 4,
+  "triangles": 0,
+  "common_neighbours_on_edges": {
+   "0": 40
+  },
+  "common_neighbours_on_nonedges": {
+   "0": 60,
+   "1": 60,
+   "2": 30
+  },
+  "connected": true,
+  "diameter": 3,
+  "girth": 4,
+  "four_cycles": 30,
+  "characteristic_polynomial": "(lambda - 4)*(lambda - 2)**5*(lambda + 1)**8*(lambda**2 + 2*lambda - 4)**3",
+  "spectrum": [
+   [
+    "-sqrt(5) - 1",
+    3
+   ],
+   [
+    "-1",
+    8
+   ],
+   [
+    "-1 + sqrt(5)",
+    3
+   ],
+   [
+    "2",
+    5
+   ],
+   [
+    "4",
+    1
+   ]
+  ]
+ },
+ "pair_counts": {
+  "hemisystems_through_a_collinear_pair": [
+   72
+  ],
+  "hemisystems_through_a_noncollinear_pair": [
+   120
+  ],
+  "num_collinear_pairs": 240,
+  "num_noncollinear_pairs": 540
+ },
+ "nonisotropic_2spaces": {
+  "total": 90,
+  "inside_S": 10,
+  "per_point_incidence": {
+   "1": 2,
+   "12": 2,
+   "6": 2,
+   "9": 2,
+   "20": 2,
+   "14": 2,
+   "17": 2,
+   "2": 2,
+   "10": 2,
+   "5": 2,
+   "27": 2,
+   "28": 2,
+   "23": 2,
+   "19": 2,
+   "3": 2,
+   "15": 2,
+   "24": 2,
+   "26": 2,
+   "31": 2,
+   "32": 2
+  },
+  "pairwise_intersection_sizes": {
+   "1": 20,
+   "0": 25
+  },
+  "sets_inside_S": [
+   [
+    1,
+    6,
+    9,
+    12
+   ],
+   [
+    1,
+    14,
+    17,
+    20
+   ],
+   [
+    2,
+    5,
+    9,
+    10
+   ],
+   [
+    2,
+    23,
+    27,
+    28
+   ],
+   [
+    3,
+    15,
+    17,
+    19
+   ],
+   [
+    3,
+    24,
+    26,
+    28
+   ],
+   [
+    5,
+    14,
+    24,
+    31
+   ],
+   [
+    6,
+    15,
+    23,
+    31
+   ],
+   [
+    10,
+    20,
+    26,
+    32
+   ],
+   [
+    12,
+    19,
+    27,
+    32
+   ]
+  ]
+ }
+}
