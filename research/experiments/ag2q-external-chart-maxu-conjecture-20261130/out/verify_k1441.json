@@ -1,0 +1,85 @@
+{
+ "checks": [
+  {
+   "name": "W1[q4-regular-external] full max_u == probe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "W4[q4-regular-external] determined==3 <=> parallelogram (all 4-subsets)",
+   "ok": true,
+   "detail": "para=0"
+  },
+  {
+   "name": "W1[q8-regular-external] full max_u == probe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "W4[q8-regular-external] determined==3 <=> parallelogram (all 4-subsets)",
+   "ok": true,
+   "detail": "para=3"
+  },
+  {
+   "name": "W1[q16-regular-external] full max_u == probe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "W4[q16-regular-external] determined==3 <=> parallelogram (all 4-subsets)",
+   "ok": true,
+   "detail": "para=0"
+  },
+  {
+   "name": "W1[q16-monomial8-external] full max_u == probe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "W4[q16-monomial8-external] determined==3 <=> parallelogram (all 4-subsets)",
+   "ok": true,
+   "detail": "para=0"
+  },
+  {
+   "name": "W1[q16-lunellisce-external] full max_u == probe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "W4[q16-lunellisce-external] determined==3 <=> parallelogram (all 4-subsets)",
+   "ok": true,
+   "detail": "para=8"
+  },
+  {
+   "name": "W2[q32] per-t t<=6 max_u == probe",
+   "ok": true,
+   "detail": "1:33 2:32 3:30 4:30 5:26 6:24"
+  },
+  {
+   "name": "W4[q32] determined==3 <=> parallelogram (t=4 subset)",
+   "ok": true,
+   "detail": "para=11"
+  },
+  {
+   "name": "W2[q32] t=7,8 probe witnesses re-verified by direct u computation",
+   "ok": true,
+   "detail": "full t=7,8 enumeration disclosed as probe-only (C(34,7), C(34,8))"
+  },
+  {
+   "name": "W3 parallelogram-free parts match max(0,min(q+1,q+4-2t)) on all t",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "W5 external tables reproduce published K1440 values (5 parts)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "W6 probe internal flags all true",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "all_ok": true
+}
