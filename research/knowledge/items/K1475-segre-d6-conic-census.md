@@ -40,3 +40,39 @@ artifacts:
 - path: research/experiments/ag2q-segre-d6-conic-census-monomial-20261130/out/probe_k1475.json
   role: data
   note: 最終成果 (全 q の国勢・軌道統計・54 例の roots/mirror/lambda 検証つき)
+
+## 命題
+
+M_6 (Segre 型 d=6 単項曲線) に対するすべての射影 quadric の
+k(F,M_6) 完全国勢調査。q=8/16/32/64 は全 quadric を一度ずつ数える
+full census、q=128 はケース分解と lambda/Frobenius 軌道重みによる
+family census (完全列挙)。k>=6 は型別 (conic / line pair /
+double line) に分類。補題類 (計算式・ケース分解・lambda-不変性・
+Frobenius カノニック化の適用条件・tau-ミラー) は全称。
+
+## 対象範囲
+
+有限: q in {8,16,32,64,128}。補題は全称だが数表はこの範囲のみ。
+
+## 根拠
+
+- K1469 較正: d=6 conic k>=6 について q=8 {9:1}・q=32
+  {6:16368,7:1023,8:930} を独立 kit・独立アルゴリズムで完全再現。
+- full<->family 恒等: q=8/16/32/64 で per-k ヒストグラムと
+  per-type (k>=6) 表が完全一致 (毎回 assert)。
+- 軌道展開検証: すべての Frobenius 閉スライスで k>=8 解の軌道展開が
+  lambda 重み付き計数と厳密一致。
+- 独立検証 verify_k1475: 第二原始多項式・転置 grid・単一パス hist・
+  ループ順変更・射影点数え分類。V1..V5 全 PASS。
+- 再現性: probe・verify とも 2 走 byte 同一 (FRESH_RUN_OK)。
+
+## 限界 (過大主張の排除)
+
+- q=128 の family 手法の正しさは q<=64 での full 恒等と軌道展開による
+  間接検証 (q=128 の full census は約 4e12 評価で未実施)。
+- XOR-closure 不成立は 54 例での観察 (反例による全称の否定は
+  していない; 特定族への言及もしていない)。
+- 奇数 h の arc 主張は本項では h in {3,5,7} の EXACT 検証と
+  CONJECTURE だったが、その後 K1476 により全称証明された。
+- 11×11 空盤 (19 roots・二石 root {60,27}・第三手 {100,108}・S2・
+  全 closure class) は全時点 UNKNOWN のまま (verdict 不消費)。
