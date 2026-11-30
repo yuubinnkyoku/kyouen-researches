@@ -8,3 +8,7 @@
 - out/verify_pentagon.json / out/verify_pentagon.sha: verify 実行ログ
 
 再現: sh fresh_run.sh (Python 3 標準ライブラリのみ・決定的・約3分)
+
+訂正 (2026-11-30): 本 kit に対応する knowledge item は id 番号の衝突
+(並走実行の K1453 monomial item) により **K1454** として出版
+(items/K1454-pentagon-diagonal-nucleus-concurrency.md)。

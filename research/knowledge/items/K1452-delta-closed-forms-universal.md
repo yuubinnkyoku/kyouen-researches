@@ -31,8 +31,8 @@ relations:
   target: K1449
   note: tangent チャート N3 の Z=0 外拡張 (N 通過全 q+1 本が q(q−1)(q−2)/24) が全称証明に。
 - type: related
-  target: K1453
-  note: 定理A の par4/par3+INF 閉形式・定理C の tangent family が K1453 補題N3 (内接四角形の δ は conic 接線=nucleus pencil) で構造的に説明され、≥5 点 (五角形) への拡張が K1453 定理P で全称証明された。
+  target: K1454
+  note: 定理A の par4/par3+INF 閉形式・定理C の tangent family が K1454 補題N3 (内接四角形の δ は conic 接線=nucleus pencil) で構造的に説明され、≥5 点 (五角形) への拡張が K1454 定理P で全称証明された。
 artifacts:
 - path: research/experiments/ag2q-delta-closed-forms-universal-20261130/PROOF.md
   role: proof
@@ -52,7 +52,7 @@ artifacts:
 - path: research/log/2026-11-30-k1452-delta-closed-forms-universal.md
   role: completion
   note: 宣言・完了・偏差ゼロ・開発バグ開示・残務
-scope: 正則 hyperoval 正規形に限る (LS・monomial hyperoval 拡張は残務)。任意 q=2^h の全称主張 (h≥3 の別既約多項式での独立検証を含む)。≥5 点部分集合への拡張 (五角形の対角線共点・K1453) は証明済み。N5/N6 の δ 閉形式経由再導出は残務。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費 (本成果は有限幾何 bookkeeping のみ)。
+scope: 正則 hyperoval 正規形に限る (LS・monomial hyperoval 拡張は残務)。任意 q=2^h の全称主張 (h≥3 の別既約多項式での独立検証を含む)。≥5 点部分集合への拡張 (五角形の対角線共点・K1454) は証明済み。N5/N6 の δ 閉形式経由再導出は残務。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費 (本成果は有限幾何 bookkeeping のみ)。
 ---
 
 # K1452: δ(S) 閉形式の全称証明

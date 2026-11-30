@@ -77,3 +77,12 @@ check.py/build.py は sandbox に repo 全体が無く未実行 (K1452 session �
   — どの点を通るかの一般則)。
 - 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は
   全時点 UNKNOWN・verdict 不消費 (本成果は有限幾何 bookkeeping のみ)。
+
+## 訂正 (同日・出版後)
+
+K 番号の衝突を検出: 並走 hourly 実行が単項式超楕円 M_d の δ(S) を K1453
+(commit `2a997c27`・items/K1453-monomial-delta-hyperovals.md) として先行出版していた。
+本五角形の成果は **K1454** に改番 (K1453-pentagon item は削除・
+K1451/K1452 の relation target も K1454 に訂正・item 側の log artifact 参照は不変)。
+実験 dir・PROOF.md・probe/verify/out は内容不変 (ファイル名に K 番号を含まず)。
+次のK番号は **K1455** (要確認)。
