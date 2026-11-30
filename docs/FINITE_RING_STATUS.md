@@ -239,7 +239,11 @@ K(13)≥10（K1058 訂正）、s(13)=7 はランダム測定値。
   極平面から極点を除く 12 点構成（`tau ≤ q²+q`）より 1 小さく、文献下界
   `q²+1+(q−1)/3 = 10.67` を q=3 で達成する。
   一様 17 盤のブロッキング数表 `tau = |P| − K` は K1466（射影平面は `tau = L`、
-  アフィン平面は L=3,4,5 で `tau = 2L−1`、Witt 設計・GQ は `tau > L`）。
+  アフィン平面は L=2..5 で `tau = 2L−1`＝古典定理、Witt 設計・GQ は `tau > L`）。
+  **AG(2,q) の極値構造は K1467**: `tau = 2q−1` は Jamison / Brouwer–Schrijver の定理で、
+  q=2..5 で全数確認。最小ブロッキング集合は「交わる 2 直線」だけではなく、q=4 では
+  1,120 個のうち 960 個が「直線 + 各平行線の 1 点」型、q=5 では 28,375 個のうち
+  **10,000 個が直線を 1 本も含まない**（24 個の AGL(2,5) 軌道、2 プロファイル）。
 - 実験: [s-parameter-kyouen-20261125](../research/experiments/s-parameter-kyouen-20261125/report.md)・[parity-characterization-20261125](../research/experiments/parity-characterization-20261125/report.md)・[GQ(2,2)](../research/experiments/gq22-spread-blocking-20261201/README.md)・[W(3,3)](../research/experiments/w33-ovoid-20261201/README.md)・[W(3,3) blocking](../research/experiments/w33-blocking-20261201/README.md)
 
 ## 0c. 高速な反転平面構成（新）

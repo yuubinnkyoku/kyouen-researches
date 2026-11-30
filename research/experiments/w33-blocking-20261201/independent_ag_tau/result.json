@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "task": "Independent exact computation of tau(AG(2,q)) for q = 2,3,4,5, testing the pattern tau = 2q-1",
+    "date": "2026-12-01",
+    "definitions": {
+      "points": "the q^2 points of the affine plane AG(2,q) over GF(q)",
+      "lines": "the q^2+q lines of q points each (solution sets of y=mx+b and x=c)",
+      "blocking_set": "a point set meeting every line (a line alone is not blocking: its parallels miss it)",
+      "tau": "minimum size of a blocking set",
+      "max_no_line": "maximum size of a point set containing no whole line"
+    },
+    "field": "GF(q); GF(4) = GF(2)[a]/(a^2+a+1)",
+    "methods": {
+      "q=2,3,4": "exhaustive enumeration of all 2^(q^2) subsets (16, 512, 65536 subsets), exact",
+      "q=5": "exhaustive enumeration of all C(25,8)=1,081,575 8-subsets (none blocks, so tau>=9 by monotonicity) and all C(25,9)=2,042,975 9-subsets (counts every minimum blocking set), exact",
+      "verification": "line/point regularity checks (q^2+q lines, every point on q+1 lines, every pair of points on exactly one line, two lines meet in <=1 point) pass for all q"
+    },
+    "tau_computation_runtime_seconds": 2.251,
+    "scripts": [
+      "ag2_tau_exact.py (exact search and counts)",
+      "analyze_q5.py (structural classification of the AG(2,5) minimum blocking sets)"
+    ],
+    "known_theorem": "Jamison (1977) and Brouwer-Schrijver (1978): every blocking set of AG(2,q) has at least 2q-1 points, for every prime power q; two intersecting lines (2q-1 points) attain the bound. Hence tau(AG(2,q)) = 2q-1 is a theorem for all q, not only an empirical pattern. The equality classification is richer than 'union of two lines': already at q=4 most extremal sets contain exactly one line, and at q=5 there are extremal sets containing no line at all (this file's computation).",
+    "comparison_with_repo_TABLE": {
+      "tau_AG2_3": "repo 5, this computation 5 (match)",
+      "tau_AG2_4": "repo 7, this computation 7 (match)",
+      "tau_AG2_5": "repo 9, this computation 9 (match)",
+      "count_AG2_3": "repo 54, this computation 54 (match)",
+      "count_AG2_4": "repo 1120, this computation 1120 (match)",
+      "count_AG2_5": "repo 28375, this computation 28375 (match); 18375 of them contain a line, 10000 contain no line",
+      "AG2_2": "repo lists AG(2,2) as a gap (s=1 never computed); this computation gives tau=3, count=4, max_no_line=1"
+    },
+    "verdict": "tau = 2q-1 holds for q = 2,3,4,5 (3,5,7,9). It is a known theorem for all prime powers q. For q<=4 every minimum blocking set contains a line; for q=5 exactly 10,000 of the 28,375 minimum blocking sets contain no line (24 affine orbits), so 'equality iff two lines' is false."
+  },
+  "results": {
+    "2": {
+      "q": 2,
+      "points": 4,
+      "lines": 6,
+      "tau": 3,
+      "count_minimum": 4,
+      "max_no_line": 1,
+      "pattern_2q_minus_1": true,
+      "description": "The 4 three-point sets (complements of a single point). Each is a triangle: a union of two lines through a point, and it contains all 3 lines on its points. Any 2-point set fails (its complement is a line).",
+      "count_max_no_line": 4,
+      "count_containing_a_line": 4,
+      "count_line_free": 0,
+      "line_count_histogram_of_minimum_sets": {"3": 4},
+      "runtime_seconds": 0.0
+    },
+    "3": {
+      "q": 3,
+      "points": 9,
+      "lines": 12,
+      "tau": 5,
+      "count_minimum": 54,
+      "max_no_line": 4,
+      "pattern_2q_minus_1": true,
+      "description": "All 54 minimum sets are unions of two intersecting lines (equivalently: a line L plus one point on each of the 2 lines parallel to L). Each contains exactly 2 lines; 54 = number of intersecting line pairs. No line-free minimum set.",
+      "count_max_no_line": 54,
+      "count_containing_a_line": 54,
+      "count_line_free": 0,
+      "line_count_histogram_of_minimum_sets": {"2": 54},
+      "runtime_seconds": 0.001
+    },
+    "4": {
+      "q": 4,
+      "points": 16,
+      "lines": 20,
+      "tau": 7,
+      "count_minimum": 1120,
+      "max_no_line": 9,
+      "pattern_2q_minus_1": true,
+      "description": "1120 = 960 sets with exactly one line (= that line L plus one point on each of the 3 lines parallel to L) + 160 unions of two intersecting lines. Every minimum set contains a line; none is line-free.",
+      "count_max_no_line": 1120,
+      "count_containing_a_line": 1120,
+      "count_line_free": 0,
+      "line_count_histogram_of_minimum_sets": {"1": 960, "2": 160},
+      "runtime_seconds": 0.194
+    },
+    "5": {
+      "q": 5,
+      "points": 25,
+      "lines": 30,
+      "tau": 9,
+      "count_minimum": 28375,
+      "max_no_line": 16,
+      "pattern_2q_minus_1": true,
+      "description": "28375 = 18375 containing a line (18000 with exactly one line = L plus one point on each of the 4 parallels; 375 unions of two intersecting lines) + 10000 containing NO line. The line-free ones form 400 translation classes = 24 AGL(2,5)-orbits; two line-intersection profiles: 6000 of type (16 lines meet in 1, 6 in 2, 6 in 3, 2 in 4 points) and 4000 of type (15,9,3,3). Example: {(0,0),(0,1),(0,2),(1,0),(1,1),(1,3),(2,0),(3,0),(4,4)} (every line met, no line contained).",
+      "count_max_no_line": 28375,
+      "count_containing_a_line": 18375,
+      "count_line_free": 10000,
+      "line_count_histogram_of_minimum_sets": {"0": 10000, "1": 18000, "2": 375},
+      "line_free_profiles": {
+        "(lines with 1,2,3,4 points) = (16,6,6,2)": 6000,
+        "(lines with 1,2,3,4 points) = (15,9,3,3)": 4000
+      },
+      "line_free_agl_orbit_sizes": [800, 675, 650, 625, 600, 550, 550, 500, 450, 425, 425, 375, 375, 350, 350, 325, 300, 300, 275, 250, 250, 225, 200, 175],
+      "line_free_example": [[0, 0], [0, 1], [0, 2], [1, 0], [1, 1], [1, 3], [2, 0], [3, 0], [4, 4]],
+      "runtime_seconds": 1.206
+    }
+  },
+  "cross_checks": {
+    "line_containing_count_formula": "(q^2+q)*q^(q-1) - [C(q^2+q,2) - (q+1)*C(q,2)] for q>=3",
+    "q=3": "12*9 - (66-12) = 54",
+    "q=4": "20*64 - (190-30) = 1120",
+    "q=5": "30*625 - (435-60) = 18375 (line-containing only; +10000 line-free = 28375)",
+    "max_no_line_identity": "max_no_line = q^2 - tau exactly, because complements of blocking sets are exactly the sets containing no line; verified by exhaustive enumeration for q=2,3,4, and for q=5 by the complement bijection plus the exhaustive fact that no 8-subset blocks (which also proves every 17-subset contains a line)",
+    "tau_lower_bound_q5": "no 8-subset of the 25 points is blocking (1,081,575 checked); any smaller blocking set would extend to one, so tau>=9; a 9-set (e.g. two intersecting lines) blocks, so tau=9",
+    "direct_example_check": "the q=5 line-free example was re-checked with a separately written line generator: 30 distinct lines, minimum intersection 1, maximum 4, so it blocks and contains no line"
+  }
+}
