@@ -6,7 +6,7 @@ status: proved
 topics: [geometry]
 aliases:
 - "[PROVEN・全称] 定理V: M_{2^i} = {(t^{2^i}, t, 1)} ∪ {N=(1,0,0), INF=(0,1,0)} が PG(2,2^h) の hyperoval ⟺ gcd(i,h)=1。証明: λμ≠0 直線上の 3 点 P(a),P(b),P(c) の共線は (a+b)^{2^i−1} = (a+c)^{2^i−1} = (b+c)^{2^i−1} = μ/λ と同値 (差のキャンセル + char 2 の (a+b)^{2^i} = a^{2^i}+b^{2^i})、根群は x^{2^i−1}=1 の根 = GF(2^g)^* (g=gcd(i,h)、gcd(2^i−1,2^h−1)=2^g−1)。g=1 では剰余類が 1 元で a+b=a+c ⟹ b=c の矛盾。g≥2 では F_{2^g} ⊆ GF(2^h) 全点が直線 X+Y=0 に乗る (|F_{2^g}| ≥ 4)。λ=0/μ=0 直線は ≤2 点。"
-- "[PROVEN・全称] 定理T: M_{2^i} の共線 3 点組数 T = q(q−1)(2^g−2)/6 (g=gcd(i,h)、g=1 で 0)。順序つき共線 3 点組と「F_{2^g}^* 剰余類 × 類内順序対 (p,q), p≠q × a ∈ F_q」の全単射 (p+q も自動的に類内)。4 つの K1458 実測値を閉形式で再現: (16,4)→80・(64,4)→1344・(64,16)→1344・(64,8)→4032。"
+- "[PROVEN・��称] 定理T: M_{2^i} の共線 3 点組数 T = q(q−1)(2^g−2)/6 (g=gcd(i,h)、g=1 で 0)。順序つき共線 3 点組と「F_{2^g}^* 剰余類 × 類内順序対 (p,q), p≠q × a ∈ F_q」の全単射 (p+q も自動的に類内)。4 つの K1458 実測値を閉形式で再現: (16,4)→80・(64,4)→1344・(64,16)→1344・(64,8)→4032。"
 - "[PROVEN・全称] 系L: ν=0 直線 X^{2^i}+uX=0 の M 交点数は u ∈ im(x^{2^i−1}) なら 2^g ({0} ∪ c·F_{2^g}^*)、そうでなければ 1 (P(0) のみ)。2^g 点直線は (q−1)/(2^g−1) 本。"
 - "[EXHAUSTIVE/observed] d=6 (Segre 型) は h 奇数 (3,5,7) で VALID・h=4 で無効 (全数列挙)。完全な単項式 o-polynomial 分類 (2べきは gcd 条件のみ・d=6 は h 奇数のみ) は外部文献による既知結果で本項の証明には含めない。"
 relations:
@@ -19,6 +19,12 @@ relations:
 - type: extended_by
   target: K1460
   note: 定理T の第2証明 (φ_u の一律繊維による直線センサス) と、3..2^g−1 点直線の不存在が K1460 で全称証明された。残務 (c)「3 点ちょうどの直線の閉公式」は閉鎖 (存在しない)。
+- type: extended_by
+  target: K1480
+  note: 定理V (translation hyperoval ⟺ gcd(i,h)=1) の系A として組み込まれ、非零 t 規約の P(0) 補正計数 T_nonzero が全称証明された (定理R/T')。
+- type: extended_by
+  target: K1481
+  note: gcd 条件を満たす 2^i が全センサス (q∈{8,16,32,64,128}・全指数) で hyperoval を与えることが確認され、2^i 以外の既知族 (Segre・CN3・Glynn) と追加逆元対が同定された。
 artifacts:
 - path: research/experiments/ag2q-2power-hyperoval-validity-20261130/PROOF.md
   role: proof

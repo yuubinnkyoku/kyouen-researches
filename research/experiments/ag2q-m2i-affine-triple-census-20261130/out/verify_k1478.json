@@ -1,0 +1,927 @@
+{
+ "all_ok": true,
+ "checks": [
+  {
+   "detail": "[11, 13] vs [11, 13]",
+   "name": "moduli_scan_matches_probe_h3",
+   "ok": true
+  },
+  {
+   "detail": "[19, 25] vs [19, 25]",
+   "name": "moduli_scan_matches_probe_h4",
+   "ok": true
+  },
+  {
+   "detail": "[37, 41] vs [37, 41]",
+   "name": "moduli_scan_matches_probe_h5",
+   "ok": true
+  },
+  {
+   "detail": "[67, 91] vs [67, 91]",
+   "name": "moduli_scan_matches_probe_h6",
+   "ok": true
+  },
+  {
+   "detail": "[131, 137] vs [131, 137]",
+   "name": "moduli_scan_matches_probe_h7",
+   "ok": true
+  },
+  {
+   "detail": "[285, 299] vs [285, 299]",
+   "name": "moduli_scan_matches_probe_h8",
+   "ok": true
+  },
+  {
+   "detail": "order=7",
+   "name": "engine2_primitive_h3",
+   "ok": true
+  },
+  {
+   "detail": "order=15",
+   "name": "engine2_primitive_h4",
+   "ok": true
+  },
+  {
+   "detail": "order=31",
+   "name": "engine2_primitive_h5",
+   "ok": true
+  },
+  {
+   "detail": "order=63",
+   "name": "engine2_primitive_h6",
+   "ok": true
+  },
+  {
+   "detail": "order=127",
+   "name": "engine2_primitive_h7",
+   "ok": true
+  },
+  {
+   "detail": "order=255",
+   "name": "engine2_primitive_h8",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 28}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 28}",
+   "name": "census_match_i1_h3",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i1_h3",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 28}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 28}",
+   "name": "census_match_i2_h3",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i2_h3",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {8: 1}, 'L': 1, 'T_all': 56, 'T_nonzero': 35, 'L0': 1} probe_kdist={'8': 1}",
+   "name": "census_match_i3_h3",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i3_h3",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 28}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 28}",
+   "name": "census_match_i4_h3",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i4_h3",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 28}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 28}",
+   "name": "census_match_i5_h3",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i5_h3",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 120}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 120}",
+   "name": "census_match_i1_h4",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i1_h4",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {4: 20}, 'L': 20, 'T_all': 80, 'T_nonzero': 65, 'L0': 5} probe_kdist={'4': 20}",
+   "name": "census_match_i2_h4",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i2_h4",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 120}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 120}",
+   "name": "census_match_i3_h4",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i3_h4",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {16: 1}, 'L': 1, 'T_all': 560, 'T_nonzero': 455, 'L0': 1} probe_kdist={'16': 1}",
+   "name": "census_match_i4_h4",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i4_h4",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 120}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 120}",
+   "name": "census_match_i5_h4",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i5_h4",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 496}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 496}",
+   "name": "census_match_i1_h5",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i1_h5",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 496}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 496}",
+   "name": "census_match_i2_h5",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i2_h5",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 496}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 496}",
+   "name": "census_match_i3_h5",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i3_h5",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 496}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 496}",
+   "name": "census_match_i4_h5",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i4_h5",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {32: 1}, 'L': 1, 'T_all': 4960, 'T_nonzero': 4495, 'L0': 1} probe_kdist={'32': 1}",
+   "name": "census_match_i5_h5",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i5_h5",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 2016}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 2016}",
+   "name": "census_match_i1_h6",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i1_h6",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {4: 336}, 'L': 336, 'T_all': 1344, 'T_nonzero': 1281, 'L0': 21} probe_kdist={'4': 336}",
+   "name": "census_match_i2_h6",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i2_h6",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {8: 72}, 'L': 72, 'T_all': 4032, 'T_nonzero': 3843, 'L0': 9} probe_kdist={'8': 72}",
+   "name": "census_match_i3_h6",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i3_h6",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {4: 336}, 'L': 336, 'T_all': 1344, 'T_nonzero': 1281, 'L0': 21} probe_kdist={'4': 336}",
+   "name": "census_match_i4_h6",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i4_h6",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 2016}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 2016}",
+   "name": "census_match_i5_h6",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i5_h6",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 8128}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 8128}",
+   "name": "census_match_i1_h7",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i1_h7",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 8128}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 8128}",
+   "name": "census_match_i2_h7",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i2_h7",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 8128}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 8128}",
+   "name": "census_match_i3_h7",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i3_h7",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 8128}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 8128}",
+   "name": "census_match_i4_h7",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i4_h7",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 8128}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 8128}",
+   "name": "census_match_i5_h7",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i5_h7",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 32640}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 32640}",
+   "name": "census_match_i1_h8",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i1_h8",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {4: 5440}, 'L': 5440, 'T_all': 21760, 'T_nonzero': 21505, 'L0': 85} probe_kdist={'4': 5440}",
+   "name": "census_match_i2_h8",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i2_h8",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 32640}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 32640}",
+   "name": "census_match_i3_h8",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i3_h8",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {16: 272}, 'L': 272, 'T_all': 152320, 'T_nonzero': 150535, 'L0': 17} probe_kdist={'16': 272}",
+   "name": "census_match_i4_h8",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i4_h8",
+   "ok": true
+  },
+  {
+   "detail": "verify={'kdist': {2: 32640}, 'L': 0, 'T_all': 0, 'T_nonzero': 0, 'L0': 0} probe_kdist={'2': 32640}",
+   "name": "census_match_i5_h8",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "census_formulas_i5_h8",
+   "ok": true
+  },
+  {
+   "detail": "got 0 expect 0",
+   "name": "k1477_anchor_d2_h3",
+   "ok": true
+  },
+  {
+   "detail": "got 0 expect 0",
+   "name": "k1477_anchor_d2_h4",
+   "ok": true
+  },
+  {
+   "detail": "got 0 expect 0",
+   "name": "k1477_anchor_d2_h5",
+   "ok": true
+  },
+  {
+   "detail": "got 0 expect 0",
+   "name": "k1477_anchor_d2_h6",
+   "ok": true
+  },
+  {
+   "detail": "got 0 expect 0",
+   "name": "k1477_anchor_d2_h7",
+   "ok": true
+  },
+  {
+   "detail": "got 0 expect 0",
+   "name": "k1477_anchor_d2_h8",
+   "ok": true
+  },
+  {
+   "detail": "got 0 expect 0",
+   "name": "k1477_anchor_d4_h3",
+   "ok": true
+  },
+  {
+   "detail": "got 65 expect 65",
+   "name": "k1477_anchor_d4_h4",
+   "ok": true
+  },
+  {
+   "detail": "got 0 expect 0",
+   "name": "k1477_anchor_d4_h5",
+   "ok": true
+  },
+  {
+   "detail": "got 1281 expect 1281",
+   "name": "k1477_anchor_d4_h6",
+   "ok": true
+  },
+  {
+   "detail": "got 0 expect 0",
+   "name": "k1477_anchor_d4_h7",
+   "ok": true
+  },
+  {
+   "detail": "got 21505 expect 21505",
+   "name": "k1477_anchor_d4_h8",
+   "ok": true
+  },
+  {
+   "detail": "got 35 expect 35",
+   "name": "k1477_anchor_d8_h3",
+   "ok": true
+  },
+  {
+   "detail": "got 0 expect 0",
+   "name": "k1477_anchor_d8_h4",
+   "ok": true
+  },
+  {
+   "detail": "got 0 expect 0",
+   "name": "k1477_anchor_d8_h5",
+   "ok": true
+  },
+  {
+   "detail": "got 3843 expect 3843",
+   "name": "k1477_anchor_d8_h6",
+   "ok": true
+  },
+  {
+   "detail": "got 0 expect 0",
+   "name": "k1477_anchor_d8_h7",
+   "ok": true
+  },
+  {
+   "detail": "got 0 expect 0",
+   "name": "k1477_anchor_d8_h8",
+   "ok": true
+  },
+  {
+   "detail": "[2, 4, 6] vs [2, 4, 6]",
+   "name": "exp_census_match_q8",
+   "ok": true
+  },
+  {
+   "detail": "[2, 8, 14] vs [2, 8, 14]",
+   "name": "exp_census_match_q16",
+   "ok": true
+  },
+  {
+   "detail": "[2, 4, 6, 8, 10, 16, 22, 24, 26, 28, 30] vs [2, 4, 6, 8, 10, 16, 22, 24, 26, 28, 30]",
+   "name": "exp_census_match_q32",
+   "ok": true
+  },
+  {
+   "detail": "[2, 32, 62] vs [2, 32, 62]",
+   "name": "exp_census_match_q64",
+   "ok": true
+  },
+  {
+   "detail": "[2, 4, 6, 8, 16, 18, 20, 22, 32, 42, 52, 64, 76, 86, 96, 106, 108, 110, 112, 120, 122, 124, 126] vs [2, 4, 6, 8, 16, 18, 20, 22, 32, 42, 52, 64, 76, 86, 96, 106, 108, 110, 112, 120, 122, 124, 126]",
+   "name": "exp_census_match_q128",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q8_d2",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q8_d4",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q8_d6",
+   "ok": true
+  },
+  {
+   "detail": "bad=7",
+   "name": "full_enum_nonmember_q8_d3",
+   "ok": true
+  },
+  {
+   "detail": "bad=7",
+   "name": "full_enum_nonmember_q8_d5",
+   "ok": true
+  },
+  {
+   "detail": "bad=56",
+   "name": "full_enum_nonmember_q8_d7",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q16_d2",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q16_d8",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q16_d14",
+   "ok": true
+  },
+  {
+   "detail": "bad=50",
+   "name": "full_enum_nonmember_q16_d3",
+   "ok": true
+  },
+  {
+   "detail": "bad=80",
+   "name": "full_enum_nonmember_q16_d4",
+   "ok": true
+  },
+  {
+   "detail": "bad=60",
+   "name": "full_enum_nonmember_q16_d5",
+   "ok": true
+  },
+  {
+   "detail": "bad=80",
+   "name": "full_enum_nonmember_q16_d6",
+   "ok": true
+  },
+  {
+   "detail": "bad=50",
+   "name": "full_enum_nonmember_q16_d7",
+   "ok": true
+  },
+  {
+   "detail": "bad=50",
+   "name": "full_enum_nonmember_q16_d9",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q32_d2",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q32_d4",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q32_d6",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q32_d8",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q32_d10",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q32_d16",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q32_d22",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q32_d24",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q32_d26",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q32_d28",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q32_d30",
+   "ok": true
+  },
+  {
+   "detail": "bad=155",
+   "name": "full_enum_nonmember_q32_d3",
+   "ok": true
+  },
+  {
+   "detail": "bad=155",
+   "name": "full_enum_nonmember_q32_d9",
+   "ok": true
+  },
+  {
+   "detail": "bad=310",
+   "name": "full_enum_nonmember_q32_d13",
+   "ok": true
+  },
+  {
+   "detail": "bad=155",
+   "name": "full_enum_nonmember_q32_d17",
+   "ok": true
+  },
+  {
+   "detail": "bad=310",
+   "name": "full_enum_nonmember_q32_d20",
+   "ok": true
+  },
+  {
+   "detail": "bad=155",
+   "name": "full_enum_nonmember_q32_d25",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q64_d2",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q64_d32",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q64_d62",
+   "ok": true
+  },
+  {
+   "detail": "bad=714",
+   "name": "full_enum_nonmember_q64_d3",
+   "ok": true
+  },
+  {
+   "detail": "bad=525",
+   "name": "full_enum_nonmember_q64_d12",
+   "ok": true
+  },
+  {
+   "detail": "bad=4809",
+   "name": "full_enum_nonmember_q64_d21",
+   "ok": true
+  },
+  {
+   "detail": "bad=462",
+   "name": "full_enum_nonmember_q64_d30",
+   "ok": true
+  },
+  {
+   "detail": "bad=525",
+   "name": "full_enum_nonmember_q64_d40",
+   "ok": true
+  },
+  {
+   "detail": "bad=1155",
+   "name": "full_enum_nonmember_q64_d49",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d2",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d4",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d6",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d8",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d16",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d18",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d20",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d22",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d32",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d42",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d52",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d64",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d76",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d86",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d96",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d106",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d108",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d110",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d112",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d120",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d122",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d124",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "full_enum_member_q128_d126",
+   "ok": true
+  },
+  {
+   "detail": "bad=2667",
+   "name": "full_enum_nonmember_q128_d3",
+   "ok": true
+  },
+  {
+   "detail": "bad=1778",
+   "name": "full_enum_nonmember_q128_d27",
+   "ok": true
+  },
+  {
+   "detail": "bad=1778",
+   "name": "full_enum_nonmember_q128_d46",
+   "ok": true
+  },
+  {
+   "detail": "bad=2667",
+   "name": "full_enum_nonmember_q128_d65",
+   "ok": true
+  },
+  {
+   "detail": "bad=1778",
+   "name": "full_enum_nonmember_q128_d83",
+   "ok": true
+  },
+  {
+   "detail": "bad=1778",
+   "name": "full_enum_nonmember_q128_d102",
+   "ok": true
+  },
+  {
+   "detail": "witness t=14",
+   "name": "n_triple_witness_q64_d6",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "d10_q32_full_enum_second_modulus",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "d10_q32_probe_consistent",
+   "ok": true
+  }
+ ],
+ "exp_census": {
+  "128": [
+   2,
+   4,
+   6,
+   8,
+   16,
+   18,
+   20,
+   22,
+   32,
+   42,
+   52,
+   64,
+   76,
+   86,
+   96,
+   106,
+   108,
+   110,
+   112,
+   120,
+   122,
+   124,
+   126
+  ],
+  "16": [
+   2,
+   8,
+   14
+  ],
+  "32": [
+   2,
+   4,
+   6,
+   8,
+   10,
+   16,
+   22,
+   24,
+   26,
+   28,
+   30
+  ],
+  "64": [
+   2,
+   32,
+   62
+  ],
+  "8": [
+   2,
+   4,
+   6
+  ]
+ },
+ "moduli": {
+  "3": [
+   11,
+   13
+  ],
+  "4": [
+   19,
+   25
+  ],
+  "5": [
+   37,
+   41
+  ],
+  "6": [
+   67,
+   91
+  ],
+  "7": [
+   131,
+   137
+  ],
+  "8": [
+   285,
+   299
+  ]
+ },
+ "note": "independent: 2nd modulus, carryless GF, mu-first line key, per-line reconstruction, full triple enumeration of every census exponent."
+}
