@@ -25,6 +25,9 @@ relations:
 - type: extended_by
   target: K1459
   note: monomial 妥当性表 (N5a) の全行と col 観察値 4 件 (80/1344/4032/1344) が K1459 定理V/T (gcd(i,h)=1・q(q−1)(2^g−2)/6) で全称説明された。「q=16 は d=2 のみ」の本文誤記も K1459 で訂正確定。
+- type: related
+  target: K1469
+  note: N5b の退化行の計数理論が国勢調査として確定 (d∈{2,2^{h−1},q−2} は conic+nucleus 行で総 C(q+1,6)、q=32 d=4/8 は 46128・d=6 は 49569 の sporadic conic 6-subset)。妥当性表に d=q−2 行 (全 h で hyperoval) が欠けていたことを指摘。
 artifacts:
 - path: research/experiments/ag2q-veronese-discriminant-square-20261130/PROOF.md
   role: proof

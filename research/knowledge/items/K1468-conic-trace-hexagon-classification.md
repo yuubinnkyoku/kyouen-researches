@@ -27,6 +27,9 @@ relations:
 - type: related
   target: K1459
   note: 補題BS は K1459 定理V の hyperoval 条件 (gcd(i,h)=1) の中で d∈{2,2^{h−1}} のみが conic 大切片をもつことを係数比較で確定。他の有効 d の {P(t)} 部は如何なる非零 conic 上にも載らない。
+- type: extended_by
+  target: K1469
+  note: 補題CN として三区分の証明骨格が conic+nucleus 型一般に一般化され、新ファミリー d=q−2 (conic XY+Z²∪nucleus P(0)・全 h で hyperoval) が追加。残務「d∉{2,2^{h−1}} の sporadic conic 6-subset」に q≤32 完全国勢で回答 (q=32 d=4/8: 46128・d=6: 49569 が存在)。
 artifacts:
 - path: research/experiments/ag2q-conic-trace-hexagon-classification-20261130/PROOF.md
   role: proof

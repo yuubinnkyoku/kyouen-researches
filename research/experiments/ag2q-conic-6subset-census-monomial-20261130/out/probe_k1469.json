@@ -1,0 +1,287 @@
+{
+ "all_pass": true,
+ "checks": [
+  {
+   "name": "C1_q8_census",
+   "q8_d2": {
+    "conic_keys": [
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    ],
+    "expected_total": 84,
+    "good": true,
+    "k_hist": {
+     "9": 1
+    },
+    "num_conics": 1,
+    "total": 84
+   },
+   "q8_d4": {
+    "conic_keys": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "expected_total": 84,
+    "good": true,
+    "k_hist": {
+     "9": 1
+    },
+    "num_conics": 1,
+    "total": 84
+   },
+   "q8_d6": {
+    "conic_keys": [
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+     ]
+    ],
+    "expected_total": 84,
+    "good": true,
+    "k_hist": {
+     "9": 1
+    },
+    "num_conics": 1,
+    "total": 84
+   },
+   "status": "PASS"
+  },
+  {
+   "name": "C2_q16_census",
+   "q16_d14": {
+    "conic_keys": [
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+     ]
+    ],
+    "expected_total": 12376,
+    "good": true,
+    "k_hist": {
+     "17": 1
+    },
+    "num_conics": 1,
+    "total": 12376
+   },
+   "q16_d2": {
+    "conic_keys": [
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    ],
+    "expected_total": 12376,
+    "good": true,
+    "k_hist": {
+     "17": 1
+    },
+    "num_conics": 1,
+    "total": 12376
+   },
+   "q16_d8": {
+    "conic_keys": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "expected_total": 12376,
+    "good": true,
+    "k_hist": {
+     "17": 1
+    },
+    "num_conics": 1,
+    "total": 12376
+   },
+   "status": "PASS"
+  },
+  {
+   "name": "C3_q32_census",
+   "q32_d16": {
+    "conic_keys": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "expected_total": 1107568,
+    "good": true,
+    "k_hist": {
+     "33": 1
+    },
+    "num_conics": 1,
+    "total": 1107568
+   },
+   "q32_d2": {
+    "conic_keys": [
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    ],
+    "expected_total": 1107568,
+    "good": true,
+    "k_hist": {
+     "33": 1
+    },
+    "num_conics": 1,
+    "total": 1107568
+   },
+   "q32_d30": {
+    "conic_keys": [
+     [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+     ]
+    ],
+    "expected_total": 1107568,
+    "good": true,
+    "k_hist": {
+     "33": 1
+    },
+    "num_conics": 1,
+    "total": 1107568
+   },
+   "q32_d4": {
+    "conic_keys": null,
+    "expected_total": null,
+    "good": true,
+    "k_hist": {
+     "6": 21824,
+     "7": 992,
+     "8": 620
+    },
+    "num_conics": 23436,
+    "total": 46128
+   },
+   "q32_d6": {
+    "conic_keys": null,
+    "expected_total": null,
+    "good": true,
+    "k_hist": {
+     "6": 16368,
+     "7": 1023,
+     "8": 930
+    },
+    "num_conics": 18321,
+    "total": 49569
+   },
+   "q32_d8": {
+    "conic_keys": null,
+    "expected_total": null,
+    "good": true,
+    "k_hist": {
+     "6": 21824,
+     "7": 992,
+     "8": 620
+    },
+    "num_conics": 23436,
+    "total": 46128
+   },
+   "status": "PASS"
+  },
+  {
+   "name": "C4_arc_validity",
+   "q16_d14": true,
+   "q16_d2": true,
+   "q16_d8": true,
+   "q32_d16": true,
+   "q32_d2": true,
+   "q32_d30": true,
+   "q32_d4": true,
+   "q32_d6": true,
+   "q32_d8": true,
+   "q8_d2": true,
+   "q8_d4": true,
+   "q8_d6": true,
+   "status": "PASS"
+  },
+  {
+   "name": "C5_pentagon_collapse_crosscheck",
+   "q16_d14": {
+    "collapsed": 12376,
+    "expected": 12376
+   },
+   "q16_d2": {
+    "collapsed": 12376,
+    "expected": 12376
+   },
+   "q16_d8": {
+    "collapsed": 12376,
+    "expected": 12376
+   },
+   "q8_d2": {
+    "collapsed": 84,
+    "expected": 84
+   },
+   "q8_d4": {
+    "collapsed": 84,
+    "expected": 84
+   },
+   "q8_d6": {
+    "collapsed": 84,
+    "expected": 84
+   },
+   "status": "PASS"
+  },
+  {
+   "name": "C6_q64_samples",
+   "q64_d2": {
+    "good": true,
+    "k_hist": {
+     "65": 1
+    },
+    "num_conics": 1
+   },
+   "q64_d32": {
+    "good": true,
+    "k_hist": {
+     "65": 1
+    },
+    "num_conics": 1
+   },
+   "status": "PASS"
+  }
+ ],
+ "kit": "K1469-probe"
+}

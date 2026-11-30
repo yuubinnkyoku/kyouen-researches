@@ -1,0 +1,91 @@
+{
+ "all_ok": true,
+ "checks": [
+  {
+   "name": "V1_q8_second_modulus",
+   "q8_d2": {
+    "good": true,
+    "total": 84
+   },
+   "q8_d4": {
+    "good": true,
+    "total": 84
+   },
+   "q8_d6": {
+    "good": true,
+    "total": 84
+   },
+   "status": "PASS"
+  },
+  {
+   "name": "V2_q16_second_modulus",
+   "q16_d14": {
+    "good": true,
+    "total": 12376
+   },
+   "q16_d2": {
+    "good": true,
+    "total": 12376
+   },
+   "q16_d8": {
+    "good": true,
+    "total": 12376
+   },
+   "status": "PASS"
+  },
+  {
+   "name": "V3_collapse_nucleus_route",
+   "q16_d14": {
+    "collapsed": 12376,
+    "expected": 12376
+   },
+   "q8_d2": {
+    "collapsed": 84,
+    "expected": 84
+   },
+   "q8_d4": {
+    "collapsed": 84,
+    "expected": 84
+   },
+   "q8_d6": {
+    "collapsed": 84,
+    "expected": 84
+   },
+   "status": "PASS"
+  },
+  {
+   "name": "V4_q32_second_modulus",
+   "q32_d30": {
+    "good": true,
+    "total": 1107568
+   },
+   "q32_d4": {
+    "k_hist": {
+     "6": 21824,
+     "7": 992,
+     "8": 620
+    },
+    "total": 46128
+   },
+   "q32_d6": {
+    "k_hist": {
+     "6": 16368,
+     "7": 1023,
+     "8": 930
+    },
+    "total": 49569
+   },
+   "q32_d8": {
+    "k_hist": {
+     "6": 21824,
+     "7": 992,
+     "8": 620
+    },
+    "total": 46128
+   },
+   "q32_mirror_equal": true,
+   "status": "PASS"
+  }
+ ],
+ "kit": "K1469-verify"
+}
