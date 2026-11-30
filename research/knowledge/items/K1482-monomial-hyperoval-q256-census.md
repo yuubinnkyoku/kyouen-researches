@@ -46,3 +46,14 @@ verify_k1482.ts (第二 modulus 群 13/25/41/91/137/299・Rabin 既約性検査�
   (本結果と reads が衝突するため・PROOF.md §5)。
 - 一般 h への外挿はしない。次の自然な拡張は q=512 (h=9・Glynn が存在する
   最初の h>7)。
+
+
+## K1485 による erratum と帰属確定 (2026-11-30)
+
+K1485 (research/experiments/ag2q-mono-hyperoval-oequivalence-20261130/) により、
+本項の「古典族を超える (beyond-classical)」指数は**すべて既知構成の
+正規化同値表現**と確定した (erratum)。q=256 の全 9 指数は translation 軌道 T2^1{2,128,254} と T2^3{8,32,74,182,224,248} のみで完全被覆され、beyond-classical {74,224},{182,248} は T2^3 (= x^8) 軌道の n/(n−1)・(n−1)/n・1−n・1/(1−n) 要素である。
+新規 hyperoval 類型は存在せず、Glynn (1982) Theorem 2.14 (h ≤ 28 は既知構成のみ)
+と完全整合 (h={5..10} の計算的確認)。判定根拠は census member 集合が
+既知構成 seed の Theorem 2.13 六変換 {n, 1/n, 1−n, 1/(1−n), n/(n−1), (n−1)/n}
+(mod q−1) 閉包と精確一致すること (probe 6 / verify 12 checks ALL_OK・2 走 byte 同一)。
