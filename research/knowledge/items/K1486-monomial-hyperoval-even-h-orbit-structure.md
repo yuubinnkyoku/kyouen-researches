@@ -1,0 +1,42 @@
+# K1486 — 偶数 h の translation 軌道構造と member 総数公式
+
+- **kind**: computation
+- **status**: computed
+- **date**: 2026-11-30
+- **aliases**: even h translation orbit structure; member count formula 3+6(φ(h)/2−1); q=4096 census size 9 prediction; orbit powers-exactness
+- **depends_on**: K1481, K1482, K1483, K1484, K1485
+- **artifacts**: research/experiments/ag2q-mono-hyperoval-even-h-orbit-structure-20261130/
+- **scope**: h = 4,6,...,30 偶数 (q=2^h)・translation 2^i (gcd(i,h)=1) の Theorem 2.13 六変換軌道
+- **relations**: extends K1485 (軌道分割の h≤10 から h≤30 偶数全数へ・一般公式化); addresses K1485 次候補 (2) (軌道構造 closed form)
+
+## 主張 (h=4..30 全偶数で検証済み計算事実)
+
+1. orbit(2^i) = orbit(2^{h−i}) (単位 i は逆元類 {i, h−i} に merge)。
+2. 逆元類の異なる軌道は disjoint。
+3. サイズは orbit(2)=3 ({2, 2^{h−1}, q−2})・他は 6。
+4. (verify) 各軌道の 2 べき要素はちょうど {2^a, 2^{h−a}}
+   (1−2^a・その逆元・2^a/(2^a−1)・(2^a−1)/2^a は非 2 べき) —
+   disjointness の機構。
+5. **member 総数公式**: N(h) = 3 + 6(φ(h)/2 − 1)
+   (h=4,6→3・8,10,12→9・14,18→15・16,20,24,30→21・22→27・26,28→33)。
+
+## 予想 (区別して明記)
+
+- **予想 E** (h≤10 でセンサスと精確一致): 偶数 h の census は
+  translation 軌道の和に等しい。h=12 (q=4096) の予測:
+  **census = 9 指数 = {2, 2048, 4094} ∪ orbit(2^5=32)**。
+  q=4096 センサス (16MiB M 表問題・carry-less 乗算か表分割) が検証手段。
+- h ≥ 12 の census 未計算部分は予想であり、N(h) は translation 軌道の
+  member 総数として厳密 (census 総数とは区別)。
+
+## 検証
+
+probe 70 group checks (反復拡張 Euclid)・verify 120 checks (再帰拡張
+Euclid・六変換直接適用・2 べき精確性) ALL_OK・2 走 byte 同一。
+h ≤ 30 は 2^h < 2^53 で double 正確。
+
+## 次課題
+
+1. q=4096 (h=12) センサスで予想 E の直接検証 (9 指数予測・16MiB 問題)。
+2. 予想 E の全称化 (Glynn Theorem 2.14 依存の整理)。
+3. h > 30 は BigInt 実装で軌道構造のみ延長可能 (census は別)。
