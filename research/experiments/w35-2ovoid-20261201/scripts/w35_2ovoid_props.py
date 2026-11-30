@@ -114,8 +114,21 @@ for p in S:
 tri //= 6
 print("induced graph: vertices", len(S), "edges", edges, "triangles", tri)
 
+# polar-plane correspondence: the 52 low-value planes must be exactly p^perp for p in S
+inside = Counter()
+outside = Counter()
+perp_of = {}
+for i, pt in enumerate(points):
+    perp = frozenset(j for j, q in enumerate(points) if B(pt, q) == 0)
+    perp_of[perp] = i
+    (inside if i in S else outside)[len(perp & S)] += 1
+print("p in S -> |S cap p^perp|:", dict(inside))
+print("p not in S -> |S cap p^perp|:", dict(outside))
+
 result = {
     "size": len(S),
+    "polar_plane_inside_histogram": {str(k): v for k, v in sorted(inside.items())},
+    "polar_plane_outside_histogram": {str(k): v for k, v in sorted(outside.items())},
     "line_histogram": {str(k): v for k, v in line_hist.items()},
     "plane_histogram": {str(k): v for k, v in sorted(plane_hist.items())},
     "plane_histogram_two_valued": len(plane_hist) == 2,
