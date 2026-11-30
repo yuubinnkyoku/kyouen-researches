@@ -1,0 +1,2231 @@
+{
+ "meta": {
+  "title": "K1443 probe: secant-chart (hinf=2) parallelogram classification",
+  "date": "2026-11-30",
+  "deterministic": true,
+  "SEED": 73006,
+  "seedUsed": false
+ },
+ "parts": [
+  {
+   "h": 1,
+   "q": 2,
+   "tangent": {
+    "count": 0,
+    "types": {},
+    "minDet": null,
+    "maxU": null,
+    "hDirHit": false,
+    "sets": []
+   },
+   "secant": {
+    "count": 0,
+    "types": {},
+    "minDet": null,
+    "maxU": null,
+    "hDirHit": false,
+    "sets": []
+   },
+   "tangentExpect": 0,
+   "secantExpect": 0,
+   "tangentAlgebraicCount": 0,
+   "tangentSetsMatch": true,
+   "secantAlgebraicCount": 0,
+   "secantSetsMatch": true
+  },
+  {
+   "h": 2,
+   "q": 4,
+   "tangent": {
+    "count": 1,
+    "types": {
+     "INF+3f": 1
+    },
+    "minDet": 3,
+    "maxU": 2,
+    "hDirHit": false,
+    "sets": [
+     [
+      1,
+      2,
+      3,
+      "INF"
+     ]
+    ]
+   },
+   "secant": {
+    "count": 1,
+    "types": {
+     "INF+N+2f": 1
+    },
+    "minDet": 3,
+    "maxU": 2,
+    "hDirHit": false,
+    "sets": [
+     [
+      2,
+      3,
+      "INF",
+      "N"
+     ]
+    ]
+   },
+   "tangentExpect": 1,
+   "secantExpect": 1,
+   "tangentAlgebraicCount": 1,
+   "tangentSetsMatch": true,
+   "secantAlgebraicCount": 1,
+   "secantSetsMatch": true
+  },
+  {
+   "h": 3,
+   "q": 8,
+   "tangent": {
+    "count": 14,
+    "types": {
+     "4f": 7,
+     "INF+3f": 7
+    },
+    "minDet": 3,
+    "maxU": 6,
+    "hDirHit": false,
+    "sets": [
+     [
+      1,
+      2,
+      3,
+      5
+     ],
+     [
+      1,
+      2,
+      4,
+      6
+     ],
+     [
+      1,
+      2,
+      7,
+      "INF"
+     ],
+     [
+      1,
+      3,
+      4,
+      "INF"
+     ],
+     [
+      1,
+      3,
+      6,
+      7
+     ],
+     [
+      1,
+      4,
+      5,
+      7
+     ],
+     [
+      1,
+      5,
+      6,
+      "INF"
+     ],
+     [
+      2,
+      3,
+      4,
+      7
+     ],
+     [
+      2,
+      3,
+      6,
+      "INF"
+     ],
+     [
+      2,
+      4,
+      5,
+      "INF"
+     ],
+     [
+      2,
+      5,
+      6,
+      7
+     ],
+     [
+      3,
+      4,
+      5,
+      6
+     ],
+     [
+      3,
+      5,
+      7,
+      "INF"
+     ],
+     [
+      4,
+      6,
+      7,
+      "INF"
+     ]
+    ]
+   },
+   "secant": {
+    "count": 0,
+    "types": {},
+    "minDet": 5,
+    "maxU": 4,
+    "hDirHit": false,
+    "sets": []
+   },
+   "tangentExpect": 14,
+   "secantExpect": 0,
+   "tangentAlgebraicCount": 14,
+   "tangentSetsMatch": true,
+   "secantAlgebraicCount": 0,
+   "secantSetsMatch": true
+  },
+  {
+   "h": 4,
+   "q": 16,
+   "tangent": {
+    "count": 140,
+    "types": {
+     "4f": 105,
+     "INF+3f": 35
+    },
+    "minDet": 3,
+    "maxU": 14,
+    "hDirHit": false,
+    "sets": [
+     [
+      1,
+      2,
+      3,
+      7
+     ],
+     [
+      1,
+      2,
+      4,
+      11
+     ],
+     [
+      1,
+      2,
+      5,
+      14
+     ],
+     [
+      1,
+      2,
+      6,
+      8
+     ],
+     [
+      1,
+      2,
+      9,
+      12
+     ],
+     [
+      1,
+      2,
+      10,
+      13
+     ],
+     [
+      1,
+      2,
+      15,
+      "INF"
+     ],
+     [
+      1,
+      3,
+      4,
+      9
+     ],
+     [
+      1,
+      3,
+      5,
+      13
+     ],
+     [
+      1,
+      3,
+      6,
+      15
+     ],
+     [
+      1,
+      3,
+      8,
+      "INF"
+     ],
+     [
+      1,
+      3,
+      10,
+      14
+     ],
+     [
+      1,
+      3,
+      11,
+      12
+     ],
+     [
+      1,
+      4,
+      5,
+      6
+     ],
+     [
+      1,
+      4,
+      7,
+      12
+     ],
+     [
+      1,
+      4,
+      8,
+      14
+     ],
+     [
+      1,
+      4,
+      10,
+      "INF"
+     ],
+     [
+      1,
+      4,
+      13,
+      15
+     ],
+     [
+      1,
+      5,
+      7,
+      10
+     ],
+     [
+      1,
+      5,
+      8,
+      11
+     ],
+     [
+      1,
+      5,
+      9,
+      15
+     ],
+     [
+      1,
+      5,
+      12,
+      "INF"
+     ],
+     [
+      1,
+      6,
+      7,
+      "INF"
+     ],
+     [
+      1,
+      6,
+      9,
+      13
+     ],
+     [
+      1,
+      6,
+      10,
+      12
+     ],
+     [
+      1,
+      6,
+      11,
+      14
+     ],
+     [
+      1,
+      7,
+      8,
+      15
+     ],
+     [
+      1,
+      7,
+      9,
+      11
+     ],
+     [
+      1,
+      7,
+      13,
+      14
+     ],
+     [
+      1,
+      8,
+      9,
+      10
+     ],
+     [
+      1,
+      8,
+      12,
+      13
+     ],
+     [
+      1,
+      9,
+      14,
+      "INF"
+     ],
+     [
+      1,
+      10,
+      11,
+      15
+     ],
+     [
+      1,
+      11,
+      13,
+      "INF"
+     ],
+     [
+      1,
+      12,
+      14,
+      15
+     ],
+     [
+      2,
+      3,
+      4,
+      12
+     ],
+     [
+      2,
+      3,
+      5,
+      10
+     ],
+     [
+      2,
+      3,
+      6,
+      "INF"
+     ],
+     [
+      2,
+      3,
+      8,
+      15
+     ],
+     [
+      2,
+      3,
+      9,
+      11
+     ],
+     [
+      2,
+      3,
+      13,
+      14
+     ],
+     [
+      2,
+      4,
+      5,
+      8
+     ],
+     [
+      2,
+      4,
+      6,
+      14
+     ],
+     [
+      2,
+      4,
+      7,
+      9
+     ],
+     [
+      2,
+      4,
+      10,
+      15
+     ],
+     [
+      2,
+      4,
+      13,
+      "INF"
+     ],
+     [
+      2,
+      5,
+      6,
+      11
+     ],
+     [
+      2,
+      5,
+      7,
+      13
+     ],
+     [
+      2,
+      5,
+      9,
+      "INF"
+     ],
+     [
+      2,
+      5,
+      12,
+      15
+     ],
+     [
+      2,
+      6,
+      7,
+      15
+     ],
+     [
+      2,
+      6,
+      9,
+      10
+     ],
+     [
+      2,
+      6,
+      12,
+      13
+     ],
+     [
+      2,
+      7,
+      8,
+      "INF"
+     ],
+     [
+      2,
+      7,
+      10,
+      14
+     ],
+     [
+      2,
+      7,
+      11,
+      12
+     ],
+     [
+      2,
+      8,
+      9,
+      13
+     ],
+     [
+      2,
+      8,
+      10,
+      12
+     ],
+     [
+      2,
+      8,
+      11,
+      14
+     ],
+     [
+      2,
+      9,
+      14,
+      15
+     ],
+     [
+      2,
+      10,
+      11,
+      "INF"
+     ],
+     [
+      2,
+      11,
+      13,
+      15
+     ],
+     [
+      2,
+      12,
+      14,
+      "INF"
+     ],
+     [
+      3,
+      4,
+      5,
+      15
+     ],
+     [
+      3,
+      4,
+      6,
+      13
+     ],
+     [
+      3,
+      4,
+      7,
+      11
+     ],
+     [
+      3,
+      4,
+      8,
+      10
+     ],
+     [
+      3,
+      4,
+      14,
+      "INF"
+     ],
+     [
+      3,
+      5,
+      6,
+      9
+     ],
+     [
+      3,
+      5,
+      7,
+      14
+     ],
+     [
+      3,
+      5,
+      8,
+      12
+     ],
+     [
+      3,
+      5,
+      11,
+      "INF"
+     ],
+     [
+      3,
+      6,
+      7,
+      8
+     ],
+     [
+      3,
+      6,
+      10,
+      11
+     ],
+     [
+      3,
+      6,
+      12,
+      14
+     ],
+     [
+      3,
+      7,
+      9,
+      12
+     ],
+     [
+      3,
+      7,
+      10,
+      13
+     ],
+     [
+      3,
+      7,
+      15,
+      "INF"
+     ],
+     [
+      3,
+      8,
+      9,
+      14
+     ],
+     [
+      3,
+      8,
+      11,
+      13
+     ],
+     [
+      3,
+      9,
+      10,
+      "INF"
+     ],
+     [
+      3,
+      9,
+      13,
+      15
+     ],
+     [
+      3,
+      10,
+      12,
+      15
+     ],
+     [
+      3,
+      11,
+      14,
+      15
+     ],
+     [
+      3,
+      12,
+      13,
+      "INF"
+     ],
+     [
+      4,
+      5,
+      7,
+      "INF"
+     ],
+     [
+      4,
+      5,
+      9,
+      13
+     ],
+     [
+      4,
+      5,
+      10,
+      12
+     ],
+     [
+      4,
+      5,
+      11,
+      14
+     ],
+     [
+      4,
+      6,
+      7,
+      10
+     ],
+     [
+      4,
+      6,
+      8,
+      11
+     ],
+     [
+      4,
+      6,
+      9,
+      15
+     ],
+     [
+      4,
+      6,
+      12,
+      "INF"
+     ],
+     [
+      4,
+      7,
+      8,
+      13
+     ],
+     [
+      4,
+      7,
+      14,
+      15
+     ],
+     [
+      4,
+      8,
+      9,
+      "INF"
+     ],
+     [
+      4,
+      8,
+      12,
+      15
+     ],
+     [
+      4,
+      9,
+      10,
+      14
+     ],
+     [
+      4,
+      9,
+      11,
+      12
+     ],
+     [
+      4,
+      10,
+      11,
+      13
+     ],
+     [
+      4,
+      11,
+      15,
+      "INF"
+     ],
+     [
+      4,
+      12,
+      13,
+      14
+     ],
+     [
+      5,
+      6,
+      7,
+      12
+     ],
+     [
+      5,
+      6,
+      8,
+      14
+     ],
+     [
+      5,
+      6,
+      10,
+      "INF"
+     ],
+     [
+      5,
+      6,
+      13,
+      15
+     ],
+     [
+      5,
+      7,
+      8,
+      9
+     ],
+     [
+      5,
+      7,
+      11,
+      15
+     ],
+     [
+      5,
+      8,
+      10,
+      15
+     ],
+     [
+      5,
+      8,
+      13,
+      "INF"
+     ],
+     [
+      5,
+      9,
+      10,
+      11
+     ],
+     [
+      5,
+      9,
+      12,
+      14
+     ],
+     [
+      5,
+      10,
+      13,
+      14
+     ],
+     [
+      5,
+      11,
+      12,
+      13
+     ],
+     [
+      5,
+      14,
+      15,
+      "INF"
+     ],
+     [
+      6,
+      7,
+      9,
+      14
+     ],
+     [
+      6,
+      7,
+      11,
+      13
+     ],
+     [
+      6,
+      8,
+      9,
+      12
+     ],
+     [
+      6,
+      8,
+      10,
+      13
+     ],
+     [
+      6,
+      8,
+      15,
+      "INF"
+     ],
+     [
+      6,
+      9,
+      11,
+      "INF"
+     ],
+     [
+      6,
+      10,
+      14,
+      15
+     ],
+     [
+      6,
+      11,
+      12,
+      15
+     ],
+     [
+      6,
+      13,
+      14,
+      "INF"
+     ],
+     [
+      7,
+      8,
+      10,
+      11
+     ],
+     [
+      7,
+      8,
+      12,
+      14
+     ],
+     [
+      7,
+      9,
+      10,
+      15
+     ],
+     [
+      7,
+      9,
+      13,
+      "INF"
+     ],
+     [
+      7,
+      10,
+      12,
+      "INF"
+     ],
+     [
+      7,
+      11,
+      14,
+      "INF"
+     ],
+     [
+      7,
+      12,
+      13,
+      15
+     ],
+     [
+      8,
+      9,
+      11,
+      15
+     ],
+     [
+      8,
+      10,
+      14,
+      "INF"
+     ],
+     [
+      8,
+      11,
+      12,
+      "INF"
+     ],
+     [
+      8,
+      13,
+      14,
+      15
+     ],
+     [
+      9,
+      10,
+      12,
+      13
+     ],
+     [
+      9,
+      11,
+      13,
+      14
+     ],
+     [
+      9,
+      12,
+      15,
+      "INF"
+     ],
+     [
+      10,
+      11,
+      12,
+      14
+     ],
+     [
+      10,
+      13,
+      15,
+      "INF"
+     ]
+    ]
+   },
+   "secant": {
+    "count": 5,
+    "types": {
+     "N+3f": 4,
+     "INF+N+2f": 1
+    },
+    "minDet": 3,
+    "maxU": 14,
+    "hDirHit": false,
+    "sets": [
+     [
+      2,
+      10,
+      13,
+      "N"
+     ],
+     [
+      3,
+      11,
+      12,
+      "N"
+     ],
+     [
+      4,
+      8,
+      14,
+      "N"
+     ],
+     [
+      5,
+      9,
+      15,
+      "N"
+     ],
+     [
+      6,
+      7,
+      "INF",
+      "N"
+     ]
+    ]
+   },
+   "tangentExpect": 140,
+   "secantExpect": 5,
+   "tangentAlgebraicCount": 140,
+   "tangentSetsMatch": true,
+   "secantAlgebraicCount": 5,
+   "secantSetsMatch": true
+  },
+  {
+   "h": 5,
+   "q": 32,
+   "tangent": {
+    "count": 1240,
+    "types": {
+     "4f": 1085,
+     "INF+3f": 155
+    },
+    "minDet": 3,
+    "maxU": 30,
+    "hDirHit": false,
+    "sets": []
+   },
+   "secant": {
+    "count": 0,
+    "types": {},
+    "minDet": 5,
+    "maxU": 28,
+    "hDirHit": false,
+    "sets": []
+   },
+   "tangentExpect": 1240,
+   "secantExpect": 0,
+   "tangentAlgebraicCount": 1240,
+   "tangentSetsMatch": true,
+   "secantAlgebraicCount": 0,
+   "secantSetsMatch": true
+  },
+  {
+   "h": 6,
+   "q": 64,
+   "tangent": {
+    "count": 10416,
+    "types": {
+     "4f": 9765,
+     "INF+3f": 651
+    },
+    "minDet": 3,
+    "maxU": 62,
+    "hDirHit": false,
+    "sets": []
+   },
+   "secant": {
+    "count": 21,
+    "types": {
+     "N+3f": 20,
+     "INF+N+2f": 1
+    },
+    "minDet": 3,
+    "maxU": 62,
+    "hDirHit": false,
+    "sets": []
+   },
+   "tangentExpect": 10416,
+   "secantExpect": 21,
+   "tangentAlgebraicCount": 10416,
+   "tangentSetsMatch": true,
+   "secantAlgebraicCount": 21,
+   "secantSetsMatch": true
+  },
+  {
+   "h": 7,
+   "q": 128,
+   "tangent": {
+    "count": 85344,
+    "types": {
+     "4f": 82677,
+     "INF+3f": 2667
+    },
+    "minDet": 3,
+    "maxU": 126,
+    "hDirHit": false,
+    "sets": []
+   },
+   "secant": {
+    "count": 0,
+    "types": {},
+    "minDet": 5,
+    "maxU": 124,
+    "hDirHit": false,
+    "sets": []
+   },
+   "tangentExpect": 85344,
+   "secantExpect": 0,
+   "tangentAlgebraicCount": 85344,
+   "tangentSetsMatch": true,
+   "secantAlgebraicCount": 0,
+   "secantSetsMatch": true
+  },
+  {
+   "h": 8,
+   "q": 256,
+   "tangent": null,
+   "secant": null
+  },
+  {
+   "h": 9,
+   "q": 512,
+   "tangent": null,
+   "secant": null
+  },
+  {
+   "h": 10,
+   "q": 1024,
+   "tangent": null,
+   "secant": null
+  },
+  {
+   "h": 11,
+   "q": 2048,
+   "tangent": null,
+   "secant": null
+  },
+  {
+   "h": 1,
+   "q": 2,
+   "orbitCheck": {
+    "tangentAtINF": 0,
+    "secantINF0": 0,
+    "tangentExpect": 0,
+    "secantExpect": 0
+   }
+  },
+  {
+   "h": 2,
+   "q": 4,
+   "orbitCheck": {
+    "tangentAtINF": 1,
+    "secantINF0": 1,
+    "tangentExpect": 1,
+    "secantExpect": 1
+   }
+  },
+  {
+   "h": 3,
+   "q": 8,
+   "orbitCheck": {
+    "tangentAtINF": 14,
+    "secantINF0": 0,
+    "tangentExpect": 14,
+    "secantExpect": 0
+   }
+  },
+  {
+   "h": 4,
+   "q": 16,
+   "orbitCheck": {
+    "tangentAtINF": 140,
+    "secantINF0": 5,
+    "tangentExpect": 140,
+    "secantExpect": 5
+   }
+  },
+  {
+   "h": 5,
+   "q": 32,
+   "orbitCheck": {
+    "tangentAtINF": 1240,
+    "secantINF0": 0,
+    "tangentExpect": 1240,
+    "secantExpect": 0
+   }
+  },
+  {
+   "h": 6,
+   "q": 64,
+   "orbitCheck": {
+    "tangentAtINF": 10416,
+    "secantINF0": 21,
+    "tangentExpect": 10416,
+    "secantExpect": 21
+   }
+  },
+  {
+   "h": 1,
+   "q": 2,
+   "allCharts": {
+    "tangentCountsAllEqual": true,
+    "tangents": [
+     0,
+     0,
+     0
+    ],
+    "secants": [
+     {
+      "pair": "0,1",
+      "count": 0
+     },
+     {
+      "pair": "0,INF",
+      "count": 0
+     },
+     {
+      "pair": "1,INF",
+      "count": 0
+     }
+    ],
+    "secantsAllExp": true
+   }
+  },
+  {
+   "h": 2,
+   "q": 4,
+   "allCharts": {
+    "tangentCountsAllEqual": true,
+    "tangents": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "secants": [
+     {
+      "pair": "0,1",
+      "count": 1
+     },
+     {
+      "pair": "0,2",
+      "count": 1
+     },
+     {
+      "pair": "0,3",
+      "count": 1
+     },
+     {
+      "pair": "0,INF",
+      "count": 1
+     },
+     {
+      "pair": "1,2",
+      "count": 1
+     },
+     {
+      "pair": "1,3",
+      "count": 1
+     },
+     {
+      "pair": "1,INF",
+      "count": 1
+     },
+     {
+      "pair": "2,3",
+      "count": 1
+     },
+     {
+      "pair": "2,INF",
+      "count": 1
+     },
+     {
+      "pair": "3,INF",
+      "count": 1
+     }
+    ],
+    "secantsAllExp": true
+   }
+  },
+  {
+   "h": 3,
+   "q": 8,
+   "allCharts": {
+    "tangentCountsAllEqual": true,
+    "tangents": [
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14
+    ],
+    "secants": [
+     {
+      "pair": "0,1",
+      "count": 0
+     },
+     {
+      "pair": "0,2",
+      "count": 0
+     },
+     {
+      "pair": "0,3",
+      "count": 0
+     },
+     {
+      "pair": "0,4",
+      "count": 0
+     },
+     {
+      "pair": "0,5",
+      "count": 0
+     },
+     {
+      "pair": "0,6",
+      "count": 0
+     },
+     {
+      "pair": "0,7",
+      "count": 0
+     },
+     {
+      "pair": "0,INF",
+      "count": 0
+     },
+     {
+      "pair": "1,2",
+      "count": 0
+     },
+     {
+      "pair": "1,3",
+      "count": 0
+     },
+     {
+      "pair": "1,4",
+      "count": 0
+     },
+     {
+      "pair": "1,5",
+      "count": 0
+     },
+     {
+      "pair": "1,6",
+      "count": 0
+     },
+     {
+      "pair": "1,7",
+      "count": 0
+     },
+     {
+      "pair": "1,INF",
+      "count": 0
+     },
+     {
+      "pair": "2,3",
+      "count": 0
+     },
+     {
+      "pair": "2,4",
+      "count": 0
+     },
+     {
+      "pair": "2,5",
+      "count": 0
+     },
+     {
+      "pair": "2,6",
+      "count": 0
+     },
+     {
+      "pair": "2,7",
+      "count": 0
+     },
+     {
+      "pair": "2,INF",
+      "count": 0
+     },
+     {
+      "pair": "3,4",
+      "count": 0
+     },
+     {
+      "pair": "3,5",
+      "count": 0
+     },
+     {
+      "pair": "3,6",
+      "count": 0
+     },
+     {
+      "pair": "3,7",
+      "count": 0
+     },
+     {
+      "pair": "3,INF",
+      "count": 0
+     },
+     {
+      "pair": "4,5",
+      "count": 0
+     },
+     {
+      "pair": "4,6",
+      "count": 0
+     },
+     {
+      "pair": "4,7",
+      "count": 0
+     },
+     {
+      "pair": "4,INF",
+      "count": 0
+     },
+     {
+      "pair": "5,6",
+      "count": 0
+     },
+     {
+      "pair": "5,7",
+      "count": 0
+     },
+     {
+      "pair": "5,INF",
+      "count": 0
+     },
+     {
+      "pair": "6,7",
+      "count": 0
+     },
+     {
+      "pair": "6,INF",
+      "count": 0
+     },
+     {
+      "pair": "7,INF",
+      "count": 0
+     }
+    ],
+    "secantsAllExp": true
+   }
+  },
+  {
+   "h": 4,
+   "q": 16,
+   "allCharts": {
+    "tangentCountsAllEqual": true,
+    "tangents": [
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140
+    ],
+    "secants": null,
+    "secantsAllExp": null
+   }
+  },
+  {
+   "h": 4,
+   "q": 16,
+   "chartSample": {
+    "secants": [
+     {
+      "pair": "0,1",
+      "count": 5
+     },
+     {
+      "pair": "0,2",
+      "count": 5
+     },
+     {
+      "pair": "0,3",
+      "count": 5
+     },
+     {
+      "pair": "0,4",
+      "count": 5
+     },
+     {
+      "pair": "0,5",
+      "count": 5
+     },
+     {
+      "pair": "0,6",
+      "count": 5
+     },
+     {
+      "pair": "0,7",
+      "count": 5
+     },
+     {
+      "pair": "0,8",
+      "count": 5
+     },
+     {
+      "pair": "0,9",
+      "count": 5
+     },
+     {
+      "pair": "0,10",
+      "count": 5
+     },
+     {
+      "pair": "0,11",
+      "count": 5
+     },
+     {
+      "pair": "0,12",
+      "count": 5
+     },
+     {
+      "pair": "0,13",
+      "count": 5
+     },
+     {
+      "pair": "0,14",
+      "count": 5
+     },
+     {
+      "pair": "0,15",
+      "count": 5
+     },
+     {
+      "pair": "0,INF",
+      "count": 5
+     },
+     {
+      "pair": "1,2",
+      "count": 5
+     },
+     {
+      "pair": "1,3",
+      "count": 5
+     },
+     {
+      "pair": "1,4",
+      "count": 5
+     },
+     {
+      "pair": "1,5",
+      "count": 5
+     }
+    ],
+    "secantsAllExp": true,
+    "tangentCounts": [
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140,
+     140
+    ],
+    "tangentAllExp": true
+   }
+  },
+  {
+   "h": 5,
+   "q": 32,
+   "chartSample": {
+    "secants": [
+     {
+      "pair": "0,1",
+      "count": 0
+     },
+     {
+      "pair": "0,2",
+      "count": 0
+     },
+     {
+      "pair": "0,3",
+      "count": 0
+     },
+     {
+      "pair": "0,4",
+      "count": 0
+     },
+     {
+      "pair": "0,5",
+      "count": 0
+     },
+     {
+      "pair": "0,6",
+      "count": 0
+     },
+     {
+      "pair": "0,7",
+      "count": 0
+     },
+     {
+      "pair": "0,8",
+      "count": 0
+     },
+     {
+      "pair": "0,9",
+      "count": 0
+     },
+     {
+      "pair": "0,10",
+      "count": 0
+     },
+     {
+      "pair": "0,11",
+      "count": 0
+     },
+     {
+      "pair": "0,12",
+      "count": 0
+     },
+     {
+      "pair": "0,13",
+      "count": 0
+     },
+     {
+      "pair": "0,14",
+      "count": 0
+     },
+     {
+      "pair": "0,15",
+      "count": 0
+     },
+     {
+      "pair": "0,16",
+      "count": 0
+     },
+     {
+      "pair": "0,17",
+      "count": 0
+     },
+     {
+      "pair": "0,18",
+      "count": 0
+     },
+     {
+      "pair": "0,19",
+      "count": 0
+     },
+     {
+      "pair": "0,20",
+      "count": 0
+     }
+    ],
+    "secantsAllExp": true,
+    "tangentCounts": null,
+    "tangentAllExp": null
+   }
+  },
+  {
+   "h": 1,
+   "q": 2,
+   "formulas": {
+    "tangent0": {
+     "ok": true,
+     "injective": true,
+     "pairs": 1
+    },
+    "tangentAlt": {
+     "ok": true,
+     "injective": true,
+     "pairs": 1
+    },
+    "secantD": {
+     "ok": true,
+     "npairs": 2
+    }
+   }
+  },
+  {
+   "h": 2,
+   "q": 4,
+   "formulas": {
+    "tangent0": {
+     "ok": true,
+     "injective": true,
+     "pairs": 3
+    },
+    "tangentAlt": {
+     "ok": true,
+     "injective": true,
+     "pairs": 3
+    },
+    "secantD": {
+     "ok": true,
+     "npairs": 12
+    }
+   }
+  },
+  {
+   "h": 3,
+   "q": 8,
+   "formulas": {
+    "tangent0": {
+     "ok": true,
+     "injective": true,
+     "pairs": 7
+    },
+    "tangentAlt": {
+     "ok": true,
+     "injective": true,
+     "pairs": 7
+    },
+    "secantD": {
+     "ok": true,
+     "npairs": 56
+    }
+   }
+  },
+  {
+   "h": 4,
+   "q": 16,
+   "formulas": {
+    "tangent0": {
+     "ok": true,
+     "injective": true,
+     "pairs": 15
+    },
+    "tangentAlt": {
+     "ok": true,
+     "injective": true,
+     "pairs": 15
+    },
+    "secantD": {
+     "ok": true,
+     "npairs": 240
+    }
+   }
+  },
+  {
+   "h": 5,
+   "q": 32,
+   "formulas": {
+    "tangent0": {
+     "ok": true,
+     "injective": true,
+     "pairs": 31
+    },
+    "tangentAlt": {
+     "ok": true,
+     "injective": true,
+     "pairs": 31
+    },
+    "secantD": {
+     "ok": true,
+     "npairs": 992
+    }
+   }
+  },
+  {
+   "h": 6,
+   "q": 64,
+   "formulas": {
+    "tangent0": {
+     "ok": true,
+     "injective": true,
+     "pairs": 63
+    },
+    "tangentAlt": {
+     "ok": true,
+     "injective": true,
+     "pairs": 63
+    },
+    "secantD": {
+     "ok": true,
+     "npairs": 4032
+    }
+   }
+  },
+  {
+   "h": 7,
+   "q": 128,
+   "formulas": {
+    "tangent0": {
+     "ok": true,
+     "injective": true,
+     "pairs": 127
+    },
+    "tangentAlt": {
+     "ok": true,
+     "injective": true,
+     "pairs": 127
+    },
+    "secantD": {
+     "ok": true,
+     "npairs": 16256
+    }
+   }
+  },
+  {
+   "h": 8,
+   "q": 256,
+   "formulas": {
+    "tangent0": {
+     "ok": true,
+     "injective": true,
+     "pairs": 255
+    },
+    "tangentAlt": {
+     "ok": true,
+     "injective": true,
+     "pairs": 255
+    },
+    "secantD": {
+     "ok": true,
+     "npairs": 65280
+    }
+   }
+  },
+  {
+   "h": 1,
+   "q": 2,
+   "cosets": {
+    "mu3": [],
+    "nCosets": 0,
+    "pgVerified": null,
+    "nSets": 0,
+    "expect": 0
+   }
+  },
+  {
+   "h": 2,
+   "q": 4,
+   "cosets": {
+    "mu3": [
+     1,
+     2,
+     3
+    ],
+    "nCosets": 1,
+    "pgVerified": true,
+    "nSets": 1,
+    "expect": 1
+   }
+  },
+  {
+   "h": 3,
+   "q": 8,
+   "cosets": {
+    "mu3": [],
+    "nCosets": 0,
+    "pgVerified": null,
+    "nSets": 0,
+    "expect": 0
+   }
+  },
+  {
+   "h": 4,
+   "q": 16,
+   "cosets": {
+    "mu3": [
+     1,
+     6,
+     7
+    ],
+    "nCosets": 5,
+    "pgVerified": true,
+    "nSets": 5,
+    "expect": 5
+   }
+  },
+  {
+   "h": 5,
+   "q": 32,
+   "cosets": {
+    "mu3": [],
+    "nCosets": 0,
+    "pgVerified": null,
+    "nSets": 0,
+    "expect": 0
+   }
+  },
+  {
+   "h": 6,
+   "q": 64,
+   "cosets": {
+    "mu3": [
+     1,
+     58,
+     59
+    ],
+    "nCosets": 21,
+    "pgVerified": true,
+    "nSets": 21,
+    "expect": 21
+   }
+  },
+  {
+   "h": 7,
+   "q": 128,
+   "cosets": {
+    "mu3": [],
+    "nCosets": 0,
+    "pgVerified": null,
+    "nSets": 0,
+    "expect": 0
+   }
+  },
+  {
+   "h": 8,
+   "q": 256,
+   "cosets": {
+    "mu3": [
+     1,
+     214,
+     215
+    ],
+    "nCosets": 85,
+    "pgVerified": true,
+    "nSets": 85,
+    "expect": 85
+   }
+  },
+  {
+   "h": 9,
+   "q": 512,
+   "cosets": {
+    "mu3": [],
+    "nCosets": 0,
+    "pgVerified": null,
+    "nSets": 0,
+    "expect": 0
+   }
+  },
+  {
+   "h": 10,
+   "q": 1024,
+   "cosets": {
+    "mu3": [
+     1,
+     236,
+     237
+    ],
+    "nCosets": 341,
+    "pgVerified": true,
+    "nSets": 341,
+    "expect": 341
+   }
+  },
+  {
+   "h": 11,
+   "q": 2048,
+   "cosets": {
+    "mu3": [],
+    "nCosets": 0,
+    "pgVerified": null,
+    "nSets": 0,
+    "expect": 0
+   }
+  },
+  {
+   "h": 1,
+   "q": 2,
+   "hist": {
+    "sets4": 0,
+    "formula4": 0,
+    "ok4": true,
+    "sets4star": 0,
+    "formula4star": 0,
+    "ok4s": true,
+    "sets3star": 0,
+    "formula3star": 0,
+    "ok3s": true
+   }
+  },
+  {
+   "h": 2,
+   "q": 4,
+   "hist": {
+    "sets4": 1,
+    "formula4": 1,
+    "ok4": true,
+    "sets4star": 0,
+    "formula4star": 0,
+    "ok4s": true,
+    "sets3star": 1,
+    "formula3star": 1,
+    "ok3s": true
+   }
+  },
+  {
+   "h": 3,
+   "q": 8,
+   "hist": {
+    "sets4": 14,
+    "formula4": 14,
+    "ok4": true,
+    "sets4star": 7,
+    "formula4star": 7,
+    "ok4s": true,
+    "sets3star": 7,
+    "formula3star": 7,
+    "ok3s": true
+   }
+  },
+  {
+   "h": 4,
+   "q": 16,
+   "hist": {
+    "sets4": 140,
+    "formula4": 140,
+    "ok4": true,
+    "sets4star": 105,
+    "formula4star": 105,
+    "ok4s": true,
+    "sets3star": 35,
+    "formula3star": 35,
+    "ok3s": true
+   }
+  },
+  {
+   "h": 5,
+   "q": 32,
+   "hist": {
+    "sets4": 1240,
+    "formula4": 1240,
+    "ok4": true,
+    "sets4star": 1085,
+    "formula4star": 1085,
+    "ok4s": true,
+    "sets3star": 155,
+    "formula3star": 155,
+    "ok3s": true
+   }
+  },
+  {
+   "h": 6,
+   "q": 64,
+   "hist": {
+    "sets4": 10416,
+    "formula4": 10416,
+    "ok4": true,
+    "sets4star": 9765,
+    "formula4star": 9765,
+    "ok4s": true,
+    "sets3star": 651,
+    "formula3star": 651,
+    "ok3s": true
+   }
+  },
+  {
+   "h": 7,
+   "q": 128,
+   "hist": {
+    "sets4": 85344,
+    "formula4": 85344,
+    "ok4": true,
+    "sets4star": 82677,
+    "formula4star": 82677,
+    "ok4s": true,
+    "sets3star": 2667,
+    "formula3star": 2667,
+    "ok3s": true
+   }
+  },
+  {
+   "h": 8,
+   "q": 256,
+   "hist": {
+    "sets4": 690880,
+    "formula4": 690880,
+    "ok4": true,
+    "sets4star": 680085,
+    "formula4star": 680085,
+    "ok4s": true,
+    "sets3star": 10795,
+    "formula3star": 10795,
+    "ok3s": true
+   }
+  },
+  {
+   "h": 9,
+   "q": 512,
+   "hist": {
+    "sets4": 5559680,
+    "formula4": 5559680,
+    "ok4": true,
+    "sets4star": 5516245,
+    "formula4star": 5516245,
+    "ok4s": true,
+    "sets3star": 43435,
+    "formula3star": 43435,
+    "ok3s": true
+   }
+  },
+  {
+   "h": 10,
+   "q": 1024,
+   "hist": {
+    "sets4": 44608256,
+    "formula4": 44608256,
+    "ok4": true,
+    "sets4star": 44434005,
+    "formula4star": 44434005,
+    "ok4s": true,
+    "sets3star": 174251,
+    "formula3star": 174251,
+    "ok3s": true
+   }
+  },
+  {
+   "h": 11,
+   "q": 2048,
+   "hist": {
+    "sets4": 357389824,
+    "formula4": 357389824,
+    "ok4": true,
+    "sets4star": 356691797,
+    "formula4star": 356691797,
+    "ok4s": true,
+    "sets3star": 698027,
+    "formula3star": 698027,
+    "ok3s": true
+   }
+  }
+ ],
+ "checks": {
+  "bruteTangentAllMatch": true,
+  "bruteSecantAllMatch": true,
+  "tangentTypeBreakdown": true,
+  "secantTypeBreakdown": true,
+  "orbitInvariance": true,
+  "allChartsUniform": true,
+  "chartSampleUniform": true,
+  "formulasHold": true,
+  "cosetsPGVerified": true,
+  "cosetCounts": true,
+  "histAllOK": true,
+  "hDirsNeverHit": true,
+  "minDet3WhereExist": true
+ }
+}
