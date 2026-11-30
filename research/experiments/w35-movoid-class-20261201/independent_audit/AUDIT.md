@@ -4,28 +4,41 @@ Date: 2026-12-01. Auditor: independent subagent. No git commands were run; no fi
 
 ## 1. Snapshot (SHA-256)
 
-| item | SHA-256 at start | SHA-256 at end | changed |
-|---|---|---|---|
-| K1472 | `064305b16f74ac7e37431675ff0e77b13abab2829da113120d304100272ee38f` | `064305b16f74ac7e37431675ff0e77b13abab2829da113120d304100272ee38f` | no |
-| K1473 | `537915d7053a564b59c196def64cad6ea46a44a459f3d631fa5cfcf64137b5b4` | `537915d7053a564b59c196def64cad6ea46a44a459f3d631fa5cfcf64137b5b4` | no |
-| K1474 | `9c48b390cdddfafe0d9322d1f98ca12d25193de02ee0b03c57cab5cefdb4d085` | `9c48b390cdddfafe0d9322d1f98ca12d25193de02ee0b03c57cab5cefdb4d085` | no |
-| K1475 | `aa2621f86801365b0d87e4b21a26e2567269aaaa162d2f7f94988c4df376a7a7` | `aa2621f86801365b0d87e4b21a26e2567269aaaa162d2f7f94988c4df376a7a7` | no |
-| K1476 | `5bbe93452c385db847bbca70f9bb619cd826ee2ad1168bcadefe5684e4120327` | `5bbe93452c385db847bbca70f9bb619cd826ee2ad1168bcadefe5684e4120327` | no |
+| item | SHA-256 at start | SHA-256 at end | changed | mtime (end) |
+|---|---|---|---|---|
+| K1472 | `064305b16f74ac7e37431675ff0e77b13abab2829da113120d304100272ee38f` | `064305b16f74ac7e37431675ff0e77b13abab2829da113120d304100272ee38f` | no | 2026-12-01 05:57:08 |
+| K1473 | `537915d7053a564b59c196def64cad6ea46a44a459f3d631fa5cfcf64137b5b4` | `537915d7053a564b59c196def64cad6ea46a44a459f3d631fa5cfcf64137b5b4` | no | 2026-12-01 05:57:08 |
+| K1474 | `89dd958ef6b23a0d53988f3e662cfc8c476f8661af8ff19a402cdd5200a043b0` | `9c48b390cdddfafe0d9322d1f98ca12d25193de02ee0b03c57cab5cefdb4d085` | YES | 2026-12-01 06:11:00 |
+| K1475 | `aa2621f86801365b0d87e4b21a26e2567269aaaa162d2f7f94988c4df376a7a7` | `aa2621f86801365b0d87e4b21a26e2567269aaaa162d2f7f94988c4df376a7a7` | no | 2026-12-01 05:36:57 |
+| K1476 | `55f59a581d96f6f2b267312c83de7840cf620420f7892066dfb9e74662833433` | `5bbe93452c385db847bbca70f9bb619cd826ee2ad1168bcadefe5684e4120327` | YES | 2026-12-01 06:02:52 |
 
-Mid-audit change: **none**.
+Mid-audit change: **YES** (K1474, K1476).
+
+- **K1474** (mtime 2026-12-01 06:11:00): expanded the 'failure structure' paragraph: added 2-flip +48, 3-flip +72, the 57-point pencil, Delta F = 24r + 28a, 343/57 plane split, 31/10 perp counts, and a 15-point separation claim. Artifact interaction: the listed artifact w37_m3/result.json still records min_two_flip_delta_F = 52 and 'all 79800 two-point flips'; the final text's +48 is not supported by it
+- **K1476** (mtime 2026-12-01 06:02:52): census table m=4 corrected from 605,800,000 to 4,950,000; added the complement-consistency check (N_m = N_{6-m}) and generating polynomials 14 / 434 / 57,842 / 615,700,002. Artifact interaction: none; the correction is forced by N_4 = N_2 = 4,950,000 (the complement of m=3 is m=3, not m=4), and the task brief's expected table still contains the pre-correction 605,800,000 at m=4
+
+Task-brief note: The task brief asks for the K1476 census table (1, 0, 4,950,000, 605,800,000, 605,800,000, 0, 1). That is the pre-change (start) version. The final item has m=4 = 4,950,000, which is the mathematically correct complement value N_4 = N_2; see mid_audit_details.K1476.
 
 ## 2. Summary
 
-- Numeric claims checked: **156**
-- MATCH: **151**
-- MISMATCH: **2**
-- UNVERIFIABLE: **3**
+- Numeric claims checked: **172**
+- MATCH: **163**
+- MISMATCH: **3**
+- UNVERIFIABLE: **6**
 - YAML/schema: **PASS for all five items** (required fields, kind/status, artifact existence, relation targets, no unquoted colon-space)
 - Cross-item contradictions: **none found**
 
 ## 3. Mismatches (exact quotes)
 
-### K1476 line 64
+### K1474 line 77
+
+> すべて**厳密な局所極小**（単一 flip の最小増分 `+24`、2-flip の最小 `+48`、3-flip で `+72`。`+52` は貪欲な 2 連続 flip の値）。
+
+the listed artifact w37_m3/result.json records min_two_flip_delta_F = 52 and its comment says 'every saved near-miss is a strict local minimum for all 400 single flips and all 79800 two-point flips'. The final item's 2-flip minimum of +48 and its reclassification of +52 as a greedy 2-consecutive value conflict with the stored 2-flip minimum.
+
+Evidence: `research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json`
+
+### K1476 line 78
 
 > 出発配置ごとの解数は 36 種類（170〜700、平均 302.9）。
 
@@ -33,7 +46,7 @@ the artifact has 36 distinct values including 0; only the 35 nonzero values span
 
 Evidence: `research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json`
 
-### K1476 line 75
+### K1476 line 89
 
 > 全数分類は 1 個あたり約 3 ms として約 6 日。
 
@@ -150,25 +163,34 @@ Evidence: `research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3
 | 2 | 38 | 282 near misses; 392 correct lines and 8 through one point; \|S\|=151 (8 lines 4) or 149 (8 lines 2); min single flip +24 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — 256 type A, 26 type B |
 | 3 | 38 | F = (16/25)(\|S\|-150)^2 + 56*\|\|w6\|\|^2 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — spectral identity recorded and numerically verified |
 | 4 | 38 | m=2 128 seeds 93 successes; m=4 8/8 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m2/result.json — m4_sanity seeds_solved 8/8 |
-| 5 | 67 | 272 seeds * 851,004,608 steps (m=3) + 64 seeds * 134,120,704 steps (m=5) = 985,125,312 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — total_tabu_steps 985,125,312 |
-| 6 | 68 | m=5: 64 seeds, 134M steps, all F=32 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — 134,120,704 |
-| 7 | 69 | m=2 128 seeds 93; m=4 8/8 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m2/result.json |
-| 8 | 74 | 392 lines exactly 3; remaining 8 concurrent at one point | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — 282/282 verified |
-| 9 | 75 | 256 of \|S\|=151 with 8 lines of 4; p not in S; \|S cap p^perp\| = 32 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json |
-| 10 | 76 | 26 of \|S\|=149 with 8 lines of 2; p in S; \|S cap p^perp\| = 9 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json |
-| 11 | 77 | strict local minimum: min single flip +24; min two-flip +52 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json |
-| 12 | 81 | srg(400,56,6,8), eigenvalues 56^1, 6^224, (-8)^175 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — verified parameters and multiplicities |
-| 13 | 85 | F = (16/25)(\|S\|-150)^2 + 56*\|\|w6\|\|^2 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — exact identity; \|S\|=149: 16/25 + 56*14/25 = 32 |
-| 14 | 89 | near misses at \|\|w6\|\|^2 = 14/25 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — 32 - 16/25 = 784/25 = 56*14/25 |
-| 15 | 90 | hypothetical plane histogram {17:150, 24:250}; 150*17 + 250*24 = 8,550 = 150*57 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — hypothetical_plane_histogram |
-| 16 | 96 | W(3,9): 820 points, 820 lines, 10 per line; 128 seeds x 6,000,000 = 768,000,000; F=0 never; best F=80 (6 seeds) | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json |
-| 17 | 97 | m=5 8/8, m=4 8/8, m=1 stops at F=576 | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json — controls |
-| 18 | 100 | 800 lines exactly 3, 20 lines 4 (none underfull) | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json — best_near_miss line_histogram {3:800,4:20} |
-| 19 | 101 | the 20 lines are not concurrent; centers 130 and 519 outside S; two 10-line pencils cover them | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json — pencil_centers [130,519], centers_pencils_cover_all_wrong_lines true |
-| 20 | 102 | min single flip +24; three independent near misses share the shape | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json — top_near_misses has 3 entries |
-| 21 | 111 | exact DFS: 7.5M nodes / 60 s cap | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — 7,471,104 nodes, 60.0 s |
-| 22 | 50 | q=7 known m even (0,2,4,6,8), m=1,7 absent; only m=3,5 open; q+1=8 | MATCH | research/experiments/w35-2ovoid-20261201/independent_w37/result.json; research/experiments/w35-2ovoid-class-20261201/independent_w37_m2/result.json — m=2,4 constructed |
-| 23 | 106 | q=7 and q=9 both negative | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json; research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json — computational non-finding, not proof |
+| 5 | 50 | q=7 known m even (0,2,4,6,8), m=1,7 absent; only m=3,5 open; q+1=8 | MATCH | research/experiments/w35-2ovoid-20261201/independent_w37/result.json; research/experiments/w35-2ovoid-class-20261201/independent_w37_m2/result.json — m=2,4 constructed |
+| 6 | 67 | 272 seeds * 851,004,608 steps (m=3) + 64 seeds * 134,120,704 steps (m=5) = 985,125,312 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — total_tabu_steps 985,125,312 |
+| 7 | 68 | m=5: 64 seeds, 134M steps, all F=32 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — 134,120,704 |
+| 8 | 69 | m=2 128 seeds 93; m=4 8/8 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m2/result.json |
+| 9 | 74 | 392 lines exactly 3; remaining 8 concurrent at one point | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — 282/282 verified |
+| 10 | 75 | 256 of \|S\|=151 with 8 lines of 4; p not in S; \|S cap p^perp\| = 32 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json |
+| 11 | 76 | 26 of \|S\|=149 with 8 lines of 2; p in S; \|S cap p^perp\| = 9 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json |
+| 12 | 77 | min single flip +24 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — min_single_flip_delta_F 24 |
+| 13 | 77 | 2-flip min +48 (and +52 is reclassified as a greedy 2-consecutive value) | MISMATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — artifact records min_two_flip_delta_F = 52 and says 'all 79800 two-point flips'; the item's new +48 contradicts the stored 2-flip minimum |
+| 14 | 77 | 3-flip min +72 | UNVERIFIABLE | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — the artifact stores only 1- and 2-flip minima; no 3-flip statistic |
+| 15 | 78 | 57-point pencil = union of the 8 lines through p | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — derived: 8*8 - 7 = 57 = \|p^perp\|; plane histograms split 343 + 57 |
+| 16 | 79 | Delta F = 24r + 28a >= 0 for every subset flip inside the pencil | UNVERIFIABLE | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — new derivation, not recorded in the artifact; only the +24 single-flip minimum is stored |
+| 17 | 80 | 343 planes not through p all have value 17 or 24; the 57 planes through p all fail | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — type A: 119+224 = 343 correct, 32+24+1 = 57 wrong; type B: 140+203 = 343 correct, 1+8+48 = 57 wrong |
+| 18 | 81 | matching outside the pencil gives \|S' cap p^perp\| = 31 (A) or 10 (B), never the required 17 or 24 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — derived: 32+(150-151)=31; 9+(150-149)=10; hypothetical histogram is {17,24} |
+| 19 | 83 | any 3-ovoid differs from a near miss by at least 15 points | UNVERIFIABLE | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — the 15-point bound is not recorded in the artifact and is not a direct consequence of the 57-point pencil argument |
+| 20 | 87 | srg(400,56,6,8), eigenvalues 56^1, 6^224, (-8)^175 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — verified parameters and multiplicities |
+| 21 | 91 | F = (16/25)(\|S\|-150)^2 + 56*\|\|w6\|\|^2 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — exact identity; \|S\|=149: 16/25 + 56*14/25 = 32 |
+| 22 | 95 | near misses at \|\|w6\|\|^2 = 14/25 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — 32 - 16/25 = 784/25 = 56*14/25 |
+| 23 | 96 | hypothetical plane histogram {17:150, 24:250}; 150*17 + 250*24 = 8,550 = 150*57 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — hypothetical_plane_histogram |
+| 24 | 101 | W(3,9): 820 points, 820 lines, 10 per line; 128 seeds x 6,000,000 = 768,000,000; F=0 never; best F=80 (6 seeds) | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json |
+| 25 | 103 | m=5 8/8, m=4 8/8, m=1 stops at F=576 | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json — controls |
+| 26 | 106 | 800 lines exactly 3, 20 lines 4 (none underfull) | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json — best_near_miss line_histogram {3:800,4:20} |
+| 27 | 107 | the 20 lines are not concurrent; centers 130 and 519 outside S; two 10-line pencils cover them | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json — pencil_centers [130,519], centers_pencils_cover_all_wrong_lines true |
+| 28 | 108 | min single flip +24; three independent near misses share the shape | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json — top_near_misses has 3 entries |
+| 29 | 111 | q=7 and q=9 both negative | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json; research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json — computational non-finding, not proof |
+| 30 | 116 | 985M steps is evidence, not proof | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — scope statement |
+| 31 | 117 | exact DFS: 7.5M nodes / 60 s cap | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json — 7,471,104 nodes, 60.0 s |
+| 32 | 120 | W(3,7) 2-ovoid (100 points) and 4-ovoid (200 points) constructed | MATCH | research/experiments/w35-2ovoid-20261201/independent_w37/result.json; research/experiments/w35-2ovoid-class-20261201/independent_w37_m2/result.json |
 
 ### K1475
 
@@ -204,25 +226,32 @@ Evidence: `research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3
 | 5 | 38 | m=0 count 1 | MATCH | research/experiments/w35-2ovoid-20261201/independent_cisfacts/result.json — trivial empty set |
 | 6 | 39 | m=1 count 0, size 26 | MATCH | research/experiments/w35-2ovoid-20261201/independent_cisfacts/result.json; research/experiments/w35-2ovoid-20261201/independent_audit/dfs_replication.json — 0 solutions |
 | 7 | 40 | m=2 count 4,950,000, size 52, through-point 1,650,000 x 3 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_count/result.json |
-| 8 | 41 | m=3 count 605,800,000, size 78, through-point 302,900,000 x 2 | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json |
-| 9 | 42 | m=4 count 605,800,000, size 104 (complement of m=3) | MATCH | research/experiments/w35-2ovoid-20261201/independent_cisfacts/result.json; research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json — complement symmetry |
+| 8 | 41 | m=3 count 605,800,000, size 78, through-point 302,900,000 x 2 (self-complement 6-3=3) | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json |
+| 9 | 42 | m=4 count 4,950,000, size 104 (complement of m=2, 6-2=4) | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_count/result.json; research/experiments/w35-2ovoid-20261201/independent_cisfacts/result.json — corrected mid-audit from 605,800,000; the complement of a 2-ovoid is a 4-ovoid, so N_4=N_2=4,950,000 |
 | 10 | 43 | m=5 count 0, size 130 (complement of m=1) | MATCH | research/experiments/w35-2ovoid-20261201/independent_cisfacts/result.json |
 | 11 | 44 | m=6 count 1, size 156 | MATCH | research/experiments/w35-2ovoid-20261201/independent_cisfacts/result.json — trivial full point set |
-| 12 | 51 | C(5,2)^6 = 10^6 starting configurations | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json — C(5,2)=10 |
-| 13 | 52 | 228 orbits; 10^6 configurations | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json — orbit size histogram sums to 1,000,000 |
-| 14 | 55 | 128 s CPU; 12 processes 35.8 s | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json |
-| 15 | 56 | Python cross-check reproduces 0 and 210 on two configurations | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/crosscheck_result.json — c_count/py_count 0 and 210 |
-| 16 | 58 | sample 31,200 solutions | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json — sample_solutions 31,200 |
-| 17 | 60 | 78 points; 468 collinear pairs; induced graph 12-regular | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json — 78*12/2 = 468 |
-| 18 | 61 | collinear pairs have exactly 1 common neighbour; non-collinear 0..6 | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json — observations |
-| 19 | 62 | 35 four-cycle values in [1596,1980]; 70 common-neighbour classes | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json — distinct_classes_4cycles 35; distinct_classes_cn_histogram 70 |
-| 20 | 64 | 36 distinct per-config counts (170-700, mean 302.9) | MISMATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json — 36 distinct values include 0; only the 35 nonzero values span 170-700; exact mean 302.9 |
-| 21 | 68 | 2^((q^2+1)/2) = 2^13 = 8192 | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json |
-| 22 | 69 | 605,800,000 is about 73,950 times 8192 | MATCH | research/experiments/w35-movoid-class-20261201/independent_audit/recompute.json — 73950.1953125 |
-| 23 | 70 | 8192 is 0.00135% of the total | MATCH | research/experiments/w35-movoid-class-20261201/independent_audit/recompute.json — 0.0013523% |
-| 24 | 74 | m=2 has at least 5 orbits | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_orbits/result.json; research/experiments/w35-2ovoid-class-20261201/independent_count/result.json — K1473 says at least 5 |
-| 25 | 75 | full classification at about 3 ms each -> about 6 days; sample 31,200 | MISMATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json — 605.8M*3ms = 21.0 days (302.9M*3ms = 10.5 days); 6 days is not consistent with 3 ms |
-| 26 | 75 | q >= 7 m=3 existence says nothing (K1474) | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json; research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json — scope statement |
+| 12 | 48 | complement consistency N_m = N_{6-m}; N_2=N_4=4,950,000; N_3 self; N_1=N_5=0 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_count/result.json; research/experiments/w35-2ovoid-20261201/independent_cisfacts/result.json; research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json |
+| 13 | 51 | q=2,3,4 also satisfy the same complement check | MATCH | research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json; research/experiments/cis-constant-intersection-20261201/independent_gq/result.json; research/experiments/w35-2ovoid-20261201/independent_w34/result.json — the listed polynomials are symmetric under m <-> q+1-m |
+| 14 | 50 | the earlier m=4 = 605,800,000 statement was wrong | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_count/result.json; research/experiments/w35-2ovoid-20261201/independent_cisfacts/result.json — self-correction; the erroneous value is gone from the final item |
+| 15 | 55 | q=2 generating polynomial 1+6x+6x^2+x^3, total 14 | MATCH | research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json — counts 1,6,6,1 sum 14 |
+| 16 | 56 | q=3: 1+432x^2+x^4, total 434 | MATCH | research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json; research/experiments/cis-constant-intersection-20261201/independent_gq/result.json — counts 1,432,1 sum 434 |
+| 17 | 57 | q=4: 1+120x+28800x^2+28800x^3+120x^4+x^5, total 57,842 | MATCH | research/experiments/w35-2ovoid-20261201/independent_w34/result.json — counts sum 57,842 |
+| 18 | 58 | q=5: 1+4,950,000x^2+605,800,000x^3+4,950,000x^4+x^6, total 615,700,002 | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_count/result.json; research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json — 1+4,950,000+605,800,000+4,950,000+1 = 615,700,002 |
+| 19 | 65 | C(5,2)^6 = 10^6 starting configurations | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json — C(5,2)=10 |
+| 20 | 67 | 228 orbits; 10^6 configurations | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json — orbit size histogram sums to 1,000,000 |
+| 21 | 69 | 128 s CPU; 12 processes 35.8 s | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json |
+| 22 | 70 | Python cross-check reproduces 0 and 210 on two configurations | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/crosscheck_result.json — c_count/py_count 0 and 210 |
+| 23 | 72 | sample 31,200 solutions | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json — sample_solutions 31,200 |
+| 24 | 74 | 78 points; 468 collinear pairs; induced graph 12-regular | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json — 78*12/2 = 468 |
+| 25 | 75 | collinear pairs have exactly 1 common neighbour; non-collinear 0..6 | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json — observations |
+| 26 | 76 | 35 four-cycle values in [1596,1980]; 70 common-neighbour classes | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json — distinct_classes_4cycles 35; distinct_classes_cn_histogram 70 |
+| 27 | 78 | 36 distinct per-config counts (170-700, mean 302.9) | MISMATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json — 36 distinct values include 0; only the 35 nonzero values span 170-700; exact mean 302.9 |
+| 28 | 82 | 2^((q^2+1)/2) = 2^13 = 8192 | MATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json |
+| 29 | 83 | 605,800,000 is about 73,950 times 8192 | MATCH | research/experiments/w35-movoid-class-20261201/independent_audit/recompute.json — 73950.1953125 |
+| 30 | 84 | 8192 is 0.00135% of the total | MATCH | research/experiments/w35-movoid-class-20261201/independent_audit/recompute.json — 0.0013523% |
+| 31 | 88 | m=2 has at least 5 orbits | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_orbits/result.json; research/experiments/w35-2ovoid-class-20261201/independent_count/result.json — K1473 says at least 5 |
+| 32 | 89 | full classification at about 3 ms each -> about 6 days; sample 31,200 | MISMATCH | research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json — 605.8M*3ms = 21.0 days (302.9M*3ms = 10.5 days); 6 days is not consistent with 3 ms |
+| 33 | 90 | q >= 7 m=3 existence says nothing (K1474) | MATCH | research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json; research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json — scope statement |
 
 ## 5. Internal consistency
 
@@ -263,6 +292,8 @@ Evidence: `research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3
 | W(3,9) steps | 128 * 6,000,000 = 768,000,000 | MATCH | exact |
 | W(3,9) near miss | 800 + 20 = 820; two 10-line pencils = 20 lines | MATCH | exact |
 | m=2/m=4 controls | 93/128 and 8/8 | MATCH | recorded in W37M2 |
+| flip minima | 2-flip +48 vs artifact +52 | MISMATCH | the artifact records min_two_flip_delta_F = 52; the final item says +48 and calls +52 greedy. Introduced by the mid-audit edit. |
+| new pencil argument | 57 points; Delta F = 24r+28a; 343/57 planes; 31/10; >=15 points | MIXED | 57/343/57/31/10 are derivable from the artifact; the Delta F formula and the 15-point bound are not recorded (UNVERIFIABLE). |
 
 ### K1475
 
@@ -277,7 +308,9 @@ Evidence: `research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3
 
 | check | detail | verdict | note |
 |---|---|---|---|
-| census table | sizes 26m and counts 1,0,4.95M,605.8M,605.8M,0,1 | MATCH | complement symmetry m <-> 6-m |
+| census table | sizes 26m and counts 1,0,4.95M,605.8M,4.95M,0,1 | MATCH | final version; N_4 = N_2 by complementation. The start version had 605,800,000 at m=4, which was wrong. |
+| complement consistency | N_m = N_{6-m}; N_2=N_4, N_3 self, N_1=N_5=0 | MATCH | the added consistency check is correct |
+| generating polynomials | 14 / 434 / 57,842 / 615,700,002 | MATCH | each total is the sum of the corresponding census counts |
 | double counting | 78N=156k -> N=2k | MATCH | k=302,900,000 -> N=605,800,000 |
 | config count | C(5,2)^6 = 10^6 | MATCH | 10^6 |
 | orbit sizes | 228 orbits sum to 1,000,000 | MATCH | 2*300+2*500+4*600+8*1000+8*2000+84*3000+120*6000 = 1,000,000 |
@@ -328,6 +361,8 @@ Text findings (non-blocking):
 - **K1473** — unquoted colon-space: none found. 
 - **K1473** — dangling sentences: none found. 
 - **K1473** — duplicated fragments elsewhere: none accidental. repeated 30-char shingles are table rows or deliberate restatements.
+- **K1474** — artifact conflict: line 77: `2-flip の最小 `+48`、3-flip で `+72`。`+52` は貪欲な 2 連続 flip の値`. the listed artifact records min_two_flip_delta_F = 52 for all 79,800 two-point flips; the new +48/+52 distinction is not in the artifact.
+- **K1474** — new unrecorded derivation: lines 79-83: `Delta F = 24r + 28a >= 0` and `15 点以上異なる`. both are new claims introduced by the mid-audit edit; neither is recorded in w37_m3/result.json or SUMMARY.md.
 - **K1474** — unquoted colon-space: none found. 
 - **K1474** — dangling sentences: none found. 
 - **K1474** — duplicated fragments: none found. 
@@ -336,6 +371,7 @@ Text findings (non-blocking):
 - **K1475** — unquoted colon-space: none found. 
 - **K1475** — dangling sentences: none found. 
 - **K1475** — duplicated fragments: none found. 
+- **K1476** — mid-audit correction: lines 41-51: m=4 changed from 605,800,000 to 4,950,000 and the correction is documented. the final value is correct: the complement of an m-ovoid is a (6-m)-ovoid, so N_4 = N_2; the earlier 605,800,000 was a complement-pairing error (m=3 is self-complement).
 - **K1476** — unquoted colon-space: none found. 
 - **K1476** — dangling sentences: none found. 
 - **K1476** — duplicated fragments: none found. 
@@ -364,5 +400,6 @@ none found.
 - The audit verifies claims against the recorded artifacts; it does not re-run the 605,800,000-case enumeration or the 985M-step searches.
 - K1473's 114 s and K1476's 35.8 s wall times are accepted as recorded; the JSON also records 117.28 s for the same DFS replication.
 - The 'D8' and 'Z/2 x Z/2' group isomorphism types are recorded only as orders in the artifacts, hence UNVERIFIABLE at the type level.
-- The `3 ms -> 6 days` estimate is the only arithmetic mismatch that changes a stated number; the 36-type range omission is a minor bookkeeping slip.
+- The two substantive numeric mismatches are the K1474 2-flip minimum (+48 vs the artifact's 52) and the K1476 3 ms -> 6 days estimate (21.0 days at 3 ms); the K1476 36-type range omission is bookkeeping.
+- K1474 and K1476 changed during the audit. The audit uses the final versions for the claim tables and records the start hashes and the changes; the K1476 m=4 correction makes the final census table differ from the table stated in the task brief (see sections 1 and 2).
 

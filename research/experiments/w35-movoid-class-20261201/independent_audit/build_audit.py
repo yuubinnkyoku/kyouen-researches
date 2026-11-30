@@ -21,6 +21,32 @@ ITEMS = [
     ("K1476", "research/knowledge/items/K1476-w35-complete-movoid-census.md"),
 ]
 
+# Hashes taken at the very start of the audit (2026-12-01 ~06:01 JST).
+START_HASHES = {
+    "K1472": "064305b16f74ac7e37431675ff0e77b13abab2829da113120d304100272ee38f",
+    "K1473": "537915d7053a564b59c196def64cad6ea46a44a459f3d631fa5cfcf64137b5b4",
+    "K1474": "89dd958ef6b23a0d53988f3e662cfc8c476f8661af8ff19a402cdd5200a043b0",
+    "K1475": "aa2621f86801365b0d87e4b21a26e2567269aaaa162d2f7f94988c4df376a7a7",
+    "K1476": "55f59a581d96f6f2b267312c83de7840cf620420f7892066dfb9e74662833433",
+}
+START_MTIMES = {
+    "K1472": "2026-12-01 05:57:08",
+    "K1473": "2026-12-01 05:57:08",
+    "K1475": "2026-12-01 05:36:57",
+}
+MID_AUDIT = {
+    "K1474": {
+        "mtime": "2026-12-01 06:11:00",
+        "change": "expanded the 'failure structure' paragraph: added 2-flip +48, 3-flip +72, the 57-point pencil, Delta F = 24r + 28a, 343/57 plane split, 31/10 perp counts, and a 15-point separation claim",
+        "artifact_conflict": "the listed artifact w37_m3/result.json still records min_two_flip_delta_F = 52 and 'all 79800 two-point flips'; the final text's +48 is not supported by it",
+    },
+    "K1476": {
+        "mtime": "2026-12-01 06:02:52",
+        "change": "census table m=4 corrected from 605,800,000 to 4,950,000; added the complement-consistency check (N_m = N_{6-m}) and generating polynomials 14 / 434 / 57,842 / 615,700,002",
+        "artifact_conflict": "none; the correction is forced by N_4 = N_2 = 4,950,000 (the complement of m=3 is m=3, not m=4), and the task brief's expected table still contains the pre-correction 605,800,000 at m=4",
+    },
+}
+
 # Evidence path shorthands (repo-relative)
 GQ = "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json"
 MISC = "research/experiments/cis-constant-intersection-20261201/independent_misc/result.json"
@@ -235,6 +261,7 @@ CLAIMS["K1476"] = [
     c(43, "m=5 count 0, size 130 (complement of m=1)", "MATCH", CISF, ""),
     c(44, "m=6 count 1, size 156", "MATCH", CISF, "trivial full point set"),
     c(48, "complement consistency N_m = N_{6-m}; N_2=N_4=4,950,000; N_3 self; N_1=N_5=0", "MATCH", COUNT + "; " + CISF + "; " + M3, ""),
+    c(51, "q=2,3,4 also satisfy the same complement check", "MATCH", RANKS + "; " + GQ + "; " + W34, "the listed polynomials are symmetric under m <-> q+1-m"),
     c(50, "the earlier m=4 = 605,800,000 statement was wrong", "MATCH", COUNT + "; " + CISF, "self-correction; the erroneous value is gone from the final item"),
     c(55, "q=2 generating polynomial 1+6x+6x^2+x^3, total 14", "MATCH", RANKS, "counts 1,6,6,1 sum 14"),
     c(56, "q=3: 1+432x^2+x^4, total 434", "MATCH", RANKS + "; " + GQ, "counts 1,432,1 sum 434"),
@@ -297,6 +324,10 @@ INTERNAL = {
         ("W(3,9) steps", "128 * 6,000,000 = 768,000,000", "MATCH", "exact"),
         ("W(3,9) near miss", "800 + 20 = 820; two 10-line pencils = 20 lines", "MATCH", "exact"),
         ("m=2/m=4 controls", "93/128 and 8/8", "MATCH", "recorded in W37M2"),
+        ("flip minima", "2-flip +48 vs artifact +52", "MISMATCH",
+         "the artifact records min_two_flip_delta_F = 52; the final item says +48 and calls +52 greedy. Introduced by the mid-audit edit."),
+        ("new pencil argument", "57 points; Delta F = 24r+28a; 343/57 planes; 31/10; >=15 points", "MIXED",
+         "57/343/57/31/10 are derivable from the artifact; the Delta F formula and the 15-point bound are not recorded (UNVERIFIABLE)."),
     ],
     "K1475": [
         ("t3 closed form", "definition vs closed form", "MATCH", "symbolically identical; q<=60 integral"),
@@ -305,7 +336,12 @@ INTERNAL = {
         ("rank/LP block", "225 / 175 / (3/8)*1", "MATCH", "independent_lp artifact (not listed in K1475 artifacts)"),
     ],
     "K1476": [
-        ("census table", "sizes 26m and counts 1,0,4.95M,605.8M,605.8M,0,1", "MATCH", "complement symmetry m <-> 6-m"),
+        ("census table", "sizes 26m and counts 1,0,4.95M,605.8M,4.95M,0,1", "MATCH",
+         "final version; N_4 = N_2 by complementation. The start version had 605,800,000 at m=4, which was wrong."),
+        ("complement consistency", "N_m = N_{6-m}; N_2=N_4, N_3 self, N_1=N_5=0", "MATCH",
+         "the added consistency check is correct"),
+        ("generating polynomials", "14 / 434 / 57,842 / 615,700,002", "MATCH",
+         "each total is the sum of the corresponding census counts"),
         ("double counting", "78N=156k -> N=2k", "MATCH", "k=302,900,000 -> N=605,800,000"),
         ("config count", "C(5,2)^6 = 10^6", "MATCH", "10^6"),
         ("orbit sizes", "228 orbits sum to 1,000,000", "MATCH", "2*300+2*500+4*600+8*1000+8*2000+84*3000+120*6000 = 1,000,000"),
@@ -338,6 +374,10 @@ TEXT_FINDINGS = {
         ("duplicated fragments elsewhere", "none accidental", "repeated 30-char shingles are table rows or deliberate restatements."),
     ],
     "K1474": [
+        ("artifact conflict", "line 77: `2-flip の最小 `+48`、3-flip で `+72`。`+52` は貪欲な 2 連続 flip の値`",
+         "the listed artifact records min_two_flip_delta_F = 52 for all 79,800 two-point flips; the new +48/+52 distinction is not in the artifact."),
+        ("new unrecorded derivation", "lines 79-83: `Delta F = 24r + 28a >= 0` and `15 点以上異なる`",
+         "both are new claims introduced by the mid-audit edit; neither is recorded in w37_m3/result.json or SUMMARY.md."),
         ("unquoted colon-space", "none found", ""),
         ("dangling sentences", "none found", ""),
         ("duplicated fragments", "none found", ""),
@@ -352,6 +392,8 @@ TEXT_FINDINGS = {
         ("duplicated fragments", "none found", ""),
     ],
     "K1476": [
+        ("mid-audit correction", "lines 41-51: m=4 changed from 605,800,000 to 4,950,000 and the correction is documented",
+         "the final value is correct: the complement of an m-ovoid is a (6-m)-ovoid, so N_4 = N_2; the earlier 605,800,000 was a complement-pairing error (m=3 is self-complement)."),
         ("unquoted colon-space", "none found", ""),
         ("dangling sentences", "none found", ""),
         ("duplicated fragments", "none found", ""),
@@ -377,9 +419,10 @@ RECOMPUTATIONS = [
 
 
 def main():
-    start = {p: sha(p) for _, p in ITEMS}
     end = {p: sha(p) for _, p in ITEMS}
+    start = {p: START_HASHES[k] for k, p in ITEMS}
     changed = [p for p in start if start[p] != end[p]]
+    changed_items = [k for k, p in ITEMS if start[p] != end[p]]
 
     yaml_check = json.loads((HERE / "yaml_check.json").read_text(encoding="utf-8"))
     recompute = json.loads((HERE / "recompute.json").read_text(encoding="utf-8"))
@@ -402,8 +445,11 @@ def main():
             "snapshot_end": end,
             "mid_audit_change": bool(changed),
             "changed_files": changed,
+            "changed_items": changed_items,
+            "mid_audit_details": MID_AUDIT,
             "git_commands_run": False,
-            "files_outside_audit_dir_modified": False,
+            "files_outside_audit_dir_modified_by_audit": False,
+            "external_changes_detected": changed_items,
         },
         "summary": {
             "items": len(ITEMS),
@@ -413,20 +459,28 @@ def main():
             "UNVERIFIABLE": counts["UNVERIFIABLE"],
             "mismatches": [
                 {
+                    "item": "K1474",
+                    "line": 77,
+                    "quote": "すべて**厳密な局所極小**（単一 flip の最小増分 `+24`、2-flip の最小 `+48`、3-flip で `+72`。`+52` は貪欲な 2 連続 flip の値）。",
+                    "why": "the listed artifact w37_m3/result.json records min_two_flip_delta_F = 52 and its comment says 'every saved near-miss is a strict local minimum for all 400 single flips and all 79800 two-point flips'. The final item's 2-flip minimum of +48 and its reclassification of +52 as a greedy 2-consecutive value conflict with the stored 2-flip minimum.",
+                    "evidence": W37M3,
+                },
+                {
                     "item": "K1476",
-                    "line": 64,
+                    "line": 78,
                     "quote": "出発配置ごとの解数は 36 種類（170〜700、平均 302.9）。",
                     "why": "the artifact has 36 distinct values including 0; only the 35 nonzero values span 170-700. Exact mean 302.9 is correct.",
                     "evidence": M3,
                 },
                 {
                     "item": "K1476",
-                    "line": 75,
+                    "line": 89,
                     "quote": "全数分類は 1 個あたり約 3 ms として約 6 日。",
                     "why": "605,800,000 * 3 ms = 1,817,400 s = 21.0 days; even the through-point 302,900,000 * 3 ms = 10.5 days. 6 days would require about 0.86 ms per solution (full census).",
                     "evidence": M3,
                 },
             ],
+            "task_brief_note": "The task brief asks for the K1476 census table (1, 0, 4,950,000, 605,800,000, 605,800,000, 0, 1). That is the pre-change (start) version. The final item has m=4 = 4,950,000, which is the mathematically correct complement value N_4 = N_2; see mid_audit_details.K1476.",
             "yaml": {p: ("PASS" if yaml_check[p]["ok"] else "FAIL") for _, p in ITEMS},
         },
         "items": {},
@@ -485,12 +539,20 @@ def main():
     md.append("")
     md.append("## 1. Snapshot (SHA-256)")
     md.append("")
-    md.append("| item | SHA-256 at start | SHA-256 at end | changed |")
-    md.append("|---|---|---|---|")
+    md.append("| item | SHA-256 at start | SHA-256 at end | changed | mtime (end) |")
+    md.append("|---|---|---|---|---|")
     for name, path in ITEMS:
-        md.append(f"| {name} | `{start[path]}` | `{end[path]}` | {'YES' if start[path] != end[path] else 'no'} |")
+        mtime = MID_AUDIT.get(name, {}).get("mtime", START_MTIMES.get(name, "(unchanged)"))
+        md.append(f"| {name} | `{start[path]}` | `{end[path]}` | {'YES' if start[path] != end[path] else 'no'} | {mtime} |")
     md.append("")
-    md.append(f"Mid-audit change: **{'YES' if changed else 'none'}**.")
+    md.append(f"Mid-audit change: **{'YES' if changed else 'none'}** ({', '.join(changed_items) if changed_items else '—'}).")
+    md.append("")
+    for name in changed_items:
+        info = MID_AUDIT[name]
+        md.append(f"- **{name}** (mtime {info['mtime']}): {info['change']}. Artifact interaction: {info['artifact_conflict']}")
+    if changed:
+        md.append("")
+        md.append(f"Task-brief note: {audit['summary']['task_brief_note']}")
     md.append("")
     md.append("## 2. Summary")
     md.append("")
@@ -589,8 +651,11 @@ def main():
               "for the same DFS replication.")
     md.append("- The 'D8' and 'Z/2 x Z/2' group isomorphism types are recorded only as orders in the artifacts, hence "
               "UNVERIFIABLE at the type level.")
-    md.append("- The `3 ms -> 6 days` estimate is the only arithmetic mismatch that changes a stated number; "
-              "the 36-type range omission is a minor bookkeeping slip.")
+    md.append("- The two substantive numeric mismatches are the K1474 2-flip minimum (+48 vs the artifact's 52) and the "
+              "K1476 3 ms -> 6 days estimate (21.0 days at 3 ms); the K1476 36-type range omission is bookkeeping.")
+    md.append("- K1474 and K1476 changed during the audit. The audit uses the final versions for the claim tables and "
+              "records the start hashes and the changes; the K1476 m=4 correction makes the final census table differ "
+              "from the table stated in the task brief (see sections 1 and 2).")
     md.append("")
 
     (HERE / "AUDIT.md").write_text("\n".join(md) + "\n", encoding="utf-8")
