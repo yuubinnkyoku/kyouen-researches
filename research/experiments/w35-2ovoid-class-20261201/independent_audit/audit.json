@@ -1,0 +1,1680 @@
+{
+ "audit": {
+  "objective": "consistency audit of the current versions of K1472 and K1473",
+  "audited_at_local": "2026-12-01T05:05+09:00",
+  "files": {
+   "research/knowledge/items/K1472-constant-intersection-spectrum.md": {
+    "sha256": "569C4D8E900376502962C998760280B0AF5BD2BEDE943EAB03ABC3FC390FB9C6",
+    "bytes": 11578,
+    "lines": 191,
+    "note": "unchanged from the start of the audit"
+   },
+   "research/knowledge/items/K1473-w35-two-ovoid.md": {
+    "sha256_start": "A8ACBEBB48B3E42AA9FADCD261BB5470C17605CF8D5782D032554AE55F7A1766",
+    "bytes_start": 9085,
+    "lines_start": 134,
+    "sha256_mid": "843B0B3B815DDB06E0D13A84467A671F9C02460F329A1FEEE52B26E5CC60A6E0",
+    "sha256_end": "BF8EA9B0407163E5933AA9C15EC9FBD00BB313C32B67006B341DE09B6D5F31BE",
+    "bytes_end": 14777,
+    "lines_end": 221,
+    "note": "K1473 was rewritten twice while the audit ran: the 04:30 snapshot (A8ACBEBB..., 9085 bytes, 134 lines) was replaced at 04:47 by 843B0B3B... (13733 bytes, 202 lines) with new sections at L131-202, and again by BF8EA9B0... (14777 bytes, 181 non-blank lines / 221 lines) which adds the point/pair counting table around L192-216. All K1473 verdicts below refer to the final snapshot BF8EA9B0...; the line numbers of the W(3,7) and 限界 paragraphs are the ones of that snapshot. In the 04:30 version the count/orbit/partition/W(3,7) sections did not exist, so F9-F15 and the positive verdicts on those sections apply only to the later versions. K1472 was unchanged throughout (569C4D8E...)."
+   }
+  },
+  "rules_observed": [
+   "no git command was run",
+   "no pre-existing file was created, modified or deleted",
+   "all created files are under research/experiments/w35-2ovoid-class-20261201/independent_audit/"
+  ]
+ },
+ "summary": {
+  "claims_checked": 115,
+  "match": 96,
+  "mismatch": 18,
+  "unverifiable": 1,
+  "mismatch_ids": [
+   "K1472-11",
+   "K1472-13",
+   "K1472-R19",
+   "K1472-24",
+   "K1472-28",
+   "K1472-29",
+   "K1472-31",
+   "K1472-34",
+   "K1472-35",
+   "K1472-36",
+   "K1473-02",
+   "K1473-11",
+   "K1473-24",
+   "K1473-29",
+   "K1473-32",
+   "K1473-34",
+   "K1473-55",
+   "K1473-56"
+  ],
+  "internal_consistency_verdict": "FAIL (split 13/5, 19-vs-20 boards, 4-cycle convention, stale K1473 limits)",
+  "recomputations_verdict": "PASS (all four requested recomputations reproduce the audited values)",
+  "literature_verdict": "K1473 PASS; K1472 attribution incomplete (Thm 5.1 without Cor 5.2); no unhedged novelty claim",
+  "yaml_verdict": "PASS for both items (0 errors); K1473 artifact coverage of the new sections missing"
+ },
+ "claims": [
+  {
+   "id": "K1472-01",
+   "item": "K1472",
+   "line": "L14",
+   "quote": "|S| <= s·b/r、等号は全ブロックがちょうど s 点",
+   "assertion": "ceiling lemma form",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "K1470; K1472 L83-89"
+  },
+  {
+   "id": "K1472-02",
+   "item": "K1472",
+   "line": "L17",
+   "quote": "W(3,3) の t=2（432 個のヘミシステム）",
+   "assertion": "432 labelled hemisystems",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_gq/result.json W(3,3) counts.2=432; cis_ranks.json; own GF(2)-kernel count 432"
+  },
+  {
+   "id": "K1472-03",
+   "item": "K1472",
+   "line": "L30",
+   "quote": "doily・W(3,3)・W(3,5) の rank と余階数（10/25/91、5/15/65）",
+   "assertion": "six rank/corank values",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_gq/result.json: rank_A 10/25/91, corank 5/15/65; own modular ranks agree"
+  },
+  {
+   "id": "K1472-04",
+   "item": "K1472",
+   "line": "L36",
+   "quote": "小盤 7 種の定値交差集合の完全列挙",
+   "assertion": "7 small boards",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "output/cis_small_boards.json has 7 boards"
+  },
+  {
+   "id": "K1472-05",
+   "item": "K1472",
+   "line": "L48",
+   "quote": "W(3,4) の完全な CIS（1, 120, 28,800, 28,800, 120, 1）と rank 51・余階数 34",
+   "assertion": "W(3,4) spectrum + rank/corank",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_w34/result.json (complete DFS); own m=0/1/4/5 = 1/120/120/1; own rank 51, corank 34"
+  },
+  {
+   "id": "K1472-06",
+   "item": "K1472",
+   "line": "L51",
+   "quote": "4-ovoid（200 点、全 400 直線ちょうど 4 点）… rank 225・余階数 175",
+   "assertion": "W(3,7) 4-ovoid + rank",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_w37/result.json; own rank 225 / corank 175 (mod p and spectral)"
+  },
+  {
+   "id": "K1472-07",
+   "item": "K1472",
+   "line": "L54",
+   "quote": "3 つの証明（判定条件・設計障害・GQ の余階数）と 7 盤の数値照合（不一致 0）",
+   "assertion": "THEORY.md structure + zero discrepancies",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_theory/THEORY.md §1-§4; theory_check.json discrepancies=[]"
+  },
+  {
+   "id": "K1472-08",
+   "item": "K1472",
+   "line": "L57",
+   "quote": "W_24 の rank 24（フルランク）と、モーメントによる t=1..7 の排除",
+   "assertion": "W_24 rank and moment exclusion",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_w24/result.json (rank_A 24, counts t=1..7 = 0); own board parse rank 24"
+  },
+  {
+   "id": "K1472-09",
+   "item": "K1472",
+   "line": "L60",
+   "quote": "W_22 と W_23 の自明スペクトル",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_w2223/result.json; own board ranks 22 / 23"
+  },
+  {
+   "id": "K1472-10",
+   "item": "K1472",
+   "line": "L63",
+   "quote": "W_11（4-(11,5,1)）・W_12（S(5,6,12)）・AG(3,2)・AG(4,2) の自明スペクトル",
+   "assertion": "four design boards",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own parse of design-kyouen-witt-20261125/output/board_{w11,w12,ag32,ag42}.txt: 11,66,5; 12,132,6; 8,14,4; 16,140,4 all 2-designs, rank = v"
+  },
+  {
+   "id": "K1472-11",
+   "item": "K1472",
+   "line": "L64",
+   "quote": "および 19 盤での計算",
+   "assertion": "19 boards measured",
+   "verdict": "MISMATCH",
+   "severity": "major",
+   "evidence": "own table parse: 19 rows but 20 boards (W(3,5) reported at L162/L186 with no row); 13+6=19 rows, 13+5=18 in prose"
+  },
+  {
+   "id": "K1472-12",
+   "item": "K1472",
+   "line": "L65",
+   "quote": "…の 11 盤と M(3)・M(5) が CIS = {0, k}（計 13 盤、すべて 2-設計）",
+   "assertion": "13 trivial boards",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "table rows 133-145 (13 rows, design=yes)"
+  },
+  {
+   "id": "K1472-13",
+   "item": "K1472",
+   "line": "L65",
+   "quote": "2-設計でない doily（余階数 5）・W(3,3)（15）・3x3 rook（4）・2x2x2 cube（1）が非自明",
+   "assertion": "enumeration of nontrivial boards",
+   "verdict": "MISMATCH",
+   "severity": "major",
+   "evidence": "table has 6 nontrivial rows (doily, W(3,3), 3x3 rook, cube, W(3,4) corank 34, W(3,7) corank 175); W(3,4) omitted"
+  },
+  {
+   "id": "K1472-14",
+   "item": "K1472",
+   "line": "L65",
+   "quote": "W(3,7) は rank 225・余階数 175 で m=4 を構成済み",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_w37; own rank 225"
+  },
+  {
+   "id": "K1472-15",
+   "item": "K1472",
+   "line": "L65",
+   "quote": "W(3,3) の余階数 15 は共線グラフの固有値 −4 の重複度に一致",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_gq W(3,3): eigenvalue_minus_k_multiplicity 15; own spectrum 12, 2^24, (-4)^15"
+  },
+  {
+   "id": "K1472-16",
+   "item": "K1472",
+   "line": "L78-89",
+   "quote": "常に {0, k} ⊆ CIS / K(s) = s·b/r が達成される ⟺ s ∈ CIS(盤)",
+   "assertion": "trivial elements + ceiling equivalence",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "THEORY.md §1"
+  },
+  {
+   "id": "K1472-17",
+   "item": "K1472",
+   "line": "L95-106",
+   "quote": "A^T A = (r − λ) I + λ J … 系: 2-設計（λ < r）の CIS は常に {0, k}",
+   "assertion": "2-design obstruction",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "THEORY.md §2; own ranks = v for all 13 2-design rows (rank_mod_p)"
+  },
+  {
+   "id": "K1472-18",
+   "item": "K1472",
+   "line": "L102",
+   "quote": "固有値 r − λ > 0 と r − λ + λv = rk > 0",
+   "assertion": "eigenvalue arithmetic",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "r − λ + λv = r + λ(v−1) = r + r(k−1) = rk for 2-designs"
+  },
+  {
+   "id": "K1472-19",
+   "item": "K1472",
+   "line": "L108-109",
+   "quote": "Steiner 系 S(t,k,v)（t >= 2）、射影平面、アフィン平面、Witt 設計、反転平面、AG(3,2)/AG(4,2)",
+   "assertion": "class of 2-design boards",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own λ-constancy + rank=v for all of them"
+  },
+  {
+   "id": "K1472-20",
+   "item": "K1472",
+   "line": "L120",
+   "quote": "λ_j · C(|S|, j) = b · C(t, j)",
+   "assertion": "moment equations",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "THEORY.md §2"
+  },
+  {
+   "id": "K1472-21",
+   "item": "K1472",
+   "line": "L123-124",
+   "quote": "射影平面は q+1 | t から、アフィン平面は 2 点モーメントから t = q",
+   "assertion": "projective/affine plane argument",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "gcd(q+1, q^2+q+1)=1; affine moment verified for q=2,3 (t=q) and parse of AG(2,4), AG(2,5)"
+  },
+  {
+   "id": "K1472-22",
+   "item": "K1472",
+   "line": "L125",
+   "quote": "j=2 が 66t = 528、j=3 が 32t² − 285t + 232 = 0 を与え、解は t = 0, 8 のみ",
+   "assertion": "W_24 moment equations",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own derivation: 66t(t−8)=0; 32t²−285t+232=(t−8)(32t−29); independent_w24 moment table"
+  },
+  {
+   "id": "K1472-23",
+   "item": "K1472",
+   "line": "L126-127",
+   "quote": "j=1 が t=1,2,4,5 を落とし … 77·C(3,2) = 231 ≠ 5·C(11,2) = 275",
+   "assertion": "W_22 moment exclusion",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_w2223 moment_check (excluded_by moment1/moment2)"
+  },
+  {
+   "id": "K1472-R01",
+   "item": "K1472",
+   "line": "L133",
+   "quote": "| PG(2,2) | 7 | 7 | 3 | yes | 7 | 0 | {0,3} | 1, 1 |",
+   "assertion": "row",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own board: v=7,b=7,k=3,rank 7,CIS {0,3}; independent_planes"
+  },
+  {
+   "id": "K1472-R02",
+   "item": "K1472",
+   "line": "L134",
+   "quote": "| PG(2,3) | 13 | 13 | 4 | yes | 13 | 0 | {0,4} | 1, 1 |",
+   "assertion": "row",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own board: 13,13,4,rank 13,{0,4}"
+  },
+  {
+   "id": "K1472-R03",
+   "item": "K1472",
+   "line": "L135",
+   "quote": "| AG(2,2) | 4 | 6 | 2 | yes | 4 | 0 | {0,2} | 1, 1 |",
+   "assertion": "row",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own board: 4,6,2,rank 4,{0,2}"
+  },
+  {
+   "id": "K1472-R04",
+   "item": "K1472",
+   "line": "L136",
+   "quote": "| AG(2,3) | 9 | 12 | 3 | yes | 9 | 0 | {0,3} | 1, 1 |",
+   "assertion": "row",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own board: 9,12,3,rank 9,{0,3}"
+  },
+  {
+   "id": "K1472-R05",
+   "item": "K1472",
+   "line": "L137",
+   "quote": "| AG(3,2) 4 点 | 8 | 14 | 4 | yes | 8 | 0 | {0,4} | 1, 1 |",
+   "assertion": "row",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own board: 8,14,4,rank 8,{0,4}"
+  },
+  {
+   "id": "K1472-R06",
+   "item": "K1472",
+   "line": "L138",
+   "quote": "| AG(4,2) 4 点 | 16 | 140 | 4 | yes | 16 | 0 | {0,4} | 1, 1 |",
+   "assertion": "row",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own board: 16,140,4,rank 16,{0,4}"
+  },
+  {
+   "id": "K1472-R07",
+   "item": "K1472",
+   "line": "L139",
+   "quote": "| W_11 = 4-(11,5,1) | 11 | 66 | 5 | yes | 11 | 0 | {0,5} | 1, 1 |",
+   "assertion": "row",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own parse board_w11.txt: 11,66,5,r=30,λ=12,rank 11"
+  },
+  {
+   "id": "K1472-R08",
+   "item": "K1472",
+   "line": "L140",
+   "quote": "| W_12 = S(5,6,12) | 12 | 132 | 6 | yes | 12 | 0 | {0,6} | 1, 1 |",
+   "assertion": "row",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own parse board_w12.txt: 12,132,6,r=66,λ=30,rank 12"
+  },
+  {
+   "id": "K1472-R09",
+   "item": "K1472",
+   "line": "L141",
+   "quote": "| W_22 = S(3,6,22) | 22 | 77 | 6 | yes | 22 | 0 | {0,6} | 1, 1 |",
+   "assertion": "row",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own parse board_w22.txt: 22,77,6,r=21,λ=5,rank 22"
+  },
+  {
+   "id": "K1472-R10",
+   "item": "K1472",
+   "line": "L142",
+   "quote": "| W_23 = S(4,7,23) | 23 | 253 | 7 | yes | 23 | 0 | {0,7} | 1, 1 |",
+   "assertion": "row",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own parse board_w23.txt: 23,253,7,r=77,λ=21,rank 23"
+  },
+  {
+   "id": "K1472-R11",
+   "item": "K1472",
+   "line": "L143",
+   "quote": "| W_24 = S(5,8,24) | 24 | 759 | 8 | yes | 24 | 0 | {0,8} | 1, 1 |",
+   "assertion": "row",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own parse board_w24.txt: 24,759,8,r=253,λ=77,rank 24"
+  },
+  {
+   "id": "K1472-R12",
+   "item": "K1472",
+   "line": "L144",
+   "quote": "| M(3) 反転平面 | 10 | 30 | 4 | yes | 10 | 0 | {0,4} | 1, 1 |",
+   "assertion": "row",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_misc/result.json (v=10,b=30,k=4,r=12,λ2=4,rank 10, spectrum {0,4})"
+  },
+  {
+   "id": "K1472-R13",
+   "item": "K1472",
+   "line": "L145",
+   "quote": "| M(5) 反転平面 | 26 | 130 | 6 | yes | 26 | 0 | {0,6} | 1, 1 |",
+   "assertion": "row",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_misc/result.json (26,130,6,r=30,λ2=6,rank 26)"
+  },
+  {
+   "id": "K1472-R14",
+   "item": "K1472",
+   "line": "L146",
+   "quote": "| doily GQ(2,2) | 15 | 15 | 3 | no | 10 | **5** | {0,1,2,3} | 1, 6, 6, 1 |",
+   "assertion": "row",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own enumeration 1,6,6,1; own rank 10; brute force agrees"
+  },
+  {
+   "id": "K1472-R15",
+   "item": "K1472",
+   "line": "L147",
+   "quote": "| W(3,3) | 40 | 40 | 4 | no | 25 | **15** | {0,2,4} | 1, 432, 1 |",
+   "assertion": "row",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own enumeration 1,0,432,0,1; own rank 25; GF(2)-kernel method 432"
+  },
+  {
+   "id": "K1472-R16",
+   "item": "K1472",
+   "line": "L148",
+   "quote": "| 3x3 rook | 9 | 6 | 3 | no | 5 | **4** | {0,1,2,3} | 1, 6, 6, 1 |",
+   "assertion": "row",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own board: rank 5, λ {1:18, 0:18} (not a 2-design), CIS {0,1,2,3} 1,6,6,1"
+  },
+  {
+   "id": "K1472-R17",
+   "item": "K1472",
+   "line": "L149",
+   "quote": "| 2x2x2 cube（12 面相平面） | 8 | 12 | 4 | no | 7 | **1** | {0,2,4} | 1, 2, 1 |",
+   "assertion": "row",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own board: rank 7, λ {3:16, 2:12}, CIS 1,0,2,0,1"
+  },
+  {
+   "id": "K1472-R18",
+   "item": "K1472",
+   "line": "L150",
+   "quote": "| W(3,4) | 85 | 85 | 5 | no | 51 | **34** | {0,1,2,3,4,5} | 1, 120, 28,800, 28,800, 120, 1 |",
+   "assertion": "row",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_w34 (counts, complete DFS); own rank 51 / corank 34; own m=0/1/4/5 = 1/120/120/1"
+  },
+  {
+   "id": "K1472-R19",
+   "item": "K1472",
+   "line": "L151",
+   "quote": "| W(3,7)（部分） | 400 | 400 | 8 | no | 225 | **175** | ⊇ {0,4,8} | m=4 を構成 |",
+   "assertion": "row",
+   "verdict": "MISMATCH",
+   "severity": "major",
+   "evidence": "rank/corank/build part MATCH (independent_w37; own 225/175) but CIS cell is stale: m=2 and m=6 are published (BLT 2009 Thm 5.1/Cor 5.2; LIT spectrum_W3q.q7.even_family [2,6]; K1473 L90)"
+  },
+  {
+   "id": "K1472-24",
+   "item": "K1472",
+   "line": "L153",
+   "quote": "CIS が自明な 13 盤はすべて 2-設計。非自明な 5 盤（doily・W(3,3)・3x3 rook・cube・W(3,7)）はすべて 2-設計でない。",
+   "assertion": "trivial/nontrivial split",
+   "verdict": "MISMATCH",
+   "severity": "major",
+   "evidence": "own table parse: 13 trivial yes, 6 nontrivial (W(3,4) missing from the list); 13+5=18 != 19"
+  },
+  {
+   "id": "K1472-25",
+   "item": "K1472",
+   "line": "L155",
+   "quote": "立方体盤（面と対角面の 12 枚）の t=2 はちょうど 2 個で、立方体に内接する 2 個の正四面体",
+   "assertion": "cube t=2 count",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own enumeration count 2"
+  },
+  {
+   "id": "K1472-26",
+   "item": "K1472",
+   "line": "L156",
+   "quote": "AG(3,2) の 14 枚（アフィン平面）に増やすと rank が 7 から 8 に上がり、この 2 個が消えて CIS = {0,4}",
+   "assertion": "cube -> AG(3,2)",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own: cube rank 7, AG(3,2) rank 8, t=2 count 0, CIS {0,4}"
+  },
+  {
+   "id": "K1472-27",
+   "item": "K1472",
+   "line": "L157",
+   "quote": "W(3,3) は t=1 と t=3 が落ちる",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own counts t=1:0, t=3:0"
+  },
+  {
+   "id": "K1472-28",
+   "item": "K1472",
+   "line": "L160-165",
+   "quote": "q の偶奇で CIS の形が決まる … W(3,4) では個数まで完全に決まった（1, 120, 28,800, 28,800, 120, 1、m ↔ 5−m 対称）",
+   "assertion": "parity law + W(3,4) counts",
+   "verdict": "MISMATCH",
+   "severity": "major",
+   "evidence": "counts MATCH (independent_w34) but the parity law is an unhedged generalisation: for q=7 m=3,5 are open (independent_lit/lit.json spectrum_W3q.q7.open=[3,5]; BLT Q9.1/Q9.3(a)); verified only for q=2,3,4,5"
+  },
+  {
+   "id": "K1472-29",
+   "item": "K1472",
+   "line": "L169-170",
+   "quote": "A A^T = A_coll + (q+1)I なので",
+   "assertion": "rank identity",
+   "verdict": "MISMATCH",
+   "severity": "low",
+   "evidence": "THEORY.md proves A^T A = A_coll + (q+1)I; A A^T = A_line + (q+1)I, equal only through a duality (THEORY.md L263-266)"
+  },
+  {
+   "id": "K1472-30",
+   "item": "K1472",
+   "line": "L173-174",
+   "quote": "余階数(A) = 共線グラフの固有値 −(q+1) の重複度",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "THEORY.md §3; own spectra"
+  },
+  {
+   "id": "K1472-31",
+   "item": "K1472",
+   "line": "L176-177",
+   "quote": "が成り立ち、閉じた形は ／ が成り立ち、閉じた形は `rank(A) = 1 + q(q+1)²/2`、`余階数 = q(q²+1)/2`。",
+   "assertion": "duplicated fragment + closed forms",
+   "verdict": "MISMATCH",
+   "severity": "major",
+   "evidence": "closed forms MATCH for q=2,3,4,5,7 (own check) but the line starts with a duplicated dangling fragment 'が成り立ち、閉じた形は' (text corruption)"
+  },
+  {
+   "id": "K1472-32",
+   "item": "K1472",
+   "line": "L178-179",
+   "quote": "doily（srg(15,6,1,3)、固有値 6, 1⁹, (−3)⁵）で 5、W(3,3)（srg(40,12,2,4)、固有値 12, 2²⁴, (−4)¹⁵）で 15",
+   "assertion": "spectra and coranks",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own spectra: 6,1,-3 mult 1,9,5; 12,2,-4 mult 1,24,15"
+  },
+  {
+   "id": "K1472-33",
+   "item": "K1472",
+   "line": "L180",
+   "quote": "W(3,3) の 15 次元核が 432 個のヘミシステムを運んでいる",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own corank 15; 432 hemisystems"
+  },
+  {
+   "id": "K1472-34",
+   "item": "K1472",
+   "line": "L185",
+   "quote": "本項は 19 盤の計算で確定させた",
+   "assertion": "19 boards",
+   "verdict": "MISMATCH",
+   "severity": "major",
+   "evidence": "same as K1472-11: 20 boards are reported"
+  },
+  {
+   "id": "K1472-35",
+   "item": "K1472",
+   "line": "L186",
+   "quote": "W(3,5) は CIS = {0,2,3,4,6}（t=1,5 が空）。偶数 m は Bamberg–Law–Penttila 2009 定理 5.1、m=3 は CCE-M 2008 の hemisystem による。",
+   "assertion": "W(3,5) spectrum + attribution",
+   "verdict": "MISMATCH",
+   "severity": "major",
+   "evidence": "spectrum MATCH (independent_cisfacts {0,2,3,4,6}; lit.json q5); attribution incomplete: Thm 5.1 gives m=2 only and Cor 5.2 is not cited, yet '偶数 m' is attributed to Thm 5.1 (lit.json C5/C6)"
+  },
+  {
+   "id": "K1472-36",
+   "item": "K1472",
+   "line": "L187",
+   "quote": "W(3,7) は m=4（200 点）を構成済みで CIS ⊇ {0,4,8}。m=2,3,5,6 は未決。",
+   "assertion": "W(3,7) status",
+   "verdict": "MISMATCH",
+   "severity": "major",
+   "evidence": "m=2 and m=6 are resolved (BLT 2009 Thm 5.1 + Cor 5.2; lit.json q7.even_family=[2,6]; K1473 L90 'すべての偶数 m が存在する') so CIS ⊇ {0,2,4,6,8} and only m=3,5 are open"
+  },
+  {
+   "id": "K1472-37",
+   "item": "K1472",
+   "line": "L188-189",
+   "quote": "175 次元の (−8) 固有空間 … ペナルティ `Σ_L (Σ z_p + 8−2m)²` の最小化（m=4 では最大カット相当）",
+   "assertion": "W(3,7) method",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_w37 spectrum -8 mult 175; penalty equals 4·sum(|L∩S|-m)^2 (constant factor only)"
+  },
+  {
+   "id": "K1472-38",
+   "item": "K1472",
+   "line": "L191",
+   "quote": "2-設計の障害定理は λ < r を仮定する（自明な設計では λ = r で CIS は {0,k} のまま）",
+   "assertion": "side condition",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "λ = r forces k = v (complete board), CIS = {0,v}"
+  },
+  {
+   "id": "K1473-01",
+   "item": "K1473",
+   "line": "L3",
+   "quote": "W(3,5) に 2-ovoid（52 点、全 156 直線とちょうど 2 点で交わる）を構成 — CIS(W(3,5)) = {0,2,3,4,6}",
+   "assertion": "title",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own verification of the stored set; independent_cisfacts"
+  },
+  {
+   "id": "K1473-02",
+   "item": "K1473",
+   "line": "L17",
+   "quote": "W(3,3) の m=2（一意な m-ovoid）",
+   "assertion": "uniqueness wording",
+   "verdict": "MISMATCH",
+   "severity": "low",
+   "evidence": "W(3,3) has 432 labelled 2-ovoids in one PSp(4,3)-orbit (K1471 L47 '432 個 = 216 相補対 = 1 類'; K1472 L147) — '一意' holds only up to equivalence"
+  },
+  {
+   "id": "K1473-03",
+   "item": "K1473",
+   "line": "L20",
+   "quote": "GQ の天井補題（|S| <= s(q^2+1)、等号は全直線がちょうど s 点）",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "K1470; s(q^2+1) = s·b/r"
+  },
+  {
+   "id": "K1473-04",
+   "item": "K1473",
+   "line": "L24",
+   "quote": "Bamberg–Law–Penttila 2009 定理 5.1・系 5.2（奇 q の 2-ovoid）と CCE-M 2008 の整理",
+   "assertion": "BLP attribution",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "lit.json C5 (Thm 5.1), C6 (Cor 5.2)"
+  },
+  {
+   "id": "K1473-05",
+   "item": "K1473",
+   "line": "L27",
+   "quote": "直線交差ヒストグラム {2:156}",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own verification of w35_ovoid.json"
+  },
+  {
+   "id": "K1473-06",
+   "item": "K1473",
+   "line": "L30",
+   "quote": "7 が 52 面、12 が 104 面）と内部共線次数 6・誘導グラフ 52 頂点 156 辺",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own plane histogram {7:52, 12:104}; collinear partner histogram {6:52}"
+  },
+  {
+   "id": "K1473-07",
+   "item": "K1473",
+   "line": "L36",
+   "quote": "W(3,5) の rank 91・余階数 65 = 固有値 −6 の重複度、t=1 が空、t=2,3,4 に解あり",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_gq; own rank 91 / corank 65"
+  },
+  {
+   "id": "K1473-08",
+   "item": "K1473",
+   "line": "L39",
+   "quote": "78 点の 3-ovoid（各直線ちょうど 3 点）を MILP で構成した独立実装",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "w33-hemisystem-20261201/independent_q5/result.json (size 78, line check {3:156})"
+  },
+  {
+   "id": "K1473-09",
+   "item": "K1473",
+   "line": "L40",
+   "quote": "156 点、156 直線、各直線 6 点 … m=2（52 点）と m=4（104 点）",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own board"
+  },
+  {
+   "id": "K1473-10",
+   "item": "K1473",
+   "line": "L41",
+   "quote": "t=1 は 1,253 ノードで 0 解 … t=2 は 375,389 ノードで解を 1 個",
+   "assertion": "process numbers",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "w35-2ovoid-20261201/independent_audit/dfs_replication.json (1,253 / 375,389 / 1 solution, 117.3 s); independent_gq t=1 exact 0; note: K1473 itself stores no log of these runs"
+  },
+  {
+   "id": "K1473-11",
+   "item": "K1473",
+   "line": "L49",
+   "quote": "を構成した（`output/w35_ovoid.json`）",
+   "assertion": "relative path",
+   "verdict": "MISMATCH",
+   "severity": "low",
+   "evidence": "w35-2ovoid-20261201/output/ contains only w35_2ovoid_characterisation.json; the file lives in cis-constant-intersection-20261201/output/w35_ovoid.json (artifact list is correct)"
+  },
+  {
+   "id": "K1473-12",
+   "item": "K1473",
+   "line": "L51",
+   "quote": "`52 = 2·(5²+1)`（天井 `m(q²+1)` の `m=2`）",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "arithmetic; own size 52"
+  },
+  {
+   "id": "K1473-13",
+   "item": "K1473",
+   "line": "L52",
+   "quote": "`{2: 156}`（全直線がちょうど 2 点）",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own histogram {2:156}"
+  },
+  {
+   "id": "K1473-14",
+   "item": "K1473",
+   "line": "L53",
+   "quote": "補集合はサイズ 104 で各直線とちょうど 4 点",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own complement {4:156}, size 104"
+  },
+  {
+   "id": "K1473-15",
+   "item": "K1473",
+   "line": "L54",
+   "quote": "単位伝播つき DFS、375,389 ノード、約 114 秒",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "dfs_replication.json 375,389 nodes / 117.28 s (≈114 s); the exact original timing is not stored"
+  },
+  {
+   "id": "K1473-16",
+   "item": "K1473",
+   "line": "L56",
+   "quote": "t = 1（サイズ 26 の ovoid）は 1,253 ノードで 0 解",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "dfs_replication.json; independent_cisfacts m=1 exhaustive 0"
+  },
+  {
+   "id": "K1473-17",
+   "item": "K1473",
+   "line": "L60",
+   "quote": "CIS(W(3,5)) = {0, 2, 3, 4, 6}",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_cisfacts (MILP + exhaustive for m=1,5); lit.json q5"
+  },
+  {
+   "id": "K1473-18",
+   "item": "K1473",
+   "line": "L63",
+   "quote": "`t=5` は `t=1` の補集合なので空",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "complement symmetry; independent_cisfacts m=5 infeasible"
+  },
+  {
+   "id": "K1473-19",
+   "item": "K1473",
+   "line": "L67-69",
+   "quote": "156 平面 … 52 平面が 7 点、104 平面が 12 点 … 52·31 = 1,612 = 52·7 + 104·12",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own: 156 planes of 31 points, histogram {7:52, 12:104}, sum 1,612"
+  },
+  {
+   "id": "K1473-20",
+   "item": "K1473",
+   "line": "L70",
+   "quote": "平面 H の根基は 1 点 r で、|S ∩ H| = 7 ⟺ r ∈ S",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own plane_histogram_by_radical {radical_in_S: {7:52}, radical_not_in_S: {12:104}}"
+  },
+  {
+   "id": "K1473-21",
+   "item": "K1473",
+   "line": "L72",
+   "quote": "1 + (q+1)(m−1) = 1 + 6·1 = 7、p ∉ S のとき m(q+1) = 12",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "arithmetic + own measurement"
+  },
+  {
+   "id": "K1473-22",
+   "item": "K1473",
+   "line": "L73",
+   "quote": "q=3 の hemisystem（m=2）では同じ式が {5, 8} を与え、実測と一致する",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own W(3,3) hemisystem plane histogram {5:20, 8:20}, sum 260 = 20·13"
+  },
+  {
+   "id": "K1473-23",
+   "item": "K1473",
+   "line": "L75-77",
+   "quote": "各点は S 内にちょうど 6 個の共線相手 … 52 頂点 156 辺・6 正則・三角形なし … 156 本の直線と 156 本の辺の全単射",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own induced graph: degrees {6:52}, 156 edges, 0 triangles, line->edge bijection"
+  },
+  {
+   "id": "K1473-24",
+   "item": "K1473",
+   "line": "L78",
+   "quote": "グラフは内周 4・4 閉路 138 個・連結・二部でなく、強正則でもない（非辺の共通隣接数は 0/1/2 が 528/504/138）",
+   "assertion": "4-cycle count",
+   "verdict": "MISMATCH",
+   "severity": "major",
+   "evidence": "138 = pairs with two common neighbours = 2 × the standard 4-cycle count 69; K1473 itself uses 69 at L179/L181/L184 and independent_count/result.json documents the two conventions"
+  },
+  {
+   "id": "K1473-25",
+   "item": "K1473",
+   "line": "L80-82",
+   "quote": "PSp(4,5)（位数 4,680,000）で位数 4 … 軌道サイズ 1,170,000 … Sp(4,5)（位数 9,360,000）では位数 8 … クラス B の固定群は 12、軌道サイズ 780,000",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_verify/result.json; independent_struct/result.json; independent_orbits"
+  },
+  {
+   "id": "K1473-26",
+   "item": "K1473",
+   "line": "L87",
+   "quote": "この 52 点集合は新発見ではない。",
+   "assertion": "novelty hedge",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "hedge present; lit.json answers.d_novelty_verdict"
+  },
+  {
+   "id": "K1473-27",
+   "item": "K1473",
+   "line": "L89",
+   "quote": "q 偶数: 1 <= m <= q のすべてが存在（Cossidente–Culbert–Ebert–Marino 2008。m = q+1 は全体集合で自明）",
+   "assertion": "CCEM attribution",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "lit.json C3 (explicitly restricted to q even, 1<=m<=q)"
+  },
+  {
+   "id": "K1473-28",
+   "item": "K1473",
+   "line": "L90-95",
+   "quote": "q 奇数: m = 2 が存在し、したがってすべての偶数 m が存在する（…定理 5.1・系 5.2）… q = 5 では 156 点が 3 個の互いに素な 52 点 2-ovoid に分割される",
+   "assertion": "BLP attribution + q=5 partition",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "lit.json C5/C6; independent_partition/examples.json (AAB, BBB partitions verified by own board rebuild)"
+  },
+  {
+   "id": "K1473-29",
+   "item": "K1473",
+   "line": "L92",
+   "quote": "その極性となull極性の積による像 `O^{ρσ}`",
+   "assertion": "text corruption",
+   "verdict": "MISMATCH",
+   "severity": "low",
+   "evidence": "'なull極性' is a corrupted token (cf. lit.json C5 'a null polarity')"
+  },
+  {
+   "id": "K1473-30",
+   "item": "K1473",
+   "line": "L96-97",
+   "quote": "奇数 m のうち (q+1)/2 以外は、m = 1 と m = q … を除いて未解決（…問い 9.3(a)）",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "lit.json C11/C13/C14"
+  },
+  {
+   "id": "K1473-31",
+   "item": "K1473",
+   "line": "L100-101",
+   "quote": "平面交差が 2 値で {7,12}、各点の内部共線次数 6、誘導グラフ 52 頂点 156 辺・三角形なし",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own verification"
+  },
+  {
+   "id": "K1473-32",
+   "item": "K1473",
+   "line": "L102",
+   "quote": "系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」は次段の確認課題とする",
+   "assertion": "stale statement",
+   "verdict": "MISMATCH",
+   "severity": "major",
+   "evidence": "contradicted by L133-135 of the same file, which now exhibit the S1/S2/S3 partition (independent_partition/examples.json)"
+  },
+  {
+   "id": "K1473-33",
+   "item": "K1473",
+   "line": "L108-110",
+   "quote": "集合的固定群の位数は 8（射影で 4）… |Sp(4,5)| = 5^4·(5^2−1)·(5^4−1) = 9,360,000、射影で 4,680,000",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_struct stage_e; independent_orbits"
+  },
+  {
+   "id": "K1473-34",
+   "item": "K1473",
+   "line": "L109",
+   "quote": "軌道サイズは `25,920/8` ではなく 1,170,000",
+   "assertion": "stale number",
+   "verdict": "MISMATCH",
+   "severity": "low",
+   "evidence": "25,920 = |PSp(4,3)| (K1471 L47) and appears in no w35 artifact; the naive check would be 9,360,000/8 = 1,170,000"
+  },
+  {
+   "id": "K1473-35",
+   "item": "K1473",
+   "line": "L111-114",
+   "quote": "2,420 通りの完成 … 1 個は保存した 2-ovoid の軌道に入り、4 個は入らない … 固定群の位数は 12（軌道サイズ 780,000）… 少なくとも 2 個の Sp(4,5) 軌道",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_struct/result.json (completions 2420, same/other orbit, 12 & 780,000)"
+  },
+  {
+   "id": "K1473-36",
+   "item": "K1473",
+   "line": "L115-116",
+   "quote": "共通隣接数の分布が {0:684, 1:504, 2:138} 対 {0:720, 1:432, 2:174}",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own induced-graph histogram for the stored set; independent_struct new2"
+  },
+  {
+   "id": "K1473-37",
+   "item": "K1473",
+   "line": "L121-122",
+   "quote": "26 本の互いに交わらない直線で全 156 点を覆うものが ちょうど 300 個",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_struct/stage_spread.json (census 300); w35-2ovoid-class output/w35_spreads.json"
+  },
+  {
+   "id": "K1473-38",
+   "item": "K1473",
+   "line": "L124-125",
+   "quote": "27 点・45 本の 3 点直線 … infeasible。order (4,2) も infeasible、(5,5) は feasible",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_struct stage_e (c) + stage_extra"
+  },
+  {
+   "id": "K1473-39",
+   "item": "K1473",
+   "line": "L126-128",
+   "quote": "2 次元部分空間は 806 個で、156 個が等方、650 個が非等方。非等方 2-空間は 6 点 … {0:88, 1:168, 2:138, 3:168, 4:88}",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own: 806 two-spaces, 156 isotropic, 650 non-isotropic, 6 points each, histogram identical"
+  },
+  {
+   "id": "K1473-40",
+   "item": "K1473",
+   "line": "L129",
+   "quote": "CIS(W(3,5)) = {0,2,3,4,6} は独立実装（MILP と完全 DFS）でも再確認された",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_cisfacts/result.json"
+  },
+  {
+   "id": "K1473-41",
+   "item": "K1473",
+   "line": "L133-135",
+   "quote": "S1, S2, S3 は互いに素で全 156 点を覆う（各 {2:156}）",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own rebuild: each of S1,S2,S3 a 2-ovoid, pairwise disjoint, union 156"
+  },
+  {
+   "id": "K1473-42",
+   "item": "K1473",
+   "line": "L136-138",
+   "quote": "S1, S2 = {0:684, 1:504, 2:138}、S3 = {0:780, 1:312, 2:234}",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_partition/examples.json"
+  },
+  {
+   "id": "K1473-43",
+   "item": "K1473",
+   "line": "L139-140",
+   "quote": "S1 に互いに素な 2-ovoid はちょうど 4 個、クラス B の 2-ovoid には 54 個。分割の型も (A,A,B) と (B,B,B)",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_partition/complete_count.json (4) and complete_count_from_classB.json (54); examples.json"
+  },
+  {
+   "id": "K1473-44",
+   "item": "K1473",
+   "line": "L141-145",
+   "quote": "520 個の 3 点共線 … 24,700 = 52·C(7,3) + 104·C(12,3) … 21,580 + 6·520 = 24,700",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "own: 520 collinear triples over all 806 lines; Σ C(|S∩π|,3) = 24,700; non-collinear 22,100−520 = 21,580"
+  },
+  {
+   "id": "K1473-45",
+   "item": "K1473",
+   "line": "L147-153",
+   "quote": "10,880,977 ノード、98 秒 … 3 × 1,650,000 = 4,950,000 … 17,930 集合",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_count/result.json (nodes 10,880,977; total_count 1,650,000; total_2ovoids_implied 4,950,000; 17,930 = 17,930)"
+  },
+  {
+   "id": "K1473-46",
+   "item": "K1473",
+   "line": "L155",
+   "quote": "1326 対のうち共線 156 対は常に 0",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "C(52,2)=1326; 156 edges"
+  },
+  {
+   "id": "K1473-47",
+   "item": "K1473",
+   "line": "L157-163",
+   "quote": "5-class table: 130,000/390,000 … 90,000/270,000",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_count/result.json invariant_histogram (5 classes); sums 1,650,000 and 4,950,000"
+  },
+  {
+   "id": "K1473-48",
+   "item": "K1473",
+   "line": "L165-167",
+   "quote": "既知の 2 軌道のサイズ 1,170,000 と 780,000 の和にちょうど一致",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "1,170,000 + 780,000 = 1,950,000"
+  },
+  {
+   "id": "K1473-49",
+   "item": "K1473",
+   "line": "L168",
+   "quote": "文献には 2-ovoid の全数も分類も見当たらないので、この数え上げが本項の新しい寄与である",
+   "assertion": "only novelty claim (enumeration)",
+   "verdict": "MATCH",
+   "severity": "note",
+   "evidence": "hedged by the literature search; lit.json not_found includes 'classification/enumeration of the 2-ovoids of W(3,5)' and answers.d lists it as possibly novel"
+  },
+  {
+   "id": "K1473-50",
+   "item": "K1473",
+   "line": "L173-175",
+   "quote": "6 個の明示的な 2-ovoid … 9 個のシンプレクティック生成元 … |PSp(4,5)| = 4,680,000",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_orbits/result.json"
+  },
+  {
+   "id": "K1473-51",
+   "item": "K1473",
+   "line": "L177-181",
+   "quote": "| 保存 + new1 | … | 69 | 8 | 8 / 4 | 1,170,000 | ／ | new2 | … | 87 | 12 | 12 / 6 | 780,000 |",
+   "assertion": "orbit table",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_orbits/result.json (four_cycles 69; distinct_eigenvalues 38 / 34; orbit sizes) + independent_struct"
+  },
+  {
+   "id": "K1473-52",
+   "item": "K1473",
+   "line": "L183-185",
+   "quote": "同じ 4 閉路数 69 … |Aut(Γ)|（8 対 12）と隣接スペクトル（相異なる固有値 38 個 対 34 個）",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_orbits result.json distinct_eigenvalues 38 and 34, four_cycles 69"
+  },
+  {
+   "id": "K1473-53",
+   "item": "K1473",
+   "line": "L186-190",
+   "quote": "分布 {0:684, …} の全数 1,950,000 は 1,170,000 + 780,000 に … {0:720, …} の 1,170,000 も 780,000 + 390,000 に … 少なくとも 5 軌道",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "arithmetic consistent; independent_count class totals; independent_orbits"
+  },
+  {
+   "id": "K1473-54",
+   "item": "K1473",
+   "line": "L211-213",
+   "quote": "`W(3,7)` の 2-ovoid（100 点、全 400 直線ちょうど 2 点）… 128 シード中 93 成功、中央値 105,641 ステップ … 100·9 + 300·16 = 5,700 = 100·57",
+   "assertion": "",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "independent_w37_m2/result.json (size 100, 128/93, median 105,641, 5,700 = 100*57)"
+  },
+  {
+   "id": "K1473-55",
+   "item": "K1473",
+   "line": "L217-218",
+   "quote": "t = 3 の全数 … は未確定（探索は下限のみ）。／ m = 2 の全数・軌道分解は未計算。",
+   "assertion": "limits section",
+   "verdict": "MISMATCH",
+   "severity": "major",
+   "evidence": "contradicts L147-190 of the same file, which compute the exact total 4,950,000 and the orbit decomposition"
+  },
+  {
+   "id": "K1473-56",
+   "item": "K1473",
+   "line": "L219",
+   "quote": "BLP 2009 の系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」の明示的確認は未了",
+   "assertion": "limits section",
+   "verdict": "MISMATCH",
+   "severity": "major",
+   "evidence": "contradicts L133-135, which exhibit the explicit S1/S2/S3 partition"
+  },
+  {
+   "id": "K1473-57",
+   "item": "K1473",
+   "line": "L174",
+   "quote": "9 個のシンプレクティック生成元による完全な軌道 BFS",
+   "assertion": "number of group generators used",
+   "verdict": "UNVERIFIABLE",
+   "severity": "low",
+   "evidence": "independent_orbits/result.json records the resulting group order 4,680,000 and the orbits but not the generator count; independent_struct used a 10-element generating set, so '9' is unsupported by any stored artifact"
+  },
+  {
+   "id": "K1473-58",
+   "item": "K1473",
+   "line": "L192-216",
+   "quote": "N = 4,950,000 … 1 点 … N/3 = 1,650,000 … 共線対 … N/15 = 330,000 … 非共線対 … 594,000 … 130,000 と 234,000 は下界 … DPLL で 30M ノード",
+   "assertion": "point/pair incidence table",
+   "verdict": "MATCH",
+   "severity": "info",
+   "evidence": "arithmetic all consistent (52/156 = 1/3, 156/2340 = 1/15, 1170/9750 = 0.12, N = 4,950,000); the 130,000 / 234,000 lower bounds are exactly independent_count2/result.json case_collinear/case_noncollinear counts; C(156,2)=12,090 and 12,090−2,340 = 9,750 verified"
+  }
+ ],
+ "internal_consistency": {
+  "table_rows_vs_stated_19": {
+   "table_rows": 19,
+   "stated": 19,
+   "verdict": "MATCH",
+   "note": "19 parsed rows, but W(3,5) is reported at L162/L186 with no row -> 20 boards measured in total (see findings F2)"
+  },
+  "rank_plus_corank_eq_v": {
+   "rows": 19,
+   "failures": 0,
+   "verdict": "MATCH",
+   "detail": "every row satisfies rank + corank = v"
+  },
+  "trivial_nontrivial_split": {
+   "trivial_rows": 13,
+   "nontrivial_rows": 6,
+   "stated_trivial": 13,
+   "stated_nontrivial": 5,
+   "verdict": "MISMATCH",
+   "detail": "13 + 5 = 18 != 19 and W(3,4) is missing from the list"
+  },
+  "closed_forms": {
+   "formula": "rank = 1 + q(q+1)^2/2, corank = q(q^2+1)/2",
+   "checked": {
+    "2": [
+     10,
+     5,
+     15
+    ],
+    "3": [
+     25,
+     15,
+     40
+    ],
+    "4": [
+     51,
+     34,
+     85
+    ],
+    "5": [
+     91,
+     65,
+     156
+    ],
+    "7": [
+     225,
+     175,
+     400
+    ]
+   },
+   "rank_plus_corank_equals_v": true,
+   "match_table": true,
+   "verdict": "MATCH"
+  },
+  "W34_counts": {
+   "values": [
+    1,
+    120,
+    28800,
+    28800,
+    120,
+    1
+   ],
+   "verdict": "MATCH",
+   "evidence": "independent_w34 (complete DFS, fix-point cross-check, complement symmetry); own counts for m=0,1,4,5"
+  },
+  "W35_spectrum": {
+   "values": [
+    0,
+    2,
+    3,
+    4,
+    6
+   ],
+   "verdict": "MATCH",
+   "evidence": "independent_cisfacts (MILP + exhaustive m=1,5); lit.json q5"
+  },
+  "K1473_orbit_numbers": {
+   "stabiliser_Psp": 4,
+   "stabiliser_Sp": 8,
+   "orbit": 1170000,
+   "second_orbit_stabiliser": 12,
+   "second_orbit_size": 780000,
+   "group_orders": {
+    "Sp": 9360000,
+    "PSp": 4680000
+   },
+   "verdict": "MATCH",
+   "arithmetic": "9360000/8 = 1170000; 9360000/12 = 780000; 4680000/4 = 1170000"
+  },
+  "four_cycle_convention": {
+   "values": {
+    "n2_pairs": 138,
+    "standard_4_cycles": 69
+   },
+   "verdict": "MISMATCH",
+   "detail": "the same item uses 138 (L78) and 69 (L179/181/184) for the same graph"
+  },
+  "stale_sections": {
+   "verdict": "MISMATCH",
+   "detail": "K1473 L102/L217-219 still declare the 3-partition and the m=2 total as undone although L133-190 provide them"
+  }
+ },
+ "recomputations": {
+  "a_doily_and_W33": {
+   "doily": {
+    "cis_counts": {
+     "0": 1,
+     "1": 6,
+     "2": 6,
+     "3": 1
+    },
+    "bruteforce_agrees": true,
+    "rank": 10
+   },
+   "W33": {
+    "cis_counts": {
+     "0": 1,
+     "1": 0,
+     "2": 432,
+     "3": 0,
+     "4": 1
+    },
+    "cross_check": "GF(2)-kernel enumeration of all 2^15 vectors: 432, all sizes 20",
+    "rank": 25
+   }
+  },
+  "b_ranks": {
+   "W(3,4)": {
+    "v": 85,
+    "rank_mod_p": 51,
+    "corank": 34,
+    "spectral_multiplicity_of_minus_5": 34,
+    "rank_from_spectrum": 51
+   },
+   "W(3,5)": {
+    "v": 156,
+    "rank_mod_p": 91,
+    "corank": 65,
+    "multiplicity_of_minus_6": 65
+   },
+   "W(3,7)": {
+    "v": 400,
+    "rank_mod_p": 225,
+    "corank": 175,
+    "spectral_multiplicity_of_minus_8": 175,
+    "rank_from_spectrum": 225
+   },
+   "note": "two moduli (1,000,003 and 998,244,353) and the spectrum of A_coll give the same values"
+  },
+  "c_w35_stored_2ovoid": {
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "complement_size": 104,
+   "complement_line_histogram": {
+    "4": 156
+   },
+   "planes": {
+    "total": 156,
+    "points_per_plane": 31,
+    "histogram": {
+     "7": 52,
+     "12": 104
+    },
+    "by_radical": {
+     "radical_in_S": {
+      "7": 52
+     },
+     "radical_not_in_S": {
+      "12": 104
+     }
+    },
+    "sum_of_intersections": 1612,
+    "52_times_31": 1612
+   },
+   "two_spaces": {
+    "total": 806,
+    "isotropic": 156,
+    "nonisotropic": 650,
+    "nonisotropic_intersection_histogram": {
+     "0": 88,
+     "1": 168,
+     "2": 138,
+     "3": 168,
+     "4": 88
+    }
+   },
+   "collinear_triples_over_all_806_lines": 520,
+   "triple_plane_identity": {
+    "sum_planes_C_3": 24700,
+    "C(52,3) + 5*520": 24700,
+    "noncollinear_triples": 21580
+   }
+  },
+  "d_induced_graph": {
+   "vertices": 52,
+   "edges": 156,
+   "degree_histogram": {
+    "6": 52
+   },
+   "regular": true,
+   "triangles": 0,
+   "girth": 4,
+   "n2_pairs_with_two_common_neighbours": 138,
+   "standard_4_cycles": 69,
+   "common_neighbour_all_pairs": {
+    "0": 684,
+    "1": 504,
+    "2": 138
+   },
+   "common_neighbour_non_edges": {
+    "0": 528,
+    "1": 504,
+    "2": 138
+   },
+   "connected": true,
+   "bipartite": false,
+   "line_edge_bijection": {
+    "lines": 156,
+    "distinct_edges": 156,
+    "ok": true
+   }
+  },
+  "extra": {
+   "W(3,4)_m_counts_own": {
+    "0": 1,
+    "1": 120,
+    "4": 120,
+    "5": 1,
+    "2_and_3": "cited from independent_w34 (28,800 each); own enumerator needs >10 min"
+   },
+   "partition_verified": {
+    "AAB": true,
+    "BBB": true
+   },
+   "small_boards": {
+    "PG(2,2)": [
+     1,
+     0,
+     0,
+     1
+    ],
+    "PG(2,3)": [
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "AG(2,2)": [
+     1,
+     0,
+     1
+    ],
+    "AG(2,3)": [
+     1,
+     0,
+     0,
+     1
+    ],
+    "AG(3,2)": [
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "AG(4,2)": [
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "3x3 rook": [
+     1,
+     6,
+     6,
+     1
+    ],
+    "cube": [
+     1,
+     0,
+     2,
+     0,
+     1
+    ],
+    "witt_boards_2_designs": true
+   }
+  }
+ },
+ "literature": {
+  "blp_2009": {
+   "required": "Theorem 5.1 + Corollary 5.2 stated as the source for m=2 when q is odd",
+   "K1473": {
+    "status": "PASS",
+    "where": "L24, L90-95",
+    "evidence": "independent_lit/lit.json claims C5 (Thm 5.1) and C6 (Cor 5.2)"
+   },
+   "K1472": {
+    "status": "FAIL",
+    "where": "L186",
+    "quote": "偶数 m は Bamberg–Law–Penttila 2009 定理 5.1",
+    "why": "Theorem 5.1 constructs m=2 only; 'all even m' is Corollary 5.2, which K1472 never cites"
+   }
+  },
+  "ccem_2008": {
+   "required": "attribution limited to 1<=m<=q for q even",
+   "K1473": {
+    "status": "PASS",
+    "where": "L89",
+    "quote": "q 偶数: 1 <= m <= q のすべてが存在（Cossidente–Culbert–Ebert–Marino 2008。m = q+1 は全体集合で自明）"
+   },
+   "K1472": {
+    "status": "PARTIAL",
+    "where": "L186",
+    "quote": "m=3 は CCE-M 2008 の hemisystem による",
+    "why": "the even-q limitation is respected but CCEM is invoked for the odd-q hemisystem (m=3, q=5); lit.json C1/C2 support that (q+1)/2-ovoids for odd q, so the citation is substantively right yet outside the literal 1<=m<=q/q-even scope; the q=5 instance is an inference (LIT C4: CCEM full text unread)"
+   }
+  },
+  "novelty": {
+   "status": "PASS",
+   "detail": "K1473 has an explicit 'not new' section (L84-102) plus the enumeration-only claim at L168 hedged by the literature search; K1472 makes no novelty claim; no unhedged novelty claim about the 2-ovoid remains"
+  }
+ },
+ "yaml": {
+  "checker": "own checker (s20_yaml.py) + repo checker tools/knowledge/check.py filtered to the two items",
+  "K1472": {
+   "front_matter_parses": true,
+   "required_fields": true,
+   "kind_status_legal": true,
+   "topics_in_vocabulary": true,
+   "relations_ok": true,
+   "artifacts_exist": "13/13",
+   "unquoted_colon_space": 0,
+   "broken_links": 0,
+   "dangling_section_refs": 0,
+   "repo_checker_errors": 0
+  },
+  "K1473": {
+   "front_matter_parses": true,
+   "required_fields": true,
+   "kind_status_legal": true,
+   "topics_in_vocabulary": true,
+   "relations_ok": true,
+   "artifacts_exist": "6/6",
+   "unquoted_colon_space": 0,
+   "broken_links": 0,
+   "dangling_section_refs": 0,
+   "repo_checker_errors": 0,
+   "coverage_gap": "the new sections (count/orbits/partition/W(3,7) 2-ovoid) are backed by independent_count, independent_count2, independent_orbits, independent_partition, independent_w37_m2/m3 and output/w35_spreads.json, but none of these is listed in the artifacts field"
+  }
+ },
+ "findings": [
+  {
+   "id": "F1",
+   "where": "K1472 L153",
+   "severity": "major",
+   "detail": "13 + 5 = 18 != 19 rows; W(3,4) missing from the 'nontrivial 5' list"
+  },
+  {
+   "id": "F2",
+   "where": "K1472 L64/L185",
+   "severity": "major",
+   "detail": "'19 盤' but 20 boards are measured (W(3,5) has no table row)"
+  },
+  {
+   "id": "F3",
+   "where": "K1472 L65",
+   "severity": "major",
+   "detail": "nontrivial enumeration omits W(3,4)"
+  },
+  {
+   "id": "F4",
+   "where": "K1472 L186",
+   "severity": "major",
+   "detail": "BLP attribution: Thm 5.1 only, Cor 5.2 missing, 'all even m' attributed to Thm 5.1"
+  },
+  {
+   "id": "F5",
+   "where": "K1472 L187 (+L151)",
+   "severity": "major",
+   "detail": "W(3,7): 'm=2,3,5,6 は未決' is stale; m=2,6 are published, so CIS ⊇ {0,2,4,6,8}"
+  },
+  {
+   "id": "F6",
+   "where": "K1472 L160-165",
+   "severity": "major",
+   "detail": "'q の偶奇で CIS の形が決まる' is an unhedged generalisation contradicted by the open odd m for q=7"
+  },
+  {
+   "id": "F7",
+   "where": "K1472 L176-177",
+   "severity": "major",
+   "detail": "duplicated dangling fragment 'が成り立ち、閉じた形は'"
+  },
+  {
+   "id": "F8",
+   "where": "K1472 L169-170",
+   "severity": "low",
+   "detail": "A A^T = A_coll + (q+1)I; the proved identity is A^T A (duality needed for A A^T)"
+  },
+  {
+   "id": "F9",
+   "where": "K1473 L78 vs L179-184",
+   "severity": "major",
+   "detail": "4-cycle count 138 vs 69 (n2 vs standard convention) inside one item"
+  },
+  {
+   "id": "F10",
+   "where": "K1473 L102, L217-219",
+   "severity": "major",
+   "detail": "limits/stale text contradict the new body (3-partition, total 4,950,000, orbits)"
+  },
+  {
+   "id": "F11",
+   "where": "K1473 L109",
+   "severity": "low",
+   "detail": "stale '`25,920/8`' (no artifact; |PSp(4,3)|, not a W(3,5) quantity)"
+  },
+  {
+   "id": "F12",
+   "where": "K1473 L92",
+   "severity": "low",
+   "detail": "corrupted token 'なull極性'"
+  },
+  {
+   "id": "F13",
+   "where": "K1473 L17",
+   "severity": "low",
+   "detail": "'一意な m-ovoid' vs 432 labelled hemisystems (true only up to equivalence)"
+  },
+  {
+   "id": "F14",
+   "where": "K1473 L49",
+   "severity": "low",
+   "detail": "`output/w35_ovoid.json` does not resolve in K1473's own experiment directory"
+  },
+  {
+   "id": "F15",
+   "where": "K1473 artifacts",
+   "severity": "low",
+   "detail": "no artifact entry for the new counting/orbit/partition/W(3,7) evidence"
+  }
+ ],
+ "artifacts_of_this_audit": {
+  "scripts": [
+   "s09_enum.py",
+   "s10_recompute.py",
+   "s11_w33_diag.py",
+   "s13_verify_counts.py",
+   "s20_yaml.py",
+   "s21_table.py",
+   "s31_final_checks.py",
+   "s40_build_audit.py"
+  ],
+  "data": [
+   "counts.json",
+   "recompute.json",
+   "table_check.json",
+   "yaml_check.json",
+   "claim_inventory.txt",
+   "artifact_summary.txt",
+   "lit_claims.txt",
+   "repo_checker_full.txt"
+  ]
+ }
+}
