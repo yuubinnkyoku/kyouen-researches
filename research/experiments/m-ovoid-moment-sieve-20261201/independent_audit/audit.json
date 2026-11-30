@@ -34,16 +34,17 @@
    "sha256_start": "A8B99F7D675F082F37255CBAA3F051399029EF9AF086FDAB10D3165C59A89332",
    "bytes_start": 15164,
    "lines_start": 221,
-   "sha256_end": "35297DFA173E771860908C884FE93C475B3261A0E0ED117CECD37777ECA5ECDC",
-   "bytes_end": 15868,
+   "sha256_end": "ED164E3979CBBCC82D4B128F586C074600E9AFC6DD77FD9F372B4D0D305EBCF9",
+   "bytes_end": 15898,
    "lines_end": 228,
    "changed": true,
    "sha256_observed": [
     "A8B99F7D675F082F37255CBAA3F051399029EF9AF086FDAB10D3165C59A89332",
     "6F2E25DC178BD01D9CC09586A92C7E8B32CD024B0DB9866AE75F88A63984FB13",
-    "35297DFA173E771860908C884FE93C475B3261A0E0ED117CECD37777ECA5ECDC"
+    "35297DFA173E771860908C884FE93C475B3261A0E0ED117CECD37777ECA5ECDC",
+    "ED164E3979CBBCC82D4B128F586C074600E9AFC6DD77FD9F372B4D0D305EBCF9"
    ],
-   "change_note": "Changed twice during the audit. First (mtime 20:36:57Z, 15852 bytes, 228 lines): +7 lines / +688 bytes — L75-L76 (BLP 2009 §4 direction is cited; the converse is explicitly not claimed) and L172-L176 (classicality of the 52-point (7,12) set: De Finis 1986, Innamorati–Zuanni 2018, [52,4,40]_5, and an unread Bouyukliev et al. DCC 41 (2006) risk note). Second (mtime 20:44:11Z, 15868 bytes, 228 lines): +16 bytes at L83-L84, adding the clarification '（`Z/2 × Z/2`。`Sp(4,5)` では 8）'. All other text is unchanged; the stale limits at L105/L228 are present in all three snapshots.",
+   "change_note": "Changed three times during the audit. First (mtime 20:36:57Z, 15852 bytes, 228 lines): +7 lines / +688 bytes — L75-L76 (BLP 2009 §4 direction is cited; the converse is explicitly not claimed) and L172-L176 (classicality of the 52-point (7,12) set: De Finis 1986, Innamorati–Zuanni 2018, [52,4,40]_5, and an unread Bouyukliev et al. DCC 41 (2006) risk note). Second (mtime 20:44:11Z, 15868 bytes, 228 lines): the L83-L84 clarification '（`Z/2 × Z/2`。`Sp(4,5)` では 8）' and the replacement of the stale L228 3-split sentence with the K1476 total claim '3-ovoid（78 点）の全数 605,800,000 ...'. Third (mtime 20:46:44Z, 15898 bytes, 228 lines): L105 rewritten from '次段の確認課題とする' to '本項で明示的に確認済み（下の「分類」節）', fixing the last stale 3-split statement. The L225 't=3 未確定' still contradicts the new L228.",
    "sha256_observed_mid": "6F2E25DC178BD01D9CC09586A92C7E8B32CD024B0DB9866AE75F88A63984FB13"
   },
   {
@@ -66,14 +67,13 @@
  ],
  "summary": {
   "claims_checked": 184,
-  "match": 172,
-  "mismatch": 5,
-  "unverifiable": 7,
+  "match": 174,
+  "mismatch": 4,
+  "unverifiable": 6,
   "mismatches": [
    "K1472-20",
    "K1472-22",
-   "K1473-41",
-   "K1473-86",
+   "K1473-84",
    "K1474-08"
   ],
   "unverifiable_ids": [
@@ -82,32 +82,15 @@
    "K1473-18",
    "K1473-42",
    "K1473-71",
-   "K1473-76",
-   "K1473-84"
+   "K1473-76"
   ],
-  "internal_consistency": "FAIL (K1472 20-vs-19 rows and 6-vs-7 names; K1473 stale limits contradict the verified 3-partition; K1474 exact m=3 step count is 120,704 too high)",
+  "internal_consistency": "FAIL (K1472 20-vs-19 rows and 6-vs-7 names; K1473 L225 calls the t=3 total undetermined while L228 cites K1476's 605,800,000; K1474's exact m=3 step count is 120,704 too high)",
   "recomputation": "PASS for every requested value (doily/W(3,3) CIS, W(3,5) rank 91, W(3,7) rank 225, line/plane histograms, 520 collinear triples, 24,700 third moment, n2=138 vs standard 69); one artifact arithmetic check FAILs against K1474's exact step count",
-  "yaml": "PASS (0 schema errors for all three; 3 warnings for K1473 and 1 for K1474 concerning artifact coverage/notes/paths)",
+  "yaml": "PASS (0 schema errors for all three; 4 warnings for K1473 and 1 for K1474 concerning artifact coverage/notes/paths)",
   "quote_check": {
-   "verified": 154,
+   "verified": 169,
    "elided": 15,
-   "failures": [
-    "K1472-47",
-    "K1473-20",
-    "K1473-36",
-    "K1473-38",
-    "K1473-45",
-    "K1473-63",
-    "K1473-68",
-    "K1473-74",
-    "K1473-80",
-    "K1473-83",
-    "K1473-85",
-    "K1473-86",
-    "K1474-04",
-    "K1474-19",
-    "K1474-24"
-   ]
+   "failures": []
   }
  },
  "claims": [
@@ -715,12 +698,12 @@
    "loc": "L102",
    "kind": "prose",
    "cls": "MATCH",
-   "quote": "右辺は固有値 r − λ > 0 と r − λ + λv = rk > 0 を持つ正定値行列",
+   "quote": "右辺は固有値 r − λ > 0 と r − λ + λv = rk > 0 を持つ",
    "evidence": "own algebra: r(k-1)=lambda(v-1) => r-lambda+lambda v = rk",
    "note": "",
    "present_at_start": true,
    "quote_elided": false,
-   "quote_verified": false
+   "quote_verified": true
   },
   {
    "id": "K1472-48",
@@ -1050,15 +1033,15 @@
   {
    "id": "K1473-20",
    "item": "K1473",
-   "loc": "L56-L57",
+   "loc": "L57",
    "kind": "prose",
    "cls": "MATCH",
-   "quote": "`t = 3`（サイズ 78）は既に MILP で構成済み（`independent_q5`、各直線ちょうど 3 点）",
+   "quote": "既に MILP で構成済み（`independent_q5`、各直線ちょうど 3 点）",
    "evidence": "research/experiments/w33-hemisystem-20261201/independent_q5/result.json",
    "note": "size 78; line_intersection_check {3:156}",
    "present_at_start": true,
    "quote_elided": false,
-   "quote_verified": false
+   "quote_verified": true
   },
   {
    "id": "K1473-21",
@@ -1258,15 +1241,15 @@
   {
    "id": "K1473-36",
    "item": "K1473",
-   "loc": "L84",
+   "loc": "L112",
    "kind": "prose",
    "cls": "MATCH",
-   "quote": "`|Sp(4,5)| = 5^4·(5^2−1)·(5^4−1) = 9,360,000`、射影で 4,680,000",
+   "quote": "`|Sp(4,5)| = 5^4·(5^2−1)·(5^4−1) = 9,360,000`",
    "evidence": "own arithmetic: 625*24*624 = 9,360,000; /2 = 4,680,000",
-   "note": "",
+   "note": "projective order 4,680,000 is the companion value",
    "present_at_start": true,
    "quote_elided": false,
-   "quote_verified": false
+   "quote_verified": true
   },
   {
    "id": "K1473-37",
@@ -1287,12 +1270,12 @@
    "loc": "L92",
    "kind": "prose",
    "cls": "MATCH",
-   "quote": "`q` 偶数: `1 <= m <= q` のすべてが存在（Cossidente–Culbert–Ebert–Marino 2008）",
+   "quote": "`q` 偶数: `1 <= m <= q` のすべてが存在",
    "evidence": "research/experiments/w35-2ovoid-20261201/independent_lit/LIT.md (CCEM 2008); independent_w34 (q=4: m=1..4 all exist)",
-   "note": "",
+   "note": "the parenthetical cites Cossidente–Culbert–Ebert–Marino 2008",
    "present_at_start": true,
    "quote_elided": false,
-   "quote_verified": false
+   "quote_verified": true
   },
   {
    "id": "K1473-39",
@@ -1325,10 +1308,10 @@
    "item": "K1473",
    "loc": "L105",
    "kind": "prose",
-   "cls": "MISMATCH",
-   "quote": "系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」は次段の確認課題とする。",
+   "cls": "MATCH",
+   "quote": "系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」は本項で明示的に確認済み（下の「分類」節）。",
    "evidence": "independent_partition/result.json and L136-L138 of the same item",
-   "note": "the body L136-L138 explicitly exhibits S1, S2, S3: 'S1, S2, S3 は互いに素で全 156 点を覆う' (verified: pairwise intersections 0, union 156, each line histogram {2:156}). The sentence is stale; it was already present at the start snapshot (old L102).",
+   "note": "Fixed during the audit: at the start snapshot this line read '次段の確認課題とする' (old L102) and was MISMATCH M3; the third edit (ED164E) replaced it with the confirmed statement. The body L136-L138 exhibits S1, S2, S3 and independent_partition verifies the partition.",
    "present_at_start": true,
    "quote_elided": false,
    "quote_verified": true
@@ -1378,12 +1361,12 @@
    "loc": "L115-L117",
    "kind": "prose",
    "cls": "MATCH",
-   "quote": "1 個は保存した 2-ovoid の軌道に入り、4 個は入らない。非等価な例の固定群の位数は 12（軌道サイズ 780,000）。したがって 2-ovoid は少なくとも 2 個の `Sp(4,5)` 軌道を持つ。",
+   "quote": "したがって **2-ovoid は少なくとも 2 個の `Sp(4,5)` 軌道を持つ**。",
    "evidence": "independent_struct indices_in_same_orbit=[1], other=[0,2,3,4]; stabiliser 12; independent_orbits confirms three orbits",
-   "note": "",
+   "note": "the claim's 1 same / 4 different and fixed-group 12 are stated on L115-L116",
    "present_at_start": true,
    "quote_elided": false,
-   "quote_verified": false
+   "quote_verified": true
   },
   {
    "id": "K1473-46",
@@ -1612,12 +1595,12 @@
    "loc": "L155-L156",
    "kind": "prose",
    "cls": "MATCH",
-   "quote": "独立な Python 実装が 200 スライスで同一の 17,930 集合を再現",
+   "quote": "独立な Python 実装が 200 スライスで",
    "evidence": "independent_count python_crosscheck: n_starts=200, c_solutions=17930, python_solutions=17930, solution_sets_equal=True",
-   "note": "",
+   "note": "the same 17,930-set reproduction is stated on L156",
    "present_at_start": true,
    "quote_elided": false,
-   "quote_verified": false
+   "quote_verified": true
   },
   {
    "id": "K1473-64",
@@ -1677,12 +1660,12 @@
    "loc": "L172",
    "kind": "prose",
    "cls": "MATCH",
-   "quote": "De Finis 1986 が Singer ovoid 2 個の和として構成",
+   "quote": "De Finis 1986 が Singer ovoid 2 個の",
    "evidence": "research/experiments/m-ovoid-moment-sieve-20261201/independent_lit/LIT.md §2.1 and lit.json claim A4 (secondary via Innamorati–Zuanni 2018 §3; De Finis primary unread)",
-   "note": "confirmed as reported by IZ2018; primary source not read",
+   "note": "the sentence continues '和として構成' on L173; confirmed as reported by IZ2018, primary source not read",
    "present_at_start": false,
    "quote_elided": false,
-   "quote_verified": false
+   "quote_verified": true
   },
   {
    "id": "K1473-69",
@@ -1752,15 +1735,15 @@
   {
    "id": "K1473-74",
    "item": "K1473",
-   "loc": "L194-L196",
+   "loc": "L196",
    "kind": "prose",
    "cls": "MATCH",
-   "quote": "分布 `{0:684, …}` の全数 1,950,000 は `1,170,000 + 780,000` にちょうど分解する。分布 `{0:720, …}` の 1,170,000 も `780,000 + 390,000` に分かれる。",
+   "quote": "分布 `{0:720, …}` の 1,170,000 も `780,000 + 390,000` に分かれる。",
    "evidence": "independent_count class totals + independent_orbits orbit sizes",
-   "note": "arithmetic 1,950,000=1,170,000+780,000; 1,170,000=780,000+390,000",
+   "note": "the preceding sentence gives 1,950,000 = 1,170,000 + 780,000 for the {0:684,...} class; both decompositions are arithmetic",
    "present_at_start": true,
    "quote_elided": false,
-   "quote_verified": false
+   "quote_verified": true
   },
   {
    "id": "K1473-75",
@@ -1830,15 +1813,15 @@
   {
    "id": "K1473-80",
    "item": "K1473",
-   "loc": "L212-L213",
+   "loc": "L212",
    "kind": "prose",
    "cls": "MATCH",
-   "quote": "既知の 2 軌道（1,170,000 と 780,000）だけを数えた `130,000` と `234,000` は**下界**",
+   "quote": "既知の 2 軌道（1,170,000 と 780,000）だけを数えた `130,000` と `234,000` は",
    "evidence": "independent_count2 case_collinear=130,000, case_noncollinear=234,000; count_is_exact_for_known_orbits=True",
-   "note": "",
+   "note": "L213 adds 下界 (lower bound); the exact counts within the two known orbits are 130,000 / 234,000",
    "present_at_start": true,
    "quote_elided": false,
-   "quote_verified": false
+   "quote_verified": true
   },
   {
    "id": "K1473-81",
@@ -1869,25 +1852,25 @@
   {
    "id": "K1473-83",
    "item": "K1473",
-   "loc": "L220-L221",
+   "loc": "L220",
    "kind": "prose",
    "cls": "MATCH",
-   "quote": "平面交差は `p ∈ S` で 9、`p ∉ S` で 16（`100·9 + 300·16 = 5,700 = 100·57`）",
+   "quote": "平面交差は `p ∈ S` で 9、`p ∉ S` で 16",
    "evidence": "independent_w37_m2 hyperplane_identity_m2: sum 5700, n_planes 100/300",
-   "note": "9=1+8*1, 16=2*8; 57=1+8*7",
+   "note": "L220-L221 give the sum 100*9+300*16 = 5,700 = 100*57; 9=1+8*1, 16=2*8, 57=1+8*7",
    "present_at_start": true,
    "quote_elided": false,
-   "quote_verified": false
+   "quote_verified": true
   },
   {
    "id": "K1473-84",
    "item": "K1473",
    "loc": "L225",
    "kind": "prose",
-   "cls": "UNVERIFIABLE",
-   "quote": "`t = 3` の全数（何個の 3-ovoid があるか）は未確定（探索は下限のみ）",
-   "evidence": "no count artifact; the item openly states the open status",
-   "note": "open status, not a false claim; listed as unverifiable because no total is known",
+   "cls": "MISMATCH",
+   "quote": "`t = 3` の全数（何個の 3-ovoid があるか）は未確定（探索は下限のみ）。",
+   "evidence": "L228 of the same item; research/knowledge/items/K1476-w35-complete-movoid-census.md; research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json",
+   "note": "The second mid-audit edit replaced the old L228 (stale 3-split) with a new sentence saying K1476 determined the total 605,800,000, so L225's '未確定' now directly contradicts L228. At the start snapshot L225 was consistent with the then-L221; the contradiction is new.",
    "present_at_start": true,
    "quote_elided": false,
    "quote_verified": true
@@ -1898,25 +1881,25 @@
    "loc": "L226-L227",
    "kind": "prose",
    "cls": "MATCH",
-   "quote": "`m = 2` の全数は 4,950,000 と確定したが、**軌道分解は未完成**（少なくとも 5 軌道、既知の 3 軌道で 2,730,000）",
+   "quote": "`m = 2` の全数は 4,950,000 と確定したが、**軌道分解は未完成**",
    "evidence": "independent_count 4,950,000; independent_orbits 3 orbits; arithmetic 1,170,000+780,000+780,000",
-   "note": "",
+   "note": "L227 adds '（少なくとも 5 軌道、既知の 3 軌道で 2,730,000）'",
    "present_at_start": true,
    "quote_elided": false,
-   "quote_verified": false
+   "quote_verified": true
   },
   {
    "id": "K1473-86",
    "item": "K1473",
    "loc": "L228",
    "kind": "prose",
-   "cls": "MISMATCH",
-   "quote": "BLP 2009 の系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」の明示的確認は未了。",
-   "evidence": "independent_partition/result.json and L136-L138 of the same item",
-   "note": "direct contradiction with the body, which explicitly exhibits S1/S2/S3. This is the limits-section twin of K1473-41; it was already present at the start snapshot (old L221).",
+   "cls": "MATCH",
+   "quote": "3-ovoid（78 点）の全数 605,800,000 とその軌道分解は未計算（K1476 で全数のみ確定）。",
+   "evidence": "research/knowledge/items/K1476-w35-complete-movoid-census.md; research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json (total_through_p 302,900,000, implied_total 605,800,000, complete true, 128.36 s)",
+   "note": "this sentence replaced the stale 3-split limit (old L221) in the second mid-audit edit. The old sentence was MISMATCH M4 at the start snapshot; the replacement is supported by K1476, but the edit left L225 stale (K1473-84). The orbit decomposition is indeed not in K1476 (only the total).",
    "present_at_start": true,
    "quote_elided": false,
-   "quote_verified": false
+   "quote_verified": true
   },
   {
    "id": "K1474-01",
@@ -1963,12 +1946,12 @@
    "loc": "L47-L48",
    "kind": "prose",
    "cls": "MATCH",
-   "quote": "`q = 7` では既知の `m` は偶数（0,2,4,6,8）と `m=1,7` の非存在だけで、**`m=3,5` だけが未解決**",
+   "quote": "`q = 7` では既知の `m` は偶数（0,2,4,6,8）と `m=1,7` の非存在だけで、",
    "evidence": "independent_lit; K1472 L186 (same status); BLP Thm 5.1/Cor 5.2",
-   "note": "",
+   "note": "L48 adds '**`m=3,5` だけが未解決**（`q+1 = 8` の補集合対）'",
    "present_at_start": true,
    "quote_elided": false,
-   "quote_verified": false
+   "quote_verified": true
   },
   {
    "id": "K1474-05",
@@ -2158,12 +2141,12 @@
    "loc": "L78",
    "kind": "prose",
    "cls": "MATCH",
-   "quote": "共線グラフ `A`（srg(400,56,6,8)）",
+   "quote": "srg(400,56,6,8)",
    "evidence": "independent_w37/result.json collinearity_graph SRG(400,56,6,8); own recompute",
-   "note": "",
+   "note": "the same line states the eigenvalues",
    "present_at_start": true,
    "quote_elided": false,
-   "quote_verified": false
+   "quote_verified": true
   },
   {
    "id": "K1474-20",
@@ -2223,12 +2206,12 @@
    "loc": "L87-L88",
    "kind": "prose",
    "cls": "MATCH",
-   "quote": "平面交差は 2 値 `{17, 24}`（17 が 150 面、24 が 250 面）",
+   "quote": "平面交差は 2 値 `{17, 24}`（17 が 150 面、24 が 250 面、",
    "evidence": "independent_w37_m3/result.json hypothetical_plane_histogram {17:150,24:250}",
-   "note": "conditional on a hypothetical 3-ovoid; formula 1+(q+1)(m-1)=17, m(q+1)=24",
+   "note": "L88 gives 150*17+250*24 = 8,550 = 150*57; conditional on a hypothetical 3-ovoid; formula 1+(q+1)(m-1)=17, m(q+1)=24",
    "present_at_start": true,
    "quote_elided": false,
-   "quote_verified": false
+   "quote_verified": true
   },
   {
    "id": "K1474-25",
@@ -2554,8 +2537,13 @@
    },
    {
     "check": "K1473 limits vs body (3-partition)",
+    "verdict": "PASS (resolved)",
+    "detail": "L105 now says the partition is confirmed in this item (third edit, ED164E). This check was FAIL at the start snapshot (old L102) and is recorded as R1."
+   },
+   {
+    "check": "K1473 t=3 total (L225 vs L228/K1476)",
     "verdict": "FAIL",
-    "detail": "L105 and L228 call the 3-partition a future/unfinished task, while L136-L138 exhibit S1/S2/S3 explicitly (independent_partition verifies disjointness, cover and line histograms)."
+    "detail": "L225 says 't = 3 の全数 ... は未確定'; L228 (added in the second mid-audit edit) says the total is 605,800,000, determined by K1476 (independent_w35_m3: 302,900,000 through a point, complete). Only the orbit decomposition is uncomputed."
    },
    {
     "check": "K1474 seed/step arithmetic",
@@ -2758,7 +2746,8 @@
    "warnings": [
     "Artifact note for cis_ranks.py says it builds the W(3,5) board and the exact-t DFS, but the committed script builds only doily, W(3,3) and 3x3 rook (no W(3,5)); the 1,253 / 375,389 node counts appear only in w35-2ovoid-20261201/README.md.",
     "Artifact list does not cover the central new evidence (independent_count, independent_orbits, independent_partition, independent_w37_m2) nor the new literature source (m-ovoid-moment-sieve-20261201/independent_lit). The paths exist, but they are not declared as artifacts.",
-    "Inline `output/w35_ovoid.json` (L49) and `output/w35_2ovoid_characterisation.json` (L68) are relative paths that do not resolve from the knowledge-item location; the artifact entries use the correct repo-relative paths."
+    "Inline `output/w35_ovoid.json` (L49) and `output/w35_2ovoid_characterisation.json` (L68) are relative paths that do not resolve from the knowledge-item location; the artifact entries use the correct repo-relative paths.",
+    "Body L228 cites K1476 (W(3,5) complete m-ovoid census) but K1476 is not in the relations list and its artifact (research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json) is not in the artifacts list."
    ]
   },
   "K1474": {
@@ -2799,20 +2788,12 @@
    "id": "M3",
    "item": "K1473",
    "severity": "major",
-   "loc": "L105",
-   "quote": "系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」は次段の確認課題とする。",
-   "detail": "Contradicted by L136-L138, which exhibit S1/S2/S3; independent_partition verifies the partition."
+   "loc": "L225",
+   "quote": "`t = 3` の全数（何個の 3-ovoid があるか）は未確定（探索は下限のみ）。",
+   "detail": "Contradicted by L228, added in the second mid-audit edit: '3-ovoid（78 点）の全数 605,800,000 ... （K1476 で全数のみ確定）'. K1476 and independent_w35_m3/result.json give the exact total 302,900,000 through a point -> 605,800,000. The edit fixed the old stale 3-split at L228 but left L225 stale; only the orbit decomposition remains uncomputed."
   },
   {
    "id": "M4",
-   "item": "K1473",
-   "severity": "major",
-   "loc": "L228",
-   "quote": "BLP 2009 の系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」の明示的確認は未了。",
-   "detail": "Same stale statement as M3 in the limits section; the body already confirms it."
-  },
-  {
-   "id": "M5",
    "item": "K1474",
    "severity": "major",
    "loc": "L64",
@@ -2852,14 +2833,6 @@
    "detail": "Explicitly unread speculation; cannot be verified without the paper."
   },
   {
-   "id": "U5",
-   "item": "K1473",
-   "severity": "minor",
-   "loc": "L225",
-   "quote": "`t = 3` の全数（何個の 3-ovoid があるか）は未確定",
-   "detail": "Open status, not a false claim; no total count exists."
-  },
-  {
    "id": "S1",
    "item": "K1472",
    "severity": "low",
@@ -2882,6 +2855,24 @@
    "loc": "L107 (and artifact list)",
    "quote": "985M ステップの失敗",
    "detail": "after the mid-audit W(3,9) section added 768,000,000 steps, the limits still quote only the W(3,7) 985M total (the item's total evidence is ~1.75B steps). The W(3,9) result.json/SUMMARY.md are also not in the artifact list."
+  }
+ ],
+ "resolved_during_audit": [
+  {
+   "id": "R1",
+   "item": "K1473",
+   "loc": "L105 (start snapshot old L102)",
+   "was": "系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」は次段の確認課題とする。",
+   "now": "系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」は本項で明示的に確認済み（下の「分類」節）。",
+   "note": "Fixed in the third edit (ED164E, 05:46 JST). It was a MISMATCH finding (then labelled M3) in the start and mid snapshots; the body L136-L138 already exhibited the partition."
+  },
+  {
+   "id": "R2",
+   "item": "K1473",
+   "loc": "L228 (start snapshot old L221)",
+   "was": "BLP 2009 の系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」の明示的確認は未了。",
+   "now": "3-ovoid（78 点）の全数 605,800,000 とその軌道分解は未計算（K1476 で全数のみ確定）。",
+   "note": "Replaced in the second edit (35297D, 05:44 JST) by the K1476 total claim. The replacement is supported by K1476, but the edit left L225 stale (now M3)."
   }
  ]
 }

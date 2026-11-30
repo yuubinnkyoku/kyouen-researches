@@ -37,7 +37,8 @@ OBSERVED = {
     "K1472": ["560F5BC795F8F9F31646DEECC5814F5C5C338C6CED1B2C6F8F73DC6F5D813055"],
     "K1473": ["A8B99F7D675F082F37255CBAA3F051399029EF9AF086FDAB10D3165C59A89332",
               "6F2E25DC178BD01D9CC09586A92C7E8B32CD024B0DB9866AE75F88A63984FB13",
-              "35297DFA173E771860908C884FE93C475B3261A0E0ED117CECD37777ECA5ECDC"],
+              "35297DFA173E771860908C884FE93C475B3261A0E0ED117CECD37777ECA5ECDC",
+              "ED164E3979CBBCC82D4B128F586C074600E9AFC6DD77FD9F372B4D0D305EBCF9"],
     "K1474": ["C9A07E78C432FFD37FB099DD40F826896333EB19F0244851FB0785E0CC1EE37E",
               "19B61ECA7166CD8602518575C578CD5BEECAF8D1FADA513F73395995D11C93AC"],
 }
@@ -242,7 +243,7 @@ add("K1472-46", "L99", "prose", "MATCH",
     "independent_theory/THEORY.md",
     "for a 2-design this is the standard (r-lambda)I + lambda J")
 add("K1472-47", "L102", "prose", "MATCH",
-    "右辺は固有値 r − λ > 0 と r − λ + λv = rk > 0 を持つ正定値行列",
+    "右辺は固有値 r − λ > 0 と r − λ + λv = rk > 0 を持つ",
     "own algebra: r(k-1)=lambda(v-1) => r-lambda+lambda v = rk",
     "")
 add("K1472-48", "L104-L106", "prose", "MATCH",
@@ -356,8 +357,8 @@ add("K1473-19", "L41 / L56", "prose", "MATCH",
     "0 解（W(3,5) に ovoid は無い）",
     "independent_gq per_t t=1 n_solutions_01=0; independent_cisfacts m=1 exhaustive 0",
     "")
-add("K1473-20", "L56-L57", "prose", "MATCH",
-    "`t = 3`（サイズ 78）は既に MILP で構成済み（`independent_q5`、各直線ちょうど 3 点）",
+add("K1473-20", "L57", "prose", "MATCH",
+    "既に MILP で構成済み（`independent_q5`、各直線ちょうど 3 点）",
     "research/experiments/w33-hemisystem-20261201/independent_q5/result.json",
     "size 78; line_intersection_check {3:156}")
 add("K1473-21", "L60 / L132", "prose", "MATCH",
@@ -428,19 +429,19 @@ add("K1473-35", "L83-L84", "prose", "MATCH",
     "independent_verify orbit_size 1,170,000; stabiliser 4 in PSp, 8 in Sp; "
     "independent_struct stabiliser_orders",
     "the 'Sp(4,5) では 8' clarification was added mid-audit; the values were already correct")
-add("K1473-36", "L84", "prose", "MATCH",
-    "`|Sp(4,5)| = 5^4·(5^2−1)·(5^4−1) = 9,360,000`、射影で 4,680,000",
+add("K1473-36", "L112", "prose", "MATCH",
+    "`|Sp(4,5)| = 5^4·(5^2−1)·(5^4−1) = 9,360,000`",
     "own arithmetic: 625*24*624 = 9,360,000; /2 = 4,680,000",
-    "")
+    "projective order 4,680,000 is the companion value")
 add("K1473-37", "L85", "prose", "MATCH",
     "クラス B の固定群は 12、軌道サイズ 780,000。",
     "independent_struct stabiliser_orders new_2ovoid_other_orbit=12; orbit 780,000",
     "9,360,000/12 = 780,000")
 add("K1473-38", "L92", "prose", "MATCH",
-    "`q` 偶数: `1 <= m <= q` のすべてが存在（Cossidente–Culbert–Ebert–Marino 2008）",
+    "`q` 偶数: `1 <= m <= q` のすべてが存在",
     "research/experiments/w35-2ovoid-20261201/independent_lit/LIT.md (CCEM 2008); "
     "independent_w34 (q=4: m=1..4 all exist)",
-    "")
+    "the parenthetical cites Cossidente–Culbert–Ebert–Marino 2008")
 add("K1473-39", "L93-L98", "prose", "MATCH",
     "`q` 奇数: `m = 2` が存在し、したがってすべての偶数 `m` が存在する... 系 5.2 ... "
     "`q = 5` では 156 点が 3 個の互いに素な 52 点 2-ovoid に分割される。",
@@ -450,12 +451,12 @@ add("K1473-40", "L99-L100", "prose", "MATCH",
     "奇数 `m` のうち `(q+1)/2` 以外は、`m = 1` と `m = q` ... を除いて未解決（... 問い 9.3(a)）",
     "independent_lit/LIT.md (Question 9.3(a), Question 9.1)",
     "")
-add("K1473-41", "L105", "prose", "MISMATCH",
-    "系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」は次段の確認課題とする。",
+add("K1473-41", "L105", "prose", "MATCH",
+    "系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」は本項で明示的に確認済み（下の「分類」節）。",
     "independent_partition/result.json and L136-L138 of the same item",
-    "the body L136-L138 explicitly exhibits S1, S2, S3: 'S1, S2, S3 は互いに素で全 156 点を覆う' "
-    "(verified: pairwise intersections 0, union 156, each line histogram {2:156}). The sentence "
-    "is stale; it was already present at the start snapshot (old L102).")
+    "Fixed during the audit: at the start snapshot this line read '次段の確認課題とする' (old L102) "
+    "and was MISMATCH M3; the third edit (ED164E) replaced it with the confirmed statement. "
+    "The body L136-L138 exhibits S1, S2, S3 and independent_partition verifies the partition.")
 add("K1473-42", "L112", "prose", "UNVERIFIABLE",
     "軌道サイズは `25,920/8` ではなく **1,170,000**",
     "no artifact contains 25,920/8; 25,920 = |PSp(4,3)|, a W(3,3) group order "
@@ -472,11 +473,10 @@ add("K1473-44", "L114", "prose", "MATCH",
     "independent_struct new_sets_captured=5",
     "")
 add("K1473-45", "L115-L117", "prose", "MATCH",
-    "1 個は保存した 2-ovoid の軌道に入り、4 個は入らない。非等価な例の固定群の位数は 12"
-    "（軌道サイズ 780,000）。したがって 2-ovoid は少なくとも 2 個の `Sp(4,5)` 軌道を持つ。",
+    "したがって **2-ovoid は少なくとも 2 個の `Sp(4,5)` 軌道を持つ**。",
     "independent_struct indices_in_same_orbit=[1], other=[0,2,3,4]; stabiliser 12; "
     "independent_orbits confirms three orbits",
-    "")
+    "the claim's 1 same / 4 different and fixed-group 12 are stated on L115-L116")
 add("K1473-46", "L119", "prose", "MATCH",
     "`{0:684, 1:504, 2:138}`（保存したもの）対 `{0:720, 1:432, 2:174}`（別軌道）",
     "independent_struct invariants_compared; independent_orbits",
@@ -551,10 +551,10 @@ add("K1473-62", "L153", "prose", "MATCH",
     "second fixed point p=1 also 1,650,000",
     "")
 add("K1473-63", "L155-L156", "prose", "MATCH",
-    "独立な Python 実装が 200 スライスで同一の 17,930 集合を再現",
+    "独立な Python 実装が 200 スライスで",
     "independent_count python_crosscheck: n_starts=200, c_solutions=17930, "
     "python_solutions=17930, solution_sets_equal=True",
-    "")
+    "the same 17,930-set reproduction is stated on L156")
 add("K1473-64", "L156", "prose", "MATCH",
     "`p=1` からの再実行も同じ 1,650,000 を与えた",
     "independent_count second_fixed_point_confirmation: fixed_point=1, total_count=1,650,000",
@@ -577,10 +577,11 @@ add("K1473-67", "L171", "prose", "MATCH",
     "absence claim bounded by the reachable literature; the item itself records the "
     "Bouyukliev risk at L175-L176")
 add("K1473-68", "L172", "prose", "MATCH",
-    "De Finis 1986 が Singer ovoid 2 個の和として構成",
+    "De Finis 1986 が Singer ovoid 2 個の",
     "research/experiments/m-ovoid-moment-sieve-20261201/independent_lit/LIT.md §2.1 and "
     "lit.json claim A4 (secondary via Innamorati–Zuanni 2018 §3; De Finis primary unread)",
-    "confirmed as reported by IZ2018; primary source not read", False)
+    "the sentence continues '和として構成' on L173; confirmed as reported by IZ2018, primary "
+    "source not read", False)
 add("K1473-69", "L173", "prose", "MATCH",
     "Innamorati–Zuanni 2018 の admissible triple (7,12,52)",
     "research/experiments/m-ovoid-moment-sieve-20261201/independent_lit/lit.json claim A3 "
@@ -607,11 +608,11 @@ add("K1473-73", "L191-L193", "prose", "MATCH",
     "分離には `|Aut(Γ)|`（8 対 12）と隣接スペクトル（相異なる固有値 38 個 対 34 個）が要る。",
     "independent_orbits: stored distinct_eigenvalues 38, new3 34; Aut 8 vs 12",
     "")
-add("K1473-74", "L194-L196", "prose", "MATCH",
-    "分布 `{0:684, …}` の全数 1,950,000 は `1,170,000 + 780,000` にちょうど分解する。"
+add("K1473-74", "L196", "prose", "MATCH",
     "分布 `{0:720, …}` の 1,170,000 も `780,000 + 390,000` に分かれる。",
     "independent_count class totals + independent_orbits orbit sizes",
-    "arithmetic 1,950,000=1,170,000+780,000; 1,170,000=780,000+390,000")
+    "the preceding sentence gives 1,950,000 = 1,170,000 + 780,000 for the {0:684,...} class; "
+    "both decompositions are arithmetic")
 add("K1473-75", "L197", "prose", "MATCH",
     "`W(3,5)` の 2-ovoid は少なくとも 5 軌道",
     "independent_count class totals (residual 1,830,000 after the four listed sizes) + "
@@ -635,11 +636,12 @@ add("K1473-79", "L208 / L211", "prose", "MATCH",
     "`594,000`（非共線）",
     "arithmetic identity N*1170/9750 = 594,000 (derived, not enumerated)",
     "")
-add("K1473-80", "L212-L213", "prose", "MATCH",
-    "既知の 2 軌道（1,170,000 と 780,000）だけを数えた `130,000` と `234,000` は**下界**",
+add("K1473-80", "L212", "prose", "MATCH",
+    "既知の 2 軌道（1,170,000 と 780,000）だけを数えた `130,000` と `234,000` は",
     "independent_count2 case_collinear=130,000, case_noncollinear=234,000; "
     "count_is_exact_for_known_orbits=True",
-    "")
+    "L213 adds 下界 (lower bound); the exact counts within the two known orbits are 130,000 / "
+    "234,000")
 add("K1473-81", "L214", "prose", "MATCH",
     "DPLL で 30M ノード/ケースの上限に達した",
     "independent_count2 dpll_status: node_cap_tested_per_case=30,000,000; "
@@ -650,10 +652,10 @@ add("K1473-82", "L219-L220", "prose", "MATCH",
     "research/experiments/w35-2ovoid-class-20261201/independent_w37_m2/result.json: size 100, "
     "seeds_tried 128, seeds_solved 93, median_steps_to_solve 105641",
     "")
-add("K1473-83", "L220-L221", "prose", "MATCH",
-    "平面交差は `p ∈ S` で 9、`p ∉ S` で 16（`100·9 + 300·16 = 5,700 = 100·57`）",
+add("K1473-83", "L220", "prose", "MATCH",
+    "平面交差は `p ∈ S` で 9、`p ∉ S` で 16",
     "independent_w37_m2 hyperplane_identity_m2: sum 5700, n_planes 100/300",
-    "9=1+8*1, 16=2*8; 57=1+8*7")
+    "L220-L221 give the sum 100*9+300*16 = 5,700 = 100*57; 9=1+8*1, 16=2*8, 57=1+8*7")
 add("K1473-84", "L225", "prose", "MISMATCH",
     "`t = 3` の全数（何個の 3-ovoid があるか）は未確定（探索は下限のみ）。",
     "L228 of the same item; research/knowledge/items/K1476-w35-complete-movoid-census.md; "
@@ -662,10 +664,9 @@ add("K1473-84", "L225", "prose", "MISMATCH",
     "K1476 determined the total 605,800,000, so L225's '未確定' now directly contradicts L228. "
     "At the start snapshot L225 was consistent with the then-L221; the contradiction is new.")
 add("K1473-85", "L226-L227", "prose", "MATCH",
-    "`m = 2` の全数は 4,950,000 と確定したが、**軌道分解は未完成**（少なくとも 5 軌道、"
-    "既知の 3 軌道で 2,730,000）",
+    "`m = 2` の全数は 4,950,000 と確定したが、**軌道分解は未完成**",
     "independent_count 4,950,000; independent_orbits 3 orbits; arithmetic 1,170,000+780,000+780,000",
-    "")
+    "L227 adds '（少なくとも 5 軌道、既知の 3 軌道で 2,730,000）'")
 add("K1473-86", "L228", "prose", "MATCH",
     "3-ovoid（78 点）の全数 605,800,000 とその軌道分解は未計算（K1476 で全数のみ確定）。",
     "research/knowledge/items/K1476-w35-complete-movoid-census.md; "
@@ -694,9 +695,9 @@ add("K1474-03", "L42-L45", "prose", "MATCH",
     "conjecture); m-ovoid lit.json BLP2009 notes",
     "")
 add("K1474-04", "L47-L48", "prose", "MATCH",
-    "`q = 7` では既知の `m` は偶数（0,2,4,6,8）と `m=1,7` の非存在だけで、**`m=3,5` だけが未解決**",
+    "`q = 7` では既知の `m` は偶数（0,2,4,6,8）と `m=1,7` の非存在だけで、",
     "independent_lit; K1472 L186 (same status); BLP Thm 5.1/Cor 5.2",
-    "")
+    "L48 adds '**`m=3,5` だけが未解決**（`q+1 = 8` の補集合対）'")
 add("K1474-05", "L52-L53", "prose", "MATCH",
     "`z = 2x − 1 ∈ {±1}^{400}` ... `Σ_{p∈L} z_p = 2m − 8`",
     "independent_w37_m3/result.json method; own derivation",
@@ -762,9 +763,9 @@ add("K1474-18", "L74", "prose", "MATCH",
     "independent_w37_m3/result.json min_two_flip_delta_F=52",
     "")
 add("K1474-19", "L78", "prose", "MATCH",
-    "共線グラフ `A`（srg(400,56,6,8)）",
+    "srg(400,56,6,8)",
     "independent_w37/result.json collinearity_graph SRG(400,56,6,8); own recompute",
-    "")
+    "the same line states the eigenvalues")
 add("K1474-20", "L78", "prose", "MATCH",
     "固有値 `56¹, 6²²⁴, (−8)¹⁷⁵`",
     "independent_w37/result.json spectrum; own recompute multiplicities 1,224,175",
@@ -784,9 +785,10 @@ add("K1474-23", "L86", "prose", "MATCH",
     "(16/25)(1)^2 + 56*(14/25) = 0.64+31.36 = 32",
     "")
 add("K1474-24", "L87-L88", "prose", "MATCH",
-    "平面交差は 2 値 `{17, 24}`（17 が 150 面、24 が 250 面）",
+    "平面交差は 2 値 `{17, 24}`（17 が 150 面、24 が 250 面、",
     "independent_w37_m3/result.json hypothetical_plane_histogram {17:150,24:250}",
-    "conditional on a hypothetical 3-ovoid; formula 1+(q+1)(m-1)=17, m(q+1)=24")
+    "L88 gives 150*17+250*24 = 8,550 = 150*57; conditional on a hypothetical 3-ovoid; "
+    "formula 1+(q+1)(m-1)=17, m(q+1)=24")
 add("K1474-25", "L88", "prose", "MATCH",
     "`150·17 + 250·24 = 8,550 = 150·57`",
     "own arithmetic: 2550+6000=8550; 150*57=8550",
@@ -941,14 +943,16 @@ for s in snapshots:
     s["sha256_observed"] = OBSERVED[s["item"]]
     if s["item"] == "K1473":
         s["change_note"] = (
-            "Changed twice during the audit. First (mtime 20:36:57Z, 15852 bytes, 228 lines): "
+            "Changed three times during the audit. First (mtime 20:36:57Z, 15852 bytes, 228 lines): "
             "+7 lines / +688 bytes — L75-L76 (BLP 2009 §4 direction is cited; the converse is "
             "explicitly not claimed) and L172-L176 (classicality of the 52-point (7,12) set: "
             "De Finis 1986, Innamorati–Zuanni 2018, [52,4,40]_5, and an unread Bouyukliev et al. "
-            "DCC 41 (2006) risk note). Second (mtime 20:44:11Z, 15868 bytes, 228 lines): +16 "
-            "bytes at L83-L84, adding the clarification '（`Z/2 × Z/2`。`Sp(4,5)` では 8）'. All "
-            "other text is unchanged; the stale limits at L105/L228 are present in all three "
-            "snapshots."
+            "DCC 41 (2006) risk note). Second (mtime 20:44:11Z, 15868 bytes, 228 lines): the "
+            "L83-L84 clarification '（`Z/2 × Z/2`。`Sp(4,5)` では 8）' and the replacement of the "
+            "stale L228 3-split sentence with the K1476 total claim '3-ovoid（78 点）の全数 "
+            "605,800,000 ...'. Third (mtime 20:46:44Z, 15898 bytes, 228 lines): L105 rewritten "
+            "from '次段の確認課題とする' to '本項で明示的に確認済み（下の「分類」節）', fixing the "
+            "last stale 3-split statement. The L225 't=3 未確定' still contradicts the new L228."
         )
         s["sha256_observed_mid"] = OBSERVED["K1473"][1]
     elif s["item"] == "K1474":
@@ -1002,10 +1006,14 @@ consistency = [
     dict(check="K1473 4-cycle convention", verdict="PASS",
          detail="n2=138 and standard subgraph count 69 are explicitly distinguished at L81-L82; "
                 "the orbit table uses 69."),
-    dict(check="K1473 limits vs body (3-partition)", verdict="FAIL",
-         detail="L105 and L228 call the 3-partition a future/unfinished task, while L136-L138 "
-                "exhibit S1/S2/S3 explicitly (independent_partition verifies disjointness, "
-                "cover and line histograms)."),
+    dict(check="K1473 limits vs body (3-partition)", verdict="PASS (resolved)",
+         detail="L105 now says the partition is confirmed in this item (third edit, ED164E). "
+                "This check was FAIL at the start snapshot (old L102) and is recorded as R1."),
+    dict(check="K1473 t=3 total (L225 vs L228/K1476)", verdict="FAIL",
+         detail="L225 says 't = 3 の全数 ... は未確定'; L228 (added in the second mid-audit "
+                "edit) says the total is 605,800,000, determined by K1476 "
+                "(independent_w35_m3: 302,900,000 through a point, complete). Only the orbit "
+                "decomposition is uncomputed."),
     dict(check="K1474 seed/step arithmetic", verdict="FAIL",
          detail="272 m=3 seeds: phase1 506,991,808 + phase2 344,012,800 = 851,004,608; the body "
                 "says 851,125,312. With m5=134,120,704 the artifact total is 985,125,312; the "
@@ -1125,6 +1133,10 @@ yaml_report = {
             "Inline `output/w35_ovoid.json` (L49) and `output/w35_2ovoid_characterisation.json` "
             "(L68) are relative paths that do not resolve from the knowledge-item location; the "
             "artifact entries use the correct repo-relative paths.",
+            "Body L228 cites K1476 (W(3,5) complete m-ovoid census) but K1476 is not in the "
+            "relations list and its artifact "
+            "(research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json) "
+            "is not in the artifacts list.",
         ]),
     "K1474": dict(
         parse="ok", required="ok", kind_status="computation/computed legal",
@@ -1151,18 +1163,14 @@ findings = [
          quote="非自明な 6 盤（doily・W(3,3)・W(3,4)・W(3,5)・3x3 rook・cube・W(3,7)）はすべて 2-設計でない。",
          detail="The parenthetical enumerates 7 names; '6 盤' matches the table's 6 nontrivial "
                 "rows only if W(3,5) is removed."),
-    dict(id="M3", item="K1473", severity="major", loc="L105",
-         quote="系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」は次段の確認課題とする。",
-         detail="Contradicted by L136-L138, which exhibit S1/S2/S3; independent_partition "
-                "verifies the partition."),
-    dict(id="M4", item="K1473", severity="major", loc="L225",
+    dict(id="M3", item="K1473", severity="major", loc="L225",
          quote="`t = 3` の全数（何個の 3-ovoid があるか）は未確定（探索は下限のみ）。",
          detail="Contradicted by L228, added in the second mid-audit edit: '3-ovoid（78 点）の"
                 "全数 605,800,000 ... （K1476 で全数のみ確定）'. K1476 and "
                 "independent_w35_m3/result.json give the exact total 302,900,000 through a "
                 "point -> 605,800,000. The edit fixed the old stale 3-split at L228 but left "
                 "L225 stale; only the orbit decomposition remains uncomputed."),
-    dict(id="M5", item="K1474", severity="major", loc="L64",
+    dict(id="M4", item="K1474", severity="major", loc="L64",
          quote="**272 シード・851,125,312 ステップ、すべて `F = 32` で停止。`F = 0` は 0 回。**",
          detail="The two m=3 campaigns sum to 851,004,608 steps; 851,125,312 is 120,704 too high "
                 "and does not add up with the 985,125,312 total and the 134,120,704 m=5 count."),
@@ -1182,9 +1190,6 @@ findings = [
          quote="Bouyukliev–Fack–Willems–Winne, DCC 41 (2006) の GF(5) 表が `[52,4,40]_5` の"
                "同値類を数えている可能性（未読）",
          detail="Explicitly unread speculation; cannot be verified without the paper."),
-    dict(id="U5", item="K1473", severity="minor", loc="L225",
-         quote="`t = 3` の全数（何個の 3-ovoid があるか）は未確定",
-         detail="Open status, not a false claim; no total count exists."),
     dict(id="S1", item="K1472", severity="low", loc="L65",
          quote="2-設計でない doily（余階数 5）・W(3,3)（15）・3x3 rook（4）・2x2x2 cube（1）が非自明で",
          detail="Incomplete enumeration: W(3,4) (corank 34) is a nontrivial table row but is not "
@@ -1198,6 +1203,21 @@ findings = [
          detail="after the mid-audit W(3,9) section added 768,000,000 steps, the limits still "
                 "quote only the W(3,7) 985M total (the item's total evidence is ~1.75B steps). "
                 "The W(3,9) result.json/SUMMARY.md are also not in the artifact list."),
+]
+
+resolved = [
+    dict(id="R1", item="K1473", loc="L105 (start snapshot old L102)",
+         was="系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」は次段の確認課題とする。",
+         now="系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」は本項で明示的に確認済み"
+             "（下の「分類」節）。",
+         note="Fixed in the third edit (ED164E, 05:46 JST). It was a MISMATCH finding (then "
+              "labelled M3) in the start and mid snapshots; the body L136-L138 already "
+              "exhibited the partition."),
+    dict(id="R2", item="K1473", loc="L228 (start snapshot old L221)",
+         was="BLP 2009 の系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」の明示的確認は未了。",
+         now="3-ovoid（78 点）の全数 605,800,000 とその軌道分解は未計算（K1476 で全数のみ確定）。",
+         note="Replaced in the second edit (35297D, 05:44 JST) by the K1476 total claim. The "
+              "replacement is supported by K1476, but the edit left L225 stale (now M3)."),
 ]
 
 audit = dict(
@@ -1224,17 +1244,17 @@ audit = dict(
         match=counts["match"],
         mismatch=counts["mismatch"],
         unverifiable=counts["unverifiable"],
-        mismatches=["K1472-20", "K1472-22", "K1473-41", "K1473-86", "K1474-08"],
+        mismatches=["K1472-20", "K1472-22", "K1473-84", "K1474-08"],
         unverifiable_ids=["K1473-16", "K1473-17", "K1473-18", "K1473-42", "K1473-71",
-                          "K1473-76", "K1473-84"],
-        internal_consistency="FAIL (K1472 20-vs-19 rows and 6-vs-7 names; K1473 stale "
-                             "limits contradict the verified 3-partition; K1474 exact m=3 "
-                             "step count is 120,704 too high)",
+                          "K1473-76"],
+        internal_consistency="FAIL (K1472 20-vs-19 rows and 6-vs-7 names; K1473 L225 calls the "
+                             "t=3 total undetermined while L228 cites K1476's 605,800,000; "
+                             "K1474's exact m=3 step count is 120,704 too high)",
         recomputation="PASS for every requested value (doily/W(3,3) CIS, W(3,5) rank 91, "
                       "W(3,7) rank 225, line/plane histograms, 520 collinear triples, "
                       "24,700 third moment, n2=138 vs standard 69); one artifact arithmetic "
                       "check FAILs against K1474's exact step count",
-        yaml="PASS (0 schema errors for all three; 3 warnings for K1473 and 1 for K1474 "
+        yaml="PASS (0 schema errors for all three; 4 warnings for K1473 and 1 for K1474 "
              "concerning artifact coverage/notes/paths)",
         quote_check=dict(
             verified=sum(1 for c in C if c.get("quote_verified") is True),
@@ -1247,6 +1267,7 @@ audit = dict(
     recomputations=recomputations,
     yaml=yaml_report,
     findings=findings,
+    resolved_during_audit=resolved,
 )
 
 (HERE / "audit.json").write_text(
@@ -1287,22 +1308,25 @@ for s in snapshots:
     if len(s["sha256_observed"]) > 1:
         lines.append(f"- {s['item']}: " + " → ".join(f"`{h}`" for h in s["sha256_observed"]))
 lines.append("")
-lines.append("K1472 was unchanged throughout. K1473 changed twice (05:36 and 05:44 JST) and "
-             "K1474 changed once (05:44 JST); all verdicts below refer to the final hashes. New "
-             "passages are marked `present_at_start: false` in `audit.json` (K1473-26/27/68–72, "
-             "K1474-34–45); the five MISMATCH findings were present at the start snapshot as well.")
+lines.append("K1472 was unchanged throughout. K1473 changed three times (05:36, 05:44 and "
+             "05:46 JST) and K1474 changed once (05:44 JST); all verdicts below refer to the "
+             "final hashes. New passages are marked `present_at_start: false` in `audit.json` "
+             "(K1473-26/27/68–72, K1474-34–45). Three of the four current MISMATCH claims were "
+             "present at the start; K1473-84 became a mismatch mid-audit when the L228 replacement "
+             "left L225 stale. The two stale 3-split statements (old L102/L221) were fixed during "
+             "the audit and are recorded as R1/R2.")
 lines.append("")
 lines.append("## 2. Verdict summary")
 lines.append("")
 lines.append(f"- claims checked: **{counts['claims_checked']}** "
              f"(MATCH {counts['match']}, MISMATCH {counts['mismatch']}, "
              f"UNVERIFIABLE {counts['unverifiable']})")
-lines.append("- mismatches: **5** (K1472-20, K1472-22, K1473-41, K1473-86, K1474-08)")
-lines.append("- unverifiable: **7** (K1473-16, -17, -18, -42, -71, -76, -84)")
+lines.append("- mismatches: **4** (K1472-20, K1472-22, K1473-84, K1474-08)")
+lines.append("- unverifiable: **6** (K1473-16, -17, -18, -42, -71, -76)")
 lines.append("- internal consistency: **FAIL**")
 lines.append("- independent recomputation: **PASS** for every requested value; one artifact "
              "arithmetic check FAILs against K1474's exact step count")
-lines.append("- YAML: **PASS** (0 schema errors; 3 warnings for K1473, 1 for K1474)")
+lines.append("- YAML: **PASS** (0 schema errors; 4 warnings for K1473, 1 for K1474)")
 lines.append("")
 lines.append("## 3. Mismatches (exact quotes)")
 lines.append("")
@@ -1314,6 +1338,13 @@ for f in findings:
         lines.append("")
         lines.append(f["detail"])
         lines.append("")
+lines.append("### Resolved during the audit")
+lines.append("")
+for r in resolved:
+    lines.append(f"- **{r['id']} {r['item']} {r['loc']}** — was: > {r['was']}  ")
+    lines.append(f"  now: > {r['now']}  ")
+    lines.append(f"  {r['note']}")
+lines.append("")
 lines.append("## 4. Unverifiable claims")
 lines.append("")
 lines.append("| id | item | loc | quote | why |")
@@ -1322,6 +1353,9 @@ for f in findings:
     if f["id"].startswith("U"):
         lines.append(f"| {f['id']} | {f['item']} | {f['loc']} | {md_escape(f['quote'])} | "
                      f"{md_escape(f['detail'])} |")
+lines.append("")
+lines.append("U1 groups three related claims (K1473-16/17/18: the two node counts and the "
+             "wall-clock time); the summary counts unverifiable claims by claim ID (6).")
 lines.append("")
 lines.append("## 5. Internal consistency")
 lines.append("")
@@ -1336,10 +1370,10 @@ lines.append("")
 lines.append("**FAIL.** The table/closed-form/class/orbit arithmetic is internally sound, but "
              "three independent consistency defects remain: (i) K1472 claims 20 measured boards "
              "while its table has 19 rows, and its '6 盤' sentence enumerates 7 names; (ii) "
-             "K1473's limits section twice calls the 3-partition unfinished although the body "
-             "exhibits it; (iii) K1474's exact m=3 step count (851,125,312) is 120,704 higher "
-             "than the artifact sum (851,004,608) and does not add up with its own 985,125,312 "
-             "total and the 134,120,704 m=5 count.")
+             "K1473's limits call the t=3 total undetermined (L225) while L228 cites K1476's "
+             "exact 605,800,000; (iii) K1474's exact m=3 step count (851,125,312) is 120,704 "
+             "higher than the artifact sum (851,004,608) and does not add up with its own "
+             "985,125,312 total and the 134,120,704 m=5 count.")
 lines.append("")
 lines.append("## 6. Independent recomputation")
 lines.append("")
@@ -1369,13 +1403,16 @@ for iid, y in yaml_report.items():
                  f"{y['relations']} | {y['artifacts']} | {y['colon_space']} | "
                  f"{y['duplicate_keys']}/{y['duplicate_lines']} | {y['markdown_links']} |")
 lines.append("")
-lines.append("`tools/knowledge/check.py` reports no error or warning for K1472/K1473/K1474 "
-             "(repository-wide: 1109 errors and 25 warnings, none mentioning these items).")
+lines.append("`tools/knowledge/check.py` (run against the 6F2E K1473 snapshot) reported no error "
+             "or warning mentioning K1472/K1473/K1474 (repository-wide: 1109 errors and 25 "
+             "warnings, none mentioning these items). The later K1473/K1474 edits were body-only "
+             "and the audit's own YAML checks pass on the final snapshots.")
 lines.append("")
-lines.append("Warnings (K1473 only):")
+lines.append("Warnings:")
 lines.append("")
-for w in yaml_report["K1473"]["warnings"]:
-    lines.append(f"- {w}")
+for iid in ("K1473", "K1474"):
+    for w in yaml_report[iid]["warnings"]:
+        lines.append(f"- **{iid}**: {w}")
 lines.append("")
 lines.append("Verdict: **PASS** — 0 schema errors for all three items; the warnings concern "
              "artifact-note accuracy/coverage, not parseability or legality.")

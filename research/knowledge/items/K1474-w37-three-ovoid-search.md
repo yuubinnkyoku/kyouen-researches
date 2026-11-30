@@ -19,6 +19,9 @@ relations:
   target: K1470
   note: GQ の天井補題（m(q²+1) 点というサイズの強制）
 artifacts:
+- path: research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json
+  role: data
+  note: W(3,9) の m=3 探索（128 シード・768M ステップ、F=0 なし、最良 F=80）と m=5/m=4 の対照
 - path: research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json
   role: data
   note: 272 シードの m=3 探索（全 F=32）、近接解 282 個の構造、スペクトル恒等式
@@ -61,7 +64,7 @@ F(z) = Σ_L ( Σ_{p∈L} z_p − (2m−8) )²
 
 ## 結果（m = 3）
 
-- **272 シード・851,125,312 ステップ、すべて `F = 32` で停止。`F = 0` は 0 回。**
+- **272 シード・851,004,608 ステップ（m=3）＋ 64 シード・134,120,704 ステップ（m=5）の計 985,125,312 ステップ、すべて `F = 32` で停止。`F = 0` は 0 回。**
 - `m = 5`（補集合、`z → −z`）でも 64 シード・134M ステップすべて `F = 32`。
 - 対照: 同じ実装で `m = 2` は 128 シード中 93 成功、`m = 4` は 8/8 成功。
   **偶数 `m` は容易に作れるのに、`m = 3` だけが到達できない。**

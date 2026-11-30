@@ -9,6 +9,9 @@ aliases:
 - constant-intersection spectrum of W(3,5)
 - m-ovoids of W(3,5) beyond the hemisystem
 relations:
+- type: related
+  target: K1476
+  note: W(3,5) の m=3 の全数 605,800,000（本項の m=2 の全数 4,950,000 と対）
 - type: depends_on
   target: K1472
   note: 定値交差スペクトル CIS の定義と 2-設計の障害定理
@@ -19,6 +22,9 @@ relations:
   target: K1470
   note: GQ の天井補題（|S| <= s(q^2+1)、等号は全直線がちょうど s 点）
 artifacts:
+- path: research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json
+  role: data
+  note: W(3,5) の 3-ovoid 全数 605,800,000（点安定群 30,000 の 228 軌道による完全数え上げ）
 - path: research/experiments/w35-2ovoid-20261201/independent_lit/LIT.md
   role: source
   note: Bamberg–Law–Penttila 2009 定理 5.1・系 5.2（奇 q の 2-ovoid）と CCE-M 2008 の整理
@@ -222,7 +228,7 @@ CIS（K1472）の言語では `m ∈ CIS` と同じ。**この 52 点集合は�
 
 ## 限界
 
-- `t = 3` の全数（何個の 3-ovoid があるか）は未確定（探索は下限のみ）。
+- `t = 3` の全数は K1476 で **605,800,000** と確定した（1 点を通る 302,900,000）。
 - `m = 2` の全数は 4,950,000 と確定したが、**軌道分解は未完成**（少なくとも 5 軌道、
   既知の 3 軌道で 2,730,000）。点・対を通る数は 1,650,000 / 330,000 / 594,000 が予言値。
 - 3-ovoid（78 点）の全数 605,800,000 とその軌道分解は未計算（K1476 で全数のみ確定）。

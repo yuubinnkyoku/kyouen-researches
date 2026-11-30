@@ -7,28 +7,28 @@ Audited 2026-12-01 (Asia/Tokyo). Scope: the three knowledge items in `research/k
 | item | SHA-256 start | bytes/lines start | SHA-256 end | bytes/lines end | changed |
 |---|---|---:|---|---:|---|
 | K1472 | `560F5BC795F8F9F31646DEECC5814F5C5C338C6CED1B2C6F8F73DC6F5D813055` | 11801 / 190 | `560F5BC795F8F9F31646DEECC5814F5C5C338C6CED1B2C6F8F73DC6F5D813055` | 11801 / 190 | no |
-| K1473 | `A8B99F7D675F082F37255CBAA3F051399029EF9AF086FDAB10D3165C59A89332` | 15164 / 221 | `35297DFA173E771860908C884FE93C475B3261A0E0ED117CECD37777ECA5ECDC` | 15868 / 228 | YES |
+| K1473 | `A8B99F7D675F082F37255CBAA3F051399029EF9AF086FDAB10D3165C59A89332` | 15164 / 221 | `ED164E3979CBBCC82D4B128F586C074600E9AFC6DD77FD9F372B4D0D305EBCF9` | 15898 / 228 | YES |
 | K1474 | `C9A07E78C432FFD37FB099DD40F826896333EB19F0244851FB0785E0CC1EE37E` | 5701 / 97 | `19B61ECA7166CD8602518575C578CD5BEECAF8D1FADA513F73395995D11C93AC` | 6681 / 112 | YES |
 
-**K1473 changed during the audit.** Changed twice during the audit. First (mtime 20:36:57Z, 15852 bytes, 228 lines): +7 lines / +688 bytes — L75-L76 (BLP 2009 §4 direction is cited; the converse is explicitly not claimed) and L172-L176 (classicality of the 52-point (7,12) set: De Finis 1986, Innamorati–Zuanni 2018, [52,4,40]_5, and an unread Bouyukliev et al. DCC 41 (2006) risk note). Second (mtime 20:44:11Z, 15868 bytes, 228 lines): +16 bytes at L83-L84, adding the clarification '（`Z/2 × Z/2`。`Sp(4,5)` では 8）'. All other text is unchanged; the stale limits at L105/L228 are present in all three snapshots.
+**K1473 changed during the audit.** Changed three times during the audit. First (mtime 20:36:57Z, 15852 bytes, 228 lines): +7 lines / +688 bytes — L75-L76 (BLP 2009 §4 direction is cited; the converse is explicitly not claimed) and L172-L176 (classicality of the 52-point (7,12) set: De Finis 1986, Innamorati–Zuanni 2018, [52,4,40]_5, and an unread Bouyukliev et al. DCC 41 (2006) risk note). Second (mtime 20:44:11Z, 15868 bytes, 228 lines): the L83-L84 clarification '（`Z/2 × Z/2`。`Sp(4,5)` では 8）' and the replacement of the stale L228 3-split sentence with the K1476 total claim '3-ovoid（78 点）の全数 605,800,000 ...'. Third (mtime 20:46:44Z, 15898 bytes, 228 lines): L105 rewritten from '次段の確認課題とする' to '本項で明示的に確認済み（下の「分類」節）', fixing the last stale 3-split statement. The L225 't=3 未確定' still contradicts the new L228.
 
 **K1474 changed during the audit.** Changed during the audit (mtime 20:44:11Z, 6681 bytes, 112 lines): +15 lines / +980 bytes, adding the whole '## W(3,9) への拡張（同じ結論）' section at L90-L103 (820 points/lines, 128 seeds x 6,000,000 = 768,000,000 tabu steps, best F=80, controls, near-miss structure) and shifting the limits section to L105-L112. The exact 851,125,312 step count at L64 is unchanged and still wrong.
 
 Observed hash chains (start → later snapshots → final):
 
-- K1473: `A8B99F7D675F082F37255CBAA3F051399029EF9AF086FDAB10D3165C59A89332` → `6F2E25DC178BD01D9CC09586A92C7E8B32CD024B0DB9866AE75F88A63984FB13` → `35297DFA173E771860908C884FE93C475B3261A0E0ED117CECD37777ECA5ECDC`
+- K1473: `A8B99F7D675F082F37255CBAA3F051399029EF9AF086FDAB10D3165C59A89332` → `6F2E25DC178BD01D9CC09586A92C7E8B32CD024B0DB9866AE75F88A63984FB13` → `35297DFA173E771860908C884FE93C475B3261A0E0ED117CECD37777ECA5ECDC` → `ED164E3979CBBCC82D4B128F586C074600E9AFC6DD77FD9F372B4D0D305EBCF9`
 - K1474: `C9A07E78C432FFD37FB099DD40F826896333EB19F0244851FB0785E0CC1EE37E` → `19B61ECA7166CD8602518575C578CD5BEECAF8D1FADA513F73395995D11C93AC`
 
-K1472 was unchanged throughout. K1473 changed twice (05:36 and 05:44 JST) and K1474 changed once (05:44 JST); all verdicts below refer to the final hashes. New passages are marked `present_at_start: false` in `audit.json` (K1473-26/27/68–72, K1474-34–45); the five MISMATCH findings were present at the start snapshot as well.
+K1472 was unchanged throughout. K1473 changed three times (05:36, 05:44 and 05:46 JST) and K1474 changed once (05:44 JST); all verdicts below refer to the final hashes. New passages are marked `present_at_start: false` in `audit.json` (K1473-26/27/68–72, K1474-34–45). Three of the four current MISMATCH claims were present at the start; K1473-84 became a mismatch mid-audit when the L228 replacement left L225 stale. The two stale 3-split statements (old L102/L221) were fixed during the audit and are recorded as R1/R2.
 
 ## 2. Verdict summary
 
-- claims checked: **184** (MATCH 172, MISMATCH 5, UNVERIFIABLE 7)
-- mismatches: **5** (K1472-20, K1472-22, K1473-41, K1473-86, K1474-08)
-- unverifiable: **7** (K1473-16, -17, -18, -42, -71, -76, -84)
+- claims checked: **184** (MATCH 174, MISMATCH 4, UNVERIFIABLE 6)
+- mismatches: **4** (K1472-20, K1472-22, K1473-84, K1474-08)
+- unverifiable: **6** (K1473-16, -17, -18, -42, -71, -76)
 - internal consistency: **FAIL**
 - independent recomputation: **PASS** for every requested value; one artifact arithmetic check FAILs against K1474's exact step count
-- YAML: **PASS** (0 schema errors; 3 warnings for K1473, 1 for K1474)
+- YAML: **PASS** (0 schema errors; 4 warnings for K1473, 1 for K1474)
 
 ## 3. Mismatches (exact quotes)
 
@@ -44,23 +44,26 @@ Table has 19 rows; W(3,5) has no row. Either the table is missing a row or the c
 
 The parenthetical enumerates 7 names; '6 盤' matches the table's 6 nontrivial rows only if W(3,5) is removed.
 
-### M3 — K1473 L105 (major)
+### M3 — K1473 L225 (major)
 
-> 系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」は次段の確認課題とする。
+> `t = 3` の全数（何個の 3-ovoid があるか）は未確定（探索は下限のみ）。
 
-Contradicted by L136-L138, which exhibit S1/S2/S3; independent_partition verifies the partition.
+Contradicted by L228, added in the second mid-audit edit: '3-ovoid（78 点）の全数 605,800,000 ... （K1476 で全数のみ確定）'. K1476 and independent_w35_m3/result.json give the exact total 302,900,000 through a point -> 605,800,000. The edit fixed the old stale 3-split at L228 but left L225 stale; only the orbit decomposition remains uncomputed.
 
-### M4 — K1473 L228 (major)
-
-> BLP 2009 の系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」の明示的確認は未了。
-
-Same stale statement as M3 in the limits section; the body already confirms it.
-
-### M5 — K1474 L64 (major)
+### M4 — K1474 L64 (major)
 
 > **272 シード・851,125,312 ステップ、すべて `F = 32` で停止。`F = 0` は 0 回。**
 
 The two m=3 campaigns sum to 851,004,608 steps; 851,125,312 is 120,704 too high and does not add up with the 985,125,312 total and the 134,120,704 m=5 count.
+
+### Resolved during the audit
+
+- **R1 K1473 L105 (start snapshot old L102)** — was: > 系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」は次段の確認課題とする。  
+  now: > 系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」は本項で明示的に確認済み（下の「分類」節）。  
+  Fixed in the third edit (ED164E, 05:46 JST). It was a MISMATCH finding (then labelled M3) in the start and mid snapshots; the body L136-L138 already exhibited the partition.
+- **R2 K1473 L228 (start snapshot old L221)** — was: > BLP 2009 の系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」の明示的確認は未了。  
+  now: > 3-ovoid（78 点）の全数 605,800,000 とその軌道分解は未計算（K1476 で全数のみ確定）。  
+  Replaced in the second edit (35297D, 05:44 JST) by the K1476 total claim. The replacement is supported by K1476, but the edit left L225 stale (now M3).
 
 ## 4. Unverifiable claims
 
@@ -70,7 +73,8 @@ The two m=3 campaigns sum to 851,004,608 steps; 851,125,312 is 120,704 too high 
 | U2 | K1473 | L112 | 軌道サイズは `25,920/8` ではなく **1,170,000** | 25,920 is \|PSp(4,3)\| (a W(3,3) quantity); no W(3,5) artifact; the 1,170,000 half is correct. |
 | U3 | K1473 | L197-L198 | （1,170,000 / 780,000 / 780,000 / 390,000 / …） | 390,000 is the residual mass of the {0:732,...} class, not a certified single orbit; 'at least 5 orbits' still follows. |
 | U4 | K1473 | L175-L176 | Bouyukliev–Fack–Willems–Winne, DCC 41 (2006) の GF(5) 表が `[52,4,40]_5` の同値類を数えている可能性（未読） | Explicitly unread speculation; cannot be verified without the paper. |
-| U5 | K1473 | L225 | `t = 3` の全数（何個の 3-ovoid があるか）は未確定 | Open status, not a false claim; no total count exists. |
+
+U1 groups three related claims (K1473-16/17/18: the two node counts and the wall-clock time); the summary counts unverifiable claims by claim ID (6).
 
 ## 5. Internal consistency
 
@@ -85,7 +89,8 @@ The two m=3 campaigns sum to 851,004,608 steps; 851,125,312 is 120,704 too high 
 | K1473 orbit sizes = \|Sp(4,5)\|/stabiliser | PASS | 9,360,000/8 = 1,170,000; 9,360,000/12 = 780,000; PSp: 4,680,000/4 = 1,170,000, /6 = 780,000. Three explicit orbits sum to 2,730,000. |
 | K1473 point/pair identities | PASS | N*52/156 = 1,650,000; N*156/2340 = 330,000; N*1170/9750 = 594,000; 156+1170 = 1326 = C(52,2); 2340+9750 = 12,090 = C(156,2). |
 | K1473 4-cycle convention | PASS | n2=138 and standard subgraph count 69 are explicitly distinguished at L81-L82; the orbit table uses 69. |
-| K1473 limits vs body (3-partition) | FAIL | L105 and L228 call the 3-partition a future/unfinished task, while L136-L138 exhibit S1/S2/S3 explicitly (independent_partition verifies disjointness, cover and line histograms). |
+| K1473 limits vs body (3-partition) | PASS (resolved) | L105 now says the partition is confirmed in this item (third edit, ED164E). This check was FAIL at the start snapshot (old L102) and is recorded as R1. |
+| K1473 t=3 total (L225 vs L228/K1476) | FAIL | L225 says 't = 3 の全数 ... は未確定'; L228 (added in the second mid-audit edit) says the total is 605,800,000, determined by K1476 (independent_w35_m3: 302,900,000 through a point, complete). Only the orbit decomposition is uncomputed. |
 | K1474 seed/step arithmetic | FAIL | 272 m=3 seeds: phase1 506,991,808 + phase2 344,012,800 = 851,004,608; the body says 851,125,312. With m5=134,120,704 the artifact total is 985,125,312; the item's 851,125,312 + 134,120,704 = 985,246,016, which exceeds its own 985M. |
 | K1474 near-miss arithmetic | PASS | 256+26=282; 392+8=400; 150+250=400; 150*17+250*24=8,550=150*57; F=32 for both types (8 bad lines, each off by one: 4*8=32). |
 | K1474 W(3,9) extension vs artifact | PASS | all new W(3,9) numbers reproduce independent_w39/result.json: 820/820/10; 128*6,000,000 = 768,000,000; seeds_solved 0; best F=80 with 6 seeds; m=5 8/8; m=4 8/8; m=1 F=576 (8 runs); near-miss {3:800,4:20}, non-concurrent, two 10-line pencils at 130/519, min flip +24, 3 saved same-shape configs. |
@@ -94,7 +99,7 @@ The two m=3 campaigns sum to 851,004,608 steps; 851,125,312 is 120,704 too high 
 
 ### 5.1 Verdict
 
-**FAIL.** The table/closed-form/class/orbit arithmetic is internally sound, but three independent consistency defects remain: (i) K1472 claims 20 measured boards while its table has 19 rows, and its '6 盤' sentence enumerates 7 names; (ii) K1473's limits section twice calls the 3-partition unfinished although the body exhibits it; (iii) K1474's exact m=3 step count (851,125,312) is 120,704 higher than the artifact sum (851,004,608) and does not add up with its own 985,125,312 total and the 134,120,704 m=5 count.
+**FAIL.** The table/closed-form/class/orbit arithmetic is internally sound, but three independent consistency defects remain: (i) K1472 claims 20 measured boards while its table has 19 rows, and its '6 盤' sentence enumerates 7 names; (ii) K1473's limits call the t=3 total undetermined (L225) while L228 cites K1476's exact 605,800,000; (iii) K1474's exact m=3 step count (851,125,312) is 120,704 higher than the artifact sum (851,004,608) and does not add up with its own 985,125,312 total and the 134,120,704 m=5 count.
 
 ## 6. Independent recomputation
 
@@ -128,13 +133,15 @@ Key points: doily CIS = 1,6,6,1; W(3,3) CIS = 1,0,432,0,1; W(3,5) incidence rank
 | K1473 | ok | ok | computation/computed legal | ok (geometry, certificates, statistics) | 3/3 targets exist (K1472, K1471, K1470) | 6/6 paths exist | 0 | 0/0 | none |
 | K1474 | ok | ok | computation/computed legal | ok (geometry, search-methods, statistics, certificates) | 3/3 targets exist (K1472, K1473, K1470) | 4/4 paths exist | 0 | 0/0 | none |
 
-`tools/knowledge/check.py` reports no error or warning for K1472/K1473/K1474 (repository-wide: 1109 errors and 25 warnings, none mentioning these items).
+`tools/knowledge/check.py` (run against the 6F2E K1473 snapshot) reported no error or warning mentioning K1472/K1473/K1474 (repository-wide: 1109 errors and 25 warnings, none mentioning these items). The later K1473/K1474 edits were body-only and the audit's own YAML checks pass on the final snapshots.
 
-Warnings (K1473 only):
+Warnings:
 
-- Artifact note for cis_ranks.py says it builds the W(3,5) board and the exact-t DFS, but the committed script builds only doily, W(3,3) and 3x3 rook (no W(3,5)); the 1,253 / 375,389 node counts appear only in w35-2ovoid-20261201/README.md.
-- Artifact list does not cover the central new evidence (independent_count, independent_orbits, independent_partition, independent_w37_m2) nor the new literature source (m-ovoid-moment-sieve-20261201/independent_lit). The paths exist, but they are not declared as artifacts.
-- Inline `output/w35_ovoid.json` (L49) and `output/w35_2ovoid_characterisation.json` (L68) are relative paths that do not resolve from the knowledge-item location; the artifact entries use the correct repo-relative paths.
+- **K1473**: Artifact note for cis_ranks.py says it builds the W(3,5) board and the exact-t DFS, but the committed script builds only doily, W(3,3) and 3x3 rook (no W(3,5)); the 1,253 / 375,389 node counts appear only in w35-2ovoid-20261201/README.md.
+- **K1473**: Artifact list does not cover the central new evidence (independent_count, independent_orbits, independent_partition, independent_w37_m2) nor the new literature source (m-ovoid-moment-sieve-20261201/independent_lit). The paths exist, but they are not declared as artifacts.
+- **K1473**: Inline `output/w35_ovoid.json` (L49) and `output/w35_2ovoid_characterisation.json` (L68) are relative paths that do not resolve from the knowledge-item location; the artifact entries use the correct repo-relative paths.
+- **K1473**: Body L228 cites K1476 (W(3,5) complete m-ovoid census) but K1476 is not in the relations list and its artifact (research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json) is not in the artifacts list.
+- **K1474**: The mid-audit W(3,9) section (L90-L103) is supported by research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json and SUMMARY.md, but neither is in K1474's artifact list (all 4 listed paths still exist).
 
 Verdict: **PASS** — 0 schema errors for all three items; the warnings concern artifact-note accuracy/coverage, not parseability or legality.
 
@@ -190,7 +197,7 @@ Verdict: **PASS** — 0 schema errors for all three items; the warnings concern 
 | K1472-44 | L160-L162 | **MATCH** | 既知の範囲では q の偶奇が CIS の形を支配する（q=7 の m=3,5 は未決なので一般則ではない） | independent_w34 (q=4 full interval), independent_gq (q=2 full, q=3 {0,2,4}), independent_cisfacts (q=5 {0,2,3,4,6}) |
 | K1472-45 | L54 | **MATCH** | 3 つの証明（判定条件・設計障害・GQ の余階数）と 7 盤の数値照合（不一致 0） | research/experiments/cis-constant-intersection-20261201/independent_theory/theory_check.json |
 | K1472-46 | L99 | **MATCH** | A^T A = (r − λ) I + λ J | own recompute for W(3,q): A^T A = A_coll + (q+1)I exactly (q=2,3,5,7); independent_theory/THEORY.md |
-| K1472-47 | L102 | **MATCH** | 右辺は固有値 r − λ > 0 と r − λ + λv = rk > 0 を持つ正定値行列 | own algebra: r(k-1)=lambda(v-1) => r-lambda+lambda v = rk |
+| K1472-47 | L102 | **MATCH** | 右辺は固有値 r − λ > 0 と r − λ + λv = rk > 0 を持つ | own algebra: r(k-1)=lambda(v-1) => r-lambda+lambda v = rk |
 | K1472-48 | L104-L106 | **MATCH** | よって rank(A) = v。... 2-設計（λ < r）の CIS は常に {0, k} | own algebra + independent_theory/THEORY.md; all 13 2-design rows have rank v |
 | K1472-49 | L83 | **MATCH** | t·b = Σ_B \|S ∩ B\| = r·\|S\| | own double counting; K1470 ceiling lemma |
 | K1472-50 | L88 | **MATCH** | K(s) = s·b/r が達成される ⟺ s ∈ CIS(盤) | own derivation from K1470 equality case; K1470 |
@@ -221,7 +228,7 @@ Verdict: **PASS** — 0 schema errors for all three items; the warnings concern 
 | K1473-17 | L54 | **UNVERIFIABLE** | 約 114 秒 | w35-2ovoid-20261201/README.md L14 (narrative only); no timing artifact |
 | K1473-18 | L41 / L56 | **UNVERIFIABLE** | t=1 は 1,253 ノードで 0 解 | w35-2ovoid-20261201/README.md L13 (narrative only) |
 | K1473-19 | L41 / L56 | **MATCH** | 0 解（W(3,5) に ovoid は無い） | independent_gq per_t t=1 n_solutions_01=0; independent_cisfacts m=1 exhaustive 0 |
-| K1473-20 | L56-L57 | **MATCH** | `t = 3`（サイズ 78）は既に MILP で構成済み（`independent_q5`、各直線ちょうど 3 点） | research/experiments/w33-hemisystem-20261201/independent_q5/result.json |
+| K1473-20 | L57 | **MATCH** | 既に MILP で構成済み（`independent_q5`、各直線ちょうど 3 点） | research/experiments/w33-hemisystem-20261201/independent_q5/result.json |
 | K1473-21 | L60 / L132 | **MATCH** | CIS(W(3,5)) = {0, 2, 3, 4, 6} | independent_gq counts; independent_cisfacts per_m |
 | K1473-22 | L68-L69 | **MATCH** | 52 平面が 7 点、104 平面が 12 点... 合計は `52·31 = 1,612 = 52·7 + 104·12` | output/w35_2ovoid_characterisation.json; own recompute (156 planes) |
 | K1473-23 | L70 | **MATCH** | 平面 `H` の根基は 1 点 `r` で、`\|S ∩ H\| = 7 ⟺ r ∈ S`、そうでなければ 12。 | own recompute over all 156 planes: unique radical, rule holds 156/156 |
@@ -237,16 +244,16 @@ Verdict: **PASS** — 0 schema errors for all three items; the warnings concern 
 | K1473-33 | L81-L82 | **MATCH** | 共通隣接数の総和 `n₂ = 138` ... `n₂/2 = 69` を数える流儀（標準） | own recompute n2=138, standard 4-cycle subgraphs=69; independent_count four_cycles_convention_note |
 | K1473-34 | L81 | **MATCH** | `D8`（位数 8）が自己同型群 | independent_verify aut_group_structure 'D8 (order 8)'; aut group order 8 |
 | K1473-35 | L83-L84 | **MATCH** | 固定群は `PSp(4,5)`（位数 4,680,000）で位数 **4**（`Z/2 × Z/2`。`Sp(4,5)` では 8）、軌道サイズ **1,170,000**。`Sp(4,5)`（位数 9,360,0... | independent_verify orbit_size 1,170,000; stabiliser 4 in PSp, 8 in Sp; independent_struct stabiliser_orders |
-| K1473-36 | L84 | **MATCH** | `\|Sp(4,5)\| = 5^4·(5^2−1)·(5^4−1) = 9,360,000`、射影で 4,680,000 | own arithmetic: 625*24*624 = 9,360,000; /2 = 4,680,000 |
+| K1473-36 | L112 | **MATCH** | `\|Sp(4,5)\| = 5^4·(5^2−1)·(5^4−1) = 9,360,000` | own arithmetic: 625*24*624 = 9,360,000; /2 = 4,680,000 |
 | K1473-37 | L85 | **MATCH** | クラス B の固定群は 12、軌道サイズ 780,000。 | independent_struct stabiliser_orders new_2ovoid_other_orbit=12; orbit 780,000 |
-| K1473-38 | L92 | **MATCH** | `q` 偶数: `1 <= m <= q` のすべてが存在（Cossidente–Culbert–Ebert–Marino 2008） | research/experiments/w35-2ovoid-20261201/independent_lit/LIT.md (CCEM 2008); independent_w34 (q=4: m=1..4 all exist) |
+| K1473-38 | L92 | **MATCH** | `q` 偶数: `1 <= m <= q` のすべてが存在 | research/experiments/w35-2ovoid-20261201/independent_lit/LIT.md (CCEM 2008); independent_w34 (q=4: m=1..4 all exist) |
 | K1473-39 | L93-L98 | **MATCH** | `q` 奇数: `m = 2` が存在し、したがってすべての偶数 `m` が存在する... 系 5.2 ... `q = 5` では 156 点が 3 個の互いに素な 52 点 2-ovoid に分割される。 | independent_lit/LIT.md (BLP Thm 5.1/Cor 5.2); independent_partition/result.json |
 | K1473-40 | L99-L100 | **MATCH** | 奇数 `m` のうち `(q+1)/2` 以外は、`m = 1` と `m = q` ... を除いて未解決（... 問い 9.3(a)） | independent_lit/LIT.md (Question 9.3(a), Question 9.1) |
-| K1473-41 | L105 | **MISMATCH** | 系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」は次段の確認課題とする。 | independent_partition/result.json and L136-L138 of the same item |
+| K1473-41 | L105 | **MATCH** | 系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」は本項で明示的に確認済み（下の「分類」節）。 | independent_partition/result.json and L136-L138 of the same item |
 | K1473-42 | L112 | **UNVERIFIABLE** | 軌道サイズは `25,920/8` ではなく **1,170,000** | no artifact contains 25,920/8; 25,920 = \|PSp(4,3)\|, a W(3,3) group order (K1471: 51,840/120 = 432) |
 | K1473-43 | L114 | **MATCH** | 5 点を固定した完全 DFS で **2,420 通りの完成** | independent_struct second_2ovoid_search completions=2420 |
 | K1473-44 | L114 | **MATCH** | そのうち 5 個の新しい 2-ovoid を検証 | independent_struct new_sets_captured=5 |
-| K1473-45 | L115-L117 | **MATCH** | 1 個は保存した 2-ovoid の軌道に入り、4 個は入らない。非等価な例の固定群の位数は 12（軌道サイズ 780,000）。したがって 2-ovoid は少なくとも 2 個の `Sp(4,5)` 軌道を持つ。 | independent_struct indices_in_same_orbit=[1], other=[0,2,3,4]; stabiliser 12; independent_orbits confirms three orbits |
+| K1473-45 | L115-L117 | **MATCH** | したがって **2-ovoid は少なくとも 2 個の `Sp(4,5)` 軌道を持つ**。 | independent_struct indices_in_same_orbit=[1], other=[0,2,3,4]; stabiliser 12; independent_orbits confirms three orbits |
 | K1473-46 | L119 | **MATCH** | `{0:684, 1:504, 2:138}`（保存したもの）対 `{0:720, 1:432, 2:174}`（別軌道） | independent_struct invariants_compared; independent_orbits |
 | K1473-47 | L125 | **MATCH** | W(3,5) の spread は存在する... ちょうど 300 個（全数） | output/w35_spreads.json spreads=300; independent_struct spread census 300 |
 | K1473-48 | L127-L128 | **MATCH** | `W(3,5)` は GQ(2,4) 部分四角形を持たない（27 点・45 本の 3 点直線... order (4,2) も infeasible、(5,5) は feasible） | independent_struct hypothesis (c) MILP: (2,4) infeasible, (4,2) infeasible, (5,5) feasible |
@@ -264,30 +271,30 @@ Verdict: **PASS** — 0 schema errors for all three items; the warnings concern 
 | K1473-60 | L152 | **MATCH** | 5^6 通りの出発配置 | research/experiments/w35-2ovoid-class-20261201/independent_count/count.c (5^6 = 15625 starts); SUMMARY.md |
 | K1473-61 | L153 | **MATCH** | 10,880,977 ノード、98 秒 | independent_count/result.json nodes=10880977, seconds=98.062 |
 | K1473-62 | L153 | **MATCH** | 点推移性から全数は `3 × 1,650,000 = 4,950,000` | independent_count total_count=1,650,000 through p; total_2ovoids_implied=4,950,000; second fixed point p=1 also 1,650,000 |
-| K1473-63 | L155-L156 | **MATCH** | 独立な Python 実装が 200 スライスで同一の 17,930 集合を再現 | independent_count python_crosscheck: n_starts=200, c_solutions=17930, python_solutions=17930, solution_sets_equal=True |
+| K1473-63 | L155-L156 | **MATCH** | 独立な Python 実装が 200 スライスで | independent_count python_crosscheck: n_starts=200, c_solutions=17930, python_solutions=17930, solution_sets_equal=True |
 | K1473-64 | L156 | **MATCH** | `p=1` からの再実行も同じ 1,650,000 を与えた | independent_count second_fixed_point_confirmation: fixed_point=1, total_count=1,650,000 |
 | K1473-65 | L158 | **MATCH** | 1326 対のうち共線 156 対は常に 0 | C(52,2)=1326; 156 collinear pairs; own recompute triangle-free => adjacent pairs have 0 common neighbours |
 | K1473-66 | L168-L169 | **MATCH** | 保存した 2-ovoid のクラスは 2 番目（全数 1,950,000）で、既知の 2 軌道のサイズ 1,170,000 と 780,000 の和にちょうど一致する。 | independent_count class_details[1] implied_total=1,950,000; independent_orbits orbit sizes 1,170,000 and 780,000 |
 | K1473-67 | L171 | **MATCH** | 文献には 2-ovoid の全数も分類も見当たらない | research/experiments/m-ovoid-moment-sieve-20261201/independent_lit/LIT.md §2.2 and lit.json answers.a_52_7_12_classified_or_counted (search result; no count/classification found) |
-| K1473-68 | L172 | **MATCH** | De Finis 1986 が Singer ovoid 2 個の和として構成 | research/experiments/m-ovoid-moment-sieve-20261201/independent_lit/LIT.md §2.1 and lit.json claim A4 (secondary via Innamorati–Zuanni 2018 §3; De Finis primary unread) |
+| K1473-68 | L172 | **MATCH** | De Finis 1986 が Singer ovoid 2 個の | research/experiments/m-ovoid-moment-sieve-20261201/independent_lit/LIT.md §2.1 and lit.json claim A4 (secondary via Innamorati–Zuanni 2018 §3; De Finis primary unread) |
 | K1473-69 | L173 | **MATCH** | Innamorati–Zuanni 2018 の admissible triple (7,12,52) | research/experiments/m-ovoid-moment-sieve-20261201/independent_lit/lit.json claim A3 (IZ2018 Remark 3.3) |
 | K1473-70 | L174 | **MATCH** | 射影 2 重み符号 `[52,4,40]_5` とも同値 | research/experiments/m-ovoid-moment-sieve-20261201/independent_lit/lit.json claim A7 (Brouwer dictionary; [52,4] instantiation inferred) |
 | K1473-71 | L175-L176 | **UNVERIFIABLE** | Bouyukliev–Fack–Willems–Winne, DCC 41 (2006) の GF(5) 表が `[52,4,40]_5` の同値類を数えている可能性（未読） | research/experiments/m-ovoid-moment-sieve-20261201/independent_lit/lit.json 'unread' list (HIGH risk, GF(5) tables unread) |
 | K1473-72 | L174 | **MATCH** | 新規なのは**全数・クラス・軌道**のデータであって対象ではない。 | research/experiments/m-ovoid-moment-sieve-20261201/independent_lit/lit.json verdict FactA: count 4,950,000 / >=5 classes / 5 orbits not found; existence/parameters classical |
 | K1473-73 | L191-L193 | **MATCH** | 分離には `\|Aut(Γ)\|`（8 対 12）と隣接スペクトル（相異なる固有値 38 個 対 34 個）が要る。 | independent_orbits: stored distinct_eigenvalues 38, new3 34; Aut 8 vs 12 |
-| K1473-74 | L194-L196 | **MATCH** | 分布 `{0:684, …}` の全数 1,950,000 は `1,170,000 + 780,000` にちょうど分解する。分布 `{0:720, …}` の 1,170,000 も `780,000 + 39... | independent_count class totals + independent_orbits orbit sizes |
+| K1473-74 | L196 | **MATCH** | 分布 `{0:720, …}` の 1,170,000 も `780,000 + 390,000` に分かれる。 | independent_count class totals + independent_orbits orbit sizes |
 | K1473-75 | L197 | **MATCH** | `W(3,5)` の 2-ovoid は少なくとも 5 軌道 | independent_count class totals (residual 1,830,000 after the four listed sizes) + independent_orbits (3 explicit orbits) |
 | K1473-76 | L197-L198 | **UNVERIFIABLE** | （1,170,000 / 780,000 / 780,000 / 390,000 / …） | independent_count class_details[3]: 390,000 is the residual mass of class {0:732,...}, not a certified single orbit |
 | K1473-77 | L210 | **MATCH** | 1 点を通る数 `1,650,000` は**無条件の完全数え上げ**で確定している。 | independent_count total_count=1,650,000 (complete C enumeration); p=1 re-run same |
 | K1473-78 | L207 / L211 | **MATCH** | 対を通る数は上の恒等式から `330,000`（共線） | arithmetic identity N*156/2340 = 330,000 (derived, not enumerated) |
 | K1473-79 | L208 / L211 | **MATCH** | `594,000`（非共線） | arithmetic identity N*1170/9750 = 594,000 (derived, not enumerated) |
-| K1473-80 | L212-L213 | **MATCH** | 既知の 2 軌道（1,170,000 と 780,000）だけを数えた `130,000` と `234,000` は**下界** | independent_count2 case_collinear=130,000, case_noncollinear=234,000; count_is_exact_for_known_orbits=True |
+| K1473-80 | L212 | **MATCH** | 既知の 2 軌道（1,170,000 と 780,000）だけを数えた `130,000` と `234,000` は | independent_count2 case_collinear=130,000, case_noncollinear=234,000; count_is_exact_for_known_orbits=True |
 | K1473-81 | L214 | **MATCH** | DPLL で 30M ノード/ケースの上限に達した | independent_count2 dpll_status: node_cap_tested_per_case=30,000,000; exhaustive_enumeration_completed=False |
 | K1473-82 | L219-L220 | **MATCH** | `W(3,7)` の 2-ovoid（100 点...）（128 シード中 93 成功、中央値 105,641 ステップ） | research/experiments/w35-2ovoid-class-20261201/independent_w37_m2/result.json: size 100, seeds_tried 128, seeds_solved 93, median_steps_to_solve 105641 |
-| K1473-83 | L220-L221 | **MATCH** | 平面交差は `p ∈ S` で 9、`p ∉ S` で 16（`100·9 + 300·16 = 5,700 = 100·57`） | independent_w37_m2 hyperplane_identity_m2: sum 5700, n_planes 100/300 |
-| K1473-84 | L225 | **UNVERIFIABLE** | `t = 3` の全数（何個の 3-ovoid があるか）は未確定（探索は下限のみ） | no count artifact; the item openly states the open status |
-| K1473-85 | L226-L227 | **MATCH** | `m = 2` の全数は 4,950,000 と確定したが、**軌道分解は未完成**（少なくとも 5 軌道、既知の 3 軌道で 2,730,000） | independent_count 4,950,000; independent_orbits 3 orbits; arithmetic 1,170,000+780,000+780,000 |
-| K1473-86 | L228 | **MISMATCH** | BLP 2009 の系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」の明示的確認は未了。 | independent_partition/result.json and L136-L138 of the same item |
+| K1473-83 | L220 | **MATCH** | 平面交差は `p ∈ S` で 9、`p ∉ S` で 16 | independent_w37_m2 hyperplane_identity_m2: sum 5700, n_planes 100/300 |
+| K1473-84 | L225 | **MISMATCH** | `t = 3` の全数（何個の 3-ovoid があるか）は未確定（探索は下限のみ）。 | L228 of the same item; research/knowledge/items/K1476-w35-complete-movoid-census.md; research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json |
+| K1473-85 | L226-L227 | **MATCH** | `m = 2` の全数は 4,950,000 と確定したが、**軌道分解は未完成** | independent_count 4,950,000; independent_orbits 3 orbits; arithmetic 1,170,000+780,000+780,000 |
+| K1473-86 | L228 | **MATCH** | 3-ovoid（78 点）の全数 605,800,000 とその軌道分解は未計算（K1476 で全数のみ確定）。 | research/knowledge/items/K1476-w35-complete-movoid-census.md; research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json (total_through_p 302,900,000, implied_total 605,800,000, complete true, 128.36 s) |
 
 ### K1474 (45 claims)
 
@@ -296,7 +303,7 @@ Verdict: **PASS** — 0 schema errors for all three items; the warnings concern 
 | K1474-01 | L34 | **MATCH** | W(3,7) = GQ(7,7)（400 点、400 直線、各直線 8 点） | independent_w37_m3/result.json board; independent_w37/result.json board |
 | K1474-02 | L34 | **MATCH** | 3-ovoid（150 点、全直線とちょうど 3 点） | arithmetic m(q²+1) = 3*50 = 150; 3 points per line |
 | K1474-03 | L42-L45 | **MATCH** | Bamberg–Law–Penttila ... 「larger characteristic では `W(3,q)` の 3-ovoid は存在しない」と**予想**し、**問い 9.1** ... | research/experiments/w35-2ovoid-20261201/independent_lit/LIT.md (Question 9.1, conjecture); m-ovoid lit.json BLP2009 notes |
-| K1474-04 | L47-L48 | **MATCH** | `q = 7` では既知の `m` は偶数（0,2,4,6,8）と `m=1,7` の非存在だけで、**`m=3,5` だけが未解決** | independent_lit; K1472 L186 (same status); BLP Thm 5.1/Cor 5.2 |
+| K1474-04 | L47-L48 | **MATCH** | `q = 7` では既知の `m` は偶数（0,2,4,6,8）と `m=1,7` の非存在だけで、 | independent_lit; K1472 L186 (same status); BLP Thm 5.1/Cor 5.2 |
 | K1474-05 | L52-L53 | **MATCH** | `z = 2x − 1 ∈ {±1}^{400}` ... `Σ_{p∈L} z_p = 2m − 8` | independent_w37_m3/result.json method; own derivation |
 | K1474-06 | L56 | **MATCH** | `F(z) = Σ_L ( Σ_{p∈L} z_p − (2m−8) )²` | independent_w37_m3/result.json method; SUMMARY.md |
 | K1474-07 | L64 | **MATCH** | **272 シード** | independent_w37_m3/result.json seeds_tried_m3=272; phase1 208 + phase2 64 |
@@ -311,12 +318,12 @@ Verdict: **PASS** — 0 schema errors for all three items; the warnings concern 
 | K1474-16 | L73 | **MATCH** | 26 個は `\|S\| = 149` で 8 本が 2 点（`p ∈ S`、`p^⊥` の点数 9） | independent_w37_m3/result.json near_miss B_size_149 count=26, plane histogram 9:1, structure p in S |
 | K1474-17 | L74 | **MATCH** | 単一 flip の最小増分 `+24` | independent_w37_m3/result.json local_minimality min_single_flip_delta_F=24 |
 | K1474-18 | L74 | **MATCH** | 2-flip でも `+52` | independent_w37_m3/result.json min_two_flip_delta_F=52 |
-| K1474-19 | L78 | **MATCH** | 共線グラフ `A`（srg(400,56,6,8)） | independent_w37/result.json collinearity_graph SRG(400,56,6,8); own recompute |
+| K1474-19 | L78 | **MATCH** | srg(400,56,6,8) | independent_w37/result.json collinearity_graph SRG(400,56,6,8); own recompute |
 | K1474-20 | L78 | **MATCH** | 固有値 `56¹, 6²²⁴, (−8)¹⁷⁵` | independent_w37/result.json spectrum; own recompute multiplicities 1,224,175 |
 | K1474-21 | L82 | **MATCH** | F = (16/25)(\|S\| − 150)² + 56‖w₆‖²,      w₆ = E₆ x | own exact numerical check on W(3,7): x=0 F=14400, x=1 F=40000, random n=147 F=2992; P6 idempotent with trace 224 (AUDIT §6) |
 | K1474-22 | L85 | **MATCH** | `F = 0` は `\|S\| = 150` と `w₆ = 0` を同時に要求する | own algebra: both terms are nonnegative; K1474-21 |
 | K1474-23 | L86 | **MATCH** | 近接解は `‖w₆‖² = 14/25` に位置する | SUMMARY.md (\|S\|=149: \|\|w6\|\|^2=0.56); arithmetic from F=32 and K1474-21: (16/25)(1)^2 + 56*(14/25) = 0.64+31.36 = 32 |
-| K1474-24 | L87-L88 | **MATCH** | 平面交差は 2 値 `{17, 24}`（17 が 150 面、24 が 250 面） | independent_w37_m3/result.json hypothetical_plane_histogram {17:150,24:250} |
+| K1474-24 | L87-L88 | **MATCH** | 平面交差は 2 値 `{17, 24}`（17 が 150 面、24 が 250 面、 | independent_w37_m3/result.json hypothetical_plane_histogram {17:150,24:250} |
 | K1474-25 | L88 | **MATCH** | `150·17 + 250·24 = 8,550 = 150·57` | own arithmetic: 2550+6000=8550; 150*57=8550 |
 | K1474-26 | L107 | **MATCH** | 985M ステップの失敗 | independent_w37_m3/result.json total_tabu_steps=985,125,312 |
 | K1474-27 | L108 | **MATCH** | 完全 DFS（伝播つき）は 7.5M ノード/60 秒で上限に達し | independent_w37_m3/result.json secondary_strategy m3_nodes_explored=7,471,104, m3_seconds=60.0 |
