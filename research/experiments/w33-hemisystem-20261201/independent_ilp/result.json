@@ -587,7 +587,8 @@
    432
   ],
   "num_orbits": 1,
-  "orbit_stabilizer_consistent": true
+  "orbit_stabilizer_consistent": true,
+  "stabilizer_order": 60
  },
  "method": {
   "board": "all 130 two-spaces of F_3^4 enumerated; the 40 totally isotropic ones are the lines; GQ(3,3) axioms verified computationally",
@@ -10102,5 +10103,23 @@
    38
   ]
  ],
- "seconds": 85.445
+ "seconds": 85.445,
+ "cross_checks": {
+  "dfs_enumeration_count": 432,
+  "dfs_enumeration_matches_result": true,
+  "dfs_nodes": 32039,
+  "induced_graph_not_bipartite": true,
+  "induced_graph_triangle_free": true,
+  "induced_graph_4_regular_edges": 40,
+  "max_partial_ovoid_size": 7,
+  "has_ovoid": false,
+  "ovoid_note": "an ovoid would be 10 pairwise non-collinear points (alpha=10); exhaustive DFS gives alpha=7, so W(3,3) has no ovoid and a maximum set does not split into two 5-point-per-line pieces",
+  "independent_methods": [
+   "exact rational RREF + 2^15 free-coordinate enumeration",
+   "HiGHS no-good-cut ILP enumeration",
+   "constraint-propagating DFS enumeration"
+  ],
+  "all_three_agree": true,
+  "sp43_single_orbit": true
+ }
 }
