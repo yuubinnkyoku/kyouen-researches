@@ -1,0 +1,37 @@
+{
+ "checks": [
+  {
+   "desc": "Lemma F: phi_u additive with uniform fibers (2^g iff u in im(x^(2^i-1)), else bijective); kernel is an additive subspace (h=4,5,6 all i, all u)",
+   "detail": "{'h4i1': 'fiber-uniform g=1', 'h4i2': 'fiber-uniform g=2', 'h4i3': 'fiber-uniform g=1', 'h5i1': 'fiber-uniform g=1', 'h5i2': 'fiber-uniform g=1', 'h5i3': 'fiber-uniform g=1', 'h5i4': 'fiber-uniform g=1', 'h6i1': 'fiber-uniform g=1', 'h6i2': 'fiber-uniform g=2', 'h6i3': 'fiber-uniform g=3', 'h6i4': 'fiber-uniform g=2', 'h6i5': 'fiber-uniform g=1'}",
+   "id": "N1",
+   "status": "PASS"
+  },
+  {
+   "desc": "Theorem M: census of lambda*mu!=0 lines for g>=2: only 0/1/2^g-point lines; L_{2^g}=(q-1)/(2^g-1)*q/2^g; census-derived T matches K1459 closed form (h=4,6 all i with g>=2)",
+   "detail": "{'h4i2': 'hist={4: 20, 0: 60, 1: 160} L_2^g=20 T=80', 'h6i2': 'hist={4: 336, 0: 1008, 1: 2688} L_2^g=336 T=1344', 'h6i3': 'hist={8: 72, 0: 504, 1: 3456} L_2^g=72 T=4032', 'h6i4': 'hist={4: 336, 0: 1008, 1: 2688} L_2^g=336 T=1344'}",
+   "id": "N2",
+   "status": "PASS"
+  },
+  {
+   "desc": "g=1: every lambda*mu!=0 line meets M in 0 or 2 points; total secants = C(q+2,2) (h=3..7, representative i with gcd=1)",
+   "detail": "{'h3i1': 'hist={0: 28, 2: 28} secants=45 expect C(q+2,2)=45', 'h3i2': 'hist={0: 28, 2: 28} secants=45 expect C(q+2,2)=45', 'h4i1': 'hist={0: 120, 2: 120} secants=153 expect C(q+2,2)=153', 'h4i3': 'hist={0: 120, 2: 120} secants=153 expect C(q+2,2)=153', 'h5i1': 'hist={0: 496, 2: 496} secants=561 expect C(q+2,2)=561', 'h5i2': 'hist={0: 496, 2: 496} secants=561 expect C(q+2,2)=561', 'h5i3': 'hist={0: 496, 2: 496} secants=561 expect C(q+2,2)=561', 'h5i4': 'hist={0: 496, 2: 496} secants=561 expect C(q+2,2)=561', 'h6i1': 'hist={0: 2016, 2: 2016} secants=2145 expect C(q+2,2)=2145', 'h6i5': 'hist={0: 2016, 2: 2016} secants=2145 expect C(q+2,2)=2145', 'h7i1': 'hist={0: 8128, 2: 8128} secants=8385 expect C(q+2,2)=8385', 'h7i2': 'hist={0: 8128, 2: 8128} secants=8385 expect C(q+2,2)=8385', 'h7i3': 'hist={0: 8128, 2: 8128} secants=8385 expect C(q+2,2)=8385'}",
+   "id": "N3",
+   "status": "PASS"
+  },
+  {
+   "desc": "total incidences = (q+2)(q+1) for g>=2 fields too (h=4,6 all i)",
+   "detail": "",
+   "id": "N4",
+   "status": "PASS"
+  },
+  {
+   "desc": "no line has 3..2^g-1 points or more than 2^g points (all (u,v) pairs, h=4,6 all i)",
+   "detail": "{'h4i1': 'bad=0', 'h4i2': 'bad=0', 'h4i3': 'bad=0', 'h6i1': 'bad=0', 'h6i2': 'bad=0', 'h6i3': 'bad=0', 'h6i4': 'bad=0', 'h6i5': 'bad=0'}",
+   "id": "N5",
+   "status": "PASS"
+  }
+ ],
+ "experiment": "ag2q-m2i-line-census-20261130",
+ "kit": "probe_k1460.py",
+ "summary": "5/5 PASS"
+}

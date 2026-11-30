@@ -16,6 +16,9 @@ relations:
 - type: depends_on
   target: K1453
   note: M_d の点集合定義・定理B (mirror M_{2^i} = τ(M_{2^{h−i}})) を再確認・利用 (gcd(i,h)=gcd(h−i,h) と整合)。
+- type: extended_by
+  target: K1460
+  note: 定理T の第2証明 (φ_u の一律繊維による直線センサス) と、3..2^g−1 点直線の不存在が K1460 で全称証明された。残務 (c)「3 点ちょうどの直線の閉公式」は閉鎖 (存在しない)。
 artifacts:
 - path: research/experiments/ag2q-2power-hyperoval-validity-20261130/PROOF.md
   role: proof
@@ -68,5 +71,5 @@ q(q−1)(2^g−2)/6 という単一の閉公式で確定する。
 - d=6 (Segre 型, h 奇数) の妥当性は観察層 (完全分類は外部文献)。
 - K1458 残務「monomial 版定理A (pentagon 像の Veronese 閉形式)」は未解決の
   まま (ただし対象 (q,d) の集合が全称確定した)。
-- 共線 3 点組を持つ直線のうち 3 点ちょうどのものの閉公式は未着手
-  (2^g 点直線族は系L で確定済み)。
+- 共線 3 点組を持つ直線のうち 3 点ちょうどのもの: 【2026-11-30 K1460 で
+  閉鎖】存在しない (全 3 点以上直線はちょうど 2^g 点)。
