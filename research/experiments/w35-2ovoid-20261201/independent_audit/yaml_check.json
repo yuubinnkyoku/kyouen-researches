@@ -1,0 +1,125 @@
+{
+ "vocabulary": {
+  "kinds": [
+   "definition",
+   "proposition",
+   "computation",
+   "method",
+   "verification",
+   "question"
+  ],
+  "statuses": [
+   "active",
+   "superseded",
+   "verified",
+   "proved",
+   "computed",
+   "observed",
+   "conjectured",
+   "open",
+   "refuted",
+   "withdrawn",
+   "needs-review",
+   "scope-unclear"
+  ],
+  "status_by_kind": {
+   "definition": [
+    "active",
+    "superseded",
+    "withdrawn"
+   ],
+   "method": [
+    "active",
+    "needs-review",
+    "superseded",
+    "withdrawn"
+   ],
+   "computation": [
+    "computed",
+    "observed",
+    "needs-review",
+    "superseded",
+    "withdrawn"
+   ],
+   "verification": [
+    "verified",
+    "needs-review",
+    "superseded",
+    "withdrawn"
+   ],
+   "proposition": [
+    "proved",
+    "computed",
+    "observed",
+    "conjectured",
+    "open",
+    "refuted",
+    "needs-review",
+    "scope-unclear",
+    "superseded",
+    "withdrawn"
+   ],
+   "question": [
+    "open",
+    "needs-review",
+    "scope-unclear",
+    "superseded",
+    "withdrawn"
+   ]
+  },
+  "artifact_roles": [
+   "source",
+   "proof",
+   "solver",
+   "verifier",
+   "certificate",
+   "data",
+   "manifest",
+   "log",
+   "lean"
+  ],
+  "relations": [
+   "depends_on",
+   "supports",
+   "proves",
+   "refutes",
+   "verifies",
+   "generalizes",
+   "supersedes",
+   "extends",
+   "related"
+  ]
+ },
+ "items": [
+  {
+   "path": "research/knowledge/items/K1472-constant-intersection-spectrum.md",
+   "size": 10745,
+   "sha256": "64031923BB225A79A3AEA74754CA2B87B38F084F6E9F63348862CEB5BE690957",
+   "front_matter_found": true,
+   "problems": [],
+   "notes": [],
+   "kind": "proposition",
+   "status": "computed",
+   "relation_count": 4,
+   "artifact_count": 12,
+   "crlf": 0,
+   "lone_cr": 0,
+   "lf_only": 180
+  },
+  {
+   "path": "research/knowledge/items/K1473-w35-two-ovoid.md",
+   "size": 6461,
+   "sha256": "BA95E3673D4589D926FC1BE1F60050A2251F4281E88D1999DA8C05E715F2AF96",
+   "front_matter_found": true,
+   "problems": [],
+   "notes": [],
+   "kind": "computation",
+   "status": "computed",
+   "relation_count": 3,
+   "artifact_count": 6,
+   "crlf": 0,
+   "lone_cr": 0,
+   "lf_only": 102
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "board": {
+  "v": 156,
+  "b": 156,
+  "k": 6,
+  "r": 6,
+  "field": "F_5^4",
+  "form": "B(x,y) = x0*y1 - x1*y0 + x2*y3 - x3*y2  (mod 5)",
+  "checks": {
+   "v_156": true,
+   "b_156": true,
+   "all_lines_size_6": true,
+   "r_6": true,
+   "pairs_at_most_one_line": true,
+   "num_collinear_pairs": 2340,
+   "num_all_pairs": 12090,
+   "total_incidences_936": true,
+   "points_covered": true
+  },
+  "num_collinear_pairs": 2340,
+  "num_all_pairs": 12090,
+  "identity_NNt_eq_A_plus_6I": true,
+  "identity_srg_156_30_4_6": true,
+  "edges": 2340
+ },
+ "rank_A": 156,
+ "rank_A_plus_6I": 91,
+ "rank_incidence_N": 91,
+ "rank_note": "Exact rank over Q (fraction-free Bareiss, full pivoting), cross-checked modulo 2^31-1.  rank(A) = 156: A is nonsingular because its spectrum is 30, 4, -6, none of which is 0.  The value 91 in the task statement is rank(N) = rank(A + 6I) = v - 65, where N is the 156x156 point-line incidence matrix and 65 is the multiplicity of the eigenvalue -6 (NN^T = A + 6I verified exactly in integers). This matches the parent's convention for W(3,3) (their rank 25 = 40 - 15).",
+ "eigenvalue_minus6_multiplicity": 65,
+ "spectrum": [
+  0,
+  2,
+  3,
+  4,
+  6
+ ],
+ "spectrum_note": "`spectrum` is the constant-intersection spectrum: the set of m for which a set meeting every line in exactly m points exists (same key convention as the parent's cis_ranks.json).  The eigenvalues of the collinearity graph are listed separately in eigenvalue_spectrum.",
+ "eigenvalue_spectrum": {
+  "30": 1,
+  "4": 90,
+  "-6": 65
+ },
+ "per_m": {
+  "0": {
+   "exists": true,
+   "size": 0,
+   "evidence": "trivial: empty set meets every line in 0 points",
+   "nodes": 0,
+   "seconds": 0.0,
+   "method": "trivial",
+   "verification": "all 156 lines contain exactly 0 points",
+   "histogram": {
+    "0": 156
+   }
+  },
+  "1": {
+   "exists": false,
+   "size": null,
+   "required_size": 26,
+   "evidence": "exhaustive DFS with propagation (exact cover: a 26-point set can meet every line exactly once only if no two of its points are collinear; a chosen point kills all 30 points collinear with it and satisfies its 6 lines) terminates with 0 solutions; independently, the 0/1 MILP with equalities |S n L| = 1 is certified infeasible by HiGHS",
+   "nodes": 2506,
+   "seconds": 0.119,
+   "method": "exhaustive DFS with propagation",
+   "exhaustive": true,
+   "solutions": 0,
+   "milp": {
+    "time_limit": 60.0,
+    "seconds": 1.202,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "mip_node_count": -1
+   }
+  },
+  "2": {
+   "exists": true,
+   "size": 52,
+   "evidence": "MILP feasibility (156 line equalities, 0/1 variables) solved by HiGHS under a 120 s cap; returned set verified directly against all 156 lines",
+   "nodes": 1,
+   "seconds": 0.017,
+   "method": "MILP (HiGHS) feasibility, 120 s cap",
+   "milp_status": 0,
+   "milp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "verification": "all 156 lines contain exactly 2 points",
+   "histogram": {
+    "2": 156
+   },
+   "valid": true
+  },
+  "3": {
+   "exists": true,
+   "size": 78,
+   "evidence": "MILP feasibility (156 line equalities, 0/1 variables) solved by HiGHS under a 180 s cap; returned set verified directly against all 156 lines",
+   "nodes": 1,
+   "seconds": 0.031,
+   "method": "MILP (HiGHS) feasibility, 180 s cap",
+   "milp_status": 0,
+   "milp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "verification": "all 156 lines contain exactly 3 points",
+   "histogram": {
+    "3": 156
+   },
+   "valid": true
+  },
+  "4": {
+   "exists": true,
+   "size": 104,
+   "evidence": "complement symmetry: a line has 6 = k points, so the complement of a constant-intersection-m set is a constant-intersection-(6-m) set. Complement of the verified 52-point 2-ovoid -> 104-point 4-ovoid",
+   "nodes": null,
+   "seconds": 0.0,
+   "method": "complement of the m=2 set",
+   "derived_from": "m=2",
+   "verification": "all 156 lines contain exactly 4 points",
+   "histogram": {
+    "4": 156
+   },
+   "valid": true
+  },
+  "5": {
+   "exists": false,
+   "size": null,
+   "required_size": 130,
+   "evidence": "complement symmetry: a 5-ovoid would have a 1-ovoid as its complement, and the exhaustive m=1 DFS proves no 1-ovoid exists; independently the 0/1 MILP with |S n L| = 5 is certified infeasible by HiGHS",
+   "nodes": 2506,
+   "seconds": 0.0,
+   "method": "complement of the (empty) m=1 family",
+   "exhaustive": true,
+   "derived_from": "m=1",
+   "milp": {
+    "time_limit": 60.0,
+    "seconds": 2.147,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "mip_node_count": -1
+   }
+  },
+  "6": {
+   "exists": true,
+   "size": 156,
+   "evidence": "trivial: the full point set meets every line in 6 = k points",
+   "nodes": 0,
+   "seconds": 0.0,
+   "method": "trivial",
+   "verification": "all 156 lines contain exactly 6 points",
+   "histogram": {
+    "6": 156
+   },
+   "valid": true
+  }
+ },
+ "double_counting": "m*156 = sum_L |S n L| = 6*|S|  =>  |S| = 26m",
+ "parent_cross_check": {
+  "declared_t": 2,
+  "declared_size": 52,
+  "declared_histogram": {
+   "2": 156
+  },
+  "orderings": {
+   "lex_sorted": {
+    "valid_2ovoid": true,
+    "histogram_values": [
+     2
+    ],
+    "size": 52
+   },
+   "pivot_then_tuple": {
+    "valid_2ovoid": false,
+    "histogram_values": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "size": 52
+   },
+   "pivot_then_base5": {
+    "valid_2ovoid": false,
+    "histogram_values": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "size": 52
+   },
+   "base5_only": {
+    "valid_2ovoid": true,
+    "histogram_values": [
+     2
+    ],
+    "size": 52
+   }
+  },
+  "comparison_with_our_m2_set": {
+   "parent_set_is_valid_2ovoid_in_our_order": true,
+   "our_m2_set_equals_parent_set": false,
+   "our_m2_set_equals_parent_set_under_lex": false,
+   "our_m2_set_size": 52,
+   "parent_set_size": 52,
+   "symmetric_difference": 60
+  }
+ },
+ "seconds": 3.76
+}

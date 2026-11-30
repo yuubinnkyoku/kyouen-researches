@@ -209,6 +209,34 @@ def num(cell):
     return int(cell.replace("*", "").strip())
 
 
+def text_claims(text, n_rows, n_triv, n_nontriv):
+    """Cross-check the prose counts (rows / 13 / 5) against the parsed table."""
+    pats = {
+        "scope_rows": (r"および (\d+) 盤での計算", 61),
+        "heading_rows": (r"## (\d+) 盤の実測", None),
+        "limits_rows": (r"本項は (\d+) 盤の計算", None),
+        "split_counts": (r"CIS が自明な (\d+) 盤.*?非自明な (\d+) 盤", None),
+        "evidence_counts": (r"の (\d+) 盤と M\(3\)・M\(5\) が CIS = \{0, k\}（計 (\d+) 盤", None),
+    }
+    out = {"rows": n_rows, "trivial": n_triv, "nontrivial": n_nontriv}
+    m = re.search(pats["scope_rows"][0], text)
+    out["scope_rows_claim"] = int(m.group(1)) if m else None
+    out["scope_matches_rows"] = out["scope_rows_claim"] == n_rows
+    m2 = re.search(pats["heading_rows"][0], text)
+    out["heading_rows_claim"] = int(m2.group(1)) if m2 else None
+    out["heading_matches_rows"] = out["heading_rows_claim"] == n_rows
+    m3 = re.search(pats["limits_rows"][0], text)
+    out["limits_rows_claim"] = int(m3.group(1)) if m3 else None
+    out["limits_matches_rows"] = out["limits_rows_claim"] == n_rows
+    m4 = re.search(pats["split_counts"][0], text, re.S)
+    out["split_claim"] = (int(m4.group(1)), int(m4.group(2))) if m4 else None
+    out["split_matches"] = out["split_claim"] == (n_triv, n_nontriv)
+    m5 = re.search(pats["evidence_counts"][0], text)
+    out["evidence_claim"] = (int(m5.group(1)), int(m5.group(2))) if m5 else None
+    out["evidence_matches"] = bool(m5) and int(m5.group(1)) + 2 == int(m5.group(2)) == n_triv
+    return out
+
+
 def main():
     text = ITEM.read_text(encoding="utf8")
     lines = text.split("\n")
@@ -315,7 +343,7 @@ def main():
         "trivial_all_2design": all(types[n] == "yes" for n in triv),
         "nontrivial_none_2design": all(types[n] == "no" for n in nontriv),
         "every_row_rank_plus_corank_eq_v": all(r["rank_plus_corank"] for r in checked),
-        "stated_split_13_4_matches": (len(triv) == 13 and len(nontriv) == 4),
+        "text_claims": text_claims(text, len(checked), len(triv), len(nontriv)),
         "mismatch_fields": [
             {"line": r["line"], "name": r["name"], "field": f, "detail": v}
             for r in checked for f, v in r["fields"].items()

@@ -1,0 +1,245 @@
+{
+ "experiment": "w35-2ovoid-20261201/independent_struct",
+ "board": {
+  "points": 156,
+  "lines": 156,
+  "points_per_line": 6,
+  "field": "F_5",
+  "form": "x0*y1-x1*y0+x2*y3-x3*y2",
+  "ovoid_source": "research/experiments/cis-constant-intersection-20261201/output/w35_ovoid.json"
+ },
+ "stored_object_verified": {
+  "is_2ovoid": true,
+  "size": 52,
+  "line_histogram": {
+   "2": 156
+  }
+ },
+ "hypotheses": [
+  {
+   "name": "(a) a 2-ovoid is the union of two ovoids (two 26-point sets meeting every line in exactly 1)",
+   "verdict": "False",
+   "evidence": "Exhaustive block-driven exact search over all point sets with exactly 1 point on each of the 156 lines: 0 solutions, search COMPLETE (530 nodes, 0.481 s). No 26-point ovoid exists in W(3,5), so a 52-point 2-ovoid can never be written as the union of two of them (incidence count 26*6 = 156 = number of lines is satisfiable numerically, but no exact solution exists). Independent confirmation: the 26+26 split graph of the stored object is non-bipartite, i.e. it cannot even be 2-coloured with one point per line (see (d))."
+  },
+  {
+   "name": "(b) a 2-ovoid is the symmetric difference of two 3-ovoids (78-point hemisystems)",
+   "verdict": "False",
+   "evidence": "Two 3-ovoids A,B found by simulated annealing and verified (78 points, every line exactly 3): {'3': 156} and {'3': 156}. A xor B has 80 points with per-line counts {'0': 5, '2': 66, '4': 81, '6': 4} - only 66/156 lines carry exactly 2 points, so it is neither a 2-ovoid nor a 4-ovoid. General obstruction: for 3-ovoids |A^B cap L| = 6 - 2|A cap B cap L| is even, so A^B is a 2-ovoid only if A cap B is a 2-ovoid, and then A minus (A cap B) would be a 26-point ovoid (impossible, (a)); A^B is a 4-ovoid only if A cap B is an ovoid (impossible). Candidate family: 0 of the tested symmetric differences equal the stored 2-ovoid, and only 66 of the 156 line conditions are met by the best pair."
+  },
+  {
+   "name": "(c) a 2-ovoid is the point set of a GQ(2,4) subquadrangle",
+   "verdict": "False",
+   "evidence": "Size obstruction: |O| = 52, a subquadrangle of order (2,4) has (s+1)(st+1) = 27 points, so |O cap S| <= 27 < 52 for every such S. Stronger: W(3,5) contains NO GQ(2,4) subquadrangle at all. The necessary 0/1 design conditions (27 points; no ambient line with 4 or more points; exactly (t+1)(st+1) = 45 lines with exactly 3 points; each point of S on exactly t+1 = 5 of them) were encoded as a MILP and HiGHS proved them INFEASIBLE (status 2, 'The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)', 0.02 s); the dual order (4,2) is also infeasible (status 2). Model sanity: the (5,5) instance is feasible (HiGHS status 0). This contradicts the task's premise that W(3,5) contains GQ(2,4) subquadrangles."
+  },
+  {
+   "name": "(d) a 2-ovoid is a union of two disjoint 1-systems / spreads (26-point partial ovoids)",
+   "verdict": "False",
+   "evidence": "Premise corrected: spreads of W(3,5) DO exist. A complete census (exhaustive exact search, 94862 nodes, complete) finds exactly 300 spreads and each was verified to be 26 pairwise skew lines covering all 156 points; the maximum partial spread is exactly 26 (0/1 MILP optimum, attained, pairwise skew, covers 156 points). What fails is the 26+26 split: the line-pair graph on the 52 points (one edge per line: 156 edges, degrees [6], 1 component) is non-bipartite (odd cycle [87, 117]), so no 2-colouring and no division into two 26-point partial ovoids exists; such a division would make each half meet every line in exactly 1 point, i.e. an ovoid, which does not exist. Every spread nevertheless meets the 2-ovoid in exactly 2 points on each of its 26 lines (trivially, every line does)."
+  },
+  {
+   "name": "(e) the 2-ovoid is invariant under a large group; is its setwise stabiliser at least as large as that of a 3-ovoid?",
+   "verdict": "True (comparative only: stabiliser order 8 is not 'large' in absolute terms)",
+   "evidence": "Generating set of Sp(4,5) used: 6 symplectic transvections (tau_e0..tau_e3, tau_{e0+e2}, tau_{e1+e3}) plus diag(2,3,1,1), diag(1,1,2,3), the index swap and a block rotation; all 10 matrices verify M J M^t = J and preserve the 156 lines, and the group they generate is transitive on points (orbit 156) with point-stabiliser orbits {1} u [30, 125] (rank 3, as for Sp(4,5)). Lower bound from the generating set: of 2488 words of length <= 3 (generators and inverses) exactly 1 stabilises the 2-ovoid (the identity) and 1 stabilises the 3-ovoid; capped orbit BFS gives at least 90702 distinct images of the 2-ovoid and at least 93812 of the 3-ovoid (just a lower bound). EXACT values from the exhaustive transport search (validated on 5/5 known group images): setwise stabiliser in Sp(4,5) of the stored 2-ovoid = 8 (4 projective elements x (+-1)), so orbit size 1170000; of the 3-ovoid = 2 (1 projective), orbit size 4680000. A 2-ovoid from the second orbit has stabiliser 12 (orbit 780000). So the 2-ovoid's stabiliser is 4x bigger than the 3-ovoid's but is a tiny group of order 8 - not a 'large group' invariant."
+  },
+  {
+   "name": "(f) the complement of a 2-ovoid is again a 2-ovoid (2-ovoids come in complement pairs)",
+   "verdict": "False",
+   "evidence": "Complement has 104 points and meets every line in exactly 4 points (line histogram {'4': 156}), i.e. it is a 4-ovoid; 52 != 104, so it is not a 2-ovoid."
+  },
+  {
+   "name": "(g) constant intersection with non-isotropic 2-spaces (4-point sets)",
+   "verdict": "False",
+   "evidence": "F_5^4 has 806 two-dimensional subspaces: 156 totally isotropic (= the lines of the GQ, each met in exactly 2 points, constant) and 650 non-isotropic. Wording correction: a non-isotropic 2-space carries 5+1 = 6 points of W(3,5), not 4 (its restricted form is non-degenerate, so no two of its 6 points are orthogonal). Distribution of |O cap P| over the 650 non-isotropic 2-spaces: {'0': 88, '1': 168, '2': 138, '3': 168, '4': 88} - not constant. Over the 9750 four-point subsets of non-isotropic 2-spaces: {'0': 2298, '1': 3288, '2': 2868, '3': 1208, '4': 88} - not constant."
+  }
+ ],
+ "second_2ovoid_found": true,
+ "second_2ovoid_search": {
+  "method": "fix the first 5 points of the stored 2-ovoid and run the exact block-driven DFS for all 52-point sets meeting every line in 2 points",
+  "forced_points": [
+   0,
+   6,
+   16,
+   20,
+   24
+  ],
+  "completions": 2420,
+  "search_complete": true,
+  "nodes": 8480,
+  "seconds": 7.695,
+  "new_sets_captured": 5
+ },
+ "invariants_compared": {
+  "stored_object": {
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "is_2ovoid": true
+  },
+  "identical": {
+   "verdict": false,
+   "note": "the new 2-ovoids are different point sets",
+   "intersection_sizes_with_stored": [
+    26,
+    22,
+    26,
+    28,
+    28
+   ]
+  },
+  "same_orbit_under_Sp45": {
+   "indices_in_same_orbit": [
+    0
+   ],
+   "indices_in_other_orbit": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "method": "exhaustive transport search: all 52*51*(+-) anchor pairs x all bijections of the 6-point pencil, scalars solved from lambda_i lambda_j B(w_i,w_j)=B(v_i,v_j), unique linear map built on a basis and verified symplectic and set-exact",
+   "validation": "5/5 random known Sp(4,5)-images of the stored 2-ovoid were recovered",
+   "witness_matrices_same_orbit": [
+    [
+     [
+      0,
+      2,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      2,
+      4
+     ],
+     [
+      0,
+      0,
+      4,
+      3
+     ],
+     [
+      0,
+      1,
+      4,
+      2
+     ]
+    ]
+   ]
+  },
+  "stabiliser_orders": {
+   "stored_2ovoid": 8,
+   "new_2ovoid_same_orbit": 8,
+   "new_2ovoid_other_orbit": 12,
+   "three_ovoid": 2,
+   "order_Sp45": 9360000
+  },
+  "orbit_sizes": {
+   "stored_2ovoid": 1170000,
+   "new_2ovoid_other_orbit": 780000,
+   "three_ovoid": 4680000
+  },
+  "induced_collinearity_graph": [
+   {
+    "index": "stored",
+    "degrees": [
+     6
+    ],
+    "n_edges": 156,
+    "common_neighbour_hist": {
+     "0": 684,
+     "1": 504,
+     "2": 138
+    },
+    "triangles": 0
+   },
+   {
+    "index": "new1",
+    "degrees": [
+     6
+    ],
+    "n_edges": 156,
+    "common_neighbour_hist": {
+     "0": 684,
+     "1": 504,
+     "2": 138
+    },
+    "triangles": 0
+   },
+   {
+    "index": "new2",
+    "degrees": [
+     6
+    ],
+    "n_edges": 156,
+    "common_neighbour_hist": {
+     "0": 720,
+     "1": 432,
+     "2": 174
+    },
+    "triangles": 0
+   },
+   {
+    "index": "new3",
+    "degrees": [
+     6
+    ],
+    "n_edges": 156,
+    "common_neighbour_hist": {
+     "0": 684,
+     "1": 504,
+     "2": 138
+    },
+    "triangles": 0
+   },
+   {
+    "index": "new4",
+    "degrees": [
+     6
+    ],
+    "n_edges": 156,
+    "common_neighbour_hist": {
+     "0": 684,
+     "1": 504,
+     "2": 138
+    },
+    "triangles": 0
+   },
+   {
+    "index": "new5",
+    "degrees": [
+     6
+    ],
+    "n_edges": 156,
+    "common_neighbour_hist": {
+     "0": 684,
+     "1": 504,
+     "2": 138
+    },
+    "triangles": 0
+   }
+  ],
+  "line_histogram_of_new_2ovoids": [
+   {
+    "2": 156
+   },
+   {
+    "2": 156
+   },
+   {
+    "2": 156
+   },
+   {
+    "2": 156
+   },
+   {
+    "2": 156
+   }
+  ],
+  "distinct_2ovoids": {
+   "at_least_orbit_size": 1170000,
+   "note": "the Sp(4,5)-orbit of the stored 2-ovoid alone contains 1170000 2-ovoids; the five new objects found through the 5 fixed points show that at least one further orbit exists"
+  }
+ }
+}

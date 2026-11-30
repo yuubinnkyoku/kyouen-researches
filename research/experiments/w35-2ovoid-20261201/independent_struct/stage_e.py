@@ -255,8 +255,8 @@ def stage_e():
     out["n_neighbours_of_point"] = len(nbr)
     q = nbr[0]
     # orbit of the ordered pair (0,q) projected on the second coordinate
-    seen = {(0, 0)}
-    frontier = [(0, 0)]
+    seen = {(0, q)}
+    frontier = [(0, q)]
     while frontier:
         new = []
         for (a, b) in frontier:
@@ -283,7 +283,7 @@ def stage_e():
                         seen2.add(st)
                         new.append(st)
             frontier = new
-        sz = len({b for (a, b) in seen2})
+        sz = len({b for (a, b) in seen2 if a == 0})
         orbsets.setdefault(sz, []).append(x)
     out["point_stabiliser_orbit_sizes"] = sorted(orbsets)
     out["point_stabiliser_orbit_representatives"] = {

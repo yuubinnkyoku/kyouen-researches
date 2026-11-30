@@ -1,0 +1,1860 @@
+{
+ "audit": {
+  "title": "Consistency audit of K1472 and K1473 against their artifacts and against independent recomputation",
+  "generated_at": "2026-12-01T04:10:37.533845+09:00",
+  "directory": "research/experiments/w35-2ovoid-20261201/independent_audit",
+  "pinned_items": [
+   {
+    "path": "research/knowledge/items/K1472-constant-intersection-spectrum.md",
+    "sha256": "64031923BB225A79A3AEA74754CA2B87B38F084F6E9F63348862CEB5BE690957",
+    "bytes": 10745,
+    "lines": 181,
+    "mtime": "2026-12-01T04:07:26.372195+09:00"
+   },
+   {
+    "path": "research/knowledge/items/K1473-w35-two-ovoid.md",
+    "sha256": "736F6B82DCA486819D0FBE2CB5BCD8F78F6A6769EF273E6784A33C2DF851617A",
+    "bytes": 8531,
+    "lines": 130,
+    "mtime": "2026-12-01T04:10:27.687435+09:00"
+   }
+  ],
+  "edit_history_note": "both items were edited by another agent while this audit ran; the pinned sha256 values above are the versions audited. Observed K1472 hashes during the audit: 62A8AB3F… (17-row table), 2F74300F… (W(3,7) row added, lone CR in 'ank(A)'), 64031923… (final). Observed K1473 hashes: (80-line version), 44258FC6…, BA95E367… (final).",
+  "claims_checked": 72,
+  "mismatches": 4,
+  "partial": 1,
+  "unverifiable": 2,
+  "method": "boards rebuilt from F_q definitions in s10_recompute.py / s14_extra.py; exhaustive 2^v enumeration for v<=15; exact rational rank; numpy spectra of the collinearity graphs; DFS replication of the parent's own algorithm in s11_replicate_dfs.py"
+ },
+ "claims": [
+  {
+   "id": "K1472-001",
+   "item": "K1472",
+   "locator": "L61 scope",
+   "quote": "および 18 盤での計算",
+   "claim": "18 boards are computed in this item.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "table has 18 rows (17 complete + W(3,7) partial): computed from the item text"
+  },
+  {
+   "id": "K1472-002",
+   "item": "K1472",
+   "locator": "L62 evidence",
+   "quote": "PG(2,2)/(2,3)、AG(2,2)/(2,3)、AG(3,2)、AG(4,2)、W_11、W_12、W_22、W_23、W_24 の 11 盤と M(3)・M(5) が CIS = {0, k}（計 13 盤、すべて 2-設計）",
+   "claim": "13 boards have CIS={0,k} (11 listed + M(3), M(5)); all are 2-designs.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/output/cis_small_boards.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_small_designs/result.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_w24/result.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_w2223/result.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_misc/result.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_planes/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "11 + 2 = 13 = number of trivial table rows"
+  },
+  {
+   "id": "K1472-003",
+   "item": "K1472",
+   "locator": "L62 evidence",
+   "quote": "2-設計でない doily（余階数 5）・W(3,3)（15）・3x3 rook（4）・2x2x2 cube（1）が非自明",
+   "claim": "coranks 5, 15, 4, 1 for the four non-2-design boards.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_misc/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": ""
+  },
+  {
+   "id": "K1472-004",
+   "item": "K1472",
+   "locator": "L62 evidence",
+   "quote": "W(3,7) は rank 225・余階数 175",
+   "claim": "W(3,7) has rank 225, corank 175.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_w37/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/extra_checks.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/text_claims.json"
+   ],
+   "note": "closed forms 1+7*8^2/2=225, 7*(7^2+1)/2=175; srg(400,56,6,8) gives mult(-8)=175"
+  },
+  {
+   "id": "K1472-005",
+   "item": "K1472",
+   "locator": "L62 evidence",
+   "quote": "W(3,3) の余階数 15 は共線グラフの固有値 −4 の重複度に一致する",
+   "claim": "corank(A)=15 equals the multiplicity of eigenvalue -4 of the collinearity graph.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/text_claims.json"
+   ],
+   "note": "numpy spectrum: 12^1, 2^24, (-4)^15"
+  },
+  {
+   "id": "K1472-006",
+   "item": "K1472",
+   "locator": "L80-86 §天井",
+   "quote": "K(s) = s·b/r が達成される  ⟺  s ∈ CIS(盤)",
+   "claim": "ceiling attainment iff s in CIS.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_theory/theory_check.json"
+   ],
+   "note": "double count t*b = sum |S cap B| = r|S|"
+  },
+  {
+   "id": "K1472-007",
+   "item": "K1472",
+   "locator": "L92-101 §主定理",
+   "quote": "A^T A = (r − λ) I + λ J",
+   "claim": "Gram identity for 2-designs.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_small_designs/result.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_planes/result.json"
+   ],
+   "note": "verified on every 2-design board (gram_certificate fields)"
+  },
+  {
+   "id": "K1472-008",
+   "item": "K1472",
+   "locator": "L99-101 §主定理",
+   "quote": "右辺は固有値 r − λ > 0 と r − λ + λv = rk > 0 を持つ正定値行列なので rank(A) = v",
+   "claim": "rank(A)=v for 2-designs with lambda<r.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_small_designs/result.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_planes/result.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_w24/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "rank=v found for all 13 trivial boards"
+  },
+  {
+   "id": "K1472-009",
+   "item": "K1472",
+   "locator": "L109-110 §主定理",
+   "quote": "`λ` が一定でない構造（共線対だけが 1 本のブロックに含まれる一般四角形など）だけが接続行列を特異にし、核の中に 0/1 ベクトルを持ちうる。",
+   "claim": "Only structures with non-constant lambda can make A singular.",
+   "verdict": "MISMATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "counterexample: the uniform board with b=1 block = all v points has constant lambda=r=1 and incidence rank 1 < v; the item's own L180 admits the lambda=r degenerate case"
+  },
+  {
+   "id": "K1472-010",
+   "item": "K1472",
+   "locator": "L120 §モーメント",
+   "quote": "射影平面は `q+1 | t` から",
+   "claim": "for PG(2,q), integrality forces q+1 | t.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/text_claims.json"
+   ],
+   "note": "admissible t = {0,k} for q=2,3,5 (gcd(b,r)=1)"
+  },
+  {
+   "id": "K1472-011",
+   "item": "K1472",
+   "locator": "L121 §モーメント",
+   "quote": "アフィン平面は 2 点モーメントから `t = q` が出る",
+   "claim": "for AG(2,q) the j=2 moment forces t=q.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/text_claims.json"
+   ],
+   "note": "j2 roots {0,q} for q=2,3"
+  },
+  {
+   "id": "K1472-012",
+   "item": "K1472",
+   "locator": "L122 §モーメント",
+   "quote": "`j=2` が `66t = 528`",
+   "claim": "W_24 j=2 moment reduces to 66t=528.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/text_claims.json"
+   ],
+   "note": "lambda2*C(3t,2)-b*C(t,2) = -(t/2)(66t-528)"
+  },
+  {
+   "id": "K1472-013",
+   "item": "K1472",
+   "locator": "L122 §モーメント",
+   "quote": "`j=3` が `32t² − 285t + 232 = 0` を与え、解は `t = 0, 8` のみ",
+   "claim": "W_24 j=3 moment is 32t^2-285t+232=0 with integer solutions t=0,8 only.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/text_claims.json"
+   ],
+   "note": "j3 = -t(32t^2-285t+232); roots 8 and 29/32"
+  },
+  {
+   "id": "K1472-014",
+   "item": "K1472",
+   "locator": "L123-124 §モーメント",
+   "quote": "W_22 では `j=1` が t=1,2,4,5 を落とし、`t=3` を落とすには `j=2` が要る（`77·C(3,2) = 231 ≠ 5·C(11,2) = 275`）",
+   "claim": "W_22: j=1 kills t=1,2,4,5; j=2 kills t=3 (231 != 275).",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/text_claims.json"
+   ],
+   "note": "|S| = 11t/3 integral iff 3|t; 77*C(3,2)=231, 5*C(11,2)=275"
+  },
+  {
+   "id": "K1472-015",
+   "item": "K1472",
+   "locator": "L149 §実測",
+   "quote": "CIS が自明な 13 盤はすべて 2-設計。非自明な 5 盤（doily・W(3,3)・3x3 rook・cube・W(3,7)）はすべて 2-設計でない。",
+   "claim": "13 trivial rows all 2-designs; 5 nontrivial rows all non-2-designs.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/output/cis_small_boards.json",
+    "research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_misc/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/extra_checks.json"
+   ],
+   "note": "computed split exactly 13/5"
+  },
+  {
+   "id": "K1472-016",
+   "item": "K1472",
+   "locator": "L151 §実測",
+   "quote": "立方体盤（面と対角面の 12 枚）の t=2 はちょうど 2 個で、**立方体に内接する 2 個の正四面体**である",
+   "claim": "cube board: exactly 2 constant-intersection sets at t=2, the two inscribed tetrahedra.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_misc/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "counts {0:1,2:2,4:1}; sets [0,3,5,6] and [1,2,4,7]"
+  },
+  {
+   "id": "K1472-017",
+   "item": "K1472",
+   "locator": "L152 §実測",
+   "quote": "AG(3,2) の 14 枚（アフィン平面）に増やすと rank が 7 から 8 に上がり、この 2 個が消えて CIS = {0,4} になる",
+   "claim": "cube subset of the 14 AG(3,2) planes: rank 7->8 and the two t=2 sets disappear.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_misc/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "cube subset of AG(3,2); extra blocks are exactly the 2 tetrahedra; rank 8"
+  },
+  {
+   "id": "K1472-018",
+   "item": "K1472",
+   "locator": "L153 §実測",
+   "quote": "非自明側でも全 t が入るとは限らない（W(3,3) は t=1 と t=3 が落ちる）",
+   "claim": "W(3,3) misses t=1 and t=3.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json"
+   ],
+   "note": "counts {0:1,2:432,4:1}"
+  },
+  {
+   "id": "K1472-019",
+   "item": "K1472",
+   "locator": "L165-166 §GQ",
+   "quote": "閉じた形は `rank(A) = 1 + q(q+1)²/2`、`余階数 = q(q²+1)/2`",
+   "claim": "closed forms for GQ(q,q).",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/extra_checks.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/text_claims.json"
+   ],
+   "note": "q=2: 10/5; q=3: 25/15; q=5: 91/65; q=7: 225/175 - all equal to the computed ranks"
+  },
+  {
+   "id": "K1472-020",
+   "item": "K1472",
+   "locator": "L167 §GQ",
+   "quote": "doily（srg(15,6,1,3)、固有値 6, 1⁹, (−3)⁵）で 5",
+   "claim": "doily corank 5 = mult(-3).",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/text_claims.json",
+    "research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json"
+   ],
+   "note": "numpy: 6^1, 1^9, (-3)^5; corank 5"
+  },
+  {
+   "id": "K1472-021",
+   "item": "K1472",
+   "locator": "L168 §GQ",
+   "quote": "W(3,3)（srg(40,12,2,4)、固有値 12, 2²⁴, (−4)¹⁵）で 15",
+   "claim": "W(3,3) corank 15 = mult(-4).",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/text_claims.json",
+    "research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json"
+   ],
+   "note": "numpy: 12^1, 2^24, (-4)^15; corank 15"
+  },
+  {
+   "id": "K1472-022",
+   "item": "K1472",
+   "locator": "L169 §GQ",
+   "quote": "W(3,3) の 15 次元核が 432 個のヘミシステムを運んでいる",
+   "claim": "W(3,3) has 432 hemisystems (2-ovoids) in a 15-dimensional kernel.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/w33_hemisystem_census.json",
+    "research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json"
+   ],
+   "note": "independent DFS enumeration: exactly 432 distinct 2-ovoids, 5994 nodes"
+  },
+  {
+   "id": "K1472-023",
+   "item": "K1472",
+   "locator": "L174 §限界",
+   "quote": "（本項は 18 盤の計算で確定させた）",
+   "claim": "the item's determinations rest on 18 boards.",
+   "verdict": "PARTIAL",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_w37/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/extra_checks.json",
+    {
+     "rows": 18,
+     "trivial": 13,
+     "nontrivial": 5,
+     "scope_rows_claim": 18,
+     "scope_matches_rows": true,
+     "heading_rows_claim": 18,
+     "heading_matches_rows": true,
+     "limits_rows_claim": 18,
+     "limits_matches_rows": true,
+     "split_claim": [
+      13,
+      5
+     ],
+     "split_matches": true,
+     "evidence_claim": [
+      11,
+      13
+     ],
+     "evidence_matches": true
+    }
+   ],
+   "note": "17 boards fully determined; W(3,7) row is explicitly partial (CIS >= {0,4,8}), so '18 盤 ... 確定' overstates by one board"
+  },
+  {
+   "id": "K1472-024",
+   "item": "K1472",
+   "locator": "L175 §限界",
+   "quote": "W(3,5) は CIS = {0,2,3,4,6}（t=1,5 が空）。偶数 m は Bamberg–Law–Penttila 2009 定理 5.1、m=3 は CCE-M 2008 の hemisystem による。",
+   "claim": "CIS(W(3,5))={0,2,3,4,6}; even m from BLP 2009 Thm 5.1, m=3 from CCE-M hemisystem.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_lit/scratch/blt2009.txt",
+    "research/experiments/cis-constant-intersection-20261201/independent_lit/LIT.md"
+   ],
+   "note": "BLP Thm 5.1 (2-ovoids for odd q) and Cor 5.2 (partition, all even m) quoted at blt2009.txt L285-332; CCE-M 2008 gives (q+1)/2=3 ovoids"
+  },
+  {
+   "id": "K1472-025",
+   "item": "K1472",
+   "locator": "L176 §限界",
+   "quote": "W(3,7) は m=4（200 点）を構成済みで CIS ⊇ {0,4,8}。m=2,3,5,6 は未決。",
+   "claim": "for W(3,7) only m=4 is known and m=2,3,5,6 are undetermined.",
+   "verdict": "MISMATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_w37/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/extra_checks.json",
+    "research/experiments/w35-2ovoid-20261201/independent_lit/scratch/blt2009.txt"
+   ],
+   "note": "m=2 is known to exist for every odd q by BLP 2009 Thm 5.1 (cited at L175), and m=6=q+1 is the trivial full set; only m=3 and m=5 are open (and they are equivalent by complementation)"
+  },
+  {
+   "id": "K1472-026",
+   "item": "K1472",
+   "locator": "L176 §限界",
+   "quote": "175 次元の (−8) 固有空間",
+   "claim": "W(3,7) kernel dimension 175 = mult(-8).",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/extra_checks.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/text_claims.json"
+   ],
+   "note": "numpy: 56^1, 6^224, (-8)^175"
+  },
+  {
+   "id": "K1472-027",
+   "item": "K1472",
+   "locator": "L177-178 §限界",
+   "quote": "ペナルティ `Σ_L (Σ z_p + 8−2m)²` の最小化（m=4 では最大カット相当）",
+   "claim": "z=2x-1 turns the m-ovoid condition into this penalty; m=4 is a max-cut instance.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_w37/result.json"
+   ],
+   "note": "sum_{p in L} z_p = 2|L cap S| - 8, so the penalty is 0 iff |L cap S| = m; for m=4 the shift vanishes"
+  },
+  {
+   "id": "K1472-028",
+   "item": "K1472",
+   "locator": "L180 §限界",
+   "quote": "2-設計の障害定理は `λ < r` を仮定する（自明な設計では `λ = r` で CIS は `{0,k}` のまま）",
+   "claim": "the obstruction theorem needs lambda<r; the trivial design still has CIS={0,k}.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "k=v implies CIS={0,v}"
+  },
+  {
+   "id": "K1472-029",
+   "item": "K1472",
+   "locator": "L130 table row",
+   "quote": "| PG(2,2) | 7 | 7 | 3 | yes | 7 | 0 | {0,3} | 1, 1 |",
+   "claim": "table row PG(2,2) matches the recorded data cell by cell.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_planes/result.json",
+    "research/experiments/cis-constant-intersection-20261201/output/cis_small_boards.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "field verdicts: {'v': 'MATCH', 'b': 'MATCH', 'k': 'MATCH', 'rank': 'MATCH', 'corank': 'MATCH', 'cis': 'MATCH', 'counts': 'MATCH', '2design': 'MATCH'}"
+  },
+  {
+   "id": "K1472-030",
+   "item": "K1472",
+   "locator": "L131 table row",
+   "quote": "| PG(2,3) | 13 | 13 | 4 | yes | 13 | 0 | {0,4} | 1, 1 |",
+   "claim": "table row PG(2,3) matches the recorded data cell by cell.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_planes/result.json",
+    "research/experiments/cis-constant-intersection-20261201/output/cis_small_boards.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "field verdicts: {'v': 'MATCH', 'b': 'MATCH', 'k': 'MATCH', 'rank': 'MATCH', 'corank': 'MATCH', 'cis': 'MATCH', 'counts': 'MATCH', '2design': 'MATCH'}"
+  },
+  {
+   "id": "K1472-031",
+   "item": "K1472",
+   "locator": "L132 table row",
+   "quote": "| AG(2,2) | 4 | 6 | 2 | yes | 4 | 0 | {0,2} | 1, 1 |",
+   "claim": "table row AG(2,2) matches the recorded data cell by cell.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_planes/result.json",
+    "research/experiments/cis-constant-intersection-20261201/output/cis_small_boards.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "field verdicts: {'v': 'MATCH', 'b': 'MATCH', 'k': 'MATCH', 'rank': 'MATCH', 'corank': 'MATCH', 'cis': 'MATCH', 'counts': 'MATCH', '2design': 'MATCH'}"
+  },
+  {
+   "id": "K1472-032",
+   "item": "K1472",
+   "locator": "L133 table row",
+   "quote": "| AG(2,3) | 9 | 12 | 3 | yes | 9 | 0 | {0,3} | 1, 1 |",
+   "claim": "table row AG(2,3) matches the recorded data cell by cell.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_planes/result.json",
+    "research/experiments/cis-constant-intersection-20261201/output/cis_small_boards.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "field verdicts: {'v': 'MATCH', 'b': 'MATCH', 'k': 'MATCH', 'rank': 'MATCH', 'corank': 'MATCH', 'cis': 'MATCH', 'counts': 'MATCH', '2design': 'MATCH'}"
+  },
+  {
+   "id": "K1472-033",
+   "item": "K1472",
+   "locator": "L134 table row",
+   "quote": "| AG(3,2) 4 点 | 8 | 14 | 4 | yes | 8 | 0 | {0,4} | 1, 1 |",
+   "claim": "table row AG(3,2) 4 点 matches the recorded data cell by cell.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_misc/result.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_small_designs/result.json",
+    "research/experiments/cis-constant-intersection-20261201/output/cis_small_boards.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "field verdicts: {'v': 'MATCH', 'b': 'MATCH', 'k': 'MATCH', 'rank': 'MATCH', 'corank': 'MATCH', 'cis': 'MATCH', 'counts': 'MATCH', '2design': 'MATCH'}"
+  },
+  {
+   "id": "K1472-034",
+   "item": "K1472",
+   "locator": "L135 table row",
+   "quote": "| AG(4,2) 4 点 | 16 | 140 | 4 | yes | 16 | 0 | {0,4} | 1, 1 |",
+   "claim": "table row AG(4,2) 4 点 matches the recorded data cell by cell.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_misc/result.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_small_designs/result.json"
+   ],
+   "note": "field verdicts: {'v': 'MATCH', 'b': 'MATCH', 'k': 'MATCH', 'rank': 'MATCH', 'corank': 'MATCH', 'cis': 'MATCH', 'counts': 'MATCH', '2design': 'MATCH'}"
+  },
+  {
+   "id": "K1472-035",
+   "item": "K1472",
+   "locator": "L136 table row",
+   "quote": "| W_11 = 4-(11,5,1) | 11 | 66 | 5 | yes | 11 | 0 | {0,5} | 1, 1 |",
+   "claim": "table row W_11 = 4-(11,5,1) matches the recorded data cell by cell.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_small_designs/result.json"
+   ],
+   "note": "field verdicts: {'v': 'MATCH', 'b': 'MATCH', 'k': 'MATCH', 'rank': 'MATCH', 'corank': 'MATCH', 'cis': 'MATCH', 'counts': 'MATCH', '2design': 'MATCH'}"
+  },
+  {
+   "id": "K1472-036",
+   "item": "K1472",
+   "locator": "L137 table row",
+   "quote": "| W_12 = S(5,6,12) | 12 | 132 | 6 | yes | 12 | 0 | {0,6} | 1, 1 |",
+   "claim": "table row W_12 = S(5,6,12) matches the recorded data cell by cell.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_small_designs/result.json"
+   ],
+   "note": "field verdicts: {'v': 'MATCH', 'b': 'MATCH', 'k': 'MATCH', 'rank': 'MATCH', 'corank': 'MATCH', 'cis': 'MATCH', 'counts': 'MATCH', '2design': 'MATCH'}"
+  },
+  {
+   "id": "K1472-037",
+   "item": "K1472",
+   "locator": "L138 table row",
+   "quote": "| W_22 = S(3,6,22) | 22 | 77 | 6 | yes | 22 | 0 | {0,6} | 1, 1 |",
+   "claim": "table row W_22 = S(3,6,22) matches the recorded data cell by cell.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_w2223/result.json"
+   ],
+   "note": "field verdicts: {'v': 'MATCH', 'b': 'MATCH', 'k': 'MATCH', 'rank': 'MATCH', 'corank': 'MATCH', 'cis': 'MATCH', 'counts': 'MATCH', '2design': 'MATCH'}"
+  },
+  {
+   "id": "K1472-038",
+   "item": "K1472",
+   "locator": "L139 table row",
+   "quote": "| W_23 = S(4,7,23) | 23 | 253 | 7 | yes | 23 | 0 | {0,7} | 1, 1 |",
+   "claim": "table row W_23 = S(4,7,23) matches the recorded data cell by cell.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_w2223/result.json"
+   ],
+   "note": "field verdicts: {'v': 'MATCH', 'b': 'MATCH', 'k': 'MATCH', 'rank': 'MATCH', 'corank': 'MATCH', 'cis': 'MATCH', 'counts': 'MATCH', '2design': 'MATCH'}"
+  },
+  {
+   "id": "K1472-039",
+   "item": "K1472",
+   "locator": "L140 table row",
+   "quote": "| W_24 = S(5,8,24) | 24 | 759 | 8 | yes | 24 | 0 | {0,8} | 1, 1 |",
+   "claim": "table row W_24 = S(5,8,24) matches the recorded data cell by cell.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_w24/result.json"
+   ],
+   "note": "field verdicts: {'v': 'MATCH', 'b': 'MATCH', 'k': 'MATCH', 'rank': 'MATCH', 'corank': 'MATCH', 'cis': 'MATCH', 'counts': 'MATCH', '2design': 'MATCH'}"
+  },
+  {
+   "id": "K1472-040",
+   "item": "K1472",
+   "locator": "L141 table row",
+   "quote": "| M(3) 反転平面 | 10 | 30 | 4 | yes | 10 | 0 | {0,4} | 1, 1 |",
+   "claim": "table row M(3) 反転平面 matches the recorded data cell by cell.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_misc/result.json"
+   ],
+   "note": "field verdicts: {'v': 'MATCH', 'b': 'MATCH', 'k': 'MATCH', 'rank': 'MATCH', 'corank': 'MATCH', 'cis': 'MATCH', 'counts': 'MATCH', '2design': 'MATCH'}"
+  },
+  {
+   "id": "K1472-041",
+   "item": "K1472",
+   "locator": "L142 table row",
+   "quote": "| M(5) 反転平面 | 26 | 130 | 6 | yes | 26 | 0 | {0,6} | 1, 1 |",
+   "claim": "table row M(5) 反転平面 matches the recorded data cell by cell.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_misc/result.json"
+   ],
+   "note": "field verdicts: {'v': 'MATCH', 'b': 'MATCH', 'k': 'MATCH', 'rank': 'MATCH', 'corank': 'MATCH', 'cis': 'MATCH', 'counts': 'MATCH', '2design': 'MATCH'}"
+  },
+  {
+   "id": "K1472-042",
+   "item": "K1472",
+   "locator": "L143 table row",
+   "quote": "| doily GQ(2,2) | 15 | 15 | 3 | no | 10 | **5** | {0,1,2,3} | 1, 6, 6, 1 |",
+   "claim": "table row doily GQ(2,2) matches the recorded data cell by cell.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+    "research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json",
+    "research/experiments/cis-constant-intersection-20261201/output/cis_small_boards.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "field verdicts: {'v': 'MATCH', 'b': 'MATCH', 'k': 'MATCH', 'rank': 'MATCH', 'corank': 'MATCH', 'cis': 'MATCH', 'counts': 'MATCH', '2design': 'MATCH'}"
+  },
+  {
+   "id": "K1472-043",
+   "item": "K1472",
+   "locator": "L144 table row",
+   "quote": "| W(3,3) | 40 | 40 | 4 | no | 25 | **15** | {0,2,4} | 1, 432, 1 |",
+   "claim": "table row W(3,3) matches the recorded data cell by cell.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+    "research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json"
+   ],
+   "note": "field verdicts: {'v': 'MATCH', 'b': 'MATCH', 'k': 'MATCH', 'rank': 'MATCH', 'corank': 'MATCH', 'cis': 'MATCH', 'counts': 'MATCH', '2design': 'MATCH'}"
+  },
+  {
+   "id": "K1472-044",
+   "item": "K1472",
+   "locator": "L145 table row",
+   "quote": "| 3x3 rook | 9 | 6 | 3 | no | 5 | **4** | {0,1,2,3} | 1, 6, 6, 1 |",
+   "claim": "table row 3x3 rook matches the recorded data cell by cell.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_misc/result.json",
+    "research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json",
+    "research/experiments/cis-constant-intersection-20261201/output/cis_small_boards.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "field verdicts: {'v': 'MATCH', 'b': 'MATCH', 'k': 'MATCH', 'rank': 'MATCH', 'corank': 'MATCH', 'cis': 'MATCH', 'counts': 'MATCH', '2design': 'MATCH'}"
+  },
+  {
+   "id": "K1472-045",
+   "item": "K1472",
+   "locator": "L146 table row",
+   "quote": "| 2x2x2 cube（12 面相平面） | 8 | 12 | 4 | no | 7 | **1** | {0,2,4} | 1, 2, 1 |",
+   "claim": "table row 2x2x2 cube（12 面相平面） matches the recorded data cell by cell.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_misc/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "field verdicts: {'v': 'MATCH', 'b': 'MATCH', 'k': 'MATCH', 'rank': 'MATCH', 'corank': 'MATCH', 'cis': 'MATCH', 'counts': 'MATCH', '2design': 'MATCH'}"
+  },
+  {
+   "id": "K1472-046",
+   "item": "K1472",
+   "locator": "L147 table row",
+   "quote": "| W(3,7)（部分） | 400 | 400 | 8 | no | 225 | **175** | ⊇ {0,4,8} | m=4 を構成 |",
+   "claim": "table row W(3,7)（部分） matches the recorded data cell by cell.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/extra_checks.json"
+   ],
+   "note": "field verdicts: {'v': 'MATCH', 'b': 'MATCH', 'k': 'MATCH', 'rank': 'MATCH', 'corank': 'MATCH', 'cis': 'MATCH', 'counts': 'N/A (partial row)', '2design': 'MATCH'}"
+  },
+  {
+   "id": "K1473-047",
+   "item": "K1473",
+   "locator": "L40 scope",
+   "quote": "W(3,5) = GQ(5,5)（156 点、156 直線、各直線 6 点）",
+   "claim": "W(3,5) has 156 points, 156 lines, 6 points per line.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "rebuilt board: 156/156, line sizes {6}, 6 lines per point"
+  },
+  {
+   "id": "K1473-048",
+   "item": "K1473",
+   "locator": "L41 evidence",
+   "quote": "t=1 は 1,253 ノードで 0 解（W(3,5) に ovoid は無い）",
+   "claim": "t=1 search: 1,253 nodes, 0 solutions.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/dfs_replication.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "replication with the parent's own algorithm and ordering: 1,253 nodes / 0 solutions; independent_gq exact count 0; my own DFS also 0"
+  },
+  {
+   "id": "K1473-049",
+   "item": "K1473",
+   "locator": "L41 evidence",
+   "quote": "t=2 は 375,389 ノードで解を 1 個見つけ",
+   "claim": "t=2 search finds one solution in 375,389 nodes.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/dfs_replication.json"
+   ],
+   "note": "replication: 375,389 nodes / 1 solution / 117.3 s"
+  },
+  {
+   "id": "K1473-050",
+   "item": "K1473",
+   "locator": "L41 evidence",
+   "quote": "（サイズ 52 = 2(q²+1)）",
+   "claim": "the set has size 52 = 2(q^2+1).",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/extra_checks.json"
+   ],
+   "note": "stored set has 52 distinct points"
+  },
+  {
+   "id": "K1473-051",
+   "item": "K1473",
+   "locator": "L41 evidence",
+   "quote": "補集合はサイズ 104 で各直線とちょうど 4 点で交わるので 4-ovoid でもある",
+   "claim": "the complement is a 4-ovoid of size 104.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "complement 104 points, all 156 lines meet it in exactly 4"
+  },
+  {
+   "id": "K1473-052",
+   "item": "K1473",
+   "locator": "L41 evidence",
+   "quote": "t=3 はサイズ 78 の 3-ovoid が既に MILP で構成済み（independent_q5）",
+   "claim": "a 78-point 3-ovoid exists (independent_q5).",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w33-hemisystem-20261201/independent_q5/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "verified against my rebuilt W(3,5): all 400... all 156 lines meet it in exactly 3"
+  },
+  {
+   "id": "K1473-053",
+   "item": "K1473",
+   "locator": "L41 evidence",
+   "quote": "CIS(W(3,5)) ⊇ {0,2,3,4,6} で、t=1,5 は空なので CIS = {0,2,3,4,6}",
+   "claim": "CIS(W(3,5)) = {0,2,3,4,6}.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "independent_gq exact for t=0,1,5,6 and existence for t=2,3,4; complement bijection gives t=5 <=> t=1"
+  },
+  {
+   "id": "K1473-054",
+   "item": "K1473",
+   "locator": "L51 結果",
+   "quote": "サイズ: `52 = 2·(5²+1)`（天井 `m(q²+1)` の `m=2`）",
+   "claim": "size 52 = 2*(5^2+1).",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "52 = 2*26"
+  },
+  {
+   "id": "K1473-055",
+   "item": "K1473",
+   "locator": "L52 結果",
+   "quote": "直線交差のヒストグラム: `{2: 156}`",
+   "claim": "every one of the 156 lines meets S in exactly 2 points.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json",
+    "research/experiments/cis-constant-intersection-20261201/output/w35_ovoid.json"
+   ],
+   "note": "recomputed 2:156"
+  },
+  {
+   "id": "K1473-056",
+   "item": "K1473",
+   "locator": "L54 結果",
+   "quote": "探索: 単位伝播つき DFS、375,389 ノード、約 114 秒",
+   "claim": "the DFS used 375,389 nodes and about 114 s.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/dfs_replication.json"
+   ],
+   "note": "replication 117.3 s (2.9% above); wall clock is machine dependent"
+  },
+  {
+   "id": "K1473-057",
+   "item": "K1473",
+   "locator": "L63 結果",
+   "quote": "（`t=5` は `t=1` の補集合なので空、`t=0,6` は自明。）",
+   "claim": "t=5 empty because it is the complement of t=1.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json"
+   ],
+   "note": "complement of an m-ovoid is a (q+1-m)-ovoid; verified on the stored set"
+  },
+  {
+   "id": "K1473-058",
+   "item": "K1473",
+   "locator": "L67-69 構造",
+   "quote": "PG(3,5) の 156 平面（= 極性で点と双対）のうち 52 平面が 7 点、104 平面が 12 点を含む",
+   "claim": "plane intersections are two-valued: 52 planes with 7 points, 104 with 12.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/extra_checks.json",
+    "research/experiments/w35-2ovoid-20261201/output/w35_2ovoid_characterisation.json"
+   ],
+   "note": "recomputed {7:52, 12:104} over the 156 polar planes"
+  },
+  {
+   "id": "K1473-059",
+   "item": "K1473",
+   "locator": "L69 構造",
+   "quote": "合計は `52·31 = 1,612 = 52·7 + 104·12` で整合",
+   "claim": "52*31 = 1612 = 52*7+104*12.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/text_claims.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/extra_checks.json"
+   ],
+   "note": "1612 both ways"
+  },
+  {
+   "id": "K1473-060",
+   "item": "K1473",
+   "locator": "L70-71 構造",
+   "quote": "`|S ∩ p^⊥| = 1 + (q+1)(m−1) = 1 + 6·1 = 7`、`p ∉ S` のとき `m(q+1) = 12`",
+   "claim": "the 7/12 split is explained by the polarity formula.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/extra_checks.json"
+   ],
+   "note": "for p in S: 1+6*1=7; for p not in S: 2*6=12"
+  },
+  {
+   "id": "K1473-061",
+   "item": "K1473",
+   "locator": "L72 構造",
+   "quote": "`q=3` の hemisystem（`m=2`）では同じ式が `{5, 8}` を与え、実測と一致する",
+   "claim": "for a q=3 hemisystem the same formula gives {5,8}.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/extra_checks.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/extra_checks.json"
+   ],
+   "note": "explicit hemisystem found; plane intersections {5:20, 8:20}, and 20*13 = 260 = 20*5+20*8"
+  },
+  {
+   "id": "K1473-062",
+   "item": "K1473",
+   "locator": "L74-76 構造",
+   "quote": "`S` の各点は `S` 内にちょうど 6 個の共線相手を持つ…誘導共線グラフは 52 頂点 156 辺・三角形なし（辺数は `52·6/2`）",
+   "claim": "each point has 6 collinear partners in S; induced graph 52 vertices, 156 edges, triangle-free.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/extra_checks.json"
+   ],
+   "note": "collinear partner histogram {6:52}; edges 156; triangles 0"
+  },
+  {
+   "id": "K1473-063",
+   "item": "K1473",
+   "locator": "L81 位置づけ",
+   "quote": "**この 52 点集合は新発見ではない。**",
+   "claim": "the 52-point set is not new.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_lit/scratch/blt2009.txt",
+    "research/experiments/cis-constant-intersection-20261201/independent_lit/LIT.md"
+   ],
+   "note": "BLP 2009 Thm 5.1 constructs 2-ovoids of W(3,q) for every odd q; Cor 5.2 partitions W(3,q) into 2-ovoids"
+  },
+  {
+   "id": "K1473-064",
+   "item": "K1473",
+   "locator": "L83 位置づけ",
+   "quote": "`q` 偶数: `1 <= m <= q` のすべてが存在（Cossidente–Culbert–Ebert–Marino 2008。`m = q+1` は全体集合で自明）",
+   "claim": "for q even all m with 1<=m<=q exist (CCE-M 2008); m=q+1 trivial.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_lit/LIT.md",
+    "research/experiments/w35-2ovoid-20261201/independent_lit/lit.json"
+   ],
+   "note": "source abstract: 'for q even ... m-ovoids for all integers m, 1 <= m <= q'"
+  },
+  {
+   "id": "K1473-065",
+   "item": "K1473",
+   "locator": "L84-86 位置づけ",
+   "quote": "**`q` 奇数: `m = 2` が存在し、したがってすべての偶数 `m` が存在する**（Bamberg–Law–Penttila, Combinatorica 29 (2009) 定理 5.1・系 5.2。楕円二次曲面 `O` とその極性となull極性の積による像 `O^{ρσ}` の和が `W(3,q)` の 2-ovoid になる）",
+   "claim": "odd q: m=2 exists, hence all even m; construction from an elliptic quadric O and O^{rho sigma}.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_lit/scratch/blt2009.txt",
+    "research/experiments/cis-constant-intersection-20261201/independent_lit/LIT.md"
+   ],
+   "note": "verbatim: 'O^rs is an ovoid of PG(3,q) disjoint from O, and O u O^rs is a 2-ovoid of W(3,q)'"
+  },
+  {
+   "id": "K1473-066",
+   "item": "K1473",
+   "locator": "L87-89 位置づけ",
+   "quote": "系 5.2 は「`q` 奇数では `W(3,q)` が 2-ovoid に分割され、したがってすべての偶数 `m` の `m`-ovoid が存在する」と述べている。`q = 5` では 156 点が 3 個の互いに素な 52 点 2-ovoid に分割される。",
+   "claim": "Cor 5.2 gives a partition into 2-ovoids; for q=5 three disjoint 52-point 2-ovoids partition the 156 points.",
+   "verdict": "UNVERIFIABLE",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_lit/scratch/blt2009.txt",
+    "research/experiments/cis-constant-intersection-20261201/independent_lit/LIT.md"
+   ],
+   "note": "the corollary is quoted correctly and LIT.md states the q=5 instance, but no local certificate partitions the 156 points; the item itself defers this at L96/L102"
+  },
+  {
+   "id": "K1473-067",
+   "item": "K1473",
+   "locator": "L90-91 位置づけ",
+   "quote": "奇数 `m` のうち `(q+1)/2` 以外は、`m = 1` と `m = q`（ともに存在しない。Thas の ovoid 非存在とその補集合）を除いて未解決（Bamberg–Law–Penttila 2009 の問い 9.3(a)）",
+   "claim": "for odd q, odd m other than (q+1)/2, m=1, m=q are open.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_lit/scratch/blt2009.txt",
+    "research/experiments/cis-constant-intersection-20261201/independent_lit/LIT.md"
+   ],
+   "note": "BLP Q 9.3(a); no 1-ovoids for odd q; m=q is the complement of m=1"
+  },
+  {
+   "id": "K1473-068",
+   "item": "K1473",
+   "locator": "L93-95 位置づけ",
+   "quote": "**(c) 双対側 2-cover の明示的検証**",
+   "claim": "the item contributes an explicit verification of the dual 2-cover.",
+   "verdict": "UNVERIFIABLE",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ],
+   "note": "no artifact records a 2-cover computation; the same incidence data (52 points meeting every line in 2) is what the dual 2-cover requires, but there is no separate certificate"
+  },
+  {
+   "id": "K1473-069",
+   "item": "K1473",
+   "locator": "L100 限界",
+   "quote": "`t = 3` の全数（何個の 3-ovoid があるか）は未確定（探索は下限のみ）",
+   "claim": "the number of 3-ovoids is not determined.",
+   "verdict": "MATCH",
+   "evidence": [
+    "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json"
+   ],
+   "note": "independent_gq t=3 count 4804 is marked count_status lower_bound_only"
+  },
+  {
+   "id": "K1473-070",
+   "item": "K1473",
+   "locator": "L102 限界",
+   "quote": "BLP 2009 の系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」の明示的確認は未了",
+   "claim": "explicit confirmation of the 3-way partition is pending.",
+   "verdict": "MATCH",
+   "evidence": [],
+   "note": "consistent with the absence of such an artifact"
+  },
+  {
+   "id": "K1473-071",
+   "item": "K1473",
+   "locator": "L17 relations",
+   "quote": "W(3,3) の m=2（一意な m-ovoid）と、奇 q で偶数 m がすべて存在するという事実の関係",
+   "claim": "W(3,3) has m=2 (a unique m-ovoid).",
+   "verdict": "MISMATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/w33_hemisystem_census.json",
+    "research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json"
+   ],
+   "note": "there are 432 distinct m=2 ovoids of W(3,3) (cis_ranks.json counts {2:432}; independent_gq the same; this audit enumerated exactly 432). '一意な m-ovoid' is only true as 'the unique nontrivial m', not as set uniqueness"
+  },
+  {
+   "id": "K1473-072",
+   "item": "K1473",
+   "locator": "L10 aliases",
+   "quote": "m-ovoids of W(3,5) beyond the hemisystem",
+   "claim": "the alias advertises m-ovoids of W(3,5) beyond the hemisystem.",
+   "verdict": "MISMATCH",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_lit/scratch/blt2009.txt"
+   ],
+   "note": "the body states the set is not new (m=2,4 are the BLP 2009 values), so the alias asserts a novelty the body denies"
+  }
+ ],
+ "mismatches": [
+  {
+   "id": "K1472-009",
+   "item": "K1472",
+   "locator": "L109-110 §主定理",
+   "quote": "`λ` が一定でない構造（共線対だけが 1 本のブロックに含まれる一般四角形など）だけが接続行列を特異にし、核の中に 0/1 ベクトルを持ちうる。",
+   "verdict": "MISMATCH",
+   "problem": "counterexample: the uniform board with b=1 block = all v points has constant lambda=r=1 and incidence rank 1 < v; the item's own L180 admits the lambda=r degenerate case",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ]
+  },
+  {
+   "id": "K1472-023",
+   "item": "K1472",
+   "locator": "L174 §限界",
+   "quote": "（本項は 18 盤の計算で確定させた）",
+   "verdict": "PARTIAL",
+   "problem": "17 boards fully determined; W(3,7) row is explicitly partial (CIS >= {0,4,8}), so '18 盤 ... 確定' overstates by one board",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_w37/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/extra_checks.json",
+    {
+     "rows": 18,
+     "trivial": 13,
+     "nontrivial": 5,
+     "scope_rows_claim": 18,
+     "scope_matches_rows": true,
+     "heading_rows_claim": 18,
+     "heading_matches_rows": true,
+     "limits_rows_claim": 18,
+     "limits_matches_rows": true,
+     "split_claim": [
+      13,
+      5
+     ],
+     "split_matches": true,
+     "evidence_claim": [
+      11,
+      13
+     ],
+     "evidence_matches": true
+    }
+   ]
+  },
+  {
+   "id": "K1472-025",
+   "item": "K1472",
+   "locator": "L176 §限界",
+   "quote": "W(3,7) は m=4（200 点）を構成済みで CIS ⊇ {0,4,8}。m=2,3,5,6 は未決。",
+   "verdict": "MISMATCH",
+   "problem": "m=2 is known to exist for every odd q by BLP 2009 Thm 5.1 (cited at L175), and m=6=q+1 is the trivial full set; only m=3 and m=5 are open (and they are equivalent by complementation)",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_w37/result.json",
+    "research/experiments/w35-2ovoid-20261201/independent_audit/extra_checks.json",
+    "research/experiments/w35-2ovoid-20261201/independent_lit/scratch/blt2009.txt"
+   ]
+  },
+  {
+   "id": "K1473-066",
+   "item": "K1473",
+   "locator": "L87-89 位置づけ",
+   "quote": "系 5.2 は「`q` 奇数では `W(3,q)` が 2-ovoid に分割され、したがってすべての偶数 `m` の `m`-ovoid が存在する」と述べている。`q = 5` では 156 点が 3 個の互いに素な 52 点 2-ovoid に分割される。",
+   "verdict": "UNVERIFIABLE",
+   "problem": "the corollary is quoted correctly and LIT.md states the q=5 instance, but no local certificate partitions the 156 points; the item itself defers this at L96/L102",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_lit/scratch/blt2009.txt",
+    "research/experiments/cis-constant-intersection-20261201/independent_lit/LIT.md"
+   ]
+  },
+  {
+   "id": "K1473-068",
+   "item": "K1473",
+   "locator": "L93-95 位置づけ",
+   "quote": "**(c) 双対側 2-cover の明示的検証**",
+   "verdict": "UNVERIFIABLE",
+   "problem": "no artifact records a 2-cover computation; the same incidence data (52 points meeting every line in 2) is what the dual 2-cover requires, but there is no separate certificate",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/recompute_result.json"
+   ]
+  },
+  {
+   "id": "K1473-071",
+   "item": "K1473",
+   "locator": "L17 relations",
+   "quote": "W(3,3) の m=2（一意な m-ovoid）と、奇 q で偶数 m がすべて存在するという事実の関係",
+   "verdict": "MISMATCH",
+   "problem": "there are 432 distinct m=2 ovoids of W(3,3) (cis_ranks.json counts {2:432}; independent_gq the same; this audit enumerated exactly 432). '一意な m-ovoid' is only true as 'the unique nontrivial m', not as set uniqueness",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_audit/w33_hemisystem_census.json",
+    "research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json",
+    "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json"
+   ]
+  },
+  {
+   "id": "K1473-072",
+   "item": "K1473",
+   "locator": "L10 aliases",
+   "quote": "m-ovoids of W(3,5) beyond the hemisystem",
+   "verdict": "MISMATCH",
+   "problem": "the body states the set is not new (m=2,4 are the BLP 2009 values), so the alias asserts a novelty the body denies",
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_lit/scratch/blt2009.txt"
+   ]
+  }
+ ],
+ "internal_checks": {
+  "table_rows": 18,
+  "table_full_rows": 17,
+  "table_partial_rows": [
+   "W(3,7)（部分）"
+  ],
+  "trivial_rows": 13,
+  "nontrivial_rows": 5,
+  "every_row_rank_plus_corank_eq_v": true,
+  "trivial_rows_all_2_designs": true,
+  "nontrivial_rows_all_non_2_designs": true,
+  "text_counts": {
+   "rows": 18,
+   "trivial": 13,
+   "nontrivial": 5,
+   "scope_rows_claim": 18,
+   "scope_matches_rows": true,
+   "heading_rows_claim": 18,
+   "heading_matches_rows": true,
+   "limits_rows_claim": 18,
+   "limits_matches_rows": true,
+   "split_claim": [
+    13,
+    5
+   ],
+   "split_matches": true,
+   "evidence_claim": [
+    11,
+    13
+   ],
+   "evidence_matches": true
+  },
+  "table_field_mismatches": [],
+  "table_fields_without_evidence": [],
+  "gq_closed_forms": {
+   "2": {
+    "board": "doily GQ(2,2)",
+    "closed_form_rank": 10,
+    "closed_form_corank": 5,
+    "artifact_rank": 10,
+    "artifact_corank": 5,
+    "recomputed_rank": 10,
+    "recomputed_corank": 5,
+    "consistent": true
+   },
+   "3": {
+    "board": "W(3,3)",
+    "closed_form_rank": 25,
+    "closed_form_corank": 15,
+    "artifact_rank": 25,
+    "artifact_corank": 15,
+    "recomputed_rank": 25,
+    "recomputed_corank": 15,
+    "consistent": true
+   },
+   "5": {
+    "board": "W(3,5)",
+    "closed_form_rank": 91,
+    "closed_form_corank": 65,
+    "artifact_rank": 91,
+    "artifact_corank": 65,
+    "recomputed_rank": 91,
+    "recomputed_corank": 65,
+    "consistent": true
+   }
+  },
+  "counts_per_t_verified_against": {
+   "PG(2,2)": {
+    "0": 1,
+    "3": 1
+   },
+   "PG(2,3)": {
+    "0": 1,
+    "4": 1
+   },
+   "AG(2,2)": {
+    "0": 1,
+    "2": 1
+   },
+   "AG(2,3)": {
+    "0": 1,
+    "3": 1
+   },
+   "3x3 rook": {
+    "0": 1,
+    "1": 6,
+    "2": 6,
+    "3": 1
+   },
+   "2x2x2 cube": {
+    "0": 1,
+    "2": 2,
+    "4": 1
+   },
+   "doily": {
+    "0": 1,
+    "1": 6,
+    "2": 6,
+    "3": 1
+   }
+  },
+  "srg_spectra_recomputed": {
+   "doily": {
+    "eigenvalues": {
+     "6.0": 1,
+     "1.0": 9,
+     "-3.0": 5
+    },
+    "trace": -0.0,
+    "sum_sq": 90.0,
+    "v_times_k": 90
+   },
+   "W(3,3)": {
+    "eigenvalues": {
+     "12.0": 1,
+     "2.0": 24,
+     "-4.0": 15
+    },
+    "trace": 0.0,
+    "sum_sq": 480.0,
+    "v_times_k": 480
+   },
+   "W(3,5)": {
+    "eigenvalues": {
+     "30.0": 1,
+     "4.0": 90,
+     "-6.0": 65
+    },
+    "trace": 0.0,
+    "sum_sq": 4680.0,
+    "v_times_k": 4680
+   },
+   "W(3,7)": {
+    "eigenvalues": {
+     "56.0": 1,
+     "6.0": 224,
+     "-8.0": 175
+    },
+    "trace": -0.0,
+    "sum_sq": 22400.0,
+    "v_times_k": 22400
+   }
+  },
+  "w35": {
+   "v": 156,
+   "b": 156,
+   "rank": 91,
+   "corank": 65,
+   "stored_ovoid_two_ovoid": true,
+   "complement_four_ovoid": true
+  },
+  "w37": {
+   "v": 400,
+   "b": 400,
+   "rank": 225,
+   "corank": 175,
+   "four_ovoid": true
+  },
+  "w33_hemisystem_census": {
+   "board": "W(3,3)",
+   "v": 40,
+   "b": 40,
+   "m": 2,
+   "solutions": 432,
+   "distinct": 432,
+   "nodes": 5994,
+   "matches_432": true,
+   "recorded": {
+    "cis_ranks.json": 432,
+    "independent_gq": 432
+   }
+  },
+  "dfs_replication": {
+   "v": 156,
+   "b": 156,
+   "build_seconds": 0.21,
+   "t1": {
+    "solutions_found": 0,
+    "nodes": 1253,
+    "seconds": 0.26,
+    "stop_after": null
+   },
+   "t2": {
+    "solutions_found": 1,
+    "nodes": 375389,
+    "seconds": 117.28,
+    "stop_after": 1
+   },
+   "total_seconds": 117.75
+  }
+ },
+ "recomputation": {
+  "boards": {
+   "PG(2,2)": {
+    "v": 7,
+    "b": 7,
+    "k": 3,
+    "rank": 7,
+    "corank": 0,
+    "counts": {
+     "0": 1,
+     "3": 1
+    },
+    "two_design": true
+   },
+   "PG(2,3)": {
+    "v": 13,
+    "b": 13,
+    "k": 4,
+    "rank": 13,
+    "corank": 0,
+    "counts": {
+     "0": 1,
+     "4": 1
+    },
+    "two_design": true
+   },
+   "AG(2,2)": {
+    "v": 4,
+    "b": 6,
+    "k": 2,
+    "rank": 4,
+    "corank": 0,
+    "counts": {
+     "0": 1,
+     "2": 1
+    },
+    "two_design": true
+   },
+   "AG(2,3)": {
+    "v": 9,
+    "b": 12,
+    "k": 3,
+    "rank": 9,
+    "corank": 0,
+    "counts": {
+     "0": 1,
+     "3": 1
+    },
+    "two_design": true
+   },
+   "3x3 rook": {
+    "v": 9,
+    "b": 6,
+    "k": 3,
+    "rank": 5,
+    "corank": 4,
+    "counts": {
+     "0": 1,
+     "1": 6,
+     "2": 6,
+     "3": 1
+    },
+    "two_design": false
+   },
+   "2x2x2 cube": {
+    "v": 8,
+    "b": 12,
+    "k": 4,
+    "rank": 7,
+    "corank": 1,
+    "counts": {
+     "0": 1,
+     "2": 2,
+     "4": 1
+    },
+    "two_design": false
+   },
+   "AG(3,2) 14 planes": {
+    "v": 8,
+    "b": 14,
+    "k": 4,
+    "rank": 8,
+    "corank": 0,
+    "counts": {
+     "0": 1,
+     "4": 1
+    },
+    "two_design": true
+   },
+   "doily": {
+    "v": 15,
+    "b": 15,
+    "k": 3,
+    "rank": 10,
+    "corank": 5,
+    "counts": {
+     "0": 1,
+     "1": 6,
+     "2": 6,
+     "3": 1
+    },
+    "two_design": false
+   }
+  },
+  "gq_small": {
+   "W(3,2)": {
+    "v": 15,
+    "b": 15,
+    "rank": 10,
+    "corank": 5,
+    "closed_form": [
+     10,
+     5
+    ]
+   },
+   "W(3,3)": {
+    "v": 40,
+    "b": 40,
+    "rank": 25,
+    "corank": 15,
+    "closed_form": [
+     25,
+     15
+    ]
+   }
+  },
+  "w35": {
+   "v": 156,
+   "b": 156,
+   "line_sizes": [
+    6
+   ],
+   "point_degrees": [
+    6
+   ],
+   "gq_axiom_iii_ok": true,
+   "max_lines_per_point_pair": 1,
+   "collinearity_graph": {
+    "degrees": [
+     30
+    ],
+    "lambda_set": [
+     4
+    ],
+    "mu_set": [
+     6
+    ],
+    "is_srg": true
+   },
+   "srg_spectrum": {
+    "eigenvalues": [
+     30,
+     4,
+     -6
+    ],
+    "multiplicities": [
+     1,
+     "90",
+     "65"
+    ],
+    "trace": 0,
+    "sum_squares_check": 4680,
+    "v_times_k": 4680
+   },
+   "AAT_equals_collinearity_plus_q1I": true,
+   "rank_mod_1000003": 91,
+   "rank_gf2": 91,
+   "rank_from_srg": 91,
+   "corank_from_srg": 65,
+   "closed_form_rank": 91,
+   "closed_form_corank": 65,
+   "t1_search": {
+    "solutions": 0,
+    "nodes": 2506,
+    "found": false
+   }
+  },
+  "w35_stored_ovoid": {
+   "file": "research/experiments/cis-constant-intersection-20261201/output/w35_ovoid.json",
+   "declared_size": 52,
+   "actual_len": 52,
+   "distinct": 52,
+   "in_range": true,
+   "sorted": true,
+   "intersection_histogram": {
+    "2": 156
+   },
+   "declared_histogram": {
+    "2": 156
+   },
+   "two_ovoid": true,
+   "size_formula_2q2plus2": 52,
+   "declared_t": 2,
+   "size_ok": true
+  },
+  "w35_complement": {
+   "size": 104,
+   "histogram": {
+    "4": 156
+   },
+   "four_ovoid": true
+  },
+  "w35_3ovoid_independent_q5": {
+   "declared_size": 78,
+   "actual_len": 78,
+   "distinct": 78,
+   "in_range": true,
+   "histogram": {
+    "3": 156
+   },
+   "three_ovoid": true,
+   "declared_histogram": {
+    "3": 156
+   }
+  },
+  "w35_characterisation": {
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "planes_total": 156,
+   "plane_histogram_two_valued": true,
+   "plane_intersection_histogram": {
+    "7": 52,
+    "12": 104
+   },
+   "plane_histogram_on_S_points": {
+    "7": 52
+   },
+   "plane_histogram_off_S_points": {
+    "12": 104
+   },
+   "sum_over_planes_of_intersection": 1612,
+   "52_times_31": 1612,
+   "52_times_7_plus_104_times_12": 1612,
+   "collinear_partner_histogram": {
+    "6": 52
+   },
+   "induced_graph": {
+    "vertices": 52,
+    "edges": 156,
+    "triangles": 0,
+    "edge_formula": 156
+   },
+   "matches_artifact": true,
+   "artifact_diffs": {}
+  },
+  "w33_hemisystem": {
+   "found": true,
+   "nodes": 19,
+   "size": 20,
+   "line_histogram": {
+    "2": 40
+   },
+   "planes": {
+    "histogram": {
+     "5": 20,
+     "8": 20
+    },
+    "inside": {
+     "5": 20
+    },
+    "outside": {
+     "8": 20
+    }
+   },
+   "size_formula": 20,
+   "sum_check": {
+    "20_times_13": 260,
+    "20_times_5_plus_20_times_8": 260
+   }
+  },
+  "w37": {
+   "v": 400,
+   "b": 400,
+   "line_size_set": [
+    8
+   ],
+   "point_degree_set": [
+    8
+   ],
+   "srg": {
+    "lambda_set": [
+     6
+    ],
+    "mu_set": [
+     8
+    ],
+    "degree_set": [
+     56
+    ],
+    "is_srg": true
+   },
+   "spectrum": {
+    "eigenvalues": [
+     56,
+     6,
+     -8
+    ],
+    "multiplicities": [
+     1,
+     224,
+     175
+    ],
+    "trace": 0,
+    "sum_sq": 22400,
+    "vk": 22400
+   },
+   "rank_from_srg": 225,
+   "corank_from_srg": 175,
+   "closed_form_rank": 225,
+   "closed_form_corank": 175,
+   "ovoid_size": 200,
+   "ovoid_line_histogram": {
+    "4": 400
+   },
+   "ovoid_is_4_ovoid": true,
+   "complement_size": 200,
+   "complement_line_histogram": {
+    "4": 400
+   }
+  },
+  "text_claims": {
+   "w24_moments": {
+    "S_of_t": "3*t",
+    "j2": "11*(-69*binomial(t, 2) + 7*binomial(3*t, 2))",
+    "j3": "3*(-253*binomial(t, 3) + 7*binomial(3*t, 3))",
+    "j2_linear_form": "264 - 33*t",
+    "item_j2": "66*t - 528",
+    "j2_matches_item_up_to_factor": false,
+    "item_j3": "32*t**2 - 285*t + 232",
+    "j3_ratio_to_item": "-1",
+    "item_j3_roots": [
+     "29/32",
+     "8"
+    ],
+    "j3_integer_roots_0_8": [
+     8
+    ],
+    "j2_integer_roots_0_8": [
+     8
+    ]
+   },
+   "w22_moments": {
+    "S_of_t": "11*t/3",
+    "integral_t_0_k": [
+     0,
+     3,
+     6
+    ],
+    "item_arithmetic": {
+     "77*C(3,2)": 231,
+     "5*C(11,2)": 275,
+     "equal": false
+    },
+    "j2_at_t3": 44,
+    "j2_polynomial": "275 - 77*binomial(t, 2)",
+    "j2_roots": [
+     "1/2 - 3*sqrt(161)/14",
+     "1/2 + 3*sqrt(161)/14"
+    ]
+   },
+   "plane_moments": {
+    "PG(2,2)": {
+     "integral_t": [
+      0,
+      3
+     ],
+     "admissible_is_0_and_k": true,
+     "gcd(b,r)": 1
+    },
+    "PG(2,3)": {
+     "integral_t": [
+      0,
+      4
+     ],
+     "admissible_is_0_and_k": true,
+     "gcd(b,r)": 1
+    },
+    "PG(2,5)": {
+     "integral_t": [
+      0,
+      6
+     ],
+     "admissible_is_0_and_k": true,
+     "gcd(b,r)": 1
+    },
+    "AG(2,2)": {
+     "S_of_t": "2*t",
+     "j2": "-6*binomial(t, 2) + binomial(2*t, 2)",
+     "roots": [
+      "0",
+      "2"
+     ],
+     "admissible": [
+      0,
+      1,
+      2
+     ]
+    },
+    "AG(2,3)": {
+     "S_of_t": "3*t",
+     "j2": "-12*binomial(t, 2) + binomial(3*t, 2)",
+     "roots": [
+      "0",
+      "3"
+     ],
+     "admissible": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   },
+   "k1473_arithmetic_all_true": true
+  }
+ },
+ "yaml": {
+  "items": [
+   {
+    "path": "research/knowledge/items/K1472-constant-intersection-spectrum.md",
+    "size": 10745,
+    "sha256": "64031923BB225A79A3AEA74754CA2B87B38F084F6E9F63348862CEB5BE690957",
+    "front_matter_found": true,
+    "problems": [],
+    "notes": [],
+    "kind": "proposition",
+    "status": "computed",
+    "relation_count": 4,
+    "artifact_count": 12,
+    "crlf": 0,
+    "lone_cr": 0,
+    "lf_only": 180
+   },
+   {
+    "path": "research/knowledge/items/K1473-w35-two-ovoid.md",
+    "size": 6461,
+    "sha256": "BA95E3673D4589D926FC1BE1F60050A2251F4281E88D1999DA8C05E715F2AF96",
+    "front_matter_found": true,
+    "problems": [],
+    "notes": [],
+    "kind": "computation",
+    "status": "computed",
+    "relation_count": 3,
+    "artifact_count": 6,
+    "crlf": 0,
+    "lone_cr": 0,
+    "lf_only": 102
+   }
+  ],
+  "vocabulary": {
+   "kinds": [
+    "definition",
+    "proposition",
+    "computation",
+    "method",
+    "verification",
+    "question"
+   ],
+   "statuses": [
+    "active",
+    "superseded",
+    "verified",
+    "proved",
+    "computed",
+    "observed",
+    "conjectured",
+    "open",
+    "refuted",
+    "withdrawn",
+    "needs-review",
+    "scope-unclear"
+   ],
+   "status_by_kind": {
+    "definition": [
+     "active",
+     "superseded",
+     "withdrawn"
+    ],
+    "method": [
+     "active",
+     "needs-review",
+     "superseded",
+     "withdrawn"
+    ],
+    "computation": [
+     "computed",
+     "observed",
+     "needs-review",
+     "superseded",
+     "withdrawn"
+    ],
+    "verification": [
+     "verified",
+     "needs-review",
+     "superseded",
+     "withdrawn"
+    ],
+    "proposition": [
+     "proved",
+     "computed",
+     "observed",
+     "conjectured",
+     "open",
+     "refuted",
+     "needs-review",
+     "scope-unclear",
+     "superseded",
+     "withdrawn"
+    ],
+    "question": [
+     "open",
+     "needs-review",
+     "scope-unclear",
+     "superseded",
+     "withdrawn"
+    ]
+   },
+   "artifact_roles": [
+    "source",
+    "proof",
+    "solver",
+    "verifier",
+    "certificate",
+    "data",
+    "manifest",
+    "log",
+    "lean"
+   ],
+   "relations": [
+    "depends_on",
+    "supports",
+    "proves",
+    "refutes",
+    "verifies",
+    "generalizes",
+    "supersedes",
+    "extends",
+    "related"
+   ]
+  },
+  "verdict": "PASS"
+ },
+ "literature_hedging": {
+  "K1473": {
+   "prior_version_hedge": "the earlier version said the 'known or not' status was unconfirmed (文献の全文は入手できておらず…「既知かどうか」は未確認)",
+   "current_version": "the hedge was removed; L81 asserts '**この 52 点集合は新発見ではない。**'",
+   "supported_by_artifact": true,
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_lit/scratch/blt2009.txt",
+    "research/experiments/cis-constant-intersection-20261201/independent_lit/LIT.md"
+   ],
+   "verdict": "asserted, not hedged; the assertion is supported by the cited source (BLP 2009 Thm 5.1/Cor 5.2 verbatim in independent_lit/LIT.md and the full text in independent_lit/scratch/blt2009.txt), so it is not an unsupported novelty claim"
+  },
+  "K1472": {
+   "L175": "偶数 m は Bamberg–Law–Penttila 2009 定理 5.1、m=3 は CCE-M 2008 の hemisystem による",
+   "supported_by_artifact": true,
+   "evidence": [
+    "research/experiments/w35-2ovoid-20261201/independent_lit/scratch/blt2009.txt",
+    "research/experiments/cis-constant-intersection-20261201/independent_lit/LIT.md"
+   ]
+  }
+ },
+ "artifact_coverage": {
+  "missing": [
+   {
+    "item": "K1472",
+    "path": "research/experiments/cis-constant-intersection-20261201/independent_planes/result.json",
+    "why": "the only artifact that records rank_A for PG(2,2)=7, PG(2,3)=13, AG(2,2)=4, AG(2,3)=9; cis_small_boards.json has no rank field and cis_ranks.json covers only doily / W(3,3) / rook"
+   }
+  ]
+ }
+}

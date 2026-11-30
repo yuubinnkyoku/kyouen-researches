@@ -146,6 +146,26 @@ def verify_board(bd):
                 mu.add(c)
     out["srg_lambda"] = sorted(lam)
     out["srg_mu"] = sorted(mu)
+
+    # total number of 2-spaces in PG(3,4) should be 357; exactly 85 are isotropic
+    idx = bd["index"]
+    all_spans = set()
+    noniso_spans = set()
+    for i in range(n):
+        pi = pts[i]
+        for j in range(i + 1, n):
+            pj = pts[j]
+            span = set()
+            for a in range(4):
+                for b in range(4):
+                    if a or b:
+                        span.add(idx[normalize(vadd(vmul(a, pi), vmul(b, pj)))])
+            key = tuple(sorted(span))
+            all_spans.add(key)
+            if gram[i][j] != 0:
+                noniso_spans.add(key)
+    out["total_2spaces"] = len(all_spans)
+    out["nonisotropic_2spaces"] = len(noniso_spans)
     return out
 
 
@@ -182,6 +202,35 @@ def rank_q_bareiss(M):
                 A[r][c] = (A[r][c] * pv - arcol * A[rank][c]) // prev
             A[r][col] = 0
         prev = pv
+        rank += 1
+        if rank == n:
+            break
+    return rank
+
+
+def rank_mod_p(M, p):
+    """Rank over F_p (a lower bound for the rank over Q)."""
+    A = [[x % p for x in row] for row in M]
+    n = len(A)
+    m = len(A[0]) if n else 0
+    rank = 0
+    for col in range(m):
+        piv = -1
+        for r in range(rank, n):
+            if A[r][col]:
+                piv = r
+                break
+        if piv < 0:
+            continue
+        A[rank], A[piv] = A[piv], A[rank]
+        inv = pow(A[rank][col], p - 2, p)
+        for c in range(col, m):
+            A[rank][c] = A[rank][c] * inv % p
+        for r in range(rank + 1, n):
+            f = A[r][col]
+            if f:
+                for c in range(col, m):
+                    A[r][c] = (A[r][c] - f * A[rank][c]) % p
         rank += 1
         if rank == n:
             break

@@ -14,7 +14,7 @@ import numpy as np
 from scipy.optimize import Bounds, LinearConstraint, milp
 
 import stage_iso as si
-from struct_core import (BOP, LINES, NLINES, NPTS, load_ovoid, survey, write_json)
+from struct_core import (BOP, LINES, NLINES, NPTS, canon as sc_canon, load_ovoid, survey, write_json)
 
 
 def design_feasible(s, t):
@@ -59,15 +59,18 @@ def stabiliser(S, limit=40):
 
 
 def four_point_sets():
-    """4-point sets inside a non-isotropic 2-space = union of two of its three
-    orthogonal pairs"""
+    """all 4-point sets contained in a non-isotropic 2-space (each non-isotropic
+    2-space has 6 points, hence 15 four-point subsets).  Note: a non-isotropic
+    2-space carries no two distinct orthogonal points, so 'union of two
+    orthogonal pairs' does not exist."""
     idx = {r: i for i, r in enumerate(si.REPS)}
     seen = {}
     for i in range(NPTS):
         u = si.REPS[i]
         for j in range(i + 1, NPTS):
             w = si.REPS[j]
-            pts = frozenset(idx[tuple((a * u[t] + b * w[t]) % 5 for t in range(4))]
+            pts = frozenset(idx[sc_canon(tuple((a * u[t] + b * w[t]) % 5
+                                              for t in range(4)))]
                             for a in range(5) for b in range(5) if a or b)
             seen[pts] = None
     lineset = {frozenset(L) for L in LINES}
@@ -75,20 +78,8 @@ def four_point_sets():
     for P in seen:
         if P in lineset:
             continue
-        pl = sorted(P)
-        pairs = []
-        used = set()
-        for x in pl:
-            if x in used:
-                continue
-            for y in pl:
-                if y != x and y not in used and si.bf(si.REPS[x], si.REPS[y]) == 0:
-                    pairs.append((x, y))
-                    used.update((x, y))
-                    break
-        for i in range(len(pairs)):
-            for j in range(i + 1, len(pairs)):
-                quads.add(frozenset(pairs[i] + pairs[j]))
+        for q in __import__("itertools").combinations(sorted(P), 4):
+            quads.add(frozenset(q))
     return quads
 
 
@@ -123,3 +114,4 @@ def stage_extra():
 
 if __name__ == "__main__":
     stage_extra()
+

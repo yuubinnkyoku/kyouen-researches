@@ -15,12 +15,20 @@
  "order_Sp45_formula": 9360000,
  "point_orbit_size": 156,
  "n_neighbours_of_point": 30,
- "ordered_pair_orbit_size": 156,
+ "ordered_pair_orbit_size": 4680,
  "point_stabiliser_orbit_sizes": [
-  156
+  30,
+  125
  ],
  "point_stabiliser_orbit_representatives": {
-  "156": [
+  "30": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "125": [
    1,
    2,
    3,
@@ -38,10 +46,10 @@
   "n_words_stabilising": 1,
   "order_of_generated_stabiliser_lower_bound": 1,
   "stabiliser_subgroup_complete": true,
-  "word_test_seconds": 1.68,
+  "word_test_seconds": 1.57,
   "orbit_lower_bound": 90702,
   "orbit_complete": false,
-  "orbit_seconds": 2.93,
+  "orbit_seconds": 2.73,
   "stabiliser_order_upper_bound": 103.195,
   "members_of_orbit": null,
   "which_others_in_orbit": []
@@ -56,10 +64,10 @@
   "n_words_stabilising": 1,
   "order_of_generated_stabiliser_lower_bound": 1,
   "stabiliser_subgroup_complete": true,
-  "word_test_seconds": 2.54,
+  "word_test_seconds": 2.17,
   "orbit_lower_bound": 93812,
   "orbit_complete": false,
-  "orbit_seconds": 5.61,
+  "orbit_seconds": 5.11,
   "stabiliser_order_upper_bound": 99.774,
   "members_of_orbit": null,
   "which_others_in_orbit": []

@@ -1,0 +1,42 @@
+{
+ "W(3,2)": {
+  "board": {
+   "v": 15,
+   "b": 15,
+   "k": 3,
+   "all_lines_size_k": true,
+   "r": 3,
+   "all_points_r_lines": true,
+   "pairs_at_most_one_line": true
+  },
+  "brute_force_ovoid_count_m1": 6,
+  "dfs_m1_count": 6,
+  "dfs_m1_nodes": 28,
+  "dfs_m1_matches_brute_force": true,
+  "milp_m1_feasible": true
+ },
+ "W(3,3)": {
+  "board": {
+   "v": 40,
+   "b": 40,
+   "k": 4,
+   "all_lines_size_k": true,
+   "r": 4,
+   "all_points_r_lines": true,
+   "pairs_at_most_one_line": true
+  },
+  "dfs_m1_count": 0,
+  "dfs_m1_nodes": 65,
+  "dfs_exhaustive": true,
+  "milp_m1_status": 2,
+  "milp_m1_feasible": false,
+  "milp_m1_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "parent_reported_m1_count": 0,
+  "parent_reported_rank_corank": [
+   25,
+   15
+  ],
+  "milp_m2_feasible_valid": true
+ },
+ "seconds": 0.207
+}
