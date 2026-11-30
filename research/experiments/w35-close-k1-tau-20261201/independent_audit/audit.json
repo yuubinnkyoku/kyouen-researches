@@ -1,0 +1,2869 @@
+{
+ "audit_version": "1.0",
+ "generated_at": "2026-12-01T07:10:22.175333+09:00",
+ "repo": "yuubinnkyoku/kyouen-researches",
+ "scope": [
+  "research/knowledge/items/K1472-constant-intersection-spectrum.md",
+  "research/knowledge/items/K1473-w35-two-ovoid.md",
+  "research/knowledge/items/K1474-w37-three-ovoid-search.md",
+  "research/knowledge/items/K1475-moment-sieve-negative.md",
+  "research/knowledge/items/K1476-w35-complete-movoid-census.md"
+ ],
+ "method": "Read-only audit. Front matter parsed with PyYAML and checked against research/knowledge/SCHEMA.md + VOCABULARY.yaml. Numeric claims compared with the artifact JSONs in the four named experiment directories (and adjacent artifacts where the item cites them). Independent recomputation in a09/a10/a11/a13: doily and W(3,5) built from scratch, exact rational ranks, plane/line moments, closed forms, census arithmetic, and near-miss flip minima. Every claim quote is checked verbatim (whitespace-normalised) against the item file.",
+ "snapshot": {
+  "start_utc_plus_9": "2026-12-01T06:40:11+09:00",
+  "end_utc_plus_9": "2026-12-01T07:10:22.175333+09:00",
+  "stable": true,
+  "items": {
+   "K1472": {
+    "file": "research/knowledge/items/K1472-constant-intersection-spectrum.md",
+    "sha256_start": "064305B16F74AC7E37431675FF0E77B13ABAB2829DA113120D304100272EE38F",
+    "sha256_end": "064305B16F74AC7E37431675FF0E77B13ABAB2829DA113120D304100272EE38F",
+    "stable": true,
+    "bytes": 11900,
+    "lines": 190
+   },
+   "K1473": {
+    "file": "research/knowledge/items/K1473-w35-two-ovoid.md",
+    "sha256_start": "537915D7053A564B59C196DEF64CAD6EA46A44A459F3D631FA5CFCF64137B5B4",
+    "sha256_end": "537915D7053A564B59C196DEF64CAD6EA46A44A459F3D631FA5CFCF64137B5B4",
+    "stable": true,
+    "bytes": 16239,
+    "lines": 234
+   },
+   "K1474": {
+    "file": "research/knowledge/items/K1474-w37-three-ovoid-search.md",
+    "sha256_start": "9C48B390CDDDFAFE0D9322D1F98CA12D25193DE02EE0B03C57CAB5CEFDB4D085",
+    "sha256_end": "9C48B390CDDDFAFE0D9322D1F98CA12D25193DE02EE0B03C57CAB5CEFDB4D085",
+    "stable": true,
+    "bytes": 7711,
+    "lines": 121
+   },
+   "K1475": {
+    "file": "research/knowledge/items/K1475-moment-sieve-negative.md",
+    "sha256_start": "AA2621F86801365B0D87E4B21A26E2567269AAAA162D2F7F94988C4DF376A7A7",
+    "sha256_end": "AA2621F86801365B0D87E4B21A26E2567269AAAA162D2F7F94988C4DF376A7A7",
+    "stable": true,
+    "bytes": 5519,
+    "lines": 89
+   },
+   "K1476": {
+    "file": "research/knowledge/items/K1476-w35-complete-movoid-census.md",
+    "sha256_start": "F79DC15D4D85979B6371227EA41C8D5B3CF630506705D057220B1992A2EED8ED",
+    "sha256_end": "F79DC15D4D85979B6371227EA41C8D5B3CF630506705D057220B1992A2EED8ED",
+    "stable": true,
+    "bytes": 5311,
+    "lines": 90
+   }
+  }
+ },
+ "summary": {
+  "claims_checked": 131,
+  "match": 126,
+  "mismatch": 3,
+  "unverifiable": 2,
+  "items": {
+   "K1472": 23,
+   "K1473": 50,
+   "K1474": 21,
+   "K1475": 15,
+   "K1476": 22
+  },
+  "overall": "PASS WITH FINDINGS",
+  "headline": "All five items are numerically grounded in their artifacts. Two item-level defects: (1) K1474's unqualified 3-flip minimum +72 is globally 64 (72 is in-pencil only); (2) K1473 L234 still says the m=3 total is 未計算 although L231/K1476 determine it. One artifact defect: the w37_m3 artifact's two-flip minimum 52 is wrong (true 48), while K1474's +48 is correct."
+ },
+ "items": {
+  "K1472": {
+   "file": "research/knowledge/items/K1472-constant-intersection-spectrum.md",
+   "sha256": "064305B16F74AC7E37431675FF0E77B13ABAB2829DA113120D304100272EE38F",
+   "sha256_stable": true,
+   "bytes": 11900,
+   "lines": 190,
+   "kind": "proposition",
+   "status": "computed",
+   "title": "定値交差スペクトル（CIS）— 2-設計は天井に届かない：中間の天井達成は 2-設計でない盤に限る",
+   "mtime": "2026-12-01T05:57:08.191894+09:00",
+   "claims": [
+    {
+     "id": "K1472-01",
+     "line": 131,
+     "quote": "| 盤 | v | b | k | 2-設計 | rank A | 余階数 | CIS | 解数 |",
+     "quote_verified": true,
+     "claim": "The measurement table has 19 board rows.",
+     "artifact": "research/experiments/cis-constant-intersection-20261201/output/cis_small_boards.json; output/cis_ranks.json; independent_gq/result.json; independent_misc/result.json; w35-2ovoid-20261201/independent_w34/result.json; independent_w37/result.json",
+     "actual": "19 data rows (18 fully determined + W(3,7) labelled '(部分)')",
+     "verdict": "MATCH",
+     "note": "row count is 19; the W(3,7) row is explicitly partial."
+    },
+    {
+     "id": "K1472-02",
+     "line": 153,
+     "quote": "CIS が自明な 13 盤はすべて 2-設計。非自明な 6 盤（doily・W(3,3)・W(3,4)・3x3 rook・cube・W(3,7)）はすべて 2-設計でない",
+     "quote_verified": true,
+     "claim": "13 trivial-CIS boards are 2-designs; the 6 non-trivial ones are not.",
+     "artifact": "same table artifacts",
+     "actual": "13 = 11 (PG/AG/Witt/M) + M(3),M(5); 6 = doily,W(3,3),W(3,4),rook,cube,W(3,7); 13+6=19",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1472-03",
+     "line": 146,
+     "quote": "| doily GQ(2,2) | 15 | 15 | 3 | no | 10 | **5** | {0,1,2,3} | 1, 6, 6, 1 |",
+     "quote_verified": true,
+     "claim": "Doily: v=b=15, k=3, rank 10, corank 5, CIS {0,1,2,3}, counts 1/6/6/1.",
+     "artifact": "independent_gq/result.json (rank_A 10, corank 5, counts 1/6/6/1); independent recomputation",
+     "actual": "rank 10, corank 5, counts 1/6/6/1",
+     "verdict": "MATCH",
+     "note": "independently rebuilt as K6 edges / perfect matchings."
+    },
+    {
+     "id": "K1472-04",
+     "line": 147,
+     "quote": "| W(3,3) | 40 | 40 | 4 | no | 25 | **15** | {0,2,4} | 1, 432, 1 |",
+     "quote_verified": true,
+     "claim": "W(3,3): v=b=40, k=4, rank 25, corank 15, CIS {0,2,4}, counts 1/432/1.",
+     "artifact": "independent_gq/result.json (rank_A 25, corank 15, counts 1/432/1)",
+     "actual": "rank 25, corank 15, counts 1/432/1",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1472-05",
+     "line": 148,
+     "quote": "| 3x3 rook | 9 | 6 | 3 | no | 5 | **4** | {0,1,2,3} | 1, 6, 6, 1 |",
+     "quote_verified": true,
+     "claim": "3x3 rook: v=9,b=6,k=3, rank 5, corank 4, CIS {0,1,2,3}, counts 1/6/6/1.",
+     "artifact": "output/cis_ranks.json; independent_misc/result.json",
+     "actual": "rank 5, corank 4, counts 1/6/6/1",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1472-06",
+     "line": 149,
+     "quote": "| 2x2x2 cube（12 面相平面） | 8 | 12 | 4 | no | 7 | **1** | {0,2,4} | 1, 2, 1 |",
+     "quote_verified": true,
+     "claim": "Cube: v=8,b=12,k=4, rank 7, corank 1, CIS {0,2,4}, counts 1/2/1.",
+     "artifact": "independent_misc/result.json (rank_A 7, counts 1/2/1)",
+     "actual": "rank 7, corank 1, counts 1/2/1",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1472-07",
+     "line": 150,
+     "quote": "| W(3,4) | 85 | 85 | 5 | no | 51 | **34** | {0,1,2,3,4,5} | 1, 120, 28,800, 28,800, 120, 1 |",
+     "quote_verified": true,
+     "claim": "W(3,4): v=b=85,k=5, rank 51, corank 34, CIS 0..5, counts 1/120/28800/28800/120/1.",
+     "artifact": "w35-2ovoid-20261201/independent_w34/result.json (rank_A 51, corank 34, per_m counts)",
+     "actual": "rank 51, corank 34, counts match",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1472-08",
+     "line": 151,
+     "quote": "| W(3,7)（部分） | 400 | 400 | 8 | no | 225 | **175** | ⊇ {0,2,4,6,8} | m=2,4 を構成 |",
+     "quote_verified": true,
+     "claim": "W(3,7): v=b=400,k=8, rank 225, corank 175, CIS contains {0,2,4,6,8}; m=2,4 built.",
+     "artifact": "w35-2ovoid-20261201/independent_w37/result.json (rank 225, corank 175, m=4 200 pts); w35-2ovoid-class-20261201/independent_w37_m2/result.json (m=2 100 pts, 93/128)",
+     "actual": "rank 225, corank 175; m=4 and m=2 explicit",
+     "verdict": "MATCH",
+     "note": "row is correctly marked partial."
+    },
+    {
+     "id": "K1472-09",
+     "line": 133,
+     "quote": "| PG(2,2) | 7 | 7 | 3 | yes | 7 | 0 | {0,3} | 1, 1 |",
+     "quote_verified": true,
+     "claim": "Ranks 7/13/4/9 for PG(2,2), PG(2,3), AG(2,2), AG(2,3).",
+     "artifact": "independent recomputation (a13_smallboards.py); no direct artifact records these four ranks",
+     "actual": "7, 13, 4, 9 (full rank)",
+     "verdict": "MATCH",
+     "note": "recomputed from F_q models; also implied by the item's own 2-design theorem."
+    },
+    {
+     "id": "K1472-10",
+     "line": 139,
+     "quote": "| W_11 = 4-(11,5,1) | 11 | 66 | 5 | yes | 11 | 0 | {0,5} | 1, 1 |",
+     "quote_verified": true,
+     "claim": "W_11/W_12/AG(3,2)/AG(4,2) rows: ranks 11/12/8/16 and trivial CIS.",
+     "artifact": "independent_small_designs/result.json",
+     "actual": "W_11 rank 11, W_12 rank 12, AG(3,2) rank 8, AG(4,2) rank 16; counts {0,k}:1",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1472-11",
+     "line": 141,
+     "quote": "| W_22 = S(3,6,22) | 22 | 77 | 6 | yes | 22 | 0 | {0,6} | 1, 1 |",
+     "quote_verified": true,
+     "claim": "W_22/W_23/W_24 rows: ranks 22/23/24 and trivial CIS.",
+     "artifact": "independent_w2223/result.json; independent_w24/result.json",
+     "actual": "W_22 rank 22, W_23 rank 23, W_24 rank 24; counts {0,k}:1",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1472-12",
+     "line": 144,
+     "quote": "| M(3) 反転平面 | 10 | 30 | 4 | yes | 10 | 0 | {0,4} | 1, 1 |",
+     "quote_verified": true,
+     "claim": "M(3)/M(5) rows: ranks 10/26 and trivial CIS.",
+     "artifact": "independent_misc/result.json",
+     "actual": "M(3) rank 10, M(5) rank 26; counts {0,k}:1",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1472-13",
+     "line": 125,
+     "quote": "`j=2` が `66t = 528`",
+     "quote_verified": true,
+     "claim": "W_24 moment j=2 yields 66t = 528 (t = 8).",
+     "artifact": "independent_w24/result.json (lambda 77, lambda_3 21); recomputed",
+     "actual": "77*C(3t,2)=759*C(t,2) => 66t=528; t=8",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1472-14",
+     "line": 125,
+     "quote": "`j=3` が `32t² − 285t + 232 = 0` を与え、解は `t = 0, 8` のみ。",
+     "quote_verified": true,
+     "claim": "W_24 moment j=3 yields 32t^2-285t+232=0; only t=0,8.",
+     "artifact": "recomputed algebra",
+     "actual": "quadratic roots 8 and 29/32; the pre-division equation also has t=0, so integer solutions are {0,8}",
+     "verdict": "MATCH",
+     "note": "technically the quadratic's roots are 8 and 29/32; t=0 solves the original equation trivially."
+    },
+    {
+     "id": "K1472-15",
+     "line": 127,
+     "quote": "`77·C(3,2) = 231 ≠ 5·C(11,2) = 275`",
+     "quote_verified": true,
+     "claim": "W_22 t=3 is excluded by j=2: 231 != 275.",
+     "artifact": "independent_w2223/result.json (lambda 5, r 21); recomputed",
+     "actual": "77*3=231, 5*55=275",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1472-16",
+     "line": 126,
+     "quote": "`j=1` が t=1,2,4,5 を落とし",
+     "quote_verified": true,
+     "claim": "W_22: j=1 (size integrality) excludes t=1,2,4,5.",
+     "artifact": "independent_w2223/result.json (per_t excluded_by ['moment1'], |S|=11t/3 non-integral)",
+     "actual": "t b/r = 11t/3 non-integral for t=1,2,4,5",
+     "verdict": "MATCH",
+     "note": "the artifact labels size integrality as moment 1; K1475 calls the j=1 identity vacuous. Terminology tension, not arithmetic."
+    },
+    {
+     "id": "K1472-17",
+     "line": 176,
+     "quote": "閉じた形は `rank(A) = 1 + q(q+1)²/2`、`余階数 = q(q²+1)/2`",
+     "quote_verified": true,
+     "claim": "GQ rank/nullity closed forms.",
+     "artifact": "independent_gq/result.json and independent_w34/w37 results",
+     "actual": "q=2:10/5, q=3:25/15, q=4:51/34, q=5:91/65, q=7:225/175; v=rank+nullity",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1472-18",
+     "line": 177,
+     "quote": "実測は doily（srg(15,6,1,3)、固有値 6, 1⁹, (−3)⁵）で 5",
+     "quote_verified": true,
+     "claim": "Doily spectrum 6,1^9,(-3)^5 and nullity 5.",
+     "artifact": "independent_gq/result.json spectrum",
+     "actual": "6^1, 1^9, (-3)^5; multiplicity of -3 is 5",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1472-19",
+     "line": 178,
+     "quote": "W(3,3)（srg(40,12,2,4)、固有値 12, 2²⁴, (−4)¹⁵）で 15",
+     "quote_verified": true,
+     "claim": "W(3,3) spectrum 12,2^24,(-4)^15 and nullity 15.",
+     "artifact": "independent_gq/result.json spectrum",
+     "actual": "12^1, 2^24, (-4)^15",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1472-20",
+     "line": 155,
+     "quote": "立方体盤（面と対角面の 12 枚）の t=2 はちょうど 2 個で、**立方体に内接する 2 個の正四面体**である。",
+     "quote_verified": true,
+     "claim": "Cube has exactly 2 t=2 sets, the inscribed tetrahedra.",
+     "artifact": "independent_misc/result.json (count 2; t2_solutions_are_the_two_inscribed_tetrahedra)",
+     "actual": "count 2; the two tetrahedra",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1472-21",
+     "line": 156,
+     "quote": "AG(3,2) の 14 枚（アフィン平面）に増やすと rank が 7 から 8 に上がり、この 2 個が消えて CIS = {0,4} になる。",
+     "quote_verified": true,
+     "claim": "Adding the 2 non-coplanar AG(3,2) planes raises rank 7->8 and removes the 2 t=2 sets.",
+     "artifact": "independent_misc/result.json (AG(3,2) rank 8, counts {0:1,4:1})",
+     "actual": "rank 8; t=2 count 0",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1472-22",
+     "line": 185,
+     "quote": "W(3,5) は CIS = {0,2,3,4,6}（t=1,5 が空）",
+     "quote_verified": true,
+     "claim": "W(3,5) CIS = {0,2,3,4,6}.",
+     "artifact": "independent_gq/result.json (t=1,5 zero); K1473 certificate",
+     "actual": "t=1 and t=5 exact 0; t=2,3,4 have solutions",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1472-23",
+     "line": 184,
+     "quote": "一般的な判定法は与えていない（本項は 19 盤の計算で確定させた）。",
+     "quote_verified": true,
+     "claim": "The item determined all 19 boards by computation.",
+     "artifact": "the item's own table: W(3,7) is '(部分)' with CIS only a superset",
+     "actual": "18 boards determined; W(3,7) partial",
+     "verdict": "MISMATCH",
+     "note": "scope overstatement: W(3,7) is explicitly partial, so '19 盤 ... 確定' is not true."
+    }
+   ],
+   "internal_consistency": [
+    {
+     "check": "table row count",
+     "value": "19 data rows",
+     "holds": true,
+     "detail": "21 table lines = header + separator + 19 rows"
+    },
+    {
+     "check": "trivial/non-trivial partition",
+     "value": "13 + 6 = 19",
+     "holds": true,
+     "detail": "11 2-design boards + M(3),M(5); 6 non-2-design boards"
+    },
+    {
+     "check": "rank + nullity = v on every row",
+     "value": "all 19 rows",
+     "holds": true,
+     "detail": "10+5=15, 25+15=40, 5+4=9, 7+1=8, 51+34=85, 225+175=400; trivial rows rank=v"
+    },
+    {
+     "check": "W_24 j=2 coefficient",
+     "value": "66t = 528",
+     "holds": true,
+     "detail": "77*C(3t,2)=759*C(t,2) reduces to 66t=528"
+    },
+    {
+     "check": "W_24 j=3 polynomial",
+     "value": "32t^2-285t+232",
+     "holds": true,
+     "detail": "coefficients reproduced; roots 8 and 29/32"
+    },
+    {
+     "check": "W_22 j=2 exclusion",
+     "value": "231 != 275",
+     "holds": true,
+     "detail": "77*C(3,2)=231, 5*C(11,2)=275"
+    }
+   ],
+   "stale_statements": [
+    {
+     "line": 184,
+     "quote": "（本項は 19 盤の計算で確定させた）",
+     "issue": "W(3,7) is explicitly '(部分)' and its CIS is only a superset {0,2,4,6,8}; 18 boards are determined, not 19.",
+     "severity": "LOW",
+     "class": "scope overstatement"
+    },
+    {
+     "line": 126,
+     "quote": "`j=1` が t=1,2,4,5 を落とし",
+     "issue": "The j=1 identity is vacuous; it is the integrality of |S|=tb/r=11t/3 that excludes these t. K1475 says j=1 carries no information.",
+     "severity": "LOW",
+     "class": "cross-item terminology"
+    }
+   ],
+   "yaml": {
+    "file": "K1472-constant-intersection-spectrum.md",
+    "errors": [],
+    "warnings": [],
+    "fields": {
+     "id": "K1472",
+     "title": "定値交差スペクトル（CIS）— 2-設計は天井に届かない：中間の天井達成は 2-設計でない盤に限る",
+     "kind": "proposition",
+     "status": "computed",
+     "topics": [
+      "geometry",
+      "statistics",
+      "maximum-safe",
+      "certificates"
+     ],
+     "aliases": [
+      "constant-intersection spectrum of a board",
+      "2-designs have trivial constant-intersection spectrum",
+      "ceiling attainment requires leaving the 2-design class"
+     ],
+     "relations": [
+      {
+       "type": "depends_on",
+       "target": "K1470",
+       "note": "GQ の天井補題（|S| <= s·b/r、等号は全ブロックがちょうど s 点）"
+      },
+      {
+       "type": "related",
+       "target": "K1471",
+       "note": "W(3,3) の t=2（432 個のヘミシステム）は CIS の非自明な要素"
+      },
+      {
+       "type": "related",
+       "target": "K1365",
+       "note": "t = k−1 の定値交差はブロッキング集合の言語でも書ける"
+      },
+      {
+       "type": "related",
+       "target": "K1466",
+       "note": "一様盤のブロッキング数表と同じ「天井」の枠組み"
+      }
+     ],
+     "artifacts": [
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/independent_lit/LIT.md",
+       "role": "source",
+       "note": "m-ovoid・hemisystem・spectral problem の文献整理（Bamberg–Law–Penttila 2009、CCE-M 2008）"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+       "role": "certificate",
+       "note": "doily・W(3,3)・W(3,5) の rank と余階数（10/25/91、5/15/65）"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/independent_misc/result.json",
+       "role": "certificate",
+       "note": "M(3)・M(5)・3x3 rook・2x2x2 cube・AG(3,2)・AG(4,2) の CIS と rank"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/scripts/cis_small_boards.py",
+       "role": "solver",
+       "note": "小盤 7 種の定値交差集合の完全列挙（単位伝播つき DFS）"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/output/cis_small_boards.json",
+       "role": "data",
+       "note": "各盤の t ごとの解数とスペクトル"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/scripts/cis_ranks.py",
+       "role": "solver",
+       "note": "接続行列の有理階数と doily・W(3,3)・rook 盤のスペクトル"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json",
+       "role": "data",
+       "note": "階数・余階数・スペクトル・解数の表"
+      },
+      {
+       "path": "research/experiments/w35-2ovoid-20261201/independent_w34/result.json",
+       "role": "certificate",
+       "note": "W(3,4) の完全な CIS（1, 120, 28,800, 28,800, 120, 1）と rank 51・余階数 34"
+      },
+      {
+       "path": "research/experiments/w35-2ovoid-20261201/independent_w37/result.json",
+       "role": "certificate",
+       "note": "W(3,7) の 4-ovoid（200 点、全 400 直線ちょうど 4 点）の構成と検証、rank 225・余階数 175"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/independent_theory/THEORY.md",
+       "role": "verifier",
+       "note": "3 つの証明（判定条件・設計障害・GQ の余階数）と 7 盤の数値照合（不一致 0）"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/independent_w24/result.json",
+       "role": "certificate",
+       "note": "W_24 の rank 24（フルランク）と、モーメントによる t=1..7 の排除"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/independent_w2223/result.json",
+       "role": "certificate",
+       "note": "W_22 と W_23 の自明スペクトル（A^T A の正定値性による）"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/independent_small_designs/result.json",
+       "role": "certificate",
+       "note": "W_11（4-(11,5,1)）・W_12（S(5,6,12)）・AG(3,2)・AG(4,2) の自明スペクトル"
+      }
+     ]
+    },
+    "k_refs": [
+     "1470",
+     "1473"
+    ],
+    "n_artifacts": 13,
+    "n_relations": 4
+   }
+  },
+  "K1473": {
+   "file": "research/knowledge/items/K1473-w35-two-ovoid.md",
+   "sha256": "537915D7053A564B59C196DEF64CAD6EA46A44A459F3D631FA5CFCF64137B5B4",
+   "sha256_stable": true,
+   "bytes": 16239,
+   "lines": 234,
+   "kind": "computation",
+   "status": "computed",
+   "title": "W(3,5) に 2-ovoid（52 点、全 156 直線とちょうど 2 点で交わる）を構成 — CIS(W(3,5)) = {0,2,3,4,6}",
+   "mtime": "2026-12-01T05:57:08.192894+09:00",
+   "claims": [
+    {
+     "id": "K1473-01",
+     "line": 57,
+     "quote": "サイズ: `52 = 2·(5²+1)`",
+     "quote_verified": true,
+     "claim": "The set has 52 = 2(q^2+1) points.",
+     "artifact": "cis.../output/w35_ovoid.json (size 52); recomputation",
+     "actual": "52 points",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-02",
+     "line": 58,
+     "quote": "直線交差のヒストグラム: `{2: 156}`",
+     "quote_verified": true,
+     "claim": "Every one of the 156 lines meets S in exactly 2 points.",
+     "artifact": "cis.../output/w35_ovoid.json (histogram {2:156}); recomputation",
+     "actual": "{2:156}",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-03",
+     "line": 62,
+     "quote": "`t = 1`（サイズ 26 の ovoid）は 1,253 ノードで **0 解**",
+     "quote_verified": true,
+     "claim": "t=1 search: 1,253 nodes, 0 solutions.",
+     "artifact": "w35-2ovoid-20261201/independent_audit/dfs_replication.json (t1 nodes 1253, solutions 0); independent_gq/result.json (t=1, 0 exact)",
+     "actual": "1253 nodes, 0 solutions",
+     "verdict": "MATCH",
+     "note": "the dfs_replication.json is not in the item's artifact list (provenance gap only)."
+    },
+    {
+     "id": "K1473-04",
+     "line": 60,
+     "quote": "探索: 単位伝播つき DFS、375,389 ノード、約 114 秒",
+     "quote_verified": true,
+     "claim": "t=2 search: 375,389 nodes, about 114 s, 1 solution.",
+     "artifact": "independent_audit/dfs_replication.json (t2 nodes 375389, seconds 117.28, stop_after 1)",
+     "actual": "375,389 nodes; 117.28 s recorded; 1 solution",
+     "verdict": "MATCH",
+     "note": "'約 114 秒' vs 117.28 s recorded (2.9% low); the w35-2ovoid README also says 114 s."
+    },
+    {
+     "id": "K1473-05",
+     "line": 66,
+     "quote": "CIS(W(3,5)) = {0, 2, 3, 4, 6}",
+     "quote_verified": true,
+     "claim": "CIS(W(3,5)) = {0,2,3,4,6}.",
+     "artifact": "independent_gq/result.json; independent_q5/result.json (t=3 exists)",
+     "actual": "{0,2,3,4,6}; t=1,5 empty",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-06",
+     "line": 74,
+     "quote": "52 平面が 7 点、104 平面が 12 点を含む",
+     "quote_verified": true,
+     "claim": "Plane intersections are 7 on 52 planes and 12 on 104 planes.",
+     "artifact": "w35-2ovoid-20261201/output/w35_2ovoid_characterisation.json; recomputation",
+     "actual": "{7:52, 12:104}",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-07",
+     "line": 75,
+     "quote": "合計は `52·31 = 1,612 = 52·7 + 104·12` で整合。",
+     "quote_verified": true,
+     "claim": "52*31 = 1612 = 52*7 + 104*12.",
+     "artifact": "recomputed arithmetic",
+     "actual": "52*31 = 1612; 364 + 1248 = 1612",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-08",
+     "line": 78,
+     "quote": "1 + (q+1)(m−1) = 1 + 6·1 = 7",
+     "quote_verified": true,
+     "claim": "k1 = 1+(q+1)(m-1) = 7 and k2 = m(q+1) = 12 at q=5,m=2.",
+     "artifact": "recomputation",
+     "actual": "k1=7, k2=12",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-09",
+     "line": 79,
+     "quote": "`q=3` の hemisystem（`m=2`）では同じ式が `{5, 8}` を与え",
+     "quote_verified": true,
+     "claim": "For q=3,m=2 the same formulas give {5,8}.",
+     "artifact": "recomputation; K1471",
+     "actual": "k1=1+4=5; k2=2*4=8",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-10",
+     "line": 84,
+     "quote": "誘導共線グラフは 52 頂点 156 辺・6 正則・**三角形なし**。",
+     "quote_verified": true,
+     "claim": "Induced graph: 52 vertices, 156 edges, 6-regular, triangle-free.",
+     "artifact": "w35-2ovoid-20261201/output/w35_2ovoid_characterisation.json",
+     "actual": "vertices 52, edges 156, degrees 6, triangles 0",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-11",
+     "line": 86,
+     "quote": "非辺の共通隣接数は `0/1/2` が 528/504/138",
+     "quote_verified": true,
+     "claim": "Non-edge common-neighbour counts 528/504/138.",
+     "artifact": "independent_count2/result.json; independent_partition/result.json (hist {0:684,1:504,2:138} incl. 156 collinear)",
+     "actual": "684-156=528, 504, 138",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-12",
+     "line": 87,
+     "quote": "共通隣接数の総和 `n₂ = 138`",
+     "quote_verified": true,
+     "claim": "n2 = 138 (4-cycles 69 under the standard convention).",
+     "artifact": "independent_count/result.json (four_cycles_standard_subgraph_count 69)",
+     "actual": "138; 69",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-13",
+     "line": 89,
+     "quote": "固定群は `PSp(4,5)`（位数 4,680,000）で位数 **4**（`Z/2 × Z/2`。`Sp(4,5)` では 8）、軌道サイズ **1,170,000**。",
+     "quote_verified": true,
+     "claim": "Stored 2-ovoid stabiliser 4 in PSp (8 in Sp), orbit 1,170,000.",
+     "artifact": "independent_orbits/result.json (stabiliser Sp 8 / PSp 4; orbit 1,170,000)",
+     "actual": "8/4; 1,170,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-14",
+     "line": 91,
+     "quote": "クラス B の固定群は 12、軌道サイズ 780,000。",
+     "quote_verified": true,
+     "claim": "Class-B 2-ovoid stabiliser 12, orbit 780,000.",
+     "artifact": "independent_orbits/result.json (new2 and new3-5: Sp 12 / PSp 6; 780,000)",
+     "actual": "12 (Sp) / 6 (PSp); 780,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-15",
+     "line": 118,
+     "quote": "`|Sp(4,5)| = 5^4·(5^2−1)·(5^4−1) = 9,360,000`",
+     "quote_verified": true,
+     "claim": "|Sp(4,5)| = 9,360,000; |PSp| = 4,680,000.",
+     "artifact": "independent_orbits/result.json (order_Sp45 9360000, order_PSp45 4680000)",
+     "actual": "9,360,000 and 4,680,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-16",
+     "line": 120,
+     "quote": "5 点を固定した完全 DFS で **2,420 通りの完成**があり",
+     "quote_verified": true,
+     "claim": "Fixing 5 points gives 2,420 completions.",
+     "artifact": "w35-2ovoid-20261201/independent_struct/result.json (completions 2420, search_complete true)",
+     "actual": "2420 completions",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-17",
+     "line": 121,
+     "quote": "**1 個は保存した 2-ovoid の軌道に入り、",
+     "quote_verified": true,
+     "claim": "Of 5 new 2-ovoids, 1 is in the stored orbit and 4 are not.",
+     "artifact": "independent_struct/result.json (indices_in_same_orbit [0], other [1,2,3,4])",
+     "actual": "1 in, 4 out",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-18",
+     "line": 122,
+     "quote": "非等価な例の固定群の位数は 12（軌道サイズ 780,000）",
+     "quote_verified": true,
+     "claim": "A non-equivalent example has stabiliser 12 and orbit 780,000.",
+     "artifact": "independent_struct/result.json (new_2ovoid_other_orbit 12; 780,000)",
+     "actual": "12; 780,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-19",
+     "line": 131,
+     "quote": "**ちょうど 300 個**（全数）",
+     "quote_verified": true,
+     "claim": "W(3,5) has exactly 300 spreads.",
+     "artifact": "w35-2ovoid-class-20261201/output/w35_spreads.json (spreads 300)",
+     "actual": "300",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-20",
+     "line": 133,
+     "quote": "`W(3,5)` は **GQ(2,4) 部分四角形を持たない**",
+     "quote_verified": true,
+     "claim": "W(3,5) has no GQ(2,4) subquadrangle (MILP infeasible); (4,2) infeasible; (5,5) feasible.",
+     "artifact": "w35-2ovoid-20261201/independent_struct/SUMMARY.md (HiGHS status 2 for (2,4) and (4,2); (5,5) feasible)",
+     "actual": "infeasible/infeasible/feasible",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-21",
+     "line": 135,
+     "quote": "`F_5^4` の 2 次元部分空間は 806 個で、156 個が等方（直線）、650 個が非等方。",
+     "quote_verified": true,
+     "claim": "There are 806 2-spaces, 156 isotropic and 650 non-isotropic.",
+     "artifact": "independent recomputation (a09_recompute.py)",
+     "actual": "806; 156; 650",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-22",
+     "line": 136,
+     "quote": "2-ovoid との交差は `{0:88, 1:168, 2:138, 3:168, 4:88}` で一定でない。",
+     "quote_verified": true,
+     "claim": "Non-isotropic 2-space intersections: 88/168/138/168/88.",
+     "artifact": "independent recomputation",
+     "actual": "{0:88, 1:168, 2:138, 3:168, 4:88} (sum 650)",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-23",
+     "line": 146,
+     "quote": "`S1, S2 = {0:684, 1:504, 2:138}`、`S3 = {0:780, 1:312, 2:234}`",
+     "quote_verified": true,
+     "claim": "The 3-split has S1,S2 with hist 684/504/138 and S3 with 780/312/234.",
+     "artifact": "independent_partition/result.json",
+     "actual": "S1,S2 {0:684,1:504,2:138}; S3 {0:780,1:312,2:234}",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-24",
+     "line": 148,
+     "quote": "`S1` に互いに素な 2-ovoid はちょうど 4 個、クラス B の 2-ovoid には 54 個。",
+     "quote_verified": true,
+     "claim": "S1 has exactly 4 disjoint 2-ovoids; a class-B 2-ovoid has 54.",
+     "artifact": "independent_partition/complete_count.json (4); complete_count_from_classB.json (54)",
+     "actual": "4; 54",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-25",
+     "line": 149,
+     "quote": "分割の型も `(A,A,B)` と `(B,B,B)` の両方が存在する。",
+     "quote_verified": true,
+     "claim": "Both (A,A,B) and (B,B,B) partitions exist.",
+     "artifact": "independent_partition/examples.json; complete_count_from_classB.json (B,B pairs count 28)",
+     "actual": "AAB example; BBB found",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-26",
+     "line": 151,
+     "quote": "**520 個の 3 点共線**",
+     "quote_verified": true,
+     "claim": "520 collinear 3-subsets of S.",
+     "artifact": "independent recomputation over all 806 PG(3,5) 2-spaces; K1475 closed form",
+     "actual": "520",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-27",
+     "line": 153,
+     "quote": "`Σ_π C(|S∩π|,3) = 52·C(7,3) + 104·C(12,3) = 24,700`",
+     "quote_verified": true,
+     "claim": "Sum of C(|S cap pi|,3) over planes is 24,700.",
+     "artifact": "independent recomputation",
+     "actual": "24,700",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-28",
+     "line": 154,
+     "quote": "`21,580 + 6·520 = 24,700`",
+     "quote_verified": true,
+     "claim": "21,580 non-collinear triples + 6*520 collinear = 24,700.",
+     "artifact": "recomputed arithmetic (C(52,3)=22100; 24700-22100=2600=5*520; 22100-520=21580)",
+     "actual": "21,580 + 3,120 = 24,700",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-29",
+     "line": 159,
+     "quote": "10,880,977 ノード、98 秒",
+     "quote_verified": true,
+     "claim": "Full 1-point count used 10,880,977 nodes and 98 s.",
+     "artifact": "w35-2ovoid-class-20261201/independent_count/result.json (nodes 10880977, seconds 98.062)",
+     "actual": "10,880,977 nodes; 98.062 s",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-30",
+     "line": 159,
+     "quote": "点推移性から全数は `3 × 1,650,000 = 4,950,000`。",
+     "quote_verified": true,
+     "claim": "Total = 3 * 1,650,000 = 4,950,000.",
+     "artifact": "independent_count/result.json (total_count 1650000, implied 4950000)",
+     "actual": "4,950,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-31",
+     "line": 161,
+     "quote": "独立な Python 実装が 200 スライスで",
+     "quote_verified": true,
+     "claim": "Python reproduction: 200 slices, 17,930 sets, p=1 rerun 1,650,000.",
+     "artifact": "independent_count/result.json (n_starts 200, c/python 17930, solution_sets_equal; second_fixed_point 1650000)",
+     "actual": "17,930; 1,650,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-32",
+     "line": 169,
+     "quote": "| {0:684, 1:504, 2:138} | 650,000 | **1,950,000** |",
+     "quote_verified": true,
+     "claim": "Five invariant classes with through-p and total counts.",
+     "artifact": "independent_count/result.json invariant_histogram",
+     "actual": "130k/650k/390k/390k/90k through p; 390k/1.95M/1.17M/1.17M/270k total",
+     "verdict": "MATCH",
+     "note": "all five rows agree; sums 1,650,000 and 4,950,000."
+    },
+    {
+     "id": "K1473-33",
+     "line": 174,
+     "quote": "保存した 2-ovoid のクラスは 2 番目（全数 1,950,000）で、既知の 2 軌道のサイズ 1,170,000 と 780,000 の和にちょうど一致する。",
+     "quote_verified": true,
+     "claim": "Stored class total 1,950,000 = 1,170,000 + 780,000.",
+     "artifact": "independent_count/result.json (class_details); independent_orbits/result.json",
+     "actual": "1,170,000 + 780,000 = 1,950,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-34",
+     "line": 201,
+     "quote": "分布 `{0:684, …}` の全数 1,950,000 は `1,170,000 + 780,000` にちょうど分解する。",
+     "quote_verified": true,
+     "claim": "The 684-distribution total splits as 1,170,000+780,000.",
+     "artifact": "independent_orbits/result.json (orbit 0 1,170,000; orbit 2 780,000)",
+     "actual": "1,170,000 + 780,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-35",
+     "line": 202,
+     "quote": "分布 `{0:720, …}` の 1,170,000 も `780,000 + 390,000` に分かれる。",
+     "quote_verified": true,
+     "claim": "The 720-distribution total 1,170,000 splits 780,000+390,000.",
+     "artifact": "independent_count/result.json (class 720 total 1,170,000); orbit 1 780,000 leaves 390,000",
+     "actual": "780,000 + 390,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-36",
+     "line": 203,
+     "quote": "少なくとも 5 軌道**（1,170,000 / 780,000 / 780,000 / 390,000 / …）",
+     "quote_verified": true,
+     "claim": "At least 5 orbits of sizes 1,170,000/780,000/780,000/390,000/...",
+     "artifact": "independent_orbits/result.json (3 orbits); independent_count/result.json (5 invariant classes)",
+     "actual": "3 explicit orbits; at least 5 by class refinement",
+     "verdict": "MATCH",
+     "note": "the ellipsis leaves the remaining 1,830,000 unassigned."
+    },
+    {
+     "id": "K1473-37",
+     "line": 212,
+     "quote": "N·52/156 = N/3 = 1,650,000",
+     "quote_verified": true,
+     "claim": "Through-point count N*52/156 = 1,650,000.",
+     "artifact": "recomputed arithmetic",
+     "actual": "4,950,000/3 = 1,650,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-38",
+     "line": 213,
+     "quote": "N·156/2340 = N/15 = 330,000",
+     "quote_verified": true,
+     "claim": "Through-collinear-pair count = 330,000.",
+     "artifact": "recomputed arithmetic (156 lines * C(6,2)=2340)",
+     "actual": "4,950,000/15 = 330,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-39",
+     "line": 214,
+     "quote": "N·1170/9750 = N/8.333 = 594,000",
+     "quote_verified": true,
+     "claim": "Through-noncollinear-pair count = 594,000.",
+     "artifact": "recomputed arithmetic (C(156,2)-2340=9750; 52*6/2=156 collinear, 1170 non-collinear)",
+     "actual": "4,950,000*0.12 = 594,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-40",
+     "line": 218,
+     "quote": "`130,000` と `234,000` は **下界**",
+     "quote_verified": true,
+     "claim": "Counting only the 2 known orbits gives lower bounds 130,000 and 234,000.",
+     "artifact": "independent_count2/result.json (case_collinear 130000; case_noncollinear 234000; conditional on two orbits)",
+     "actual": "130,000; 234,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-41",
+     "line": 226,
+     "quote": "128 シード中 93 成功、中央値 105,641 ステップ",
+     "quote_verified": true,
+     "claim": "W(3,7) 2-ovoid: 93/128 seeds, median 105,641 steps.",
+     "artifact": "w35-2ovoid-class-20261201/independent_w37_m2/runs_m2_plain.json (93/128; median 105641)",
+     "actual": "93/128; 105,641",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-42",
+     "line": 227,
+     "quote": "`100·9 + 300·16 = 5,700 = 100·57`",
+     "quote_verified": true,
+     "claim": "W(3,7) 2-ovoid plane intersections 9/16 sum to 5,700.",
+     "artifact": "recomputed arithmetic",
+     "actual": "900 + 4800 = 5700",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-43",
+     "line": 231,
+     "quote": "`t = 3` の全数は K1476 で **605,800,000** と確定した（1 点を通る 302,900,000）。",
+     "quote_verified": true,
+     "claim": "The m=3 total is 605,800,000.",
+     "artifact": "m-ovoid.../independent_w35_m3/result.json (total 605800000, through-p 302900000)",
+     "actual": "605,800,000 = 2*302,900,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-44",
+     "line": 232,
+     "quote": "**軌道分解は未完成**",
+     "quote_verified": true,
+     "claim": "The m=2 orbit decomposition is incomplete.",
+     "artifact": "independent_orbits/result.json (3 of >=5 orbits); independent_count",
+     "actual": "3 explicit orbits out of >=5",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-45",
+     "line": 233,
+     "quote": "既知の 3 軌道で 2,730,000",
+     "quote_verified": true,
+     "claim": "The 3 known orbits cover 2,730,000 of the 4,950,000.",
+     "artifact": "recomputed: 1,170,000+780,000+780,000",
+     "actual": "2,730,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-46",
+     "line": 234,
+     "quote": "3-ovoid（78 点）の全数 605,800,000 とその軌道分解は未計算（K1476 で全数のみ確定）。",
+     "quote_verified": true,
+     "claim": "The 3-ovoid total and its orbit decomposition are uncomputed; K1476 fixed only the total.",
+     "artifact": "same item L231 (total determined); K1476; independent_w35_m3 result (complete true, total 605800000)",
+     "actual": "the total IS determined (605,800,000); only the orbit decomposition is uncomputed",
+     "verdict": "MISMATCH",
+     "note": "stale/ambiguous sentence: says the total is 未計算 while the same item's L231 and K1476 say it is determined."
+    },
+    {
+     "id": "K1473-47",
+     "line": 147,
+     "quote": "よって 2-ovoid は少なくとも 2 個の `Sp(4,5)` 軌道（クラス A, B）を持つ。",
+     "quote_verified": true,
+     "claim": "There are at least 2 Sp(4,5) orbits (classes A, B).",
+     "artifact": "independent_partition/result.json (S1,S2,S3 not all isomorphic)",
+     "actual": "at least 2 (actually 3) orbits",
+     "verdict": "MATCH",
+     "note": "calls invariant classes A/B 'orbits'; the later orbit section shows 3 orbits and warns that the histogram is coarser than orbits."
+    },
+    {
+     "id": "K1473-48",
+     "line": 158,
+     "quote": "5^6 通りの出発配置",
+     "quote_verified": true,
+     "claim": "m=2 through-point starting configurations = 5^6.",
+     "artifact": "recomputed: one choice from the 5 remaining points on each of the 6 lines through p",
+     "actual": "5^6 = 15,625",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-49",
+     "line": 220,
+     "quote": "DPLL で 30M ノード/ケースの上限に達した",
+     "quote_verified": true,
+     "claim": "Pair-count DPLL hit a 30M-node cap per case.",
+     "artifact": "independent_count2/result.json (dpll_status.node_cap_tested_per_case 30000000)",
+     "actual": "30,000,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1473-50",
+     "line": 133,
+     "quote": "27 点・45 本の 3 点直線",
+     "quote_verified": true,
+     "claim": "A GQ(2,4) subquadrangle would need 27 points and 45 3-point lines.",
+     "artifact": "recomputed from GQ(s,t) parameters: (s+1)(st+1)=3*9=27; (t+1)(st+1)=5*9=45",
+     "actual": "27; 45",
+     "verdict": "MATCH",
+     "note": ""
+    }
+   ],
+   "internal_consistency": [
+    {
+     "check": "5-class through-p totals",
+     "value": "130k+650k+390k+390k+90k = 1,650,000",
+     "holds": true,
+     "detail": "and totals sum to 4,950,000"
+    },
+    {
+     "check": "stored-class split",
+     "value": "1,950,000 = 1,170,000 + 780,000",
+     "holds": true,
+     "detail": ""
+    },
+    {
+     "check": "720-class split",
+     "value": "1,170,000 = 780,000 + 390,000",
+     "holds": true,
+     "detail": ""
+    },
+    {
+     "check": "known 3 orbits",
+     "value": "1,170,000+780,000+780,000 = 2,730,000",
+     "holds": true,
+     "detail": ""
+    },
+    {
+     "check": "lines/points partitioning",
+     "value": "156 + 1,170 = 1,326 = C(52,2)",
+     "holds": true,
+     "detail": "156 collinear pairs, 1170 non-collinear"
+    },
+    {
+     "check": "ambient pair totals",
+     "value": "2,340 + 9,750 = 12,090 = C(156,2)",
+     "holds": true,
+     "detail": "2,340 = 156 lines * C(6,2)"
+    },
+    {
+     "check": "plane moment",
+     "value": "52*C(7,3) + 104*C(12,3) = 24,700",
+     "holds": true,
+     "detail": "1,820 + 22,880 = 24,700"
+    },
+    {
+     "check": "triple decomposition",
+     "value": "21,580 + 6*520 = 24,700",
+     "holds": true,
+     "detail": "non-collinear triples 21,580, collinear 520"
+    },
+    {
+     "check": "plane intersection total",
+     "value": "52*7 + 104*12 = 1,612 = 52*31",
+     "holds": true,
+     "detail": ""
+    },
+    {
+     "check": "W(3,7) plane total",
+     "value": "100*9 + 300*16 = 5,700 = 100*57",
+     "holds": true,
+     "detail": ""
+    },
+    {
+     "check": "t=3 total from K1476",
+     "value": "605,800,000 = 2 * 302,900,000",
+     "holds": true,
+     "detail": "item L231 agrees; item L234 does not (see stale statements)"
+    }
+   ],
+   "stale_statements": [
+    {
+     "line": 234,
+     "quote": "3-ovoid（78 点）の全数 605,800,000 とその軌道分解は未計算（K1476 で全数のみ確定）。",
+     "issue": "The sentence says the total is 未計算, while L231 of the same item and K1476 determine it as 605,800,000. Only the orbit decomposition is uncomputed.",
+     "severity": "MEDIUM",
+     "class": "stale/contradictory statement"
+    },
+    {
+     "line": 147,
+     "quote": "よって 2-ovoid は少なくとも 2 個の `Sp(4,5)` 軌道（クラス A, B）を持つ。",
+     "issue": "Labels invariant classes A/B as orbits. The later orbit section shows 3 orbits and states that the common-neighbour histogram is coarser than orbits.",
+     "severity": "LOW",
+     "class": "terminology"
+    }
+   ],
+   "yaml": {
+    "file": "K1473-w35-two-ovoid.md",
+    "errors": [],
+    "warnings": [],
+    "fields": {
+     "id": "K1473",
+     "title": "W(3,5) に 2-ovoid（52 点、全 156 直線とちょうど 2 点で交わる）を構成 — CIS(W(3,5)) = {0,2,3,4,6}",
+     "kind": "computation",
+     "status": "computed",
+     "topics": [
+      "geometry",
+      "certificates",
+      "statistics"
+     ],
+     "aliases": [
+      "2-ovoid of W(3,5)",
+      "constant-intersection spectrum of W(3,5)",
+      "m-ovoids of W(3,5) beyond the hemisystem"
+     ],
+     "relations": [
+      {
+       "type": "related",
+       "target": "K1476",
+       "note": "W(3,5) の m=3 の全数 605,800,000（本項の m=2 の全数 4,950,000 と対）"
+      },
+      {
+       "type": "depends_on",
+       "target": "K1472",
+       "note": "定値交差スペクトル CIS の定義と 2-設計の障害定理"
+      },
+      {
+       "type": "related",
+       "target": "K1471",
+       "note": "W(3,3) では m=2 が唯一の非自明な m 値（432 個が単一軌道）で、奇 q の偶数 m の存在と対比される"
+      },
+      {
+       "type": "related",
+       "target": "K1470",
+       "note": "GQ の天井補題（|S| <= s(q^2+1)、等号は全直線がちょうど s 点）"
+      }
+     ],
+     "artifacts": [
+      {
+       "path": "research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json",
+       "role": "data",
+       "note": "W(3,5) の 3-ovoid 全数 605,800,000（点安定群 30,000 の 228 軌道による完全数え上げ）"
+      },
+      {
+       "path": "research/experiments/w35-2ovoid-20261201/independent_lit/LIT.md",
+       "role": "source",
+       "note": "Bamberg–Law–Penttila 2009 定理 5.1・系 5.2（奇 q の 2-ovoid）と CCE-M 2008 の整理"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/output/w35_ovoid.json",
+       "role": "certificate",
+       "note": "構成した 52 点 2-ovoid（点インデックスと直線交差ヒストグラム {2:156}）"
+      },
+      {
+       "path": "research/experiments/w35-2ovoid-20261201/output/w35_2ovoid_characterisation.json",
+       "role": "data",
+       "note": "平面交差の 2 値性（7 が 52 面、12 が 104 面）と内部共線次数 6・誘導グラフ 52 頂点 156 辺"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/scripts/cis_ranks.py",
+       "role": "solver",
+       "note": "W(3,5) 盤の構成と厳密 t 点交差ソルバ（単位伝播つき DFS）"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+       "role": "certificate",
+       "note": "W(3,5) の rank 91・余階数 65 = 固有値 −6 の重複度、t=1 が空、t=2,3,4 に解あり"
+      },
+      {
+       "path": "research/experiments/w33-hemisystem-20261201/independent_q5/result.json",
+       "role": "certificate",
+       "note": "78 点の 3-ovoid（各直線ちょうど 3 点）を MILP で構成した独立実装"
+      }
+     ]
+    },
+    "k_refs": [
+     "1472",
+     "1476"
+    ],
+    "n_artifacts": 7,
+    "n_relations": 4
+   }
+  },
+  "K1474": {
+   "file": "research/knowledge/items/K1474-w37-three-ovoid-search.md",
+   "sha256": "9C48B390CDDDFAFE0D9322D1F98CA12D25193DE02EE0B03C57CAB5CEFDB4D085",
+   "sha256_stable": true,
+   "bytes": 7711,
+   "lines": 121,
+   "kind": "computation",
+   "status": "computed",
+   "title": "W(3,7) の 3-ovoid は見つからない — F = 32 の局所極小とスペクトル恒等式 F = (16/25)(|S|−150)² + 56‖w₆‖²",
+   "mtime": "2026-12-01T06:34:09.320369+09:00",
+   "claims": [
+    {
+     "id": "K1474-01",
+     "line": 59,
+     "quote": "F(z) = Σ_L ( Σ_{p∈L} z_p − (2m−8) )²",
+     "quote_verified": true,
+     "claim": "Penalty F = sum over lines of (line sum - (2m-8))^2.",
+     "artifact": "recomputed: F = 4*sum(c_L-3)^2 for m=3 on saved configs",
+     "actual": "matches the saved fval 32",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1474-02",
+     "line": 67,
+     "quote": "**272 シード・851,004,608 ステップ（m=3）＋ 64 シード・134,120,704 ステップ（m=5）の計 985,125,312 ステップ、すべて `F = 32` で停止。`F = 0` は 0 回。**",
+     "quote_verified": true,
+     "claim": "272 seeds/851,004,608 steps (m=3) + 64 seeds/134,120,704 (m=5) = 985,125,312; all F=32; zero F=0.",
+     "artifact": "independent_w37_m3/phase1_seeds.txt (208), phase2_seeds.txt (64), m5_seeds.txt (64), result.json",
+     "actual": "actual per-seed sums: 851,004,608 + 134,120,704 = 985,125,312; F set {32}; seeds_solved 0",
+     "verdict": "MATCH",
+     "note": "summed from the per-seed step column, not the cap."
+    },
+    {
+     "id": "K1474-03",
+     "line": 69,
+     "quote": "対照: 同じ実装で `m = 2` は 128 シード中 93 成功、`m = 4` は 8/8 成功。",
+     "quote_verified": true,
+     "claim": "Control: m=2 93/128, m=4 8/8.",
+     "artifact": "independent_w37_m2/result.json (93/128); runs_m4_sanity.json (8/8)",
+     "actual": "93/128; 8/8",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1474-04",
+     "line": 74,
+     "quote": "392 本の直線はちょうど 3 点を含み、**残り 8 本がすべて 1 点 `p` を通る直線**に集中する。",
+     "quote_verified": true,
+     "claim": "392 lines correct, 8 bad lines concurrent at p.",
+     "artifact": "independent_w37_m3/result.json; recomputed from bestz_m3_*.bin (282/282)",
+     "actual": "392 correct, 8 concurrent bad lines",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1474-05",
+     "line": 75,
+     "quote": "256 個は `|S| = 151` で 8 本が 4 点",
+     "quote_verified": true,
+     "claim": "256 near-misses have |S|=151 and 8 lines with 4 points.",
+     "artifact": "recomputed from bestz_m3_*.bin: |S|=151 count 256",
+     "actual": "256",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1474-06",
+     "line": 76,
+     "quote": "26 個は `|S| = 149` で 8 本が 2 点",
+     "quote_verified": true,
+     "claim": "26 near-misses have |S|=149 and 8 lines with 2 points.",
+     "artifact": "recomputed from bestz_m3_*.bin: |S|=149 count 26",
+     "actual": "26",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1474-07",
+     "line": 77,
+     "quote": "単一 flip の最小増分 `+24`、2-flip の最小 `+48`、3-flip で `+72`",
+     "quote_verified": true,
+     "claim": "Minimum flip deltas: single +24, two +48, three +72.",
+     "artifact": "recomputed exhaustively on all 282 m=3 near-misses (a10, a11)",
+     "actual": "single +24 (all 282); two +48 (all 282); three +64 GLOBALLY (in-pencil minimum 72)",
+     "verdict": "MISMATCH",
+     "note": "the three-flip global minimum is 64, e.g. points {0,10,61} on seed 0: F 32->96. 72 is exactly the in-pencil minimum."
+    },
+    {
+     "id": "K1474-08",
+     "line": 78,
+     "quote": "`+52` は貪欲な 2 連続 flip の値",
+     "quote_verified": true,
+     "claim": "+52 is the value of a greedy two-consecutive-flip move.",
+     "artifact": "no artifact records this",
+     "actual": "not reproduced / not recorded",
+     "verdict": "UNVERIFIABLE",
+     "note": "not needed for the main claim; the exhaustive two-flip minimum is 48."
+    },
+    {
+     "id": "K1474-09",
+     "line": 79,
+     "quote": "`ΔF = 24r + 28a ≥ 0` が構造的に成り立ち",
+     "quote_verified": true,
+     "claim": "In-pencil flips satisfy Delta F = 24r + 28a >= 0.",
+     "artifact": "recomputed: in-pencil 3-flip minimum is 72; structural argument in item",
+     "actual": "in-pencil min 72; global min 64 (with an outside point)",
+     "verdict": "MATCH",
+     "note": "holds for in-pencil flips only, as the text says."
+    },
+    {
+     "id": "K1474-10",
+     "line": 80,
+     "quote": "p を通らない 343 平面はすべて正しい値（17 か 24）",
+     "quote_verified": true,
+     "claim": "The 343 planes not through p have correct values 17 or 24.",
+     "artifact": "recomputed on seed 0 and seed 1",
+     "actual": "seed 0: {17:140,24:203}; seed 1: {17:119,24:224}; all through-p planes wrong",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1474-11",
+     "line": 83,
+     "quote": "**近接解は鉛筆内では絶対に修復できず、任意の 3-ovoid は近接解と 15 点以上異なる。**",
+     "quote_verified": true,
+     "claim": "Near-misses cannot be repaired inside the pencil; any 3-ovoid differs by >=15 points.",
+     "artifact": "no machine-readable record; part is structural argument",
+     "actual": "in-pencil repair impossible (confirmed by min 72 in-pencil); the >=15-point bound not machine-checked",
+     "verdict": "UNVERIFIABLE",
+     "note": "the '>=15 points' half has no artifact or recomputation in this audit."
+    },
+    {
+     "id": "K1474-12",
+     "line": 91,
+     "quote": "F = (16/25)(|S| − 150)² + 56‖w₆‖²",
+     "quote_verified": true,
+     "claim": "Spectral identity with coefficients 16/25 and 56.",
+     "artifact": "independent_w37_m3/result.json spectral_identity; consistency check",
+     "actual": "at |S|=151 F=32 => 16/25 + 56*(14/25) = 32",
+     "verdict": "MATCH",
+     "note": "numerically consistent on every saved near-miss."
+    },
+    {
+     "id": "K1474-13",
+     "line": 95,
+     "quote": "近接解は `‖w₆‖² = 14/25` に位置する。",
+     "quote_verified": true,
+     "claim": "Near-misses have ||w6||^2 = 14/25.",
+     "artifact": "recomputed from F=32 and |S| in {149,151}: 56||w6||^2 = 32 - 16/25 = 784/25",
+     "actual": "||w6||^2 = (784/25)/56 = 14/25",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1474-14",
+     "line": 96,
+     "quote": "24 が 250 面、 `150·17 + 250·24 = 8,550 = 150·57`",
+     "quote_verified": true,
+     "claim": "A hypothetical 3-ovoid would have planes {17:150, 24:250}, sum 8550.",
+     "artifact": "independent_w37_m3/result.json hypothetical_plane_histogram",
+     "actual": "{17:150, 24:250}; 150*57=8550",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1474-15",
+     "line": 102,
+     "quote": "**F=0 は 0 回**、 最良は **F=80**（6 シード）。",
+     "quote_verified": true,
+     "claim": "W(3,9) m=3: 768,000,000 steps, no F=0, best F=80 on 6 seeds.",
+     "artifact": "m-ovoid.../independent_w39/result.json",
+     "actual": "768,000,000; seeds_solved 0; penalty 80:6",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1474-16",
+     "line": 103,
+     "quote": "`m=4` が 8/8 で成功し、 `m=1` は F=576 で停止した。",
+     "quote_verified": true,
+     "claim": "W(3,9) controls: m=5 8/8, m=4 8/8, m=1 F=576.",
+     "artifact": "independent_w39/result.json controls",
+     "actual": "m5 8/8; m4 8/8; m1 best penalties all 576",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1474-17",
+     "line": 106,
+     "quote": "800 直線がちょうど 3 点、**20 直線が 4 点**（不足なし）。",
+     "quote_verified": true,
+     "claim": "W(3,9) best near-miss: 800 lines with 3, 20 with 4.",
+     "artifact": "independent_w39/result.json best_near_miss",
+     "actual": "line_histogram {3:800, 4:20}; wrong_lines 20",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1474-18",
+     "line": 107,
+     "quote": "`S` の外にある非共線な 2 点（130 と 519）を通る 2 本の 10 直線束の合併にちょうど一致する。",
+     "quote_verified": true,
+     "claim": "The 20 bad lines are two pencils with centres 130 and 519.",
+     "artifact": "independent_w39/result.json (pencil_centers [130,519], concurrent false, cover true)",
+     "actual": "[130,519]",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1474-19",
+     "line": 108,
+     "quote": "単一 flip の最小増分 `+24` の厳密局所極小",
+     "quote_verified": true,
+     "claim": "W(3,9) best near-miss is a strict local minimum with min single flip +24.",
+     "artifact": "independent_w39/result.json (min_unit_flip_delta 24, improving 0)",
+     "actual": "24",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1474-20",
+     "line": 109,
+     "quote": "3 つの独立的な近接解が同じ形をとる",
+     "quote_verified": true,
+     "claim": "Three independent near-misses have the same shape.",
+     "artifact": "independent_w39/result.json top_near_misses (3)",
+     "actual": "3 seeds with the same structure",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1474-21",
+     "line": 117,
+     "quote": "完全 DFS（伝播つき）は 7.5M ノード/60 秒で上限に達し",
+     "quote_verified": true,
+     "claim": "Exact DFS hit the 7.5M-node/60 s cap.",
+     "artifact": "independent_w37_m3/result.json secondary_strategy (m3_nodes_explored 7471104, m3_seconds 60.0)",
+     "actual": "7,471,104 nodes / 60.0 s",
+     "verdict": "MATCH",
+     "note": ""
+    }
+   ],
+   "internal_consistency": [
+    {
+     "check": "m=3 step total",
+     "value": "506,991,808 + 344,012,800 = 851,004,608",
+     "holds": true,
+     "detail": "summed from phase1_seeds.txt (208) + phase2_seeds.txt (64)"
+    },
+    {
+     "check": "grand step total",
+     "value": "851,004,608 + 134,120,704 = 985,125,312",
+     "holds": true,
+     "detail": "matches result.json total_tabu_steps and per-seed sums"
+    },
+    {
+     "check": "seed counts",
+     "value": "208 + 64 = 272 (m=3); 64 (m=5)",
+     "holds": true,
+     "detail": ""
+    },
+    {
+     "check": "spectral identity at near-misses",
+     "value": "16/25 + 56*(14/25) = 32",
+     "holds": true,
+     "detail": "at |S|=149 and 151"
+    },
+    {
+     "check": "hypothetical plane total",
+     "value": "150*17 + 250*24 = 8,550 = 150*57",
+     "holds": true,
+     "detail": ""
+    },
+    {
+     "check": "W(3,9) steps",
+     "value": "128 * 6,000,000 = 768,000,000",
+     "holds": true,
+     "detail": ""
+    },
+    {
+     "check": "flip minima",
+     "value": "single 24, two 48, three 64 (global)",
+     "holds": false,
+     "detail": "the item says 3-flip +72; 72 is the in-pencil minimum only"
+    }
+   ],
+   "stale_statements": [
+    {
+     "line": 77,
+     "quote": "3-flip で `+72`",
+     "issue": "Global 3-flip minimum is 64 (seed 0, points {0,10,61}, F 32->96). 72 is exactly the in-pencil minimum, so the qualifier is missing.",
+     "severity": "MEDIUM",
+     "class": "numeric scope error"
+    }
+   ],
+   "yaml": {
+    "file": "K1474-w37-three-ovoid-search.md",
+    "errors": [],
+    "warnings": [],
+    "fields": {
+     "id": "K1474",
+     "title": "W(3,7) の 3-ovoid は見つからない — F = 32 の局所極小とスペクトル恒等式 F = (16/25)(|S|−150)² + 56‖w₆‖²",
+     "kind": "computation",
+     "status": "computed",
+     "topics": [
+      "geometry",
+      "search-methods",
+      "statistics",
+      "certificates"
+     ],
+     "aliases": [
+      "no 3-ovoid of W(3,7) found",
+      "spectral identity for the m-ovoid penalty",
+      "localised near-misses for a hypothetical 3-ovoid"
+     ],
+     "relations": [
+      {
+       "type": "depends_on",
+       "target": "K1472",
+       "note": "CIS の枠組み（m-ovoid の存在問題）と rank/余階数の公式"
+      },
+      {
+       "type": "related",
+       "target": "K1473",
+       "note": "同じ手法で作った W(3,5) の 2-ovoid と W(3,7) の 2-ovoid"
+      },
+      {
+       "type": "related",
+       "target": "K1470",
+       "note": "GQ の天井補題（m(q²+1) 点というサイズの強制）"
+      }
+     ],
+     "artifacts": [
+      {
+       "path": "research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json",
+       "role": "data",
+       "note": "W(3,9) の m=3 探索（128 シード・768M ステップ、F=0 なし、最良 F=80）と m=5/m=4 の対照"
+      },
+      {
+       "path": "research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json",
+       "role": "data",
+       "note": "272 シードの m=3 探索（全 F=32）、近接解 282 個の構造、スペクトル恒等式"
+      },
+      {
+       "path": "research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/search.c",
+       "role": "solver",
+       "note": "z = 2x−1 上のタブー探索（増分更新、tenure 8–24、aspiration、kick）"
+      },
+      {
+       "path": "research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/SUMMARY.md",
+       "role": "data",
+       "note": "手法・近接解の分類・副次の完全 DFS の結果"
+      },
+      {
+       "path": "research/experiments/w35-2ovoid-class-20261201/independent_w37_m2/result.json",
+       "role": "certificate",
+       "note": "W(3,7) の 2-ovoid（100 点）の明示証明書（既知存在の再構成）"
+      }
+     ]
+    },
+    "k_refs": [],
+    "n_artifacts": 5,
+    "n_relations": 3
+   }
+  },
+  "K1475": {
+   "file": "research/knowledge/items/K1475-moment-sieve-negative.md",
+   "sha256": "AA2621F86801365B0D87E4B21A26E2567269AAAA162D2F7F94988C4DF376A7A7",
+   "sha256_stable": true,
+   "bytes": 5519,
+   "lines": 89,
+   "kind": "computation",
+   "status": "computed",
+   "title": "m-ovoid の平面交差モーメント筛（j ≤ 4）は何も排除しない — 非存在の障害はモーメントの外にある",
+   "mtime": "2026-12-01T05:36:57.842053+09:00",
+   "claims": [
+    {
+     "id": "K1475-01",
+     "line": 35,
+     "quote": "`|S| = m(q²+1)`",
+     "quote_verified": true,
+     "claim": "m-ovoid size m(q^2+1).",
+     "artifact": "m-ovoid.../output/moment_sieve.json (rows: v=10,40,50,...); K1472/K1473",
+     "actual": "matches all 40 rows",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1475-02",
+     "line": 37,
+     "quote": "`k₁ = 1 + (q+1)(m−1)`",
+     "quote_verified": true,
+     "claim": "Plane intersections k1 and k2.",
+     "artifact": "moment_sieve.json rows (k1,k2)",
+     "actual": "k1=1+(q+1)(m-1), k2=m(q+1) in all 40 rows",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1475-03",
+     "line": 49,
+     "quote": "`t₃ = [Σ_π C(|S∩π|,3) − C(|S|,3)]/q` が整数で、`Π·C(m,3) ≤ t₃ ≤ C(|S|,3)`",
+     "quote_verified": true,
+     "claim": "t3 formula and bounds.",
+     "artifact": "recomputed from the definition for (5,2) and (7,3); moment_sieve rows",
+     "actual": "(5,2): 520; (7,3): 8,100",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1475-04",
+     "line": 56,
+     "quote": "q=7,m=3 で 8,100",
+     "quote_verified": true,
+     "claim": "t3(7,3)=8,100.",
+     "artifact": "moment_sieve.json row (7,3); closed form; definition",
+     "actual": "8,100",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1475-05",
+     "line": 57,
+     "quote": "q=9,m=3 で 22,960、q=11,m=3 で 52,460",
+     "quote_verified": true,
+     "claim": "t3(9,3)=22,960; t3(11,3)=52,460.",
+     "artifact": "moment_sieve.json rows; closed form",
+     "actual": "22,960; 52,460",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1475-06",
+     "line": 64,
+     "quote": "`t₃ = m(m−1)(q−1)(q²+1)(mq−m+q+2)/6`",
+     "quote_verified": true,
+     "claim": "Closed form for t3.",
+     "artifact": "recomputed against the definition for q=3..30, m=0..q (0 mismatches) and all 40 artifact rows",
+     "actual": "equal",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1475-07",
+     "line": 65,
+     "quote": "`q ≤ 60`・全 `m` の走査でも常に整数",
+     "quote_verified": true,
+     "claim": "The closed form is integral for q<=60, all m.",
+     "artifact": "recomputed: 1,943 (q,m) pairs, q=3..60, m=0..q+1",
+     "actual": "0 non-integral values",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1475-08",
+     "line": 69,
+     "quote": "すら筛を通り抜ける",
+     "quote_verified": true,
+     "claim": "W(3,3), m=3: t3=220, C4=8,730, all sieve conditions pass.",
+     "artifact": "moment_sieve.json row (3,3) (t3 220, M4 8730, flags [])",
+     "actual": "220; 8,730; flags []",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1475-09",
+     "line": 60,
+     "quote": "**flags は空**",
+     "quote_verified": true,
+     "claim": "No (q,m) is excluded by moments j<=4.",
+     "artifact": "moment_sieve.json flagged [] and all 40 rows flags []",
+     "actual": "0 flagged rows",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1475-10",
+     "line": 71,
+     "quote": "`rank_Q = rank_{GF(2)} = 225`",
+     "quote_verified": true,
+     "claim": "W(3,7) rank over Q and GF(2) is 225.",
+     "artifact": "m-ovoid.../independent_lp/result.json (gf2_rank 225; rank_over_Q 225; rank mod 2 = 225)",
+     "actual": "225 both",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1475-11",
+     "line": 73,
+     "quote": "`400 − 225 = 175`",
+     "quote_verified": true,
+     "claim": "GF(2) affine dimension 175.",
+     "artifact": "independent_lp/result.json (gf2_affine_dimension 175)",
+     "actual": "175",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1475-12",
+     "line": 73,
+     "quote": "LP は `x = (3/8)·1` を内点に持つ",
+     "quote_verified": true,
+     "claim": "The LP has x=(3/8)1 as a strictly interior point.",
+     "artifact": "independent_lp/result.json (lp_status; certificate C4)",
+     "actual": "N*1=8*1 => N*(3/8)1=3*1; 0<3/8<1",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1475-13",
+     "line": 74,
+     "quote": "Chvátal–Gomory の単一直線・星・対の族も `(3/8)·1` を分離しない",
+     "quote_verified": true,
+     "claim": "Mod-k CG cuts from single lines, stars, and line pairs do not separate x*.",
+     "artifact": "independent_lp/result.json extra.cutting_planes; probe_log.json (cg_cuts_tested 420, violated 0)",
+     "actual": "420 tested, 0 violated",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1475-14",
+     "line": 67,
+     "quote": "`j=1,2` の恒等式は**任意の点集合**で成り立つ",
+     "quote_verified": true,
+     "claim": "The j=1,2 moment identities hold for any point set (no information).",
+     "artifact": "mathematical identity; recomputed",
+     "actual": "j=1: sum pi |S| = |S|(q^2+q+1); j=2: C(|S|,2)(q+1)",
+     "verdict": "MATCH",
+     "note": "K1472 calls size integrality 'j=1'; that is a different condition. Terminology tension only."
+    },
+    {
+     "id": "K1475-15",
+     "line": 78,
+     "quote": "`W(3,3)` の `m=3`（存在しないことが全数探索で分かっている）もこの筛を通り抜ける。",
+     "quote_verified": true,
+     "claim": "W(3,3) has no 3-ovoid.",
+     "artifact": "independent_gq/result.json (t=3, 0 solutions, exact)",
+     "actual": "0 solutions",
+     "verdict": "MATCH",
+     "note": "complement of a non-existent ovoid (m=1)."
+    }
+   ],
+   "internal_consistency": [
+    {
+     "check": "closed form vs definition",
+     "value": "(5,2)=520; (7,3)=8,100",
+     "holds": true,
+     "detail": "both agree"
+    },
+    {
+     "check": "integrality q<=60",
+     "value": "1,943 pairs, 0 failures",
+     "holds": true,
+     "detail": ""
+    },
+    {
+     "check": "W(3,3) m=3",
+     "value": "t3=220, C4=8,730",
+     "holds": true,
+     "detail": "matches moment_sieve row (3,3)"
+    },
+    {
+     "check": "moment_sieve rows",
+     "value": "40 rows, flagged []",
+     "holds": true,
+     "detail": "5 q-values, m=1..q+1"
+    },
+    {
+     "check": "rank in two characteristics",
+     "value": "rank_Q = rank_GF(2) = 225",
+     "holds": true,
+     "detail": "independent_lp certificate C2/C3"
+    }
+   ],
+   "stale_statements": [
+    {
+     "line": 47,
+     "quote": "`|S|(q²+q+1)` と一致（恒等）",
+     "issue": "Unescaped '|' inside table cells (`|S|`, `|S∩π|`) splits the Markdown table into extra columns.",
+     "severity": "LOW",
+     "class": "markdown formatting"
+    }
+   ],
+   "yaml": {
+    "file": "K1475-moment-sieve-negative.md",
+    "errors": [],
+    "warnings": [],
+    "fields": {
+     "id": "K1475",
+     "title": "m-ovoid の平面交差モーメント筛（j ≤ 4）は何も排除しない — 非存在の障害はモーメントの外にある",
+     "kind": "computation",
+     "status": "computed",
+     "topics": [
+      "geometry",
+      "statistics",
+      "search-methods"
+     ],
+     "aliases": [
+      "plane-intersection moment sieve for m-ovoids",
+      "moments up to order four give no obstruction"
+     ],
+     "relations": [
+      {
+       "type": "related",
+       "target": "K1474",
+       "note": "W(3,7) の 3-ovoid 探索の失敗。その説明にモーメントは使えない"
+      },
+      {
+       "type": "depends_on",
+       "target": "K1472",
+       "note": "m-ovoid の存在問題（CIS）と 2-設計の障害定理"
+      },
+      {
+       "type": "related",
+       "target": "K1473",
+       "note": "W(3,5) の 2-ovoid の平面交差が 2 値 {7,12} であること"
+      }
+     ],
+     "artifacts": [
+      {
+       "path": "research/experiments/m-ovoid-moment-sieve-20261201/scripts/moment_sieve.py",
+       "role": "solver",
+       "note": "q ∈ {3,5,7,9,11} と全 m について j=1..4 のモーメント恒等式と上下界を厳密有理数で検査"
+      },
+      {
+       "path": "research/experiments/m-ovoid-moment-sieve-20261201/output/moment_sieve.json",
+       "role": "data",
+       "note": "全 (q,m) の t3・下界・M4 と flags（空）"
+      }
+     ]
+    },
+    "k_refs": [
+     "1474"
+    ],
+    "n_artifacts": 2,
+    "n_relations": 3
+   }
+  },
+  "K1476": {
+   "file": "research/knowledge/items/K1476-w35-complete-movoid-census.md",
+   "sha256": "F79DC15D4D85979B6371227EA41C8D5B3CF630506705D057220B1992A2EED8ED",
+   "sha256_stable": true,
+   "bytes": 5311,
+   "lines": 90,
+   "kind": "computation",
+   "status": "computed",
+   "title": "W(3,5) の m-ovoid 完全国勢 — m=2 が 4,950,000 個、m=3 が 605,800,000 個（文献の 8192 は極一部）",
+   "mtime": "2026-12-01T06:34:09.319372+09:00",
+   "claims": [
+    {
+     "id": "K1476-01",
+     "line": 40,
+     "quote": "| 2 | 52 | **4,950,000** | 1 点を通る 1,650,000 × 3 |",
+     "quote_verified": true,
+     "claim": "m=2 count 4,950,000 = 3 * 1,650,000.",
+     "artifact": "w35-2ovoid-class-20261201/independent_count/result.json (total_count 1650000, implied 4950000)",
+     "actual": "4,950,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-02",
+     "line": 41,
+     "quote": "| 3 | 78 | **605,800,000** | 1 点を通る 302,900,000 × 2（自己相補: 6−3=3） |",
+     "quote_verified": true,
+     "claim": "m=3 count 605,800,000 = 2 * 302,900,000.",
+     "artifact": "m-ovoid.../independent_w35_m3/result.json (total_through_p 302900000, implied_total 605800000)",
+     "actual": "605,800,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-03",
+     "line": 42,
+     "quote": "| 4 | 104 | **4,950,000** | m=2 の補集合（6−2=4） |",
+     "quote_verified": true,
+     "claim": "m=4 count 4,950,000 (complement of m=2).",
+     "artifact": "complement symmetry; independent w35_m3 does not count m=4",
+     "actual": "N_4 = N_2 = 4,950,000",
+     "verdict": "MATCH",
+     "note": "corrected mid-edit from 605,800,000."
+    },
+    {
+     "id": "K1476-04",
+     "line": 39,
+     "quote": "| 1 | 26 | **0** | 奇 q に ovoid 無し |",
+     "quote_verified": true,
+     "claim": "m=1 count 0 (no ovoid for odd q).",
+     "artifact": "independent_gq/result.json (t=1, 0 exact); independent_cisfacts (MILP infeasible)",
+     "actual": "0",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-05",
+     "line": 43,
+     "quote": "| 5 | 130 | **0** | m=1 の補集合 |",
+     "quote_verified": true,
+     "claim": "m=5 count 0 (complement of m=1).",
+     "artifact": "independent_gq/result.json (t=5, 0 exact)",
+     "actual": "0",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-06",
+     "line": 58,
+     "quote": "- q=5: 1 + 4,950,000x² + 605,800,000x³ + 4,950,000x⁴ + x⁶（615,700,002）",
+     "quote_verified": true,
+     "claim": "P_5 and P_5(1).",
+     "artifact": "recomputed from the census",
+     "actual": "coefficients match; sum 615,700,002",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-07",
+     "line": 55,
+     "quote": "- q=2: 1 + 6x + 6x² + x³（14）",
+     "quote_verified": true,
+     "claim": "P_2 = 1+6x+6x^2+x^3, P_2(1)=14.",
+     "artifact": "independent_gq doily counts 1/6/6/1",
+     "actual": "14",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-08",
+     "line": 56,
+     "quote": "- q=3: 1 + 432x² + x⁴（434）",
+     "quote_verified": true,
+     "claim": "P_3 = 1+432x^2+x^4, P_3(1)=434.",
+     "artifact": "independent_gq W(3,3) counts 1/0/432/0/1",
+     "actual": "434",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-09",
+     "line": 57,
+     "quote": "- q=4: 1 + 120x + 28800x² + 28800x³ + 120x⁴ + x⁵（57,842）",
+     "quote_verified": true,
+     "claim": "P_4 and P_4(1).",
+     "artifact": "w35-2ovoid-20261201/independent_w34/result.json per_m counts",
+     "actual": "57,842",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-10",
+     "line": 65,
+     "quote": "`C(5,2)^6 = 10^6`",
+     "quote_verified": true,
+     "claim": "There are 10^6 starting configurations through a point for m=3.",
+     "artifact": "m-ovoid.../independent_w35_m3/result.json (configs 1000000)",
+     "actual": "1,000,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-11",
+     "line": 67,
+     "quote": "作用が **228 軌道**に分かれる",
+     "quote_verified": true,
+     "claim": "The stabiliser action has 228 orbits.",
+     "artifact": "independent_w35_m3/result.json (orbits 228)",
+     "actual": "228",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-12",
+     "line": 29,
+     "quote": "点安定群（位数 30,000）",
+     "quote_verified": true,
+     "claim": "Point stabiliser order 30,000.",
+     "artifact": "independent_w35_m3/result.json (group order 30000 = 4,680,000/156)",
+     "actual": "30,000",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-13",
+     "line": 69,
+     "quote": "128 秒 CPU（12 プロセスで 35.8 秒）",
+     "quote_verified": true,
+     "claim": "128 s CPU, 35.8 s wall with 12 processes.",
+     "artifact": "independent_w35_m3/result.json (seconds 128.36; seconds_wall_breakdown full count 35.8)",
+     "actual": "128.36 s; 35.8 s",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-14",
+     "line": 69,
+     "quote": "独立な Python 実装が 2 つの配置で C と同一の解数（0 と 210）を再現した",
+     "quote_verified": true,
+     "claim": "Python cross-check reproduces 0 and 210 on two configurations.",
+     "artifact": "independent_w35_m3/py_crosscheck.json ('0': count 0; '5': count 210)",
+     "actual": "0 and 210",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-15",
+     "line": 74,
+     "quote": "**468 個の共線対**（誘導共線グラフは 12 正則）",
+     "quote_verified": true,
+     "claim": "Every 3-ovoid has 468 collinear pairs and is 12-regular.",
+     "artifact": "independent_w35_m3/result.json observations",
+     "actual": "78*12/2 = 468",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-16",
+     "line": 76,
+     "quote": "4 閉路数は **35 種類**（1,596〜1,980）、共通隣接数分布は **70 クラス**。",
+     "quote_verified": true,
+     "claim": "35 four-cycle values (1596-1980) and 70 CN classes.",
+     "artifact": "independent_w35_m3/result.json (distinct_classes_4cycles 35; by_4cycles keys 1596..1980; 70 classes)",
+     "actual": "35; 1596..1980; 70",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-17",
+     "line": 78,
+     "quote": "出発配置ごとの解数は 0 を含めて 36 種類、非零は 35 種類（170〜700、平均 302.9）。",
+     "quote_verified": true,
+     "claim": "36 distinct per-config counts including 0, 35 nonzero, 170-700, mean 302.9.",
+     "artifact": "independent_w35_m3/result.json per_config_count_distribution (36 keys incl 0; min 170, max 700); total 302,900,000 / 1,000,000 = 302.9",
+     "actual": "36; 35; 170-700; 302.9",
+     "verdict": "MATCH",
+     "note": "the unweighted mean over the 228 orbit representatives is 309.8; 302.9 is the configuration-weighted mean."
+    },
+    {
+     "id": "K1476-18",
+     "line": 28,
+     "quote": "2^13 = 8192",
+     "quote_verified": true,
+     "claim": "BLP Thm 6.1 gives 2^13 = 8192 3-ovoids.",
+     "artifact": "independent_w35_m3/result.json literature_8192_check; independent_lit/LIT.md",
+     "actual": "8192",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-19",
+     "line": 83,
+     "quote": "全数 605,800,000 は 8192 の約 **73,950 倍**",
+     "quote_verified": true,
+     "claim": "605,800,000 / 8192 is about 73,950.",
+     "artifact": "recomputed: 73,950.1953125",
+     "actual": "73,950.195...",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-20",
+     "line": 84,
+     "quote": "8192 は全数の **0.00135%**",
+     "quote_verified": true,
+     "claim": "8192 is 0.00135% of the total.",
+     "artifact": "recomputed: 0.00135226%",
+     "actual": "0.0013523%",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-21",
+     "line": 89,
+     "quote": "1 個あたり約 3 ms として約 21 日（点を通る 3.029 億個なら約 10.5 日）",
+     "quote_verified": true,
+     "claim": "At 3 ms per object, full classification takes about 21 days (10.5 days through a point).",
+     "artifact": "recomputed: 605,800,000*3 ms = 1,817,400 s = 21.03 days; 302,900,000*3 ms = 10.52 days",
+     "actual": "21.03 days; 10.52 days",
+     "verdict": "MATCH",
+     "note": ""
+    },
+    {
+     "id": "K1476-22",
+     "line": 50,
+     "quote": "当初 m=4 を 605,800,000 と書いていたのは誤り",
+     "quote_verified": true,
+     "claim": "The earlier m=4 = 605,800,000 was an error; the correct value is 4,950,000.",
+     "artifact": "complement symmetry N_m = N_{6-m}; independent_count",
+     "actual": "N_4 = N_2 = 4,950,000",
+     "verdict": "MATCH",
+     "note": "self-correction is mathematically right and documented."
+    }
+   ],
+   "internal_consistency": [
+    {
+     "check": "census sum",
+     "value": "1+0+4,950,000+605,800,000+4,950,000+0+1 = 615,700,002",
+     "holds": true,
+     "detail": "equals P_5(1)"
+    },
+    {
+     "check": "P_2(1), P_3(1), P_4(1)",
+     "value": "14, 434, 57,842",
+     "holds": true,
+     "detail": ""
+    },
+    {
+     "check": "complement symmetry",
+     "value": "N_2=N_4, N_1=N_5, N_3 self",
+     "holds": true,
+     "detail": ""
+    },
+    {
+     "check": "through-point x multiplier",
+     "value": "4,950,000 = 3*1,650,000; 605,800,000 = 2*302,900,000",
+     "holds": true,
+     "detail": "78*N=156*k => N=2k"
+    },
+    {
+     "check": "ratio",
+     "value": "605,800,000/8192 = 73,950.1953125",
+     "holds": true,
+     "detail": "8192/total = 0.0013523%"
+    },
+    {
+     "check": "21 days",
+     "value": "605,800,000*3 ms = 21.03 d; 302,900,000*3 ms = 10.52 d",
+     "holds": true,
+     "detail": ""
+    },
+    {
+     "check": "36 types incl 0 / 35 nonzero",
+     "value": "36 keys, 0 plus 35 nonzero, 170-700",
+     "holds": true,
+     "detail": ""
+    }
+   ],
+   "stale_statements": [],
+   "yaml": {
+    "file": "K1476-w35-complete-movoid-census.md",
+    "errors": [],
+    "warnings": [],
+    "fields": {
+     "id": "K1476",
+     "title": "W(3,5) の m-ovoid 完全国勢 — m=2 が 4,950,000 個、m=3 が 605,800,000 個（文献の 8192 は極一部）",
+     "kind": "computation",
+     "status": "computed",
+     "topics": [
+      "geometry",
+      "statistics",
+      "certificates"
+     ],
+     "aliases": [
+      "complete m-ovoid census of W(3,5)",
+      "605800000 3-ovoids",
+      "regulus partitions do not exhaust the 3-ovoids"
+     ],
+     "relations": [
+      {
+       "type": "related",
+       "target": "K1473",
+       "note": "m=2 の全数 4,950,000 と軌道・クラス"
+      },
+      {
+       "type": "related",
+       "target": "K1475",
+       "note": "モーメント筛は存在を判定しない（この国勢は全数探索による）"
+      },
+      {
+       "type": "depends_on",
+       "target": "K1472",
+       "note": "CIS の枠組み（W(3,5) の CIS は {0,2,3,4,6}）"
+      }
+     ],
+     "artifacts": [
+      {
+       "path": "research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json",
+       "role": "data",
+       "note": "3-ovoid の全数 605,800,000（1 点を通る 302,900,000）と不変量サンプル"
+      },
+      {
+       "path": "research/experiments/w35-2ovoid-class-20261201/independent_count/result.json",
+       "role": "data",
+       "note": "m=2 の全数 4,950,000（1 点を通る 1,650,000）"
+      }
+     ]
+    },
+    "k_refs": [
+     "1474"
+    ],
+    "n_artifacts": 2,
+    "n_relations": 3
+   }
+  }
+ },
+ "recomputations": {
+  "doily.rank_A": 10,
+  "doily.corank": 5,
+  "doily.max_pair_on_lines": 1,
+  "doily.n_collinear_pairs": 45,
+  "doily.cis_counts": {
+   "0": 1,
+   "1": 6,
+   "2": 6,
+   "3": 1
+  },
+  "doily.cis": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "W(3,5).n_points": 156,
+  "W(3,5).n_PG_lines_2spaces": 806,
+  "W(3,5).n_isotropic_lines": 156,
+  "W(3,5).line_sizes_isotropic": [
+   6
+  ],
+  "W(3,5).point_degrees_isotropic": [
+   6
+  ],
+  "W(3,5).n_hyperplanes": 156,
+  "W(3,5).rank_incidence_Q": 91,
+  "W(3,5).corank": 65,
+  "w35.cert.size": 52,
+  "w35.cert.line_histogram": {
+   "2": 156
+  },
+  "w35.cert.plane_histogram": {
+   "7": 52,
+   "12": 104
+  },
+  "w35.cert.sum_C_plane_3": 24700,
+  "w35.cert.intersections_all_2spaces": {
+   "1": 168,
+   "2": 294,
+   "3": 168,
+   "4": 88,
+   "0": 88
+  },
+  "w35.cert.t3_all_PG_lines": 520,
+  "w35.n_nonisotropic_2spaces": 650,
+  "w35.cert.nonisotropic_intersection_histogram": {
+   "1": 168,
+   "3": 168,
+   "2": 138,
+   "4": 88,
+   "0": 88
+  },
+  "t3(5,2).definition": "520",
+  "t3(5,2).closed_form": "520",
+  "t3(5,2).equal": true,
+  "t3(5,2).k1_k2": [
+   7,
+   12
+  ],
+  "t3(7,3).definition": "8100",
+  "t3(7,3).closed_form": "8100",
+  "t3(7,3).equal": true,
+  "t3(7,3).k1_k2": [
+   17,
+   24
+  ],
+  "t3.integrality_q3_to_60_all_m.failures": [],
+  "t3.integrality_q3_to_60_all_m.count_pairs": 1943,
+  "t3.definition_vs_closed_form_q3_to_30_m0_to_q.mismatches": [],
+  "t3.definition_vs_closed_form_q3_to_30_m0_to_q.count": 0,
+  "census.sum": 615700002,
+  "census.P5_1": 615700002,
+  "census.P2_1": 14,
+  "census.P3_1": 434,
+  "census.P4_1": 57842,
+  "census.N3_over_2": "302900000",
+  "census.N3_equals_2_times_through_p": true,
+  "census.N2_equals_3_times_through_p": true,
+  "ratio.N3_over_8192": 73950.1953125,
+  "ratio.N3_over_8192_exact": "9465625/128",
+  "ratio.8192_over_N3_percent": 0.0013522614724331462,
+  "ratio.N3_over_8192_rounded": 73950,
+  "days.3ms_census": 21.03472222222222,
+  "days.3ms_through_p": 10.51736111111111,
+  "days.3ms_census_exact_s": 1817400.0,
+  "types.36_incl_zero": null,
+  "poly.q2": [
+   1,
+   6,
+   6,
+   1
+  ],
+  "poly.q3": [
+   1,
+   0,
+   432,
+   0,
+   1
+  ],
+  "poly.q4": [
+   1,
+   120,
+   28800,
+   28800,
+   120,
+   1
+  ],
+  "poly.q5": [
+   1,
+   0,
+   4950000,
+   605800000,
+   4950000,
+   0,
+   1
+  ],
+  "poly.q4_sum": 57842,
+  "types.distinct_incl_zero": 36,
+  "types.nonzero": 35,
+  "types.min_nonzero": 170,
+  "types.max_nonzero": 700,
+  "types.mean": 309.82456140350877,
+  "types.zero_count": 20,
+  "types.total_weight": 228,
+  "moment_sieve.n_rows": 40,
+  "moment_sieve.flagged": [],
+  "moment_sieve.t3_vs_closed_form.mismatches": [],
+  "moment_sieve.t3_integral_all": true,
+  "moment_sieve.flags_all_empty": true,
+  "moment_sieve.row(7,3)": {
+   "t3": "8100",
+   "k1": 17,
+   "k2": 24,
+   "M4": 3013500,
+   "flags": [],
+   "t3_lower_bound": 400
+  },
+  "moment_sieve.row(9,3)": {
+   "t3": "22960",
+   "k1": 21,
+   "k2": 30,
+   "M4": 17202780,
+   "flags": [],
+   "t3_lower_bound": 820
+  },
+  "moment_sieve.row(11,3)": {
+   "t3": "52460",
+   "k1": 25,
+   "k2": 36,
+   "M4": 69307590,
+   "flags": [],
+   "t3_lower_bound": 1464
+  },
+  "moment_sieve.row(3,3)": {
+   "t3": "220",
+   "k1": 9,
+   "k2": 12,
+   "M4": 8730,
+   "flags": [],
+   "t3_lower_bound": 40
+  },
+  "moment_sieve.row(5,2)": {
+   "t3": "520",
+   "k1": 7,
+   "k2": 12,
+   "M4": 53300,
+   "flags": [],
+   "t3_lower_bound": 0
+  }
+ },
+ "yaml_audit": {
+  "items": {
+   "K1472-constant-intersection-spectrum.md": {
+    "file": "K1472-constant-intersection-spectrum.md",
+    "errors": [],
+    "warnings": [],
+    "fields": {
+     "id": "K1472",
+     "title": "定値交差スペクトル（CIS）— 2-設計は天井に届かない：中間の天井達成は 2-設計でない盤に限る",
+     "kind": "proposition",
+     "status": "computed",
+     "topics": [
+      "geometry",
+      "statistics",
+      "maximum-safe",
+      "certificates"
+     ],
+     "aliases": [
+      "constant-intersection spectrum of a board",
+      "2-designs have trivial constant-intersection spectrum",
+      "ceiling attainment requires leaving the 2-design class"
+     ],
+     "relations": [
+      {
+       "type": "depends_on",
+       "target": "K1470",
+       "note": "GQ の天井補題（|S| <= s·b/r、等号は全ブロックがちょうど s 点）"
+      },
+      {
+       "type": "related",
+       "target": "K1471",
+       "note": "W(3,3) の t=2（432 個のヘミシステム）は CIS の非自明な要素"
+      },
+      {
+       "type": "related",
+       "target": "K1365",
+       "note": "t = k−1 の定値交差はブロッキング集合の言語でも書ける"
+      },
+      {
+       "type": "related",
+       "target": "K1466",
+       "note": "一様盤のブロッキング数表と同じ「天井」の枠組み"
+      }
+     ],
+     "artifacts": [
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/independent_lit/LIT.md",
+       "role": "source",
+       "note": "m-ovoid・hemisystem・spectral problem の文献整理（Bamberg–Law–Penttila 2009、CCE-M 2008）"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+       "role": "certificate",
+       "note": "doily・W(3,3)・W(3,5) の rank と余階数（10/25/91、5/15/65）"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/independent_misc/result.json",
+       "role": "certificate",
+       "note": "M(3)・M(5)・3x3 rook・2x2x2 cube・AG(3,2)・AG(4,2) の CIS と rank"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/scripts/cis_small_boards.py",
+       "role": "solver",
+       "note": "小盤 7 種の定値交差集合の完全列挙（単位伝播つき DFS）"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/output/cis_small_boards.json",
+       "role": "data",
+       "note": "各盤の t ごとの解数とスペクトル"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/scripts/cis_ranks.py",
+       "role": "solver",
+       "note": "接続行列の有理階数と doily・W(3,3)・rook 盤のスペクトル"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json",
+       "role": "data",
+       "note": "階数・余階数・スペクトル・解数の表"
+      },
+      {
+       "path": "research/experiments/w35-2ovoid-20261201/independent_w34/result.json",
+       "role": "certificate",
+       "note": "W(3,4) の完全な CIS（1, 120, 28,800, 28,800, 120, 1）と rank 51・余階数 34"
+      },
+      {
+       "path": "research/experiments/w35-2ovoid-20261201/independent_w37/result.json",
+       "role": "certificate",
+       "note": "W(3,7) の 4-ovoid（200 点、全 400 直線ちょうど 4 点）の構成と検証、rank 225・余階数 175"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/independent_theory/THEORY.md",
+       "role": "verifier",
+       "note": "3 つの証明（判定条件・設計障害・GQ の余階数）と 7 盤の数値照合（不一致 0）"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/independent_w24/result.json",
+       "role": "certificate",
+       "note": "W_24 の rank 24（フルランク）と、モーメントによる t=1..7 の排除"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/independent_w2223/result.json",
+       "role": "certificate",
+       "note": "W_22 と W_23 の自明スペクトル（A^T A の正定値性による）"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/independent_small_designs/result.json",
+       "role": "certificate",
+       "note": "W_11（4-(11,5,1)）・W_12（S(5,6,12)）・AG(3,2)・AG(4,2) の自明スペクトル"
+      }
+     ]
+    },
+    "k_refs": [
+     "1470",
+     "1473"
+    ],
+    "n_artifacts": 13,
+    "n_relations": 4
+   },
+   "K1473-w35-two-ovoid.md": {
+    "file": "K1473-w35-two-ovoid.md",
+    "errors": [],
+    "warnings": [],
+    "fields": {
+     "id": "K1473",
+     "title": "W(3,5) に 2-ovoid（52 点、全 156 直線とちょうど 2 点で交わる）を構成 — CIS(W(3,5)) = {0,2,3,4,6}",
+     "kind": "computation",
+     "status": "computed",
+     "topics": [
+      "geometry",
+      "certificates",
+      "statistics"
+     ],
+     "aliases": [
+      "2-ovoid of W(3,5)",
+      "constant-intersection spectrum of W(3,5)",
+      "m-ovoids of W(3,5) beyond the hemisystem"
+     ],
+     "relations": [
+      {
+       "type": "related",
+       "target": "K1476",
+       "note": "W(3,5) の m=3 の全数 605,800,000（本項の m=2 の全数 4,950,000 と対）"
+      },
+      {
+       "type": "depends_on",
+       "target": "K1472",
+       "note": "定値交差スペクトル CIS の定義と 2-設計の障害定理"
+      },
+      {
+       "type": "related",
+       "target": "K1471",
+       "note": "W(3,3) では m=2 が唯一の非自明な m 値（432 個が単一軌道）で、奇 q の偶数 m の存在と対比される"
+      },
+      {
+       "type": "related",
+       "target": "K1470",
+       "note": "GQ の天井補題（|S| <= s(q^2+1)、等号は全直線がちょうど s 点）"
+      }
+     ],
+     "artifacts": [
+      {
+       "path": "research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json",
+       "role": "data",
+       "note": "W(3,5) の 3-ovoid 全数 605,800,000（点安定群 30,000 の 228 軌道による完全数え上げ）"
+      },
+      {
+       "path": "research/experiments/w35-2ovoid-20261201/independent_lit/LIT.md",
+       "role": "source",
+       "note": "Bamberg–Law–Penttila 2009 定理 5.1・系 5.2（奇 q の 2-ovoid）と CCE-M 2008 の整理"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/output/w35_ovoid.json",
+       "role": "certificate",
+       "note": "構成した 52 点 2-ovoid（点インデックスと直線交差ヒストグラム {2:156}）"
+      },
+      {
+       "path": "research/experiments/w35-2ovoid-20261201/output/w35_2ovoid_characterisation.json",
+       "role": "data",
+       "note": "平面交差の 2 値性（7 が 52 面、12 が 104 面）と内部共線次数 6・誘導グラフ 52 頂点 156 辺"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/scripts/cis_ranks.py",
+       "role": "solver",
+       "note": "W(3,5) 盤の構成と厳密 t 点交差ソルバ（単位伝播つき DFS）"
+      },
+      {
+       "path": "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+       "role": "certificate",
+       "note": "W(3,5) の rank 91・余階数 65 = 固有値 −6 の重複度、t=1 が空、t=2,3,4 に解あり"
+      },
+      {
+       "path": "research/experiments/w33-hemisystem-20261201/independent_q5/result.json",
+       "role": "certificate",
+       "note": "78 点の 3-ovoid（各直線ちょうど 3 点）を MILP で構成した独立実装"
+      }
+     ]
+    },
+    "k_refs": [
+     "1472",
+     "1476"
+    ],
+    "n_artifacts": 7,
+    "n_relations": 4
+   },
+   "K1474-w37-three-ovoid-search.md": {
+    "file": "K1474-w37-three-ovoid-search.md",
+    "errors": [],
+    "warnings": [],
+    "fields": {
+     "id": "K1474",
+     "title": "W(3,7) の 3-ovoid は見つからない — F = 32 の局所極小とスペクトル恒等式 F = (16/25)(|S|−150)² + 56‖w₆‖²",
+     "kind": "computation",
+     "status": "computed",
+     "topics": [
+      "geometry",
+      "search-methods",
+      "statistics",
+      "certificates"
+     ],
+     "aliases": [
+      "no 3-ovoid of W(3,7) found",
+      "spectral identity for the m-ovoid penalty",
+      "localised near-misses for a hypothetical 3-ovoid"
+     ],
+     "relations": [
+      {
+       "type": "depends_on",
+       "target": "K1472",
+       "note": "CIS の枠組み（m-ovoid の存在問題）と rank/余階数の公式"
+      },
+      {
+       "type": "related",
+       "target": "K1473",
+       "note": "同じ手法で作った W(3,5) の 2-ovoid と W(3,7) の 2-ovoid"
+      },
+      {
+       "type": "related",
+       "target": "K1470",
+       "note": "GQ の天井補題（m(q²+1) 点というサイズの強制）"
+      }
+     ],
+     "artifacts": [
+      {
+       "path": "research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json",
+       "role": "data",
+       "note": "W(3,9) の m=3 探索（128 シード・768M ステップ、F=0 なし、最良 F=80）と m=5/m=4 の対照"
+      },
+      {
+       "path": "research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json",
+       "role": "data",
+       "note": "272 シードの m=3 探索（全 F=32）、近接解 282 個の構造、スペクトル恒等式"
+      },
+      {
+       "path": "research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/search.c",
+       "role": "solver",
+       "note": "z = 2x−1 上のタブー探索（増分更新、tenure 8–24、aspiration、kick）"
+      },
+      {
+       "path": "research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/SUMMARY.md",
+       "role": "data",
+       "note": "手法・近接解の分類・副次の完全 DFS の結果"
+      },
+      {
+       "path": "research/experiments/w35-2ovoid-class-20261201/independent_w37_m2/result.json",
+       "role": "certificate",
+       "note": "W(3,7) の 2-ovoid（100 点）の明示証明書（既知存在の再構成）"
+      }
+     ]
+    },
+    "k_refs": [],
+    "n_artifacts": 5,
+    "n_relations": 3
+   },
+   "K1475-moment-sieve-negative.md": {
+    "file": "K1475-moment-sieve-negative.md",
+    "errors": [],
+    "warnings": [],
+    "fields": {
+     "id": "K1475",
+     "title": "m-ovoid の平面交差モーメント筛（j ≤ 4）は何も排除しない — 非存在の障害はモーメントの外にある",
+     "kind": "computation",
+     "status": "computed",
+     "topics": [
+      "geometry",
+      "statistics",
+      "search-methods"
+     ],
+     "aliases": [
+      "plane-intersection moment sieve for m-ovoids",
+      "moments up to order four give no obstruction"
+     ],
+     "relations": [
+      {
+       "type": "related",
+       "target": "K1474",
+       "note": "W(3,7) の 3-ovoid 探索の失敗。その説明にモーメントは使えない"
+      },
+      {
+       "type": "depends_on",
+       "target": "K1472",
+       "note": "m-ovoid の存在問題（CIS）と 2-設計の障害定理"
+      },
+      {
+       "type": "related",
+       "target": "K1473",
+       "note": "W(3,5) の 2-ovoid の平面交差が 2 値 {7,12} であること"
+      }
+     ],
+     "artifacts": [
+      {
+       "path": "research/experiments/m-ovoid-moment-sieve-20261201/scripts/moment_sieve.py",
+       "role": "solver",
+       "note": "q ∈ {3,5,7,9,11} と全 m について j=1..4 のモーメント恒等式と上下界を厳密有理数で検査"
+      },
+      {
+       "path": "research/experiments/m-ovoid-moment-sieve-20261201/output/moment_sieve.json",
+       "role": "data",
+       "note": "全 (q,m) の t3・下界・M4 と flags（空）"
+      }
+     ]
+    },
+    "k_refs": [
+     "1474"
+    ],
+    "n_artifacts": 2,
+    "n_relations": 3
+   },
+   "K1476-w35-complete-movoid-census.md": {
+    "file": "K1476-w35-complete-movoid-census.md",
+    "errors": [],
+    "warnings": [],
+    "fields": {
+     "id": "K1476",
+     "title": "W(3,5) の m-ovoid 完全国勢 — m=2 が 4,950,000 個、m=3 が 605,800,000 個（文献の 8192 は極一部）",
+     "kind": "computation",
+     "status": "computed",
+     "topics": [
+      "geometry",
+      "statistics",
+      "certificates"
+     ],
+     "aliases": [
+      "complete m-ovoid census of W(3,5)",
+      "605800000 3-ovoids",
+      "regulus partitions do not exhaust the 3-ovoids"
+     ],
+     "relations": [
+      {
+       "type": "related",
+       "target": "K1473",
+       "note": "m=2 の全数 4,950,000 と軌道・クラス"
+      },
+      {
+       "type": "related",
+       "target": "K1475",
+       "note": "モーメント筛は存在を判定しない（この国勢は全数探索による）"
+      },
+      {
+       "type": "depends_on",
+       "target": "K1472",
+       "note": "CIS の枠組み（W(3,5) の CIS は {0,2,3,4,6}）"
+      }
+     ],
+     "artifacts": [
+      {
+       "path": "research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json",
+       "role": "data",
+       "note": "3-ovoid の全数 605,800,000（1 点を通る 302,900,000）と不変量サンプル"
+      },
+      {
+       "path": "research/experiments/w35-2ovoid-class-20261201/independent_count/result.json",
+       "role": "data",
+       "note": "m=2 の全数 4,950,000（1 点を通る 1,650,000）"
+      }
+     ]
+    },
+    "k_refs": [
+     "1474"
+    ],
+    "n_artifacts": 2,
+    "n_relations": 3
+   }
+  },
+  "summary": {
+   "n_items": 5,
+   "items_with_errors": [],
+   "items_with_warnings": []
+  }
+ },
+ "mismatches": [
+  {
+   "item": "K1472",
+   "id": "K1472-23",
+   "line": 184,
+   "quote": "一般的な判定法は与えていない（本項は 19 盤の計算で確定させた）。",
+   "claim": "The item determined all 19 boards by computation.",
+   "artifact_or_recompute": "18 boards determined; W(3,7) partial",
+   "severity": "LOW",
+   "note": "scope overstatement: W(3,7) is explicitly partial, so '19 盤 ... 確定' is not true."
+  },
+  {
+   "item": "K1473",
+   "id": "K1473-46",
+   "line": 234,
+   "quote": "3-ovoid（78 点）の全数 605,800,000 とその軌道分解は未計算（K1476 で全数のみ確定）。",
+   "claim": "The 3-ovoid total and its orbit decomposition are uncomputed; K1476 fixed only the total.",
+   "artifact_or_recompute": "the total IS determined (605,800,000); only the orbit decomposition is uncomputed",
+   "severity": "MEDIUM",
+   "note": "stale/ambiguous sentence: says the total is 未計算 while the same item's L231 and K1476 say it is determined."
+  },
+  {
+   "item": "K1474",
+   "id": "K1474-07",
+   "line": 77,
+   "quote": "単一 flip の最小増分 `+24`、2-flip の最小 `+48`、3-flip で `+72`",
+   "claim": "Minimum flip deltas: single +24, two +48, three +72.",
+   "artifact_or_recompute": "single +24 (all 282); two +48 (all 282); three +64 GLOBALLY (in-pencil minimum 72)",
+   "severity": "MEDIUM",
+   "note": "the three-flip global minimum is 64, e.g. points {0,10,61} on seed 0: F 32->96. 72 is exactly the in-pencil minimum."
+  }
+ ],
+ "other_findings": [
+  {
+   "item": "K1474",
+   "id": "ARTIFACT-DEFECT-1",
+   "quote": "minimum increase 52",
+   "source": "research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/SUMMARY.md L125; result.json near_miss_structure.local_minimality.min_two_flip_delta_F = 52",
+   "detail": "The artifact's exhaustive two-point-flip minimum is 52. Independent exhaustive recomputation over all 282 saved m=3 near-misses gives 48 (e.g. points {0,10} on seed 0, F 32->80). The K1474 item states +48 and is correct; the artifact is wrong.",
+   "severity": "MEDIUM",
+   "class": "artifact defect (item correct)"
+  },
+  {
+   "item": "K1475/K1476",
+   "id": "TYPO-1",
+   "quote": "モーメント筛",
+   "source": "K1475 title and headings; K1476 front-matter relation note L17",
+   "detail": "Uses 筛 (Chinese form) instead of 篩 (Japanese) in both items. Cosmetic.",
+   "severity": "LOW",
+   "class": "typography"
+  },
+  {
+   "item": "K1476",
+   "id": "WORDING-1",
+   "quote": "完全国勢",
+   "source": "title of K1476",
+   "detail": "'国勢' means 'national census'; the intended sense is a complete census of m-ovoids ('完全な数え上げ'). Understandable but non-standard.",
+   "severity": "LOW",
+   "class": "wording"
+  }
+ ],
+ "notes": [
+  "Existing audit at research/experiments/w35-movoid-class-20261201/independent_audit/ reports a 120,704-step error in K1474 and K1472 having 20 rows. Neither reproduces here: the table has 19 rows and the per-seed step sums are exactly 851,004,608 / 134,120,704 / 985,125,312.",
+  "K1473's 1,253/375,389-node figures and K1472's four small-board ranks are supported by artifacts outside the item's artifact list or by recomputation, respectively.",
+  "K1475's 'j=1 identity is vacuous' and K1472's 'j=1 drops t=1,2,4,5' use 'j=1' for two different conditions (moment identity vs size integrality). Arithmetic is right in both."
+ ]
+}
