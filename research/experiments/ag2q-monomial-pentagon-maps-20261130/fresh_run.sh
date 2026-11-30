@@ -1,5 +1,5 @@
 #!/bin/sh
-# K1461 fresh run: rebuild outputs from the published bytes.
+# K1464 fresh run: rebuild outputs from the published bytes.
 set -e
 mkdir -p out
 python3 probe_k1464.py > out/probe_stdout.txt
