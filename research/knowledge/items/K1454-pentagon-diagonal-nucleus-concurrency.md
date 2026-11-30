@@ -11,7 +11,7 @@ aliases:
 - "[PROVEN・全称] 補題N3 (内接四角形): conic C に内接する 4-arc Q の対角線 δ(Q) は n(C) を通る。正規形では K1452 定理A の δ=(σ₁,0,σ₃) (par4)・(1,0,σ₂′) (par3+INF) の y 係数 0 ⟹ N を通る。さらに δ(Q) は C の接線 (par4 は P(σ₃/σ₁) の、par3+INF は P(σ₂′) の接線) — K1451/K1452 定理C の像=tangent family (nucleus を通る pencil) の構造的説明。"
 - "[PROVEN・全称] 補題D′: char 2 で任意の 4-arc の 3 つの対角点は常に相異なる共線点 (任意 4-arc は GL(3,q) で {e₁,e₂,e₃,(1,1,1)} に搬送でき、対角点は (1,1,0),(1,0,1),(0,1,1))。K1445 定理D に相異なる性を補完。"
 - "[PROVEN・全称] 系H (正則 hyperoval 5-subset の閉形式): par5・par4+INF は C(S)=C₀ で共有点 N=(0,1,0)。par4+N {P(a),P(b),P(d),P(e),N}: C(S)=X²+σ₁XY+σ₂XZ+σ₃YZ+σ₄Z² (σᵢ={a,b,d,e} の初等対称関数)、共有点 (σ₃,σ₂,σ₁) (σ₁=σ₂=σ₃=0 は 4 点共線で 5-arc 外)。par3+INF+N {P(a),P(b),P(d),INF,N}: C(S)=XY+σ₁′XZ+σ₂′YZ+σ₃′Z²、共有点 (σ₂′,σ₁′,1)。"
-- "[PROVEN・全称] 系D6: conic 上の 6-subset の 6 つの部分 pentagon の対角線共有点はすべて一致 (nucleus)。逆方向 (D6 退化 ⟹ conic 上) は K1455 で全称証明され同値確定。H 内の conic は C₀ のみなので退化 6-subset は C₀ の 6-subset と一致し、退化数は C(q+1,6) が q に依らず成立 (q=8: 84・q=16: 12,376 全列挙でも一致)。conic 外の 6-subset の 6 点は相異なる (K1455 系2)・非共線は q≤16 全列挙の観察 — δ の塔は六角形で停止する。"
+- "[PROVEN・全称] 系D6: conic 上の 6-subset の 6 つの部分 pentagon の対角線共有点はすべて一致 (nucleus)。逆方向 (D6 退化 ⟹ conic 上) は K1455 で全称証明され同値確定。H 内の conic は C₀ のみなので退化 6-subset は C₀ の 6-subset と一致し、退化数は C(q+1,6) が q に依らず成立 (q=8: 84・q=16: 12,376 全列挙でも一致)。conic 外の 6-subset の 6 点は相異なる (K1455 系2)。H 内非退化 6-subset の 6 点は 6-arc (K1456 定理W・全称)。一般 6-arc の非共線は q≤16 全列挙の観察 — δ の塔は六角形で停止。"
 relations:
 - type: extends
   target: K1452
@@ -31,6 +31,9 @@ relations:
 - type: related
   target: K1455
   note: 系D6 の逆方向 (D6 退化 ⟹ conic 上) を K1455 が全称証明して同値を完成 (補題N4 pencil nucleus 単射性・対角点の相異なる性を kernel で使用)。
+- type: related
+  target: K1456
+  note: 系H の閉形式をもとに K1456 が定理I (N∈S なら C(S)∩H=S・S⊆C₀ なら C(S)=C₀。レジューム (a) 系H 交点計数を閉鎖) と定理W (H 内非退化 6-subset の pentagon 6-arc) を全称証明。D6 逆方向の H 内別証明 (補題Pair 経由) も K1456 実験に記録。
 artifacts:
 - path: research/experiments/ag2q-pentagon-nucleus-concurrency-20261130/PROOF.md
   role: proof
@@ -50,7 +53,7 @@ artifacts:
 - path: research/log/2026-11-30-k1453-pentagon-nucleus-concurrency.md
   role: completion
   note: 経緯 (六角形塔の停止から C(q+1,6) 一致による発見)・検証・訂正 (K1454 改番)・残務
-scope: PG(2,q) 標数2・任意 q=2^h の全称命題 (q=2 は 5-arc 不存在で空虚的、q=4 は完全全列挙+全称証明)。標数奇数では対角点が非共線 (Fano) で δ が定まらないため対象外。D6 の逆方向 (退化⟹conic上) は K1455 で全称証明済み。非退化 6 点の非共線は EXHAUSTIVE q≤16 の観察であり全称主張しない。LS/monomial hyperoval の pentagon は残務 (5-subset は一般に conic 上でない)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
+scope: PG(2,q) 標数2・任意 q=2^h の全称命題 (q=2 は 5-arc 不存在で空虚的、q=4 は完全全列挙+全称証明)。標数奇数では対角点が非共線 (Fano) で δ が定まらないため対象外。D6 の逆方向 (退化⟹conic上) は K1455 で全称証明済み。非退化 6 点の非共線は EXHAUSTIVE q≤16 の観察であり全称主張しない (H 内非退化六角形に限れば K1456 で全称証明済み)。LS/monomial hyperoval の pentagon は残務 (5-subset は一般に conic 上でない)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
 ---
 
 # K1454: 五角形の対角線共点定理
@@ -93,7 +96,8 @@ PG(2,q)、q=2^h、標数2。任意の 5-arc S (5 点・3 点共線なし) の
 
 ## 限界・残務
 
-- D6 の逆方向は K1455 で全称証明 (同値確定)。非退化非共線は q≤16 EXHAUSTIVE の観察。
+- D6 の逆方向は K1455 で全称証明 (同値確定)。非退化非共線は q≤16 EXHAUSTIVE の観察
+  (H 内非退化六角形は K1456 で全称証明済み)。
 - LS/monomial hyperoval の 5-subset (conic に乗らない五角形) への拡張は未着手。
 - 標数奇数は対象外 (対角点非共線)。
 

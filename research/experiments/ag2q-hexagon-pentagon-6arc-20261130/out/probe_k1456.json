@@ -1,0 +1,191 @@
+{
+ "all_ok": true,
+ "checks": [
+  {
+   "detail": "",
+   "name": "S1 par5 det[w_a,w_b,w_c] = (a+b)(a+c)(b+c)(d+e)^3",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "S2 par5 det[w_a,w_b,N] = (a+b)(c+d)(c+e)(d+e)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "S3 par5 cross(w_a,w_b)_Y = (a+b)(c+d)(c+e)(d+e)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "S4 mixed det[u_a,u_b,u_c] = (a+b)(a+c)(b+c)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "S5 mixed det[u_a,u_b,v4] = (a+b)(c+d)^3",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "S6 mixed det[u_a,u_b,N] = (a+b)(c+d)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "S7 mixed det[u_a,v4,N] = (b+c)(b+d)(c+d)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "S8 mixed cross(u_a,u_b)_X = (a+b)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "S9 mixed cross(u_a,v4)_Y = (b+c)(b+d)(c+d)",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "N1.h3 hyperoval no-3-collinear",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "N1.h4 hyperoval no-3-collinear",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "N1.h5 hyperoval no-3-collinear",
+   "ok": true
+  },
+  {
+   "detail": "bad=0/1820",
+   "name": "N2.h4 LemmaPair sigma1=sigma3=0 impossible",
+   "ok": true
+  },
+  {
+   "detail": "bad=0/35960",
+   "name": "N2.h5 LemmaPair sigma1=sigma3=0 impossible",
+   "ok": true
+  },
+  {
+   "detail": "bad=0/635376",
+   "name": "N2.h6 LemmaPair sigma1=sigma3=0 impossible",
+   "ok": true
+  },
+  {
+   "detail": "total=210 deg=84 onconic=84 exp=84 mismatch=0",
+   "name": "N3.h3 D6-degenerate iff inside C0 (full)",
+   "ok": true
+  },
+  {
+   "detail": "total=18564 deg=12376 onconic=12376 exp=12376 mismatch=0",
+   "name": "N3.h4 D6-degenerate iff inside C0 (full)",
+   "ok": true
+  },
+  {
+   "detail": "3000/3000",
+   "name": "N3.h5 par5 pentagon point == N (sample 3000)",
+   "ok": true
+  },
+  {
+   "detail": "deg=0/237336",
+   "name": "N3.h5 N-containing 6-subsets all non-degenerate (full)",
+   "ok": true
+  },
+  {
+   "detail": "1107568==1107568",
+   "name": "N3.h5 C0-only 6-subsets count = C(q+1,6)",
+   "ok": true
+  },
+  {
+   "detail": "bad=0/126",
+   "name": "N4.h3 C(S) cap H = S for N-containing 5-subsets (full)",
+   "ok": true
+  },
+  {
+   "detail": "bad=0/126",
+   "name": "N4.h3 S inside C0 -> C(S) = C0 (full)",
+   "ok": true
+  },
+  {
+   "detail": "bad=0/2380",
+   "name": "N4.h4 C(S) cap H = S for N-containing 5-subsets (full)",
+   "ok": true
+  },
+  {
+   "detail": "bad=0/6188",
+   "name": "N4.h4 S inside C0 -> C(S) = C0 (full)",
+   "ok": true
+  },
+  {
+   "detail": "bad=0/35960",
+   "name": "N4.h5 par4+N closed-form conic cap H = S (full)",
+   "ok": true
+  },
+  {
+   "detail": "bad=0/4960",
+   "name": "N4.h5 par3+INF+N closed-form conic cap H = S (full)",
+   "ok": true
+  },
+  {
+   "detail": "W6arcs=126 bad_col=0",
+   "name": "N5.h3 non-degenerate W is 6-arc (full direct)",
+   "ok": true
+  },
+  {
+   "detail": "W6arcs=6188 bad_col=0",
+   "name": "N5.h4 non-degenerate W is 6-arc (full direct)",
+   "ok": true
+  },
+  {
+   "detail": "tot=201376 bad_dist=0 bad_col=0",
+   "name": "N5.h5 par5+N W is 6-arc (full, closed form)",
+   "ok": true
+  },
+  {
+   "detail": "tot=35960 bad_dist=0 bad_col=0",
+   "name": "N5.h5 mixed W is 6-arc (full, closed form)",
+   "ok": true
+  },
+  {
+   "detail": "3000/3000",
+   "name": "N6.h5 W1/W2 numeric (3000 samples)",
+   "ok": true
+  },
+  {
+   "detail": "3000/3000",
+   "name": "N6.h5 M1-M4 numeric (3000 samples)",
+   "ok": true
+  },
+  {
+   "detail": "3000/3000",
+   "name": "N6.h6 W1/W2 numeric (3000 samples)",
+   "ok": true
+  },
+  {
+   "detail": "3000/3000",
+   "name": "N6.h6 M1-M4 numeric (3000 samples)",
+   "ok": true
+  },
+  {
+   "detail": "0/126",
+   "name": "N7.h3 W never on a conic (observation, full)",
+   "ok": true
+  },
+  {
+   "detail": "0/6188",
+   "name": "N7.h4 W never on a conic (observation, full)",
+   "ok": true
+  },
+  {
+   "detail": "0/201376",
+   "name": "N7.h5 par5+N W never on a conic (observation, full)",
+   "ok": true
+  }
+ ],
+ "n_checks": 37
+}
