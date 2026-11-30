@@ -27,6 +27,9 @@ relations:
 - type: related
   target: K1459
   note: 定理V (2^i の hyperoval 条件 gcd(i,h)=1) の外側の d=q−2 が全 h で hyperoval であることを発見 (conic+nucleus 表示による証明)。q=64 で有効な 2^i が d∈{2,32} のみ (gcd(i,6)=1 は i∈{1,5}) であることと整合 (国勢も CN 行のみ)。
+- type: extended_by
+  target: K1472
+  note: 残務「sporadic の閉形式理論」に回答: (32,4) の k=8 家族はアフィン 3-flat (定理F・155 部分空間×4 coset=620)、全 bin の軌道構造を系DIV31 で確定 (704/32/20・528/33/30 の自由 31 軌道)。d=6 (Segre) の k=8 は未分類のまま残る。上界 |C∩M_d|≤2d+2 の視察は命題V として厳密化。
 artifacts:
 - path: research/experiments/ag2q-conic-6subset-census-monomial-20261130/PROOF.md
   role: proof
