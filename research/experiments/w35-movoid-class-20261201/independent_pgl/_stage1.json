@@ -1,0 +1,422 @@
+{
+ "board": {
+  "points": 156,
+  "lines": 156,
+  "planes": 156,
+  "field": "F_5",
+  "form": "B(x,y)=x0*y1-x1*y0+x2*y3-x3*y2 (mod 5)",
+  "labelling": "canonical lexicographic (first nonzero coord scaled to 1, reps sorted)",
+  "lines_all_size_6": true,
+  "planes_all_size_31": true,
+  "lines_per_point": [
+   6
+  ],
+  "lines_per_point_all_6": true,
+  "collinear_pairs": 2340,
+  "each_pair_on_exactly_one_line": true,
+  "isotropic_pairs": 2340,
+  "alternating": true,
+  "skew_symmetric": true,
+  "verified": true
+ },
+ "examples": [
+  {
+   "name": "stored",
+   "psp_orbit_id": 0,
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "is_2ovoid": true
+  },
+  {
+   "name": "new1",
+   "psp_orbit_id": 0,
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "is_2ovoid": true
+  },
+  {
+   "name": "new2",
+   "psp_orbit_id": 1,
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "is_2ovoid": true
+  },
+  {
+   "name": "new3",
+   "psp_orbit_id": 2,
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "is_2ovoid": true
+  },
+  {
+   "name": "new4",
+   "psp_orbit_id": 2,
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "is_2ovoid": true
+  },
+  {
+   "name": "new5",
+   "psp_orbit_id": 2,
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "is_2ovoid": true
+  }
+ ],
+ "pgl_invariants": {
+  "stored": {
+   "plane_intersection_hist": {
+    "7": 52,
+    "12": 104
+   },
+   "point_type_hist": {
+    "min_point": 0,
+    "n_collinear": 7,
+    "pair_types": [
+     [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     [
+      7,
+      7,
+      12,
+      12,
+      12,
+      12
+     ]
+    ]
+   },
+   "point_type_classes": [
+    52
+   ],
+   "distinct_point_types": 1
+  },
+  "new1": {
+   "plane_intersection_hist": {
+    "7": 52,
+    "12": 104
+   },
+   "point_type_hist": {
+    "min_point": 0,
+    "n_collinear": 7,
+    "pair_types": [
+     [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     [
+      7,
+      7,
+      12,
+      12,
+      12,
+      12
+     ]
+    ]
+   },
+   "point_type_classes": [
+    52
+   ],
+   "distinct_point_types": 1
+  },
+  "new2": {
+   "plane_intersection_hist": {
+    "7": 52,
+    "12": 104
+   },
+   "point_type_hist": {
+    "min_point": 0,
+    "n_collinear": 7,
+    "pair_types": [
+     [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     [
+      7,
+      7,
+      12,
+      12,
+      12,
+      12
+     ]
+    ]
+   },
+   "point_type_classes": [
+    52
+   ],
+   "distinct_point_types": 1
+  },
+  "new3": {
+   "plane_intersection_hist": {
+    "7": 52,
+    "12": 104
+   },
+   "point_type_hist": {
+    "min_point": 0,
+    "n_collinear": 7,
+    "pair_types": [
+     [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     [
+      7,
+      7,
+      12,
+      12,
+      12,
+      12
+     ]
+    ]
+   },
+   "point_type_classes": [
+    52
+   ],
+   "distinct_point_types": 1
+  },
+  "new4": {
+   "plane_intersection_hist": {
+    "7": 52,
+    "12": 104
+   },
+   "point_type_hist": {
+    "min_point": 0,
+    "n_collinear": 7,
+    "pair_types": [
+     [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     [
+      7,
+      7,
+      12,
+      12,
+      12,
+      12
+     ]
+    ]
+   },
+   "point_type_classes": [
+    52
+   ],
+   "distinct_point_types": 1
+  },
+  "new5": {
+   "plane_intersection_hist": {
+    "7": 52,
+    "12": 104
+   },
+   "point_type_hist": {
+    "min_point": 0,
+    "n_collinear": 7,
+    "pair_types": [
+     [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     [
+      7,
+      7,
+      12,
+      12,
+      12,
+      12
+     ]
+    ]
+   },
+   "point_type_classes": [
+    52
+   ],
+   "distinct_point_types": 1
+  }
+ }
+}

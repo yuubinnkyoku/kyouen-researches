@@ -1,0 +1,589 @@
+DOI: 10.1478/AAPP.96S2A7
+
+
+
+                           AAPP | Atti della Accademia Peloritana dei Pericolanti
+                                         Classe di Scienze Fisiche, Matematiche e Naturali
+                                                                                         ISSN 1825-1242
+
+                                                                            Vol. 96, No. S2, A7 (2018)
+
+
+
+
+  ON THE PARAMETERS OF TWO-INTERSECTION SETS IN PG(3, q)
+
+                        S TEFANO I NNAMORATI a∗ AND F ULVIO Z UANNI a
+
+
+
+
+         A BSTRACT. In this paper we study the behaviour of the admissible parameters of a two-
+         intersection set in the finite three-dimensional projective space of order q = ph a prime
+         power. We show that all these parameters are congruent to the same integer modulo a
+         power of p. Furthermore, when the difference of the intersection numbers is greater than
+         the order of the underlying geometry, such integer is either 0 or 1 modulo a power of p. A
+         useful connection between the intersection numbers of lines and planes is provided. We
+         also improve some known bounds for the cardinality of the set. Finally, as a by-product, we
+         prove two recent conjectures due to Durante, Napolitano and Olanda.
+
+
+
+
+1. Introduction and motivation
+Let us denote by PG(3, q) the three-dimensional projective space over the finite field GF(q)
+with q = ph a prime power. A k-set of PG(3, q) is a set of k points of PG(3, q). We say
+that K is a set of type (m, n)2 , with m < n, if each plane of PG(3, q) meets K in exactly
+m or n points; the numbers m and n are the intersection number of K with respect to the
+planes of PG(3, q). For further details on this topic see Thas (1973), Tallini Scafati (1976),
+Hirschfeld (1985), De Finis (1986), De Resmini (1987), Tallini (1987), and De Resmini
+(1988). Moreover, Blokhuis and Lavrauw (2000), Hamilton and Penttila (2001), Blokhuis
+and Lavrauw (2002), and Cossidente and Van Maldeghem (2007) gave some constructions of
+two-intersection sets in projective spaces. One of the fundamental aspects of finite geometry
+is understanding the behavior of the intersection numbers of a certain set with respect to
+subspaces of a r-dimensional projective space. This area of research uses the simplest
+ingredients of finite geometry, but paradoxically it is one of the most difficult areas to make
+progress in. Although ingredients are simple, it is quite difficult to do anything with them.
+Recently, on this topic, the authors showed how to recognize specific configurations only
+by intersection numbers (see Innamorati and Zuanni 2015, 2017). Moreover, Jungnickel
+(2011) reached a characterization of classical quasi-symmetric designs among all designs
+with the same parameters by adding an additional hypothesis concerning the intersection
+numbers of the designs.
+    The determination of the admissible parameters (m, n, k) of two-intersection sets in finite
+projective spaces is a fascinating problem which can be tackled by an interplay of number
+A7-2                                                                                     S. I NNAMORATI AND F. Z UANNI
+
+
+
+
+theory and combinatorial techniques. Biliotti and Francot (1999) studied this problem in
+projective planes of prime power order. A basic equation due to Tallini Scafati shows that
+such parameters can be expressed by the coordinates of the points of a non-singular quadric.
+When the difference of the intersection numbers is the order of the underlying geometry,
+according to the terminology introduced by Penttila and Royle (1995), such parameters are
+called standard and they are easily determined. So we focus our attention mainly on the
+non-standard case, since it seems that not much is known about it. For the relationships
+between two-intersection sets, strongly regular graphs and two-weight codes the reader is
+referred to the article of Calderbank and Kantor (1986).
+   Finally, we summarize here the contents of the paper. In Section 2 we recall some
+well-known results due to Maria Tallini Scafati. In order to search for all the k-sets of type
+(m, n)2 in PG(3, q), in Section 3 we show how to narrow the search area and we prove
+that for any q = ph such that h is not a power of 2 there are at least four triples (m, n, k) of
+non-standard admissible parameters. In Section 4 we prove that there is a link between line
+intersection numbers and plane intersection numbers. In Section 5, by using Tallini-Scafati
+Hyperbole we provide new lower and upper bounds for the size of a two-intersection set.
+An integer, which is useful to study admissible parameters, is introduced in Section 6.
+In Section 7 we consider the case n − m ≤ q proving sufficient conditions for the non-
+existence of non-standard parameters and, as a by-product, in Section 8 we prove that two
+conjectures of Durante, Napolitano and Olanda are true. Finally, in Section 9 we deal the
+case n − m > q = ph proving that all the admissible parameters are congruent either zero or
+one modulo a suitable power of p.
+
+2. A remarkable result by Tallini Scafati
+The following result is due to Tallini Scafati (1976).
+Result 2.1. If K is a k-set of type (m, n)2 with 0 ≤ m < n ≤ q2 + q + 1 in PG(3, q) where
+q = ph is a prime power, then
+    (1) m = 0 if and only if K is a point or the complementary-set of a plane; n = q2 + q + 1
+        if and only if K is a plane or the complementary-set of a point; (we call them trivial
+        two-intersection sets);
+    (2) the triple (m, n, k) is a point of the following quadric
+                                  θ1 k2 + θ3 mn − θ2 mk − θ2 nk + q2 k = 0                                        (1)
+           where θd := ∑di=0 qi (we call it the Tallini Scafati’s quadric and it is easy to see that
+           it is a hyperbolic hyperboloid);
+       (3) if n − m = q then we obtain
+                            [k − m(q + 1)][k(q + 1) − (m + q)(q2 + 1)] = 0                                        (2)
+       (4) mq + 1 ≤ k ≤ nq; furthermore
+              • if n ≤ q2 + q, then mq + n/(q + 1) ≤ k;
+              • if 1 ≤ m ≤ q2 − 1, then k ≤ nq − (q2 − m)/(q + 1);
+       (5) if we denote by un the number of n-planes passing through a point not in K (an
+           external point), then we have
+           (n − m)un = kθ1 − mθ2 ;
+                 Atti Accad. Pelorit. Pericol. Cl. Sci. Fis. Mat. Nat., Vol. 96, No. S2, A7 (2018) [12 pages]
+O N THE PARAMETERS OF TWO - INTERSECTION SETS IN PG(3, q)                                                     A7-3
+
+
+
+
+    (6) if we denote by vn , the number of n-planes passing through a point of K (an inner
+        point), then we have
+        (n − m)vn = (n − m)un + q2
+        so n − m divides q2 ;
+    (7) if we denote by PG(3, q)∗ the dual space of PG(3, q), then the set of the n-planes
+        of K is in PG(3, q)∗ a k∗ -set K ∗ of type (m∗ , n∗ )2 , where n∗ = vn and m∗ = un .
+
+3. Where to look?
+Definition 3.1. A triple of parameters (m, n, k) satisfying the Tallini Scafati’s equation (1)
+is said an admissible triple.
+Definition 3.2. According to the terminology introduced by Penttila and Royle (1995),
+when n − m = q, i.e. the difference of the intersection numbers is the order of the underlying
+geometry, then the parameters are said standard.
+   The standard admissible parameters are well determined as we can see in the following
+Remark 3.3. By equation (2) it is immediate to see that
+    • for any m, the triple (m, m + q, m(q + 1)) is a standard admissible triple;
+                                                                                                  2
+      • if q + 1 divides 2(m − 1), then the triple (m, m + q, (m+q)(q
+                                                                 q+1
+                                                                      +1)
+                                                                          ) is a standard
+        admissible triple.
+    We recall that a spread in PG(3, q) is a partition of the set of points into lines. A
+partial m-spread is a collection of m pairwise disjoint lines that is not a spread. A maximal
+partial m-spread is a partial m-spread such that no line is disjoint from its lines. It is
+immediate to see that a partial m-spread is a two-intersection set whose parameters are
+(m, m + q, m(q + 1)).
+    It is well-known that PG(3, q) has a cyclic projectivity, the Singer cycle σ of length (q2 +
+1)(q + 1), which is transitive both on points and on planes. Now we recall a construction
+given by De Finis (1986). Consider the subgroup of < σ > generated by σ q+1 whose order
+is q2 + 1. The orbit under σ q+1 of a point P in PG(3, q) has length q2 + 1. This orbit is an
+ovoid. Thus < σ q+1 > partitions PG(3, q) into q + 1 ovoids. Any plane is tangent to exactly
+one of the ovoids and meets the q remaining ones in an oval. For any integer m ≤ q2 such
+that q + 1 divides m − 1 put δm := 1 + (m − 1)/(q + 1) ≤ q. Taking the point-set of δm of
+those pairwise skew ovoids we obtain an example of two-intersection set whose parameters
+                       2 +1)
+are (m, m + q, (m+q)(q
+                   q+1       ).
+
+   As a matter of fact, relatively little is known about non-standard admissible parameters.
+Remark 3.4. By 6. and 7. of Result 2.1 we have that
+                                            (n − m)(n∗ − m∗ ) = q2                                             (3)
+So there is a set of type (m, n)2 with n − m S q if and only if there is a set of type (m∗ , n∗ )2
+with n∗ − m∗ T q.
+Remark 3.5. If we denote by K c the complementary-set of K, then K c is a kc -set of type
+(mc , nc )2 with kc = q3 + q2 + q + 1 − k, mc = q2 + q + 1 − n and nc = q2 + q + 1 − m. Let
+us explicitly note that nc − mc = n − m.
+               Atti Accad. Pelorit. Pericol. Cl. Sci. Fis. Mat. Nat., Vol. 96, No. S2, A7 (2018) [12 pages]
+A7-4                                                                                   S. I NNAMORATI AND F. Z UANNI
+
+
+
+
+Lemma 3.6. If a := n − m ≤ q, then there is a k-set K of type (m, n)2 with m ≤ (q2 + q +
+1 − a)/2 if and only if there is a kc -set K c of type (mc , nc )2 with mc ≥ (q2 + q + 1 − a)/2.
+Proof. The following statements are equivalent
+      • m ≤ (q2 + q + 1 − a)/2
+      • n = m + a ≤ (q2 + q + 1 + a)/2
+      • −(q2 + q + 1 + a)/2 ≤ −n
+      • (q2 + q + 1 − a)/2 ≤ q2 + q + 1 − n = mc
+                                                                                                                 
+By 6. of Result 2.1 there is an integer s with 0 ≤ s ≤ 2h such that a = n − m = ps . Being
+q = ph , we can partition all the possible cases in the following three areas
+    (1) s ≤ h and m ≤ (q2 + q + 1 − ps )/2;
+    (2) s ≤ h and m > (q2 + q + 1 − ps )/2;
+    (3) h < s ≤ 2h.
+If we search for all the k-sets of type (m, n)2 in PG(3, q), then it is sufficient to do an
+exhaustive search only in the first area. Indeed in such a way by Remark 3.4 and Lemma
+3.6 we see all the k-sets of type (m, n)2 lying in the other two areas.
+Remark 3.7. If there is a set K in the first area having m < (q2 + q + 1 − n + m)/2, then
+there are also the set K c in the second area and the sets K ∗ and (K ∗ )c in the third area.
+Example 3.8. In PG(3, 8), i.e. q = 8, there is a 39-set K of type (3, 7)2 , cf. Kiermaier
+(2013). We also have that
+    (1) K c is a 546-set of type (66, 70)2 ;
+    (2) K ∗ is a 273-set of type (33, 49)2 ;
+    (3) (K ∗ )c is a 312-set of type (24, 40)2 .
+
+   Fixed p, h and s, we found (by computer) a number of non-standard admissible parame-
+ters lying in the first area. Then examining some of them having h different from a power
+of 2 and s = h − 1 we conjectured a function m = m(p, h). Finally by equation (1) with
+q = ph , m = m(p, h) and n = m + ph−1 , we were able to find k = k(p, h). Now we present
+this family.
+Lemma 3.9. For any integer x and for any odd integer u ≥ 3, put
+      • q := xu ;
+      • m := (xu−1 − 1)(xu+1 − 1)/(x3 + x2 + x + 1);
+      • n := m + xu−1 ; let us note that n − m < q;
+      • k := (xu + 1)(x2u + 1)/(x3 + x2 + x + 1).
+Then we have that both m and k are integers. Furthermore (q, m, n, k) is a solution of
+equation (1). Finally if x ≥ 2, then we get m < (q2 + q + 1 − n + m)/2.
+Proof. If u ≡ 1 (mod 4), then x4 − 1 divides xu−1 − 1. If u ≡ 3 (mod 4), then x4 − 1 divides
+xu+1 − 1. Hence in any case x4 − 1 divides (xu−1 − 1)(xu+1 − 1). Now it is easy to see that
+m = (x − 1)(xu−1 − 1)(xu+1 − 1)/(x4 − 1). So m is an integer. Being u an odd integer, we
+have that x + 1 divides xu + 1 and also that x2 + 1 divides (x2 )u + 1. Hence x3 + x2 + x + 1 =
+               Atti Accad. Pelorit. Pericol. Cl. Sci. Fis. Mat. Nat., Vol. 96, No. S2, A7 (2018) [12 pages]
+O N THE PARAMETERS OF TWO - INTERSECTION SETS IN PG(3, q)                                                     A7-5
+
+
+
+
+(x + 1)(x2 + 1) divides (xu + 1)(x2u + 1). So k is an integer too. Furthermore if we substitute
+the quadruplet (q, m, n, k) in equation (1) we get an identity. Finally it is easy to see that
+if x ≥ 2, then m = (x2u − xu−1 − xu+1 + 1)/(x3 + x2 + x + 1) < (x2u + xu + 1 − xu−1 )/2 =
+(q2 + q + 1 − n + m)/2                                                                       
+Theorem 3.10. For each q = ph such that h is not a power of 2 there is at least one triple
+(m, n, k) of non-standard admissible parameters with n − m < q and m < (q2 + q + 1 − n +
+m)/2.
+Proof. There is an odd integer u ≥ 3 such that h = uθ , since h is not a power of 2. So
+q = puθ = (pθ )u . By Lemma 3.9 with x = pθ ≥ 2 we have that
+      • m = (p(u−1)θ − 1)(p(u+1)θ − 1)/(p3θ + p2θ + pθ + 1)
+      • n = m + p(u−1)θ
+      • k = (puθ + 1)(p2uθ + 1)/(p3θ + p2θ + pθ + 1)
+and also that (m, n, k) is a triple of non-standard admissible parameters with m < (q2 + q +
+1 − n + m)/2.                                                                             
+   By Remark 3.7 and Theorem 3.10 we immediately get the following
+Corollary 3.11. For each q = ph such that h is not a power of 2 there are at least four
+triples (m, n, k) of non-standard admissible parameters.
+Remark 3.12. Let us note that the parameters of the 39-set K of type (3, 7)2 in PG(3, 8) as
+in Example 3.8 belong to the family seen in Theorem 3.10 with p = 2 and h = 3.
+   Again by examining a number of non-standard admissible triples we got another family
+of parameters as we can see in the following
+Example 3.13. If p ≡ 3 (mod 4), h ≡ 1 (mod 2), q = p3h , m = (p3h − p2h − ph + 2)(ph +
+1)/4 and n = m + p2h , then by equation (1) we get k = (p2h − ph + 2)(p4h − p2h + 1)(ph +
+1)/4.
+
+4. How line intersection numbers and plane intersection numbers are linked?
+If we do not consider the trivial two-intersection sets as in 1. of Result 2.1, then n − m ≥
+p > 1 as we can see in the following
+Remark 4.1. If 1 ≤ m < n ≤ q2 + q, then n − m ≥ p > 1.
+Proof. By 6. of Result 2.1 there is an integer s with 0 ≤ s ≤ 2h such that n−m = ps . If s = 0,
+i.e. n = m + 1, then the discriminant of (2.1.2) is ∆ = (q + 1)2 − 4mq2 (q2 + q − m). Being
+m(q2 + q − m) ≥ 1 we have ∆ ≤ (q + 1)2 − 4q2 = −(3q − 1)(q − 1) < 0, a contradiction.
+Hence s ≥ 1 and n − m = ps ≥ p > 1.                                                         
+   From now on we will not consider the trivial two-intersection sets. So the set K will ever
+be a k-set of type (m, n)2 in PG(3, q) with 1 ≤ m < n ≤ q2 + q and hence n − m = ps with
+s ≥ 1.
+
+    If a line r meets K in j points we say that r is a j-line. If j = 0, respectively j = 1, we
+say that r is an external line, respectively a tangent line. Finally if j = q + 1, we say that r
+is a contained line. We start with the following
+               Atti Accad. Pelorit. Pericol. Cl. Sci. Fis. Mat. Nat., Vol. 96, No. S2, A7 (2018) [12 pages]
+A7-6                                                                                  S. I NNAMORATI AND F. Z UANNI
+
+
+
+
+Lemma 4.2. If there are j-lines, then the number of n-planes through a j-line does not
+depend on the chosen j-line. If we denote by wn ( j) ≥ 0 such a number, then
+                                  (n − m)wn ( j) = k − m(q + 1) + jq                                           (4)
+Proof. Let r be a j-line and let x be the number of n-planes passing through r. Counting the
+number of points of K \ r by the planes through r we have (m − j)[q + 1 − x] + (n − j)x =
+k − j from which we get (n − m)x = k − m(q + 1) + jq. So x does not depend from the
+j-line r and x = wn ( j).                                                                 
+   If there is an external line, then the lower bound (k ≥ mq + 1) seen in 4. of Result 2.1
+can be improved with the following
+Corollary 4.3. If there is an external line, then m ≤ q2 and k ≥ mq + m. Furthermore
+     • k = mq + m if and only if wn (0) = 0;
+     • k ≥ mq + n if and only if wn (0) ≥ 1.
+Proof. Let r be an external line and let π be a plane passing through r. Being |π ∩ K| ≤ q2 ,
+|π ∩ K| ∈ {m, n} and m < n, we have that m ≤ q2 . By equation (4) we get k = m(q + 1) +
+(n − m)wn (0).                                                                            
+Remark 4.4. The lower bound in Corollary 4.3 is sharp. As a matter of fact, if we consider
+m lines of a spread of PG(3, q) we get a two-intersection k-set with k = m(q + 1) having an
+external line for each m ≤ q2 .
+Remark 4.5. If m ≤ q, then K has at least one external line. So k ≥ m(q + 1).
+Proof. Let α be an m-plane and let P a point of α \ K. If we consider the q + 1 lines passing
+through P on the plane α, we have that at least q + 1 − m ≥ 1 of them are external to K. 
+Corollary 4.6. If k < m(q + 1), then m ≥ q + 1.
+
+   The following result has a number of interesting consequences.
+Theorem 4.7. If there are a j1 -line and a j0 -line with j1 > j0 , then n − m divides ( j1 −
+j0 )q > 0.
+Proof. By equation (4) we get (n − m)wn ( j1 ) = k − m(q + 1) + j1 q and (n − m)wn ( j0 ) =
+k − m(q + 1) + j0 q. Hence
+                            (n − m)[wn ( j1 ) − wn ( j0 )] = ( j1 − j0 )q > 0                                  (5)
+So n − m divides ( j1 − j0 )q > 0.                                                                              
+
+All the following results are consequence of Theorem 4.7.
+Corollary 4.8. If there are a j1 -line and a j0 -line with j1 > j0 such that p does not divide
+j1 − j0 , then n − m divides q.
+Corollary 4.9. If K has at least one tangent line and at least one external line, then n − m
+divides q.
+
+
+              Atti Accad. Pelorit. Pericol. Cl. Sci. Fis. Mat. Nat., Vol. 96, No. S2, A7 (2018) [12 pages]
+O N THE PARAMETERS OF TWO - INTERSECTION SETS IN PG(3, q)                                                     A7-7
+
+
+
+
+Corollary 4.10. Let us suppose that there are a j0 -line and a j1 -line with j1 > j0 .
+   (1) If n − m < q, then n − m = ps with 1 ≤ s < h and
+                              ( j1 − j0 )ph−s = wn ( j1 ) − wn ( j0 ) ≤ q + 1                                  (6)
+        Furthermore j1 − j0          ≤ ps = n − m < q, since ph−s and q + 1 are coprime.
+    (2) If n − m > q, then n − m = qpr with 1 ≤ r ≤ h and
+                                [wn ( j1 ) − wn ( j0 )]pr = j1 − j0 ≤ q + 1                                    (7)
+        Furthermore j1 − j0          ≤ q, since pr and q + 1 are coprime.
+Corollary 4.11. If n − m > q, then K has not both an external line and a tangent line.
+Corollary 4.12. If K has both an external line and a contained line, then n − m = q.
+Remark 4.13. Let us note that the converse of Corollary 4.12 is not true. As a matter
+of fact, if we consider the point-set of a maximal partial m-spread we get a set of type
+(m, m + q)2 which contains lines but has no external line.
+Corollary 4.14. Let j0 and jt be respectively the minimum and the maximum number of
+points of K contained in a line. If n − m = ph+r = qpr with 1 ≤ r ≤ h, then t ≤ ph−r .
+Proof. By 2. of Corollary 4.10 we have ∑t−1i=0 ( ji+1 − ji ) = jt − j0 ≤ q. By equation (7)
+                                  t−1
+           r                  r
+we have p ≤ hi+1 − hi . So t p ≤ ∑i=0 ( ji+1 − ji ). Finally from t pr ≤ q = ph we get the
+statement.                                                                               
+Corollary 4.15. If n − m = q2 , then K is a plane (so n = q2 + q + 1) or the complementary
+set of a plane (so m = 0).
+Proof. If n − m = q2 , then r = h. By Corollary 4.14 we have t ≤ 1. So K is a set of class
+[h0 , h1 ]1 . By 2. of Corollary 4.10 we get q ≤ h1 − h0 ≤ q. So h1 − h0 = q. Hence K is of
+class [1, q + 1]1 (i.e. K is a plane) or K is of class [0, q]1 (i.e. K is the complementary set of
+a plane).                                                                                       
+Corollary 4.16. If 1 ≤ m < n ≤ q2 + q, then n − m ≤ q2 /p.
+Remark 4.17. If we do not consider the trivial two-intersection sets, then by 1. of Result
+2.1 we have that 1 ≤ m < n ≤ q2 + q. Furthermore, by Remark 4.1 and Corollary 4.16, we
+also have that p ≤ n − m ≤ q2 /p.
+Corollary 4.18. If K is not a trivial two-itersection set and q is a prime, then n − m = q.
+
+5. New bounds for k
+If we put x := n and y := k, then equation (1) can be rewritten in the following way
+                                    C :        Bxy +Cy2 + Dx + Ey = 0                                          (8)
+where
+     • B = q2 + q + 1
+     • C = −(q + 1)
+     • D = −m(q + 1)(q2 + 1)
+     • E = m(q2 + q + 1) − q2
+               Atti Accad. Pelorit. Pericol. Cl. Sci. Fis. Mat. Nat., Vol. 96, No. S2, A7 (2018) [12 pages]
+A7-8                                                                                     S. I NNAMORATI AND F. Z UANNI
+
+
+
+
+Remark 5.1. It is easy to see that
+        • C is a hyperbole;
+        • if C(xC , yC ) is the centre of the hyperbole, then
+          yC = mq + m/(q2 + q + 1) < mq + 1;
+        • the line y = yC is a horizontal asymptote;
+          so we are interested only to the "right side" of C , since y = k ≥ mq + 1 > yC ;
+        • the vertical line x = n = m + q meets C in the points P01 (m + q, k01 ) and P02 (m +
+          q, k02 ), where k01 = m(q + 1) and k02 = (m + q)(q2 + 1)/(q + 1);
+        • k01 < k02 if and only if m < (q2 + 1)/2;
+          in this case P01 is under P02 ;
+        • k01 > k02 if and only if m > (q2 + 1)/2;
+          in this case P02 is under P01 ;
+        • k01 = k02 if and only if m = (q2 + 1)/2;
+          in this case the line x = n = m + q is tangent to C , so there are no points having
+          x = n < m + q;
+As an immediate consequence of the previous Remark we have new bounds for k as we can
+see in the following
+Lemma 5.2. Let P(n, k) be a point of C .
+       (1) If m < (q2 + 1)/2, then
+              • n < m + q implies k > m(q + 1);
+              • n > m + q implies k > k02 or
+                 mq + 1 < k < m(q + 1) (let us note that in the last case by Corollary 4.6 it is
+                 also m ≥ q + 1).
+       (2) If m > (q2 + 1)/2, then
+              • n < m + q implies k > k02 ;
+              • n > m + q implies
+                 mq + 1 < k < k02 or k > m(q + 1);
+       (3) If q is odd and m = (q2 + 1)/2, then n − m ≥ q.
+
+6. An useful integer c
+   Let K be a k-set of type (m, n)2 in PG(3, q) with q = ph .
+Lemma 6.1. n − m divides k − m and k − n.
+Proof. By 6. of Result 2.1 there is an integer s with 0 ≤ s ≤ 2h such that n − m = ps . By
+5. of Result 2.1, we get ps un = (k − m)(ph + 1) − mp2h . Being ps and ph + 1 coprime, we
+have that n − m = ps divides k − m. Finally n − m divides (k − m) − (n − m) = k − n. 
+
+Theorem 6.2. There is an integer s with s ≤ 2h such that for each d ≤ s we have that
+                                               m ≡ n ≡ k (mod pd )                                                (9)
+Corollary 6.3. If s ≥ h, i.e. n − m ≥ q, then
+                                                m ≡ n ≡ k (mod q)                                                (10)
+                 Atti Accad. Pelorit. Pericol. Cl. Sci. Fis. Mat. Nat., Vol. 96, No. S2, A7 (2018) [12 pages]
+O N THE PARAMETERS OF TWO - INTERSECTION SETS IN PG(3, q)                                                     A7-9
+
+
+
+
+Lemma 6.4. If m ≡ j (mod q) with 0 ≤ j < q, then there is an integer c such that
+                                       k = m + (m − j)q + c(n − m)                                            (11)
+Proof. Being m ≡ j (mod q), we have that q2 divides (m − j)q. Hence n − m divides
+(m − j)q, since n − m divides q2 . By Lemma 6.1 n − m divides k − m. Now if we consider
+the following integer
+                                        k − m (m − j)q
+                                   c :=      −                                     (12)
+                                        n−m     n−m
+then we have the statement.                                                          
+Remark 6.5. If there is a j-line r, then c = wn ( j), see equation (4), i.e. c is the number
+of the n-planes passing through a j-line. But let us explicitly note that the existence of the
+integer c does not depend from the existence of a j-line.
+
+7. The case n − m ≤ q
+  In this Section K will ever be a non-trivial k-set of type (m, n)2 in PG(3, q) (i.e. 1 ≤
+m < n ≤ q2 + q) with ps = n − m ≤ q = ph . So 1 ≤ s ≤ h. Let j be the integer such that
+m ≡ j (mod q) and 0 ≤ j < q . Finally let c be the integer as in (12).
+Remark 7.1. We have
+           k−m
+   (1) c ≡ n−m (mod qph−s );
+   (2) m∗ ≡ n−m
+             k−m
+                 (mod q);
+         ∗
+   (3) m ≡ c (mod q).
+                                         k−m
+Proof. By equation (12) we have c = n−m      − (m − j)ph−s . Hence we have (1), since
+m − j ≡ 0 (mod q). Now by 6. and 7. of Result 2.1 we get m∗ = n−m
+                                                                k−m     k−m
+                                                                    + [ n−m − mph−s ]q.
+So we have (2). Finally, by (1) and (2) we immediately get (3).                     
+Lemma 7.2. If ps = n − m ≤ q and there is an integer b ≤ s such that j ≡ 0, 1 (mod pb ),
+then c ≡ 0, 1 (mod p2(h−s)+b ).
+Proof. Equation (1) can be rewritten in the following way
+                   (k − m)(k − n)(q + 1) = q2 [k(m − 1) + n(k − m) − mnq]                                     (13)
+Now let us note that by hypothesis pb ≤ ps = n − m ≤ ph = q.
+   Being m ≡ j (mod q) and ps ≤ ph = q, then by Theorem 6.2 we have that m ≡ n ≡ k ≡
+j (mod ps ) and k(m − 1) ≡ j( j − 1) (mod ps ). So k(m − 1) ≡ 0 (mod pb ), since pb ≤ ps .
+Furthermore pb divides both q and k − m (since ps = n − m divides k − m). Finally pb q2
+divides the right side of equation (13). So p2h+b divides (k − m)(k − n).
+   Now let α be the integer such that m = αq + j with 0 ≤ j < q. By Lemma 6.4 we get
+k = αq(q + 1) + cps + j. Being n = m + ps = αq + ps + j we get
+                   (k − m)(k − n) = α 2 p4h + α(2c − 1)p2h+s + c(c − 1)p2s                                    (14)
+where p4h > p2h+s > p2s , since s ≤ h.
+   So p2h+b divides c(c − 1)p2s and we have the statement.                                                      
+Corollary 7.3. If ps = n − m ≤ q, then c ≡ 0, 1 (mod p2(h−s) ).
+               Atti Accad. Pelorit. Pericol. Cl. Sci. Fis. Mat. Nat., Vol. 96, No. S2, A7 (2018) [12 pages]
+A7-10                                                                                 S. I NNAMORATI AND F. Z UANNI
+
+
+
+
+Corollary 7.4. If ps = n − m ≤ q and j ≡ 0, 1 (mod ps ), then c ≡ 0, 1 (mod p2h−s ). So q2
+divides c(c − 1)(n − m).
+Theorem 7.5. Let K be a k-set of type (m, n)2 of PG(3, q) with
+     • 1 ≤ m ≤ (q2 + 1)/2;
+     • a := n − m ≤ q;
+     • m ≡ j (mod q) with 0 ≤ j < q;
+     • j ≡ 0, 1 (mod a).
+Then n − m = q.
+Proof. By 3. of Lemma 5.2 if q is odd and m = (q2 + 1)/2, then n − m ≥ q. So n − m = q.
+Now let us consider the case m < (q2 + 1)/2. We have to prove that n − m = q. On the
+contrary let us suppose that a = n − m < q and let b ≥ p the integer such that q = ab. By
+the last assumption in Theorem 7.5 there are two non-negative integers v and u ∈ {0, 1}
+such that j = u + av. If b ≤ v, then q ≤ u + q = u + ab ≤ u + av = j < q a contradiction.
+So v ≤ b − 1 and hence j = u + av ≤ u + ab − a = u + q − a ≤ 1 + q − a. Finally we get
+a + j − 1 ≤ q. Now, by Lemma 6.4, there is an integer c such that k = m + (m − j)q + ca.
+Being m ≤ q2 − 1, by 4. of Result 2.1 we have that
+                                 2 −m                 2 −m
+m + (m − j)q + ca = k ≤ nq − qq+1     = (m + a)q − qq+1
+from which we obtain ac ≤ (a + j − 1)q − m−1                2  m−1
+                                             q+1 . So ac ≤ q − q+1 .
+                        2
+   Now, being m < (q + 1)/2 and n = m + a < m + q, by 1. of Lemma 5.2 it is m +
+(m − j)q + ca = k > m(q + 1) . So ca > jq ≥ 0 and hence c > 0. Furthermore let us note
+that if c = 1, then j = 0 necessarily, since a < q. In such a case m = dq with d > 0 and
+k = dq(q + 1) + a. By equation (1) with m = dq, n = dq + a and k = dq(q + 1) + a we
+get a = 1 + d[(b − 1)q + b + 1]. So a ≥ 1 + (b − 1)q + b + 1 ≥ (p − 1)q + p + 2 > q, a
+contradiction. Thus c > 1. Now, by Corollary 7.4, we have that q2 divides ac(c − 1) > 0.
+Being c and c − 1 coprime, q2 divides ac or a(c − 1). In each case we get q2 ≤ ac. So we
+have that q2 ≤ ac ≤ q2 − m−1                                2
+                           q+1 and hence m = 1 and ac = q necessarily. Now by equation
+(1) with m = 1 and k = m + (m − j)q + ca = 1 + q2 we get n = q + 1 and hence n − m = q,
+a contradiction. So n − m = q.                                                          
+Corollary 7.6. Let K be a k-set of type (m, n)2 of PG(3, q) such that
+     • 1 ≤ m ≤ (q2 + 1)/2;
+     • n − m ≤ q;
+     • m ≡ 0, 1 (mod q).
+Then n − m = q.
+
+8. On sets of type (q, n)2 and sets of type (q + 1, n)2
+   Durante et al. (2016a,b) studied the cases m = q and m = q + 1. They also conjectured
+that in such cases it is n = m + q (if K is not a plane). Here we prove their conjectures.
+Remark 8.1. If m ≤ q + 1, then K has at least one tangent line.
+Proof. Let α be an m-plane and let P a point of K ∩ α. If we consider the q + 1 lines passing
+through P on the plane α, we have that at least q + 1 − (m − 1) = q − m + 2 ≥ 1 of them are
+tangent to K.                                                                              
+              Atti Accad. Pelorit. Pericol. Cl. Sci. Fis. Mat. Nat., Vol. 96, No. S2, A7 (2018) [12 pages]
+O N THE PARAMETERS OF TWO - INTERSECTION SETS IN PG(3, q)                                                      A7-11
+
+
+
+
+Durante et al. (2016b) proved, among other things, the following
+Result 8.2. If m = q + 1 and K is not a plane, then K has at least one external line.
+By Remark 8.1, Result 8.2, Remark 4.5, and Corollary 4.9 we have the following
+Theorem 8.3. If m ≤ q + 1 and K is not a plane, then n − m divides q.
+By Theorem 8.3 and Corollary 7.6 we immediately have the following results
+Corollary 8.4. If K is a k-set of type (q, n)2 , then n = 2q.
+Corollary 8.5. If K is a k-set of type (q + 1, n)2 and K is not a plane, then n = 2q + 1.
+So the two conjectures of Durante, Napolitano and Olanda are true.
+
+9. Few words on the case n − m > q
+   Let K be a non-trivial k-set of type (m, n)2 in PG(3, q) with n − m > q. So by Corollary
+4.18 h ≥ 2 and by Corollary 4.16 there is an integer r with 1 ≤ r < h such that n − m = qpr .
+If we put s := h − r, then 1 ≤ s < h. By Remark 3.4 there is a non-trivial k∗ -set K ∗ of type
+(m∗ , n∗ )2 in the dual space PG(3, q)∗ with n∗ − m∗ = q2 /(n − m) = q/pr = ps < q. Now by
+Remark 7.1 we have that m = (m∗ )∗ ≡ c∗ (mod ph ). Being 2(h − s) = 2r, by Corollary 7.3
+we have that c∗ ≡ 0, 1 (mod p2r ). If we put e := min{2r, h}, then pe < qpr = n − m, since
+r < h. So by (6.2) we have the following
+Theorem 9.1. Let K be a non-trivial k-set of type (m, n)2 in PG(3, q) with n − m = qpr > q.
+If e := min{2r, h} ≥ 2, then m ≡ n ≡ k ≡ 0, 1 (mod pe ).
+Remark 9.2. Let us explicitly note that (differently from the case n − m > q) if ps = n − m <
+q with s ≥ 1, then there are admissible triple (k, n, m) such that k ≡ n ≡ m ≡ j (mod ps ) and
+p does not divide j( j − 1). We recall that the triple (kc , nc , mc ) has nc − mc = n − m < q.
+Furthermore, being mc = q2 + q + 1 − n, if we denote by jc the integer such that 0 ≤ jc ≤ q
+and mc ≡ jc (mod p), then jc ≡ 1 − j (mod p).
+Example 9.3. Let us consider a non-standard admissible triple as in Example 3.13 with
+h = 1. It is easy to see that m ≡ p+1               p+1   c
+                                   2 (mod p). So j = 2 = j .
+Example 9.4. If q = 343, then (m, n, k) = (62, 111, 21720) is a non-standard admissible
+triple. We have j = 6 and jc = 2.
+
+References
+Biliotti, M. and Francot, E. (1999). “Parameters for Sets of Type (m, n) in Projective Planes of Prime
+   Power Order”. Journal of Combinatorial Theory, Series A 86(2), 395–400. DOI: 10.1006/jcta.1998.
+   2935.
+Blokhuis, A. and Lavrauw, M. (2000). “Scattered spaces with respect to a spread in PG(n, q)”.
+   Geometriae Dedicata 81(1-3), 231–243. DOI: 10.1023/A:1005283806897.
+Blokhuis, A. and Lavrauw, M. (2002). “On Two-intersection Sets with Respect to Hyperplanes in
+   Projective Spaces”. Journal of Combinatorial Theory, Series A 99(9), 377–382. DOI: 10.1006/jcta.
+   2002.3289.
+Calderbank, R. and Kantor, W. M. (1986). “The geometry of two-weight codes”. Bulletin of the
+   London Mathematical Society 18(2), 97–122. DOI: 10.1112/blms/18.2.97.
+                Atti Accad. Pelorit. Pericol. Cl. Sci. Fis. Mat. Nat., Vol. 96, No. S2, A7 (2018) [12 pages]
+A7-12                                                                                      S. I NNAMORATI AND F. Z UANNI
+
+
+
+
+Cossidente, A. and Van Maldeghem, H. (2007). “The simple exceptional group G2 (q), q even, and
+   two-character sets”. Journal of Combinatorial Theory, Series A 114(5), 964–969. DOI: 10.1016/j.
+   jcta.2006.09.006.
+De Finis, M. (1986). “On k-sets of type (m, n) in PG(3, q) with respect to planes”. Ars Combinatoria
+   21, 119–136.
+De Resmini, M. J. (1987). “A 35-Set of type (2, 5) in PG(2, 9)”. Journal of Combinatorial Theory,
+   Series A 45(1), 303–305. DOI: 10.1016/0097-3165(87)90021-5.
+De Resmini, M. J. (1988). “On admissible sets with two intersection numbers in a projective plane”.
+   Annals of Discrete Mathematics 37, 137–146. DOI: 10.1016/S0167-5060(08)70232-2.
+Durante, N., Napolitano, V., and Olanda, D. (2016a). “Sets of type (q, n) in PG(3, q)”. Ricerche di
+   Matematica 65(1), 65–70. DOI: 10.1007/s11587-015-0252-x.
+Durante, N., Napolitano, V., and Olanda, D. (2016b). “Sets of type (q + 1, n) in PG(3, q)”. Journal of
+   Geometry 107(1), 9–18. DOI: 10.1007/s00022-015-0271-5.
+Hamilton, N. and Penttila, T. (2001). “Sets of type (a, b) from subgroups of ΓL(1, pr )”. Journal of
+   Algebraic Combinatorics 13(1), 67–76. DOI: 10.1023/A:1008775818040.
+Hirschfeld, J. W. P. (1985). Finite Projective Spaces of Three Dimensions. Oxford Mathematical
+   Monographs. Oxford University Press.
+Innamorati, S. and Zuanni, F. (2015). “In AG(3, q) any q2 -set of class [1, m, n]2 is a cap”. Discrete
+   Mathematics 338(1), 863–865. DOI: 10.1016/j.disc.2015.01.011.
+Innamorati, S. and Zuanni, F. (2017). “In AG(3, q) any q2 -set of class [0, m, n]2 containing a line is a
+   cylinder”. Journal of Geometry 108(2), 457–462. DOI: 10.1007/s00022-016-0351-1.
+Jungnickel, D. (2011). “Characterizing geometric designs, II”. Journal of Combinatorial Theory,
+   Series A 118(2), 623–633. DOI: 10.1016/j.jcta.2010.05.004.
+Kiermaier, M. (2013). MR2999552. Mathematical Reviews.
+Penttila, T. and Royle, G. F. (1995). “Sets of type (m, n) in the affine and projective planes of order
+   nine”. Designs, Codes and Cryptography 6(3), 229–245. DOI: 10.1007/BF01388477.
+Tallini Scafati, M. (1976). “Sui k-insiemi di uno spazio di Galois Sr,q a due soli caratteri nella
+   dimensione d”. Atti della Accademia Nazionale dei Lincei. Classe di Scienze Fisiche, Matematiche
+   e Naturali. Rendiconti, Serie 8 60(6), 782–788.
+Tallini, G. (1987). “Some new results on sets of type (m, n) in projective planes”. Journal of Geometry
+   29(2), 191–199. DOI: 10.1007/BF01225209.
+Thas, J. A. (1973). “A combinatorial problem”. Geometriae Dedicata 1(2), 236–240. DOI: 10.1007/
+   BF00147522.
+ a   Università degli Studi dell’Aquila
+     Dipartimento di Ingegneria industriale e dell’informazione e di economia
+     Via Giovanni Gronchi 18, I-67100 L’Aquila, Italy
+
+ ∗   To whom correspondence should be addressed | email: stefano.innamorati@univaq.it
+
+
+
+
+     Paper contributed to the conference entitled “Hypergraphs, Graphs and Designs - HyGraDe 2017“, which was held at
+     San’Alessio Siculo, Messina, Italy (20–24 June 2017) under the patronage of the Accademia Peloritana dei Pericolanti
+            Manuscript received 20 November 2017; accepted 09 April 2018; published online 20 November 2018
+
+
+                       © 2018 by the author(s); licensee Accademia Peloritana dei Pericolanti (Messina, Italy). This article is an
+                       open access article distributed under the terms and conditions of the Creative Commons Attribution 4.0
+                       International License (https://creativecommons.org/licenses/by/4.0/).
+
+                   Atti Accad. Pelorit. Pericol. Cl. Sci. Fis. Mat. Nat., Vol. 96, No. S2, A7 (2018) [12 pages]
+

@@ -1,0 +1,383 @@
+{
+ "board": {
+  "points": 400,
+  "lines": 400,
+  "line_sizes": [
+   8
+  ],
+  "lines_per_point": [
+   8
+  ],
+  "neighbors": [
+   56
+  ],
+  "lambda_set": [
+   6
+  ],
+  "mu_set": [
+   8
+  ],
+  "perp_sizes": [
+   57
+  ],
+  "perp_equals_pencil_union": true,
+  "srg": "srg(400,56,6,8)"
+ },
+ "near_miss_regenerated": true,
+ "near_miss_provenance": "re-verified explicit certificates from the prior run (research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/bestz_m3_p1_*.bin), remapped by coordinates onto this independently built board; not re-searched",
+ "certificates_scanned": 208,
+ "type_A": {
+  "file": "bestz_m3_p1_0.bin",
+  "seed": 1,
+  "size": 151,
+  "F": 32,
+  "line_hist": {
+   "3": 392,
+   "4": 8
+  },
+  "bad_lines": 8,
+  "bad_line_sizes": [
+   4
+  ],
+  "common_points": [
+   220
+  ],
+  "perp_size": 57,
+  "in_perp_p": 32,
+  "p_in_S": 0
+ },
+ "type_B": {
+  "file": "bestz_m3_p1_0.bin",
+  "seed": 0,
+  "size": 149,
+  "F": 32,
+  "line_hist": {
+   "2": 8,
+   "3": 392
+  },
+  "bad_lines": 8,
+  "bad_line_sizes": [
+   2
+  ],
+  "common_points": [
+   327
+  ],
+  "perp_size": 57,
+  "in_perp_p": 9,
+  "p_in_S": 1
+ },
+ "local_search": {
+  "type_A": {
+   "p": 220,
+   "k1": {
+    "flip_sets_checked": 57,
+    "min_delta_F": 24,
+    "argmin": [
+     [
+      11
+     ],
+     [
+      -1
+     ],
+     14
+    ],
+    "min_bad_lines": 8,
+    "argmin_bad": [
+     [
+      220
+     ],
+     [
+      1
+     ],
+     96
+    ],
+    "n_delta_negative": 0,
+    "n_delta_zero": 0,
+    "all_delta_ge_24": true
+   },
+   "k2": {
+    "flip_sets_checked": 1596,
+    "min_delta_F": 48,
+    "argmin": [
+     [
+      11,
+      19
+     ],
+     [
+      -1,
+      -1
+     ],
+     20
+    ],
+    "min_bad_lines": 15,
+    "argmin_bad": [
+     [
+      2,
+      220
+     ],
+     [
+      1,
+      1
+     ],
+     144
+    ],
+    "n_delta_negative": 0,
+    "n_delta_zero": 0,
+    "all_delta_ge_24": true
+   },
+   "k3": {
+    "flip_sets_checked": 29260,
+    "min_delta_F": 72,
+    "argmin": [
+     [
+      11,
+      19,
+      27
+     ],
+     [
+      -1,
+      -1,
+      -1
+     ],
+     26
+    ],
+    "min_bad_lines": 21,
+    "argmin_bad": [
+     [
+      11,
+      220,
+      272
+     ],
+     [
+      -1,
+      1,
+      -1
+     ],
+     136
+    ],
+    "n_delta_negative": 0,
+    "n_delta_zero": 0,
+    "all_delta_ge_24": true
+   }
+  },
+  "type_B": {
+   "p": 327,
+   "k1": {
+    "flip_sets_checked": 57,
+    "min_delta_F": 24,
+    "argmin": [
+     [
+      7
+     ],
+     [
+      1
+     ],
+     14
+    ],
+    "min_bad_lines": 8,
+    "argmin_bad": [
+     [
+      327
+     ],
+     [
+      -1
+     ],
+     96
+    ],
+    "n_delta_negative": 0,
+    "n_delta_zero": 0,
+    "all_delta_ge_24": true
+   },
+   "k2": {
+    "flip_sets_checked": 1596,
+    "min_delta_F": 48,
+    "argmin": [
+     [
+      7,
+      10
+     ],
+     [
+      1,
+      1
+     ],
+     20
+    ],
+    "min_bad_lines": 15,
+    "argmin_bad": [
+     [
+      7,
+      327
+     ],
+     [
+      1,
+      -1
+     ],
+     112
+    ],
+    "n_delta_negative": 0,
+    "n_delta_zero": 0,
+    "all_delta_ge_24": true
+   },
+   "k3": {
+    "flip_sets_checked": 29260,
+    "min_delta_F": 72,
+    "argmin": [
+     [
+      7,
+      10,
+      16
+     ],
+     [
+      1,
+      1,
+      1
+     ],
+     26
+    ],
+    "min_bad_lines": 21,
+    "argmin_bad": [
+     [
+      7,
+      302,
+      327
+     ],
+     [
+      1,
+      1,
+      -1
+     ],
+     136
+    ],
+    "n_delta_negative": 0,
+    "n_delta_zero": 0,
+    "all_delta_ge_24": true
+   }
+  }
+ },
+ "local_theorem": {
+  "type_A": {
+   "every_point_of_pencil_on_exactly_one_bad_line": true,
+   "every_point_has_seven_correct_lines": true,
+   "delta_formula": "Delta F = 24*r + 28*a (r removals, a additions, points != p); flipping p: +96",
+   "min_nontrivial_delta": 24
+  },
+  "type_B": {
+   "every_point_of_pencil_on_exactly_one_bad_line": true,
+   "every_point_has_seven_correct_lines": true,
+   "delta_formula": "Delta F = 24*r + 28*a (r removals, a additions, points != p); flipping p: +96",
+   "min_nontrivial_delta": 24
+  }
+ },
+ "plane_constraints": {
+  "type_A": {
+   "p": 220,
+   "plane_histogram_all_400": {
+    "17": 119,
+    "18": 32,
+    "24": 224,
+    "25": 24,
+    "32": 1
+   },
+   "planes_through_p_count": 57,
+   "planes_through_p_values": [
+    18,
+    25,
+    32
+   ],
+   "planes_through_p_histogram": {
+    "18": 32,
+    "25": 24,
+    "32": 1
+   },
+   "tangent_plane_at_p": 32,
+   "off_pencil_343_planes_all_in_17_24": true,
+   "off_pencil_identity": "|S cap Pi_x| = 24 - 7*[x in S] for x not on a bad line",
+   "pencil_identity": "25 - 7*[x in S]",
+   "pencil_identity_verified": true,
+   "pencil_has_no_required_value": true,
+   "size": 151,
+   "inside_p_perp": 32,
+   "outside_p_perp": 119,
+   "forced_inside_for_3ovoid": 31,
+   "required_tangent_plane_values": [
+    17,
+    24
+   ],
+   "forced_outside_for_3ovoid": [
+    133,
+    126
+   ],
+   "contradiction": true,
+   "min_distance_to_a_3ovoid": 15
+  },
+  "type_B": {
+   "p": 327,
+   "plane_histogram_all_400": {
+    "9": 1,
+    "16": 8,
+    "17": 140,
+    "23": 48,
+    "24": 203
+   },
+   "planes_through_p_count": 57,
+   "planes_through_p_values": [
+    9,
+    16,
+    23
+   ],
+   "planes_through_p_histogram": {
+    "9": 1,
+    "16": 8,
+    "23": 48
+   },
+   "tangent_plane_at_p": 9,
+   "off_pencil_343_planes_all_in_17_24": true,
+   "off_pencil_identity": "|S cap Pi_x| = 24 - 7*[x in S] for x not on a bad line",
+   "pencil_identity": "23 - 7*[x in S]",
+   "pencil_identity_verified": true,
+   "pencil_has_no_required_value": true,
+   "size": 149,
+   "inside_p_perp": 9,
+   "outside_p_perp": 140,
+   "forced_inside_for_3ovoid": 10,
+   "required_tangent_plane_values": [
+    17,
+    24
+   ],
+   "forced_outside_for_3ovoid": [
+    133,
+    126
+   ],
+   "contradiction": true,
+   "min_distance_to_a_3ovoid": 15
+  },
+  "m2_sanity_check": {
+   "verified": true,
+   "size": 100,
+   "line_hist": {
+    "2": 400
+   },
+   "plane_hist": {
+    "9": 100,
+    "16": 300
+   },
+   "identity": "m-ovoid: |S cap q^perp| = m*8 - 7*[q in S] (=> 9/16 for m=2, 17/24 for m=3)"
+  }
+ },
+ "conclusion": {
+  "local_repair_possible": false,
+  "local_repair_reason": "every point of p^perp\\{p} lies on exactly one bad line and on seven correct lines, and those seven meet p^perp only in that point. Hence flips supported in p^perp change F by 24*r+28*a >= 0; the exhaustive 1/2/3-flip search finds no improvement (no F=0, no fewer bad lines).",
+  "arbitrary_depth_local_repair_possible": false,
+  "arbitrary_depth_reason": "F=0 forces |S|=150 (8|S| = 3*400). A 3-ovoid has |S cap q^perp| = 24 - 7*[q in S] in {17,24}. For type A, |S| - |S cap p^perp| = 151-32 = 119, but 150-17=133 and 150-24=126; for type B, 149-9 = 140. Since flips inside p^perp change |S| and |S cap p^perp| by the same amount, no configuration agreeing with S off p^perp can be a 3-ovoid.",
+  "plane_constraints_exclude_local_extension": true,
+  "plane_constraints_exclude_global_3ovoid": false,
+  "plane_constraints_reason": "the near-miss tangent plane has 32 (type A) / 9 (type B) points, while every 3-ovoid plane has 17 or 24, and the 150/250 split 150*17+250*24 = 8550 = 150*57 is exactly what the line counts force, so the global plane system is consistent; no contradiction is obtained for a 3-ovoid that differs from S outside p^perp.",
+  "verdict": "near-misses are strict local minima of arbitrarily large depth inside the tangent plane, but not local obstructions to a global 3-ovoid; existence of a 3-ovoid of W(3,7) remains open",
+  "k1474_comparison": "K1474 reports min 2-flip increase +52. The exhaustive pairwise 2-flip minimum computed here is +48 (two removals from two distinct bad lines: 2*(-4) + 14*4 = 48); +52 is what one gets by two greedy sequential +24/+28 flips. Either way no 2-flip lowers F.",
+  "bad_lines_lower_bound": "no modification supported in p^perp reduces the number of bad lines below 8: adding/removing p leaves exactly the same 8 bad lines (values 5/1 instead of 4/2), and every other flip creates 7 new bad lines while fixing at most one.",
+  "min_distance_to_3ovoid": {
+   "type_A": 15,
+   "type_B": 15
+  }
+ }
+}

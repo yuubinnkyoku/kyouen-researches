@@ -1,0 +1,498 @@
+{
+ "experiment": "w35-movoid-class-20261201/independent_pgl",
+ "board": {
+  "points": 156,
+  "lines": 156,
+  "planes": 156,
+  "field": "F_5",
+  "form": "B(x,y)=x0*y1-x1*y0+x2*y3-x3*y2 (mod 5)",
+  "labelling": "canonical lexicographic (first nonzero coord scaled to 1, reps sorted)",
+  "all_lines_size_6": true,
+  "all_planes_size_31": true,
+  "all_points_on_6_lines": true,
+  "collinear_pairs": 2340,
+  "isotropic_pairs": 2340,
+  "each_pair_on_exactly_one_line": true,
+  "alternating": true,
+  "skew_symmetric": true,
+  "bilinear_spotcheck": false,
+  "generalized_quadrangle": "GQ(5,5): 156 points, 156 lines, 6/line, 6/point, no triangles",
+  "verified": false
+ },
+ "examples": [
+  {
+   "name": "stored",
+   "psp_orbit_id": 0,
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "is_2ovoid": true,
+   "spans_V": true
+  },
+  {
+   "name": "new1",
+   "psp_orbit_id": 0,
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "is_2ovoid": true,
+   "spans_V": true
+  },
+  {
+   "name": "new2",
+   "psp_orbit_id": 1,
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "is_2ovoid": true,
+   "spans_V": true
+  },
+  {
+   "name": "new3",
+   "psp_orbit_id": 2,
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "is_2ovoid": true,
+   "spans_V": true
+  },
+  {
+   "name": "new4",
+   "psp_orbit_id": 2,
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "is_2ovoid": true,
+   "spans_V": true
+  },
+  {
+   "name": "new5",
+   "psp_orbit_id": 2,
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "is_2ovoid": true,
+   "spans_V": true
+  }
+ ],
+ "pgl_invariants": {
+  "stored": {
+   "plane_intersection_hist": {
+    "7": 52,
+    "12": 104
+   },
+   "plane_intersections_only_two_values": true,
+   "point_types_distinct": 1,
+   "induced_collinearity_graph": {
+    "vertices": 52,
+    "edges": 156,
+    "degrees": {
+     "6": 52
+    },
+    "triangles": 0
+   },
+   "line_histogram": {
+    "2": 156
+   }
+  },
+  "new1": {
+   "plane_intersection_hist": {
+    "7": 52,
+    "12": 104
+   },
+   "plane_intersections_only_two_values": true,
+   "point_types_distinct": 1,
+   "induced_collinearity_graph": {
+    "vertices": 52,
+    "edges": 156,
+    "degrees": {
+     "6": 52
+    },
+    "triangles": 0
+   },
+   "line_histogram": {
+    "2": 156
+   }
+  },
+  "new2": {
+   "plane_intersection_hist": {
+    "7": 52,
+    "12": 104
+   },
+   "plane_intersections_only_two_values": true,
+   "point_types_distinct": 1,
+   "induced_collinearity_graph": {
+    "vertices": 52,
+    "edges": 156,
+    "degrees": {
+     "6": 52
+    },
+    "triangles": 0
+   },
+   "line_histogram": {
+    "2": 156
+   }
+  },
+  "new3": {
+   "plane_intersection_hist": {
+    "7": 52,
+    "12": 104
+   },
+   "plane_intersections_only_two_values": true,
+   "point_types_distinct": 1,
+   "induced_collinearity_graph": {
+    "vertices": 52,
+    "edges": 156,
+    "degrees": {
+     "6": 52
+    },
+    "triangles": 0
+   },
+   "line_histogram": {
+    "2": 156
+   }
+  },
+  "new4": {
+   "plane_intersection_hist": {
+    "7": 52,
+    "12": 104
+   },
+   "plane_intersections_only_two_values": true,
+   "point_types_distinct": 1,
+   "induced_collinearity_graph": {
+    "vertices": 52,
+    "edges": 156,
+    "degrees": {
+     "6": 52
+    },
+    "triangles": 0
+   },
+   "line_histogram": {
+    "2": 156
+   }
+  },
+  "new5": {
+   "plane_intersection_hist": {
+    "7": 52,
+    "12": 104
+   },
+   "plane_intersections_only_two_values": true,
+   "point_types_distinct": 1,
+   "induced_collinearity_graph": {
+    "vertices": 52,
+    "edges": 156,
+    "degrees": {
+     "6": 52
+    },
+    "triangles": 0
+   },
+   "line_histogram": {
+    "2": 156
+   }
+  }
+ },
+ "pgl_stabiliser_orders": {
+  "stored": 1,
+  "new1": 1,
+  "new2": 1,
+  "new3": 1,
+  "new4": 1,
+  "new5": 1
+ },
+ "pairs": {
+  "stored|new1": {
+   "equivalent": false,
+   "maps_found": 0,
+   "psp_orbits": [
+    0,
+    0
+   ],
+   "search": {
+    "lvl1": 52,
+    "lvl2": 312,
+    "lvl3": 1560,
+    "lvl4": 270
+   },
+   "within_same_psp_orbit": true
+  },
+  "stored|new2": {
+   "equivalent": false,
+   "maps_found": 0,
+   "psp_orbits": [
+    0,
+    1
+   ],
+   "search": {
+    "lvl1": 52,
+    "lvl2": 312,
+    "lvl3": 1560,
+    "lvl4": 270
+   },
+   "within_same_psp_orbit": false
+  },
+  "stored|new3": {
+   "equivalent": false,
+   "maps_found": 0,
+   "psp_orbits": [
+    0,
+    2
+   ],
+   "search": {
+    "lvl1": 52,
+    "lvl2": 312,
+    "lvl3": 1560,
+    "lvl4": 315
+   },
+   "within_same_psp_orbit": false
+  },
+  "stored|new4": {
+   "equivalent": false,
+   "maps_found": 0,
+   "psp_orbits": [
+    0,
+    2
+   ],
+   "search": {
+    "lvl1": 52,
+    "lvl2": 312,
+    "lvl3": 1560,
+    "lvl4": 405
+   },
+   "within_same_psp_orbit": false
+  },
+  "stored|new5": {
+   "equivalent": false,
+   "maps_found": 0,
+   "psp_orbits": [
+    0,
+    2
+   ],
+   "search": {
+    "lvl1": 52,
+    "lvl2": 312,
+    "lvl3": 1560,
+    "lvl4": 360
+   },
+   "within_same_psp_orbit": false
+  },
+  "new1|new2": {
+   "equivalent": false,
+   "maps_found": 0,
+   "psp_orbits": [
+    0,
+    1
+   ],
+   "search": {
+    "lvl1": 52,
+    "lvl2": 312,
+    "lvl3": 1560,
+    "lvl4": 90
+   },
+   "within_same_psp_orbit": false
+  },
+  "new1|new3": {
+   "equivalent": false,
+   "maps_found": 0,
+   "psp_orbits": [
+    0,
+    2
+   ],
+   "search": {
+    "lvl1": 52,
+    "lvl2": 312,
+    "lvl3": 1560,
+    "lvl4": 135
+   },
+   "within_same_psp_orbit": false
+  },
+  "new1|new4": {
+   "equivalent": false,
+   "maps_found": 0,
+   "psp_orbits": [
+    0,
+    2
+   ],
+   "search": {
+    "lvl1": 52,
+    "lvl2": 312,
+    "lvl3": 1560,
+    "lvl4": 180
+   },
+   "within_same_psp_orbit": false
+  },
+  "new1|new5": {
+   "equivalent": false,
+   "maps_found": 0,
+   "psp_orbits": [
+    0,
+    2
+   ],
+   "search": {
+    "lvl1": 52,
+    "lvl2": 312,
+    "lvl3": 1560,
+    "lvl4": 180
+   },
+   "within_same_psp_orbit": false
+  },
+  "new2|new3": {
+   "equivalent": false,
+   "maps_found": 0,
+   "psp_orbits": [
+    1,
+    2
+   ],
+   "search": {
+    "lvl1": 52,
+    "lvl2": 312,
+    "lvl3": 1560,
+    "lvl4": 180
+   },
+   "within_same_psp_orbit": false
+  },
+  "new2|new4": {
+   "equivalent": false,
+   "maps_found": 0,
+   "psp_orbits": [
+    1,
+    2
+   ],
+   "search": {
+    "lvl1": 52,
+    "lvl2": 312,
+    "lvl3": 1560,
+    "lvl4": 225
+   },
+   "within_same_psp_orbit": false
+  },
+  "new2|new5": {
+   "equivalent": false,
+   "maps_found": 0,
+   "psp_orbits": [
+    1,
+    2
+   ],
+   "search": {
+    "lvl1": 52,
+    "lvl2": 312,
+    "lvl3": 1560,
+    "lvl4": 90
+   },
+   "within_same_psp_orbit": false
+  },
+  "new3|new4": {
+   "equivalent": false,
+   "maps_found": 0,
+   "psp_orbits": [
+    2,
+    2
+   ],
+   "search": {
+    "lvl1": 52,
+    "lvl2": 312,
+    "lvl3": 1560,
+    "lvl4": 45
+   },
+   "within_same_psp_orbit": true
+  },
+  "new3|new5": {
+   "equivalent": false,
+   "maps_found": 0,
+   "psp_orbits": [
+    2,
+    2
+   ],
+   "search": {
+    "lvl1": 52,
+    "lvl2": 312,
+    "lvl3": 1560,
+    "lvl4": 45
+   },
+   "within_same_psp_orbit": true
+  },
+  "new4|new5": {
+   "equivalent": false,
+   "maps_found": 0,
+   "psp_orbits": [
+    2,
+    2
+   ],
+   "search": {
+    "lvl1": 52,
+    "lvl2": 312,
+    "lvl3": 1560,
+    "lvl4": 180
+   },
+   "within_same_psp_orbit": true
+  }
+ },
+ "classes_found": {
+  "count": 6,
+  "classes": [
+   {
+    "members": [
+     "stored"
+    ],
+    "psp_orbits": [
+     0
+    ],
+    "pgl_stabiliser_order": 1
+   },
+   {
+    "members": [
+     "new1"
+    ],
+    "psp_orbits": [
+     0
+    ],
+    "pgl_stabiliser_order": 1
+   },
+   {
+    "members": [
+     "new2"
+    ],
+    "psp_orbits": [
+     1
+    ],
+    "pgl_stabiliser_order": 1
+   },
+   {
+    "members": [
+     "new3"
+    ],
+    "psp_orbits": [
+     2
+    ],
+    "pgl_stabiliser_order": 1
+   },
+   {
+    "members": [
+     "new4"
+    ],
+    "psp_orbits": [
+     2
+    ],
+    "pgl_stabiliser_order": 1
+   },
+   {
+    "members": [
+     "new5"
+    ],
+    "psp_orbits": [
+     2
+    ],
+    "pgl_stabiliser_order": 1
+   }
+  ],
+  "field_note": "classes are the PGL(4,5)-equivalence classes occupied by the examples"
+ },
+ "psp_orbits_fused": null,
+ "method": null,
+ "runtime_s": null
+}

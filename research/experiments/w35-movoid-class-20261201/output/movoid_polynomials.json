@@ -1,0 +1,52 @@
+{
+ "polynomials": {
+  "2": {
+   "complement_symmetric": true,
+   "counts": {
+    "0": 1,
+    "1": 6,
+    "2": 6,
+    "3": 1
+   },
+   "sizes_ok": true,
+   "total": 14
+  },
+  "3": {
+   "complement_symmetric": true,
+   "counts": {
+    "0": 1,
+    "2": 432,
+    "4": 1
+   },
+   "sizes_ok": true,
+   "total": 434
+  },
+  "4": {
+   "complement_symmetric": true,
+   "counts": {
+    "0": 1,
+    "1": 120,
+    "2": 28800,
+    "3": 28800,
+    "4": 120,
+    "5": 1
+   },
+   "sizes_ok": true,
+   "total": 57842
+  },
+  "5": {
+   "complement_symmetric": true,
+   "counts": {
+    "0": 1,
+    "2": 4950000,
+    "3": 605800000,
+    "4": 4950000,
+    "6": 1
+   },
+   "sizes_ok": true,
+   "total": 615700002
+  }
+ },
+ "ratio_total_over_8192": 73950.1953125,
+ "t3_closed_form_matches_definition": true
+}
