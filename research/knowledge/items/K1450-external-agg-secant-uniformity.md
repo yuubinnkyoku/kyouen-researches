@@ -1,6 +1,6 @@
 ---
 id: K1450
-title: "external チャート4点部分集合u-ヒストグラム集計の閉形式 [PROVEN・全称・secant一様性ルート]、補題U/U'（σ一様性）、secant/tangent R恒等式の独立全称証明、全external直線N3一定 [EXHAUSTIVE q≤16]、K1444残務完全閉鎖"
+title: "external チャート4点部分集合u-ヒストグラム集計の閉形式 [PROVEN・全称・secant一様性ルート]、補題U/U'（σ一様性）、secant/tangent R恒等式の独立全称証明、全external直線N3一定 [EXHAUSTIVE q≤64]、K1444残務完全閉鎖"
 kind: theorem
 status: proven
 topics: [geometry]
@@ -9,7 +9,7 @@ aliases:
 - "[PROVEN・全称・任意hyperoval+任意external直線] 定理X: R:=Σ_{4点部分集合S⊂H}#held(S) = (q+1)C((q+2)/2,2) = q(q+1)(q+2)/8。#held∈{0,1,3} (K1445定理D) より N5=q(q+1)(q+2)/8−3·N3(ℓ∞)、N6=q(q+1)(q+2)(q−4)/24+2·N3(ℓ∞)。N3(ℓ∞)=#{S:δ(S)=ℓ∞} のみがチャート依存。"
 - "[PROVEN・全称・正則hyperoval正規形チャート] 閉形式 (N3はK1442): h奇数 N3=(q+1)/3・N5=(q+1)(q−2)(q+4)/8・N6=q(q+1)(q+2)(q−4)/24+2(q+1)/3。h偶数 N3=0・N5=q(q+1)(q+2)/8・N6=q(q+1)(q+2)(q−4)/24。K1449出版の全列挙データ q=2,4,8,16,32,64,128 の7点すべてに厳密一致。"
 - "[PROVEN・全称] 補題U': ℓ∞∩H={A,B} の2点共有チャート (conic-secant X+Y=0 と tangent Z=0 を包括) で σ_C(D)=q/2 (D∈ℓ∞∖{A,B}、ちょうどq−1方向、{A,B}の2方向は到達不能)、R_C=(q−1)C(q/2,2)=q(q−1)(q−2)/8。K1449 secant/tangent 集計閉形式はすべて N5+3N3=q(q−1)(q−2)/8 を満たし、集計レベルの恒等式が場合分解と独立に全称証明された (内訳自体はK1449依存のまま)。external と一本化すると R=(q+1−k)C((q+2−k)/2,2) (k=|ℓ∞∩H|∈{0,2})。"
-- "[EXHAUSTIVE q≤16] 観察E: 全external直線 (X+Y+cZ族外を含む全q(q−1)/2本) でヒストグラム(N3,N5,N6)が一定 (q=4: 6/6・q=8: 28/28・q=16: 120/120本)。Tr(c)=1族は全体のごく一部なのでK1442のN3が族を超えて一定という新観察。全称主張しない (Stab(H)のexternal直線軌道構造が未確定)。"
+- "[EXHAUSTIVE q≤64] 観察E: 全external直線 (X+Y+cZ族外を含む全q(q−1)/2本) でヒストグラム(N3,N5,N6)が一定 (q=4: 6/6・q=8: 28/28・q=16: 120/120・q=32: 496/496・q=64: 2016/2016本。q≤16 は本項 kit、q≤64 は K1451 probe D6 で拡大)。Tr(c)=1族は全体のごく一部なのでK1442のN3が族を超えて一定という新観察。全称主張しない (Stab(H)のexternal直線軌道構造が未確定)。"
 - "[解明] K1449観察「h奇数 N5/((q+1)/3)=27·(1,15,231)」は N5/((q+1)/3)=3(q−2)(q+4)/8 の帰結 ((q−2)(q+4)/8=1,15,231 at q=8,32,128)。"
 relations:
 - type: refines
@@ -27,6 +27,9 @@ relations:
 - type: related
   target: K1443
   note: 補題L (λ-ラベル) による σ(D_λ) の別証明面で方向公式 D1–D4 の系を使用。
+- type: related
+  target: K1451
+  note: 観察E は K1451 (対角線 δ(S) の直線別ヒストグラム・δ-count=N3) により q≤64 に拡大。external の N3=(q+1)/3 [h奇] の内訳が par2 δ-全単射 (各1) + par3+N (各(q−2)/3) と確定し、N3 クラス一様性の統一説明へ接続。
 artifacts:
 - path: research/experiments/ag2q-external-agg-secant-uniformity-20261130/PROOF.md
   role: proof
@@ -65,7 +68,8 @@ scope: 補題U/U'・定理X は任意 hyperoval・全 q=2^h の全称主張。N3
 3. **補題U' [PROVEN・全称]**: 2 点共有チャート（secant/tangent）で
    **σ_C(D)=q/2**（q−1 方向）・**R_C=q(q−1)(q−2)/8**。
    K1449 secant/tangent 集計の R 恒等式の独立全称証明。
-4. **観察E [EXHAUSTIVE q≤16]**: 全 external 直線で N3 一定。
+4. **観察E [EXHAUSTIVE q≤64]**: 全 external 直線で N3 一定
+   （q≤16 は本項 kit、q≤64 は K1451 で拡大）。
 5. **K1449 観察「27·(1,15,231)」解明**: 3(q−2)(q+4)/8 因数分解。
 
 ## 背景
