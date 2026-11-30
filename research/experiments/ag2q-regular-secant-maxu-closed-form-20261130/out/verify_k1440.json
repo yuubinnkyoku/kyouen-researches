@@ -1,0 +1,185 @@
+{
+ "checks": [
+  {
+   "name": "V1[q4-regular-secant] max_u table == probe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V1[q4-regular-secant] max_u table == closed form",
+   "ok": true,
+   "detail": "1:5 2:4 3:2 4:2"
+  },
+  {
+   "name": "V2[q4-regular-secant] reduction u=q+2-|T+T| on all subsets",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V-hyperoval[q4-regular-secant]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V1[q8-regular-secant] max_u table == probe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V1[q8-regular-secant] max_u table == closed form",
+   "ok": true,
+   "detail": "1:9 2:8 3:6 4:6 5:2 6:2 7:2 8:2"
+  },
+  {
+   "name": "V2[q8-regular-secant] reduction u=q+2-|T+T| on all subsets",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V-hyperoval[q8-regular-secant]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V1[q16-regular-secant] max_u table == probe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V1[q16-regular-secant] max_u table == closed form",
+   "ok": true,
+   "detail": "1:17 2:16 3:14 4:14 5:10 6:10 7:10 8:10 9:2 10:2 11:2 12:2 13:2 14:2 15:2 16:2"
+  },
+  {
+   "name": "V2[q16-regular-secant] reduction u=q+2-|T+T| on all subsets",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V-hyperoval[q16-regular-secant]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V3[q4-regular-external] max_u table == probe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V3[q8-regular-external] max_u table == probe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V3[q16-regular-external] max_u table == probe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V3[q16-monomial8-secant] max_u table == probe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V3[q16-monomial8-external] max_u table == probe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V3[q16-lunellisce-secant] max_u table == probe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V3[q16-lunellisce-external] max_u table == probe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V4[h=2] min|T+T| == 2^ceil(log2 t) (exhaustive)",
+   "ok": true,
+   "detail": "1:1 2:2 3:4 4:4"
+  },
+  {
+   "name": "V4[h=3] min|T+T| == 2^ceil(log2 t) (exhaustive)",
+   "ok": true,
+   "detail": "1:1 2:2 3:4 4:4 5:8 6:8 7:8 8:8"
+  },
+  {
+   "name": "V4[h=4] min|T+T| == 2^ceil(log2 t) (exhaustive)",
+   "ok": true,
+   "detail": "1:1 2:2 3:4 4:4 5:8 6:8 7:8 8:8 9:16 10:16 11:16 12:16 13:16 14:16 15:16 16:16"
+  },
+  {
+   "name": "V4[h=5,t<=8] min|T+T| == 2^ceil(log2 t)",
+   "ok": true,
+   "detail": "1:1 2:2 3:4 4:4 5:8 6:8 7:8 8:8"
+  },
+  {
+   "name": "V4 probe sumset h2..h4 == verifier",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V4 probe sumset h5 t<=8 == verifier",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V5 construction achieves closed form in F_2^5 (all t=2..32)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V6 probe internal flags all true",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V6[q4-regular-secant] reduction mismatches == 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V6[q4-regular-secant] c1AllMatch",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V6[q8-regular-secant] reduction mismatches == 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V6[q8-regular-secant] c1AllMatch",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V6[q16-regular-secant] reduction mismatches == 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V6[q16-regular-secant] c1AllMatch",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V6[q32-regular-secant] reduction mismatches == 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V6[q32-regular-secant] c1AllMatch",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "V7 max_u tables reproduce published K1439 values for all 8 common parts",
+   "ok": true,
+   "detail": "q16-lunellisce-external,q16-lunellisce-secant,q16-monomial8-external,q16-monomial8-secant,q16-regular-external,q16-regular-secant,q8-regular-external,q8-regular-secant"
+  }
+ ],
+ "all_ok": true
+}
