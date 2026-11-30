@@ -1,0 +1,80 @@
+---
+id: K1473
+title: "W(3,5) に 2-ovoid（52 点、全 156 直線とちょうど 2 点で交わる）を構成 — CIS(W(3,5)) = {0,2,3,4,6}"
+kind: computation
+status: computed
+topics: [geometry, certificates, statistics]
+aliases:
+- 2-ovoid of W(3,5)
+- constant-intersection spectrum of W(3,5)
+- m-ovoids of W(3,5) beyond the hemisystem
+relations:
+- type: depends_on
+  target: K1472
+  note: 定値交差スペクトル CIS の定義と 2-設計の障害定理
+- type: related
+  target: K1471
+  note: W(3,3) のヘミシステム（m=(q+1)/2）は奇 q で知られていた唯一の非自明値
+- type: related
+  target: K1470
+  note: GQ の天井補題（|S| <= s(q^2+1)、等号は全直線がちょうど s 点）
+artifacts:
+- path: research/experiments/cis-constant-intersection-20261201/output/w35_ovoid.json
+  role: certificate
+  note: 構成した 52 点 2-ovoid（点インデックスと直線交差ヒストグラム {2:156}）
+- path: research/experiments/cis-constant-intersection-20261201/scripts/cis_ranks.py
+  role: solver
+  note: W(3,5) 盤の構成と厳密 t 点交差ソルバ（単位伝播つき DFS）
+- path: research/experiments/cis-constant-intersection-20261201/independent_gq/result.json
+  role: certificate
+  note: W(3,5) の rank 91・余階数 65 = 固有値 −6 の重複度、t=1 が空、t=2,3,4 に解あり
+- path: research/experiments/w33-hemisystem-20261201/independent_q5/result.json
+  role: certificate
+  note: 78 点の 3-ovoid（各直線ちょうど 3 点）を MILP で構成した独立実装
+scope: W(3,5) = GQ(5,5)（156 点、156 直線、各直線 6 点）の定値交差スペクトル。とくに m=2（52 点）と m=4（104 点）の存在。
+evidence: 各直線とちょうど t 点で交わる集合を単位伝播つき深さ優先探索で列挙した。t=1 は 1,253 ノードで 0 解（W(3,5) に ovoid は無い）。t=2 は 375,389 ノードで解を 1 個見つけ、全 156 直線との交点数がすべて 2 であることを直接確認した（サイズ 52 = 2(q²+1)）。補集合はサイズ 104 で各直線とちょうど 4 点で交わるので 4-ovoid でもある。t=3 はサイズ 78 の 3-ovoid が既に MILP で構成済み（independent_q5）。よって CIS(W(3,5)) ⊇ {0,2,3,4,6} で、t=1,5 は空なので CIS = {0,2,3,4,6}。
+---
+
+# W(3,5) の 2-ovoid
+
+## 結果
+
+`W(3,5)`（156 点、156 直線、各直線 6 点）において、**52 点からなり全 156 直線と
+ちょうど 2 点で交わる集合**を構成した（`output/w35_ovoid.json`）。
+
+- サイズ: `52 = 2·(5²+1)`（天井 `m(q²+1)` の `m=2`）
+- 直線交差のヒストグラム: `{2: 156}`（全直線がちょうど 2 点）
+- 補集合はサイズ 104 で各直線とちょうど 4 点 → **4-ovoid** でもある
+- 探索: 単位伝播つき DFS、375,389 ノード、約 114 秒
+
+`t = 1`（サイズ 26 の ovoid）は 1,253 ノードで **0 解**、`t = 3`（サイズ 78）は
+既に MILP で構成済み（`independent_q5`、各直線ちょうど 3 点）。したがって
+
+```
+CIS(W(3,5)) = {0, 2, 3, 4, 6}
+```
+
+（`t=5` は `t=1` の補集合なので空、`t=0,6` は自明。）
+
+## 位置づけ（要確認の但し書きつき）
+
+`W(3,q)` の `m`-ovoid は「全直線とちょうど `m` 点で交わる点集合」で、本リポジトリの
+CIS（K1472）の言語では `m ∈ CIS` と同じ。文献では
+
+- `q` 偶数: `1 <= m <= q+1` のすべてが存在（Cossidente–Culbert–Ebert–Marino 2008）。
+- `q` 奇数: `m = (q+1)/2`（hemisystem）が指数的に多く存在することだけが知られ、
+  **どの `m` が許されるかは Bamberg–Law–Penttila (Combinatorica 2009) の問い 9.3(a)**
+  として未解決とされている。
+
+本計算の `q = 5` の結果は、この「奇 `q` では `m=(q+1)/2` のみ」という状況に
+**`m = 2` と `m = 4` を追加する**。ただし
+(a) 文献の全文（出版社 PDF）は今回入手できておらず、要旨・検索索引レベルの確認にとどまる、
+(b) `q = 5` の `m = 2` が別の構成（m-system など）で既に知られている可能性を排除していない、
+という 2 点から、**「既知かどうか」は未確認**として扱う。数学的な主張（この 52 点集合が
+存在し、全直線とちょうど 2 点で交わる）は上の検証で確定している。
+
+## 限界
+
+- `t = 3` の全数（何個の 3-ovoid があるか）は未確定（探索は下限のみ）。
+- `m = 2` の全数・軌道分解は未計算。
+- 上の但し書きの 2 点（文献の全文確認、別構成の既知性）は未解決。

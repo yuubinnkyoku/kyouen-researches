@@ -255,7 +255,20 @@ K(13)≥10（K1058 訂正）、s(13)=7 はランダム測定値。
   スペクトル `4, 2^5, (−1)^8, (−1±√5)^3`。doily（q=2）は両端の天井 5, 10 が達成され
   （ovoid 6 個）、中間は定義されない。**q の偶奇が「どの天井が達成されるか」を決める。**
   q=5 では中間の天井 `78 = 156/2` を MILP で構成済み。
-- 実験: [s-parameter-kyouen-20261125](../research/experiments/s-parameter-kyouen-20261125/report.md)・[parity-characterization-20261125](../research/experiments/parity-characterization-20261125/report.md)・[GQ(2,2)](../research/experiments/gq22-spread-blocking-20261201/README.md)・[W(3,3)](../research/experiments/w33-ovoid-20261201/README.md)・[W(3,3) blocking](../research/experiments/w33-blocking-20261201/README.md)・[W(3,3) hemisystem](../research/experiments/w33-hemisystem-20261201/README.md)
+  **定値交差スペクトル CIS（K1472）**: 一様盤で「全ブロックとちょうど t 点で交わる集合」が
+  存在する t の集合を CIS と呼ぶと、天井 `s·b/r` の達成は `s ∈ CIS` と同値。
+  接続行列 A は `A·1 = k·1` を満たすので `x = (t/k)·1` は常に有理数解であり、
+  **`rank(A) = v` なら CIS = {0, k}**（中間の天井は届かない）。実測では
+  PG(2,2)/(2,3)、AG(2,2)/(2,3)、AG(3,2)、W_24 が rank = v で自明、
+  doily（余階数 5）・3x3 rook（余階数 4）が全 t、W(3,3)（余階数 15）が {0,2,4}。
+  2-設計ではモーメント `λ_j C(|S|,j) = b C(t,j)` が追加の障害になり、
+  射影平面・アフィン平面の自明性と W_24 の t=1..7 の排除を与える。
+  GQ では `A A^T = A_coll + (q+1)I` から**余階数 = 固有値 −(q+1) の重複度**。
+  **`W(3,5)` の CIS は {0,2,3,4,6}（K1473）**: t=1 は 0 解（ovoid 無し）、t=2 に 52 点の集合を構成し、
+  全 156 直線とちょうど 2 点で交わることを確認（補集合は 104 点の 4-ovoid）。
+  文献では奇 q の非自明値は m=(q+1)/2 のみが知られ BLP 2009 の問い 9.3(a) が未解決とされるため、
+  m=2,4 の既知性は要確認として扱う。
+- 実験: [s-parameter-kyouen-20261125](../research/experiments/s-parameter-kyouen-20261125/report.md)・[parity-characterization-20261125](../research/experiments/parity-characterization-20261125/report.md)・[GQ(2,2)](../research/experiments/gq22-spread-blocking-20261201/README.md)・[W(3,3)](../research/experiments/w33-ovoid-20261201/README.md)・[W(3,3) blocking](../research/experiments/w33-blocking-20261201/README.md)・[W(3,3) hemisystem](../research/experiments/w33-hemisystem-20261201/README.md)・[CIS](../research/experiments/cis-constant-intersection-20261201/README.md)
 
 ## 0c. 高速な反転平面構成（新）
 

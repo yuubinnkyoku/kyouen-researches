@@ -1,0 +1,1438 @@
+{
+  "experiment": "constant-intersection spectrum of projective and affine planes",
+  "directory": "research/experiments/cis-constant-intersection-20261201/independent_planes",
+  "method": {
+    "boards": "PG(2,q) and AG(2,q) built from scratch over self-implemented GF(q)",
+    "rank": "exact Gaussian elimination over Q with fractions.Fraction",
+    "solve": "exact RREF of [A | t*1]; d_t = v - rank(A)",
+    "enumeration": "independent of linear algebra: exhaustive subset scan (v<=16) or per-parallel-class product scan (affine)"
+  },
+  "elapsed_seconds": 82.48,
+  "boards": [
+    {
+      "name": "PG(2,2)",
+      "family": "projective",
+      "q": 2,
+      "field": "GF(2)",
+      "v": 7,
+      "b": 7,
+      "k": 3,
+      "r": 3,
+      "lambda": 1,
+      "rank_A": 7,
+      "rank_A_equals_v": true,
+      "rank_mod_p": {
+        "2": 4,
+        "3": 6,
+        "101": 7,
+        "1000003": 7
+      },
+      "rank_mod_p_certificate": "rank over GF(101) or GF(1000003) equals v, and reduction mod p can only lower the rank, hence rank_Q(A) = v",
+      "design": {
+        "measured": {
+          "v": 7,
+          "b": 7,
+          "line_sizes": [
+            3
+          ],
+          "point_degrees": [
+            3
+          ],
+          "pair_lambdas": [
+            1
+          ],
+          "k": 3,
+          "r": 3,
+          "lambda": 1,
+          "all_consistent": true
+        },
+        "expected_b": 7,
+        "expected_v": 7,
+        "expected_k": 3,
+        "expected_r": 3,
+        "expected_lambda": 1,
+        "parameters_verified": true
+      },
+      "gram": {
+        "identity": "A^T A = (r-lambda) I + lambda J",
+        "verified": true,
+        "det_formula": "(r-lambda)^(v-1)*(r-lambda+lambda*v) = 576",
+        "note": "det = A^T A determinant is nonzero since r>lambda>=1 and v>0, hence rank_Q(A) = v"
+      },
+      "per_t": [
+        {
+          "t": 0,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": true,
+          "num_0_1_solutions": 1,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 1,
+          "enumeration_agrees": true,
+          "solution_description": "all-zero vector -> S = empty set"
+        },
+        {
+          "t": 1,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['1/3']"
+        },
+        {
+          "t": 2,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['2/3']"
+        },
+        {
+          "t": 3,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": true,
+          "num_0_1_solutions": 1,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 1,
+          "enumeration_agrees": true,
+          "solution_description": "all-one vector -> S = full point set"
+        }
+      ],
+      "spectrum": [
+        0,
+        3
+      ],
+      "counts": {
+        "0": 1,
+        "3": 1
+      },
+      "rank_argument": {
+        "statement": "rank_Q(A) = v and A*1 = k*1, hence A x = t*1 has the unique solution x = (t/k)*1, which is a 0/1 vector iff t in {0,k}",
+        "A_times_ones_equals_k_times_ones": true,
+        "all_t_consistent": true,
+        "all_t_solution_equals_(t/k)*1": true,
+        "all_t_solution_satisfies_Ax_eq_t1": true,
+        "concludes": [
+          0,
+          3
+        ],
+        "matches_computed_spectrum": true
+      },
+      "arithmetic_argument_check": {
+        "family_argument": "projective plane: gcd(v,k)=1, |S|=t*v/k integral => k|t; with 0<=t<=k this forces t in {0,k}",
+        "gcd(v,k)": 1,
+        "t_values_with_integral_|S|": [
+          0,
+          3
+        ],
+        "t_values_with_k_dividing_t": [
+          0,
+          3
+        ],
+        "argument_concludes": [
+          0,
+          3
+        ],
+        "argument_valid": true,
+        "matches_computed_spectrum": true,
+        "independent_enumeration_method": "exhaustive 2^v subset scan (2^7 = 128 subsets)",
+        "independent_spectrum": [
+          0,
+          3
+        ],
+        "independent_counts": {
+          "0": 1,
+          "3": 1
+        },
+        "independent_matches_linear_algebra": true
+      }
+    },
+    {
+      "name": "PG(2,3)",
+      "family": "projective",
+      "q": 3,
+      "field": "GF(3)",
+      "v": 13,
+      "b": 13,
+      "k": 4,
+      "r": 4,
+      "lambda": 1,
+      "rank_A": 13,
+      "rank_A_equals_v": true,
+      "rank_mod_p": {
+        "2": 12,
+        "3": 7,
+        "101": 13,
+        "1000003": 13
+      },
+      "rank_mod_p_certificate": "rank over GF(101) or GF(1000003) equals v, and reduction mod p can only lower the rank, hence rank_Q(A) = v",
+      "design": {
+        "measured": {
+          "v": 13,
+          "b": 13,
+          "line_sizes": [
+            4
+          ],
+          "point_degrees": [
+            4
+          ],
+          "pair_lambdas": [
+            1
+          ],
+          "k": 4,
+          "r": 4,
+          "lambda": 1,
+          "all_consistent": true
+        },
+        "expected_b": 13,
+        "expected_v": 13,
+        "expected_k": 4,
+        "expected_r": 4,
+        "expected_lambda": 1,
+        "parameters_verified": true
+      },
+      "gram": {
+        "identity": "A^T A = (r-lambda) I + lambda J",
+        "verified": true,
+        "det_formula": "(r-lambda)^(v-1)*(r-lambda+lambda*v) = 8503056",
+        "note": "det = A^T A determinant is nonzero since r>lambda>=1 and v>0, hence rank_Q(A) = v"
+      },
+      "per_t": [
+        {
+          "t": 0,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": true,
+          "num_0_1_solutions": 1,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 1,
+          "enumeration_agrees": true,
+          "solution_description": "all-zero vector -> S = empty set"
+        },
+        {
+          "t": 1,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['1/4']"
+        },
+        {
+          "t": 2,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['1/2']"
+        },
+        {
+          "t": 3,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['3/4']"
+        },
+        {
+          "t": 4,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": true,
+          "num_0_1_solutions": 1,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 1,
+          "enumeration_agrees": true,
+          "solution_description": "all-one vector -> S = full point set"
+        }
+      ],
+      "spectrum": [
+        0,
+        4
+      ],
+      "counts": {
+        "0": 1,
+        "4": 1
+      },
+      "rank_argument": {
+        "statement": "rank_Q(A) = v and A*1 = k*1, hence A x = t*1 has the unique solution x = (t/k)*1, which is a 0/1 vector iff t in {0,k}",
+        "A_times_ones_equals_k_times_ones": true,
+        "all_t_consistent": true,
+        "all_t_solution_equals_(t/k)*1": true,
+        "all_t_solution_satisfies_Ax_eq_t1": true,
+        "concludes": [
+          0,
+          4
+        ],
+        "matches_computed_spectrum": true
+      },
+      "arithmetic_argument_check": {
+        "family_argument": "projective plane: gcd(v,k)=1, |S|=t*v/k integral => k|t; with 0<=t<=k this forces t in {0,k}",
+        "gcd(v,k)": 1,
+        "t_values_with_integral_|S|": [
+          0,
+          4
+        ],
+        "t_values_with_k_dividing_t": [
+          0,
+          4
+        ],
+        "argument_concludes": [
+          0,
+          4
+        ],
+        "argument_valid": true,
+        "matches_computed_spectrum": true,
+        "independent_enumeration_method": "exhaustive 2^v subset scan (2^13 = 8192 subsets)",
+        "independent_spectrum": [
+          0,
+          4
+        ],
+        "independent_counts": {
+          "0": 1,
+          "4": 1
+        },
+        "independent_matches_linear_algebra": true
+      }
+    },
+    {
+      "name": "PG(2,4)",
+      "family": "projective",
+      "q": 4,
+      "field": "GF(4) = GF(2)[a]/(a^2 + a + 1)",
+      "v": 21,
+      "b": 21,
+      "k": 5,
+      "r": 5,
+      "lambda": 1,
+      "rank_A": 21,
+      "rank_A_equals_v": true,
+      "rank_mod_p": {
+        "2": 10,
+        "3": 21,
+        "101": 21,
+        "1000003": 21
+      },
+      "rank_mod_p_certificate": "rank over GF(101) or GF(1000003) equals v, and reduction mod p can only lower the rank, hence rank_Q(A) = v",
+      "design": {
+        "measured": {
+          "v": 21,
+          "b": 21,
+          "line_sizes": [
+            5
+          ],
+          "point_degrees": [
+            5
+          ],
+          "pair_lambdas": [
+            1
+          ],
+          "k": 5,
+          "r": 5,
+          "lambda": 1,
+          "all_consistent": true
+        },
+        "expected_b": 21,
+        "expected_v": 21,
+        "expected_k": 5,
+        "expected_r": 5,
+        "expected_lambda": 1,
+        "parameters_verified": true
+      },
+      "gram": {
+        "identity": "A^T A = (r-lambda) I + lambda J",
+        "verified": true,
+        "det_formula": "(r-lambda)^(v-1)*(r-lambda+lambda*v) = 27487790694400",
+        "note": "det = A^T A determinant is nonzero since r>lambda>=1 and v>0, hence rank_Q(A) = v"
+      },
+      "per_t": [
+        {
+          "t": 0,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": true,
+          "num_0_1_solutions": 1,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 1,
+          "enumeration_agrees": true,
+          "solution_description": "all-zero vector -> S = empty set"
+        },
+        {
+          "t": 1,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['1/5']"
+        },
+        {
+          "t": 2,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['2/5']"
+        },
+        {
+          "t": 3,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['3/5']"
+        },
+        {
+          "t": 4,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['4/5']"
+        },
+        {
+          "t": 5,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": true,
+          "num_0_1_solutions": 1,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 1,
+          "enumeration_agrees": true,
+          "solution_description": "all-one vector -> S = full point set"
+        }
+      ],
+      "spectrum": [
+        0,
+        5
+      ],
+      "counts": {
+        "0": 1,
+        "5": 1
+      },
+      "rank_argument": {
+        "statement": "rank_Q(A) = v and A*1 = k*1, hence A x = t*1 has the unique solution x = (t/k)*1, which is a 0/1 vector iff t in {0,k}",
+        "A_times_ones_equals_k_times_ones": true,
+        "all_t_consistent": true,
+        "all_t_solution_equals_(t/k)*1": true,
+        "all_t_solution_satisfies_Ax_eq_t1": true,
+        "concludes": [
+          0,
+          5
+        ],
+        "matches_computed_spectrum": true
+      },
+      "arithmetic_argument_check": {
+        "family_argument": "projective plane: gcd(v,k)=1, |S|=t*v/k integral => k|t; with 0<=t<=k this forces t in {0,k}",
+        "gcd(v,k)": 1,
+        "t_values_with_integral_|S|": [
+          0,
+          5
+        ],
+        "t_values_with_k_dividing_t": [
+          0,
+          5
+        ],
+        "argument_concludes": [
+          0,
+          5
+        ],
+        "argument_valid": true,
+        "matches_computed_spectrum": true,
+        "independent_enumeration_method": "exhaustive 2^v subset scan (2^21 = 2097152 subsets)",
+        "independent_spectrum": [
+          0,
+          5
+        ],
+        "independent_counts": {
+          "0": 1,
+          "5": 1
+        },
+        "independent_matches_linear_algebra": true
+      }
+    },
+    {
+      "name": "PG(2,5)",
+      "family": "projective",
+      "q": 5,
+      "field": "GF(5)",
+      "v": 31,
+      "b": 31,
+      "k": 6,
+      "r": 6,
+      "lambda": 1,
+      "rank_A": 31,
+      "rank_A_equals_v": true,
+      "rank_mod_p": {
+        "2": 30,
+        "3": 30,
+        "101": 31,
+        "1000003": 31
+      },
+      "rank_mod_p_certificate": "rank over GF(101) or GF(1000003) equals v, and reduction mod p can only lower the rank, hence rank_Q(A) = v",
+      "design": {
+        "measured": {
+          "v": 31,
+          "b": 31,
+          "line_sizes": [
+            6
+          ],
+          "point_degrees": [
+            6
+          ],
+          "pair_lambdas": [
+            1
+          ],
+          "k": 6,
+          "r": 6,
+          "lambda": 1,
+          "all_consistent": true
+        },
+        "expected_b": 31,
+        "expected_v": 31,
+        "expected_k": 6,
+        "expected_r": 6,
+        "expected_lambda": 1,
+        "parameters_verified": true
+      },
+      "gram": {
+        "identity": "A^T A = (r-lambda) I + lambda J",
+        "verified": true,
+        "det_formula": "(r-lambda)^(v-1)*(r-lambda+lambda*v) = 33527612686157226562500",
+        "note": "det = A^T A determinant is nonzero since r>lambda>=1 and v>0, hence rank_Q(A) = v"
+      },
+      "per_t": [
+        {
+          "t": 0,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": true,
+          "num_0_1_solutions": 1,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": null,
+          "enumeration_agrees": null,
+          "solution_description": "all-zero vector -> S = empty set"
+        },
+        {
+          "t": 1,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": null,
+          "enumeration_agrees": null,
+          "solution_description": "constant vector with entries ['1/6']"
+        },
+        {
+          "t": 2,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": null,
+          "enumeration_agrees": null,
+          "solution_description": "constant vector with entries ['1/3']"
+        },
+        {
+          "t": 3,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": null,
+          "enumeration_agrees": null,
+          "solution_description": "constant vector with entries ['1/2']"
+        },
+        {
+          "t": 4,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": null,
+          "enumeration_agrees": null,
+          "solution_description": "constant vector with entries ['2/3']"
+        },
+        {
+          "t": 5,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": null,
+          "enumeration_agrees": null,
+          "solution_description": "constant vector with entries ['5/6']"
+        },
+        {
+          "t": 6,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": true,
+          "num_0_1_solutions": 1,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": null,
+          "enumeration_agrees": null,
+          "solution_description": "all-one vector -> S = full point set"
+        }
+      ],
+      "spectrum": [
+        0,
+        6
+      ],
+      "counts": {
+        "0": 1,
+        "6": 1
+      },
+      "rank_argument": {
+        "statement": "rank_Q(A) = v and A*1 = k*1, hence A x = t*1 has the unique solution x = (t/k)*1, which is a 0/1 vector iff t in {0,k}",
+        "A_times_ones_equals_k_times_ones": true,
+        "all_t_consistent": true,
+        "all_t_solution_equals_(t/k)*1": true,
+        "all_t_solution_satisfies_Ax_eq_t1": true,
+        "concludes": [
+          0,
+          6
+        ],
+        "matches_computed_spectrum": true
+      },
+      "arithmetic_argument_check": {
+        "family_argument": "projective plane: gcd(v,k)=1, |S|=t*v/k integral => k|t; with 0<=t<=k this forces t in {0,k}",
+        "gcd(v,k)": 1,
+        "t_values_with_integral_|S|": [
+          0,
+          6
+        ],
+        "t_values_with_k_dividing_t": [
+          0,
+          6
+        ],
+        "argument_concludes": [
+          0,
+          6
+        ],
+        "argument_valid": true,
+        "matches_computed_spectrum": true,
+        "independent_enumeration_method": "none: 2^v is out of reach and the board is not affine; the spectrum is pinned by full column rank (unique rational solution per t) plus the integrality obstruction"
+      }
+    },
+    {
+      "name": "AG(2,2)",
+      "family": "affine",
+      "q": 2,
+      "field": "GF(2)",
+      "v": 4,
+      "b": 6,
+      "k": 2,
+      "r": 3,
+      "lambda": 1,
+      "rank_A": 4,
+      "rank_A_equals_v": true,
+      "rank_mod_p": {
+        "2": 3,
+        "3": 4,
+        "101": 4,
+        "1000003": 4
+      },
+      "rank_mod_p_certificate": "rank over GF(101) or GF(1000003) equals v, and reduction mod p can only lower the rank, hence rank_Q(A) = v",
+      "design": {
+        "measured": {
+          "v": 4,
+          "b": 6,
+          "line_sizes": [
+            2
+          ],
+          "point_degrees": [
+            3
+          ],
+          "pair_lambdas": [
+            1
+          ],
+          "k": 2,
+          "r": 3,
+          "lambda": 1,
+          "all_consistent": true
+        },
+        "expected_b": 6,
+        "expected_v": 4,
+        "expected_k": 2,
+        "expected_r": 3,
+        "expected_lambda": 1,
+        "parameters_verified": true
+      },
+      "gram": {
+        "identity": "A^T A = (r-lambda) I + lambda J",
+        "verified": true,
+        "det_formula": "(r-lambda)^(v-1)*(r-lambda+lambda*v) = 48",
+        "note": "det = A^T A determinant is nonzero since r>lambda>=1 and v>0, hence rank_Q(A) = v"
+      },
+      "per_t": [
+        {
+          "t": 0,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": true,
+          "num_0_1_solutions": 1,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 1,
+          "enumeration_agrees": true,
+          "solution_description": "all-zero vector -> S = empty set"
+        },
+        {
+          "t": 1,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['1/2']"
+        },
+        {
+          "t": 2,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": true,
+          "num_0_1_solutions": 1,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 1,
+          "enumeration_agrees": true,
+          "solution_description": "all-one vector -> S = full point set"
+        }
+      ],
+      "spectrum": [
+        0,
+        2
+      ],
+      "counts": {
+        "0": 1,
+        "2": 1
+      },
+      "rank_argument": {
+        "statement": "rank_Q(A) = v and A*1 = k*1, hence A x = t*1 has the unique solution x = (t/k)*1, which is a 0/1 vector iff t in {0,k}",
+        "A_times_ones_equals_k_times_ones": true,
+        "all_t_consistent": true,
+        "all_t_solution_equals_(t/k)*1": true,
+        "all_t_solution_satisfies_Ax_eq_t1": true,
+        "concludes": [
+          0,
+          2
+        ],
+        "matches_computed_spectrum": true
+      },
+      "arithmetic_argument_check": {
+        "family_argument": "affine plane: |S|=t*v/k=t*q (always integral) and the pair moment forces C(t*q,2)=b*C(t,2), i.e. t=q (or t=0)",
+        "gcd(v,k)": 2,
+        "t_values_with_integral_|S|": [
+          0,
+          1,
+          2
+        ],
+        "pair_moment_rows": [
+          {
+            "t": 0,
+            "lambda*C(|S|,2)": 0,
+            "b*C(t,2)": 0,
+            "equal": true
+          },
+          {
+            "t": 1,
+            "lambda*C(|S|,2)": 1,
+            "b*C(t,2)": 0,
+            "equal": false
+          },
+          {
+            "t": 2,
+            "lambda*C(|S|,2)": 6,
+            "b*C(t,2)": 6,
+            "equal": true
+          }
+        ],
+        "pair_moment_t_values_that_hold": [
+          0,
+          2
+        ],
+        "argument_concludes": [
+          0,
+          2
+        ],
+        "argument_valid": true,
+        "matches_computed_spectrum": true,
+        "independent_enumeration_method": "exhaustive 2^v subset scan (2^4 = 16 subsets)",
+        "independent_spectrum": [
+          0,
+          2
+        ],
+        "independent_counts": {
+          "0": 1,
+          "2": 1
+        },
+        "independent_matches_linear_algebra": true,
+        "parallel_class_scan_counts": {
+          "0": 1,
+          "2": 1
+        },
+        "parallel_class_scan_agrees": true
+      }
+    },
+    {
+      "name": "AG(2,3)",
+      "family": "affine",
+      "q": 3,
+      "field": "GF(3)",
+      "v": 9,
+      "b": 12,
+      "k": 3,
+      "r": 4,
+      "lambda": 1,
+      "rank_A": 9,
+      "rank_A_equals_v": true,
+      "rank_mod_p": {
+        "2": 9,
+        "3": 6,
+        "101": 9,
+        "1000003": 9
+      },
+      "rank_mod_p_certificate": "rank over GF(101) or GF(1000003) equals v, and reduction mod p can only lower the rank, hence rank_Q(A) = v",
+      "design": {
+        "measured": {
+          "v": 9,
+          "b": 12,
+          "line_sizes": [
+            3
+          ],
+          "point_degrees": [
+            4
+          ],
+          "pair_lambdas": [
+            1
+          ],
+          "k": 3,
+          "r": 4,
+          "lambda": 1,
+          "all_consistent": true
+        },
+        "expected_b": 12,
+        "expected_v": 9,
+        "expected_k": 3,
+        "expected_r": 4,
+        "expected_lambda": 1,
+        "parameters_verified": true
+      },
+      "gram": {
+        "identity": "A^T A = (r-lambda) I + lambda J",
+        "verified": true,
+        "det_formula": "(r-lambda)^(v-1)*(r-lambda+lambda*v) = 78732",
+        "note": "det = A^T A determinant is nonzero since r>lambda>=1 and v>0, hence rank_Q(A) = v"
+      },
+      "per_t": [
+        {
+          "t": 0,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": true,
+          "num_0_1_solutions": 1,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 1,
+          "enumeration_agrees": true,
+          "solution_description": "all-zero vector -> S = empty set"
+        },
+        {
+          "t": 1,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['1/3']"
+        },
+        {
+          "t": 2,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['2/3']"
+        },
+        {
+          "t": 3,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": true,
+          "num_0_1_solutions": 1,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 1,
+          "enumeration_agrees": true,
+          "solution_description": "all-one vector -> S = full point set"
+        }
+      ],
+      "spectrum": [
+        0,
+        3
+      ],
+      "counts": {
+        "0": 1,
+        "3": 1
+      },
+      "rank_argument": {
+        "statement": "rank_Q(A) = v and A*1 = k*1, hence A x = t*1 has the unique solution x = (t/k)*1, which is a 0/1 vector iff t in {0,k}",
+        "A_times_ones_equals_k_times_ones": true,
+        "all_t_consistent": true,
+        "all_t_solution_equals_(t/k)*1": true,
+        "all_t_solution_satisfies_Ax_eq_t1": true,
+        "concludes": [
+          0,
+          3
+        ],
+        "matches_computed_spectrum": true
+      },
+      "arithmetic_argument_check": {
+        "family_argument": "affine plane: |S|=t*v/k=t*q (always integral) and the pair moment forces C(t*q,2)=b*C(t,2), i.e. t=q (or t=0)",
+        "gcd(v,k)": 3,
+        "t_values_with_integral_|S|": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "pair_moment_rows": [
+          {
+            "t": 0,
+            "lambda*C(|S|,2)": 0,
+            "b*C(t,2)": 0,
+            "equal": true
+          },
+          {
+            "t": 1,
+            "lambda*C(|S|,2)": 3,
+            "b*C(t,2)": 0,
+            "equal": false
+          },
+          {
+            "t": 2,
+            "lambda*C(|S|,2)": 15,
+            "b*C(t,2)": 12,
+            "equal": false
+          },
+          {
+            "t": 3,
+            "lambda*C(|S|,2)": 36,
+            "b*C(t,2)": 36,
+            "equal": true
+          }
+        ],
+        "pair_moment_t_values_that_hold": [
+          0,
+          3
+        ],
+        "argument_concludes": [
+          0,
+          3
+        ],
+        "argument_valid": true,
+        "matches_computed_spectrum": true,
+        "independent_enumeration_method": "exhaustive 2^v subset scan (2^9 = 512 subsets)",
+        "independent_spectrum": [
+          0,
+          3
+        ],
+        "independent_counts": {
+          "0": 1,
+          "3": 1
+        },
+        "independent_matches_linear_algebra": true,
+        "parallel_class_scan_counts": {
+          "0": 1,
+          "3": 1
+        },
+        "parallel_class_scan_agrees": true
+      }
+    },
+    {
+      "name": "AG(2,4)",
+      "family": "affine",
+      "q": 4,
+      "field": "GF(4) = GF(2)[a]/(a^2 + a + 1)",
+      "v": 16,
+      "b": 20,
+      "k": 4,
+      "r": 5,
+      "lambda": 1,
+      "rank_A": 16,
+      "rank_A_equals_v": true,
+      "rank_mod_p": {
+        "2": 9,
+        "3": 16,
+        "101": 16,
+        "1000003": 16
+      },
+      "rank_mod_p_certificate": "rank over GF(101) or GF(1000003) equals v, and reduction mod p can only lower the rank, hence rank_Q(A) = v",
+      "design": {
+        "measured": {
+          "v": 16,
+          "b": 20,
+          "line_sizes": [
+            4
+          ],
+          "point_degrees": [
+            5
+          ],
+          "pair_lambdas": [
+            1
+          ],
+          "k": 4,
+          "r": 5,
+          "lambda": 1,
+          "all_consistent": true
+        },
+        "expected_b": 20,
+        "expected_v": 16,
+        "expected_k": 4,
+        "expected_r": 5,
+        "expected_lambda": 1,
+        "parameters_verified": true
+      },
+      "gram": {
+        "identity": "A^T A = (r-lambda) I + lambda J",
+        "verified": true,
+        "det_formula": "(r-lambda)^(v-1)*(r-lambda+lambda*v) = 21474836480",
+        "note": "det = A^T A determinant is nonzero since r>lambda>=1 and v>0, hence rank_Q(A) = v"
+      },
+      "per_t": [
+        {
+          "t": 0,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": true,
+          "num_0_1_solutions": 1,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 1,
+          "enumeration_agrees": true,
+          "solution_description": "all-zero vector -> S = empty set"
+        },
+        {
+          "t": 1,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['1/4']"
+        },
+        {
+          "t": 2,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['1/2']"
+        },
+        {
+          "t": 3,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['3/4']"
+        },
+        {
+          "t": 4,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": true,
+          "num_0_1_solutions": 1,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 1,
+          "enumeration_agrees": true,
+          "solution_description": "all-one vector -> S = full point set"
+        }
+      ],
+      "spectrum": [
+        0,
+        4
+      ],
+      "counts": {
+        "0": 1,
+        "4": 1
+      },
+      "rank_argument": {
+        "statement": "rank_Q(A) = v and A*1 = k*1, hence A x = t*1 has the unique solution x = (t/k)*1, which is a 0/1 vector iff t in {0,k}",
+        "A_times_ones_equals_k_times_ones": true,
+        "all_t_consistent": true,
+        "all_t_solution_equals_(t/k)*1": true,
+        "all_t_solution_satisfies_Ax_eq_t1": true,
+        "concludes": [
+          0,
+          4
+        ],
+        "matches_computed_spectrum": true
+      },
+      "arithmetic_argument_check": {
+        "family_argument": "affine plane: |S|=t*v/k=t*q (always integral) and the pair moment forces C(t*q,2)=b*C(t,2), i.e. t=q (or t=0)",
+        "gcd(v,k)": 4,
+        "t_values_with_integral_|S|": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "pair_moment_rows": [
+          {
+            "t": 0,
+            "lambda*C(|S|,2)": 0,
+            "b*C(t,2)": 0,
+            "equal": true
+          },
+          {
+            "t": 1,
+            "lambda*C(|S|,2)": 6,
+            "b*C(t,2)": 0,
+            "equal": false
+          },
+          {
+            "t": 2,
+            "lambda*C(|S|,2)": 28,
+            "b*C(t,2)": 20,
+            "equal": false
+          },
+          {
+            "t": 3,
+            "lambda*C(|S|,2)": 66,
+            "b*C(t,2)": 60,
+            "equal": false
+          },
+          {
+            "t": 4,
+            "lambda*C(|S|,2)": 120,
+            "b*C(t,2)": 120,
+            "equal": true
+          }
+        ],
+        "pair_moment_t_values_that_hold": [
+          0,
+          4
+        ],
+        "argument_concludes": [
+          0,
+          4
+        ],
+        "argument_valid": true,
+        "matches_computed_spectrum": true,
+        "independent_enumeration_method": "exhaustive 2^v subset scan (2^16 = 65536 subsets)",
+        "independent_spectrum": [
+          0,
+          4
+        ],
+        "independent_counts": {
+          "0": 1,
+          "4": 1
+        },
+        "independent_matches_linear_algebra": true,
+        "parallel_class_scan_counts": {
+          "0": 1,
+          "4": 1
+        },
+        "parallel_class_scan_agrees": true
+      }
+    },
+    {
+      "name": "AG(2,5)",
+      "family": "affine",
+      "q": 5,
+      "field": "GF(5)",
+      "v": 25,
+      "b": 30,
+      "k": 5,
+      "r": 6,
+      "lambda": 1,
+      "rank_A": 25,
+      "rank_A_equals_v": true,
+      "rank_mod_p": {
+        "2": 25,
+        "3": 25,
+        "101": 25,
+        "1000003": 25
+      },
+      "rank_mod_p_certificate": "rank over GF(101) or GF(1000003) equals v, and reduction mod p can only lower the rank, hence rank_Q(A) = v",
+      "design": {
+        "measured": {
+          "v": 25,
+          "b": 30,
+          "line_sizes": [
+            5
+          ],
+          "point_degrees": [
+            6
+          ],
+          "pair_lambdas": [
+            1
+          ],
+          "k": 5,
+          "r": 6,
+          "lambda": 1,
+          "all_consistent": true
+        },
+        "expected_b": 30,
+        "expected_v": 25,
+        "expected_k": 5,
+        "expected_r": 6,
+        "expected_lambda": 1,
+        "parameters_verified": true
+      },
+      "gram": {
+        "identity": "A^T A = (r-lambda) I + lambda J",
+        "verified": true,
+        "det_formula": "(r-lambda)^(v-1)*(r-lambda+lambda*v) = 1788139343261718750",
+        "note": "det = A^T A determinant is nonzero since r>lambda>=1 and v>0, hence rank_Q(A) = v"
+      },
+      "per_t": [
+        {
+          "t": 0,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": true,
+          "num_0_1_solutions": 1,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 1,
+          "enumeration_agrees": true,
+          "solution_description": "all-zero vector -> S = empty set"
+        },
+        {
+          "t": 1,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['1/5']"
+        },
+        {
+          "t": 2,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['2/5']"
+        },
+        {
+          "t": 3,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['3/5']"
+        },
+        {
+          "t": 4,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": false,
+          "num_0_1_solutions": 0,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 0,
+          "enumeration_agrees": true,
+          "solution_description": "constant vector with entries ['4/5']"
+        },
+        {
+          "t": 5,
+          "consistent": true,
+          "d_t": 0,
+          "unique_solution_is_0_1": true,
+          "num_0_1_solutions": 1,
+          "solution_verified_Ax_eq_t1": true,
+          "solution_equals_(t/k)*1": true,
+          "independent_enumeration_count": 1,
+          "enumeration_agrees": true,
+          "solution_description": "all-one vector -> S = full point set"
+        }
+      ],
+      "spectrum": [
+        0,
+        5
+      ],
+      "counts": {
+        "0": 1,
+        "5": 1
+      },
+      "rank_argument": {
+        "statement": "rank_Q(A) = v and A*1 = k*1, hence A x = t*1 has the unique solution x = (t/k)*1, which is a 0/1 vector iff t in {0,k}",
+        "A_times_ones_equals_k_times_ones": true,
+        "all_t_consistent": true,
+        "all_t_solution_equals_(t/k)*1": true,
+        "all_t_solution_satisfies_Ax_eq_t1": true,
+        "concludes": [
+          0,
+          5
+        ],
+        "matches_computed_spectrum": true
+      },
+      "arithmetic_argument_check": {
+        "family_argument": "affine plane: |S|=t*v/k=t*q (always integral) and the pair moment forces C(t*q,2)=b*C(t,2), i.e. t=q (or t=0)",
+        "gcd(v,k)": 5,
+        "t_values_with_integral_|S|": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pair_moment_rows": [
+          {
+            "t": 0,
+            "lambda*C(|S|,2)": 0,
+            "b*C(t,2)": 0,
+            "equal": true
+          },
+          {
+            "t": 1,
+            "lambda*C(|S|,2)": 10,
+            "b*C(t,2)": 0,
+            "equal": false
+          },
+          {
+            "t": 2,
+            "lambda*C(|S|,2)": 45,
+            "b*C(t,2)": 30,
+            "equal": false
+          },
+          {
+            "t": 3,
+            "lambda*C(|S|,2)": 105,
+            "b*C(t,2)": 90,
+            "equal": false
+          },
+          {
+            "t": 4,
+            "lambda*C(|S|,2)": 190,
+            "b*C(t,2)": 180,
+            "equal": false
+          },
+          {
+            "t": 5,
+            "lambda*C(|S|,2)": 300,
+            "b*C(t,2)": 300,
+            "equal": true
+          }
+        ],
+        "pair_moment_t_values_that_hold": [
+          0,
+          5
+        ],
+        "argument_concludes": [
+          0,
+          5
+        ],
+        "argument_valid": true,
+        "matches_computed_spectrum": true,
+        "independent_enumeration_method": "exhaustive 2^v subset scan (2^25 = 33554432 subsets)",
+        "independent_spectrum": [
+          0,
+          5
+        ],
+        "independent_counts": {
+          "0": 1,
+          "5": 1
+        },
+        "independent_matches_linear_algebra": true,
+        "parallel_class_scan_counts": {
+          "0": 1,
+          "5": 1
+        },
+        "parallel_class_scan_agrees": true
+      }
+    }
+  ]
+}

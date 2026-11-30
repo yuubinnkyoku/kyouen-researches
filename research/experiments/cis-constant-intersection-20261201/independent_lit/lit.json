@@ -1,0 +1,560 @@
+{
+  "version": "1",
+  "generated": "2026-12-01",
+  "experiment": "cis-constant-intersection-20261201",
+  "subtask": "independent_lit",
+  "companion": "LIT.md",
+  "definition": {
+    "board": "point-block incidence structure, v points, b blocks of size k, every point in r blocks",
+    "cis": "CIS(B) = { t in Z : exists S subset of P with |B cap S| = t for every block B }",
+    "ceiling_link": "K(s) <= floor(s*b/r); equality for |S| = s*b/r iff S meets every block in exactly s",
+    "trivial_members": [0, "k"]
+  },
+  "status_tags": {
+    "V": "quoted text read in a fetched HTML page this session",
+    "V-abs": "only abstract/metadata read; body not read",
+    "IX": "verbatim excerpt returned by the search index for a PDF I could not open (PDF fetch unsupported / 403)",
+    "S2": "bibliographic metadata from the Semantic Scholar API",
+    "D": "derived in this survey, not a quotation; proof in LIT.md",
+    "NV": "pointer only; content and/or bibliographic details unverified"
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "group": "terminology",
+      "claim": "For a generalised quadrangle, 'point set meeting every block (line) in exactly m points' is exactly an m-ovoid.",
+      "status": "V",
+      "quote": "A set of points is said to be an m-ovoid of Q^-(5,q) if every line of Q^-(5,q) meets the set in m points.",
+      "source": {
+        "authors": ["J. Bamberg", "M. Lee", "K. Momihara", "Q. Xiang"],
+        "title": "A new infinite family of hemisystems of the Hermitian surface",
+        "venue": "arXiv:1512.00962v2 (2016); journal version not verified",
+        "year": 2016,
+        "peer_reviewed": "not verified"
+      },
+      "url": "https://arxiv.org/abs/1512.00962",
+      "note": "section 2.1"
+    },
+    {
+      "id": "C2",
+      "group": "terminology",
+      "claim": "In polar spaces of rank >= 2 the block family is the set of MAXIMAL totally isotropic subspaces; m-ovoid = meets each maximal in m points.",
+      "status": "IX",
+      "quote": "The concept of an m-ovoid was extended to finite polar spaces in a paper of Shult and Thas [35] where it was defined to be a set of points meeting each maximal in m points.",
+      "source": {
+        "authors": ["J. Bamberg", "S. Kelly", "M. Law", "T. Penttila"],
+        "title": "Tight sets and m-ovoids of finite polar spaces",
+        "venue": "J. Combin. Theory Ser. A 114 (2007) 1293-1314",
+        "year": 2007,
+        "doi": "10.1016/j.jcta.2007.01.009",
+        "peer_reviewed": true
+      },
+      "url": "https://cage.ugent.be/~bamberg/Research_files/Tight%20Sets%20and%20movoids%20of%20Polar%20Spaces.pdf",
+      "note": "authors/venue via S2"
+    },
+    {
+      "id": "C3",
+      "group": "terminology",
+      "claim": "Hemisystem = the m-ovoid with m = (s+1)/2, s odd (points version: half of every line).",
+      "status": "V",
+      "quote": "A hemisystem of G, where s is odd, is a set of points H of G such that every line meets H in (s+1)/2 points (i.e., it is an m-ovoid with m=(s+1)/2).",
+      "source": {
+        "authors": ["J. Bamberg", "F. De Clerck", "N. Durante"],
+        "title": "Intriguing sets of partial quadrangles",
+        "venue": "arXiv:0812.2871; J. Combin. Designs (DOI 10.1002/jcd.20269)",
+        "year": 2008,
+        "peer_reviewed": true
+      },
+      "url": "https://arxiv.org/abs/0812.2871",
+      "note": "section 1"
+    },
+    {
+      "id": "C4",
+      "group": "terminology",
+      "claim": "Ovoid = the m = 1 case (standard usage).",
+      "status": "V",
+      "quote": null,
+      "source": {
+        "authors": ["J. Bamberg", "M. Lee", "K. Momihara", "Q. Xiang"],
+        "title": "A new infinite family of hemisystems of the Hermitian surface",
+        "venue": "arXiv:1512.00962",
+        "year": 2016,
+        "peer_reviewed": "not verified"
+      },
+      "url": "https://arxiv.org/abs/1512.00962",
+      "note": "implicit in the m-cover/hemisystem discussion"
+    },
+    {
+      "id": "C5",
+      "group": "terminology",
+      "claim": "Dual notion: m-cover = set of lines meeting every point in m lines; m-cover of Gamma = m-ovoid of the dual of Gamma. So 'm-cover' is the same CIS applied to the dual board.",
+      "status": "V",
+      "quote": "An m-cover of a generalized quadrangle is a set of lines such that every point is incident with m lines from this set. For instance, a spread is a 1-cover ...",
+      "source": {
+        "authors": ["J. Bamberg", "M. Lee", "K. Momihara", "Q. Xiang"],
+        "title": "A new infinite family of hemisystems of the Hermitian surface",
+        "venue": "arXiv:1512.00962",
+        "year": 2016,
+        "peer_reviewed": "not verified"
+      },
+      "url": "https://arxiv.org/abs/1512.00962",
+      "note": "section 1"
+    },
+    {
+      "id": "C6",
+      "group": "derived",
+      "claim": "Size of an m-ovoid in GQ(s,t) is m(st+1) = m*b/r, i.e. exactly the ceiling value.",
+      "status": "D",
+      "quote": null,
+      "source": {
+        "authors": ["this survey"],
+        "title": "specialisation of Bamberg-De Clerck-Durante Lemma 1(ii); consistent with 'a set of m(q^3+1) points in Q^-(5,q)'",
+        "venue": "-",
+        "year": 2026,
+        "peer_reviewed": false
+      },
+      "url": "https://arxiv.org/abs/1512.00962",
+      "note": "v=(s+1)(st+1), b=(t+1)(st+1), r=t+1, k=s+1"
+    },
+    {
+      "id": "C7",
+      "group": "different-notion",
+      "claim": "Intriguing set / equitable 2-partition fixes TWO constants h1 (on the set) and h2 (off it); it is not a single constant. CIS = the negative- eigenvalue half of this theory.",
+      "status": "V",
+      "quote": "A set of points I of a generalised quadrangle is defined in [3] to be intriguing if the number of points of I collinear to an arbitrary point P is a constant h1 if P lies in I, and another constant h2 if P resides outside of I.",
+      "source": {
+        "authors": ["J. Bamberg", "F. De Clerck", "N. Durante"],
+        "title": "Intriguing sets of partial quadrangles",
+        "venue": "arXiv:0812.2871; J. Combin. Designs",
+        "year": 2008,
+        "peer_reviewed": true
+      },
+      "url": "https://arxiv.org/abs/0812.2871",
+      "note": "section 1"
+    },
+    {
+      "id": "C8",
+      "group": "different-notion",
+      "claim": "Bamberg-Law-Penttila: the intriguing sets of a GQ are precisely the m-ovoids and the tight sets; positive eigenvalue <-> tight sets, negative eigenvalue <-> m-ovoids.",
+      "status": "V",
+      "quote": "it is shown in [3] that the intriguing sets of a generalised quadrangle are precisely the m-ovoids and tight sets introduced by J. A. Thas [21] and S. E. Payne [19] respectively ... the positive eigenvalue corresponds to the tight sets, and the negative eigenvalue corresponds to the m-ovoids",
+      "source": {
+        "authors": ["J. Bamberg", "M. Law", "T. Penttila"],
+        "title": "Tight sets and m-ovoids of generalised quadrangles",
+        "venue": "Combinatorica 29 (2009)",
+        "year": 2009,
+        "doi": "10.1007/s00493-009-2179-x",
+        "peer_reviewed": true
+      },
+      "url": "https://doi.org/10.1007/s00493-009-2179-x",
+      "note": "quoted as cited by Bamberg-De Clerck-Durante section 1; BLP body not read"
+    },
+    {
+      "id": "C9",
+      "group": "different-notion",
+      "claim": "i-tight set: two constants, |P-perp cap T| = i(q+1)+q^2 on T and i(q+1) off T. Average/spectral condition, not a single constant.",
+      "status": "V",
+      "quote": "A set of points T in Q+(5,q) is said to be i-tight if |P^{perp} cap T| = {i(q+1)+q^2 if P in T; i(q+1) if P not in T}.",
+      "source": {
+        "authors": ["M. Rodgers"],
+        "title": "Cameron-Liebler line classes",
+        "venue": "arXiv:2006.16352 (2013/2020); journal version not verified",
+        "year": 2020,
+        "peer_reviewed": "not verified"
+      },
+      "url": "https://arxiv.org/abs/2006.16352",
+      "note": "Definition 2.2"
+    },
+    {
+      "id": "C10",
+      "group": "different-notion",
+      "claim": "Cameron-Liebler line class: two values depending on whether the test line is in the class, plus |L| = x(q^2+q+1); equals an x-tight set of Q+(5,q) under Klein. NOT a single constant intersection.",
+      "status": "V",
+      "quote": "A Cameron-Liebler line class L is a set of lines in PG(3,q) such that any line l of PG(3,q) is incident with |{m in L : m meets l, m != l}| = {(q+1)x+(q^2-1) if l in L; (q+1)x if l not in L} ... A Cameron-Liebler line class of PG(3,q) with parameter x Klein-corresponds to an x-tight set of Q+(5,q).",
+      "source": {
+        "authors": ["M. Rodgers"],
+        "title": "Cameron-Liebler line classes",
+        "venue": "arXiv:2006.16352",
+        "year": 2020,
+        "peer_reviewed": "not verified"
+      },
+      "url": "https://arxiv.org/abs/2006.16352",
+      "note": "Definition 2.1 and section 2"
+    },
+    {
+      "id": "C11",
+      "group": "different-notion",
+      "claim": "Sets of type (m,n) REQUIRE m<n and both values to occur; the one-value case (m=n) is exactly CIS and is excluded by the definition. This is why CIS has no name in finite geometry.",
+      "status": "V",
+      "quote": "A set of type (m,n) in a projective or affine plane is a set K of points such that every line of the plane contains either m or n points of K; we require that m<n, and we want both values to occur.",
+      "source": {
+        "authors": ["M. Rodgers"],
+        "title": "Cameron-Liebler line classes",
+        "venue": "arXiv:2006.16352",
+        "year": 2020,
+        "peer_reviewed": "not verified"
+      },
+      "url": "https://arxiv.org/abs/2006.16352",
+      "note": "section 4"
+    },
+    {
+      "id": "C12",
+      "group": "different-notion",
+      "claim": "FALSE FRIEND: in design theory 'constant block intersection' means PAIRWISE constant block intersection, i.e. symmetric designs.",
+      "status": "IX",
+      "quote": "a symmetric design is 'linked', i.e. has constant block intersection lambda",
+      "source": {
+        "authors": ["L. Moura"],
+        "title": "Symmetric Designs (course slides)",
+        "venue": "University of Ottawa, MAT 7160",
+        "year": 2017,
+        "peer_reviewed": false
+      },
+      "url": "https://site.uottawa.ca/~lucia/courses/7160-17/slides/03SymmetricDesigns.pdf",
+      "note": "secondary, teaching material only; a low-profile journal note asserts the same dichotomy"
+    },
+    {
+      "id": "C13",
+      "group": "different-notion",
+      "claim": "Delsarte design-orthogonality: |A cap B^g| constant over g in G iff A and B are design-orthogonal. A constant-intersection property, but quantified over a group orbit, not over blocks.",
+      "status": "IX",
+      "quote": "Delsarte [9] showed that if G acts generously transitively on a finite set Omega, and if A, B subset Omega, then |A cap B^g| is constant (over g in G) if and only if A and B are design-orthogonal.",
+      "source": {
+        "authors": ["J. Bamberg", "J. Lansdown"],
+        "title": "The synchronisation hierarchy via coherent configurations",
+        "venue": "arXiv:2407.07352 (preprint)",
+        "year": 2024,
+        "peer_reviewed": "not verified"
+      },
+      "url": "https://arxiv.org/abs/2407.07352",
+      "note": "abstract verified; the quoted sentence is from the indexed full text"
+    },
+    {
+      "id": "C14",
+      "group": "different-notion",
+      "claim": "Newest peer-reviewed use of the literal property: 'vectors that have a constant intersection with the incidence vectors of lines' in generalised polygons, used as a tool for minimum-weight codewords. Not a study of the admissible t set.",
+      "status": "IX",
+      "quote": "we will also investigate those vectors that have a constant intersection with the incidence vectors of lines (see Lemma 10)",
+      "source": {
+        "authors": ["S. Petit", "G. Van de Voorde"],
+        "title": "On certain blocking sets and the minimum weight of the code of generalised polygons",
+        "venue": "Designs, Codes and Cryptography 94(2), Art. 27 (2026)",
+        "year": 2026,
+        "doi": "10.1007/s10623-025-01784-9",
+        "peer_reviewed": true
+      },
+      "url": "https://arxiv.org/abs/2511.07697",
+      "note": "abstract verified; quoted sentence from indexed full text before the truncation point"
+    },
+    {
+      "id": "C15",
+      "group": "different-notion",
+      "claim": "Pointer only: 'distance-j ovoids' of generalised polygons are a different ovoid-type family with arithmetic existence conditions.",
+      "status": "NV",
+      "quote": null,
+      "source": {
+        "authors": ["not verified"],
+        "title": "Distance-j ovoids and related structures in generalized polygons",
+        "venue": "Discrete Mathematics (record)",
+        "year": null,
+        "peer_reviewed": "not verified"
+      },
+      "url": "https://www.sciencedirect.com/science/article/pii/S0012365X05000257",
+      "note": "DO NOT CITE without opening; Semantic Scholar rate-limited"
+    },
+    {
+      "id": "C16",
+      "group": "bound",
+      "claim": "Averaging/ceiling bound: K(s) <= floor(s*b/r); a set S of size s*b/r attains it iff every block meets S in exactly s. Hence constant-intersection = equality case of the ceiling.",
+      "status": "D",
+      "quote": null,
+      "source": {
+        "authors": ["this survey"],
+        "title": "elementary double count sum_B |B cap S| = |S| r",
+        "venue": "-",
+        "year": 2026,
+        "peer_reviewed": false
+      },
+      "url": null,
+      "note": "no paper found stating it as a named theorem"
+    },
+    {
+      "id": "C17",
+      "group": "bound",
+      "claim": "Published forced-size formula for intriguing sets: |I| = h2 v / (k - h1 + h2). Specialising the m-ovoid local counts returns m(st+1) = m*b/r.",
+      "status": "V",
+      "quote": "|I| = h2 v/(k - h1 + h2)",
+      "source": {
+        "authors": ["J. Bamberg", "F. De Clerck", "N. Durante"],
+        "title": "Intriguing sets of partial quadrangles",
+        "venue": "arXiv:0812.2871",
+        "year": 2008,
+        "peer_reviewed": true
+      },
+      "url": "https://arxiv.org/abs/0812.2871",
+      "note": "Lemma 1(ii)"
+    },
+    {
+      "id": "C18",
+      "group": "bound",
+      "claim": "Second-moment obstruction for 2-designs: b*C(t,2) = lambda*C(|S|,2) with |S| = t*v/k forces (v-1)k(t-1) = (k-1)(tv-k), hence t = k (or t = 0 with S empty).",
+      "status": "D",
+      "quote": null,
+      "source": {
+        "authors": ["this survey"],
+        "title": "counting (pair, block) incidences; same equation used in independent_w24/SUMMARY.md",
+        "venue": "-",
+        "year": 2026,
+        "peer_reviewed": false
+      },
+      "url": null,
+      "note": "requires b*k = v*r"
+    },
+    {
+      "id": "C19",
+      "group": "bound",
+      "claim": "Linear-algebra form: for a 2-(v,k,lambda) design, N N^T = (r-lambda)I + lambda J is positive definite, so rank N = v and N x = t*1 has the unique solution x = (t/k)*1; 0/1 forces t in {0,k}.",
+      "status": "D",
+      "quote": null,
+      "source": {
+        "authors": ["this survey"],
+        "title": "standard design identity N N^T = (r-lambda)I + lambda J",
+        "venue": "-",
+        "year": 2026,
+        "peer_reviewed": false
+      },
+      "url": null,
+      "note": "r = lambda iff k = v (trivial design), so r > lambda for nontrivial designs"
+    },
+    {
+      "id": "C20",
+      "group": "theorem",
+      "claim": "THEOREM: for every 2-design with v > k, CIS = {0, k}, attained only by the empty set and the whole point set.",
+      "status": "D",
+      "quote": null,
+      "source": {
+        "authors": ["this survey"],
+        "title": "immediate from C18 or C19",
+        "venue": "-",
+        "year": 2026,
+        "peer_reviewed": false
+      },
+      "url": null,
+      "note": "covers S(5,8,24), S(4,7,23), S(3,6,22), S(5,6,12), S(4,5,11), biplane 2-(11,5,2), inversive planes, PG(2,q), AG(2,q)"
+    },
+    {
+      "id": "C21",
+      "group": "bound",
+      "claim": "Classical arithmetic conditions for k-sets of type (m,n) (Tallini Scafati 1966) degenerate at m=n to m = q+1, i.e. trivial. The case is normally not stated because the definition requires m<n.",
+      "status": "IX",
+      "quote": "In 1966, Tallini Scafati [6] gave necessary arithmetical conditions for a k-set of type (m,n) to exist in a projective plane of order q",
+      "source": {
+        "authors": ["chapter author not verified"],
+        "title": "On k-sets of type (m,n) in projective planes of square order (chapter record)",
+        "venue": "Finite Geometries and Designs, CUP (book chapter)",
+        "year": null,
+        "peer_reviewed": true
+      },
+      "url": "https://www.cambridge.org/core/books/finite-geometries-and-designs/on-ksets-of-type-mn-in-projective-planes-of-square-order/DBB2457666A934F6B389078637D0179F",
+      "note": "original Tallini Scafati 1966 not seen; no bibliographic details asserted"
+    },
+    {
+      "id": "C23",
+      "group": "spectrum",
+      "claim": "Q^-(5,q): nontrivial m-ovoids exist only for m = (q+1)/2 when q is odd and for none when q is even, via the dual m-cover theorems (Segre 1965; Bruen-Hirschfeld). Hence CIS = {0,(q+1)/2,q+1} for q odd and {0,q+1} for q even.",
+      "status": "V",
+      "quote": "a nontrivial m-ovoid of Q^-(5,q) must have m=(q+1)/2 ... It was shown by Segre [12] that the only nontrivial m-covers of H(3,q^2), q odd, are hemisystems ... Bruen and Hirschfeld [7] showed that there are no nontrivial m-covers of H(3,q^2) when q is even.",
+      "source": {
+        "authors": ["J. Bamberg", "M. Lee", "K. Momihara", "Q. Xiang"],
+        "title": "A new infinite family of hemisystems of the Hermitian surface",
+        "venue": "arXiv:1512.00962",
+        "year": 2016,
+        "peer_reviewed": "not verified"
+      },
+      "url": "https://arxiv.org/abs/1512.00962",
+      "note": "sections 1 and 2.1; Q^-(5,q) and H(3,q^2) are duals (stated in the same paper)"
+    },
+    {
+      "id": "C24",
+      "group": "spectrum",
+      "claim": "W(3,q): for q even there are m-ovoids for ALL 1 <= m <= q, so CIS = {0,1,...,q+1}; for q odd there are exponentially many (q+1)/2-ovoids.",
+      "status": "IX",
+      "quote": "We show that the generalized quadrangle W3(q) for odd q has exponentially many (1/2)(q+1)-ovoids, thus implying that the generalized quadrangle Q(4,q) has exponentially many hemisystems for odd q. For q even, we show that W3(q) has m-ovoids for all ...",
+      "source": {
+        "authors": ["A. Cossidente", "C. Culbert", "G. Ebert", "G. Marino"],
+        "title": "On m-ovoids of W3(q)",
+        "venue": "Finite Fields and Their Applications 14 (2008) 76-84",
+        "year": 2008,
+        "doi": "10.1016/j.ffa.2006.04.001",
+        "peer_reviewed": true
+      },
+      "url": "https://doi.org/10.1016/j.ffa.2006.04.001",
+      "note": "authors/venue/year via S2; abstract truncated by the index, completed from the Academia.edu summary"
+    },
+    {
+      "id": "C25",
+      "group": "spectrum",
+      "claim": "Q(4,q): known m are 1, (q+1)/2, q; (q-1)/2-ovoids now exist for all odd prime powers q. Other m explicitly open.",
+      "status": "IX",
+      "quote": "ovoids for m = 1, m = (q+1)/2 and m = q. It is not known in general for what other values of m the generalized quadrangle Q(4,q) contains m-ovoids.",
+      "source": {
+        "authors": ["T. Feng", "K. Momihara", "Q. Xiang"],
+        "title": "A family of m-ovoids of parabolic quadrics",
+        "venue": "arXiv:1509.00550",
+        "year": 2015,
+        "peer_reviewed": "not verified"
+      },
+      "url": "https://arxiv.org/abs/1509.00550",
+      "note": "plus arXiv:1905.06085 (Feng-Tao): (q-1)/2-ovoids for every odd prime power q"
+    },
+    {
+      "id": "C22",
+      "group": "spectrum",
+      "claim": "The set of admissible m is posed as an OPEN PROBLEM in a peer-reviewed paper and called 'the spectral problem'.",
+      "status": "IX",
+      "quote": "the spectral problem of the existence of m-ovoids in these generalised quadrangles. Question 9.3. (a) For what values of m do m-ovoids of W(3, q) exist? (b) For what values of m do m-ovoids of Q(4, q) exist?",
+      "source": {
+        "authors": ["J. Bamberg", "M. Law", "T. Penttila"],
+        "title": "Tight sets and m-ovoids of generalised quadrangles",
+        "venue": "Combinatorica 29 (2009)",
+        "year": 2009,
+        "doi": "10.1007/s00493-009-2179-x",
+        "peer_reviewed": true
+      },
+      "url": "https://doi.org/10.1007/s00493-009-2179-x",
+      "note": "index excerpt of the published PDF; publisher and author PDF both blocked (403 / PDF)"
+    },
+    {
+      "id": "C26",
+      "group": "cross-check",
+      "claim": "The parent's two non-2-design boards match the published predictions exactly: doily GQ(2,2)=W(3,2), q=2 even -> {0,1,2,3} (all m); W(3,3), q=3 odd -> {0,2,4} with m=(q+1)/2=2.",
+      "status": "D",
+      "quote": null,
+      "source": {
+        "authors": ["this survey", "parent experiment"],
+        "title": "cross-check of LIT.md C24 against output/cis_ranks.json and output/cis_small_boards.json",
+        "venue": "-",
+        "year": 2026,
+        "peer_reviewed": false
+      },
+      "url": null,
+      "note": "independent validation of both code and literature reading"
+    },
+    {
+      "id": "C27",
+      "group": "spectrum",
+      "claim": "Consequence: for generalised quadrangles the spectrum is not 'only trivial' - W(3,q) with q even has every value, Q^-(5,q) has exactly three, and W(3,q) (q odd) / Q(4,q) are open. Triviality is a 2-design phenomenon.",
+      "status": "D",
+      "quote": null,
+      "source": {
+        "authors": ["this survey"],
+        "title": "consequence of C23, C24, C25",
+        "venue": "-",
+        "year": 2026,
+        "peer_reviewed": false
+      },
+      "url": null,
+      "note": "answers task question 3 in the negative for generalised quadrangles"
+    },
+    {
+      "id": "C28",
+      "group": "rank",
+      "claim": "For a GQ(s,t): N N^T = (t+1)I + A (A = collinearity graph adjacency), so rank N = v - m_{-(t+1)}, with m_{-(t+1)} = v - 1 - st(s+1)(t+1)/(s+t).",
+      "status": "D",
+      "quote": null,
+      "source": {
+        "authors": ["this survey"],
+        "title": "uses the standard srg parameters ((s+1)(st+1), s(t+1), s-1, t+1)",
+        "venue": "-",
+        "year": 2026,
+        "peer_reviewed": false
+      },
+      "url": "https://en.wikipedia.org/wiki/Generalized_quadrangle",
+      "note": "numerically confirmed: GQ(2,2) 15-5=10, W(3,3) 40-15=25, both matching output/cis_ranks.json"
+    },
+    {
+      "id": "C29",
+      "group": "rank",
+      "claim": "Criterion: rank N = v implies CIS = {0,k}; corank > 0 is necessary but not sufficient for a non-trivial value. All 2-designs have full column rank; all GQs have corank = m_{-(t+1)} >= 1.",
+      "status": "D",
+      "quote": null,
+      "source": {
+        "authors": ["this survey"],
+        "title": "combines C19 and C28",
+        "venue": "-",
+        "year": 2026,
+        "peer_reviewed": false
+      },
+      "url": null,
+      "note": "no paper found stating the corank criterion in this form"
+    },
+    {
+      "id": "C30",
+      "group": "rank",
+      "claim": "Published rank work on GQ incidence matrices is about p-ranks over GF(p), not the rational rank (Chandler-Sin-Xiang; Moorhouse; Bagchi-Brouwer-Wilbrink inside them).",
+      "status": "NV",
+      "quote": null,
+      "source": {
+        "authors": ["D. Chandler", "P. Sin", "Q. Xiang"],
+        "title": "The p-rank of the Sp(4,q) generalized quadrangle (slides)",
+        "venue": "AMS special session on Designs, 2005",
+        "year": 2005,
+        "peer_reviewed": false
+      },
+      "url": "https://people.clas.ufl.edu/sin/files/amsdelaware.pdf",
+      "note": "content not read; do not cite for the rational rank"
+    }
+  ],
+  "spectra_known": {
+    "note": "all entries DERIVED from the cited sources plus C16/C18; 'k' = block size",
+    "2-designs_generic": {
+      "cis": [0, "k"],
+      "reason": "C20 (2-design triviality theorem)",
+      "instances": {
+        "S(5,8,24) octads": {"v": 24, "k": 8, "b": 759, "r": 253, "lambda2": 77, "cis": [0, 8], "parent_result": [0, 8]},
+        "S(4,7,23)": {"v": 23, "k": 7, "b": 253, "r": 77, "lambda2": 21, "cis": [0, 7], "parent_result": [0, 7], "parent_rank_A": 23},
+        "S(3,6,22)": {"v": 22, "k": 6, "b": 77, "r": 21, "lambda2": 5, "cis": [0, 6], "parent_result": [0, 6], "parent_rank_A": 22},
+        "S(5,6,12)": {"v": 12, "k": 6, "b": 132, "r": 66, "lambda2": 30, "cis": [0, 6]},
+        "S(4,5,11) = W_11": {"v": 11, "k": 5, "b": 66, "r": 30, "lambda2": 12, "cis": [0, 5], "parent_result": [0, 5]},
+        "biplane 2-(11,5,2)": {"v": 11, "k": 5, "b": 11, "r": 5, "lambda2": 2, "cis": [0, 5]},
+        "inversive plane of order q": {"v": "q^2+1", "k": "q+1", "b": "q(q^2+1)", "r": "q(q+1)", "lambda2": "q+1", "cis": [0, "q+1"]},
+        "PG(2,q)": {"v": "q^2+q+1", "k": "q+1", "b": "q^2+q+1", "r": "q+1", "lambda2": 1, "cis": [0, "q+1"], "parent_result": "q=2..5 all {0,k}"},
+        "AG(2,q)": {"v": "q^2", "k": "q", "b": "q(q+1)", "r": "q+1", "lambda2": 1, "cis": [0, "q"], "parent_result": "q=2..5 all {0,k}"},
+        "AG(3,2) points vs planes": {"v": 8, "k": 4, "b": 14, "r": 7, "lambda2": 3, "cis": [0, 4], "parent_result": [0, 4]},
+        "AG(4,2) points vs planes": {"v": 16, "k": 4, "b": 140, "r": 35, "lambda2": 7, "cis": [0, 4], "parent_result": [0, 4]}
+      }
+    },
+    "generalised_quadrangles": {
+      "doily GQ(2,2) = W(3,2)": {"q": 2, "cis": [0, 1, 2, 3], "source": "C24 (q even: all m)", "parent_result": [0, 1, 2, 3]},
+      "W(3,3)": {"q": 3, "cis": [0, 2, 4], "source": "C24 (q odd: m=(q+1)/2=2 known); no ovoids observed", "parent_result": [0, 2, 4], "status": "matches"},
+      "W(3,q), q even": {"cis": "0..q+1 (all)", "source": "C24", "status": "theorem"},
+      "W(3,q), q odd": {"cis": "contains 0,(q+1)/2,q+1; rest open", "source": "C24 + C22", "status": "open"},
+      "Q^-(5,q), q odd": {"cis": [0, "(q+1)/2", "q+1"], "source": "C23", "status": "theorem"},
+      "Q^-(5,q), q even": {"cis": [0, "q+1"], "source": "C23", "status": "theorem"},
+      "Q(4,q)": {"cis": "contains 0,1,(q-1)/2,(q+1)/2,q,q+1; rest open", "source": "C25 + C22", "status": "open"}
+    }
+  },
+  "negative_results": [
+    "No standard use of 'constant-intersection set', 'CIS', 'constant-intersection spectrum' or 'admissible set' for this object.",
+    "No paper stating the bound K(s) <= s*b/r or its equality characterisation as a named theorem (it is the standard forced-size/first-moment count; closest published form is Bamberg-De Clerck-Durante Lemma 1(ii)).",
+    "No literature enumeration of admissible t for S(5,8,24), S(4,7,23), S(3,6,22), S(5,6,12), the biplane 2-(11,5,2) or inversive planes. Not found; not claimed non-existent. C20 explains why nobody would write it down.",
+    "No explicit statement that a projective or affine plane has no non-trivial constant-intersection set. It is implicit in the degenerate m=n case of the classical arithmetic conditions for sets of type (m,n). The triviality itself is certainly true (C18/C19).",
+    "No source for the rational rank formula rank N = v - mult(-(t+1)) in that exact form; published GQ rank work is about p-ranks. Treat as folklore derived from the srg parameters.",
+    "No use found of 'hemisystem'/'m-ovoid' for the point-circle structure of an inversive plane; and an exact-half set is impossible there by C18 (the moment equation gives q = q+1).",
+    "Could not open publisher PDFs (PDF content type rejected) or several landing pages (Springer idp redirect; ACM, Scilit, CORE, Academia returned 403). Items tagged IX are search-index extractions; bibliographic data for the important ones was cross-checked via the Semantic Scholar API."
+  ],
+  "novelty_verdict": "Substance is standard: the notion is an m-ovoid of a polar space / generalised quadrangle (Thas 1989; Shult-Thas), its size m(st+1) is forced by exactly the ceiling double count, and the question 'which m occur' is posed as an open problem ('the spectral problem') in Bamberg-Law-Penttila, Combinatorica 2009. For every 2-design in the task list the spectrum is {0,k} by an elementary second-moment or rank argument, so those instances are trivial. Probably new: the packaging (a spectrum attached to an arbitrary point-block structure), the ceiling-equality/rank-corank criterion as a classification tool, a cross-family table, and the words 'spectrum'/'admissible set'. No paper found that uses any of these. Verdict: new name and packaging for a classical notion, with genuinely new content only where the board has deficient incidence rank and the t-values are not already settled (Q(4,q), W(3,q) for q odd).",
+  "primary_urls": [
+    "https://arxiv.org/abs/1512.00962",
+    "https://arxiv.org/abs/0812.2871",
+    "https://doi.org/10.1007/s00493-009-2179-x",
+    "https://doi.org/10.1016/j.jcta.2007.01.009",
+    "https://doi.org/10.1016/j.ffa.2006.04.001",
+    "https://arxiv.org/abs/2006.16352",
+    "https://arxiv.org/abs/1509.00550",
+    "https://arxiv.org/abs/1905.06085",
+    "https://arxiv.org/abs/2511.07697",
+    "https://arxiv.org/abs/2407.07352",
+    "https://en.wikipedia.org/wiki/Generalized_quadrangle"
+  ]
+}

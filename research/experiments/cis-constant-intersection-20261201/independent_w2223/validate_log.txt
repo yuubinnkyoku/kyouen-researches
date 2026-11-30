@@ -1,0 +1,48 @@
+
+=== V1: random hypergraphs, brute force vs DFS vs linear algebra ===
+  compared 78 (hypergraph,t) pairs
+  [ok]   V1 random-hypergraph agreement
+
+=== V2: GF(p) rank of incidence matrices vs rational rank ===
+  W_22 GF(p) ranks (informational): {2: 11, 3: 21, 5: 22, 7: 22, 11: 22, 13: 22, 17: 22, 19: 22, 23: 22, 101: 22}
+  [ok]   W_22 GF(101) rank == rational rank_A
+  [ok]   W_22 rational rank_A == v (full column rank)
+  [ok]   W_22 all GF(p) ranks <= v
+  W_23 GF(p) ranks (informational): {2: 12, 3: 23, 5: 23, 7: 22, 11: 23, 13: 23, 17: 23, 19: 23, 23: 23, 101: 23}
+  [ok]   W_23 GF(101) rank == rational rank_A
+  [ok]   W_23 rational rank_A == v (full column rank)
+  [ok]   W_23 all GF(p) ranks <= v
+
+=== V3: W_22, t=3, FULL exhaustive scan of all C(22,11) sets ===
+  scanned 705432 subsets in 1.33s, hits=0
+  [ok]   scan covered C(22,11)=705432 subsets
+  [ok]   no 11-set meets every W_22 block in exactly 3 points
+  [ok]   W_22 t=0 trivial solution verified block by block
+  [ok]   W_22 t=6 trivial solution verified block by block
+
+=== V4: board sanity vs claimed parameters ===
+  [ok]   W_22 v,b,k
+  [ok]   W_22 77 blocks
+  [ok]   W_22 all blocks size 6
+  [ok]   W_22 every point has degree r=21
+  [ok]   W_22 lambda_2 == 5
+  [ok]   W_22 every 2-subset lies in some block (coverage complete)
+  [ok]   W_22 #2-subsets seen == C(22,2)
+  [ok]   W_22 lambda_3 == 1
+  [ok]   W_22 every 3-subset lies in some block (coverage complete)
+  [ok]   W_22 #3-subsets seen == C(22,3)
+  [ok]   W_23 v,b,k
+  [ok]   W_23 253 blocks
+  [ok]   W_23 all blocks size 7
+  [ok]   W_23 every point has degree r=77
+  [ok]   W_23 lambda_2 == 21
+  [ok]   W_23 every 2-subset lies in some block (coverage complete)
+  [ok]   W_23 #2-subsets seen == C(23,2)
+  [ok]   W_23 lambda_3 == 5
+  [ok]   W_23 every 3-subset lies in some block (coverage complete)
+  [ok]   W_23 #3-subsets seen == C(23,3)
+  [ok]   W_23 lambda_4 == 1
+  [ok]   W_23 every 4-subset lies in some block (coverage complete)
+  [ok]   W_23 #4-subsets seen == C(23,4)
+
+=== SUMMARY: 0 failures, 1.59s ===
