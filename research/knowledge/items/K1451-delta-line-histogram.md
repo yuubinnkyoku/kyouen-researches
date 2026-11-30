@@ -25,6 +25,9 @@ relations:
 - type: related
   target: K1445
   note: #held∈{0,1,3}・対角点共線性 (定理D) が δ(S)=ℓ∞ ⟺ #held=3 の接続の基礎。
+- type: related
+  target: K1453
+  note: 本項の EXHAUSTIVE 主張の ≥5 点方向 (五角形の対角線共点) が K1453 で全称証明された。par2 カテゴリ {P(s),P(t),INF,N} は par3+INF+N 五角形の部分四角形で、その δ は五角形の共有点 (σ₂′,σ₁′,1) を通る。
 artifacts:
 - path: research/experiments/ag2q-delta-line-histogram-20261130/PROOF.md
   role: proof
@@ -41,7 +44,7 @@ artifacts:
 - path: research/log/2026-11-30-k1451-delta-line-histogram-completion.md
   role: completion
   note: 偏差ゼロ・全チェック PASS・残務一覧
-scope: par2 δ-公式・像の全単射・補題V の par2 部分は任意 q=2^h の全称主張 (正則 hyperoval 正規形)。補題V の par3/par4、カテゴリ別閉形式、クラス一様性は EXHAUSTIVE q≤64 (全称主張しない)。LS・monomial hyperoval への拡張と ≥5 点部分集合への拡張は残務。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費 (本成果は有限幾何 bookkeeping のみ)。
+scope: par2 δ-公式・像の全単射・補題V の par2 部分は任意 q=2^h の全称主張 (正則 hyperoval 正規形)。補題V の par3/par4、カテゴリ別閉形式、クラス一様性は EXHAUSTIVE q≤64 (全称主張しない)。LS・monomial hyperoval への拡張は残務。≥5 点部分集合への拡張の五角形方向は K1453 で証明済み (任意 5-arc の 5 つの部分四角形の対角線は S が決定する conic の nucleus で共点)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費 (本成果は有限幾何 bookkeeping のみ)。
 ---
 
 # K1451: 対角線 δ(S) の直線別ヒストグラム
@@ -76,3 +79,8 @@ external の Tr(c)=1 族」しか見ていなかった。本項は δ(S) の全�
 K1452 により、本項の主張 2 (補題V)・3 (カテゴリ別閉形式)・4 (クラス別
 一様性) が任意 q=2^h の全称証明に昇格した (残務 a/b/c 閉鎖)。par2 の
 δ-公式・全単射 (主張 1) は引き続き本項の証明が原本。
+
+K1453 により ≥5 点部分集合 (五角形) への拡張が証明された:
+任意 5-arc の部分四角形の δ は conic nucleus で共点し、
+内接四角形の δ は conic の接線 (= nucleus を通る pencil) であることが
+本項の tangent family 観察の構造的説明を与える。
