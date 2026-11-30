@@ -22,6 +22,9 @@ artifacts:
 - path: research/experiments/cis-constant-intersection-20261201/output/w35_ovoid.json
   role: certificate
   note: 構成した 52 点 2-ovoid（点インデックスと直線交差ヒストグラム {2:156}）
+- path: research/experiments/w35-2ovoid-20261201/output/w35_2ovoid_characterisation.json
+  role: data
+  note: 平面交差の 2 値性（7 が 52 面、12 が 104 面）と内部共線次数 6・誘導グラフ 52 頂点 156 辺
 - path: research/experiments/cis-constant-intersection-20261201/scripts/cis_ranks.py
   role: solver
   note: W(3,5) 盤の構成と厳密 t 点交差ソルバ（単位伝播つき DFS）
@@ -55,6 +58,19 @@ CIS(W(3,5)) = {0, 2, 3, 4, 6}
 ```
 
 （`t=5` は `t=1` の補集合なので空、`t=0,6` は自明。）
+
+## 構造（2-intersection set として）
+
+- **平面との交差は 2 値**: PG(3,5) の 156 平面（= 極性で点と双対）のうち
+  52 平面が 7 点、104 平面が 12 点を含む（output/w35_2ovoid_characterisation.json）。
+  合計は `52·31 = 1,612 = 52·7 + 104·12` で整合。
+- 7 点を与える 52 平面はちょうど `p^⊥`（`p ∈ S`）で、`p ∈ S` のとき
+  `|S ∩ p^⊥| = 1 + (q+1)(m−1) = 1 + 6·1 = 7`、`p ∉ S` のとき `m(q+1) = 12`。
+  `q=3` の hemisystem（`m=2`）では同じ式が `{5, 8}` を与え、実測と一致する。
+  つまり **2-ovoid は hemisystem とまったく同じ 2-intersection 構造を持つ**。
+- `S` の各点は `S` 内にちょうど 6 個の共線相手を持つ（`q+1 = 6` 本の直線が
+  それぞれ 1 個ずつ与える）。誘導共線グラフは 52 頂点 156 辺・三角形なし
+  （辺数は `52·6/2`、直線 1 本が辺 1 本に対応）。
 
 ## 位置づけ（要確認の但し書きつき）
 
