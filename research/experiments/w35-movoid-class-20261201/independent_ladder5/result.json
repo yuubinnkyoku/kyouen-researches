@@ -1,0 +1,173 @@
+{
+  "board": {
+    "name": "W(3,5) = GQ(5,5)",
+    "points": 156,
+    "lines": 156,
+    "points_per_line": 6,
+    "lines_per_point": 6,
+    "model": "points = 1-dim subspaces of F_5^4; lines = totally isotropic 2-spaces",
+    "form": "B(x,y) = x0*y1 - x1*y0 + x2*y3 - x3*y2 mod 5",
+    "srg": "srg(156,30,4,6)",
+    "srg_common_neighbour_classes": {
+      "adj=0,common=6": 9750,
+      "adj=1,common=4": 2340
+    },
+    "B_zero_iff_collinear_mismatches": 0,
+    "verified": true
+  },
+  "ceiling_formula": "K(s) <= s(q^2+1) = 26 s, with equality iff every line carries exactly s points",
+  "ladder": {
+    "0": {
+      "ceiling": 0,
+      "K": 0,
+      "attained": true,
+      "count": 1,
+      "evidence": "empty set; any 1 point already meets 6 lines",
+      "status": "exact"
+    },
+    "1": {
+      "ceiling": 26,
+      "K": null,
+      "attained": false,
+      "count": null,
+      "lower_bound": 18,
+      "upper_bound": 25,
+      "upper_bound_reason": "Hoffman ratio bound gives <=26; equality would be a 26-point ovoid, and W(3,5) has none (m=1 does not exist, K1476)",
+      "witness": [
+        10,
+        19,
+        22,
+        25,
+        32,
+        50,
+        52,
+        54,
+        68,
+        77,
+        79,
+        81,
+        107,
+        120,
+        128,
+        141,
+        145,
+        148
+      ],
+      "witness_line_histogram": {
+        "0": 48,
+        "1": 108
+      },
+      "evidence": "verified partial ovoid of size 18 (all 156 lines carry <=1 point, exactly 108 lines carry 1). Exact K(1) NOT closed in this timebox: branch and bound on the non-collinearity graph did not terminate.",
+      "status": "bounded"
+    },
+    "2": {
+      "ceiling": 52,
+      "K": 52,
+      "attained": true,
+      "count": 4950000,
+      "evidence": "m=2 ovoids (K1473 / K1476 complete census)",
+      "status": "exact"
+    },
+    "3": {
+      "ceiling": 78,
+      "K": 78,
+      "attained": true,
+      "count": 605800000,
+      "evidence": "m=3 ovoids (K1470 hemisystem / K1476 complete census)",
+      "status": "exact"
+    },
+    "4": {
+      "ceiling": 104,
+      "K": 104,
+      "attained": true,
+      "count": 605800000,
+      "evidence": "m=4 ovoids = complements of the m=3 ovoids",
+      "status": "exact"
+    },
+    "5": {
+      "ceiling": 130,
+      "K": null,
+      "attained": false,
+      "count": null,
+      "lower_bound": 127,
+      "upper_bound": 129,
+      "tau_lower_bound": 27,
+      "tau_lower_bound_reason": "tau=26 would be a 26-point ovoid, which does not exist (K1476)",
+      "tau_upper_bound": 29,
+      "witness_blocking_set": [
+        1,
+        7,
+        14,
+        19,
+        20,
+        24,
+        35,
+        39,
+        44,
+        47,
+        49,
+        57,
+        62,
+        67,
+        69,
+        72,
+        73,
+        85,
+        90,
+        95,
+        99,
+        103,
+        108,
+        112,
+        113,
+        123,
+        125,
+        131,
+        141
+      ],
+      "witness_line_histogram": {
+        "1": 145,
+        "2": 5,
+        "3": 5,
+        "4": 1
+      },
+      "evidence": "K(5)=156-tau; a verified 29-point blocking set gives tau<=29, hence K(5)>=127; tau>=27 gives K(5)<=129. Local search found no blocking set of size 27 or 28 (best: 9 resp. 5 uncovered lines), so tau is 27, 28 or 29.",
+      "status": "bounded"
+    },
+    "6": {
+      "ceiling": 156,
+      "K": 156,
+      "attained": true,
+      "count": 1,
+      "evidence": "all points",
+      "status": "exact"
+    }
+  },
+  "tau": {
+    "value": null,
+    "range": [
+      27,
+      29
+    ],
+    "upper_bound_witness_size": 29,
+    "lower_bound": 27,
+    "note": "tau>=27 because tau=26 forces a 26-point ovoid (m=1 does not exist). tau<=29 by the explicit blocking set in ladder['5']['witness_blocking_set']."
+  },
+  "max_partial_ovoid": {
+    "value": null,
+    "range": [
+      18,
+      25
+    ],
+    "verified_witness_size": 18,
+    "hoffman_upper_bound": 26,
+    "note": "Hoffman ratio bound (eigenvalues 30,4,-6) gives <=26; 26 would be an ovoid, so <=25. The best verified construction has 18 points."
+  },
+  "count_max_partial_ovoids": null,
+  "count_minimum_blocking": null,
+  "gaps": [
+    "K(1) is only bracketed to [18,25]; the exact maximum-clique search on the 156-vertex non-collinearity graph (srg complement, degree 125) did not terminate. The Hoffman/colouring bounds sit at 26 while the best construction is 18, so the bound gap is large and plain branch-and-bound is not enough.",
+    "tau is only bracketed to [27,29]; the exhaustive hitting-set search (uncovered>6*budget prune, branch on smallest uncovered line, point-transitivity reduction p in C) did not finish budget 27 in the timebox.",
+    "Consequently count_max_partial_ovoids and count_minimum_blocking are not determined."
+  ]
+}

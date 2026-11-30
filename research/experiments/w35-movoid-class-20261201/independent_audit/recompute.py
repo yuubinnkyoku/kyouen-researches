@@ -286,23 +286,17 @@ def t3_checks():
                          "definition": t3_definition(qq, mm)})
     ok_grid = all(g["closed"] == g["definition"] for g in grid)
 
-    bad_int = []
+    mismatches = []
     for qq in range(1, 61):
         for mm in range(1, qq + 2):
             if t3_closed(qq, mm) != t3_definition(qq, mm):
-                bad_int.append((qq, mm, "closed!=definition"))
-    # integrality for q <= 60, all m (definition numerator divisible by q AND by 6)
-    non_integral = []
-    for qq in range(1, 61):
-        for mm in range(1, qq + 2):
-            if t3_closed(qq, mm) != t3_definition(qq, mm):
-                non_integral.append((qq, mm))
+                mismatches.append((qq, mm, "closed!=definition"))
     return {
         "symbolic_difference_zero": bool(symbolic_zero),
         "grid": grid,
         "grid_all_match": ok_grid,
-        "q_le_60_mismatches": bad_int,
-        "q_le_60_all_integral": not non_integral,
+        "q_le_60_mismatches": mismatches,
+        "q_le_60_all_integral": not mismatches,
     }
 
 

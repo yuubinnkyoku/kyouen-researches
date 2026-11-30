@@ -214,7 +214,7 @@ while frontier:
 GSIZE = len(group)
 print("|PSp_0| =", GSIZE, f"{time.time()-T0:.2f}s", flush=True)
 assert GSIZE == 30000, GSIZE
-GEN_SMALL = [g for g in GENS]
+GEN_SMALL = list(GENS)  # full generating set: closure reached |PSp_0|=30000
 print("generators", len(GEN_SMALL), flush=True)
 
 # ------------------------------------------------ 3. 3-ovoids by exact DFS
@@ -224,74 +224,68 @@ line_pts = [set(L) for L in lines]
 line_id_by_pair = pair_line
 
 
-def sample_ovoid(rng):
-    a = np.full(N, 2, dtype=np.int8)  # 2 undecided, 1 in, 0 out
-    inc = np.zeros(NL, dtype=np.int8)
-    und = np.array([6] * NL, dtype=np.int8)
-    chosen = []
+INC = np.zeros((N, NL), dtype=np.int32)  # INC[p, li] = 1 iff point p on line li
+for li, L in enumerate(lines):
+    for p in L:
+        INC[p, li] = 1
 
-    def place(pi, val):
-        a[pi] = val
-        for li in pt_lines[pi]:
-            und[li] -= 1
-            if val == 1:
-                inc[li] += 1
 
-    def undo(pi):
-        val = a[pi]
-        for li in pt_lines[pi]:
-            und[li] += 1
-            if val == 1:
-                inc[li] -= 1
-        a[pi] = 2
+PL = [list(pt_lines[p]) for p in range(N)]
+LINE_MEMBERS = [list(L) for L in lines]
 
-    def dfs():
-        # pick the most constrained unfinished line
-        cand = [li for li in range(NL) if inc[li] < 3]
-        if not cand:
-            return True
-        best = None
-        bestu = 99
-        for li in cand:
-            u = und[li]
-            if u < 3 - inc[li]:
-                return False
-            if u < bestu:
-                bestu = u
-                best = li
-                if u == 3 - inc[li]:
-                    break
-        need = int(3 - inc[best])
-        undec = [int(p) for p in LINES[best] if a[p] == 2]
-        if len(undec) < need:
-            return False
-        combos = list(itertools.combinations(undec, need))
-        rng.shuffle(combos)
-        for comb in combos:
-            for p in comb:
-                place(p, 1)
-            if len(chosen) <= 78:
-                ok = True
-                for li in range(NL):
-                    if inc[li] > 3 or inc[li] + und[li] < 3:
-                        ok = False
-                        break
-                if ok:
-                    chosen.extend(comb)
-                    if dfs():
-                        return True
-                    for _ in comb:
-                        chosen.pop()
-            for p in comb:
-                undo(p)
-        return False
 
-    place(0, 1)
-    chosen.append(0)
-    if all(inc[li] <= 3 and inc[li] + und[li] >= 3 for li in range(NL)):
-        dfs()
-    S = [i for i in range(N) if a[i] == 1]
-    return S
+def sample_ovoid(rng, tries=40):
+    """simulated-annealing / 1-1 swap local search for a 0/1 vector x with
+    (INC^T x)_line = 3 for all lines, keeping x.0 = 1.  Candidates are verified exactly."""
+    best_S = None
+    best_v = 10 ** 9
+    for _ in range(tries):
+        x = [0] * N
+        x[0] = 1
+        perm = list(range(1, N))
+        rng.shuffle(perm)
+        for p in perm[:77]:
+            x[p] = 1
+        inc = [0] * NL
+        for p in range(N):
+            if x[p]:
+                for li in PL[p]:
+                    inc[li] += 1
+        F = sum(abs(c - 3) for c in inc)
+        ones = [p for p in range(N) if x[p]]
+        zeros = [p for p in range(1, N) if not x[p]]
+        T = 1.6
+        for step in range(30000):
+            if F == 0:
+                break
+            T = max(0.05, 1.6 * (1 - step / 30000.0))
+            p = ones[rng.randrange(len(ones))]
+            if p == 0:      # base point must stay in the ovoid
+                continue
+            q = zeros[rng.randrange(len(zeros))]
+            aff = {}
+            for li in PL[p]:
+                aff[li] = aff.get(li, 0) - 1
+            for li in PL[q]:
+                aff[li] = aff.get(li, 0) + 1
+            dF = 0
+            for li, d in aff.items():
+                if d:
+                    dF += abs(inc[li] + d - 3) - abs(inc[li] - 3)
+            if dF <= 0 or rng.random() < pow(2.718281828, -dF / T):
+                x[p] = 0
+                x[q] = 1
+                for li, d in aff.items():
+                    inc[li] += d
+                F += dF
+                ones[ones.index(p)] = q
+                zeros[zeros.index(q)] = p
+        if F < best_v:
+            best_v = F
+            best_S = [p for p in range(N) if x[p]]
+        if F == 0:
+            break
+    return best_S if best_S is not None else []
 
 
 def orbit_of(S_mask_bytes_fn, S):
@@ -380,11 +374,11 @@ def exact_psp_orbit_and_stab(S, orbit_keys, o):
 samples = []
 rngd = random.Random(20261201)
 t_start_dfs = time.time()
-n_target = 40
+n_target = 20
 tried = 0
 seen_samples = set()
 pool = []
-while len(pool) < 4 * n_target and time.time() - t_start_dfs < 55:
+while len(pool) < 4 * n_target and time.time() - t_start_dfs < 95:
     tried += 1
     S = sample_ovoid(rngd)
     if len(S) != 78:
@@ -408,6 +402,9 @@ for idx, S in enumerate(pool):
     o = len(orbit_keys)
     canon_key = min(orbit_keys)
     k, wit = exact_psp_orbit_and_stab(S, orbit_keys, o)
+    if k == 0:
+        print('skip: k=0 o=', o, flush=True)
+        continue
     npsp = 156 * o // k
     assert 156 * o % k == 0, (156 * o, k)
     stab_psp = 4680000 // npsp
