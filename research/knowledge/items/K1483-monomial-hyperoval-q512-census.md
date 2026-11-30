@@ -44,3 +44,14 @@ C(514,3) = 22,548,544 組の完全 3 点列挙で bad=0
   (h=9 奇では Payne/Cherowitzo/Adelaide 等の非単項既知 hyperoval の
   単項表現の可能性を含む)。K1482 §5 の Glynn (1982) 一次資料確認も未解決のまま。
 - 一般 h への外挿はしない。次は q=1024 (h=10)・q=2048 (h=11)。
+
+
+## K1485 による erratum と帰属確定 (2026-11-30)
+
+K1485 (research/experiments/ag2q-mono-hyperoval-oequivalence-20261130/) により、
+本項の「古典族を超える (beyond-classical)」指数は**すべて既知構成の
+正規化同値表現**と確定した (erratum)。q=512 の全 27 指数は T2^1/T2^2/T2^4 translation 軌道・Segre{6,86,102,410,426,506}・Glynn{46,100,160,352,412,466} の 5 軌道で完全被覆され、beyond-classical 7 逆元対はすべて translation 2^i 軌道の六変換要素である。
+新規 hyperoval 類型は存在せず、Glynn (1982) Theorem 2.14 (h ≤ 28 は既知構成のみ)
+と完全整合 (h={5..10} の計算的確認)。判定根拠は census member 集合が
+既知構成 seed の Theorem 2.13 六変換 {n, 1/n, 1−n, 1/(1−n), n/(n−1), (n−1)/n}
+(mod q−1) 閉包と精確一致すること (probe 6 / verify 12 checks ALL_OK・2 走 byte 同一)。
