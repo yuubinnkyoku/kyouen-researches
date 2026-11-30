@@ -1,0 +1,13 @@
+CHECK 01 q=32: census 全 11 member が既知 seed の六変換に直接一致 (brute-force inverse): OK
+CHECK 02 q=32: 六変換閉包 ⊆ census (既知構成は新 member を生まない): OK
+CHECK 03 q=64: census 全 3 member が既知 seed の六変換に直接一致 (brute-force inverse): OK
+CHECK 04 q=64: 六変換閉包 ⊆ census (既知構成は新 member を生まない): OK
+CHECK 05 q=128: census 全 23 member が既知 seed の六変換に直接一致 (brute-force inverse): OK
+CHECK 06 q=128: 六変換閉包 ⊆ census (既知構成は新 member を生まない): OK
+CHECK 07 q=256: census 全 9 member が既知 seed の六変換に直接一致 (brute-force inverse): OK
+CHECK 08 q=256: 六変換閉包 ⊆ census (既知構成は新 member を生まない): OK
+CHECK 09 q=512: census 全 27 member が既知 seed の六変換に直接一致 (brute-force inverse): OK
+CHECK 10 q=512: 六変換閉包 ⊆ census (既知構成は新 member を生まない): OK
+CHECK 11 q=1024: census 全 9 member が既知 seed の六変換に直接一致 (brute-force inverse): OK
+CHECK 12 q=1024: 六変換閉包 ⊆ census (既知構成は新 member を生まない): OK
+VERIFY K1485 ALL_OK checks=12 errors=0
