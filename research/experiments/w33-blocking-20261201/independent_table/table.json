@@ -1,0 +1,471 @@
+{
+  "title": "Cross-board blocking number tau = |P| - K for uniform boards in kyouen-researches",
+  "generated": "2026-12-01",
+  "generator": "research/experiments/w33-blocking-20261201/independent_table (read-only pass over recorded artifacts + one new 2^N check)",
+  "conventions": {
+    "board": "finite point set P with a family of blocks, uniform of block size L (all blocks have exactly L points)",
+    "s": "largest number of points a block may hold; S is safe iff |S cap B| <= s for every block B",
+    "K": "maximum safe size at s = L - 1",
+    "tau": "blocking number = minimum size of a set C meeting every block",
+    "extremal": "number of sets of size exactly K = number of minimum blocking sets",
+    "uniform_requirement": "the identity tau = |P| - K needs s = L - 1 exactly; a single L exists only for uniform boards"
+  },
+  "identity": {
+    "statement": "For a uniform board of block size L and s = L - 1: K = |P| - tau, and the sets attaining K are exactly the complements of the minimum blocking sets.",
+    "chain": [
+      "|S cap B| = L  <=>  S cap B = B  <=>  B subset of S   (because |B| = L)",
+      "hence  (|S cap B| <= L-1 for all B)  <=>  (no block is contained in S)",
+      "B subset of S  <=>  B cap (P \\ S) = empty,  hence  (no block contained in S)  <=>  (P \\ S meets every block)",
+      "so  S safe at s = L-1  <=>  C = P \\ S is blocking"
+    ],
+    "why_K_equals_N_minus_tau": [
+      "S -> P \\ S is an involution of 2^P with |P \\ S| = N - |S|, so it maps the safe family onto the blocking family and reverses inclusion",
+      "inclusion-maximal safe sets <-> inclusion-minimal blocking sets",
+      "max |S| over safe sets = N - min |C| over blocking sets, i.e. K = N - tau",
+      "a maximum-size safe set is automatically inclusion-maximal, and a minimum-size blocking set automatically inclusion-minimal, so the size-extremal sets and the inclusion-extremal sets coincide on this level",
+      "hence #{S : |S| = K} = #{C : |C| = tau}"
+    ],
+    "per_size_mirror": "#{maximal safe sets of size m} = #{minimal blocking sets of size N - m} for every m",
+    "scope_limits": [
+      "s >= L makes the game vacuous (every subset safe, K = |P|, the identity would wrongly give tau = 0)",
+      "s < L - 1 corresponds to the complement of a t-fold blocking problem with t = L - s >= 2, not to the blocking number",
+      "non-uniform boards are excluded: with a fixed s, '|S cap B| <= s' equals 'no block inside S' only when s = |B| - 1 for every block"
+    ],
+    "repo_formulation_match": [
+      "K1365: |S cap B| <= s  <=>  |C cap B| >= L - s, so s-safe complement <-> (L-s)-fold blocking; s = L-1 is the ordinary blocking case",
+      "K1369: per-size equality of maximal-safe and minimal-blocking counts on 4 boards; this file adds the size-extremal conclusion K = |P| - tau"
+    ]
+  },
+  "marks_legend": {
+    "a": "directly recorded: a labelled value in a recorded artifact (field max_size / max_safe_size / maximum_safe_size, a K_s entry K_3/K_4/K_5, an explicit statement of the maximum safe size, or an enumerated minimum-blocking list)",
+    "b": "derived by the identity from the recorded K of the same row: tau = |P| - K",
+    "c": "cheaply derived from a recorded maximal-safe-size distribution: K = largest key of maximal_by_size / SIZE maximal column (also used for #extremal read off that key when the blocking side was not enumerated)",
+    "d": "missing from the repo; such boards appear in the gaps list instead of a row"
+  },
+  "rows": [
+    {
+      "board": "PG(2,2)",
+      "family": "projective plane q=2 (Fano)",
+      "n_points": 7,
+      "L": 3,
+      "s": 2,
+      "K": 4,
+      "tau": 3,
+      "n_extremal": 7,
+      "marks": {"K": "a", "tau": "b", "extremal": "c"},
+      "recorded_maximal_spectrum": {"4": 7},
+      "evidence": {
+        "K": [{"path": "research/experiments/s-parameter-kyouen-20261125/output/grundy_general.json", "locator": "games[] name PG2(2)_s2 -> max_size = 4"}],
+        "extremal": [
+          {"path": "research/experiments/s-parameter-kyouen-20261125/output/grundy_general.json", "locator": "games[] name PG2(2)_s2 -> maximal_by_size = {4: 7}"},
+          {"path": "research/experiments/gq22-spread-blocking-20261201/output/small_boards.json", "locator": "key 'PG(2,2)|s=2' -> maximal_by_size {4: 7}"}
+        ],
+        "tau": [{"path": "research/experiments/w33-blocking-20261201/independent_table/identity_check.json", "locator": "recomputed here (b = 7 = 3, block = line)"}]
+      },
+      "verified_here": true,
+      "notes": "tau = L = 3 and #extremal = b = 7 (minimum blocking sets are the lines)"
+    },
+    {
+      "board": "PG(2,3)",
+      "family": "projective plane q=3",
+      "n_points": 13,
+      "L": 4,
+      "s": 3,
+      "K": 9,
+      "tau": 4,
+      "n_extremal": 13,
+      "marks": {"K": "a", "tau": "a", "extremal": "a"},
+      "recorded_maximal_spectrum": {"9": 13, "7": 234},
+      "recorded_minimal_blocking_spectrum": {"4": 13, "6": 234},
+      "evidence": {
+        "K": [
+          {"path": "research/knowledge/items/K1356-pg2q3-s3-complete-spectrum.md", "locator": "evidence: '最大安全サイズ 9'; 極大 7 が 234 / 9 が 13"},
+          {"path": "research/experiments/pg2q3-blocking-duality-20261128/output/minimal_blocking.json", "locator": "maximal_safe_s3_by_size = {9: 13, 7: 234}"}
+        ],
+        "extremal": [{"path": "research/experiments/pg2q3-blocking-duality-20261128/output/minimal_blocking.json", "locator": "maximal_safe_s3_by_size['9'] = 13"}],
+        "tau": [{"path": "research/experiments/pg2q3-blocking-duality-20261128/output/minimal_blocking.json", "locator": "minimal_blocking_by_size = {4: 13, 6: 234} -> tau = 4"}]
+      },
+      "verified_here": true,
+      "notes": "tau = L = 4 and #extremal = b = 13; non-line minimum blocking size 6 recorded (K1369)"
+    },
+    {
+      "board": "PG(2,4)",
+      "family": "projective plane q=4",
+      "n_points": 21,
+      "L": 5,
+      "s": 4,
+      "K": 16,
+      "tau": 5,
+      "n_extremal": 21,
+      "marks": {"K": "a", "tau": "a", "extremal": "a"},
+      "recorded_maximal_spectrum": {"16": 21, "14": 360, "13": 10080, "12": 280},
+      "recorded_minimal_blocking_spectrum": {"5": 21, "7": 360, "8": 10080, "9": 280},
+      "evidence": {
+        "K": [
+          {"path": "research/experiments/s-parameter-kyouen-20261125/output/grundy_general.json", "locator": "games[] name PG2(4)_s4 -> max_size = 16"},
+          {"path": "research/knowledge/items/K1340-pg2q4-s4-grundy-decomposition.md", "locator": "極大数 {16:21, 14:360, 13:10080, 12:280}"}
+        ],
+        "extremal": [{"path": "research/experiments/pg2q4-blocking-duality-20261128/output/minimal_blocking.json", "locator": "maximal_safe_s4_by_size['16'] = 21"}],
+        "tau": [{"path": "research/experiments/pg2q4-blocking-duality-20261128/output/minimal_blocking.json", "locator": "minimal_blocking_by_size = {5: 21, 7: 360, 8: 10080, 9: 280} -> tau = 5"}]
+      },
+      "verified_here": false,
+      "notes": "tau = L = 5 and #extremal = b = 21 (K1366 walks all 2^21 subsets on both sides)"
+    },
+    {
+      "board": "AG(2,3)",
+      "family": "affine plane q=3",
+      "n_points": 9,
+      "L": 3,
+      "s": 2,
+      "K": 4,
+      "tau": 5,
+      "n_extremal": 54,
+      "marks": {"K": "a", "tau": "a", "extremal": "a"},
+      "recorded_maximal_spectrum": {"4": 54},
+      "recorded_minimal_blocking_spectrum": {"5": 54},
+      "evidence": {
+        "K": [{"path": "research/experiments/s-parameter-kyouen-20261125/output/grundy_general.json", "locator": "games[] name AG2(3)_s2 -> max_size = 4"}],
+        "extremal": [{"path": "research/experiments/gq22-spread-blocking-20261201/independent_luniform/output/bruteforce_results.json", "locator": "ag2q3_boundary_s2.maximal_by_size = {4: 54}"}],
+        "tau": [{"path": "research/experiments/gq22-spread-blocking-20261201/independent_luniform/output/bruteforce_results.json", "locator": "ag2q3_boundary_s2.minimal_blocking_sizes = {5: 54}; complements_equal_minimal_blocking = true"}]
+      },
+      "verified_here": true,
+      "notes": "tau = 5 > L = 3, so the minimum blocking sets are not the 12 lines; 54 of them"
+    },
+    {
+      "board": "AG(2,4)",
+      "family": "affine plane q=4",
+      "n_points": 16,
+      "L": 4,
+      "s": 3,
+      "K": 9,
+      "tau": 7,
+      "n_extremal": 1120,
+      "marks": {"K": "a", "tau": "a", "extremal": "a"},
+      "recorded_maximal_spectrum": {"9": 1120, "8": 120},
+      "recorded_minimal_blocking_spectrum": {"7": 1120, "8": 120},
+      "evidence": {
+        "K": [{"path": "research/experiments/s-parameter-kyouen-20261125/output/grundy_general.json", "locator": "games[] name AG2(4)_s3 -> max_size = 9"}],
+        "extremal": [{"path": "research/experiments/ag2q4-blocking-duality-20261128/output/minimal_blocking.json", "locator": "maximal_safe_s3_by_size['9'] = 1120"}],
+        "tau": [{"path": "research/experiments/ag2q4-blocking-duality-20261128/output/minimal_blocking.json", "locator": "minimal_blocking_by_size = {7: 1120, 8: 120} -> tau = 7"}]
+      },
+      "verified_here": true,
+      "notes": "tau = 7 = q + sqrt(q) + 1 for q=4 (Bose-Burton bound attained, K1367)"
+    },
+    {
+      "board": "AG(2,5)",
+      "family": "affine plane q=5",
+      "n_points": 25,
+      "L": 5,
+      "s": 4,
+      "K": 16,
+      "tau": 9,
+      "n_extremal": 28375,
+      "marks": {"K": "a", "tau": "a", "extremal": "a"},
+      "recorded_maximal_spectrum": {"16": 28375, "15": 6600, "14": 1500},
+      "recorded_minimal_blocking_spectrum": {"9": 28375, "10": 6600, "11": 1500},
+      "evidence": {
+        "K": [
+          {"path": "research/knowledge/items/K1364-ag2q5-s4-grundy-decomposition.md", "locator": "極大サイズは 14 (1,500), 15 (6,600), 16 (28,375)"},
+          {"path": "research/knowledge/items/K1365-blocking-duality.md", "locator": "'最大安全サイズ 16'"}
+        ],
+        "extremal": [{"path": "research/experiments/ag2q5-s4-20261128/output/gsize_ag2q5_s4.txt", "locator": "SIZE 16 28375 28375 28375"}],
+        "tau": [{"path": "research/knowledge/items/K1369-blocking-duality-four-boards.md", "locator": "極小ブロッキング 9 が 28,375 / 10 が 6,600 / 11 が 1,500"}]
+      },
+      "verified_here": false,
+      "notes": "25 points, 16,249,926 safe positions; tau = 9 > L = 5"
+    },
+    {
+      "board": "AG(3,2) = S(3,4,8)",
+      "family": "affine geometry 3-(8,4,1)",
+      "n_points": 8,
+      "L": 4,
+      "s": 3,
+      "K": 4,
+      "tau": 4,
+      "n_extremal": 56,
+      "marks": {"K": "a", "tau": "b", "extremal": "c"},
+      "recorded_maximal_spectrum": {"4": 56},
+      "evidence": {
+        "K": [{"path": "research/knowledge/items/K1293-design-kyouen-witt.md", "locator": "table column K_3 = 4"}],
+        "extremal": [{"path": "research/experiments/design-kyouen-witt-20261125/output/grundy_ag32.txt", "locator": "SIZE 4 56 56 56; SAFE 149"}],
+        "tau": [{"path": "research/experiments/w33-blocking-20261201/independent_table/identity_check.json", "locator": "recomputed here: min blocking 4 with 56 sets"}]
+      },
+      "verified_here": true,
+      "notes": "tau = L = 4 but #extremal = 56 > b = 14: distinct planes of AG(3,2) are parallel or meet in a line, so no single plane blocks; non-block minimum blocking sets exist"
+    },
+    {
+      "board": "AG(4,2) = S(3,4,16)",
+      "family": "affine geometry 3-(16,4,1)",
+      "n_points": 16,
+      "L": 4,
+      "s": 3,
+      "K": 6,
+      "tau": 10,
+      "n_extremal": 448,
+      "marks": {"K": "a", "tau": "b", "extremal": "c"},
+      "recorded_maximal_spectrum": {"6": 448},
+      "evidence": {
+        "K": [{"path": "research/knowledge/items/K1293-design-kyouen-witt.md", "locator": "table column K_3 = 6"}],
+        "extremal": [{"path": "research/experiments/design-kyouen-witt-20261125/output/grundy_ag42.txt", "locator": "SIZE 6 448 448 448; SAFE 5513"}],
+        "tau": [{"path": "research/experiments/w33-blocking-20261201/independent_table/identity_check.json", "locator": "recomputed here: min blocking 10 with 448 sets"}]
+      },
+      "verified_here": true,
+      "notes": "K = 6 is the K_3 value of K1293; tau = 10 is inferred and confirmed by the 2^16 sweep in this directory"
+    },
+    {
+      "board": "W_11 = S(4,5,11)",
+      "family": "biplane 4-(11,5,1)",
+      "n_points": 11,
+      "L": 5,
+      "s": 4,
+      "K": 6,
+      "tau": 5,
+      "n_extremal": 66,
+      "marks": {"K": "a", "tau": "b", "extremal": "c"},
+      "recorded_maximal_spectrum": {"6": 66},
+      "evidence": {
+        "K": [{"path": "research/knowledge/items/K1293-design-kyouen-witt.md", "locator": "table column K_4 = 6"}],
+        "extremal": [{"path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w11_s4.txt", "locator": "SIZE 6 66 66 66; SAFE 1024"}],
+        "tau": [{"path": "research/experiments/w33-blocking-20261201/independent_table/identity_check.json", "locator": "recomputed here: min blocking 5 with 66 sets = the 66 blocks"}]
+      },
+      "verified_here": true,
+      "notes": "tau = L = 5 and #extremal = b = 66"
+    },
+    {
+      "board": "W_12 = S(5,6,12)",
+      "family": "Witt design 5-(12,6,1)",
+      "n_points": 12,
+      "L": 6,
+      "s": 5,
+      "K": 6,
+      "tau": 6,
+      "n_extremal": 792,
+      "marks": {"K": "a", "tau": "b", "extremal": "c"},
+      "recorded_maximal_spectrum": {"6": 792},
+      "evidence": {
+        "K": [{"path": "research/knowledge/items/K1293-design-kyouen-witt.md", "locator": "table column K_5 = 6"}],
+        "extremal": [{"path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w12_s5.txt", "locator": "SIZE 6 792 792 792; SAFE 2378"}],
+        "tau": [{"path": "research/experiments/w33-blocking-20261201/independent_table/identity_check.json", "locator": "recomputed here: min blocking 6 with 792 sets"}]
+      },
+      "verified_here": true,
+      "notes": "tau = L = 6 but #extremal = 792 > b = 132; since C(12,6) = 924 = 132 + 792, a 6-set is blocking iff it is not a block"
+    },
+    {
+      "board": "W_22 = S(3,6,22)",
+      "family": "Witt design 3-(22,6,1)",
+      "n_points": 22,
+      "L": 6,
+      "s": 5,
+      "K": 15,
+      "tau": 7,
+      "n_extremal": 352,
+      "marks": {"K": "a", "tau": "a", "extremal": "a"},
+      "recorded_maximal_spectrum": {"15": 352, "12": 22176, "11": 1344},
+      "recorded_minimal_blocking_spectrum": {"7": 352},
+      "evidence": {
+        "K": [{"path": "research/knowledge/items/K1293-design-kyouen-witt.md", "locator": "table column K_5 = 15"}],
+        "extremal": [
+          {"path": "research/experiments/s-parameter-kyouen-20261125/output/stats_w22_s5.txt", "locator": "SIZE 15 352 352 352"},
+          {"path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w22_s5.txt", "locator": "SIZE 15 352 352 352"}
+        ],
+        "tau": [
+          {"path": "research/knowledge/items/K1376-w22-s5-layer-structure.md", "locator": "heptad（ブロッキング 7 点集合）352 個、その補集合が終端 15-cap"},
+          {"path": "research/knowledge/items/K1382-design-parity-census.md", "locator": "C(22,7) の全列挙で max hexad 交わり <= 3 は 352 個のみ"}
+        ]
+      },
+      "verified_here": false,
+      "notes": "tau = 7 > L = 6; the 352 minimum blocking sets (heptads) are the complements of the 352 maximal 15-caps"
+    },
+    {
+      "board": "W_23 = S(4,7,23)",
+      "family": "Witt design 4-(23,7,1)",
+      "n_points": 23,
+      "L": 7,
+      "s": 6,
+      "K": 16,
+      "tau": 7,
+      "n_extremal": 253,
+      "marks": {"K": "c", "tau": "b", "extremal": "c"},
+      "recorded_maximal_spectrum": {"16": 253, "12": 16744},
+      "evidence": {
+        "K": [
+          {"path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w23_s6.txt", "locator": "SIZE 16 253 253 253 (largest maximal size = 16); SAFE 4211048"},
+          {"path": "research/knowledge/items/K1385-w23-s56-game.md", "locator": "s=6 極大スペクトル 12: 16,744 / 16: 253"}
+        ],
+        "extremal": [{"path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w23_s6.txt", "locator": "SIZE 16 253 253 253 -> maximal = 253"}],
+        "tau": [{"path": "research/experiments/w33-blocking-20261201/independent_table/TABLE.md", "locator": "identity, tau = 23 - 16; sanity: tau = L = 7 and #extremal = b = 253"}]
+      },
+      "verified_here": false,
+      "notes": "tau = L = 7 and #extremal = b = 253 (complements of the 253 heptads); no independent minimum-blocking enumeration recorded"
+    },
+    {
+      "board": "W_24 = S(5,8,24)",
+      "family": "Witt design 5-(8,24)",
+      "n_points": 24,
+      "L": 8,
+      "s": 7,
+      "K": 13,
+      "tau": 11,
+      "n_extremal": 30912,
+      "marks": {"K": "c", "tau": "b", "extremal": "c"},
+      "recorded_maximal_spectrum": {"13": 30912, "12": 1020096},
+      "evidence": {
+        "K": [
+          {"path": "research/experiments/witt-s-spectrum-20261125/output/spectrum.json", "locator": "s.7.maximal_sizes = {12: 1020096, 13: 30912} (largest = 13)"},
+          {"path": "research/experiments/design-kyouen-witt-20261125/output/grundy_w24_s7.txt", "locator": "SIZE 13 30912 30912 30912"},
+          {"path": "research/knowledge/items/K1342-w24-s7-grundy-decomposition.md", "locator": "k=13 row: 30,912, all maximal"}
+        ],
+        "extremal": [{"path": "research/knowledge/items/K1350-w24-s7-size-ladder-subset-census.md", "locator": "k=13: 30,912 終端；T_13 = 30,912 極大 13-cap"}],
+        "tau": [{"path": "research/experiments/w33-blocking-20261201/independent_table/TABLE.md", "locator": "identity, tau = 24 - 13; no minimum-blocking enumeration recorded"}]
+      },
+      "verified_here": false,
+      "notes": "mixed maximal spectrum: 1,020,096 maximal 12-caps plus 30,912 maximal 13-caps; the total number of inclusion-minimal blocking sets is 1,051,008, but #extremal (at size K) is 30,912"
+    },
+    {
+      "board": "doily = GQ(2,2) = W(3,2)",
+      "family": "generalised quadrangle",
+      "n_points": 15,
+      "L": 3,
+      "s": 2,
+      "K": 10,
+      "tau": 5,
+      "n_extremal": 6,
+      "marks": {"K": "a", "tau": "a", "extremal": "a"},
+      "recorded_maximal_spectrum": {"10": 6, "9": 15, "8": 60, "6": 10},
+      "recorded_minimal_blocking_spectrum": {"5": 6, "6": 15, "7": 60, "9": 10},
+      "evidence": {
+        "K": [
+          {"path": "research/knowledge/items/K1461-gq22-blocking-number-and-s1-parity.md", "locator": "系 1a (proved): 直線を含まない集合の最大サイズは 10、極値は ovoid の補集合 6 個"},
+          {"path": "research/experiments/gq22-spread-blocking-20261201/output/doily_spectrum.json", "locator": "s2.maximal_by_size = {6:10, 8:60, 9:15, 10:6}"}
+        ],
+        "extremal": [{"path": "research/experiments/gq22-spread-blocking-20261201/output/doily_spectrum.json", "locator": "s2.maximal_by_size['10'] = 6"}],
+        "tau": [{"path": "research/knowledge/items/K1461-gq22-blocking-number-and-s1-parity.md", "locator": "命題 1 (proved): blocking number 5, equality iff ovoid, exactly 6 ovoids"}]
+      },
+      "verified_here": true,
+      "notes": "the only row where both K and tau are proved: 3b >= 15 incidence bound with equality rigidity; minimum blocking sets = the 6 ovoids"
+    },
+    {
+      "board": "3x3 rook (rows+columns)",
+      "family": "3x3 grid with the 3 rows and 3 columns as blocks",
+      "n_points": 9,
+      "L": 3,
+      "s": 2,
+      "K": 6,
+      "tau": 3,
+      "n_extremal": 6,
+      "marks": {"K": "c", "tau": "b", "extremal": "c"},
+      "recorded_maximal_spectrum": {"6": 6, "5": 9},
+      "evidence": {
+        "K": [
+          {"path": "research/experiments/gq22-spread-blocking-20261201/output/small_boards.json", "locator": "key 'grid3x3|s=2' -> maximal_by_size = {5: 9, 6: 6} (largest = 6)"},
+          {"path": "research/knowledge/items/K1462-gq22-kouen-spectrum-and-small-board-catalog.md", "locator": "catalogue row: 3x3 rook, 9 points, s=2, 極大 5 (9)・6 (6)"}
+        ],
+        "extremal": [{"path": "research/experiments/gq22-spread-blocking-20261201/independent_grid33/result_s2.json", "locator": "n_safe 265, max_grundy 3 (independent recomputation of the same board)"}],
+        "tau": [{"path": "research/experiments/w33-blocking-20261201/independent_table/identity_check.json", "locator": "recomputed here: min blocking 3 with 6 sets (the permutation matrices)"}]
+      },
+      "verified_here": true,
+      "notes": "tau = L = 3; the 6 minimum blocking sets are the 3x3 permutation (transversal) matrices"
+    },
+    {
+      "board": "M(3) inversive plane",
+      "family": "3-(10,4,1) inversive plane of order 3",
+      "n_points": 10,
+      "L": 4,
+      "s": 3,
+      "K": 5,
+      "tau": 5,
+      "n_extremal": 72,
+      "marks": {"K": "a", "tau": "b", "extremal": "c"},
+      "recorded_maximal_spectrum": {"5": 72},
+      "evidence": {
+        "K": [{"path": "research/experiments/finite-field-kyouen-20261120/output/inv_grundy_q34.json", "locator": "[q=3] -> max_safe_size = 5, min_maximal_size = 5 (graded), circle_size 4, 30 circles"}],
+        "extremal": [{"path": "research/experiments/finite-field-kyouen-20261120/output/grundy_q3.txt", "locator": "SIZE 5 72 72 72; SAFE 428"}],
+        "tau": [{"path": "research/experiments/w33-blocking-20261201/independent_table/identity_check.json", "locator": "recomputed here on a from-scratch PGL(2,9) model: min blocking 5 with 72 sets"}]
+      },
+      "verified_here": true,
+      "notes": "the recorded game forbids 4 cocircular points, which for q=3 equals 'no circle inside S' because circles have 4 points; for q >= 4 this is NOT s = L-1 (see gaps)"
+    },
+    {
+      "board": "2x2x2 coplanar cube",
+      "family": "8 cube vertices, 12 coplanar 4-sets as blocks",
+      "n_points": 8,
+      "L": 4,
+      "s": 3,
+      "K": 5,
+      "tau": 3,
+      "n_extremal": 8,
+      "marks": {"K": "a", "tau": "b", "extremal": "c"},
+      "recorded_maximal_spectrum": {"5": 8, "4": 24},
+      "evidence": {
+        "K": [{"path": "research/experiments/cube-coplanar-q4-20261024/results.json", "locator": "rule 'forbid four coplanar vertices' -> maximum_safe_size = 5; forbidden4 = 12; safe_states = 159"}],
+        "extremal": [{"path": "research/experiments/cube-coplanar-q4-20261024/results.json", "locator": "maximal_sizes = {4: 24, 5: 8} -> count at size 5 is 8"}],
+        "tau": [{"path": "research/experiments/w33-blocking-20261201/independent_table/identity_check.json", "locator": "recomputed here: min blocking 3 with 8 sets"}]
+      },
+      "verified_here": true,
+      "notes": "the only uniform board in the coplanar-cube family (for q >= 5 the blocks are not all the same size, so no single L exists)"
+    }
+  ],
+  "consistency": {
+    "dual_recorded_rows": [
+      {"board": "AG(2,3)", "maximal_safe": {"4": 54}, "minimal_blocking": {"5": 54}, "verdict": "consistent"},
+      {"board": "PG(2,3)", "maximal_safe": {"9": 13, "7": 234}, "minimal_blocking": {"4": 13, "6": 234}, "verdict": "consistent"},
+      {"board": "PG(2,4)", "maximal_safe": {"16": 21, "14": 360, "13": 10080, "12": 280}, "minimal_blocking": {"5": 21, "7": 360, "8": 10080, "9": 280}, "verdict": "consistent"},
+      {"board": "AG(2,4)", "maximal_safe": {"9": 1120, "8": 120}, "minimal_blocking": {"7": 1120, "8": 120}, "verdict": "consistent"},
+      {"board": "AG(2,5)", "maximal_safe": {"16": 28375, "15": 6600, "14": 1500}, "minimal_blocking": {"9": 28375, "10": 6600, "11": 1500}, "verdict": "consistent"},
+      {"board": "doily", "maximal_safe": {"10": 6, "9": 15, "8": 60, "6": 10}, "minimal_blocking": {"5": 6, "6": 15, "7": 60, "8": 0, "9": 10}, "verdict": "consistent"},
+      {"board": "W_22", "maximal_safe": {"15": 352, "12": 22176, "11": 1344}, "minimal_blocking": {"7": 352}, "verdict": "consistent on the extremal size; the other minimal-blocking sizes are not catalogued"}
+    ],
+    "inconsistent_rows": [],
+    "extremal_vs_total_trap": [
+      "on mixed-spectrum boards #extremal counts only the largest maximal size, while the total number of inclusion-minimal blocking sets equals the total maximal-safe count",
+      "PG(2,3): #extremal 13 vs total 247",
+      "PG(2,4): #extremal 21 vs total 10741",
+      "AG(2,4): #extremal 1120 vs total 1240",
+      "AG(2,5): #extremal 28375 vs total 36475",
+      "doily: #extremal 6 vs total 91",
+      "W_22: #extremal 352 vs total 23872",
+      "W_23: #extremal 253 vs total 16997",
+      "W_24: #extremal 30912 vs total 1051008",
+      "comparing a total with #extremal looks like an inconsistency but is not one"
+    ],
+    "single_sided_rows": ["AG(3,2)", "AG(4,2)", "W_11", "W_12", "W_23", "W_24", "PG(2,2)", "3x3 rook", "M(3)", "2x2x2 cube"],
+    "superseded_claim_note": "K1348 k=12 row / K1342 evidence once listed W_24 dodecads as maximal at s=7; K1350's full DP shows they are non-maximal (G=1) and the 1,020,096 maximal 12-caps are others. The table uses the corrected numbers; K = 13 and #extremal = 30,912 are unaffected."
+  },
+  "verification": {
+    "script": "research/experiments/w33-blocking-20261201/independent_table/verify_identity.py",
+    "output": "research/experiments/w33-blocking-20261201/independent_table/identity_check.json",
+    "what": "enumerates all 2^N subsets, checks (|S cap B| <= L-1 for all B) <=> (no block inside S) <=> (complement blocking) for every subset, recomputes K, tau, #extremal and both size distributions",
+    "boards_checked": 12,
+    "boards": ["PG(2,2)", "PG(2,3)", "AG(2,3)", "AG(2,4)", "AG(3,2)", "AG(4,2)", "W_11", "W_12", "3x3 rook", "doily", "2x2x2 coplanar cube", "M(3)"],
+    "mismatches": 0,
+    "all_identity_checks_pass": true,
+    "all_recorded_values_reproduced": true,
+    "not_checked_here": ["PG(2,4)", "AG(2,5)", "W_22", "W_23", "W_24"]
+  },
+  "gaps": [
+    {"board": "PG(2,5)", "family": "projective plane q=5", "n_points": 31, "L": 6, "s_required": 5, "recorded_instead": "s=2 (grundy_general.json [PG2(5)_s2], 41572 caps, maximal {6: 3100}); s=3 (grundy_pg2q5_s3.txt, K1361, 7906892 positions, maximal 9/10/11)", "reason": "both s < 5, so the complements are 3-fold / 2-fold blocking sets", "evidence": ["research/experiments/s-parameter-kyouen-20261125/output/grundy_general.json", "research/experiments/s-parameter-kyouen-20261125/output/grundy_pg2q5_s3.txt"]},
+    {"board": "PG(2,7)", "family": "projective plane q=7", "n_points": 57, "L": 8, "s_required": 7, "recorded_instead": "s=2 (grundy_pg2q7_s2.txt, 2446460 caps, maximal {6: 625632, 8: 16758})", "reason": "only s=2 recorded; no s >= 3 data", "evidence": ["research/experiments/pg2q7-cap-game-20261125/output/grundy_pg2q7_s2.txt"]},
+    {"board": "PG(2,8)", "family": "projective plane q=8", "n_points": 73, "L": 9, "s_required": 8, "recorded_instead": "s=2 census only (census_pg2q8.txt, 19550350 caps, maximal {6, 10})", "reason": "census at s=2, different s", "evidence": ["research/experiments/pg2q8-cap-game-20261125/output/census_pg2q8.txt"]},
+    {"board": "PG(2,9)", "family": "projective plane q=9", "n_points": 91, "L": 10, "s_required": 9, "recorded_instead": "s=2 census only (K1352, 128917712 caps, maximal {6, 7, 8, 10})", "reason": "census at s=2, different s", "evidence": ["research/knowledge/items/K1352-pg2q9-complete-size-classification.md"]},
+    {"board": "AG(2,2)", "family": "affine plane q=2", "n_points": 4, "L": 2, "s_required": 1, "recorded_instead": "s=2 only (grundy_general.json [AG2(2)_s2]), which is the vacuous s=L game (all 16 subsets safe, maximal {4: 1})", "reason": "s=1 never computed; the recorded game is vacuous", "evidence": ["research/experiments/s-parameter-kyouen-20261125/output/grundy_general.json"]},
+    {"board": "AG(2,7)", "family": "affine plane q=7", "n_points": 49, "L": 7, "s_required": 6, "recorded_instead": "s=2 (stats_ag2q7_s2.txt, 1108724, maximal {6, 7, 8})", "reason": "s=2 only", "evidence": ["research/experiments/s-parameter-kyouen-20261125/output/stats_ag2q7_s2.txt"]},
+    {"board": "AG(2,8)", "family": "affine plane q=8", "n_points": 64, "L": 8, "s_required": 7, "recorded_instead": "s=2 (census_ag2q8.txt, 9136801, maximal {6, 8, 10})", "reason": "s=2 only", "evidence": ["research/experiments/pg2q8-cap-game-20261125/output/census_ag2q8.txt"]},
+    {"board": "AG(2,9)", "family": "affine plane q=9", "n_points": 81, "L": 9, "s_required": 8, "recorded_instead": "s=2 (ag2q9_spectrum.json, K1354, 63277282, maximal {6..10})", "reason": "s=2 only", "evidence": ["research/experiments/ag2q9-cap-game-20261128/output/ag2q9_spectrum.json"]},
+    {"board": "AG(2,11)", "family": "affine plane q=11", "n_points": 121, "L": 11, "s_required": 10, "recorded_instead": "s=2 cone data (cq11.json, max_g 3, cone maximal counts 7-12)", "reason": "s=2 only; the board is built in-script, no board_ag2q11.txt", "evidence": ["research/experiments/ag2q13-childprofile-determinacy-20261128/out/cq11.json"]},
+    {"board": "AG(2,13)", "family": "affine plane q=13", "n_points": 169, "L": 13, "s_required": 12, "recorded_instead": "s=2 cone data (cq13.json, max_g 5)", "reason": "s=2 only; board built in-script", "evidence": ["research/experiments/ag2q13-childprofile-determinacy-20261128/out/cq13.json"]},
+    {"board": "W(3,3) = GQ(3,3)", "family": "generalised quadrangle 40 points, 40 lines of 4", "n_points": 40, "L": 4, "s_required": 3, "recorded_instead": "s=1 complete spectrum (w33_s1_spectrum.json, K1463, 40055 positions, maximal {4: 90, 7: 2880})", "reason": "s=1 only; K1463's 限界 states that s=3 remains uncomputed (reducible to enumerating minimal blocking sets)", "evidence": ["research/experiments/w33-ovoid-20261201/output/w33_s1_spectrum.json", "research/knowledge/items/K1463-w33-s1-partial-ovoid-spectrum.md"]},
+    {"board": "M(4) inversive plane", "family": "3-(17,5,1)", "n_points": 17, "L": 5, "s_required": 4, "recorded_instead": "s=3 (inv_grundy_q34.json [q=4]: 4914 positions, max_safe_size 5)", "reason": "recorded game forbids 4 cocircular points, i.e. s=3 < L-1=4", "evidence": ["research/experiments/finite-field-kyouen-20261120/output/inv_grundy_q34.json"]},
+    {"board": "M(5) inversive plane", "family": "3-(26,6,1)", "n_points": 26, "L": 6, "s_required": 5, "recorded_instead": "s=3 (grundy_q5_recheck.txt, 47152 positions, maximal {5: 10400, 6: 5200})", "reason": "s=3 < 5", "evidence": ["research/experiments/finite-field-kyouen-20261120/output/grundy_q5_recheck.txt"]},
+    {"board": "M(7) inversive plane", "family": "3-(50,8,1)", "n_points": 50, "L": 8, "s_required": 7, "recorded_instead": "s=3 (grundy_q7.txt, 2551236 positions)", "reason": "s=3 < 7", "evidence": ["research/experiments/finite-field-kyouen-20261120/output/grundy_q7.txt"]},
+    {"board": "M(8) inversive plane", "family": "3-(65,9,1)", "n_points": 65, "L": 9, "s_required": 8, "recorded_instead": "s=3 (grundy_q8.txt, 15665794 positions)", "reason": "s=3 < 8", "evidence": ["research/experiments/finite-field-kyouen-20261120/output/grundy_q8.txt"]},
+    {"board": "M(9) inversive plane", "family": "3-(82,10,1)", "n_points": 82, "L": 10, "s_required": 9, "recorded_instead": "s=3 (grundy_q9.txt, 88504364 positions)", "reason": "s=3 < 9", "evidence": ["research/experiments/finite-field-kyouen-20261120/output/grundy_q9.txt"]},
+    {"board": "Suzuki-Tits inversive plane, order 8", "family": "3-(65,9,1)", "n_points": 65, "L": 9, "s_required": 8, "recorded_instead": "s=3 (grundy_tits_q8.txt, 15694914 positions)", "reason": "s=3 < 8", "evidence": ["research/experiments/finite-field-kyouen-20261120/output/grundy_tits_q8.txt"]}
+  ],
+  "excluded_boards": [
+    {"boards": "integer-lattice Kyouen boards (n x m grids, cubes with q >= 5, prisms, 3x3x3, ...)", "reason": "non-uniform block sizes: with a fixed s = q-1 the safe condition is not 'no block inside S', so the complement is a multi-blocking object, not a blocking set"},
+    {"boards": "AG(2,q)/PG(2,q) 'lines + circles' boards", "reason": "non-uniform (e.g. AG(2,3) has 12 blocks of size 3 and 18 of size 4)"},
+    {"boards": "vacuous parameters on tabulated boards (W_24 s=8, AG(2,3) s=3, PG(2,3) s=4, AG(3,2)/AG(4,2) s=4, PG(2,2) s>=3, ...)", "reason": "s >= L: every subset safe, K = |P|, the identity would give tau = 0 which is not the blocking number"},
+    {"boards": "design boards at other s (W_24 s=1..6, W_22 s=3,4, W_23 s=4,5, W_11 s=3, W_12 s=3,4)", "reason": "s < L-1: recorded data describes t-fold blocking sets with t = L-s >= 2"},
+    {"boards": "PG(2,q) for q >= 11", "reason": "no such board exists in the repo (the q=11,13 board files are AG(2,q))"}
+  ]
+}

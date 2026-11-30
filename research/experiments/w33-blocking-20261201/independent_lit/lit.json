@@ -1,0 +1,321 @@
+{
+  "meta": {
+    "topic": "blocking number tau(W(3,q)) of the symplectic generalized quadrangle W(3,q) = GQ(q,q), and related ovoid facts",
+    "artifact": "independent literature check",
+    "created": "2026-12-01",
+    "method": "web_search + web_fetch only; fetched text treated as data",
+    "companion_file": "LIT.md",
+    "status_legend": {
+      "confirmed": "stated in the cited source",
+      "inferred": "elementary derivation by me, not a quotation",
+      "not_found": "no source located"
+    },
+    "warnings": [
+      "tau(W(3,q)) is phrased in the odd-q literature as the minimum number of lines of Q(4,q) covering all points (cover number), via Q(4,q)^D = W(3,q).",
+      "Blocking sets of Q(4,q) are NOT blocking sets of W(3,q); they correspond to covers of W(3,q).",
+      "Eisfeld et al. 2001 full text and Cimrakova thesis section 8.6.1 were not readable; see LIT.md section 7."
+    ]
+  },
+
+  "values": [
+    {
+      "q": 2,
+      "tau": 5,
+      "exact": true,
+      "bounds": {"lower": 5, "upper": 5},
+      "basis_claim_ids": ["C2"],
+      "status": "confirmed_specialisation",
+      "comment": "q^2+1 = 5 from Metsch 2004 (n=1, q even); not stated verbatim in the source."
+    },
+    {
+      "q": 3,
+      "tau": null,
+      "exact": false,
+      "bounds": {"lower": 11, "upper": 12},
+      "basis_claim_ids": ["C4", "C5", "C6"],
+      "status": "published_window_only",
+      "comment": "lower: Eisfeld et al. 2001 gives tau > q^2+1+(q-1)/3 = 10.67, so tau >= 11; upper: plane minus its pole gives 12. No published exact value found."
+    },
+    {
+      "q": 4,
+      "tau": 17,
+      "exact": true,
+      "bounds": {"lower": 17, "upper": 17},
+      "basis_claim_ids": ["C2"],
+      "status": "confirmed_specialisation",
+      "comment": "q^2+1 = 17 from Metsch 2004."
+    },
+    {
+      "q": 5,
+      "tau": null,
+      "exact": false,
+      "bounds": {"lower": 28, "upper": 30},
+      "basis_claim_ids": ["C4", "C6"],
+      "status": "published_window_only",
+      "comment": "lower: tau > 25+1+4/3 = 27.33, so tau >= 28; upper: tau <= q^2+q = 30."
+    }
+  ],
+
+  "general_statements": [
+    {
+      "id": "G-even",
+      "statement": "tau(W(3,q)) = q^2 + 1 for q even; the extremal sets are exactly the ovoids of W(3,q).",
+      "status": "confirmed",
+      "claim_ids": ["C2", "C3"]
+    },
+    {
+      "id": "G-odd",
+      "statement": "For q odd: q^2 + 1 + (q-1)/3 < tau(W(3,q)) <= q^2 + q.",
+      "status": "mixed",
+      "claim_ids": ["C4", "C6"]
+    },
+    {
+      "id": "G-ovoid",
+      "statement": "W(3,q) has an ovoid if and only if q is even; equivalently Q(4,q) = W(3,q)^D has a spread if and only if q is even.",
+      "status": "confirmed",
+      "claim_ids": ["C3", "C9"]
+    },
+    {
+      "id": "G-partial-ovoid",
+      "statement": "For q odd every partial ovoid of W(3,q) has size at most q^2-q+1, and maximal partial ovoids of size 2q+1 exist; for q=3 both are 7.",
+      "status": "confirmed",
+      "claim_ids": ["C8"]
+    }
+  ],
+
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "Every blocking set of a GQ(s,t) has at least st+1 points; for W(3,q) this is |B| >= q^2+1, and equality holds exactly for ovoids.",
+      "status": "confirmed",
+      "source": {
+        "authors": ["M. Cimrakova", "V. Fack"],
+        "title": "On minimal blocking sets of the generalized quadrangle Q(4,q)",
+        "venue": "DMTCS Proceedings vol. AE (EuroComb 2005), 299-302",
+        "year": 2005,
+        "doi": "10.46298/dmtcs.3466",
+        "url": "https://dmtcs.episciences.org/3466",
+        "source_type": "refereed_proceedings"
+      },
+      "quote": "Necessarily |B| >= st+1, while equality holds if B is an ovoid.",
+      "second_source": {
+        "authors": ["J. De Beule", "K. Metsch"],
+        "title": "Minimal blocking sets of size q^2+2 of Q(4,q), q an odd prime, do not exist",
+        "venue": "Finite Fields and Their Applications",
+        "year": 2005,
+        "doi": "10.1016/j.ffa.2004.10.002",
+        "url": "https://cage.ugent.be/geometry/Files/2/debeulemetschffa.pdf",
+        "source_type": "refereed_journal",
+        "quote": "necessarily |B| >= q^2+1 with equality if and only if B is an ovoid"
+      }
+    },
+    {
+      "id": "C2",
+      "claim": "For q even the minimum size of a point set meeting every generator of W(2n+1,q) is q^(n+1)+q^(n-1), and all such sets are characterised; for n=1 this is tau(W(3,q)) = q^2+1.",
+      "status": "confirmed",
+      "quantification": "q even, n >= 1; n=1 gives W(3,q)",
+      "source": {
+        "authors": ["K. Metsch"],
+        "title": "Small Point Sets that Meet All Generators of W(2n+1,q)",
+        "venue": "Designs, Codes and Cryptography 31, 283-288",
+        "year": 2004,
+        "doi": "10.1023/B:DESI.0000015888.27935.e2",
+        "url": "https://link.springer.com/article/10.1023/B:DESI.0000015888.27935.e2",
+        "source_type": "refereed_journal"
+      },
+      "quote": "For q even, we show that this cardinality is q^{n+1}+q^{n-1}, and we characterize all sets of this cardinality. For q odd, better bounds are known.",
+      "note": "Abstract-level reading only (full text paywalled). The clause 'for q odd, better bounds are known' is read by me as a pointer to the Eisfeld et al. bound; that reading is an inference."
+    },
+    {
+      "id": "C3",
+      "claim": "W(3,q) has an ovoid if and only if q is even.",
+      "status": "confirmed",
+      "source": {
+        "authors": ["M. Ceria", "J. De Beule", "F. Pavese", "V. Smaldore"],
+        "title": "On large partial ovoids of symplectic and Hermitian polar spaces",
+        "venue": "arXiv:2203.04553",
+        "year": 2022,
+        "url": "https://arxiv.org/abs/2203.04553",
+        "source_type": "preprint"
+      },
+      "quote": "It is well known that W(2n-1,q) has ovoids if and only if n = 2 and q is even.",
+      "second_source": {
+        "authors": ["J. Eisfeld", "L. Storme", "T. Szonyi", "P. Sziklai"],
+        "title": "Covers and blocking sets of classical generalized quadrangles",
+        "venue": "Discrete Mathematics 238, 35-51",
+        "year": 2001,
+        "doi": "10.1016/S0012-365X(00)00418-0",
+        "url": "https://colab.ws/articles/10.1016%2FS0012-365X(00)00418-0",
+        "source_type": "refereed_journal_abstract_via_secondary_index",
+        "quote": "the generalized quadrangle Q(4,q) arising from the parabolic quadric in PG(4,q) has a spread if and only if q is even"
+      },
+      "note": "Spread form is equivalent by duality (ovoid of W(3,q) <-> spread of Q(4,q))."
+    },
+    {
+      "id": "C4",
+      "claim": "For q odd, tau(W(3,q)), i.e. the smallest number of lines of Q(4,q) covering all points, is more than q^2+1+(q-1)/3.",
+      "status": "confirmed",
+      "quantification": "q odd",
+      "source": {
+        "authors": ["J. Eisfeld", "L. Storme", "T. Szonyi", "P. Sziklai"],
+        "title": "Covers and blocking sets of classical generalized quadrangles",
+        "venue": "Discrete Mathematics 238, 35-51",
+        "year": 2001,
+        "doi": "10.1016/S0012-365X(00)00418-0",
+        "url": "https://colab.ws/articles/10.1016%2FS0012-365X(00)00418-0",
+        "source_type": "refereed_journal_abstract_via_secondary_index"
+      },
+      "quote": "We show in this paper that this set of lines must contain more than q^2+1+(q-1)/3 lines.",
+      "equivalences": "cover number of Q(4,q) = tau(W(3,q))",
+      "note": "Abstract only; the publisher page (ScienceDirect) was paywalled/CAPTCHA. The abstract states a lower bound only - no construction and no upper bound are reported there."
+    },
+    {
+      "id": "C5",
+      "claim": "For q odd, tau(W(3,q)) >= q^2+2, because a blocking set of size q^2+1 would be an ovoid, which does not exist.",
+      "status": "inferred",
+      "derivation": "C1 (equality case) plus C3 (no ovoid for odd q)",
+      "source": null
+    },
+    {
+      "id": "C6",
+      "claim": "For every q, tau(W(3,q)) <= q^2+q; explicit blocking set: a plane P^perp minus its pole P.",
+      "status": "inferred",
+      "derivation": "elementary; proof sketch in LIT.md section 6",
+      "cross_reference": "the analogous statement on the Q(4,q) side (point x plus the q+1 lines through it, minus x, size q^2+q) is stated in Cimrakova-Fack 2005",
+      "source": null
+    },
+    {
+      "id": "C7",
+      "claim": "Specialisations: tau(W(3,2))=5, tau(W(3,3)) in {11,12}, tau(W(3,4))=17, tau(W(3,5)) in {28,29,30}.",
+      "status": "derived",
+      "derivation": "C2, C4, C6",
+      "source": null
+    },
+    {
+      "id": "C8",
+      "claim": "For q odd every partial ovoid of W(3,q) has size at most q^2-q+1, and a maximal partial ovoid of size 2q+1 exists; for q=3 both equal 7.",
+      "status": "confirmed",
+      "source": {
+        "authors": ["M. Ceria", "J. De Beule", "F. Pavese", "V. Smaldore"],
+        "title": "On large partial ovoids of symplectic and Hermitian polar spaces",
+        "venue": "arXiv:2203.04553 (Section 1 and Table 1)",
+        "year": 2022,
+        "url": "https://arxiv.org/abs/2203.04553",
+        "source_type": "preprint"
+      },
+      "quote": "In [13] Tallini proved that a partial ovoid of W(3,q), q odd, has size at most q^2-q+1 and constructed a maximal partial ovoid of W(3,q) of size 2q+1.",
+      "primary_source_cited_through": {
+        "authors": ["G. Tallini"],
+        "title": "Fibrations through lines in a nonsingular quadric Q_{4,q} of PG(4,q)",
+        "venue": "Atti Accad. Peloritana Pericolanti Cl. Sci. Fis. Mat. Natur. 66 (1988) 127-146 (1989)",
+        "source_type": "refereed_journal_not_fetched_directly"
+      },
+      "note": "Table 1 lists, for W(3,q) q odd, upper bound q^2-q+1 and lower bound 2q+1 for q = p^{2h+1} or q = 3^h; q=3 satisfies the second condition."
+    },
+    {
+      "id": "C9",
+      "claim": "Q(4,q) and W(3,q) are dually isomorphic; under duality ovoids of Q(4,q) correspond to spreads of W(3,q) and blocking sets of Q(4,q) to covers of W(3,q). Hence tau(W(3,q)) equals the minimum number of lines of Q(4,q) covering all points.",
+      "status": "confirmed",
+      "source": {
+        "authors": ["J. De Beule", "K. Metsch"],
+        "title": "Minimal blocking sets of size q^2+2 of Q(4,q), q an odd prime, do not exist",
+        "venue": "Finite Fields and Their Applications",
+        "year": 2005,
+        "doi": "10.1016/j.ffa.2004.10.002",
+        "url": "https://cage.ugent.be/geometry/Files/2/debeulemetschffa.pdf",
+        "source_type": "refereed_journal"
+      },
+      "quote": "An ovoid of Q(4,q) translates under the duality to a spread of W(3,q) ... A blocking set of Q(4,q) translates to a cover of W(3,q).",
+      "note": "Used to identify the Eisfeld et al. 'cover number of Q(4,q)' with tau(W(3,q))."
+    },
+    {
+      "id": "C10",
+      "claim": "Q(4,q) has an ovoid for every q (every elliptic quadric Q^-(3,q) inside it), hence tau(Q(4,q)) = q^2+1 for all q.",
+      "status": "confirmed",
+      "source": {
+        "authors": ["J. De Beule", "K. Metsch"],
+        "title": "Minimal blocking sets of size q^2+2 of Q(4,q), q an odd prime, do not exist",
+        "venue": "Finite Fields and Their Applications",
+        "year": 2005,
+        "url": "https://cage.ugent.be/geometry/Files/2/debeulemetschffa.pdf",
+        "source_type": "refereed_journal"
+      },
+      "quote": "It is known that Q(4,q) has always an ovoid. Every elliptic quadric Q^-(3,q) contained in Q(4,q) is an example."
+    },
+    {
+      "id": "C11",
+      "claim": "Dual-side facts that do not transfer to W(3,q): minimal blocking sets of Q(4,q) of size q^2+q-2 exist for q=5,7,9,11; Q(4,q) has no minimal blocking set of size q^2+2 for odd prime q; it was open in 2005 whether Q(4,q), q odd, has a minimal blocking set smaller than q^2+q that is not an ovoid.",
+      "status": "confirmed",
+      "source": {
+        "authors": ["M. Cimrakova", "V. Fack"],
+        "title": "On minimal blocking sets of the generalized quadrangle Q(4,q)",
+        "venue": "DMTCS Proceedings vol. AE (EuroComb 2005), 299-302",
+        "year": 2005,
+        "doi": "10.46298/dmtcs.3466",
+        "url": "https://dmtcs.episciences.org/3466",
+        "source_type": "refereed_proceedings"
+      },
+      "quote": "For q = 5,7,9,11 we found minimal blocking sets of size q^2+q-2 ... It is not known whether a minimal blocking set of size smaller than q^2+q (which is not an ovoid) exists in Q(4,q), q odd."
+    },
+    {
+      "id": "C12",
+      "claim": "No published exact value of tau(W(3,3)) and no table of tau for small generalised quadrangles was found.",
+      "status": "not_found",
+      "searched": [
+        "blocking set symplectic quadrangle W(3,q)",
+        "blocking number generalized quadrangle",
+        "minimum blocking set GQ(q,q)",
+        "W(3,3) blocking set",
+        "covres/blocking sets classical generalized quadrangles",
+        "minimum size of a blocking set of W(q), q odd"
+      ],
+      "source": null
+    },
+    {
+      "id": "C13",
+      "claim": "For T^epsilon-blocking sets in PG(3,q) (tangent lines to a quadric) one has q^2+1 <= k <= q^2+q, with k = q^2+1 iff every tangent line carries exactly one point; for q even the size-(q^2+1) sets are exactly the ovoids of W(q).",
+      "status": "confirmed",
+      "source": {
+        "authors": ["B. De Bruyn", "F. Pavese", "P. Pradhan", "B. K. Sahoo"],
+        "title": "On blocking sets of the tangent lines to a nonsingular quadric in PG(3,q), q prime",
+        "venue": "author PDF (cage.ugent.be), dated 2021",
+        "year": 2021,
+        "url": "https://cage.ugent.be/geometry/Files/454/TBlocking.pdf",
+        "source_type": "preprint_author_copy"
+      },
+      "quote": "If X is a minimum size T^epsilon-blocking set in PG(3,q), then q^2+1 <= |X| <= q^2+q, and |X| = q^2+1 if and only if every tangent line contains a unique point of X.",
+      "note": "Related bracket for a line-blocking problem; NOT identical to tau(W(3,q))."
+    }
+  ],
+
+  "not_found_or_unreadable": [
+    {
+      "item": "full text of Eisfeld, Storme, Szonyi, Sziklai, Discrete Math. 238 (2001) 35-51",
+      "reason": "ScienceDirect paywall / CAPTCHA; only the abstract was readable via a secondary index (colab.ws)",
+      "impact": "possible explicit construction or stronger odd-q bound inside the paper cannot be excluded"
+    },
+    {
+      "item": "M. Cimrakova, PhD thesis (Ghent 2006), section 8.6.1 'Blocking sets of W(q), q odd'",
+      "reason": "PDF text extraction truncated before Chapter 8",
+      "impact": "likely contains the literature summary of the odd-q case; should be checked before a novelty claim"
+    },
+    {
+      "item": "K. Metsch, Designs Codes Cryptography 31 (2004) full text",
+      "reason": "paywalled; abstract only",
+      "impact": "the odd-q statement of that paper is not known in detail"
+    },
+    {
+      "item": "a table of tau for small generalised quadrangles",
+      "reason": "none located in refereed or unrefereed sources",
+      "impact": "no external check of tau(W(3,3)) beyond the [11,12] window"
+    }
+  ],
+
+  "verdict_for_q3": {
+    "published_window": {"lower": 11, "upper": 12},
+    "exact_value_published": false,
+    "if_computed_11": "new: strictly below the smallest blocking set in the accessible literature (12)",
+    "if_computed_12": "value not found in the literature, but equals the explicit construction (plane minus pole); risk that it is implicit in the unread full text/thesis",
+    "outside_window": "any value >= 13 contradicts the construction; any value <= 10 contradicts the no-ovoid counting bound"
+  }
+}

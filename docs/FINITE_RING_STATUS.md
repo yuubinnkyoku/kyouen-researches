@@ -231,7 +231,16 @@ K(13)≥10（K1058 訂正）、s(13)=7 はランダム測定値。
   全列挙して**完全スペクトル**が取れる（Grundy {0,1,2}・最大 2、K1463）。極大はサイズ 4 が 90
   （非等方 2-空間の点集合）・7 が 2,880 で、**サイズ 10 の ovoid は存在しない**（奇 q では最大 `q²−q+1`）。
   `G=2` の 360 個は極大 4-ovoid の 3 点部分集合の全体と一致する。
-- 実験: [s-parameter-kyouen-20261125](../research/experiments/s-parameter-kyouen-20261125/report.md)・[parity-characterization-20261125](../research/experiments/parity-characterization-20261125/report.md)・[GQ(2,2)](../research/experiments/gq22-spread-blocking-20261201/README.md)・[W(3,3)](../research/experiments/w33-ovoid-20261201/README.md)
+  **W(3,3) のブロッキング数は 11（K1465）**: 下界は `4b ≥ 40` と ovoid 非存在（最大 partial ovoid 7）、
+  上界は明示構成 `C(P,U) = (perp(P) \ (U ∪ {P})) ∪ (perp(U) \ {P})` で 40×9 = **360 個**。
+  どれも 11 点で全直線と交わり、しかも各直線とは高々 2 点で交わる（cap）。`Sp(4,3)` 単一軌道
+  （固定群 144）。サイズ別全数は 10 が 0、11 が 360、12 が 10,480、13 が 193,360。
+  系として直線を含まない最大集合は **29 点**で極値は 360 個。
+  極平面から極点を除く 12 点構成（`tau ≤ q²+q`）より 1 小さく、文献下界
+  `q²+1+(q−1)/3 = 10.67` を q=3 で達成する。
+  一様 17 盤のブロッキング数表 `tau = |P| − K` は K1466（射影平面は `tau = L`、
+  アフィン平面は L=3,4,5 で `tau = 2L−1`、Witt 設計・GQ は `tau > L`）。
+- 実験: [s-parameter-kyouen-20261125](../research/experiments/s-parameter-kyouen-20261125/report.md)・[parity-characterization-20261125](../research/experiments/parity-characterization-20261125/report.md)・[GQ(2,2)](../research/experiments/gq22-spread-blocking-20261201/README.md)・[W(3,3)](../research/experiments/w33-ovoid-20261201/README.md)・[W(3,3) blocking](../research/experiments/w33-blocking-20261201/README.md)
 
 ## 0c. 高速な反転平面構成（新）
 
