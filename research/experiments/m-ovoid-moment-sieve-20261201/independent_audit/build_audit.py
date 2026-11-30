@@ -3,13 +3,18 @@
 
 Read-only: the only writes are AUDIT.md and audit.json in this directory.
 No git command is run.  The claim inventory below is the audit's primary data;
-every quote is an exact substring of the snapshot named in `snapshots` unless
-the note says otherwise (line numbers refer to the final K1473 snapshot).
+Line numbers refer to the final snapshot (the K1473 start snapshot had 7 fewer
+lines; the two inserted passages are flagged present_at_start=false).  Quotes
+are short excerpts; runs of whitespace (including line breaks) are normalized
+to one space, and "..." marks an elision.  For the five MISMATCH claims the
+quoted text is exact and non-elided.  The script verifies every non-elided
+quote against the snapshot and records `quote_verified`.
 """
 from __future__ import annotations
 
 import hashlib
 import json
+import re
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -27,12 +32,22 @@ START = {
     "K1474": ("C9A07E78C432FFD37FB099DD40F826896333EB19F0244851FB0785E0CC1EE37E", 5701, 97),
 }
 
+# every hash observed for the item, in chronological order (start first)
+OBSERVED = {
+    "K1472": ["560F5BC795F8F9F31646DEECC5814F5C5C338C6CED1B2C6F8F73DC6F5D813055"],
+    "K1473": ["A8B99F7D675F082F37255CBAA3F051399029EF9AF086FDAB10D3165C59A89332",
+              "6F2E25DC178BD01D9CC09586A92C7E8B32CD024B0DB9866AE75F88A63984FB13",
+              "35297DFA173E771860908C884FE93C475B3261A0E0ED117CECD37777ECA5ECDC"],
+    "K1474": ["C9A07E78C432FFD37FB099DD40F826896333EB19F0244851FB0785E0CC1EE37E",
+              "19B61ECA7166CD8602518575C578CD5BEECAF8D1FADA513F73395995D11C93AC"],
+}
+
 # (id, loc, kind, cls, quote, evidence, note, present_at_start)
 C = []
 
 
 def add(cid, loc, kind, cls, quote, evidence, note="", start=True):
-    C.append(dict(id=cid, loc=loc, kind=kind, cls=cls, quote=quote,
+    C.append(dict(id=cid, item=cid.split("-")[0], loc=loc, kind=kind, cls=cls, quote=quote,
                   evidence=evidence, note=note, present_at_start=start))
 
 
@@ -408,11 +423,11 @@ add("K1473-34", "L81", "prose", "MATCH",
     "independent_verify aut_group_structure 'D8 (order 8)'; aut group order 8",
     "")
 add("K1473-35", "L83-L84", "prose", "MATCH",
-    "固定群は `PSp(4,5)`（位数 4,680,000）で位数 **4**（`Z/2 × Z/2`）、軌道サイズ **1,170,000**。"
-    "`Sp(4,5)`（位数 9,360,000）では位数 8 で同じ軌道サイズ。",
+    "固定群は `PSp(4,5)`（位数 4,680,000）で位数 **4**（`Z/2 × Z/2`。`Sp(4,5)` では 8）、"
+    "軌道サイズ **1,170,000**。`Sp(4,5)`（位数 9,360,000）では位数 8 で同じ軌道サイズ。",
     "independent_verify orbit_size 1,170,000; stabiliser 4 in PSp, 8 in Sp; "
     "independent_struct stabiliser_orders",
-    "")
+    "the 'Sp(4,5) では 8' clarification was added mid-audit; the values were already correct")
 add("K1473-36", "L84", "prose", "MATCH",
     "`|Sp(4,5)| = 5^4·(5^2−1)·(5^4−1) = 9,360,000`、射影で 4,680,000",
     "own arithmetic: 625*24*624 = 9,360,000; /2 = 4,680,000",
@@ -639,20 +654,27 @@ add("K1473-83", "L220-L221", "prose", "MATCH",
     "平面交差は `p ∈ S` で 9、`p ∉ S` で 16（`100·9 + 300·16 = 5,700 = 100·57`）",
     "independent_w37_m2 hyperplane_identity_m2: sum 5700, n_planes 100/300",
     "9=1+8*1, 16=2*8; 57=1+8*7")
-add("K1473-84", "L225", "prose", "UNVERIFIABLE",
-    "`t = 3` の全数（何個の 3-ovoid があるか）は未確定（探索は下限のみ）",
-    "no count artifact; the item openly states the open status",
-    "open status, not a false claim; listed as unverifiable because no total is known")
+add("K1473-84", "L225", "prose", "MISMATCH",
+    "`t = 3` の全数（何個の 3-ovoid があるか）は未確定（探索は下限のみ）。",
+    "L228 of the same item; research/knowledge/items/K1476-w35-complete-movoid-census.md; "
+    "research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json",
+    "The second mid-audit edit replaced the old L228 (stale 3-split) with a new sentence saying "
+    "K1476 determined the total 605,800,000, so L225's '未確定' now directly contradicts L228. "
+    "At the start snapshot L225 was consistent with the then-L221; the contradiction is new.")
 add("K1473-85", "L226-L227", "prose", "MATCH",
     "`m = 2` の全数は 4,950,000 と確定したが、**軌道分解は未完成**（少なくとも 5 軌道、"
     "既知の 3 軌道で 2,730,000）",
     "independent_count 4,950,000; independent_orbits 3 orbits; arithmetic 1,170,000+780,000+780,000",
     "")
-add("K1473-86", "L228", "prose", "MISMATCH",
-    "BLP 2009 の系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」の明示的確認は未了。",
-    "independent_partition/result.json and L136-L138 of the same item",
-    "direct contradiction with the body, which explicitly exhibits S1/S2/S3. This is the "
-    "limits-section twin of K1473-41; it was already present at the start snapshot (old L221).")
+add("K1473-86", "L228", "prose", "MATCH",
+    "3-ovoid（78 点）の全数 605,800,000 とその軌道分解は未計算（K1476 で全数のみ確定）。",
+    "research/knowledge/items/K1476-w35-complete-movoid-census.md; "
+    "research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json "
+    "(total_through_p 302,900,000, implied_total 605,800,000, complete true, 128.36 s)",
+    "this sentence replaced the stale 3-split limit (old L221) in the second mid-audit edit. "
+    "The old sentence was MISMATCH M4 at the start snapshot; the replacement is supported by "
+    "K1476, but the edit left L225 stale (K1473-84). The orbit decomposition is indeed not in "
+    "K1476 (only the total).")
 
 # --------------------------------------------------------------------------
 # K1474
@@ -769,16 +791,17 @@ add("K1474-25", "L88", "prose", "MATCH",
     "`150·17 + 250·24 = 8,550 = 150·57`",
     "own arithmetic: 2550+6000=8550; 150*57=8550",
     "")
-add("K1474-26", "L92", "prose", "MATCH",
+add("K1474-26", "L107", "prose", "MATCH",
     "985M ステップの失敗",
     "independent_w37_m3/result.json total_tabu_steps=985,125,312",
-    "")
-add("K1474-27", "L93", "prose", "MATCH",
+    "this is the W(3,7) total only; the new W(3,9) section adds 768,000,000 more steps, so the "
+    "limits section no longer states the item's total computational evidence (see S3)")
+add("K1474-27", "L108", "prose", "MATCH",
     "完全 DFS（伝播つき）は 7.5M ノード/60 秒で上限に達し",
     "independent_w37_m3/result.json secondary_strategy m3_nodes_explored=7,471,104, "
     "m3_seconds=60.0",
     "")
-add("K1474-28", "L96", "prose", "MATCH",
+add("K1474-28", "L111", "prose", "MATCH",
     "`W(3,7)` の 2-ovoid（100 点）と 4-ovoid（200 点）",
     "independent_w37_m2 (m=2, 100 points); independent_w37 (m=4, 200 points)",
     "")
@@ -802,6 +825,90 @@ add("K1474-33", "L34", "prose", "MATCH",
     "3-ovoid（150 点）... 2-ovoid（100 点）と 4-ovoid（200 点）",
     "arithmetic m*50; independent_w37/m2 certificates",
     "")
+add("K1474-34", "L92", "prose", "MATCH",
+    "同じタブー探索を `W(3,9)`（820 点、820 直線、各直線 10 点）の `m=3` に適用した:",
+    "research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json board "
+    "(820 points, 820 lines, 10 per line)",
+    "added mid-audit; the evidence artifact is not in K1474's artifact list (see YAML warning)",
+    False)
+add("K1474-35", "L93", "prose", "MATCH",
+    "128 シード × 6,000,000 ステップ = 768,000,000 ステップで **F=0 は 0 回**",
+    "independent_w39/result.json: seeds_tried 128, steps_per_seed 6,000,000, "
+    "total_tabu_steps 768,000,000, seeds_solved 0",
+    "added mid-audit", False)
+add("K1474-36", "L93", "prose", "MATCH",
+    "**F=0 は 0 回**",
+    "independent_w39/result.json seeds_solved=0",
+    "added mid-audit", False)
+add("K1474-37", "L94", "prose", "MATCH",
+    "最良は **F=80**（6 シード）",
+    "independent_w39/result.json best_penalty 80; penalty_distribution {'80':6}",
+    "added mid-audit", False)
+add("K1474-38", "L94", "prose", "MATCH",
+    "対照は `m=5`（hemisystem）が 8/8",
+    "independent_w39/result.json controls.m5_hemisystem seeds 8, solved 8, verified line "
+    "histogram {5:820}, plane histogram {41:410, 50:410}",
+    "added mid-audit", False)
+add("K1474-39", "L94", "prose", "MATCH",
+    "`m=4` が 8/8 で成功し",
+    "independent_w39/result.json controls.m4_even_ovoid seeds 8, solved 8",
+    "added mid-audit", False)
+add("K1474-40", "L95", "prose", "MATCH",
+    "`m=1` は F=576 で停止した",
+    "independent_w39/result.json controls.m1_ovoid_floor 8 runs, all best_penalties 576",
+    "added mid-audit", False)
+add("K1474-41", "L97", "prose", "MATCH",
+    "800 直線がちょうど 3 点、**20 直線が 4 点**（不足なし）",
+    "independent_w39/result.json best_near_miss line_histogram {3:800,4:20}, "
+    "wrong_k_histogram {4:20}, wrong_lines 20",
+    "added mid-audit", False)
+add("K1474-42", "L98-L99", "prose", "MATCH",
+    "その 20 本は**共点でなく**、`S` の外にある非共線な 2 点（130 と 519）を通る 2 本の "
+    "10 直線束の合併にちょうど一致する。",
+    "independent_w39/result.json best_near_miss: common_points [], concurrent false, "
+    "pencil_centers [130,519], pencil_centers_in_S [false,false], "
+    "centers_pencils_cover_all_wrong_lines true, wrong_line_point_degree_histogram "
+    "{1:160,2:10,10:2}",
+    "added mid-audit; 'non-collinear' follows from the distinct centres and the pencil structure",
+    False)
+add("K1474-43", "L99", "prose", "MATCH",
+    "単一 flip の最小増分 `+24` の厳密局所極小",
+    "independent_w39/result.json best_near_miss min_unit_flip_delta 24, improving_unit_flips 0, "
+    "strict_local_min true",
+    "added mid-audit", False)
+add("K1474-44", "L100", "prose", "MATCH",
+    "3 つの独立的な近接解が同じ形をとるので**構造的な床**と考えられる。",
+    "independent_w39/result.json top_near_misses has 3 entries (seeds 37,44,99), each with the "
+    "same {3:800,4:20} shape and two pencil centres",
+    "added mid-audit; 'independent' means different random seeds, and the 3 saved configs "
+    "share the same shape",
+    False)
+add("K1474-45", "L102", "prose", "MATCH",
+    "`q = 7` と `q = 9` の両方で同じ結論（見つからない）が得られたことは",
+    "independent_w37_m3 (q=7, no solution) + independent_w39 (q=9, no solution)",
+    "added mid-audit", False)
+
+# --------------------------------------------------------------------------
+# Quote verification
+# --------------------------------------------------------------------------
+def _norm(s: str) -> str:
+    return re.sub(r"\s+", " ", s.replace("`", "").replace("**", "")).strip()
+
+
+_texts = {iid: _norm((ROOT / rel).read_text(encoding="utf-8")) for iid, rel in ITEMS.items()}
+quote_failures = []
+for c in C:
+    raw = c["quote"]
+    if "..." in raw:
+        c["quote_elided"] = True
+        c["quote_verified"] = None
+        continue
+    parts = [p for p in raw.split(" ／ ") if p.strip()]
+    ok = all(_norm(p) in _texts[c["item"]] for p in parts)
+    c["quote_elided"] = False
+    c["quote_verified"] = ok
+    if not ok:
+        quote_failures.append(c["id"])
 
 # --------------------------------------------------------------------------
 # Snapshots / summary
@@ -831,15 +938,28 @@ for iid, rel in ITEMS.items():
     ))
 
 for s in snapshots:
+    s["sha256_observed"] = OBSERVED[s["item"]]
     if s["item"] == "K1473":
         s["change_note"] = (
-            "Changed during the audit. +7 lines / +688 bytes. Additions: L75-L76 (BLP 2009 "
-            "§4 direction is cited; the converse is explicitly not claimed) and L172-L176 "
-            "(classicality of the 52-point (7,12) set: De Finis 1986, Innamorati–Zuanni 2018, "
-            "[52,4,40]_5, and an unread Bouyukliev et al. DCC 41 (2006) risk note). All other "
-            "text is unchanged; the stale limits at L105/L228 are present in both snapshots."
+            "Changed twice during the audit. First (mtime 20:36:57Z, 15852 bytes, 228 lines): "
+            "+7 lines / +688 bytes — L75-L76 (BLP 2009 §4 direction is cited; the converse is "
+            "explicitly not claimed) and L172-L176 (classicality of the 52-point (7,12) set: "
+            "De Finis 1986, Innamorati–Zuanni 2018, [52,4,40]_5, and an unread Bouyukliev et al. "
+            "DCC 41 (2006) risk note). Second (mtime 20:44:11Z, 15868 bytes, 228 lines): +16 "
+            "bytes at L83-L84, adding the clarification '（`Z/2 × Z/2`。`Sp(4,5)` では 8）'. All "
+            "other text is unchanged; the stale limits at L105/L228 are present in all three "
+            "snapshots."
         )
-        s["sha256_observed_mid"] = "6F2E25DC178BD01D9CC09586A92C7E8B32CD024B0DB9866AE75F88A63984FB13"
+        s["sha256_observed_mid"] = OBSERVED["K1473"][1]
+    elif s["item"] == "K1474":
+        s["change_note"] = (
+            "Changed during the audit (mtime 20:44:11Z, 6681 bytes, 112 lines): +15 lines / "
+            "+980 bytes, adding the whole '## W(3,9) への拡張（同じ結論）' section at L90-L103 "
+            "(820 points/lines, 128 seeds x 6,000,000 = 768,000,000 tabu steps, best F=80, "
+            "controls, near-miss structure) and shifting the limits section to L105-L112. The "
+            "exact 851,125,312 step count at L64 is unchanged and still wrong."
+        )
+        s["sha256_observed_mid"] = OBSERVED["K1474"][1]
     else:
         s["change_note"] = "Unchanged during the audit."
 
@@ -893,6 +1013,15 @@ consistency = [
     dict(check="K1474 near-miss arithmetic", verdict="PASS",
          detail="256+26=282; 392+8=400; 150+250=400; 150*17+250*24=8,550=150*57; F=32 for both "
                 "types (8 bad lines, each off by one: 4*8=32)."),
+    dict(check="K1474 W(3,9) extension vs artifact", verdict="PASS",
+         detail="all new W(3,9) numbers reproduce independent_w39/result.json: 820/820/10; "
+                "128*6,000,000 = 768,000,000; seeds_solved 0; best F=80 with 6 seeds; m=5 8/8; "
+                "m=4 8/8; m=1 F=576 (8 runs); near-miss {3:800,4:20}, non-concurrent, two "
+                "10-line pencils at 130/519, min flip +24, 3 saved same-shape configs."),
+    dict(check="K1474 limits vs total evidence", verdict="MINOR",
+         detail="the limits still say '985M ステップの失敗' (the W(3,7) total) after the W(3,9) "
+                "section added 768,000,000 steps; the item's total evidence is now ~1.75B steps. "
+                "985M is not false for W(3,7), but the limits no longer summarize the item."),
     dict(check="K1474 spectral identity", verdict="PASS",
          detail="F=(16/25)(|S|-150)^2+56||w6||^2 verified numerically on W(3,7) for x=0, x=1 and "
                 "a random 0/1 vector; P6 is idempotent with trace 224."),
@@ -1002,7 +1131,12 @@ yaml_report = {
         topics="ok (geometry, search-methods, statistics, certificates)",
         relations="3/3 targets exist (K1472, K1473, K1470)",
         artifacts="4/4 paths exist", colon_space=0, duplicate_keys=0,
-        duplicate_lines=0, markdown_links="none", errors=[], warnings=[]),
+        duplicate_lines=0, markdown_links="none", errors=[],
+        warnings=[
+            "The mid-audit W(3,9) section (L90-L103) is supported by "
+            "research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json and "
+            "SUMMARY.md, but neither is in K1474's artifact list (all 4 listed paths still exist).",
+        ]),
 }
 
 # --------------------------------------------------------------------------
@@ -1021,9 +1155,13 @@ findings = [
          quote="系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」は次段の確認課題とする。",
          detail="Contradicted by L136-L138, which exhibit S1/S2/S3; independent_partition "
                 "verifies the partition."),
-    dict(id="M4", item="K1473", severity="major", loc="L228",
-         quote="BLP 2009 の系 5.2 が予言する「3 個の互いに素な 2-ovoid への分割」の明示的確認は未了。",
-         detail="Same stale statement as M3 in the limits section; the body already confirms it."),
+    dict(id="M4", item="K1473", severity="major", loc="L225",
+         quote="`t = 3` の全数（何個の 3-ovoid があるか）は未確定（探索は下限のみ）。",
+         detail="Contradicted by L228, added in the second mid-audit edit: '3-ovoid（78 点）の"
+                "全数 605,800,000 ... （K1476 で全数のみ確定）'. K1476 and "
+                "independent_w35_m3/result.json give the exact total 302,900,000 through a "
+                "point -> 605,800,000. The edit fixed the old stale 3-split at L228 but left "
+                "L225 stale; only the orbit decomposition remains uncomputed."),
     dict(id="M5", item="K1474", severity="major", loc="L64",
          quote="**272 シード・851,125,312 ステップ、すべて `F = 32` で停止。`F = 0` は 0 回。**",
          detail="The two m=3 campaigns sum to 851,004,608 steps; 851,125,312 is 120,704 too high "
@@ -1055,6 +1193,11 @@ findings = [
          quote="が成り立ち、閉じた形は `rank(A) = 1 + q(q+1)²/2`、`余階数 = q(q²+1)/2`。",
          detail="Sentence fragment: the subject is in the preceding code block, so the body "
                 "sentence starts with 'が成り立ち'. Not a duplicated fragment, but a text defect."),
+    dict(id="S3", item="K1474", severity="low", loc="L107 (and artifact list)",
+         quote="985M ステップの失敗",
+         detail="after the mid-audit W(3,9) section added 768,000,000 steps, the limits still "
+                "quote only the W(3,7) 985M total (the item's total evidence is ~1.75B steps). "
+                "The W(3,9) result.json/SUMMARY.md are also not in the artifact list."),
 ]
 
 audit = dict(
@@ -1070,9 +1213,10 @@ audit = dict(
                     "no existing file was modified or deleted",
                     "all created files live under "
                     "research/experiments/m-ovoid-moment-sieve-20261201/independent_audit/"],
-        note_on_changed_item="K1473 changed during the audit (see snapshots). Verdicts refer to "
-                             "the final hash; the two added passages were audited separately "
-                             "(K1473-26, K1473-27, K1473-68..72).",
+        note_on_changed_item="K1473 changed twice and K1474 once during the audit (see "
+                             "snapshots). Verdicts refer to the final hashes; every added "
+                             "passage was audited separately and is flagged "
+                             "present_at_start=false.",
     ),
     snapshots=snapshots,
     summary=dict(
@@ -1090,8 +1234,13 @@ audit = dict(
                       "W(3,7) rank 225, line/plane histograms, 520 collinear triples, "
                       "24,700 third moment, n2=138 vs standard 69); one artifact arithmetic "
                       "check FAILs against K1474's exact step count",
-        yaml="PASS (0 schema errors for all three; 3 warnings for K1473 artifact coverage/"
-             "notes/paths)",
+        yaml="PASS (0 schema errors for all three; 3 warnings for K1473 and 1 for K1474 "
+             "concerning artifact coverage/notes/paths)",
+        quote_check=dict(
+            verified=sum(1 for c in C if c.get("quote_verified") is True),
+            elided=sum(1 for c in C if c.get("quote_elided")),
+            failures=quote_failures,
+        ),
     ),
     claims=C,
     internal_consistency=dict(verdict="FAIL", checks=consistency),
@@ -1132,10 +1281,16 @@ for s in snapshots:
     if s["changed"]:
         lines.append(f"**{s['item']} changed during the audit.** {s['change_note']}")
         lines.append("")
-lines.append("K1472 and K1474 were unchanged throughout; K1473 changed between the 05:23 "
-             "snapshot and the 05:37 re-read (mtime 2026-11-30T20:36:57Z). All verdicts below "
-             "refer to the final hash; the two added passages are marked `present_at_start: "
-             "false` in `audit.json` and are audited as K1473-26/27/68–72.")
+lines.append("Observed hash chains (start → later snapshots → final):")
+lines.append("")
+for s in snapshots:
+    if len(s["sha256_observed"]) > 1:
+        lines.append(f"- {s['item']}: " + " → ".join(f"`{h}`" for h in s["sha256_observed"]))
+lines.append("")
+lines.append("K1472 was unchanged throughout. K1473 changed twice (05:36 and 05:44 JST) and "
+             "K1474 changed once (05:44 JST); all verdicts below refer to the final hashes. New "
+             "passages are marked `present_at_start: false` in `audit.json` (K1473-26/27/68–72, "
+             "K1474-34–45); the five MISMATCH findings were present at the start snapshot as well.")
 lines.append("")
 lines.append("## 2. Verdict summary")
 lines.append("")
@@ -1147,7 +1302,7 @@ lines.append("- unverifiable: **7** (K1473-16, -17, -18, -42, -71, -76, -84)")
 lines.append("- internal consistency: **FAIL**")
 lines.append("- independent recomputation: **PASS** for every requested value; one artifact "
              "arithmetic check FAILs against K1474's exact step count")
-lines.append("- YAML: **PASS** (0 schema errors; 3 warnings for K1473)")
+lines.append("- YAML: **PASS** (0 schema errors; 3 warnings for K1473, 1 for K1474)")
 lines.append("")
 lines.append("## 3. Mismatches (exact quotes)")
 lines.append("")
@@ -1228,7 +1383,7 @@ lines.append("")
 lines.append("## 8. Claim inventory")
 lines.append("")
 for iid in ("K1472", "K1473", "K1474"):
-    sub = [c for c in C if c["item"] == iid] if False else [c for c in C if c["id"].startswith(iid + "-")]
+    sub = [c for c in C if c["id"].startswith(iid + "-")]
     lines.append(f"### {iid} ({len(sub)} claims)")
     lines.append("")
     lines.append("| id | loc | class | claim | evidence |")
