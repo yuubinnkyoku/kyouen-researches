@@ -1,0 +1,17 @@
+CHECK 01 second modulus found: poly=1039 Rabin-irreducible (differs from probe 0x409)
+CHECK 02 census with poly=1039 identical to probe census (9 exponents): 2,8,128,146,512,878,896,1016,1022: OK
+CHECK 03 d=2: all 525825 point-pairs of M_d+{N,INF} give distinct lines (complete pairwise no-3-collinear certificate, sorted-scan): OK
+CHECK 04 d=8: all 525825 point-pairs of M_d+{N,INF} give distinct lines (complete pairwise no-3-collinear certificate, sorted-scan): OK
+CHECK 05 d=128: all 525825 point-pairs of M_d+{N,INF} give distinct lines (complete pairwise no-3-collinear certificate, sorted-scan): OK
+CHECK 06 d=146: all 525825 point-pairs of M_d+{N,INF} give distinct lines (complete pairwise no-3-collinear certificate, sorted-scan): OK
+CHECK 07 d=512: all 525825 point-pairs of M_d+{N,INF} give distinct lines (complete pairwise no-3-collinear certificate, sorted-scan): OK
+CHECK 08 d=878: all 525825 point-pairs of M_d+{N,INF} give distinct lines (complete pairwise no-3-collinear certificate, sorted-scan): OK
+CHECK 09 d=896: all 525825 point-pairs of M_d+{N,INF} give distinct lines (complete pairwise no-3-collinear certificate, sorted-scan): OK
+CHECK 10 d=1016: all 525825 point-pairs of M_d+{N,INF} give distinct lines (complete pairwise no-3-collinear certificate, sorted-scan): OK
+CHECK 11 d=1022: all 525825 point-pairs of M_d+{N,INF} give distinct lines (complete pairwise no-3-collinear certificate, sorted-scan): OK
+CHECK 12 non-members: all 1012 non-members have a witness (422 N-collinearity + 590 slope-collision, dets confirmed)
+CHECK 13 d=146: 49999 random lines all meet M_d in 0 or 2 points (bad=0): OK
+CHECK 14 d=878: 50000 random lines all meet M_d in 0 or 2 points (bad=0): OK
+CHECK 15 d=896: 50000 random lines all meet M_d in 0 or 2 points (bad=0): OK
+CHECK 16 d=1016: 50000 random lines all meet M_d in 0 or 2 points (bad=0): OK
+VERIFY K1484 ALL_OK checks=16
