@@ -1,0 +1,10 @@
+q=3 K=11 (KNOWN tau(W(3,3))=11; must FIND):
+FOUND nodes=903 time=0.04
+0 9 10 12 13 26 28 29 35 36 37
+q=3 K=10 (ovoid, KNOWN nonexistent; must EXHAUST):
+EXHAUSTED nodes=10 time=0.00 forced=0 K=10
+q=5 K=30 forced 0 (must FIND: witness+extra point gives a 30-blocking set containing 0):
+FOUND nodes=3122714 time=62.82
+0 13 16 27 28 30 36 38 44 53 55 56 72 87 90 92 95 96 103 112 113 121 125 127 133 140 143 145 150 151
+independent python check of the K=30 found set: blocks all 156 lines, histogram {1:132, 2:24}, waste 24 = 6*30-156
+published 29-witness recheck: histogram {1:145, 2:5, 3:5, 4:1}, every point has exactly 5 private lines
