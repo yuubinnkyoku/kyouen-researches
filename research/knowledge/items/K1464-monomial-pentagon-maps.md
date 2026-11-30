@@ -17,6 +17,9 @@ relations:
 - type: extends
   target: K1453
   note: 定理A′ の 4-subset δ 閉形式を pentagon (5-subset) 層へ合成。定理B ミラーの pentagon 写像版 (Wp↔Wi 輸送)。d=2^{h−1} の conic 軌跡は K1453 定理B の i≡−1 ミラー行の構造的説明を与える。
+- type: extended_by
+  target: K1468
+  note: 定理CT の残り hexagon 型 ({6有限}・{5有限+N}・{5有限+INF}・{4有限+INF+N}) を K1468 が完全分類 (崩壊 ⟺ INF∉S・崩壊数 C(q+1,6)・INF は常に 6 pentagon 点のうち 1 点)。d=2 ミラー・q=4 境界・補題BS (conic 大切片は d∈{2,2^{h−1}} のみ) も同項で確定。
 - type: related
   target: K1458
   note: K1458 残務 (a) (monomial hexagon の 6×6 Veronese 行列式 det6 の閉形式) への入力供給: hexagon {P(t1..t5),N} の 6 pentagon 点は定理PM により {5 個の Wp, U} と閉形式で書ける。det6≠0 (相異なるパラメータ・d≠2^{h−1}) の全称閉形式は本項では未解決のまま。N5b の pentagon_coincident 行は定理CT で説明済み。
@@ -69,6 +72,11 @@ D=2 で K1454 系H に正確に帰着。全座標がパラメータ判別式 Δ 
 d=2^{h−1} のとき {P(t)}∪{N} ⊂ X²+YZ=0 (nucleus INF)。ゆえに
 hexagon {P(t1..t5),N} は全て conic 内接で 6 pentagon 点が INF に一致
 (K1455 定理D6c)。K1458 N5b の pentagon_coincident 退化行の説明。
+
+K1468 が本項の残務「定理CT の残り hexagon 型」を閉鎖: M_{2^{h−1}} の
+全 6-subset 型について崩壊三区分 (6 pentagon 一致 at INF ⟺ INF∉S・
+崩壊数 C(q+1,6))・補題BS (conic 大切片は d∈{2,2^{h−1}} のみ)・
+q=4 境界を確定した。
 
 ## 検証
 
