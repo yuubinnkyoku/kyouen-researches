@@ -1,0 +1,82 @@
+{
+ "all_ok": true,
+ "checks": [
+  {
+   "detail": "checked=256 bad=0",
+   "name": "V1a par4 GF(4)^4 full-space closed-form identity + LemmaV zero-locus (distinct)",
+   "ok": true
+  },
+  {
+   "detail": "checked=512 badI=0 badN=0",
+   "name": "V1b par3 GF(2^3)^3: collinearity+closed forms+LemmaV zero-locus",
+   "ok": true
+  },
+  {
+   "detail": "checked=64 badI=0 badN=0",
+   "name": "V1b par3 GF(2^2)^3: collinearity+closed forms+LemmaV zero-locus",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "V2 h=2 direct-delta LemmaV (all categories, distinct configs)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "V2 h=3 direct-delta LemmaV (all categories, distinct configs)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "V2 h=4 direct-delta LemmaV (all categories, distinct configs)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "V2 h=5 direct-delta LemmaV (all categories, distinct configs)",
+   "ok": true
+  },
+  {
+   "detail": "par3N [1]; par3INF [1]; par4 [] Z0=1",
+   "name": "V4 h=2 per-line counts (independent direct-delta path)",
+   "ok": true
+  },
+  {
+   "detail": "par3N->EXT [2]; par3INF [7]; par4 [7] Z0=14",
+   "name": "V4 h=3 per-line counts (independent direct-delta path)",
+   "ok": true
+  },
+  {
+   "detail": "par3N [4, 5]; par3INF [35]; par4 [105] Z0=140",
+   "name": "V4 h=4 per-line counts (independent direct-delta path)",
+   "ok": true
+  },
+  {
+   "detail": "par3N->EXT [10]; par3INF [155]; par4 [1085] Z0=1240",
+   "name": "V4 h=5 per-line counts (independent direct-delta path)",
+   "ok": true
+  },
+  {
+   "detail": "A0=24 exp=24 trbad=0",
+   "name": "V5 h=2 A=0==2q(q-1)[h even]/0[h odd]; Tr==h mod 2",
+   "ok": true
+  },
+  {
+   "detail": "A0=0 exp=0 trbad=0",
+   "name": "V5 h=3 A=0==2q(q-1)[h even]/0[h odd]; Tr==h mod 2",
+   "ok": true
+  },
+  {
+   "detail": "A0=480 exp=480 trbad=0",
+   "name": "V5 h=4 A=0==2q(q-1)[h even]/0[h odd]; Tr==h mod 2",
+   "ok": true
+  },
+  {
+   "detail": "A0=0 exp=0 trbad=0",
+   "name": "V5 h=5 A=0==2q(q-1)[h even]/0[h odd]; Tr==h mod 2",
+   "ok": true
+  }
+ ],
+ "n_checks": 15,
+ "n_ok": 15
+}

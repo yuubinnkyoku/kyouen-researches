@@ -10,6 +10,9 @@ aliases:
 - "[EXHAUSTIVE q≤64・閉形式は全qで厳密照合] カテゴリ別δ-像と1直線あたり値: par3+N → external [h奇] (q−2)/3本 / chords (q−4)/3・INFlines (q−4)/3+1 [h偶]; par3+INF → tangent family∖{Z=0} 各(q−1)(q−2)/6 (Z=0は0); par4 → tangent family 全体、非Z=0各(q−1)(q−2)(q−4)/24・Z=0はq(q−1)(q−2)/24。q≤4は縮退セルあり。"
 - "[EXHAUSTIVE q≤64] クラス別総計一様性: δ-count(ℓ)=N3(ℓ) が全直線でクラス一様。external 全C(q,2)本: (q+1)/3 [h奇]/0 [h偶] (=K1442値・K1450観察Eのq≤64拡大)。tangent family (Nを通る全q+1本・Z=0含む): 各q(q−1)(q−2)/24 (=K1449 tangentチャートN3のZ=0外への拡張)。その他secant (chords+INFlines 全C(q,2)+q本): (q−1)/3 [h偶]/0 [h奇] (新値)。総和=C(q+2,4) 恒等式。"
 relations:
+- type: related
+  target: K1452
+  note: 補題V (par3/par4 含む全カテゴリ)・カテゴリ別閉形式・クラス別一様性が K1452 で全称証明され、本項の EXHAUSTIVE q≤64 主張は全称命題に昇格した。
 - type: refines
   target: K1450
   note: 観察E (全external直線N3一定) を q≤16 から q≤64 に拡大。external N3=(q+1)/3 [h奇] の直線レベルの実体 (par2 δ-全単射+par3+N) を初めて記述。
@@ -67,3 +70,9 @@ external の Tr(c)=1 族」しか見ていなかった。本項は δ(S) の全�
 わたるヒストグラムを取り、(i) par2 カテゴリの明示公式と全単射、
 (ii) 補題V、(iii) カテゴリ×直線クラスの完全な閉形式、
 (iv) N3 のクラス一様性 (K1442/K1449/K1450 の値の統一説明) を得た。
+
+## 更新 (2026-11-30)
+
+K1452 により、本項の主張 2 (補題V)・3 (カテゴリ別閉形式)・4 (クラス別
+一様性) が任意 q=2^h の全称証明に昇格した (残務 a/b/c 閉鎖)。par2 の
+δ-公式・全単射 (主張 1) は引き続き本項の証明が原本。
