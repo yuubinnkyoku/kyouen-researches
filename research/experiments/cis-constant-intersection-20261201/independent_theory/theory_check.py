@@ -181,9 +181,8 @@ def incidence_matrix(v, blocks):
 
 
 def exact_rank(A):
-    """rank over Q, computed as rank of the Gram matrix A^T A."""
-    G = A.T @ A
-    return int(sp.Matrix(G.tolist()).rank())
+    """rank over Q, from the exact RREF pivot count (fast for 0/1 matrices)."""
+    return len(sp.Matrix(A.tolist()).rref()[1])
 
 
 def integer_spectrum(M):
@@ -800,7 +799,7 @@ def main():
             "script": str(Path(__file__).name),
             "w24_source": str(W24_PATH),
             "w24_source_readable": W24_PATH.exists(),
-            "rank_method": "exact rank over Q of the Gram matrix A^T A (sympy)",
+            "rank_method": "exact rank over Q from the RREF pivot count (sympy)",
             "cis_method": "complete exact enumeration of two-valued kernel vectors via RREF",
             "elapsed_seconds": round(time.time() - started, 3),
             "numpy": np.__version__,

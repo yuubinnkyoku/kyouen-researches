@@ -34,6 +34,9 @@ artifacts:
 - path: research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json
   role: data
   note: 階数・余階数・スペクトル・解数の表
+- path: research/experiments/cis-constant-intersection-20261201/independent_theory/THEORY.md
+  role: verifier
+  note: 3 つの証明（判定条件・設計障害・GQ の余階数）と 7 盤の数値照合（不一致 0）
 - path: research/experiments/cis-constant-intersection-20261201/independent_w24/result.json
   role: certificate
   note: W_24 の rank 24（フルランク）と、モーメントによる t=1..7 の排除
@@ -146,7 +149,8 @@ W_22 では `j=1` が t=1,2,4,5 を落とし、`t=3` を落とすには `j=2` �
 余階数(A) = 共線グラフの固有値 −(q+1) の重複度
 ```
 
-が成り立つ。doily（srg(15,6,1,3)、固有値 6, 1⁹, (−3)⁵）で 5、
+が成り立ち、閉じた形は ank(A) = 1 + q(q+1)²/2、余階数 = q(q²+1)/2。
+実測は doily（srg(15,6,1,3)、固有値 6, 1⁹, (−3)⁵）で 5、
 W(3,3)（srg(40,12,2,4)、固有値 12, 2²⁴, (−4)¹⁵）で 15 となり、実測の余階数と一致。
 **W(3,3) の 15 次元核が 432 個のヘミシステムを運んでいる。**
 
