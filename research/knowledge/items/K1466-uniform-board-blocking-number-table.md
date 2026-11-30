@@ -31,6 +31,9 @@ artifacts:
 - path: research/experiments/w33-blocking-20261201/independent_table/table.json
   role: data
   note: 表の machine-readable 版
+- path: research/experiments/w33-blocking-20261201/independent_audit2/AUDIT.md
+  role: verifier
+  note: 本項の 57 主張を成果物と突き合わせた独立監査（18 行の tau = |P| − K、注意表 10 行、YAML）
 - path: research/experiments/w33-blocking-20261201/independent_ag_tau/result.json
   role: certificate
   note: AG(2,q)（q=2..5）の tau と最小ブロッキング集合の全数（AG(2,2) の欠測を補完）
@@ -130,5 +133,6 @@ K1369 の「極大数 = 最小ブロッキング数」は**サイズごと**の�
   Suzuki–Tits 反転平面、W(3,3) 以外の一般四角形。
 - AG(3,2)・AG(4,2)・cube の行は 4 点ブロックの盤（設計ゲーム）として記録されたもので、
   点と直線の幾何そのものではない。盤の定義は TABLE.md を正本とする。
-- アフィン平面の `2L−1` は定理だが、他の族（Witt 設計・GQ・反転平面）の `tau` に
-  閉じた公式は無く、値は盤ごとの計算に依存する。
+- アフィン平面の `2L−1` は定理。一般四角形は偶数 q で `tau = q²+1`（ovoid）という
+  閉じた公式があり、奇数 q は下界のみ（K1465 の q=3 は 11）。
+  Witt 設計・反転平面は閉じた公式が無く、値は盤ごとの計算に依存する。

@@ -40,6 +40,9 @@ artifacts:
 - path: research/experiments/w33-blocking-20261201/independent_machinery/result.json
   role: verifier
   note: 最小ヒッティング集合エンジンを既知の 3 盤（doily 5/6、PG(2,3) 4/13、AG(2,4) 7/1,120）で検証
+- path: research/experiments/w33-blocking-20261201/independent_audit2/AUDIT.md
+  role: verifier
+  note: 本項の 45 主張を成果物と突き合わせた独立監査（下界・構成・360 個・軌道をすべて再計算）
 - path: research/experiments/w33-blocking-20261201/independent_lit/LIT.md
   role: source
   note: 既知の下界 q²+1+(q−1)/3 と q²+q 構成の文献整理（要旨のみ確認）
