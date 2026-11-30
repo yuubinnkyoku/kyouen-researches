@@ -1,0 +1,876 @@
+{
+ "experiment": "w35-2ovoid-class-20261201/independent_orbits",
+ "board": {
+  "points": 156,
+  "lines": 156,
+  "points_per_line": [
+   6
+  ],
+  "lines_per_point": [
+   6
+  ],
+  "field": "F_5",
+  "form": "x0*y1 - x1*y0 + x2*y3 - x3*y2 (mod 5)",
+  "labelling": "canonical lexicographic: first nonzero coordinate scaled to 1, representatives sorted (same labelling as the stored artifact)",
+  "all_lines_size_6": true,
+  "point_pairs_total": 2340,
+  "point_pairs_on_at_most_one_line": true,
+  "isotropic_pairs": 2340,
+  "isotropic_pairs_check": true,
+  "alternating_form": true,
+  "dshk_check": "every line has 6 points, every point on 6 lines, 156*15=2340 point pairs each on exactly one line"
+ },
+ "examples": [
+  {
+   "name": "stored",
+   "source": "cis-constant-intersection-20261201/output/w35_ovoid.json",
+   "points": [
+    0,
+    6,
+    16,
+    20,
+    24,
+    27,
+    28,
+    31,
+    36,
+    38,
+    44,
+    53,
+    55,
+    56,
+    61,
+    67,
+    70,
+    73,
+    80,
+    82,
+    87,
+    88,
+    90,
+    91,
+    92,
+    93,
+    96,
+    97,
+    98,
+    103,
+    107,
+    112,
+    115,
+    116,
+    117,
+    122,
+    123,
+    125,
+    126,
+    129,
+    130,
+    133,
+    137,
+    140,
+    144,
+    145,
+    146,
+    149,
+    150,
+    151,
+    153,
+    154
+   ],
+   "verification": {
+    "source": "cis-constant-intersection-20261201/output/w35_ovoid.json",
+    "size": 52,
+    "line_histogram": {
+     "2": 156
+    },
+    "is_2ovoid": true,
+    "intersection_with_stored": 52,
+    "distinct_from_stored": false
+   },
+   "invariants": {
+    "common_neighbour_hist": {
+     "0": 684,
+     "1": 504,
+     "2": 138
+    },
+    "four_cycles": 69,
+    "aut_order": 8,
+    "induced_graph": {
+     "vertices": 52,
+     "degrees": [
+      6
+     ],
+     "edges": 156,
+     "triangles": 0
+    }
+   },
+   "stabiliser_Sp": 8,
+   "stabiliser_PSp": 4,
+   "orbit_size": 1170000,
+   "orbit_size_Sp": 1170000,
+   "orbit_size_PSp": 1170000,
+   "orbit_id": 0,
+   "class_members": [
+    "stored",
+    "new1"
+   ],
+   "minus_I_in_stabiliser": true
+  },
+  {
+   "name": "new1",
+   "source": "w35-2ovoid-20261201/independent_struct/stage_second.json (found[0], recorded in result.json as new 2-ovoid #1)",
+   "points": [
+    0,
+    6,
+    15,
+    16,
+    20,
+    24,
+    28,
+    31,
+    37,
+    38,
+    44,
+    51,
+    53,
+    58,
+    63,
+    64,
+    65,
+    67,
+    68,
+    71,
+    72,
+    73,
+    76,
+    80,
+    82,
+    87,
+    90,
+    91,
+    92,
+    95,
+    98,
+    100,
+    101,
+    104,
+    105,
+    110,
+    115,
+    116,
+    118,
+    119,
+    121,
+    122,
+    125,
+    128,
+    129,
+    130,
+    131,
+    136,
+    137,
+    142,
+    147,
+    148
+   ],
+   "verification": {
+    "source": "w35-2ovoid-20261201/independent_struct/stage_second.json (found[0], recorded in result.json as new 2-ovoid #1)",
+    "size": 52,
+    "line_histogram": {
+     "2": 156
+    },
+    "is_2ovoid": true,
+    "intersection_with_stored": 26,
+    "distinct_from_stored": true
+   },
+   "invariants": {
+    "common_neighbour_hist": {
+     "0": 684,
+     "1": 504,
+     "2": 138
+    },
+    "four_cycles": 69,
+    "aut_order": 8,
+    "induced_graph": {
+     "vertices": 52,
+     "degrees": [
+      6
+     ],
+     "edges": 156,
+     "triangles": 0
+    }
+   },
+   "stabiliser_Sp": 8,
+   "stabiliser_PSp": 4,
+   "orbit_size": 1170000,
+   "orbit_size_Sp": 1170000,
+   "orbit_size_PSp": 1170000,
+   "orbit_id": 0,
+   "class_members": [
+    "stored",
+    "new1"
+   ],
+   "minus_I_in_stabiliser": true
+  },
+  {
+   "name": "new2",
+   "source": "w35-2ovoid-20261201/independent_struct/stage_second.json (found[1], recorded in result.json as new 2-ovoid #2)",
+   "points": [
+    0,
+    6,
+    14,
+    15,
+    16,
+    20,
+    24,
+    31,
+    37,
+    38,
+    48,
+    51,
+    53,
+    58,
+    63,
+    64,
+    66,
+    68,
+    72,
+    73,
+    75,
+    76,
+    77,
+    80,
+    85,
+    87,
+    90,
+    91,
+    92,
+    94,
+    97,
+    100,
+    101,
+    104,
+    105,
+    110,
+    113,
+    115,
+    116,
+    117,
+    119,
+    121,
+    122,
+    124,
+    128,
+    130,
+    131,
+    136,
+    137,
+    142,
+    145,
+    148
+   ],
+   "verification": {
+    "source": "w35-2ovoid-20261201/independent_struct/stage_second.json (found[1], recorded in result.json as new 2-ovoid #2)",
+    "size": 52,
+    "line_histogram": {
+     "2": 156
+    },
+    "is_2ovoid": true,
+    "intersection_with_stored": 22,
+    "distinct_from_stored": true
+   },
+   "invariants": {
+    "common_neighbour_hist": {
+     "0": 720,
+     "1": 432,
+     "2": 174
+    },
+    "four_cycles": 87,
+    "aut_order": 12,
+    "induced_graph": {
+     "vertices": 52,
+     "degrees": [
+      6
+     ],
+     "edges": 156,
+     "triangles": 0
+    }
+   },
+   "stabiliser_Sp": 12,
+   "stabiliser_PSp": 6,
+   "orbit_size": 780000,
+   "orbit_size_Sp": 780000,
+   "orbit_size_PSp": 780000,
+   "orbit_id": 1,
+   "class_members": [
+    "new2"
+   ],
+   "minus_I_in_stabiliser": true
+  },
+  {
+   "name": "new3",
+   "source": "w35-2ovoid-20261201/independent_struct/stage_second.json (found[2], recorded in result.json as new 2-ovoid #3)",
+   "points": [
+    0,
+    6,
+    14,
+    16,
+    20,
+    23,
+    24,
+    31,
+    38,
+    42,
+    44,
+    49,
+    51,
+    60,
+    63,
+    64,
+    65,
+    67,
+    68,
+    70,
+    71,
+    73,
+    76,
+    80,
+    82,
+    86,
+    87,
+    90,
+    91,
+    95,
+    97,
+    98,
+    100,
+    103,
+    105,
+    106,
+    116,
+    119,
+    122,
+    128,
+    130,
+    135,
+    136,
+    137,
+    138,
+    142,
+    147,
+    148,
+    149,
+    151,
+    152,
+    153
+   ],
+   "verification": {
+    "source": "w35-2ovoid-20261201/independent_struct/stage_second.json (found[2], recorded in result.json as new 2-ovoid #3)",
+    "size": 52,
+    "line_histogram": {
+     "2": 156
+    },
+    "is_2ovoid": true,
+    "intersection_with_stored": 26,
+    "distinct_from_stored": true
+   },
+   "invariants": {
+    "common_neighbour_hist": {
+     "0": 684,
+     "1": 504,
+     "2": 138
+    },
+    "four_cycles": 69,
+    "aut_order": 12,
+    "induced_graph": {
+     "vertices": 52,
+     "degrees": [
+      6
+     ],
+     "edges": 156,
+     "triangles": 0
+    }
+   },
+   "stabiliser_Sp": 12,
+   "stabiliser_PSp": 6,
+   "orbit_size": 780000,
+   "orbit_size_Sp": 780000,
+   "orbit_size_PSp": 780000,
+   "orbit_id": 2,
+   "class_members": [
+    "new3",
+    "new4",
+    "new5"
+   ],
+   "minus_I_in_stabiliser": true
+  },
+  {
+   "name": "new4",
+   "source": "w35-2ovoid-20261201/independent_struct/stage_second.json (found[3], recorded in result.json as new 2-ovoid #4)",
+   "points": [
+    0,
+    6,
+    15,
+    16,
+    20,
+    24,
+    28,
+    31,
+    44,
+    45,
+    50,
+    51,
+    55,
+    60,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    71,
+    72,
+    73,
+    80,
+    82,
+    86,
+    87,
+    90,
+    91,
+    92,
+    97,
+    98,
+    100,
+    104,
+    105,
+    108,
+    112,
+    115,
+    117,
+    118,
+    119,
+    121,
+    122,
+    126,
+    128,
+    129,
+    131,
+    137,
+    138,
+    148,
+    151,
+    153
+   ],
+   "verification": {
+    "source": "w35-2ovoid-20261201/independent_struct/stage_second.json (found[3], recorded in result.json as new 2-ovoid #4)",
+    "size": 52,
+    "line_histogram": {
+     "2": 156
+    },
+    "is_2ovoid": true,
+    "intersection_with_stored": 28,
+    "distinct_from_stored": true
+   },
+   "invariants": {
+    "common_neighbour_hist": {
+     "0": 684,
+     "1": 504,
+     "2": 138
+    },
+    "four_cycles": 69,
+    "aut_order": 12,
+    "induced_graph": {
+     "vertices": 52,
+     "degrees": [
+      6
+     ],
+     "edges": 156,
+     "triangles": 0
+    }
+   },
+   "stabiliser_Sp": 12,
+   "stabiliser_PSp": 6,
+   "orbit_size": 780000,
+   "orbit_size_Sp": 780000,
+   "orbit_size_PSp": 780000,
+   "orbit_id": 2,
+   "class_members": [
+    "new3",
+    "new4",
+    "new5"
+   ],
+   "minus_I_in_stabiliser": true
+  },
+  {
+   "name": "new5",
+   "source": "w35-2ovoid-20261201/independent_struct/stage_second.json (found[4], recorded in result.json as new 2-ovoid #5)",
+   "points": [
+    0,
+    6,
+    15,
+    16,
+    20,
+    24,
+    25,
+    31,
+    38,
+    43,
+    48,
+    50,
+    51,
+    60,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    73,
+    76,
+    79,
+    80,
+    81,
+    87,
+    90,
+    91,
+    97,
+    100,
+    107,
+    112,
+    115,
+    116,
+    117,
+    119,
+    121,
+    122,
+    128,
+    129,
+    130,
+    135,
+    137,
+    138,
+    142,
+    145,
+    146,
+    148,
+    149,
+    151,
+    152,
+    153
+   ],
+   "verification": {
+    "source": "w35-2ovoid-20261201/independent_struct/stage_second.json (found[4], recorded in result.json as new 2-ovoid #5)",
+    "size": 52,
+    "line_histogram": {
+     "2": 156
+    },
+    "is_2ovoid": true,
+    "intersection_with_stored": 28,
+    "distinct_from_stored": true
+   },
+   "invariants": {
+    "common_neighbour_hist": {
+     "0": 684,
+     "1": 504,
+     "2": 138
+    },
+    "four_cycles": 69,
+    "aut_order": 12,
+    "induced_graph": {
+     "vertices": 52,
+     "degrees": [
+      6
+     ],
+     "edges": 156,
+     "triangles": 0
+    }
+   },
+   "stabiliser_Sp": 12,
+   "stabiliser_PSp": 6,
+   "orbit_size": 780000,
+   "orbit_size_Sp": 780000,
+   "orbit_size_PSp": 780000,
+   "orbit_id": 2,
+   "class_members": [
+    "new3",
+    "new4",
+    "new5"
+   ],
+   "minus_I_in_stabiliser": true
+  }
+ ],
+ "classes": [
+  {
+   "members": [
+    "stored",
+    "new1"
+   ],
+   "invariants": {
+    "common_neighbour_hist": {
+     "0": 684,
+     "1": 504,
+     "2": 138
+    },
+    "four_cycles": 69,
+    "aut_order": 8,
+    "degrees": [
+     6
+    ],
+    "n_edges": 156,
+    "triangles": 0
+   },
+   "stabiliser_Sp": 8,
+   "stabiliser_PSp": 4,
+   "orbit_ids": [
+    0
+   ],
+   "orbit_size_Sp": 1170000,
+   "orbit_size_PSp": 1170000
+  },
+  {
+   "members": [
+    "new2"
+   ],
+   "invariants": {
+    "common_neighbour_hist": {
+     "0": 720,
+     "1": 432,
+     "2": 174
+    },
+    "four_cycles": 87,
+    "aut_order": 12,
+    "degrees": [
+     6
+    ],
+    "n_edges": 156,
+    "triangles": 0
+   },
+   "stabiliser_Sp": 12,
+   "stabiliser_PSp": 6,
+   "orbit_ids": [
+    1
+   ],
+   "orbit_size_Sp": 780000,
+   "orbit_size_PSp": 780000
+  },
+  {
+   "members": [
+    "new3",
+    "new4",
+    "new5"
+   ],
+   "invariants": {
+    "common_neighbour_hist": {
+     "0": 684,
+     "1": 504,
+     "2": 138
+    },
+    "four_cycles": 69,
+    "aut_order": 12,
+    "degrees": [
+     6
+    ],
+    "n_edges": 156,
+    "triangles": 0
+   },
+   "stabiliser_Sp": 12,
+   "stabiliser_PSp": 6,
+   "orbit_ids": [
+    2
+   ],
+   "orbit_size_Sp": 780000,
+   "orbit_size_PSp": 780000
+  }
+ ],
+ "stored_class": {
+  "members": [
+   "stored",
+   "new1"
+  ],
+  "invariants": {
+   "common_neighbour_hist": {
+    "0": 684,
+    "1": 504,
+    "2": 138
+   },
+   "four_cycles": 69,
+   "aut_order": 8,
+   "degrees": [
+    6
+   ],
+   "n_edges": 156,
+   "triangles": 0
+  },
+  "stabiliser_Sp": 8,
+  "stabiliser_PSp": 4,
+  "orbit_size_Sp": 1170000,
+  "orbit_size_PSp": 1170000,
+  "orbit_id": 0,
+  "separates_from_other_classes": [
+   {
+    "other_class_members": [
+     "new2"
+    ],
+    "stored_hist": {
+     "0": 684,
+     "1": 504,
+     "2": 138
+    },
+    "other_hist": {
+     "0": 720,
+     "1": 432,
+     "2": 174
+    },
+    "stored_four_cycles": 69,
+    "other_four_cycles": 87,
+    "common_neighbour_hist_separates": true,
+    "full_invariants_separate": true
+   },
+   {
+    "other_class_members": [
+     "new3",
+     "new4",
+     "new5"
+    ],
+    "stored_hist": {
+     "0": 684,
+     "1": 504,
+     "2": 138
+    },
+    "other_hist": {
+     "0": 684,
+     "1": 504,
+     "2": 138
+    },
+    "stored_four_cycles": 69,
+    "other_four_cycles": 69,
+    "common_neighbour_hist_separates": false,
+    "full_invariants_separate": true
+   }
+  ]
+ },
+ "new_examples_all_in_one_orbit": false,
+ "new_examples_orbit_sizes": [
+  {
+   "orbit_id": 0,
+   "size": 1170000,
+   "members": [
+    "new1"
+   ],
+   "orbit_size_Sp": 1170000,
+   "orbit_size_PSp": 1170000,
+   "stabiliser_Sp": 8,
+   "stabiliser_PSp": 4
+  },
+  {
+   "orbit_id": 1,
+   "size": 780000,
+   "members": [
+    "new2"
+   ],
+   "orbit_size_Sp": 780000,
+   "orbit_size_PSp": 780000,
+   "stabiliser_Sp": 12,
+   "stabiliser_PSp": 6
+  },
+  {
+   "orbit_id": 2,
+   "size": 780000,
+   "members": [
+    "new3",
+    "new4",
+    "new5"
+   ],
+   "orbit_size_Sp": 780000,
+   "orbit_size_PSp": 780000,
+   "stabiliser_Sp": 12,
+   "stabiliser_PSp": 6
+  }
+ ],
+ "orbits": [
+  {
+   "orbit_id": 0,
+   "size": 1170000,
+   "representative": "stored",
+   "members": [
+    "stored",
+    "new1"
+   ],
+   "sample_checked": 120,
+   "sample_non_2ovoids": 0
+  },
+  {
+   "orbit_id": 1,
+   "size": 780000,
+   "representative": "new2",
+   "members": [
+    "new2"
+   ],
+   "sample_checked": 120,
+   "sample_non_2ovoids": 0
+  },
+  {
+   "orbit_id": 2,
+   "size": 780000,
+   "representative": "new3",
+   "members": [
+    "new3",
+    "new4",
+    "new5"
+   ],
+   "sample_checked": 120,
+   "sample_non_2ovoids": 0
+  }
+ ],
+ "orbit_stabiliser_consistency": [
+  {
+   "class_members": [
+    "stored",
+    "new1"
+   ],
+   "orbit_bfs_size": 1170000,
+   "orbit_stabiliser_size": 1170000,
+   "matches": true,
+   "psp_check": true,
+   "stabiliser_from_bfs_Sp": 8,
+   "stabiliser_from_bfs_PSp": 4
+  },
+  {
+   "class_members": [
+    "new2"
+   ],
+   "orbit_bfs_size": 780000,
+   "orbit_stabiliser_size": 780000,
+   "matches": true,
+   "psp_check": true,
+   "stabiliser_from_bfs_Sp": 12,
+   "stabiliser_from_bfs_PSp": 6
+  },
+  {
+   "class_members": [
+    "new3",
+    "new4",
+    "new5"
+   ],
+   "orbit_bfs_size": 780000,
+   "orbit_stabiliser_size": 780000,
+   "matches": true,
+   "psp_check": true,
+   "stabiliser_from_bfs_Sp": 12,
+   "stabiliser_from_bfs_PSp": 6
+  }
+ ],
+ "group": {
+  "generators": 9,
+  "generator_description": "6 symplectic transvections tau_{e0},tau_{e1},tau_{e2},tau_{e3},tau_{e0+e2},tau_{e1+e3}; diag(2,3,1,1); diag(1,1,2,3); plane swap (x0,x1,x2,x3)->(x2,x3,x0,x1)",
+  "all_generators_symplectic": true,
+  "all_generators_preserve_the_156_lines": true,
+  "point_orbit": 156,
+  "permutation_group_order": 4680000,
+  "order_Sp45": 9360000,
+  "order_PSp45": 4680000,
+  "note": "the 156-point permutation image has order 4,680,000 = |PSp(4,5)| (sympy Schreier-Sims), so the matrix group is all of Sp(4,5); -I acts trivially on points, hence Sp- and PSp-orbits coincide as point sets"
+ },
+ "seconds": 366.67
+}

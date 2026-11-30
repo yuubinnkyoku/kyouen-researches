@@ -424,8 +424,12 @@ if len(names) >= 2:
         "same_weisfeiler_lehman_hash": same_wl,
         "invariants_all_agree": bool(same_deg and same_cn and same_tri and same_edges and same_spec and same_wl),
         "interpretation": (
-            "all computed isomorphism invariants agree; this is consistent with (but does not "
-            "prove) the three parts lying in one Sp(4,5)-orbit on 2-ovoids"
+            "all computed isomorphism invariants agree, so the parts are consistent with lying in "
+            "one Sp(4,5)-orbit (not a proof)"
+            if (same_deg and same_cn and same_tri and same_edges and same_spec)
+            else "the parts are NOT all isomorphic as induced collinearity graphs (an exact "
+                 "isomorphism invariant differs), hence they lie in at least two different "
+                 "Sp(4,5)-orbits on 2-ovoids"
         ),
     }
     print(f"   orbit: {orbit}")

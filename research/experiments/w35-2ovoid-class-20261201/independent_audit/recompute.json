@@ -1,0 +1,750 @@
+{
+ "a_gq_cis": {
+  "W(3,2)": {
+   "v": 15,
+   "b": 15,
+   "k": 3,
+   "points_per_line": [
+    3
+   ],
+   "lines_per_point": [
+    3
+   ],
+   "pair_lambda_distribution": {
+    "0": 60,
+    "1": 45
+   },
+   "rank_mod_p": 10,
+   "cis": {
+    "0": {
+     "count": 1,
+     "nodes": 1,
+     "timed_out": false,
+     "size": 0,
+     "complete": true,
+     "sizes_ok": true,
+     "example": []
+    },
+    "1": {
+     "count": 6,
+     "nodes": 10,
+     "timed_out": false,
+     "size": 5,
+     "complete": true,
+     "sizes_ok": true,
+     "example": [
+      0,
+      1,
+      6,
+      10,
+      14
+     ]
+    },
+    "2": {
+     "count": 0,
+     "nodes": 4,
+     "timed_out": false,
+     "size": 10,
+     "complete": true,
+     "sizes_ok": true,
+     "example": null
+    },
+    "3": {
+     "count": 1,
+     "nodes": 2,
+     "timed_out": false,
+     "size": 15,
+     "complete": true,
+     "sizes_ok": true,
+     "example": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   }
+  },
+  "W(3,3)": {
+   "v": 40,
+   "b": 40,
+   "k": 4,
+   "points_per_line": [
+    4
+   ],
+   "lines_per_point": [
+    4
+   ],
+   "pair_lambda_distribution": {
+    "0": 540,
+    "1": 240
+   },
+   "rank_mod_p": 25,
+   "cis": {
+    "0": {
+     "count": 1,
+     "nodes": 1,
+     "timed_out": false,
+     "size": 0,
+     "complete": true,
+     "sizes_ok": true,
+     "example": []
+    },
+    "1": {
+     "count": 0,
+     "nodes": 17,
+     "timed_out": false,
+     "size": 10,
+     "complete": true,
+     "sizes_ok": true,
+     "example": null
+    },
+    "2": {
+     "count": 90,
+     "nodes": 310,
+     "timed_out": false,
+     "size": 20,
+     "complete": true,
+     "sizes_ok": true,
+     "example": [
+      0,
+      4,
+      7,
+      11,
+      12,
+      13,
+      18,
+      19,
+      21,
+      22,
+      25,
+      27,
+      30,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    },
+    "3": {
+     "count": 0,
+     "nodes": 5,
+     "timed_out": false,
+     "size": 30,
+     "complete": true,
+     "sizes_ok": true,
+     "example": null
+    },
+    "4": {
+     "count": 1,
+     "nodes": 2,
+     "timed_out": false,
+     "size": 40,
+     "complete": true,
+     "sizes_ok": true,
+     "example": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+     ]
+    }
+   }
+  },
+  "doily_bruteforce_counts": {
+   "0": 1,
+   "1": 6,
+   "2": 6,
+   "3": 1
+  }
+ },
+ "closed_forms": {
+  "2": {
+   "v": 15,
+   "rank_closed": 10,
+   "corank_closed": 5,
+   "rank_plus_corank_equals_v": true,
+   "rank_equals_v_minus_corank": true
+  },
+  "3": {
+   "v": 40,
+   "rank_closed": 25,
+   "corank_closed": 15,
+   "rank_plus_corank_equals_v": true,
+   "rank_equals_v_minus_corank": true
+  },
+  "4": {
+   "v": 85,
+   "rank_closed": 51,
+   "corank_closed": 34,
+   "rank_plus_corank_equals_v": true,
+   "rank_equals_v_minus_corank": true
+  },
+  "5": {
+   "v": 156,
+   "rank_closed": 91,
+   "corank_closed": 65,
+   "rank_plus_corank_equals_v": true,
+   "rank_equals_v_minus_corank": true
+  },
+  "7": {
+   "v": 400,
+   "rank_closed": 225,
+   "corank_closed": 175,
+   "rank_plus_corank_equals_v": true,
+   "rank_equals_v_minus_corank": true
+  }
+ },
+ "b_ranks": {
+  "4": {
+   "v": 85,
+   "b": 85,
+   "rank_mod_1000003": 51,
+   "rank_mod_998244353": 51,
+   "corank": 34,
+   "eigenvalues_rounded": [
+    -5.0,
+    3.0,
+    20.0
+   ],
+   "multiplicity_of_minus_q_plus_1": 34,
+   "rank_from_spectrum": 51,
+   "closed_form_rank": 51,
+   "closed_form_corank": 34
+  },
+  "5": {
+   "v": 156,
+   "b": 156,
+   "rank_mod_1000003": 91,
+   "rank_mod_998244353": 91,
+   "corank": 65,
+   "eigenvalues_rounded": [
+    -6.0,
+    4.0,
+    30.0
+   ],
+   "multiplicity_of_minus_q_plus_1": 65,
+   "rank_from_spectrum": 91,
+   "closed_form_rank": 91,
+   "closed_form_corank": 65
+  },
+  "7": {
+   "v": 400,
+   "b": 400,
+   "rank_mod_1000003": 225,
+   "rank_mod_998244353": 225,
+   "corank": 175,
+   "eigenvalues_rounded": [
+    -8.0,
+    6.0,
+    56.0
+   ],
+   "multiplicity_of_minus_q_plus_1": 175,
+   "rank_from_spectrum": 225,
+   "closed_form_rank": 225,
+   "closed_form_corank": 175
+  }
+ },
+ "c_d_w35_2ovoid": {
+  "stored_keys": [
+   "histogram",
+   "points",
+   "size",
+   "t"
+  ],
+  "stored_t": 2,
+  "stored_size": 52,
+  "stored_histogram": {
+   "2": 156
+  },
+  "size": 52,
+  "line_histogram": {
+   "2": 156
+  },
+  "complement_size": 104,
+  "complement_line_histogram": {
+   "4": 156
+  },
+  "planes_total": 156,
+  "plane_size": [
+   31
+  ],
+  "plane_histogram": {
+   "12": 104,
+   "7": 52
+  },
+  "plane_histogram_by_radical": {
+   "radical_in_S": {
+    "7": 52
+   },
+   "radical_not_in_S": {
+    "12": 104
+   }
+  },
+  "sum_of_plane_intersections": 1612,
+  "52_times_31": 1612,
+  "lines_vs_edges": {
+   "lines": 156,
+   "edges": 156,
+   "distinct_edges": 156,
+   "bijection": true
+  },
+  "induced_graph": {
+   "vertices": 52,
+   "edges": 156,
+   "distinct_edges": 156,
+   "degree_histogram": {
+    "6": 52
+   },
+   "regular": true,
+   "triangles": 0,
+   "girth": 4,
+   "four_cycles": 138,
+   "common_neighbour_all_pairs": {
+    "0": 684,
+    "1": 504,
+    "2": 138
+   },
+   "common_neighbour_non_edges": {
+    "0": 528,
+    "1": 504,
+    "2": 138
+   },
+   "connected": true,
+   "bipartite": false
+  },
+  "two_spaces": {
+   "total": 806,
+   "isotropic": 156,
+   "nonisotropic": 650,
+   "nonisotropic_intersection_histogram": {
+    "0": 88,
+    "1": 168,
+    "2": 138,
+    "3": 168,
+    "4": 88
+   },
+   "points_per_nonisotropic": [
+    6
+   ]
+  },
+  "collinear_partner_histogram": {
+   "6": 52
+  }
+ },
+ "small_boards": {
+  "PG(2,2)": {
+   "v": 7,
+   "b": 7,
+   "k": 3,
+   "block_sizes": [
+    3
+   ],
+   "r": 3,
+   "rank_mod_p": 7,
+   "pair_lambda_distribution": {
+    "1": 21
+   },
+   "cis": {
+    "0": {
+     "count": 1,
+     "complete": true
+    },
+    "1": {
+     "count": 0,
+     "complete": true
+    },
+    "2": {
+     "count": 0,
+     "complete": true
+    },
+    "3": {
+     "count": 1,
+     "complete": true
+    }
+   }
+  },
+  "PG(2,3)": {
+   "v": 13,
+   "b": 13,
+   "k": 4,
+   "block_sizes": [
+    4
+   ],
+   "r": 4,
+   "rank_mod_p": 13,
+   "pair_lambda_distribution": {
+    "1": 78
+   },
+   "cis": {
+    "0": {
+     "count": 1,
+     "complete": true
+    },
+    "1": {
+     "count": 0,
+     "complete": true
+    },
+    "2": {
+     "count": 0,
+     "complete": true
+    },
+    "3": {
+     "count": 0,
+     "complete": true
+    },
+    "4": {
+     "count": 1,
+     "complete": true
+    }
+   }
+  },
+  "AG(2,2)": {
+   "v": 4,
+   "b": 6,
+   "k": 2,
+   "block_sizes": [
+    2
+   ],
+   "r": 3,
+   "rank_mod_p": 4,
+   "pair_lambda_distribution": {
+    "1": 6
+   },
+   "cis": {
+    "0": {
+     "count": 1,
+     "complete": true
+    },
+    "1": {
+     "count": 0,
+     "complete": true
+    },
+    "2": {
+     "count": 1,
+     "complete": true
+    }
+   }
+  },
+  "AG(2,3)": {
+   "v": 9,
+   "b": 12,
+   "k": 3,
+   "block_sizes": [
+    3
+   ],
+   "r": 4,
+   "rank_mod_p": 9,
+   "pair_lambda_distribution": {
+    "1": 36
+   },
+   "cis": {
+    "0": {
+     "count": 1,
+     "complete": true
+    },
+    "1": {
+     "count": 0,
+     "complete": true
+    },
+    "2": {
+     "count": 0,
+     "complete": true
+    },
+    "3": {
+     "count": 1,
+     "complete": true
+    }
+   }
+  },
+  "AG(3,2) 4-point": {
+   "v": 8,
+   "b": 14,
+   "k": 4,
+   "block_sizes": [
+    4
+   ],
+   "r": 7,
+   "rank_mod_p": 8,
+   "pair_lambda_distribution": {
+    "3": 28
+   },
+   "cis": {
+    "0": {
+     "count": 1,
+     "complete": true
+    },
+    "1": {
+     "count": 0,
+     "complete": true
+    },
+    "2": {
+     "count": 0,
+     "complete": true
+    },
+    "3": {
+     "count": 0,
+     "complete": true
+    },
+    "4": {
+     "count": 1,
+     "complete": true
+    }
+   }
+  },
+  "AG(4,2) 4-point": {
+   "v": 16,
+   "b": 140,
+   "k": 4,
+   "block_sizes": [
+    4
+   ],
+   "r": 35,
+   "rank_mod_p": 16,
+   "pair_lambda_distribution": {
+    "7": 120
+   },
+   "cis": {
+    "0": {
+     "count": 1,
+     "complete": true
+    },
+    "1": {
+     "count": 0,
+     "complete": true
+    },
+    "2": {
+     "count": 0,
+     "complete": true
+    },
+    "3": {
+     "count": 0,
+     "complete": true
+    },
+    "4": {
+     "count": 1,
+     "complete": true
+    }
+   }
+  },
+  "3x3 rook": {
+   "v": 9,
+   "b": 6,
+   "k": 3,
+   "block_sizes": [
+    3
+   ],
+   "r": 2,
+   "rank_mod_p": 5,
+   "pair_lambda_distribution": {
+    "1": 18,
+    "0": 18
+   },
+   "cis": {
+    "0": {
+     "count": 1,
+     "complete": true
+    },
+    "1": {
+     "count": 6,
+     "complete": true
+    },
+    "2": {
+     "count": 0,
+     "complete": true
+    },
+    "3": {
+     "count": 1,
+     "complete": true
+    }
+   }
+  },
+  "2x2x2 cube (12 planes)": {
+   "v": 8,
+   "b": 12,
+   "k": 4,
+   "block_sizes": [
+    4
+   ],
+   "r": 6,
+   "rank_mod_p": 7,
+   "pair_lambda_distribution": {
+    "3": 16,
+    "2": 12
+   },
+   "cis": {
+    "0": {
+     "count": 1,
+     "complete": true
+    },
+    "1": {
+     "count": 0,
+     "complete": true
+    },
+    "2": {
+     "count": 2,
+     "complete": true
+    },
+    "3": {
+     "count": 0,
+     "complete": true
+    },
+    "4": {
+     "count": 1,
+     "complete": true
+    }
+   }
+  }
+ },
+ "witt_boards": {
+  "W_11": {
+   "v": 11,
+   "b": 66,
+   "k": 5,
+   "block_sizes": [
+    5
+   ],
+   "r": 30,
+   "rank_mod_p": 11,
+   "pair_lambda": {
+    "12": 55
+   },
+   "is_2_design": true
+  },
+  "W_12": {
+   "v": 12,
+   "b": 132,
+   "k": 6,
+   "block_sizes": [
+    6
+   ],
+   "r": 66,
+   "rank_mod_p": 12,
+   "pair_lambda": {
+    "30": 66
+   },
+   "is_2_design": true
+  },
+  "W_22": {
+   "v": 22,
+   "b": 77,
+   "k": 6,
+   "block_sizes": [
+    6
+   ],
+   "r": 21,
+   "rank_mod_p": 22,
+   "pair_lambda": {
+    "5": 231
+   },
+   "is_2_design": true
+  },
+  "W_23": {
+   "v": 23,
+   "b": 253,
+   "k": 7,
+   "block_sizes": [
+    7
+   ],
+   "r": 77,
+   "rank_mod_p": 23,
+   "pair_lambda": {
+    "21": 253
+   },
+   "is_2_design": true
+  },
+  "W_24": {
+   "v": 24,
+   "b": 759,
+   "k": 8,
+   "block_sizes": [
+    8
+   ],
+   "r": 253,
+   "rank_mod_p": 24,
+   "pair_lambda": {
+    "77": 276
+   },
+   "is_2_design": true
+  },
+  "AG(3,2)": {
+   "v": 8,
+   "b": 14,
+   "k": 4,
+   "block_sizes": [
+    4
+   ],
+   "r": 7,
+   "rank_mod_p": 8,
+   "pair_lambda": {
+    "3": 28
+   },
+   "is_2_design": true
+  },
+  "AG(4,2)": {
+   "v": 16,
+   "b": 140,
+   "k": 4,
+   "block_sizes": [
+    4
+   ],
+   "r": 35,
+   "rank_mod_p": 16,
+   "pair_lambda": {
+    "7": 120
+   },
+   "is_2_design": true
+  }
+ },
+ "elapsed_seconds": 12.45
+}

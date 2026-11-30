@@ -1,0 +1,53 @@
+{
+ "s1_class": "{\"common_neighbours\": {\"0\": 684, \"1\": 504, \"2\": 138}, \"degrees\": {\"6\": 52}}",
+ "solutions_enumerated": 4,
+ "nodes": 463,
+ "caps": {
+  "max_solutions": 400,
+  "time_cap_s": 20.0
+ },
+ "s2_class_counts": {
+  "{\"common_neighbours\": {\"0\": 684, \"1\": 504, \"2\": 138}, \"degrees\": {\"6\": 52}}": 2,
+  "{\"common_neighbours\": {\"0\": 780, \"1\": 312, \"2\": 234}, \"degrees\": {\"6\": 52}}": 2
+ },
+ "s2_s3_class_pair_counts": [
+  {
+   "S2": "{\"common_neighbours\": {\"0\": 684, \"1\": 504, \"2\": 138}, \"degrees\": {\"6\": 52}}",
+   "S3": "{\"common_neighbours\": {\"0\": 780, \"1\": 312, \"2\": 234}, \"degrees\": {\"6\": 52}}",
+   "count": 2
+  },
+  {
+   "S2": "{\"common_neighbours\": {\"0\": 780, \"1\": 312, \"2\": 234}, \"degrees\": {\"6\": 52}}",
+   "S3": "{\"common_neighbours\": {\"0\": 684, \"1\": 504, \"2\": 138}, \"degrees\": {\"6\": 52}}",
+   "count": 2
+  }
+ ],
+ "all_solutions_verified_as_2ovoids": true,
+ "first_rows": [
+  {
+   "S2_class": "{\"common_neighbours\": {\"0\": 684, \"1\": 504, \"2\": 138}, \"degrees\": {\"6\": 52}}",
+   "S3_class": "{\"common_neighbours\": {\"0\": 780, \"1\": 312, \"2\": 234}, \"degrees\": {\"6\": 52}}",
+   "S2_class_equals_S1": true,
+   "S3_class_equals_S1": false
+  },
+  {
+   "S2_class": "{\"common_neighbours\": {\"0\": 780, \"1\": 312, \"2\": 234}, \"degrees\": {\"6\": 52}}",
+   "S3_class": "{\"common_neighbours\": {\"0\": 684, \"1\": 504, \"2\": 138}, \"degrees\": {\"6\": 52}}",
+   "S2_class_equals_S1": false,
+   "S3_class_equals_S1": true
+  },
+  {
+   "S2_class": "{\"common_neighbours\": {\"0\": 684, \"1\": 504, \"2\": 138}, \"degrees\": {\"6\": 52}}",
+   "S3_class": "{\"common_neighbours\": {\"0\": 780, \"1\": 312, \"2\": 234}, \"degrees\": {\"6\": 52}}",
+   "S2_class_equals_S1": true,
+   "S3_class_equals_S1": false
+  },
+  {
+   "S2_class": "{\"common_neighbours\": {\"0\": 780, \"1\": 312, \"2\": 234}, \"degrees\": {\"6\": 52}}",
+   "S3_class": "{\"common_neighbours\": {\"0\": 684, \"1\": 504, \"2\": 138}, \"degrees\": {\"6\": 52}}",
+   "S2_class_equals_S1": false,
+   "S3_class_equals_S1": true
+  }
+ ],
+ "seconds": 0.335
+}

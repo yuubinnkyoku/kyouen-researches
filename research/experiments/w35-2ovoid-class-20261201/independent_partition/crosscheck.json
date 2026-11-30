@@ -1,0 +1,90 @@
+{
+ "board": {
+  "points": 156,
+  "lines": 156,
+  "points_per_line": 6,
+  "lines_per_point": 6
+ },
+ "parts": {
+  "S1": {
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "is_2ovoid": true,
+   "vertex_degree_histogram": {
+    "6": 52
+   },
+   "pair_common_neighbour_histogram": {
+    "0": 684,
+    "1": 504,
+    "2": 138
+   },
+   "pairs": 1326,
+   "edges": 156
+  },
+  "S2": {
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "is_2ovoid": true,
+   "vertex_degree_histogram": {
+    "6": 52
+   },
+   "pair_common_neighbour_histogram": {
+    "0": 684,
+    "1": 504,
+    "2": 138
+   },
+   "pairs": 1326,
+   "edges": 156
+  },
+  "S3": {
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "is_2ovoid": true,
+   "vertex_degree_histogram": {
+    "6": 52
+   },
+   "pair_common_neighbour_histogram": {
+    "0": 780,
+    "1": 312,
+    "2": 234
+   },
+   "pairs": 1326,
+   "edges": 156
+  }
+ },
+ "disjoint": {
+  "S1_cap_S2": 0,
+  "S1_cap_S3": 0,
+  "S2_cap_S3": 0
+ },
+ "union_size": 156,
+ "cover_verified": true,
+ "all_three_are_2ovoids": true,
+ "isomorphism_screen": {
+  "S1~S2": {
+   "same_degree_histogram": true,
+   "same_pair_common_neighbour_histogram": true,
+   "necessary_conditions_all_match": true,
+   "proven_non_isomorphic": false
+  },
+  "S1~S3": {
+   "same_degree_histogram": true,
+   "same_pair_common_neighbour_histogram": false,
+   "necessary_conditions_all_match": false,
+   "proven_non_isomorphic": true
+  },
+  "S2~S3": {
+   "same_degree_histogram": true,
+   "same_pair_common_neighbour_histogram": false,
+   "necessary_conditions_all_match": false,
+   "proven_non_isomorphic": true
+  }
+ },
+ "seconds": 1.555
+}

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w35-2ovoid-class-20261201\independent_audit\s10_recompute.py", line 648, in <module>
+    main()
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w35-2ovoid-class-20261201\independent_audit\s10_recompute.py", line 585, in main
+    str(d): sum(1 for q2 in S if q2 != p and B(pts[p], pts[q2]) == 0)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w35-2ovoid-class-20261201\independent_audit\s10_recompute.py", line 585, in <genexpr>
+    str(d): sum(1 for q2 in S if q2 != p and B(pts[p], pts[q2]) == 0)
+                                       ^
+NameError: name 'p' is not defined. Did you mean: 'np'?

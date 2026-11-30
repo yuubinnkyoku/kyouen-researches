@@ -1,0 +1,469 @@
+{
+  "experiment": "w35-2ovoid-class-20261201/independent_lit",
+  "search_date": "2026-12-01",
+  "search_timezone": "Asia/Tokyo",
+  "protocol": {
+    "git_commands_run": false,
+    "existing_files_modified": false,
+    "files_created": [
+      "research/experiments/w35-2ovoid-class-20261201/independent_lit/LIT.md",
+      "research/experiments/w35-2ovoid-class-20261201/independent_lit/lit.json"
+    ],
+    "access_notes": [
+      "Harness cannot read application/pdf; PDFs were converted to text via the r.jina.ai reader proxy and read as data.",
+      "link.springer.com redirects to idp.springer.com: publisher version of Bamberg-Law-Penttila not opened.",
+      "sciencedirect.com, researchportal.vub.be, cris.vub.be, academia.edu: paywalled or bot-blocked; used abstracts/snippets only.",
+      "arxiv.org HTML and ar5iv HTML were reachable directly."
+    ]
+  },
+  "answers": {
+    "question_9_1": {
+      "question": "Is there a 3-ovoid of W(3,q) for q an odd prime power greater than 5?",
+      "verdict": "open",
+      "answered_for_any_q_gt_5": false,
+      "claim": "No construction and no non-existence proof for any q > 5, in particular not for q = 7, was found. Bamberg-Law-Penttila state the question and explicitly conjecture the answer is no.",
+      "status": "not-found",
+      "key_source": "BAMBERG_LAW_PENTTILA_2009",
+      "quote": "We conjecture that 3-ovoids of W(3,q) do not exist in larger characteristic. Question 9.1. Is there a 3-ovoid of W(3,q) for q an odd prime power greater than 5?"
+    },
+    "question_9_3a": {
+      "question": "For what values of m do m-ovoids of W(3,q) exist?",
+      "verdict": "answered for q even (all 0 <= m <= q+1); open for q odd beyond the values below",
+      "known_for_q_odd": [
+        "every even m with 0 <= m <= q+1 (BLP Thm 5.1 + Cor 5.2)",
+        "m = (q+1)/2 (BLP section 6)"
+      ],
+      "impossible_for_q_odd": [
+        "m = 1",
+        "m = q"
+      ],
+      "impossible_reason": "W(3,q) has ovoids iff q is even; complements of m-ovoids are (q+1-m)-ovoids.",
+      "remaining_open_for_q_odd": "odd m with 1 < m < q and m != (q+1)/2",
+      "status": "confirmed",
+      "key_sources": ["BAMBERG_LAW_PENTTILA_2009", "COSSIDENTE_CULBERT_EBERT_MARINO_2008", "FENG_WANG_XIANG_2020"]
+    },
+    "q7": {
+      "known_m": [0, 2, 4, 6, 8],
+      "impossible_m": [1, 7],
+      "open_m": [3, 5],
+      "note": "3 and 5 are equivalent by complementation (q+1 = 8), so q = 7 has exactly one independent unknown.",
+      "status": "inferred"
+    },
+    "w35_2ovoids_classified": {
+      "verdict": "no classification or count found",
+      "existence": "settled: BLP Thm 5.1 constructs 2-ovoids of W(3,q) for q odd, and Cor 5.2 gives a partition of W(3,5) into three 2-ovoids (52 points each)",
+      "classification_found": false,
+      "status": "not-found",
+      "key_source": "BAMBERG_LAW_PENTTILA_2009"
+    },
+    "novelty_3ovoid_w37": {
+      "verdict": "high",
+      "reasons": [
+        "would be the first 3-ovoid of W(3,q) for any q > 5, i.e. a positive answer to Question 9.1 at q = 7",
+        "would refute the explicit conjecture in the same section of Bamberg-Law-Penttila",
+        "complement is a 5-ovoid of W(3,7), so it also settles the other open value",
+        "yields a two-character set of type (17,24) in PG(3,7) on 150 points, hence a two-weight code and an SRG",
+        "cannot be obstructed by existing general bounds: all of them require rank >= 3"
+      ],
+      "prior_art_found": false,
+      "warning": "BLP Example 5 constructs a 3-ovoid of Q(4,7); that is a point set of the dual GQ and is NOT a 3-ovoid of W(3,7). For q odd, m-ovoids of W(3,q) correspond to m-covers of lines of Q(4,q)."
+    }
+  },
+  "m_spectrum_W3q": [
+    {"q": 3, "known": [0, 2, 4], "impossible": [1, 3], "open": [], "status": "inferred"},
+    {"q": 5, "known": [0, 2, 3, 4, 6], "impossible": [1, 5], "open": [], "status": "inferred"},
+    {"q": 7, "known": [0, 2, 4, 6, 8], "impossible": [1, 7], "open": [3, 5], "status": "inferred"},
+    {"q": 9, "known": [0, 2, 4, 5, 6, 8, 10], "impossible": [1, 9], "open": [3, 7], "status": "inferred"},
+    {"q": 11, "known": [0, 2, 4, 6, 8, 10, 12], "impossible": [1, 11], "open": [3, 5, 7, 9], "status": "inferred"},
+    {"q": "even", "known": "all 0..q+1", "impossible": [], "open": [], "status": "confirmed"}
+  ],
+  "sources": [
+    {
+      "id": "BAMBERG_LAW_PENTTILA_2009",
+      "authors": ["John Bamberg", "Maska Law", "Tim Penttila"],
+      "title": "Tight sets and m-ovoids of generalised quadrangles",
+      "venue": "Combinatorica",
+      "volume": 29,
+      "issue": 1,
+      "pages": "1-17",
+      "year": 2009,
+      "doi": "10.1007/s00493-009-2179-x",
+      "peer_reviewed": true,
+      "urls": {
+        "author_pdf": "https://cage.ugent.be/~bamberg/Research_files/Tight%20sets%20and%20m-ovoids%20of%20finite%20generalised%20quadrangles.pdf",
+        "doi": "https://doi.org/10.1007/s00493-009-2179-x",
+        "publisher": "https://link.springer.com/article/10.1007/s00493-009-2179-x"
+      },
+      "read_status": "full text of the 12-page author preprint (dated 2007-04-06); publisher version unread",
+      "pagination_confirmed_via": "https://dialnet.unirioja.es/ejemplar/232209",
+      "caveat": "preprint, not publisher typesetting; question numbers 9.1/9.2/9.3 match the task numbering"
+    },
+    {
+      "id": "COSSIDENTE_CULBERT_EBERT_MARINO_2008",
+      "authors": ["Antonio Cossidente", "C. Culbert", "Gary L. Ebert", "Giuseppe Marino"],
+      "title": "On m-ovoids of W_3(q)",
+      "venue": "Finite Fields and Their Applications",
+      "year": 2008,
+      "doi": "10.1016/j.ffa.2006.04.001",
+      "volume_pages": "not verified (deliberately not guessed)",
+      "peer_reviewed": true,
+      "urls": {
+        "doi": "https://doi.org/10.1016/j.ffa.2006.04.001",
+        "sciencedirect": "https://www.sciencedirect.com/science/article/pii/S1071579706000232",
+        "academia": "https://www.academia.edu/118990733/On_m_ovoids_of_W3_q_"
+      },
+      "read_status": "abstract only; full text unread (paywall / login)",
+      "abstract": "We show that the generalized quadrangle W3(q) for odd q has exponentially many 1/2(q+1)-ovoids, thus implying that the generalized quadrangle Q(4,q) has exponentially many hemisystems for odd q. For q even, we show that W3(q) has m-ovoids for all integers m, 1 <= m <= q. Stabilizers are determined, and some computer results are given.",
+      "snippet": "Starting with the Hall spread of PG(3,7), extensive (but not exhaustive) searching with Magma found 4-ovoids with stabilizers of orders 1,2,3,4 and 6. For the other symplectically-paired spreads of PG(3,7), random searching found 4-ovoids with stabilizers only of size 1 or 2.",
+      "snippet_reliability": "search-result snippet only; treat as inferred"
+    },
+    {
+      "id": "DE_BEULE_MANNAERT_SMALDORE_2024",
+      "authors": ["Jan De Beule", "Jonathan Mannaert", "Valentino Smaldore"],
+      "title": "Some non-existence results on m-ovoids in classical polar spaces",
+      "venue": "European Journal of Combinatorics",
+      "volume": 118,
+      "pages": "103943",
+      "year": 2024,
+      "doi": "10.1016/j.ejc.2024.103943",
+      "arxiv": "2305.06285",
+      "peer_reviewed": true,
+      "urls": {
+        "arxiv_html": "https://arxiv.org/html/2305.06285v2",
+        "arxiv": "https://arxiv.org/abs/2305.06285"
+      },
+      "read_status": "full text of introduction, Theorem 1.1 and Remark 1.3",
+      "relevance": "Theorem 1.1 requires r >= 3, so W(3,q) (r = 2) is not covered. Remark 1.3 states W(3,q) has ovoids if and only if q is even."
+    },
+    {
+      "id": "BAMBERG_BISHNOI_IHRINGER_RAVI_2026",
+      "authors": ["John Bamberg", "Anurag Bishnoi", "Ferdinand Ihringer", "Ananthakrishnan Ravi"],
+      "title": "New bounds and constructions for large partial m-ovoids and related structures",
+      "venue": "arXiv preprint",
+      "arxiv": "2406.03043v3",
+      "year": 2026,
+      "peer_reviewed": false,
+      "urls": {"arxiv_html": "https://arxiv.org/html/2406.03043v3", "arxiv": "https://arxiv.org/abs/2406.03043"},
+      "read_status": "full text of introduction and Corollary 1.2",
+      "relevance": "Corollary 1.2 is vacuous at rank 2; their own text says the previous non-existence results apply only to Q-(2r+1,q), W(2r-1,q), H(2r,q^2).",
+      "my_computation": "At r = 2, Cor 1.2 requires m*log_p(6+p) < 1/(p-1), false for every m >= 1 and every prime p."
+    },
+    {
+      "id": "FENG_WANG_XIANG_2020",
+      "authors": ["Tao Feng", "Ye Wang", "Qing Xiang"],
+      "title": "On m-ovoids of symplectic polar spaces",
+      "venue": "Journal of Combinatorial Theory, Series A",
+      "volume": 175,
+      "pages": "105279",
+      "year": 2020,
+      "doi": "10.1016/j.jcta.2020.105279",
+      "arxiv": "1909.07954",
+      "peer_reviewed": true,
+      "urls": {"ar5iv": "https://ar5iv.labs.arxiv.org/html/1909.07954", "arxiv": "https://arxiv.org/abs/1909.07954"},
+      "read_status": "full text of Section 1 (state-of-the-art survey paragraph)",
+      "quote": "We start with W(3,p^e): When p is odd, there are no ovoids in W(3,p^e); but there is a partition of W(3,p^e) into 2-ovoids, so there exists an m-ovoid in W(3,p^e) for each even positive integer m; moreover Cossidente et al. gave a construction of (p^e+1)/2-ovoids in W(3,p^e) when p is odd. When p=2, Cossidente et al. gave a construction of m-ovoids for all possible m in W(3,p^e).",
+      "relevance": "Most useful single peer-reviewed statement of the state for W(3,q): no odd m beyond (q+1)/2 is mentioned."
+    },
+    {
+      "id": "FENG_LI_TAO_2022",
+      "authors": ["Tao Feng", "Weicong Li", "Ran Tao"],
+      "title": "On m-ovoids of finite classical polar spaces with an irreducible transitive automorphism group",
+      "venue": "Science China Mathematics (accepted per arXiv comment)",
+      "arxiv": "2208.13023",
+      "year": 2022,
+      "peer_reviewed": "likely; journal ref not verified",
+      "urls": {"ar5iv": "https://ar5iv.labs.arxiv.org/html/2208.13023", "arxiv": "https://arxiv.org/abs/2208.13023"},
+      "read_status": "abstract, Section 1 and Section 2 only; main theorems 3.16-3.20 and Section 7 UNREAD",
+      "residual_risk": "This is the one paper whose body could in principle contain a transitive 3-ovoid of W(3,q). Flagged as unread rather than assumed empty."
+    },
+    {
+      "id": "CERIA_PAVESE_2022",
+      "authors": ["Michela Ceria", "Francesco Pavese"],
+      "title": "The m-ovoids of W(5,2) and their generalizations",
+      "venue": "Finite Fields and Their Applications",
+      "volume": 83,
+      "pages": "102098",
+      "year": 2022,
+      "doi": "10.1016/j.ffa.2022.102098",
+      "arxiv": "2207.01128",
+      "peer_reviewed": true,
+      "urls": {"ar5iv": "https://ar5iv.labs.arxiv.org/html/2207.01128"},
+      "read_status": "full text of introduction",
+      "relevance": "W(5,2) analogue: only m = 3, three pairwise non-isomorphic examples. Also restates Thas: W(2n+1,q) has a 1-ovoid iff n = 1 and q is even."
+    },
+    {
+      "id": "MANNAERT_THESIS_2025",
+      "authors": ["Jonathan Mannaert"],
+      "title": "Boolean functions with a geometric domain: a place where algebra and combinatorics meet",
+      "venue": "PhD thesis, Vrije Universiteit Brussel",
+      "year": 2025,
+      "peer_reviewed": "thesis (examined)",
+      "urls": {"pdf": "https://cris.vub.be/ws/portalfiles/portal/133307973/Jonathan_Mannaert_PhD_thesis.pdf"},
+      "read_status": "front matter through Chapter 2 (~p. 44); Chapter 9 and Appendix B.3 'Problems on m-ovoids' (p. 142) UNREAD",
+      "relevant_content": "Theorem 9.1.2(2): lower bound on m for W(2r-1,q) is stated only for r > 2, confirming the rank-2 exclusion."
+    },
+    {
+      "id": "GAVRILYUK_METSCH_PAVESE_2021",
+      "authors": ["Alexander L. Gavrilyuk", "Klaus Metsch", "Francesco Pavese"],
+      "title": "A modular equality for m-ovoids of elliptic quadrics",
+      "arxiv": "2111.07350",
+      "year": 2021,
+      "peer_reviewed": "unknown",
+      "read_status": "abstract only",
+      "relevance": "Q-(2r+1,q) only; not W(3,q)."
+    },
+    {
+      "id": "SMALDORE_THESIS_2024",
+      "authors": ["Valentino Smaldore"],
+      "title": "On Geometry and Combinatorics of Finite Classical Polar Spaces",
+      "venue": "PhD thesis, Universita del Salento",
+      "arxiv": "2409.11131",
+      "year": 2024,
+      "read_status": "abstract and table of contents; body unread",
+      "relevance": "no chapter on m-ovoids of W(3,q) in the TOC; low expected relevance"
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "claim": "Question 9.1 is open in the source, and is accompanied by an explicit conjecture that 3-ovoids of W(3,q) do not exist for q > 5.",
+      "source": "BAMBERG_LAW_PENTTILA_2009",
+      "url": "https://cage.ugent.be/~bamberg/Research_files/Tight%20sets%20and%20m-ovoids%20of%20finite%20generalised%20quadrangles.pdf",
+      "peer_reviewed": true,
+      "read": "full",
+      "status": "confirmed",
+      "quote": "We conjecture that 3-ovoids of W(3,q) do not exist in larger characteristic."
+    },
+    {
+      "id": "F2",
+      "claim": "A 3-ovoid of W(3,5) exists: it is the dual of a hemisystem of lines of Q(4,5).",
+      "source": "BAMBERG_LAW_PENTTILA_2009",
+      "url": "https://cage.ugent.be/~bamberg/Research_files/Tight%20sets%20and%20m-ovoids%20of%20finite%20generalised%20quadrangles.pdf",
+      "peer_reviewed": true,
+      "read": "full",
+      "status": "confirmed",
+      "quote": "The dual of a hemisystem of lines of Q(4,5) is a 3-ovoid of W(3,5), which we constructed in Section 6."
+    },
+    {
+      "id": "F3",
+      "claim": "For q odd, W(3,q) has m-ovoids for every even m with 0 <= m <= q+1.",
+      "source": "BAMBERG_LAW_PENTTILA_2009",
+      "url": "https://cage.ugent.be/~bamberg/Research_files/Tight%20sets%20and%20m-ovoids%20of%20finite%20generalised%20quadrangles.pdf",
+      "peer_reviewed": true,
+      "read": "full",
+      "status": "confirmed",
+      "quote": "For q odd, there is a partition of W(3,q) into 2-ovoids and hence for all even m, there exist m-ovoids of W(3,q)."
+    },
+    {
+      "id": "F4",
+      "claim": "For q odd, W(3,q) has (q+1)/2-ovoids (Thm 6.1).",
+      "source": "BAMBERG_LAW_PENTTILA_2009",
+      "url": "https://cage.ugent.be/~bamberg/Research_files/Tight%20sets%20and%20m-ovoids%20of%20finite%20generalised%20quadrangles.pdf",
+      "peer_reviewed": true,
+      "read": "full",
+      "status": "confirmed",
+      "quote": "we construct an infinite family of (q+1)/2-covers of Q(4,q) [...] giving rise to hemisystems of points of W(3,q)"
+    },
+    {
+      "id": "F5",
+      "claim": "One regulus partition of Q(4,q) yields 2^((q^2+1)/2) hemisystems; at q = 5 this is 8192 3-ovoids of W(3,5) from one partition (a family count, not a total count).",
+      "source": "BAMBERG_LAW_PENTTILA_2009",
+      "url": "https://cage.ugent.be/~bamberg/Research_files/Tight%20sets%20and%20m-ovoids%20of%20finite%20generalised%20quadrangles.pdf",
+      "peer_reviewed": true,
+      "read": "full",
+      "status": "confirmed",
+      "quote": "Then q is odd and 2(q^2+1)/2 hemisystems of lines of Q(4,q) (and so the same number of hemisystems of points of W(3,q)) arise"
+    },
+    {
+      "id": "F6",
+      "claim": "W(3,q) has no ovoids for q odd, hence no 1-ovoids and no q-ovoids.",
+      "source": ["BAMBERG_LAW_PENTTILA_2009", "DE_BEULE_MANNAERT_SMALDORE_2024", "FENG_WANG_XIANG_2020"],
+      "url": "https://arxiv.org/html/2305.06285v2",
+      "peer_reviewed": true,
+      "read": "full",
+      "status": "confirmed",
+      "quote": "it is well known that W(3,q) has ovoids if and only if q is even (De Beule-Mannaert-Smaldore, Remark 1.3)"
+    },
+    {
+      "id": "F7",
+      "claim": "The complement of an m-ovoid in W(3,q) is a (q+1-m)-ovoid.",
+      "source": "BAMBERG_LAW_PENTTILA_2009",
+      "url": "https://cage.ugent.be/~bamberg/Research_files/Tight%20sets%20and%20m-ovoids%20of%20finite%20generalised%20quadrangles.pdf",
+      "peer_reviewed": true,
+      "read": "full",
+      "status": "confirmed",
+      "quote": "Lemma 3.1 (a) if A is a subset of B, then B\\A is an (n-m)-ovoid; (c) the set of points of S form an (s+1)-ovoid"
+    },
+    {
+      "id": "F8",
+      "claim": "For q even, W(3,q) has m-ovoids for all 1 <= m <= q; for q odd it has exponentially many (q+1)/2-ovoids.",
+      "source": "COSSIDENTE_CULBERT_EBERT_MARINO_2008",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1071579706000232",
+      "peer_reviewed": true,
+      "read": "abstract",
+      "status": "confirmed"
+    },
+    {
+      "id": "F9",
+      "claim": "No 3-ovoid of W(3,q) for q > 5 (in particular q = 7) is constructed, and no non-existence proof is given, in any source reachable in this search.",
+      "source": "negative search result",
+      "url": null,
+      "peer_reviewed": null,
+      "read": null,
+      "status": "not-found",
+      "searched": [
+        "arXiv API all:\"m-ovoid\" (18 results)",
+        "arXiv API all:\"3-ovoid\" (1 result: Ceria-Pavese W(5,2))",
+        "arXiv API abs:\"W(3,q)\" (11 results)",
+        "arXiv API abs:ovoid AND abs:symplectic (18 results)",
+        "Semantic Scholar complete citing list of BLP 2009 (~45 papers, through 2026)",
+        "Semantic Scholar complete citing list of Cossidente-Culbert-Ebert-Marino 2008 (~28 papers)",
+        "web searches on the literal question strings and on all author names listed in the task"
+      ]
+    },
+    {
+      "id": "F10",
+      "claim": "The 2020 FWX survey for W(3,q) with q odd lists only: no ovoids; a partition into 2-ovoids (all even m); and the (q+1)/2-ovoids. No odd m beyond (q+1)/2.",
+      "source": "FENG_WANG_XIANG_2020",
+      "url": "https://ar5iv.labs.arxiv.org/html/1909.07954",
+      "peer_reviewed": true,
+      "read": "full (Section 1)",
+      "status": "confirmed"
+    },
+    {
+      "id": "F11",
+      "claim": "The known lower bounds on m for m-ovoids exclude rank 2; W(3,q) is explicitly the exception.",
+      "source": "DE_BEULE_MANNAERT_SMALDORE_2024",
+      "url": "https://arxiv.org/html/2305.06285v2",
+      "peer_reviewed": true,
+      "read": "full (intro)",
+      "status": "confirmed",
+      "quote": "Theorem 1.1. Let q > 2 and r >= 3."
+    },
+    {
+      "id": "F12",
+      "claim": "The thesis version states the W(2r-1,q) bound only for r > 2.",
+      "source": "MANNAERT_THESIS_2025",
+      "url": "https://cris.vub.be/ws/portalfiles/portal/133307973/Jonathan_Mannaert_PhD_thesis.pdf",
+      "peer_reviewed": "thesis",
+      "read": "partial",
+      "status": "confirmed",
+      "quote": "2. If P'_{r,e} = W(2r-1,q) and r > 2, then m >= ..."
+    },
+    {
+      "id": "F13",
+      "claim": "The Ramsey/rank non-existence bound of Bamberg-Bishnoi-Ihringer-Ravi is vacuous for W(3,q).",
+      "source": "BAMBERG_BISHNOI_IHRINGER_RAVI_2026",
+      "url": "https://arxiv.org/html/2406.03043v3",
+      "peer_reviewed": false,
+      "read": "full (intro)",
+      "status": "inferred",
+      "detail": "Cor 1.2: non-existence if m*log_p(2r+2+p) < (r-1)/(p-1). At r = 2: m*log_p(6+p) < 1/(p-1), impossible for all m >= 1, p prime."
+    },
+    {
+      "id": "F14",
+      "claim": "BLP Table 1 tabulates m-ovoids of Q(4,q), NOT of W(3,q); its q = 7 row is known {1,3,4,5,7}, unknown {2,6} and does not describe W(3,7).",
+      "source": "BAMBERG_LAW_PENTTILA_2009",
+      "url": "https://cage.ugent.be/~bamberg/Research_files/Tight%20sets%20and%20m-ovoids%20of%20finite%20generalised%20quadrangles.pdf",
+      "peer_reviewed": true,
+      "read": "full",
+      "status": "confirmed",
+      "quote": "Table 1. m-ovoids of Q(4,q)"
+    },
+    {
+      "id": "F15",
+      "claim": "BLP construct 3-ovoids of Q(4,7) (150 points) and of Q(4,9) (246 points).",
+      "source": "BAMBERG_LAW_PENTTILA_2009",
+      "url": "https://cage.ugent.be/~bamberg/Research_files/Tight%20sets%20and%20m-ovoids%20of%20finite%20generalised%20quadrangles.pdf",
+      "peer_reviewed": true,
+      "read": "full",
+      "status": "confirmed",
+      "quote": "The union of a particular choice of orbits on points of this subgroup of lengths 6, 24, 24, 48, 48 is a 3-ovoid of Q(4,7)."
+    },
+    {
+      "id": "F16",
+      "claim": "F15 does not yield 3-ovoids of W(3,7)/W(3,9): for q odd the dual of an m-ovoid of W(3,q) is an m-cover of lines of Q(4,q), not a point set.",
+      "source": "deduction from BAMBERG_LAW_PENTTILA_2009 sections 1 and 9",
+      "url": "https://cage.ugent.be/~bamberg/Research_files/Tight%20sets%20and%20m-ovoids%20of%20finite%20generalised%20quadrangles.pdf",
+      "peer_reviewed": null,
+      "read": "full",
+      "status": "inferred"
+    },
+    {
+      "id": "F17",
+      "claim": "On W(3,7), A7 has orbits of lengths 120 and 280; A6 has orbits {40, 120^3} and the 40-orbit is 5-tight (not a 5-ovoid, which would have 250 points).",
+      "source": "BAMBERG_LAW_PENTTILA_2009",
+      "url": "https://cage.ugent.be/~bamberg/Research_files/Tight%20sets%20and%20m-ovoids%20of%20finite%20generalised%20quadrangles.pdf",
+      "peer_reviewed": true,
+      "read": "full",
+      "status": "confirmed"
+    },
+    {
+      "id": "F18",
+      "claim": "A Magma search over the Hall spread of PG(3,7) found 4-ovoids of W(3,7) with stabilisers of orders 1,2,3,4,6.",
+      "source": "COSSIDENTE_CULBERT_EBERT_MARINO_2008",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1071579706000232",
+      "peer_reviewed": true,
+      "read": "snippet",
+      "status": "inferred",
+      "caveat": "search-result snippet, full text unread"
+    },
+    {
+      "id": "F19",
+      "claim": "2-ovoids of W(3,5) exist and one partition of W(3,5) into three 2-ovoids (52 points each) is constructed.",
+      "source": "BAMBERG_LAW_PENTTILA_2009",
+      "url": "https://cage.ugent.be/~bamberg/Research_files/Tight%20sets%20and%20m-ovoids%20of%20finite%20generalised%20quadrangles.pdf",
+      "peer_reviewed": true,
+      "read": "full",
+      "status": "confirmed"
+    },
+    {
+      "id": "F20",
+      "claim": "No classification or count of the 2-ovoids of W(3,5) was found.",
+      "source": "negative search result",
+      "url": null,
+      "peer_reviewed": null,
+      "read": null,
+      "status": "not-found"
+    },
+    {
+      "id": "F21",
+      "claim": "m-ovoids of W(5,2) are classified: only m = 3, exactly three pairwise non-isomorphic examples.",
+      "source": "CERIA_PAVESE_2022",
+      "url": "https://ar5iv.labs.arxiv.org/html/2207.01128",
+      "peer_reviewed": true,
+      "read": "full (intro)",
+      "status": "confirmed"
+    },
+    {
+      "id": "F22",
+      "claim": "The m-spectrum of W(3,3) is {0,2,4} and of W(3,5) is {0,2,3,4,6}; both are complete, so q = 7 is the smallest open case.",
+      "source": "deduction from F3, F4, F6, F7",
+      "url": null,
+      "peer_reviewed": null,
+      "read": null,
+      "status": "inferred"
+    }
+  ],
+  "computational_filters_for_a_candidate": {
+    "size": "|O| = m(q^2+1); for m=3, q=7: 150",
+    "line_condition": "every line of W(3,q) meets O in exactly 3 points",
+    "plane_condition": "O is a two-character set of type (2q+3, 3q+3) in PG(3,q); at q=7 every plane meets O in 17 or 24 points",
+    "tight_set_intersections": "|O cap T| = 3i for every i-tight set T (mi-lemma); e.g. 6 points on each 2-tight set {P,Q}^perp union {P,Q}^perp-perp",
+    "complement": "the complement is a 5-ovoid of 250 points at q=7 and a 3-ovoid is self-complementary at q=5",
+    "duality": "for q odd, equivalently a 3-cover of lines of Q(4,q)"
+  },
+  "unread_items": [
+    "Springer version of Bamberg-Law-Penttila (Combinatorica 29, 1-17): redirect to idp.springer.com",
+    "Cossidente-Culbert-Ebert-Marino (FFA 2008) full text: paywall / login",
+    "Feng-Li-Tao arXiv:2208.13023, Theorems 3.16-3.20 and Section 7: fetch truncated",
+    "Mannaert thesis Chapter 9 and Appendix B.3 'Problems on m-ovoids' (p. 142): PDF conversion truncated at ~p. 44",
+    "Smaldore thesis body: truncated",
+    "Bamberg-Kelly-Law-Penttila, Tight sets and m-ovoids of finite polar spaces, JCTA 115 (2008): not fetched (different, higher-rank paper)"
+  ],
+  "novelty_statements": {
+    "three_ovoid_w37": "First 3-ovoid of W(3,q) for any q > 5; positive answer to Question 9.1 at q = 7; refutes the BLP conjecture at q = 7; complement gives a 5-ovoid; yields a two-character set of type (17,24) in PG(3,7).",
+    "non_existence_w37": "Would be the first proven case of the BLP conjecture, and cannot come from existing general bounds (all require rank >= 3).",
+    "two_ovoids_w35": "Existence is known; a count, orbit decomposition and isomorphism test against the BLP/Ebert family appear to be new. Must be phrased as 'we are not aware of a published classification'."
+  }
+}

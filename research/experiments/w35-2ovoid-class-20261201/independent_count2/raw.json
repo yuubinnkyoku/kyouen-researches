@@ -1,0 +1,51 @@
+{
+ "board": {
+  "points": 156,
+  "lines": 156,
+  "points_per_line": 6,
+  "lines_per_point": 6,
+  "collinear_pairs": 2340,
+  "noncollinear_pairs": 9750,
+  "point_graph": "srg(156,30,4,6)",
+  "all_lines_six_distinct_points": true,
+  "all_lines_totally_isotropic": true,
+  "all_points_on_six_lines": true,
+  "collinear_degree_30": true,
+  "lambda_4": true,
+  "mu_6": true,
+  "unique_line_per_isotropic_pair": true,
+  "index_convention": "sorted canonical reps, first nonzero coordinate = 1",
+  "transvection_point_orbit": 156,
+  "transvection_collinear_ordered_pair_orbit": 4680,
+  "transvection_noncollinear_ordered_pair_orbit": 19500,
+  "p": {"index": 31, "coords": [1,0,0,0]},
+  "q_collinear": {"index": 1, "coords": [0,0,1,0]},
+  "q_noncollinear": {"index": 6, "coords": [0,1,0,0]}
+ },
+ "case_collinear": {
+  "p": 31,
+  "q": 1,
+  "count": 0,
+  "nodes": 30000001,
+  "leaves": 0,
+  "cpu_seconds": 8.096000,
+  "histograms": [
+  ]
+ },
+ "case_noncollinear": {
+  "p": 31,
+  "q": 6,
+  "count": 0,
+  "nodes": 30000001,
+  "leaves": 0,
+  "cpu_seconds": 9.059000,
+  "histograms": [
+  ]
+ }
+,
+ "method": "exact-cover DPLL on line constraints: unit propagation (line chosen count 2 -> exclude all undecided; chosen+undecided 2 -> include all undecided), branch on line minimizing C(avail, 2-chosen), enumerate completions; histogram of common neighbours in the induced collinearity graph computed at every leaf",
+ "seconds": 17.155000,
+ "limit_hit": false,
+ "solution_lists_stored": false,
+ "solution_lists_note": "130000 / 234000 expected solutions are too many to inline; one full 52-point sample per invariant class is stored instead. Every solution is counted and classified by its invariant histogram."
+}

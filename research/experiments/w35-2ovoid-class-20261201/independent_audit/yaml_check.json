@@ -1,0 +1,253 @@
+{
+ "vocabulary_keys": [
+  "artifact_roles",
+  "classifications",
+  "kinds",
+  "outcomes",
+  "relations",
+  "solution_levels",
+  "status_by_kind",
+  "statuses",
+  "topics",
+  "verification_methods"
+ ],
+ "items": {
+  "research/knowledge/items/K1472-constant-intersection-spectrum.md": {
+   "path": "research/knowledge/items/K1472-constant-intersection-spectrum.md",
+   "errors": [],
+   "warnings": [],
+   "id": "K1472",
+   "kind": "proposition",
+   "status": "computed",
+   "topics_ok": true,
+   "aliases_count": 3,
+   "relations": [
+    {
+     "type": "depends_on",
+     "target": "K1470",
+     "target_file": "K1470-gq-kyouen-ceiling-ladder.md",
+     "has_note": true
+    },
+    {
+     "type": "related",
+     "target": "K1471",
+     "target_file": "K1471-w33-hemisystem-census.md",
+     "has_note": true
+    },
+    {
+     "type": "related",
+     "target": "K1365",
+     "target_file": "K1365-blocking-duality.md",
+     "has_note": true
+    },
+    {
+     "type": "related",
+     "target": "K1466",
+     "target_file": "K1466-uniform-board-blocking-number-table.md",
+     "has_note": true
+    }
+   ],
+   "artifacts": [
+    {
+     "path": "research/experiments/cis-constant-intersection-20261201/independent_lit/LIT.md",
+     "role": "source",
+     "exists": true,
+     "is_dir": false
+    },
+    {
+     "path": "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+     "role": "certificate",
+     "exists": true,
+     "is_dir": false
+    },
+    {
+     "path": "research/experiments/cis-constant-intersection-20261201/independent_misc/result.json",
+     "role": "certificate",
+     "exists": true,
+     "is_dir": false
+    },
+    {
+     "path": "research/experiments/cis-constant-intersection-20261201/scripts/cis_small_boards.py",
+     "role": "solver",
+     "exists": true,
+     "is_dir": false
+    },
+    {
+     "path": "research/experiments/cis-constant-intersection-20261201/output/cis_small_boards.json",
+     "role": "data",
+     "exists": true,
+     "is_dir": false
+    },
+    {
+     "path": "research/experiments/cis-constant-intersection-20261201/scripts/cis_ranks.py",
+     "role": "solver",
+     "exists": true,
+     "is_dir": false
+    },
+    {
+     "path": "research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json",
+     "role": "data",
+     "exists": true,
+     "is_dir": false
+    },
+    {
+     "path": "research/experiments/w35-2ovoid-20261201/independent_w34/result.json",
+     "role": "certificate",
+     "exists": true,
+     "is_dir": false
+    },
+    {
+     "path": "research/experiments/w35-2ovoid-20261201/independent_w37/result.json",
+     "role": "certificate",
+     "exists": true,
+     "is_dir": false
+    },
+    {
+     "path": "research/experiments/cis-constant-intersection-20261201/independent_theory/THEORY.md",
+     "role": "verifier",
+     "exists": true,
+     "is_dir": false
+    },
+    {
+     "path": "research/experiments/cis-constant-intersection-20261201/independent_w24/result.json",
+     "role": "certificate",
+     "exists": true,
+     "is_dir": false
+    },
+    {
+     "path": "research/experiments/cis-constant-intersection-20261201/independent_w2223/result.json",
+     "role": "certificate",
+     "exists": true,
+     "is_dir": false
+    },
+    {
+     "path": "research/experiments/cis-constant-intersection-20261201/independent_small_designs/result.json",
+     "role": "certificate",
+     "exists": true,
+     "is_dir": false
+    }
+   ],
+   "backticked_paths": [],
+   "headings": [
+    "# 定値交差スペクトル（CIS）",
+    "## 定義",
+    "## 天井達成との同値",
+    "## 主定理（2-設計の障害）",
+    "## モーメントによる別証明",
+    "## 19 盤の実測",
+    "## GQ の場合: 余階数 = 固有値の重複度",
+    "## 限界"
+   ],
+   "front_matter_key_order": [
+    "id",
+    "title",
+    "kind",
+    "status",
+    "topics",
+    "aliases",
+    "relations",
+    "artifacts",
+    "scope",
+    "evidence"
+   ]
+  },
+  "research/knowledge/items/K1473-w35-two-ovoid.md": {
+   "path": "research/knowledge/items/K1473-w35-two-ovoid.md",
+   "errors": [],
+   "warnings": [],
+   "id": "K1473",
+   "kind": "computation",
+   "status": "computed",
+   "topics_ok": true,
+   "aliases_count": 3,
+   "relations": [
+    {
+     "type": "depends_on",
+     "target": "K1472",
+     "target_file": "K1472-constant-intersection-spectrum.md",
+     "has_note": true
+    },
+    {
+     "type": "related",
+     "target": "K1471",
+     "target_file": "K1471-w33-hemisystem-census.md",
+     "has_note": true
+    },
+    {
+     "type": "related",
+     "target": "K1470",
+     "target_file": "K1470-gq-kyouen-ceiling-ladder.md",
+     "has_note": true
+    }
+   ],
+   "artifacts": [
+    {
+     "path": "research/experiments/w35-2ovoid-20261201/independent_lit/LIT.md",
+     "role": "source",
+     "exists": true,
+     "is_dir": false
+    },
+    {
+     "path": "research/experiments/cis-constant-intersection-20261201/output/w35_ovoid.json",
+     "role": "certificate",
+     "exists": true,
+     "is_dir": false
+    },
+    {
+     "path": "research/experiments/w35-2ovoid-20261201/output/w35_2ovoid_characterisation.json",
+     "role": "data",
+     "exists": true,
+     "is_dir": false
+    },
+    {
+     "path": "research/experiments/cis-constant-intersection-20261201/scripts/cis_ranks.py",
+     "role": "solver",
+     "exists": true,
+     "is_dir": false
+    },
+    {
+     "path": "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+     "role": "certificate",
+     "exists": true,
+     "is_dir": false
+    },
+    {
+     "path": "research/experiments/w33-hemisystem-20261201/independent_q5/result.json",
+     "role": "certificate",
+     "exists": true,
+     "is_dir": false
+    }
+   ],
+   "backticked_paths": [
+    {
+     "token": "output/w35_ovoid.json",
+     "resolves": true
+    }
+   ],
+   "headings": [
+    "# W(3,5) の 2-ovoid",
+    "## 結果",
+    "## 構造（2-intersection set として）",
+    "## 位置づけ（重要: 新発見ではない）",
+    "## 分類の進展: 2-ovoid は少なくとも 2 軌道ある",
+    "## 周辺で分かったこと（前提の訂正を含む）",
+    "## 分類: 少なくとも 2 個の軌道と、3 分割の実物",
+    "## 完全数え上げ（本項の中心的新データ）",
+    "## `W(3,7)` の 2-ovoid（証明書）",
+    "## 限界"
+   ],
+   "front_matter_key_order": [
+    "id",
+    "title",
+    "kind",
+    "status",
+    "topics",
+    "aliases",
+    "relations",
+    "artifacts",
+    "scope",
+    "evidence"
+   ]
+  }
+ }
+}

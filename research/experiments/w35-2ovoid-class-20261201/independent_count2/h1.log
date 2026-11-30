@@ -1,0 +1,15 @@
+board: 156 points, 156 lines
+p=31 qcol=1 qnon=6
+cert: iso=1 deg30=1 lam=1 mu=1 pairs=2340/9750 uniq=1
+transvection orbits: point=156 collinear-order-pair=4680 noncoll-order-pair=19500
+[collinear] start p=31 q=1
+  ... nodes=8388608 leaves=0 sat=48 chosen=23 trail=23
+  ... nodes=16777216 leaves=0 sat=43 chosen=23 trail=23
+  ... nodes=25165824 leaves=0 sat=50 chosen=24 trail=24
+[collinear] p=31 q=1 count=0 nodes=30000001 leaves=0 cpu=8.096s hists=0
+[noncollinear] start p=31 q=6
+  ... nodes=8388608 leaves=0 sat=48 chosen=25 trail=25
+  ... nodes=16777216 leaves=0 sat=68 chosen=31 trail=31
+  ... nodes=25165824 leaves=0 sat=58 chosen=28 trail=28
+[noncollinear] p=31 q=6 count=0 nodes=30000001 leaves=0 cpu=9.059s hists=0
+total dp cpu time 17.155s; wrote raw.json

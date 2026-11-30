@@ -1,0 +1,115 @@
+{
+ "board": {
+  "name": "W(3,5) = GQ(5,5)",
+  "points": 156,
+  "lines": 156,
+  "points_per_line": 6,
+  "lines_per_point": 6,
+  "collinear_pairs": 2340,
+  "form": "B(x,y) = x0*y1 - x1*y0 + x2*y3 - x3*y2 (mod 5)",
+  "point_ordering": "lexicographic on canonical 1-space representatives (first nonzero coordinate = 1)",
+  "point_0_coords": [0, 0, 0, 1],
+  "verified": {
+   "points": 156,
+   "lines": 156,
+   "all_lines_size_6": true,
+   "all_point_degrees_6": true,
+   "all_degrees_30": true,
+   "stored_ovoid_is_2ovoid": true
+  }
+ },
+ "fixed_point": 0,
+ "stored_set_contains_p": true,
+ "stored_histogram": {
+  "0": 684,
+  "1": 504,
+  "2": 138
+ },
+ "stored_set_start_index": 7000,
+ "stored_set_found_in_enumeration": true,
+ "total_count": 1650000,
+ "total_2ovoids_implied": 4950000,
+ "invariant_definition": "Multiset of |N_S(a) cap N_S(b)| over ALL C(52,2)=1326 unordered pairs of S, where N_S(a) is the set of points of S collinear with a in the induced collinearity graph. The 156 collinear pairs of S always contribute 0 (they are the two points of a board line, and the other four points of that line are outside S), so the 0-bucket is 156 + (non-collinear pairs with no common neighbour). Each histogram sums to 1326. Values observed: only 0,1,2 (max_common_neighbour_count = 2).",
+ "invariant_histogram": {
+  "0:660,1:552,2:114": 130000,
+  "0:684,1:504,2:138": 650000,
+  "0:720,1:432,2:174": 390000,
+  "0:732,1:408,2:186": 390000,
+  "0:780,1:312,2:234": 90000
+ },
+ "class_details": [
+  {
+   "histogram": {"0": 660, "1": 552, "2": 114},
+   "count_through_p": 130000,
+   "implied_total": 390000,
+   "pairs_with_two_common_neighbours": 114,
+   "four_cycles_standard_subgraph_count": 57,
+   "note": "additional invariant class, not one of the two previously known classes"
+  },
+  {
+   "histogram": {"0": 684, "1": 504, "2": 138},
+   "count_through_p": 650000,
+   "implied_total": 1950000,
+   "pairs_with_two_common_neighbours": 138,
+   "four_cycles_standard_subgraph_count": 69,
+   "note": "class of the stored 2-ovoid; its Sp(4,5)-orbit alone has size 1170000 (390000 through p), so this invariant class contains further 2-ovoids beyond that orbit"
+  },
+  {
+   "histogram": {"0": 720, "1": 432, "2": 174},
+   "count_through_p": 390000,
+   "implied_total": 1170000,
+   "pairs_with_two_common_neighbours": 174,
+   "four_cycles_standard_subgraph_count": 87,
+   "note": "class of the previously known non-equivalent 2-ovoid (orbit size 780000, i.e. 260000 through p); the class contains further 2-ovoids"
+  },
+  {
+   "histogram": {"0": 732, "1": 408, "2": 186},
+   "count_through_p": 390000,
+   "implied_total": 1170000,
+   "pairs_with_two_common_neighbours": 186,
+   "four_cycles_standard_subgraph_count": 93,
+   "note": "additional invariant class"
+  },
+  {
+   "histogram": {"0": 780, "1": 312, "2": 234},
+   "count_through_p": 90000,
+   "implied_total": 270000,
+   "pairs_with_two_common_neighbours": 234,
+   "four_cycles_standard_subgraph_count": 117,
+   "note": "class already recorded in research/knowledge/items/K1473-w35-two-ovoid.md (S3 of the (A,A,B)/(B,B,B) partition study)"
+  }
+ ],
+ "four_cycles_convention_note": "A board-level 4-cycle has two opposite (non-adjacent) vertex pairs, each with the other pair as its two common neighbours. The standard number of 4-cycle subgraphs is (1/2)*sum_pairs C(c,2) = n2/2. The repository's K1473 notes call n2 itself the '4-cycle count' (2-common-neighbour pairs), which is twice the standard subgraph count; both values are listed per class.",
+ "seconds": 98.062,
+ "nodes": 10880977,
+ "python_crosscheck": true,
+ "python_crosscheck_details": {
+  "n_starts": 200,
+  "c_solutions": 17930,
+  "python_solutions": 17930,
+  "solution_sets_equal": true,
+  "invalid_c_solutions": 0,
+  "c_slice_histogram_classes": {
+   "0:660,1:552,2:114": 1570,
+   "0:684,1:504,2:138": 7450,
+   "0:720,1:432,2:174": 4110,
+   "0:732,1:408,2:186": 3990,
+   "0:780,1:312,2:234": 810
+  },
+  "python_seconds": 49.061
+ },
+ "second_fixed_point_confirmation": {
+  "fixed_point": 1,
+  "total_count": 1650000,
+  "invariant_histogram": {
+   "0:660,1:552,2:114": 130000,
+   "0:684,1:504,2:138": 650000,
+   "0:720,1:432,2:174": 390000,
+   "0:732,1:408,2:186": 390000,
+   "0:780,1:312,2:234": 90000
+  },
+  "seconds": 90.812,
+  "note": "identical total and split, as point-transitivity requires (Sp(4,5) is transitive on points)"
+ },
+ "two_orbit_prediction": "The two-orbit hypothesis predicts k = N*52/156 = N/3 = 650000 solutions through a fixed point, split 390000 (stored class {0:684,1:504,2:138}) / 260000 (previously known class {0:720,1:432,2:174}). The exact enumeration gives k = 1650000 (hence N = 4950000) split over five invariant classes (130000 / 650000 / 390000 / 390000 / 90000). The two-orbit prediction is therefore FALSE: there are further 2-ovoids in further Sp(4,5)-orbits (the cheap invariant already separates at least five classes; the two known orbits contribute only 390000 + 260000 through p)."
+}

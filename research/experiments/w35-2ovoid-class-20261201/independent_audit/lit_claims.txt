@@ -1,0 +1,872 @@
+##############################################################################################################
+FILE research/experiments/w35-2ovoid-20261201/independent_lit/lit.json
+TOP-LEVEL KEYS: ['meta', 'definition_check', 'sources', 'claims', 'spectrum_W3q', 'answers', 'not_found', 'unread', 'search_log', 'artifacts']
+====================================================================================================
+KEY claims (n=22)
+[0]
+  id: C1
+  claim: For odd q, Cossidente-Culbert-Ebert-Marino construct exponentially many (q+1)/2-ovoids of W(3,q), hence exponentially many hemisystems of Q(4,q).
+  source: CCEM2008
+  quote: We show that the generalized quadrangle W_3(q) for odd q has exponentially many 1/2(q+1)-ovoids, thus implying that the generalized quadrangle Q(4,q) has exponentially many hemisystems for odd q.
+  status: confirmed
+  note: publisher abstract; corroborated by zbMATH review Zbl 1139.51016
+[1]
+  id: C2
+  claim: CCEM2008 construct NO m other than (q+1)/2 for odd q.
+  source: CCEM2008
+  quote: They construct several infinite families of 1/2(q+1)-ovoids of W_3(q) based on the existence of certain line-spreads of PG(3,q), q odd. Some computational results for small q are also provided. In addition, the authors show that for q even, m-ovoid of W_3(q) ... exists for all integers m, 1 <= m <= q.
+  status: confirmed
+  note: zbMATH review (Pavel Burda); the 'all 1<=m<=q' clause is explicitly restricted to q even
+[2]
+  id: C3
+  claim: For q even, CCEM2008 give m-ovoids of W(3,q) for all 1 <= m <= q.
+  source: CCEM2008
+  quote: For q even, we show that W_3(q) has m-ovoids for all integers m, 1 <= m <= q.
+  status: confirmed
+[3]
+  id: C4
+  claim: Whether CCEM2008 contains a table of admissible m for q=3,5,7 could not be verified.
+  source: CCEM2008
+  quote: some computer results are given
+  status: unread
+  note: full text inaccessible (403 from ScienceDirect, CORE, IRIS-Campania); no secondary source quotes such a table
+[4]
+  id: C5
+  claim: For every odd q, O union O^{rho sigma} (elliptic quadric plus its image under the product of the elliptic polarity and a suitable null polarity) is a 2-ovoid of W(3,q).
+  source: BLT2009
+  quote: Theorem 5.1. Let q be odd, let O be an ovoid of PG(3,q), let rho be the associated polarity of O, and let sigma be a null polarity of PG(3,q) such that at each point P of O, there is precisely one tangent line at P which is self-polar with respect to sigma. Then O^{rho sigma} is an ovoid of PG(3,q) disjoint from O, and O union O^{rho sigma} is a 2-ovoid of W(3,q).
+  status: confirmed
+  note: Section 5 is titled 'm-ovoids in W(3,q), m even and q odd'; the proof checks every line of W(3,q)
+[5]
+  id: C6
+  claim: For odd q the point set of W(3,q) is partitioned into 2-ovoids, hence W(3,q) has m-ovoids for every even m.
+  source: BLT2009
+  quote: Corollary 5.2. For q odd, there is a partition of W(3,q) into 2-ovoids and hence for all even m, there exist m-ovoids of W(3,q) (for some q).
+  status: confirmed
+  note: trailing '(for some q)' is verbatim in the manuscript and appears to be a slip; sec.9 states the intended 'all possible even integers m'
+[6]
+  id: C7
+  claim: W(3,5) therefore has a 2-ovoid: 52 points, exactly 2 on each of the 156 lines; in fact three disjoint such 2-ovoids partition the 156 points.
+  source: BLT2009
+  quote: We now give a construction of an infinite family of 2-ovoids of W(3,q), for q odd.
+  status: inferred
+  note: specialising C5/C6 to q=5: |O|=q^2+1=26, so |2-ovoid|=52; number of parts (q+1)/2=3; arithmetic verified locally
+[7]
+  id: C8
+  claim: Second peer-reviewed journal restating the 2-ovoid result, plus the computer fact that W(3,3) has a unique m-ovoid, namely its 2-ovoid.
+  source: BKLP2007
+  quote: It was shown in [2] that for q odd, there exists a partition of the set of points of W(3, q) into 2-ovoids. Therefore, there exist m-ovoids of W(3, q) for every possible even value of m. Moreover, it has been shown recently by computer that the only m-ovoid of W(3, 3) is the 2-ovoid constructed in [2].
+  status: confirmed
+  note: [2] = BLT2009, then in press
+[8]
+  id: C9
+  claim: Modern survey statement: for odd p, W(3,p^e) has no ovoids but is partitioned into 2-ovoids, so m-ovoids exist for every even m, plus (p^e+1)/2-ovoids; and the m>=2 problem is wide open.
+  source: FWX2020
+  quote: We start with W(3, p^e): When p is odd, there are no ovoids in W(3, p^e), cf. [17]; but there is a partition of W(3, p^e) into 2-ovoids, so there exists an m-ovoid in W(3, p^e) for each even positive integer m, cf. [4]; moreover Cossidente et al. gave a construction of ((p^e+1)/2)-ovoids in W(3, p^e) when p is odd in [7].
+  status: confirmed
+[9]
+  id: C10
+  claim: The existence problem for m-ovoids with m>=2 in symplectic spaces is explicitly open.
+  source: FWX2020
+  quote: In sharp contrast, the existence problem for m-ovoids with m >= 2 is wide open.
+  status: confirmed
+[10]
+  id: C11
+  claim: There are no 1-ovoids (ovoids) of W(3,q) for q odd (Thas).
+  source: Thas1972-1981
+  quote: It is well-known that there are no 1-ovoids of W(3,q) for q odd (see [14] or [19]).
+  status: confirmed
+  note: quoted in BLT2009 sec.3; restated in FWX2020 and DMS2024; original papers unread
+[11]
+  id: C12
+  claim: W(3,q) with q odd has no m-ovoid for m=q (complement of a hypothetical 1-ovoid).
+  source: BLT2009
+  quote: Lemma 3.1. ... (a) if A subset B, then B \ A is an (n - m)-ovoid; ... (c) the set of points of S form an (s+1)-ovoid, and the empty set is a 0-ovoid.
+  status: inferred
+  note: complement of an m-ovoid in W(3,q) is a (q+1-m)-ovoid; combined with C11
+[12]
+  id: C13
+  claim: Bamberg-Law-Penttila explicitly leave odd m open: 'for odd m, the situation is unclear', and ask Question 9.1 and Question 9.3(a).
+  source: BLT2009
+  quote: In this paper, we have constructed m-ovoids for W(3,q), q odd for all possible even integers m, but for odd m, the situation is unclear. ... Question 9.1. Is there a 3-ovoid of W(3,q) for q an odd prime power greater than 5? ... Question 9.3. (a) For what values of m do m-ovoids of W(3,q) exist? (b) For what values of m do m-ovoids of Q(4,q) exist?
+  status: confirmed
+[13]
+  id: C14
+  claim: Question 9.3(a) is answered only for even m (by the same paper); Q9.1 and the odd-m part of Q9.3(a) remain open in the accessible literature.
+  source: BLT2009 + search log
+  quote: n/a (negative result of the search)
+  status: not-found
+  note: scanned Semantic Scholar citation list of BLT2009 (60 records) and zbMATH title searches ti:m-ovoids, ti:2-ovoids; no paper resolving odd m or 3-ovoids for q>5 was found
+[14]
+  id: C15
+  claim: The Cossidente-Penttila Hermitian-surface route yields, for W(3,q) with q odd, only m=(q+1)/2 (via Q^-(5,q) duality and intersection with a Q(4,q) section).
+  source: BLT2009
+  quote: Recently, A. Cossidente and the third author [7] constructed an m-ovoid of H(3,25) for m in {5,6,20,21} and a (q+1)/2-ovoid of Q^-(5,q) for all odd q. By intersection, the latter gives a (q+1)/2-ovoid of Q(4,q), q odd.
+  status: confirmed
+  note: the values {5,6,20,21} belong to H(3,25), of order (25,5), NOT to W(3,5)
+[15]
+  id: C16
+  claim: Segre's nonexistence theorem 'q odd implies m=(q+1)/2' is a theorem about m-regular systems of H(3,q^2) / m-ovoids of Q^-(5,q), not about W(3,q).
+  source: DMS2024
+  quote: By the well known fact that the generalized quadrangles H(3,q^2) and Q^-(5,q) are dually isomorphic, a m-regular system of H(3,q^2) is an m-ovoid of Q^-(5,q). Segre showed that when q is odd, such an m-regular system can only exist if m=(q+1)/2, and called it a hemisystem.
+  status: confirmed
+[16]
+  id: C17
+  claim: Modern nonexistence bounds for m-ovoids of W(2r-1,q) require r>2 and explicitly exempt W(3,q).
+  source: DMS2024
+  quote: The lower bound on m in Table 1 is always greater than 1, except in the case W(2r-1,q), r=2. Indeed, [3, Theorem 13] reproduced the non-existence of 1-ovoids in the polar spaces P'_{r,e} (except for W(3,q)) ... However, it is well known that W(3,q) has ovoids if and only if q is even.
+  status: confirmed
+[17]
+  id: C18
+  claim: No 2-ovoids exist in W(2r-1,q) for q odd and r>2 - but NOT for r=2, i.e. not for W(3,q).
+  source: BKLP2007
+  quote: Theorem 14. The following polar spaces do not admit 2-ovoids: (i) W(2r-1,q) for r > 2 and q odd; (ii) Q^-(2r+1,q) for r > 2; (iii) H(2r,q^2) for r > 2; (iv) Q(2r,q) for r > 4.
+  status: confirmed
+  note: TRAP: citing this against a 2-ovoid of W(3,5) is a misreading; the same paper states 2-ovoids of W(3,q) exist for odd q
+[18]
+  id: C19
+  claim: The only small-q table in this literature is BLT2009 Table 1, and it is a table for Q(4,q), not for W(3,q).
+  source: BLT2009
+  quote: we summarise in the following table, for small q, the values of m for which m-ovoids of Q(4,q) are known to exist. [q=3: known 1,2,3; q=5: known 1,2,3,4,5; q=7: known 1,3,4,5,7, unknown 2,6; q=9: known 1,3,4,5,6,7,9, unknown 2,8; q=11: known 1,5,6,7,11, unknown 2,3,4,8,9,10] Table 1. m-ovoids of Q(4,q).
+  status: confirmed
+  note: Q(4,q) point m-ovoids = m-covers of lines of W(3,q); note m=2 is listed UNKNOWN for Q(4,7) while W(3,7) does have 2-ovoids
+[19]
+  id: C20
+  claim: No table of admissible m for W(3,q) with q=3,5,7 exists in the reachable literature.
+  source: search log
+  quote: n/a
+  status: not-found
+[20]
+  id: C21
+  claim: (q-1)/2-ovoids exist in Q(4,q) for every odd prime power q - a result about the dual quadrangle, not about W(3,q) m-ovoids.
+  source: FT2020
+  quote: In this paper, we construct an infinite family of (q-1)/2-ovoids of the generalized quadrangle Q(4,q), for q = 1 (mod 4) and q > 5. Together with the examples given by Bamberg et al. and constructions provided by Feng et al., this establishes the existence of (q-1)/2-ovoids in Q(4,q) for each odd prime power q.
+  status: confirmed
+  note: not a new m for W(3,q); dualising gives (q-1)/2-covers of W(3,q)
+[21]
+  id: C22
+  claim: No source states that W(3,q) for q odd has m-ovoids only for m=(q+1)/2; such a statement is false (m=2,4 occur).
+  source: search log + BLT2009
+  quote: n/a
+  status: not-found
+  note: the analogous theorem exists only for H(3,q^2)/Q^-(5,q) (Segre)
+====================================================================================================
+KEY answers (n=4)
+a_what_CCEM2008_prove_for_q_odd: Exponentially many (q+1)/2-ovoids of W(3,q) (equivalently exponentially many hemisystems of Q(4,q)), built from line spreads / polarity-paired spreads of PG(3,q). No m other than (q+1)/2 is constructed for odd q; their 'all 1<=m<=q' result is explicitly for q even only.
+b_any_source_giving_2_ovoid_or_other_m_for_odd_q: Yes, but not as a 'new' result: Bamberg-Law-Penttila (Combinatorica 29 (2009) 1-17), Theorem 5.1 and Corollary 5.2, construct 2-ovoids of W(3,q) for ALL odd q and partition the point set into them; hence m=2,4,...,q+1 all occur. Restated in Bamberg-Kelly-Law-Penttila (JCTA 114 (2007) 1293-1314) sec.7.1 and Feng-Wang-Xiang (JCTA 175 (2020) 105279) sec.1. The only other odd-q m value is (q+1)/2 (CCEM 2008 / BLT sec.6). No source gives any further odd m.
+c_nonexistence_theorem: No nonexistence theorem for W(3,q), q odd, beyond m=1 (Thas: no ovoids) and its complement m=q. The 'm=(q+1)/2 only' theorem (Segre) concerns H(3,q^2) / Q^-(5,q), a different polar space. All modern bounds (BKLP 2007 Thm 14(i); De Beule-Mannaert-Smaldore 2024 Thm 1.1) require rank r>2 and explicitly exempt W(3,q). Consequently 'W(3,q) q odd has m-ovoids only for m=(q+1)/2' is FALSE.
+d_novelty_verdict: NOT NOVEL. 'W(3,5) has a 2-ovoid' is the q=5 instance of a published 2009 theorem (announced 2007, restated 2020) valid for every odd prime power. What could still be novel: a classification/enumeration of all 2-ovoids of W(3,5), a genuinely new (non-BLT-equivalent) 52-point example, results on odd m for q>=7, or a 52-set meeting all 806 lines of PG(3,5) in 2 points (different property, nothing found).
+====================================================================================================
+KEY sources (n=9)
+[0]
+  id: CCEM2008
+  authors:
+    [0]
+      A. Cossidente
+    [1]
+      C. Culbert
+    [2]
+      G. L. Ebert
+    [3]
+      G. Marino
+  title: On m-ovoids of W_3(q)
+  venue: Finite Fields and Their Applications
+  volume: 14
+  issue: 1
+  pages: 76-84
+  year: 2008
+  doi: 10.1016/j.ffa.2006.04.001
+  zbmath: Zbl 1139.51016
+  url: https://www.sciencedirect.com/science/article/pii/S1071579706000232
+  peer_reviewed: True
+  read_status: abstract + zbMATH review read; FULL TEXT UNREAD (ScienceDirect 403, CORE 403, IRIS-Campania 403)
+[1]
+  id: BLT2009
+  authors:
+    [0]
+      J. Bamberg
+    [1]
+      M. Law
+    [2]
+      T. Penttila
+  title: Tight sets and m-ovoids of generalised quadrangles
+  venue: Combinatorica
+  volume: 29
+  issue: 1
+  pages: 1-17
+  year: 2009
+  doi: 10.1007/s00493-009-2179-x
+  zbmath: Zbl 1517.51003
+  url: https://cage.ugent.be/~bamberg/Research_files/Tight%20sets%20and%20m-ovoids%20of%20finite%20generalised%20quadrangles.pdf
+  peer_reviewed: True
+  read_status: FULL TEXT READ (author accepted manuscript, GREEN OA; abstract matches publisher listing verbatim). Theorem/section numbering as in that manuscript.
+[2]
+  id: BKLP2007
+  authors:
+    [0]
+      J. Bamberg
+    [1]
+      S. Kelly
+    [2]
+      M. Law
+    [3]
+      T. Penttila
+  title: Tight sets and m-ovoids of finite polar spaces
+  venue: Journal of Combinatorial Theory, Series A
+  volume: 114
+  issue: 7
+  pages: 1293-1314
+  year: 2007
+  doi: 10.1016/j.jcta.2007.01.009
+  url: https://cage.ugent.be/~bamberg/Research_files/Tight%20Sets%20and%20movoids%20of%20Polar%20Spaces.pdf
+  peer_reviewed: True
+  read_status: FULL TEXT READ (author PDF)
+[3]
+  id: FWX2020
+  authors:
+    [0]
+      T. Feng
+    [1]
+      Y. Wang
+    [2]
+      Q. Xiang
+  title: On m-ovoids of symplectic polar spaces
+  venue: Journal of Combinatorial Theory, Series A
+  volume: 175
+  pages: 105279
+  year: 2020
+  doi: 10.1016/j.jcta.2020.105279
+  arxiv: 1909.07954
+  url: https://par.nsf.gov/servlets/purl/10388170
+  peer_reviewed: True
+  read_status: FULL TEXT READ (NSF-PAR accepted copy)
+[4]
+  id: DMS2024
+  authors:
+    [0]
+      J. De Beule
+    [1]
+      J. Mannaert
+    [2]
+      V. Smaldore
+  title: Some non-existence results on m-ovoids in classical polar spaces
+  venue: European Journal of Combinatorics
+  year: 2024
+  arxiv: 2305.06285
+  url: https://arxiv.org/abs/2305.06285
+  peer_reviewed: True
+  read_status: FULL TEXT READ (arXiv v2 HTML)
+[5]
+  id: FT2020
+  authors:
+    [0]
+      T. Feng
+    [1]
+      R. Tao
+  title: An infinite family of m-ovoids of Q(4,q)
+  venue: Finite Fields and Their Applications
+  volume: 66
+  pages: 101644
+  year: 2020
+  arxiv: 1905.06085
+  url: https://arxiv.org/abs/1905.06085
+  peer_reviewed: True
+  read_status: abstract read
+[6]
+  id: CP2005
+  authors:
+    [0]
+      A. Cossidente
+    [1]
+      T. Penttila
+  title: Hemisystems of the Hermitian surface
+  venue: Journal of the London Mathematical Society (2)
+  volume: 72
+  issue: 3
+  pages: 731-741
+  year: 2005
+  doi: 10.1112/S0024610705006964
+  peer_reviewed: True
+  read_status: UNREAD; content taken from BLT2009 sec.3 and DMS2024 sec.1
+[7]
+  id: Thas1972-1981
+  authors:
+    [0]
+      J. A. Thas
+  title: Ovoidal translation planes (1972); Ovoids and spreads of finite classical polar spaces (1981)
+  venue: Arch. Math. (Basel) 23, 110-112; Geom. Dedicata 10, 135-143
+  year: 1972
+  peer_reviewed: True
+  read_status: UNREAD; quoted as classical in CCEM2008, BLT2009, FWX2020, DMS2024
+[8]
+  id: Segre1965
+  authors:
+    [0]
+      B. Segre
+  title: Forme e geometrie hermitiane, con particolare riguardo al caso finito
+  venue: Ann. Mat. Pura Appl. (4)
+  volume: 70
+  pages: 1-201
+  year: 1965
+  peer_reviewed: True
+  read_status: UNREAD; quoted via DMS2024 sec.1
+##############################################################################################################
+FILE research/experiments/cis-constant-intersection-20261201/independent_lit/lit.json
+TOP-LEVEL KEYS: ['version', 'generated', 'experiment', 'subtask', 'companion', 'definition', 'status_tags', 'claims', 'spectra_known', 'negative_results', 'novelty_verdict', 'primary_urls']
+====================================================================================================
+KEY claims (n=30)
+[0]
+  id: C1
+  group: terminology
+  claim: For a generalised quadrangle, 'point set meeting every block (line) in exactly m points' is exactly an m-ovoid.
+  status: V
+  quote: A set of points is said to be an m-ovoid of Q^-(5,q) if every line of Q^-(5,q) meets the set in m points.
+  source:
+    authors:
+      [0]
+        J. Bamberg
+      [1]
+        M. Lee
+      [2]
+        K. Momihara
+      [3]
+        Q. Xiang
+    title: A new infinite family of hemisystems of the Hermitian surface
+    venue: arXiv:1512.00962v2 (2016); journal version not verified
+    year: 2016
+    peer_reviewed: not verified
+  url: https://arxiv.org/abs/1512.00962
+  note: section 2.1
+[1]
+  id: C2
+  group: terminology
+  claim: In polar spaces of rank >= 2 the block family is the set of MAXIMAL totally isotropic subspaces; m-ovoid = meets each maximal in m points.
+  status: IX
+  quote: The concept of an m-ovoid was extended to finite polar spaces in a paper of Shult and Thas [35] where it was defined to be a set of points meeting each maximal in m points.
+  source:
+    authors:
+      [0]
+        J. Bamberg
+      [1]
+        S. Kelly
+      [2]
+        M. Law
+      [3]
+        T. Penttila
+    title: Tight sets and m-ovoids of finite polar spaces
+    venue: J. Combin. Theory Ser. A 114 (2007) 1293-1314
+    year: 2007
+    doi: 10.1016/j.jcta.2007.01.009
+    peer_reviewed: True
+  url: https://cage.ugent.be/~bamberg/Research_files/Tight%20Sets%20and%20movoids%20of%20Polar%20Spaces.pdf
+  note: authors/venue via S2
+[2]
+  id: C3
+  group: terminology
+  claim: Hemisystem = the m-ovoid with m = (s+1)/2, s odd (points version: half of every line).
+  status: V
+  quote: A hemisystem of G, where s is odd, is a set of points H of G such that every line meets H in (s+1)/2 points (i.e., it is an m-ovoid with m=(s+1)/2).
+  source:
+    authors:
+      [0]
+        J. Bamberg
+      [1]
+        F. De Clerck
+      [2]
+        N. Durante
+    title: Intriguing sets of partial quadrangles
+    venue: arXiv:0812.2871; J. Combin. Designs (DOI 10.1002/jcd.20269)
+    year: 2008
+    peer_reviewed: True
+  url: https://arxiv.org/abs/0812.2871
+  note: section 1
+[3]
+  id: C4
+  group: terminology
+  claim: Ovoid = the m = 1 case (standard usage).
+  status: V
+  quote: None
+  source:
+    authors:
+      [0]
+        J. Bamberg
+      [1]
+        M. Lee
+      [2]
+        K. Momihara
+      [3]
+        Q. Xiang
+    title: A new infinite family of hemisystems of the Hermitian surface
+    venue: arXiv:1512.00962
+    year: 2016
+    peer_reviewed: not verified
+  url: https://arxiv.org/abs/1512.00962
+  note: implicit in the m-cover/hemisystem discussion
+[4]
+  id: C5
+  group: terminology
+  claim: Dual notion: m-cover = set of lines meeting every point in m lines; m-cover of Gamma = m-ovoid of the dual of Gamma. So 'm-cover' is the same CIS applied to the dual board.
+  status: V
+  quote: An m-cover of a generalized quadrangle is a set of lines such that every point is incident with m lines from this set. For instance, a spread is a 1-cover ...
+  source:
+    authors:
+      [0]
+        J. Bamberg
+      [1]
+        M. Lee
+      [2]
+        K. Momihara
+      [3]
+        Q. Xiang
+    title: A new infinite family of hemisystems of the Hermitian surface
+    venue: arXiv:1512.00962
+    year: 2016
+    peer_reviewed: not verified
+  url: https://arxiv.org/abs/1512.00962
+  note: section 1
+[5]
+  id: C6
+  group: derived
+  claim: Size of an m-ovoid in GQ(s,t) is m(st+1) = m*b/r, i.e. exactly the ceiling value.
+  status: D
+  quote: None
+  source:
+    authors:
+      [0]
+        this survey
+    title: specialisation of Bamberg-De Clerck-Durante Lemma 1(ii); consistent with 'a set of m(q^3+1) points in Q^-(5,q)'
+    venue: -
+    year: 2026
+    peer_reviewed: False
+  url: https://arxiv.org/abs/1512.00962
+  note: v=(s+1)(st+1), b=(t+1)(st+1), r=t+1, k=s+1
+[6]
+  id: C7
+  group: different-notion
+  claim: Intriguing set / equitable 2-partition fixes TWO constants h1 (on the set) and h2 (off it); it is not a single constant. CIS = the negative- eigenvalue half of this theory.
+  status: V
+  quote: A set of points I of a generalised quadrangle is defined in [3] to be intriguing if the number of points of I collinear to an arbitrary point P is a constant h1 if P lies in I, and another constant h2 if P resides outside of I.
+  source:
+    authors:
+      [0]
+        J. Bamberg
+      [1]
+        F. De Clerck
+      [2]
+        N. Durante
+    title: Intriguing sets of partial quadrangles
+    venue: arXiv:0812.2871; J. Combin. Designs
+    year: 2008
+    peer_reviewed: True
+  url: https://arxiv.org/abs/0812.2871
+  note: section 1
+[7]
+  id: C8
+  group: different-notion
+  claim: Bamberg-Law-Penttila: the intriguing sets of a GQ are precisely the m-ovoids and the tight sets; positive eigenvalue <-> tight sets, negative eigenvalue <-> m-ovoids.
+  status: V
+  quote: it is shown in [3] that the intriguing sets of a generalised quadrangle are precisely the m-ovoids and tight sets introduced by J. A. Thas [21] and S. E. Payne [19] respectively ... the positive eigenvalue corresponds to the tight sets, and the negative eigenvalue corresponds to the m-ovoids
+  source:
+    authors:
+      [0]
+        J. Bamberg
+      [1]
+        M. Law
+      [2]
+        T. Penttila
+    title: Tight sets and m-ovoids of generalised quadrangles
+    venue: Combinatorica 29 (2009)
+    year: 2009
+    doi: 10.1007/s00493-009-2179-x
+    peer_reviewed: True
+  url: https://doi.org/10.1007/s00493-009-2179-x
+  note: quoted as cited by Bamberg-De Clerck-Durante section 1; BLP body not read
+[8]
+  id: C9
+  group: different-notion
+  claim: i-tight set: two constants, |P-perp cap T| = i(q+1)+q^2 on T and i(q+1) off T. Average/spectral condition, not a single constant.
+  status: V
+  quote: A set of points T in Q+(5,q) is said to be i-tight if |P^{perp} cap T| = {i(q+1)+q^2 if P in T; i(q+1) if P not in T}.
+  source:
+    authors:
+      [0]
+        M. Rodgers
+    title: Cameron-Liebler line classes
+    venue: arXiv:2006.16352 (2013/2020); journal version not verified
+    year: 2020
+    peer_reviewed: not verified
+  url: https://arxiv.org/abs/2006.16352
+  note: Definition 2.2
+[9]
+  id: C10
+  group: different-notion
+  claim: Cameron-Liebler line class: two values depending on whether the test line is in the class, plus |L| = x(q^2+q+1); equals an x-tight set of Q+(5,q) under Klein. NOT a single constant intersection.
+  status: V
+  quote: A Cameron-Liebler line class L is a set of lines in PG(3,q) such that any line l of PG(3,q) is incident with |{m in L : m meets l, m != l}| = {(q+1)x+(q^2-1) if l in L; (q+1)x if l not in L} ... A Cameron-Liebler line class of PG(3,q) with parameter x Klein-corresponds to an x-tight set of Q+(5,q).
+  source:
+    authors:
+      [0]
+        M. Rodgers
+    title: Cameron-Liebler line classes
+    venue: arXiv:2006.16352
+    year: 2020
+    peer_reviewed: not verified
+  url: https://arxiv.org/abs/2006.16352
+  note: Definition 2.1 and section 2
+[10]
+  id: C11
+  group: different-notion
+  claim: Sets of type (m,n) REQUIRE m<n and both values to occur; the one-value case (m=n) is exactly CIS and is excluded by the definition. This is why CIS has no name in finite geometry.
+  status: V
+  quote: A set of type (m,n) in a projective or affine plane is a set K of points such that every line of the plane contains either m or n points of K; we require that m<n, and we want both values to occur.
+  source:
+    authors:
+      [0]
+        M. Rodgers
+    title: Cameron-Liebler line classes
+    venue: arXiv:2006.16352
+    year: 2020
+    peer_reviewed: not verified
+  url: https://arxiv.org/abs/2006.16352
+  note: section 4
+[11]
+  id: C12
+  group: different-notion
+  claim: FALSE FRIEND: in design theory 'constant block intersection' means PAIRWISE constant block intersection, i.e. symmetric designs.
+  status: IX
+  quote: a symmetric design is 'linked', i.e. has constant block intersection lambda
+  source:
+    authors:
+      [0]
+        L. Moura
+    title: Symmetric Designs (course slides)
+    venue: University of Ottawa, MAT 7160
+    year: 2017
+    peer_reviewed: False
+  url: https://site.uottawa.ca/~lucia/courses/7160-17/slides/03SymmetricDesigns.pdf
+  note: secondary, teaching material only; a low-profile journal note asserts the same dichotomy
+[12]
+  id: C13
+  group: different-notion
+  claim: Delsarte design-orthogonality: |A cap B^g| constant over g in G iff A and B are design-orthogonal. A constant-intersection property, but quantified over a group orbit, not over blocks.
+  status: IX
+  quote: Delsarte [9] showed that if G acts generously transitively on a finite set Omega, and if A, B subset Omega, then |A cap B^g| is constant (over g in G) if and only if A and B are design-orthogonal.
+  source:
+    authors:
+      [0]
+        J. Bamberg
+      [1]
+        J. Lansdown
+    title: The synchronisation hierarchy via coherent configurations
+    venue: arXiv:2407.07352 (preprint)
+    year: 2024
+    peer_reviewed: not verified
+  url: https://arxiv.org/abs/2407.07352
+  note: abstract verified; the quoted sentence is from the indexed full text
+[13]
+  id: C14
+  group: different-notion
+  claim: Newest peer-reviewed use of the literal property: 'vectors that have a constant intersection with the incidence vectors of lines' in generalised polygons, used as a tool for minimum-weight codewords. Not a study of the admissible t set.
+  status: IX
+  quote: we will also investigate those vectors that have a constant intersection with the incidence vectors of lines (see Lemma 10)
+  source:
+    authors:
+      [0]
+        S. Petit
+      [1]
+        G. Van de Voorde
+    title: On certain blocking sets and the minimum weight of the code of generalised polygons
+    venue: Designs, Codes and Cryptography 94(2), Art. 27 (2026)
+    year: 2026
+    doi: 10.1007/s10623-025-01784-9
+    peer_reviewed: True
+  url: https://arxiv.org/abs/2511.07697
+  note: abstract verified; quoted sentence from indexed full text before the truncation point
+[14]
+  id: C15
+  group: different-notion
+  claim: Pointer only: 'distance-j ovoids' of generalised polygons are a different ovoid-type family with arithmetic existence conditions.
+  status: NV
+  quote: None
+  source:
+    authors:
+      [0]
+        not verified
+    title: Distance-j ovoids and related structures in generalized polygons
+    venue: Discrete Mathematics (record)
+    year: None
+    peer_reviewed: not verified
+  url: https://www.sciencedirect.com/science/article/pii/S0012365X05000257
+  note: DO NOT CITE without opening; Semantic Scholar rate-limited
+[15]
+  id: C16
+  group: bound
+  claim: Averaging/ceiling bound: K(s) <= floor(s*b/r); a set S of size s*b/r attains it iff every block meets S in exactly s. Hence constant-intersection = equality case of the ceiling.
+  status: D
+  quote: None
+  source:
+    authors:
+      [0]
+        this survey
+    title: elementary double count sum_B |B cap S| = |S| r
+    venue: -
+    year: 2026
+    peer_reviewed: False
+  url: None
+  note: no paper found stating it as a named theorem
+[16]
+  id: C17
+  group: bound
+  claim: Published forced-size formula for intriguing sets: |I| = h2 v / (k - h1 + h2). Specialising the m-ovoid local counts returns m(st+1) = m*b/r.
+  status: V
+  quote: |I| = h2 v/(k - h1 + h2)
+  source:
+    authors:
+      [0]
+        J. Bamberg
+      [1]
+        F. De Clerck
+      [2]
+        N. Durante
+    title: Intriguing sets of partial quadrangles
+    venue: arXiv:0812.2871
+    year: 2008
+    peer_reviewed: True
+  url: https://arxiv.org/abs/0812.2871
+  note: Lemma 1(ii)
+[17]
+  id: C18
+  group: bound
+  claim: Second-moment obstruction for 2-designs: b*C(t,2) = lambda*C(|S|,2) with |S| = t*v/k forces (v-1)k(t-1) = (k-1)(tv-k), hence t = k (or t = 0 with S empty).
+  status: D
+  quote: None
+  source:
+    authors:
+      [0]
+        this survey
+    title: counting (pair, block) incidences; same equation used in independent_w24/SUMMARY.md
+    venue: -
+    year: 2026
+    peer_reviewed: False
+  url: None
+  note: requires b*k = v*r
+[18]
+  id: C19
+  group: bound
+  claim: Linear-algebra form: for a 2-(v,k,lambda) design, N N^T = (r-lambda)I + lambda J is positive definite, so rank N = v and N x = t*1 has the unique solution x = (t/k)*1; 0/1 forces t in {0,k}.
+  status: D
+  quote: None
+  source:
+    authors:
+      [0]
+        this survey
+    title: standard design identity N N^T = (r-lambda)I + lambda J
+    venue: -
+    year: 2026
+    peer_reviewed: False
+  url: None
+  note: r = lambda iff k = v (trivial design), so r > lambda for nontrivial designs
+[19]
+  id: C20
+  group: theorem
+  claim: THEOREM: for every 2-design with v > k, CIS = {0, k}, attained only by the empty set and the whole point set.
+  status: D
+  quote: None
+  source:
+    authors:
+      [0]
+        this survey
+    title: immediate from C18 or C19
+    venue: -
+    year: 2026
+    peer_reviewed: False
+  url: None
+  note: covers S(5,8,24), S(4,7,23), S(3,6,22), S(5,6,12), S(4,5,11), biplane 2-(11,5,2), inversive planes, PG(2,q), AG(2,q)
+[20]
+  id: C21
+  group: bound
+  claim: Classical arithmetic conditions for k-sets of type (m,n) (Tallini Scafati 1966) degenerate at m=n to m = q+1, i.e. trivial. The case is normally not stated because the definition requires m<n.
+  status: IX
+  quote: In 1966, Tallini Scafati [6] gave necessary arithmetical conditions for a k-set of type (m,n) to exist in a projective plane of order q
+  source:
+    authors:
+      [0]
+        chapter author not verified
+    title: On k-sets of type (m,n) in projective planes of square order (chapter record)
+    venue: Finite Geometries and Designs, CUP (book chapter)
+    year: None
+    peer_reviewed: True
+  url: https://www.cambridge.org/core/books/finite-geometries-and-designs/on-ksets-of-type-mn-in-projective-planes-of-square-order/DBB2457666A934F6B389078637D0179F
+  note: original Tallini Scafati 1966 not seen; no bibliographic details asserted
+[21]
+  id: C23
+  group: spectrum
+  claim: Q^-(5,q): nontrivial m-ovoids exist only for m = (q+1)/2 when q is odd and for none when q is even, via the dual m-cover theorems (Segre 1965; Bruen-Hirschfeld). Hence CIS = {0,(q+1)/2,q+1} for q odd and {0,q+1} for q even.
+  status: V
+  quote: a nontrivial m-ovoid of Q^-(5,q) must have m=(q+1)/2 ... It was shown by Segre [12] that the only nontrivial m-covers of H(3,q^2), q odd, are hemisystems ... Bruen and Hirschfeld [7] showed that there are no nontrivial m-covers of H(3,q^2) when q is even.
+  source:
+    authors:
+      [0]
+        J. Bamberg
+      [1]
+        M. Lee
+      [2]
+        K. Momihara
+      [3]
+        Q. Xiang
+    title: A new infinite family of hemisystems of the Hermitian surface
+    venue: arXiv:1512.00962
+    year: 2016
+    peer_reviewed: not verified
+  url: https://arxiv.org/abs/1512.00962
+  note: sections 1 and 2.1; Q^-(5,q) and H(3,q^2) are duals (stated in the same paper)
+[22]
+  id: C24
+  group: spectrum
+  claim: W(3,q): for q even there are m-ovoids for ALL 1 <= m <= q, so CIS = {0,1,...,q+1}; for q odd there are exponentially many (q+1)/2-ovoids.
+  status: IX
+  quote: We show that the generalized quadrangle W3(q) for odd q has exponentially many (1/2)(q+1)-ovoids, thus implying that the generalized quadrangle Q(4,q) has exponentially many hemisystems for odd q. For q even, we show that W3(q) has m-ovoids for all ...
+  source:
+    authors:
+      [0]
+        A. Cossidente
+      [1]
+        C. Culbert
+      [2]
+        G. Ebert
+      [3]
+        G. Marino
+    title: On m-ovoids of W3(q)
+    venue: Finite Fields and Their Applications 14 (2008) 76-84
+    year: 2008
+    doi: 10.1016/j.ffa.2006.04.001
+    peer_reviewed: True
+  url: https://doi.org/10.1016/j.ffa.2006.04.001
+  note: authors/venue/year via S2; abstract truncated by the index, completed from the Academia.edu summary
+[23]
+  id: C25
+  group: spectrum
+  claim: Q(4,q): known m are 1, (q+1)/2, q; (q-1)/2-ovoids now exist for all odd prime powers q. Other m explicitly open.
+  status: IX
+  quote: ovoids for m = 1, m = (q+1)/2 and m = q. It is not known in general for what other values of m the generalized quadrangle Q(4,q) contains m-ovoids.
+  source:
+    authors:
+      [0]
+        T. Feng
+      [1]
+        K. Momihara
+      [2]
+        Q. Xiang
+    title: A family of m-ovoids of parabolic quadrics
+    venue: arXiv:1509.00550
+    year: 2015
+    peer_reviewed: not verified
+  url: https://arxiv.org/abs/1509.00550
+  note: plus arXiv:1905.06085 (Feng-Tao): (q-1)/2-ovoids for every odd prime power q
+[24]
+  id: C22
+  group: spectrum
+  claim: The set of admissible m is posed as an OPEN PROBLEM in a peer-reviewed paper and called 'the spectral problem'.
+  status: IX
+  quote: the spectral problem of the existence of m-ovoids in these generalised quadrangles. Question 9.3. (a) For what values of m do m-ovoids of W(3, q) exist? (b) For what values of m do m-ovoids of Q(4, q) exist?
+  source:
+    authors:
+      [0]
+        J. Bamberg
+      [1]
+        M. Law
+      [2]
+        T. Penttila
+    title: Tight sets and m-ovoids of generalised quadrangles
+    venue: Combinatorica 29 (2009)
+    year: 2009
+    doi: 10.1007/s00493-009-2179-x
+    peer_reviewed: True
+  url: https://doi.org/10.1007/s00493-009-2179-x
+  note: index excerpt of the published PDF; publisher and author PDF both blocked (403 / PDF)
+[25]
+  id: C26
+  group: cross-check
+  claim: The parent's two non-2-design boards match the published predictions exactly: doily GQ(2,2)=W(3,2), q=2 even -> {0,1,2,3} (all m); W(3,3), q=3 odd -> {0,2,4} with m=(q+1)/2=2.
+  status: D
+  quote: None
+  source:
+    authors:
+      [0]
+        this survey
+      [1]
+        parent experiment
+    title: cross-check of LIT.md C24 against output/cis_ranks.json and output/cis_small_boards.json
+    venue: -
+    year: 2026
+    peer_reviewed: False
+  url: None
+  note: independent validation of both code and literature reading
+[26]
+  id: C27
+  group: spectrum
+  claim: Consequence: for generalised quadrangles the spectrum is not 'only trivial' - W(3,q) with q even has every value, Q^-(5,q) has exactly three, and W(3,q) (q odd) / Q(4,q) are open. Triviality is a 2-design phenomenon.
+  status: D
+  quote: None
+  source:
+    authors:
+      [0]
+        this survey
+    title: consequence of C23, C24, C25
+    venue: -
+    year: 2026
+    peer_reviewed: False
+  url: None
+  note: answers task question 3 in the negative for generalised quadrangles
+[27]
+  id: C28
+  group: rank
+  claim: For a GQ(s,t): N N^T = (t+1)I + A (A = collinearity graph adjacency), so rank N = v - m_{-(t+1)}, with m_{-(t+1)} = v - 1 - st(s+1)(t+1)/(s+t).
+  status: D
+  quote: None
+  source:
+    authors:
+      [0]
+        this survey
+    title: uses the standard srg parameters ((s+1)(st+1), s(t+1), s-1, t+1)
+    venue: -
+    year: 2026
+    peer_reviewed: False
+  url: https://en.wikipedia.org/wiki/Generalized_quadrangle
+  note: numerically confirmed: GQ(2,2) 15-5=10, W(3,3) 40-15=25, both matching output/cis_ranks.json
+[28]
+  id: C29
+  group: rank
+  claim: Criterion: rank N = v implies CIS = {0,k}; corank > 0 is necessary but not sufficient for a non-trivial value. All 2-designs have full column rank; all GQs have corank = m_{-(t+1)} >= 1.
+  status: D
+  quote: None
+  source:
+    authors:
+      [0]
+        this survey
+    title: combines C19 and C28
+    venue: -
+    year: 2026
+    peer_reviewed: False
+  url: None
+  note: no paper found stating the corank criterion in this form
+[29]
+  id: C30
+  group: rank
+  claim: Published rank work on GQ incidence matrices is about p-ranks over GF(p), not the rational rank (Chandler-Sin-Xiang; Moorhouse; Bagchi-Brouwer-Wilbrink inside them).
+  status: NV
+  quote: None
+  source:
+    authors:
+      [0]
+        D. Chandler
+      [1]
+        P. Sin
+      [2]
+        Q. Xiang
+    title: The p-rank of the Sp(4,q) generalized quadrangle (slides)
+    venue: AMS special session on Designs, 2005
+    year: 2005
+    peer_reviewed: False
+  url: https://people.clas.ufl.edu/sin/files/amsdelaware.pdf
+  note: content not read; do not cite for the rational rank
