@@ -1,4 +1,4 @@
-# n11 k51 (probe_order 10) s5 147632 15M pre-adoption scratch â SIXTEENTH HOST (2026-11-30)
+# n11 k51 (probe_order 10) s5 147632 15M pre-adoption scratch — SIXTEENTH HOST (2026-11-30)
 
 Non-commit pre-adoption scratch measurement of the sixth
 previously-unpublished class-5343 worklist candidate:
@@ -29,16 +29,16 @@ been published by any host.
 
 4 fresh-cold passes at 15M: ALL FOUR
 `replay,0,5,90,0,15000000,1,12424953,<wall>,1171516445255796736,0`
-â **WIN(1), nodes 12,424,953 = 82.8% of budget**, wall_s 29/28/28/28,
+— **WIN(1), nodes 12,424,953 = 82.8% of budget**, wall_s 29/28/28/28,
 **3/4 raw byte-identical `cd858b2f`, one `5dacef7f` (wall_s 29)
-â wall straddle disclosed** (k16 precedent).  Runner:
+— wall straddle disclosed** (k16 precedent).  Runner:
 **GATE-PASS `90,15000000,1,12424953`** (2-pass determinism,
 expected pinned from this host's own 4-pass measurement).
 
 ## third_impl.js pair (independent implementation)
 
 Both `third,r0,5,90,90,1,14720948,7467201,<wall>,1171516445255796736,0,clean,quads=95670,ttOverwrites=10526644,memoPower=22`
-â **WIN(1), nodes 14,720,948, expansions 7,467,201, legal 90 == 90
+— **WIN(1), nodes 14,720,948, expansions 7,467,201, legal 90 == 90
 clean**, pair node-identical (wall 49.24/48.13 s).  Tw
 
 independent implementations agree on WIN(1).
@@ -56,7 +56,7 @@ For this row:
 - class 4006: cost 105->104, direct 48->47.
 - class 4007: cost 111->110, direct 70->70 non-drop.
 - class 27601: cost 115->114, direct 60->59.
-- **class 5343: cost 37->36, direct 17->16** â would be the TENTH
+- **class 5343: cost 37->36, direct 17->16** — would be the TENTH
   consecutive hypothetical class-5343 WIN (k42..k51), all
   owner-pending.
 - hypothetical cache (this host's serialization, chain end)

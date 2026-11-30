@@ -1,4 +1,4 @@
-# n11 k50 (probe_order 9) s5 144019 15M pre-adoption scratch â SIXTEENTH HOST (2026-11-30)
+# n11 k50 (probe_order 9) s5 144019 15M pre-adoption scratch — SIXTEENTH HOST (2026-11-30)
 
 Non-commit pre-adoption scratch measurement of the fifth
 previously-unpublished class-5343 worklist candidate:
@@ -28,16 +28,16 @@ measurement time no k50 row had been published by any host.
 
 4 fresh-cold passes at 15M: ALL FOUR
 `replay,0,5,86,0,15000000,1,8882182,20,1171516445255794720,0`
-â **WIN(1), nodes 8,882,182 = 59.2% of budget**, wall_s 20/19/20/20,
+— **WIN(1), nodes 8,882,182 = 59.2% of budget**, wall_s 20/19/20/20,
 **3/4 raw byte-identical `2c661eae`, one `05572cdb` (wall_s 19)
-â wall straddle disclosed** (k16 precedent).  Runner:
+— wall straddle disclosed** (k16 precedent).  Runner:
 **GATE-PASS `86,15000000,1,8882182`** (2-pass determinism,
 expected pinned from this host's own 4-pass measurement).
 
 ## third_impl.js pair (independent implementation)
 
 Both `third,r0,5,86,86,1,10450160,5497907,<wall>,1171516445255794720,0,clean,quads=95670,ttOverwrites=6255856,memoPower=22`
-â **WIN(1), nodes 10,450,160, expansions 5,497,907, legal 86 == 86
+— **WIN(1), nodes 10,450,160, expansions 5,497,907, legal 86 == 86
 clean**, pair node-identical (wall 35.13/35.49 s).  Two
 independent implementations agree on WIN(1).
 
@@ -53,7 +53,7 @@ published k46 values exactly).  For this row:
   (co-owners OFF-LADDER).
 - class 3941: cost 102->101, direct 49->48.
 - class 13880: cost 62->61, direct 61->60.
-- **class 5343: cost 38->37, direct 18->17** â would be the NINTH
+- **class 5343: cost 38->37, direct 18->17** — would be the NINTH
   consecutive hypothetical class-5343 WIN (k42..k50), all
   owner-pending.
 - hypothetical cache (this host's serialization, chain end)
