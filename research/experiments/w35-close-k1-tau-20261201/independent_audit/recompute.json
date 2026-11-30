@@ -1,0 +1,172 @@
+{
+ "doily.rank_A": 10,
+ "doily.corank": 5,
+ "doily.max_pair_on_lines": 1,
+ "doily.n_collinear_pairs": 45,
+ "doily.cis_counts": {
+  "0": 1,
+  "1": 6,
+  "2": 6,
+  "3": 1
+ },
+ "doily.cis": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "W(3,5).n_points": 156,
+ "W(3,5).n_PG_lines_2spaces": 806,
+ "W(3,5).n_isotropic_lines": 156,
+ "W(3,5).line_sizes_isotropic": [
+  6
+ ],
+ "W(3,5).point_degrees_isotropic": [
+  6
+ ],
+ "W(3,5).n_hyperplanes": 156,
+ "W(3,5).rank_incidence_Q": 91,
+ "W(3,5).corank": 65,
+ "w35.cert.size": 52,
+ "w35.cert.line_histogram": {
+  "2": 156
+ },
+ "w35.cert.plane_histogram": {
+  "7": 52,
+  "12": 104
+ },
+ "w35.cert.sum_C_plane_3": 24700,
+ "w35.cert.intersections_all_2spaces": {
+  "1": 168,
+  "2": 294,
+  "3": 168,
+  "4": 88,
+  "0": 88
+ },
+ "w35.cert.t3_all_PG_lines": 520,
+ "w35.n_nonisotropic_2spaces": 650,
+ "w35.cert.nonisotropic_intersection_histogram": {
+  "1": 168,
+  "3": 168,
+  "2": 138,
+  "4": 88,
+  "0": 88
+ },
+ "t3(5,2).definition": "520",
+ "t3(5,2).closed_form": "520",
+ "t3(5,2).equal": true,
+ "t3(5,2).k1_k2": [
+  7,
+  12
+ ],
+ "t3(7,3).definition": "8100",
+ "t3(7,3).closed_form": "8100",
+ "t3(7,3).equal": true,
+ "t3(7,3).k1_k2": [
+  17,
+  24
+ ],
+ "t3.integrality_q3_to_60_all_m.failures": [],
+ "t3.integrality_q3_to_60_all_m.count_pairs": 1943,
+ "t3.definition_vs_closed_form_q3_to_30_m0_to_q.mismatches": [],
+ "t3.definition_vs_closed_form_q3_to_30_m0_to_q.count": 0,
+ "census.sum": 615700002,
+ "census.P5_1": 615700002,
+ "census.P2_1": 14,
+ "census.P3_1": 434,
+ "census.P4_1": 57842,
+ "census.N3_over_2": "302900000",
+ "census.N3_equals_2_times_through_p": true,
+ "census.N2_equals_3_times_through_p": true,
+ "ratio.N3_over_8192": 73950.1953125,
+ "ratio.N3_over_8192_exact": "9465625/128",
+ "ratio.8192_over_N3_percent": 0.0013522614724331462,
+ "ratio.N3_over_8192_rounded": 73950,
+ "days.3ms_census": 21.03472222222222,
+ "days.3ms_through_p": 10.51736111111111,
+ "days.3ms_census_exact_s": 1817400.0,
+ "types.36_incl_zero": null,
+ "poly.q2": [
+  1,
+  6,
+  6,
+  1
+ ],
+ "poly.q3": [
+  1,
+  0,
+  432,
+  0,
+  1
+ ],
+ "poly.q4": [
+  1,
+  120,
+  28800,
+  28800,
+  120,
+  1
+ ],
+ "poly.q5": [
+  1,
+  0,
+  4950000,
+  605800000,
+  4950000,
+  0,
+  1
+ ],
+ "poly.q4_sum": 57842,
+ "types.distinct_incl_zero": 36,
+ "types.nonzero": 35,
+ "types.min_nonzero": 170,
+ "types.max_nonzero": 700,
+ "types.mean": 309.82456140350877,
+ "types.zero_count": 20,
+ "types.total_weight": 228,
+ "moment_sieve.n_rows": 40,
+ "moment_sieve.flagged": [],
+ "moment_sieve.t3_vs_closed_form.mismatches": [],
+ "moment_sieve.t3_integral_all": true,
+ "moment_sieve.flags_all_empty": true,
+ "moment_sieve.row(7,3)": {
+  "t3": "8100",
+  "k1": 17,
+  "k2": 24,
+  "M4": 3013500,
+  "flags": [],
+  "t3_lower_bound": 400
+ },
+ "moment_sieve.row(9,3)": {
+  "t3": "22960",
+  "k1": 21,
+  "k2": 30,
+  "M4": 17202780,
+  "flags": [],
+  "t3_lower_bound": 820
+ },
+ "moment_sieve.row(11,3)": {
+  "t3": "52460",
+  "k1": 25,
+  "k2": 36,
+  "M4": 69307590,
+  "flags": [],
+  "t3_lower_bound": 1464
+ },
+ "moment_sieve.row(3,3)": {
+  "t3": "220",
+  "k1": 9,
+  "k2": 12,
+  "M4": 8730,
+  "flags": [],
+  "t3_lower_bound": 40
+ },
+ "moment_sieve.row(5,2)": {
+  "t3": "520",
+  "k1": 7,
+  "k2": 12,
+  "M4": 53300,
+  "flags": [],
+  "t3_lower_bound": 0
+ }
+}

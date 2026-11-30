@@ -1,0 +1,83 @@
+{
+ "generated": "2026-12-01T06:45:15",
+ "q": {
+  "4": {
+   "blocking_search": {
+    "ceil_lb": 17,
+    "complete": true,
+    "count": 120,
+    "disjoint_lines_lb": 17,
+    "seconds": 7.04,
+    "tau": 17,
+    "tau_lower_bound": 17
+   },
+   "ceiling": "s*(q^2+1)",
+   "count_max_partial_ovoids": 120,
+   "count_max_partial_ovoids_search": {
+    "complete": true,
+    "nodes": 5700,
+    "seconds": 0.227
+   },
+   "count_minimum_blocking": 120,
+   "ladder": {
+    "0": {
+     "K": 0,
+     "attained": true,
+     "ceiling": 0,
+     "count": 1,
+     "witness": "empty set"
+    },
+    "1": {
+     "K": 17,
+     "attained": true,
+     "ceiling": 17,
+     "count": 120,
+     "source": "max clique of the non-collinearity graph",
+     "witness": "maximum partial ovoid (17 points)"
+    },
+    "2": {
+     "K": 34,
+     "attained": true,
+     "ceiling": 34,
+     "source": "explicit witness, verified",
+     "witness": "2-ovoid: 34 points, exactly 2 on every line"
+    },
+    "3": {
+     "K": 51,
+     "attained": true,
+     "ceiling": 51,
+     "source": "explicit witness, verified",
+     "witness": "3-ovoid: 51 points, exactly 3 on every line"
+    },
+    "4": {
+     "K": 68,
+     "attained": true,
+     "ceiling": 68,
+     "count": 120,
+     "source": "K(q) = |P| - tau",
+     "witness": "complement of minimum blocking set (17 points)"
+    },
+    "5": {
+     "K": 85,
+     "attained": true,
+     "ceiling": 85,
+     "count": 1,
+     "witness": "whole point set"
+    }
+   },
+   "line_size": 5,
+   "lines": 85,
+   "max_partial_ovoid": 17,
+   "max_partial_ovoid_search": {
+    "nodes": 27,
+    "proved": true,
+    "seconds": 0.001
+   },
+   "point_degree": 5,
+   "points": 85,
+   "q": 4,
+   "seconds": 101.848,
+   "tau": 17
+  }
+ }
+}
