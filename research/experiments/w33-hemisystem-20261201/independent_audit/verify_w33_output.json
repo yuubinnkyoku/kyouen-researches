@@ -1,0 +1,236 @@
+{
+ "binomial_432_2": 93096,
+ "board_w33": {
+  "collinear_pairs": 240,
+  "collinearity_degree_distinct": [
+   12
+  ],
+  "line_size_distinct": [
+   4
+  ],
+  "lines": 40,
+  "lines_per_point_distinct": [
+   4
+  ],
+  "max_lines_per_point_pair": 1,
+  "pairs_with_two_lines": 0,
+  "point_pairs_total": 780,
+  "points": 40,
+  "srg_lambda_set": [
+   2
+  ],
+  "srg_mu_set": [
+   4
+  ]
+ },
+ "collinear_pair_hemisystem_counts": [
+  72
+ ],
+ "collinear_pairs_covered": 240,
+ "complement_closure": {
+  "closed": true,
+  "pairs": 0
+ },
+ "incidence_algebra": {
+  "AAT_eigenvalues": [
+   "0",
+   "16",
+   "6"
+  ],
+  "AAT_equals_Acoll_plus_4I": true,
+  "Acoll_eigenvalues": [
+   "-4",
+   "12",
+   "2"
+  ],
+  "gf2_candidates": 32768,
+  "nullity_Q": 15,
+  "rank_GF2": 25,
+  "rank_Q": 25,
+  "solution_of_Ax_2_is_half_ones": true
+ },
+ "induced_charpoly_factored": "(lambda - 4)*(lambda - 2)**5*(lambda + 1)**8*(lambda**2 + 2*lambda - 4)**3",
+ "induced_charpoly_matches": true,
+ "induced_graph_all_432_identical": false,
+ "induced_graph_representative": {
+  "connected": true,
+  "degrees": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "diameter": 9,
+  "edge_common_neighbours": {
+   "0": 40
+  },
+  "edges": 40,
+  "four_cycles": 15,
+  "girth": 4,
+  "nonedge_common_neighbours": {
+   "0": 60,
+   "1": 60,
+   "2": 30
+  },
+  "triangles": 0,
+  "vertices": 20
+ },
+ "induced_spectrum": [
+  [
+   "-1",
+   8
+  ],
+  [
+   "-1 + sqrt(5)",
+   3
+  ],
+  [
+   "-sqrt(5) - 1",
+   3
+  ],
+  [
+   "2",
+   5
+  ],
+  [
+   "4",
+   1
+  ]
+ ],
+ "ladder_recomputed": {
+  "s=0": {
+   "K": 0,
+   "attained": true,
+   "ceiling": 0,
+   "count_exact_s": 1
+  },
+  "s=1": {
+   "K": 7,
+   "attained": false,
+   "ceiling": 10,
+   "count_maximal": 2880
+  },
+  "s=2": {
+   "K": 20,
+   "attained": true,
+   "ceiling": 20,
+   "count_exact_s": 432
+  },
+  "s=3": {
+   "K": 29,
+   "attained": false,
+   "ceiling": 30,
+   "note": "K(3)=40-tau with tau=11: tau>=11 from max partial ovoid 7; tau<=11 by explicit 11-point blocking set from the recorded artifacts"
+  },
+  "s=4": {
+   "K": 40,
+   "attained": true,
+   "ceiling": 40,
+   "count_exact_s": 1
+  }
+ },
+ "noncollinear_pair_hemisystem_counts": [
+  120
+ ],
+ "noncollinear_pairs_covered": 540,
+ "nonisotropic_2spaces": {
+  "all_pairwise_nonoollinear": true,
+  "equals_90_maximal_4_ovoids": true,
+  "num_maximal_partial_ovoids_of_size_4": 90,
+  "sizes": [
+   4
+  ],
+  "total": 90
+ },
+ "nonisotropic_inside_per_hemisystem": {
+  "10": 432
+ },
+ "nonisotropic_inside_representative": {
+  "count": 10,
+  "pairwise_intersection_sizes": {
+   "0": 25,
+   "1": 20
+  },
+  "per_point_incidence_values": [
+   2
+  ]
+ },
+ "pair_count_arithmetic": {
+  "432*150/540": 120,
+  "432*40/240": 72
+ },
+ "pairwise_histogram_sum": 93096,
+ "pairwise_intersection_histogram": {
+  "0": 216,
+  "10": 34560,
+  "12": 18360,
+  "14": 8640,
+  "16": 2160,
+  "4": 2160,
+  "6": 8640,
+  "8": 18360
+ },
+ "pairwise_seconds": 0.22,
+ "perp": {
+  "S_perp_as_point_set": [],
+  "p_in_S": [
+   5
+  ],
+  "p_not_in_S": [
+   8
+  ],
+  "span_dim_over_F3": 4
+ },
+ "perp_count_values_over_all_432": [
+  [
+   5,
+   8
+  ]
+ ],
+ "runtime_seconds": 4.38,
+ "s1_exact_t1": {
+  "count": 0,
+  "nodes": 51,
+  "seconds": 0.006
+ },
+ "s1_maximal_partial_ovoids": {
+  "by_size": {
+   "4": 90,
+   "7": 2880
+  },
+  "max_size": 7,
+  "seconds": 0.068,
+  "total": 2970
+ },
+ "s2_all_lines_exactly_2": true,
+ "s2_exact_t2": {
+  "count": 432,
+  "distinct": 432,
+  "seconds": 0.15,
+  "sizes": [
+   20
+  ]
+ },
+ "s3_exact_t3": {
+  "count": 0,
+  "nodes": 51,
+  "seconds": 0.006
+ },
+ "spectrum_multiplicity_sum": 20
+}

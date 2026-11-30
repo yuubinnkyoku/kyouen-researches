@@ -1,0 +1,654 @@
+{
+ "blocking": {
+  "40_minus_tau": 29,
+  "K": 29,
+  "complements_line_free_verified": true,
+  "count_maximum_line_free": 360,
+  "count_minimum": 360,
+  "counts_equal": true,
+  "distinct_sets": 360,
+  "lower_bound_tau_ge": 11,
+  "max_partial_ovoid": 7,
+  "parametrisation": "P any of the 40 points, U any of the 9 projective lines inside perp(P) not through P",
+  "tau": 11
+ },
+ "blocking_construction": {
+  "all_blocking": true,
+  "all_complements_line_free": true,
+  "distinct_sets": 360,
+  "equals_recorded_360": true,
+  "lines_not_through_P_distinct": [
+   9
+  ],
+  "lines_per_plane_distinct": [
+   13
+  ],
+  "num_pairs": 360,
+  "sizes": [
+   11
+  ]
+ },
+ "compare": {
+  "board_matches_independent_structure_facts": {
+   "all_points_absolute": true,
+   "num_collinear_pairs": 240,
+   "num_nonisotropic_2spaces": 90
+  },
+  "board_matches_independent_structure_lines": true,
+  "board_matches_independent_structure_points": true,
+  "complement_pairs": 216,
+  "count_432": true,
+  "degree4_all": true,
+  "edges_all_40": true,
+  "extra_matches": {
+   "S_perp_empty": true,
+   "charpoly": "(lambda - 4)*(lambda - 2)**5*(lambda + 1)**8*(lambda**2 + 2*lambda - 4)**3",
+   "dfs_nodes": 2655,
+   "diameter": 3,
+   "four_cycles": 30,
+   "girth": 4,
+   "group_order_key": 25920,
+   "independent_counts": {
+    "all_agree": true,
+    "method_1_exhaustive_DFS_with_propagation": 432,
+    "method_2_brute_force_over_GF2_kernel": 432,
+    "method_3_rational_affine_space_0_1_points": 432
+   },
+   "kerGF2": 15,
+   "nonedge_cn": {
+    "0": 60,
+    "1": 60,
+    "2": 30
+   },
+   "nonisotropic": {
+    "inside_S": 10,
+    "pairwise_intersection_sizes": {
+     "0": 25,
+     "1": 20
+    },
+    "per_point_incidence": {
+     "1": 2,
+     "10": 2,
+     "12": 2,
+     "14": 2,
+     "15": 2,
+     "17": 2,
+     "19": 2,
+     "2": 2,
+     "20": 2,
+     "23": 2,
+     "24": 2,
+     "26": 2,
+     "27": 2,
+     "28": 2,
+     "3": 2,
+     "31": 2,
+     "32": 2,
+     "5": 2,
+     "6": 2,
+     "9": 2
+    },
+    "sets_inside_S": [
+     [
+      1,
+      6,
+      9,
+      12
+     ],
+     [
+      1,
+      14,
+      17,
+      20
+     ],
+     [
+      2,
+      5,
+      9,
+      10
+     ],
+     [
+      2,
+      23,
+      27,
+      28
+     ],
+     [
+      3,
+      15,
+      17,
+      19
+     ],
+     [
+      3,
+      24,
+      26,
+      28
+     ],
+     [
+      5,
+      14,
+      24,
+      31
+     ],
+     [
+      6,
+      15,
+      23,
+      31
+     ],
+     [
+      10,
+      20,
+      26,
+      32
+     ],
+     [
+      12,
+      19,
+      27,
+      32
+     ]
+    ],
+    "total": 90
+   },
+   "orbit_stabiliser_product": 25920,
+   "orbits_on_S": [
+    20
+   ],
+   "pair_counts": {
+    "hemisystems_through_a_collinear_pair": [
+     72
+    ],
+    "hemisystems_through_a_noncollinear_pair": [
+     120
+    ],
+    "num_collinear_pairs": 240,
+    "num_noncollinear_pairs": 540
+   },
+   "pair_order": 120,
+   "pair_profile": {
+    "1": 1,
+    "2": 25,
+    "3": 20,
+    "4": 30,
+    "5": 24,
+    "6": 20
+   },
+   "perp5": [
+    5
+   ],
+   "perp8": [
+    8
+   ],
+   "point_stabiliser_orbits": [
+    1,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    1
+   ],
+   "point_stabiliser_order": 3,
+   "profile": {
+    "1": 1,
+    "2": 15,
+    "3": 20,
+    "5": 24
+   },
+   "rank_GF2": 25,
+   "rank_Q": 25,
+   "solution_dim": 15,
+   "spectrum": [
+    [
+     "-sqrt(5) - 1",
+     3
+    ],
+    [
+     "-1",
+     8
+    ],
+    [
+     "-1 + sqrt(5)",
+     3
+    ],
+    [
+     "2",
+     5
+    ],
+    [
+     "4",
+     1
+    ]
+   ],
+   "stabiliser_order": 60,
+   "stabiliser_order_Sp": 120,
+   "swap": 60,
+   "triangles": 0
+  },
+  "histogram_identical_to_artifact": true,
+  "my_histogram": {
+   "0": 216,
+   "10": 34560,
+   "12": 18360,
+   "14": 8640,
+   "16": 2160,
+   "4": 2160,
+   "6": 8640,
+   "8": 18360
+  },
+  "structure_count_matches": true,
+  "structure_hemisystems_identical": true
+ },
+ "compare_independent": {
+  "bound_ceiling_table": [
+   [
+    "doily GQ(2,2)",
+    1,
+    5,
+    5,
+    true
+   ],
+   [
+    "doily GQ(2,2)",
+    2,
+    10,
+    10,
+    true
+   ],
+   [
+    "doily GQ(2,2)",
+    3,
+    15,
+    "not recorded",
+    null
+   ],
+   [
+    "W(3,3)",
+    1,
+    10,
+    7,
+    false
+   ],
+   [
+    "W(3,3)",
+    2,
+    20,
+    "not recorded",
+    null
+   ],
+   [
+    "W(3,3)",
+    3,
+    30,
+    29,
+    false
+   ]
+  ],
+  "doily_complements": 6,
+  "doily_ladder": [
+   [
+    0,
+    0,
+    0,
+    true,
+    1
+   ],
+   [
+    1,
+    5,
+    5,
+    true,
+    6
+   ],
+   [
+    2,
+    10,
+    10,
+    true,
+    6
+   ],
+   [
+    3,
+    15,
+    15,
+    true,
+    1
+   ]
+  ],
+  "doily_ovoids": 6,
+  "doily_safe_totals": [
+   1,
+   192,
+   7945,
+   32768
+  ],
+  "ladder_K": [
+   0,
+   7,
+   20,
+   29,
+   40
+  ],
+  "ladder_attained": [
+   true,
+   false,
+   true,
+   false,
+   true
+  ],
+  "ladder_ceiling_defect": [
+   0,
+   3,
+   0,
+   1,
+   0
+  ],
+  "ladder_ceilings": [
+   0,
+   10,
+   20,
+   30,
+   40
+  ],
+  "ladder_count_attaining": [
+   1,
+   2880,
+   432,
+   360,
+   1
+  ],
+  "ladder_count_exact_s": [
+   1,
+   0,
+   432,
+   0,
+   1
+  ],
+  "ladder_defect_plus_K_eq_ceiling": true,
+  "q5_size": 78,
+  "q5_verified": {
+   "all_lines_have_3": true,
+   "lines_checked": 156
+  }
+ },
+ "doily_ladder_all_consistent": true,
+ "doily_ladder_rows": {
+  "0": {
+   "K": 0,
+   "attained": true,
+   "attained_equals_K_eq_ceiling": true,
+   "ceiling": 0,
+   "ceiling_equals_5s": true,
+   "count_exact_s": 1,
+   "count_extremal": 1,
+   "counts_agree": true
+  },
+  "1": {
+   "K": 5,
+   "attained": true,
+   "attained_equals_K_eq_ceiling": true,
+   "ceiling": 5,
+   "ceiling_equals_5s": true,
+   "count_exact_s": 6,
+   "count_extremal": 6,
+   "counts_agree": true
+  },
+  "2": {
+   "K": 10,
+   "attained": true,
+   "attained_equals_K_eq_ceiling": true,
+   "ceiling": 10,
+   "ceiling_equals_5s": true,
+   "count_exact_s": 6,
+   "count_extremal": 6,
+   "counts_agree": true
+  },
+  "3": {
+   "K": 15,
+   "attained": true,
+   "attained_equals_K_eq_ceiling": true,
+   "ceiling": 15,
+   "ceiling_equals_5s": true,
+   "count_exact_s": 1,
+   "count_extremal": 1,
+   "counts_agree": true
+  }
+ },
+ "exact_t": {
+  "1": {
+   "count": 0,
+   "expected_size": 10,
+   "nodes": 41
+  },
+  "2": {
+   "count": 432,
+   "expected_size": 20,
+   "nodes": 991
+  },
+  "3": {
+   "count": 0,
+   "expected_size": 30,
+   "nodes": 41
+  }
+ },
+ "exact_t_histogram_first_solution": {
+  "0": 0,
+  "1": 0,
+  "2": 40,
+  "3": 0,
+  "4": 0
+ },
+ "invariants": {
+  "C432_2": 93096,
+  "complement_closed": true,
+  "count_hemisystems": 432,
+  "degree_sequence_is_20_fours": true,
+  "degree_sequence_keys": [
+   "4|4|4|4|4|4|4|4|4|4|4|4|4|4|4|4|4|4|4|4"
+  ],
+  "degree_sequence_value": [
+   432
+  ],
+  "histogram": {
+   "0": 216,
+   "10": 34560,
+   "12": 18360,
+   "14": 8640,
+   "16": 2160,
+   "4": 2160,
+   "6": 8640,
+   "8": 18360
+  },
+  "histogram_sum": 93096,
+  "histogram_sum_equals_C432_2": true,
+  "nonisotropic_inside": {
+   "10": 432
+  },
+  "nonisotropic_total": 90
+ },
+ "relation_target_files": {
+  "K1365": [
+   "K1365-blocking-duality.md"
+  ],
+  "K1463": [
+   "K1463-w33-s1-partial-ovoid-spectrum.md"
+  ],
+  "K1465": [
+   "K1465-w33-blocking-number-eleven.md"
+  ],
+  "K1468": [
+   "K1468-conic-trace-hexagon-classification.md",
+   "K1468-gq-kyouen-ceiling-ladder.md"
+  ],
+  "K1469": [
+   "K1469-w33-hemisystem-census.md"
+  ]
+ },
+ "s1_spectrum": {
+  "M_sums_equal_N": true,
+  "N_by_size": {
+   "0": 1,
+   "1": 40,
+   "2": 540,
+   "3": 3240,
+   "4": 9450,
+   "5": 13824,
+   "6": 10080,
+   "7": 2880
+  },
+  "N_total": 40055,
+  "grundy_totals_match_M": false,
+  "grundy_totals_sum": 40055,
+  "max_size": 7,
+  "maximal_by_size": {
+   "4": 90,
+   "7": 2880
+  },
+  "recorded_n_positions": 40055
+ },
+ "w33_ladder_K_matches_my_computation": true,
+ "w33_ladder_counts_match": true,
+ "w33_ladder_rows": {
+  "0": {
+   "K": 0,
+   "attained": true,
+   "attained_equals_K_eq_ceiling": true,
+   "ceiling": 0,
+   "ceiling_equals_10s": true,
+   "count": 1
+  },
+  "1": {
+   "K": 7,
+   "attained": false,
+   "attained_equals_K_eq_ceiling": true,
+   "ceiling": 10,
+   "ceiling_equals_10s": true,
+   "count": 2880
+  },
+  "2": {
+   "K": 20,
+   "attained": true,
+   "attained_equals_K_eq_ceiling": true,
+   "ceiling": 20,
+   "ceiling_equals_10s": true,
+   "count": 432
+  },
+  "3": {
+   "K": 29,
+   "attained": false,
+   "attained_equals_K_eq_ceiling": true,
+   "ceiling": 30,
+   "ceiling_equals_10s": true,
+   "count": 360
+  },
+  "4": {
+   "K": 40,
+   "attained": true,
+   "attained_equals_K_eq_ceiling": true,
+   "ceiling": 40,
+   "ceiling_equals_10s": true,
+   "count": 1
+  }
+ },
+ "w33_ladder_rows_all_consistent": true,
+ "witnesses": {
+  "s1_is_partial_ovoid": true,
+  "s1_line_histogram": {
+   "0": 12,
+   "1": 28
+  },
+  "s1_size": 7,
+  "s2_histogram": {
+   "2": 40
+  },
+  "s2_is_one_of_my_432": true,
+  "s2_size": 20,
+  "s3_complement": [
+   4,
+   13,
+   22,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39
+  ],
+  "s3_complement_blocks_all_lines": true,
+  "s3_complement_size": 11,
+  "s3_histogram": {
+   "2": 4,
+   "3": 36
+  },
+  "s3_line_free": true,
+  "s3_max_line_intersection": 3,
+  "s3_size": 29
+ },
+ "yaml": {
+  "K1468": {
+   "artifact_count": 6,
+   "artifact_paths": [
+    "research/experiments/w33-hemisystem-20261201/output/w33_ladder.json",
+    "research/experiments/w33-hemisystem-20261201/scripts/w33_ladder.py",
+    "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem.json",
+    "research/experiments/w33-hemisystem-20261201/scripts/w33_hemisystem.py",
+    "research/experiments/w33-hemisystem-20261201/output/doily_ladder.json",
+    "research/experiments/w33-hemisystem-20261201/scripts/doily_ladder.py"
+   ],
+   "body_lines": 79,
+   "errors": [],
+   "front_matter_parses": true,
+   "id": "K1468",
+   "kind": "proposition",
+   "path": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "relation_count": 4,
+   "relation_targets": [
+    "K1365",
+    "K1463",
+    "K1465",
+    "K1469"
+   ],
+   "status": "computed",
+   "topics": [
+    "geometry",
+    "maximum-safe",
+    "statistics",
+    "certificates"
+   ],
+   "warnings": []
+  },
+  "K1469": {
+   "artifact_count": 4,
+   "artifact_paths": [
+    "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem.json",
+    "research/experiments/w33-hemisystem-20261201/scripts/w33_hemisystem.py",
+    "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem_invariants.json",
+    "research/experiments/w33-hemisystem-20261201/scripts/w33_hemisystem_invariants.py"
+   ],
+   "body_lines": 93,
+   "errors": [],
+   "front_matter_parses": true,
+   "id": "K1469",
+   "kind": "computation",
+   "path": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "relation_count": 3,
+   "relation_targets": [
+    "K1468",
+    "K1463",
+    "K1465"
+   ],
+   "status": "computed",
+   "topics": [
+    "geometry",
+    "statistics",
+    "certificates"
+   ],
+   "warnings": []
+  }
+ }
+}

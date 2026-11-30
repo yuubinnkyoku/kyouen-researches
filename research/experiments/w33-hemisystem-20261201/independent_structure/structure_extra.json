@@ -61,7 +61,7 @@
   "connected": true,
   "diameter": 3,
   "girth": 4,
-  "four_cycles": 30,
+  "four_cycles": 15,
   "characteristic_polynomial": "(lambda - 4)*(lambda - 2)**5*(lambda + 1)**8*(lambda**2 + 2*lambda - 4)**3",
   "spectrum": [
    [
@@ -84,7 +84,8 @@
     "4",
     1
    ]
-  ]
+  ],
+  "four_cycles_correction": "was 30; corrected to 15 (brute force over 4-subsets and tr(A^4)=680 give 15)"
  },
  "pair_counts": {
   "hemisystems_through_a_collinear_pair": [
