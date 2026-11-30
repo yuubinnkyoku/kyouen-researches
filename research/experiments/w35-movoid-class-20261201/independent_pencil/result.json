@@ -264,7 +264,7 @@
   "type_B": {
    "every_point_of_pencil_on_exactly_one_bad_line": true,
    "every_point_has_seven_correct_lines": true,
-   "delta_formula": "Delta F = 24*r + 28*a (r removals, a additions, points != p); flipping p: +96",
+   "delta_formula": "Delta F = 24*a + 28*r (a additions, r removals, points != p); flipping p: +96",
    "min_nontrivial_delta": 24
   }
  },
@@ -366,12 +366,12 @@
  },
  "conclusion": {
   "local_repair_possible": false,
-  "local_repair_reason": "every point of p^perp\\{p} lies on exactly one bad line and on seven correct lines, and those seven meet p^perp only in that point. Hence flips supported in p^perp change F by 24*r+28*a >= 0; the exhaustive 1/2/3-flip search finds no improvement (no F=0, no fewer bad lines).",
+  "local_repair_reason": "every point of p^perp\\{p} lies on exactly one bad line and on seven correct lines, and those seven meet p^perp only in that point. Hence flips supported in p^perp change F by 24r+28a (type A) or 24a+28r (type B), both >= 0; the exhaustive 1/2/3-flip search finds no improvement (no F=0, no fewer than 8 bad lines).",
   "arbitrary_depth_local_repair_possible": false,
   "arbitrary_depth_reason": "F=0 forces |S|=150 (8|S| = 3*400). A 3-ovoid has |S cap q^perp| = 24 - 7*[q in S] in {17,24}. For type A, |S| - |S cap p^perp| = 151-32 = 119, but 150-17=133 and 150-24=126; for type B, 149-9 = 140. Since flips inside p^perp change |S| and |S cap p^perp| by the same amount, no configuration agreeing with S off p^perp can be a 3-ovoid.",
   "plane_constraints_exclude_local_extension": true,
   "plane_constraints_exclude_global_3ovoid": false,
-  "plane_constraints_reason": "the near-miss tangent plane has 32 (type A) / 9 (type B) points, while every 3-ovoid plane has 17 or 24, and the 150/250 split 150*17+250*24 = 8550 = 150*57 is exactly what the line counts force, so the global plane system is consistent; no contradiction is obtained for a 3-ovoid that differs from S outside p^perp.",
+  "plane_constraints_reason": "all 343 planes not containing p automatically satisfy |S cap Pi_x| = 24 - 7*[x in S] in {17,24}; all 57 planes through p are off (type A: 18 on 32 planes, 25 on 24, 32 on 1; type B: 9 on 1, 16 on 8, 23 on 48), none is 17 or 24. But the total 150*17+250*24 = 8550 = 150*57 and the per-point identity are consistent, so the plane system excludes only the local extension, not a 3-ovoid elsewhere.",
   "verdict": "near-misses are strict local minima of arbitrarily large depth inside the tangent plane, but not local obstructions to a global 3-ovoid; existence of a 3-ovoid of W(3,7) remains open",
   "k1474_comparison": "K1474 reports min 2-flip increase +52. The exhaustive pairwise 2-flip minimum computed here is +48 (two removals from two distinct bad lines: 2*(-4) + 14*4 = 48); +52 is what one gets by two greedy sequential +24/+28 flips. Either way no 2-flip lowers F.",
   "bad_lines_lower_bound": "no modification supported in p^perp reduces the number of bad lines below 8: adding/removing p leaves exactly the same 8 bad lines (values 5/1 instead of 4/2), and every other flip creates 7 new bad lines while fixing at most one.",

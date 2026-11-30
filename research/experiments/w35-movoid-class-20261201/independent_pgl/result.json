@@ -1,0 +1,358 @@
+{
+ "experiment": "w35-movoid-class-20261201/independent_pgl",
+ "question": "How do the 4,950,000 2-ovoids of W(3,5) split under the full collineation group PGL(4,5) (order 29,016,000,000) instead of only PSp(4,5) (order 4,680,000)?",
+ "board": {
+  "points": 156,
+  "gq_lines": 156,
+  "pg_lines_total": 12090,
+  "planes": 156,
+  "field": "F_5",
+  "form": "B(x,y)=x0*y1-x1*y0+x2*y3-x3*y2 (mod 5)",
+  "group": "W(3,5) generalized quadrangle GQ(5,5), inside PG(3,5)",
+  "labelling": "canonical lexicographic (first nonzero coordinate scaled to 1, reps sorted)",
+  "gq_lines_all_size_6": true,
+  "pg_lines_all_size_6": true,
+  "planes_all_size_31": true,
+  "points_on_6_gq_lines": true,
+  "isotropic_pairs": 2340,
+  "alternating": true,
+  "skew_symmetric": true,
+  "collineation_group_PGL45_order": 29016000000,
+  "symplectic_group_PSp45_order": 4680000,
+  "index_PGL_over_PSp": 6200,
+  "verified": true
+ },
+ "examples": [
+  {
+   "name": "stored",
+   "psp_orbit_id": 0,
+   "size": 52,
+   "is_2ovoid": true
+  },
+  {
+   "name": "new1",
+   "psp_orbit_id": 0,
+   "size": 52,
+   "is_2ovoid": true
+  },
+  {
+   "name": "new2",
+   "psp_orbit_id": 1,
+   "size": 52,
+   "is_2ovoid": true
+  },
+  {
+   "name": "new3",
+   "psp_orbit_id": 2,
+   "size": 52,
+   "is_2ovoid": true
+  },
+  {
+   "name": "new4",
+   "psp_orbit_id": 2,
+   "size": 52,
+   "is_2ovoid": true
+  },
+  {
+   "name": "new5",
+   "psp_orbit_id": 2,
+   "size": 52,
+   "is_2ovoid": true
+  }
+ ],
+ "pgl_invariants": {
+  "stored": {
+   "pg_line_intersection_hist": {
+    "0": 1320,
+    "1": 2520,
+    "2": 4410,
+    "3": 2520,
+    "4": 1320
+   },
+   "plane_intersection_hist": {
+    "7": 52,
+    "12": 104
+   },
+   "n_twelve_planes": 104,
+   "n_seven_planes": 52,
+   "twelve_plane_pair_incidence_profile": {
+    "4": 294,
+    "5": 504,
+    "6": 528
+   },
+   "twelve_plane_internal_line_profile": {
+    "((0, 15), (1, 75), (2, 225), (3, 45), (4, 105))": 4,
+    "((0, 15), (1, 90), (2, 180), (3, 90), (4, 90))": 16,
+    "((0, 15), (1, 105), (2, 135), (3, 135), (4, 75))": 16,
+    "((0, 30), (1, 45), (2, 225), (3, 75), (4, 90))": 8,
+    "((0, 30), (1, 60), (2, 180), (3, 120), (4, 75))": 32,
+    "((0, 45), (1, 30), (2, 180), (3, 150), (4, 60))": 8,
+    "((0, 45), (1, 45), (2, 135), (3, 195), (4, 45))": 12,
+    "((1, 135), (2, 135), (3, 105), (4, 90))": 8
+   },
+   "point_local_line_profile": {
+    "((1, 10), (2, 75), (3, 30), (4, 40))": 8,
+    "((1, 15), (2, 60), (3, 45), (4, 35))": 24,
+    "((1, 20), (2, 45), (3, 60), (4, 30))": 20
+   }
+  },
+  "new1": {
+   "pg_line_intersection_hist": {
+    "0": 1320,
+    "1": 2520,
+    "2": 4410,
+    "3": 2520,
+    "4": 1320
+   },
+   "plane_intersection_hist": {
+    "7": 52,
+    "12": 104
+   },
+   "n_twelve_planes": 104,
+   "n_seven_planes": 52,
+   "twelve_plane_pair_incidence_profile": {
+    "4": 294,
+    "5": 504,
+    "6": 528
+   },
+   "twelve_plane_internal_line_profile": {
+    "((0, 15), (1, 75), (2, 225), (3, 45), (4, 105))": 4,
+    "((0, 15), (1, 90), (2, 180), (3, 90), (4, 90))": 16,
+    "((0, 15), (1, 105), (2, 135), (3, 135), (4, 75))": 16,
+    "((0, 30), (1, 45), (2, 225), (3, 75), (4, 90))": 8,
+    "((0, 30), (1, 60), (2, 180), (3, 120), (4, 75))": 32,
+    "((0, 45), (1, 30), (2, 180), (3, 150), (4, 60))": 8,
+    "((0, 45), (1, 45), (2, 135), (3, 195), (4, 45))": 12,
+    "((1, 135), (2, 135), (3, 105), (4, 90))": 8
+   },
+   "point_local_line_profile": {
+    "((1, 10), (2, 75), (3, 30), (4, 40))": 8,
+    "((1, 15), (2, 60), (3, 45), (4, 35))": 24,
+    "((1, 20), (2, 45), (3, 60), (4, 30))": 20
+   }
+  },
+  "new2": {
+   "pg_line_intersection_hist": {
+    "0": 1410,
+    "1": 2160,
+    "2": 4950,
+    "3": 2160,
+    "4": 1410
+   },
+   "plane_intersection_hist": {
+    "7": 52,
+    "12": 104
+   },
+   "n_twelve_planes": 104,
+   "n_seven_planes": 52,
+   "twelve_plane_pair_incidence_profile": {
+    "4": 330,
+    "5": 432,
+    "6": 564
+   },
+   "twelve_plane_internal_line_profile": {
+    "((0, 15), (1, 75), (2, 225), (3, 45), (4, 105))": 12,
+    "((0, 15), (1, 90), (2, 180), (3, 90), (4, 90))": 24,
+    "((0, 30), (1, 45), (2, 225), (3, 75), (4, 90))": 12,
+    "((0, 30), (1, 60), (2, 180), (3, 120), (4, 75))": 42,
+    "((0, 45), (1, 30), (2, 180), (3, 150), (4, 60))": 12,
+    "((0, 60), (2, 180), (3, 180), (4, 45))": 2
+   },
+   "point_local_line_profile": {
+    "((1, 10), (2, 75), (3, 30), (4, 40))": 24,
+    "((1, 15), (2, 60), (3, 45), (4, 35))": 16,
+    "((1, 20), (2, 45), (3, 60), (4, 30))": 12
+   }
+  },
+  "new3": {
+   "pg_line_intersection_hist": {
+    "0": 1320,
+    "1": 2520,
+    "2": 4410,
+    "3": 2520,
+    "4": 1320
+   },
+   "plane_intersection_hist": {
+    "7": 52,
+    "12": 104
+   },
+   "n_twelve_planes": 104,
+   "n_seven_planes": 52,
+   "twelve_plane_pair_incidence_profile": {
+    "4": 294,
+    "5": 504,
+    "6": 528
+   },
+   "twelve_plane_internal_line_profile": {
+    "((0, 15), (1, 90), (2, 180), (3, 90), (4, 90))": 44,
+    "((0, 15), (1, 105), (2, 135), (3, 135), (4, 75))": 12,
+    "((0, 30), (1, 60), (2, 180), (3, 120), (4, 75))": 30,
+    "((0, 45), (1, 45), (2, 135), (3, 195), (4, 45))": 12,
+    "((0, 60), (2, 180), (3, 180), (4, 45))": 6
+   },
+   "point_local_line_profile": {
+    "((1, 10), (2, 75), (3, 30), (4, 40))": 12,
+    "((1, 15), (2, 60), (3, 45), (4, 35))": 16,
+    "((1, 20), (2, 45), (3, 60), (4, 30))": 24
+   }
+  },
+  "new4": {
+   "pg_line_intersection_hist": {
+    "0": 1320,
+    "1": 2520,
+    "2": 4410,
+    "3": 2520,
+    "4": 1320
+   },
+   "plane_intersection_hist": {
+    "7": 52,
+    "12": 104
+   },
+   "n_twelve_planes": 104,
+   "n_seven_planes": 52,
+   "twelve_plane_pair_incidence_profile": {
+    "4": 294,
+    "5": 504,
+    "6": 528
+   },
+   "twelve_plane_internal_line_profile": {
+    "((0, 15), (1, 90), (2, 180), (3, 90), (4, 90))": 44,
+    "((0, 15), (1, 105), (2, 135), (3, 135), (4, 75))": 12,
+    "((0, 30), (1, 60), (2, 180), (3, 120), (4, 75))": 30,
+    "((0, 45), (1, 45), (2, 135), (3, 195), (4, 45))": 12,
+    "((0, 60), (2, 180), (3, 180), (4, 45))": 6
+   },
+   "point_local_line_profile": {
+    "((1, 10), (2, 75), (3, 30), (4, 40))": 12,
+    "((1, 15), (2, 60), (3, 45), (4, 35))": 16,
+    "((1, 20), (2, 45), (3, 60), (4, 30))": 24
+   }
+  },
+  "new5": {
+   "pg_line_intersection_hist": {
+    "0": 1320,
+    "1": 2520,
+    "2": 4410,
+    "3": 2520,
+    "4": 1320
+   },
+   "plane_intersection_hist": {
+    "7": 52,
+    "12": 104
+   },
+   "n_twelve_planes": 104,
+   "n_seven_planes": 52,
+   "twelve_plane_pair_incidence_profile": {
+    "4": 294,
+    "5": 504,
+    "6": 528
+   },
+   "twelve_plane_internal_line_profile": {
+    "((0, 15), (1, 90), (2, 180), (3, 90), (4, 90))": 44,
+    "((0, 15), (1, 105), (2, 135), (3, 135), (4, 75))": 12,
+    "((0, 30), (1, 60), (2, 180), (3, 120), (4, 75))": 30,
+    "((0, 45), (1, 45), (2, 135), (3, 195), (4, 45))": 12,
+    "((0, 60), (2, 180), (3, 180), (4, 45))": 6
+   },
+   "point_local_line_profile": {
+    "((1, 10), (2, 75), (3, 30), (4, 40))": 12,
+    "((1, 15), (2, 60), (3, 45), (4, 35))": 16,
+    "((1, 20), (2, 45), (3, 60), (4, 30))": 24
+   }
+  }
+ },
+ "invariant_buckets": [
+  [
+   "stored",
+   "new1"
+  ],
+  [
+   "new2"
+  ],
+  [
+   "new3",
+   "new4",
+   "new5"
+  ]
+ ],
+ "classes_found": {
+  "count": 3,
+  "decided_by_invariants": 3,
+  "classes": [
+   {
+    "members": [
+     "stored",
+     "new1"
+    ],
+    "psp_orbits": [
+     0
+    ]
+   },
+   {
+    "members": [
+     "new2"
+    ],
+    "psp_orbits": [
+     1
+    ]
+   },
+   {
+    "members": [
+     "new3",
+     "new4",
+     "new5"
+    ],
+    "psp_orbits": [
+     2
+    ]
+   }
+  ],
+  "meaning": "examples in different buckets are PROVED PGL(4,5)-inequivalent (a collineation maps lines to lines and planes to planes, so it preserves all the listed invariants); examples in the same bucket are consistent with equivalence (and are in fact PSp-equivalent by the prior experiment)",
+  "separating_invariants": [
+   "PG-line intersection histogram over all 3906 lines of PG(3,5) separates PSp orbit 1 (new2: 1410/2160/4950/2160/1410) from PSp orbits 0 and 2 (1320/2520/4410/2520/1320)",
+   "the multiset of internal line patterns of the 104 'twelve-planes' (planes meeting S in 12 points) separates PSp orbit 0 (8 types) from PSp orbit 2 (5 types)",
+   "the plane-intersection histogram (52 planes with 7, 104 with 12) is the same for all six examples and does not separate anything"
+  ],
+  "psp_orbits_covered": [
+   0,
+   1,
+   2
+  ]
+ },
+ "psp_orbits_fused": false,
+ "psp_orbits_fused_scope": "FALSE for the three PSp-orbits that the six recorded examples represent (PSp orbit 0 = {stored,new1}, orbit 1 = {new2}, orbit 2 = {new3,new4,new5}): they stay pairwise distinct under PGL(4,5), giving 3 distinct PGL-classes. The prior experiment found >= 5 PSp-orbits in total (the three shown have sizes 1,170,000 + 780,000 + 780,000 = 2,730,000 of the 4,950,000 2-ovoids), so at least two further PSp-orbits are not covered here; whether those fuse with anything is not decided by this experiment.",
+ "arithmetic_obstruction": {
+  "PGL_order_factor": {
+   "2": 9,
+   "3": 2,
+   "5": 6,
+   "13": 1,
+   "31": 1
+  },
+  "PSp_order_factor": {
+   "2": 6,
+   "3": 2,
+   "5": 4,
+   "13": 1
+  },
+  "total_2ovoids_factor": {
+   "2": 4,
+   "3": 2,
+   "5": 5,
+   "11": 1
+  },
+  "PGL_order_divides_total_2ovoids": false,
+  "PSp_order_divides_total_2ovoids": false,
+  "conclusion": "11 divides 4,950,000 but not |PGL(4,5)| = 2^9*3^2*5^6*13*31 and not |PSp(4,5)| = 2^6*3^2*5^4*13, so no single orbit can exhaust the 4,950,000 2-ovoids for either group: at least 2 PGL(4,5)-classes (and at least 2 PSp-classes, already known >= 5)."
+ },
+ "verified_witness": {
+  "pair": "new3 -> new4 (same PSp orbit 2)",
+  "note": "an explicit invertible matrix g was found and verified pointwise: g maps the 52 points of new3 bijectively onto the 52 points of new4, so g is a collineation witnessing equivalence (it happens to be a symplectic similitude, consistent with both sets lying in one PSp orbit)."
+ },
+ "method": "1) Board rebuilt from scratch: 156 projective points of F_5^4 in canonical lexicographic labelling, 156 totally isotropic lines of B (GQ(5,5)), 156 planes = p^perp; verified 6 points/line, 6 lines/point, 2340 isotropic pairs each on exactly one isotropic line, B alternating and skew. 2) The six recorded 2-ovoids were re-verified (each meets all 156 isotropic lines in exactly 2 points). 3) PGL(4,5)-invariants computed from PG(3,5)-incidence only: (a) multiset of |S cap L| over all 3906 PG lines, (b) multiset of |S cap pi| over the 156 planes, (c) design of the 104 planes with |S cap pi| = 12: pair-incidence profile and the multiset of each twelve-plane's internal line pattern, (d) local line patterns at a point. 4) Examples grouped by the complete invariant tuple; different tuples prove PGL-inequivalence. 5) Arithmetic obstruction to a single PGL orbit checked by factorisation. NOTE on the constructive route: a direct backtracking search over PGL(4,5) was implemented (frame image enumeration with a linear-algebra prune on the plane spanned by 3 frame points), but a collineation is determined only by a 5-POINT frame (4 points leave a diagonal scaling free), so the 4-point search is incomplete and its negative answers are not used as evidence; only its one verified positive witness is reported. The invariant route above is complete for the negative direction and settled all pairs here.",
+ "caveats": [
+  "Invariants prove inequivalence only; equal invariants are necessary but not sufficient for PGL-equivalence. Within each bucket the examples are already PSp-equivalent, so no extra information is lost here.",
+  "The three PSp-orbits represented are kept apart by PGL, but the total PGL class number is at least 2 by the arithmetic obstruction and is not determined by this experiment."
+ ],
+ "runtime_s": 2.83
+}

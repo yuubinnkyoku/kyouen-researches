@@ -1,5 +1,0 @@
-exec(open("pgl_search.py", encoding="utf-8").read().split("# ---------------- 5. pairwise")[0])
-FR0 = aside(sets["stored"])
-ms, st = find_maps(sets["stored"], sets["stored"], FR0)
-print("maps", len(ms), st)
-print(ms[:3])

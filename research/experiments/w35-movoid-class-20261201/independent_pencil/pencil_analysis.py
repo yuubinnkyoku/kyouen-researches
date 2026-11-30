@@ -239,7 +239,7 @@ def flip_search(bits, p, maxk=3):
 # line and seven otherwise-correct lines, and those seven lines meet p^perp only
 # in x, so any flip set supported in p^perp changes F by 24*r + 28*a (>=0),
 # where r/a are the numbers of removals/additions away from p; flipping p costs 96.
-def local_theorem(bits, p):
+def local_theorem(bits, p, tag):
     cnt = [sum(bits[v] for v in L) for L in LINES]
     ok_bad = True
     ok_ext = True
@@ -253,9 +253,12 @@ def local_theorem(bits, p):
         # the 7 correct lines through x meet p^perp only in x
         for li in ext:
             ok_ext = ok_ext and (len(set(LINES[li]) & set(PERP[p])) == 1)
+    formula = ('Delta F = 24*r + 28*a (r removals, a additions, points != p); flipping p: +96'
+               if tag == 'type_A' else
+               'Delta F = 24*a + 28*r (a additions, r removals, points != p); flipping p: +96')
     return dict(every_point_of_pencil_on_exactly_one_bad_line=ok_bad,
                 every_point_has_seven_correct_lines=ok_ext,
-                delta_formula='Delta F = 24*r + 28*a (r removals, a additions, points != p); flipping p: +96',
+                delta_formula=formula,
                 min_nontrivial_delta=24)
 
 
@@ -320,7 +323,7 @@ for tag, rec in (('type_A', RECA), ('type_B', RECB)):
     bits, st = rec[2], rec[3]
     p = st['common_points'][0]
     RESULT['local_search'][tag] = dict(p=p, **flip_search(bits, p, 3))
-    RESULT['local_theorem'][tag] = local_theorem(bits, p)
+    RESULT['local_theorem'][tag] = local_theorem(bits, p, tag)
     RESULT['plane_constraints'][tag] = dict(
         p=p, **plane_analysis(bits, p), **local_extension_bound(bits, p, st))
 
@@ -356,7 +359,8 @@ RESULT['conclusion'] = dict(
     local_repair_reason=(
         'every point of p^perp\\{p} lies on exactly one bad line and on seven correct lines, '
         'and those seven meet p^perp only in that point. Hence flips supported in p^perp change F by '
-        '24*r+28*a >= 0; the exhaustive 1/2/3-flip search finds no improvement (no F=0, no fewer bad lines).'),
+        '24r+28a (type A) or 24a+28r (type B), both >= 0; the exhaustive 1/2/3-flip search finds no '
+        'improvement (no F=0, no fewer than 8 bad lines).'),
     arbitrary_depth_local_repair_possible=False,
     arbitrary_depth_reason=(
         'F=0 forces |S|=150 (8|S| = 3*400). A 3-ovoid has |S cap q^perp| = 24 - 7*[q in S] in {17,24}. '
@@ -366,10 +370,11 @@ RESULT['conclusion'] = dict(
     plane_constraints_exclude_local_extension=True,
     plane_constraints_exclude_global_3ovoid=False,
     plane_constraints_reason=(
-        'the near-miss tangent plane has 32 (type A) / 9 (type B) points, while every 3-ovoid plane has '
-        '17 or 24, and the 150/250 split 150*17+250*24 = 8550 = 150*57 is exactly what the line counts '
-        'force, so the global plane system is consistent; no contradiction is obtained for a 3-ovoid '
-        'that differs from S outside p^perp.'),
+        'all 343 planes not containing p automatically satisfy |S cap Pi_x| = 24 - 7*[x in S] in {17,24}; '
+        'all 57 planes through p are off (type A: 18 on 32 planes, 25 on 24, 32 on 1; type B: 9 on 1, 16 on 8, '
+        '23 on 48), none is 17 or 24. '
+        'But the total 150*17+250*24 = 8550 = 150*57 and the per-point identity are consistent, so the plane '
+        'system excludes only the local extension, not a 3-ovoid elsewhere.'),
     verdict=('near-misses are strict local minima of arbitrarily large depth inside the tangent plane, '
              'but not local obstructions to a global 3-ovoid; existence of a 3-ovoid of W(3,7) remains open'),
     k1474_comparison=(

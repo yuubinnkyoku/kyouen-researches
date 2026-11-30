@@ -83,6 +83,10 @@ static void findmax(uint64_t *P, int cur) {
 /* ---------- phase 2: count cliques of size exactly best ---------- */
 static void countmax(uint64_t *P, int cur) {
     if (cur == best) { cnt++; return; }
+    /* every remaining candidate already forms a clique of size cur+1 = best;
+       the canonical (decreasing order) discipline counts each such clique
+       exactly once, so the whole layer can be added at once. */
+    if (cur + 1 == best) { cnt += PC(P); return; }
     int k = colour_sort(P), i, w;
     for (i = k - 1; i >= 0; i--) {
         if (cur + color_[i] < best) return;
@@ -167,9 +171,12 @@ int main(int argc, char **argv) {
         best = 0; have_witness = 0;
         findmax(P, 0);
         printf("global_max %d\n", best);
+        fflush(stdout);
         printf("global_witness");
         for (i = 0; i < best; i++) printf(" %d", witness[i]);
         printf("\n");
+        fflush(stdout);
+        if (!strcmp(mode, "max")) return 0;
 
         /* through a fixed point p = 0 */
         int p0 = 0;
@@ -189,7 +196,7 @@ int main(int argc, char **argv) {
         printf("divisibility %lld %d\n", cnt * 156, through);
     } else {
         int b;
-        for (b = 26; b <= 34; b++) {
+        for (b = 27; b <= 40; b++) {
             uint64_t unc[MAXW], ban[MAXW];
             for (w = 0; w < MAXW; w++) { unc[w] = 0; ban[w] = 0; }
             for (i = 0; i < NL; i++) SETB(unc, i);

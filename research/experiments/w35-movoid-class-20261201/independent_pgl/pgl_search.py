@@ -158,13 +158,10 @@ SCL = [[0] * 156 for _ in range(q)]
 for c in range(1, q):
     for i in range(156):
         SCL[c][i] = index[norm(tuple((c * x) % q for x in PV[i]))]
-SUM = [[-1] * 156 for _ in range(156)]
-for a in range(156):
-    for b in range(156):
-        if a != b:
-            SUM[a][b] = index[norm(tuple((PV[a][t] + PV[b][t]) % q for t in range(4)))]
-        else:
-            SUM[a][b] = -1
+SCAL = [[None] * 156 for _ in range(q)]          # true (unnormalised) scalar multiples
+for c in range(1, q):
+    for i in range(156):
+        SCAL[c][i] = tuple((c * x) % q for x in PV[i])
 
 
 def aside(S):
@@ -201,13 +198,13 @@ def find_maps(S, Sp, FR, limit=10000):
     coeffs = FR["coeffs"]
     lc = FR["line_count"]
     allc = list(coeffs.items())
-    lc_idx = [(c[0], c[1], c[2]) for c in parts]
+    partterms = [[(k, c[k]) for k in range(3) if c[k]] for c in parts]
+    nparts = len(partterms)
     maps = []
     stats = {"lvl1": 0, "lvl2": 0, "lvl3": 0, "lvl4": 0, "lvl4b": 0}
     for b1 in Sp_list:
         stats["lvl1"] += 1
         P1 = PV[b1]
-        r1 = [SCL[c[0]][b1] for c in lc_idx]
         for b2 in Sp_list:
             if b2 == b1:
                 continue
@@ -215,21 +212,23 @@ def find_maps(S, Sp, FR, limit=10000):
             if popcount(pgl_mask[key] & Sp_mask) != lc:
                 continue
             stats["lvl2"] += 1
-            r2 = [SUM[r1[i]][SCL[lc_idx[i][1]][b2]] for i in range(len(parts))]
             P2 = PV[b2]
             for b3 in Sp_list:
                 if b3 == b1 or b3 == b2:
                     continue
                 if pgl_mask[key] >> b3 & 1:          # b3 on <b1,b2> : not a basis
                     continue
-                # prune: linear images of S n plane must lie in S'
+                bs = (b1, b2, b3)
+                # prune: the linear image of every x in S n P must lie in S'
                 ok = True
-                for i in range(len(parts)):
-                    if r2[i] < 0:
-                        ok = False
-                        break
-                    y = SUM[r2[i]][SCL[lc_idx[i][2]][b3]]
-                    if y < 0 or not (Sp_mask >> y & 1):
+                for terms in partterms:
+                    acc = [0, 0, 0, 0]
+                    for k, c in terms:
+                        v = SCAL[c][bs[k]]
+                        for t in range(4):
+                            acc[t] += v[t]
+                    j = index.get(norm(tuple(x % q for x in acc)), -1)
+                    if j < 0 or not (Sp_mask >> j & 1):
                         ok = False
                         break
                 if not ok:
