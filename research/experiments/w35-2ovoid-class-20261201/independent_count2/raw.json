@@ -25,26 +25,27 @@
  "case_collinear": {
   "p": 31,
   "q": 1,
-  "count": 0,
-  "nodes": 30000001,
-  "leaves": 0,
-  "cpu_seconds": 8.096000,
+  "count": 1,
+  "nodes": 51,
+  "leaves": 1,
+  "cpu_seconds": 0.000000,
   "histograms": [
+   {"h": [684,504,138,0,0,0,0,0], "count": 1, "sample": [1,6,7,17,18,19,29,31,32,45,48,49,50,58,60,61,62,64,68,69,72,75,77,79,81,83,88,89,90,99,107,108,111,113,117,118,119,120,125,127,130,132,135,139,140,141,142,143,147,148,149,154]}
   ]
  },
  "case_noncollinear": {
   "p": 31,
   "q": 6,
   "count": 0,
-  "nodes": 30000001,
+  "nodes": 100001,
   "leaves": 0,
-  "cpu_seconds": 9.059000,
+  "cpu_seconds": 0.022000,
   "histograms": [
   ]
  }
 ,
  "method": "exact-cover DPLL on line constraints: unit propagation (line chosen count 2 -> exclude all undecided; chosen+undecided 2 -> include all undecided), branch on line minimizing C(avail, 2-chosen), enumerate completions; histogram of common neighbours in the induced collinearity graph computed at every leaf",
- "seconds": 17.155000,
+ "seconds": 0.022000,
  "limit_hit": false,
  "solution_lists_stored": false,
  "solution_lists_note": "130000 / 234000 expected solutions are too many to inline; one full 52-point sample per invariant class is stored instead. Every solution is counted and classified by its invariant histogram."

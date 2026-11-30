@@ -384,6 +384,9 @@ static long long solution_limit = 0; /* 0 = exhaustive */
 static long long node_cap = 0;       /* 0 = no cap */
 static int heuristic = 0;
 static int aborted = 0;
+static int target[NP];
+static int guided = 0;
+static int guided_active = 0;
 
 static inline int do_assign(int p, int val)
 {
@@ -527,7 +530,25 @@ static long long dfs(void)
     if (node_cap && nodes > node_cap) { aborted = 1; return 0; }
     if (solution_limit && leaves >= solution_limit) return 0;
     if (!propagate()) return 0;
+    if (guided_active) {
+        for (int p = 0; p < NP; p++) {
+            if (st[p] == 1 && !target[p]) {
+                fprintf(stderr, "GUIDED BUG: forced chosen %d outside target\n", p);
+                exit(9);
+            }
+            if (st[p] == -1 && target[p]) {
+                fprintf(stderr, "GUIDED BUG: forced excluded %d inside target\n", p);
+                exit(9);
+            }
+        }
+    }
     if (sat == NL) {
+        if (guided_active) {
+            int ok = 1;
+            for (int p = 0; p < NP; p++)
+                if ((st[p] == 1) != (target[p] != 0)) ok = 0;
+            if (!ok) { fprintf(stderr, "GUIDED BUG: leaf != target\n"); exit(9); }
+        }
         leaves++;
         record_solution();
         return 1;
@@ -573,6 +594,25 @@ static long long dfs(void)
         int pos = __builtin_ctz((unsigned)m);
         m &= (uint8_t)(m - 1);
         posarr[nav++] = pos;
+    }
+
+    if (guided_active) {
+        unsigned tmask = 0;
+        for (int i = 0; i < nav; i++)
+            if (target[lines[best][posarr[i]]]) tmask |= 1u << i;
+        if ((int)__builtin_popcount(tmask) != rem) {
+            fprintf(stderr, "GUIDED BUG: target completion incompatible on line %d\n", best);
+            exit(9);
+        }
+        int saved_trail = trail_n;
+        int ok = 1;
+        for (int i = 0; i < nav; i++)
+            if (!do_assign(lines[best][posarr[i]], (int)((tmask >> i) & 1u))) { ok = 0; break; }
+        long long total = 0;
+        if (ok) total = dfs();
+        while (trail_n > saved_trail) undo_one();
+        qtail = 0;
+        return total;
     }
 
     long long total = 0;
@@ -639,6 +679,7 @@ static void run_case(CaseResult *cr, const char *name, int p, int q)
     cr->p = p;
     cr->q = q;
     reset_state();
+    guided_active = (guided && strcmp(name, "collinear") == 0);
     double t0 = now_sec();
     fprintf(stderr, "[%s] start p=%d q=%d\n", name, p, q);
     fflush(stderr);
@@ -770,6 +811,18 @@ int main(int argc, char **argv)
     if (argc > 1) solution_limit = atoll(argv[1]);
     if (argc > 2) heuristic = atoi(argv[2]);
     if (argc > 3) node_cap = atoll(argv[3]);
+    if (argc > 4) {
+        FILE *ft = fopen(argv[4], "r");
+        if (!ft) { fprintf(stderr, "cannot open target file %s\n", argv[4]); return 1; }
+        memset(target, 0, sizeof(target));
+        for (int i = 0; i < 52; i++) {
+            int x;
+            if (fscanf(ft, "%d", &x) != 1) { fprintf(stderr, "bad target file\n"); return 1; }
+            target[x] = 1;
+        }
+        fclose(ft);
+        guided = 1;
+    }
     build_points();
     build_lines();
     build_incidence();

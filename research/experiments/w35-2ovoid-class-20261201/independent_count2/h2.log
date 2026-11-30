@@ -8,3 +8,8 @@ transvection orbits: point=156 collinear-order-pair=4680 noncoll-order-pair=1950
   ... nodes=25165824 leaves=0 sat=52 chosen=28 trail=28
 [collinear] p=31 q=1 count=0 nodes=30000001 leaves=0 cpu=9.112s hists=0
 [noncollinear] start p=31 q=6
+  ... nodes=8388608 leaves=0 sat=60 chosen=30 trail=30
+  ... nodes=16777216 leaves=0 sat=47 chosen=28 trail=28
+  ... nodes=25165824 leaves=0 sat=54 chosen=28 trail=28
+[noncollinear] p=31 q=6 count=0 nodes=30000001 leaves=0 cpu=10.129s hists=0
+total dp cpu time 19.241s; wrote raw.json
