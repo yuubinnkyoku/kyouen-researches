@@ -43,3 +43,14 @@ CHECK 番号重複と非 member 誤計数・破版ドラフト破棄) は PROOF 
   Glynn (1982) 一次資料確認 (K1483 §5 から継続) も未解決のまま。
 - 追加対個数の h 依存性 (偶数 h で少ない) の構造説明は未解決。
 - 一般 h への外挿はしない。次は q=2048 (h=11)。
+
+
+## K1485 による erratum と帰属確定 (2026-11-30)
+
+K1485 (research/experiments/ag2q-mono-hyperoval-oequivalence-20261130/) により、
+本項の「古典族を超える (beyond-classical)」指数は**すべて既知構成の
+正規化同値表現**と確定した (erratum)。q=1024 の全 9 指数は T2^1{2,512,1022} と T2^3{8,128,146,878,896,1016} の 2 軌道のみで完全被覆され、beyond-classical {146,1016},{878,896} は T2^3 (= x^8) 軌道の要素である。「偶数 h で追加 2 対」の観察は偶数 h で translation 軌道のみが現れ 2^3 軌道が 6 要素を持つことの構造的帰結として説明される。
+新規 hyperoval 類型は存在せず、Glynn (1982) Theorem 2.14 (h ≤ 28 は既知構成のみ)
+と完全整合 (h={5..10} の計算的確認)。判定根拠は census member 集合が
+既知構成 seed の Theorem 2.13 六変換 {n, 1/n, 1−n, 1/(1−n), n/(n−1), (n−1)/n}
+(mod q−1) 閉包と精確一致すること (probe 6 / verify 12 checks ALL_OK・2 走 byte 同一)。
