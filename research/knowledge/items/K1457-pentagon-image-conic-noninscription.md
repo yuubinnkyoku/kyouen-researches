@@ -9,7 +9,7 @@ aliases:
 - "[PROVEN・全称] 定理T' (mixed): S={P(a..d),INF,N} の 6 pentagon 点 {N, v₄=(σ₃,σ₂,σ₁), u_x=(x²+σ₁x+σ₂, x+σ₁, 1)} に非零二次形式は載れない。H(x)=F(u_x) (次数≤4・x⁴ 係数 u₁) について p₄|H ⟺ H=u₁p₄ で三角解 u₃=u₁σ₁, u₄=u₁(σ₂+σ₁²), u₅=u₁σ₃, u₂=u₁(σ₄+σ₁σ₃) (N+4 u点を通る conic は pencil 中 F₀=X²+σ₁XY+(σ₂+σ₁²)XZ+σ₃YZ+(σ₄+σ₁σ₃)Z² のみ)。第6条件 F(v₄)=u₁R、R=σ₃²+σ₁σ₂σ₃+σ₁²σ₄=Δ₄(a..d) (char 2 quartic 判別式・24 項完全一致)。相異なる ⟹ R≠0 ⟹ F=0。4 u点は conic XZ+Y²+σ₁YZ+σ₂Z² 上の点という構造も確定。"
 - "[PROVEN・全称] 主定理: H 内の非退化六角形 (K1456 §3 より N を含む) の 6 pentagon 共有点は、いかなる conic 上にも無い (より強く: 6点で値が全て0になる非零二次形式が存在しない = 6×6 Veronese 行列が正則)。iff 版: 形式が存在する ⟺ Δ₅=0 (par5) / Δ₄=0 (mixed) ⟺ パラメータ衝突。K1456 §6 EXHAUSTIVE 観察の全称証明への昇格、K1456 残務 (a) mixed q=32 全件 (35,960) も閉鎖。"
 - "[PROVEN・全称] 系 (δ塔の非停止・第1段): 非退化六角形 → W=6-arc (K1456 定理W) → W は conic 非内接 (本項) → K1455 定理D6c により W の pentagon 像は非退化。よって H 内非退化六角形から始めた δ塔は少なくとも2つの非退化 iterate を通る。第2 iterate は一般に H を離れるため、それ以降の非停止は未解決。"
-- "[PROVEN] ボーナス恒等式 (mixed): det Veronese(N, v₄, u_a..u_d) = Δ₄(a,b,c,d)²。GF(16) multiset 全件 (3,876/3,876・次数12<16 で恒等式証明) + q=32/64 数値 3,000+3,000。par5 の 6×6 Veronese 行列式は Δ₅×(非定数対称因子) (数値観察・因子の同定は開放)。par5 の 7×7 系行列列式 = Δ₅ は q=16/32/64 各500 で数値再導出 (verify V4)。"
+- "[PROVEN] ボーナス恒等式 (mixed): det Veronese(N, v₄, u_a..u_d) = Δ₄(a,b,c,d)²。GF(16) multiset 全件 (3,876/3,876・次数12<16 で恒等式証明) + q=32/64 数値 3,000+3,000。par5 の 6×6 Veronese 行列式は Δ₅×(非定数対称因子) (数値観察)。par5 の 7×7 系行列列式 = Δ₅ は q=16/32/64 各500 で数値再導出 (verify V4)。→ K1458 で両方とも全称確定: det6 = Δ₅² (非定数因子は Δ₅ 自体)、mixed Δ₄² と 7×7 系 = Δ₅ は記号恒等式、det6 = det7²。"
 relations:
 - type: extends
   target: K1456
@@ -23,6 +23,9 @@ relations:
 - type: related
   target: K1453
   note: LS/monomial hyperoval 内の pentagon 像の conic 非内接は本項では未解決 (正則 H の parabola モデル固有の閉形式を使用)。
+- type: extended_by
+  target: K1458
+  note: 残務 (c) (par5 det6 の非定数対称因子) は Δ₅ 自体と確定し、V3/V4 の数値観察 (mixed Δ₄²・7×7 系 = Δ₅) は K1458 で全称記号恒等式に昇格 (det6=det7² も確定)。
 artifacts:
 - path: research/experiments/ag2q-pentagon-conic-noninscription-20261130/PROOF.md
   role: proof
@@ -74,4 +77,5 @@ H = C₀∪{N} 内の非退化六角形 S の 6 つの部分 pentagon 共有点�
 
 - 正則 H のみ。LS/monomial hyperoval への拡張は未解決。
 - 塔の第2段以降 (H を離れた後) の非停止は未解決。
-- par5 の 6×6 Veronese 行列式 = Δ₅×(非定数対称因子) の因子同定は開放。
+- par5 の 6×6 Veronese 行列式 = Δ₅×(非定数対称因子) の因子同定は
+  K1458 で閉鎖 (因子は Δ₅ 自体、det6 = Δ₅²)。

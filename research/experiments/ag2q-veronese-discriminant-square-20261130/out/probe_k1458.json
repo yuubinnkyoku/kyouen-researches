@@ -1,0 +1,91 @@
+{
+ "checks": [
+  {
+   "desc": "par5: X == T*Y+e3 and Y == T*Z+e2 (shear identities)",
+   "detail": "",
+   "id": "S1",
+   "status": "PASS"
+  },
+  {
+   "desc": "par5: det Veronese(N, w(a..e)) == Delta5^2 EXACT (120 monomials, homog deg 20, per-var max exp 8)",
+   "detail": "terms=120",
+   "id": "S2",
+   "status": "PASS"
+  },
+  {
+   "desc": "par5: exact division det6 / Delta5 -> quotient == Delta5, remainder 0 (factor identification)",
+   "detail": "qterms=120 rem=0",
+   "id": "S3",
+   "status": "PASS"
+  },
+  {
+   "desc": "par5: det6 == D(sigma(a..e))^2 with the K1457 six-term quintic collapse D (and D == Delta5)",
+   "detail": "",
+   "id": "S4",
+   "status": "PASS"
+  },
+  {
+   "desc": "par5: det(7x7 system) == Delta5 EXACT (degree 10, 120 monomials) and det6 == det7^2",
+   "detail": "",
+   "id": "S5",
+   "status": "PASS"
+  },
+  {
+   "desc": "mixed: det Veronese(N, v4, u_a..u_d) == Delta4^2 EXACT (24 monomials, deg 12) and == R(sigma)^2",
+   "detail": "terms=24",
+   "id": "S6",
+   "status": "PASS"
+  },
+  {
+   "desc": "mixed: det of u-system (rows u_a..u_d, cols X2,Z2,XY,XZ,YZ) == Delta4*sigma3 EXACT",
+   "detail": "terms=24",
+   "id": "S7",
+   "status": "PASS"
+  },
+  {
+   "desc": "par5: numeric det6 == Delta5^2 (full q=8,16; 5000+5000 samples q=32,64), all nonzero",
+   "detail": "hexagons=14424",
+   "id": "N1",
+   "status": "PASS"
+  },
+  {
+   "desc": "mixed: numeric det6 == Delta4^2 (full q=8,16,32; 5000 samples q=64), all nonzero",
+   "detail": "hexagons=42850",
+   "id": "N2",
+   "status": "PASS"
+  },
+  {
+   "desc": "par5: numeric det(7x7 system) == Delta5 (full q=8,16; 2000 samples q=32)",
+   "detail": "cases=6424",
+   "id": "N3",
+   "status": "PASS"
+  },
+  {
+   "desc": "machinery calibration: conic+nucleus pentagon points reproduce all K1454/K1457 closed forms (q=8,16 full: par4+N, par3+INF+N, par5, par4+INF, par5+N and mixed hexagons)",
+   "detail": "cases=15134",
+   "id": "N4",
+   "status": "PASS"
+  },
+  {
+   "desc": "monomial validity table (duplicate points and collinear triples per (q,d); hyperoval iff 0 and 0)",
+   "detail": "{'q8d2': 'VALID', 'q8d4': 'VALID', 'q8d6': 'VALID', 'q16d2': 'VALID', 'q16d4': 'dup=0,col=80', 'q16d6': 'dup=0,col=80', 'q16d8': 'VALID', 'q32d2': 'VALID', 'q32d4': 'VALID', 'q32d6': 'VALID', 'q32d8': 'VALID', 'q32d16': 'VALID', 'q64d4': 'dup=0,col=1344', 'q64d8': 'dup=0,col=4032', 'q64d16': 'dup=0,col=1344', 'q64d32': 'VALID', 'q128d4': 'VALID', 'q128d6': 'VALID', 'q128d8': 'VALID', 'q128d16': 'VALID', 'q128d32': 'VALID', 'q128d64': 'VALID'}",
+   "id": "N5a",
+   "status": "PASS"
+  },
+  {
+   "desc": "monomial hexagons: every sampled 6-subset with 6 distinct pentagon points is a 6-arc with det6 != 0 (full q=8 d=4,6; samples q=32 d=2/4/6/16, q=64 d=32, q=128 d=6)",
+   "detail": "{'q128d6': 'checked=5000 pentagon_coincident=43 nondef=0 bad=0', 'q32d16': 'checked=3000 pentagon_coincident=2486 nondef=0 bad=0', 'q32d2': 'checked=3000 pentagon_coincident=2458 nondef=0 bad=0', 'q32d4': 'checked=10000 pentagon_coincident=348 nondef=0 bad=0', 'q32d6': 'checked=10000 pentagon_coincident=371 nondef=0 bad=0', 'q64d32': 'checked=2000 pentagon_coincident=1816 nondef=0 bad=0', 'q8d4': 'checked=210 pentagon_coincident=84 nondef=0 bad=0', 'q8d6': 'checked=210 pentagon_coincident=84 nondef=0 bad=0'}",
+   "id": "N5b",
+   "status": "PASS"
+  },
+  {
+   "desc": "count cross-checks: C(10,6)=210",
+   "detail": "",
+   "id": "N6",
+   "status": "PASS"
+  }
+ ],
+ "experiment": "ag2q-veronese-discriminant-square-20261130",
+ "kit": "probe_k1458.py",
+ "summary": "14/14 PASS"
+}
