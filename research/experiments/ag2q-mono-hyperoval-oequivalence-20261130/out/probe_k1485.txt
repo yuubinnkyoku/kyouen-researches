@@ -1,0 +1,13 @@
+CHECK 01 q=32: census (11) == 6-fold closure of known seeds (11); missing=[] extra=[]: OK
+  q=32 h=5 orbits(3): T2^1:{2,16,30} T2^2:{4,8,10,22,24,28} Segre:{6,26}
+CHECK 02 q=64: census (3) == 6-fold closure of known seeds (3); missing=[] extra=[]: OK
+  q=64 h=6 orbits(1): T2^1:{2,32,62}
+CHECK 03 q=128: census (23) == 6-fold closure of known seeds (23); missing=[] extra=[]: OK
+  q=128 h=7 orbits(5): T2^1:{2,64,126} T2^2:{4,32,42,86,96,124} T2^3:{8,16,18,110,112,120} Segre:{6,22,52,76,106,122} Glynn:{20,108}
+CHECK 04 q=256: census (9) == 6-fold closure of known seeds (9); missing=[] extra=[]: OK
+  q=256 h=8 orbits(2): T2^1:{2,128,254} T2^3:{8,32,74,182,224,248}
+CHECK 05 q=512: census (27) == 6-fold closure of known seeds (27); missing=[] extra=[]: OK
+  q=512 h=9 orbits(5): T2^1:{2,256,510} T2^2:{4,128,170,342,384,508} T2^4:{16,32,34,478,480,496} Segre:{6,86,102,410,426,506} Glynn:{46,100,160,352,412,466}
+CHECK 06 q=1024: census (9) == 6-fold closure of known seeds (9); missing=[] extra=[]: OK
+  q=1024 h=10 orbits(2): T2^1:{2,512,1022} T2^3:{8,128,146,878,896,1016}
+PROBE K1485 ALL_OK checks=6
