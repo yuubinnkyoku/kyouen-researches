@@ -11,6 +11,7 @@ relations:
   - {type: related, target: K1492, note: "K1492のblocking set検証器群に対し、GF(4)/GF(8)を含む独立実装（w39.js/w39gf.js）による族全件blocking検証bad=0を追加"}
   - {type: extended_by, target: K1500, note: "q=9 (GF(9)) の全目標表（37,638,000インスタンス・X=1,977,669・13軌道・恒等式EXACT）と「空軌道は定理の2つちょうど」のq=9検証、q=3の追加空軌道={e2,e2+e3}の特定がK1500で確定"}
   - {type: extended_by, target: K1502, note: "t.i. 直線交叉補題（1 ≤ |ℓ∩B| ≤ q−1、全称証明）により小q追加空軌道の機構（q−1<3では3点交叉不可能）が証明され、q=3の追加空軌道 {z,z+p} の空性が系として導出。また本項の根拠節のインスタンス数誤記（q=8）が erratum として訂正された"}
+  - {type: extended_by, target: K1504, note: "X（0含有 distinct 集合総数）に新規閉式 X(q) = (q²+q)(q²+q−1)(2^{q−1}−1−q+q/(q+1))（q≥3）が与えられた。q=2,3,4,5,7,8 は本項/K1500 の列挙値、q=9 は出版値 1,977,669 と完全一致（q=9 の再列挙不要で検証済み）。クラス別計数 b も閉式化され、空軌道 {e2,e1}/{e2,e0} は全クラスで n_i^{(c)}=0（クラスを問わず空）であることが追加検証された。q=11 は X=17,515,355 と予測"}
 artifacts:
   - {path: research/experiments/w39-pencil-orbit-targets-20261201/PROOF.md, role: proof, note: "空軌道定理の証明（B=A∪M分解と7パターン場合分け、全ケース矛盾）。全素数冪qに対する全称証明"}
   - {path: research/experiments/w39-pencil-orbit-targets-20261201/w39.js, role: solver, note: "素体版独立実装: 盤構成（K1489正規化ラベリング）、G0ペア軌道BFS、pencil族全列挙・blocking全件検証"}

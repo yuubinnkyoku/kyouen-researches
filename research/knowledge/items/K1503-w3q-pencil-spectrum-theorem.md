@@ -9,6 +9,7 @@ relations:
   - {type: extends, target: K1502, note: "K1502 の限界「|ℓ∩B| 分布の対称性は観察・未説明」を解決。系2 として hist[t]=hist[q−t] (2≤t≤q−2) が全称証明された（through-r bin（値 q−k）と through-x0 bin（値 k）が各インスタンスちょうど q 本ずつという機構）。系3 で signature(k)=signature(q−k) も証明（q=5:2種・q=7:3種・q=8:4種の per-set 観察を説明）。系4 で q=2 sharp（K1502 系A）も再導出"}
   - {type: extends, target: K1490, note: "K1490 pencil構成の直線交叉構造の完全決定。上界 q−1（K1502）の達成局面が列挙され、c=q−1 は span(r,x0) ちょうど1本・c=q−k は r を通る残り q 本・c=k は x0 を通る残り q 本・残り NL−2q−1 本は c=1"}
   - {type: related, target: K1499, note: "族インスタンスの構造補題。K1499 の A∪M 分解（F1–F7）と K1502 の A/M純粋性を前提に用いる。a_k（k別0含有distinct集合数）の値 q=5..9 を適合表で新規に決定"}
+  - {type: extended_by, target: K1504, note: "次課題「a_k の閉式」が K1504 で解決。結果は予想と異なる形: 個別の a_k は存在せず、K1504 定理A（root-swap complement duality: B(r,x0,S)=B(x0,r,F_q∖S)・対合）により全 distinct 集合が param k と q−k の両方の生成タプルを持ち a_k=a_{q−k}（同一集合）。本項の hist-fit 値（「a_k 和」と表記）はクラス計数 b_{k,q−k}=a_k=a_{q−k} の解釈に修正（数値は不変）。接続節の a_k↔n_i 写像も n_i^{(c)} クラス細分とクラス別恒等式 Σ|O_i|n_i^{(c)}=b_c·C(K−1,2) として実現（q=5/q=7 全軌道 EXACT）"}
 artifacts:
   - {path: research/experiments/w42-spectrum-theorem-20261201/w42-PROOF.md, role: proof, note: "完全証明: 補題S1（span(r,x0)は常にt.i.）・S2（through-r spectrum: 1本q−1+q本q−k）・S3（through-x0のq本は全m_hに各1点）・S4（2本のmに当たる直線はx0を通る）・S5（計数: q(q+1)本/m_i、q²本シングルトン）・定理・系1–5"}
   - {path: research/experiments/w42-spectrum-theorem-20261201/README.md, role: manifest, note: "再現手順・結果表・sha256・開示（sandboxリセット後の再列挙）"}
@@ -51,10 +52,10 @@ artifacts:
 ## 限界・未検証
 
 - 族インスタンスへの定理（分類予想は不使用）。0含有 distinct 集合での per-set 検証は点推移性により同型類を被覆。
-- a_k（k 別 0含有 distinct 集合数）の閉式は未導出（次課題。q=9 の a_1+a_8=7209 など）。k と q−k の区別なしでは決まらない（signature が同一のため、q≤7 の既知データでは分離不能）。
+- 【K1504で解決済み】a_k（k 別 0含有 distinct 集合数）の閉式: 個別の a_k は存在しないことが K1504 定理A・系A1 で証明された（全 distinct 集合が param k と q−k の両方を持ち a_k=a_{q−k}・同一集合）。本項の hist-fit 値はクラス計数 b_{k,q−k} で、K1504 が閉式（b_{1,q−1}=q²(q²+q−1)、b_{k,q−k}=(q²+q)(q²+q−1)C(q,k)、b_{q/2}=…C(q,q/2)/2）を導出し q=3..9 の全数値と一致。「k と q−k の分離不能」の正体はこの双対性だった。
 - q=8/q=9 の per-set 署名走査は未実施（sandbox リセットで q=8 の走査結果を喪失。global 適合で検証代替。q=9 は計算量約1.98M×820）。
 - 11×11標準空盤・19 roots・二石root {60,27}・第三手 {100,108}・全closure class は全時点UNKNOWN・verdict不消費。
 
 ## 接続
 
-- a_k の閉式（あるいは軌道別 n_i との関係）が次の高速レーン候補。K1499 の n_i 表との間に a_k ↔ n_i の写像（0含有集合の代表三重組 {0,a,b} の軌道別計数）が存在し、本定理で per-set signature が k に（q−k と共通で）決まるため、n_i の構造が signature ごとに分解できる可能性がある。
+- 【K1504で解決済み】a_k の閉式と a_k↔n_i 写像は K1504 で完了（クラス細分 n_i^{(c)}、クラス別恒等式 Σ|O_i|n_i^{(c)}=b_c·C(K−1,2)、q=5 は 9/9・q=7 は 11/11 軌道で出版 n_i と完全一致・恒等式 EXACT）。次は q=11, 13 での軌道表検証（長期レーン規模）と、K1504 が予測する X(11)=17,515,355 の列挙照合。
