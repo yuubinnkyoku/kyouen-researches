@@ -9,6 +9,7 @@ relations:
   - {type: extends, target: K1516, note: "|G0|=q⁴(q²−1)・l·κ一意分解・keyサイズ閉形式（K1516-w49）をorbit-stabilizerに代入するだけで本表が出る。閉形式は全称（証明は形式的）。w50.jsは全要素列挙による独立数値検証。"}
   - {type: related, target: K1507, note: "key分類・t-class・A/B型点軌道（補題1）をそのまま使用。P1/P4ペアはA型+B型の組なのでG0要素は2点を交換できない（全称、w50 O2）。"}
   - {type: related, target: K1511, note: "点安定化群 Stab(e2)=q³(q−1), Stab(e1)=q(q²−1), Stab(p0)=q⁴(q²−1) を再検証（一致）。"}
+  - {type: extended_by, target: K1522, note: "観察O1（swap∈{0,fix}と出現パターン）とO3（順序対位数）がw51で全称証明され定理化。swap集合は明示族として完全決定（P2/P3/P5常時、P1/P4なし、P6は標数2のみ）。"}
 artifacts:
   - {path: research/experiments/w50-pair-stabilizer-orders-20261201/w50-PROOF.md, role: proof, note: "系の導出（形式的）、O1 swap則・O2 P1/P4非swap全称証明・O3 順序対位数表、大域整合Σ|G0|/|Stab|=C(q³+q²+q,2)、次候補。"}
   - {path: research/experiments/w50-pair-stabilizer-orders-20261201/w50.js, role: verifier, note: "依存なし単一ファイル検証器。G0全要素列挙で各key代表ペアのfix/swap・点stab・軌道サイズ総和を検証。Node.js。"}
