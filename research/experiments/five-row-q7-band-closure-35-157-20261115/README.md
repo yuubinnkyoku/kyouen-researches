@@ -124,3 +124,26 @@ witness 幅 {7..18}（K0808..K0815 系）・witness-free {19..35}（class-split 
 K0849 含む）・m≥158 witness-free（K0332 全称上界・証明済み）と合わせて
 **M_{5,7} = 19 が exact に決着**する（w=5 初・q=w+2 帯では (6,8) に次ぐ例）。
 SAT 幅が出た場合はそこで停止し、witness を dual-verify して下界更新として記録する。
+
+- **2026-12-01: レジューム（高速レーン）。m=61 の喪失 record を復元し、m=85..87 を完走（88 進行中）。**
+  - **環境再構成**: genfast3.js（main の six-row-q8-band-closure kit と同一 blob・sha256 `07265e61...`）・
+    sat.js/sat2.js（3 kit で同一 sha・`fcc0cfd8...`/`14ceb854...`）・kissat 4.0.4（md5
+    `3a5eba830aa6008a604fcc9bbe99a325` 公式 binary・出版 pin と一致）。
+  - **較正**: m=35 def CNF 再生成（vars 9604・clauses 34349・curves 244・meta 完全一致）→
+    kissat 再実行 **conflicts 2,809,004 が出版 record と bit-exact 一致**（3環境目の決定性錨）。
+  - **m=61 record の復元**: m=61 は README 進捗に conflicts 3,353,888 と記録されたまま
+    record/raw が環境リセットで喪失していた。再測定の結果 **UNSAT・conflicts 3,353,888 が
+    README 記載値と全桁一致**し record を復元した（curves 528 = 予測表一致）。
+    これで witness-free 幅 {19..84} の全幅が record 裏付け済みに戻った。
+  - **帯掃引の再開 m=85..**: rowfixed 3クラス（rowY=2,1,0）split-first・直列実行
+    （CAP=1500・旧230s cap では rY=1/0 が cap に届くため引き上げ）。
+    m=85: rY2 131,693 / rY1 2,326,093 / rY0 1,463,601・m=86: 141,077 / 1,953,404 /
+    1,494,437・m=87: 141,351 / 1,987,253 / 1,523,161・いずれも UNSAT・curves は
+    全て第三系予測表と一致（877/894/911/928）。**witness-free 幅は {19..87} に拡大**
+    （m=88 以降掃引継続中）。
+  - **開示**: 旧230s cap での暫定 INDET 行（85/1 2,226,225・86/1 1,050,848・
+    86/0 1,134,244・87/1 871,425・いずれも rc=124）は、環境のCPU総枠で並行 solver が
+    SIGTERM/timeout を受けていた期間の artifact であり、決着 UNSAT run に置き換えた
+    （並行実行は本環境で禁止・以後直列のみ）。85/1 の決着 run は CPU 競合下で完走したが
+    UNSAT 判定と process-time 245.55s は有効（kissat は自process時間を計上）。
+    決定論的再現として 85/1 は独立 2 run が conflicts 2,326,093 で完全一致した。
