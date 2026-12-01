@@ -28,7 +28,7 @@ closure class remain UNKNOWN.** Nothing here decides the game.
 
 Gate: 4 fresh-cold passes each, node-exact 4/4, 15M budget, no truncation.
 third_impl.js pair agrees on result and node counts for every row. Raw sha variety
-(k189/k192/k194/k195/k197) is wall_s-only bookeelping (replay row field plus the
+(k189/k192/k194/k195/k197) is wall_s-only bookkeeping (replay row field plus the
 `# replay_done ... wall_s=N` comment line); all other bytes identical.
 
 - k188 = s5 91746 `1158058423066034176:0` legal 82 LOSS(2) 3,618,287 = 24.1% (raws 077f7073 x4, input b1c1d674, third 4,143,095/2,368,875, tt 356,331)
@@ -75,7 +75,7 @@ free_now 39, excluded 390, closure classes 792, closure_classes_first EMPTY, joi
 greedy union 41,005. Class 5473 unknown_now 48 -> 41 (k190-end) -> 41 (k197-end
 worklist view: 41 after the ten k188..k197 rows; the k190-end view was 48 because only
 k188..k190 were then chained). Next worklist heads (all class 5473): k198 = s5 164711
-`1158058422931849216:0` legal 89, k199 = s5 167624 `1158058422931881984:2` legal 76,
+`1158058422931849216:0` legal 89, k199 = s5 167624 `1158058422931881984:0` legal 76,
 k200 = s5 170359 `1158058422936010752:0` legal 90.
 
 ## Measurements k198..k213 (16 rows, class 5473 frontier; includes the first frontier WIN)
@@ -99,7 +99,7 @@ replay field); all computational bytes identical.
 - k209 = s5 203504 `1152921504606846984:1168` legal 91 LOSS(2) 2,486,526 = 16.6% (raws 7771b7e8 x4, input d205a19c, third 2,825,279/1,633,378, tt 26,792)
 - k210 = s5 203505 `1152921504606912512:1168` legal 74 LOSS(2) 1,580,948 = 10.5% (raws 2255135c x4, input 337acf19, third 1,754,322/1,140,130, tt 350)
 - k211 = s5 203506 `1152921504606846992:1168` legal 91 LOSS(2) 2,018,368 = 13.5% (raws 3c20c6c7 x4, input 22acc6e7, third 2,272,099/1,389,046, tt 4,667)
-- k212 = s5 203507 `1158058422931816448:16` legal 84 LOSS(2) 1,953,549 = 13.0% (raws b4f2367d x4, input 8da316bf, third 20180,791/1,376,583, tt 2,694)
+- k212 = s5 203507 `1158058422931816448:16` legal 84 LOSS(2) 1,953,549 = 13.0% (raws b4f2367d x4, input 8da316bf, third 2,180,791/1,376,583, tt 2,694)
 - k213 = s5 203508 `1194087219950780416:0` legal 82 LOSS(2) 2,325,785 = 15.5% (raws 47fdcd9e x4, input acba43a4, third 2,634,425/1,553,890, tt 13,771)
 
 ### Worklist legal-count staleness found at k202
@@ -108,7 +108,7 @@ The k197-end worklist declares legal 83 for s5 177219 `1158058422948593664:0`, b
 board's derived legal count is 76: third_impl.js refuses the declared value
 ("legal count mismatch: derived=76 declared=83") and the gate produces the identical
 node count 1,834,619 with either declaration (the gate derives legality itself; the
-input declaration is metadata only). The worklist `legan` column inherits the value
+input declaration is metadata only). The worklist `legal` column inherits the value
 stored in the dependency graph and is therefore not always board-accurate. The k202 row
 above is recorded with legal 76. Consumers should treat worklist `legal` as advisory.
 
