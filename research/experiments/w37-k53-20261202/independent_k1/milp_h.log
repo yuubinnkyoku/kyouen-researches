@@ -1,0 +1,7 @@
+[H] 343 vertices, 8232 edges, degree [48]
+[H] line intersections with H by size: {0: 8, 7: 392}; 392 clique rows of size >= 3
+[LP-H] edge relaxation optimum = 171.5 (status 0)
+[LP-H] edge+line-clique relaxation optimum = 48.99999999999973 (status 0)
+[MILP-H] {"status": 1, "message": "Time limit reached. (HiGHS Status 13: Time limit reached)", "seconds": 1100.05, "n": 343, "rows": 8624, "clique_rows": 392, "value": 32, "mip_dual_bound": -45.0, "upper_bound_on_value": 45.0, "mip_gap": 0.40625, "node_count": 68609}
+[MILP-H] reported solution independent in H: True (size 32)
+[witness] 33 pairwise non-collinear points of W(3,7); K(1) >= 33

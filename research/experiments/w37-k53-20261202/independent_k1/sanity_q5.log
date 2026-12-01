@@ -1,0 +1,7 @@
+[q5] {'q': 5, 'points': 156, 'lines': 156, 'seconds_build': 0.31, 'points_per_line': [6], 'lines_per_point': [6], 'degrees': [30], 'incidences': 936, 'lambda': [4], 'mu': [6]}
+[q5] H: 125 vertices, 1500 edges, degree [24]
+[q5] pre-existing 18-point witness valid: True (bad pair None)
+[q5] 150 line-clique rows, sizes [5]
+[q5 MILP] {"status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "seconds": 30.52, "n": 125, "rows": 1650, "clique_rows": 150, "value": 17, "mip_dual_bound": -17.000000000020318, "upper_bound_on_value": 17.000000000020318, "mip_gap": 0.0, "node_count": 10455}
+[q5] alpha(H) = 17 -> K(1) = 18 (expected 18)
+[done] {"H_edges": 1500, "H_vertices": 125, "K1": 18, "alpha_H": 17, "board": {"degrees": [30], "incidences": 936, "lambda": [4], "lines": 156, "lines_per_point": [6], "mu": [6], "points": 156, "points_per_line": [6], "q": 5, "seconds_build": 0.31}, "expected_K1": 18, "matches_previous_experiment": true, "milp": {"clique_rows": 150, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "mip_dual_bound": -17.000000000020318, "mip_gap": 0.0, "n": 125, "node_count": 10455, "rows": 1650, "seconds": 30.52, "status": 0, "upper_bound_on_value": 17.000000000020318, "value": 17}, "w18_witness_valid": true}

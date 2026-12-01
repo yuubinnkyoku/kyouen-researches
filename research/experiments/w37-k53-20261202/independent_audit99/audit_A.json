@@ -1,0 +1,39 @@
+{
+ "q3": {
+  "census": {
+   "spread_size": 10,
+   "class_sizes": [
+    4
+   ],
+   "blocking_transversals": 0,
+   "transversal_extra_pairs": 720,
+   "census_count": 360,
+   "histograms": {
+    "{1: 36, 2: 4}": 360
+   },
+   "point_incidence_set": [
+    99
+   ],
+   "line_1secant_total": 12960,
+   "line_2secant_total": 1440,
+   "global_min": 11,
+   "global_min_hist": {
+    "1": 36,
+    "2": 4
+   }
+  },
+  "dp_vs_census": {
+   "pencils": 240,
+   "eq_incidence": 1440,
+   "eq_distinct": 360,
+   "eq_distinct_equals_census": true,
+   "census_minus_eq": 0,
+   "eq_minus_census": 0,
+   "sets_per_pencil_count_set": [
+    4
+   ],
+   "incidence_sum": 1440,
+   "incidence_expected": 1440
+  }
+ }
+}

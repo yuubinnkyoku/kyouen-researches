@@ -1,0 +1,59 @@
+{
+ "f0": {
+  "min": 29,
+  "status": "status=0",
+  "hist": {
+   "1": 145,
+   "2": 5,
+   "3": 5,
+   "4": 1
+  }
+ },
+ "f1": {
+  "distribution": {
+   "30": 100
+  },
+  "runs": 100,
+  "statuses": [
+   "status=0"
+  ],
+  "sample": [
+   {
+    "z": 36,
+    "min_with_z": 30,
+    "status": "status=0"
+   },
+   {
+    "z": 37,
+    "min_with_z": 30,
+    "status": "status=0"
+   },
+   {
+    "z": 38,
+    "min_with_z": 30,
+    "status": "status=0"
+   },
+   {
+    "z": 39,
+    "min_with_z": 30,
+    "status": "status=0"
+   },
+   {
+    "z": 40,
+    "min_with_z": 30,
+    "status": "status=0"
+   }
+  ]
+ },
+ "f2": {
+  "distribution": {
+   "31": 4950
+  },
+  "runs": 4950,
+  "expected_runs": 4950,
+  "partial": false,
+  "statuses": [
+   "status=0"
+  ]
+ }
+}

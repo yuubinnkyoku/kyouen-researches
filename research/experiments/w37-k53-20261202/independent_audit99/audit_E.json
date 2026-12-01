@@ -1,0 +1,81 @@
+{
+ "q2": {
+  "edge_lemma": {
+   "n_outside": 4,
+   "counts": [
+    2
+   ],
+   "ok": true,
+   "percomp": true
+  },
+  "unions": {
+   "1pencil": {
+    "size": 7,
+    "min": 6,
+    "status": "status=0"
+   },
+   "2collinear": {
+    "size": 11,
+    "min": 5,
+    "status": "status=0"
+   },
+   "2noncoll": {
+    "size": 11,
+    "min": 6,
+    "status": "status=0"
+   },
+   "3noncoll": {
+    "size": 15,
+    "min": 5,
+    "status": "status=0"
+   },
+   "3star": {
+    "size": 15,
+    "min": 5,
+    "status": "status=0"
+   }
+  }
+ },
+ "q3": {
+  "edge_lemma": {
+   "n_outside": 18,
+   "counts": [
+    3
+   ],
+   "ok": true,
+   "percomp": true
+  },
+  "unions": {
+   "1pencil": {
+    "size": 13,
+    "min": 12,
+    "status": "status=0"
+   },
+   "2collinear": {
+    "size": 22,
+    "min": 11,
+    "status": "status=0"
+   },
+   "2noncoll": {
+    "size": 22,
+    "min": 12,
+    "status": "status=0"
+   },
+   "3noncoll": {
+    "size": 31,
+    "min": 12,
+    "status": "status=0"
+   },
+   "3star": {
+    "size": 31,
+    "min": 11,
+    "status": "status=0"
+   },
+   "4star": {
+    "size": 40,
+    "min": 11,
+    "status": "status=0"
+   }
+  }
+ }
+}

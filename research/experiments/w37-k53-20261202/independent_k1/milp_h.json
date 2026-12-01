@@ -1,0 +1,25 @@
+{
+ "K1_exact": null,
+ "K1_lower_bound": 33,
+ "K1_upper_bound": 46,
+ "alpha_H": null,
+ "alpha_H_best": 32,
+ "lp_edge_clique_optimum": 48.99999999999973,
+ "lp_edge_optimum": 171.5,
+ "milp": {
+  "clique_rows": 392,
+  "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+  "mip_dual_bound": -45.0,
+  "mip_gap": 0.40625,
+  "n": 343,
+  "node_count": 68609,
+  "rows": 8624,
+  "seconds": 1100.05,
+  "status": 1,
+  "upper_bound_on_value": 45.0,
+  "value": 32
+ },
+ "per_k": [],
+ "reconstructed_from_log": true,
+ "witness_size": 33
+}

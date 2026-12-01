@@ -1,0 +1,120 @@
+{
+ "q5_dp": {
+  "perp": [
+   31
+  ],
+  "inter": [
+   6
+  ],
+  "D": [
+   56
+  ],
+  "U": [
+   25
+  ],
+  "W": [
+   25
+  ],
+  "ncomp": [
+   5
+  ],
+  "shape": [
+   [
+    5,
+    5,
+    25
+   ]
+  ],
+  "eqsize": [
+   29
+  ],
+  "eqblocking": true,
+  "minvc": [
+   2
+  ],
+  "distinct_29sets": 50700,
+  "incidence": 70200
+ },
+ "q5_histograms": {
+  "{1: 145, 2: 5, 3: 5, 4: 1}": 46800,
+  "{1: 150, 4: 6}": 3900
+ },
+ "q5_E": {
+  "10460": 46800,
+  "11190": 3900
+ },
+ "tau_attempt": {
+  "min": 29,
+  "status": "status=1"
+ },
+ "board_witness": {
+  "n": 156,
+  "m": 156,
+  "lsizes": [
+   6
+  ],
+  "pdeg": [
+   6
+  ],
+  "w29_size": 29,
+  "w29_blocking": true,
+  "w29_hist": {
+   "1": 145,
+   "2": 5,
+   "3": 5,
+   "4": 1
+  }
+ },
+ "k1509_unions_q5": {
+  "1pencil": {
+   "desc": "perp(0)",
+   "size": 31,
+   "min": 30,
+   "status": "status=0"
+  },
+  "2collinear": {
+   "desc": "perp(0)|perp(6)",
+   "size": 56,
+   "min": 29,
+   "status": "status=0"
+  },
+  "2noncoll": {
+   "desc": "perp(0)|perp(1)",
+   "size": 56,
+   "min": 30,
+   "status": "status=0"
+  },
+  "3star": {
+   "desc": "star of 3 on L",
+   "size": 81,
+   "min": 29,
+   "status": "status=0"
+  },
+  "4star": {
+   "desc": "star of 4 on L",
+   "size": 106,
+   "min": 29,
+   "status": "status=0"
+  },
+  "5star": {
+   "desc": "star of 5 on L",
+   "size": 131,
+   "min": 29,
+   "status": "status=0"
+  },
+  "3noncoll": {
+   "desc": "perp(0)|perp(1)|perp(2)",
+   "size": 81,
+   "min": 30,
+   "status": "status=0"
+  }
+ },
+ "edge_lemma_q5": {
+  "n_outside": 100,
+  "counts": [
+   5
+  ],
+  "ok": true,
+  "percomp": true
+ }
+}
