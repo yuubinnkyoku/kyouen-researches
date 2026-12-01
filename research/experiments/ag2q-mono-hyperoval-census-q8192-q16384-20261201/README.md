@@ -1,0 +1,14 @@
+# 単項 hyperoval 指数センサス q=8192 / q=16384（2026-12-01）
+
+K1488（q=2048/4096）の直接延長。K1482 slope-injectivity 補題ベースの
+全指数センサスを h=13・h=14 に適用し、帰属を既知構成（translation・Segre・
+Glynn）の六変換閉包と両方向で照合した。
+
+- 結果: **q=8192 は 51 指数（beyond-classical なし・h=11 に続く）**、
+  **q=16384 は 15 指数（conjecture E (K1486) の h=14 検証成立・translation のみ）**
+- 手法・検証: PROOF.md 参照。実装は K1488 kit の census_a.js/census_b.js を
+  多項式引数のみ変更（canary 回帰 5 件すべて出版表と一致・両実装 2 走 byte 同一・
+  第3チャンネル bad=0）
+- 帰属: attribution_h13.js / attribution_h14.js（q−1 上の純整数論）
+
+再現: `sh run_all.sh`（node 必要・全体で 1 分強）。

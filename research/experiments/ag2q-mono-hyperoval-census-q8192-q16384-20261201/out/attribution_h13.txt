@@ -1,0 +1,17 @@
+census six-closed=true
+translation union size=33 (N(13)=3+6(phi(13)/2-1)=33 expected)
+segre closure=[6,1366,1638,6554,6826,8186]
+glynn h=13: sigmaExp=7 gammaExp=10 sigma=128 gamma=1024 sigma+gamma=1152 3sigma+4=388
+closure(sigma+gamma)=[904,1152,2384,5808,7040,7288]
+closure(3sigma+4)=[190,388,2688,5504,7804,8002]
+SG==3s4 merge: false
+attribution size=51
+census-minus-families (beyond-classical) = []
+families-minus-census (must be empty) = []
+attribution exact (both directions): true
+transOrbit seed=2 size=3 [2,4096,8190]
+transOrbit seed=4 size=6 [4,2048,2730,5462,6144,8188]
+transOrbit seed=8 size=6 [8,1024,1170,7022,7168,8184]
+transOrbit seed=16 size=6 [16,512,546,7646,7680,8176]
+transOrbit seed=32 size=6 [32,256,2378,5814,7936,8160]
+transOrbit seed=64 size=6 [64,128,130,8062,8064,8128]
