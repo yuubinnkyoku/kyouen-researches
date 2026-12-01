@@ -1,4 +1,4 @@
-# n11 k283-end chain reconstruction from published logs + k284..k292 scratches + k283-end refresh - FORTY-EIGXTH HOST (2026-12-01)
+# n11 k283-end chain reconstruction from published logs + k284..k292 scratches + k283-end refresh - FORTY-EIGHTH HOST (2026-12-01)
 
 Standard 11x11 empty board: **UNKNOWN**. Every 19 central-reply roots,
 both second stones {60, 27}, both third replies {100, 108}, and all
@@ -54,7 +54,7 @@ fresh-cold passes (one process per pass), plus a two-implementation
 third_impl.js (08ea958f) pair at cap 15000000, memo-power 22.
 
 | row | target | key | legal | verdict | gate nodes | third pair nodes | third tt | csv sha |
-|-----|--------|-----|-------|---------|-----------|------------------|---------|----------|
+|-----|--------|-----|-------|---------|-----------|------------------|----------|---------|
 | k284 | s5 561369 | 1152921504606994432:264 | 85 | WIN(1) | 7,883,431 | 9,202,129 | 5,007,842 | d8ca4417 |
 | k285 | s5 561384 | 1152921504606986240:264 | 88 | WIN(1) | 8,604,542 | 10,163,516 | 5,969,213 | 63b6605c |
 | k286 | s5 561412 | 1152921504640532480:264 | 87 | WIN(1) | 6,525,077 | 7,580,729 | 3,387,097 | 21485f47 |
