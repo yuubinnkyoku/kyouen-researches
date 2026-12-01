@@ -1,0 +1,6 @@
+[Q(4,5)] verify: {'n_points': 156, 'n_lines': 156, 'line_sizes': [6], 'deg_per_point': [6], 'max_pair_multiplicity': 1, 'predicted_n_points': 156, 'predicted_n_lines': 156, 'axiom_violations': 0, 'nonincident_pairs_with_no_collinear_point': 0, 'ok': True}
+[Q(4,5)] double-pencil summary: {"q": 5, "perp_size": 31, "inter_size": 6, "inter_is_line": true, "D_size": 56, "D_formula_2q2_q_1": 56, "U_size": 25, "W_size": 25, "base_line_points_forced": 4, "base_line_points_not_forced": 0, "expected_forced_q_minus_1": 4, "UW_edges": 125, "UW_degU_set": [5], "UW_degW_set": [5], "UW_regular": true, "UW_n_components": 1, "UW_component_sizes": [50], "UW_expected_q_components_of_2q": [5, 10], "UW_components_as_Kab": [[25, 25, 125, false]], "UW_all_components_Kqq": false, "UW_is_disjoint_union_of_Kqq": false, "UW_perfect_matching_exists": true, "component_sizes": [50]}
+[Q(4,5)] tau(perp(x))=30  tau(D)=30  status=0
+[Q(4,5)] tau(global)=26 bound=25.99999999999997 gap=0.0 wall=2.5s
+[Q(4,5)] all collinear pairs: n=200 tau_D dist={30: 200} wall=67.2s
+WROTE out_Q4_5.json

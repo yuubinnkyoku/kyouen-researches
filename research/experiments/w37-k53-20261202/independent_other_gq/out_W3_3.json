@@ -1,0 +1,434 @@
+{
+ "name": "W(3,3)",
+ "s": 3,
+ "t": 3,
+ "verify": {
+  "n_points": 40,
+  "n_lines": 40,
+  "line_sizes": [
+   4
+  ],
+  "deg_per_point": [
+   4
+  ],
+  "max_pair_multiplicity": 1,
+  "predicted_n_points": 40,
+  "predicted_n_lines": 40,
+  "axiom_violations": 0,
+  "nonincident_pairs_with_no_collinear_point": 0,
+  "ok": true
+ },
+ "double": {
+  "q": 3,
+  "line": [
+   [
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    1,
+    1,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    1
+   ],
+   [
+    1,
+    1,
+    0,
+    2
+   ]
+  ],
+  "perp_size": 13,
+  "inter_size": 4,
+  "inter_is_line": true,
+  "D_size": 22,
+  "D_formula_2q2_q_1": 22,
+  "U_size": 9,
+  "W_size": 9,
+  "base_line_points_forced": 2,
+  "base_line_points_not_forced": 0,
+  "expected_forced_q_minus_1": 2,
+  "UW_edges": 27,
+  "UW_degU_set": [
+   3
+  ],
+  "UW_degW_set": [
+   3
+  ],
+  "UW_regular": true,
+  "UW_n_components": 3,
+  "UW_component_sizes": [
+   6,
+   6,
+   6
+  ],
+  "UW_expected_q_components_of_2q": [
+   3,
+   6
+  ],
+  "UW_components_as_Kab": [
+   [
+    3,
+    3,
+    9,
+    true
+   ],
+   [
+    3,
+    3,
+    9,
+    true
+   ],
+   [
+    3,
+    3,
+    9,
+    true
+   ]
+  ],
+  "UW_all_components_Kqq": true,
+  "UW_is_disjoint_union_of_Kqq": true,
+  "UW_perfect_matching_exists": true,
+  "component_sizes": [
+   6,
+   6,
+   6
+  ]
+ },
+ "tau_perp_x": {
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "n_candidates": 13,
+  "tau": 12,
+  "dual_bound": 12.0,
+  "gap": 0.0
+ },
+ "tau_perp_x_sol": [
+  [
+   0,
+   1,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   0,
+   1
+  ],
+  [
+   0,
+   1,
+   0,
+   2
+  ],
+  [
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0,
+   1
+  ],
+  [
+   1,
+   0,
+   0,
+   2
+  ],
+  [
+   1,
+   1,
+   0,
+   0
+  ],
+  [
+   1,
+   1,
+   0,
+   1
+  ],
+  [
+   1,
+   1,
+   0,
+   2
+  ],
+  [
+   1,
+   2,
+   0,
+   0
+  ],
+  [
+   1,
+   2,
+   0,
+   1
+  ],
+  [
+   1,
+   2,
+   0,
+   2
+  ]
+ ],
+ "tau_D": {
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "n_candidates": 22,
+  "tau": 11,
+  "dual_bound": 11.0,
+  "gap": 0.0
+ },
+ "tau_global": {
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "n_candidates": 40,
+  "tau": 11,
+  "dual_bound": 10.999999999999975,
+  "gap": 0.0,
+  "wall": 0.28049659729003906
+ },
+ "tau_global_sol": [
+  [
+   0,
+   0,
+   1,
+   2
+  ],
+  [
+   0,
+   1,
+   0,
+   1
+  ],
+  [
+   0,
+   1,
+   1,
+   1
+  ],
+  [
+   0,
+   1,
+   2,
+   0
+  ],
+  [
+   1,
+   0,
+   0,
+   2
+  ],
+  [
+   1,
+   0,
+   1,
+   0
+  ],
+  [
+   1,
+   0,
+   1,
+   1
+  ],
+  [
+   1,
+   1,
+   0,
+   1
+  ],
+  [
+   1,
+   1,
+   1,
+   0
+  ],
+  [
+   1,
+   1,
+   1,
+   1
+  ],
+  [
+   1,
+   2,
+   0,
+   0
+  ]
+ ],
+ "all_pairs": {
+  "n_pairs": 240,
+  "tau_D_distribution": {
+   "11": 240
+  },
+  "wall": 14.331103086471558
+ },
+ "all_pairs_samples": [
+  {
+   "pair": [
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ]
+   ],
+   "D_size": 22,
+   "tau_D": 11,
+   "status": 0
+  },
+  {
+   "pair": [
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ]
+   ],
+   "D_size": 22,
+   "tau_D": 11,
+   "status": 0
+  },
+  {
+   "pair": [
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     2
+    ]
+   ],
+   "D_size": 22,
+   "tau_D": 11,
+   "status": 0
+  },
+  {
+   "pair": [
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "D_size": 22,
+   "tau_D": 11,
+   "status": 0
+  },
+  {
+   "pair": [
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ]
+   ],
+   "D_size": 22,
+   "tau_D": 11,
+   "status": 0
+  },
+  {
+   "pair": [
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "D_size": 22,
+   "tau_D": 11,
+   "status": 0
+  },
+  {
+   "pair": [
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "D_size": 22,
+   "tau_D": 11,
+   "status": 0
+  },
+  {
+   "pair": [
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     1
+    ]
+   ],
+   "D_size": 22,
+   "tau_D": 11,
+   "status": 0
+  }
+ ]
+}

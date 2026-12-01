@@ -1,0 +1,37 @@
+{
+ "a_pencil": {
+  "region": "pencil(91)",
+  "size_region": 91,
+  "min": 90,
+  "trivial": true,
+  "status": "forced-all",
+  "seconds": 0.0
+ },
+ "b_double_collinear": {
+  "region": "double_collinear",
+  "size_region": 172,
+  "candidates_used": 172,
+  "forced": 8,
+  "min": 89,
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "fun": 81.0,
+  "mip_gap": 0.0,
+  "seconds": 0.06
+ },
+ "c_double_noncollinear": {
+  "region": "double_noncollinear",
+  "size_region": 172,
+  "candidates_used": 172,
+  "forced": 10,
+  "min": 90,
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "fun": 80.0,
+  "mip_gap": 0.0,
+  "seconds": 0.03
+ },
+ "total_seconds": 0.1,
+ "bil(x,y)_collinear_pair": 0,
+ "bil(x,y)_noncollinear_pair": 6
+}

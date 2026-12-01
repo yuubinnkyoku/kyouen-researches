@@ -1,0 +1,328 @@
+{
+ "generated": "2026-12-02T05:31:53+09:00",
+ "last_monitor_poll": "2026-12-02T05:31:52+09:00",
+ "n_snapshots": 10,
+ "monitor_window_s": 1080.0,
+ "state_at_last_snapshot": {
+  "n_records": 42,
+  "orbits_total": 86,
+  "orbits_covered": 42,
+  "coverage_frac": 0.4884,
+  "status_counts": {
+   "UNKNOWN": 42
+  },
+  "conflicts_total": 310480000,
+  "cpu_seconds_total": 50901.3,
+  "cpu_hours_total": 14.14,
+  "conflicts_per_orbit": {
+   "min": 6240000,
+   "median": 7540000.0,
+   "max": 8340000
+  },
+  "seconds_per_orbit": {
+   "min": 1202.9,
+   "median": 1212.8,
+   "max": 1219.5
+  },
+  "conflicts_per_sec_aggregate": 6099.6
+ },
+ "parent_run_configuration": {
+  "job": "long",
+  "wall_s": 1200,
+  "conf_cap": 30000000,
+  "workers": 14,
+  "max_chunk": 100000,
+  "mode": "exact",
+  "cap_k": 4,
+  "cover_card": 1,
+  "results_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w37-k53-20261202\\independent_sat\\results_long.jsonl"
+ },
+ "candidate_space": {
+  "transversal_space": "8^50 = 1427247692705959881058285969449495136382746624",
+  "per_orbit_exact_candidates": {
+   "(1, 1, 1)": {
+    "candidate_sets": "956144450387000467193343920939798499568910336",
+    "n_orbits": 65
+   },
+   "(2, 1)": {
+    "candidate_sets": "936631298338286171944500167451231183251177472",
+    "n_orbits": 16
+   },
+   "(3,)": {
+    "candidate_sets": "892029807941224925661428730905934460239216640",
+    "n_orbits": 5
+   }
+  },
+  "note": "one non-extra point per spread class; extras are units"
+ },
+ "survival_bound": {
+  "B_conflicts": 7540000.0,
+  "n_runs": 42,
+  "resolutions": 0,
+  "p_resolve_by_B_upper95": 0.0714,
+  "lambda_per_conflict_upper95": 9.828643521713773e-09,
+  "median_conflicts_lower95": 70523178,
+  "mean_conflicts_lower95": 101743440,
+  "assumption": "exponential (constant-hazard) survival, orbits exchangeable"
+ },
+ "conflict_rate_decay": {
+  "case": "orbit_00",
+  "n_chunks": 18,
+  "first_chunk_rate": 3077.1,
+  "last_chunk_rate": 8771.9,
+  "points": [
+   {
+    "cum_conflicts": 20001,
+    "chunk_rate": 3077.1
+   },
+   {
+    "cum_conflicts": 60001,
+    "chunk_rate": 3007.5
+   },
+   {
+    "cum_conflicts": 140008,
+    "chunk_rate": 2367.1
+   },
+   {
+    "cum_conflicts": 240012,
+    "chunk_rate": 2463.2
+   },
+   {
+    "cum_conflicts": 340014,
+    "chunk_rate": 2331.0
+   },
+   {
+    "cum_conflicts": 440018,
+    "chunk_rate": 4484.5
+   },
+   {
+    "cum_conflicts": 540019,
+    "chunk_rate": 11111.2
+   },
+   {
+    "cum_conflicts": 640019,
+    "chunk_rate": 11627.9
+   },
+   {
+    "cum_conflicts": 740022,
+    "chunk_rate": 11765.1
+   },
+   {
+    "cum_conflicts": 840022,
+    "chunk_rate": 10638.3
+   },
+   {
+    "cum_conflicts": 940024,
+    "chunk_rate": 10204.3
+   },
+   {
+    "cum_conflicts": 1040025,
+    "chunk_rate": 9174.4
+   },
+   {
+    "cum_conflicts": 1140025,
+    "chunk_rate": 4184.1
+   },
+   {
+    "cum_conflicts": 1240027,
+    "chunk_rate": 4950.6
+   },
+   {
+    "cum_conflicts": 1340027,
+    "chunk_rate": 10101.0
+   },
+   {
+    "cum_conflicts": 1440027,
+    "chunk_rate": 10526.3
+   },
+   {
+    "cum_conflicts": 1540027,
+    "chunk_rate": 9174.3
+   },
+   {
+    "cum_conflicts": 1640027,
+    "chunk_rate": 8771.9
+   }
+  ],
+  "all_chunks": {
+   "alpha": -0.355,
+   "fitted_rate_at": {
+    "1000000": 7718.9,
+    "10000000": 17481.0,
+    "30000000": 25819.8,
+    "100000000": 39589.6
+   }
+  },
+  "steady_state_ge_500k": {
+   "alpha": 0.357,
+   "fitted_rate_at": {
+    "1000000": 9060.7,
+    "10000000": 3985.4,
+    "30000000": 2693.3,
+    "100000000": 1753.0
+   }
+  },
+  "model": "rate(c) = a * c^(-alpha); wall to reach C conflicts ~ C/rate(C)",
+  "note": "own CaDiCaL run of orbit 0; the first ~340k conflicts are slow (startup), so the steady-state fit is the meaningful one",
+  "decay_adjusted_projection": [
+   {
+    "conflicts_per_orbit": 7500000.0,
+    "rate_at_C_conflicts_per_s": 4413.3,
+    "hours_per_orbit": 0.35,
+    "full_sweep_wall_hours_14w": 2.1
+   },
+   {
+    "conflicts_per_orbit": 10000000.0,
+    "rate_at_C_conflicts_per_s": 3982.6,
+    "hours_per_orbit": 0.51,
+    "full_sweep_wall_hours_14w": 3.2
+   },
+   {
+    "conflicts_per_orbit": 30000000.0,
+    "rate_at_C_conflicts_per_s": 2690.5,
+    "hours_per_orbit": 2.28,
+    "full_sweep_wall_hours_14w": 14.0
+   },
+   {
+    "conflicts_per_orbit": 50000000.0,
+    "rate_at_C_conflicts_per_s": 2242.0,
+    "hours_per_orbit": 4.57,
+    "full_sweep_wall_hours_14w": 28.0
+   },
+   {
+    "conflicts_per_orbit": 100000000.0,
+    "rate_at_C_conflicts_per_s": 1750.5,
+    "hours_per_orbit": 11.69,
+    "full_sweep_wall_hours_14w": 71.8
+   }
+  ]
+ },
+ "projections": [
+  {
+   "conflicts_per_orbit": 10000000.0,
+   "wall_hours_at_14w_loaded": 2.8,
+   "cpu_hours": 39.2
+  },
+  {
+   "conflicts_per_orbit": 20000000.0,
+   "wall_hours_at_14w_loaded": 5.59,
+   "cpu_hours": 78.3
+  },
+  {
+   "conflicts_per_orbit": 50000000.0,
+   "wall_hours_at_14w_loaded": 13.99,
+   "cpu_hours": 195.8
+  },
+  {
+   "conflicts_per_orbit": 100000000.0,
+   "wall_hours_at_14w_loaded": 27.97,
+   "cpu_hours": 391.6
+  },
+  {
+   "conflicts_per_orbit": 500000000.0,
+   "wall_hours_at_14w_loaded": 139.87,
+   "cpu_hours": 1958.2
+  }
+ ],
+ "full_sweep_if_completed": {
+  "conflicts": 648440000.0,
+  "cpu_hours": 29.0,
+  "wall_hours_waves": 2.07
+ },
+ "controls": [
+  {
+   "case": "ctl_5extra_55set",
+   "status": "SAT",
+   "expect": "SAT",
+   "matches_expect": true,
+   "size": 55,
+   "blocking": true,
+   "n_uncovered": 0,
+   "seconds": 8.85,
+   "conflicts": 115009,
+   "conf_per_sec": 13001.1,
+   "resume_ratio": 0.821,
+   "cnf_model_ok": true
+  },
+  {
+   "case": "ctl_0extra_ovoid",
+   "status": "UNSAT",
+   "expect": "UNSAT",
+   "matches_expect": true,
+   "size": null,
+   "blocking": null,
+   "n_uncovered": null,
+   "seconds": 21.31,
+   "conflicts": 225652,
+   "conf_per_sec": 10590.8,
+   "resume_ratio": 0.94,
+   "cnf_model_ok": null
+  },
+  {
+   "case": "orbit_00",
+   "status": "UNKNOWN",
+   "expect": "UNKNOWN",
+   "matches_expect": true,
+   "size": null,
+   "blocking": null,
+   "n_uncovered": null,
+   "seconds": 65.69,
+   "conflicts": 640019,
+   "conf_per_sec": 9743.0,
+   "resume_ratio": 1.0,
+   "cnf_model_ok": null
+  },
+  {
+   "case": "orbit_01",
+   "status": "UNKNOWN",
+   "expect": "UNKNOWN",
+   "matches_expect": true,
+   "size": null,
+   "blocking": null,
+   "n_uncovered": null,
+   "seconds": 62.5,
+   "conflicts": 740010,
+   "conf_per_sec": 11839.6,
+   "resume_ratio": 1.0,
+   "cnf_model_ok": null
+  },
+  {
+   "case": "orbit_05",
+   "status": "UNKNOWN",
+   "expect": "UNKNOWN",
+   "matches_expect": true,
+   "size": null,
+   "blocking": null,
+   "n_uncovered": null,
+   "seconds": 62.72,
+   "conflicts": 740002,
+   "conf_per_sec": 11798.6,
+   "resume_ratio": 1.0,
+   "cnf_model_ok": null
+  },
+  {
+   "case": "orbit_00",
+   "status": "UNKNOWN",
+   "expect": "UNKNOWN",
+   "matches_expect": true,
+   "size": null,
+   "blocking": null,
+   "n_uncovered": null,
+   "seconds": 301.41,
+   "conflicts": 1640027,
+   "conf_per_sec": 5441.2,
+   "resume_ratio": 1.0,
+   "cnf_model_ok": null
+  }
+ ],
+ "static_checks": [
+  {
+   "case": "readme_55set_is_blocking",
+   "status": "PASS"
+  },
+  {
+   "case": "random_transversals_not_blocking",
+   "status": "PASS"
+  }
+ ]
+}

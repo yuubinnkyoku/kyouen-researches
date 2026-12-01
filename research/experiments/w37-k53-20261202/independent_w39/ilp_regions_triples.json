@@ -1,0 +1,78 @@
+[
+ {
+  "region": "3penc_collinear_line",
+  "T": [
+   0,
+   10,
+   14
+  ],
+  "size_region": 253,
+  "forced": 7,
+  "lines_left": 756,
+  "free_vars": 246,
+  "min": 89,
+  "status": "0",
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "fun": 81.99999999999994,
+  "mip_gap": 0.0,
+  "feasible_verified": true,
+  "seconds": 12.8
+ },
+ {
+  "region": "3penc_noncol_inplane",
+  "T": [
+   0,
+   1,
+   253
+  ],
+  "size_region": 244,
+  "forced": 0,
+  "lines_left": 820,
+  "free_vars": 244,
+  "min": 89,
+  "status": "0",
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "fun": 89.0,
+  "mip_gap": 0.0,
+  "feasible_verified": true,
+  "seconds": 35.0
+ },
+ {
+  "region": "3penc_noncol_indep",
+  "T": [
+   0,
+   1,
+   2
+  ],
+  "size_region": 253,
+  "forced": 10,
+  "lines_left": 720,
+  "free_vars": 243,
+  "min": 90,
+  "status": "0",
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "fun": 79.99999999999994,
+  "mip_gap": 0.0,
+  "feasible_verified": true,
+  "seconds": 0.2
+ },
+ {
+  "region": "2penc_collinear_plus_1far",
+  "T": [
+   0,
+   10,
+   100
+  ],
+  "size_region": 244,
+  "forced": 1,
+  "lines_left": 810,
+  "free_vars": 243,
+  "min": 89,
+  "status": "0",
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "fun": 87.99999999999997,
+  "mip_gap": 0.0,
+  "feasible_verified": true,
+  "seconds": 0.2
+ }
+]

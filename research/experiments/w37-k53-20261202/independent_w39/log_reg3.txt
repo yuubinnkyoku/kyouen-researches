@@ -1,0 +1,3 @@
+==  3penc_collinear_line [0, 10, 14]
+C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-k53-20261202\independent_w39\ilp_regions.py:65: RuntimeWarning: Unrecognized options detected: {'mip_heuristic_effort'}. These will be passed to HiGHS verbatim.
+  r = milp(c, integrality=np.ones(sub.shape[1]), bounds=Bounds(0, 1), constraints=cons,

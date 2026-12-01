@@ -1,0 +1,294 @@
+{
+ "A1": {
+  "sharpness": {
+   "q3": {
+    "K": 11,
+    "size_ok": true,
+    "blocking": true,
+    "line_histogram": {
+     "1": 36,
+     "2": 4
+    },
+    "max_line_intersection": 2,
+    "K_minus_q2": 2,
+    "attained": true,
+    "cap_bound_violations_over_all_400_lines": 0,
+    "k_on_defining_line_L": 2,
+    "spread_through_L_others_all_1": true,
+    "spread_sum_k_minus_1": 1,
+    "K_minus_(q2+1)": 1,
+    "spread_identity_holds": true,
+    "all_2^q_minus_2_sets_cap_violations": 0,
+    "all_2^q_minus_2_sets_non_blocking": 0
+   },
+   "q5": {
+    "K": 29,
+    "size_ok": true,
+    "blocking": true,
+    "line_histogram": {
+     "1": 150,
+     "4": 6
+    },
+    "max_line_intersection": 4,
+    "K_minus_q2": 4,
+    "attained": true,
+    "cap_bound_violations_over_all_400_lines": 0,
+    "k_on_defining_line_L": 4,
+    "spread_through_L_others_all_1": true,
+    "spread_sum_k_minus_1": 3,
+    "K_minus_(q2+1)": 3,
+    "spread_identity_holds": true,
+    "all_2^q_minus_2_sets_cap_violations": 0,
+    "all_2^q_minus_2_sets_non_blocking": 0
+   },
+   "q7": {
+    "K": 55,
+    "size_ok": true,
+    "blocking": true,
+    "line_histogram": {
+     "1": 392,
+     "6": 8
+    },
+    "max_line_intersection": 6,
+    "K_minus_q2": 6,
+    "attained": true,
+    "cap_bound_violations_over_all_400_lines": 0,
+    "k_on_defining_line_L": 6,
+    "spread_through_L_others_all_1": true,
+    "spread_sum_k_minus_1": 5,
+    "K_minus_(q2+1)": 5,
+    "spread_identity_holds": true,
+    "all_2^q_minus_2_sets_cap_violations": 0,
+    "all_2^q_minus_2_sets_non_blocking": 0
+   }
+  },
+  "q7_K53": {
+   "X_sum_j": 24,
+   "8K_minus_400": 24,
+   "c": 3,
+   "j_max_from_cap_bound": 4,
+   "partitions_of_X_with_parts_le_3": 61,
+   "E_min": 24,
+   "E_max": 48,
+   "claimed_E_interval": [
+    24,
+    48
+   ],
+   "interval_matches": true,
+   "max_lines_with_k_ge_2": 24,
+   "claimed_max_lines_ge_2": 24,
+   "lines_with_exactly_1_point": 376,
+   "all_partitions_parts_le_3": true,
+   "random_53_sets_spread_identity_failures_of_5": 0
+  }
+ },
+ "A2": {
+  "q7_K53_partitions_of_3": [
+   [
+    3
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1,
+    1
+   ]
+  ],
+  "q7_K53_k_shapes": [
+   [
+    2,
+    2,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    4
+   ]
+  ],
+  "q7_K53_k_shapes_claimed": [
+   [
+    4
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    2,
+    2,
+    2
+   ]
+  ],
+  "q7_K53_shapes_match": false,
+  "random_53_sets_sum_k_ne_K": 0,
+  "random_53_sets_with_negative_part(i.e._not_blocking)": 10,
+  "set55": {
+   "K": 55,
+   "c_equals_K_minus_q2_minus_1": 5,
+   "task_prompt_said_7": 7,
+   "spreads_tested_per_set": 6,
+   "all_sum(k-1)_eq_5_parts_le_5_nonneg": true,
+   "observed_partitions_union": [
+    [
+     1,
+     4
+    ],
+    [
+     5
+    ]
+   ],
+   "n_distinct_partitions_observed": 2,
+   "per_T": {
+    "1": {
+     "line_histogram": {
+      "1": 392,
+      "6": 8
+     },
+     "E": 120,
+     "sum(k-1)_over_6_spreads_eq_5": true,
+     "observed_partitions": [
+      [
+       5
+      ]
+     ]
+    },
+    "2": {
+     "line_histogram": {
+      "1": 392,
+      "6": 8
+     },
+     "E": 120,
+     "sum(k-1)_over_6_spreads_eq_5": true,
+     "observed_partitions": [
+      [
+       5
+      ]
+     ]
+    },
+    "3": {
+     "line_histogram": {
+      "1": 385,
+      "2": 7,
+      "5": 7,
+      "6": 1
+     },
+     "E": 92,
+     "sum(k-1)_over_6_spreads_eq_5": true,
+     "observed_partitions": [
+      [
+       5
+      ]
+     ]
+    },
+    "5": {
+     "line_histogram": {
+      "1": 385,
+      "2": 7,
+      "5": 7,
+      "6": 1
+     },
+     "E": 92,
+     "sum(k-1)_over_6_spreads_eq_5": true,
+     "observed_partitions": [
+      [
+       5
+      ]
+     ]
+    },
+    "9": {
+     "line_histogram": {
+      "1": 385,
+      "2": 7,
+      "5": 7,
+      "6": 1
+     },
+     "E": 92,
+     "sum(k-1)_over_6_spreads_eq_5": true,
+     "observed_partitions": [
+      [
+       1,
+       4
+      ],
+      [
+       5
+      ]
+     ]
+    },
+    "21": {
+     "line_histogram": {
+      "1": 385,
+      "3": 7,
+      "4": 7,
+      "6": 1
+     },
+     "E": 78,
+     "sum(k-1)_over_6_spreads_eq_5": true,
+     "observed_partitions": [
+      [
+       5
+      ]
+     ]
+    },
+    "42": {
+     "line_histogram": {
+      "1": 385,
+      "3": 7,
+      "4": 7,
+      "6": 1
+     },
+     "E": 78,
+     "sum(k-1)_over_6_spreads_eq_5": true,
+     "observed_partitions": [
+      [
+       5
+      ]
+     ]
+    },
+    "63": {
+     "line_histogram": {
+      "1": 392,
+      "6": 8
+     },
+     "E": 120,
+     "sum(k-1)_over_6_spreads_eq_5": true,
+     "observed_partitions": [
+      [
+       5
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "A3": {
+  "q3": {
+   "sets": 6,
+   "line_checks": 240,
+   "failures": 0,
+   "max_abs_ok": true
+  },
+  "q5": {
+   "sets": 6,
+   "line_checks": 936,
+   "failures": 0,
+   "max_abs_ok": true
+  },
+  "q7": {
+   "sets": 6,
+   "line_checks": 2400,
+   "failures": 0,
+   "max_abs_ok": true
+  },
+  "q7_55set": {
+   "line_checks": 400,
+   "failures": 0
+  }
+ },
+ "timing_s": 8.5
+}

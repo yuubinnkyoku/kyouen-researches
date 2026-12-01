@@ -1,0 +1,19 @@
+{
+ "q": 7,
+ "points": 400,
+ "lines": 400,
+ "trivial": {
+  "m=0": "empty set",
+  "m=q+1": "all points"
+ },
+ "complement_symmetry": "m <-> q+1-m",
+ "runs": {
+  "m=2": {
+   "best_F": 42,
+   "seconds": 100.0,
+   "witness": null,
+   "witness_points": null,
+   "m": 2
+  }
+ }
+}
