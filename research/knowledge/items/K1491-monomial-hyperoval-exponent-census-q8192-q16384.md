@@ -1,13 +1,13 @@
-# K1491 — 単項 hyperoval 指数センサス q=8192・q=16384・q=32768 (h=13, 14, 15)
+# K1491 — 単項 hyperoval 指数センサス q=8192・q=16384・q=32768・q=65536 (h=13..16)
 
 - **kind**: computation
 - **status**: computed (EXHAUSTIVE・全指数・2 実装)
 - **date**: 2026-12-01
-- **aliases**: monomial hyperoval exponent census h=13 h=14; q=8192 fifty-one exponents; q=16384 fifteen exponents; q=32768 thirty-nine exponents; Conjecture E h=14 verification; beyond-classical absence at h=13
+- **aliases**: monomial hyperoval exponent census h=13 h=14; q=8192 fifty-one exponents; q=16384 fifteen exponents; q=32768 thirty-nine exponents; q=65536 twenty-one exponents; Conjecture E h=14 verification; beyond-classical absence at h=13
 - **depends_on**: K1481, K1482, K1485, K1486, K1488
 - **artifacts**: research/experiments/ag2q-mono-hyperoval-census-q8192-q16384-20261201/
-- **scope**: char-2 PG(2,q), q ∈ {8192, 16384, 32768}; M_d = {(t^d,t,1)} ∪ {N,INF}; exhaustive over ALL exponents d ∈ [1, q−1]
-- **relations**: extends K1488 (センサスの h=11/12 から h=13/14/15 へ拡張・kit コードを多項式引数のみで再利用); resolves K1486 予想E の h=14 検証 (translation のみ 15 指数・N(14)=15 と精確一致); addresses K1488 残務 (h=13 センサス・偶数 h=14); extends K1485 (既知構成六変換閉包への完全帰属を h=13/14/15 で検証)
+- **scope**: char-2 PG(2,q), q ∈ {8192, 16384, 32768, 65536}; M_d = {(t^d,t,1)} ∪ {N,INF}; exhaustive over ALL exponents d ∈ [1, q−1]
+- **relations**: extends K1488 (センサスの h=11/12 から h=13/14/15 へ拡張・kit コードを多項式引数のみで再利用); resolves K1486 予想E の h=14/h=16 検証 (h=14: translation のみ 15・h=16: translation のみ 21・いずれも N(h) と精確一致); addresses K1488 残務 (h=13 センサス・偶数 h=14); extends K1485 (既知構成六変換閉包への完全帰属を h=13..16 で検証)
 
 ## 主張 (EXHAUSTIVE・2 実装)
 
@@ -33,10 +33,18 @@
    Glynn 3σ+4 closure(772)={86,382,772,31996,32386,32682}
    (σ=2^8=256・γ=2^4=16・γ'=4)。**両方向精確一致・beyond-classical なし**。
    members: {2,4,6,16,86,128,256,258,272,382,772,1808,2048,4370,5462,8192,9552,10922,13108,16384,19660,21846,23216,24576,27306,28398,30720,30960,31996,32386,32496,32510,32512,32640,32682,32752,32762,32764,32766}。
-4. **帰属の全称像 (計算事実の集成)**: h=5..15 の全偶奇で census =
+4. **q=65536 (h=16, 偶数・同日追記): census = 21 指数 = translation のみ** =
+   closure(2)={2,32768,65534} ∪ closure(2^3)={8,8192,9362,56174,57344,65528} ∪
+   closure(2^5)={32,2048,2114,63422,63488,65504} ∪ closure(2^7)={128,512,21674,43862,65024,65408}
+   — **K1486 予想E の h=16 直接検証成立** (N(16)=21・逆元類 merge 実測・両方向精確一致)。
+   実行は census_a_r.js/census_b_r.js (d レンジ引数 variant・全レンジで h=11/13 出版出力と
+   回帰一致) の 8 チャンク分割 (300 秒 sandbox 上限対応)・全 16 チャンク 2 走 byte 同一・
+   A/B 集合一致・第3チャンネル計 2,688 本×2 bad=0・stage 総和 65,535=q−1。
+   多項式 A=0x1002d/B=0x100bd (65535=3·5·17·257)。
+5. **帰属の全称像 (計算事実の集成)**: h=5..16 の全偶奇で census =
    既知構成 (translation 2^i・Segre 6 (h 奇)・Glynn σ+γ・3σ+4 (h 奇)) の
    Theorem 2.13 六変換閉包と精確一致 (K1485 で h≤10・K1488 で h=11/12・
-   本項で h=13/14/15)。beyond-classical な h は存在しない
+   本項で h=13..16)。beyond-classical な h は存在しない
    (h=7..10 の「追加対」は K1485 で translation 軌道要素と確定済み)。
 
 ## 方法
@@ -84,7 +92,7 @@ K1488 kit の census_a.js / census_b.js を多項式引数のみ変更して再�
 同セッション続行で q=32768 (h=15) を追加 (kit commit 88babbf5・実装 A 2 走 byte 同一・
 実装 B 0x8017 2 走 byte 同一・A/B member 集合完全一致・第 3 チャンネル 4,992 本 bad=0)。
 **census = 39 = 既知構成のみ** (translation 21 + Segre 6 + Glynn 12・両方向精確)。
-beyond-classical は h=11..15 で不出现が続き、h=5..15 全偶奇で census = 既知構成
+beyond-classical は h=11..15 で不出现が続き、h=5..16 全偶奇で census = 既知構成
 六変換閉包となった。作業中の lesson: 300 秒の bash 上限内に収まらない連続実行は
 環境リセットを引き起こす (1 回実測・kit は main から再取得で復旧・h=15 の実行は
 1 実装ずつ分割)。
