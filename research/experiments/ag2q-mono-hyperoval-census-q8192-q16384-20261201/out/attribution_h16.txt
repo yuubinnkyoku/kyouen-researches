@@ -1,0 +1,10 @@
+census six-closed=true
+transOrbit seed=2^1 size=3 [2,32768,65534]
+transOrbit seed=2^3 size=6 [8,8192,9362,56174,57344,65528]
+transOrbit seed=2^5 size=6 [32,2048,2114,63422,63488,65504]
+transOrbit seed=2^7 size=6 [128,512,21674,43862,65024,65408]
+translation union size=21 (N(16)=3+6(phi(16)/2-1)=21)
+beyond-classical (census minus translation) = []
+translation minus census = []
+conjecture E at h=16 exact (both directions): true
+h=16 even: gcd(6,65535)=3 (Segre invalid if >1); (h+1)/2=8.5 (Glynn sigma non-integer -> invalid)
