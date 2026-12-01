@@ -42,7 +42,7 @@ evidence: z = 2x−1（±1 ベクトル）に置くと「各直線ちょうど m
 
 ## 問いの位置づけ
 
-Bamberg–Law–Penttila (Combinatorica 29 (2009)) は
+Bamberg–Law–Penttila (Combinatorica 29(1) (2009) **1–17**、DOI 10.1007/s00493-009-2179-x、OA 版は Bamberg のページ) は
 
 - 「larger characteristic では `W(3,q)` の 3-ovoid は存在しない」と**予想**し、
 - **問い 9.1**「`q > 5` の奇素数べきに対して `W(3,q)` の 3-ovoid は存在するか」を挙げている。
@@ -119,3 +119,23 @@ Bamberg–Law–Penttila の予想を支持するが、証明ではない。
   SDP・ILP・数え上げで証明する必要がある。
 - `W(3,7)` の 2-ovoid（100 点）と 4-ovoid（200 点）は同じ手法で構成・検証済み
   （いずれも BLP により存在は既知）。
+
+
+## 文献の現況（2026-12-02 の独立調査で確定）
+
+- BLP 2009 の Section 9（"Open problems and conjectures"）原文:
+  "We conjecture that 3-ovoids of W(3, q) do not exist in larger characteristic."
+  および "**Question 9.1.** Is there a 3-ovoid of W(3, q) for q an odd prime power greater than 5?"
+- **Q9.1 は 2026 年時点で未解決**（arXiv 全 "m-ovoid" 18 件、BLT の被引用 52 件
+  2009–2027、De Beule–Mannaert–Smaldore EJC 2024（rank ≥ 3 のみで W(3,q) は対象外）、
+  Smaldore の 2024 博士論文（"3-ovoid" の出現 0）を確認）。
+- **罠**: BLP の Table 1 は `Q(4,q)` の表で、`Q(4,7)` には 3-ovoid が存在する。
+  `Q(4,q)` は `W(3,q)` の双対なので、これは `W(3,7)` の 3-ovoid ではない
+  （`W(3,q)` 側の同種の表は文献に存在しない）。
+- `q=3` の「3-ovoid 無し」は**計算不要**（補集合が 1-ovoid = ovoid になり、奇 q に ovoid は無い）。
+  したがって q=3 は q=7 の証拠にならない。
+- `q=7` では奇数 m の問いは **m=3 のみ**に還元される（m=5 は補集合で同値、m=7 は ovoid で不可能）。
+  m=2,4,6 は存在（BLT 系 5.2、4-ovoid は spread あたり 2^25 個: Cossidente–Culbert–Ebert–Marino,
+  FFA 14 (2008) 667–673）。
+- `W(3,5)` の 3-ovoid の個数 605,800,000 は文献に記録がない（同値な「`Q(4,5)` の直線へミシステムの個数」
+  としても見つからない）。

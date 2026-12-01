@@ -1,0 +1,179 @@
+{
+ "q3": {
+  "q": 3,
+  "H": {
+   "q": 3,
+   "board_points": 40,
+   "board_lines": 40,
+   "degrees_board": [
+    12
+   ],
+   "perp_p0": 13,
+   "H_vertices": 27,
+   "H_edges": 108,
+   "H_degrees": [
+    8
+   ],
+   "H_cliques": 36,
+   "H_clique_sizes": [
+    3
+   ],
+   "line_sizes_in_H": [
+    0,
+    3
+   ],
+   "seconds_build": 0.15
+  },
+  "checks": {
+   "chart_bijection": 27,
+   "adjacency_formula_pairs": 351,
+   "adjacency_formula_mismatches": 0,
+   "S_size": 8,
+   "S_inverse_closed": true,
+   "cayley_mismatches": 0,
+   "identity": [
+    [
+     0,
+     [
+      0,
+      0
+     ]
+    ]
+   ],
+   "translations_tested": 27,
+   "translations_not_automorphisms": 0,
+   "translation_orbit_of_v0": 27,
+   "sl2_size": 24
+  },
+  "G1_n": 18,
+  "G1_edges": 48,
+  "G1_cliques": 8,
+  "milp": {
+   "status": 0,
+   "nodes": 6,
+   "seconds": 1.78,
+   "objective": 5.0,
+   "dual": -5.0,
+   "gap": 0.0
+  },
+  "alpha_H": 6.0,
+  "K1": 7.0,
+  "lp_edges_cliques": {
+   "lp": 8.0,
+   "rows": 56,
+   "status": 0
+  },
+  "lp_edges_only": {
+   "lp": 9.0,
+   "rows": 48,
+   "status": 0
+  },
+  "seconds": 1.95,
+  "check": {
+   "size": 5,
+   "violations": [],
+   "n_violations": 0
+  },
+  "witness_board_points": [
+   26,
+   32,
+   36,
+   37,
+   39
+  ]
+ },
+ "q5": {
+  "q": 5,
+  "H": {
+   "q": 5,
+   "board_points": 156,
+   "board_lines": 156,
+   "degrees_board": [
+    30
+   ],
+   "perp_p0": 31,
+   "H_vertices": 125,
+   "H_edges": 1500,
+   "H_degrees": [
+    24
+   ],
+   "H_cliques": 150,
+   "H_clique_sizes": [
+    5
+   ],
+   "line_sizes_in_H": [
+    0,
+    5
+   ],
+   "seconds_build": 0.82
+  },
+  "checks": {
+   "chart_bijection": 125,
+   "adjacency_formula_pairs": 7750,
+   "adjacency_formula_mismatches": 0,
+   "S_size": 24,
+   "S_inverse_closed": true,
+   "cayley_mismatches": 0,
+   "identity": [
+    [
+     0,
+     [
+      0,
+      0
+     ]
+    ]
+   ],
+   "translations_tested": 125,
+   "translations_not_automorphisms": 0,
+   "translation_orbit_of_v0": 125,
+   "sl2_size": 120
+  },
+  "G1_n": 100,
+  "G1_edges": 960,
+  "G1_cliques": 144,
+  "milp": {
+   "status": 0,
+   "nodes": 7791,
+   "seconds": 114.87,
+   "objective": 16.000000000000156,
+   "dual": -16.000000000000156,
+   "gap": 0.0
+  },
+  "alpha_H": 17.000000000000156,
+  "K1": 18.000000000000156,
+  "lp_edges_cliques": {
+   "lp": 23.99999999999997,
+   "rows": 1104,
+   "status": 0
+  },
+  "lp_edges_only": {
+   "lp": 50.0,
+   "rows": 960,
+   "status": 0
+  },
+  "seconds": 116.26,
+  "check": {
+   "size": 16,
+   "violations": [],
+   "n_violations": 0
+  },
+  "witness_board_points": [
+   58,
+   63,
+   65,
+   71,
+   75,
+   80,
+   86,
+   90,
+   92,
+   105,
+   123,
+   124,
+   132,
+   136,
+   143,
+   148
+  ]
+ }
+}

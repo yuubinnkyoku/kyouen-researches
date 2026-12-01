@@ -1,0 +1,14 @@
+# controls and validation runs (single process each, mcq.exe / mcq2.exe)
+# each line: label | JSON printed by the solver
+q2_maxclique           | {"n": 8, "m": 12, "mode": "maxclique", "target": 8, "certified_bound": 4, "root_colours": 4, "nodes": 1, "time": 0.00, "completed": true, "witness_size": 4}
+q3_maxclique           | {"n": 27, "m": 108, "mode": "maxclique", "target": 27, "certified_bound": 6, "root_colours": 12, "nodes": 124, "time": 0.00, "completed": true, "witness_size": 6}
+q3_fix0_k7             | {"n": 27, "m": 108, "mode": "decision", "target": 7, "certified_bound": 7, "root_colours": 0, "nodes": 26, "time": 0.00, "completed": true, "witness_size": 0}
+q5_maxclique           | {"n": 125, "m": 1500, "mode": "maxclique", "target": 125, "certified_bound": 17, "root_colours": 30, "nodes": 3076196, "time": 11.66, "completed": true, "witness_size": 17}
+q5_fix0_k18            | {"n": 125, "m": 1500, "mode": "decision", "target": 18, "certified_bound": 17, "root_colours": 0, "nodes": 364644, "time": 1.47, "completed": true, "witness_size": 0}
+q7_fix0_k33_time20     | {"n": 343, "m": 8232, "mode": "decision", "target": 33, "certified_bound": 33, "root_colours": 0, "nodes": 4256768, "time": 20.00, "completed": false, "witness_size": 0}
+q7_root_bound_identity | root colour bound 56 (no cut)     [mcq.exe H_q7.txt --k 33]
+q7_root_bound_fibres   | root colour bound 49 (no cut)     [mcq2.exe H_q7_fib.txt --k 33]
+q5 -> alpha(H)=17 -> K(1)=18 (matches K1477); q3 -> 6 -> 7; q2 -> 4 -> 5.
+# NOTE on mcq.exe fix-mode reporting: it printed certified_bound = best+1 (off-by-one);
+# mcq2.exe (same search, fixed printf) prints certified_bound = best.  In --fix mode
+# best already counts the fixed vertex, so mcq2's value is the bound on omega(G).

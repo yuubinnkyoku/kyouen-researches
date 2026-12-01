@@ -1,0 +1,292 @@
+{
+ "certified_bounds": {
+  "K1_lower": 33,
+  "K1_upper": 43,
+  "alpha_H_lower": 32,
+  "alpha_H_upper": 42,
+  "note": "lower bound from verified witness; upper bound is Tallini (literature), unchanged"
+ },
+ "controls": {
+  "q2": {
+   "K1": 5,
+   "alpha_H": 4,
+   "nodes": 1
+  },
+  "q3": {
+   "K1": 7,
+   "alpha_H": 6,
+   "nodes": 124
+  },
+  "q5": {
+   "K1": 18,
+   "alpha_H": 17,
+   "nodes": 3076196,
+   "time_s": 11.7
+  },
+  "q5_fix": {
+   "nodes": 364644
+  },
+  "q5_sub": {
+   "alpha": 15,
+   "nodes": 49538
+  }
+ },
+ "files": [
+  "H_q2.txt",
+  "H_q3.txt",
+  "H_q5.txt",
+  "H_q5_fib.txt",
+  "H_q5_sub.txt",
+  "H_q7.txt",
+  "H_q7_fib.txt",
+  "H_q7_sub.txt",
+  "H_q7_sub_fib.txt",
+  "SUMMARY.md",
+  "build.log",
+  "build.py",
+  "check_reduction.py",
+  "check_witness_in_H.py",
+  "controls.log",
+  "fib_map.json",
+  "gen_fib.py",
+  "gen_fib_q5.py",
+  "gen_sub.py",
+  "gen_sub_fib.py",
+  "info_all.json",
+  "info_q2.json",
+  "info_q3.json",
+  "info_q5.json",
+  "info_q7.json",
+  "make_results.py",
+  "mcq.c",
+  "reduction_check.json",
+  "run_A_ident.log",
+  "run_A_ident.log.err",
+  "run_B_rand5.log",
+  "run_B_rand5.log.err",
+  "run_C_rand7.log",
+  "run_C_rand7.log.err",
+  "run_D_fix0.log",
+  "run_D_fix0.log.err",
+  "run_E_fix1.log",
+  "run_E_fix1.log.err",
+  "run_F_fix2.log",
+  "run_F_fix2.log.err",
+  "run_G_fib.log",
+  "run_G_fib.log.err",
+  "run_H_fibfix.log",
+  "run_H_fibfix.log.err",
+  "run_I_sub.log",
+  "run_I_sub.log.err",
+  "run_J_subrand.log",
+  "run_J_subrand.log.err",
+  "run_K_subfib.log",
+  "run_K_subfib.log.err",
+  "run_L_subrand2.log",
+  "run_L_subrand2.log.err",
+  "sub_map_q5.json",
+  "sub_map_q7.json",
+  "verify.py",
+  "witness_q7.txt",
+  "witness_q7_verify.json"
+ ],
+ "question": "K(1)(W(3,7)) = 1 + alpha(H), H = 343 points not collinear with p0",
+ "reduction": {
+  "H": {
+   "degree": 48,
+   "edges": 8232,
+   "perp_size": 57,
+   "vertices": 343
+  },
+  "chart": "H = chart x2!=0, (t,u), adjacency t-s+w(u,v)=0; 49 fibres of 7, pairwise perfect matchings",
+  "second_level": "alpha(H) = max(6, 2 + alpha(H'')) with |H''| = 252 vertices, 4445 edges; GL(2,7) reduction, verified (0 failures), validated on q=5 (alpha(H''_5)=15 -> 17)",
+  "transitivity": "orbit of p0 under 400 transvections = 400/400"
+ },
+ "root_bounds_q7": {
+  "H_sub_colours": 47,
+  "fibre_grouped_colours": 49,
+  "lp_hoffman": 49,
+  "natural_labelling_colours": 56,
+  "tallini": 43
+ },
+ "runs": [
+  {
+   "certified_bound": 32,
+   "clique": [
+    "[clique] size 0:"
+   ],
+   "completed": false,
+   "file": "run_A_ident.log",
+   "m": 8232,
+   "mode": "decision",
+   "n": 343,
+   "nodes": 151745536,
+   "root_colours": 56,
+   "target": 33,
+   "time": 700.15,
+   "witness_size": 0
+  },
+  {
+   "file": "run_B_rand5.log",
+   "note": "replaced before finishing (random labelling abandoned)"
+  },
+  {
+   "file": "run_C_rand7.log",
+   "note": "replaced before finishing (random labelling abandoned)"
+  },
+  {
+   "certified_bound": 33,
+   "clique": [
+    "[clique] size 0:"
+   ],
+   "completed": false,
+   "file": "run_D_fix0.log",
+   "m": 8232,
+   "mode": "decision",
+   "n": 343,
+   "nodes": 76598272,
+   "root_colours": 0,
+   "target": 33,
+   "time": 700.0,
+   "witness_size": 0
+  },
+  {
+   "certified_bound": 33,
+   "clique": [
+    "[clique] size 0:"
+   ],
+   "completed": false,
+   "file": "run_E_fix1.log",
+   "m": 8232,
+   "mode": "decision",
+   "n": 343,
+   "nodes": 159898624,
+   "root_colours": 0,
+   "target": 33,
+   "time": 700.0,
+   "witness_size": 0
+  },
+  {
+   "certified_bound": 33,
+   "clique": [
+    "[clique] size 0:"
+   ],
+   "completed": false,
+   "file": "run_F_fix2.log",
+   "m": 8232,
+   "mode": "decision",
+   "n": 343,
+   "nodes": 203894784,
+   "root_colours": 0,
+   "target": 33,
+   "time": 700.04,
+   "witness_size": 0
+  },
+  {
+   "certified_bound": 32,
+   "clique": [
+    "[clique] size 0:"
+   ],
+   "completed": false,
+   "file": "run_G_fib.log",
+   "m": 8232,
+   "mode": "decision",
+   "n": 343,
+   "nodes": 217147392,
+   "root_colours": 49,
+   "target": 33,
+   "time": 700.03,
+   "witness_size": 0
+  },
+  {
+   "certified_bound": 32,
+   "clique": [
+    "[clique] size 0:"
+   ],
+   "completed": false,
+   "file": "run_H_fibfix.log",
+   "m": 8232,
+   "mode": "decision",
+   "n": 343,
+   "nodes": 251675648,
+   "root_colours": 0,
+   "target": 33,
+   "time": 700.0,
+   "witness_size": 0
+  },
+  {
+   "certified_bound": 30,
+   "clique": [
+    "[clique] size 30: 250 246 247 237 222 239 203 216 187 215 205 201 182 171 160 154 175 125 120 113 89 86 80 72 71 56 55 48 30 21"
+   ],
+   "completed": false,
+   "file": "run_I_sub.log",
+   "m": 4445,
+   "mode": "maxclique",
+   "n": 252,
+   "nodes": 252701696,
+   "root_colours": 47,
+   "target": 252,
+   "time": 600.0,
+   "witness_size": 30
+  },
+  {
+   "certified_bound": 30,
+   "clique": [
+    "[clique] size 30: 125 63 3 137 180 144 201 237 190 217 44 116 139 92 8 127 110 228 87 78 186 91 205 150 246 146 21 233 113 27"
+   ],
+   "completed": false,
+   "file": "run_J_subrand.log",
+   "m": 4445,
+   "mode": "maxclique",
+   "n": 252,
+   "nodes": 134313984,
+   "root_colours": 72,
+   "target": 252,
+   "time": 500.0,
+   "witness_size": 30
+  },
+  {
+   "certified_bound": 30,
+   "clique": [
+    "[clique] size 30: 246 251 250 249 237 217 223 207 194 190 180 189 178 146 141 148 135 129 118 165 111 102 96 89 77 61 55 53 48 35"
+   ],
+   "completed": false,
+   "file": "run_K_subfib.log",
+   "m": 4445,
+   "mode": "maxclique",
+   "n": 252,
+   "nodes": 204632064,
+   "root_colours": 47,
+   "target": 252,
+   "time": 500.0,
+   "witness_size": 30
+  },
+  {
+   "certified_bound": 30,
+   "clique": [
+    "[clique] size 30: 26 50 247 14 133 202 118 67 139 64 48 21 30 186 73 198 170 217 41 62 210 112 83 84 159 32 23 115 125 233"
+   ],
+   "completed": false,
+   "file": "run_L_subrand2.log",
+   "m": 4445,
+   "mode": "maxclique",
+   "n": 252,
+   "nodes": 243308544,
+   "root_colours": 71,
+   "target": 252,
+   "time": 500.0,
+   "witness_size": 30
+  }
+ ],
+ "solver": "mcq.c: Tomita MCQ, 64-bit bitsets, greedy colouring bound, --k/--fix/--perm, ~250-350k nodes/s at n=343",
+ "status": "NOT closed",
+ "witness": {
+  "file": "witness_q7.txt",
+  "partial_ovoid": 33,
+  "size_H": 32,
+  "verified_board": "line histogram {0:136, 1:264}",
+  "verified_coordinates": "528 pairs, 0 collinear",
+  "verified_solver_graph": "0 H-edges inside witness"
+ }
+}

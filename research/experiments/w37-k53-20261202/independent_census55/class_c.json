@@ -1,0 +1,27 @@
+{
+ "repeated_class_sets": 19600,
+ "multiplicities": [
+  8
+ ],
+ "all_checks_zero": true,
+ "failures": {
+  "heavy_not_8": 0,
+  "no_concurrency": 0,
+  "apex_in_S": 0,
+  "heavy_ne_lines_at_apex": 0,
+  "star_pair_fails": 0,
+  "n_heavy_not_6": 0,
+  "extra_points": 0,
+  "star_partner_not_unique": 0
+ },
+ "sets_checked": 19600,
+ "apex_points_used": 400,
+ "apex_multiplicity_values": [
+  49
+ ],
+ "sets_per_apex_if_uniform": 49,
+ "expected_q_squared": 49,
+ "star_pairs_verified": 156800,
+ "timing_s": 53.6,
+ "note": "the census reports exactly 8 distinct producing pairs for every set of this class; 8 star pairs produce it, so the producing pairs are exactly the star"
+}

@@ -1,0 +1,13 @@
+q=3: #D=240 |D|=[22] N1=[132] Nline=[42] N2=69/72
+   N3 by pattern (0,1,2,3 collinear pairs): {0: [39, 48], 1: [36], 2: [36], 3: [42]}
+   triple totals {'line': 160, 'two': 2160, 'one': 3840, 'zero': 3720, 'total': 9880}
+   sum rule {'lhs': 367800, 'rhs': 369600, 'ok': False}  2968*400=11200*106 -> True
+q=5: #D=2340 |D|=[56] N1=[840] Nline=[165] N2=290/300
+   N3 by pattern (0,1,2,3 collinear pairs): {0: [105, 180], 1: [100], 2: [100], 3: [165]}
+   triple totals {'line': 3120, 'two': 58500, 'one': 224640, 'zero': 334360, 'total': 620620}
+   sum rule {'lhs': 63936600, 'rhs': 64864800, 'ok': False}  2968*400=11200*106 -> True
+q=7: #D=11200 |D|=[106] N1=[2968] Nline=[420] N2=763/784
+   N3 by pattern (0,1,2,3 collinear pairs): {0: [448], 1: [196], 2: [196], 3: [420]}
+   triple totals {'line': 22400, 'two': 548800, 'one': 3225600, 'zero': 6790000, 'total': 10586800}
+   sum rule {'lhs': 3791110400, 'rhs': 2160704000, 'ok': False}  2968*400=11200*106 -> True
+wrote counts_results.json

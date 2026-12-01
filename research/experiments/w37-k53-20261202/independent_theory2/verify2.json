@@ -1,0 +1,102 @@
+{
+ "sharp": {
+  "3": {
+   "K": 11,
+   "bound": 2,
+   "maxk": 2,
+   "n_attaining": 4,
+   "spread_through_extremal_line": true,
+   "profile_on_that_spread": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2
+   ],
+   "spread_sums_ok": true
+  },
+  "5": {
+   "K": 29,
+   "bound": 4,
+   "maxk": 4,
+   "n_attaining": 1,
+   "spread_through_extremal_line": true,
+   "profile_on_that_spread": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4
+   ],
+   "spread_sums_ok": true
+  },
+  "7": {
+   "K": 55,
+   "bound": 6,
+   "maxk": 6,
+   "n_attaining": 1,
+   "spread_through_extremal_line": false,
+   "profile_on_that_spread": null,
+   "spread_sums_ok": null
+  }
+ },
+ "profiles_q7_55": {},
+ "identity": {
+  "3": {
+   "K": 11,
+   "c": 1,
+   "violations_line_form": 0,
+   "violations_point_form": 0
+  },
+  "5": {
+   "K": 29,
+   "c": 3,
+   "violations_line_form": 0,
+   "violations_point_form": 0
+  },
+  "7": {
+   "K": 55,
+   "c": 5,
+   "violations_line_form": 0,
+   "violations_point_form": 0
+  }
+ },
+ "ilp_sampled": {
+  "53": {
+   "status": 0,
+   "success": true,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+  },
+  "54": {
+   "status": 0,
+   "success": true,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+  }
+ }
+}
