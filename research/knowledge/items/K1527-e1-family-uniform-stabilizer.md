@@ -14,6 +14,7 @@ relations:
 artifacts:
   - {path: research/experiments/w54-e1-family-stabilizer-20261202/w54-PROOF.md, role: proof, note: "定理A・系B・定理C（正規化群）・系C'（中心化群）・系D（軌道分離）・系E/Fの全称証明（全標数・成分比較）"}
   - {path: research/experiments/w54-e1-family-stabilizer-20261202/w54.js, role: verifier, note: "独立実装。q∈{2,3,4,5,7,8,9,11,13,16,25,27}でT1..T9全ALL PASS（q=13はG0全列挙4,798,248要素でN_G0(U⁻)集合一致、q≤9でC_G0(U⁻)・点安定化群の全列挙集合一致、q≤7で無秩序軌道全数）"}
+  - {path: research/experiments/w54-e1-family-stabilizer-20261202/w54b.js, role: verifier, note: "定理G（flip族）検証。q∈{2,3,4,5,7,8,9,11,13,16,25,27}でT10A..T10D全ALL PASS（q≤7はG0全要素列挙でflip元集合の完全一致、標数2はStab_unord=flip族∪向き保存安定化族と一致）"}
   - {path: research/experiments/w54-e1-family-stabilizer-20261202/README.md, role: manifest, note: "主張表・再現方法・実行環境開示"}
   - {path: research/experiments/w54-e1-family-stabilizer-20261202/outputs/w54_q13.txt, role: output, note: "q=13（G0全列挙・|N|=26,364）ALL PASS・10.7s"}
 ---
@@ -53,6 +54,12 @@ K1525 の代表ペアをすべて含む: P(e2,0) = P5、P(e2,t) (t≠0) = P6nc�
 7. **系F**: **S_P3 = U⁻ × K'**（各成分ごとに可換な直積）。
    K1525 で観測された P3 の可換性 (F_q,+)³ の構造的理由は、
    L の単冪根群 U⁻ と κ の p0-シア部分 K' が互いに各成分ごとに可換だからである。
+8. **定理G（flip 族の統一・全標数）**: P(e2,t) → P(e2,−t) の向き反転写像を与える元は
+   ちょうど **flip_1(t) = { l_[−1,0,c,−1] κ(−1,0,−t) : c ∈ F_q }**（位数 q）、
+   P(0,t) → P(0,−t) はちょうど **{ l_M κ(0,0,−t) } = L·z_{−t}**（位数 q(q²−1)、z 中心）。
+   t = 0 の前者は K1522 の P5 swap 族、標数2 では両者は setwise swap になって
+   P6nc/P6coll の swap 族（K1522/K1526）を再生し、奇標数では異ペア間の向き反転写像として
+   **K1507 の t-class {t,−t} 合流を明示元で構成的に実現**する。
 
 ## 現在の根拠
 
@@ -65,6 +72,10 @@ K1525 の代表ペアをすべて含む: P(e2,0) = P5、P(e2,t) (t≠0) = P6nc�
   (7) T6 系D の方向検査（期待族全要素 × 全 t≠s、q ≤ 5 は G0 全列挙 brute）、
   (8) T7 無秩序軌道 {t,−t} と |Stab_unord|（q ≤ 7、G0 全要素）、
   (9) T8 点安定化群の全列挙集合一致（q ≤ 9）と方向検査、(10) T9 系F の積法則全数。
+- 機械検証（addendum）: w54b.js が定理G を検証: T10A flip 族の全要素検査と族サイズ
+  （q と q(q²−1)）、T10B q ≤ 7 で G0 全要素列挙による flip 元集合の完全一致
+  （標数2 では期待集合 = Stab_unord となり K1521 偶標数位数 2q・2q(q²−1) と一致）、
+  T10C setwise swap ⟺ t = −t、T10D P5 swap（全標数）。全 q で ALL PASS。
 
 ## 限界・開示
 
