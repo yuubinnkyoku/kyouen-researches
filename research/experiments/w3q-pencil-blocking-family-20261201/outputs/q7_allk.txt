@@ -1,0 +1,5 @@
+q=7 pencil construction, ALL instances over all (r,x) pairs and all k=1..6 (q7_allk_verify.py)
+instances=2822400 blocking=2822400 bad=0 size=55 exact (all)
+per_k={1: 156800, 2: 470400, 3: 784000, 4: 784000, 5: 470400, 6: 156800}
+= 400 r x 56 x per-Pi x C(7,k): structural fact F6 (q lines through x avoiding r) machine-confirmed at every (r,x)
+time=172.0s (python3, single process)
