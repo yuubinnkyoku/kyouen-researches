@@ -7,7 +7,7 @@
 - **depends_on**: K1481, K1482, K1484, K1485, K1486
 - **artifacts**: research/experiments/ag2q-mono-hyperoval-census-q2048-q4096-20261201/
 - **scope**: char-2 PG(2,q), q ∈ {2048, 4096}; M_d = {(t^d,t,1)} ∪ {N,INF}; exhaustive over ALL exponents d ∈ [1, q−1]
-- **relations**: extends K1481 (センサスの q ≤ 128 から h=11/12 へ拡張); resolves K1486 予想E (h=12 で成立を直接検証); extends K1485 (既知構成六変換閉包への完全帰属を h=11/12 で検証); addresses K1484 残務 (q=2048 センサス・16MiB M 表問題は slope 補題で回避); addresses K1486 次課題 1
+- **relations**: extends K1481 (センサスの q ≤ 128 から h=11/12 へ拡張); resolves K1486 予想E (h=12 で成立を直接検証); extends K1485 (既知構成六変換閉包への完全帰属を h=11/12 で検証); addresses K1484 残務 (q=2048 センサス・16MiB M 表問題は slope 補題で回避); addresses K1486 次課題 1; extended_by K1491 (h=13/14 への拡張・q=8192 51 指数で beyond-classical なし・q=16384 15 指数で予想E h=14 成立)
 
 ## 主張 (EXHAUSTIVE・2 実装)
 
@@ -54,3 +54,15 @@ stage 計数の総和が q−1 (2047 / 4095) で全指数判定を確認。
 - 予想E は h=12 で成立。h ≥ 14 偶数は引き続き予想 (K1486)。
 - 標準 11×11 空盤・19 roots・二石 root {60,27}・第三手 {100,108}・
   全 closure class は全時点 UNKNOWN・verdict 不消費。
+
+## h=13/14 拡張 (K1491・2026-12-01)
+
+K1491 (research/experiments/ag2q-mono-hyperoval-census-q8192-q16384-20261201/)
+が本 kit の census_a.js/census_b.js を多項式引数のみ変更して h=13/14 に拡張
+(h=13: A=0x201b/B=0x20af・h=14: A=0x402b/B=0x40af)。
+
+- **q=8192: 51 指数** (translation 33 ∪ Segre 6 ∪ Glynn 12・両方向精確・
+  beyond-classical なし・Glynn σ=128, γ=2^10, σ+γ=1152, 3σ+4=388・両軌道は別)。
+- **q=16384: 15 指数** (translation のみ・K1486 予想E の h=14 検証成立)。
+- 本項の「h ≥ 13 は未計算」「h ≥ 14 偶数は引き続き予想」の残務は h=13/14 分
+  解消。次は h=15 (member 推定 39・1 実装 10〜20 分見積り)。

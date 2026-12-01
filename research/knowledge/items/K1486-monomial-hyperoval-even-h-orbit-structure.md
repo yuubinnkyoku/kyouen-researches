@@ -7,7 +7,7 @@
 - **depends_on**: K1481, K1482, K1483, K1484, K1485
 - **artifacts**: research/experiments/ag2q-mono-hyperoval-even-h-orbit-structure-20261130/
 - **scope**: h = 4,6,...,30 偶数 (q=2^h)・translation 2^i (gcd(i,h)=1) の Theorem 2.13 六変換軌道
-- **relations**: extends K1485 (軌道分割の h≤10 から h≤30 偶数全数へ・一般公式化); addresses K1485 次候補 (2) (軌道構造 closed form); extended_by K1488 (予想E の h=12 直接検証成立)
+- **relations**: extends K1485 (軌道分割の h≤10 から h≤30 偶数全数へ・一般公式化); addresses K1485 次候補 (2) (軌道構造 closed form); extended_by K1488 (予想E の h=12 直接検証成立); extended_by K1491 (予想E の h=14 検証成立)
 
 ## 主張 (h=4..30 全偶数で検証済み計算事実)
 
@@ -52,3 +52,14 @@ closure(2)={2,2048,4094} ∪ closure(32)={32,128,1322,2774,3968,4064}**
 予想E の h=12 予測 {2,2048,4094} ∪ orbit(32) と**精確一致**で
 **予想E は h=12 で成立** (closure(128)=closure(32) の軌道合体も実測・
 N(12)=9)。次課題 1 は解消。h ≥ 14 偶数は引き続き予想。
+
+## 予想E の h=14 検証 (K1491・2026-12-01)
+
+K1491 (research/experiments/ag2q-mono-hyperoval-census-q8192-q16384-20261201/)
+が q=16384 センサスを実施:
+
+**census = 15 指数 = closure(2)={2,8192,16382} ∪ closure(2^3)={8,2048,4682,11702,14336,16376} ∪ closure(2^5)={32,512,1058,15326,15872,16352}**
+
+予想E の N(14)=3+6(φ(14)/2−1)=15 と精確一致・orbit(2^3)=orbit(2^11)・
+orbit(2^5)=orbit(2^9) の逆元類 merge を実測。**予想E は h=14 でも成立**。
+h=12, 14 で成立済み・偶数 h ≥ 16 は引き続き予想。
