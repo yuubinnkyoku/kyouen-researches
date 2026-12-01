@@ -9,6 +9,7 @@ relations:
   - {type: extends, target: K1522, note: "K1522が位数のみ与えた順序対安定化群を明示族として完全決定し構造を同定。次候補(a)（位数qのP4/P6nc）と(b)（P6collのL射影像）を解決: P4はl_[1,0,−c,1]κ(c,0,−c)のグラフ型F_q^+、P6ncはP5と同一部分群U⁻、P6collの順序対安定化群はLそのもので≅SL(2,q)。"}
   - {type: extends, target: K1521, note: "K1521の無秩序位数表（|Stab|=|G0|/|orbit|）と補題A（指数≤2）から順序対位数表（K1522系2）を経て、安定化群の群構造まで確定。"}
   - {type: extends, target: K1516, note: "G0=K⋊Lのl·κ一意分解・基本式を成分比較に使用。補題Z（Z(G0)={κ(0,0,x3)}、位数q）はK1516の構造定理の補完。"}
+  - {type: extended_by, target: K1526, note: "P3の無秩序安定化群を半直積(F_q,+)³⋊C₂として完全決定し、swap元の共役作用を閉形式φ(c,c0,x3)=(c,c−c0,x3+c−2c0)で明示（全標数）。次候補(a)のP3部分を解決。"}
 artifacts:
   - {path: research/experiments/w52-ordered-stabilizer-structure-20261202/w52-PROOF.md, role: proof, note: "各keyの成分比較による全称証明（全標数）・群法則の導出（P3の(c,c0,x3)加法則・P4のh(c)h(c')=h(c+c')・B⁻の積公式）・補題Zの証明・無秩序化の構造系"}
   - {path: research/experiments/w52-ordered-stabilizer-structure-20261202/w52.js, role: verifier, note: "q=2..13でFAM/CLO/EXH（G0全要素列挙・集合一致・無秩序位数）/STRUCT（可換性・P5≡P6nc・Z(G0)中心性と極大性）を検証。全ALL PASS。"}
@@ -47,6 +48,9 @@ P6 両 key の安定化族は t に依らない。
 
 ## 系: 無秩序安定化群の構造（swap key）
 
+- **P3**: t0 = l_{−I} κ(0,−1,0)（位数2・t0²=id）で Stab_unord ≅ (F_q,+)³ ⋊ C₂、
+  共役作用は閉形式 φ(c,c0,x3) = (c, c−c0, x3+c−2c0)。全 swap 元が同一 φ を誘導（t·t0 ∈ S3 可換）。
+  詳細は K1526。
 - **P2**: s = l_[[0,1],[−1,0]]（K1522 swap 族の Weyl 代表）は s² = l_{−I} ∈ S、s T_a s⁻¹ = T_{a⁻¹}、sZs⁻¹ = Z。
   **Stab_unord(P2) ≅ N_{SL(2,q)}(T) × F_q^+**（位数 2q(q−1)）。
 - **P6 直線・標数 2**: swap 族 = L·z_t（z_t = κ(0,0,t) 中心、z_t² = 1）で
