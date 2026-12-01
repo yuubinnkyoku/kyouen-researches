@@ -9,6 +9,7 @@ relations:
   - {type: extends, target: K1521, note: "K1521の機械観察O1（swap∈{0,fix}則と出現パターン）とO3（順序対位数の標数非依存閉形式）を全称証明して定理化。補題A（Stab_ord ⊴ Stab_unord、指数≤2）はswap則の前半を全称化、各keyの線形条件解析でswap集合を明示族として完全決定、K1521の無秩序位数表と合わせて順序対位数表が系として出る。w50の実測swap値と族サイズは全qで一致。"}
   - {type: extends, target: K1516, note: "G0=K⋊L構造・l·κ一意分解・κとliftLの明示作用（e0↦e0+c0p0, e1↦e1−c2e0+c0e2+x3p0, e2↦e2+c2p0）を成分比較に使用。"}
   - {type: related, target: K1507, note: "点軌道{p0},A,B（補題1）によるP1/P4非swapの論法（K1521 O2）を引用。"}
+  - {type: extended_by, target: K1525, note: "順序対安定化群を明示族として完全決定し構造を同定（次候補(a) P4/P6nc構造と(b) P6collのL射影像=SL(2,q)全体を解決）。P3は可換q³群・P5=P6nc=U⁻・補題Z(G0)={κ(0,0,x3)}。"}
 artifacts:
   - {path: research/experiments/w51-swap-families-20261201/w51-PROOF.md, role: proof, note: "補題A、各keyのswap集合の完全決定（線形条件の解、全称）、系1（出現パターン）、系2（順序対位数表の定理化）。"}
   - {path: research/experiments/w51-swap-families-20261201/w51.js, role: verifier, note: "族の全要素が代表ペアを交換することと、G0全要素列挙のswap個数=族サイズ（集合一致）をq=2..13で検証。全SWAPFAM=PASS。"}
@@ -41,6 +42,8 @@ artifacts:
 | P6 非直線 | l_{[[−1,0],[c,−1]]} κ(−1,0,t) | q | 標数 2 のみ |
 
 補題A（Stab_ord ⊴ Stab_unord、指数 ≤ 2）と K1521 の無秩序位数表から、順序対安定化群位数は標数に依らず P1/P2 = q(q−1), P3 = q³, P4/P5/P6nc = q, P6coll = q(q²−1)（全称）。
+
+K1525 により各 key の順序対安定化群は明示族として完全決定され、構造（B⁻・F_q^*×F_q^+・(F_q,+)³・F_q^+×2種・SL(2,q)）まで同定された。w51-PROOF の次候補 (a)(b) は K1525 で解決。
 
 ## 現在の根拠
 
