@@ -1,0 +1,36 @@
+{
+  "q": 7,
+  "form": "B(x,y)=x0*y1-x1*y0+x2*y3-x3*y2 over F_7",
+  "n_points": 400,
+  "n_lines": 400,
+  "points_per_line": [
+    8
+  ],
+  "lines_per_point": [
+    8
+  ],
+  "collinear_pairs": 11200,
+  "pairs_on_common_line_max": 1,
+  "degree_all": [
+    56
+  ],
+  "lambda_values_(common_nbrs_of_adjacent_pairs)": [
+    6
+  ],
+  "lambda_pair_counts": {
+    "6": 11200
+  },
+  "mu_values_(common_nbrs_of_nonadjacent_pairs)": [
+    8
+  ],
+  "mu_pair_counts": {
+    "8": 68600
+  },
+  "is_srg": true,
+  "expected_srg_params": [
+    56,
+    6,
+    8
+  ],
+  "note": "For W(3,q) the collinearity graph is srg(v, q(q+1), q-1, q+1); at q=7: srg(400,56,6,8). (lambda counts common neighbours excluding the two vertices themselves.)"
+}

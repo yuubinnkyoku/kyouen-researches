@@ -1,0 +1,54 @@
+{
+ "identity": "for a spread S: sum_{L in S} |C cap L| = |C| (a spread partitions the points), so sum_{L in S} (|C cap L| - 1) = |C| - 26",
+ "one_line_proof": "If C blocks, each term |C cap L| - 1 >= 0, so each term is at most the total |C| - 26, i.e. |C cap L| <= |C| - 25 for every line L of the spread; every line of W(3,5) lies in one of the 300 spreads, so the bound holds for every line.",
+ "scope": "blocking sets only (|C cap L| >= 1 for all L)",
+ "k28": {
+  "cap": 3,
+  "statement": "no line carries 4 or more points of a 28-set",
+  "valid": true,
+  "why": "sum_{L in S} (|C cap L| - 1) = 28 - 26 = 2, so each term <= 2"
+ },
+ "k29": {
+  "cap": 4,
+  "statement": "no line carries 5 or more points of a 29-set",
+  "valid": true,
+  "why": "sum_{L in S} (|C cap L| - 1) = 29 - 26 = 3, so each term <= 3",
+  "cap3_valid": false,
+  "cap3_counterexample": {
+   "set": "the recorded 29-point blocking set W29",
+   "line": 122,
+   "points_on_that_line": [
+    24,
+    39,
+    95,
+    108
+   ],
+   "count": 4,
+   "note": "consistent with the cap-4 bound, which is sharp here"
+  }
+ },
+ "k30": {
+  "cap": 5,
+  "statement": "no line carries 6 or more points of a 30-set",
+  "valid": true,
+  "why": "sum = 30 - 26 = 4, so each term <= 4 (and a line cannot hold 6 points of a 30-set unless it is a full line; cap 5 is the sharp form of the trivial bound)"
+ },
+ "correction_note": "An earlier version of this file claimed the `<= 3 per line` cut was invalid for W(3,5) full stop, using W29 as the counterexample. That was wrong: the cap depends on k, and the k = 28 statement is exactly the one that matters for the 28-point question. This file now records the scoped statement. The filename `fact_cap3_refuted.json` is replaced by this one.",
+ "filename_note": "successor of fact_cap3_refuted.json (name was based on the error)",
+ "verification": {
+  "n_spreads": 300,
+  "every_line_in_some_spread": true,
+  "incidence_per_line": [
+   50
+  ],
+  "w29_histogram": {
+   "1": 145,
+   "2": 5,
+   "3": 5,
+   "4": 1
+  },
+  "predicted_max_at_k29": 4,
+  "observed_max_at_k29": 4
+ },
+ "consequence_for_this_experiment": "At k = 28 the cut sum_{p in L} x_p <= 3 is a valid constraint, so the cap3 = True model at k = 28 has the same feasible sets as the plain model and its infeasibility is a valid proof for the two-pencil family. The headline runs here are still cap-free (cap3 = False), which is stronger than needed."
+}

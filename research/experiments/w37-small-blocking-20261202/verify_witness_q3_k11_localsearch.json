@@ -1,0 +1,86 @@
+{
+  "witness_q3_k11_localsearch.json": {
+    "q": 3,
+    "n_points": 40,
+    "n_lines": 40,
+    "line_sizes": [
+      4
+    ],
+    "claimed_size": 11,
+    "distinct": true,
+    "in_range": true,
+    "uncovered_lines": 0,
+    "blocks_every_line": true,
+    "verdict": "VERIFIED BLOCKING SET",
+    "coordinates": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        1
+      ]
+    ],
+    "source": "witness_q3_k11_localsearch.json",
+    "note": "local search k=11 for W(3,3) (tau=11)"
+  }
+}

@@ -1,0 +1,102 @@
+{
+ "status": "EXHAUSTIVE-UNSAT",
+ "claim": "W(3,5) = GQ(5,5) has no blocking set of size <= 28; therefore tau = 29 (the verified 29-point blocking set W29 gives tau <= 29).",
+ "tau": 29,
+ "k28": "none",
+ "method": "spread + 2 extras reduction (complete), solved on the 7 pair-orbit representatives of the spread stabiliser",
+ "board": {
+  "path": "research/experiments/w35-close-k1-tau-20261201/independent_tau/board.txt",
+  "points": 156,
+  "lines": 156,
+  "points_per_line": 6,
+  "lines_per_point": 6,
+  "collinear_pairs": 2340,
+  "srg_check": "srg(156,30,4,6) verified; two points on at most one line, 2340 collinear pairs"
+ },
+ "spread": {
+  "lines": [0, 7, 14, 21, 28, 35, 58, 62, 66, 75, 79, 83, 87, 91, 100, 104, 108, 112, 116, 125, 129, 133, 137, 141, 150, 154],
+  "count": 26,
+  "verified": "pairwise disjoint, cover all 156 points (greedy exact cover over the 156 lines)",
+  "classes": [
+   [0, 6, 7, 8, 9, 10], [1, 31, 36, 41, 46, 51], [2, 56, 62, 68, 74, 80], [3, 81, 88, 95, 97, 104],
+   [4, 106, 114, 117, 125, 128], [5, 131, 140, 144, 148, 152], [11, 42, 72, 102, 107, 137],
+   [12, 38, 69, 100, 126, 132], [13, 32, 64, 91, 123, 155], [14, 54, 57, 90, 118, 146],
+   [15, 49, 78, 82, 111, 145], [16, 44, 79, 89, 124, 134], [17, 37, 73, 84, 120, 151],
+   [18, 34, 66, 103, 115, 147], [19, 55, 63, 96, 109, 142], [20, 50, 59, 93, 127, 136],
+   [21, 43, 58, 98, 113, 153], [22, 40, 76, 92, 108, 149], [23, 33, 75, 87, 129, 141],
+   [24, 52, 70, 83, 121, 139], [25, 47, 61, 105, 119, 133], [26, 45, 65, 85, 130, 150],
+   [27, 39, 60, 101, 122, 143], [28, 35, 77, 99, 116, 138], [29, 53, 71, 94, 112, 135],
+   [30, 48, 67, 86, 110, 154]
+  ]
+ },
+ "reduction": {
+  "statement": "For any spread S and any blocking C with |C| = 28: |C cap L| >= 1 for all 26 L in S and the sum is 28, so C = T u {e1,e2} with T a transversal (exactly one point per class). Conversely every blocking set of size <= 28 containing a pair {e1,e2} is a model of the instance for that pair (capacity 1 + #extras per class, at least one point per class, all 130 non-spread lines hit). Hence: all pairs UNSAT  <=>  no blocking set of size <= 28.",
+  "parameters_covered": "28-sets with extras in one class (3 points there, capacity 3) and with extras in two classes (2 points each, capacity 2); 27- and 26-sets are covered as well because their 'doubled' class gives a valid pair."
+ },
+ "orbit_reduction": {
+  "group": "subgroup K of the stabiliser of the spread, 12 generators (random products of symplectic transvections, seed 20261202)",
+  "verification": "each generator verified to be a bijection preserving all 156 board lines (an automorphism) and to map every spread line to a spread line; the 7 computed pair-orbits partition all 12090 unordered pairs",
+  "n_orbits": 7,
+  "orbit_sizes": [78, 156, 156, 1950, 1950, 3900, 3900],
+  "orbit_sizes_sum": 12090,
+  "representatives": [[0, 1], [0, 6], [0, 7], [0, 9], [0, 31], [0, 36], [0, 51]],
+  "coverage_of_all_pairs": "12090/12090 = 100%",
+  "validity": "if g in K maps {e1,e2} to the representative, g maps the spread to itself, permutes the 26 classes, maps non-spread lines to non-spread lines and preserves collinearity, so g maps models to models; SAT/UNSAT is therefore constant on an orbit",
+  "artifact": "verify_orbits.py / my_orbits.json (independent recomputation, matches ../pair_orbits.json exactly)"
+ },
+ "solves": [
+  {"pair": [0, 1], "mode": "relaxed", "status": "UNSAT", "sec": 135.76, "conflicts": 814156},
+  {"pair": [0, 1], "mode": "strict", "status": "UNSAT", "sec": 84.44, "conflicts": 630415},
+  {"pair": [0, 6], "mode": "relaxed", "status": "UNSAT", "sec": 84.27, "conflicts": 685465},
+  {"pair": [0, 6], "mode": "strict", "status": "UNSAT", "sec": 117.86, "conflicts": 729200},
+  {"pair": [0, 7], "mode": "relaxed", "status": "UNSAT", "sec": 116.01, "conflicts": 733996},
+  {"pair": [0, 7], "mode": "strict", "status": "UNSAT", "sec": 113.04, "conflicts": 678588},
+  {"pair": [0, 9], "mode": "relaxed", "status": "UNSAT", "sec": 98.29, "conflicts": 625041},
+  {"pair": [0, 9], "mode": "strict", "status": "UNSAT", "sec": 126.81, "conflicts": 735717},
+  {"pair": [0, 31], "mode": "relaxed", "status": "UNSAT", "sec": 137.59, "conflicts": 809560},
+  {"pair": [0, 31], "mode": "strict", "status": "UNSAT", "sec": 91.52, "conflicts": 630944},
+  {"pair": [0, 36], "mode": "relaxed", "status": "UNSAT", "sec": 51.38, "conflicts": 322399},
+  {"pair": [0, 36], "mode": "strict", "status": "UNSAT", "sec": 75.19, "conflicts": 421927},
+  {"pair": [0, 51], "mode": "relaxed", "status": "UNSAT", "sec": 43.59, "conflicts": 403637},
+  {"pair": [0, 51], "mode": "strict", "status": "UNSAT", "sec": 41.25, "conflicts": 339259}
+ ],
+ "encoding": {
+  "relaxed": "vars = one per (class, point), 156 vars; >=1 point per spread class (26 six-literal clauses); at-most-1 per class (15 binary clauses) except at-most-2 / at-most-3 (CardEnc sequential counter) in the classes holding 1 / 2 extras; units for e1,e2; one clause per non-spread line (130 six-literal clauses, 6 distinct classes each). Models = blocking sets of size <= 28 containing both extras (superset of the 28-sets, so UNSAT is the stronger statement).",
+  "strict": "relaxed + at least one NON-extra point in each extras' class => exactly 2 (or 3) points there, i.e. exactly |C| = 28 and the transversal point is never the extra.",
+  "solver": "python-sat CaDiCaL153 (pycadical), no conflict budget on the decisive runs",
+  "sizes": "156 vars + <= 34 cardinality aux vars per instance"
+ },
+ "controls": {
+  "0_extras_26set": {"expected": "UNSAT (no ovoid in W(3,5))", "got": "UNSAT", "sec": 23.07, "conflicts": 323569},
+  "3_extras_W29": {"expected": "SAT and the model must verify", "got": "SAT", "sec": 3.15, "conflicts": 50631,
+                   "model_size": 29, "model_blocking": true, "model_contains_extras": true,
+                   "model_line_histogram": {"1": 145, "2": 5, "3": 5, "4": 1},
+                   "note": "histogram identical to the known W29 profile; this also shows the pipeline can find a 29-set, i.e. it is not systematically UNSAT"}
+ },
+ "cost_measurements": {
+  "single_pair_single_core": "~23-34 s, 450k-460k conflicts (CaDiCaL)",
+  "solver_comparison_pair_0_1": {"cadical153": "447627 conflicts / 33.7 s", "minisat22": "216735 conflicts / 38.4 s", "glucose4": "216735 conflicts / 37.7 s"},
+  "naive_full_sweep": "12090 pairs x ~450k conflicts ~ 5.4e9 conflicts ~ 66-75 CPU-hours (~4-5 h on 16 cores)",
+  "small_budget_probe": "400 pairs at a 6000-conflict budget: 0 resolved (all UNKNOWN) -> no pair is refuted cheaply",
+  "spot_sample_full_budget": "20 pairs at full budget (aborted wide sweep, sweep_sample.jsonl): 20/20 UNSAT, median 674k conflicts",
+  "with_orbit_reduction": "7 solves per encoding, 143.5 s wall for 14 parallel solves"
+ },
+ "honesty_notes": [
+  "The 14 decisive UNSAT answers come from CaDiCaL153; no DRAT/LRAT proof was logged, so they are trusted-on-solver rather than proof-checked. The surrounding structure (board, spread, orbit partition, reduction, controls) is independently verified in this directory.",
+  "The relaxed encoding deliberately allows the 'extras are wasted (they are also the transversal point)' case, i.e. it searches a SUPERSET of the 28-sets; UNSAT there is therefore stronger, not weaker, than the intended statement.",
+  "An earlier wide sweep of individual pairs was abandoned: 12090 full-budget solves do not fit a 25-minute budget. It is superseded by the orbit reduction, not by any change to the method.",
+  "The parent's ../k28_decided.json reported a '28-set witness' of size 36 (its instance was missing the at-most clauses for the extras' classes); that artifact is not used here. No size-28 set was found under either encoding in this run."
+ ],
+ "artifacts": {
+  "gq.py": "board reader, srg/spread verification, blocking-set verifier",
+  "satcore.py": "CNF builder (relaxed), solver wrapper",
+  "controls.py / controls.json": "0-extra and 3-extra controls",
+  "verify_orbits.py / my_orbits.json": "independent verification of the 7 pair-orbits under the spread stabiliser",
+  "reps.py / reps_result.json": "the decisive 7 x 2 solves",
+  "sweep.py / sweep_sample.jsonl / probe_sweep.jsonl": "time-boxed wide-sweep attempts (cost measurements)",
+  "analyze.py / progress.json": "aggregation",
+  "SUMMARY.md": "write-up"
+ },
+ "wall_clock_seconds": 143.5,
+ "repro": "cd research/experiments/w35-tau28-20261202/independent_sat && python verify_orbits.py && python controls.py && python reps.py"
+}

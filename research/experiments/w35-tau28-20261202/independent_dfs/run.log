@@ -1,0 +1,144 @@
+# Run log -- W(3,5) 28-point blocking set, independent C DFS (pair-major + orbit reduction)
+# board: research/experiments/w35-close-k1-tau-20261201/independent_tau/board.txt
+# compilers available: gcc 15.2.0 (MSYS2 UCRT64), clang 22.1.8, MSVC cl 19.x. Used gcc -O3 -march=native.
+
+== SUPERSEDED: class-order DFS (w35_dfs.c), branch 0, nodeCap 2e8 (partial, not used for verdict) ==
+BOARD ../../w35-close-k1-tau-20261201/independent_tau/board.txt points=156 lines=156 spread=26 disjoint lines
+SPREAD 0 7 14 21 28 35 58 62 66 75 79 83 87 91 100 104 108 112 116 125 129 133 137 141 150 154
+CLASSES | 0 6 7 8 9 10 | 1 31 36 41 46 51 | 2 56 62 68 74 80 | 3 81 88 95 97 104 | 4 106 114 117 125 128 | 5 131 140 144 148 152 | 11 42 72 102 107 137 | 12 38 69 100 126 132 | 13 32 64 91 123 155 | 14 54 57 90 118 146 | 15 49 78 82 111 145 | 16 44 79 89 124 134 | 17 37 73 84 120 151 | 18 34 66 103 115 147 | 19 55 63 96 109 142 | 20 50 59 93 127 136 | 21 43 58 98 113 153 | 22 40 76 92 108 149 | 23 33 75 87 129 141 | 24 52 70 83 121 139 | 25 47 61 105 119 133 | 26 45 65 85 130 150 | 27 39 60 101 122 143 | 28 35 77 99 116 138 | 29 53 71 94 112 135 | 30 48 67 86 110 154
+PARAMS extras=2 ecapT=16 ecapFinal=1000000000 maxDead=10 branch=0 nodeCap=200000000
+HIST 1 1 1 1 1 1 3 15 87 522 3128 18728 109390 584226 2835092 11698603 32874250 52356265 47820652 31115860 14875108 4893140 772158 42446 322 0 0
+NODES 200000001
+FINAL_CHECKS 0
+BLOCKING_SETS 0
+STATUS CAPPED
+WALL_MS 16458
+
+
+== PAIR-MAJOR DECISIVE RUN: useE=0 (no E<=18 filter) ==
+PAIR 0 1 useE=0 e3test=-1 M=120 nodes=8718806 status=UNSAT
+WALL_MS 6753
+
+PAIR 0 6 useE=0 e3test=-1 M=120 nodes=7552960 status=UNSAT
+WALL_MS 5782
+
+PAIR 0 7 useE=0 e3test=-1 M=120 nodes=7951763 status=UNSAT
+WALL_MS 5987
+
+PAIR 0 9 useE=0 e3test=-1 M=120 nodes=10111089 status=UNSAT
+WALL_MS 7587
+
+PAIR 0 31 useE=0 e3test=-1 M=121 nodes=7975163 status=UNSAT
+WALL_MS 5806
+
+PAIR 0 36 useE=0 e3test=-1 M=120 nodes=9145808 status=UNSAT
+WALL_MS 6672
+
+PAIR 0 51 useE=0 e3test=-1 M=120 nodes=9469354 status=UNSAT
+WALL_MS 6901
+
+== PAIR-MAJOR CROSS-CHECK: useE=1 (E(C)<=18 budget) ==
+PAIR 0 1 useE=1 e3test=-1 M=120 nodes=7484480 status=UNSAT
+WALL_MS 5516
+
+PAIR 0 6 useE=1 e3test=-1 M=120 nodes=5912268 status=UNSAT
+WALL_MS 4406
+
+PAIR 0 7 useE=1 e3test=-1 M=120 nodes=6529517 status=UNSAT
+WALL_MS 4763
+
+PAIR 0 9 useE=1 e3test=-1 M=120 nodes=8125198 status=UNSAT
+WALL_MS 5968
+
+PAIR 0 31 useE=1 e3test=-1 M=121 nodes=6600116 status=UNSAT
+WALL_MS 4888
+
+PAIR 0 36 useE=1 e3test=-1 M=120 nodes=7996606 status=UNSAT
+WALL_MS 5706
+
+PAIR 0 51 useE=1 e3test=-1 M=120 nodes=8258510 status=UNSAT
+WALL_MS 5910
+
+== POSITIVE CONTROL: pair {57,90}, third point 99 excluded from need set (must be SAT) ==
+PAIR 57 90 useE=0 e3test=99 M=115 nodes=2398581 status=FOUND
+WITNESS n=29 8 31 80 97 106 152 137 100 91 14 145 124 84 34 63 136 21 76 75 139 133 130 27 77 29 30 57 90 99
+VERIFY OK E=26
+WALL_MS 1613
+
+== KNOWN 29-SET W29: direct verification + decomposition (w35_dfs.c seed mode) ==
+BOARD C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w35-close-k1-tau-20261201\independent_tau\board.txt points=156 lines=156 spread=26
+SPREAD 0 7 14 21 28 35 58 62 66 75 79 83 87 91 100 104 108 112 116 125 129 133 137 141 150 154
+CLASSES | 0 6 7 8 9 10 | 1 31 36 41 46 51 | 2 56 62 68 74 80 | 3 81 88 95 97 104 | 4 106 114 117 125 128 | 5 131 140 144 148 152 | 11 42 72 102 107 137 | 12 38 69 100 126 132 | 13 32 64 91 123 155 | 14 54 57 90 118 146 | 15 49 78 82 111 145 | 16 44 79 89 124 134 | 17 37 73 84 120 151 | 18 34 66 103 115 147 | 19 55 63 96 109 142 | 20 50 59 93 127 136 | 21 43 58 98 113 153 | 22 40 76 92 108 149 | 23 33 75 87 129 141 | 24 52 70 83 121 139 | 25 47 61 105 119 133 | 26 45 65 85 130 150 | 27 39 60 101 122 143 | 28 35 77 99 116 138 | 29 53 71 94 112 135 | 30 48 67 86 110 154
+PARAMS extras=3 ecapT=16 ecapFinal=1000000000 maxDead=15 branch=0 nodeCap=0
+SEED n=29
+  verify: |C|=29 distinct=1 E=26 allLinesMet=1
+  verify: line histogram {1:145,2:5,3:5,4:1,}
+SEED classes: 1 1 1 1 1 1 1 1 1 3 1 1 1 1 1 1 1 1 1 1 1 1 1 2 1 1
+SEED extras=3 57 90 99
+SEED E_T=22
+SEED U=15: L2 L15 L33 L48 L52 L60 L65 L70 L77 L80 L85 L93 L111 L113 L134
+SEED cover_search: found=1 blockingSets=1 E=26 extras: 57 99 90
+
+== POSITIVE-CONTROL 29-SET: direct verification + decomposition ==
+BOARD C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w35-close-k1-tau-20261201\independent_tau\board.txt points=156 lines=156 spread=26
+SPREAD 0 7 14 21 28 35 58 62 66 75 79 83 87 91 100 104 108 112 116 125 129 133 137 141 150 154
+CLASSES | 0 6 7 8 9 10 | 1 31 36 41 46 51 | 2 56 62 68 74 80 | 3 81 88 95 97 104 | 4 106 114 117 125 128 | 5 131 140 144 148 152 | 11 42 72 102 107 137 | 12 38 69 100 126 132 | 13 32 64 91 123 155 | 14 54 57 90 118 146 | 15 49 78 82 111 145 | 16 44 79 89 124 134 | 17 37 73 84 120 151 | 18 34 66 103 115 147 | 19 55 63 96 109 142 | 20 50 59 93 127 136 | 21 43 58 98 113 153 | 22 40 76 92 108 149 | 23 33 75 87 129 141 | 24 52 70 83 121 139 | 25 47 61 105 119 133 | 26 45 65 85 130 150 | 27 39 60 101 122 143 | 28 35 77 99 116 138 | 29 53 71 94 112 135 | 30 48 67 86 110 154
+PARAMS extras=3 ecapT=16 ecapFinal=1000000000 maxDead=15 branch=0 nodeCap=0
+SEED n=29
+  verify: |C|=29 distinct=1 E=26 allLinesMet=1
+  verify: line histogram {1:145,2:5,3:5,4:1,}
+SEED classes: 1 1 1 1 1 1 1 1 1 3 1 1 1 1 1 1 1 1 1 1 1 1 1 2 1 1
+SEED extras=3 57 90 99
+SEED E_T=22
+SEED U=15: L2 L15 L33 L48 L52 L60 L65 L70 L77 L80 L85 L93 L111 L113 L134
+SEED cover_search: found=1 blockingSets=1 E=26 extras: 57 99 90
+
+== ORBIT RECOMPUTATION (pair_orbits_check.py, run in this directory) ==
+generators: 156
+B preserved by first transvection (40x40 sample): True
+stabiliser elements found: 12 tries: 4815
+pair orbits under found subgroup: 7
+orbit sizes: [78, 156, 156, 1950, 1950, 3900, 3900] ... [156, 1950, 1950, 3900, 3900]
+
+{
+ "n_orbits": 7,
+ "orbit_sizes": [
+  78,
+  156,
+  156,
+  1950,
+  1950,
+  3900,
+  3900
+ ],
+ "representatives": [
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   6
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   0,
+   9
+  ],
+  [
+   0,
+   31
+  ],
+  [
+   0,
+   36
+  ],
+  [
+   0,
+   51
+  ]
+ ]
+}

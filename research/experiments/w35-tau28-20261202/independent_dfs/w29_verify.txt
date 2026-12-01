@@ -1,0 +1,12 @@
+BOARD C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w35-close-k1-tau-20261201\independent_tau\board.txt points=156 lines=156 spread=26
+SPREAD 0 7 14 21 28 35 58 62 66 75 79 83 87 91 100 104 108 112 116 125 129 133 137 141 150 154
+CLASSES | 0 6 7 8 9 10 | 1 31 36 41 46 51 | 2 56 62 68 74 80 | 3 81 88 95 97 104 | 4 106 114 117 125 128 | 5 131 140 144 148 152 | 11 42 72 102 107 137 | 12 38 69 100 126 132 | 13 32 64 91 123 155 | 14 54 57 90 118 146 | 15 49 78 82 111 145 | 16 44 79 89 124 134 | 17 37 73 84 120 151 | 18 34 66 103 115 147 | 19 55 63 96 109 142 | 20 50 59 93 127 136 | 21 43 58 98 113 153 | 22 40 76 92 108 149 | 23 33 75 87 129 141 | 24 52 70 83 121 139 | 25 47 61 105 119 133 | 26 45 65 85 130 150 | 27 39 60 101 122 143 | 28 35 77 99 116 138 | 29 53 71 94 112 135 | 30 48 67 86 110 154
+PARAMS extras=3 ecapT=16 ecapFinal=1000000000 maxDead=15 branch=0 nodeCap=0
+SEED n=29
+  verify: |C|=29 distinct=1 E=26 allLinesMet=1
+  verify: line histogram {1:145,2:5,3:5,4:1,}
+SEED classes: 1 1 1 1 1 1 1 1 1 3 1 1 1 1 1 1 1 1 1 1 1 1 1 2 1 1
+SEED extras=3 57 90 99
+SEED E_T=22
+SEED U=15: L2 L15 L33 L48 L52 L60 L65 L70 L77 L80 L85 L93 L111 L113 L134
+SEED cover_search: found=1 blockingSets=1 E=26 extras: 57 99 90

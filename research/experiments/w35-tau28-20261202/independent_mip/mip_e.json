@@ -1,0 +1,21 @@
+{
+ "name": "e",
+ "K": 28,
+ "time_limit": 400.0,
+ "blocks": [
+  "cover+slack, min sum s",
+  "card",
+  "spread<=3",
+  "profile t3<=6"
+ ],
+ "nvars": 780,
+ "nrows": 626,
+ "status": 1,
+ "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+ "verdict": "time limit",
+ "seconds": 401.355,
+ "fun": null,
+ "mip_node_count": null,
+ "mip_dual_bound": null,
+ "mip_gap": null
+}
