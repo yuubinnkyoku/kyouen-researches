@@ -1,0 +1,49 @@
+# K1497 verify_a (egcd BFS + sparse Z[w] conditions)
+meta constants maxdeg=16 Wmax=9 Cmax=2 nconds=18
+meta lemma-audit OK (h=61..201: gap>=15, |V| bound < n)
+h=5 g=4 merges AB=1 AC=0 BC=0 sizes 6/6/2 condfails=1
+h=7 g=2 merges AB=0 AC=0 BC=1 sizes 2/6/6 condfails=1
+h=9 g=7 merges AB=1 AC=0 BC=0 sizes 6/6/6 condfails=1
+h=11 g=3 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=13 g=10 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=15 g=4 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=17 g=13 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=19 g=5 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=21 g=16 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=23 g=6 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=25 g=19 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=27 g=7 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=29 g=22 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=31 g=8 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=33 g=25 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=35 g=9 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=37 g=28 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=39 g=10 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=41 g=31 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=43 g=11 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=45 g=34 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=47 g=12 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=49 g=37 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=51 g=13 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=53 g=40 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=55 g=14 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=57 g=43 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=59 g=15 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=61 g=46 merges AB=0 AC=0 BC=0 sizes 6/6/6 condfails=0
+h=63 sample condfails=0 holds=0 ok=1
+h=65 sample condfails=0 holds=0 ok=1
+h=67 sample condfails=0 holds=0 ok=1
+h=69 sample condfails=0 holds=0 ok=1
+h=71 sample condfails=0 holds=0 ok=1
+h=73 sample condfails=0 holds=0 ok=1
+h=75 sample condfails=0 holds=0 ok=1
+h=77 sample condfails=0 holds=0 ok=1
+h=79 sample condfails=0 holds=0 ok=1
+h=81 sample condfails=0 holds=0 ok=1
+h=83 sample condfails=0 holds=0 ok=1
+h=85 sample condfails=0 holds=0 ok=1
+h=87 sample condfails=0 holds=0 ok=1
+h=89 sample condfails=0 holds=0 ok=1
+h=91 sample condfails=0 holds=0 ok=1
+h=93 sample condfails=0 holds=0 ok=1
+RESULT ALL_OK
