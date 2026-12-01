@@ -94,3 +94,7 @@ h=27: 135, h=31: 105）」のうち N(17)=63 は K1494 の定理 N(h) = 3+6(φ(h
 
 本作業は単項 hyperoval レーンのみ。標準 11×11 空盤 (19 roots・二石 root {60,27}・
 第三手 {100,108}・全 closure class) は全時点 UNKNOWN。
+
+## 更新 (2026-12-01, K1497 にて)
+
+- 残務 1「cross-family 合流の全称証明」は **K1497 で解決** (resolved_by: K1497)。定理 X: orbit(A)~orbit(B) ⟺ h∈{5,9}、orbit(B)~orbit(6) ⟺ h=7、orbit(A)∩orbit(6)=∅ (全奇数 h≥5)。系 C2: U(h)=18 (h≥11)・|census|=3φ(h)+15 が全称定理化され、本項の U(h) 表・cross-family 計算確認 (h≤61) は全称裏付けを得た。
