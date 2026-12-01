@@ -1,0 +1,71 @@
+{
+ "positive_control_55set": {
+  "size": 55,
+  "blocking": true,
+  "n_uncovered": 0,
+  "max_line_hit": 6,
+  "line_hit_histogram": {
+   "1": 385,
+   "3": 7,
+   "4": 7,
+   "6": 1
+  },
+  "spread_classes_covered": 50,
+  "class_counts_max": 6,
+  "excess": [
+   71,
+   78,
+   85,
+   92,
+   99
+  ],
+  "excess_expected": [
+   71,
+   78,
+   85,
+   92,
+   99
+  ],
+  "excess_matches_readme": true,
+  "sum_class_excess": 5
+ },
+ "negative_controls_random_53sets": [
+  {
+   "seed": 0,
+   "size": 53,
+   "blocking": false,
+   "n_uncovered": 113,
+   "max_line_hit": 4
+  },
+  {
+   "seed": 1,
+   "size": 53,
+   "blocking": false,
+   "n_uncovered": 112,
+   "max_line_hit": 4
+  },
+  {
+   "seed": 2,
+   "size": 53,
+   "blocking": false,
+   "n_uncovered": 108,
+   "max_line_hit": 4
+  },
+  {
+   "seed": 3,
+   "size": 53,
+   "blocking": false,
+   "n_uncovered": 104,
+   "max_line_hit": 5
+  },
+  {
+   "seed": 4,
+   "size": 53,
+   "blocking": false,
+   "n_uncovered": 113,
+   "max_line_hit": 5
+  }
+ ],
+ "negative_controls_any_blocking": false,
+ "verifier_is_not_vacuous": true
+}

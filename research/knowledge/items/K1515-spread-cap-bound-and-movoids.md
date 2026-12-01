@@ -89,6 +89,9 @@ spread を渡る和を取ると `B_L := Σ_{L'~L, L'≠L} j_{L'} = (q−1) j_L +
   （350 点の補集合が 50 点 ovoid になってしまうため）。`m = 5` は `m = 3` と同値。
 - 偶数 `m` は BLT 系 5.2（2-ovoid への分割）から。4-ovoid は spread あたり `2^25` 個（Cossidente–Culbert–Ebert–Marino）。
 - **未決は m = 3 と m = 5 のみ**で、補集合で同値（8 − 3 = 5）。
+- **注意（K1519）**: 障害は「奇数 m」ではない。`(q+1)/2`-ovoid は全ての奇数 q で存在し
+  （q=5 で m=3、q=9 で m=5）、一貫する予想は「m が偶数、または `m = (q+1)/2`、または（q 偶数の）m=1」。
+  q=7 では `(q+1)/2 = 4` なので m=3 は予想外。
 - BLP 2009 Section 9 の原文: "We conjecture that 3-ovoids of W(3, q) do not exist in larger characteristic."
   **Question 9.1** "Is there a 3-ovoid of W(3, q) for q an odd prime power greater than 5?" は
   2026 年時点で未解決（arXiv 全 "m-ovoid" 18 件、BLT の被引用 52 件、De Beule–Mannaert–Smaldore EJC 2024

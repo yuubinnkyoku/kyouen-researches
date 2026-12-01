@@ -1,0 +1,909 @@
+{
+ "generated": "2026-12-02T05:56:26+09:00",
+ "source": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w37-k53-20261202\\independent_sat\\results_long.jsonl",
+ "source_mtime": "2026-12-02T05:51:24+09:00",
+ "records": 56,
+ "records_raw_lines": 56,
+ "duplicate_orbit_records": [],
+ "bad_lines": 0,
+ "orbits_total": 86,
+ "orbits_recorded": 56,
+ "complete": false,
+ "missing_orbits": [
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85
+ ],
+ "status_counts": {
+  "UNKNOWN": 56
+ },
+ "sat": false,
+ "unsat": false,
+ "errors": 0,
+ "conflicts_total": 420640000,
+ "conflicts_min": 6240000,
+ "conflicts_median": 7690000.0,
+ "conflicts_mean": 7511428.571428572,
+ "conflicts_max": 8340000,
+ "seconds_total": 67864.4,
+ "cpu_hours_total": 18.85,
+ "seconds_median": 1212.6095,
+ "conflicts_per_sec": 6198.239820130805,
+ "sat_witness_checks": [],
+ "sat_is_a_53_point_blocking_set": false,
+ "survival": {
+  "n_censored_runs": 56,
+  "n_resolved_runs": 0,
+  "resolutions": 0,
+  "total_exposure_conflicts": 420640000,
+  "min_budget": 6240000,
+  "mean_budget": 7511428.571428572,
+  "lambda_upper95_per_conflict": 7.131989349562572e-09,
+  "p_resolve_by_min_budget_upper95": 0.04352785616418964,
+  "p_resolve_by_median_budget_upper95": 0.05216176414534157,
+  "median_conflicts_lower95": 97188476.67691179,
+  "mean_conflicts_lower95": 140213333.3333333,
+  "multiple_of_budget_given": 15.575076390530734,
+  "multiple_of_conf_cap": 3.239615889230393,
+  "hours_per_orbit_at_median_bound": 11.381158911628969,
+  "cpu_hours_86orbits_at_median_bound": 978.7796664000913,
+  "wall_hours_14workers_at_median_bound": 69.91283331429223,
+  "hours_per_orbit_at_30M": 2.300993011280847,
+  "rate_model": "rate(c) = 9060 * (c/1e6)^-0.36 conflicts/s per core (monitor's steady-state fit, independent CaDiCaL run)"
+ },
+ "geometry": {
+  "board_lines": 400,
+  "points": 400,
+  "spread_lines": 50,
+  "reps": 86,
+  "independent_audit": {
+   "board_header": [
+    400,
+    400
+   ],
+   "lines": 400,
+   "line_sizes_ok": true,
+   "point_range_ok": true,
+   "degree8_ok": true,
+   "collinear_pairs": 11200,
+   "collinear_pairs_expected": 11200,
+   "collinear_pair_duplicates": 0,
+   "lambda_bad_pairs": 0,
+   "mu_bad_pairs": 0,
+   "nonadjacent_pairs": 68600,
+   "srg": [
+    true,
+    "400,56,6,8"
+   ],
+   "spread_lines": 50,
+   "spread_distinct_lines": 50,
+   "spread_covers_all_points_once": true,
+   "spread_is_partition": true,
+   "nonspread_lines": 350,
+   "nonspread_distinct_classes_ok": true,
+   "reps": 86,
+   "reps_are_sorted_distinct_triples": true,
+   "reps_pairwise_distinct": true,
+   "reps_in_range": true,
+   "mulitiplicity_patterns": {
+    "1,1,1": 65,
+    "2,1": 16,
+    "3": 5
+   },
+   "M_distribution": {
+    "329": 61,
+    "330": 20,
+    "331": 5
+   },
+   "collinearity_pairs_histogram": {
+    "1,1,1": {
+     "0": 44,
+     "1": 16,
+     "2": 4,
+     "3": 1
+    },
+    "2,1": {
+     "1": 12,
+     "2": 4
+    },
+    "3": {
+     "3": 5
+    }
+   },
+   "pattern_3_all_collinear": true,
+   "pattern_21_min_one_collinear": true,
+   "triples_by_pattern": {
+    "(1,1,1)": 10035200,
+    "(1,2)": 548800,
+    "(3,)": 2800
+   },
+   "triples_sum": 10586800,
+   "C4003": 10586800,
+   "triples_partition_identity": true,
+   "reps_pattern_counts": {
+    "1,1,1": 65,
+    "2,1": 16,
+    "3": 5
+   },
+   "pattern_counts_expected": {
+    "1,1,1": 65,
+    "2,1": 16,
+    "3": 5
+   },
+   "pattern_counts_match": true,
+   "orbit_sizes_needed": {
+    "(1,1,1)": 154387.6923076923,
+    "(1,2)": 548800.0,
+    "(3,)": 560.0,
+    "all": 123102.32558139534
+   }
+  }
+ },
+ "timing": {
+  "first_poll": "2026-12-02T05:42:02+09:00",
+  "last_poll": "2026-12-02T05:56:04+09:00",
+  "n_polls": 15,
+  "first_poll_all_records_present": "2026-12-02T05:52:03+09:00",
+  "workers": 14,
+  "orbits_remaining": 30,
+  "median_seconds_per_orbit": 1212.6095,
+  "eta_utc_offset_aware": "2026-12-02T06:39:44+09:00"
+ },
+ "per_orbit": [
+  {
+   "orbit": 0,
+   "extras": [
+    0,
+    1,
+    2
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7540000,
+   "seconds": 1212.138,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 1,
+   "extras": [
+    0,
+    1,
+    8
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 6240000,
+   "seconds": 1202.908,
+   "nvars": 7350,
+   "nclauses": 37743
+  },
+  {
+   "orbit": 2,
+   "extras": [
+    0,
+    1,
+    9
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 6240000,
+   "seconds": 1212.444,
+   "nvars": 7659,
+   "nclauses": 38359
+  },
+  {
+   "orbit": 3,
+   "extras": [
+    0,
+    1,
+    10
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7240000,
+   "seconds": 1213.539,
+   "nvars": 7659,
+   "nclauses": 38359
+  },
+  {
+   "orbit": 4,
+   "extras": [
+    0,
+    1,
+    11
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7140000,
+   "seconds": 1213.497,
+   "nvars": 7659,
+   "nclauses": 38359
+  },
+  {
+   "orbit": 5,
+   "extras": [
+    0,
+    1,
+    12
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 6440000,
+   "seconds": 1210.331,
+   "nvars": 7659,
+   "nclauses": 38359
+  },
+  {
+   "orbit": 6,
+   "extras": [
+    0,
+    1,
+    13
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7040000,
+   "seconds": 1217.027,
+   "nvars": 7659,
+   "nclauses": 38359
+  },
+  {
+   "orbit": 7,
+   "extras": [
+    0,
+    1,
+    14
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 6340000,
+   "seconds": 1213.855,
+   "nvars": 7659,
+   "nclauses": 38359
+  },
+  {
+   "orbit": 8,
+   "extras": [
+    0,
+    1,
+    15
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 6840000,
+   "seconds": 1218.483,
+   "nvars": 7350,
+   "nclauses": 37742
+  },
+  {
+   "orbit": 9,
+   "extras": [
+    0,
+    1,
+    16
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 6740000,
+   "seconds": 1203.543,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 10,
+   "extras": [
+    0,
+    1,
+    17
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 6540000,
+   "seconds": 1215.237,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 11,
+   "extras": [
+    0,
+    1,
+    18
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 6840000,
+   "seconds": 1203.675,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 12,
+   "extras": [
+    0,
+    1,
+    19
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7140000,
+   "seconds": 1217.804,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 13,
+   "extras": [
+    0,
+    1,
+    20
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7540000,
+   "seconds": 1203.289,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 14,
+   "extras": [
+    0,
+    1,
+    21
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7440000,
+   "seconds": 1206.243,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 15,
+   "extras": [
+    0,
+    1,
+    106
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7540000,
+   "seconds": 1216.859,
+   "nvars": 7039,
+   "nclauses": 37122
+  },
+  {
+   "orbit": 16,
+   "extras": [
+    0,
+    1,
+    107
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7840000,
+   "seconds": 1216.174,
+   "nvars": 7350,
+   "nclauses": 37742
+  },
+  {
+   "orbit": 17,
+   "extras": [
+    0,
+    1,
+    108
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7640000,
+   "seconds": 1207.352,
+   "nvars": 7350,
+   "nclauses": 37742
+  },
+  {
+   "orbit": 18,
+   "extras": [
+    0,
+    1,
+    109
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7940000,
+   "seconds": 1215.347,
+   "nvars": 7350,
+   "nclauses": 37742
+  },
+  {
+   "orbit": 19,
+   "extras": [
+    0,
+    1,
+    110
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7440000,
+   "seconds": 1212.423,
+   "nvars": 7350,
+   "nclauses": 37742
+  },
+  {
+   "orbit": 20,
+   "extras": [
+    0,
+    1,
+    111
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 8340000,
+   "seconds": 1216.031,
+   "nvars": 7350,
+   "nclauses": 37742
+  },
+  {
+   "orbit": 21,
+   "extras": [
+    0,
+    1,
+    112
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7840000,
+   "seconds": 1217.509,
+   "nvars": 7350,
+   "nclauses": 37742
+  },
+  {
+   "orbit": 22,
+   "extras": [
+    0,
+    1,
+    114
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 8240000,
+   "seconds": 1207.86,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 23,
+   "extras": [
+    0,
+    1,
+    115
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 8140000,
+   "seconds": 1208.367,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 24,
+   "extras": [
+    0,
+    1,
+    116
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 8340000,
+   "seconds": 1208.132,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 25,
+   "extras": [
+    0,
+    1,
+    117
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7740000,
+   "seconds": 1213.823,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 26,
+   "extras": [
+    0,
+    1,
+    118
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 8140000,
+   "seconds": 1219.528,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 27,
+   "extras": [
+    0,
+    1,
+    119
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7940000,
+   "seconds": 1217.686,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 28,
+   "extras": [
+    0,
+    1,
+    122
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 8140000,
+   "seconds": 1209.518,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 29,
+   "extras": [
+    0,
+    1,
+    123
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7840000,
+   "seconds": 1215.477,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 30,
+   "extras": [
+    0,
+    1,
+    124
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 6740000,
+   "seconds": 1211.14,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 31,
+   "extras": [
+    0,
+    1,
+    125
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7640000,
+   "seconds": 1207.044,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 32,
+   "extras": [
+    0,
+    1,
+    126
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7740000,
+   "seconds": 1216.466,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 33,
+   "extras": [
+    0,
+    1,
+    130
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7840000,
+   "seconds": 1214.042,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 34,
+   "extras": [
+    0,
+    1,
+    131
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 6940000,
+   "seconds": 1203.355,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 35,
+   "extras": [
+    0,
+    1,
+    132
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 8040000,
+   "seconds": 1212.831,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 36,
+   "extras": [
+    0,
+    1,
+    138
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 6740000,
+   "seconds": 1212.243,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 37,
+   "extras": [
+    0,
+    1,
+    139
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7240000,
+   "seconds": 1215.224,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 38,
+   "extras": [
+    0,
+    1,
+    146
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7540000,
+   "seconds": 1210.372,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 39,
+   "extras": [
+    0,
+    1,
+    147
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7440000,
+   "seconds": 1216.019,
+   "nvars": 7659,
+   "nclauses": 38358
+  },
+  {
+   "orbit": 40,
+   "extras": [
+    0,
+    8,
+    9
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7940000,
+   "seconds": 1212.775,
+   "nvars": 7659,
+   "nclauses": 38361
+  },
+  {
+   "orbit": 41,
+   "extras": [
+    0,
+    8,
+    10
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 6240000,
+   "seconds": 1203.68,
+   "nvars": 7659,
+   "nclauses": 38361
+  },
+  {
+   "orbit": 42,
+   "extras": [
+    0,
+    8,
+    12
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 8140000,
+   "seconds": 1205.609,
+   "nvars": 7659,
+   "nclauses": 38361
+  },
+  {
+   "orbit": 43,
+   "extras": [
+    0,
+    8,
+    71
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7840000,
+   "seconds": 1203.696,
+   "nvars": 7659,
+   "nclauses": 38359
+  },
+  {
+   "orbit": 44,
+   "extras": [
+    0,
+    8,
+    85
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7940000,
+   "seconds": 1211.244,
+   "nvars": 7659,
+   "nclauses": 38359
+  },
+  {
+   "orbit": 45,
+   "extras": [
+    0,
+    10,
+    11
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 8140000,
+   "seconds": 1213.77,
+   "nvars": 7659,
+   "nclauses": 38361
+  },
+  {
+   "orbit": 46,
+   "extras": [
+    0,
+    10,
+    12
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7840000,
+   "seconds": 1216.347,
+   "nvars": 7659,
+   "nclauses": 38361
+  },
+  {
+   "orbit": 47,
+   "extras": [
+    0,
+    10,
+    57
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7640000,
+   "seconds": 1200.026,
+   "nvars": 7350,
+   "nclauses": 37743
+  },
+  {
+   "orbit": 48,
+   "extras": [
+    0,
+    10,
+    64
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 8040000,
+   "seconds": 1226.674,
+   "nvars": 7659,
+   "nclauses": 38359
+  },
+  {
+   "orbit": 49,
+   "extras": [
+    0,
+    10,
+    71
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7640000,
+   "seconds": 1215.12,
+   "nvars": 7659,
+   "nclauses": 38359
+  },
+  {
+   "orbit": 50,
+   "extras": [
+    0,
+    11,
+    57
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7940000,
+   "seconds": 1207.544,
+   "nvars": 7350,
+   "nclauses": 37743
+  },
+  {
+   "orbit": 51,
+   "extras": [
+    0,
+    11,
+    78
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7840000,
+   "seconds": 1229.621,
+   "nvars": 7659,
+   "nclauses": 38359
+  },
+  {
+   "orbit": 52,
+   "extras": [
+    0,
+    12,
+    57
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7740000,
+   "seconds": 1202.958,
+   "nvars": 7350,
+   "nclauses": 37743
+  },
+  {
+   "orbit": 53,
+   "extras": [
+    0,
+    12,
+    64
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7940000,
+   "seconds": 1207.084,
+   "nvars": 7659,
+   "nclauses": 38359
+  },
+  {
+   "orbit": 54,
+   "extras": [
+    0,
+    57,
+    58
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7740000,
+   "seconds": 1205.545,
+   "nvars": 7039,
+   "nclauses": 37122
+  },
+  {
+   "orbit": 55,
+   "extras": [
+    0,
+    57,
+    65
+   ],
+   "status": "UNKNOWN",
+   "conflicts": 7740000,
+   "seconds": 1217.9,
+   "nvars": 7039,
+   "nclauses": 37122
+  }
+ ]
+}

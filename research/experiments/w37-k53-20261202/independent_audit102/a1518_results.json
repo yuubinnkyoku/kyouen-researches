@@ -1,0 +1,293 @@
+{
+ "board": {
+  "npoints": 400,
+  "nlines": 400,
+  "line_sizes": [
+   8
+  ],
+  "distinct_lines": 400,
+  "point_degrees": [
+   56
+  ],
+  "pairs_on_two_plus_lines": 0,
+  "projection_counts": [
+   1
+  ],
+  "lambda": [
+   6
+  ],
+  "mu": [
+   6,
+   8
+  ],
+  "perp_of_line_sizes": [
+   8
+  ]
+ },
+ "witnesses": {
+  "s1_partial_ovoid_33": {
+   "size": 33,
+   "hist": {
+    "0": 136,
+    "1": 264
+   },
+   "min": 0,
+   "max": 1,
+   "is_blocking": false,
+   "is_m_ovoid": false,
+   "claimed": {
+    "size": 33,
+    "min_line_count": 0,
+    "max_line_count": 1
+   },
+   "match": true
+  },
+  "m2_run_csp": {
+   "size": 100,
+   "hist": {
+    "2": 400
+   },
+   "min": 2,
+   "max": 2,
+   "is_blocking": true,
+   "is_m_ovoid": true,
+   "claimed": {
+    "size": 100,
+    "min_line_count": 2,
+    "max_line_count": 2
+   },
+   "match": true
+  },
+  "s3_set_142_run": {
+   "size": 142,
+   "hist": {
+    "2": 64,
+    "3": 336
+   },
+   "min": 2,
+   "max": 3,
+   "is_blocking": true,
+   "is_m_ovoid": false,
+   "claimed": {
+    "size": 142,
+    "min_line_count": 2,
+    "max_line_count": 3
+   },
+   "match": true
+  },
+  "s5_set_run": {
+   "size": 243,
+   "hist": {
+    "4": 56,
+    "5": 344
+   },
+   "min": 4,
+   "max": 5,
+   "is_blocking": true,
+   "is_m_ovoid": false,
+   "claimed": {
+    "size": 243,
+    "min_line_count": 4,
+    "max_line_count": 5
+   },
+   "match": true
+  },
+  "s6_set_from_m2": {
+   "size": 300,
+   "hist": {
+    "6": 400
+   },
+   "min": 6,
+   "max": 6,
+   "is_blocking": true,
+   "is_m_ovoid": true,
+   "claimed": {
+    "size": 300,
+    "min_line_count": 6,
+    "max_line_count": 6
+   },
+   "match": true
+  },
+  "s7_set_345": {
+   "size": 345,
+   "hist": {
+    "2": 1,
+    "4": 7,
+    "5": 7,
+    "7": 385
+   },
+   "min": 2,
+   "max": 7,
+   "is_blocking": true,
+   "is_m_ovoid": false,
+   "claimed": {
+    "size": 345,
+    "min_line_count": 2,
+    "max_line_count": 7
+   },
+   "match": true
+  },
+  "blocking_55_localsearch": {
+   "size": 55,
+   "hist": {
+    "1": 385,
+    "3": 7,
+    "4": 7,
+    "6": 1
+   },
+   "min": 1,
+   "max": 6,
+   "is_blocking": true,
+   "is_m_ovoid": false,
+   "claimed": {
+    "size": 55,
+    "min_line_count": 1,
+    "max_line_count": 6
+   },
+   "match": true
+  },
+  "blocking_55_ilp_twopencil": {
+   "size": 55,
+   "hist": {
+    "1": 385,
+    "3": 7,
+    "4": 7,
+    "6": 1
+   },
+   "min": 1,
+   "max": 6,
+   "is_blocking": true,
+   "is_m_ovoid": false,
+   "claimed": {
+    "size": 55,
+    "min_line_count": 1,
+    "max_line_count": 6
+   },
+   "match": true
+  }
+ },
+ "ladder_identities": {
+  "K7_is_complement_of_55": true,
+  "K6_is_complement_of_100": true,
+  "ceiling": {
+   "0": 0,
+   "1": 50,
+   "2": 100,
+   "3": 150,
+   "4": 200,
+   "5": 250,
+   "6": 300,
+   "7": 350,
+   "8": 400
+  },
+  "values_confirmed": {
+   "K(0)": 0,
+   "K(2)": 100,
+   "K(6)": 300,
+   "K(8)": 400
+  },
+  "K2_from_witness": 100,
+  "K6_from_witness": 300,
+  "K1_lower_from_witness": 33,
+  "K7_from_witness": 345,
+  "tau_from_55": 55
+ },
+ "w39": {
+  "points": 820,
+  "lines": 820,
+  "line_sizes": [
+   10
+  ],
+  "degrees": [
+   10
+  ],
+  "pairs_on_two_lines": 0,
+  "projections": [
+   1
+  ],
+  "lambda": [
+   8
+  ],
+  "mu": [
+   8,
+   10
+  ],
+  "pencil_forcing": {
+   "q": 9,
+   "min_lines_hitting_perp_only_in_z": 9,
+   "max": 9,
+   "n_points": 90,
+   "all_forced": true
+  },
+  "pencil_upper": {
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "seconds": 0.5130646228790283,
+   "gap": 0.0,
+   "dual_bound": 90.0,
+   "value": 90,
+   "covers_all": true,
+   "obj": 90.0
+  },
+  "double_plane": {
+   "x": 0,
+   "y": 10,
+   "D": 172,
+   "formula": 172,
+   "perp_inter": 10,
+   "U": 81,
+   "W": 81,
+   "degrees": [
+    9
+   ],
+   "components": [
+    [
+     9,
+     9
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "all_K_qq": true,
+   "konig_min_vc": 81,
+   "predicted_min": 89,
+   "ilp": {
+    "value": 89,
+    "gap": 0.0,
+    "covers_all": true,
+    "seconds": 0.10787296295166016
+   }
+  }
+ },
+ "seconds": 84.1
+}

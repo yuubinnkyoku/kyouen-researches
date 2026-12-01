@@ -1,0 +1,63 @@
+[
+ {
+  "q": 3,
+  "m": 2,
+  "seidel_spectrum": {
+   "-5.0": 24,
+   "7.0": 15,
+   "15.0": 1
+  },
+  "expected": {
+   "n-1-2q(q+1)": 15,
+   "1-2q": -5,
+   "2q+1": 7
+  },
+  "v_is_2q1_eigvec": 0.0,
+  "switched_v_is_2q1_eigvec": 0.0,
+  "switching_preserves_spectrum": true,
+  "Dv_levels": [
+   -0.5
+  ]
+ },
+ {
+  "q": 5,
+  "m": 3,
+  "seidel_spectrum": {
+   "-9.0": 90,
+   "11.0": 65,
+   "95.0": 1
+  },
+  "expected": {
+   "n-1-2q(q+1)": 95,
+   "1-2q": -9,
+   "2q+1": 11
+  },
+  "v_is_2q1_eigvec": 0.0,
+  "switched_v_is_2q1_eigvec": 0.0,
+  "switching_preserves_spectrum": true,
+  "Dv_levels": [
+   -0.5
+  ]
+ },
+ {
+  "q": 7,
+  "m": 2,
+  "seidel_spectrum": {
+   "-13.0": 224,
+   "15.0": 175,
+   "287.0": 1
+  },
+  "expected": {
+   "n-1-2q(q+1)": 287,
+   "1-2q": -13,
+   "2q+1": 15
+  },
+  "v_is_2q1_eigvec": 0.0,
+  "switched_v_is_2q1_eigvec": 0.0,
+  "switching_preserves_spectrum": true,
+  "Dv_levels": [
+   -0.75,
+   -0.25
+  ]
+ }
+]
