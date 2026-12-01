@@ -1,5 +1,5 @@
 ---
-id: K1485
+id: K1508
 title: "最小ブロッキング集合の全数: W(3,3) はちょうど 360 個（全て二重鉛筆型）、W(3,4) は 120 個の ovoid、W(3,5) は 50,700 個以上"
 kind: proposition
 status: computed

@@ -1,5 +1,5 @@
 ---
-id: K1487
+id: K1510
 title: "二重平面の外側の点は損をする（q²+q−1+f）— 強制点規準・辺直線補題・構造定理は予想と同値で偶数 q では偽"
 kind: proposition
 status: proved
@@ -14,7 +14,7 @@ relations:
   target: K1483
   note: 二重鉛筆定理の外側・内側の評価を精密化する
 - type: related
-  target: K1486
+  target: K1509
   note: 鉛筆族の飽和の理論的説明（1 鉛筆 = q²+q、3 本以上でも利得なし）
 - type: related
   target: K1484

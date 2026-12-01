@@ -1,5 +1,5 @@
 ---
-id: K1486
+id: K1509
 title: "鉛筆族の飽和: 鉛筆の合併（共線対を含む）のブロッキング数は q²+q−1 で止まり、外側に点を足しても下がらない"
 kind: proposition
 status: computed
@@ -16,7 +16,7 @@ relations:
   target: K1484
   note: τ(W(3,5)) = 29 = q²+q−1 の決定
 - type: related
-  target: K1485
+  target: K1508
   note: 最小ブロッキング集合の全数
 artifacts:
 - path: research/experiments/tau-q7-and-w35-census-20261202/pencil_union_table.json
