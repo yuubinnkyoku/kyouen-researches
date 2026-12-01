@@ -1,0 +1,8 @@
+K1488 verification matrix (sandbox, deterministic code)
+A q2048 run1 == run2: byte-identical  PASS
+A q4096  run1 == run2: byte-identical  PASS
+B q2048 run1 == run2: byte-identical  PASS
+B q4096  run1 == run2: byte-identical  PASS
+A q2048 members == B q2048 members (0xa01): exact match  PASS
+A q4096  members == B q4096  members (0x1069): exact match  PASS
+stage sums: q2048 111+108+1+1783+45=2047=q-1  PASS / q4096 2367+1232+1+487+9=4095=q-1  PASS

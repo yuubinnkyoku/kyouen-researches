@@ -7,7 +7,7 @@
 - **depends_on**: K1481, K1482, K1483, K1484, K1485
 - **artifacts**: research/experiments/ag2q-mono-hyperoval-even-h-orbit-structure-20261130/
 - **scope**: h = 4,6,...,30 偶数 (q=2^h)・translation 2^i (gcd(i,h)=1) の Theorem 2.13 六変換軌道
-- **relations**: extends K1485 (軌道分割の h≤10 から h≤30 偶数全数へ・一般公式化); addresses K1485 次候補 (2) (軌道構造 closed form)
+- **relations**: extends K1485 (軌道分割の h≤10 から h≤30 偶数全数へ・一般公式化); addresses K1485 次候補 (2) (軌道構造 closed form); extended_by K1488 (予想E の h=12 直接検証成立)
 
 ## 主張 (h=4..30 全偶数で検証済み計算事実)
 
@@ -40,3 +40,15 @@ h ≤ 30 は 2^h < 2^53 で double 正確。
 1. q=4096 (h=12) センサスで予想 E の直接検証 (9 指数予測・16MiB 問題)。
 2. 予想 E の全称化 (Glynn Theorem 2.14 依存の整理)。
 3. h > 30 は BigInt 実装で軌道構造のみ延長可能 (census は別)。
+
+## 予想E の h=12 検証 (K1488・2026-12-01)
+
+K1488 (research/experiments/ag2q-mono-hyperoval-census-q2048-q4096-20261201/)
+が q=4096 センサスを slope-injectivity 補題 (M 表不要) で実施:
+
+**census = 9 指数 {2,32,128,1322,2048,2774,3968,4064,4094} =
+closure(2)={2,2048,4094} ∪ closure(32)={32,128,1322,2774,3968,4064}**
+
+予想E の h=12 予測 {2,2048,4094} ∪ orbit(32) と**精確一致**で
+**予想E は h=12 で成立** (closure(128)=closure(32) の軌道合体も実測・
+N(12)=9)。次課題 1 は解消。h ≥ 14 偶数は引き続き予想。
