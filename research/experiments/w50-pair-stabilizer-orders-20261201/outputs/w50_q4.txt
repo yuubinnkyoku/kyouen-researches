@@ -1,0 +1,24 @@
+q=4 (char 2^2)
+  field axioms (assoc/distrib/neg/inv): OK
+  keys=11 (orbit-count law 2q+3 expect 11) tclasses=3
+  |L|=60 expect q(q^2-1)=60
+  |K|=64 expect q^3=64
+  enumerated g=l*kappa count=3840 expect q^4(q^2-1)=3840 OK (uniqueness l*k: w49 |K cap L|=1)
+  P1: |Stab|=12 (pred 12 OK) fix=12 swap=0 orbit=|G0|/|Stab|=320 ordered-stab=fix
+  P2: |Stab|=24 (pred 24 OK) fix=12 swap=12 orbit=|G0|/|Stab|=160 ordered-stab=fix
+  P3: |Stab|=128 (pred 128 OK) fix=64 swap=64 orbit=|G0|/|Stab|=30 ordered-stab=fix
+  P4: |Stab|=4 (pred 4 OK) fix=4 swap=0 orbit=|G0|/|Stab|=960 ordered-stab=fix
+  P5: |Stab|=8 (pred 8 OK) fix=4 swap=4 orbit=|G0|/|Stab|=480 ordered-stab=fix
+  P6coll[t=1:1]: |Stab|=120 (pred 120 OK) fix=60 swap=60 orbit=|G0|/|Stab|=32 ordered-stab=fix
+  P6nc[t=1:1]: |Stab|=8 (pred 8 OK) fix=4 swap=4 orbit=|G0|/|Stab|=480 ordered-stab=fix
+  P6coll[t=2:2]: |Stab|=120 (pred 120 OK) fix=60 swap=60 orbit=|G0|/|Stab|=32 ordered-stab=fix
+  P6nc[t=2:2]: |Stab|=8 (pred 8 OK) fix=4 swap=4 orbit=|G0|/|Stab|=480 ordered-stab=fix
+  P6coll[t=3:3]: |Stab|=120 (pred 120 OK) fix=60 swap=60 orbit=|G0|/|Stab|=32 ordered-stab=fix
+  P6nc[t=3:3]: |Stab|=8 (pred 8 OK) fix=4 swap=4 orbit=|G0|/|Stab|=480 ordered-stab=fix
+  orbit count=11 sum of orbit sizes=3486 C(NP,2)=3486 OK
+  swap in {0,fix} law: all OK
+  Stab(e2)=192 pred 192 OK
+  Stab(e1)=60 pred 60 OK
+  Stab(p0)=3840 pred 3840 OK
+  ALLSTAB=PASS
+

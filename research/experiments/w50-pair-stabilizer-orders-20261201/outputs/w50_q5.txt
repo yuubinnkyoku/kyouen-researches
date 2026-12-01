@@ -1,0 +1,22 @@
+q=5 (prime)
+  field axioms (assoc/distrib/neg/inv): OK
+  keys=9 (orbit-count law q+4 expect 9) tclasses=2
+  |L|=120 expect q(q^2-1)=120
+  |K|=125 expect q^3=125
+  enumerated g=l*kappa count=15000 expect q^4(q^2-1)=15000 OK (uniqueness l*k: w49 |K cap L|=1)
+  P1: |Stab|=20 (pred 20 OK) fix=20 swap=0 orbit=|G0|/|Stab|=750 ordered-stab=fix
+  P2: |Stab|=40 (pred 40 OK) fix=20 swap=20 orbit=|G0|/|Stab|=375 ordered-stab=fix
+  P3: |Stab|=250 (pred 250 OK) fix=125 swap=125 orbit=|G0|/|Stab|=60 ordered-stab=fix
+  P4: |Stab|=5 (pred 5 OK) fix=5 swap=0 orbit=|G0|/|Stab|=3000 ordered-stab=fix
+  P5: |Stab|=10 (pred 10 OK) fix=5 swap=5 orbit=|G0|/|Stab|=1500 ordered-stab=fix
+  P6coll[t=1:4]: |Stab|=120 (pred 120 OK) fix=120 swap=0 orbit=|G0|/|Stab|=125 ordered-stab=fix
+  P6nc[t=1:4]: |Stab|=5 (pred 5 OK) fix=5 swap=0 orbit=|G0|/|Stab|=3000 ordered-stab=fix
+  P6coll[t=2:3]: |Stab|=120 (pred 120 OK) fix=120 swap=0 orbit=|G0|/|Stab|=125 ordered-stab=fix
+  P6nc[t=2:3]: |Stab|=5 (pred 5 OK) fix=5 swap=0 orbit=|G0|/|Stab|=3000 ordered-stab=fix
+  orbit count=9 sum of orbit sizes=11935 C(NP,2)=11935 OK
+  swap in {0,fix} law: all OK
+  Stab(e2)=500 pred 500 OK
+  Stab(e1)=120 pred 120 OK
+  Stab(p0)=15000 pred 15000 OK
+  ALLSTAB=PASS
+

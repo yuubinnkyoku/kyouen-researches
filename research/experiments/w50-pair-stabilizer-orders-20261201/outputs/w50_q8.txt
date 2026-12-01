@@ -1,0 +1,32 @@
+q=8 (char 2^3)
+  field axioms (assoc/distrib/neg/inv): OK
+  keys=19 (orbit-count law 2q+3 expect 19) tclasses=7
+  |L|=504 expect q(q^2-1)=504
+  |K|=512 expect q^3=512
+  enumerated g=l*kappa count=258048 expect q^4(q^2-1)=258048 OK (uniqueness l*k: w49 |K cap L|=1)
+  P1: |Stab|=56 (pred 56 OK) fix=56 swap=0 orbit=|G0|/|Stab|=4608 ordered-stab=fix
+  P2: |Stab|=112 (pred 112 OK) fix=56 swap=56 orbit=|G0|/|Stab|=2304 ordered-stab=fix
+  P3: |Stab|=1024 (pred 1024 OK) fix=512 swap=512 orbit=|G0|/|Stab|=252 ordered-stab=fix
+  P4: |Stab|=8 (pred 8 OK) fix=8 swap=0 orbit=|G0|/|Stab|=32256 ordered-stab=fix
+  P5: |Stab|=16 (pred 16 OK) fix=8 swap=8 orbit=|G0|/|Stab|=16128 ordered-stab=fix
+  P6coll[t=1:1]: |Stab|=1008 (pred 1008 OK) fix=504 swap=504 orbit=|G0|/|Stab|=256 ordered-stab=fix
+  P6nc[t=1:1]: |Stab|=16 (pred 16 OK) fix=8 swap=8 orbit=|G0|/|Stab|=16128 ordered-stab=fix
+  P6coll[t=2:2]: |Stab|=1008 (pred 1008 OK) fix=504 swap=504 orbit=|G0|/|Stab|=256 ordered-stab=fix
+  P6nc[t=2:2]: |Stab|=16 (pred 16 OK) fix=8 swap=8 orbit=|G0|/|Stab|=16128 ordered-stab=fix
+  P6coll[t=3:3]: |Stab|=1008 (pred 1008 OK) fix=504 swap=504 orbit=|G0|/|Stab|=256 ordered-stab=fix
+  P6nc[t=3:3]: |Stab|=16 (pred 16 OK) fix=8 swap=8 orbit=|G0|/|Stab|=16128 ordered-stab=fix
+  P6coll[t=4:4]: |Stab|=1008 (pred 1008 OK) fix=504 swap=504 orbit=|G0|/|Stab|=256 ordered-stab=fix
+  P6nc[t=4:4]: |Stab|=16 (pred 16 OK) fix=8 swap=8 orbit=|G0|/|Stab|=16128 ordered-stab=fix
+  P6coll[t=5:5]: |Stab|=1008 (pred 1008 OK) fix=504 swap=504 orbit=|G0|/|Stab|=256 ordered-stab=fix
+  P6nc[t=5:5]: |Stab|=16 (pred 16 OK) fix=8 swap=8 orbit=|G0|/|Stab|=16128 ordered-stab=fix
+  P6coll[t=6:6]: |Stab|=1008 (pred 1008 OK) fix=504 swap=504 orbit=|G0|/|Stab|=256 ordered-stab=fix
+  P6nc[t=6:6]: |Stab|=16 (pred 16 OK) fix=8 swap=8 orbit=|G0|/|Stab|=16128 ordered-stab=fix
+  P6coll[t=7:7]: |Stab|=1008 (pred 1008 OK) fix=504 swap=504 orbit=|G0|/|Stab|=256 ordered-stab=fix
+  P6nc[t=7:7]: |Stab|=16 (pred 16 OK) fix=8 swap=8 orbit=|G0|/|Stab|=16128 ordered-stab=fix
+  orbit count=19 sum of orbit sizes=170236 C(NP,2)=170236 OK
+  swap in {0,fix} law: all OK
+  Stab(e2)=3584 pred 3584 OK
+  Stab(e1)=504 pred 504 OK
+  Stab(p0)=258048 pred 258048 OK
+  ALLSTAB=PASS
+
