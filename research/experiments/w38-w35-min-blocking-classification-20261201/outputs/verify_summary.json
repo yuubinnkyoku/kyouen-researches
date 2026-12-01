@@ -1,0 +1,241 @@
+{
+ "claim": "Every minimum blocking set of W(3,5) is a pencil-family member (K1490 family). Classification via 9 G0-orbit representative triple censuses, each EXHAUSTIVE, plus the G0-invariance of the family.",
+ "board": {
+  "file": "board.txt",
+  "sha256": "5f07cceccb9291d4a711fd0c4db18d74a8761854558f59bfa30669e7d0667675",
+  "np_nl": "156 156",
+  "note": "byte-identical to published board (sha256 5f07cceccb92...)"
+ },
+ "canary_q3": {
+  "file": "census_q3_canary.txt",
+  "sha256": "09c5b356abe898b9baa5f4e21de530f75de8b10b18fc46d901ce480586129a2b",
+  "solutions": 99,
+  "status": "EXHAUSTED",
+  "expected": 99,
+  "note": "W(3,3) K=11 forced{0}: exactly 99 unique solutions, EXHAUSTED, no duplicates, all in family_q3 with0 (K1465/K1489 value 99). Independent soundness anchor for censusE."
+ },
+ "branches": [
+  {
+   "forced_triple": "0,1,2",
+   "file": "branch_0-1-2_K29.txt",
+   "sha256": "a7057bc434544d9e4c923d4b77ee86c79e3c1374b16897b4faa4d82f42e3d2ba",
+   "status": "EXHAUSTED",
+   "meta": "SOLUTION count=165 nodes=1287614 time=28.59 forced=0,1,2 K<=29",
+   "count": 165,
+   "family_target": 165,
+   "checks": {
+    "all_size_29": true,
+    "all_contain_triple": true,
+    "all_blocking": true,
+    "all_in_pencil_family": true,
+    "no_duplicates": true,
+    "count_matches_family_target": true
+   },
+   "all_checks_pass": true,
+   "published_in_kit": true,
+   "regen_command": "node censusE.js board.txt 0,1,2 200 29 > branch_0-1-2_K29.txt"
+  },
+  {
+   "forced_triple": "0,1,6",
+   "file": "branch_0-1-6_K29.txt",
+   "sha256": "d7d6c33ff618f187be291695bb0c667dc650e496f70b706cba50f6de1485c18f",
+   "status": "EXHAUSTED",
+   "meta": "SOLUTION count=0 nodes=1759583 time=38.49 forced=0,1,6 K<=29",
+   "count": 0,
+   "family_target": 0,
+   "checks": {
+    "all_size_29": true,
+    "all_contain_triple": true,
+    "all_blocking": true,
+    "all_in_pencil_family": true,
+    "no_duplicates": true,
+    "count_matches_family_target": true
+   },
+   "all_checks_pass": true,
+   "published_in_kit": true,
+   "regen_command": "node censusE.js board.txt 0,1,6 200 29 > branch_0-1-6_K29.txt"
+  },
+  {
+   "forced_triple": "0,1,31",
+   "file": "branch_0-1-31_K29.txt",
+   "sha256": "7fd2e7edb9189619705a2e6986981120a581aa3f6e598587a46b7e0facfa871b",
+   "status": "EXHAUSTED",
+   "meta": "SOLUTION count=0 nodes=1916894 time=42.30 forced=0,1,31 K<=29",
+   "count": 0,
+   "family_target": 0,
+   "checks": {
+    "all_size_29": true,
+    "all_contain_triple": true,
+    "all_blocking": true,
+    "all_in_pencil_family": true,
+    "no_duplicates": true,
+    "count_matches_family_target": true
+   },
+   "all_checks_pass": true,
+   "published_in_kit": true,
+   "regen_command": "node censusE.js board.txt 0,1,31 200 29 > branch_0-1-31_K29.txt"
+  },
+  {
+   "forced_triple": "0,1,56",
+   "file": "branch_0-1-56_K29.txt",
+   "sha256": "880f696268a99dfca6ed3b9b20cc7a7d73feeeae584ffa84d691d6245025c8b4",
+   "status": "EXHAUSTED",
+   "meta": "SOLUTION count=150 nodes=3003273 time=64.99 forced=0,1,56 K<=29",
+   "count": 150,
+   "family_target": 150,
+   "checks": {
+    "all_size_29": true,
+    "all_contain_triple": true,
+    "all_blocking": true,
+    "all_in_pencil_family": true,
+    "no_duplicates": true,
+    "count_matches_family_target": true
+   },
+   "all_checks_pass": true,
+   "published_in_kit": false,
+   "regen_command": "node censusE.js board.txt 0,1,56 200 29 > branch_0-1-56_K29.txt"
+  },
+  {
+   "forced_triple": "0,6,7",
+   "file": "branch_0-6-7_K29.txt",
+   "sha256": "19b2a764d53da103b3315f500a197d3289fd1406fe8fe6eadb3874969a90d1d9",
+   "status": "EXHAUSTED",
+   "meta": "SOLUTION count=615 nodes=3272962 time=68.70 forced=0,6,7 K<=29",
+   "count": 615,
+   "family_target": 615,
+   "checks": {
+    "all_size_29": true,
+    "all_contain_triple": true,
+    "all_blocking": true,
+    "all_in_pencil_family": true,
+    "no_duplicates": true,
+    "count_matches_family_target": true
+   },
+   "all_checks_pass": true,
+   "published_in_kit": false,
+   "regen_command": "node censusE.js board.txt 0,6,7 200 29 > branch_0-6-7_K29.txt"
+  },
+  {
+   "forced_triple": "0,6,8",
+   "file": "branch_0-6-8_K29.txt",
+   "sha256": "c910b3d4fbb5608db1e231bc4851be25f43ea0565f47fb52e6f7605a811a867e",
+   "status": "EXHAUSTED",
+   "meta": "SOLUTION count=615 nodes=3273040 time=68.10 forced=0,6,8 K<=29",
+   "count": 615,
+   "family_target": 615,
+   "checks": {
+    "all_size_29": true,
+    "all_contain_triple": true,
+    "all_blocking": true,
+    "all_in_pencil_family": true,
+    "no_duplicates": true,
+    "count_matches_family_target": true
+   },
+   "all_checks_pass": true,
+   "published_in_kit": false,
+   "regen_command": "node censusE.js board.txt 0,6,8 200 29 > branch_0-6-8_K29.txt"
+  },
+  {
+   "forced_triple": "0,6,11",
+   "file": "branch_0-6-11_K29.txt",
+   "sha256": "f33074823ff477ccb474ec1ad272cc6f427596343a28699c78833cf5906cc2e4",
+   "status": "EXHAUSTED",
+   "meta": "SOLUTION count=150 nodes=2555642 time=55.28 forced=0,6,11 K<=29",
+   "count": 150,
+   "family_target": 150,
+   "checks": {
+    "all_size_29": true,
+    "all_contain_triple": true,
+    "all_blocking": true,
+    "all_in_pencil_family": true,
+    "no_duplicates": true,
+    "count_matches_family_target": true
+   },
+   "all_checks_pass": true,
+   "published_in_kit": false,
+   "regen_command": "node censusE.js board.txt 0,6,11 200 29 > branch_0-6-11_K29.txt"
+  },
+  {
+   "forced_triple": "0,6,12",
+   "file": "branch_0-6-12_K29.txt",
+   "sha256": "fb5eac27d7557bf2b67b1fb979b2b1f1713918140e8ec7addb1ed3e3604d48d8",
+   "status": "EXHAUSTED",
+   "meta": "SOLUTION count=454 nodes=4147135 time=88.98 forced=0,6,12 K<=29",
+   "count": 454,
+   "family_target": 454,
+   "checks": {
+    "all_size_29": true,
+    "all_contain_triple": true,
+    "all_blocking": true,
+    "all_in_pencil_family": true,
+    "no_duplicates": true,
+    "count_matches_family_target": true
+   },
+   "all_checks_pass": true,
+   "published_in_kit": false,
+   "regen_command": "node censusE.js board.txt 0,6,12 200 29 > branch_0-6-12_K29.txt"
+  },
+  {
+   "forced_triple": "0,6,13",
+   "file": "branch_0-6-13_K29.txt",
+   "sha256": "3fac54682f42b406012b368095fe9401407772f4b97d7dbe06f534133f6b852c",
+   "status": "EXHAUSTED",
+   "meta": "SOLUTION count=454 nodes=4049543 time=84.70 forced=0,6,13 K<=29",
+   "count": 454,
+   "family_target": 454,
+   "checks": {
+    "all_size_29": true,
+    "all_contain_triple": true,
+    "all_blocking": true,
+    "all_in_pencil_family": true,
+    "no_duplicates": true,
+    "count_matches_family_target": true
+   },
+   "all_checks_pass": true,
+   "published_in_kit": false,
+   "regen_command": "node censusE.js board.txt 0,6,13 200 29 > branch_0-6-13_K29.txt"
+  }
+ ],
+ "union": {
+  "census_union_distinct": 1701,
+  "family_sets_with_some_rep_triple": 1701,
+  "equal": true
+ },
+ "k28_consistency": {
+  "status": "EXHAUSTED",
+  "solutions": 0,
+  "nodes": 60486,
+  "command": "node censusE.js board.txt 0,1,2 130 28",
+  "note": "censusE K<=28 forced{0,1,2}: 0 solutions, EXHAUSTED. Consistent with K1489 tau>=29 (which needed 281353-657571 nodes with censusS; censusE is 20-45x faster)."
+ },
+ "group": {
+  "G0_size": 15000,
+  "generators": 31,
+  "pair_orbits": 9,
+  "pair_orbit_sizes": [
+   60,
+   125,
+   125,
+   375,
+   750,
+   1500,
+   3000,
+   3000,
+   3000
+  ],
+  "rep_pairs_hit_all_9_orbits": true,
+  "family0_invariant_under_all_generators": true,
+  "point_transitivity_orbit_of_0": 156,
+  "note": "group_verify.js: G0 = BFS closure of transvections u perp 0; the 9 published rep pairs cover all 9 pair orbits; the 9425 family sets containing 0 are invariant under every generator (hence under G0); all transvections act transitively on the 156 points."
+ },
+ "partial_forced0_census": {
+  "solutions": 798,
+  "status": "BUDGET",
+  "nodes": 12083200,
+  "time_s": 260,
+  "note": "diagnostic only: single forced{0} K=29 census incomplete after 260s; superseded by the 9-branch orbit decomposition which is complete."
+ },
+ "regeneration": {
+  "note": "censusE is deterministic; every branch output regenerates bit-exactly with the commands in README (sha256 recorded per branch above)."
+ }
+}
