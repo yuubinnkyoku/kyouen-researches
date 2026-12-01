@@ -1,6 +1,6 @@
 ---
 id: K1526
-title: "P3無秩序安定化群の半直積構造とswap共役作用の明示: Stab_unord(e2,e2+p0) ≅ (F_q,+)³⋊C₂・φ(c,c0,x3)=(c,c−c0,x3+c−2c0)（全標数）・全swap元が同一φを誘導（S3可換性から）。K1525次候補(a)のP3部分を解決"
+title: "P3無秩序安定化群の半直積構造とswap共役作用の明示: Stab_unord(e2,e2+p0) ≅ (F_q,+)³⋊C₂・φ(c,c0,x3)=(c,c−c0,x3+c−2c0)（全標数）・全swap元が同一φを誘導（S3可換性から）。K1525次候補(a)のP3部分を解決。定理2（addendum）: 標数2のP5/P6nc swap元（κ(1,0,0)・κ(1,0,1)）の共役作用は自明でStab_unord≅F_q^+×C₂（直積）"
 kind: theorem
 status: proved
 topics: [geometry, group-theory, verification]
@@ -14,6 +14,11 @@ artifacts:
   - {path: research/experiments/w53-p3-unordered-stabilizer-20261202/w53.js, role: verifier, note: "独立実装（ガウス消去のt⁻¹・decode照合）でq=2,3,4,5,7,8,9,11,13の9値: A1 conj_t0=φ全要素・A2 全swap q³個が同一φ（swap性全数確認）・B φ(gh)=φ(g)φ(h)全ペア（q⁶・q=13で4,826,809ペア）・C φ²=id・D coset構造。全ALL PASS。"}
   - {path: research/experiments/w53-p3-unordered-stabilizer-20261202/README.md, role: manifest, note: "主張表・再現方法・実行環境開示"}
   - {path: research/experiments/w53-p3-unordered-stabilizer-20261202/outputs/w53_q13.txt, role: output, note: "q=13 ALL PASS・13.7s（B全ペア含む）"}
+  - {path: research/experiments/w53-p3-unordered-stabilizer-20261202/w53c-PROOF.md, role: proof, note: "定理2（addendum・全称・標数2）: P5 swap元κ(1,0,0)とP6nc swap元κ(1,0,1)は純粋Heisenberg transvectionで位数2・U⁻を中心化し共役作用は自明。Stab_unord(P5)=U⁻×⟨κ(1,0,0)⟩≅(F_q,+)×C₂・Stab_unord(P6nc)=U⁻×⟨κ(1,0,1)⟩≅(F_q,+)×C₂。P6nc swap族は{l_[1,0,cs,1]κ(1,0,1)}（ちょうどq個）。"}
+  - {path: research/experiments/w53-p3-unordered-stabilizer-20261202/w53c.js, role: verifier, note: "標数2のP5: q=2,4,8,16（GF(16)含む）でA1 conj自明・A2 全swap同一作用・C involution。全ALL PASS。"}
+  - {path: research/experiments/w53-p3-unordered-stabilizer-20261202/w53d.js, role: verifier, note: "標数2のP6nc: 候補q²個全検査でswap族={g(cs)κ(1,0,1)}（q個）と確定（q≤8はG0全要素列挙で族の完整性も確認）・共役作用自明。q=2,4,8,16全ALL PASS。"}
+  - {path: research/log/2026-12-02-w53c-p5-p6nc-swap-addendum.md, role: log, note: "addendum実行ログ"}
+
 ---
 
 # K1526: P3 無秩序安定化群の半直積構造と swap 共役作用の明示
@@ -45,10 +50,24 @@ artifacts:
   同一 φ、(B) φ(gh) = φ(g)φ(h) を全 q⁶ ペア（q=13 で 4,826,809 ペア）、(C) φ² = id、
   (D) t² ∈ S3・swap·S3 ⊆ swap coset、を検証し全 ALL PASS。
 
+## 定理2（addendum・全称・標数2）: P5/P6nc の swap 元と Stab_unord ≅ F_q^+ × C₂
+
+- **P5**: t0 = κ(1,0,0) は位数2の swap 元（e1 ↦ e1+e2）で U⁻ を中心化（κ(1,0,0) と l_[1,0,c,1] の
+  可換性は4基底の成分比較）。**Stab_unord(P5) = U⁻ × ⟨κ(1,0,0)⟩ ≅ (F_q,+) × C₂**（位数 2q）。
+  swap 族 = {g(cs)·κ(1,0,0)}（q 個）は全て同一（自明）作用を誘導。
+- **P6nc**: t0' = κ(1,0,1) は位数2の swap 元（e1 ↦ e1+e2+p0・丁度代表ペアの第2点）で
+  κ(1,0,1) = κ(1,0,0)·κ(0,0,1)（中心）より U⁻ を中心化。
+  **Stab_unord(P6nc) = U⁻ × ⟨κ(1,0,1)⟩ ≅ (F_q,+) × C₂**（位数 2q）。
+  swap 族 = {l_[1,0,cs,1]κ(1,0,1)}（ちょうど q 個・候補 q² 個の全数検査で t=1 に限ると確定・
+  q≤8 は G0 全要素列挙で族の完整性確認）。
+- 観察: P3（奇標数中心）の swap は非自明な L 成分 l_{−I} を持ちねじれ半直積 (F_q,+)³⋊C₂ になるのに対し、
+  標数2 の P5/P6nc swap は純粋な Heisenberg transvection で作用自明・直積になる。
+  **これで全 swap key（P2・P3・標数2 P5/P6nc/P6coll）の無秩序安定化群の構造が確定。**
+
 ## 限界・接続
 
 - P3 のみ。P2・標数2 P6coll の無秩序構造は K1525 の系で処理済み。
-  残る未明示は標数2の P5/P6nc swap の共役作用（次候補）。
+  標数2の P5/P6nc swap の共役作用は定理2で解決済み。swap key 全体の無秩序安定化群構造が確定。
 - 11×11標準盤・19 roots・二石root {60,27}・第三手 {100,108} の全 closure class は全時点 UNKNOWN・
   verdict 不消費・k-chain 測定なし（新規 WIN/LOSS 行なし）・WIN 行裁定は chain owner 待ち。
 - check.py/build.py は sandbox に repo 全体が無く未実行（K1489/K1504/K1505/K1506/K1525 と同じ慣例的開示）。
