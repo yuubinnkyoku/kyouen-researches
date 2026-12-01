@@ -16,13 +16,17 @@ artifacts:
   - {path: research/experiments/w43-k-duality-ak-closed-form-20261201/w39gf.js, role: verifier, note: "w39 出版コード再転写 + dualcheck モード（全インスタンスで双対タプルを独立構成し bit 比較）+ family モードの keys0k 拡張（k hex 出力）。中核は出版値と全件一致"}
   - {path: research/experiments/w43-k-duality-ak-closed-form-20261201/ak.js, role: verifier, note: "unique 0含有集合ごとの k-集合計測（系A1）"}
   - {path: research/experiments/w43-k-duality-ak-closed-form-20261201/genstats.js, role: verifier, note: "クラス別生成タプル数分布（定理B 計測）"}
-  - {path: research/experiments/w43-k-duality-ak-closed-form-20261201/ncls.js, role: verifier, note: "クラス別 n_i^(c) と恒等式検証（出版 n_i 表内蔵照合）"}
+  - {path: research/experiments/w43-k-duality-ak-closed-form-20261201/ncls.js, role: verifier, note: "クラス別 n_i^(c) と恒等式検証（出版 n_i 表 q=4,5,7,8 内蔵照合）"}}
   - {path: research/experiments/w43-k-duality-ak-closed-form-20261201/closedform.js, role: verifier, note: "定理C 閉式 vs 列挙/出版値の全件チェック"}
   - {path: research/experiments/w43-k-duality-ak-closed-form-20261201/outputs/dualcheck_all.txt, role: data, note: "定理A: q=2..8 全 14,067,540 インスタンスで ALL_DUAL_OK・不一致 0"}
   - {path: research/experiments/w43-k-duality-ak-closed-form-20261201/outputs/ak_multik.txt, role: data, note: "系A1: q=3/5/7 は全 0含有 distinct 集合が k と q−k 両持ち（multiK=100%）、q=8 は {1,7}/{2,6}/{3,5} が両持ち・{4} は自己ペア"}
   - {path: research/experiments/w43-k-duality-ak-closed-form-20261201/outputs/genstats.txt, role: data, note: "定理B: クラス {1,q−1} は各 param 生成数 q+1、{2..q−2} は 1、{q/2} は 2（q=3..8 全クラスで分布が定数）"}
+  - {path: research/experiments/w43-k-duality-ak-closed-form-20261201/outputs/ncls_q4.txt, role: data, note: "§5 追記: q=4 クラス別 n_i^(c) 表・n_i 再構成 11/11 出版一致・クラス恒等式 EXACT"}
   - {path: research/experiments/w43-k-duality-ak-closed-form-20261201/outputs/ncls_q5.txt, role: data, note: "§5: q=5 クラス別 n_i^(c) 表・n_i 再構成 9/9 出版一致・クラス恒等式 EXACT"}
   - {path: research/experiments/w43-k-duality-ak-closed-form-20261201/outputs/ncls_q7.txt, role: data, note: "§5: q=7 クラス別 n_i^(c) 表・11/11 出版一致・恒等式 EXACT"}
+  - {path: research/experiments/w43-k-duality-ak-closed-form-20261201/outputs/ncls_q8.txt, role: data, note: "§5 追記: q=8 クラス別 n_i^(c) 表・n_i 再構成 19/19 出版一致・クラス恒等式 EXACT（4クラス全て）"}
+  - {path: research/experiments/w43-k-duality-ak-closed-form-20261201/outputs/orbits_q4.txt, role: data, note: "§5 追記: q=4 軌道表（w39 出版と一致: 11軌道）"}
+  - {path: research/experiments/w43-k-duality-ak-closed-form-20261201/outputs/orbits_q8.txt, role: data, note: "§5 追記: q=8 軌道表（w39 出版と一致: 19軌道）"}
   - {path: research/experiments/w43-k-duality-ak-closed-form-20261201/outputs/closedform_check.txt, role: data, note: "定理C: with0_k q=2..8 全 k ALL_OK、b 全クラス OK、X は q=3..8 列挙+q=9 出版で OK、q=9 クラス値4件も OK"}
   - {path: research/experiments/w43-k-duality-ak-closed-form-20261201/outputs/orbits_q5.txt, role: data, note: "q=5 軌道表（w39 出版と一致: 9軌道・sizes 60,125,125,375,750,1500,3000,3000,3000）"}
   - {path: research/experiments/w43-k-duality-ak-closed-form-20261201/outputs/orbits_q7.txt, role: data, note: "q=7 軌道表（w39 出版と一致: 11軌道）"}
@@ -59,7 +63,9 @@ r/x0 復元（q+1 本の max-line の共有点、c=q−k bin の共有点）と 
 
 **(5) §5（n_i のクラス細分）**: n_i = Σ_c n_i^{(c)} で
 **Σ_i |O_i|·n_i^{(c)} = b_c·C(K−1,2)** が各クラスで成立（K1503 接続節の
-a_k↔n_i 写像の実現）。q=5/q=7 で全軌道について EXACT 検証。
+a_k↔n_i 写像の実現。計数論証で全称証明可能: 各クラス c の 0含有集合は C(K−1,2) 個の
+  ペアを持ち、各ペアはちょうど1つの軌道に属する）。
+  q=4/q=5/q=7/q=8 で全軌道について EXACT 検証（11+9+11+19 = 50軌道）。
 
 ## 現在の根拠
 
@@ -71,8 +77,10 @@ a_k↔n_i 写像の実現）。q=5/q=7 で全軌道について EXACT 検証。
 - 定理C: with0_k は q=2..8 全 k で列挙と一致。b は q=3..8 全クラスで列挙と一致。
   X は q=3..8（自列挙）・q=9（K1500 出版 1,977,669）で一致。q=9 の出版クラス値
   7,209/288,360/672,840/1,009,260 も閉式と完全一致（q=9 の新規列挙不要）。
-- §5: q=5 は 9/9 軌道、q=7 は 11/11 軌道の n_i 再構成が K1499 出版値と完全一致。
-  空軌道 {e2,e1}/{e2,e0} は全クラスで n_i^{(c)} = 0。
+- §5: q=4 は 11/11、q=5 は 9/9、q=7 は 11/11、q=8 は 19/19 軌道の n_i 再構成が
+  K1499 出版値と完全一致（追記で q=4/q=8 を含む4q体制）。クラス別恒等式は全クラス EXACT。
+  空軌道 {e2,e1}/{e2,e0} は全クラスで n_i^{(c)} = 0。同一サイズの軌道はクラス内で
+  n_i^{(c)} が一致する傾向（q=8 の size 256 の7軌道が全て同一値など・観察）。
 - 列挙中核は w39 出版コードの再転写で、出版値（インスタンス総数・perK・X・
   軌道 reps/sizes・n_i・blocking 全件 bad=0）と全件一致で同一性確認済み。
 
