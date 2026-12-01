@@ -1,0 +1,31 @@
+{
+ "per_q": {
+  "3": {
+   "unknowns": 10,
+   "equations": 16,
+   "rank_A": 10,
+   "rank_Ab": 11,
+   "consistent": false
+  },
+  "5": {
+   "unknowns": 10,
+   "equations": 16,
+   "rank_A": 10,
+   "rank_Ab": 11,
+   "consistent": false
+  },
+  "7": {
+   "unknowns": 10,
+   "equations": 16,
+   "rank_A": 10,
+   "rank_Ab": 11,
+   "consistent": false
+  }
+ },
+ "exhaustive_q3": {
+  "coefficient_vectors": 59049,
+  "solutions": 0,
+  "pairs_checked_per_vector": 6561
+ },
+ "note": "rank[A] < rank[A|b] for q=3,5,7: the alternating form B has no quadratic refinement with Q(x+y)-Q(x)-Q(y) = B(x,y); quadratic forms polarize to SYMMETRIC forms, and symmetric+alternating = 0 in odd char."
+}

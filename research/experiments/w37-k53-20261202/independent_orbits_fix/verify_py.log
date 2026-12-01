@@ -1,0 +1,22 @@
+board_w37.txt identical to rebuilt geometry (as 8-sets, per index): True
+srg parameters: k=56, lambda={6}, mu={8}
+spread indices: 50 distinct: 50
+spread: overlapping points = 0 ; covers all 400 points = True
+generators read: 10 with {400} entries each
+  g0: bijection=True all400lines->lines=True spread->spread=True
+  g1: bijection=True all400lines->lines=True spread->spread=True
+  g2: bijection=True all400lines->lines=True spread->spread=True
+  g3: bijection=True all400lines->lines=True spread->spread=True
+  g4: bijection=True all400lines->lines=True spread->spread=True
+  g5: bijection=True all400lines->lines=True spread->spread=True
+  g6: bijection=True all400lines->lines=True spread->spread=True
+  g7: bijection=True all400lines->lines=True spread->spread=True
+  g8: bijection=True all400lines->lines=True spread->spread=True
+  g9: bijection=True all400lines->lines=True spread->spread=True
+all generators verified in Python: bijections, collineations, spread-preserving
+stored reps: 86  computed canonical reps: 86
+stored reps are 86 valid triples; canonical reps are 86 valid triples
+Python BFS closed (size <= 2000) for 5 of the 86 stored reps: sizes [400, 400, 400, 800, 800]
+orbit_sizes.txt: 86 orbits, sum 10586800
+orbit size multiset: {'400': 3, '800': 2, '19600': 6, '39200': 15, '58800': 2, '117600': 33, '235200': 25}
+wrote orbit_report.json

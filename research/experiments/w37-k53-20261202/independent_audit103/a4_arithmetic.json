@@ -1,0 +1,447 @@
+{
+ "family": {
+  "v_points": {
+   "expr": "(q + 1)*(q**2 + 1)",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "40",
+    "5,2": "156",
+    "5,3": "156",
+    "7,2": "400",
+    "7,3": "400",
+    "7,4": "400",
+    "9,5": "820",
+    "11,6": "1464",
+    "13,7": "2380"
+   }
+  },
+  "size_S": {
+   "expr": "m*(q**2 + 1)",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "20",
+    "5,2": "52",
+    "5,3": "78",
+    "7,2": "100",
+    "7,3": "150",
+    "7,4": "200",
+    "9,5": "410",
+    "11,6": "732",
+    "13,7": "1190"
+   }
+  },
+  "perp_inside": {
+   "expr": "m*q + m - q",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "5",
+    "5,2": "7",
+    "5,3": "13",
+    "7,2": "9",
+    "7,3": "17",
+    "7,4": "25",
+    "9,5": "41",
+    "11,6": "61",
+    "13,7": "85"
+   }
+  },
+  "perp_outside": {
+   "expr": "m*(q + 1)",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "8",
+    "5,2": "12",
+    "5,3": "18",
+    "7,2": "16",
+    "7,3": "24",
+    "7,4": "32",
+    "9,5": "50",
+    "11,6": "72",
+    "13,7": "98"
+   }
+  },
+  "degree_Delta": {
+   "expr": "(m - 1)*(q + 1)",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "4",
+    "5,2": "6",
+    "5,3": "12",
+    "7,2": "8",
+    "7,3": "16",
+    "7,4": "24",
+    "9,5": "40",
+    "11,6": "60",
+    "13,7": "84"
+   }
+  },
+  "edges_Delta": {
+   "expr": "m*(m - 1)*(q + 1)*(q**2 + 1)/2",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "40",
+    "5,2": "156",
+    "5,3": "468",
+    "7,2": "400",
+    "7,3": "1200",
+    "7,4": "2400",
+    "9,5": "8200",
+    "11,6": "21960",
+    "13,7": "49980"
+   }
+  },
+  "triangles_total": {
+   "expr": "m*(m - 2)*(m - 1)*(q + 1)*(q**2 + 1)/6",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "0",
+    "5,2": "0",
+    "5,3": "156",
+    "7,2": "0",
+    "7,3": "400",
+    "7,4": "1600",
+    "9,5": "8200",
+    "11,6": "29280",
+    "13,7": "83300"
+   }
+  },
+  "noniso_lines": {
+   "expr": "q**2*(q**2 + 1)",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "90",
+    "5,2": "650",
+    "5,3": "650",
+    "7,2": "2450",
+    "7,3": "2450",
+    "7,4": "2450",
+    "9,5": "6642",
+    "11,6": "14762",
+    "13,7": "28730"
+   }
+  },
+  "sum_nj": {
+   "expr": "q**2*(q**2 + 1)",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "90",
+    "5,2": "650",
+    "5,3": "650",
+    "7,2": "2450",
+    "7,3": "2450",
+    "7,4": "2450",
+    "9,5": "6642",
+    "11,6": "14762",
+    "13,7": "28730"
+   }
+  },
+  "sum_j_nj": {
+   "expr": "m*q**2*(q**2 + 1)",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "180",
+    "5,2": "1300",
+    "5,3": "1950",
+    "7,2": "4900",
+    "7,3": "7350",
+    "7,4": "9800",
+    "9,5": "33210",
+    "11,6": "88572",
+    "13,7": "201110"
+   }
+  },
+  "sum_Cj2_nj": {
+   "expr": "m*q*(q**2 + 1)*(m*q - m + 1)/2",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "150",
+    "5,2": "1170",
+    "5,3": "2535",
+    "7,2": "4550",
+    "7,3": "9975",
+    "7,4": "17500",
+    "9,5": "75645",
+    "11,6": "245586",
+    "13,7": "657475"
+   }
+  },
+  "pairs_total": {
+   "expr": "m*(q**2 + 1)*(m*q**2 + m - 1)/2",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "190",
+    "5,2": "1326",
+    "5,3": "3003",
+    "7,2": "4950",
+    "7,3": "11175",
+    "7,4": "19900",
+    "9,5": "83845",
+    "11,6": "267546",
+    "13,7": "707455"
+   }
+  },
+  "pairs_noncollinear": {
+   "expr": "m*q*(q**2 + 1)*(m*q - m + 1)/2",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "150",
+    "5,2": "1170",
+    "5,3": "2535",
+    "7,2": "4550",
+    "7,3": "9975",
+    "7,4": "17500",
+    "9,5": "75645",
+    "11,6": "245586",
+    "13,7": "657475"
+   }
+  },
+  "complement_size": {
+   "expr": "(q**2 + 1)*(-m + q + 1)",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "20",
+    "5,2": "104",
+    "5,3": "78",
+    "7,2": "300",
+    "7,3": "250",
+    "7,4": "200",
+    "9,5": "410",
+    "11,6": "732",
+    "13,7": "1190"
+   }
+  },
+  "srg_k": {
+   "expr": "q*(q + 1)",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "12",
+    "5,2": "30",
+    "5,3": "30",
+    "7,2": "56",
+    "7,3": "56",
+    "7,4": "56",
+    "9,5": "90",
+    "11,6": "132",
+    "13,7": "182"
+   }
+  },
+  "srg_lambda": {
+   "expr": "q - 1",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "2",
+    "5,2": "4",
+    "5,3": "4",
+    "7,2": "6",
+    "7,3": "6",
+    "7,4": "6",
+    "9,5": "8",
+    "11,6": "10",
+    "13,7": "12"
+   }
+  },
+  "srg_mu": {
+   "expr": "q + 1",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "4",
+    "5,2": "6",
+    "5,3": "6",
+    "7,2": "8",
+    "7,3": "8",
+    "7,4": "8",
+    "9,5": "10",
+    "11,6": "12",
+    "13,7": "14"
+   }
+  },
+  "srg_f": {
+   "expr": "q*(q + 1)**2/2",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "24",
+    "5,2": "90",
+    "5,3": "90",
+    "7,2": "224",
+    "7,3": "224",
+    "7,4": "224",
+    "9,5": "450",
+    "11,6": "792",
+    "13,7": "1274"
+   }
+  },
+  "srg_g": {
+   "expr": "q*(q**2 + 1)/2",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "15",
+    "5,2": "65",
+    "5,3": "65",
+    "7,2": "175",
+    "7,3": "175",
+    "7,4": "175",
+    "9,5": "369",
+    "11,6": "671",
+    "13,7": "1105"
+   }
+  },
+  "eta_norm_scaled": {
+   "expr": "m*(q + 1)*(q**2 + 1)*(-m + q + 1)",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "160",
+    "5,2": "1248",
+    "5,3": "1404",
+    "7,2": "4800",
+    "7,3": "6000",
+    "7,4": "6400",
+    "9,5": "20500",
+    "11,6": "52704",
+    "13,7": "116620"
+   }
+  },
+  "q1_over_2_gap": {
+   "expr": "2*m - q - 1",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "0",
+    "5,2": "-2",
+    "5,3": "0",
+    "7,2": "-4",
+    "7,3": "-2",
+    "7,4": "0",
+    "9,5": "0",
+    "11,6": "0",
+    "13,7": "0"
+   }
+  },
+  "height_ceiling": {
+   "expr": "m*(q**2 + 1)",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "20",
+    "5,2": "52",
+    "5,3": "78",
+    "7,2": "100",
+    "7,3": "150",
+    "7,4": "200",
+    "9,5": "410",
+    "11,6": "732",
+    "13,7": "1190"
+   }
+  },
+  "K_s_complement_gap": {
+   "expr": "(q**2 + 1)*(-m + q + 1)",
+   "integer_valued_all_odd_q_3_41": true,
+   "bad_examples": [],
+   "grid_all_integral": true,
+   "grid": {
+    "3,2": "20",
+    "5,2": "104",
+    "5,3": "78",
+    "7,2": "300",
+    "7,3": "250",
+    "7,4": "200",
+    "9,5": "410",
+    "11,6": "732",
+    "13,7": "1190"
+   }
+  }
+ },
+ "grid": {
+  "v_points": true,
+  "size_S": true,
+  "perp_inside": true,
+  "perp_outside": true,
+  "degree_Delta": true,
+  "edges_Delta": true,
+  "triangles_total": true,
+  "noniso_lines": true,
+  "sum_nj": true,
+  "sum_j_nj": true,
+  "sum_Cj2_nj": true,
+  "pairs_total": true,
+  "pairs_noncollinear": true,
+  "complement_size": true,
+  "srg_k": true,
+  "srg_lambda": true,
+  "srg_mu": true,
+  "srg_f": true,
+  "srg_g": true,
+  "eta_norm_scaled": true,
+  "q1_over_2_gap": true,
+  "height_ceiling": true,
+  "K_s_complement_gap": true
+ },
+ "claim_b": {
+  "family_size": 23,
+  "products_size": 276,
+  "quantities_integral_at_5_3_and_9_5_but_not_7_3": [],
+  "all_products_integral_on_grid": true,
+  "verdict": "no such quantity exists in this family; indeed every member is integer-valued for ALL odd q and all m, so the property is impossible by construction -- the claim is TRUE but tautological, not an empirical discovery"
+ },
+ "k1513": {
+  "C(400,3)": 10586800,
+  "C(400,3)_equals_10586800": true,
+  "1851484_over_C4003": 0.17488608455812898,
+  "17.5_percent_claim": 17.49,
+  "Sp(4,7)": 276595200,
+  "235200_times_1176": 276595200,
+  "235200_times_1176_eq_Sp47": true,
+  "Sp47_over_1176": 235200,
+  "rule_of_three_p_ub": 0.05357142857142857,
+  "median_factor": 12.588993563410439,
+  "median_bound_at_C_7.5e+06": 94417451.7255783,
+  "median_bound_at_C_8.0e+06": 100711948.50728351,
+  "C_implied_by_97.2M": 7721030.240456164,
+  "hours_per_orbit_to_97.2M": 11.38299417174955,
+  "cpu_hours_86_orbits": 978.9374987704613,
+  "cpu_hours_14_workers": 69.92410705503295,
+  "conflicts_per_run_420640000_over_56": 7511428.571428572,
+  "rate_from_avg": 6259.52380952381
+ }
+}

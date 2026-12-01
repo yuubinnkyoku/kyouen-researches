@@ -1,0 +1,232 @@
+{
+ "cases": [
+  {
+   "key": "S32_3_2",
+   "q": 3,
+   "m": 2,
+   "size": 20,
+   "noniso_lines": 90,
+   "identity_violations": 0,
+   "bad_examples": [],
+   "polar_fixed_noniso": 0,
+   "polar_involution_failures": 0,
+   "hist": {
+    "0": 10,
+    "1": 20,
+    "2": 30,
+    "3": 20,
+    "4": 10
+   },
+   "nj": {
+    "0": 10,
+    "1": 20,
+    "2": 30,
+    "3": 20,
+    "4": 10
+   },
+   "nj_symmetry": true,
+   "nj_beyond_2m": {},
+   "sum_nj": [
+    90,
+    90
+   ],
+   "sum_j_nj": [
+    180,
+    180
+   ],
+   "sum_Cj2_nj": [
+    150,
+    150
+   ],
+   "moments_ok": [
+    true,
+    true,
+    true
+   ],
+   "max_line_count": 4,
+   "max_le_2m": true
+  },
+  {
+   "key": "S52_5_2",
+   "q": 5,
+   "m": 2,
+   "size": 52,
+   "noniso_lines": 650,
+   "identity_violations": 0,
+   "bad_examples": [],
+   "polar_fixed_noniso": 0,
+   "polar_involution_failures": 0,
+   "hist": {
+    "0": 94,
+    "1": 144,
+    "2": 174,
+    "3": 144,
+    "4": 94
+   },
+   "nj": {
+    "0": 94,
+    "1": 144,
+    "2": 174,
+    "3": 144,
+    "4": 94
+   },
+   "nj_symmetry": true,
+   "nj_beyond_2m": {},
+   "sum_nj": [
+    650,
+    650
+   ],
+   "sum_j_nj": [
+    1300,
+    1300
+   ],
+   "sum_Cj2_nj": [
+    1170,
+    1170
+   ],
+   "moments_ok": [
+    true,
+    true,
+    true
+   ],
+   "max_line_count": 4,
+   "max_le_2m": true
+  },
+  {
+   "key": "S53_5_3",
+   "q": 5,
+   "m": 3,
+   "size": 78,
+   "noniso_lines": 650,
+   "identity_violations": 0,
+   "bad_examples": [],
+   "polar_fixed_noniso": 0,
+   "polar_involution_failures": 0,
+   "hist": {
+    "0": 19,
+    "1": 66,
+    "2": 150,
+    "3": 180,
+    "4": 150,
+    "5": 66,
+    "6": 19
+   },
+   "nj": {
+    "0": 19,
+    "1": 66,
+    "2": 150,
+    "3": 180,
+    "4": 150,
+    "5": 66,
+    "6": 19
+   },
+   "nj_symmetry": true,
+   "nj_beyond_2m": {},
+   "sum_nj": [
+    650,
+    650
+   ],
+   "sum_j_nj": [
+    1950,
+    1950
+   ],
+   "sum_Cj2_nj": [
+    2535,
+    2535
+   ],
+   "moments_ok": [
+    true,
+    true,
+    true
+   ],
+   "max_line_count": 6,
+   "max_le_2m": true
+  },
+  {
+   "key": "S54_5_4",
+   "q": 5,
+   "m": 4,
+   "size": 104,
+   "noniso_lines": 650,
+   "identity_violations": 0,
+   "bad_examples": [],
+   "polar_fixed_noniso": 0,
+   "polar_involution_failures": 0,
+   "hist": {
+    "2": 96,
+    "3": 136,
+    "4": 186,
+    "5": 136,
+    "6": 96
+   },
+   "nj": {
+    "0": 0,
+    "1": 0,
+    "2": 96,
+    "3": 136,
+    "4": 186,
+    "5": 136,
+    "6": 96,
+    "7": 0,
+    "8": 0
+   },
+   "nj_symmetry": true,
+   "nj_beyond_2m": {},
+   "sum_nj": [
+    650,
+    650
+   ],
+   "sum_j_nj": [
+    2600,
+    2600
+   ],
+   "sum_Cj2_nj": [
+    4420,
+    4420
+   ],
+   "moments_ok": [
+    true,
+    true,
+    true
+   ],
+   "max_line_count": 6,
+   "max_le_2m": true
+  }
+ ],
+ "meta": {
+  "S32_3_2": {
+   "q": 3,
+   "m": 2,
+   "tag": "S32",
+   "built": true,
+   "size": 20,
+   "status": "optimal"
+  },
+  "S52_5_2": {
+   "q": 5,
+   "m": 2,
+   "tag": "S52",
+   "built": true,
+   "size": 52,
+   "status": "optimal"
+  },
+  "S53_5_3": {
+   "q": 5,
+   "m": 3,
+   "tag": "S53",
+   "built": true,
+   "size": 78,
+   "status": "optimal"
+  },
+  "S54_5_4": {
+   "q": 5,
+   "m": 4,
+   "by": "union of two disjoint 2-ovoids",
+   "size": 104
+  }
+ },
+ "arithmetic": {
+  "2m_eq_q1_iff_m_eq_halfq": true,
+  "note": "2m = q+1 <=> m = (q+1)/2 is a trivial identity over Z; checked for odd q<60, all m"
+ }
+}

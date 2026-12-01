@@ -297,20 +297,34 @@ K(13)≥10（K1058 訂正）、s(13)=7 はランダム測定値。
   上界は二重鉛筆構成）。**τ(W(3,7)) の厳密値は文献に記録がない。**
   文献の再確認: `q²+q−1` の構成と `τ(W(3,3)) = 11`（等号型つき）はいずれも Govaerts 学位論文
   (2003, Thm 5.5.1) に既知で、K1483 の q=3 部分は独立な再証明である。
-  **ghost 定理と線形不変性（K1520）**: キャップ補題・spread 分割・モーメント恒等式を全部合わせても、
+  **ghost 定理と線形不変性（K1516）**: キャップ補題・spread 分割・モーメント恒等式を全部合わせても、
   固定点を通る `q+1` 本の直線に `j_L = m` を置く「ghost」構成が任意の `(q,m)` で全条件を満たす。
   `m=0` の制約系は `q` に依らず同一で偶数 `q` の ovoid が実際に満たすのに、目標の `m=0`（奇数 q）は
   Thas で偽 — 真偽が偶奇で変わるので**数え上げでは原理的に解けない**。`q=5, K=28` でも ghost が
   全条件を満たす（全数探索で排除した値）。さらに `W(3,7)` の接続行列は rank 225・ker 175 で
   `A x = m·1 ⟺ x − (m/8)·1 ∈ ker A` なので、LP・階数・スペクトル・`F_2` では m=3 と m=2,4 を区別できない。
   2-ovoid 分割（4×100 点、明示構成）からは `t_i ≤ 99` という部分的障害が出るが、集計では矛盾しない。
+  **m-ovoid の障害の正体（K1519）**: 「奇数 `m` が障害」ではない。BLP 2009 は全ての偶数 `m` に加えて
+  `(q+1)/2`-ovoid も構成しており、`(q+1)/2` が奇数になる `q ≡ 1 (mod 4)` では奇数 `m` が実在する
+  （`q=5` で `m=3`、`q=9` で `m=5`、`q=13` で `m=7`）。一貫する予想は「`m` が偶数、または
+  `m = (q+1)/2`、または（`q` 偶数の）`m = 1`」。`q=7` は `(q+1)/2 = 4` なので `m=3` が予想外。
+  `W(3,q)` の `m`-ovoid について published な非存在定理は Thas の `m=1` だけで、
+  2024–2026 の rank ≥ 3 の結果（De Beule–Mannaert–Smaldore、Bamberg–Bishnoi–Ihringer–Ravi）は
+  rank 2 で空虚。`q=5` の 3-ovoid 605,800,000 個の存在は CCEM 2008 が既知（我々の寄与は個数）。
+  **極性対の恒等式（K1520）**: 非等方直線 `L` に対し `|S∩L| + |S∩L⊥| = 2m`（証明つき）。
+  系として `n_j = n_{2m−j}`、`2m = q+1 ⟺ m = (q+1)/2`（へミシステムの特徴づけ）。
+  さらに「2 つの perp 交点数から決まる全ての量は `(q,m)` の整数値多項式」なので整数性・合同性では
+  何も排除できない。**Segre 1965 の `H(3,q²)` の議論は移植不能**（奇数標数では交代形式に
+  二次形式の精密化が存在せず、`q` 奇数では `PG(3,q)` の全点が等方で外部点の層も無い）。
+  tight set・`Γ[S]` の固有値整数性・Krein パラメータ消失・`n_j` のモーメントはすべて空虚。
+  残るのは `n_j` の**分布の形**（非等方直線幾何の中での `S` の位置）と `S` 自身のパリティ構造のみ。
   **二重鉛筆の一般化（K1517）**: 下界 `st+s−1` は全 GQ に一般化するが、`K_{q,q}` 分解と等号は
   `W(3,q)`・`H(3,q²)` 型に限る。`Q(4,q)` では `U–W` が連結で 2 本目の鉛筆が無価値（`τ(D) = st+s`）、
   大域 τ は ovoid の `q²+1` に負ける。`τ(GQ(2,4)) = 10`（= `st+1 = 9` を超えるので ovoid 無し）。
   **W(3,7) のラダー（K1518）**: 確定は `s = 0,2,6,8`、未決は `s = 1,3,5,7` の 4 段のみ。
   `K(3) ≥ 142`・`K(5) ≥ 243` は新規。`K(3)=150` と `K(5)=250` はともに 3-ovoid の存在（BLP Q9.1）と同値。
   `W(3,9)` は `86 ≤ τ ≤ 89` で、鉛筆族（172〜415 点）の中では 89 が最適（厳密 ILP）。
-- 実験: [s-parameter-kyouen-20261125](../research/experiments/s-parameter-kyouen-20261125/report.md)・[parity-characterization-20261125](../research/experiments/parity-characterization-20261125/report.md)・[GQ(2,2)](../research/experiments/gq22-spread-blocking-20261201/README.md)・[W(3,3)](../research/experiments/w33-ovoid-20261201/README.md)・[W(3,3) blocking](../research/experiments/w33-blocking-20261201/README.md)・[W(3,3) hemisystem](../research/experiments/w33-hemisystem-20261201/README.md)・[CIS](../research/experiments/cis-constant-intersection-20261201/README.md)・[τ(W(3,5))](../research/experiments/w35-tau28-20261202/README.md)・[センサスと鉛筆族](../research/experiments/tau-q7-and-w35-census-20261202/README.md)・[W(3,7) と q=9](../research/experiments/w37-k53-20261202/README.md)
+- 実験: [s-parameter-kyouen-20261125](../research/experiments/s-parameter-kyouen-20261125/report.md)・[parity-characterization-20261125](../research/experiments/parity-characterization-20261125/report.md)・[GQ(2,2)](../research/experiments/gq22-spread-blocking-20261201/README.md)・[W(3,3)](../research/experiments/w33-ovoid-20261201/README.md)・[W(3,3) blocking](../research/experiments/w33-blocking-20261201/README.md)・[W(3,3) hemisystem](../research/experiments/w33-hemisystem-20261201/README.md)・[CIS](../research/experiments/cis-constant-intersection-20261201/README.md)・[τ(W(3,5))](../research/experiments/w35-tau28-20261202/README.md)・[センサスと鉛筆族](../research/experiments/tau-q7-and-w35-census-20261202/README.md)・[W(3,7) と q=9](../research/experiments/w37-k53-20261202/README.md)・[m-ovoid の障害](../research/experiments/w37-k53-20261202/independent_segre/PROOF5.md)
 
 ## 0c. 高速な反転平面構成（新）
 

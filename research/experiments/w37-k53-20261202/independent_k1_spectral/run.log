@@ -1,0 +1,32 @@
+H: |V|=343 degree=[48.0] edges=8232 chart==0..342: False
+spectrum(H) = {48.0: 1, 6.0: 168, -1.0: 48, -8.0: 126}  trace=-0.000000  sum lam = -0.000
+witness: |S|=32 independent in H: True ; board lines with 2 pts: 0
+K(1) witness {0} u S : 33 points, lines with 2 pts = 0
+board ids: [19, 30, 36, 40, 46, 54, 85, 96, 105, 114, 119, 127, 166, 175, 180, 184, 203, 224, 225, 228, 251, 264, 278, 286, 291, 293, 309, 319, 349, 362, 387, 391]
+
+--- theta(H) <= 49 : explicit Hoffman-type dual certificate
+  [C=49I-J+(49/8)A] t=49.000000  eig_min(C)=0.000e+00  certificate PSD: True
+      C spectrum: {0.0: 127, 42.875: 48, 85.75: 168}
+
+--- theta(complement H) <= 2401/301 : Hoffman certificate on the complement
+  complement spectrum: {294.0: 1, 7.0: 126, 0.0: 48, -7.0: 168}
+  [theta(compl H)<=7.976744] eig_min=0.000e+00 PSD=True  spectrum={0.0: 169, 7.976744: 48, 15.953488: 126}
+  => theta(H) >= 343/(2401/301) = 43.000000
+
+--- restricted theta dual, Y = q(A) (deg<=3), LP over (t, c1..c3)
+  deg=1 : best t = 49.000000   coeffs=[6.125]
+
+coordinate check: #(t=0 in H) = 49, #(t!=0) = 294
+G1: |V|=294 degrees=[41.0] spectrum={41.0: 1, 6.0: 126, -1.0: 77, -8.0: 90}
+G1 ratio bound = 294*8.000000/(41.000+8.000) = 48.000000
+G1 greedy alpha >= 28 (independent: True)
+
+calib q=3: chart |V|=27 deg=[8.0] spectrum={8.0: 1, 2.0: 12, -1.0: 8, -4.0: 6}
+   greedy alpha >= 6 ; ratio bound = 9.0000 ; theta(comp) via ratio on full point graph?
+   full point graph |V|=40 deg=12 spectrum={12.0: 1, 2.0: 24, -4.0: 15} greedy alpha>=7 ratio=10.0000
+
+calib q=5: chart |V|=125 deg=[24.0] spectrum={24.0: 1, 4.0: 60, -1.0: 24, -6.0: 40}
+   greedy alpha >= 17 ; ratio bound = 25.0000 ; theta(comp) via ratio on full point graph?
+   full point graph |V|=156 deg=30 spectrum={30.0: 1, 4.0: 90, -6.0: 65} greedy alpha>=18 ratio=26.0000
+
+wrote results.json  elapsed 0.5s

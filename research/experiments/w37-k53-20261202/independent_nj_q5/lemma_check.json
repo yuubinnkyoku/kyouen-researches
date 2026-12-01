@@ -1,0 +1,13 @@
+{
+ "identity_C3": {
+  "statement": "C(x,3)+C(2m-x,3) = (m-1)(x-m)^2 + m(m-1)(m-2)/3",
+  "scope": "m = 1..60, x = 0..2m (exact rational arithmetic)",
+  "mismatches": 0,
+  "result": "PASS"
+ },
+ "lattice_dependence": {
+  "statement": "(20,10,4,1) = -5*(2,2,2,1) + 2*(15,10,7,3)  => M_3 is a linear combination of M_0 and M_2 for q=5",
+  "scope": "all (n_0,n_1,n_2,n_3) in [0,39]^4",
+  "result": "PASS"
+ }
+}

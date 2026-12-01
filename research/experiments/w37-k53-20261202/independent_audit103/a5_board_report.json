@@ -1,0 +1,99 @@
+{
+ "board": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\tau-q7-and-w35-census-20261202\\w37_board.txt",
+ "checks": {
+  "K3_149": {
+   "name": "K3_149",
+   "size": 149,
+   "max_line_count": 3,
+   "hist": {
+    "2": 8,
+    "3": 392
+   },
+   "s_safe": true,
+   "s": 3,
+   "note": "climbA_149.json, replayed on raw board",
+   "size_ok": true,
+   "hist_ok": true,
+   "counting_identity": {
+    "lhs": 8,
+    "rhs": 8
+   },
+   "deficient_lines": 8,
+   "deficient_common_points": [
+    205
+   ],
+   "common_point_inside_S": true
+  },
+  "K4_200": {
+   "name": "K4_200",
+   "size": 200,
+   "max_line_count": 4,
+   "hist": {
+    "4": 400
+   },
+   "s_safe": true,
+   "s": 4,
+   "note": "m4_from_2ovoids.json example_points (union of two 2-ovoids)",
+   "size_ok": true,
+   "hist_ok": true,
+   "counting_identity": {
+    "lhs": 0,
+    "rhs": 0
+   },
+   "declared_all_are_4ovoids": true
+  },
+  "K1_33": {
+   "name": "K1_33",
+   "size": 33,
+   "max_line_count": 1,
+   "hist": {
+    "0": 136,
+    "1": 264
+   },
+   "s_safe": true,
+   "s": 1,
+   "note": "independent_k1/witness.json",
+   "size_ok": true,
+   "hist_ok": false,
+   "counting_identity": {
+    "lhs": 136,
+    "rhs": 136
+   }
+  }
+ },
+ "board_header": {
+  "points": 400,
+  "lines": 400
+ },
+ "model_vs_board": {
+  "model_points": 400,
+  "model_lines": 400,
+  "same_line_set": true,
+  "header_matches_model": true
+ },
+ "climbA_149_keys": [
+  "board",
+  "kind",
+  "line_hist",
+  "max_line_count",
+  "points",
+  "search",
+  "size",
+  "verification"
+ ],
+ "ladder_witness_keys": [
+  "board",
+  "witnesses"
+ ],
+ "k1_keys": [
+  "H_independent_size",
+  "K1_lower_bound",
+  "independent_verified_on_full_board",
+  "search_rounds",
+  "search_seconds",
+  "witness_contains_p0",
+  "witness_point_coordinates",
+  "witness_point_indices",
+  "witness_size"
+ ]
+}
