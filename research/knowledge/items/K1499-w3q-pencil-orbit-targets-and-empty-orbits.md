@@ -1,0 +1,73 @@
+---
+id: K1499
+title: "W(3,q) pencil族の軌道別目標 n_i（q=2,3,4,5,7,8）と空軌道定理: ペア{e2,e1}・{e2,e0}のG0軌道は全素数冪qで族に含まれない"
+kind: proposition
+status: proved
+topics: [geometry, search-methods, verification, certificates]
+aliases: []
+relations:
+  - {type: extends, target: K1490, note: "K1490のpencil族のG0ペア軌道ごとの目標 n_i（0含有distinct族集合のうち代表三重組{0,a,b}を含むものの個数）を、q=5の出版表の完全再現に加えq=2,3,4,7,8（GF(4),GF(8)含む）で新規に完全計算。q=7のn_i表はK=55 censusの基準値"}
+  - {type: related, target: K1498, note: "K1498のq=5分類censusで枝forced{0,1,6}・{0,1,31}が0解・EXHAUSTEDだったこと（空枝）は、本項の空軌道定理とq=5全最小blocking set=pencil族（K1498）から必然であることが確定"}
+  - {type: related, target: K1492, note: "K1492のblocking set検証器群に対し、GF(4)/GF(8)を含む独立実装（w39.js/w39gf.js）による族全件blocking検証bad=0を追加"}
+artifacts:
+  - {path: research/experiments/w39-pencil-orbit-targets-20261201/PROOF.md, role: proof, note: "空軌道定理の証明（B=A∪M分解と7パターン場合分け、全ケース矛盾）。全素数冪qに対する全称証明"}
+  - {path: research/experiments/w39-pencil-orbit-targets-20261201/w39.js, role: solver, note: "素体版独立実装: 盤構成（K1489正規化ラベリング）、G0ペア軌道BFS、pencil族全列挙・blocking全件検証"}
+  - {path: research/experiments/w39-pencil-orbit-targets-20261201/w39gf.js, role: solver, note: "GF(4)/GF(8)/GF(9)版（多項式基底）"}
+  - {path: research/experiments/w39-pencil-orbit-targets-20261201/targets.js, role: solver, note: "軌道別目標 n_i 計算（0含有distinct族集合、R0/R1分割対応）"}
+  - {path: research/experiments/w39-pencil-orbit-targets-20261201/constcheck.js, role: verifier, note: "軌道内 n 恒常性スポット検査"}
+  - {path: research/experiments/w39-pencil-orbit-targets-20261201/README.md, role: manifest, note: "再現手順・結果表・sha256"}
+  - {path: research/experiments/w39-pencil-orbit-targets-20261201/outputs/targets_w39_q7.txt, role: data, note: "q=7のn_i表（K=55 census基準値）: X=175,175、11軌道、恒等式250,675,425 EXACT"}
+  - {path: research/experiments/w39-pencil-orbit-targets-20261201/outputs/targets_w39_q5.txt, role: data, note: "q=5のn_i表、K1490出版値と完全一致"}
+  - {path: research/experiments/w39-pencil-orbit-targets-20261201/outputs/targets_w39_q4.txt, role: data, note: "q=4 (GF(4)) 新領域: X=1,444、11軌道、空は(1,5),(1,21)のみ"}
+  - {path: research/experiments/w39-pencil-orbit-targets-20261201/outputs/targets_w39_q8.txt, role: data, note: "q=8 (GF(8)) 新領域: X=612,872、19軌道、空は(1,9),(1,73)のみ"}
+  - {path: research/experiments/w39-pencil-orbit-targets-20261201/outputs/targets_w39_q2.txt, role: data, note: "q=2: X=2、7軌道"}
+  - {path: research/experiments/w39-pencil-orbit-targets-20261201/outputs/targets_w39_q3.txt, role: data, note: "q=3: X=99（K1465/K1489/K1498と一致）、7軌道"}
+  - {path: research/experiments/w39-pencil-orbit-targets-20261201/outputs/orbits_w39_q7.txt, role: data, note: "q=7のG0ペア軌道 reps/sizes（K1490出版軌道表と完全一致）"}
+  - {path: research/experiments/w39-pencil-orbit-targets-20261201/outputs/orbits_w39_q5.txt, role: data, note: "q=5のG0ペア軌道 reps/sizes（出版と完全一致）"}
+  - {path: research/experiments/w39-pencil-orbit-targets-20261201/outputs/orbits_w39_q3.txt, role: data, note: "q=3のG0ペア軌道 reps/sizes（出版と完全一致）"}
+  - {path: research/experiments/w39-pencil-orbit-targets-20261201/outputs/constcheck_w39_q7.txt, role: data, note: "軌道内n恒常性: 66件スポット検査0不一致 ALL_CONST（q2..q8同様）"}
+---
+
+# W(3,q) pencil族の軌道別目標 n_i と空軌道定理
+
+## 命題
+
+W(3,q)（シンプレクティック形式 ⟨u,w⟩=u0w2+u1w3−u2w0−u3w1、正規化ラベリングで点0=e3、点1=e2）において:
+
+**(1) 定理（全称・PROVED）**: K1490のpencil族のいかなるインスタンス B も三重組 {e3, e2, e1} を含まず、{e3, e2, e0} も含まない。よって族のSp(4,q)不変性とG0（点0固定生成群）の作用から、ペア {e2,e1}・{e2,e0} のG0軌道は族の0含有集合に対して空（n_i=0）。
+
+**(2) 計算（EXHAUSTIVE・独立実装）**: q=2,3,4,5,7,8（GF(4),GF(8)を含む）での軌道別目標 n_i は:
+
+- q=2: X=2、7軌道（空6、非空は(3,6)のみ n=1）
+- q=3: X=99、7軌道、n_i=[0,0,0,3,9,3,15]（出版family_q3.json独立再計算と完全一致）
+- q=4 (GF(4)): X=1,444、11軌道、空は{e2,e1}=(1,5)と{e2,e0}=(1,21)のみ
+- q=5: X=9,425、9軌道、n_i=(165,0,0,150,615,615,150,454,454)、K1490出版値と完全一致
+- q=7: X=175,175、11軌道、n_i=(1,2):3955,(1,8):0,(1,57):0,(1,106):1638,(8,9):8869,(8,10):8869,(8,11):8869,(8,15):1638,(8,16):4058,(8,17):4058,(8,18):4058
+- q=8 (GF(8)): X=612,872、19軌道、空は{e2,e1}=(1,9)と{e2,e0}=(1,73)のみ
+
+恒等式 Σ|O_i|·n_i = X·C(K−1,2) が全qでEXACT（q=7: 250,675,425=175,175·C(54,2)、q=8: 1,480,085,880=612,872·C(70,2)）。
+
+**(3) 経験的法則（未証明・観察）**: q≥4では空軌道は定理の2つちょうど。q=2,3では追加の空軌道（{e2,e2+e3}型など）が現れる（k≤q−1制約に起因すると観察される小q現象）。
+
+## 対象範囲
+
+- 族: K1490 pencil構成（root r、平面Π_r=r^⊥、x0∈Π_r\{r}を通りrを避けるk本の互いに異なる射影直線T_i、1≤k≤q−1）の全インスタンス。
+- 定理(1)は全素数冪qに対する族の性質の全称証明。分類予想「W(3,q)全最小blocking set=族」を前提としない。q=2,3,5では分類が確定している（K1490/K1498）ため、これらのqでは系は全最小blocking setに対する禁制配置になる。q=4,7,8では族レベルの主張。
+
+## 現在の根拠
+
+- PROOF.md: B=A∪M分解（F1-F7。A=Π_r\\∪T_i\\{r}は全点rに直交、m_i=T_i^⊥はrを通る直線でm_i∩Π_r={r}、各点はAかM側のちょうど一方）と3点{p,z,x}のA/M所属7パターンの完全場合分け。すべて矛盾し、{p,z,e1}・{p,z,e0}の族内出現は不可能。
+- 計算: 独立JS実装（K1490のfamily_pencil_bm.py/orbits_uf.jsと別経路）。boards q3/q5/q7は出版盤とbyte一致（FNV照合・q5はsha256一致）、orbit表q3/q5/q7はreps/sizesまで出版値と完全一致、q=5/q=3のn_i表は出版値と完全一致。族列挙はblocking全件検証つき（q=7: 1,274,000族・10,694,080インスタンス、q=8: R0/R1分割2,822,400+10,694,080インスタンス、bad=0）。
+- 軌道内n恒常性: 代表ペアへの生成元適用でnが不変であることを合計398件スポット検査（0不一致、全q ALL_CONST）。
+- 恒等式EXACTは族のG0不変性・nの軌道内恒常性・列挙の完全性の強い相互検証。
+
+## 限界・未検証
+
+- 「q≥4で空軌道はちょうど2つ」の全称化は未証明（q=2,3,4,5,7,8での検証のみ）。q=9,11,13での追加検証が次課題。
+- 小q（q=2,3）の追加空軌道の機構は未解明（{e2,e2+e3}型。k≤q−1の制約に関係すると推測）。
+- GF(9)は実装済み（w39gf.js）だが全計算未実施（約37.7Mインスタンス）。
+- q=7 censusへの適用（枝forced{0,1,8}・{0,1,57}が最安プローブ）は分類予想下の目標値であり、census自体は未実施。
+
+## 接続
+
+- q=7のn_i表はK=55 census（q=7分類）の基準値。空枝{0,1,8}・{0,1,57}はq=5のK1498で{0,1,6}・{0,1,31}が果たしたのと同じ役割（最安プローブ）。
