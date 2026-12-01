@@ -184,10 +184,18 @@ def main():
               "last_poll": poll[-1]["t"] if poll else None,
               "n_polls": len(poll),
               "first_poll_all_records_present": first_seen}
+    # staleness of the results file: a 14-worker pool at ~1213 s/orbit adds records in
+    # bursts of 14 roughly every 20 min, so >20 min of silence means the sweep stopped.
+    src_mtime = datetime.datetime.fromtimestamp(os.path.getmtime(a.src)).astimezone()
+    stalled_min = (now - src_mtime).total_seconds() / 60.0
+    stalled = bool(len(rows) < a.expect_orbits and stalled_min > 20.0)
+    window["minutes_since_last_record"] = round(stalled_min, 1)
+    window["stalled"] = stalled
+
     # ETA for the remaining orbits: a W-worker pool where each orbit takes ~wall seconds.
     # (Arrivals are bursts of W, so a linear fit over a poll window is badly biased.)
     workers = 14
-    if len(rows) < a.expect_orbits and secs:
+    if len(rows) < a.expect_orbits and secs and not stalled:
         left = a.expect_orbits - len(rows)
         eta = now + datetime.timedelta(seconds=left * st.median(secs) / workers)
         window.update({"workers": workers, "orbits_remaining": left,
@@ -261,12 +269,18 @@ def main():
     A("Source: `%s` (mtime %s). No git commands, no PDF/HTML; nothing outside this "
       "directory was written and the parent's job was never touched."
       % (os.path.relpath(a.src, os.path.abspath(os.path.join(HERE, "..", "..",
-                                                              ".."))).replace("\\", "/"),
+                                                              "..", ".."))).replace("\\", "/"),
          summary["source_mtime"]))
     A("")
-    A("**Sweep completeness: %d / %d orbits recorded%s.**"
-      % (len(rows), a.expect_orbits, "" if complete else
-         " — THE SWEEP WAS STILL RUNNING WHEN THIS SNAPSHOT WAS TAKEN"))
+    if complete:
+        A("**Sweep completeness: %d / %d orbits recorded — complete.**"
+          % (len(rows), a.expect_orbits))
+    elif stalled:
+        A("**Sweep completeness: %d / %d orbits recorded — THE SWEEP STOPPED EARLY.**"
+          % (len(rows), a.expect_orbits))
+    else:
+        A("**Sweep completeness: %d / %d orbits recorded — THE SWEEP WAS STILL RUNNING "
+          "WHEN THIS SNAPSHOT WAS TAKEN.**" % (len(rows), a.expect_orbits))
     A("")
     A("| status | orbits |")
     A("|---|---:|")
@@ -277,7 +291,20 @@ def main():
     if not complete:
         A("| not yet recorded | %d |" % (a.expect_orbits - len(rows)))
     A("")
-    if not complete:
+    if stalled:
+        A("> **Read this first.** The parent's `--job long` run stopped after %d of the %d "
+          "orbits: `results_long.jsonl` has not grown for %.0f min (last record %s) and no "
+          "`run_sweep.py`/`solve_one.py` process was alive at 06:15 JST. Per the monitoring "
+          "rule (> 20 min without growth) this is therefore reported as the **final state of "
+          "the run as it was left**, not as an in-flight snapshot: %d orbits were never "
+          "started (orbits %s). Nothing in this directory killed or restarted it. If the "
+          "sweep is ever resumed (a *new* job name is required — `run_sweep.py` treats any "
+          "existing record, including UNKNOWN, as done), re-run `python report.py` to "
+          "refresh this file and `summary.json`."
+          % (len(rows), a.expect_orbits, stalled_min, src_mtime.isoformat(timespec="seconds"),
+             a.expect_orbits - len(rows),
+             "%d–%d" % (len(rows), a.expect_orbits - 1) if len(rows) else "all"))
+    elif not complete:
         A("> **Read this first.** The parent's `--job long` run had not finished when this "
           "report was generated, so every number below is a *snapshot*, not the final tally. "
           "`python report.py` regenerates this file from the results file at any time and "
@@ -291,6 +318,7 @@ def main():
               % (window["workers"], window["median_seconds_per_orbit"],
                  window["orbits_remaining"], window["eta_utc_offset_aware"],
                  window["workers"]))
+    if not complete:
         A("")
     A("## 1. Status counts, effort, and the per-orbit conflict distribution")
     A("")
@@ -344,6 +372,13 @@ def main():
               % (k, len(v), f"{st.median(v):,.0f}", f"{min(v)/1e6:.2f} M",
                  f"{max(v)/1e6:.2f} M"))
         A("")
+    if len(rows) < a.expect_orbits:
+        miss = sorted(set(range(a.expect_orbits)) - set(by))
+        if miss == list(range(len(rows), a.expect_orbits)):
+            A("The recorded set is the **contiguous prefix** orbits 0–%d, and there are **0 "
+              "ERROR/KILLED records** — the shape of a driver that stopped submitting, not "
+              "of orbits failing individually." % (len(rows) - 1))
+            A("")
     A("Quartiles: Q1 %s, median %s, Q3 %s. Every recorded orbit consumed essentially the "
       "full 1200 s wall (median %.1f s) and stopped there, so the *wall*, not the conflict "
       "cap, terminated each run."
@@ -415,7 +450,8 @@ def main():
         A("This section is written for the all-UNKNOWN case; the run is not in that case "
           "(counts above). It is retained only if the snapshot is partial.")
         A("")
-    A("**It proves nothing about k = 53 — in either direction.** Each of the %d recorded "
+    A("**It proves nothing about k = 53 — in either direction, and here not even the "
+      "coverage is complete.** Each of the %d recorded "
       "orbits hit its 1200 s wall at %s–%s conflicts without a verdict. An UNKNOWN record "
       "means exactly \"the budget ran out\": it is not evidence of unsatisfiability, and the "
       "absence of a witness is not evidence of unsatisfiability either. The only sound "
@@ -430,6 +466,14 @@ def main():
       "so nothing gives τ ≤ 53. The run's entire content is the *negative search* statement "
       "\"no 53-point blocking set whose excess triple is the representative of orbit i was "
       "found within the conflicts each orbit received\".")
+    if len(rows) < a.expect_orbits:
+        A("")
+        A("Note the second, independent deficit: only **%d of %d** orbits were even attempted "
+          "(orbits %d–%d were never started), so this run is incomplete *and* undecided. A "
+          "complete all-UNKNOWN sweep and a 2/3-complete all-UNKNOWN sweep carry the same "
+          "mathematical content — none — but they differ in what they *exclude*: this one "
+          "excludes a witness only for the %d orbit classes it touched."
+          % (len(rows), a.expect_orbits, len(rows), a.expect_orbits - 1, len(rows)))
     A("")
     sv = summary["survival"]
     if sv:
@@ -518,7 +562,7 @@ def main():
       "blocking set is C = T ∪ E with |E| = 3; if C exists then, for the orbit of E, the "
       "representative's instance is satisfiable; therefore 86 UNSATs ⇒ no 53-set.* The "
       "first two steps are reductions, and the third is the part that was **inherited from "
-      "`independent_q7_machinery` and not re-derived** by either monitor. What has been "
+      "`independent_q7_machinery` and not re-derived** by the monitor, by the parent, or here. What has been "
       "independently re-checked (here, from the raw files, in `verify_geometry.py`):")
     A("")
     A("| checked | result |")
@@ -578,6 +622,22 @@ def main():
       "refines the partition, and every triple still lands in exactly one listed orbit — so "
       "the residual risk is specifically that a generator is not a collineation, or that "
       "the BFS silently exhausted memory/capped out mid-run.)")
+    if os.path.exists(os.path.join(HERE, "orbit_completeness_check.json")):
+        o = json.load(open(os.path.join(HERE, "orbit_completeness_check.json")))
+        at = o.get("independent_attempt", {})
+        A("")
+        A("*Parallel note (a separate artifact in this same directory, not part of the "
+          "computation behind this report):* another attempt re-derived %d spread-preserving "
+          "elements from GF(7) coordinates and, running BFS from the 86 representatives, "
+          "reached %s of the %s triples. That outcome is **consistent** with the partition "
+          "rather than evidence against it — orbits of a proper subgroup are strictly finer, "
+          "so 86 representatives of the *large* group cannot be expected to cover the whole "
+          "triple space under a smaller one — but it does not confirm it either. Its own "
+          "verdict is recorded as \"%s\"."
+          % (at.get("generators_found", 0),
+             "{:,}".format(at.get("triples_reached", 0)),
+             "{:,}".format(10586800),
+             (o.get("status") or "unverified")))
     A("3. **Each orbit closed under the spread stabiliser.** The reduction needs the acting "
       "group to be a subgroup of Stab(S), not merely of Aut(W(3,7)): if a generator moves the "
       "spread, then C ↦ C^g is still a blocking 53-set but its excess triple is computed "
@@ -608,14 +668,18 @@ def main():
     A("")
     A("| file | content |")
     A("|---|---|")
-    A("| `report.py` | this report's generator; re-run it after the sweep finishes |")
-    A("| `summary.json` | machine-readable version of every number above |")
+    A("| `final_report.md` | this report |")
+    A("| `report.py` | the generator of this file and `summary.json`; re-run it if the sweep is ever resumed |")
+    A("| `summary.json` | machine-readable version of every number above, incl. the per-orbit table |")
     A("| `verify_geometry.py`, `check_geometry.json` | independent re-audit of board / "
       "spread / reps (section 4 table) |")
-    A("| `poll.py`, `poll_log.jsonl` | read-only watcher: one snapshot per minute |")
+    A("| `selfcheck.py`, `selfcheck.json` | controls for the blocking verifier (section 2) |")
+    A("| `poll.py`, `poll_log.jsonl` | read-only watcher: one JSON snapshot per minute, with the exact wave-arrival times |")
+    A("| `README.md` | short index of the directory |")
     A("")
     A("```sh")
     A("python verify_geometry.py")
+    A("python selfcheck.py         # section 2's verifier controls")
     A("python report.py            # -> final_report.md + summary.json")
     A("```")
     A("")

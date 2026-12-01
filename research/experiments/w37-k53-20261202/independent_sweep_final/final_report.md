@@ -1,9 +1,9 @@
 # FINAL REPORT — CDCL sweep over the 86 triple orbits for k = 53 in W(3,7)
 
-`research/experiments/w37-k53-20261202/independent_sweep_final/`, generated 2026-12-02T05:56:26+09:00.
-Source: `experiments/w37-k53-20261202/independent_sat/results_long.jsonl` (mtime 2026-12-02T05:51:24+09:00). No git commands, no PDF/HTML; nothing outside this directory was written and the parent's job was never touched.
+`research/experiments/w37-k53-20261202/independent_sweep_final/`, generated 2026-12-02T06:21:02+09:00.
+Source: `research/experiments/w37-k53-20261202/independent_sat/results_long.jsonl` (mtime 2026-12-02T05:51:24+09:00). No git commands, no PDF/HTML; nothing outside this directory was written and the parent's job was never touched.
 
-**Sweep completeness: 56 / 86 orbits recorded — THE SWEEP WAS STILL RUNNING WHEN THIS SNAPSHOT WAS TAKEN.**
+**Sweep completeness: 56 / 86 orbits recorded — THE SWEEP STOPPED EARLY.**
 
 | status | orbits |
 |---|---:|
@@ -11,9 +11,7 @@ Source: `experiments/w37-k53-20261202/independent_sat/results_long.jsonl` (mtime
 | total recorded | 56 |
 | not yet recorded | 30 |
 
-> **Read this first.** The parent's `--job long` run had not finished when this report was generated, so every number below is a *snapshot*, not the final tally. `python report.py` regenerates this file from the results file at any time and needs no other input; run it once `results_long.jsonl` holds 86 records.
->
-> With a 14-worker pool at the measured median 1213 s/orbit, the remaining 30 orbits should land ≈ **2026-12-02T06:39:44+09:00** (arrivals come in bursts of 14, so this is the pool model, not a linear fit).
+> **Read this first.** The parent's `--job long` run stopped after 56 of the 86 orbits: `results_long.jsonl` has not grown for 30 min (last record 2026-12-02T05:51:24+09:00) and no `run_sweep.py`/`solve_one.py` process was alive at 06:15 JST. Per the monitoring rule (> 20 min without growth) this is therefore reported as the **final state of the run as it was left**, not as an in-flight snapshot: 30 orbits were never started (orbits 56–85). Nothing in this directory killed or restarted it. If the sweep is ever resumed (a *new* job name is required — `run_sweep.py` treats any existing record, including UNKNOWN, as done), re-run `python report.py` to refresh this file and `summary.json`.
 
 ## 1. Status counts, effort, and the per-orbit conflict distribution
 
@@ -49,6 +47,8 @@ Conflicts by excess-triple class (all runs are cut by the same 1200 s wall, so t
 | (2,1) | 16 | 7,640,000 | 6.24 M – 8.04 M |
 | (3) | 5 | 7,940,000 | 6.24 M – 8.14 M |
 
+The recorded set is the **contiguous prefix** orbits 0–55, and there are **0 ERROR/KILLED records** — the shape of a driver that stopped submitting, not of orbits failing individually.
+
 Quartiles: Q1 7,140,000, median 7,690,000, Q3 7,940,000. Every recorded orbit consumed essentially the full 1200 s wall (median 1212.6 s) and stopped there, so the *wall*, not the conflict cap, terminated each run.
 
 ## 2. SAT witnesses
@@ -62,9 +62,11 @@ Quartiles: Q1 7,140,000, median 7,690,000, Q3 7,940,000. Every recorded orbit co
 
 ## 3. What an all-UNKNOWN outcome does and does not prove
 
-**It proves nothing about k = 53 — in either direction.** Each of the 56 recorded orbits hit its 1200 s wall at 6.2 M–8.3 M conflicts without a verdict. An UNKNOWN record means exactly "the budget ran out": it is not evidence of unsatisfiability, and the absence of a witness is not evidence of unsatisfiability either. The only sound reading is that the decision procedure was under-resourced, plus the (useful) negative information that no 53-point blocking set was hit in a 7.7 M-conflict search of each orbit.
+**It proves nothing about k = 53 — in either direction, and here not even the coverage is complete.** Each of the 56 recorded orbits hit its 1200 s wall at 6.2 M–8.3 M conflicts without a verdict. An UNKNOWN record means exactly "the budget ran out": it is not evidence of unsatisfiability, and the absence of a witness is not evidence of unsatisfiability either. The only sound reading is that the decision procedure was under-resourced, plus the (useful) negative information that no 53-point blocking set was hit in a 7.7 M-conflict search of each orbit.
 
 Concretely: the published window 53 ≤ τ(W(3,7)) ≤ 55 (Klein–Metsch 2005 / K1483) is **unchanged**. No orbit was refuted, so nothing forces τ ≥ 54; no witness was found, so nothing gives τ ≤ 53. The run's entire content is the *negative search* statement "no 53-point blocking set whose excess triple is the representative of orbit i was found within the conflicts each orbit received".
+
+Note the second, independent deficit: only **56 of 86** orbits were even attempted (orbits 56–85 were never started), so this run is incomplete *and* undecided. A complete all-UNKNOWN sweep and a 2/3-complete all-UNKNOWN sweep carry the same mathematical content — none — but they differ in what they *exclude*: this one excludes a witness only for the 56 orbit classes it touched.
 
 **Survival bound (recomputed here from the full record set).** 0 resolutions in a total exposure of 420,640,000 conflicts. Under a constant-hazard model the rule of three gives a 95 % upper bound λ ≤ 3/T on the per-conflict resolution hazard:
 
@@ -92,7 +94,7 @@ So a continuation of the same kind (1200 s of CDCL per orbit) is not a matter of
 
 ## 4. Residual risk: the orbit-completeness premise
 
-The logical skeleton of the 86-orbit argument is: *fix the spread S; any 53-point blocking set is C = T ∪ E with |E| = 3; if C exists then, for the orbit of E, the representative's instance is satisfiable; therefore 86 UNSATs ⇒ no 53-set.* The first two steps are reductions, and the third is the part that was **inherited from `independent_q7_machinery` and not re-derived** by either monitor. What has been independently re-checked (here, from the raw files, in `verify_geometry.py`):
+The logical skeleton of the 86-orbit argument is: *fix the spread S; any 53-point blocking set is C = T ∪ E with |E| = 3; if C exists then, for the orbit of E, the representative's instance is satisfiable; therefore 86 UNSATs ⇒ no 53-set.* The first two steps are reductions, and the third is the part that was **inherited from `independent_q7_machinery` and not re-derived** by the monitor, by the parent, or here. What has been independently re-checked (here, from the raw files, in `verify_geometry.py`):
 
 | checked | result |
 |---|---|
@@ -108,6 +110,8 @@ The logical skeleton of the 86-orbit argument is: *fix the spread S; any 53-poin
 
 1. **The group action itself.** Each of the four permutations used as BFS generators (`stab_q7.bin` indices 1, 7, 14, 56) must be verified to be (i) a bijection of the 400 points, (ii) a *collineation* — it maps the 400 lines onto the 400 lines — and (iii) *spread-preserving* — it maps the 50 spread lines onto the 50 spread lines. The inherited record states (i)+(ii)+(iii) for those four, and separately checks (i)+(iii) for all 235 200 elements of `group_q7.bin`, but (ii) was never checked for the closure, and the check scripts read `group_q7.bin`/`stab_q7.bin`, which no longer exist in the tree (they must be regenerated by `stab_q7.c` + `group_closure.c`). Note that (ii)+(iii) for the generators is enough for the whole group, since composition preserves both properties — so this is a 4-element check, not a 235 200-element one.
 2. **The orbit partition sum.** The BFS marks triples in a 400³ bit map and starts a new orbit at every unmarked triple, so its orbits partition all triples *by construction* — but only if it terminates with the map exactly full. The machinery never recorded per-orbit sizes, so the identity **Σ_i |orbit_i| = C(400,3) = 10 586 800** (and the per-pattern sums 2 800 / 548 800 / 10 035 200) was never checked numerically. A re-derivation should emit the 86 orbit sizes, verify that each divides |G| (|orbit| = |G|/|Stab(E)|), and verify the sum. This matters here because the inherited arithmetic is *not* internally clean: `orbits_q7.c` obtains **86** orbits from its BFS on four generators, whereas its own Burnside computation over the 235 200-element set returns **96** (and 10 instead of 9 for m = 2), and `group_closure.c`'s own header flags that order 235 200 is incompatible with the measured 1176 spreads (= 8·147) unless |Stab(spread)| = 117 600 = |PSp(4,7)|/1176. Those four numbers cannot all be right. The benign reading is that `group_q7.bin` is not closed under composition (its closure loop stops after 60 generators), in which case the Burnside column is not an orbit count at all and the 86 BFS orbits are unaffected; the `86 < 96` direction is the tell-tale, since a subgroup can only *increase* the orbit count. The decisive check is the sum identity above, plus recomputing Burnside over ⟨the four generators⟩. (A subgroup never hurts completeness: using *fewer* symmetries only refines the partition, and every triple still lands in exactly one listed orbit — so the residual risk is specifically that a generator is not a collineation, or that the BFS silently exhausted memory/capped out mid-run.)
+
+*Parallel note (a separate artifact in this same directory, not part of the computation behind this report):* another attempt re-derived 8 spread-preserving elements from GF(7) coordinates and, running BFS from the 86 representatives, reached 1,851,484 of the 10,586,800 triples. That outcome is **consistent** with the partition rather than evidence against it — orbits of a proper subgroup are strictly finer, so 86 representatives of the *large* group cannot be expected to cover the whole triple space under a smaller one — but it does not confirm it either. Its own verdict is recorded as "UNVERIFIED - requires regenerating the full stabiliser (stab_q7.c) and checking sum of orbit sizes = C(400,3)".
 3. **Each orbit closed under the spread stabiliser.** The reduction needs the acting group to be a subgroup of Stab(S), not merely of Aut(W(3,7)): if a generator moves the spread, then C ↦ C^g is still a blocking 53-set but its excess triple is computed against a *different* spread, and the correspondence "excess triple of C lies in orbit i" breaks. That is why (iii) above is not optional, and why the 50-line spread must be the same object in `spread_w37.txt`, in `sat_common.build`, and in the orbit computation. A rigorous version should also state that the four generators keep S *setwise* (they do, per `check_group.py`, for all 235 200 elements) and that the 86 orbits are closed under the group they generate.
 4. **The two other premises that UNSAT (unlike SAT) depends on.** (a) `--cap-k 4`, i.e. |C ∩ L| ≤ |C| − 49 = 4 for every line, which needs *every* line to lie in some spread — verified for 400/400 lines by the machinery, and it is only the lines outside the fixed spread for which it bites. (b) The `--exact` WLOG: a 53-set satisfies Σ_c (|C ∩ class_c| − 1) = 3 with every term ≥ 0, so it decomposes as one point per spread class plus exactly three extras, and *any* choice of the three extras (one per unit of excess) is a valid excess triple — which is what makes sweeping the 86 triples sufficient. Both are sound on inspection (and (a) is what the 55-set control attains with equality), but neither is machine-checked.
 
@@ -117,13 +121,17 @@ Bottom line for the risk statement: **a SAT record from this sweep can be truste
 
 | file | content |
 |---|---|
-| `report.py` | this report's generator; re-run it after the sweep finishes |
-| `summary.json` | machine-readable version of every number above |
+| `final_report.md` | this report |
+| `report.py` | the generator of this file and `summary.json`; re-run it if the sweep is ever resumed |
+| `summary.json` | machine-readable version of every number above, incl. the per-orbit table |
 | `verify_geometry.py`, `check_geometry.json` | independent re-audit of board / spread / reps (section 4 table) |
-| `poll.py`, `poll_log.jsonl` | read-only watcher: one snapshot per minute |
+| `selfcheck.py`, `selfcheck.json` | controls for the blocking verifier (section 2) |
+| `poll.py`, `poll_log.jsonl` | read-only watcher: one JSON snapshot per minute, with the exact wave-arrival times |
+| `README.md` | short index of the directory |
 
 ```sh
 python verify_geometry.py
+python selfcheck.py         # section 2's verifier controls
 python report.py            # -> final_report.md + summary.json
 ```
 
