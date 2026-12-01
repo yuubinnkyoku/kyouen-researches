@@ -1,0 +1,23 @@
+q=5 NP=156 gens=31 census-pairs=11935 distinct-keys=9 ms=13
+  P1 count=750 closed-form=750 match=true
+  P2 count=375 closed-form=375 match=true
+  P3 count=60 closed-form=60 match=true
+  P4 count=3000 closed-form=3000 match=true
+  P5 count=1500 closed-form=1500 match=true
+  P6 count=6250 closed-form=6250 match=true
+  total-pairs-check: true
+  P6 tclasses=2 expected=2 match=true
+  P6 collinear-total=250 closed-form=250 match=true
+  per-tclass coll=q^3: true  per-tclass nc=q^3(q^2-1): true
+  distinct-keys=9 expected q+4=9 match=true
+per-key BFS: full-single-orbit=9 capped-purity=0 impure-keys=0 bfs-shortkeys=0
+  KEY P1|-|- count=750 rep=1,6 bfs-covered=750 FULL-SINGLE-ORBIT impure=0
+  KEY P2|-|- count=375 rep=1,31 bfs-covered=375 FULL-SINGLE-ORBIT impure=0
+  KEY P3|-|- count=60 rep=1,2 bfs-covered=60 FULL-SINGLE-ORBIT impure=0
+  KEY P4|-|- count=3000 rep=1,56 bfs-covered=3000 FULL-SINGLE-ORBIT impure=0
+  KEY P5|-|- count=1500 rep=6,11 bfs-covered=1500 FULL-SINGLE-ORBIT impure=0
+  KEY P6|1|coll count=125 rep=6,7 bfs-covered=125 FULL-SINGLE-ORBIT impure=0
+  KEY P6|1|nc count=3000 rep=6,12 bfs-covered=3000 FULL-SINGLE-ORBIT impure=0
+  KEY P6|2|coll count=125 rep=6,8 bfs-covered=125 FULL-SINGLE-ORBIT impure=0
+  KEY P6|2|nc count=3000 rep=6,13 bfs-covered=3000 FULL-SINGLE-ORBIT impure=0
+RESULT q=5: keys=9/9 counts-closed-form-match=true impure=0 full=9 ms=28

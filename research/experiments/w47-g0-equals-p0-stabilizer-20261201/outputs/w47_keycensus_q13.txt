@@ -1,0 +1,31 @@
+q=13 NP=2380 gens=183 census-pairs=2828631 distinct-keys=17 ms=350
+  P1 count=30758 closed-form=30758 match=true
+  P2 count=15379 closed-form=15379 match=true
+  P3 count=1092 closed-form=1092 match=true
+  P4 count=369096 closed-form=369096 match=true
+  P5 count=184548 closed-form=184548 match=true
+  P6 count=2227758 closed-form=2227758 match=true
+  total-pairs-check: true
+  P6 tclasses=6 expected=6 match=true
+  P6 collinear-total=13182 closed-form=13182 match=true
+  per-tclass coll=q^3: true  per-tclass nc=q^3(q^2-1): true
+  distinct-keys=17 expected q+4=17 match=true
+per-key BFS: full-single-orbit=17 capped-purity=0 impure-keys=0 bfs-shortkeys=0
+  KEY P1|-|- count=30758 rep=1,14 bfs-covered=30758 FULL-SINGLE-ORBIT impure=0
+  KEY P2|-|- count=15379 rep=1,183 bfs-covered=15379 FULL-SINGLE-ORBIT impure=0
+  KEY P3|-|- count=1092 rep=1,2 bfs-covered=1092 FULL-SINGLE-ORBIT impure=0
+  KEY P4|-|- count=369096 rep=1,352 bfs-covered=369096 FULL-SINGLE-ORBIT impure=0
+  KEY P5|-|- count=184548 rep=14,27 bfs-covered=184548 FULL-SINGLE-ORBIT impure=0
+  KEY P6|1|coll count=2197 rep=14,15 bfs-covered=2197 FULL-SINGLE-ORBIT impure=0
+  KEY P6|1|nc count=369096 rep=14,28 bfs-covered=369096 FULL-SINGLE-ORBIT impure=0
+  KEY P6|2|coll count=2197 rep=14,16 bfs-covered=2197 FULL-SINGLE-ORBIT impure=0
+  KEY P6|2|nc count=369096 rep=14,29 bfs-covered=369096 FULL-SINGLE-ORBIT impure=0
+  KEY P6|3|coll count=2197 rep=14,17 bfs-covered=2197 FULL-SINGLE-ORBIT impure=0
+  KEY P6|3|nc count=369096 rep=14,30 bfs-covered=369096 FULL-SINGLE-ORBIT impure=0
+  KEY P6|4|coll count=2197 rep=14,18 bfs-covered=2197 FULL-SINGLE-ORBIT impure=0
+  KEY P6|4|nc count=369096 rep=14,31 bfs-covered=369096 FULL-SINGLE-ORBIT impure=0
+  KEY P6|5|coll count=2197 rep=14,19 bfs-covered=2197 FULL-SINGLE-ORBIT impure=0
+  KEY P6|5|nc count=369096 rep=14,32 bfs-covered=369096 FULL-SINGLE-ORBIT impure=0
+  KEY P6|6|coll count=2197 rep=14,20 bfs-covered=2197 FULL-SINGLE-ORBIT impure=0
+  KEY P6|6|nc count=369096 rep=14,33 bfs-covered=369096 FULL-SINGLE-ORBIT impure=0
+RESULT q=13: keys=17/17 counts-closed-form-match=true impure=0 full=17 ms=3332

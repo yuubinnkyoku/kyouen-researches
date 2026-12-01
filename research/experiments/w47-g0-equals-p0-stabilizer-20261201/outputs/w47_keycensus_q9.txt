@@ -1,0 +1,27 @@
+q=9 NP=820 gens=91 census-pairs=334971 distinct-keys=13 ms=64
+  P1 count=7290 closed-form=7290 match=true
+  P2 count=3645 closed-form=3645 match=true
+  P3 count=360 closed-form=360 match=true
+  P4 count=58320 closed-form=58320 match=true
+  P5 count=29160 closed-form=29160 match=true
+  P6 count=236196 closed-form=236196 match=true
+  total-pairs-check: true
+  P6 tclasses=4 expected=4 match=true
+  P6 collinear-total=2916 closed-form=2916 match=true
+  per-tclass coll=q^3: true  per-tclass nc=q^3(q^2-1): true
+  distinct-keys=13 expected q+4=13 match=true
+per-key BFS: full-single-orbit=13 capped-purity=0 impure-keys=0 bfs-shortkeys=0
+  KEY P1|-|- count=7290 rep=1,10 bfs-covered=7290 FULL-SINGLE-ORBIT impure=0
+  KEY P2|-|- count=3645 rep=1,91 bfs-covered=3645 FULL-SINGLE-ORBIT impure=0
+  KEY P3|-|- count=360 rep=1,2 bfs-covered=360 FULL-SINGLE-ORBIT impure=0
+  KEY P4|-|- count=58320 rep=1,172 bfs-covered=58320 FULL-SINGLE-ORBIT impure=0
+  KEY P5|-|- count=29160 rep=10,19 bfs-covered=29160 FULL-SINGLE-ORBIT impure=0
+  KEY P6|1|coll count=729 rep=10,11 bfs-covered=729 FULL-SINGLE-ORBIT impure=0
+  KEY P6|1|nc count=58320 rep=10,20 bfs-covered=58320 FULL-SINGLE-ORBIT impure=0
+  KEY P6|3|coll count=729 rep=10,13 bfs-covered=729 FULL-SINGLE-ORBIT impure=0
+  KEY P6|3|nc count=58320 rep=10,22 bfs-covered=58320 FULL-SINGLE-ORBIT impure=0
+  KEY P6|4|coll count=729 rep=10,14 bfs-covered=729 FULL-SINGLE-ORBIT impure=0
+  KEY P6|4|nc count=58320 rep=10,23 bfs-covered=58320 FULL-SINGLE-ORBIT impure=0
+  KEY P6|5|coll count=729 rep=10,15 bfs-covered=729 FULL-SINGLE-ORBIT impure=0
+  KEY P6|5|nc count=58320 rep=10,24 bfs-covered=58320 FULL-SINGLE-ORBIT impure=0
+RESULT q=9: keys=13/13 counts-closed-form-match=true impure=0 full=13 ms=486
