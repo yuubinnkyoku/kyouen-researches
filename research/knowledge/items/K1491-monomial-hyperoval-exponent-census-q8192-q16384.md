@@ -1,13 +1,13 @@
-# K1491 — 単項 hyperoval 指数センサス q=8192・q=16384 (h=13, 14)
+# K1491 — 単項 hyperoval 指数センサス q=8192・q=16384・q=32768 (h=13, 14, 15)
 
 - **kind**: computation
 - **status**: computed (EXHAUSTIVE・全指数・2 実装)
 - **date**: 2026-12-01
-- **aliases**: monomial hyperoval exponent census h=13 h=14; q=8192 fifty-one exponents; q=16384 fifteen exponents; Conjecture E h=14 verification; beyond-classical absence at h=13
+- **aliases**: monomial hyperoval exponent census h=13 h=14; q=8192 fifty-one exponents; q=16384 fifteen exponents; q=32768 thirty-nine exponents; Conjecture E h=14 verification; beyond-classical absence at h=13
 - **depends_on**: K1481, K1482, K1485, K1486, K1488
 - **artifacts**: research/experiments/ag2q-mono-hyperoval-census-q8192-q16384-20261201/
-- **scope**: char-2 PG(2,q), q ∈ {8192, 16384}; M_d = {(t^d,t,1)} ∪ {N,INF}; exhaustive over ALL exponents d ∈ [1, q−1]
-- **relations**: extends K1488 (センサスの h=11/12 から h=13/14 へ拡張・kit コードを多項式引数のみで再利用); resolves K1486 予想E の h=14 検証 (translation のみ 15 指数・N(14)=15 と精確一致); addresses K1488 残務 (h=13 センサス・偶数 h=14); extends K1485 (既知構成六変換閉包への完全帰属を h=13/14 で検証)
+- **scope**: char-2 PG(2,q), q ∈ {8192, 16384, 32768}; M_d = {(t^d,t,1)} ∪ {N,INF}; exhaustive over ALL exponents d ∈ [1, q−1]
+- **relations**: extends K1488 (センサスの h=11/12 から h=13/14/15 へ拡張・kit コードを多項式引数のみで再利用); resolves K1486 予想E の h=14 検証 (translation のみ 15 指数・N(14)=15 と精確一致); addresses K1488 残務 (h=13 センサス・偶数 h=14); extends K1485 (既知構成六変換閉包への完全帰属を h=13/14/15 で検証)
 
 ## 主張 (EXHAUSTIVE・2 実装)
 
@@ -27,10 +27,16 @@
    closure(2^5)={32,512,1058,15326,15872,16352} —
    **K1486 予想E の h=14 直接検証成立** (N(14)=15・逆元類 merge
    orbit(2^3)=orbit(2^11)・orbit(2^5)=orbit(2^9) を実測)。
-3. **帰属の全称像 (計算事実の集成)**: h=5..14 の全偶奇で census =
+4. **q=32768 (h=15, 奇数・同日追記): census = 39 指数** =
+   translation 21 (N(15) = 3+6(φ(15)/2−1)・4 軌道 orbit(2)/orbit(2^2)/orbit(2^4)/orbit(2^7)) ∪
+   Segre {6,5462,13108,19660,27306,32762} ∪ Glynn σ+γ closure(272)={272,1808,9552,23216,30960,32496} ∪
+   Glynn 3σ+4 closure(772)={86,382,772,31996,32386,32682}
+   (σ=2^8=256・γ=2^4=16・γ'=4)。**両方向精確一致・beyond-classical なし**。
+   members: {2,4,6,16,86,128,256,258,272,382,772,1808,2048,4370,5462,8192,9552,10922,13108,16384,19660,21846,23216,24576,27306,28398,30720,30960,31996,32386,32496,32510,32512,32640,32682,32752,32762,32764,32766}。
+5. **帰属の全称像 (計算事実の集成)**: h=5..15 の全偶奇で census =
    既知構成 (translation 2^i・Segre 6 (h 奇)・Glynn σ+γ・3σ+4 (h 奇)) の
    Theorem 2.13 六変換閉包と精確一致 (K1485 で h≤10・K1488 で h=11/12・
-   本項で h=13/14)。beyond-classical な h は存在しない
+   本項で h=13/14/15)。beyond-classical な h は存在しない
    (h=7..10 の「追加対」は K1485 で translation 軌道要素と確定済み)。
 
 ## 方法
@@ -56,18 +62,29 @@ K1488 kit の census_a.js / census_b.js を多項式引数のみ変更して再�
 - 六変換閉包整合: 両 census は Theorem 2.13 六変換で閉じる (LEAK なし)。
 - 帰属は純整数論スクリプト (attribution_h13.js / attribution_h14.js・q−1 上の
   拡張 Euclid・六変換・閉包) で census との両方向照合。
-- 実行時間: q=8192 約 12 秒/実装・q=16384 約 14 秒/実装 (K1488 の見積りより
-  大幅に軽く・非 member の fail-fast が効く)。
+- 実行時間: q=8192 約 12 秒/実装・q=16384 約 14 秒/実装・q=32768 約 2 分 38 秒/実装
+  (K1488 の見積りより大幅に軽く・非 member の fail-fast が効く)。h=15 多項式は
+  A=0x8003 (x^15+x+1)・B=0x8017 (候補全数検定で 0x8003/0x8017/0x80c3 が原始)。
+  stage 総和: 5767+5394+21605+1(d=1)=32767=q−1。
 
 ## 限界・残務
 
-- 有限 q ∈ {8192, 16384} の EXHAUSTIVE 計算。全称化 (任意 h で known-only)
+- 有限 q ∈ {8192, 16384, 32768} の EXHAUSTIVE 計算。全称化 (任意 h で known-only)
   は予想のままで、Glynn (1982) Theorem 2.14 (h≤28) への依存性は K1485/K1488
   と同じ外部引用。
-- 次候補: h=15 (q=32768・member 推定 39 = N(15)=21 + Segre 6 + Glynn 12・
-  1 実装あたり 10〜20 分と見積り)・h=16 (q=65536・translation のみ 21・
-  さらに重い・予想E h=16 検証)。
+- 次候補: h=16 (q=65536・translation のみ 21 予想・予想E h=16 検証・member 21 ×
+  O(q²)≈4.3e9 で 1 実装 20〜30 分見積り・長期寄り)。
 - check.py/build.py は repo 全体が sandbox に無く未実行 (K1474/K1478/K1488
   と同じ開示)。
 - 標準 11×11 空盤・19 roots・二石 root {60,27}・第三手 {100,108}・
   全 closure class は全時点 UNKNOWN・verdict 不消費。
+
+## h=15 追記 (2026-12-01 同日)
+
+同セッション続行で q=32768 (h=15) を追加 (kit commit 88babbf5・実装 A 2 走 byte 同一・
+実装 B 0x8017 2 走 byte 同一・A/B member 集合完全一致・第 3 チャンネル 4,992 本 bad=0)。
+**census = 39 = 既知構成のみ** (translation 21 + Segre 6 + Glynn 12・両方向精確)。
+beyond-classical は h=11..15 で不出现が続き、h=5..15 全偶奇で census = 既知構成
+六変換閉包となった。作業中の lesson: 300 秒の bash 上限内に収まらない連続実行は
+環境リセットを引き起こす (1 回実測・kit は main から再取得で復旧・h=15 の実行は
+1 実装ずつ分割)。
