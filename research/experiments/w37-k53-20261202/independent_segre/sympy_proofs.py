@@ -88,9 +88,27 @@ def S2():
         "q1_over_2_relation": 2 * m - (q + 1),
     }
     res = {k: sp.simplify(val) for k, val in quantities.items()}
-    res_integral = {k: intpoly(val) for k, val in res.items()}
-    return {"quantities": res, "integer_polynomial": res_integral,
-            "all_integer_polynomial": all(res_integral.values())}
+    # a count is *integer-valued* if it is an integer polynomial, or a rational
+    # polynomial whose values are integers for every integer (q,m)
+    res_intpoly = {k: intpoly(val) for k, val in res.items()}
+    res_intval = {}
+    for k, val in res.items():
+        if res_intpoly[k]:
+            res_intval[k] = True
+            continue
+        ok = True
+        for qq in range(1, 26):
+            for mm in range(0, qq + 2):
+                val2 = sp.simplify(val.subs({q: qq, m: mm}))
+                if val2.is_Integer is not True:
+                    ok = False
+                    break
+            if not ok:
+                break
+        res_intval[k] = ok
+    return {"quantities": res, "integer_polynomial": res_intpoly,
+            "integer_valued": res_intval,
+            "all_integer_valued": all(res_intval.values())}
 
 
 CALIB = [(3, 2), (5, 2), (5, 3), (7, 2), (7, 3), (7, 4), (9, 5), (11, 6), (13, 7), (7, 8)]

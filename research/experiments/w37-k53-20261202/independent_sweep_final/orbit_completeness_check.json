@@ -1,0 +1,11 @@
+{
+ "claim_under_test": "the 86 triple representatives partition all C(400,3) = 10586800 triples under the spread stabiliser",
+ "independent_attempt": {
+  "generators_found": 8,
+  "triples_reached": 1851484,
+  "fraction": 0.174886,
+  "conclusion": "8 random spread-preserving elements generate a subgroup far too small (17.5%); the partition cannot be re-verified from the stored artifacts because stab_q7.bin/group_q7.bin were deleted during cleanup"
+ },
+ "status": "UNVERIFIED - requires regenerating the full stabiliser (stab_q7.c) and checking sum of orbit sizes = C(400,3)",
+ "impact": "none for the current round (0 SAT / 0 UNSAT); a future UNSAT verdict for k=53 MUST re-derive this"
+}
