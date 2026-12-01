@@ -1,6 +1,6 @@
 ---
 id: K1511
-title: "G0 = P0（p0のベクトル安定化群）の特定と |G0| = q⁴(q²−1)（奇素数冪qの全称証明・Sp(W)⋊Heis構成）: perm核は自明で旧/z期待値は誤りと確定、偶数qはSS/enum実証+trace障害、keycensus q=23,25,27（最大2.1億ペア全census）がK1507閉形式と厳密一致、点軌道閉形式 e2系=q(q+1)・e1=q³"
+title: "G0 = P0（p0のベクトル安定化群）の特定と |G0| = q⁴(q²−1)（奇素数冪qの全称証明・Sp(W)⋊Heis構成）: perm核は自明で旧/z期待値は誤りと確定、偶数qはSS/enum実証+trace障害、keycensus q=23,25,27,29,31,37（最大13.55億ペア全census）がK1507閉形式と厳密一致、点軌道閉形式 e2系=q(q+1)・e1=q³"
 kind: theorem
 status: proved
 topics: [geometry, verification, group-theory]
@@ -13,6 +13,9 @@ artifacts:
   - {path: research/experiments/w47-g0-equals-p0-stabilizer-20261201/w47.js, role: verifier, note: "単一ファイルkit。モード: fieldcheck/ss（SS修正: Schreier生成子 σ=u_{g(x)}⁻¹∘g∘u_x、レベル挿入時base切り下げ）/enum（q≤5全列挙、q=4は3840）/p0perm（(A,ψ,t)全単射）/stab/keycensus/sl2gen/comm/decomp/buildg/p12/mitm/c2scan/calib"}
   - {path: research/experiments/w47-g0-equals-p0-stabilizer-20261201/README.md, role: manifest, note: "kit manifest・結果サマリ・K1507との関係・定型開示"}
   - {path: research/experiments/w47-g0-equals-p0-stabilizer-20261201/outputs/w47_keycensus_q27.txt, role: data, note: "q=27（P=3,DEG=3）: 全20440点2.1億ペアcensus、31 key（=q+4）全閉形式一致、15 key FULL-SINGLE-ORBIT・16 key CAPPED(30k純度サンプル)、impure=0"}
+  - {path: research/experiments/w47-g0-equals-p0-stabilizer-20261201/outputs/w47_keycensus_q29.txt, role: data, note: "q=29: 全25260点3.19億ペアcensus、33 key（=q+4）全閉形式一致、16 key FULL-SINGLE-ORBIT（P2 365,835・P3 12,180・P6全t-class coll 24,389を含む完全列挙単一軌道）・17 key CAPPED(30k純度サンプル)、impure=0"}
+  - {path: research/experiments/w47-g0-equals-p0-stabilizer-20261201/outputs/w47_keycensus_q31.txt, role: data, note: "q=31: 全30784点4.74億ペアcensus、35 key（=q+4）全閉形式一致、16 key FULL-SINGLE-ORBIT（P3 14,880・P6全t-class coll 29,791を含む）・19 key CAPPED(30k純度サンプル)、impure=0"}
+  - {path: research/experiments/w47-g0-equals-p0-stabilizer-20261201/outputs/w47_keycensus_q37.txt, role: data, note: "q=37: 全52060点13.55億ペアcensus、41 key（=q+4）全閉形式一致、19 key FULL-SINGLE-ORBIT（P3 25,308・P6全18 t-class coll 50,653を含む）・22 key CAPPED(30k純度サンプル)、impure=0"}
   - {path: research/experiments/w47-g0-equals-p0-stabilizer-20261201/outputs/w47_keycensus_q25.txt, role: data, note: "q=25: 1.32億ペアcensus、29 key 全一致、impure=0"}
   - {path: research/experiments/w47-g0-equals-p0-stabilizer-20261201/outputs/w47_keycensus_q23.txt, role: data, note: "q=23: 8088万ペアcensus、27 key 全一致、14 key FULL、impure=0"}
   - {path: research/experiments/w47-g0-equals-p0-stabilizer-20261201/outputs/w47_ss_q2.txt, role: data, note: "SS: q=2 |perm(G0)|=48=q⁴(q²−1) 厳密一致（以下 q=3..13 全一致、q=4 enum全列挙3840）"}
@@ -22,7 +25,7 @@ artifacts:
   - {path: research/experiments/w47-g0-equals-p0-stabilizer-20261201/outputs/w47_mitm_q4.txt, role: data, note: "q=4の標数2中心元語witness（depth-6、MITM発見）: trace障害を迂回する混合方向語"}
   - {path: research/experiments/w47-g0-equals-p0-stabilizer-20261201/outputs/w47_stab_q13.txt, role: data, note: "stab: 点軌道 e2=182=q(q+1)、e1=2197=q³、|Stab(e2)|=26364=q³(q−1)、|Stab(e1)|=2184=q(q²−1)（q=3..13全integer=true）"}
 ---
-# G0 = P0（ベクトル安定化群）の特定・|G0| = q⁴(q²−1)・keycensus q≤27
+# G0 = P0（ベクトル安定化群）の特定・|G0| = q⁴(q²−1)・keycensus q≤37
 
 ## 主結果
 
@@ -43,13 +46,16 @@ artifacts:
    transvection を含む必要がある。q=4 で depth-6 語 witness を MITM 発見。
    偶数 q の構成的証明は今後課題（実証は q ∈ {2,4,8} SS 一致 + q=4 全列挙）。
 4. **keycensus（K1507 次候補 (b) の消費）**: K1507 classifyPair の全ペア
-   census を q = 5, 9, 13, 23, 25, 27 で実行（q=27 は 2.1 億ペアの完全列挙）。
+   census を q = 5, 9, 13, 23, 25, 27, 29, 31, 37 で実行（q=37 は 13.55 億ペアの完全列挙）。
    **全 key の厳密カウントが K1507 閉形式（P1=q³(q+1), P2=q³(q+1)/2,
    P3=q(q²−1)/2, P4=q³(q²−1), P5=q³(q²−1)/2, P6=q⁵(q−1)/2,
    collinear総計=(q−1)q³/2, t-class数=(q−1)/2, per-tclass coll=q³,
    per-tclass nc=q³(q²−1), distinct keys=q+4）と厳密一致**。
    per-key BFS: q≤13 は全 key FULL-SINGLE-ORBIT、q=23,25,27 は小key FULL・
-   大key は 30k 純度サンプル、いずれも impure=0。
+   大key は 30k 純度サンプル、いずれも impure=0。q=29 では P2（365,835 ペア・
+   完全BFS）も加わり、q=29/31 とも P6 全 t-class の collinear key
+   （24,389 / 29,791 ペア・完全BFS）が単一軌道として機械確定（q=37 も同様: P3 25,308・
+   P6 全 18 t-class coll 50,653 ペア・完全BFS、19 key FULL）。
    P1/P2 単一軌道（p12 モード）も q = 5..27（23,25,27 含む）で orbits=1/1。
 5. **点軌道閉形式（stab、q = 3..13 実測 + K1507 補題1と整合）**:
    p0: 1、e2/e0/p0+e2/e0+e2: q(q+1)、e1: q³。
@@ -59,9 +65,10 @@ artifacts:
 
 全称証明: 定理 D''（奇素数冪 q のみ。構成 (a)(b)(c) + 位数一致）。
 有限機械検証: SS q=2..13、enum q≤5、sl2gen q=2..49、comm/decomp 奇 q=3..49、
-buildg q=3..13、stab q=3..13、keycensus q∈{5,9,13,23,25,27}、p12 q=5..27。
+buildg q=3..13、stab q=3..13、keycensus q∈{5,9,13,23,25,27,29,31,37}、p12 q=5..27。
 未解決: 偶数 q での G0 = P0 の構成的証明（trace 障害の迂回語の系統的構成）、
 P3–P6 key 内推移性の全称証明（stab データが道具）。
+次候補 (c)「keycensus q=29,31 拡張」は本項で消費済み（さらに q=37 まで拡張、q=41 以降は高速レーンの後続または長期レーン）。
 
 ## 接続
 

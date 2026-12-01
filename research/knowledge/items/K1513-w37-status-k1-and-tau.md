@@ -13,7 +13,7 @@ relations:
   target: K1512
   note: 二重平面の外側 f 点の理論（q=7 では F ≤ 14 で最小 55）
 - type: related
-  target: K1511
+  target: K1514
   note: モーメント恒等式（E の下界）
 - type: related
   target: K1477

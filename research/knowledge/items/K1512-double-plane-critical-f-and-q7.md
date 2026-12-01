@@ -17,7 +17,7 @@ relations:
   target: K1483
   note: 二重鉛筆定理の等号分類
 - type: related
-  target: K1511
+  target: K1514
   note: モーメント恒等式（こことは別の必要条件）
 artifacts:
 - path: research/experiments/w37-k53-20261202/independent_theory/PROOF.md

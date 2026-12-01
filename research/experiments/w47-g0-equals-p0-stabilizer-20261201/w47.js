@@ -36,6 +36,8 @@ function fieldSpec(q) {
   if (q === 23) return { P: 23, DEG: 1 };
   if (q === 29) return { P: 29, DEG: 1 };
   if (q === 31) return { P: 31, DEG: 1 };
+  if (q === 37) return { P: 37, DEG: 1 }; // added 2026-12-01 (fast lane w48): prime field, same DEG=1 path
+  if (q === 41) return { P: 41, DEG: 1 }; // added 2026-12-01 (fast lane w48): prime field, same DEG=1 path
   if (q === 4) return { P: 2, DEG: 2, modpoly: [1, 1, 1] };
   if (q === 8) return { P: 2, DEG: 3, modpoly: [1, 1, 0, 1] };
   if (q === 9) return { P: 3, DEG: 2, modpoly: [1, 0, 1] };
