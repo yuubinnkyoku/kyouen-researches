@@ -9,6 +9,7 @@ relations:
   - {type: extends, target: K1499, note: "K1499の次課題「GF(9) 全目標表」を実施。q=9 の全37,638,000インスタンスを列挙・blocking全件検証（bad=0）し、0含有distinct族集合 X=1,977,669 の軌道別目標 n_i（13軌道）と恒等式を新規確定。空軌道は (1,10),(1,91) のみで、idx_e1=10・idx_e0=91 より定理の2ペア {e2,e1},{e2,e0} と同一と確認。「q≥4では空軌道はちょうど2つ」の検証範囲が q=4,5,7,8,9 に拡大"}
   - {type: related, target: K1490, note: "K1490のpencil族の q=9 (GF(9)) における族レベルの軌道構造データ。q=9のn_i表は（分類予想が正しければ）K=89 censusの基準値"}
   - {type: related, target: K1498, note: "小qの追加空軌道の正体特定（q=3の追加空軌道はペア {e2, e2+e3}、q=2の非空軌道は {e1, e1+e2+e3} のみ）は、K1499が予測した「{e2,e2+e3}型」を精密化する観察"}
+  - {type: extended_by, target: K1502, note: "観察(4)の小q空軌道の機構が K1502 の t.i. 直線交叉補題（全称証明）で解明された（q≤3 では3点交叉不可能 → q=3 の追加空軌道 {z,z+p} は空）。keys0 出力は K1502 の linecheck 検証入力として再使用"}
 artifacts:
   - {path: research/experiments/w40-gf9-pencil-orbit-targets-20261201/README.md, role: manifest, note: "再現手順・結果表・sha256・限界"}
   - {path: research/experiments/w40-gf9-pencil-orbit-targets-20261201/targets_stream.js, role: solver, note: "メモリ節約ストリーミング n_i 計数器（独立実装。元 targets.js は1.98M集合の全ロードで3GB環境でOOMするため新規作成）"}
@@ -56,5 +57,5 @@ W(3,9)（GF(9)=F_3[x]/(x²+1)、シンプレクティック形式は K1489/K1499
 
 - keys_all（0非含有を含む全 distinct 族）は計算資源節約で未計測（q=8 と同じ "—" 扱い）。q=9 の族 distinct 総数は未確定。
 - 「q≥4 で空軌道はちょうど2つ」の全称化は未証明。次の検証点は q=11（素体、約395Mインスタンス、長期レーン規模）。
-- 小q（q=2,3）の追加空軌道の機構（k≤q−1 制約との関係）は未解明。{e2,e2+e3} の特定は観察であり証明ではない。
+- 【K1502で解決済み】小qの追加空軌道の機構: t.i. 直線交叉補題（1 ≤ |ℓ∩B| ≤ q−1、全称証明）により q=3 では3点交叉が不可能で、追加空軌道 {z,z+p}={z,z−p}={e2,e2+e3} の空性が証明された。{e2,e2+e3} の特定は K1502 系B で裏付けられた。
 - 11×11標準空盤・19 roots・二石root {60,27}・第三手 {100,108}・全closure class は全時点UNKNOWN・verdict不消費。
