@@ -21,3 +21,9 @@ node census_b.js 14 0x40af 128 | diff - out/b_q16384.txt && echo 'B q16384: 2 ru
 echo '--- attribution (pure number theory mod q-1) ---'
 node attribution_h13.js | tee out/attribution_h13.txt
 node attribution_h14.js | tee out/attribution_h14.txt
+echo '--- h=15 (q=32768) added same day ---'
+node census_a.js 15 0x8003 128 | tee out/a_q32768.txt
+node census_a.js 15 0x8003 128 | diff - out/a_q32768.txt && echo 'A q32768: 2 runs identical'
+node census_b.js 15 0x8017 128 | tee out/b_q32768.txt
+node census_b.js 15 0x8017 128 | diff - out/b_q32768.txt && echo 'B q32768: 2 runs identical'
+node attribution_h15.js | tee out/attribution_h15.txt

@@ -12,3 +12,9 @@ Glynn）の六変換閉包と両方向で照合した。
 - 帰属: attribution_h13.js / attribution_h14.js（q−1 上の純整数論）
 
 再現: `sh run_all.sh`（node 必要・全体で 1 分強）。
+
+## h=15 (q=32768) 追記（同日）
+
+q=32768 は **39 指数** = translation 21 (N(15)) + Segre 6 + Glynn 12。
+beyond-classical なし・両方向精確一致。h=5..15 全偶奇で known-only が
+計算機検証済み。実行は census 1 回ずつ分割で（300 秒上限）。
