@@ -1,0 +1,18 @@
+q=3 NP=40 gens=13 pair-orbits=7 law(qodd)=7 match=true ms=8
+  P1: orbits=1 pairs=108
+  P2: orbits=1 pairs=54
+  P3: orbits=1 pairs=12
+  P4: orbits=1 pairs=216
+  P5: orbits=1 pairs=108
+  P6: orbits=2 pairs=243
+  full-sweep: impure-pairs=0 orbits-per-key!=1=0 size-mismatch-keys=0
+  P6: orbits=2 tclasses=1 expected=1
+  empty-orbit reps: (1,4) (1,13)
+  total-pairs-check: true
+  ORB lab=0 rep=1,2 size=12 pat=P3 tclass=- coll=-
+  ORB lab=1 rep=1,4 size=108 pat=P1 tclass=- coll=-
+  ORB lab=2 rep=1,13 size=54 pat=P2 tclass=- coll=-
+  ORB lab=3 rep=1,22 size=216 pat=P4 tclass=- coll=-
+  ORB lab=4 rep=4,5 size=27 pat=P6 tclass=1 coll=coll
+  ORB lab=5 rep=4,7 size=108 pat=P5 tclass=- coll=-
+  ORB lab=6 rep=4,8 size=216 pat=P6 tclass=1 coll=nc

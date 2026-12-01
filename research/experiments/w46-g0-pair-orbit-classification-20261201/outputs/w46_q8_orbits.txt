@@ -1,0 +1,30 @@
+q=8 NP=585 gens=73 pair-orbits=19 law(qeven)=19 match=true ms=189
+  P1: orbits=1 pairs=4608
+  P2: orbits=1 pairs=2304
+  P3: orbits=1 pairs=252
+  P4: orbits=1 pairs=32256
+  P5: orbits=1 pairs=16128
+  P6: orbits=14 pairs=114688
+  full-sweep: impure-pairs=0 orbits-per-key!=1=0 size-mismatch-keys=0
+  P6: orbits=14 tclasses=7 expected=7
+  empty-orbit reps: (1,9) (1,73)
+  total-pairs-check: true
+  ORB lab=0 rep=1,2 size=252 pat=P3 tclass=- coll=-
+  ORB lab=1 rep=1,9 size=4608 pat=P1 tclass=- coll=-
+  ORB lab=2 rep=1,73 size=2304 pat=P2 tclass=- coll=-
+  ORB lab=3 rep=1,137 size=32256 pat=P4 tclass=- coll=-
+  ORB lab=4 rep=9,10 size=256 pat=P6 tclass=1 coll=coll
+  ORB lab=5 rep=9,11 size=256 pat=P6 tclass=2 coll=coll
+  ORB lab=6 rep=9,12 size=256 pat=P6 tclass=3 coll=coll
+  ORB lab=7 rep=9,13 size=256 pat=P6 tclass=4 coll=coll
+  ORB lab=8 rep=9,14 size=256 pat=P6 tclass=5 coll=coll
+  ORB lab=9 rep=9,15 size=256 pat=P6 tclass=6 coll=coll
+  ORB lab=10 rep=9,16 size=256 pat=P6 tclass=7 coll=coll
+  ORB lab=11 rep=9,17 size=16128 pat=P5 tclass=- coll=-
+  ORB lab=12 rep=9,18 size=16128 pat=P6 tclass=1 coll=nc
+  ORB lab=13 rep=9,19 size=16128 pat=P6 tclass=2 coll=nc
+  ORB lab=14 rep=9,20 size=16128 pat=P6 tclass=3 coll=nc
+  ORB lab=15 rep=9,21 size=16128 pat=P6 tclass=4 coll=nc
+  ORB lab=16 rep=9,22 size=16128 pat=P6 tclass=5 coll=nc
+  ORB lab=17 rep=9,23 size=16128 pat=P6 tclass=6 coll=nc
+  ORB lab=18 rep=9,24 size=16128 pat=P6 tclass=7 coll=nc
