@@ -10,6 +10,7 @@ relations:
   - {type: extends, target: K1500, note: "K1500 の観察(4)「小qの追加空軌道の機構は未解明」を解明。また K1499 の q=8 インスタンス数誤記（根拠節「2,822,400+10,694,080」・log「10,694,080」→正10,698,480）を erratum として訂正（総インスタンス数=(q³+q²+q+1)(q²+q)(2^q−2)、q=2..9で実測一致。q=7 の 2,822,400 は正しい。X・n_i 表は影響なし）"}
   - {type: related, target: K1490, note: "上界の下側（≥1）は K1490 の blocking 性そのもの。q=2 では上下界がともに1となり、K1490 の q=2 分類と合わせ W(3,2) の全最小 blocking set が sharp（各 t.i. 直線とちょうど1点）と確定"}
   - {type: related, target: K1498, note: "q=5 の全最小 blocking set=pencil族（分類確定）と本補題から、W(3,5) の全最小 blocking set は各 t.i. 直線と1点以上4点以下で交わり、上界4は達成される（13,050 line-setペアで実測）"}
+  - {type: extended_by, target: K1503, note: "本項の限界だった hist 対称性（hist[t]=hist[q−t], 2≤t≤q−2）の機構が K1503 の直線交叉スペクトル定理（全称証明）で解明された（through-r bin 値 q−k と through-x0 bin 値 k が各インスタンスちょうど q 本ずつ）。交叉値 c の完全な分布も K1503 で決定済み"}
 artifacts:
   - {path: research/experiments/w41-tiline-intersection-lemma-20261201/w41-PROOF.md, role: proof, note: "完全証明: 補題0（射影幾何の基本）・補題1（A/M純粋性）・補題2（A側 ≤ q−1）・補題3（M側 ≤ k ≤ q−1）・定理・系A-D・族インスタンス計数公式と誤記訂正"}
   - {path: research/experiments/w41-tiline-intersection-lemma-20261201/README.md, role: manifest, note: "再現手順・結果表・sha256・開示"}
@@ -56,11 +57,10 @@ W(3,q)（K1490 pencil構成、記号は w39 kit PROOF.md の F1–F7）におい
 
 ## 限界・未検証
 
-- 補題は族インスタンスへの主張。「全最小 blocking set = 族」分類予想は使用しておらず、系A-D の blocking set への拡張は分類確定 q=2,3,5 に限る。q=4,7,8,9 では族レベル。
-- |ℓ∩B| の分布の対称性（q=5: 43500/43500、q=7: 回文的 452760/754600/754600/452760、q=9: 6055560/9083340/9083340/6055560）は観察であり未説明（次課題候補）。
+- 【K1503で解決済み】|ℓ∩B| の分布の対称性（hist[t]=hist[q−t], 2≤t≤q−2）は K1503 のスペクトル定理で全称証明された（q−1 が1本・q−k と k が各 q 本・残り c=1）。
 - 11×11標準空盤・19 roots・二石root {60,27}・第三手 {100,108}・全closure class は全時点UNKNOWN・verdict不消費。
 
 ## 接続
 
 - q=11,13 での「空軌道は定理2つ+系B型の有無」の検証は計算のみで済む（交叉補題が機構を与えたので予想は q≥4 で空軌道ちょうど2つ、q=3 で3つ）。q=11 は約395Mインスタンスで長期レーン規模。
-- hist の対称性・母関数による分布の一般式は高速レーンの次タスク候補。
+- 【K1503で解決済み】hist の対称性の一般式は K1503 スペクトル定理で確定（母関数は不要になった）。残る次タスクは a_k（k別0含有distinct集合数）の閉式。
