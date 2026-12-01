@@ -1,0 +1,9 @@
+=== q=3  (points 40, lines 40), expected tau=11
+  min blocking set: status=0 obj=10.99999999999994 (0.13s, Optimization terminated successfully. (HiGHS Status 7: Optimal))
+  k<=10 feasibility: status=2 (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None))
+  k<=11 feasibility: status=0 obj=11.0
+=== q=4  (points 85, lines 85), expected tau=17
+  min blocking set: status=0 obj=17.0 (0.08s, Optimization terminated successfully. (HiGHS Status 7: Optimal))
+  k<=16 feasibility: status=2 (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None))
+  k<=17 feasibility: status=0 obj=17.0
+-> results_ilp.json

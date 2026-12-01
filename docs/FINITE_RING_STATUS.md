@@ -283,7 +283,21 @@ K(13)≥10（K1058 訂正）、s(13)=7 はランダム測定値。
   文献の下界は q=5 で 28（Klein–Metsch 2005 Thm 1.3）、サイズ `q²+q−1` の構成は Govaerts (2003) に既知で、
   **厳密値 29 は未記録**。`Q(4,q)` の 28 点ブロッキング集合（De Winter）は双対の別問題で、
   `W(3,q)` の 28 点集合ではない（奇数 `q` では両者は非同型）。
-- 実験: [s-parameter-kyouen-20261125](../research/experiments/s-parameter-kyouen-20261125/report.md)・[parity-characterization-20261125](../research/experiments/parity-characterization-20261125/report.md)・[GQ(2,2)](../research/experiments/gq22-spread-blocking-20261201/README.md)・[W(3,3)](../research/experiments/w33-ovoid-20261201/README.md)・[W(3,3) blocking](../research/experiments/w33-blocking-20261201/README.md)・[W(3,3) hemisystem](../research/experiments/w33-hemisystem-20261201/README.md)・[CIS](../research/experiments/cis-constant-intersection-20261201/README.md)・[τ(W(3,5))](../research/experiments/w35-tau28-20261202/README.md)
+  **最小ブロッキング集合の全数と鉛筆族の飽和（K1485, K1486）**: spread 横断還元を使うと
+  最小ブロッキング集合を全数え上げできる。`W(3,3)` はちょうど **360 個**で、全て二重鉛筆の
+  等号族（1 個の集合がちょうど 4 個の鉛筆に入る。`240·6 = 1440 = 360·4`）、直線ヒストグラムは
+  全員同一で `n1 = 36, n2 = 4`。`W(3,4)` は **120 個**の ovoid（既知の 120 と一致、各直線と
+  ちょうど 1 点で交わる）。`W(3,5)` は二重鉛筆型だけで **50,700 個**（2 型）。360 は文献に記録がない。
+  また「鉛筆の合併」の中での最小値は、1 本なら `q²+q`、共線な 2 本（二重平面）なら `q²+q−1`、
+  非共線な 2 本なら `q²+q` で、鉛筆を 3〜5 本に増やしても `q²+q−1` から下がらない（q=3,5,7 で
+  厳密 ILP）。二重平面の外に点を 1 個足しても（q=5 の全 100 通り、q=7 の全 294 通り）、2 個でも
+  （q=5 の全 4,950 通り）最小値は変わらない。**鉛筆族は `q²+q−1` で飽和する。**
+  `W(3,7)` は spread が **1,176 個**、各直線は **147 個**に属するので上限補題
+  `|C∩L| ≤ |C| − 49` が効き、`53 ≤ τ(W(3,7)) ≤ 55`（下界は Klein–Metsch 2005 の 52.35 → 53、
+  上界は二重鉛筆構成）。**τ(W(3,7)) の厳密値は文献に記録がない。**
+  文献の再確認: `q²+q−1` の構成と `τ(W(3,3)) = 11`（等号型つき）はいずれも Govaerts 学位論文
+  (2003, Thm 5.5.1) に既知で、K1483 の q=3 部分は独立な再証明である。
+- 実験: [s-parameter-kyouen-20261125](../research/experiments/s-parameter-kyouen-20261125/report.md)・[parity-characterization-20261125](../research/experiments/parity-characterization-20261125/report.md)・[GQ(2,2)](../research/experiments/gq22-spread-blocking-20261201/README.md)・[W(3,3)](../research/experiments/w33-ovoid-20261201/README.md)・[W(3,3) blocking](../research/experiments/w33-blocking-20261201/README.md)・[W(3,3) hemisystem](../research/experiments/w33-hemisystem-20261201/README.md)・[CIS](../research/experiments/cis-constant-intersection-20261201/README.md)・[τ(W(3,5))](../research/experiments/w35-tau28-20261202/README.md)・[センサスと鉛筆族](../research/experiments/tau-q7-and-w35-census-20261202/README.md)
 
 ## 0c. 高速な反転平面構成（新）
 

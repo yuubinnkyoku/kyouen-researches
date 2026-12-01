@@ -1,0 +1,7 @@
+q=4: points=85 lines=85
+[canonical] seed=None: 120 transversals, non-blocking=0, all size 17=True, all lines exactly once=True, spread 0.20s enum 0.18s
+[random-1] seed=1: 120 transversals, non-blocking=0, all size 17=True, all lines exactly once=True, spread 0.01s enum 0.27s
+[random-2] seed=2: 120 transversals, non-blocking=0, all size 17=True, all lines exactly once=True, spread 0.01s enum 0.18s
+all three spreads agree: 120 ovoids
+ovoids through a fixed point: {24: 85}; total incidences 2040 = 120.0 * 17
+total 5.579s -> results_q4.json

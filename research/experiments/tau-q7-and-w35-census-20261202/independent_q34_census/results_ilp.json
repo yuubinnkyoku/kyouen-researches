@@ -1,0 +1,139 @@
+{
+ "results": {
+  "q3": {
+   "minimum": {
+    "k_cap": null,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "objective": 10.99999999999994,
+    "seconds": 0.13,
+    "chosen_points": [
+     5,
+     7,
+     9,
+     11,
+     12,
+     13,
+     18,
+     22,
+     27,
+     31,
+     36
+    ],
+    "n_chosen": 11,
+    "mip_gap": 0.0,
+    "mip_node_count": 1
+   },
+   "certificate_is_blocking": true,
+   "k_minus_1": {
+    "k_cap": 10,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "objective": null,
+    "seconds": 0.379,
+    "chosen_points": null,
+    "n_chosen": null,
+    "mip_gap": null,
+    "mip_node_count": null
+   },
+   "k_equals_tau": {
+    "k_cap": 11,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "objective": 11.0,
+    "seconds": 0.126,
+    "chosen_points": [
+     5,
+     7,
+     11,
+     12,
+     13,
+     18,
+     23,
+     25,
+     27,
+     30,
+     31
+    ],
+    "n_chosen": 11,
+    "mip_gap": 0.0,
+    "mip_node_count": 1
+   },
+   "tau_ilp": 10.99999999999994
+  },
+  "q4": {
+   "minimum": {
+    "k_cap": null,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "objective": 17.0,
+    "seconds": 0.08,
+    "chosen_points": [
+     0,
+     4,
+     11,
+     15,
+     17,
+     26,
+     29,
+     34,
+     42,
+     45,
+     50,
+     57,
+     64,
+     68,
+     73,
+     80,
+     84
+    ],
+    "n_chosen": 17,
+    "mip_gap": 0.0,
+    "mip_node_count": 1
+   },
+   "certificate_is_blocking": true,
+   "k_minus_1": {
+    "k_cap": 16,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "objective": null,
+    "seconds": 0.021,
+    "chosen_points": null,
+    "n_chosen": null,
+    "mip_gap": null,
+    "mip_node_count": null
+   },
+   "k_equals_tau": {
+    "k_cap": 17,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "objective": 17.0,
+    "seconds": 0.017,
+    "chosen_points": [
+     7,
+     9,
+     12,
+     15,
+     16,
+     21,
+     37,
+     55,
+     57,
+     60,
+     63,
+     64,
+     71,
+     73,
+     76,
+     79,
+     80
+    ],
+    "n_chosen": 17,
+    "mip_gap": 0.0,
+    "mip_node_count": 1
+   },
+   "tau_ilp": 17.0
+  }
+ },
+ "timings": {}
+}

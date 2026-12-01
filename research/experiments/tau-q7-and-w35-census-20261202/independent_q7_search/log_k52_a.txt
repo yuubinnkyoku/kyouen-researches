@@ -1,0 +1,10 @@
+search q=7 k=52 secs=600.0 seed=13 threads=4 start=1 chunk=400000 cands=0
+THREAD t=0 best_uncov=8 iters=4124929 evals=193533824 restarts=11
+THREAD t=1 best_uncov=8 iters=4638593 evals=218227436 restarts=12
+THREAD t=2 best_uncov=7 iters=3725953 evals=171348153 restarts=10
+THREAD t=3 best_uncov=21 iters=4404097 evals=228349059 restarts=12
+SUMMARY q=7 k=52 best_uncov=7 total_iters=16893572 total_evals=811458472 restarts=45 wall=600.1s
+BEST q=7 k=52 seed=13 |S|=52 uncovered=95 hist={0:95,1:270,2:6,3:7,4:9,5:9,6:1,8:2,10:1}
+BEST q=7 k=52 seed=13 uncovered_lines: 0 2 3 5 6 7 24 26 27 28 29 30 31 68 73 75 80 86 92 93 95 96 99 116 124 132 134 140 141 145 147 149 152 158 159 161 174 177 185 191 ...(+55)
+BEST q=7 k=52 seed=13 IDS 190 379 197 127 316 358 78 295 190 358 190 1 239 61 207 7 15 225 358 68 113 75 4 218 92 344 99 274 309 141 5 134 176 169 36 148 211 2 232 232 232 232 232 71 50 288 162 6 393 96 365 358
+wrote best_q7_k52_seed13.txt

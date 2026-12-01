@@ -1,0 +1,75 @@
+{
+  "task": "independent re-verification of tau(W(3,5)) = 29",
+  "verdict": "PASS (all 7 items)",
+  "items": {
+    "1_spread_census": {
+      "verdict": "PASS",
+      "num_spreads": 300,
+      "enumeration_nodes": 22132,
+      "membership_histogram": {"50": 156},
+      "seconds": 0.35
+    },
+    "2_cap_lemma": {
+      "verdict": "PASS",
+      "identity": "sum_i (|C cap L_i| - 1) = |C| - 26",
+      "w29_sum_over_all_300_spreads": 3,
+      "w29_max_line_intersection": 4,
+      "w29_four_point_line_id_0based": 122,
+      "bound_at_28": 3,
+      "bound_at_29": 4
+    },
+    "3_reduction": {
+      "verdict": "PASS",
+      "nonspread_lines": 130,
+      "classes_met_per_nonspread_line": 6,
+      "pairs_total": 12090
+    },
+    "4_orbits": {
+      "verdict": "PASS",
+      "group_order": 15600,
+      "num_generators": 10,
+      "all_generators_genuine_automorphisms": true,
+      "all_generators_preserve_spread": true,
+      "orbit_sizes": [78, 156, 156, 1950, 1950, 3900, 3900],
+      "orbit_size_sum": 12090,
+      "representatives": [[0,1],[0,6],[0,7],[0,9],[0,31],[0,36],[0,51]],
+      "representative_set_matches_claim": true,
+      "size_by_representative": {
+        "0,7": 78, "0,6": 156, "0,9": 156,
+        "0,31": 1950, "0,51": 1950, "0,1": 3900, "0,36": 3900
+      }
+    },
+    "5_seven_reps_unsat": {
+      "verdict": "PASS",
+      "all_unsat": true,
+      "nodes": {
+        "0,1": 3514634, "0,6": 3107474, "0,7": 3253945, "0,9": 4251524,
+        "0,31": 3204521, "0,36": 3658061, "0,51": 3817282
+      },
+      "total_nodes": 24807441,
+      "seconds": 66.7
+    },
+    "6_controls": {
+      "verdict": "PASS",
+      "positive_3_extras": {"verdict": "SAT", "nodes": 707784, "size": 29, "blocking": true},
+      "w29_valid_completion": true,
+      "negative_0_extras": {"verdict": "UNSAT", "nodes": 1588740}
+    },
+    "7_double_pencil": {
+      "verdict": "PASS",
+      "x": 77, "y": 146,
+      "perp_sizes": [31, 31],
+      "intersection_size": 6,
+      "D_size": 56,
+      "W29_subset_D": true,
+      "forced_points": [24, 39, 95, 108],
+      "U_size": 25,
+      "W_size": 25,
+      "bipartite_5_regular": true,
+      "max_matching": 25,
+      "structural_min": 29,
+      "ilp_min": 29,
+      "ilp_le28_infeasible": true
+    }
+  }
+}

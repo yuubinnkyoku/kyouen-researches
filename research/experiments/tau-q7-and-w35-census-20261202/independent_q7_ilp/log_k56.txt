@@ -1,0 +1,97 @@
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+MIP has 401 rows; 400 cols; 3600 nonzeros; 400 integer variables (399 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [1e+00, 1e+02]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 6e+01]
+Presolving model
+401 rows, 399 cols, 3591 nonzeros  0s
+401 rows, 399 cols, 3591 nonzeros  0s
+Presolve reductions: rows 401(-0); columns 399(-1); nonzeros 3591(-9) 
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   401 rows
+   399 cols (399 binary, 0 integer, 0 implied int., 0 continuous, 0 domain fixed)
+   3591 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   83              inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   1715.495685     inf                  inf        0      0      5       537     0.1s
+         0       0         0   0.00%   1715.495685     inf                  inf        0      0    454     33917    11.7s
+        16       0         1   0.00%   1715.495685     inf                  inf       12      0    466     97048    19.4s
+        22       0         4   0.01%   1715.495685     inf                  inf       30      0    484    141848    26.2s
+       118      14        44   0.03%   1731.402801     inf                  inf       92      0    583    193055    39.6s
+       216      31        86   0.03%   1731.402801     inf                  inf      157      0    681    245912    53.5s
+       316      47       128   0.04%   1731.402801     inf                  inf      222      0    785    308863    69.7s
+       418      61       172   0.04%   1731.402801     inf                  inf      293      0    899    366719    83.9s
+       517      76       215   0.04%   1731.402801     inf                  inf      320      0   1006    429368    99.6s
+       641      86       270   0.05%   1731.402801     inf                  inf      380      0   1145    463790   104.7s
+       745     105       315   0.05%   1731.402801     inf                  inf      426      0   1231    493770   109.7s
+       847     123       359   0.05%   1731.402801     inf                  inf      458      0   1307    522608   114.8s
+       918     132       389   0.06%   1731.402801     inf                  inf      478      0   1365    579504   132.4s
+
+Restarting search from the root node
+Model after restart has 401 rows, 399 cols (399 bin., 0 int., 0 impl., 0 cont., 0 dom.fix.), and 3591 nonzeros
+
+      1008       0         0   0.00%   1731.402801     inf                  inf        0      0      0    608854   137.4s
+      1008       0         0   0.00%   1731.402801     inf                  inf        0      0      8    608854   137.4s
+      1008       0         0   0.00%   1731.402801     inf                  inf        0      0    523    683154   158.0s
+      1143      20        56   0.01%   1731.402801     inf                  inf       89      0    641    718917   163.0s
+      1274      28       116   0.02%   1731.402801     inf                  inf      180      0    771    754743   168.1s
+      1424      42       181   0.02%   1731.402801     inf                  inf      276      0    912    790361   173.4s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+      1519      57       224   0.02%   1731.402801     inf                  inf      308      0    995    829133   178.5s
+      1686      67       301   0.03%   1731.402801     inf                  inf      368      0   1104    864874   183.5s
+      1760      75       338   0.03%   1731.402801     inf                  inf      380      0   1163    902119   188.5s
+      1930      95       407   0.04%   1731.402801     inf                  inf      413      0   1257    937293   193.9s
+      2000     100       439   0.04%   1731.402801     inf                  inf      450      0   1299    973569   198.9s
+      2022     114       448   0.04%   1731.402801     inf                  inf      440      0   1321     1017k   211.9s
+      2166     121       511   0.05%   1731.402801     inf                  inf      495      0   1411     1049k   216.9s
+      2229     138       539   0.05%   1731.402801     inf                  inf      484      0   1454     1088k   222.8s
+      2375     145       609   0.05%   1731.402801     inf                  inf      519      0   1561     1119k   227.9s
+      2421     151       632   0.06%   1731.402801     inf                  inf      494      0   1597     1161k   240.0s
+      2421     151       632   0.06%   1731.402801     inf                  inf      494      0   1597     1161k   240.0s
+
+Solving report
+  Status            Time limit reached
+  Primal bound      inf
+  Dual bound        1732
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            240.01
+  Max sub-MIP depth 3
+  Nodes             2421
+  Repair LPs        0
+  LP iterations     1161699
+                    321592 (strong br.)
+                    0 (separation)
+                    361227 (heuristics)
+{
+  "q": 7,
+  "case": "form=fix q=7 k=56 cap=7 profile=False x0=1 obj=random",
+  "n_vars": 400,
+  "n_rows": 401,
+  "subset_size": null,
+  "status": 1,
+  "status_meaning": "iteration/time limit",
+  "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+  "seconds": 240.02,
+  "reported_objective": null,
+  "mip_node_count": null,
+  "mip_dual_bound": null,
+  "mip_gap": null
+}
+wrote res_k56_logged.json

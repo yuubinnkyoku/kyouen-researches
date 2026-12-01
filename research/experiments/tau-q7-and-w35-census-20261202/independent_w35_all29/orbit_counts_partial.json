@@ -1,0 +1,519 @@
+{
+ "completed": 76,
+ "triples_covered": 620620,
+ "nonzero": {
+  "(0, 1, 8)": {
+   "nreq": 115,
+   "nodes": 13902687,
+   "count": 9,
+   "orbit_size": 3900
+  },
+  "(0, 6, 8)": {
+   "nreq": 115,
+   "nodes": 9795417,
+   "count": 296,
+   "orbit_size": 52
+  },
+  "(0, 1, 9)": {
+   "nreq": 115,
+   "nodes": 13834381,
+   "count": 6,
+   "orbit_size": 7800
+  },
+  "(0, 6, 9)": {
+   "nreq": 115,
+   "nodes": 9912886,
+   "count": 323,
+   "orbit_size": 156
+  },
+  "(0, 1, 10)": {
+   "nreq": 115,
+   "nodes": 11696646,
+   "count": 10,
+   "orbit_size": 7800
+  },
+  "(0, 6, 36)": {
+   "nreq": 115,
+   "nodes": 11141449,
+   "count": 8,
+   "orbit_size": 7800
+  },
+  "(0, 1, 7)": {
+   "nreq": 115,
+   "nodes": 11285657,
+   "count": 11,
+   "orbit_size": 7800
+  },
+  "(0, 6, 7)": {
+   "nreq": 115,
+   "nodes": 8327834,
+   "count": 206,
+   "orbit_size": 312
+  },
+  "(0, 6, 46)": {
+   "nreq": 115,
+   "nodes": 11910569,
+   "count": 6,
+   "orbit_size": 3900
+  }
+ },
+ "weighted_count": 461552,
+ "per_rep": {
+  "0 1 2": {
+   "nreq": 115,
+   "nodes": 12125642,
+   "count": 0,
+   "orbit_size": 2600
+  },
+  "0 1 8": {
+   "nreq": 115,
+   "nodes": 13902687,
+   "count": 9,
+   "orbit_size": 3900
+  },
+  "0 1 12": {
+   "nreq": 115,
+   "nodes": 10499762,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 16": {
+   "nreq": 116,
+   "nodes": 11700370,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 20": {
+   "nreq": 115,
+   "nodes": 11207618,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 59": {
+   "nreq": 116,
+   "nodes": 10653517,
+   "count": 0,
+   "orbit_size": 15600
+  },
+  "0 1 64": {
+   "nreq": 115,
+   "nodes": 11725082,
+   "count": 0,
+   "orbit_size": 15600
+  },
+  "0 1 74": {
+   "nreq": 115,
+   "nodes": 14037632,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 82": {
+   "nreq": 116,
+   "nodes": 10791494,
+   "count": 0,
+   "orbit_size": 15600
+  },
+  "0 1 87": {
+   "nreq": 115,
+   "nodes": 11693318,
+   "count": 0,
+   "orbit_size": 15600
+  },
+  "0 1 97": {
+   "nreq": 115,
+   "nodes": 13248532,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 6 8": {
+   "nreq": 115,
+   "nodes": 9795417,
+   "count": 296,
+   "orbit_size": 52
+  },
+  "0 7 31": {
+   "nreq": 116,
+   "nodes": 11531711,
+   "count": 0,
+   "orbit_size": 3900
+  },
+  "0 31 37": {
+   "nreq": 117,
+   "nodes": 9859141,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 31 62": {
+   "nreq": 116,
+   "nodes": 11225922,
+   "count": 0,
+   "orbit_size": 15600
+  },
+  "0 31 74": {
+   "nreq": 116,
+   "nodes": 12083710,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 36 37": {
+   "nreq": 115,
+   "nodes": 12099410,
+   "count": 0,
+   "orbit_size": 2600
+  },
+  "0 36 52": {
+   "nreq": 115,
+   "nodes": 11710006,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 36 96": {
+   "nreq": 115,
+   "nodes": 12460396,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 3": {
+   "nreq": 115,
+   "nodes": 12480082,
+   "count": 0,
+   "orbit_size": 2600
+  },
+  "0 1 9": {
+   "nreq": 115,
+   "nodes": 13834381,
+   "count": 6,
+   "orbit_size": 7800
+  },
+  "0 1 13": {
+   "nreq": 115,
+   "nodes": 11573357,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 17": {
+   "nreq": 115,
+   "nodes": 11417453,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 56": {
+   "nreq": 117,
+   "nodes": 10654137,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 60": {
+   "nreq": 116,
+   "nodes": 10455856,
+   "count": 0,
+   "orbit_size": 15600
+  },
+  "0 1 65": {
+   "nreq": 115,
+   "nodes": 11081452,
+   "count": 0,
+   "orbit_size": 15600
+  },
+  "0 1 75": {
+   "nreq": 115,
+   "nodes": 11617873,
+   "count": 0,
+   "orbit_size": 15600
+  },
+  "0 1 83": {
+   "nreq": 116,
+   "nodes": 11359635,
+   "count": 0,
+   "orbit_size": 15600
+  },
+  "0 1 88": {
+   "nreq": 115,
+   "nodes": 12458787,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 99": {
+   "nreq": 115,
+   "nodes": 11749800,
+   "count": 0,
+   "orbit_size": 15600
+  },
+  "0 6 9": {
+   "nreq": 115,
+   "nodes": 9912886,
+   "count": 323,
+   "orbit_size": 156
+  },
+  "0 9 31": {
+   "nreq": 116,
+   "nodes": 13451277,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 31 38": {
+   "nreq": 117,
+   "nodes": 10022265,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 31 64": {
+   "nreq": 116,
+   "nodes": 11302356,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 31 75": {
+   "nreq": 116,
+   "nodes": 11232876,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 36 38": {
+   "nreq": 115,
+   "nodes": 11962784,
+   "count": 0,
+   "orbit_size": 2600
+  },
+  "0 36 53": {
+   "nreq": 115,
+   "nodes": 11656174,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 36 101": {
+   "nreq": 115,
+   "nodes": 11294996,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 6": {
+   "nreq": 116,
+   "nodes": 10258260,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 10": {
+   "nreq": 115,
+   "nodes": 11696646,
+   "count": 10,
+   "orbit_size": 7800
+  },
+  "0 1 14": {
+   "nreq": 115,
+   "nodes": 11509873,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 18": {
+   "nreq": 115,
+   "nodes": 10807821,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 57": {
+   "nreq": 116,
+   "nodes": 10641673,
+   "count": 0,
+   "orbit_size": 15600
+  },
+  "0 1 62": {
+   "nreq": 115,
+   "nodes": 12384888,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 69": {
+   "nreq": 115,
+   "nodes": 12977869,
+   "count": 0,
+   "orbit_size": 15600
+  },
+  "0 1 80": {
+   "nreq": 115,
+   "nodes": 13219195,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 84": {
+   "nreq": 116,
+   "nodes": 10439467,
+   "count": 0,
+   "orbit_size": 15600
+  },
+  "0 1 89": {
+   "nreq": 115,
+   "nodes": 11632902,
+   "count": 0,
+   "orbit_size": 15600
+  },
+  "0 1 104": {
+   "nreq": 115,
+   "nodes": 12757651,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 6 36": {
+   "nreq": 115,
+   "nodes": 11141449,
+   "count": 8,
+   "orbit_size": 7800
+  },
+  "0 31 32": {
+   "nreq": 117,
+   "nodes": 9351177,
+   "count": 0,
+   "orbit_size": 1300
+  },
+  "0 31 52": {
+   "nreq": 117,
+   "nodes": 9791481,
+   "count": 0,
+   "orbit_size": 3900
+  },
+  "0 31 65": {
+   "nreq": 116,
+   "nodes": 10206340,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 31 77": {
+   "nreq": 116,
+   "nodes": 10953418,
+   "count": 0,
+   "orbit_size": 3900
+  },
+  "0 36 47": {
+   "nreq": 115,
+   "nodes": 11889983,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 36 71": {
+   "nreq": 115,
+   "nodes": 12198717,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 51 52": {
+   "nreq": 115,
+   "nodes": 11747442,
+   "count": 0,
+   "orbit_size": 1300
+  },
+  "0 1 7": {
+   "nreq": 115,
+   "nodes": 11285657,
+   "count": 11,
+   "orbit_size": 7800
+  },
+  "0 1 11": {
+   "nreq": 116,
+   "nodes": 11311627,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 15": {
+   "nreq": 115,
+   "nodes": 11670855,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 19": {
+   "nreq": 115,
+   "nodes": 11389001,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 58": {
+   "nreq": 116,
+   "nodes": 10426507,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 63": {
+   "nreq": 115,
+   "nodes": 11456735,
+   "count": 0,
+   "orbit_size": 15600
+  },
+  "0 1 70": {
+   "nreq": 115,
+   "nodes": 12357364,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 81": {
+   "nreq": 117,
+   "nodes": 10742156,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 85": {
+   "nreq": 116,
+   "nodes": 10595441,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 1 94": {
+   "nreq": 115,
+   "nodes": 11117031,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 6 7": {
+   "nreq": 115,
+   "nodes": 8327834,
+   "count": 206,
+   "orbit_size": 312
+  },
+  "0 6 46": {
+   "nreq": 115,
+   "nodes": 11910569,
+   "count": 6,
+   "orbit_size": 3900
+  },
+  "0 31 33": {
+   "nreq": 117,
+   "nodes": 9341639,
+   "count": 0,
+   "orbit_size": 1300
+  },
+  "0 31 53": {
+   "nreq": 117,
+   "nodes": 9763467,
+   "count": 0,
+   "orbit_size": 3900
+  },
+  "0 31 72": {
+   "nreq": 116,
+   "nodes": 11338702,
+   "count": 0,
+   "orbit_size": 15600
+  },
+  "0 31 103": {
+   "nreq": 116,
+   "nodes": 10866949,
+   "count": 0,
+   "orbit_size": 3900
+  },
+  "0 36 48": {
+   "nreq": 115,
+   "nodes": 11772215,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 36 76": {
+   "nreq": 115,
+   "nodes": 11558809,
+   "count": 0,
+   "orbit_size": 7800
+  },
+  "0 51 53": {
+   "nreq": 115,
+   "nodes": 11917985,
+   "count": 0,
+   "orbit_size": 1300
+  }
+ }
+}

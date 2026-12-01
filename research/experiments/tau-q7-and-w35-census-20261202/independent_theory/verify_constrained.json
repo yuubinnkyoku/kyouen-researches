@@ -1,0 +1,341 @@
+{
+ "q2_constrained": {
+  "q": 2,
+  "predicted_base": 5,
+  "f1_exact": {
+   "status": 0,
+   "opt": 6,
+   "set": [
+    2,
+    4,
+    5,
+    8,
+    9,
+    11
+   ],
+   "size": 6,
+   "blocks": true,
+   "n_outside": 1,
+   "seconds": 0.15
+  },
+  "f1_predicted": 6,
+  "f1_Z": [
+   4
+  ],
+  "f2_exact": {
+   "status": 0,
+   "opt": 7,
+   "set": [
+    3,
+    4,
+    8,
+    9,
+    10,
+    11,
+    14
+   ],
+   "size": 7,
+   "blocks": true,
+   "n_outside": 2,
+   "seconds": 0.07
+  },
+  "f2_predicted": 7,
+  "f2_Z": [
+   4,
+   14
+  ],
+  "f_atleast1": {
+   "status": 0,
+   "opt": 6,
+   "set": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    13
+   ],
+   "size": 6,
+   "blocks": true,
+   "n_outside": 1,
+   "seconds": 0.04
+  },
+  "seconds": 0.28
+ },
+ "q3_constrained": {
+  "q": 3,
+  "predicted_base": 11,
+  "f1_exact": {
+   "status": 0,
+   "opt": 12,
+   "set": [
+    0,
+    2,
+    3,
+    5,
+    10,
+    14,
+    16,
+    17,
+    19,
+    20,
+    28,
+    34
+   ],
+   "size": 12,
+   "blocks": true,
+   "n_outside": 1,
+   "seconds": 0.03
+  },
+  "f1_predicted": 12,
+  "f1_Z": [
+   5
+  ],
+  "f2_exact": {
+   "status": 0,
+   "opt": 13,
+   "set": [
+    4,
+    5,
+    6,
+    7,
+    15,
+    16,
+    18,
+    19,
+    21,
+    22,
+    25,
+    31,
+    37
+   ],
+   "size": 13,
+   "blocks": true,
+   "n_outside": 2,
+   "seconds": 0.03
+  },
+  "f2_predicted": 13,
+  "f2_Z": [
+   5,
+   6
+  ],
+  "f_atleast1": {
+   "status": 0,
+   "opt": 12,
+   "set": [
+    4,
+    5,
+    10,
+    14,
+    16,
+    17,
+    19,
+    20,
+    22,
+    28,
+    31,
+    34
+   ],
+   "size": 12,
+   "blocks": true,
+   "n_outside": 1,
+   "seconds": 0.04
+  },
+  "seconds": 0.11
+ },
+ "q5_constrained": {
+  "q": 5,
+  "predicted_base": 29,
+  "f1_exact": {
+   "status": 0,
+   "opt": 30,
+   "set": [
+    6,
+    7,
+    21,
+    32,
+    34,
+    35,
+    36,
+    37,
+    39,
+    40,
+    41,
+    42,
+    44,
+    45,
+    46,
+    47,
+    49,
+    50,
+    51,
+    52,
+    54,
+    55,
+    56,
+    71,
+    81,
+    86,
+    106,
+    126,
+    131,
+    141
+   ],
+   "size": 30,
+   "blocks": true,
+   "n_outside": 1,
+   "seconds": 0.03
+  },
+  "f1_predicted": 30,
+  "f1_Z": [
+   7
+  ],
+  "f2_exact": {
+   "status": 0,
+   "opt": 31,
+   "set": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    26,
+    32,
+    33,
+    34,
+    36,
+    37,
+    38,
+    39,
+    41,
+    42,
+    43,
+    44,
+    46,
+    47,
+    48,
+    49,
+    51,
+    52,
+    53,
+    54,
+    76,
+    96,
+    116,
+    136
+   ],
+   "size": 31,
+   "blocks": true,
+   "n_outside": 2,
+   "seconds": 0.03
+  },
+  "f2_predicted": 31,
+  "f2_Z": [
+   7,
+   8
+  ],
+  "f_atleast1": {
+   "status": 0,
+   "opt": 30,
+   "set": [
+    6,
+    7,
+    21,
+    26,
+    32,
+    34,
+    36,
+    37,
+    39,
+    41,
+    42,
+    44,
+    46,
+    47,
+    49,
+    51,
+    52,
+    54,
+    56,
+    71,
+    76,
+    81,
+    86,
+    96,
+    106,
+    116,
+    126,
+    131,
+    136,
+    141
+   ],
+   "size": 30,
+   "blocks": true,
+   "n_outside": 1,
+   "seconds": 0.05
+  },
+  "seconds": 0.19
+ },
+ "q4": {
+  "q": 4,
+  "n_points": 85,
+  "n_lines": 85,
+  "field": "GF(4)",
+  "min_in_D": {
+   "status": 0,
+   "message": "Optimization terminated successfully.",
+   "opt": 19,
+   "set": [
+    5,
+    9,
+    23,
+    24,
+    25,
+    27,
+    28,
+    29,
+    31,
+    32,
+    33,
+    35,
+    36,
+    37,
+    41,
+    53,
+    61,
+    69,
+    81
+   ],
+   "size": 19,
+   "blocks": true,
+   "seconds": 0.05,
+   "uncovered": 0
+  },
+  "predicted_q2_plus_q_minus_1": 19,
+  "ovoid": {
+   "found": true,
+   "nodes": 23,
+   "seconds": 0.0,
+   "err": null,
+   "size": 17,
+   "blocks": true,
+   "hist": {
+    "1": 85
+   },
+   "n_collinear_pairs": 850,
+   "max_meet_double_plane": 9,
+   "min_outside_a_double_plane": 8,
+   "contained_in_double_plane": null,
+   "theorem_D_predicts_min_outside": 2
+  },
+  "ST_counterexample": {
+   "ovoid_size": 17,
+   "q2_plus_q_minus_2": 18,
+   "size_le_bound": true,
+   "not_in_any_double_plane": true
+  },
+  "seconds": 0.32
+ }
+}
