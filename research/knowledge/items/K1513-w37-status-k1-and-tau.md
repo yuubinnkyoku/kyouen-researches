@@ -13,7 +13,7 @@ relations:
   target: K1512
   note: 二重平面の外側 f 点の理論（q=7 では F ≤ 14 で最小 55）
 - type: related
-  target: K1514
+  target: K1511
   note: モーメント恒等式（E の下界）
 - type: related
   target: K1477
@@ -31,6 +31,9 @@ artifacts:
 - path: research/experiments/w37-k53-20261202/independent_dp_plus_f/results/exact_all_Z_q7_partial.json
   role: certificate
   note: 外側 F 点まで許したときの最小（F ≤ 14 で 55、全 Z を一度に）
+- path: research/experiments/w37-k53-20261202/independent_dfs/REPORT.md
+  role: data
+  note: k=53 の完全 DFS（86 軌道すべて時間切れ）、k=51 の完全 UNSAT（154M ノード）、軌道ごとの W0
 - path: research/experiments/w37-k53-20261202/independent_k54/SUMMARY.md
   role: data
   note: k=54/53 の局所探索（best uncovered 7/14、mu は 35 から下がらない）とバグ撤回の記録
@@ -64,6 +67,15 @@ evidence: K(1)：Aut = Sp(4,7) は点推移（400 個の transvection で軌道 
   持たねばならない。較正: q=5 は F ≤ 16 で 29、q=3 は F ≤ 18 で 11（F=18 は τ(W(3,3)) = 11 の再導出）。
 - 局所探索: k=54 で未被覆 7、k=53 で 14 が最良（= `7(55−k)` の二重鉛筆 attractor）。
   横断の未被覆本数 `u` は 1 億ムーブでも 35 から下がらない（必要は k=53 で 21、k=54 で 28）。
+- **完全 DFS（C、4 つの健全な枝刈り）**: k=53 の 86 軌道は 1 軌道あたり 4.0×10⁷ ノードの上限で
+  **86/86 時間切れ**（計 3.44×10⁹ ノード）、深掘りでは 14 軌道を 5.8×10⁸ ノードずつ
+  （計 8.18×10⁹）、総計 **1.3×10⁴ 万ノード超でも 53 点は見つからない**。
+  重要な副産物: 枝刈りの「重なり予算」は軌道ごとに `W0 = |covE| ∈ {19,20,21}`
+  （5/20/61 軌道）で、定数 21 を使う前回の実装は 25 軌道で誤りだった。
+  k=51（m=1、τ ≥ 53 から不可能）は **154,476,546 ノード・468 秒で完全 UNSAT**
+  — 「51 点は存在しない」の機械による独立再導出で、UNSAT 経路の検証にもなる。
+  数え上げ枝刈りが効き始める深さが k=51 で約 10.5、k=53 で約 18 なので、
+  素直な完全探索は 1 軌道あたり ~10¹⁵ ノード（~8 コア年）必要と見積もられる。
 - なお「MILP で τ ≥ 54」は無理: 分数解 `x = (1/8)·1` のせいで LP 下界はどのカットでも 50、
   二重平面の数え上げも KlM を改善できない（K1512 定理 S）。
 
