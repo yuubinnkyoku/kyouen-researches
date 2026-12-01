@@ -1,0 +1,14 @@
+# Independent re-enumeration of pencil-family instances (w39.js prime / w39gf.js GF fields, blocking verified per instance, bad=0 everywhere).
+# Uniform per-root count (q^2+q)*(2^q-2); total = (q^3+q^2+q+1)*(q^2+q)*(2^q-2).
+q=2 (F2):    instances=        180 =  15 roots x    12   (6 x-root * 2)      raw_with0=        60
+q=3 (F3):    instances=      2,880 =  40 roots x    72   (12 * 6)           raw_with0=       792
+q=4 (GF4):   instances=     23,800 =  85 roots x   280   (20 * 14)          raw_with0=     5,320
+q=5 (F5):    instances=    140,400 = 156 roots x   900   (30 * 30)          raw_with0=    26,100
+q=7 (F7):    instances=  2,822,400 = 400 roots x 7,056   (56 * 126)         raw_with0= (a) (two full runs, each 2,822,400; keys0 dedup -> 175,175 = published X)
+q=8 (GF8):   instances= 10,698,480 = 585 roots x 18,288  (72 * 254)         raw_with0= 1,298,448; sort -u -> 612,872 = published X
+q=9 (GF9):   instances= 37,638,000 = 820 roots x 45,900   (90 * 510)        raw_with0= 4,085,100; sort -u -> 1,977,669 (K1500)
+# ERRATUM vs K1499: the q=8 instance count is a transcription corruption. K1499 item states "q=8: R0/R1 split 2,822,400+10,694,080"
+# and the w39 log lists "10,694,080" for q=8; measured correct total is 10,698,480 (585 uniform roots x 18,288; no such split).
+# 2,822,400 is q=7's total (mis-attributed), 10,694,080 is off by 3,600 from the true 10,698,480.
+# The q=7 figure in K1499 (2,822,400) is correct. X and all published n_i tables of K1499 are unaffected (verified:
+# q=7 X=175,175 and all 11 n_i values reproduced byte-exact; q=8 X=612,872 reproduced).
