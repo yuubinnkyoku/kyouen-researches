@@ -1,0 +1,19 @@
+q=4 (char 2^2)
+  field axioms (assoc/distrib/neg/inv, all triples): OK
+  |K| = 64 (expect q^3=64)
+  K group law kappa(p)kappa(p')=kappa(p+p'',x3+c2c0'-c0c2'): OK
+  K symplectic, fixes p0, trivial on X: OK
+  sigma_w = kappa(w2,-w0,1): OK
+  |L| = 60 (expect q(q^2-1)=60)
+  conj formula l kappa l^-1 = kappa(M^{-T}lin, x3): OK
+  |K cap L| = 1 (expect 1)
+  |N| (BFS, all q^3 transvection gens) = 3840 (expect q^4(q^2-1)=3840)
+  K and L subsets of N: OK
+  elementary lift words E12(a),E21(b) as tau-words (all a,b): OK
+  KL semidirect closure (samples): OK
+  all tau_u (u in H) symplectic, fix p0: OK
+  kappa word recipes R1/R2/R3: OK
+  #keys = 11 (expect 11), total pairs 3486 (expect C(q^3+q^2+q,2)=3486)
+  key sizes vs closed forms: OK
+  constructions (all unordered pairs, both orders on retry): 3486/3486 OK
+  => ALL OK (0.6s)

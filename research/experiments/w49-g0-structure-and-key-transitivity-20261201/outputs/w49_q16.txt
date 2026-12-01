@@ -1,0 +1,16 @@
+q=16 (char 2^4)
+  field axioms (assoc/distrib/neg/inv, all triples): OK
+  |K| = 4096 (expect q^3=4096)
+  K group law kappa(p)kappa(p')=kappa(p+p'',x3+c2c0'-c0c2'): OK
+  K symplectic, fixes p0, trivial on X: OK
+  sigma_w = kappa(w2,-w0,1): OK
+  |L| = 4080 (expect q(q^2-1)=4080)
+  conj formula l kappa l^-1 = kappa(M^{-T}lin, x3): OK
+  |K cap L| = 1 (expect 1)
+  elementary lift words E12(a),E21(b) as tau-words (all a,b): OK
+  KL semidirect closure (samples): OK
+  all tau_u (u in H) symplectic, fix p0: OK
+  kappa word recipes R1/R2/R3: OK
+  #keys found by sampling (full census skipped for q>=16): 35 (expect 35)
+  constructions (300 sampled pairs/key, both orders): 10500/10500 OK over 35 keys (1608903 tries)
+  => ALL OK (1.0s)
