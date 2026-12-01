@@ -1,0 +1,475 @@
+{
+ "S1_srg_parameters": {
+  "v": "(q + 1)*(q**2 + 1)",
+  "k": "q*(q + 1)",
+  "r": "q - 1",
+  "s": "-q - 1",
+  "f": "q*(q + 1)**2/2",
+  "g": "q*(q**2 + 1)/2",
+  "check_characteristic_poly": true,
+  "poly": "(-q + x + 1)*(q + x + 1)*(-q**2 - q + x)",
+  "matches_srg_poly": true,
+  "f_plus_g_eq_v_minus_1": true,
+  "trace_eq_0": true,
+  "f_g_integral_for_all_q": true
+ },
+ "S2_derived_counts": {
+  "quantities": {
+   "size": "m*(q**2 + 1)",
+   "perp_inside": "m*(q + 1) - q",
+   "perp_outside": "m*(q + 1)",
+   "degree_Delta": "(m - 1)*(q + 1)",
+   "edges_Delta": "m*(m - 1)*(q + 1)*(q**2 + 1)/2",
+   "triangles_per_edge": "m - 2",
+   "blocks_isotropic_lines": "(q + 1)*(q**2 + 1)",
+   "lines_per_point": "q + 1",
+   "blocks_through_pair": "0",
+   "noniso_lines": "q**4 + q**2",
+   "pairs_noncollinear": "m*(q**2 + 1)*(m*(q**2 + 1) - (m - 1)*(q + 1) - 1)/2",
+   "secant_pairs_noniso": "m*q*(q**2 + 1)*(m*(q - 1) + 1)/2",
+   "sum_j_n_j": "q**4 + q**2",
+   "sum_j_j_n_j": "m*q**2*(q**2 + 1)",
+   "eta_norm": "m*(q + 1)*(q**2 + 1)*(-m + q + 1)",
+   "chi_norm": "m*(q**2 + 1)",
+   "f": "q*(q + 1)**2/2",
+   "g": "q*(q**2 + 1)/2",
+   "v": "(q + 1)*(q**2 + 1)",
+   "complement_size": "(q**2 + 1)*(-m + q + 1)",
+   "q1_over_2_relation": "2*m - q - 1"
+  },
+  "integer_polynomial": {
+   "size": true,
+   "perp_inside": true,
+   "perp_outside": true,
+   "degree_Delta": true,
+   "edges_Delta": false,
+   "triangles_per_edge": true,
+   "blocks_isotropic_lines": true,
+   "lines_per_point": true,
+   "blocks_through_pair": true,
+   "noniso_lines": true,
+   "pairs_noncollinear": false,
+   "secant_pairs_noniso": false,
+   "sum_j_n_j": true,
+   "sum_j_j_n_j": true,
+   "eta_norm": true,
+   "chi_norm": true,
+   "f": false,
+   "g": false,
+   "v": true,
+   "complement_size": true,
+   "q1_over_2_relation": true
+  },
+  "integer_valued": {
+   "size": true,
+   "perp_inside": true,
+   "perp_outside": true,
+   "degree_Delta": true,
+   "edges_Delta": true,
+   "triangles_per_edge": true,
+   "blocks_isotropic_lines": true,
+   "lines_per_point": true,
+   "blocks_through_pair": true,
+   "noniso_lines": true,
+   "pairs_noncollinear": true,
+   "secant_pairs_noniso": true,
+   "sum_j_n_j": true,
+   "sum_j_j_n_j": true,
+   "eta_norm": true,
+   "chi_norm": true,
+   "f": true,
+   "g": true,
+   "v": true,
+   "complement_size": true,
+   "q1_over_2_relation": true
+  },
+  "all_integer_valued": true
+ },
+ "S3_calibration": {
+  "table": {
+   "q=3,m=2": {
+    "size": "20",
+    "perp_inside": "5",
+    "perp_outside": "8",
+    "degree_Delta": "4",
+    "edges_Delta": "40",
+    "triangles_per_edge": "0",
+    "blocks_isotropic_lines": "40",
+    "lines_per_point": "4",
+    "blocks_through_pair": "0",
+    "noniso_lines": "90",
+    "pairs_noncollinear": "150",
+    "secant_pairs_noniso": "150",
+    "sum_j_n_j": "90",
+    "sum_j_j_n_j": "180",
+    "eta_norm": "160",
+    "chi_norm": "20",
+    "f": "24",
+    "g": "15",
+    "v": "40",
+    "complement_size": "20",
+    "q1_over_2_relation": "0"
+   },
+   "q=5,m=2": {
+    "size": "52",
+    "perp_inside": "7",
+    "perp_outside": "12",
+    "degree_Delta": "6",
+    "edges_Delta": "156",
+    "triangles_per_edge": "0",
+    "blocks_isotropic_lines": "156",
+    "lines_per_point": "6",
+    "blocks_through_pair": "0",
+    "noniso_lines": "650",
+    "pairs_noncollinear": "1170",
+    "secant_pairs_noniso": "1170",
+    "sum_j_n_j": "650",
+    "sum_j_j_n_j": "1300",
+    "eta_norm": "1248",
+    "chi_norm": "52",
+    "f": "90",
+    "g": "65",
+    "v": "156",
+    "complement_size": "104",
+    "q1_over_2_relation": "-2"
+   },
+   "q=5,m=3": {
+    "size": "78",
+    "perp_inside": "13",
+    "perp_outside": "18",
+    "degree_Delta": "12",
+    "edges_Delta": "468",
+    "triangles_per_edge": "1",
+    "blocks_isotropic_lines": "156",
+    "lines_per_point": "6",
+    "blocks_through_pair": "0",
+    "noniso_lines": "650",
+    "pairs_noncollinear": "2535",
+    "secant_pairs_noniso": "2535",
+    "sum_j_n_j": "650",
+    "sum_j_j_n_j": "1950",
+    "eta_norm": "1404",
+    "chi_norm": "78",
+    "f": "90",
+    "g": "65",
+    "v": "156",
+    "complement_size": "78",
+    "q1_over_2_relation": "0"
+   },
+   "q=7,m=2": {
+    "size": "100",
+    "perp_inside": "9",
+    "perp_outside": "16",
+    "degree_Delta": "8",
+    "edges_Delta": "400",
+    "triangles_per_edge": "0",
+    "blocks_isotropic_lines": "400",
+    "lines_per_point": "8",
+    "blocks_through_pair": "0",
+    "noniso_lines": "2450",
+    "pairs_noncollinear": "4550",
+    "secant_pairs_noniso": "4550",
+    "sum_j_n_j": "2450",
+    "sum_j_j_n_j": "4900",
+    "eta_norm": "4800",
+    "chi_norm": "100",
+    "f": "224",
+    "g": "175",
+    "v": "400",
+    "complement_size": "300",
+    "q1_over_2_relation": "-4"
+   },
+   "q=7,m=3": {
+    "size": "150",
+    "perp_inside": "17",
+    "perp_outside": "24",
+    "degree_Delta": "16",
+    "edges_Delta": "1200",
+    "triangles_per_edge": "1",
+    "blocks_isotropic_lines": "400",
+    "lines_per_point": "8",
+    "blocks_through_pair": "0",
+    "noniso_lines": "2450",
+    "pairs_noncollinear": "9975",
+    "secant_pairs_noniso": "9975",
+    "sum_j_n_j": "2450",
+    "sum_j_j_n_j": "7350",
+    "eta_norm": "6000",
+    "chi_norm": "150",
+    "f": "224",
+    "g": "175",
+    "v": "400",
+    "complement_size": "250",
+    "q1_over_2_relation": "-2"
+   },
+   "q=7,m=4": {
+    "size": "200",
+    "perp_inside": "25",
+    "perp_outside": "32",
+    "degree_Delta": "24",
+    "edges_Delta": "2400",
+    "triangles_per_edge": "2",
+    "blocks_isotropic_lines": "400",
+    "lines_per_point": "8",
+    "blocks_through_pair": "0",
+    "noniso_lines": "2450",
+    "pairs_noncollinear": "17500",
+    "secant_pairs_noniso": "17500",
+    "sum_j_n_j": "2450",
+    "sum_j_j_n_j": "9800",
+    "eta_norm": "6400",
+    "chi_norm": "200",
+    "f": "224",
+    "g": "175",
+    "v": "400",
+    "complement_size": "200",
+    "q1_over_2_relation": "0"
+   },
+   "q=9,m=5": {
+    "size": "410",
+    "perp_inside": "41",
+    "perp_outside": "50",
+    "degree_Delta": "40",
+    "edges_Delta": "8200",
+    "triangles_per_edge": "3",
+    "blocks_isotropic_lines": "820",
+    "lines_per_point": "10",
+    "blocks_through_pair": "0",
+    "noniso_lines": "6642",
+    "pairs_noncollinear": "75645",
+    "secant_pairs_noniso": "75645",
+    "sum_j_n_j": "6642",
+    "sum_j_j_n_j": "33210",
+    "eta_norm": "20500",
+    "chi_norm": "410",
+    "f": "450",
+    "g": "369",
+    "v": "820",
+    "complement_size": "410",
+    "q1_over_2_relation": "0"
+   },
+   "q=11,m=6": {
+    "size": "732",
+    "perp_inside": "61",
+    "perp_outside": "72",
+    "degree_Delta": "60",
+    "edges_Delta": "21960",
+    "triangles_per_edge": "4",
+    "blocks_isotropic_lines": "1464",
+    "lines_per_point": "12",
+    "blocks_through_pair": "0",
+    "noniso_lines": "14762",
+    "pairs_noncollinear": "245586",
+    "secant_pairs_noniso": "245586",
+    "sum_j_n_j": "14762",
+    "sum_j_j_n_j": "88572",
+    "eta_norm": "52704",
+    "chi_norm": "732",
+    "f": "792",
+    "g": "671",
+    "v": "1464",
+    "complement_size": "732",
+    "q1_over_2_relation": "0"
+   },
+   "q=13,m=7": {
+    "size": "1190",
+    "perp_inside": "85",
+    "perp_outside": "98",
+    "degree_Delta": "84",
+    "edges_Delta": "49980",
+    "triangles_per_edge": "5",
+    "blocks_isotropic_lines": "2380",
+    "lines_per_point": "14",
+    "blocks_through_pair": "0",
+    "noniso_lines": "28730",
+    "pairs_noncollinear": "657475",
+    "secant_pairs_noniso": "657475",
+    "sum_j_n_j": "28730",
+    "sum_j_j_n_j": "201110",
+    "eta_norm": "116620",
+    "chi_norm": "1190",
+    "f": "1274",
+    "g": "1105",
+    "v": "2380",
+    "complement_size": "1190",
+    "q1_over_2_relation": "0"
+   },
+   "q=7,m=8": {
+    "size": "400",
+    "perp_inside": "57",
+    "perp_outside": "64",
+    "degree_Delta": "56",
+    "edges_Delta": "11200",
+    "triangles_per_edge": "6",
+    "blocks_isotropic_lines": "400",
+    "lines_per_point": "8",
+    "blocks_through_pair": "0",
+    "noniso_lines": "2450",
+    "pairs_noncollinear": "68600",
+    "secant_pairs_noniso": "68600",
+    "sum_j_n_j": "2450",
+    "sum_j_j_n_j": "19600",
+    "eta_norm": "0",
+    "chi_norm": "400",
+    "f": "224",
+    "g": "175",
+    "v": "400",
+    "complement_size": "0",
+    "q1_over_2_relation": "8"
+   }
+  },
+  "non_integral_entries": [],
+  "discriminating": [],
+  "verdict": "no discriminant"
+ },
+ "S4_no_quadratic_refinement": {
+  "q=3": {
+   "unknowns": 10,
+   "equations": 16,
+   "rank": 10,
+   "augmented_rank": 11,
+   "inconsistent": true,
+   "solution_set_empty": true
+  },
+  "q=5": {
+   "unknowns": 10,
+   "equations": 16,
+   "rank": 10,
+   "augmented_rank": 11,
+   "inconsistent": true,
+   "solution_set_empty": true
+  },
+  "q=7": {
+   "unknowns": 10,
+   "equations": 16,
+   "rank": 10,
+   "augmented_rank": 11,
+   "inconsistent": true,
+   "solution_set_empty": true
+  },
+  "q=9": {
+   "unknowns": 10,
+   "equations": 16,
+   "rank": 10,
+   "augmented_rank": 11,
+   "inconsistent": true,
+   "solution_set_empty": true
+  },
+  "argument": "A quadratic form q on V has symmetric polar form B_q(x,y)=q(x+y)-q(x)-q(y). A symplectic (alternating) form B satisfies B(x,y)=-B(y,x), so B symmetric forces B=0 in odd characteristic. Hence no nonzero alternating form has a quadratic refinement over F_q, q odd: the square-class / tangency structure that Segre's proof uses for H(3,q^2) does not exist for W(3,q).",
+  "hermitian_contrast": "For H(3,q^2) (q odd) the F_q-bilinear form Tr_{q^2/q}(h(x,y)) is symmetric AND non-alternating, and Q(x)=Tr_{q^2/q}(x^{q+1}) is a genuine quadratic refinement: Q(x+y)-Q(x)-Q(y)=Tr(h(x,y))+Tr(h(y,x)) with q(x^{q+1}) structure. So the Hermitian geometry is, over F_q, an orthogonal geometry: this is the refinement Segre uses."
+ },
+ "S5_krein": {
+  "q=3": {
+   "multiplicities": [
+    1,
+    24,
+    15
+   ],
+   "krein_rows": {
+    "q^0_0*": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "q^0_1*": [
+     0.0,
+     1.0,
+     -0.0
+    ],
+    "q^0_2*": [
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "q^1_0*": [
+     0.0,
+     1.0,
+     -0.0
+    ],
+    "q^1_1*": [
+     24.0,
+     14.666667,
+     13.333333
+    ],
+    "q^1_2*": [
+     -0.0,
+     8.333333,
+     10.666667
+    ],
+    "q^2_0*": [
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "q^2_1*": [
+     -0.0,
+     8.333333,
+     10.666667
+    ],
+    "q^2_2*": [
+     15.0,
+     6.666667,
+     3.333333
+    ]
+   },
+   "v": 40,
+   "note": "entry k of each list is the Krein parameter q^k_{ij} * v/v"
+  },
+  "q=5": {
+   "multiplicities": [
+    1,
+    90,
+    65
+   ],
+   "krein_rows": {
+    "q^0_0*": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "q^0_1*": [
+     -0.0,
+     1.0,
+     -0.0
+    ],
+    "q^0_2*": [
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "q^1_0*": [
+     -0.0,
+     1.0,
+     -0.0
+    ],
+    "q^1_1*": [
+     90.0,
+     55.2,
+     46.8
+    ],
+    "q^1_2*": [
+     -0.0,
+     33.8,
+     43.2
+    ],
+    "q^2_0*": [
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "q^2_1*": [
+     -0.0,
+     33.8,
+     43.2
+    ],
+    "q^2_2*": [
+     65.0,
+     31.2,
+     20.8
+    ]
+   },
+   "v": 156,
+   "note": "entry k of each list is the Krein parameter q^k_{ij} * v/v"
+  }
+ }
+}

@@ -142,44 +142,54 @@ def S3():
 
 
 def S4():
-    """No quadratic form over F_q (q odd) has an alternating nonzero polar form."""
+    """No quadratic form over F_q (q odd) has an alternating nonzero polar form.
+
+    A quadratic form Q(x) = sum_{i<=j} c_ij x_i x_j has polar form
+        B_Q(x,y) = Q(x+y) - Q(x) - Q(y),
+    which is SYMMETRIC.  Evaluating on the standard basis:
+        B_Q(e_i,e_j) = c_ij  (i<j),   B_Q(e_i,e_i) = 2 c_ii,
+    while the symplectic form satisfies B(e_i,e_i) = 0 and B(e_i,e_j) = -B(e_j,e_i).
+    So c_ij = B(e_i,e_j) = -B(e_i,e_j) forces c_ij = 0, and then B(e_i,e_j) = 0,
+    contradicting B(e_0,e_1) = 1.  We verify the linear system is inconsistent.
+    """
     out = {}
-    for qq in (3, 5, 7):
-        pts = [v for v in itertools.product(range(qq), repeat=4)]
+    idx = [(i, j) for i in range(4) for j in range(i, 4)]
+    for qq in (3, 5, 7, 9):
         Bm = lambda x, y: (x[0] * y[1] - x[1] * y[0] + x[2] * y[3] - x[3] * y[2]) % qq
-        # unknown quadratic form q(x) = sum_{i<=j} c_ij x_i x_j
-        idx = [(i, j) for i in range(4) for j in range(i, 4)]
         c = sp.symbols(f"c0:{len(idx)}")
-        # polar form of q: q(x+y)-q(x)-q(y)
-        def qf(x, cs):
-            return sum(cs[t] * x[i] * x[j] for t, (i, j) in enumerate(idx))
-        rows = []
-        rhs = []
-        for a in range(len(pts)):
-            for b in range(a, len(pts)):
-                x, y = pts[a], pts[b]
-                expr = sp.expand(qf(tuple(x[i] + y[i] for i in range(4)), c) - qf(x, c) - qf(y, c))
-                p = sp.Poly(expr, *c)
-                row = [p.coeff_monomial(ci) for ci in c]
+        rows, rhs = [], []
+        for a in range(4):
+            for b in range(4):
+                e1 = tuple(1 if t == a else 0 for t in range(4))
+                e2 = tuple(1 if t == b else 0 for t in range(4))
+                # B_Q(e_a,e_b) is symmetric in a,b and equals c_ab (a<b) / 2c_aa (a=b)
+                row = [0] * len(idx)
+                row[idx.index((min(a, b), max(a, b)))] = 2 if a == b else 1
                 rows.append(row)
-                rhs.append(Bm(x, y))
+                rhs.append(Bm(e1, e2))
         A = sp.Matrix(rows)
         bb = sp.Matrix(rhs)
         sol = sp.linsolve((A, bb), *c)
-        empty = (sol == sp.EmptySet)
         out[f"q={qq}"] = {
             "unknowns": len(c),
             "equations": len(rows),
-            "solution_set_empty": empty,
-            "all_coefficients_forced_zero":
-                (not empty) and all(sp.simplify(s) == 0 for s in next(iter(sol))),
+            "rank": A.rank(),
+            "augmented_rank": A.row_join(bb).rank(),
+            "inconsistent": A.rank() != A.row_join(bb).rank(),
+            "solution_set_empty": sol == sp.EmptySet,
         }
     out["argument"] = (
         "A quadratic form q on V has symmetric polar form B_q(x,y)=q(x+y)-q(x)-q(y). "
-        "A symplectic (alternating) form B satisfies B(x,y)=-B(y,x) and B(x,x)=0, so B "
-        "symmetric forces B=0 in odd characteristic. Hence no nonzero alternating form "
-        "has a quadratic refinement over F_q, q odd: the square-class / tangency "
-        "structure that Segre's proof uses for H(3,q^2) does not exist for W(3,q).")
+        "A symplectic (alternating) form B satisfies B(x,y)=-B(y,x), so B symmetric "
+        "forces B=0 in odd characteristic. Hence no nonzero alternating form has a "
+        "quadratic refinement over F_q, q odd: the square-class / tangency structure "
+        "that Segre's proof uses for H(3,q^2) does not exist for W(3,q).")
+    out["hermitian_contrast"] = (
+        "For H(3,q^2) (q odd) the F_q-bilinear form Tr_{q^2/q}(h(x,y)) is symmetric "
+        "AND non-alternating, and Q(x)=Tr_{q^2/q}(x^{q+1}) is a genuine quadratic "
+        "refinement: Q(x+y)-Q(x)-Q(y)=Tr(h(x,y))+Tr(h(y,x)) with q(x^{q+1}) structure. "
+        "So the Hermitian geometry is, over F_q, an orthogonal geometry: this is the "
+        "refinement Segre uses.")
     return out
 
 
