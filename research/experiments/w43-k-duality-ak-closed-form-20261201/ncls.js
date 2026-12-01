@@ -3,8 +3,10 @@ const fs=require('fs');
 const q=parseInt(process.argv[2]);
 const keysFile=process.argv[3], orbFile=process.argv[4];
 // published n_i (K1499) in rep order of orbit file
-const pub = {5:[165,0,0,150,615,615,150,454,454],
-             7:[3955,0,0,1638,8869,8869,8869,1638,4058,4058,4058]}[q];
+const pub = {4:[14,0,0,31,107,107,107,31,115,115,115],
+             5:[165,0,0,150,615,615,150,454,454],
+             7:[3955,0,0,1638,8869,8869,8869,1638,4058,4058,4058],
+             8:[13794,0,0,4539,27411,27411,27411,27411,27411,27411,27411,4539,10699,10699,10699,10699,10699,10699,10699]}[q];
 const reps=[];
 for(const line of fs.readFileSync(orbFile,'utf8').trim().split('\n')){
   const m=line.match(/^REP (\d+),(\d+) SIZE (\d+)$/);
