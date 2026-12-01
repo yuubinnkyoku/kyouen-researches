@@ -1,0 +1,17 @@
+PASS SANITY_SL2SIZE :: q=3 got 24 expect 24
+PASS SANITY_SYMP :: q=3
+PASS T1_KAPPAKILL :: q=3
+PASS T2_UNIFORM :: q=3 checks=576
+PASS T3_STABSTRUCT :: q=3
+PASS T4_FAMILY :: q=3
+PASS T5_NORMALIZER :: q=3 |N|=54 expected=54
+PASS T5B_KPRIME_CENTRALIZES :: q=3
+PASS T5C_CENTRALIZER :: q=3 |C|=54 expected=54
+PASS T6_ORBSEP_NORMALIZER :: q=3 checks=324
+PASS T6B_ORBSEP_FULL :: q=3
+PASS T7_UNORD :: q=3
+PASS T8_STAB_E1 :: q=3 |Stab(e1)|=24 expect 24
+PASS T8_STAB_E2 :: q=3 |Stab(e2)|=54 expect 54
+PASS T9_P3_FACTOR :: q=3
+q=3 done in 0.0s (all pass so far)
+ALL PASS
