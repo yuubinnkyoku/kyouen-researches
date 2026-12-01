@@ -11,7 +11,7 @@ aliases:
 - BLP Question 9.1 is open
 relations:
 - type: extends
-  target: K1511
+  target: K1514
   note: E の下限 17 を blocking から 24 に改善し、上限もキャップ補正で与える
 - type: related
   target: K1513

@@ -11,7 +11,7 @@ aliases:
 - Segre 1965 as the model for a W(3,q) constraint
 relations:
 - type: related
-  target: K1516
+  target: K1520
   note: 数え上げ・線形では解けないことの証明。本項目は代数的障害の探索状況をまとめる
 - type: related
   target: K1515
@@ -33,7 +33,7 @@ artifacts:
   role: verifier
   note: ker(A) = −(q+1) 固有空間であること（q=3,5,7）と mod p の階数
 scope: W(3,q)（q 奇数）の m-ovoid の存在条件についての文献状況と、考えられる代数的障害の所在。q=3,5,7 の具体値と、H(3,q²)・Q⁻(5,q) での先行する障害定理との比較。
-evidence: 文献の原文確認（OA 版・出版社版）：(1) BLP 2009 の abstract は「q 奇数の W(3,q) で全ての偶数 m の m-ovoid を構成し、(q+1)/2-ovoid も構成する」。よって (q+1)/2 が奇数になる q ≡ 1 (mod 4) では奇数 m の m-ovoid が存在する（q=5→m=3、q=9→m=5、q=13→m=7）。「奇数 m が障害」という言い方は誤り。(2) Cossidente–Culbert–Ebert–Marino FFA 14 (2008) は「odd q の W_3(q) が指数的に多くの (q+1)/2-ovoid を持つ」ことを示す。したがって q=5 の 3-ovoid（本 repo の 605,800,000 個）は存在自体が既知で、我々が主張できるのは個数・完全分類のみ。(3) 一貫する予想の形は「m-ovoid が存在するのは m が偶数、または m = (q+1)/2、または（q 偶数の）m=1 の場合に限る」。q=7 では (q+1)/2 = 4 なので m=3 はこの形に入らず、非存在が予想される（BLP Q9.1 は「q>5 の奇素数冪で 3-ovoid は存在するか」）。(4) Thas 1981（Geom. Dedicata 10, 135–143）が W(2n+1,q) の 1-ovoid を n=1 かつ q 偶数のときに限ることを示す。m>1 への拡張を試みた文献は見つからない。(5) m-ovoid と i-tight set の交わりは mi 点（BLP JCTA 114 (2007)）— m について線形な恒等式なので K1516 の ghost で満たされ、障害にならない。(6) rank 2 の非存在定理は存在しない：De Beule–Mannaert–Smaldore EJC 2024 Thm 1.1 は r ≥ 3 を仮定し Remark 1.3 で W(3,q) を退化場合として除外、Bamberg–Bishnoi–Ihringer–Ravi 2024 の Cor 1.2 は W(3,7) で m < 0.126 となり空虚、Bamberg–Lansdown の Krein パラメータ消失は位数 (s,s²) を要し W(3,q) の (q,q) は対象外。よって W(3,q) の m-ovoid について published な非存在定理は Thas の m=1 以外に一つも無い。(7) 先行する rank 2 の算術的障害：H(3,q²) では Segre 1965 が q 奇数で m = (q+1)/2 を強制（unital を使う）、Q⁻(5,q) では Gavrilyuk–Metsch–Pavese 2021 が m についての modular equality を与える。W(3,q) についてはその種の等式は記録がない。W(3,7) の接続行列の rank は mod p（p ≤ 71）でも 225 のままで、mod p の障害も無い（spectrum_report.json）。
+evidence: 文献の原文確認（OA 版・出版社版）：(1) BLP 2009 の abstract は「q 奇数の W(3,q) で全ての偶数 m の m-ovoid を構成し、(q+1)/2-ovoid も構成する」。よって (q+1)/2 が奇数になる q ≡ 1 (mod 4) では奇数 m の m-ovoid が存在する（q=5→m=3、q=9→m=5、q=13→m=7）。「奇数 m が障害」という言い方は誤り。(2) Cossidente–Culbert–Ebert–Marino FFA 14 (2008) は「odd q の W_3(q) が指数的に多くの (q+1)/2-ovoid を持つ」ことを示す。したがって q=5 の 3-ovoid（本 repo の 605,800,000 個）は存在自体が既知で、我々が主張できるのは個数・完全分類のみ。(3) 一貫する予想の形は「m-ovoid が存在するのは m が偶数、または m = (q+1)/2、または（q 偶数の）m=1 の場合に限る」。q=7 では (q+1)/2 = 4 なので m=3 はこの形に入らず、非存在が予想される（BLP Q9.1 は「q>5 の奇素数冪で 3-ovoid は存在するか」）。(4) Thas 1981（Geom. Dedicata 10, 135–143）が W(2n+1,q) の 1-ovoid を n=1 かつ q 偶数のときに限ることを示す。m>1 への拡張を試みた文献は見つからない。(5) m-ovoid と i-tight set の交わりは mi 点（BLP JCTA 114 (2007)）— m について線形な恒等式なので K1520 の ghost で満たされ、障害にならない。(6) rank 2 の非存在定理は存在しない：De Beule–Mannaert–Smaldore EJC 2024 Thm 1.1 は r ≥ 3 を仮定し Remark 1.3 で W(3,q) を退化場合として除外、Bamberg–Bishnoi–Ihringer–Ravi 2024 の Cor 1.2 は W(3,7) で m < 0.126 となり空虚、Bamberg–Lansdown の Krein パラメータ消失は位数 (s,s²) を要し W(3,q) の (q,q) は対象外。よって W(3,q) の m-ovoid について published な非存在定理は Thas の m=1 以外に一つも無い。(7) 先行する rank 2 の算術的障害：H(3,q²) では Segre 1965 が q 奇数で m = (q+1)/2 を強制（unital を使う）、Q⁻(5,q) では Gavrilyuk–Metsch–Pavese 2021 が m についての modular equality を与える。W(3,q) についてはその種の等式は記録がない。W(3,7) の接続行列の rank は mod p（p ≤ 71）でも 225 のままで、mod p の障害も無い（spectrum_report.json）。
 ---
 
 # 障害は「奇数 m」ではない
@@ -85,11 +85,11 @@ m-ovoid of W(3,q) が存在するのは
 - **`Q⁻(5,q)`（Gavrilyuk–Metsch–Pavese 2021）**: `m` についての modular equality（固有値重複度の
   整数性から来る）で多くの `m` を排除。**`W(3,q)` 版は記録がない** — 最も見込みのある未開拓の枠。
 - **tight set との交わり**（BLP JCTA 2007: m-ovoid と i-tight set は `mi` 点で交わる）は
-  `m` について線形な恒等式なので、K1516 の ghost が満たしてしまう。障害にならない。
+  `m` について線形な恒等式なので、K1520 の ghost が満たしてしまう。障害にならない。
 
 ## 5. 我々の側の障害（再掲）
 
-- K1516: 数え上げ・LP・階数・スペクトルは原理的に不可（ghost が全条件を満たし、m=0 は偶奇依存）。
+- K1520: 数え上げ・LP・階数・スペクトルは原理的に不可（ghost が全条件を満たし、m=0 は偶奇依存）。
 - `W(3,7)` の接続行列の rank は mod `p`（`p ≤ 71`）でも 225 のままなので **mod p の障害も無い**
   （`spectrum_report.json`）。`ker A` はちょうど `−(q+1)` 固有空間（q=3,5,7 で確認）。
 
