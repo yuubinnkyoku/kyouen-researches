@@ -71,8 +71,7 @@ w76 定理 C の R/|G| と吸収目録を代入。目録の閉性:
 
 ## 限界・備考
 
-- PSL 軌道の N_exact^PSL には主張しない（次課題:
-  K1542 の G_split との接続）。
+- N_exact^PSL は K1553（w80）で全称閉形式として解決済み（PSL 分裂則・D12 非対称性・S4/S5 降下条件込み）。
 - 補題 5 の subfield/例外群の存在条件は Dickson 分類依存
   （補題 2・4 は Dickson なしで自立）。
 - 標準 11×11 空盤・closure class は全時点 UNKNOWN・verdict 不消費。
