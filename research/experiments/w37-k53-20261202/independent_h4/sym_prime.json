@@ -1,0 +1,233 @@
+{
+ "geometry": {
+  "n_points": 400,
+  "n_lines": 400,
+  "per_line": 8,
+  "per_point": 8,
+  "incidences": 3200
+ },
+ "prime_order_classes": [
+  {
+   "name": "p2_noncentral",
+   "note": "V_+ = <e1,f1>, V_- = <e2,f2>, both hyperbolic planes",
+   "order": 2,
+   "trivial_on_points": false,
+   "n_orbits": 208,
+   "orbit_sizes": [
+    1,
+    2
+   ],
+   "n_fixed": 16,
+   "real_relaxation_infeasible_proved": false,
+   "orbit01_feasible": false,
+   "solver_status": 2,
+   "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "seconds": 5.24
+  },
+  {
+   "name": "p2_minusI",
+   "note": "central: acts trivially on points, no information",
+   "order": 2,
+   "trivial_on_points": true,
+   "n_orbits": 400,
+   "orbit_sizes": [
+    1
+   ],
+   "n_fixed": 400,
+   "real_relaxation_infeasible_proved": false,
+   "orbit01_feasible": false,
+   "solver_status": 1,
+   "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+   "seconds": 61.82
+  },
+  {
+   "name": "p3_1+1|2",
+   "note": "V_w=<e1>, V_w2=<f1>, V_1=<e2,f2> nondegenerate",
+   "order": 3,
+   "trivial_on_points": false,
+   "n_orbits": 140,
+   "orbit_sizes": [
+    1,
+    3
+   ],
+   "n_fixed": 10,
+   "real_relaxation_infeasible_proved": false,
+   "orbit01_feasible": false,
+   "solver_status": 2,
+   "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "seconds": 59.52
+  },
+  {
+   "name": "p3_2+2",
+   "note": "V_w=<e1,e2>, V_w2=<f1,f2>, V_1=0",
+   "order": 3,
+   "trivial_on_points": false,
+   "n_orbits": 144,
+   "orbit_sizes": [
+    1,
+    3
+   ],
+   "n_fixed": 16,
+   "real_relaxation_infeasible_proved": false,
+   "orbit01_feasible": false,
+   "solver_status": 2,
+   "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "seconds": 0.28
+  },
+  {
+   "name": "p5_singer",
+   "note": "orbit size 5, no fixed points",
+   "order": 5,
+   "trivial_on_points": false,
+   "n_orbits": 80,
+   "orbit_sizes": [
+    5
+   ],
+   "n_fixed": 0,
+   "real_relaxation_infeasible_proved": false,
+   "orbit01_feasible": false,
+   "solver_status": 2,
+   "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "seconds": 11.47
+  },
+  {
+   "name": "p7_2_2",
+   "note": "nilpotent type [2,2], 8 fixed points",
+   "order": 7,
+   "trivial_on_points": false,
+   "n_orbits": 64,
+   "orbit_sizes": [
+    1,
+    7
+   ],
+   "n_fixed": 8,
+   "real_relaxation_infeasible_proved": false,
+   "orbit01_feasible": false,
+   "solver_status": 2,
+   "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "seconds": 0.1,
+   "nilpotent_type": "[2,2]"
+  },
+  {
+   "name": "p7_4",
+   "note": "nilpotent type [4], 1 fixed points",
+   "order": 7,
+   "trivial_on_points": false,
+   "n_orbits": 58,
+   "orbit_sizes": [
+    1,
+    7
+   ],
+   "n_fixed": 1,
+   "real_relaxation_infeasible_proved": false,
+   "orbit01_feasible": false,
+   "solver_status": 2,
+   "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "seconds": 0.07,
+   "nilpotent_type": "[4]"
+  },
+  {
+   "name": "p7_transvection",
+   "note": "explicit elation tau_a; fixes the 57 points of a^perp",
+   "order": 7,
+   "trivial_on_points": false,
+   "n_orbits": 106,
+   "orbit_sizes": [
+    1,
+    7
+   ],
+   "n_fixed": 57,
+   "real_relaxation_infeasible_proved": false,
+   "orbit01_feasible": false,
+   "solver_status": 2,
+   "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "seconds": 0.27,
+   "nilpotent_type": "[2,1,1]"
+  }
+ ],
+ "nontrivial_classes": 7,
+ "all_nontrivial_infeasible": true,
+ "all_nontrivial_real_infeasible_proved": false,
+ "covered_fixed_point_counts": [
+  0,
+  1,
+  8,
+  10,
+  16,
+  57
+ ],
+ "spread": {
+  "n_lines": 50,
+  "covers_all": true,
+  "lines": [
+   3,
+   11,
+   16,
+   26,
+   35,
+   42,
+   44,
+   54,
+   57,
+   70,
+   74,
+   86,
+   97,
+   103,
+   110,
+   118,
+   121,
+   137,
+   147,
+   148,
+   160,
+   165,
+   173,
+   183,
+   191,
+   203,
+   207,
+   211,
+   223,
+   238,
+   243,
+   247,
+   258,
+   263,
+   271,
+   281,
+   289,
+   301,
+   306,
+   314,
+   317,
+   333,
+   343,
+   344,
+   351,
+   364,
+   368,
+   380,
+   391,
+   397
+  ]
+ },
+ "spread_classes": {
+  "orbit01_feasible": false,
+  "lambda": 0.37499999999999956,
+  "lambda_spread": 1.942890293094024e-15,
+  "residual_H1": 1.0658141036401503e-14,
+  "rank": 50,
+  "H2_residual": 1.8750000000000036
+ },
+ "involution_structure": {
+  "n_fixed": 16,
+  "n_V_plus": 8,
+  "n_V_minus": 8,
+  "n_invariant_lines": 64,
+  "lines_through_point": 8,
+  "all_through_point_invariant": true,
+  "each_meets_V_minus_once": true
+ },
+ "total_seconds": 342.7
+}

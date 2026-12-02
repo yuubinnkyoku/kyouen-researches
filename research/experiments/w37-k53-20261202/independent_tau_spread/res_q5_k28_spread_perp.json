@@ -1,0 +1,26 @@
+{
+ "q": 5,
+ "k": 28,
+ "variant": "spread_perp",
+ "seed": 0,
+ "num_workers": 2,
+ "time_limit": 480.0,
+ "status": "INFEASIBLE",
+ "wall_sec": 374.9,
+ "build_sec": 0.09,
+ "conflicts": 30955,
+ "branches": 1318262,
+ "booleans": 156,
+ "aux_int_vars": 156,
+ "spreads_used": 40,
+ "num_spreads_available": 40,
+ "rows": {
+  "cover": 156,
+  "cap": 156,
+  "card": 1,
+  "sym": 2,
+  "aux": 156,
+  "spread": 40,
+  "perp": 156
+ }
+}

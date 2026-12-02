@@ -1,0 +1,47 @@
+{
+ "A": [
+  1,
+  2,
+  5,
+  6
+ ],
+ "cap": 32,
+ "n_vertices": 196,
+ "n_rows": 2724,
+ "cap_check_seconds": 63.3,
+ "cap_status": 2,
+ "cap_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+ "cap_feasible": false,
+ "cap_f": null
+}
+{
+ "A": [
+  1,
+  2,
+  5,
+  6
+ ],
+ "cap": 32,
+ "n_vertices": 196,
+ "n_rows": 2724,
+ "cap_check_seconds": 63.3,
+ "cap_status": 2,
+ "cap_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+ "cap_feasible": false,
+ "cap_f": null,
+ "opt_seconds": 219.7,
+ "opt_status": 0,
+ "opt_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "opt_dual_bound": -28.999999999999993,
+ "opt_primal": 29,
+ "opt_primal_independent": true,
+ "opt_primal_per_level": {
+  "1": 8,
+  "2": 7,
+  "5": 8,
+  "6": 6
+ },
+ "f_exact": 29
+}
+ 29
+}

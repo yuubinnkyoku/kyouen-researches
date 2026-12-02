@@ -1,0 +1,52 @@
+q=5: n=100, levels=[1, 2, 3, 4], degrees=[19, 24]
+  f((1,)) = 6  (cap 6)  0.0s
+  f((2,)) = 6  (cap 6)  0.0s
+  f((3,)) = 6  (cap 6)  0.1s
+  f((4,)) = 6  (cap 6)  0.1s
+  f((1, 2)) = 12  (cap 12)  0.1s
+  f((1, 3)) = 12  (cap 12)  0.1s
+  f((1, 4)) = 12  (cap 12)  0.2s
+  f((2, 3)) = 12  (cap 12)  0.2s
+  f((2, 4)) = 12  (cap 12)  0.2s
+  f((3, 4)) = 12  (cap 12)  0.3s
+  f((1, 2, 3)) = 15  (cap 18)  3.1s
+  f((1, 2, 4)) = 15  (cap 18)  5.8s
+  f((1, 3, 4)) = 15  (cap 18)  8.9s
+  f((2, 3, 4)) = 15  (cap 18)  11.7s
+  f((1, 2, 3, 4)) = 16  (cap 24)  41.7s
+  alpha(H'(5)) = 16   (68.2s)
+{
+ "q": 5,
+ "n": 100,
+ "levels": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "cap_per_level": 6,
+ "f": {
+  "1": 6,
+  "2": 6,
+  "3": 6,
+  "4": 6,
+  "1,2": 12,
+  "1,3": 12,
+  "1,4": 12,
+  "2,3": 12,
+  "2,4": 12,
+  "3,4": 12,
+  "1,2,3": 15,
+  "1,2,4": 15,
+  "1,3,4": 15,
+  "2,3,4": 15,
+  "1,2,3,4": 16
+ },
+ "alpha_full": 16,
+ "alpha_full_status": "status=0 Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "lp_bound_proper": "20",
+ "lp_bound_proper_float": 20.0,
+ "lp_singletons": 24,
+ "ratio_alpha_over_lp": 0.8,
+ "seconds": 68.27
+}
