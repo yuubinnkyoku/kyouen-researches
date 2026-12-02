@@ -192,4 +192,3 @@ outputs/w70_identity_table.txt に機械生成されている
 - G_split の per-orbit 判定（どの cross-ratio 類が分裂するか）は
   k=4 では K1538 P4 が既に全称で解決済み。k ≥ 5 の per-orbit
   分裂判定は引き続き open（本項は個数の閉形式を与える）。
-

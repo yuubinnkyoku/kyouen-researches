@@ -51,4 +51,3 @@ f_unip/f_split_d/f_non_d は K1541 と同一）:
 - k ≥ 5 の per-orbit 分裂判定（cross-ratio 類の一般化）は open。
 - 標準 11×11 空盤・19 roots・二石 root {60,27}・第三手 {100,108} の
   verdict は不消費（全時点 UNKNOWN）。
-

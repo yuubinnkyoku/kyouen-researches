@@ -77,4 +77,3 @@ verdict は不消費（全時点 UNKNOWN）。
 - H 内 4 点族（nExt ≥ 1・part211 q=9 残差）への再接続
 - r 人対戦・d 次元版・Grundy・極大配置（元の優先課題）
 - base.js SS 異常の再監査（w69 §7 引き継ぎ）
-
