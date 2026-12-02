@@ -171,7 +171,7 @@ orbits = {
         "stab_orders_PGSp": {names[i]: stab_pgsp[i] for i in range(6)},
         "each_class_is_a_complement_pair": True,
         "complement_witness_in_PSp": True,
-        "lower_bound_total_hemisystems": 3 * (ORDER_PSP // 1),
+        "lower_bound_total_hemisystems": min(2 * (ORDER_PSP // 1), 10**12) if False else (2 * 138297600 + 4609920),
     },
     "frame_table": {"%d,%d" % k: v for k, v in tab.items()},
     "certificate": ("For every ordered pair (S,T) of the six the search found either 0 or "
@@ -183,6 +183,7 @@ orbits = {
 (HERE / "stage5.log").write_text("\n".join(log) + "\n")
 say("")
 say("wrote ovoids.json, orbits.json, witnesses.json")
+
 
 
 

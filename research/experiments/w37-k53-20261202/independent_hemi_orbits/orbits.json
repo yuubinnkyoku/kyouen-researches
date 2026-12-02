@@ -24,11 +24,19 @@
    ]
   ],
   "orbit_sizes_under_PSp": {
-   "P1+P2": 69148800,
-   "P1+P3": 69148800,
-   "P1+P4": 2304960
+   "P1+P2": 138297600,
+   "P1+P3": 138297600,
+   "P1+P4": 4609920
   },
   "stab_orders_PSp": {
+   "P1+P2": 1,
+   "P1+P3": 1,
+   "P1+P4": 30,
+   "P2+P3": 30,
+   "P2+P4": 1,
+   "P3+P4": 1
+  },
+  "stab_orders_PGSp": {
    "P1+P2": 2,
    "P1+P3": 2,
    "P1+P4": 60,
@@ -36,24 +44,16 @@
    "P2+P4": 2,
    "P3+P4": 2
   },
-  "stab_orders_PGSp": {
-   "P1+P2": 4,
-   "P1+P3": 4,
-   "P1+P4": 120,
-   "P2+P3": 120,
-   "P2+P4": 4,
-   "P3+P4": 4
-  },
   "each_class_is_a_complement_pair": true,
   "complement_witness_in_PSp": true,
-  "lower_bound_total_hemisystems": 414892800
+  "lower_bound_total_hemisystems": 281205120
  },
  "frame_table": {
   "0,0": {
-   "frames": 8,
-   "ok": 8,
-   "sq": 4,
-   "nonsq": 4
+   "frames": 4,
+   "ok": 4,
+   "sq": 2,
+   "nonsq": 2
   },
   "0,1": {
    "frames": 0,
@@ -92,10 +92,10 @@
    "nonsq": 0
   },
   "1,1": {
-   "frames": 8,
-   "ok": 8,
-   "sq": 4,
-   "nonsq": 4
+   "frames": 4,
+   "ok": 4,
+   "sq": 2,
+   "nonsq": 2
   },
   "1,2": {
    "frames": 0,
@@ -134,10 +134,10 @@
    "nonsq": 0
   },
   "2,2": {
-   "frames": 240,
-   "ok": 240,
-   "sq": 120,
-   "nonsq": 120
+   "frames": 120,
+   "ok": 120,
+   "sq": 60,
+   "nonsq": 60
   },
   "2,3": {
    "frames": 120,
@@ -176,10 +176,10 @@
    "nonsq": 60
   },
   "3,3": {
-   "frames": 240,
-   "ok": 240,
-   "sq": 120,
-   "nonsq": 120
+   "frames": 120,
+   "ok": 120,
+   "sq": 60,
+   "nonsq": 60
   },
   "3,4": {
    "frames": 0,
@@ -218,10 +218,10 @@
    "nonsq": 0
   },
   "4,4": {
-   "frames": 8,
-   "ok": 8,
-   "sq": 4,
-   "nonsq": 4
+   "frames": 4,
+   "ok": 4,
+   "sq": 2,
+   "nonsq": 2
   },
   "4,5": {
    "frames": 0,
@@ -260,10 +260,10 @@
    "nonsq": 0
   },
   "5,5": {
-   "frames": 8,
-   "ok": 8,
-   "sq": 4,
-   "nonsq": 4
+   "frames": 4,
+   "ok": 4,
+   "sq": 2,
+   "nonsq": 2
   }
  },
  "certificate": "For every ordered pair (S,T) of the six the search found either 0 or 2*|Stab| frames and every found frame was re-verified in Python to be a bijection, a collineation of the board and to map S exactly onto T."
