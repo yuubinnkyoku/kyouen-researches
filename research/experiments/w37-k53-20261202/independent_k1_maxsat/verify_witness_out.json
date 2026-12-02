@@ -58,5 +58,50 @@
   "lines_with_2plus": 0,
   "ok": true
  },
- "verdict": "PASS: 31-point independent set in H' (32 in H, 33 in W(3,7) with p0), all three levels"
+ "verdict": "PASS: 31 independent in Hprime, 32 in H (with p0=(1,0,0,0)), 33 in W(3,7); 0 board lines with >=2",
+ "board_33": {
+  "size": 33,
+  "p0_board_label": 57,
+  "points": [
+   8,
+   57,
+   114,
+   126,
+   128,
+   147,
+   148,
+   164,
+   183,
+   188,
+   192,
+   200,
+   203,
+   207,
+   211,
+   215,
+   224,
+   228,
+   233,
+   243,
+   247,
+   261,
+   272,
+   275,
+   283,
+   299,
+   312,
+   318,
+   332,
+   340,
+   344,
+   367,
+   368
+  ],
+  "line_hit_histogram": {
+   "1": 264,
+   "0": 136
+  },
+  "lines_with_2plus": 0,
+  "ok": true
+ }
 }
