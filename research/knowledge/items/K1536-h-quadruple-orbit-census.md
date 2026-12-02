@@ -12,6 +12,7 @@ relations:
   - {type: related, target: K1535, note: "三点系列の E2 完全分類に続き、四点の H 内側面（nExt=0）の有限 q での全構造を確定。H 外点を含む 4 点族は open。"}
   - {type: related, target: K1537, note: "本項の予想セクションの part22 軌道数予想（奇 (q−1)/2・偶 q−1）と part22 residual split の大域不変量は K1537 で全称証明（ι = ΔhA·ΔhB/D の F_q^×/{±1} 類による完全分類・安定化群 4/8）。素朴不変量群の purity fail の原因は D(dA,dB) 補正の欠落と特定。census 数値は q∈{2,...,25} に拡張し全一致。"}
   - {type: extended_by, target: K1538, note: "次候補 (b) は K1538 で全称解決。part1111-all-F6（= Λ_4）の Γ-軌道は PSL(2,q) の P¹ 4 点軌道に完全帰着（定理 R）、q=7 の残差分裂 2058/686/686 と q=8/9 の census は定理 P4 の類別分類（アンハーモニック類・Stab ⊆ PSL 分裂判定）で完全説明。GF(9) の part1111 stab 48 = 2·24 の正体は char 3 で harmonic アンハーモニック類が 1 元に潰れるため安定化群が S4 になること（補題 C、GF(27) でも確認）。"}
+  - {type: extended_by, target: K1539, note: "単一方向族（part4・np0=0/1）は K1539 で全称解決。Γ-軌道 ⟺ 高さ集合の AGL(1,q) 軌道・完全不変量 κ・N₄/N₅ 閉形式・|Stab_Γ| = q²·|Stab_AGL|。q=8 の特別軌道 {0,1,2,3}（stab 256）は F₂-アフィン平面型（stabAGL 4）として説明。w64 README の『平方スケーリングのみ・位数 q(q−1)/2』解析ノートは誤りと訂正（誘導作用は AGL(1,q) 全体・w64 の実測値自体は整合）。"}
 artifacts:
   - {path: research/experiments/w64-h-quadruple-census-20261202/w64.js, role: verifier, note: "H 内 4 点全列挙（colex combinadic rank）→ BFS 軌道分解 → sieve purity check → residual splits 列挙。q∈{2,3,4,5,7,8,9} 全 PASS（stabOK・sumOK・purity=true）"}
   - {path: research/experiments/w64-h-quadruple-census-20261202/README.md, role: manifest, note: "主張と根拠の区別（証明済/有限計算/purity 検証/予想）・数値表・発見と教訓（purity が弾いた素朴不変量群）・慣例的開示"}

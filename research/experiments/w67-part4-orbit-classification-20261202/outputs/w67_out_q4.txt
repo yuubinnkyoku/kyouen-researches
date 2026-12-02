@@ -1,0 +1,15 @@
+q=4 NH=21 image order=960 match=true reduced gens=5 membership=ALL IN
+
+=== family k=4 np0=0 total sets=5 (5 dirs x 1 height-sets) ===
+orbits=1 closedForm=1 miniCensus=1 sumOK=true purity=true injective=true dirBalanceOK=true stabRelationOK=true
+AGL class sizes (mini)=1  (main, per direction)=1  agree=true
+special orbits (stabAGL>1): 1 -> id0/rep{0,1,2,3}/stabAGL=12
+  orbit 0: size=5 stab=192 perDirClass=1 stabAGL=12 rep(dir 0, heights {0,1,2,3})
+
+=== family k=3 np0=1 total sets=20 (5 dirs x 4 height-sets) ===
+orbits=1 closedForm=1 miniCensus=1 sumOK=true purity=true injective=true dirBalanceOK=true stabRelationOK=true
+AGL class sizes (mini)=4  (main, per direction)=4  agree=true
+special orbits (stabAGL>1): 1 -> id0/rep{0,1,2}/stabAGL=3
+  orbit 0: size=20 stab=48 perDirClass=4 stabAGL=3 rep(dir 0, heights {0,1,2})
+
+VERDICT q=4: ALL PASS
