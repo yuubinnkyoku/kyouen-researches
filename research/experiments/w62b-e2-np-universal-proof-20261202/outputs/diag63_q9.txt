@@ -1,0 +1,10 @@
+recipe gens insufficient (order 524880), adding H transvectionsq=9 |G0|=524880 gens=71 ms=386826
+L1_c1 c=1 onLine=1 |Stab|=720 swaps=0 nP=3 expect=3 OK orbitSizes: 1x1 10x1 80x1
+  swap matrix (L0_c0):
+    [2,1,2,0]
+    [0,1,0,0]
+    [0,0,2,0]
+    [0,0,1,1]
+L0_c0 c=0 onLine=0 |Stab|=18 swaps=9 nP=11 expect=11 OK orbitSizes: 1x2 2x4 9x1 18x4 swap s-action: samples=81 s->-s:0 s->s:9 other:72 | 1->1 2->0 3->8 4->7 5->6 6->5 7->4 8->3 1->1 2->0 3->8 4->7
+L0_c1 c=1 onLine=0 |Stab|=9 swaps=0 nP=19 expect=19 OK orbitSizes: 1x10 9x9
+diag63 q=9 done ms=388200

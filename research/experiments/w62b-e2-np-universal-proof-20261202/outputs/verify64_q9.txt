@@ -1,0 +1,12 @@
+verify64 q=9 char=odd NH=91
+PASS L1_c1: |gen group|=720 (exp 720) nP=3 (exp 3)
+PASS L1_c2: |gen group|=720 (exp 720) nP=3 (exp 3)
+PASS L1_c3: |gen group|=720 (exp 720) nP=3 (exp 3)
+PASS L1_c4: |gen group|=720 (exp 720) nP=3 (exp 3)
+PASS L0_c0: |gen group|=18 (exp 18) nP=11 (exp 11)
+PASS U family order q=9
+PASS L0_c1: |gen group|=9 (exp 9) nP=19 (exp 19)
+PASS L0_c2: |gen group|=9 (exp 9) nP=19 (exp 19)
+PASS L0_c3: |gen group|=9 (exp 9) nP=19 (exp 19)
+PASS L0_c4: |gen group|=9 (exp 9) nP=19 (exp 19)
+RESULT verify64 q=9: ALL PASS

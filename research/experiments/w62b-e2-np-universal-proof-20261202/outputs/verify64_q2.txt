@@ -1,0 +1,6 @@
+verify64 q=2 char=2 NH=7
+PASS L1_c1: |gen group|=12 (exp 12) nP=3 (exp 3)
+PASS L0_c0: |gen group|=4 (exp 4) nP=4 (exp 4)
+PASS U family order q=2
+PASS L0_c1: |gen group|=4 (exp 4) nP=4 (exp 4)
+RESULT verify64 q=2: ALL PASS

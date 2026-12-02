@@ -1,0 +1,10 @@
+q=3 |G0|=648 gens=4 ms=8
+L1_c1 c=1 onLine=1 |Stab|=24 swaps=0 nP=3 expect=3 OK orbitSizes: 1x1 4x1 8x1
+  swap matrix (L0_c0):
+    [2,1,2,0]
+    [0,1,0,0]
+    [0,0,2,0]
+    [0,0,1,1]
+L0_c0 c=0 onLine=0 |Stab|=6 swaps=3 nP=5 expect=5 OK orbitSizes: 1x2 2x1 3x1 6x1 swap s-action: samples=9 s->-s:0 s->s:3 other:6 | 1->1 2->0 1->1 2->0 2->0 1->1
+L0_c1 c=1 onLine=0 |Stab|=3 swaps=0 nP=7 expect=7 OK orbitSizes: 1x4 3x3
+diag63 q=3 done ms=21
