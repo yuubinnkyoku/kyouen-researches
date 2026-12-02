@@ -1,0 +1,1331 @@
+Tight sets and m-ovoids of finite polar spaces
+
+
+    John Bamberg, Shane Kelly, Maska Law, and Tim Penttila
+    School of Mathematics and Statistics, The University of Western Australia,
+               35 Stirling Highway, Crawley, W.A. 6009, Australia.
+
+
+
+Abstract
+
+An intriguing set of points of a generalised quadrangle was introduced in [2] as a
+unification of the pre-existing notions of tight set and m-ovoid. It was shown in
+[2] that every intriguing set of points in a finite generalised quadrangle is a tight
+set or an m-ovoid (for some m). Moreover, it was shown that an m-ovoid and an
+i-tight set of a common generalised quadrangle intersect in mi points. These results
+yielded new proofs of old results, and in this paper, we study the natural analogue
+of intriguing sets in finite polar spaces of higher rank. In particular, we use the
+techniques developed in this paper to give an alternative proof of a result of Thas
+[36] that there are no ovoids of H(2r, q 2 ), Q− (2r+1, q), and W(2r−1, q) for r > 2. We
+also strengthen a result of Drudge on the non-existence of tight sets in W(2r − 1, q),
+H(2r + 1, q 2 ), and Q+ (2r + 1, q), and we give a new proof of a result of due to De
+Winter, Luyckx, and Thas [9,28] that an m-system of W(4m + 3, q) or Q− (4m + 3, q)
+is a pseudo-ovoid of the ambient projective space.
+
+Key words: m-ovoid, tight set, m-system, egg
+2000 MSC: Primary 05B25, 51A50, 51E12, 51E20
+
+
+
+
+1   Introduction
+
+
+For generalised quadrangles, the point sets known as tight sets and m-ovoids have been
+well studied (see [2] and the references within) and there are known connections with
+two-character sets and strongly regular graphs. Both of these types of point sets share
+the property that they exhibit two intersection numbers with respect to perps of points
+(one for points in the set and the other for points not in the set), and such sets were
+coined intriguing in [2]. It was shown in [2] that every intriguing set of points in a finite
+generalised quadrangle is a tight set or an m-ovoid (for some m). Moreover, it was shown
+that an m-ovoid and an i-tight set of a common generalised quadrangle intersect in mi
+1 We would like to thank Michel Lavrauw and Leo Storme for helpful conversations and their
+expert advice. The first author was supported by an Australian Research Council Discovery–
+Projects Grant (no. DP0450695). The third author was supported by an Australian Research
+Council Discovery–Projects Grant (no. DP0557587).
+
+
+Preprint submitted to Elsevier Science                                             19 January 2007
+points. These results yielded new proofs of old results, and in this paper, we study the
+natural analogue of intriguing sets in finite polar spaces of higher rank.
+
+The concept of an m-ovoid was extended to finite polar spaces in a paper of Shult and
+Thas [35] where it was defined to be a set of points meeting each maximal in m points.
+Similarly, the notion of a tight set of points was extended to finite polar spaces in the
+Ph. D thesis of K. Drudge [15]. A set of points T of a finite polar space P is tight if the
+average number of points of T collinear with a given point of P equals the maximum
+possible value. We will give a more precise definition in Section 3. In this paper, the
+theory of intriguing sets is extended to finite polar spaces of rank at least 3 where the
+aforementioned results for generalised quadrangles have a natural analogue.
+
+The central results of this paper provide tools for clean proofs of interesting results such
+as those connecting m-systems and eggs. The earliest occurrence of an instance of this
+appears to be in Segre’s 1965 monograph [34] on the hermitian surface, where in Chapter
+X on “Regular systems” (i.e., m-ovoids of the dual generalised quadrangle) the intersec-
+tion with a particular type of 2-tight set is used to analyse the structure of a hemisystem.
+In Section 6, results of Govaerts and Storme on minihypers [19,20] find application to
+classification of small tight sets in hermitian spaces of odd projective dimension, symplec-
+tic spaces and hyperbolic spaces, thus improving a result of Drudge [15, Corollary 9.1].
+Also in this section, we prove the non-existence of m-ovoids with small m in hermitian
+spaces of even projective dimension, symplectic spaces and elliptic spaces, using a method
+similar to that of Hamilton and Mathon for m-systems (see [21]).
+
+Shult and Thas [35] noted that the set of points covered by the elements of an m-system
+of a polar space over GF(q) is a (q m+1 − 1)/(q − 1)-ovoid. Together with the constructions
+of m-systems there and in [28] and [22], m-systems provide a rich source of m0 -ovoids.
+De Clerck, Delanote, Hamilton and Mathon [8] found an interesting 3-ovoid of W(5, 3)
+giving rise to a partial geometry with parameters (8, 20, 2). It arises from what they call
+a perp-system of lines of projective space, and this 3-ovoid is the set of points lying on
+the 21 pairwise opposite non-singular lines of the perp-system they describe. The 3-ovoid
+has stabiliser S5 inside PGSp6 (3).
+
+
+
+Notation and conventions
+
+
+In this paper, we will mostly be concerned with finite polar spaces that are not generalised
+quadrangles. Hence such a polar space arises from a finite vector space equipped with a
+non-degenerate reflexive sesquilinear form. A maximal totally isotropic/totally singular
+subspace of a polar space will simply be referred to as a maximal. By Witt’s Theorem,
+the maximals have the same algebraic dimension, which is called the rank of the polar
+space. Note that the rank will be in terms of algebraic dimension (i.e., the vector space
+dimension), and is also the number of variety types (points, lines, planes, etc). Throughout
+this paper, θr will be used exclusively to refer to the quantity in Table 1, which is the
+size of an ovoid or spread of the polar space. It will be convenient to use θr to state
+generic results about polar spaces. For example, a finite polar space of rank r defined
+over GF(q) has θr (q r − 1)/(q − 1) points (note that the number of points on a maximal is
+
+
+                                             2
+(q r − 1)/(q − 1)).
+
+
+     Polar Space W(2r − 1, q) H(2r − 1, q 2 ) H(2r, q 2 ) Q+ (2r − 1, q) Q(2r, q) Q− (2r + 1, q)
+
+          θr            qr + 1    q 2r−1 + 1   q 2r+1 + 1   q r−1 + 1    qr + 1     q r+1 + 1
+
+Table 1
+The values of θr , the size of an ovoid and/or spread, of the classical polar spaces.
+
+
+We will often use the fact that for r ⩾ 2 we have θr = βθr−1 − β + 1 where β is the order of
+the underlying field (q or q 2 ). We will say that two subspaces S and T are opposite (with
+respect to a polarity ⊥) if S ⊥ and T are disjoint. On subspaces of the same dimension, the
+relation of being opposite is symmetric. For more on the properties of finite polar spaces,
+we refer the reader to [23].
+
+
+
+2   m-ovoids of Polar Spaces
+
+
+The concept of an m-ovoid of a generalised quadrangle was introduced by Thas in [37], and
+was extended naturally to finite polar spaces of higher rank in the work of Shult and Thas
+(see [35]). A set of points P of a finite polar space S is an m-ovoid if each maximal of S
+meets P in m points. There are some straightforward methods for constructing m-ovoids.
+Let S be a finite classical polar space of rank r over the field GF(q), and let A and B be
+an m-ovoid and an n-ovoid of S respectively. If A ⊆ B, then B\A is an (n − m)-ovoid.
+Dually, if A and B are disjoint, then B ∪ A is an (n + m)-ovoid. Note that the whole point
+          r −1                                                          r −1
+set is a qq−1  -ovoid, and hence the complement of an m-ovoid is a qq−1      − m -ovoid. We
+                                                            0
+say that an m-ovoid is reducible if it contains a smaller m -ovoid for some positive integer
+m0 less than m. (An m-ovoid is irreducible if it is not reducible.)
+
+In the generalised quadrangle situation, we have that a non-degenerate hyperplane section
+sometimes produces an m-ovoid. Specifically, we have that a non-degenerate hyperplane
+section of H(3, q 2 ) or of Q+ (3, q) yields an ovoid, and in Q(4, q), we obtain an ovoid if
+the hyperplane section is an elliptic quadric (n.b., a non-degenerate hyperplane section of
+Q(4, q) is either an elliptic or hyperbolic quadric). In higher rank, we have similar such
+examples of m-ovoids of H(2r − 1, q 2 ), Q(2r, q), and Q+ (2r − 1, q), which is explored in
+Section 5.
+
+The concept of an m-system was introduced in a paper by Shult and Thas [35]. A partial
+m-system of a finite classical polar space S is a set of totally isotropic m-subspaces of S
+which are pairwise opposite. In [35], it was shown that a partial m-system has at most θr
+elements. This number is the common size of an ovoid and a spread (if they exist), and
+if equality in the bound occurs, then we obtain an m-system. Let π be an m-system of
+the finite classical polar space S and let π̃ be the set of points covered by elements of π.
+                                          m+1
+By [35, 6.1], any maximal meets π̃ in q q−1−1 points; a corollary of which is that π̃ is a
+q m+1 −1
+   q−1
+         -ovoid of S.
+
+
+                                                 3
+3   Tight sets of Polar Spaces
+
+
+
+An i-tight set of a finite generalised quadrangle was introduced by Payne (see [31]) and
+was generalised to polar spaces of higher rank by Drudge [15]. The latter proved that if
+T is a set of points of a finite polar space of rank r ⩾ 2 over a field of order q, then the
+average number of points of T collinear with a given point is bounded above by
+
+
+                                         q r−1 − 1
+                                     i             + q r−1 − 1
+                                            q−1
+
+
+where i is determined by the size of T . If equality occurs, then we say that T is i-tight
+(see [15, Theorem 8.1]). A set of points is tight if it is i-tight for some i. We prefer an
+equivalent alternative definition highlighting the two intersection number behaviour of
+tight sets. A set of points T is i-tight if
+
+                                           r−1
+                                          i q −1 + q r−1        if P ∈ T
+                          |P ⊥ ∩ T | =         q−1
+                                          i qr−1 −1                  / T.
+                                                                 if P ∈
+                                               q−1
+
+
+
+
+As for m-ovoids, we have some straightforward ways for constructing tight sets of a finite
+polar space S. Let A and B be i-tight and j-tight sets of points of S respectively. If A ⊆ B,
+then B\A is a (j − i)-tight set; if A and B are disjoint, then B ∪ A is an (i + j)-tight set.
+A maximal is an example of a 1-tight set, and hence a partial spread is also a tight set.
+We say that an i-tight set is reducible if it contains a smaller i0 -tight set for some positive
+integer i0 less than i. (A tight set is irreducible if it is not reducible.)
+
+It was observed in [15, Theorem 8.1] that an i-tight set of a finite polar space meets every
+ovoid in i points. We prove a generalisation of this result to m-ovoids (see Corollary 5),
+that is, that an i-tight set meets every m-ovoid in mi points. Drudge remarks that the
+Klein correspondence maps Cameron-Liebler line classes (see [6]) to tight sets. He also
+proves that a 1-tight set is the set of points on a maximal [15, Theorem 9.1], and proves
+                                               √
+that for q at least 4, any i-tight set with i ⩽ q in a hyperbolic (orthogonal) space is the
+set of points covered by a partial spread of i maximals [15, Corollary 9.1]; hence, deducing
+that none such exist if additionally i > 2 and the rank is odd [15, Corollary 9.2]. We show
+in Section 6 that there are no irreducible i-tight sets in W(2r − 1, q), H(2r − 1, q 2 ), or
+Q+ (2r − 1, q) for 2 < i < q , where q + q is the size of the smallest non-trivial blocking
+set in PG(2, q).
+
+In the generalised quadrangle situation, we have that a non-degenerate hyperplane section
+sometimes produces a tight set. In Section 5, we show that an H(2r − 1, q 2 ) embedded
+in H(2r, q 2 ) is tight, a Q(2r, q) embedded in Q− (2r + 1, q) is tight, and a Q+ (2r − 1, q)
+embedded in Q(2r, q) is tight.
+
+
+                                                  4
+4   Intriguing Sets
+
+
+First we begin with some basic algebraic graph theory. A regular graph Γ, with v vertices
+and valency k, is strongly regular with parameters (v, k, λ, µ) if (i) any two adjacent
+vertices are both adjacent to λ common vertices; (ii) any two non-adjacent vertices are
+both adjacent to µ common vertices. If A is the adjacency matrix of the strongly regular
+graph Γ, then A has three eigenvalues and satisfies the equation A2 = kI+λA+µ(J −I−A)
+where I is the identity matrix and J is the all-ones matrix. The all-ones vector η, which
+can be thought of as the characteristic function of the vertex set of Γ, is an eigenvector
+of A with eigenvalue k. The remaining two eigenvalues e1 and e2 satisfy the quadratic
+equation x2 = k + λx + µ(−1 − x). Hence µ − k = e1 e2 and λ − µ = e1 + e2 .
+
+Let S be a polar space of rank r over GF(q). The point graph of S is strongly regular with
+parameters:
+
+                  qr − 1
+         v = θr
+                  q−1
+                                                                      q r−1 − 1
+         k = q · (# points of the quotient geometry of a point) = q             θr−1
+                                                                         q−1
+                                 q r−2 − 1
+         λ = q r−1 − 1 + qθr−1
+                                    q−1
+                                                                     q r−1 − 1
+         µ = # points of the quotient geometry of a point = θr−1               .
+                                                                        q−1
+
+
+(see [26,27] or [15, Lemma 8.3]) and hence has three eigenvalues, one of which is the
+valency. (Note that the point graph is taken to have no loops, and hence the diagonal of
+the adjacency matrix only has zeros as our graphs are simple. In other words two points
+are adjacent if they are collinear and distinct.) The other two eigenvalues are
+
+                                     q r−1 − 1 and − θr−1 .
+
+Note that these eigenvalues are easily distinguishable: one is positive whilst the other is
+negative. As an example, consider a classical generalised quadrangle S, which is a rank 2
+polar space. Then the point graph of S is a strongly regular graph with parameters
+
+                                   (θ2 (q + 1), qθ1 , q − 1, θ1 ).
+
+The eigenvalues of this graph are q − 1 and −θ1 .
+
+We say that a set of points I in a polar space S is intriguing if
+                                              
+                                               h1 when P ∈ I
+                                              
+                              |P ⊥ ∩ I| =
+                                              h             /I
+                                                      when P ∈
+                                              
+                                                  2
+
+
+for some constants h1 and h2 (where P ranges over the points of S). We will refer to h1
+and h2 as the intersection numbers of I. Note that every maximal of S is an intriguing
+
+
+                                                 5
+set with parameters
+
+                                        q r−1 − 1          q r−1 − 1
+                         h1 = q r−1 +             and h2 =           .
+                                           q−1                q−1
+In general, we have the following observation:
+
+Lemma 1 Let S be a finite polar space of rank r at least 2 defined over GF(q).
+
+(a) An i-tight set of S is an intriguing set with intersection numbers
+
+                                               q r−1 − 1
+                                        h1 = i            + q r−1
+                                                  q−1
+                                               q r−1 − 1
+                                        h2 = i           .
+                                                  q−1
+(b) An m-ovoid of S is an intriguing set with intersection numbers
+
+                                      h1 = mθr−1 − θr−1 + 1
+                                      h2 = mθr−1 .
+
+
+PROOF. Part (a) follows from the definition of an i-tight set. Let O be an m-ovoid of
+S and let P ∈ S. First suppose that P ∈ O and let x = |P ⊥ ∩ O|. We will count the
+number of pairs (M, Q) where Q is a point of O, and M is a maximal containing P and
+Q. There are n maximals, say, through P , and each one contains m points of O. There
+are x − 1 points of O other than P , collinear with P , and for each one there are n0 ,
+say, maximals containing P and Q. Since there are also n maximals through P , we have
+nm = (x − 1)n0 + n and hence x = n(m − 1)/n0 + 1 = θr−1 (m − 1) + 1.
+
+Now suppose that P ∈ / O. Again, we will count the number of pairs (M, Q) where Q is
+a point of O, and M is a maximal containing P and Q. However, this time we have the
+equation nm = xn0 where n is the number of maximals through P , the quantity n0 is
+again number of maximals through both P and Q, and x is the size of P ⊥ ∩ O. Hence, in
+this case, x = nm/n0 = mθr−1 .                                                      
+
+
+The entire point set is an example of an intriguing set, and so we will call smaller intriguing
+sets proper. Let A be the adjacency matrix of the point graph of S (remember, A only
+has zeros on its diagonal). Now the characteristic function of the point set is the constant
+function η, which is an eigenvector of A with eigenvalue k; the valency of the point graph.
+The following result states that if I is a proper intriguing set, then AXI − kXI is an
+eigenvector of A.
+
+Lemma 2 Let I be a proper intriguing set of a finite polar space S (with rank at least
+2) with intersection numbers h1 and h2 , let k be the number of points in S collinear (but
+not equal) to a given point of S, and let A be the adjacency matrix of the point graph of
+S. Then
+                                (h1 − h2 − 1 − k)XI + h2 η
+is an eigenvector of A with eigenvalue h1 − h2 − 1.
+
+
+                                                 6
+PROOF. By definition of an intriguing set, we have AXI = (h1 − h2 − 1)XI + h2 η, and
+so
+
+
+    A ((h1 − h2 − 1 − k)XI + h2 η) = (h1 − h2 − 1 − k) ((h1 − h2 − 1)XI + h2 η) + h2 kη
+                                      = (h1 − h2 − 1) ((h1 − h2 − 1 − k)XI + h2 η) .
+
+Therefore (h1 − h2 − 1 − k)XI + h2 η is an eigenvector with eigenvalue h1 − h2 − 1.          
+
+
+Lemma 3 Let I be a proper intriguing set of a finite polar space S with intersection
+numbers h1 and h2 , and let P be the set of points of S. Then the number of points in I is
+
+                                                h2
+                                  |I| =                   |P|
+                                          k + 1 − h1 + h2
+
+where k is the valency of the point graph of S.
+
+
+
+PROOF. Let A be the adjacency matrix of S. Since I is proper and A is a real symmetric
+matrix, the eigenvector (h1 − h2 − 1 − k)XI + h2 η is orthogonal to the constant function
+η with eigenvalue k. So ((h1 − h2 − 1 − k)XI + h2 η) · η = 0 and hence:
+
+                             −(h1 − h2 − 1 − k)XI · η = h2 η · η
+
+from which the conclusion follows.                                                           
+
+
+
+So a corollary of the above lemma is that an m-ovoid has size mθr (i.e., m times the size of
+an ovoid) and an i-tight set has size i(q r − 1)/(q − 1) (i.e., i times the size of a maximal).
+
+Theorem 4 Let S be a finite polar space, let O and T be intriguing sets of S with different
+associated eigenvalues, and let P be the set of points of S. Then O and T intersect in
+|O||T |/|P| points.
+
+
+
+PROOF. Let h1 and h2 be the intersection numbers of T and let m1 and m2 be the
+intersection numbers of O. We let A be the adjacency matrix of the point graph of
+S and k be the valency of this graph. We know from Lemma 2 that the eigenvector
+(m1 − m2 − k − 1)XO + m2 η of A has eigenvalue m1 − m2 − 1 and that the eigenvector
+(h1 − h2 − k − 1)XT + h2 η has eigenvalue h1 − h2 − 1 (and so m1 − m2 6= h1 − h2 ). Since A is
+symmetric and the two eigenvectors come from different eigenspaces, they are orthogonal,
+and so
+                                            !                                !
+            (m1 − m2 − 1 − k)XO + m2 η · (h1 − h2 − 1 − k)XT + h2 η = 0.
+
+We can expand and rearrange this to get XO · XT ; the size of the intersection of O and T .
+
+
+                                                7
+       |O ∩ T | = XO · XT
+                  −h2 (m1 − m2 − 1 − k)|O| − m2 (h1 − h2 − 1 − k)|T | − h2 m2 |P|
+                =
+                              (h1 − h2 − 1 − k)(m1 − m2 − 1 − k)
+
+
+By Lemma 3, we have
+
+                  h2 m2 + m2 h2 − h2 m2                           h2 m2 |P|
+|O∩T | =                                      |P| =                                    .
+           (h1 − h2 − 1 − k)(m1 − m2 − 1 − k)       (h1 − h2 − 1 − k)(m1 − m2 − 1 − k)
+
+This equation then simplifies to |O ∩ T | = |O||T |/|P|.                                       
+
+
+
+We have the following consequence, which is a generalisation of [2, Theorem 4.3].
+
+Corollary 5 Let S be a finite polar space, and let O and T be an m-ovoid and an i-tight
+set respectively. Then O and T intersect in mi points.
+
+The following is a generalisation of [2, Theorem 4.1].
+
+Theorem 6 Let I be a proper intriguing set of a finite polar space S and suppose that
+its associated eigenvalue e is not equal to k.
+
+(a) If e is negative, then I is an m-ovoid (for some m).
+(b) If e is positive, then I is a tight set.
+
+Hence a proper intriguing set is a tight set or an m-ovoid (for some m).
+
+
+
+PROOF. Suppose that I has intersection numbers h1 and h2 , and let k be the valency
+of the point graph of S. By [2, Theorem 4.1], we can suppose that r > 2.
+
+(a) Suppose that e is negative, that is, h1 − h2 − 1 = −θr−1 . Recall that a maximal
+M is a 1-tight set (and so has positive associated eigenvalue) and therefore by Theorem
+                                                            r −1
+4, |M ∩ I| = |M ||I|/|P|. Now k + 1 − h1 + h2 = θr−1 qq−1        and hence by Lemma 3,
+|M ∩ I| = h2 /θr−1 . Therefore I is an m-ovoid where m = h2 /θr−1 .
+
+(b) Now suppose that e is positive, that is, h1 − h2 − 1 = q r−1 − 1. It suffices to show that
+                                                                          r−1          r−1 −1
+h2 is divisible by (q r−1 − 1)/(q − 1). We have that k + 1 − h1 + h2 = q q−1−1 θr = q qr −1   |P|
+and hence by Lemma 3
+                                  |I|(q r−1 − 1) = h2 (q r − 1).
+Now q r−1 − 1 is coprime to q r − 1 (as r > 2), and so it follows that h2 is divisible by
+(q r−1 − 1)/(q − 1).                                                                   
+
+
+                                               8
+5     Some Constructions of Intriguing Sets
+
+
+In Sections 2 and 3, we saw some natural constructions of intriguing sets of finite polar
+spaces. Here we give some less straightforward constructions.
+
+
+5.1    Non-degenerate hyperplane sections
+
+
+Recall from Sections 2 and 3 that there are natural constructions of intriguing sets of
+generalised quadrangles arising by taking non-degenerate hyperplane sections. Here we
+extend these constructions to higher rank polar spaces.
+
+Lemma 7 Let S be a finite classical polar space in the table below, and let H be a non-
+degenerate hyperplane. Then S ∩ H is an intriguing set as follows:
+
+            S                          Conditions             Type
+            H(2r, q 2 )                    –                  (1 + q 2r−1 )-tight set
+                                                              q 2r−2 −1
+            H(2r − 1, q 2 )                –                     q 2 −1
+                                                                        -ovoid
+            Q− (2r + 1, q)                 –                  (1 + q r )-tight set
+            Q(2r, q)          S ∩ H = Q+ (2r − 1, q), q odd   (1 + q r−1 )-tight set
+                                                              q r−1 −1
+            Q(2r, q)          S ∩ H = Q− (2r − 1, q), q odd      q−1
+                                                                       -ovoid
+                                                              q r−1 −1
+            Q+ (2r − 1, q)                 –                     q−1
+                                                                       -ovoid.
+
+
+PROOF. First note that H can be identified with Q⊥ where Q is a point of the ambient
+projective space not in S. Let P be a point of S, and suppose first that P is in Q⊥ . Then
+P belongs to the non-degenerate polar space S ∩ H and it is clear that |P ⊥ ∩ S ∩ H| is a
+constant (not depending on the location of P on H). Now suppose that P is not in Q⊥ .
+Then S ∩P ⊥ ∩Q⊥ is isomorphic to the quotient geometry S/P (by natural projection) and
+hence |P ⊥ ∩ (S ∩ H)| is a constant (not depending on the location of P in S\H). Hence
+S ∩ H is an intriguing set of S. So by Theorem 6, S ∩ H is a tight set or an m-ovoid for
+some m. For S ∩ H a tight set, we can easily calculate the intersection numbers. However,
+if S ∩ H is an m-ovoid, note that in each case the rank of the polar space S ∩ H is one
+less than that of S. Let M be a maximal of S. So either H contains M or H intersects
+M in a subspace L of codimension 1 in M . Since the rank of S ∩ H is one less than that
+of S, containment is not possible so each maximal intersects S ∩ H in |L| points. Hence,
+S ∩ H is an |L|-ovoid of S.                                                             
+
+
+In some cases, when we have a polar space embedded in another, an intriguing set of the
+smaller polar space naturally gives rise to an intriguing set of the larger polar space. Let
+S be one of the polar spaces H(2r − 1, q 2 ) or Q+ (2r − 1, q) (where r ⩾ 2) and let P be a
+point of the ambient projective space not in S. Then
+
+
+                                               9
+(a) an m-ovoid of P ⊥ ∩ S is an m-ovoid of S;
+(b) if an m-ovoid of S is contained in P ⊥ , it is an m-ovoid of P ⊥ ∩ S.
+
+For (a), note that if M is a maximal of S , then P ⊥ ∩ M is a maximal of P ⊥ ∩ S. For
+(b), note that every maximal M 0 of P ⊥ ∩ S is a subspace of codimension 1 in at least one
+maximal M of S.
+
+Now suppose that S is one of the polar spaces H(2r, q 2 ) or Q− (2r + 1, q) (where r ⩾ 2)
+and let P be a point of the ambient projective space not in S. Since two points in P ⊥ ∩ S
+are collinear if and only if they are collinear in S, it follows that if an i-tight set of S is
+contained in P ⊥ , it is an i-tight set of P ⊥ ∩ S.
+
+
+5.2   Subfield embeddings
+
+
+Let Wq = W(2r − 1, q) and consider the embedding of Wq in H(2r − 1, q 2 ) (see [25, pp.
+144] for details). The socle of the stabiliser of Wq in PΓU(2r, q 2 ), namely PSp(2r, q), has
+two orbits on the points of H(2r − 1, q 2 ); the points of Wq and its complement. Hence it
+follows that the set of points of Wq is an intriguing set in H(2r − 1, q 2 ). Moreover, since
+every point in Wq is collinear with (q 2r−1 − 1)/(q − 1) points of Wq , we have that Wq is
+a (q + 1)-tight set of H(2r − 1, q 2 ). Other subfield embeddings also give rise to tight sets
+(although, the stabiliser of the subgeometry does not have only two orbits on points in
+these cases).
+
+Theorem 8 Let r ⩾ 2 and let S be one of the polar spaces W(2r − 1, q 2 ) or Q(2r, q 2 ).
+Let Sq be the subgeometry of S obtained by taking those points and lines which are fixed
+by an automorphism of the extension of GF(q 2 ) over GF(q); i.e., W(2r − 1, q) or Q(2r, q)
+respectively. The stabiliser of Sq in the collineation group of S has three orbits on points
+of S, and each orbit is a tight set of S.
+
+
+PROOF. Throughout, we will use the fact that θr = (q 2 )r + 1 for the polar space S. The
+three orbits of the stabiliser of Sq are (c.f. [25, §4.5]):
+
+(a) the points which are not collinear with their conjugate;
+(b) the points which are collinear with, but not equal to, their conjugate;
+(c) the points which are equal to their conjugate (i.e., Sq ).
+
+First notice that the lines of S meet Sq in 0, 1, or q + 1 points. Thus we will refer to these
+lines (temporarily) as external, tangent, and real respectively. Let X = (q 2(r−1) −1)/(q 2 −1)
+(i.e., the size of a maximal in a quotient geometry P ⊥ /P , where P is a point of S) and let
+T be the second of the orbits above; those points which are collinear with, but not equal
+to their conjugate. Note that if P ∈ T , then there is a unique real line on P and there are
+(q + 1)(X − 1) tangent lines on P . Thus |P ⊥ ∩ T | = (q + 1) + (q + 1)(X − 1) = (q + 1)X.
+Now if P is not in Sq or T , then a line through P is either a tangent or external line
+(since P is not collinear with its conjugate). Since there are (q + 1)X tangent lines on
+P , it follows that |P ⊥ ∩ T | = (q + 1)X. Clearly, if P ∈ Sq we have that |P ⊥ ∩ T | is
+(q + 1)X + (q 2 )r−1 and hence Sq is (q + 1)-tight.
+
+
+                                             10
+It remains to show that T is a tight set since by taking the complement of T ∪ Sq will
+yield that the first of our orbits above is a tight set. Let P ∈ Sq . Then a line through P
+is either a tangent line or real line.
+
+
+Suppose ` is a tangent line on P , and suppose that R is a point on ` which is in T . Note
+that R̄ is collinear with both R and P (as P = P̄ ), and thus all points of `. Suppose that
+Q is a point on ` and that Q̄ is not on `. Then R̄ is collinear with Q and hence Q̄ is
+collinear with R. Since Q̄ is collinear with at least two points of `, namely R and P , we
+have that Q̄ is collinear with all points of `. Therefore Q is collinear with Q̄ and it follows
+that Q ∈ T . Thus tangent lines through P either meet T in q 2 points or no points at all.
+Moreover, there are (q 2r−2 − q)X tangent lines through P , but nX say, which meet T in
+a point.
+
+
+Suppose ` is a real line on P . Then there are q 2 − q points of ` not in Sq . Note that ` = `¯
+as ` is incident with at least two points of Sq . Hence if Q ∈ `, then Q̄ ∈ ` and so Q ∈ T .
+Therefore, the set of lines on P contains (q 2(r−1) − 1)/(q − 1) real lines each meeting T in
+q 2 − q points. So
+
+
+                             |P ⊥ ∩ T | = q 2 nX + q(q 2(r−1) − 1).
+
+
+
+
+Now suppose that P ∈  / Sq ∪ T . Then a line through P is either a tangent line or external
+line. Recall that tangent lines through P meet T in 0 or q 2 points. The latter cannot
+occur as tangent lines through P occupy two points not in T . So suppose ` is an external
+line on P .
+
+
+There are two cases:
+
+            ¯ = 1: Here we have a unique point Q on ` which is collinear to all the points
+Case |`⊥ ∩ `|
+    ¯ Hence Q is the sole element of ` in T and hence |` ∩ T | = 1. Now we will show
+ of `.
+ that there are nX possibilities for `. Let R be a real point not collinear to P and let `R
+ be a line on R. Since P is not collinear with all of the points of `R , there is a unique
+ line on P concurrent with `R . Thus there is a bijection between the set of lines `R on R
+ with `¯R ⊆ `⊥                                     ¯ ⊥
+              R and the set of lines ` on P with |` ∩ ` | = 1. The former was calculated
+ above as having size (q + 1)X + nX, from which it follows that there are nX external
+ lines ` on P with |`⊥ ∩ `|¯ = 1.
+            ¯
+Case |` ∩ `| = 0: We will show that ` meets T in q + 1 points. Since `¯ does not meet `⊥ ,
+       ⊥
+
+ there are precisely q 2 + 1 lines of S which are concurrent with both ` and `.¯ Moreover,
+ of these lines, q + 1 of them are real lines. Hence there are q + 1 points of ` which are
+ collinear with their conjugate. There are bX possibilities for ` where the total number
+ of lines on any point of S is (q + 1 + b + n)X.
+
+
+Therefore |P ⊥ ∩ T | = (q + 1)bX + nX. The table below summarises the above argument:
+
+
+                                              11
+          Case       Type of line `            |` ∩ T |            Number of such lines
+        P ∈ Sq       Tangent `¯ ⊂ `⊥              q2                       nX
+                     Tangent |`¯ ∩ `⊥ | = 1          0                     bX
+                     Real `¯ = `                q2 − q                  (q + 1)X
+                                                            |P ⊥ ∩ T | = (q 2 n + q(q 2 − 1)) X
+      P ∈
+        / Sq ∪ T     Tangent |`¯ ∩ `⊥ | = 1          0                  (q + 1)X
+                     External |`¯ ∩ `⊥ | = 0    q+1                        bX
+                     External |`¯ ∩ `⊥ | = 1         1                     nX
+                                                              |P ⊥ ∩ T | = ((q + 1)b + n) X
+
+We also know that b + n = q(q 2r−3 − 1). So in order to show that |P ⊥ ∩ T | is constant for
+P ∈ Sq and P ∈ (Sq ∪ T )0 , it suffices to show that n = q(q 2r−4 − 1). Let P be an element
+of Sq and consider the set N of tangent lines ` on P which satisfy `¯ ⊂ `⊥ . Note that nX is
+the total number of such lines ` through P . The quotient geometry P ⊥ /P is important in
+the enumeration of N . Recall that the number of lines of S incident with P is equal to the
+number of points in the quotient geometry P ⊥ /P ; namely θr−1 X. The number of real lines
+on P is then the number of real points of P ⊥ /P (namely (q + 1)X) and hence the number
+of tangents on P is simply (θr−1 − q − 1)X. Now in S, the number of nonreal points which
+are collinear with their conjugate (the set T above) is q(q 2r−2 − 1)(q 2r − 1)/(q 2 − 1). Note
+that N corresponds to the nonreal points of P ⊥ /P which are collinear to their conjugate,
+and therefore
+
+                 N = q(q 2(r−1)−2 − 1)(q 2(r−1) − 1)/(q 2 − 1) = q(q 2r−4 − 1)X.
+
+Hence, we have that n = q(q 2r−4 − 1) as required. So for all P not in T we have that
+|P ⊥ ∩ T | = iX where i = q(q 2(r−1) − 1), and hence T is i-tight.                 
+
+
+Remark:
+
+For the parabolic quadric Q(2r, q 2 ), we could have used a different argument in the proof
+of Theorem 8 which makes use of Corollary 5. Let T be the set of nonreal points of
+Q(2r, q 2 ) which lie on a real line. Now a non-degenerate hyperplane section of Q(2r, q 2 ) is
+an elliptic or hyperbolic quadric. Recall from Lemma 7 that a Q− (2r − 1, q 2 ) embedding
+is an m-ovoid of Q(2r, q 2 ) where m = (q 2(r−1) − 1)/(q 2 − 1). Now Q− (2r − 1, q 2 ) ∩ T is
+simply the set of nonreal points of Q− (2r − 1, q 2 ) which are on a real line of Q− (2r − 1, q 2 ),
+and thus, Q− (2r − 1, q 2 ) ∩ T consists of
+
+                                                      q 2r−2 − 1
+                                      q(q 2r−2 − 1)
+                                                        q2 − 1
+
+points. Since PΩ2r+1 (q) has three orbits on the points of Q(2r, q 2 ), the three eigenspaces
+corresponding to the adjacency matrix of the point graph of Q(2r, q 2 ) are irreducible. The
+eigenspace E corresponding to the eigenvalue −θr−1 is the orthogonal complement of the
+
+
+                                                12
+sum of the other two eigenspaces. Similarly, the eigenspace corresponding to the eigenvalue
+q 2(r−1) − 1 is the orthogonal complement of the sum of the other two eigenspaces.
+
+Recall from Section 4 (and in particular, Lemma 2) that a set O of points is an m-ovoid
+if and only if
+                                                     m
+                                      XO − 2r                   η
+                                              (q − 1)/(q 2 − 1)
+is an eigenvector of the adjacency matrix with eigenvalue −θr−1 , and that a set I of points
+is i-tight if and only if
+                                                      i
+                                                XI − η
+                                                     θr
+is an eigenvector of the adjacency matrix with eigenvalue q 2(r−1) − 1. To show that T is
+i-tight, it is sufficient to show that XT − θir η is orthogonal to E. Since E is irreducible
+and spanned by the elliptic quadrics of rank r − 1, we have that XT − θir η is orthogonal
+                m                                             −        2
+to XO − (q2r −1)/(q 2 −1) η over all elliptic quadrics O = Q (2r − 1, q ). So by Corollary 5, T
+
+meets every Q− (2r − 1, q 2 ) in mi points. Therefore T is i-tight.
+
+
+5.3   Field reduction and derivation
+
+
+In a forthcoming paper of the second author (see [24]), there are two explicit methods for
+obtaining new intriguing sets from old ones. The first of these is by field reduction where
+one begins with an intriguing set of a finite polar space over a field GF(q b ) of algebraic
+dimension d, from which field reduction yields a new non-degenerate polar space over a
+field GF(q) of algebraic dimension db. Under this mapping, and suitable conditions on
+the input, one obtains an intriguing set of the polar space of larger dimension. Here
+is a summary of these polar space mappings and the induced intriguing sets (given an
+intriguing set of the initial polar space).
+
+               Mapping S → S 0                                   Intriguing set of S   Intriguing set of S 0
+                                                                                            2e−1
+               H(2r, q 2e ) → H(e(2r + 1) − 1, q 2 ), e odd           m-ovoid           m q q2 −1−1 -ovoid
+                                                                                             2e
+                                                                                              −1
+               H(2r, q 2e ) → W(2e(r + 1) − 1, q)                     m-ovoid            m qq−1  -ovoid
+                                                                                             2e
+                                                                                              −1
+               H(2r, q 2e ) → Q− (2e(r + 1) − 1, q)                   m-ovoid            m qq−1  -ovoid
+               H(2r − 1, q 2e ) → H(2er − 1, q 2 ), e odd              i-tight                i-tight
+               H(2r, q 2e ) → W(4er − 1, q)                            i-tight                i-tight
+               H(2r, q 2e ) → Q+ (4er − 1, q)                          i-tight                i-tight
+                                                                                             e
+                                                                                               −1
+               W(2r − 1, q e ) → W(2er − 1, q)                        m-ovoid             m qq−1  -ovoid
+               W(2r − 1, q e ) → W(2er − 1, q)                         i-tight                i-tight
+               Q+ (2r − 1, q e ) → Q+ (2er − 1, q)                     i-tight                i-tight
+                                                                                             e
+                                                                                              −1
+               Q− (2r + 1, q e ) → Q− (e(2r + 2) − 1, q)              m-ovoid             m qq−1 -ovoid
+
+
+The second author has also generalised the so-called “derivation” method of Payne and
+Thas, which was used to obtain new ovoids of generalised quadrangles. In [24], it is shown
+that derivation in higher rank hermitian spaces and hyperbolic quadrics yields new m-
+ovoids from old ones.
+
+Theorem 9 ([24, Theorem 2.1]) Let O be an m-ovoid of a finite polar space S of rank
+r in PG(2r − 1, q) and let ` be an r-subspace of PG(2r − 1, q) such that `⊥ ∩ O ⊆ `. Then
+
+
+                                                            13
+O0 := (O\`) ∪ (`⊥ ∩ S) is an m-ovoid of S.
+
+By [24, Lemma 2.2], when S is one of H(2r − 1, q 2 ) or Q+ (2r − 1, q), the existence of ` in
+the above theorem is assured.
+
+
+5.4   m-systems and eggs
+
+
+Recall that an m-system of a finite polar space S is a maximal set of m totally isotropic
+subspaces of S which are pairwise opposite. In this section, we show that in symplectic
+spaces and elliptic quadrics, there is a strong connection to eggs. We first point out that
+the results in this section are already known, but for which a direct proof has not been
+given. It is shown in [28] that if S is a symplectic space, an elliptic quadric, or a hermitian
+space (even dimension), then all m-systems of S are SPG-reguli of the ambient projective
+space (see [28, §2.1] for the definition of an SPG-regulus). From this observation, and [9,
+§2], it follows that every m-system of W(4m + 3, q) and Q− (4m + 3, q) is a pseudo-ovoid
+(n.b. a more general result was proved in [9]).
+
+An egg of the projective space PG(2n + m − 1, q) is a set E of q m + 1 subspaces of
+dimension (n − 1) such that every three are independent (i.e., span a (3n − 1)-dimensional
+subspace), and such that each element of E is contained in a common complement to the
+other elements of E (i.e., each element of E is contained in a (n + m − 1)-dimensional
+subspace having no point in common with any other element of E). The theory of eggs
+is equivalent to the theory of translation generalised quadrangles (see [32, Chapter 8]). If
+q is even, then m = n or m = 2n, and for q odd, the only known examples of eggs have
+m = n or m = 2n. The latter are known as pseudo-ovoids (notice that an ovoid is an egg
+with m = 2n = 2). All known eggs are elementary, that is, they arise by field reduction
+of an ovoid of PG(3, q) or an oval of PG(2, q).
+
+Theorem 10 Let S be one of the polar spaces W(4m + 3, q) or Q− (4m + 3, q). Then an
+m-system of S is a pseudo-ovoid of PG(4m + 3, q).
+
+
+PROOF. Let E1 and E2 be two elements of an m-system M, and let Σ be the elements
+of S in the span of these two elements. If S = W(4m + 3, q), then Σ is isomorphic to
+W(2m + 1, q) as E1 and E2 are opposite. In the case that S = Q− (4m + 3, q), we have
+that Σ is isomorphic to Q+ (2m + 1, q). In the following, we will denote by Σ a subspace
+of S described below:
+
+                                     S                  Σ
+                               W(4m + 3, q)        W(2m + 1, q)
+                               Q− (4m + 3, q) Q+ (2m + 1, q)
+
+We will show that Σ ∪ Σ⊥ is 2-tight. First we look at the case where S is W(4m + 3, q). Let
+P be a point of S, and suppose firstly that it resides in the exterior of Σ ∪ Σ⊥ . Then P ⊥
+intersects Σ and Σ⊥ each in subspaces of dimension 2m. If P lies in Σ, then P ⊥ intersects
+Σ in a 2m-dimensional subspace and Σ⊥ in a (2m + 1)-dimensional subspace. A similar
+
+
+                                              14
+argument applies for the case that P is in Σ⊥ , and hence there are two constants for the
+value |P ⊥ ∩ (Σ ∪ Σ⊥ )| depending on P being in Σ ∪ Σ⊥ or not. By the values we derived
+for these intersections, it follows that Σ ∪ Σ⊥ is 2-tight.
+
+Now suppose that S is Q− (4m + 3, q). First note that Σ⊥ is isomorphic to Q− (2m + 1, q)
+and hence |Σ ∪ Σ⊥ | = 2(q 2m+1 − 1)/(q − 1). Let P be a point of S, and suppose firstly
+that it resides in the exterior of Σ ∪ Σ⊥ . Then P ⊥ intersects Σ and Σ⊥ each in parabolic
+quadrics of dimension 2m. So |P ⊥ ∩ (Σ ∪ Σ⊥ )| = 2(q 2m − 1)/(q − 1). If P lies in Σ, then
+P ⊥ intersects Σ in a cone with vertex P subtended by a hyperbolic quadric of dimension
+2m − 1. So |P ⊥ ∩ Σ| = q(q m − 1)(q m−1 + 1)/(q − 1) + 1. Since P is not in Σ⊥ , we have
+that P ⊥ meets meets Σ⊥ in a parabolic quadric of dimension 2m. Therefore
+
+         |P ⊥ ∩ (Σ ∪ Σ⊥ )| = |P ⊥ ∩ Σ| + |P ⊥ ∩ Σ⊥ |
+                           = q(q m − 1)(q m−1 + 1)/(q − 1) + 1 + (q 2m − 1)/(q − 1)
+                           = q m + 2(q 2m − 1)/(q − 1).
+
+Again, a similar argument applies for the case that P is in Σ⊥ , and hence there are two
+constants for the value |P ⊥ ∩ (Σ ∪ Σ⊥ )| depending on P being in Σ ∪ Σ⊥ or not. Therefore
+Σ ∪ Σ⊥ is 2-tight. So Σ ∪ Σ⊥ meets the set of underlying points of M in
+
+                                              q m+1 − 1
+                                          2
+                                                 q−1
+
+points, which is the total size of E1 ∪ E2 . Hence if E3 is an element of M distinct from
+E1 and E2 , then we have that E3 is disjoint from Σ, and so hE1 , E2 , E3 i is as large as
+possible; a (3m + 2)-subspace. If we define T (E) = E ⊥ for every element E of M, we see
+that the T (E) play the role of tangent spaces in the axioms for an egg.                
+
+
+There are no known m-systems of W(4m + 3, q), q odd. By a result of Hamilton and
+Mathon [21], there are no m-systems of W(2n + 1, q) for n > 2m + 1 (we have n = 2m + 1
+here). Luyckx and Thas (see [29] and [30]) showed that there is a unique 1-system of
+Q− (7, q), namely that arising by field reduction of the elliptic quadric Q− (3, q 2 ). Thus the
+unique 1-system of Q− (7, q) is an elementary pseudo-ovoid.
+
+
+5.5   The Split Cayley hexagon
+
+
+The analogue of an intriguing set for the Split Cayley hexagon H(q) gives rise to an
+intriguing set of Q(6, q) in its natural embedding and has been studied by De Wispelaere
+in her Ph. D. thesis [10]. We say that a set of points I of a generalised hexagon is intriguing,
+if there are two constants h1 and h2 , such that |P ⊥ ∩ I| equals h1 for points P ∈ I, and
+h2 for points P in the exterior of I. Let A be the adjacency matrix of the point graph of
+H(q) and let η be the constant function with value 1. The following facts can either be
+established easily or found in [3, §6.5]:
+
+ (i) the eigenvalues of A are q(q + 1), 2q − 1, −1, and −q − 1;
+(ii) η is an eigenvector of A with eigenvalue k = q(q + 1);
+
+
+                                                15
+(iii) (h1 − h2 − k − 1)XI + h2 η is an eigenvector of A with eigenvalue h1 − h2 − 1.
+
+So the possible values for h1 − h2 of a proper intriguing set of H(q) are 2q, 0, and −q. We
+will call an intriguing set positive, zero, or negative, if the difference h1 − h2 is positive,
+zero, or negative respectively.
+
+A distance-2-ovoid of H(q) is a set of points such that each line of H(q) meets it in
+precisely one point. For more on distance-2-ovoids, see [10]. A distance-2-ovoid is an
+example of a negative intriguing set of H(q) with intersection numbers (1, q + 1), and
+each such intriguing set of H(q) is a distance-2-ovoid. Moreover, if I is a set of points
+of H(q) such that each line of H(q) meets I in m points, then I is a negative intriguing
+set of H(q) with intersection numbers (m(q + 1) − q, m(q + 1)). An ovoid of H(q) is a
+set of q 3 + 1 pairwise opposite points of H(q). Dually, a spread of H(q) is a set of q 3 + 1
+pairwise opposite lines of H(q). The point-sets underlying ovoids and spreads of H(q) are
+examples of zero intriguing sets of H(q) with intersection numbers (1, 1) and (q + 1, q + 1)
+respectively. The converse is also true. Finally, the points of a subhexagon of order (q, 1)
+in H(q) is a positive intriguing set of H(q) with intersection numbers (2q + 1, 1) (and vice
+versa).
+
+To date, there are only four known distance-2-ovoids of H(q) and they have been classified
+for q ∈ {2, 3, 4}. (See [11–13] for the cases q = 2 and q = 3. The case q = 4 was achieved
+recently by Sven Reichard [33]). Thas [36] showed that an ovoid of H(q) exists if and only
+if Q(6, q) has an ovoid. Moreover, Q(6, q) has an ovoid for q an odd power of 3 (see [38]),
+and these are the only field orders for which ovoids are known to exist.
+
+Now the stabiliser of H(q) in GO7 (q) (i.e., the Ree group G2 (q)) has rank 3 on the
+points of Q(6, q). Hence, G2 (q) admits four irreducible submodules, compared to the three
+irreducible submodules of GO7 (q). The dimensions of these modules are precisely the
+multiplicities of the eigenvalues corresponding to the associated point graph in question
+(i.e., that for H(q) or Q(6, q)). It turns out that two of the eigenspaces of H(q) combine to
+yield one of the eigenspaces of Q(6, q) and thus the negative and positive intriguing sets
+of H(q) are in fact tight sets of Q(6, q); the zero intriguing sets of H(q) with parameters
+(m, m) are m-ovoids of Q(6, q).
+
+
+
+6   Sets of Type (a, b) and Non-existence Results
+
+
+It was shown in the seminal work of Shult and Thas [35], that an m-system sometimes
+gives rise to a strongly regular graph. To be more specific, the points underlying the
+elements of an m-system of H(2r, q 2 ), Q− (2r + 1, q), or W(2r − 1, q), have two intersection
+numbers with respect to hyperplanes. Such a set gives rise naturally to a strongly regular
+graph (see [5] for a description of Delsarte’s construction). We have analogous results for
+m-ovoids and i-tight sets of finite polar spaces.
+
+Theorem 11 Let S be one of the polar spaces H(2r, q 2 ), Q− (2r+1, q), or W(2r−1, q) and
+let O be a proper m-ovoid that spans the ambient projective space. Then the set of points
+covered by O have two intersection numbers with respect to hyperplanes and so defines a
+
+
+                                             16
+strongly regular graph with parameters (v, k, λ, µ) as follows:
+
+         S               H(2r, q 2 )                   Q− (2r + 1, q)                W(2r − 1, q)
+          v                q 4r+2                           q 2r+2                       q 2r
+          k        m(q 2 − 1)(q 2r+1 + 1)           m(q − 1)(q r+1 + 1)           m(q − 1)(q r + 1)
+          λ m(q 2 − 1)(3 + m(q 2 − 1)) − q 2r+1 m(3 + m(q − 1))(q − 1) − q r m(3 + m(q − 1))(q − 1) − q r
+          µ      m(q 2 − 1)(m(q 2 − 1) + 1)       m(q − 1)(m(q − 1) + 1)       m(q − 1)(m(q − 1) + 1)
+
+
+
+
+PROOF. Here we outline some of the steps needed to observe this result. First recall
+that a hyperplane is the perp of a point of the ambient projective space. So we consider
+two types of points: those in S and those in the exterior of S. In the former case, we
+know that for all P ∈ S, the number of points of S collinear with P is determined by the
+type of S, and we get two intersection numbers for |P ⊥ ∩ O|; call them h1 and h2 . In the
+latter (which does not occur for symplectic spaces), we have for all P ∈/ S that P ⊥ is a
+                                                   ⊥
+non-degenerate hyperplane, and so by Lemma 7, P ∩ S is an i-tight set for some i, and
+hence intersects O in mi points. Coincidentally, for the polar spaces we are considering,
+the value of i that we obtain implies that O has precisely the two intersection numbers
+h1 and h2 that we had before:
+
+
+
+                 S            H(2r, q 2 )          Q− (2r + 1, q)           W(2r − 1, q)
+                 h1        m(q 2r−1 + 1)              m(q r + 1)            m(q r−1 + 1)
+                 h2 m(q 2r−1 + 1) − q 2r−1 m(q r + 1) − q r m(q r−1 + 1) − q r−1
+
+
+Hence O gives rise to a projective set [c, d + 1, h1 , h2 ] where c = |O| = mθr and d is the
+projective dimension (see also [21]). In turn, this projective set gives rise to a strongly
+regular graph with parameters (v, k, λ, µ) given below (note: β is the size of the underlying
+field, q or q 2 ):
+
+                 v = β d+1
+                 k = c(β − 1)
+                 λ = k 2 + 3k − β(k + 1)(2c − h1 − h2 ) + β 2 (c − h1 )(c − h2 )
+                 µ = β 2 (c − h1 )(c − h2 )/v.
+
+From these formulae, the result follows.                                                                    
+
+
+
+We have a similar result for tight sets.
+
+Theorem 12 Let S be one of the polar spaces H(2r − 1, q 2 ), Q+ (2r − 1, q), W(2r − 1, q)
+and let T be a proper i-tight set that spans the ambient projective space. Then the set
+of points covered by T have two intersection numbers with respect to hyperplanes and so
+
+
+                                                       17
+defines a strongly regular graph with parameters (v, k, λ, µ) as follows:
+
+                       S H(2r − 1, q 2 ) Q+ (2r − 1, q) W(2r − 1, q)
+                        v          q 4r               q 2r        q 2r
+                        k      i(q 2r − 1)      i(q r − 1)     i(q r − 1)
+                        λ i(i − 3) + q 2r i(i − 3) + q r i(i − 3) + q r
+                        µ        i(i − 1)           i(i − 1)   i(i − 1)
+
+
+PROOF. Similar to the proof of Theorem 11, except that the non-degenerate hyper-
+planes in the polar spaces here (if they exist), are m-ovoids for some m (and so intersect
+T in mi points).                                                                        
+
+
+Given that the parameters (in particular λ) of a strongly regular graph have to be non-
+negative integers, we now have some non-existence results concerning m-ovoids of some
+spaces.
+
+Theorem 13 Let S be one of the polar spaces H(2r, q 2 ), Q− (2r + 1, q), or W(2r − 1, q)
+and let O be an m-ovoid. Then m ⩾ b where b is given in the table below:
+                                                    √
+                            H(2r, q 2 )     9 + 4q 2r+1 )/(2q 2 − 2)
+                                            (−3 +
+                                           √
+                       Q− (2r + 1, q) (−3 + 9 + 4q r+1 )/(2q − 2)
+                                            √
+                       W(2r − 1, q) (−3 + 9 + 4q r )/(2q − 2)
+
+
+PROOF. First observe that if S is H(2r, q 2 ) or Q− (2r + 1, q), then a non-degenerate
+hyperplane section X ⊥ ∩ S is i-tight where i is q 2r−1 + 1 and q r + 1 respectively. By
+Corollary 5, O must meet X ⊥ in mi points, and since i 6= θr , we have that O is not
+contained in any non-degenerate hyperplane. Suppose X ∈ S and O is contained in X ⊥ .
+So |O| is equal to mθr−1 or mθr−1 − θr−1 + 1, according to whether X is in O or not.
+However |O| = mθr , which is strictly greater than both of these values. Therefore O must
+span PG(2r, q 2 ). So by Theorem 11 and our hypothesis on m, we would have a related
+strongly regular graph with a negative value for λ – a contradiction. Therefore, there are
+no m-ovoids of S with m < b.                                                            
+
+
+Note that if S is H(2r, q 2 ) or Q− (2r + 1, q), the above bounds are greater than 1, and in
+the case S = W(2r − 1, q), the bound is greater than 1 if r > 2; so in these cases ovoids
+never exist. Hence we have proved via this method a non-existence result due to Thas
+[36]. Unforunately, a similar approach does not yield useful conditions on the existence of
+tight sets. Now we prove the non-existence of 2-ovoids in certain polar spaces.
+
+Theorem 14 The following polar spaces do not admit 2-ovoids:
+
+ (i) W(2r − 1, q) for r > 2 and q odd;
+
+
+                                                    18
+ (ii) Q− (2r + 1, q) for r > 2;
+(iii) H(2r, q 2 ) for r > 2;
+(iv) Q(2r, q) for r > 4.
+
+
+
+
+PROOF. Let O be a 2-ovoid of the polar space S and let P be a point of O. Then every
+line of S on P contains at most one further point of O. Hence the set of points Q ∈ O
+that are collinear but not equal to P , projects onto an ovoid of P ⊥ /P , which is a polar
+space of the same type as S but of rank one less. Since W(2r − 3, q) has no ovoids for q
+odd and r > 2, it follows that W(2r − 1, q) has no 2-ovoids for q odd and r > 2. Similarly,
+since Q− (2r − 1, q) has no ovoids for r > 2, it follows that Q− (2r + 1, q) has no 2-ovoids
+for r > 2. Also, since H(2r − 2, q 2 ) has no ovoids for r > 2, it follows that H(2r, q 2 ) has
+no 2-ovoids for r > 2. Finally, since Q(2r − 2, q) has no ovoids for r > 4, it follows that
+Q(2r, q) has no 2-ovoids for r > 4.                                                          
+
+
+
+
+One could also extend the method of the last proof to Q(8, q). It was shown by Ball,
+Govaerts, and Storme [1] that Q(6, q) has no ovoids for q a prime number greater than 3,
+and hence Q(8, q) has no 2-ovoids for these values of q. Below we prove the non-existence
+of irreducible i-tight sets for small i, which extends the results of Drudge mentioned in
+Section 3.
+
+Theorem 15 Let q be a prime power and we will suppose that q is a square when referring
+to a hermitian variety. There are no irreducible i-tight sets in W(2r −1, q), H(2r −1, q), or
+Q+ (2r − 1, q) for 2 < i < q , where q + q is the size of the smallest non-trivial blocking set
+in PG(2, q) for q > 2, and 2 = 2. Moreover, there are no proper 2-tight sets in H(2r −1, q)
+or Q+ (2r − 1, q), and for r odd there are no i-tight sets (including the reducible examples)
+in Q+ (2r − 1, q) for the values of i given above.
+
+
+
+
+PROOF. Let T be an irreducible i-tight set in W(2r − 1, q), H(2r − 1, q), or Q+ (2r −
+1, q), where 2 < i < q . The underlying set of points of T is a minihyper of PG(2r −
+1, q) with parameters satisfying the hypotheses of [20, Theorem 13]. It follows from their
+theorem that T is the union of i subspaces, each of dimension r − 1. If the polar space
+is not W(2r − 1, q), it follows that these subspaces are maximals, and the result is a
+consequence. A minimal counterexample in W(2r − 1, q) contains no maximal. Call the
+subspaces U1 , . . . , Ui . For a point P in Uj , we have that P ⊥ ∩ Uk is either a hyperplane
+of Uk or Uk itself. Hence there is a unique j for which the latter alternative occurs for
+P . Thus the non-empty sets amongst the set of Uk⊥ ∩ Uj (where 1 ⩽ k ⩽ i) partition
+the points of Uj not in the radical of Uj . Since there are less than q choices for k and
+at least q r−1 points to be covered, some Uk⊥ equals Uj . But now Uj ∪ Uk is 2-tight (since
+the radical of Uj is now empty), and the original set is reducible. When the polar space
+is Q+ (2r − 1, q) and r is odd, the largest partial spread has size 2, and so there are no
+reducible examples either.                                                                  
+
+
+                                              19
+Remark:
+                                        √
+The quantity q is bounded below by q, with equality when q is square (see [4]), but
+better bounds exist for q not a square. Moreover, these bounds are always being improved.
+
+
+
+
+7     Known Intriguing Sets in Polar Spaces of Low Rank
+
+
+In the last section of [2], some computer results were reported of interesting intriguing
+sets of classical generalised quadrangles. The same will be done here except that we will
+limit our scope to polar spaces of rank at most 3. It will be evident from the data below
+that intriguing sets are very much abundant in polar spaces of low rank, although we will
+be interested in knowing which type of intriguing set is more dominant. Corollary 5 seems
+to indicate that spaces with many m-ovoids do not harbour as many i-tight sets, and vice
+versa.
+
+
+
+7.1    Symplectic spaces
+
+
+For q even, there exist ovoids of W(3, q). Moreover, there exist sets of disjoint ovoids of
+W(3, q) and hence there are many m-ovoids arising in W(3, q) for q even. It was shown
+in [2] that for q odd, there exists a partition of the set of points of W(3, q) into 2-ovoids.
+Therefore, there exist m-ovoids of W(3, q) for every possible even value of m. Moreover,
+it has been shown recently by computer that the only m-ovoid of W(3, 3) is the 2-ovoid
+constructed in [2]. In the last section of [2], there were descriptions of some computer
+results in W(3, 7) where there are partitions of the set of points of W(3, 7) into tight sets.
+They arise by taking A7 acting on its fully deleted permutation module. It has two orbits
+on points (each is therefore intriguing) which are 15-tight and 35-tight respectively. The
+subgroup A6 of A7 has four orbits on points of W(3, 7) of lengths 40, 120, 120, and 120.
+By taking a union of two of the larger orbits, one obtains a partial spread of 30 lines. The
+remaining orbits are 5-tight and 15-tight respectively.
+
+Recall from the introduction that there is a unique perp-system of PG(5, 3) giving rise
+to a 3-ovoid of W(5, 3). The stabiliser of this 3-ovoid in PGSp6 (3) is S5 . If one takes the
+subgroup of S5 isomorphic to S4 , then a union of orbits of it forms a 3-ovoid that is not a
+perp-system. To date, we have been unable to give a geometric description of this 3-ovoid.
+For q even, W(5, q) is isomorphic to Q(6, q), and hence there are many 1-systems giving
+rise to (q + 1)-ovoids of W(5, q). By computer, we have classified the proper m-ovoids of
+W(5, 2) which turn out to be 3-ovoids or complements thereof. In fact, there are 13,384 of
+these 3-ovoids, and they arise either as the points underlying a 1-system, or their stabiliser
+is A5 ×C2 or 21+4 .(S3 ×S3 ). The m-systems of W(5, 2) were classified in [21]. We list below
+a table summarising the known m-ovoids of W(5, q), q odd, which do not arise from the
+points underlying a 1-system, nor those that are known to be reducible. We also restrict
+m to the interval 1 ⩽ m ⩽ (q 2 + q)/2, since other m-ovoids arise as complements.
+
+
+                                             20
+                               q   m      Stabiliser       q      m          Stabiliser
+                               3   3           S4          5      5     (C5 × A5 ) : C4
+                                   3           S5                 10    (C5 × A5 ) : C4
+                                   6       C7 : C 6               15    (C5 × A5 ) : C4
+                                                                            (21+4 .A5 ).2
+                                                                            (A4 × A5 ).2
+                                                                           52 : (C4 × S3 )
+                                                                                J2 .2
+Table 2
+Interesting m-ovoids of W(5, q), q odd.
+
+
+
+7.2   Hermitian spaces
+
+
+As was noted in [2], there exist partitions of H(3, q 2 ) into disjoint ovoids (which are called
+fans) for all q. Thus, there exist m-ovoids of H(3, q 2 ) for all possible q. For tight sets,
+we have the points covered by partial spreads of H(3, q 2 ), embedded symplectic spaces
+W(3, q), and those obtained by field reduction of W(1, q 4 ); or complements and unions
+of these. It is not known whether there exists a tight set of H(3, q 2 ) which cannot be
+constructed this way.
+
+To date, there are no known m-ovoids of H(4, q 2 ), and it was shown in [2] that if an m-
+                                        √
+ovoid exists in H(4, q 2 ), then m ⩾ q. Now we saw in Section 5 that every i-tight set of
+H(3, q 2 ) gives rise to an i-tight set of H(4, q 2 ) by its natural embedding. The only known
+tight sets of H(4, q 2 ) are contained in a non-degenerate hyperplane section, or arise as the
+points of a partial spread.
+
+Recall that in H(5, q 2 ), the points lying on a non-degenerate hyperplane section form a
+(q 2 + 1)-ovoid, and by field reduction of H(2, q 6 ), we induce a (q 2 + 1)-ovoid of H(5, q 2 ).
+In H(5, 22 ) and H(5, 32 ), there exist partitions of the point sets into m-ovoids, one part of
+which is the classical (q 2 + 1)-ovoid. These are summarised below:
+
+                                    q     m          Stabiliser        Comments
+                                    2     5     3.PSU5 (22 ).2         H(4, 22 )
+                                          6         PSL2 (11).S3       –
+                                          10        PSL2 (11).S3       –
+                                    3     10    8.PSU5 (32 ).2         H(4, 32 )
+                                          36         C244 : C10        –
+                                          45         C244 : C10        –
+Table 3
+Partitions of H(5, q 2 ) into m-ovoids.
+
+
+Once one looks further to higher q, there are more partitions of H(5, q 2 ) into a non-
+degenerate hyperplane section and at least two m-ovoids. In H(5, q 2 ), there exist (q + 1)-
+tight sets obtained by field reduction of H(1, q 6 ). We also have an interesting example in
+H(5, 22 ) of an 11-tight set admitting the almost simple group M22 .2. Note that the same
+group acts on a 2-dimensional dual hyperoval.
+
+
+                                                         21
+As for H(6, q 2 ), there are no nontrivial m-ovoids known. Now a non-degenerate hyperplane
+section of H(6, q 2 ) is (q 5 + 1)-tight, and if I is an i-tight set of H(5, q 2 ) (for some i), then
+the natural embedding of I in H(6, q 2 ) yields an i-tight set. The only known tight sets of
+H(6, q 2 ) are those induced by a tight set of H(5, q 2 ) (see above).
+
+
+7.3   Parabolic quadrics
+
+
+In Section 5 we saw that non-degenerate hyperplane sections and subfield geometries gave
+rise to intriguing sets of parabolic quadrics. We also found that intriguing sets of the Split
+Cayley hexagon H(q) produce intriguing sets of Q(6, q). In [2], there were many m-ovoids
+of Q(4, q) found by computer, however, it is still unknown whether there exist 2-ovoids of
+Q(4, q) for q > 5. In addition, we have classified m-ovoids of Q(4, 3) by computer, finding
+a unique 1-ovoid, a unique 2-ovoid and a unique 3-ovoid.
+
+In Q(6, 3), there are m-ovoids for every possible m (since there exists a partition of the
+points into ovoids). Similarly, there are many tight sets of Q(6, 3) arising from partial
+spreads. In Q(6, 5), we have a 2-tight set admitting 2.PSL3 (5).2, which is precisely the
+stabiliser of the weak subhexagon of order (11, 1) in the dual of H(5). In the complement
+of this 2-tight set lies a quadric Q+ (5, 5) which is 26-tight. There are some interesting
+m-ovoids of Q(6, 5), namely, a hemisystem admitting 3.A7 .2, elliptic quadric Q− (5, 5), a
+15-ovoid admitting 23 .PSL3 (2), a 15-ovoid admitting PSU3 (3).2, and a 16-ovoid admitting
+3.A6 .2.
+
+
+7.4   Elliptic quadrics
+
+
+Recall that a parabolic quadric Q(2r, q) embedded in Q− (2r + 1, q) is (q r + 1)-tight. For all
+q, there exist spreads of Q− (5, q), and hence many tight sets (see [28, A.3.4]). In Q− (7, q),
+not much is known about its tight sets. There are no ovoids of Q− (5, q), but there do exist
+interesting (q + 1)/2-ovoids (i.e., hemisystems) of Q− (5, q). Indeed, Segre [34] proved that
+a proper m-ovoid of Q− (5, q) is a hemisystem, and that there exist no proper m-ovoids for
+q even. Recently, it has been shown by Cossidente and Penttila [7] that for q odd, there
+exists a hemisystem of Q− (5, q) admitting PΩ−                −
+                                                  4 (q). In Q (5, 5), there is a hemisystem
+admitting 3.A7 .2, and in Q− (5, 7), there is a hemisystem admitting a metacyclic group of
+order 516 (see [7]). Below, we summarise the known hemisystems of Q− (5, q) for small q.
+By [29] and [30], Q− (7, q) has a unique 1-system for all q, which gives rise to a (q +1)-ovoid
+of Q− (7, q); otherwise there are no other proper m-ovoids known.
+
+                                q   Group admitted     q   Group admitted
+                                3      PSL3 (4)        7       24 .A5
+                                5      PΩ−
+                                         4 (5)               C43 : C12
+                                        3.A7 .2        9      PΩ−
+                                                                4 (9)
+                                7      PΩ−
+                                         4 (7)               C73 : C12
+Table 4
+Known hemisystems of Q− (5, q) for small q.
+
+
+                                                  22
+7.5   Klein quadric
+
+
+As noted by Drudge [15], tight sets of the Klein quadric Q+ (5, q) are exactly the images
+of Cameron-Liebler line classes of PG(3, q). These have their own literature which can be
+found in Govaerts and Penttila [18]. Applying the Klein correspondence to a packing of
+PG(3, q) (a partition of the lines into spreads) gives a partition of the point set of Q+ (5, q)
+into ovoids. Packings of PG(3, q) were first constructed in [14]. This shows that m-ovoids
+of Q+ (5, q) exist for all possible m. Irreducible 2-ovoids of Q+ (5, q) were constructed in
+Ebert [17] and Drudge [16].
+
+
+
+References
+
+
+[1] S. Ball, P. Govaerts, and L. Storme. On ovoids of parabolic quadrics. Des. Codes Cryptogr.,
+    38(1):131–145, 2006.
+
+[2] J. Bamberg, M. Law, and T. Penttila. Tight sets and m-ovoids of generalised quadrangles.
+    to appear in Combinatorica.
+
+[3] A. E. Brouwer, A. M. Cohen, and A. Neumaier. Distance-regular graphs, volume 18 of
+    Ergebnisse der Mathematik und ihrer Grenzgebiete (3) [Results in Mathematics and Related
+    Areas (3)]. Springer-Verlag, Berlin, 1989.
+
+[4] A. Bruen. Baer subplanes and blocking sets. Bull. Amer. Math. Soc., 76:342–344, 1970.
+
+[5] R. Calderbank and W. M. Kantor. The geometry of two-weight codes. Bull. London Math.
+    Soc., 18(2):97–122, 1986.
+
+[6] P. J. Cameron and R. A. Liebler. Tactical decompositions and orbits of projective groups.
+    Linear Algebra Appl., 46:91–102, 1982.
+
+[7] A. Cossidente and T. Penttila. Hemisystems on the Hermitian surface. J. London Math.
+    Soc. (2), 72(3):731–741, 2005.
+
+[8] F. De Clerck, M. Delanote, N. Hamilton, and R. Mathon.           Perp-systems and partial
+    geometries. Adv. Geom., 2(1):1–12, 2002.
+
+[9] S. De Winter and J. A. Thas. SPG-reguli satisfying the polar property and a new semipartial
+    geometry. Des. Codes Cryptogr., 32(1-3):153–166, 2004.
+
+[10] A. De Wispelaere. Ovoids and spreads of finite classical generalized hexagons and
+     applications. Ph. D. Thesis, The University of Ghent, 2005.
+
+[11] A. De Wispelaere, J. Huizinga, and H. Van Maldeghem. Ovoids and spreads of the
+     generalized hexagon H(3). Discrete Math., 305(1-3):299–311, 2005.
+
+[12] A. De Wispelaere and H. Van Maldeghem. Some new two-character sets in PG(5, q 2 ) and a
+     distance-2-ovoid in the generalized hexagon H(4). to appear in Discrete Math.
+
+[13] A. De Wispelaere and H. Van Maldeghem. A distance-2-spread of the generalized hexagon
+     H(3). Ann. Comb., 8(2):133–154, 2004.
+
+
+                                              23
+[14] R. H. F. Denniston. Packings of PG(3, q). In Finite geometric structures and their
+     applications (Centro Internaz. Mat. Estivo (C.I.M.E.), II Ciclo, Bressanone, 1972), pages
+     193–199. Edizioni Cremonese, Rome, 1973.
+
+[15] K. Drudge. Extremal sets in projective and polar spaces. Ph. D. Thesis, The University of
+     Western Ontario, 1998.
+
+[16] K. Drudge. Proper 2-covers of PG(3, q), q even. Geom. Dedicata, 80(1-3):59–64, 2000.
+
+[17] G. L. Ebert. The completion problem for partial packings. Geom. Dedicata, 18(3):261–267,
+     1985.
+
+[18] P. Govaerts and T. Penttila. Cameron-Liebler line classes in PG(3, 4). Bull. Belg. Math.
+     Soc. Simon Stevin, 12(5):793–804, 2006.
+
+[19] P. Govaerts and L. Storme. On a particular class of minihypers and its applications. II.
+     Improvements for q square. J. Combin. Theory Ser. A, 97(2):369–393, 2002.
+
+[20] P. Govaerts and L. Storme. On a particular class of minihypers and its applications. I. The
+     result for general q. Des. Codes Cryptogr., 28(1):51–63, 2003.
+
+[21] N. Hamilton and R. Mathon. Existence and non-existence of m-systems of polar spaces.
+     European J. Combin., 22(1):51–61, 2001.
+
+[22] N. Hamilton and C. T. Quinn. m-systems of polar spaces and maximal arcs in projective
+     planes. Bull. Belg. Math. Soc. Simon Stevin, 7(2):237–248, 2000.
+
+[23] J. W. P. Hirschfeld and J. A. Thas. General Galois geometries. Oxford Mathematical
+     Monographs. The Clarendon Press Oxford University Press, New York, 1991. Oxford Science
+     Publications.
+
+[24] S. Kelly. Constructions of intriguing sets from field reduction and derivation. to appear in
+     Des. Codes and Cryptogr.
+
+[25] P. Kleidman and M. Liebeck. The subgroup structure of the finite classical groups, volume
+     129 of London Mathematical Society Lecture Note Series. Cambridge University Press,
+     Cambridge, 1990.
+
+[26] M. W. Liebeck. Permutation modules for rank 3 unitary groups. J. Algebra, 88(2):317–329,
+     1984.
+
+[27] M. W. Liebeck. Permutation modules for rank 3 symplectic and orthogonal groups. J.
+     Algebra, 92(1):9–15, 1985.
+
+[28] D. Luyckx. m-systems of finite classical polar spaces. Ph. D. Thesis, The University of
+     Ghent, 2002.
+
+[29] D. Luyckx and J. A. Thas. The uniqueness of the 1-system of Q− (7, q), q odd. J. Combin.
+     Theory Ser. A, 98(2):253–267, 2002.
+
+[30] D. Luyckx and J. A. Thas. The uniqueness of the 1-system of Q− (7, q), q even. Discrete
+     Math., 294(1-2):133–138, 2005.
+
+[31] S. E. Payne. Tight pointsets in finite generalized quadrangles. Congr. Numer., 60:243–260,
+     1987. Eighteenth Southeastern International Conference on Combinatorics, Graph Theory,
+     and Computing (Boca Raton, Fla., 1987).
+
+
+                                              24
+[32] S. E. Payne and J. A. Thas. Finite generalized quadrangles, volume 110 of Research Notes
+     in Mathematics. Pitman (Advanced Publishing Program), Boston, MA, 1984.
+
+[33] S. Reichard. Enumerating spreads in incidence structures. in preparation.
+
+[34] B. Segre. Forme e geometrie hermitiane, con particolare riguardo al caso finito. Ann. Mat.
+     Pura Appl. (4), 70:1–201, 1965.
+
+[35] E. E. Shult and J. A. Thas. m-systems of polar spaces. J. Combin. Theory Ser. A, 68(1):184–
+     204, 1994.
+
+[36] J. A. Thas. Ovoids and spreads of finite classical polar spaces. Geom. Dedicata, 10(1-4):135–
+     143, 1981.
+
+[37] J. A. Thas. Interesting pointsets in generalized quadrangles and partial geometries. Linear
+     Algebra Appl., 114/115:103–131, 1989.
+
+[38] J. Tits. Sur la trialité et certains groupes qui s’en déduisent. Inst. Hautes Etudes Sci. Publ.
+     Math., 2:14–60, 1959.
+
+
+
+
+                                                 25
+

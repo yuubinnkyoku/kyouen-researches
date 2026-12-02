@@ -1,0 +1,62 @@
+{
+ "graph": {
+  "size": 31,
+  "edges_inside": 0,
+  "ok": true
+ },
+ "coordinates": {
+  "pairs": 465,
+  "collinear": 0,
+  "ok": true
+ },
+ "H_32set": {
+  "pairs": 496,
+  "collinear": 0,
+  "ok": true
+ },
+ "board": {
+  "points": 400,
+  "lines": 400,
+  "witness_board_points": [
+   8,
+   114,
+   126,
+   128,
+   147,
+   148,
+   164,
+   183,
+   188,
+   192,
+   200,
+   203,
+   207,
+   211,
+   215,
+   224,
+   228,
+   233,
+   243,
+   247,
+   261,
+   272,
+   275,
+   283,
+   299,
+   312,
+   318,
+   332,
+   340,
+   344,
+   367,
+   368
+  ],
+  "line_hit_histogram": {
+   "1": 256,
+   "0": 144
+  },
+  "lines_with_2plus": 0,
+  "ok": true
+ },
+ "verdict": "PASS: 31-point independent set in H' (32 in H, 33 in W(3,7) with p0), all three levels"
+}

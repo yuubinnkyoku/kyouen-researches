@@ -1,0 +1,91 @@
+============================================================================== 
+PART A  calibration on real m-ovoids
+  [board q=7] points=400 lines=400 widths=[8] degrees=[8]
+  q7_m2_m2_run_csp: |S|=100 lines=400 ovoid=True deg=[14] E=2800 T=5600/5600 lam_min=-2.000000 mult=300/300 spec_err=1.42e-14
+  q7_m4_P1+P2: |S|=200 lines=400 ovoid=True deg=[28] E=5600 T=11200/11200 lam_min=-4.000000 mult=202/202 spec_err=6.04e-14
+  q7_m4_P1+P3: |S|=200 lines=400 ovoid=True deg=[28] E=5600 T=11200/11200 lam_min=-4.000000 mult=201/201 spec_err=2.84e-14
+  q7_m4_P1+P4: |S|=200 lines=400 ovoid=True deg=[28] E=5600 T=11200/11200 lam_min=-4.000000 mult=206/206 spec_err=3.55e-14
+  q7_m4_P2+P3: |S|=200 lines=400 ovoid=True deg=[28] E=5600 T=11200/11200 lam_min=-4.000000 mult=206/206 spec_err=3.91e-14
+  q7_m4_P2+P4: |S|=200 lines=400 ovoid=True deg=[28] E=5600 T=11200/11200 lam_min=-4.000000 mult=201/201 spec_err=3.02e-14
+  q7_m4_P3+P4: |S|=200 lines=400 ovoid=True deg=[28] E=5600 T=11200/11200 lam_min=-4.000000 mult=202/202 spec_err=2.13e-14
+  [board q=5] points=156 lines=156 widths=[6] degrees=[6]
+  q5_m3: |S|=78 lines=156 ovoid=True deg=[15] E=1170 T=1560/1560 lam_min=-3.000000 mult=78/78 spec_err=8.88e-15
+============================================================================== 
+PART B  forced data for a hypothetical (q=7,m=3) block graph
+{
+ "q": 7,
+ "m": 3,
+ "v_points": 400,
+ "b_lines": 400,
+ "S": 150,
+ "deg_C": 21,
+ "E": 4200,
+ "E_pred": 4200,
+ "cliques": 150,
+ "clique_size": 8,
+ "T": 8400,
+ "K4": 10500,
+ "mult_lam_min": 250,
+ "rank_B": 150,
+ "spectral_T": 8400,
+ "T_matches_spectrum": true,
+ "cs": {
+  "sum_c_all": 84000,
+  "nonadj_pairs": 75600,
+  "sum_c_nonadj": 58800,
+  "cauchy_schwarz_lower": 45733.333333333336
+ },
+ "trA4": {
+  "const": 478800,
+  "lam4_min": 48266.66666666667
+ }
+}
+============================================================================== 
+PART C  explicit non-geometric graph with all that data
+{
+ "design": {
+  "blocks": 150,
+  "block_size": [
+   8
+  ],
+  "linear": true,
+  "replication": [
+   3
+  ],
+  "E": 4200,
+  "degree": [
+   21
+  ]
+ },
+ "spectrum": {
+  "lam1": 21.0,
+  "lam_min": -3.0,
+  "mult_lam_min": 253,
+  "rank_BD": 147,
+  "v_minus_rank": 253,
+  "BtB_minus_Aplus3I_maxabs": 0.0
+ },
+ "cliques": {
+  "T": 9600,
+  "T_pred": 8400,
+  "K4": 15986,
+  "K4_pred": 10500,
+  "max_clique": 22,
+  "block_edges_are_cliques": true
+ },
+ "G_side": {
+  "mu_sum": -800.0,
+  "mu_sum2": 8800.0,
+  "mu_sum3": -41600.0,
+  "mu_sum4": 668000.0,
+  "mu_max": 16.0,
+  "K4_from_sum4": 29039.0,
+  "D_from_sum4": 17450048.0,
+  "H_degrees": [
+   16
+  ],
+  "H_locally_8K2": false
+ }
+}
+
+wrote blocks_out.json
