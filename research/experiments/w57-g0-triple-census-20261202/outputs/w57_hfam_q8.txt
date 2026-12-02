@@ -1,0 +1,11 @@
+q=8 H-family count=37632 closed-form=37632 match=true theta0=5376 I-values=7 ms=220
+I-pairs(=expected orbits)=7 expected=7 match=true
+  I-pair 1/1 size=5376 bfs-covered=5376 single-orbit=true size-match-formula=true stab=48 int=true
+  I-pair 4/4 size=5376 bfs-covered=5376 single-orbit=true size-match-formula=true stab=48 int=true
+  I-pair 5/5 size=5376 bfs-covered=5376 single-orbit=true size-match-formula=true stab=48 int=true
+  I-pair 6/6 size=5376 bfs-covered=5376 single-orbit=true size-match-formula=true stab=48 int=true
+  I-pair 7/7 size=5376 bfs-covered=5376 single-orbit=true size-match-formula=true stab=48 int=true
+  I-pair 2/2 size=5376 bfs-covered=5376 single-orbit=true size-match-formula=true stab=48 int=true
+  I-pair 3/3 size=5376 bfs-covered=5376 single-orbit=true size-match-formula=true stab=48 int=true
+I->-I witness via l_[[0,-1],[1,0]]: ok=7 bad=0
+RESULT hfam q=8: orbits=7/7 full-single-orbit+size=7 bad=0 flip-witness=7/7 ms=731

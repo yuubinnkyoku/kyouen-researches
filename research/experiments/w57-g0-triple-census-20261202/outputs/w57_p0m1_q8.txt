@@ -1,0 +1,21 @@
+q=8 p0m1-transfer: keys=19 all-count+single-orbit=true ms=2636
+  P1 count=4608 closed=4608 match=true single-orbit=true stab=56
+  P2 count=2304 closed=2304 match=true single-orbit=true stab=112
+  P3 count=252 closed=252 match=true single-orbit=true stab=1024
+  P4 count=32256 closed=32256 match=true single-orbit=true stab=8
+  P5 count=16128 closed=16128 match=true single-orbit=true stab=16
+  P6|1|coll count=256 closed=256 match=true single-orbit=true stab=1008
+  P6|1|nc count=16128 closed=16128 match=true single-orbit=true stab=16
+  P6|2|coll count=256 closed=256 match=true single-orbit=true stab=1008
+  P6|2|nc count=16128 closed=16128 match=true single-orbit=true stab=16
+  P6|3|coll count=256 closed=256 match=true single-orbit=true stab=1008
+  P6|3|nc count=16128 closed=16128 match=true single-orbit=true stab=16
+  P6|4|coll count=256 closed=256 match=true single-orbit=true stab=1008
+  P6|4|nc count=16128 closed=16128 match=true single-orbit=true stab=16
+  P6|5|coll count=256 closed=256 match=true single-orbit=true stab=1008
+  P6|5|nc count=16128 closed=16128 match=true single-orbit=true stab=16
+  P6|6|coll count=256 closed=256 match=true single-orbit=true stab=1008
+  P6|6|nc count=16128 closed=16128 match=true single-orbit=true stab=16
+  P6|7|coll count=256 closed=256 match=true single-orbit=true stab=1008
+  P6|7|nc count=16128 closed=16128 match=true single-orbit=true stab=16
+RESULT p0m1 q=8: keys=19 allOK=true

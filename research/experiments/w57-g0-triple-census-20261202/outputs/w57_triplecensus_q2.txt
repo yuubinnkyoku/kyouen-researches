@@ -1,0 +1,28 @@
+q=2 NP=15 gens=7 |G0|=48 triples=455 expected=455 match=true classes=25 census-ms=8
+per-class BFS: full-single-orbit=25 capped=0 impure=0 bfs-short=0
+  KEY L|P1;P1;P5|p0m0p0s1|rL count=12 rep=1,3,5 bfs=12 FULL-SINGLE-ORBIT impure=0 stab=4 int=true
+  KEY L|P2;P2;P2|p0m0p0s1|r0 count=4 rep=1,7,9 bfs=4 FULL-SINGLE-ORBIT impure=0 stab=12 int=true
+  KEY L|P3;P3;P3|p0m1p0s1|rL count=3 rep=0,1,2 bfs=3 FULL-SINGLE-ORBIT impure=0 stab=16 int=true
+  KEY L|P4;P4;P6|1|coll|p0m1p0s1|r0 count=4 rep=0,3,4 bfs=4 FULL-SINGLE-ORBIT impure=0 stab=12 int=true
+  KEY L|P4;P4;P6|1|nc|p0m0p0s1|r0 count=12 rep=1,11,13 bfs=12 FULL-SINGLE-ORBIT impure=0 stab=4 int=true
+  KEY NL|P1;P1;P2|p0m0p0s0|r1:alnz count=24 rep=1,3,7 bfs=24 FULL-SINGLE-ORBIT impure=0 stab=2 int=true
+  KEY NL|P1;P1;P6|1|coll|p0m0p0s1|r1:alz count=12 rep=1,3,4 bfs=12 FULL-SINGLE-ORBIT impure=0 stab=4 int=true
+  KEY NL|P1;P1;P6|1|nc|p0m0p0s1|r1:alz count=12 rep=1,3,6 bfs=12 FULL-SINGLE-ORBIT impure=0 stab=4 int=true
+  KEY NL|P1;P2;P4|p0m0p0s0|r1:alnz count=48 rep=1,3,8 bfs=48 FULL-SINGLE-ORBIT impure=0 stab=1 int=true
+  KEY NL|P1;P3;P4|p0m0p0s1|r1:alz count=24 rep=1,2,3 bfs=24 FULL-SINGLE-ORBIT impure=0 stab=2 int=true
+  KEY NL|P1;P3;P4|p0m1p0s1|r1:alz count=24 rep=0,1,3 bfs=24 FULL-SINGLE-ORBIT impure=0 stab=2 int=true
+  KEY NL|P1;P4;P5|p0m0p0s0|r1:alnz count=48 rep=1,3,11 bfs=48 FULL-SINGLE-ORBIT impure=0 stab=1 int=true
+  KEY NL|P1;P4;P6|1|nc|p0m0p0s0|r1:alnz count=48 rep=1,3,12 bfs=48 FULL-SINGLE-ORBIT impure=0 stab=1 int=true
+  KEY NL|P2;P2;P2|p0m0p0s1|r1:alz:p0 count=4 rep=1,7,10 bfs=4 FULL-SINGLE-ORBIT impure=0 stab=12 int=true
+  KEY NL|P2;P2;P3|p0m0p0s1|r1:alz:p0 count=12 rep=1,2,7 bfs=12 FULL-SINGLE-ORBIT impure=0 stab=4 int=true
+  KEY NL|P2;P3;P3|p0m1p0s1|r1:alz:p0 count=12 rep=0,1,7 bfs=12 FULL-SINGLE-ORBIT impure=0 stab=4 int=true
+  KEY NL|P2;P4;P4|p0m0p0s0|r1:alnz count=24 rep=1,7,13 bfs=24 FULL-SINGLE-ORBIT impure=0 stab=2 int=true
+  KEY NL|P3;P4;P4|p0m1p0s1|r1:alz count=24 rep=0,1,11 bfs=24 FULL-SINGLE-ORBIT impure=0 stab=2 int=true
+  KEY NL|P4;P4;P5|p0m0p0s1|r1:alz count=12 rep=1,11,14 bfs=12 FULL-SINGLE-ORBIT impure=0 stab=4 int=true
+  KEY NL|P4;P4;P5|p0m1p0s1|r1:alz count=12 rep=0,3,5 bfs=12 FULL-SINGLE-ORBIT impure=0 stab=4 int=true
+  KEY NL|P4;P4;P6|1|coll|p0m0p0s1|r1:alz count=12 rep=1,11,12 bfs=12 FULL-SINGLE-ORBIT impure=0 stab=4 int=true
+  KEY NL|P4;P4;P6|1|nc|p0m1p0s1|r1:alz count=12 rep=0,3,6 bfs=12 FULL-SINGLE-ORBIT impure=0 stab=4 int=true
+  KEY NL|P5;P5;P6|1|nc|p0m0p0s0|r1:alnz count=24 rep=3,5,11 bfs=24 FULL-SINGLE-ORBIT impure=0 stab=2 int=true
+  KEY NL|P5;P6|1|coll;P6|1|nc|p0m0p0s1|r1:alz count=24 rep=3,4,5 bfs=24 FULL-SINGLE-ORBIT impure=0 stab=2 int=true
+  KEY NL|P6|1|nc;P6|1|nc;P6|1|nc|p0m0p0s0|r1:alnz count=8 rep=3,6,12 bfs=8 FULL-SINGLE-ORBIT impure=0 stab=6 int=true
+RESULT q=2: classes=25 full=25 impure=0 ms=16

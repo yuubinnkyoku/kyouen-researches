@@ -1,0 +1,13 @@
+q=4 p0m1-transfer: keys=11 all-count+single-orbit=true ms=41
+  P1 count=320 closed=320 match=true single-orbit=true stab=12
+  P2 count=160 closed=160 match=true single-orbit=true stab=24
+  P3 count=30 closed=30 match=true single-orbit=true stab=128
+  P4 count=960 closed=960 match=true single-orbit=true stab=4
+  P5 count=480 closed=480 match=true single-orbit=true stab=8
+  P6|1|coll count=32 closed=32 match=true single-orbit=true stab=120
+  P6|1|nc count=480 closed=480 match=true single-orbit=true stab=8
+  P6|2|coll count=32 closed=32 match=true single-orbit=true stab=120
+  P6|2|nc count=480 closed=480 match=true single-orbit=true stab=8
+  P6|3|coll count=32 closed=32 match=true single-orbit=true stab=120
+  P6|3|nc count=480 closed=480 match=true single-orbit=true stab=8
+RESULT p0m1 q=4: keys=11 allOK=true
