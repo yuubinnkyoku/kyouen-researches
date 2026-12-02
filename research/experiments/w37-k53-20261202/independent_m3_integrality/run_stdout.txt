@@ -1,0 +1,35 @@
+==============================================================================
+A/B: calibration of Thm O (equitable partition) and Thm Q (c4 formula)
+==============================================================================
+  board q=7: True
+  [q7_m2_m2_run_csp] q=7 m=2 N=100 d=8 | b=5.038e-29 (b_exact=0) w_identity=True | c4=578 pred=578 Q_ok=True | quotient_eigs=[-8.0, 56.0]
+  [q7_m4_P1+P2] q=7 m=4 N=200 d=24 | b=1.236e-28 (b_exact=0) w_identity=True | c4=63216 pred=63216 Q_ok=True | quotient_eigs=[-8.0, 56.0]
+  [q7_m4_P1+P3] q=7 m=4 N=200 d=24 | b=2.058e-28 (b_exact=0) w_identity=True | c4=63432 pred=63432 Q_ok=True | quotient_eigs=[-8.0, 56.0]
+  [q7_m4_P1+P4] q=7 m=4 N=200 d=24 | b=1.044e-28 (b_exact=0) w_identity=True | c4=68400 pred=68400 Q_ok=True | quotient_eigs=[-8.0, 56.0]
+  [q7_m4_P2+P3] q=7 m=4 N=200 d=24 | b=1.699e-28 (b_exact=0) w_identity=True | c4=68400 pred=68400 Q_ok=True | quotient_eigs=[-8.0, 56.0]
+  [q7_m4_P2+P4] q=7 m=4 N=200 d=24 | b=1.149e-28 (b_exact=0) w_identity=True | c4=63432 pred=63432 Q_ok=True | quotient_eigs=[-8.0, 56.0]
+  [q7_m4_P3+P4] q=7 m=4 N=200 d=24 | b=1.433e-28 (b_exact=0) w_identity=True | c4=63216 pred=63216 Q_ok=True | quotient_eigs=[-8.0, 56.0]
+  board q=5: True
+  [q5_m3] block graph C: b=156 deg=[15] p2=2340 triangles=1560 (concurrent 1560) all_concurrent=True
+  [q5_m3] q=5 m=3 N=78 d=12 | b=6.612e-29 (b_exact=0) w_identity=True | c4=3504 pred=3504 Q_ok=True | quotient_eigs=[-6.0, 30.0]
+
+==============================================================================
+C: ILP over integer multiplicities (all eigenvalues integers)
+==============================================================================
+  certificate x = {-6: 32, -1: 22, 0: 38, 1: 25, 4: 1, 5: 17, 6: 14}
+    moments_ok=True s4=70544 c4=15420 K4=4145 window_ok=True mod24=8
+    multiset sums to 149: True; moments_ok=True trace_ok=True
+    sum4=70544 c4=15420 K4=4145 sum4_window_ok=True mod24_ok=True
+    ghost window: K4 in [3092,4372] (1279 values); c4 in [9102,16782]; sum4 in [45272,75992]
+    c4 == 6*K4-9450 on all ghosts: True
+    sum4 == 24*K4-28936 on all ghosts: True
+    certificate's K4=4145 lies in the ghost window: True
+    explicit matching ghost (n0..n6) = [231, 134, 10, 1700, 10, 134, 231]
+    [ilp] 4167 exact (u1..u6) solutions of the two odd-moment equations
+    random search: 40 distinct integer-multiplicity solutions
+    distinct sum4 values: [53216, 55472, 55616, 57728, 57800, 57824, 57920, 58376, 58952, 59168, 59288, 59528]
+    distinct K4 values:   [3423, 3517, 3523, 3611, 3614, 3615, 3619, 3638, 3662, 3671, 3676, 3686]
+    dual (m8=0): p2(C)=8400 (want 8400), p3(C)=50400 (want 50400) ok=True
+    bridge: sum4=70544 -> K4=4145 -> D=17275790 (window [17268419,17277379]) ok=True
+
+wrote integrality.json

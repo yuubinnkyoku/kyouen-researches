@@ -22,6 +22,9 @@ artifacts:
 - path: research/experiments/w37-k53-20261202/independent_m3_arrangement/PROOF8.md
   role: proof
   note: 定理 H（局所構造）・I（A+(q+1)I = BB^T）・J（interlacing）・K（モーメント）・L（平面 2 値性）・M（D の窓）・N（D の第 3 の公式）
+- path: research/experiments/w37-k53-20261202/independent_m3_integrality/PROOF9.md
+  role: proof
+  note: 4 次モーメント = D の同定、窓の 6.4 倍の締め上げ、整数性の無力の証明
 - path: research/experiments/w37-k53-20261202/independent_m3_arrangement/lp_certificate.json
   role: data
   note: スペクトル条件を全て満たす厳密有理数の固有値多重集合（= スペクトルでは排除不能の証明書）
@@ -92,7 +95,12 @@ PROOF6 の ghost の `3092〜3097` はこの窓の**下端**（`n₀ = 0` の切
   `m=3, q=7` で `n_in = 77700 + 4K₄ ∈ [90068, 95188]`。
 
 **したがって `D < 17,268,419` か `D > 17,277,379` を示せば 3-ovoid は存在しない。**
-これが現在の最も具体的な攻撃目標である。
+
+**追記（K1524）**: 4 次モーメントと `D` は同じ不変量であることが証明され（`c₄ = 6K₄ − 9450`、
+`Σλ⁴ = 24K₄ − 28936`）、窓は `45,272 ≤ Σλ⁴ ≤ 75,992`（`c₄ ∈ [9102, 16782]`）に 6.4 倍締まった。
+さらに整数重複度・Galois 安定性・equitable partition・双対ブロックグラフのモーメント・
+tight set の交点数では排除できないことが証明された。残る軸は 5 次以上のモーメントと
+ブロックグラフの分類だけである。
 
 ## 6. 較正
 

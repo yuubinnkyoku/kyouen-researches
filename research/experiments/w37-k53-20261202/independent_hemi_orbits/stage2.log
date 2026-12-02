@@ -1,0 +1,49 @@
+candidate matrices in Sp(4,7): 26
+  x0+=1*x1               bijection OK, collineation: True
+  x1+=1*x0               bijection OK, collineation: True
+  x2+=1*x3               bijection OK, collineation: True
+  x3+=1*x2               bijection OK, collineation: True
+  x0+=1*x3,x2+=1*x1      bijection OK, collineation: True
+  x3+=1*x0,x1+=1*x2      bijection OK, collineation: True
+  diag(1,1/1,1,1/1)      bijection OK, collineation: True
+  diag(1,1/1,1/1,1)      bijection OK, collineation: True
+  x0+=2*x1               bijection OK, collineation: True
+  x1+=2*x0               bijection OK, collineation: True
+  x2+=2*x3               bijection OK, collineation: True
+  x3+=2*x2               bijection OK, collineation: True
+  x0+=2*x3,x2+=2*x1      bijection OK, collineation: True
+  x3+=2*x0,x1+=2*x2      bijection OK, collineation: True
+  diag(2,1/2,2,1/2)      bijection OK, collineation: True
+  diag(2,1/2,1/2,2)      bijection OK, collineation: True
+  x0+=3*x1               bijection OK, collineation: True
+  x1+=3*x0               bijection OK, collineation: True
+  x2+=3*x3               bijection OK, collineation: True
+  x3+=3*x2               bijection OK, collineation: True
+  x0+=3*x3,x2+=3*x1      bijection OK, collineation: True
+  x3+=3*x0,x1+=3*x2      bijection OK, collineation: True
+  diag(3,1/3,3,1/3)      bijection OK, collineation: True
+  diag(3,1/3,1/3,3)      bijection OK, collineation: True
+  swap_planes            bijection OK, collineation: True
+  -I                     bijection OK, collineation: True
+
+kept 26 generators: ['x0+=1*x1', 'x1+=1*x0', 'x2+=1*x3', 'x3+=1*x2', 'x0+=1*x3,x2+=1*x1', 'x3+=1*x0,x1+=1*x2', 'diag(1,1/1,1,1/1)', 'diag(1,1/1,1/1,1)', 'x0+=2*x1', 'x1+=2*x0', 'x2+=2*x3', 'x3+=2*x2', 'x0+=2*x3,x2+=2*x1', 'x3+=2*x0,x1+=2*x2', 'diag(2,1/2,2,1/2)', 'diag(2,1/2,1/2,2)', 'x0+=3*x1', 'x1+=3*x0', 'x2+=3*x3', 'x3+=3*x2', 'x0+=3*x3,x2+=3*x1', 'x3+=3*x0,x1+=3*x2', 'diag(3,1/3,3,1/3)', 'diag(3,1/3,1/3,3)', 'swap_planes', '-I']
+
+--- images of the six sets under single generators ---
+  P1+P2    -> <new 4-ovoid> via ['x0+=1*x1', 'x1+=1*x0', 'x2+=1*x3', 'x3+=1*x2', 'x0+=1*x3,x2+=1*x1', 'x3+=1*x0,x1+=1*x2', 'x0+=2*x1', 'x1+=2*x0', 'x2+=2*x3', 'x3+=2*x2', 'x0+=2*x3,x2+=2*x1', 'x3+=2*x0,x1+=2*x2', 'diag(2,1/2,2,1/2)', 'diag(2,1/2,1/2,2)', 'x0+=3*x1', 'x1+=3*x0', 'x2+=3*x3', 'x3+=3*x2', 'x0+=3*x3,x2+=3*x1', 'x3+=3*x0,x1+=3*x2', 'diag(3,1/3,3,1/3)', 'diag(3,1/3,1/3,3)', 'swap_planes']
+  P1+P3    -> <new 4-ovoid> via ['x0+=1*x1', 'x1+=1*x0', 'x2+=1*x3', 'x3+=1*x2', 'x0+=1*x3,x2+=1*x1', 'x3+=1*x0,x1+=1*x2', 'x0+=2*x1', 'x1+=2*x0', 'x2+=2*x3', 'x3+=2*x2', 'x0+=2*x3,x2+=2*x1', 'x3+=2*x0,x1+=2*x2', 'diag(2,1/2,2,1/2)', 'diag(2,1/2,1/2,2)', 'x0+=3*x1', 'x1+=3*x0', 'x2+=3*x3', 'x3+=3*x2', 'x0+=3*x3,x2+=3*x1', 'x3+=3*x0,x1+=3*x2', 'diag(3,1/3,3,1/3)', 'diag(3,1/3,1/3,3)', 'swap_planes']
+  P1+P4    -> <new 4-ovoid> via ['x0+=1*x1', 'x1+=1*x0', 'x2+=1*x3', 'x3+=1*x2', 'x0+=1*x3,x2+=1*x1', 'x3+=1*x0,x1+=1*x2', 'x0+=2*x1', 'x1+=2*x0', 'x2+=2*x3', 'x3+=2*x2', 'x0+=2*x3,x2+=2*x1', 'x3+=2*x0,x1+=2*x2', 'diag(2,1/2,2,1/2)', 'diag(2,1/2,1/2,2)', 'x0+=3*x1', 'x1+=3*x0', 'x2+=3*x3', 'x3+=3*x2', 'x0+=3*x3,x2+=3*x1', 'x3+=3*x0,x1+=3*x2', 'diag(3,1/3,3,1/3)', 'diag(3,1/3,1/3,3)', 'swap_planes']
+  P2+P3    -> <new 4-ovoid> via ['x0+=1*x1', 'x1+=1*x0', 'x2+=1*x3', 'x3+=1*x2', 'x0+=1*x3,x2+=1*x1', 'x3+=1*x0,x1+=1*x2', 'x0+=2*x1', 'x1+=2*x0', 'x2+=2*x3', 'x3+=2*x2', 'x0+=2*x3,x2+=2*x1', 'x3+=2*x0,x1+=2*x2', 'diag(2,1/2,2,1/2)', 'diag(2,1/2,1/2,2)', 'x0+=3*x1', 'x1+=3*x0', 'x2+=3*x3', 'x3+=3*x2', 'x0+=3*x3,x2+=3*x1', 'x3+=3*x0,x1+=3*x2', 'diag(3,1/3,3,1/3)', 'diag(3,1/3,1/3,3)', 'swap_planes']
+  P2+P4    -> <new 4-ovoid> via ['x0+=1*x1', 'x1+=1*x0', 'x2+=1*x3', 'x3+=1*x2', 'x0+=1*x3,x2+=1*x1', 'x3+=1*x0,x1+=1*x2', 'x0+=2*x1', 'x1+=2*x0', 'x2+=2*x3', 'x3+=2*x2', 'x0+=2*x3,x2+=2*x1', 'x3+=2*x0,x1+=2*x2', 'diag(2,1/2,2,1/2)', 'diag(2,1/2,1/2,2)', 'x0+=3*x1', 'x1+=3*x0', 'x2+=3*x3', 'x3+=3*x2', 'x0+=3*x3,x2+=3*x1', 'x3+=3*x0,x1+=3*x2', 'diag(3,1/3,3,1/3)', 'diag(3,1/3,1/3,3)', 'swap_planes']
+  P3+P4    -> <new 4-ovoid> via ['x0+=1*x1', 'x1+=1*x0', 'x2+=1*x3', 'x3+=1*x2', 'x0+=1*x3,x2+=1*x1', 'x3+=1*x0,x1+=1*x2', 'x0+=2*x1', 'x1+=2*x0', 'x2+=2*x3', 'x3+=2*x2', 'x0+=2*x3,x2+=2*x1', 'x3+=2*x0,x1+=2*x2', 'diag(2,1/2,2,1/2)', 'diag(2,1/2,1/2,2)', 'x0+=3*x1', 'x1+=3*x0', 'x2+=3*x3', 'x3+=3*x2', 'x0+=3*x3,x2+=3*x1', 'x3+=3*x0,x1+=3*x2', 'diag(3,1/3,3,1/3)', 'diag(3,1/3,1/3,3)', 'swap_planes']
+
+--- all words of length <= 2 ---
+words: 702
+
+sympy PermutationGroup built (26 gens); computing order ...
+|G| = 138297600
+|Sp(4,7)| = 276595200 ; |PSp(4,7)| = |Sp|/2 = 138297600
+G equals the full projective image: True
+transitive on points: True
+orbits on points: [400]
+
+elapsed 7.7s
