@@ -82,3 +82,45 @@
 標準 11×11 空盤・19 roots・二石 root {60,27}・第三手 {100,108}・全 closure
 class は全時点 UNKNOWN・verdict 不消費。check.py/build.py は sandbox に
 repo 全体が無く未実行（慣例的開示）。
+
+## 追記（2026-12-02 第3セッション: 延長脚 q=37/41/49 の完遂と mask バグ修正）
+
+- 前回「4分で完了」した q=37/41/49 legs が ORBITSTAB FAIL 149 件・
+  位数 36/37/38 元を含む不可能な安定化群を返している問題を調査。
+  原因は classify.js ではなく w71.js 側: 安定化群スキャンの repMask が
+  `1<<x` の 32 ビットビットマスクで、JS のビット演算は 32bit で
+  打ち切られるため N = q+1 > 32（q ≥ 32）で完全に破綻
+  （1<<37 = 32 に折り返し）。位数 38 元が位数 48 の「安定化群」に
+  含まれるという不可能な出力の直接的説明。
+- 修正: repMask を Uint8Array(N) フラグ配列に置換。PSLWALK BFS と
+  orbitCensus の mask は q ≤ 17 / 死 code で影響なし。修正版 w71.js を
+  実験 dir に同梱（q ≤ 31 の既存 legs は N ≤ 32 で無影響・全従来結果
+  有効）。
+- 再実行: q=37（11.8s）・q=41・q=49 すべて k=4,5 で ALL OK
+  （COUNTS/orbitstab/hom/oddlaw/involaw/typelaw 全 OK）。
+- classify.js 再実行: q = 5..49 全 15 体 119 k=5 軌道で TOTAL FAILS: 0。
+  定理E の型別軌道数閉形式が q=37/41/49 でも完全一致:
+  q=37: C2=7・S3=1・C4=1・D5=0・T1=6（計 15 軌道）
+  q=41: C2=8・S3=0・C4=1・D5split=1・T1=8（計 18 軌道）
+  q=49: C2=9・S3=1・C4=1・D5nonsplit=1・T1=13（計 25 軌道）
+- 情報価値の高い新規確認事項:
+  (1) q=41 は 20 | q−1 = 40 かつ q ≡ 1 (mod 8) なのに F20 型軌道ゼロ。
+      Dickson 部分群分類による「char≠5 では F20 は 5 点集合を安定化しない」
+      予測（F20 = [char5] の全称閉形式）の判定実験として PASS。
+  (2) q=49 は p=7 の素数平方体での初の直接検証で、char≠5 の C4 軌道
+      （C4 = [4|48] = 1）が q=25（char 5・飲み込みで 0）と対照的に出現。
+  (3) 定理E の機械検証範囲が q ≤ 31（12 体）から q ≤ 49（15 体）へ拡大。
+- なお前回の「pslWalkQ=100 が遅い」の記録は正しくなかった: pslWalkQ=100 は
+  q ≤ 100 で PSLWALK BFS（O(軌道×|PSL|)）を走らせる指定で、4分で終わった
+  今回は pslWalkQ=17（=デフォルト）で walk をスキップしただけ。
+  PSL 分裂検証は q ≥ 32 では cfPSL/cfGsplit との BigInt 閉形式一致で行う
+  （q ≤ 31 の legs の PSLWALK は追加独立検証）。
+
+### main 反映（第3コミット）
+
+- outputs/w71_leg_{37,41,49}.txt・classify_report.txt 更新・修正版 w71.js
+  を実験 dir に追加。README/proof/K1545 に結果とバグ修正を追記。
+
+標準 11×11 空盤・19 roots・二石 root {60,27}・第三手 {100,108}・全 closure
+class は全時点 UNKNOWN・verdict 不消費。check.py/build.py は sandbox に
+repo 全体が無く未実行（慣例的開示）。

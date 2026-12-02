@@ -1,4 +1,4 @@
-parsed rows: total=154 k5=61 k7=9
+parsed rows: total=235 k5=119 k7=9
 
 q | type-census (k=5): type x n [obsSplit, predicted]
 q=5 (mod4=1, mod8=5): F20[C5unip]x1(sp=0/0)
@@ -13,5 +13,8 @@ q=25 (mod4=1, mod8=1): F20[C5unip]x1(sp=1/1) T1x2(sp=2/1) C2x4(sp=4/1) S3x1(sp=1
 q=27 (mod4=3, mod8=3): T1x2(sp=2/1) C2x6(sp=0/0)
 q=29 (mod4=1, mod8=5): C2x5(sp=5/1) T1x3(sp=3/1) C4x1(sp=0/0) D5[C5nonsplit]x1(sp=1/1)
 q=31 (mod4=3, mod8=7): C2x5(sp=0/0) T1x4(sp=4/1) D5[C5split]x1(sp=0/0) S3x1(sp=0/0)
+q=37 (mod4=1, mod8=5): C2x7(sp=7/1) T1x6(sp=6/1) S3x1(sp=1/1) C4x1(sp=0/0)
+q=41 (mod4=1, mod8=1): C2x8(sp=8/1) T1x8(sp=8/1) C4x1(sp=1/1) D5[C5split]x1(sp=1/1)
+q=49 (mod4=1, mod8=1): S3x1(sp=1/1) T1x13(sp=13/1) C4x1(sp=1/1) C2x9(sp=9/1) D5[C5nonsplit]x1(sp=1/1)
 
 TOTAL FAILS: 0

@@ -104,8 +104,9 @@ Stab(S) は次の 6 型のいずれかに同型で、S 上の作用は指定の�
   は x ↦ 2b − x 型対合で保たれる。いずれも Stab ⊇ D5。
 
 型ごとの実現可能性は census（outputs/w71_leg_*.txt、classify.js の
-type-census 表）で q = 5..49 の全 5 軌道について確認済みで、
-上の必要条件と一致する。■
+type-census 表）で q = 5..49 全 15 体 119 k=5 軌道について確認済みで、
+上の必要条件と一致する（q ≥ 32 の legs は 32bit mask バグ修正後の
+w71.js による再実行、README「バグ修正」参照）。■
 
 ## 定理B（per-orbit 分裂則、k=5）
 
