@@ -62,6 +62,14 @@ knowledge README を確認し、K1541 の「PSL 分裂の全称閉形式は次�
    分けると整理できる。次は k=5 の per-orbit 判定
    （cross-ratio 類の 5 点版不変量）。
 
+5. **末尾改行の正体（従来 lesson の訂正）**: w68/w69 が「push transport が
+   末尾改行を 1 個落とす」と記録してきた現象の原因は transport ではなく
+   **tools.file_system.bash の cat が stdout の末尾改行を 1 個落とす**こと。
+   transport 自体は byte-faithful（content+'\n' 補正で 3 push の実験で同定・
+   git blob SHA で 11/11 byte-exact 確認）。従って
+   「cat で読んだ content に '\n' を 1 個足してから push する」が正解で、
+   誤って二重に足すと published が 1 個余計になる（今回は 3 commit で修正）。
+
 ## 標準盤の状態（不変の再確認）
 
 標準 11×11 空盤・19 roots・二石 root {60,27}・第三手 {100,108}・
