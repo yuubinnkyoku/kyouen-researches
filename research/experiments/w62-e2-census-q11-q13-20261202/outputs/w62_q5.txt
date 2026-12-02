@@ -1,0 +1,13 @@
+w62 E2 q=5 NX=125 NH=31 |G0|=15000 minGens=4
+pair orbits total=5 (all=7750 covered=true)
+E2 triples total (to enumerate) = 240250
+E2 triples total=240250 expected=240250 ok=true
+E2 total orbits=35 sizes not dividing |G0|=0
+class 0:0: pairOrbits=1 tripleOrbits=7 nP values=7 cand=7 OK
+class 0:1: pairOrbits=1 tripleOrbits=11 nP values=11 cand=11 OK
+class 0:2: pairOrbits=1 tripleOrbits=11 nP values=11 cand=11 OK
+class 1:1: pairOrbits=1 tripleOrbits=3 nP values=3 cand=3 OK
+class 1:2: pairOrbits=1 tripleOrbits=3 nP values=3 cand=3 OK
+total orbits=35 candidate=35 match=true
+sum nP over pair orbits=35 identity ok=true
+RESULT w62 q=5: ALL PASS ms=24

@@ -1,0 +1,15 @@
+w62 E2 q=4 NX=64 NH=21 |G0|=3840 minGens=15
+pair orbits total=7 (all=2016 covered=true)
+E2 triples total (to enumerate) = 42336
+E2 triples total=42336 expected=42336 ok=true
+E2 total orbits=37 sizes not dividing |G0|=0
+class 0:0: pairOrbits=1 tripleOrbits=7 nP values=7 cand=7 OK
+class 0:1: pairOrbits=1 tripleOrbits=7 nP values=7 cand=7 OK
+class 0:2: pairOrbits=1 tripleOrbits=7 nP values=7 cand=7 OK
+class 0:3: pairOrbits=1 tripleOrbits=7 nP values=7 cand=7 OK
+class 1:1: pairOrbits=1 tripleOrbits=3 nP values=3 cand=3 OK
+class 1:2: pairOrbits=1 tripleOrbits=3 nP values=3 cand=3 OK
+class 1:3: pairOrbits=1 tripleOrbits=3 nP values=3 cand=3 OK
+total orbits=37 candidate=37 match=true
+sum nP over pair orbits=37 identity ok=true
+RESULT w62 q=4: ALL PASS ms=26
