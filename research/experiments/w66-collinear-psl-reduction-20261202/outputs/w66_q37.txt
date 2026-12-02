@@ -1,0 +1,12 @@
+q=37 NH=1407 |Gamma|=69293304 expected=69293304 OK=true (PSL-only mode: |Gamma| not re-verified by SS)
+|dir image (proj gens)|=25308 |SL2 mat gens|=25308 expected |PSL|=25308 OK=true
+K3: q=37 PSL 3-set orbits=2 expect=2 OK=true |stabS3|=6 stab∩PSL|=6 all-in-PSL=true criterionOK=true dets=1,36,36,1,1,36
+P4: q=37 PSL 4-set orbits=9 classes=7 splitClasses=2 predicted=9 OK=true perClassOK=true criterionInvariant=true
+  class lambda=4 type=generic |stab|=4 |stab∩PSL|=4 predictN=2 censusN=2 size=6327 critSplit=2 OK=true
+  class lambda=3 type=generic |stab|=4 |stab∩PSL|=2 predictN=1 censusN=1 size=12654 critSplit=1 OK=true
+  class lambda=5 type=generic |stab|=4 |stab∩PSL|=2 predictN=1 censusN=1 size=12654 critSplit=1 OK=true
+  class lambda=6 type=generic |stab|=4 |stab∩PSL|=2 predictN=1 censusN=1 size=12654 critSplit=1 OK=true
+  class lambda=8 type=generic |stab|=4 |stab∩PSL|=2 predictN=1 censusN=1 size=12654 critSplit=1 OK=true
+  class lambda=2 type=harmonic |stab|=8 |stab∩PSL|=4 predictN=1 censusN=1 size=6327 critSplit=1 OK=true
+  class lambda=11 type=equianharmonic |stab|=12 |stab∩PSL|=12 predictN=2 censusN=2 size=2109 critSplit=2 OK=true
+ALL OK=true

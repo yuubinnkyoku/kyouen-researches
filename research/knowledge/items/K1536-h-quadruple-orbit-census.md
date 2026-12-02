@@ -11,6 +11,7 @@ relations:
   - {type: related, target: K1527, note: "像位数 q³(q²−1) は補題 Z（kernel = Z(G0)）から従い、全 7 q で Schreier-Sims 位数と一致、全 transvection 生成元の membership sift で ALL IN。"}
   - {type: related, target: K1535, note: "三点系列の E2 完全分類に続き、四点の H 内側面（nExt=0）の有限 q での全構造を確定。H 外点を含む 4 点族は open。"}
   - {type: related, target: K1537, note: "本項の予想セクションの part22 軌道数予想（奇 (q−1)/2・偶 q−1）と part22 residual split の大域不変量は K1537 で全称証明（ι = ΔhA·ΔhB/D の F_q^×/{±1} 類による完全分類・安定化群 4/8）。素朴不変量群の purity fail の原因は D(dA,dB) 補正の欠落と特定。census 数値は q∈{2,...,25} に拡張し全一致。"}
+  - {type: extended_by, target: K1538, note: "次候補 (b) は K1538 で全称解決。part1111-all-F6（= Λ_4）の Γ-軌道は PSL(2,q) の P¹ 4 点軌道に完全帰着（定理 R）、q=7 の残差分裂 2058/686/686 と q=8/9 の census は定理 P4 の類別分類（アンハーモニック類・Stab ⊆ PSL 分裂判定）で完全説明。GF(9) の part1111 stab 48 = 2·24 の正体は char 3 で harmonic アンハーモニック類が 1 元に潰れるため安定化群が S4 になること（補題 C、GF(27) でも確認）。"}
 artifacts:
   - {path: research/experiments/w64-h-quadruple-census-20261202/w64.js, role: verifier, note: "H 内 4 点全列挙（colex combinadic rank）→ BFS 軌道分解 → sieve purity check → residual splits 列挙。q∈{2,3,4,5,7,8,9} 全 PASS（stabOK・sumOK・purity=true）"}
   - {path: research/experiments/w64-h-quadruple-census-20261202/README.md, role: manifest, note: "主張と根拠の区別（証明済/有限計算/purity 検証/予想）・数値表・発見と教訓（purity が弾いた素朴不変量群）・慣例的開示"}
@@ -68,6 +69,8 @@ purity check で全て反例検出済みのため、証明には新しい構造�
 4. part1111-all-F6 は PSL(2,q) の P¹ 4 点部分集合作用に帰着
    （K1531 F6 の 4 点版）。q=7 で 1 key に 3 軌道（2058/686/686）、
    PSL(2,7) 4 点軌道の古典的構造との接続が次の課題。
+   → K1538 で完全解決（定理 R の帰着 + 定理 P4 の類別分類。
+   3 軌道 = harmonic 不分裂 q²·42 + equianharmonic 分裂 2×q²·14）。
 
 ## 慣例的開示
 
@@ -83,6 +86,10 @@ purity check で全て反例検出済みのため、証明には新しい構造�
 - (a) part22 残差分裂の大域不変量と軌道数予想の証明
   （F_2 平面構造か PGL(2,q) の剰余類か、グリッドデータ
   outputs/w64_q{4,5,7}.txt が観測資料）。
+  → K1537 で解決（ι 類による完全分類）。
 - (b) part1111 の PSL(2,q) 4 点作用への帰着の定式化と
   q≥7 残差分裂の決定。
-- (c) H 外点を含む 4 点族（nExt ≥ 1）への拡張。
+  → K1538 で解決（定理 R + 定理 P4）。
+- (c) H 外点を含む 4 点族（nExt ≥ 1）への拡張（open）。
+- (d) 残る residual splits: part4（q=8,9 特別軌道）・part211（q=9）
+  の全称決定（open）。

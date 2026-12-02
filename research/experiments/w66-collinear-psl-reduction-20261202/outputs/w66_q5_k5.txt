@@ -1,0 +1,13 @@
+q=5 NH=31 |Gamma|=3000 expected=3000 OK=true
+|dir image (proj gens)|=60 |SL2 mat gens|=60 expected |PSL|=60 OK=true
+K3: q=5 PSL 3-set orbits=2 expect=2 OK=true |stabS3|=6 stab∩PSL|=6 all-in-PSL=true criterionOK=true dets=1,4,4,1,1,4
+P4: q=5 PSL 4-set orbits=1 classes=1 splitClasses=0 predicted=1 OK=true perClassOK=true criterionInvariant=true
+  class lambda=2 type=harmonic |stab|=8 |stab∩PSL|=4 predictN=1 censusN=1 size=15 critSplit=1 OK=true
+k=2: Lambda=375 GammaOrbits=1 PSLorbits=1 sumOK=true nMatch=true sizeOK=true bijectionOK=true dirPurity=true stabDivOK=true
+k=3: Lambda=500 GammaOrbits=2 PSLorbits=2 sumOK=true nMatch=true sizeOK=true bijectionOK=true dirPurity=true stabDivOK=true
+k=4: Lambda=375 GammaOrbits=1 PSLorbits=1 sumOK=true nMatch=true sizeOK=true bijectionOK=true dirPurity=true stabDivOK=true
+  k4 orbit id=0 size=375 stab_Gamma=8 pslSize=15 pslOrbit=0 dirs=0,1,2,3
+  k4 stab relation stab_Gamma = 2*stab_PSL OK=true
+k=5: Lambda=150 GammaOrbits=1 PSLorbits=1 sumOK=true nMatch=true sizeOK=true bijectionOK=true dirPurity=true stabDivOK=true
+familyScan: full-scan all-F6 4-sets=375 Lambda_4=375 miss=0 extra=0 OK=true
+ALL OK=true
