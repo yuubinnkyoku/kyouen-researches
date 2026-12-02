@@ -1,8 +1,19 @@
 """Step 4: independent verification of the LOWER half of theta(H) = q^2.
 
-X = (1/n) I + a A_D1 + b A_D2   (translation invariant, zero on every edge,
-tr X = 1).  Choose (a,b) so that X 1 = (1/q) 1; then tr(JX) = 1'X1 = n/q = q^2,
-so any PSD such X proves  theta(H) >= q^2,  and step3 gives theta(H) <= q^2.
+Explicit primal certificate  (translation invariant, zero on every edge, tr X = 1):
+
+        X = (1/q^3) * ( I + A_{D2} / (q-1) ),      D2 = {(t,u) : t != 0, u != 0}.
+
+Then
+  * X_ij = 0 whenever j-i in S (an edge), because S, D1 and D2 are disjoint classes
+    and only D2 carries a nonzero coefficient;
+  * tr X = 1 since A_D2 has zero diagonal;
+  * sum of all entries = 1 + n*|D2|/((q-1) q^3) = 1 + (q^2-1) = q^2, and
+    X 1 = (1/q) 1, so tr(JX) = 1'X1 = q^3/q = q^2;
+  * X >= 0 and lambda_max(X) = 1/q, because on the Fourier blocks
+    rho_m(X) = (1/q^3)(I + rho_m(A_D2)/(q-1)) with lambda_min(rho_m(A_D2)) = -(q-1).
+
+Hence theta(H) >= q^2, and step3 gives theta(H) <= q^2.
 """
 import json
 
@@ -27,22 +38,22 @@ for q in (3, 5, 7):
 
     AD1, AD2 = classsum(D1), classsum(D2)
     assert np.allclose(np.ones((n, n)) - np.eye(n) - AD1 - AD2, A)
-    target = 1.0 / q - 1.0 / n                  # value of X1 needed
-    best = None
-    for b in np.linspace(0.0, 4.0 / n, 4001):
-        a = (target - (q - 1) * (q * q - 1) * b) / (q - 1)
-        X = np.eye(n) / n + a * AD1 + b * AD2
-        w = np.linalg.eigvalsh(0.5 * (X + X.T))
-        if w.min() >= -1e-10:
-            val = float(X.sum())
-            if best is None or val > best[0]:
-                best = (val, float(a), float(b), float(w.min()), float(w.max()))
-    rec = dict(q=q, n=n, value=best[0], a=best[1], b=best[2],
-               min_eig=best[3], max_eig=best[4],
-               theta_upper=q * q, expected_value=q * q)
+
+    X = (np.eye(n) + AD2 / (q - 1)) / n
+    w = np.linalg.eigvalsh(0.5 * (X + X.T))
+    rec = dict(q=q, n=n,
+               tr=float(np.trace(X)),
+               value=float(X.sum()),
+               value_expected=q * q,
+               min_eig=float(w.min()),
+               max_eig=float(w.max()),
+               edge_leak=float(np.abs(X[A.astype(bool)]).max()),
+               X1_dev=float(np.abs(X.sum(1) - 1.0 / q).max()),
+               lam_min_A_D2_block=float(np.linalg.eigvalsh(AD2).min()))
     out[str(q)] = rec
-    print('q=%(q)d  X PSD with X1=(1/q)1: value tr(JX)=%(value).9f  (should be q^2=%(expected_value)d)'
-          '  a=%(a).6f b=%(b).6f  eig in [%(min_eig).2e, %(max_eig).6f]' % rec)
+    print('q=%(q)d n=%(n)d  tr=%(tr).12f  tr(JX)=%(value).9f (want q^2=%(value_expected)d)'
+          '  eig [%(min_eig).2e, %(max_eig).9f]  edge_leak=%(edge_leak).2e'
+          '  |X1-1/q|max=%(X1_dev).2e' % rec)
 
 with open('step4_primal.json', 'w') as f:
     json.dump(out, f, indent=1)

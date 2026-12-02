@@ -25,14 +25,18 @@ This contradicts "43 <= theta(H)" in the task statement. Both halves are explici
   9.000000000 / 25.000000000 / 49.000000000`. This is exactly the sibling's
   certificate `49 I - J + (49/8) A >= 0` — it bounds theta by **49**, not by 43.
 
-* **Lower (primal feasible point).** Take the *translation-invariant* ansatz
-  `X = (1/n) I + a A_{D1} + b A_{D2}` (so `X_ij = 0` on all edges, `tr X = 1`).
-  `X 1 = (1/n + 6a + 288b) 1`, and `tr(JX) = 1^T X 1 = n (1/n + 6a + 288b)`.
-  The choice `a + 48 b = 8/343` gives `X1 = (1/7)1`, hence `tr(JX) = 343/7 = 49`.
-  Feasibility (`X >= 0`) holds on the whole interval `b in [1/2646, 1/2058]`
-  (Fourier blocks of `graph_lib`; `rho_m(D2)` has eigenvalues in `[-6, 8]`),
-  e.g. `b = 1/2300`, so such an `X` exists. Therefore `theta >= 49`, and
-  `theta(H) = 49`.
+* **Lower (primal feasible point, closed form).** With `D2 = {(t,u) : t != 0, u != 0}`
+
+      X = (1/q^3) * ( I + A_{D2} / (q-1) ),        (X = (1/343)(I + A_D2/6) at q = 7)
+
+  is translation invariant and `X_ij = 0` on every edge (only the `D2` class carries
+  a coefficient, and `S`, `D1`, `D2` are disjoint). `tr X = 1`, `X 1 = (1/q) 1`,
+  hence `tr(JX) = 1'X1 = q^3/q = q^2`; and `lambda_max(X) = 1/q`, `X >= 0`, because
+  on the Fourier blocks `rho_m(A_{D2})` has minimum eigenvalue `-(q-1)`.
+  Verified: `tr(JX) = 9, 25, 49` exactly, min eig `~1e-16`, `lambda_max = 1/q`,
+  `edge_leak = 0`, `|X1 - 1/q| = 6e-17` (`step4_primal.py`, `step4_primal.json`).
+  This is the *same* `X` as the sibling's `H_primal` (`full_max_eig = 0.142857`).
+  Therefore `theta(H) >= q^2`, and with the dual certificate `theta(H) = q^2`.
 
 **Why the earlier "43" is wrong.** `343/43 = 2401/301 = 7.977` is only a valid
 *lower* bound for `theta(complement)`; the truth is `theta(complement) = q = 7`
@@ -126,4 +130,5 @@ carried by deeper structure. `step2b_subgrad.py`, `step2b_subgrad.json`.
 | `graph_lib.py` | copied from `independent_k1_lasserre` (verified Cayley/geometry model) |
 | `step2_pocs.py`, `step2_pocs.json` | FAILED solver attempt (documented above) |
 | `step2b_subgrad.py`, `step2b_subgrad.json` | working theta solver + the table in §3 (NUMERICAL) |
-| `step3_certificate.py`, `step3_certificate.json` | exact certificates for §1 and §2 (PROVED) |
+| `step3_certificate.py`, `step3_certificate.json` | exact dual certificate `q^2 I - J + cA >= 0` + vertex transitivity (§1 upper, §2) (PROVED) |
+| `step4_primal.py`, `step4_primal.json` | exact primal certificate `X = (1/q^3)(I + A_D2/(q-1))` (§1 lower) (PROVED) |
