@@ -1,0 +1,20 @@
+w63 q=4 char=2 NH=21 |G0|=3840
+PASS L1_c1: |Stab|=120 nP=3 | sector size 1 -> |Stab(T)|=120 triple orbit size=32 | sector size 5 -> |Stab(T)|=24 triple orbit size=160 | sector size 15 -> |Stab(T)|=8 triple orbit size=480
+PASS L1_c2: |Stab|=120 nP=3 | sector size 1 -> |Stab(T)|=120 triple orbit size=32 | sector size 5 -> |Stab(T)|=24 triple orbit size=160 | sector size 15 -> |Stab(T)|=8 triple orbit size=480
+PASS L1_c3: |Stab|=120 nP=3 | sector size 1 -> |Stab(T)|=120 triple orbit size=32 | sector size 5 -> |Stab(T)|=24 triple orbit size=160 | sector size 15 -> |Stab(T)|=8 triple orbit size=480
+PASS L0_c0: |Stab|=8 nP=7 | sector size 1 -> |Stab(T)|=8 triple orbit size=480 | sector size 8 -> |Stab(T)|=1 triple orbit size=3840 | sector size 8 -> |Stab(T)|=1 triple orbit size=3840 | sector size 1 -> |Stab(T)|=8 triple orbit size=480 | sector size 1 -> |Stab(T)|=8 triple orbit size=480 | sector size 1 -> |Stab(T)|=8 triple orbit size=480 | sector size 1 -> |Stab(T)|=8 triple orbit size=480
+PASS L0_c1: |Stab|=8 nP=7 | sector size 1 -> |Stab(T)|=8 triple orbit size=480 | sector size 8 -> |Stab(T)|=1 triple orbit size=3840 | sector size 8 -> |Stab(T)|=1 triple orbit size=3840 | sector size 1 -> |Stab(T)|=8 triple orbit size=480 | sector size 1 -> |Stab(T)|=8 triple orbit size=480 | sector size 1 -> |Stab(T)|=8 triple orbit size=480 | sector size 1 -> |Stab(T)|=8 triple orbit size=480
+PASS L0_c2: |Stab|=8 nP=7 | sector size 1 -> |Stab(T)|=8 triple orbit size=480 | sector size 8 -> |Stab(T)|=1 triple orbit size=3840 | sector size 8 -> |Stab(T)|=1 triple orbit size=3840 | sector size 1 -> |Stab(T)|=8 triple orbit size=480 | sector size 1 -> |Stab(T)|=8 triple orbit size=480 | sector size 1 -> |Stab(T)|=8 triple orbit size=480 | sector size 1 -> |Stab(T)|=8 triple orbit size=480
+PASS L0_c3: |Stab|=8 nP=7 | sector size 1 -> |Stab(T)|=8 triple orbit size=480 | sector size 8 -> |Stab(T)|=1 triple orbit size=3840 | sector size 8 -> |Stab(T)|=1 triple orbit size=3840 | sector size 1 -> |Stab(T)|=8 triple orbit size=480 | sector size 1 -> |Stab(T)|=8 triple orbit size=480 | sector size 1 -> |Stab(T)|=8 triple orbit size=480 | sector size 1 -> |Stab(T)|=8 triple orbit size=480
+PART1 ALL PASS (7 classes)
+PART2 total triples=42336 expected=42336 ok=true
+PART2 total orbits=37
+PASS class L0c0|0: orbits=7 (exp 7) sizes=[480,480,480,480,480,3840,3840]
+PASS class L0cX|1: orbits=7 (exp 7) sizes=[480,480,480,480,480,3840,3840]
+PASS class L0cX|2: orbits=7 (exp 7) sizes=[480,480,480,480,480,3840,3840]
+PASS class L0cX|3: orbits=7 (exp 7) sizes=[480,480,480,480,480,3840,3840]
+PASS class L1|1: orbits=3 (exp 3) sizes=[32,160,480]
+PASS class L1|2: orbits=3 (exp 3) sizes=[32,160,480]
+PASS class L1|3: orbits=3 (exp 3) sizes=[32,160,480]
+PART2 ALL PASS ms=42
+RESULT w63 q=4: PART1=PASS PART2=PASS overall=ALL PASS

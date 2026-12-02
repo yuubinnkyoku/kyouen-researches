@@ -1,0 +1,12 @@
+w63 q=3 char=odd NH=13 |G0|=648
+PASS L1_c1: |Stab|=24 nP=3 | sector size 1 -> |Stab(T)|=24 triple orbit size=27 | sector size 4 -> |Stab(T)|=6 triple orbit size=108 | sector size 8 -> |Stab(T)|=3 triple orbit size=216
+PASS L0_c0: |Stab|=6 nP=5 | sector size 1 -> |Stab(T)|=6 triple orbit size=108 | sector size 6 -> |Stab(T)|=1 triple orbit size=648 | sector size 3 -> |Stab(T)|=2 triple orbit size=324 | sector size 1 -> |Stab(T)|=6 triple orbit size=108 | sector size 2 -> |Stab(T)|=3 triple orbit size=216
+PASS L0_c1: |Stab|=3 nP=7 | sector size 1 -> |Stab(T)|=3 triple orbit size=216 | sector size 3 -> |Stab(T)|=1 triple orbit size=648 | sector size 3 -> |Stab(T)|=1 triple orbit size=648 | sector size 3 -> |Stab(T)|=1 triple orbit size=648 | sector size 1 -> |Stab(T)|=3 triple orbit size=216 | sector size 1 -> |Stab(T)|=3 triple orbit size=216 | sector size 1 -> |Stab(T)|=3 triple orbit size=216
+PART1 ALL PASS (3 classes)
+PART2 total triples=4563 expected=4563 ok=true
+PART2 total orbits=15
+PASS class L0c0|0: orbits=5 (exp 5) sizes=[108,108,216,324,648]
+PASS class L0cX|1: orbits=7 (exp 7) sizes=[216,216,216,216,648,648,648]
+PASS class L1|1: orbits=3 (exp 3) sizes=[27,108,216]
+PART2 ALL PASS ms=8
+RESULT w63 q=3: PART1=PASS PART2=PASS overall=ALL PASS
