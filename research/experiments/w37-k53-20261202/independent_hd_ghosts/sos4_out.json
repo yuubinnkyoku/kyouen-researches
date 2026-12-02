@@ -1,0 +1,26 @@
+{
+ "identity_max_error_random_x": 1.1368683772161603e-13,
+ "H3_ghost_per_line_sq": {
+  "min": 0.1874999999999999,
+  "max": 0.18749999999999994,
+  "target_3_over_16": 0.1875,
+  "all_positive": true
+ },
+ "H3_ghost_power_sums_per_line": {
+  "j1": 4.440892098500626e-16,
+  "j2": 4.440892098500626e-16,
+  "j3": 4.440892098500626e-16,
+  "j4": 0.1875,
+  "j5": 0.4687499999999991
+ },
+ "implication": {
+  "claim": "H_4 => x in {0,1}^P => (A x = 3*1) => 3-ovoid",
+  "proof": "per line: sum x^2(x-1)^2 = p4-2p3+p2 = 3-6+3 = 0, each term >= 0"
+ },
+ "blind_degrees": {
+  "d1": "blind (K1520: x - (3/8)1 in ker A, dim 175)",
+  "d2": "blind (PROOF12 thm 2; re-verified here at q=3,5,7)",
+  "d3": "blind (this work: 4-valued ghost from the 4-fold 2-ovoid partition)",
+  "d>=4": "NOT blind (this identity)"
+ }
+}

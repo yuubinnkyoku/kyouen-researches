@@ -27,10 +27,11 @@
 #include <stdint.h>
 #include <time.h>
 
-#define MAXN 600
+#define MAXN 400
 #define NW ((MAXN + 63) / 64)
 
 static int n;
+static int nw;
 static uint64_t adj[MAXN][NW];
 static int best;
 static long long nodes;
@@ -49,7 +50,7 @@ static double elapsed(void)
 
 static inline int firstbit(const uint64_t *Q)
 {
-    for (int w = 0; w < NW; w++)
+    for (int w = 0; w < nw; w++)
         if (Q[w]) return w * 64 + __builtin_ctzll(Q[w]);
     return -1;
 }
@@ -66,16 +67,16 @@ static void expand(uint64_t *P, int size)
     /* greedy sequential colouring of P (independent sets of P in the graph,
        i.e. colour classes whose members are mutually non-adjacent) */
     uint64_t copy[NW], Q[NW];
-    memcpy(copy, P, sizeof(uint64_t) * NW);
+    memcpy(copy, P, sizeof(uint64_t) * nw);
     int idx = 0, colour = 0;
     while (firstbit(copy) >= 0) {
         colour++;
-        memcpy(Q, copy, sizeof(uint64_t) * NW);
+        memcpy(Q, copy, sizeof(uint64_t) * nw);
         int v;
         while ((v = firstbit(Q)) >= 0) {
             Q[v >> 6] &= ~(1ULL << (v & 63));
             copy[v >> 6] &= ~(1ULL << (v & 63));
-            for (int w = 0; w < NW; w++) Q[w] &= ~adj[v][w];
+            for (int w = 0; w < nw; w++) Q[w] &= ~adj[v][w];
             order[idx] = v;
             colr[idx] = colour;
             idx++;
@@ -88,7 +89,7 @@ static void expand(uint64_t *P, int size)
         cur[size] = v;
         uint64_t newP[NW];
         int cnt = 0;
-        for (int w = 0; w < NW; w++) {
+        for (int w = 0; w < nw; w++) {
             newP[w] = P[w] & adj[v][w];
             cnt += __builtin_popcountll(newP[w]);
         }
@@ -129,6 +130,7 @@ int main(int argc, char **argv)
     if (!fh) { perror(path); return 2; }
     int m;
     if (fscanf(fh, "%d %d", &n, &m) != 2) return 2;
+    nw = (n + 63) / 64;
     if (n > MAXN) { fprintf(stderr, "n too large\n"); return 2; }
     memset(adj, 0, sizeof(adj));
     for (int e = 0; e < m; e++) {
@@ -162,9 +164,9 @@ int main(int argc, char **argv)
     if (nf == 0) {
         for (int v = 0; v < n; v++) P[v >> 6] |= 1ULL << (v & 63);
     } else {
-        memcpy(P, adj[forced[0]], sizeof(uint64_t) * NW);
+        memcpy(P, adj[forced[0]], sizeof(uint64_t) * nw);
         for (int i = 1; i < nf; i++)
-            for (int w = 0; w < NW; w++) P[w] &= adj[forced[i]][w];
+            for (int w = 0; w < nw; w++) P[w] &= adj[forced[i]][w];
         for (int i = 0; i < nf; i++)
             for (int j = i + 1; j < nf; j++) {
                 P[forced[i] >> 6] &= ~(1ULL << (forced[i] & 63));
@@ -173,7 +175,7 @@ int main(int argc, char **argv)
         memcpy(cur, forced, sizeof(int) * nf);
     }
     int cnt = 0;
-    for (int w = 0; w < NW; w++) cnt += __builtin_popcountll(P[w]);
+    for (int w = 0; w < nw; w++) cnt += __builtin_popcountll(P[w]);
 
     best = initbest > nf ? initbest : nf;
     bestsize = nf;

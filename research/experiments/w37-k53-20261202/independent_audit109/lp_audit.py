@@ -17,38 +17,35 @@ from geom import build  # noqa: E402
 
 
 # ------------------------------------------------------------------ spreads
-def find_spread(g, fixed=None, rng=None, tries=60):
+def find_spread(g, fixed=None, rng=None, tries=40):
     """Randomised exact cover of the point set by pairwise disjoint lines."""
-    n, lines = g["n"], g["lines"]
-    lset = [set(L) for L in lines]
+    n, lines, A = g["n"], g["lines"], g["A"]
+    nL = g["nL"]
     lop = [[] for _ in range(n)]
     for li, L in enumerate(lines):
         for p in L:
             lop[p].append(li)
     rng = rng or np.random.default_rng(0)
     for _ in range(tries):
-        covered = set()
+        covered = np.zeros(n, dtype=bool)
         chosen = []
+        lc = np.zeros(nL, dtype=np.int64)
         if fixed is not None:
             chosen.append(fixed)
-            covered |= lset[fixed]
+            covered[list(lines[fixed])] = True
+            lc += A[fixed]
         stuck = False
-        while len(covered) < n:
-            best_p, best_c = None, None
-            for p in range(n):
-                if p in covered:
-                    continue
-                cand = [li for li in lop[p] if not (lset[li] & covered)]
-                if best_c is None or len(cand) < len(best_c):
-                    best_p, best_c = p, cand
-                    if len(cand) <= 1:
-                        break
-            if not best_c:
+        while covered.sum() < n:
+            unc = np.flatnonzero(~covered)
+            p = int(unc[rng.integers(len(unc))])
+            cand = [li for li in lop[p] if lc[li] == 0]
+            if not cand:
                 stuck = True
                 break
-            li = best_c[int(rng.integers(len(best_c)))]
+            li = cand[int(rng.integers(len(cand)))]
             chosen.append(li)
-            covered |= lset[li]
+            covered[list(lines[li])] = True
+            lc += A[li]
         if not stuck:
             return chosen
     return None

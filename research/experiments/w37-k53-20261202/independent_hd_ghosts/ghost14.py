@@ -455,7 +455,7 @@ def part_F():
             if r < 3:
                 continue
             v = solve_pattern(comp, d)
-            if v:
+            if v is not None:
                 found.append({"pattern": list(comp), "values": [float(t) for t in v]})
         pat[f"d{d}"] = found
     rec["patterns_found_r3_r4"] = pat
@@ -463,7 +463,7 @@ def part_F():
     print("F:", json.dumps(rec, indent=1, default=float))
 
 
-def solve_pattern(comp, d, starts=300, seed=1):
+def solve_pattern(comp, d, starts=120, seed=1):
     """Real values (one per distinct part of the composition) with sum n_i v_i^j = 3, j=1..d."""
     from scipy.optimize import least_squares
     rng = np.random.default_rng(seed)
@@ -511,5 +511,7 @@ if __name__ == "__main__":
     with open(os.path.join(HERE, "ghost14_out.json"), "w") as f:
         json.dump(OUT, f, indent=1, default=float)
     print("\nwritten ghost14_out.json")
+
+
 
 
