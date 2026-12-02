@@ -1,0 +1,15 @@
+Nk^PGL closed form q=27: k=0..28 -> 1,1,1,1,5,8,34,73,196,382,745,1142,1665,1976,2170,1976,1665,1142,745,382,196,73,34,8,5,1,1,1,1
+class-count element total=19656 |PGL|=19656 match=true
+complement symmetry N_k = N_{q+1-k}: OK
+enumerated PGL elements=19656 expect=19656 match=true
+PSL elements=9828 expect=9828 match=true
+cycle-structure sanity: OK unip=728 split2=378 non2=351 (expect 728,378,351)
+class histogram (fp:order -> count): 0:14->2106 0:2->351 0:28->4212 0:4->702 0:7->2106 1:3->728 28:1->1 2:13->4536 2:2->378 2:26->4536
+PGL gens=3 closure order=19656 match=true
+PSL gens=3 closure order=9828 match=true
+k=2: closed=1 burnsidePGL=1 bfsPGL=1 allElemPGL=1 burnsidePSL=1 bfsPSL=1 split=0 w66pubPSL=n/a agree=true
+k=3: closed=1 burnsidePGL=1 bfsPGL=1 allElemPGL=1 burnsidePSL=1 bfsPSL=1 split=0 w66pubPSL=n/a agree=true
+k=4: closed=5 burnsidePGL=5 bfsPGL=5 allElemPGL=5 burnsidePSL=6 bfsPSL=6 split=1 w66pubPSL=n/a agree=true
+k=5: closed=8 burnsidePGL=8 bfsPGL=8 allElemPGL=8 burnsidePSL=10 bfsPSL=10 split=2 w66pubPSL=n/a agree=true
+k=6: closed=34 burnsidePGL=34 bfsPGL=34 allElemPGL=34 burnsidePSL=54 bfsPSL=54 split=20 w66pubPSL=n/a agree=true
+VERDICT q=27 kmax=6: ALL PASS

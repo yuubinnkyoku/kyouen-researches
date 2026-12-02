@@ -10,6 +10,7 @@ relations:
   - {type: extends, target: K1531, note: "k=3 の帰着は F6 の完全一般化で、『q ≡ 1 mod 4 でちょうど 2 軌道』を S3 ⊆ PSL 判定から独立に再証明（Stab_PGL({0,1,∞}) = S3 の det 類 {1,1,−1,−1,−1,−1} を全 q で機械照合）。"}
   - {type: extends, target: K1530, note: "定理 B・族辞書の延長線上で、共線族の安定化群が古典群 PSL(2,q) に落ちる構造をランク k に上げて全称化。"}
   - {type: related, target: K1527, note: "像位数 q³(q²−1)・kernel = Z(G0)（補題 Z）を Γ の行列模型 {[[A,0],[a,1]]: A∈SL(2,q)} の忠実性検証で再使用。"}
+  - {type: extended_by, target: K1541, note: "PGL(2,q) の k-部分集合軌道数 N_k^PGL(q) が全称 Burnside 閉形式化され、定理 R の帰着を通じて p0 避け直線上 k 点族の軌道数が全 k で確定。k=4 は本項の出版閉形式に specialize（14 値機械一致）、k≥5 の PSL 分裂実測値も蓄積。"}
   - {type: related, target: K1537, note: "K1537（part22 完全分類）と本項（part1111-all-F6 完全分類）で K1536 の H 内 residual splits の主要 2 族が全称決定された。残るは part4（q=8,9 特別軌道）・part211（q=9）。"}
 artifacts:
   - {path: research/experiments/w66-collinear-psl-reduction-20261202/proof.md, role: proof, note: "定理 R・補題 C・定理 P4・K3 の全称証明（全標数・全素数冪）。harmonic char 3 S4 の説明、equianharmonic 常分裂の巡回論法、指数 2 分裂補題を含む"}
