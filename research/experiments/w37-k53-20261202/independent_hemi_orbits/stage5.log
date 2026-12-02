@@ -1,0 +1,31 @@
+all frames verified: True
+total frames seen: 768
+
+frame counts (self, complement, others):
+  P1+P2   self=  8  others=[0, 0, 0, 0, 4]
+  P1+P3   self=  8  others=[0, 0, 0, 4, 0]
+  P1+P4   self=240  others=[0, 0, 120, 0, 0]
+  P2+P3   self=240  others=[0, 0, 120, 0, 0]
+  P2+P4   self=  8  others=[0, 4, 0, 0, 0]
+  P3+P4   self=  8  others=[4, 0, 0, 0, 0]
+
+element counts  (|Stab| = frames/2;  PSp part = square-lambda frames/2)
+  P1+P2   |Stab_PGSp|=  4  |Stab_PSp|=  2  orbit_PSp=69148800
+  P1+P3   |Stab_PGSp|=  4  |Stab_PSp|=  2  orbit_PSp=69148800
+  P1+P4   |Stab_PGSp|=120  |Stab_PSp|= 60  orbit_PSp=2304960
+  P2+P3   |Stab_PGSp|=120  |Stab_PSp|= 60  orbit_PSp=2304960
+  P2+P4   |Stab_PGSp|=  4  |Stab_PSp|=  2  orbit_PSp=69148800
+  P3+P4   |Stab_PGSp|=  4  |Stab_PSp|=  2  orbit_PSp=69148800
+
+classes under PSp(4,7) = image of Sp(4,7) (complete search, no other class reached):
+  ['P1+P2', 'P3+P4'] : orbit size 69148800, |Stab_PSp| = 2, K4 = 12286
+  ['P1+P3', 'P2+P4'] : orbit size 69148800, |Stab_PSp| = 2, K4 = 12322
+  ['P1+P4', 'P2+P3'] : orbit size 2304960, |Stab_PSp| = 60, K4 = 13150
+
+complement-swapping witnesses: g^2 in Stab?
+  P1+P2 -> P3+P4 : 4 witnesses, 2 in PSp
+    PSp witness lam=4 verified=True ; g^2 = identity: True
+  P1+P3 -> P2+P4 : 4 witnesses, 2 in PSp
+    PSp witness lam=1 verified=True ; g^2 = identity: True
+  P1+P4 -> P2+P3 : 120 witnesses, 60 in PSp
+    PSp witness lam=4 verified=True ; g^2 = identity: False

@@ -1,0 +1,740 @@
+{
+ "witness_source": "independent_ladder37/witnesses.json (m2_run_csp), independent_m4_construct/four_ovoids.json (P1..P4 pairs)",
+ "model_isomorphism_note": "board built with the same canonical model (sorted canon of GF(7)^4, B=x0y1-x1y0+x2y3-x3y2), so labels coincide",
+ "witnesses": [
+  {
+   "label": "known 2-ovoid m2_run_csp",
+   "m": 2,
+   "N": {
+    "Col": 2100,
+    "Col_from_triples": 2100,
+    "GPT": 159600,
+    "GPT_triples": 159600,
+    "n_in": 7852,
+    "4D": 13461364,
+    "4D_div4": 0,
+    "D": 3365341
+   },
+   "line_trace_histogram": {
+    "2": 400
+   },
+   "is_m_ovoid": true,
+   "H": {
+    "degree_set": [
+     8
+    ],
+    "expected_degree": 8,
+    "neighbourhood_(q+1)K_(m-1)": true,
+    "edges": 400,
+    "triangles": 0,
+    "expected_triangles": 0,
+    "K4_cliques": 0,
+    "expected_K4": 0,
+    "each_edge_in_(m-2)_triangles": true
+   },
+   "I": {
+    "n_blocks": 400,
+    "A_plus_(q+1)I_eq_BBT": true,
+    "rank_B": 100,
+    "lambda_min": -5.417210351,
+    "mult_(-8)": 0,
+    "C_degree_set": [
+     14
+    ],
+    "C_least": -2.0,
+    "mult_(-m)": 300,
+    "pred_400-rankB": 300,
+    "dual_spectrum_ok": true
+   },
+   "J": {
+    "lambda1": 8.0,
+    "expected_d": 8,
+    "lambda1_eq_d": true,
+    "rest_in_[-8,6]": true
+   },
+   "K": {
+    "sum": -8.0,
+    "exp_-d": -8,
+    "sum2": 736.0,
+    "exp_2e-d2": 736,
+    "sum3": -512.0,
+    "exp_6t-d3": -512,
+    "trA4": 14312,
+    "C4": 578,
+    "sum_xy_c": 2800,
+    "exp_N*C(d,2)": 2800,
+    "trA4_formula": 16624,
+    "sum4": 10216.0,
+    "trA4_minus_d4": 10216,
+    "max_c_nonadj": 2
+   },
+   "L": {
+    "pole_hist": {
+     "16": 300,
+     "9": 100
+    },
+    "t_in_expected": 9,
+    "t_out_expected": 16,
+    "sum_C(t,4)": 558600
+   },
+   "M": {
+    "n_j": {
+     "0": 388,
+     "1": 548,
+     "2": 578,
+     "3": 548,
+     "4": 388
+    },
+    "sum": 2450,
+    "P2": 4550,
+    "P2_expected": 4550,
+    "K4_noniso": 388,
+    "L4_iso": 0,
+    "symmetry": true
+   },
+   "claim5": {
+    "C(N,4)": 3921225,
+    "D_thmN": 3365341,
+    "D_with_L4": 3365341,
+    "D_without_L4": 3365341,
+    "match_with": true,
+    "match_without": true,
+    "gap": 0,
+    "L4_iso": 0,
+    "K4_noniso": 388
+   }
+  },
+  {
+   "label": "known 4-ovoid P1+P2",
+   "m": 4,
+   "N": {
+    "Col": 19800,
+    "Col_from_triples": 19800,
+    "GPT": 1293600,
+    "GPT_triples": 1293600,
+    "n_in": 411744,
+    "4D": 220207008,
+    "4D_div4": 0,
+    "D": 55051752
+   },
+   "line_trace_histogram": {
+    "4": 400
+   },
+   "is_m_ovoid": true,
+   "H": {
+    "degree_set": [
+     24
+    ],
+    "expected_degree": 24,
+    "neighbourhood_(q+1)K_(m-1)": true,
+    "edges": 2400,
+    "triangles": 1600,
+    "expected_triangles": 1600,
+    "K4_cliques": 400,
+    "expected_K4": 400,
+    "each_edge_in_(m-2)_triangles": true
+   },
+   "I": {
+    "n_blocks": 400,
+    "A_plus_(q+1)I_eq_BBT": true,
+    "rank_B": 198,
+    "lambda_min": -8.0,
+    "mult_(-8)": 2,
+    "C_degree_set": [
+     28
+    ],
+    "C_least": -4.0,
+    "mult_(-m)": 202,
+    "pred_400-rankB": 202,
+    "dual_spectrum_ok": true
+   },
+   "J": {
+    "lambda1": 24.0,
+    "expected_d": 24,
+    "lambda1_eq_d": true,
+    "rest_in_[-8,6]": true
+   },
+   "K": {
+    "sum": -24.0,
+    "exp_-d": -24,
+    "sum2": 4224.0,
+    "exp_2e-d2": 4224,
+    "sum3": -4224.0,
+    "exp_6t-d3": -4224,
+    "trA4": 488064,
+    "C4": 63216,
+    "sum_xy_c": 55200,
+    "exp_N*C(d,2)": 55200,
+    "trA4_formula": 731328,
+    "sum4": 156288.0,
+    "trA4_minus_d4": 156288,
+    "max_c_nonadj": 6
+   },
+   "L": {
+    "pole_hist": {
+     "25": 200,
+     "32": 200
+    },
+    "t_in_expected": 25,
+    "t_out_expected": 32,
+    "sum_C(t,4)": 9722000
+   },
+   "M": {
+    "n_j": {
+     "0": 24,
+     "1": 114,
+     "2": 272,
+     "3": 302,
+     "4": 1026,
+     "5": 302,
+     "6": 272,
+     "7": 114,
+     "8": 24
+    },
+    "sum": 2450,
+    "P2": 17500,
+    "P2_expected": 17500,
+    "K4_noniso": 12286,
+    "L4_iso": 400,
+    "symmetry": true
+   },
+   "claim5": {
+    "C(N,4)": 64684950,
+    "D_thmN": 55051752,
+    "D_with_L4": 55051752,
+    "D_without_L4": 55048952,
+    "match_with": true,
+    "match_without": false,
+    "gap": 2800,
+    "L4_iso": 400,
+    "K4_noniso": 12286
+   }
+  },
+  {
+   "label": "known 4-ovoid P1+P3",
+   "m": 4,
+   "N": {
+    "Col": 19800,
+    "Col_from_triples": 19800,
+    "GPT": 1293600,
+    "GPT_triples": 1293600,
+    "n_in": 411888,
+    "4D": 220208016,
+    "4D_div4": 0,
+    "D": 55052004
+   },
+   "line_trace_histogram": {
+    "4": 400
+   },
+   "is_m_ovoid": true,
+   "H": {
+    "degree_set": [
+     24
+    ],
+    "expected_degree": 24,
+    "neighbourhood_(q+1)K_(m-1)": true,
+    "edges": 2400,
+    "triangles": 1600,
+    "expected_triangles": 1600,
+    "K4_cliques": 400,
+    "expected_K4": 400,
+    "each_edge_in_(m-2)_triangles": true
+   },
+   "I": {
+    "n_blocks": 400,
+    "A_plus_(q+1)I_eq_BBT": true,
+    "rank_B": 199,
+    "lambda_min": -8.0,
+    "mult_(-8)": 1,
+    "C_degree_set": [
+     28
+    ],
+    "C_least": -4.0,
+    "mult_(-m)": 201,
+    "pred_400-rankB": 201,
+    "dual_spectrum_ok": true
+   },
+   "J": {
+    "lambda1": 24.0,
+    "expected_d": 24,
+    "lambda1_eq_d": true,
+    "rest_in_[-8,6]": true
+   },
+   "K": {
+    "sum": -24.0,
+    "exp_-d": -24,
+    "sum2": 4224.0,
+    "exp_2e-d2": 4224,
+    "sum3": -4224.0,
+    "exp_6t-d3": -4224,
+    "trA4": 488928,
+    "C4": 63432,
+    "sum_xy_c": 55200,
+    "exp_N*C(d,2)": 55200,
+    "trA4_formula": 733056,
+    "sum4": 157152.0,
+    "trA4_minus_d4": 157152,
+    "max_c_nonadj": 6
+   },
+   "L": {
+    "pole_hist": {
+     "25": 200,
+     "32": 200
+    },
+    "t_in_expected": 25,
+    "t_out_expected": 32,
+    "sum_C(t,4)": 9722000
+   },
+   "M": {
+    "n_j": {
+     "0": 28,
+     "1": 112,
+     "2": 240,
+     "3": 384,
+     "4": 922,
+     "5": 384,
+     "6": 240,
+     "7": 112,
+     "8": 28
+    },
+    "sum": 2450,
+    "P2": 17500,
+    "P2_expected": 17500,
+    "K4_noniso": 12322,
+    "L4_iso": 400,
+    "symmetry": true
+   },
+   "claim5": {
+    "C(N,4)": 64684950,
+    "D_thmN": 55052004,
+    "D_with_L4": 55052004,
+    "D_without_L4": 55049204,
+    "match_with": true,
+    "match_without": false,
+    "gap": 2800,
+    "L4_iso": 400,
+    "K4_noniso": 12322
+   }
+  },
+  {
+   "label": "known 4-ovoid P1+P4",
+   "m": 4,
+   "N": {
+    "Col": 19800,
+    "Col_from_triples": 19800,
+    "GPT": 1293600,
+    "GPT_triples": 1293600,
+    "n_in": 415200,
+    "4D": 220231200,
+    "4D_div4": 0,
+    "D": 55057800
+   },
+   "line_trace_histogram": {
+    "4": 400
+   },
+   "is_m_ovoid": true,
+   "H": {
+    "degree_set": [
+     24
+    ],
+    "expected_degree": 24,
+    "neighbourhood_(q+1)K_(m-1)": true,
+    "edges": 2400,
+    "triangles": 1600,
+    "expected_triangles": 1600,
+    "K4_cliques": 400,
+    "expected_K4": 400,
+    "each_edge_in_(m-2)_triangles": true
+   },
+   "I": {
+    "n_blocks": 400,
+    "A_plus_(q+1)I_eq_BBT": true,
+    "rank_B": 194,
+    "lambda_min": -8.0,
+    "mult_(-8)": 6,
+    "C_degree_set": [
+     28
+    ],
+    "C_least": -4.0,
+    "mult_(-m)": 206,
+    "pred_400-rankB": 206,
+    "dual_spectrum_ok": true
+   },
+   "J": {
+    "lambda1": 24.0,
+    "expected_d": 24,
+    "lambda1_eq_d": true,
+    "rest_in_[-8,6]": true
+   },
+   "K": {
+    "sum": -24.0,
+    "exp_-d": -24,
+    "sum2": 4224.0,
+    "exp_2e-d2": 4224,
+    "sum3": -4224.0,
+    "exp_6t-d3": -4224,
+    "trA4": 508800,
+    "C4": 68400,
+    "sum_xy_c": 55200,
+    "exp_N*C(d,2)": 55200,
+    "trA4_formula": 772800,
+    "sum4": 177024.0,
+    "trA4_minus_d4": 177024,
+    "max_c_nonadj": 6
+   },
+   "L": {
+    "pole_hist": {
+     "25": 200,
+     "32": 200
+    },
+    "t_in_expected": 25,
+    "t_out_expected": 32,
+    "sum_C(t,4)": 9722000
+   },
+   "M": {
+    "n_j": {
+     "0": 110,
+     "2": 100,
+     "3": 640,
+     "4": 750,
+     "5": 640,
+     "6": 100,
+     "8": 110
+    },
+    "sum": 2450,
+    "P2": 17500,
+    "P2_expected": 17500,
+    "K4_noniso": 13150,
+    "L4_iso": 400,
+    "symmetry": true
+   },
+   "claim5": {
+    "C(N,4)": 64684950,
+    "D_thmN": 55057800,
+    "D_with_L4": 55057800,
+    "D_without_L4": 55055000,
+    "match_with": true,
+    "match_without": false,
+    "gap": 2800,
+    "L4_iso": 400,
+    "K4_noniso": 13150
+   }
+  },
+  {
+   "label": "known 4-ovoid P2+P3",
+   "m": 4,
+   "N": {
+    "Col": 19800,
+    "Col_from_triples": 19800,
+    "GPT": 1293600,
+    "GPT_triples": 1293600,
+    "n_in": 415200,
+    "4D": 220231200,
+    "4D_div4": 0,
+    "D": 55057800
+   },
+   "line_trace_histogram": {
+    "4": 400
+   },
+   "is_m_ovoid": true,
+   "H": {
+    "degree_set": [
+     24
+    ],
+    "expected_degree": 24,
+    "neighbourhood_(q+1)K_(m-1)": true,
+    "edges": 2400,
+    "triangles": 1600,
+    "expected_triangles": 1600,
+    "K4_cliques": 400,
+    "expected_K4": 400,
+    "each_edge_in_(m-2)_triangles": true
+   },
+   "I": {
+    "n_blocks": 400,
+    "A_plus_(q+1)I_eq_BBT": true,
+    "rank_B": 194,
+    "lambda_min": -8.0,
+    "mult_(-8)": 6,
+    "C_degree_set": [
+     28
+    ],
+    "C_least": -4.0,
+    "mult_(-m)": 206,
+    "pred_400-rankB": 206,
+    "dual_spectrum_ok": true
+   },
+   "J": {
+    "lambda1": 24.0,
+    "expected_d": 24,
+    "lambda1_eq_d": true,
+    "rest_in_[-8,6]": true
+   },
+   "K": {
+    "sum": -24.0,
+    "exp_-d": -24,
+    "sum2": 4224.0,
+    "exp_2e-d2": 4224,
+    "sum3": -4224.0,
+    "exp_6t-d3": -4224,
+    "trA4": 508800,
+    "C4": 68400,
+    "sum_xy_c": 55200,
+    "exp_N*C(d,2)": 55200,
+    "trA4_formula": 772800,
+    "sum4": 177024.0,
+    "trA4_minus_d4": 177024,
+    "max_c_nonadj": 6
+   },
+   "L": {
+    "pole_hist": {
+     "32": 200,
+     "25": 200
+    },
+    "t_in_expected": 25,
+    "t_out_expected": 32,
+    "sum_C(t,4)": 9722000
+   },
+   "M": {
+    "n_j": {
+     "0": 110,
+     "2": 100,
+     "3": 640,
+     "4": 750,
+     "5": 640,
+     "6": 100,
+     "8": 110
+    },
+    "sum": 2450,
+    "P2": 17500,
+    "P2_expected": 17500,
+    "K4_noniso": 13150,
+    "L4_iso": 400,
+    "symmetry": true
+   },
+   "claim5": {
+    "C(N,4)": 64684950,
+    "D_thmN": 55057800,
+    "D_with_L4": 55057800,
+    "D_without_L4": 55055000,
+    "match_with": true,
+    "match_without": false,
+    "gap": 2800,
+    "L4_iso": 400,
+    "K4_noniso": 13150
+   }
+  },
+  {
+   "label": "known 4-ovoid P2+P4",
+   "m": 4,
+   "N": {
+    "Col": 19800,
+    "Col_from_triples": 19800,
+    "GPT": 1293600,
+    "GPT_triples": 1293600,
+    "n_in": 411888,
+    "4D": 220208016,
+    "4D_div4": 0,
+    "D": 55052004
+   },
+   "line_trace_histogram": {
+    "4": 400
+   },
+   "is_m_ovoid": true,
+   "H": {
+    "degree_set": [
+     24
+    ],
+    "expected_degree": 24,
+    "neighbourhood_(q+1)K_(m-1)": true,
+    "edges": 2400,
+    "triangles": 1600,
+    "expected_triangles": 1600,
+    "K4_cliques": 400,
+    "expected_K4": 400,
+    "each_edge_in_(m-2)_triangles": true
+   },
+   "I": {
+    "n_blocks": 400,
+    "A_plus_(q+1)I_eq_BBT": true,
+    "rank_B": 199,
+    "lambda_min": -8.0,
+    "mult_(-8)": 1,
+    "C_degree_set": [
+     28
+    ],
+    "C_least": -4.0,
+    "mult_(-m)": 201,
+    "pred_400-rankB": 201,
+    "dual_spectrum_ok": true
+   },
+   "J": {
+    "lambda1": 24.0,
+    "expected_d": 24,
+    "lambda1_eq_d": true,
+    "rest_in_[-8,6]": true
+   },
+   "K": {
+    "sum": -24.0,
+    "exp_-d": -24,
+    "sum2": 4224.0,
+    "exp_2e-d2": 4224,
+    "sum3": -4224.0,
+    "exp_6t-d3": -4224,
+    "trA4": 488928,
+    "C4": 63432,
+    "sum_xy_c": 55200,
+    "exp_N*C(d,2)": 55200,
+    "trA4_formula": 733056,
+    "sum4": 157152.0,
+    "trA4_minus_d4": 157152,
+    "max_c_nonadj": 6
+   },
+   "L": {
+    "pole_hist": {
+     "32": 200,
+     "25": 200
+    },
+    "t_in_expected": 25,
+    "t_out_expected": 32,
+    "sum_C(t,4)": 9722000
+   },
+   "M": {
+    "n_j": {
+     "0": 28,
+     "1": 112,
+     "2": 240,
+     "3": 384,
+     "4": 922,
+     "5": 384,
+     "6": 240,
+     "7": 112,
+     "8": 28
+    },
+    "sum": 2450,
+    "P2": 17500,
+    "P2_expected": 17500,
+    "K4_noniso": 12322,
+    "L4_iso": 400,
+    "symmetry": true
+   },
+   "claim5": {
+    "C(N,4)": 64684950,
+    "D_thmN": 55052004,
+    "D_with_L4": 55052004,
+    "D_without_L4": 55049204,
+    "match_with": true,
+    "match_without": false,
+    "gap": 2800,
+    "L4_iso": 400,
+    "K4_noniso": 12322
+   }
+  },
+  {
+   "label": "known 4-ovoid P3+P4",
+   "m": 4,
+   "N": {
+    "Col": 19800,
+    "Col_from_triples": 19800,
+    "GPT": 1293600,
+    "GPT_triples": 1293600,
+    "n_in": 411744,
+    "4D": 220207008,
+    "4D_div4": 0,
+    "D": 55051752
+   },
+   "line_trace_histogram": {
+    "4": 400
+   },
+   "is_m_ovoid": true,
+   "H": {
+    "degree_set": [
+     24
+    ],
+    "expected_degree": 24,
+    "neighbourhood_(q+1)K_(m-1)": true,
+    "edges": 2400,
+    "triangles": 1600,
+    "expected_triangles": 1600,
+    "K4_cliques": 400,
+    "expected_K4": 400,
+    "each_edge_in_(m-2)_triangles": true
+   },
+   "I": {
+    "n_blocks": 400,
+    "A_plus_(q+1)I_eq_BBT": true,
+    "rank_B": 198,
+    "lambda_min": -8.0,
+    "mult_(-8)": 2,
+    "C_degree_set": [
+     28
+    ],
+    "C_least": -4.0,
+    "mult_(-m)": 202,
+    "pred_400-rankB": 202,
+    "dual_spectrum_ok": true
+   },
+   "J": {
+    "lambda1": 24.0,
+    "expected_d": 24,
+    "lambda1_eq_d": true,
+    "rest_in_[-8,6]": true
+   },
+   "K": {
+    "sum": -24.0,
+    "exp_-d": -24,
+    "sum2": 4224.0,
+    "exp_2e-d2": 4224,
+    "sum3": -4224.0,
+    "exp_6t-d3": -4224,
+    "trA4": 488064,
+    "C4": 63216,
+    "sum_xy_c": 55200,
+    "exp_N*C(d,2)": 55200,
+    "trA4_formula": 731328,
+    "sum4": 156288.0,
+    "trA4_minus_d4": 156288,
+    "max_c_nonadj": 6
+   },
+   "L": {
+    "pole_hist": {
+     "32": 200,
+     "25": 200
+    },
+    "t_in_expected": 25,
+    "t_out_expected": 32,
+    "sum_C(t,4)": 9722000
+   },
+   "M": {
+    "n_j": {
+     "0": 24,
+     "1": 114,
+     "2": 272,
+     "3": 302,
+     "4": 1026,
+     "5": 302,
+     "6": 272,
+     "7": 114,
+     "8": 24
+    },
+    "sum": 2450,
+    "P2": 17500,
+    "P2_expected": 17500,
+    "K4_noniso": 12286,
+    "L4_iso": 400,
+    "symmetry": true
+   },
+   "claim5": {
+    "C(N,4)": 64684950,
+    "D_thmN": 55051752,
+    "D_with_L4": 55051752,
+    "D_without_L4": 55048952,
+    "match_with": true,
+    "match_without": false,
+    "gap": 2800,
+    "L4_iso": 400,
+    "K4_noniso": 12286
+   }
+  }
+ ]
+}

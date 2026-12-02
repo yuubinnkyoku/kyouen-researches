@@ -1,0 +1,108 @@
+{
+ "L_(7, 2)": {
+  "N": 100,
+  "v": 400,
+  "t_in": 9,
+  "t_out": 16,
+  "sum_planes_C(t,4)": 558600
+ },
+ "L_(7, 3)": {
+  "N": 150,
+  "v": 400,
+  "t_in": 17,
+  "t_out": 24,
+  "sum_planes_C(t,4)": 3013500
+ },
+ "L_(7, 4)": {
+  "N": 200,
+  "v": 400,
+  "t_in": 25,
+  "t_out": 32,
+  "sum_planes_C(t,4)": 9722000
+ },
+ "L_(5, 3)": {
+  "N": 78,
+  "v": 156,
+  "t_in": 13,
+  "t_out": 18,
+  "sum_planes_C(t,4)": 294450
+ },
+ "D_const_m3": {
+  "C(150,4)": 20260275,
+  "sum_planes": 3013500,
+  "C(N,4)-sum": 17246775,
+  "claimed_17246775": 17246775
+ },
+ "K_m3": {
+  "sum": -16,
+  "sum2": 2144,
+  "sum3": -1696,
+  "nonadj_pairs": 9975,
+  "sum_c_over_nonadj": 16800,
+  "C4_min": 6825,
+  "C4_max": 58800,
+  "trA4_min": 101700,
+  "trA4_max": 309600,
+  "sum4_min": 36164,
+  "sum4_max": 244064,
+  "C4_min_bruteforce": 6825,
+  "C4_max_bruteforce": 58800
+ },
+ "M_m3": {
+  "NL": 2450,
+  "P2": 9975,
+  "P2-3NL": 2625,
+  "n_distinct_K4": 1279,
+  "K4_min": 3092,
+  "K4_max": 4372,
+  "argmin": [
+   0,
+   467,
+   757,
+   2
+  ],
+  "argmax": [
+   291,
+   1,
+   2,
+   1862
+  ],
+  "n_feasible_solutions": 49541,
+  "D_lo": 17268419,
+  "D_hi": 17277379,
+  "width": 8960
+ },
+ "N_m3": {
+  "GPT": 543200,
+  "4D_const": 68443200,
+  "n_in_lo": 90068,
+  "n_in_hi": 95188,
+  "check": [
+   {
+    "K4": 3092,
+    "4D_from_D": 69073676,
+    "4D_from_N": 69073676,
+    "equal": true
+   },
+   {
+    "K4": 4372,
+    "4D_from_D": 69109516,
+    "4D_from_N": 69109516,
+    "equal": true
+   }
+  ]
+ },
+ "calibration_q5": {
+  "N": 78,
+  "NL": 650,
+  "P2": 2535,
+  "P2-3NL": 585,
+  "K4_from_nj": 779,
+  "closed_form": 779,
+  "sum_nj": 650,
+  "symmetry": true
+ },
+ "calibration_q7m2": {
+  "note": "for m=2 K4 = n0 (only C(j,4) with j>=4 contributes and n4=n0)"
+ }
+}

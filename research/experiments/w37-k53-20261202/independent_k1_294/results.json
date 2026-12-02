@@ -1,0 +1,94 @@
+{
+ "bb": [
+  {
+   "graph": "G294q7.txt",
+   "n": 294,
+   "k": 0,
+   "fix": -1,
+   "best": 31,
+   "found": false,
+   "completed": false,
+   "aborted": true,
+   "nodes": 138878976,
+   "seconds": 780.0,
+   "log": "run_A_294_exact.log"
+  },
+  {
+   "graph": "G294q7_fib.txt",
+   "n": 294,
+   "k": 32,
+   "fix": -1,
+   "best": 31,
+   "found": false,
+   "completed": false,
+   "aborted": true,
+   "nodes": 134156288,
+   "seconds": 780.01,
+   "log": "run_B_294_fib_k32.log"
+  },
+  {
+   "graph": "G252q7.txt",
+   "n": 252,
+   "k": 0,
+   "fix": -1,
+   "best": 30,
+   "found": false,
+   "completed": false,
+   "aborted": true,
+   "nodes": 142135296,
+   "seconds": 780.0,
+   "log": "run_C_252_exact.log"
+  },
+  {
+   "graph": "G252q7_fib.txt",
+   "n": 252,
+   "k": 31,
+   "fix": -1,
+   "best": 30,
+   "found": false,
+   "completed": false,
+   "aborted": true,
+   "nodes": 139679744,
+   "seconds": 780.01,
+   "log": "run_D_252_fib_k31.log"
+  },
+  {
+   "graph": "G294q7_r11.txt",
+   "n": 294,
+   "k": 32,
+   "fix": -1,
+   "best": 31,
+   "found": false,
+   "completed": false,
+   "aborted": true,
+   "nodes": 123211776,
+   "seconds": 780.01,
+   "log": "run_E_294_r11_k32.log"
+  },
+  {
+   "graph": "G252q7_r11.txt",
+   "n": 252,
+   "k": 31,
+   "fix": -1,
+   "best": 30,
+   "found": false,
+   "completed": false,
+   "aborted": true,
+   "nodes": 120086528,
+   "seconds": 780.01,
+   "log": "run_F_252_r11_k31.log"
+  }
+ ],
+ "local_search": [
+  {
+   "log": "ls_252.log",
+   "final": null,
+   "improve_max": 30
+  },
+  {
+   "log": "ls_294.log",
+   "final": null,
+   "improve_max": 31
+  }
+ ]
+}
