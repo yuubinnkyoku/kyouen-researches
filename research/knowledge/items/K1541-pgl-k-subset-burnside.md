@@ -6,6 +6,7 @@ status: proved
 topics: [group-theory, combinatorics, verification]
 aliases: [w69, pgl-k-subset-burnside, mobius-cycle-structure, p0-avoid-line-k-family]
 relations:
+  - {type: extended_by, target: K1542, note: "w70/K1542 が PSL 側の全称 Burnside 閉形式（split は平方 λ で位数 | (q−1)/2・nonsplit は torus∩PSL で位数 | (q+1)/2・unipotent は全所属・位数 2 は q mod 4 で片方）と、本項が open として残した G_split（分裂軌道数）の全称閉形式を与えた。K1541 の有限 PSL 値 80 個（q ≤ 32 × k ≤ 6）は K1542 閉形式と全照合一致。"}
   - {type: extends, target: K1538, note: "K1538 定理 R・補題C・定理P4 の PGL 側個数を任意の k に拡張。k=4 は K1538 の出版閉形式（奇 char≠3 (q−5−2e)/6+1+e・char3 (q+3)/6・偶 (q−2+4e)/6）に specialize し 14 値機械一致。k=5,6 の PSL 分裂数（例: q=13 k=5 で PGL 3 + 2 分裂・q=25 k=6 で PGL 28 + 17 分裂）が初めて実測蓄積。定理 R の全単射は k 非依存に全称成立しているため、p0 避け直線上 k 点族の Γ-軌道数 = N^PSL_k(q)（各 q の値）が全 k で確定。"}
   - {type: related, target: K1540, note: "w68/K1540 の AGL(1,q) 版と対をなす: 単一方向族（p0 通過直線）は AGL(1,q) 帰着で全称閉形式化、p0 避け直線族は PGL(2,q) 帰着で全称閉形式化。差異の本体は不動点数（AGL: α≠1 で常に 1 個・PGL: 0/1/2 個の 3 型）で、f_split_d の C(2,i) 選択項と位数 2 の中心化群倍化（q(q±1)/2 類）が PGL 固有の構造。"}
 artifacts:
@@ -51,7 +52,7 @@ k-部分集合軌道数は（p = 標数・φ = Euler 関数）
   （q ≤ 32 × k = 2..6）・w66 出版 PSL 値 26+1 個一致・
   K1538 k=4 閉形式 14 値一致。
 - 表の q ≥ 37 行は閉形式のみ（計数恒等式・補対称性は全 q で検証済み）。
-- N^PSL の全称閉形式（分裂の一般則）は次候補。
+- N^PSL の全称閉形式（分裂の一般則）は K1542 で解消（全称・全 k・全 q・G_split 含む）。
 
 ## 監査フラグ（主張せず・次回課題）
 
