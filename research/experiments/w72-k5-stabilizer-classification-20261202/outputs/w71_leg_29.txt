@@ -1,0 +1,22 @@
+q=29 PSL generator-closure size=12180 expected=12180 OK
+   PSLWALK per-orbit (PSL-only BFS, reached == count or count/2): ALL OK
+q=29 p=29 k=4 |PGL|=24360 |PSL|=12180 orbitsPGL=5 cfPGL=5 nsplit=1 orbitsPSL=6 cfPSL=6 cfGsplit=1 COUNTS OK orbitstab=OK hom=OK oddlaw=OK involaw=OK typelaw=OK => ALL OK
+   orbit stab=4 stabPSL=2 split=0 count=6090 orders={"1":1,"2":3} fp={"0":2,"2":1,"30":1} rep=[0,1,2,3]
+   orbit stab=4 stabPSL=2 split=0 count=6090 orders={"1":1,"2":3} fp={"0":2,"2":1,"30":1} rep=[0,1,2,4]
+   orbit stab=4 stabPSL=2 split=0 count=6090 orders={"1":1,"2":3} fp={"0":2,"2":1,"30":1} rep=[0,1,2,6]
+   orbit stab=4 stabPSL=4 split=1 count=6090 orders={"1":1,"2":3} fp={"2":3,"30":1} rep=[0,1,2,9]
+   orbit stab=8 stabPSL=4 split=0 count=3045 orders={"1":1,"2":5,"4":2} fp={"0":2,"2":5,"30":1} rep=[0,1,2,11]
+   PSLWALK per-orbit (PSL-only BFS, reached == count or count/2): ALL OK
+q=29 p=29 k=5 |PGL|=24360 |PSL|=12180 orbitsPGL=10 cfPGL=10 nsplit=9 orbitsPSL=19 cfPSL=19 cfGsplit=9 COUNTS OK orbitstab=OK hom=OK oddlaw=OK involaw=OK typelaw=OK => ALL OK
+   orbit stab=2 stabPSL=2 split=1 count=12180 orders={"1":1,"2":1} fp={"2":1,"30":1} rep=[0,1,2,3,4]
+   orbit stab=2 stabPSL=2 split=1 count=12180 orders={"1":1,"2":1} fp={"2":1,"30":1} rep=[0,1,2,3,5]
+   orbit stab=1 stabPSL=1 split=1 count=24360 orders={"1":1} fp={"30":1} rep=[0,1,2,3,6]
+   orbit stab=1 stabPSL=1 split=1 count=24360 orders={"1":1} fp={"30":1} rep=[0,1,2,3,8]
+   orbit stab=2 stabPSL=2 split=1 count=12180 orders={"1":1,"2":1} fp={"2":1,"30":1} rep=[0,1,2,3,9]
+   orbit stab=2 stabPSL=2 split=1 count=12180 orders={"1":1,"2":1} fp={"2":1,"30":1} rep=[0,1,2,3,16]
+   orbit stab=1 stabPSL=1 split=1 count=24360 orders={"1":1} fp={"30":1} rep=[0,1,2,4,13]
+   orbit stab=2 stabPSL=2 split=1 count=12180 orders={"1":1,"2":1} fp={"2":1,"30":1} rep=[0,1,2,4,16]
+   orbit stab=4 stabPSL=2 split=0 count=6090 orders={"1":1,"2":1,"4":2} fp={"2":3,"30":1} rep=[0,1,2,6,8]
+   orbit stab=10 stabPSL=10 split=1 count=2436 orders={"1":1,"2":5,"5":4} fp={"0":4,"2":5,"30":1} rep=[0,1,2,9,10]
+elapsed_ms=82423
+EXIT=0
