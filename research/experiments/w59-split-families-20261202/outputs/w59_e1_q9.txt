@@ -1,0 +1,12 @@
+w59 e1 q=9 NP=820 NX=729 NH=91 |G0|=524880
+E1 triples total=2985255 expected=2985255 ok=true
+p00: count=58320 (pred 58320 OK) orbits=1 (pred 1 OK) sizes={"58320":1} (pred {"58320":1} OK) stab=9 stabOK=true
+p01: count=7290 (pred 7290 OK) orbits=1 (pred 1 OK) sizes={"7290":1} (pred {"7290":1} OK) stab=72 stabOK=true
+s1: count=58320 (pred 58320 OK) orbits=1 (pred 1 OK) sizes={"58320":1} (pred {"58320":1} OK) stab=9 stabOK=true
+s0: count=204120 (pred 204120 OK) orbits=4 (pred 4 OK) sizes={"29160":1,"58320":3} (pred {"29160":1,"58320":3} OK) stab=18,9,9,9 stabOK=true
+d2: count=32805 (pred 32805 OK) orbits=1 (pred 1 OK) sizes={"32805":1} (pred {"32805":1} OK) stab=16 stabOK=true
+d1: count=524880 (pred 524880 OK) orbits=1 (pred 1 OK) sizes={"524880":1} (pred {"524880":1} OK) stab=1 stabOK=true
+d0: count=2099520 (pred 2099520 OK) orbits=4 (pred 4 OK) sizes={"524880":4} (pred {"524880":4} OK) stab=1,1,1,1 stabOK=true
+s0: classes=4 per-class orbits=[1,1,1,1] class-counts=[29160,58320,58320,58320] bijection=OK
+d0: classes=4 per-class orbits=[1,1,1,1] class-counts=[524880,524880,524880,524880] bijection=OK
+RESULT w59 e1 q=9: ALL PASS ms=7221

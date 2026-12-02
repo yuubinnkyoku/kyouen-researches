@@ -1,0 +1,24 @@
+w59 census q=2 NP=15 |G0|=48
+all triples=455 expected=455 ok=true
+nExt=0 (H): count=35 expected=35 ok=true
+1|d0: count=24
+1|d1: count=48
+1|d2: count=24
+1|p00: count=24
+1|p01: count=24
+1|s1: count=24
+2|E2:0,0,0,c0: count=12 orbits=1 sizes={"12":1} stab=4 stab-div=true
+2|E2:0,0,0,c1: count=12 orbits=1 sizes={"12":1} stab=4 stab-div=true
+2|E2:0,0,1,c0: count=48 orbits=1 sizes={"48":1} stab=1 stab-div=true
+2|E2:0,0,1,c1: count=48 orbits=1 sizes={"48":1} stab=1 stab-div=true
+2|E2:0,0,2,c0: count=12 orbits=1 sizes={"12":1} stab=4 stab-div=true
+2|E2:0,0,2,c1: count=12 orbits=1 sizes={"12":1} stab=4 stab-div=true
+2|E2:0,1,0,c1: count=12 orbits=1 sizes={"12":1} stab=4 stab-div=true
+2|E2:0,1,2,c1: count=12 orbits=1 sizes={"12":1} stab=4 stab-div=true
+2|E2:1,0,0,c0: count=12 orbits=1 sizes={"12":1} stab=4 stab-div=true
+2|E2:1,0,0,c1: count=12 orbits=1 sizes={"12":1} stab=4 stab-div=true
+2|E2:1,1,0,c1: count=4 orbits=1 sizes={"4":1} stab=12 stab-div=true
+3|E3:0,0,0,(1;1;1): count=8 orbits=1 sizes={"8":1} stab=6 stab-div=true
+3|E3:1,1,1,(0;1;1): count=24 orbits=1 sizes={"24":1} stab=2 stab-div=true
+3|E3:2,0,0,(0;0;1): count=24 orbits=1 sizes={"24":1} stab=2 stab-div=true
+RESULT w59 census q=2: ALL PASS (stab divisibility) ms=9

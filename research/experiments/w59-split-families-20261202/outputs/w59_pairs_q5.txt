@@ -1,0 +1,9 @@
+w59 pairs q=5 NX=125 |G0|=15000
+pairs total=7750 expected=7750 ok=true
+predicted: tp1 classes=2 ; tp0 classes=3 (per-class sizes as derived)
+tp0c0: count=1500 (pred 1500 OK) orbits=1 OK stab=10 stab-div=true
+tp0c1: count=3000 (pred 3000 OK) orbits=1 OK stab=5 stab-div=true
+tp0c2: count=3000 (pred 3000 OK) orbits=1 OK stab=5 stab-div=true
+tp1c1: count=125 (pred 125 OK) orbits=1 OK stab=120 stab-div=true
+tp1c2: count=125 (pred 125 OK) orbits=1 OK stab=120 stab-div=true
+RESULT w59 pairs q=5: ALL PASS ms=15
