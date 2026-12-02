@@ -195,6 +195,7 @@ Two encodings of the spread cut were compared; that comparison is itself a resul
 |---|---|---|---|---|---|---|---|---|---|---|
 | 7 | **50** | **cap** | 4 | 180 s | **INFEASIBLE** | — | — | 6 | 686 | **3.27 s** — *positive control at full 400-variable scale* |
 | 7 | 51 | full | 2 | 240 s | UNKNOWN | — | 50 | 1,780 | 26,027 | undecided |
+| 7 | 51 | cap | 6 | 240 s | UNKNOWN | — | 51 (const.) | 782,678 | 1,693,116 | undecided |
 | 7 | 52 | full | 2 | 240 s | UNKNOWN | — | 50 | 2,047 | 137,711 | undecided |
 | 7 | 52 | cap | 4 | 300 s | UNKNOWN | — | 52 (const.) | 592,087 | 2,933,265 | undecided |
 | 7 | **53** | cap | 4 | 300 s | UNKNOWN | — | 53 (const.) | 448,268 | 896,806 | **undecided** |
@@ -217,11 +218,17 @@ CP-SAT spends the time in linear propagation: 34 conflicts in 240 s at k = 50). 
 the cheap rows the same k = 50 question is answered in 3.3 s. *All* the useful negative
 information in this table comes from the `cap` rows.
 
-**The difficulty ladder is extremely steep**: k = 50 is refuted in 3.3 s, while
-k = 52 is *not* refuted in 300 s / 592 k conflicts, and k = 53, 54 behave the same as
-k = 52 (448 k / 513 k conflicts). The step from "decided" to "hopeless in minutes"
-happens between 50 and 52. This, with §3's q = 5 row, is why a timeout at k = 53/54 is
-evidence about the method, not about τ.
+**The difficulty ladder is extremely steep**: k = 50 is refuted in 3.3 s (6 conflicts),
+while k = **51** is *not* refuted in 240 s / **782,678 conflicts**, and k = 52, 53, 54
+behave the same way (592 k / 448 k / 513 k conflicts). The step from "decided in
+seconds" to "hopeless in minutes" happens between k = 50 and k = 51 — i.e. **four
+units of excess below the actual question**. With §3's q = 5 row, this is why a timeout
+at k = 53/54 is evidence about the method, not about τ(W(3,7)).
+
+Reading the two ends together: at k = 50 the cap is 1, so the model is a *perfect exact
+cover* problem and CP-SAT's propagation settles it almost immediately; at k ≥ 51 the
+cap is ≥ 2 and the same propagation has no traction left, exactly as the LP analysis
+in §4 predicts (the LP is integral-ish at k = 50 and fractional with slack at k ≥ 51).
 
 Operational notes, stated for reproducibility:
 * Windows filenames are case-insensitive, and an earlier `res_q7_k54_A.json` branch-A
