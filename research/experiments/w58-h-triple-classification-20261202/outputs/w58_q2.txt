@@ -1,0 +1,10 @@
+q=2 NP=15 |G0|=48 (expected 48)
+H-triples total=35 expected=35 match=true families=1,2,3,4,6
+F5 Burnside closed form N(q)=0 (n3=0) matches class count
+F1: count=4 (pred 4 OK) orbits=1 (pred 1 OK) sizes={"4":1} stab-int=true stab=12
+F2: count=12 (pred 12 OK) orbits=1 (pred 1 OK) sizes={"12":1} stab-int=true stab=4
+F3: count=12 (pred 12 OK) orbits=1 (pred 1 OK) sizes={"12":1} stab-int=true stab=4
+F4: count=3 (pred 3 OK) orbits=1 (pred 1 OK) sizes={"3":1} stab-int=true stab=16
+F5: count=0 (pred 0 OK) orbits=0 (pred 0 OK) sizes={} stab-int=true
+F6: count=4 (pred 4 OK) orbits=1 (pred 1 OK) sizes={"4":1} stab-int=true stab=12
+RESULT w58 q=2: ALL PASS ms=1

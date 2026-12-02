@@ -9,6 +9,7 @@ relations:
   - {type: extends, target: K1507, note: "ペア key 分類の次ランク（三点集合への作用）を開始。(A) p0 を含む三点はペア軌道に転移（K1507 の軌道サイズ閉形式・偶標数半分則が三点側でもそのまま成立することの全称化）。(B) 一般三点は新規の精製キー（3組のペアkey・p0所属/p0∈span フラグ・rank・radical）で有限センサス（q=2..5・全クラス impure=0）、うち H 族（NL|P2;P2;P2|p0m0p0s1|r1:alz:p0）は高さ不変量 I で全称完全分類。残りの分裂族（P6 を含む族・p0∉span の族）は open として登録。"}
   - {type: extends, target: K1511, note: "G0 = {g∈Sp(4,q): gp0=p0}・|G0|=q⁴(q²−1)・基本式 g=l_Mκ(c0,c2,x3) をそのまま使用。H 上の誘導作用 (v,h) ↦ (Mv, h+u·v)（u=(c0,c2)）を導出し、標準形計算の基盤とした。"}
   - {type: extends, target: K1516, note: "ペアの key 内推移性（K1516）と対になる三点側の第一歩。p0m1 三点は key 内推移性をペアから継承し、H 族は I-ペア内推移性を標準形計算で全称証明。"}
+  - {type: extended_by, target: K1531, note: "次候補(a)の前半を実行: H 内三点全般（F1..F6 の6族・退化・共線・p0 入りを含む）の G0 軌道を全称完全分類。F1 は本項定理Bと同一（計数・|Stab| を w58 で q≤13 再確認）。F5 は Stab(ℓ)≅AGL(1,q) の調和比、F6 は Stab(m0)≅PSL(2,q) の P¹ 3点作用（q≡1 mod 4 でχ(D)分割・それ以外単一軌道）に帰着。残る分裂族は p0∉span の H 外族のみ。"}
 artifacts:
   - {path: research/experiments/w57-g0-triple-census-20261202/w57-PROOF.md, role: proof, note: "定理A（同変全単射）・定理B（H族: 交代恒等式による Θ の κ-不変性・det M=1 による l-不変性・標準形 (m,k) と diag 作用 (m,k)↦(m/λ²,k/λ)・スワップ元 l_[[0,−1],[1,0]] で I↦−I・I-ペア内の完全接続）の成分比較による全称証明（全標数）"}
   - {path: research/experiments/w57-g0-triple-census-20261202/w57.js, role: verifier, note: "3モード。hfam: q∈{3,4,5,7,8,9,11,13} で族数=C(q+1,3)q²(q−1) 厳密一致（q=13 で 738,192）・I-値=q−1・I-ペア=予言軌道数・各ペア フルBFS 単一軌道・軌道サイズ閉形式一致・I↦−I witness 全OK。p0m1: q∈{2,3,4,5,7,8,9} で全 key 計数+単一軌道 ALL OK。triplecensus: q∈{2,3,4,5} 一般三点の完全列挙・精製キー分類・全クラス impure=0"}
