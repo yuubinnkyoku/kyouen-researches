@@ -1,4 +1,3 @@
----
 id: K1531
 title: "H=p0^⊥ に含まれる三点集合の G0 軌道の完全分類: 族辞書（方向重複度・p0 所属・共線性でちょうど6族・w57 精製キーと1:1）と、全族の軌道数・軌道サイズ・安定化群位数の閉形式。F1=K1530 定理B（高さ不変量 I）、F2/F3/F4=単一軌道（標準形 {(e0,0),(e2,0),(e2,1)}・{p0,(e0,0),(e2,0)}・{p0,(e0,0),(e0,1)}）、F5=p0 通過直線上は高さ差の調和比 ρ∈F_q∖{0,1} の S3(アンハーモニック)類と軌道が全単射（Burnside 閉形式 N(q)=((q−2)+3[odd]+2n3)/6・n3=#{ρ:ρ²−ρ+1=0}・|Stab|=6q³/|C|）、F6=p0 避け直線上は PSL(2,q) の P¹ 3点部分集合（q≡1 mod 4 でちょうど2軌道・分離不変量 χ(det積)・|Stab|=12q、他は単一軌道・|Stab|=6q）"
 kind: theorem
@@ -9,6 +8,7 @@ relations:
   - {type: extends, target: K1530, note: "次候補 (a)（残る分裂族の完全分類）のうち H 内三点全般を閉じた。K1530 の H 族（定理B・F1）を退化・共線ケースまで含む6族辞書に拡張し、三点センサスの残る H 内クラスの軌道構造をすべて全称決定。H 内に留まらない分裂族（H 外点を含む族）は引き続き open。"}
   - {type: extends, target: K1507, note: "ペア軌道分類（K1507/K1511/K1516）の三点版のうち H 内を完全に決定。F6 は PSL(2,q) の P¹ 無秩序3点への作用（q≡1 mod 4 のみ2軌道）という古典的帰結に帰着し、F5 は AGL(1,q) の F_q 無秩序3点への作用のアンハーモニック類に帰着。"}
   - {type: extends, target: K1511, note: "G0=P0・基本式 g=l_Mκ(u,x3)・H 上誘導作用 (v,h)↦(Mv,h+u·v) を全面利用。"}
+  - {type: extended_by, target: K1532, note: "K1532 が次候補 (a) のうち外部点ちょうど1個の三点族（E1）と外部ペアを完全決定。nExt=0（本項）と nExt=1（K1532）で三点分類の前半が確定。nExt∈{2,3} は open。"}
 artifacts:
   - {path: research/experiments/w58-h-triple-classification-20261202/w58-PROOF.md, role: proof, note: "全称証明（全標数・全素数冪 q）: 族辞書と計数、F2/F3/F4 標準形の一意化、F5 の Stab(ℓ)≅AGL(1,q) 解析と Burnside、F6 の Stab(m₀)≅PSL(2,q) 解析と χ(−1) による軌道数分岐"}
   - {path: research/experiments/w58-h-triple-classification-20261202/w58.js, role: verifier, note: "H 内三点全列挙 → 6族分割 → G0 生成元による全数軌道分解 → 予測照合（族サイズ・軌道数・サイズ・|Stab| 整合・F5 クラス⟺軌道全単射・F6 χ(D)⟺軌道全単射・Burnside 閉形式）。q∈{2,3,4,5,7,8,9,11,13} 全 ALL PASS"}
