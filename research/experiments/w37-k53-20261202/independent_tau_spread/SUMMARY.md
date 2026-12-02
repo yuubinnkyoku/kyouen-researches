@@ -16,8 +16,10 @@
    `{"∀S: ⊔_{L∈S} L = P}` (`verify_sym.json`).
    *But* the model variant that carries it — integer line-load variables plus one
    cardinality row per spread — **did refute q = 5, k = 28 in 342 s**, which the plain
-   400-boolean model could not do in 480 s. See §5 for the (running) control that decides
-   whether the credit belongs to the spread rows or to the load variables.
+   400-boolean model could not do in 480 s. The control (§5) then shows that the credit
+   belongs entirely to the **load variables**: `aux` alone refutes it in **37 s** (seed 1:
+   **16 s**), so the 40 spread rows make the model **9–21× slower** and buy nothing.
+   Answer to the brief's question (1): **the spread equalities do not help.**
 3. **The moment-2 identity in the brief is dimensionally wrong and its correct form is an
    identity, not a constraint.** The corrected pair of identities is in §3, verified
    numerically on 9 test sets at q = 5, 7 (including the 55-set). Their only non-tautological
@@ -140,41 +142,85 @@ All runs: 2 search workers, 480 s (`wave.ps1`) or 420 s (`control.ps1`) limit, s
 the board inside `run.py` (`verify_witness`: size, distinctness, all 400 lines covered,
 load histogram, `T`).
 
-WAVE1_TABLE
+### The assigned question: q = 7, k = 54 and k = 53 (2 workers, 480 s)
 
-CONTROL_TABLE
+| K | variant | status | wall | conflicts | branches | conflicts/s |
+|---|---|---|---|---|---|---|
+| 54 | `plain` | **UNKNOWN** | 480.0 s | 2 084 681 | 6 080 527 | 4 343 |
+| 54 | `aux` | **UNKNOWN** | 420.0 s | 8 479 | 75 926 | 20 |
+| 54 | `spread` | **UNKNOWN** | 480.0 s | 4 551 | 74 433 | 9.5 |
+| 54 | `spread_perp` | **UNKNOWN** | 480.1 s | 4 776 | 74 677 | 9.9 |
+| 53 | `plain` | **UNKNOWN** | 420.1 s | 2 398 454 | 7 364 175 | 5 709 |
+| 53 | `aux` | **UNKNOWN** | 420.1 s | 7 199 | 114 511 | 17 |
+| 53 | `spread` | **UNKNOWN** | 480.0 s | 4 735 | 141 899 | 9.9 |
+| 53 | `spread_perp` | **UNKNOWN** | 480.0 s | 4 709 | 141 876 | 9.8 |
+
+No verdict anywhere: **τ(W(3,7)) remains in {53, 54, 55}.** The two formulations fail in
+opposite ways — `plain` explores ~4–6 k cheap nodes/s and never finishes; `aux`/`spread`
+explores ~10–20 nodes/s (each node ~50–100× more expensive) and never finishes either. There
+is no budget in which this comparison changes sign for q = 7 within the time box.
+
+### The key transferable test: q = 5, k = 28 (τ(W(3,5)) = 29, so k = 28 must be UNSAT)
+
+| variant | status | wall | conflicts | branches |
+|---|---|---|---|---|
+| `plain` | **UNKNOWN** | 480.1 s | 2 947 184 | 6 654 597 |
+| `perp` | **UNKNOWN** | 420.1 s | 3 429 673 | 7 824 323 |
+| `spread` | **INFEASIBLE** | 342.5 s | 30 955 | 1 318 262 |
+| `spread_perp` | **INFEASIBLE** | 374.9 s | 30 955 | 1 318 262 |
+| **`aux`** (control, no spread rows) | **INFEASIBLE** | **37.3 s** | 3 787 | 40 163 |
+| **`aux`, seed 1** (control) | **INFEASIBLE** | **16.4 s** | 2 386 | 19 710 |
+
+This is the decisive measurement, and it **reverses the hypothesis**: the refutation is
+delivered by the **auxiliary line-load variables alone**. `aux` without a single spread row
+is **9–21× faster** than `spread` (37 s and 16 s vs 342 s) and needs **8× fewer conflicts**
+(3 787 vs 30 955). With only 26 lines per spread and cap `K − 25 = 3` at q = 5, the plain
+model is weak; posting `lo[L] = Σ_{p∈L} x_p` with the integer domain `[1, K−q²]` turns the
+same feasible set into a formulation CP-SAT resolves in seconds. Adding the 40 spread rows on
+top of it makes it *slower*, exactly as §2 predicts (they are duplicate cardinality rows).
 
 ### Calibration
 
 | q | K | variant | status | wall | note |
 |---|---|---|---|---|---|
 | 7 | 50 | plain | **INFEASIBLE** | 0.01 s | no 50-cap; root presolve |
-| 7 | 55 | certificate | **FEASIBLE** | — | `witness55_sym.json`, verified |
-| 5 | 29 | plain | **OPTIMAL** | 6.95 s | τ(W(3,5)) = 29 reproduced |
-| 5 | 28 | plain | UNKNOWN | 480 s | ✘ does not reproduce the UNSAT |
-| 5 | 28 | spread | **INFEASIBLE** | 342 s | ✔ the key test |
+| 7 | 55 | certificate | **FEASIBLE** | — | `witness55_sym.json`, verified, `T = 78` |
+| 7 | 55 | plain | UNKNOWN | 60 s | CP-SAT cannot find it unaided (341 k conflicts) |
+| 5 | 29 | plain | **OPTIMAL** | 6.95 s | τ(W(3,5)) = 29 reproduced, `T = 26` |
+| 5 | 28 | plain | UNKNOWN | 480 s | ✘ plain model does not reproduce the UNSAT |
+| 5 | 28 | **aux** | **INFEASIBLE** | **37.3 s** | ✔ refuted by the load reformulation |
+| 5 | 28 | spread | **INFEASIBLE** | 342.5 s | ✔ but 9× slower than `aux` |
 
-## 6. Did the spread equalities help?
+## 6. Did the spread equalities help? (the answer the brief asked for)
 
-Three separate answers, and they must not be conflated.
+**No. They are provably redundant, measurably harmful, and the one win in this experiment
+belongs to a different modification — the auxiliary load variables.**
 
-1. **As a constraint family in the linear sense: no, provably not.** §2 shows the row is the
-   cardinality row. In the `spread` variant the row is *still* redundant (presolve cannot
-   always see it because of the auxiliary variables, but the feasible set is identical).
-   Any effect is therefore a **search-effect** on the CP-SAT engine, not added information.
-2. **As a model variant on the q = 5, k = 28 key test: yes, decisively.** `plain` was UNKNOWN
-   after 480 s and 2.95 M conflicts; `spread` returned **INFEASIBLE in 342 s with 30 955
-   conflicts** — i.e. it needed **95× fewer conflicts**, at ~11 ms/conflict. The win is not
-   "more propagation per node" in the classical sense; it is that the auxiliary load
-   formulation changes what the solver's LP/learning is looking at, and the search collapses.
-3. **On q = 7, k = 54 / 53: no verdict, and the two variants behave completely differently.**
-   `plain` burns 2.08 M conflicts in 480 s (4.3 k conflicts/s, cheap nodes);
-   `spread` burns 4.5 k conflicts in 480 s (9.5 conflicts/s, ~100 ms nodes). The auxiliary
-   formulation is ~450× more expensive per node and does not finish. So at q = 7 the
-   spread/aux formulation is *not* usable as-is within any sane budget — the opposite of the
-   q = 5 behaviour, and the honest summary is **inconclusive at q = 7**.
-   Note the contrast is a q-effect worth recording: at q = 5 the aux cap is 3 (`K−25`), at
-   q = 7 it is 5, and the spread has 26 vs 50 lines.
+1. *Provably redundant.* §2: `Σ_{L∈S} lo[L] = Σ_p x_p = K` is the cardinality row. Identical
+   feasible set, identical LP projection.
+2. *Measurably harmful.* On q = 5, k = 28 the aux-only model refutes in **37.3 s / 3 787
+   conflicts** (seed 1: **16.4 s / 2 386 conflicts**); adding the 40 spread rows makes it
+   **342.5 s / 30 955 conflicts**, and `spread_perp` is 374.9 s. The spread rows cost **9–21×
+   wall time and 8× conflicts** and buy nothing. On q = 7 the same ordering shows up as a
+   ~450× per-node cost with no verdict.
+3. *The perp rows do nothing either.* At q = 5, k = 28 `perp` alone is UNKNOWN (3.43 M
+   conflicts in 420 s), i.e. no better than `plain`; and it is exactly tight at
+   `x ≡ 1/(q+1)` (`Σ_{v∈P(u)} x_v + q x_u = q²+q)/(q+1) + q/(q+1) = q`), so it cannot move the
+   `v/(q+1) = 50` LP bound. This reproduces the sibling's LP diagnostic from the other side.
+4. *What actually helped (the useful by-product).* The **integer load reformulation**
+   `lo[L] = Σ_{p∈L} x_p ∈ [1, K−q²]` is what refutes q = 5, k = 28. It is cheap, sound, has
+   no auxiliary combinatorics, and it is *not* what the brief proposed. It does **not**
+   transfer to q = 7 within the time box (§ above), but it is the first formulation in this
+   project that has closed a case at q = 5 that the plain model could not, so it is the
+   natural thing to carry forward — in particular as `lo`-based propagation combined with the
+   moment-2 cut of §7.
+5. *Calibration honesty.* τ(W(3,5)) = 29 is reproduced (OPTIMAL at 29 in 6.95 s, witness
+   verified, `T = 26`), and the k = 28 UNSAT is now reproduced too — but only by the aux /
+   spread variants, not by `plain`. The sibling's report that "q = 5, k = 28 is UNKNOWN after
+   600 s" is therefore a statement about *its* formulation, not about the instance; the
+   instance is easy once the loads are reified. That is worth recording: the q = 7 timeouts
+   say even less about existence than the sibling already argued.
+
 
 ## 7. What to do next (recommendation)
 
