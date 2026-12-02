@@ -54,4 +54,112 @@ adjudication (k444 precedent).
 
 Same battery protocol as the 62nd/63rd/64th-host logs: gate 4
 fresh-cold passes at budget 15,000,000 (one process per pass) +
-tird_impl pair placeholder
+third_impl pair (r0/r1, cap 15M, wallcap 260, memo-power 22), input
+csv machine-generated as `target,0,5,<lo>,<hi>,<legal>,0,0,0,0,0`,
+third re-derives legal and fail-closes on mismatch. All 4 rows: gate
+4/4 node-exact, third pair node-identical, legal derived ==
+advisory, third tt clean, quads=95670 in every third run, no
+truncation within budget, no 15M-cap INDET rows (the WIN row closed
+inside the 15M cap on BOTH implementations, so no 30M escalation was
+needed).
+
+| row | wl order | key lo:hi | legal | class | verdict | gate nodes (4/4 node-exact) | third pair expansion (r0/r1) | csv sha |
+|-----|----------|-----------|-------|-------|---------|------------------------------|-------------------------------|---------|
+| k493 | 179 | 10412885288434008064:128 (s5 103564) | 78 | 2634 | **LOSS(2)** | 4,387,291 | 5,032,469 / 5,032,469 | e8a9720b |
+| k494 | 180 | 1224979373656899584:1 (s5 86114) | 78 | 8785 | **LOSS(2)** | 3,146,511 | 3,594,991 / 3,594,991 | c3e83b4c |
+| k495 | 181 | 1224979098778992640:262145 (s5 100564) | 78 | 8785 | **LOSS(2)** | 2,256,914 | 2,547,371 / 2,547,371 | 32dd4ee3 |
+| k496 | 182 | 1225542323476103168:1 (s5 198530) | 82 | 8785 | **WIN(1)** | 11,601,265 | 13,781,596 / 13,781,596 | 1db4bacd |
+
+Gate raw sha notes (10-hex prefixes, wall_s-only straddles): k493
+d5cf0b5fd6 x4 (wall_s 9 x4, pre-reset build); k494 f8caa86095 x4
+(wall_s 6); k495 e8e9ed3b94 x3 + 45f6f522e9 (wall_s 4/5); k496
+99b1c6bab4 x2 + 711221206a x2 (wall_s 25/26). Third-pair output
+diffs are wall-field-only; third tt clean (ttOverwrites 956,720 /
+152,988 / 11,568 / 9,587,292 respectively; k493 third wall 16.45/16.76,
+k494 11.55/11.78, k495 8.90/9.07, k496 44.25/43.70).
+
+k493 closes the class-2634 segment of the worklist (last class-2634
+row); k494..k496 are the class-8785 lane's FIRST measured rows.
+
+**k496 (s5 198530 `1225542323476103168:1`, legal 82) is the
+class-8785 lane's FIRST WIN row**: gate 4/4 node-exact WIN(1)
+11,601,265 (closed inside the 15M cap), third pair WIN(1) 13,781,596
+expansion / 13,781,596 (r0/r1 node-identical, < 15M cap, tt clean,
+ttOverwrites 9,587,292), two implementations agreeing. Adoption-
+pending; owner adjudication required (k444 precedent: a WIN row
+does not flip any class status by itself, and class 8785 stays
+UNKNOWN regardless).
+
+Measured scratch tally after this log: class 2634 **41 LOSS vs 5
+WIN** (k443..k493; the class-2634 segment is fully consumed),
+class 8785 **3 LOSS vs 1 WIN** (k494..k496, lane's first rows), class
+8811 51 LOSS vs 1 WIN (k441), class 23964 49 LOSS vs 1 WIN (k369),
+class 16930 21 LOSS + 4 WIN. All adoption-pending; all classes
+remain UNKNOWN.
+
+## Cross-reset determinism spot reproduction
+
+The mid-session sandbox reset (below) occurred AFTER the k493..k496
+measurements completed but BEFORE their publication. On the
+post-reset rebuild, k493 (wl179) was re-run 4 fresh-cold passes +
+third pair: node counts identical to the pre-reset measurements
+(gate 4,387,291 x4; third 5,032,469 / 5,032,469, ttOverwrites
+956,720, quads=95670), input csv sha identical (e8a9720b), raw
+output sha b826bcf736 x4 with wall_s 8 (pre-reset d5cf0b5fd6 x4,
+wall_s 9) - a wall_s-only straddle, node-exact across the reset.
+k18 calibration also byte-exact on the second build. Cross-reset
+determinism confirmed.
+
+## Hypothetical chain extension pins (owner-pending)
+
+Built on the reproduced k492-end state (7,400 rows):
+
+- k493-end e2ccd0511521e4bc8558b190dcb3f849092df67e8e09bad3fbef467be620cf0b (7,401 rows)
+- k494-end 9e509e763f537db10f208f08c49aa57b5a5ae369e1d519a4111f93b0ffd14729 (7,402)
+- k495-end a5373164eedc00da13fc2ce923c33c3f6f281eb0255ec532c023c3d393638ac7 (7,403)
+- **k496-end 0bbf6eaa24dca95078c1c6cc8094984fc74fc84c7f35f2d1fcab07e93f4d6dd6 (7,404 rows, WIN row k496 included)**
+
+Chain rows appended this log (all adoption-pending, gate-node
+counts):
+
+```
+s5verdict,10412885288434008064,128,5,2,4387291     (k493)
+s5verdict,1224979373656899584,1,5,2,3146511       (k494)
+s5verdict,1224979098778992640,262145,5,2,2256914  (k495)
+s5verdict,1225542323476103168,1,5,1,11601265      (k496, WIN row)
+```
+
+## Battery 2 loss disclosure (experiment fact, no rows completed)
+
+A second battery (worklist probe_order 183..186) was launched on the
+pre-reset working tree immediately after the k493..k496 battery
+completed. The polling sleep hit the 300s bash cap, the sandbox
+reset, and the in-flight battery was lost with **no row completion
+data** (no gate pass, no third run finished). Nothing from battery 2
+is claimed; wl183..186 remain unmeasured and are the next
+candidates below. Recorded as a failure/timeout experiment fact
+(57th/64th host precedent).
+
+## Next worklist entries (probe_order 183.., class 8785)
+
+Taken from the machine-regenerated worklist 202992f5
+(probe-worklist.csv), not hand transcription: 183 = s5 211089
+`1224979373522681856:129` legal 82, 184 = s5 227919
+`1224979373522681857:1` legal 88, 185 = s5 233308
+`1224979373522681858:1` legal 90, 186 = s5 238493
+`1224979373522681860:1` legal 89 (all class 8785, class_unknown_now
+51, closure_first 16, closure_third 104, membership_class_count 3-4).
+
+## Status guards
+
+- 11x11 empty board: UNKNOWN (unchanged).
+- All k493..k496 rows are adoption-pending scratch; no verdict
+  adopted, no class flipped. The WIN row k496 is two-implementation
+  scratch evidence only and awaits the chain owner.
+- Node counts are df-pn bookkeeping, not distance or depth claims.
+- All 4 rows closed under the 15M cap on both implementations; no
+  cutoff rows.
+- This host has no access to the owner's computer; everything was
+  rebuilt from published bytes only. The mid-session sandbox reset,
+  the second-build rebuild, the battery 2 loss, and the cross-reset
+  spot reproduction are disclosed above.
