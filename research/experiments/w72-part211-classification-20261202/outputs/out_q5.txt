@@ -1,0 +1,17 @@
+q=5 NH=31 image order=3000 (target 3000 match=true) reduced gens=3 membership=ALL IN
+part211 total=15000 = (q+1)*C(q,2)*C(q+1-1,2)*q^2 expected 15000
+part211 orbits=6 sum=15000 match=true
+all sizes divide image order: true
+refined purity ({I1,I2} exact + nu): true
+refined keys=6 orbits=6 COMPLETE=true
+
+orbit | size | stab | w64key || refined {I1,I2},nu
+0 | 3000 | 1 | p0|part211|F1c2,F2x,F2x,F6N || {0,2,0}
+1 | 3000 | 1 | p0|part211|F1c2,F1c2,F2x,F2x|chiTT_N || {2,3,1}
+2 | 1500 | 2 | p0|part211|F1c2,F1c2,F2x,F2x|chiTT_P || {2,2,3}
+3 | 3000 | 1 | p0|part211|F1c1,F2x,F2x,F6P || {0,1,0}
+4 | 3000 | 1 | p0|part211|F1c1,F1c1,F2x,F2x|chiTT_N || {1,4,2}
+5 | 1500 | 2 | p0|part211|F1c1,F1c1,F2x,F2x|chiTT_P || {1,1,4}
+
+w64 key groups: 6 (residual splits: 0 groups)
+residual splits fully resolved by refined key: true

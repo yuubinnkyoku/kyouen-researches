@@ -1,0 +1,23 @@
+q=7 NH=57 image order=16464 (target 16464 match=true) reduced gens=3 membership=ALL IN
+part211 total=172872 = (q+1)*C(q,2)*C(q+1-1,2)*q^2 expected 172872
+part211 orbits=12 sum=172872 match=true
+all sizes divide image order: true
+refined purity ({I1,I2} exact + nu): true
+refined keys=12 orbits=12 COMPLETE=true
+
+orbit | size | stab | w64key || refined {I1,I2},nu
+0 | 16464 | 1 | p0|part211|F1c3,F2x,F2x,F6x || {0,3,0}
+1 | 16464 | 1 | p0|part211|F1c2,F1c3,F2x,F2x|chiTT_P || {2,4,1}
+2 | 16464 | 1 | p0|part211|F1c1,F1c2,F2x,F2x|chiTT_N || {1,2,3}
+3 | 8232 | 2 | p0|part211|F1c1,F1c1,F2x,F2x|chiTT_N || {1,1,6}
+4 | 16464 | 1 | p0|part211|F1c1,F2x,F2x,F6x || {0,1,0}
+5 | 16464 | 1 | p0|part211|F1c2,F1c3,F2x,F2x|chiTT_N || {2,4,6}
+6 | 16464 | 1 | p0|part211|F1c1,F1c3,F2x,F2x|chiTT_P || {1,4,2}
+7 | 8232 | 2 | p0|part211|F1c2,F1c2,F2x,F2x|chiTT_N || {2,2,5}
+8 | 16464 | 1 | p0|part211|F1c2,F2x,F2x,F6x || {0,2,0}
+9 | 16464 | 1 | p0|part211|F1c1,F1c2,F2x,F2x|chiTT_P || {1,2,4}
+10 | 16464 | 1 | p0|part211|F1c1,F1c3,F2x,F2x|chiTT_N || {1,4,5}
+11 | 8232 | 2 | p0|part211|F1c3,F1c3,F2x,F2x|chiTT_N || {3,3,4}
+
+w64 key groups: 12 (residual splits: 0 groups)
+residual splits fully resolved by refined key: true
