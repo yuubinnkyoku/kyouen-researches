@@ -34,7 +34,9 @@ static int isEmpty(const uint64_t *a) { for (int i = 0; i < W; i++) if (a[i]) re
 static int popcnt(const uint64_t *a) { int s = 0; for (int i = 0; i < W; i++) s += __builtin_popcountll(a[i]); return s; }
 static int firstBit(const uint64_t *a) { for (int i = 0; i < W; i++) if (a[i]) return (i << 6) + __builtin_ctzll(a[i]); return -1; }
 
-static double now(void) { return (double)(clock() - (clock_t)t0) / CLOCKS_PER_SEC; }
+static time_t t0w;
+static int stopflag;
+static double wall(void) { return (double)(time(NULL) - t0w); }
 
 /* greedy colouring: order[] in increasing colour, colour[] non-decreasing */
 static int colourSort(const uint64_t *P, int *order, int *colour) {
@@ -57,7 +59,8 @@ static int colourSort(const uint64_t *P, int *order, int *colour) {
 
 static void expand(uint64_t *P, int level) {
     nodes++;
-    if ((nodes & 0xFFFF) == 0 && tlimit > 0 && now() > tlimit) return;
+    if (stopflag) return;
+    if (tlimit > 0 && (nodes & 8191) == 0 && wall() > tlimit) { stopflag = 1; return; }
     int order[MAXN], colour[MAXN];
     int nc = colourSort(P, order, colour);
     if (level + nc <= best) return;
@@ -84,7 +87,7 @@ static void expand(uint64_t *P, int level) {
 
 int main(int argc, char **argv) {
     if (argc < 2) { fprintf(stderr, "usage: mis <graphfile> [timelimit]\n"); return 2; }
-    t0 = clock();
+    t0 = clock(); t0w = time(NULL);
     tlimit = (argc > 2) ? atof(argv[2]) : 0.0;
     FILE *f = fopen(argv[1], "r");
     if (!f) { perror(argv[1]); return 1; }
@@ -126,7 +129,7 @@ int main(int argc, char **argv) {
     int cnt = 0;
     for (int v = 0; v < n; v++) if (bestset[v]) { fprintf(g, "%d ", v); cnt++; }
     fprintf(g, "\n"); fclose(g);
-    printf("n=%d alpha=%d nodes=%lld time=%.2f witness=%d status=%s\n", n, best, nodes, now(), cnt,
-           (tlimit > 0 && now() > tlimit) ? "INCOMPLETE" : "EXACT");
+    printf("n=%d alpha=%d nodes=%lld time=%.2f witness=%d status=%s\n", n, best, nodes, wall(), cnt,
+           (tlimit > 0 && wall() > tlimit) ? "INCOMPLETE" : "EXACT");
     return 0;
 }

@@ -179,10 +179,15 @@ def main():
     ap.add_argument("--ls-only", type=int, default=0, help="use_ls_only (local search only)")
     ap.add_argument("--polarity", default=None,
                     help="initial_polarity: true/false/random")
+    ap.add_argument("--dump-only", type=int, default=0,
+                    help="build the model, write the model file, do not solve")
     args = ap.parse_args()
 
     npoints, lines = load_board(args.board)
     q = len(lines[0]) - 1
+    if args.dump_only:
+        args.time = 0.01  # build + serialise the model only; no search
+        args.workers = 1
     lines_through = [[] for _ in range(npoints)]
     for L in lines:
         for p in L:
@@ -243,15 +248,24 @@ def main():
     if args.model_out:
         mo = Path(args.model_out)
         mo.parent.mkdir(parents=True, exist_ok=True)
-        mo.write_bytes(model.Proto().SerializeToString())
+        proto = model.Proto()
+        try:
+            mo.write_bytes(proto.SerializeToString())
+            blob = f"binary_proto {mo} {mo.stat().st_size} bytes"
+        except AttributeError:
+            # OR-Tools 9.15 pybind proto has no SerializeToString; dump text format
+            mo = mo.with_suffix(".txtproto")
+            text = str(proto)
+            mo.write_text(text)
+            blob = f"text_proto {mo} {mo.stat().st_size} bytes"
         txt = mo.with_suffix(mo.suffix + ".txt")
         with open(txt, "w") as f:
             f.write(f"tag {args.tag}\nboard {args.board}\nq {q}\npoints {npoints}\n"
                     f"lines {len(lines)}\nm {args.m}\nmode {args.mode}\nsym {args.sym}\n"
                     f"p0 0\np1 {p1}\nperp_rows {bool(args.perp)}\ntotal_row "
                     f"{bool(args.total_row and args.mode == 'exact')}\n"
-                    f"num_booleans {len(x)}\nbinary_proto {mo} {mo.stat().st_size} bytes\n")
-        print(f"[{args.tag}] model written to {mo} ({mo.stat().st_size} bytes)", flush=True)
+                    f"num_booleans {len(x)}\n{blob}\n")
+        print(f"[{args.tag}] model written to {mo}", flush=True)
     return 0
 
 

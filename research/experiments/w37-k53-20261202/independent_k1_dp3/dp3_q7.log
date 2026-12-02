@@ -1,0 +1,40 @@
+# independent_k1_dp3 run log (2026-12-02/03)
+
+## model (model.py)
+q3_prime  points=18  edges=48    fibres=9   fibre_size=2  degrees={5,8}   fibres_independent=true  shift_rule=true
+q5_prime  points=100 edges=960   fibres=25  fibre_size=4  degrees={19,24} fibres_independent=true  shift_rule=true
+q7_prime  points=294 edges=6048  fibres=49  fibre_size=6  degrees={41,48} fibres_independent=true  shift_rule=true
+q7_full   points=343 edges=8232  fibres=49  fibre_size=7  degrees={48}    fibres_independent=true  shift_rule=true
+board isomorphism (w37_board.txt, embedding (t,u2,u3)->(1,t,u3,u2)):
+  q7_full   adjacency mismatches = 0   -> iso_to_board true
+  q7_prime  adjacency mismatches = 0   -> iso_to_board true
+
+## exact alpha (mis.c, bitset B&B; all cross-checked with scipy HiGHS MILP)
+H'(3)   n=18   alpha=5    nodes=34         0.01 s  EXACT   (milp 5)
+H(3)    n=27   alpha=6    nodes=118        0.00 s  EXACT   (milp 6)
+H'(5)   n=100  alpha=16   nodes=321675     0.54 s  EXACT   (milp 16)
+H(5)    n=125  alpha=17   nodes=2618475    3.61 s  EXACT   (milp 17)
+H'(7)   n=294  alpha>=31  nodes=89227733   151 s   INCOMPLETE (best 31, tree not exhausted)
+
+## value-level subsets (run_levels.py, 6 workers, 60 s cap each)
+(1,)        n=49   alpha=8    nodes=1         1.0 s   EXACT
+(1,2)       n=98   alpha=16   nodes=1389019   5.3 s   EXACT
+(1,3)       n=98   alpha=16   nodes=1243428   4.8 s   EXACT
+(1,6)       n=98   alpha=16   nodes=1220641   4.9 s   EXACT
+(1,2,3)     n=147  alpha=24   nodes=14307713  77 s    INCOMPLETE (value = 3*8 exactly by the per-level cap)
+(1,2,4)     n=147  alpha=24   nodes=14749291  78.7 s  INCOMPLETE (idem)
+(1,2,5)     n=147  alpha=24   nodes=14482427  77.8 s  INCOMPLETE (idem)
+(1,2,6)     n=147  alpha=24   nodes=14423283  76.2 s  INCOMPLETE (idem)
+=> f(A) = 8|A| for |A| <= 3  =>  every fractional level-cover bound = 48.
+
+## HiGHS MILP on H'(7) (milp_check.py / milp_witness.py)
+200 s: status=time limit, incumbent=31, dual bound=44
+ 90 s: status=time limit, incumbent=31, dual bound=45, witness saved (bad_edges=0)
+
+## witness verification (verify_witness.py)
+witness_q7_prime.txt (31 points, all t != 0):
+  fibre model: 465 pairs, 0 adjacent -> independent
+  board: 400 lines, hit histogram {0:152, 1:248}, lines with >=2 points: 0
+sibling independent_k1_dp2/witness_q7_32.txt (re-verified here):
+  32 points, t-histogram {0:4,1:1,2:6,3:1,4:8,5:4,6:8}, independent,
+  board hit histogram {0:144, 1:256}, 0 bad lines  (matches the sibling claim)

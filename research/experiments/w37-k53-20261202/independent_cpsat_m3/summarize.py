@@ -8,6 +8,8 @@ HERE = Path(__file__).resolve().parent
 rows = []
 for f in sorted(glob.glob(str(HERE / "results" / "*.json"))):
     d = json.load(open(f))
+    if not isinstance(d, dict) or "tag" not in d:
+        continue  # e.g. imported witnesses, not solver runs
     rows.append(d)
 
 hdr = ("| tag | board | m | mode | sym | workers | limit (s) | status | solve (s) | conflicts "

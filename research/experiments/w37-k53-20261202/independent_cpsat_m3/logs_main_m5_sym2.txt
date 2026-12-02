@@ -1,1 +1,10 @@
 [main_m5_sym2] q=7 points=400 lines=400 m=5 mode=exact sym=2 p1=8 perp=True workers=5 time=1200.0
+[main_m5_sym2] status=UNKNOWN solve=1200.12s conflicts=19520 branches=957827 dtime=1200.017
+Traceback (most recent call last):
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-k53-20261202\independent_cpsat_m3\cpsat_m3.py", line 259, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-k53-20261202\independent_cpsat_m3\cpsat_m3.py", line 246, in main
+    mo.write_bytes(model.Proto().SerializeToString())
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ortools.sat.python.cp_model_helper.CpModelProto' object has no attribute 'SerializeToString'

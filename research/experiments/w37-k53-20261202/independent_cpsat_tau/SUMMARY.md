@@ -16,13 +16,16 @@ the **direct 400-variable formulation** with the point-transitivity symmetry bre
 ## Verdict up front
 
 * **The CP model is correct**: on W(3,3) it reproduces τ = 11 exactly (UNSAT at k = 10,
-  SAT at k = 11 in < 0.1 s), and the same encoding accepts the known 55-point blocking
-  set of W(3,7) as a feasible point of the k = 55 model.
+  SAT at k = 11 in < 0.1 s) in both encodings, and the same encoding accepts the known
+  55-point blocking set of W(3,7) as a feasible point of the k = 55 model. At full
+  400-variable scale the model also **refutes k = 50 in 3.3 s** (no ovoid in W(3,7)),
+  which is the positive control that the encoding *can* prove UNSAT at this size.
 * **It does not decide the question.** k = 54 and k = 53 at q = 7 are **UNKNOWN**
-  (time limits, see the table). Crucially, the calibration shows this is a property of
-  the problem, not of the encoding: at q = 5 — where τ = 29 is *proved* — the same
-  model is **UNKNOWN at k = 28** after 600 s and 873,665 conflicts, and HiGHS also
-  failed there. **So a timeout at q = 7 carries no information about existence.**
+  (time limits, see the table): 512,835 / 448,268 conflicts and no verdict. Crucially,
+  the calibration shows this is a property of the problem, not of the encoding: at
+  q = 5 — where τ = 29 is *proved* — the same model is **UNKNOWN at k = 28** after
+  600 s and 873,665 conflicts, and HiGHS also failed there. **So a timeout at q = 7
+  carries no information about existence.**
 * **New rigorous obstruction (§4):** the LP relaxation of the *strengthened* model
   (cover + exact cardinality + spread cut + perp cut + x₀ = 1) has optimal value
   **exactly 50 = v/(q+1)** for every k, and is feasible at k = 53, 54, 55 with all
@@ -91,9 +94,16 @@ variant below is reported with its q = 3/5 behaviour.
 | 3 | 10 | plain | **INFEASIBLE** | — | 0.03 | same without the cuts |
 | 3 | 11 | full | **OPTIMAL** | 11 | 0.08 | τ(W(3,3)) = 11 ✔ witness verified |
 | 3 | 11 | plain | **OPTIMAL** | 11 | 0.03 | |
-| 5 | 29 | full | SAT (see §6) | 29 | — | τ(W(3,5)) ≤ 29 ✔ |
+| 5 | 29 | cap | **OPTIMAL** | **29** | 0.32 | τ(W(3,5)) ≤ 29 ✔ witness verified |
 | 5 | 28 | full | **UNKNOWN** | — | 600.5 | **874k conflicts, bound 26 — the wall** |
+| 7 | **50** | cap | **INFEASIBLE** | — | **3.27** | positive control at full scale (no ovoid) |
 | 7 | 55 | full + hint | FEASIBLE (obj 55) | 55 | 120 | known witness accepted, re-verified |
+
+The q = 5 witness found at k = 29 has line-load histogram **{1:145, 2:5, 3:5, 4:1}**,
+max load 4 = 29 − 25, excess 18 = 6·29 − 156. That is *exactly* the profile recorded
+for 46,800 of the 50,700 minimum blocking sets in the independent census
+(`../tau-q7-and-w35-census-20261202/independent_w35_all29/`, README table) — an
+independent cross-check of both computations.
 
 The q = 5 row is the key calibration and the key negative result: with
 `τ(W(3,5)) = 29` proved, refuting k = 28 should be *easy* if the method were the right
@@ -172,7 +182,56 @@ void, and none was produced.)
 
 ## 6. Runs at q = 7 (16 logical cores; several processes, several seeds/variants)
 
-<!--RESULTS_TABLE-->
+Two encodings of the spread cut were compared; that comparison is itself a result.
+
+* `full` = the **unconditional** spread cut `Σ_{p∉L} x_p ≥ q²` (400 rows of 392
+  literals) + perp cut + `Σx ≤ k` + `x₀ = 1`.
+* `cap` = the **cheap conditional** form, valid when the size is fixed:
+  `Σ_p x_p = k` and `Σ_{p∈L} x_p ≤ k − q²` (400 rows of 8 literals) + perp cut + `x₀=1`.
+  Logically equivalent for the decision problem (`Σx = k` is WLOG because blocking is
+  upward closed: a blocking set of size < k can be padded to size exactly k).
+
+| q | k | variant | workers | time limit | status | obj | best bound | conflicts | branches | verdict |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 7 | **50** | **cap** | 4 | 180 s | **INFEASIBLE** | — | — | 6 | 686 | **3.27 s** — *positive control at full 400-variable scale* |
+| 7 | 51 | full | 2 | 240 s | UNKNOWN | — | 50 | 1,780 | 26,027 | undecided |
+| 7 | 52 | full | 2 | 240 s | UNKNOWN | — | 50 | 2,047 | 137,711 | undecided |
+| 7 | 52 | cap | 4 | 300 s | UNKNOWN | — | 52 (const.) | 592,087 | 2,933,265 | undecided |
+| 7 | **53** | cap | 4 | 300 s | UNKNOWN | — | 53 (const.) | 448,268 | 896,806 | **undecided** |
+| 7 | 53 | full | 2 | 1200 s | UNKNOWN | — | 50 | 18,220 | 221,121 | undecided |
+| 7 | **54** | cap | 4 | 300 s | UNKNOWN | — | 54 (const.) | 512,835 | 2,548,640 | **undecided** |
+| 7 | 54 | full | 3 | 1200 s | UNKNOWN | — | 50 | 173,105 | 439,900 | undecided |
+| 7 | 54 | full | 3 | 1200 s | UNKNOWN | — | 50 | 136,983 | 455,101 | undecided |
+| 7 | 54 | branchA (`x₈=1`) | 2 | 300 s | UNKNOWN | — | 51 | 11,684 | 565,494 | undecided (sound branch) |
+| 7 | 54 | branchB (`perp(0)\{0}` off) | 2 | 300 s | UNKNOWN | — | 50 | 9,572 | 181,760 | undecided (sound branch) |
+| 7 | 55 | full + hint | 8 | 120 s | **FEASIBLE** | **55** | 50 | 0 | 0 | **SAT** (known 55-set, re-verified) |
+
+"C (const.)" marks the `cap` rows: there `Σ_p x_p = k` is an equality, so the objective
+is constant and `best_bound` is trivially k — for those rows the informative number is
+the conflict count. For the `full` rows (inequality `Σx ≤ k`) the bound is a genuine
+lower bound and it sits at the LP value 50 in every single run, exactly as §4 predicts.
+
+**The encoding matters by a factor ≈30.** `cap` reaches 0.4–0.6 M conflicts in 300 s;
+`full` reaches only 18 k in 1200 s (the 392-literal rows dominate propagation, and
+CP-SAT spends the time in linear propagation: 34 conflicts in 240 s at k = 50). With
+the cheap rows the same k = 50 question is answered in 3.3 s. *All* the useful negative
+information in this table comes from the `cap` rows.
+
+**The difficulty ladder is extremely steep**: k = 50 is refuted in 3.3 s, while
+k = 52 is *not* refuted in 300 s / 592 k conflicts, and k = 53, 54 behave the same as
+k = 52 (448 k / 513 k conflicts). The step from "decided" to "hopeless in minutes"
+happens between 50 and 52. This, with §3's q = 5 row, is why a timeout at k = 53/54 is
+evidence about the method, not about τ.
+
+Operational notes, stated for reproducibility:
+* Windows filenames are case-insensitive, and an earlier `res_q7_k54_A.json` branch-A
+  run silently overwrote/was overwritten by the plain `res_q7_k54_a.json` run; the
+  branch A/B numbers above are from the re-run with unambiguous names
+  (`res_q7_bra_k54.json`, `res_q7_brb_k54.json`).
+* Another agent was running `cpsat_m3.py` (m = 2, 3, 5; ~16 workers) in the same
+  workspace for part of this window, so the 16 cores were oversubscribed; the
+  conflict counts are therefore lower bounds on what the same wall-clock would give on
+  an idle machine.
 
 ## 7. Witnesses (verified here, from scratch)
 
