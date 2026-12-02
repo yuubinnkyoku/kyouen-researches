@@ -42,6 +42,23 @@
    なお w71.js の emit が書く w71_scratch.txt は本環境では書かれない
    （stdout のみ利用）。
 
+## 追記（同セッション後半）: 定理E で C2 軌道数も閉形式解決
+
+- q=25 で C4 型が出ない疑問（4 | 24 なのに census に stab-4 軌道なし）
+  から始まって、対合入射数 I = q(q+1)(q−1)(q−3)/8 の型別差引きで
+  C2 軌道数の閉形式を導出。q = 5..31 全 12 体で census と完全一致。
+  途中で見つけた計数の落とし穴: split 位数 4 元は centralizer = torus
+  （位数 q−1）で #位数4元 = |PGL|/(q−1)、対合は centralizer が
+  dihedral 2(q−1) に拡大して #対合 = q(q+1)/2。また torus の個数
+  |PGL|/|N(T)| = q(q+1)/2 と混同して一時 2 倍に勘違いした（q=25 で
+  650 vs 325）が入射数検算で捕捉・訂正。
+- char 5 では F_q^× の一意位数 4 部分群が素体 F₅^× と一致するため、
+  位数 4 元の 4+1 型 5 集合がすべて素体 pentad（F20 型）に飲み込まれ
+  C4 軌道が消える、という subfield 構造を同定。C4 = [4|q−1][char≠5]。
+- classify.js に check (F)（定理E の型別軌道数予測 vs 観測）を追加し
+  FAIL 0。q=37 leg は当初 CPU 1900s 超で前景実行の 300s cap reset に
+  より一度全損、background runner で再開（37/41/49 は次回継続）。
+
 ## main 反映
 
 - `research/experiments/w72-k5-stabilizer-classification-20261202/`

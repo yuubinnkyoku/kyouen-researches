@@ -1,6 +1,6 @@
 ---
 id: K1545
-title: "PGL(2,q) の P¹ 5点部分集合の安定化群の全称完全分類（6 型のみ: T1/C2/C4/S3/D5/F20・Borel 巡回 Sylow-2 と normalizer lifting で C3/C5/V4/A4/S4/D4/A5/S5 全除外）+ 型×q mod 8 の per-orbit 分裂則 + 型別軌道数（S3・D5 は各フレーバーちょうど 1 軌道）"
+title: "PGL(2,q) の P¹ 5点部分集合の安定化群の全称完全分類（6 型のみ: T1/C2/C4/S3/D5/F20）+ 型×q mod 8 の per-orbit 分裂則 + 型別軌道数の全称閉形式（定理E: C2 = (q−3)/4 − [3|q−1] − [5|q²−1] − [char5]/2 − C4/2・C4 = [4|q−1][char≠5]・T1 = N₅^PGL − (q−3)/4 − …）"
 kind: proposition
 status: proved
 topics: [group-theory, combinatorics, verification]
@@ -32,6 +32,15 @@ q を奇素数冪、S ⊂ P¹(F_q)、|S| = 5、5 ≤ q−2。
    split（5|q−1）/nonsplit（5|q+1）各フレーバーちょうど 1 軌道
    （fp 集計で機械判別・両フレーバーの観測あり）。char 5 の unipotent
    pentad は x ↦ ax + c（a ∈ F₅^×）で安定化され常に F20 型。
+3a. **定理E（型別軌道数の全称閉形式）**:
+   S3 = [3|q−1]・D5 = [5|q−1]+[5|q+1]・F20 = [char5]（全 F20 集合は
+   素体 F₅ の加法 coset pentad・軌道 1 本）・C4 = [4|q−1][char≠5]
+   （char 5 では位数 4 部分群 ⟨λ⟩ = F₅^× で 4+1 型集合が F20 pentad に
+   飲み込まれ C4 軌道は消える）・
+   C2 = (q−3)/4 − [3|q−1] − [5|q−1] − [5|q+1] − [char5]/2 − C4/2
+   （対合入射数 I = q(q+1)(q−1)(q−3)/8 から S3/D5/F20/C4 の対合
+  占有率を差し引く）・T1 = N₅^PGL(q) − (q−3)/4 − [char5]/2 − C4/2。
+   N₅^PGL の完全な型解剖であり、G_split(5,q) の構成的別証明を与える。
 4. **補題2′（odd k 要素目録）**: S を固定する偶数位数元は split semisimple
    で位数 2（2+2+1）または 4（4+1）、unipotent は位数 5（char 5、5+0）のみ。
 
@@ -45,6 +54,8 @@ q を奇素数冪、S ⊂ P¹(F_q)、|S| = 5、5 ≤ q−2。
   実行し ALL OK・検査 FAIL 0（q ∈ {37,41,49} は実行中で追記予定）。
   q = 41（20 | q−1）で F20 型が出ないことを確認すれば Dickson 部分群分類に
   よる char≠5 の F20 不存在の判定実験になる。
-- 未解決: C2 型軌道数の全称閉形式、F20 の q = 5^f（f ≥ 3）での軌道数、
-  k = 6（偶数集合: nonsplit 対合 2+2+2、位数 6 元、unipotent 1+3a 型）への拡張。
+- 未解決: k = 6（偶数集合: nonsplit 対合 2+2+2、位数 6 元、unipotent
+  1+3a 型）への拡張、q ∈ {37,41,49} legs の追記（実行中）、
+  q = 41 での F20 非出現（char≠5 では Dickson により F20 ⊄ PGL の
+  判定実験）。C2 型軌道数は定理E で閉形式解決済み。
 - 標準 11×11 空盤・closure class は全時点 UNKNOWN・verdict 不消費。

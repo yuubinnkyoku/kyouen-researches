@@ -150,6 +150,35 @@ for(const r of k7){
   if(fp2 < evenN || fp0 > oddN){ fails++; console.log('FAIL k7 lemmaO1 q='+r.q+' orders='+JSON.stringify(r.orders)+' fp='+JSON.stringify(r.fpMap)); }
 }
 
+// ---- check (F): Theorem E predicted orbit counts per type ----
+//   S3-orbits  = [3|q-1]
+//   D5-orbits  = [5|q-1] + [5|q+1]
+//   F20-orbits = [char5]
+//   C4-orbits  = [4|q-1][char!=5]
+//   C2-orbits  = (q-3)/4 - [3|q-1] - [5|q-1] - [5|q+1] - [char5]/2 - C4/2
+//   T1-orbits  = orbitsPGL - (q-3)/4 - [char5]/2 - C4/2
+function theoremE(q, nPGL){
+  const char5 = (q%5===0);
+  const c4 = ((q-1)%4===0 && !char5) ? 1 : 0;
+  const s3 = ((q-1)%3===0)?1:0;
+  const d5 = ((q-1)%5===0?1:0) + ((q+1)%5===0?1:0);
+  const f20 = char5?1:0;
+  const c2 = (q-3)/4 - s3 - d5 - f20/2 - c4/2;
+  const t1 = nPGL - (q-3)/4 - f20/2 - c4/2;
+  return {T1:t1, C2:c2, C4:c4, S3:s3, D5:d5, F20:f20};
+}
+// collect observed per-q orbit counts (k=5)
+const obsN = {}; for(const r of k5){ obsN[r.q] = (obsN[r.q]||0)+1; }
+const typeN = {}; for(const q of Object.keys(tally)){ typeN[q]={}; for(const t of Object.keys(tally[q])) typeN[q][t]=tally[q][t].n; }
+for(const q of Object.keys(obsN).map(Number).sort((a,b)=>a-b)){
+  const pred = theoremE(q, obsN[q]);
+  const obs = typeN[q]||{};
+  for(const t of ['T1','C2','C4','S3','D5','F20']){
+    const o = obs[t]||0;
+    if(pred[t] !== o){ fails++; console.log('FAIL theoremE q='+q+' type='+t+' pred='+pred[t]+' obs='+o); }
+  }
+}
+
 // ---- report ----
 console.log('\nq | type-census (k=5): type x n [obsSplit, predicted]');
 const qs = Object.keys(tally).map(Number).sort((a,b)=>a-b);
