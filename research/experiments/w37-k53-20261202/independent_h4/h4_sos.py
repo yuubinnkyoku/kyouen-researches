@@ -120,7 +120,7 @@ def main():
     # per-line: sum x_p(1-x_p) = p1 - p2 = 0 with each term >= 0 on 0<=x<=1
     w = rng.uniform(0, 1, size=400)
     lhs = A @ (w * (1 - w)) - ((A @ w) - (A @ (w ** 2)))
-    print(f"[C5] box identity  sum_L sum_{p in L} x_p(1-x_p) = p1 - p2 : residual "
+    print("[C5] box identity  sum_L sum_{p in L} x_p(1-x_p) = p1 - p2 : residual "
           f"{np.abs(lhs).max():.2e}")
     OUT["C5_box"] = {"identity_residual": float(np.abs(lhs).max()),
                      "implies": "0<=x<=1 and H_2 => x in {0,1}^400",
