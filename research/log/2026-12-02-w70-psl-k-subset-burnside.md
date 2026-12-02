@@ -68,3 +68,4 @@ knowledge README を確認し、K1541 の「PSL 分裂の全称閉形式は次�
 全 closure class は全時点 UNKNOWN・verdict 不消費・k-chain 測定なし。
 本項は純群論の一般化で、repo の探索系には影響しない。
 check.py/build.py は sandbox に repo 全体がなく未実行（慣例的開示）。
+

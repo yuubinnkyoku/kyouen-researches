@@ -48,3 +48,4 @@ for(let q=3;q<=300;q++){
 }
 require('fs').writeFileSync(__dirname+'/w70_identity_table.txt', out.join('\n')+'\n');
 console.log(out.filter(l=>l.startsWith('PSL')||l.startsWith('complement')).join('\n'));
+
