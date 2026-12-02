@@ -10,6 +10,7 @@ relations:
   - {type: related, target: K1530, note: "部分三点クラスの定義（定理B の高さ不変量 I、アンハーモニック類）をそのまま 4 点 sieve に再利用。"}
   - {type: related, target: K1527, note: "像位数 q³(q²−1) は補題 Z（kernel = Z(G0)）から従い、全 7 q で Schreier-Sims 位数と一致、全 transvection 生成元の membership sift で ALL IN。"}
   - {type: related, target: K1535, note: "三点系列の E2 完全分類に続き、四点の H 内側面（nExt=0）の有限 q での全構造を確定。H 外点を含む 4 点族は open。"}
+  - {type: related, target: K1537, note: "本項の予想セクションの part22 軌道数予想（奇 (q−1)/2・偶 q−1）と part22 residual split の大域不変量は K1537 で全称証明（ι = ΔhA·ΔhB/D の F_q^×/{±1} 類による完全分類・安定化群 4/8）。素朴不変量群の purity fail の原因は D(dA,dB) 補正の欠落と特定。census 数値は q∈{2,...,25} に拡張し全一致。"}
 artifacts:
   - {path: research/experiments/w64-h-quadruple-census-20261202/w64.js, role: verifier, note: "H 内 4 点全列挙（colex combinadic rank）→ BFS 軌道分解 → sieve purity check → residual splits 列挙。q∈{2,3,4,5,7,8,9} 全 PASS（stabOK・sumOK・purity=true）"}
   - {path: research/experiments/w64-h-quadruple-census-20261202/README.md, role: manifest, note: "主張と根拠の区別（証明済/有限計算/purity 検証/予想）・数値表・発見と教訓（purity が弾いた素朴不変量群）・慣例的開示"}
