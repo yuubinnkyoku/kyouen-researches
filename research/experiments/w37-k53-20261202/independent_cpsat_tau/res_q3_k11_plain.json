@@ -1,0 +1,54 @@
+{
+ "q": 3,
+ "k": 11,
+ "variant": "plain",
+ "status": "OPTIMAL",
+ "seconds": 0.03,
+ "build_seconds": 0.04,
+ "num_search_workers": 4,
+ "seed": 0,
+ "wall_time": 0.0280146,
+ "conflicts": 6,
+ "branches": 1668,
+ "solutions": 1,
+ "objective": 11.0,
+ "best_bound": 11.0,
+ "v": 40,
+ "n_lines": 40,
+ "model": {
+  "cover_rows": 40,
+  "spreadcut_rows": 40,
+  "card_cap": 11,
+  "x0": 1,
+  "perp_cuts": false,
+  "fix_x1": false
+ },
+ "points": [
+  0,
+  2,
+  5,
+  7,
+  11,
+  16,
+  18,
+  25,
+  27,
+  34,
+  36
+ ],
+ "witness_check": {
+  "size": 11,
+  "n_lines": 40,
+  "uncovered": 0,
+  "blocking": true,
+  "max_line_load": 2,
+  "spread_cut_ok": true,
+  "histogram": {
+   "1": 36,
+   "2": 4
+  },
+  "excess": 4,
+  "excess_required": 4,
+  "points_in_range": true
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "status": "UNKNOWN",
+ "is_sat": false,
+ "is_infeasible": false,
+ "is_unknown": true,
+ "wall_solve_s": 300.25,
+ "wall_build_s": 0.35,
+ "m": 2,
+ "mode": "exact",
+ "q": 7,
+ "sym": 2,
+ "p1": 8,
+ "perp_rows": true,
+ "total_row": true,
+ "workers": 4,
+ "seed": 0,
+ "time_limit_s": 300.0,
+ "model": {
+  "num_booleans": 400,
+  "num_lines": 400
+ },
+ "stats": {
+  "num_booleans": 385,
+  "num_conflicts": 2943,
+  "num_branches": 265327,
+  "num_binary_propagations": 563905,
+  "num_integer_propagations": 1308912,
+  "deterministic_time": 260.785,
+  "wall_time": 300.2,
+  "user_time": 300.2
+ },
+ "tag": "calib_q7_m2",
+ "board": "boards/w37_board_rebuilt.txt",
+ "p0": 0,
+ "implied_rows": 401
+}

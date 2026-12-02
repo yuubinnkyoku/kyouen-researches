@@ -1,0 +1,38 @@
+{
+ "q": 3,
+ "build_seconds": 0.01,
+ "invariants": {
+  "v": 40,
+  "b": 40,
+  "points_per_line": [
+   4
+  ],
+  "lines_per_point": [
+   4
+  ],
+  "collinear_degree": [
+   12
+  ],
+  "lambda": [
+   2
+  ],
+  "mu": [
+   4
+  ],
+  "srgs_expected": [
+   12,
+   2,
+   4
+  ]
+ },
+ "transvection_orbit_sizes": [
+  40
+ ],
+ "transitive_on_points": true,
+ "spreads": {
+  "lines_with_spread": 40,
+  "n_lines": 40,
+  "failures": [],
+  "seconds": 0.0
+ }
+}

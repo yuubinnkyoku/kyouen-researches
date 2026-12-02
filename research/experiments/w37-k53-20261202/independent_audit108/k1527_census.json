@@ -1,0 +1,75 @@
+{
+ "census": {
+  "n_solutions": 13384,
+  "n_distinct": 13384,
+  "bad_size": 0,
+  "bad_plane": 0,
+  "profiles": {
+   "(40, 150, 120, 5)": 12096,
+   "(32, 174, 96, 13)": 1260,
+   "(0, 270, 0, 45)": 28
+  },
+  "reps": {
+   "(40, 150, 120, 5)": {
+    "representative_mask": 9914469362415034368,
+    "size": 27,
+    "degrees": [
+     10
+    ],
+    "edges": 135
+   },
+   "(32, 174, 96, 13)": {
+    "representative_mask": 9302045491535472768,
+    "size": 27,
+    "degrees": [
+     10
+    ],
+    "edges": 135
+   },
+   "(0, 270, 0, 45)": {
+    "representative_mask": 1233442168780025568,
+    "size": 27,
+    "degrees": [
+     10
+    ],
+    "edges": 135
+   }
+  },
+  "class_sizes": [
+   28,
+   1260,
+   12096
+  ],
+  "class_sums": 13384,
+  "group_order": 1451520,
+  "divides": [
+   true,
+   true,
+   true
+  ]
+ },
+ "orbits": {
+  "orbits": {
+   "(40, 150, 120, 5)": {
+    "profile_count": 12096,
+    "orbit_size": 12096,
+    "matches": true,
+    "stabilizer": 120
+   },
+   "(32, 174, 96, 13)": {
+    "profile_count": 1260,
+    "orbit_size": 1260,
+    "matches": true,
+    "stabilizer": 1152
+   },
+   "(0, 270, 0, 45)": {
+    "profile_count": 28,
+    "orbit_size": 28,
+    "matches": true,
+    "stabilizer": 51840
+   }
+  },
+  "total": 13384,
+  "all_match": true
+ }
+}

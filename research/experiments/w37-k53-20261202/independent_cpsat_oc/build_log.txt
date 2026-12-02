@@ -1,0 +1,8 @@
+q=3: 40 points, 40 lines, 4 pts/line, build 0.0s
+q=5: 156 points, 156 lines, 6 pts/line, build 0.7s
+q=7: 400 points, 400 lines, 8 pts/line, build 12.6s
+Traceback (most recent call last):
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-k53-20261202\independent_cpsat_oc\board.py", line 107, in <module>
+    got = [tuple(map(int, ln.split())) for ln in (HERE / "board_q7.json").read_text()
+                          ^^^^^^^^
+AttributeError: 'list' object has no attribute 'split'
