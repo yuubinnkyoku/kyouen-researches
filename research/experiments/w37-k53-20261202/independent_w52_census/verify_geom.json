@@ -1,0 +1,156 @@
+{
+ "n_points": 63,
+ "n_lines": 315,
+ "n_planes": 135,
+ "line_sizes": [
+  3
+ ],
+ "plane_sizes": [
+  7
+ ],
+ "lines_per_point": [
+  15
+ ],
+ "planes_per_point": [
+  15
+ ],
+ "points_per_line": 3,
+ "points_per_plane": 7,
+ "collinearity_degree": [
+  30
+ ],
+ "srg_lambda": [
+  13
+ ],
+ "srg_mu": [
+  15
+ ],
+ "spectrum": [
+  [
+   -5,
+   27
+  ],
+  [
+   3,
+   35
+  ],
+  [
+   30,
+   1
+  ]
+ ],
+ "hoffman_alpha_bound": 9,
+ "transvections_are_isometries": true,
+ "H_orbit_on_points": 63,
+ "H_leq_Sp62": true,
+ "solution_reverification": [
+  {
+   "tag": "defa",
+   "m": 0,
+   "count": 1,
+   "set_sizes": [
+    0
+   ],
+   "all_blocks_exactly_m": true,
+   "all_distinct": true
+  },
+  {
+   "tag": "defa",
+   "m": 1,
+   "count": 0,
+   "set_sizes": null,
+   "all_blocks_exactly_m": true,
+   "all_distinct": true
+  },
+  {
+   "tag": "defa",
+   "m": 2,
+   "count": 0,
+   "set_sizes": null,
+   "all_blocks_exactly_m": true,
+   "all_distinct": true
+  },
+  {
+   "tag": "defa",
+   "m": 3,
+   "count": 1,
+   "set_sizes": [
+    63
+   ],
+   "all_blocks_exactly_m": true,
+   "all_distinct": true
+  },
+  {
+   "tag": "defb",
+   "m": 0,
+   "count": 1,
+   "set_sizes": [
+    0
+   ],
+   "all_blocks_exactly_m": true,
+   "all_distinct": true
+  },
+  {
+   "tag": "defb",
+   "m": 1,
+   "count": 0,
+   "set_sizes": null,
+   "all_blocks_exactly_m": true,
+   "all_distinct": true
+  },
+  {
+   "tag": "defb",
+   "m": 2,
+   "count": 0,
+   "set_sizes": null,
+   "all_blocks_exactly_m": true,
+   "all_distinct": true
+  },
+  {
+   "tag": "defb",
+   "m": 3,
+   "count": 13384,
+   "set_sizes": [
+    27
+   ],
+   "all_blocks_exactly_m": true,
+   "all_distinct": true
+  },
+  {
+   "tag": "defb",
+   "m": 4,
+   "count": 13384,
+   "set_sizes": [
+    36
+   ],
+   "all_blocks_exactly_m": true,
+   "all_distinct": true
+  },
+  {
+   "tag": "defb",
+   "m": 5,
+   "count": 0,
+   "set_sizes": null,
+   "all_blocks_exactly_m": true,
+   "all_distinct": true
+  },
+  {
+   "tag": "defb",
+   "m": 6,
+   "count": 0,
+   "set_sizes": null,
+   "all_blocks_exactly_m": true,
+   "all_distinct": true
+  },
+  {
+   "tag": "defb",
+   "m": 7,
+   "count": 1,
+   "set_sizes": [
+    63
+   ],
+   "all_blocks_exactly_m": true,
+   "all_distinct": true
+  }
+ ]
+}
