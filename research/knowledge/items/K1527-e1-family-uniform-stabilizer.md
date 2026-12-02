@@ -11,11 +11,13 @@ relations:
   - {type: extends, target: K1521, note: "無秩序軌道の合流{s: P(e2,t)~unord P(e2,s)}={t,−t}はK1507のt-classと整合。|Stab_unord|（t=0→2q、t≠0→q奇/2q偶）をq≤7でG0全要素列挙により独立再確認。"}
   - {type: extends, target: K1516, note: "基本式の成分比較をe1-族に特化。補題1（κ-kill）: g(e1)~e1 ⟹ g=l_M。N_G0(U⁻)={l_[a,0,c,a⁻¹]κ(c0,0,x3)}はK'={κ(c0,0,x3)}がU⁻を各成分ごとに中心化することでStab(e2)と一致。"}
   - {type: extends, target: K1511, note: "Stab(e1)=L（位数q(q²−1)）・Stab(e2)={l_[a,0,c,a⁻¹]κ(c0,0,x3)}（位数q³(q−1)）を機構つきで再導出し閉形式と一致。"}
+  - {type: extended_by, target: K1528, note: "系Eで予言したe2-族の統一導出をmaster equationとして完全実現: Stab_ord(e2,v)が全v≁e2について5ケースA-Eの閉形式族に決定され、P1-P4はケースB/C/D/Aの特殊ケース、ペア(e2,p0)はS=N・軌道q(q+1)として新規決定。共役閉形式l_[1,0,s,1]kappa(c0,c2,x3)l_[1,0,s,1]^-1=kappa(c0-s*c2,c2,x3)もc2=0系としてK'可換性を再導出。"}
 artifacts:
   - {path: research/experiments/w54-e1-family-stabilizer-20261202/w54-PROOF.md, role: proof, note: "定理A・系B・定理C（正規化群）・系C'（中心化群）・系D（軌道分離）・系E/Fの全称証明（全標数・成分比較）"}
   - {path: research/experiments/w54-e1-family-stabilizer-20261202/w54.js, role: verifier, note: "独立実装。q∈{2,3,4,5,7,8,9,11,13,16,25,27}でT1..T9全ALL PASS（q=13はG0全列挙4,798,248要素でN_G0(U⁻)集合一致、q≤9でC_G0(U⁻)・点安定化群の全列挙集合一致、q≤7で無秩序軌道全数）"}
   - {path: research/experiments/w54-e1-family-stabilizer-20261202/w54b.js, role: verifier, note: "定理G（flip族）検証。q∈{2,3,4,5,7,8,9,11,13,16,25,27}でT10A..T10D全ALL PASS（q≤7はG0全要素列挙でflip元集合の完全一致、標数2はStab_unord=flip族∪向き保存安定化族と一致）"}
-  - {path: research/experiments/w54-e1-family-stabilizer-20261202/README.md, role: manifest, note: "主張表・再現方法・実行環境開示"}
+  - {path: research/experiments/w54-e1-family-stabilizer-20261
+202/README.md, role: manifest, note: "主張表・再現方法・実行環境開示"}
   - {path: research/experiments/w54-e1-family-stabilizer-20261202/outputs/w54_q13.txt, role: output, note: "q=13（G0全列挙・|N|=26,364）ALL PASS・10.7s"}
 ---
 
@@ -54,7 +56,8 @@ K1525 の代表ペアをすべて含む: P(e2,0) = P5、P(e2,t) (t≠0) = P6nc�
 7. **系F**: **S_P3 = U⁻ × K'**（各成分ごとに可換な直積）。
    K1525 で観測された P3 の可換性 (F_q,+)³ の構造的理由は、
    L の単冪根群 U⁻ と κ の p0-シア部分 K' が互いに各成分ごとに可換だからである。
-8. **定理G（flip 族の統一・全標数）**: P(e2,t) → P(e2,−t) の向き反転写像を与える元は
+8. **定理G（flip 族の統一・全標数）**: P(e
+2,t) → P(e2,−t) の向き反転写像を与える元は
    ちょうど **flip_1(t) = { l_[−1,0,c,−1] κ(−1,0,−t) : c ∈ F_q }**（位数 q）、
    P(0,t) → P(0,−t) はちょうど **{ l_M κ(0,0,−t) } = L·z_{−t}**（位数 q(q²−1)、z 中心）。
    t = 0 の前者は K1522 の P5 swap 族、標数2 では両者は setwise swap になって

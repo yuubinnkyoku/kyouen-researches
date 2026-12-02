@@ -11,12 +11,14 @@ relations:
   - {type: extends, target: K1516, note: "G0=K⋊Lのl·κ一意分解・基本式を成分比較に使用。補題Z（Z(G0)={κ(0,0,x3)}、位数q）はK1516の構造定理の補完。"}
   - {type: extended_by, target: K1526, note: "P3の無秩序安定化群を半直積(F_q,+)³⋊C₂として完全決定し、swap元の共役作用を閉形式φ(c,c0,x3)=(c,c−c0,x3+c−2c0)で明示（全標数）。次候補(a)のP3部分を解決。"}
   - {type: extended_by, target: K1527, note: "残候補(b)「P6nc/P5で同一部分群U⁻になる理由の幾何的説明」を解決: 両代表はe1-族P(e2,t)のt=0/t≠0で、Stab_ordは第2点オフセットのX-射影wのみで決まりU⁻に一致（定理A・tに依らない）。N_G0(U⁻)={l_[a,0,c,a⁻¹]κ(c0,0,x3)}・C_G0(U⁻)=⟨l_{−I}⟩·U⁻·K'・S_P3=U⁻×K'（P3可換性の構造的理由）も決定。"}
+  - {type: extended_by, target: K1528, note: "P1-P4の4行がe2-族master equationのケースB/C/D/Aとして統一され、代表以外の一般vへの明示閉形式拡張とペア(e2,p0)の安定化群N・軌道サイズq(q+1)が決定。"}
 artifacts:
   - {path: research/experiments/w52-ordered-stabilizer-structure-20261202/w52-PROOF.md, role: proof, note: "各keyの成分比較による全称証明（全標数）・群法則の導出（P3の(c,c0,x3)加法則・P4のh(c)h(c')=h(c+c')・B⁻の積公式）・補題Zの証明・無秩序化の構造系"}
   - {path: research/experiments/w52-ordered-stabilizer-structure-20261202/w52.js, role: verifier, note: "q=2..13でFAM/CLO/EXH（G0全要素列挙・集合一致・無秩序位数）/STRUCT（可換性・P5≡P6nc・Z(G0)中心性と極大性）を検証。全ALL PASS。"}
   - {path: research/experiments/w52-ordered-stabilizer-structure-20261202/w52-p2unord.js, role: verifier, note: "P2無秩序構造（Weyl元s: s²=l_{−I}・トーラス反転・Z自明）をq=3..9で検証。全PASS。"}
   - {path: research/experiments/w52-ordered-stabilizer-structure-20261202/README.md, role: manifest, note: "主張表・再現方法・実行環境開示"}
-  - {path: research/experiments/w52-ordered-stabilizer-structure-20261202/outputs/w52_q13.txt, role: output, note: "q=13（4,798,248要素全列挙）ALL PASS・49.0s"}
+  - {path: research/experiments/w52-ordered-stabilizer-
+structure-20261202/outputs/w52_q13.txt, role: output, note: "q=13（4,798,248要素全列挙）ALL PASS・49.0s"}
 ---
 
 # K1525: G0 順序対安定化群の明示族と構造同定
@@ -65,7 +67,8 @@ P6 両 key の安定化族は t に依らない。
   (2) 積の閉性（l·κ分解への decode で照合）、
   (3) **G0 全要素列挙**（q=13 で 4,798,248 要素）による順序対安定化群との集合一致と無秩序位数の検証
   （P1/P4 は swap なし、P2/P3/P5 は常に ×2、P6 は標数 2 のみ ×2 — K1522 の系1 と整合）、
-  (4) 可換性・P5≡P6nc・Z(G0)（q≤5 で中心性・極大性を全要素検査）
+  (4) 可換性・
+P5≡P6nc・Z(G0)（q≤5 で中心性・極大性を全要素検査）
   を検証し全 ALL PASS。w52-p2unord.js は P2 無秩序構造を q=3..9 で PASS。
 
 ## 限界・開示
