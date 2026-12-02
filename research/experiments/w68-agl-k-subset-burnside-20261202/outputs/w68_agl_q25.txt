@@ -1,0 +1,10 @@
+Nk closed form q=25: k=0..25 -> 1,1,1,5,25,92,307,813,1825,3432,5486,7462,8714,8714,7462,5486,3432,1825,813,307,92,25,5,1,1,1
+complement symmetry N_k = N_{q-k}: OK
+AGL q=25 k=2: orbits=1 closedForm=1 agree=true total=300 stabOK=true
+AGL q=25 k=3: orbits=5 closedForm=5 agree=true total=2300 stabOK=true
+AGL q=25 k=4: orbits=25 closedForm=25 agree=true total=12650 stabOK=true
+AGL q=25 k=5: orbits=92 closedForm=92 agree=true total=53130 stabOK=true
+AGL q=25 k=6: orbits=307 closedForm=307 agree=true total=177100 stabOK=true
+AGL q=25 k=7: orbits=813 closedForm=813 agree=true total=480700 stabOK=true
+AGL q=25 k=8: orbits=1825 closedForm=1825 agree=true total=1081575 stabOK=true
+AGL VERDICT q=25 kmax=8: ALL PASS

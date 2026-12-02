@@ -1,0 +1,10 @@
+Nk closed form q=31: k=0..31 -> 1,1,1,6,38,187,811,2846,8528,21731,47801,91148,151924,221959,285357,323396,323396,285357,221959,151924,91148,47801,21731,8528,2846,811,187,38,6,1,1,1
+complement symmetry N_k = N_{q-k}: OK
+AGL q=31 k=2: orbits=1 closedForm=1 agree=true total=465 stabOK=true
+AGL q=31 k=3: orbits=6 closedForm=6 agree=true total=4495 stabOK=true
+AGL q=31 k=4: orbits=38 closedForm=38 agree=true total=31465 stabOK=true
+AGL q=31 k=5: orbits=187 closedForm=187 agree=true total=169911 stabOK=true
+AGL q=31 k=6: orbits=811 closedForm=811 agree=true total=736281 stabOK=true
+AGL q=31 k=7: orbits=2846 closedForm=2846 agree=true total=2629575 stabOK=true
+AGL q=31 k=8: SKIP (C=7888725 too large)
+AGL VERDICT q=31 kmax=8: ALL PASS

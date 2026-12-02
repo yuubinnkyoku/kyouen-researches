@@ -9,6 +9,7 @@ relations:
   - {type: extends, target: K1536, note: "H 内 4 点センサスの単一方向族（part4・p0+part3）の残余構造を完全解決。q=8 の F₂-部分空間型特別軌道 {0,1,2,3}（stab 256）は Stab_Γ = q²·4 として説明され、generic（stab 64）は q²·1。w64 README の『直線上作用は平方スケーリングのみ（位数 q(q−1)/2）』という解析ノートは誤りで、誘導作用は AGL(1,q) 全体（位数 q(q−1)）。w64 の実測値自体は全 AGL 公式と整合。"}
   - {type: depends_on, target: K1537, note: "形状補題（[[A,0],[a,1]]・A ∈ SL(2,q)）・A-block 全射と kernel 明示語（(A,a) による Γ の全単射パラメトライズ）・P¹ 推移性を引用。part22 に続き 4 点族の2番目の全称分類。"}
   - {type: related, target: K1538, note: "K1538（並走出版）が p0 避け直線上の 4 点（part1111 の PSL(2,q) 帰着）を分類。本項は相補的な p0 通過直線上の族で、単一方向族は AGL(1,q)（直線の点安定化）に、p0 避け直線族は PSL(2,q)（直線全体の推移群）に帰着するという対比が確定。"}
+  - {type: extended_by, target: K1540, note: "N_k(q) の Burnside 閉形式を任意の k に拡張し、単一方向族 Λ_k・Λ_k⁺ の軌道数を全 k で確定。"
   - {type: extends, target: K1531, note: "F5（p0 を含まない3点版）のアンハーモニック類分類と N₅(q) = ((q−2)+3[奇]+2n₃)/6 を、『6 通りのアフィン正規化の第3点値がちょうどアンハーモニック軌道をなす』初等論法で再導出し、p0 を含む4点版に拡張。"}
 artifacts:
   - {path: research/experiments/w67-part4-orbit-classification-20261202/proof.md, role: proof, note: "全称証明: 補題A（方向安定化群の直線上誘導作用 = AGL(1,q)・kernel q²・(α,t) あたりちょうど q² 元）、補題B（直線間の任意アフィン同型の実現）、分類定理（Γ-軌道 ⟺ 高さ集合の AGL 軌道）、系（|Stab_Γ| = q²·|Stab_AGL|）、補題C（正準アフィン形 κ = 完全不変量）、Burnside による N₄/N₅ の完全場合分け（α ≠ 1 のサイクル構造: fp+3-サイクル/2×2-サイクル/4-サイクル、平行移動の標数 2 の場合）、特別軌道の構造観察。"}

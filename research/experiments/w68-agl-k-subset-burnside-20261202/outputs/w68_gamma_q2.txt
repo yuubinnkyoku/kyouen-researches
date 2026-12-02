@@ -1,0 +1,20 @@
+Nk closed form q=2: k=0..2 -> 1,1,1
+complement symmetry N_k = N_{q-k}: OK
+q=2 NH=7 image order=24 match=true reduced gens=3 membership=ALL IN
+
+=== family k=2 np0=0 total sets=3 (3 dirs x 1 height-sets) ===
+orbits=1 closedForm=1 aglCensus=1 sumOK=true purity=true injective=true dirBalanceOK=true stabRelationOK=true
+AGL orbit sizes=1  Gamma per-dir class sizes=1  agree=true
+special orbits (stabAGL>1): 1 -> rep{0,1}/stabAGL=2
+
+=== family k=1 np0=1 total sets=6 (3 dirs x 2 height-sets) ===
+orbits=1 closedForm=1 aglCensus=1 sumOK=true purity=true injective=true dirBalanceOK=true stabRelationOK=true
+AGL orbit sizes=2  Gamma per-dir class sizes=2  agree=true
+special orbits (stabAGL>1): 0
+
+=== family k=2 np0=0 total sets=3 (3 dirs x 1 height-sets) ===
+orbits=1 closedForm=1 aglCensus=1 sumOK=true purity=true injective=true dirBalanceOK=true stabRelationOK=true
+AGL orbit sizes=1  Gamma per-dir class sizes=1  agree=true
+special orbits (stabAGL>1): 1 -> rep{0,1}/stabAGL=2
+
+VERDICT q=2 kmax=2: ALL PASS

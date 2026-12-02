@@ -1,0 +1,40 @@
+Nk closed form q=4: k=0..4 -> 1,1,1,1,1
+complement symmetry N_k = N_{q-k}: OK
+q=4 NH=21 image order=960 match=true reduced gens=5 membership=ALL IN
+
+=== family k=2 np0=0 total sets=30 (5 dirs x 6 height-sets) ===
+orbits=1 closedForm=1 aglCensus=1 sumOK=true purity=true injective=true dirBalanceOK=true stabRelationOK=true
+AGL orbit sizes=6  Gamma per-dir class sizes=6  agree=true
+special orbits (stabAGL>1): 1 -> rep{0,1}/stabAGL=2
+
+=== family k=3 np0=0 total sets=20 (5 dirs x 4 height-sets) ===
+orbits=1 closedForm=1 aglCensus=1 sumOK=true purity=true injective=true dirBalanceOK=true stabRelationOK=true
+AGL orbit sizes=4  Gamma per-dir class sizes=4  agree=true
+special orbits (stabAGL>1): 1 -> rep{0,1,2}/stabAGL=3
+
+=== family k=4 np0=0 total sets=5 (5 dirs x 1 height-sets) ===
+orbits=1 closedForm=1 aglCensus=1 sumOK=true purity=true injective=true dirBalanceOK=true stabRelationOK=true
+AGL orbit sizes=1  Gamma per-dir class sizes=1  agree=true
+special orbits (stabAGL>1): 1 -> rep{0,1,2,3}/stabAGL=12
+
+=== family k=1 np0=1 total sets=20 (5 dirs x 4 height-sets) ===
+orbits=1 closedForm=1 aglCensus=1 sumOK=true purity=true injective=true dirBalanceOK=true stabRelationOK=true
+AGL orbit sizes=4  Gamma per-dir class sizes=4  agree=true
+special orbits (stabAGL>1): 1 -> rep{0}/stabAGL=3
+
+=== family k=2 np0=1 total sets=30 (5 dirs x 6 height-sets) ===
+orbits=1 closedForm=1 aglCensus=1 sumOK=true purity=true injective=true dirBalanceOK=true stabRelationOK=true
+AGL orbit sizes=6  Gamma per-dir class sizes=6  agree=true
+special orbits (stabAGL>1): 1 -> rep{0,1}/stabAGL=2
+
+=== family k=3 np0=1 total sets=20 (5 dirs x 4 height-sets) ===
+orbits=1 closedForm=1 aglCensus=1 sumOK=true purity=true injective=true dirBalanceOK=true stabRelationOK=true
+AGL orbit sizes=4  Gamma per-dir class sizes=4  agree=true
+special orbits (stabAGL>1): 1 -> rep{0,1,2}/stabAGL=3
+
+=== family k=4 np0=0 total sets=5 (5 dirs x 1 height-sets) ===
+orbits=1 closedForm=1 aglCensus=1 sumOK=true purity=true injective=true dirBalanceOK=true stabRelationOK=true
+AGL orbit sizes=1  Gamma per-dir class sizes=1  agree=true
+special orbits (stabAGL>1): 1 -> rep{0,1,2,3}/stabAGL=12
+
+VERDICT q=4 kmax=4: ALL PASS
