@@ -10,6 +10,7 @@ relations:
   - {type: extends, target: K1507, note: "ペア軌道分類（K1507/K1511/K1516）の三点版のうち H 内を完全に決定。F6 は PSL(2,q) の P¹ 無秩序3点への作用（q≡1 mod 4 のみ2軌道）という古典的帰結に帰着し、F5 は AGL(1,q) の F_q 無秩序3点への作用のアンハーモニック類に帰着。"}
   - {type: extends, target: K1511, note: "G0=P0・基本式 g=l_Mκ(u,x3)・H 上誘導作用 (v,h)↦(Mv,h+u·v) を全面利用。"}
   - {type: extended_by, target: K1532, note: "K1532 が次候補 (a) のうち外部点ちょうど1個の三点族（E1）と外部ペアを完全決定。nExt=0（本項）と nExt=1（K1532）で三点分類の前半が確定。nExt∈{2,3} は open。"}
+  - {type: extended_by, target: K1536, note: "K1536 が四点ランク上げ（次候補 (b)）のうち H 内（nExt=0）を有限 q∈{2,3,4,5,7,8,9}（非素体 GF(4)/GF(8)/GF(9) 含む）で完全センサス。部分三点の本項クラス多重集合からなる sieve は purity 検証済み軌道不変量。part22 軌道数予想（奇 (q−1)/2・偶 q−1）と q=8 part4 特別軌道を含む。q≥4 の residual splits と H 外点 4 点族は open。"}
 artifacts:
   - {path: research/experiments/w58-h-triple-classification-20261202/w58-PROOF.md, role: proof, note: "全称証明（全標数・全素数冪 q）: 族辞書と計数、F2/F3/F4 標準形の一意化、F5 の Stab(ℓ)≅AGL(1,q) 解析と Burnside、F6 の Stab(m₀)≅PSL(2,q) 解析と χ(−1) による軌道数分岐"}
   - {path: research/experiments/w58-h-triple-classification-20261202/w58.js, role: verifier, note: "H 内三点全列挙 → 6族分割 → G0 生成元による全数軌道分解 → 予測照合（族サイズ・軌道数・サイズ・|Stab| 整合・F5 クラス⟺軌道全単射・F6 χ(D)⟺軌道全単射・Burnside 閉形式）。q∈{2,3,4,5,7,8,9,11,13} 全 ALL PASS"}
