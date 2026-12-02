@@ -10,6 +10,7 @@ relations:
   - {type: extends, target: K1516, note: "G0=K⋊L構造・l·κ一意分解・κとliftLの明示作用（e0↦e0+c0p0, e1↦e1−c2e0+c0e2+x3p0, e2↦e2+c2p0）を成分比較に使用。"}
   - {type: related, target: K1507, note: "点軌道{p0},A,B（補題1）によるP1/P4非swapの論法（K1521 O2）を引用。"}
   - {type: extended_by, target: K1525, note: "順序対安定化群を明示族として完全決定し構造を同定（次候補(a) P4/P6nc構造と(b) P6collのL射影像=SL(2,q)全体を解決）。P3は可換q³群・P5=P6nc=U⁻・補題Z(G0)={κ(0,0,x3)}。"}
+  - {type: extended_by, target: K1529, note: "e2-族側のswap族表の統一: flip存在は第2点のe1係数 v1=0 と同値（g(e2)のe1係数は常に0）。P2 swap族はケースC明示flip族のv2=v3=0特殊形（μ=1でWeyl元s）・P3 swap族はケースD明示flip族そのもの（K1526のt0を含む）・P1/P4 swapなしはv1≠0から。|Stab_unord|=|Stab_ord|+|flip|で無秩序位数表を再生。e1-族側はK1527定理Gが既に統一しており、両族でswap族表の全行が閉じた。"}
 artifacts:
   - {path: research/experiments/w51-swap-families-20261201/w51-PROOF.md, role: proof, note: "補題A、各keyのswap集合の完全決定（線形条件の解、全称）、系1（出現パターン）、系2（順序対位数表の定理化）。"}
   - {path: research/experiments/w51-swap-families-20261201/w51.js, role: verifier, note: "族の全要素が代表ペアを交換することと、G0全要素列挙のswap個数=族サイズ（集合一致）をq=2..13で検証。全SWAPFAM=PASS。"}

@@ -12,6 +12,7 @@ relations:
   - {type: extends, target: K1516, note: "基本式の成分比較をe1-族に特化。補題1（κ-kill）: g(e1)~e1 ⟹ g=l_M。N_G0(U⁻)={l_[a,0,c,a⁻¹]κ(c0,0,x3)}はK'={κ(c0,0,x3)}がU⁻を各成分ごとに中心化することでStab(e2)と一致。"}
   - {type: extends, target: K1511, note: "Stab(e1)=L（位数q(q²−1)）・Stab(e2)={l_[a,0,c,a⁻¹]κ(c0,0,x3)}（位数q³(q−1)）を機構つきで再導出し閉形式と一致。"}
   - {type: extended_by, target: K1528, note: "系Eで予言したe2-族の統一導出をmaster equationとして完全実現: Stab_ord(e2,v)が全v≁e2について5ケースA-Eの閉形式族に決定され、P1-P4はケースB/C/D/Aの特殊ケース、ペア(e2,p0)はS=N・軌道q(q+1)として新規決定。共役閉形式l_[1,0,s,1]kappa(c0,c2,x3)l_[1,0,s,1]^-1=kappa(c0-s*c2,c2,x3)もc2=0系としてK'可換性を再導出。"}
+  - {type: extended_by, target: K1529, note: "系Dとの対照が閉じた: e1-族P(e2,t)はtごとに別順序対軌道（Stab(e1)=Lにトーラス自由度なし）に対し、e2-族ケースDのスライス(e2,e2+tp0)はトーラスl_[a,0,0,a⁻¹]のスカラーa⁻¹でtをatに再スケールでき単一順序対軌道に合流（同一安定化群・同一軌道）。定理Gのe1-族flipと合わせ、K1522 swap族表の両サイドが「第1点ごとのflip存在則」で統一。"}
 artifacts:
   - {path: research/experiments/w54-e1-family-stabilizer-20261202/w54-PROOF.md, role: proof, note: "定理A・系B・定理C（正規化群）・系C'（中心化群）・系D（軌道分離）・系E/Fの全称証明（全標数・成分比較）"}
   - {path: research/experiments/w54-e1-family-stabilizer-20261202/w54.js, role: verifier, note: "独立実装。q∈{2,3,4,5,7,8,9,11,13,16,25,27}でT1..T9全ALL PASS（q=13はG0全列挙4,798,248要素でN_G0(U⁻)集合一致、q≤9でC_G0(U⁻)・点安定化群の全列挙集合一致、q≤7で無秩序軌道全数）"}
