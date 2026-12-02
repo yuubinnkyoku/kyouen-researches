@@ -77,6 +77,26 @@ m-ovoid of W(3,q) が存在するのは
 
 **W(3,q) の m-ovoid について published な非存在定理は Thas の `m=1` 以外に存在しない。**
 
+## スコープの警告（2026-12-02 の文献調査で判明、重要）
+
+**`Q(4,7)` には 3-ovoid が存在する**（BLP 2009, Example 5 の原文:
+"For q = 7, let Q^- be a 3-dimensional elliptic quadric embedded in Q(4,7) ...
+The union of a particular choice of orbits on points of this subgroup of lengths 6, 24, 24, 48, 48
+is a 3-ovoid of Q(4,7)."）。BLP の Table 1 は q=7 で Known m = {1,3,4,5,7}, Unknown {2,6}。
+
+`W(3,q)` の m-ovoid は `Q(4,q)` の m-cover と双対なので、
+**`W(3,7)` には published な 3-cover（150 本の直線が各点とちょうど 3 回交わる）が存在する**。
+したがって主張は必ず「`W(3,7)` の**点集合**としての 3-ovoid」に限定すること。
+「order 7 の GQ に 3-object が無い」「GQ(7,7) に 3-ovoid が無い」という言い方は**偽**で、
+双対を混同した誤りとして即座に指摘される。
+
+- `W(3,5)` の 3-ovoid 8192 個（`2^13`、polarity-paired spreads から）は CCEM 2008 が既に報告している。
+  我々の 605,800,000 は「その族を含む完全列挙」として提示する（初構成ではない）。
+- BLP の Q9.1（"Is there a 3-ovoid of W(3,q) for q an odd prime power greater than 5?"）と
+  「larger characteristic では存在しない」という予想を、我々が答えようとしている問題として引用する。
+- 未読の重要文献: Bamberg–Kelly–Law–Penttila, JCTA 114 (2007) 1293–1314（tight sets と m-ovoids、
+  field reduction 構成）。CCEM 2008 と Kelly DCC 43 (2007) は abstract までしか読めていない。
+
 ## 4. 代数的障害の先行例（rank 2）
 
 - **`H(3,q²)`（Segre 1965）**: q 奇数で `m = (q+1)/2` を強制（unital を使う）。
@@ -97,8 +117,8 @@ m-ovoid of W(3,q) が存在するのは
 
 証明に必要なのは「**整数性から来る算術的等式**」または「**Segre 型の構造的強制**」であって、
 数え上げでも線形代数でもない。`W(3,q)` にはその種の結果が一つも無く、
-Segre の `H(3,q²)` の議論の symplectic analogue は**閉じた**（K1523）: 奇数標数では交代形式に
+Segre の `H(3,q²)` の議論の symplectic analogue は**閉じた**（K1520）: 奇数標数では交代形式に
 二次形式の精密化が存在せず、`q` 奇数では `PG(3,q)` の全点が等方なので外部点の層も無い。
-代わりに K1523 の極性対の恒等式 `|S∩L| + |S∩L^⊥| = 2m` と算術的盲目性（定理 B）が得られた。
+代わりに K1520 の極性対の恒等式 `|S∩L| + |S∩L^⊥| = 2m` と算術的盲目性（定理 B）が得られた。
 残るのは「非等方直線上の `n_j` の分布の形」か「`S` 自身に付随するパリティ構造」で、
 後者は環境の二次形式ではあり得ないことが示されている。

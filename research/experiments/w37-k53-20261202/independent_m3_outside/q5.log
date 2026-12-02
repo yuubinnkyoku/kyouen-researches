@@ -1,0 +1,9 @@
+[W(3,5)] board OK: 156 points, 156 lines, 6 pts/line, 6 lines/pt, 2340 collinear pairs, GQ axiom verified; q^2+1 = 26
+  milp status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) t=0.3s
+  candidate: |S| = 78  line histogram = {3: 156}
+  full verification against all 156 lines: *** 3-OVOID of W(3,5) CONFIRMED ***
+  --- handle check: delete p from the 3-ovoid ---
+  handle @ p=0: |S'|=77 hist={2: 6, 3: 150} deficient=6 ==lines through p? True  p_outside=True  #collinear-with-p in S' = 12
+  points incident with all 6 deficient lines: [0] (must be exactly [p=0], i.e. the deficiency is concurrent)
+  handle verified for 78/78 choices of p in S
+  wrote q5_3ovoid.json

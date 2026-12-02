@@ -150,3 +150,23 @@ Bamberg–Law–Penttila の予想を支持するが、証明ではない。
 - W(3,q) には rank 2 の非存在定理が一つも無い（De Beule–Mannaert–Smaldore は r ≥ 3、
   Bamberg–Bishnoi–Ihringer–Ravi は W(3,7) で空虚、Bamberg–Lansdown は位数 (s,s²) を要する）。
   詳しくは K1519。
+
+## スコープの警告（2026-12-02 の文献調査で判明、重要）
+
+**`Q(4,7)` には 3-ovoid が存在する**（BLP 2009, Example 5 の原文:
+"For q = 7, let Q^- be a 3-dimensional elliptic quadric embedded in Q(4,7) ...
+The union of a particular choice of orbits on points of this subgroup of lengths 6, 24, 24, 48, 48
+is a 3-ovoid of Q(4,7)."）。BLP の Table 1 は q=7 で Known m = {1,3,4,5,7}, Unknown {2,6}。
+
+`W(3,q)` の m-ovoid は `Q(4,q)` の m-cover と双対なので、
+**`W(3,7)` には published な 3-cover（150 本の直線が各点とちょうど 3 回交わる）が存在する**。
+したがって主張は必ず「`W(3,7)` の**点集合**としての 3-ovoid」に限定すること。
+「order 7 の GQ に 3-object が無い」「GQ(7,7) に 3-ovoid が無い」という言い方は**偽**で、
+双対を混同した誤りとして即座に指摘される。
+
+- `W(3,5)` の 3-ovoid 8192 個（`2^13`、polarity-paired spreads から）は CCEM 2008 が既に報告している。
+  我々の 605,800,000 は「その族を含む完全列挙」として提示する（初構成ではない）。
+- BLP の Q9.1（"Is there a 3-ovoid of W(3,q) for q an odd prime power greater than 5?"）と
+  「larger characteristic では存在しない」という予想を、我々が答えようとしている問題として引用する。
+- 未読の重要文献: Bamberg–Kelly–Law–Penttila, JCTA 114 (2007) 1293–1314（tight sets と m-ovoids、
+  field reduction 構成）。CCEM 2008 と Kelly DCC 43 (2007) は abstract までしか読めていない。

@@ -1,0 +1,51 @@
+{
+  "known_55_set_direct_check": {
+    "size": 55,
+    "blocking": true,
+    "n_uncovered": 0,
+    "contains_point_0": true,
+    "extras_present": true,
+    "extras_all_in_one_spread_class": true,
+    "max_line_hit": 6
+  },
+  "c55_unforced": {
+    "tag": "c55_unforced",
+    "nvars": 11775,
+    "nclauses": 29760,
+    "force": [],
+    "seconds": 8.05,
+    "conflicts": 0,
+    "status": "SAT"
+  },
+  "c55_forced_p0": {
+    "tag": "c55_forced_p0",
+    "nvars": 11775,
+    "nclauses": 29761,
+    "force": [
+      0
+    ],
+    "seconds": 138.99,
+    "conflicts": 0,
+    "status": "SAT"
+  },
+  "m0_unforced": {
+    "tag": "m0_unforced",
+    "nvars": 750,
+    "nclauses": 14750,
+    "force": [],
+    "seconds": 29.22,
+    "conflicts": 0,
+    "status": "UNSAT"
+  },
+  "m0_forced_p0": {
+    "tag": "m0_forced_p0",
+    "nvars": 750,
+    "nclauses": 14751,
+    "force": [
+      0
+    ],
+    "seconds": 1.23,
+    "conflicts": 0,
+    "status": "UNSAT"
+  }
+}

@@ -1,0 +1,84 @@
+{
+ "point0_var": 1,
+ "point0_class": 0,
+ "point0_pos_in_class": 0,
+ "all_reps_contain_point0": true,
+ "unit_already_present_all_orbits": true,
+ "max_clauses_added": 1,
+ "min_clauses_added": 1,
+ "verdict": "forcing x_0 = 1 is a no-op in every one of the 86 orbits: the unit clause is already there because 0 is an extra in every rep",
+ "per_orbit": [
+  {
+   "orbit": 0,
+   "extras": [
+    0,
+    1,
+    2
+   ],
+   "point0_in_E": true,
+   "unit_x0_already_in_CNF": true,
+   "clauses_added_by_force": 1,
+   "added": [
+    [
+     1
+    ]
+   ],
+   "clauses_lost": 0,
+   "nvars_same": true
+  },
+  {
+   "orbit": 1,
+   "extras": [
+    0,
+    1,
+    8
+   ],
+   "point0_in_E": true,
+   "unit_x0_already_in_CNF": true,
+   "clauses_added_by_force": 1,
+   "added": [
+    [
+     1
+    ]
+   ],
+   "clauses_lost": 0,
+   "nvars_same": true
+  },
+  {
+   "orbit": 42,
+   "extras": [
+    0,
+    8,
+    12
+   ],
+   "point0_in_E": true,
+   "unit_x0_already_in_CNF": true,
+   "clauses_added_by_force": 1,
+   "added": [
+    [
+     1
+    ]
+   ],
+   "clauses_lost": 0,
+   "nvars_same": true
+  },
+  {
+   "orbit": 85,
+   "extras": [
+    0,
+    92,
+    93
+   ],
+   "point0_in_E": true,
+   "unit_x0_already_in_CNF": true,
+   "clauses_added_by_force": 1,
+   "added": [
+    [
+     1
+    ]
+   ],
+   "clauses_lost": 0,
+   "nvars_same": true
+  }
+ ]
+}
