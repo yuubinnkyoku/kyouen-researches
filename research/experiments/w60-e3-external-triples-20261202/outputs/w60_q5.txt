@@ -1,0 +1,16 @@
+w60 E3 q=5 NX=125 |G0|=15000 minGens=4
+family L3: classes=2 closed-form=2 OK
+family M: classes=10 closed-form=10 OK
+family C: classes=3 closed-form=3 OK
+family P: classes=12 closed-form=12 OK
+family V: classes=18 closed-form=18 OK
+n3(x^2-x+1 roots in F_q*)=0
+labeling-independence spot checks done, failures=0
+family L3: orbits=2 (closed 2 OK) triples=250 (closed 250 OK) sizes={"125":2}
+family M: orbits=10 (closed 10 OK) triples=30000 (closed 30000 OK) sizes={"3000":10}
+family C: orbits=3 (closed 3 OK) triples=7500 (closed 7500 OK) sizes={"3000":2,"1500(s=2)":1}
+family P: orbits=12 (closed 12 OK) triples=30000 (closed 30000 OK) sizes={"3000":8,"1500(s=2)":4}
+family V: orbits=18 (closed 18 OK) triples=250000 (closed 250000 OK) sizes={"15000":16,"5000(s=3)":2}
+BFS total=317750 expected=317750 ok=true
+total E3 orbits=45 (sum of closed forms=45)
+RESULT w60 q=5: ALL PASS ms=141
