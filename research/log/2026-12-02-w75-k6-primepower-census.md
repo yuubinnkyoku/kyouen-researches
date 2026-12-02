@@ -43,3 +43,17 @@
 - 11×11・closure class は全時点 UNKNOWN・verdict 不消費・k-chain 測定なし
   （長期レーンと独立）。
 - 類ごとの nExact の一般閉形式（吸収の一般 q での予測）は open。
+
+## fetch-back 検証（追記）
+
+- 出版コミット: fa588456（初回、content+'\n' 補正つき）→ aeee4215
+  （byte-exact 再出版）。両コミットの README blob SHA が同一（3f5f68d9）
+  だったことから、push transport が末尾の改行を**すべて**取り除くことが
+  確定（content+'\n' 補正は無効、w73 時の「末尾改行のみの差」と同一事象）。
+- 全 32 ファイルを get_file_contents の blob SHA で照合:
+  - 19 ファイル（末尾改行なし: JSON 出力類）byte 完全一致
+  - 13 ファイル（改行終端: README/proof/コード/log/K item）は
+    「末尾の単一改行のみ」の差（local から末尾改行を除いた内容の
+    git blob SHA が remote と 13/13 一致で機械確認）
+- 教訓: push_files で改行終端ファイルの完全 byte 一致は不可能。
+  改行を付けないで出版するか、この既知差として記録する。
