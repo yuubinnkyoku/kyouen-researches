@@ -1,0 +1,64 @@
+LEVEL A extended: 9696 bodies q<=100000, fails=0
+q=7 p=7 N7=1 {'d14': 0, 'd5': 0, 'c6': 0, 'c3': 0, 's3': 0, 'f42': 1, 'c2': 0, 's': 1} T1=0 OK
+q=8 p=2 N7=1 {'d14': 1, 'd5': 0, 'c6': 0, 'c3': 0, 's3': 0, 'f42': 0, 'c2': 0, 's': 1} T1=0 OK
+q=9 p=3 N7=1 {'d14': 0, 'd5': 0, 'c6': 0, 'c3': 0, 's3': 1, 'f42': 0, 'c2': 0, 's': 1} T1=0 OK
+q=11 p=11 N7=2 {'d14': 0, 'd5': 1, 'c6': 0, 'c3': 0, 's3': 0, 'f42': 0, 'c2': 1, 's': 2} T1=0 OK
+q=13 p=13 N7=5 {'d14': 1, 'd5': 0, 'c6': 1, 'c3': 1, 's3': 0, 'f42': 0, 'c2': 2, 's': 5} T1=0 OK
+q=16 p=2 N7=10 {'d14': 0, 'd5': 1, 'c6': 0, 'c3': 2, 's3': 0, 'f42': 0, 'c2': 6, 's': 9} T1=1 OK
+q=17 p=17 N7=10 {'d14': 0, 'd5': 0, 'c6': 0, 'c3': 0, 's3': 0, 'f42': 0, 'c2': 7, 's': 7} T1=3 OK
+q=19 p=19 N7=18 {'d14': 0, 'd5': 0, 'c6': 1, 'c3': 2, 's3': 0, 'f42': 0, 'c2': 9, 's': 12} T1=6 OK
+q=23 p=23 N7=36 {'d14': 0, 'd5': 0, 'c6': 0, 'c3': 0, 's3': 0, 'f42': 0, 'c2': 15, 's': 15} T1=21 OK
+q=25 p=5 N7=54 {'d14': 0, 'd5': 0, 'c6': 1, 'c3': 3, 's3': 0, 'f42': 0, 'c2': 18, 's': 22} T1=32 OK
+q=27 p=3 N7=73 {'d14': 1, 'd5': 0, 'c6': 0, 'c3': 0, 's3': 4, 'f42': 0, 'c2': 17, 's': 22} T1=51 OK
+q=29 p=29 N7=97 {'d14': 1, 'd5': 0, 'c6': 0, 'c3': 0, 's3': 0, 'f42': 0, 'c2': 25, 's': 26} T1=71 OK
+q=31 p=31 N7=132 {'d14': 0, 'd5': 1, 'c6': 1, 'c3': 4, 's3': 0, 'f42': 0, 'c2': 29, 's': 35} T1=97 OK
+q=32 p=2 N7=148 {'d14': 0, 'd5': 0, 'c6': 0, 'c3': 0, 's3': 0, 'f42': 0, 'c2': 35, 's': 35} T1=113 OK
+q=37 p=37 N7=276 {'d14': 0, 'd5': 0, 'c6': 1, 'c3': 5, 's3': 0, 'f42': 0, 'c2': 45, 's': 51} T1=225 OK
+q=41 p=41 N7=421 {'d14': 1, 'd5': 1, 'c6': 0, 'c3': 0, 's3': 0, 'f42': 0, 'c2': 55, 's': 57} T1=364 OK
+q=43 p=43 N7=519 {'d14': 1, 'd5': 0, 'c6': 1, 'c3': 6, 's3': 0, 'f42': 0, 'c2': 62, 's': 70} T1=449 OK
+q=47 p=47 N7=748 {'d14': 0, 'd5': 0, 'c6': 0, 'c3': 0, 's3': 0, 'f42': 0, 'c2': 77, 's': 77} T1=671 OK
+q=49 p=7 N7=897 {'d14': 0, 'd5': 0, 'c6': 0, 'c3': 7, 's3': 0, 'f42': 1, 'c2': 84, 's': 92} T1=805 OK
+q=53 p=53 N7=1240 {'d14': 0, 'd5': 0, 'c6': 0, 'c3': 0, 's3': 0, 'f42': 0, 'c2': 100, 's': 100} T1=1140 OK
+q=59 p=59 N7=1944 {'d14': 0, 'd5': 0, 'c6': 0, 'c3': 0, 's3': 0, 'f42': 0, 'c2': 126, 's': 126} T1=1818 OK
+xcheck q=7 MATCH
+xcheck q=8 MATCH
+xcheck q=9 MATCH
+xcheck q=11 MATCH
+xcheck q=13 MATCH
+xcheck q=16 MATCH
+xcheck q=17 MATCH
+xcheck q=19 MATCH
+xcheck q=23 MATCH
+xcheck q=25 MATCH
+xcheck q=27 MATCH
+xcheck q=29 MATCH
+xcheck q=31 MATCH
+xcheck q=32 MATCH
+xcheck q=37 MATCH
+xcheck q=41 MATCH
+xcheck q=43 MATCH
+xcheck q=47 MATCH
+xcheck q=49 MATCH
+xcheck q=53 MATCH
+xcheck q=59 MATCH
+xcheck q=61 MATCH
+xcheck q=64 MATCH
+xcheck q=67 MATCH
+xcheck q=71 MATCH
+xcheck q=73 MATCH
+xcheck q=79 MATCH
+xcheck q=81 MATCH
+xcheck q=83 MATCH
+xcheck q=89 MATCH
+xcheck q=97 MATCH
+xcheck q=101 MATCH
+xcheck q=103 MATCH
+xcheck q=107 MATCH
+xcheck q=109 MATCH
+xcheck q=113 MATCH
+xcheck q=121 MATCH
+xcheck q=125 MATCH
+xcheck q=127 MATCH
+xcheck q=128 MATCH
+total fails (incl xcheck): 0
+
