@@ -141,4 +141,3 @@ checkout in this sandbox, per convention). Standard 11x11 empty
 board UNKNOWN; no verdict consumed; all rows adoption-pending;
 WIN-row adjudication belongs to the chain owner; nodes/wall_s are
 bookkeeping.
-
