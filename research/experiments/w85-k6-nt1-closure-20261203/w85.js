@@ -6,6 +6,7 @@
 //   (3) quasipolynomiality（次数 3・周期 120 / N6PGL は周期 60）
 //   (4) k=5 Burnside（独立実装）による K1556 定理W・系1 の全素数冪再検証
 //   (5) k=7 類和 Burnside（独立実装）による K1555 全分裂則の全素数冪再検証 + w82 census 誤植発見
+//   (6) E0 の k=7 適用: N_T1(7) の独立閉形式 + K1554/K1555 型別式の全素数冪検証
 // 全計算 BigInt 有理数（Frac）で厳密。BFS 不使用（生成元問題の影響なし）。
 //
 // モード:
@@ -15,6 +16,7 @@
 //   node w85.js census          w84 census 19 体（全数列挙）との全型一致検査
 //   node w85.js k5    [QMAX]    k=5 Burnside で K1556 を全素数冪で再検証
 //   node w85.js k7              k=7 類和 Burnside で K1555 を全素数冪で再検証（+ w82 誤植照合）
+//   node w85.js k7types         E0(k=7): N_T1(7) 独立閉形式 + K1554/K1555 型別検証
 //   node w85.js positivity      0 < G_split < N6PGL（奇素数冪 q>=9）の全称証明（臨界点解析）
 
 const fs = require('fs');
@@ -401,6 +403,37 @@ const CENSUS = {
 };
 
 // ---------- モード実装 ----------
+// k=7 類和 Burnside（独立実装）: q, char から N7PGL/N7PSL を返す
+function k7FieldCounts(q, char) {
+  const isOdd = (q % 2n) === 1n;
+  const G = q * (q * q - 1n);
+  let SPGL = fr(Cbig(q + 1n, 7n));
+  let SPSL = SPGL;
+  const add = (t) => { SPGL = fadd(SPGL, fr(t)); };
+  const addSL = (t) => { SPSL = fadd(SPSL, fr(t)); };
+  let fixU = 0n;
+  if (char === 2) fixU = Cbig(q / 2n, 3n); else if (char === 3) fixU = Cbig(q / 3n, 2n); else if (char === 7) fixU = q / 7n;
+  if (fixU > 0n) { const t = (q * q - 1n) * fixU; add(t); addSL(t); }
+  const spFix = { 2: () => 2n * Cbig((q - 1n) / 2n, 3n), 3: () => 2n * Cbig((q - 1n) / 3n, 2n), 5: () => (q - 1n) / 5n, 6: () => (q - 1n) / 3n, 7: () => (q - 1n) / 7n };
+  for (const d of [2, 3, 5, 6, 7]) {
+    if (((q - 1n) % BigInt(d)) !== 0n) continue;
+    const fix = spFix[d]();
+    const ncl = d === 2 ? 1n : BigInt([0, 0, 0, 1, 1, 2, 1, 3][d]);   // phi(d)/2
+    const clsz = d === 2 ? q * (q + 1n) / 2n : q * (q + 1n);
+    const t = ncl * clsz * fix;
+    add(t);
+    if ((((q - 1n) / 2n) % BigInt(d)) === 0n) addSL(t);
+  }
+  if (((q + 1n) % 7n) === 0n) {
+    const t = 3n * q * (q - 1n) * ((q + 1n) / 7n);   // phi(7)/2 = 3
+    add(t);
+    if ((((q + 1n) / 2n) % 7n) === 0n) addSL(t);
+  }
+  const NPGL = fdiv(SPGL, fr(G));
+  const NPSL = isOdd ? fmul(fr(2n), fdiv(SPSL, fr(G))) : NPGL;
+  return { NPGL, NPSL };
+}
+
 function modeK7(outFile) {
   // k=7 類和 Burnside（独立実装）による K1555 の再検証:
   //   q≡1(4) ⟹ N7PSL = 2·N7PGL（全軌道分裂）・q≡3(4) では全分裂でない
@@ -414,36 +447,9 @@ function modeK7(outFile) {
   const fields = primePowers(1000000);
   let n = 0, nFull = 0, nPartial = 0;
   for (const F of fields) {
-    const q = F.q, p = Number(F.p), char = p;
+    const q = F.q, char = Number(F.p);
     const isOdd = (q % 2n) === 1n;
-    const G = q * (q * q - 1n);
-    let SPGL = fr(Cbig(q + 1n, 7n));
-    let SPSL = SPGL;
-    const add = (t) => { SPGL = fadd(SPGL, fr(t)); };
-    const addSL = (t) => { SPSL = fadd(SPSL, fr(t)); };
-    // unipotent
-    let fixU = 0n;
-    if (char === 2) fixU = Cbig(q / 2n, 3n); else if (char === 3) fixU = Cbig(q / 3n, 2n); else if (char === 7) fixU = q / 7n;
-    if (fixU > 0n) { const t = (q * q - 1n) * fixU; add(t); addSL(t); }
-    // split d in {2,3,5,6,7}
-    const spFix = { 2: () => 2n * Cbig((q - 1n) / 2n, 3n), 3: () => 2n * Cbig((q - 1n) / 3n, 2n), 5: () => (q - 1n) / 5n, 6: () => (q - 1n) / 3n, 7: () => (q - 1n) / 7n };
-    for (const d of [2, 3, 5, 6, 7]) {
-      if (((q - 1n) % BigInt(d)) !== 0n) continue;
-      const fix = spFix[d]();
-      const ncl = d === 2 ? 1n : BigInt([0, 0, 0, 1, 1, 2, 1, 3][d]);   // phi(d)/2
-      const clsz = d === 2 ? q * (q + 1n) / 2n : q * (q + 1n);
-      const t = ncl * clsz * fix;
-      add(t);
-      if ((((q - 1n) / 2n) % BigInt(d)) === 0n) addSL(t);
-    }
-    // nonsplit d=7
-    if (((q + 1n) % 7n) === 0n) {
-      const t = 3n * q * (q - 1n) * ((q + 1n) / 7n);   // phi(7)/2 = 3
-      add(t);
-      if ((((q + 1n) / 2n) % 7n) === 0n) addSL(t);
-    }
-    const NPGL = fdiv(SPGL, fr(G));
-    const NPSL = isOdd ? fmul(fr(2n), fdiv(SPSL, fr(G))) : NPGL;
+    const { NPGL, NPSL } = k7FieldCounts(q, char);
     assertInt(NPGL, 'N7PGL', 'q=' + q); assertNonneg(NPGL, 'N7PGL', 'q=' + q);
     assertInt(NPSL, 'N7PSL', 'q=' + q); assertNonneg(NPSL, 'N7PSL', 'q=' + q);
     if (!isOdd) { if (!feq(NPSL, NPGL)) throw new Error('char2 PGL!=PSL @ q=' + q); }
@@ -471,34 +477,146 @@ function modeK7(outFile) {
     for (let d = 2n; d * d <= q; d++) { if (q % d === 0n) { p = d; break; } }
     if (p !== q) { let qq = q; while (qq % p === 0n) { qq /= p; f++; } f--; }
     const char = Number(p);
-    const isOdd = (q % 2n) === 1n;
-    const G = q * (q * q - 1n);
-    let SPGL = fr(Cbig(q + 1n, 7n));
-    let SPSL = SPGL;
-    let fixU = 0n;
-    if (char === 2) fixU = Cbig(q / 2n, 3n); else if (char === 3) fixU = Cbig(q / 3n, 2n); else if (char === 7) fixU = q / 7n;
-    if (fixU > 0n) { const t = (q * q - 1n) * fixU; SPGL = fadd(SPGL, fr(t)); SPSL = fadd(SPSL, fr(t)); }
-    const spFix = { 2: () => 2n * Cbig((q - 1n) / 2n, 3n), 3: () => 2n * Cbig((q - 1n) / 3n, 2n), 5: () => (q - 1n) / 5n, 6: () => (q - 1n) / 3n, 7: () => (q - 1n) / 7n };
-    for (const d of [2, 3, 5, 6, 7]) {
-      if (((q - 1n) % BigInt(d)) !== 0n) continue;
-      const fix = spFix[d]();
-      const ncl = d === 2 ? 1n : BigInt([0, 0, 0, 1, 1, 2, 1, 3][d]);
-      const clsz = d === 2 ? q * (q + 1n) / 2n : q * (q + 1n);
-      const t = ncl * clsz * fix;
-      SPGL = fadd(SPGL, fr(t));
-      if ((((q - 1n) / 2n) % BigInt(d)) === 0n) SPSL = fadd(SPSL, fr(t));
-    }
-    if (((q + 1n) % 7n) === 0n) {
-      const t = 3n * q * (q - 1n) * ((q + 1n) / 7n);
-      SPGL = fadd(SPGL, fr(t));
-      if ((((q + 1n) / 2n) % 7n) === 0n) SPSL = fadd(SPSL, fr(t));
-    }
-    const NPGL = fdiv(SPGL, fr(G));
-    const NPSL = isOdd ? fmul(fr(2n), fdiv(SPSL, fr(G))) : NPGL;
+    const { NPGL, NPSL } = k7FieldCounts(q, char);
     if (NPGL[0] !== BigInt(a) || NPSL[0] !== BigInt(b)) throw new Error('w82 published value mismatch q=' + qs + ': got ' + fstr(NPGL) + '->' + fstr(NPSL) + ' expect ' + a + '->' + b);
   }
   lines.push('published census values (27 bodies from w82, with q=127 PGL corrected 46165->46479 per levelA JSON + bf_k7.js full enumeration): all match');
   lines.push('PASS: K1555 q=1 mod 4 full split (N7PSL = 2 N7PGL) + q=3 mod 4 partial + char-2 PGL=PSL hold on every field');
+  const txt = lines.join('\n') + '\n';
+  fs.writeFileSync(outFile, txt);
+  console.log(txt);
+}
+
+function modeK7types(outFile) {
+  // E0-k7: N_T1(7) の独立閉形式（E0: subset-partition 恒等式の k=7 適用）+
+  // K1554 型別閉形式・K1555 型別分裂条件の全素数冪検証（独立類和との照合）。
+  // E0: C(q+1,7) = |PGL|·(N_T1 + Σ_{c≠T1} N_c/|K_c|)
+  //   → N_T1 = C(q+1,7)/|PGL| − Σ_{c≠T1} N_c/|K_c|（残差 N₇−Σ を経由しない独立形）。
+  // K1554 型別式: N_D14=[7|q²−1∧char≠7], N_D5=[5|q−1], N_C6=[6|q−1]−[char7],
+  //   N_C3=[3|q−1](q−4−3[6|q−1])/6, N_S3=[char3](q−3)/6, N_F42=[char7],
+  //   N_C2(奇q)=2C((q−1)/2,3)/(q−1)−([6|q−1]−[char7])/3−[5|q−1]−[7|q²−1,≠7]−[char3](q−3)/6−[char7]/3,
+  //   N_C2(char2)=2C(q/2,3)/q−[5|q−1]−[7|q²−1]。
+  // K1555 分裂条件: T1/C3 常に分裂、C2/D5/D14/S3 は q≡1(4)、C6/F42 は 12|q−1、char2 は無分裂。
+  const lines = ['w85 k7types: E0(k=7) independent closed form for N_T1(7) + per-type verification of K1554/K1555', ''];
+  const fields = primePowers(1000000);
+  const KK = { C2: 2n, C3: 3n, C6: 6n, S3: 6n, D5: 10n, D14: 14n, F42: 42n };
+  let n = 0, nT1pos = 0, nT1zero = 0, maxT1 = 0n, maxT1q = 0n;
+  const firstT1 = []; const zeroBodies = [];
+  for (const F of fields) {
+    const q = F.q, char = Number(F.p);
+    const isOdd = (q % 2n) === 1n;
+    const I = (b) => (b ? 1n : 0n);
+    const d7sq = ((q * q - 1n) % 7n === 0n) && char !== 7;
+    const nD14 = fr(I(d7sq));
+    const nD5 = fr(I((q - 1n) % 5n === 0n));
+    const nC6 = fr(I((q - 1n) % 6n === 0n) - I(char === 7));
+    const nC3 = fmul(fr(I((q - 1n) % 3n === 0n)), fdiv(fr(q - 4n - 3n * I((q - 1n) % 6n === 0n)), fr(6n)));
+    const nS3 = fmul(fr(I(char === 3)), fdiv(fr(q - 3n), fr(6n)));
+    const nF42 = fr(I(char === 7));
+    let nC2;
+    if (isOdd) {
+      nC2 = fdiv(fmul(fr(2n), fr(Cbig((q - 1n) / 2n, 3n))), fr(q - 1n));
+      nC2 = fsub(nC2, fdiv(fr(I((q - 1n) % 6n === 0n) - I(char === 7)), fr(3n)));
+      nC2 = fsub(nC2, fr(I((q - 1n) % 5n === 0n)));
+      nC2 = fsub(nC2, fr(I(d7sq)));
+      nC2 = fsub(nC2, fmul(fr(I(char === 3)), fdiv(fr(q - 3n), fr(6n))));
+      nC2 = fsub(nC2, fdiv(fr(I(char === 7)), fr(3n)));
+    } else {
+      nC2 = fdiv(fmul(fr(2n), fr(Cbig(q / 2n, 3n))), fr(q));
+      nC2 = fsub(nC2, fr(I((q - 1n) % 5n === 0n)));
+      nC2 = fsub(nC2, fr(I((q * q - 1n) % 7n === 0n)));
+    }
+    const types = { C2: nC2, C3: nC3, C6: nC6, S3: nS3, D5: nD5, D14: nD14, F42: nF42 };
+    for (const [c, v] of Object.entries(types)) {
+      assertInt(v, 'N_' + c + '(7)', 'q=' + q); assertNonneg(v, 'N_' + c + '(7)', 'q=' + q);
+    }
+    // E0 による N_T1(7) の独立閉形式
+    let sumK = fr(0n);
+    for (const [c, v] of Object.entries(types)) sumK = fadd(sumK, fdiv(v, fr(KK[c])));
+    const G = q * (q * q - 1n);
+    const t1 = fsub(fdiv(fr(Cbig(q + 1n, 7n)), fr(G)), sumK);
+    assertInt(t1, 'N_T1(7) via E0', 'q=' + q); assertNonneg(t1, 'N_T1(7) via E0', 'q=' + q);
+    // 型和 = N7PGL（独立類和 Burnside との照合）
+    const { NPGL, NPSL } = k7FieldCounts(q, char);
+    let tsum = t1;
+    for (const v of Object.values(types)) tsum = fadd(tsum, v);
+    if (!feq(tsum, NPGL)) throw new Error('type-sum != N7PGL at q=' + q + ': ' + fstr(tsum) + ' vs ' + fstr(NPGL));
+    // PSL 型別分裂（K1555 条件）の予測が独立類和 N7PSL と一致
+    let npslPred;
+    if (!isOdd) {
+      npslPred = tsum;
+    } else {
+      const qm4 = q % 4n === 1n;
+      const c12 = (q - 1n) % 12n === 0n;
+      const split = { C2: qm4, C3: true, C6: c12, S3: qm4, D5: qm4, D14: qm4, F42: c12 };
+      let s = fmul(fr(2n), t1);
+      for (const [c, v] of Object.entries(types)) s = fadd(s, fmul(split[c] ? fr(2n) : fr(1n), v));
+      npslPred = s;
+    }
+    if (!feq(npslPred, NPSL)) throw new Error('PSL per-type prediction != N7PSL at q=' + q + ': ' + fstr(npslPred) + ' vs ' + fstr(NPSL));
+    if (t1[0] > 0n) { nT1pos++; if (firstT1.length < 8) firstT1.push('q=' + q + ': ' + fstr(t1)); if (t1[0] > maxT1) { maxT1 = t1[0]; maxT1q = q; } }
+    else { nT1zero++; zeroBodies.push(q); }
+    n++;
+  }
+  lines.push('fields: ' + n + ' (all prime powers q <= 1000000)');
+  lines.push('N_T1(7) via E0: positive at ' + nT1pos + ' bodies, zero at ' + nT1zero + ' (q=' + zeroBodies.join(',') + '); max in range: ' + maxT1 + ' at q=' + maxT1q);
+  lines.push('first values: ' + firstT1.join(', '));
+  // w82 全数 census 14 体（q=7..32）との型別照合（w82_census.json closedForm より転写）
+  const CEN = {
+    7: { D14: 0, D5: 0, C6: 0, C3: 0, S3: 0, F42: 1, C2: 0, T1: 0 },
+    8: { D14: 1, D5: 0, C6: 0, C3: 0, S3: 0, F42: 0, C2: 0, T1: 0 },
+    9: { D14: 0, D5: 0, C6: 0, C3: 0, S3: 1, F42: 0, C2: 0, T1: 0 },
+    11: { D14: 0, D5: 1, C6: 0, C3: 0, S3: 0, F42: 0, C2: 1, T1: 0 },
+    13: { D14: 1, D5: 0, C6: 1, C3: 1, S3: 0, F42: 0, C2: 2, T1: 0 },
+    16: { D14: 0, D5: 1, C6: 0, C3: 2, S3: 0, F42: 0, C2: 6, T1: 1 },
+    17: { D14: 0, D5: 0, C6: 0, C3: 0, S3: 0, F42: 0, C2: 7, T1: 3 },
+    19: { D14: 0, D5: 0, C6: 1, C3: 2, S3: 0, F42: 0, C2: 9, T1: 6 },
+    23: { D14: 0, D5: 0, C6: 0, C3: 0, S3: 0, F42: 0, C2: 15, T1: 21 },
+    25: { D14: 0, D5: 0, C6: 1, C3: 3, S3: 0, F42: 0, C2: 18, T1: 32 },
+    27: { D14: 1, D5: 0, C6: 0, C3: 0, S3: 4, F42: 0, C2: 17, T1: 51 },
+    29: { D14: 1, D5: 0, C6: 0, C3: 0, S3: 0, F42: 0, C2: 25, T1: 71 },
+    31: { D14: 0, D5: 1, C6: 1, C3: 4, S3: 0, F42: 0, C2: 29, T1: 97 },
+    32: { D14: 0, D5: 0, C6: 0, C3: 0, S3: 0, F42: 0, C2: 35, T1: 113 },
+  };
+  for (const [qs, exp] of Object.entries(CEN)) {
+    const q = BigInt(qs);
+    let p = q; for (let d = 2n; d * d <= q; d++) { if (q % d === 0n) { p = d; break; } }
+    const char = Number(p);
+    const isOdd = (q % 2n) === 1n;
+    const I = (b) => (b ? 1n : 0n);
+    const d7sq = ((q * q - 1n) % 7n === 0n) && char !== 7;
+    const types = {
+      D14: fr(I(d7sq)), D5: fr(I((q - 1n) % 5n === 0n)),
+      C6: fr(I((q - 1n) % 6n === 0n) - I(char === 7)),
+      C3: fmul(fr(I((q - 1n) % 3n === 0n)), fdiv(fr(q - 4n - 3n * I((q - 1n) % 6n === 0n)), fr(6n))),
+      S3: fmul(fr(I(char === 3)), fdiv(fr(q - 3n), fr(6n))),
+      F42: fr(I(char === 7)),
+    };
+    let nC2;
+    if (isOdd) {
+      nC2 = fdiv(fmul(fr(2n), fr(Cbig((q - 1n) / 2n, 3n))), fr(q - 1n));
+      nC2 = fsub(nC2, fdiv(fr(I((q - 1n) % 6n === 0n) - I(char === 7)), fr(3n)));
+      nC2 = fsub(nC2, fr(I((q - 1n) % 5n === 0n)));
+      nC2 = fsub(nC2, fr(I(d7sq)));
+      nC2 = fsub(nC2, fmul(fr(I(char === 3)), fdiv(fr(q - 3n), fr(6n))));
+      nC2 = fsub(nC2, fdiv(fr(I(char === 7)), fr(3n)));
+    } else {
+      nC2 = fdiv(fmul(fr(2n), fr(Cbig(q / 2n, 3n))), fr(q));
+      nC2 = fsub(nC2, fr(I((q - 1n) % 5n === 0n)));
+      nC2 = fsub(nC2, fr(I((q * q - 1n) % 7n === 0n)));
+    }
+    types.C2 = nC2;
+    let sumK = fr(0n);
+    for (const [c, v] of Object.entries(types)) sumK = fadd(sumK, fdiv(v, fr(KK[c])));
+    const G = q * (q * q - 1n);
+    const t1 = fsub(fdiv(fr(Cbig(q + 1n, 7n)), fr(G)), sumK);
+    types.T1 = t1;
+    for (const [c, v] of Object.entries(types)) {
+      if (v[0] !== BigInt(exp[c])) throw new Error('census per-type mismatch q=' + qs + ' type ' + c + ': got ' + fstr(v) + ' expect ' + exp[c]);
+    }
+  }
+  lines.push('w82 full census 14 bodies (q=7..32): all 8 types (T1 via E0 included) match');
+  lines.push('PASS: E0(k=7) N_T1 independent closed form integral+nonneg everywhere; type-sum = N7PGL and per-type PSL split prediction = N7PSL on every field');
   const txt = lines.join('\n') + '\n';
   fs.writeFileSync(outFile, txt);
   console.log(txt);
@@ -800,5 +918,6 @@ else if (mode === 'types') modeTypes(process.argv.slice(3));
 else if (mode === 'census') modeCensus(path.join(OUT, 'w85_census.txt'));
 else if (mode === 'k5') modeK5(Number(process.argv[3] || 1000000), path.join(OUT, 'w85_k5.txt'));
 else if (mode === 'k7') modeK7(path.join(OUT, 'w85_k7.txt'));
+else if (mode === 'k7types') modeK7types(path.join(OUT, 'w85_k7types.txt'));
 else if (mode === 'positivity') modePositivity(path.join(OUT, 'w85_positivity.txt'));
 else { console.error('usage: node w85.js levelA|fits|types|census|k5 [QMAX|q...]'); process.exit(1); }
