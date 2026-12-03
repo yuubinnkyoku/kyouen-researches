@@ -135,3 +135,12 @@ checkpoint pin. Verified end-to-end on this host before push.
    question for the whole post-k314-end era: any host can now verify
    chain membership, frontier absence, and cross-class duplicates
    from published bytes only, without a 16 MB graph fetch.
+4. **The sandbox `read_file` caps at 64,000 characters**: the first
+   push of `scen/checkpoint-pins.json` (105,155 bytes) was silently
+   cut at 64,000 characters, putting invalid JSON on main for a few
+   minutes (fixed in the immediate republish commit; all five files
+   fetch-back verified byte-exact afterwards). Any host pushing a
+   file larger than ~64 KB through the connector must read it in
+   chunks (e.g. `split -b 60000`), join, sha256-verify against the
+   local original, and always fetch-back verify the pushed bytes
+   before declaring the pin published.
