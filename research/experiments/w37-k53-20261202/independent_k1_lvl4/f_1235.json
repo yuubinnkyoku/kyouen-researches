@@ -1,0 +1,29 @@
+{
+ "A": [
+  1,
+  2,
+  3,
+  5
+ ],
+ "cap": 32,
+ "n_vertices": 196,
+ "n_rows": 2724,
+ "cap_check_seconds": 45.8,
+ "cap_status": 2,
+ "cap_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+ "cap_feasible": false,
+ "cap_f": null,
+ "opt_seconds": 480.0,
+ "opt_status": 1,
+ "opt_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+ "opt_dual_bound": -31.999999973805693,
+ "opt_primal": 27,
+ "opt_primal_independent": true,
+ "opt_primal_per_level": {
+  "1": 8,
+  "2": 4,
+  "3": 7,
+  "5": 8
+ },
+ "f_exact": null
+}

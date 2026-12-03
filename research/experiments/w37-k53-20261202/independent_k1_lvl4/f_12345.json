@@ -1,0 +1,32 @@
+{
+ "A": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "cap": 40,
+ "n_vertices": 245,
+ "n_rows": 4245,
+ "cap_check_seconds": 0.2,
+ "cap_status": 0,
+ "cap_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "cap_feasible": false,
+ "cap_witness_independent": false,
+ "cap_f": null,
+ "opt_seconds": 600.0,
+ "opt_status": 1,
+ "opt_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+ "opt_dual_bound": -39.9999999979331,
+ "opt_primal": 30,
+ "opt_primal_independent": true,
+ "opt_primal_per_level": {
+  "1": 7,
+  "2": 7,
+  "3": 6,
+  "4": 6,
+  "5": 4
+ },
+ "f_exact": null
+}
