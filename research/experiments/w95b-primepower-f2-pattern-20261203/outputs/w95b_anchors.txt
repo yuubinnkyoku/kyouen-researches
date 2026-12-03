@@ -1,0 +1,33 @@
+# w95b anchors: engine vs published independent values (odd q only)
+# k=5 anchors from w83/K1556; k=7 anchors from w82/K1555.
+# The k=7 q=127 anchor uses 46479 (hand-verified Burnside sum); the w82 log value 46165 is
+# flagged as a transcription error: it is inconsistent with the published NPSL=92327 through
+# the K1555 trichotomy NPSL = N + N_T1 + N_C3 (46165 + 45514 + 20 = 91699 != 92327).
+k=5 q=9 (char 3): engine N=2 NPSL=4  published N=2 NPSL=4  OK
+k=5 q=25 (char 5): engine N=8 NPSL=16  published N=8 NPSL=16  OK
+k=5 q=29 (char 29): engine N=10 NPSL=19  published N=10 NPSL=19  OK
+k=5 q=49 (char 7): engine N=25 NPSL=50  published N=25 NPSL=50  OK
+k=5 q=121 (char 11): engine N=133 NPSL=266  published N=133 NPSL=266  OK
+k=5 q=125 (char 5): engine N=141 NPSL=281  published N=141 NPSL=281  OK
+k=5 q=127 (char 127): engine N=145 NPSL=259  published N=145 NPSL=259  OK
+k=5 q=13 (char 13): engine N=3 NPSL=5  published N=3 NPSL=5  OK
+k=5 q=37 (char 37): engine N=15 NPSL=29  published N=15 NPSL=29  OK
+k=5 q=73 (char 73): engine N=51 NPSL=102  published N=51 NPSL=102  OK
+k=5 q=625 (char 5): engine N=3308 NPSL=6616  published N=3308 NPSL=6616  OK
+k=7 q=9 (char 3): engine N=1 NPSL=2  published N=1 NPSL=2  OK
+k=7 q=13 (char 13): engine N=5 NPSL=10  published N=5 NPSL=10  OK
+k=7 q=19 (char 19): engine N=18 NPSL=26  published N=18 NPSL=26  OK
+k=7 q=23 (char 23): engine N=36 NPSL=57  published N=36 NPSL=57  OK
+k=7 q=27 (char 3): engine N=73 NPSL=124  published N=73 NPSL=124  OK
+k=7 q=29 (char 29): engine N=97 NPSL=194  published N=97 NPSL=194  OK
+k=7 q=31 (char 31): engine N=132 NPSL=233  published N=132 NPSL=233  OK
+k=7 q=37 (char 37): engine N=276 NPSL=552  published N=276 NPSL=552  OK
+k=7 q=41 (char 41): engine N=421 NPSL=842  published N=421 NPSL=842  OK
+k=7 q=43 (char 43): engine N=519 NPSL=974  published N=519 NPSL=974  OK
+k=7 q=47 (char 47): engine N=748 NPSL=1419  published N=748 NPSL=1419  OK
+k=7 q=49 (char 7): engine N=897 NPSL=1794  published N=897 NPSL=1794  OK
+k=7 q=121 (char 11): engine N=38112 NPSL=76224  published N=38112 NPSL=76224  OK
+k=7 q=125 (char 5): engine N=43537 NPSL=87074  published N=43537 NPSL=87074  OK
+k=7 q=127 (char 127): engine N=46479 NPSL=92327  published N=46479 NPSL=92327  OK
+anchors: 26 OK, 0 FAIL
+

@@ -1,0 +1,65 @@
+# w95b fit: per-pattern rational polynomials in q = p^2, fit + full verification (k=17..28)
+# For each k and each f=2 pattern: fit degree-(k-3) rational polynomial from the first k-2 primes
+# of that pattern, then verify EXACTLY on every other prime p (k < p < PMAX2) with that pattern.
+# Injectivity: distinct patterns must give distinct polynomials (machine check of the collapse count).
+k=17: patterns NPGL/GSPLIT=12/18 distinct polys=8/12 merges N(expected,observed,broken)=(4,4,0) merges G(expected,observed,broken)=(6,6,0) periods=680/1360 evals=83062 fails=0 unexpectedEqualities=0
+k=18: patterns NPGL/GSPLIT=8/12 distinct polys=8/12 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) periods=1224/2448 evals=83062 fails=0 unexpectedEqualities=0
+k=19: patterns NPGL/GSPLIT=8/8 distinct polys=8/8 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) periods=2907/2907 evals=83060 fails=0 unexpectedEqualities=0
+k=20: patterns NPGL/GSPLIT=8/8 distinct polys=8/8 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) periods=855/855 evals=83060 fails=0 unexpectedEqualities=0
+k=21: patterns NPGL/GSPLIT=8/8 distinct polys=8/8 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) periods=665/665 evals=83060 fails=0 unexpectedEqualities=0
+k=22: patterns NPGL/GSPLIT=8/8 distinct polys=8/8 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) periods=385/385 evals=83060 fails=0 unexpectedEqualities=0
+k=23: patterns NPGL/GSPLIT=8/8 distinct polys=8/8 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) periods=1771/1771 evals=83058 fails=0 unexpectedEqualities=0
+k=24: patterns NPGL/GSPLIT=4/8 distinct polys=4/8 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) periods=253/2024 evals=83058 fails=0 unexpectedEqualities=0
+k=25: patterns NPGL/GSPLIT=8/16 distinct polys=8/16 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) periods=575/4600 evals=83058 fails=0 unexpectedEqualities=0
+k=26: patterns NPGL/GSPLIT=9/18 distinct polys=9/18 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) periods=325/2600 evals=83058 fails=0 unexpectedEqualities=0
+k=27: patterns NPGL/GSPLIT=18/18 distinct polys=18/18 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) periods=8775/8775 evals=83058 fails=0 unexpectedEqualities=0
+k=28: patterns NPGL/GSPLIT=12/12 distinct polys=12/12 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) periods=2457/2457 evals=83058 fails=0 unexpectedEqualities=0
+
+# total: 253 pattern-polynomials fitted, 996712 exact evaluations, 0 failures
+# verification range: primes k<p<500000 (fit uses first k-2 primes per pattern; all other evaluations are independent).
+# Merge Lemma symbolic check (split d=k quotient == ns d=k quotient == phi(k)/(2k)), k=4..28: 25 OK, 0 FAIL
+
+# per-pattern closed forms (fitted, degree k-3 in q = p^2), k=4..9:
+k=4 coordinates: c0=A3 (split d=3), c1=A4 (split d=4), c2=B4 (ns d=4)
+  NPGL pattern 110 (e.g. p=5): N = 1/6*q^1 + 5/6
+  GSPLIT pattern 11100 (e.g. p=5): G = 1/24*q^1 + 23/24
+k=5 coordinates: c0=A3 (split d=3), c1=A4 (split d=4), c2=A5 (split d=5), c3=B5 (ns d=5)
+  NPGL pattern 1102 (e.g. p=7): N = 1/120*q^2 + 1/12*q^1 + 109/120
+  NPGL pattern 1110 (e.g. p=11): N = 1/120*q^2 + 1/12*q^1 + 109/120
+  GSPLIT pattern 11101 (e.g. p=7): G = 1/120*q^2 + 1/12*q^1 + 109/120
+  GSPLIT pattern 11110 (e.g. p=11): G = 1/120*q^2 + 1/12*q^1 + 109/120
+k=6 coordinates: c0=A3 (split d=3), c1=A4 (split d=4), c2=A5 (split d=5), c3=A6 (split d=6), c4=B3 (ns d=3), c5=B6 (ns d=6)
+  NPGL pattern 110100 (e.g. p=7): N = 1/720*q^3 + 1/120*q^2 + 7/240*q^1 + 29/180
+  NPGL pattern 111100 (e.g. p=11): N = 1/720*q^3 + 1/120*q^2 + 7/240*q^1 + 173/180
+  GSPLIT pattern 11101000 (e.g. p=7): G = 1/720*q^3 + -1/80*q^2 + 9/80*q^1 + 71/720
+  GSPLIT pattern 11111000 (e.g. p=11): G = 1/720*q^3 + -1/80*q^2 + 9/80*q^1 + 647/720
+k=7 coordinates: c0=A3 (split d=3), c1=A5 (split d=5), c2=A6 (split d=6), c3=A7 (split d=7), c4=B7 (ns d=7)
+  NPGL pattern 11100 (e.g. p=11): N = 1/5040*q^4 + -1/360*q^3 + 11/315*q^2 + -31/360*q^1 + 3151/5040
+  NPGL pattern 10110 (e.g. p=13): N = 1/5040*q^4 + -1/360*q^3 + 11/315*q^2 + -31/360*q^1 + 659/1008
+  NPGL pattern 10100 (e.g. p=17): N = 1/5040*q^4 + -1/360*q^3 + 11/315*q^2 + -31/360*q^1 + 227/1008
+  NPGL pattern 11110 (e.g. p=29): N = 1/5040*q^4 + -1/360*q^3 + 11/315*q^2 + -31/360*q^1 + 5311/5040
+  GSPLIT pattern 111100 (e.g. p=11): G = 1/5040*q^4 + -1/360*q^3 + 11/315*q^2 + -31/360*q^1 + 3151/5040
+  GSPLIT pattern 110110 (e.g. p=13): G = 1/5040*q^4 + -1/360*q^3 + 11/315*q^2 + -31/360*q^1 + 659/1008
+  GSPLIT pattern 110100 (e.g. p=17): G = 1/5040*q^4 + -1/360*q^3 + 11/315*q^2 + -31/360*q^1 + 227/1008
+  GSPLIT pattern 111110 (e.g. p=29): G = 1/5040*q^4 + -1/360*q^3 + 11/315*q^2 + -31/360*q^1 + 5311/5040
+k=8 coordinates: c0=A3 (split d=3), c1=A4 (split d=4), c2=A6 (split d=6), c3=A7 (split d=7), c4=A8 (split d=8), c5=B4 (ns d=4), c6=B8 (ns d=8)
+  NPGL pattern 1110100 (e.g. p=11): N = 1/40320*q^5 + -1/2016*q^4 + 13/2016*q^3 + -71/2016*q^2 + 6119/40320*q^1 + 41/2016
+  NPGL pattern 1111100 (e.g. p=13): N = 1/40320*q^5 + -1/2016*q^4 + 13/2016*q^3 + -71/2016*q^2 + 6119/40320*q^1 + 1769/2016
+  GSPLIT pattern 111100000 (e.g. p=11): G = 1/40320*q^5 + -1/2016*q^4 + 31/8064*q^3 + -95/8064*q^2 + 463/5040*q^1 + -3553/8064
+  GSPLIT pattern 111110000 (e.g. p=13): G = 1/40320*q^5 + -1/2016*q^4 + 31/8064*q^3 + -95/8064*q^2 + 463/5040*q^1 + 3359/8064
+  GSPLIT pattern 111101000 (e.g. p=17): G = 1/40320*q^5 + -1/2016*q^4 + 31/8064*q^3 + -95/8064*q^2 + 463/5040*q^1 + 479/8064
+  GSPLIT pattern 111111000 (e.g. p=41): G = 1/40320*q^5 + -1/2016*q^4 + 31/8064*q^3 + -95/8064*q^2 + 463/5040*q^1 + 7391/8064
+k=9 coordinates: c0=A3 (split d=3), c1=A4 (split d=4), c2=A7 (split d=7), c3=A8 (split d=8), c4=A9 (split d=9), c5=B3 (ns d=3), c6=B9 (ns d=9)
+  NPGL pattern 1101000 (e.g. p=11): N = 1/362880*q^6 + -1/13440*q^5 + 59/72576*q^4 + -1/504*q^3 + -253/13440*q^2 + 57107/362880*q^1 + 1045/10368
+  NPGL pattern 1111000 (e.g. p=13): N = 1/362880*q^6 + -1/13440*q^5 + 59/72576*q^4 + -1/504*q^3 + -253/13440*q^2 + 57107/362880*q^1 + 38419/72576
+  NPGL pattern 1101100 (e.g. p=17): N = 1/362880*q^6 + -1/13440*q^5 + 59/72576*q^4 + -1/504*q^3 + -253/13440*q^2 + 57107/362880*q^1 + 4501/10368
+  NPGL pattern 1111100 (e.g. p=71): N = 1/362880*q^6 + -1/13440*q^5 + 59/72576*q^4 + -1/504*q^3 + -253/13440*q^2 + 57107/362880*q^1 + 62611/72576
+  GSPLIT pattern 11100000 (e.g. p=11): G = 1/362880*q^6 + -1/13440*q^5 + 59/72576*q^4 + -1/504*q^3 + -253/13440*q^2 + 57107/362880*q^1 + -9323/10368
+  GSPLIT pattern 11110000 (e.g. p=13): G = 1/362880*q^6 + -1/13440*q^5 + 59/72576*q^4 + -1/504*q^3 + -253/13440*q^2 + 57107/362880*q^1 + -34157/72576
+  GSPLIT pattern 11101100 (e.g. p=17): G = 1/362880*q^6 + -1/13440*q^5 + 59/72576*q^4 + -1/504*q^3 + -253/13440*q^2 + 57107/362880*q^1 + 4501/10368
+  GSPLIT pattern 11100100 (e.g. p=19): G = 1/362880*q^6 + -1/13440*q^5 + 59/72576*q^4 + -1/504*q^3 + -253/13440*q^2 + 57107/362880*q^1 + -5867/10368
+  GSPLIT pattern 11101000 (e.g. p=23): G = 1/362880*q^6 + -1/13440*q^5 + 59/72576*q^4 + -1/504*q^3 + -253/13440*q^2 + 57107/362880*q^1 + 1045/10368
+  GSPLIT pattern 11111000 (e.g. p=41): G = 1/362880*q^6 + -1/13440*q^5 + 59/72576*q^4 + -1/504*q^3 + -253/13440*q^2 + 57107/362880*q^1 + 38419/72576
+  GSPLIT pattern 11111100 (e.g. p=71): G = 1/362880*q^6 + -1/13440*q^5 + 59/72576*q^4 + -1/504*q^3 + -253/13440*q^2 + 57107/362880*q^1 + 62611/72576
+  GSPLIT pattern 11110100 (e.g. p=181): G = 1/362880*q^6 + -1/13440*q^5 + 59/72576*q^4 + -1/504*q^3 + -253/13440*q^2 + 57107/362880*q^1 + -9965/72576
+
