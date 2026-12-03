@@ -273,4 +273,3 @@ extended state or in any published log, machine-checked).
   bookkeeping, not distance or depth claims.
 - check.py/build.py were not run on this host (the full repo working
   tree is not present in this sandbox; conventional disclosure).
-
