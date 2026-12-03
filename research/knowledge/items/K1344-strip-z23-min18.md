@@ -54,39 +54,39 @@ relations:
 artifacts:
 - path: research/experiments/strip-z23-min18-20261125/explore_z23f18.py
   role: verifier
-  commit: 25522d56
+  commit: 25522d5638d748b5ec0ed3e6162e068868445e02
   note: "凍結探索機体 (sha256 eddd5e90…・engine pin ゲート内蔵・先行実行出版・出版 explore_z22f17.py の z 22→23 差分全開示・仮 17 段ラベル A11 は本項で A1123f18 に正式化)。17 セル census (81 形状/セル)・tail spots 136 行・strip m∈{18..22}・m=17/16/15/14/13 行 z=23 記録 (32+31/40/50/62/76 形状 0 分離)・帯域下子 census 81 形状・m=18 base spot・engine-free 恒等式前計算 (第 14/15 尾再照合・第 16 尾 k=25 NEW 前計算 = z=25 スライスの供給データ) を含む。"
 - path: research/experiments/strip-z23-min18-20261125/explore_z23f18.out
   role: data
-  commit: 25522d56
+  commit: 25522d5638d748b5ec0ed3e6162e068868445e02
   note: "凍結探索出力 (sha256 bb456e85…・決定性 6 走 byte-identical 各 ~29 s・multivalue 0・deviant 表が宣言どおり {0}∪{18..48} 上 {18,20,22})。"
 - path: research/experiments/strip-z23-min18-20261125/engine_block.py
   role: data
-  commit: 25522d56
+  commit: 25522d5638d748b5ec0ed3e6162e068868445e02
   note: "engine ブロック単体 (sha256 582c93c1…・K1282..K1344 chain と同一 bytes・pin bd5f22e4… を explore/verify 両機体が startup ゲートで照合)。"
 - path: research/log/2026-11-25-z23m18-predecl-exploration.md
   role: log
-  commit: 25522d56
+  commit: 25522d5638d748b5ec0ed3e6162e068868445e02
   note: "宣言前探査 log (先行出版・sha256 4142dfd9…)。census 全数値・恒等式前計算・ハンドオフ宣言 (全依頼出版済み・K スロット未主張)・ordered-engine 独立クロスチェック結果 (全行不一致 0) を含む。"
 - path: research/log/2026-11-25-strip-z23-min18-single-owner-note.md
   role: log
-  commit: 66ac2775
+  commit: 66ac277530e264e61475c158311423d86f4fa47d
   note: "単一オーナー宣言ノート (60,208 bytes・sha256 795dc552…§0 採番 probe 手順・§1 主張 (17 補題 + T-Z23 + 系 1/2)・§2 紙面証明全文 (機械実行前に先行開示・BB7 帯域下子崩壊・K1334 定理 A k=23 による恒常尾再生機構の全称化・C 手出版 F22f17 単点による mex 2→1 単点機構・第 14 尾形 HOLE+TAIL・A RANK 完全偶奇分裂 9 スライス確定・A1123f18 第 9 連続帯域内底子・位置集合全生存 = 除外非事象)・§4 宣言 battery 19,532 点 fail-closed + predry/tamper sha (drafting 期を含む全部)・§4.5 主張の区別 (m=17 行 z=23 は行主張でない)・§5 open 登録 (T-Z24 など)・§6 宣言前探査の全開示 (D6 literal 実測先行・紙面導出中の誤り 2 件の開示)・§7 申し送り。K1344 採番事故なし・対抗 T-Z23 宣言なし。"
 - path: research/experiments/strip-z23-min18-20261125/verify_k1344.py
   role: verifier
-  commit: b75e373e
+  commit: b75e373e174faee62811e98fb65d31ab20ecc3af
   note: "専用検証機体 (sha256 8c0077a1ea4fd354ffdccfe9bc6c301e9cc0571869e67ffe6cb06897bd8c0b8f・25,084 bytes・blob sha1 019b3970c459ea899e48060471cd4ac64459f366・verify_k1339.py の構造写し・差分全開示 (17 段・床 18・R 予算 j+24・D3 = K1397 z22 線転写 + T-Z22 C 手アンカー・D5 z-grid を z=24 まで拡張・D6/D7 保証 witness は奇数形署名に更新)・engine pin bd5f22e4… startup ゲート・D1-D8 宣言 battery 19,532 点・変異 8 モード・点数過不足も即 FAIL・drafting 機体 verify_tz23.py sha256 2b22acec… (24,970 bytes・未出版) との差分は機体ラベル 1 か所と docstring 行のみ (battery byte 同一)。改名後 bytes の predry 8 走 byte-identical (stdout 671 bytes・sha256 6d920fa1…)・tamper 8 モード再実測 fail-closed。"
 - path: research/experiments/strip-z23-min18-20261125/README.md
   role: log
-  commit: b75e373e
+  commit: b75e373e174faee62811e98fb65d31ab20ecc3af
   note: "kit README (先行出版・機体出版時に verification machine セクション追記 (## Verify machine)・改名 (verify_tz23.py → verify_k1344.py) ・宣言 chain の要約と publish-then-execute 状態を記載・blob sha1 30ea773d…)。"
 - path: research/experiments/strip-z23-min18-20261125/official_runs/run1.out
   role: data
-  commit: e0b092ff
+  commit: e0b092ff7151b9136a520f6f05ba7d6aa125bf9c
   note: "公式 4 走の正本出力 (run1..run4 すべて 671 bytes・sha256 6d920fa1… で byte-identical・blob sha1 9719cc10…・rc 0・overall_bad 0・battery 19,532 = 宣言・出版 bytes (blob sha1 019b3970… fetch-back 一致) から実行)。"
 - path: research/experiments/strip-z23-min18-20261125/official_runs/detcheck.json
   role: data
-  commit: e0b092ff
+  commit: e0b092ff7151b9136a520f6f05ba7d6aa125bf9c
   note: "公式 deterministic check (OFFICIAL-PASS・公式 4 走 (既定/PYTHONHASHSEED=random 同一 cwd・env -i 隔離 ×2〔/usr/local/bin/python3〕)・tamper 8 種を出版 bytes から再実測 (8/8 fail-closed)・検証 chain commit (66ac2775/b75e373e) の全実測・claims_scope と主張の区別 (有限観測と全称証明の分離)・honest run record (r3/r4 初回 cp スリップ rc 2 空 out を即座に検出・出力凍結前にやり直し) を記録・blob sha1 c0457f1d…)。"
 ---
 

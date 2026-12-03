@@ -37,39 +37,39 @@ relations:
 artifacts:
 - path: research/experiments/strip-z16-min11-20261125/explore_z16pre.py
   role: verifier
-  commit: e0ca8d75
+  commit: e0ca8d755a18674810519983b0e076a9e1ec1a53
   note: "凍結探索機体 (sha256 87f3bb71…・explore_z15pre.py からの開示 diff 適用・engine pin ゲート内蔵・先行並走レーンの出版)。10 セル census (183 形状/セル)・tail spots・strip m∈{11..15}・帯域内 m=10 行 z=16 記録・帯域下子 census・m=11 base spot を再現し宣言表と完全一致。(publish-then-execute の一次資料)"
 - path: research/experiments/strip-z16-min11-20261125/explore_z16pre.out
   role: data
-  commit: e0ca8d75
+  commit: e0ca8d755a18674810519983b0e076a9e1ec1a53
   note: "凍結探索出力 (sha256 16b10d0b…・決定性 3 走 byte-identical・multivalue 0 行・deviant 表が宣言どおり)。"
 - path: research/log/2026-11-25-z16-predecl-exploration.md
   role: log
-  commit: e0ca8d75
+  commit: e0ca8d755a18674810519983b0e076a9e1ec1a53
   note: "宣言前探査 log (sha256 30810222…・先行出版・本項の受領)。census 全数値・honest note (docstring の s=12 死点予測の誤りを凍結前に訂正) を含む。"
 - path: research/experiments/strip-z16-min11-20261125/engine_block.py
   role: data
-  commit: e0ca8d75
+  commit: e0ca8d755a18674810519983b0e076a9e1ec1a53
   note: "engine ブロック単体 (sha256 582c93c1…・K1282..K1394 chain と同一 bytes・pin bd5f22e4… を explore/verify 両機体が startup ゲートで照合)。"
 - path: research/experiments/strip-z16-min11-20261125/README.md
   role: log
-  commit: cb105a1b
+  commit: cb105a1b7054cf3008372931f93d2648f25e6dd5
   note: "kit README (拡張前 sha256 c1e63235… で先行出版・検証機体出版時に機体セクション追記・拡張版 sha256 900c983f…・census 記録と battery/実行構成の説明)。"
 - path: research/log/2026-11-25-strip-z16-min11-single-owner-note.md
   role: log
-  commit: fd760f34
+  commit: fd760f346ebe6eaff089b23c2dcba8ffc09e6d1c
   note: "単一オーナー宣言ノート (47,024 bytes・679 行・出版 sha256 e735e2d8…)。§1 主張 (10 補題 + T-Z16 + 系 1/2)・§2 紙面証明全文 (機械実行前に先行開示・publish-then-execute)・§3 凍結探索・§4 宣言 battery 13,293 点 fail-closed + predry sha + 公式 4 走 protocol・§4.5 主張の区別・§5 open 登録・§6 宣言前探査の全開示 (honest)・§7 次レーンへの申し送り。"
 - path: research/experiments/strip-z16-min11-20261125/verify_k1322.py
   role: verifier
-  commit: cb105a1b
+  commit: cb105a1b7054cf3008372931f93d2648f25e6dd5
   note: "専用検証機体 (sha256 27e37152…・verify_k1320.py の構造写し・差分全開示・engine pin bd5f22e4… startup ゲート・D1-D8 宣言 battery 13,293 点・変異 8 モード・点数過不足も即 FAIL・fetch-back byte 一致)。"
 - path: research/experiments/strip-z16-min11-20261125/official_runs/run1.out
   role: data
-  commit: 70c7322d
+  commit: 70c7322dfd9450fa0ae9a3cf620cf87007c82e43
   note: "公式 4 走の正本出力 (run1..run4 すべて sha256 e0c6559f… で byte-identical・rc 0・overall_bad 0・counts 13,293 = 宣言・出版 bytes から fetch-back cmp 照合の上で実行)。"
 - path: research/experiments/strip-z16-min11-20261125/detcheck.json
   role: data
-  commit: 70c7322d
+  commit: 70c7322dfd9450fa0ae9a3cf620cf87007c82e43
   note: "公式 deterministic check (OFFICIAL-PASS・sha256 fe3af36f…・predry 7 走/公式 4 走/tamper 8 種/kit fetch-back の全実測・honest 注記 (predry env -i の python パス事故と訂正) を記録)。"
 - path: research/log/2026-11-25-strip-z16-min11.md
   role: log

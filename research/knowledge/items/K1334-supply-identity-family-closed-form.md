@@ -43,23 +43,23 @@ artifacts:
   note: "kit README (section 説明・入力 pin manifest・決定性・caveats)。"
 - path: research/experiments/strip-z18-min13-20261125/explore_z18f13.out
   role: data
-  commit: f152a6f5
+  commit: f152a6f56c5e477050fdea9ed09fd03a4287681e
   note: "出版 z18 census 凍結出力 (sha256 c4e7757c…・k=17 z17-partner recheck 45 行・k=18 ninth precalc 45 行・strip spots m18..21 12 行・base spot 13 行の一次出典)。"
 - path: research/experiments/strip-z19-min14-20261125/explore_z19f14.out
   role: data
-  commit: 6a6832ce
+  commit: 6a6832ce7a3a1468e2e98c1166d4c52ae76eae22
   note: "出版 z19 census 凍結出力 (sha256 3354dfc6… 実測記録・k=19 tenth recheck 46 行・k=20 eleventh precalc 46 行・strip spots・base spot)。"
 - path: research/experiments/strip-z20-min15-20261125/explore_z20f15.out
   role: data
-  commit: 2cc16d34
+  commit: 2cc16d3479fa37e79baefb0ffd625741f2399cf3
   note: "出版 z20 census 凍結出力 (sha256 09e9026a…・k=20/21/22 の 47 行 x3・strip spots・base spot z=20)。"
 - path: research/experiments/strip-z21-min16-20261125/explore_z21f16.out
   role: data
-  commit: 8a106233
+  commit: 8a1062335e94c36c3055775a50ebc5eae66e7498
   note: "出版 z21 census 凍結出力 (sha256 10f94100…・k=21/22/23 の 48 行 x3・strip spots・base spot z=21)。"
 - path: research/experiments/strip-z22-min17-20261125/explore_z22f17.out
   role: data
-  commit: 115c0bb9
+  commit: 115c0bb93b12991a7d007c6293f06412abd28ba1
   note: "出版 z22 census 凍結出力 (sha256 f16a87d4…・k=22/23/24 の 49 行 x3・strip spots・base spot z=22)。"
 - path: research/log/2026-11-25-supply-identity-family-closedform.md
   role: log

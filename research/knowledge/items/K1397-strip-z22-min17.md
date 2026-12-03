@@ -51,39 +51,39 @@ relations:
 artifacts:
 - path: research/experiments/strip-z22-min17-20261125/explore_z22f17.py
   role: verifier
-  commit: 115c0bb9
+  commit: 115c0bb93b12991a7d007c6293f06412abd28ba1
   note: "凍結探索機体 (sha256 9e8ab707…・engine pin ゲート内蔵・先行実行出版・出版 explore_z21f16.py の z 21→22 差分全開示・仮 16 段ラベル A10 は本項で A1022f17 に正式化)。16 セル census (88 形状/セル)・tail spots 128 行・strip m∈{17..21}・m=16/15/14/13 行 z=22 記録 (40+39/50/62/76 形状 0 分離)・帯域下子 census 88 形状・m=17 base spot・engine-free 恒等式前計算 (第 13 尾再照合・第 14 尾再照合拡張・第 15 尾 k=24 NEW 両破れ成分事前宣言 = z=24 スライスの供給データ) を含む。"
 - path: research/experiments/strip-z22-min17-20261125/explore_z22f17.out
   role: data
-  commit: 115c0bb9
+  commit: 115c0bb93b12991a7d007c6293f06412abd28ba1
   note: "凍結探索出力 (sha256 f16a87d4…・決定性 6 走 byte-identical 各 ~24 s・multivalue 0・deviant 表が宣言どおり {0}∪{17..47} 上 {18,20,22})。"
 - path: research/experiments/strip-z22-min17-20261125/engine_block.py
   role: data
-  commit: 115c0bb9
+  commit: 115c0bb93b12991a7d007c6293f06412abd28ba1
   note: "engine ブロック単体 (sha256 582c93c1…・K1282..K1397 chain と同一 bytes・pin bd5f22e4… を explore/verify 両機体が startup ゲートで照合)。"
 - path: research/log/2026-11-25-z22m17-predecl-exploration.md
   role: log
-  commit: 115c0bb9
+  commit: 115c0bb93b12991a7d007c6293f06412abd28ba1
   note: "宣言前探査 log (先行出版)。census 全数値・恒等式前計算・ハンドオフ宣言 (全依頼出版済み・K スロット未主張)・ordered-engine 独立クロスチェック結果 (全行不一致 0) を含む。"
 - path: research/log/2026-11-25-strip-z22-min17-single-owner-note.md
   role: log
-  commit: 7b969301
+  commit: 7b969301d1e0cfc9b77eaa11e8116073c77db97e
   note: "単一オーナー宣言ノート (55,089 bytes・最終 blob sha1 6ffde97d0a7bc6039c6a39ba44040212f6412cd1 (初回 commit 575abe90 の sed リネーム修理後)。§0 再採番事故の全開示・§1 主張 (16 補題 + T-Z22 + 系 1/2)・§2 紙面証明全文 (機械実行前に先行開示・BB6 帯域下子崩壊・K1334 定理 A k=22 による新供給源の全称化・第 13 尾形単点の 0 注入機構と恒常尾不再生・第 5 除外事象・A RANK 完全偶奇分裂 8 スライス確定・A1022f17 第 8 連続帯域内底子)・§4 宣言 battery 18,128 点 fail-closed + predry/tamper sha (改名後・仮採番期・drafting 期の全部)・§4.5 主張の区別 (m=16 行 z=22 は行主張でない)・§5 open 登録 (T-Z23 ほか)・§6 宣言前探査の全開示 (前一実行 drafting 機体 D6 7 点事故の開示を含む)・§7 申し送り。)"
 - path: research/experiments/strip-z22-min17-20261125/verify_k1339.py
   role: verifier
-  commit: e2c79d64
+  commit: e2c79d64f43503b27286975bee81f05d604c7e46
   note: "専用検証機体 (sha256 566543f76e18fcce67cf6e64cbcd7f42b35a8ceffcdd79f652a1038396dc5e07・24,068 bytes・blob sha1 6e4cbcda4e081609e74795bffbbe2203b438219a・verify_k1337.py の構造写し・差分全開示 (16 段・床 17・R 予算 j+23・D3 = K1337 z21 線転写 + T-Z21 C 手アンカー・D5 z-grid を z=23 まで拡張・D6/D7 保証 witness は偶数形署名に更新)・engine pin bd5f22e4… startup ゲート・D1-D8 宣言 battery 18,128 点・変異 8 モード・点数過不足も即 FAIL・改名前仮採番機体 verify_k1338.py sha256 0e83593d… との差分はラベル内 '8'→'9' の 2 bytes のみ (cmp -l 確認)・先行 drafting 機体 verify_tz22.py sha256 5e4feb90… (21,040 bytes) も宣言 §4/§6 に開示)。"
 - path: research/experiments/strip-z22-min17-20261125/README.md
   role: log
-  commit: e2c79d64
+  commit: e2c79d64f43503b27286975bee81f05d604c7e46
   note: "kit README (先行出版・機体出版時に verification machine セクション追記 (## Verify machine (added by the K1397 declaration lane))・再採番事故・宣言 chain の要約と publish-then-execute 状態を記載・blob d7741629…)。"
 - path: research/experiments/strip-z22-min17-20261125/official_runs/run1.out
   role: data
-  commit: 76280d80
+  commit: 76280d80128052a9f19e6a6a40b8ed33889eb136
   note: "公式 4 走の正本出力 (run1..run4 すべて 671 bytes・sha256 05be7d66… で byte-identical・rc 0・overall_bad 0・battery 18,128 = 宣言・出版 bytes (blob sha1 6e4cbcda… fetch-back cmp 一致) から実行)。"
 - path: research/experiments/strip-z22-min17-20261125/official_runs/detcheck.json
   role: data
-  commit: 76280d80
+  commit: 76280d80128052a9f19e6a6a40b8ed33889eb136
   note: "公式 deterministic check (OFFICIAL-PASS・公式 4 走 (既定/PYTHONHASHSEED=random 同一 cwd・env -i 隔離 ×2)・tamper 8 種を出版 bytes から再実測・検証 chain commit (7b969301/e2c79d64) の全実測・claims_scope と主張の区別 (有限観測と全称証明の分離) を記録・blob sha1 b7a327b6…)。"
 ---
 

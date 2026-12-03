@@ -37,23 +37,23 @@ relations:
 artifacts:
 - path: research/experiments/strip-z15-min9-20261125/explore_z15m9.py
   role: verifier
-  commit: 5ec6c35d
+  commit: 5ec6c35d533fee630e2ecc2bbd509c09a71cfca3
   note: "凍結探索機体 (sha256 00d15acb…・engine pin ゲート内蔵・先行並走レーンの出版)。9 セル ×床付き全分解 census (312 形状/セル)・tail spots・strip m∈{9..14}・帯域下子 floor-9 census・m=9 行帯域内記録・名付き witness を再現し宣言表と完全一致。(publish 流程上の一次資料)"
 - path: research/experiments/strip-z15-min9-20261125/explore_z15m9.out
   role: data
-  commit: 5ec6c35d
+  commit: 5ec6c35d533fee630e2ecc2bbd509c09a71cfca3
   note: "凍結探索出力 (sha256 52a9808e…・決定性 3 走 byte-identical・multivalue 0 行の観測・宣言表と完全一致)。"
 - path: research/log/2026-11-25-z15m9-predecl-exploration.md
   role: log
-  commit: 5ec6c35d
+  commit: 5ec6c35d533fee630e2ecc2bbd509c09a71cfca3
   note: "宣言前探査 log (sha256 e09585a8…・先行出版・本項の受領)。9 セル census 全数値・床非感受性の観測・m=9 行 152 形状分離 0・宣言に先行する一次資料。"
 - path: research/log/2026-11-25-z15m9-kit-second-lane-verification.md
   role: log
-  commit: e386b59b
+  commit: e386b59ba6a63a5cf20bc465afd514d002c31e45
   note: "第二レーン独立検証 log (sha256 702b6f8e…・先行出版・本項の受領)。出版 kit bytes の 3 走再実行 byte-identical・共有 8 セル deviant 表完全一致・帯域下子 floor-9 崩壊 312 形状完全一致・不一致 0 件の二重測定。"
 - path: research/experiments/strip-z15-min9-20261125/engine_block.py
   role: data
-  commit: 5ec6c35d
+  commit: 5ec6c35d533fee630e2ecc2bbd509c09a71cfca3
   note: "engine ブロック単体 (sha256 582c93c1…・K1282..K1320 chain と同一 bytes・pin bd5f22e4… を explore/verify 両機体が startup ゲートで照合)。"
 - path: research/experiments/strip-z15-min9-20261125/README.md
   role: log

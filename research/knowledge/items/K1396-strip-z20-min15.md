@@ -48,39 +48,39 @@ relations:
 artifacts:
 - path: research/experiments/strip-z20-min15-20261125/explore_z20f15.py
   role: verifier
-  commit: 2cc16d34
+  commit: 2cc16d3479fa37e79baefb0ffd625741f2399cf3
   note: "凍結探索機体 (sha256 d4648301…・engine pin ゲート内蔵・先行実行出版・出版 explore_z19f14.py の z 19→20 差分全開示)。14 セル census (105 形状/セル)・tail spots 112 行・strip m∈{15..19}・m=14/13/12 行 z=20 記録・帯域下子 census 105 形状・m=15 base spot・engine-free 恒等式前計算 section g1/g2 (第 12・13 尾) を含む。"
 - path: research/experiments/strip-z20-min15-20261125/explore_z20f15.out
   role: data
-  commit: 2cc16d34
+  commit: 2cc16d3479fa37e79baefb0ffd625741f2399cf3
   note: "凍結探索出力 (sha256 09e9026a…・決定性 5 走 byte-identical 各 ~21 s・multivalue 0・deviant 表が宣言どおり {s=15..45} 上 {16,18,20})。"
 - path: research/experiments/strip-z20-min15-20261125/engine_block.py
   role: data
-  commit: 2cc16d34
+  commit: 2cc16d3479fa37e79baefb0ffd625741f2399cf3
   note: "engine ブロック単体 (sha256 582c93c1…・K1282..K1395 chain と同一 bytes・pin bd5f22e4… を explore/verify 両機体が startup ゲートで照合)。"
 - path: research/log/2026-11-25-z20m15-predecl-exploration.md
   role: log
-  commit: 2cc16d34
+  commit: 2cc16d3479fa37e79baefb0ffd625741f2399cf3
   note: "宣言前探査 log (先行出版)。census 全数値・恒等式前計算・ハンドオフ宣言 (全依存出版済み・K スロット未主張) を含む。"
 - path: research/experiments/strip-z20-min15-20261125/README.md
   role: log
-  commit: 59741769
+  commit: 59741769da7a7d71c8de2a7a6f8b68792f489718
   note: "kit README (先行出版・機体出版時に verification machine セクション追記・宣言 chain の要約と publish-then-execute 状態を記載)。"
 - path: research/log/2026-11-25-strip-z20-min15-single-owner-note.md
   role: log
-  commit: acb18271
+  commit: acb1827120df038e9eaca3bb92d023fcf603a549
   note: "単一オーナー宣言ノート (49,192 bytes・出版 sha256 f6d0ebd5…。§1 主張 (14 補題 + T-Z20 + 系 1/2)・§2 紙面証明全文 (機械実行前に先行開示・BB'''' 帯域下子崩壊・K1334 定理 A k=20 による新供給源の全称化・第 11 尾形単点機構・定義域除外第 4 事象・A RANK 崩壊 8 連続・A820f15 帯域内底子を含む)・§4 宣言 battery 16,859 点 fail-closed + predry sha 759bcd5f…・§4.5 主張の区別 (m=14 行 z=20 は行主張でない)・§5 open 登録 (T-Z21 ほか)・§6 宣言前探査の全開示 (手計算先行・D6 4 点転写誤りの検出と修正記録を含む)・§7 申し送り。)"
 - path: research/experiments/strip-z20-min15-20261125/verify_k1335.py
   role: verifier
-  commit: 59741769
+  commit: 59741769da7a7d71c8de2a7a6f8b68792f489718
   note: "専用検証機体 (sha256 5ee843cd…・verify_k1330.py の構造写し・差分全開示 (14 段・床 15・R 予算 j+21・D3 = z19 線転写 + T-Z19 C 手アンカー・D5 z-grid を z=21 まで拡張)・engine pin bd5f22e4… startup ゲート・D1-D8 宣言 battery 16,859 点・変異 8 モード・点数過不足も即 FAIL・fetch-back byte 一致)。"
 - path: research/experiments/strip-z20-min15-20261125/official_runs/run1.out
   role: data
-  commit: 47a9e5a1
+  commit: 47a9e5a1cd1a652ff61e184e3168678e9b6ceb32
   note: "公式 4 走の正本出力 (run1..run4 すべて 673 bytes・sha256 759bcd5f… で byte-identical・rc 0・overall_bad 0・battery 16,859 = 宣言・出版 bytes から fetch-back 照合の上で実行)。"
 - path: research/experiments/strip-z20-min15-20261125/detcheck.json
   role: data
-  commit: 47a9e5a1
+  commit: 47a9e5a1cd1a652ff61e184e3168678e9b6ceb32
   note: "公式 deterministic check (OFFICIAL-PASS・predry 8 走・公式 4 走 (既定/PYTHONHASHSEED=random 同一 cwd・env -i 隔離 ×2)・tamper 8 種・検証 chain commit (acb18271/59741769) の全実測・claims_scope と主張の区別 (有限観測と全称証明の分離) を記録)。"
 ---
 

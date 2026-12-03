@@ -43,39 +43,39 @@ relations:
 artifacts:
 - path: research/experiments/strip-z18-min13-20261125/explore_z18f13.py
   role: verifier
-  commit: f152a6f5
+  commit: f152a6f56c5e477050fdea9ed09fd03a4287681e
   note: "凍結探索機体 (sha256 152fd2d8…・engine pin ゲート内蔵・先行実行出版)。12 セル census (133 形状/セル)・tail spots 96 行・strip m∈{13..17}・m=12/11/10/9/8 行 z=18 記録・帯域下子 census・m=13 base spot に加え engine-free の第 9 尾形供給恒等式前計算 section (g) を含む。"
 - path: research/experiments/strip-z18-min13-20261125/explore_z18f13.out
   role: data
-  commit: f152a6f5
+  commit: f152a6f56c5e477050fdea9ed09fd03a4287681e
   note: "凍結探索出力 (sha256 c4e7757c…・決定性 5 走 byte-identical・multivalue 0・deviant 表が宣言どおり・K0832 閉形式の前計算恒等式を含む)。"
 - path: research/log/2026-11-25-z18m13-predecl-exploration.md
   role: log
-  commit: f152a6f5
+  commit: f152a6f56c5e477050fdea9ed09fd03a4287681e
   note: "宣言前探査 log (sha256 4b968fef…・先行出版)。census 全数値・供給恒等式前計算・ハンドオフ宣言 (全依存出版済み・K スロット未主張) を含む。"
 - path: research/experiments/strip-z18-min13-20261125/engine_block.py
   role: data
-  commit: f152a6f5
+  commit: f152a6f56c5e477050fdea9ed09fd03a4287681e
   note: "engine ブロック単体 (sha256 582c93c1…・K1282..K1325 chain と同一 bytes・pin bd5f22e4… を explore/verify 両機体が startup ゲートで照合)。"
 - path: research/experiments/strip-z18-min13-20261125/README.md
   role: log
-  commit: 8b157c9e
+  commit: 8b157c9e6d46e4edd8f3a7b811cb01b421cf2418
   note: "kit README (先行出版 10,196 bytes・census 記録・機体出版時に verification machine セクション追記・拡張版 sha256 af774e4e…・宣言 chain の要約と publish-then-execute 状態を記載)。"
 - path: research/log/2026-11-25-strip-z18-min13-single-owner-note.md
   role: log
-  commit: 71c66058
+  commit: 71c66058703fc5accf54537ed9cc8a4b5230af85
   note: "単一オーナー宣言ノート (43,219 bytes・638 行・出版 sha256 693829551b5db06e3eb99be83c77c9eb761288a2fa183739fc6e4aaaa90ed77a・name-repair b94835e0 は §4 の機体名 1 か所修正で数学的影響なし)。§1 主張 (12 補題 + T-Z18 + 系 1/2)・§2 紙面証明全文 (機械実行前に先行開示・publish-then-execute・吸収恒等式 0v2@18+2v1@19+ の二重破れ供給機構・s=18 単点の mex 最小値注入・定義域除外・A618f13 帯域内底子を含む)・§4 宣言 battery 15,680 点 fail-closed + predry sha・§5 open 登録 (z=19/floor-14 ほか)・§6 宣言前探査の全開示 (手計算先行・K1326 仮採番から K1328 再採番の経緯)・§7 申し送り。"
 - path: research/experiments/strip-z18-min13-20261125/verify_k1328.py
   role: verifier
-  commit: 8b157c9e
+  commit: 8b157c9e6d46e4edd8f3a7b811cb01b421cf2418
   note: "専用検証機体 (sha256 5d8b03c2…・verify_k1325.py の構造写し・差分全開示・engine pin bd5f22e4… startup ゲート・D1-D8 宣言 battery 15,680 点・変異 8 モード・点数過不足も即 FAIL・fetch-back byte 一致)。"
 - path: research/experiments/strip-z18-min13-20261125/official_runs/run1.out
   role: data
-  commit: 6d40499c
+  commit: 6d40499c87631200d6e03d032e4e88efd78ea06a
   note: "公式 4 走の正本出力 (run1..run4 すべて sha256 246aa6fd… で byte-identical・rc 0・overall_bad 0・battery 15,680 = 宣言・出版 bytes から fetch-back cmp 照合の上で実行)。"
 - path: research/experiments/strip-z18-min13-20261125/detcheck.json
   role: data
-  commit: 6d40499c
+  commit: 6d40499c87631200d6e03d032e4e88efd78ea06a
   note: "公式 deterministic check (OFFICIAL-PASS・sha256 58a4f2b0…・predry 8 走・公式 4 走・tamper 8 種・検証 chain commit の全実測を記録)。"
 ---
 

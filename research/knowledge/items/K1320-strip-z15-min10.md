@@ -37,23 +37,23 @@ relations:
 artifacts:
 - path: research/log/2026-11-25-z15-predecl-exploration.md
   role: log
-  commit: f547c174
+  commit: f547c17442f806af4c2c0609ac87858c8856001a
   note: 宣言前探査 log (先行実行による出版・本項の受領。9 セル census 全数値・F15f10 第 6 尾形の観測・strip 594 形状・帯域内 m=9 行 z=15 の 152 形状分離 0・宣言に先行する一次資料。sha256 944fdf79…)
 - path: research/experiments/strip-z15-min10-20261125/explore_z15pre.py
   role: verifier
-  commit: f547c174
+  commit: f547c17442f806af4c2c0609ac87858c8856001a
   note: "凍結探索機体 (sha256 3e2a8ab8…・engine pin ゲート内蔵)。9 セル ×床付き全分解 census・tail spots・z=15 strip・帯域下子 census・帯域内 m=9 行 z=15 記録を再現し宣言表と完全一致。"
 - path: research/experiments/strip-z15-min10-20261125/explore_z15pre.out
   role: data
-  commit: f547c174
+  commit: f547c17442f806af4c2c0609ac87858c8856001a
   note: "凍結探索出力 (sha256 2cf0a966…・決定性 3 走 byte-identical・multivalue 0 行の観測・宣言表と完全一致)。"
 - path: research/experiments/strip-z15-min10-20261125/engine_block.py
   role: data
-  commit: f547c174
+  commit: f547c17442f806af4c2c0609ac87858c8856001a
   note: "engine ブロック単体 (sha256 582c93c1…・K1282..K1319 chain と同一 bytes・pin bd5f22e4… を explore/verify 両機体が startup ゲートで照合)。"
 - path: research/experiments/strip-z15-min10-20261125/README.md
   role: log
-  commit: f547c174
+  commit: f547c17442f806af4c2c0609ac87858c8856001a
   note: "kit README (仮 sha256 a4628eb1…で先行出版・検証機体出版時に機体セクション追記・commit 8ee5330b・拡張版 sha256 bb22f304…・battery/実行構成の説明・K1319 §7 ハンドオフの受領)。"
 - path: research/log/2026-11-25-strip-z15-min10-single-owner-note.md
   role: log

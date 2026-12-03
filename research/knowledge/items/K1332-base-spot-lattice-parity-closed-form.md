@@ -55,11 +55,11 @@ artifacts:
   note: "出版 chain engine 単体 (sha256 582c93c1…・startup pin bd5f22e4…)。"
 - path: research/experiments/strip-z21-min16-20261125/explore_z21f16.out
   role: data
-  commit: 8a106233
+  commit: 8a1062335e94c36c3055775a50ebc5eae66e7498
   note: "出版 z21 census 凍結出力 (sha256 10f94100…・本項の系・観測点 z=21 (1) の一次出典・cross-run 全行一致検証の比較対象)。"
 - path: research/experiments/strip-z20-min15-20261125/explore_z20f15.out
   role: data
-  commit: 2cc16d34
+  commit: 2cc16d3479fa37e79baefb0ffd625741f2399cf3
   note: "出版 z20 census 凍結出力 (sha256 09e9026a…・観測点 z=20 (0) の一次出典・cross-run 全行一致検証の比較対象)。"
 - path: research/log/2026-11-25-z20-z21-crossrun-verification.md
   role: log
