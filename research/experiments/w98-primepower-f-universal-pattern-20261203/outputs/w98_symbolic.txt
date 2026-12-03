@@ -1,0 +1,85 @@
+# w98 symbolic: f=3 per-pattern closed forms derived directly from the Burnside term
+# construction (independent of the Lagrange fit), k=4..9, both sides.
+# The construction itself verifies Theorem P at f=3 (same pattern => same polynomial, else throws).
+# Also verifies f-universality of the polynomial map: every f=3 pattern string is an f=1 pattern
+# string, and the polynomial for each string equals the f=1 construction polynomial.
+k=4: f=3 patterns NPGL=4 GSPLIT=8 (degree 1 in q)
+k=5: f=3 patterns NPGL=12 GSPLIT=18 (degree 2 in q)
+k=6: f=3 patterns NPGL=8 GSPLIT=12 (degree 3 in q)
+k=7: f=3 patterns NPGL=8 GSPLIT=16 (degree 4 in q)
+k=8: f=3 patterns NPGL=16 GSPLIT=24 (degree 5 in q)
+k=9: f=3 patterns NPGL=12 GSPLIT=16 (degree 6 in q)
+
+# closed forms (f=3 patterns, polynomials in q), k=4..6:
+k=4 NPGL coordinates: c0=A3, c1=A4, c2=B4
+  NPGL 110: N = 1/6*q^1 + 5/6
+  NPGL 010: N = 1/6*q^1 + 1/6
+  NPGL 102: N = 1/6*q^1 + 5/6
+  NPGL 002: N = 1/6*q^1 + 1/6
+k=4 GSPLIT coordinates: e0=es2, e1=es3, e2=es4, e3=en2, e4=en4
+  GSPLIT 11100: G = 1/24*q^1 + 23/24
+  GSPLIT 10000: G = 1/24*q^1 + -5/24
+  GSPLIT 01011: G = 1/24*q^1 + 17/24
+  GSPLIT 00010: G = 1/24*q^1 + -11/24
+  GSPLIT 11000: G = 1/24*q^1 + 11/24
+  GSPLIT 10100: G = 1/24*q^1 + 7/24
+  GSPLIT 01010: G = 1/24*q^1 + 5/24
+  GSPLIT 00011: G = 1/24*q^1 + 1/24
+k=5 NPGL coordinates: c0=A3, c1=A4, c2=A5, c3=B5
+  NPGL 1110: N = 1/120*q^2 + 1/12*q^1 + 109/120
+  NPGL 1000: N = 1/120*q^2 + 1/12*q^1 + 1/120
+  NPGL 0010: N = 1/120*q^2 + 1/12*q^1 + 3/40
+  NPGL 1100: N = 1/120*q^2 + 1/12*q^1 + 61/120
+  NPGL 0100: N = 1/120*q^2 + 1/12*q^1 + 7/40
+  NPGL 1002: N = 1/120*q^2 + 1/12*q^1 + 49/120
+  NPGL 0000: N = 1/120*q^2 + 1/12*q^1 + -13/40
+  NPGL 0102: N = 1/120*q^2 + 1/12*q^1 + 23/40
+  NPGL 1010: N = 1/120*q^2 + 1/12*q^1 + 49/120
+  NPGL 0110: N = 1/120*q^2 + 1/12*q^1 + 23/40
+  NPGL 1102: N = 1/120*q^2 + 1/12*q^1 + 109/120
+  NPGL 0002: N = 1/120*q^2 + 1/12*q^1 + 3/40
+k=5 GSPLIT coordinates: e0=es2, e1=es3, e2=es4, e3=es5, e4=en5
+  GSPLIT 11110: G = 1/120*q^2 + 1/12*q^1 + 109/120
+  GSPLIT 01000: G = 1/120*q^2 + -1/6*q^1 + 91/120
+  GSPLIT 00010: G = 1/120*q^2 + -1/6*q^1 + 33/40
+  GSPLIT 11000: G = 1/120*q^2 + 1/12*q^1 + -59/120
+  GSPLIT 10100: G = 1/120*q^2 + 1/12*q^1 + 7/40
+  GSPLIT 01001: G = 1/120*q^2 + -1/6*q^1 + 139/120
+  GSPLIT 00000: G = 1/120*q^2 + -1/6*q^1 + 17/40
+  GSPLIT 10001: G = 1/120*q^2 + 1/12*q^1 + -17/40
+  GSPLIT 01010: G = 1/120*q^2 + -1/6*q^1 + 139/120
+  GSPLIT 10110: G = 1/120*q^2 + 1/12*q^1 + 23/40
+  GSPLIT 11101: G = 1/120*q^2 + 1/12*q^1 + 109/120
+  GSPLIT 10000: G = 1/120*q^2 + 1/12*q^1 + -33/40
+  GSPLIT 00001: G = 1/120*q^2 + -1/6*q^1 + 33/40
+  GSPLIT 11010: G = 1/120*q^2 + 1/12*q^1 + -11/120
+  GSPLIT 11100: G = 1/120*q^2 + 1/12*q^1 + 61/120
+  GSPLIT 10101: G = 1/120*q^2 + 1/12*q^1 + 23/40
+  GSPLIT 10010: G = 1/120*q^2 + 1/12*q^1 + -17/40
+  GSPLIT 11001: G = 1/120*q^2 + 1/12*q^1 + -11/120
+k=6 NPGL coordinates: c0=A3, c1=A4, c2=A5, c3=A6, c4=B3, c5=B6
+  NPGL 111100: N = 1/720*q^3 + 1/120*q^2 + 7/240*q^1 + 173/180
+  NPGL 100100: N = 1/720*q^3 + 1/120*q^2 + 7/240*q^1 + -4/45
+  NPGL 001022: N = 1/720*q^3 + 1/120*q^2 + 7/240*q^1 + 37/45
+  NPGL 110100: N = 1/720*q^3 + 1/120*q^2 + 7/240*q^1 + 29/180
+  NPGL 010022: N = 1/720*q^3 + 1/120*q^2 + 7/240*q^1 + 49/180
+  NPGL 000022: N = 1/720*q^3 + 1/120*q^2 + 7/240*q^1 + 1/45
+  NPGL 101100: N = 1/720*q^3 + 1/120*q^2 + 7/240*q^1 + 32/45
+  NPGL 011022: N = 1/720*q^3 + 1/120*q^2 + 7/240*q^1 + 193/180
+k=6 GSPLIT coordinates: e0=es2, e1=es3, e2=es4, e3=es5, e4=es6, e5=en2, e6=en3, e7=en6
+  GSPLIT 11111000: G = 1/720*q^3 + -1/80*q^2 + 9/80*q^1 + 647/720
+  GSPLIT 01000100: G = 1/720*q^3 + -1/80*q^2 + 17/240*q^1 + -259/720
+  GSPLIT 00010111: G = 1/720*q^3 + -1/80*q^2 + 17/240*q^1 + 637/720
+  GSPLIT 11001000: G = 1/720*q^3 + -1/80*q^2 + 9/80*q^1 + -289/720
+  GSPLIT 10100010: G = 1/720*q^3 + -1/80*q^2 + 9/80*q^1 + -89/720
+  GSPLIT 00000111: G = 1/720*q^3 + -1/80*q^2 + 17/240*q^1 + 61/720
+  GSPLIT 10000010: G = 1/720*q^3 + -1/80*q^2 + 9/80*q^1 + -449/720
+  GSPLIT 01010100: G = 1/720*q^3 + -1/80*q^2 + 17/240*q^1 + 317/720
+  GSPLIT 10110010: G = 1/720*q^3 + -1/80*q^2 + 9/80*q^1 + 487/720
+  GSPLIT 11101000: G = 1/720*q^3 + -1/80*q^2 + 9/80*q^1 + 71/720
+  GSPLIT 11011000: G = 1/720*q^3 + -1/80*q^2 + 9/80*q^1 + 287/720
+  GSPLIT 10010010: G = 1/720*q^3 + -1/80*q^2 + 9/80*q^1 + 127/720
+
+# symbolic-vs-engine cross-checks: 3596 evaluations, 0 failures (primes k<p<2000 at q=p^3)
+# f-universality (f=3 pattern polynomial === f=1 construction polynomial): 154 OK, 0 FAIL
+# symbolic-vs-fit polynomial identity (two independent derivations): 154 agree, 0 disagree

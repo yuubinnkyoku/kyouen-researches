@@ -1,0 +1,14 @@
+# w98 universality: Theorem F engine check. For k=4..12, f=1..6, primes k<p<400:
+#   engine(k, p^f, p) must equal the f=1 symbolic form of the f=1 pattern of the residue
+#   p^f mod M (M = L for NPGL, 2L for GSPLIT), evaluated at q = p^f. This verifies that
+#   the f=1 quasipolynomial table determines ALL prime-power values N(k, p^f), G(k, p^f).
+k=4: 456 OK, 0 FAIL
+k=5: 450 OK, 0 FAIL
+k=6: 450 OK, 0 FAIL
+k=7: 444 OK, 0 FAIL
+k=8: 444 OK, 0 FAIL
+k=9: 444 OK, 0 FAIL
+k=10: 444 OK, 0 FAIL
+k=11: 438 OK, 0 FAIL
+k=12: 438 OK, 0 FAIL
+# total: 4008 OK, 0 FAIL
