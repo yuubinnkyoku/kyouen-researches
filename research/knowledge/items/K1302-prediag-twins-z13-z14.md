@@ -1,3 +1,4 @@
+---
 id: K1302
 title: "pre-diag 双生児 z13/z14 の全称確定: T-PDT13/T-BDT13・T-PDT14/T-BDT14 (R 例外層 2·[R odd] の厚み 14・偶数 cell は z14 で主則に一致)・L-BU13G/L-BU14G・sharpened C-PSF′ (w=0..14 で全称確定・z15/z16 は OBS 登録) — K1301 O9⁗ z13/z14 部分解決・111,961 点公式監査 bad 0・4 走 byte-identical・層域横断 2 行と横断ゼロの厚み 14 世代・単一実行 chain"
 kind: theorem
@@ -45,3 +46,4 @@ artifacts:
 - path: research/log/2026-11-24-prediag-twins-z13z14.md
   role: report
   note: 実行 log (単一実行 chain・宣言 4905228a→kit 3f436333→fetch-back 15/15→公式 4 走→変異電池 5/5→成果物出版 021236fc と fetch-back 20/20→K item・README bullet の全記録・受入判定・次課題)。
+---

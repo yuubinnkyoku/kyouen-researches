@@ -22,7 +22,7 @@ relations:
   note: 定理CT の残り hexagon 型 ({6有限}・{5有限+N}・{5有限+INF}・{4有限+INF+N}) を K1468 が完全分類 (崩壊 ⟺ INF∉S・崩壊数 C(q+1,6)・INF は常に 6 pentagon 点のうち 1 点)。d=2 ミラー・q=4 境界・補題BS (conic 大切片は d∈{2,2^{h−1}} のみ) も同項で確定。
 - type: related
   target: K1458
-  note: K1458 残務 (a) (monomial hexagon の 6×6 Veronese 行列式 det6 の閉形式) への入力供給: hexagon {P(t1..t5),N} の 6 pentagon 点は定理PM により {5 個の Wp, U} と閉形式で書ける。det6≠0 (相異なるパラメータ・d≠2^{h−1}) の全称閉形式は本項では未解決のまま。N5b の pentagon_coincident 行は定理CT で説明済み。
+  note: 'K1458 残務 (a) (monomial hexagon の 6×6 Veronese 行列式 det6 の閉形式) への入力供給: hexagon {P(t1..t5),N} の 6 pentagon 点は定理PM により {5 個の Wp, U} と閉形式で書ける。det6≠0 (相異なるパラメータ・d≠2^{h−1}) の全称閉形式は本項では未解決のまま。N5b の pentagon_coincident 行は定理CT で説明済み。'
 - type: depends_on
   target: K1455
   note: 定理CT の hexagon 一致の帰結 (conic 内接 ⟺ 6 pentagon 一致) に K1455 定理D6c を使用 (直接の接線計算でも証明可能)。
@@ -41,10 +41,10 @@ artifacts:
   note: 独立実装 (実行時探索の第二既約多項式+原始元、直線を点三重積の cross product で構成、共点を 3 直線係数行列式で判定、conic を 5×5 小行列式 (adjugate) で nucleus を接線交点で計算)。7 checks ALL_OK・2 走 byte 同一 (out sha256 a167e2e7…)。約 10s。
 - path: research/experiments/ag2q-monomial-pentagon-maps-20261130/out/probe_k1464.json
   role: output
-  note: probe 実行ログ (13 checks: S1-S8 記号、N1/N1b 全列挙 q=8 d=4,6・q=16 d=8、N2 標本 q=32/64/128、N3 ミラー、N4 hexagon)
+  note: 'probe 実行ログ (13 checks: S1-S8 記号、N1/N1b 全列挙 q=8 d=4,6・q=16 d=8、N2 標本 q=32/64/128、N3 ミラー、N4 hexagon)'
 - path: research/experiments/ag2q-monomial-pentagon-maps-20261130/out/verify_k1464.json
   role: output
-  note: verify 実行ログ (7 checks: V2 は GF(8)^5 完全 32768+4096+512 タプルの共点判定、V6 は d=2^(h−1) の conic 軌跡)
+  note: 'verify 実行ログ (7 checks: V2 は GF(8)^5 完全 32768+4096+512 タプルの共点判定、V6 は d=2^(h−1) の conic 軌跡)'
 - path: research/log/2026-11-30-k1464-monomial-pentagon-maps.md
   role: completion
   note: 経緯 (N4 ペアリング不一致が定理CT の発見に直結)・検証・レジューム

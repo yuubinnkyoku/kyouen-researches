@@ -32,7 +32,7 @@ artifacts:
   note: 主実装。37 checks PASS (記号 GF(2) 恒等式 S1-S9、H 内 6-subset 全列挙 q=8/16、q=32 N含有 237,336 全件・C₀のみ 1,107,568=C(33,6)、q=32 par5+N 201,376・mixed 35,960 全件 6-arc、q=64 恒等式数値 3,000 標本×2、q=64 補題Pair 全 635,376 件)。2走 byte 同一 out sha256 c8b7b375…
 - path: research/experiments/ag2q-hexagon-pentagon-6arc-20261130/verify_k1456.py
   role: verification
-  note: 独立実装 (log/exp 表 GF・原始元探索・第2既約多項式 (h=3: x³+x²+1, h=4: x⁴+x³+1, h=5: x⁵+x³+1, h=6: x⁶+x³+1)・nucleus は接線交点から復元・分類は閉形式のみで再計算)。34 checks ALL_OK、両 modulus で counts 完全一致。2走 byte 同一 out sha256 e7fb3310…
+  note: '独立実装 (log/exp 表 GF・原始元探索・第2既約多項式 (h=3: x³+x²+1, h=4: x⁴+x³+1, h=5: x⁵+x³+1, h=6: x⁶+x³+1)・nucleus は接線交点から復元・分類は閉形式のみで再計算)。34 checks ALL_OK、両 modulus で counts 完全一致。2走 byte 同一 out sha256 e7fb3310…'
 - path: research/experiments/ag2q-hexagon-pentagon-6arc-20261130/out/probe_k1456.json
   role: output
   note: probe 実行ログ

@@ -43,6 +43,7 @@ artifacts:
 
 ## 命題
 
+---
 M_6 (Segre 型 d=6 単項曲線) に対するすべての射影 quadric の
 k(F,M_6) 完全国勢調査。q=8/16/32/64 は全 quadric を一度ずつ数える
 full census、q=128 はケース分解と lambda/Frobenius 軌道重みによる

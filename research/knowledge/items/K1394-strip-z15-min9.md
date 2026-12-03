@@ -103,6 +103,7 @@ scope: >-
 
 ## 概要
 
+---
 K1320 (z=15 min>=10 スライス・T-Z15) の §5 open 登録と §7 ハンドオフが指名した
 floor-9 z=15 スライスを、先行出版済み predecl kit (`5ec6c35d`) と第二環境検証 log
 (`e386b59b`) を受領して全称証明し出版した (publish-then-execute)。

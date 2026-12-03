@@ -14,13 +14,13 @@ relations:
   note: 出版生エンジン H_ordered/H_canonical の逐語転写系列（y18全称機 part2 SHA-256 8ddd0c2f… からブロック抽出・engine ブロック SHA e5abe053… を scripts/check_blocks.py で照合）
 - type: extends
   target: K1242
-  note: bibliography 的母体は出版 cand17/cand18 ブロック（K1240/K1242 proved）: E5 成分が証明済み閉形式自身の境界行 BSL/F± 一致（9,266 セル）を機械確認し、y<=19 の証明済み族では F± が族閉形式の帰結であることを傍証
+  note: 'bibliography 的母体は出版 cand17/cand18 ブロック（K1240/K1242 proved）: E5 成分が証明済み閉形式自身の境界行 BSL/F± 一致（9,266 セル）を機械確認し、y<=19 の証明済み族では F± が族閉形式の帰結であることを傍証'
 - type: related
   target: K1243
   note: 2トークンマージ法則 z>=S+1（= merge corollary x<=z-(y+1)）はプッシュ直前時点で y=1..20 全称確定（y=20 は K1249 全称機で完結・最新main再取得で確認）。本項は (a) F±(x,y) が成り立つときの全 y への構造的拡張経路（FR-X）と (b) y=21..30 の130族の新規独立 DP 証拠（M2D/M2・出版閉形式に依存しない）を与える
 - type: related
   target: K1247
-  note: 3トークンx11スケルトンレーンへの接続: GX-M・F±X の 3トークン観測、3トークン境界行の tail onset が σ+1..σ+4 にばらつくことの観測（公式未確定・follow-up 課題）
+  note: '3トークンx11スケルトンレーンへの接続: GX-M・F±X の 3トークン観測、3トークン境界行の tail onset が σ+1..σ+4 にばらつくことの観測（公式未確定・follow-up 課題）'
 - type: related
   target: K1246
   note: y=20 族全称は K1249 として出版済み（プッシュ直前の最新main再取得で確認）。FR-X は境界行 F± 検査のみで y=20 マージ corollary を被覆する独立経路を与え、K1249 との相互整合傍証となる。y=21 以降の族全称レーンにも同じ経路が開かれている

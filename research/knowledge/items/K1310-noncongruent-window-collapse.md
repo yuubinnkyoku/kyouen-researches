@@ -37,16 +37,17 @@ artifacts:
   note: 単一オーナー宣言ノート（出版 7b992b5f・着手時 HEAD ffde117b・push 時観測 HEAD fdb3ceba・K1310 空き確認後に単一 commit）。§1 主張（T-NCW-P/T-NCW-B/C1–C5/L2）・§2 手証明全文（2.0 typed 子閉包と packet の閉性・2.1 パリティ不変量 P1–P5・2.2 L2 導出・2.3 C-descent 区域写像・2.4 T-NCW-P 区域 mex 代数〔N/N2/F/G/D〕・2.5 T-NCW-B 床区域〔Br1..Br4〕・2.6 K1309 packet との差分）・§3 宣言前探索 X1..X8 + L2 補題 108,000 凍結・§4 機体宣言（counts 51,439・変異表 13 種・predry sha 3c2eb517…）・§4.5 主張の区別・§5 open 登録 O-G2/F1/F2・§6 honest 構築経緯（L2 初回誤算と機械追試による修正・predry 初回 rc=127・D3 note 欄・`None or` 構文）。
 - path: research/experiments/ncw-window-20261124/
   role: machine
-  note: 実験キット一式（出版 e6ea44fb・成果物 73aa36d6）: README.md・verify_k1310.py (sha 58fd5e46…・engine pin bd5f22e4… startup ゲート内蔵)・engine_block.py (582c93c1…・K1282..K1309 chain と同一 bytes)・explore_ncw.py/.out (5d9b41b8…/3f44deff…・X1..X8+L2 108,000 凍結: X1 16,128 / X2 2,080 / X3 2 の完全局在 offband 0 / X4 5,616 / X5 297 / X6 1,260 / X7 840 / X8 4,264)・predry/dryrun1-4 (+.info・byte-identical 3c2eb517…) + 公式監査成果物（output/audit_run1-4.out+.info・tamper レコード 13・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 34 entries）。fetch-back 全ファイル sha 一致（初回 raw 404 なし）。
+  note: '実験キット一式（出版 e6ea44fb・成果物 73aa36d6）: README.md・verify_k1310.py (sha 58fd5e46…・engine pin bd5f22e4… startup ゲート内蔵)・engine_block.py (582c93c1…・K1282..K1309 chain と同一 bytes)・explore_ncw.py/.out (5d9b41b8…/3f44deff…・X1..X8+L2 108,000 凍結: X1 16,128 / X2 2,080 / X3 2 の完全局在 offband 0 / X4 5,616 / X5 297 / X6 1,260 / X7 840 / X8 4,264)・predry/dryrun1-4 (+.info・byte-identical 3c2eb517…) + 公式監査成果物（output/audit_run1-4.out+.info・tamper レコード 13・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 34 entries）。fetch-back 全ファイル sha 一致（初回 raw 404 なし）。'
 - path: research/log/2026-11-24-noncongruent-window-collapse.md
   role: report
   note: 実行 log（出版 chain 7b992b5f→e6ea44fb→73aa36d6 の記録・公式 4 走・変異電池 13 種の実測表・受入判定・§4.5 の主張区分の再掲・次課題 O-G2/F1）。
 - path: research/experiments/ncw-class-enum-20261124/
   role: machine
-  note: 記号クラス列挙閉包証明書（手証明 SS2.4/2.5 mex 閉包代数の層に対応・新規定理なし）。実現ラベル組合せ pair 280 クラス + bed 39 クラス（全クラス witness 付き）で claim==mex を記号的にクラス毎機械検証し、閉包を 280+39 有限場合分けとして確定。coverage census default 108,000+3,150・深部 `34 16 44 20` 203,456+5,780 すべて bad 0・eqcheck.py で法則実装を公刊 verify_k1310.py の P/Bm/single_token(q_odd)/cpsfG 転写と 1,031,085 点照合 bad 0。出版 chain: 宣言ノート cb72a442 → kit a33ede53 → tamper 076f7056 → 監査 closeout 8940cc82（tamper t1/t2/t3 出力凍結・公式 enum 4 走 + eqcheck 2 走 byte-identical rc=0・fetch-back byte 一致・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 23 entries）。構築期3バグ（tau wave zone へ label 2 混入・concession flip 欠落・witness gs off-by-one で3クラス欠落）は宣言ノート §4 に honest 記載、tamper 電池 3/3 検出確認。census は有限照合であり法則の全称性は手証明が担う。11×11 verdict 不消費。
+  note: '記号クラス列挙閉包証明書（手証明 SS2.4/2.5 mex 閉包代数の層に対応・新規定理なし）。実現ラベル組合せ pair 280 クラス + bed 39 クラス（全クラス witness 付き）で claim==mex を記号的にクラス毎機械検証し、閉包を 280+39 有限場合分けとして確定。coverage census default 108,000+3,150・深部 `34 16 44 20` 203,456+5,780 すべて bad 0・eqcheck.py で法則実装を公刊 verify_k1310.py の P/Bm/single_token(q_odd)/cpsfG 転写と 1,031,085 点照合 bad 0。出版 chain: 宣言ノート cb72a442 → kit a33ede53 → tamper 076f7056 → 監査 closeout 8940cc82（tamper t1/t2/t3 出力凍結・公式 enum 4 走 + eqcheck 2 走 byte-identical rc=0・fetch-back byte 一致・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 23 entries）。構築期3バグ（tau wave zone へ label 2 混入・concession flip 欠落・witness gs off-by-one で3クラス欠落）は宣言ノート §4 に honest 記載、tamper 電池 3/3 検出確認。census は有限照合であり法則の全称性は手証明が担う。11×11 verdict 不消費。'
 
 ## 概要
 
+---
 K1309 が O1′/O2 として残した**非合同窓行**（1 ≤ k ≤ z−1・k ≢ z mod 2）の
 ペア・床の真の法則を 2 本の全称定理で確定し、2 山面の k 軸の未確定帯を消滅させた:
 

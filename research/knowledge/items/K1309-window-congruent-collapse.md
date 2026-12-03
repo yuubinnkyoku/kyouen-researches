@@ -35,7 +35,7 @@ artifacts:
   note: 単一オーナー宣言ノート（出版 7041fd07・着手時 HEAD 42cb2abc・K1309 空き確認後に push・証明の正本）。§1 主張一式（T-WC・T-WBC・L-BE・L-C・位置恒等式・被包・OBS-NCW）・§2 手証明全文（2.0 packet と well-founded 性・2.1 L-BE・2.2 L-C・2.3 T-WBC・2.4 T-WC 区域表〔A/A2/B/C/D1/D2 × m≥2/m=1 × 例外/通常〕）・§3 宣言前探索 X1..X8 凍結・§4 機体宣言（counts 40,412・変異表 12 種事前宣言・predry sha 3b5aa0b1…）・§4.5 主張の区別・§5 open 登録 O1′/O2/F1/F2・§6 honest 構築経緯（engine sha gate による初回 block 誤り即時検出・§2.4 D1 表の初回誤算と宣言前是正）。
 - path: research/experiments/window-congruent-20261124/
   role: machine
-  note: 実験キット一式（出版 3c11a737・成果物 7c0d311f）: README.md・verify_k1309.py (sha256 cd1328e3…・engine pin bd5f22e4… ゲート内蔵)・engine_block.py (582c93c1…・K1282..K1308 chain と同一 bytes)・explore_wc.py / explore_wc.out (0c253020…/7e57e2e4…・X1..X8 凍結)・predry/dryrun1-4 (+.info・byte-identical 3b5aa0b1…) + 公式監査成果物（output/audit_run1-4.out+.info・tamper レコード 12 ファイル・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 33 entries・fetch-back 33/33 sha 一致）。
+  note: '実験キット一式（出版 3c11a737・成果物 7c0d311f）: README.md・verify_k1309.py (sha256 cd1328e3…・engine pin bd5f22e4… ゲート内蔵)・engine_block.py (582c93c1…・K1282..K1308 chain と同一 bytes)・explore_wc.py / explore_wc.out (0c253020…/7e57e2e4…・X1..X8 凍結)・predry/dryrun1-4 (+.info・byte-identical 3b5aa0b1…) + 公式監査成果物（output/audit_run1-4.out+.info・tamper レコード 12 ファイル・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 33 entries・fetch-back 33/33 sha 一致）。'
 - path: research/log/2026-11-24-window-congruent-collapse.md
   role: report
   note: 実行 log（宣言 7041fd07 → kit 3c11a737 → fetch-back 12/12〔宣言ノート byte 一致 c18b9f9c…・README 404 retry 記録付き〕→ 公式 4 走 → 変異電池 12/12 → 成果物 7c0d311f → K item・README bullet の全記録・受入判定・次課題）。

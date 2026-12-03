@@ -29,7 +29,7 @@ artifacts:
   role: data
   note: 65 checks ALL=PASS
 scope: q=8 の全数事実 + 計数による帰結証明に限定。一般偶数 q への拡張 (中間層ゼロ・u=|H∩ℓ∞| の一般証明) は未解決のまま (q≥16 は不正則 hyperoval 既知で本枠組みは適用外)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
-evidence: 宣言 031bf0d5 (HEAD pin 1792f057・事前登録表つき) → kit 3b55367e (fetch-back 12/12 byte-exact) → 完了log。impl A (Node 2×32bit 増分 DFS) と impl C (Python 完全独立: 共線判定による線構築・単一 int mask・葉で u/完全性を非増分再計算) が全数一致。宣言偏差ゼロ。開発バグ 2 件 (到達性枝刈り・`0xffffffff` 恒偽比較) は宣言で事前開示・宣言前に修正。fresh_run.sh ~25s で全出力 byte 再現。
+evidence: '宣言 031bf0d5 (HEAD pin 1792f057・事前登録表つき) → kit 3b55367e (fetch-back 12/12 byte-exact) → 完了log。impl A (Node 2×32bit 増分 DFS) と impl C (Python 完全独立: 共線判定による線構築・単一 int mask・葉で u/完全性を非増分再計算) が全数一致。宣言偏差ゼロ。開発バグ 2 件 (到達性枝刈り・`0xffffffff` 恒偽比較) は宣言で事前開示・宣言前に修正。fresh_run.sh ~25s で全出力 byte 再現。'
 ---
 
 # K1435: AG(2,8) 中間層ゼロ (t=7..10) と cap 全数ヒストグラム

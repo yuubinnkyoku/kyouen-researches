@@ -14,10 +14,10 @@ aliases:
 relations:
 - type: extends
   target: K1472
-  note: K1472 の PREDICTION「q=128 で k≥8 国勢が flat のみからなるかは開放」を完全国勢で閉じる: 非flat は 585,216 個存在し全て conic 型 (q=32 との対比で「flats のみ」は q=32 固有の現象と確定)。定理F の下界 11811×16 と a2=0 の ≥2,032 個 (k=9) は正確。系DIV31 の q=32 分析の q=64/128 拡張として Frobenius 660 軌道・λ 正規化 (系NORM) を確定。
+  note: 'K1472 の PREDICTION「q=128 で k≥8 国勢が flat のみからなるかは開放」を完全国勢で閉じる: 非flat は 585,216 個存在し全て conic 型 (q=32 との対比で「flats のみ」は q=32 固有の現象と確定)。定理F の下界 11811×16 と a2=0 の ≥2,032 個 (k=9) は正確。系DIV31 の q=32 分析の q=64/128 拡張として Frobenius 660 軌道・λ 正規化 (系NORM) を確定。'
 - type: extends
   target: K1469
-  note: K1469 の sporadic 行 (q=32 d=4: k=8 620 個) を q=64/128 の d=4 に拡張した完全国勢。d=6 (Segre) の q=64/128 国勢は本項の範囲外で残務。
+  note: 'K1469 の sporadic 行 (q=32 d=4: k=8 620 個) を q=64/128 の d=4 に拡張した完全国勢。d=6 (Segre) の q=64/128 国勢は本項の範囲外で残務。'
 - type: depends_on
   target: K1472
   note: 定理F (b=0 ⟺ 3-flat・P_U のサポート {0,1,2,4,8}) と部分空間調査 (155/1395/11811・a2=0 の 0/0/9/127) を b=0 側の校正に使用。
@@ -39,7 +39,7 @@ artifacts:
   note: 主数値 (q32/q64/q128 辞書・例題・flat checks・Frobenius 軌道)。
 - path: research/experiments/ag2q-q128-conic-census-monomial-20261130/out/verify_k1474.json
   role: data
-  note: 検証結果 (V1〜V5・all_ok: true)。
+  note: '検証結果 (V1〜V5・all_ok: true)。'
 ---
 
 # M_4 上 k≥8 quadric の完全国勢調査 (q=32/64/128)

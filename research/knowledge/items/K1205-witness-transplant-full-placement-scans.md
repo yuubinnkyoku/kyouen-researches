@@ -1,6 +1,6 @@
 ---
 id: K1205
-title: 既刊s_n witnessのD4・平行移動全配置走査: より大きいホスト盤（12..15）ではどの等長配置も最大性を失う（min uncovered 4/10/9/8）、uncovered 0は自己盤のD4像のみ
+title: '既刊s_n witnessのD4・平行移動全配置走査: より大きいホスト盤（12..15）ではどの等長配置も最大性を失う（min uncovered 4/10/9/8）、uncovered 0は自己盤のD4像のみ'
 kind: computation
 status: computed
 topics: [maximal-safe, geometry]

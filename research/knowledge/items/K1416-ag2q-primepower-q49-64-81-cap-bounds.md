@@ -45,3 +45,4 @@ artifacts:
   note: addendum の機械可読結果。
 scope: 素数冪 q=49,64,81 (本体) + q=121,125,128,169 (addendum)。確定値は開放。ヒューリスティック否定的探索は非主張。
 evidence: publish-then-execute (宣言 0ab5d419, kit 82bc62bc)。fetch-back 54/54 git blob sha1 一致。fresh_run 2 連続実行 byte 一致。K1414 witness (q25/27/32) 3/3 完全再現較正。addendum (q121/125/128/169) は同一プロトコル・両実装検証 5/5。11x11 盤は無関係 (bookkeeping のみ)。
+---

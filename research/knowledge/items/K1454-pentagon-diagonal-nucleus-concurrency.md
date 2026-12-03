@@ -15,7 +15,7 @@ aliases:
 relations:
 - type: extends
   target: K1452
-  note: K1452 の δ(S) 理論 (4-subset) を ≥5 点に一般化: 5-arc の部分四角形の δ は conic nucleus で共点 (K1452 scope 残務 (b) の閲鎖)。系H は par4/par3+INF/par3+N/par2 の閉形式の五角形版。
+  note: 'K1452 の δ(S) 理論 (4-subset) を ≥5 点に一般化: 5-arc の部分四角形の δ は conic nucleus で共点 (K1452 scope 残務 (b) の閲鎖)。系H は par4/par3+INF/par3+N/par2 の閉形式の五角形版。'
 - type: depends_on
   target: K1452
   note: 補題N3 の正規形計算は K1452 定理A (par4 δ=(σ₁,0,σ₃)・par3+INF δ=(1,0,σ₂′)) に依拠。定理C の par4/par3+INF 像=tangent family が「nucleus を通る接線 pencil」として構造的に説明される。
@@ -36,7 +36,7 @@ relations:
   note: 系H の閉形式をもとに K1456 が定理I (N∈S なら C(S)∩H=S・S⊆C₀ なら C(S)=C₀。レジューム (a) 系H 交点計数を閉鎖) と定理W (H 内非退化 6-subset の pentagon 6-arc) を全称証明。D6 逆方向の H 内別証明 (補題Pair 経由) も K1456 実験に記録。
 - type: related
   target: K1464
-  note: 系H の monomial 一般化 (K1464 定理PM: M_d 4 カテゴリ 5-subset の pentagon 閉形式・D=2 で系H に正確帰着)。d=2^{h−1} では {P(t)}∪{N} が conic X²+YZ (nucleus INF) 上 (K1464 定理CT) で、H の {P(t)}∪{INF}⊂XZ+Y² (nucleus N) とミラー対応。
+  note: '系H の monomial 一般化 (K1464 定理PM: M_d 4 カテゴリ 5-subset の pentagon 閉形式・D=2 で系H に正確帰着)。d=2^{h−1} では {P(t)}∪{N} が conic X²+YZ (nucleus INF) 上 (K1464 定理CT) で、H の {P(t)}∪{INF}⊂XZ+Y² (nucleus N) とミラー対応。'
 artifacts:
 - path: research/experiments/ag2q-pentagon-nucleus-concurrency-20261130/PROOF.md
   role: proof

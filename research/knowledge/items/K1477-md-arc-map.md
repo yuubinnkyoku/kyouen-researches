@@ -13,20 +13,21 @@ relations:
   note: K1476 の d=6 arc 定理を d=2..12 x h=3..8 の実験マップに埋め、d=4 (2^1+2^1) が同じ偶奇二分法を持つこと、d=8 (2^3) が gcd(3,h) 条件 (Segre 単項 hyperoval) を持つことを観察。一般 d の arc 条件の理論化のデータ基盤。
 - type: extends
   target: K1474
-  note: d=4 の h=4/6/8 での共線 3 点組の正の計数は、K1474 が d=4 で観測した 4 点直線 (q=64 で 336 本) や非flat line pair の存在 (q=64: 42,840) と整合する (直線が 4 点以上の M_4 点を含むことを意味する)。
+  note: 'd=4 の h=4/6/8 での共線 3 点組の正の計数は、K1474 が d=4 で観測した 4 点直線 (q=64 で 336 本) や非flat line pair の存在 (q=64: 42,840) と整合する (直線が 4 点以上の M_4 点を含むことを意味する)。'
 - type: extended_by
   target: K1480
   note: 観察 (2)(3) の d=2^i アンカーマップが K1480 で全称証明に昇格 (定理R の直線パラメトライズ ℓ(a,c)、非零 t 規約の精密計数 T_nonzero=(q−1)(2^g−2)(q−3)/6、arc ⟺ gcd(i,h)=1)。d=16・d=32 カラム (h=3..8) の予言値も閉形式で確定。
 - type: extended_by
   target: K1481
-  note: 観察 (5) の d=10・h=5 特異点が解明: M_10∪{N,INF} が PG(2,32) の hyperoval (Glynn x^{3σ+4}=x^{28} の逆元形式、t=0 込み完全列挙で 0 組)。
+  note: '観察 (5) の d=10・h=5 特異点が解明: M_10∪{N,INF} が PG(2,32) の hyperoval (Glynn x^{3σ+4}=x^{28} の逆元形式、t=0 込み完全列挙で 0 組)。'
 artifacts:
 - path: research/experiments/ag2q-md-arc-map-20261130/md_arc_map.py
   role: verification
-  note: 完全列挙 (全相異なる非零 t 3 点組、直線方程式判定)、両原始多項式で一致 assert、K1476 アンカー (d=6: 0/35/0/1281/0) を assert。MD_ARC_MAP_OK (4s)
+  note: '完全列挙 (全相異なる非零 t 3 点組、直線方程式判定)、両原始多項式で一致 assert、K1476 アンカー (d=6: 0/35/0/1281/0) を assert。MD_ARC_MAP_OK (4s)'
 
 ## 命題
 
+---
 M_d={(t^d,t,1)} のアフィン部分 (t in GF(q)^*) の相異なる 3 点組の
 うち共線する組の個数を (d,h) in {2..12} x {3..8} で完全列挙した
 実験マップ。観察されたパターンは item の alias に記載の通り

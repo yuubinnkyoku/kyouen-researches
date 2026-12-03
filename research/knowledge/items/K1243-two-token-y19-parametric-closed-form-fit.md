@@ -30,7 +30,7 @@ relations:
   note: y=19全称検証機械（K1245・単一機体14チェック・総6,941,913照合点・全bad 0・4実行byte-identical・fail-closed 12種全捕捉）が本項observed→proved昇格の全称証拠の正本
 - type: generalizes
   target: K0999
-  note: C1dアンカーA8u..A17uが固定z切片の出版一様閉形式をy=19行で4方照合（anchor×H_ordered×H_canonical×cand19）。z=8: K0999、preflight・機内掃引ともbad 0。y=19全称はz=8則のy>=19行側を含む
+  note: 'C1dアンカーA8u..A17uが固定z切片の出版一様閉形式をy=19行で4方照合（anchor×H_ordered×H_canonical×cand19）。z=8: K0999、preflight・機内掃引ともbad 0。y=19全称はz=8則のy>=19行側を含む'
 - type: generalizes
   target: K1001
   note: C1dアンカーのz=9一様閉形式K1001のy=19行4方照合 bad 0
@@ -73,7 +73,7 @@ artifacts:
   note: fit段階の実行記録（選定・宣言・経緯・出版記録・次段階）
 - path: research/log/2026-11-23-y19-decl-z-even-base-bookkeeping-amendment.md
   role: log
-  note: 宣言ノート（c15b1c3f）の偶z base 行域記述（17行・[-17,17]・上端非飽和・2箇所k=Y族初）を行域算術の誤りとして訂正するamendmentノート（実態: 19行・[-17,19]・上端 d=Y 飽和・3行 k=Y は y=17 と同型。族式・閉形式は影響なし・probe 修正0のまま）
+  note: '宣言ノート（c15b1c3f）の偶z base 行域記述（17行・[-17,17]・上端非飽和・2箇所k=Y族初）を行域算術の誤りとして訂正するamendmentノート（実態: 19行・[-17,19]・上端 d=Y 飽和・3行 k=Y は y=17 と同型。族式・閉形式は影響なし・probe 修正0のまま）'
 - path: research/experiments/vertical-fiber-two-token-y19-parametric-allz-proof-20261123/README.md
   role: proof
   note: 全称検証実験README（単一機体14チェック版・C1d事前検証12,069+9,306点・census_rows.py 4,160行/440,960点・C11r 440,960点・フル14チェック監査総6,941,913点bad 0・決定性4実行・fail-closed 12種全捕捉・宣言予想との完全一致の記録・昇格判定）

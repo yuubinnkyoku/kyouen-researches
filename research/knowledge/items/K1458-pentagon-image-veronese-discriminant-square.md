@@ -34,7 +34,7 @@ artifacts:
   note: 定理A/B/C・u系ボーナス・monomial 拡張・machinery 校準の証明と開発バグ (esym2 の次数空間次元誤認) の開示
 - path: research/experiments/ag2q-veronese-discriminant-square-20261130/probe_k1458.py
   role: verification
-  note: 主実装。14 checks PASS (記号 S1-S7: 構成・det6=Δ₅²・精確除商・D(σ)²・7×7 系 det7=Δ₅ と det6=det7²・mixed Δ₄²=R²・u系 Δ₄σ₃。有限 N1-N6: 数値 det6 全件 q=8,16,32 + 標本 q=32,64 (par5 14,424 / mixed 42,850 非零 hexagon)・7×7 数値・machinery 校準 15,134 件・monomial 妥当性表と 6-arc 標本・組合せ計数)。2走 byte 同一 out sha256 5becf9a1…
+  note: '主実装。14 checks PASS (記号 S1-S7: 構成・det6=Δ₅²・精確除商・D(σ)²・7×7 系 det7=Δ₅ と det6=det7²・mixed Δ₄²=R²・u系 Δ₄σ₃。有限 N1-N6: 数値 det6 全件 q=8,16,32 + 標本 q=32,64 (par5 14,424 / mixed 42,850 非零 hexagon)・7×7 数値・machinery 校準 15,134 件・monomial 妥当性表と 6-arc 標本・組合せ計数)。2走 byte 同一 out sha256 5becf9a1…'
 - path: research/experiments/ag2q-veronese-discriminant-square-20261130/verify_k1458.py
   role: verification
   note: 独立実装。6 checks ALL_OK (dict engine + graded-lex・Leibniz/最終行展開・第2既約 modulus の q×q 乗法表・tangent 交点 nucleus・RREF rank・D=Δ₅ と R=Δ₄ の独立再導出)。2走 byte 同一 out sha256 b6db0768…

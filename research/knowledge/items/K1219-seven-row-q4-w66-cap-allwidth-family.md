@@ -1,6 +1,6 @@
 ---
 id: K1219
-title: (7,4) w66-cap: 21石 all-cap witness ファミリー (幅65以上全幅safe+maximal) と幅66 seed周辺 ±2編集欠損手術の完備陰性
+title: '(7,4) w66-cap: 21石 all-cap witness ファミリー (幅65以上全幅safe+maximal) と幅66 seed周辺 ±2編集欠損手術の完備陰性'
 kind: proposition
 status: proved
 topics: [rectangles, maximal-safe, fixed-width, stable-class]
@@ -11,7 +11,7 @@ relations:
   note: K1218 残課題の幅66クラス(ii) 2R2A を完走 (分岐B・C 含む全2R2A)、かつ T占有 (0R1A) クラスを追加して seed 周辺手術プログラムを完結
 - type: related
   target: K0069
-  note: (2,4) の「m>=9 全 maximal 6石 (all-cap 安定クラス)」の (7,4) 対応物: all-cap 21石安定クラスが幅65以上全幅で存在
+  note: '(2,4) の「m>=9 全 maximal 6石 (all-cap 安定クラス)」の (7,4) 対応物: all-cap 21石安定クラスが幅65以上全幅で存在'
 - type: related
   target: K1211
   note: 単一石集合の多幅 witness 記録 (幅54..65の12連続) のさらに上を行く「全幅」ファミリー

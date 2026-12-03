@@ -72,7 +72,7 @@ artifacts:
   note: 事前検証結果正本（13,485+9,570点・不一致0・SHA-256 cd67d3fe…）
 - path: research/experiments/vertical-fiber-two-token-y15-parametric-allz-proof-20261122/output/published_run.txt
   role: log
-  note: 実行記録（part1: builder組立・smoke spot 6種・run1-3 transcript・fail-closed 3種・環境。part2: preflight・census・14チェックrun1-3・fail-closed 5種・出版ファイルSHA一覧）
+  note: '実行記録（part1: builder組立・smoke spot 6種・run1-3 transcript・fail-closed 3種・環境。part2: preflight・census・14チェックrun1-3・fail-closed 5種・出版ファイルSHA一覧）'
 - path: research/log/2026-11-22-y15-universal-verifier-part1.md
   role: log
   note: part1（12チェック6,349,309点全PASS・3回byte-identical・昇格はpart2まで行わない）
@@ -93,7 +93,7 @@ artifacts:
   note: box外spot 39,215点bad 0＋merge回帰14,325比較0＋tail raw回帰84点0（約121秒・LRU cap 1.5M決定的退避・**全選択行にx>=15機械assert**でy=14のspot事故の再発を構造的に排除・マージ境界行(31,15)/(32,16)はbox内マージ行0行の事前宣言に対する生値補完）
 - path: research/experiments/vertical-fiber-two-token-y15-parametric-allz-fit-20261122/make_audit_y15.py
   role: verifier
-  note: 決定的audit生成器（fail-closed: mismatch/overlap/tail_bad/偶z対角値1/奇z8行・偶z7行pin格子観測不完全ならauditを書かない・3回実行byte-identical〔同一cwd2回+隔離tree/cwd/HOME+PYTHONHASHSEED=random〕）
+  note: '決定的audit生成器（fail-closed: mismatch/overlap/tail_bad/偶z対角値1/奇z8行・偶z7行pin格子観測不完全ならauditを書かない・3回実行byte-identical〔同一cwd2回+隔離tree/cwd/HOME+PYTHONHASHSEED=random〕）'
 - path: research/experiments/vertical-fiber-two-token-y15-parametric-allz-fit-20261122/output/audit.json
   role: data
   note: fit監査正本（自己文書化・probe/spot/merge/tail数値・sha256ピン・事前宣言commit 26a1ad28記録・box内マージ行0行の事前宣言を明記・SHA-256 5c329dd4…）

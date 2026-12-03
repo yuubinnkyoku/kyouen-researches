@@ -46,7 +46,7 @@ artifacts:
   note: W(3,5) K≤28 forced{0,a,b} 9 軌道代表の完全探索ログ（両実装・すべて 0 解 EXHAUSTED）
 - path: research/experiments/w35-tau29-sound-repair-and-census-20261201/outputs/k29_partial_unique_0-1-2.txt
   role: data
-  note: K29 部分国勢調査 forced{0,1,2}: 106 個の unique 29 点 blocking set（BUDGET で未完・部分結果）
+  note: 'K29 部分国勢調査 forced{0,1,2}: 106 個の unique 29 点 blocking set（BUDGET で未完・部分結果）'
 scope: W(3,5) τ=29 証明（K1487）の検証可能性の修復。旧実装 dfsq.js の欠陥分析、直線分岐による健全な全数列挙の再構築、W(3,3) での外部値による計数公式の検証、W(3,5) での健全再証明、および 29 点 blocking set 国勢調査の最初の部分結果。
 evidence: "① dfq.js 欠陥確定: D1 会計 bug（waste は ΣC(c,2) を蓄積するが予算は Σ(c−1)=6K−156 と比較する。witness の ΣC(c,2)=26 > 18=Σ(c−1) が会計不一致の直接証拠。3 点以上の直線を含む解をすべて刈る。D2 浮動小数の tie-break。D3 共有 cand バッファによる枝の汚染）。② 健全な直線分岐列挙 censusS.js/censusS_ind.js を 2 実装で構築: 未カバー直線で分岐し既約 blocking set はすべて到達可能。枝刈り P1（既約性: 未カバー直線上の選択点を強制）、P2（点対称の同型刈りは不使用）、P3（結合 LP 双対: λ·u(p)>SCALE の λ は実行不可能として棄却。clamp すると不健全で q3 カナリアで実際に捕捉）、P4（サイズ上界）はすべて admissible。③ W(3,3) K=11 全数: 99 unique blocking set（両実装一致）。軌道ペア分解 Σ|O_i|n_i = 4455 = 99·C(10,2) が厳密に再現し、計数公式 X·C(K−1,2)=Σ|O_i|n_i, N=NP·X/K から N = 40·99/11 = 360 が K1465 の独立出版値と一致。④ W(3,5): G0=15000 元、9 ペア軌道（推移性 156/156 全チェック済み）。軌道代表ペア forced{0,a,b} の K≤28 を 9 ペアすべて 2 実装で完全探索しすべて 0 解・EXHAUSTED・TIMEOUT なし（最大 657571/638305 nodes）。論証: 点推移性 → WLOG 0∈B → 最小性より既約 → 直線分岐で捉えられる → 9 軌道代表ペア強制で被覆。τ ≥ 29 再確定、K(5)=127。⑤ 29 点 witness 再検証（blocking ✓・ヒストグラム {1:145,2:5,3:5,4:1}・Σ(c−1)=18）。⑥ K29 国勢調査は部分結果のみ: forced{0,1,2} 240 秒で 28,049,408 nodes STATUS BUDGET、262,623 raw → dedup 後 106 unique 29 点 blocking set（全数 blocking 性再検証済み）。同一集合への平均到達 ~2477 回、MEMO=1（訪問済み状態集合の重複除去）は q3 で健全検証済みだが q5 K29 では OOM。完全国勢調査は未完。"
 ---

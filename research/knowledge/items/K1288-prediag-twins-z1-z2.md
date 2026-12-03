@@ -29,7 +29,7 @@ artifacts:
   note: 単一オーナー宣言ノート（出版 787f635c・観測 HEAD 35394ac8〔着手時〕/ 3074f6d9〔push 直前再取得〕・K1288 空き・対抗宣言なし）。§1 主張一式（T-TWIN・4 定理・C1–C4・K1286 open 解決登録・範囲の正確な記述）・§2 typed 証明全文（§2.0 型付き子解析と L-BU1G/L-BU2G・§2.1–§2.4 の mex case 表・§2.5 well-founded 性）・§3 宣言前探索実績（E1–E5・z3/z4 OBS）・§4 機体宣言（sha・counts 30,440・変異電池 5 走の期待値事前宣言）・§5 open 登録（O5/O6/O7・C-PSF・11×11 接続）・Honest 記録（D9(i) b1ov 演算子優先順位バグの宣言前修正）。
 - path: research/experiments/prediag-twins-z1z2-20261124/
   role: machine
-  note: 実験キット一式（出版 3321c63a・監査成果物出版 27c71274）: README・verify_k1288.py (sha256 25c6bdc7…・engine pin bd5f22e4… ゲート内蔵・--tamper-engine/--tamper=z1s/z1b/z2s/z2b)・engine_block.py (582c93c1…・K1282–K1287 kit と同一 bytes)・explore_k1288.py+.out・explore2_k1288.py+.out（宣言前広域照合 39,160×2+1,350+6,080 点 bad 0・z3/z4 OBS box）・predry/ 宣言前 4 走、公式監査成果物（audit_run1-4.out+.info・tamper 5 種×2・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 34 entries）。
+  note: '実験キット一式（出版 3321c63a・監査成果物出版 27c71274）: README・verify_k1288.py (sha256 25c6bdc7…・engine pin bd5f22e4… ゲート内蔵・--tamper-engine/--tamper=z1s/z1b/z2s/z2b)・engine_block.py (582c93c1…・K1282–K1287 kit と同一 bytes)・explore_k1288.py+.out・explore2_k1288.py+.out（宣言前広域照合 39,160×2+1,350+6,080 点 bad 0・z3/z4 OBS box）・predry/ 宣言前 4 走、公式監査成果物（audit_run1-4.out+.info・tamper 5 種×2・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 34 entries）。'
 - path: research/log/2026-11-24-prediag-twins-z1z2.md
   role: report
   note: 実行 log（宣言→キット→fetch-back 15/15→公式 4 走→変異電池→監査成果物出版 27c71274 と fetch-back 20/20→K item・README bullet の全記録・受入判定・§2.2 推敲文言の honest 記録・空ファイル照合の技法記録・次課題）。

@@ -24,7 +24,7 @@ relations:
 artifacts:
 - path: research/experiments/ag2q-d4-e0-gap-audit-20261130/PROOF.md
   role: proof
-  note: 証明鎖 (Lemmas 1-6: k 計算式、hyperoval→conic、セクター分解、sigma_lambda 自由軌道と (q-1) 重み、grid 中心限、tau-mirror)、主結果表、開発バグ開示 (K1475 二重採番の記録を含む)
+  note: '証明鎖 (Lemmas 1-6: k 計算式、hyperoval→conic、セクター分解、sigma_lambda 自由軌道と (q-1) 重み、grid 中心限、tau-mirror)、主結果表、開発バグ開示 (K1475 二重採番の記録を含む)'
 - path: research/experiments/ag2q-d4-e0-gap-audit-20261130/probe_d4audit.py
   role: verification
   note: 主 kit (S0 hyperoval line census、S1 q=32 全解検証、S2 q=128 full capture・全解分類、S3 d=4 audit)
@@ -40,6 +40,7 @@ artifacts:
 1. K1474 の d=4 国勢は完全である: e=0 grid 行の 7-hit cell
    (k = 7 + [e=0] = 8 となる候補) は q=32/64/128 の検査済み全
    セクターで 0 個であり、K1474 の出版総数に k=8 の抜けはない。
+---
 2. K1475 (segre-d6) の q=128 国勢 (family アルゴリズム) の総数
    408,432・k-histogram・全 conic は、family とは独立な full-grid
    直接列挙でも再現される。

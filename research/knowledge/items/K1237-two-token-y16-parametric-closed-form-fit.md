@@ -76,7 +76,7 @@ artifacts:
   note: 事前検証結果正本（13,140+9,504点・不一致0・SHA-256 efb24340…）
 - path: research/experiments/vertical-fiber-two-token-y16-parametric-allz-proof-20261122/output/published_run.txt
   role: log
-  note: 実行記録（part1: builder組立・run1-3 transcript・fail-closed 5種〔T5a/T5b含む〕・誠実事故記録。part2: preflight・census・14チェックrun1-3・fail-closed 6種・出版ファイルSHA一覧）
+  note: '実行記録（part1: builder組立・run1-3 transcript・fail-closed 5種〔T5a/T5b含む〕・誠実事故記録。part2: preflight・census・14チェックrun1-3・fail-closed 6種・出版ファイルSHA一覧）'
 - path: research/log/2026-11-22-y16-universal-verifier-part1.md
   role: log
   note: part1（12チェック6,331,848点全PASS・3回byte-identical・昇格はpart2まで行わない）

@@ -23,7 +23,7 @@ relations:
   note: 観察E (external N3=(q+1)/3 [h奇]) が全称証明に昇格、かつ par2:1 + par3+N:(q−2)/3 の内訳が確定。
 - type: related
   target: K1445
-  note: 定理D (対角点共線性) の par4 構成的証明: 3対角点が x=σ₃, z=σ₁ を共有し y のみ異なることが閉形式から従う。
+  note: '定理D (対角点共線性) の par4 構成的証明: 3対角点が x=σ₃, z=σ₁ を共有し y のみ異なることが閉形式から従う。'
 - type: related
   target: K1442
   note: external 平行四辺形 N3=(q+1)/3 [h奇] の直線レベル内訳 (1+(q−2)/3) が全称証明に。

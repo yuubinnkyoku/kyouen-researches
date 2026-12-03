@@ -27,7 +27,7 @@ relations:
 artifacts:
 - path: research/experiments/ag2q-evenq-quad-u-histogram-closed-form-20261130/PROOF.md
   role: proof
-  note: 定理F2 (per-arc ヒストグラム数え上げ: Di を通る直線の内訳 q+1 = 対辺2 + δ + 残り q−2)・系H2・二分法表の導出と開発バグの開示。
+  note: '定理F2 (per-arc ヒストグラム数え上げ: Di を通る直線の内訳 q+1 = 対辺2 + δ + 残り q−2)・系H2・二分法表の導出と開発バグの開示。'
 - path: research/experiments/ag2q-evenq-quad-u-histogram-closed-form-20261130/probe_k1447.js
   role: probe
   note: 決定的 (LCG seed 0x12345678・フェーズ p1..p4+merge)。13 checks ALL PASS。E1-E4 q=4,8 全列挙、E5 q=16,32 サンプリング、E6a 恒等式・E6b 二分法表総和 q≤64・E6c K1446 クロスキット整合。

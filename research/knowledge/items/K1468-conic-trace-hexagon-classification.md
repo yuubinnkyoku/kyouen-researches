@@ -29,14 +29,14 @@ relations:
   note: 補題BS は K1459 定理V の hyperoval 条件 (gcd(i,h)=1) の中で d∈{2,2^{h−1}} のみが conic 大切片をもつことを係数比較で確定。他の有効 d の {P(t)} 部は如何なる非零 conic 上にも載らない。
 - type: extended_by
   target: K1469
-  note: 補題CN として三区分の証明骨格が conic+nucleus 型一般に一般化され、新ファミリー d=q−2 (conic XY+Z²∪nucleus P(0)・全 h で hyperoval) が追加。残務「d∉{2,2^{h−1}} の sporadic conic 6-subset」に q≤32 完全国勢で回答 (q=32 d=4/8: 46128・d=6: 49569 が存在)。
+  note: '補題CN として三区分の証明骨格が conic+nucleus 型一般に一般化され、新ファミリー d=q−2 (conic XY+Z²∪nucleus P(0)・全 h で hyperoval) が追加。残務「d∉{2,2^{h−1}} の sporadic conic 6-subset」に q≤32 完全国勢で回答 (q=32 d=4/8: 46128・d=6: 49569 が存在)。'
 artifacts:
 - path: research/experiments/ag2q-conic-trace-hexagon-classification-20261130/PROOF.md
   role: proof
   note: 補題BS・定理CT6・q=4 境界の証明、検証摘要、開発バグ 3 件の開示、限界 (det6≠0 の全称証明は未主張)
 - path: research/experiments/ag2q-conic-trace-hexagon-classification-20261130/probe_k1468.py
   role: verification
-  note: 主実装 (幾何 pentagon 機構: 対角点→δ線→共有点、第一既約多項式 log/exp 表)。8 checks PASS・2 走 byte 同一 (out sha256 7cb2c612…)。約 7s。
+  note: '主実装 (幾何 pentagon 機構: 対角点→δ線→共有点、第一既約多項式 log/exp 表)。8 checks PASS・2 走 byte 同一 (out sha256 7cb2c612…)。約 7s。'
 - path: research/experiments/ag2q-conic-trace-hexagon-classification-20261130/verify_k1468.py
   role: verification
   note: 独立実装 (carryless shift-XOR 演算・Fermat 逆元・実行時探索の第二原始既約多項式 (GF(4) は x²+x+1 のみ・開示)・pentagon は純粋に conic-nucleus 機構 (Veronese RREF + polar kernel) で対角線不使用・bottom-up pivot 行列式)。4 checks ALL_OK・2 走 byte 同一 (out sha256 7c160e29…)。約 21s。
@@ -49,7 +49,7 @@ artifacts:
 - path: research/log/2026-11-30-k1468-conic-trace-hexagon-classification.md
   role: completion
   note: 経緯・検証・レジューム
-scope: PG(2,q) 標数2・q=2^h。分類主張 (定理CT6・補題BS・q=4 境界・ミラー) は全称 (手証明: Bézout・D6c・定理P・係数比較)。det6≠0 (INF 含有 hexagon) は EXHAUSTIVE q=8/16 + 標本 q≤128 の機械確認のみで全称主張しない。数値層は q≤128 (hexagon 完全列挙は q=8/16 のみ)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
+scope: 'PG(2,q) 標数2・q=2^h。分類主張 (定理CT6・補題BS・q=4 境界・ミラー) は全称 (手証明: Bézout・D6c・定理P・係数比較)。det6≠0 (INF 含有 hexagon) は EXHAUSTIVE q=8/16 + 標本 q≤128 の機械確認のみで全称主張しない。数値層は q≤128 (hexagon 完全列挙は q=8/16 のみ)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。'
 ---
 
 # K1468: d=2^{h−1} の hexagon 完全分類 (崩壊三区分)

@@ -52,6 +52,7 @@ artifacts:
   role: data
   commit: 2d10d0a86953b60b0c4fd087b8670408441a9682
   note: "engine ブロック単体 (sha256 582c93c17bcd4fa618bfb74c733c3d679e197e8749ec4bbcc8821d3a6610d5c0・K1282..K1315 chain と同一 bytes・pin bd5f22e4… を explore/verify 両機体が startup ゲートで照合)。"
+---
 - path: research/log/2026-11-25-strip-z13-min8-single-owner-note.md
   role: declaration
   commit: cd47356ea1c56c1840b3f5a86de78e2f251400af

@@ -12,7 +12,7 @@ aliases:
 relations:
 - type: related
   target: K1404
-  note: refined Grundy 決定性 (profile+childM=key C で q=11 完全決定)。本項目はその次課題を2方向で決着: (1) セカントヒストグラムは (k,M) の関数で決定性を一切追加しない (2) 位置自身の profile を使わない純 depth-2 子profile多重集合キーで q=11 の B-key 障害90位置を含む全位置が決定
+  note: 'refined Grundy 決定性 (profile+childM=key C で q=11 完全決定)。本項目はその次課題を2方向で決着: (1) セカントヒストグラムは (k,M) の関数で決定性を一切追加しない (2) 位置自身の profile を使わない純 depth-2 子profile多重集合キーで q=11 の B-key 障害90位置を含む全位置が決定'
 - type: related
   target: K1388
   note: M(S) 決定性 (q=9 は profile で分離)。本項目は q=9 の唯一の混合クラス 75 位置がセカント同質であることも示す
@@ -51,7 +51,7 @@ artifacts:
   role: certificate
   note: verify_cross.py V1..V7 fail-closed 検証 PASS (cross-engine + 出版 K1404 kit 較正)
 scope: AG(2,q) (q=5,7,9,11) の s=2 キャップゲーム錐 (三角形 F={0,1,q}) の全位置における「G(S) がどの幾何不変量キーの関数になるか」の深さの厳密化。有限全計算による主張で一般 q への外挿ではない。
-evidence: 2独立実装 (python int mask 再帰メモDP / node BigInt mask worklist BFS DP・GF演算も独立) が全キー・混合詳細・mechanism多重集合まで4盤すべて同一出力。較正: cone_size 476,720・maximal_counts・submask_work 34,688,256・max_g 3 は出版 K1388/K1404 kit と一致し、key H は K1404 key A (387クラス・7混合・1,680位置・per-class g-counts と (k,M,profile) triple 全同一)、key G は K1404 key B (318クラス・混合 {1:30,2:60} 90位置) と partition 完全一致。publish-then-execute (宣言 c7bc4e5a・事前登録値と fresh 再実行完全一致)。
+evidence: '2独立実装 (python int mask 再帰メモDP / node BigInt mask worklist BFS DP・GF演算も独立) が全キー・混合詳細・mechanism多重集合まで4盤すべて同一出力。較正: cone_size 476,720・maximal_counts・submask_work 34,688,256・max_g 3 は出版 K1388/K1404 kit と一致し、key H は K1404 key A (387クラス・7混合・1,680位置・per-class g-counts と (k,M,profile) triple 全同一)、key G は K1404 key B (318クラス・混合 {1:30,2:60} 90位置) と partition 完全一致。publish-then-execute (宣言 c7bc4e5a・事前登録値と fresh 再実行完全一致)。'
 ---
 
 # 浅い不変量と決定性の深さ (q=5,7,9,11, 有限全計算)

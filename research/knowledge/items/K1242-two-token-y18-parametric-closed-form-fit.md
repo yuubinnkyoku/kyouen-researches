@@ -33,7 +33,7 @@ relations:
   note: y=18全称検証part1/part2機械（K1244・12+2チェック・総6,934,616照合点・全bad 0・3回実行byte-identical・fail-closed 9+8種）が本項observed→proved昇格の全称証拠の正本
 - type: generalizes
   target: K0999
-  note: C1dアンカーA8u..A17uが固定z切片の出版一様閉形式をy=18行で4方照合（anchor×H_ordered×H_canonical×cand18）。z=8: K0999、12,432点中 当該掃引 bad 0。y=18全称はz=8則のy>=18行側を含む
+  note: 'C1dアンカーA8u..A17uが固定z切片の出版一様閉形式をy=18行で4方照合（anchor×H_ordered×H_canonical×cand18）。z=8: K0999、12,432点中 当該掃引 bad 0。y=18全称はz=8則のy>=18行側を含む'
 - type: generalizes
   target: K1001
   note: C1dアンカーのz=9一様閉形式K1001のy=18行4方照合 bad 0（同上掃引・1,974点）

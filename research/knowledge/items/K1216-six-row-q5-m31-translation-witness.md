@@ -56,7 +56,7 @@ solution:
   verification: [independent-enumeration]
   certificate: witness座標（3系統独立検証器がすべて safe+maximal PASS・tamper/5同行は全系統 FAIL・出版 L2 6×30 witness は同経路で WITNESS_OK 再現・2回実行 byte 一致）
   independent_check: 異なる数学的原理（整数正準曲線鍵・行列式ゼロ判定・Fraction 円方程式）による3系統の一致
-  note: 下界更新のみ（M_{6,5}∈[32,658]・上界 T=658 は K0806 代入で不変・mwq_stabilization.csv は K1201 前例により不変）。t2 targeted-completeness の帰着（unblocked target の covering curve は必ず D(u) 上の add を持つ）は実験 README に明記。6×32 編集近傍陰性は公開プール配置相対の限定スコープであり不在主張ではない。衝突確認: K1216 は 2026-11-22T01:33Z HEAD `2b7b4db` 時点で未使用。
+  note: '下界更新のみ（M_{6,5}∈[32,658]・上界 T=658 は K0806 代入で不変・mwq_stabilization.csv は K1201 前例により不変）。t2 targeted-completeness の帰着（unblocked target の covering curve は必ず D(u) 上の add を持つ）は実験 README に明記。6×32 編集近傍陰性は公開プール配置相対の限定スコープであり不在主張ではない。衝突確認: K1216 は 2026-11-22T01:33Z HEAD `2b7b4db` 時点で未使用。'
 ---
 
 # (6,5) 6×31 witness の構成と下界更新（2026-11-22）

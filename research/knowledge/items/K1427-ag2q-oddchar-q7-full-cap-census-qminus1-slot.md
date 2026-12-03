@@ -10,7 +10,7 @@ aliases:
 - Theorem B (odd q>=7): incomplete size-(q-1) caps are exactly proper subsets of conic cuts (parabola cut minus 1, external cut minus 2); complete = secant cuts (u=2) plus non-conic caps
 - q=7 size-6 slot partition into 4 families with exact (u,complete) correspondence: E6 172872 (u0 incomplete), P6 16464 (u1 incomplete), S6 8232 (u2 complete), NC 263424 (u0 complete, new dominant family)
 - q=5 boundary: all 6500 size-4 caps are conic-contained, none complete
-- Theorem C (odd q>=7): closed-form counts of conic-contained size-(q-1) caps: E=(q+1)q^4(q-1)^2/4, P=(q+1)q^3(q-1), S=(q+1)q^3(q-1)/2; incomplete total = (q+1)q^3(q-1)(q^2-q+4)/4 (q=7: 189336 exhaustive match)
+- 'Theorem C (odd q>=7): closed-form counts of conic-contained size-(q-1) caps: E=(q+1)q^4(q-1)^2/4, P=(q+1)q^3(q-1), S=(q+1)q^3(q-1)/2; incomplete total = (q+1)q^3(q-1)(q^2-q+4)/4 (q=7: 189336 exhaustive match)'
 relations:
 - type: depends_on
   target: K1422

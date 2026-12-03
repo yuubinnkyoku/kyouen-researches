@@ -11,13 +11,13 @@ aliases:
 relations:
 - type: resolves
   target: K1441
-  note: 予想D「regular external chart 平行四辺形存在 ⟺ h 奇数」を証明で解決。K1441 の出版値 (q=8: 3, q=32: 11) と完全一致。
+  note: '予想D「regular external chart 平行四辺形存在 ⟺ h 奇数」を証明で解決。K1441 の出版値 (q=8: 3, q=32: 11) と完全一致。'
 - type: extends
   target: K1440
-  note: external chart (hinf=0) の平行四辺形構造の完全決定。max_u(4) の細胞 (q=64: 60, q=128: 126) を追加。
+  note: 'external chart (hinf=0) の平行四辺形構造の完全決定。max_u(4) の細胞 (q=64: 60, q=128: 126) を追加。'
 - type: related
   target: K1441
-  note: L1 (決定方向数3 ⟺ 平行四辺形) と接続: h 偶数の regular external では平行四辺形なし ⟹ max_u(4)=q+1−min…の 2t−3 側に寄与。
+  note: 'L1 (決定方向数3 ⟺ 平行四辺形) と接続: h 偶数の regular external では平行四辺形なし ⟹ max_u(4)=q+1−min…の 2t−3 側に寄与。'
 artifacts:
 - path: research/experiments/ag2q-regular-external-parallelogram-classification-20261130/PROOF.md
   role: proof
@@ -37,7 +37,7 @@ artifacts:
   role: reproduce
   note: FRESH-RUN OK (probe 再生成 JSON 同一 + verifier ALL OK)
 scope: 定理は正規形 (conic+nucleus) hyperoval の external chart に限る。他の hyperoval (LS・monomial) への拡張は残務 (内部チャート (hinf=2) の分類は K1443 で解決)。max_u(4) の q=64:60・q=128:126 は有限実測 (bookkeeping) で全称主張ではない。ψ 軌道の σ 全列挙は q≤2048、ブルートフォースは q≤128。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費・nodes/wall は bookkeeping。
-evidence: 宣言 56e37a8e (HEAD pin 7ff06deb・事前登録表 q=2..2048・宣言前 draft/probe 実行の開示つき) → kit 9fb312dd (7 files) → 完了log + 本 item。probe 2 走 byte 一致・独立 verifier 56/56 ALL_OK (2 走 byte 同一)・fresh_run 再実行 JSON byte 同一・宣言の事前登録表と実測の偏差ゼロ・K1441 出版値 (q=8: 3, q=32: 11, q=64: 0) と完全一致。
+evidence: '宣言 56e37a8e (HEAD pin 7ff06deb・事前登録表 q=2..2048・宣言前 draft/probe 実行の開示つき) → kit 9fb312dd (7 files) → 完了log + 本 item。probe 2 走 byte 一致・独立 verifier 56/56 ALL_OK (2 走 byte 同一)・fresh_run 再実行 JSON byte 同一・宣言の事前登録表と実測の偏差ゼロ・K1441 出版値 (q=8: 3, q=32: 11, q=64: 0) と完全一致。'
 ---
 
 # K1442: 正規形 external chart 平行四辺形の完全分類

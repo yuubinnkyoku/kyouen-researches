@@ -29,7 +29,7 @@ relations:
   note: 定理V (2^i の hyperoval 条件 gcd(i,h)=1) の外側の d=q−2 が全 h で hyperoval であることを発見 (conic+nucleus 表示による証明)。q=64 で有効な 2^i が d∈{2,32} のみ (gcd(i,6)=1 は i∈{1,5}) であることと整合 (国勢も CN 行のみ)。
 - type: extended_by
   target: K1472
-  note: 残務「sporadic の閉形式理論」に回答: (32,4) の k=8 家族はアフィン 3-flat (定理F・155 部分空間×4 coset=620)、全 bin の軌道構造を系DIV31 で確定 (704/32/20・528/33/30 の自由 31 軌道)。d=6 (Segre) の k=8 は未分類のまま残る。上界 |C∩M_d|≤2d+2 の視察は命題V として厳密化。
+  note: '残務「sporadic の閉形式理論」に回答: (32,4) の k=8 家族はアフィン 3-flat (定理F・155 部分空間×4 coset=620)、全 bin の軌道構造を系DIV31 で確定 (704/32/20・528/33/30 の自由 31 軌道)。d=6 (Segre) の k=8 は未分類のまま残る。上界 |C∩M_d|≤2d+2 の視察は命題V として厳密化。'
 artifacts:
 - path: research/experiments/ag2q-conic-6subset-census-monomial-20261130/PROOF.md
   role: proof
@@ -49,7 +49,7 @@ artifacts:
 - path: research/log/2026-11-30-k1469-conic-6subset-census-monomial.md
   role: completion
   note: 経緯 (「sporadic なし」の誤予想が整数加算バグの修正で反例として発見に転じた経過)・検証・レジューム
-scope: PG(2,q) 標数2・q=2^h。補題CN・定理CN3・命題M は全称 (手証明: Bézout・D6c・定理P・conic+nucleus)。国勢調査は EXHAUSTIVE q≤32 (CN 行の conic 同定・sporadic 行の正確な計数)・q=64 は標本 (有効 d∈{2,32} のみで CN 行のみ)。q=128 は未実施 (開放)。q=32 sporadic 総数の退化 hexagon 解釈は D6c 経由 (直接 pentagon 列挙は未実施)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
+scope: 'PG(2,q) 標数2・q=2^h。補題CN・定理CN3・命題M は全称 (手証明: Bézout・D6c・定理P・conic+nucleus)。国勢調査は EXHAUSTIVE q≤32 (CN 行の conic 同定・sporadic 行の正確な計数)・q=64 は標本 (有効 d∈{2,32} のみで CN 行のみ)。q=128 は未実施 (開放)。q=32 sporadic 総数の退化 hexagon 解釈は D6c 経由 (直接 pentagon 列挙は未実施)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。'
 ---
 
 # K1469: M_d の conic 6-subset 国勢調査

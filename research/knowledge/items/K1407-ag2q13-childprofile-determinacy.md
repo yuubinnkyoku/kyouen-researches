@@ -41,7 +41,7 @@ artifacts:
   note: 事前登録宣言 (publish-then-execute・fresh再実行と完全一致)
 - path: research/experiments/ag2q13-childprofile-determinacy-20261128/out/deg13.json
   role: data
-  note: アドオン: 縮退「全子同一profile」掃引 q=5..13 (q<=11 は k 衝突 0・q13 はちょうど2群が初衝突)
+  note: 'アドオン: 縮退「全子同一profile」掃引 q=5..13 (q<=11 は k 衝突 0・q13 はちょうど2群が初衝突)'
 scope: AG(2,q) (q=5,7,9,11,13) の s=2 キャップゲーム錐 (F={0,1,q}) 全位置における浅い不変量キー族の決定性の q=13 検査。有限全計算による主張で一般 q への外挿ではない。
 evidence: 単一実装C (zig cc 0.13.0 pin) が q=5,7,9,11 で出版 K1405 kit (py/node) の12キー全項目と完全一致較正。q=13 は cone_size 10,845,290・signature_g 93クラス・positions_by_k_g・mixed_signatures 33 が出版 q13 スペクトラム kit node2 出力と完全一致。profile は割り算漸化式 (Σ_p profile(S+p)[t] = (t−k)·profile(S)[t]) で計算し、出版サブマスク全列挙法 (139,215,232 lookups) の in-place 減算で全位置 0 違反・非整除 0 (fail-closed)。sechist 閉形式 (hist[2]=C(k,2), hist[1]=k(q+1)−2C(k,2)) は q≤11 全位置で直線掃引と一致。publish-then-execute (宣言 d9e51f97・事前登録値と fresh 2連続実行が byte-identical)。
 ---

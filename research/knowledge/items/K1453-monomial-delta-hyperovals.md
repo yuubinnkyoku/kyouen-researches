@@ -1,3 +1,4 @@
+---
 id: K1453
 title: "単項式超楕円 M_d の対角線 δ(S): 定理A′ (全カテゴリ閉形式)、定理V′ (任意4-arc で S∩δ(S)=∅)、定理B (ミラー M_{2^i}=τ(M_{2^{h−i}}))、定理P2 (擬並進 par2 全単射)、q≤128 全数列挙 [PROVEN+EXHAUSTIVE]"
 kind: proposition
@@ -36,3 +37,4 @@ artifacts:
 - path: research/experiments/ag2q-monomial-delta-20261130/verify_monomial_delta.py
   role: verification
   note: 独立検証器 (2番目既約多項式探索・ガウス消去対角点・δ=X×Zp・GF(16)⁴/GF(32)³/GF(64)³/GF(128)² 全点評価) 58チェック。out/verify_monomial_delta.json。2走 byte 同一。
+---

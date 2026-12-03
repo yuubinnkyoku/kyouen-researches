@@ -18,7 +18,7 @@ relations:
   note: seed。cand21初稿は出版cand19（K1243 proved・全称確定）のY=19→21機械翻訳（Y定数・in_T21/in_P21/cand21/b21 rename・docstring・行内コメント値の再計算のみでコード本体は全式Y式で1行も変わらず・逆renameが出版cand19コード本体とbyte同一になることを両方向で機械検証）で生成し、probe 112,530点に一発一致。証明済みseed外挿は3連続目（cand11→13〔K1143 proved当时〕・cand18→20〔K1242 proved〕・cand19→21）
 - type: extends
   target: K1246
-  note: 隣接偶数y族（y=20・observed→proved済み・2トークン族の全称y=1..20完結）の次の族（第21族・奇数y型）。対比データ点としてpin mod-4クラス交代（y=19: 3/1・y=20: 0/2・y=21: 1/3）・box外pin個数系列（y=20の2+2→y=21の3+2）・k=Y census偶奇形状分離（y=20の4行→y=21の3行）・band下端系列42→44。y=21全称段階のB子は出版cand20の逐語転写（x=21合流子{20,21}≡{21,20}でy=20族x=21行と同一状態）であり、本項の昇格でB子逐語連鎖はcand9..cand20に拡大・証明済みB子使用はcand10/cand12..cand20。マージ命題は本項でy=1..21に全称拡大
+  note: '隣接偶数y族（y=20・observed→proved済み・2トークン族の全称y=1..20完結）の次の族（第21族・奇数y型）。対比データ点としてpin mod-4クラス交代（y=19: 3/1・y=20: 0/2・y=21: 1/3）・box外pin個数系列（y=20の2+2→y=21の3+2）・k=Y census偶奇形状分離（y=20の4行→y=21の3行）・band下端系列42→44。y=21全称段階のB子は出版cand20の逐語転写（x=21合流子{20,21}≡{21,20}でy=20族x=21行と同一状態）であり、本項の昇格でB子逐語連鎖はcand9..cand20に拡大・証明済みB子使用はcand10/cand12..cand20。マージ命題は本項でy=1..21に全称拡大'
 - type: extends
   target: K1240
   note: 奇数y族3行k=Y census形状の第3データ点（y=17 {16,17,17}・y=19 {18,19,19}・y=21 {20,21,21}・奇数y族式z-odd I行k=floor((d+3y+1)/4)のペア反復th・z-odd base同式・偶z I行k=floor((d+3y-1)/4)・band_base/band_int分離・tail x偶行のy=21 fit level継続観測）
@@ -33,7 +33,7 @@ relations:
   note: y=21全称検証機械（K1255・単一機体14チェック・総6,952,761照合点・全bad 0・4実行byte-identical・fail-closed 12種全捕捉・第2実行による独立再現と出版bytes第二ホストbyte再現）が本項observed→proved昇格の全称証拠の正本
 - type: generalizes
   target: K0999
-  note: C1dアンカーA8u..A17uが固定z切片の出版一様閉形式をy=21行で4方照合（anchor×H_ordered×H_canonical×cand21）。z=8: K0999、preflight・機内掃引ともbad 0。y=21全称はz=8則のy>=21行側を含む
+  note: 'C1dアンカーA8u..A17uが固定z切片の出版一様閉形式をy=21行で4方照合（anchor×H_ordered×H_canonical×cand21）。z=8: K0999、preflight・機内掃引ともbad 0。y=21全称はz=8則のy>=21行側を含む'
 - type: generalizes
   target: K1001
   note: C1dアンカーのz=9一様閉形式K1001のy=21行4方照合 bad 0

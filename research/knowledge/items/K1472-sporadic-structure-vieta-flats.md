@@ -15,7 +15,7 @@ aliases:
 relations:
 - type: extends
   target: K1469
-  note: K1469 §5 残務「sporadic 23436/18321 conic の閉形式理論」に回答: k=8 家族 (d=4/8) はアフィン 3-flat として完全分類 (定理F)、全 bin の軌道構造を確定 (系DIV31: 704/32/20 と 528/33/30 の λ-軌道・Frobenius 併合 4/6 軌道)。d=6 (Segre) の k=8 (930) は未分類のまま開放。
+  note: 'K1469 §5 残務「sporadic 23436/18321 conic の閉形式理論」に回答: k=8 家族 (d=4/8) はアフィン 3-flat として完全分類 (定理F)、全 bin の軌道構造を確定 (系DIV31: 704/32/20 と 528/33/30 の λ-軌道・Frobenius 併合 4/6 軌道)。d=6 (Segre) の k=8 (930) は未分類のまま開放。'
 - type: depends_on
   target: K1469
   note: 国勢データ (k-ヒストグラム・conic key) の再現 (S1/V1/V2) を全構造解析の入力として使用。上界 |C∩M_d|≤2d+2 の視察を命題V として厳密化 (双射の証明)。

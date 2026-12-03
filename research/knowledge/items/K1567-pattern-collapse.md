@@ -26,7 +26,7 @@ relations:
     note: "splitD(k) = {d ≥ 2: ∃(a,b), ad+b=k, b ∈ {0,1,2}} の分割規則は universal Fix_k 分割式（ad+b=k）に由来。L(k) が k=4..16 の全 published 値と一致することで規則を確認。"
   - type: related
     target: K1542
-    note: "nsD(k) = {d ≥ 2: d \| k}・GSPLIT の ε = 2[2d\|p∓1]−1 倍の構造を引用。GSPLIT パターンの 5 状態模型（A±/B±・符号は r mod 2d）は ε 構造の直接の翻訳。"
+    note: "nsD(k) = {d ≥ 2: d \\| k}・GSPLIT の ε = 2[2d\\|p∓1]−1 倍の構造を引用。GSPLIT パターンの 5 状態模型（A±/B±・符号は r mod 2d）は ε 構造の直接の翻訳。"
   - type: extended_by
     target: K1568
     note: "k=17..20 の条件付き予測 16 値（周期 8 + 崩壊 8）が多項式エンジンによる厳密導出で全項目的中し、確定値に昇格。単射性と merge（A_k = B_k・項別商 8/17・1/6・9/19・1/5）の機械検証範囲が k=4..20（崩壊数・周期ともに計 68 値）に拡大。k=19 の半減 2907 は第4 parity 事例として、崩壊 12 は k=11 と同型として、ともに予言どおり確認。"

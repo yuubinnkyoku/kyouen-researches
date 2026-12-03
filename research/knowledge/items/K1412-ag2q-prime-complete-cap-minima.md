@@ -50,5 +50,6 @@ artifacts:
   role: certificate
   note: 完了 log (fresh 再実行 2x FRESH-RUN-OK・開示)
 scope: AG(2,q) q 素数のみ (7,11,13 厳密; 17,19 は境界のみ)。素数冪には本ツールを不適用。
+---
 完全 cap = 極大 cap (addable <=> unattacked)。点 id は ecc/verifier で i=y*q+x、SA 内部は i=x*q+y (転置は線形自己同型)。
 evidence: publish-then-execute (宣言 98c8be28, kit 4ac73cc0, 完了log+本項目)。ecc は宣言前 scratch と出版後 fresh の両方で同一結果。

@@ -30,13 +30,13 @@ artifacts:
   note: 定義再検証 + AGL(2,q) 軌道完全分割
 - path: research/experiments/min-double-blocking-structure-q7-20261128/scripts/canonical_construction.py
   role: proof
-  note: 一般構成 (char 2: 3q-2 / 奇素域: 3q-1) の全q機械検証
+  note: '一般構成 (char 2: 3q-2 / 奇素域: 3q-1) の全q機械検証'
 - path: research/experiments/min-double-blocking-structure-q7-20261128/scripts/triangle_construction.py
   role: proof
   note: 反並行線3本共有点 ⟺ char 2 補題の正準座標証明スケッチと全三角形機械確認
 - path: research/experiments/min-double-blocking-structure-q7-20261128/out/
   role: data
-  note: boards.json, calibration, ag7_k*.txt, classify_*.json, canonical_construction.json, open_cnf/*.cnf (sha256先頭8桁: ag7_k19_A5 0616d483/A6 f5949a89/A7 e5d479fa/A8 75c9929b/pg7_k20_A 19abb8ba/B d901367d)
+  note: 'boards.json, calibration, ag7_k*.txt, classify_*.json, canonical_construction.json, open_cnf/*.cnf (sha256先頭8桁: ag7_k19_A5 0616d483/A6 f5949a89/A7 e5d479fa/A8 75c9929b/pg7_k20_A 19abb8ba/B d901367d)'
 - path: research/log/2026-11-28-min-double-blocking-structure-q7.md
   role: log
   note: 実行・検証・開示・non-claims・リジューム候補

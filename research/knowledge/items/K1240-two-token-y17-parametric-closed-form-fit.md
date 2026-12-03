@@ -24,7 +24,7 @@ relations:
   note: y=11族の奇数y型比較対象（th=2k+1ペア反復型・x偶行のtail・pin行数(y±1)/2系列の基点）。y=17でpin行数は奇z 9行・偶z 8行に到達（4点目）
 - type: depends_on
   target: K1238
-  note: 偶数y統一テンプレート機械検証の陰性対照知見（テンプレートは偶y特化・y=17は非適用）と整合: 本fitのseedは奇数y系列（cand13/cand15系列テンプレート）で、単一Yパラメトリック奇数yコードがy=13/15/17で再生するかは本fitの一致が新データ点
+  note: '偶数y統一テンプレート機械検証の陰性対照知見（テンプレートは偶y特化・y=17は非適用）と整合: 本fitのseedは奇数y系列（cand13/cand15系列テンプレート）で、単一Yパラメトリック奇数yコードがy=13/15/17で再生するかは本fitの一致が新データ点'
 - type: depends_on
   target: K1241
   note: 全称証明part1（正本検証器12チェック・overall PASS 6,343,825点・3回byte-identical・転写二重正本検証・fail-closed）とpart2（昇格段階・C1d事前検証+census第三実装C11r・14チェック6,926,065点）の機関記録。同一単一オーナー宣言 b099a974（+幾何訂正amendment 03ca97ad）配下の工程

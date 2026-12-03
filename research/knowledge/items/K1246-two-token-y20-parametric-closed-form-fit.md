@@ -33,7 +33,7 @@ relations:
   note: y=20全称検証機械（K1249・単一機体14チェック・総6,947,960照合点・全bad 0・4実行byte-identical・fail-closed 12種全捕捉）が本項observed→proved昇格の全称証拠の正本
 - type: generalizes
   target: K0999
-  note: C1dアンカーA8u..A17uが固定z切片の出版一様閉形式をy=20行で4方照合（anchor×H_ordered×H_canonical×cand20）。z=8: K0999、preflight・機内掃引ともbad 0。y=20全称はz=8則のy>=20行側を含む
+  note: 'C1dアンカーA8u..A17uが固定z切片の出版一様閉形式をy=20行で4方照合（anchor×H_ordered×H_canonical×cand20）。z=8: K0999、preflight・機内掃引ともbad 0。y=20全称はz=8則のy>=20行側を含む'
 - type: generalizes
   target: K1001
   note: C1dアンカーのz=9一様閉形式K1001のy=20行4方照合 bad 0

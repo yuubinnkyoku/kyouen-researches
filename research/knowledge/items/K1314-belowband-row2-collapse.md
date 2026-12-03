@@ -37,13 +37,14 @@ artifacts:
   note: 単一オーナー宣言ノート（出版 7e597ba0・単一 commit・sha256 37e71df6…）。§1 主張（T-BB2/L-2/PB2/L-BR2/L-0・typed 子恒等式・系 A–C・k≥z+n−4 完全確定の意味）・§2 手証明全文（2.1 型付き子の D 座標代数と存在補題 E1–E4・2.2 L-0・2.3 L-BR2 の公刊閉形式スライス直導・2.4 PB2 領域代数・2.5 L-2 領域代数〔3 領域+2 境界+床・PB2 インターフェース縁〕・2.6 T-BB2 generic 5 行 mex 表+族 F1–F5 直接計算・2.7 単一 R 強帰納の組み立て・2.8 系 A/B/C 導出・2.9 n=2 面と公刊則との接続）・§3 凍結探索 WA..WG（多値セル (−1,−3),(−1,−2) の特定・typed closure 5,007 等）・§4 機体宣言（14 電池 40,513 点・変異表 15 種・predry sha 4c2102c6…）・§4.5 主張の区別・§5 open 登録（O-BBL3/O-DB3/plane 0 vs plane ≥1 界面）・§6 honest 経緯（凍結前 engine ブロック provenance コメント省略による起動 sha ゲート fail の修正記録・草稿 w1..w6 の発見経緯・手計算 spot-check 約 25 点）。
 - path: research/experiments/belowband-row2-20261125/
   role: machine
-  note: 実験キット一式（出版 6a324217/3a8f0373/620265ee/eaa349c9・成果物 f62a02a3/80987915/c617fb74/fc1ab849/119638fe/b32413b3）: README.md・verify_k1314.py（sha 94cef643…・engine pin bd5f22e4… startup ゲート内蔵）・engine_block.py（582c93c1…・K1282..K1313 chain と同一 bytes）・explore_k1314.py/.out（6e95ac4b…/197ca679…・WA..WG 凍結正本）・predry 4 走（+.info・byte-identical 4c2102c6…）+ 公式監査成果物（output/official_run1-4.out+.info・tamper レコード 15・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 24 files・自己除外）。成果物 fetch-back 25/25 byte 一致（FNV-1a 64 照合・rate limit 2 件は再試行で解消）。
+  note: '実験キット一式（出版 6a324217/3a8f0373/620265ee/eaa349c9・成果物 f62a02a3/80987915/c617fb74/fc1ab849/119638fe/b32413b3）: README.md・verify_k1314.py（sha 94cef643…・engine pin bd5f22e4… startup ゲート内蔵）・engine_block.py（582c93c1…・K1282..K1313 chain と同一 bytes）・explore_k1314.py/.out（6e95ac4b…/197ca679…・WA..WG 凍結正本）・predry 4 走（+.info・byte-identical 4c2102c6…）+ 公式監査成果物（output/official_run1-4.out+.info・tamper レコード 15・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 24 files・自己除外）。成果物 fetch-back 25/25 byte 一致（FNV-1a 64 照合・rate limit 2 件は再試行で解消）。'
 - path: research/log/2026-11-25-belowband-row2-collapse.md
   role: report
   note: 実行 log（chain 7e597ba0→6a324217→3a8f0373→620265ee→eaa349c9→f62a02a3→80987915/c617fb74/fc1ab849/119638fe→b32413b3・公式 4 走・変異電池 15 種実測表・主張区分の再掲・次課題 k=z+n−5 行 census・統一予想 U・plane 摺り合わせ観測）。
 
 ## 概要
 
+---
 公刊 tail (K1312)・境界行 (K1311)・頂行 (K1313) に続き、**下帯の第2行** k=z+n−4 を
 全多重集合について全称確定した (K1138 エンジン座標):
 

@@ -86,7 +86,7 @@ artifacts:
   note: box外spot 32,017点bad 0＋merge回帰15,336比較0＋tail raw回帰84点0（約92秒・LRU cap 1.5M決定的退避・深行選択の初期誤りと修正の誠実記録つき）
 - path: research/experiments/vertical-fiber-two-token-y14-parametric-allz-fit-20261122/make_audit_y14.py
   role: verifier
-  note: 決定的audit生成器（fail-closed: mismatch/overlap/tail_bad/mg_bad/偶z対角値1/pin格子観測が非ゼロならauditを書かない・2回実行byte-identical）
+  note: '決定的audit生成器（fail-closed: mismatch/overlap/tail_bad/mg_bad/偶z対角値1/pin格子観測が非ゼロならauditを書かない・2回実行byte-identical）'
 - path: research/experiments/vertical-fiber-two-token-y14-parametric-allz-fit-20261122/output/audit.json
   role: data
   note: fit監査正本（自己文書化・probe/spot/merge/tail数値・sha256ピン・事前宣言commit e3a856ad記録）

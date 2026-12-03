@@ -31,13 +31,14 @@ artifacts:
   note: 単一オーナー宣言ノート (出版 chain 0c8f5873→881d8b42→66916e87・K1313 空きを commit 検索で確認後単一 commit・fetch-back byte 一致 sha256 137a9711…)。§1 主張 (T-BB/L-BR1/typed 子)・§2 手証明全文 (2.1 L-BR1 スライス・2.2 typed 子の u-座標代数・存在補題・2.3 六区域 mex U1/U2/H/I1/I2・2.4 単一 R 強帰納・2.5 n=2 縮退と公刊系)・§3 凍結探索 X1..X10・§4 機体宣言 (12 電池 28,024 点・変異表 13 種・predry sha a634658c…)・§4.5 主張の区別・§5 open 登録 (O-BBL2・O-DB2 接続更新・K0832 conjecture A/C 照合課題)・§6 honest 経緯 (D12 減量前 OOM・宣言プレースホルダ出版インシデントの記録含む)。
 - path: research/experiments/belowband-toprow-20261125/
   role: machine
-  note: 実験キット一式 (出版 ab9e4f05・成果物 afeccb95): README.md・verify_k1313.py (sha 9fd5535d…・engine pin bd5f22e4… startup ゲート内蔵)・engine_block.py (582c93c1…・K1282..K1312 chain と同一 bytes)・explore_k1313.py/.out (d4d727a8…/5ce1ec3a…・X1..X10 凍結正本)・predry 4 走 (+.info・byte-identical a634658c…) + 公式監査成果物 (output/official_run1-4.out+.info・tamper レコード 13・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 22 行)。fetch-back kit 13/13 + 成果物 23/23 byte 一致。
+  note: '実験キット一式 (出版 ab9e4f05・成果物 afeccb95): README.md・verify_k1313.py (sha 9fd5535d…・engine pin bd5f22e4… startup ゲート内蔵)・engine_block.py (582c93c1…・K1282..K1312 chain と同一 bytes)・explore_k1313.py/.out (d4d727a8…/5ce1ec3a…・X1..X10 凍結正本)・predry 4 走 (+.info・byte-identical a634658c…) + 公式監査成果物 (output/official_run1-4.out+.info・tamper レコード 13・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 22 行)。fetch-back kit 13/13 + 成果物 23/23 byte 一致。'
 - path: research/log/2026-11-25-belowband-toprow-collapse.md
   role: report
   note: 実行 log (chain 0c8f5873→881d8b42→66916e87→ab9e4f05→afeccb95・プレースホルダ出版インシデントと修復の記録・fetch-back 照合・公式 4 走・変異電池 13 種実測表・主張区分の再掲・次課題下帯深層)。
 
 ## 概要
 
+---
 公刊 tail 系 (K1312)・境界行 (K1311) に続き、**下帯の頂行** k=z+n−3 を全多重集合・
 全 n≥2 について全称確定した (K1138 エンジン座標):
 

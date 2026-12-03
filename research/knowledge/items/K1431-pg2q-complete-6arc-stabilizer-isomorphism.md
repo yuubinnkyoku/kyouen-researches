@@ -31,7 +31,7 @@ artifacts:
   role: data
   note: 11ファイルsha256ピン・fetch-back byte-exact
 scope: 列挙・census・推移性・正規部分群・frame-incidence は q=9/q=8 の有限全数 [EXHAUSTIVE]。「位数60の単純群はA5」「位数24でV4・A4が正規で商S3の群はS4」は標準定理の引用 (本キットでは再証明しない)。K1430 の 707,616個・単一軌道・位数60 は出版前提 (orbit-stabilizer 整数除算と frame-incidence で整合再確認)。一般qの完全6-arc安定化群の型は未決定。
-evidence: 二重独立実装 (表算術GF+13未知数線形系 vs 桁ごと多項式環+Cramer随伴構成) 全数値一致。行列計数 (K1430 setwise_stab_order) とも一致 (60/60・24/24)。較正: K1430出版 pg9_single_orbit.json 6-arc リスト集合一致。3回実行 byte-identical・14+6 checks ALL PASS・宣言 (5e6df2e2) からの偏差ゼロ。kit fetch-back 11/11 byte-exact。
+evidence: '二重独立実装 (表算術GF+13未知数線形系 vs 桁ごと多項式環+Cramer随伴構成) 全数値一致。行列計数 (K1430 setwise_stab_order) とも一致 (60/60・24/24)。較正: K1430出版 pg9_single_orbit.json 6-arc リスト集合一致。3回実行 byte-identical・14+6 checks ALL PASS・宣言 (5e6df2e2) からの偏差ゼロ。kit fetch-back 11/11 byte-exact。'
 ---
 
 # PG(2,9) 完全6-arc 安定化群の同型類型 (A5) と PG(2,8) (S4)

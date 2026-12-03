@@ -18,7 +18,7 @@ relations:
   note: 5-arc の一意 conic (補題N1)、pentagon 共有点 = conic nucleus (定理P)、H 内 conic 分類に依拠。いずれも全称証明済み。
 - type: related
   target: K1453
-  note: 単項式超楕円 M_d の 5-subset (conic 非内接型) は定理D6c の「conic 外」側に落ち、6-subset の退化条件は M_d 内では同値のまま適用可能 (残務: M_d 内 6-subset の D6 退化の記述)。
+  note: '単項式超楕円 M_d の 5-subset (conic 非内接型) は定理D6c の「conic 外」側に落ち、6-subset の退化条件は M_d 内では同値のまま適用可能 (残務: M_d 内 6-subset の D6 退化の記述)。'
 artifacts:
 - path: research/experiments/ag2q-d6-conic-equivalence-20261130/PROOF.md
   role: proof

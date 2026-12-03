@@ -56,6 +56,7 @@ artifacts:
   role: certificate
   note: 28 エントリ + 自己 sha 1ef440b7 (fetch-back 13/13 byte-identical)
 scope: AG(2,q) (q=4,5,8,9,16 厳密, q=32 は境界のみ)。点 id = y*q+x。完全 cap = 極大 cap。
+---
 補題 A/B/C は全 q に適用できる形で証明。q16 k=8 の不存在は有限網羅 (q16 に限定)。
 evidence: publish-then-execute (宣言 c33071e5, kit c998ea33→amendment ed0a4ee5)。
 3 独立実装が全 witness の cap 性・完全性・方向被覆で完全一致。bb 較正連鎖

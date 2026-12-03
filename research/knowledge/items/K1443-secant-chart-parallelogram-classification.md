@@ -18,7 +18,7 @@ relations:
   note: チャート一般論 (hinf 区分) の内部側 (hinf=2) の平行四辺形構造を完全決定。|ℓ∞∩H|∈{0,2} につき正規形 H の全チャートクラスの平行四辺形分類は external (K1442) + 本項で完結。
 - type: related
   target: K1441
-  note: K1441 は external 側の max_u(t) 表。本項は内部側の t=4 セル (tangent: 全 h で平行四辺形あり max_u(4)=q−2、secant: h 依存) を与える。
+  note: 'K1441 は external 側の max_u(t) 表。本項は内部側の t=4 セル (tangent: 全 h で平行四辺形あり max_u(4)=q−2、secant: h 依存) を与える。'
 - type: related
   target: K1437
   note: 同一の u(S)=決定方向数 の定義体系。内部チャートでは ℓ∞∩H の 2 点は決して secant 方向にならない (3 点共線排除・機械検証済み)。
