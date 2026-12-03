@@ -68,7 +68,7 @@ search, not a relaxation separator.
 | path | role |
 |---|---|
 | `scripts/w37geom.py` | exact `W(3,q)` model: points, isotropic lines, polar lines (point numbering identical to `w37-k53-20261202/independent_audit101/geom.py`) |
-| `scripts/verify_polar_pair.py` | replays the stored witnesses at `q=5,7` and checks Theorem PP, the profile symmetry and the two closed forms |
+| `scripts/verify_polar_pair.py` | replays the stored witnesses at `q=5,7` and checks the local plane identity `(2.1)` (the proof's only hypothesis), Theorem PP, the profile symmetry and the two closed forms |
 | `scripts/target_profile.py` | closed forms for every `m` at `q=7`; the residual linear system at `m=3` |
 | `output/verify_polar_pair.json` | machine-check transcript (`ALL CHECKS PASS`) |
 | `output/target_profile.json` | the profile a hypothetical 3-ovoid of `W(3,7)` must have |

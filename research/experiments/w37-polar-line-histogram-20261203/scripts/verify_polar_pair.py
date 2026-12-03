@@ -69,6 +69,20 @@ def check(q, m, S, pts, iso, pol, pairs):
     )
     row["max_polar_intersection"] = max([j for j, c in enumerate(n) if c] or [0])
     row["max_le_2m"] = row["max_polar_intersection"] <= 2 * m
+    # (2.1) of PROOF.md, the only hypothesis the proof uses: the polar plane of x is
+    # covered by the q+1 isotropic lines through x, so |S & x^perp| = (q+1)m - q[x in S].
+    bad = 0
+    for x in range(len(pts)):
+        if x not in S:
+            continue
+        plane = set()
+        for L in iso:
+            if x in L:
+                plane |= set(L)
+        if len(plane & S) != (q + 1) * m - q:
+            bad += 1
+    row["plane_identity_failures"] = bad
+    row["plane_identity_ok"] = bad == 0
     return row
 
 
@@ -104,12 +118,13 @@ def main():
         print(f"  q={q} m={m}: |S|={row['size']} iso_ok={row['iso_ok']} "
               f"pair_sums={row['pair_sums']} theorem={row['theorem_holds']} "
               f"n_j={row['n_j']} sym={row['symmetry_n_j_eq_n_2m_minus_j']} "
-              f"maxj={row['max_polar_intersection']}", flush=True)
+              f"maxj={row['max_polar_intersection']} "
+              f"plane_id_failures={row['plane_identity_failures']}", flush=True)
 
     out = HERE.parent / "output/verify_polar_pair.json"
     out.write_text(json.dumps(report, indent=1), encoding="utf-8")
     ok = all(r["iso_ok"] and r["theorem_holds"] and r["symmetry_n_j_eq_n_2m_minus_j"]
-             and r["max_le_2m"] for r in report["checks"])
+             and r["max_le_2m"] and r["plane_identity_ok"] for r in report["checks"])
     print("ALL CHECKS PASS" if ok else "FAILURE", "->", out)
     return 0 if ok else 1
 
