@@ -1,0 +1,28 @@
+# w107 Theorem D6: dead6 <=> flag2 ∨ killer6 ∨ collision{5,13};
+# pattern form: flag2 ∨ tw2(A4/A8) ∨ tw3(A3) ∨ tw7(A7) ∨ tw5(A5∧B5∧5|k) ∨ tw13(A13∧B13∧13|k) ∨ 3slk-killer;
+# monotonicity dead2=>dead6 ∧ dead3=>dead6 (sixth ⊆ QR ∩ cubes); B6 rules verified brute-force per (cylinder, prime).
+
+k=46 npgl M=45540 patterns=72 dead6=64 (flag=24 killer:2sl=16,3src=24,7blk=0,coll=0) collapse-check=64
+k=46 gsplit M=91080 patterns=108 dead6=100 (flag=60 killer:2sl=16,3src=24,7blk=0,coll=0) collapse-check=100
+k=47 npgl M=97290 patterns=36 dead6=28 (flag=12 killer:2sl=0,3src=16,7blk=0,coll=0) collapse-check=28
+k=47 gsplit M=194580 patterns=72 dead6=64 (flag=24 killer:2sl=24,3src=16,7blk=0,coll=0) collapse-check=64
+k=48 npgl M=51888 patterns=48 dead6=40 (flag=36 killer:2sl=4,3src=0,7blk=0,coll=0) collapse-check=40
+k=48 gsplit M=103776 patterns=64 dead6=52 (flag=48 killer:2sl=4,3src=0,7blk=0,coll=0) collapse-check=52
+k=49 npgl M=110544 patterns=80 dead6=72 (flag=32 killer:2sl=10,3src=24,7blk=6,coll=0) collapse-check=72
+k=49 gsplit M=221088 patterns=100 dead6=88 (flag=40 killer:2sl=18,3src=24,7blk=6,coll=0) collapse-check=88
+k=50 npgl M=58800 patterns=120 dead6=104 (flag=0 killer:2sl=25,3src=60,7blk=15,coll=24) collapse-check=104
+k=50 gsplit M=117600 patterns=150 dead6=126 (flag=30 killer:2sl=15,3src=60,7blk=15,coll=30) collapse-check=126
+
+# realized patterns: 850 ; dead_6: 738 (forcing flag 306) ; alive_6: 112
+# D6 predicate (flag ∨ killer ∨ coll{5,13}) vs truth: 850 OK, 0 VIOLATIONS
+# D6 pattern form (flag ∨ tw2 ∨ tw3 ∨ tw5 ∨ tw7 ∨ tw13 ∨ 3slk) vs truth: 850 OK, 0 VIOLATIONS
+# tw => dead (W6): 674 OK, 0 VIOLATIONS
+# blocking rules (B6) vs brute force: 14708 OK, 0 VIOLATIONS
+# construction+verification non-forcing (succeeds <=> alive): 112 OK, 0 FAILURES ; dead via local failure: 48, via verification: 384
+# monotonicity dead2=>dead6: OK ; dead3=>dead6: OK
+# witnesses present: 738 OK, 0 VIOLATIONS ; killer structure: 422 OK, 0 FAIL ; B-type killers: 0 (3-slack: 0)
+# killer sources: 2-slack 132, 3-slack 32, 3-block 216, 7-block 42, multi 0
+# collisions: 5 -> 48 deaths, 13 -> 0 deaths
+# block primes need no p|k: 7-block deaths with 7∤k: 90 ; 3-block deaths with 3∤k: 321
+# transfer (f2,f3,f6 dead?): AAA:112 AAD:20 ADD:42 DAD:586 DDD:90
+# witness distribution: [3]:124 [2,3]:88 [2]:72 F:[2,3]:60 F:[2]:44 [3,7]:30 [7]:30 F:[2,3,23]:24 F:[3]:20 [2,3,7]:20 F:[2,7]:20 [2,7]:20 F:[3,7]:20 F:[2,3,7]:20 F:[7]:20 F:[3,23]:16 F:[3,47]:16 F:[2,23]:12 [3,5]:10 [5]:10 F:[23]:8 F:[47]:8 F:[2,3,47]:8 [2,5]:6 [2,3,5]:6 [3,5,7]:5 [5,7]:5 F:[2,47]:4 [2,5,7]:3 [2,3,5,7]:3 F:[2,5]:2 F:[2,3,5]:2 F:[2,3,5,7]:1 F:[2,5,7]:1
