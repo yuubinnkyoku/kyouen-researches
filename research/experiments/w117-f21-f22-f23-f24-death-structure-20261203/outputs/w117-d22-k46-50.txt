@@ -1,0 +1,32 @@
+# w117 Theorem D22 (generalized engine): dead_22 <=> flag_22 ∨ killer_22 ∨ collision_22
+# blocks {3,23} conflicts {5} slack {11} (depth 2) 2-slack depth 3 flag mod 2^2
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3 off) ∨ tw23(A23 off) ∨ tw5c(A5∧nsA5 off ∧ 5|k) ∨ tw11s(pin-aware j=1 ∧ v_11(m)=2 ∧ σ=ε_11)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,11}
+
+k=46 npgl M=45540 patterns=72 dead22=64 (flag=24 killerA=40 killerB=0 collision=0) sources=b23:8,b3:16,s2:16 collapse-check=64
+k=46 gsplit M=91080 patterns=108 dead22=100 (flag=60 killerA=40 killerB=0 collision=0) sources=b23:8,b3:16,s2:16 collapse-check=100
+k=47 npgl M=97290 patterns=36 dead22=28 (flag=12 killerA=16 killerB=0 collision=0) sources=b23:8,b3:8 collapse-check=28
+k=47 gsplit M=194580 patterns=72 dead22=64 (flag=24 killerA=40 killerB=0 collision=0) sources=b23:8,b3:8,s2:24 collapse-check=64
+k=48 npgl M=51888 patterns=48 dead22=44 (flag=36 killerA=8 killerB=0 collision=0) sources=b23:4,s2:4 collapse-check=44
+k=48 gsplit M=103776 patterns=64 dead22=58 (flag=48 killerA=10 killerB=0 collision=0) sources=b23:6,s2:4 collapse-check=58
+k=49 npgl M=110544 patterns=80 dead22=68 (flag=32 killerA=36 killerB=0 collision=0) sources=b3:24,s2:12 collapse-check=68
+k=49 gsplit M=221088 patterns=100 dead22=82 (flag=40 killerA=42 killerB=0 collision=0) sources=b3:24,s2:18 collapse-check=82
+k=50 npgl M=58800 patterns=120 dead22=96 (flag=0 killerA=90 killerB=0 collision=24) sources=b3:60,s2:30 collapse-check=96
+k=50 gsplit M=117600 patterns=150 dead22=114 (flag=30 killerA=75 killerB=0 collision=30) sources=b3:60,s2:15 collapse-check=114
+
+# realized patterns: 850 ; dead_22: 718 (flag 306) ; alive_22: 132
+# D22 predicate (flag ∨ killer ∨ collision) vs truth: 850 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 850 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 850 OK, 0 FALSE-POSITIVE, 0 MISS ; FP j-classes: j11(0/1/deep): 0/0/0
+# refined ⟹ dead (W22): 690 OK, 0 VIOLATIONS
+# blocking rules B22 vs brute force: 14708 OK, 0 VIOLATIONS
+# construction: alive 132 OK / 0 FAIL ; non-flag dead: local-fail 48, verification-fail 364 (collision deaths 54, non-flag collision 48, non-flag killer-only 364)
+# killers: A-type 397, B-type 0 ; structure OK 397 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:139 b3:216 b23:42 s11:0
+# B-type killers by k: NONE
+# collisions: 5:54 (total 54; non-flag 5:48 = 48)
+# witnesses: 718 OK, 0 VIOLATIONS (allowed {2,3,5,11,23})
+# monotonicity: 2=>22:OK 11=>22:OK
+# dead4 regression (k<=50 rows so far): 770
+# transfer (2,11,22): AAA:132 AAD:26 ADD:16 DAD:632 DDD:44
+# witness distribution: [3]:106 [2]:88 [2,3]:72 F:[2,23]:46 [23]:42 F:[2,3,23]:34 F:[2,3]:34 F:[2]:34 [2,23]:28 F:[3,7]:20 F:[7]:20 F:[3,23]:18 [3,23]:16 F:[23]:16 F:[2,7]:16 F:[2,3,7]:16 [3,5]:15 [5]:15 [2,3,23]:12 F:[3]:10 [2,5]:9 [2,3,5]:9 F:[23,47]:8 F:[47]:8 F:[3,23,47]:4 F:[3,47]:4 F:[2,23,47]:4 F:[2,47]:4 F:[2,3,5]:3 F:[2,5]:3
