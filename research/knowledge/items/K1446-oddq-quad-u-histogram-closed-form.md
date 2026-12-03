@@ -29,7 +29,7 @@ artifacts:
   role: proof
   note: 補題U/O1/O2・定理F (per-arc ヒストグラム数え上げ)・定理G (2独立経路)・系H (T4/T5/T6 表)・二分法の導出と開発バグ 6 件の開示。
 - path: research/experiments/ag2q-oddq-quad-u-histogram-closed-form-20261130/probe_k1446.js
-  role: probe
+  role: source
   note: 決定的 (LCG seed 0x12345678・フェーズ分割 p1..p6+merge)。C1-C4 q=3,5,7 全 (S,l) 列挙・C5 K1445 一致・C6 q=9,11 全 arc・C7 q=9..25 サンプリング・C8 円錐経路・C9 char2 対照・C10 多項式恒等式+整数性。30 checks ALL true。
 - path: research/experiments/ag2q-oddq-quad-u-histogram-closed-form-20261130/verify_k1446.py
   role: verifier
@@ -44,7 +44,7 @@ artifacts:
   role: manifest
   note: 全 7 ファイルの sha256 表。
 - path: research/experiments/ag2q-oddq-quad-u-histogram-closed-form-20261130/fresh_run.sh
-  role: reproduce
+  role: source
   note: FRESH-RUN 再生成スクリプト (約 10〜20 秒/走・全決定性)。
 scope: 定理F/G/H・補題O1/O2/U は奇標数 PG(2,q) の全称定理 (全素数冪・全 4-arc・全 S-回避直線)。標数2 側の u-ヒストグラム {3,5,6} の {5,6} 内訳閉形式は未着手 (K1444/K1445 残務)。≥5 点部分集合への拡張・LS/monomial hyperoval チャートへの拡張は未着手。標準 11×11 空盤・19 roots・二石root {60,27}・第三手 {100,108}・S2・全 closure class は全時点 UNKNOWN・verdict 不消費 (本成果は有限幾何 bookkeeping のみ)。
 evidence: 宣言 c5f6080c (HEAD pin ee608cad・事前登録表 10 項目・事前実行開示済み) → kit 4bf06c15 (8 file・fetch-back 8/8 byte-exact) → 完了log + 本 item。probe 30 checks 2 走 byte 一致 (44d9766a…)・独立 verifier 11 checks ALL_OK 2 走 byte 同一 (5ea95453…)・宣言の事前登録表 10 項目と実測の偏差ゼロ。開発バグ 6 件は PROOF.md に開示。

@@ -28,19 +28,19 @@ artifacts:
   role: proof
   note: 補題Pair・定理I・定理W (恒等式 W1-W3・M1-M6) の証明、K1455 定理D6c の H 内別証明、塔の系、開発バグ5件の開示
 - path: research/experiments/ag2q-hexagon-pentagon-6arc-20261130/probe_k1456.py
-  role: verification
+  role: verifier
   note: 主実装。37 checks PASS (記号 GF(2) 恒等式 S1-S9、H 内 6-subset 全列挙 q=8/16、q=32 N含有 237,336 全件・C₀のみ 1,107,568=C(33,6)、q=32 par5+N 201,376・mixed 35,960 全件 6-arc、q=64 恒等式数値 3,000 標本×2、q=64 補題Pair 全 635,376 件)。2走 byte 同一 out sha256 c8b7b375…
 - path: research/experiments/ag2q-hexagon-pentagon-6arc-20261130/verify_k1456.py
-  role: verification
+  role: verifier
   note: '独立実装 (log/exp 表 GF・原始元探索・第2既約多項式 (h=3: x³+x²+1, h=4: x⁴+x³+1, h=5: x⁵+x³+1, h=6: x⁶+x³+1)・nucleus は接線交点から復元・分類は閉形式のみで再計算)。34 checks ALL_OK、両 modulus で counts 完全一致。2走 byte 同一 out sha256 e7fb3310…'
 - path: research/experiments/ag2q-hexagon-pentagon-6arc-20261130/out/probe_k1456.json
-  role: output
+  role: data
   note: probe 実行ログ
 - path: research/experiments/ag2q-hexagon-pentagon-6arc-20261130/out/verify_k1456.json
-  role: output
+  role: data
   note: verify 実行ログ
 - path: research/log/2026-11-30-k1456-hexagon-pentagon-6arc.md
-  role: completion
+  role: log
   note: 経緯 (K1455 並走重複の再構成)・検証・開発バグ・環境リセット 2 回・残務
 scope: PG(2,q) 標数2・任意 q=2^h の全称命題。定理W のスコープは正則 hyperoval H 内の六角形 (一般 6-arc の pentagon 非共線は K1455 残務のまま)。W の conic 非内接は EXHAUSTIVE の観察のみで全称主張しない (→ K1457 で全称証明済み・本注記は歴史的記録)。標数奇数は対象外 (対角点非共線)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
 ---

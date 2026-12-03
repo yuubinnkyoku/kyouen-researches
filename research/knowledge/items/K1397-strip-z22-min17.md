@@ -66,7 +66,7 @@ artifacts:
   commit: 115c0bb9
   note: "宣言前探査 log (先行出版)。census 全数値・恒等式前計算・ハンドオフ宣言 (全依頼出版済み・K スロット未主張)・ordered-engine 独立クロスチェック結果 (全行不一致 0) を含む。"
 - path: research/log/2026-11-25-strip-z22-min17-single-owner-note.md
-  role: declaration
+  role: log
   commit: 7b969301
   note: "単一オーナー宣言ノート (55,089 bytes・最終 blob sha1 6ffde97d0a7bc6039c6a39ba44040212f6412cd1 (初回 commit 575abe90 の sed リネーム修理後)。§0 再採番事故の全開示・§1 主張 (16 補題 + T-Z22 + 系 1/2)・§2 紙面証明全文 (機械実行前に先行開示・BB6 帯域下子崩壊・K1334 定理 A k=22 による新供給源の全称化・第 13 尾形単点の 0 注入機構と恒常尾不再生・第 5 除外事象・A RANK 完全偶奇分裂 8 スライス確定・A1022f17 第 8 連続帯域内底子)・§4 宣言 battery 18,128 点 fail-closed + predry/tamper sha (改名後・仮採番期・drafting 期の全部)・§4.5 主張の区別 (m=16 行 z=22 は行主張でない)・§5 open 登録 (T-Z23 ほか)・§6 宣言前探査の全開示 (前一実行 drafting 機体 D6 7 点事故の開示を含む)・§7 申し送り。)"
 - path: research/experiments/strip-z22-min17-20261125/verify_k1339.py

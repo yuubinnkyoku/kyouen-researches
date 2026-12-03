@@ -41,9 +41,9 @@ artifacts:
   role: proof
   note: 単一オーナー宣言ノート (出版 4905228a・観測 HEAD 1f08b0bc〔着手時・cap-games レーン直交〕・K1301 は本レーン先行実行が取得済み・K1302 空きを確認し採番)。§1 主張一式 (T-PDT13/T-BDT13/T-PDT14/T-BDT14・L-BU13G/L-BU14G・C1 K1301 O9⁗ z13/z14 部分解決・C2 sharpened C-PSF′ w=13,14・C3 L-BUzG 族 15 枝)・§2 typed 証明全文 (§2.0 子分類・§2.1–§2.2 z13 band/bed の mex 場合表〔層域横断 2 行 R=13/R=14 の構造記述含む〕・§2.3–§2.4 z14 band/bed〔横断ゼロ (14,14)〕・§2.5 閉形式からの補題導出・§2.6 well-founded 性・§2.7 検証機体 surgery 瑕疵の宣言前修正 (bad 2,376 → 修正後 bad 0) と far-row 電池 R≥16 guard の事前設計の honest 記述)・§3 宣言前探索 (X1–X8/Y1–Y8・typed self-check 宣言前検証 3,878+228 bad 0)・§4 機体宣言 (counts 111,961・変異電池期待値の事前宣言・predry sha f6f26e09…)・§5 open 登録 (O9(5)/O10(5)/O11/O12/O13)・§6 主張の区別。
 - path: research/experiments/prediag-twins-z13z14-20261124/
-  role: machine
+  role: data
   note: 実験キット一式 (宣言出版 3f436333・監査成果物出版 021236fc)。README・verify_k1302.py (sha256 336aaf7a…・engine pin bd5f22e4… ゲート内蔵・--tamper-engine/--tamper=z13s/z13b/z14s/z14b)・engine_block.py (582c93c1…・K1282–K1301 kit と同一 bytes)・explore_k1302.py+.out・explore2_k1302.py+.out (宣言前 discovery + wide census + z15/z16 OBS + L-BU15G/L-BU16G 発現 + typed self-check)・predry/ 宣言前 4 走 (byte-identical sha f6f26e09…)、公式監査成果物 (audit_run1-4.out+.info・tamper 5 種×2・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 34 entries)。fetch-back 15/15 + 20/20 byte 一致・tamper_engine.info 遠隔 size 0。
 - path: research/log/2026-11-24-prediag-twins-z13z14.md
-  role: report
+  role: log
   note: 実行 log (単一実行 chain・宣言 4905228a→kit 3f436333→fetch-back 15/15→公式 4 走→変異電池 5/5→成果物出版 021236fc と fetch-back 20/20→K item・README bullet の全記録・受入判定・次課題)。
 ---

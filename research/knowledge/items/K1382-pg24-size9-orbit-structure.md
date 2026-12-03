@@ -29,7 +29,7 @@ relations:
     本項の280軌道は q=4 較正として使用された。
 artifacts:
 - path: research/experiments/pg24-size9-orbit-structure-20261128/README.md
-  role: document
+  role: log
 - path: research/experiments/pg24-size9-orbit-structure-20261128/out/verification.json
   role: data
 - path: research/experiments/pg24-size9-orbit-structure-20261128/scripts/verify_pg24_structure.js

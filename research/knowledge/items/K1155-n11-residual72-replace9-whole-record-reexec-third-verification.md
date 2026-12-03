@@ -14,7 +14,7 @@ relations:
     note: 残余72行 replace9 whole-record第二検証（出版commit f7aa541f342d67b33f34fee2df5e31c262cb0691）の実験一式13ファイル（検証機・10入力snapshot・監査正本）の、出版後の別実行者によるpristine再実行第三検証。出版レーン自身の環境に加え、第4〜7環境相当（同一cwd 2回・隔離tree/cwd/HOME・隔離+PYTHONHASHSEED=random）で出版監査 5888afb3 とbyte一致した
 artifacts:
 - path: research/experiments/n11-residual72-replace9-whole-record-reexec-third-verification-20261120/README.md
-  role: document
+  role: log
   note: 実験README（pin表・harness仕様・4実行手順・tamper・再現コマンド・解釈規約）
 - path: research/experiments/n11-residual72-replace9-whole-record-reexec-third-verification-20261120/scripts/verify_k1151_reexec_third_20261120.py
   role: verifier

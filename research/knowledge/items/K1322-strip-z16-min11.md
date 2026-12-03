@@ -56,7 +56,7 @@ artifacts:
   commit: cb105a1b
   note: "kit README (拡張前 sha256 c1e63235… で先行出版・検証機体出版時に機体セクション追記・拡張版 sha256 900c983f…・census 記録と battery/実行構成の説明)。"
 - path: research/log/2026-11-25-strip-z16-min11-single-owner-note.md
-  role: declaration
+  role: log
   commit: fd760f34
   note: "単一オーナー宣言ノート (47,024 bytes・679 行・出版 sha256 e735e2d8…)。§1 主張 (10 補題 + T-Z16 + 系 1/2)・§2 紙面証明全文 (機械実行前に先行開示・publish-then-execute)・§3 凍結探索・§4 宣言 battery 13,293 点 fail-closed + predry sha + 公式 4 走 protocol・§4.5 主張の区別・§5 open 登録・§6 宣言前探査の全開示 (honest)・§7 次レーンへの申し送り。"
 - path: research/experiments/strip-z16-min11-20261125/verify_k1322.py

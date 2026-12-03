@@ -32,16 +32,16 @@ artifacts:
     role: verifier
     note: "第三検証harness（stdlibのみ・stage分割 pin/recon/rerun/tampers/finalize・fail-closed・byte決定的監査JSON出力・合成input_dir方式・SHA-256 14857ca9…・18,523 bytes）"
   - path: research/experiments/n11-residual72-candidate-supply-whole-record-second-verification-pristine-reexec-third-20261121/output/k1075-third-harness-audit.json
-    role: audit
+    role: verifier
     note: "第三検証harness監査正本（14,992 bytes・gate 111〔pin 12・recon 61・rerun 23・tampers 15〕・all_gates_pass true・SHA-256 365fbdfc81d4d642a5a047e7cf50a531ebc9ded75a5d0ce778b354f2ce421798・4 battery byte一致）"
   - path: research/experiments/n11-residual72-candidate-supply-whole-record-second-verification-pristine-reexec-third-20261121/output/reproduction.log
-    role: record
+    role: data
     note: "battery 4巡の実行記録（1,364 bytes・SHA-256 e3f087ec…・B1/B2/B1f/B3所要時間・cmp結果・監査SHA照合4組）"
   - path: research/log/2026-11-21-n11-candidate-supply-whole-record-second-verification-pristine-reexec-third-single-owner-note.md
-    role: declaration
+    role: log
     note: "単一オーナー宣言ノート（commit 9e7ac2a1…・受入条件5項目・出版監査byte再生性を宣言前に予備実測し受入条件3をbyte一致条件で確定・tamper予備探針の読み取り順文言を宣言時に記載・先行宣言の不在を機械列挙で確認）"
   - path: research/log/2026-11-21-n11-residual72-candidate-supply-whole-record-second-verification-pristine-reexec-third-verification.md
-    role: record
+    role: data
     note: "研究log（発見順・判断・失敗記録〔B3初回のPATH起 因失敗と再実行〕）"
 ---
 

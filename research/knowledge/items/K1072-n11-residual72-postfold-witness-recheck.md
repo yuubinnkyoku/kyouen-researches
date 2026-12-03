@@ -39,7 +39,7 @@ artifacts:
   role: data
   note: 再照合正本（SHA-256 207f4094a906817ebb4bbc5ad9b90c203c6a334ee6c8d9a501661257a0e1ce3f）・2回実行+別cwd別プロセスでbyte-identical・27 gate全PASS
 - path: research/log/2026-11-20-n11-resolve7-single-owner-note.md
-  role: note
+  role: log
   note: 単一オーナー宣言ノート（先行出版・fresh pool再照合は管轄外と明記）
 scope: >-
   出版済み5正本のみから残余72行の出自・retire後割当表・K1069交差までを再照合

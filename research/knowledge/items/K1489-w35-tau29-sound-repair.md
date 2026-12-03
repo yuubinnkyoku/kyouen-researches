@@ -30,7 +30,7 @@ artifacts:
   role: proof
   note: 欠陥の数学的証明・健全性契約・軌道論証・全結果の全文
 - path: research/experiments/w35-tau29-sound-repair-and-census-20261201/censusS.js
-  role: code
+  role: source
   note: 健全な直線分岐列挙（主実装・枝刈り P1-P4 すべて admissible、env MEMO=1）
 - path: research/experiments/w35-tau29-sound-repair-and-census-20261201/censusS_ind.js
   role: verifier

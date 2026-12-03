@@ -16,19 +16,19 @@ relations:
     (q=4, 9 では不一致なので偶然として記録)。
 artifacts:
 - path: research/experiments/ag23-hesse-embedding-q-sweep-20261128/README.md
-  role: document
+  role: log
 - path: research/experiments/ag23-hesse-embedding-q-sweep-20261128/out/verification.json
   role: data
 - path: research/experiments/ag23-hesse-embedding-q-sweep-20261128/scripts/ag23_embedding_search.js
   role: solver
 - path: research/experiments/ag23-hesse-independent-verification-20261128/README.md
-  role: document
+  role: log
 - path: research/experiments/ag23-hesse-independent-verification-20261128/out/verification.json
   role: data
 - path: research/experiments/ag23-hesse-independent-verification-20261128/scripts/ag23_independent_verification.js
   role: solver
 - path: research/experiments/hesse-embedding-q-mod3-theorem-20261128/README.md
-  role: document
+  role: log
 - path: research/experiments/hesse-embedding-q-mod3-theorem-20261128/out/verification_theorem.json
   role: data
 - path: research/experiments/hesse-embedding-q-mod3-theorem-20261128/out/sweep_results.json

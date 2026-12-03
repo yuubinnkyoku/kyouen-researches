@@ -32,19 +32,19 @@ artifacts:
     role: verifier
     note: "第三検証harness（stdlibのみ・stage分割 pin/recon/rerun/tampers/finalize・fail-closed・SHA-256 cb0af4ab…・19,782 bytes）"
   - path: research/experiments/n11-fold10-ext2-pristine-reexec-third-verification-root00000100-20261121/output/fold10ext2-third-harness-audit.json
-    role: audit
+    role: verifier
     note: "第三検証harness監査正本（10,980 bytes・gate 56〔pin 6・recon 15・rerun 24・tampers 11〕・all_gates_pass true・SHA-256 2a97d052bd1f0de95331f6d2b62322b61b38af326743a3dc244e4064a9abd7aa・3 battery byte一致）"
   - path: research/experiments/n11-fold10-ext2-pristine-reexec-third-verification-root00000100-20261121/output/reproduction.log
-    role: record
+    role: data
     note: "battery 3巡の実行記録（3,483 bytes・SHA-256 7166137a…）"
   - path: research/log/2026-11-21-n11-fold10-17threceipt-ext2-pristine-reexec-third-single-owner-note.md
-    role: declaration
+    role: log
     note: "単一オーナー宣言ノート（commit 4987c2b7…・受入条件5項目）"
   - path: research/log/2026-11-21-n11-fold10-17threceipt-ext2-pristine-reexec-third-single-owner-note-addendum.md
-    role: declaration
+    role: log
     note: "受入条件4 t1予測の修正addendum（commit 274e3e28…・battery前に所有者が修正・宣言ノート本体byte不変）"
   - path: research/log/2026-11-21-n11-fold10-17threceipt-ext2-pristine-reexec-third-verification.md
-    role: record
+    role: data
     note: "研究log（発見順・判断・失敗記録）"
 ---
 

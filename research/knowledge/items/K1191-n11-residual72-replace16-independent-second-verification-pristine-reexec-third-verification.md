@@ -29,19 +29,19 @@ artifacts:
     role: verifier
     note: "第三検証harness（stdlibのみ・stage分割 pin/recon/rerun/erratum/tampers/finalize・fail-closed・SHA-256 e8a1431a…・18,919 bytes）"
   - path: research/experiments/n11-residual72-replace16-independent-second-verification-pristine-reexec-third-20261121/output/replace16v-third-harness-audit.json
-    role: audit
+    role: verifier
     note: "第三検証harness監査正本（10,189 bytes・gate 75〔pin 9・recon 22・rerun 23・erratum 10・tampers 11〕・all_gates_pass true・SHA-256 569c6bbda909d4f3993ffaee64395d9a62911e7cddb49added51abb87393e545・3 battery byte一致）"
   - path: research/experiments/n11-residual72-replace16-independent-second-verification-pristine-reexec-third-20261121/output/reproduction.log
-    role: record
+    role: data
     note: "battery 3巡の実行記録（1,087 bytes・SHA-256 d3da6e78…）"
   - path: research/log/2026-11-21-n11-replace16-second-verification-pristine-reexec-third-single-owner-note.md
-    role: declaration
+    role: log
     note: "単一オーナー宣言ノート（commit 19c4eea1…・受入条件5項目・erratum織込み修正版受入条件3・先行宣言の不在を機械列挙で確認）"
   - path: research/log/2026-11-21-n11-replace16-second-verification-pristine-reexec-third-single-owner-note-addendum.md
     role: erratum
     note: "宣言ノートのgainsHist例示値誤記訂正addendum（commit f89d5ae6…・正 {"2":2,"3":11,"4":3}）"
   - path: research/log/2026-11-21-n11-replace16-independent-second-verification-pristine-reexec-third-verification.md
-    role: record
+    role: data
     note: "研究log（発見順・判断・失敗記録）"
 ---
 

@@ -26,16 +26,16 @@ artifacts:
   role: proof
   note: 計算式・ケース分解・λ-補題・Frobenius 条件付き有効性 (無条件適用バグの修正開示)・grid/tally アルゴリズム・閾値・分類判定 (1 点退化の char 2 特殊性)・τ-ミラー・国勢結果表・arc 補題・開発バグ 6 件の開示
 - path: research/experiments/ag2q-segre-d6-conic-census-monomial-20261130/probe_k1475.py
-  role: verification
+  role: verifier
   note: 主実装 (S1..S5 セクション、第一原始多項式、grid (c,g0)、identity・K1469 校正・軌道展開・ミラー・λ の全 assert)
 - path: research/experiments/ag2q-segre-d6-conic-census-monomial-20261130/verify_k1475.py
-  role: verification
+  role: verifier
   note: 独立検証 (第二原始多項式、転置 grid (g0,c)、単一パス hist、(f 外側, e 内側)・逆順 x ループ、射影点数えによる分類サンプル検証)。V1..V5 全 PASS
 - path: research/experiments/ag2q-segre-d6-conic-census-monomial-20261130/arc_test.py
-  role: verification
+  role: verifier
   note: M_6 アフィン共線 3 点組の完全列挙 (奇数 h で 0 個を assert、偶数 h の計数を出力)
 - path: research/experiments/ag2q-segre-d6-conic-census-monomial-20261130/fresh_run.sh
-  role: verification
+  role: verifier
   note: probe・verify の 2 走と全出力の byte 比較。FRESH_RUN_OK (2 パス byte 同一、3m16s)
 - path: research/experiments/ag2q-segre-d6-conic-census-monomial-20261130/out/probe_k1475.json
   role: data

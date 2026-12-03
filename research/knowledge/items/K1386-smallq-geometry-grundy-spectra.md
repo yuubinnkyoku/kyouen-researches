@@ -34,7 +34,7 @@ relations:
   note: PG(2,4) s=2 の terminal = 超楕円 168 個 (キャップ側の古典計数と一致)。
 artifacts:
 - path: research/experiments/smallq-geometry-grundy-spectra-20261128/README.md
-  role: document
+  role: log
 - path: research/experiments/smallq-geometry-grundy-spectra-20261128/out/js_results.json
   role: data
 - path: research/experiments/smallq-geometry-grundy-spectra-20261128/out/py_results.json

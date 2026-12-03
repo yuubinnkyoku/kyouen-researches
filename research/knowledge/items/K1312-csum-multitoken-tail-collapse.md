@@ -30,10 +30,10 @@ artifacts:
   role: proof
   note: '単一オーナー宣言ノート（出版 13e5f611・K1312 空きを commit 検索で確認後単一 commit・fetch-back blob sha 一致）。§1 主張（T-CSUM/L-1/L-2/C-SHARP/インターロック/K1308 O3-F1/K1311 C2 補完）・§2 手証明全文（L-2 の mex{1}=0 帰納・L-1 の 4 分枝スライス・T-CSUM 二重帰納: 全子が Region 内で R−1、値 1−c、opts={1−c} 均一・C-SHARP 2 構成家族）・§3 宣言前探索 E6/E7/E8 凍結（149 witness・.out sha 4467429d… 再現一致）・§4 機体宣言（12 電池 counts 26,302・変異表 13 種・predry sha b22b9b02…）・§4.5 主張の区別・§5 open 登録（下帯 k≤z+n−3 は open 維持）・§6 honest 経緯（typed_kids 同値グループ置換バグ2件の宣言前機械検出修正・predry run3 seed 指定漏れの再実行記録）。'
 - path: research/experiments/csum-multitoken-20261125/
-  role: machine
+  role: data
   note: '実験キット一式（出版 f74ead63・成果物 69be721c）: README.md・verify_k1312.py (sha eba59473…・engine pin bd5f22e4… startup ゲート内蔵)・engine_block.py (582c93c1…・K1282..K1311 chain と同一 bytes)・explore_csum.py/.out (ee40aaae…/4467429d…・E6 149 witness + E7/E8 OBS 正本)・predry/dryrun1-4 (+.info・byte-identical b22b9b02…) + 公式監査成果物（output/official_run1-4.out+.info・tamper レコード 13・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 50 行）。fetch-back 13/13 + 成果物 36 ファイル出版。'
 - path: research/log/2026-11-25-csum-multitoken-tail.md
-  role: report
+  role: log
   note: 実行 log（K1311 スロット並走取得の記録から K1312 回転・chain 13e5f611→f74ead63→69be721c・non-FF 競合 1 件の再 push 記録・fetch-back blob sha 照合・公式 4 走・変異電池 13 種実測表・主張区分の再掲・次課題下帯）。
 
 ## 概要

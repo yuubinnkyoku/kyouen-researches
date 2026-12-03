@@ -38,7 +38,7 @@ artifacts:
     role: proof
     note: "§0 型目録 13 種 + A4/A5/V4N 全称除外（軌道分割全ケース + 補題L2）・§1 V4 フレーバー補題（projective 交換 λ=±1、(t1t2)² = λ⁻¹λ1λ2I）・§2 C2-exact⟹2+2+2（x↦ab/x 論法）・§3 E1/E2/E3A/B/M/E1c2/E5/E6sp/ns・§4 吸収定数表（全称証明と構造導出+機械検証を区別）・§5 閉形式・§6 定理T（型和 = Burnside 差は 9700 体機械照合で全称証明でない旨を明記・N_T1 残差）・§7 q=23 の 3 系統一致・§8 検証系統。"
   - path: research/experiments/w84-k6-psl-split-types-20261203/README.md
-    role: summary
+    role: log
     note: "実行記録（levelA/census/witness）・数値表（q ≤ 47 全 19 体の NPGL→NPSL 型別）・実装（GF(p^n) 修正点）・限界開示。"
   - path: research/experiments/w84-k6-psl-split-types-20261203/w84.js
     role: verifier

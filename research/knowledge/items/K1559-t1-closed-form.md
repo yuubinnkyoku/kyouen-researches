@@ -32,7 +32,7 @@ artifacts:
     role: proof
     note: "§1 補題TB（3 行証明）・§2 PGL(2,q) 類目録（サイズは d=2 で torus 正規化群の q(q±1)/2・d≥3 で φ(d)/2 類 × q(q±1)、ε_split(d) ⟺ d|(q−1)/2・ε_ns(d) ⟺ d|(q+1)/2・parabolic ε=+1、Fix_6 は分割 2+2+2/1+1+2+2/3+3/1+1+4/1+5/6 で d∈{2,3,4,5,6} と char3/5 parabolic のみ）・§3 Σ_ε 閉形式と定理B・§4 定理C（N_T1 独立閉形式・最終恒等式の全称化・非負性の全称化）・§5 系D（準多項式と崩壊形）・§6 検証 4 系統・§7 w85 重複中止の記録・§8 限界。"
   - path: research/experiments/w86-t1-closed-form-20261203/README.md
-    role: summary
+    role: log
     note: "実行記録（sweep/direct/census/expand）・19 体の直接全数検証表・実装の系統分離（gsplitSigma が新規・w84.js は verbatim 転写）・w85 中止経緯。"
   - path: research/experiments/w86-t1-closed-form-20261203/w86.js
     role: verifier

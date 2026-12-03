@@ -29,13 +29,13 @@ artifacts:
   role: source
   note: 主張・leader-blocking方式の健全性議論・較正・非主張
 - path: research/experiments/n7-rows-k8plus-sat-20261122/output/determinism.json
-  role: verification
+  role: verifier
   note: CNF sha256ピン・両ショット記録・検証記録の統合レコード
 - path: research/experiments/n7-rows-k8plus-sat-20261122/output/census_k8_state.json
   role: data
   note: 8石行 bounded census の331 leader（完全性不主張・resume可）
 - path: research/experiments/n7-rows-k8plus-sat-20261122/output/verify_census8_partial.json
-  role: verification
+  role: verifier
   note: 331/331独立幾何検証・indicator-lex-min・重複ゼロ
 ---
 

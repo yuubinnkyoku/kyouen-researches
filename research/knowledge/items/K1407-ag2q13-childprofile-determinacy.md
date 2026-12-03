@@ -34,7 +34,7 @@ artifacts:
   role: certificate
   note: q=11 の較正出力 (出版 shallow/node 12キーと完全一致)
 - path: research/experiments/ag2q13-childprofile-determinacy-20261128/scripts/cone_keys13.c
-  role: code
+  role: source
   note: 169bit mask 錐DP・割り算漸化式profile・in-place サブマスク全列挙減算検証
 - path: research/experiments/ag2q13-childprofile-determinacy-20261128/DECLARATION.md
   role: certificate

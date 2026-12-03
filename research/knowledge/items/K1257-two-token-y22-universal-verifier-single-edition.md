@@ -43,7 +43,7 @@ relations:
     note: "C1dアンカーのz=17一様閉形式K1087のy=22行4方照合+低R縮約 bad 0（preflight 2,119点+当該分）"
 artifacts:
 - path: research/experiments/vertical-fiber-two-token-y22-universal-proof-20261123/README.md
-  role: document
+  role: log
   note: "実験README（単一機体14チェック版の機械構成・転写marker検査・段階実行結果表・C4t tight（18族連続・歩み10観測目）・決定性4実行〔3同一cwd+1隔離full-pipeline再生成〕・fail-closed 12種全捕捉・宣言予想と実測の完全一致の記録〔amendment不要・散文内転置なし〕・再現コマンド・昇格判定・解釈規約・単一ホスト出版の正直記録）"
 - path: research/experiments/vertical-fiber-two-token-y22-universal-proof-20261123/verify_y22_universal.py
   role: verifier
@@ -58,22 +58,22 @@ artifacts:
   role: verifier
   note: "census第三実装（XMIN=22・XMAX=70・ZHI=80・RBUF=24・LRU cap 1,600,000・433,160点・zero_points 216,626・misses 11,469,227・hits 22,466,349・約65秒・census.txt〔3,920行+80空行区切り・791,080 bytes・SHA-256 3275cc74…〕を生成。台帳bytesは本editionでは実験dirに同梱せず生成器+SHA pinで再現する体裁〔y=21 editionと同一〕）"
 - path: research/experiments/vertical-fiber-two-token-y22-universal-proof-20261123/output/audit.json
-  role: audit-output
+  role: verifier
   note: "フル14チェック監査正本（SHA-256 41813df3…・total_points 6,956,320・total_bad 0・type_count 797,559・corollaries merge 887,200 / tail 191,158 全bad 0・verifier self-hash 96d9787f…）"
 - path: research/experiments/vertical-fiber-two-token-y22-universal-proof-20261123/output/audit-part1-12checks.json
-  role: audit-output
+  role: verifier
   note: "段階実行12チェック電池の監査退避正本（SHA-256 1d434dbd…・total_points 5,664,680・total_bad 0・宣言の段階実行プロトコルの記録・型797,559）"
 - path: research/experiments/vertical-fiber-two-token-y22-universal-proof-20261123/output/census-ordered.json
-  role: audit-output
+  role: verifier
   note: "census ordered部（SHA-256 246506b2…・429,240点・bad 0・merge 78,750・tail 3,920）"
 - path: research/experiments/vertical-fiber-two-token-y22-universal-proof-20261123/output/census-canonical.json
-  role: audit-output
+  role: verifier
   note: "census canonical部（SHA-256 da0c20fc…・429,240点・bad 0・merge 78,750・tail 3,920）"
 - path: research/experiments/vertical-fiber-two-token-y22-universal-proof-20261123/output/preflight-c1d-y22.json
-  role: audit-output
+  role: verifier
   note: "C1d preflight結果正本（SHA-256 a65b967d…・12,012+9,108点bad 0・per z 1,885/1,911/1,937/2,067/2,093/2,119）"
 - path: research/experiments/vertical-fiber-two-token-y22-universal-proof-20261123/output/transcriptions-check-y22.json
-  role: audit-output
+  role: verifier
   note: "転写検査結果（engine/cand21二ソース/cand22 全equal・overall PASS・SHA-256 7767d14c…）"
 - path: research/experiments/vertical-fiber-two-token-y22-universal-proof-20261123/output/published_run.txt
   role: log

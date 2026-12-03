@@ -33,16 +33,16 @@ artifacts:
     role: verifier
     note: "第三検証harness（stdlibのみ・stage分割 pin/recon/rerun/tampers/finalize・fail-closed〔監査JSONは全gate通過時のみ書込〕・時刻/絶対path/volatile排除・SHA-256 bfe265b4…・19,086 bytes）"
   - path: research/experiments/vertical-fiber-two-token-z17-y4-second-verification-pristine-reexec-third-20261121/audit_z17y4v_third.json
-    role: audit
+    role: verifier
     note: "第三検証harness監査正本（5,444 bytes・gate 87〔pin 24・recon 9・rerun 34・tampers 20〕・all_gates_pass true・解釈ガード5文+unknown guard・SHA-256 a9d310d7…・4 battery byte一致）"
   - path: research/experiments/vertical-fiber-two-token-z17-y4-second-verification-pristine-reexec-third-20261121/reproduction.log
-    role: record
+    role: data
     note: "宣言前予備実測+4 battery（B1/B2/B3/B1f）の実行記録（3,353 bytes・SHA-256 8fd4437a…）"
   - path: research/log/2026-11-21-vertical-fiber-z17-y4-second-verification-pristine-reexec-third-single-owner-note.md
-    role: declaration
+    role: log
     note: "単一オーナー宣言ノート（commit d6858a93…・宣言時HEAD c1a2a333…・受入条件5項目〔battery 3想定に対し実施は4 batteryで上回る満了〕・宣言前予備実測・tamper universe非重複offsetの記載・sha256 e420f3fb… 7,600 bytes）"
   - path: research/log/2026-11-21-vertical-fiber-z17-y4-second-verification-pristine-reexec-third-verification.md
-    role: record
+    role: data
     note: "研究log（レーン選定・宣言・battery・出版3部構成・K1195採番の根拠・実験事実）"
 ---
 

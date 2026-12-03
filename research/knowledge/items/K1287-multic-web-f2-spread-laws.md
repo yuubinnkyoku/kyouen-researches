@@ -35,10 +35,10 @@ artifacts:
   role: proof
   note: 単一オーナー宣言ノート（出版 40f945b8・観測 HEAD 5b9c6231〔着手時〕/ 076e05c1〔push 直前再取得〕・K1287 空き・対抗 K1286 との非重複明記）。§1 法則表 C-SPW/D/E/A'/A・OBS-F1..F4（census 箱の正確な記述）・§2 T-RC 子恒等式 I1-I11（代数定理・証明本文）・§3 宣言前探索実績（E 族旧法則 bad=96 反例検出の honest 記録を含む）・§4 機体宣言（sha・counts 11,743・変異電池 9 走の期待値事前宣言）・§5 open 登録（O1-O4・K1288 ロードマップ・11×11 接続記録）。
 - path: research/experiments/multic-web-f2-20261124/
-  role: machine
+  role: data
   note: '実験キット一式（出版 35394ac8・成果物 16bd8d12）: README・verify_k1287.py (sha256 52e7eea7…・engine pin bd5f22e4… ゲート内蔵・--tamper-engine/--tamper=8 法則)・engine_block.py (582c93c1…・K1282-K1286 kit と同一 bytes)・explore_k1287.py (stage z0|z1|z2|frontier)・output/ explore 出版走 4 組 + 公式監査成果物（audit_run1-4.out+.info・tamper 9 法則×2・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 54 entries）・predry/ 宣言前ローカル dryrun 3 走 + 変異 9 走。'
 - path: research/log/2026-11-24-multic-web-f2.md
-  role: report
+  role: log
   note: 実行 log（宣言→キット→fetch-back 照合→公式 4 走→変異電池→成果物出版→K item・README bullet の全記録・E 族旧法則の失敗と修正の発見順を含む・受入判定・次課題）。
 ---
 

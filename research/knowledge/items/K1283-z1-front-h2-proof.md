@@ -48,10 +48,10 @@ artifacts:
   role: proof
   note: 単一オーナー宣言ノート（出版 c075b512・観測 HEAD 5855e3f8・対抗宣言なし・K1283 仮採番時に items 空き確認）。定理 T-H2/T-E1/系 T-B1′/T-N0z1/T-IIz1・補題 L-Z1F/L-S・床分類 G3z2/B2z3/v 系・行1基底 H2(1)/T-E1(1) の証明全文・依存グラフ・主張区分（C-IIz1-2/C-LS2 は open 明記）・protocol D1–D10・honest 記録を収録。証明の正本。
 - path: research/experiments/z1-front-h2-proof-20261124/
-  role: machine
+  role: data
   note: '実験キット一式（出版 536921ff・MANIFEST パス訂正 52939752）: README・verify_k1283.py (sha256 ca515dfe...)・engine_block.py (pin bd5f22e4...)・exploration {explore1.py, explore1.out: E9 G3z2 (1,1)→2 例外捕捉を含む honest 記録}・dryrun 4 本 (dryrun1 = D7 演算子誤りの fail-closed 検出・dryrun2-4 全green)+ 公式監査成果物（出版 44215dad: audit_run1-4.json・run1-4.info・detcheck.json・tamper 記録 10 ファイル・MANIFEST-sha256 30 files）。fetch-back byte/sha 照合済み。'
 - path: research/log/2026-11-24-z1-front-h2-proof.md
-  role: report
+  role: log
   note: 実行 log（宣言→機体→fetch-back 公式監査→出版の全記録・受入判定・次課題）。
 ---
 

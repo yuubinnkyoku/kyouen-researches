@@ -29,10 +29,10 @@ artifacts:
   role: data
   note: 全77行の機械レコード（K0030一致表・2系統一致・決定性の統合ゲート rc=0）
 - path: research/experiments/small-board-maximal-rows-20261122/output/determinism.json
-  role: verification
+  role: verifier
   note: 77行×2走行のcanonical byte一致・nodes bit一致・classify/verify 2回一致
 - path: research/experiments/small-board-maximal-rows-20261122/output/verify_n6_rows.json
-  role: verification
+  role: verifier
   note: 独立Leibniz幾何（系統B）・別言語別実装による全配置SAFE+MAXIMAL・軌道再構成・対照群
 ---
 

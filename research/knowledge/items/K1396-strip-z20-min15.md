@@ -67,7 +67,7 @@ artifacts:
   commit: 59741769
   note: "kit README (先行出版・機体出版時に verification machine セクション追記・宣言 chain の要約と publish-then-execute 状態を記載)。"
 - path: research/log/2026-11-25-strip-z20-min15-single-owner-note.md
-  role: declaration
+  role: log
   commit: acb18271
   note: "単一オーナー宣言ノート (49,192 bytes・出版 sha256 f6d0ebd5…。§1 主張 (14 補題 + T-Z20 + 系 1/2)・§2 紙面証明全文 (機械実行前に先行開示・BB'''' 帯域下子崩壊・K1334 定理 A k=20 による新供給源の全称化・第 11 尾形単点機構・定義域除外第 4 事象・A RANK 崩壊 8 連続・A820f15 帯域内底子を含む)・§4 宣言 battery 16,859 点 fail-closed + predry sha 759bcd5f…・§4.5 主張の区別 (m=14 行 z=20 は行主張でない)・§5 open 登録 (T-Z21 ほか)・§6 宣言前探査の全開示 (手計算先行・D6 4 点転写誤りの検出と修正記録を含む)・§7 申し送り。)"
 - path: research/experiments/strip-z20-min15-20261125/verify_k1335.py

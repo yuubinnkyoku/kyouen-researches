@@ -25,7 +25,7 @@ relations:
     note: "y=16 全称 part1 機械（K1239）と同型の12チェック構成を y=17 定数へ適合（マージ行 x==17・clip 36・census x=17..70・C7 seed 20261172・C8 の x=16 拡張整合行・tail x+z+18）。機械組み立てscriptは出版せず転写marker+check_transcriptions_y17.py の二重正本方式"
 artifacts:
 - path: research/experiments/vertical-fiber-two-token-y17-parametric-allz-proof-20261123/README.md
-  role: document
+  role: log
   note: "実験README（機械構成・転写marker検証・12チェック結果表・bounded-memoization twin設計〔~1.0GiB cgroup host・y=12..16と同一設計〕・3回決定性〔2同一cwd+1隔離tree/cwd/HOME+env -i+PYTHONHASHSEED=random〕・fail-closed 6件〔T1 Y定数1,243 / T2 pin mod4類 28 / T5b 真の合流順序バグ2,209 / T3 census points FAIL-CLOSED / T4 part欠落 FAIL-CLOSED / T5設計初案のbad 0は拡張整合性観察として誠実記録〕・再現コマンド・解釈規約）"
 - path: research/experiments/vertical-fiber-two-token-y17-parametric-allz-proof-20261123/verify_y17_universal.py
   role: verifier
@@ -34,19 +34,19 @@ artifacts:
   role: verifier
   note: "転写二重正本検証（engine 1,957 bytes・cand16 3,298 bytes 二ソース一致〔出版verify_y16機ブロックと出版cand16.pyの両方とbyte一致〕・cand17 3,379 bytes〔出版cand17.py driver省き〕・構造アンカー抽出・repo root は AGENTS.md 探索・SHA-256 ac40c03c…）"
 - path: research/experiments/vertical-fiber-two-token-y17-parametric-allz-proof-20261123/output/audit.json
-  role: audit-output
+  role: verifier
   note: "part2フル14チェック監査正本（SHA-256 fd4b7d8c…・total_points 6,926,065・total_bad 0・型457,645・3実行byte-identical・C1d 137,280=127,842+9,438・C11r 444,960・corollaries merge 1,182,632 / tail 193,096 全bad 0。part1 12チェック正本はSHA-256 301f7690…・total_points 6,343,825・commit 33e0a062）"
 - path: research/experiments/vertical-fiber-two-token-y17-parametric-allz-proof-20261123/output/published_run.txt
   role: log
   note: "正典run transcript part2版（転写検査→preflight→census_rows→フル14チェック・rc=0）"
 - path: research/experiments/vertical-fiber-two-token-y17-parametric-allz-proof-20261123/output/census-ordered.json
-  role: audit-output
+  role: verifier
   note: "census ordered部（SHA-256 12234496…・440,640点・bad 0・merge 119,025・tail 4,320）"
 - path: research/experiments/vertical-fiber-two-token-y17-parametric-allz-proof-20261123/output/census-canonical.json
-  role: audit-output
+  role: verifier
   note: "census canonical部（SHA-256 1ca205a5…・440,640点・bad 0）"
 - path: research/experiments/vertical-fiber-two-token-y17-parametric-allz-proof-20261123/output/transcriptions-check-y17.json
-  role: audit-output
+  role: verifier
   note: "転写検査結果（engine/cand16二ソース/cand17 全equal・overall PASS・隔離側でも再実行PASS）"
 - path: research/log/2026-11-23-y17-universal-verifier-single-owner-note.md
   role: log

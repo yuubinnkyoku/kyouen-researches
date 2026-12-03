@@ -23,7 +23,7 @@ artifacts:
   role: proof
   note: 型分類・(I)(II) 導出・ψ³=id・h 偶奇 trace 論法・限界・開発バグ開示
 - path: research/experiments/ag2q-regular-external-parallelogram-classification-20261130/probe_k1442.js
-  role: probe
+  role: source
   note: 決定的 (SEED=73006 未使用)。P1 ブルートフォース 4-subset q≤128 (q≤32 全 external chart, 64/128 は 2 chart)、P2 ψ 軌道 q≤2048、P3 σ 全列挙 q≤2048、P4 max_u(4)
 - path: research/experiments/ag2q-regular-external-parallelogram-classification-20261130/verify_k1442.py
   role: verifier
@@ -34,7 +34,7 @@ artifacts:
 - path: research/experiments/ag2q-regular-external-parallelogram-classification-20261130/MANIFEST.md
   role: manifest
 - path: research/experiments/ag2q-regular-external-parallelogram-classification-20261130/fresh_run.sh
-  role: reproduce
+  role: source
   note: FRESH-RUN OK (probe 再生成 JSON 同一 + verifier ALL OK)
 scope: 定理は正規形 (conic+nucleus) hyperoval の external chart に限る。他の hyperoval (LS・monomial) への拡張は残務 (内部チャート (hinf=2) の分類は K1443 で解決)。max_u(4) の q=64:60・q=128:126 は有限実測 (bookkeeping) で全称主張ではない。ψ 軌道の σ 全列挙は q≤2048、ブルートフォースは q≤128。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費・nodes/wall は bookkeeping。
 evidence: '宣言 56e37a8e (HEAD pin 7ff06deb・事前登録表 q=2..2048・宣言前 draft/probe 実行の開示つき) → kit 9fb312dd (7 files) → 完了log + 本 item。probe 2 走 byte 一致・独立 verifier 56/56 ALL_OK (2 走 byte 同一)・fresh_run 再実行 JSON byte 同一・宣言の事前登録表と実測の偏差ゼロ・K1441 出版値 (q=8: 3, q=32: 11, q=64: 0) と完全一致。'

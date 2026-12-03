@@ -33,19 +33,19 @@ artifacts:
   role: proof
   note: 定理A/B/C・u系ボーナス・monomial 拡張・machinery 校準の証明と開発バグ (esym2 の次数空間次元誤認) の開示
 - path: research/experiments/ag2q-veronese-discriminant-square-20261130/probe_k1458.py
-  role: verification
+  role: verifier
   note: '主実装。14 checks PASS (記号 S1-S7: 構成・det6=Δ₅²・精確除商・D(σ)²・7×7 系 det7=Δ₅ と det6=det7²・mixed Δ₄²=R²・u系 Δ₄σ₃。有限 N1-N6: 数値 det6 全件 q=8,16,32 + 標本 q=32,64 (par5 14,424 / mixed 42,850 非零 hexagon)・7×7 数値・machinery 校準 15,134 件・monomial 妥当性表と 6-arc 標本・組合せ計数)。2走 byte 同一 out sha256 5becf9a1…'
 - path: research/experiments/ag2q-veronese-discriminant-square-20261130/verify_k1458.py
-  role: verification
+  role: verifier
   note: 独立実装。6 checks ALL_OK (dict engine + graded-lex・Leibniz/最終行展開・第2既約 modulus の q×q 乗法表・tangent 交点 nucleus・RREF rank・D=Δ₅ と R=Δ₄ の独立再導出)。2走 byte 同一 out sha256 b6db0768…
 - path: research/experiments/ag2q-veronese-discriminant-square-20261130/out/probe_k1458.json
-  role: output
+  role: data
   note: probe 実行ログ
 - path: research/experiments/ag2q-veronese-discriminant-square-20261130/out/verify_k1458.json
-  role: output
+  role: data
   note: verify 実行ログ
 - path: research/log/2026-11-30-k1458-veronese-discriminant-square.md
-  role: completion
+  role: log
   note: 経緯 (K1457 残務 (c) から着手)・verify engine バグの特定と修正・検証・残務
 scope: PG(2,q) 標数2・正則 hyperoval H の parabola モデルに限る全称命題 (q=2^h, h≥2)。monomial hyperoval は妥当性表が完全列挙 (EXHAUSTIVE、d-q 拘束は K1459 で全称昇格)、6-arc/det6≠0 は標本観察 (observed)。LS hyperoval (K1453) は対象外。δ 塔は第1 6-arc 段まで (K1457 と同一 scope、本項は新たな iterate 制御を与えない)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
 ---

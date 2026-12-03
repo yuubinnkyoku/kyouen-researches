@@ -26,13 +26,13 @@ artifacts:
   role: proof
   note: '証明鎖 (Lemmas 1-6: k 計算式、hyperoval→conic、セクター分解、sigma_lambda 自由軌道と (q-1) 重み、grid 中心限、tau-mirror)、主結果表、開発バグ開示 (K1475 二重採番の記録を含む)'
 - path: research/experiments/ag2q-d4-e0-gap-audit-20261130/probe_d4audit.py
-  role: verification
+  role: verifier
   note: 主 kit (S0 hyperoval line census、S1 q=32 全解検証、S2 q=128 full capture・全解分類、S3 d=4 audit)
 - path: research/experiments/ag2q-d4-e0-gap-audit-20261130/verify_d4audit.py
-  role: verification
+  role: verifier
   note: 独立検証器 (第 2 原始多項式、転置 grid、直接 row 突合、q=32 完全直接列挙、ガウス消去分類)。ALL_OK 35/35
 - path: research/experiments/ag2q-d4-e0-gap-audit-20261130/MANIFEST.md
-  role: evidence
+  role: proof
   note: 出力 sha256・再現手順 (fresh_run.sh の分割ステージ実行)・headline 数値
 
 ## 命題 (検査対象)

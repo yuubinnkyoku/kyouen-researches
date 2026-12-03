@@ -32,10 +32,10 @@ artifacts:
   role: data
   note: 16配置全リスト・軌道分類・特徴
 - path: research/experiments/n7-seven-stone-maximal-catalog-20261122/output/verify_catalog_n7.json
-  role: verification
+  role: verifier
   note: 独立幾何検証・SAT照合・詳細記録
 - path: research/experiments/n7-seven-stone-maximal-catalog-20261122/output/sat_enum_n7k7.json
-  role: verification
+  role: verifier
   note: at-most-7 SAT全解列挙2モデル（n7k6は0モデル=UNSAT再照合）
 - path: research/experiments/n7-seven-stone-maximal-catalog-20261122/scripts/enum_catalog.mjs
   role: verifier

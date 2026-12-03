@@ -54,7 +54,7 @@ artifacts:
   note: "engine ブロック単体 (sha256 582c93c17bcd4fa618bfb74c733c3d679e197e8749ec4bbcc8821d3a6610d5c0・K1282..K1315 chain と同一 bytes・pin bd5f22e4… を explore/verify 両機体が startup ゲートで照合)。"
 ---
 - path: research/log/2026-11-25-strip-z13-min8-single-owner-note.md
-  role: declaration
+  role: log
   commit: cd47356ea1c56c1840b3f5a86de78e2f251400af
   note: "単一オーナー宣言ノート (32,079 bytes・sha256 3158057aefe69dc585eeed87da09e7d493ef809bb934a2ee18bc3bc30828bd4d)。§1 主張 (7 補題 + T-Z13 + 系 1/2)・§2 紙面証明全文 (機械実行前に先行開示・publish-then-execute)・§3 凍結探索・§4 宣言 battery 8,631 点 fail-closed + 公式 4 走 protocol・§4.5 主張の区別・§5 open 登録・§6 宣言前探査の全開示 (honest)・§7 次レーンへの申し送り (T-Z14 floor-9)。",
 - path: research/experiments/strip-z13-min8-20261125/verify_k1317.py

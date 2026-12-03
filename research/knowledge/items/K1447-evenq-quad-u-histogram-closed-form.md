@@ -29,7 +29,7 @@ artifacts:
   role: proof
   note: '定理F2 (per-arc ヒストグラム数え上げ: Di を通る直線の内訳 q+1 = 対辺2 + δ + 残り q−2)・系H2・二分法表の導出と開発バグの開示。'
 - path: research/experiments/ag2q-evenq-quad-u-histogram-closed-form-20261130/probe_k1447.js
-  role: probe
+  role: source
   note: 決定的 (LCG seed 0x12345678・フェーズ p1..p4+merge)。13 checks ALL PASS。E1-E4 q=4,8 全列挙、E5 q=16,32 サンプリング、E6a 恒等式・E6b 二分法表総和 q≤64・E6c K1446 クロスキット整合。
 - path: research/experiments/ag2q-evenq-quad-u-histogram-closed-form-20261130/verify_k1447.py
   role: verifier
@@ -44,7 +44,7 @@ artifacts:
   role: manifest
   note: 全 7 ファイルの sha256 表。
 - path: research/experiments/ag2q-evenq-quad-u-histogram-closed-form-20261130/fresh_run.sh
-  role: reproduce
+  role: source
   note: FRESH-RUN 再生成スクリプト (約 2〜5 秒/走・全決定性)。
 scope: 定理F2・系H2・二分法表は標数2 (q=2^h) PG(2,q) の全称定理 (全 4-arc・全 S-回避直線)。K1444 のチャート集計形式 {5,6} 内訳 (チャート内 4-部分集合) は未着手の別問題。≥5 点部分集合 (5-arc, hyperoval) への拡張は未着手。標準 11×11 空盤・19 roots・二石root {60,27}・第三手 {100,108}・S2・全 closure class は全時点 UNKNOWN・verdict 不消費 (本成果は有限幾何 bookkeeping のみ)。
 evidence: 宣言 5f4b660e (HEAD pin b9905492・事前登録表・事前実行開示済み) → kit 82101b04 (8 file・fetch-back 8/8 byte-exact) → 完了log + 本 item。probe 13 checks 2 走 byte 一致 (0f1060f3…)・独立 verifier 6 checks ALL_OK 2 走 byte 同一 (1475f883…)。宣言初稿の転記ミス (q=16 N 366,393,600→178,214,400、q=32 u=6 720→840) を kit push 前に BigInt 再計算で発見・修正、kit 本体出力への影響なし。開発バグ 2 件 (未使用 lhs 行の残留ほか) は PROOF.md に開示。

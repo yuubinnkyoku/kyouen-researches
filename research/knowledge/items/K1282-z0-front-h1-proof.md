@@ -45,10 +45,10 @@ artifacts:
   role: proof
   note: 単一オーナー宣言ノート（出版 89a8b438・観測 HEAD 4db1ffbc 側最新 main・対抗宣言なし）。定理 T-H1/T-Q/T-LC/T-L3/T-C4/T-II/T-E/T-B0′ と行1基底 J1–J5・床分類 F0–F6 の証明全文・主張区分（census≠証明・C-II2 open 明記）・protocol・honest 記録を収録。証明の正本。
 - path: research/experiments/z0-front-h1-proof-20261124/
-  role: machine
+  role: data
   note: '実験キット一式（出版 2ca77ca6・11 ファイル: README・verify_k1282.py (sha256 7b70993a...)・engine_block.py (pin bd5f22e4...)・exploration {census1, explore_ladder}・dryrun 3 本+dry0 事故記録）+ 公式監査成果物（同一 dir に出版: audit_run1-4.json・run1-4.info・detcheck.txt・tamper 記録 16 ファイル・MANIFEST-sha256・監査出版 commit 79163e48）。'
 - path: research/log/2026-11-24-z0-front-h1-proof.md
-  role: report
+  role: log
   note: 実行 log（宣言→機体→fetch-back 公式監査→出版の全記録・受入判定・次課題）。
 ---
 

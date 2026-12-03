@@ -30,7 +30,7 @@ artifacts:
   role: proof
   note: 補題M1・定理D (枠計算+射影帰納)・系1/系2・定理E (witness 構成)・対照定理・ffff 和恒等式の導出と開示・機械検証範囲。
 - path: research/experiments/ag2q-char2-diagonal-line-u4-absence-20261130/probe_k1445.js
-  role: probe
+  role: source
   note: 決定的 (LCG seed 固定・GF 原始性 assert)。P1 対角点共線 q=4..256・P2 held∈{0,1,3}/u=6−held・P3 external 全 c q=8,16+q=32 (case spectra・u3⟺δ・λ≡対角点・count3)・P5 奇 p 対照・P6 和恒等式・P7 tangent/secant 再導出・P8 定理E witness q=4..1024。18 checks ALL true。
 - path: research/experiments/ag2q-char2-diagonal-line-u4-absence-20261130/verify_k1445.py
   role: verifier
@@ -45,7 +45,7 @@ artifacts:
   role: manifest
   note: 全 7 ファイルの sha256 表。
 - path: research/experiments/ag2q-char2-diagonal-line-u4-absence-20261130/fresh_run.sh
-  role: reproduce
+  role: source
   note: FRESH-RUN OK (probe+verifier 再生成 hash 一致・約160秒・全決定性)。
 scope: 定理D/E・系1/系2・対照定理は PG(2,q) 標数2 の全称定理 (全 4-arc・チャート非依存)。K1444 残務の u-ヒストグラム {5,6} 内訳閉形式は未着手 (probe P3 hist にデータ記録)。5 点以上への拡張 (対角線の高次類似) は未着手。LS・monomial hyperoval への拡張は K1444 から引き継ぎ残務。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費 (本成果は有限幾何 bookkeeping のみ)。
 evidence: 宣言 (本 log と同一 session・HEAD pin eef5299c・事前登録表つき・事前実行開示済み) → kit (8 file・fetch-back byte-exact) → 完了log + 本 item。probe 2 走 byte 一致 (68c35e01…)・独立 verifier 13 checks ALL_OK 2 走 byte 同一 (db26a88c…)・fresh_run FRESH-RUN OK・宣言の事前登録表 10 項目と実測の偏差ゼロ。開発バグ 4 件 (GF(256) 0x11B 非原始・V8 minDet 実装誤り・V7 JSON キー型不一致・P2 check 厳格すぎ) は PROOF.md §9 に開示。

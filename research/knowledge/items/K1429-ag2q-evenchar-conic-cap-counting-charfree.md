@@ -41,7 +41,7 @@ artifacts:
   role: data
   note: Python 独立検証器 V1..V5 (桁ごとGF・零点数q+1+二重直線排除・DFSなし直接計数)
 - path: research/experiments/ag2q-evenchar-conic-cap-counting-charfree-20261129/kit/fresh_run.sh
-  role: code
+  role: source
   note: 再現スクリプト (約90秒・byte再現性検証済み)
 ---
 

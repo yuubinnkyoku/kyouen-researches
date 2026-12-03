@@ -30,7 +30,7 @@ relations:
   note: sweep43掃引正本（7940638f…）をcost referenceとして読み出し
 artifacts:
 - path: research/experiments/n11-residual72-unsafe-classification-add2stones-20261120/README.md
-  role: document
+  role: log
   note: 実験README（入力正本のSHA pin・要約・解釈・再現方法）
 - path: research/experiments/n11-residual72-unsafe-classification-add2stones-20261120/unsafe_classification_add2stones_20261120.py
   role: verifier

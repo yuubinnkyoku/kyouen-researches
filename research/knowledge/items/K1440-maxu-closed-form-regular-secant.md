@@ -27,7 +27,7 @@ artifacts:
   role: proof
   note: T1/T2/C1 証明・帰結 C2〜C4・限界・開発バグ開示
 - path: research/experiments/ag2q-regular-secant-maxu-closed-form-20261130/probe_k1440.js
-  role: probe
+  role: source
   note: 決定的・乱数不使用。全列挙・パラメータ機械逆写像・還元検査・sumset 探索
 - path: research/experiments/ag2q-regular-secant-maxu-closed-form-20261130/verify_k1440.py
   role: verifier
@@ -39,7 +39,7 @@ artifacts:
   role: manifest
   note: 全 7 ファイルの sha256 表
 - path: research/experiments/ag2q-regular-secant-maxu-closed-form-20261130/fresh_run.sh
-  role: reproduce
+  role: source
   note: FRESH-RUN OK・約 17 秒で probe+verifier+決定性双対を全再現
 scope: C1 は regular (conic ∪ nucleus) × secant chart (hinf=2) に限る。external chart (hinf=0) は K1441 で一部前進 (t=4 の全称特徴づけ L1・2t−3 則の予想 B・h 奇偶の予想 D) するが一般式は未解決。非正則 hyperoval への拡張は未解決 (LS secant は t=7,8 で 6 < 10 で閉形式が偽、LS external は t=4 で 14 vs regular 12)。q=32 secant は t ≤ 7 のみ全列挙 (t ≥ 8 は C1 の全称証明が担保)。T2 の等号達成集合の分類は未実施。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
 evidence: 宣言 ffe84fa9 (HEAD pin 0e4b4a41・事前登録表・事前実行の開示つき) → kit b9f384378 (8 file fetch-back byte-exact) → 完了log + 本 item。probe 2 走 byte 一致・verifier 2 走 byte 一致・独立 verifier 36/36 ALL_OK・K1439 出版 8 パート max_u 表の較正完全一致・宣言の事前登録表と実測の偏差ゼロ。

@@ -17,7 +17,7 @@ relations:
     note: K1097 refsolve第二検証正本（d0b5d845…・23行・demand・greedy選定・matching witness）を交差検証の入力として使用し、行集合・demand・greedy9根・matching 23の文書間一致を確認
 artifacts:
 - path: research/experiments/n11-residual23-eight-root-cover-decision-external-second-verification-20261120/README.md
-  role: document
+  role: log
   note: 実験README（4実行byte-identical・71チェック・数え上げ証明書の外部再計算・availability二極化観察・trust境界）
 - path: research/experiments/n11-residual23-eight-root-cover-decision-external-second-verification-20261120/scripts/verify_external_cover8_decision_20261120.py
   role: verifier

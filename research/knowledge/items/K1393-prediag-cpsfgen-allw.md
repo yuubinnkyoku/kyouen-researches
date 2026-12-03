@@ -50,12 +50,12 @@ artifacts:
   role: proof
   note: 単一オーナー宣言ノート (出版 5bd25b49・着手時 HEAD 1f08b0bc・出版時 HEAD f01fc77b・仮番号 K1302 から観測 K1302 出版を受けて K1393 へ再採番の honest 記録・K1393 空き probe)。§1 主張一式 (T-GEPSF/T-GEBED/L-BU-GEN・C1–C4・既刊との境界)・§2 手証明全文 (§2.0 型付き子分類と二重帰納の well-founded 性・§2.1 T-TWIN・§2.2 閉形式から L-BU-GEN 導出・§2.3 奇数 w ステップ mex 表・§2.4 偶数 w ステップ mex 表・§2.5 床の証明・§2.6 帰納構造のまとめ・§2.7 X4 電池設計瑕疵の宣言前是正の honest 記述)・§3 宣言前探索 (X1–X8/Y1–Y4)・§4 機体宣言 (counts 332,446・変異電池期待値 5 種の事前宣言・predry sha af25dfac…・verify sha 1efdcf9e…・公式監査 discipline)・§5 open 登録 (O-G1..O-G4)・§6 主張の区別。
 - path: research/experiments/prediag-cpsfgen-allw-20261124/
-  role: machine
+  role: data
   note: 実験キット一式 (先行実行出版 35b68ae3) と公式監査成果物 (continuation 実行出版 11563841・MANIFEST path 修正 45c6d8e7)。README・verify_k1303.py (sha256 1efdcf9e…・engine pin bd5f22e4… ゲート内蔵・--tamper-engine/--tamper=hl/hbd/ws/Ls)・engine_block.py (582c93c1…・K1282..K1302 kit と同一 bytes)・explore_k1303.py+.out・explore2_k1303.py+.out (宣言前 X/Y 出力)・predry/ 宣言前 4 走 (byte-identical sha af25dfac…・約 69s/走)、公式監査成果物 (audit_run1-4.out+.info・tamper 5 種×2・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 34 entries)。fetch-back 15+8 (先行実行分の kit/predry・continuation 機械チェック) と 34/34 (成果物) byte 一致・tamper_engine.info 遠隔 size 0 照合。
 - path: research/log/2026-11-24-k1303-cpsfgen-continuation.md
-  role: report
+  role: log
   note: 'continuation 記録 (出版 df150275・着手時 HEAD 4c2c4174・機械チェック (競合出版なし・fetch-back sha 検証)・残工程計画・中止規約)。2 実行分割 chain の honest 記録 (K1301 と逆配置: 先行=宣言+kit・continuation=公式監査以降)。KIT と宣言の bytes は continuation で一切変更していない。'
 - path: research/log/2026-11-24-prediag-cpsfgen-allw.md
-  role: report
+  role: log
   note: 'run log (先行実行: 宣言前探索→宣言→kit→predry まで・continuation 実行: 機械チェック→公式 4 走→変異電池 5/5→成果物出版→fetch-back 34/34 の全工程記録・受入判定・運用知見・次課題)。'
 ---

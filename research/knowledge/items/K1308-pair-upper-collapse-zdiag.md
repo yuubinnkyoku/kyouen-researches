@@ -38,10 +38,10 @@ artifacts:
   role: proof
   note: 単一オーナー宣言ノート（出版 eabcb742・着手時/出版時 HEAD 295b9505〔Part DW レーン・非接触〕・K1308 空き確認・K1306 (SLB) / K1307仮 (REMO) レーンとの非接触明記）。§1 主張一式（T-UH・T-DU′・Z-DIAG・L-SB・被包関係・面 z≤2 全 k 閉包・C-SUM 予想・REFUTED・OBS-WC/OBS-BW）・§2 手証明全文（2.0 帰納パケットと well-founded 性・2.1 T-UH 均一化・2.2 Z-DIAG case 表・2.3 T-DU′・2.4 L-SB と B-exit 境界読み・2.5 基底部・2.6 honest 電池設計記録：b0 定義域ガードと ty=1,502 の事前宣言）・§3 宣言前探索（E1–E9 凍結数値）・§4 機体宣言（counts 20,588・変異表 9 種事前宣言・predry sha d3e244f4…）・§5 open 登録 O1–O3/F1/F2・§6 主張の区別。証明の正本。
 - path: research/experiments/pair-upper-20261124/
-  role: machine
+  role: data
   note: '実験キット一式（出版 28959626・成果物 30bbcbb5）: README・verify_k1308.py (sha256 973c97a5…・engine pin bd5f22e4… ゲート内蔵)・engine_block.py (582c93c1…・K1282..K1305 chain と同一 bytes)・explore_upper.py / explore_upper.out (84df9a1b…・E1–E9 凍結)・output dryrun1-4 (+.info・byte-identical d3e244f4…) + 公式監査成果物（audit_run1-4.out+.info・tamper 9 ファイル・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 27 entries・13/13 fetch-back byte 照合）。'
 - path: research/log/2026-11-24-pair-upper-collapse.md
-  role: report
+  role: log
   note: 実行 log（宣言→キット→fetch-back 照合→公式 4 走→変異電池→成果物出版→K item・README bullet の全記録・受入判定・次課題）。
 ---
 

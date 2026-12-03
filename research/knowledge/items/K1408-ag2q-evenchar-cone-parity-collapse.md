@@ -36,13 +36,13 @@ artifacts:
   role: certificate
   note: 宣言後 fresh 実行・verify_even.py 50 ゲート全 PASS
 - path: research/experiments/ag2q-evenchar-cone-determinacy-20261129/scripts/cone_keys_even.c
-  role: code
+  role: source
   note: 出版 K1407 cone_keys13.c への偶数体四則 (GF(4)/GF(8)) と HBITS ヘッドルームのみ追加 (奇数 q 出力全 field 不変で較正)
 - path: research/experiments/ag2q-evenchar-cone-determinacy-20261129/scripts/py_cone_even.py
-  role: code
+  role: source
   note: 独立第2実装 (from scratch・profile は終端超集合の直接部分集合計数)
 - path: research/experiments/ag2q-evenchar-cone-determinacy-20261129/scripts/boardwide_caps.py
-  role: code
+  role: source
   note: 板全体 cap 完全列挙 (AG(2,4), AG(2,8))
 - path: research/experiments/ag2q-evenchar-cone-determinacy-20261129/out/cq8.json
   role: data

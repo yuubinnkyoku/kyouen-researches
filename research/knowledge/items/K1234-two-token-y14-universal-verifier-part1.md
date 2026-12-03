@@ -23,7 +23,7 @@ relations:
     note: "残余ゲームHの定義と単一トークン閉形式のraw anchor（C1b・merge corollary）"
 artifacts:
 - path: research/experiments/vertical-fiber-two-token-y14-parametric-allz-proof-20261122/README.md
-  role: document
+  role: log
   note: "実験README（機械構成・転写照合・12チェック+part2 C1d/C11r 14チェック結果表・bounded-memoization twin設計〔y12/y13 part1と同一設計〕・3回決定性・fail-closed 5件・再現コマンド・observed→proved昇格判定・CI step不登録の理由・解釈規約）"
 - path: research/experiments/vertical-fiber-two-token-y14-parametric-allz-proof-20261122/verify_y14_universal.py
   role: verifier

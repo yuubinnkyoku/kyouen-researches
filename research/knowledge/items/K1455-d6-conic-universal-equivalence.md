@@ -24,19 +24,19 @@ artifacts:
   role: proof
   note: 補題N4・定理D6c・系1/2/3 の完全証明と開発バグ6件の開示
 - path: research/experiments/ag2q-d6-conic-equivalence-20261130/probe_d6_equivalence.py
-  role: verification
+  role: verifier
   note: 主実装。21 checks PASS (補題N4 pencil 単射 q=8..64、conic/非conic 6-arc 標本、H 内 6-subset 全列挙 q=8/16、PG(2,4) 6-arc 完全全列挙 168 hyperoval)。2走 byte 同一 out sha256 f5257adb…
 - path: research/experiments/ag2q-d6-conic-equivalence-20261130/verify_d6_equivalence.py
-  role: verification
+  role: verifier
   note: 独立実装 (carry-less GF + Fermat 逆元・別既約多項式・line-pair pencil conic・別 nucleus 掃き出し・別 LCG)。14 checks ALL_OK。2走 byte 同一 out sha256 6462b75e…
 - path: research/experiments/ag2q-d6-conic-equivalence-20261130/out/probe_d6_equivalence.json
-  role: output
+  role: data
   note: probe 実行ログ
 - path: research/experiments/ag2q-d6-conic-equivalence-20261130/out/verify_d6_equivalence.json
-  role: output
+  role: data
   note: verify 実行ログ
 - path: research/log/2026-11-30-k1455-d6-conic-equivalence.md
-  role: completion
+  role: log
   note: 経緯・検証・開発バグ・残務
 scope: PG(2,q) 標数2・任意 q=2^h の全称命題 (q=2 は 6-arc 不存在で空虚的、q=4 は完全全列挙+全称証明)。標数奇数は対象外 (対角点非共線)。「非退化 6 点の全共線は起こらない」は EXHAUSTIVE q≤16 の観察のままで全称主張しない (系2 の相異なる性とは別命題)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
 ---

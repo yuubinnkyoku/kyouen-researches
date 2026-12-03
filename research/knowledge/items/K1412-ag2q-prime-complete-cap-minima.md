@@ -32,10 +32,10 @@ artifacts:
   role: proof
   note: 正規化補題の証明・補題較正・3 バグ開示
 - path: research/experiments/ag2q-prime-complete-cap-minima-20261129/scripts/exhaustive_complete.c
-  role: code
+  role: source
   note: ecc 三角形正規化網羅 (zig cc 0.13.0, 決定論的 2 回 byte 一致)
 - path: research/experiments/ag2q-prime-complete-cap-minima-20261129/scripts/verify_witness.py
-  role: code
+  role: source
   note: 独立 verifier (全直線センサス・完全性・方向被覆)
 - path: research/experiments/ag2q-prime-complete-cap-minima-20261129/out/results.json
   role: data

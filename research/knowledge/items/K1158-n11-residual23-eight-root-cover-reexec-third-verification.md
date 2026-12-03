@@ -17,7 +17,7 @@ relations:
     note: 本検証はK1147の出版byte（判定機・判定正本・K1097/K1102/下界監査5正本・外部検証機・出版監査）にSHA-256 fail-closed pinで依存し、それ以外の入力を使わない
 artifacts:
 - path: research/experiments/n11-residual23-eight-root-cover-decision-reexec-third-verification-20261120/README.md
-  role: document
+  role: log
   note: 実験README（7 pin表・2段機械（判定機→外部検証機）の4+3実行手順・tamper 2件・ベース名依存性の記録・解釈規約・収穫物SHA）
 - path: research/experiments/n11-residual23-eight-root-cover-decision-reexec-third-verification-20261120/scripts/verify_k1147_reexec_third_20261120.py
   role: verifier

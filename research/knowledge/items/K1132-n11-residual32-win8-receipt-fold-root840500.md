@@ -29,7 +29,7 @@ artifacts:
     role: verifier
     note: 純Python・乱数なし・1,148行・約8.1秒/実行。チェーン全段frontier再計算・fold21 pristine rerun gate・K1125/K1089/K1097再検証・2方法被覆幾何・target簿記更新
   - path: research/experiments/n11-residual32-win8-receipt-fold-root840500-20261120/scripts/build_fold22.py
-    role: generator
+    role: source
     note: fold21出版機（SHA pin 44399cc5…）からの変換生成スクリプト（全置換出現回数assert・stale定数grep・py_compile・PIN256 43件/PINS 12件の件数assert）
   - path: research/experiments/n11-residual32-win8-receipt-fold-root840500-20261120/output/win8-root840500-receipt-fold-20261120.json
     role: data

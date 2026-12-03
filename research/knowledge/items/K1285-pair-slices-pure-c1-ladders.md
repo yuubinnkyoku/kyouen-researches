@@ -41,10 +41,10 @@ artifacts:
   role: proof
   note: 単一オーナー宣言ノート（出版 2114a771・観測 HEAD 81ae89f1〔着手時 0b113ef3・いずれも探査レーンで非接触〕・K1285 空き確認・対抗宣言なし）。T-PS0/1/2・T-L1/L2/L3・T-ALM・L-EMPTY/L-11z0/L-1s・C-PB2/C-PC の証明全文（§2.0-2.9・手分類と予算帰納の well-founded 性・v readings）・宣言前探索実績・機体宣言（sha・counts・変異表）・open 登録と未来課題 F1-F3・honest 記録を収録。証明の正本。
 - path: research/experiments/pair-slices-20261124/
-  role: machine
+  role: data
   note: '実験キット一式（出版 2c70a1b6・成果物 c4b66682）: README・verify_k1285.py (sha256 a4165f68…・engine pin bd5f22e4… ゲート内蔵)・engine_block.py (582c93c1…・K1282/K1283/K1284 kit と同一 bytes)・exploration {explore_k1285.py, explore_k1285.out: E1-E6・E5/E6 は open 登録 census}・output dryrun1-4 (+.info) + 公式監査成果物（audit_run1-4.out+.info・tamper 8 ファイル・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 31 entries・全 size/full-text 照合）。'
 - path: research/log/2026-11-24-pair-slices-pure-c1-ladders.md
-  role: report
+  role: log
   note: 実行 log（宣言→キット→fetch-back 照合→公式 4 走→変異電池→成果物出版→K item・README bullet の全記録・受入判定・次課題）。
 ---
 

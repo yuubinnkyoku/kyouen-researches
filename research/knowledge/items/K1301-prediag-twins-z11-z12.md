@@ -41,10 +41,10 @@ artifacts:
   role: log
   note: continuation 記録 (出版 391cf512)。先行 hourly 実行の宣言+kit 出版 (17:19:17Z/17:19:58Z) 後 1 時間 39 分の audit 成果物停滞を記録し、宣言 bytes・kit bytes を一切変更せずに残工程 (公式 4 走・変異電池・成果物出版・K item・README bullet・run log) を継続した旨と競合時中止規約を先行出版 (publish-then-execute の実行側)。fetch-back 15/15 sha 照合を先に確認。
 - path: research/experiments/prediag-twins-z11z12-20261124/
-  role: machine
+  role: data
   note: 実験キット一式 (宣言出版 eb045ea2・監査成果物出版 eef36f40)。README・verify_k1301.py (sha256 6026e07f…・engine pin bd5f22e4… ゲート内蔵・--tamper-engine/--tamper=z11s/z11b/z12s/z12b)・engine_block.py (582c93c1…・K1282–K1299 kit と同一 bytes)・explore_k1301.py+.out・explore2_k1301.py+.out (宣言前 discovery + wide census + z13/z14 OBS + L-BU13G/L-BU14G 発現 + typed self-check)・predry/ 宣言前 4 走 (byte-identical sha 70206d62…)、公式監査成果物 (audit_run1-4.out+.info・tamper 5 種×2・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 34 entries)。fetch-back 15/15 + 20/20 byte 一致・tamper_engine.info 遠隔 size 0。
 - path: research/log/2026-11-24-prediag-twins-z11z12.md
-  role: report
+  role: log
   note: 実行 log (先行実行の宣言→kit、continuation 実行の記録 391cf512→fetch-back 再検証→公式 4 走→変異電池→成果物出版 eef36f40 と fetch-back 20/20→K item・README bullet の全記録・受入判定・次課題・2 実行分割の honest 記録)。
 ---
 

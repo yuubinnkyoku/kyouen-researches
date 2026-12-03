@@ -38,10 +38,10 @@ artifacts:
   role: proof
   note: 単一オーナー宣言ノート (出版 506a7d18・観測 HEAD 4377c987〔着手時〕/ 4f731fb1〔push 直前再取得〕・直接 path probe で K1299 空き・対抗宣言なし)。§1 主張一式 (T-PDT9/T-BDT9/T-PDT10/T-BDT10・L-BU9G/L-BU10G・C1 K1294 O9″ z9/z10 部分解決・C2 sharpened C-PSF′ w=9,10・C3 L-BUzG 族 11 枝)・§2 typed 証明全文 (§2.0 子分類・§2.1–§2.2 z9 band/bed の mex 場合表〔層域横断 2 行の構造記述含む〕・§2.3–§2.4 z10 band/bed〔横断ゼロ〕・§2.5 閉形式からの補題導出・§2.6 well-founded 性・§2.7 honest 記述)・§3 宣言前探索 (X1–X8/Y1–Y8・typed self-check 宣言前検証 3,878+228 bad 0)・§4 機体宣言 (counts 90,535・変異電池期待値の事前宣言)・§5 open 登録 (O9‴/O10‴/O11/O12/O13)・§6 主張の区別。
 - path: research/experiments/prediag-twins-z9z10-20261124/
-  role: machine
+  role: data
   note: 実験キット一式 (出版 fc3f987f・監査成果物出版 f9afeadd)。README・verify_k1299.py (sha256 0fa53559…・engine pin bd5f22e4… ゲート内蔵・--tamper-engine/--tamper=z9s/z9b/z10s/z10b)・engine_block.py (582c93c1…・K1282–K1294 kit と同一 bytes)・explore_k1299.py+.out・explore2_k1299.py+.out (宣言前 discovery + wide census + z11/z12 OBS + L-BU11G/L-BU12G 発現 + typed self-check)・predry/ 宣言前 4 走 (byte-identical sha e9b3784a…)、公式監査成果物 (audit_run1-4.out+.info・tamper 5 種×2・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 34 entries)。
 - path: research/log/2026-11-24-prediag-twins-z9z10.md
-  role: report
+  role: log
   note: 実行 log (宣言→kit→fetch-back 15/15→公式 4 走→変異電池→成果物出版 f9afeadd と fetch-back 20/20→K item・README bullet の全記録・受入判定・次課題)。
 ---
 

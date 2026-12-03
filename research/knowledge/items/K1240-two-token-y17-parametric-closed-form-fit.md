@@ -78,7 +78,7 @@ artifacts:
   role: verifier
   note: 正本検証器（part2正本・SHA-256 4253cf29…・14チェック構成。part1出版正本はcommit 33e0a062・SHA 2110ecbb…・12チェック・part2はpart1 byteのin-place拡張〔y=13..y=16 part2手続き〕でpart1 12チェック本体はbyte不変）
 - path: research/experiments/vertical-fiber-two-token-y17-parametric-allz-proof-20261123/output/audit.json
-  role: audit-output
+  role: verifier
   note: part2フル14チェック監査正本（SHA-256 fd4b7d8c…・total_points 6,926,065・total_bad 0・型457,645・3実行byte-identical〔2同一cwd+1隔離再生成〕。part1 12チェック正本はSHA 301f7690…・commit 33e0a062）
 - path: research/experiments/vertical-fiber-two-token-y17-parametric-allz-proof-20261123/census_rows.py
   role: verifier

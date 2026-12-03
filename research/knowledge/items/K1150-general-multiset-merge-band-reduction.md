@@ -26,7 +26,7 @@ artifacts:
   role: log
   note: 選定・導出・採番再確認（K1148/K1149 の並走取得とK1149二重衝突の観測）・出版記録
 - path: research/log/2026-11-20-general-multiset-merge-lane-single-owner-note.md
-  role: note
+  role: log
   note: 単一オーナー宣言（commit f7ad833c07・先行出版）
 scope: >-
   κ=1 残余ゲーム H(R;X;z)。全称主張は還元定理のみ: sum X = S の全マルチセット・

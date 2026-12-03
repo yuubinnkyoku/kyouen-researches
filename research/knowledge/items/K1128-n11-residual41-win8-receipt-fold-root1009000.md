@@ -29,13 +29,13 @@ artifacts:
     role: verifier
     note: 純Python・乱数なし・1,028行・約3.0秒/実行。チェーン全段frontier再計算・fold18 preverified rerun gate・K1119/K1091/K1097再検証・2方法被覆幾何・target簿記更新
   - path: research/experiments/n11-residual41-win8-receipt-fold-root1009000-20261120/scripts/build_fold19.py
-    role: generator
+    role: source
     note: fold18出版機（SHA pin）からの変換生成スクリプト（全置換出現回数assert・stale定数grep・py_compile）
   - path: research/experiments/n11-residual41-win8-receipt-fold-root1009000-20261120/scripts/fold_win8_root00901010_preverified.py
     role: verifier
     note: fold18出版機のmarker-reversible preverified写し（SHA-256 d342f1f8…・FOLD_PREVERIFIED_CHAIN=1でのみrerun gate群をスキップ・デフォルトは完全連鎖と同一）
   - path: research/experiments/n11-residual41-win8-receipt-fold-root1009000-20261120/scripts/make_preverified_patch.py
-    role: generator
+    role: source
     note: preverified写しの自動生成とreverse patch検証
   - path: research/experiments/n11-residual41-win8-receipt-fold-root1009000-20261120/output/win8-root1009000-receipt-fold-20261120.json
     role: data

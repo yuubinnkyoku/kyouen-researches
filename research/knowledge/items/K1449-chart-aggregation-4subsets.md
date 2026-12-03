@@ -31,13 +31,13 @@ artifacts:
   role: proof
   note: 閉形式導出全文 (secant h 奇偶・ケース別、tangent 組み立て、external FINITE データ、開発バグ 2 件の開示)
 - path: research/experiments/ag2q-chart-aggregation-4subsets-20261130/probe_chartagg.py
-  role: verification
+  role: verifier
   note: 決定的 probe。q=2..128 完全列挙、C1–C5 41 checks PASS、2 走 byte 同一
 - path: research/log/2026-11-30-k1449-chart-aggregation-secant-declaration.md
-  role: declaration
+  role: log
   note: 事前登録表 (publish-then-execute、事前実行の開示形式)
 - path: research/log/2026-11-30-k1449-chart-aggregation-secant-completion.md
-  role: completion
+  role: log
   note: 偏差ゼロ・全チェック PASS・K1444 残務状態更新
 scope: secant/tangent の集計閉形式は正規形 hyperoval のチャートに限る全称主張 (LS・monomial への拡張は残務)。external N5/N6 は本項出版時点では q≤128 の有限データだったが、K1450 で閉形式化・全称証明済み。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費 (本成果は有限幾何 bookkeeping のみ)。
 ---

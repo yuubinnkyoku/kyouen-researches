@@ -38,19 +38,19 @@ artifacts:
   role: proof
   note: 定理A/C/E・補題V/W/Y・トレース補題・系Fの完全証明と開発バグ6件の開示
 - path: research/experiments/ag2q-delta-closed-forms-universal-20261130/probe_delta_forms.py
-  role: verification
+  role: verifier
   note: 決定的 probe。125/125 PASS、2走 byte 同一 sha256 db900081…
 - path: research/experiments/ag2q-delta-closed-forms-universal-20261130/verify_delta_forms.py
-  role: verification
+  role: verifier
   note: 独立実装 (別既約多項式 x³+x²+1 等・log表演算・ガウス消去による対角点・別ペアδ)。15/15 ALL_OK、2走 byte 同一 sha256 96c08cac…。GF(4)⁴/GF(8)³ 全点評価は次数<q で恒等式検証が厳密。
 - path: research/experiments/ag2q-delta-closed-forms-universal-20261130/out/probe_delta_forms.json
-  role: output
+  role: data
   note: probe 実行ログ (sha256 800a501a…)
 - path: research/experiments/ag2q-delta-closed-forms-universal-20261130/out/verify_delta_forms.json
-  role: output
+  role: data
   note: verify 実行ログ (sha256 8cd25ca2…)
 - path: research/log/2026-11-30-k1452-delta-closed-forms-universal.md
-  role: completion
+  role: log
   note: 宣言・完了・偏差ゼロ・開発バグ開示・残務
 scope: 正則 hyperoval 正規形に限る (LS・monomial hyperoval 拡張は残務)。任意 q=2^h の全称主張 (h≥3 の別既約多項式での独立検証を含む)。≥5 点部分集合への拡張 (五角形の対角線共点・K1454) は証明済み。N5/N6 の δ 閉形式経由再導出は残務。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費 (本成果は有限幾何 bookkeeping のみ)。
 ---

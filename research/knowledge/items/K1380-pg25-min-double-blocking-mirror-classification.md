@@ -31,7 +31,7 @@ relations:
   note: PG(2,9) の min ∈ [19,26] に対し三角形系は 3q = 27 を与える (既知上界と整合)。
 artifacts:
 - path: research/experiments/pg25-min-double-blocking-mirror-20261128/README.md
-  role: document
+  role: log
 - path: research/experiments/pg25-min-double-blocking-mirror-20261128/out/results.json
   role: data
 - path: research/experiments/pg25-min-double-blocking-mirror-20261128/out/verify_log.txt

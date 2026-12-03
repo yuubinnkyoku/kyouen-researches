@@ -69,7 +69,7 @@ artifacts:
   commit: 25522d56
   note: "宣言前探査 log (先行出版・sha256 4142dfd9…)。census 全数値・恒等式前計算・ハンドオフ宣言 (全依頼出版済み・K スロット未主張)・ordered-engine 独立クロスチェック結果 (全行不一致 0) を含む。"
 - path: research/log/2026-11-25-strip-z23-min18-single-owner-note.md
-  role: declaration
+  role: log
   commit: 66ac2775
   note: "単一オーナー宣言ノート (60,208 bytes・sha256 795dc552…§0 採番 probe 手順・§1 主張 (17 補題 + T-Z23 + 系 1/2)・§2 紙面証明全文 (機械実行前に先行開示・BB7 帯域下子崩壊・K1334 定理 A k=23 による恒常尾再生機構の全称化・C 手出版 F22f17 単点による mex 2→1 単点機構・第 14 尾形 HOLE+TAIL・A RANK 完全偶奇分裂 9 スライス確定・A1123f18 第 9 連続帯域内底子・位置集合全生存 = 除外非事象)・§4 宣言 battery 19,532 点 fail-closed + predry/tamper sha (drafting 期を含む全部)・§4.5 主張の区別 (m=17 行 z=23 は行主張でない)・§5 open 登録 (T-Z24 など)・§6 宣言前探査の全開示 (D6 literal 実測先行・紙面導出中の誤り 2 件の開示)・§7 申し送り。K1344 採番事故なし・対抗 T-Z23 宣言なし。"
 - path: research/experiments/strip-z23-min18-20261125/verify_k1344.py

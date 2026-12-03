@@ -35,16 +35,16 @@ artifacts:
   role: proof
   note: 補題U/U'・定理X の全称導出・λ-ラベル別証明面・観察E・開発バグ4件の開示
 - path: research/experiments/ag2q-external-agg-secant-uniformity-20261130/probe_extagg.py
-  role: verification
+  role: verifier
   note: 決定的 probe。57 checks PASS (C1–C9b)、2走 byte 同一 sha256 979693e1…
 - path: research/experiments/ag2q-external-agg-secant-uniformity-20261130/verify_k1450.py
-  role: verification
+  role: verifier
   note: 独立実装 (逆既約多項式・比構成方向点・Fermat逆元・グループ化R)。33 checks ALL_OK、2走 byte 同一 sha256 c2358e7f…
 - path: research/log/2026-11-30-k1450-external-agg-secant-uniformity-declaration.md
-  role: declaration
+  role: log
   note: 事前登録表 (publish-then-execute・事前実行の開示形式)
 - path: research/log/2026-11-30-k1450-external-agg-secant-uniformity-completion.md
-  role: completion
+  role: log
   note: 偏差ゼロ・全チェック PASS・残務一覧
 scope: 補題U/U'・定理X は任意 hyperoval・全 q=2^h の全称主張。N3/N5/N6 閉形式は正則 hyperoval 正規形チャートに限る (N3 は K1442 依存)。LS・monomial hyperoval への拡張と観察E の全称化は残務。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費 (本成果は有限幾何 bookkeeping のみ)。
 ---

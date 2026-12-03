@@ -14,7 +14,7 @@ relations:
     note: 残余23行 零triple-provider第四幾何（出版 machine 3969a050・監査 7c21ad16・item 1d1b185a）の実験一式（検証機・3入力fixture・監査正本）の、出版後の別実行者によるpristine再実行第三検証。出版レーンの環境に加え、第4〜7環境相当（同一cwd 2回・隔離tree/cwd/HOME・隔離+PYTHONHASHSEED=random）で出版監査 c4e55dbe とbyte一致した
 artifacts:
 - path: research/experiments/n11-residual23-direct-fourth-geometry-reexec-third-verification-20261120/README.md
-  role: document
+  role: log
   note: 実験README（pin表・harness仕様・4実行手順・tamper・再現コマンド・解釈規約）
 - path: research/experiments/n11-residual23-direct-fourth-geometry-reexec-third-verification-20261120/scripts/verify_k1156_reexec_third_20261120.py
   role: verifier

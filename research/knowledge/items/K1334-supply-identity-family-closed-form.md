@@ -39,7 +39,7 @@ artifacts:
   role: data
   note: "出版 chain engine 単体 (sha256 582c93c1…・startup pin bd5f22e4…)。K1282..K1332 chain と同一バイト。"
 - path: research/experiments/supply-identity-closedform-20261125/README.md
-  role: doc
+  role: log
   note: "kit README (section 説明・入力 pin manifest・決定性・caveats)。"
 - path: research/experiments/strip-z18-min13-20261125/explore_z18f13.out
   role: data
@@ -75,7 +75,7 @@ artifacts:
   role: data
   note: "出版 chain engine 単体 (sha256 582c93c1…・pin bd5f22e4…)。"
 - path: research/experiments/single-token-tail-supply-identity-theorem-20261126/README.md
-  role: doc
+  role: log
   note: "第二導出の 5 場合分け証明と s=0 degenerate 記録 ( kit bytes は出版時のまま不変・出版時 slot check の部分誤りは当該 log の dated Prior-art correction が開示)。"
 - path: research/log/2026-11-26-single-token-tail-supply-identity-theorem.md
   role: log

@@ -22,7 +22,7 @@ relations:
   note: '観察 (5) の d=10・h=5 特異点が解明: M_10∪{N,INF} が PG(2,32) の hyperoval (Glynn x^{3σ+4}=x^{28} の逆元形式、t=0 込み完全列挙で 0 組)。'
 artifacts:
 - path: research/experiments/ag2q-md-arc-map-20261130/md_arc_map.py
-  role: verification
+  role: verifier
   note: '完全列挙 (全相異なる非零 t 3 点組、直線方程式判定)、両原始多項式で一致 assert、K1476 アンカー (d=6: 0/35/0/1281/0) を assert。MD_ARC_MAP_OK (4s)'
 
 ## 命題

@@ -20,7 +20,7 @@ artifacts:
     role: proof
     note: "L0（軌道分裂）・L1（PSL 所属判定）・L2（偶数位数元の所属表）・L3（D14 反射は split 対合）から定理を導出"
   - path: research/experiments/w82-n7-psl-20261203/README.md
-    role: summary
+    role: log
   - path: research/experiments/w82-n7-psl-20261203/w82.js
     role: verifier
     note: "B1 全数 PSL センサス + A 要素列挙（census / levelA 両モード）"

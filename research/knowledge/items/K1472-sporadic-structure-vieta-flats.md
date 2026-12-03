@@ -30,19 +30,19 @@ artifacts:
   role: proof
   note: 補題SY・系DIV31・命題V・定理F の証明 (DIV31 は軌道分析による手証明・F の十分方向は全称の代数証明)、部分空間調査表、enrichment 観察、開発バグ 5 件の開示、限界 (d=6 未分類・k=6/7 未分類・q=128 開放)
 - path: research/experiments/ag2q-sporadic-structure-vieta-20261130/probe_k1472.py
-  role: verification
+  role: verifier
   note: 主実装 (第一既約多項式 0b100101 log/exp 表・Veronese kernel 国勢・C_31 軌道解析・全 8-subset 列挙・flat closure 検証・h=4..7 部分空間調査)。7 checks PASS・2 走 byte 同一 (out sha256 e266084f…)。約 46s。
 - path: research/experiments/ag2q-sporadic-structure-vieta-20261130/verify_k1472.py
-  role: verification
+  role: verifier
   note: 独立実装 (実行時探索の第二原始既約多項式 41=x^5+x^3+1・carryless shift-XOR + Fermat 逆元・sparse-g 適合システム [t^{2d},t^{d+1},t^d,t²,t,1]・最終列優先消去・echelon 基底の部分空間列挙・τ-ミラーは M_8 上の直接評価)。7 checks ALL_OK・2 走 byte 同一 (out sha256 a9e4645c…)。約 28s。
 - path: research/experiments/ag2q-sporadic-structure-vieta-20261130/out/probe_k1472.json
-  role: output
+  role: data
   note: probe 出力 (S1-S7・k=8 の 20 個の λ-軌道代表 (d=4) と 30 個 (d=6) を含む)
 - path: research/experiments/ag2q-sporadic-structure-vieta-20261130/out/verify_k1472.json
-  role: output
+  role: data
   note: verify 出力 (V1-V7・modulus 41)
 - path: research/log/2026-11-30-k1472-sporadic-structure-vieta-flats.md
-  role: completion
+  role: log
   note: 経緯 (K1470→K1472 改番の経緯を含む)・検証・レジューム
 scope: PG(2,q) 標数2・q=2^h。補題SY は全称 (全 d・全 q)。系DIV31 は q=32 で証明 (一般 q では軌道サイズは |C_{q−1}:Stab| の整除のみ従う)。命題V は d=2^i≥4・2d<q で双射として証明、(32,4) で両方向を機械完全検証。定理F の必要方向 (k=8→flat) は (32,4) の機械完全検証、十分方向 (flat→conic・k∈{8,9}) は h≥5 全称の代数証明。d=6 (Segre) の k=8 家族・k=6/7 家族は未分類 (開放)。q=128 予測は未検証。部分空間調査は h≤7 で完全。enrichment は有限観察。標準 11×11 空盤・19 roots・二石root {60,27}・第三手 {100,108}・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
 ---

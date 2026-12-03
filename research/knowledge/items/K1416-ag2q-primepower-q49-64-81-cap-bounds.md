@@ -35,7 +35,7 @@ artifacts:
   role: data
   note: C census と独立 Python verifier の一致記録 (GATE-OK)。
 - path: research/experiments/ag2q-primepower-cap-bounds-q49-64-81-20261129/MANIFEST-sha256.txt
-  role: audit
+  role: verifier
   note: 53 エントリ + 自己 sha。
 - path: research/experiments/ag2q-primepower-cap-bounds-q49-64-81-20261129/addendum-q121-125-128-169/README.md
   role: data

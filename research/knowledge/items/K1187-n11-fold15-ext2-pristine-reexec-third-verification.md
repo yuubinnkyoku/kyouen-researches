@@ -29,10 +29,10 @@ artifacts:
     role: verifier
     note: "第三検証harness（stdlibのみ・stage分割 pin/recon/rerun/tampers/finalize・fail-closed・SHA-256 76cb4690…・19,208 bytes）"
   - path: research/experiments/n11-fold15-ext2-pristine-reexec-third-verification-root120000038-20261121/output/harness-audit.json
-    role: audit
+    role: verifier
     note: "第三検証harness監査正本（6,858 bytes・gate 53〔pin 10・recon 16・rerun 19・tampers 8〕・all_gates_pass true・SHA-256 cfb6879a8f2d97d478942c33973bcd87eb774abc15fe94f591ff537747185b7f・3実行byte一致）"
   - path: research/experiments/n11-fold15-ext2-pristine-reexec-third-verification-root120000038-20261121/output/reproduction.log
-    role: record
+    role: data
     note: "時系列・battery 3巡の実行記録・受入条件対照"
   - path: research/log/2026-11-21-n11-k1179-fold15-ext2-pristine-reexec-third-single-owner-note.md
     role: log

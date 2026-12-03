@@ -29,7 +29,7 @@ artifacts:
   role: data
   note: 総照合67,513点・bad 0・4実行(隔離cwd・env -i別HOME込み)byte-identical
 - path: research/experiments/ones-pair-total-collapse-20261123/build_verifier.py
-  role: code
+  role: source
   note: K1264出版verifier(SHA-256 108fdd65...)からのエンジン・閉形式ブロック機械抽出機(sha256ゲート付き・手転写ゼロ)
 - path: research/experiments/ones-pair-total-collapse-20261123/probe_ones.py
   role: data

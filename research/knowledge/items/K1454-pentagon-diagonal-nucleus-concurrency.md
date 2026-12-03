@@ -42,19 +42,19 @@ artifacts:
   role: proof
   note: 定理P・補題N1/N2/N3/D′・系H・系D6 の完全証明と開発バグ7件の開示
 - path: research/experiments/ag2q-pentagon-nucleus-concurrency-20261130/probe_pentagon.py
-  role: verification
+  role: verifier
   note: 主実装。18 checks PASS (hyperoval 5-subset 全列挙 q=8/16/32、q=32 par4+N 全35,960件閉形式、一般5-arc 各3,000 (q=16,32,64)、q=4 完全全列挙1,008件、D6 計数)。2走 byte 同一 out sha256 6bef7e97…
 - path: research/experiments/ag2q-pentagon-nucleus-concurrency-20261130/verify_pentagon.py
-  role: verification
+  role: verifier
   note: 独立実装 (別既約多項式・log表・原始元探索・pencil conic・別対角点ペア)。10 checks ALL_OK、par4+N 閉形式は q=64 全635,376件。2走 byte 同一 out sha256 7ee2abb6…
 - path: research/experiments/ag2q-pentagon-nucleus-concurrency-20261130/out/probe_pentagon.json
-  role: output
+  role: data
   note: probe 実行ログ
 - path: research/experiments/ag2q-pentagon-nucleus-concurrency-20261130/out/verify_pentagon.json
-  role: output
+  role: data
   note: verify 実行ログ
 - path: research/log/2026-11-30-k1453-pentagon-nucleus-concurrency.md
-  role: completion
+  role: log
   note: 経緯 (六角形塔の停止から C(q+1,6) 一致による発見)・検証・訂正 (K1454 改番)・残務
 scope: PG(2,q) 標数2・任意 q=2^h の全称命題 (q=2 は 5-arc 不存在で空虚的、q=4 は完全全列挙+全称証明)。標数奇数では対角点が非共線 (Fano) で δ が定まらないため対象外。D6 の逆方向 (退化⟹conic上) は K1455 で全称証明済み。非退化 6 点の非共線は EXHAUSTIVE q≤16 の観察であり全称主張しない (H 内非退化六角形に限れば K1456 で全称証明済み)。LS/monomial hyperoval の pentagon は K1464 定理PM で閉鎖 (d=2^{h−1} の {P(t)}∪{N} が conic X²+YZ 上に載る K1464 定理CT の場合を除き、5-subset は一般に conic 上でない)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
 ---

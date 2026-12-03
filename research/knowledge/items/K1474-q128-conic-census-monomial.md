@@ -26,13 +26,13 @@ artifacts:
   role: proof
   note: 命題E8・系NORM・grid census (fiber 8 重計数と g0=0 の列初期値 1 の根拠)・char 2 分類判定・q=64 幾何交叉検証・開発バグ 5 件の開示、制限 (d=6/q=256/N_norm の理論説明/k=6・7 sporadic は open)
 - path: research/experiments/ag2q-q128-conic-census-monomial-20261130/probe_k1474.py
-  role: verification
+  role: verifier
   note: 主実装 (第一原始多項式 0x13/0x25/0x43/0x83・log/exp 表・cell layout c・q+g0・e-外側ループ)。全 assert PASS (~36 s)。
 - path: research/experiments/ag2q-q128-conic-census-monomial-20261130/verify_k1474.py
-  role: verification
+  role: verifier
   note: 独立実装 (第二原始多項式・carryless 乗算で MUL 表構築・転置 cell layout g0・q+c・f-外側ループ・greedy canonical basis 部分空間列挙・ガウス消去 polar 判定)。probe 全数値・全例題と照合 ALL_OK (77 checks) (~26 s)。
 - path: research/experiments/ag2q-q128-conic-census-monomial-20261130/fresh_run.sh
-  role: verification
+  role: verifier
   note: probe/verify 各 2 走 + sha256 + cmp の自動再現性確認。両方 byte 同一を確認済み。
 - path: research/experiments/ag2q-q128-conic-census-monomial-20261130/out/probe_k1474.json
   role: data

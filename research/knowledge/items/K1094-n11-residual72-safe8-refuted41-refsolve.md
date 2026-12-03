@@ -26,7 +26,7 @@ relations:
   note: 残余72行base state・add-two-stones census・greedy23計画を正本（SHA-256 5fdd342d…）から引き継ぎ
 artifacts:
 - path: research/experiments/n11-residual72-safe8-refuted41-refsolve-20261120/README.md
-  role: document
+  role: log
   note: 実験README（結果・12根選定・需要構造・解釈規約・次の一手）
 - path: research/experiments/n11-residual72-safe8-refuted41-refsolve-20261120/scripts/safe8_refuted41_refsolve_20261120.py
   role: verifier

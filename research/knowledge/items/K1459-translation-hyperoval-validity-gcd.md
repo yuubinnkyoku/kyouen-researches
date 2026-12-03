@@ -30,17 +30,17 @@ artifacts:
   role: proof
   note: 定理V/T・系L の完全証明・K1458 表の全行の説明・erratum・開発バグ 6 件の開示
 - path: research/experiments/ag2q-2power-hyperoval-validity-20261130/probe_k1459.py
-  role: verification
+  role: verifier
   note: 主実装 9/9 PASS (S1 整数恒等式・S2 核/根群・N1/N2 全数列挙 h=3..7・N3 系L・N4 K1458 表 byte 再現・N5 全行 gcd 説明・N6 mirror・N7 d=1 スコープガード)。2走 byte 同一 out sha256 89194ebf…
 - path: research/experiments/ag2q-2power-hyperoval-validity-20261130/verify_k1459.py
-  role: verification
+  role: verifier
   note: 独立実装 8/8 ALL_OK (探索第 2 既約多項式・log/exp 表・原始元探索・行列式不使用の直線交点計数)。2走 byte 同一 out sha256 80550374…
 - path: research/experiments/ag2q-2power-hyperoval-validity-20261130/out/probe_k1459.json
-  role: output
+  role: data
 - path: research/experiments/ag2q-2power-hyperoval-validity-20261130/out/verify_k1459.json
-  role: output
+  role: data
 - path: research/log/2026-11-30-k1459-2power-hyperoval-validity-gcd.md
-  role: completion
+  role: log
   note: 経緯 (K1458 出力の q16d8 矛盾検出から着手)・検証・erratum・残務
 scope: PG(2,q) 標数 2・d = 2^i (1 ≤ i ≤ h−1) の monomial M_d に限る全称命題 (q=2^h, h≥2)。d=6・一般単項式の完全分類は観察/外部文献層。LS/一般 6-arc・δ 塔・monomial 版 Veronese 行列式 (K1458 残務) は対象外。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
 ---

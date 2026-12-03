@@ -24,13 +24,13 @@ relations:
   note: "engine block 転写 chain（pin bd5f22e4…・単体 582c93c1…）は K1282..K1314 kit と同一 bytes。"
 artifacts:
 - path: research/log/2026-11-25-belowband-row3-single-owner-note.md
-  role: declaration
+  role: log
   note: 単一オーナー宣言ノート（出版 da3f6538・単一 commit・sha256 6c6b056fc87d6fc5f9136794138ec616d85f3fb1810fd3b2e794d4496bb44f3c）。§1 主張（L-BR3 転写・OBS-BBL3 (a)–(e)・CONJ-BBL3 免責付き予想）・§2 定義と規約（エンジン pin・掃引格子 n=3..8 の hi/zmax・マージ座標 w:=E+z・R<0 除外）・§3 凍結探索（explore_k1315.py 29f7080a… / .out 558ed202… 82,348 bytes・波 WA..WG・n=8 j=0/1/2 464 本・WG seed=1315 ランダム 150 本）・§4 機体宣言（verify_k1315.py de580d46…・5 電池 1,307 点・変異表 6 種・predry stdout sha 5990db75…・公式実行 O1/O2/O3 構成）・§4.5 主張の区別（定理なし・11×11 UNKNOWN・verdict 不消費）・§5 open 登録・次課題 1–5・§6 honest 経緯（手計算矛盾の解消・実行環境破棄インシデント・凍結 v1→v2）。
 - path: research/experiments/belowband-row3-20261125/
-  role: machine
+  role: data
   note: '実験キット一式（出版 919b51bf/12c402a2・内容修正 3b833e3f/9ae7d106・成果物出版 7954ae84 (Actions) / b522c00e）: README.md（d1c2f5a5…）・verify_k1315.py（de580d46…・engine pin bd5f22e4… startup ゲート・5 電池 1,307 点・tamper 6 種）・engine_block.py（582c93c1…）・explore_k1315.py/.out（29f7080a…/558ed202…・WA L-BR3 924 PASS・WB 生層非崩壊 census・WC クラス census・WD アンカー投票表・WE+WF 抑制・3 ピース適合・WG seed=1315 ランダム）・output/detcheck.json（OFFICIAL-PASS・predry/O1/O2/O3/tamper/kfetch-back 実測・honest notes・fetch-back sha ceda40d7…）。Actions workflow .github/workflows/k1315-publish-out.yml（8bef5e61/67b87d26・runner 再生成 sha ゲート出版）。'
 - path: research/log/2026-11-25-belowband-row3-collapse.md
-  role: report
+  role: log
   note: 実行 log（chain da3f6538→919b51bf→12c402a2→3b833e3f→9ae7d106→8bef5e61→67b87d26→7954ae84→b522c00e→item/log commit・公式実行実測値・tamper 6 種実測・大ファイル転写の incidents と Actions 切替・D5 skip 構成の発見・次課題 CONJ-BBL3 証明）。
 
 ## 概要

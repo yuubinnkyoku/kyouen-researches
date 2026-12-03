@@ -31,19 +31,19 @@ artifacts:
   role: proof
   note: 定理T/T'・主定理・iff 版・Δ₄² 恒等式・塔の系の証明と開発バグ6件の開示
 - path: research/experiments/ag2q-pentagon-conic-noninscription-20261130/probe_k1457.py
-  role: verification
+  role: verifier
   note: '主実装。21 checks PASS (記号 GF(2) 多変数 S1-S10: 構成・各消去段階の閉形式検証・D=Δ₅ (120項)・R=Δ₄ (24項) の単項集合完全一致。有限 N1-N8: q=4 (H 自身=唯一の mixed hexagon)・q=8/16/32 両クラス全件・q=64 mixed 全件 635,376 + par5 20,000 標本の 6×6 Veronese 行列式非零、Δ₄² 数値、衝突方向 100+100、組合せ計数)。2走 byte 同一 out sha256 091f975b…'
 - path: research/experiments/ag2q-pentagon-conic-noninscription-20261130/verify_k1457.py
-  role: verification
+  role: verifier
   note: 独立実装。8 checks ALL_OK (第2既約多項式・原始元探索 log/exp 表・RREF rank・GF(16)/GF(32) multiset 全件による判別式恒等式証明 (V1/V2)・mixed Δ₄² Veronese 恒等式の GF(16) 全件証明 (V3)・7×7/5×5 系の行列式=Δ₅/Δ₄ の数値再導出 (V4/V5)・第2 modulus で q=8/16/32 全件+q=64 の全件/標本 (V6-V8))。2走 byte 同一 out sha256 c646f8f7…
 - path: research/experiments/ag2q-pentagon-conic-noninscription-20261130/out/probe_k1457.json
-  role: output
+  role: data
   note: probe 実行ログ
 - path: research/experiments/ag2q-pentagon-conic-noninscription-20261130/out/verify_k1457.json
-  role: output
+  role: data
   note: verify 実行ログ
 - path: research/log/2026-11-30-k1457-pentagon-conic-noninscription.md
-  role: completion
+  role: log
   note: 経緯 (K1456 レジューム (a)/(c) から着手・手計算の誤り2件を機械再計算で訂正)・検証・開発バグ・残務
 scope: PG(2,q) 標数2・正則 hyperoval H 内の六角形に限る全称命題 (q=2^h, h≥2)。H 外の一般 6-arc・LS/monomial hyperoval (K1453) は対象外。塔の非停止は第1 6-arc 段まで証明済みで第2段以降 (H を離れる) は開放。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
 ---

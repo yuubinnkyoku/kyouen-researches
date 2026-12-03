@@ -32,9 +32,9 @@ artifacts:
   role: proof
   note: 定理A′/V′/B/P2 の証明、全数列挙表 (q=8/16/32/128 × d=2..64)、開放問題7件、開発バグ開示5件
 - path: research/experiments/ag2q-monomial-delta-20261130/probe_monomial_delta.py
-  role: verification
+  role: verifier
   note: 記号エンジン (GF(2)[a,b,c,e]) + 全数列挙 88チェック。out/probe_monomial_delta.json。2走 byte 同一。
 - path: research/experiments/ag2q-monomial-delta-20261130/verify_monomial_delta.py
-  role: verification
+  role: verifier
   note: 独立検証器 (2番目既約多項式探索・ガウス消去対角点・δ=X×Zp・GF(16)⁴/GF(32)³/GF(64)³/GF(128)² 全点評価) 58チェック。out/verify_monomial_delta.json。2走 byte 同一。
 ---

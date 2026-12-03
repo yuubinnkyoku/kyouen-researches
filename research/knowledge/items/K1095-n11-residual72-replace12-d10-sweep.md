@@ -26,13 +26,13 @@ relations:
   note: 残余72行base state・add-two-stones censusを正本（SHA-256 5fdd342d…）から引き継ぎ
 artifacts:
 - path: research/experiments/n11-residual72-replace12-d10-sweep-20261120/README.md
-  role: document
+  role: log
   note: 実験README（12根verdict表・主張被覆・解釈規約・次の一手）
 - path: research/experiments/n11-residual72-replace12-d10-sweep-20261120/scripts/replace12_d10_sweep_20261120.py
   role: verifier
   note: 掃引機械（入力5正本SHA pin・残49/40/30行宇宙の独立再導入・被覆幾何D4+Bareiss再導入・pilot_d6制御・全18 gate fail-closed・stdlib+node runnerのみ）
 - path: research/experiments/n11-residual72-replace12-d10-sweep-20261120/runner_v17.ts
-  role: code
+  role: source
   note: runner v17 repo原本固定コピー（git blob c132cc6425eee3feaeef1d697dd74f968cfedb59）
 - path: research/experiments/n11-residual72-replace12-d10-sweep-20261120/output/replace12-d10-sweep-20261120.json
   role: data

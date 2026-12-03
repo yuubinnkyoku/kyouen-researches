@@ -29,16 +29,16 @@ artifacts:
     role: source
     note: "対象・固定pin・実施内容と結果・再現手順・限界・erratum記録"
   - path: research/experiments/n11-fold15-external-second-verification-root120000038-20261121/scripts/reconstruct_fold15_inputs.py
-    role: reconstruction
+    role: data
     note: "W15/pub15f再構成機（静的raw URL固定commitのみ・api.github.com非依存・全pin fail-closed・fold11/fold12/fold13/fold14機pin表の部分集合性機械確認・SHA-256 7757cb51…）"
   - path: research/experiments/n11-fold15-external-second-verification-root120000038-20261121/scripts/verify_fold15_external_20261121.py
     role: verifier
     note: "第三実装検証機（fold14検証機を土台にfold15固有の外科手術と定数差替で構成: 981 gate・stdlibのみ・乱数・時刻なし・SHA-256 ade19de2…・62,390 bytes）"
   - path: research/experiments/n11-fold15-external-second-verification-root120000038-20261121/output/external-audit.json
-    role: audit
+    role: verifier
     note: "監査正本（101,443 bytes・981 gate全PASS〔P12/I64/C863/X26/T16〕・SHA-256 6800759e…・同一cwd 2回+隔離cwd/HOME+PYTHONHASHSEED=random の3実行byte一致・observations欄にsource_record stale参照erratum・53-mobility初・余剰3行の記録）"
   - path: research/experiments/n11-fold15-external-second-verification-root120000038-20261121/output/reproduction.log
-    role: record
+    role: data
     note: "実行記録（X/V/T実行matrix・gate内訳・環境リセット後のW15再構成panic-recoveryの記録・解釈ガード）"
   - path: research/log/2026-11-21-n11-fold15-external-second-verification-single-owner-note.md
     role: log

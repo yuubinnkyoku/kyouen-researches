@@ -33,10 +33,10 @@ artifacts:
   role: proof
   note: '単一オーナー宣言ノート（出版 7653a639・着手時 HEAD 6247d6a5〔tarball〕・宣言 push 時観測 HEAD 04c132fd〔Part EA 直交〕・K1311 空き確認後に単一 commit・fetch-back byte 一致 sha256 9ccea925…）。§1 主張（T-DB/L-SDB/C1–C4）・§2 手証明全文（2.1 L-SDB 3 枝スライス・2.2 二重帰納 typed mex: 子型 (A-a)/(A-b)/(B)/(C)・存在補題・区域代数 R-I..R-V・透明性注記）・§3 宣言前探索 X1–X5 凍結（X1 (z,j) 列一様 861/861・X2 n=4..7 bad 0・X3 160+963+63・X4 960+1,390・X5 typed 597/597）・§4 機体宣言（12 電池 counts・総計 12,409・変異表 13 種・predry sha 811d7ae3…）・§4.5 主張の区別・§5 open 登録（O-BBL/O-DB2・OBS-BBL 凍結表）・§6 honest 経緯（昇順タプル E 誤計測 2 件の宣言前修正）。'
 - path: research/experiments/boundary-band-20261125/
-  role: machine
+  role: data
   note: '実験キット一式（出版 e92542fd・成果物 5cf2c639）: README.md・verify_k1311.py (sha 4b5b81de…・engine pin bd5f22e4… startup ゲート内蔵)・engine_block.py (582c93c1…・K1282..K1310 chain と同一 bytes)・explore_db.py/.out (5747cb9a…/6b48b840…・X1..X5 凍結正本)・predry/dryrun1-4 (+.info・byte-identical 811d7ae3…) + 公式監査成果物（output/audit_run1-4.out+.info・tamper レコード 13・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 34 entries）。fetch-back 14/14 + MANIFEST 34 行全照合。'
 - path: research/log/2026-11-25-boundary-band-collapse.md
-  role: report
+  role: log
   note: 実行 log（出版 chain 7653a639→e92542fd→成果物 5cf2c639 の記録・fetch-back byte 照合・公式 4 走・変異電池 13 種の実測表・受入判定・§4.5 の主張区分の再掲・次課題 O-BBL/O-DB2）。
 
 ## 概要

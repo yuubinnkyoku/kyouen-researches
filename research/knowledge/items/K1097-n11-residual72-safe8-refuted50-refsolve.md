@@ -33,7 +33,7 @@ relations:
   note: 残余72行base state・add-two-stones census・greedy23計画を正本（SHA-256 5fdd342d…）から引き継ぎ
 artifacts:
 - path: research/experiments/n11-residual72-safe8-refuted50-refsolve-20261120/README.md
-  role: document
+  role: log
   note: 実験README（結果・9根選定・需要構造・解釈規約・次の一手）
 - path: research/experiments/n11-residual72-safe8-refuted50-refsolve-20261120/scripts/safe8_refuted50_refsolve_20261120.py
   role: verifier
@@ -57,7 +57,7 @@ artifacts:
   role: log
   note: 下界強化の発見順・計算・限界
 - path: research/experiments/n11-residual23-eight-root-cover-decision-20261120/README.md
-  role: document
+  role: log
   note: 8根被覆判定の実験README（数え上げ証明書・2形完全探索・独立第二実装・決定性・次の一手）
 - path: research/experiments/n11-residual23-eight-root-cover-decision-20261120/scripts/eight_root_cover_decision_20261120.py
   role: verifier

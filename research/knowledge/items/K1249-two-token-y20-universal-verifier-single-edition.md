@@ -25,7 +25,7 @@ relations:
     note: "残余ゲームHの定義と単一トークン閉形式のraw anchor（C1b・merge corollary・low-R reduction）"
 artifacts:
 - path: research/experiments/vertical-fiber-two-token-y20-parametric-allz-proof-20261123/README.md
-  role: document
+  role: log
   note: "実験README（単一機体14チェック版の機械構成・転写marker検査・段階実行結果表・C4t tight（16族連続・歩み8観測目）・決定性4実行〔3同一cwd+1隔離full-pipeline再生成〕・fail-closed 12種全捕捉・宣言予想と実測の完全一致の記録〔amendment不用〕・再現コマンド・昇格判定・解釈規約）"
 - path: research/experiments/vertical-fiber-two-token-y20-parametric-allz-proof-20261123/verify_y20_universal.py
   role: verifier
@@ -40,25 +40,25 @@ artifacts:
   role: verifier
   note: "census第三実装（SHA-256 af93fcc7…・XMIN=20・XMAX=70・ZHI=80・LRU cap 1,600,000・438,600点・zero_points 219,325・misses 10,354,827・約20秒・census.txt 4,080行を生成）"
 - path: research/experiments/vertical-fiber-two-token-y20-parametric-allz-proof-20261123/output/audit.json
-  role: audit-output
+  role: verifier
   note: "フル14チェック監査正本（SHA-256 a09cad0e…・total_points 6,947,960・total_bad 0・type_count 658,978・4実行byte-identical〔3同一cwd+1隔離full-pipeline再生成〕・corollaries merge 1,003,367 / tail 192,254 全bad 0・stageはsingle-edition 14-check machine）"
 - path: research/experiments/vertical-fiber-two-token-y20-parametric-allz-proof-20261123/output/audit-part1-12checks.json
-  role: audit-output
+  role: verifier
   note: "段階実行12チェック電池の監査退避正本（SHA-256 ff347b9c…・total_points 5,640,320・total_bad 0・宣言の段階実行プロトコルの記録・型658,978）"
 - path: research/experiments/vertical-fiber-two-token-y20-parametric-allz-proof-20261123/output/census.txt
   role: data
   note: "census行台帳正本（801,508 bytes・SHA-256 b858c496…・C11rが全行をcand20から再導出し438,600点bad 0）"
 - path: research/experiments/vertical-fiber-two-token-y20-parametric-allz-proof-20261123/output/census-ordered.json
-  role: audit-output
+  role: verifier
   note: "census ordered部（SHA-256 ed073fa8…・434,520点・bad 0・merge 94,380・tail 4,080）"
 - path: research/experiments/vertical-fiber-two-token-y20-parametric-allz-proof-20261123/output/census-canonical.json
-  role: audit-output
+  role: verifier
   note: "census canonical部（SHA-256 1f420269…・434,520点・bad 0・merge 94,380・tail 4,080）"
 - path: research/experiments/vertical-fiber-two-token-y20-parametric-allz-proof-20261123/output/preflight-c1d-y20.json
-  role: audit-output
+  role: verifier
   note: "C1d preflight結果正本（SHA-256 d2aabc6e…・11,700+9,240点bad 0・per z 1,833/1,859/1,885/2,015/2,041/2,067）"
 - path: research/experiments/vertical-fiber-two-token-y20-parametric-allz-proof-20261123/output/transcriptions-check-y20.json
-  role: audit-output
+  role: verifier
   note: "転写検査結果（engine/cand19二ソース/cand20 全equal・overall PASS・隔離側でも再生成一致・SHA-256 db16070a…）"
 - path: research/experiments/vertical-fiber-two-token-y20-parametric-allz-proof-20261123/output/published_run.txt
   role: log

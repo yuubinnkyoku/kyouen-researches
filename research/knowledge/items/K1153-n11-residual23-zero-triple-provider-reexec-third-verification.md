@@ -14,7 +14,7 @@ relations:
     note: 残余23行 zero triple provider 第三幾何（出版commit 6564fded75）の実験一式（検証機・fixture・監査正本）の、出版後の別実行者によるpristine再実行第三検証。出版レーン自身の3環境実行に加え、第4〜7環境相当（同一cwd 2回・隔離tree/cwd/HOME・隔離+PYTHONHASHSEED=random）で出版監査 526eada2c9 とbyte一致した
 artifacts:
 - path: research/experiments/n11-residual23-zero-triple-provider-reexec-third-verification-20261120/README.md
-  role: document
+  role: log
   note: 実験README（pin表・harness仕様・4実行手順・tamper・再現コマンド・解釈規約）
 - path: research/experiments/n11-residual23-zero-triple-provider-reexec-third-verification-20261120/scripts/verify_k1148_reexec_third_20261120.py
   role: verifier

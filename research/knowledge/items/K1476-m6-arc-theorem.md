@@ -20,7 +20,7 @@ artifacts:
   role: proof
   note: Newton 再帰による因数分解の完全証明、立方根トレードオフ (3|(q-1) <=> h 偶)、INF/N 直線解析、系、偶数 h 特性化、制限
 - path: research/experiments/ag2q-m6-arc-theorem-20261130/arc_theorem.py
-  role: verification
+  role: verifier
   note: 恒等式 500 例/field/modulus、全 3 点組の直接計数 vs 特性化計数の完全一致、奇数 h の零個 assert。ARC_THEOREM_OK
 
 ## 命題

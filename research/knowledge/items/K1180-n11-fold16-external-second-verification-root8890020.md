@@ -29,16 +29,16 @@ artifacts:
     role: source
     note: "対象・固定pin・実施内容と結果・再現手順・限界・erratum対照の記録"
   - path: research/experiments/n11-fold16-external-second-verification-root8890020-20261121/scripts/reconstruct_fold16_inputs.py
-    role: reconstruction
+    role: data
     note: "W16/pub16f再構成機（静的raw URL固定commitのみ・api.github.com非依存・全pin fail-closed・fold11/fold12/fold13/fold14/fold15機pin表の部分集合性機械確認・SHA-256 c70cbc45…）"
   - path: research/experiments/n11-fold16-external-second-verification-root8890020-20261121/scripts/verify_fold16_external_20261121.py
     role: verifier
     note: "第三実装検証機（fold14検証機を土台にfold16固有の外科手術と定数差替で構成: 1061 gate・stdlibのみ・乱数・時刻なし・SHA-256 32917945…・61,627 bytes）"
   - path: research/experiments/n11-fold16-external-second-verification-root8890020-20261121/output/external-audit.json
-    role: audit
+    role: verifier
     note: "監査正本（108,139 bytes・1061 gate全PASS〔P12/I75/C932/X26/T16〕・SHA-256 09f80902…・同一cwd 2回+隔離cwd/HOME+env -i+PYTHONHASHSEED=random の3実行byte一致・observations欄にclosed-before 1行2例目・source_record清潔記載の記録）"
   - path: research/experiments/n11-fold16-external-second-verification-root8890020-20261121/output/reproduction.log
-    role: record
+    role: data
     note: "実行記録（X/V/T実行matrix・gate内訳・W16ローカル破損からの静的URL完全復旧の記録・解釈ガード）"
   - path: research/log/2026-11-21-n11-fold16-external-second-verification-single-owner-note.md
     role: log

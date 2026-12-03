@@ -32,16 +32,16 @@ artifacts:
     role: verifier
     note: "第三検証harness（stdlibのみ・stage分割 pin/recon/rerun/tampers/finalize・fail-closed・byte決定的監査JSON出力・ROOTを検証機fileのparents[4]から解決する合成tree方式・SHA-256 cf5b5f47…・15,153 bytes）"
   - path: research/experiments/n11-residual72-36root-three-ply-frontier-independent-second-verification-pristine-reexec-third-20261121/output/frontier-third-harness-audit.json
-    role: audit
+    role: verifier
     note: "第三検証harness監査正本（7,729 bytes・gate 56〔pin 9・recon 9・rerun 23・tampers 15〕・all_gates_pass true・SHA-256 407d649dde8e791447d160dab39ebc71f50ea2aed704e7b145153b494c7b6156・4 battery byte一致）"
   - path: research/experiments/n11-residual72-36root-three-ply-frontier-independent-second-verification-pristine-reexec-third-20261121/output/reproduction.log
-    role: record
+    role: data
     note: "battery 4巡の実行記録（1,323 bytes・SHA-256 930b5552…・B1/B2/B1f/B3所要時間・cmp結果・監査SHA照合3組）"
   - path: research/log/2026-11-21-n11-36root-three-ply-frontier-second-verification-pristine-reexec-third-single-owner-note.md
-    role: declaration
+    role: log
     note: "単一オーナー宣言ノート（commit ffba7985…・受入条件5項目・出版監査byte再生性を宣言前に予備実測し受入条件3をbyte一致条件で確定・tamper予備探針の予測を記載・先行宣言の不在を機械列挙で確認）"
   - path: research/log/2026-11-21-n11-residual72-36root-three-ply-frontier-second-verification-pristine-reexec-third-verification.md
-    role: record
+    role: data
     note: "研究log（発見順・判断・失敗記録・part1 README再実行回数文言の数え誤り機械確定）"
 ---
 

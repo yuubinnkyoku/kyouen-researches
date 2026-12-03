@@ -24,17 +24,17 @@ artifacts:
   role: proof
   note: 補題F・定理M・第2証明・erratum・開発バグ 3 件の開示
 - path: research/experiments/ag2q-m2i-line-census-20261130/probe_k1460.py
-  role: verification
+  role: verifier
   note: 主実装 5/5 PASS (N1 繊維一律性と核の加法閉・N2 センサス閉形式・N3 g=1 secant 計数・N4 総交点数・N5 3..2^g−1 点不存在)。2走 byte 同一 out sha256 27df301a…
 - path: research/experiments/ag2q-m2i-line-census-20261130/verify_k1460.py
-  role: verification
+  role: verifier
   note: 独立実装 4/4 ALL_OK (探索第 2 既約多項式・log/exp engine・全射影直線正規化列挙・直線総数検査込み)。2走 byte 同一 out sha256 07af803b…
 - path: research/experiments/ag2q-m2i-line-census-20261130/out/probe_k1460.json
-  role: output
+  role: data
 - path: research/experiments/ag2q-m2i-line-census-20261130/out/verify_k1460.json
-  role: output
+  role: data
 - path: research/log/2026-11-30-k1460-m2i-line-census.md
-  role: completion
+  role: log
   note: 経緯 (系L の v=0 以外の v から繊維一律性を発見)・erratum・残務
 scope: PG(2,q) 標数 2・d = 2^i (1 ≤ i ≤ h−1) の monomial M_d の直線センサスに限る全称命題。Frobenius 冪の加法性が本質で d=6 (Segre 型)・LS hyperoval にはそのまま伸びない。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
 ---

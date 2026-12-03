@@ -34,10 +34,10 @@ artifacts:
   role: data
   note: 3系統一致の安全集合サイズ別ヒストグラム（Z_n係数）
 - path: research/experiments/n3-n6-safe-histograms-sat-crosscheck-20261122/output/safe_count_n6_k12.json
-  role: verification
+  role: verifier
   note: 6×6安全12石集合の非存在（exactly-k SAT・UNSAT）
 - path: research/experiments/n3-n6-safe-histograms-sat-crosscheck-20261122/output/spectrum_summary.json
-  role: verification
+  role: verifier
   note: master collation（全77行2走行決定性・全367,440配置幾何検証・軌道センサス・SATゲートの統合）
 - path: research/experiments/n3-n6-safe-histograms-sat-crosscheck-20261122/MANIFEST-sha256.txt
   role: manifest

@@ -29,7 +29,7 @@ artifacts:
   role: log
   note: 選定・導出・K1100 競合による再採番・出版記録
 - path: research/log/2026-11-20-two-token-merge-below-diagonal-single-owner-note.md
-  role: note
+  role: log
   note: 単一オーナー宣言（commit dcf5d1be・先行出版）
 scope: >-
   κ=1 残余ゲーム H(R;X;z)。主張は2トークン族 X=(x,y) の y∈{1,2} に限る:

@@ -35,13 +35,13 @@ artifacts:
   role: proof
   note: 補題 A/B/C の全称証明と AG/PG 最小値表 (sha ebc9ae73)
 - path: research/experiments/ag2q-complete-cap-minima-20261129/scripts/capmin2.py
-  role: code
+  role: source
   note: impl A (GF 乗法表・網羅バックトラック・決定論的)
 - path: research/experiments/ag2q-complete-cap-minima-20261129/scripts/verify_independent.py
-  role: code
+  role: source
   note: impl B (log-table GF + 行列式による独立検証)
 - path: research/experiments/ag2q-complete-cap-minima-20261129/scripts/bb16.js
-  role: code
+  role: source
   note: impl C (三角形正規化 + must-join counting 枝刈り B&B, K8 EXHAUSTED 15,902,266 nodes)
 - path: research/experiments/ag2q-complete-cap-minima-20261129/out/bounds_table.json
   role: data

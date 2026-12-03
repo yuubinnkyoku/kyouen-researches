@@ -27,16 +27,16 @@ artifacts:
   role: certificate
   note: 宣言後 fresh 実行・全出力が事前登録 sha256 と一致
 - path: research/experiments/ag2q16-odd-complete-caps-20261129/scripts/ag2.py
-  role: code
+  role: source
   note: impl A (GF 乗法表・直線テーブル・greedy 完結・行テーブル検証)
 - path: research/experiments/ag2q16-odd-complete-caps-20261129/scripts/verifyB2.py
-  role: code
+  role: source
   note: impl B (exp/log GF・外積共線判定・第一原理外部点全走査・sechist 掃引)
 - path: research/experiments/ag2q16-odd-complete-caps-20261129/scripts/verifyC.py
-  role: code
+  role: source
   note: impl C (多項式係数タプル長除算 GF・独立全検証・S の addable 集合検査)
 - path: research/experiments/ag2q16-odd-complete-caps-20261129/scripts/capverC.c
-  role: code
+  role: source
   note: impl D (C・clmul 剰余・本 run ではビルド環境制約により未実行と開示)
 - path: research/experiments/ag2q16-odd-complete-caps-20261129/out/coneG_q16.json
   role: data

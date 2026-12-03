@@ -50,9 +50,9 @@ artifacts:
   role: proof
   note: 宣言ノート（単一オーナー宣言・主張区分・T-B0/T-B1 の証明全文・protocol・honest 記録）。証明の正本。
 - path: research/experiments/raxis-band-z01-20261124/
-  role: machine
+  role: data
   note: '実験キット一式（verify_raxis_band_z01.py・engine_block.py・exploration 12 ファイル・dryrun 3 本・公式 output: audit 4 走分・変異 3 本・detcheck.txt・MANIFEST-sha256）。'
 - path: research/log/2026-11-24-raxis-band-z01.md
-  role: report
+  role: log
   note: 実行 log（宣言→機体→公式監査→出版の全記録・受入判定・次課題）。
 ---

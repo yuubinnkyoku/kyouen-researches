@@ -35,7 +35,7 @@ artifacts:
   role: proof
   note: u=6−#held の補題・定理A/B (4ケース場合分け)・定理C (u=5 構成+counting)・補題L の導出・観察D の限界と証明失敗の開示・機械検証範囲
 - path: research/experiments/ag2q-uspectrum-4subsets-20261130/probe_k1444.js
-  role: probe
+  role: source
   note: 決定的 (SEED=73006 未使用)。P1 spectrum 全列挙 (tangent/secant q≤64・external 全c q≤16/3c q≤64)、P2 軌道均一性、P3 #held 構造、P4 witness q≤2048、P5 λ-簡約照合 q≤256、P6 count3 再照合。12 checks ALL true。
 - path: research/experiments/ag2q-uspectrum-4subsets-20261130/verify_k1444.py
   role: verifier
@@ -47,7 +47,7 @@ artifacts:
   role: manifest
   note: 全 8 ファイルの sha256 表
 - path: research/experiments/ag2q-uspectrum-4subsets-20261130/fresh_run.sh
-  role: reproduce
+  role: source
   note: FRESH-RUN OK (probe+verifier・約2分・全決定性)
 scope: 定理 A/B/C/L は正規形 hyperoval のチャートに限る (LS・monomial への拡張は残務)。観察D (external u=4 不在) は q≤64 の完全列挙に限り全称主張ではない (K1445 で全称証明・閉鎖)。secant 側の u-ヒストグラム {5,6} 内訳閉形式は K1449 で PROVEN・閉鎖 (h 奇偶両方・ケース別内訳つき)。external 側の閉形式は K1450 で PROVEN・閉鎖 (secant 一様性ルート・残務ゼロ)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費 (本成果は有限幾何 bookkeeping のみ)。
 evidence: 宣言 ac5a8fe5 (HEAD pin f8dfbb89・事前登録表・事前実行の開示つき) → kit db5d0aad (8 file fetch-back byte-exact) → 完了log + 本 item。probe 2 走 byte 一致・独立 verifier ALL_OK (2 走 byte 同一)・fresh_run 再実行で同一ハッシュ・宣言の事前登録表と実測の偏差ゼロ。

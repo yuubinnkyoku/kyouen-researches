@@ -56,7 +56,7 @@ artifacts:
   commit: eec59fdd481f1e0cb809ebcd48e85ba3b3d7ffa6
   note: "kit README (verify kit 出版時に検証機体セクション追記・commit edbd3301・sha256 19fdf50b…・battery/実行構成の説明・K1317 §7 ハンドオフの受領)。"
 - path: research/log/2026-11-25-strip-z14-min9-single-owner-note.md
-  role: declaration
+  role: log
   commit: 0a1163a5f1bfe781bced72b0afa8b1544b4077c3
   note: "単一オーナー宣言ノート (37,021 bytes・549 行・sha256 f6e0337fef4cbb6603e3baf01f560931585f5f504a2c87f8088c1bb00f788759)。§1 主張 (8 補題 + T-Z14 + 系 1/2)・§2 紙面証明全文 (機械実行前に先行開示・publish-then-execute)・§3 凍結探索・§4 宣言 battery 8,394 点 fail-closed + predry sha + 公式 4 走 protocol・§4.5 主張の区別・§5 open 登録・§6 宣言前探査の全開示 (honest)・§7 次レーンへの申し送り (T-Z15 floor-10)。"
 - path: research/experiments/strip-z14-min9-20261125/verify_k1319.py

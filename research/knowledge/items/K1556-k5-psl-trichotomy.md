@@ -23,7 +23,7 @@ artifacts:
     role: proof
     note: "定理W・系1（N₅^PSL = 2N₅^PGL − [q≡5 mod 8] − [q≡3 mod 4](q−3)/4）・系2（q≡1 mod 8 ⟺ 全 Stab ⊆ PSL）の全称証明。K1543 定理1 + K1545 定理A/B/E のみから導出し有限計算に依存しない"
   - path: research/experiments/w83-k5-psl-trichotomy-20261203/README.md
-    role: summary
+    role: log
   - path: research/experiments/w83-k5-psl-trichotomy-20261203/w83.js
     role: verifier
     note: "levelA（全称恒等式 BigInt）/ census（全数軌道センサス・直接 PSL-BFS）/ witness（構成的型付き検査）/ debug の 4 モード。GF(p^n) 実装・PSL 生成元 ⟨x↦x+1, x↦g²x, x↦−1/x⟩ 修正済み"

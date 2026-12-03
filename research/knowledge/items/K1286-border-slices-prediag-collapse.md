@@ -35,10 +35,10 @@ artifacts:
   role: proof
   note: 単一オーナー宣言ノート（出版 f6db3f33・観測 HEAD 5b9c6231〔着手時 405da370・いずれも長期レーンで非接触〕・K1286 空き確認・対抗宣言なし）。T-PD0/T-B0/T-Z1/T-B1/T-Z2/T-B2・L-BU0/1/2 の証明全文（§2.0-2.5・型付き子 mex case 表・well-founded 性）・宣言前探索実績（E1-E6）・機体宣言（sha・counts・変異表）・§5 open 登録 O1-O4 と K1287 ロードマップ・honest 記録を収録。証明の正本。
 - path: research/experiments/border-slices-20261124/
-  role: machine
+  role: data
   note: '実験キット一式（出版 ccf48d10・成果物 a92dcc12）: README・verify_k1286.py (sha256 13ec8f7b…・engine pin bd5f22e4… ゲート内蔵)・engine_block.py (582c93c1…・K1282-K1285 kit と同一 bytes)・exploration {explore_border.py, explore_border.out: E1-E6・E5/E6 は open 登録 census}・output dryrun1-4 (+.info・4 走 byte-identical) + 公式監査成果物（audit_run1-4.out+.info・tamper 12 ファイル・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 34 entries・全ファイル sha256 fetch-back 照合）。'
 - path: research/log/2026-11-24-border-slices-prediag.md
-  role: report
+  role: log
   note: 実行 log（宣言→キット→fetch-back 照合→公式 4 走→変異電池→成果物出版→K item・README bullet の全記録・受入判定・次課題）。
 ---
 

@@ -18,7 +18,7 @@ relations:
     note: 外部検証監査正本（17dbd6ab…）・8根被覆判定正本（c5aaf83e…）の残余着手12行hex・数え上げ証明書算術・availability表との交叉照合に使用
 artifacts:
 - path: research/experiments/n11-residual72-replace9-whole-record-second-verification-20261120/README.md
-  role: document
+  role: log
   note: 実験README（10入力pin表・5検査群・334 gate・trust境界・再現手順）
 - path: research/experiments/n11-residual72-replace9-whole-record-second-verification-20261120/scripts/verify_replace9_whole_record_20261120.py
   role: verifier

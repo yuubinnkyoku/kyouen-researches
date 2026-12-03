@@ -27,7 +27,7 @@ relations:
     note: replace12掃引正本（record 335eca5e…・JSONL 89e2c30d…・24 probe）
 artifacts:
 - path: research/experiments/n11-residual72-verdict-sweeps-reexec-third-verification-20261120/README.md
-  role: document
+  role: log
   note: "実験README（14 pin表・4 fresh run表・assemble 3 pair byte一致表・tamper 2件・harness仕様・宣言転写訂正・再現コマンド・解釈規約）"
 - path: research/experiments/n11-residual72-verdict-sweeps-reexec-third-verification-20261120/scripts/verify_k1144_reexec_third_20261120.py
   role: verifier

@@ -30,10 +30,10 @@ artifacts:
   role: proof
   note: 単一オーナー宣言ノート (出版 0e7a23d6・観測 HEAD 6a6e3a34〔着手時〕/ 402d481f〔push 直前再取得〕・K1289 空き・対抗宣言なし)。§1 主張一式 (T-PDT3/T-BDT3/T-PDT4/T-BDT4・L-BU3G/L-BU4G・C1 O5 解決・C2 sharpened C-PSF′・C3 L-BUzG 族)・§2 typed 証明全文 (§2.0 子分類・§2.1–§2.2 z3 band/bed の mex 場合表・§2.3–§2.4 z4 band/bed・§2.5 閉形式からの冪題導出・§2.6 well-founded 性・§2.7 honest 記述)・§3 宣言前探索 (X1–X7/Y1–Y8)・§4 機体宣言 (counts 55,159・変異電池期待値の事前宣言)・§5 open 登録 (O8–O12)・§6 主張の区別。
 - path: research/experiments/prediag-twins-z3z4-20261124/
-  role: machine
+  role: data
   note: '実験キット一式 (出版 a54bc4f2・監査成果物出版 7acdfd46): README・verify_k1289.py (sha256 f8d86f9e…・engine pin bd5f22e4… ゲート内蔵・--tamper-engine/--tamper=z3s/z3b/z4s/z4b)・engine_block.py (582c93c1…・K1282–K1288 kit と同一 bytes)・explore_k1289.py+.out・explore2_k1289.py+.out (宣言前 discovery + wide census + z5/z6 OBS)・predry/ 宣言前 4 走 (byte-identical sha a9f0dabc…)、公式監査成果物 (audit_run1-4.out+.info・tamper 5 種×2・detcheck.json OFFICIAL-PASS・MANIFEST-sha256 34 entries)。'
 - path: research/log/2026-11-24-prediag-twins-z3z4.md
-  role: report
+  role: log
   note: 実行 log (宣言→kit→fetch-back 15/15→公式 4 走→変異電池→成果物出版 7acdfd46 と fetch-back 20/20→K item・README bullet の全記録・受入判定・§4 宣言ノート推敲文言の honest 記録・空ファイル照合の技法記録・次課題)。
 ---
 

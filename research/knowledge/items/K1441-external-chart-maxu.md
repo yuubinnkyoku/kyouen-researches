@@ -27,7 +27,7 @@ artifacts:
   role: proof
   note: L1 証明・予想 B/B′/D・LS 軌道観察・限界・開発バグ開示
 - path: research/experiments/ag2q-external-chart-maxu-conjecture-20261130/probe_k1441.js
-  role: probe
+  role: source
   note: 決定的・乱数不使用。全列挙 (q ≤ 16) + q=32 t ≤ 8・平行四辺形 census・chartLine 出版
 - path: research/experiments/ag2q-external-chart-maxu-conjecture-20261130/verify_k1441.py
   role: verifier
@@ -39,7 +39,7 @@ artifacts:
   role: manifest
   note: 全 7 ファイルの sha256 表
 - path: research/experiments/ag2q-external-chart-maxu-conjecture-20261130/fresh_run.sh
-  role: reproduce
+  role: source
   note: FRESH-RUN OK・probe 約 3 秒 + verifier 約 8 秒
 scope: B/B′ は未証明の予想 [CONJECTURED] (L1 と D は全称証明、D は K1442 による)。データは q=4,8,16 全数・q=32 は t ≤ 8 の全列挙 (t ≥ 9 および q ≥ 64 は未実施)。q=32 の t=7,8 全列挙は probe のみで独立検証器は t ≤ 6 全列挙 + t=7,8 witness 再検証 (開示)。LS の第 2 軌道の全表は未取得 (平行四辺形数 14 のみ記録)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
 evidence: 宣言 a911d7fd (HEAD pin a7451bf3・事前登録表・事前実行の開示つき) → kit 3949602c (8 file fetch-back byte-exact) → 完了log + 本 item。probe 2 走・verifier 2 走 byte 一致・独立 verifier 16/16 ALL_OK・K1440 出版 external 表 5 パートの較正完全一致・宣言の事前登録表と実測の偏差ゼロ。予想D は K1442 (宣言 56e37a8e → kit 9fb312dd) で証明・本 item 更新。

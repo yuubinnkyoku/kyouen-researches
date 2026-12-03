@@ -25,7 +25,7 @@ relations:
     note: "偶数y統一テンプレート機械検証の次段階として宣言ノートが指名した verify_y16_universal.py 着手。K1238 の再生物ではなく独立の12チェック機械（cand16 は出版 cand16.py から逐語・fit driver省き・92行byte照合）"
 artifacts:
 - path: research/experiments/vertical-fiber-two-token-y16-parametric-allz-proof-20261122/README.md
-  role: document
+  role: log
   note: "実験README（機械構成・転写照合・12チェック+part2 C1d/C11r 14チェック結果表・bounded-memoization twin設計〔y=12..y=15と同一設計・本hostはメモリ上限が強くunbounded掃引OOM確認済み〕・3回決定性・fail-closed part1 6件+part2 6件・(x,15)族入れ替え事故の誠実記録〔fail-closedが147,972 badで自捕獲→修正→全面再実行〕・observed→proved昇格判定・再現コマンド・解釈規約）"
 - path: research/experiments/vertical-fiber-two-token-y16-parametric-allz-proof-20261122/verify_y16_universal.py
   role: verifier
@@ -37,19 +37,19 @@ artifacts:
   role: verifier
   note: "part2: census第三実装 y=16版（z=0..79・x=16..70・R=0..x+z+18・XMIN=16・XMAX=70・RBUF=18・キャップ1,600,000・4,400行446,600点・約20秒・SHA-256 76e89fe9…）"
 - path: research/experiments/vertical-fiber-two-token-y16-parametric-allz-proof-20261122/output/audit.json
-  role: audit-output
+  role: verifier
   note: "part2フル14チェック監査正本（SHA-256 9748ff5c…・total_points 6,916,256・total_bad 0・types 394,686・3実行byte-identical・チェック名明示フル実行で正本確立。part1出版時は12チェック版 SHA 7b5acc8c…）"
 - path: research/experiments/vertical-fiber-two-token-y16-parametric-allz-proof-20261122/output/census.txt
-  role: audit-output
+  role: verifier
   note: "part2: census行表正本（817,944 bytes・4,400行＋空行80・SHA-256 f0b1a960…・C11rでcand16から再導出し全行照合 bad 0・tailアサート全行成立・3回byte-identical）"
 - path: research/experiments/vertical-fiber-two-token-y16-parametric-allz-proof-20261122/output/preflight-c1d-y16.json
-  role: audit-output
+  role: verifier
   note: "part2: 事前検証結果正本（13,140+9,504点・不一致0・SHA-256 efb24340…）"
 - path: research/experiments/vertical-fiber-two-token-y16-parametric-allz-proof-20261122/output/census-ordered.json
-  role: audit-output
+  role: verifier
   note: "C11ordered 部品（442,200点 bad 0・merge 127,464 bad 0・tail 4,400 bad 0・SHA-256 fd94dda3…・part2セッション再実行でbyte一致）"
 - path: research/experiments/vertical-fiber-two-token-y16-parametric-allz-proof-20261122/output/census-canonical.json
-  role: audit-output
+  role: verifier
   note: "C11canonical 部品（同幾何 bad 0・SHA-256 3934307f…・part2セッション再実行でbyte一致）"
 - path: research/experiments/vertical-fiber-two-token-y16-parametric-allz-proof-20261122/output/published_run.txt
   role: run-log
@@ -58,10 +58,10 @@ artifacts:
   role: build-script
   note: "part1機械組み立てscript（pinned source 2本を読み込み・count-asserted substitution・再生成byte-identical。part2 byteの再生成には非対応〔in-place拡張手続き〕）"
 - path: research/experiments/vertical-fiber-two-token-y16-parametric-allz-proof-20261122/published_verify_y15_universal.py
-  role: pinned-source
+  role: source
   note: "出版 y=15 part2 正本検証器（commit 0bf18752・SHA-256 a39e7ab1…）のpin・正本機械の転写元（part2のanchor blockもこのbyteからverbatim抽出）"
 - path: research/experiments/vertical-fiber-two-token-y16-parametric-allz-proof-20261122/published_cand16.py
-  role: pinned-source
+  role: source
   note: "出版 cand16.py（K1237 fit 実験・commit 33e1c22e・SHA-256 1fc9d22b…）のpin・cand16ブロックの逐語転写元（fit driver省き）"
 - path: research/log/2026-11-22-y16-universal-verifier-part1.md
   role: log

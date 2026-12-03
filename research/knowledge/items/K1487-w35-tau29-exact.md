@@ -30,7 +30,7 @@ artifacts:
   role: proof
   note: 定理・簡約・双対下界の導出・探索仕様・開示の全文（erratum は K1489 を参照）
 - path: research/experiments/w35-tau29-dual-bound-dfs-20261130/dfsq.js
-  role: code
+  role: source
   note: 主探索（増分状態・waste 恒等式・Lagrangian 双対下界）。D1-D3 の 3 欠陥を含む（K1489 erratum）。結論は K1489 が健全に再証明
 - path: research/experiments/w35-tau29-dual-bound-dfs-20261130/dfsq_ind.js
   role: verifier

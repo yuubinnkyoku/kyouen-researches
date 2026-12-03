@@ -27,7 +27,7 @@ artifacts:
   role: proof
   note: 補題O (軌道分割)・補題T1・定理T・補題S0 (D1..D4)・定理S (場合分類 (i)-(iv))・計数 (ペア和ヒストグラム + partition-lattice Möbius の二重導出)・限界・開発バグ開示
 - path: research/experiments/ag2q-secant-chart-parallelogram-classification-20261130/probe_k1443.js
-  role: probe
+  role: source
   note: 決定的 (SEED=73006 未使用)。P1/P2 brute q≤128、P3/P4 軌道不変性 (全チャート q≤8/16・抽出 q≤32)、P5 代数的特徴づけとの全集合照合、P6 方向公式全ペア照合 q≤256、P7 構成的コセット PG 検証 q≤2048、P8 ヒストグラム計数 q≤2048、P9 H 点方向到達不能性
 - path: research/experiments/ag2q-secant-chart-parallelogram-classification-20261130/verify_k1443.py
   role: verifier
@@ -39,7 +39,7 @@ artifacts:
   role: manifest
   note: 全 8 ファイルの sha256 表
 - path: research/experiments/ag2q-secant-chart-parallelogram-classification-20261130/fresh_run.sh
-  role: reproduce
+  role: source
   note: FRESH-RUN OK (probe 2 走 + verifier 2 走 byte 同一・計約 12 秒・全決定性)
 scope: 定理は正規形 (conic+nucleus) hyperoval のチャートに限る。LS・monomial hyperoval への拡張は残務。secant h 奇数の min 決定方向数 5 は有限実測 (q=8,32) で全称主張ではない。方向公式の全ペア照合は q≤256、構成的コセット検証は q≤2048、brute は q≤128。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費 (本成果も有限幾何 bookkeeping のみ)。
 evidence: 宣言 a88e7d02 (HEAD pin 15ffa970・事前登録表・事前実行の開示つき) → kit 9ed3c729 (8 file fetch-back byte-exact) → 完了log + 本 item。probe 2 走 byte 一致・独立 verifier ALL_OK (2 走 byte 同一)・fresh_run 再実行 byte 同一・宣言の事前登録表 (brute 計数・型内訳・コセット計数・ヒストグラム値・minDet bookkeeping) と実測の偏差ゼロ。

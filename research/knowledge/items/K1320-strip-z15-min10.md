@@ -56,7 +56,7 @@ artifacts:
   commit: f547c174
   note: "kit README (仮 sha256 a4628eb1…で先行出版・検証機体出版時に機体セクション追記・commit 8ee5330b・拡張版 sha256 bb22f304…・battery/実行構成の説明・K1319 §7 ハンドオフの受領)。"
 - path: research/log/2026-11-25-strip-z15-min10-single-owner-note.md
-  role: declaration
+  role: log
   commit: 671ca6babe32aa5f2718ca20d046d5d8ac1d0f60
   note: "単一オーナー宣言ノート (48,667 bytes・701 行・sha256 fbfb6bb999fae6f83754afa88c5c6874e26b53463c6e3512d38f2f819a26de24)。§1 主張 (9 補題 + T-Z15 + 系 1/2)・§2 紙面証明全文 (機械実行前に先行開示・publish-then-execute)・§3 凍結探索・§4 宣言 battery 9,339 点 fail-closed + predry sha + 公式 4 走 protocol・§4.5 主張の区別・§5 open 登録・§6 宣言前探査の全開示 (honest)・§7 次レーンへの申し送り。"
 - path: research/experiments/strip-z15-min10-20261125/verify_k1320.py

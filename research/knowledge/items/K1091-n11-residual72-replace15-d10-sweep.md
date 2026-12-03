@@ -23,7 +23,7 @@ relations:
   note: 残余72行base state・add-two-stones censusの出典
 artifacts:
 - path: research/experiments/n11-residual72-replace15-d10-sweep-20261120/README.md
-  role: document
+  role: log
   note: 実験README（15根成否表・WIN/REF分類・需要構造・解釈規約・次の一手）
 - path: research/experiments/n11-residual72-replace15-d10-sweep-20261120/scripts/replace15_d10_sweep_20261120.py
   role: verifier

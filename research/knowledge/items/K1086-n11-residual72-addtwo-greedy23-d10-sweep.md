@@ -18,7 +18,7 @@ relations:
   note: 掃引protocol（runner v17・両AND順序・cap 30M・pilot_d6制御）と7石掃引のnode費用参照（sweep39live 169,615,508 nodes）
 artifacts:
 - path: research/experiments/n11-residual72-addtwo-greedy23-d10-sweep-20261120/README.md
-  role: document
+  role: log
   note: 実験README（per-root表・主張被覆行・解釈規約・次の一手）
 - path: research/experiments/n11-residual72-addtwo-greedy23-d10-sweep-20261120/scripts/addtwo_greedy23_d10_sweep_20261120.py
   role: verifier

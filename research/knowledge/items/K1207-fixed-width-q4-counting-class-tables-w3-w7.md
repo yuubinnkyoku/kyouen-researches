@@ -31,7 +31,7 @@ artifacts:
   note: fail-closed決定的検証器（stdlibのみ・sha固定入力・2実装・負対照・--fast/--tamper）
   commit: fb3b16df50e139afbfcaefcd82b7f778a68fb308
 - path: research/experiments/four-row-q4-m35-witness-hunt-counting-20261121/scripts/captable_q4.py
-  role: code
+  role: source
   note: クラス表生成器（2実装一致assert付き）
   commit: 33d49a09b9f31a52af060f5664584664ee24b037
 - path: research/experiments/four-row-q4-m35-witness-hunt-counting-20261121/output/captable_q4.json

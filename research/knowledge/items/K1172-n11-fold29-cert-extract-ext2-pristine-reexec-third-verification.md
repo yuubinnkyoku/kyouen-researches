@@ -38,16 +38,16 @@ artifacts:
     role: verifier
     note: "byte 5点取得・master再構成・両battery・record生成に加え、part gate完全性の回帰試験・補助検証器を呼ぶ再現手順（2026-11-21更新）"
   - path: research/experiments/n11-fold29-cert-extract-ext2-pristine-reexec-third-verification-20261120/output/third-verification.json
-    role: audit
+    role: verifier
     note: "第三検証record正本（4,363 bytes・gate 20・status PASS・SHA-256 a6a3e048…・3実行byte一致）"
   - path: research/experiments/n11-fold29-cert-extract-ext2-pristine-reexec-third-verification-20261120/output/reproduction.log
-    role: record
+    role: data
     note: "両batteryの実行記録・受入条件対照・負の制御（SHA-256 7f70b6b6…・4,902 bytes）"
   - path: research/experiments/n11-fold29-cert-extract-ext2-pristine-reexec-third-verification-20261120/output/battery1/harness-audit.json
-    role: audit
+    role: verifier
     note: "battery 1巡目のharness監査（15,549 bytes・gate 43・SHA-256 cf6a26ab…・出版社正本とbyte一致）"
   - path: research/experiments/n11-fold29-cert-extract-ext2-pristine-reexec-third-verification-20261120/output/battery2/harness-audit.json
-    role: audit
+    role: verifier
     note: "battery 2巡目（隔離cwd/HOME・PYTHONHASHSEED=random）のharness監査（battery 1とbyte一致・出版正本ともbyte一致）"
   - path: research/experiments/n11-fold29-cert-extract-ext2-pristine-reexec-third-verification-20261120/scripts/verify_part_gate_completeness.py
     role: verifier

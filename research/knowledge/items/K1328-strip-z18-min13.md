@@ -62,7 +62,7 @@ artifacts:
   commit: 8b157c9e
   note: "kit README (先行出版 10,196 bytes・census 記録・機体出版時に verification machine セクション追記・拡張版 sha256 af774e4e…・宣言 chain の要約と publish-then-execute 状態を記載)。"
 - path: research/log/2026-11-25-strip-z18-min13-single-owner-note.md
-  role: declaration
+  role: log
   commit: 71c66058
   note: "単一オーナー宣言ノート (43,219 bytes・638 行・出版 sha256 693829551b5db06e3eb99be83c77c9eb761288a2fa183739fc6e4aaaa90ed77a・name-repair b94835e0 は §4 の機体名 1 か所修正で数学的影響なし)。§1 主張 (12 補題 + T-Z18 + 系 1/2)・§2 紙面証明全文 (機械実行前に先行開示・publish-then-execute・吸収恒等式 0v2@18+2v1@19+ の二重破れ供給機構・s=18 単点の mex 最小値注入・定義域除外・A618f13 帯域内底子を含む)・§4 宣言 battery 15,680 点 fail-closed + predry sha・§5 open 登録 (z=19/floor-14 ほか)・§6 宣言前探査の全開示 (手計算先行・K1326 仮採番から K1328 再採番の経緯)・§7 申し送り。"
 - path: research/experiments/strip-z18-min13-20261125/verify_k1328.py

@@ -14,7 +14,7 @@ relations:
   note: minimal/maximal 補集合対応の全件再確認
 artifacts:
 - path: research/experiments/min-double-blocking-structure-q7-20261128/README.md
-  role: summary
+  role: log
   note: 一般構成・AG(2,7)/PG(2,7) SAT境界・AG(2,4)/(2,5) 軌道分類の全体要約
 - path: research/experiments/min-double-blocking-structure-q7-20261128/scripts/boards.py
   role: verifier

@@ -29,16 +29,16 @@ artifacts:
     role: verifier
     note: "第三検証harness（stdlibのみ・stage分割 pin/recon/rerun/tampers/finalize・fail-closed・SHA-256 9d755780…・14,754 bytes）"
   - path: research/experiments/n11-resolve7-second-verification-pristine-reexec-third-20261121/output/resolve7v-third-harness-audit.json
-    role: audit
+    role: verifier
     note: "第三検証harness監査正本（11,948 bytes・gate 90〔pin 6・recon 48・rerun 25・tampers 11〕・all_gates_pass true・SHA-256 0797c44e1df1ce7bbc16873da335e888110b3db2a0822d152a5f28074fecfdee・3 battery byte一致）"
   - path: research/experiments/n11-resolve7-second-verification-pristine-reexec-third-20261121/output/reproduction.log
-    role: record
+    role: data
     note: "battery 3巡の実行記録（972 bytes・SHA-256 b5bd7d35…）"
   - path: research/log/2026-11-21-n11-resolve7-second-verification-pristine-reexec-third-single-owner-note.md
-    role: declaration
+    role: log
     note: "単一オーナー宣言ノート（commit 86c6d546…・受入条件5項目・先行宣言の不在を機械列挙で確認）"
   - path: research/log/2026-11-21-n11-resolve7-second-verification-pristine-reexec-third-verification.md
-    role: record
+    role: data
     note: "研究log（発見順・判断・失敗記録）"
 ---
 

@@ -35,19 +35,19 @@ artifacts:
   role: proof
   note: 補題CN・定理CN3・命題M の証明、国勢表 (q≤32 全行)、上界の視察、開発バグ 4 件の開示、限界 (q=128 未実施・sporadic の閉形式は開放)
 - path: research/experiments/ag2q-conic-6subset-census-monomial-20261130/probe_k1469.py
-  role: verification
+  role: verifier
   note: 主実装 (対角線 pentagon 機構・第一既約多項式 log/exp 表・完全国勢)。6 checks PASS・2 走 byte 同一 (out sha256 fb96528f…)。約 62s。
 - path: research/experiments/ag2q-conic-6subset-census-monomial-20261130/verify_k1469.py
-  role: verification
+  role: verifier
   note: 独立実装 (実行時探索の第二原始既約多項式・carryless shift-XOR・Fermat 逆元・bottom-up pivot kernel・pentagon は純 conic-nucleus ルート)。q=32 の sporadic 数値 (46128/{6:21824,7:992,8:620}・49569/{6:16368,7:1023,8:930}) を含む全国勢を再現。4 checks ALL_OK・2 走 byte 同一 (out sha256 fb335e6c…)。約 163s。
 - path: research/experiments/ag2q-conic-6subset-census-monomial-20261130/out/probe_k1469.json
-  role: output
+  role: data
   note: probe 実行ログ (C1-C3 完全国勢・C4 arc 検証・C5 D6c クロスチェック・C6 q=64 標本)
 - path: research/experiments/ag2q-conic-6subset-census-monomial-20261130/out/verify_k1469.json
-  role: output
+  role: data
   note: verify 実行ログ (V1/V2 第二 modulus 国勢・V3 conic-nucleus ルート崩壊・V4 q=32 全国勢再現)
 - path: research/log/2026-11-30-k1469-conic-6subset-census-monomial.md
-  role: completion
+  role: log
   note: 経緯 (「sporadic なし」の誤予想が整数加算バグの修正で反例として発見に転じた経過)・検証・レジューム
 scope: 'PG(2,q) 標数2・q=2^h。補題CN・定理CN3・命題M は全称 (手証明: Bézout・D6c・定理P・conic+nucleus)。国勢調査は EXHAUSTIVE q≤32 (CN 行の conic 同定・sporadic 行の正確な計数)・q=64 は標本 (有効 d∈{2,32} のみで CN 行のみ)。q=128 は未実施 (開放)。q=32 sporadic 総数の退化 hexagon 解釈は D6c 経由 (直接 pentagon 列挙は未実施)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。'
 ---

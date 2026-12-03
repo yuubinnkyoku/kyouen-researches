@@ -23,7 +23,7 @@ artifacts:
   role: proof
   note: T6/T7 証明・帰結・限界・開発バグ開示
 - path: research/experiments/ag2q-hinf-unified-threshold-sharpness-20261129/probe_k1439.js
-  role: probe
+  role: source
   note: 決定的・乱数不使用。8 パート全部分集合列挙・T6/T7 検査・円錐非正則性機械証明
 - path: research/experiments/ag2q-hinf-unified-threshold-sharpness-20261129/verify_k1439.py
   role: verifier
@@ -35,7 +35,7 @@ artifacts:
   role: manifest
   note: 全 8 ファイルの sha256 表
 - path: research/experiments/ag2q-hinf-unified-threshold-sharpness-20261129/fresh_run.sh
-  role: reproduce
+  role: source
   note: 約 55 秒で probe+verifier+決定性双対を全再現
 scope: 'T6/T7 は全称 [PROVEN]。t ≤ t₀ での u の最大値の一般式: regular hyperoval × secant chart (hinf=2) は K1440 C1 で閉形式 max_u(t)=q+2−2^⌈log₂ t⌉ に閉鎖済み。external chart (hinf=0)・非正則 hyperoval は未解決 (q=16 hinf=0 で max_u=min(q+1,2(t₀+1−t)) が t≥3 で観測されるが q=8 t=4 で反例気味のずれ、未主張)。q ≥ 32 の非正則 hyperoval (Subiaco/Adelaide 等) の witness 数値検証は未実施 (全称証明には不要)。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。'
 evidence: 宣言 fe3d932a (HEAD pin 9d7b9b1a・事前登録表・実行順序開示) → kit 098ef653 (probe) + 84df915e (残り 8 ファイル) → fetch-back 9/9 byte-exact (MANIFEST sha 照合) → 完了log。probe 3 走 byte-identical・SEED=73003 は規約継続の名目のみ (乱数不使用)。独立 verifier 89/89 ALL_OK・2 走 byte 一致。宣言の事前登録表と実測の偏差ゼロ。

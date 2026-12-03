@@ -23,13 +23,13 @@ artifacts:
     role: source
     note: "対象・固定pin（宣言出版HEAD 32cb492c5b）・実施内容と結果・再現手順・限界の記録"
   - path: research/experiments/n11-win8-receipt-source-record-census-20261121/scripts/win8_receipt_source_record_census.py
-    role: machine
+    role: data
     note: "census機械（stdlibのみ・決定的・fail-closed・SHA-256 e7cffd18…・pin 32cb492cの静的raw URL 45 fetch）"
   - path: research/experiments/n11-win8-receipt-source-record-census-20261121/output/census.json
     role: census
     note: "census正本（34,758 bytes・sha256 c801564d…・同一cwd 5回+隔離cwd/HOME+env -i+PYTHONHASHSEED=random 1回の6実行byte一致・summary: own 12/stale 3・certificate_source_blocks_correct 15）"
   - path: research/experiments/n11-win8-receipt-source-record-census-20261121/output/reproduction.log
-    role: record
+    role: data
     note: "実行記録・summary主要値・findings discipline・出版前機械草案破棄（root末尾比較の整数→suffix修正）の実験事実"
   - path: research/log/2026-11-21-n11-win8-receipt-source-record-census-single-owner-note.md
     role: log

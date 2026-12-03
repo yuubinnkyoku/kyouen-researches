@@ -29,28 +29,28 @@ artifacts:
     role: proof
     note: "§0 設定（cross-ratio パラメトライズ・|Stab| = 4·|Stab_{S_3}(λ)| の証明・型別安定化群 V_4/D_4/A_4/S_4）・§1 型別分裂判定の全証明（generic: V_4 生成元の det = −λ, λ−1 による χ 条件と軌道不変性、harmonic: D_4 ⊆ PSL ⟺ q≡1(8)、equi: A_4 ⊆ PSL の mod 12 場合分け証明、char3: S_4 ⊆ PSL ⟺ f偶）・§2 指標和補題（Jacobi 和 = −1 の初等証明・N(a,b) 公式）・§3 組立（8類表で全類の手計算展開）・§4 char 3（merged + generic 分解、census q=27 での発見を含む構造修正）・§5 偶q・§6 N_4^PSL 閉形式・§7 周期最小性・§8 検証5系統・§9 限界。"
   - path: research/experiments/w88-k4-gsplit-20261203/README.md
-    role: summary
+    role: log
     note: "実行記録（結果表・検証5系統表・実装教訓7件〔JS負数剰余・q³ > 2⁵³ 浮動小数点・φ(4)・GF実装バグ3連発・逆元漰回式の整数除算・char 2 でχ不存在・char 3 の harmonic/equi 合流〕・限界開示・次候補）。"
   - path: research/experiments/w88-k4-gsplit-20261203/w88.js
     role: verifier
     note: "k=4 検証器（Node.js 単一ファイル・依存なし）。7モード: sweep（全素数冪で Burnside 級数〔BigInt〕と閉形式の三方一致）、census（小q 16体の PGL 全要素列挙 + 4-subset 軌道 BFS + per-orbit 安定化群・分裂判定照合）、anh（anharmonic 軌道分解 + 特殊軌道の24置換明示安定化群 det 検査という独立第3経路、3,930体）、chars（N(a,b)・Jacobi 和 brute 検証）、fits（周期最小性の反例ペア・char3/偶q 行）、values、self。GF(p^f) は Rabin 既約判定 + log/exp 表 + 分配法則サンプル検査つき。"
   - path: research/experiments/w88-k4-gsplit-20261203/outputs/w88_sweep.txt
-    role: output
+    role: data
     note: "sweep q ≤ 10⁶: 78,734体・不一致0・787ms。代表値表つき。"
   - path: research/experiments/w88-k4-gsplit-20261203/outputs/w88_census.txt
-    role: output
+    role: data
     note: "census 16体。型別安定化群サイズ {G:4, H:8, E:12, M:24, C:12} と分裂数が理論と完全一致。"
   - path: research/experiments/w88-k4-gsplit-20261203/outputs/w88_anh.txt
-    role: output
+    role: data
     note: "anharmonic 独立経路: 3,930体全 assert 通過・47.5s。"
   - path: research/experiments/w88-k4-gsplit-20261203/outputs/w88_chars.txt
-    role: output
+    role: data
     note: "指標和補題の brute 検証: 184体。"
   - path: research/experiments/w88-k4-gsplit-20261203/outputs/w88_fits.txt
-    role: output
+    role: data
     note: "周期最小性（各 T | 24, T<24 への反例素数ペア明示）・char3 行 f≤12・偶q 行19体・整数性78,734体。"
   - path: research/experiments/w88-k4-gsplit-20261203/outputs/w88_values.txt
-    role: output
+    role: data
     note: "代表値表（q ≤ 923,521 の40体、N_PGL/G_split/N_PSL）。"
 ---
 

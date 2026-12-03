@@ -220,7 +220,7 @@ artifacts:
   role: proof
   note: "7x60 q4 complete 1-for-1 move enumeration from two seeds (base53 width-53 maximal, foundB_7x59): 1,142 candidates per seed, 276/313 safe, 0 safe-maximal; C++ cross-product/integer-det and Python normalized-integer line/circle audits agree on all counts; with the width-59 2-for-2 sweep this closes the 0/1/2 equal-swap neighborhoods of both seeds (local negative, M_{7,4} bounds unchanged)"
 - path: research/experiments/seven-row-q6-m32-class-split-20261118/README.md
-  role: evidence
+  role: proof
   note: "(7,32,6) class {3} class-split attempt: (7,30,6) control end-to-end bit-exact PASS (CNF md5 09e969b9..., SAT 2,670,296 conflicts, identical witness, py+det verified); main c3_7x32 (CNF md5 bc10c516...) twice interrupted by execution-environment outages (10,985,236 @2890.0s and 12,414,117 @2772.3s conflicts, same deterministic path), no solver verdict; resume declared 2026-11-20 (cap 14400s), decision pending"
 - path: research/experiments/seven-row-q4-w69-two-edit-negative-20261127/README.md
   role: proof

@@ -44,7 +44,7 @@ artifacts:
     role: proof
     note: "§0 類解析（類目録・Fix_k 分割式・PSL 所属）・§1 定理A（k=8/9 分割表つき閉形式・d≤k 打ち切りの正当化・k=2 例外の指摘）・§2 補題E（偶数 k 完全分裂なし・対合論法）・§3 定理B（奇数 k: 完全分裂 ⟺ 2^{v₂(k−1)+1}|q−1 の一般形証明・系B1: k=9 ⟺ 16|q−1・系B2: k=5/7/3 の回収・系B3: k=11/13 の新規予言）・§4 準多項式（項別次数評価による上位係数普遍性の構造導出・d=3 補完性 (q²−11q+28)/162 vs (q²−7q+10)/162・対合 twisted キャンセル・周期 168/336/504/1008 と機械検出 840/1680/2520/5040 の差の説明）・§5 検証5系統・§6 数値・§7 限界。"
   - path: research/experiments/w87-k89-burnside-20261203/README.md
-    role: summary
+    role: log
     note: "実行記録（5系統検証表・ファイル一覧・実装メモ・限界開示・次候補）。"
   - path: research/experiments/w87-k89-burnside-20261203/w87.js
     role: verifier

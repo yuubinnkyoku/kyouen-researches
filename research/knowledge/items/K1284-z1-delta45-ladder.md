@@ -45,10 +45,10 @@ artifacts:
   role: proof
   note: 単一オーナー宣言ノート（出版 66f06ad2・訂正 c5709b87〔E1 探査 hist 記載修正+push競合honest記録・宣言期待値は不変〕・観測 HEAD 70d79714・対抗宣言なし・K1284 空き確認済み）。定理 T-L4z1/T-LS2/T-IIz1-2/T-ALPHA・補題 L-Z5F・床 G4z2/W411/BC5-S/M・v 恒等の証明全文・依存グラフ（行ラダーの循環なし確認）・主張区分（C-Z5F1/C-PC1z1-d4/z0-δ4arm-1 census は open 登録）・protocol D1-D10・変異表・honest 記録を収録。証明の正本。
 - path: research/experiments/z1-delta45-ladder-20261124/
-  role: machine
+  role: data
   note: '実験キット一式（出版 35706ae6）: README・verify_k1284.py (sha256 377acf93... engine pin bd5f22e4... ゲート内蔵)・engine_block.py (582c93c1... K1283 kit と同一 bytes・独立参照実装 3,936 点突合 bad 0)・exploration {explore_k1284.py, explore_k1284.out: E1-E9・E7/E8 は open 登録 census}・output dryrun1-4 (+.info) + 公式監査成果物（出版 9c21ec47: audit_run1-4.json (+.info)・detcheck.json OFFICIAL-PASS・tamper 記録 7 ファイル・MANIFEST-sha256 29 files）。'
 - path: research/log/2026-11-24-z1-delta45-ladder.md
-  role: report
+  role: log
   note: 実行 log（宣言→訂正→機体→fetch-back 公式監査→出版の全記録・fast-forward 競合の honest 記録・受入判定・次課題）。
 ---
 

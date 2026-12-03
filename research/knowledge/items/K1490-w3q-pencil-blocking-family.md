@@ -27,10 +27,10 @@ artifacts:
   role: proof
   note: å®çã¨è¨¼æï¼F1âF7ãè£é¡ã¯ãã¯ãã«è¨ç®ã§å®çµï¼ãæéçµæãéç¤ºãã¼ãã®å¨æ
 - path: research/experiments/w3q-pencil-blocking-family-20261201/family_pencil_bm.py
-  role: code
+  role: source
   note: pencil æã®å¨åæï¼bitmaskãã¤ã³ã¹ã¿ã³ã¹å¨ä»¶ã® blocking æ¤è¨¼ã¤ããq=5 ã§ç´ 20 ç§ï¼
 - path: research/experiments/w3q-pencil-blocking-family-20261201/build_kit.py
-  role: code
+  role: source
   note: K1489 kit ã©ããªã³ã°ï¼canonical repsã»äº¤ä»£å½¢å¼ u0w2+u1w3âu2w0âu3w1ï¼ã«ããç¤é¢æ§ç¯ãq=3/q=5 ã¯åºçç¤é¢ã¨ byte ä¸è´
 - path: research/experiments/w3q-pencil-blocking-family-20261201/struct_test.py
   role: verifier
@@ -39,7 +39,7 @@ artifacts:
   role: verifier
   note: q=5 åºç 106 witness ã®æã¡ã³ãã¼ã·ããã»k-profile åé¡
 - path: research/experiments/w3q-pencil-blocking-family-20261201/q2_exhaustive.py
-  role: code
+  role: source
   note: q=2 ã® 2^15 å®å¨åæã»åé¡ï¼Ï=5ã»æå° 6 åãã¹ã¦ pencil åï¼
 - path: research/experiments/w3q-pencil-blocking-family-20261201/orbits_uf.js
   role: verifier

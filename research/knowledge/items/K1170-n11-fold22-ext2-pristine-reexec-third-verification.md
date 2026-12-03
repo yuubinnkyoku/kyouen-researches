@@ -26,10 +26,10 @@ artifacts:
     role: verifier
     note: "第三検証harness（stdlibのみ・fail-closed・stage分割: pin/reconstruct-w1/w2/wcmp/rerun-r1..r4/tampers/finalize・SHA-256 2f6290bf…・19,939 bytes）"
   - path: research/experiments/n11-fold22-ext2-pristine-reexec-third-verification-root840500-20261120/output/harness-audit.json
-    role: audit
+    role: verifier
     note: "harness監査正本（4,853 bytes・SHA-256 fdb72c40…・finalize 9 gate・同一cwd 2回＋隔離cwd/HOME＋PYTHONHASHSEED=randomの3実行byte-identical）"
   - path: research/experiments/n11-fold22-ext2-pristine-reexec-third-verification-root840500-20261120/output/reproduction.log
-    role: record
+    role: data
     note: "実行記録（api.github.com 403 rate limit失敗の実験事実・post-battery 55 pin再照合込み・SHA-256 86747329…・5,150 bytes）"
 ---
 

@@ -44,16 +44,16 @@ artifacts:
   role: data
   note: 55応手の進捗log
 - path: research/experiments/n11-head1410-fifth-sixth-witness-win7-certificates-20261119/output/win7-root-00000000000000805202080001000000-independent-verification-20261119.json
-  role: verifier-output
+  role: verifier
   note: BigInt 3×3余因子展開検証（54/54 subroots PASS）
 - path: research/experiments/n11-head1410-fifth-sixth-witness-win7-certificates-20261119/output/win7-root-00000000040000801202000080100000-independent-verification-20261119.json
-  role: verifier-output
+  role: verifier
   note: BigInt検証（55/55 subroots PASS）
 - path: research/experiments/n11-head1410-fifth-sixth-witness-win7-certificates-20261119/output/win7-root-00000000000000805202080001000000-bareiss-subroots-20261119.jsonl
-  role: verifier-output
+  role: verifier
   note: 4×4 Bareiss整数行列式検証のsubroot別統計（54 subroots）
 - path: research/experiments/n11-head1410-fifth-sixth-witness-win7-certificates-20261119/output/win7-root-00000000040000801202000080100000-bareiss-subroots-20261119.jsonl
-  role: verifier-output
+  role: verifier
   note: 同上（55 subroots）
 - path: research/experiments/n11-head1410-fifth-sixth-witness-win7-certificates-20261119/scripts/extract_root_rec_20261119.mjs
   role: source

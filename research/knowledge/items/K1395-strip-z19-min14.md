@@ -62,7 +62,7 @@ artifacts:
   commit: ca6d12bc
   note: "kit README (先行出版 8,945 bytes・census 記録・機体出版時に verification machine セクション追記・拡張版 sha256 22db50a0…・宣言 chain の要約と publish-then-execute 状態を記載)。"
 - path: research/log/2026-11-25-strip-z19-min14-single-owner-note.md
-  role: declaration
+  role: log
   commit: 46c0efbe
   note: "単一オーナー宣言ノート (初出出版 e07d8f3d・50,262 bytes・719 行・出版 sha256 eb352b25…。§1 主張 (13 補題 + T-Z19 + 系 1/2)・§2 紙面証明全文 (機械実行前に先行開示・吸収恒等式一様 0v1@20+ の恒常尾供給機構・s=19 HOLE = 恒等式最終成立点・A RANK 再誕生・A719f14 帯域内底子を含む)・§4 宣言 battery 16,267 点 fail-closed + predry sha・§5 open 登録 (z=20/floor-15 ほか)・§6 宣言前探査の全開示 (手計算先行・scratch check 機体の添付)・§7 申し送り。erratum repair 46c0efbe は系 1/2・§2.13・§5 の z*(14)=28→26・残余バンド {20..27}→{20..25}・前線 28→26 の同一長 5 か所置換のみで・定理本文・補題・battery・機体に無影響 (修復後 sha256 d6cf1287…・修復検出の経緯は completion log に開示)。"
 - path: research/experiments/strip-z19-min14-20261125/verify_k1330.py

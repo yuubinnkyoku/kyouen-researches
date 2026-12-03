@@ -31,7 +31,7 @@ artifacts:
   role: data
   note: C census と独立 Python verifier の一致記録 (GATE-OK)。
 - path: research/experiments/ag2q-primepower-complete-cap-bounds-20261129/MANIFEST-sha256.txt
-  role: audit
+  role: verifier
   note: 66 エントリ + 自己 sha 3accf9e3。
 scope: 素数冪 q=25,27,32 のみ (GF(p^e))。確定値は開放。ヒューリスティック否定的探索は非主張。
 evidence: publish-then-execute (宣言 07ccccf9, kit 35db1d0d)。fetch-back 67/67 git blob 一致、fresh_run FRESH-RUN-OK byte 一致。中間ドラフトの早まった NOTFOUND (q27 k12, q32 k14) は継続走査で反証し全開示 (PROOF.md §4)。

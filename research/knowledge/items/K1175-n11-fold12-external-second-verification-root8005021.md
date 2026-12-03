@@ -26,16 +26,16 @@ artifacts:
     role: source
     note: "対象・固定pin・実施内容と結果・erratum・再現手順・限界"
   - path: research/experiments/n11-fold12-external-second-verification-root8005021-20261121/scripts/reconstruct_fold12_inputs.py
-    role: reconstruction
+    role: data
     note: "W12/pub12再構成機（静的raw URL固定commitのみ・api.github.com非依存・全pin fail-closed・fold11機pin表の部分集合性機械確認・SHA-256 caa30f34…）"
   - path: research/experiments/n11-fold12-external-second-verification-root8005021-20261121/scripts/verify_fold12_external_20261121.py
     role: verifier
     note: "独立第三実装検証機（fold20版からの外科手術でなく新規機: 655 gate・stdlibのみ・乱数・時刻なし・SHA-256 43afc1cd…・53,934 bytes）"
   - path: research/experiments/n11-fold12-external-second-verification-root8005021-20261121/output/external-audit.json
-    role: audit
+    role: verifier
     note: "監査正本（70,149 bytes・655 gate全PASS・SHA-256 c309d693…・3実行byte一致・erratum記録欄）"
   - path: research/experiments/n11-fold12-external-second-verification-root8005021-20261121/output/reproduction.log
-    role: record
+    role: data
     note: "実行記録（X/V/T実行matrix・gate内訳・実験注記）"
   - path: research/log/2026-11-21-n11-fold12-external-second-verification-single-owner-note.md
     role: log

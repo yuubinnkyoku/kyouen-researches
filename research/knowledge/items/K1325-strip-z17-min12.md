@@ -62,7 +62,7 @@ artifacts:
   commit: 5a3c17f4
   note: "kit README (拡張前 7,268 bytes で先行出版 2c74f1c6・検証機体出版時に機体セクション追記・拡張版は 5a3c17f4 fetch-back 検証・census 記録と climb/spread 2 供給鎖の説明)。"
 - path: research/log/2026-11-25-strip-z17-min12-single-owner-note.md
-  role: declaration
+  role: log
   commit: de7b3065
   note: "単一オーナー宣言ノート (52,672 bytes・751 行・出版 sha256 ea500eb5…)。§1 主張 (11 補題 + T-Z17 + 系 1/2)・§2 紙面証明全文 (機械実行前に先行開示・publish-then-execute・吸収恒等式破れの供給機構・mex 反転・死点化なし・A RANK break を含む)・§3 凍結探索・§4 宣言 battery 15,173 点 fail-closed + predry sha + 公式 4 走 protocol・§4.5 主張の区別・§5 open 登録 (z=18 第 9 尾形予測問題ほか)・§6 宣言前探査の全開示 (手計算先行の位相・小事象なし)・§7 次レーンへの申し送り。"
 - path: research/experiments/strip-z17-min12-20261125/verify_k1325.py

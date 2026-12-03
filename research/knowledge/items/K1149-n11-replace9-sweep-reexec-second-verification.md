@@ -32,7 +32,7 @@ relations:
     note: 残余72行base state・入力正本pin鎖の起点
 artifacts:
   - path: research/experiments/n11-residual72-replace9-sweep-reexec-second-verification-20261120/README.md
-    role: document
+    role: log
     note: 実験README（目的・プロトコル・24 gate・pristine再assemble・入力pin・解釈規約）
   - path: research/experiments/n11-residual72-replace9-sweep-reexec-second-verification-20261120/scripts/verify_replace9_reexec_20261120.py
     role: verifier

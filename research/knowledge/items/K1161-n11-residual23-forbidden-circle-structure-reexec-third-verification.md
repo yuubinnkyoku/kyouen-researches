@@ -15,7 +15,7 @@ relations:
     note: "K1156第四幾何の後解析として16:41Zに追加出版された禁止円 D4軌道構造解析（実験dir n11-residual23-zero-triple-forbidden-circle-structure-20261121・検証器 derive_forbidden_circles.py・監査正本 forbidden-circle-structure.json）の、出版後の別実行者によるpristine再実行第三検証。本体第四幾何はK1157で第三検証済みだが、本追加解析の検証器・監査は新規byteで未検証だった"
 artifacts:
 - path: research/experiments/n11-residual23-forbidden-circle-structure-reexec-third-verification-20261120/README.md
-  role: document
+  role: log
   note: "実験README（対象・pin表・4 fresh run・tamper 2件・harness決定性・再現コマンド・解釈規約）"
 - path: research/experiments/n11-residual23-forbidden-circle-structure-reexec-third-verification-20261120/scripts/verify_reexec_third.py
   role: verifier

@@ -34,19 +34,19 @@ artifacts:
   role: proof
   note: 定理PM・補題DV・ミラー系・定理CT の証明、Wn 明示 12 項展開、開発バグ 5 件の開示、限界 (K1458 残務 (a) は未解決のまま)
 - path: research/experiments/ag2q-monomial-pentagon-maps-20261130/probe_k1464.py
-  role: verification
+  role: verifier
   note: 主実装 (形式指数 D 記号エンジン + 第一既約多項式 GF + RREF/polar-kernel nucleus 機構)。13 checks PASS・2 走 byte 同一 (out sha256 0d4b97e0…)。約 31s。
 - path: research/experiments/ag2q-monomial-pentagon-maps-20261130/verify_k1464.py
-  role: verification
+  role: verifier
   note: 独立実装 (実行時探索の第二既約多項式+原始元、直線を点三重積の cross product で構成、共点を 3 直線係数行列式で判定、conic を 5×5 小行列式 (adjugate) で nucleus を接線交点で計算)。7 checks ALL_OK・2 走 byte 同一 (out sha256 a167e2e7…)。約 10s。
 - path: research/experiments/ag2q-monomial-pentagon-maps-20261130/out/probe_k1464.json
-  role: output
+  role: data
   note: 'probe 実行ログ (13 checks: S1-S8 記号、N1/N1b 全列挙 q=8 d=4,6・q=16 d=8、N2 標本 q=32/64/128、N3 ミラー、N4 hexagon)'
 - path: research/experiments/ag2q-monomial-pentagon-maps-20261130/out/verify_k1464.json
-  role: output
+  role: data
   note: 'verify 実行ログ (7 checks: V2 は GF(8)^5 完全 32768+4096+512 タプルの共点判定、V6 は d=2^(h−1) の conic 軌跡)'
 - path: research/log/2026-11-30-k1464-monomial-pentagon-maps.md
-  role: completion
+  role: log
   note: 経緯 (N4 ペアリング不一致が定理CT の発見に直結)・検証・レジューム
 scope: PG(2,q) 標数2。記号主張は形式指数 D により全 d (偶数 d 全般・2^i・Segre d を含む) に全称。数値層は q≤128 (全列挙は q=8 d=4,6・q=16 d=8・GF(8)^5 のみ)。定理CT の conic 帰属は手証明+機械確認で全称。Wp/Wi/U の σ-型簡約表現・補題DV の商多項式の明示・det6 閉形式 (K1458 残務 (a)) は本項の対象外。標準 11×11 空盤・19 roots・二石root・第三手・S2・全 closure class は全時点 UNKNOWN・verdict 不消費。
 ---

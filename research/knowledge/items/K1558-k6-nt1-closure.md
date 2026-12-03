@@ -35,7 +35,7 @@ artifacts:
     role: proof
     note: "§1 E0 と N_T1 独立閉形式（全称）・§2 定理F1/F2（最終恒等式の全称証明）・§3 補題Q1/Q2 と定理Q（quasipolynomiality・k=6 で周期 60/120 を機械確定）・§4 定理P1（38 クラスの臨界点解析による全称証明・k=5/k=7 との対比）・§5 k=5 再検証・§5bis k=7 再検証と w82 誤植訂正・§5ter E0-k7（N_T1(7) 独立閉形式・型別検証）・§6 検証系統・§7 根拠と限界。"
   - path: research/experiments/w85-k6-nt1-closure-20261203/README.md
-    role: summary
+    role: log
     note: "実行記録（levelA/census/fits/positivity/k5/k7）・数値表（q=49 の型別内訳・代表値）・実装・限界開示。"
   - path: research/experiments/w85-k6-nt1-closure-20261203/w85.js
     role: verifier
