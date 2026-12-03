@@ -10,10 +10,10 @@ aliases:
 - D window for a 3-ovoid of W(3,7)
 relations:
 - type: extends
-  target: K1521
+  target: K1604
   note: 4 次モーメント K₄ の窓を厳密化する
 - type: related
-  target: K1520
+  target: K1603
   note: 極性対の恒等式（平面の 2 値性）
 - type: related
   target: K1516

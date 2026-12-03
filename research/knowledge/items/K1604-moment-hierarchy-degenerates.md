@@ -10,13 +10,13 @@ aliases:
 - 54 profiles among the 3-ovoids of W(3,5)
 relations:
 - type: extends
-  target: K1520
+  target: K1603
   note: 極性対の恒等式（1 次）と算術的盲目性（定理 B）を 3 次まで拡張する
 - type: related
   target: K1516
   note: ghost 定理。モーメントでは ghost を排除できない
 - type: related
-  target: K1476
+  target: K1599
   note: W(3,5) の 3-ovoid 605,800,000 個
 artifacts:
 - path: research/experiments/w37-k53-20261202/independent_polar2/PROOF6.md
@@ -28,7 +28,7 @@ artifacts:
 - path: research/experiments/w37-k53-20261202/independent_nj_q5/nj_q5_results.json
   role: certificate
   note: 590 サンプルの n_j プロファイルとモーメント検証
-scope: W(3,q)（q 奇数）の m-ovoid S に対する非等方直線のプロファイル n_j = #{非等方 L : |S∩L| = j}（K1520）と、そのモーメント列 M_t = Σ_j C(j,t) n_j。および q=5 の 3-ovoid 全体での n_j の分布。
+scope: W(3,q)（q 奇数）の m-ovoid S に対する非等方直線のプロファイル n_j = #{非等方 L : |S∩L| = j}（K1603）と、そのモーメント列 M_t = Σ_j C(j,t) n_j。および q=5 の 3-ovoid 全体での n_j の分布。
 evidence: 定理 C（2 次盲目性、証明）：点+直線の旗和は p ∈ S で qm(q−1)+q²+q、p ∉ S で qm(q−1) で、直線対（交わる・skew・極性対）の和も (q,m) の多項式。|S∩L||S∩M| 型の重みは Σj n_j と Σj² n_j しか見ない。定理 D（3 次モーメントの閉じた形、証明）：Σ_{非等方 L} C(|S∩L|,3) = m q (m−1)(q²+1)(mq − 3m + q + 3)/6（平面ごとの数え上げから、3 点部分集合が共線か一般位置かで分ける）。12 個の明示 m-ovoid で厳密に検証。定理 E（階層の退化、証明）：n_j = n_{2m−j} を満たす任意の n_j について Σ_j C(j,3) n_j = (m−1)Σ_j C(j,2) n_j + (C(m,3) − (m−1)C(m,2))·q²(q²+1)。よって 3 次以下のモーメントは全て 2 個の独立不変量の関数で、ghost が定理 D を満たすのは偶然ではなく強制。定理 F（4 次が最初の自由モーメント、検証）：(7,3) の ghost 族は 2 パラメータで 1〜3 次モーメントが同一（Σn=2450, Σjn=7350, P₂=9975, T₃=7700）、K₄ = Σ C(j,4)n_j は 3092〜3097。一方 W(3,7) の 2 つの 2-ovoid は K₄ = 390 と 402、3 つの 4-ovoid は 12378/12464/12686 で 1〜3 次は同一。したがって K₄ を (q,m) の多項式で書く恒等式は存在しない。定理 G（局所平方和、集計は証明・各点一定性は検証）：p ∈ S に対し Σ_{非等方 L∋p} (|S∩L|−1)² = q(m²q − 3m² + mq + 5m − q − 2)（(7,3) で 441 = 21²）。W(3,5) の 3-ovoid 380 個で **54 通り**の n_j プロファイル（n_0 = n_6 ∈ [8,34]、n_1 = n_5 ∈ [36,96]、n_2 = n_4 ∈ [120,180]、n_3 ∈ [140,240]）。プロファイルは 2 次元格子 2n_0+2n_1+2n_2+n_3 = 650、15n_0+10n_1+7n_2+3n_3 = 2535 上にあり、3 次条件は従属。n_j は Sp(4,5)-不変なので 54 通りは ≥54 個の軌道を意味する（[94] は per-point signature で）。補集合 S^c も m-ovoid で n_j(S^c) = n_j(S)（380/380 検証）なので、n_j は軌道とその補集合の軌道を区別できない。
 ---
 

@@ -19,7 +19,7 @@ relations:
   target: K1520
   note: A x = m·1 ⟺ x − (m/8)1 ∈ ker A の盲目性
 - type: related
-  target: K1526
+  target: K1607
   note: モーメント路線の閉鎖
 artifacts:
 - path: research/experiments/w37-k53-20261202/independent_cpsat_tau/SUMMARY.md
@@ -151,7 +151,7 @@ x = a·y + b·(1−y)     ⟹   A x = 3·1  かつ  A x^{∘2} = 3·1   （厳�
 4 値の実解が無い。より多くの部分には 1-ovoid（q=7 に無い）か 3-ovoid（未決）が要るので、
 **この構成は `d = 3` で尽きる**。
 
-**生きている標的（新）**: `H_4` は q=7 で実行可能か？ **K1529 で決着済み**:
+**生きている標的（新）**: `H_4` は q=7 で実行可能か？ **K1609 で決着済み**:
 次数 4 の SOS 恒等式 `Σ_{p∈L} x_p²(x_p−1)² = (A x^{∘4})_L − 2(A x^{∘3})_L + (A x^{∘2})_L`
 により **`H_4` ⟺ 3-ovoid** なので、`H_4` の不能性がそのまま Q9.1 である
 （次数 8 は Newton 路線の産物だった）。盲目なのは `d = 1,2,3` の 3 つだけ。

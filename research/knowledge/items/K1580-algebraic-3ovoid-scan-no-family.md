@@ -15,7 +15,7 @@ relations:
   target: K1520
   note: A が担わないデータ（代数構造）側からの走査。線形緩和の盲目性を補う証拠
 - type: related
-  target: K1474
+  target: K1597
   note: Q9.1 の組合せ探索。本項は代数的構成の系統的排除
 artifacts:
 - path: research/experiments/w37-algebraic-3ovoid-scan-20261203/REPORT.md

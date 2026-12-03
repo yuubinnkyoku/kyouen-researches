@@ -13,10 +13,10 @@ relations:
   target: K1519
   note: m-ovoid の構成側の全射程（何が作れて何が作れないか）
 - type: related
-  target: K1520
+  target: K1603
   note: tight set のレバーが空虚であることの正確な理由（1-tight = 直線）
 - type: related
-  target: K1474
+  target: K1597
   note: 3-ovoid 探索の枝刈り条件
 - type: related
   target: K1516

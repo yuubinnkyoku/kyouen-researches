@@ -21,8 +21,8 @@ relations:
   target: K1427
   note: K1427 定理C (サイズq−1 conic-containing 閉形式) を T1 の t 一般化で回収。NC_6(7)=263,424 を同定。q=9 joint (E/P/S 不完全・NC完全u=0) が定理Aの q=9 裏付け。
 - type: related
-  target: K1423
-  note: K1423 スペクトラム計数・円錐アフィン類型別個数 N_i の値を T1 の一般式で統一。
+  target: K1595
+  note: K1595 スペクトラム計数・円錐アフィン類型別個数 N_i の値を T1 の一般式で統一。
 artifacts:
 - path: research/experiments/ag2q-oddchar-cap-counting-conic-pencils-20261129/PROOF.md
   role: proof

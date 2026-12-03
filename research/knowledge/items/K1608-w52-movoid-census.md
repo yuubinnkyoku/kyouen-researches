@@ -13,7 +13,7 @@ relations:
   target: K1519
   note: m-ovoid の存在条件（空間と定義の両方に依存する）
 - type: related
-  target: K1476
+  target: K1599
   note: W(3,5) の完全国勢との対比
 - type: related
   target: K1515

@@ -16,10 +16,10 @@ relations:
   target: K1513
   note: K(1) と τ(W(3,7)) の現状
 - type: related
-  target: K1477
+  target: K1600
   note: q=5 のラダー（比較用）
 - type: related
-  target: K1474
+  target: K1597
   note: 3-ovoid 探索（K(3)=150 の可否）
 artifacts:
 - path: research/experiments/w37-k53-20261202/independent_ladder37/SUMMARY.md

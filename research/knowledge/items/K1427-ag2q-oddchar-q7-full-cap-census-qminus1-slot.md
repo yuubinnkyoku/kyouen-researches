@@ -14,10 +14,10 @@ aliases:
 relations:
 - type: depends_on
   target: K1422
-  note: 定理B は K1422 定理4 (secant切断の完全⟺q≥2t+2) と Segre q-arc⊂conic 定理 (K1422/K1423 と同一引用) を用いる。サイズ7 joint {u0:49392, u1完全:2352}・dfs7_caps.txt 集合一致で較正。
+  note: 定理B は K1422 定理4 (secant切断の完全⟺q≥2t+2) と Segre q-arc⊂conic 定理 (K1422/K1595 と同一引用) を用いる。サイズ7 joint {u0:49392, u1完全:2352}・dfs7_caps.txt 集合一致で較正。
 - type: extends
-  target: K1423
-  note: K1423 の残課題「サイズq−1 slot の構造と計数・AG(2,7) 全サイズ census」を完了。AG(2,5) スペクトラム {5,6} の q=7 拡張 {6,7,8}。perT 交差 (q5 3,100 / q7 16,758) は較正として一致。
+  target: K1595
+  note: K1595 の残課題「サイズq−1 slot の構造と計数・AG(2,7) 全サイズ census」を完了。AG(2,5) スペクトラム {5,6} の q=7 拡張 {6,7,8}。perT 交差 (q5 3,100 / q7 16,758) は較正として一致。
 - type: related
   target: K1418
   note: m(7)=6 の全数裏付け (サイズ5以下に完全capなし・サイズ6に271,656個)。放物線定理・D=q−1 観測と整合。
@@ -47,7 +47,7 @@ artifacts:
   role: data
   note: 完全サイズ8 cap 6,174個 (=external切断)
 scope: census・4族分割は AG(2,7) の有限全数。定理Aは奇数q全称、定理Bは奇数q≥7全称。非conic完全(q−1)-capのuは一般未決定 (q=7では常に0)。
-evidence: JS/Python 二重独立実装 (V1..V5 ALL_OK)・K1422 dfs7_caps.txt 集合一致・K1423 perT較正・fresh_run byte再現・fetch-back 16/16 byte-exact。
+evidence: JS/Python 二重独立実装 (V1..V5 ALL_OK)・K1422 dfs7_caps.txt 集合一致・K1595 perT較正・fresh_run byte再現・fetch-back 16/16 byte-exact。
 ---
 
 # AG(2,7) 全cap census とサイズq−1 slot の二分法
@@ -78,7 +78,7 @@ evidence: JS/Python 二重独立実装 (V1..V5 ALL_OK)・K1422 dfs7_caps.txt 集
   (E=(q+1)q⁴(q−1)²/4・P=(q+1)q³(q−1)・S=(q+1)q³(q−1)/2・
   不完全総数=(q+1)q³(q−1)(q²−q+4)/4・conic包含総数=(q+1)q³(q−1)(q²−q+6)/4)。
   q=7 で全数一致 (189,336 / 197,568)。非conic (NC) 個数の一般公式は開放。
-- K1423 の残課題 (サイズq−1 slot の構造と計数・AG(2,7) census) は完了。
+- K1595 の残課題 (サイズq−1 slot の構造と計数・AG(2,7) census) は完了。
 - 奇数 q≥7 で m(q) ≤ q−1 (secant切断が完全cap)。
 
 ## 検証
@@ -87,7 +87,7 @@ evidence: JS/Python 二重独立実装 (V1..V5 ALL_OK)・K1422 dfs7_caps.txt 集
 verify_q7.py (Python・frozenset直線・covered set・逆順正規化の独立円錐census) が V1..V5 ALL_OK:
 独立DFS census の全数一致・出版リスト全行再検査・secant集合一致・q5全数・横断整合。
 fresh_run FRESH-RUN OK (全出力byte再現)・fetch-back 16/16 byte-exact。
-較正: K1422 (サイズ7集合・joint)、K1423 (perT・q5 u-hist)。開発バグ2件 (int32 mask OOM・
+較正: K1422 (サイズ7集合・joint)、K1595 (perT・q5 u-hist)。開発バグ2件 (int32 mask OOM・
 q5 perT予測値の誤記憶) は公開前修正・開示。
 
 ## 限界・開放

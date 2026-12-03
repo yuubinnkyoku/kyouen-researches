@@ -14,7 +14,7 @@ relations:
   target: K1510
   note: 外側 f 点の評価を f ≥ q の領域に延ばす（K1510 は f ≤ q−1）
 - type: related
-  target: K1483
+  target: K1601
   note: 二重鉛筆定理の等号分類
 - type: related
   target: K1514

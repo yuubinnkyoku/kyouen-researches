@@ -11,7 +11,7 @@ aliases:
 - blocking sets of GQ(q,q) containing a line have size at least q^2+q+1
 relations:
 - type: resolves
-  target: K1477
+  target: K1600
   note: K(s) ラダー最後の未確定行。K(5) = 156 − τ = 127 でラダー全行確定（0,18,52,78,104,127,156）
 - type: related
   target: K1478
@@ -20,7 +20,7 @@ relations:
   target: K1465
   note: 古典下界 τ ≥ 28 の精密化。本項は依存せず 28 の完全否定を与える
 - type: related
-  target: K1476
+  target: K1599
   note: m=5 ovoid 不存在（K(5) < 130 天井未達成）と整合
 - type: verified_by
   target: K1489
@@ -56,7 +56,7 @@ evidence: "28 点 blocking set の完全非存在: ①点推移性（transvectio
 ## 定理（EXHAUSTIVE・コンピュータ支援）
 
 W(3,5) の blocking set の最小サイズは **τ = 29**。よって **K(5) = 127**（156 − 29）であり、
-K1477 の K(s) ラダーは全行確定:
+K1600 の K(s) ラダーは全行確定:
 
 | s | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---|---|---|---|---|---|---|
@@ -96,7 +96,7 @@ GQ(q,q) において直線を含む blocking set は **≥ q²+q+1** 点。
    枝刈りが弱く 28 点探索が 70 秒で TIMEOUT していた一因）。
    ※ 正確な会計（Σ(c_L−1) 予算と ΣC(c_L,2) 蓄積の区別）は K1489 で修正された。
 2. **Lagrangian 双対下界**: waste 予算を Lagrangian 緩和で fractional packing に組込み、
-   r ≤ 20〜22 のノードで適用。LP/θ が 26 で飽和して決着できない問題（K1477）を
+   r ≤ 20〜22 のノードで適用。LP/θ が 26 で飽和して決着できない問題（K1600）を
    決着させた最初の手法。
 3. **orbit 証明書つき簡約**: 簡約の完全性を「各第 3点を代表へ移す群元素の明示語」で
    機械検証可能にした。

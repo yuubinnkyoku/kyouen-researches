@@ -17,10 +17,10 @@ relations:
   target: K1515
   note: m-ovoid の状況表（m=3,5 が未決）
 - type: related
-  target: K1474
+  target: K1597
   note: 3-ovoid 探索。q=5 の 605,800,000 個は「へミシステムの個数」として位置づけ直す
 - type: related
-  target: K1476
+  target: K1599
   note: W(3,5) の m-ovoid 完全国勢（3-ovoid の個数はここ）
 artifacts:
 - path: research/experiments/w37-k53-20261202/independent_lit_tight/lit_notes_algebraic_parity.md
@@ -117,8 +117,8 @@ is a 3-ovoid of Q(4,7)."）。BLP の Table 1 は q=7 で Known m = {1,3,4,5,7},
 
 証明に必要なのは「**整数性から来る算術的等式**」または「**Segre 型の構造的強制**」であって、
 数え上げでも線形代数でもない。`W(3,q)` にはその種の結果が一つも無く、
-Segre の `H(3,q²)` の議論の symplectic analogue は**閉じた**（K1520）: 奇数標数では交代形式に
+Segre の `H(3,q²)` の議論の symplectic analogue は**閉じた**（K1603）: 奇数標数では交代形式に
 二次形式の精密化が存在せず、`q` 奇数では `PG(3,q)` の全点が等方なので外部点の層も無い。
-代わりに K1520 の極性対の恒等式 `|S∩L| + |S∩L^⊥| = 2m` と算術的盲目性（定理 B）が得られた。
+代わりに K1603 の極性対の恒等式 `|S∩L| + |S∩L^⊥| = 2m` と算術的盲目性（定理 B）が得られた。
 残るのは「非等方直線上の `n_j` の分布の形」か「`S` 自身に付随するパリティ構造」で、
 後者は環境の二次形式ではあり得ないことが示されている。

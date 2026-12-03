@@ -17,10 +17,10 @@ relations:
   target: K1513
   note: W(3,7) の τ と K(1) の現状
 - type: related
-  target: K1474
+  target: K1597
   note: W(3,7) の 3-ovoid 探索。今回は spread CSP と ILP で独立に追試
 - type: related
-  target: K1476
+  target: K1599
   note: W(3,5) の m-ovoid 完全国勢（605,800,000 個の 3-ovoid）
 artifacts:
 - path: research/experiments/w37-k53-20261202/independent_theory2/PROOF2.md

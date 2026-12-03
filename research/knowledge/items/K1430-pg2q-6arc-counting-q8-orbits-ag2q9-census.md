@@ -29,7 +29,7 @@ relations:
   target: K1428
   note: AG(2,9) 3/4/5-cap計数とN_i=[23328,6480,29160]を完全一致で再現。q=9 NC率ヒューリスティック76%をNC_6(9)=20,030,976に確定。二分法の一般化はt=6で反例。
 - type: verifies
-  target: K1423
+  target: K1595
   note: AG(2,5) 6-cap 1,000 (完全1,000) を再現。
 artifacts:
 - path: research/experiments/ag2q-pg-6arc-counting-trichotomy-20261129/PROOF.md

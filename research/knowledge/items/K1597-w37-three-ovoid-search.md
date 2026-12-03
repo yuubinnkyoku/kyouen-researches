@@ -10,7 +10,7 @@ aliases:
 - localised near-misses for a hypothetical 3-ovoid
 relations:
 - type: depends_on
-  target: K1472
+  target: K1596
   note: CIS の枠組み（m-ovoid の存在問題）と rank/余階数の公式
 - type: related
   target: K1473

@@ -9,10 +9,10 @@ aliases:
 - moments up to order four give no obstruction
 relations:
 - type: related
-  target: K1474
+  target: K1597
   note: W(3,7) の 3-ovoid 探索の失敗。その説明にモーメントは使えない
 - type: depends_on
-  target: K1472
+  target: K1596
   note: m-ovoid の存在問題（CIS）と 2-設計の障害定理
 - type: related
   target: K1473
@@ -77,7 +77,7 @@ evidence: m-ovoid S は |S| = m(q²+1) で、平面交差が 2 値（p ∈ S の
 
 - `W(3,3)` の `m=3`（存在しないことが全数探索で分かっている）もこの筛を通り抜ける。
   つまり **m-ovoid の非存在はモーメント型の障害では捉えられない**。
-- `W(3,7)` の 3-ovoid 探索の失敗（K1474）をモーメントで説明することはできない。
+- `W(3,7)` の 3-ovoid 探索の失敗（K1597）をモーメントで説明することはできない。
   別の仕組み（固有空間の格子・整数計画の双対証明など）が必要。
 - 一方で、この筛は安価で広い範囲を走査できるので、**存在する方向の探索前に
   粗い必要条件を確認する道具**としては使える。

@@ -13,10 +13,10 @@ relations:
   target: K1473
   note: m=2 の全数 4,950,000 と軌道・クラス
 - type: related
-  target: K1475
+  target: K1598
   note: モーメント筛は存在を判定しない（この国勢は全数探索による）
 - type: depends_on
-  target: K1472
+  target: K1596
   note: CIS の枠組み（W(3,5) の CIS は {0,2,3,4,6}）
 artifacts:
 - path: research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json
@@ -87,4 +87,4 @@ Bamberg–Law–Penttila 定理 6.1 は 1 つの regulus 分割から `2^((q²+1
 
 - 軌道分解（`PSp(4,5)` の作用で何軌道か）は未計算。m=2 側は少なくとも 5 軌道と分かっている。
 - 不変量の分割はサンプル（31,200 個）に基づく。全数分類は 1 個あたり約 3 ms として約 21 日（点を通る 3.029 億個なら約 10.5 日）。
-- 数え上げは有限計算であり、`q ≥ 7` の m=3 の存在・非存在には何も語らない（K1474）。
+- 数え上げは有限計算であり、`q ≥ 7` の m=3 の存在・非存在には何も語らない（K1597）。

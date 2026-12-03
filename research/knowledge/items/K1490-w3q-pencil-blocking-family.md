@@ -20,7 +20,7 @@ relations:
   target: K1465
   note: pencil æã®å¨åæãã¡ããã© 360 éåã§ãç¹ 0 ãå«ã 99 åãåºç 99 åã¨éåã¨ãã¦å®å¨ä¸è´ããã£ã¦ W(3,3) ã®å¨æå° blocking setï¼N=360ãåºçæ¸ã¿ï¼ã¯ pencil å
 - type: related
-  target: K1477
+  target: K1600
   note: K(s) ã©ãã¼ã®ä¸çå´ã®æ§æä¾çµ¦æºãå¨ q ã«æ¡å¼µ
 artifacts:
 - path: research/experiments/w3q-pencil-blocking-family-20261201/PROOF.md

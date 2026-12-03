@@ -11,10 +11,10 @@ aliases:
 - polar-line equality trap (POL)
 relations:
 - type: extends
-  target: K1520
+  target: K1603
   note: 「2 点統計は全て設計パラメータで決まる」という主張を、LP ではなく次数 2 の SDP cone 全体へ拡張する（定理 LM）
 - type: related
-  target: K1521
+  target: K1604
   note: モーメント階層の退化と整合。level 1 の核は E_{q−1} 固有空間を含み、そこでは情報がゼロ
 - type: related
   target: K1528
@@ -126,7 +126,7 @@ M = [[1, δ·1ᵀ], [δ·1, (δ−β)I + (α−β)A + βJ]],     A = 共線隣�
 | (13,7) ✓ | 1/2 | 3/13 | 7/13 | feasible |
 
 存在する組も、Thas が禁じる `m=1` も、(3,3) も同じく feasible。**次数 2 は較正をまったく
-通らない**（判定力ゼロ）。これは K1520 の「2 点統計は設計パラメータで決まる」の SDP 版である。
+通らない**（判定力ゼロ）。これは K1603 の「2 点統計は設計パラメータで決まる」の SDP 版である。
 
 ## 5. 極線等式という較正トラップ（重要）
 

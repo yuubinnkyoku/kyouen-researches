@@ -22,7 +22,7 @@ relations:
   target: K1427
   note: NC_6(7)=263,424 を AG DFS + 円錐力ず列挙の完全独立経路で再導出。
 - type: verifies
-  target: K1423
+  target: K1595
   note: q=5 の全6-cap 1,000個がconic型 (NC_6(5)=0) を閉形式が再現。
 - type: closes
   target: K1429

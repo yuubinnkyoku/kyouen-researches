@@ -10,7 +10,7 @@ aliases:
 - the Real Nullstellensatz certificate is the boolean refutation
 relations:
 - type: related
-  target: K1529
+  target: K1609
   note: H_4 との関係（対称解は 0/1 に還元される）
 - type: related
   target: K1516
