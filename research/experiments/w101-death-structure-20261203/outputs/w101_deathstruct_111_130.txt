@@ -1,0 +1,58 @@
+# w101 deathstruct: Theorem A (forcing dichotomy) + witness attribution + prime-locality out-of-sample, k=111..130, both sides.
+# Theorem A: for every realized pattern P, C(P) ∩ QR(M) = ∅  <=>  P has a dead-forcing ns-on coordinate (Prop R condition).
+#   verification 1 (set): C ∩ QR computed by full enumeration; equivalence checked per pattern.
+#   verification 2 (constructive): the CRT element s of the proof is built and checked to lie in C ∩ QR for every non-forcing P.
+# Conjecture L out-of-sample: every dead pattern has a witness prime (empty witness set = choice-conflict death = refutation).
+# trivial witness attribution: A_3/eps^s_3 off -> 3;  2-part off (A_4 / eps^s_2 / eps^s_4-with-a>=3) -> 2;  A_5 and B_5 both off -> 5.
+
+k=111 npgl M=1330890 patterns=48 dead=24 forcing=24 starvation=0 witnessed=24 conflicts=0 deep=0
+k=111 gsplit M=2661780 patterns=96 dead=72 forcing=48 starvation=24 witnessed=72 conflicts=0 deep=0
+k=112 npgl M=683760 patterns=288 dead=256 forcing=192 starvation=64 witnessed=256 conflicts=0 deep=0
+k=112 gsplit M=1367520 patterns=384 dead=336 forcing=256 starvation=80 witnessed=336 conflicts=0 deep=0
+k=113 npgl M=1404816 patterns=96 dead=72 forcing=0 starvation=72 witnessed=72 conflicts=0 deep=0
+k=113 gsplit M=2809632 patterns=120 dead=84 forcing=0 starvation=84 witnessed=84 conflicts=0 deep=0
+k=114 npgl M=721392 patterns=96 dead=80 forcing=64 starvation=16 witnessed=80 conflicts=0 deep=0
+k=114 gsplit M=1442784 patterns=120 dead=96 forcing=88 starvation=8 witnessed=96 conflicts=0 deep=0
+k=115 npgl M=1481430 patterns=72 dead=56 forcing=24 starvation=32 witnessed=56 conflicts=0 deep=0
+k=115 gsplit M=2962860 patterns=144 dead=128 forcing=48 starvation=80 witnessed=128 conflicts=0 deep=0
+k=116 npgl M=760380 patterns=96 dead=72 forcing=48 starvation=24 witnessed=72 conflicts=0 deep=0
+k=116 gsplit M=1520760 patterns=192 dead=168 forcing=96 starvation=72 witnessed=168 conflicts=0 deep=0
+k=117 npgl M=1560780 patterns=192 dead=144 forcing=96 starvation=48 witnessed=144 conflicts=0 deep=0
+k=117 gsplit M=3121560 patterns=288 dead=240 forcing=144 starvation=96 witnessed=240 conflicts=0 deep=0
+k=118 npgl M=800748 patterns=72 dead=56 forcing=24 starvation=32 witnessed=56 conflicts=0 deep=0
+k=118 gsplit M=1601496 patterns=108 dead=92 forcing=60 starvation=32 witnessed=92 conflicts=0 deep=0
+k=119 npgl M=1642914 patterns=108 dead=60 forcing=36 starvation=24 witnessed=60 conflicts=0 deep=0
+k=119 gsplit M=3285828 patterns=216 dead=168 forcing=72 starvation=96 witnessed=168 conflicts=0 deep=0
+k=120 npgl M=842520 patterns=192 dead=176 forcing=144 starvation=32 witnessed=176 conflicts=0 deep=0
+k=120 gsplit M=1685040 patterns=288 dead=256 forcing=216 starvation=40 witnessed=256 conflicts=0 deep=0
+k=121 npgl M=1727880 patterns=240 dead=216 forcing=96 starvation=120 witnessed=216 conflicts=0 deep=0
+k=121 gsplit M=3455760 patterns=320 dead=272 forcing=128 starvation=144 witnessed=272 conflicts=0 deep=0
+k=122 npgl M=885720 patterns=108 dead=90 forcing=0 starvation=90 witnessed=90 conflicts=0 deep=0
+k=122 gsplit M=1771440 patterns=144 dead=108 forcing=36 starvation=72 witnessed=108 conflicts=0 deep=0
+k=123 npgl M=1815726 patterns=36 dead=18 forcing=18 starvation=0 witnessed=18 conflicts=0 deep=0
+k=123 gsplit M=3631452 patterns=72 dead=54 forcing=36 starvation=18 witnessed=54 conflicts=0 deep=0
+k=124 npgl M=930372 patterns=48 dead=40 forcing=32 starvation=8 witnessed=40 conflicts=0 deep=0
+k=124 gsplit M=1860744 patterns=96 dead=88 forcing=64 starvation=24 witnessed=88 conflicts=0 deep=0
+k=125 npgl M=1906500 patterns=112 dead=88 forcing=0 starvation=88 witnessed=88 conflicts=0 deep=0
+k=125 gsplit M=3813000 patterns=168 dead=144 forcing=0 starvation=144 witnessed=144 conflicts=0 deep=0
+k=126 npgl M=976500 patterns=192 dead=160 forcing=128 starvation=32 witnessed=160 conflicts=0 deep=0
+k=126 gsplit M=1953000 patterns=288 dead=256 forcing=224 starvation=32 witnessed=256 conflicts=0 deep=0
+k=127 npgl M=2000250 patterns=72 dead=40 forcing=24 starvation=16 witnessed=40 conflicts=0 deep=0
+k=127 gsplit M=4000500 patterns=144 dead=112 forcing=48 starvation=64 witnessed=112 conflicts=0 deep=0
+k=128 npgl M=1024128 patterns=144 dead=104 forcing=72 starvation=32 witnessed=104 conflicts=0 deep=0
+k=128 gsplit M=2048256 patterns=168 dead=120 forcing=84 starvation=36 witnessed=120 conflicts=0 deep=0
+k=129 npgl M=2097024 patterns=84 dead=64 forcing=56 starvation=8 witnessed=64 conflicts=0 deep=0
+k=129 gsplit M=4194048 patterns=96 dead=72 forcing=64 starvation=8 witnessed=72 conflicts=0 deep=0
+k=130 npgl M=1073280 patterns=252 dead=192 forcing=0 starvation=192 witnessed=192 conflicts=0 deep=0
+k=130 gsplit M=2146560 patterns=288 dead=216 forcing=36 starvation=180 witnessed=216 conflicts=0 deep=0
+
+# Theorem A (set verification): 6288 OK, 0 VIOLATIONS
+# Theorem A (constructive s in C∩QR for every non-forcing pattern): 3462 OK, 0 FAIL
+# alive patterns with C∩QR=∅ (must be 0): 0
+# DEATH CHARACTERIZATION (alive side): alive patterns with a forcing coordinate or a trivial death condition: 0 (must be 0; the dead side is deep=0)
+# starvation deaths with C∩QR≠∅ (Lemma A corollary): 2264 OK, 0 BAD
+# dead: 5090 (forcing 2826, starvation 2264), witnessed 5090, choice-conflict (no witness) 0
+# starvation witness-set distribution: 2:836 3:682 2,3:450 5:114 3,5:90 2,5:54 2,3,5:38
+# starvation witness-prime distribution: 5:296 3:1260 2:1378
+# deep starvation deaths (no trivial witness attribution): 0
+# converse attribution: witness-3 without A3/eps^s_3 off: 0; witness-2 without 2-part off: 0; witness-5 without A5&B5 off: 0

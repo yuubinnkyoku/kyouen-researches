@@ -29,8 +29,11 @@
 - 出版: 実験 `research/experiments/w101-death-structure-20261203/` (w101.js・README.md・proof.md・
   outputs/w101_deathstruct_4_100.txt) + K1578 (定理 A・命題 W・補題 T は proved・予想 L″/D は本文で
   有限検証と明示) + 本 log。出力は再実行で byte-exact 一致 (決定性・sha256 比較)。
+- 追記 (同セッション): out-of-sample 拡大 k=101..130 (両側 8658 パターン・死 7040 全 witnessed・
+  選択衝突死 0・deep 0・alive 側違反 0・witness ⊆ {2,3,5}・定理 A 8658/8658)。経験則は k ≤ 130 で成立。
+  outputs 2 ファイルを追加出版。
 - 次候補: 予想 L″ の全称証明 (p ≥ 7 の exact-class 構成 + 2/3-adic 境界の全場合分け・
-  GSPLIT d=2/4 相互作用)・予想 D の ⟹ 方向・予想 L 本体。選択衝突死の探索は k > 100 でも継続価値
+  GSPLIT d=2/4 相互作用)・予想 D の ⟹ 方向・予想 L 本体。選択衝突死の探索は k > 130 でも継続価値
   (1 例で予想 L 反証)。
 - 開示: 11×11 は全時点 UNKNOWN・verdict 不消費・check.py/build.py は sandbox に repo 全体がなく
   未実行 (慣例)・本成果は PGL(2,q) パターン理論面で 11×11 の盤面探索には直接効かない。

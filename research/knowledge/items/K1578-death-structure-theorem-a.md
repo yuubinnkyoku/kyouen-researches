@@ -61,6 +61,10 @@ artifacts:
   ⟸ は全称証明済み (命題 R + 命題 W)。⟹ は k=4..100 有限検証
   (alive 側違反 0・dead 側残余 0)。証明されれば f=2 崩壊数は平方列挙なしのパターン条件判定に帰着。
 - w100 との相互検証: k=4..36 の per-k 内訳 66/66 行一致・witness 集合分布は K1577 公表値と完全一致。
+- **out-of-sample 拡大 (k=101..130 両側・8658 パターン)**: 死 7040 (forcing 3786・starvation 3254) 全て
+  witnessed・選択衝突死 0・deep 0・逆帰属違反 0・alive 側特徴付け違反 0・starvation witness ⊆ {2,3,5}。
+  定理 A も 8658/8658・構成的 s 4872/4872。上記の有限検証はすべて k ≤ 130 で成立
+  (実験 outputs/w101_deathstruct_101_110.txt・w101_deathstruct_111_130.txt)。
 
 ## 限界・次の課題
 

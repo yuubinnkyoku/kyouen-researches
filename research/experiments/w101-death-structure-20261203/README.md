@@ -15,9 +15,10 @@ K1577 (w100・命題 R + 予想 L) の続き。高速レーン。
    各条件は単独で死なせる。**witness-3 ⟺ A_3/ε^s_3 off は同値まで証明**。
 3. **補題 T (2値標的・証明つき)**: starvation 死 ⟺ off 円筒 {u ≡ s^{−1}σ (mod m)} が
    Q_K = QR ∩ {u ≡ 1 (mod D)} を被覆する。各素数の標的は {s^{−1}, −s^{−1}} の 2 値。
-4. **経験則 (k=4..100 両側・完全列挙)**: 死 13826 (forcing 7454・starvation 6372) 全て witnessed・
-   **選択衝突死 0** (予想 L を k ≤ 36 → k ≤ 100 に拡大)・starvation witness ⊆ {2,3,5} (予想 L″)・
-   deep starvation 死 0・逆帰属違反 0/0/0。
+4. **経験則 (k=4..100 両側・完全列挙・out-of-sample で k ≤ 130 に拡大)**: 死 13826 (forcing 7454・
+   starvation 6372) 全て witnessed・**選択衝突死 0** (予想 L を k ≤ 36 → k ≤ 130 に拡大)・
+   starvation witness ⊆ {2,3,5} (予想 L″)・deep starvation 死 0・逆帰属違反 0/0/0。
+   k=101..130 (両側 8658 パターン) でも全て成立 (outputs 2 ファイル参照)。
 5. **死の特徴付け (予想 D)**: P 死 ⟺ forcing ∨ A_3/ε^s_3 off ∨ 2-part off ∨ (A_5∧B_5 off)。
    ⟸ は全称証明済み (命題 R + 命題 W)。⟹ は k=4..100 有限検証 (alive 側違反 0・dead 側残余 0)。
 
@@ -33,6 +34,9 @@ proof.md §6 参照。範囲は [kmin, kmax] に自由指定可能 (k ≤ 110 �
 
 - w101_deathstruct_4_100.txt: per-k 死亡内訳 (patterns/dead/forcing/starvation/witnessed/conflicts/deep・
   194 k-side 行) + 定理 A 二重検証 + 死の特徴付け両側検証 + witness 分布・逆帰属。
+- w101_deathstruct_101_110.txt / w101_deathstruct_111_130.txt: 追加の out-of-sample 検証
+  (k=101..130 両側 8658 パターン・死 7040 (forcing 3786・starvation 3254) 全 witnessed・
+  選択衝突死 0・deep 0・alive 側違反 0・witness ⊆ {2,3,5}。定理 A も 8658/8658・構成的 s 4872/4872)。
 
 ## 注意
 
