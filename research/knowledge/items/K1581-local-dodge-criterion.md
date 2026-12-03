@@ -1,6 +1,6 @@
 ---
 id: K1581
-title: "f=2 パターン死の構造 III: 定理 LDC (局所回避規準・証明つき: 非 forcing 実現パターンの死 ⟺ キラー円筒 ∨ 5 衝突。キラー円筒 = off 円筒が modulus の全素数で厳密ブロック、厳密ブロック条件は補題 B で素ごとに完全特徴付け) — これにより予想 D (死 ⟺ forcing ∨ A₃/ε^s_3 off ∨ 2-part off ∨ A₅∧B₅ off・両方向全称)・予想 L (素局所性)・予想 L″ (飢餓 witness ⊆ {2,3,5}) を解決。補題 K1 (B 型キラーは実現パターンに存在しない)・K2 (A 型キラー ⟹ tw3 ∨ tw2)・K3 (5 衝突 ⟹ tw5)。定理 C: witness-2 ⟹ 2-part off・witness-5 ⟹ A₅ off ∧ (5|k ⟹ B₅ off) を全称化。f=2 崩壊数は平方列挙なしのパターン条件判定に帰着。k=4..160 両側 35,717 実現パターン (非 forcing 20,009) で LDC と QR ground truth 完全一致"
+title: "f=2 パターン死の構造 III: 定理 LDC (局所回避規準・証明つき: 非 forcing 実現パターンの死 ⟺ キラー円筒 ∨ 5 衝突。キラー円筒 = off 円筒が modulus の全素数で厳密ブロック、厳密ブロック条件は補題 B で素ごとに完全特徴付け) — これにより予想 D (死 ⟺ forcing ∨ A₃/ε^s₃ off ∨ 2-part off ∨ A₅∧B₅ off・両方向全称)・予想 L (素局所性)・予想 L″ (飢餓 witness ⊆ {2,3,5}) を解決。補題 K1 (B 型キラーは実現パターンに存在しない)・K2 (A 型キラー ⟹ tw3 ∨ tw2)・K3 (5 衝突 ⟹ tw5)。定理 C: witness-2 ⟹ 2-part off・witness-5 ⟹ A₅ off ∧ (5|k ⟹ B₅ off) を全称化。f=2 崩壊数は平方列挙なしのパターン条件判定に帰着。k=4..160 両側 35,717 実現パターン (非 forcing 20,009) で LDC と QR ground truth 完全一致"
 kind: theorem
 status: proved
 topics: [pgl2-psl2-combinatorics, verification, combinatorial-patterns, number-theory]
@@ -55,7 +55,7 @@ evidence: "(1) **定理 LDC (証明)**: 非 forcing 実現パターンは死ぬ 
 
 ## 限界・次の課題
 
-- witness-5 ∧ 5 ∤ k (定理 C (iii) の空白): 全称証明または反例の探索。
+- witness-5 ∧ 5 ∤ k (定理 C (iii) の空白): **K1583 (定理 C(iv)) で解決** — 5 ∤ k なら 5 は witness にならないことが全称証明され、witness-5 ⟺ tw5 が両方向全称で確定。飢餓死の witness 集合 = {2: tw2} ∪ {3: tw3} ∪ {5: tw5} (集合として厳密に等しい) も K1583 で確定。
 - LDC の d 次元版・r 人対戦版への移植 (証明は on/off 円筒構造のみを使用するため自然)。
-- f ≥ 3 への帰着の一般化 (定理 F により類構造は f 非依存だが未検討)。
+- f ≥ 3 への帰着の一般化: **f=3 は K1584 (定理 D₃) で完全に特徴付け** (死 ⟺ 3-slack キラー ∨ 7|k ∧ 7 unpinned、強制死なし、witness ⊆ {3,7})。f ≥ 4 は未検討。
 - 11×11 (k=121) への接続: f=2 崩壊数の高速化を通じた間接寄与。盤面探索そのものには直接効かない (全時点 UNKNOWN・verdict 不消費)。
