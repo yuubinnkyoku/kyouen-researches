@@ -1,0 +1,49 @@
+# w99 patterns29: pure pattern-space collapse/period computation (NO engine), k=25..36.
+# Spaces and conventions per w98/K1574: NPGL over coprime classes mod L, GSPLIT over mod 2L;
+# published f=1 collapse numbers are POST-MERGE.
+# (a) f=1 anchor: k=25..35 vs K1570 (25..28) / K1571 (29..32) / K1572 (33..35), 44 values;
+# (b) k=36 modulus audit of the K1572 deferral claim (L=235620, 92160 classes) + new f=1 row;
+# (c) f=3 rows k=29..36: OUT-OF-SAMPLE PREDICTION for q=p^3, independently verified by fit29.
+
+# k=36 modulus audit: splitD(36)=[2,3,4,5,6,7,9,12,17,18,34,35,36]  nsD(36)=[2,3,4,6,9,12,18,36]
+#   honest L(36) = 21420 = 2^2*3^2*5*7*17   phi(L)=4608  phi(2L)=9216  v2(L)=2
+#   K1572 deferral claim: L=235620 = 11*L(36), coprime classes 92160 = phi(2*235620).
+#   The factor 11 can only enter through d=11 or d=33; admissible (k - t*d in {0,1,2})?
+#     d=33: false  (36-33=3, 2*33>k)      d=11: false  (36-3*11=3, 4*11>k)
+#   -> both inadmissible (off-by-one: k-3 and (k-3)/3 leaked into the modulus), so the honest
+#      GSPLIT space has phi(2L)=9216 classes, 10x smaller than claimed. The deferral
+#      was based on an inflated modulus; k=36 is computed below.
+
+# k=36 f=1 NEW row (not previously published; K1572 deferred k=36 on the inflated modulus):
+#   NPGL  raw 64/21420  merged 64/21420   GSPLIT  raw 128/42840  merged 128/42840   (v2(L)=2 => no parity halving; flip partners absent so raw = merged)
+k | L | v2(L) | N f1 raw c/p merged c/p | G f1 raw c/p merged c/p | N f3 raw c/p merged c/p | G f3 raw c/p merged c/p | minfiber N/G
+25 | L=13800 | v2(L)=3 | N f1 raw 60/13800 merged 60/13800 | G f1 raw 80/27600 merged 80/27600 | N f3 raw 60/13800 merged 60/13800 | G f3 raw 80/27600 merged 80/27600 | minfiber 1/1
+26 | L=7800 | v2(L)=3 | N f1 raw 54/7800 merged 54/7800 | G f1 raw 72/15600 merged 72/15600 | N f3 raw 54/7800 merged 54/7800 | G f3 raw 72/15600 merged 72/15600 | minfiber 1/1
+27 | L=17550 | v2(L)=1 | N f1 raw 36/8775 merged 36/8775 | G f1 raw 72/35100 merged 72/35100 | N f3 raw 24/2925 merged 24/2925 | G f3 raw 48/11700 merged 48/11700 | minfiber 1/1
+28 | L=9828 | v2(L)=2 | N f1 raw 48/9828 merged 48/9828 | G f1 raw 96/19656 merged 96/19656 | N f3 raw 24/3276 merged 24/3276 | G f3 raw 48/6552 merged 48/6552 | minfiber 1/1
+29 | L=21924 | v2(L)=2 | N f1 raw 48/21924 merged 32/21924 | G f1 raw 72/43848 merged 48/43848 | N f3 raw 36/7308 merged 24/7308 | G f3 raw 54/14616 merged 36/14616 | minfiber 1/1
+30 | L=12180 | v2(L)=2 | N f1 raw 48/12180 merged 48/12180 | G f1 raw 72/24360 merged 72/24360 | N f3 raw 48/12180 merged 48/12180 | G f3 raw 72/24360 merged 72/24360 | minfiber 1/1
+31 | L=26970 | v2(L)=1 | N f1 raw 24/13485 merged 16/13485 | G f1 raw 48/53940 merged 32/53940 | N f3 raw 24/13485 merged 16/13485 | G f3 raw 48/53940 merged 32/53940 | minfiber 1/1
+32 | L=14880 | v2(L)=5 | N f1 raw 64/14880 merged 64/14880 | G f1 raw 80/29760 merged 80/29760 | N f3 raw 64/14880 merged 64/14880 | G f3 raw 80/29760 merged 80/29760 | minfiber 1/1
+33 | L=32736 | v2(L)=5 | N f1 raw 60/32736 merged 60/32736 | G f1 raw 72/65472 merged 72/65472 | N f3 raw 60/32736 merged 60/32736 | G f3 raw 72/65472 merged 72/65472 | minfiber 1/1
+34 | L=17952 | v2(L)=5 | N f1 raw 60/17952 merged 60/17952 | G f1 raw 72/35904 merged 72/35904 | N f3 raw 60/17952 merged 60/17952 | G f3 raw 72/35904 merged 72/35904 | minfiber 1/1
+35 | L=39270 | v2(L)=1 | N f1 raw 72/19635 merged 72/19635 | G f1 raw 144/78540 merged 144/78540 | N f3 raw 48/19635 merged 48/19635 | G f3 raw 96/78540 merged 96/78540 | minfiber 1/1
+36 | L=21420 | v2(L)=2 | N f1 raw 64/21420 merged 64/21420 | G f1 raw 128/42840 merged 128/42840 | N f3 raw 32/7140 merged 32/7140 | G f3 raw 64/14280 merged 64/14280 | minfiber 1/1
+
+# f=3 (q=p^3) prediction table k=29..36 (raw -> merged collapse; periods are merged-space):
+k=29: NPGL 36->24 / 7308   GSPLIT 54->36 / 14616
+k=30: NPGL 48->48 / 12180   GSPLIT 72->72 / 24360 (= f=1)
+k=31: NPGL 24->16 / 13485   GSPLIT 48->32 / 53940 (= f=1)
+k=32: NPGL 64->64 / 14880   GSPLIT 80->80 / 29760 (= f=1)
+k=33: NPGL 60->60 / 32736   GSPLIT 72->72 / 65472 (= f=1)
+k=34: NPGL 60->60 / 17952   GSPLIT 72->72 / 35904 (= f=1)
+k=35: NPGL 48->48 / 19635   GSPLIT 96->96 / 78540
+k=36: NPGL 32->32 / 7140   GSPLIT 64->64 / 14280
+
+# f=1 anchor cross-check vs published (K1570/K1571/K1572, k=25..35, 44 values): 11/11 k-rows match
+# Theorem F identity pattern_3(r) = pattern_1(r^3) over full coprime classes (k=25..36): 12 OK, 0 FAIL
+# monotonicity collapse_f3 <= collapse_f1 (raw, both sides, k=25..36): 12 OK, 0 FAIL
+# cube criterion (3 !| lambda(L) and 3 !| lambda(2L) => f=3 row = f=1 row, k=25..36): 2/2 OK
+
+# gcd-reduction: collapse_f(k) = collapse_{gcd(f, lambda(M))}(k), raw, M = L (NPGL) / 2L (GSPLIT), k=29..36, f=1..6
+# gcd-reduction: 48 OK, 0 FAIL (48 k-f pairs, both sides)
