@@ -1,4 +1,4 @@
-# n11 95th host second log: class-5687 rows 471..482 twelve consecutive LOSS (all gate-decisive @15M, two-impl agree, third node-identical to the 93rd-host premeasure on all twelve) + extension pins r471-end..r482-end (7,700 rows); frontier 483 (the first premeasured WIN candidate, 30M); 11x11 UNKNOWN (2026-12-03)
+# n11 95th host second log: class-5687 rows 471..482 twelve consecutive LOSS (all gate-decisive @15M, two-impl agree, third node-identical to the 93rd-host premeasure on all twelve) + extension pins r471-end..r482-end (7,699 data rows); frontier 483 (the first premeasured WIN candidate, 30M); 11x11 UNKNOWN (2026-12-03)
 
 Standard 11x11 empty board: **UNKNOWN**. Every 19 central-reply
 root, both second stones {60, 27}, both third replies {100, 108},
@@ -83,32 +83,32 @@ exactly), extending the two-host third-impl agreement to rows
 ## 2. Extension pins (sorted-insert under (len(lo), lo, len(hi), hi); owner-pending)
 
 Base r470-end `8f5e014086be9d87af3991b39d2bfd71a6d8747c662dec0d0d892fcd0d4caf61`
-(7,688 rows, from the first 95th-host log):
+(7,687 data rows, from the first 95th-host log):
 
 - r471-end `4fc71099fa6e5beb8019aadde903607fc4ffce172e064a249ab49c38ddb9d0b2`
-  (7689) - between `1189513255874199552,128` and `1190076201533702144,536870912`
+  (7,688) - between `1189513255874199552,128` and `1190076201533702144,536870912`
 - r472-end `35139c73cb6e5fe3e659ff0e07939c044ac603d82d5fff01e8b299a6c76347cb`
-  (7690) - between `4035225266123972640,0` and `4035225266128158752,0`
+  (7,689) - between `4035225266123972640,0` and `4035225266128158752,0`
 - r473-end `379fcc49afaa783016a6b27f05bcd1dc8c4bf4eeb3c4dc38b564fb51691a40b6`
-  (7691) - between `1189513255874199552,128` and `1189522047672254464,128`
+  (7,690) - between `1189513255874199552,128` and `1189522047672254464,128`
 - r474-end `260f577bd9d9cfe1efea9a8010942b1180644e163dd50c8b1fe494cb22d227ea`
-  (7692) - between `1189513255874199552,128` and `1189517649625743360,128`
+  (7,691) - between `1189513255874199552,128` and `1189517649625743360,128`
 - r475-end `35065450533805fb3bb31dfcc8786a5bd0de725a033e10e6d6d9917ac56741a4`
-  (7693) - between `1189513255874199552,128` and `1189515450602487808,128`
+  (7,692) - between `1189513255874199552,128` and `1189515450602487808,128`
 - r476-end `0caf362815059719733ae4989b1f9ee53fde7a3f41e01d4813fac9baf8cdfc51`
-  (7694) - between `4035295635002359808,0` and `4035788216077385728,4`
+  (7,693) - between `4035295635002359808,0` and `4035788216077385728,4`
 - r477-end `8b90a1050a8e8740065296df55e5f9bda54c7e9d25dad201ca50df5a55255f25`
-  (7695) - between `4035225266123964448,16` and `4035225266123964449,0`
+  (7,694) - between `4035225266123964448,16` and `4035225266123964449,0`
 - r478-end `153f9d6b6b0c75e48e2cf213cfd57c40cf0f9b74c9e64cc4e5041fdde304d81a`
-  (7696) - between `1206964975013199872,262144` and `1224979098644774913,262145`
+  (7,695) - between `1206964975013199872,262144` and `1224979098644774913,262145`
 - r479-end `e790f46ceab160d2dab908b4649a8c89e55f335feea66d51ab092afdee47bc44`
-  (7697) - between `4035225266123980832,0` and `4035225266128158752,0`
+  (7,696) - between `4035225266123980832,0` and `4035225266128158752,0`
 - r480-end `208087108660e97236f82995b1dac0aa176e073ae79f11fe2de488a9952ed336`
-  (7698) - between `1197957775758458880,262144` and `1206964700135292929,70368744177664`
+  (7,697) - between `1197957775758458880,262144` and `1206964700135292929,70368744177664`
 - r481-end `219690fb93d173c2dadc027d6ac6c98b76e8f94f306e4438c1303cbb1512fbab`
-  (7699) - between `4035225266132353056,0` and `4035225266258182144,4`
+  (7,698) - between `4035225266132353056,0` and `4035225266258182144,4`
 - r482-end `7915b736e83c726a5ef23a5f17bc60b2cf7eaafee39d5560ee4890a8ec84fdd5`
-  (7700) - between `1193454176131088384,262144` and `1194087219950780416,0`
+  (7,699) - between `1193454176131088384,262144` and `1194087219950780416,0`
 
 ## 3. Tally (machine-derived, all adoption-pending)
 
@@ -116,7 +116,7 @@ class 5687 lane rows 441..482 measured so far: **41 LOSS / 0
 WIN** (441..445 by the 88th host, 446..464 by the 94th host,
 465..482 by this host; 439/440/451 skipped as already present).
 All other class tallies unchanged. Total chain at r482-end:
-7,700 rows.
+7,699 data rows (7,700 lines with header).
 
 ## 4. Frontier (machine-verified at r482-end)
 
@@ -129,6 +129,14 @@ so this host runs it with a 30M gate budget. Then 484..488,
 remaining WIN candidates at 15M). 489 remains the only other
 in-chain row in the window (cross-class duplicate, WIN
 2,715,037).
+
+Correction (republished 2026-12-03 with this host's third
+log): the base reference, the pin-list parentheticals, and the
+tally originally printed line counts (data rows + 1); the correct
+values are 7,687 data rows at r470-end (base) and 7,688..7,699
+data rows at r471-end..r482-end (7,699 at r482-end, 7,700 lines
+with header). All pins and sha256 values are unchanged and remain
+byte-verified.
 
 Standard disclosure: check.py/build.py not run (no full repo
 checkout in this sandbox, per convention). Standard 11x11 empty

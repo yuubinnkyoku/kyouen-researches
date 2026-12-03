@@ -1,4 +1,4 @@
-# n11 95th host: class-5687 rows 465..470 six consecutive LOSS (r470 the first 30M-escalated gate in the lane, two-impl agree, third node-identical to the 93rd-host premeasure on all six) + extension pins r465-end..r470-end (7,688 rows); 11x11 UNKNOWN (2026-12-03)
+# n11 95th host: class-5687 rows 465..470 six consecutive LOSS (r470 the first 30M-escalated gate in the lane, two-impl agree, third node-identical to the 93rd-host premeasure on all six) + extension pins r465-end..r470-end (7,687 data rows); 11x11 UNKNOWN (2026-12-03)
 
 Standard 11x11 empty board: **UNKNOWN**. Every 19 central-reply
 root, both second stones {60, 27}, both third replies {100, 108},
@@ -112,7 +112,7 @@ class 5687 lane rows 441..470 measured so far: **29 LOSS / 0
 WIN** (441..445 five LOSS by the 88th host, 446..464 eighteen
 LOSS by the 94th host, 465..470 six LOSS here; 439/440/451
 skipped as already present). All other class tallies unchanged.
-Total chain at r470-end: 7,688 rows.
+Total chain at r470-end: 7,687 data rows (7,688 lines with header).
 
 ## 4. Next candidates (worklist 202992f5, machine-verified at r464-end by the 94th host)
 
@@ -136,6 +136,13 @@ duplicate, WIN 2,715,037).
 2. The insert/pin code path was pre-validated by reproducing all
    18 published 94th-host pins from the base + published rows
    before trusting any new pin (0 FAIL).
+
+Correction (republished 2026-12-03 with this host's third
+log): the title and tally originally printed the r470-end line
+count (7,688) where the repo convention is data rows; the correct
+value is 7,687 data rows (7,688 lines with header). Section 2
+entries were already data-row counts. All pins and sha256 values
+are unchanged and remain byte-verified.
 
 Standard disclosure: check.py/build.py not run (no full repo
 checkout in this sandbox, per convention). Standard 11x11 empty
