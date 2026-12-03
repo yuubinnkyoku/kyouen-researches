@@ -16,7 +16,7 @@ Families
 (B) g cubic (degree 3).  chi(g(lambda x)) = chi(lambda) chi(g(x)), so {chi(g)=1} is NOT a
     projective notion: it depends on the representative chosen for each point.  With the
     canonical representative (first nonzero coordinate = 1) -- the convention requested --
-    the family is (7^20-1)/6 = 1.33e19 projective cubics: SAMPLED, 50,000 draws.
+    the family is (7^20-1)/6 = 1.33e16 projective cubics: SAMPLED, 50,000 draws.
 """
 
 from collections import Counter
@@ -179,7 +179,7 @@ def main():
     out["cubic_chi_sampled"] = cubic_chi_scan(g)
     c = out["cubic_chi_sampled"]
     print("   sizes", c["size_min"], "..", c["size_max"], " n(150) =",
-          c["n_candidates_with_150_points"], " (family size 1.33e19)")
+          c["n_candidates_with_150_points"], " (family size 1.33e16)")
     print("   line-count histogram:", c["line_count_histogram_all_samples"])
     print("   best candidate:", c["best_candidate"])
 
@@ -188,9 +188,9 @@ def main():
                       "give |S| in {0,147,168,175,196,343}. 150 never occurs, so no "
                       "quadratic form yields a 150-point chi-set, hence none yields a "
                       "3-ovoid."),
-        "cubic": ("NOT excluded, SAMPLED (marking-dependent family). |S| ranges over "
-                  "128..210; 282/50000 samples have |S| = 150, the best of them has 243 "
-                  "of the 400 isotropic lines wrong."),
+        "cubic": ("NOT excluded, SAMPLED (marking-dependent family) 50,000 of 1.33e16 "
+                  "projective cubics. |S| ranges over 128..210; 282/50000 samples have "
+                  "|S| = 150, the best of them has 243 of the 400 isotropic lines wrong."),
     }
     p = A.dump("character_sets.json", out)
     print("wrote", p)

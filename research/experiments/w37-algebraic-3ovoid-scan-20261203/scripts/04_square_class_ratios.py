@@ -9,15 +9,15 @@ Families
 (1,1)  S = {chi(l1/l2) = 1}: exhaustive.  All 400 planes with their canonical marking,
        unordered pairs of distinct planes (79,800) x the two chi-classes = 159,600 sets,
        enumerated and deduplicated below.  Every one has 147 points.
-(2,2)  S = {chi(g/h)=1}, g,h quadratic: (7^10-1)/6 squared ~ 2.2e15 pairs -> SAMPLED
+(2,2)  S = {chi(g/h)=1}, g,h quadratic: (7^10-1)/6 squared = 2,216,451,825,907,264 pairs -> SAMPLED
        (100,000 uniform draws), plus the structured sub-family g=l1l2, h=l3l4 (4 planes,
        C(403,4) = 1.08e9 multisets) sampled 20,000 times, plus a simulated-annealing
        local search over the 20 coefficients (300 restarts x 400 steps) that minimises
        the number of isotropic lines with |S n L| != 3.
-(3,3)  S = {chi(g/h)=1}, g,h cubic: (7^20-1)/6 squared ~ 1.8e38 pairs -> SAMPLED
+(3,3)  S = {chi(g/h)=1}, g,h cubic: (7^20-1)/6 squared = 1.77e32 pairs -> SAMPLED
        (20,000 draws).  On a line the ratio has degree (3,3), so at least 8-z-p points
        carry a value +-1 for each root count z,p; a line can reach 3 only if z+p >= 5.
-(4,0)  S = {chi(F)=1} for a quartic form F (even degree, so projective): 2.7e29 classes
+(4,0)  S = {chi(F)=1} for a quartic form F (even degree, so projective): 6.31e28 classes
        -> SAMPLED (50,000 draws).  This is the natural superset of the (2,2) family.
 """
 

@@ -34,6 +34,7 @@ _GEOM_DIR = os.path.abspath(
 if _GEOM_DIR not in sys.path:
     sys.path.insert(0, _GEOM_DIR)
 
+sys.dont_write_bytecode = True  # keep the reused experiment's tree untouched (.pyc)
 import w37geom as _wg  # noqa: E402  (the reused, pre-existing model)
 
 OUT = os.path.abspath(os.path.join(_HERE, "..", "output"))

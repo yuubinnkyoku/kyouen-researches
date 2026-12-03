@@ -6,12 +6,12 @@ deg 2 : (7^10-1)/6 = 47,079,208 projective quadratic forms, but only 7 orbits un
         GL_4(F_7) (rank + type); the *point count* |S| is a GL-invariant.  Decided
         by degree: a binary quadratic has <= 2 roots, so |S n L| <= 2 < 3 always
         (verified on every sampled quadric).
-deg 3 : (7^20-1)/6 = 1.33e19 projective cubics  -> NOT enumerable.
+deg 3 : (7^20-1)/6 = 13,298,711,049,602,000 = 1.33e16 projective cubics  -> NOT enumerable.
         Exhaustive sub-family: products of three linear forms = multiset of 3 of the
         400 hyperplanes, C(402,3) = 10,746,800 -- fully enumerated below.
         Also sampled: 20,000 general cubics, 200,000 products L*Q, 10,000 cones over
         plane cubics.
-deg 4 : (7^35-1)/6 = 2.7e29 projective quartics -> NOT enumerable.
+deg 4 : (7^35-1)/6 = 6.31e28 projective quartics -> NOT enumerable.
         Exhaustive sub-family: products of four linear forms, C(403,4) = 1,082,740,100
         multisets; the union only depends on the *set* of distinct planes, so all
         multisets with <=3 distinct planes are covered by the deg-3 enumeration, and
