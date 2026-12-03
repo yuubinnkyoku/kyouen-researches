@@ -1,0 +1,6 @@
+# w86: N_T1 independent closed form via twisted Burnside (K1558)
+# mode=sweep date=2026-12-03T04:24:18.691Z
+# sweep: 9700 prime powers q <= 100000 (9684 odd) PASS in 577ms
+#   per-field asserts: N_T1 resid == split-side (twisted), G_split twist == burn == type,
+#   integrality + non-negativity of all type counts (w84) + G_split integrality (twisted)
+#   first odd-q N_T1 values: 0,0,0,0,0,0,1,2,5,7,10,13
