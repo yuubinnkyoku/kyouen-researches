@@ -33,6 +33,9 @@ relations:
   - type: related
     target: K1542
     note: "NPSLbig の k=8/9 値。direct/census が閉形式と全一致。"
+  - type: extended_by
+    target: K1562
+    note: "K1560 §4 の限界欄の残課題（周期の最小性の類間多項式比較による厳密証明）を解決。類別多項式が記号導出に格上げされ、最小周期 N_8^PGL=168・G_split(8)/N_8^PSL=336・N_9^PGL=504・G_split(9)/N_9^PSL=1008 が全約数比較+witness で厳密確定。distinct 多項式 16/24/24（k=8）・24/32/32（k=9）。補題E・定理B の記号交叉検証つき。"
 artifacts:
   - path: research/experiments/w87-k89-burnside-20261203/proof.md
     role: proof
@@ -117,6 +120,9 @@ q を素数冪、Γ = PGL(2,q)、Γ⁺ = PSL(2,q)、X = P¹(F_q)。
    x³ に直接現れる。周期は構造的には 168/336（k=8）・504/1008（k=9）、
    機械検出値 840/1680・2520/5040 は点数不足で除外された
    単点類 {5},{7} の store 欠落の反映（5 倍）。
+   周期の最小性と類別係数は K1562 で記号導出により厳密確定
+   （全 19 本の項別商の閉形式・distinct 多項式 16/24/24・24/32/32・
+   witness 付き最小周期 168/336/504/1008）。
 
 ## 数値（代表値、q: NPGL/NPSL/Gsplit）
 
@@ -140,10 +146,14 @@ q を素数冪、Γ = PGL(2,q)、Γ⁺ = PSL(2,q)、X = P¹(F_q)。
   を direct が代替）、fits（素数 78,496 個・1,536 類の
   degree-(k−3) 有理数フィット・ホールドアウト全点 0 不一致）、
   gsweep（全素数冪 × k∈{3..13}・866,074 検査・0 失敗）。
-- 限界: §4 の周期の最小性は類間多項式比較（w85 定理Q ルート）による
-  厳密証明が今後課題。上位係数普遍性は素数 q ≥ 11（k=8）/q ≥ 5（k=9）
-  の構造導出で、全素数冪（char p ≤ k の parabolic 項を含む）への
-  拡張は未整備。census は n ≤ 32。k=2 の閉形式は未整備（自明）。
+- 限界: §4 の周期の最小性は K1562 で解決済み（類間記号多項式比較により
+  N_8^PGL=168・G_split(8)/N_8^PSL=336・N_9^PGL=504・
+  G_split(9)/N_9^PSL=1008 が witness 付きで厳密確定・類別多項式は
+  記号導出に格上げ・distinct 多項式 16/24/24・24/32/32・完全分裂
+  規準の記号交叉検証つき）。上位係数普遍性は素数 q ≥ 11（k=8）/
+  q ≥ 5（k=9）の構造導出で、全素数冪（char p ≤ k の parabolic 項を
+  含む）への拡張は未整備。census は n ≤ 32。k=2 の閉形式は
+  未整備（自明）。
 - 標準 11×11 空盤・19 roots・closure class は全時点 UNKNOWN・
   verdict 不消費。check.py/build.py は sandbox に repo 全体がなく
   未実行（慣例的開示）。
