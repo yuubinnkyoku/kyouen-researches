@@ -24,6 +24,9 @@ relations:
   - type: related
     target: K1557
     note: "k=6: N^PGL 最小周期 60・N^PSL=G_split 120（witness 付き）。d=6 項の merge（φ(6)/2=1・j=1 で split/ns が多項式として一致し素数 q>3 は必ず q≡±1 mod 6）により 6 は周期に寄与しない。"
+  - type: extended_by
+    target: K1565
+    note: "k ≥ 10 等号予想が k=10..13 で解決（10/12/13 は等号・11 は parity 半減 990→495・半減は本項の k=7 備考の一般補題化）。k=10..13 の項別商 38 本・GSPLIT/NPSL 最小周期 720/1980/1320/3432・崩壊数・定理B k=11/13 の記号交叉検証も確定し、k=4..13 のラダーが完成。"
 artifacts:
   - path: research/experiments/w88b-k4567-period-20261203/proof.md
     role: proof
@@ -93,6 +96,6 @@ modulus の全約数についての類間比較により、**最小周期**は:
   witness 293 件全記録・整除 assert)。
 - 限界: 素数のみ(素数冪は K1560 と同様に残課題)。最小周期は modulus の
   約数族の中での規約。補題 M と上界 M*_pgl は全 k ≥ 4 で証明済みだが、
-  **k ≥ 10 での等号(正確周期 = M*_pgl)は予想**(witness 検証で確定可能)。
+  **k=10..13 での等号は K1565 で確定済み**(10: 360・12: 660・13: 1716 は等号・11 は本項 k=7 備考と同じ parity 半減で 990→495。K1565 が半減を一般補題に格上げ)。k ≥ 14 は予想のまま。
 - 標準盤 11×11・19 roots・closure class は全時点 UNKNOWN・verdict 不消費。
   check.py/build.py は sandbox に repo 作業コピーがなく未実行(慣例的開示)。
