@@ -610,4 +610,3 @@ function w88main() {
   if (!fs.existsSync(OUTDIR)) fs.mkdirSync(OUTDIR, { recursive: true });
   fs.writeFileSync(path.join(OUTDIR, 'w88_' + mode + '.txt'), lines.join('\n') + '\n'); }
 w88main();
-

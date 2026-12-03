@@ -70,4 +70,3 @@ G_split/splitSum 定数トレース。
   generated README は K1561 追加で stale(再生成は owner 待ち)。
 - 11×11 は全時点 UNKNOWN・verdict 不消費・本実験は 11×11 に直接効く
   構造補題なし。
-

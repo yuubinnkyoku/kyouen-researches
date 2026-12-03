@@ -126,5 +126,3 @@ w84 census 19 体表と全一致（direct 全数検証でも再確認）。
 - 標準 11×11 空盤・19 roots・closure class は全時点 UNKNOWN・
   verdict 不消費。check.py/build.py は sandbox に repo 全体がなく
   未実行（慣例的開示）。
-
-
