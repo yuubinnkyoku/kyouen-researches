@@ -239,4 +239,3 @@ c の8値は相異なる。G_split(p) = (p + c_r)/24（r = p mod 24）が周期 
   探索状態を消費しない）。
 - sandbox に repo の作業コピーがないため `tools/knowledge/check.py`・
   `build.py`・generated README 再生成は未実行（所有者側での実行待ち）。
-

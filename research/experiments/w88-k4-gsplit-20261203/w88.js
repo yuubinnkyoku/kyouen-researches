@@ -712,4 +712,3 @@ if (require.main === module) {
     console.log('self-check prime powers <= 1000: mismatches =', bad);
   }
 }
-
