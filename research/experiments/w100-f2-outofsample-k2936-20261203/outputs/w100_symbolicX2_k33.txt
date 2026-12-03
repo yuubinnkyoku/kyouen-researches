@@ -1,0 +1,17 @@
+# w100 symbolicX2: polynomial-level verification of the f=2 (q=p^2) pattern theory, k=33..33.
+# For each k: derive the f=1 and f=2 class polynomials directly from the Burnside term
+# construction over ALL coprime classes (independent of any published table), then check:
+#   (a) Theorem P at f=1 and f=2 (same pattern => same polynomial, throws otherwise)
+#   (b) f-universality: every f=2 pattern is an f=1 pattern and the polynomials are IDENTICAL
+#   (c) engine agreement: symbolic forms reproduce engine(k, p^2, p) for all primes k<p<2000
+#   (d) symbolic-vs-fit identity: Lagrange fit from engine values at q=p^2 reproduces the polynomial
+#   (e) merge/injectivity analysis on the f=2 pattern set (f-independent flips)
+k=33 npgl: fit identity 12 OK, 0 bad (f=2 patterns seen with primes<600000: 12/12)
+k=33 gsplit: fit identity 16 OK, 0 bad (f=2 patterns seen with primes<600000: 16/16)
+k=33 merge-analysis: patterns N/G=12/16 distinct polys=12/16 merges N(exp,obs,broken)=(0,0,0) G(exp,obs,broken)=(0,0,0)
+k=33: f=1 patterns NPGL/GSPLIT=60/72  f=2 patterns NPGL/GSPLIT=12/16 (degree 30)
+
+# f-universality (f=2 polynomial === f=1 construction polynomial), k=33..33: 28 OK, 0 FAIL
+# symbolic-vs-engine: 584 evaluations, 0 failures
+# symbolic-vs-fit (independent derivations): 28 agree, 0 disagree
+# injectivity: unexpectedEqualities=0 (0 expected), mergeBroken=0 (0 expected)
