@@ -1,0 +1,88 @@
+# w87 direct: full PGL(2,q) element enumeration (class-analysis-free) for k=8,9;
+# per body: element count == q^3-q, PSL element count == (q^3-q)/2 (q odd), sum Fix_k over all
+# elements == class-analysis PGL numerator, sum over det-square elements == PSL numerator,
+# and the induced NPGL/NPSL/Gsplit == closed forms. 42 prime powers q <= 125.
+q=2 (p=2,f=1) k=8 elems=6 NPGL=0 NPSL=0 Gsplit=0 OK
+q=2 (p=2,f=1) k=9 elems=6 NPGL=0 NPSL=0 Gsplit=0 OK
+q=3 (p=3,f=1) k=8 elems=24 pslElems=12 NPGL=0 NPSL=0 Gsplit=0 OK
+q=3 (p=3,f=1) k=9 elems=24 pslElems=12 NPGL=0 NPSL=0 Gsplit=0 OK
+q=4 (p=2,f=2) k=8 elems=60 NPGL=0 NPSL=0 Gsplit=0 OK
+q=4 (p=2,f=2) k=9 elems=60 NPGL=0 NPSL=0 Gsplit=0 OK
+q=5 (p=5,f=1) k=8 elems=120 pslElems=60 NPGL=0 NPSL=0 Gsplit=0 OK
+q=5 (p=5,f=1) k=9 elems=120 pslElems=60 NPGL=0 NPSL=0 Gsplit=0 OK
+q=7 (p=7,f=1) k=8 elems=336 pslElems=168 NPGL=1 NPSL=1 Gsplit=0 OK
+q=7 (p=7,f=1) k=9 elems=336 pslElems=168 NPGL=0 NPSL=0 Gsplit=0 OK
+q=8 (p=2,f=3) k=8 elems=504 NPGL=1 NPSL=1 Gsplit=0 OK
+q=8 (p=2,f=3) k=9 elems=504 NPGL=1 NPSL=1 Gsplit=0 OK
+q=9 (p=3,f=2) k=8 elems=720 pslElems=360 NPGL=1 NPSL=1 Gsplit=0 OK
+q=9 (p=3,f=2) k=9 elems=720 pslElems=360 NPGL=1 NPSL=1 Gsplit=0 OK
+q=11 (p=11,f=1) k=8 elems=1320 pslElems=660 NPGL=2 NPSL=2 Gsplit=0 OK
+q=11 (p=11,f=1) k=9 elems=1320 pslElems=660 NPGL=1 NPSL=1 Gsplit=0 OK
+q=13 (p=13,f=1) k=8 elems=2184 pslElems=1092 NPGL=5 NPSL=7 Gsplit=2 OK
+q=13 (p=13,f=1) k=9 elems=2184 pslElems=1092 NPGL=3 NPSL=5 Gsplit=2 OK
+q=16 (p=2,f=4) k=8 elems=4080 NPGL=11 NPSL=11 Gsplit=0 OK
+q=16 (p=2,f=4) k=9 elems=4080 NPGL=11 NPSL=11 Gsplit=0 OK
+q=17 (p=17,f=1) k=8 elems=4896 pslElems=2448 NPGL=17 NPSL=27 Gsplit=10 OK
+q=17 (p=17,f=1) k=9 elems=4896 pslElems=2448 NPGL=17 NPSL=34 Gsplit=17 OK
+q=19 (p=19,f=1) k=8 elems=6840 pslElems=3420 NPGL=31 NPSL=49 Gsplit=18 OK
+q=19 (p=19,f=1) k=9 elems=6840 pslElems=3420 NPGL=33 NPSL=52 Gsplit=19 OK
+q=23 (p=23,f=1) k=8 elems=12144 pslElems=6072 NPGL=83 NPSL=143 Gsplit=60 OK
+q=23 (p=23,f=1) k=9 elems=12144 pslElems=6072 NPGL=125 NPSL=220 Gsplit=95 OK
+q=25 (p=5,f=2) k=8 elems=15600 pslElems=7800 NPGL=131 NPSL=234 Gsplit=103 OK
+q=25 (p=5,f=2) k=9 elems=15600 pslElems=7800 NPGL=225 NPSL=449 Gsplit=224 OK
+q=27 (p=3,f=3) k=8 elems=19656 pslElems=9828 NPGL=196 NPSL=352 Gsplit=156 OK
+q=27 (p=3,f=3) k=9 elems=19656 pslElems=9828 NPGL=382 NPSL=709 Gsplit=327 OK
+q=29 (p=29,f=1) k=8 elems=24360 pslElems=12180 NPGL=289 NPSL=531 Gsplit=242 OK
+q=29 (p=29,f=1) k=9 elems=24360 pslElems=12180 NPGL=629 NPSL=1255 Gsplit=626 OK
+q=31 (p=31,f=1) k=8 elems=29760 pslElems=14880 NPGL=415 NPSL=769 Gsplit=354 OK
+q=31 (p=31,f=1) k=9 elems=29760 pslElems=14880 NPGL=992 NPSL=1893 Gsplit=901 OK
+q=32 (p=2,f=5) k=8 elems=32736 NPGL=481 NPSL=481 Gsplit=0 OK
+q=32 (p=2,f=5) k=9 elems=32736 NPGL=1240 NPSL=1240 Gsplit=0 OK
+q=37 (p=37,f=1) k=8 elems=50616 pslElems=25308 NPGL=1074 NPSL=2044 Gsplit=970 OK
+q=37 (p=37,f=1) k=9 elems=50616 pslElems=25308 NPGL=3314 NPSL=6624 Gsplit=3310 OK
+q=41 (p=41,f=1) k=8 elems=68880 pslElems=34440 NPGL=1861 NPSL=3579 Gsplit=1718 OK
+q=41 (p=41,f=1) k=9 elems=68880 pslElems=34440 NPGL=6606 NPSL=13211 Gsplit=6605 OK
+q=43 (p=43,f=1) k=8 elems=79464 pslElems=39732 NPGL=2405 NPSL=4633 Gsplit=2228 OK
+q=43 (p=43,f=1) k=9 elems=79464 pslElems=39732 NPGL=9073 NPSL=17861 Gsplit=8788 OK
+q=47 (p=47,f=1) k=8 elems=103776 pslElems=51888 NPGL=3864 NPSL=7497 Gsplit=3633 OK
+q=47 (p=47,f=1) k=9 elems=103776 pslElems=51888 NPGL=16365 NPSL=32345 Gsplit=15980 OK
+q=49 (p=7,f=2) k=8 elems=117600 pslElems=58800 NPGL=4828 NPSL=9403 Gsplit=4575 OK
+q=49 (p=7,f=2) k=9 elems=117600 pslElems=58800 NPGL=21541 NPSL=43082 Gsplit=21541 OK
+q=53 (p=53,f=1) k=8 elems=148824 pslElems=74412 NPGL=7324 NPSL=14320 Gsplit=6996 OK
+q=53 (p=53,f=1) k=9 elems=148824 pslElems=74412 NPGL=36039 NPSL=72072 Gsplit=36033 OK
+q=59 (p=59,f=1) k=8 elems=205320 pslElems=102660 NPGL=12928 NPSL=25380 Gsplit=12452 OK
+q=59 (p=59,f=1) k=9 elems=205320 pslElems=102660 NPGL=72429 NPSL=144039 Gsplit=71610 OK
+q=61 (p=61,f=1) k=8 elems=226920 pslElems=113460 NPGL=15421 NPSL=30331 Gsplit=14910 OK
+q=61 (p=61,f=1) k=9 elems=226920 pslElems=113460 NPGL=89879 NPSL=179751 Gsplit=89872 OK
+q=64 (p=2,f=6) k=8 elems=262080 NPGL=19825 NPSL=19825 Gsplit=0 OK
+q=64 (p=2,f=6) k=9 elems=262080 NPGL=122557 NPSL=122557 Gsplit=0 OK
+q=67 (p=67,f=1) k=8 elems=300696 pslElems=150348 NPGL=25281 NPSL=49855 Gsplit=24574 OK
+q=67 (p=67,f=1) k=9 elems=300696 pslElems=150348 NPGL=164530 NPSL=327820 Gsplit=163290 OK
+q=71 (p=71,f=1) k=8 elems=357840 pslElems=178920 NPGL=34281 NPSL=67720 Gsplit=33439 OK
+q=71 (p=71,f=1) k=9 elems=357840 pslElems=178920 NPGL=238629 NPSL=475762 Gsplit=237133 OK
+q=73 (p=73,f=1) k=8 elems=388944 pslElems=194472 NPGL=39661 NPSL=78429 Gsplit=38768 OK
+q=73 (p=73,f=1) k=9 elems=388944 pslElems=194472 NPGL=285016 NPSL=570031 Gsplit=285015 OK
+q=79 (p=79,f=1) k=8 elems=492960 pslElems=246480 NPGL=59967 NPSL=118762 Gsplit=58795 OK
+q=79 (p=79,f=1) k=9 elems=492960 pslElems=246480 NPGL=471512 NPSL=940915 Gsplit=469403 OK
+q=81 (p=3,f=4) k=8 elems=531360 pslElems=265680 NPGL=68329 NPSL=135423 Gsplit=67094 OK
+q=81 (p=3,f=4) k=9 elems=531360 pslElems=265680 NPGL=552697 NPSL=1105394 Gsplit=552697 OK
+q=83 (p=83,f=1) k=8 elems=571704 pslElems=285852 NPGL=77606 NPSL=153842 Gsplit=76236 OK
+q=83 (p=83,f=1) k=9 elems=571704 pslElems=285852 NPGL=645203 NPSL=1287936 Gsplit=642733 OK
+q=89 (p=89,f=1) k=8 elems=704880 pslElems=352440 NPGL=111647 NPSL=221638 Gsplit=109991 OK
+q=89 (p=89,f=1) k=9 elems=704880 pslElems=352440 NPGL=1003541 NPSL=2007081 Gsplit=1003540 OK
+q=97 (p=97,f=1) k=8 elems=912576 pslElems=456288 NPGL=174635 NPSL=347108 Gsplit=172473 OK
+q=97 (p=97,f=1) k=9 elems=912576 pslElems=456288 NPGL=1726505 NPSL=3453010 Gsplit=1726505 OK
+q=101 (p=101,f=1) k=8 elems=1030200 pslElems=515100 NPGL=215344 NPSL=428232 Gsplit=212888 OK
+q=101 (p=101,f=1) k=9 elems=1030200 pslElems=515100 NPGL=2225640 NPSL=4451268 Gsplit=2225628 OK
+q=103 (p=103,f=1) k=8 elems=1092624 pslElems=546312 NPGL=238378 NPSL=474101 Gsplit=235723 OK
+q=103 (p=103,f=1) k=9 elems=1092624 pslElems=546312 NPGL=2517072 NPSL=5029244 Gsplit=2512172 OK
+q=107 (p=107,f=1) k=8 elems=1224936 pslElems=612468 NPGL=290342 NPSL=577694 Gsplit=287352 OK
+q=107 (p=107,f=1) k=9 elems=1224936 pslElems=612468 NPGL=3195972 NPSL=6386419 Gsplit=3190447 OK
+q=109 (p=109,f=1) k=8 elems=1294920 pslElems=647460 NPGL=319533 NPSL=635959 Gsplit=316426 OK
+q=109 (p=109,f=1) k=9 elems=1294920 pslElems=647460 NPGL=3588806 NPSL=7177599 Gsplit=3588793 OK
+q=113 (p=113,f=1) k=8 elems=1442784 pslElems=721392 NPGL=384943 NPSL=766421 Gsplit=381478 OK
+q=113 (p=113,f=1) k=9 elems=1442784 pslElems=721392 NPGL=4495907 NPSL=8991814 Gsplit=4495907 OK
+q=121 (p=11,f=2) k=8 elems=1771440 pslElems=885720 NPGL=547887 NPSL=1091496 Gsplit=543609 OK
+q=121 (p=11,f=2) k=9 elems=1771440 pslElems=885720 NPGL=6889289 NPSL=13778577 Gsplit=6889288 OK
+q=125 (p=5,f=3) k=8 elems=1953000 pslElems=976500 NPGL=647839 NPSL=1290943 Gsplit=643104 OK
+q=125 (p=5,f=3) k=9 elems=1953000 pslElems=976500 NPGL=8435955 NPSL=16871895 Gsplit=8435940 OK
