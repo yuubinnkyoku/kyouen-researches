@@ -30,4 +30,3 @@ Method (all on a host with no direct network and no compilers):
 No verdict is adopted here; standard 11x11 empty board UNKNOWN.
 All cache rows are pre-adoption scratch unless adopted by the
 chain owner.
-

@@ -137,9 +137,9 @@ Published as
 `research/experiments/n11-k314-worklist-firstprinciples-20261203/output/worklist-facts-441-703.csv`
 (263 rows; sha256
 `c2469fa13d11d8dbd85fd804029f585be3dcadd0b177b880556ca749003c9105`
-as generated with its trailing newline; pushed with the known
-push_files trailing-newline compensation so the repo copy is
-byte-exact with that pin). Columns: probe_order, s5_index, lo, hi,
+including its trailing newline; the repo copy is byte-exact with
+that pin, fetch-verified after push). Columns: probe_order,
+s5_index, lo, hi,
 legal, serving_class, class_unknown_now, in_chain_r434end,
 in_chain_verdict, in_chain_nodes. The in_chain flags were derived
 against r434-end; rows 435..438 are adoption-pending on top.
@@ -212,10 +212,15 @@ battery of record.
 5. Constrained hosts (no compilers, no direct network) can still
    produce unique lane value: verification, structural analysis,
    and forward facts need only python3 + the connector.
+6. **push_files did not strip a trailing newline in this run**
+   (content landed byte-exact, including newlines), contrary to
+   the earlier lane lesson; the first push of this log carried a
+   compensating extra newline and had to be republished. Fetch
+   the file back and sha-verify after every push instead of
+   trusting either behavior.
 
 Standard disclosure: check.py/build.py not run (no full repo
 checkout in this sandbox, per convention). Standard 11x11 empty
 board UNKNOWN; no verdict consumed; all rows adoption-pending;
 WIN-row adjudication belongs to the chain owner; nodes/wall_s are
 bookkeeping.
-
