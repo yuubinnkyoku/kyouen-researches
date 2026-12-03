@@ -1,6 +1,6 @@
 ---
 id: K1577
-title: "f=2 パターン死の構造: dead-forcing 符号規則（命題 R・証明つき十分条件: ns-on 座標 d が 4|d〔GSPLIT は d 偶数〕または p≡3 (mod 4) 素因子を持てば繊維は QR(M) を含まない）は必要条件ではなく、starvation 死（off-condition 合流で on-coset 内の平方元が全滅・最小例 k=4 NPGL pattern 010・繊維 {5}）が 1187/2432 を占める。予想 L（素局所性）: 死んだパターンには必ず witness 素数 p | M（繊維全類が p 部分で非平方）が存在する — k=4..36 両側 2432/2432 で成立・0 件の選択衝突死。K1580 (w102 定理 LDC・D) により全称証明・解決"
+title: "f=2 パターン死の構造: dead-forcing 符号規則（命題 R・証明つき十分条件: ns-on 座標 d が 4|d〔GSPLIT は d 偶数〕または p≡3 (mod 4) 素因子を持てば繊維は QR(M) を含まない）は必要条件ではなく、starvation 死（off-condition 合流で on-coset 内の平方元が全滅・最小例 k=4 NPGL pattern 010・繊維 {5}）が 1187/2432 を占める。予想 L（素局所性）: 死んだパターンには必ず witness 素数 p | M（繊維全類が p 部分で非平方）が存在する — k=4..36 両側 2432/2432 で成立・0 件の選択衝突死。K1581 (w102 定理 LDC・D) により全称証明・解決"
 kind: proposition
 status: proved
 topics: [pgl2-psl2-combinatorics, verification, combinatorial-patterns, number-theory]
@@ -13,8 +13,8 @@ relations:
     target: K1575
     note: "f=3 cube-fiber では死ぬパターンの全列挙で減少量と過不足なく一致した（K1575）。f=2 では死亡機構が forcing（符号による自明死）と starvation（off-condition 合流）の 2 種に分かれ、後者が予想 L の対象。"
   - type: related
-    target: K1580
-    note: "予想 L (素局所性) は K1580 (定理 LDC・定理 D) により全称証明・解決された。"
+    target: K1581
+    note: "予想 L (素局所性) は K1581 (定理 LDC・定理 D) により全称証明・解決された。"
 artifacts:
   - path: research/experiments/w100-f2-outofsample-k2936-20261203/proof.md
     role: proof
@@ -46,20 +46,20 @@ artifacts:
    dead-forcing 座標を持たない（**starvation 死**: on-coset 内の平方元が off-condition の合流で全滅）。
    最小例: k=4 NPGL pattern 010・繊維 = {5} mod 12（on-coset {1,5} の平方元 1 が off-condition A₃ で除外）。
    witness 分布（starvation 死）: 2 単独 450・3 単独 341・{2,3} 246・5 単独 54・{2,5} 41・{3,5} 31・{2,3,5} 24。
-3. **定理 L（素局所性・K1580 で全称証明）**: 繊維が QR(M) を含まないなら、ある単一素数 p | M が存在して
+3. **定理 L（素局所性・K1581 で全称証明）**: 繊維が QR(M) を含まないなら、ある単一素数 p | M が存在して
    繊維の全類が p 部分で非平方（witness 素数）。対偶: 各素数ごとに「p 部分で平方な繊維要素」があれば
    大域的平方元が繊維内に存在する。k=4..36 両側 2432/2432 で成立（0 件の選択衝突死）。
-   全称証明は K1580 (w102) で完了: 死 ⟺ forcing ∨ tw3 ∨ tw2 ∨ tw5 (定理 D) と命題 W より全ての死は witness を持つ。
+   全称証明は K1581 (w102) で完了: 死 ⟺ forcing ∨ tw3 ∨ tw2 ∨ tw5 (定理 D) と命題 W より全ての死は witness を持つ。
 
 ## 根拠
 
 実験 `research/experiments/w100-f2-outofsample-k2936-20261203/`（qrfiber モード・全列挙）。
-命題 R は全称証明つき。予想 L は K1580 (w102) で全称証明・解決された（有限検証 k=4..36 でも成立）。
+命題 R は全称証明つき。予想 L は K1581 (w102) で全称証明・解決された（有限検証 k=4..36 でも成立）。
 一般の CSP 的設定では選択衝突死があり得るが、パターン繊維構造 (補題 U・B・C の標準局所選択) がそれを排除する。
 
 ## 限界・次の課題
 
-- 予想 L は K1580 (w102 定理 LDC・定理 D) で全称証明・解決。f=2 崩壊数の計算は
+- 予想 L は K1581 (w102 定理 LDC・定理 D) で全称証明・解決。f=2 崩壊数の計算は
   平方列挙なしのパターン条件判定 (forcing ∨ tw3 ∨ tw2 ∨ tw5) に帰着した。
-- starvation 死の構造化も K1580 で完了: 非 forcing 死 ⟺ キラー円筒 ∨ 5 衝突 (定理 LDC)。
-  残る空白は witness-5 ∧ 5 ∤ k (K1580 定理 C (iii)・k ≤ 160 で発生 0)。
+- starvation 死の構造化も K1581 で完了: 非 forcing 死 ⟺ キラー円筒 ∨ 5 衝突 (定理 LDC)。
+  残る空白は witness-5 ∧ 5 ∤ k (K1581 定理 C (iii)・k ≤ 160 で発生 0)。
