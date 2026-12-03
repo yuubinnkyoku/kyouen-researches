@@ -1,4 +1,3 @@
-
 #!/usr/bin/env node
 // w113.js — Theorems D5 / D7: death structure of realized patterns at f=5 and f=7
 // (prime f, the two gaps in the w102–w112 f-series). Odd prime f => NO flag (x^f ≡ -1
