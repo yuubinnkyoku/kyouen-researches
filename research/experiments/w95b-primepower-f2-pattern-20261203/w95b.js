@@ -799,4 +799,3 @@ else if (mode === 'fit') process.stdout.write(runFit(Number(process.argv[3] || 4
 else if (mode === 'symbolic') process.stdout.write(runSymbolic());
 else if (mode === 'xcheck') process.stdout.write(runXCheck());
 else { console.error('usage: node w95b.js {anchors|census|census1 p c k...|patterns|fit|symbolic|xcheck}'); process.exit(1); }
-
