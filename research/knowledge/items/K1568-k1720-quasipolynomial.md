@@ -27,6 +27,9 @@ relations:
   - type: related
     target: K1542
     note: "nsD(k) = {d ≥ 2: d | k}・GSPLIT の ε = 2[2d|p∓1]−1 倍の構造を使用。merge 商（split d=k 項 = ns d=k 項の p^3−p 商: 8/17・1/6・9/19・1/5）が k=17..20 でも一致し、A_k = B_k が k=4..20 の全範囲で機械検証済みに。"
+  - type: extended_by
+    target: K1569
+    note: "w93 エンジンを k=21..24 に直接拡張した後継。k=21..24 の周期・崩壊数（NPGL 7980/4620/5313/6072・崩壊 48/48/16/32・GSPLIT 15960/9240/21252/12144・72/72/32/48）・merge 商（2/7・5/22・11/23・1/6）が確定し、単射性と merge の機械検証範囲が k=4..24 に拡大。k=23 は parity 半減の第5事例で、崩壊 16 は素数 k でも k=11/19 型の 12 にならない新構造。"
 artifacts:
   - path: research/experiments/w93-k1720-quasipolynomial-20261203/proof.md
     role: proof
@@ -89,7 +92,9 @@ D = splitD ∪ nsD）類別の値は以下の厳密準多項式で与えられ
 - w92/K1567 の 16 予測値が全項目的中し、単射性と merge の
   機械検証範囲が k=4..20（計 68 値）に拡大。
 - 限界: 単射性・merge の一般 k 証明は未解決（機械検証止まり）。
-  k ≥ 21 は予想のまま（K1564 予想表参照）。素数のみ。
+  k=21..24 も **K1569 で確定済み**（21: 7980・22: 4620・
+  23 は半減で 5313〔第5 parity 事例〕・24: 6072）。
+  k ≥ 25 は予想のまま（K1564 予想表参照）。素数のみ。
 - 標準 11×11 空盤・19 roots・closure class は全時点 UNKNOWN・
   verdict 不消費。check.py/build.py は sandbox に repo 全体が
   なく未実行（慣例的開示）。
