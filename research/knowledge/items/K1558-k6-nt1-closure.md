@@ -17,7 +17,10 @@ relations:
     note: "k=5 との構造的対比の確定: k=5 は q≡1(8) で全分裂（定理W(a)・本項で独立実装により全素数冪 q≤10⁶ の 78,734 体 + 既刊 census 15 体を再検証）だが、k=6 は全分裂・全不分裂の剰余類が存在しない（定理P1）。"
   - type: related
     target: K1555
-    note: "k=7 との構造的対比: k=7 は q≡1(4) で全分裂（N₇^PSL = 2N₇）だが k=6 にはそのような類がない（定理P1）。偶数 k では V4/D12/S4 型の分裂条件が q mod 4/8/12 で割れるため。"
+    note: "k=7 との構造的対比: k=7 は q≡1(4) で全分裂（N₇^PSL = 2N₇）だが k=6 にはそのような類がない（定理P1）。偶数 k では V4/D12/S4 型の分裂条件が q mod 4/8/12 で割れるため。k=7 側の全分裂則は本項 k7 モード（独立類和実装・全素数冪 78,734 体）で再検証済み。あわせて w82 census の q=127 PGL 値の転写誤り（46165→正しくは 46479）を三方照合（levelA JSON・類和・全要素列挙 bf_k7.js）で発見・訂正。"
+  - type: related
+    target: K1558-t1-closed-form
+    note: "同日並走セッション（w86）による同じ定理の独立導出（twisted Burnside・lemma TB）。両レーンが互いを知らないまま同じ K1558 番号を取得したため番号重複が発生（本項は d7f174ba が先に push、w86 は d3ddc8a0）。N_T1 閉形式が E0（subset-partition）と twisted Burnside の2経路で独立に導出されたことは相互補強。番号整理（どちらかの K1559 への振替）は次回実行に回す。"
   - type: related
     target: K1543
     note: "定理1（Stab ⊆ PSL ⟺ 2 分裂）が定理F2 の軌道細分の根拠。"
@@ -27,13 +30,13 @@ relations:
 artifacts:
   - path: research/experiments/w85-k6-nt1-closure-20261203/proof.md
     role: proof
-    note: "§1 E0 と N_T1 独立閉形式（全称）・§2 定理F1/F2（最終恒等式の全称証明）・§3 補題Q1/Q2 と定理Q（quasipolynomiality・k=6 で周期 60/120 を機械確定）・§4 定理P1（38 クラスの臨界点解析による全称証明・k=5/k=7 との対比）・§5 k=5 再検証・§6 検証系統・§7 根拠と限界。"
+    note: "§1 E0 と N_T1 独立閉形式（全称）・§2 定理F1/F2（最終恒等式の全称証明）・§3 補題Q1/Q2 と定理Q（quasipolynomiality・k=6 で周期 60/120 を機械確定）・§4 定理P1（38 クラスの臨界点解析による全称証明・k=5/k=7 との対比）・§5 k=5 再検証・§5bis k=7 再検証と w82 誤植訂正・§6 検証系統・§7 根拠と限界。"
   - path: research/experiments/w85-k6-nt1-closure-20261203/README.md
     role: summary
-    note: "実行記録（levelA/census/fits/positivity/k5）・数値表（q=49 の型別内訳・代表値）・実装・限界開示。"
+    note: "実行記録（levelA/census/fits/positivity/k5/k7）・数値表（q=49 の型別内訳・代表値）・実装・限界開示。"
   - path: research/experiments/w85-k6-nt1-closure-20261203/w85.js
     role: verifier
-    note: "6 モード。BigInt 有理数 Frac による全閉形式再実装 + E0 + G_split 明示式、類和 Burnside（独立実装・BFS 不使用・k=5/k=6 両対応）、厳密有理数 3 次フィット、certifyPositive（整数平方根による √ の有理括弧と p(q2) ≥ p(R) − p′(R)w 認証下界による臨界点解析）。"
+    note: "7 モード。BigInt 有理数 Frac による全閉形式再実装 + E0 + G_split 明示式、類和 Burnside（独立実装・BFS 不使用・k=5/k=6 両対応）、厳密有理数 3 次フィット、certifyPositive（整数平方根による √ の有理括弧と p(q2) ≥ p(R) − p′(R)w 認証下界による臨界点解析）。"
   - path: research/experiments/w85-k6-nt1-closure-20261203/outputs/w85_levelA.txt
     role: data
     note: "全素数冪 q ≤ 100000（9700 体）PASS。N_T1(E0)=残差・型和=N6PGL・G_split 明示=Burnside 差。"
@@ -49,10 +52,16 @@ artifacts:
   - path: research/experiments/w85-k6-nt1-closure-20261203/outputs/w85_k5.txt
     role: data
     note: "K1556 再検証 78,734 体 + 既刊 15 体 0 不一致。"
+  - path: research/experiments/w85-k6-nt1-closure-20261203/outputs/w85_k7.txt
+    role: data
+    note: "K1555 再検証 78,734 体 PASS（全分裂 39,373・部分分裂 39,342・census 27 体一致・127 は訂正値 46479）。"
+  - path: research/experiments/w85-k6-nt1-closure-20261203/bf_k7.js
+    role: verifier
+    note: "PGL(2,q) 正規化行列代表の全列挙による独立ブルートフォース（PSL 判定は det 平方・類式不使用）。q=13: 5→10・q=43: 519→974 で正当化、q=127: 46479→92327 で w82 誤植確定。"
   - path: research/log/2026-12-03-w85-k6-nt1-closure.md
     role: log
 scope: "全素数冪 q。PGL(2,q) の 6 点部分集合軌道系の全称完結: N_T1 の独立閉形式、最終恒等式の全称証明、quasipolynomiality、非分裂の全称性。走査は levelA q≤10⁵・fits q≤10⁶・census q≤49 全数"
-evidence: "全称証明（E0・定理F1/F2・補題Q1/Q2・定理Q・定理P1 は K1557/K1553/K1549/K1552/K1550/K1543/K1541/K1542 すべて proved の上に構成）+ 5 モード機械検証（levelA 9700 体・census 20 体全数・fits 78,785 体 314,468 評価・positivity 38 クラス臨界点解析 157,186 再照合・k5 78,734 体）"
+evidence: "全称証明（E0・定理F1/F2・補題Q1/Q2・定理Q・定理P1 は K1557/K1553/K1549/K1552/K1550/K1543/K1541/K1542 すべて proved の上に構成）+ 7 モード機械検証（levelA 9700 体・census 20 体全数・fits 78,785 体 314,468 評価・positivity 38 クラス臨界点解析 157,186 再照合・k5 78,734 体・k7 78,734 体 + bf_k7.js 全要素列挙）"
 ---
 
 # N_T1 の独立閉形式（E0）と k=6 計数系の全称完結
@@ -107,15 +116,18 @@ q を素数冪、Γ = PGL(2,q)、Γ⁺ = PSL(2,q)。K1557 の 13 型目録・
 - proof.md に E0・F1/F2・Q1/Q2/Q・P1 の証明と検証設計を記載。
   すべて K1557/K1553/K1549/K1552/K1550/K1543/K1541/K1542（proved）
   の上の全称証明で、走査範囲に依存しない。
-- 検証 5 モード: levelA 9700 体（271ms・恒等式群）、census 20 体
+- 検証 7 モード: levelA 9700 体（271ms・恒等式群）、census 20 体
   全数（w84 19 体 + q=49・T1 を E0 経由で含む全型一致 174 検査）、
   fits 78,785 体（類別 3 次フィット 314,268+200 評価 0 不一致・
   周期 60/120 確定）、positivity（38 クラス臨界点解析・157,186
-  再照合）、k5（K1556 独立再検証 78,734 体 + 既刊 15 体）。
+  再照合）、k5（K1556 独立再検証 78,734 体 + 既刊 15 体）、
+  k7（K1555 独立再検証 78,734 体 + census 27 体・w82 誤植発見）、
+  bf_k7.js（PGL(2,q) 全要素直接列挙・q=13/43/127）。
 - 限界: census 全数は q ≤ 49、fits 走査は q ≤ 10⁶（類別 3 次式の
   妥当性は定理Q が全称保証し、走査は独立検証）。char 2 は
   G_split ≡ 0 で定理P1 の定義域外。q=5,7 は q < 9 で G_split = 0。
-  k=7 との対比は K1555 の引用（本項では再検証せず）。
+  k=7 との対比は K1555 の全称証明を k7 モードで独立再検証済み
+  （k=7 の型別閉形式 N_T1(7) 等は K1555 依存のまま）。
 - 標準 11×11 空盤・19 roots・closure class は全時点 UNKNOWN・
   verdict 不消費。check.py/build.py は sandbox に repo 全体がなく
   未実行（慣例的開示）。

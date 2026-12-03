@@ -5,6 +5,7 @@
 //   (2) G_split(6,q) の明示閉形式（N_T1 を E0 で評価）
 //   (3) quasipolynomiality（次数 3・周期 120 / N6PGL は周期 60）
 //   (4) k=5 Burnside（独立実装）による K1556 定理W・系1 の全素数冪再検証
+//   (5) k=7 類和 Burnside（独立実装）による K1555 全分裂則の全素数冪再検証 + w82 census 誤植発見
 // 全計算 BigInt 有理数（Frac）で厳密。BFS 不使用（生成元問題の影響なし）。
 //
 // モード:
@@ -13,6 +14,7 @@
 //   node w85.js types q ...     指定 q の型別表（閉形式評価）
 //   node w85.js census          w84 census 19 体（全数列挙）との全型一致検査
 //   node w85.js k5    [QMAX]    k=5 Burnside で K1556 を全素数冪で再検証
+//   node w85.js k7              k=7 類和 Burnside で K1555 を全素数冪で再検証（+ w82 誤植照合）
 //   node w85.js positivity      0 < G_split < N6PGL（奇素数冪 q>=9）の全称証明（臨界点解析）
 
 const fs = require('fs');
@@ -399,6 +401,109 @@ const CENSUS = {
 };
 
 // ---------- モード実装 ----------
+function modeK7(outFile) {
+  // k=7 類和 Burnside（独立実装）による K1555 の再検証:
+  //   q≡1(4) ⟹ N7PSL = 2·N7PGL（全軌道分裂）・q≡3(4) では全分裂でない
+  //   （N7PSL < 2·N7PGL）・char 2 では PGL=PSL・w82 出版 census 値との一致。
+  // k=7 の類固定点数: unipotent は char 2: C(q/2,3)〔1+2·3〕・char 3: C(q/3,2)〔1+3·2〕・
+  //   char 7: q/7〔7=7·1〕・char 5 は解なし。split d は a+d·b=7 (a<=2):
+  //   d=2: (1,3) → 2C((q-1)/2,3)・d=3: (1,2) → 2C((q-1)/3,2)・d=4: なし・
+  //   d=5: (2,1) → (q-1)/5・d=6: (1,1) → (q-1)/3・d=7: (0,1) → (q-1)/7。
+  // nonsplit は固定点なしで d·b=7 → d=7 のみ: (q+1)/7。
+  const lines = ['w85 k7: independent class-sum Burnside (k=7) re-verification of K1555 (q=1 mod 4 full split)', ''];
+  const fields = primePowers(1000000);
+  let n = 0, nFull = 0, nPartial = 0;
+  for (const F of fields) {
+    const q = F.q, p = Number(F.p), char = p;
+    const isOdd = (q % 2n) === 1n;
+    const G = q * (q * q - 1n);
+    let SPGL = fr(Cbig(q + 1n, 7n));
+    let SPSL = SPGL;
+    const add = (t) => { SPGL = fadd(SPGL, fr(t)); };
+    const addSL = (t) => { SPSL = fadd(SPSL, fr(t)); };
+    // unipotent
+    let fixU = 0n;
+    if (char === 2) fixU = Cbig(q / 2n, 3n); else if (char === 3) fixU = Cbig(q / 3n, 2n); else if (char === 7) fixU = q / 7n;
+    if (fixU > 0n) { const t = (q * q - 1n) * fixU; add(t); addSL(t); }
+    // split d in {2,3,5,6,7}
+    const spFix = { 2: () => 2n * Cbig((q - 1n) / 2n, 3n), 3: () => 2n * Cbig((q - 1n) / 3n, 2n), 5: () => (q - 1n) / 5n, 6: () => (q - 1n) / 3n, 7: () => (q - 1n) / 7n };
+    for (const d of [2, 3, 5, 6, 7]) {
+      if (((q - 1n) % BigInt(d)) !== 0n) continue;
+      const fix = spFix[d]();
+      const ncl = d === 2 ? 1n : BigInt([0, 0, 0, 1, 1, 2, 1, 3][d]);   // phi(d)/2
+      const clsz = d === 2 ? q * (q + 1n) / 2n : q * (q + 1n);
+      const t = ncl * clsz * fix;
+      add(t);
+      if ((((q - 1n) / 2n) % BigInt(d)) === 0n) addSL(t);
+    }
+    // nonsplit d=7
+    if (((q + 1n) % 7n) === 0n) {
+      const t = 3n * q * (q - 1n) * ((q + 1n) / 7n);   // phi(7)/2 = 3
+      add(t);
+      if ((((q + 1n) / 2n) % 7n) === 0n) addSL(t);
+    }
+    const NPGL = fdiv(SPGL, fr(G));
+    const NPSL = isOdd ? fmul(fr(2n), fdiv(SPSL, fr(G))) : NPGL;
+    assertInt(NPGL, 'N7PGL', 'q=' + q); assertNonneg(NPGL, 'N7PGL', 'q=' + q);
+    assertInt(NPSL, 'N7PSL', 'q=' + q); assertNonneg(NPSL, 'N7PSL', 'q=' + q);
+    if (!isOdd) { if (!feq(NPSL, NPGL)) throw new Error('char2 PGL!=PSL @ q=' + q); }
+    else if (q % 4n === 1n) {
+      if (!feq(NPSL, fmul(fr(2n), NPGL))) throw new Error('K1555 full-split fail at q=' + q);
+      nFull++;
+    } else {
+      if (NPGL[0] > 0n) {
+        if (feq(NPSL, fmul(fr(2n), NPGL))) throw new Error('unexpected full split at q=' + q + ' (q=3 mod 4, N>0)');
+        if (NPSL[0] >= 2n * NPGL[0]) throw new Error('N7PSL >= 2N7PGL at q=' + q);
+      }
+      nPartial++;
+    }
+    n++;
+  }
+  lines.push('fields: ' + n + ' (all prime powers q <= 1000000), full split at q=1 mod 4: ' + nFull + ', partial at q=3 mod 4: ' + nPartial + ', char 2: PGL=PSL');
+  // w82 出版 census 値（A extended・README 転写）との照合。
+  // ERRATUM: w82 README/log 本文の 127 は「46165」だが転写誤り。repo の levelA_101_128.json
+  // （w82.js 自身の出力）は 46479 で、本 w85 類和実装および bf_k7.js による全 2,048,256 元の
+  // 直接列挙（PSL 判定は det 平方）も 46479→92327 を与える。N7PSL 側は 92327 で不変。
+  const PUB = { 7: [1, 1], 8: [1, 1], 9: [1, 2], 11: [2, 2], 13: [5, 10], 16: [10, 10], 17: [10, 20], 19: [18, 26], 23: [36, 57], 25: [54, 108], 27: [73, 124], 29: [97, 194], 31: [132, 233], 32: [148, 148], 37: [276, 552], 41: [421, 842], 43: [519, 974], 47: [748, 1419], 49: [897, 1794], 53: [1240, 2480], 59: [1944, 3762], 97: [15351, 30702], 113: [28767, 57534], 121: [38112, 76224], 125: [43537, 87074], 127: [46479, 92327], 128: [47988, 47988] };
+  for (const [qs, [a, b]] of Object.entries(PUB)) {
+    const q = BigInt(qs);
+    let p = q, f = 1;
+    for (let d = 2n; d * d <= q; d++) { if (q % d === 0n) { p = d; break; } }
+    if (p !== q) { let qq = q; while (qq % p === 0n) { qq /= p; f++; } f--; }
+    const char = Number(p);
+    const isOdd = (q % 2n) === 1n;
+    const G = q * (q * q - 1n);
+    let SPGL = fr(Cbig(q + 1n, 7n));
+    let SPSL = SPGL;
+    let fixU = 0n;
+    if (char === 2) fixU = Cbig(q / 2n, 3n); else if (char === 3) fixU = Cbig(q / 3n, 2n); else if (char === 7) fixU = q / 7n;
+    if (fixU > 0n) { const t = (q * q - 1n) * fixU; SPGL = fadd(SPGL, fr(t)); SPSL = fadd(SPSL, fr(t)); }
+    const spFix = { 2: () => 2n * Cbig((q - 1n) / 2n, 3n), 3: () => 2n * Cbig((q - 1n) / 3n, 2n), 5: () => (q - 1n) / 5n, 6: () => (q - 1n) / 3n, 7: () => (q - 1n) / 7n };
+    for (const d of [2, 3, 5, 6, 7]) {
+      if (((q - 1n) % BigInt(d)) !== 0n) continue;
+      const fix = spFix[d]();
+      const ncl = d === 2 ? 1n : BigInt([0, 0, 0, 1, 1, 2, 1, 3][d]);
+      const clsz = d === 2 ? q * (q + 1n) / 2n : q * (q + 1n);
+      const t = ncl * clsz * fix;
+      SPGL = fadd(SPGL, fr(t));
+      if ((((q - 1n) / 2n) % BigInt(d)) === 0n) SPSL = fadd(SPSL, fr(t));
+    }
+    if (((q + 1n) % 7n) === 0n) {
+      const t = 3n * q * (q - 1n) * ((q + 1n) / 7n);
+      SPGL = fadd(SPGL, fr(t));
+      if ((((q + 1n) / 2n) % 7n) === 0n) SPSL = fadd(SPSL, fr(t));
+    }
+    const NPGL = fdiv(SPGL, fr(G));
+    const NPSL = isOdd ? fmul(fr(2n), fdiv(SPSL, fr(G))) : NPGL;
+    if (NPGL[0] !== BigInt(a) || NPSL[0] !== BigInt(b)) throw new Error('w82 published value mismatch q=' + qs + ': got ' + fstr(NPGL) + '->' + fstr(NPSL) + ' expect ' + a + '->' + b);
+  }
+  lines.push('published census values (27 bodies from w82, with q=127 PGL corrected 46165->46479 per levelA JSON + bf_k7.js full enumeration): all match');
+  lines.push('PASS: K1555 q=1 mod 4 full split (N7PSL = 2 N7PGL) + q=3 mod 4 partial + char-2 PGL=PSL hold on every field');
+  const txt = lines.join('\n') + '\n';
+  fs.writeFileSync(outFile, txt);
+  console.log(txt);
+}
+
 function modePositivity(outFile) {
   // 系（全称化）: 全ての奇素数冪 q >= 9 で 0 < G_split(6,q) < N6PGL(6,q)。
   // 根拠: (i) 型目録・分裂則・全型閉形式（K1557/K1553, 全称）+ E0（本項, 全称）より
@@ -694,5 +799,6 @@ else if (mode === 'fits') modeFits(Number(process.argv[3] || 1000000), path.join
 else if (mode === 'types') modeTypes(process.argv.slice(3));
 else if (mode === 'census') modeCensus(path.join(OUT, 'w85_census.txt'));
 else if (mode === 'k5') modeK5(Number(process.argv[3] || 1000000), path.join(OUT, 'w85_k5.txt'));
+else if (mode === 'k7') modeK7(path.join(OUT, 'w85_k7.txt'));
 else if (mode === 'positivity') modePositivity(path.join(OUT, 'w85_positivity.txt'));
 else { console.error('usage: node w85.js levelA|fits|types|census|k5 [QMAX|q...]'); process.exit(1); }
