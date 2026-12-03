@@ -1,0 +1,1658 @@
+[
+ {
+  "q": 5,
+  "NPGL": 1,
+  "NPSL": 1,
+  "G": 0,
+  "branch": "5mod8",
+  "types": {
+   "T1": 0,
+   "C2": 0,
+   "C4": 0,
+   "S3": 0,
+   "D5": 0,
+   "F20": 1
+  },
+  "splitByType": {
+   "F20": [
+    1,
+    0
+   ]
+  },
+  "orbits": [
+   {
+    "size": 6,
+    "stab": 20,
+    "stabPSL": 10,
+    "type": "F20",
+    "split": false
+   }
+  ],
+  "ms": 3
+ },
+ {
+  "q": 7,
+  "NPGL": 1,
+  "NPSL": 1,
+  "G": 0,
+  "branch": "3mod4",
+  "types": {
+   "T1": 0,
+   "C2": 0,
+   "C4": 0,
+   "S3": 1,
+   "D5": 0,
+   "F20": 0
+  },
+  "splitByType": {
+   "S3": [
+    1,
+    0
+   ]
+  },
+  "orbits": [
+   {
+    "size": 56,
+    "stab": 6,
+    "stabPSL": 3,
+    "type": "S3",
+    "split": false
+   }
+  ],
+  "ms": 3
+ },
+ {
+  "q": 9,
+  "NPGL": 2,
+  "NPSL": 4,
+  "G": 2,
+  "branch": "1mod8",
+  "types": {
+   "T1": 0,
+   "C2": 0,
+   "C4": 1,
+   "S3": 0,
+   "D5": 1,
+   "F20": 0
+  },
+  "splitByType": {
+   "C4": [
+    0,
+    1
+   ],
+   "D5": [
+    0,
+    1
+   ]
+  },
+  "orbits": [
+   {
+    "size": 180,
+    "stab": 4,
+    "stabPSL": 4,
+    "type": "C4",
+    "split": true
+   },
+   {
+    "size": 72,
+    "stab": 10,
+    "stabPSL": 10,
+    "type": "D5",
+    "split": true
+   }
+  ],
+  "ms": 17
+ },
+ {
+  "q": 11,
+  "NPGL": 2,
+  "NPSL": 2,
+  "G": 0,
+  "branch": "3mod4",
+  "types": {
+   "T1": 0,
+   "C2": 1,
+   "C4": 0,
+   "S3": 0,
+   "D5": 1,
+   "F20": 0
+  },
+  "splitByType": {
+   "D5": [
+    1,
+    0
+   ],
+   "C2": [
+    1,
+    0
+   ]
+  },
+  "orbits": [
+   {
+    "size": 132,
+    "stab": 10,
+    "stabPSL": 5,
+    "type": "D5",
+    "split": false
+   },
+   {
+    "size": 660,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   }
+  ],
+  "ms": 6
+ },
+ {
+  "q": 13,
+  "NPGL": 3,
+  "NPSL": 5,
+  "G": 2,
+  "branch": "5mod8",
+  "types": {
+   "T1": 0,
+   "C2": 1,
+   "C4": 1,
+   "S3": 1,
+   "D5": 0,
+   "F20": 0
+  },
+  "splitByType": {
+   "S3": [
+    0,
+    1
+   ],
+   "C2": [
+    0,
+    1
+   ],
+   "C4": [
+    1,
+    0
+   ]
+  },
+  "orbits": [
+   {
+    "size": 364,
+    "stab": 6,
+    "stabPSL": 6,
+    "type": "S3",
+    "split": true
+   },
+   {
+    "size": 1092,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 546,
+    "stab": 4,
+    "stabPSL": 2,
+    "type": "C4",
+    "split": false
+   }
+  ],
+  "ms": 10
+ },
+ {
+  "q": 17,
+  "NPGL": 4,
+  "NPSL": 8,
+  "G": 4,
+  "branch": "1mod8",
+  "types": {
+   "T1": 0,
+   "C2": 3,
+   "C4": 1,
+   "S3": 0,
+   "D5": 0,
+   "F20": 0
+  },
+  "splitByType": {
+   "C2": [
+    0,
+    3
+   ],
+   "C4": [
+    0,
+    1
+   ]
+  },
+  "orbits": [
+   {
+    "size": 2448,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 2448,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 2448,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 1224,
+    "stab": 4,
+    "stabPSL": 4,
+    "type": "C4",
+    "split": true
+   }
+  ],
+  "ms": 38
+ },
+ {
+  "q": 19,
+  "NPGL": 5,
+  "NPSL": 6,
+  "G": 1,
+  "branch": "3mod4",
+  "types": {
+   "T1": 1,
+   "C2": 2,
+   "C4": 0,
+   "S3": 1,
+   "D5": 1,
+   "F20": 0
+  },
+  "splitByType": {
+   "C2": [
+    2,
+    0
+   ],
+   "T1": [
+    0,
+    1
+   ],
+   "D5": [
+    1,
+    0
+   ],
+   "S3": [
+    1,
+    0
+   ]
+  },
+  "orbits": [
+   {
+    "size": 3420,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 6840,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 3420,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 684,
+    "stab": 10,
+    "stabPSL": 5,
+    "type": "D5",
+    "split": false
+   },
+   {
+    "size": 1140,
+    "stab": 6,
+    "stabPSL": 3,
+    "type": "S3",
+    "split": false
+   }
+  ],
+  "ms": 30
+ },
+ {
+  "q": 23,
+  "NPGL": 6,
+  "NPSL": 7,
+  "G": 1,
+  "branch": "3mod4",
+  "types": {
+   "T1": 1,
+   "C2": 5,
+   "C4": 0,
+   "S3": 0,
+   "D5": 0,
+   "F20": 0
+  },
+  "splitByType": {
+   "C2": [
+    5,
+    0
+   ],
+   "T1": [
+    0,
+    1
+   ]
+  },
+  "orbits": [
+   {
+    "size": 6072,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 6072,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 6072,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 12144,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 6072,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 6072,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   }
+  ],
+  "ms": 105
+ },
+ {
+  "q": 25,
+  "NPGL": 8,
+  "NPSL": 16,
+  "G": 8,
+  "branch": "1mod8",
+  "types": {
+   "T1": 2,
+   "C2": 4,
+   "C4": 0,
+   "S3": 1,
+   "D5": 0,
+   "F20": 1
+  },
+  "splitByType": {
+   "F20": [
+    0,
+    1
+   ],
+   "T1": [
+    0,
+    2
+   ],
+   "C2": [
+    0,
+    4
+   ],
+   "S3": [
+    0,
+    1
+   ]
+  },
+  "orbits": [
+   {
+    "size": 780,
+    "stab": 20,
+    "stabPSL": 20,
+    "type": "F20",
+    "split": true
+   },
+   {
+    "size": 15600,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 15600,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 7800,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 7800,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 7800,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 7800,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 2600,
+    "stab": 6,
+    "stabPSL": 6,
+    "type": "S3",
+    "split": true
+   }
+  ],
+  "ms": 265
+ },
+ {
+  "q": 27,
+  "NPGL": 8,
+  "NPSL": 10,
+  "G": 2,
+  "branch": "3mod4",
+  "types": {
+   "T1": 2,
+   "C2": 6,
+   "C4": 0,
+   "S3": 0,
+   "D5": 0,
+   "F20": 0
+  },
+  "splitByType": {
+   "T1": [
+    0,
+    2
+   ],
+   "C2": [
+    6,
+    0
+   ]
+  },
+  "orbits": [
+   {
+    "size": 19656,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 9828,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 9828,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 9828,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 9828,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 9828,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 9828,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 19656,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   }
+  ],
+  "ms": 373
+ },
+ {
+  "q": 29,
+  "NPGL": 10,
+  "NPSL": 19,
+  "G": 9,
+  "branch": "5mod8",
+  "types": {
+   "T1": 3,
+   "C2": 5,
+   "C4": 1,
+   "S3": 0,
+   "D5": 1,
+   "F20": 0
+  },
+  "splitByType": {
+   "C2": [
+    0,
+    5
+   ],
+   "T1": [
+    0,
+    3
+   ],
+   "D5": [
+    0,
+    1
+   ],
+   "C4": [
+    1,
+    0
+   ]
+  },
+  "orbits": [
+   {
+    "size": 12180,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 12180,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 24360,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 24360,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 24360,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 12180,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 2436,
+    "stab": 10,
+    "stabPSL": 10,
+    "type": "D5",
+    "split": true
+   },
+   {
+    "size": 12180,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 12180,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 6090,
+    "stab": 4,
+    "stabPSL": 2,
+    "type": "C4",
+    "split": false
+   }
+  ],
+  "ms": 104
+ },
+ {
+  "q": 31,
+  "NPGL": 11,
+  "NPSL": 15,
+  "G": 4,
+  "branch": "3mod4",
+  "types": {
+   "T1": 4,
+   "C2": 5,
+   "C4": 0,
+   "S3": 1,
+   "D5": 1,
+   "F20": 0
+  },
+  "splitByType": {
+   "C2": [
+    5,
+    0
+   ],
+   "T1": [
+    0,
+    4
+   ],
+   "S3": [
+    1,
+    0
+   ],
+   "D5": [
+    1,
+    0
+   ]
+  },
+  "orbits": [
+   {
+    "size": 14880,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 29760,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 29760,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 29760,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 14880,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 14880,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 4960,
+    "stab": 6,
+    "stabPSL": 3,
+    "type": "S3",
+    "split": false
+   },
+   {
+    "size": 14880,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 29760,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 14880,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 2976,
+    "stab": 10,
+    "stabPSL": 5,
+    "type": "D5",
+    "split": false
+   }
+  ],
+  "ms": 194
+ },
+ {
+  "q": 37,
+  "NPGL": 15,
+  "NPSL": 29,
+  "G": 14,
+  "branch": "5mod8",
+  "types": {
+   "T1": 6,
+   "C2": 7,
+   "C4": 1,
+   "S3": 1,
+   "D5": 0,
+   "F20": 0
+  },
+  "splitByType": {
+   "C2": [
+    0,
+    7
+   ],
+   "T1": [
+    0,
+    6
+   ],
+   "S3": [
+    0,
+    1
+   ],
+   "C4": [
+    1,
+    0
+   ]
+  },
+  "orbits": [
+   {
+    "size": 25308,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 50616,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 25308,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 50616,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 50616,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 25308,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 25308,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 50616,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 50616,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 50616,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 25308,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 25308,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 25308,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 8436,
+    "stab": 6,
+    "stabPSL": 6,
+    "type": "S3",
+    "split": true
+   },
+   {
+    "size": 12654,
+    "stab": 4,
+    "stabPSL": 2,
+    "type": "C4",
+    "split": false
+   }
+  ],
+  "ms": 392
+ },
+ {
+  "q": 41,
+  "NPGL": 18,
+  "NPSL": 36,
+  "G": 18,
+  "branch": "1mod8",
+  "types": {
+   "T1": 8,
+   "C2": 8,
+   "C4": 1,
+   "S3": 0,
+   "D5": 1,
+   "F20": 0
+  },
+  "splitByType": {
+   "C2": [
+    0,
+    8
+   ],
+   "T1": [
+    0,
+    8
+   ],
+   "C4": [
+    0,
+    1
+   ],
+   "D5": [
+    0,
+    1
+   ]
+  },
+  "orbits": [
+   {
+    "size": 34440,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 68880,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 68880,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 68880,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 68880,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 17220,
+    "stab": 4,
+    "stabPSL": 4,
+    "type": "C4",
+    "split": true
+   },
+   {
+    "size": 34440,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 34440,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 34440,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 68880,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 68880,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 68880,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 34440,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 68880,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 34440,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 34440,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 6888,
+    "stab": 10,
+    "stabPSL": 10,
+    "type": "D5",
+    "split": true
+   },
+   {
+    "size": 34440,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   }
+  ],
+  "ms": 675
+ },
+ {
+  "q": 43,
+  "NPGL": 19,
+  "NPSL": 28,
+  "G": 9,
+  "branch": "3mod4",
+  "types": {
+   "T1": 9,
+   "C2": 9,
+   "C4": 0,
+   "S3": 1,
+   "D5": 0,
+   "F20": 0
+  },
+  "splitByType": {
+   "C2": [
+    9,
+    0
+   ],
+   "T1": [
+    0,
+    9
+   ],
+   "S3": [
+    1,
+    0
+   ]
+  },
+  "orbits": [
+   {
+    "size": 39732,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 79464,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 39732,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 79464,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 79464,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 79464,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 39732,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 39732,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 39732,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 39732,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 79464,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 79464,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 39732,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 79464,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 79464,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 39732,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 39732,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 13244,
+    "stab": 6,
+    "stabPSL": 3,
+    "type": "S3",
+    "split": false
+   },
+   {
+    "size": 79464,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   }
+  ],
+  "ms": 907
+ },
+ {
+  "q": 47,
+  "NPGL": 22,
+  "NPSL": 33,
+  "G": 11,
+  "branch": "3mod4",
+  "types": {
+   "T1": 11,
+   "C2": 11,
+   "C4": 0,
+   "S3": 0,
+   "D5": 0,
+   "F20": 0
+  },
+  "splitByType": {
+   "C2": [
+    11,
+    0
+   ],
+   "T1": [
+    0,
+    11
+   ]
+  },
+  "orbits": [
+   {
+    "size": 51888,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 103776,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 103776,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 103776,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 103776,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 103776,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 51888,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 51888,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 51888,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 103776,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 51888,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 103776,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 51888,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 51888,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 103776,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 103776,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 51888,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 103776,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 51888,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 51888,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   },
+   {
+    "size": 103776,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 51888,
+    "stab": 2,
+    "stabPSL": 1,
+    "type": "C2",
+    "split": false
+   }
+  ],
+  "ms": 1512
+ },
+ {
+  "q": 49,
+  "NPGL": 25,
+  "NPSL": 50,
+  "G": 25,
+  "branch": "1mod8",
+  "types": {
+   "T1": 13,
+   "C2": 9,
+   "C4": 1,
+   "S3": 1,
+   "D5": 1,
+   "F20": 0
+  },
+  "splitByType": {
+   "S3": [
+    0,
+    1
+   ],
+   "T1": [
+    0,
+    13
+   ],
+   "C4": [
+    0,
+    1
+   ],
+   "C2": [
+    0,
+    9
+   ],
+   "D5": [
+    0,
+    1
+   ]
+  },
+  "orbits": [
+   {
+    "size": 19600,
+    "stab": 6,
+    "stabPSL": 6,
+    "type": "S3",
+    "split": true
+   },
+   {
+    "size": 117600,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 117600,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 117600,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 117600,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 117600,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 117600,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 117600,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 117600,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 29400,
+    "stab": 4,
+    "stabPSL": 4,
+    "type": "C4",
+    "split": true
+   },
+   {
+    "size": 58800,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 58800,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 117600,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 117600,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 58800,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 58800,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 117600,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 117600,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 58800,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 58800,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 117600,
+    "stab": 1,
+    "stabPSL": 1,
+    "type": "T1",
+    "split": true
+   },
+   {
+    "size": 58800,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 58800,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 58800,
+    "stab": 2,
+    "stabPSL": 2,
+    "type": "C2",
+    "split": true
+   },
+   {
+    "size": 11760,
+    "stab": 10,
+    "stabPSL": 10,
+    "type": "D5",
+    "split": true
+   }
+  ],
+  "ms": 4043
+ }
+]
