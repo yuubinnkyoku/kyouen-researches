@@ -58,6 +58,18 @@ artifacts:
   - path: research/experiments/w99-f3-outofsample-k2936-20261203/outputs/w99_cube_fiber.txt
     role: data
     note: "規準 66/66。k=30/31/32/33 は全繊維が H と交わり 3|λ(M)（84/420/120/120）でも不変（機構的説明）。k=29 N 12 死・k=35 N 24 死・k=36 N 32 死・G 64 死など、減少量と死ぬパターン数が過不足なく一致。"
+  - path: research/experiments/w99-primepower-f3-outof-sample-20261203/w99.js
+    role: verifier
+    note: "w99b（独立検証レーン・w98.js の不改変包含拡張）。F1PUB に k=29..35 公表値追記・patterns ループ k≤35 拡張・新モード symbolicX（全互素類の f=1/f=3 類多項式を Burnside 項構成から BigInt 直接導出・Theorem P 違反で throw・f-普遍性係数比較・engine 照合・fit 恒等・merge/単射性の完全列挙解析）。実行方法の詳細は同フォルダ README.md。"
+  - path: research/experiments/w99-primepower-f3-outof-sample-20261203/outputs/w99_patterns.txt
+    role: data
+    note: "w99b: F1 クロスチェック 28/28（k=4..35・k=29..35 公表値の独立再現）・F2 25/25・定理 F 恒等式 32/32・単調性 32/32・立方規準 16/16・gcd 簡約 384/384（k=4..35×f=1..12）・f=3 表 k=4..35。"
+  - path: research/experiments/w99-primepower-f3-outof-sample-20261203/outputs/w99_symbolicX_29_30.txt
+    role: data
+    note: "w99b: k=29,30 の symbolicX 出力（f-普遍性 210 OK・engine 1172 評価 0 失敗・fit 恒等 146/146・distinct 24/36・48/72 = merged 崩壊と一致）。k=31..35 は同フォルダの w99_symbolicX_{31,32,33,34,35}.txt（f-普遍性計 834/834・engine 3508 評価 0 失敗・unexpected 0・merge 破れ 0）。"
+  - path: research/experiments/w99-primepower-f3-outof-sample-20261203/outputs/w99_f3_table_29_35.txt
+    role: data
+    note: "w99b: k=29..35 の λ(L)/λ(2L)・f1 raw・f3 raw・f3 merged 崩壊数対照表（rawtab.js による機械出力）。k=35 の周期不変観測の一次資料。"
   - path: research/log/2026-12-03-w99-f3-outofsample-k2936.md
     role: log
 scope: "p > k 素数、q = p³、k = 29..36（f=1 アンカー照合は k = 25..35）。PGL(2,q)/PSL(2,q) の P¹(F_q) k 点部分集合軌道数・分裂軌道数の類別準多項式の崩壊数・最小周期。k=36 f=1 行はパターン空間完全列挙 + fit/全素数掃引検証による確定で、記号導出（全互素類 derive）は含まない。素数冪の全称命題は定理 F（K1574・既証明）が担い、本項は有限確定 + k=29..36 での独立機械検証"
@@ -96,6 +108,15 @@ f=1 アンカー 11/11 で既存公表値と完全一致する同じ機構が k=
 0 失敗・f-universality 係数比較全一致・単射性（distinct 多項式数 = post-merge
 崩壊数）・merge 完全一致。両経路の全数値が一致。実験 README・proof.md・
 outputs/（w99_patterns29.txt・w99_fit29_k{29..36}.txt）で再現可能。
+(3) 独立検証（w99b・並走レーン）: K1575 出版と互いを知らずに同一候補へ着手した
+独立レーンが、Burnside 項構成による類多項式の全互素類直接導出（fit・素数掃引
+不使用）で k=29..35 を検証し、本項の表と全 28 値（raw・merged・最小周期）が
+node-exact 収束。f-普遍性が構成多項式の係数比較で 834/834・engine 照合
+3508 評価 0 失敗・単射性が素数掃引でなく全パターン空間の完全列挙
+（unexpected 0・merge 破れ 0）で確定。k=35 は崩壊 72→48 にもかかわらず
+周期 19635/78540 不変（19635 = 3·6545 で周期は 3 で割れるのに縮まない
+初の明示例）の観測も w99b 側。実験は
+research/experiments/w99-primepower-f3-outof-sample-20261203/。
 
 ## 限界
 
