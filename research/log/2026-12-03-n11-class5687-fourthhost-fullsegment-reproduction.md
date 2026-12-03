@@ -42,3 +42,19 @@ in the kit README).
 11x11 empty board: UNKNOWN. No verdict consumed; all rows
 adoption-pending scratch; WIN-row adjudication belongs to the chain
 owner; nodes/wall_s are bookkeeping.
+
+## Fetch-back verification (same day, post-push)
+
+All five pushed kit outputs were re-fetched from main (commit
+35519bbe) and verified byte-exact against the local published files by
+git blob SHA-1:
+
+- raw-passA-4thhost.txt `d4326069c262671824bb9e00c93acfab6002dfd5`
+- raw-passB-4thhost.txt `de79cc229635dd0aa8b86c264dcbd2cfea55d836`
+- raw-indet15M-4thhost.txt `31abdf386859401da24d20674ee88e6e9226c1d6`
+- raw-row580-4thhost.txt `6e8bd16be62193db79ed2ea1db9a0e73f5bfc2f4`
+- calibration-k18-4thhost.txt `693275c3283d8f720b01d54942535e23ae2367b5`
+
+All five match. No push-time batch-read artifact (the leading-newline
+class of defect seen elsewhere in the fast lane on 2026-12-03) is
+present in this kit.
