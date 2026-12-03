@@ -1,0 +1,30 @@
+# w124 Theorem D61 (generalized engine): dead_61 <=> killer_61 ∨ collision_61
+# blocks {} conflicts {3} slack {61} (depth 2) (odd f: no flag, no 2-slack)
+# refined pattern form: tw3c(A3∧nsA3 off ∧ 3|k) ∨ tw61s(pin-aware j>=1 ∧ j<v_61(m)<=v_61(f)+1 ∧ σ=ε_61)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {}
+
+k=58 npgl M=92568 patterns=72 dead61=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=58 gsplit M=185136 patterns=96 dead61=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=59 npgl M=195054 patterns=24 dead61=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=59 gsplit M=390108 patterns=48 dead61=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=60 npgl M=102660 patterns=48 dead61=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=60 gsplit M=205320 patterns=96 dead61=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=61 npgl M=215940 patterns=48 dead61=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=61 gsplit M=431880 patterns=72 dead61=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+
+# realized patterns: 504 ; dead_61: 0 (flag 0) ; alive_61: 504
+# D61 predicate (killer ∨ collision) vs truth: 504 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 504 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 504 OK, 0 FALSE-POSITIVE, 0 MISS ; FP j-classes: j61(0/1/deep): 0/0/0
+# refined ⟹ dead (W61): 0 OK, 0 VIOLATIONS
+# blocking rules B61 vs brute force: 10682 OK, 0 VIOLATIONS
+# construction: alive 504 OK / 0 FAIL ; non-flag dead: local-fail 0, verification-fail 0 (collision deaths 0, non-flag collision 0, non-flag killer-only 0)
+# killers: A-type 0, B-type 0 ; structure OK 0 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:0 s61:0
+# B-type killers by k: NONE
+# collisions: 3:0 (total 0; non-flag  = 0)
+# witnesses: 0 OK, 0 VIOLATIONS (allowed {2,3,61})
+# monotonicity: 
+# dead4 regression (k<=50 rows so far): 0
+# transfer (61): A:504
+# witness distribution: 
