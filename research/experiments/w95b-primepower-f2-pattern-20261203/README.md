@@ -52,4 +52,3 @@ census1 は `census1 p c k...`（q = p^c、k のリスト）。census は
 - 崩壊数 = 多項式数（単射性）は k=4..28 の機械検証済み。
 - f=2 の k=25..28 の値は本実験が初出（f=1 との比較列は K1570 まで）。
 - 11×11 は全時点 UNKNOWN・verdict 不消費・check.py/build.py 未実行（慣例的開示）。
-
