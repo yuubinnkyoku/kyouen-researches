@@ -1,0 +1,74 @@
+# w109 Theorem D9: dead9 <=> killer9 (3-slack, depth 3) ∨ collision{3,7,19}; NO flag (f odd, NF9);
+# pattern form: tw3s (pin-aware: eps3=sigma, j3<=2, 9|m off-cylinder fully blocked) ∨ tw7 ∨ tw19 (pure bits);
+# naive bit form (A_d off for 9|d) is tracked separately — f=9 has no flag to mask deep/mismatched 3-pins.
+# monotonicity dead3=>dead9 (ninth ⊆ cubes); B9 rules verified brute-force per (cylinder, prime).
+
+k=46 npgl M=45540 patterns=72 dead9=24 (killerA:24 killerB:0 v3=2:24 v3=3:0, coll:0) collapse-check=24
+k=46 gsplit M=91080 patterns=108 dead9=36 (killerA:36 killerB:0 v3=2:36 v3=3:0, coll:0) collapse-check=36
+k=47 npgl M=97290 patterns=36 dead9=12 (killerA:12 killerB:0 v3=2:12 v3=3:0, coll:0) collapse-check=12
+k=47 gsplit M=194580 patterns=72 dead9=24 (killerA:24 killerB:0 v3=2:24 v3=3:0, coll:0) collapse-check=24
+k=48 npgl M=51888 patterns=48 dead9=0 (killerA:0 killerB:0 v3=2:0 v3=3:0, coll:0) collapse-check=0
+k=48 gsplit M=103776 patterns=64 dead9=0 (killerA:0 killerB:0 v3=2:0 v3=3:0, coll:0) collapse-check=0
+k=49 npgl M=110544 patterns=80 dead9=16 (killerA:0 killerB:0 v3=2:0 v3=3:0, coll:16) collapse-check=16
+k=49 gsplit M=221088 patterns=100 dead9=20 (killerA:0 killerB:0 v3=2:0 v3=3:0, coll:20) collapse-check=20
+k=50 npgl M=58800 patterns=120 dead9=0 (killerA:0 killerB:0 v3=2:0 v3=3:0, coll:0) collapse-check=0
+k=50 gsplit M=117600 patterns=150 dead9=0 (killerA:0 killerB:0 v3=2:0 v3=3:0, coll:0) collapse-check=0
+
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0100000000000 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=1001000000000 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=2 eps3=1
+# NAIVE-FORM-VIOLATION k=46 npgl pat=1101000000000 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=2 eps3=1
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0110000000000 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0000000100100 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0000000000000 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0010000000000 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0100101010000 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0100000000022 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=1001101000000 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=2 eps3=1
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0110101010000 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0000101000000 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=1101101010000 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=2 eps3=1
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0110000100100 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0010101000022 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0000000000022 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=1101000100100 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=2 eps3=1
+# NAIVE-FORM-VIOLATION k=46 npgl pat=1001000000022 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=2 eps3=1
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0100101110100 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0010000100100 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0010101000000 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0110000000022 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0100000100100 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=1101000000022 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=2 eps3=1
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0010000000022 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0100101010022 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0010101100100 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=1001000100100 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=2 eps3=1
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0000101000022 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0000101100100 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=1101101010022 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=2 eps3=1
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0110101010022 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=1101101110100 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=2 eps3=1
+# NAIVE-FORM-VIOLATION k=46 npgl pat=0110101110100 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 npgl pat=1001101000022 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=2 eps3=1
+# NAIVE-FORM-VIOLATION k=46 npgl pat=1001101100100 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=2 eps3=1
+# NAIVE-FORM-VIOLATION k=46 gsplit pat=101000000000000 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 gsplit pat=010010000000100 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=2 eps3=1
+# NAIVE-FORM-VIOLATION k=46 gsplit pat=100000000000000 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=0 eps3=0
+# NAIVE-FORM-VIOLATION k=46 gsplit pat=110010000000000 truth=false tw3sAn=true tw3sBn=false tw7=false tw19=false j3=2 eps3=1
+# (naive-form violations listed above, cap 40)
+
+# realized patterns: 850 ; dead_9: 132 ; alive_9: 718
+# D9 predicate (killer ∨ coll{3,7,19}) vs truth: 850 OK, 0 VIOLATIONS
+# D9 refined pattern form (tw3s pin-aware ∨ tw7 ∨ tw19) vs truth: 850 OK, 0 VIOLATIONS
+# naive bit form (A_d off 9|d ∨ tw7 ∨ tw19) vs truth: 706 OK, 144 VIOLATIONS  [f=9-specific: no flag masking]
+# refined tw => dead (W9): 132 OK, 0 VIOLATIONS
+# NF9 (s = CRT(eps) is a ninth power): 850 OK, 0 VIOLATIONS
+# blocking rules (B9) vs brute force: 14708 OK, 0 VIOLATIONS
+# construction+verification (succeeds <=> alive): 718 OK, 0 FAILURES ; dead via local failure: 36, via verification: 96
+# monotonicity dead3=>dead9: OK
+# witnesses present: 132 OK, 0 VIOLATIONS ; starvation witnesses ⊆ {3,7,19} enforced
+# killer structure (K2_9): 96 OK, 0 FAIL ; A-type: 96, B-type: 0 ; 3-slack source v3(m)=2: 96, v3(m)=3: 0
+# B-type killers by k: 
+# naive false-positive classification: 3-unpinned(j3=0): 96 ; deep-3-pin(j3>=3): 0 ; eps3 mismatch A-side: 0 ; B-side: 0 ; other-prime unblocked: 48
+# collisions: 3 -> 0 ; 7 -> 36 ; 19 -> 0 ; tw3c (A3∧B3 off ∧ 3|k) fired: 0
+# transfer (f2,f3,f9 dead?): AAA:132 ADD:42 DAA:586 DDD:90
+# witness distribution: [3]:96 [7]:36
