@@ -1,0 +1,120 @@
+{
+ "geometry": {
+  "5": {
+   "points": 156,
+   "isotropic_lines": 156,
+   "polar_lines": 650,
+   "polar_pairs": 325,
+   "polar_lines_per_point": 25,
+   "iso_lines_per_point": 6
+  },
+  "7": {
+   "points": 400,
+   "isotropic_lines": 400,
+   "polar_lines": 2450,
+   "polar_pairs": 1225,
+   "polar_lines_per_point": 49,
+   "iso_lines_per_point": 8
+  }
+ },
+ "checks": [
+  {
+   "q": 7,
+   "m": 2,
+   "size": 100,
+   "expected_size": 100,
+   "iso_ok": true,
+   "pair_sums": {
+    "4": 1225
+   },
+   "theorem_holds": true,
+   "n_j": [
+    388,
+    548,
+    578,
+    548,
+    388,
+    0,
+    0,
+    0,
+    0
+   ],
+   "histogram_total_is_2450": 2450,
+   "symmetry_n_j_eq_n_2m_minus_j": true,
+   "max_polar_intersection": 4,
+   "max_le_2m": true
+  },
+  {
+   "q": 5,
+   "m": 2,
+   "size": 52,
+   "expected_size": 52,
+   "iso_ok": true,
+   "pair_sums": {
+    "4": 325
+   },
+   "theorem_holds": true,
+   "n_j": [
+    88,
+    168,
+    138,
+    168,
+    88,
+    0,
+    0
+   ],
+   "histogram_total": 650,
+   "symmetry_n_j_eq_n_2m_minus_j": true,
+   "max_polar_intersection": 4,
+   "max_le_2m": true
+  },
+  {
+   "q": 5,
+   "m": 3,
+   "size": 78,
+   "expected_size": 78,
+   "iso_ok": true,
+   "pair_sums": {
+    "6": 325
+   },
+   "theorem_holds": true,
+   "n_j": [
+    9,
+    90,
+    144,
+    164,
+    144,
+    90,
+    9
+   ],
+   "histogram_total": 650,
+   "symmetry_n_j_eq_n_2m_minus_j": true,
+   "max_polar_intersection": 6,
+   "max_le_2m": true
+  },
+  {
+   "q": 5,
+   "m": 4,
+   "size": 104,
+   "expected_size": 104,
+   "iso_ok": true,
+   "pair_sums": {
+    "8": 325
+   },
+   "theorem_holds": true,
+   "n_j": [
+    0,
+    0,
+    94,
+    144,
+    174,
+    144,
+    94
+   ],
+   "histogram_total": 650,
+   "symmetry_n_j_eq_n_2m_minus_j": true,
+   "max_polar_intersection": 6,
+   "max_le_2m": true
+  }
+ ]
+}
