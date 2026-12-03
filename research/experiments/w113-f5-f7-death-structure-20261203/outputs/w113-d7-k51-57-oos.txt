@@ -1,0 +1,87 @@
+
+# w113 Theorem D7: dead_7 <=> killer_7 ∨ collision_7 (odd prime f: NO flag — x^f ≡ -1 solvable everywhere relevant)
+# block primes {} (2-part only), slack {7} (depth 2, NOT block: image_7(7) > 1 class), conflicts {3}, B-type POSSIBLE (v2(7-1) > 0)
+# refined form: tw7s (pin-aware: j=71 ∧ v_7(m)=2 ∧ σ=ε_7) ∨ tw3c (A3 ∧ nsA3 off ∧ 3|k)
+# naive form replaces tw7s by A_49-off — naive-exactness φ(7^2) | 7 fails, so FPs predicted iff 49 ∈ sD realizable
+
+# NAIVE-FP k=51 npgl pat=010100000200 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=100000000000 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=000000000200 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=110100000000 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=100000000020 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=010101010222 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=100010001000 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=000010000200 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=110101010000 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=010101010200 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=110100000020 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=010110000200 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=000000000222 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=010100000222 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=010111010200 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=110110001000 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=110101010020 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=110111011000 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=0010000000100 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1100000000000 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=0100000000000 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=0000000000100 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=0110000000000 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1010100000100 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1000000000100 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1110100000000 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=0100000000010 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1010101010111 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=0100010001000 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1000010000100 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=0110001000000 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=0010001000100 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=0110000000010 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1010110000100 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1100000000010 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1010101010100 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1100010001000 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=0000010000100 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1000000000111 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1110101010000 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=0010000000111 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1110100000010 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=0010011000100 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=0000000000111 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1110110001000 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=0110010001000 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1110101010010 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=0010010000100 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1010100000111 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=0110011001000 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=0010001000111 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1010111010100 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=0110001000010 j7=0 (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1110111011000 j7=0 (naive says dead, truth alive)
+k=51 npgl M=124950 patterns=54 dead7=18 (killer=18 [B=0], collision=0) collapse-check=18
+k=51 gsplit M=249900 patterns=108 dead7=36 (killer=36 [B=0], collision=0) collapse-check=36
+k=52 npgl M=66300 patterns=72 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=52 gsplit M=132600 patterns=144 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=53 npgl M=140556 patterns=48 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=53 gsplit M=281112 patterns=72 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=54 npgl M=74412 patterns=48 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=54 gsplit M=148824 patterns=72 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=55 npgl M=157410 patterns=72 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=55 gsplit M=314820 patterns=144 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=56 npgl M=83160 patterns=192 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=56 gsplit M=166320 patterns=288 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=57 npgl M=175560 patterns=144 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=57 gsplit M=351120 patterns=192 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+
+# realized patterns: 1650 ; dead_7: 54 ; alive_7: 1596
+# D7 predicate (killer ∨ collision) vs truth: 1650 OK, 0 VIOLATIONS
+# refined form (tw7s pin-aware ∨ tw3c) vs truth: 1650 OK, 0 VIOLATIONS
+# naive form (tw7s -> A_49 off) vs truth: 1596 OK, 54 FALSE-POSITIVE, 0 MISS ; FP cls j=0:54 j=1:0 j>=2:0
+# W7 (refined ⟹ dead): 54 OK, 0 VIOLATIONS
+# blocking rules B7 vs brute force: 32146 OK, 0 VIOLATIONS
+# construction: alive 1596 OK / 0 FAIL ; dead: local-fail 0 (collision expected), verification-fail 54 (killer expected)
+# collision deaths: 3-collision 0, 11-collision 0 ; collision-vs-localfail cross-check: MATCH
+# killers: A-type 54, B-type 0 (B predicted POSSIBLE: v2(7-1) > 0) ; structure: slack-source 54, pinned-only 0 (P5 predicts 0), fail 0
+# witnesses: 54 OK, 0 VIOLATIONS (allowed set {2,3,7})
+# transfer (f4,7): AA:144 AD:12 DA:1452 DD:42
+# witness distribution: [7]:54

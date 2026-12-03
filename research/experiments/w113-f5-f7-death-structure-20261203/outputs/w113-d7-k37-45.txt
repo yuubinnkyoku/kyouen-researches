@@ -1,0 +1,36 @@
+# w113 Theorem D7: dead_7 <=> killer_7 ∨ collision_7 (odd prime f: NO flag — x^f ≡ -1 solvable everywhere relevant)
+# block primes {} (2-part only), slack {7} (depth 2, NOT block: image_7(7) > 1 class), conflicts {3}, B-type POSSIBLE (v2(7-1) > 0)
+# refined form: tw7s (pin-aware: j=71 ∧ v_7(m)=2 ∧ σ=ε_7) ∨ tw3c (A3 ∧ nsA3 off ∧ 3|k)
+# naive form replaces tw7s by A_49-off — naive-exactness φ(7^2) | 7 fails, so FPs predicted iff 49 ∈ sD realizable
+
+k=37 npgl M=46620 patterns=72 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=37 gsplit M=93240 patterns=108 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=38 npgl M=25308 patterns=36 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=38 gsplit M=50616 patterns=54 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=39 npgl M=54834 patterns=24 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=39 gsplit M=109668 patterns=48 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=40 npgl M=29640 patterns=96 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=40 gsplit M=59280 patterns=144 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=41 npgl M=63960 patterns=72 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=41 gsplit M=127920 patterns=96 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=42 npgl M=34440 patterns=72 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=42 gsplit M=68880 patterns=96 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=43 npgl M=74046 patterns=24 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=43 gsplit M=148092 patterns=48 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=44 npgl M=39732 patterns=48 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=44 gsplit M=79464 patterns=96 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=45 npgl M=85140 patterns=96 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=45 gsplit M=170280 patterns=144 dead7=0 (killer=0 [B=0], collision=0) collapse-check=0
+
+# realized patterns: 1374 ; dead_7: 0 ; alive_7: 1374
+# D7 predicate (killer ∨ collision) vs truth: 1374 OK, 0 VIOLATIONS
+# refined form (tw7s pin-aware ∨ tw3c) vs truth: 1374 OK, 0 VIOLATIONS
+# naive form (tw7s -> A_49 off) vs truth: 1374 OK, 0 FALSE-POSITIVE, 0 MISS ; FP cls j=0:0 j=1:0 j>=2:0
+# W7 (refined ⟹ dead): 0 OK, 0 VIOLATIONS
+# blocking rules B7 vs brute force: 24939 OK, 0 VIOLATIONS
+# construction: alive 1374 OK / 0 FAIL ; dead: local-fail 0 (collision expected), verification-fail 0 (killer expected)
+# collision deaths: 3-collision 0, 11-collision 0 ; collision-vs-localfail cross-check: MATCH
+# killers: A-type 0, B-type 0 (B predicted POSSIBLE: v2(7-1) > 0) ; structure: slack-source 0, pinned-only 0 (P5 predicts 0), fail 0
+# witnesses: 0 OK, 0 VIOLATIONS (allowed set {2,3,7})
+# transfer (f4,7): AA:124 DA:1250
+# witness distribution: 
