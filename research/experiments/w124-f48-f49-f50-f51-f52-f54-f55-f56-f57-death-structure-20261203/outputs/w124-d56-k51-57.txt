@@ -1,0 +1,44 @@
+# w124 Theorem D56 (generalized engine): dead_56 <=> flag_56 ∨ killer_56 ∨ collision_56
+# blocks {3,5,29} conflicts {17,113} slack {7} (depth 2) 2-slack depth 5 flag mod 2^4
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3 off) ∨ tw5(A5 off) ∨ tw29(A29 off) ∨ tw17c(A17∧nsA17 off ∧ 17|k) ∨ tw113c(A113∧nsA113 off ∧ 113|k) ∨ tw7s(pin-aware j>=1 ∧ j<v_7(m)<=v_7(f)+1 ∧ σ=ε_7)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,4,7,8,14,28}
+
+# NAIVE-FP k=51 npgl pat=110100000020 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=110110001000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=110101010020 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=110111011000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1110100000010 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1110110001000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1110101010010 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1110111011000 j-classes=[[7,0]] (naive says dead, truth alive)
+k=51 npgl M=124950 patterns=54 dead56=46 (flag=27 killerA=15 killerB=0 collision=18) sources=b5:9,s7:6 collapse-check=46
+k=51 gsplit M=249900 patterns=108 dead56=100 (flag=54 killerA=42 killerB=0 collision=36) sources=b5:9,s2:27,s7:6 collapse-check=100
+k=52 npgl M=66300 patterns=72 dead56=64 (flag=48 killerA=16 killerB=0 collision=0) sources=b3:12,b5:4 collapse-check=64
+k=52 gsplit M=132600 patterns=144 dead56=136 (flag=96 killerA=40 killerB=0 collision=0) sources=b3:24,b5:4,s2:12 collapse-check=136
+k=53 npgl M=140556 patterns=48 dead56=40 (flag=16 killerA=24 killerB=0 collision=0) sources=b3:16,s2:8 collapse-check=40
+k=53 gsplit M=281112 patterns=72 dead56=64 (flag=24 killerA=40 killerB=0 collision=0) sources=b3:16,s2:24 collapse-check=64
+k=54 npgl M=74412 patterns=48 dead56=36 (flag=24 killerA=12 killerB=0 collision=0) sources=s2:12 collapse-check=36
+k=54 gsplit M=148824 patterns=72 dead56=60 (flag=48 killerA=12 killerB=0 collision=0) sources=s2:12 collapse-check=60
+k=55 npgl M=157410 patterns=72 dead56=60 (flag=40 killerA=20 killerB=0 collision=0) sources=b3:8,b5:12 collapse-check=60
+k=55 gsplit M=314820 patterns=144 dead56=132 (flag=80 killerA=52 killerB=0 collision=0) sources=b3:8,b5:12,s2:32 collapse-check=132
+k=56 npgl M=83160 patterns=192 dead56=180 (flag=128 killerA=52 killerB=0 collision=0) sources=b3:16,b5:24,s2:12 collapse-check=180
+k=56 gsplit M=166320 patterns=288 dead56=276 (flag=192 killerA=84 killerB=0 collision=0) sources=b3:24,b5:24,s2:36 collapse-check=276
+k=57 npgl M=175560 patterns=144 dead56=136 (flag=96 killerA=40 killerB=0 collision=0) sources=b5:16,s2:24 collapse-check=136
+k=57 gsplit M=351120 patterns=192 dead56=184 (flag=128 killerA=56 killerB=0 collision=0) sources=b5:16,s2:40 collapse-check=184
+
+# realized patterns: 1650 ; dead_56: 1514 (flag 1001) ; alive_56: 136
+# D56 predicate (flag ∨ killer ∨ collision) vs truth: 1650 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 1650 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 1642 OK, 8 FALSE-POSITIVE, 0 MISS ; FP j-classes: j7(0/1/deep): 8/0/0
+# refined ⟹ dead (W56): 1466 OK, 0 VIOLATIONS
+# blocking rules B56 vs brute force: 32146 OK, 0 VIOLATIONS
+# construction: alive 136 OK / 0 FAIL ; non-flag dead: local-fail 27, verification-fail 486 (collision deaths 54, non-flag collision 27, non-flag killer-only 486)
+# killers: A-type 505, B-type 0 ; structure OK 505 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:239 b3:124 b5:130 b29:0 s7:12
+# B-type killers by k: NONE
+# collisions: 17:54 113:0 (total 54; non-flag 17:27 = 27)
+# witnesses: 1514 OK, 0 VIOLATIONS (allowed {2,3,5,7,17,29})
+# monotonicity: 2=>4:OK 2=>8:OK 2=>14:OK 2=>28:OK 2=>56:OK 4=>8:OK 4=>28:OK 4=>56:OK 7=>14:OK 7=>28:OK 7=>56:OK 8=>56:OK 14=>28:OK 14=>56:OK 28=>56:OK
+# dead4 regression (k<=50 rows so far): 0
+# transfer (2,4,7,8,14,28,56): AAAAAAA:136 AAADAAD:8 AADADDD:8 AADDDDD:4 ADADADD:144 ADDDDDD:6 DDADDDD:1308 DDDDDDD:36
+# witness distribution: [2]:152 F:[2,3]:128 [2,5]:96 F:[2]:96 F:[2,5]:84 [5]:80 F:[2,3,5]:80 F:[3]:56 [3]:48 [2,3]:48 F:[2,5,7]:48 F:[2,7]:48 F:[3,5]:32 [3,5]:24 F:[5]:24 F:[5,11]:24 F:[2,3,7]:20 [2,3,5]:20 F:[2,5,19]:20 F:[2,19]:20 F:[2,3,5,19]:20 F:[2,3,19]:20 F:[2,3,5,7]:18 F:[2,3,13]:16 F:[2,13]:16 F:[3,7]:12 F:[2,53]:12 F:[2,3,53]:12 F:[11]:12 F:[2,5,11]:12

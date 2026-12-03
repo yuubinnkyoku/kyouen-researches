@@ -1,0 +1,121 @@
+# w124 Theorem D50 (generalized engine): dead_50 <=> flag_50 ∨ killer_50 ∨ collision_50
+# blocks {3,11} conflicts {5,101} slack {5} (depth 2) 2-slack depth 3 flag mod 2^2
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3 off) ∨ tw11(A11 off) ∨ tw5c(A5∧nsA5 off ∧ 5|k) ∨ tw101c(A101∧nsA101 off ∧ 101|k) ∨ tw5s(pin-aware j>=1 ∧ j<v_5(m)<=v_5(f)+1 ∧ σ=ε_5)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,5,10,25}
+
+# NAIVE-FP k=25 npgl pat=11111111100 j-classes=[[5,2]] (naive says dead, truth alive)
+# NAIVE-FP k=25 npgl pat=11011101022 j-classes=[[5,2]] (naive says dead, truth alive)
+# NAIVE-FP k=25 npgl pat=11111101100 j-classes=[[5,2]] (naive says dead, truth alive)
+# NAIVE-FP k=25 npgl pat=11011111022 j-classes=[[5,2]] (naive says dead, truth alive)
+# NAIVE-FP k=25 gsplit pat=111111111100 j-classes=[[5,2]] (naive says dead, truth alive)
+# NAIVE-FP k=25 gsplit pat=111011101011 j-classes=[[5,2]] (naive says dead, truth alive)
+# NAIVE-FP k=25 gsplit pat=111110100100 j-classes=[[5,2]] (naive says dead, truth alive)
+# NAIVE-FP k=25 gsplit pat=111010100011 j-classes=[[5,2]] (naive says dead, truth alive)
+# NAIVE-FP k=25 gsplit pat=111111101100 j-classes=[[5,2]] (naive says dead, truth alive)
+# NAIVE-FP k=25 gsplit pat=111011111011 j-classes=[[5,2]] (naive says dead, truth alive)
+# NAIVE-FP k=25 gsplit pat=111110110100 j-classes=[[5,2]] (naive says dead, truth alive)
+# NAIVE-FP k=25 gsplit pat=111010110011 j-classes=[[5,2]] (naive says dead, truth alive)
+# NAIVE-FP k=26 npgl pat=110111010000 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=26 npgl pat=110111110100 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=26 npgl pat=110111010022 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=26 gsplit pat=11101110100000 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=26 gsplit pat=11101010000000 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=26 gsplit pat=11101011001000 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=26 gsplit pat=11101110100010 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=26 gsplit pat=11101010000010 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=26 gsplit pat=11101111101000 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=27 npgl pat=1000000000 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=27 npgl pat=1010000000 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=27 npgl pat=1001010000 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=27 npgl pat=1010001000 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=27 npgl pat=1011010000 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=27 npgl pat=1011011000 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=27 gsplit pat=11010000000 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=27 gsplit pat=11000000000 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=27 gsplit pat=11010001000 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=27 gsplit pat=11001010000 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=27 gsplit pat=11011010000 j-classes=[[5,0]] (naive says dead, truth alive)
+# NAIVE-FP k=27 gsplit pat=11011011000 j-classes=[[5,0]] (naive says dead, truth alive)
+k=4 npgl M=12 patterns=4 dead50=3 (flag=2 killerA=1 killerB=0 collision=0) sources=b3:1 collapse-check=3
+k=4 gsplit M=24 patterns=8 dead50=7 (flag=4 killerA=3 killerB=0 collision=0) sources=b3:2,s2:1 collapse-check=7
+k=5 npgl M=60 patterns=12 dead50=10 (flag=0 killerA=9 killerB=0 collision=4) sources=b3:6,s2:3 collapse-check=10
+k=5 gsplit M=120 patterns=18 dead50=16 (flag=0 killerA=15 killerB=0 collision=6) sources=b3:6,s2:9 collapse-check=16
+k=6 npgl M=60 patterns=8 dead50=6 (flag=4 killerA=2 killerB=0 collision=0) sources=s2:2 collapse-check=6
+k=6 gsplit M=120 patterns=12 dead50=10 (flag=8 killerA=2 killerB=0 collision=0) sources=s2:2 collapse-check=10
+k=7 npgl M=210 patterns=12 dead50=8 (flag=4 killerA=4 killerB=0 collision=0) sources=b3:4 collapse-check=8
+k=7 gsplit M=420 patterns=24 dead50=20 (flag=8 killerA=12 killerB=0 collision=0) sources=b3:4,s2:8 collapse-check=20
+k=8 npgl M=168 patterns=16 dead50=14 (flag=8 killerA=6 killerB=0 collision=0) sources=b3:4,s2:2 collapse-check=14
+k=8 gsplit M=336 patterns=24 dead50=20 (flag=12 killerA=8 killerB=0 collision=0) sources=b3:6,s2:2 collapse-check=20
+k=9 npgl M=504 patterns=24 dead50=20 (flag=12 killerA=8 killerB=0 collision=0) sources=s2:8 collapse-check=20
+k=9 gsplit M=1008 patterns=32 dead50=24 (flag=16 killerA=8 killerB=0 collision=0) sources=s2:8 collapse-check=24
+k=10 npgl M=360 patterns=27 dead50=23 (flag=0 killerA=21 killerB=0 collision=9) sources=b3:9,s2:12 collapse-check=23
+k=10 gsplit M=720 patterns=36 dead50=28 (flag=9 killerA=15 killerB=0 collision=12) sources=b3:9,s2:6 collapse-check=28
+k=11 npgl M=990 patterns=18 dead50=14 (flag=6 killerA=8 killerB=0 collision=0) sources=b11:4,b3:4 collapse-check=14
+k=11 gsplit M=1980 patterns=36 dead50=32 (flag=12 killerA=20 killerB=0 collision=0) sources=b11:4,b3:4,s2:12 collapse-check=32
+k=12 npgl M=660 patterns=16 dead50=14 (flag=12 killerA=2 killerB=0 collision=0) sources=b11:2 collapse-check=14
+k=12 gsplit M=1320 patterns=32 dead50=30 (flag=24 killerA=6 killerB=0 collision=0) sources=b11:2,s2:4 collapse-check=30
+k=13 npgl M=1716 patterns=24 dead50=21 (flag=0 killerA=21 killerB=0 collision=0) sources=b11:3,b3:12,s2:6 collapse-check=21
+k=13 gsplit M=3432 patterns=36 dead50=33 (flag=0 killerA=33 killerB=0 collision=0) sources=b11:3,b3:12,s2:18 collapse-check=33
+k=14 npgl M=1092 patterns=24 dead50=20 (flag=8 killerA=12 killerB=0 collision=0) sources=b3:8,s2:4 collapse-check=20
+k=14 gsplit M=2184 patterns=36 dead50=32 (flag=20 killerA=12 killerB=0 collision=0) sources=b3:8,s2:4 collapse-check=32
+k=15 npgl M=2730 patterns=24 dead50=16 (flag=12 killerA=0 killerB=0 collision=8) sources=- collapse-check=16
+k=15 gsplit M=5460 patterns=48 dead50=40 (flag=24 killerA=12 killerB=0 collision=16) sources=s2:12 collapse-check=40
+k=16 npgl M=1680 patterns=48 dead50=40 (flag=24 killerA=16 killerB=0 collision=0) sources=b3:12,s2:4 collapse-check=40
+k=16 gsplit M=3360 patterns=64 dead50=52 (flag=32 killerA=20 killerB=0 collision=0) sources=b3:16,s2:4 collapse-check=52
+k=17 npgl M=4080 patterns=48 dead50=36 (flag=0 killerA=36 killerB=0 collision=0) sources=b3:24,s2:12 collapse-check=36
+k=17 gsplit M=8160 patterns=60 dead50=42 (flag=0 killerA=42 killerB=0 collision=0) sources=b3:24,s2:18 collapse-check=42
+k=18 npgl M=2448 patterns=32 dead50=24 (flag=16 killerA=8 killerB=0 collision=0) sources=s2:8 collapse-check=24
+k=18 gsplit M=4896 patterns=40 dead50=28 (flag=24 killerA=4 killerB=0 collision=0) sources=s2:4 collapse-check=28
+k=19 npgl M=5814 patterns=18 dead50=10 (flag=6 killerA=4 killerB=0 collision=0) sources=b3:4 collapse-check=10
+k=19 gsplit M=11628 patterns=36 dead50=28 (flag=12 killerA=16 killerB=0 collision=0) sources=b3:4,s2:12 collapse-check=28
+k=20 npgl M=3420 patterns=36 dead50=28 (flag=18 killerA=6 killerB=0 collision=12) sources=b3:6 collapse-check=28
+k=20 gsplit M=6840 patterns=72 dead50=64 (flag=36 killerA=24 killerB=0 collision=24) sources=b3:12,s2:12 collapse-check=64
+k=21 npgl M=7980 patterns=48 dead50=40 (flag=32 killerA=8 killerB=0 collision=0) sources=s2:8 collapse-check=40
+k=21 gsplit M=15960 patterns=72 dead50=64 (flag=48 killerA=16 killerB=0 collision=0) sources=s2:16 collapse-check=64
+k=22 npgl M=4620 patterns=48 dead50=44 (flag=16 killerA=28 killerB=0 collision=0) sources=b11:4,b3:16,s2:8 collapse-check=44
+k=22 gsplit M=9240 patterns=72 dead50=68 (flag=40 killerA=28 killerB=0 collision=0) sources=b11:4,b3:16,s2:8 collapse-check=68
+k=23 npgl M=10626 patterns=24 dead50=20 (flag=8 killerA=12 killerB=0 collision=0) sources=b11:4,b3:8 collapse-check=20
+k=23 gsplit M=21252 patterns=48 dead50=44 (flag=16 killerA=28 killerB=0 collision=0) sources=b11:4,b3:8,s2:16 collapse-check=44
+k=24 npgl M=6072 patterns=32 dead50=30 (flag=24 killerA=6 killerB=0 collision=0) sources=b11:2,s2:4 collapse-check=30
+k=24 gsplit M=12144 patterns=48 dead50=44 (flag=36 killerA=8 killerB=0 collision=0) sources=b11:4,s2:4 collapse-check=44
+k=25 npgl M=13800 patterns=60 dead50=56 (flag=0 killerA=52 killerB=2 collision=12) sources=b3:30,s2:20,s5:2 collapse-check=56
+k=25 gsplit M=27600 patterns=80 dead50=72 (flag=0 killerA=64 killerB=4 collision=16) sources=b3:30,s2:30,s5:4 collapse-check=72
+k=26 npgl M=7800 patterns=54 dead50=48 (flag=0 killerA=48 killerB=0 collision=0) sources=b3:27,s2:18,s5:3 collapse-check=48
+k=26 gsplit M=15600 patterns=72 dead50=60 (flag=18 killerA=42 killerB=0 collision=0) sources=b3:27,s2:9,s5:6 collapse-check=60
+k=27 npgl M=17550 patterns=36 dead50=24 (flag=18 killerA=6 killerB=0 collision=0) sources=s5:6 collapse-check=24
+k=27 gsplit M=35100 patterns=72 dead50=60 (flag=36 killerA=24 killerB=0 collision=0) sources=s2:18,s5:6 collapse-check=60
+k=28 npgl M=9828 patterns=48 dead50=36 (flag=32 killerA=4 killerB=0 collision=0) sources=b3:4 collapse-check=36
+k=28 gsplit M=19656 patterns=96 dead50=84 (flag=64 killerA=20 killerB=0 collision=0) sources=b3:8,s2:12 collapse-check=84
+k=29 npgl M=21924 patterns=48 dead50=30 (flag=0 killerA=30 killerB=0 collision=0) sources=b3:12,s2:18 collapse-check=30
+k=29 gsplit M=43848 patterns=72 dead50=54 (flag=0 killerA=54 killerB=0 collision=0) sources=b3:12,s2:42 collapse-check=54
+k=30 npgl M=12180 patterns=48 dead50=40 (flag=24 killerA=12 killerB=0 collision=16) sources=s2:12 collapse-check=40
+k=30 gsplit M=24360 patterns=72 dead50=64 (flag=48 killerA=12 killerB=0 collision=24) sources=s2:12 collapse-check=64
+k=31 npgl M=26970 patterns=24 dead50=16 (flag=8 killerA=8 killerB=0 collision=0) sources=b3:8 collapse-check=16
+k=31 gsplit M=53940 patterns=48 dead50=40 (flag=16 killerA=24 killerB=0 collision=0) sources=b3:8,s2:16 collapse-check=40
+k=32 npgl M=14880 patterns=64 dead50=52 (flag=32 killerA=20 killerB=0 collision=0) sources=b3:16,s2:4 collapse-check=52
+k=32 gsplit M=29760 patterns=80 dead50=64 (flag=40 killerA=24 killerB=0 collision=0) sources=b3:20,s2:4 collapse-check=64
+k=33 npgl M=32736 patterns=60 dead50=54 (flag=40 killerA=14 killerB=0 collision=0) sources=b11:6,s2:8 collapse-check=54
+k=33 gsplit M=65472 patterns=72 dead50=64 (flag=48 killerA=16 killerB=0 collision=0) sources=b11:8,s2:8 collapse-check=64
+k=34 npgl M=17952 patterns=60 dead50=51 (flag=0 killerA=51 killerB=0 collision=0) sources=b11:9,b3:30,s2:12 collapse-check=51
+k=34 gsplit M=35904 patterns=72 dead50=60 (flag=12 killerA=48 killerB=0 collision=0) sources=b11:12,b3:30,s2:6 collapse-check=60
+k=35 npgl M=39270 patterns=72 dead50=64 (flag=24 killerA=36 killerB=0 collision=24) sources=b11:12,b3:24 collapse-check=64
+k=35 gsplit M=78540 patterns=144 dead50=136 (flag=48 killerA=84 killerB=0 collision=48) sources=b11:12,b3:24,s2:48 collapse-check=136
+k=36 npgl M=21420 patterns=64 dead50=48 (flag=48 killerA=0 killerB=0 collision=0) sources=- collapse-check=48
+k=36 gsplit M=42840 patterns=128 dead50=112 (flag=96 killerA=16 killerB=0 collision=0) sources=s2:16 collapse-check=112
+
+# realized patterns: 3043 ; dead_50: 2556 (flag 1245) ; alive_50: 487
+# D50 predicate (flag ∨ killer ∨ collision) vs truth: 3043 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 3043 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 3010 OK, 33 FALSE-POSITIVE, 0 MISS ; FP j-classes: j5(0/1/deep): 21/0/12
+# refined ⟹ dead (W50): 2500 OK, 0 VIOLATIONS
+# blocking rules B50 vs brute force: 39625 OK, 0 VIOLATIONS
+# construction: alive 487 OK / 0 FAIL ; non-flag dead: local-fail 150, verification-fail 1161 (collision deaths 231, non-flag collision 150, non-flag killer-only 1161)
+# killers: A-type 1259, B-type 6 ; structure OK 1265 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:574 b3:559 b11:99 s5:27
+# B-type killers by k: k=25:6
+# collisions: 5:231 101:0 (total 231; non-flag 5:150 = 150)
+# witnesses: 2556 OK, 0 VIOLATIONS (allowed {2,3,5,11,101})
+# monotonicity: 2=>10:OK 2=>50:OK 5=>10:OK 5=>25:OK 5=>50:OK 10=>50:OK 25=>50:OK
+# dead4 regression (k<=50 rows so far): 2694
+# transfer (2,5,10,25,50): AAAAA:487 AADAD:61 ADDDD:63 DADAD:2259 DDDDD:173
+# witness distribution: [2]:363 F:[2,3]:320 [3]:257 F:[2]:236 [2,3]:181 F:[3]:164 [11]:91 [5]:79 [2,5]:68 [3,11]:63 F:[2,3,11]:59 [2,11]:56 F:[3,11]:50 F:[2,7]:48 F:[2,11]:47 [2,3,5]:45 [3,5]:44 [2,3,11]:40 F:[7]:36 F:[2,3,7]:32 F:[2,3,5]:32 F:[11]:30 F:[3,7]:28 F:[3,5]:28 F:[2,5]:21 F:[19]:8 F:[31]:8 F:[3,31]:8 [5,11]:8 F:[3,7,11]:8

@@ -1,0 +1,40 @@
+# w124 Theorem D54 (generalized engine): dead_54 <=> flag_54 ∨ killer_54 ∨ collision_54
+# blocks {3,7,19} conflicts {5,13,37,109} slack {} (depth 2) 2-slack depth 3 flag mod 2^2
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3/A9/A27/A81 off, blockDepth=4) ∨ tw7(A7 off) ∨ tw19(A19 off) ∨ tw5c(A5∧nsA5 off ∧ 5|k) ∨ tw13c(A13∧nsA13 off ∧ 13|k) ∨ tw37c(A37∧nsA37 off ∧ 37|k) ∨ tw109c(A109∧nsA109 off ∧ 109|k)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,3,6,9,18,27}
+
+k=37 npgl M=46620 patterns=72 dead54=68 (flag=0 killerA=66 killerB=0 collision=24) sources=b3:30,b7:12,s2:24 collapse-check=68
+k=37 gsplit M=93240 patterns=108 dead54=104 (flag=0 killerA=102 killerB=0 collision=36) sources=b3:30,b7:12,s2:60 collapse-check=104
+k=38 npgl M=25308 patterns=36 dead54=34 (flag=12 killerA=22 killerB=0 collision=0) sources=b19:2,b3:12,s2:8 collapse-check=34
+k=38 gsplit M=50616 patterns=54 dead54=52 (flag=30 killerA=22 killerB=0 collision=0) sources=b19:2,b3:12,s2:8 collapse-check=52
+k=39 npgl M=54834 patterns=24 dead54=20 (flag=12 killerA=6 killerB=0 collision=8) sources=b19:6 collapse-check=20
+k=39 gsplit M=109668 patterns=48 dead54=44 (flag=24 killerA=18 killerB=0 collision=16) sources=b19:6,s2:12 collapse-check=44
+k=40 npgl M=29640 patterns=96 dead54=92 (flag=48 killerA=42 killerB=0 collision=32) sources=b19:6,b3:24,s2:12 collapse-check=92
+k=40 gsplit M=59280 patterns=144 dead54=136 (flag=72 killerA=60 killerB=0 collision=48) sources=b19:12,b3:36,s2:12 collapse-check=136
+k=41 npgl M=63960 patterns=72 dead54=60 (flag=0 killerA=60 killerB=0 collision=0) sources=b3:36,s2:24 collapse-check=60
+k=41 gsplit M=127920 patterns=96 dead54=72 (flag=0 killerA=72 killerB=0 collision=0) sources=b3:36,s2:36 collapse-check=72
+k=42 npgl M=34440 patterns=72 dead54=68 (flag=48 killerA=20 killerB=0 collision=0) sources=b7:8,s2:12 collapse-check=68
+k=42 gsplit M=68880 patterns=96 dead54=88 (flag=72 killerA=16 killerB=0 collision=0) sources=b7:8,s2:8 collapse-check=88
+k=43 npgl M=74046 patterns=24 dead54=20 (flag=8 killerA=12 killerB=0 collision=0) sources=b3:8,b7:4 collapse-check=20
+k=43 gsplit M=148092 patterns=48 dead54=44 (flag=16 killerA=28 killerB=0 collision=0) sources=b3:8,b7:4,s2:16 collapse-check=44
+k=44 npgl M=39732 patterns=48 dead54=44 (flag=32 killerA=12 killerB=0 collision=0) sources=b3:8,b7:4 collapse-check=44
+k=44 gsplit M=79464 patterns=96 dead54=92 (flag=64 killerA=28 killerB=0 collision=0) sources=b3:16,b7:4,s2:8 collapse-check=92
+k=45 npgl M=85140 patterns=96 dead54=88 (flag=48 killerA=36 killerB=0 collision=32) sources=b3:12,s2:24 collapse-check=88
+k=45 gsplit M=170280 patterns=144 dead54=136 (flag=72 killerA=60 killerB=0 collision=48) sources=b3:12,s2:48 collapse-check=136
+
+# realized patterns: 1374 ; dead_54: 1262 (flag 558) ; alive_54: 112
+# D54 predicate (flag ∨ killer ∨ collision) vs truth: 1374 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 1374 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 1374 OK, 0 FALSE-POSITIVE, 0 MISS
+# refined ⟹ dead (W54): 1254 OK, 0 VIOLATIONS
+# blocking rules B54 vs brute force: 24939 OK, 0 VIOLATIONS
+# construction: alive 112 OK / 0 FAIL ; non-flag dead: local-fail 152, verification-fail 552 (collision deaths 244, non-flag collision 152, non-flag killer-only 552)
+# killers: A-type 682, B-type 0 ; structure OK 682 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:312 b3:280 b7:56 b19:34
+# B-type killers by k: NONE
+# collisions: 5:160 13:24 37:60 109:0 (total 244; non-flag 5:80 13:12 37:60 = 152)
+# witnesses: 1262 OK, 0 VIOLATIONS (allowed {2,3,5,7,13,19,37})
+# monotonicity: 2=>6:OK 2=>18:OK 2=>54:OK 3=>6:OK 3=>9:OK 3=>18:OK 3=>27:OK 3=>54:OK 6=>18:OK 6=>54:OK 9=>18:OK 9=>27:OK 9=>54:OK 18=>54:OK 27=>54:OK
+# dead4 regression (k<=50 rows so far): 1250
+# transfer (2,3,6,9,18,27,54): AAAAAAA:112 AAAADAD:24 AAADDDD:4 AADADAD:36 ADDDDDD:60 DADADAD:916 DADDDDD:16 DDDDDDD:206
+# witness distribution: [2,3]:120 [2]:120 [3]:104 F:[2,3]:104 F:[3]:52 F:[2,3,7]:44 F:[2,3,19]:40 F:[2]:38 [7]:36 F:[2,3,5]:34 [3,7]:32 [2,3,7]:32 [2,7]:32 F:[2,7]:32 F:[2,19]:28 [19]:24 F:[3,7]:24 [3,19]:20 [2,3,19]:16 [2,19]:16 F:[3,19]:16 [2,3,5]:16 [2,5]:16 F:[3,5]:16 [5]:14 [3,5]:14 [2,3,7,37]:12 [2,3,37]:12 F:[7]:12 F:[2,5,19]:10
