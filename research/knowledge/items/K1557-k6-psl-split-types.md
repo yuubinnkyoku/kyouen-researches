@@ -28,8 +28,11 @@ relations:
     target: K1552
     note: "吸収目録（S5 (char≠5) 除外・補題4）。型目録の S5 = [char5] と E6 の S5 補正 [char5][6|q∓1]（char 5 では PGL(2,5) の位数 6 元は f 偶で split・f 奇で nonsplit）で使用。"
   - type: related
+    target: K1559
+    note: "後続の w86/K1559 が本項の残課題を解決: N_T1 の独立閉形式（twisted Burnside、N_T1 = G_split − Σ_{X≠T1,split}N_X）により、定理T の最終恒等式（型和 = Burnside 差）が全称定理に格上げされ、N_T1 ≥ 0 も全称化。本項の 9700 体機械照合は実装検証の位置づけになった。"
+  - type: related
     target: K1558
-    note: "後続の w86/K1558 が本項の残課題を解決: N_T1 の独立閉形式（twisted Burnside、N_T1 = G_split − Σ_{X≠T1,split}N_X）により、定理T の最終恒等式（型和 = Burnside 差）が全称定理に格上げされ、N_T1 ≥ 0 も全称化。本項の 9700 体機械照合は実装検証の位置づけになった。"
+    note: "同日並走レーン w85（E0: subset-partition 恒等式）による N_T1 の独立閉形式の独立導出と定理F1/F2 による最終恒等式の全称化。w86/K1559（twisted Burnside）と2経路で相互補強。"
 artifacts:
   - path: research/experiments/w84-k6-psl-split-types-20261203/proof.md
     role: proof
@@ -61,7 +64,7 @@ artifacts:
   - path: research/log/2026-12-03-w84-k6-psl-split-types.md
     role: log
 scope: "全素数冪 q。PGL(2,q) の P¹(F_q) 6 点部分集合軌道の PSL(2,q) 分裂の安定化群型別分解と型別軌道数の閉形式。levelA は q ≤ 100000 の全素数冪 9700 体、census は q ≤ 47 の 19 体全数、witness は 53 ≤ q ≤ 127 の 19 体"
-evidence: "全称証明（型目録 13 種・A4/A5/V4N 除外・V4 フレーバー補題・C2-exact⟹2+2+2・E 恒等式の導出・分裂則・吸収定数の全エントリ: D12sp/S4/S5 は §4、D12ns 鏡映定数 s = 3+3[12|q+1] と v4M/v4B 分割は §4b で初等全称証明）+ levelA 9700 体 BigInt 機械照合（型和 = Burnside 差の最終恒等式は出版時点では機械照合であり全称証明でなかった・N_T1 は残差で独立閉形式未解決だったが、いずれも後続 K1558 で全称解決済み）+ census 19 体全数（C(q+1,6) 全 subset・PGL/PSL 両 BFS・逐軌道 stab・未知型 loud fail 不発火）+ witness 19 体 517 検査 + d12ns 独立マイクロ検証 1141 体（6|q+1 の全素数冪 q ≤ 20000・F_{q²} 明示モデル）"
+evidence: "全称証明（型目録 13 種・A4/A5/V4N 除外・V4 フレーバー補題・C2-exact⟹2+2+2・E 恒等式の導出・分裂則・吸収定数の全エントリ: D12sp/S4/S5 は §4、D12ns 鏡映定数 s = 3+3[12|q+1] と v4M/v4B 分割は §4b で初等全称証明）+ levelA 9700 体 BigInt 機械照合（型和 = Burnside 差の最終恒等式は出版時点では機械照合であり全称証明でなかった・N_T1 は残差で独立閉形式未解決だったが、いずれも後続 K1558/K1559 で全称解決済み）+ census 19 体全数（C(q+1,6) 全 subset・PGL/PSL 両 BFS・逐軌道 stab・未知型 loud fail 不発火）+ witness 19 体 517 検査 + d12ns 独立マイクロ検証 1141 体（6|q+1 の全素数冪 q ≤ 20000・F_{q²} 明示モデル）"
 ---
 
 # G_split(6,q) の型別分解と型別軌道数の閉形式（定理T）
@@ -99,7 +102,7 @@ q を素数冪、Γ = PGL(2,q)、Γ⁺ = PSL(2,q)、G = P¹(F_q)（|G| = q+1）�
    **N_V4A/N_V4B/N_V4M/N_C2s/N_C2n/N_C2u の閉形式**を得る
    （nExact_c は K1553 を代入）。N_D12sp/ns・N_S4・N_S5・N_C5 は
    吸収恒等式から各 q 高々 1。N_T1 は残差（出版時点では独立閉形式は未解決、
-   非負性は 9700 体で検証。後続 K1558 で独立閉形式化・全称化済み）。
+   非負性は 9700 体で検証。後続 K1558/K1559 で独立閉形式化・全称化済み）。
 5. **分裂則（全称）**: T1・C5 は常に分裂。C2s ⟺ q≡1 (4)・
    C2n ⟺ q≡3 (4)・V4A ⟺ q≡1 (4)・V4B/V4M/D12ns は不分裂・
    D12sp ⟺ 12|q−1・S4 ⟺ 8|q−1・S5 ⟺ f 偶（K1550 定理X）・
@@ -110,8 +113,9 @@ q を素数冪、Γ = PGL(2,q)、Γ⁺ = PSL(2,q)、G = P¹(F_q)（|G| = q+1）�
    全素数冪 q ≤ 100000（9700 体）の BigInt 機械照合であり、
    全称証明ではない**（N_T1 残差のため）。有限全数 census 19 体・
    構成 witness 19 体が独立に支える。
-   **追記（K1558）**: 後続の w86/K1558 が twisted Burnside により
-   N_T1 の独立閉形式を導出し、この最終恒等式を全称定理に格上げした。
+   **追記（K1558/K1559）**: 後続の w85（K1558・E0: subset-partition 恒等式）と
+   w86（K1559・twisted Burnside）が互いに独立に N_T1 の独立閉形式を導出し、
+   この最終恒等式を全称定理に格上げした。
 
 ## 数値（census 19 体、q ≤ 47）
 
@@ -144,7 +148,7 @@ q=23 の S3 類別は w73 表・K1553 公式・w84 census の 3 系統で
 - 限界: 型和 = Burnside 差は機械照合で全称証明でない
   （N_T1 残差）。N_T1 の独立閉形式は未解決。census は q ≤ 47、
   witness は 53 ≤ q ≤ 127、d12ns は q ≤ 20000。
-  （型和 = Burnside 差の全称化と N_T1 の独立閉形式は後続 K1558 で解決済み。）
+  （型和 = Burnside 差の全称化と N_T1 の独立閉形式は後続 K1558/K1559 で解決済み。）
 - 標準 11×11 空盤・19 roots・closure class は全時点 UNKNOWN・
   verdict 不消費。check.py/build.py は sandbox に repo 全体がなく
   未実行（慣例的開示）。

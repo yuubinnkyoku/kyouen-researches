@@ -22,8 +22,8 @@ relations:
     target: K1554
     note: "E0 の k=7 適用（本項第3成果）: K1554 の型別閉形式（proved）から N_T1(7) = C(q+1,7)/|PGL| − Σ N_c/|K_c| の独立閉形式を導出し、k7types モードで K1554 の型和・K1555 の型別分裂条件を全素数冪 78,734 体で独立検証。"
   - type: related
-    target: K1558-t1-closed-form
-    note: "同日並走セッション（w86）による同じ定理の独立導出（twisted Burnside・lemma TB）。両レーンが互いを知らないまま同じ K1558 番号を取得したため番号重複が発生（本項は d7f174ba が先に push、w86 は d3ddc8a0）。N_T1 閉形式が E0（subset-partition）と twisted Burnside の2経路で独立に導出されたことは相互補強。番号整理（どちらかの K1559 への振替）は次回実行に回す。"
+    target: K1559
+    note: "同日並走セッション（w86）による同じ定理の独立導出（twisted Burnside・lemma TB）。両レーンが互いを知らないまま同じ K1558 番号を取得したため番号重複が発生（本項は d7f174ba が先に push、w86 は d3ddc8a0）。N_T1 閉形式が E0（subset-partition）と twisted Burnside の2経路で独立に導出されたことは相互補強。番号整理は w87 で実施済み: AGENTS.md 規約（main に先に存在する番号は変更しない）により本項が K1558 を保持し、w86 側は K1559 に再採番された（旧 K1558-t1-closed-form.md は削除）。"
   - type: related
     target: K1543
     note: "定理1（Stab ⊆ PSL ⟺ 2 分裂）が定理F2 の軌道細分の根拠。"
