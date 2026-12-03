@@ -46,10 +46,19 @@ artifacts:
   - path: research/experiments/w84-k6-psl-split-types-20261203/outputs/w84_witness.json
     role: data
     note: "19 体（53 ≤ q ≤ 127）517 検査。構成型生成・s/n/v4 ヒストグラム・自由 S3 個数（D12=1/S4=4/S5=10）・split 対合の V4 partner 分布（(q−1)/2+(q−1)/2、すべて x↦c/x 型）・V4N 全軌道サイズ 4。"
+  - path: research/experiments/w84-k6-psl-split-types-20261203/d12ns.js
+    role: verifier
+    note: "第2成果（D12ns 鏡映定数の初等全称証明）の独立マイクロ検証器。F_{q²} = F_q(√d) の明示モデル（w84.js とは独立のコード経路）で N(ζ) 平方類・λ(ρ_k) = N(ζ)^k（N(c₀)=1）・split 判定両方向・s/n/v4 定数・鏡映類 {[ζ^j c₀]}・12 元の非比例性・r の反転を検査。6|q+1 の全素数冪 q ≤ 20000 の 1141 体（12|q+1 は 568 体・char 5 を含む）全検査 PASS。"
+  - path: research/experiments/w84-k6-psl-split-types-20261203/outputs/d12ns_check.txt
+    role: data
+    note: "1141 体 PASS サマリ"
+  - path: research/experiments/w84-k6-psl-split-types-20261203/outputs/d12ns_check.json
+    role: data
+    note: "1141 体の q 別 s/n/v4M/v4B 記録"
   - path: research/log/2026-12-03-w84-k6-psl-split-types.md
     role: log
 scope: "全素数冪 q。PGL(2,q) の P¹(F_q) 6 点部分集合軌道の PSL(2,q) 分裂の安定化群型別分解と型別軌道数の閉形式。levelA は q ≤ 100000 の全素数冪 9700 体、census は q ≤ 47 の 19 体全数、witness は 53 ≤ q ≤ 127 の 19 体"
-evidence: "全称証明（型目録 13 種・A4/A5/V4N 除外・V4 フレーバー補題・C2-exact⟹2+2+2・E 恒等式の導出・分裂則・D12sp/S4/S5 の吸収定数）+ 構造導出+機械検証（D12ns 鏡映定数 s = 3+3[12|q+1]、初等全称証明は残課題）+ levelA 9700 体 BigInt 機械照合（型和 = Burnside 差の最終恒等式は機械照合であり全称証明でない・N_T1 は残差で独立閉形式未解決）+ census 19 体全数（C(q+1,6) 全 subset・PGL/PSL 両 BFS・逐軌道 stab・未知型 loud fail 不発火）+ witness 19 体 517 検査"
+evidence: "全称証明（型目録 13 種・A4/A5/V4N 除外・V4 フレーバー補題・C2-exact⟹2+2+2・E 恒等式の導出・分裂則・吸収定数の全エントリ: D12sp/S4/S5 は §4、D12ns 鏡映定数 s = 3+3[12|q+1] と v4M/v4B 分割は §4b で初等全称証明）+ levelA 9700 体 BigInt 機械照合（型和 = Burnside 差の最終恒等式は機械照合であり全称証明でない・N_T1 は残差で独立閉形式未解決）+ census 19 体全数（C(q+1,6) 全 subset・PGL/PSL 両 BFS・逐軌道 stab・未知型 loud fail 不発火）+ witness 19 体 517 検査 + d12ns 独立マイクロ検証 1141 体（6|q+1 の全素数冪 q ≤ 20000・F_{q²} 明示モデル）"
 ---
 
 # G_split(6,q) の型別分解と型別軌道数の閉形式（定理T）
@@ -113,18 +122,23 @@ q=23 の S3 類別は w73 表・K1553 公式・w84 census の 3 系統で
 ## 現在の根拠と限界
 
 - proof.md に型目録・除外・フレーバー補題・C2-exact・E 恒等式・
-  吸収定数表（全称証明と構造導出+機械検証を明示的に区別）・
-  閉形式・定理T を記載。
-- 検証 3 系統: levelA 9700 体（757ms・整数性・非負性・型和 = Burnside
+  吸収定数表（全称証明と機械検証を明示的に区別）・閉形式・定理T
+  を記載。**吸収定数は全エントリが全称証明**（D12ns 鏡映定数は
+  §4b: F_{q²} = F_q(√d) モデルで N(ζ) の平方類が 12|q+1 と同値・
+  安定化群の鏡映は c₀ = x^{1−q}（N(c₀) = 1）型と特徴づけられ
+  λ(ρ_k) = N(ζ)^k から s/v4 定数が閉じる）。
+- 検証 4 系統: levelA 9700 体（757ms・整数性・非負性・型和 = Burnside
   差・E5/E6sp/E6ns・補対称性 N_6 = N_{q−5}）、census 19 体全数
   （C(q+1,6) 全 BFS・per-orbit stab 全採集・未知型 loud fail が
   一度も発火せず・PSL-BFS 直接分裂照合・q=47 で 164 軌道）、
   witness 19 体 517 検査（構成型生成・s/n/v4・自由 S3 = D12:1/S4:4/
-  S5:10・split 対合の partner は x↦c/x 型 (q−1)/2+(q−1)/2）。
-- 限界: 型和 = Burnside 差は機械照合で全称証明でない。
-  D12ns 鏡映定数 s = 3+3[12|q+1] は構造導出+機械検証
-  （c = ±det(μ) の平方性の初等証明は残課題）。N_T1 の独立閉形式は
-  未解決。census は q ≤ 47、witness は 53 ≤ q ≤ 127。
+  S5:10・split 対合の partner は x↦c/x 型 (q−1)/2+(q−1)/2）、
+  d12ns 独立マイクロ検証 1141 体（6|q+1 の全素数冪 q ≤ 20000・
+  12|q+1 は 568 体・char 5 を含む・F_{q²} 明示モデルで
+  N(ζ)/λ(ρ_k)/split 両方向/s/n/v4/鏡映類/12 元を全検査 PASS）。
+- 限界: 型和 = Burnside 差は機械照合で全称証明でない
+  （N_T1 残差）。N_T1 の独立閉形式は未解決。census は q ≤ 47、
+  witness は 53 ≤ q ≤ 127、d12ns は q ≤ 20000。
 - 標準 11×11 空盤・19 roots・closure class は全時点 UNKNOWN・
   verdict 不消費。check.py/build.py は sandbox に repo 全体がなく
   未実行（慣例的開示）。
