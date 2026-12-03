@@ -24,7 +24,7 @@ relations:
   note: 極線の不等式 |S∩L| ≤ 2m は有効だが、等式にすると較正トラップになる（§4）
 - type: related
   target: K1519
-  note: 較正プロトコル（存在する組を許容し、Thas の m=1 と (3,3) を排除）を次数 2 はまったく通らない
+  note: 較正プロトコル（存在する組を許容し、Thas の m=1 と (3,3) を排除）を次数 2 はまったく通らない。§7 の文献確認はこの項目の文献状況を補う
 artifacts:
 - path: research/experiments/w37-level1-moment-20261204/scripts/level1_closure.py
   role: verifier
@@ -163,3 +163,34 @@ POL は偽。有効なのは不等式 `|S∩L| ≤ 2m` だけで、同じ witnes
 2. 極線を使うときは「平均が一致する」ことに騙されない。等式は偽、不等式だけが有効。
 3. 次の一手：level 2 の PSD を点の stabilizer（または `E_{q−1}` の直交補元）でブロック分解し、
    最小ブロックの feasibility を厳密に判定する。
+
+## 7. 文献的位置づけ（2026-12-04 の確認）
+
+独立の文献レーンが Crossref/OpenAlex で確認した範囲（本文まで読めたものは「読」）：
+
+| # | 文献 | 何を与えるか |
+|---|---|---|
+| 1 | Bamberg–Kelly–Law–Penttila, JCTA **114** (2007) 1293–1314, doi:10.1016/j.jcta.2007.01.009 | tight set と m-ovoid の枠組み、rank ≥ 3 の下界 |
+| 2 | Bamberg–Law–Penttila, Combinatorica **29** (2009) 1–17, doi:10.1007/s00493-009-2179-x（読） | 偶数 m と `(q+1)/2` の構成。**未決の問いは Question 9.3**「どの m で m-ovoid が存在するか」 |
+| 3 | Cossidente–Culbert–Ebert–Marino, FFA **14** (2008) 76–84, doi:10.1016/j.ffa.2006.04.001 | `(q+1)/2`-ovoid が指数個（q=5 の 3-ovoid の存在） |
+| 4 | Feng–Wang–Xiang, JCTA **175** (2020) 105279, arXiv:1909.07954（読） | m-ovoid の構成の現状 |
+| 5 | Thas, Geom. Dedicata **10** (1981) 135–143, doi:10.1007/BF01447417 | 1-ovoid の非存在（q 奇数） |
+| 8 | Bamberg–Lansdown, Algebr. Comb. **6** (2023) 195–210, doi:10.5802/alco.246 | Krein パラメータの消失は DQ/DW/DH・GQ(s,s²) 限定 |
+| 9 | Gavrilyuk–Metsch–Pavese, Bull. LMS **55** (2023) 1957–1970, doi:10.1112/blms.12830 | `Q⁻(2r+1,q)` の modular equality（r ≥ 3） |
+| 10 | De Beule–Mannaert–Smaldore, EJC **118** (2024) 103943, arXiv:2305.06285（読） | r ≥ 3 の下界。W(3,q) は退化場合として除外 |
+| 11 | Bamberg–Bishnoi–Ihringer–Ravi, EJC **139** (2026) 104457 | p-rank / Ramsey 型の partial m-ovoid 界 |
+
+確認できた負の結果：
+
+1. **`W(3,7)` の 3-ovoid を決めた文献は無い**（[1],[2],[3] の被引用グラフを 2026 年まで走査）。
+   `q=7, m=3` はどの構成にも入らない（偶数 m [2]、`(q+1)/2 = 4` [3]、`m=1` は Thas が排除）。
+2. **`W(3,q)` 固有の非存在定理は Thas の `m=1` 以外に無い**（上表の rank 条件はすべて r ≥ 3）。
+3. **SDP / Lasserre / SOS を m-ovoid・tight set・極空間の blocking set に適用した文献は見つからない**
+   （近いのは Heinlein–Ihringer の subspace code の SDP 界, doi:10.3934/amc.2020034 のみ）。
+   したがって定理 LM（次数 2 の閉形式）に先行研究は無い。
+4. W(3,5) の 3-ovoid の**個数**（本 repo の 605,800,000）に対応する公表国勢は見つからない。
+   存在自体は [3] の `m=(q+1)/2` から従う。
+
+注意（未確認）：本 repo が「BLP Q9.1」と呼んでいる番号は、Combinatorica 2009 版では
+**Question 9.3** として現れる。JCTA 2007 版の Q9.1 原文は購読の壁で未確認なので、
+番号の対応は保留のままにする（K1519 の記述もこの点は未検証）。

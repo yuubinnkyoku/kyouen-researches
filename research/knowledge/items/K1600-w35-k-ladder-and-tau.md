@@ -1,5 +1,5 @@
 ---
-id: K1477
+id: K1600
 title: "W(3,5) の K(s) ラダー — τ = 29（K(5) = 127）、最大 partial ovoid 18、LP/θ 上界は q²+1 で飽和し役に立たない"
 kind: computation
 status: computed

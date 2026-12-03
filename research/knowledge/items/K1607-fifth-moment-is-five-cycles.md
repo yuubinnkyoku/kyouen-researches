@@ -1,5 +1,5 @@
 ---
-id: K1526
+id: K1607
 title: "5 次モーメントは 5-cycle 数そのもの — 窓は C₅ ∈ [58,620, 86,472] で予想値 78,276 を内側に含む（5 次でも Q9.1 は決まらない）"
 kind: proposition
 status: proved

@@ -1,5 +1,5 @@
 ---
-id: K1472
+id: K1596
 title: "定値交差スペクトル（CIS）— 2-設計は天井に届かない：中間の天井達成は 2-設計でない盤に限る"
 kind: proposition
 status: computed

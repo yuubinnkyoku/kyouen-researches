@@ -1,5 +1,5 @@
 ---
-id: K1525
+id: K1606
 title: "3-ovoid の双対ブロックグラフ軸は閉じる — 緩和ではなく（C は S を決定する）、mult(−3)=250 は自動、scalene 三角形なし、そして Σλ⁴ ≥ 48,267"
 kind: proposition
 status: proved

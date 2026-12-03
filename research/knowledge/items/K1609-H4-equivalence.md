@@ -1,5 +1,5 @@
 ---
-id: K1529
+id: K1609
 title: "**Q9.1 ⟺ H_4 の不能性**: 次数 4 の SOS 恒等式で多項式階層は d=4 で崩壊し、盲目なのは d=1,2,3 だけ（H_3 は 3 値・4 値 ghost で実在）"
 kind: proposition
 status: proved

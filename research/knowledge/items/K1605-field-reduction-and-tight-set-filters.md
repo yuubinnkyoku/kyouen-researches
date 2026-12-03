@@ -1,5 +1,5 @@
 ---
-id: K1522
+id: K1605
 title: "W(3,q) の m-ovoid は field reduction では作れない（W(3,7) は 8-ovoid のみ）— A7/A6 の tight set が 3-ovoid に強制する交点数 45/105/15/90"
 kind: proposition
 status: proved

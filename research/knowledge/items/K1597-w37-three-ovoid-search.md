@@ -1,5 +1,5 @@
 ---
-id: K1474
+id: K1597
 title: "W(3,7) の 3-ovoid は見つからない — F = 32 の局所極小とスペクトル恒等式 F = (16/25)(|S|−150)² + 56‖w₆‖²"
 kind: computation
 status: computed

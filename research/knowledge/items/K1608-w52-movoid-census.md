@@ -1,5 +1,5 @@
 ---
-id: K1527
+id: K1608
 title: "W(5,2) の m-ovoid 完全国勢 — 直線版は非自明なものが存在せず、極大部分空間版は m=3 のみ（13,384 個・3 軌道、Ceria–Pavese と一致）"
 kind: proposition
 status: computed

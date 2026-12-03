@@ -1,5 +1,5 @@
 ---
-id: K1475
+id: K1598
 title: "m-ovoid の平面交差モーメント筛（j ≤ 4）は何も排除しない — 非存在の障害はモーメントの外にある"
 kind: computation
 status: computed

@@ -1,5 +1,5 @@
 ---
-id: K1483
+id: K1601
 title: "二重鉛筆定理: W(3,q) の perp(x)∪perp(y) 内のブロッキング集合は q²+q−1 点以上（等号分類つき）"
 kind: proposition
 status: proved

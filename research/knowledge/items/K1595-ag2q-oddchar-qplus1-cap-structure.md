@@ -1,5 +1,5 @@
 ---
-id: K1423
+id: K1595
 title: "AG(2,q) 奇数qサイズq+1 capの完全構造定理: ちょうどexternal円錐曲線切断・個数q³(q−1)²/2・すべて完全 + AG(2,5) 完全capスペクトラム {5,6}・最小完全capサイズ5 (K1422 直接続)"
 date: 2026-11-29
 type: finite-geometry
@@ -9,7 +9,7 @@ declaration: 7acf3ddc
 kit: 6f54fc4c
 ---
 
-# K1423: サイズq+1 capの完全構造定理とAG(2,5)完全capスペクトラム
+# K1595: サイズq+1 capの完全構造定理とAG(2,5)完全capスペクトラム
 
 K1422 (奇数qサイズq capの二分法) の直接続編。サイズq+1 の slot を全称定理で閉じ、AG(2,5) の完全cap スペクトラムを全数で確定した。
 

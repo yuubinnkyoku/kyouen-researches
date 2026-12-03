@@ -1,5 +1,5 @@
 ---
-id: K1530
+id: K1610
 title: "3-ovoid は PSp(4,7) で自明な安定化群を持つ（対称性からの排除は 6 元の検査で尽き、7 クラスすべて空）— 対称性路線の閉鎖"
 kind: proposition
 status: proved

@@ -1,5 +1,5 @@
 ---
-id: K1476
+id: K1599
 title: "W(3,5) の m-ovoid 完全国勢 — m=2 が 4,950,000 個、m=3 が 605,800,000 個（文献の 8192 は極一部）"
 kind: computation
 status: computed
