@@ -1,0 +1,13 @@
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+# residual_shadow row=0 audit_calls=0 crosscheck_calls=0 exact_calls=0 residual_memo_states=0 module_removed=0 component_splits=0 shared_hits=0 shared_stores=0 canonicalized=0 shared_size=0 exact_layer_hits=0 exact_layer_stores=216 exact_layer_size=216
+replay,0,5,83,0,15000000,1,5656151,54,1154610354467115008,64
+# residual_shadow row=1 audit_calls=0 crosscheck_calls=0 exact_calls=0 residual_memo_states=0 module_removed=0 component_splits=0 shared_hits=0 shared_stores=0 canonicalized=0 shared_size=0 exact_layer_hits=7 exact_layer_stores=252 exact_layer_size=468
+replay,1,5,84,0,15000000,1,7564207,72,3459890413727387648,64
+# residual_shadow row=2 audit_calls=0 crosscheck_calls=0 exact_calls=0 residual_memo_states=0 module_removed=0 component_splits=0 shared_hits=0 shared_stores=0 canonicalized=0 shared_size=0 exact_layer_hits=4 exact_layer_stores=77 exact_layer_size=545
+replay,2,5,84,0,15000000,2,2139038,20,1154047679391600640,64
+# residual_shadow row=3 audit_calls=0 crosscheck_calls=0 exact_calls=0 residual_memo_states=0 module_removed=0 component_splits=0 shared_hits=0 shared_stores=0 canonicalized=0 shared_size=0 exact_layer_hits=3 exact_layer_stores=105 exact_layer_size=650
+replay,3,5,92,0,15000000,2,6455466,63,1154047404513693696,66
+# residual_shadow row=4 audit_calls=0 crosscheck_calls=0 exact_calls=0 residual_memo_states=0 module_removed=0 component_splits=0 shared_hits=0 shared_stores=0 canonicalized=0 shared_size=0 exact_layer_hits=3 exact_layer_stores=67 exact_layer_size=717
+replay,4,5,95,0,15000000,2,3645050,44,1154047404513693824,64
+# replay_done rows=5 wall_s=254
