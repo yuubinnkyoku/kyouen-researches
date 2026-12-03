@@ -1,0 +1,111 @@
+# w99 patterns: collapse counts and minimal periods for f=1,2,3 (k=4..35; k=29..35 is the w99 out-of-sample extension).
+# Spaces: NPGL over coprime classes mod L; GSPLIT over mod 2L (f=2 GSPLIT also computed over
+# mod L for the w95b cross-check; for even f the GSPLIT pattern factors through mod L).
+# f=1 cross-check: POST-MERGE collapse/period vs K1567..K1572 (k=4..35).
+# f=2 cross-check: RAW collapse/period over mod L vs K1573/w95b (k=4..28).
+# f=3 columns: raw and post-merge, over the honest spaces (NPGL mod L, GSPLIT mod 2L).
+
+# info: k=7 NPGL 3|lambda(L)=12, collapse_f3 8 < collapse_f1 12
+# info: k=7 GSPLIT 3|lambda(2L)=12, collapse_f3 16 < collapse_f1 24
+# info: k=9 NPGL 3|lambda(L)=6, collapse_f3 12 < collapse_f1 24
+# info: k=9 GSPLIT 3|lambda(2L)=12, collapse_f3 16 < collapse_f1 32
+# info: k=10 NPGL 3|lambda(L)=12, collapse_f3 18 < collapse_f1 27
+# info: k=10 GSPLIT 3|lambda(2L)=12, collapse_f3 24 < collapse_f1 36
+# info: k=11 NPGL 3|lambda(L)=60, collapse_f3 12 < collapse_f1 18
+# info: k=11 GSPLIT 3|lambda(2L)=60, collapse_f3 24 < collapse_f1 36
+# info: k=14 NPGL 3|lambda(L)=12, collapse_f3 16 < collapse_f1 24
+# info: k=14 GSPLIT 3|lambda(2L)=12, collapse_f3 24 < collapse_f1 36
+# info: k=18 NPGL 3|lambda(L)=48, collapse_f3 16 < collapse_f1 32
+# info: k=18 GSPLIT 3|lambda(2L)=48, collapse_f3 20 < collapse_f1 40
+# info: k=19 NPGL 3|lambda(L)=144, collapse_f3 12 < collapse_f1 18
+# info: k=19 GSPLIT 3|lambda(2L)=144, collapse_f3 24 < collapse_f1 36
+# info: k=20 NPGL 3|lambda(L)=36, collapse_f3 24 < collapse_f1 36
+# info: k=20 GSPLIT 3|lambda(2L)=36, collapse_f3 48 < collapse_f1 72
+# info: k=21 NPGL 3|lambda(L)=36, collapse_f3 32 < collapse_f1 48
+# info: k=21 GSPLIT 3|lambda(2L)=36, collapse_f3 48 < collapse_f1 72
+# info: k=27 NPGL 3|lambda(L)=180, collapse_f3 24 < collapse_f1 36
+# info: k=27 GSPLIT 3|lambda(2L)=180, collapse_f3 48 < collapse_f1 72
+# info: k=28 NPGL 3|lambda(L)=36, collapse_f3 24 < collapse_f1 48
+# info: k=28 GSPLIT 3|lambda(2L)=36, collapse_f3 48 < collapse_f1 96
+# info: k=29 NPGL 3|lambda(L)=252, collapse_f3 36 < collapse_f1 48
+# info: k=29 GSPLIT 3|lambda(2L)=252, collapse_f3 54 < collapse_f1 72
+# info: k=35 NPGL 3|lambda(L)=240, collapse_f3 48 < collapse_f1 72
+# info: k=35 GSPLIT 3|lambda(2L)=240, collapse_f3 96 < collapse_f1 144
+k | L | lam(L) | 2L | N f1 (merged c/p) | N f2 (raw c/p) | N f3 raw c/p (merged c/p) | G f1 (merged c/p) | G f2 (raw c/p) | G f3 raw c/p (merged c/p)
+4 | 12 | 2 | 24 | 2/3 | 1/1 | 4/12 (m:2/3) | 8/24 | 1/1 | 8/24 (m:8/24)
+5 | 60 | 4 | 120 | 8/60 | 2/5 | 12/60 (m:8/60) | 12/120 | 2/5 | 18/120 (m:12/120)
+6 | 60 | 4 | 120 | 8/60 | 2/5 | 8/60 (m:8/60) | 12/120 | 2/5 | 12/120 (m:12/120)
+7 | 210 | 12 | 420 | 8/105 | 4/35 | 8/105 (m:4/15) | 16/420 | 4/35 | 16/420 (m:8/60)
+8 | 168 | 6 | 336 | 16/168 | 2/7 | 16/168 (m:16/168) | 24/336 | 4/56 | 24/336 (m:24/336)
+9 | 504 | 6 | 1008 | 24/504 | 4/63 | 12/168 (m:12/168) | 32/1008 | 8/504 | 16/336 (m:16/336)
+10 | 360 | 12 | 720 | 27/360 | 4/45 | 18/120 (m:18/120) | 36/720 | 8/360 | 24/240 (m:24/240)
+11 | 990 | 60 | 1980 | 12/495 | 8/495 | 12/165 (m:8/165) | 24/1980 | 8/495 | 24/660 (m:16/660)
+12 | 660 | 20 | 1320 | 16/660 | 4/55 | 16/660 (m:16/660) | 32/1320 | 4/55 | 32/1320 (m:32/1320)
+13 | 1716 | 60 | 3432 | 16/1716 | 6/143 | 24/1716 (m:16/1716) | 24/3432 | 6/143 | 36/3432 (m:24/3432)
+14 | 1092 | 12 | 2184 | 24/1092 | 4/91 | 16/1092 (m:16/1092) | 36/2184 | 4/91 | 24/2184 (m:24/2184)
+15 | 2730 | 12 | 5460 | 24/1365 | 8/455 | 24/1365 (m:24/1365) | 48/5460 | 8/455 | 48/5460 (m:48/5460)
+16 | 1680 | 12 | 3360 | 48/1680 | 8/280 | 48/1680 (m:48/1680) | 64/3360 | 12/560 | 64/3360 (m:64/3360)
+17 | 4080 | 16 | 8160 | 32/4080 | 12/680 | 48/4080 (m:32/4080) | 40/8160 | 18/1360 | 60/8160 (m:40/8160)
+18 | 2448 | 48 | 4896 | 32/2448 | 8/1224 | 16/816 (m:16/816) | 40/4896 | 12/2448 | 20/1632 (m:20/1632)
+19 | 5814 | 144 | 11628 | 12/2907 | 8/2907 | 12/969 (m:8/969) | 24/11628 | 8/2907 | 24/3876 (m:16/3876)
+20 | 3420 | 36 | 6840 | 36/3420 | 8/855 | 24/1140 (m:24/1140) | 72/6840 | 8/855 | 48/2280 (m:48/2280)
+21 | 7980 | 36 | 15960 | 48/7980 | 8/665 | 32/7980 (m:32/7980) | 72/15960 | 8/665 | 48/15960 (m:48/15960)
+22 | 4620 | 60 | 9240 | 48/4620 | 8/385 | 48/4620 (m:48/4620) | 72/9240 | 8/385 | 72/9240 (m:72/9240)
+23 | 10626 | 330 | 21252 | 16/5313 | 8/1771 | 24/5313 (m:16/5313) | 32/21252 | 8/1771 | 48/21252 (m:32/21252)
+24 | 6072 | 110 | 12144 | 32/6072 | 4/253 | 32/6072 (m:32/6072) | 48/12144 | 8/2024 | 48/12144 (m:48/12144)
+25 | 13800 | 220 | 27600 | 60/13800 | 8/575 | 60/13800 (m:60/13800) | 80/27600 | 16/4600 | 80/27600 (m:80/27600)
+26 | 7800 | 60 | 15600 | 54/7800 | 9/325 | 54/7800 (m:54/7800) | 72/15600 | 18/2600 | 72/15600 (m:72/15600)
+27 | 17550 | 180 | 35100 | 36/8775 | 18/8775 | 24/2925 (m:24/2925) | 72/35100 | 18/8775 | 48/11700 (m:48/11700)
+28 | 9828 | 36 | 19656 | 48/9828 | 12/2457 | 24/3276 (m:24/3276) | 96/19656 | 12/2457 | 48/6552 (m:48/6552)
+29 | 21924 | 252 | 43848 | 32/21924 | 18/5481 | 36/7308 (m:24/7308) | 48/43848 | 18/5481 | 54/14616 (m:36/14616)
+30 | 12180 | 84 | 24360 | 48/12180 | 8/1015 | 48/12180 (m:48/12180) | 72/24360 | 8/1015 | 72/24360 (m:72/24360)
+31 | 26970 | 420 | 53940 | 16/13485 | 8/4495 | 24/13485 (m:16/13485) | 32/53940 | 8/4495 | 48/53940 (m:32/53940)
+32 | 14880 | 120 | 29760 | 64/14880 | 12/2480 | 64/14880 (m:64/14880) | 80/29760 | 16/4960 | 80/29760 (m:80/29760)
+33 | 32736 | 120 | 65472 | 60/32736 | 12/5456 | 60/32736 (m:60/32736) | 72/65472 | 16/10912 | 72/65472 (m:72/65472)
+34 | 17952 | 80 | 35904 | 60/17952 | 18/2992 | 60/17952 (m:60/17952) | 72/35904 | 24/5984 | 72/35904 (m:72/35904)
+35 | 39270 | 240 | 78540 | 72/19635 | 16/6545 | 48/19635 (m:48/19635) | 144/78540 | 16/6545 | 96/78540 (m:96/78540)
+
+# cross-check vs published f=1 POST-MERGE (K1567..K1572, k=4..35): 28/28 match
+# cross-check vs published f=2 RAW over L (K1573, k=4..28): 25/25 match
+# Theorem F identity pattern_f(r) = pattern_1(r^f) (NPGL mod L, GSPLIT mod 2L): 32 OK, 0 FAIL (k=4..35)
+# collapse_f3 <= collapse_f1 (raw, both sides): 32 OK, 0 FAIL
+# cube-map criterion (3 !| lambda(M) => collapse and period equal): 16 OK, 0 FAIL
+# f=2 GSPLIT honest-space (2L) period vs w95b over-L period: 0 differences (info lines above)
+
+# gcd-reduction: collapse_f(k) = collapse_{gcd(f, lambda(M))}(k), raw, M = L (NPGL) / 2L (GSPLIT),
+# machine check k=4..35, f=1..12
+# gcd-reduction: 384 OK, 0 FAIL (300 k-f pairs, both sides)
+
+# f=3 live coordinates per k (theorem: all live; d=2 constant on the NPGL side only):
+k=4 NPGL: s3,s4,n4  GSPLIT: s2,s3,s4,n2,n4
+k=5 NPGL: s3,s4,s5,n5  GSPLIT: s2,s3,s4,s5,n5
+k=6 NPGL: s3,s4,s5,s6,n3,n6  GSPLIT: s2,s3,s4,s5,s6,n2,n3,n6
+k=7 NPGL: s3,s5,s6,s7,n7  GSPLIT: s2,s3,s5,s6,s7,n7
+k=8 NPGL: s3,s4,s6,s7,s8,n4,n8  GSPLIT: s2,s3,s4,s6,s7,s8,n2,n4,n8
+k=9 NPGL: s3,s4,s7,s8,s9,n3,n9  GSPLIT: s2,s3,s4,s7,s8,s9,n3,n9
+k=10 NPGL: s3,s4,s5,s8,s9,s10,n5,n10  GSPLIT: s2,s3,s4,s5,s8,s9,s10,n2,n5,n10
+k=11 NPGL: s3,s5,s9,s10,s11,n11  GSPLIT: s2,s3,s5,s9,s10,s11,n11
+k=12 NPGL: s3,s4,s5,s6,s10,s11,s12,n3,n4,n6,n12  GSPLIT: s2,s3,s4,s5,s6,s10,s11,s12,n2,n3,n4,n6,n12
+k=13 NPGL: s3,s4,s6,s11,s12,s13,n13  GSPLIT: s2,s3,s4,s6,s11,s12,s13,n13
+k=14 NPGL: s3,s4,s6,s7,s12,s13,s14,n7,n14  GSPLIT: s2,s3,s4,s6,s7,s12,s13,s14,n2,n7,n14
+k=15 NPGL: s3,s5,s7,s13,s14,s15,n3,n5,n15  GSPLIT: s2,s3,s5,s7,s13,s14,s15,n3,n5,n15
+k=16 NPGL: s3,s4,s5,s7,s8,s14,s15,s16,n4,n8,n16  GSPLIT: s2,s3,s4,s5,s7,s8,s14,s15,s16,n2,n4,n8,n16
+k=17 NPGL: s3,s4,s5,s8,s15,s16,s17,n17  GSPLIT: s2,s3,s4,s5,s8,s15,s16,s17,n17
+k=18 NPGL: s3,s4,s6,s8,s9,s16,s17,s18,n3,n6,n9,n18  GSPLIT: s2,s3,s4,s6,s8,s9,s16,s17,s18,n2,n3,n6,n9,n18
+k=19 NPGL: s3,s6,s9,s17,s18,s19,n19  GSPLIT: s2,s3,s6,s9,s17,s18,s19,n19
+k=20 NPGL: s3,s4,s5,s6,s9,s10,s18,s19,s20,n4,n5,n10,n20  GSPLIT: s2,s3,s4,s5,s6,s9,s10,s18,s19,s20,n2,n4,n5,n10,n20
+k=21 NPGL: s3,s4,s5,s7,s10,s19,s20,s21,n3,n7,n21  GSPLIT: s2,s3,s4,s5,s7,s10,s19,s20,s21,n3,n7,n21
+k=22 NPGL: s3,s4,s5,s7,s10,s11,s20,s21,s22,n11,n22  GSPLIT: s2,s3,s4,s5,s7,s10,s11,s20,s21,s22,n2,n11,n22
+k=23 NPGL: s3,s7,s11,s21,s22,s23,n23  GSPLIT: s2,s3,s7,s11,s21,s22,s23,n23
+k=24 NPGL: s3,s4,s6,s8,s11,s12,s22,s23,s24,n3,n4,n6,n8,n12,n24  GSPLIT: s2,s3,s4,s6,s8,s11,s12,s22,s23,s24,n2,n3,n4,n6,n8,n12,n24
+k=25 NPGL: s3,s4,s5,s6,s8,s12,s23,s24,s25,n5,n25  GSPLIT: s2,s3,s4,s5,s6,s8,s12,s23,s24,s25,n5,n25
+k=26 NPGL: s3,s4,s5,s6,s8,s12,s13,s24,s25,s26,n13,n26  GSPLIT: s2,s3,s4,s5,s6,s8,s12,s13,s24,s25,s26,n2,n13,n26
+k=27 NPGL: s3,s5,s9,s13,s25,s26,s27,n3,n9,n27  GSPLIT: s2,s3,s5,s9,s13,s25,s26,s27,n3,n9,n27
+k=28 NPGL: s3,s4,s7,s9,s13,s14,s26,s27,s28,n4,n7,n14,n28  GSPLIT: s2,s3,s4,s7,s9,s13,s14,s26,s27,s28,n2,n4,n7,n14,n28
+k=29 NPGL: s3,s4,s7,s9,s14,s27,s28,s29,n29  GSPLIT: s2,s3,s4,s7,s9,s14,s27,s28,s29,n29
+k=30 NPGL: s3,s4,s5,s6,s7,s10,s14,s15,s28,s29,s30,n3,n5,n6,n10,n15,n30  GSPLIT: s2,s3,s4,s5,s6,s7,s10,s14,s15,s28,s29,s30,n2,n3,n5,n6,n10,n15,n30
+k=31 NPGL: s3,s5,s6,s10,s15,s29,s30,s31,n31  GSPLIT: s2,s3,s5,s6,s10,s15,s29,s30,s31,n31
+k=32 NPGL: s3,s4,s5,s6,s8,s10,s15,s16,s30,s31,s32,n4,n8,n16,n32  GSPLIT: s2,s3,s4,s5,s6,s8,s10,s15,s16,s30,s31,s32,n2,n4,n8,n16,n32
+k=33 NPGL: s3,s4,s8,s11,s16,s31,s32,s33,n3,n11,n33  GSPLIT: s2,s3,s4,s8,s11,s16,s31,s32,s33,n3,n11,n33
+k=34 NPGL: s3,s4,s8,s11,s16,s17,s32,s33,s34,n17,n34  GSPLIT: s2,s3,s4,s8,s11,s16,s17,s32,s33,s34,n2,n17,n34
+k=35 NPGL: s3,s5,s7,s11,s17,s33,s34,s35,n5,n7,n35  GSPLIT: s2,s3,s5,s7,s11,s17,s33,s34,s35,n5,n7,n35
