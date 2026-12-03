@@ -1,0 +1,16 @@
+w85 fits: quasipolynomial structure of N_T1 / G_split / N6PGL / N6PSL (exact cubic fits)
+
+fields: 78785 (all identities re-checked on each)
+(A) char not in {2,3,5}, q odd: 32 residue classes mod 120, cubic fit from 4 smallest q,
+    verified on all remaining fields: 314268 evaluations, 0 mismatch
+    N6PGL: r vs r+60 polynomial pairs same=32 diff=0  (period divides 60: CONFIRMED)
+    G_split pairs differing at r vs r+60: 16 / 32  (period exactly 120 for G_split: yes)
+    N_T1 pairs differing: 0, N6PSL pairs differing: 16
+    example N_T1 class q=1 mod 120: 1/720 q^3 + -1/30 q^2 + 67/240 q + -449/360
+    example N_T1 class q=119 mod 120: 1/720 q^3 + -1/30 q^2 + 67/240 q + -247/360
+    corollary (scanned range): 0 < G_split(6,q) < N6PGL(6,q) holds on all 78742 odd fields q>=9; G_split=0 at q=5,7 (verified)
+(B) char 2: 4 classes (f mod 4), fit checks 96, 0 mismatch
+(B) char 3: 4 classes (f mod 4), fit checks 16, 0 mismatch
+(B) char 5: 2 classes (f mod 2), fit checks 88, 0 mismatch
+
+PASS: quasipolynomiality (degree 3) machine-confirmed on every scanned class
