@@ -1,0 +1,54 @@
+# w115 Theorem D14 (generalized engine): dead_14 <=> flag_14 ∨ killer_14 ∨ collision_14
+# blocks {3} conflicts {5,29} slack {7} (depth 2) 2-slack depth 3 flag mod 2^2
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3 off) ∨ tw5c(A5∧nsA5 off ∧ 5|k) ∨ tw29c(A29∧nsA29 off ∧ 29|k) ∨ tw7s(pin-aware j=1 ∧ v_7(m)=2 ∧ σ=ε_7)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,7}
+
+# NAIVE-FP k=51 npgl pat=100000000000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=110100000000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=100000000020 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=100010001000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=110101010000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=110100000020 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=110110001000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=110101010020 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 npgl pat=110111011000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1100000000000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1110100000000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1100000000010 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1100010001000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1110101010000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1110100000010 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1110110001000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1110101010010 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=51 gsplit pat=1110111011000 j-classes=[[7,0]] (naive says dead, truth alive)
+k=51 npgl M=124950 patterns=54 dead14=36 (flag=27 killerA=9 killerB=0 collision=0) sources=s7:9 collapse-check=36
+k=51 gsplit M=249900 patterns=108 dead14=90 (flag=54 killerA=36 killerB=0 collision=0) sources=s2:27,s7:9 collapse-check=90
+k=52 npgl M=66300 patterns=72 dead14=54 (flag=36 killerA=18 killerB=0 collision=0) sources=b3:18 collapse-check=54
+k=52 gsplit M=132600 patterns=144 dead14=126 (flag=72 killerA=54 killerB=0 collision=0) sources=b3:36,s2:18 collapse-check=126
+k=53 npgl M=140556 patterns=48 dead14=36 (flag=0 killerA=36 killerB=0 collision=0) sources=b3:24,s2:12 collapse-check=36
+k=53 gsplit M=281112 patterns=72 dead14=60 (flag=0 killerA=60 killerB=0 collision=0) sources=b3:24,s2:36 collapse-check=60
+k=54 npgl M=74412 patterns=48 dead14=36 (flag=24 killerA=12 killerB=0 collision=0) sources=s2:12 collapse-check=36
+k=54 gsplit M=148824 patterns=72 dead14=60 (flag=48 killerA=12 killerB=0 collision=0) sources=s2:12 collapse-check=60
+k=55 npgl M=157410 patterns=72 dead14=48 (flag=24 killerA=12 killerB=0 collision=24) sources=b3:12 collapse-check=48
+k=55 gsplit M=314820 patterns=144 dead14=120 (flag=48 killerA=60 killerB=0 collision=48) sources=b3:12,s2:48 collapse-check=120
+k=56 npgl M=83160 patterns=192 dead14=168 (flag=128 killerA=40 killerB=0 collision=0) sources=b3:16,s2:24 collapse-check=168
+k=56 gsplit M=166320 patterns=288 dead14=240 (flag=192 killerA=48 killerB=0 collision=0) sources=b3:24,s2:24 collapse-check=240
+k=57 npgl M=175560 patterns=144 dead14=128 (flag=96 killerA=32 killerB=0 collision=0) sources=s2:32 collapse-check=128
+k=57 gsplit M=351120 patterns=192 dead14=160 (flag=128 killerA=32 killerB=0 collision=0) sources=s2:32 collapse-check=160
+
+# realized patterns: 1650 ; dead_14: 1362 (flag 877) ; alive_14: 288
+# D14 predicate (flag ∨ killer ∨ collision) vs truth: 1650 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 1650 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 1632 OK, 18 FALSE-POSITIVE, 0 MISS ; FP j-classes: j7(0/1/deep): 18/0/0
+# refined ⟹ dead (W14): 1278 OK, 0 VIOLATIONS
+# blocking rules B14 vs brute force: 32146 OK, 0 VIOLATIONS
+# construction: alive 288 OK / 0 FAIL ; non-flag dead: local-fail 48, verification-fail 437 (collision deaths 72, non-flag collision 48, non-flag killer-only 437)
+# killers: A-type 461, B-type 0 ; structure OK 461 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:277 b3:166 s7:18
+# B-type killers by k: NONE
+# collisions: 5:72 29:0 (total 72; non-flag 5:48 = 48)
+# witnesses: 1362 OK, 0 VIOLATIONS (allowed {2,3,5,7,29})
+# monotonicity: 2=>14:OK 7=>14:OK
+# dead4 regression (k<=50 rows so far): 0
+# transfer (2,7,14): AAA:288 ADD:18 DAD:1308 DDD:36
+# witness distribution: [2]:232 F:[2,3]:212 F:[2]:186 F:[3]:108 [3]:100 F:[2,7]:84 [2,3]:78 F:[2,3,7]:37 F:[7]:36 F:[2,19]:32 F:[2,3,19]:32 F:[3,7]:30 [5]:24 F:[11]:24 F:[3,19]:24 F:[19]:24 [7]:18 F:[5,11]:12 [2,5]:12 F:[2,11]:12 [2,7]:9 [3,5]:8 F:[3,11]:8 F:[2,5,11]:6 F:[3,5,11]:4 [2,3,5]:4 F:[2,3,11]:4 F:[2,3,5,11]:2

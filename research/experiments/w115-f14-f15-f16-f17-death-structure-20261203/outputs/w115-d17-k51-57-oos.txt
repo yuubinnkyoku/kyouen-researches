@@ -1,0 +1,36 @@
+# w115 Theorem D17 (generalized engine): dead_17 <=> killer_17 ∨ collision_17
+# blocks {} conflicts {3} slack {17} (depth 2) (odd f: no flag, no 2-slack)
+# refined pattern form: tw3c(A3∧nsA3 off ∧ 3|k) ∨ tw17s(pin-aware j=1 ∧ v_17(m)=2 ∧ σ=ε_17)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {}
+
+k=51 npgl M=124950 patterns=54 dead17=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=51 gsplit M=249900 patterns=108 dead17=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=52 npgl M=66300 patterns=72 dead17=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=52 gsplit M=132600 patterns=144 dead17=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=53 npgl M=140556 patterns=48 dead17=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=53 gsplit M=281112 patterns=72 dead17=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=54 npgl M=74412 patterns=48 dead17=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=54 gsplit M=148824 patterns=72 dead17=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=55 npgl M=157410 patterns=72 dead17=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=55 gsplit M=314820 patterns=144 dead17=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=56 npgl M=83160 patterns=192 dead17=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=56 gsplit M=166320 patterns=288 dead17=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=57 npgl M=175560 patterns=144 dead17=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+k=57 gsplit M=351120 patterns=192 dead17=0 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=0
+
+# realized patterns: 1650 ; dead_17: 0 (flag 0) ; alive_17: 1650
+# D17 predicate (killer ∨ collision) vs truth: 1650 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 1650 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 1650 OK, 0 FALSE-POSITIVE, 0 MISS ; FP j-classes: j17(0/1/deep): 0/0/0
+# refined ⟹ dead (W17): 0 OK, 0 VIOLATIONS
+# blocking rules B17 vs brute force: 32146 OK, 0 VIOLATIONS
+# construction: alive 1650 OK / 0 FAIL ; non-flag dead: local-fail 0, verification-fail 0 (collision deaths 0, non-flag collision 0, non-flag killer-only 0)
+# killers: A-type 0, B-type 0 ; structure OK 0 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:0 s17:0
+# B-type killers by k: NONE
+# collisions: 3:0 (total 0; non-flag  = 0)
+# witnesses: 0 OK, 0 VIOLATIONS (allowed {2,3,17})
+# monotonicity: 
+# dead4 regression (k<=50 rows so far): 0
+# transfer (17): A:1650
+# witness distribution: 
