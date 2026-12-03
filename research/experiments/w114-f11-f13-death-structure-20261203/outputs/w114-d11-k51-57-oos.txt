@@ -1,0 +1,34 @@
+# w114 Theorem D11: dead_11 <=> killer_11 ∨ collision_11 (odd prime f: NO flag — x^f ≡ -1 solvable everywhere relevant)
+# block primes {} (2-part only), slack {11} (depth 2, NOT block: image_11(11) > 1 class), conflicts {3,23}, B-type POSSIBLE (v2(11-1) > 0)
+# refined form: tw11s (pin-aware: j=111 ∧ v_11(m)=2 ∧ σ=ε_11) ∨ tw3c (A3 ∧ nsA3 off ∧ 3|k) ∨ tw23c (A23 ∧ nsA23 off ∧ 23|k)
+# naive form replaces tw11s by A_121-off — naive-exactness φ(11^2) | 11 fails, so FPs predicted iff 121 ∈ sD realizable
+
+k=51 npgl M=124950 patterns=54 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=51 gsplit M=249900 patterns=108 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=52 npgl M=66300 patterns=72 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=52 gsplit M=132600 patterns=144 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=53 npgl M=140556 patterns=48 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=53 gsplit M=281112 patterns=72 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=54 npgl M=74412 patterns=48 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=54 gsplit M=148824 patterns=72 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=55 npgl M=157410 patterns=72 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=55 gsplit M=314820 patterns=144 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=56 npgl M=83160 patterns=192 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=56 gsplit M=166320 patterns=288 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=57 npgl M=175560 patterns=144 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=57 gsplit M=351120 patterns=192 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+
+# realized patterns: 1650 ; dead_11: 0 ; alive_11: 1650
+# D11 predicate (killer ∨ collision) vs truth: 1650 OK, 0 VIOLATIONS
+# refined form (tw11s pin-aware ∨ tw3c ∨ tw23c) vs truth: 1650 OK, 0 VIOLATIONS
+# naive form (tw11s -> A_121 off) vs truth: 1650 OK, 0 FALSE-POSITIVE, 0 MISS ; FP cls j=0:0 j=1:0 j>=2:0
+# W11 (refined ⟹ dead): 0 OK, 0 VIOLATIONS
+# blocking rules B11 vs brute force: 32146 OK, 0 VIOLATIONS
+# construction: alive 1650 OK / 0 FAIL ; dead: local-fail 0 (collision expected), verification-fail 0 (killer expected)
+# collision deaths: 3-collision 0, P-collision 0 ; collision-vs-localfail cross-check: MATCH
+# killers: A-type 0, B-type 0 (B predicted POSSIBLE: v2(11-1) > 0) ; structure: slack-source 0, pinned-only 0 (P5 predicts 0), fail 0
+# witnesses: 0 OK, 0 VIOLATIONS (allowed set {2,3,11,23})
+# transfer (f4,11): AA:156 DA:1494
+# witness distribution: 
+(node:355) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
