@@ -1,0 +1,314 @@
+{
+ "positive_control": {
+  "witness": "..\\w37-k53-20261202\\independent_audit101\\audit_movoid_q7_m2_verified.json",
+  "size": 100,
+  "iso_profile": {
+   "2": 400
+  },
+  "polar_profile": {
+   "0": 388,
+   "2": 578,
+   "3": 548,
+   "4": 388,
+   "1": 548
+  },
+  "complement_size": 300,
+  "complement_iso_profile": {
+   "6": 400
+  },
+  "PASS_2_per_line_on_all_400": true
+ },
+ "union_with_quadric": {
+  "family": "O u (quadric surface), O = verified 2-ovoid, 20,000 random quadrics",
+  "n_samples": 20000,
+  "size_min": 104,
+  "size_max": 184,
+  "size_histogram": {
+   "104": 1,
+   "105": 6,
+   "106": 6,
+   "107": 5,
+   "108": 2,
+   "126": 2,
+   "127": 3,
+   "128": 7,
+   "129": 25,
+   "130": 47,
+   "131": 78,
+   "132": 201,
+   "133": 342,
+   "134": 546,
+   "135": 746,
+   "136": 1005,
+   "137": 1131,
+   "138": 1248,
+   "139": 1316,
+   "140": 1112,
+   "141": 1021,
+   "142": 897,
+   "143": 854,
+   "144": 925,
+   "145": 1034,
+   "146": 1133,
+   "147": 1203,
+   "148": 1207,
+   "149": 1051,
+   "150": 940,
+   "151": 715,
+   "152": 516,
+   "153": 276,
+   "154": 179,
+   "155": 93,
+   "156": 38,
+   "157": 37,
+   "158": 10,
+   "160": 2,
+   "175": 3,
+   "176": 12,
+   "177": 2,
+   "178": 3,
+   "181": 2,
+   "182": 5,
+   "183": 9,
+   "184": 4
+  },
+  "n_samples_with_O_and_Q_disjoint": 2,
+  "n_candidates_with_150_points": 940,
+  "profiles_of_150_point_sets": [
+   {
+    "min": 2,
+    "max": 8,
+    "hist": {
+     "2": 139,
+     "3": 130,
+     "4": 129,
+     "8": 2
+    },
+    "bad_lines": 270,
+    "is_3ovoid": false
+   },
+   {
+    "min": 2,
+    "max": 8,
+    "hist": {
+     "2": 142,
+     "3": 132,
+     "4": 122,
+     "8": 4
+    },
+    "bad_lines": 268,
+    "is_3ovoid": false
+   },
+   {
+    "min": 2,
+    "max": 4,
+    "hist": {
+     "2": 148,
+     "3": 104,
+     "4": 148
+    },
+    "bad_lines": 296,
+    "is_3ovoid": false
+   },
+   {
+    "min": 2,
+    "max": 8,
+    "hist": {
+     "2": 140,
+     "3": 128,
+     "4": 130,
+     "8": 2
+    },
+    "bad_lines": 272,
+    "is_3ovoid": false
+   },
+   {
+    "min": 2,
+    "max": 8,
+    "hist": {
+     "2": 137,
+     "3": 138,
+     "4": 122,
+     "8": 3
+    },
+    "bad_lines": 262,
+    "is_3ovoid": false
+   },
+   {
+    "min": 2,
+    "max": 8,
+    "hist": {
+     "2": 142,
+     "3": 124,
+     "4": 132,
+     "8": 2
+    },
+    "bad_lines": 276,
+    "is_3ovoid": false
+   },
+   {
+    "min": 2,
+    "max": 8,
+    "hist": {
+     "2": 146,
+     "3": 120,
+     "4": 131,
+     "8": 3
+    },
+    "bad_lines": 280,
+    "is_3ovoid": false
+   },
+   {
+    "min": 2,
+    "max": 4,
+    "hist": {
+     "2": 132,
+     "3": 136,
+     "4": 132
+    },
+    "bad_lines": 264,
+    "is_3ovoid": false
+   },
+   {
+    "min": 2,
+    "max": 8,
+    "hist": {
+     "2": 144,
+     "3": 120,
+     "4": 134,
+     "8": 2
+    },
+    "bad_lines": 280,
+    "is_3ovoid": false
+   },
+   {
+    "min": 2,
+    "max": 8,
+    "hist": {
+     "2": 145,
+     "3": 122,
+     "4": 130,
+     "8": 3
+    },
+    "bad_lines": 278,
+    "is_3ovoid": false
+   }
+  ],
+  "best_overall": {
+   "size": 150,
+   "bad_lines": 248,
+   "profile": {
+    "min": 2,
+    "max": 8,
+    "hist": {
+     "2": 132,
+     "3": 152,
+     "4": 112,
+     "8": 4
+    },
+    "bad_lines": 248,
+    "is_3ovoid": false
+   }
+  },
+  "best_overall_has_150_points": true
+ },
+ "fit_2ovoid_quartic": {
+  "degree": 4,
+  "n_coefficients": 35,
+  "restarts": 40,
+  "steps_per_restart": 1200,
+  "best_matching_points_out_of_400": 255,
+  "size_of_best_set": 157,
+  "target_size": 100,
+  "profile_of_best_set": {
+   "min": 0,
+   "max": 8,
+   "hist": {
+    "0": 14,
+    "1": 32,
+    "2": 84,
+    "3": 105,
+    "4": 99,
+    "5": 53,
+    "6": 12,
+    "8": 1
+   },
+   "bad_lines": 295,
+   "is_3ovoid": false
+  },
+  "coefficients": [
+   3,
+   2,
+   1,
+   6,
+   1,
+   4,
+   5,
+   6,
+   1,
+   4,
+   0,
+   4,
+   2,
+   4,
+   4,
+   5,
+   3,
+   5,
+   1,
+   4,
+   3,
+   0,
+   2,
+   2,
+   6,
+   2,
+   3,
+   0,
+   5,
+   4,
+   6,
+   2,
+   3,
+   4,
+   1
+  ]
+ },
+ "fit_2ovoid_quadratic": {
+  "degree": 2,
+  "n_coefficients": 10,
+  "restarts": 120,
+  "steps_per_restart": 800,
+  "best_matching_points_out_of_400": 263,
+  "size_of_best_set": 147,
+  "target_size": 100,
+  "profile_of_best_set": {
+   "min": 0,
+   "max": 7,
+   "hist": {
+    "0": 61,
+    "3": 189,
+    "4": 147,
+    "7": 3
+   },
+   "bad_lines": 211,
+   "is_3ovoid": false
+  },
+  "coefficients": [
+   6,
+   4,
+   0,
+   1,
+   1,
+   5,
+   1,
+   1,
+   4,
+   4
+  ]
+ },
+ "verdict": {
+  "2_ovoid_union": "dead route: a 3-ovoid containing a 2-ovoid would force an ovoid of W(3,7), which does not exist for q odd (Thas); moreover no algebraic family scanned in 02-04 produces a set of 50 points, so 'O u algebraic set' never has 150 points.  20,000 sampled unions O u Q never give 3 on all 400 isotropic lines.",
+  "expressiveness": "the character ansatz cannot even reproduce the known 2-ovoid: hill climbing over all quartics matches at most the recorded number of points out of 400."
+ }
+}

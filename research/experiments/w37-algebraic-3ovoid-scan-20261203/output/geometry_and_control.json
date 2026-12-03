@@ -1,0 +1,48 @@
+{
+ "n_points": 400,
+ "n_iso_lines": 400,
+ "n_polar_lines": 2450,
+ "n_lines_total": 2850,
+ "iso_line_sizes": [
+  8
+ ],
+ "iso_lines_per_point": [
+  8
+ ],
+ "n_hyperplanes": 400,
+ "hyperplane_sizes": [
+  57
+ ],
+ "planes_per_point": [
+  57
+ ],
+ "chi_table": {
+  "0": 0,
+  "1": 1,
+  "2": 1,
+  "3": -1,
+  "4": 1,
+  "5": -1,
+  "6": -1
+ },
+ "OK_400_400_2450": true,
+ "positive_control": {
+  "witness": "..\\w37-k53-20261202\\independent_audit101\\audit_movoid_q7_m2_verified.json",
+  "size": 100,
+  "iso_profile": {
+   "2": 400
+  },
+  "polar_profile": {
+   "0": 388,
+   "2": 578,
+   "3": 548,
+   "4": 388,
+   "1": 548
+  },
+  "complement_size": 300,
+  "complement_iso_profile": {
+   "6": 400
+  },
+  "PASS_2_per_line_on_all_400": true
+ }
+}
