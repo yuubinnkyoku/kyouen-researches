@@ -87,6 +87,18 @@ equitable partition はどれも盲目で、対称性路線は閉鎖済み。`K1
 （`x ≡ 3/8` は `8·3/8 = 3 ≤ 6` で全カットを満たし、LP 値は `|S| = 150` のまま）。つまりこれは
 緩和の分離カットではなく、**組合せ探索のための非線形な行ごとの枝刈り**としてのみ価値がある。
 
+## 4c. 生成物パイプラインは既に停止している（次回の最優先）
+
+`tools/knowledge/build.py` は `checked()` の error が 1 件でもあると `SystemExit` する。現在の
+corpus は **1,318 errors**（既存の古い項目群: `unknown artifact role` 288、
+`missing source/runner path` 225、`unknown relation target` 153、`unknown topic` 75 など）なので
+build.py は一度も走らず、`research/knowledge/generated/index.md` は **K0894 で止まったまま**
+（K15xx が 1 件も載っていない）。今回 `K1579` も generated には現れない。
+
+今回のスコープ外（1,300 件の修復は別作業）だが、AGENTS.md の「生成物を再生成して
+`git diff --exit-code` で確認する」という手順が現状では**実行不能**であることは記録しておく。
+次の優先候補は、古い K 項目の front matter を機械的に正規化して build.py を通すこと。
+
 ## 5. 次にやること
 
 - `m=3` を決めるには極線側で **3 本目に独立な非線形条件**が要る。候補: 極線対の「混合部」の
