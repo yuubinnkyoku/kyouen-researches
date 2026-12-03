@@ -1,0 +1,90 @@
+---
+id: K1564
+title: "k=4..7 素数準多項式の類別記号導出と最小周期の厳密確定（N^PGL: 3/60/60/105・N^PSL=G_split: 24/120/120/420・全約数 witness 付き類間比較）+ k=8/9 の独立実装による K1562 再現（168/336/504/1008・distinct 16/24/24・24/32/32 完全一致）+ K1563 の C24 定数の類解析経由再導出（2 pipeline 交叉検証）"
+kind: proposition
+status: proved
+topics: [pgl2-psl2-combinatorics, orbit-counting, quasi-polynomial, verification]
+aliases: [w88b, k4567-period-minimality]
+relations:
+  - type: extends
+    target: K1560
+    note: "K1560 定理A（一般 k の Burnside/twisted-Burnside 単一和閉形式）を記号構成の engine として k=4..7 に適用。類別の指示関数が各剰余類で定数になることから類別有理係数多項式 Q_r を BigInt 恒等演算で構成（分子の q³−q による剰余が次数 ≤2・Dirichlet により無限個の素数で消えることを示し剰余 0 を機械 assert）。modulus の全約数について類間比較で最小周期を確定。"
+  - type: related
+    target: K1562
+    note: "k=8/9 は本項の独立実装（w88b.js）で再現: 周期 168/336・504/1008、distinct 多項式 16/24/24・24/32/32、witness 付き全約数 block、323,652 評価の全素数照合がすべて K1562 と一致。数学的 engine は同一（K1560 定理A）だが記号構成・Frac 演算・witness 探索は別実装。"
+  - type: related
+    target: K1563
+    note: "k=4 で記号経路（類解析 Burnside）が K1563 の指標和経路の C24 定数 c={1:23,5:−5,7:17,11:−11,13:11,17:7,19:5,23:1} を 8 類完全再現。G_split(4) 周期 24 の最小性も witness 法で再確定。2 つの独立 pipeline の交叉検証。"
+  - type: related
+    target: K1555
+    note: "k=7: N_7^PSL の類別多項式は mod 420 の 96 互素類で 16 distinct、最小周期 420（witness 付き）。K1555 の閉形式（q≡1 mod 4 全分裂など）と整合。"
+  - type: related
+    target: K1556
+    note: "k=5: N^PGL 最小周期 60・N^PSL=G_split 120（witness 付き）。K1556 のトリコトミー構造の準多項式側の補完。"
+  - type: related
+    target: K1557
+    note: "k=6: N^PGL 最小周期 60・N^PSL=G_split 120（witness 付き）。d=6 項の merge（φ(6)/2=1・j=1 で split/ns が多項式として一致し素数 q>3 は必ず q≡±1 mod 6）により 6 は周期に寄与しない。"
+artifacts:
+  - path: research/experiments/w88b-k4567-period-20261203/proof.md
+    role: proof
+    note: "§0 設定（K1560 定理A・素数では parabolic 消滅）・§1 類別多項式性補題 L（Dirichlet による剰余消滅・整除 assert）・§2 定理P′（最小周期表・witness 法の証明・k=7 NPGL の parity vacuity 解析）・§3 構造メモ（d=2 無条件・d=3 の mod 3・d=4/d=6 merge・NPGL modulus 予測則・N^PSL=G_split 周期一致・C24 再現）・§4 検証 5 系統・§5 限界。"
+  - path: research/experiments/w88b-k4567-period-20261203/w88b.js
+    role: verifier
+    note: "6 モード（self/periods/witnesses/validate/dump/tables）。BigInt Frac 多項式演算・類別構成・全約数 witness 探索・全素数照合。k=4 の self モードが C24 制御（実装バグ cntNs 符号を検出）。"
+  - path: research/experiments/w88b-k4567-period-20261203/outputs/witnesses-full.txt
+    role: data
+    note: "全 (k,関数,約数T) の witness 全記録。非 vacuous 真の約数 293 個すべて block・k=7 NPGL T=105 は parity vacuous と明示。"
+  - path: research/experiments/w88b-k4567-period-20261203/outputs/validate-200000.txt
+    role: data
+    note: "4<q≤2×10⁵ 全素数 × k∈{4..9} × 3量 = 323,652 評価、w87 closedCounts と不一致 0。"
+  - path: research/experiments/w88b-k4567-period-20261203/outputs/class-polys-k4-k9.json
+    role: data
+    note: "全類多項式の機械可読ダンプ（k=4..9・6量・全互素類）。"
+  - path: research/experiments/w88b-k4567-period-20261203/outputs/census-k4567.txt
+    role: data
+    note: "census 鎖: k=4..7 × q∈{11,13,17,19} 16体、全列挙軌道数 = 閉形式 = 記号多項式。"
+  - path: research/experiments/w88b-k4567-period-20261203/outputs/census-crosscheck.txt
+    role: data
+    note: "census 鎖: k=8/9 × q∈{11,13} 4体。"
+  - path: research/log/2026-12-03-w88b-k4567-period.md
+    role: log
+scope: "素数 q > k ≥ 4 に限る。PGL(2,q)/PSL(2,q) の P¹(F_q) k点部分集合軌道数・分裂軌道数の、素数上の準多項式としての類別多項式・最小周期・distinct 数。素数冪 q=p^f は含まない。"
+evidence: "全称主張（q>k 素数）は記号導出: 類別有理係数多項式を BigInt 恒等演算で構成し、q³−q による整除（剰余 0 assert）と最小周期（modulus 全約数の類間比較・非 vacuous 293 個すべて witness 対で block）を直接証明。実装検証 5 系統: k=4 C24 制御（K1563 定数完全再現）・323,652 全素数評価が w87 独立整数実装と一致・census 全列挙 20 体（k=4..9）3 経路一致・witness 全記録・整除 assert。k=8/9 は K1562 の別実装による再現。"
+---
+
+# k=4..7 類別準多項式の記号導出と最小周期(+ k=8/9 独立再現)
+
+## 命題
+
+素数 q > k、k ∈ {4,...,7} とする。K1560 定理A から、
+M_pgl = lcm{d ≤ k : d の split/ns 項が存在}、M_psl = 2·M_pgl の互素類 r ごとに
+有理係数多項式 Q_r が確定し、すべての素数 q ≡ r (mod M), q > k で
+f(q) = Q_r(q) が厳密に成立する(f ∈ {N^PGL, N^PSL, G_split})。
+modulus の全約数についての類間比較により、**最小周期**は:
+
+1. **N^PGL**: k=4 で **3**(12 類→2 distinct)、k=5,6 で **60**(16 類→8 distinct)、
+   k=7 で **105**(48 類→8 distinct; parity 備考あり)。
+2. **N^PSL = G_split**(両者とも): k=4 で **24**、k=5,6 で **120**、k=7 で **420**。
+   distinct 多項式は 8/12/12/16 個。
+3. **k=7 NPGL の備考**: 105 = 210/2 は「素数はすべて奇」による parity 同一視で
+   成立する真の周期(比較対となる互素類対が存在せず vacuous)。
+   210 の偶約数はすべて実 witness で block。意味的な主張は
+   「NPGL(7,q) は q mod 105 でちょうど決まる」。
+4. **k=8/9 の再現(K1562 一致)**: NPGL 168/504、N^PSL=G_split 336/1008、
+   distinct 16/24/24・24/32/32、全約数 witness block。
+5. **交叉検証**: k=4 で記号経路が K1563 の C24 定数・N^PSL 形を完全再現
+   (類解析 Burnside と Jacobi/指標和の 2 pipeline 交叉検証)。
+
+## 現在の根拠と限界
+
+- 記号導出(K1560 定理A + 類別指示関数の定数性 + Dirichlet による剰余消滅)
+  が全称主張の根拠。剰余消滅の議論: 分子 = Q_r·(q³−q) + R_r(deg ≤ 2)、
+  R_r(q)/(q³−q) ∈ (1/D)Z かつ |R_r(q)/(q³−q)| < 1/D(大きな q)ゆえ
+  類 r の無限個の素数で R_r(q)=0、多項式として R_r ≡ 0。
+- 検証 5 系統すべて ALL OK(C24 制御・323,652 全素数評価・census 20 体・
+  witness 293 件全記録・整除 assert)。
+- 限界: 素数のみ(素数冪は K1560 と同様に残課題)。最小周期は modulus の
+  約数族の中での規約。構造メモ(d=4/d=6 merge・NPGL modulus 予測則)は
+  k=4..9 で検証した観察であり一般 k の定理としては主張しない。
+- 標準盤 11×11・19 roots・closure class は全時点 UNKNOWN・verdict 不消費。
+  check.py/build.py は sandbox に repo 作業コピーがなく未実行(慣例的開示)。
