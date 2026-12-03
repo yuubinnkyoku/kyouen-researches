@@ -40,7 +40,8 @@ G_split(6,q) の型別全称分解と N_V4A/N_V4B/N_V4M/N_C2s/N_C2n/N_C2u
 ## 実行記録
 
 - **levelA**（`outputs/w84_levelA.txt`）: 全素数冪 q ≤ 100000
-  （9700 体）を 757ms で PASS。整数性・非負性（N_V4A/B/M,
+  （9700 体）を 757ms で PASS（アーティファットは同日の再実行
+  741ms、全 assert 再確認済み）。整数性・非負性（N_V4A/B/M,
   N_C2s/n/u, N_T1, S3 類別）・G_split 型和 = Burnside 差・E5・
   E6sp・E6ns・補対称性 N_6 = N_{q−5}。
 - **census**（`outputs/w84_census.json`）: 19 体
