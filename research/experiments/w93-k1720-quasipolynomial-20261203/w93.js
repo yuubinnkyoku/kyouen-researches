@@ -1,0 +1,527 @@
+'use strict';
+// w93.js — k=17..20 prime quasipolynomials: same machinery as w91/K1566
+// extended to k=17, 18, 19, 20, settling the K1564 Lemma-M equality
+// conjecture through k=20 and converting the w92/K1567 pattern-theory
+// predictions (conditional on injectivity + the d=k merge) into
+// machine-verified results.
+// Key predictions under test (w92/K1567):
+//   NPGL(17)=4080, NPGL(18)=2448, NPGL(19)=2907 (L(19)=5814=2 mod 4, the
+//   FOURTH parity case after k=7/11/15), NPGL(20)=3420;
+//   GSPLIT=NPSL = 2L = 8160/4896/11628/6840;
+//   collapse NPGL 32/32/12/36, GSPLIT 40/40/24/72.
+// Also machine-verifies the K1560 Theorem-B full-split criterion for
+// k=17 (32|p-1) and k=19 (4|p-1) on all primes p < 200000 — regions NOT
+// covered by w87g's k=3..13 sweep — and Lemma E for the even k=18/20.
+//
+// Modes (run(mode)):
+//   derive   per-class symbolic polynomial tables for k=17..20,
+//            term quotients, minimal-period analysis (all divisors of
+//            M(k), full-fiber witnesses), distinct-polynomial
+//            enumeration, full-split check (Theorem B / Lemma E)
+//   verify   cross-check against the w87 integer implementation on all
+//            primes p < 200000 (per-k min prime 19/19/23/23), plus
+//            period re-assertions. No published representative values
+//            exist for k=17..20 (K1560 published k<=13 only), so the
+//            integer sweep is the anchor.
+//
+// Arithmetic: BigInt throughout. No I/O; run() returns a log string.
+//
+// ==================== Part A: w87.js verbatim (reference) ====================
+// Transcribed verbatim from research/experiments/w87-k89-burnside-20261203/w87.js
+// (closedNumerators / closedCounts / sieve). Independent integer implementation
+// of the K1541/K1542/K1560 class-analysis closed forms, used by `verify` as the
+// reference the symbolic engine is checked against.
+
+// PHI extended from w87.js (which stopped at d=9 because k <= 9 there):
+// phi(10)=4, phi(11)=10, phi(12)=4, phi(13)=12 added for the k=10..13 sweep (w90), phi(14)=6, phi(15)=8, phi(16)=8 for the k=14..16 sweep (w91), phi(17)=16, phi(18)=6, phi(19)=18, phi(20)=8 for the k=17..20 sweep (w93).
+const PHI = { 2: 1n, 3: 2n, 4: 2n, 5: 4n, 6: 2n, 7: 6n, 8: 4n, 9: 6n, 10: 4n, 11: 10n, 12: 4n, 13: 12n, 14: 6n, 15: 8n, 16: 8n, 17: 16n, 18: 6n, 19: 18n, 20: 8n };
+
+function binomB(n, r) { // n BigInt, r BigInt
+  if (r < 0n || r > n) return 0n;
+  if (r === 0n) return 1n;
+  let num = 1n, den = 1n;
+  for (let i = 0n; i < r; i++) { num *= (n - i); den *= (i + 1n); }
+  return num / den;
+}
+
+function closedNumerators(q, k, p) {
+  const Q = BigInt(q), K = BigInt(k), qm1 = Q - 1n, qp1 = Q + 1n;
+  // parabolic Fix_k
+  let fixPar = 0n;
+  const qp = Q / BigInt(p);
+  for (let b = 0n; b <= 1n; b++) {
+    const rem = K - b;
+    if (rem >= 0n && rem % BigInt(p) === 0n) fixPar += binomB(1n, b) * binomB(qp, rem / BigInt(p));
+  }
+  const fixSplit = (d) => {
+    const D = BigInt(d), m = qm1 / D; let s = 0n;
+    for (let b = 0n; b <= 2n; b++) {
+      const rem = K - b;
+      if (rem >= 0n && rem % D === 0n) s += binomB(2n, b) * binomB(m, rem / D);
+    }
+    return s;
+  };
+  const fixNs = (d) => (K % BigInt(d) === 0n) ? binomB(qp1 / BigInt(d), K / BigInt(d)) : 0n;
+  const cntSplit = (d) => d === 2 ? Q * qp1 / 2n : (PHI[d] / 2n) * Q * qp1;
+  const cntNs = (d) => d === 2 ? Q * qm1 / 2n : (PHI[d] / 2n) * Q * qm1;
+  let pgl = binomB(qp1, K) + (Q * Q - 1n) * fixPar; // identity + parabolics
+  let pslPart = pgl; // identity + all unipotents are in PSL
+  for (let d = 2; d <= k; d++) {
+    if ((q - 1) % d === 0) {
+      const t = cntSplit(d) * fixSplit(d);
+      pgl += t;
+      if (q % 2 === 1) { if (((q - 1) / 2) % d === 0) pslPart += t; }
+    }
+    if ((q + 1) % d === 0) {
+      const t = cntNs(d) * fixNs(d);
+      pgl += t;
+      if (q % 2 === 1) { if (((q + 1) / 2) % d === 0) pslPart += t; }
+    }
+  }
+  if (q % 2 === 0) pslPart = pgl; // PSL = PGL
+  return { pgl, pslPart };
+}
+
+function closedCounts(q, k, p) {
+  const Q = BigInt(q), G = Q * Q * Q - Q;
+  const { pgl, pslPart } = closedNumerators(q, k, p);
+  if (pgl % G !== 0n) return { fail: 'PGL numerator not divisible', pgl, G };
+  const nPGL = pgl / G;
+  if (q % 2 === 0) return { nPGL, nPSL: nPGL, gsplit: 0n, pgl, pslPart, G };
+  if ((2n * pslPart) % G !== 0n) return { fail: 'PSL numerator not divisible', pslPart, G };
+  const nPSL = (2n * pslPart) / G;
+  const tw = 2n * pslPart - pgl;
+  if (tw % G !== 0n) return { fail: 'twisted numerator not divisible', tw, G };
+  return { nPGL, nPSL, gsplit: tw / G, pgl, pslPart, G };
+}
+
+function sieve(limit) {
+  const composite = new Uint8Array(limit + 1);
+  const primes = [];
+  for (let i = 2; i <= limit; i++) {
+    if (!composite[i]) { primes.push(i); for (let j = i * i; j <= limit; j += i) composite[j] = 1; }
+  }
+  return primes;
+}
+function gcdB(a, b) { a = a < 0n ? -a : a; b = b < 0n ? -b : b; while (b) { const t = a % b; a = b; b = t; } return a; }
+function fr(n, d = 1n) { if (typeof n === 'number') n = BigInt(n); if (typeof d === 'number') d = BigInt(d);
+  if (d < 0n) { n = -n; d = -d; } const g = gcdB(n, d) || 1n; return { n: n / g, d: d / g }; }
+const F0 = fr(0n), F1 = fr(1n);
+function fAdd(a, b) { return fr(a.n * b.d + b.n * a.d, a.d * b.d); }
+function fSub(a, b) { return fr(a.n * b.d - b.n * a.d, a.d * b.d); }
+function fMul(a, b) { return fr(a.n * b.n, a.d * b.d); }
+function fToInt(a, what) { if (a.d !== 1n) throw new Error('non-integer ' + what + ' = ' + a.n + '/' + a.d); return a.n; }
+function fEq(a, b) { return a.n === b.n && a.d === b.d; }
+
+// =====================================================================
+// w88 NEW: elementary per-class derivation of the K1559 Corollary D
+// collapse for primes p >= 7 (the open task noted in K1559's limits:
+// "c12 の 4 値の初等的導出" and "3 次部分の類間共通性").
+//
+// Method: exact rational-polynomial arithmetic. For each residue class
+// r = p mod 120 (32 classes, gcd(r,120)=1) every divisibility condition
+// and every sign in the universal closed forms resolves to a constant,
+// and every term becomes an explicit rational polynomial in p. Two
+// independent symbolic routes are computed and asserted equal:
+//   route 1 (twisted, K1559):  N_T1 = G_split - splitSum
+//   route 2 (residual, K1558): N_T1 = NPGL  - residSum
+// The published integer implementation typeCounts6() (verbatim from
+// w86.js = the published w84/K1541/K1553 formulas) is the numeric
+// reference: every symbolic polynomial is additionally evaluated at
+// real primes of each class and compared term-by-term.
+//
+// Results (all asserted, see derive mode):
+//   * N_T1 is a cubic polynomial on each of the 32 classes,
+//   * the cubic part (p^3 - 24p^2 + 201p)/720 is UNIVERSAL (all 32
+//     classes share it exactly),
+//   * the constant is -c/360 with
+//       c = 312 + 45*(-1|p) + 20*(-3|p) + 72*[5 | p-1],
+//     reproducing c12 = {1:377, 5:337, 7:287, 11:247} (K1559) and
+//     giving the elementary closed form for the four values,
+//   * the polynomial depends only on (p mod 12, p mod 5) -- the
+//     p mod 8 sensitive constants cancel between G_split and
+//     splitSum (pair table in detail mode).
+//
+// Modes:
+//   node w88.js derive    per-class symbolic derivation + all checks
+//   node w88.js detail    worked example (class 1) + mod-8 pair table
+// =====================================================================
+
+function fDiv(a, b) { if (b.n === 0n) throw new Error('div0'); return fr(a.n * b.d, a.d * b.n); }
+function gcdInt(a, b) { while (b) { const t = a % b; a = b; b = t; } return a; }
+function fI(n) { return fr(BigInt(n)); }
+function fmtFr(c) { return c.d === 1n ? c.n.toString() : c.n + '/' + c.d; }
+const H12 = fr(1n, 2n), H13 = fr(1n, 3n), H14 = fr(1n, 4n), H16 = fr(1n, 6n), H112 = fr(1n, 12n);
+
+// ---------------- rational polynomials { c: Frac[] }, c[i] = coeff of p^i ----------------
+function polyTrim(c) { const a = c.slice(); while (a.length && a[a.length - 1].n === 0n) a.pop(); return a; }
+function polyC(f) { return { c: polyTrim([f]) }; }
+function polyP() { return { c: [F0, F1] }; }
+function polyAdd(a, b) { const n = Math.max(a.c.length, b.c.length); const c = [];
+  for (let i = 0; i < n; i++) c.push(fAdd(a.c[i] || F0, b.c[i] || F0)); return { c: polyTrim(c) }; }
+function polyNeg(a) { return { c: polyTrim(a.c.map(x => fr(-x.n, x.d))) }; }
+function polySub(a, b) { return polyAdd(a, polyNeg(b)); }
+function polyMul(a, b) { if (!a.c.length || !b.c.length) return { c: [] };
+  const c = new Array(a.c.length + b.c.length - 1).fill(F0);
+  for (let i = 0; i < a.c.length; i++) { if (a.c[i].n === 0n) continue;
+    for (let j = 0; j < b.c.length; j++) c[i + j] = fAdd(c[i + j], fMul(a.c[i], b.c[j])); }
+  return { c: polyTrim(c) }; }
+function polyScale(a, f) { return polyMul(a, polyC(f)); }
+function polyEval(a, p) { let r = F0;
+  for (let i = a.c.length - 1; i >= 0; i--) r = fAdd(fMul(r, fr(BigInt(p))), a.c[i]); return r; }
+function polyEq(a, b) { const n = Math.max(a.c.length, b.c.length);
+  for (let i = 0; i < n; i++) if (!fEq(a.c[i] || F0, b.c[i] || F0)) return false; return true; }
+function polyDivExact(a, b, what) {
+  const B = polyTrim(b.c);
+  if (!B.length) throw new Error('polyDiv by zero ' + what);
+  if (!a.c.length) return { c: [] };
+  const R = a.c.slice();
+  const q = new Array(Math.max(1, a.c.length - B.length + 1)).fill(F0);
+  let deg = R.length;
+  for (;;) { while (deg > 0 && R[deg - 1].n === 0n) deg--;
+    if (deg < B.length) break;
+    const t = fDiv(R[deg - 1], B[B.length - 1]);
+    const k = deg - B.length;
+    q[k] = fAdd(q[k], t);
+    for (let i = 0; i < B.length; i++) R[k + i] = fSub(R[k + i] || F0, fMul(t, B[i])); }
+  for (let i = 0; i < deg; i++) if (R[i].n !== 0n)
+    throw new Error('polyDiv remainder != 0 in ' + what);
+  return { c: polyTrim(q) }; }
+function linPoly(a, b) { return { c: polyTrim([b, a]) }; }
+function fallingFact(a, b, k) { // C(a*p + b, k), exact rational polynomial
+  let r = polyC(F1);
+  for (let i = 0; i < k; i++) r = polyMul(r, linPoly(a, fr(b.n - BigInt(i) * b.d, b.d)));
+  let kf = F1; for (let i = 2; i <= k; i++) kf = fMul(kf, fr(BigInt(i)));
+  return polyScale(r, fDiv(F1, kf)); }
+function fmtPoly(a) { // human-readable
+  if (!a.c.length) return '0';
+  const parts = [];
+  for (let i = a.c.length - 1; i >= 0; i--) { const f = a.c[i]; if (f.n === 0n) continue;
+    const co = (f.d === 1n ? f.n.toString() : f.n + '/' + f.d);
+    parts.push(co + (i === 0 ? '' : i === 1 ? '*p' : '*p^' + i)); }
+  return parts.join(' + ').replace(/\+ -/g, '- '); }
+
+// ==================== Part C: w91 NEW (k=14..16 prime quasipolynomials) ====================
+// Same construction as w91/K1566 (Part C there), extended to k=17..20.
+// Partition tables generated from the universal Fix_k rule
+// (ad + b = k, b in {0,1,2}; ns only for d | k) — the same rule verified
+// against all published tables in w92/K1567. Moduli M(k) = 2L(k).
+// The w92/K1567 pattern theory predicts NPGL(19) minimal divisor-period
+// 2907 (L(19) = 5814 = 2 mod 4, the fourth parity case).
+
+const PHI2 = { 3: 1n, 4: 1n, 5: 2n, 6: 1n, 7: 3n, 8: 2n, 9: 3n, 10: 2n, 11: 5n, 12: 2n, 13: 6n, 14: 3n, 15: 4n, 16: 4n, 17: 8n, 18: 3n, 19: 9n, 20: 4n }; // phi(d)/2, d >= 3
+const F2 = fr(2n);
+
+// k=17: split d in {2,3,4,5,8,15,16,17}, ns d in {17}
+// k=18: split d in {2,3,4,6,8,9,16,17,18}, ns d in {2,3,6,9,18}
+// k=19: split d in {2,3,6,9,17,18,19}, ns d in {19}
+// k=20: split d in {2,3,4,5,6,9,10,18,19,20}, ns d in {2,4,5,10,20}
+const TAB = {
+  17: {
+    split: { 2: [[8, 1]], 3: [[5, 2]], 4: [[4, 1]], 5: [[3, 2]], 8: [[2, 1]], 15: [[1, 2]], 16: [[1, 1]], 17: [[1, 0]] },
+    ns:    { 17: [[1, 0]] }
+  },
+  18: {
+    split: { 2: [[9, 0], [8, 2]], 3: [[6, 0]], 4: [[4, 2]], 6: [[3, 0]], 8: [[2, 2]], 9: [[2, 0]], 16: [[1, 2]], 17: [[1, 1]], 18: [[1, 0]] },
+    ns:    { 2: [[9, 0]], 3: [[6, 0]], 6: [[3, 0]], 9: [[2, 0]], 18: [[1, 0]] }
+  },
+  19: {
+    split: { 2: [[9, 1]], 3: [[6, 1]], 6: [[3, 1]], 9: [[2, 1]], 17: [[1, 2]], 18: [[1, 1]], 19: [[1, 0]] },
+    ns:    { 19: [[1, 0]] }
+  },
+  20: {
+    split: { 2: [[10, 0], [9, 2]], 3: [[6, 2]], 4: [[5, 0]], 5: [[4, 0]], 6: [[3, 2]], 9: [[2, 2]], 10: [[2, 0]], 18: [[1, 2]], 19: [[1, 1]], 20: [[1, 0]] },
+    ns:    { 2: [[10, 0]], 4: [[5, 0]], 5: [[4, 0]], 10: [[2, 0]], 20: [[1, 0]] }
+  }
+};
+const MOD = { 17: 8160, 18: 4896, 19: 11628, 20: 6840 };
+const MINP = { 17: 19, 18: 19, 19: 23, 20: 23 };
+// K1560 Theorem B: full split iff 2^(v2(k-1)+1) | p-1 (k=17: 32, k=19: 4); Lemma E: even k never.
+const FSCRIT = { 17: 32, 18: 0, 19: 4, 20: 0 };
+const KS = [17, 18, 19, 20];
+
+function classEnv90(k, r) {
+  const e = { k, r };
+  e.m1 = {}; e.p1 = {}; e.epsS = {}; e.epsN = {};
+  for (const ds of Object.keys(TAB[k].split)) { const d = +ds;
+    e.m1[d] = (r - 1) % d === 0;
+    e.epsS[d] = (r - 1) % (2 * d) === 0 ? 1 : -1;
+  }
+  for (const ds of Object.keys(TAB[k].ns)) { const d = +ds;
+    e.p1[d] = (r + 1) % d === 0;
+    e.epsN[d] = (r + 1) % (2 * d) === 0 ? 1 : -1;
+  }
+  return e;
+}
+
+function cntPoly(side, d) {
+  const P = polyP();
+  const base = polyMul(P, polyAdd(P, side === 'split' ? polyC(F1) : polyNeg(polyC(F1))));
+  return d === 2 ? polyScale(base, H12) : polyScale(base, fr(PHI2[d]));
+}
+
+function fixPoly(k, side, d) {
+  let s = { c: [] };
+  for (const [a, b] of TAB[k][side][d]) {
+    let t = fallingFact(fr(1n, BigInt(d)), side === 'split' ? fr(-1n, BigInt(d)) : fr(1n, BigInt(d)), a);
+    if (b === 1) t = polyScale(t, F2);   // C(2,1) = 2
+    if (b === 2) t = polyScale(t, F1);   // C(2,2) = 1
+    s = polyAdd(s, t);
+  }
+  return s;
+}
+
+function p3m1Poly() {
+  const P = polyP();
+  return polyMul(P, polyMul(polyAdd(P, polyNeg(polyC(F1))), polyAdd(P, polyC(F1))));
+}
+
+function numerPoly(k, e, twisted) {
+  let s = fallingFact(F1, F1, k); // identity, eps = +1; parabolics: p > k
+  for (const ds of Object.keys(TAB[k].split)) { const d = +ds;
+    if (!e.m1[d]) continue;
+    let term = polyMul(cntPoly('split', d), fixPoly(k, 'split', d));
+    if (twisted) term = polyScale(term, fr(BigInt(e.epsS[d])));
+    s = polyAdd(s, term);
+  }
+  for (const ds of Object.keys(TAB[k].ns)) { const d = +ds;
+    if (!e.p1[d]) continue;
+    let term = polyMul(cntPoly('ns', d), fixPoly(k, 'ns', d));
+    if (twisted) term = polyScale(term, fr(BigInt(e.epsN[d])));
+    s = polyAdd(s, term);
+  }
+  return s;
+}
+
+const QCACHE = new Map(); // k*10^7 + r -> polys
+function quantityPolys(k, r) {
+  const key = k * 10000000 + r;
+  let q = QCACHE.get(key);
+  if (q) return q;
+  const e = classEnv90(k, r);
+  const D = p3m1Poly();
+  const npgl = polyDivExact(numerPoly(k, e, false), D, 'NPGL k=' + k + ' r=' + r);
+  const gsplit = polyDivExact(numerPoly(k, e, true), D, 'GSPLIT k=' + k + ' r=' + r);
+  q = { npgl, gsplit, npsl: polyAdd(npgl, gsplit) };
+  QCACHE.set(key, q);
+  return q;
+}
+
+function assertTermDiv(k, log) {
+  const D = p3m1Poly();
+  const M = MOD[k];
+  let checked = 0;
+  for (let r = 1; r < M; r++) {
+    if (gcdInt(r, M) !== 1) continue;
+    const e = classEnv90(k, r);
+    for (const ds of Object.keys(TAB[k].split)) { const d = +ds;
+      if (!e.m1[d]) continue;
+      polyDivExact(polyMul(cntPoly('split', d), fixPoly(k, 'split', d)), D, 'term split d=' + d);
+      checked++;
+    }
+    for (const ds of Object.keys(TAB[k].ns)) { const d = +ds;
+      if (!e.p1[d]) continue;
+      polyDivExact(polyMul(cntPoly('ns', d), fixPoly(k, 'ns', d)), D, 'term ns d=' + d);
+      checked++;
+    }
+  }
+  log.push('divisibility: all ' + checked + ' active class terms (k=' + k + ') exact multiples of p^3-p: OK');
+}
+
+function termQuotients(k, log) {
+  const D = p3m1Poly();
+  const U = polyDivExact(fallingFact(F1, F1, k), D, 'identity');
+  log.push('k=' + k + ' universal part U(p) = C(p+1,' + k + ')/(p^3-p) = ' + fmtPoly(U));
+  for (const side of ['split', 'ns']) {
+    for (const ds of Object.keys(TAB[k][side])) { const d = +ds;
+      const q = polyDivExact(polyMul(cntPoly(side, d), fixPoly(k, side, d)), D, 'q');
+      log.push('k=' + k + ' ' + side + ' d=' + d + ' term quotient = ' + fmtPoly(q));
+    }
+  }
+}
+
+function polyKey(p) { return p.c.map(f => f.n + '/' + f.d).join(','); }
+
+function divisorsOf(n) { const out = []; for (let i = 1; i <= n; i++) if (n % i === 0) out.push(i); return out; }
+
+function periodAnalysis(k, which, log) {
+  const M = MOD[k];
+  const coprime = [];
+  for (let r = 1; r < M; r++) if (gcdInt(r, M) === 1) coprime.push(r);
+  const polys = new Map();
+  for (const r of coprime) polys.set(r, quantityPolys(k, r)[which]);
+  const periods = [];
+  for (const T of divisorsOf(M)) {
+    let ok = true;
+    const fib = new Map();
+    for (const r of coprime) { const a = r % T; if (!fib.has(a)) fib.set(a, []); fib.get(a).push(r); }
+    for (const rs of fib.values()) {
+      const k0 = polyKey(polys.get(rs[0]));
+      for (const r of rs) if (polyKey(polys.get(r)) !== k0) { ok = false; break; }
+      if (!ok) break;
+    }
+    if (ok) periods.push(T);
+  }
+  const Tmin = periods[0];
+  if (!periods.every(T => T % Tmin === 0))
+    throw new Error('period set not upward closed: ' + JSON.stringify(periods));
+  const witnesses = [];
+  for (const ell of [2, 3, 5, 7, 11, 13, 17, 19].filter(l => Tmin % l === 0)) {
+    const T = Tmin / ell;
+    // group all coprime classes by r mod T and compare every pair in a fiber
+    const fib = new Map();
+    for (const r of coprime) { const a = r % T; if (!fib.has(a)) fib.set(a, []); fib.get(a).push(r); }
+    let done = false;
+    outer:
+    for (const rs of fib.values()) {
+      for (let i = 0; i < rs.length && !done; i++)
+        for (let j = i + 1; j < rs.length; j++) {
+          if (polyEq(polys.get(rs[i]), polys.get(rs[j]))) continue;
+          const a = polys.get(rs[i]), b = polys.get(rs[j]);
+          let diff = -1;
+          for (let t = 0; t < Math.max(a.c.length, b.c.length); t++)
+            if (!fEq(a.c[t] || F0, b.c[t] || F0)) { diff = t; break; }
+          witnesses.push('T=' + T + ' fails: r=' + rs[i] + ' vs r=' + rs[j] +
+            ' (same fiber mod ' + T + ') first differ in x^' + diff);
+          done = true; break;
+        }
+      if (done) break outer;
+    }
+    if (!done) throw new Error('no witness for Tmin/' + ell + ' (k=' + k + ' ' + which + ')');
+  }
+  log.push('k=' + k + ' ' + which + ': coprime classes=' + coprime.length +
+    ', periods among divisors of ' + M + ' = ' + JSON.stringify(periods) +
+    ', MINIMAL PERIOD = ' + Tmin);
+  for (const w of witnesses) log.push('  witness ' + w);
+  return Tmin;
+}
+
+function collapseAnalysis(k, which, log) {
+  const M = MOD[k];
+  const seen = new Map();
+  let maxDeg = -1;
+  const coeffs = [];
+  for (let r = 1; r < M; r++) {
+    if (gcdInt(r, M) !== 1) continue;
+    const poly = quantityPolys(k, r)[which];
+    const key = polyKey(poly);
+    seen.set(key, (seen.get(key) || []).concat([r]));
+    coeffs.push(poly.c);
+    if (poly.c.length - 1 > maxDeg) maxDeg = poly.c.length - 1;
+  }
+  let uni = [];
+  for (let i = maxDeg; i >= 0; i--) {
+    let same = true;
+    for (const c of coeffs) if (!fEq(c[i] || F0, (coeffs[0][i] || F0))) { same = false; break; }
+    if (same) uni.push(i); else break;
+  }
+  log.push('k=' + k + ' ' + which + ': distinct polynomials=' + seen.size +
+    ' (of ' + coeffs.length + ' coprime classes), degree=' + maxDeg +
+    ', universal coefficients x^' + uni.join(',x^') + ' downward');
+  let i = 0;
+  for (const rs of seen.values()) {
+    log.push('  poly#' + (i) + ' [r=' + rs[0] + ', ' + rs.length + ' classes]: ' +
+      fmtPoly(quantityPolys(k, rs[0])[which]));
+    i++;
+  }
+  return seen;
+}
+
+// K1560 Lemma E (even k) / Theorem B (odd k): full split <=> G_split = N_PGL.
+function fullSplitCheck(k, log) {
+  const M = MOD[k];
+  const full = [];
+  for (let r = 1; r < M; r++) {
+    if (gcdInt(r, M) !== 1) continue;
+    const q = quantityPolys(k, r);
+    if (polyEq(q.npgl, q.gsplit)) full.push(r);
+  }
+  const crit = FSCRIT[k];
+  if (crit === 0) {
+    if (full.length) throw new Error('k=' + k + ' full-split classes found (Lemma E violation)');
+    log.push('k=' + k + ' Lemma E symbolic confirmation: no class has G_split = N_PGL (even k never full split)');
+  } else {
+    const expect = [];
+    for (let r = 1; r < M; r++) if (gcdInt(r, M) === 1 && (r - 1) % crit === 0) expect.push(r);
+    const ok = full.length === expect.length && full.every((v, i) => v === expect[i]);
+    if (!ok) throw new Error('k=' + k + ' full-split class set mismatch vs Theorem B (' + crit + '|p-1)');
+    log.push('k=' + k + ' Theorem B symbolic confirmation: G_split = N_PGL exactly on the ' + expect.length +
+      ' classes with ' + crit + ' | p-1 (full split, as predicted by K1560)');
+  }
+}
+
+function deriveMode(log) {
+  for (const k of KS) {
+    log.push('==== k=' + k + ' (modulus ' + MOD[k] + ', primes p >= ' + MINP[k] + ') ====');
+    assertTermDiv(k, log);
+    termQuotients(k, log);
+    for (const which of ['npgl', 'gsplit', 'npsl']) {
+      periodAnalysis(k, which, log);
+      collapseAnalysis(k, which, log);
+    }
+    fullSplitCheck(k, log);
+  }
+  return log;
+}
+
+function verifyMode(log) {
+  // No published representative values exist for k=17..20 (K1560 published
+  // k <= 13); the integer sweep against w87 closedCounts is the anchor.
+  const LIMIT = 200000;
+  const primes = sieve(LIMIT);
+  let checks = 0, primeCount = 0;
+  for (const p of primes) {
+    let used = false;
+    for (const k of KS) {
+      if (p < MINP[k]) continue;
+      used = true;
+      const q = quantityPolys(k, p % MOD[k]);
+      const cc = closedCounts(p, k, p);
+      if (cc.fail) throw new Error('closedCounts fail p=' + p + ' k=' + k + ': ' + cc.fail);
+      const evP = fToInt(polyEval(q.npgl, BigInt(p)), 'NPGL p=' + p);
+      const evG = fToInt(polyEval(q.gsplit, BigInt(p)), 'GSPLIT p=' + p);
+      const evS = fToInt(polyEval(q.npsl, BigInt(p)), 'NPSL p=' + p);
+      if (evP !== cc.nPGL || evG !== cc.gsplit || evS !== cc.nPSL)
+        throw new Error('symbolic vs w87 mismatch p=' + p + ' k=' + k +
+          ': ' + evP + '/' + evG + '/' + evS + ' vs ' + cc.nPGL + '/' + cc.gsplit + '/' + cc.nPSL);
+      // bonus: integer full-split criterion (Theorem B / Lemma E) on this prime
+      const fs = cc.gsplit === cc.nPGL;
+      const crit = FSCRIT[k];
+      const expect = crit === 0 ? false : (p - 1) % crit === 0;
+      if (fs !== expect) throw new Error('full-split criterion mismatch p=' + p + ' k=' + k);
+      checks += 3;
+    }
+    if (used) primeCount++;
+  }
+  log.push('prime sweep p < ' + LIMIT + ': ' + primeCount + ' primes x k in {17..20} (per-k min prime) x 3 quantities = ' +
+    checks + ' symbolic-vs-w87 evaluations, integrality + full-split criterion asserted, ALL OK');
+  // period re-assertions (values determined by derive; asserted here — and
+  // equal to the w92/K1567 pattern-theory predictions)
+  const EXPECT = { 17: { npgl: 4080, gsplit: 8160, npsl: 8160 }, 18: { npgl: 2448, gsplit: 4896, npsl: 4896 }, 19: { npgl: 2907, gsplit: 11628, npsl: 11628 }, 20: { npgl: 3420, gsplit: 6840, npsl: 6840 } };
+  for (const k of KS) for (const which of ['npgl', 'gsplit', 'npsl']) {
+    const T = periodAnalysis(k, which, []);
+    if (T !== EXPECT[k][which])
+      throw new Error('period mismatch k=' + k + ' ' + which + ': ' + T + ' != expected ' + EXPECT[k][which]);
+  }
+  log.push('period re-assertion: NPGL(17)=4080, GSPLIT(17)=NPSL(17)=8160, NPGL(18)=2448, GSPLIT(18)=NPSL(18)=4896, NPGL(19)=2907 (parity-halving prediction CONFIRMED, 4th parity case), GSPLIT(19)=NPSL(19)=11628, NPGL(20)=3420, GSPLIT(20)=NPSL(20)=6840 OK');
+  return log;
+}
+
+function run(mode) {
+  const log = [];
+  const t0 = Date.now();
+  if (mode === 'derive') deriveMode(log);
+  else if (mode === 'verify') verifyMode(log);
+  else throw new Error('unknown mode ' + mode);
+  log.push('total ' + (Date.now() - t0) + 'ms');
+  return log.join('\n');
+}
+module.exports = { run };
+if (require.main === module) {
+  const mode = process.argv[2] || 'derive';
+  const out = run(mode);
+  const fs = require('fs');
+  fs.writeFileSync('outputs/w93_' + mode + '.txt', out + '\n');
+  console.log('[written to outputs/w93_' + mode + '.txt]');
+  console.log(out);
+}
