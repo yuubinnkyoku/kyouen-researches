@@ -1,6 +1,6 @@
 ---
 id: K1564
-title: "k=4..7 素数準多項式の類別記号導出と最小周期の厳密確定（N^PGL: 3/60/60/105・N^PSL=G_split: 24/120/120/420・全約数 witness 付き類間比較）+ k=8/9 の独立実装による K1562 再現（168/336/504/1008・distinct 16/24/24・24/32/32 完全一致）+ K1563 の C24 定数の類解析経由再導出（2 pipeline 交叉検証）"
+title: "k=4..7 素数準多項式の類別記号導出と最小周期の厳密確定（N^PGL: 3/60/60/105・N^PSL=G_split: 24/120/120/420・全約数 witness 付き類間比較）+ k=8/9 の独立実装による K1562 再現（168/336/504/1008・distinct 16/24/24・24/32/32 完全一致）+ 補題M（merge profile・全 k ≥ 4 で証明・上界 M*_pgl）+ K1563 の C24 定数の類解析経由再導出（2 pipeline 交叉検証）"
 kind: proposition
 status: proved
 topics: [pgl2-psl2-combinatorics, orbit-counting, quasi-polynomial, verification]
@@ -27,7 +27,7 @@ relations:
 artifacts:
   - path: research/experiments/w88b-k4567-period-20261203/proof.md
     role: proof
-    note: "§0 設定（K1560 定理A・素数では parabolic 消滅）・§1 類別多項式性補題 L（Dirichlet による剰余消滅・整除 assert）・§2 定理P′（最小周期表・witness 法の証明・k=7 NPGL の parity vacuity 解析）・§3 構造メモ（d=2 無条件・d=3 の mod 3・d=4/d=6 merge・NPGL modulus 予測則・N^PSL=G_split 周期一致・C24 再現）・§4 検証 5 系統・§5 限界。"
+    note: "§0 設定（K1560 定理A・素数では parabolic 消滅）・§1 類別多項式性補題 L（Dirichlet による剰余消滅・整除 assert）・§2 定理P′（最小周期表・witness 法の証明・k=7 NPGL の parity vacuity 解析）・§3 補題M（merge profile・全 k ≥ 4 で証明: d=2 無条件・d∈{3,4,6} の merge は k=d のときのみ・φ(d)≥4 は類依存・上界 M*_pgl・k≥10 の予測表）・§4 検証 5 系統・§5 限界。"
   - path: research/experiments/w88b-k4567-period-20261203/w88b.js
     role: verifier
     note: "6 モード（self/periods/witnesses/validate/dump/tables）。BigInt Frac 多項式演算・類別構成・全約数 witness 探索・全素数照合。k=4 の self モードが C24 制御（実装バグ cntNs 符号を検出）。"
@@ -74,6 +74,14 @@ modulus の全約数についての類間比較により、**最小周期**は:
    distinct 16/24/24・24/32/32、全約数 witness block。
 5. **交叉検証**: k=4 で記号経路が K1563 の C24 定数・N^PSL 形を完全再現
    (類解析 Burnside と Jacobi/指標和の 2 pipeline 交叉検証)。
+6. **補題 M(merge profile、全 k ≥ 4 で証明)**: d 項の類依存性は
+   μ(d) = 1(d=2・項なし・(d ∈ {3,4,6} かつ k = d))、μ(d) = d(それ以外)。
+   d ∈ {3,4,6} の merge は k = d のときかつそのときに限る
+   (j ≥ 2 では q = d+1 の 1 点評価で A_d = 0 ≠ B_d が確定)。
+   系: NPGL(k,·) の正確周期は M*_pgl(k) = lcm{μ(d)} の約数(全 k ≥ 4)。
+   k=4..9 では正確周期 = M*_pgl(3, 60, 60, 210→素数上105, 168, 504)が
+   witness 付きで確定。k ≥ 10 は上界のみ確定(10: 360, 11: 990, 12: 660,
+   13: 1716, 14: 1092, 15: 2730, 16: 1680。等号は予想)。
 
 ## 現在の根拠と限界
 
@@ -84,7 +92,7 @@ modulus の全約数についての類間比較により、**最小周期**は:
 - 検証 5 系統すべて ALL OK(C24 制御・323,652 全素数評価・census 20 体・
   witness 293 件全記録・整除 assert)。
 - 限界: 素数のみ(素数冪は K1560 と同様に残課題)。最小周期は modulus の
-  約数族の中での規約。構造メモ(d=4/d=6 merge・NPGL modulus 予測則)は
-  k=4..9 で検証した観察であり一般 k の定理としては主張しない。
+  約数族の中での規約。補題 M と上界 M*_pgl は全 k ≥ 4 で証明済みだが、
+  **k ≥ 10 での等号(正確周期 = M*_pgl)は予想**(witness 検証で確定可能)。
 - 標準盤 11×11・19 roots・closure class は全時点 UNKNOWN・verdict 不消費。
   check.py/build.py は sandbox に repo 作業コピーがなく未実行(慣例的開示)。
