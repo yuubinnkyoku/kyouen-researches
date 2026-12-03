@@ -21,6 +21,9 @@ relations:
   - type: related
     target: K1581
     note: "flag₁₂ = flag₄ (v₂(f)=2)。f=4 (w106) と同じ「衝突なし」構造だが 3-slack (深さ 2) を持つ点が異なる — 3-slack 項は A₉ off の純ビットで捕捉される (twelfth(9)={1})。"
+  - type: related
+    target: K1593
+    note: "divergence 予言の f=28 側を w112 が機械検証で確定 (B型キラー 0 ∧ naive 形式 24 false positive・2 条件の独立性を確認)。f=44 は 121 ∈ sD が k ≤ 57 で不成立 (k ≥ 119 が必要・長期レーン候補)。"
 artifacts:
   - path: research/experiments/w111-f12-death-structure-20261203/proof.md
     role: proof
@@ -71,8 +74,11 @@ K1'₁₂ は全称証明つき (proof §3)。S₁₂ の像構造は機械列�
 - LDC₁₂ (dead ⟹ flag ∨ killer) の任意 k での一般証明は未実施
   (f=2/3/4/6/8/9/10/12 とも機械確認のみ・「realized ⟹ pin は浅い」補題に帰着)。
 - B型判定式の十分性 (該当素数があれば実現) は一般未証明 (必要性は全称証明済み)。
-- **divergence 判定実験**: f=28 または f=44 で「B型 0 ∧ naive 破綻」を検証
-  (統一判定式の 2 条件の分離)。次候補: f=25 (深い奇 slack・B型可)・
+- **divergence 判定実験は f=28 で確定** (w112/K1593): B型キラー 0 ∧
+  naive 形式 24 false positive で統一判定式の 2 条件の独立性を機械検証
+  (p−1 が 2 冪でない slack 素数 7 の最初のケース・衝突なしでも pin-aware が
+  必須になることを確認)。f=44 は 121 ∈ sD が k ≤ 57 で不成立
+  (k ≥ 119 が必要・長期レーン候補)。次候補: f=25 (深い奇 slack・B型可)・
   f=16 (衝突なし・2-slack 深さ 6)。
 - 11×11 は本項目の対象外 (f=12 の 13-block・7-block 特徴付けは
   q=13^m・q=7^m 探索の枝刈り候補として長期レーンに接続可能)。
