@@ -1,0 +1,78 @@
+# w105 full: w102 LDC battery (regression) + witness calculus (Theorem W) + f=2 collapse table (theorem Q).
+# witness calculus: wit2<=>tw2, wit3<=>tw3, wit5<=>tw5, p>=7: witp <=> (eps_p=-1 & p≡3 mod 4);
+#   p>=7 witness => forcing; non-forcing witnesses ⊆ {2,3,5}; witness-p (p>=5) => p | k; tw* => dead (prop W).
+# collapse table: collapse_f2 = #alive patterns; period = minimal period of p -> pattern_1(p^2);
+#   flips = Merge-Lemma pairs among alive patterns ((A_k,B_k) (1,0)<->(0,2) npgl / odd-k gsplit (1,0)<->(0,1)).
+# regression: k=4..36 collapse (K1573/K1576), k=29..36 periods, flip pairs k=5/13/17/29.
+
+k=101 npgl M=999900 patterns=108 dead=72 forcing=0 starvation=72 killers=72 conflicts=0 collapse=36 period=249975 flips=12 a10=12 a20=12
+k=101 gsplit M=1999800 patterns=162 dead=126 forcing=0 starvation=126 killers=126 conflicts=0 collapse=36 period=249975 flips=12 a10=12 a20=12
+k=102 npgl M=515100 patterns=72 dead=54 forcing=36 starvation=18 killers=18 conflicts=0 collapse=18 period=42925 flips=0 a10=6 a20=0
+k=102 gsplit M=1030200 patterns=108 dead=90 forcing=72 starvation=18 killers=18 conflicts=0 collapse=18 period=42925 flips=0 a10=6 a20=0
+k=103 npgl M=1061106 patterns=24 dead=16 forcing=8 starvation=8 killers=8 conflicts=0 collapse=8 period=176851 flips=0 a10=4 a20=0
+k=103 gsplit M=2122212 patterns=48 dead=40 forcing=16 starvation=24 killers=24 conflicts=0 collapse=8 period=176851 flips=0 a10=4 a20=0
+k=104 npgl M=546312 patterns=96 dead=84 forcing=48 starvation=36 killers=36 conflicts=0 collapse=12 period=22763 flips=0 a10=4 a20=0
+k=104 gsplit M=1092624 patterns=144 dead=120 forcing=72 starvation=48 killers=48 conflicts=0 collapse=24 period=182104 flips=0 a10=4 a20=0
+k=105 npgl M=1124760 patterns=216 dead=200 forcing=144 starvation=56 killers=48 conflicts=24 collapse=16 period=46865 flips=0 a10=4 a20=0
+k=105 gsplit M=2249520 patterns=288 dead=256 forcing=192 starvation=64 killers=48 conflicts=32 collapse=32 period=374920 flips=0 a10=8 a20=0
+k=106 npgl M=578760 patterns=144 dead=120 forcing=0 starvation=120 killers=120 conflicts=0 collapse=24 period=24115 flips=0 a10=8 a20=8
+k=106 gsplit M=1157520 patterns=192 dead=144 forcing=48 starvation=96 killers=96 conflicts=0 collapse=48 period=192920 flips=0 a10=16 a20=0
+k=107 npgl M=1190910 patterns=48 dead=32 forcing=16 starvation=16 killers=16 conflicts=0 collapse=16 period=198485 flips=0 a10=8 a20=0
+k=107 gsplit M=2381820 patterns=96 dead=80 forcing=32 starvation=48 killers=48 conflicts=0 collapse=16 period=198485 flips=0 a10=8 a20=0
+k=108 npgl M=612468 patterns=48 dead=36 forcing=36 starvation=0 killers=0 conflicts=0 collapse=12 period=153117 flips=0 a10=4 a20=0
+k=108 gsplit M=1224936 patterns=96 dead=84 forcing=72 starvation=12 killers=12 conflicts=0 collapse=12 period=153117 flips=0 a10=4 a20=0
+k=109 npgl M=1259604 patterns=48 dead=30 forcing=0 starvation=30 killers=30 conflicts=0 collapse=18 period=314901 flips=6 a10=6 a20=6
+k=109 gsplit M=2519208 patterns=72 dead=54 forcing=0 starvation=54 killers=54 conflicts=0 collapse=18 period=314901 flips=6 a10=6 a20=6
+k=110 npgl M=647460 patterns=144 dead=120 forcing=48 starvation=72 killers=60 conflicts=32 collapse=24 period=161865 flips=0 a10=6 a20=0
+k=110 gsplit M=1294920 patterns=216 dead=192 forcing=120 starvation=72 killers=60 conflicts=32 collapse=24 period=161865 flips=0 a10=6 a20=0
+k=111 npgl M=1330890 patterns=48 dead=24 forcing=24 starvation=0 killers=0 conflicts=0 collapse=24 period=221815 flips=0 a10=8 a20=0
+k=111 gsplit M=2661780 patterns=96 dead=72 forcing=48 starvation=24 killers=24 conflicts=0 collapse=24 period=221815 flips=0 a10=8 a20=0
+k=112 npgl M=683760 patterns=288 dead=256 forcing=192 starvation=64 killers=64 conflicts=0 collapse=32 period=113960 flips=0 a10=8 a20=0
+k=112 gsplit M=1367520 patterns=384 dead=336 forcing=256 starvation=80 killers=80 conflicts=0 collapse=48 period=227920 flips=0 a10=8 a20=0
+k=113 npgl M=1404816 patterns=96 dead=72 forcing=0 starvation=72 killers=72 conflicts=0 collapse=24 period=234136 flips=8 a10=8 a20=8
+k=113 gsplit M=2809632 patterns=120 dead=84 forcing=0 starvation=84 killers=84 conflicts=0 collapse=36 period=468272 flips=12 a10=12 a20=12
+k=114 npgl M=721392 patterns=96 dead=80 forcing=64 starvation=16 killers=16 conflicts=0 collapse=16 period=120232 flips=0 a10=8 a20=0
+k=114 gsplit M=1442784 patterns=120 dead=96 forcing=88 starvation=8 killers=8 conflicts=0 collapse=24 period=240464 flips=0 a10=12 a20=0
+k=115 npgl M=1481430 patterns=72 dead=56 forcing=24 starvation=32 killers=24 conflicts=16 collapse=16 period=246905 flips=0 a10=4 a20=0
+k=115 gsplit M=2962860 patterns=144 dead=128 forcing=48 starvation=80 killers=72 conflicts=32 collapse=16 period=246905 flips=0 a10=4 a20=0
+k=116 npgl M=760380 patterns=96 dead=72 forcing=48 starvation=24 killers=24 conflicts=0 collapse=24 period=63365 flips=0 a10=8 a20=0
+k=116 gsplit M=1520760 patterns=192 dead=168 forcing=96 starvation=72 killers=72 conflicts=0 collapse=24 period=63365 flips=0 a10=8 a20=0
+k=117 npgl M=1560780 patterns=192 dead=144 forcing=96 starvation=48 killers=48 conflicts=0 collapse=48 period=390195 flips=0 a10=8 a20=0
+k=117 gsplit M=3121560 patterns=288 dead=240 forcing=144 starvation=96 killers=96 conflicts=0 collapse=48 period=390195 flips=0 a10=8 a20=0
+k=118 npgl M=800748 patterns=72 dead=56 forcing=24 starvation=32 killers=32 conflicts=0 collapse=16 period=200187 flips=0 a10=8 a20=0
+k=118 gsplit M=1601496 patterns=108 dead=92 forcing=60 starvation=32 killers=32 conflicts=0 collapse=16 period=200187 flips=0 a10=8 a20=0
+k=119 npgl M=1642914 patterns=108 dead=60 forcing=36 starvation=24 killers=24 conflicts=0 collapse=48 period=821457 flips=0 a10=8 a20=0
+k=119 gsplit M=3285828 patterns=216 dead=168 forcing=72 starvation=96 killers=96 conflicts=0 collapse=48 period=821457 flips=0 a10=8 a20=0
+k=120 npgl M=842520 patterns=192 dead=176 forcing=144 starvation=32 killers=24 conflicts=16 collapse=16 period=35105 flips=0 a10=8 a20=0
+k=120 gsplit M=1685040 patterns=288 dead=256 forcing=216 starvation=40 killers=24 conflicts=24 collapse=32 period=280840 flips=0 a10=8 a20=0
+k=121 npgl M=1727880 patterns=240 dead=216 forcing=96 starvation=120 killers=120 conflicts=0 collapse=24 period=71995 flips=0 a10=8 a20=0
+k=121 gsplit M=3455760 patterns=320 dead=272 forcing=128 starvation=144 killers=144 conflicts=0 collapse=48 period=575960 flips=0 a10=16 a20=0
+k=122 npgl M=885720 patterns=108 dead=90 forcing=0 starvation=90 killers=90 conflicts=0 collapse=18 period=36905 flips=0 a10=6 a20=6
+k=122 gsplit M=1771440 patterns=144 dead=108 forcing=36 starvation=72 killers=72 conflicts=0 collapse=36 period=295240 flips=0 a10=12 a20=0
+k=123 npgl M=1815726 patterns=36 dead=18 forcing=18 starvation=0 killers=0 conflicts=0 collapse=18 period=302621 flips=0 a10=6 a20=0
+k=123 gsplit M=3631452 patterns=72 dead=54 forcing=36 starvation=18 killers=18 conflicts=0 collapse=18 period=302621 flips=0 a10=6 a20=0
+k=124 npgl M=930372 patterns=48 dead=40 forcing=32 starvation=8 killers=8 conflicts=0 collapse=8 period=77531 flips=0 a10=4 a20=0
+k=124 gsplit M=1860744 patterns=96 dead=88 forcing=64 starvation=24 killers=24 conflicts=0 collapse=8 period=77531 flips=0 a10=4 a20=0
+k=125 npgl M=1906500 patterns=112 dead=88 forcing=0 starvation=88 killers=84 conflicts=16 collapse=24 period=158875 flips=0 a10=4 a20=4
+k=125 gsplit M=3813000 patterns=168 dead=144 forcing=0 starvation=144 killers=140 conflicts=24 collapse=24 period=158875 flips=0 a10=4 a20=4
+k=126 npgl M=976500 patterns=192 dead=160 forcing=128 starvation=32 killers=32 conflicts=0 collapse=32 period=244125 flips=0 a10=8 a20=0
+k=126 gsplit M=1953000 patterns=288 dead=256 forcing=224 starvation=32 killers=32 conflicts=0 collapse=32 period=244125 flips=0 a10=8 a20=0
+k=127 npgl M=2000250 patterns=72 dead=40 forcing=24 starvation=16 killers=16 conflicts=0 collapse=32 period=1000125 flips=0 a10=16 a20=0
+k=127 gsplit M=4000500 patterns=144 dead=112 forcing=48 starvation=64 killers=64 conflicts=0 collapse=32 period=1000125 flips=0 a10=16 a20=0
+k=128 npgl M=1024128 patterns=144 dead=104 forcing=72 starvation=32 killers=32 conflicts=0 collapse=40 period=512064 flips=0 a10=8 a20=0
+k=128 gsplit M=2048256 patterns=168 dead=120 forcing=84 starvation=36 killers=36 conflicts=0 collapse=48 period=1024128 flips=0 a10=8 a20=0
+k=129 npgl M=2097024 patterns=84 dead=64 forcing=56 starvation=8 killers=8 conflicts=0 collapse=20 period=349504 flips=0 a10=10 a20=0
+k=129 gsplit M=4194048 patterns=96 dead=72 forcing=64 starvation=8 killers=8 conflicts=0 collapse=24 period=699008 flips=0 a10=12 a20=0
+k=130 npgl M=1073280 patterns=252 dead=192 forcing=0 starvation=192 killers=162 conflicts=84 collapse=60 period=178880 flips=0 a10=10 a20=10
+k=130 gsplit M=2146560 patterns=288 dead=216 forcing=36 starvation=180 killers=144 conflicts=84 collapse=72 period=357760 flips=0 a10=12 a20=0
+
+# realized patterns: 8658 (non-forcing 1618)
+# LDC: alive-side OK 1618, VIOLATIONS 0 ; B-type killers: 0 ; conflict-without-tw5: 0 ; D (=>) violations: 0 ; pinstate-null: 0
+# dead: 7040 (forcing 3786, starvation 3254) ; killers: 3092 ; 5-conflicts: 416
+# witness calculus (Theorem W): wit2<=>tw2 mismatches: 0 ; wit3<=>tw3: 0 ; wit5<=>tw5: 0
+#   p>=7 witp<=>(eps=-1 & p≡3 mod 4) mismatches: 0 ; p>=7 witness without forcing: 0 ; witness-p (p>=5) with p∤k: 0 ; p>=7 witness with p≡1 mod 4: 0
+#   non-forcing witnesses outside {2,3,5}: 0 (L'' inclusion, independently re-derived) ; tw*-alive violations (prop W): 0
+# counts: tw2=4646 tw3=3992 tw5=740 ; witness5=740 witness7plus=1460
+# starvation witness-prime distribution: 5:416 3:1704 2:2092
+# published regression: collapse mismatches: 0 ; period mismatches: 0 ; flip-pair mismatches: 0
+# Theorem FM (flip-merge existence: pairs iff k prime ≡ 1 mod 4; then pairs = a10 = a20): VIOLATIONS 0
