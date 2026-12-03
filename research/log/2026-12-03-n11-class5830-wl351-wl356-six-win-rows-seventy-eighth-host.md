@@ -1,0 +1,216 @@
+# n11 78th host: class-5830 lane extended wl351..wl356 = 6 new WIN rows (4 within 15M, 1 with 15M->30M deterministic escalation, 1 k625-rule third-only-25M) + cross-reset determinism verified at worklist-row level (wl351 full battery node-exact on both sides of an infra sandbox reset) + 11/11 node-exact convergence with the parallel 77th host on wl340..wl350 (extension pins byte-identical, no duplicate publication) + k314-end 19th logs-only rebuild + worklist 19th byte-exact regen (16MB dependency-graph raw-download route) + extension pins to 7,576 rows; 11x11 UNKNOWN (2026-12-03)
+
+Standard 11x11 empty board: **UNKNOWN**. Every 19 central-reply root,
+both second stones {60, 27}, both third replies {100, 108}, and all
+closure classes (16930, 23964, 8811, 2634, 8785, 1518, 8106, 5830
+included) remain UNKNOWN. Nothing in this log adopts a verdict,
+flips a class status, or claims a board outcome. All rows below are
+adoption-pending scratch; WIN-row adjudication belongs to the chain
+owner. Node counts are df-pn bookkeeping, not distance or depth
+claims.
+
+## 1. Environment (rebuilt twice from published bytes only; one infra sandbox reset recovered)
+
+- One sandbox reset occurred mid-session (Koyeb infra failure during
+  the first wl352 30M battery, same failure mode as the 75th/76th
+  hosts): the entire working tree was lost and the environment was
+  rebuilt from published bytes only. zig 0.13.0 tarball sha256
+  d45312e6... verified on download; trio pinned via the
+  tenthcost-k01k02 kit copies: kyouen_dfpn_root.cpp 9193f5b6...,
+  kyouen_residual_micro.hpp 5976935d..., n11_s5_quarantine.hpp
+  2e36d694... (all raw downloads sha-verified); gate_runner.sh
+  9e483210... (k08 kit copy, sha-verified on download; disclosure:
+  the passes on this host were run as direct binary invocations with
+  the runner's exact flag set `--n=11 --memo=22 --only=5
+  --exact-order=count --exact-replay=<csv>
+  --exact-replay-budget=<budget>`, one process per pass; no raw
+  output was ever reused); third_impl.js 08ea958f... (k07 kit raw
+  download, sha-verified). Fresh `zig c++ -std=c++20 -O2` build,
+  twice (pre- and post-reset).
+- k18 calibration BYTE-EXACT on both sides of the reset: input csv
+  sha256 40a6aa78... (machine-generated
+  `target,0,5,1152921504606848033,268435456,88,0,0,0,0,0` + trailing
+  newline), gate 4 fresh-cold passes nodes 2,794,769 result 2,
+  node-exact 4/4, raw sha256 04975a19... all four passes; third pair
+  3,206,199 / 3,206,199 node-identical clean (ttOverwrites 66,792,
+  quads=95670). Gate trusted on this host.
+- Cross-reset determinism at worklist-row level (first such record):
+  wl351's complete battery (gate 4/4 fresh-cold 15M + third pair)
+  was measured before the reset and re-measured after the rebuild:
+  gate WIN(1) 10,602,098 node-exact 4/4 on both sides, third pair
+  12,400,367 / 12,400,367 node-identical clean with ttOverwrites
+  8,206,063 on both sides. The pre-reset partial wl352 data (gate
+  30M q1/q2) also matched the post-reset full battery node-exactly;
+  the pre-reset battery was treated as void and fully re-run.
+
+## 2. Convergence with the parallel 77th host (record only, no duplicate publication)
+
+This host measured wl340..wl351 before the reset; while the session
+was down, the parallel 77th host published wl340..wl350 (commit
+ffeae076, 2026-12-03T02:20:27Z). Comparison of this host's
+pre-reset measurements against their publication: **11/11 rows
+node-exact** (gate 4/4 node counts and third pair expansions
+identical) and **all 11 extension pins byte-identical**
+(496bbb95... through 3ad4190f..., 7,560..7,570 rows). Full
+convergence; per the 68th/74th/76th-host precedent the duplicate
+rows are NOT republished and this is recorded as a mutual
+verification only. wl351 was measured by this host and NOT
+published by the 77th host (their log lists it as a next entry), so
+it is published below with a fresh post-reset battery.
+
+## 3. Chain and worklist rebuilt (logs-only, 19th independent rebuild each)
+
+- k314-end rebuilt one-shot from the k20 head (a6dfdd15..., 6,928
+  data rows, raw download sha-verified) + the 294 published k21..k314
+  rows (kit increment json): **81bd431e... (7,222 data rows)
+  byte-exact (19th independent logs-only rebuild)**.
+- Full ladder k315..k651 machine-extracted from the published host
+  logs (annotated s5verdict lines; tables only for the table-only
+  rows k315..k321, k607..k622, k639/k640, k641..k651), zero value
+  conflicts, 337 rows; the 75th host's k648/k649 duplicate labels
+  verified as no-op inserts (rows already present as k489/k490,
+  byte-identical values). Sequential sorted-insert reproduced ALL
+  published checkpoints byte-exact including the class-5830
+  extension pins 80cba7c8 (7,556), 34c7270a (7,557), 3ef8dbef
+  (7,558), fb189f56 (7,559), 496bbb95 (7,560) through
+  **3ad4190f... (7,570 rows, wl350-end), pin fails 0**. Row-count
+  invariant checked at every step.
+- Worklist regenerated byte-exactly (19th host), first via the
+  direct raw-download route: dependency-graph.json.gz (16,001,318
+  bytes) downloaded from the public raw URL, sha256 54f9c364...
+  verified; all 5 planning input pins verified (update8 b658290a...,
+  board source 954d3a10..., evidence policy 78655e94..., quarantine
+  81d23160..., merged cache 81bd431e...); 4 outputs byte-exact
+  (probe-worklist 202992f5... 63,758 data rows, closure-classes
+  96140035..., per-root-coverage b7ba6fc1..., refresh-summary
+  377f7600...). All session keys machine-extracted from this
+  worklist (never hand-transcribed); wl351..353 matched the 77th
+  host's next-entries extraction verbatim.
+
+## 4. Measurements wl351..wl356 (6 new class-5830 rows; every candidate key machine-checked against the 7,570-row chain state: none present, none in any published log)
+
+Standard battery protocol per row: input csv machine-generated as
+`target,0,5,<lo>,<hi>,<legal>,0,0,0,0,0`, gate 4 fresh-cold passes
+at budget 15,000,000 (one process per pass, inline hard-fail on any
+mismatch) + third_impl pair r0/r1, cap = the row's decision budget,
+wallcap 260, memo-power 22 (third re-derives legal and fail-closes
+on mismatch; legal derived == advisory on every row; quads=95670).
+15M cap-INDET rows escalate 15M -> 30M deterministically in both
+impls; gate-decisive 15M rows with a 15M third cap INDET resolve by
+third-only re-run at 25M (k625 rule, fifth application; gate not
+re-run).
+
+| row | s5 | key lo:hi | legal | verdict | gate nodes (4/4) | third pair (clean) |
+|-----|----|-----------|-------|---------|------------------|--------------------|
+| wl351 | 153617 | 1729945206864740352:128 | 92 | **WIN(1)** | 10,602,098 | 12,400,367 / 12,400,367 |
+| wl352 | 157836 | 4035788216085774336:0 | 90 | **WIN(1) @30M** | 18,849,703 (15M: cap INDET 4/4) | 22,497,685 / 22,497,685 |
+| wl353 | 157861 | 4035788216077393920:0 | 80 | **WIN(1)** | 7,099,046 | 8,248,871 / 8,248,871 |
+| wl354 | 157873 | 1729945206864216064:128 | 80 | **WIN(1)** | 12,730,746 | 14,791,405 / 14,791,405 |
+| wl355 | 162100 | 4035788233257254912:0 | 99 | **WIN(1)** | 14,355,120 (gate-decisive @15M) | 16,994,885 / 16,994,885 @25M |
+| wl356 | 162136 | 1729945206863953920:128 | 99 | **WIN(1)** | 11,177,504 | 13,121,315 / 13,121,315 |
+
+Per-row escalation shapes (all node-identical pairs at every level):
+
+- wl352 (escalation row): gate 15M cap INDET 4/4 (nodes = cap) ->
+  gate 30M decisive WIN(1) 18,849,703 4/4 and third 30M clean
+  WIN(1) pair 22,497,685 / 22,497,685 (ttOverwrites 18,303,381).
+- wl355 (k625-rule row): gate decisive WIN(1) 14,355,120 within 15M,
+  third 15M runlimit:cap 15,000,001 / 15,000,001 node-identical
+  INDET pair -> third-only 25M decisive clean WIN(1) pair
+  16,994,885 / 16,994,885 (ttOverwrites 12,800,581); gate not
+  re-run. Fifth application of the k625 rule (k625, wl338, wl341,
+  wl347, wl355).
+- wl351/wl353/wl354/wl356: both implementations decisive within
+  15M; two-impl agree.
+
+Every row: gate 4/4 fresh-cold node-exact, third pair
+node-identical clean at the decision budget, legal derived ==
+advisory, two-impl agree (gate verdict == third verdict at the
+row's decision budget), quads=95670. All 6 keys machine-verified
+absent from the 7,570-row chain state and from every published log
+(no new k number is assigned on this host; per the owner-pending
+k-label dispute, the rows are keyed by content only).
+
+## 5. Extension pins (owner-pending; k578-end remains head of record until adoption; base = the verified 7,570-row wl350-end state 3ad4190f...)
+
+Computed on the verified full ladder + this session's rows, each pin
+after sorted-insert of the row, row-count invariant checked at every
+step (7,571 = 7,570 + 1 etc.):
+
+- +row 1729945206864740352,128,5,1,10602098 (wl351, WIN):
+  b05bcbd5f7cfb1804846ec599caa5d3a1e8d5a8e4ac8d9ab5b5e90266d8e8087 (7,571 rows)
+- +row 4035788216085774336,0,5,1,18849703 (wl352, WIN @30M):
+  189b99036b03e33761e8aeeb691237adeabbe131e7c9652ed1a16e8b0894c370 (7,572)
+- +row 4035788216077393920,0,5,1,7099046 (wl353, WIN):
+  9950c48c192802ab1da4c85b205682764aa4cc03a8a24d3e507948ca0ee133b5 (7,573)
+- +row 1729945206864216064,128,5,1,12730746 (wl354, WIN):
+  d9ba5bc53d36986adeba8e30635d0f5c08fe03ef75087daf17b2c0ba42681927 (7,574)
+- +row 4035788233257254912,0,5,1,14355120 (wl355, WIN):
+  380a5709fce54e243e45e6caaa23a8848ec30c48ea667a87e2bde3ffb14eced9 (7,575)
+- **+row 1729945206863953920,128,5,1,11177504 (wl356, WIN):
+  dfcbd57da90b3492b6dbf52f5a9bd1990353dd6e92d2f75416646cb227cd624b (7,576 rows)**
+
+Chain rows appended this log (adoption-pending, gate-node count at
+the row's decision budget):
+
+```
+s5verdict,1729945206864740352,128,5,1,10602098 (wl351, WIN row)
+s5verdict,4035788216085774336,0,5,1,18849703 (wl352, WIN row, 30M)
+s5verdict,4035788216077393920,0,5,1,7099046 (wl353, WIN row)
+s5verdict,1729945206864216064,128,5,1,12730746 (wl354, WIN row)
+s5verdict,4035788233257254912,0,5,1,14355120 (wl355, WIN row)
+s5verdict,1729945206863953920,128,5,1,11177504 (wl356, WIN row)
+```
+
+## 6. Lane tally (adoption-pending scratch; machine-verified on this host)
+
+- class 5830: the wl-lane now spans wl334..wl356 = **23 worklist
+  rows, 23 unique keys (machine-verified distinct), 0 LOSS vs
+  23 WIN**. Of these, wl334..wl337 coincide with the
+  earlier-published ladder rows k489/k490/k650/k651 and wl338..wl356
+  are 19 positions first published as content-keyed wl rows; this
+  host adds wl351..wl356 = 6 new unique WIN positions
+  (machine-verified absent from the 7,570-row state and from every
+  published log). All owner-pending; class 5830 remains UNKNOWN.
+  No WIN row has been adjudicated by any host.
+- class 8106 unchanged: 44 LOSS vs 8 WIN (k596..k647). Unchanged:
+  1518 49L/2W, 8785 55L/1W, 2634 41L/5W, 8811 51L/1W, 23964 49L/1W,
+  16930 21L/4W.
+
+## 7. Next worklist entries (machine-extracted from the regenerated worklist 202992f5; chain-duplicate-checked against the 7,576-row state)
+
+357 = s5 166171 `4035788216077418496:0` legal 91, 358 = s5 166175
+`4035823400449474560:0` legal 93, 359 = s5 166211
+`4035788216077385728:8` legal 98 (all class 5830; none of these keys
+is in the current 7,576-row chain state or in any published log,
+machine-checked; note wl359 shares its lo with wl347 but hi=8 vs
+hi=4, a distinct key).
+
+## 8. Lessons
+
+1. A full worklist-row battery (not just the k18 calibration)
+   reproduces node-exactly across an infra sandbox reset when the
+   environment is rebuilt from published bytes: wl351 matched
+   4/4 + pair-identical on both sides. Reset recovery costs time but
+   not evidence, provided every measurement is re-run rather than
+   trusted from the lost tree.
+2. The 16MB dependency-graph input is directly raw-downloadable
+   from the public repo URL with sha verification (54f9c364...),
+   which makes the worklist regen independent of any connector file
+   payload limits; the regen remains byte-exact on the 19th
+   independent host.
+3. The class-5830 cost profile continues to differ from class 8106:
+   1 of 6 new rows escalated to 30M and 1 required the k625 rule;
+   the other 4 closed within 15M. All WIN; no LOSS seen yet in 23
+   unique lane positions. Observation only, adoption-pending.
+
+## Status guards
+
+- 11x11 empty board: UNKNOWN (unchanged). No verdict adopted, no
+  class flipped. WIN-row adjudication (the whole class-5830 WIN
+  stretch wl334..wl356 and the class-8106 WIN rows) belongs to the
+  chain owner.
+- All rows are adoption-pending scratch; nodes/wall_s are df-pn
+  bookkeeping, not distance or depth claims.
+- check.py/build.py were not run on this host (the full repo working
+  tree is not present in this sandbox; conventional disclosure).

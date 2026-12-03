@@ -1,0 +1,10 @@
+published q=13 k=8: NPGL/GSPLIT/NPSL = 5/2/7 OK (both systems)
+published q=17 k=8: NPGL/GSPLIT/NPSL = 17/10/27 OK (both systems)
+published q=29 k=8: NPGL/GSPLIT/NPSL = 289/242/531 OK (both systems)
+published q=13 k=9: NPGL/GSPLIT/NPSL = 3/2/5 OK (both systems)
+published q=17 k=9: NPGL/GSPLIT/NPSL = 17/17/34 OK (both systems)
+published q=29 k=9: NPGL/GSPLIT/NPSL = 629/626/1255 OK (both systems)
+published q=41 k=9: NPGL/GSPLIT/NPSL = 6606/6605/13211 OK (both systems)
+prime sweep 11 <= p < 200000: 17980 primes x 2 k x 3 quantities = 107880 symbolic-vs-w87 evaluations, integrality asserted, ALL OK
+period re-assertion: NPGL(8)=168, GSPLIT(8)=NPSL(8)=336, NPGL(9)=504, GSPLIT(9)=NPSL(9)=1008 (all with minimality witnesses) OK
+total 816ms

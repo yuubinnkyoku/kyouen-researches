@@ -1,0 +1,777 @@
+{
+ "bodies": [
+  {
+   "q": 2,
+   "p": 2,
+   "m": 1,
+   "G": 6,
+   "nSubsets": 0,
+   "nOrbits": 0,
+   "nExactCensus": 0,
+   "nExactPSL": 0,
+   "stab6ByClass": [],
+   "absorption": [],
+   "closedPSL": 0,
+   "pslMatch": true,
+   "wallMs": 1
+  },
+  {
+   "q": 3,
+   "p": 3,
+   "m": 1,
+   "G": 24,
+   "nSubsets": 0,
+   "nOrbits": 0,
+   "nExactCensus": 0,
+   "nExactPSL": 0,
+   "stab6ByClass": [],
+   "absorption": [],
+   "closedPSL": 0,
+   "pslMatch": true,
+   "pslDirect": 0,
+   "pslDirectMatch": true,
+   "wallMs": 2
+  },
+  {
+   "q": 4,
+   "p": 2,
+   "m": 2,
+   "G": 60,
+   "nSubsets": 0,
+   "nOrbits": 0,
+   "nExactCensus": 0,
+   "nExactPSL": 0,
+   "stab6ByClass": [],
+   "absorption": [],
+   "closedPSL": 0,
+   "pslMatch": true,
+   "wallMs": 0
+  },
+  {
+   "q": 5,
+   "p": 5,
+   "m": 1,
+   "G": 120,
+   "nSubsets": 1,
+   "nOrbits": 1,
+   "nExactCensus": 0,
+   "nExactPSL": 0,
+   "stab6ByClass": [],
+   "absorption": [
+    {
+     "stabSize": 120,
+     "type": "S5",
+     "s": 10,
+     "sPlus": 0,
+     "kAllPsl": false,
+     "contrib": 0,
+     "byClass": {
+      "0,0": 10
+     }
+    }
+   ],
+   "closedPSL": 0,
+   "pslMatch": true,
+   "pslDirect": 0,
+   "pslDirectMatch": true,
+   "wallMs": 10
+  },
+  {
+   "q": 7,
+   "p": 7,
+   "m": 1,
+   "G": 336,
+   "nSubsets": 28,
+   "nOrbits": 1,
+   "nExactCensus": 0,
+   "nExactPSL": 1,
+   "stab6ByClass": [],
+   "absorption": [
+    {
+     "stabSize": 12,
+     "type": "D12",
+     "s": 1,
+     "sPlus": 1,
+     "kAllPsl": false,
+     "contrib": 1,
+     "byClass": {
+      "2,0": 1
+     }
+    }
+   ],
+   "closedPSL": null,
+   "pslMatch": null,
+   "closedErr": "nonintegral 2R+/|G| q=7 acc=6",
+   "pslDirect": 1,
+   "pslDirectMatch": true,
+   "wallMs": 8
+  },
+  {
+   "q": 8,
+   "p": 2,
+   "m": 3,
+   "G": 504,
+   "nSubsets": 84,
+   "nOrbits": 1,
+   "nExactCensus": 1,
+   "nExactPSL": 1,
+   "stab6ByClass": [
+    [
+     "0,1",
+     1
+    ]
+   ],
+   "absorption": [],
+   "closedPSL": 1,
+   "pslMatch": true,
+   "wallMs": 2
+  },
+  {
+   "q": 9,
+   "p": 3,
+   "m": 2,
+   "G": 720,
+   "nSubsets": 210,
+   "nOrbits": 2,
+   "nExactCensus": 0,
+   "nExactPSL": 2,
+   "stab6ByClass": [],
+   "absorption": [
+    {
+     "stabSize": 24,
+     "type": "S4",
+     "s": 4,
+     "sPlus": 4,
+     "kAllPsl": true,
+     "contrib": 2,
+     "byClass": {
+      "1,2": 4
+     }
+    }
+   ],
+   "closedPSL": null,
+   "pslMatch": null,
+   "closedErr": "char3 nonintegral q=9",
+   "pslDirect": 2,
+   "pslDirectMatch": true,
+   "wallMs": 13
+  },
+  {
+   "q": 11,
+   "p": 11,
+   "m": 1,
+   "G": 1320,
+   "nSubsets": 924,
+   "nOrbits": 4,
+   "nExactCensus": 1,
+   "nExactPSL": 2,
+   "stab6ByClass": [
+    [
+     "0,0",
+     1
+    ]
+   ],
+   "absorption": [
+    {
+     "stabSize": 12,
+     "type": "D12",
+     "s": 1,
+     "sPlus": 0,
+     "kAllPsl": false,
+     "contrib": 0,
+     "byClass": {
+      "0,2": 1
+     }
+    }
+   ],
+   "closedPSL": null,
+   "pslMatch": null,
+   "closedErr": "nonintegral 2R+/|G| q=11 acc=12",
+   "pslDirect": 2,
+   "pslDirectMatch": true,
+   "wallMs": 23
+  },
+  {
+   "q": 13,
+   "p": 13,
+   "m": 1,
+   "G": 2184,
+   "nSubsets": 3003,
+   "nOrbits": 5,
+   "nExactCensus": 0,
+   "nExactPSL": 2,
+   "stab6ByClass": [],
+   "absorption": [
+    {
+     "stabSize": 12,
+     "type": "D12",
+     "s": 1,
+     "sPlus": 1,
+     "kAllPsl": true,
+     "contrib": 2,
+     "byClass": {
+      "2,2": 1
+     }
+    },
+    {
+     "stabSize": 24,
+     "type": "S4",
+     "s": 4,
+     "sPlus": 0,
+     "kAllPsl": false,
+     "contrib": 0,
+     "byClass": {
+      "2,0": 4
+     }
+    }
+   ],
+   "closedPSL": null,
+   "pslMatch": null,
+   "closedErr": "nonintegral 2R+/|G| q=13 acc=6",
+   "pslDirect": 2,
+   "pslDirectMatch": true,
+   "wallMs": 191
+  },
+  {
+   "q": 16,
+   "p": 2,
+   "m": 4,
+   "G": 4080,
+   "nSubsets": 12376,
+   "nOrbits": 8,
+   "nExactCensus": 2,
+   "nExactPSL": 2,
+   "stab6ByClass": [
+    [
+     "2,1",
+     2
+    ]
+   ],
+   "absorption": [],
+   "closedPSL": 2,
+   "pslMatch": true,
+   "wallMs": 87
+  },
+  {
+   "q": 17,
+   "p": 17,
+   "m": 1,
+   "G": 4896,
+   "nSubsets": 18564,
+   "nOrbits": 10,
+   "nExactCensus": 1,
+   "nExactPSL": 2,
+   "stab6ByClass": [
+    [
+     "0,0",
+     1
+    ]
+   ],
+   "absorption": [
+    {
+     "stabSize": 12,
+     "type": "D12",
+     "s": 1,
+     "sPlus": 0,
+     "kAllPsl": false,
+     "contrib": 0,
+     "byClass": {
+      "0,0": 1
+     }
+    },
+    {
+     "stabSize": 24,
+     "type": "S4",
+     "s": 4,
+     "sPlus": 4,
+     "kAllPsl": true,
+     "contrib": 2,
+     "byClass": {
+      "0,2": 4
+     }
+    }
+   ],
+   "closedPSL": null,
+   "pslMatch": null,
+   "closedErr": "nonintegral 2R+/|G| q=17 acc=12",
+   "pslDirect": 2,
+   "pslDirectMatch": true,
+   "wallMs": 208
+  },
+  {
+   "q": 19,
+   "p": 19,
+   "m": 1,
+   "G": 6840,
+   "nSubsets": 38760,
+   "nOrbits": 13,
+   "nExactCensus": 2,
+   "nExactPSL": 3,
+   "stab6ByClass": [
+    [
+     "2,0",
+     1
+    ],
+    [
+     "2,2",
+     1
+    ]
+   ],
+   "absorption": [
+    {
+     "stabSize": 12,
+     "type": "D12",
+     "s": 1,
+     "sPlus": 1,
+     "kAllPsl": false,
+     "contrib": 1,
+     "byClass": {
+      "2,0": 1
+     }
+    }
+   ],
+   "closedPSL": null,
+   "pslMatch": null,
+   "closedErr": "nonintegral 2R+/|G| q=19 acc=18",
+   "pslDirect": 3,
+   "pslDirectMatch": true,
+   "wallMs": 308
+  },
+  {
+   "q": 23,
+   "p": 23,
+   "m": 1,
+   "G": 12144,
+   "nSubsets": 134596,
+   "nOrbits": 22,
+   "nExactCensus": 3,
+   "nExactPSL": 4,
+   "stab6ByClass": [
+    [
+     "0,0",
+     2
+    ],
+    [
+     "0,2",
+     1
+    ]
+   ],
+   "absorption": [
+    {
+     "stabSize": 12,
+     "type": "D12",
+     "s": 1,
+     "sPlus": 0,
+     "kAllPsl": false,
+     "contrib": 0,
+     "byClass": {
+      "0,2": 1
+     }
+    }
+   ],
+   "closedPSL": null,
+   "pslMatch": null,
+   "closedErr": "nonintegral 2R+/|G| q=23 acc=24",
+   "pslDirect": 4,
+   "pslDirectMatch": true,
+   "wallMs": 751
+  },
+  {
+   "q": 25,
+   "p": 5,
+   "m": 2,
+   "G": 15600,
+   "nSubsets": 230230,
+   "nOrbits": 28,
+   "nExactCensus": 3,
+   "nExactPSL": 4,
+   "stab6ByClass": [
+    [
+     "2,0",
+     2
+    ],
+    [
+     "2,2",
+     1
+    ]
+   ],
+   "absorption": [
+    {
+     "stabSize": 120,
+     "type": "S5",
+     "s": 10,
+     "sPlus": 10,
+     "kAllPsl": true,
+     "contrib": 2,
+     "byClass": {
+      "2,2": 10
+     }
+    }
+   ],
+   "closedPSL": null,
+   "pslMatch": null,
+   "closedErr": "nonintegral 2R+/|G| q=25 acc=18",
+   "pslDirect": 4,
+   "pslDirectMatch": true,
+   "wallMs": 1226
+  },
+  {
+   "q": 27,
+   "p": 3,
+   "m": 3,
+   "G": 19656,
+   "nSubsets": 376740,
+   "nOrbits": 34,
+   "nExactCensus": 4,
+   "nExactPSL": 0,
+   "stab6ByClass": [
+    [
+     "1,2",
+     4
+    ]
+   ],
+   "absorption": [],
+   "closedPSL": 0,
+   "pslMatch": true,
+   "pslDirect": 0,
+   "pslDirectMatch": true,
+   "wallMs": 1684
+  },
+  {
+   "q": 29,
+   "p": 29,
+   "m": 1,
+   "G": 24360,
+   "nSubsets": 593775,
+   "nOrbits": 42,
+   "nExactCensus": 3,
+   "nExactPSL": 4,
+   "stab6ByClass": [
+    [
+     "0,0",
+     1
+    ],
+    [
+     "0,2",
+     2
+    ]
+   ],
+   "absorption": [
+    {
+     "stabSize": 24,
+     "type": "S4",
+     "s": 4,
+     "sPlus": 0,
+     "kAllPsl": false,
+     "contrib": 0,
+     "byClass": {
+      "0,0": 4
+     }
+    },
+    {
+     "stabSize": 12,
+     "type": "D12",
+     "s": 1,
+     "sPlus": 0,
+     "kAllPsl": false,
+     "contrib": 0,
+     "byClass": {
+      "0,0": 1
+     }
+    }
+   ],
+   "closedPSL": 4,
+   "pslMatch": true,
+   "closedPGL": 3,
+   "pglMatch": true,
+   "pslDirect": 4,
+   "pslDirectMatch": true,
+   "wallMs": 2848
+  },
+  {
+   "q": 31,
+   "p": 31,
+   "m": 1,
+   "G": 29760,
+   "nSubsets": 906192,
+   "nOrbits": 51,
+   "nExactCensus": 4,
+   "nExactPSL": 5,
+   "stab6ByClass": [
+    [
+     "2,0",
+     2
+    ],
+    [
+     "2,2",
+     2
+    ]
+   ],
+   "absorption": [
+    {
+     "stabSize": 12,
+     "type": "D12",
+     "s": 1,
+     "sPlus": 1,
+     "kAllPsl": false,
+     "contrib": 1,
+     "byClass": {
+      "2,0": 1
+     }
+    }
+   ],
+   "closedPSL": 5,
+   "pslMatch": true,
+   "closedPGL": 4,
+   "pglMatch": true,
+   "pslDirect": 5,
+   "pslDirectMatch": true,
+   "wallMs": 5438
+  },
+  {
+   "q": 32,
+   "p": 2,
+   "m": 5,
+   "G": 32736,
+   "nSubsets": 1107568,
+   "nOrbits": 53,
+   "nExactCensus": 5,
+   "nExactPSL": 5,
+   "stab6ByClass": [
+    [
+     "0,1",
+     5
+    ]
+   ],
+   "absorption": [],
+   "closedPSL": 5,
+   "pslMatch": true,
+   "closedPGL": 5,
+   "pglMatch": true,
+   "wallMs": 2249
+  },
+  {
+   "q": 37,
+   "p": 37,
+   "m": 1,
+   "G": 50616,
+   "nSubsets": 2760681,
+   "nOrbits": 83,
+   "nExactCensus": 4,
+   "nExactPSL": 6,
+   "stab6ByClass": [
+    [
+     "2,0",
+     2
+    ],
+    [
+     "2,2",
+     2
+    ]
+   ],
+   "absorption": [
+    {
+     "stabSize": 12,
+     "type": "D12",
+     "s": 1,
+     "sPlus": 1,
+     "kAllPsl": true,
+     "contrib": 2,
+     "byClass": {
+      "2,2": 1
+     }
+    },
+    {
+     "stabSize": 24,
+     "type": "S4",
+     "s": 4,
+     "sPlus": 0,
+     "kAllPsl": false,
+     "contrib": 0,
+     "byClass": {
+      "2,0": 4
+     }
+    }
+   ],
+   "closedPSL": 6,
+   "pslMatch": true,
+   "closedPGL": 4,
+   "pglMatch": true,
+   "wallMs": 7057
+  },
+  {
+   "q": 41,
+   "p": 41,
+   "m": 1,
+   "G": 68880,
+   "nSubsets": 5245786,
+   "nOrbits": 112,
+   "nExactCensus": 5,
+   "nExactPSL": 6,
+   "stab6ByClass": [
+    [
+     "0,0",
+     3
+    ],
+    [
+     "0,2",
+     2
+    ]
+   ],
+   "absorption": [
+    {
+     "stabSize": 24,
+     "type": "S4",
+     "s": 4,
+     "sPlus": 4,
+     "kAllPsl": true,
+     "contrib": 2,
+     "byClass": {
+      "0,2": 4
+     }
+    },
+    {
+     "stabSize": 12,
+     "type": "D12",
+     "s": 1,
+     "sPlus": 0,
+     "kAllPsl": false,
+     "contrib": 0,
+     "byClass": {
+      "0,0": 1
+     }
+    }
+   ],
+   "closedPSL": 6,
+   "pslMatch": true,
+   "closedPGL": 5,
+   "pglMatch": true,
+   "wallMs": 14761
+  },
+  {
+   "q": 43,
+   "p": 43,
+   "m": 1,
+   "G": 79464,
+   "nSubsets": 7059052,
+   "nOrbits": 127,
+   "nExactCensus": 6,
+   "nExactPSL": 7,
+   "stab6ByClass": [
+    [
+     "2,0",
+     3
+    ],
+    [
+     "2,2",
+     3
+    ]
+   ],
+   "absorption": [
+    {
+     "stabSize": 12,
+     "type": "D12",
+     "s": 1,
+     "sPlus": 1,
+     "kAllPsl": false,
+     "contrib": 1,
+     "byClass": {
+      "2,0": 1
+     }
+    }
+   ],
+   "closedPSL": 7,
+   "pslMatch": true,
+   "closedPGL": 6,
+   "pglMatch": true,
+   "wallMs": 19948
+  },
+  {
+   "q": 47,
+   "p": 47,
+   "m": 1,
+   "G": 103776,
+   "nSubsets": 12271512,
+   "nOrbits": 164,
+   "nExactCensus": 7,
+   "nExactPSL": 8,
+   "stab6ByClass": [
+    [
+     "0,0",
+     4
+    ],
+    [
+     "0,2",
+     3
+    ]
+   ],
+   "absorption": [
+    {
+     "stabSize": 12,
+     "type": "D12",
+     "s": 1,
+     "sPlus": 0,
+     "kAllPsl": false,
+     "contrib": 0,
+     "byClass": {
+      "0,2": 1
+     }
+    }
+   ],
+   "closedPSL": 8,
+   "pslMatch": true,
+   "closedPGL": 7,
+   "pglMatch": true,
+   "wallMs": 41604
+  },
+  {
+   "q": 49,
+   "p": 7,
+   "m": 2,
+   "G": 117600,
+   "nSubsets": 15890700,
+   "nOrbits": 185,
+   "nExactCensus": 6,
+   "nExactPSL": 8,
+   "stab6ByClass": [
+    [
+     "2,0",
+     4
+    ],
+    [
+     "2,2",
+     2
+    ]
+   ],
+   "absorption": [
+    {
+     "stabSize": 12,
+     "type": "D12",
+     "s": 1,
+     "sPlus": 1,
+     "kAllPsl": true,
+     "contrib": 2,
+     "byClass": {
+      "2,2": 1
+     }
+    },
+    {
+     "stabSize": 24,
+     "type": "S4",
+     "s": 4,
+     "sPlus": 4,
+     "kAllPsl": true,
+     "contrib": 2,
+     "byClass": {
+      "2,2": 4
+     }
+    }
+   ],
+   "closedPSL": 8,
+   "pslMatch": true,
+   "closedPGL": 6,
+   "pglMatch": true,
+   "wallMs": 54890
+  }
+ ]
+}

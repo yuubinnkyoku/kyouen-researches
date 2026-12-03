@@ -1,0 +1,12 @@
+# w98 livecheck: Theorem S (solvability of x^f = -1 mod d) and Theorem L (live-coordinate
+# classification) verified against brute force over all units mod d.
+# Theorem S: 2400 OK, 0 FAIL (d=1..300, f=1..8, brute force over units)
+# Theorem L (A-side, lambda criterion): 2384 OK, 0 FAIL
+# coset structure x0*H: 1344 OK, 0 FAIL
+# B never constant 1 (d>=3): 2384 OK, 0 FAIL
+
+# k-level live-coordinate check (k=4..28, f=1..6): theorem prediction vs enumeration.
+# NPGL coordinates checked over coprime classes mod L; GSPLIT coordinates over mod 2L.
+# k-level live sets (both sides): 150 OK, 0 FAIL (150 k-f pairs)
+# f=3 special: all coordinates live for every k (no dead coordinates at odd f).
+# f=3 all-live (NPGL d>=3 and GSPLIT all d) for k=4..28: CONFIRMED (theorem: lambda(d)=3 impossible; f odd => all B solvable)

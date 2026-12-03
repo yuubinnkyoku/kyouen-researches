@@ -1,0 +1,12 @@
+G_split(4,q) closed forms (this work) and N_4 (K1538/K1541/K1542):
+  odd q, char != 3:  G_split = (q + c_r)/24,  r = q mod 24,
+    c = {1:23, 5:-5, 7:17, 11:-11, 13:11, 17:7, 19:5, 23:1}
+  char 3:            G_split(4,3^f) = (q - 3 + 18*[f even])/24
+  even q:            G_split = 0
+  N_4^PGL: (q + 4e + 1)/6 (e=[3|q-1]); char3: (q+3)/6; even: (q-2+4[f even])/6
+  N_4^PSL = N_4^PGL + G_split
+
+   q    p  f | N_PGL  G_split  N_PSL
+    3    3  1 |     1        0       1
+    4    2  2 |     1        0       1
+    5    5  1 |     1        0       1
