@@ -44,6 +44,25 @@ Consequences: `n_j = n_{2m−j}` (in particular **no polar line carries more tha
 balanced; at `m = 1` the theorem reproduces the *cap* property that is the first step of Thas's
 no-ovoid proof (the calibration test that `K1520` §6 demands of a polarity argument).
 
+## The theorem as valid inequalities (solver experiment)
+
+`scripts/decide_m3_with_polar_cuts.py` feeds Theorem PP to HiGHS (through `scipy.optimize.milp`)
+as valid inequalities for the integer model of a 3-ovoid: `x ∈ {0,1}^400`,
+`Σ_{p∈L} x_p = 3` on all 400 isotropic lines, plus `Σ_{p∈L} x_p ≤ 6` on all 2450 polar lines
+(Theorem PP with `m=3`), plus the redundant cardinality `Σ_p x_p = 150`.
+
+| model | rows | polar cuts | 240 s result |
+|---|---|---|---|
+| `cuts+card` | 2851 | 2450 | time limit, **no primal solution** (`output/ilp_cuts_card.json`) |
+| `base` | 400 | 0 | time limit, **no primal solution** (`output/ilp_base.json`) |
+
+Honest reading: the polarity inequalities are valid but **do not decide Q9.1 within 4 minutes**,
+and they cannot help the *LP* at all, because `x ≡ 3/8` satisfies every one of them
+(`8·3/8 = 3 ≤ 6`) — the LP relaxation is still feasible at value `|S| = 150`, exactly as `K1520`
+proves for the uncut model. They are a genuine nonlinear (per-line) prune for a combinatorial
+search, not a relaxation separator.
+
+
 ## Files
 
 | path | role |
