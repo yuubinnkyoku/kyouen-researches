@@ -1,0 +1,85 @@
+=== n11 116th host audit log, kit 2 (audit-only) ===
+Date: 2026-12-04. Host: 116th long-term-lane execution, second kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 19 input git blob sha1s the 115th kit-2 verified are exact at
+current HEAD (19 unique blobs), plus the 115th kit-2 script, output
+and audit-log blobs. The 115th script/output md5 self-claims
+(script a4505ab5..., output 6c89fc72...) and the 38-line output
+claim all match this host's recomputation.
+
+--- Section B: unchanged re-execution ---
+The 115th kit-2 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 6c89fc724cfd074bf2ea640e3cce83c2). Each run internally
+re-fires the 114th, 113th and 112th chains once more, all
+byte-identical. The 115th kit 2 is now a two-host-verified
+publication.
+
+--- Section C: fourteenth structural variant ---
+Decimal (decimal.Decimal, prec 60) arithmetic for the model:
+regex-driven quoted-field CSV splitting, centered-moment OLS,
+bisect-insort medians, Decimal.ln() as the only transcendental
+ingress. The exact binomial tails keep exact rational arithmetic
+but switch to the PASCAL-RECURRENCE route (row 15 built by the
+additive recurrence, no math.comb) - a different exact route than
+the 115th's direct math.comb summation. Comparison discipline:
+the SAME tolerance convention the chain published (5e-5 on
+4-decimal OLS values, 0.055M on band endpoints, 5e-9 on the
+boundary-distance min); no tolerance was adjusted after seeing a
+comparison. Re-derived and matched against the 115th's published
+text: the [2] model line under print-convention string equality
+(model OLS 1.1229 -0.01657 env 0.0191, r529 rank 30/37,
+provenance closed, 16-row anchoring 0 mismatches), the exact-tail
+fraction P(X>=5) string-equal to the Pascal-route tail, the
+xoshiro256++ 10000-trial band line (all 10 endpoints + both dev
+values within 0.055M), and the boundary-distance line (min 1.05e-06
+within 5e-9). Domain anchors under the decimal fit: 23-row
+recovered overlap, capped 504, single-pass 529, ranks 30/37 and
+16/37, 16-row ledger block, cond_ratio, exact tails of
+Binomial(15, 5/37).
+
+--- Section D: new robustness layers ---
+(a) PCG32 as an EIGHTH generator (canonical 64-bit LCG state,
+    multiplier 6364136223846793005, default odd increment
+    1442695040888963407, XSH-RR 32-bit output, splitmix64-seeded
+    state, mod 37), 10000-trial band: P5 76.8M P50 100.5M P95
+    126.7M P0.5 65.3M P99.5 142.1M vs the MT 10000-trial band -
+    core dev 0.360M (< 1.0M), tail dev 1.174M (< 2.0M).
+(b) THREE-ROUTE exact identity: P(X>=5/6/7) agree across the
+    Pascal-recurrence direct route, the math.comb direct route and
+    the complement route (the 115th verified two routes).
+(c) rounding-boundary distance audit under the decimal core:
+    min distance 1.05e-06 over the 3 print-convention anchors
+    (threshold 1e-7), matching the 115th's published value.
+
+--- Section E: negative controls ---
+A/B/C/D re-fired under the decimal variant; NEW published-text
+controls E (115th xoshiro256++ band P95 126.5M -> 136.5M), F
+(115th exact-tail P(X>=7) fraction shifted by 1/denominator) and
+G (115th boundary-distance min 1.05e-06 -> 1.15e-06) are all
+detected by this kit's own reverifiers, proving they read the
+published bytes. The reverifier checks all three tail fractions,
+both band endpoints P5/P95 and the boundary min, and accepts the
+untampered 115th text (guard). No-op replace guards throughout.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism).
+Script: prereg-12643-completion-second-host-verification-one-hundred-sixteenth-host.py
+  md5 35e249070b65baa2f59039e972fd78ae
+Output: second-host-verification.txt (39 lines)
+  md5 efa21abaf089e18ed8cafa5f94025fb1
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit verifies published
+arithmetic and adds robustness layers only; the pre-registration
+verified here is a falsifiable planning prediction, not evidence about
+any verdict, and no measurement has been made on this host.
