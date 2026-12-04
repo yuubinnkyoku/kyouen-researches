@@ -17,7 +17,7 @@ relations:
   target: K1604
   note: モーメント階層の退化と整合。level 1 の核は E_{q−1} 固有空間を含み、そこでは情報がゼロ
 - type: related
-  target: K1528
+  target: K1644
   note: LP 閉包の次の relaxation を実際に評価し、次数 2 では閉じることを示す
 - type: related
   target: K1579

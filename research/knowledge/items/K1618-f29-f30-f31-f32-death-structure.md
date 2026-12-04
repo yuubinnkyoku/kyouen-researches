@@ -7,7 +7,7 @@ topics: [pgl2-psl2-combinatorics, verification, combinatorial-patterns, number-t
 aliases: [w120, f29-f30-f31-f32-death-structure, theorem-d29-d30-d31-d32, f-collapse-f32-f16, prime-f-case-split]
 relations:
   - type: extends
-    target: K1617
+    target: K1645
     note: "w119 §10 が次候補として記録した f=29/30/31/32 を実行し f-series 連続 f=2..32 を完結。w119 §10 予想 (f=29/31 全生存・f=30 は 5 の二役・D₃=2・61-衝突不発火・f=32 は f=16 と blocks 同一・2-slack 深さ 7 だが実現可能深さ 6) に機械が完全一致 (訂正不要)。注: K1617 は同一日に 2 つの並走実行 (w119-death-structure 8be4282f・w119-slack-depth f806ccac) が同番号で push 済み (f=25/26/27 の内容が重複) — 統合時に再採番・マージが必要。"
   - type: depends_on
     target: K1617
