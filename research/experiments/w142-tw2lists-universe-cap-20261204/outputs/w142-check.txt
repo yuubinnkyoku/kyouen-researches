@@ -65,5 +65,37 @@ PASS t2 f=32 k=257: OOM recorded (.FAILED markers, both engines)
 PASS d96 k=193 fixed: clean (formV=0 miss=0 structF=0, formOK=156)
 PASS d96 k=193: P1-engine repro byte-identical to published w140 patched output
 PASS d96 k=386 (w140 prediction (b)): OOM recorded on this host (.FAILED markers)
+PASS t3 d16 k=100: negative control, old vs new byte-identical
+PASS t3 d16 k=100: old clean (no firing coordinate -> cap inert)
+PASS t3 d16 k=128: old dirty (formV=8 miss=8 m64=8 m128=0)
+PASS t3 d16 k=128: m=128 residuals absent (depth2=6<7) (0)
+PASS t3 d16 k=128: new clean
+PASS t3 d16 k=128: truth invariant (realized 312=312, dead 272=272)
+PASS t3 d16 k=128: m=128 count (0) <= m=64 count (8) (co-firing)
+PASS t3 d16 k=129: old dirty (formV=4 miss=4 m64=4 m128=0)
+PASS t3 d16 k=129: m=128 residuals absent (depth2=6<7) (0)
+PASS t3 d16 k=129: new clean
+PASS t3 d16 k=129: truth invariant (realized 180=180, dead 160=160)
+PASS t3 d16 k=129: m=128 count (0) <= m=64 count (4) (co-firing)
+PASS t3 d16 k=130: old dirty (formV=4 miss=4 m64=4 m128=0)
+PASS t3 d16 k=130: m=128 residuals absent (depth2=6<7) (0)
+PASS t3 d16 k=130: new clean
+PASS t3 d16 k=130: truth invariant (realized 540=540, dead 520=520)
+PASS t3 d16 k=130: m=128 count (0) <= m=64 count (4) (co-firing)
+PASS t3 d32 k=128: old dirty (formV=16 miss=16 m64=8 m128=8)
+PASS t3 d32 k=128: m=128 residuals present (first appearance k=128) (8)
+PASS t3 d32 k=128: new clean
+PASS t3 d32 k=128: truth invariant (realized 312=312, dead 288=288)
+PASS t3 d32 k=128: m=128 count (8) <= m=64 count (8) (co-firing)
+PASS t3 d32 k=129: old dirty (formV=8 miss=8 m64=4 m128=4)
+PASS t3 d32 k=129: m=128 residuals present (first appearance k=128) (4)
+PASS t3 d32 k=129: new clean
+PASS t3 d32 k=129: truth invariant (realized 180=180, dead 168=168)
+PASS t3 d32 k=129: m=128 count (4) <= m=64 count (4) (co-firing)
+PASS t3 d32 k=130: old dirty (formV=8 miss=8 m64=4 m128=4)
+PASS t3 d32 k=130: m=128 residuals present (first appearance k=128) (4)
+PASS t3 d32 k=130: new clean
+PASS t3 d32 k=130: truth invariant (realized 540=540, dead 528=528)
+PASS t3 d32 k=130: m=128 count (4) <= m=64 count (4) (co-firing)
 
 ALL CHECKS PASSED

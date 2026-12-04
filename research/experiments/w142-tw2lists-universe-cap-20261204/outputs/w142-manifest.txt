@@ -1,13 +1,14 @@
 # w142 MANIFEST — git blob sha1 + byte size of every w142 output
-# (regenerable: node w142patch.js && node runw142.js && node runw142b.js && node w142check.js)
+# (regenerable: node w142patch.js && node runw142.js && node runw142b.js && node runw142c.js && node w142check.js)
 
 741b169f90fdfacfe9b6e12325a3b037337964f9    3565 /home/user/work/w142/outputs/repro-d96-193-w140patched.txt
 741b169f90fdfacfe9b6e12325a3b037337964f9    3565 /home/user/work/w142/outputs/w140-d96-193-patched.txt
 7b561cf08dde8ee3857d25f975a8f183e85a2b7b    8090 /home/user/work/w142/outputs/w140-d96-193-unpatched.txt
 9a711f0ddf2d81282c1e4e25199ee0f9a9d15032     197 /home/user/work/w142/outputs/w142-b-d96-k386-new.txt.FAILED
 15e42a2e488dea60407b855c20bbfdc26e4e0048     197 /home/user/work/w142/outputs/w142-b-d96-k386-old.txt.FAILED
-dbfeb228045487cbaa6de5712ecbf37f9abdf336    3663 /home/user/work/w142/outputs/w142-check.txt
+d06ee9d04f878aa16270a37d262325a6597a24f0    5512 /home/user/work/w142/outputs/w142-check.txt
 c279a76b5b496ba7b45a7953229419e630de199a    2259 /home/user/work/w142/outputs/w142-d96-193-fixed.txt
+a337b1fe692e6d1ef5063a7a9cb5a5c992fb1c3c    7093 /home/user/work/w142/outputs/w142-manifest.txt
 1f92d9b97125e672685217ae3bf8576f2e85f79c   13031 /home/user/work/w142/outputs/w142-reg-d11-new.txt
 1f92d9b97125e672685217ae3bf8576f2e85f79c   13031 /home/user/work/w142/outputs/w142-reg-d11-old.txt
 524dc70c6b821bb25db6751613143d1f331cb4fb   14900 /home/user/work/w142/outputs/w142-reg-d16-new.txt
@@ -30,6 +31,20 @@ decbae94d9a260da88d800adcb477fdfed2f528c    2457 /home/user/work/w142/outputs/w1
 39a5c2c8da1815f578c47451734b635417530878    3065 /home/user/work/w142/outputs/w142-t2-d32-k256-old.txt
 61e220fb4220a4fd55ef81e6dd63d50e761b19f3     197 /home/user/work/w142/outputs/w142-t2-d32-k257-new.txt.FAILED
 1562c70e1ffee88fa83483e1b0100c428014fbd8     197 /home/user/work/w142/outputs/w142-t2-d32-k257-old.txt.FAILED
+811cfade389bddb3bb80b5122b185ce056fe3c92    1741 /home/user/work/w142/outputs/w142-t3-d16-k100-new.txt
+811cfade389bddb3bb80b5122b185ce056fe3c92    1741 /home/user/work/w142/outputs/w142-t3-d16-k100-old.txt
+b945114d65afdde58bc8cc15b495bf2accd3c9ad    1670 /home/user/work/w142/outputs/w142-t3-d16-k128-new.txt
+0075f51a02bf136a8412986e2eb9c1b2d7fe9ac6    3870 /home/user/work/w142/outputs/w142-t3-d16-k128-old.txt
+33a81a235471712699911a40879fddf5713f1709    1675 /home/user/work/w142/outputs/w142-t3-d16-k129-new.txt
+1e279c51462173cbe580ebb172a1018439656737    2655 /home/user/work/w142/outputs/w142-t3-d16-k129-old.txt
+669ea946008c7b66677958bb85f9ed98b99d6738    1868 /home/user/work/w142/outputs/w142-t3-d16-k130-new.txt
+40539c6914eeee2ba7c67500105c74b151d8ebad    2944 /home/user/work/w142/outputs/w142-t3-d16-k130-old.txt
+8965ce3dd288ecc29aec57e2830df38010a2efac    1727 /home/user/work/w142/outputs/w142-t3-d32-k128-new.txt
+330c0ff1aaf892ae70ad2b841ed5e5378299c4fc    6138 /home/user/work/w142/outputs/w142-t3-d32-k128-old.txt
+b807d56bc3925c28a73c499da993f7af96b2175d    1729 /home/user/work/w142/outputs/w142-t3-d32-k129-new.txt
+424cbee10e711083dea1c5ffaa54c1b62c2a1ac3    3693 /home/user/work/w142/outputs/w142-t3-d32-k129-old.txt
+2a0035e758f0f4e34c9571eceac039d3ac640696    1922 /home/user/work/w142/outputs/w142-t3-d32-k130-new.txt
+7fcb3e342aae39db40ff31c7170ab8a275da6c50    4078 /home/user/work/w142/outputs/w142-t3-d32-k130-old.txt
 43439d1e746ec30a43dd66103fefa3b0b7f8f265    1665 /home/user/work/w142/outputs/w142-th-d16-k64-new.txt
 fd3bac41e774ae918aa8a24d055d680349794ab8    3697 /home/user/work/w142/outputs/w142-th-d16-k64-old.txt
 fce6ff50e41ca079a420365b3512ae7e521e0654    1848 /home/user/work/w142/outputs/w142-th-d16-k65-new.txt
