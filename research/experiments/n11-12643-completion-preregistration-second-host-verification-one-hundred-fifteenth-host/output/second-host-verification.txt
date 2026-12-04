@@ -1,0 +1,38 @@
+[0] input integrity: 19/19 git blob sha1 checks exact at current HEAD;
+    19 unique blobs; 114th kit-2 script/output md5 claims + 34-line claim
+    + audit-log blob machine-checked
+[1] unchanged re-execution x2 of the 114th kit-2 script: both byte-identical
+    to the published output (md5 2366f0140241b6e13d11d10236067f3e, exit 0 both times)
+[2] twelfth structural variant (exact rational): model OLS
+    1.1229 -0.01657 env 0.0191; history 37 rows; r529 rank 30/37; provenance closed;
+    16-row anchoring 0 mismatches; exact tails P(X>=5) = 13968080116759094678125/333446267951815307088493
+[3] 114th published output regex-parsed: [2] line (string equality),
+    history-LOO line, half-split line, exact-tail fractions (string equality)
+    all match the exact recomputation
+[4] domain anchors under the exact fit: provenance closed (23-row overlap,
+    capped 504, single-pass 529), ranks 30/37 + 16/37, 16-row ledger block,
+    exact tails P(X>=5) = 13968080116759094678125/333446267951815307088493, P(X>=6) = 3402213178482845078125/333446267951815307088493, P(X>=7) = 650685329973405078125/333446267951815307088493
+    (a) direct-vs-complement route exact identity: P(X>=5/6/7) both routes equal
+    (b) xoshiro256++ (7th generator) 10000-trial band: P5 76.9M P50 100.3M P95 126.5M P0.5 64.9M P99.5 141.7M vs MT 10000-trial P5 76.9M P50 100.2M P95 126.7M P0.5 66.5M P99.5 141.6M (core dev 0.196M, tail dev 1.584M)
+    (c) boundary-distance audit: min 1.05e-06 over 3 print-convention anchors
+[5] new layers: direct/complement exact identity, xoshiro256++ seventh
+    generator band, boundary-distance audit - all consistent with the
+    pre-registered band
+[6] negative controls A/B/C/D re-fired under the exact variant; new
+    published-text controls E (history-LOO P5 range) and F (exact-tail
+    fraction) both detected by this kit's own reverifier
+
+FAILURES: 0
+
+Second-host verification of the 114th kit 2 stands: unchanged re-execution
+byte-identical, the published model line and exact-tail fractions reproduced
+under string equality by a twelfth structural variant (exact rational), and
+three new layers (direct/complement identity, xoshiro256++ band,
+boundary-distance audit) leave the pre-registered band and cap-count intact.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. The pre-registration verified here is
+a falsifiable planning prediction only; no measurement was made.
