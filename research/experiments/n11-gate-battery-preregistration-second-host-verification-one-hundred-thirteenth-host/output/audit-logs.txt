@@ -1,0 +1,91 @@
+=== n11 113th host audit log, kit 1 (audit-only) ===
+Date: 2026-12-04. Host: 113th long-term-lane execution, first kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: session start and access note ---
+Session-start observation: the repo is reachable via the connector
+API under owner `yuubinnkyoku`. An earlier probe this session used
+the misspelled owner `yuubnnkyoku` (11 chars, missing the second
+"i"/"n" of "yuubinn") and received uniform 404s (repo, raw, search
+index stale) - the same signature as the "GitHub account 404"
+incident recorded by the 78th host attempt on 2026-12-03. The
+correct spelling resolves everything; no outage exists. This is
+recorded as a lesson for future hosts: check the owner spelling
+before concluding an account-level outage. The 78th-host incident
+report should be read with this possibility in mind.
+
+--- Section B: input integrity ---
+16/16 git blob sha1 checks exact at current HEAD (the 112th kit
+2's inputs are unchanged since its publication; commits since
+e4dcecc6 are geometry/ovoid-lane and do not touch the n11 inputs).
+15 unique blobs machine-checked; r580.input.csv and r628.input.csv
+byte-identical (shared blob bfaa04c5..., byte-compared, not just
+sha-compared).
+
+--- Section C: unchanged re-execution ---
+The 112th kit-2 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 5ede1d61566025a347c6f9af81952ba5). The kit is
+deterministic on a second host; the 112th kit 2 is now a
+two-host-verified publication.
+
+--- Section D: sixth structural variant ---
+Manual comma parsing (no csv module); centered-sum OLS (no
+statistics.linear_regression); statistics.median for the
+Theil-Sen slope (630 pairwise slopes) and intercept; a
+differently-expressed quantile of the same published i/j/w
+convention; plain sum() totals cross-checked against math.fsum
+and sorted summation. Reproduces: OLS 1.1229/-0.01657, TS
+1.1195/-0.01634, LOO env 0.0191, the 50/11/40 row sets, the
+4-artifact anchors (0 mismatch), notes 51/51, the 101-cell
+ledger pred_gate anchor, all 101 published per-row cells (t,
+pred, band, cap flags), all 9 bootstrap fit-CI endpoints, the
+3 fit-LOO ranges, the 3 totals, the 3 pre-registered bands and
+falsification thresholds, and the 648/650 predictions.
+
+--- Section E: new robustness layers ---
+(a) Siegel repeated-median estimator (1.1286/-0.01696): totals
+    250.10M / 115.91M / 242.06M; OLS-RM layer 0.09M / 0.08M /
+    0.12M; all three INSIDE their pre-registered envelope bands.
+(b) MT seed-110 trial-count sensitivity: 5000-trial fit-CI
+    endpoints shift 0.018M / 0.002M / 0.009M vs the published
+    2000-trial endpoints (< 0.1M).
+(c) Summation-algorithm layer: fsum / plain sum / sorted sum
+    agree within 1 node on all three totals.
+
+--- Section F: negative controls ---
+A (tampered r580 third -> per-row ledger anchor), B (tampered
+manifest legal -> 4-artifact cross-check), C (largest battery
+third x3 -> total escapes the falsification band) all re-fire
+under the variant implementation.
+
+--- Section G: draft bugs caught by this kit's own checks ---
+Two draft bugs in this kit's own script were caught by its
+checks before publication, both in the regex region logic (the
+published output's section split initially spanned multiple
+sections, so the [3] region's findall picked up the [4]/[5]
+fit-CI lines and the sensitivity block reused a stale region
+variable). Both surfaced as FAILURES on the first run, were
+fixed, and the fixed script is deterministic. The checks caught
+their own author's bugs before anything was published - the
+point of the check discipline.
+
+--- Section H: result ---
+FAILURES: 0 in every section. Two consecutive runs of the fixed
+kit are byte-identical (determinism).
+Script: gate-battery-preregistration-second-host-verification-one-hundred-thirteenth-host.py
+  md5 38ec9da8e5bc69bdb2e4f64b8c33113b
+Output: second-host-verification.txt (28 lines)
+  md5 6182609a3680f424f597177ac6619640
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. The pre-registrations
+verified here are falsifiable planning predictions only; they are not
+evidence about any verdict, and no measurement has been made on this
+host.

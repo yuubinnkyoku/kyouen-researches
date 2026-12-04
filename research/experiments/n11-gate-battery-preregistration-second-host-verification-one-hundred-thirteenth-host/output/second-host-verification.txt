@@ -1,0 +1,28 @@
+[0] input integrity: 16/16 git blob sha1 checks exact at current HEAD;
+    15 unique blobs; r580/r628 input CSVs byte-identical (shared blob claim machine-checked)
+[1] unchanged re-execution x2: both byte-identical to the published output
+    (md5 5ede1d61566025a347c6f9af81952ba5, exit 0 both times)
+[2] sixth structural variant: manual parsing, centered-sum OLS 1.1229 -0.01657, statistics.median TS 1.1195 -0.01634, LOO env 0.0191; Siegel RM 1.1286 -0.01696
+[3] variant anchoring: 50/11/40 row sets, 4-artifact keys/legals/basis 0 mismatch, notes 51/51, ledger pred_gate anchor 101/101 under the variant fit
+    [3] new layers: Siegel RM total 250.10M (OLS-RM layer 0.09M, inside band: True);
+    [4] new layers: Siegel RM total 115.91M (OLS-RM layer 0.08M, inside band: True);
+    [5] new layers: Siegel RM total 242.06M (OLS-RM layer 0.12M, inside band: True);
+    [3] MT 5000-trial fit-CI [249.50M, 250.81M] (shift vs published 2000: 0.018M)
+    [4] MT 5000-trial fit-CI [115.40M, 116.54M] (shift vs published 2000: 0.002M)
+    [5] MT 5000-trial fit-CI [241.34M, 242.95M] (shift vs published 2000: 0.009M)
+[4] published output regex-parsed: model line, 101/101 per-row cells (t, pred, band, cap flags), 9/9 bootstrap fit-CI endpoints, 3 fit-LOO ranges, 3 totals, 3 pre-registered bands + falsification thresholds, 648/650 predictions all match the sixth-variant recomputation
+[5] negative controls A/B/C re-fired under the variant implementation
+
+FAILURES: 0
+
+Second-host verification of the 112th kit 2 stands: unchanged re-execution
+byte-identical, all published numbers reproduced by a sixth structural
+variant, three new robustness layers (Siegel RM estimator, MT trial-count
+sensitivity, summation algorithm) leave every pre-registered band intact.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. The pre-registrations verified here
+are falsifiable planning predictions only; no measurement was made.
