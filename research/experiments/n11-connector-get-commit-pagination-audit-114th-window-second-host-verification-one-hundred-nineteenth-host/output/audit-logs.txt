@@ -1,0 +1,71 @@
+n11 119th host kit 2: second-host verification of the 118th kit 2
+(connector get_commit pagination audit of the 114th closeout window;
+audit-only host; session of 2026-12-04)
+
+Section A - scope and method
+This kit re-verifies the 118th host's kit 2 (namespace
+n11-connector-get-commit-pagination-audit-114th-window-one-hundred-
+eighteenth-host) on an independent host with the same audit-only
+profile. That kit re-audited the 114th closeout window [start
+ea86bc9d, HEAD f5830b4b] pagination-aware and closed the page-1
+residual risk recorded by the 118th kit 1. All six inputs were
+fetched byte-exact via get_file_contents and pinned by git blob
+sha1 before any check ran.
+
+Section B - input integrity (layer [0])
+Six blob pins, all exact at the verification HEAD: the 118th kit 2's
+script (92113994...), second-host-verification.txt (e3e433c3...),
+audit-logs.txt (1bef05a8...), README (766ce364...), session log
+(bc300985...), plus the 114th closeout output it reads (cd5dee64...,
+md5 b72111201e26021d00025584ae6df91e, 30 lines).
+
+Section C - unchanged re-execution (layer [1])
+The published script was re-run twice from the repo root on this
+host: both runs exit 0 and both are byte-identical to the published
+output (md5 769c6ad0..., 52 lines) and to each other. The published
+script's own md5 (b06e131d..., 307 lines) matches its published
+bytes. Determinism holds on a second host.
+
+Section D - prose-vs-data audit (layer [2])
+The audited set embedded in the published script (WIN114_NON, 5
+commits + KIT114, 6 commits) machine-counts at 11 commits / 84
+paths, with addsSum == stats.additions for every one of the 11.
+The published prose matches EXACTLY: output 'all 11 window
+commits (84 paths total)', audit-logs 'The window has 11 distinct
+commits (6 kit + 5 non-n11), 84 paths total', README '(11
+commits, 84 paths)' (all line-wrapped in the published bytes and
+matched here on whitespace-normalized text). The published script
+itself machine-checks total_paths == 84 and q_commits == 11, so
+prose and machine layer agree; NO correction is needed. Contrast:
+the 118th kit 1's prose undercounted its machine-checked set and
+is corrected by the 119th kit 1.
+
+Section E - live re-collection cross-check (layer [3])
+All 11 window commits were re-collected pagination-aware from the
+connector at the current HEAD: the multi-page commit ea86bc9d
+(pages [30, 5] = 35 files, stats.additions 5183) and ten
+single-page controls (d53e185b [11]/1240, 50378a8c [1]/8996,
+19d01bae [1]/8487, 58451b11 [6]/402, e4a5cf05 [5]/959, 4ec88265
+[5]/870, c7da13e0 [5]/811, 4d8a4e11 [5]/851, 982831f8 [5]/833,
+f5830b4b [5]/1419). For all 11, the observed page sizes,
+stats.additions, and complete paged file lists match the 118th
+kit 2's embedded data exactly (11/11).
+
+Section F - negative controls (layer [4])
+A tampered live entry (one per-file addition bumped), a tampered
+script byte (PAGE = 30 -> 31, blob pin must break), an injected
+'n11' path into a non-n11 live list, and a tampered stats value
+all fire; no-op replace guards confirm each control mutated its
+input.
+
+Section G - result
+FAILURES: 0 across all layers. Two consecutive runs byte-identical
+(deterministic; ~0.3 s per run on this host; all data embedded,
+no network at run time).
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root
+{60,27}, third move {100,108}, and every closure class (12643, 13758,
+14103, 16513 included) are UNKNOWN at all times. No verdict is
+consumed; all rows are adoption-pending scratch; WIN/LOSS
+adjudication belongs to the chain owner. This kit audits
+observation-instrument integrity only; no measurement was made.
