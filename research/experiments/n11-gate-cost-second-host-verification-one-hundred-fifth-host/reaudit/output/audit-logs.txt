@@ -135,3 +135,32 @@ all rows adoption-pending scratch; WIN/LOSS adjudication belongs
 to the chain owner; nodes/wall_s are df-pn bookkeeping. The
 conditioned model and every number in section D is a prediction
 from published bytes, falsifiable by the next measurement host.
+Section F: addendum - throughput-magnitude check (same session)
+-------------------------------------------------------------
+Two further published files fetched and blob-verified for the
+addendum (18 fetched files total this host):
+premeasure-14103-raws.txt (blob dde524efa6...),
+raw-passA-13758.txt (blob c3b71dd163...), plus
+third-raws-574-582-585.txt (blob b2f12b433c...) and the 103rd's
+battery-cost-preview.py (blob f65320baa7...) for provenance.
+
+throughput-magnitude-addendum-one-hundred-fifth-host.py
+(FAILURES: 0, output: throughput-magnitude-addendum.txt):
+
+F1. gate impl (168 passes): Pearson(nodes/s, ln nodes) = -0.5634;
+    fitted rate(n) = 169,101 - 4,431.61 ln(n); buckets 0-3M med
+    103,358 / 3-6M med 104,603 / 6-10M med 97,564 / 10M+ med
+    96,821 nodes/s. Segment-corrected hours: 13758 battery 2.77h
+    (-1.4%), 14103 WIN 1.33h (+2.0%), 14103 LOSS 2.72h (-0.3%).
+F2. third impl (155 clean passes): the 103rd's throughput source
+    reproduces exactly (1,156,866,361 nodes / 7,912.7 s =
+    146,204 nodes/s); Pearson = +0.0334 - magnitude-flat; r608
+    (28.3M) runs at 132,993-139,170 nodes/s.
+F3. host-effect: 97th-kit 30M rerun passes 51,281-60,713 nodes/s
+    vs 96th premeasure 131-139k at larger magnitudes -> >2x
+    wall-time host dependence; node counts remain the only
+    robust cost currency.
+
+The addendum does not change any budget materially (all effects
+within +-2%); it strengthens the soundness claim of the
+single-rate budgeting and adds the host-effect caveat.

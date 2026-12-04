@@ -95,3 +95,26 @@ bookkeeping.**
    first measured 14103 gate row falsifies or confirms the
    magnitude-conditioned ratio (the 104th's 0.8677 median checkpoint
    stands, now with the drift hypothesis testable per row size).
+## Addendum (same session): throughput-magnitude check
+
+`throughput-magnitude-addendum-one-hundred-fifth-host.py` tests
+whether either implementation's nodes/s depends on row size
+(the 103rd/104th budgets both divide by a single observed rate):
+
+- gate impl (168 raw passes): Pearson(nodes/s, ln nodes) =
+  **-0.56**; fitted rate(n) = 169,101 - 4,431.61 ln(n) - rate
+  falls ~10% from 2M-node rows (104.8k) to 24M-node rows (93.8k).
+  Segment-corrected gate hours: 13758 battery -1.4%, 14103 WIN
+  +2.0%, 14103 LOSS -0.3% - the 104th's single-rate budgets stand
+  within +-2%.
+- third impl (155 clean premeasure passes - the exact set behind
+  the 103rd's 146,204 nodes/s, reproduced exactly): Pearson =
+  **+0.03** - magnitude-FLAT; the largest rows (r608 28.3M,
+  r611 20.1M) run at 131-139k nodes/s, same as small rows. The
+  103rd's flat third budgets stand.
+- host-effect caveat: the 97th-kit 30M rerun passes ran at
+  51-61k nodes/s while the 96th premeasure ran 131-139k at LARGER
+  magnitudes (same implementation, same memoPower=22) - a >2x
+  host/load effect on wall time. Node counts, not wall seconds,
+  are the only robust cost currency (corroborating the lane's
+  node-exactness convention).

@@ -1,0 +1,27 @@
+[1] gate impl, 168 raw passes: Pearson(nodes/s, ln nodes) = -0.5634
+    fitted rate(n) = 169101 -4431.61 ln(n)
+    rate(2M)=104804 rate(5M)=100744 rate(10M)=97672 rate(15M)=95875 rate(24M)=93792 nodes/s
+    bucket 0-3M: n=48  nodes/s min 95711 med 103358 max 116448
+    bucket 3-6M: n=48  nodes/s min 94741 med 104603 max 116091
+    bucket 6-10M: n=40  nodes/s min 93820 med 97564 max 102804
+    bucket 10M+: n=32  nodes/s min 93698 med 96821 max 101394
+[2] third impl, 155 clean premeasure passes: 1156866361 nodes / 7912.7 s = 146204 nodes/s (103rd published 146,204)
+    Pearson(nodes/s, ln nodes) = +0.0334  -> magnitude-FLAT
+    r608: 28316904 nodes / 212.9 s = 132993 nodes/s (largest rows run at the same rate)
+    r608: 28316904 nodes / 203.5 s = 139170 nodes/s (largest rows run at the same rate)
+    r611: 20139304 nodes / 149.9 s = 134334 nodes/s (largest rows run at the same rate)
+    r611: 20139304 nodes / 147.3 s = 136751 nodes/s (largest rows run at the same rate)
+[3] segment-corrected gate hours (conditioned per-row nodes / fitted per-size rate, 4 passes):
+    13758 battery (50 LOSS) cond 250M/pass: flat-rate 2.81h vs size-corrected 2.77h (-1.4%)
+    14103 WIN (11)         cond 116M/pass: flat-rate 1.30h vs size-corrected 1.33h (+2.0%)
+    14103 LOSS (40)        cond 242M/pass: flat-rate 2.72h vs size-corrected 2.72h (-0.3%)
+    -> the single-rate gate budgets stand within +-2%; the 103rd's flat third budgets stand
+[4] host-effect caveat (wall-time budgets are host-dependent):
+    97th-kit 30M rerun passes (r504/508/509/517/518, 15.1-17.0M nodes): 51281-60713 nodes/s
+    96th premeasure at LARGER magnitudes (r608 28.3M, r611 20.1M): 131-139k nodes/s
+    same implementation, same memoPower=22 -> >2x host/load effect on wall time;
+    node counts (not wall seconds) are the only robust cost currency.
+
+FAILURES: 0
+nodes/wall_s are df-pn bookkeeping; no verdict is consumed.
+Standard 11x11 empty board: UNKNOWN. All rows adoption-pending.

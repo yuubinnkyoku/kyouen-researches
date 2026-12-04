@@ -134,3 +134,35 @@ two-stone root {60,27}, third move {100,108}, all closure classes
 (12643, 13758, 14103, 16513) UNKNOWN at all times; verdict not
 consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
 belongs to the chain owner; nodes/wall_s are df-pn bookkeeping.**
+## 9. Addendum (same session): throughput-magnitude check
+
+`throughput-magnitude-addendum-one-hundred-fifth-host.py`
+(FAILURES: 0) tests the single-rate assumption behind the
+103rd/104th hour budgets against per-pass wall times already in
+the published raws:
+
+- gate impl: Pearson(nodes/s, ln nodes) = **-0.5634** over 168
+  passes; fitted rate(n) = 169,101 - 4,431.61 ln(n) (104.8k @2M
+  falling to 93.8k @24M). Segment-corrected gate hours move only
+  -1.4% / +2.0% / -0.3% (13758 / 14103 WIN / 14103 LOSS): the
+  104th's single-rate gate budgets stand within +-2%.
+- third impl: the 103rd's throughput source reproduces exactly
+  (1,156,866,361 nodes / 7,912.7 s = 146,204 nodes/s over the same
+  155 clean passes); Pearson = **+0.0334** - magnitude-FLAT
+  (r608 28.3M at 132,993-139,170 nodes/s). The 103rd's flat
+  third-side budgets stand.
+- host-effect caveat: the 97th-kit 30M rerun passes ran at
+  51,281-60,713 nodes/s while the 96th premeasure ran 131-139k
+  nodes/s at larger magnitudes (same implementation, same
+  memoPower=22) - a >2x host/load effect on wall time. Node
+  counts, not wall seconds, are the only robust cost currency;
+  hour figures in this log and the 103rd/104th kits are planning
+  estimates, while all cross-host guarantees in this lane remain
+  node-exact.
+
+Addendum provenance: two further evidence files fetched and
+blob-verified (premeasure-14103-raws.txt `dde524efa6...`,
+raw-passA-13758.txt `c3b71dd163...`), plus third-raws-574-582-585
+(`b2f12b433c...`) and the 103rd's battery-cost-preview.py
+(`f65320baa7...`); 18 files fetched and blob-verified this host
+in total.
