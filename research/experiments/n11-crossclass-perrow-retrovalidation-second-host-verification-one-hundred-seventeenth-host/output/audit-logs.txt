@@ -1,0 +1,94 @@
+=== n11 117th host audit log, kit 5 (audit-only) ===
+Date: 2026-12-04. Host: 117th long-term-lane execution, fifth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 16 input git blob sha1s the 116th kit-5 verified are exact at
+current HEAD (16 unique blobs), plus the 116th kit-5 script,
+output and audit-log blobs (19 checks, 19 unique). The 116th
+script/output md5 self-claims (script 91bb407b..., output
+6212f0e3...) and the 46-line output claim all match this host's
+recomputation.
+
+--- Section B: unchanged re-execution ---
+The 116th kit-5 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 6212f0e35ff502da3b47329d7bdd9db8). Each run
+internally re-fires the 115th kit-5 chain once more,
+byte-identical. The 116th kit 5 is now a two-host-verified
+publication.
+
+--- Section C: fifteenth structural variant ---
+Exact-rational (fractions.Fraction) arithmetic end-to-end for all
+four fits: hand-written quote-aware state-machine CSV splitter,
+raw-moment normal equations by one-step Gaussian elimination (OLS
+and WLS), statistics.median, Decimal.ln() at prec 60 as the only
+transcendental ingress converted to an exact rational. Comparison
+discipline: the SAME tolerance convention the chain published
+(string equality on print-convention values, 5e-9 on the
+boundary-distance min); no tolerance was adjusted after seeing a
+comparison. Re-derived and matched against the 116th's published
+text: the fit lines under print-convention string equality (full
+1.1229 -0.01657 env 0.0191; history refit 1.1385 -0.01759 env_h
+0.0192; anchored refit 1.1375 -0.01751 env 0.0193; weighted refit
+1.1452 -0.01802), the cross-class line (worst |rel| 0.0109 = 57%
+of envelope_h; margins r574 0.57x / r582 0.09x / r585 0.07x /
+r580 0.00x), the 20-cell matrix count (20/20 INSIDE) and the
+boundary-distance line (min 1.05e-06 within 5e-9). Domain anchors
+under the exact-rational fit: transfer-anchored r574 re-score
+(pred 15617269, band [15260568, 15973971], gate 15412011 ->
+INSIDE, |rel| 0.0111 = 58% of the anchored envelope), cross-class
+4/4 INSIDE under the history refit.
+
+--- Section D: new robustness layers ---
+(a) EXACT hat-matrix + PRESS identities for BOTH the anchored
+    refit (26 rows) and the 1/third-weighted WLS refit (23 rows):
+    over the rationals each diagonal sum equals 2 EXACTLY (dev 0,
+    not within a tolerance) and the leave-one-out refit residual
+    equals resid_i/(1-h_ii) EXACTLY for every row of both designs
+    (max dev 0). The WLS identities are new to the chain; the
+    112th-116th kits never verified a weighted design's hat
+    matrix.
+(b) 24-CELL estimator-by-row verdict matrix: the four cross-class
+    rows (r574/580/582/585) under SIX estimators (history,
+    anchored, 1/third-weighted, Theil-Sen, Siegel RM, and the FULL
+    36-pair OLS as a new sixth estimator): 24/24 INSIDE.
+(c) The 116th 20-cell minimum-slack value (0.3913) re-derived
+    exactly over the rationals; extended 24-cell minimum-slack
+    0.3590 (the full-fit pool tightens but stays positive);
+    rounding-boundary distance audit min 1.05e-06 over the 11
+    print-convention anchors (threshold 1e-7), matching the
+    published value.
+
+--- Section E: negative controls ---
+A (x2 tampered r574 third escapes the falsification band)
+re-fired under the exact-rational variant; NEW published-text
+controls B (116th r574 margin 0.57x -> 0.67x), C (116th
+weighted-refit slope -0.01802 -> -0.01902), D (116th matrix count
+20/20 -> 19/20) and E (116th minimum-slack 0.3913 -> 0.4913) are
+all detected by this kit's own reverifier, proving it reads the
+published bytes. The reverifier checks the weighted-refit line,
+all four per-row margins, the 20-cell matrix count and the
+minimum-slack value, and accepts the untampered 116th text
+(guard). No-op replace guards throughout.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism; one run takes about 5 seconds).
+Script: crossclass-perrow-retrovalidation-second-host-verification-one-hundred-seventeenth-host.py
+  md5 1dbe295cbd1028dc25d84cc12e2a6328
+Output: second-host-verification.txt (50 lines)
+  md5 2c6357584293ce08e824568bd4f6e2f1
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit verifies published
+arithmetic and adds robustness layers only; the transfer validation
+verified here is a cross-class TRANSFER validation of the per-row rule
+on published bytes, not evidence about any verdict, and no measurement
+has been made on this host.
