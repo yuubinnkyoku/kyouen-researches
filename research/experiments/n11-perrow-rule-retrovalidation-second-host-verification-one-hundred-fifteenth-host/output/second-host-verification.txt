@@ -1,0 +1,39 @@
+[0] input integrity: 16/16 git blob sha1 checks exact at current HEAD;
+    16 unique blobs; 114th kit-4 script/output md5 claims + 41-line claim
+    + audit-log blob machine-checked
+[1] unchanged re-execution x2 of the 114th kit-4 script: both byte-identical
+    to the published output (md5 8adbc3dff56863d12b8ea438e466d788, exit 0 both times)
+[2] twelfth structural variant (exact rational): full fit
+    1.1229 -0.01657 env 0.0191; history refit 1.1385 -0.01759 env_h 0.0192
+[3] 114th published output regex-parsed: fit lines, full-fit replay,
+    Theil-Sen, envelope_h jackknife, leverage, critical-envelope and
+    fresh-row LOO lines all match the exact recomputation
+[4] domain anchors under the exact fit: total-rule line (actual 47031503,
+    point_h 46.98M, envelope [45.93M, 48.03M], falsification [44.88M, 49.08M]),
+    per-row 9/9 INSIDE, total INSIDE
+[5] new layers: (a) exact-rational hat matrix: trace(H) == 2 EXACTLY as a
+    rational identity (not just to 10 decimals), every h_ii in (0, 1)
+    (max 0.1973, min 0.0435) - the PRESS route is mathematically exact for
+    this design; (b) boundary-distance audit: min 1.05e-06 over 6 anchors
+[6] negative controls A/B re-fired under the exact variant; new published-text
+    controls C (worst 0.0110->0.0120) and D (jackknife 0.0203->0.0303)
+    both detected by this kit's own reverifier
+
+FAILURES: 0
+
+Second-host verification of the 114th kit 4 stands: unchanged re-execution
+byte-identical, every published number reproduced under string equality by a
+twelfth structural variant (exact rational), and two new layers (exact
+hat-matrix identity trace(H)==2, boundary-distance audit) leave both
+registered rules' retro verdicts intact.
+
+Retrospective validation of the RULES only; no measurement was made and no
+verdict is consumed. 9 rows is a small sample; this shows out-of-sample
+credibility on the one published wave-to-wave test, not immunity to misfire.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. No measurement has been made on this
+host.
