@@ -1,0 +1,99 @@
+=== n11 107th host audit log (audit-only) ===
+Date: 2026-12-04. Host: 107th long-term-lane execution, audit-only
+(no compiler toolchain, no git binary, direct network 403, python3
+only, GitHub via the connector API). No measurements; everything
+below is machine-verified arithmetic on published bytes only.
+Session-start HEAD: 7bb25c38 (w143 k=579); pre-push HEAD re-fetch:
+016fe127 (w143 k=867). Both are fast-lane w143 commits.
+
+--- Section A: fetch-back record (git blob sha1 verified) ---
+Method note: the connector's inline file fetch elides large/repeat
+downloads in this environment, so every file below was instead
+reconstructed from its publication commit's unified diff
+(get_commit full_patch, parsed with a local python3 hunk parser)
+and verified by computing git blob sha1 locally (python3 hashlib,
+"blob <len>\0" + bytes) against the sha reported by the connector
+and/or the 106th's published audit log. 0 mismatches.
+
+106th-host artifacts (commits 47d2910f + 787c5025), 9 files:
+  76e6d3d9dfd9efabd944ab54c0c788895ce02f4b  README.md (post-addendum)
+  f729998b51f03bb5f30b8cf96db67542e2866d67  backlog-prediction-ledger-one-hundred-sixth-host.py
+  54a10d0cacd8dc4a6d3fd9d80d54f0b070266fb5  ledger-legal-covariate-addendum-one-hundred-sixth-host.py
+  693d2b4831e82345c2d0b0cc257f4251643bcb2a  prediction-ledger-529-703.csv
+  30c296ca0c267ddfef3b7fb4bc4d2e694b4eeb58  ledger-report.txt
+  411fca58e04b67c1b4ac6c368bf1af6a2f2b0118  score-demo-r580.txt
+  2b4a17d61058415d2f25a99afff607addca50751  audit-logs.txt
+  791d2743c69a07c3f1d0f205a62f5da7fc237fa9  legal-covariate-addendum.txt
+  8f30662994b3f0e131566b094f230bde3b991e6c  research/log/2026-12-04-n11-backlog-prediction-ledger-one-hundred-sixth-host.md
+
+Ledger input files (their own publication commits), 10 files:
+  3448e3d34ef5c5a02884573d20b2e13ca8133f70  gate-segment-492-519-plus-580-ninetyfifth-host.csv (53adea65)
+  16e69956611d7cec62d5db7ca108ff554acc5d55  third-30m-reruns-deferred-rows.txt (53adea65)
+  819dd3c32c0d74781be54e0b2f2f04f0168f904e  premeasure-14103-598-649-ninetysixth-host.csv (53adea65)
+  f1c972a5dc45874f7ac4ba34fe1f7df1d5abca14  results-class12643-520-528.csv (870f1702)
+  02f08f9446017248b204837f6f90a559f7544cca  worklist-facts-492-703-r528end.csv (870f1702)
+  81c9df104a2c9351e37382036689fe61ffe0b291  results-class13758-winrows-574-582-585.csv (c5fd7cbb)
+  cbc68cfc801e820471798162faefaf28407e6c43  results-class13758-rows545-597.csv (a775e2ae)
+  cb833b56b70c55f81779128d77ccb1051f961483  frontier-inputs-529-703.csv (8ec89fea)
+  bfaa04c56257e881179d1fe08bbbcbe27ca2925a  r580.input.csv (61e47563 state)
+  bfaa04c56257e881179d1fe08bbbcbe27ca2925a  r628.input.csv (61e47563 state, same blob)
+
+Kit inputs, 172 engine input CSVs + 4 manifests/sha256 lists:
+  102nd kits (599f31fa base + 61e47563 newline repair): 50 + 53
+    inputs; all 103 match their input-manifest sha256 lines at HEAD
+    state. The 61e47563 repair is re-derived, not assumed: the
+    599f31fa bytes lacked trailing newlines (r545 additionally had
+    a stray blank second line); 61e47563 normalized every input to
+    a single line + trailing newline and did NOT touch the
+    manifest sha256 lines - i.e. the manifests always described the
+    repaired bytes, and the pre-repair publication was transiently
+    inconsistent with its own manifest (now resolved on main).
+  99th kit (7e0a7aca): 16 inputs (529-544), all match
+    input-sha256.txt.
+  100th kit (6d76fffc): 53 inputs (651-703) + manifest, all match.
+
+--- Section B: second-host re-run of the 106th scripts ---
+Unchanged re-runs against the fetched, blob-verified bytes:
+
+  1. backlog-prediction-ledger-one-hundred-sixth-host.py
+     (blob f729998b): prediction-ledger-529-703.csv byte-identical
+     (diff empty); stdout identical to the published
+     ledger-report.txt except line 19, the [E] output-path line,
+     which is host-dependent by construction (the script prints
+     the ledger path relative to the repo root it is given).
+     FAILURES: 0.
+  2. same script with --score (r580's published gate 2,208,019):
+     identical to score-demo-r580.txt except the [H] score-input
+     path line (host-dependent).
+  3. ledger-legal-covariate-addendum-one-hundred-sixth-host.py
+     (blob 54a10d0c): output byte-identical (diff empty) to the
+     published legal-covariate-addendum.txt. FAILURES: 0.
+
+The 106th's ledger, score mode and legal-covariate addendum are
+now second-host-verified.
+
+--- Section C: new verifier (this host) ---
+independent-kit-ledger-verification-one-hundred-seventh-host.py:
+FAILURES: 0. See independent-verification.txt and the README for
+the five result groups ([A] 172 kit inputs verified at HEAD state,
+[B] kit==facts==ledger identity for all 172 rows + frontier
+byte-equality, [C] 922 numeric ledger cells recomputed
+independently with 0 mismatches, [D] r580 checkpoint IN / +10%
+tamper OUT, [E] three negative controls firing).
+
+--- Section D: main-movement sweep since the 106th host ---
+Commits on main between 787c5025 (106th addendum) and pre-push
+HEAD 016fe127:
+  7bb25c38  w143 k=579 measurement (fast lane)
+  016fe127  w143 k=867 measurement (fast lane)
+Both touch only w143 fast-lane paths; zero n11-lane paths. The n11
+data directories this verification reads (99th/100th/102nd kit and
+output dirs, 96th/97th output dirs, 106th ledger dir) have no
+commits other than their own publication commits, so the bytes
+verified here are exactly the bytes on main HEAD.
+
+--- Section E: result ---
+FAILURES: 0 in every section.
+Standard 11x11 empty board: UNKNOWN. All rows adoption-pending;
+no verdict consumed; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping.
