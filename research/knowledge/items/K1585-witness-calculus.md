@@ -25,22 +25,22 @@ relations:
     target: K1577
     note: "死亡構造 (命題 R・starvation) の witness 素数側の完全特徴付けを提供。飢餓 witness 分布 2:9482・3:7550・5:2322 (k=4..170) は全て定理 W の帰結と整合。"
 artifacts:
-  - path: research/experiments/w105-witness-calculus-f2table-20261203/proof.md
+  - path: research/experiments/w105-witness-calculus-fm-f2table-20261203/proof.md
     role: proof
     note: "§0 規約・§1 補題 D (CRT 繊維構成)・§2 定理 W の証明 (繊維二分法: unpinned/p∤k・unpinned/p|k・pinned ε=±1 の全ケース) と系 W1 (L″ 独立再導出)・W2 (witness ⟹ p|k)・§3 定理 FM の証明 (合成/偶数/3mod4 素数の障害 3 種 + 1mod4 素数の判別式 −4Λ′² 構成・全単射)・§4 f=2 表拡張と周期補題 (effA/effB の素冪分解証明概要)・§5 機械検証・§6 限界 (a10 の閉形式は未予想)・§7 再現コマンド。"
-  - path: research/experiments/w105-witness-calculus-f2table-20261203/w105.js
+  - path: research/experiments/w105-witness-calculus-fm-f2table-20261203/w105.js
     role: verifier
     note: "w102.js コア (patternN/G・onPins・forcingFlag・pinState・cylinders・strictlyBlocked・ldcDead・trivialWits) を不改変移植 + 列挙を増分集計 (クラス文字列非保持) に再構成。新規: witness calculus 検査 (定理 W)、フリップ対検出と a10/a20 全単射検査 (定理 FM)、effA/effB/f2Period (周期補題)、公表値回帰 (崩壊数・周期 k=4..36・フリップ対 k=5/13/17/29)。モード: node w105.js full <kmin> <kmax>。"
-  - path: research/experiments/w105-witness-calculus-f2table-20261203/outputs/w105_full_4_100.txt
+  - path: research/experiments/w105-witness-calculus-fm-f2table-20261203/outputs/w105_full_4_100.txt
     role: data
     note: "k=4..100 両側: 実現 17,183・LDC 一致 (w102 公表 194 per-k 行と完全一致)・定理 W・FM 違反 0・飢餓 witness 2:4092・3:3324・5:974 (w102 公表分布と完全一致)・フリップ対 k=5/13/17/29/37/41/53/61/73/89/97。"
-  - path: research/experiments/w105-witness-calculus-f2table-20261203/outputs/w105_full_101_130.txt
+  - path: research/experiments/w105-witness-calculus-fm-f2table-20261203/outputs/w105_full_101_130.txt
     role: data
     note: "k=101..130 両側: 実現 8,658・per-k 行 w102 と完全一致・k=121: NPGL collapse=24 period=71995・GSPLIT collapse=48 period=575960 (patterns−dead 算術 240−216/320−272 と一致)・フリップ対 k=101/109/113。"
-  - path: research/experiments/w105-witness-calculus-f2table-20261203/outputs/w105_full_131_160.txt
+  - path: research/experiments/w105-witness-calculus-fm-f2table-20261203/outputs/w105_full_131_160.txt
     role: data
     note: "k=131..160 両側: 実現 9,876・per-k 行 w102 と完全一致・フリップ対 k=137/149/157・k=169 は含まれず (161..170 側)。"
-  - path: research/experiments/w105-witness-calculus-f2table-20261203/outputs/w105_full_161_170.txt
+  - path: research/experiments/w105-witness-calculus-fm-f2table-20261203/outputs/w105_full_161_170.txt
     role: data
     note: "k=161..170 両側 (新規 out-of-sample): 実現 3,876・alive 側 LDC 一致 736/736・D 違反 0・定理 W・FM 違反 0・k=169 (13²): collapse 20/40 でフリップ対なし (定理 FM: 合成数)・フリップ対なしのチャンク (1mod4 素数が 161..170 に存在しない)。"
   - path: research/log/2026-12-03-w105-witness-calculus.md
@@ -81,7 +81,7 @@ NPGL/GSPLIT 両側・k ≥ 4・M = L / 2L・実現パターン P・素数 p | M 
 
 ## 根拠
 
-実験 research/experiments/w105-witness-calculus-f2table-20261203/
+実験 research/experiments/w105-witness-calculus-fm-f2table-20261203/
 (proof.md: 定理 W・FM の全称証明と周期補題・w105.js 検証器・outputs k=4..170)。
 定理は全称証明つき。機械検証は独立した有限確認 (k=4..170・39,593 実現パターン・全違反 0)。
 

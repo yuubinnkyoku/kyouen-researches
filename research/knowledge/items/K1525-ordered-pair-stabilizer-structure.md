@@ -17,8 +17,7 @@ artifacts:
   - {path: research/experiments/w52-ordered-stabilizer-structure-20261202/w52.js, role: verifier, note: "q=2..13でFAM/CLO/EXH（G0全要素列挙・集合一致・無秩序位数）/STRUCT（可換性・P5≡P6nc・Z(G0)中心性と極大性）を検証。全ALL PASS。"}
   - {path: research/experiments/w52-ordered-stabilizer-structure-20261202/w52-p2unord.js, role: verifier, note: "P2無秩序構造（Weyl元s: s²=l_{−I}・トーラス反転・Z自明）をq=3..9で検証。全PASS。"}
   - {path: research/experiments/w52-ordered-stabilizer-structure-20261202/README.md, role: manifest, note: "主張表・再現方法・実行環境開示"}
-  - {path: research/experiments/w52-ordered-stabilizer-
-structure-20261202/outputs/w52_q13.txt, role: output, note: "q=13（4,798,248要素全列挙）ALL PASS・49.0s"}
+  - {path: research/experiments/w52-ordered-stabilizer-structure-20261202/outputs/w52_q13.txt, role: output, note: "q=13（4,798,248要素全列挙）ALL PASS・49.0s"}
 ---
 
 # K1525: G0 順序対安定化群の明示族と構造同定
