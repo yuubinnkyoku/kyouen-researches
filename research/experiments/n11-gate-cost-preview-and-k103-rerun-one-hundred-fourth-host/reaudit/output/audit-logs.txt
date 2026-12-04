@@ -93,3 +93,17 @@ Parsing notes (recorded for the next host)
   against the published CSVs is what catches this class of bug.
 - mawk 1.3.4 on this host segfaults on multi-associative-array awk
   programs over these files; use python3 for raw parsing.
+
+Section D: publication fixup (recorded for completeness)
+------------------------------------------------------
+The first push of this kit lost 3 bytes from the preview script
+(two PEP8 blank lines and one closing paren in the esc13758
+print, leaving the pushed copy a syntax error) - a transcription
+loss in the push payload, caught by the fetch-back git-blob-sha1
+check. Fixed in the follow-up commit by fetching the remote
+body, applying the three surgical replacements, verifying the
+resulting blob sha1 (8803d073...) in-sandbox before pushing.
+All six kit files now fetch-back blob-identical to the
+authoritative local versions. Lesson (adds to the 102nd-host
+lesson): never hand-transcribe long file content into a push;
+fetch remote, patch surgically, verify sha, then push.
