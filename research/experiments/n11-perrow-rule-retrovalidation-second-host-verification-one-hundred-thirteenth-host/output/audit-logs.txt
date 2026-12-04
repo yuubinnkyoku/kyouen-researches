@@ -1,0 +1,79 @@
+=== n11 113th host audit log, kit 4 (audit-only) ===
+Date: 2026-12-04. Host: 113th long-term-lane execution, fourth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+8/8 git blob sha1 checks exact at current HEAD (same input set as
+kits 1-3 of this session's verification chain; the recovered
+premeasure CSV is shared).
+
+--- Section B: unchanged re-execution ---
+The 112th kit-5 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 556e6f6311591b0fcb0c1bf4df4fa329). The 112th kit 5 is
+now a two-host-verified publication.
+
+--- Section C: sixth structural variant ---
+Manual comma parsing; centered-sum OLS; an algebraic-deletion
+leave-one-out envelope (running sums with the held-out point
+removed in closed form, instead of per-fold refits); a
+squared-difference band test. Comparison discipline: NO numeric
+tolerances anywhere - every published number is regex-parsed from
+the output text and required to equal the variant's value under
+the SAME format string (e.g. "%.4f" % a == "1.1229"), so a
+variant that is off in the last printed digit fails loudly.
+Reproduced: both fit lines (full 1.1229/-0.01657 env 0.0191;
+history 1.1385/-0.01759 env_h 0.0192), the drift line
+(+0.0156/-0.00102/-0.02M/0.04%), all 9 per-row lines
+field-by-field including band endpoints and IN verdicts, the 9/9
+summary (worst 0.0116 = 61% of envelope_h), the total-rule line
+(actual 47,031,503 = 47.03M; point_h 46.98M; envelope
+[45.93M, 48.03M] INSIDE; falsification [44.88M, 49.08M] INSIDE)
+and the reference band ([45.94M, 48.02M] INSIDE).
+
+--- Section D: new robustness layers ---
+(a) Full-fit replay (in-sample for the fit, noted honestly):
+    9/9 INSIDE, worst 0.0110 = 58% of env; total point 47.00M,
+    band [45.96M, 48.04M], actual INSIDE.
+(b) Theil-Sen history refit (median of 253 pairwise slopes):
+    1.1272/-0.01686; 9/9 INSIDE, worst 0.0113 = 59% of env_h;
+    total 46.99M, actual INSIDE.
+(c) envelope_h jackknife (23 leave-one-history-out refits):
+    env_h range [0.0143, 0.0203]; row-verdict flips 0/23,
+    total-verdict flips 0/23.
+
+--- Section E: negative controls ---
+A (+20% gate tamper on r520: per-row OUT, total 48.84M outside the
+envelope band, still inside the falsification band), B (5% history
+gate tamper on r492 moves the refit to 1.1883/-0.02070 env 0.0472),
+C (x1.5 third tamper on r522: per-row OUT, point 49.06M) all
+re-fire under the variant implementation, and each published
+control number matches by string equality.
+
+--- Section F: draft bugs caught by this kit's own checks ---
+One draft bug: the first draft compared the "61% of envelope_h"
+figure with a numeric tolerance (abs(x-61) <= 1), which is
+threshold-shopping by another name; replaced with exact
+print-convention string equality ("%.0f" % (100*worst/envh) ==
+published string), the same discipline as every other number in
+this kit. Caught by the kit's own check before publication.
+
+--- Section G: result ---
+FAILURES: 0 in every section. Two consecutive runs of the fixed
+kit are byte-identical (determinism).
+Script: perrow-rule-retrovalidation-second-host-verification-one-hundred-thirteenth-host.py
+  md5 701823ce7e2fc2df16c9469e9ae7ed6a
+Output: second-host-verification.txt
+  md5 a86b4e1bd75d38c6fd3ec5cd5b297114
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit validates the
+RULES' out-of-sample credibility on published bytes only; it is not
+evidence about any verdict, and no measurement has been made on this
+host.
