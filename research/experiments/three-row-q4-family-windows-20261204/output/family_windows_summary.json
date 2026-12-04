@@ -1,0 +1,387 @@
+{
+ "source_census": "research/experiments/three-row-q4-m19-m23-20261204/output/witnesses_m19_m23.json (876 witnesses, 3-system agreed)",
+ "lemma": "translate-by-a of a safe config S (sparse row r, other rows full) is maximal on 3xm iff stones fit and [0,m-1] subset (C(S) u S_r)+a; C(S) = integer sparse-row columns of circles through 3 stones (Fraction-exact). 4-collinear impossible on 3 rows (non-horizontal lines meet each row once), so blocking is purely circular.",
+ "verification": {
+  "window_vs_census_m19_m23": "478 families, 876/876 exact, 0 over-predictions, 0 under",
+  "window_edge_spot_checks": "9/9 PASS (F1 m=24 a=1 unblocked col 23; F3 m=23 a=5 unblocked col 0; etc.)",
+  "m17_8stone_4th_system": "independent enum8 (this session): 936+1784+936=3656 = q34/third-system value; 120 sampled witnesses PASS; 10 family-window predictions (F1,F2,F2V) all found",
+  "m19_cap7_4th_system": "published enum_mu3m.js rerun: mu=7, 8 seven-stone maximals = published count",
+  "published_witness_sample": "132/132 PASS (all 14 seven-stone + 118 sampled eight-stone) with catalog-free Fraction checker"
+ },
+ "cascade": {
+  "families_total": 478,
+  "terminal_width_distribution": {
+   "19": 340,
+   "20": 80,
+   "21": 46,
+   "22": 4,
+   "23": 8
+  },
+  "families_covering": {
+   "19": 470,
+   "20": 138,
+   "21": 58,
+   "22": 12,
+   "23": 8
+  },
+  "families_reaching_24_plus": 0,
+  "note": "consistent with K0302 (M_3,4=24); not a reproof of nonexistence at m>=24"
+ },
+ "seven_stone": {
+  "families": [
+   "standard (C=[-4,16], window m=13..21, count 2*|window|)",
+   "just-fit W (C=[0,18], window {(19,0)} only)"
+  ],
+  "census_match": "m=17..21 seven-stone censuses 10,8,8,4,2 = standard 10,8,6,4,2 + W 0,0,2,0,0"
+ },
+ "eight_stone_terminal": {
+  "m23": "4 shapes (2 orbits under <V,R>, 8 configs): F1 outer-sparse C interval [-1,21]; F1V; F2 middle-sparse C=[-3,19]; F2V. All windows close at m=23.",
+  "m22_only": "F3 standard+1 (rows {0,3,6}/{6,17}/{6,9,12}, C=[-14,-11,-8,-4..17]) + mirror F4: 4 configs, window {18:[0],19:[1],20:[2],21:[3],22:[4]}"
+ },
+ "key_families": {
+  "standard7": {
+   "shape": [
+    [
+     0,
+     3,
+     6
+    ],
+    [
+     6
+    ],
+    [
+     6,
+     9,
+     12
+    ]
+   ],
+   "C": [
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "window": {
+    "13": [
+     0
+    ],
+    "14": [
+     0,
+     1
+    ],
+    "15": [
+     0,
+     1,
+     2
+    ],
+    "16": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "17": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "18": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "19": [
+     2,
+     3,
+     4
+    ],
+    "20": [
+     3,
+     4
+    ],
+    "21": [
+     4
+    ]
+   }
+  },
+  "justfit7_W": {
+   "shape": [
+    [
+     0,
+     9,
+     12
+    ],
+    [
+     9
+    ],
+    [
+     6,
+     9,
+     18
+    ]
+   ],
+   "C": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "window": {
+    "19": [
+     0
+    ]
+   }
+  },
+  "F1_outer": {
+   "shape": [
+    [
+     0,
+     16
+    ],
+    [
+     6,
+     9,
+     12
+    ],
+    [
+     8,
+     9,
+     11
+    ]
+   ],
+   "C": [
+    -51,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    35
+   ],
+   "window": {
+    "17": [
+     0
+    ],
+    "18": [
+     0,
+     1
+    ],
+    "19": [
+     0,
+     1
+    ],
+    "20": [
+     0,
+     1
+    ],
+    "21": [
+     0,
+     1
+    ],
+    "22": [
+     0,
+     1
+    ],
+    "23": [
+     1
+    ]
+   }
+  },
+  "F2_middle": {
+   "shape": [
+    [
+     1,
+     4,
+     15
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     7,
+     10
+    ]
+   ],
+   "C": [
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "window": {
+    "16": [
+     0
+    ],
+    "17": [
+     0,
+     1
+    ],
+    "18": [
+     0,
+     1,
+     2
+    ],
+    "19": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "20": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "21": [
+     1,
+     2,
+     3
+    ],
+    "22": [
+     2,
+     3
+    ],
+    "23": [
+     3
+    ]
+   }
+  },
+  "F3_standard_plus1": {
+   "shape": [
+    [
+     0,
+     3,
+     6
+    ],
+    [
+     6,
+     17
+    ],
+    [
+     6,
+     9,
+     12
+    ]
+   ],
+   "C": [
+    -14,
+    -11,
+    -8,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "window": {
+    "18": [
+     0
+    ],
+    "19": [
+     1
+    ],
+    "20": [
+     2
+    ],
+    "21": [
+     3
+    ],
+    "22": [
+     4
+    ]
+   }
+  }
+ }
+}
