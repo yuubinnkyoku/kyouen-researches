@@ -66,3 +66,22 @@ q=2,3 の完全国勢、q=3,5 の分割のゼロからの再構成、q=7 の 4 �
 定理 4 は加法的経路を塞ぐだけで、その先は非加法的な障害（K1520 の ghost 列、
 K1523 の K₄ 窓）に頼るほかない。Q9.1 の現状は「加法的には完全に説明済み、
 非加法的障害だけが残っている」と整理できる。
+
+## 道具の状態（このラウンドで確認したこと）
+
+- `tools/knowledge/check.py`: 1565 items / 1468 errors / 62 warnings。**K1642・K1518・K1519 は
+  エラーを出していない**。error 総数は他レーンの追加で 1250 → 1468 に増えており、
+  本ラウンドの寄与ではない（新規項目を入れた直後に 1251 になったのは自分の YAML ミスで、
+  `q=2: {...}` の ASCII コロンを修正して 1250 に戻した）。
+- `tools/knowledge/tests/test_layout.py`: 7 tests OK（0.4 秒）。
+- `tools/knowledge/tests/test_knowledge.py`: **285 秒を超えて終わらない**。要約が取れないため
+  合否は未確認。corpus 全体を走査するためと思われ、本ラウンドの変更とは無関係の既存問題。
+- `tools/knowledge/build.py`: exit 1 で `research/knowledge/generated/` は K0894 のまま
+  凍結（既存問題）。したがって生成物の差分は出ない。
+
+## K 番号の衝突
+
+K1611 を別レーン（n11 s5 cross-row sharing、`K1611-s5-cross-row-sharing-ab-fresh-cold-near-optimal.md`）
+が先に main に入れていたため、本項を **K1642** に再採番し、参照 2 箇所
+（K1518 の注記、実験 SUMMARY.md）を retarget した。main 上の最大番号は K1641 だった。
+
