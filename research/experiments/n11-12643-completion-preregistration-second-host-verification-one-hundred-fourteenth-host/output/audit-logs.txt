@@ -1,0 +1,104 @@
+=== n11 114th host audit log, kit 2 (audit-only) ===
+Date: 2026-12-04. Host: 114th long-term-lane execution, second kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+16/16 git blob sha1 checks exact at current HEAD: the 11 shared
+inputs of the 112th kit 3 (frontier file and recovered premeasure
+CSV included), plus the 113th kit-2 script (29d003e2...), output
+(af4f33a5...), audit-log (5e3aa97b...), and the 112th kit-3 script
+(63cef82d...) and output (befdfed4...). The 113th script md5
+94705dc9..., the 113th output md5 101a53a1..., and the 112th
+output md5 9c5fb506... are machine-checked.
+
+--- Section B: unchanged re-execution ---
+The 113th kit-2 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 101a53a1f4e5d6f37424a954ae93a94a). The 113th kit 2 is
+now a two-host-verified publication; the 112th kit-3
+pre-registration it verified is thereby re-confirmed on a third
+host.
+
+--- Section C: seventh structural variant ---
+csv.reader quoted-field parsing; OLS via 2x2 normal equations
+solved by Gaussian elimination with partial pivoting; a
+divmod-expressed quantile of the same published i/j/w convention;
+fsum mean; the exact binomial tail recomputed via the complement
+route P(X>=6) = 1 - P(X<=5) in Fraction arithmetic. Reproduces
+from raws: the model (OLS 1.1229/-0.01657, env 0.0191), the
+37-row class history stats, the recovered-premeasure cross-checks
+(23 overlap rows, 504 cap-vs-30M, 529 single-pass, deferred 30M
+rows A/B identical), the r529 rank 30/37, the provenance closure
+(HEUR 4,915,606 == r522's third in both artifacts; ledger pred
+4,264,780 == fit(HEUR); constant rank 16/37), and the 16-row
+ledger/facts/frontier anchoring (0 mismatches). Reproduces via
+regex on the 112th published text: all three bootstrap lines
+(MT/LCG64/SplitMix64 P5/P50/P95/P0.5/P99.5), the pre-registered
+band [76.9M, 127.9M] / falsification [67.5M, 143.3M], the
+heuristic contrast 68.2M, and the cap-count prediction (p=0.1351,
+E[X]=2.03, P(X>=6)=0.0102). Reproduces via regex on the 113th
+published text: the sixth-variant [2] line (model, history stats,
+rank, provenance, anchoring), the xorshift64 band P5 76.7M /
+P95 126.5M / P0.5 65.5M / P99.5 140.5M, the MT 5000-trial line
+(P5 77.0M / P95 127.1M / P0.5 67.2M / P99.5 142.2M, shifts
+0.76M / 1.11M), and the exact-Fraction tail
+3402213178482845078125/333446267951815307088493 (verified as an
+exact rational by the complement route, not just as a float).
+
+--- Section D: new robustness layers (not in the 112th/113th chain) ---
+(a) History leave-one-out sensitivity of the exchangeability
+    band: 37 refits (each dropping one history row, fresh MT
+    seed 110, 2000 trials, 36-row pool). Refit P5 range
+    [73.7M, 79.4M], refit P95 range [121.4M, 129.0M]; every
+    refit CORE band stays inside the published falsification
+    interval [67.5M, 143.3M]. Dropping any single history row
+    moves the core band by at most ~5.5M.
+(b) Half-split stability of the 5000-trial MT set: first 2500 vs
+    last 2500 trials give P5-P95 [77.2M, 127.9M] / [77.2M,
+    127.9M], dev vs the full set 0.71M.
+(c) Exact-Fraction neighbour tails bracketing the pre-registered
+    [0, 5] cap-count band: P(X>=5) =
+    13968080116759094678125/333446267951815307088493 ~=
+    0.041890, P(X>=7) =
+    650685329973405078125/333446267951815307088493 ~=
+    0.001951 (both exact rationals, complement route).
+
+--- Section E: negative controls ---
+A (tampered ledger key vs frontier), B (tampered r522 third ->
+provenance), C (tampered r529 checkpoint constant), D (tampered
+ledger legal vs facts) all re-fire under the seventh variant.
+New published-text controls: E (the 113th published xorshift64
+"P5 76.7M" is tampered to 86.7M - this kit's regex reverifier
+detects it) and F (the 113th published exact-Fraction numerator's
+last digit is tampered - detected as an exact-rational
+mismatch). E/F prove the reverifier reads the published bytes.
+
+--- Section F: draft bug caught by this kit's own checks ---
+The draft history-LOO check required each refit's P0.5/P99.5 TAIL
+endpoints to sit inside the published P0.5-P99.5 interval; that
+fails ~32/37 by construction (a fresh sample's 0.5th percentile
+falls below the published one about half the time), and the first
+run said exactly so. The check was redesigned honestly: the
+refit CORE bands (P5-P95) must stay inside the published
+FALSIFICATION interval, which is the claim actually being made.
+The redesigned check passes 37/37 with the ranges recorded above.
+
+--- Section G: result ---
+FAILURES: 0 in every section. Two consecutive runs of the fixed
+kit are byte-identical (determinism).
+Script: prereg-12643-completion-second-host-verification-one-hundred-fourteenth-host.py
+  md5 6ceb13318278970a80ad659471980061
+Output: second-host-verification.txt (34 lines)
+  md5 2366f0140241b6e13d11d10236067f3e
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. The pre-registration
+verified here is a falsifiable planning prediction only; it is not
+evidence about any verdict, and no measurement has been made on this
+host.

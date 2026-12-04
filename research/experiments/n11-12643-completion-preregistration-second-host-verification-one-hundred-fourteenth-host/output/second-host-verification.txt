@@ -1,0 +1,34 @@
+[0] input integrity: 16/16 git blob sha1 checks exact at current HEAD;
+    113th kit-2 script/output md5 and 112th kit-3 output md5 machine-checked
+[1] unchanged re-execution x2 of the 113th kit-2 script: both byte-identical
+    to the published output (md5 101a53a1f4e5d6f37424a954ae93a94a, exit 0 both times)
+[2] seventh structural variant: model OLS 1.1229 -0.01657 env 0.0191; history 37 rows; r529 rank 30/37; provenance closed; 16-row anchoring 0 mismatches
+[3] 112th published output regex-parsed: model line, history stats, r529 rank,
+    provenance, heuristic contrast, 3/3 bootstrap lines, pre-registered band +
+    falsification threshold, cap-count all match the seventh variant
+[4] 113th published output regex-parsed: sixth-variant [2] line, xorshift64
+    band, MT 5000-trial line, exact-Fraction tail all match the seventh-variant
+    recomputation (complement route P(X>=6) = 1 - P(X<=5))
+    history-LOO new layer: 37 refits, P5 range [73.7M, 79.4M], P95 range [121.4M, 129.0M], all core bands inside [67.5M, 143.3M]
+    half-split new layer: 2500/2500 P5-P95 [77.2M, 127.9M] / [77.2M, 127.9M] (dev vs full 0.71M)
+    exact-tail bracket new layer: P(X>=5) = 13968080116759094678125/333446267951815307088493 ~= 0.041890, P(X>=7) = 650685329973405078125/333446267951815307088493 ~= 0.001951
+[5] new layers: history-LOO band sensitivity (37 refits), 5000-trial half-split,
+    exact-Fraction neighbour tails - all consistent with the pre-registered band
+[6] negative controls A/B/C/D re-fired under the seventh variant; new published-text
+    controls E (xorshift64 P5 76.7M->86.7M) and F (Fraction numerator last digit)
+    both detected
+
+FAILURES: 0
+
+Second-host verification of the 113th kit 2 stands: unchanged re-execution
+byte-identical, every number in both published layers reproduced by a seventh
+structural variant (complement-route exact tail), and three new robustness
+layers (history-LOO band sensitivity, half-split trial stability, exact
+neighbour tails) leave the pre-registered band and cap-count intact.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. The pre-registration verified here is
+a falsifiable planning prediction only; no measurement was made.
