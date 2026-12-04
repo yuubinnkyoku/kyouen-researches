@@ -69,6 +69,24 @@ bookkeeping.**
 - `reaudit/output/audit-logs.txt` - fetch-back blob-sha record
   (27/27), third-host re-run record, main-movement sweep.
 
+## Addendum (same session): the `legal` covariate check
+
+`ledger-legal-covariate-addendum-one-hundred-sixth-host.py` fits the
+two-variable OLS ratio ~ a + b ln(t) + c legal on the same 36 clean
+pairs and closes the obvious specification objection to the ledger:
+
+- c = -0.000390, se 0.000190, **t = -2.05** - borderline; R^2
+  0.7073 -> 0.7404. The legal effect across the observed range
+  (74-96) is 0.0086 in ratio units, about half the LOO envelope
+  (0.0191).
+- **No 30M/15M escalation decision flips** between the two
+  specifications; {616, 644} stay borderline.
+- r580 in-sample sanity: 1-var dev -0.07%, 2-var +0.04% - within
+  noise, not evidence for the extra parameter.
+- Conclusion: the single-variable model is **RETAINED**; the LOO
+  envelope already covers the legal effect's magnitude.
+  FAILURES: 0. Output: `reaudit/output/legal-covariate-addendum.txt`.
+
 ## Next-host guidance (run order unchanged, ledger available)
 
 1. Run order unchanged from the 105th: 529-544, 13758 battery,

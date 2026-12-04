@@ -1,0 +1,23 @@
+[1] two-variable OLS on the 36 clean pairs (new):
+    ratio ~ 1.1294 -0.01478 ln(t) -0.000390 legal
+    legal coefficient: c = -0.000390  se = 0.000190  t = -2.05  -> borderline at |t|=2
+    R^2: single-variable 0.7073 -> with legal 0.7404
+    legal effect across the observed range (74-96): 0.0086 in ratio units
+    (the LOO envelope is 0.0191 - the legal effect is about half of it)
+[2] escalation decisions under the two-variable model (new):
+    r608 (legal 95): 1-var 0.8386 -> 23.75M [30M]; 2-var 0.8388 -> 23.75M [30M]
+    r611 (legal 93): 1-var 0.8442 -> 17.00M [30M]; 2-var 0.8446 -> 17.01M [30M]
+    r616 (legal 93): 1-var 0.8465 -> 14.83M [15M]; 2-var 0.8467 -> 14.83M [15M]
+    r617 (legal 89): 1-var 0.8455 -> 15.74M [30M]; 2-var 0.8473 -> 15.77M [30M]
+    r644 (legal 100): 1-var 0.8466 -> 14.78M [15M]; 2-var 0.8440 -> 14.74M [15M]
+    -> no decision flips; the borderline pair {616, 644} stays borderline
+[3] r580 in-sample sanity (published gate measurement 2208019):
+    1-var prediction 2206495 (dev -0.07%); 2-var prediction 2208880 (dev +0.04%)
+    -> within noise; not evidence for the extra parameter
+[4] conclusion: the single-variable model is RETAINED; the LOO envelope
+    already covers the legal effect's magnitude. This closes the obvious
+    specification objection to the 106th-host ledger.
+
+FAILURES: 0
+nodes/wall_s are df-pn bookkeeping; no verdict is consumed.
+Standard 11x11 empty board: UNKNOWN. All rows adoption-pending.
