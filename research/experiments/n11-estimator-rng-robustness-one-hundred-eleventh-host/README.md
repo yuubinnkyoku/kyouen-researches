@@ -22,6 +22,13 @@ bookkeeping.**
    been single-host; it is now second-host-verified (110th -> 111th).
    Fetch-back: 29 files, 26 unique blob sha1s, every sha identical to
    the 110th's published fetch-back list.
+1b. **Fifth-host verification of the 106th ledger script**
+   (same-session addendum). The ledger script (blob `f729998b`) re-run
+   UNCHANGED reproduces the published `prediction-ledger-529-703.csv`
+   (md5 `3e57e863...`) and `ledger-report.txt` byte-for-byte, twice in
+   a row. The ledger - the scoring instrument for the next measurement
+   host - is now fifth-host-verified (106th -> 107th -> 108th -> 110th
+   -> 111th).
 2. **Independent structural reverification of every 110th number**
    (new). A structurally different reimplementation (manual CSV
    parsing; centered-covariance OLS, the 4th structural variant in

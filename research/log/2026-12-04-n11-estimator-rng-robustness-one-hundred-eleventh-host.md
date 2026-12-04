@@ -22,6 +22,12 @@ bookkeeping.**
    published `ratio-estimator-robustness.txt` (md5 `bcf52502`
    reproduced); deterministic. Fetch-back: 29 files, 26 unique blob
    sha1s, every sha identical to the 110th's published list.
+1b. **106th ledger script fifth-host verified** (same-session
+   addendum): script blob `f729998b` re-run UNCHANGED twice;
+   regenerated ledger CSV md5 `3e57e863` and stdout ledger-report
+   both byte-identical; deterministic. Chain: 106th -> 107th ->
+   108th -> 110th -> 111th. The ledger is the scoring instrument
+   for the next measurement host.
 2. **Independent structural reverification of every 110th number**,
    published as
    `research/experiments/n11-estimator-rng-robustness-one-hundred-eleventh-host/`:

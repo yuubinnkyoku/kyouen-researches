@@ -68,6 +68,24 @@ UNMODIFIED twice against the blob-verified tree:
   - run 2 stdout: byte-identical to run 1 (determinism).
 The 110th kit is now SECOND-HOST-verified (110th -> 111th).
 
+--- Section B2: fifth-host unchanged re-run of the 106th ledger script ---
+(Same-session addendum.) Script blob f729998b (the scoring
+instrument for the next measurement host), run UNMODIFIED twice
+against the blob-verified tree (published ledger CSV backed up
+before each run; the script writes to ../output/):
+
+  - run 1 regenerated ledger CSV: byte-identical (cmp) to the
+    published prediction-ledger-529-703.csv; md5
+    3e57e8638689243581b585fdc4f89901 reproduced.
+  - run 1 stdout: byte-identical (diff empty) to the published
+    ledger-report.txt (repo-root-relative invocation, so the [E]
+    relative-path line matches).
+  - run 2: byte-identical to run 1 on both artifacts
+    (determinism). FAILURES: 0 both runs.
+The 106th ledger script is now FIFTH-HOST verified (106th -> 107th
+-> 108th -> 110th -> 111th). The published CSV was restored after
+the runs (md5 re-verified).
+
 --- Section C: independent structural reverification (new) ---
 Script: estimator-rng-robustness-one-hundred-eleventh-host.py
 (md5 3bfc519a817cb0b0f7675a7dfcbcc8d7). Structurally different from
