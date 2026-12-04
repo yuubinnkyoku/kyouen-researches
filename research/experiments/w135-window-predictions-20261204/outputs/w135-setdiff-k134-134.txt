@@ -1,1 +1,39 @@
-{"path":"/home/user/work/kyouen/out132/w135-setdiff-k134-134.txt","content":"# w133 k<=134 universe: w131/w129 future-prediction verification (w127/w129/w131 methodology, k=134..134, both sides)\n# universe rows (k,side,pat): 240 (w124 published realized-pattern convention)\n# dead set D_f = { (k,side,pat) : class contains no f-th power }; key = \"k|side|pat\"\n\n# singleton dead counts (diff-level, no witness battery):\n#   dead_30 = 232\n#   dead_34 = 208\n#   dead_42 = 224\n#   dead_44 = 208\n#   dead_82 = 208\n#   dead_84 = 224\n#   dead_88 = 208\n#   dead_90 = 236\n\n== pair f=44 vs f=88 [future-prediction] w131: C89 fires for 44 at k=89 (window k=p), 89 is an inert-until-k>=88 block for 88 -> only-44 > 0 expected, reversing D44 subset D88\n   |D_44|=208  |D_88|=208  |D_a∩D_b|=208  only-44=0  only-88=0\n   SET-IDENTITY: YES (D_44 = D_88 as sets)\n   per-k-row count equality: ALL 2 ROWS EQUAL\n\n== pair f=34 vs f=82 [delayed-split] w129: D_34 = D_82 up to k=81; b83 (f=82 f+1-block) fires at k>=82 -> only-82 > 0 expected\n   |D_34|=208  |D_82|=208  |D_a∩D_b|=208  only-34=0  only-82=0\n   SET-IDENTITY: YES (D_34 = D_82 as sets)\n   per-k-row count equality: ALL 2 ROWS EQUAL\n\n== pair f=42 vs f=84 [contrast] w131: monotone containment D_42 subset D_84 (only-84 = 416/460 at k<=57/61) — persistence check in the extended universe\n   |D_42|=224  |D_84|=224  |D_a∩D_b|=224  only-42=0  only-84=0\n   SET-IDENTITY: YES (D_42 = D_84 as sets)\n   per-k-row count equality: ALL 2 ROWS EQUAL\n\n== pair f=30 vs f=90 [contrast] w131: monotone containment D_30 subset D_90 (only-90 = 86/103 at k<=57/61) — persistence check in the extended universe\n   |D_30|=232  |D_90|=236  |D_a∩D_b|=232  only-30=0  only-90=4\n   SET-IDENTITY: NO\n   per-k-row count equality: MISMATCH 134|gsplit:140vs142 134|npgl:92vs94\n   only-f90 by k: k=134:4\n   only-f90 by k,side: 134 npgl:2 134 gsplit:2\n   only-f90 sample keys (<=20): 134|npgl|11111101111010000 ; 134|npgl|11111101111110100 ; 134|gsplit|1111111011110100000 ; 134|gsplit|1111111011111101000\n\n(node:7895) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.\n(Use `node --trace-warnings ...` to show where the warning was created)\n","file_size_bytes":2127,"returned_bytes":2127,"offset":0,"lines_read":39,"was_truncated":false,"total_lines":39,"next_offset":null}
+# w133 k<=134 universe: w131/w129 future-prediction verification (w127/w129/w131 methodology, k=134..134, both sides)
+# universe rows (k,side,pat): 240 (w124 published realized-pattern convention)
+# dead set D_f = { (k,side,pat) : class contains no f-th power }; key = "k|side|pat"
+
+# singleton dead counts (diff-level, no witness battery):
+#   dead_30 = 232
+#   dead_34 = 208
+#   dead_42 = 224
+#   dead_44 = 208
+#   dead_82 = 208
+#   dead_84 = 224
+#   dead_88 = 208
+#   dead_90 = 236
+
+== pair f=44 vs f=88 [future-prediction] w131: C89 fires for 44 at k=89 (window k=p), 89 is an inert-until-k>=88 block for 88 -> only-44 > 0 expected, reversing D44 subset D88
+   |D_44|=208  |D_88|=208  |D_a∩D_b|=208  only-44=0  only-88=0
+   SET-IDENTITY: YES (D_44 = D_88 as sets)
+   per-k-row count equality: ALL 2 ROWS EQUAL
+
+== pair f=34 vs f=82 [delayed-split] w129: D_34 = D_82 up to k=81; b83 (f=82 f+1-block) fires at k>=82 -> only-82 > 0 expected
+   |D_34|=208  |D_82|=208  |D_a∩D_b|=208  only-34=0  only-82=0
+   SET-IDENTITY: YES (D_34 = D_82 as sets)
+   per-k-row count equality: ALL 2 ROWS EQUAL
+
+== pair f=42 vs f=84 [contrast] w131: monotone containment D_42 subset D_84 (only-84 = 416/460 at k<=57/61) — persistence check in the extended universe
+   |D_42|=224  |D_84|=224  |D_a∩D_b|=224  only-42=0  only-84=0
+   SET-IDENTITY: YES (D_42 = D_84 as sets)
+   per-k-row count equality: ALL 2 ROWS EQUAL
+
+== pair f=30 vs f=90 [contrast] w131: monotone containment D_30 subset D_90 (only-90 = 86/103 at k<=57/61) — persistence check in the extended universe
+   |D_30|=232  |D_90|=236  |D_a∩D_b|=232  only-30=0  only-90=4
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 134|gsplit:140vs142 134|npgl:92vs94
+   only-f90 by k: k=134:4
+   only-f90 by k,side: 134 npgl:2 134 gsplit:2
+   only-f90 sample keys (<=20): 134|npgl|11111101111010000 ; 134|npgl|11111101111110100 ; 134|gsplit|1111111011110100000 ; 134|gsplit|1111111011111101000
+
+(node:7895) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
