@@ -1,5 +1,5 @@
 ---
-id: K1611
+id: K1642
 title: "m-ovoid のサイズ・モノイド — 既知サイズは 2 と (q+1)/2 が生成し、指数 1 の包含は存在しない"
 kind: proposition
 status: proved

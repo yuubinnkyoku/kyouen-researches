@@ -1,6 +1,6 @@
 # Size monoid of m-ovoids of W(3,q)
 
-Verifies the structural claims of K1611 and rebuilds the BLP Corollary 5.2 partition
+Verifies the structural claims of K1642 and rebuilds the BLP Corollary 5.2 partition
 from scratch in the cases where that is cheap.
 
 ## What is checked
