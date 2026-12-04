@@ -1,0 +1,25 @@
+[0] input integrity: 8/8 git blob sha1 checks exact at current HEAD
+[1] unchanged re-execution x2: both byte-identical to the published output
+    (md5 af3eb63793262a5078f44ad7b99a4d09, exit 0 both times)
+[2] sixth structural variant: model OLS 1.1229 -0.01657; waves 28+9; actual 9-row total 47.00M; fresh sum 54514975; history min 1870383 / median 5760788 / max 17033104 / caps 5/28
+[3] published output regex-parsed: model line, history stats, actual total, fresh sum, 9 quantile positions, 3/3 RNG band lines with verdicts, percentile note, retro cap-count all match the variant
+[4] new layers: (a) fourth RNG xorshift64: P5 36.8M P95 79.2M P0.5 28.4M P99.5 92.2M -> actual 47.00M INSIDE
+    (b) MT 5000-trial: P5 37.4M P95 78.7M (shift 0.81M, tail 0.24M, actual inside: True)
+    (c) exact-Fraction P(X>=4) = 22663900625/377801998336 ~= 0.059989 (published float 0.0600)
+[5] negative controls A/B re-fired under the variant implementation
+
+FAILURES: 0
+
+Second-host verification of the 112th kit 4 stands: unchanged re-execution
+byte-identical, all published retro-validation numbers reproduced by a sixth
+structural variant, and three new robustness layers (xorshift64 fourth RNG,
+MT trial-count sensitivity, exact-Fraction tail) leave the retro verdicts
+(actual INSIDE under every generator and trial count) intact.
+
+Retrospective validation of the METHOD only; no measurement was made.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping.
