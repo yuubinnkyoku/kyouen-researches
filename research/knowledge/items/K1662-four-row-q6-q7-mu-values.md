@@ -1,6 +1,6 @@
 ---
 id: K1662
-title: "4×m・q=6/q=7 盤の極大安全配置の最小サイズ μ(4,m) の新規確定: q=6 は μ(4,6)=12・μ(4,7)=13・μ(4,8)=14・μ(4,9)≥14、q=7 は μ(4,7)=18・μ(4,8)=18・μ(4,9)=20、および計数下界定理 μ(4,m)≥18 (m=7..12)"
+title: "4×m・q=6/q=7 盤の極大安全配置の最小サイズ μ(4,m) の新規確定: q=6 は μ(4,6)=12・μ(4,7)=13・μ(4,8)=14・μ(4,9)=16、q=7 は μ(4,7)=18・μ(4,8)=18・μ(4,9)=20、および計数下界定理 μ(4,m)≥18 (m=7..12)"
 kind: proposition
 date: 2026-12-04
 experiment: research/experiments/four-row-q6-q7-mu-20261204/
@@ -9,7 +9,7 @@ aliases: [mu four-row q6 q7, 極大安全配置最小サイズ q6/q7, 4行 q6/q7
 relations:
 - type: extends
   target: K1177
-  note: "q=6/q=7 の SAT witness band(最小性未決)を有限完全列挙で確定。旧 witness q=6 m=6..8 = 14,15,18 → 12,13,14、q=7 m=7..9 = 19,20,23 → 18,18,20 に更新。K1177 witness は陽性対照として本項の幾何検証器を PASS"
+  note: "q=6/q=7 の SAT witness band(最小性未決)を有限完全列挙で確定。旧 witness q=6 m=6..9 = 14,15,18,19 → 12,13,14,16、q=7 m=7..9 = 19,20,23 → 18,18,20 に更新。K1177 witness は陽性対照として本項の幾何検証器を PASS"
 - type: depends_on
   target: K0317
   note: "8点局部円カタログ(m−3 個)。本実験は m=6..15 を整数正規化の from-scratch 全列挙で独立再導出し一致(q=7 では 7点円不存在・各点 incidences ≤ 2 も機械確認)"
@@ -77,6 +77,24 @@ artifacts:
 - path: research/experiments/four-row-q6-q7-mu-20261204/output/witnesses_mu_q7_m9.jsonl
   role: data
   note: "μレベル witness 28 件(q=7 m=9)"
+- path: research/experiments/four-row-q6-q7-mu-20261204/output/result_q6_m9_s14.json
+  role: data
+  note: "q=6 m=9 Σ=14 完走結果(残り14プロファイル含む・空)"
+- path: research/experiments/four-row-q6-q7-mu-20261204/output/result_q6_m9_s15.json
+  role: data
+  note: "q=6 m=9 Σ≤15 完全走査(1225プロファイル)・空 → μ(4,9)≥16"
+- path: research/experiments/four-row-q6-q7-mu-20261204/output/result_q6_m9_s16.json
+  role: data
+  note: "q=6 m=9 Σ=16 完全走査・hist {16:1386} → μ(4,9)=16"
+- path: research/experiments/four-row-q6-q7-mu-20261204/output/witnesses_mu_q6_m9.jsonl
+  role: data
+  note: "μレベル witness 1386 件(q=6 m=9・16石)"
+- path: research/experiments/four-row-q6-q7-mu-20261204/output/noprune_q6_m9_s15.json
+  role: verifier
+  note: "枝刈りなし Σ≤15 完全再走査・空(枝刈りが witness を隠していないことの確認)"
+- path: research/experiments/four-row-q6-q7-mu-20261204/output/verify_log_q6_m9.txt
+  role: verifier
+  note: "m=9 完走の検証log: 幾何検証 1386/1386 PASS・独立カタログ一致(46円)・決定性 md5・noprune 空"
 - path: research/experiments/four-row-q6-q7-mu-20261204/output/verify_log.txt
   role: verifier
   note: "幾何検証器(カタログ不使用・Fraction 厳密)の全出力: μレベル 258 件 + K1177 陽性対照 2 件 PASS"
@@ -104,7 +122,7 @@ artifacts:
 status: computed
 ---
 
-# 4×m・q=6/q=7 の μ(4,m): q=6 は 12,13,14 (m=6..8)、q=7 は 18,18,20 (m=7..9)、q=7 計数下界 μ≥18 (m=7..12)
+# 4×m・q=6/q=7 の μ(4,m): q=6 は 12,13,14,16 (m=6..9)、q=7 は 18,18,20 (m=7..9)、q=7 計数下界 μ≥18 (m=7..12)
 
 ## 主張
 
@@ -112,7 +130,7 @@ status: computed
 
 | q | m=6 | m=7 | m=8 | m=9 | m=10..12 | m≥13 |
 |---|-----|-----|-----|-----|----------|------|
-| 6 | **12** | **13** | **14** | **∈[14,19]**(≥14 が新規) | ≤19(K1177 witness) | 未決 |
+| 6 | **12** | **13** | **14** | **16**(完走で確定) | ≤19(K1177 witness) | 未決 |
 | 7 | (未決) | **18** | **18** | **20** | **∈[18,23]**(≥18 が新規) | 24(K1182) |
 
 1. **q=6: μ(4,6)=12・μ(4,7)=13・μ(4,8)=14**(有限完全列挙 + 構造独立 brute の
@@ -124,8 +142,11 @@ status: computed
    4m−Σ ≤ ⌊Σ/6⌋(m−6) + 2min(m−3, ⌊Σ/3⌋) を満たし、μ(4,m) ≥ v(m)、
    v(7..12)=18、v(13,14,15)=19,20,21。m=7,8 で tight(=18)。
    m=10..12 を 18 ≤ μ ≤ 23 に狭めた(旧: 下界なし)。
-4. **q=6 m=9: μ(4,9) ≥ 14**(Σ≤13 完全列挙・空)。上界 19(K1177)。
-   Σ=14 は 66/80 プロファイルを走査し 0 件(部分走査として開示、再開可能)。
+4. **q=6 m=9: μ(4,9) = 16**(完走・2026-12-04 第2セッション)。Σ≤15 完全列挙
+   (1225 プロファイル)が空(主系に加え noprune 再走査でも空)、Σ=16 の 35
+   プロファイル完全走査で 1386 件の witness(全件がカタログ不使用幾何検証器
+   PASS・再実行 byte-identical)。初回セッションの Σ≤13 空(μ≥14)と
+   Σ=14 部分走査(66/80・0件)から更新。上界 19(K1177)は 3 石余剰だった。
 5. **カタログ census**: q=7 の危険円は 8 点局部円 C_t(m−3 個)のみ
    (m=7..15 で 7点円不存在)、各盤点の incidences ≤ 2。q=6 は 6 点円 +
    8 点局部円のみ(7点円不存在)。いずれも K0317 と一致。
@@ -156,9 +177,8 @@ status: computed
 
 - q=7 m=9 の Σ≤19 空・Σ=20 の 28 件は主系のみ(brute は m=9 で実行不能、
   noprune 未実施)。ただし ≥18 は定理(証明)で独立裏付け。
-- q=6 m=9 の Σ=14 は部分走査(66/80、0 件)。μ(4,9) ≥ 14 は Σ≤13 の完全
-  列挙のみに依存。残り 14 プロファイルは progress ファイルから再開可能
-  (次回課題。完了すれば μ(4,9) ≥ 15 の可能性)。
+- q=6 m=9 は主系+noprune の二重完全走査で確定(独立 brute は m=9 で実行不能)。
+  Σ≤15 は両系統で空、Σ=16 は 1386 件(幾何検証 PASS・決定性確認)。
 - 定理 v(m) は m=9 で最適でなく(μ=20 > 18)、m≥13 では K1182 の μ=24 に及ばない。
 - q=6 の m≥10、q=7 の m=10..12 の μ 決定は open。q=6 は 6 点円カタログが
   m に対して線形増加し計数議論が q=7 型で閉じない。
