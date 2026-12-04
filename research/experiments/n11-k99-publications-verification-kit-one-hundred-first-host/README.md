@@ -77,14 +77,16 @@ their publications, plus the convergence record.
      (verdict 2, nodes 10,897,398, ttOv 6,703,094) confirmed from
      the recovered 12643 premeasure CSV.
 
-4. **Spot-check of the 100th host's class-16513 battery kit**
-   (`6d76fffc`, rows 651-703): input files r651/r677/r703
-   key/legal match the r528end facts CSV exactly
-   (1153202980791517184:67108864 legal 84 /
-   1153202980925734912:67108864 legal 81 /
-   1152921505680592896:67109120 legal 78), and the input
-   manifest carries all 53 rows. Spot-check only; full
-   verification of that kit belongs to a later audit.
+4. **Full verification of the 100th host's class-16513 battery
+   kit inputs** (`6d76fffc`, rows 651-703; all 53 input files
+   fetched from main and checked by
+   `reaudit/scripts/verify-k100-16513-battery-inputs.py`):
+   manifest sha256 53/53, format `target,0,5,...` identical to
+   the 97th kit input CSVs, lo/hi/legal match the r528end facts
+   CSV on every row, serving class 16513 on every row, and every
+   row fresh (absent from the r528-end chain). The kit's
+   measurement inputs are now fully second-host-verified
+   ready-to-run; measurement results remain unpublished.
 
 ## Reproduction
 
@@ -94,8 +96,9 @@ python3 reaudit/scripts/verify-k99-publications-onehundredfirst.py \
 ```
 
 Full audit log (their scripts unchanged + rebuild byte-identity +
-replay + this verification): `output/audit-logs.txt`. FAILURES: 0
-in every section.
+replay + this verification + the 16513 input verification):
+`output/audit-logs.txt` (sections A-D). FAILURES: 0 in every
+section.
 
 ## Next candidates (unchanged from the 99th host, now
 second-host-verified as ready-to-run)
@@ -107,8 +110,8 @@ second-host-verified as ready-to-run)
 3. 14103 WIN candidates (608@30M largest third); 648/650 no
    premeasure;
 4. 16513 (651-703): the 100th host published the battery kit
-   (inputs spot-checked above); measurement results are not yet
-   published.
+   (inputs fully verified above, 53/53); measurement results
+   are not yet published.
 
 11x11 UNKNOWN. check.py/build.py not run (no knowledge items
 changed; n11-lane convention).

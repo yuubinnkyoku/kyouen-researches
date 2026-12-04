@@ -103,21 +103,26 @@ the kit), from published bytes only, FAILURES: 0:
    (verdict 2, nodes 10,897,398, ttOv 6,703,094) confirmed from
    the recovered 12643 premeasure CSV.
 
-3.6. **Spot-check of the 100th host's class-16513 battery kit**
-(`6d76fffc`, rows 651-703, published while this host was
-assembling its push): input files r651/r677/r703 key/legal match
-the r528end facts CSV exactly (r651
-`1153202980791517184:67108864` legal 84, r677
-`1153202980925734912:67108864` legal 81, r703
-`1152921505680592896:67109120` legal 78); the input manifest
-carries all 53 rows (651-703). Spot-check only (3 of 53 rows +
-manifest count); full verification of that kit belongs to a
-later audit host.
+3.6. **Full verification of the 100th host's class-16513
+battery kit inputs** (`6d76fffc`, rows 651-703, published while
+this host was assembling its push). Initially spot-checked
+(r651/r677/r703 key/legal match + manifest count), then
+upgraded in the same session to a full check: all 53 input
+files fetched from main and verified by the kit script
+`verify-k100-16513-battery-inputs.py` - manifest sha256 53/53,
+format `target,0,5,...` identical to the 97th kit input CSVs,
+lo/hi/legal match the r528end facts CSV on every row, serving
+class 16513 on every row, every row fresh (absent from the
+r528-end chain). FAILURES: 0. The 16513 measurement inputs are
+now fully second-host-verified ready-to-run; the kit's
+measurement results (including its row-651 smoke WIN(1) gate
+4/4) remain unpublished and adoption-pending.
 
 Full log: kit `output/audit-logs.txt` (sections A: 99th scripts
 unchanged + rebuild byte-identity; B: 97th replay unchanged;
-C: this verification; all sections re-run under the final 101st
-numbering after the renumbering, FAILURES: 0 throughout).
+C: this verification; D: the 16513 input full verification; all
+sections re-run under the final 101st numbering after the
+renumbering, FAILURES: 0 throughout).
 
 ## 4. Next candidates (second-host-verified ready-to-run)
 
@@ -130,8 +135,8 @@ numbering after the renumbering, FAILURES: 0 throughout).
 3. 14103: 11 WIN candidates first (608@30M largest third);
    648/650 no premeasure.
 4. 16513 (651-703): the 100th host published the battery kit
-   (inputs spot-checked in 3.6); measurement results are not yet
-   published.
+   (inputs fully verified in 3.6, 53/53); measurement results
+   are not yet published.
 
 ## 5. Lessons
 
