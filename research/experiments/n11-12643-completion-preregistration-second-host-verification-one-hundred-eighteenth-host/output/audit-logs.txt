@@ -1,0 +1,98 @@
+=== n11 118th host audit log, kit 2 (audit-only) ===
+Date: 2026-12-04. Host: 118th long-term-lane execution, second kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 19 input git blob sha1s the 117th kit-2 verified are exact at
+current HEAD (19 unique blobs), plus the 116th kit-2 blobs the
+117th pinned (3 more) and the 117th kit-2 script, output and
+audit-log blobs (22 checks, 22 unique). The 117th script/output
+md5 self-claims (script d519547e..., output 86489b1a...) and the
+39-line output claim all match this host's recomputation.
+
+--- Section B: unchanged re-execution ---
+The 117th kit-2 script was re-executed UNCHANGED twice inside this
+kit (and twice more out-of-kit before publication): all runs exit 0
+and are byte-identical to the published output (md5
+86489b1a4281ed0a16b99fc3e9a4dafd). Each run internally re-fires the
+116th, 115th, 114th, 113rd and 112th chains once more, all
+byte-identical. The 117th kit 2 is now a two-host-verified
+publication.
+
+--- Section C: sixteenth structural variant ---
+Integer-domain arithmetic end-to-end for the model: csv module
+reader (a third independent CSV parser family after the regex and
+state-machine splitters), pure-rational artanh-series natural
+logarithm with base-2 range reduction as the only transcendental
+ingress (t = m*2^e, ln(t) = 2*artanh((m-1)/(m+1)) + e*ln(2),
+ln(2) = 2*artanh(1/3); 60 series terms, remainder < 3^-121 <
+1.2e-57, rounded once to the 2^-160 binary fixed-point grid, total
+ingress error < 1e-48; no decimal module, no math module for the
+model), raw-moment normal equations eliminated fraction-free
+(Bareiss-style integer cross-multiplication), quickselect medians
+(median-of-three pivot, no sorting, no statistics module). The
+exact binomial tails are computed via a DOWNWARD-RECURRENCE route
+(t_n = p^n walked downward, t_{i-1} = t_i * (i/(n-i+1)) *
+((1-p)/p)) - a fifth exact route after the term-recurrence,
+Pascal, comb and complement routes. Comparison discipline: the
+SAME tolerance convention the chain published (band endpoints
+0.055M, boundary min 5e-9, print-convention string equality on the
+model line and the exact tails); no tolerance was adjusted after
+seeing a comparison. Re-derived and matched against the 117th's
+published text: the model line (OLS 1.1229 -0.01657 env 0.0191,
+r529 rank 30/37), the exact-tail fractions (P(X>=5) =
+13968080116759094678125/333446267951815307088493 and the two
+neighbours), the splitmix64 10000-trial band line with its
+core/tail devs, and the boundary-distance line (min 1.05e-06).
+Domain anchors under the integer-domain fit: provenance closed
+(23-row overlap, capped 504, single-pass 529), ranks 30/37 +
+16/37, 16-row ledger block, cap-count 5/37.
+
+--- Section D: new robustness layers ---
+(a) xoshiro256** (starstar scrambler rotl(s1*5,7)*9) as a TENTH
+    generator of the chain, splitmix64-seeded 4-word state,
+    high-32 index (r >> 33) % 37, 10000-trial band: P5 77.1M P50
+    100.5M P95 126.7M P0.5 65.3M P99.5 141.7M vs MT P5 76.9M P50
+    100.2M P95 126.7M P0.5 66.5M P99.5 141.6M (core dev 0.311M,
+    tail dev 1.184M, inside the pre-registered band).
+(b) five-route exact identity: P(X>=5/6/7) of Binomial(15, 5/37)
+    agree exactly across the downward-recurrence, term-recurrence,
+    Pascal, comb and complement routes.
+(c) transcendental-ingress cross-audit: the 16th variant's
+    rational-series ln vs the 15th variant's decimal.Decimal
+    prec-60 ln over all 36 third values, max |delta| 3.41e-49 <
+    1e-48; model-line digits identical under both ingresses.
+(d) rounding-boundary distance audit under the integer-domain
+    core: min distance 1.05e-06 over the 3 print-convention
+    anchors (threshold 1e-7), matching the 117th's published value.
+
+--- Section E: negative controls ---
+A/B/C/D re-fired under the integer-domain variant; NEW published-
+text controls E (117th splitmix64 band endpoint), F (117th
+exact-tail fraction P(X>=7)) and G (117th boundary-distance min
+1.05e-06 -> 1.15e-06) are all detected by this kit's own
+reverifiers, proving they read the published bytes. The reverifier
+accepts the untampered 117th text (guard). No-op replace guards
+throughout.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism). One full kit run takes about 2
+minutes on this 2-core host while sharing the CPU with the
+session's parallel kit runs.
+Script: prereg-12643-completion-second-host-verification-one-hundred-eighteenth-host.py
+  md5 d1f1d7a344fa19f4f9a3551f27e370d1
+Output: second-host-verification.txt (41 lines)
+  md5 198e26620ca47263fbf41c2c5e878e30
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit verifies published
+arithmetic and adds robustness layers only; the pre-registration
+verified here is a falsifiable planning prediction, not evidence about
+any verdict, and no measurement has been made on this host.
