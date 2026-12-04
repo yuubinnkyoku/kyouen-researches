@@ -1,0 +1,47 @@
+# w138 measured-sweep verification (k=271..300 COMPLETE (6 chunks); 30 rows, both sides)
+# engine: published w133diff.js (blob 9937099b) + w124.js (blob 86b866d5), diff-level (no witness battery)
+# universe rows measured: 14579 (w124 published realized-pattern convention)
+
+# pair (44,88): corrected union wins {16,32,89} divs {17} flagdiff p%8=1 & p%16!=1
+#   measured rows: 30 ; pre-registered prediction 30 PASS / 0 FAIL
+#   observed growth rows: 272:30 273:16 274:40 281:16 287:32 288:64 289:104 290:24 292:8
+#   only-44 total over measured rows: 0 (containment D_44 subset D_88 persists)
+# pair (34,82): corrected union wins {83,1681} divs {}
+#   measured rows: 30 ; pre-registered prediction 30 PASS / 0 FAIL
+#   observed growth rows: NONE
+#   only-34 total over measured rows: 220  <-- CONTAINMENT BROKEN (see w138-aside)
+# pair (42,84): corrected union wins {5,8,13,16,29} divs {} flagdiff p%4=1 & p%8!=1
+#   measured rows: 30 ; pre-registered prediction 30 PASS / 0 FAIL
+#   observed growth rows: 271:16 272:84 273:28 274:42 275:48 276:16 277:40 280:16 281:24 282:16 285:16 286:48 287:72 288:36 289:20 290:69 291:54 292:36 293:8 295:8 296:28 297:64 298:40 299:32 300:48
+#   only-42 total over measured rows: 0 (containment D_42 subset D_84 persists)
+# pair (30,90): corrected union wins {19,27} divs {37,181}
+#   measured rows: 30 ; pre-registered prediction 30 PASS / 0 FAIL
+#   observed growth rows: 271:16 272:60 285:16 286:16 287:24 296:24 297:24 298:18 299:16
+#   only-30 total over measured rows: 0 (containment D_30 subset D_90 persists)
+
+# (2) pre-registered predictions over all measured rows: 120 PASS / 0 FAIL
+#   (44,88) corrected-union exactness on measured rows: growth 9 == in-union 9 -> EXACT (both directions)
+#   (34,82) corrected-union exactness on measured rows: growth 0 == in-union 0 -> EXACT (both directions)
+#   (42,84) corrected-union exactness on measured rows: growth 25 == in-union 25 -> EXACT (both directions)
+#   (30,90) corrected-union exactness on measured rows: growth 9 == in-union 9 -> EXACT (both directions)
+# (3) corrected-union exactness over all measured rows, all four pairs: EXACT (both directions, 0 violations)
+
+# (4) diff-level dead totals: cumulative k<=300 (w136 k<=180 + w137 181..270 + w138 271..300):
+#   dead_30 = 86971  (k<=180: 39672 + 181..270: 33886 + 271..300: 13413)
+#   dead_34 = 77321  (k<=180: 35182 + 181..270: 30284 + 271..300: 11855)
+#   dead_42 = 85299  (k<=180: 38953 + 181..270: 33253 + 271..300: 13093)
+#   dead_44 = 86547  (k<=180: 39494 + 181..270: 33808 + 271..300: 13245)
+#   dead_82 = 77269  (k<=180: 35274 + 181..270: 30360 + 271..300: 11635)
+#   dead_84 = 90627  (k<=180: 41403 + 181..270: 35222 + 271..300: 14002)
+#   dead_88 = 87822  (k<=180: 40049 + 181..270: 34194 + 271..300: 13579)
+#   dead_90 = 88205  (k<=180: 40267 + 181..270: 34311 + 271..300: 13627)
+#   universe rows 271..300 (6 chunks): 14579
+
+# (5) per-row lcm (sD u nD, engine convention; previous max k=269: L=19,248,564):
+#   measured max: k=299 L=26463294 (all 30 rows ran; feasibility pre-checks honored)
+
+# epistemic status: diff-level finite complete enumeration on the measured rows (row-independent,
+#   no witness battery). The predictions verified above were registered on main (commit 3690d768,
+#   repaired in place to the canonical research/ paths in c640217c with byte-identical content)
+#   before any k>270 row was measured. k=271..300 is now FULLY measured (30 rows).
+# 11x11 open board etc.: UNKNOWN, verdict not consumed.
