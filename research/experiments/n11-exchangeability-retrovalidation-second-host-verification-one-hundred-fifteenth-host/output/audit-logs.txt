@@ -1,0 +1,68 @@
+=== n11 115th host audit log, kit 3 (audit-only) ===
+Date: 2026-12-04. Host: 115th long-term-lane execution, third kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 16 input git blob sha1s the 114th kit-3 verified are exact at
+current HEAD (16 unique blobs), plus the 114th kit-3 script,
+output and audit-log blobs. The 114th script/output md5 self-claims
+(script 582a68c1..., output ec673d89...) and the 36-line output
+claim all match this host's recomputation.
+
+--- Section B: unchanged re-execution ---
+The 114th kit-3 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 ec673d89fa005876a36798da4f4747eb). The 114th kit 3 is
+now a two-host-verified publication.
+
+--- Section C: twelfth structural variant ---
+Exact rational (Fraction) arithmetic end-to-end (float ingress
+ln() only). Re-derived and matched against the 114th's published
+text: the model line under print-convention string equality
+(OLS 1.1229 -0.01657), the xoshiro band, the history-LOO line,
+the percentile-rank line, and the Decimal tail under string
+equality. Domain anchors: waves 28+9, recovered premeasure 9/9,
+actual 9-row total 47.00M, fresh sum 54514975, history min
+1870383 / median 5760788.0 / max 17033104, caps 5/28, three
+published RNG bands with INSIDE verdicts, exact tail
+P(X>=4) = 22663900625/377801998336, cap-count 0.
+
+--- Section D: new robustness layers ---
+(a) GENERATOR LABEL AUDIT (a finding about the 114th kit 3, not
+    about any verdict): the 114th kit-3 class named "xoshiro256**"
+    implements the ++ scrambler rotl(s0+s3, 23)+s0 - the label is
+    a misnomer. The class was copied VERBATIM and its published
+    band reproduces exactly, so no published number and no
+    verdict is affected; the arithmetic is correct as published.
+    The TRUE xoshiro256** (rotl(s1*5, 7)*9, seventh generator)
+    band: P5 37.6M P95 79.5M P0.5 29.5M P99.5 95.5M -> actual
+    47.00M INSIDE - the retro verdict holds under the true **
+    scrambler as well.
+(b) boundary-distance audit: min distance 1.05e-06 over the 2
+    print-convention anchors (threshold 1e-7).
+
+--- Section E: negative controls ---
+A/B re-fired under the exact variant; NEW published-text controls
+C (actual 47.00M -> 48.00M in the 114th's published text) and D
+(xoshiro P5 36.8M -> 46.8M) are both detected by this kit's own
+reverifiers. No-op replace guards throughout.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism).
+Script: exchangeability-retrovalidation-second-host-verification-one-hundred-fifteenth-host.py
+  md5 3c0bd5140ab96f008c688db41bce410a
+Output: second-host-verification.txt (37 lines)
+  md5 ce4b6e949a00d079e0a7ceec5025713e
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit verifies published
+arithmetic and adds robustness layers only; the retro validation
+qualifies the METHOD, not any verdict, and no measurement has been
+made on this host.
