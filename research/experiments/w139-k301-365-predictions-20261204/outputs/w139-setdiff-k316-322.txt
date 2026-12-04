@@ -1,0 +1,40 @@
+# w133 k<=322 universe: w131/w129 future-prediction verification (w127/w129/w131 methodology, k=316..322, both sides)
+# universe rows (k,side,pat): 3744 (w124 published realized-pattern convention)
+# dead set D_f = { (k,side,pat) : class contains no f-th power }; key = "k|side|pat"
+
+# singleton dead counts (diff-level, no witness battery):
+#   dead_30 = 3440
+#   dead_34 = 3080
+#   dead_42 = 3288
+#   dead_44 = 3492
+#   dead_82 = 3080
+#   dead_84 = 3612
+#   dead_88 = 3532
+#   dead_90 = 3440
+
+== pair f=44 vs f=88 [future-prediction] w131: C89 fires for 44 at k=89 (window k=p), 89 is an inert-until-k>=88 block for 88 -> only-44 > 0 expected, reversing D44 subset D88
+   |D_44|=3492  |D_88|=3532  |D_a∩D_b|=3492  only-44=0  only-88=40
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 320|gsplit:544vs552 320|npgl:456vs464 321|gsplit:304vs312 321|npgl:264vs272 322|gsplit:488vs492 322|npgl:420vs424
+   only-f88 by k: k=320:16 k=321:16 k=322:8
+   only-f88 by k,side: 320 npgl:8 320 gsplit:8 321 npgl:8 321 gsplit:8 322 npgl:4 322 gsplit:4
+   only-f88 sample keys (<=20): 320|npgl|111111011001001000000000000000000 ; 320|npgl|111111111001001000000000000000000 ; 320|npgl|111111011101001000000000000000000 ; 320|npgl|111111011001101110100000000000000 ; 320|npgl|111111111101001000010000000000000 ; 320|npgl|111111111001101110100000000000000 ; 320|npgl|111111011101101110100000000000000 ; 320|npgl|111111111101101110110000000000000 ; 320|gsplit|11111110010010000000000000000000000 ; 320|gsplit|11111111010010000000000000000000000 ; 320|gsplit|11111110011010000000000000000000000 ; 320|gsplit|11111110010011001101000000000000000 ; 320|gsplit|11111111011010000000100000000000000 ; 320|gsplit|11111111010011001101000000000000000 ; 320|gsplit|11111110011011001101000000000000000 ; 320|gsplit|11111111011011001101100000000000000 ; 321|npgl|111110110010100000000 ; 321|npgl|111111110010100000000 ; 321|npgl|111110111010100000000 ; 321|npgl|111110110010110001000
+
+== pair f=34 vs f=82 [delayed-split] w129: D_34 = D_82 up to k=81; b83 (f=82 f+1-block) fires at k>=82 -> only-82 > 0 expected
+   |D_34|=3080  |D_82|=3080  |D_a∩D_b|=3080  only-34=0  only-82=0
+   SET-IDENTITY: YES (D_34 = D_82 as sets)
+   per-k-row count equality: ALL 14 ROWS EQUAL
+
+== pair f=42 vs f=84 [contrast] w131: monotone containment D_42 subset D_84 (only-84 = 416/460 at k<=57/61) — persistence check in the extended universe
+   |D_42|=3288  |D_84|=3612  |D_a∩D_b|=3288  only-42=0  only-84=324
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 316|gsplit:280vs284 316|npgl:136vs140 317|gsplit:204vs212 317|npgl:132vs140 318|gsplit:60vs64 318|npgl:36vs40 319|gsplit:128vs136 319|npgl:56vs64 320|gsplit:496vs560 320|npgl:416vs468 321|gsplit:256vs320 321|npgl:224vs276 322|gsplit:464vs488 322|npgl:400vs420
+   only-f84 by k: k=316:8 k=317:16 k=318:8 k=319:16 k=320:116 k=321:116 k=322:44
+   only-f84 by k,side: 316 npgl:4 316 gsplit:4 317 npgl:8 317 gsplit:8 318 npgl:4 318 gsplit:4 319 npgl:8 319 gsplit:8 320 npgl:52 320 gsplit:64 321 npgl:52 321 gsplit:64 322 npgl:20 322 gsplit:24
+   only-f84 sample keys (<=20): 316|npgl|110110100100000000000 ; 316|npgl|110110100110010010000 ; 316|npgl|110110100100101000000 ; 316|npgl|110110100110111010000 ; 316|gsplit|11101101001000000000000 ; 316|gsplit|11101101001100100100000 ; 316|gsplit|11101101001001010000000 ; 316|gsplit|11101101001101110100000 ; 317|npgl|11011010010000000 ; 317|npgl|11011010011010100 ; 317|npgl|11011010010000002 ; 317|npgl|11011010010000010 ; 317|npgl|11111111110101002 ; 317|npgl|11011010011010102 ; 317|npgl|11011010011010110 ; 317|npgl|11111111111111102 ; 317|gsplit|111011010010000000 ; 317|gsplit|111011010011010100 ; 317|gsplit|111011010010000001 ; 317|gsplit|111011010010000010
+
+== pair f=30 vs f=90 [contrast] w131: monotone containment D_30 subset D_90 (only-90 = 86/103 at k<=57/61) — persistence check in the extended universe
+   |D_30|=3440  |D_90|=3440  |D_a∩D_b|=3440  only-30=0  only-90=0
+   SET-IDENTITY: YES (D_30 = D_90 as sets)
+   per-k-row count equality: ALL 14 ROWS EQUAL
+
