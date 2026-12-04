@@ -1,0 +1,39 @@
+[0] input integrity: 21/21 git blob sha1 checks exact at current HEAD;
+    20 unique blobs; r580/r628 byte-identical; 113th script/output md5 + 28-line
+    claim and 112th output md5 all machine-checked
+[1] unchanged re-execution x2 of the 113th kit-1 script: both byte-identical
+    to the published output (md5 6182609a3680f424f597177ac6619640, exit 0 both times)
+[2] seventh structural variant: csv.reader parsing, normal-equation OLS
+    1.1229 -0.01657, manual-median TS 1.1195 -0.01634, LOO env 0.0191; Siegel RM 1.1286 -0.01696
+[3] variant anchoring: 50/11/40 row sets, 4-artifact keys/legals/basis 0 mismatch,
+    notes 51/51, ledger pred_gate anchor 101/101 under the seventh-variant fit
+[4] both published outputs regex-parsed: 112th model line, 101/101 per-row cells,
+    9/9 fit-CI endpoints, 3 fit-LOO ranges, 3 totals + estimator layers, 3 bands +
+    falsification thresholds, 648/650; 113th RM model/totals/layers/inside-band and
+    MT-5000 CI/shift lines all match the seventh-variant recomputation
+    [3] new layer: xorshift64 fit-CI [249.49M, 250.80M] (dev vs published MT 0.029M)
+    [4] new layer: xorshift64 fit-CI [115.40M, 116.54M] (dev vs published MT 0.002M)
+    [5] new layer: xorshift64 fit-CI [241.33M, 242.94M] (dev vs published MT 0.016M)
+    [3] new layer: half-split (2500/2500) fit-CI [249.49M, 250.82M] / [249.50M, 250.80M] (dev vs full 0.013M)
+    [4] new layer: half-split (2500/2500) fit-CI [115.40M, 116.54M] / [115.40M, 116.55M] (dev vs full 0.005M)
+    [5] new layer: half-split (2500/2500) fit-CI [241.34M, 242.95M] / [241.34M, 242.95M] (dev vs full 0.005M)
+    RM-jackknife new layer: 36 refits x 3 totals all inside the envelope bands;
+    max |jackknife RM total - full RM total| = 0.15M
+[5] new layers: xorshift64 fourth generator, 5000-trial half-split stability,
+    Siegel-RM jackknife (36 refits) - all inside the pre-registered bands
+[6] negative controls A/B/C re-fired under the seventh variant; new published-text
+    controls D (RM total 250.10M->250.11M) and E (shift 0.018M->0.081M) both detected
+
+FAILURES: 0
+
+Second-host verification of the 113th kit 1 stands: unchanged re-execution
+byte-identical, every number in both published layers reproduced by a seventh
+structural variant, three new robustness layers (xorshift64 generator,
+half-split trial stability, RM jackknife) leave every pre-registered band intact.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. The pre-registrations verified here
+are falsifiable planning predictions only; no measurement was made.
