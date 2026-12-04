@@ -1,0 +1,39 @@
+[0] input integrity: 22/22 git blob sha1 checks exact at current HEAD;
+    22 unique blobs; 116th kit-2 script/output md5 claims + 39-line claim
+    + audit-log blob machine-checked
+[1] unchanged re-execution x2 of the 116th kit-2 script: both byte-identical
+    to the published output (md5 efa21abaf089e18ed8cafa5f94025fb1, exit 0 both times)
+[2] fifteenth structural variant (exact-rational core + term-recurrence tails): model OLS
+    1.1229 -0.01657 env 0.0191; history 37 rows; r529 rank 30/37; provenance closed;
+    16-row anchoring 0 mismatches; exact tails P(X>=5) = 13968080116759094678125/333446267951815307088493
+[3] 116th published output regex-parsed: [2] line + exact-tail fraction
+    (string equality), PCG32 10000-trial band line (0.055M tolerance)
+    all match the exact-rational recomputation
+[4] domain anchors under the exact-rational fit: provenance closed (23-row overlap,
+    capped 504, single-pass 529), ranks 30/37 + 16/37, 16-row ledger block,
+    exact tails P(X>=5) = 13968080116759094678125/333446267951815307088493, P(X>=6) = 3402213178482845078125/333446267951815307088493, P(X>=7) = 650685329973405078125/333446267951815307088493
+    (a) splitmix64 (9th generator) 10000-trial band: P5 76.5M P50 100.1M P95 126.6M P0.5 65.1M P99.5 142.5M vs MT 10000-trial P5 76.9M P50 100.2M P95 126.7M P0.5 66.5M P99.5 141.6M (core dev 0.377M, tail dev 1.333M)
+    (b) four-route exact identity: P(X>=5/6/7) term-recurrence == Pascal == comb == complement
+    (c) boundary-distance audit: min 1.05e-06 over 3 print-convention anchors
+[5] new layers: splitmix64 ninth generator band, four-route exact identity,
+    boundary-distance audit - all consistent with the pre-registered band
+[6] negative controls A/B/C/D re-fired under the exact-rational variant; new
+    published-text controls E (PCG32 band endpoint), F (exact-tail
+    fraction) and G (boundary-distance min) all detected by this kit's
+    own reverifier
+
+FAILURES: 0
+
+Second-host verification of the 116th kit 2 stands: unchanged re-execution
+byte-identical, the published model line and exact-tail fractions reproduced
+under string equality by a fifteenth structural variant (exact-rational
+core + term-recurrence tails), and three new layers (splitmix64 ninth
+generator band, four-route exact identity, boundary-distance audit)
+leave the pre-registered band and cap-count intact.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. The pre-registration verified here is
+a falsifiable planning prediction only; no measurement was made.
