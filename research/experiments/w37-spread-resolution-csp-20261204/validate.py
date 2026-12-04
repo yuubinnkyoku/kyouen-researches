@@ -50,6 +50,54 @@ def randomised_spread(G, seed: int) -> List[int]:
     return chosen
 
 
+def check_stored_q7() -> None:
+    """Does the encoding accept the stored q=7 witnesses?
+
+    This separates "the encoding is wrong at q=7" from "the search is too weak".
+    The stored 2-ovoid parts and the 4-ovoid are re-checked against *this*
+    geometry first, so a label mismatch shows up as an explicit failure rather
+    than a silent pass.
+    """
+    import json
+    import os
+
+    repo = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
+    w37 = os.path.join(repo, "research", "experiments", "w37-k53-20261202")
+    cases = [
+        (2, os.path.join(w37, "independent_m3_partitions", "partition_2ovoids.json")),
+        (4, os.path.join(w37, "independent_audit109", "ovoid_q7_m4.json")),
+    ]
+    for m, path in cases:
+        data = json.load(open(path, encoding="utf-8"))
+        if m == 2:
+            sets = [data["parts"][k] for k in sorted(data["parts"])]
+        else:
+            sets = [data["points"]]
+        csp = SpreadCSP(7, m)
+        for si, S in enumerate(sets):
+            Sm = set(S)
+            if not csp.check(S):
+                print("   stored q=7 m=%d set %d: NOT an m-ovoid in this labelling" % (m, si))
+                continue
+            dom = [0] * len(csp.spread)
+            ok = True
+            for vi, li in enumerate(csp.spread):
+                bits = 0
+                for off, p in enumerate(csp.G.lines[li]):
+                    if p in Sm:
+                        bits |= 1 << off
+                if bits.bit_count() != m:
+                    ok = False
+                    break
+                dom[vi] = 1 << csp.values.index(bits)
+            if not ok:
+                print("   stored q=7 m=%d set %d: spread line does not carry %d points" % (m, si, m))
+                continue
+            kept = csp.propagate(dom)
+            print("   stored q=7 m=%d set %d: is an m-ovoid, and the encoding "
+                  "propagates it without wipeout: %s" % (m, si, kept))
+
+
 def main(argv) -> int:
     cases = [(3, 2), (5, 2), (5, 3)]
     for q, m in cases:
@@ -91,6 +139,9 @@ def main(argv) -> int:
         # (3) perp identity
         csp.check_perp_identity(S)
         print("   (3) |S cap p^perp| = (q+1)m - q[p in S] holds for all %d points" % csp.v)
+
+    print("stored q=7 witnesses against this encoding:")
+    check_stored_q7()
     return 0
 
 
