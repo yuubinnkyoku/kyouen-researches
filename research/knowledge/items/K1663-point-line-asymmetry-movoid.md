@@ -5,7 +5,7 @@ kind: proposition
 status: proved
 topics: [geometry, verification, search-methods, maximum-safe]
 aliases:
-- the m-ovoid problem is not self-dual: point side and line side differ
+- "the m-ovoid problem is not self-dual: point side and line side differ"
 - W(3,3) has a 3-cover but no 3-ovoid
 - Q(4,3) has a 3-ovoid while W(3,3) does not
 - no duality-symmetric argument can decide Q9.1
@@ -44,9 +44,15 @@ artifacts:
 - path: research/experiments/w37-dualside-census-20261205/peel_only.py
   role: verifier
   note: "互いに素な spread を剥がす完全探索。q=7 で 1 個目の spread の後、残り 350 本に spread が無いことを 29,349 ノード・176 秒で完走（ノード上限 60,000 に当たらず）"
+- path: research/experiments/w37-dualside-census-20261205/geom_gf.py
+  role: source
+  note: "GF(9) = F_3[x]/(x²+1) を含む W(3,q) 構成。体の公理（可換・分配・逆元）を全数検査した上で、q=9 で 820 点・820 直線・各直線 10 点・各点 10 本を assert"
 - path: research/experiments/w37-dualside-census-20261205/q9_spectrum.py
   role: solver
-  note: "spread を j 個剥がして j-cover と補集合を検証する枠組み。q=9 は GF(9) が要るため geom.py（mod q 実装）では動かない（未実行、次段の課題）"
+  note: "spread を j 個剥がして j-cover（= Q(4,q) の j-ovoid）と補集合を検証する枠組み。q=9 では最初の spread に互いに素な相手が無く 1 個で停止（73.9 秒）"
+- path: research/experiments/w37-dualside-census-20261205/q9_clique.py
+  role: solver
+  note: "ランダムな spread を集めて disjoint グラフのクリークを貪欲に取る。q=9 で 407 個・202 秒、最大クリーク 2（5 個の Knuth ovoid には到達せず）"
 - path: research/experiments/w37-dualside-census-20261205/localsearch.py
   role: solver
   note: "直線側の swap 局所探索（コスト Σ_p (d(p)−m)²、焼きなまし）。q=7 m=1 でも cost 24 で停滞し、存在が分かっている spread すら見つけられない。失敗した路線として記録"
@@ -137,14 +143,20 @@ evidence: |
       **q=7 の未決は m ∈ {3,5} に限られる**（文献の「3,5,7 が open」は m=7 を
       補集合で落とせる点で不正確）。
 
-  **(7) 次の標的（未検証の推理、本項では主張しない）**: BGSR 2024 は
+  **(7) q=9 の標的（今段で到達せず、次段へ）**: BGSR 2024 は
       "There do exist 5 disjoint Knuth ovoids, but no bigger set of disjoint ovoids"（q=9）
       と計算結果を述べている。和集合補題（BLP 2007 が "if A and B are disjoint, then
       B ∪ A is an (n+m)-ovoid" と明記）を合わせると、Q(4,9) は m = 0..10 の**全て**の
       m-ovoid を持つはずで、BLP Table 1 が q=9 で Unknown とする {2,8} も埋まる。
-      しかしこれは文献に書かれておらず、本項では**まだ構成していない**
-      （q=9 は GF(9) が必要で、現在の geom.py は mod q 実装のため動かない）。
-      次段で 5 個の互いに素な spread を W(3,9) で構成して検証する。
+      しかしこれは文献に書かれておらず、本項では**まだ構成していない**。
+      今段で用意したもの: GF(9)（F_3[x]/(x²+1)、体の公理を全数検査）と W(3,9) の構成
+      （820 点・820 直線・各直線 10 点・各点 10 本、assert 通過）、および互いに素な
+      spread を剥がす exact cover と disjoint クリーク探索。
+      実測（負）: 貪欲に取った最初の spread には**互いに素な spread が存在しない**
+      （残り 738 本の完全探索、73.9 秒で解なし）。ランダムな spread を 407 個集めて
+      disjoint グラフのクリークを見ても最大 2 であった。つまり q=9 の 5 個の
+      Knuth ovoid はランダムには出てこない特殊な族で、Knuth ovoid の構成を
+      知らないと到達できない。**この標的は未達である。**
 
   **(8) 失敗した路線（記録）**: 直線側の swap 局所探索（コスト Σ_p(d(p)−m)²、焼きなまし）は
       q=7 m=1 でも cost 24 で停滞し、存在が分かっている spread すら見つけられなかった。

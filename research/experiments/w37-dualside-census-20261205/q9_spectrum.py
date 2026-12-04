@@ -9,7 +9,7 @@ import json
 import sys
 import time
 
-import geom
+import geom_gf as geom
 
 
 class ExactCover:
