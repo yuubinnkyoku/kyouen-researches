@@ -38,9 +38,6 @@ artifacts:
 - path: research/experiments/three-row-q4-family-windows-20261204/scripts/check_pattern.py
   role: verifier
   note: "カタログ不使用・Fraction 厳密の安全+極大検証器（4点共円・共線と空セル円ブロック）"
-- path: research/experiments/three-row-q4-family-windows-20261204/scripts/enum8v2.js
-  role: verifier
-  note: "第4系統列挙器（プロファイル (3,3,2) 強制・希望枝刈り。m=10 公表値 44696・m=17 3656 一致）"
 status: proved
 ---
 
@@ -114,6 +111,11 @@ m=19 以外の全幅で絶滅（全称）。両端石 0・18 が C の両端を�
 - 478族分類・絶滅カスケードは m=19..23 の有限国勢調査
   （3系統一致 + 本項第4系統の部分照合）に基づく有限計算。
 - m≥24 の欠陥極大非存在は K0302（proved）による。本項は m≥24 を再証明しない。
+- 第4系統列挙器 enum8/enum8v2 と CSV 再生成スクリプト gen_compact.py は
+  実行環境リセットで原本を喪失した（未コミットだった）。較正記録
+  （m=10: 8石 44696、m=17: 936+1784+936=3656・sr=2 は sr=0 の鏡映で node 数まで一致、
+  m=19 cap=7: μ=7・8件・249,745,929 nodes）は本項と実験 README に保持される。
+  再実装・再較正は次課題。
 - μ(3,m) 表そのものは K1654 が既に完答済みであり、本項はその構造的説明
   （7→8ジャンプ = 標準族の m≥22 絶滅、8→9ジャンプ = 全族の m=24 手前絶滅）
   と独立検証を供給する。

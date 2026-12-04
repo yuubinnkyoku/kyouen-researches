@@ -107,9 +107,8 @@ python3 cascade.py            # 窓×国勢調査照合（過0・不足0を確�
 python3 cascade_stats.py      # カスケード統計
 python3 spot_checks.py        # 窓端9件の直接検証
 python3 verify_published_sample.py  # 標本132件検証
-python3 gen_compact.py        # families_compact.csv / family_windows_summary.json 再生成
-node enum8v2.js 17 1          # 第4系統 m=17 sr=1（1784件・約2-6分）
-node enum_mu3m.js 4 19 7 --collect  # m=19 cap=7（公表スクリプト・約18分）
+# enum8v2.js / gen_compact.py は環境リセットで喪失（較正記録は上記）。再実装は次課題。
+node ../three-row-mu-20261204/scripts/enum_mu3m.js 4 19 7 --collect  # m=19 cap=7（公表スクリプト・約18分）
 ```
 
 ## ファイル
@@ -121,8 +120,10 @@ node enum_mu3m.js 4 19 7 --collect  # m=19 cap=7（公表スクリプト・約18
 - `scripts/spot_checks.py` — 窓端直接検証・m=17 族予測照合
 - `scripts/verify_published_sample.py` — 公表 witness 標本検証
 - `scripts/verify_m17.py` — m=17 第4系統標本検証
-- `scripts/gen_compact.py` — CSV/summary 再生成
-- `scripts/enum8v2.js` — 第4系統列挙器（希望枝刈り。m=10 公表値 44696・m=14 node数で v1 と同一木確認・m=17 sr=1 は v1 の 1784件/55,058,628 nodes との一致を予登録）
+（scripts/gen_compact.py・enum8v2.js は実行環境リセットで原本を喪失したため未収録。
+CSV/summary の再生成には scripts/analyze_families_lib.py の coverage_set/family_windows を使用。
+第4系統の較正記録: m=10 8石 44696、m=17 936+1784+936=3656（sr=2 は sr=0 の鏡映で
+node 数 56,999,415 一致）、m=19 cap=7 μ=7・8件。再実装は次課題。）
 - `output/families_compact.csv` — 478族の形状・石数・絶滅幅・窓・国勢調査所属
 - `output/family_windows_summary.json` — 主要族の C 集合・窓・検証記録
 
