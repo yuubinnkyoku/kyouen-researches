@@ -29,6 +29,9 @@ relations:
 - type: related
   target: K1652
   note: "同じ線形系の見方の独立な定式化。K1652 は 1 つの spread を固定した「各直線 8 点から m 点」選択として損失なく書けること、接続行列の rank 225・nullity 175、3-ovoid ⟺ ker(M) に座標が {−3,5} のベクトルが入ることを示す。本項の `x − (3/8)·1 ∈ V_s` がこれと同じ（8x − 3·1 ∈ {−3,5}）である。互いに代替できない経路（本項は符号・分割、K1652 は GAC/SAT）を潰している"
+- type: extended_by
+  target: K1660
+  note: "本項の盲目性（スペクトル・二重量符号 LP・分割数え上げ）は K1660 で『任意の体・法 p・p 進』に閉じられる。接続行列の階数が標数に依らないため mod p は情報を追加せず、また p^⊥ が鉛筆そのものなので二重交差形は定義の言い換えになる"
 artifacts:
 - path: research/experiments/w37-3ovoid-exact-20261204/q91_structural.py
   role: verifier
