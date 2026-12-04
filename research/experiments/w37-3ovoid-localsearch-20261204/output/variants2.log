@@ -1,0 +1,4 @@
+K1643 collapse Lambda = sum_L k_L (k_L-m)^2 verified on 20 random sets: True
+  [heavy(lam=0.1)/tabu] q=7 m=3 restarts=16 iters=60000 topk=48 kick=0 -> min 14 med 14 max 14  #zero=0/16  best viol 14  wall 15.78s
+  [heavy(lam=0.25)/tabu] q=7 m=3 restarts=16 iters=60000 topk=48 kick=0 -> min 14 med 14 max 14  #zero=0/16  best viol 14  wall 20.03s
+  [heavy(lam=1.0)/tabu] q=7 m=3 restarts=16 iters=60000 topk=48 kick=0 -> min 14 med 14 max 14  #zero=0/16  best viol 14  wall 28.4s
