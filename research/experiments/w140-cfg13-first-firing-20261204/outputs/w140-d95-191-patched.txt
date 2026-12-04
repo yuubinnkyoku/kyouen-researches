@@ -1,0 +1,24 @@
+# w128 Theorem D95 (generalized engine): dead_95 <=> killer_95 ∨ collision_95
+# blocks {} conflicts {3,11,191} slack {5, 19} (depth 2) (odd f: no flag, no 2-slack)
+# refined pattern form: tw3c(A3∧nsA3 off ∧ 3|k) ∨ tw11c(A11∧nsA11 off ∧ 11|k) ∨ tw191c(A191∧nsA191 off ∧ 191|k) ∨ tw5s(pin-aware j>=1 ∧ j<v_5(m)<=v_5(f)+1 ∧ σ=ε_5) ∨ tw19s(pin-aware j>=1 ∧ j<v_19(m)<=v_19(f)+1 ∧ σ=ε_19)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {5,19}
+
+k=191 npgl M=6858810 patterns=96 dead95=32 (flag=0 killerA=0 killerB=0 collision=32) sources=- collapse-check=32
+k=191 gsplit M=13717620 patterns=192 dead95=64 (flag=0 killerA=0 killerB=0 collision=64) sources=- collapse-check=64
+
+# realized patterns: 288 ; dead_95: 96 (flag 0) ; alive_95: 192
+# D95 predicate (killer ∨ collision) vs truth: 288 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 288 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 288 OK, 0 FALSE-POSITIVE, 0 MISS ; FP j-classes: j5(0/1/deep): 0/0/0 j19(0/1/deep): 0/0/0
+# refined ⟹ dead (W95): 96 OK, 0 VIOLATIONS
+# blocking rules B95 vs brute force: 5968 OK, 0 VIOLATIONS
+# construction: alive 192 OK / 0 FAIL ; non-flag dead: local-fail 96, verification-fail 0 (collision deaths 96, non-flag collision 96, non-flag killer-only 0)
+# killers: A-type 0, B-type 0 ; structure OK 0 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:0 s5:0 s19:0
+# B-type killers by k: NONE
+# collisions: 3:0 11:0 191:96 (total 96; non-flag 191:96 = 96)
+# witnesses: 96 OK, 0 VIOLATIONS (allowed {2,3,5,11,19,191})
+# monotonicity: 5=>95:OK 19=>95:OK
+# dead4 regression (k<=50 rows so far): 0
+# transfer (5,19,95): AAA:192 AAD:96
+# witness distribution: [191]:96

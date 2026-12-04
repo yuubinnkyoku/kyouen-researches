@@ -1,0 +1,24 @@
+# w128 Theorem D90 (generalized engine): dead_90 <=> flag_90 ∨ killer_90 ∨ collision_90
+# blocks {3,7,11,19,31} conflicts {5,13,37,61,181} slack {5} (depth 2) 2-slack depth 3 flag mod 2^2
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3/A9/A27 off, blockDepth=3) ∨ tw7(A7 off) ∨ tw11(A11 off) ∨ tw19(A19 off) ∨ tw31(A31 off) ∨ tw5c(A5∧nsA5 off ∧ 5|k) ∨ tw13c(A13∧nsA13 off ∧ 13|k) ∨ tw37c(A37∧nsA37 off ∧ 37|k) ∨ tw61c(A61∧nsA61 off ∧ 61|k) ∨ tw181c(A181∧nsA181 off ∧ 181|k) ∨ tw5s(pin-aware j>=1 ∧ j<v_5(m)<=v_5(f)+1 ∧ σ=ε_5)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,3,5,6,9,10,15,18,30,45}
+
+k=181 npgl M=5831820 patterns=72 dead90=64 (flag=0 killerA=60 killerB=0 collision=24) sources=b3:36,s2:24 collapse-check=64
+k=181 gsplit M=11663640 patterns=108 dead90=100 (flag=0 killerA=96 killerB=0 collision=36) sources=b3:36,s2:60 collapse-check=100
+
+# realized patterns: 180 ; dead_90: 164 (flag 0) ; alive_90: 16
+# D90 predicate (flag ∨ killer ∨ collision) vs truth: 180 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 180 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 180 OK, 0 FALSE-POSITIVE, 0 MISS ; FP j-classes: j5(0/1/deep): 0/0/0
+# refined ⟹ dead (W90): 164 OK, 0 VIOLATIONS
+# blocking rules B90 vs brute force: 5154 OK, 0 VIOLATIONS
+# construction: alive 16 OK / 0 FAIL ; non-flag dead: local-fail 60, verification-fail 104 (collision deaths 60, non-flag collision 60, non-flag killer-only 104)
+# killers: A-type 156, B-type 0 ; structure OK 156 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:84 b3:72 b7:0 b11:0 b19:0 b31:0 s5:0
+# B-type killers by k: NONE
+# collisions: 5:0 13:0 37:0 61:0 181:60 (total 60; non-flag 181:60 = 60)
+# witnesses: 164 OK, 0 VIOLATIONS (allowed {2,3,5,7,11,13,19,31,37,61,181})
+# monotonicity: 2=>6:OK 2=>10:OK 2=>18:OK 2=>30:OK 2=>90:OK 3=>6:OK 3=>9:OK 3=>15:OK 3=>18:OK 3=>30:OK 3=>45:OK 3=>90:OK 5=>10:OK 5=>15:OK 5=>30:OK 5=>45:OK 5=>90:OK 6=>18:OK 6=>30:OK 6=>90:OK 9=>18:OK 9=>45:OK 9=>90:OK 10=>30:OK 10=>90:OK 15=>30:OK 15=>45:OK 15=>90:OK 18=>90:OK 30=>90:OK 45=>90:OK
+# dead4 regression (k<=50 rows so far): 0
+# transfer (2,3,5,6,9,10,15,18,30,45,90): AAAAAAAAAAA:16 AAAAAAAAAAD:8 ADADDADDDDD:24 DAADADADDAD:96 DDADDDDDDDD:36
+# witness distribution: [2,3]:48 [3]:32 [2,3,181]:24 [2]:24 [3,181]:16 [2,181]:12 [181]:8
