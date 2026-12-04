@@ -1,0 +1,39 @@
+[0] input integrity: 24/24 git blob sha1 checks exact at current HEAD;
+    23 unique blobs; r580/r628 byte-identical; 114th kit-1 script/output md5
+    claims + 39-line claim + audit-log blob machine-checked
+[1] unchanged re-execution x2 of the 114th kit-1 script: both byte-identical
+    to the published output (md5 fcc1fbff5c1eb62f492f8ec4c3f21ee8, exit 0 both times)
+[2] twelfth structural variant (exact rational, Fraction core): OLS
+    1.1229 -0.01657, exact TS 1.1195 -0.01634, exact LOO env 0.0191; exact Siegel RM 1.1286 -0.01696
+[3] 114th published output regex-parsed: model line (string equality), 3 xorshift64
+    CI lines, 3 half-split lines, RM-jackknife line all match the exact
+    recomputation (RNG order statistics under the 5e-3M chain tolerance)
+[4] domain anchors under the exact fit: 50/11/40 row sets, 4-artifact
+    keys/legals/basis 0 mismatch, notes 51/51, ledger pred_gate 101/101
+    [3] new layer: xoshiro256++ (7th generator) fit-CI [249.52M, 250.80M] (dev vs published MT 0.031M)
+    [4] new layer: xoshiro256++ (7th generator) fit-CI [115.41M, 116.53M] (dev vs published MT 0.014M)
+    [5] new layer: xoshiro256++ (7th generator) fit-CI [241.38M, 242.92M] (dev vs published MT 0.032M)
+    [3] new layer: seed-111 MT fit-CI [249.50M, 250.82M] (dev vs published seed-110 0.013M)
+    [4] new layer: seed-111 MT fit-CI [115.40M, 116.53M] (dev vs published seed-110 0.008M)
+    [5] new layer: seed-111 MT fit-CI [241.34M, 242.95M] (dev vs published seed-110 0.014M)
+    boundary-distance audit: min 6.91e-07 over 7 print-convention anchors
+[5] new layers: xoshiro256++ seventh generator, seed-111 MT fit-CI,
+    rounding-boundary distance audit - all consistent with the published bands
+[6] negative controls A/B/C re-fired under the exact variant; new published-text
+    controls D (RM-jackknife 0.15M->0.16M) and E (xorshift64 CI endpoint)
+    both detected by this kit's own reverifier
+
+FAILURES: 0
+
+Second-host verification of the 114th kit 1 stands: unchanged re-execution
+byte-identical, the published model line reproduced under print-convention
+string equality by a twelfth structural variant (exact rational), and three
+new layers (xoshiro256++ seventh generator, seed-111 fit-CI, boundary-distance
+audit) leave every pre-registered band intact.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. The pre-registrations verified here
+are falsifiable planning predictions only; no measurement was made.
