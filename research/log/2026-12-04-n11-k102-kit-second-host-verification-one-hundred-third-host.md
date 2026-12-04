@@ -111,3 +111,20 @@ unchanged (529-544 first to close 12643, then 14103 WIN candidates,
   is the gate side plus the fresh segments.
 
 **11x11 empty board UNKNOWN. All rows adoption-pending.**
+
+## Addendum 2 (same session): frontier-identity of the 99th and 100th kit inputs (section H)
+
+The 102nd script verified byte-identity of its own inputs (rows
+545..650) with the 99th frontier-inputs lines, but rows 529..544
+(99th kit) and 651..703 (100th kit) had not been checked at that
+level by any host. `verify-frontier-identity-99-100-kits.py` closes
+this: 71/71 fetched files git-blob-sha1-identical to main's directory
+listings; 99th kit rows 529..544 16/16 and 100th kit rows 651..703
+53/53 byte-identical to the corresponding frontier-inputs lines,
+manifest sha256 (+ s5 index for the 100th format) agree, facts-CSV
+key/legal/serving-class agree, and every row is absent from the
+pinned r528-end chain. **All 175 frontier rows 529..703 now have kit
+inputs verified byte-identical to the single frontier-inputs source
+across all four next-battery kits.** FAILURES: 0.
+
+**11x11 empty board UNKNOWN. All rows adoption-pending.**

@@ -63,3 +63,15 @@ budget them from the 97th gate raws (rows 520-528: 2.0M-9.0M nodes @15M).
 nodes/wall_s are df-pn bookkeeping; no verdict is consumed.
 
 FAILURES: 0 in every section (A-G).
+
+--- Section H: frontier-identity of the 99th and 100th kit inputs (addendum, same session) ---
+command: verify-frontier-identity-99-100-kits.py <repo_root>
+(blob listing: output/remote-listing-99-100.txt, regenerated from main's directory listings)
+blob-level: 71/71 files git-blob-sha1-identical to main
+chain rebuilt: rows=7744 (r528-end pin MATCH via unchanged 102nd rebuild)
+99th kit rows 529..544: 16/16 byte-identical to frontier-inputs lines (manifest sha256, facts, chain-absent)
+100th kit rows 651..703: 53/53 byte-identical to frontier-inputs lines (manifest sha256+s5, facts, serving class 16513, chain-absent)
+FAILURES: 0
+FRONTIER-IDENTITY 99TH+100TH KITS PASS
+
+FAILURES: 0 in every section (A-H).
