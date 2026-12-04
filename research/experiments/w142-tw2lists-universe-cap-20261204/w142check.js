@@ -133,6 +133,23 @@ for (const m of Object.keys(thModes)) {
   }
 }
 
+// --- 6. t4: a=8 extension (d64 k=256) --------------------------------------
+// Prediction (registered in runw142d.js header BEFORE the runs): with
+// f=64 (v2(f)=6, depth2=8) and k=256 (k mod 2^a = 0 for a=6,7,8), the old
+// engine fires m=64 AND m=128 AND m=256 (first appearance of the m=2^8 class).
+{
+  const o = read('w142-t4-d64-k256-old.txt');
+  const n = read('w142-t4-d64-k256-new.txt');
+  const so = summary(o), sn = summary(n);
+  const m64 = count(o, /m=64 sigma=1/g), m128 = count(o, /m=128 sigma=1/g), m256 = count(o, /m=256 sigma=1/g);
+  ok(so.formV > 0 && so.naiveMiss === so.formV && m64 + m128 + m256 === so.structF && m64 > 0 && m128 > 0 && m256 > 0,
+     `t4 d64 k=256 old: m=64 (${m64}) + m=128 (${m128}) + m=256 (${m256}) all fire (a=8 first appearance)`);
+  ok(sn.formV === 0 && sn.naiveMiss === 0 && sn.naiveFP === 0 && sn.structF === 0,
+     't4 d64 k=256 new: clean');
+  ok(so.realized === sn.realized && so.dead === sn.dead,
+     `t4 d64 k=256: truth invariant (realized ${so.realized}=${sn.realized}, dead ${so.dead}=${sn.dead})`);
+}
+
 // --- verdict --------------------------------------------------------------
 console.log(fails === 0 ? '\nALL CHECKS PASSED' : `\n${fails} CHECKS FAILED`);
 process.exit(fails === 0 ? 0 : 1);

@@ -33,7 +33,7 @@ K1635 修正（conflicts/witAllow += 193）を施しても refined form に 4 �
 生成物: `w140-d96-patched.js`（P1）・`w142-d96.js`（P1+P2）・`w142-fixed.js`（P2）。
 base blob sha（`0b6f04a3`）を適用前に検証し、パッチ対象行の一意性を機械確認する。
 
-## 結果（全て outputs/ に記録・w142check.js が 99 PASS / 0 FAIL で集計）
+## 結果（全て outputs/ に記録・w142check.js が 102 PASS / 0 FAIL で集計）
 
 1. **f=96 k=193 完全クローズ**: P1+P2 エンジンは
    refined form **156 OK / 0 違反**（旧 152/4）・naive **0 MISS**（旧 4）・
@@ -82,8 +82,12 @@ base blob sha（`0b6f04a3`）を適用前に検証し、パッチ対象行の一
      「m=128 の初出現は k=256」は REFUTED。
    - **汎用発火則（有限確認済み）**: 旧エンジンの残存クラス m=2^a は
      **depth2 ≥ a かつ k ≡ 0,1,2 (mod 2^a)** のとき発火する。
-     測定範囲: a ∈ {6,7}・f ∈ {16,32,48,80,96}・
-     k ∈ {64,65,66,100,128,129,130,193,256}。
+   - **a=8 拡張（t4・d64 k=256・予測事前登録）**: f=64（v2f=6・depth2=8）・
+     k=256 で旧エンジンは **m=64（2）+ m=128（2）+ m=256（2）がすべて発火**
+     （m=2^8 クラスの初観測・初出現は k=256）・新エンジン完全クリーン・
+     truth 不変。発火則の有限確認は **a ∈ {6,7,8}** に拡張。
+     全測定範囲: f ∈ {16,32,48,64,80,96}・
+     k ∈ {64,65,66,100,128,129,130,193,256}（62 行）。
 7. **残存クラスの署名（観測的帰納）**: th/t2/t3 全 30 旧エンジン行で、
    残存は form 違反 + naive MISS + killer-struct 失敗のみで、
    **witness 違反・W 違反・predicate 違反はゼロ**。
@@ -102,8 +106,8 @@ base blob sha（`0b6f04a3`）を適用前に検証し、パッチ対象行の一
   反証可能予測として登録・検証済み。全称主張は Lemma TW2 が担う）。
 - t3 で設計コメントの予測 (iii)「m=128 の初出現は k=256」が反証された
   （真の初出現は k=128）。汎用発火則 m=2^a ⟺ depth2 ≥ a ∧ k ≡ 0,1,2
-  (mod 2^a) は有限範囲の構造帰属（60 行・a ∈ {6,7}）。
-- truth（realized/dead）は全 60 測定行で不変。修正が変えるのは形式的帰属のみ。
+  (mod 2^a) は有限範囲の構造帰属（62 行・a ∈ {6,7,8}）。
+- truth（realized/dead）は全 62 測定行で不変。修正が変えるのは形式的帰属のみ。
 - 11×11 空盤・19 roots・二石 root・第三手・全 closure class は全時点 UNKNOWN・
   verdict 不消費・WIN 行の裁定は chain owner 待ち。
 - check.py/build.py は sandbox に repo 全体がなく未実行（慣例的開示）。
@@ -114,10 +118,11 @@ base blob sha（`0b6f04a3`）を適用前に検証し、パッチ対象行の一
 - `runw142.js` — 回帰バッテリー（8 モード × 旧/新・crash-safe）
 - `runw142b.js` — 閾値 + 2^7 座標バッテリー（28 行・crash-safe・OOM は .FAILED 記録）
 - `runw142c.js` — cycle-2 + 負対照バッテリー（14 行・crash-safe・予測事前登録）
-- `w142check.js` — 集計検証（99 PASS / 0 FAIL → `outputs/w142-check.txt`）
+- `runw142d.js` — a=8 拡張バッテリー（2 行・crash-safe・予測事前登録）
+- `w142check.js` — 集計検証（102 PASS / 0 FAIL → `outputs/w142-check.txt`）
 - `makemanifest.js` — 全出力の git blob sha + バイト数 → `outputs/w142-manifest.txt`
 - `outputs/` — 出版した主要出力に加え、全出力は上記スクリプトで
-  決定性再生成可能（manifest に全 68 ファイルの blob sha を記録）。
+  決定性再生成可能（manifest に全 70 ファイルの blob sha を記録）。
   `w140-d96-193-patched.txt` / `w140-d96-193-unpatched.txt` は
   w140 実験（`research/experiments/w140-cfg13-first-firing-20261204/`）の
   公表 bytes の参照コピー（blob sha 一致・再出版ではない）。

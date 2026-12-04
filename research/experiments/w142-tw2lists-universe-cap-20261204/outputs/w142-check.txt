@@ -97,5 +97,8 @@ PASS t3 d32 k=130: m=128 residuals present (first appearance k=128) (4)
 PASS t3 d32 k=130: new clean
 PASS t3 d32 k=130: truth invariant (realized 540=540, dead 528=528)
 PASS t3 d32 k=130: m=128 count (4) <= m=64 count (4) (co-firing)
+PASS t4 d64 k=256 old: m=64 (2) + m=128 (2) + m=256 (2) all fire (a=8 first appearance)
+PASS t4 d64 k=256 new: clean
+PASS t4 d64 k=256: truth invariant (realized 480=480, dead 474=474)
 
 ALL CHECKS PASSED
