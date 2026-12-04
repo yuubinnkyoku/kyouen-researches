@@ -98,6 +98,21 @@ spread を渡る和を取ると `B_L := Σ_{L'~L, L'≠L} j_{L'} = (q−1) j_L +
   は rank ≥ 3 のみ、Smaldore 2024 博士論文に "3-ovoid" の出現なし）。
 - **罠**: BLP の Table 1 は `Q(4,q)` の表で、`Q(4,7)` には 3-ovoid が存在する。`Q(4,q)` は `W(3,q)` の双対なので
   これは `W(3,7)` の 3-ovoid ではない。`W(3,q)` 側の同種の表は文献にない。
+  - 出典（2026-12-04 追加、著者 PDF で逐語確認）: BLP 2009 Example 5
+    "The union of a particular choice of orbits on points of this subgroup of lengths 6, 24, 24, 48, 48
+    is a 3-ovoid of Q(4, 7)."（6+24+24+48+48 = 150 = 3(7²+1)）。BLP の m-ovoid の定義は
+    "sets of points meeting every line in exactly m points" なので、これは `Q(4,7)` の**点集合**である。
+  - 移送できない理由の引用: Thas–Thas, *Subquadrangles of order s of generalized quadrangles of order (s, s²)*,
+    Innov. Incidence Geom. 10 (2009) 133–145, p. 135:
+    "the GQ Q(4, q) is isomorphic to the dual of W(q), and Q(4, q) (and then also W(q)) is self-dual
+    if and only if q is even"。`q = 7` は奇数なので `W(3,7) ≇ Q(4,7)`、したがって双対は移送できない。
+  - BLP は双対概念を明示している: "The dual concept is an m-cover, that is, a set of lines such that every
+    point lies on exactly m lines of the set." よって `Q(4,7)` の 3-ovoid は `W(3,7)` の **3-cover**
+    （150 本の line で各点がちょうど 3 本に載る）であって 3-ovoid ではない。
+    `150 = 3·50` が両方に現れるのが混同の原因。
+  - BLP の計算探索（Example 5）は `Q(4,q)`（`PGO(5,q)` の部分群軌道, q = 5,7,9,…）に対するもので、
+    `W(3,7)` の m=3 を探索した記録は readable な範囲では見つからない。つまり
+    「`W(3,7)` に 3-ovoid が知られていない」は**文書化された失敗ではなく未報告**である。
 - 監査で独立に確認された存在・非存在（ILP と明示 witness）: q=3 は m=2 のみ（m=3 は infeasible）、
   q=5 は m=2,3,4（m=1,5 は infeasible）、q=7 は m=2,4,6（m=7 は ovoid の補集合なので非存在）。
   W(3,q) の 3-ovoid が存在するのは q=5 だけ、という状況証拠になる。
