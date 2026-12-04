@@ -3,33 +3,35 @@
 
 # w143check: 289-window 2nd-period completion (k=579) + 3rd period (k=867..869) — direct verification
 #   of the w138/K1636 far-future prediction (published engine, diff-level, row-independent)
-# measured rows this session: 579, 867, 868 (L: 579=193099974, 867=649461030, 868=325856748)
+# measured rows this session: 579, 867, 868, 869 (L: 579=193099974, 867=649461030, 868=325856748, 869=653971164)
 # prior measured rows of the same windows: 289,290,291 (w138, only-34=220 total), 578,580 (w141, only-34=96 total)
 
 # (B) a-side 17^2=289 window (a-unique mechanism of (34,82)), periods 2 (579) and 3 (867,868,869):
 #   k=579: only-34 = 12  -> PREDICTION PASS (containment D_34 subset D_82 breaks at the predicted row)
 #   k=867: only-34 = 32  -> PREDICTION PASS (containment D_34 subset D_82 breaks at the predicted row)
 #   k=868: only-34 = 16  -> PREDICTION PASS (containment D_34 subset D_82 breaks at the predicted row)
+#   k=869: only-34 = 32  -> PREDICTION PASS (containment D_34 subset D_82 breaks at the predicted row)
 
 # (C) b-side corrected-union predictions on the measured rows (both directions):
-#   pair (44,88) wins {16,32,89} divs {17} flagdiff p%8=1&p%16!=1: 579(none)->0 867(div:17)->8 868(none)->0  -> EXACT
-#   pair (34,82) wins {83,1681} divs {}: 579(none)->0 867(none)->0 868(none)->0  -> EXACT
-#   pair (42,84) wins {5,8,13,16,29} divs {} flagdiff p%4=1&p%8!=1: 579(none)->0 867(win:5)->40 868(none)->0  -> EXACT
-#   pair (30,90) wins {19,27} divs {37,181}: 579(none)->0 867(none)->0 868(none)->0  -> EXACT
+#   pair (44,88) wins {16,32,89} divs {17} flagdiff p%8=1&p%16!=1: 579(none)->0 867(div:17)->8 868(none)->0 869(none)->0  -> EXACT
+#   pair (34,82) wins {83,1681} divs {}: 579(none)->0 867(none)->0 868(none)->0 869(none)->0  -> EXACT
+#   pair (42,84) wins {5,8,13,16,29} divs {} flagdiff p%4=1&p%8!=1: 579(none)->0 867(win:5)->40 868(none)->0 869(none)->0  -> EXACT
+#   pair (30,90) wins {19,27} divs {37,181}: 579(none)->0 867(none)->0 868(none)->0 869(none)->0  -> EXACT
 
 # (D) a-unique union of (34,82) = [289] (divs []):
 #   firing rows in 4..869: 289,290,291,578,579,580,867,868,869
-#   measured only-34 rows: 289,290,291 (w138) + 578,580 (w141) + 579,867,868 (w143) — every measured only-34 row is a predicted firing row
+#   measured only-34 rows: 289,290,291 (w138) + 578,580 (w141) + 579,867,868,869 (w143) — every measured only-34 row is a predicted firing row
 
 # (E) b-side containment persistence (only-44 / only-42 / only-30 = 0 at every measured row;
 #     the pair (34,82) is excluded — its a-side break only-34 > 0 is the predicted window mechanism, see (B)):
-#   only-44: 0 at all 3 measured rows  -> containment D_44 subset D_b persists
-#   only-42: 0 at all 3 measured rows  -> containment D_42 subset D_b persists
-#   only-30: 0 at all 3 measured rows  -> containment D_30 subset D_b persists
+#   only-44: 0 at all 4 measured rows  -> containment D_44 subset D_b persists
+#   only-42: 0 at all 4 measured rows  -> containment D_42 subset D_b persists
+#   only-30: 0 at all 4 measured rows  -> containment D_30 subset D_b persists
 
 # (F) per-row universe and dead counts:
 #   k=579: universe 108 rows; dead: d30=72 d34=84 d42=72 d44=72 d82=72 d84=72 d88=72 d90=72
 #   k=867: universe 240 rows; dead: d30=160 d34=192 d42=160 d44=200 d82=160 d84=200 d88=208 d90=160
 #   k=868: universe 648 rows; dead: d30=636 d34=616 d42=624 d44=600 d82=600 d84=624 d88=600 d90=636
+#   k=869: universe 1080 rows; dead: d30=1068 d34=1016 d42=1032 d44=984 d82=984 d84=1032 d88=984 d90=1068
 
 ALL CHECKS PASS (FAILURES: 0)
