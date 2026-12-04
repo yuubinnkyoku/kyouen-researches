@@ -1,0 +1,62 @@
+n11 119th host kit 3: session closeout chain audit of the window
+(6ea5319d, b77e442a] (audit-only host; session of 2026-12-04)
+
+Section A - scope and window
+This kit closes the session chain window from the 117th closeout HEAD
+6ea5319d (117th kit 7) through the 119th kit 2 b77e442a. All commit
+metadata was collected pagination-aware via the connector (the
+get_commit 30-files-per-page truncation found by the 118th kit 1).
+The largest commit in the window is 0ee3ae1d with 13 files, so page 1
+was already complete for every commit; the collection procedure paged
+regardless and addsSum == stats.additions holds for all 22.
+
+Section B - window enumeration (layer [0])
+22 distinct commits, timestamps strictly increasing
+2026-12-04T22:15:50Z (0ee3ae1d) -> 2026-12-04T23:30:09Z (b77e442a),
+88 paths total, addsSum == stats.additions 22/22.
+
+Section C - non-n11 isolation (layer [1])
+The 17 non-kit commits touch 63 paths; 0 of them contains 'n11'.
+They are the w37/four-row/chord-tuple/row-full working commits of
+the 118th session's interleaved lanes (0ee3ae1d, e0d59780, 9cf776df,
+1311cb03, 92985b35, 3df9fc40, a482ae84, 0a2854e3, 376509d1,
+5518d3fa, 669cdacf, a529394b, 52dbb79a, 5731c653, 98d14e1d,
+32cb6d65, 72865a43).
+
+Section D - kit structure (layer [2])
+Five kit commits in the window: 118th k1 41af6af0, 118th k2 9e0b941a,
+parallel-session kit f1ed8f1c (self-labeled '118th host kit 2',
+namespace n11-12643-completion-preregistration-second-host-
+verification-one-hundred-eighteenth-host), 119th k1 2947c45e, 119th
+k2 b77e442a. Each touches exactly 5 files: 4 inside its own
+experiment namespace plus exactly its own session log. All 25 kit
+files are git-blob-sha1-exact at the repo root (25 pins, fetched
+byte-exact via the connector), and each file's GitHub additions
+equals its local line count (25/25).
+
+Section E - re-execution (layer [3])
+All five kit scripts re-run from the repo root: 118th k1 (output md5
+fdfe014d..., 40 lines), 118th k2 (769c6ad0..., 52 lines), parallel
+kit (198e2662..., 41 lines, ~25 s), 119th k1 (c69da347..., 37
+lines), 119th k2 (d93bb2f5..., 35 lines). Each exits 0 and is
+byte-identical to its published output. Determinism holds for the
+whole chain on this host.
+
+Section F - negative controls (layer [4])
+An 'n11' path injected into a non-kit window list, a broken
+timestamp order, a tampered kit blob (kit README byte changed, pin
+must break), and a tampered stats value are all detected; no-op
+replace guards confirm each control mutated its input.
+
+Section G - result
+FAILURES: 0 across all layers. Two consecutive runs byte-identical
+(deterministic; ~26 s per run on this host; all data embedded, no
+network at run time). The session chain 114th -> 119th is closed at
+this window; the next closeout window starts after b77e442a.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root
+{60,27}, third move {100,108}, and every closure class (12643, 13758,
+14103, 16513 included) are UNKNOWN at all times. No verdict is
+consumed; all rows are adoption-pending scratch; WIN/LOSS
+adjudication belongs to the chain owner. This kit audits
+session-chain integrity only; no measurement was made.
