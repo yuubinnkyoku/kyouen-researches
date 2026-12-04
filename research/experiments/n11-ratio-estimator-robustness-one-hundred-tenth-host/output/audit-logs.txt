@@ -1,0 +1,150 @@
+=== n11 110th host audit log (audit-only) ===
+Date: 2026-12-04. Host: 110th long-term-lane execution, audit-only
+(no compiler toolchain, no git binary, direct network 403, python3
+only, GitHub via the connector API). No measurements; everything
+below is machine-verified arithmetic on published bytes only.
+Session-start HEAD: fe1798ec (K1648, w37 fast-lane). The two commits
+between the 109th publication (ab12d62a) and session start are
+a820a4f7 (w37 3-ovoid MILP/SAT record) and fe1798ec (K1648) - both
+touch only research/experiments/w37-*, research/knowledge/items/
+K1647/K1648 and research/log files. ZERO n11-lane paths moved, so the
+fetched n11 bytes are blob-identical to the 109th's publication-time
+bytes (verified per file below, which is the stronger guarantee).
+
+--- Section A: fetch-back record (git blob sha1 verified) ---
+27 files fetched from main via the connector API and written locally
+through the connector's file bridge. Every file's git blob sha1 was
+computed locally (python3-independent shell: printf "blob <size>\0"
+| cat - file | sha1sum) and matches BOTH the sha reported by the
+connector AND the 109th's published audit log where it overlaps
+(18/18 overlap files identical). 27/27 MATCH.
+
+  3448e3d34ef5c5a02884573d20b2e13ca8133f70  r519end/output/gate-segment-492-519-plus-580-ninetyfifth-host.csv
+  16e69956611d7cec62d5db7ca108ff554acc5d55  r519end/output/third-30m-reruns-deferred-rows.txt
+  819dd3c32c0d74781be54e0b2f2f04f0168f904e  r519end/output/premeasure-14103-598-649-ninetysixth-host.csv
+  dd1e95c50d4cec8a190a99c521c0742b6ba876f0  r519end/output/premeasure-12643-492-529-recovered.csv
+  f1c972a5dc45874f7ac4ba34fe1f7df1d5abca14  r528end/output/results-class12643-520-528.csv
+  02f08f9446017248b204837f6f90a559f7544cca  r528end/output/worklist-facts-492-703-r528end.csv
+  81c9df104a2c9351e37382036689fe61ffe0b291  winrows/output/results-class13758-winrows-574-582-585.csv
+  cbc68cfc801e820471798162faefaf28407e6c43  premeasure-96th/output/results-class13758-rows545-597.csv
+  9150f5f7a04b04a3d0a3676b252d284b74bd4851  premeasure-96th/output/calibration-k18.txt   [new this session]
+  ed39266b73b8598cce75425df3d5712196784fe6  premeasure-93rd/output/calibration-k18.txt     [new this session]
+  76ad395fab89914179fd5598de7db4f417d7f31b  winrows/output/calibration-k18-gate.txt        [new this session]
+  e26d52c2cb2feb5396cfd6821e8f859acd1264fd  winrows/output/k18cal.pp1.out                 [new this session]
+  5c474bc2f56c7bf4b49b695583b9e2c35c7cc7b1  winrows/output/k18cal.pp2.out                 [new this session]
+  e26d52c2cb2feb5396cfd6821e8f859acd1264fd  winrows/output/k18cal.pp3.out                 [new this session]
+  e26d52c2cb2feb5396cfd6821e8f859acd1264fd  winrows/output/k18cal.pp4.out                 [new this session]
+  cda43892177ef5eba36268f2b20559fd376079ba  winrows/output/gate-batch.log                  [fetched for context]
+  cb833b56b70c55f81779128d77ccb1051f961483  99th/output/frontier-inputs-529-703.csv
+  693d2b4831e82345c2d0b0cc257f4251643bcb2a  106th/reaudit/output/prediction-ledger-529-703.csv
+  30c296ca0c267ddfef3b7fb4bc4d2e694b4eeb58  106th/reaudit/output/ledger-report.txt
+  f729998b51f03bb5f30b8cf96db67542e2866d67  106th/reaudit/scripts/backlog-prediction-ledger-one-hundred-sixth-host.py
+  bfaa04c56257e881179d1fe08bbbcbe27ca2925a  102nd/input/13758-loss-gate-battery/r580.input.csv
+  bfaa04c56257e881179d1fe08bbbcbe27ca2925a  102nd/input/14103-battery-598-650/r628.input.csv
+  291f9f62a203064119612f81edf30a39385ff3e0  108th/reaudit/scripts/class-transfer-holdout-one-hundred-eighth-host.py
+  7514fbebb9f6ea47d823a00152087fdb52b1b600  108th/reaudit/output/transfer-holdout-report.txt
+  f9bc50f0ff7694b40c3eb34c9206c1efa3941514  108th/reaudit/output/prediction-addendum-529-703.csv
+  12d3477151ef15ca8a4f2f6bd902197441694bce  108th/reaudit/output/audit-logs.txt
+  f3f2f22e894234f09d763867eafdce163294680d  109th/scripts/independent-recheck-one-hundred-ninth-host.py
+  e386f5e1c57ed3117d0cd76819ebda66f0d6fb7e  109th/output/independent-recheck-report.txt
+  7d41b3f67b2abae29480b131e554f71dcf8f66c0  109th/output/audit-logs.txt
+
+The r580/r628 pair is the SAME blob (the one cross-class duplicate,
+s5 index 473519), as previously established.
+
+--- Section B: second-host unchanged re-run of the 109th kit ---
+Script blob f3f2f22e (md5 b9c2223ae1e2a58f89c817ffd460147a per the
+109th's own log), run UNMODIFIED twice against the blob-verified tree:
+
+  - run 1 stdout: byte-identical (diff empty) to the published
+    independent-recheck-report.txt; md5 a47e763b8a36fcdf44419afd44950e4e
+    reproduced. FAILURES: 0, exit 0.
+  - run 2 stdout: byte-identical to run 1 (determinism).
+The 109th kit is now SECOND-HOST-verified (109th -> 110th).
+
+--- Section C: third-host unchanged re-run of the 108th kit ---
+Script blob 291f9f62 (md5 a1b92298b97b08b10ec41cf8688338cd), run
+UNMODIFIED twice against the blob-verified tree (the published
+addendum was backed up before each run because the script writes to
+../output/):
+
+  - run 1 stdout: byte-identical (diff empty) to the published
+    transfer-holdout-report.txt; md5 629f761cf52fcf55741e34d5ad876264
+    reproduced.
+  - run 1 regenerated addendum: byte-identical (diff empty) to the
+    published prediction-addendum-529-703.csv; md5
+    76f8361071de8c5fc640cb11b42bf0f0 reproduced.
+  - run 2 stdout and addendum: byte-identical to run 1 (determinism).
+  FAILURES: 0 both runs. The 108th kit is now THIRD-HOST-verified
+  (108th -> 109th -> 110th), byte-identical on both outputs.
+
+--- Section D: k18 calibration source closure (new) ---
+The 108th and 109th scripts both hardcode the "k18 calibration" pair
+third[-1]=3206199, gate[-1]=2794769. The 109th verified the r529
+hardcoded watch value against its source but left the k18 pair
+implicit. This session verified both constants against their primary
+sources (machine-checked in the kit script, section [1]):
+
+  - third 3206199: 96th host calibration-k18.txt (blob 9150f5f7) has
+    the pair 3206199/3206199 node-identical, status clean, key
+    1152921504606848033:268435456; the 93rd host's calibration-k18.txt
+    (blob ed39266b) agrees as an independent second source.
+  - gate 2794769: 97th winrows kit calibration-k18-gate.txt (blob
+    76ad395f) has 4/4 passes node-exact at 2794769 (budget 15M,
+    result 2); the four k18cal.pp*.out raws agree individually.
+  - Both the 108th and 109th scripts' hardcoded pair matches these
+    sources (regex-checked in the kit script).
+
+--- Section E: this host's own analysis (estimator robustness) ---
+Script: ratio-estimator-robustness-one-hundred-tenth-host.py
+(md5 70bd301e0acdf796e558635e2ab876a0). Two consecutive runs
+byte-identical (determinism; seeded random.Random(110)).
+
+  output/ratio-estimator-robustness.txt  md5 bcf525023fc8ff0eb7a710f7138b301e
+
+Results (all FAILURES: 0):
+  - ledger anchor: the 36-clean-pair rebuild with a THIRD structural
+    OLS variant (normal equations, after the 106th's centered-sum and
+    the 109th's Pearson form) reproduces the 106th ledger's prediction
+    columns on all 101 MEASURED_THIRD rows exactly (6 columns x 101 =
+    606 cells, 0 mismatches).
+  - Theil-Sen (median of 630 pairwise slopes): a=1.1195 b=-0.01634,
+    inside the pairs-bootstrap CI of the OLS fit (a in [1.0831,
+    1.1649], b in [-0.01938, -0.01390], seed 110, 2000 trials).
+    Estimator choice is not a hidden systematic.
+  - leave-two-out envelope 0.0197 (vs LOO 0.0191) - sane, no blow-up.
+  - decision stability: robust-30M {608, 611, 617} STABLE (TS point,
+    TS LOO-lower, and bootstrap q05 all > 15M); borderline {616, 644}
+    RETAINED (point < 15M, TS LOO-upper > 15M); NEW OBSERVATION: the
+    bootstrap fit-parameter CI q95 for 616/644 is BELOW 15M (14.91M /
+    14.86M) - the borderline flag is driven by the residual envelope
+    (row-level noise), not by fit uncertainty, so a 15M-cap escalation
+    there remains a noise event that does not falsify the model.
+  - 13758 battery (50 LOSS rows): no row reaches 15M under TS point
+    (max 12.83M), TS LOO-upper (13.12M, matching the 106th's
+    published value), or bootstrap q95 (12.89M).
+  - 16513 battery total: 323M under both OLS and Theil-Sen;
+    bootstrap fit-CI [322M, 324M] lies inside the pre-registered
+    [264M, 414M]. The 414M falsification threshold is robust to
+    estimator choice and to fit-parameter uncertainty; the dominant
+    uncertainty remains the class-transfer systematic the band
+    already covers.
+  - legal-conditioned 12643 model (the 529-544 scoring secondary):
+    OLS reproduces the addendum's 16 lc points exactly; lc80 0.849
+    replicated; Theil-Sen (638 of 666 pairs usable, same-legal pairs
+    skipped) shifts the lc point by at most 0.129 in log space = 15%
+    of the lc80 band -> the scoring band absorbs the estimator
+    systematic.
+  - negative controls: tampered k18 gate pass (control A), tampered
+    ledger r608 third (control B), tampered pool median (control C,
+    battery total leaves the bootstrap CI) all fire.
+
+--- Section F: result ---
+FAILURES: 0 in every section.
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103,
+16513 included) are UNKNOWN at all times. No verdict is consumed; all
+rows are adoption-pending scratch; WIN/LOSS adjudication belongs to
+the chain owner; nodes/wall_s are df-pn bookkeeping. The robustness
+results qualify the published planning predictions only; they are
+not evidence about any verdict.
