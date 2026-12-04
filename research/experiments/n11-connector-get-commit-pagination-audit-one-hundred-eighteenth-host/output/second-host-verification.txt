@@ -1,0 +1,40 @@
+[0] instrument: get_commit files are page-truncated at 30;
+    the recovery commit spans pages [30, 30, 30, 30, 30, 30, 2] = 182 files,
+    addsSum 1803 == stats.additions 1803, so the embedded lists
+    are complete; addsSum == stats.additions holds for all 24
+    audited commits (537 paths total)
+[1] quote-match: the three closeout outputs are md5- and line-
+    count-exact at the repo root and quote 97 / 93 / 30 / 57
+[2] corrections: full-list counts are 115th=100 (published 97,
+    d297d74d 33 files vs page-1 30), 116th=99 (published 93,
+    0bb735da 36 files vs page-1 30), recovery=182 (published
+    30; 181 inside the recovery namespace + 1 = its own log);
+    117th=57 EXACT as published (max commit 29 <= 29, page 1
+    already complete); each published number equals the page-1
+    sum of the full lists, machine-confirming the diagnosis
+[3] survivals: 0 of the 100+99+57 non-n11 paths contains 'n11';
+    the recovery commit is 181 files inside its own namespace
+    plus exactly its own log; disjoint from the 116th session's
+    30 kit paths and all six 115th kit namespaces; the
+    additions==line-sum and blob-sha1 layers used 5-file kit
+    commits and per-file blobs - unaffected by pagination
+[4] negative controls A-F all fire; no-op guards in place
+
+FAILURES: 0
+
+Audit stands: get_commit file lists are page-truncated at 30
+files; the published window path counts 97/93/30 are page-1
+artifacts (true counts 100/99/182), the 117th's 57 is exact,
+and every structural conclusion of the 115th/116th/117th
+closeout audits (0-n11 isolation, containment, disjointness,
+per-file blob verification, 5-file-kit additions==line-sum)
+survives on the complete lists. Future window audits must
+collect commit file lists pagination-aware (page until a short
+page) and cross-check the additions sum against stats.additions.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits observation-instrument
+integrity and published path counts only; no measurement was made.
