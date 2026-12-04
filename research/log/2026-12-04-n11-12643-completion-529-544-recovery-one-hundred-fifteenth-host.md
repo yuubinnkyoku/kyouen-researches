@@ -53,7 +53,7 @@ tables and toolchain pins are in the kit README.
 ## Pre-registration re-scoring (112th host, from raws, all INSIDE)
 
 per-row worst |rel| = 0.0114 <= 0.0191; exchangeability sum
-fit(tird) = 117.15M in [76.9M, 127.9M]; decisive-subset sum gate
+fit(third) = 117.15M in [76.9M, 127.9M]; decisive-subset sum gate
 = 117,248,409 in [111.92M, 122.38M]; cap-count = 1 in [0, 5];
 r529 checkpoint pair A=B=10,897,398 exactly.
 
