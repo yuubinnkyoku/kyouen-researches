@@ -1,0 +1,105 @@
+=== n11 118th host audit log, kit 6 (audit-only) ===
+Date: 2026-12-04. Host: 118th long-term-lane execution, sixth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 43 input git blob sha1s the 117th kit-6 verified are exact at
+current HEAD (40 unique blobs), plus the 117th kit-6 script/output/
+audit-log blobs (46 checks, 43 unique). The 117th script/output md5
+self-claims (script 173ac54a..., output e3b66cc5...) and the
+40-line output claim all match this host's recomputation. The
+117th's own [0] line (116th 81cf88b8/8dde541d, 115th 2e52eed4/
+85f52e98, 114th e1370215/509e9590, 113th 06f04229/a2c023c7, 111th
+chain 3bfc519a/8aadadbd, 112th output ea02dc33) re-verified on this
+host by md5 recomputation of all seven files.
+
+--- Section B: unchanged re-execution ---
+The 117th kit-6 script was re-executed UNCHANGED twice on this
+host; both runs exit 0 and are byte-identical to the published
+output (md5 e3b66cc5...). The recursive cascade thereby re-runs
+the 116th kit-6 script 4 more times, the 115th 8 more, the 114th
+16 more, the 113th 32 more and the 112th kit-1 64 more, all
+byte-identical. Design judgment, disclosed here and in the
+README: this kit does NOT reimplement the 116th's 82 KB RNG
+sweep; every RNG-stream line of the 117th's output is transitively
+verified byte-for-byte by the unchanged re-execution, while every
+deterministic line is re-derived independently in Section C.
+
+--- Section C: sixteenth structural variant ---
+Deterministic core rebuilt in exact rational arithmetic
+(fractions.Fraction LDL^T-Cholesky factorization of the 2x2
+normal system with forward/back substitution, csv-module ledger
+parsing, sorted-index exact medians, Decimal.ln() at prec 60 as
+the only transcendental ingress, Fraction-weight quantile
+interpolation at the chain's h = q*(N-1) convention). Every
+deterministic published number reproduces STRING-EQUAL: OLS
+1.1229 -0.01657, LOO envelope 0.0191 (0.0191147529 at 10
+decimals), 606 ledger cells exact, 101-row third-column identity,
+Theil-Sen 1.1195 -0.01634, leave-two-out 0.0197 (0.0197344434,
+630 Fraction refits), r608/611/617/616/644 decision rows, 13758
+battery (12.83M/12.83M/13.12M), 16513 total 323.1M, pool-LOO
+worst 6.68M (2.068%) range [316.4M, 324.7M], fit-LOO [322.8M,
+323.4M] at print precision, lc model 10.1246 0.06146 lc80
+0.849/0.842, lc TS 10.3868 0.05734 (std median 10.4341), max lc
+shift 0.129/0.082, 16-row addendum lc anchor exact, 638 usable
+legal pairs (28 same-legal skipped). The 117th's own new layers
+are also re-derived under the Cholesky core and regex-verified
+against its published text: 36-row hat trace == 2 EXACT, PRESS
+identity deviation 0, ANOVA R^2 0.7073, boundary audit
+4.82e-07/3.95e-04.
+
+--- Section D: new layers ---
+(a) Exact lc-fit identities for the 37-row legal-conditioned fit:
+hat trace == 2 EXACT, the PRESS identity EXACT (37 Cholesky
+refits, deviation 0) and SST == SSE + SSR EXACT, R^2 = 0.2577.
+(b) Exact-series ingress audit: the chain's only transcendental
+ingress (Decimal.ln() at prec 60) cross-checked against an
+exact-rational atanh-series ln (argument reduction to [1,2),
+series tol 1e-80): max deviation over the 41 distinct thirds
+4.93e-59; a prec-90 Decimal.ln() agrees with the series to
+9.48e-82; both far below the 10-decimal print scale.
+(c) Exact-rational boundary-distance audit re-derived under the
+Cholesky core: min print-boundary distance 4.82e-07 over the 17
+deterministic anchors and 3.95e-04 over the 606 ledger cells
+(string-equal to the 117th's published audit), extended to the
+new lc-fit anchor (R^2 4-decimal distance 3.25e-05).
+
+--- Section E: negative controls ---
+Eleven published-text controls A-K (tampered OLS slope, ledger
+cell count, LOO envelope, lto envelope, TS intercept, battery
+max, 16513 total, pool-LOO bound, decision row, lc slope,
+boundary value) all fire in this kit's published-text verifier,
+proving the verifier reads the published bytes. Two arithmetic
+sensitivity controls: a +200000-node gate replay tamper fires
+the k18 node-exactness check, and a +4096-node dataset gate
+tamper moves the exact OLS slope off the published 5-decimal
+print (-0.01657 -> -0.01661; +4096 is the smallest power-of-two
+node tamper that moves the print, pre-measured on the 117th host
+and reproduced here).
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism; ~156 s per run on this host,
+dominated by the two unchanged 117th re-executions).
+Script: rng-algorithm-robustness-second-host-verification-one-hundred-eighteenth-host.py
+  md5 21ab265a06c0382de59b02f1b9dfe566
+Output: second-host-verification.txt (49 lines)
+  md5 616bac181a109309a41e18e67ed4170e
+
+Provenance: this host's execution environment suffered two full
+workspace resets during the session; an earlier draft of this kit
+was lost with them. The published script is the reconstructed
+final version; [0] recomputes every md5 it relies on, and the
+two published runs are byte-identical.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. The robustness results
+verified here qualify the published planning predictions only; they are
+not evidence about any verdict, and no measurement has been made on
+this host.
