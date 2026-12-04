@@ -63,15 +63,15 @@ base blob sha（`0b6f04a3`）を適用前に検証し、パッチ対象行の一
    m=128 クラスは depth2 ≥ 7（v2(f) ≥ 5）でのみ出現。
    新エンジンは両モード完全クリーン（480 OK / 0）。
    m=64 と m=128 は常に対で発火する
-   ｈk ≡ 0,1,2 mod 128 ⟹ k ≡ 0,1,2 mod 64 のため）。
+   （k ≡ 0,1,2 mod 128 ⟹ k ≡ 0,1,2 mod 64 のため）。
 6. **残存クラスの署名（観測的帰納）**: th/t2 全 16 旧エンジン行で、
    残存は form 違反 + naive MISS + killer-struct 失敗のみで、
    **witness 違反・W 違反・predicate 違反はゼロ**。
    残存は形式的帰属の欠落であり真値を変えない（truth 不変と整合）。
-7. **OOM 持ち越し（.FAILED マーカー）**: k=257ｈf=32・φ≈5.3M クラス）と
+7. **OOM 持ち越し（.FAILED マーカー）**: k=257（f=32・φ≈5.3M クラス）と
    k=386（f=96・w140 予測 (b)・φ≈5.9M）は V8 heap OOM abort
    （ホスト cgroup 約 1.04 GiB・exit 134・11〜34 秒で abort）。
-   予測 (a) f=224 k=449ｈφ≈25M）・(c) f=288 k=577（φ≈49M）も同様に
+   予測 (a) f=224 k=449（φ≈25M）・(c) f=288 k=577（φ≈49M）も同様に
    メモリ余裕のあるホストへの持ち越し（w138 witness battery と同様の lesson）。
 
 ## エピステミック状態
@@ -93,14 +93,14 @@ base blob sha（`0b6f04a3`）を適用前に検証し、パッチ対象行の一
 - `w142check.js` — 集計検証（68 PASS / 0 FAIL → `outputs/w142-check.txt`）
 - `makemanifest.js` — 全出力の git blob sha + バイト数 → `outputs/w142-manifest.txt`
 - `outputs/` — 出版した主要出力に加え、全出力は上記スクリプトで
-  決定性再生成可能ｈmanifest に全 53 ファイルの blob sha を記録）。
+  決定性再生成可能（manifest に全 53 ファイルの blob sha を記録）。
   `w140-d96-193-patched.txt` / `w140-d96-193-unpatched.txt` は
   w140 実験（`research/experiments/w140-cfg13-first-firing-20261204/`）の
   公表 bytes の参照コピー（blob sha 一致・再出版ではない）。
 
 ## 他レーンへの接続
 
-- **w139（k=301..365 setdiff）・w141ｈ289-窓）**: setdiff 予測は conflicts 側の
+- **w139（k=301..365 setdiff）・w141（289-窓）**: setdiff 予測は conflicts 側の
   機構で、tw2Lists cap とは独立なコードパス（影響なし）。
 - **今後の d-mode 測定**: k ≥ 64 の行では cap 除去エンジン
   （w142-fixed.js 相当の修正を施した公表ハーネス）を使うべき。
