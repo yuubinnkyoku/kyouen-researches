@@ -1,0 +1,348 @@
+{
+ "q": 6,
+ "rows": 4,
+ "range_checked": [
+  10,
+  15
+ ],
+ "per_target_stats": [
+  {
+   "m": 10,
+   "target_row": 0,
+   "circles": 61,
+   "target_subsets": 386,
+   "reflection_representatives": 201,
+   "searched_subsets": 193,
+   "visited_states": 1750,
+   "disjoint_support_prunes": 0,
+   "unknown_subsets": 0,
+   "found_witness": true,
+   "seconds": 0.633
+  },
+  {
+   "m": 10,
+   "target_row": 1,
+   "circles": 61,
+   "target_subsets": 386,
+   "reflection_representatives": 201,
+   "searched_subsets": 201,
+   "visited_states": 3853,
+   "disjoint_support_prunes": 0,
+   "unknown_subsets": 0,
+   "found_witness": true,
+   "seconds": 0.803
+  },
+  {
+   "m": 11,
+   "target_row": 0,
+   "circles": 76,
+   "target_subsets": 562,
+   "reflection_representatives": 292,
+   "searched_subsets": 277,
+   "visited_states": 5831,
+   "disjoint_support_prunes": 0,
+   "unknown_subsets": 0,
+   "found_witness": true,
+   "seconds": 1.375
+  },
+  {
+   "m": 11,
+   "target_row": 1,
+   "circles": 76,
+   "target_subsets": 562,
+   "reflection_representatives": 292,
+   "searched_subsets": 292,
+   "visited_states": 16070,
+   "disjoint_support_prunes": 0,
+   "unknown_subsets": 0,
+   "found_witness": true,
+   "seconds": 2.204
+  },
+  {
+   "m": 12,
+   "target_row": 0,
+   "circles": 95,
+   "target_subsets": 794,
+   "reflection_representatives": 408,
+   "searched_subsets": 392,
+   "visited_states": 28843,
+   "disjoint_support_prunes": 0,
+   "unknown_subsets": 0,
+   "found_witness": true,
+   "seconds": 4.308
+  },
+  {
+   "m": 12,
+   "target_row": 1,
+   "circles": 95,
+   "target_subsets": 794,
+   "reflection_representatives": 408,
+   "searched_subsets": 408,
+   "visited_states": 83123,
+   "disjoint_support_prunes": 0,
+   "unknown_subsets": 0,
+   "found_witness": true,
+   "seconds": 10.27
+  },
+  {
+   "m": 13,
+   "target_row": 0,
+   "circles": 114,
+   "target_subsets": 1093,
+   "reflection_representatives": 561,
+   "searched_subsets": 532,
+   "visited_states": 103184,
+   "disjoint_support_prunes": 0,
+   "unknown_subsets": 0,
+   "found_witness": true,
+   "seconds": 15.797
+  },
+  {
+   "m": 13,
+   "target_row": 1,
+   "circles": 114,
+   "target_subsets": 1093,
+   "reflection_representatives": 561,
+   "searched_subsets": 561,
+   "visited_states": 257943,
+   "disjoint_support_prunes": 0,
+   "unknown_subsets": 0,
+   "found_witness": true,
+   "seconds": 42.288
+  },
+  {
+   "m": 14,
+   "target_row": 0,
+   "circles": 137,
+   "target_subsets": 1471,
+   "reflection_representatives": 750,
+   "searched_subsets": 719,
+   "visited_states": 244488,
+   "disjoint_support_prunes": 0,
+   "unknown_subsets": 0,
+   "found_witness": true,
+   "seconds": 41.496
+  },
+  {
+   "m": 14,
+   "target_row": 1,
+   "circles": 137,
+   "target_subsets": 1471,
+   "reflection_representatives": 750,
+   "searched_subsets": 750,
+   "visited_states": 371111,
+   "disjoint_support_prunes": 0,
+   "unknown_subsets": 0,
+   "found_witness": true,
+   "seconds": 42.122
+  },
+  {
+   "m": 15,
+   "target_row": 0,
+   "circles": 162,
+   "target_subsets": 1941,
+   "reflection_representatives": 989,
+   "searched_subsets": 964,
+   "visited_states": 302722,
+   "disjoint_support_prunes": 0,
+   "unknown_subsets": 0,
+   "found_witness": true,
+   "seconds": 30.879
+  },
+  {
+   "m": 15,
+   "target_row": 1,
+   "circles": 162,
+   "target_subsets": 1941,
+   "reflection_representatives": 989,
+   "searched_subsets": 989,
+   "visited_states": 415413,
+   "disjoint_support_prunes": 0,
+   "unknown_subsets": 0,
+   "found_witness": false,
+   "seconds": 55.896
+  }
+ ],
+ "m16_calibration": [
+  {
+   "m": 16,
+   "target_row": 0,
+   "circles": 191,
+   "target_subsets": 2517,
+   "reflection_representatives": 1277,
+   "searched_subsets": 1246,
+   "visited_states": 345367,
+   "disjoint_support_prunes": 0,
+   "unknown_subsets": 0,
+   "found_witness": false,
+   "seconds": 60.04
+  },
+  {
+   "m": 16,
+   "target_row": 1,
+   "circles": 191,
+   "target_subsets": 2517,
+   "reflection_representatives": 1277,
+   "searched_subsets": 1277,
+   "visited_states": 468835,
+   "disjoint_support_prunes": 0,
+   "unknown_subsets": 0,
+   "found_witness": false,
+   "seconds": 130.958
+  }
+ ],
+ "m16_published_reference": {
+  "target_row_0": {
+   "searched_subsets": 1246,
+   "unknown_subsets": 0,
+   "found_witness": false
+  },
+  "target_row_1": {
+   "searched_subsets": 1277,
+   "unknown_subsets": 0,
+   "found_witness": false
+  }
+ },
+ "m69_calibration_min_found": {
+  "6": {
+   "m": 6,
+   "size": 13,
+   "rows": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     0,
+     1,
+     2,
+     5
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2,
+     3,
+     5
+    ]
+   ]
+  },
+  "7": {
+   "m": 7,
+   "size": 15,
+   "rows": [
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     6
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     0,
+     1,
+     3,
+     4,
+     6
+    ]
+   ]
+  },
+  "8": {
+   "m": 8,
+   "size": 15,
+   "rows": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     2,
+     3,
+     4,
+     7
+    ],
+    [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ]
+  },
+  "9": {
+   "m": 9,
+   "size": 16,
+   "rows": [
+    [
+     1
+    ],
+    [
+     1,
+     2,
+     4,
+     5,
+     8
+    ],
+    [
+     1,
+     2,
+     4,
+     5,
+     8
+    ],
+    [
+     0,
+     1,
+     2,
+     4,
+     7
+    ]
+   ]
+  }
+ },
+ "mu_bounds": {
+  "10": {
+   "lower": 6,
+   "upper": 16
+  },
+  "11": {
+   "lower": 8,
+   "upper": 17
+  },
+  "12": {
+   "lower": 8,
+   "upper": 17
+  },
+  "13": {
+   "lower": 12,
+   "upper": 18
+  },
+  "14": {
+   "lower": 16,
+   "upper": 19
+  },
+  "15": {
+   "lower": 18,
+   "upper": 19
+  }
+ },
+ "elimination_note": "unknown_subsets=0 everywhere; every A of size <= a0 (rows 0,3) / a1 (rows 1,2) is eliminated, so every maximal safe config has rows 0,3 >= a0 stones and rows 1,2 >= a1 stones."
+}
