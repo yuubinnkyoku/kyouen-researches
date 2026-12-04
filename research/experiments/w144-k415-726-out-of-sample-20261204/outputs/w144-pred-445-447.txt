@@ -1,0 +1,38 @@
+# w139pred: pre-registered only-f_b growth-row predictions, k=445..447 (PREDICTION, not measurement)
+# predictor: CORRECTED union (complete conflict sets, w137/K1635) — the union that was
+# machine-verified EXACT (both directions) on the complete measured band k=181..300
+# (w137 90 rows + w138 30 rows, the latter pre-registered then verified 120/120).
+
+# (A) regression of the corrected union on the published w137+w138 sweeps (k=181..300, 120 rows):
+#   pair (44,88): growth rows 36, in-union rows 36, both 36 -> EXACT (both directions)
+#   pair (34,82): growth rows 3, in-union rows 3, both 3 -> EXACT (both directions)
+#   pair (42,84): growth rows 101, in-union rows 101, both 101 -> EXACT (both directions)
+#   pair (30,90): growth rows 36, in-union rows 36, both 36 -> EXACT (both directions)
+#   REGRESSION PASS: corrected union reproduces all 120 measured rows of all four pairs.
+
+# (B) pre-registered predictions, k=445..447 (falsifiable: a measured no-growth row
+#     listed here, or a measured growth row not listed here, falsifies the predictor):
+# pair (44,88) corrected wins {16,32,89} divs {17} flagdiff p%8=1 & p%16!=1
+#   predicted growth rows: 445(win:89) 446(win:89) 447(win:89)
+# pair (34,82) corrected wins {83,1681} divs {}
+#   predicted growth rows: NONE
+# pair (42,84) corrected wins {5,8,13,16,29} divs {} flagdiff p%4=1 & p%8!=1
+#   predicted growth rows: 445(win:5) 446(win:5) 447(win:5)
+# pair (30,90) corrected wins {19,27} divs {37,181}
+#   predicted growth rows: NONE
+
+# lcm pre-check (sD u nD, engine convention; reference max measured k=299: L=26,463,294):
+#   k=445: L=87,527,940  [(44,88)win:89, (42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=446: L=44,060,340  [(44,88)win:89, (42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=447: L=88,716,090  [(44,88)win:89, (42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   range max: k=447 L=88,716,090 (above the k=299 reference; ~3.4x)
+
+# mechanism notes for k=445..447:
+#   (44,88) flag-diff firings: k=445 flag p=89
+#   (42,84) flag-diff firings: k=445 flag p=5 ; k=447 flag p=149
+# next firings beyond the range (context): C181 (divs of (30,90)) 3rd at k=543; b83 5th window at
+#   k=415..417; b89 5th window at k=445..447; the (34,82) 17^2=289 window 2nd period at k=578..580
+#   (w138 only-34 break attribution: only-34 = 0 is predicted for EVERY row of 445..447).
+
+# epistemic status: (A) finite complete enumeration on the measured band (diff-level, row-independent).
+#   (B) PREDICTION. Registered 2026-12-04T10:16:34.275Z before any k>300 row was measured.

@@ -1,0 +1,38 @@
+# w139pred: pre-registered only-f_b growth-row predictions, k=724..726 (PREDICTION, not measurement)
+# predictor: CORRECTED union (complete conflict sets, w137/K1635) — the union that was
+# machine-verified EXACT (both directions) on the complete measured band k=181..300
+# (w137 90 rows + w138 30 rows, the latter pre-registered then verified 120/120).
+
+# (A) regression of the corrected union on the published w137+w138 sweeps (k=181..300, 120 rows):
+#   pair (44,88): growth rows 36, in-union rows 36, both 36 -> EXACT (both directions)
+#   pair (34,82): growth rows 3, in-union rows 3, both 3 -> EXACT (both directions)
+#   pair (42,84): growth rows 101, in-union rows 101, both 101 -> EXACT (both directions)
+#   pair (30,90): growth rows 36, in-union rows 36, both 36 -> EXACT (both directions)
+#   REGRESSION PASS: corrected union reproduces all 120 measured rows of all four pairs.
+
+# (B) pre-registered predictions, k=724..726 (falsifiable: a measured no-growth row
+#     listed here, or a measured growth row not listed here, falsifies the predictor):
+# pair (44,88) corrected wins {16,32,89} divs {17} flagdiff p%8=1 & p%16!=1
+#   predicted growth rows: NONE
+# pair (34,82) corrected wins {83,1681} divs {}
+#   predicted growth rows: NONE
+# pair (42,84) corrected wins {5,8,13,16,29} divs {} flagdiff p%4=1 & p%8!=1
+#   predicted growth rows: 724(flagdiff:p=181) 725(win:5) 726(win:5)
+# pair (30,90) corrected wins {19,27} divs {37,181}
+#   predicted growth rows: 724(win:19)
+
+# lcm pre-check (sD u nD, engine convention; reference max measured k=299: L=26,463,294):
+#   k=724: L=188,966,172  [(42,84)flagdiff:p=181, (30,90)win:19]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=725: L=379,502,700  [(42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=726: L=190,538,700  [(42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   range max: k=725 L=379,502,700 (above the k=299 reference; ~14.3x)
+
+# mechanism notes for k=724..726:
+#   (30,90) conflict firings: C181 (p=181) at k=724
+#   (42,84) flag-diff firings: k=724 flag p=181 ; k=725 flag p=5 ; k=725 flag p=29
+# next firings beyond the range (context): C181 (divs of (30,90)) 3rd at k=543; b83 5th window at
+#   k=415..417; b89 5th window at k=445..447; the (34,82) 17^2=289 window 2nd period at k=578..580
+#   (w138 only-34 break attribution: only-34 = 0 is predicted for EVERY row of 724..726).
+
+# epistemic status: (A) finite complete enumeration on the measured band (diff-level, row-independent).
+#   (B) PREDICTION. Registered 2026-12-04T10:16:34.552Z before any k>300 row was measured.
