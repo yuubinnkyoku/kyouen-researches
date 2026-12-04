@@ -44,6 +44,7 @@ WR = "research/experiments/n11-class13758-winrows-gate-kit-ninety-seventh-host/o
 PM13758 = "research/experiments/n11-class13758-thirdimpl-premeasure-ninety-sixth-host/output/results-class13758-rows545-597.csv"
 PM14103 = "research/experiments/n11-r519-end-chain-extension-kit-ninety-seventh-host/output/premeasure-14103-598-649-ninetysixth-host.csv"
 
+
 def main():
     root = sys.argv[1]
     j = lambda *p: os.path.join(root, *p)
@@ -116,6 +117,7 @@ def main():
         gate_rows[-1]["wall"].append(float(f[8]))
         tot_nodes += int(f[7])
         tot_wall += float(f[8])
+
     nonexact = [r for r, e in gate_rows.items() if len(set(e["nodes"])) != 1]
     print("gate raws: %d rows, 4/4 node-exact on all (%d violations)"
           % (len(gate_rows), len(nonexact)))
@@ -187,7 +189,7 @@ def main():
     print("13758 predicted gate-30M rows: %s"
           % (", ".join("r%d" % r for r, t in esc13758) if esc13758 else "none (max est %.2fM at row %d)"
              % (max(med * int(pm13758[r]["third_expansions"]) for r in bat13758) / 1e6,
-                max(bat13758, key=lambda r: int(pm13758[r]["third_expansions"]))))
+                max(bat13758, key=lambda r: int(pm13758[r]["third_expansions"])))))
 
     # --- 5. fresh rows: bound only ---
     maxg = max(e["nodes"][0] for e in gate_rows.values())
