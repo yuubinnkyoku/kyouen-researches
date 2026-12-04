@@ -1,0 +1,30 @@
+[0] session-window commit graph machine-checked: 11 distinct commits in [start ea86bc9d, HEAD f5830b4b], timestamps strictly increasing;
+    the 6 kit commits each touched exactly their own namespace (4 files) plus their own log, 30 distinct paths; the 5 interleaved non-n11 commits (49 paths: w37-3ovoid x3, row-full-maximal-counts, K1655/K1658/K1660
+    knowledge items) touch 0 paths containing 'n11' - namespace isolation holds, so the kits' input-blob verifications remain valid at HEAD
+[1] the 18 published artifacts (6 kits x script/output/audit-log) are git-blob-sha1 exact at the closeout HEAD; the 12 md5 self-claims in the
+    six audit logs and the 6 published line counts (39/34/36/41/43/57) all match this host's recomputation
+[2] unchanged re-execution of all six published kit scripts, once each: 6/6 exit 0 and byte-identical to the published outputs (each script
+    already ran twice at publication and internally re-executes its 113th target twice per run, so this closeout re-fires the whole 113th verification chain once more)
+[3] cross-kit consistency: the six outputs share the exact 4-line UNKNOWN footer, the shared instrument line '1.1229 -0.01657', and 'FAILURES: 0';
+    each kit's [1]-line 113th-target md5 (6182609a/101a53a1/7a587b06/a86b4e1b/7c848867/a2c023c7) is re-verified against the 113th published bytes at HEAD - the session's six verifications chain to the 113th publications in one machine check
+[4] negative controls: A (tampered blob-table SHA -> flagged 1/18), B (tampered audit-log md5 claim -> mismatch caught), C (fake n11 path injected into a non-n11 commit -> isolation fires), D (tampered
+    'FAILURES: 0' in a published output -> consistency fires) all work; A-D carry no-op replace guards
+
+FAILURES: 0
+
+Session closeout stands: the 114th host's six second-host-verification
+kits are published at HEAD f5830b4b with all 18 artifacts blob-exact, all
+12 audit-log md5 self-claims exact, all six scripts re-verifying by
+unchanged re-execution, the six outputs mutually consistent (footer,
+instrument line, FAILURES: 0, 113th-target md5s), and the interleaved
+non-n11 commits of the session window provably untouched by and touching
+no n11 path. The session's verification chain to the 113th publications
+is closed by one machine-checked record.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits publication integrity
+and cross-kit consistency only; it is not evidence about any verdict, and
+no measurement has been made on this host.
