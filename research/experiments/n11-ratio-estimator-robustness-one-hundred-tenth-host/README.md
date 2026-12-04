@@ -26,6 +26,13 @@ bookkeeping.**
    regenerated `prediction-addendum-529-703.csv` (md5 `76f83610...`)
    byte-for-byte, twice in a row. The 108th kit is now
    third-host-verified (108th -> 109th -> 110th).
+2b. **Fourth-host verification of the 106th ledger script**
+   (same-session addendum). The ledger script (blob `f729998b`)
+   re-run UNCHANGED reproduces the published
+   `prediction-ledger-529-703.csv` (md5 `3e57e863...`) and
+   `ledger-report.txt` byte-for-byte, twice in a row. The 106th
+   ledger - the scoring instrument for the next measurement host -
+   is now fourth-host-verified (106th -> 107th -> 108th -> 110th).
 3. **k18 calibration source closure (new).** The 108th/109th scripts
    hardcode the "k18 calibration" pair `third[-1]=3206199,
    gate[-1]=2794769`; the 109th verified the r529 hardcoded watch value

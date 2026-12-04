@@ -23,6 +23,12 @@ bookkeeping.**
    UNCHANGED twice; report md5 `629f761c` and regenerated addendum md5
    `76f83610` both byte-identical; deterministic. Chain: 108th ->
    109th -> 110th.
+2b. **106th ledger script fourth-host verified** (same-session
+   addendum): script blob `f729998b` re-run UNCHANGED twice;
+   regenerated ledger CSV md5 `3e57e863` and stdout ledger-report
+   both byte-identical; deterministic. Chain: 106th -> 107th ->
+   108th -> 110th. The ledger is the scoring instrument for the next
+   measurement host.
 3. **k18 calibration source closure (new)**: the hardcoded pair
    `third[-1]=3206199, gate[-1]=2794769` in the 108th/109th scripts is
    now verified against its primary sources (96th `calibration-k18.txt`

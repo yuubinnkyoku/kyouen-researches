@@ -62,6 +62,21 @@ Script blob f3f2f22e (md5 b9c2223ae1e2a58f89c817ffd460147a per the
   - run 2 stdout: byte-identical to run 1 (determinism).
 The 109th kit is now SECOND-HOST-verified (109th -> 110th).
 
+--- Section B2: fourth-host unchanged re-run of the 106th ledger script ---
+(Same-session addendum.) Script blob f729998b, run UNMODIFIED twice
+against the blob-verified tree (published ledger CSV backed up before
+each run; the script writes to ../output/):
+
+  - run 1 regenerated ledger CSV: byte-identical (cmp) to the
+    published prediction-ledger-529-703.csv; md5
+    3e57e8638689243581b585fdc4f89901 reproduced.
+  - run 1 stdout: byte-identical (diff empty) to the published
+    ledger-report.txt (including the [E] relative-path line, since
+    the run used the same repo-root-relative invocation).
+  - run 2: byte-identical to run 1 on both artifacts (determinism).
+  FAILURES: 0 both runs. The 106th ledger script is now FOURTH-HOST
+  verified (106th -> 107th -> 108th -> 110th).
+
 --- Section C: third-host unchanged re-run of the 108th kit ---
 Script blob 291f9f62 (md5 a1b92298b97b08b10ec41cf8688338cd), run
 UNMODIFIED twice against the blob-verified tree (the published
