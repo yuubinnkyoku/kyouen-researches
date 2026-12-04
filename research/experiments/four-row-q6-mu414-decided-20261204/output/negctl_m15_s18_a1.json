@@ -1,0 +1,51 @@
+{
+ "summary": "generalized-two-deficient-row-search",
+ "mode": "run",
+ "m": 15,
+ "sigma": 18,
+ "arrIdx": 1,
+ "fix": [
+  0,
+  1
+ ],
+ "free": [
+  2,
+  3
+ ],
+ "targets": [
+  5,
+  5
+ ],
+ "completion": [],
+ "circles": 162,
+ "subsets": 1365,
+ "iFrom": 0,
+ "iTo": 1365,
+ "pairs": 1863225,
+ "quickfail": 1432910,
+ "searched": 430315,
+ "eliminated": 430315,
+ "unknown": 0,
+ "witnesses": 0,
+ "reachedFill": 0,
+ "fill_stats": {
+  "max": 0,
+  "sum": 0
+ },
+ "nodes_stats": {
+  "max": 22,
+  "sum": 1503009,
+  "hist": {
+   "1-10": 429351,
+   "11-100": 964,
+   "101-1000": 0,
+   "1001-10000": 0,
+   "10001-100000": 0,
+   "100001-1e6": 0,
+   ">1e6": 0
+  }
+ },
+ "first_witness": null,
+ "unknown_list": [],
+ "ms": 16792
+}
