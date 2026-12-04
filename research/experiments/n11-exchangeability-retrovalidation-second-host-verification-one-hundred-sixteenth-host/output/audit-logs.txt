@@ -1,0 +1,91 @@
+=== n11 116th host audit log, kit 3 (audit-only) ===
+Date: 2026-12-04. Host: 116th long-term-lane execution, third kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 16 input git blob sha1s the 115th kit-3 verified are exact at
+current HEAD (16 unique blobs), plus the 115th kit-3 script,
+output and audit-log blobs. The 115th script/output md5 self-claims
+(script 3c0bd514..., output ce4b6e94...) and the 37-line output
+claim all match this host's recomputation.
+
+--- Section B: unchanged re-execution ---
+The 115th kit-3 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 ce4b6e949a00d079e0a7ceec5025713e). Each run internally
+re-fires the 114th kit-3 chain once more, byte-identical. The
+115th kit 3 is now a two-host-verified publication.
+
+--- Section C: fourteenth structural variant ---
+Decimal (decimal.Decimal, prec 60) arithmetic for the model:
+regex-driven quoted-field CSV splitting, centered-moment OLS,
+bisect-insort medians, Decimal.ln() as the only transcendental
+ingress. The exact binomial tail keeps exact rational arithmetic
+but switches to the PASCAL-RECURRENCE route (row 9 built by the
+additive recurrence, no math.comb) - a different exact route than
+the 115th's direct summation. Comparison discipline: the SAME
+tolerance convention the chain published (5e-3 on the 9-row
+total, 0.055M on band endpoints, 5e-9 on the boundary-distance
+min); no tolerance was adjusted after seeing a comparison.
+Re-derived and matched against the 115th's published text: the
+[2] line under print-convention string equality (model OLS
+1.1229 -0.01657, waves 28+9, actual 9-row total 47.00M, fresh
+sum 54514975, history min/median/max, caps 5/28), the TRUE
+xoshiro256** band line (all 4 endpoints + actual + INSIDE
+verdict within convention), and the boundary-distance line (min
+1.05e-06 within 5e-9). The 115th's generator label audit is
+re-verified from its own published bytes: its verbatim class
+carries the ++ scrambler rotl(s0+s3,23)+s0 and its TRUE
+xoshiro256** class carries the ** scrambler rotl(s1*5,7)*9.
+Domain anchors under the decimal fit: waves 28+9, recovered
+premeasure 9/9, the 112th's three published RNG bands with
+INSIDE verdicts, the percentile note, the exact tail
+P(X>=4) = 22663900625/377801998336 of Binomial(9, 5/28) string-
+equal via the Pascal route, cap-count 0 among the 9 fresh thirds.
+
+--- Section D: new robustness layers ---
+(a) PCG32 as an EIGHTH generator (canonical 64-bit LCG state,
+    multiplier 6364136223846793005, default odd increment
+    1442695040888963407, XSH-RR 32-bit output, splitmix64-seeded
+    state, mod 28 pool), 2000-trial retro band: P5 37.5M P95
+    79.4M P0.5 29.2M P99.5 93.0M -> actual 47.00M INSIDE.
+(b) SIX-GENERATOR retro containment matrix: the actual 9-row
+    total sits inside the P5-P95 band of MT seed 110, LCG64,
+    SplitMix64, the verbatim ++-scrambler class, TRUE
+    xoshiro256** and PCG32; cross-generator P5 range [36.8M,
+    38.2M], P95 range [78.7M, 80.4M].
+(c) rounding-boundary distance audit under the decimal core:
+    min distance 1.05e-06 over the 2 print-convention anchors
+    (threshold 1e-7), matching the 115th's published value.
+
+--- Section E: negative controls ---
+A (x10 tampered fresh third beyond P99.5) and B (dropped history
+max moves the P5 endpoint) re-fired under the decimal variant; NEW
+published-text controls C (115th TRUE-xoshiro band P5 37.6M ->
+47.6M), D (115th actual 9-row total 47.00M -> 48.00M) and E (115th
+boundary-distance min 1.05e-06 -> 1.15e-06) are all detected by
+this kit's own reverifier, proving it reads the published bytes.
+The reverifier checks the [2] actual-total line, both TRUE-
+xoshiro band endpoints P5/P95 and the boundary min, and accepts
+the untampered 115th text (guard). No-op replace guards
+throughout.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism).
+Script: exchangeability-retrovalidation-second-host-verification-one-hundred-sixteenth-host.py
+  md5 1f9386339b410ef12b877f23dc336ecc
+Output: second-host-verification.txt (37 lines)
+  md5 5131485d4fd790441ba8ac3638639a6e
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudiation belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit verifies published
+arithmetic and adds robustness layers only; the retro-validation
+verified here is a retrospective validation of the METHOD, not evidence
+about any verdict, and no measurement has been made on this host.
