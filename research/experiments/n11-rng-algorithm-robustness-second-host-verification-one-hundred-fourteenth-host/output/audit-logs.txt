@@ -1,0 +1,119 @@
+=== n11 114th host audit log, kit 6 (audit-only) ===
+Date: 2026-12-04. Host: 114th long-term-lane execution, sixth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+113th kit-6 identity: the 113th script md5 06f04229... and output
+md5 a2c023c7... match both the 113th audit-log claims and this
+host's recomputed md5s. The 111th chain (script 3bfc519a..., output
+8aadadbd...) re-verified against the 111th audit log and the
+113th's published [0] line; the 112th output md5 ea02dc33...
+re-verified against the 113th's published [1] line. All 29
+fetch-back entries git-blob-sha1 exact at current HEAD (26 unique
+blobs as published; pp1=pp3=pp4, r580=r628), plus 8/8 kit-chain
+blobs exact: the 113th kit-6 script (a2b632f2...), output
+(c22d01b3...), audit-log (5b2f7119...), the 112th kit-1 script
+(f653b841...) and output (75f6f354...), and the 111th script
+(fe92b560...), output (f7e6c77b...), audit-log (dece5b2d...).
+19 files were fetched fresh from main for this verification (the
+session mirror pre-dated this kit's input needs).
+
+--- Section B: unchanged re-execution ---
+The 113th kit-6 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 a2c023c7da67acad117793788bfad341). The 113th kit 6 is
+now a two-host-verified publication. Because the 113th kit-6 script
+itself re-executes the 112th kit-1 script twice per run, the 112th
+kit 1 was re-executed 4 more times on this host, all byte-identical
+to its published output - the 112th kit 1 is thereby re-confirmed
+on a third host.
+
+--- Section C: eleventh structural variant ---
+Bytes-level comma splitting (open(path, "rb"), split(b","),
+decode per field - vs the csv module, manual str splitting, regex
+findall/finditer tokenization, and str.partition); OLS by
+incremental Givens QR rotations (hypot-based plane rotations on a
+2x2 triangular system - a fifth distinct least-squares route after
+centered-sum, covariance, normal-equation, linear_regression,
+Gaussian-elimination, Cramer, Kahan-compensated, and raw-moment
+solvers); the LOO and leave-two-out envelopes by per-fold Givens
+refits (vs per-fold linear_regression refits, running-sum algebraic
+deletion, PRESS/leverage, and adjugate-inverse leverage); quantiles
+by statistics.quantiles(method="inclusive") (vs i/j/w, step-form,
+divmod, exact-Fraction, floor/ceil interpolators); medians by a
+two-heap streaming median (heapq - vs statistics.median and
+hand-indexed sorted medians); plain sum() pool summation (vs
+math.fsum). Comparison discipline: the SAME tolerance convention
+the chain itself published (5e-5 on 4-decimal OLS values, 5e-6 on
+5-decimal slopes, 0.005M on 2-3-decimal M values, 0.1M on the
+total CI); no tolerance was adjusted after seeing a comparison.
+Re-derived and matched against the 113th's published text: k18
+closure, 36-pair OLS 1.1229/-0.01657, LOO env 0.0191, the
+606-cell ledger anchor (101 x 6 cells exact) and the ledger third
+column cross-check, Theil-Sen 1.1195/-0.01634, leave-two-out
+envelope 0.0197, seed-110 bootstrap CIs a [1.0831, 1.1649] /
+b [-0.01938, -0.01390], all five seed/method sweep lines (110,
+111, 202 per-trial; 303, 111 choices) with verdicts, the
+LCG64/SplitMix64/LCG@5000 RNG-algorithm lines, the 113th's own new
+layers (xorshift64, SplitMix64@5000, seed-110 first/last 1000) with
+verdicts, decision stability (r608 23.75M, r611 17.00M, r617 15.74M
+STABLE; r616 14.83M, r644 14.78M borderline RETAINED; battery
+OLS/TS max 12.83M, LOO-hi 13.12M, boot q95 12.89M; 16513 total
+323.1M, fit-CI [321.9M, 324.1M] inside [264M, 414M]), pool-LOO
+worst move 6.68M (2.068%) range [316.4M, 324.7M], fit-LOO
+[322.8M, 323.4M], and the legal-conditioned model (OLS
+10.1246/0.06146, lc80 0.849 index / 0.842 interp, TS
+10.3868/0.05734, std median 10.4341, max lc shift 0.129/0.082,
+16-row addendum anchor exact).
+
+--- Section D: new robustness layers ---
+(a) xoroshiro128** (fourth non-MT generator, SplitMix64-seeded,
+    2000 trials): TS-in-CI True, q05 23.57/16.89/15.64M, q95
+    14.91/14.86M, battery q95 12.889M, total CI [321.9M, 324.1M] -
+    all conclusions hold.
+(b) xorshift64 at 5000 trials (completing trial-count stability
+    across all three non-MT generators of the 113th kit): q05
+    23.57/16.90/15.64M, q95 14.91/14.86M, battery q95 12.892M,
+    total CI [321.9M, 324.1M] - all conclusions hold.
+(c) seed-110 odd/even interleave split (a different partition than
+    the 113th's first/last half-split): odd-index 1000 and
+    even-index 1000 trials each independently keep every decision
+    conclusion (battery q95 12.893M / 12.887M).
+(d) cross-generator battery-q95 dispersion over nine streams (MT
+    110/111/202/303c/111c, LCG64, SplitMix64, xorshift64,
+    xoroshiro128**): range [12.888M, 12.893M], spread 0.0047M;
+    every stream >= 2.107M below the 15M cap - generator choice
+    moves the battery statistic 447x less than the decision
+    margin. The battery conclusion is not a generator artifact.
+
+--- Section E: negative controls ---
+A (tampered k18 gate pass), B (tampered r608 third vs the ledger
+anchor), C (tampered pool median vs the bootstrap CI), D (tampered
+addendum lc point) re-fire under the variant implementation; E
+(tampered pool-LOO bound in the 113th's published text, caught by
+the regex reverifier) and F (tampered seed-202 sweep q05 in the
+113th's published text, caught by the sweep reverifier) fire too;
+NEW control G (tampered xorshift64 layer q05 in the 113th's
+published text, caught by the layer reverifier) fires. E/F/G all
+carry no-op replace guards, proving the reverifiers read the
+published bytes.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism).
+Script: rng-algorithm-robustness-second-host-verification-one-hundred-fourteenth-host.py
+  md5 e13702154042bbde2d7bba2159c4c4a1
+Output: second-host-verification.txt (57 lines)
+  md5 509e95902f5a476f60cf222a6bdea3ec
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit verifies published
+arithmetic and adds robustness layers only; the results qualify the
+published planning predictions and are not evidence about any verdict,
+and no measurement has been made on this host.
