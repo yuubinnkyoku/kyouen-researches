@@ -106,3 +106,33 @@ with every identity verified here.
   falsified-identity record.
 
 Run `python pattern.py` (about 90 s, dominated by the two `W(3,q)` builds).
+
+## 9. Does the partition hypothesis generalise? (q = 5)
+
+The pattern theorem needs a partition into `r = (q+1)/2` disjoint 2-ovoids. At
+`q = 3` (`r = 2`) it is automatic, at `q = 7` (`r = 4`) the stored partition
+exists. At `q = 5` (`r = 3`) existence is not known. `q5_partition_probe.py`
+fixes one stored 2-ovoid and asks whether the remaining 104 points split into two
+52-point 2-ovoids: after 251 restarts / 110 s the best defect was 68 (out of 156
+lines). This is **not** a proof of non-existence — it only rules out 3-partitions
+containing that particular 2-ovoid. Recorded as an open sub-question.
+
+## 10. Why this cannot be turned into a parameter-only exclusion
+
+`singer_elliptic_probe.py` builds an element of `GL(4,7)` of order 50 (a Singer
+cycle, then its 8th power) whose eight orbits on `PG(3,7)` each have 50 points
+and are caps — by Ebert (1985) these are elliptic quadrics. Findings:
+
+- all eight orbits are caps: every one of the 2850 lines of `PG(3,7)` meets each
+  in at most 2 points, and no orbit is a 2-ovoid;
+- **every** one of the 56 unions of three orbits has 150 points and plane numbers
+  exactly `{17, 24}` — precisely the plane type a 3-ovoid of `W(3,7)` would have,
+  since `|S cap x^perp| = (q+1)m - q[x in S]` gives 24 or 17;
+- none of the 56 is a 3-ovoid, and all of them have isotropic-line intersection
+  numbers spread over the whole range `0..6`.
+
+So the plane-type condition, and with it any argument phrased in the size of `S`,
+the plane numbers, or the parameters of the associated two-weight code, is
+already satisfied by honest subsets. The obstruction to Q9.1 has to come from the
+polarity-specific line data — which is where the partition pattern (§2, §5) and
+the local clique theorem (K1643) live.
