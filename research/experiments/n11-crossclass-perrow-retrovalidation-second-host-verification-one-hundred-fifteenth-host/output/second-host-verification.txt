@@ -1,0 +1,41 @@
+[0] input integrity: 16/16 git blob sha1 checks exact at current HEAD;
+    16 unique blobs; 114th kit-5 script/output md5 claims + 43-line claim
+    + audit-log blob machine-checked
+[1] unchanged re-execution x2 of the 114th kit-5 script: both byte-identical
+    to the published output (md5 1932675b29bb643604a64d97fb74d986, exit 0 both times)
+[2] twelfth structural variant (exact rational): full fit
+    1.1229 -0.01657 env 0.0191; history refit 1.1385 -0.01759 env_h 0.0192;
+    anchored refit 1.1375 -0.01751 env 0.0193; weighted refit 1.1452 -0.01802
+[3] 114th published output regex-parsed: fit lines, transfer-anchored
+    r574 line (pred/band/gate/INSIDE), critical-envelope line,
+    weighted-OLS line all match the exact recomputation
+[4] domain anchors under the exact fit: cross-class 4/4 INSIDE under the
+    history refit, worst |rel| 0.0109 = 57% of envelope_h, per-row margins
+    r574 0.57x / r582 0.09x / r585 0.07x / r580 0.00x
+[5] new layers: (a) exact 12-cell estimator-by-row verdict matrix
+    (history/anchored/weighted x r574/580/582/585, exact rational interval
+    containment): 12/12 INSIDE - the transfer verdicts do not depend on
+    the estimator; (b) boundary-distance audit: min 1.05e-06 over 11 anchors
+[6] negative control A re-fired under the exact variant; new published-text
+    controls B (r574 INSIDE->OUTSIDE) and C (weighted slope -0.01802->-0.01902)
+    both detected by this kit's own reverifier
+
+FAILURES: 0
+
+Second-host verification of the 114th kit 5 stands: unchanged re-execution
+byte-identical, every published number reproduced under string equality by a
+twelfth structural variant (exact rational), and the exact 12-cell
+estimator-by-row matrix (12/12 INSIDE) leaves the cross-class 4/4 transfer
+verdict intact - including r574, the only pure out-of-pool target.
+
+Cross-class TRANSFER validation of the per-row rule on published bytes only;
+no measurement was made and no verdict is consumed. Four rows is a small
+sample; r574 is a single above-cap-third test point; the rules' misfire
+probability on the battery is not bounded by this kit.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. No measurement has been made on this
+host.
