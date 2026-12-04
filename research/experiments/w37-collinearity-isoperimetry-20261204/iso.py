@@ -185,6 +185,61 @@ def measure(w, S, m=None):
 # ---------------------------------------------------------------- local search
 
 
+def concurrency_identity(w, S, m=3):
+    """Two consequences of the design-defect algebra.
+
+    d_L = |S cap L| - m and dev_p = sum of d_L over the q+1 lines through p.
+    Since dev = ((q+1)I + B) w = 2q w_r and 2q w_r has squared norm 4q Delta:
+
+        (i)   sum_p dev_p^2               = 4 q Delta
+        (ii)  sum_{concurrent pairs} d d' = (q-1) Delta
+
+    (i) is the norm identity.  (ii) follows by expanding the same sum over pairs
+    of lines: sum_p dev_p^2 = (q+1) sum d^2 + 2 sum_{conc} d d' with
+    sum d^2 = 2 Delta, so 2 sum_{conc} = 4q Delta - 2(q+1) Delta = 2(q-1) Delta.
+    """
+    loads = line_loads(w, S)
+    d = [x - m for x in loads]
+    delta = Fraction(sum(x * x for x in d), 2)
+    dev = [0] * len(w.pts)
+    for li, L in enumerate(w.iso_idx):
+        if d[li]:
+            for p in L:
+                dev[p] += d[li]
+    dev_sq = sum(x * x for x in dev)
+    conc = 0
+    for p in range(len(w.pts)):
+        through = [d[li] for li in w.lines_through[p]]
+        for i in range(len(through)):
+            for j in range(i + 1, len(through)):
+                conc += through[i] * through[j]
+    pos = sum(1 for x in d if x > 0)
+    neg = sum(1 for x in d if x < 0)
+    return {
+        "delta": str(delta),
+        "sum_dev_sq": dev_sq,
+        "sum_dev_sq_expected": int(4 * w.q * delta),
+        "point_identity_ok": dev_sq == 4 * w.q * delta,
+        "concurrency_sum": conc,
+        "concurrency_expected": int((w.q - 1) * delta),
+        "concurrency_ok": conc == (w.q - 1) * delta,
+        "lines_with_excess": pos,
+        "lines_with_deficit": neg,
+        "max_abs_dev": max(abs(x) for x in dev),
+    }
+
+
+def profile_filter(delta, min_side=3):
+    """Profiles surviving the necessary condition |P| >= 3 and |N| >= 3."""
+    keep = []
+    for prof in defect_profiles(delta):
+        pos = sum(c for j, c in prof.items() if j > 3)
+        neg = sum(c for j, c in prof.items() if j < 3)
+        if pos >= min_side and neg >= min_side:
+            keep.append(prof)
+    return keep
+
+
 def local_extreme(w, k, iters, seed, want="min"):
     """Randomised swap search for min/max of e(S) over k-subsets.
 
@@ -314,9 +369,27 @@ def main():
     entry = measure(w, best_S, 3)
     entry["search_value"] = best_val
     entry["delta"] = best_val - 1200
+    ci = concurrency_identity(w, best_S, 3)
+    entry["concurrency"] = ci
+    entry["points"] = sorted(best_S)
     report["parts"]["best_150_min"] = entry
     print(f"[best 150 min] e={best_val} Delta={best_val - 1200} V={entry['V']} "
           f"slack={entry['slack_above_minimum']} histogram={entry['load_histogram']}", flush=True)
+    print(f"[concurrency Delta={ci['delta']}] sum_dev_sq={ci['sum_dev_sq']}"
+          f"/{ci['sum_dev_sq_expected']} ok={ci['point_identity_ok']} "
+          f"conc={ci['concurrency_sum']}/{ci['concurrency_expected']} "
+          f"ok={ci['concurrency_ok']} |P|={ci['lines_with_excess']} "
+          f"|N|={ci['lines_with_deficit']}", flush=True)
+
+    # ---- the |P| >= 3, |N| >= 3 filter on the small-Delta profiles
+    filt = {}
+    for delta in range(1, 17):
+        allp = defect_profiles(delta)
+        keep = profile_filter(delta)
+        filt[delta] = {"all": len(allp), "surviving": len(keep)}
+        print(f"[filter Delta={delta}] profiles={len(allp)} surviving |P|,|N|>=3: {len(keep)}",
+              flush=True)
+    report["parts"]["profile_filter"] = filt
 
     # ---- defect profiles near the design (necessary conditions only)
     prof = {}
