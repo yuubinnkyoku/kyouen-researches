@@ -15,8 +15,8 @@ artifacts:
   - {path: research/experiments/w55-e2-family-stabilizer-20261202/w55-PROOF.md, role: proof, note: "master equation の成分比較による全称証明（全標数）・5ケースの完全分割・群法則（共役閉形式補題から h(c0)h(c1)=h(c0+c1) を導出）・軌道サイズ整合"}
   - {path: research/experiments/w55-e2-family-stabilizer-20261202/w55.js, role: verifier, note: "独立実装。q∈{2,3,4,5,7,8,9,11,13,16,25,27}でT0..T7全ALL PASS。T1はq≤13で全v（q⁴個）、T2はN全列挙集合一致（q≤13、q≤7はG0全列挙追加照合）、T4はq≤5で軌道サイズ直接確認、T7は共役補題全数（q=27で531,441組）"}
   - {path: research/experiments/w55-e2-family-stabilizer-20261202/README.md, role: manifest, note: "主張表・再現方法・実行環境開示"}
-  - {path: research/experiments/w56-e2-family-flip-rule-20261202/w56.js, role: independent-verifier, note: "第2実装による補強: master equationとケース族A–Eの再現（T1/T2/T4）を q∈{2,3,4,5,7,8,9,11,13,16,25,27} で検証。flip存在則・軌道合流（K1529）の検証も兼ねる"}
-  - {path: research/experiments/w55-e2-family-stabilizer-20261202/outputs/w55_q13.txt, role: output, note: "q=13 ALL PASS（T1 checks=1,581,840 full-v・T7 n=28,561）1.1s"}
+  - {path: research/experiments/w56-e2-family-flip-rule-20261202/w56.js, role: verifier, note: "第2実装による補強: master equationとケース族A–Eの再現（T1/T2/T4）を q∈{2,3,4,5,7,8,9,11,13,16,25,27} で検証。flip存在則・軌道合流（K1529）の検証も兼ねる"}
+  - {path: research/experiments/w55-e2-family-stabilizer-20261202/outputs/w55_q13.txt, role: data, note: "q=13 ALL PASS（T1 checks=1,581,840 full-v・T7 n=28,561）1.1s"}
 ---
 
 # K1528: e2-族の統一安定化群分類（master equation）
