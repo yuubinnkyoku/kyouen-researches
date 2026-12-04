@@ -1,0 +1,92 @@
+=== n11 112th host audit log, kit 4 (audit-only) ===
+Date: 2026-12-04. Host: 112th long-term-lane execution, fourth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic
+on published bytes only. Session-start HEAD: cc205fd2; kit 1 at
+c50cb407; kit 2 at d89bd1df; kit 3 at 8a84804f. Kit 4 touched no
+n11-lane file outside its own directory.
+
+--- Section A: input integrity (git blob sha1 verified) ---
+8 checks, all exact (subset of the 111th fetch-back list
+re-verified by kits 1-3; the recovered premeasure sha
+dd1e95c5... was connector-corroborated by kit 3):
+  gate-segment-492-519-plus-580 (95th)   3448e3d3...
+  third-30m-reruns-deferred-rows (97th)  16e69956...
+  results-class12643-520-528 (97th)     f1c972a5...
+  results-class13758-winrows (97th)      81c9df10...
+  calibration-k18.txt (96th)             9150f5f7...
+  calibration-k18.txt (93rd)             ed39266b...
+  calibration-k18-gate.txt (97th)        76ad395f...
+  premeasure-12643-492-529-recovered     dd1e95c5...
+
+--- Section B: model rebuild ---
+36 clean pairs (same raws as kits 106-112); OLS 1.1229/-0.01657
+reproduced. k18 closure re-verified (third pair 3206199 clean,
+gate replay 4/4 node-exact 2794769).
+
+--- Section C: the two waves ---
+History = 95th-host rows 492-519: 28 thirds (5 capped rows at 30M,
+A/B node-identical). Fresh = 97th-host rows 520-528: 9 thirds, all
+clean, pair-verified, and node-identical to the recovered
+premeasure on all 9 rows (cross-anchor).
+History stats: min 1,870,383 / median 5,760,788 / max 17,033,104;
+above-15M cap 5/28 (p=0.1786).
+
+--- Section D: retro-prediction vs actual ---
+Method identical to kit 3's: 9 draws with replacement from the
+28-row history, sum of fit(t), 2000 trials per RNG, three RNG
+algorithms (MT seed 110 via randrange(28), hand-rolled LCG64,
+SplitMix64; high-31-bits mod 28 modulo bias noted, same as kits
+1/3, irrelevant at these widths).
+  MT seed 110: P5 38.2M  P50 57.2M  P95 78.7M
+               P0.5 29.0M  P99.5 90.6M
+  LCG64:       P5 36.9M  P50 57.1M  P95 78.7M
+               P0.5 28.0M  P99.5 90.0M
+  SplitMix64:  P5 37.8M  P50 57.3M  P95 80.4M
+               P0.5 29.9M  P99.5 91.7M
+ACTUAL (97th wave): 47.00M (fresh thirds sum 54,514,975).
+INSIDE P5-P95 and P0.5-P99.5 under all three RNG algorithms.
+Percentile of the actual in the MT retro-prediction distribution:
+21 (below the median - the 97th wave was slightly easier than the
+history median; the fresh thirds' quantile positions within the
+history are 0.14, 0.14, 0.36, 0.36, 0.43, 0.57, 0.68, 0.75, 0.75).
+
+--- Section E: retro cap-count ---
+History p(>15M) = 0.1786. X ~ Binomial(9, 0.1786): P(X>=4) =
+0.0600. Actual capped rows among 520-528 = 0. The [0, 3] band
+holds. (Kit 3's forward band [0, 5] for 15 rows uses the same
+construction with the 37-row history and n=15.)
+
+--- Section F: negative controls ---
+A: a x10 tampered fresh third moves the total beyond the retro
+   P99.5 (detection power exists at digit-error scale).
+B: dropping the history max moves the P5 endpoint by > 0.1M
+   (the bootstrap reads the history bytes, not a constant).
+Both fire.
+
+--- Section G: draft notes ---
+Three cosmetic print-grammar iterations on the percentile line
+("21th" -> "21 percentile" -> "percentile 21") were fixed before
+publication; no numeric content changed across them (determinism
+re-verified after each). The first draft of this script was
+developed interactively against the same published CSVs and the
+published kit script re-derives every number from raws.
+
+--- Section H: result ---
+FAILURES: 0 in every section. Two consecutive runs of the final
+script are byte-identical (determinism; all randomness seeded or
+hand-rolled deterministic).
+Script: exchangeability-retrovalidation-one-hundred-twelfth-host.py
+  md5 8bc2cc652d71151a87d46c796c831e66
+Output: exchangeability-retrovalidation.txt (26 lines)
+  md5 af3eb63793262a5078f44ad7b99a4d09
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit validates the
+exchangeability METHOD retroactively on published wave-to-wave data; it
+is not evidence about any verdict, and no measurement has been made on
+this host.
