@@ -1,0 +1,135 @@
+{
+ "task": "mu(4,m) q=8: minimal size of maximal safe configurations on 4 x m, q=8 (no 8 stones on a circle or line)",
+ "date": "2026-12-04",
+ "mu_table": {
+  "1": 4,
+  "2": 8,
+  "3": 12,
+  "4": 15,
+  "5": 18,
+  "6": 21,
+  "7": 24,
+  "8": 25,
+  "9": 26,
+  "10": 27,
+  "11": 28,
+  "12": 28,
+  "13": 28,
+  "14": 28,
+  "15": 28
+ },
+ "closed_form": "mu(4,m) = min(3m+3, m+17, 28) for all m >= 4 [m=4..7 proved; 8..10 machine; 11 counting+construction; 12..15 machine; m>=16 via K0077 (all maximal = 28 stones for m>=11)]",
+ "m_le_3": "mu = 4m (no 8-point circle exists for m<=3 [catalog brute, exact arithmetic]; rows/other lines < 8 points; hence only maximal safe config is the full board)",
+ "m_4_to_7": {
+  "claim": "mu = 3m+3, i.e. max |E| = m-3",
+  "proof": "upper: every E-cell needs a unit circle (no row-blocking for m<=7); unit circles serve exactly one cell each; |unit circles| <= #circles = m-3. lower: explicit witnesses (machine: 8/36/144/256 at max level, all geometry-verified)",
+  "full_histogram_of_maximal_sizes": {
+   "4": {
+    "1": 8
+   },
+   "5": {
+    "1": 2,
+    "2": 36
+   },
+   "6": {
+    "2": 28,
+    "3": 144
+   },
+   "7": {
+    "2": 8,
+    "3": 192,
+    "4": 256
+   }
+  },
+  "note": "histogram counts E-sets (equivalently maximal safe S = board \\ E); JS brute (assumption-free over circle-union) == JS framework == Python brute (independent) == Python framework"
+ },
+ "m_8_to_10": {
+  "method": "complete search over proved characterization: row vectors (e_r >= m-7, deficient-row cells <= m-3 by unit-circle counting), X/Y decomposition, injective serving assignments, F-avoidance, coverage; framework validated against assumption-free brute on m=4..7 (exact histogram match)",
+  "m=8": {
+   "max_deficient_|E|": 7,
+   "mu": 25,
+   "witness_count": 400,
+   "families": {
+    "(4,1,1,1)": 240,
+    "(3,2,1,1)": 160
+   },
+   "empty_levels": [
+    8
+   ],
+   "hand_proof_empty_levels": "|E|=8 forces all 5 circles unit -> middle rows have no off-circle cells for Y -> contradiction"
+  },
+  "m=9": {
+   "max_deficient_|E|": 10,
+   "mu": 26,
+   "witness_count": 1720,
+   "families": {
+    "(4,2,2,2)": 1700,
+    "(3,3,2,2)": 20
+   },
+   "empty_levels": [
+    11,
+    12
+   ],
+   "hand_proof_empty_levels": "|E|=12: all 6 unit; |E|=11: 5 unit + 1 non-unit, middle-row allowed cells <= 1 < 2"
+  },
+  "m=10": {
+   "max_deficient_|E|": 13,
+   "mu": 27,
+   "witness_count": 6400,
+   "families": {
+    "(4,3,3,3)": 6400
+   },
+   "empty_levels": [
+    14,
+    15,
+    16
+   ],
+   "hand_proof_empty_levels": "|E|=16: all 7 unit; |E|=15: 6 unit + 1 non-unit (middle-row argument); |E|=14: machine-only (0 valid, complete search)",
+   "consistency": "mu=27 matches K0077's 27-stone maximal witness at m=10 (here shown minimal)"
+  }
+ },
+ "m_11": "mu = 28: counting bound (deficient |E| <= 3*4+8 = 16 = capacity) + explicit capacity witness (verified)",
+ "m_12_to_15": {
+  "claim": "mu = 28 (all deficient levels above capacity 4(m-7) are empty)",
+  "empty_levels": {
+   "12": [
+    21,
+    22,
+    23,
+    24
+   ],
+   "13": [
+    25,
+    26,
+    27,
+    28
+   ],
+   "14": [
+    29,
+    30,
+    31,
+    32
+   ],
+   "15": [
+    33,
+    34,
+    35,
+    36
+   ]
+  },
+  "capacity_witnesses": "explicit family row0=row3={1..m-7}, row1=row2={m-7..m-4} U {0..m-12}, geometry-verified for m=11..15 (28 stones each)",
+  "note": "independently re-verifies K0077's m>=11 exclusion at m=12..15 (K0077 proves it for all m>=11)"
+ },
+ "m_ge_16": "mu = 28 by K0077 (proved: all maximal safe configs have 28 stones for m>=11)",
+ "catalog": {
+  "method": "exact rational arithmetic (Fraction), all C(4m,3) triples, circles with >= 8 board points",
+  "result": "m<=3: 0; 4<=m<=12: exactly m-3 local circles C_k: row0 {k,k+1}, row1 {k-1,k+2}, row2 {k-1,k+2}, row3 {k,k+1}; consistent with K0317 census (m<=72) and K0813 P(4)=8"
+ },
+ "verification": {
+  "brute_vs_framework_m4_m7": "exact histogram match (JS brute assumption-free == JS framework == Python brute == Python framework)",
+  "python_cross_impl": "framework counts 400/1720/6400 at mu levels and 0/0 at (12,21),(13,25) reproduced exactly by independent Python implementation",
+  "geometry_witness_check": "all 8964 mu-level witnesses (m=4..10) PASS catalog-free geometry verifier (safety: no 8 on any circle/line via all-triples enumeration; maximality: every empty cell blocked); negative controls rejected correctly",
+  "capacity_witness_check": "m=11..15 capacity witnesses PASS same verifier",
+  "determinism": "re-runs identical"
+ }
+}
