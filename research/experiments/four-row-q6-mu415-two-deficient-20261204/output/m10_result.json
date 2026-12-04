@@ -1,0 +1,59 @@
+{
+ "summary": "two-outer-deficient-enumeration",
+ "m": 10,
+ "circles": 61,
+ "outer_subsets": 210,
+ "pairs": 188,
+ "quickfail": 81,
+ "searched": 107,
+ "eliminated": 106,
+ "unknown": 0,
+ "witnesses": 1,
+ "nodes_stats": {
+  "max": 29,
+  "sum": 545,
+  "hist": {
+   "1-10": 101,
+   "11-100": 6,
+   "101-1000": 0,
+   "1001-10000": 0,
+   "10001-100000": 0,
+   "100001-1e6": 0,
+   ">1e6": 0
+  }
+ },
+ "first_witness": {
+  "a0": 15,
+  "a3": 616,
+  "rows": [
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   [
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   [
+    0,
+    3,
+    5,
+    6,
+    8
+   ],
+   [
+    3,
+    5,
+    6,
+    9
+   ]
+  ],
+  "nodes": 8
+ },
+ "ms": 23
+}
