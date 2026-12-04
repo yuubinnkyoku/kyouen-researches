@@ -1,0 +1,663 @@
+{
+ "complement_symmetry": {
+  "F_sizes": [
+   200,
+   199
+  ],
+  "histogram_equal": false,
+  "m": 4,
+  "q_plus_1_over_2": 4,
+  "within_edges_equal": true
+ },
+ "conjugate": {
+  "partition_ok": true,
+  "same_partition": false,
+  "similarity_factor": 1
+ },
+ "false_edge_identity": {
+  "claim": "sum_i e_i == #{L : some i has k_i(L) == 2}",
+  "equal": false,
+  "lines_with_some_full_part": 316,
+  "reason": "the parts partition the points, not the edges: an edge of W[S] may join two different parts, so sum_i e_i <> #edges(W[S])",
+  "sum_i_e_i": 355,
+  "total_edges_W_S": 2400
+ },
+ "joint_cells": {
+  "all_equal": false,
+  "n_cells": 16,
+  "sizes": {
+   "00": 16,
+   "01": 22,
+   "02": 36,
+   "03": 26,
+   "10": 42,
+   "11": 16,
+   "12": 22,
+   "13": 20,
+   "20": 22,
+   "21": 28,
+   "22": 20,
+   "23": 30,
+   "30": 20,
+   "31": 34,
+   "32": 22,
+   "33": 24
+  },
+  "value": 36
+ },
+ "m2_P_S2": {
+  "complement_identity": {
+   "L": 400,
+   "holds": true,
+   "predicted": 800,
+   "r": 4,
+   "r_equals_q1_over_2": true,
+   "sum_z_minus_sum_a": 800,
+   "zero_iff_complement_closed": false
+  },
+  "cross_part_edges": 0,
+  "distinct_patterns": 1,
+  "each_k_le_2": true,
+  "full_F_size": 100,
+  "full_F_subset_of_S": true,
+  "full_all_full_pairs_distinct": true,
+  "full_distinct_full_pairs": 400,
+  "full_n_full_pairs": 400,
+  "full_r_equals_400_expected_for_m3": 0,
+  "full_r_histogram": {
+   "0": 100
+  },
+  "full_sum_r": 0,
+  "histogram": {
+   "2000": 400
+  },
+  "identity_2a_plus_b_eq_q1c": true,
+  "m": 2,
+  "max_multiplicity_of_2": 1,
+  "n_parts": 4,
+  "per_part": {
+   "0": {
+    "2a_plus_b": 800,
+    "a": 400,
+    "b": 0,
+    "c": 100,
+    "q1_c": 800,
+    "z": 0
+   },
+   "1": {
+    "2a_plus_b": 0,
+    "a": 0,
+    "b": 0,
+    "c": 0,
+    "q1_c": 0,
+    "z": 400
+   },
+   "2": {
+    "2a_plus_b": 0,
+    "a": 0,
+    "b": 0,
+    "c": 0,
+    "q1_c": 0,
+    "z": 400
+   },
+   "3": {
+    "2a_plus_b": 0,
+    "a": 0,
+    "b": 0,
+    "c": 0,
+    "q1_c": 0,
+    "z": 400
+   }
+  },
+  "q": 7,
+  "sum_a": 400,
+  "sum_b": 0,
+  "sum_k_equals_m": true,
+  "sum_z": 1200,
+  "total_edges": 400,
+  "two_floor_bound": true,
+  "within_part_edges": 400,
+  "witness": "S2"
+ },
+ "m2_Pconj_S2": {
+  "complement_identity": {
+   "L": 400,
+   "holds": true,
+   "predicted": 800,
+   "r": 4,
+   "r_equals_q1_over_2": true,
+   "sum_z_minus_sum_a": 800,
+   "zero_iff_complement_closed": false
+  },
+  "cross_part_edges": 345,
+  "distinct_patterns": 10,
+  "each_k_le_2": true,
+  "full_F_size": 66,
+  "full_F_subset_of_S": true,
+  "full_all_full_pairs_distinct": true,
+  "full_distinct_full_pairs": 55,
+  "full_n_full_pairs": 55,
+  "full_r_equals_400_expected_for_m3": 690,
+  "full_r_histogram": {
+   "4": 1,
+   "5": 10,
+   "6": 21,
+   "7": 34,
+   "8": 34
+  },
+  "full_sum_r": 690,
+  "histogram": {
+   "0002": 13,
+   "0011": 98,
+   "0020": 29,
+   "0101": 53,
+   "0110": 74,
+   "0200": 9,
+   "1001": 31,
+   "1010": 58,
+   "1100": 31,
+   "2000": 4
+  },
+  "identity_2a_plus_b_eq_q1c": true,
+  "m": 2,
+  "max_multiplicity_of_2": 1,
+  "n_parts": 4,
+  "per_part": {
+   "0": {
+    "2a_plus_b": 128,
+    "a": 4,
+    "b": 120,
+    "c": 16,
+    "q1_c": 128,
+    "z": 276
+   },
+   "1": {
+    "2a_plus_b": 176,
+    "a": 9,
+    "b": 158,
+    "c": 22,
+    "q1_c": 176,
+    "z": 233
+   },
+   "2": {
+    "2a_plus_b": 288,
+    "a": 29,
+    "b": 230,
+    "c": 36,
+    "q1_c": 288,
+    "z": 141
+   },
+   "3": {
+    "2a_plus_b": 208,
+    "a": 13,
+    "b": 182,
+    "c": 26,
+    "q1_c": 208,
+    "z": 205
+   }
+  },
+  "q": 7,
+  "sum_a": 55,
+  "sum_b": 690,
+  "sum_k_equals_m": true,
+  "sum_z": 855,
+  "total_edges": 400,
+  "two_floor_bound": true,
+  "within_part_edges": 55,
+  "witness": "S2"
+ },
+ "m2_q3": {
+  "complement_identity": {
+   "L": 40,
+   "holds": true,
+   "predicted": 0,
+   "r": 2,
+   "r_equals_q1_over_2": true,
+   "sum_z_minus_sum_a": 0,
+   "zero_iff_complement_closed": true
+  },
+  "cross_part_edges": 0,
+  "distinct_patterns": 1,
+  "each_k_le_2": true,
+  "histogram": {
+   "20": 40
+  },
+  "identity_2a_plus_b_eq_q1c": true,
+  "m": 2,
+  "max_multiplicity_of_2": 1,
+  "n_parts": 2,
+  "per_part": {
+   "0": {
+    "2a_plus_b": 80,
+    "a": 40,
+    "b": 0,
+    "c": 20,
+    "q1_c": 80,
+    "z": 0
+   },
+   "1": {
+    "2a_plus_b": 0,
+    "a": 0,
+    "b": 0,
+    "c": 0,
+    "q1_c": 0,
+    "z": 40
+   }
+  },
+  "q": 3,
+  "sum_a": 40,
+  "sum_b": 0,
+  "sum_k_equals_m": true,
+  "sum_z": 40,
+  "total_edges": 40,
+  "two_floor_bound": true,
+  "within_part_edges": 40
+ },
+ "m4_P_S4": {
+  "complement_identity": {
+   "L": 400,
+   "holds": true,
+   "predicted": 0,
+   "r": 4,
+   "r_equals_q1_over_2": true,
+   "sum_z_minus_sum_a": 0,
+   "zero_iff_complement_closed": true
+  },
+  "cross_part_edges": 2045,
+  "distinct_patterns": 19,
+  "each_k_le_2": true,
+  "full_F_size": 200,
+  "full_F_subset_of_S": true,
+  "full_all_full_pairs_distinct": true,
+  "full_distinct_full_pairs": 316,
+  "full_n_full_pairs": 316,
+  "full_r_equals_400_expected_for_m3": 968,
+  "full_r_histogram": {
+   "2": 3,
+   "3": 30,
+   "4": 41,
+   "5": 66,
+   "6": 42,
+   "7": 18
+  },
+  "full_sum_r": 968,
+  "histogram": {
+   "0022": 6,
+   "0112": 20,
+   "0121": 19,
+   "0202": 6,
+   "0211": 23,
+   "0220": 8,
+   "1012": 31,
+   "1021": 28,
+   "1102": 19,
+   "1111": 84,
+   "1120": 26,
+   "1201": 26,
+   "1210": 22,
+   "2002": 6,
+   "2011": 23,
+   "2020": 10,
+   "2101": 21,
+   "2110": 19,
+   "2200": 3
+  },
+  "identity_2a_plus_b_eq_q1c": true,
+  "m": 4,
+  "max_multiplicity_of_2": 2,
+  "n_parts": 4,
+  "per_part": {
+   "0": {
+    "2a_plus_b": 400,
+    "a": 82,
+    "b": 236,
+    "c": 50,
+    "q1_c": 400,
+    "z": 82
+   },
+   "1": {
+    "2a_plus_b": 384,
+    "a": 88,
+    "b": 208,
+    "c": 48,
+    "q1_c": 384,
+    "z": 104
+   },
+   "2": {
+    "2a_plus_b": 416,
+    "a": 97,
+    "b": 222,
+    "c": 52,
+    "q1_c": 416,
+    "z": 81
+   },
+   "3": {
+    "2a_plus_b": 400,
+    "a": 88,
+    "b": 224,
+    "c": 50,
+    "q1_c": 400,
+    "z": 88
+   }
+  },
+  "q": 7,
+  "sum_a": 355,
+  "sum_b": 890,
+  "sum_k_equals_m": true,
+  "sum_z": 355,
+  "total_edges": 2400,
+  "two_floor_bound": true,
+  "within_part_edges": 355,
+  "witness": "S4"
+ },
+ "m4_P_S4comp": {
+  "complement_identity": {
+   "L": 400,
+   "holds": true,
+   "predicted": 0,
+   "r": 4,
+   "r_equals_q1_over_2": true,
+   "sum_z_minus_sum_a": 0,
+   "zero_iff_complement_closed": true
+  },
+  "cross_part_edges": 2045,
+  "distinct_patterns": 19,
+  "each_k_le_2": true,
+  "full_F_size": 199,
+  "full_F_subset_of_S": true,
+  "full_all_full_pairs_distinct": true,
+  "full_distinct_full_pairs": 316,
+  "full_n_full_pairs": 316,
+  "full_r_equals_400_expected_for_m3": 968,
+  "full_r_histogram": {
+   "1": 1,
+   "2": 11,
+   "3": 21,
+   "4": 47,
+   "5": 55,
+   "6": 37,
+   "7": 27,
+   "8": 1
+  },
+  "full_sum_r": 968,
+  "histogram": {
+   "0022": 3,
+   "0112": 19,
+   "0121": 21,
+   "0202": 10,
+   "0211": 23,
+   "0220": 6,
+   "1012": 22,
+   "1021": 26,
+   "1102": 26,
+   "1111": 84,
+   "1120": 19,
+   "1201": 28,
+   "1210": 31,
+   "2002": 8,
+   "2011": 23,
+   "2020": 6,
+   "2101": 19,
+   "2110": 20,
+   "2200": 6
+  },
+  "identity_2a_plus_b_eq_q1c": true,
+  "m": 4,
+  "max_multiplicity_of_2": 2,
+  "n_parts": 4,
+  "per_part": {
+   "0": {
+    "2a_plus_b": 400,
+    "a": 82,
+    "b": 236,
+    "c": 50,
+    "q1_c": 400,
+    "z": 82
+   },
+   "1": {
+    "2a_plus_b": 416,
+    "a": 104,
+    "b": 208,
+    "c": 52,
+    "q1_c": 416,
+    "z": 88
+   },
+   "2": {
+    "2a_plus_b": 384,
+    "a": 81,
+    "b": 222,
+    "c": 48,
+    "q1_c": 384,
+    "z": 97
+   },
+   "3": {
+    "2a_plus_b": 400,
+    "a": 88,
+    "b": 224,
+    "c": 50,
+    "q1_c": 400,
+    "z": 88
+   }
+  },
+  "q": 7,
+  "sum_a": 355,
+  "sum_b": 890,
+  "sum_k_equals_m": true,
+  "sum_z": 355,
+  "total_edges": 2400,
+  "two_floor_bound": true,
+  "within_part_edges": 355,
+  "witness": "S4comp"
+ },
+ "m4_Pconj_S4": {
+  "complement_identity": {
+   "L": 400,
+   "holds": true,
+   "predicted": 0,
+   "r": 4,
+   "r_equals_q1_over_2": true,
+   "sum_z_minus_sum_a": 0,
+   "zero_iff_complement_closed": true
+  },
+  "cross_part_edges": 2072,
+  "distinct_patterns": 19,
+  "each_k_le_2": true,
+  "full_F_size": 195,
+  "full_F_subset_of_S": true,
+  "full_all_full_pairs_distinct": true,
+  "full_distinct_full_pairs": 311,
+  "full_n_full_pairs": 311,
+  "full_r_equals_400_expected_for_m3": 978,
+  "full_r_histogram": {
+   "2": 7,
+   "3": 22,
+   "4": 45,
+   "5": 65,
+   "6": 39,
+   "7": 17,
+   "8": 5
+  },
+  "full_sum_r": 978,
+  "histogram": {
+   "0022": 4,
+   "0112": 20,
+   "0121": 27,
+   "0202": 5,
+   "0211": 34,
+   "0220": 2,
+   "1012": 22,
+   "1021": 24,
+   "1102": 25,
+   "1111": 89,
+   "1120": 22,
+   "1201": 27,
+   "1210": 23,
+   "2002": 2,
+   "2011": 23,
+   "2020": 2,
+   "2101": 20,
+   "2110": 27,
+   "2200": 2
+  },
+  "identity_2a_plus_b_eq_q1c": true,
+  "m": 4,
+  "max_multiplicity_of_2": 2,
+  "n_parts": 4,
+  "per_part": {
+   "0": {
+    "2a_plus_b": 384,
+    "a": 76,
+    "b": 232,
+    "c": 48,
+    "q1_c": 384,
+    "z": 92
+   },
+   "1": {
+    "2a_plus_b": 416,
+    "a": 93,
+    "b": 230,
+    "c": 52,
+    "q1_c": 416,
+    "z": 77
+   },
+   "2": {
+    "2a_plus_b": 400,
+    "a": 81,
+    "b": 238,
+    "c": 50,
+    "q1_c": 400,
+    "z": 81
+   },
+   "3": {
+    "2a_plus_b": 400,
+    "a": 78,
+    "b": 244,
+    "c": 50,
+    "q1_c": 400,
+    "z": 78
+   }
+  },
+  "q": 7,
+  "sum_a": 328,
+  "sum_b": 944,
+  "sum_k_equals_m": true,
+  "sum_z": 328,
+  "total_edges": 2400,
+  "two_floor_bound": true,
+  "within_part_edges": 328,
+  "witness": "S4"
+ },
+ "m4_Pconj_S4comp": {
+  "complement_identity": {
+   "L": 400,
+   "holds": true,
+   "predicted": 0,
+   "r": 4,
+   "r_equals_q1_over_2": true,
+   "sum_z_minus_sum_a": 0,
+   "zero_iff_complement_closed": true
+  },
+  "cross_part_edges": 2072,
+  "distinct_patterns": 19,
+  "each_k_le_2": true,
+  "full_F_size": 199,
+  "full_F_subset_of_S": true,
+  "full_all_full_pairs_distinct": true,
+  "full_distinct_full_pairs": 311,
+  "full_n_full_pairs": 311,
+  "full_r_equals_400_expected_for_m3": 978,
+  "full_r_histogram": {
+   "1": 1,
+   "2": 5,
+   "3": 24,
+   "4": 47,
+   "5": 57,
+   "6": 41,
+   "7": 24,
+   "8": 1
+  },
+  "full_sum_r": 978,
+  "histogram": {
+   "0022": 2,
+   "0112": 27,
+   "0121": 20,
+   "0202": 2,
+   "0211": 23,
+   "0220": 2,
+   "1012": 23,
+   "1021": 27,
+   "1102": 22,
+   "1111": 89,
+   "1120": 25,
+   "1201": 24,
+   "1210": 22,
+   "2002": 2,
+   "2011": 34,
+   "2020": 5,
+   "2101": 27,
+   "2110": 20,
+   "2200": 4
+  },
+  "identity_2a_plus_b_eq_q1c": true,
+  "m": 4,
+  "max_multiplicity_of_2": 2,
+  "n_parts": 4,
+  "per_part": {
+   "0": {
+    "2a_plus_b": 416,
+    "a": 92,
+    "b": 232,
+    "c": 52,
+    "q1_c": 416,
+    "z": 76
+   },
+   "1": {
+    "2a_plus_b": 384,
+    "a": 77,
+    "b": 230,
+    "c": 48,
+    "q1_c": 384,
+    "z": 93
+   },
+   "2": {
+    "2a_plus_b": 400,
+    "a": 81,
+    "b": 238,
+    "c": 50,
+    "q1_c": 400,
+    "z": 81
+   },
+   "3": {
+    "2a_plus_b": 400,
+    "a": 78,
+    "b": 244,
+    "c": 50,
+    "q1_c": 400,
+    "z": 78
+   }
+  },
+  "q": 7,
+  "sum_a": 328,
+  "sum_b": 944,
+  "sum_k_equals_m": true,
+  "sum_z": 328,
+  "total_edges": 2400,
+  "two_floor_bound": true,
+  "within_part_edges": 328,
+  "witness": "S4comp"
+ },
+ "m4_terms": {
+  "S4_size": 200,
+  "S4c_size": 200,
+  "disjoint": true
+ },
+ "partition_ok": true,
+ "sanity_w37": {
+  "all_lines": 2850,
+  "iso_lines": 400,
+  "noniso_lines": 2450,
+  "noniso_pairs": 1225,
+  "perp_size": 57,
+  "points": 400
+ }
+}
