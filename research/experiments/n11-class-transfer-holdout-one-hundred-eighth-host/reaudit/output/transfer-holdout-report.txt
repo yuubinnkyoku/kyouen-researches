@@ -1,0 +1,64 @@
+[A] 36 clean pairs rebuilt; ratio(t) = 1.1229 -0.01657 ln(t); LOO envelope 0.0191 (105th/106th published values replicated)
+[B] 141-row third dataset rebuilt (37 x 12643, 53 x 13758, 51 x 14103);
+    101/101 ledger MEASURED_THIRD cells match the primary CSVs; the 106th's two
+    heuristic points (4915606 = clean-32 upper median, 6780970 = legal>=95 median)
+    replicate from its own script's definition
+[C] within-class legal -> ln(third) predictability:
+    12643: n=37  Pearson(legal, ln third) = +0.5077  OLS R^2 = 0.2577
+    13758: n=53  Pearson(legal, ln third) = +0.1409  OLS R^2 = 0.0199
+    14103: n=51  Pearson(legal, ln third) = +0.1236  OLS R^2 = 0.0153
+    -> legal carries real signal ONLY inside 12643 (R^2 0.26); inside 13758/14103
+       it explains ~2% - per-row legal conditioning is honest for the 12643-fresh
+       rows (529-544) and NOT for 648/650 or the 16513 battery
+[D] whole-class holdout (predict a held-out class from the pooled other classes):
+    hold out 12643 (n=37, pool n=104): [q25,q75] = [4.13M, 8.38M] covers 27.0%; [q10,q90] = [3.06M, 13.96M] covers 56.8%; KS = 0.174; median ratio own/pool = 1.063
+    hold out 13758 (n=53, pool n=88): [q25,q75] = [4.03M, 9.84M] covers 62.3%; [q10,q90] = [2.60M, 16.26M] covers 90.6%; KS = 0.179; median ratio own/pool = 0.816
+    hold out 14103 (n=51, pool n=90): [q25,q75] = [3.65M, 8.27M] covers 52.9%; [q10,q90] = [2.60M, 13.98M] covers 78.4%; KS = 0.215; median ratio own/pool = 1.280
+    pooled holdout coverage: 50% band 47.4% avg (nominal 50), 80% band 75.3% avg (nominal 80)
+    non-circular widened-band check (pooled q10-q90 x other-two median-ratio range):
+      hold out 12643: widened band [2.49M, 17.87M] covers 89.2% of 37 rows
+      hold out 13758: widened band [2.76M, 20.81M] covers 90.6% of 53 rows
+      hold out 14103: widened band [2.12M, 14.86M] covers 82.4% of 51 rows
+    -> the class-transfer systematic is a median shift in [0.816, 1.280]; the 16513
+       prediction below uses the pooled distribution widened by exactly this range
+[E] leave-one-out within-class calibration (the 106th's 529-544 procedure):
+    pooled over 141 rows: [q25,q75] covers 46.8% (nominal 50), [q10,q90] covers 76.6% (nominal 80)
+    12643 legal-conditioned LOO: 80% band (|log-resid| <= 0.849) covers 81.1%; unconditional q10-q90 covers 75.7% on the same 37 rows
+    -> legal-conditioned band USED for 529-544 (coverage 81%, narrower than the unconditional band)
+[F] ratio-model transfer: fit on 12643-only clean pairs, evaluate the 4 non-12643 pairs:
+    row k18: ratio 0.8717, 12643-only-fit residual -0.0030 (vs 12643-only LOO 0.0191: INSIDE)
+    row 580: ratio 0.8793, 12643-only-fit residual +0.0006 (vs 12643-only LOO 0.0191: INSIDE)
+    row 582: ratio 0.8609, 12643-only-fit residual +0.0013 (vs 12643-only LOO 0.0191: INSIDE)
+    row 585: ratio 0.8743, 12643-only-fit residual +0.0016 (vs 12643-only LOO 0.0191: INSIDE)
+    -> the 12643->13758 transfer of the ratio model holds on every available test
+       point (worst |resid| 0.0030 vs 12643-only LOO envelope 0.0191)
+[G] prediction addendum (rows 529-544, 648/650, 651-703):
+    529-544: point 5.71M (37-row median; the 106th's clean-32 point was 4.92M - the
+              five 30M-rerun rows pull the honest median up), q10-q90 [2.51M, 15.32M]
+    648/650: high-legal(13) median 6.78M vs rest(38) median 5.63M, diff 1.15M;
+              deterministic bootstrap p(perm diff >= observed) = 0.271 -> the
+              105th/106th high-legal point is within noise
+              class-history band used: point 6.32M, q10-q90 [3.63M, 17.09M]
+    651-703: point 5.38M (pooled median), raw q10-q90 [2.61M, 14.98M], transfer-widened
+              band [2.13M, 19.17M] (x[0.82, 1.28] median-ratio range)
+[H] 16513 battery-level prediction (53 rows, falsifiable when measured):
+    expected battery gate total (4-pass sum): 323M nodes, transfer-widened band
+    [264M, 414M] (class median shift x[0.82, 1.28]); flat-rate wall ~3.63 h at
+    98,770 nodes/s - host-dependent planning value, node counts are the currency
+    expected 15M-cap escalations: pooled 2.8% -> 1.5 of 53 rows; worst observed
+    class rate (14103-like) 5.9% -> 3.1 of 53; P(0 escalations) = 0.218 (pooled)
+    the 104th's uniform 15.41M per-row bound implies 817M - the transfer prediction
+    is 2.5x lower; if the battery measures above 414M the transfer is falsified
+[I] negative controls:
+    control 1 (tampered third 560): ledger cross-check fires -> OK
+    control 2 (pooled median element x3: 16.15M vs 5.38M): 16513 point moves -> OK
+    control 3 (ratio intercept +0.01): battery total moves 1.2% -> OK
+
+FAILURES: 0
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. The predictions above are planning
+hints with validated coverage, not evidence about any verdict.
