@@ -1,0 +1,150 @@
+[0] input integrity: 16/16 git blob sha1 checks exact (shared inputs per the 111th fetch-back list; battery-input artifacts newly registered this host)
+[1] model rebuilt: 36 clean pairs, OLS 1.1229 -0.01657, TS 1.1195 -0.01634, LOO env 0.0191 (all reproduce the published values)
+[2] row sets anchored: 13758 battery 50 rows and 14103 measured 51 rows agree on keys/legals/basis across manifest, ledger, premeasure and facts; r580/r628 input spot checks pass; notes-14103 matches the premeasure CSV
+
+[3] 3: 50 rows, sum(thirds) 289.9M
+    per-row table (row, third, pred_gate_OLS, envelope band lo/hi):
+      r545 t=3993158 pred=3478215 band=[3401887, 3554543]
+      r546 t=13986308 pred=11892201 band=[11624856, 12159546]
+      r547 t=3176189 pred=2778645 band=[2717933, 2839357]
+      r548 t=8821609 pred=7568153 band=[7399530, 7736776]
+      r549 t=3599524 pred=3141532 band=[3072728, 3210336]
+      r550 t=2155235 pred=1899325 band=[1858129, 1940522]
+      r551 t=7430200 pred=6395580 band=[6253554, 6537607]
+      r552 t=4119435 pred=3586083 band=[3507341, 3664825]
+      r553 t=7507355 pred=6460707 band=[6317206, 6604208]
+      r554 t=3314273 pred=2897109 band=[2833758, 2960461]
+      r555 t=8392336 pred=7206812 band=[7046394, 7367229]
+      r556 t=3611663 pred=3151925 band=[3082889, 3220961]
+      r557 t=4412382 pred=3836079 band=[3751737, 3920420]
+      r558 t=5032126 pred=4363919 band=[4267732, 4460107]
+      r559 t=6963484 pred=6001337 band=[5868232, 6134442]
+      r560 t=2611493 pred=2293099 band=[2243181, 2343017]
+      r561 t=3764304 pred=3282554 band=[3210600, 3354508]
+      r562 t=3005519 pred=2632087 band=[2574638, 2689537]
+      r563 t=6221659 pred=5373622 band=[5254697, 5492548]
+      r564 t=1984562 pred=1751631 band=[1713696, 1789565]
+      r565 t=9506700 pred=8144119 band=[7962400, 8325837]
+      r566 t=4427843 pred=3849264 band=[3764626, 3933901]
+      r567 t=9907000 pred=8480274 band=[8290904, 8669644]
+      r568 t=4175831 pred=3634236 band=[3554416, 3714056]
+      r569 t=5943590 pred=5137958 band=[5024348, 5251568]
+      r570 t=4951233 pred=4295098 band=[4200456, 4389739]
+      r571 t=6398159 pred=5523099 band=[5400800, 5645398]
+      r572 t=14975367 pred=12716219 band=[12429968, 13002469]
+      r573 t=4894049 pred=4246434 band=[4152885, 4339982]
+      r575 t=4448695 pred=3867045 band=[3782009, 3952080]
+      r576 t=4806951 pred=4172291 band=[4080407, 4264175]
+      r577 t=4918984 pred=4267655 band=[4173630, 4361680]
+      r578 t=2461184 pred=2163533 band=[2116488, 2210578]
+      r579 t=6725938 pred=5800481 band=[5671916, 5929046]
+      r580 t=2511005 pred=2206495 band=[2158498, 2254493]
+      r581 t=4441189 pred=3860644 band=[3775752, 3945536]
+      r583 t=3337342 pred=2916891 band=[2853099, 2980683]
+      r584 t=8422021 pred=7231810 band=[7070826, 7392795]
+      r586 t=6346379 pred=5479255 band=[5357946, 5600565]
+      r587 t=6339935 pred=5473799 band=[5352612, 5594985]
+      r588 t=4865836 pred=4222420 band=[4129411, 4315429]
+      r589 t=4905955 pred=4256567 band=[4162790, 4350343]
+      r590 t=5382556 pred=4661813 band=[4558926, 4764699]
+      r591 t=9190483 pred=7878376 band=[7702702, 8054050]
+      r592 t=4057030 pred=3532783 band=[3455234, 3610332]
+      r593 t=2847137 pred=2495938 band=[2441516, 2550360]
+      r594 t=7105368 pred=6121242 band=[5985425, 6257060]
+      r595 t=7629026 pred=6563383 band=[6417556, 6709210]
+      r596 t=4804961 pred=4170597 band=[4078751, 4262443]
+      r597 t=15109428 pred=12827824 band=[12539012, 13116637]
+    bootstrap fit-CI (MT seed 110): [249.50M, 250.83M]
+    bootstrap fit-CI (LCG64): [249.52M, 250.80M]
+    bootstrap fit-CI (SplitMix64): [249.53M, 250.79M]
+    fit-LOO (36 refits): [250.03M, 250.38M]
+    totals: OLS 250.19M, TS 250.23M (estimator layer 0.04M)
+    row-residual layer (LOO env 0.0191): all-same-sign worst +/-5.54M; independence proxy +/-0.88M
+    PRE-REGISTERED: expected total 250.2M; envelope band [244.6M, 255.7M]; FALSIFICATION if the decisive-subset total falls outside [239.1M, 261.3M]
+    (score any decisive subset against the per-row table above; a capped/INDET row is excluded from the subset sum, not scored)
+
+[4] 4: 11 rows, sum(thirds) 136.4M
+    per-row table (row, third, pred_gate_OLS, envelope band lo/hi):
+      r598 t=13905266 pred=11824632 band=[11558836, 12090428]
+      r599 t=10396077 pred=8890618 band=[8691899, 9089336]
+      r601 t=7378819 pred=6352202 band=[6211158, 6493246]
+      r608 t=28316904 pred=23746190 band=[23204920, 24287461]  <-- pred > 15M (30M budget pre-reserved)
+      r617 t=18610085 pred=15735608 band=[15379881, 16091336]  <-- pred > 15M (30M budget pre-reserved)
+      r618 t=16663175 pred=14119923 band=[13801411, 14438436]
+      r622 t=13492795 pred=11480611 band=[11222699, 11738522]
+      r635 t=5365966 pred=4647719 band=[4545149, 4750288]
+      r636 t=8543646 pred=7334218 band=[7170908, 7497527]
+      r638 t=8858144 pred=7598890 band=[7429569, 7768211]
+      r649 t=4916116 pred=4265214 band=[4171244, 4359184]
+    bootstrap fit-CI (MT seed 110): [115.40M, 116.54M]
+    bootstrap fit-CI (LCG64): [115.40M, 116.52M]
+    bootstrap fit-CI (SplitMix64): [115.42M, 116.52M]
+    fit-LOO (36 refits): [115.84M, 116.17M]
+    totals: OLS 116.00M, TS 116.04M (estimator layer 0.04M)
+    row-residual layer (LOO env 0.0191): all-same-sign worst +/-2.61M; independence proxy +/-0.89M
+    PRE-REGISTERED: expected total 116.0M; envelope band [113.4M, 118.6M]; FALSIFICATION if the decisive-subset total falls outside [110.8M, 121.2M]
+    (score any decisive subset against the per-row table above; a capped/INDET row is excluded from the subset sum, not scored)
+
+[5] 5: 40 rows, sum(thirds) 282.0M
+    per-row table (row, third, pred_gate_OLS, envelope band lo/hi):
+      r600 t=4851089 pred=4209867 band=[4117140, 4302594]
+      r602 t=8382509 pred=7198535 band=[7038306, 7358765]
+      r603 t=5202274 pred=4508608 band=[4409167, 4608048]
+      r604 t=10981979 pred=9381699 band=[9171781, 9591617]
+      r605 t=3798444 pred=3311757 band=[3239150, 3384363]
+      r606 t=17085569 pred=14470762 band=[14144175, 14797348]
+      r607 t=3785898 pred=3301026 band=[3228659, 3373392]
+      r609 t=6780970 pred=5847025 band=[5717409, 5976642]
+      r610 t=7447525 pred=6410205 band=[6267848, 6552563]
+      r611 t=20139304 pred=17002276 band=[16617318, 17387234]  <-- pred > 15M (30M budget pre-reserved)
+      r612 t=6446495 pred=5564020 band=[5440797, 5687244]
+      r613 t=2052695 pred=1810619 band=[1771382, 1849856]
+      r614 t=4698405 pred=4079854 band=[3990046, 4169663]
+      r615 t=4612745 pred=4006878 band=[3918707, 4095049]
+      r616 t=17520496 pred=14831829 band=[14496929, 15166729]  <-- borderline (LOO-hi > 15M, cap-conditional)
+      r619 t=3510365 pred=3065176 band=[2998076, 3132276]
+      r620 t=4641783 pred=4031619 band=[3942893, 4120346]
+      r621 t=4126945 pred=3592496 band=[3513610, 3671381]
+      r623 t=3846389 pred=3352759 band=[3279236, 3426282]
+      r624 t=2110389 pred=1860540 band=[1820200, 1900879]
+      r625 t=6317095 pred=5454457 band=[5333707, 5575206]
+      r626 t=7749117 pred=6664694 band=[6516571, 6812816]
+      r627 t=4842834 pred=4202840 band=[4110270, 4295409]
+      r628 t=2511005 pred=2206495 band=[2158498, 2254493]
+      r629 t=5964297 pred=5155515 band=[5041508, 5269521]
+      r630 t=7554500 pred=6500495 band=[6356093, 6644898]
+      r631 t=10475381 pred=8957119 band=[8756884, 9157353]
+      r632 t=2519626 pred=2213928 band=[2165766, 2262090]
+      r633 t=6231823 pred=5382232 band=[5263113, 5501352]
+      r634 t=8342021 pred=7164435 band=[7004980, 7323891]
+      r637 t=5886940 pred=5089921 band=[4977393, 5202448]
+      r639 t=13211144 pred=11245580 band=[10993052, 11498108]
+      r640 t=4807611 pred=4172853 band=[4080957, 4264749]
+      r641 t=4902270 pred=4253430 band=[4159725, 4347136]
+      r642 t=4757422 pred=4130118 band=[4039181, 4221055]
+      r643 t=6401532 pred=5525955 band=[5403591, 5648319]
+      r644 t=17463843 pred=14784807 band=[14450990, 15118624]  <-- borderline (LOO-hi > 15M, cap-conditional)
+      r645 t=4589571 pred=3987131 band=[3899402, 4074859]
+      r646 t=3627942 pred=3165861 band=[3096514, 3235209]
+      r647 t=11823689 pred=10086288 band=[9860281, 10312295]
+    bootstrap fit-CI (MT seed 110): [241.35M, 242.94M]
+    bootstrap fit-CI (LCG64): [241.35M, 242.92M]
+    bootstrap fit-CI (SplitMix64): [241.36M, 242.92M]
+    fit-LOO (36 refits): [241.98M, 242.41M]
+    totals: OLS 242.18M, TS 242.24M (estimator layer 0.06M)
+    row-residual layer (LOO env 0.0191): all-same-sign worst +/-5.39M; independence proxy +/-1.01M
+    PRE-REGISTERED: expected total 242.2M; envelope band [236.8M, 247.6M]; FALSIFICATION if the decisive-subset total falls outside [231.4M, 253.0M]
+    (score any decisive subset against the per-row table above; a capped/INDET row is excluded from the subset sum, not scored)
+
+[6] fresh 648/650 (no premeasure): heuristic third 6780970 -> ledger pred 5847025 each; per-row scoring uses the 108th's published 14103 class-history band (point 6.32M, q10-q90 [3.63M, 17.09M]); no total pre-registration because the thirds are heuristic, not measured
+[7] negative controls A (tampered r580 third -> per-row ledger anchor), B (tampered manifest legal -> 4-artifact cross-check), C (largest-row third x3 -> total outside the falsification band) all fire; small-row tampering is the per-row anchor's layer, wholesale/large-row tampering the total's layer
+
+FAILURES: 0
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. The pre-registrations above are
+falsifiable planning predictions only; they are not evidence about any
+verdict, and no measurement has been made on this host.

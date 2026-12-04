@@ -1,0 +1,132 @@
+=== n11 112th host audit log, kit 2 (audit-only) ===
+Date: 2026-12-04. Host: 112th long-term-lane execution, second
+kit of the session. Audit-only (no compiler toolchain, no git
+binary, direct network 403, python3 only, GitHub via the
+connector API). No measurements; everything below is
+machine-verified arithmetic on published bytes only.
+Session-start HEAD: cc205fd2; kit 1 of this session published at
+c50cb407 (111th second-host verification + RNG-algorithm
+robustness). No n11-lane movement between kit 1 and kit 2 was
+possible except by this session's own kit 1 push; the per-file
+blob verification below is the stronger guarantee.
+
+--- Section A: input integrity (git blob sha1 verified) ---
+16 checks. The shared inputs are exactly the 111th kit's
+fetch-back list (already second-host verified this session in
+kit 1, 29/29 at HEAD cc205fd2). Newly registered this host and
+verified against the ledger/worklist cross-checks:
+  manifest-13758 (50 rows)  git blob sha1 8007ff53ed1cf1d94118d171a9f7e9cc17cfb68b
+  manifest-14103 (53 rows: 51 measured + fresh 648/650)
+                           git blob sha1 5f47107319d595a7ffae0db75ef27f9661efbdb1
+  notes-14103 (53 lines, 51 with verdict=)
+                           git blob sha1 6fc377264e4ef59357f71e478e6c165f2955de40
+  r580.input.csv = r628.input.csv (shared blob)
+                           git blob sha1 bfaa04c56257e881179d1fe08bbbcbe27ca2925a
+All 16/16 exact.
+
+--- Section B: row-set anchoring across four artifacts ---
+13758 battery 50 rows and 14103 measured 51 rows agree on
+keys, legal conditions and basis across the input manifest, the
+ledger, the premeasure CSV and the worklist facts: 0 mismatches.
+r580/r628 input CSVs spot-checked (sha256 + keys + legal).
+notes-14103 matches the premeasure CSV on all 51 verdict rows
+(the two fresh rows 648/650 carry no premeasure, by design).
+The 606-cell ledger anchor and the 101-cell pred_gate anchor
+re-verified exactly, as in kits 108-111.
+
+--- Section C: model rebuild ---
+36 clean pairs; OLS 1.1229/-0.01657; Theil-Sen 1.1195/-0.01634
+(published median convention: average of the two middle
+intercepts); LOO envelope 0.0191. All reproduce the published
+values (this is the 6th structural rebuild in the chain; the
+script re-derives them from raws, not from the published text).
+
+--- Section D: pre-registrations (planning predictions) ---
+Per set: expected total under OLS and Theil-Sen; bootstrap
+fit-CI under three RNG algorithms (MT seed 110, hand-rolled
+LCG64, SplitMix64; 2000 trials each - inheriting kit 1's
+RNG-algorithm robustness layer); fit-LOO (36 refits);
+all-same-sign row-residual worst case (LOO envelope 0.0191 x
+sum thirds); estimator layer (OLS vs TS). Envelope band =
+point +/- row-residual worst case; falsification threshold =
+point +/- 2 x row-residual envelope x sum(thirds).
+
+  13758 battery 50 rows: OLS 250.19M / TS 250.23M;
+    fit-CI [249.50M, 250.83M] (MT) / [249.52M, 250.80M] (LCG64)
+    / [249.53M, 250.79M] (SplitMix64); fit-LOO [250.03M,
+    250.38M]; worst +/-5.54M; band [244.6M, 255.7M];
+    FALSIFICATION outside [239.1M, 261.3M].
+  14103 WIN 11 rows: OLS 116.00M / TS 116.04M; fit-CI [115.40M,
+    116.54M] (MT) / [115.40M, 116.52M] (LCG64) / [115.42M,
+    116.52M] (SplitMix64); fit-LOO [115.84M, 116.17M]; worst
+    +/-2.61M; band [113.4M, 118.6M]; FALSIFICATION outside
+    [110.8M, 121.2M]. 30M pre-reserved: r608 pred 23.75M, r617
+    pred 15.74M.
+  14103 LOSS 40 rows: OLS 242.18M / TS 242.24M; fit-CI [241.35M,
+    242.94M] (MT) / [241.35M, 242.92M] (LCG64) / [241.36M,
+    242.92M] (SplitMix64); fit-LOO [241.98M, 242.41M]; worst
+    +/-5.39M; band [236.8M, 247.6M]; FALSIFICATION outside
+    [231.4M, 253.0M]. 30M pre-reserved: r611 pred 17.00M;
+    cap-conditional: r616/r644 (point < 15M, LOO-hi > 15M).
+  Fresh 648/650: heuristic third 6780970 -> ledger pred
+    5,847,025 each; per-row scoring via the 108th's published
+    14103 class-history band (point 6.32M, q10-q90 [3.63M,
+    17.09M]); NO total pre-registration (thirds heuristic).
+
+Full per-row tables (third, pred_gate_OLS, per-row band) are
+published in the output for all 101 rows, so any decisive
+subset can be scored post hoc; a capped/INDET row is excluded
+from a subset sum, not scored.
+
+--- Section E: negative controls ---
+A: tampered r580 third -> caught by the per-row ledger anchor.
+B: tampered manifest legal -> caught by the 4-artifact
+   cross-check.
+C: largest battery row's third x3 -> total moves outside the
+   pre-registered falsification band.
+All fire. Layering honest: small-row tampering is the per-row
+anchor's layer; wholesale/large-row tampering the total's
+layer. (An earlier draft of control C tampered a SMALL row
+(r545) and correctly did NOT fire - a single small-row error
+is inside the total's threshold by design; that is the per-row
+anchor's job. The control was retargeted to the largest row,
+and the layering is stated in the output rather than hidden.)
+
+--- Section F: draft bugs caught by the kit's own checks ---
+The first run of this host's script reported FAILURES: 3, all
+in the draft script's own conventions, none in the published
+chain:
+  1. TS intercept used the upper-middle intercept
+     (ints[len//2]) instead of the published average-of-middle-
+     two convention (med()); the [1] check against the published
+     TS intercept 1.1195 caught it.
+  2. The notes-14103 parser expected lines to start with "r";
+     the file's lines start with the bare row number
+     ("598 verdict=..."), so 0 of 51 rows parsed and the
+     notes-vs-premeasure check caught it.
+  3. The bootstrap loop unpacked ols() as (slope, intercept)
+     instead of (intercept, slope), inflating the fit-CI to
+     ~20x the point ([4923M, 5294M] vs 250M); the gross
+     sanity band on the fit-CI caught it.
+All three were fixed and the fixed script reproduces the
+pre-computed pre-registration numbers exactly. Recorded
+honestly: the kit's own negative checks caught its own draft
+bugs before anything was published - which is the point of the
+check discipline.
+
+--- Section G: result ---
+FAILURES: 0 in every section. Two consecutive runs of the fixed
+script are byte-identical (determinism; all randomness seeded or
+hand-rolled deterministic).
+Script: gate-battery-preregistration-one-hundred-twelfth-host.py
+  md5 eff0d904397e1712a8b2b32ad84b3b7c
+Output: gate-battery-preregistration.txt (150 lines)
+  md5 5ede1d61566025a347c6f9af81952ba5
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. The pre-registrations above
+are falsifiable planning predictions only; they are not evidence about
+any verdict, and no measurement has been made on this host.
