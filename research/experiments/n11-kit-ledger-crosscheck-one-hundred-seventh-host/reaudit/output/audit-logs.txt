@@ -97,3 +97,40 @@ FAILURES: 0 in every section.
 Standard 11x11 empty board: UNKNOWN. All rows adoption-pending;
 no verdict consumed; WIN/LOSS adjudication belongs to the chain
 owner; nodes/wall_s are df-pn bookkeeping.
+
+--- Section F (addendum): fourth/third-host re-runs of the 104th/105th
+scripts, same session, freshly fetched inputs ---
+
+The six input files not already verified in Section A were fetched
+from their own publication commits (full_patch reconstruction, git
+blob sha1 verified against the 106th's published audit log):
+
+  faa9a07e  r97/gate-raws-r492-519-580.txt   (53adea65)
+  dde524ef  r97/premeasure-14103-raws.txt    (53adea65)
+  c914f781  r97b/gate-raws-520-528.txt       (870f1702, file is on
+             page 2 of that commit's file list - 96 files total)
+  0e3c9522  wr/gate-raws-574-582-585.txt     (c5fd7cbb)
+  76ad395f  wr/calibration-k18-gate.txt      (c5fd7cbb)
+  c3b71dd1  pm96/raw-passA-13758.txt         (a775e2ae)
+
+All 6/6 MATCH. The 104th script's current (fixup) version was
+re-derived by applying commit c1ba07db's diff to the fe02f056
+version: blob 8803d073, matching the 106th's record.
+
+Unchanged re-runs against the blob-verified tree:
+
+  1. gate-cost-preview-one-hundred-fourth-host.py (blob 8803d073):
+     output byte-identical (diff empty) to the published
+     gate-cost-preview.txt (blob 666bd29b). The 104th's preview is
+     now FOURTH-host-verified (104th -> 105th -> 106th -> 107th).
+  2. independent-gate-cost-verification-one-hundred-fifth-host.py
+     (blob 873f39f7): output byte-identical to the published
+     independent-verification.txt (blob df39fe21). FAILURES: 0.
+     The 105th's verifier is now THIRD-host-verified.
+  3. throughput-magnitude-addendum-one-hundred-fifth-host.py
+     (blob d4dd6f19): output byte-identical to the published
+     throughput-magnitude-addendum.txt (blob c1ac16d6).
+     FAILURES: 0. The 105th's addendum is now THIRD-host-verified.
+
+FAILURES: 0 in Section F as well. Standard 11x11 empty board:
+UNKNOWN. All rows adoption-pending; no verdict consumed.

@@ -81,3 +81,27 @@ bookkeeping.**
    616/644 run at 15M first, escalate only on cap)
 4. 14103 LOSS + fresh 648/650
 5. 16513 rows 651-703 (kit verified this host)
+
+## Addendum (same session): fourth/third-host re-runs of the 104th/105th scripts
+
+The six gate-raws/calibration/premeasure-raws inputs not already in
+this host's Section A were fetched from their own publication
+commits and blob-verified against the 106th's audit log (6/6
+match; `gate-raws-520-528.txt` lives on page 2 of its commit's
+96-file list). The 104th script's current (fixup, `8803d073`)
+version was re-derived by applying `c1ba07db` to the `fe02f056`
+version. Unchanged re-runs against the blob-verified tree:
+
+- `gate-cost-preview-one-hundred-fourth-host.py`: byte-identical to
+  the published `gate-cost-preview.txt` (`666bd29b`) - the 104th's
+  preview is now **fourth-host-verified** (104 -> 105 -> 106 -> 107).
+- `independent-gate-cost-verification-one-hundred-fifth-host.py`:
+  byte-identical to the published output (`df39fe21`), FAILURES: 0 -
+  the 105th's verifier is now **third-host-verified**.
+- `throughput-magnitude-addendum-one-hundred-fifth-host.py`:
+  byte-identical to the published output (`c1ac16d6`), FAILURES: 0 -
+  the 105th's addendum is now **third-host-verified**.
+
+Rerun outputs are kept under `reaudit/output/rerun-*.txt`; the
+audit-log addendum is Section F of `reaudit/output/audit-logs.txt`.
+Nothing about the 11x11 verdict changes: **UNKNOWN**.

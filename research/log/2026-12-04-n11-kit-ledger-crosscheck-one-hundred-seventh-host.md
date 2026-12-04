@@ -60,3 +60,22 @@ df-pn bookkeeping。次候補（測定host待ち・run order不変）: ①529-54
 （12643完走）②13758 gate battery 50行（r580が決定性checkpoint）③14103
 WIN 11行（30Mは608/611/617に事前確保・616/644は15Mで走らせcap時のみ昇格）
 ④14103 LOSS+fresh 648/650⑤16513 651-703。
+
+## 追記（同セッション）: 104/105番scriptの4ホスト目/3ホスト目再実行
+
+Section Aに無い6入力（gate-raws 3種・calibration-k18-gate・
+premeasure-14103-raws・raw-passA-13758）を各自の出版コミットから
+再構成し106番audit-logのblob shaと照合（6/6一致。ただし
+gate-raws-520-528.txtは870f1702の96ファイル中2ページ目にあった）。
+104番script現行版（fixup 8803d073）はfe02f056版にc1ba07dbの差分を
+適用して再導出。再実行3本:
+
+- 104番 `gate-cost-preview`: 出版出力（666bd29b）とbyte-identical。
+  **4ホスト目検証**（104→105→106→107）。
+- 105番 `independent-gate-cost-verification`: 出版出力（df39fe21）と
+  byte-identical・FAILURES: 0。**3ホスト目検証**。
+- 105番 `throughput-magnitude-addendum`: 出版出力（c1ac16d6）と
+  byte-identical・FAILURES: 0。**3ホスト目検証**。
+
+エピステミック状態は不変: 標準11×11空盤はUNKNOWN・verdict不消費・
+全行adoption-pending。
