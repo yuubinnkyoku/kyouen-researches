@@ -1,0 +1,38 @@
+[0] kit identity: 110th script md5 70bd301e, output md5 bcf52502 (README claims match)
+[1] k18 closure re-derived: third 3206199 pair clean (96th, 93rd agrees); gate 2794769 4/4 node-exact (4 raws agree)
+[2] rebuild: 36 clean pairs, covariance OLS 1.1229 -0.01657, LOO env 0.0191;
+    ledger anchor 606 cells exact; ledger third column == primary dataset on all 101 MEASURED_THIRD rows
+[3] Theil-Sen 1.1195 -0.01634 (statistics.median); leave-two-out envelope 0.0197
+[4] seed-110 pairs bootstrap reproduced exactly: a in [1.0831, 1.1649], b in [-0.01938, -0.01390]
+[4b] RNG robustness (new): seed/method sweep, conclusions unchanged
+    seed 110/per-trial: TS-in-CI True, q05(608/611/617) 23.57/16.90/15.64M, q95(616/644) 14.91/14.86M, battery q95 12.890M, total CI [321.9M, 324.1M] -> OK
+    seed 111/per-trial: TS-in-CI True, q05(608/611/617) 23.57/16.90/15.64M, q95(616/644) 14.91/14.86M, battery q95 12.890M, total CI [321.9M, 324.1M] -> OK
+    seed 202/per-trial: TS-in-CI True, q05(608/611/617) 23.56/16.89/15.64M, q95(616/644) 14.91/14.86M, battery q95 12.889M, total CI [321.9M, 324.1M] -> OK
+    seed 303/choices: TS-in-CI True, q05(608/611/617) 23.58/16.90/15.65M, q95(616/644) 14.91/14.87M, battery q95 12.893M, total CI [322.0M, 324.1M] -> OK
+    seed 111/choices: TS-in-CI True, q05(608/611/617) 23.57/16.89/15.64M, q95(616/644) 14.91/14.86M, battery q95 12.890M, total CI [321.9M, 324.1M] -> OK
+    (the 110th's seed-110 conclusions hold under 4 further seed/method combos)
+[5] decision stability recomputed:
+    r608: OLS 23.75M TS 23.76M TS-LOO-lo 23.22M boot q05 23.57M -> robust 30M STABLE
+    r611: OLS 17.00M TS 17.01M TS-LOO-lo 16.63M boot q05 16.90M -> robust 30M STABLE
+    r617: OLS 15.74M TS 15.74M TS-LOO-lo 15.39M boot q05 15.64M -> robust 30M STABLE
+    r616: OLS 14.83M TS 14.84M TS-LOO-hi 15.17M boot-fit q95 14.91M -> borderline RETAINED (point<15M, LOO-hi>15M)
+    r644: OLS 14.78M TS 14.79M TS-LOO-hi 15.13M boot-fit q95 14.86M -> borderline RETAINED (point<15M, LOO-hi>15M)
+    13758 battery: OLS max 12.83M, TS max 12.83M, TS LOO-hi 13.12M, boot q95 12.89M
+    16513 battery total: OLS 323M, TS 323M, bootstrap fit-CI [322M, 324M] vs pre-registered [264M, 414M]
+[5c] pool-LOO sensitivity (new): removing any single pool row moves the 16513 total by at most 6.68M (2.068%);
+     range [316.4M, 324.7M] vs point 323.1M and fit-CI [321.9M, 324.1M]; single-row pool sensitivity is ~6x the bootstrap fit-CI half-width
+     fit-LOO (36 refits) total range [322.8M, 323.4M]; all four uncertainty layers (bootstrap CI, estimator choice, fit-LOO, pool-LOO) stay inside the pre-registered [264M, 414M]
+[5b] legal-conditioned model: OLS 10.1246 0.06146 lc80 0.849 (index convention; interpolated 0.842);
+    TS 10.3868 0.05734 (published even-style intercept; standard median 10.4341);
+    max lc shift 0.129 / 0.082 = 15% / 10% of the lc80 band under the two conventions -> the scoring band absorbs the estimator systematic either way
+[6] negative controls A/B/C re-fired on this host's verifiers; D (tampered addendum lc point, new) fires too
+
+FAILURES: 0
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. The robustness results above qualify
+the published planning predictions only; they are not evidence about any
+verdict.

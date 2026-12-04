@@ -1,0 +1,143 @@
+=== n11 111th host audit log (audit-only) ===
+Date: 2026-12-04. Host: 111th long-term-lane execution, audit-only
+(no compiler toolchain, no git binary, direct network 403, python3
+only, GitHub via the connector API). No measurements; everything
+below is machine-verified arithmetic on published bytes only.
+Session-start HEAD: 79442d8b (K1651 theorem C, geometry/ovoid lane).
+The eight commits between the 110th publication (52b64102) and
+session start (e39bd9f7, bfaace27, 6ceef9cb, e09b6249, e5c93ff7,
+5ffb1ef1, 5459e20b, 79442d8b) are all geometry/ovoid-lane work
+(K1649/K1650/K1651, Singer probes, local search). ZERO n11-lane
+paths moved; the per-file blob verification below is the stronger
+guarantee and confirms it.
+
+--- Section A: fetch-back record (git blob sha1 verified) ---
+29 files fetched from main via the connector API and written locally
+through the connector's file bridge (the same 29 entries listed in
+the 110th's published fetch-back record, which that log counts as
+"27 files" - 26 unique blobs: k18cal.pp1/pp3/pp4 share one blob and
+r580.input.csv/r628.input.csv share another; every listed sha is
+identical, so the count wording is bookkeeping only). Every file's
+git blob sha1 was computed locally (printf "blob <size>\0" |
+cat - file | sha1sum) and matches the 110th's published audit log:
+26/26 unique shas MATCH, 29/29 files identical.
+
+  3448e3d34ef5c5a02884573d20b2e13ca8133f70  r519end/output/gate-segment-492-519-plus-580-ninetyfifth-host.csv
+  16e69956611d7cec62d5db7ca108ff554acc5d55  r519end/output/third-30m-reruns-deferred-rows.txt
+  819dd3c32c0d74781be54e0b2f2f04f0168f904e  r519end/output/premeasure-14103-598-649-ninetysixth-host.csv
+  dd1e95c50d4cec8a190a99c521c0742b6ba876f0  r519end/output/premeasure-12643-492-529-recovered.csv
+  f1c972a5dc45874f7ac4ba34fe1f7df1d5abca14  r528end/output/results-class12643-520-528.csv
+  02f08f9446017248b204837f6f90a559f7544cca  r528end/output/worklist-facts-492-703-r528end.csv
+  81c9df104a2c9351e37382036689fe61ffe0b291  winrows/output/results-class13758-winrows-574-582-585.csv
+  cbc68cfc801e820471798162faefaf28407e6c43  premeasure-96th/output/results-class13758-rows545-597.csv
+  9150f5f7a04b04a3d0a3676b252d284b74bd4851  premeasure-96th/output/calibration-k18.txt
+  ed39266b73b8598cce75425df3d5712196784fe6  premeasure-93rd/output/calibration-k18.txt
+  76ad395fab89914179fd5598de7db4f417d7f31b  winrows/output/calibration-k18-gate.txt
+  e26d52c2cb2feb5396cfd6821e8f859acd1264fd  winrows/output/k18cal.pp1.out (= pp3 = pp4)
+  5c474bc2f56c7bf4b49b695583b9e2c35c7cc7b1  winrows/output/k18cal.pp2.out
+  cda43892177ef5eba36268f2b20559fd376079ba  winrows/output/gate-batch.log
+  cb833b56b70c55f81779128d77ccb1051f961483  99th/output/frontier-inputs-529-703.csv
+  693d2b4831e82345c2d0b0cc257f4251643bcb2a  106th/reaudit/output/prediction-ledger-529-703.csv
+  30c296ca0c267ddfef3b7fb4bc4d2e694b4eeb58  106th/reaudit/output/ledger-report.txt
+  f729998b51f03bb5f30b8cf96db67542e2866d67  106th/reaudit/scripts/backlog-prediction-ledger-one-hundred-sixth-host.py
+  bfaa04c56257e881179d1fe08bbbcbe27ca2925a  102nd/input/13758-loss-gate-battery/r580.input.csv (= r628.input.csv)
+  291f9f62a203064119612f81edf30a39385ff3e0  108th/reaudit/scripts/class-transfer-holdout-one-hundred-eighth-host.py
+  7514fbebb9f6ea47d823a00152087fdb52b1b600  108th/reaudit/output/transfer-holdout-report.txt
+  f9bc50f0ff7694b40c3eb34c9206c1efa3941514  108th/reaudit/output/prediction-addendum-529-703.csv
+  12d3477151ef15ca8a4f2f6bd902197441694bce  108th/reaudit/output/audit-logs.txt
+  f3f2f22e894234f09d763867eafdce163294680d  109th/scripts/independent-recheck-one-hundred-ninth-host.py
+  e386f5e1c57ed3117d0cd76819ebda66f0d6fb7e  109th/output/independent-recheck-report.txt
+  7d41b3f67b2abae29480b131e554f71dcf8f66c0  109th/output/audit-logs.txt
+
+Plus the 110th kit's own 4 published files, fetched at HEAD and
+md5-verified against the 110th README's claims:
+  scripts/ratio-estimator-robustness-one-hundred-tenth-host.py
+    md5 70bd301e0acdf796e558635e2ab876a0 (matches README)
+  output/ratio-estimator-robustness.txt
+    md5 bcf525023fc8ff0eb7a710f7138b301e (matches README)
+  output/audit-logs.txt, README.md (fetched for context)
+
+--- Section B: second-host unchanged re-run of the 110th kit ---
+Script git blob sha1 fc9c4ccbbc5837b60aabb988da36180f8c41afe7 (md5
+70bd301e0acdf796e558635e2ab876a0, matching the 110th README), run
+UNMODIFIED twice against the blob-verified tree:
+
+  - run 1 stdout: byte-identical (cmp) to the published
+    ratio-estimator-robustness.txt; md5
+    bcf525023fc8ff0eb7a710f7138b301e reproduced. FAILURES: 0, exit 0.
+  - run 2 stdout: byte-identical to run 1 (determinism).
+The 110th kit is now SECOND-HOST-verified (110th -> 111th).
+
+--- Section C: independent structural reverification (new) ---
+Script: estimator-rng-robustness-one-hundred-eleventh-host.py
+(md5 3bfc519a817cb0b0f7675a7dfcbcc8d7). Structurally different from
+the 110th on every axis: manual line-splitting CSV parser instead of
+csv.DictReader; centered-covariance OLS (4th structural variant in
+the chain after the 106th centered-sum, 109th Pearson, 110th normal
+equations); statistics.median instead of hand-indexed medians; a
+flat pre-generated 72000-draw stream instead of per-trial draws; a
+floor/ceil quantile interpolator instead of the i/j/w form. Every
+number printed in the 110th's published output is re-derived and
+compared against the published text itself (parsed with regex, not
+hardcoded):
+
+  - k18 closure facts re-derived from the raws (3206199 pair clean,
+    93rd agrees; 2794769 4/4 node-exact, 4 raws agree).
+  - 36 clean pairs; OLS 1.1229/-0.01657; LOO envelope 0.0191;
+    606-cell ledger anchor exact; NEW cross-check: the ledger's own
+    third column equals the primary dataset on all 101
+    MEASURED_THIRD rows.
+  - Theil-Sen 1.1195/-0.01634; leave-two-out envelope 0.0197.
+  - seed-110 pairs bootstrap CI endpoints reproduced exactly:
+    a in [1.0831, 1.1649], b in [-0.01938, -0.01390]; per-row
+    q05/q95 (23.57/16.90/15.64M and 14.91/14.86M), battery q95
+    12.89M, total fit-CI [322M, 324M] all reproduce.
+  - decision stability rows reproduce; 13758 battery max 12.83M /
+    TS LOO-hi 13.12M; 16513 total 323M inside [264M, 414M].
+  - legal-conditioned model: OLS 10.1246/0.06146, lc80 0.849, TS
+    10.3868/0.05734, max shift 0.129 - all reproduce under the
+    110th's own conventions (see Section D note), and the <=25%
+    conclusion also holds under the standard-median convention.
+
+--- Section D: new layers this host adds ---
+1. RNG ROBUSTNESS. The 110th bootstrap used one seed (110) and one
+   resampling primitive. Re-run under seeds 110/111/202 (randrange)
+   and 303/111 (random.choices): every decision-relevant conclusion
+   is unchanged (TS inside the fit CI; 608/611/617 q05 > 15M;
+   616/644 q95 < 15M; battery q95 < 15M; total CI inside
+   [264M, 414M]). The 110th's conclusions are not seed artifacts.
+2. POOL-LOO SENSITIVITY of the 16513 battery total: removing any
+   single pool row moves the total by at most 6.68M (2.068%), range
+   [316.4M, 324.7M] - about 6x the bootstrap fit-CI half-width, so
+   the pool-composition sensitivity dominates the fit-parameter
+   uncertainty but stays far inside the pre-registered band. A
+   single mis-transcribed expansion cannot silently move the
+   prediction near the 414M falsification threshold.
+3. FIT-LOO TOTAL RANGE: 36 leave-one-pair-out refits give
+   [322.8M, 323.4M]. All four uncertainty layers (bootstrap CI,
+   estimator choice, fit-LOO, pool-LOO) stay inside [264M, 414M].
+4. CONVENTION NOTE (recorded honestly): the 110th's lc80 uses the
+   index convention sorted(res)[int(0.8*n)] (0.849; the interpolated
+   0.80 quantile is 0.842), and its lc Theil-Sen intercept averages
+   the middle two of 37 order statistics (10.3868; the standard
+   median is 10.4341). Both published numbers reproduce exactly
+   under their own conventions, and the scoring conclusion (TS shift
+   <= 25% of the lc80 band) holds under both conventions
+   (15% / 10%). No published decision changes.
+5. NEGATIVE CONTROLS: A (tampered k18 gate pass), B (tampered
+   ledger r608 third), C (tampered pool median) re-fire on this
+   host's own verifiers; D (NEW: tampered addendum lc point) is
+   caught by the lc anchor.
+
+--- Section E: result ---
+FAILURES: 0 in every section. Two consecutive runs of this host's
+script are byte-identical (determinism; all randomness is seeded).
+output/estimator-rng-robustness.txt md5 8aadadbd457ab00ae991a4f0d3790b33
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. The robustness results above
+qualify the published planning predictions only; they are not evidence
+about any verdict.
