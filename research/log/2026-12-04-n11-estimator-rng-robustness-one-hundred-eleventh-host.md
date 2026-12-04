@@ -28,6 +28,16 @@ bookkeeping.**
    both byte-identical; deterministic. Chain: 106th -> 107th ->
    108th -> 110th -> 111th. The ledger is the scoring instrument
    for the next measurement host.
+1c. **109th kit third-host and 108th kit fourth-host verified**
+   (same-session addendum 2): 109th script blob `f3f2f22e` re-run
+   UNCHANGED twice, report md5 `a47e763b` byte-identical,
+   deterministic (chain 109th -> 110th -> 111th); 108th script
+   blob `291f9f62` re-run UNCHANGED twice, report and regenerated
+   addendum md5 `76f83610` both byte-identical, deterministic
+   (chain 108th -> 109th -> 110th -> 111th). The whole
+   pre-measurement instrument stack is multi-host verified:
+   ledger 5 hosts, 108th kit 4 hosts, 109th kit 3 hosts, 110th
+   kit 2 hosts.
 2. **Independent structural reverification of every 110th number**,
    published as
    `research/experiments/n11-estimator-rng-robustness-one-hundred-eleventh-host/`:

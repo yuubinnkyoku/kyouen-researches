@@ -29,6 +29,17 @@ bookkeeping.**
    a row. The ledger - the scoring instrument for the next measurement
    host - is now fifth-host-verified (106th -> 107th -> 108th -> 110th
    -> 111th).
+1c. **Third/fourth-host verification of the 109th and 108th kits**
+   (same-session addendum 2). The 109th script (blob `f3f2f22e`)
+   re-run UNCHANGED reproduces `independent-recheck-report.txt`
+   (md5 `a47e763b...`) byte-for-byte, twice; the 108th script
+   (blob `291f9f62`) reproduces both `transfer-holdout-report.txt`
+   and the regenerated `prediction-addendum-529-703.csv` (md5
+   `76f83610...`) byte-for-byte, twice. Chains: 109th -> 110th ->
+   111th (third-host) and 108th -> 109th -> 110th -> 111th
+   (fourth-host). The whole pre-measurement instrument stack is now
+   multi-host verified: ledger 5 hosts, 108th kit 4 hosts, 109th kit
+   3 hosts, 110th kit 2 hosts.
 2. **Independent structural reverification of every 110th number**
    (new). A structurally different reimplementation (manual CSV
    parsing; centered-covariance OLS, the 4th structural variant in

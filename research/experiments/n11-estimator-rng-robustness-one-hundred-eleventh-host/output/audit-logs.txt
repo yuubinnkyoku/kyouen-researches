@@ -86,6 +86,32 @@ The 106th ledger script is now FIFTH-HOST verified (106th -> 107th
 -> 108th -> 110th -> 111th). The published CSV was restored after
 the runs (md5 re-verified).
 
+--- Section B3: third/fourth-host unchanged re-runs of the 109th and
+108th kits (same-session addendum 2) ---
+109th kit (script blob f3f2f22e), run UNMODIFIED twice:
+
+  - run 1 stdout: byte-identical (diff empty) to the published
+    independent-recheck-report.txt; md5
+    a47e763b8a36fcdf44419afd44950e4e reproduced. FAILURES: 0.
+  - run 2: byte-identical to run 1 (determinism).
+The 109th kit is now THIRD-HOST verified (109th -> 110th -> 111th).
+
+108th kit (script blob 291f9f62), run UNMODIFIED twice (published
+addendum backed up before each run; the script writes to
+../output/):
+
+  - run 1 stdout: byte-identical (diff empty) to the published
+    transfer-holdout-report.txt.
+  - run 1 regenerated addendum: byte-identical (cmp) to the
+    published prediction-addendum-529-703.csv; md5
+    76f8361071de8c5fc640cb11b42bf0f0 reproduced.
+  - run 2: byte-identical to run 1 on both artifacts
+    (determinism). FAILURES: 0 both runs.
+The 108th kit is now FOURTH-HOST verified (108th -> 109th -> 110th
+-> 111th). After this session the whole pre-measurement instrument
+stack is multi-host verified: ledger 5 hosts, 108th kit 4 hosts,
+109th kit 3 hosts, 110th kit 2 hosts.
+
 --- Section C: independent structural reverification (new) ---
 Script: estimator-rng-robustness-one-hundred-eleventh-host.py
 (md5 3bfc519a817cb0b0f7675a7dfcbcc8d7). Structurally different from
