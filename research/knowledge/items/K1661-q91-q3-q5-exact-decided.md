@@ -31,9 +31,12 @@ artifacts:
 - path: research/experiments/w37-3ovoid-search-20261205/verify.py
   role: verifier
   note: "解の独立検算（0/1・全直線荷重・(q+1)x−m·1 の固有ベクトル性・p^⊥ 交点数）と、UNSAT 側の独立な完全全列挙（伝播も枝刈りもしない再帰）。python verify.py で exit 0"
-- path: research/experiments/w37-3ovoid-search-20261205/output/
-  role: data
-  note: "各 (q,m,method) の JSON。解ベクトル・ノード数・壁時計・全列挙の被覆数を含む"
+- path: research/experiments/w37-3ovoid-search-20261205/output/q3_m3_brute.json
+  role: certificate
+  note: "q=3 の UNSAT の一次記録：4^10 の全横断を尽くして解 0 個（examined = transversals = 1,048,576、complete = true）。同じディレクトリの q3_m1_brute.json / q3_m3_ilp.json / q3_m3_dfs.json も同じ結論、q3_m2_brute.json は 432 個の陽性対照"
+- path: research/experiments/w37-3ovoid-search-20261205/output/q5_m3_ilp.json
+  role: certificate
+  note: "q=5, m=3 の 78 点解（ILP、1.9 s、1 ノード、gap 0）。DFS の独立解は q5_m3_dfs.json、q=7 の実測は q7_m3_ilp.json / q7_m3_dfs.json / q7_m4_ilp.json"
 scope: "q = 3 と q = 5 の W(3,q) の m-ovoid（m = 1..q）。q=3 は完全全列挙なので UNSAT は証明。q=5 は SAT 側が構成的（明示解）、UNSAT 側は ILP の infeasible 報告。q=7, m=3 は未決（実測は本文）。"
 evidence: |
   記号：Ω（v=(q+1)(q²+1) 点）、等方直線 L=v 本、m-ovoid は A x = m·1。
