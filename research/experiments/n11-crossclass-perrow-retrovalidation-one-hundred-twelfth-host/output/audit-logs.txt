@@ -1,0 +1,112 @@
+=== n11 112th host audit log, kit 6 (audit-only) ===
+Date: 2026-12-04. Host: 112th long-term-lane execution, sixth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic
+on published bytes only. Session-start HEAD: cc205fd2; kit 1 at
+c50cb407; kit 2 at d89bd1df; kit 3 at 8a84804f; kit 4 at c0a4fab8;
+kit 5 at 8349f710. Kit 6 touched no n11-lane file outside its own
+directory.
+
+--- Section A: input integrity (git blob sha1 verified) ---
+8 checks, all exact (same input set as kits 3-5, itself a subset
+of the 111th fetch-back list; the recovered premeasure sha
+dd1e95c5... was connector-corroborated by kit 3):
+  gate-segment-492-519-plus-580 (95th)   3448e3d3...
+  third-30m-reruns-deferred-rows (97th)  16e69956...
+  results-class12643-520-528 (97th)     f1c972a5...
+  results-class13758-winrows (97th)      81c9df10...
+  calibration-k18.txt (96th)             9150f5f7...
+  calibration-k18.txt (93rd)             ed39266b...
+  calibration-k18-gate.txt (97th)        76ad395f...
+  premeasure-12643-492-529-recovered     dd1e95c5...
+
+--- Section B: instrument rebuilds ---
+Full instrument: 36 clean pairs; OLS 1.1229/-0.01657 and LOO
+envelope 0.0191 reproduced from raws. k18 closure re-verified
+(third pair 3206199 clean, gate replay 4/4 node-exact 2794769).
+The 5 deferred 30M rerun rows are A/B node-identical.
+History-only instrument (identical to kit 5): the 95th-wave 12643
+clean pairs only, 23 pairs (rows 492-519 with third < 15M; the k18
+calibration pair, r580 and the winrows are excluded - they are not
+95th-wave 12643 rows). OLS 1.1385 -0.01759; envelope_h 0.0192.
+
+--- Section C: the four 13758-class test rows ---
+Pool membership was machine-checked first: the 36-pair model pool
+contains r580 (third 2,511,005 < 15M) and the winrows r582/r585,
+but NOT r574 (third 18,493,080 > 15M - a 30M-budget row and a
+pure prediction target). All four are scored here only against
+the history-only fit, which excludes every one of them.
+  r580  t= 2,511,005 gate= 2,208,019 pred= 2,208,151 IN (|rel| 0.0001)
+        95th-wave gate segment; contemporaneous with the history
+        wave but cross-class (13758).
+  r574  t=18,493,080 gate=15,412,011 pred=15,613,282 IN (0.0109)
+        97th-wave winrows; third > 15M, 30M budget. The first
+        published test of the per-row rule on an above-cap-third
+        row - the configuration the battery scoring will face on
+        rows like r597 (t=15,109,428).
+  r582  t= 7,907,274 gate= 6,807,508 pred= 6,794,069 IN (0.0017)
+        97th-wave winrows.
+  r585  t= 3,628,170 gate= 3,172,022 pred= 3,167,093 IN (0.0014)
+        97th-wave winrows.
+4/4 INSIDE the history-only band [pred - envelope_h*t,
+pred + envelope_h*t]; worst residual 0.0109 = 57% of envelope_h.
+
+--- Section D: full-fit reference ---
+The registered instrument (full 36-pair fit, envelope 0.0191)
+also places all 4 rows INSIDE:
+  r580 pred= 2,206,495 band=[2158498, 2254493] IN
+  r574 pred=15,638,608 band=[15285118, 15992099] IN
+  r582 pred= 6,798,071 band=[ 6646925,  6949216] IN
+  r585 pred= 3,166,057 band=[ 3096705,  3235408] IN
+(The r580 full-fit pred 2,206,495 is exactly the registered
+checkpoint prediction.)
+
+--- Section E: r580 checkpoint cross-reference ---
+History-only pred 2,208,151 vs measured 2,208,019: +132 = +0.006%.
+Registered full-fit pred 2,206,495: +0.069% (published by the
+107th host as the score-path demonstration). Both inside the
+registered checkpoint band [2158498, 2254493]. The history-only
+fit happens to be closer on this row; no claim is made from a
+single row.
+
+--- Section F: negative controls ---
+A: +20% gate tamper on r574 -> 18,494,413 outside [15,257,380,
+   15,969,184]. Fires.
+B: 5% gate tamper on history r492 -> refit moves to OLS
+   1.1883 -0.02070 env 0.0472. The instrument reads the history
+   bytes. Fires.
+C: r574 third halved (9,246,540 - a transcription error that
+   lands UNDER the cap): pred collapses to ~7.9M and the measured
+   gate 15,412,011 falls far outside the band. Fires.
+(An error that keeps the third above the cap, e.g. x10, would make
+the row look capped; detecting that is the measurement layer's
+job, as recorded in kit 5.)
+
+--- Section G: honest scope notes ---
+1. Four rows is a small sample; r574 is a single above-cap-third
+   test point. This kit shows transfer credibility, not a bound
+   on the battery misfire probability.
+2. The registered battery numbers (kit 2) use the full 36-pair
+   fit and are unchanged by this kit.
+3. The winrows' verdict column (all 1) is not interpreted here;
+   verdict semantics belong to the chain owner. Only the gate
+   node counts are used.
+
+--- Section H: result ---
+FAILURES: 0 in every section. Three consecutive runs of the
+final script are byte-identical (determinism; no randomness in
+this kit).
+Script: crossclass-perrow-retrovalidation-one-hundred-twelfth-host.py
+  md5 1437f7004c6a7d9f002420223309aa2d
+Output: crossclass-perrow-retrovalidation.txt (34 lines)
+  md5 a4f78ae72c7fd3ff28b471372c7d0755
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit validates the
+per-row rule's cross-class transfer credibility retroactively on
+published wave-to-wave data; it is not evidence about any verdict, and
+no measurement has been made on this host.
