@@ -29,7 +29,7 @@ relations:
   target: K1642
   note: "m=1 の行（ovoid）は q 奇で存在しない（Thas）。本項の閾値 q は m に依らないので、ovoid が無い q でもΔ = q の例は m ≥ 2 の m-ovoid から作れる"
 - type: related
-  target: K1652
+  target: K1655
   note: "本項が Q9.1 を Δ=0 の存在だけに縮めた後、その Δ=0 を直接調べた記録。equitable 2-partition・二重量符号・2-ovoid 分割の 3 経路はいずれも盲目で、存在も非存在も未決のまま"
 artifacts:
 - path: research/experiments/w37-collinearity-isoperimetry-20261204/defect_threshold_general.py

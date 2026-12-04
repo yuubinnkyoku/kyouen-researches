@@ -1,5 +1,5 @@
 ---
-id: K1652
+id: K1655
 title: "Q9.1（W(3,7) の 3-ovoid）は未決：m-ovoid ⟺ equitable 2-partition ⟺ 二重交差集合の還元を与え、二重量符号の LP と 2-ovoid 分割の数え上げがともに盲目であることを示す"
 kind: proposition
 status: open
@@ -26,6 +26,9 @@ relations:
 - type: related
   target: K1643
   note: "局所クリック定理／tighting。本項の Theorem A は『m-ovoid は 1-tight で、誘導部分グラフが (q+1)(m−1) 正則』という形で K1643 の局所形を大域化する"
+- type: related
+  target: K1652
+  note: "同じ線形系の見方の独立な定式化。K1652 は 1 つの spread を固定した「各直線 8 点から m 点」選択として損失なく書けること、接続行列の rank 225・nullity 175、3-ovoid ⟺ ker(M) に座標が {−3,5} のベクトルが入ることを示す。本項の `x − (3/8)·1 ∈ V_s` がこれと同じ（8x − 3·1 ∈ {−3,5}）である。互いに代替できない経路（本項は符号・分割、K1652 は GAC/SAT）を潰している"
 artifacts:
 - path: research/experiments/w37-3ovoid-exact-20261204/q91_structural.py
   role: verifier
@@ -117,6 +120,10 @@ K1650 は q=7, m=3, k=150 の欠陥閾値が 7 であることを示し、K1651 
 `W[S]` は `(q+1)(m−1)` 正則、`W[S]` の各辺はちょうど `m−2` 個の三角形に含まれる。
 `m=3` では 16 正則・各辺 1 三角形・`K4` なし、つまり S は **partial triple system**
 （150 点、400 直線＝400 三角形、各点 8 直線）である。8 個の witness すべてで確認した。
+
+同じ線形系を K1652 は独立に（spread を固定した形で）定式化している：接続行列の rank 225・
+nullity 175 で、3-ovoid は `ker(M)` に座標が `{−3,5}` のベクトルがあることと同値。
+本項の `x − (3/8)·1 ∈ V_s` と同じ条件である（`8x − 3·1 ∈ {−3,5}`）。
 
 ## 2. Theorem B：二重量符号の LP は盲目
 

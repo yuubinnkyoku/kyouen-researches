@@ -31,7 +31,7 @@ relations:
   target: K1651
   note: "本項の T1 による全滅は、K1651 の不等式 u ≤ Δ により任意の (q,m) で Δ ≥ q として 2 行で証明される。本項のプロファイル・clique 計算は Δ=7 を 150 点で実現する達成側の証拠として残る"
 - type: related
-  target: K1652
+  target: K1655
   note: "本項で残った Δ=0 の枝（q=7, m=3 の 3-ovoid）を直接扱った記録。結論は未決で、equitable 2-partition 還元・二重量符号 LP・2-ovoid 分割数え上げの 3 経路がすべて盲目であることを示した"
 artifacts:
 - path: research/experiments/w37-collinearity-isoperimetry-20261204/delta_bound.py
