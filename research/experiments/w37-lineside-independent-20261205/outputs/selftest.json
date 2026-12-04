@@ -1,0 +1,123 @@
+{
+  "experiment": "w37-lineside-independent-20261205",
+  "step": "selftest",
+  "created": "2026-12-04T16:46:22Z",
+  "random_small_systems": {
+    "trials": 200,
+    "mismatches": 0,
+    "details": []
+  },
+  "w32_full_bruteforce": {
+    "q": 2,
+    "n_points": 15,
+    "rows": [
+      {
+        "side": "point",
+        "m": 0,
+        "dfs_count": 1,
+        "brute_force_count": 1,
+        "match": true,
+        "complete": true,
+        "dfs_seconds": 0.0
+      },
+      {
+        "side": "point",
+        "m": 1,
+        "dfs_count": 6,
+        "brute_force_count": 6,
+        "match": true,
+        "complete": true,
+        "dfs_seconds": 0.0
+      },
+      {
+        "side": "point",
+        "m": 2,
+        "dfs_count": 6,
+        "brute_force_count": 6,
+        "match": true,
+        "complete": true,
+        "dfs_seconds": 0.0
+      },
+      {
+        "side": "point",
+        "m": 3,
+        "dfs_count": 1,
+        "brute_force_count": 1,
+        "match": true,
+        "complete": true,
+        "dfs_seconds": 0.0
+      },
+      {
+        "side": "line",
+        "m": 0,
+        "dfs_count": 1,
+        "brute_force_count": 1,
+        "match": true,
+        "complete": true,
+        "dfs_seconds": 0.0
+      },
+      {
+        "side": "line",
+        "m": 1,
+        "dfs_count": 6,
+        "brute_force_count": 6,
+        "match": true,
+        "complete": true,
+        "dfs_seconds": 0.001
+      },
+      {
+        "side": "line",
+        "m": 2,
+        "dfs_count": 6,
+        "brute_force_count": 6,
+        "match": true,
+        "complete": true,
+        "dfs_seconds": 0.0
+      },
+      {
+        "side": "line",
+        "m": 3,
+        "dfs_count": 1,
+        "brute_force_count": 1,
+        "match": true,
+        "complete": true,
+        "dfs_seconds": 0.0
+      }
+    ],
+    "all_match": true
+  },
+  "q3_spread_transversal": {
+    "spread": [
+      0,
+      10,
+      14,
+      18,
+      20,
+      24,
+      25,
+      31,
+      34,
+      37
+    ],
+    "m1": {
+      "q": 3,
+      "m": 1,
+      "n_candidates": 1048576,
+      "enumerated": true,
+      "found": 0,
+      "solutions": [],
+      "seconds": 28.348
+    },
+    "m3": {
+      "q": 3,
+      "m": 3,
+      "n_candidates": 1048576,
+      "enumerated": true,
+      "found": 0,
+      "solutions": [],
+      "seconds": 33.325
+    },
+    "spread_size": 10,
+    "spread_disjoint_cover": true
+  }
+}

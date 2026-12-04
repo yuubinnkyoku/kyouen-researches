@@ -1,0 +1,104 @@
+{
+  "experiment": "w37-lineside-independent-20261205",
+  "step": "1-geometry-sanity",
+  "created": "2026-12-04T16:38:56Z",
+  "python": "3.12.13",
+  "numpy": "2.5.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "form": "B(x,y)=x0*y1-x1*y0+x2*y3-x3*y2 mod q",
+  "rows": [
+    {
+      "q": 3,
+      "n_points": 40,
+      "n_lines": 40,
+      "expected_(q+1)(q^2+1)": 40,
+      "points_per_line": [
+        4
+      ],
+      "lines_per_point": [
+        4
+      ],
+      "total_incidences": 160,
+      "assert_all_points_equals_lines": true,
+      "assert_every_line_has_q_plus_1_points": true,
+      "assert_every_point_on_q_plus_1_lines": true,
+      "assert_lines_meet_in_at_most_one_point": true,
+      "collinear_point_pairs_by_form": 240,
+      "pencils_reconstructed": 12,
+      "build_seconds": 0.038,
+      "sanity_seconds": 0.008,
+      "klein": {
+        "q": 3,
+        "n_lines": 40,
+        "n_distinct_pluecker_points_in_PG4": 40,
+        "expected_points_of_Q4q": 40,
+        "all_satisfy_p01_plus_p23_zero": true,
+        "all_lie_on_Q4q": true,
+        "meet_iff_collinear": true
+      },
+      "klein_seconds": 0.003
+    },
+    {
+      "q": 5,
+      "n_points": 156,
+      "n_lines": 156,
+      "expected_(q+1)(q^2+1)": 156,
+      "points_per_line": [
+        6
+      ],
+      "lines_per_point": [
+        6
+      ],
+      "total_incidences": 936,
+      "assert_all_points_equals_lines": true,
+      "assert_every_line_has_q_plus_1_points": true,
+      "assert_every_point_on_q_plus_1_lines": true,
+      "assert_lines_meet_in_at_most_one_point": true,
+      "collinear_point_pairs_by_form": 2340,
+      "pencils_reconstructed": 12,
+      "build_seconds": 0.67,
+      "sanity_seconds": 0.05,
+      "klein": {
+        "q": 5,
+        "n_lines": 156,
+        "n_distinct_pluecker_points_in_PG4": 156,
+        "expected_points_of_Q4q": 156,
+        "all_satisfy_p01_plus_p23_zero": true,
+        "all_lie_on_Q4q": true,
+        "meet_iff_collinear": true
+      },
+      "klein_seconds": 0.024
+    },
+    {
+      "q": 7,
+      "n_points": 400,
+      "n_lines": 400,
+      "expected_(q+1)(q^2+1)": 400,
+      "points_per_line": [
+        8
+      ],
+      "lines_per_point": [
+        8
+      ],
+      "total_incidences": 3200,
+      "assert_all_points_equals_lines": true,
+      "assert_every_line_has_q_plus_1_points": true,
+      "assert_every_point_on_q_plus_1_lines": true,
+      "assert_lines_meet_in_at_most_one_point": true,
+      "collinear_point_pairs_by_form": 11200,
+      "pencils_reconstructed": 12,
+      "build_seconds": 4.591,
+      "sanity_seconds": 0.422,
+      "klein": {
+        "q": 7,
+        "n_lines": 400,
+        "n_distinct_pluecker_points_in_PG4": 400,
+        "expected_points_of_Q4q": 400,
+        "all_satisfy_p01_plus_p23_zero": true,
+        "all_lie_on_Q4q": true,
+        "meet_iff_collinear": true
+      },
+      "klein_seconds": 0.188
+    }
+  ]
+}
