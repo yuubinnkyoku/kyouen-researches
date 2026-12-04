@@ -1,0 +1,118 @@
+=== n11 112th host audit log, kit 5 (audit-only) ===
+Date: 2026-12-04. Host: 112th long-term-lane execution, fifth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic
+on published bytes only. Session-start HEAD: cc205fd2; kit 1 at
+c50cb407; kit 2 at d89bd1df; kit 3 at 8a84804f; kit 4 at
+c0a4fab8. Kit 5 touched no n11-lane file outside its own
+directory.
+
+--- Section A: input integrity (git blob sha1 verified) ---
+8 checks, all exact (same input set as kits 3-4, itself a subset
+of the 111th fetch-back list; the recovered premeasure sha
+dd1e95c5... was connector-corroborated by kit 3):
+  gate-segment-492-519-plus-580 (95th)   3448e3d3...
+  third-30m-reruns-deferred-rows (97th)  16e69956...
+  results-class12643-520-528 (97th)     f1c972a5...
+  results-class13758-winrows (97th)      81c9df10...
+  calibration-k18.txt (96th)             9150f5f7...
+  calibration-k18.txt (93rd)             ed39266b...
+  calibration-k18-gate.txt (97th)        76ad395f...
+  premeasure-12643-492-529-recovered     dd1e95c5...
+
+--- Section B: full instrument rebuild ---
+36 clean pairs (same raws as kits 106-112); OLS 1.1229/-0.01657
+and LOO envelope 0.0191 reproduced from raws. k18 closure
+re-verified (third pair 3206199 clean, gate replay 4/4
+node-exact 2794769). The 5 deferred 30M rerun rows are A/B
+node-identical; their rerun thirds are the true costs and the
+rows are excluded from the clean-pair fits (third > 15M).
+
+--- Section C: the out-of-sample instrument ---
+History-only fit = the 95th-wave clean pairs ONLY: rows 492-519
+with third < 15M, 23 pairs (the k18 calibration pair and the
+97th-wave winrows are excluded: they are not 95th-wave 12643
+rows). OLS 1.1385 -0.01759; history-only LOO envelope_h 0.0192
+(max LOO relative residual over the 23 pairs).
+Fresh = 97th-wave rows 520-528: 9 thirds, all clean (decisive
+subset = all 9 rows), pair-verified, node-identical to the
+recovered premeasure on all 9 rows (cross-anchor).
+Parameter drift vs the full 36-pair fit: a +0.0156, b -0.00102;
+the 9-row point moves by -0.02M = 0.04% of the point. The
+envelope is stable across the two pools (0.0192 vs 0.0191).
+
+--- Section D: per-row rule retro-test ---
+Registered form: gate in [fit(t) - env*t, fit(t) + env*t].
+Replayed with the history-only fit and envelope_h:
+  r520 IN (|rel| 0.0020)   r521 IN (0.0085)   r522 IN (0.0002)
+  r523 IN (0.0016)         r524 IN (0.0038)   r525 IN (0.0063)
+  r526 IN (0.0116)         r527 IN (0.0004)   r528 IN (0.0053)
+9/9 INSIDE. Worst fresh relative residual 0.0116 = 61% of
+envelope_h: the band has real margin without being vacuously
+wide on these rows.
+
+--- Section E: decisive-subset total rule retro-test ---
+Registered form: sum(g) in [point - env*sum(t), point +
+env*sum(t)]; falsification outside the 2x band. Replayed with
+the history-only fit:
+  actual 47,031,503 = 47.03M
+  point_h 46.98M; sum(t) 54,514,975
+  envelope band [45.93M, 48.03M] -> INSIDE
+  falsification band [44.88M, 49.08M] -> INSIDE (not falsified)
+Reference against the published envelope 0.0191 (in-sample for
+the constant, since the 36-pair pool contains the fresh rows):
+band [45.94M, 48.02M] -> INSIDE. Consistency note: kit 4's
+"actual 47.00M" is the model-expected total sum(fit(t)); this
+kit's 47.03M is the measured gate sum; the two agree to 0.03M
+(0.06%), well inside the band.
+
+--- Section F: negative controls ---
+A: +20% gate tamper on the largest fresh row (r520): per-row
+   OUT; the total moves to 48.84M - outside the envelope band,
+   still inside the falsification band. This is the registered
+   two-layer division of labor working as designed (single-row
+   tampering is the per-row layer's job; the total layer's
+   falsification threshold is for aggregate discrepancies).
+B: 5% gate tamper on history row r492 moves the refit to OLS
+   1.1883 -0.02070 env 0.0472 - the instrument reads the
+   history bytes, not a constant.
+C: x1.5 third transcription error on r522 (7,373,409 - still
+   under the 15M cap): per-row OUT; the total point moves to
+   49.06M and the actual 47.03M falls outside the envelope
+   band.
+All fire.
+
+--- Section G: honest scope notes ---
+1. A third error large enough to trip the 15M cap removes the
+   row from the decisive subset BY DESIGN (capped rows are
+   scored separately via the cap-count band); detecting such
+   errors is the measurement layer's job (pair A/B verification,
+   the r529 determinism checkpoint), not the scoring layer's.
+2. 9 rows is a small sample. This kit shows the rules had
+   out-of-sample credibility on the one published wave-to-wave
+   test the 12643 class affords; it does not bound the rules'
+   misfire probability on the upcoming batteries.
+3. The rules validated here are the same forms registered for
+   the 13758 battery, the 14103 WIN/LOSS rows and the 12643
+   completion (kits 2-3); the model constants differ by class
+   only through the measured thirds, not through the rule
+   shapes.
+
+--- Section H: result ---
+FAILURES: 0 in every section. Three consecutive runs of the
+final script are byte-identical (determinism; no randomness in
+this kit at all).
+Script: perrow-rule-retrovalidation-one-hundred-twelfth-host.py
+  md5 e67a6e2263e7968a07e477a74331848b
+Output: perrow-rule-retrovalidation.txt (38 lines)
+  md5 556e6f6311591b0fcb0c1bf4df4fa329
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit validates the
+registered scoring RULES retroactively on published wave-to-wave data;
+it is not evidence about any verdict, and no measurement has been made
+on this host.
