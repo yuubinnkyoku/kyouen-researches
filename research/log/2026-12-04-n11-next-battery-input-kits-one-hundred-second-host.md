@@ -107,3 +107,33 @@ WIN). Chain extension pins DEFERRED until the ladder reaches row
 **11x11 empty board UNKNOWN. All rows adoption-pending. WIN rows
 (574/582/585 gate-confirmed; the 11 premeasure WIN candidates in
 14103) remain owner-pending.**
+
+## Publication note (transport repair, same session)
+
+The first push (`599f31fa`) published every file one byte short: the
+bash `cat` stdout used to assemble the push payload strips exactly
+one trailing newline, so all 111 files (103 inputs, 2 manifests, 2
+notes, script, audit log, README, log) reached main without their
+final LF, and a `__pycache__/*.pyc` (an import side-effect of the
+negative-control run) was accidentally included. Detected by the
+fetch-back check comparing **git blob sha1** of every published file
+against a locally computed `blob <len>\0<bytes>` hash (a plain
+content-vs-`cat` comparison is blind to this, because both sides
+are stripped). Repaired in-session: `.pyc` deleted (`11ea74fd`),
+all 111 files re-pushed with the trailing newline restored
+(`61e47563`), and the final state verified file-by-file: all 112
+kit/log files byte-equal to the local generation (git blob sha1 +
+size), manifest sha256 values match the published input bytes
+(e.g. r545 `2982e3d1...`, r608 `b50c9e18...`), and the cross-class
+duplicate 580==628 is byte-identical at blob level
+(`bfaa04c5...`). The published kit is now self-consistent: a future
+host running the verify script against published bytes gets
+FAILURES: 0.
+
+Lesson (transport): when assembling push_files payloads from bash
+`cat`, the tool strips the final trailing newline of stdout - append
+it back (or use a \x01-delimited multi-file `cat` with the last
+segment compensated). Byte-level fetch-back must compare git blob
+sha1 (directory listing `sha` field), not `cat` equality. Never
+`find | cat` a scripts directory that has been imported: `python3
+import` writes `__pycache__` into it.
