@@ -119,7 +119,13 @@ const chunks = [
   ['w137-setdiff-k249-251.txt', 249, 251],
   ['w137-setdiff-k240-246.txt', 240, 246],
   ['w137-setdiff-k255-259.txt', 255, 259],
+  ['w137-setdiff-k223-232.txt', 223, 232],
+  ['w137-setdiff-k234-239.txt', 234, 239],
+  ['w137-setdiff-k247-248.txt', 247, 248],
+  ['w137-setdiff-k252-254.txt', 252, 254],
+  ['w137-setdiff-k260-266.txt', 260, 266],
   ['w137-setdiff-k267-269.txt', 267, 269],
+  ['w137-setdiff-k270-270.txt', 270, 270],
 ];
 const measured = new Set();
 for (const [, lo, hi] of chunks) for (let k = lo; k <= hi; k++) measured.add(k);
@@ -167,7 +173,7 @@ for (const [a, b] of PAIRS) {
 
 // ---------- (2) prediction verification ----------
 const out = [];
-out.push('# w137 measured-sweep verification (k=181..222, 233, 240..246, 249..251, 255..259, 267..269; 61 rows, both sides)');
+out.push('# w137 measured-sweep verification (k=181..270 COMPLETE (15 chunks); 90 rows, both sides)');
 out.push('# engine: published w133diff.js (blob 9937099b) + w124.js (blob 86b866d5), diff-level (no witness battery)');
 out.push('# universe rows measured: ' + universeRows + ' (w124 published realized-pattern convention)');
 out.push('');
@@ -232,18 +238,11 @@ out.push('');
 
 // ---------- (5) dead totals ----------
 const w136tot = { 30: 39672, 34: 35182, 42: 38953, 44: 39494, 82: 35274, 84: 41403, 88: 40049, 90: 40267 };
-out.push('# (5) diff-level dead totals: cumulative k<=222 (w136 published k<=180 + w137 continuous 181..222):');
+out.push('# (5) diff-level dead totals: cumulative k<=270 (w136 published k<=180 + w137 complete 181..270):');
 for (const f of FLIST) {
-  // continuous part: chunks 181..222 only
-  let cont = 0;
-  for (const [fn, lo, hi] of chunks.slice(0, 4)) {
-    const txt = fs.readFileSync(path.join(__dirname, 'outputs', fn), 'utf8');
-    cont += Number(txt.match(new RegExp('#   dead_' + f + ' = (\\d+)'))[1]);
-  }
-  out.push('#   dead_' + f + ' = ' + (w136tot[f] + cont) + '  (k<=180: ' + w136tot[f] + ' + 181..222: ' + cont + ' + scattered: ' + (deadChunk.get(f) - cont) + ')');
+  out.push('#   dead_' + f + ' = ' + (w136tot[f] + deadChunk.get(f)) + '  (k<=180: ' + w136tot[f] + ' + 181..270: ' + deadChunk.get(f) + ')');
 }
-out.push('#   scattered measured rows 233, 240..246, 249..251, 255..259, 267..269 are NOT included in the cumulative k<=222 totals.');
-out.push('#   universe rows 181..222 (4 chunks): ' + chunks.slice(0, 4).reduce((s, c) => s + Number(fs.readFileSync(path.join(__dirname, 'outputs', c[0]), 'utf8').match(/universe rows \(k,side,pat\): (\d+)/)[1]), 0));
+out.push('#   universe rows 181..270 (15 chunks): ' + universeRows);
 out.push('');
 
 // ---------- (6) lcm pre-check ----------
@@ -256,12 +255,12 @@ for (const k of [...measured].sort((x, y) => x - y)) {
   const L = lcmArr([...new Set([...sD, ...nD])]);
   if (L > lmax) { lmax = L; lkmax = k; }
 }
-out.push('#   measured max: k=' + lkmax + ' L=' + lmax + ' (all 61 rows ran; feasibility pre-checks honored)');
+out.push('#   measured max: k=' + lkmax + ' L=' + lmax + ' (all 90 rows ran; feasibility pre-checks honored)');
 out.push('');
 const exAll = exactness.every(e => e.fail === 0 && e.growth === e.union);
 out.push('# (4) corrected-union exactness over all measured rows, all four pairs: ' + (exAll ? 'EXACT (both directions, 0 violations)' : 'VIOLATIONS PRESENT'));
 out.push('# epistemic status: diff-level finite complete enumeration on the measured rows (row-independent,');
-out.push('# no witness battery except the k=181 d90 harness patch-run). unmeasured within 181..270:');
-out.push('# 223..232, 234..239, 247..248, 252..254, 260..266, 270; k>270 predictions remain PREDICTION.');
+out.push('# no witness battery except the k=181 d90 harness patch-run). k=181..270 is now FULLY');
+out.push('# measured (90 rows); k>270 predictions remain PREDICTION.');
 out.push('# 11x11 open board etc.: UNKNOWN, verdict not consumed.');
 process.stdout.write(out.join('\n') + '\n');
