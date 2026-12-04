@@ -97,6 +97,42 @@ for (const m of Object.keys(thModes)) {
      'd96 k=386 (w140 prediction (b)): OOM recorded on this host (.FAILED markers)');
 }
 
+// --- 5. t3: cycle-2 (k=128,129,130) + negative control (k=100) ------------
+// Firing law (K1639, refined by t3): old-engine residual class m=2^a fires
+// iff depth2 >= a AND k mod 2^a in {0,1,2}.
+// (a) negative control d16 k=100 (100 mod 64 = 36): cap inert -> byte-identical.
+// (b) d16 k=128,129,130 (k mod 64 in {0,1,2}, depth2=6): m=64 only, no m=128.
+// (c) d32 k=128,129,130 (k mod 64 AND mod 128 in {0,1,2}, depth2=7):
+//     m=64 AND m=128 fire. m=128 FIRST APPEARS AT k=128 (not k=256:
+//     the t2 design assumption "k=256 is the first k with a d=128 split
+//     coordinate" is REFUTED by these rows).
+{
+  const o100 = fs.readFileSync(path.join(DIR, 'w142-t3-d16-k100-old.txt'));
+  const n100 = fs.readFileSync(path.join(DIR, 'w142-t3-d16-k100-new.txt'));
+  ok(o100.equals(n100), 't3 d16 k=100: negative control, old vs new byte-identical');
+  const s100 = summary(o100.toString());
+  ok(s100.formV === 0 && s100.naiveMiss === 0 && s100.structF === 0,
+     't3 d16 k=100: old clean (no firing coordinate -> cap inert)');
+  for (const m of ['d16', 'd32']) {
+    for (const k of [128, 129, 130]) {
+      const o = read(`w142-t3-${m}-k${k}-old.txt`);
+      const n = read(`w142-t3-${m}-k${k}-new.txt`);
+      const so = summary(o), sn = summary(n);
+      const m64 = count(o, /m=64 sigma=1/g);
+      const m128 = count(o, /m=128 sigma=1/g);
+      ok(so.formV > 0 && so.naiveMiss === so.formV && m64 + m128 === so.structF && m64 > 0,
+         `t3 ${m} k=${k}: old dirty (formV=${so.formV} miss=${so.naiveMiss} m64=${m64} m128=${m128})`);
+      ok(m === 'd16' ? m128 === 0 : m128 > 0,
+         `t3 ${m} k=${k}: m=128 residuals ${m === 'd16' ? 'absent (depth2=6<7)' : 'present (first appearance k=128)'} (${m128})`);
+      ok(sn.formV === 0 && sn.naiveMiss === 0 && sn.naiveFP === 0 && sn.structF === 0,
+         `t3 ${m} k=${k}: new clean`);
+      ok(so.realized === sn.realized && so.dead === sn.dead,
+         `t3 ${m} k=${k}: truth invariant (realized ${so.realized}=${sn.realized}, dead ${so.dead}=${sn.dead})`);
+      ok(m128 <= m64, `t3 ${m} k=${k}: m=128 count (${m128}) <= m=64 count (${m64}) (co-firing)`);
+    }
+  }
+}
+
 // --- verdict --------------------------------------------------------------
 console.log(fails === 0 ? '\nALL CHECKS PASSED' : `\n${fails} CHECKS FAILED`);
 process.exit(fails === 0 ? 0 : 1);

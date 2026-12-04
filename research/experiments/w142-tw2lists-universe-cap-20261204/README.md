@@ -33,7 +33,7 @@ K1635 修正（conflicts/witAllow += 193）を施しても refined form に 4 �
 生成物: `w140-d96-patched.js`（P1）・`w142-d96.js`（P1+P2）・`w142-fixed.js`（P2）。
 base blob sha（`0b6f04a3`）を適用前に検証し、パッチ対象行の一意性を機械確認する。
 
-## 結果（全て outputs/ に記録・w142check.js が 68 PASS / 0 FAIL で集計）
+## 結果（全て outputs/ に記録・w142check.js が 99 PASS / 0 FAIL で集計）
 
 1. **f=96 k=193 完全クローズ**: P1+P2 エンジンは
    refined form **156 OK / 0 違反**（旧 152/4）・naive **0 MISS**（旧 4）・
@@ -56,15 +56,35 @@ base blob sha（`0b6f04a3`）を適用前に検証し、パッチ対象行の一
    **w140 予測 (d)「v2(f) ≤ 4 では残存不出現」は REFUTED**。
    真の閾値は **v2(f) ≥ 4**（depth2 ≥ 6 ⟷ 2^depth2 ≥ 64 で d=64 座標が
    初めて束縛し始める）。
-5. **2^7 座標クラス（新残存クラスの初出現）**: k=256（d=128 が split 座標に
-   入る最初の k）で、旧エンジンの残存は
+5. **2^7 座標クラス**: k=256 で、旧エンジンの残存は
    f=16（depth2=6）では **m=64 のみ（2 件・m=128 は 0）**、
    f=32（depth2=7）では **m=64（2）+ m=128（2）**。
    m=128 クラスは depth2 ≥ 7（v2(f) ≥ 5）でのみ出現。
    新エンジンは両モード完全クリーン（480 OK / 0）。
    m=64 と m=128 は常に対で発火する
    （k ≡ 0,1,2 mod 128 ⟹ k ≡ 0,1,2 mod 64 のため）。
-6. **残存クラスの署名（観測的帰納）**: th/t2 全 16 旧エンジン行で、
+   **訂正（t3 バッテリーで判明）**: 当初の設計コメント
+   「k=256 は d=128 が split 座標に入る最初の k」は不正確。
+   m=128 クラスの真の初出現は **k=128**（次項）。
+6. **cycle-2 + 負対照（t3 バッテリー・14 行・新測定）**:
+   発火則の有限確認を第 2 サイクルと負対照に拡張（予測は runw142c.js
+   ヘッダに事前登録）。結果は予測 (i)(ii) どおり、(iii) は REFUTED:
+   - **負対照 d16 k=100**（100 mod 64 = 36 ∉ {0,1,2}）:
+     旧エンジンは完全クリーンで **旧 vs 新 byte-identical**
+     （発火座標がない行では cap は完全不活性）。
+   - **cycle-2 d16 k=128/129/130**（k mod 64 ∈ {0,1,2}・depth2=6）:
+     旧エンジンは m=64 sigma=1 のみ（8/4/4 件・m=128 は 0）・
+     新エンジン完全クリーン・truth 不変。
+   - **cycle-2 d32 k=128/129/130**（k mod 64 かつ mod 128 ∈ {0,1,2}・
+     depth2=7）: 旧エンジンは **m=64（8/4/4）+ m=128（8/4/4）**・
+     新完全クリーン・truth 不変。
+     **m=128 クラスは k=128 で既に発火** — 予測 (iii)
+     「m=128 の初出現は k=256」は REFUTED。
+   - **汎用発火則（有限確認済み）**: 旧エンジンの残存クラス m=2^a は
+     **depth2 ≥ a かつ k ≡ 0,1,2 (mod 2^a)** のとき発火する。
+     測定範囲: a ∈ {6,7}・f ∈ {16,32,48,80,96}・
+     k ∈ {64,65,66,100,128,129,130,193,256}。
+7. **残存クラスの署名（観測的帰納）**: th/t2/t3 全 30 旧エンジン行で、
    残存は form 違反 + naive MISS + killer-struct 失敗のみで、
    **witness 違反・W 違反・predicate 違反はゼロ**。
    残存は形式的帰属の欠落であり真値を変えない（truth 不変と整合）。
@@ -80,7 +100,10 @@ base blob sha（`0b6f04a3`）を適用前に検証し、パッチ対象行の一
 - 上限除去は Lemma TW2 による定理レベルの一般化。有限測定はその発火範囲の
   経験的確認（閾値 v2(f)≥4・m=128 クラスの depth2≥7 帰属は有限範囲の測定で
   反証可能予測として登録・検証済み。全称主張は Lemma TW2 が担う）。
-- truth（realized/dead）は全 46 測定行で不変。修正が変えるのは形式的帰属のみ。
+- t3 で設計コメントの予測 (iii)「m=128 の初出現は k=256」が反証された
+  （真の初出現は k=128）。汎用発火則 m=2^a ⟺ depth2 ≥ a ∧ k ≡ 0,1,2
+  (mod 2^a) は有限範囲の構造帰属（60 行・a ∈ {6,7}）。
+- truth（realized/dead）は全 60 測定行で不変。修正が変えるのは形式的帰属のみ。
 - 11×11 空盤・19 roots・二石 root・第三手・全 closure class は全時点 UNKNOWN・
   verdict 不消費・WIN 行の裁定は chain owner 待ち。
 - check.py/build.py は sandbox に repo 全体がなく未実行（慣例的開示）。
@@ -90,10 +113,11 @@ base blob sha（`0b6f04a3`）を適用前に検証し、パッチ対象行の一
 - `w142patch.js` — 3 エンジン生成（blob sha self-check・パッチ行一意性検証）
 - `runw142.js` — 回帰バッテリー（8 モード × 旧/新・crash-safe）
 - `runw142b.js` — 閾値 + 2^7 座標バッテリー（28 行・crash-safe・OOM は .FAILED 記録）
-- `w142check.js` — 集計検証（68 PASS / 0 FAIL → `outputs/w142-check.txt`）
+- `runw142c.js` — cycle-2 + 負対照バッテリー（14 行・crash-safe・予測事前登録）
+- `w142check.js` — 集計検証（99 PASS / 0 FAIL → `outputs/w142-check.txt`）
 - `makemanifest.js` — 全出力の git blob sha + バイト数 → `outputs/w142-manifest.txt`
 - `outputs/` — 出版した主要出力に加え、全出力は上記スクリプトで
-  決定性再生成可能（manifest に全 53 ファイルの blob sha を記録）。
+  決定性再生成可能（manifest に全 68 ファイルの blob sha を記録）。
   `w140-d96-193-patched.txt` / `w140-d96-193-unpatched.txt` は
   w140 実験（`research/experiments/w140-cfg13-first-firing-20261204/`）の
   公表 bytes の参照コピー（blob sha 一致・再出版ではない）。

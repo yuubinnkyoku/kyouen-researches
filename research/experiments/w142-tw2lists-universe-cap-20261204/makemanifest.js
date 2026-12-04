@@ -16,7 +16,7 @@ walk(path.join(__dirname, 'outputs'));
 files.sort();
 const lines = [
   '# w142 MANIFEST — git blob sha1 + byte size of every w142 output',
-  '# (regenerable: node w142patch.js && node runw142.js && node runw142b.js && node w142check.js)',
+  '# (regenerable: node w142patch.js && node runw142.js && node runw142b.js && node runw142c.js && node w142check.js)',
   '',
 ];
 for (const p of files) {
