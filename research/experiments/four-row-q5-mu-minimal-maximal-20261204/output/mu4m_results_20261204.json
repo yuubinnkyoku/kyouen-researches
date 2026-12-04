@@ -1,0 +1,113 @@
+{
+ "4": {
+  "mu": 8,
+  "hist": {
+   "8": 77,
+   "9": 832,
+   "10": 196
+  },
+  "numCircles": 5,
+  "elapsedMs": 159,
+  "complete": true
+ },
+ "5": {
+  "mu": 8,
+  "hist": {
+   "8": 19,
+   "9": 650,
+   "10": 3712,
+   "11": 2454,
+   "12": 226
+  },
+  "numCircles": 10,
+  "elapsedMs": 262,
+  "complete": true
+ },
+ "6": {
+  "mu": 8,
+  "hist": {
+   "8": 7,
+   "9": 212,
+   "10": 3668,
+   "11": 13868,
+   "12": 16294,
+   "13": 4884,
+   "14": 302
+  },
+  "numCircles": 17,
+  "elapsedMs": 1923,
+  "complete": true
+ },
+ "7": {
+  "mu": 9,
+  "hist": {
+   "9": 8,
+   "10": 436,
+   "11": 9328,
+   "12": 49690,
+   "13": 77830,
+   "14": 52807,
+   "15": 7866
+  },
+  "numCircles": 28,
+  "elapsedMs": 8206,
+  "complete": true
+ },
+ "8": {
+  "mu": 10,
+  "hist": {
+   "10": 42,
+   "11": 1400,
+   "12": 35161,
+   "13": 235208,
+   "14": 564586,
+   "15": 355436
+  },
+  "numCircles": 39,
+  "elapsedMs": 49600,
+  "complete": true
+ },
+ "9": {
+  "mu": 11,
+  "hist": {
+   "11": 104,
+   "12": 8663,
+   "13": 230198,
+   "14": 1693424,
+   "15": 3590470
+  },
+  "numCircles": 62,
+  "elapsedMs": 253677,
+  "complete": true
+ },
+ "10": {
+  "mu": 11,
+  "hist": {
+   "11": 4,
+   "12": 2141,
+   "13": 148804,
+   "14": 2578498,
+   "15": 13321284
+  },
+  "numCircles": 85,
+  "elapsedMs": 492991,
+  "complete": true
+ },
+ "11": {
+  "mu": 12,
+  "hist": {
+   "12": 349
+  },
+  "numCircles": 112,
+  "elapsedMs": null,
+  "complete_up_to": 12,
+  "note": "Sigma<=12 complete (554+35 profiles); Sigma=13..15 enumeration pending (resume-capable); mu exact since Sigma<=11 absent and 349 witnesses at 12",
+  "hist_note": "Sigma<=12 complete; sizes 1..11 all zero; 13..15 pending (resume-capable)"
+ },
+ "noprune_crosscheck": {
+  "m6": "identical hist",
+  "m7": "identical hist",
+  "m8": "identical hist",
+  "m11_sigma_le_11": "0 witnesses (554/554 profiles, complete, noPrune=true)"
+ }
+}
