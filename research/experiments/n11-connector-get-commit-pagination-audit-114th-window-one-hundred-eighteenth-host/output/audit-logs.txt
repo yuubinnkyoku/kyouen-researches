@@ -1,0 +1,75 @@
+n11 118th host kit 2: connector get_commit pagination audit of the
+114th closeout window (residual-risk closure)
+(audit-only host; session of 2026-12-04)
+
+Section A - scope
+Kit 1 of this session (commit 41af6af0) established that the
+connector's get_commit returns at most 30 files per page (silently
+truncated files array; stats.additions not truncated) and corrected
+the 115th/116th/117th closeout window path counts, recording the
+114th closeout window as residual risk. The 114th closeout kit
+(f280a641) is the earliest closeout kit; this kit re-audits its
+window [start ea86bc9d, HEAD f5830b4b] with pagination-aware
+collection (page=1,2,... until a short page) and closes that
+residual risk.
+
+Section B - instrument facts (machine-checked in [0])
+The window has 11 distinct commits (6 kit + 5 non-n11), 84 paths
+total. The window's largest commit ea86bc9d ("Harvest the round-12
+lanes...") spans 2 pages of [30, 5] = 35 files; addsSum ==
+stats.additions == 5183. All other window commits have <= 11 files
+(single page). addsSum == stats.additions holds for all 11 audited
+commits, proving every embedded list is complete.
+
+Section C - correction to the published path count ([1], [2])
+The published 114th closeout output is read from the repo root,
+md5- and line-count-verified (b72111201e26021d00025584ae6df91e /
+30 lines), and its claims extracted verbatim:
+- "the 5 interleaved non-n11 commits (49 paths" - the full-list
+  count is 54 (ea86bc9d is 35 files, page-1 shows 30; the 5
+  truncated tail files are step2_enumerate_2ovoids.py, step3_m3.py,
+  traj_step2_run1.jsonl, w37_geom.py, K1656-four-row-q8-mu-values.md);
+- "11 distinct commits in [start ea86bc9d, HEAD f5830b4b]" - EXACT;
+- "the 6 kit commits each touched exactly their own namespace
+  (4 files) plus their own log, 30 distinct paths" - EXACT (all six
+  kit commits have 5 files, page 1 already complete).
+The page-1 reconstruction check machine-confirms the diagnosis:
+30+11+1+1+6 = 49 equals the published number.
+
+Section D - what survives on the full lists ([3])
+0 of the 54 non-n11 paths contains 'n11' (the 5 truncated tail
+files are all non-n11); each of the 6 kit commits touched exactly
+its own namespace (4 files) plus its own log, 30 distinct paths;
+timestamps strictly increase across the 11 commits. The blob-sha1
+and additions==line-sum layers of the closeout used 5-file kit
+commits and per-file blobs, both unaffected by file-list
+pagination. No blob verification, re-execution result, or verdict
+is affected; the correction is to a path COUNT only.
+
+Section E - negative controls ([4])
+A tampered full count, B injected n11 path, C kit path injected
+into the non-n11 union, D tampered stats, E tampered published
+quote, F false 'all commits <= 30 files' claim - all fire; no-op
+guards.
+
+Section F - result
+FAILURES: 0 in every section. Two consecutive runs byte-identical
+(deterministic; ~0.1 s per run on this host; all data embedded,
+no network at run time).
+Script: connector-get-commit-pagination-audit-114th-window-one-hundred-eighteenth-host.py
+  md5 b06e131d1408212ca4d99d6226e4e1d4 (307 lines)
+Output: second-host-verification.txt (52 lines)
+  md5 769c6ad083dfd54f119286456fb187c1
+
+With this kit, ALL FOUR closeout kits (114th/115th/116th/117th)
+have been re-audited pagination-aware, and the page-1 hazard is
+closed for the entire closeout chain. Future window audits must
+collect commit file lists pagination-aware (page until a short
+page) and cross-check the additions sum against stats.additions.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits observation-instrument
+integrity and published path counts only; no measurement was made.
