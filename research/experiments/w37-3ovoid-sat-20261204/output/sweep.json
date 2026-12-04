@@ -1,0 +1,210 @@
+[
+ {
+  "conflicts": 9,
+  "decisions": 9,
+  "is_m_ovoid": null,
+  "load_hist": null,
+  "m": 1,
+  "polar_pairs": false,
+  "q": 3,
+  "solution_size": null,
+  "status": "UNSAT",
+  "wall_seconds": 0.0
+ },
+ {
+  "conflicts": 6,
+  "decisions": 6,
+  "is_m_ovoid": null,
+  "load_hist": null,
+  "m": 1,
+  "polar_pairs": true,
+  "q": 3,
+  "solution_size": null,
+  "status": "UNSAT",
+  "wall_seconds": 0.02
+ },
+ {
+  "conflicts": 2,
+  "decisions": 10,
+  "is_m_ovoid": true,
+  "load_hist": {
+   "2": 40
+  },
+  "m": 2,
+  "polar_pairs": false,
+  "q": 3,
+  "solution_size": 20,
+  "status": "SAT",
+  "wall_seconds": 0.0
+ },
+ {
+  "conflicts": 0,
+  "decisions": 8,
+  "is_m_ovoid": true,
+  "load_hist": {
+   "2": 40
+  },
+  "m": 2,
+  "polar_pairs": true,
+  "q": 3,
+  "solution_size": 20,
+  "status": "SAT",
+  "wall_seconds": 0.02
+ },
+ {
+  "conflicts": 19,
+  "decisions": 24,
+  "is_m_ovoid": null,
+  "load_hist": null,
+  "m": 3,
+  "polar_pairs": false,
+  "q": 3,
+  "solution_size": null,
+  "status": "UNSAT",
+  "wall_seconds": 0.0
+ },
+ {
+  "conflicts": 18,
+  "decisions": 18,
+  "is_m_ovoid": null,
+  "load_hist": null,
+  "m": 3,
+  "polar_pairs": true,
+  "q": 3,
+  "solution_size": null,
+  "status": "UNSAT",
+  "wall_seconds": 0.02
+ },
+ {
+  "conflicts": 239,
+  "decisions": 270,
+  "is_m_ovoid": null,
+  "load_hist": null,
+  "m": 1,
+  "polar_pairs": false,
+  "q": 5,
+  "solution_size": null,
+  "status": "UNSAT",
+  "wall_seconds": 0.0
+ },
+ {
+  "conflicts": 68,
+  "decisions": 86,
+  "is_m_ovoid": null,
+  "load_hist": null,
+  "m": 1,
+  "polar_pairs": true,
+  "q": 5,
+  "solution_size": null,
+  "status": "UNSAT",
+  "wall_seconds": 0.33
+ },
+ {
+  "conflicts": 205,
+  "decisions": 305,
+  "is_m_ovoid": true,
+  "load_hist": {
+   "2": 156
+  },
+  "m": 2,
+  "polar_pairs": false,
+  "q": 5,
+  "solution_size": 52,
+  "status": "SAT",
+  "wall_seconds": 0.0
+ },
+ {
+  "conflicts": 8,
+  "decisions": 34,
+  "is_m_ovoid": true,
+  "load_hist": {
+   "2": 156
+  },
+  "m": 2,
+  "polar_pairs": true,
+  "q": 5,
+  "solution_size": 52,
+  "status": "SAT",
+  "wall_seconds": 0.33
+ },
+ {
+  "conflicts": 106,
+  "decisions": 180,
+  "is_m_ovoid": true,
+  "load_hist": {
+   "3": 156
+  },
+  "m": 3,
+  "polar_pairs": false,
+  "q": 5,
+  "solution_size": 78,
+  "status": "SAT",
+  "wall_seconds": 0.0
+ },
+ {
+  "conflicts": 1,
+  "decisions": 25,
+  "is_m_ovoid": true,
+  "load_hist": {
+   "3": 156
+  },
+  "m": 3,
+  "polar_pairs": true,
+  "q": 5,
+  "solution_size": 78,
+  "status": "SAT",
+  "wall_seconds": 0.3
+ },
+ {
+  "conflicts": 57603,
+  "decisions": 72465,
+  "is_m_ovoid": null,
+  "load_hist": null,
+  "m": 1,
+  "polar_pairs": false,
+  "q": 7,
+  "solution_size": null,
+  "status": "UNSAT",
+  "wall_seconds": 1.37
+ },
+ {
+  "conflicts": 267,
+  "decisions": 332,
+  "is_m_ovoid": null,
+  "load_hist": null,
+  "m": 1,
+  "polar_pairs": true,
+  "q": 7,
+  "solution_size": null,
+  "status": "UNSAT",
+  "wall_seconds": 2.97
+ },
+ {
+  "conflicts": 80978,
+  "decisions": 106783,
+  "is_m_ovoid": true,
+  "load_hist": {
+   "2": 400
+  },
+  "m": 2,
+  "polar_pairs": false,
+  "q": 7,
+  "solution_size": 100,
+  "status": "SAT",
+  "wall_seconds": 1.69
+ },
+ {
+  "conflicts": 754,
+  "decisions": 1017,
+  "is_m_ovoid": true,
+  "load_hist": {
+   "2": 400
+  },
+  "m": 2,
+  "polar_pairs": true,
+  "q": 7,
+  "solution_size": 100,
+  "status": "SAT",
+  "wall_seconds": 2.88
+ }
+]
