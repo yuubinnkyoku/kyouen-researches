@@ -1,0 +1,79 @@
+=== n11 108th host audit log (audit-only) ===
+Date: 2026-12-04. Host: 108th long-term-lane execution, audit-only
+(no compiler toolchain, no git binary, direct network 403, python3
+only, GitHub via the connector API). No measurements; everything
+below is machine-verified arithmetic on published bytes only.
+Session-start HEAD: ff42852b (w143 measurement chunk k=335-354).
+
+--- Section A: fetch-back record (git blob sha1 verified) ---
+All files fetched from main at HEAD ff42852b via the connector API
+and written locally through the connector's own file bridge; every
+file's git blob sha1 (computed locally, python3 hashlib) matches the
+sha reported by the connector. 14 unique files, 14/14 MATCH.
+
+  3448e3d34ef5c5a02884573d20b2e13ca8133f70  r519end/output/gate-segment-492-519-plus-580-ninetyfifth-host.csv
+  16e69956611d7cec62d5db7ca108ff554acc5d55  r519end/output/third-30m-reruns-deferred-rows.txt
+  819dd3c32c0d74781be54e0b2f2f04f0168f904e  r519end/output/premeasure-14103-598-649-ninetysixth-host.csv
+  dd1e95c50d4cec8a190a99c521c0742b6ba876f0  r519end/output/premeasure-12643-492-529-recovered.csv
+  f1c972a5dc45874f7ac4ba34fe1f7df1d5abca14  r528end/output/results-class12643-520-528.csv
+  02f08f9446017248b204837f6f90a559f7544cca  r528end/output/worklist-facts-492-703-r528end.csv
+  81c9df104a2c9351e37382036689fe61ffe0b291  winrows/output/results-class13758-winrows-574-582-585.csv
+  cbc68cfc801e820471798162faefaf28407e6c43  premeasure-96th/output/results-class13758-rows545-597.csv
+  cb833b56b70c55f81779128d77ccb1051f961483  99th/output/frontier-inputs-529-703.csv
+  693d2b4831e82345c2d0b0cc257f4251643bcb2a  106th/reaudit/output/prediction-ledger-529-703.csv
+  30c296ca0c267ddfef3b7fb4bc4d2e694b4eeb58  106th/reaudit/output/ledger-report.txt
+  f729998b51f03bb5f30b8cf96db67542e2866d67  106th/reaudit/scripts/backlog-prediction-ledger-one-hundred-sixth-host.py
+  bfaa04c56257e881179d1fe08bbbcbe27ca2925a  102nd/input/13758-loss-gate-battery/r580.input.csv
+  bfaa04c56257e881179d1fe08bbbcbe27ca2925a  102nd/input/14103-battery-598-650/r628.input.csv
+
+Cross-checks against the 106th's published audit log: all 10
+overlapping shas MATCH (gate-segment, reruns, premeasure-14103,
+results-12643, facts, winrows, premeasure-13758, frontier, the
+106th script, and the bfaa04c5 pair). The fetched ledger CSV md5 is
+3e57e8638689243581b585fdc4f89901 - the 106th's published value.
+The r580/r628 pair is the SAME blob (the one cross-class duplicate,
+s5 index 473519), confirming the 102nd's finding at blob level.
+
+--- Section B: third-host re-run of the 106th ledger script ---
+Unchanged re-run (blob f729998b) against the blob-verified tree:
+
+  - regenerated prediction-ledger-529-703.csv: byte-identical
+    (diff empty) to the published CSV; md5 3e57e863... reproduced.
+  - stdout report: byte-identical (diff empty) to the published
+    ledger-report.txt - on this host even the [E] output-path line
+    matches (same relative path from the repo root).
+  FAILURES: 0. The 106th's ledger is now THIRD-host-verified
+  (106th -> 107th -> 108th), all three byte-identical.
+
+--- Section C: this host's new analysis ---
+Script: class-transfer-holdout-one-hundred-eighth-host.py
+(md5 a1b92298b97b08b10ec41cf8688338cd). Two consecutive runs on
+this host produced byte-identical stdout AND byte-identical
+addendum CSV (determinism check; the bootstrap uses a fixed LCG
+seed 12345, 2000 trials).
+
+  reaudit/output/transfer-holdout-report.txt  md5 629f761cf52fcf55741e34d5ad876264
+  reaudit/output/prediction-addendum-529-703.csv  md5 76f8361071de8c5fc640cb11b42bf0f0
+  (71 rows: 529-544 + 648/650 + 651-703)
+
+FAILURES: 0. Negative controls 3/3 fire (tampered third 560 caught
+by the ledger cross-check; pooled-median-element tamper moves the
+16513 point >10x; ratio intercept +0.01 moves the battery total
+1.2%).
+
+--- Section D: main-movement sweep since the 107th host ---
+Commits on main between the 107th addendum (8224fb63) and session
+start (ff42852b): 7bb25c38, 016fe127, f55e5804, 967d7a42,
+ff42852b - all w143/w142 fast-lane paths except this lane's own
+107th publications; zero n11-lane conflicts. The seven n11 data
+directories this analysis reads were fetched at HEAD ff42852b and
+blob-verified, so the bytes match the publication-time bytes per
+the 106th/107th path-filtered sweeps.
+
+--- Section E: result ---
+FAILURES: 0 in every section.
+Standard 11x11 empty board: UNKNOWN. All rows adoption-pending;
+no verdict consumed; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. The new predictions are
+planning hints with holdout-validated coverage, not evidence about
+any verdict.
