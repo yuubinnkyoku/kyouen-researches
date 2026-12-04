@@ -1,0 +1,46 @@
+[0] input integrity: 16/16 git blob sha1 checks exact at current HEAD;
+    16 unique blobs; 115th kit-5 script/output md5 claims + 41-line claim
+    + audit-log blob machine-checked
+[1] unchanged re-execution x2 of the 115th kit-5 script: both byte-identical
+    to the published output (md5 3d1ddee3f4108750a457f096edb5ee76, exit 0 both times)
+[2] fourteenth structural variant (decimal core): full fit
+    1.1229 -0.01657 env 0.0191; history refit 1.1385 -0.01759 env_h 0.0192;
+    anchored refit 1.1375 -0.01751 env 0.0193; weighted refit 1.1452 -0.01802
+[3] 115th published output regex-parsed: fit lines, cross-class line
+    (worst |rel| + per-row margins), 12-cell matrix line and
+    boundary-distance line all match the decimal recomputation
+[4] domain anchors under the decimal fit: transfer-anchored r574 re-score
+    (pred 15617269, band [15260568, 15973971], gate 15412011 -> INSIDE, |rel| 0.0111 = 58% of the
+    anchored envelope); cross-class 4/4 INSIDE under the history refit,
+    worst |rel| 0.0109 = 57% of envelope_h, per-row margins
+    r574 0.57x / r582 0.09x / r585 0.07x / r580 0.00x
+[5] new layers: (a) 20-cell estimator-by-row verdict matrix (history /
+    anchored / weighted / Theil-Sen / Siegel RM x r574/580/582/585, decimal
+    interval containment): 20/20 INSIDE - the transfer verdicts do not
+    depend on the estimator; (b) minimum-slack audit: the closest cell to
+    a verdict flip still retains 0.3913 of its half-width as slack; (c) boundary-
+    distance audit: min 1.05e-06 over 11 anchors
+[6] negative control A re-fired under the decimal variant; new published-text
+    controls B (r574 margin 0.57x -> 0.67x), C (weighted slope -0.01802 ->
+    -0.01902) and D (matrix 12/12 -> 11/12) all detected by this kit's own
+    reverifier
+
+FAILURES: 0
+
+Second-host verification of the 115th kit 5 stands: unchanged re-execution
+byte-identical, every published number reproduced under string equality by a
+fourteenth structural variant (decimal core), and the 20-cell
+estimator-by-row matrix (20/20 INSIDE) leaves the cross-class 4/4 transfer
+verdict intact - including r574, the only pure out-of-pool target.
+
+Cross-class TRANSFER validation of the per-row rule on published bytes only;
+no measurement was made and no verdict is consumed. Four rows is a small
+sample; r574 is a single above-cap-third test point; the rules' misfire
+probability on the battery is not bounded by this kit.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. No measurement has been made on this
+host.
