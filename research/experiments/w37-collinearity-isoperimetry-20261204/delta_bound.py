@@ -1,6 +1,6 @@
 """Delta lower bound for 150-point subsets of W(3,7):  Delta in {0} u [7, inf).
 
-Chain (each step either algebra proved in README.md/K1647-K1649 or an
+Chain (each step either algebra proved in README.md/K1647-K1650 or an
 exhaustive computation performed here):
 
   step 0  Delta = e(S) - 1200 = (1/2) sum_L d_L^2,  d_L = |S cap L| - 3

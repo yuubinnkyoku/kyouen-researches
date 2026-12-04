@@ -1,9 +1,9 @@
 ---
-id: K1649
+id: K1650
 title: "欠陥閾値は 7（Δ ∈ {0} ∪ [7,∞)、Δ=7 は達成）— W(3,7) の 150 点集合の欠陥距離は 0 か 7 以上"
 kind: proposition
 status: proved
-topics: [geometry, maximum-safe, verification, optimization]
+topics: [geometry, maximum-safe, verification]
 aliases:
 - defect threshold seven for W(3,7)
 - Delta in {0} union [7, infinity) for 150-subsets
@@ -32,7 +32,7 @@ artifacts:
   role: verifier
   note: "T1–T4 の適用、Δ=1..6 の全滅、Δ=7 プロファイルの唯一性、7-clique の完全列挙（3200 個すべて pencil 部分集合）と cross-skew 対の存在、Δ=7 witness の再検証、witness 8 個の V=0 再検証。python delta_bound.py で exit 0（約 18 秒）"
 - path: research/experiments/w37-collinearity-isoperimetry-20261204/build_delta7.py
-  role: constructor
+  role: solver
   note: "Δ=7 の 150 点集合を厳密整数計画（HiGHS）で構成し output/delta7_witness.json に保存する（約 3 分）"
 - path: research/experiments/w37-collinearity-isoperimetry-20261204/output/delta7_witness.json
   role: data

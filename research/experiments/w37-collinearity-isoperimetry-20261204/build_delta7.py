@@ -3,7 +3,7 @@
 The Delta >= 7 bound of delta_bound.py is *sharp*: there is a 150-point set
 whose line-load profile is {2:7, 3:386, 4:7}.  This script builds one.
 
-The Delta = 7 profile is forced (K1649): p = n = 7, every |d_L| = 1, the seven
+The Delta = 7 profile is forced (K1650): p = n = 7, every |d_L| = 1, the seven
 4-lines are concurrent, the seven 2-lines are concurrent, and every 4-line is
 skew to every 2-line.  Here such a pair is found by enumerating the 7-cliques
 of the concurrency graph, and the point set is then produced by an exact
