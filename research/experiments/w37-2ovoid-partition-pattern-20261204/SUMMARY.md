@@ -136,3 +136,17 @@ the plane numbers, or the parameters of the associated two-weight code, is
 already satisfied by honest subsets. The obstruction to Q9.1 has to come from the
 polarity-specific line data — which is where the partition pattern (§2, §5) and
 the local clique theorem (K1643) live.
+
+### A caution about the published mechanism
+
+BLP describe the partition of `W(3,q)` into 2-ovoids by pairing eight Singer
+elliptic quadrics with an extra symmetry `ρσ`. The pairing is **not** automatic:
+for the Singer cycle used above, and for a second one chosen independently, *no*
+union of two orbits is a 2-ovoid at all (0 of 28 pairs each time), so no perfect
+matching of the eight orbits into four 2-ovoids exists. Different Singer cycles
+are conjugate in `GL(4,7)` but not by elements preserving the symplectic form, so
+they sit differently against the polar space; only the `ρσ`-compatible choice
+produces 2-ovoids. Consequently neither `singer_elliptic_probe.py` nor this
+experiment reproduces the partition from a generic Singer cycle — the stored
+partition remains an input, not a derived object. (Only two Singer cycles were
+sampled; this is an observation, not a theorem about all of them.)
