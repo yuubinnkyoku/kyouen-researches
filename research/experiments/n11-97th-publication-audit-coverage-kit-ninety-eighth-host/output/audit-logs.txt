@@ -1,0 +1,44 @@
+== replay-r519-end-ninetyseventh.py (97th kit, unchanged, this host) ==
+k20 head: rows=6928 sha=a6dfdd15854850db
+k314-end: rows=7222 sha=81bd431e9f74403f
+r434-end: rows=7654 sha=1ba11d8e2b8f8bdc MATCH
+r438-end: rows=7658 sha=ebc95cf639f5b5e6 MATCH (90th-kit ladder)
+89th facts CSV (441-703) vs r434-end: 263 rows, in-chain 2 MATCH
+r445-end: rows=7663 sha=ae5ad88e580f0dc5
+r452-end: rows=7669 sha=fb84de4dbd9f441b (94th kit)
+r453..r464 (94th logs): 12 inserts, 12 pins MATCH; r464-end rows=7681 sha=62788b9700985fd7
+r465..r491 (95th kit): 26 inserts, pins MATCH; r491-end rows=7707 sha=81f3592c2da0536e3e8d33faf2ca3a5d4e7be7d5dc709c8400b03138efae7872
+95th facts CSV (492-703) vs r491-end: 212 rows, in-chain 0 MATCH
+r492..r519 (97th kit, recovered 95th gate segment): 28 inserts, 28 pins MATCH; r519-end rows=7735 sha=a68681dcc1bedce51146cbed1868c7a92fe4f55fb999c3475db2104feca19ed2
+kit facts CSV (492-703) vs r519-end: 212 rows, in-chain 28 MATCH
+frontier: row 520 class 12643 key 1188967895959339008:4 legal 91
+remaining per class (492-703): [('12643', 25), ('13758', 53), ('14103', 53), ('16513', 53)]
+ALL PINS MATCH; r519-end reproduced byte-exact from published bytes.
+
+== verify-coverage-520-703-ninetyeighth.py ==
+facts CSV: 212 rows 492..703, class bounds OK, in_chain flags OK
+gate segment 492..519: 28 rows match chain verdict/nodes; row 580 key matches facts
+12643 premeasure: 24 rows; in-chain rows agree with chain (504 cap-INDET exempt); 520..528 pair clean; 529 single-pass
+13758 premeasure: 53 rows, keys/legals match facts, 50 LOSS + 3 WIN (574/582/585)
+13758 WIN rows 574/582/585: gate WIN(1) 4/4 agrees with 96th premeasure WIN (two-impl, node-identical third)
+14103 premeasure: 51 rows, keys/legals match facts, 40 LOSS + 11 WIN, 7 escalations
+cross-class duplicate 580==628: same key, gate LOSS agrees with premeasure LOSS, third 2511005 node-identical
+coverage map: 184 rows -> /home/user/n98/kit98/output/coverage-map-520-703-r519end.csv
+per status: {'premeasure_pair': 110, 'premeasure_single_pass': 1, 'none': 70, 'gate_confirmed_win_unpinned': 3}
+premeasure-only verdict tally: {'WIN': 11, 'LOSS': 100}
+no-evidence rows: 70 (12643: 530..544, 14103: 648/650, 16513: 651..703)
+ALL CONSISTENCY CHECKS PASS.
+
+== verify-gate-segment-raws-ninetyeighth.py ==
+gate raws: 29 rows x 4/4 node-exact, keys/verdicts/nodes match summary CSV and chain (492..519)
+third raws: 29 pairs node-identical; 24 clean @15M, 5 runlimit:cap (504/508/509/517/518); summary CSV matches
+30M third re-runs: 5/5 clean node-identical pairs, verdicts match gate (504L 17,033,104 / 508W 15,584,065 / 509L 16,866,871 / 517L 15,137,063 / 518W 16,088,297)
+two-session agreement: 14 overlapping rows (492..504, 519) node-identical between the dead-session premeasure and the 95th third raws
+ALL RAW-LEVEL CHECKS PASS.
+
+== verify-winrows-raws-ninetyeighth.py ==
+k18 calibration: 4/4 node-exact 2,794,769 result 2 legal 88 @15M (published value)
+r574: gate 4/4 WIN(1) 15412011 @30M walls 153-154; third pair 18493080/18493080 clean ttOv 14298776; 96th premeasure node-identical; key/legal match facts
+r582: gate 4/4 WIN(1) 6807508 @15M walls 67-67; third pair 7907274/7907274 clean ttOv 3713297; 96th premeasure node-identical; key/legal match facts
+r585: gate 4/4 WIN(1) 3172022 @15M walls 29-29; third pair 3628170/3628170 clean ttOv 160768; 96th premeasure node-identical; key/legal match facts
+ALL WIN-ROW RAW CHECKS PASS (two-host, two-implementation agreement at raw level).
