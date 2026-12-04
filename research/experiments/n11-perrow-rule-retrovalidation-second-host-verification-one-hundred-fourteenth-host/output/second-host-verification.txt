@@ -1,0 +1,41 @@
+[0] input integrity: 13/13 git blob sha1 checks exact at current HEAD;
+    113th kit-4 script/output md5 and 112th kit-5 output md5 machine-checked
+[1] unchanged re-execution x2 of the 113th kit-4 script: both byte-identical
+    to the published output (md5 a86b4e1bd75d38c6fd3ec5cd5b297114, exit 0 both times)
+[2] ninth structural variant (partition parsing, Cramer-rule OLS, PRESS/leverage
+    LOO envelope, ratio-form band test): full fit 1.1229 -0.01657 env 0.0191; history refit 1.1385 -0.01759 env_h 0.0192
+    112th kit-5 published output regex-parsed: fit lines, drift line, all 9 per-row
+    lines field-by-field, the 9/9 summary, the total-rule line (actual 47031503, point_h 46.98M, envelope [45.93M, 48.03M], falsification [44.88M, 49.08M]) and the
+    reference band all match under exact print-convention string equality
+[3] 113th kit-4 published output regex-parsed: fit line, full-fit replay layer
+    (worst 0.0110 = 58% of env), Theil-Sen layer (253 slopes, 1.1272 -0.01686, worst 0.0113), envelope_h jackknife (env range [0.0143, 0.0203], flips 0/23) all match
+[4] new layers: (a) critical-envelope-scale margin: the per-row rule holds down
+    to 0.61x envelope_h (worst |rel| = 61% of env_h); the total rule holds down
+    to 0.05x envelope_h (|actual - point| = 4.7% of the band); at 0.5x envelope_h the per-row rule already catches 1/9 rows - the bands are not vacuous
+    (b) fresh-row LOO of the decisive subset (9 eight-row subsets): total verdict
+    INSIDE in 9/9 subsets, per-row verdicts unchanged in 9/9 - no single fresh row
+    is carrying the total verdict
+    (c) leverage diagnostics: max h_ii 0.1973 < 1, trace(H) = 2.0000000000 == 2 exactly - the PRESS route is mathematically exact for this design
+[5] negative controls A/B/C re-fired under the ninth variant; new published-text
+    controls D (112th per-row IN->OUT) and E (112th actual 47031503->47031504)
+    both detected by the string-equality reverifier
+
+FAILURES: 0
+
+Second-host verification of the 113th kit 4 stands: unchanged re-execution
+byte-identical, every published number in both layers reproduced by a ninth
+structural variant (partition parsing, Cramer-rule OLS, PRESS/leverage LOO)
+under exact print-convention string equality, and three new robustness layers
+(critical-envelope margin, fresh-row LOO of the decisive subset, leverage
+diagnostics) leave both registered rules' retro verdicts intact.
+
+Retrospective validation of the RULES only; no measurement was made and no
+verdict is consumed. 9 rows is a small sample; this shows out-of-sample
+credibility on the one published wave-to-wave test, not immunity to misfire.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. No measurement has been made on this
+host.
