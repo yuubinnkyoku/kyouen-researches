@@ -1,0 +1,69 @@
+PASS reg d16: old vs new byte-identical (14900 bytes)
+PASS reg d32: old vs new byte-identical (14948 bytes)
+PASS reg d48: old vs new byte-identical (15855 bytes)
+PASS reg d64: old vs new byte-identical (15006 bytes)
+PASS reg d80: old vs new byte-identical (15595 bytes)
+PASS reg d96: old vs new byte-identical (16018 bytes)
+PASS reg d11: old vs new byte-identical (13031 bytes)
+PASS reg d34: old vs new byte-identical (14495 bytes)
+PASS th d16 k=64: old dirty (formV=8 miss=8 m64=8)
+PASS th d16 k=64: new clean (formV=0 miss=0 structF=0)
+PASS th d16 k=64: truth invariant (realized 264=264, dead 240=240)
+PASS th d16 k=64: old has no m=128 residual
+PASS th d16 k=65: old dirty (formV=8 miss=8 m64=8)
+PASS th d16 k=65: new clean (formV=0 miss=0 structF=0)
+PASS th d16 k=65: truth invariant (realized 702=702, dead 678=678)
+PASS th d16 k=65: old has no m=128 residual
+PASS th d16 k=66: old dirty (formV=4 miss=4 m64=4)
+PASS th d16 k=66: new clean (formV=0 miss=0 structF=0)
+PASS th d16 k=66: truth invariant (realized 312=312, dead 300=300)
+PASS th d16 k=66: old has no m=128 residual
+PASS th d32 k=64: old dirty (formV=8 miss=8 m64=8)
+PASS th d32 k=64: new clean (formV=0 miss=0 structF=0)
+PASS th d32 k=64: truth invariant (realized 264=264, dead 248=248)
+PASS th d32 k=64: old has no m=128 residual
+PASS th d32 k=65: old dirty (formV=8 miss=8 m64=8)
+PASS th d32 k=65: new clean (formV=0 miss=0 structF=0)
+PASS th d32 k=65: truth invariant (realized 702=702, dead 686=686)
+PASS th d32 k=65: old has no m=128 residual
+PASS th d32 k=66: old dirty (formV=4 miss=4 m64=4)
+PASS th d32 k=66: new clean (formV=0 miss=0 structF=0)
+PASS th d32 k=66: truth invariant (realized 312=312, dead 304=304)
+PASS th d32 k=66: old has no m=128 residual
+PASS th d48 k=64: old dirty (formV=2 miss=2 m64=2)
+PASS th d48 k=64: new clean (formV=0 miss=0 structF=0)
+PASS th d48 k=64: truth invariant (realized 264=264, dead 258=258)
+PASS th d48 k=64: old has no m=128 residual
+PASS th d48 k=65: old dirty (formV=1 miss=1 m64=1)
+PASS th d48 k=65: new clean (formV=0 miss=0 structF=0)
+PASS th d48 k=65: truth invariant (realized 702=702, dead 699=699)
+PASS th d48 k=65: old has no m=128 residual
+PASS th d48 k=66: old dirty (formV=2 miss=2 m64=2)
+PASS th d48 k=66: new clean (formV=0 miss=0 structF=0)
+PASS th d48 k=66: truth invariant (realized 312=312, dead 306=306)
+PASS th d48 k=66: old has no m=128 residual
+PASS th d80 k=64: old dirty (formV=8 miss=8 m64=8)
+PASS th d80 k=64: new clean (formV=0 miss=0 structF=0)
+PASS th d80 k=64: truth invariant (realized 264=264, dead 240=240)
+PASS th d80 k=64: old has no m=128 residual
+PASS th d80 k=65: old dirty (formV=8 miss=8 m64=8)
+PASS th d80 k=65: new clean (formV=0 miss=0 structF=0)
+PASS th d80 k=65: truth invariant (realized 702=702, dead 678=678)
+PASS th d80 k=65: old has no m=128 residual
+PASS th d80 k=66: old dirty (formV=2 miss=2 m64=2)
+PASS th d80 k=66: new clean (formV=0 miss=0 structF=0)
+PASS th d80 k=66: truth invariant (realized 312=312, dead 306=306)
+PASS th d80 k=66: old has no m=128 residual
+PASS t2 f=16 k=256 old: m=64 residual only (2, m=128: 0)
+PASS t2 f=32 k=256 old: m=64 (2) AND m=128 (2) residuals
+PASS t2 f=16 k=256 new: clean
+PASS t2 f=32 k=256 new: clean
+PASS t2 f=16 k=256: truth invariant
+PASS t2 f=32 k=256: truth invariant
+PASS t2 f=32 k=256: m=128 count <= m=64 count (co-firing structure)
+PASS t2 f=32 k=257: OOM recorded (.FAILED markers, both engines)
+PASS d96 k=193 fixed: clean (formV=0 miss=0 structF=0, formOK=156)
+PASS d96 k=193: P1-engine repro byte-identical to published w140 patched output
+PASS d96 k=386 (w140 prediction (b)): OOM recorded on this host (.FAILED markers)
+
+ALL CHECKS PASSED
