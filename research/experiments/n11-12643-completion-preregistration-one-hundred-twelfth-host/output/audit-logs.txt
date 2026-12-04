@@ -1,0 +1,156 @@
+=== n11 112th host audit log, kit 3 (audit-only) ===
+Date: 2026-12-04. Host: 112th long-term-lane execution, third kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic
+on published bytes only. Session-start HEAD: cc205fd2; kit 1
+published at c50cb407; kit 2 published at d89bd1df. Kit 3 touched
+no n11-lane file outside its own directory.
+
+--- Section A: input integrity (git blob sha1 verified) ---
+11 checks, all exact:
+  gate-segment-492-519-plus-580 (95th)   3448e3d3...
+  third-30m-reruns-deferred-rows (97th)  16e69956...
+  results-class12643-520-528 (97th)     f1c972a5...
+  worklist-facts-492-703-r528end (97th)  02f08f94...
+  results-class13758-winrows (97th)      81c9df10...
+  calibration-k18.txt (96th)             9150f5f7...
+  calibration-k18.txt (93rd)             ed39266b...
+  calibration-k18-gate.txt (97th)        76ad395f...
+  prediction-ledger-529-703 (106th)     693d2b48...
+  frontier-inputs-529-703 (99th)         cb833b56... (connector-corroborated)
+  premeasure-12643-492-529-recovered     dd1e95c5... (connector-corroborated)
+The first nine are the 111th fetch-back list re-verified by kit 2
+this session; the last two were corroborated against the connector
+API this host (local git-blob computation matches the connector's
+reported SHA).
+
+--- Section B: model rebuild ---
+36 clean pairs from the same raws as kits 106-112; OLS
+1.1229/-0.01657; LOO envelope 0.0191 (excluded-row residual in
+ratio space, max over the 36 refits - kit 2's definition). All
+reproduce the published values.
+
+--- Section C: class history assembly and cross-verification ---
+37 thirds (rows 492-528). Sources: 95th gate-segment (492-519),
+97th results CSV (520-528), 30M A/B node-identical reruns for the
+5 capped rows (504/508/509/517/518). Cross-checks against the
+recovered premeasure CSV (492-504, 519-529):
+  - overlap with the 492-528 history: 23 rows (r529 is in the
+    recovered CSV but outside the history);
+  - all 22 CLEAN overlap rows agree exactly;
+  - the one capped overlap row (504) legitimately differs:
+    recovered = 15M cap value 15000001, history = 30M resolution
+    17033104 (asserted, not silently skipped);
+  - r529: single-pass (A only, B missing, "session died mid-row"),
+    third 10897398, ranks 30/37 = 81st percentile of the history,
+    consistent with the 108th's p81 watch-flag note closed by the
+    109th.
+Class-history stats: min 1,870,383 / q10 2,506,452 / median
+5,714,857 / q90 15,315,864 / max 17,033,104 / mean 7,101,481.
+
+--- Section D: heuristic provenance closure ---
+The 106th ledger's 16 rows 529-544 all carry third_nodes =
+HEURISTIC:4915606 and pred_gate 4,264,780. Machine-verified:
+  - 4,915,606 == r522's measured third in BOTH the 97th results
+    CSV and the recovered premeasure (the transfer constant is a
+    real measured row's third, not an invented number);
+  - pred_gate 4,264,780 == the rebuilt model's fit(4915606)
+    (within 1 node);
+  - the ledger's cond_ratio 0.8676 == the model ratio at the
+    constant;
+  - the constant sits at rank 16/37 of the class history (below
+    the median), which is why the heuristic total (16 x 4,264,780
+    = 68.2M) sits below the exchangeability band's median.
+
+--- Section E: row anchoring ---
+16 rows agree on key(lo)/hi/legal/s5_index/class across the 106th
+ledger, the 97th facts and the 99th frontier inputs: 0 mismatches;
+all in_chain_r528end=0, serving_class 12643.
+
+--- Section F: distributional pre-registration ---
+Exchangeability bootstrap: the 15 unknown thirds (530-544) treated
+as draws with replacement from the 37-row class history; 2000
+trials per RNG; three RNG algorithms (MT seed 110 via
+randrange(37), hand-rolled LCG64, SplitMix64; the LCG/SplitMix
+index takes the high 31 bits mod 37 - a tiny modulo bias,
+irrelevant at these widths and recorded honestly, same note as
+kit 1).
+  MT seed 110: P5 76.9M  P50 99.9M  P95 127.9M
+               P0.5 67.5M  P99.5 143.3M
+  LCG64:       P5 77.1M  P50 100.0M P95 126.4M
+               P0.5 64.2M  P99.5 141.4M
+  SplitMix64:  P5 77.1M  P50 100.1M P95 126.9M
+               P0.5 67.2M  P99.5 144.6M
+PRE-REGISTERED: 16-row all-decisive model-expected total
+sum_i fit(third_i) in [76.9M, 127.9M] (P5-P95); OUTSIDE
+[67.5M, 143.3M] (P0.5-P99.5) falsifies the exchangeability
+assumption (or a transcription), never a verdict. The three RNG
+algorithms agree to a few M at every percentile, so the band is
+not an MT artifact (kit 1's robustness layer inherited).
+
+Cap-count: 5/37 history thirds above the 15M cap (p=0.1351);
+X ~ Binomial(15, p): E[X]=2.03, P(X>=6)=0.0102. PRE-REGISTERED
+band [0, 5] capped rows among 530-544; 6+ falsifies
+exchangeability. Plan ~2 x 30M third escalations.
+
+r529 checkpoint: fresh third pair must be A=B AND exactly
+10,897,398 (97th precedent: 9/9 fresh pairs reproduced recovered
+values node-identically). Deviation falsifies engine/chain-state
+identity; the run must stop and re-anchor.
+
+Conditional scoring rule (post-measurement, kit-2 form): per row
+fit(t_i) x (1 +/- 0.0191); decisive subset [sum fit(t_i) +/- 2 x
+0.0191 x sum t_i]; capped/INDET rows excluded, not scored.
+
+--- Section G: negative controls ---
+A: tampered frontier-vs-ledger key -> detected by the anchor.
+B: tampered r522 third in one artifact -> the two-artifact
+   provenance agreement breaks.
+C: tampered r529 checkpoint value -> fails the checkpoint constant.
+D: tampered ledger legal -> detected against the facts.
+All fire.
+
+--- Section H: draft bugs caught by the kit's own checks ---
+The first run of this host's script reported FAILURES: 3, all in
+the draft script's own parsing/conventions, caught before
+publication:
+  1. the RECOV blob entry carried the 14103 premeasure's sha (a
+     copy error from kit 2's list); the 11th blob check caught it
+     (10/11) and the connector corroborated the correct sha
+     dd1e95c5...
+  2. the frontier parser assumed a header line; the 99th frontier
+     file has NO header (175 lines = rows 529-703), so every row
+     was off by one and all 16 anchor checks fired; fixed by
+     indexing line i as probe_order 529+i and asserting
+     parts[0]=="target".
+  3. the overlap check expected 24 rows but the correct count is
+     23 (r529 is in the recovered CSV but outside the 492-528
+     history), and the capped row 504's legitimate 15M-vs-30M
+     difference was initially scored as a disagreement; fixed by
+     splitting the overlap into clean (must agree) and capped
+     (must be exactly the 15000001/17033104 pair) rows.
+Also caught in the same debugging pass: random.Random has no
+.index() (the bootstrap needed an adapter), and the first LOO
+draft used a different envelope definition than kit 2 (kept-row
+max instead of excluded-row residual), which printed 0.0190 and
+would have drifted from the published 0.0191 convention; replaced
+with kit 2's definition. All fixes applied; the fixed script
+reproduces every published value it touches.
+
+--- Section I: result ---
+FAILURES: 0 in every section. Two consecutive runs of the fixed
+script are byte-identical (determinism; all randomness seeded or
+hand-rolled deterministic).
+Script: prereg-12643-completion-one-hundred-twelfth-host.py
+  md5 6ebe41881e9cadbd95a398af68eadcbd
+Output: prereg-12643-completion.txt (28 lines)
+  md5 9c5fb506bd4e35dfe73c1c30585201b5
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. Everything pre-registered
+above is a falsifiable planning prediction only; it is not evidence
+about any verdict, and no measurement has been made on this host.
