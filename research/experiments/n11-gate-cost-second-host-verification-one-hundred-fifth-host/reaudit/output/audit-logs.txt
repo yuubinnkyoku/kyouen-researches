@@ -1,0 +1,137 @@
+105th host (audit-only) audit log - 2026-12-04
+================================================
+
+Host context
+------------
+105th long-term-lane execution. Audit-only host: no compiler
+toolchain, no git binary, direct network 403; python3 only, GitHub
+reachable exclusively through the connector API (get_file_contents /
+list_commits / get_commit / push_files). No measurements were made
+on this host; every number below is arithmetic on published bytes.
+Standard 11x11 empty board: UNKNOWN. All rows adoption-pending; no
+verdict consumed; nodes/wall_s are df-pn bookkeeping.
+
+Section A: fetch-back of published evidence (16 files)
+-----------------------------------------------------
+All inputs re-fetched from main (HEAD 899ba3f4 at session start)
+via get_file_contents; each file's saved bytes verified against
+the git blob sha1 reported by the API (sha1("blob <len>\0"+bytes)),
+16/16 MATCH, 0 mismatch:
+
+- 97th gate-cost sources (10): gate-raws-r492-519-580.txt,
+  gate-segment-492-519-plus-580-ninetyfifth-host.csv,
+  third-30m-reruns-deferred-rows.txt,
+  premeasure-14103-598-649-ninetysixth-host.csv (R97 kit);
+  gate-raws-520-528.txt, results-class12643-520-528.csv (R97B kit);
+  gate-raws-574-582-585.txt,
+  results-class13758-winrows-574-582-585.csv,
+  calibration-k18-gate.txt, README.md (winrows kit);
+- 96th premeasure: results-class13758-rows545-597.csv;
+- 103rd kit: battery-cost-preview.txt;
+- 99th kit: frontier-inputs-529-703.csv;
+- 102nd kit: input/13758-loss-gate-battery/r580.input.csv;
+- 104th kit: gate-cost-preview-one-hundred-fourth-host.py (blob
+  8803d073..., the post-fixup version), gate-cost-preview.txt.
+
+Section B: unchanged second-host re-run of the 104th script
+----------------------------------------------------------
+gate-cost-preview-one-hundred-fourth-host.py (fetched bytes,
+blob-verified) re-run unchanged with python3 against the fetched
+repo tree: exit 0, output byte-identical (diff) to the published
+reaudit/output/gate-cost-preview.txt. The 104th's gate-side cost
+preview is now second-host-verified (output file:
+rerun-gate-cost-preview-104th-script.txt in this kit).
+
+Section C: independent implementation (this host's own script)
+-------------------------------------------------------------
+independent-gate-cost-verification-one-hundred-fifth-host.py -
+deliberately different structure from the 104th's script: a single
+generic raw parser with per-line layout auto-detection (12-field
+id-bearing lines vs 11-field key-bearing lines) instead of
+per-file hardcoded indices, integrated per-row CSV cross-checks
+(every one of the 42 gate rows compared against its published
+gate_nodes_4of4 and legal), and its own arithmetic. Results
+(FAILURES: 0, full output: independent-verification.txt):
+
+- 42 gate rows / 168 raw passes, 4/4 node-exact, 0 violations;
+  42/42 per-row CSV cross-checks agree.
+- gate throughput 1,024,541,424 nodes / 10,373 s = 98,770 nodes/s.
+- ratio over 36 clean pairs: min 0.8446 (r497) / median 0.8677
+  (104th lower-median convention; standard median 0.8676) /
+  max 0.8842 (r501). Cap-sentinel check: the five replaced rows
+  all carried 15000001 in the CSVs before 30M-rerun replacement;
+  no unexplained >=15M third value remains outside rerun rows
+  and r574.
+- All 104th published numbers reproduced (sections [K] of the
+  output: 8/8 fragment matches + arithmetic equality).
+
+Section D: new findings (all falsifiable, published bytes only)
+--------------------------------------------------------------
+D1. Ratio magnitude drift: Pearson(ratio, ln third) = -0.8410
+    over the 36 clean pairs; -0.8331 within class 12643 alone
+    (so it is not a class-composition artifact). Larger-half vs
+    smaller-half medians: 0.8623 vs 0.8783. Per-class: 12643
+    (n=32) med 0.8674; 13758 (n=3) med 0.8743; WIN (n=4) med
+    0.8647 vs LOSS (n=32) med 0.8688 - class and verdict effects
+    are small compared with the magnitude effect.
+D2. Fitted line on the 36 clean pairs:
+    ratio(t) = 1.1229 - 0.01657 ln(t)
+    (0.8673 @5M, 0.8558 @10M, 0.8491 @15M, 0.8443 @20M,
+    0.8386 @28.3M).
+D3. Held-out validation on the six rows excluded from the ratio
+    sample: r504 0.8470 (fitted 0.8470, resid -0.0000), r508
+    0.8545 (+0.0060), r509 0.8444 (-0.0028), r517 0.8591
+    (+0.0101), r518 0.8507 (+0.0028), r574 0.8334 (-0.0123).
+    All six below the clean-sample median 0.8677; max |resid|
+    0.0123. The drift model survives its only available
+    held-out data.
+D4. Consequence for the 30M-escalation set: r608 23.75M, r611
+    17.00M, r617 15.74M -> 30M; r616 14.83M, r644 14.78M ->
+    predicted to fit @15M (~1.5% margin). Median-based battery
+    estimates shift by only 0.6-2.0% (2.81h / 1.30h / 2.72h
+    conditioned vs 2.83h / 1.33h / 2.75h median-based).
+D5. Determinism checkpoint: 13758 battery row 580 already has
+    published two-impl numbers (gate 2,208,019 4/4 @15M; third
+    pair 2,511,005). The 102nd-kit r580.input.csv key_lo
+    1189231845321998368 matches the gate-segment CSV row 580
+    key. The battery run must reproduce both node-exactly.
+D6. Fresh-row heuristics (labeled heuristic): rows 530-544
+    legal med 87 vs class history med 89; rows 648/650 both
+    legal 100 (top of class 14103 range 78-100); 16513 rows
+    651-703 legal 73-95 with no class history. Frontier row
+    indexing pinned at three independent points (r545 / r580 /
+    r598 keys match the 13758 premeasure, the 102nd-kit r580
+    input, and the 14103 premeasure respectively).
+
+Section E: negative controls (detection power)
+-----------------------------------------------
+NC1: one gate node count tampered in a scratch copy of
+     gate-raws-520-528.txt (2284335 -> 2284336 on one pass):
+     FAILURES: 3 (node-exactness violation [527], CSV
+     cross-check, total-nodes equality). Detected.
+NC2: gate_nodes_4of4 tampered in a scratch copy of the
+     gate-segment CSV (2392778 -> 2392779): FAILURES: 1 (row
+     492 CSV cross-check). Detected.
+Both controls run on scratch copies; main bytes untouched.
+
+Parsing notes
+-------------
+- The two raw layouts are handled by per-line auto-detection
+  (field count 12 vs 11); the 104th's per-file hardcoded indices
+  and the 12-field/11-field caveat are thereby re-confirmed
+  independently.
+- mawk not used; python3 only (104th's mawk segfault caveat
+  moot on this host).
+- k18 third pair 3,206,199 confirmed from the 97th winrows kit
+  README line ("third (this session, earlier): pair 3,206,199 /
+  3,206,199"), matching the 104th script's hardcoded value.
+
+Epistemic state
+---------------
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root
+{60,27}, third move {100,108}, all closure classes (12643,
+13758, 14103, 16513) UNKNOWN at all times. No verdict consumed;
+all rows adoption-pending scratch; WIN/LOSS adjudication belongs
+to the chain owner; nodes/wall_s are df-pn bookkeeping. The
+conditioned model and every number in section D is a prediction
+from published bytes, falsifiable by the next measurement host.
