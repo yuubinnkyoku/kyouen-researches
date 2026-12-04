@@ -1,20 +1,21 @@
-"""Enumerate the 2-ovoids of W(3,7).
+"""Bounded enumeration of the 2-ovoids of W(3,7), and which of them tile.
 
-A 2-ovoid is a 100-point set meeting every line in exactly 2 points.  Repeated
-solving with a blocking clause enumerates them.  Two questions:
+Repeated solving with a blocking clause enumerates 2-ovoids (100-point sets with
+|S cap L| = 2 on every line).  Two questions:
 
-  * how many are there?
-  * do they form the BLP four-partition, i.e. do four pairwise disjoint 2-ovoids
-    cover all 400 points?
+  * how many are there, at least?
+  * do they all belong to the BLP four-partition, or are some non-tiling?
 
-The second matters because K1649's local pattern cut ("at most one of the four
-labelled pairs on a line can be doubled") needs a genuine four-partition of the
-point set into 2-ovoids.
+The second question is the sharp one: `partition4.py` finds a 2-ovoid that has no
+disjoint partner at all, so at least one non-tiling class exists.  This script
+measures how prevalent each class is inside a bounded window.
+
+Kept deliberately memory-light: solutions are compared pairwise afterwards, with
+no all-pairs disjointness dictionary.
 """
 
 from __future__ import annotations
 
-import itertools
 import json
 import time
 
@@ -24,13 +25,11 @@ import polar
 from geom_path import FORMS, Geometry
 
 
-def enumerate_2ovoids(cap: int = 4000, time_box: float = 240.0, sym: bool = False):
+def run(cap: int = 600, time_box: float = 150.0):
     g = Geometry(7, FORMS["01+23"])
-    lines = g.lines
-    n = len(lines[0]) and len(g.points)
+    lines, n = g.lines, len(g.points)
     env = polar.build(7)
     pairs = polar.polar_pairs(env)
-
     found = []
     t0 = time.time()
     with Minicard(bootstrap_with=None, use_timer=True) as s:
@@ -44,50 +43,70 @@ def enumerate_2ovoids(cap: int = 4000, time_box: float = 240.0, sym: bool = Fals
             s.add_atmost([-v for v in lits], 12)
         while len(found) < cap and time.time() - t0 < time_box:
             if not s.solve():
-                return found, True, round(time.time() - t0, 2)
+                break
             model = s.get_model()
-            S = tuple(sorted(v - 1 for v in model if 0 < v <= n))
-            found.append(S)
-            s.add_clause([-v for v in model if 0 < v <= n])
-    return found, False, round(time.time() - t0, 2)
+            found.append(frozenset(v - 1 for v in model if 0 < v <= n))
+            # Exclude *exactly this set*.  A model literal `v` means `v` is true
+            # and `-v` is false, so the negation of the whole assignment is
+            # `-v` for every literal.  Restricting to point variables 1..n keeps
+            # Minicard's internal cardinality auxiliaries out of the clause.
+            block = [-v for v in model if 0 < abs(v) <= n]
+            s.add_clause(block)
+            if len(found) % 100 == 0:
+                print("  enumerated", len(found), f"{time.time()-t0:.1f}s", flush=True)
+    return g, found, round(time.time() - t0, 2)
 
 
 def main() -> None:
-    sols, exhausted, secs = enumerate_2ovoids()
-    sets = [set(s) for s in sols]
-    # pairwise structure
-    caps = [len(a & b) for a, b in itertools.combinations(sets, 2)]
+    g, sets, secs = run()
+    n = len(g.points)
+    # each solution is a genuine 2-ovoid?
+    genuine = sum(1 for S in sets if {sum(1 for x in L if x in S) for L in g.lines} == {2})
+    # pairwise disjointness counts
+    deg = [0] * len(sets)
+    for i in range(len(sets)):
+        for j in range(i + 1, len(sets)):
+            if not (sets[i] & sets[j]):
+                deg[i] += 1
+                deg[j] += 1
+    tiling = [i for i, d in enumerate(deg) if d > 0]
+    isolated = [i for i, d in enumerate(deg) if d == 0]
+    # any 4 pairwise disjoint?
+    quad = None
+    for i in range(len(sets)):
+        if deg[i] == 0:
+            continue
+        for j in range(i + 1, len(sets)):
+            if sets[i] & sets[j]:
+                continue
+            for k in range(j + 1, len(sets)):
+                if (sets[i] | sets[j]) & sets[k]:
+                    continue
+                for l in range(k + 1, len(sets)):
+                    if not ((sets[i] | sets[j] | sets[k]) & sets[l]):
+                        quad = [i, j, k, l]
+                        break
+                if quad:
+                    break
+            if quad:
+                break
+        if quad:
+            break
     out = {
-        "count": len(sols),
-        "exhausted": exhausted,
+        "enumerated": len(sets),
+        "all_genuine_2ovoids": genuine == len(sets),
+        "degenerate_count": len(sets) - genuine,
         "wall_seconds": secs,
-        "pairwise_intersection_hist": {int(v): caps.count(v) for v in sorted(set(caps))} if caps else {},
-        "pairwise_disjoint_pairs": sum(1 for v in caps if v == 0),
+        "has_disjoint_partner": len(tiling),
+        "no_disjoint_partner": len(isolated),
+        "disjoint_degree_hist": {int(d): deg.count(d) for d in sorted(set(deg))},
+        "four_pairwise_disjoint_found": quad is not None,
+        "four_indices": quad,
+        "four_covers_all_points": (len(set().union(*[sets[i] for i in quad])) == n) if quad else None,
     }
-    # look for a four-partition by backtracking over disjointness only
-    four = None
-    disjoint = {i: [j for j in range(len(sets)) if j != i and not (sets[i] & sets[j])] for i in range(len(sets))}
-
-    def extend(chosen):
-        if len(chosen) == 4:
-            return list(chosen) if len(set().union(*[sets[i] for i in chosen])) == 400 else None
-        pool = range(len(sets)) if not chosen else disjoint[chosen[-1]]
-        for j in pool:
-            if chosen and j <= chosen[-1]:
-                continue
-            if chosen and any(sets[j] & sets[i] for i in chosen):
-                continue
-            r = extend(tuple(chosen) + (j,))
-            if r:
-                return r
-        return None
-
-    four = extend(())
-    out["four_partition_found"] = four is not None
-    out["four_partition_indices"] = four
-    print(json.dumps(out, indent=1, sort_keys=True))
+    print(json.dumps({k: v for k, v in out.items()}, indent=1, sort_keys=True))
     with open("output/enum_2ovoids.json", "w") as fh:
-        json.dump({**out, "solutions": [list(s) for s in sols]}, fh, indent=1, sort_keys=True)
+        json.dump({**out, "solutions": [sorted(s) for s in sets]}, fh, indent=1, sort_keys=True)
 
 
 if __name__ == "__main__":
