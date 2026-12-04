@@ -49,7 +49,19 @@ segment (rows 520..703) at the r519-end chain state:
    rows overlapping the dead-session 12643 premeasure
    (492..504, 519) node-identical across the two sessions.
 
-4. **Raw-level audit of the 13758 WIN-row gate battery**
+4. **Raw-vs-CSV consistency of the three premeasure evidence sets**
+   (`reaudit/scripts/verify-premeasure-raws-ninetyeighth.py`,
+   second log): 96th 13758 premeasure (k18 calibration pair
+   node-identical 3,206,199 / 1,825,665 / ttOv 66,792; 53 rows with
+   A/B final passes node-identical; escalations exactly rows 574 and
+   597 to 30M); recovered 12643 premeasure (22 clean pairs + row 504
+   cap-INDET quad + row 529 single-pass; batch log 22/22 PAIR_MATCH
+   agree); recovered 14103 premeasure (44 pairs @15M + 7 escalations
+   with 15M INDET + 30M clean A/B node-identical). Every raw line
+   matches its published CSV row on key, legal, verdict, nodes and
+   both tt counters.
+
+5. **Raw-level audit of the 13758 WIN-row gate battery**
    (`reaudit/scripts/verify-winrows-raws-ninetyeighth.py`):
    k18 calibration 4/4 (2,794,769, result 2); r574/r582/r585 gate
    4/4 node-exact WIN(1) (15,412,011 @30M / 6,807,508 @15M /
@@ -71,8 +83,12 @@ segment (rows 520..703) at the r519-end chain state:
   `a3935befdad7f0e5f1f5deabed5a5e4d999dae7c519de5d80455b5e859553d3f`)
 - `output/coverage-summary-r519end.json` (sha256
   `b013500a5ef36fee5d1c6eb92e573e6c2671b57e612cfee8ff70f421ad9f3960`)
-- `output/audit-logs.txt` (stdout of the four runs on this host,
-  sha256 `9f0d060bb1a6c6d33b3b2263e506704bc94e0e1652cf9b5933c89c178542619f`)
+- `reaudit/scripts/verify-premeasure-raws-ninetyeighth.py` (sha256
+  `b4b0eff2fa3f98eb378a8b94e57603e37dbbc55529ec52cc28c260a7819ce899`,
+  added by the second log: raw-vs-CSV consistency of the three
+  premeasure evidence sets)
+- `output/audit-logs.txt` (stdout of the five runs on this host,
+  sha256 `bfefd2112aeebe0317f434fa6e3bd5834b5ec5785413e3e7d51683d810369d64`)
 
 ## Reproduction
 

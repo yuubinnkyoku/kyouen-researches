@@ -42,3 +42,10 @@ r574: gate 4/4 WIN(1) 15412011 @30M walls 153-154; third pair 18493080/18493080 
 r582: gate 4/4 WIN(1) 6807508 @15M walls 67-67; third pair 7907274/7907274 clean ttOv 3713297; 96th premeasure node-identical; key/legal match facts
 r585: gate 4/4 WIN(1) 3172022 @15M walls 29-29; third pair 3628170/3628170 clean ttOv 160768; 96th premeasure node-identical; key/legal match facts
 ALL WIN-ROW RAW CHECKS PASS (two-host, two-implementation agreement at raw level).
+
+== verify-premeasure-raws-ninetyeighth.py ==
+96th k18 calibration: pair node-identical 3,206,199 / 1,825,665 / ttOv 66,792 / result 2
+96th 13758 premeasure: 53 rows, A/B final passes node-identical, CSV matches, escalations exactly {574, 597}
+12643 premeasure raws: 24 rows (22 clean pairs + 504 cap-INDET quad + 529 single-pass), CSV matches, batch log 22/22 PAIR_MATCH agree
+14103 premeasure raws: 51 rows (44 pairs @15M + 7 escalations with 15M INDET + 30M clean A/B node-identical), CSV matches
+ALL PREMEASURE RAW-CONSISTENCY CHECKS PASS.
