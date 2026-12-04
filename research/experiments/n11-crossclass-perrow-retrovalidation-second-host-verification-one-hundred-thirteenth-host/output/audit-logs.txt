@@ -1,0 +1,79 @@
+=== n11 113th host audit log, kit 5 (audit-only) ===
+Date: 2026-12-04. Host: 113th long-term-lane execution, fifth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+8/8 git blob sha1 checks exact at current HEAD (same input set as
+kits 1-4 of this session's verification chain).
+
+--- Section B: unchanged re-execution ---
+The 112th kit-6 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 a4f78ae72c7fd3ff28b471372c7d0755). The 112th kit 6 is
+now a two-host-verified publication.
+
+--- Section C: sixth structural variant ---
+Manual comma parsing; centered-sum OLS; an algebraic-deletion
+leave-one-out envelope (running sums with the held-out point
+removed in closed form, instead of per-fold refits); a
+squared-difference band test. Comparison discipline: NO numeric
+tolerances anywhere - every published number is regex-parsed from
+the output text and required to equal the variant's value under
+the SAME format string (e.g. "%.4f" % envh == "0.0192"), so a
+variant off in the last printed digit fails loudly. Reproduced:
+both fit lines (full 1.1229/-0.01657 env 0.0191; history
+1.1385/-0.01759 env_h 0.0192), all 4 cross-class rows
+field-by-field (r580 2208151 [2159827, 2256476]; r574 15613282
+[15257380, 15969184]; r582 6794069 [6641892, 6946246]; r585
+3167093 [3097268, 3236917], all IN), the 4/4 summary (worst
+0.0109 = 57% of envelope_h), the r574 above-cap note (third
+18,493,080), the 4 full-fit reference bands, the r580 checkpoint
+line (predicts 2208151 vs measured 2208019, +132 = +0.006%,
+inside [2158498, 2254493]) and the control-B refit numbers
+(1.1883/-0.02070 env 0.0472).
+
+--- Section D: new robustness layers ---
+(a) Pool-membership and extrapolation map: r574 out of pool,
+    log-position 1.139 (13.9% beyond the history log-range);
+    r580/r582/r585 in pool, positions 0.146/0.717/0.329.
+(b) Theil-Sen history refit (median of 253 pairwise slopes):
+    1.1272/-0.01686; 4/4 INSIDE, worst 0.0117 = 61% of env_h.
+(c) envelope_h jackknife (23 leave-one-history-out refits):
+    env_h range [0.0143, 0.0203]; cross-class verdict flips 0/23.
+
+--- Section E: negative controls ---
+A (+20% r574 gate tamper -> OUT), B (5% history gate tamper on
+r492 -> refit 1.1883/-0.02070 env 0.0472, matched by string
+equality), C (halved r574 third, lands under the cap, measured
+gate far outside the band) all re-fire under the variant
+implementation.
+
+--- Section F: draft bugs caught by this kit's own checks ---
+None this time. The print-convention string-equality discipline
+introduced in kit 4 of this session was reused unchanged; the
+r580 checkpoint line was the rounding-sensitive one (p580 =
+2208151.49 -> "2208151", diff +132.49 -> "+132"), and it
+reproduced exactly under the centered-sum variant because the
+float difference from statistics.linear_regression stays in the
+last ulps, far from the rounding boundary - verified in a
+scratch computation before the kit was finalized.
+
+--- Section G: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism).
+Script: crossclass-perrow-retrovalidation-second-host-verification-one-hundred-thirteenth-host.py
+  md5 2d787f64cc6844226625319b1c971e7f
+Output: second-host-verification.txt
+  md5 7c84886774b0b72a1042b63c6971cd2b
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit validates the
+per-row rule's TRANSFER credibility on published bytes only; it is not
+evidence about any verdict, and no measurement has been made on this
+host.
