@@ -1,0 +1,47 @@
+[0] input integrity: 19/19 git blob sha1 checks exact at current HEAD;
+    19 unique blobs; 116th kit-4 script/output md5 claims + 44-line claim
+    + audit-log blob machine-checked
+[1] unchanged re-execution x2 of the 116th kit-4 script: both byte-identical
+    to the published output (md5 29da21395302b41159ed12e28d39b23d, exit 0 both times)
+[2] fifteenth structural variant (exact-rational core): full fit
+    1.1229 -0.01657 env 0.0191; history refit 1.1385 -0.01759 env_h 0.0192
+[3] 116th published output regex-parsed: fit lines, hat-matrix line
+    (max/min h_ii string equality, trace re-derived EXACTLY over the
+    rationals) and three-estimator line all match the exact-rational
+    recomputation
+[4] domain anchors under the exact-rational fit: total-rule line (actual 47031503,
+    point_h 46.98M, envelope [45.93M, 48.03M], falsification [44.88M, 49.08M]),
+    per-row 9/9 INSIDE, total INSIDE
+[5] new layers: (a) exact hat matrix + PRESS: 23-term rational sum
+    trace(H) == 2 EXACTLY (dev 0, vs the decimal 1.66e-57), every h_ii in
+    (0, 1) (max 0.1973, min 0.0435), and the PRESS identity holds EXACTLY
+    for all 23 history rows (max dev 0, vs the decimal 6.80e-60)
+    (b) exact ANOVA: SST == SSR + SSE identically (dev 0), R^2 0.7126;
+    in-sample containment identity 36/36 under the full fit
+    (c) three-estimator total-rule containment: point totals under the history
+    OLS (46.98M), Theil-Sen (46.99M) and Siegel RM (46.97M) all inside the
+    falsification band [44.88M, 49.08M]; per-row 9/9 under all three
+[6] negative controls A/B re-fired under the exact-rational variant; new published-text
+    controls C (history-refit slope -0.01759 -> -0.01769), D (point_h 46.98M ->
+    47.98M), E (hat-matrix max 0.1973 -> 0.2073) and F (full-fit slope
+    -0.01657 -> -0.01667) all detected by this kit's own reverifier
+
+FAILURES: 0
+
+Second-host verification of the 116th kit 4 stands: unchanged re-execution
+byte-identical, every published number reproduced under string equality by a
+fifteenth structural variant (exact-rational core), and three new layers
+(exact hat-matrix + PRESS identities at dev 0, exact ANOVA decomposition
++ in-sample containment identity, three-estimator total-rule containment)
+leave both registered rules' retro verdicts intact.
+
+Retrospective validation of the RULES only; no measurement was made and no
+verdict is consumed. 9 rows is a small sample; this shows out-of-sample
+credibility on the one published wave-to-wave test, not immunity to misfire.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. No measurement has been made on this
+host.

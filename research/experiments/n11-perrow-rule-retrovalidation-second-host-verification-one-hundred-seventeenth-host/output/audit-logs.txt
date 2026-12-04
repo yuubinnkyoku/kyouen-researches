@@ -1,0 +1,91 @@
+=== n11 117th host audit log, kit 4 (audit-only) ===
+Date: 2026-12-04. Host: 117th long-term-lane execution, fourth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 16 input git blob sha1s the 116th kit-4 verified are exact at
+current HEAD (16 unique blobs), plus the 116th kit-4 script,
+output and audit-log blobs (19 checks, 19 unique). The 116th
+script/output md5 self-claims (script 159512cb..., output
+29da2139...) and the 44-line output claim all match this host's
+recomputation.
+
+--- Section B: unchanged re-execution ---
+The 116th kit-4 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 29da21395302b41159ed12e28d39b23d). Each run
+internally re-fires the 115th kit-4 chain once more,
+byte-identical. The 116th kit 4 is now a two-host-verified
+publication.
+
+--- Section C: fifteenth structural variant ---
+Exact-rational (fractions.Fraction) arithmetic end-to-end for
+both fits: hand-written quote-aware state-machine CSV splitter,
+raw-moment normal equations by one-step Gaussian elimination,
+statistics.median, Decimal.ln() at prec 60 as the only
+transcendental ingress converted to an exact rational.
+Comparison discipline: the SAME tolerance convention the chain
+published (string equality on print-convention values); no
+tolerance was adjusted after seeing a comparison. Re-derived and
+matched against the 116th's published text: the fit lines under
+print-convention string equality (full 1.1229 -0.01657 env 0.0191;
+history refit 1.1385 -0.01759 env_h 0.0192), the hat-matrix line
+(max 0.1973, min 0.0435, string equality; trace re-derived
+EXACTLY over the rationals), the three-estimator line
+(Theil-Sen 1.1272 -0.01686, Siegel RM 1.1357 -0.01742) and the
+total-rule line (actual 47031503, point_h 46.98M, envelope
+[45.93M, 48.03M], falsification [44.88M, 49.08M]). Domain
+anchors under the exact-rational fit: 36 clean pairs, 23 clean
+history rows, per-row 9/9 INSIDE, total INSIDE.
+
+--- Section D: new robustness layers ---
+(a) EXACT hat-matrix + PRESS audit: over the rationals the
+    23-term sum of h_ii equals 2 EXACTLY (dev 0, versus the
+    decimal-core 1.66e-57) and for every one of the 23 history
+    rows the leave-one-out refit residual equals
+    resid_i / (1 - h_ii) EXACTLY (max dev 0, versus the decimal
+    6.80e-60) - both identities that held only to 1e-50 under
+    floating/decimal arithmetic are now closed exactly.
+(b) EXACT ANOVA decomposition: SST == SSR + SSE holds
+    identically over the rationals (dev 0) with R^2 0.7126, plus
+    a 36/36 in-sample containment identity under the full fit
+    (each clean pair inside its own envelope by construction,
+    re-derived exactly).
+(c) THREE-ESTIMATOR total-rule containment: the point totals
+    under the history OLS (46.98M), Theil-Sen (46.99M) and
+    Siegel repeated-median (46.97M) refits all lie inside the OLS
+    falsification band [44.88M, 49.08M], with per-row containment
+    re-verified 9/9 under all three estimators.
+
+--- Section E: negative controls ---
+A (x10 tampered fresh third escapes the falsification band) and B
+(tampered history third moves the refit) re-fired under the
+exact-rational variant; NEW published-text controls C (116th
+history-refit slope -0.01759 -> -0.01769), D (116th total-rule
+point_h 46.98M -> 47.98M), E (116th hat-matrix max h_ii 0.1973 ->
+0.2073) and F (116th full-fit slope -0.01657 -> -0.01667) are all
+detected by this kit's own reverifier, proving it reads the
+published bytes. The reverifier checks the fit lines, the
+total-rule actual + point_h and the hat-matrix max h_ii, and
+accepts the untampered 116th text (guard). No-op replace guards
+throughout.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism; one run takes about 5 seconds).
+Script: perrow-rule-retrovalidation-second-host-verification-one-hundred-seventeenth-host.py
+  md5 22adff96ce3d29b188077851c159f96b
+Output: second-host-verification.txt (47 lines)
+  md5 3abc825cb12fa2642063570aee959422
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit verifies published
+arithmetic and adds robustness layers only; the retro-validation
+verified here is a retrospective validation of the RULES, not evidence
+about any verdict, and no measurement has been made on this host.
