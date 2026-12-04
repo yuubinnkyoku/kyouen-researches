@@ -1,0 +1,416 @@
+# w128 Theorem D82 (generalized engine): dead_82 <=> flag_82 ∨ killer_82 ∨ collision_82
+# blocks {3,83} conflicts {5} slack {41} (depth 2) 2-slack depth 3 flag mod 2^2
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3 off) ∨ tw83(A83 off) ∨ tw5c(A5∧nsA5 off ∧ 5|k) ∨ tw41s(pin-aware j>=1 ∧ j<v_41(m)<=v_41(f)+1 ∧ σ=ε_41)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,41}
+
+# WIT-OUT k=83 npgl pat=00000000 wit=[3,83]
+# WIT-OUT k=83 npgl pat=10000000 wit=[83]
+# WIT-OUT k=83 npgl pat=11000000 wit=[83]
+# WIT-OUT k=83 npgl pat=11100000 wit=[83]
+# WIT-OUT k=83 npgl pat=11101000 wit=[83]
+# WIT-OUT k=83 npgl pat=10010100 wit=[83]
+# WIT-OUT k=83 npgl pat=00010100 wit=[3,83]
+# WIT-OUT k=83 npgl pat=11010100 wit=[83]
+# WIT-OUT k=83 npgl pat=11110100 wit=[83]
+# WIT-OUT k=83 npgl pat=11111100 wit=[83]
+# WIT-OUT k=83 gsplit pat=100000000 wit=[3,83]
+# WIT-OUT k=83 gsplit pat=010000000 wit=[2,83]
+# WIT-OUT k=83 gsplit pat=000000000 wit=[2,3,83]
+# WIT-OUT k=83 gsplit pat=110000000 wit=[83]
+# WIT-OUT k=83 gsplit pat=011000000 wit=[2,83]
+# WIT-OUT k=83 gsplit pat=111000000 wit=[83]
+# WIT-OUT k=83 gsplit pat=011100000 wit=[2,83]
+# WIT-OUT k=83 gsplit pat=111100000 wit=[83]
+# WIT-OUT k=83 gsplit pat=011101000 wit=[2,83]
+# WIT-OUT k=83 gsplit pat=010010000 wit=[2,83]
+# WIT-OUT k=83 gsplit pat=111101000 wit=[83]
+# WIT-OUT k=83 gsplit pat=100010100 wit=[3,83]
+# WIT-OUT k=83 gsplit pat=110010100 wit=[83]
+# WIT-OUT k=83 gsplit pat=000010000 wit=[2,3,83]
+# WIT-OUT k=83 gsplit pat=011010000 wit=[2,83]
+# WIT-OUT k=83 gsplit pat=111010100 wit=[83]
+# WIT-OUT k=83 gsplit pat=011110000 wit=[2,83]
+# WIT-OUT k=83 gsplit pat=111110100 wit=[83]
+# WIT-OUT k=83 gsplit pat=011111000 wit=[2,83]
+# WIT-OUT k=83 gsplit pat=111111100 wit=[83]
+# WIT-OUT k=84 npgl pat=11101000000000000000000 wit=[83]
+# WIT-OUT k=84 npgl pat=11111111010010000000000 wit=[83]
+# WIT-OUT k=84 npgl pat=11101000101000000000000 wit=[83]
+# WIT-OUT k=84 npgl pat=11111111111010000000000 wit=[83]
+# WIT-OUT k=84 gsplit pat=1111010000000000000000000 wit=[83]
+# WIT-OUT k=84 gsplit pat=1101000000000000000000000 wit=[2,83]
+# WIT-OUT k=84 gsplit pat=1101101100100000000000000 wit=[2,83]
+# WIT-OUT k=84 gsplit pat=1111111110100100000000000 wit=[83]
+# WIT-OUT k=84 gsplit pat=1101000001010000000000000 wit=[2,83]
+# WIT-OUT k=84 gsplit pat=1111010001010000000000000 wit=[83]
+# WIT-OUT k=84 gsplit pat=1101101101110000000000000 wit=[2,83]
+# WIT-OUT k=84 gsplit pat=1111111111110100000000000 wit=[83]
+# WIT-OUT k=85 npgl pat=00100000000000000 wit=[2,3,83]
+# WIT-OUT k=85 npgl pat=11010100000000000 wit=[5,83]
+# WIT-OUT k=85 npgl pat=10010000000000200 wit=[2,83]
+# WIT-OUT k=85 npgl pat=00000000000000000 wit=[2,3,5,83]
+# WIT-OUT k=85 npgl pat=01001010010000200 wit=[3,83]
+# WIT-OUT k=85 npgl pat=10110000000000000 wit=[2,83]
+# WIT-OUT k=85 npgl pat=01100000000000000 wit=[3,83]
+# WIT-OUT k=85 npgl pat=10011010101000000 wit=[2,5,83]
+# WIT-OUT k=85 npgl pat=01000000000000000 wit=[3,5,83]
+# WIT-OUT k=85 npgl pat=00000000000000200 wit=[2,3,83]
+# WIT-OUT k=85 npgl pat=11110100000000000 wit=[83]
+# WIT-OUT k=85 npgl pat=10010000000000020 wit=[2,5,83]
+# WIT-OUT k=85 npgl pat=00101010000000000 wit=[2,3,83]
+# WIT-OUT k=85 npgl pat=01000000000000200 wit=[3,83]
+# WIT-OUT k=85 npgl pat=01100000000000020 wit=[3,83]
+# WIT-OUT k=85 npgl pat=10010001000000000 wit=[2,5,83]
+# WIT-OUT k=85 npgl pat=11010100000000200 wit=[83]
+# WIT-OUT k=85 npgl pat=01001010010000000 wit=[3,5,83]
+# WIT-OUT k=85 npgl pat=01000001000000000 wit=[3,5,83]
+# WIT-OUT k=85 npgl pat=10010000000000000 wit=[2,5,83]
+# WIT-OUT k=85 npgl pat=11011110111010222 wit=[83]
+# WIT-OUT k=85 npgl pat=10111010101000000 wit=[2,83]
+# WIT-OUT k=85 npgl pat=00001011000000200 wit=[2,3,83]
+# WIT-OUT k=85 npgl pat=11011110111010000 wit=[5,83]
+# WIT-OUT k=85 npgl pat=10110000000000020 wit=[2,83]
+# WIT-OUT k=85 npgl pat=01101010010000000 wit=[3,83]
+# WIT-OUT k=85 npgl pat=01100001000001000 wit=[3,83]
+# WIT-OUT k=85 npgl pat=11010100000000020 wit=[5,83]
+# WIT-OUT k=85 npgl pat=10011010101000200 wit=[2,83]
+# WIT-OUT k=85 npgl pat=00001010000000020 wit=[2,3,5,83]
+# WIT-OUT k=85 npgl pat=11010101000000200 wit=[83]
+# WIT-OUT k=85 npgl pat=11111110111010000 wit=[83]
+# WIT-OUT k=85 npgl pat=00000001000000000 wit=[2,3,5,83]
+# WIT-OUT k=85 npgl pat=01000000000000222 wit=[3,83]
+# WIT-OUT k=85 npgl pat=11011110111010200 wit=[83]
+# WIT-OUT k=85 npgl pat=00100000000000020 wit=[2,3,83]
+# WIT-OUT k=85 npgl pat=11010101000000000 wit=[5,83]
+# WIT-OUT k=85 npgl pat=00001010000000200 wit=[2,3,83]
+# WIT-OUT k=85 npgl pat=01000000000000020 wit=[3,5,83]
+# WIT-OUT k=85 npgl pat=00001010000000000 wit=[2,3,5,83]
+# WIT-OUT k=85 npgl pat=11110100000000020 wit=[83]
+# WIT-OUT k=85 npgl pat=00100001000001000 wit=[2,3,83]
+# WIT-OUT k=85 npgl pat=10011010101000020 wit=[2,5,83]
+# WIT-OUT k=85 npgl pat=10010001000000200 wit=[2,83]
+# WIT-OUT k=85 npgl pat=01001011010000000 wit=[3,5,83]
+# WIT-OUT k=85 npgl pat=00000000000000222 wit=[2,3,83]
+# WIT-OUT k=85 npgl pat=11110101000001000 wit=[83]
+# WIT-OUT k=85 npgl pat=01101010010000020 wit=[3,83]
+# WIT-OUT k=85 npgl pat=11010100000000222 wit=[83]
+# WIT-OUT k=85 npgl pat=00000000000000020 wit=[2,3,5,83]
+# WIT-OUT k=85 npgl pat=00000001000000200 wit=[2,3,83]
+# WIT-OUT k=85 npgl pat=11011111111010200 wit=[83]
+# WIT-OUT k=85 npgl pat=10110001000001000 wit=[2,83]
+# WIT-OUT k=85 npgl pat=11011110111010020 wit=[5,83]
+# WIT-OUT k=85 npgl pat=00001011000000000 wit=[2,3,5,83]
+# WIT-OUT k=85 npgl pat=10010000000000222 wit=[2,83]
+# WIT-OUT k=85 npgl pat=01000001000000200 wit=[3,83]
+# WIT-OUT k=85 npgl pat=10011011101000000 wit=[2,5,83]
+# WIT-OUT k=85 npgl pat=10111010101000020 wit=[2,83]
+# WIT-OUT k=85 npgl pat=01101011010001000 wit=[3,83]
+# WIT-OUT k=85 npgl pat=01001010010000222 wit=[3,83]
+# WIT-OUT k=85 npgl pat=11011111111010000 wit=[5,83]
+# WIT-OUT k=85 npgl pat=10111011101001000 wit=[2,83]
+# WIT-OUT k=85 npgl pat=10011010101000222 wit=[2,83]
+# WIT-OUT k=85 npgl pat=01001011010000200 wit=[3,83]
+# WIT-OUT k=85 npgl pat=01001010010000020 wit=[3,5,83]
+# WIT-OUT k=85 npgl pat=00101010000000020 wit=[2,3,83]
+# WIT-OUT k=85 npgl pat=10011011101000200 wit=[2,83]
+# WIT-OUT k=85 npgl pat=11111110111010020 wit=[83]
+# WIT-OUT k=85 npgl pat=00101011000001000 wit=[2,3,83]
+# WIT-OUT k=85 npgl pat=00001010000000222 wit=[2,3,83]
+# WIT-OUT k=85 npgl pat=11111111111011000 wit=[83]
+# WIT-OUT k=85 gsplit pat=000100000000000000 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=110010000000000000 wit=[2,5,83]
+# WIT-OUT k=85 gsplit pat=010000000000000100 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=000000000000000000 wit=[2,3,5,83]
+# WIT-OUT k=85 gsplit pat=100001010000000100 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=010100000000000000 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=101100000000000000 wit=[3,83]
+# WIT-OUT k=85 gsplit pat=010001000100000000 wit=[2,5,83]
+# WIT-OUT k=85 gsplit pat=100000000000000000 wit=[2,3,5,83]
+# WIT-OUT k=85 gsplit pat=000000000000000100 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=110110000000000000 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=010000000000000010 wit=[2,5,83]
+# WIT-OUT k=85 gsplit pat=000101000000000000 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=111010100000000000 wit=[5,83]
+# WIT-OUT k=85 gsplit pat=101000000000000100 wit=[3,83]
+# WIT-OUT k=85 gsplit pat=100100000000000010 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=010000001000000000 wit=[2,5,83]
+# WIT-OUT k=85 gsplit pat=110010000000000100 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=101001010010000000 wit=[3,5,83]
+# WIT-OUT k=85 gsplit pat=111110100000000000 wit=[83]
+# WIT-OUT k=85 gsplit pat=101000001000000000 wit=[3,5,83]
+# WIT-OUT k=85 gsplit pat=100000000000000100 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=010000000000000000 wit=[2,5,83]
+# WIT-OUT k=85 gsplit pat=111011110111010111 wit=[83]
+# WIT-OUT k=85 gsplit pat=100001010000000000 wit=[2,3,5,83]
+# WIT-OUT k=85 gsplit pat=010101000100000000 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=101000000000000000 wit=[3,5,83]
+# WIT-OUT k=85 gsplit pat=000001001000000100 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=110011010101000000 wit=[2,5,83]
+# WIT-OUT k=85 gsplit pat=010100000000000010 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=101101010010000000 wit=[3,83]
+# WIT-OUT k=85 gsplit pat=111011110111010000 wit=[5,83]
+# WIT-OUT k=85 gsplit pat=100100001000001000 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=110010000000000010 wit=[2,5,83]
+# WIT-OUT k=85 gsplit pat=010001000100000100 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=000001000000000010 wit=[2,3,5,83]
+# WIT-OUT k=85 gsplit pat=111010101000000100 wit=[83]
+# WIT-OUT k=85 gsplit pat=110111010101000000 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=000000001000000000 wit=[2,3,5,83]
+# WIT-OUT k=85 gsplit pat=101001010010000100 wit=[3,83]
+# WIT-OUT k=85 gsplit pat=100100000000000000 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=100000000000000111 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=111010100000000100 wit=[83]
+# WIT-OUT k=85 gsplit pat=111010100000000010 wit=[5,83]
+# WIT-OUT k=85 gsplit pat=110011010101000100 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=000100000000000010 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=110010001000000000 wit=[2,5,83]
+# WIT-OUT k=85 gsplit pat=000001000000000100 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=100101010000000000 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=101000000000000010 wit=[3,5,83]
+# WIT-OUT k=85 gsplit pat=000001000000000000 wit=[2,3,5,83]
+# WIT-OUT k=85 gsplit pat=110110000000000010 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=111010101000000000 wit=[5,83]
+# WIT-OUT k=85 gsplit pat=111111110111010000 wit=[83]
+# WIT-OUT k=85 gsplit pat=000100001000001000 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=010001000100000010 wit=[2,5,83]
+# WIT-OUT k=85 gsplit pat=010000001000000100 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=101001011010000000 wit=[3,5,83]
+# WIT-OUT k=85 gsplit pat=111011110111010100 wit=[83]
+# WIT-OUT k=85 gsplit pat=000000000000000111 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=110110001000001000 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=101101010010000010 wit=[3,83]
+# WIT-OUT k=85 gsplit pat=100000001000000000 wit=[2,3,5,83]
+# WIT-OUT k=85 gsplit pat=110010000000000111 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=000000000000000010 wit=[2,3,5,83]
+# WIT-OUT k=85 gsplit pat=000000001000000100 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=101100001000001000 wit=[3,83]
+# WIT-OUT k=85 gsplit pat=110011011101000100 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=101000000000000111 wit=[3,83]
+# WIT-OUT k=85 gsplit pat=010100001000001000 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=110011010101000010 wit=[2,5,83]
+# WIT-OUT k=85 gsplit pat=000001001000000000 wit=[2,3,5,83]
+# WIT-OUT k=85 gsplit pat=010000000000000111 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=100000000000000010 wit=[2,3,5,83]
+# WIT-OUT k=85 gsplit pat=101000001000000100 wit=[3,83]
+# WIT-OUT k=85 gsplit pat=111110100000000010 wit=[83]
+# WIT-OUT k=85 gsplit pat=111110101000001000 wit=[83]
+# WIT-OUT k=85 gsplit pat=010001001100000000 wit=[2,5,83]
+# WIT-OUT k=85 gsplit pat=111010100000000111 wit=[83]
+# WIT-OUT k=85 gsplit pat=010101000100000010 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=100101011000001000 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=100001010000000111 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=100000001000000100 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=111011111111010000 wit=[5,83]
+# WIT-OUT k=85 gsplit pat=101100000000000010 wit=[3,83]
+# WIT-OUT k=85 gsplit pat=110010001000000100 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=010101001100001000 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=010001000100000111 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=101001011010000100 wit=[3,83]
+# WIT-OUT k=85 gsplit pat=101001010010000010 wit=[3,5,83]
+# WIT-OUT k=85 gsplit pat=000101000000000010 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=010001001100000100 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=100001011000000000 wit=[2,3,5,83]
+# WIT-OUT k=85 gsplit pat=111111110111010010 wit=[83]
+# WIT-OUT k=85 gsplit pat=000101001000001000 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=000001000000000111 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=110111011101001000 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=110011010101000111 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=100101010000000010 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=111011111111010100 wit=[83]
+# WIT-OUT k=85 gsplit pat=111011110111010010 wit=[5,83]
+# WIT-OUT k=85 gsplit pat=101101011010001000 wit=[3,83]
+# WIT-OUT k=85 gsplit pat=101001010010000111 wit=[3,83]
+# WIT-OUT k=85 gsplit pat=110011011101000000 wit=[2,5,83]
+# WIT-OUT k=85 gsplit pat=100001011000000100 wit=[2,3,83]
+# WIT-OUT k=85 gsplit pat=100001010000000010 wit=[2,3,5,83]
+# WIT-OUT k=85 gsplit pat=110111010101000010 wit=[2,83]
+# WIT-OUT k=85 gsplit pat=111111111111011000 wit=[83]
+k=4 npgl M=12 patterns=4 dead82=3 (flag=2 killerA=1 killerB=0 collision=0) sources=b3:1 collapse-check=3
+k=4 gsplit M=24 patterns=8 dead82=7 (flag=4 killerA=3 killerB=0 collision=0) sources=b3:2,s2:1 collapse-check=7
+k=5 npgl M=60 patterns=12 dead82=10 (flag=0 killerA=9 killerB=0 collision=4) sources=b3:6,s2:3 collapse-check=10
+k=5 gsplit M=120 patterns=18 dead82=16 (flag=0 killerA=15 killerB=0 collision=6) sources=b3:6,s2:9 collapse-check=16
+k=6 npgl M=60 patterns=8 dead82=6 (flag=4 killerA=2 killerB=0 collision=0) sources=s2:2 collapse-check=6
+k=6 gsplit M=120 patterns=12 dead82=10 (flag=8 killerA=2 killerB=0 collision=0) sources=s2:2 collapse-check=10
+k=7 npgl M=210 patterns=12 dead82=8 (flag=4 killerA=4 killerB=0 collision=0) sources=b3:4 collapse-check=8
+k=7 gsplit M=420 patterns=24 dead82=20 (flag=8 killerA=12 killerB=0 collision=0) sources=b3:4,s2:8 collapse-check=20
+k=8 npgl M=168 patterns=16 dead82=14 (flag=8 killerA=6 killerB=0 collision=0) sources=b3:4,s2:2 collapse-check=14
+k=8 gsplit M=336 patterns=24 dead82=20 (flag=12 killerA=8 killerB=0 collision=0) sources=b3:6,s2:2 collapse-check=20
+k=9 npgl M=504 patterns=24 dead82=20 (flag=12 killerA=8 killerB=0 collision=0) sources=s2:8 collapse-check=20
+k=9 gsplit M=1008 patterns=32 dead82=24 (flag=16 killerA=8 killerB=0 collision=0) sources=s2:8 collapse-check=24
+k=10 npgl M=360 patterns=27 dead82=23 (flag=0 killerA=21 killerB=0 collision=9) sources=b3:9,s2:12 collapse-check=23
+k=10 gsplit M=720 patterns=36 dead82=28 (flag=9 killerA=15 killerB=0 collision=12) sources=b3:9,s2:6 collapse-check=28
+k=11 npgl M=990 patterns=18 dead82=10 (flag=6 killerA=4 killerB=0 collision=0) sources=b3:4 collapse-check=10
+k=11 gsplit M=1980 patterns=36 dead82=28 (flag=12 killerA=16 killerB=0 collision=0) sources=b3:4,s2:12 collapse-check=28
+k=12 npgl M=660 patterns=16 dead82=12 (flag=12 killerA=0 killerB=0 collision=0) sources=- collapse-check=12
+k=12 gsplit M=1320 patterns=32 dead82=28 (flag=24 killerA=4 killerB=0 collision=0) sources=s2:4 collapse-check=28
+k=13 npgl M=1716 patterns=24 dead82=18 (flag=0 killerA=18 killerB=0 collision=0) sources=b3:12,s2:6 collapse-check=18
+k=13 gsplit M=3432 patterns=36 dead82=30 (flag=0 killerA=30 killerB=0 collision=0) sources=b3:12,s2:18 collapse-check=30
+k=14 npgl M=1092 patterns=24 dead82=20 (flag=8 killerA=12 killerB=0 collision=0) sources=b3:8,s2:4 collapse-check=20
+k=14 gsplit M=2184 patterns=36 dead82=32 (flag=20 killerA=12 killerB=0 collision=0) sources=b3:8,s2:4 collapse-check=32
+k=15 npgl M=2730 patterns=24 dead82=16 (flag=12 killerA=0 killerB=0 collision=8) sources=- collapse-check=16
+k=15 gsplit M=5460 patterns=48 dead82=40 (flag=24 killerA=12 killerB=0 collision=16) sources=s2:12 collapse-check=40
+k=16 npgl M=1680 patterns=48 dead82=40 (flag=24 killerA=16 killerB=0 collision=0) sources=b3:12,s2:4 collapse-check=40
+k=16 gsplit M=3360 patterns=64 dead82=52 (flag=32 killerA=20 killerB=0 collision=0) sources=b3:16,s2:4 collapse-check=52
+k=17 npgl M=4080 patterns=48 dead82=36 (flag=0 killerA=36 killerB=0 collision=0) sources=b3:24,s2:12 collapse-check=36
+k=17 gsplit M=8160 patterns=60 dead82=42 (flag=0 killerA=42 killerB=0 collision=0) sources=b3:24,s2:18 collapse-check=42
+k=18 npgl M=2448 patterns=32 dead82=24 (flag=16 killerA=8 killerB=0 collision=0) sources=s2:8 collapse-check=24
+k=18 gsplit M=4896 patterns=40 dead82=28 (flag=24 killerA=4 killerB=0 collision=0) sources=s2:4 collapse-check=28
+k=19 npgl M=5814 patterns=18 dead82=10 (flag=6 killerA=4 killerB=0 collision=0) sources=b3:4 collapse-check=10
+k=19 gsplit M=11628 patterns=36 dead82=28 (flag=12 killerA=16 killerB=0 collision=0) sources=b3:4,s2:12 collapse-check=28
+k=20 npgl M=3420 patterns=36 dead82=28 (flag=18 killerA=6 killerB=0 collision=12) sources=b3:6 collapse-check=28
+k=20 gsplit M=6840 patterns=72 dead82=64 (flag=36 killerA=24 killerB=0 collision=24) sources=b3:12,s2:12 collapse-check=64
+k=21 npgl M=7980 patterns=48 dead82=40 (flag=32 killerA=8 killerB=0 collision=0) sources=s2:8 collapse-check=40
+k=21 gsplit M=15960 patterns=72 dead82=64 (flag=48 killerA=16 killerB=0 collision=0) sources=s2:16 collapse-check=64
+k=22 npgl M=4620 patterns=48 dead82=40 (flag=16 killerA=24 killerB=0 collision=0) sources=b3:16,s2:8 collapse-check=40
+k=22 gsplit M=9240 patterns=72 dead82=64 (flag=40 killerA=24 killerB=0 collision=0) sources=b3:16,s2:8 collapse-check=64
+k=23 npgl M=10626 patterns=24 dead82=16 (flag=8 killerA=8 killerB=0 collision=0) sources=b3:8 collapse-check=16
+k=23 gsplit M=21252 patterns=48 dead82=40 (flag=16 killerA=24 killerB=0 collision=0) sources=b3:8,s2:16 collapse-check=40
+k=24 npgl M=6072 patterns=32 dead82=28 (flag=24 killerA=4 killerB=0 collision=0) sources=s2:4 collapse-check=28
+k=24 gsplit M=12144 patterns=48 dead82=40 (flag=36 killerA=4 killerB=0 collision=0) sources=s2:4 collapse-check=40
+k=25 npgl M=13800 patterns=60 dead82=52 (flag=0 killerA=50 killerB=0 collision=12) sources=b3:30,s2:20 collapse-check=52
+k=25 gsplit M=27600 patterns=80 dead82=64 (flag=0 killerA=60 killerB=0 collision=16) sources=b3:30,s2:30 collapse-check=64
+k=26 npgl M=7800 patterns=54 dead82=45 (flag=0 killerA=45 killerB=0 collision=0) sources=b3:27,s2:18 collapse-check=45
+k=26 gsplit M=15600 patterns=72 dead82=54 (flag=18 killerA=36 killerB=0 collision=0) sources=b3:27,s2:9 collapse-check=54
+k=27 npgl M=17550 patterns=36 dead82=18 (flag=18 killerA=0 killerB=0 collision=0) sources=- collapse-check=18
+k=27 gsplit M=35100 patterns=72 dead82=54 (flag=36 killerA=18 killerB=0 collision=0) sources=s2:18 collapse-check=54
+k=28 npgl M=9828 patterns=48 dead82=36 (flag=32 killerA=4 killerB=0 collision=0) sources=b3:4 collapse-check=36
+k=28 gsplit M=19656 patterns=96 dead82=84 (flag=64 killerA=20 killerB=0 collision=0) sources=b3:8,s2:12 collapse-check=84
+k=29 npgl M=21924 patterns=48 dead82=30 (flag=0 killerA=30 killerB=0 collision=0) sources=b3:12,s2:18 collapse-check=30
+k=29 gsplit M=43848 patterns=72 dead82=54 (flag=0 killerA=54 killerB=0 collision=0) sources=b3:12,s2:42 collapse-check=54
+k=30 npgl M=12180 patterns=48 dead82=40 (flag=24 killerA=12 killerB=0 collision=16) sources=s2:12 collapse-check=40
+k=30 gsplit M=24360 patterns=72 dead82=64 (flag=48 killerA=12 killerB=0 collision=24) sources=s2:12 collapse-check=64
+k=31 npgl M=26970 patterns=24 dead82=16 (flag=8 killerA=8 killerB=0 collision=0) sources=b3:8 collapse-check=16
+k=31 gsplit M=53940 patterns=48 dead82=40 (flag=16 killerA=24 killerB=0 collision=0) sources=b3:8,s2:16 collapse-check=40
+k=32 npgl M=14880 patterns=64 dead82=52 (flag=32 killerA=20 killerB=0 collision=0) sources=b3:16,s2:4 collapse-check=52
+k=32 gsplit M=29760 patterns=80 dead82=64 (flag=40 killerA=24 killerB=0 collision=0) sources=b3:20,s2:4 collapse-check=64
+k=33 npgl M=32736 patterns=60 dead82=48 (flag=40 killerA=8 killerB=0 collision=0) sources=s2:8 collapse-check=48
+k=33 gsplit M=65472 patterns=72 dead82=56 (flag=48 killerA=8 killerB=0 collision=0) sources=s2:8 collapse-check=56
+k=34 npgl M=17952 patterns=60 dead82=42 (flag=0 killerA=42 killerB=0 collision=0) sources=b3:30,s2:12 collapse-check=42
+k=34 gsplit M=35904 patterns=72 dead82=48 (flag=12 killerA=36 killerB=0 collision=0) sources=b3:30,s2:6 collapse-check=48
+k=35 npgl M=39270 patterns=72 dead82=56 (flag=24 killerA=24 killerB=0 collision=24) sources=b3:24 collapse-check=56
+k=35 gsplit M=78540 patterns=144 dead82=128 (flag=48 killerA=72 killerB=0 collision=48) sources=b3:24,s2:48 collapse-check=128
+k=36 npgl M=21420 patterns=64 dead82=48 (flag=48 killerA=0 killerB=0 collision=0) sources=- collapse-check=48
+k=36 gsplit M=42840 patterns=128 dead82=112 (flag=96 killerA=16 killerB=0 collision=0) sources=s2:16 collapse-check=112
+k=37 npgl M=46620 patterns=72 dead82=48 (flag=0 killerA=48 killerB=0 collision=0) sources=b3:24,s2:24 collapse-check=48
+k=37 gsplit M=93240 patterns=108 dead82=84 (flag=0 killerA=84 killerB=0 collision=0) sources=b3:24,s2:60 collapse-check=84
+k=38 npgl M=25308 patterns=36 dead82=28 (flag=12 killerA=16 killerB=0 collision=0) sources=b3:8,s2:8 collapse-check=28
+k=38 gsplit M=50616 patterns=54 dead82=46 (flag=30 killerA=16 killerB=0 collision=0) sources=b3:8,s2:8 collapse-check=46
+k=39 npgl M=54834 patterns=24 dead82=12 (flag=12 killerA=0 killerB=0 collision=0) sources=- collapse-check=12
+k=39 gsplit M=109668 patterns=48 dead82=36 (flag=24 killerA=12 killerB=0 collision=0) sources=s2:12 collapse-check=36
+k=40 npgl M=29640 patterns=96 dead82=88 (flag=48 killerA=36 killerB=0 collision=32) sources=b3:24,s2:12 collapse-check=88
+k=40 gsplit M=59280 patterns=144 dead82=128 (flag=72 killerA=48 killerB=0 collision=48) sources=b3:36,s2:12 collapse-check=128
+k=41 npgl M=63960 patterns=72 dead82=60 (flag=0 killerA=60 killerB=0 collision=0) sources=b3:36,s2:24 collapse-check=60
+k=41 gsplit M=127920 patterns=96 dead82=72 (flag=0 killerA=72 killerB=0 collision=0) sources=b3:36,s2:36 collapse-check=72
+k=42 npgl M=34440 patterns=72 dead82=64 (flag=48 killerA=16 killerB=0 collision=0) sources=s2:16 collapse-check=64
+k=42 gsplit M=68880 patterns=96 dead82=80 (flag=72 killerA=8 killerB=0 collision=0) sources=s2:8 collapse-check=80
+k=43 npgl M=74046 patterns=24 dead82=16 (flag=8 killerA=8 killerB=0 collision=0) sources=b3:8 collapse-check=16
+k=43 gsplit M=148092 patterns=48 dead82=40 (flag=16 killerA=24 killerB=0 collision=0) sources=b3:8,s2:16 collapse-check=40
+k=44 npgl M=39732 patterns=48 dead82=40 (flag=32 killerA=8 killerB=0 collision=0) sources=b3:8 collapse-check=40
+k=44 gsplit M=79464 patterns=96 dead82=88 (flag=64 killerA=24 killerB=0 collision=0) sources=b3:16,s2:8 collapse-check=88
+k=45 npgl M=85140 patterns=96 dead82=80 (flag=48 killerA=24 killerB=0 collision=32) sources=s2:24 collapse-check=80
+k=45 gsplit M=170280 patterns=144 dead82=128 (flag=72 killerA=48 killerB=0 collision=48) sources=s2:48 collapse-check=128
+k=46 npgl M=45540 patterns=72 dead82=56 (flag=24 killerA=32 killerB=0 collision=0) sources=b3:16,s2:16 collapse-check=56
+k=46 gsplit M=91080 patterns=108 dead82=92 (flag=60 killerA=32 killerB=0 collision=0) sources=b3:16,s2:16 collapse-check=92
+k=47 npgl M=97290 patterns=36 dead82=20 (flag=12 killerA=8 killerB=0 collision=0) sources=b3:8 collapse-check=20
+k=47 gsplit M=194580 patterns=72 dead82=56 (flag=24 killerA=32 killerB=0 collision=0) sources=b3:8,s2:24 collapse-check=56
+k=48 npgl M=51888 patterns=48 dead82=40 (flag=36 killerA=4 killerB=0 collision=0) sources=s2:4 collapse-check=40
+k=48 gsplit M=103776 patterns=64 dead82=52 (flag=48 killerA=4 killerB=0 collision=0) sources=s2:4 collapse-check=52
+k=49 npgl M=110544 patterns=80 dead82=68 (flag=32 killerA=36 killerB=0 collision=0) sources=b3:24,s2:12 collapse-check=68
+k=49 gsplit M=221088 patterns=100 dead82=82 (flag=40 killerA=42 killerB=0 collision=0) sources=b3:24,s2:18 collapse-check=82
+k=50 npgl M=58800 patterns=120 dead82=96 (flag=0 killerA=90 killerB=0 collision=24) sources=b3:60,s2:30 collapse-check=96
+k=50 gsplit M=117600 patterns=150 dead82=114 (flag=30 killerA=75 killerB=0 collision=30) sources=b3:60,s2:15 collapse-check=114
+k=51 npgl M=124950 patterns=54 dead82=27 (flag=27 killerA=0 killerB=0 collision=0) sources=- collapse-check=27
+k=51 gsplit M=249900 patterns=108 dead82=81 (flag=54 killerA=27 killerB=0 collision=0) sources=s2:27 collapse-check=81
+k=52 npgl M=66300 patterns=72 dead82=54 (flag=36 killerA=18 killerB=0 collision=0) sources=b3:18 collapse-check=54
+k=52 gsplit M=132600 patterns=144 dead82=126 (flag=72 killerA=54 killerB=0 collision=0) sources=b3:36,s2:18 collapse-check=126
+k=53 npgl M=140556 patterns=48 dead82=36 (flag=0 killerA=36 killerB=0 collision=0) sources=b3:24,s2:12 collapse-check=36
+k=53 gsplit M=281112 patterns=72 dead82=60 (flag=0 killerA=60 killerB=0 collision=0) sources=b3:24,s2:36 collapse-check=60
+k=54 npgl M=74412 patterns=48 dead82=36 (flag=24 killerA=12 killerB=0 collision=0) sources=s2:12 collapse-check=36
+k=54 gsplit M=148824 patterns=72 dead82=60 (flag=48 killerA=12 killerB=0 collision=0) sources=s2:12 collapse-check=60
+k=55 npgl M=157410 patterns=72 dead82=48 (flag=24 killerA=12 killerB=0 collision=24) sources=b3:12 collapse-check=48
+k=55 gsplit M=314820 patterns=144 dead82=120 (flag=48 killerA=60 killerB=0 collision=48) sources=b3:12,s2:48 collapse-check=120
+k=56 npgl M=83160 patterns=192 dead82=168 (flag=128 killerA=40 killerB=0 collision=0) sources=b3:16,s2:24 collapse-check=168
+k=56 gsplit M=166320 patterns=288 dead82=240 (flag=192 killerA=48 killerB=0 collision=0) sources=b3:24,s2:24 collapse-check=240
+k=57 npgl M=175560 patterns=144 dead82=128 (flag=96 killerA=32 killerB=0 collision=0) sources=s2:32 collapse-check=128
+k=57 gsplit M=351120 patterns=192 dead82=160 (flag=128 killerA=32 killerB=0 collision=0) sources=s2:32 collapse-check=160
+k=58 npgl M=92568 patterns=72 dead82=60 (flag=0 killerA=60 killerB=0 collision=0) sources=b3:36,s2:24 collapse-check=60
+k=58 gsplit M=185136 patterns=96 dead82=72 (flag=24 killerA=48 killerB=0 collision=0) sources=b3:36,s2:12 collapse-check=72
+k=59 npgl M=195054 patterns=24 dead82=16 (flag=8 killerA=8 killerB=0 collision=0) sources=b3:8 collapse-check=16
+k=59 gsplit M=390108 patterns=48 dead82=40 (flag=16 killerA=24 killerB=0 collision=0) sources=b3:8,s2:16 collapse-check=40
+k=60 npgl M=102660 patterns=48 dead82=40 (flag=36 killerA=0 killerB=0 collision=16) sources=- collapse-check=40
+k=60 gsplit M=205320 patterns=96 dead82=88 (flag=72 killerA=12 killerB=0 collision=32) sources=s2:12 collapse-check=88
+k=61 npgl M=215940 patterns=48 dead82=36 (flag=0 killerA=36 killerB=0 collision=0) sources=b3:24,s2:12 collapse-check=36
+k=61 gsplit M=431880 patterns=72 dead82=60 (flag=0 killerA=60 killerB=0 collision=0) sources=b3:24,s2:36 collapse-check=60
+k=62 npgl M=113460 patterns=48 dead82=40 (flag=16 killerA=24 killerB=0 collision=0) sources=b3:16,s2:8 collapse-check=40
+k=62 gsplit M=226920 patterns=72 dead82=64 (flag=40 killerA=24 killerB=0 collision=0) sources=b3:16,s2:8 collapse-check=64
+k=63 npgl M=238266 patterns=48 dead82=32 (flag=32 killerA=0 killerB=0 collision=0) sources=- collapse-check=32
+k=63 gsplit M=476532 patterns=96 dead82=80 (flag=64 killerA=16 killerB=0 collision=0) sources=s2:16 collapse-check=80
+k=64 npgl M=124992 patterns=120 dead82=88 (flag=60 killerA=28 killerB=0 collision=0) sources=b3:20,s2:8 collapse-check=88
+k=64 gsplit M=249984 patterns=144 dead82=104 (flag=72 killerA=32 killerB=0 collision=0) sources=b3:24,s2:8 collapse-check=104
+k=65 npgl M=262080 patterns=324 dead82=228 (flag=0 killerA=180 killerB=0 collision=108) sources=b3:108,s2:72 collapse-check=228
+k=65 gsplit M=524160 patterns=378 dead82=258 (flag=0 killerA=198 killerB=0 collision=126) sources=b3:108,s2:90 collapse-check=258
+k=66 npgl M=137280 patterns=144 dead82=112 (flag=96 killerA=16 killerB=0 collision=0) sources=s2:16 collapse-check=112
+k=66 gsplit M=274560 patterns=168 dead82=128 (flag=120 killerA=8 killerB=0 collision=0) sources=s2:8 collapse-check=128
+k=67 npgl M=287430 patterns=48 dead82=32 (flag=16 killerA=16 killerB=0 collision=0) sources=b3:16 collapse-check=32
+k=67 gsplit M=574860 patterns=96 dead82=80 (flag=32 killerA=48 killerB=0 collision=0) sources=b3:16,s2:32 collapse-check=80
+k=68 npgl M=150348 patterns=48 dead82=36 (flag=24 killerA=12 killerB=0 collision=0) sources=b3:12 collapse-check=36
+k=68 gsplit M=300696 patterns=96 dead82=84 (flag=48 killerA=36 killerB=0 collision=0) sources=b3:24,s2:12 collapse-check=84
+k=69 npgl M=314364 patterns=48 dead82=40 (flag=32 killerA=8 killerB=0 collision=0) sources=s2:8 collapse-check=40
+k=69 gsplit M=628728 patterns=72 dead82=64 (flag=48 killerA=16 killerB=0 collision=0) sources=s2:16 collapse-check=64
+k=70 npgl M=164220 patterns=144 dead82=128 (flag=48 killerA=72 killerB=0 collision=48) sources=b3:48,s2:24 collapse-check=128
+k=70 gsplit M=328440 patterns=216 dead82=200 (flag=120 killerA=72 killerB=0 collision=72) sources=b3:48,s2:24 collapse-check=200
+k=71 npgl M=342930 patterns=48 dead82=32 (flag=16 killerA=16 killerB=0 collision=0) sources=b3:16 collapse-check=32
+k=71 gsplit M=685860 patterns=96 dead82=80 (flag=32 killerA=48 killerB=0 collision=0) sources=b3:16,s2:32 collapse-check=80
+k=72 npgl M=178920 patterns=128 dead82=112 (flag=96 killerA=16 killerB=0 collision=0) sources=s2:16 collapse-check=112
+k=72 gsplit M=357840 patterns=192 dead82=160 (flag=144 killerA=16 killerB=0 collision=0) sources=s2:16 collapse-check=160
+k=73 npgl M=373176 patterns=54 dead82=42 (flag=0 killerA=42 killerB=0 collision=0) sources=b3:18,s2:24 collapse-check=42
+k=73 gsplit M=746352 patterns=72 dead82=48 (flag=0 killerA=48 killerB=0 collision=0) sources=b3:18,s2:30 collapse-check=48
+k=74 npgl M=194472 patterns=54 dead82=42 (flag=0 killerA=42 killerB=0 collision=0) sources=b3:18,s2:24 collapse-check=42
+k=74 gsplit M=388944 patterns=72 dead82=48 (flag=18 killerA=30 killerB=0 collision=0) sources=b3:18,s2:12 collapse-check=48
+k=75 npgl M=405150 patterns=40 dead82=24 (flag=20 killerA=0 killerB=0 collision=8) sources=- collapse-check=24
+k=75 gsplit M=810300 patterns=80 dead82=64 (flag=40 killerA=20 killerB=0 collision=16) sources=s2:20 collapse-check=64
+k=76 npgl M=210900 patterns=72 dead82=60 (flag=48 killerA=12 killerB=0 collision=0) sources=b3:12 collapse-check=60
+k=76 gsplit M=421800 patterns=144 dead82=132 (flag=96 killerA=36 killerB=0 collision=0) sources=b3:24,s2:12 collapse-check=132
+k=77 npgl M=438900 patterns=216 dead82=192 (flag=120 killerA=72 killerB=0 collision=0) sources=b3:48,s2:24 collapse-check=192
+k=77 gsplit M=877800 patterns=324 dead82=300 (flag=180 killerA=120 killerB=0 collision=0) sources=b3:48,s2:72 collapse-check=300
+k=78 npgl M=228228 patterns=96 dead82=72 (flag=48 killerA=24 killerB=0 collision=0) sources=s2:24 collapse-check=72
+k=78 gsplit M=456456 patterns=144 dead82=120 (flag=96 killerA=24 killerB=0 collision=0) sources=s2:24 collapse-check=120
+k=79 npgl M=474474 patterns=48 dead82=32 (flag=16 killerA=16 killerB=0 collision=0) sources=b3:16 collapse-check=32
+k=79 gsplit M=948948 patterns=96 dead82=80 (flag=32 killerA=48 killerB=0 collision=0) sources=b3:16,s2:32 collapse-check=80
+k=80 npgl M=246480 patterns=144 dead82=128 (flag=72 killerA=48 killerB=0 collision=48) sources=b3:36,s2:12 collapse-check=128
+k=80 gsplit M=492960 patterns=192 dead82=168 (flag=96 killerA=60 killerB=0 collision=64) sources=b3:48,s2:12 collapse-check=168
+k=81 npgl M=511920 patterns=128 dead82=96 (flag=64 killerA=32 killerB=0 collision=0) sources=s2:32 collapse-check=96
+k=81 gsplit M=1023840 patterns=160 dead82=112 (flag=80 killerA=32 killerB=0 collision=0) sources=s2:32 collapse-check=112
+k=82 npgl M=265680 patterns=120 dead82=72 (flag=0 killerA=72 killerB=0 collision=0) sources=b3:24,s2:48 collapse-check=72
+k=82 gsplit M=531360 patterns=150 dead82=78 (flag=30 killerA=48 killerB=0 collision=0) sources=b3:24,s2:24 collapse-check=78
+k=83 npgl M=551286 patterns=30 dead82=22 (flag=10 killerA=12 killerB=0 collision=0) sources=b3:4,b83:8 collapse-check=22
+k=83 gsplit M=1102572 patterns=60 dead82=52 (flag=20 killerA=32 killerB=0 collision=0) sources=b3:4,b83:8,s2:20 collapse-check=52
+k=84 npgl M=285852 patterns=48 dead82=44 (flag=40 killerA=4 killerB=0 collision=0) sources=b83:4 collapse-check=44
+k=84 gsplit M=571704 patterns=96 dead82=92 (flag=80 killerA=12 killerB=0 collision=0) sources=b83:4,s2:8 collapse-check=92
+k=85 npgl M=592620 patterns=144 dead82=132 (flag=0 killerA=126 killerB=0 collision=48) sources=b3:72,b83:18,s2:36 collapse-check=132
+k=85 gsplit M=1185240 patterns=216 dead82=204 (flag=0 killerA=198 killerB=0 collision=72) sources=b3:72,b83:18,s2:108 collapse-check=204
+k=86 npgl M=307020 patterns=96 dead82=80 (flag=32 killerA=48 killerB=0 collision=0) sources=b3:32,s2:16 collapse-check=80
+k=86 gsplit M=614040 patterns=144 dead82=128 (flag=80 killerA=48 killerB=0 collision=0) sources=b3:32,s2:16 collapse-check=128
+k=87 npgl M=635970 patterns=48 dead82=24 (flag=24 killerA=0 killerB=0 collision=0) sources=- collapse-check=24
+k=87 gsplit M=1271940 patterns=96 dead82=72 (flag=48 killerA=24 killerB=0 collision=0) sources=s2:24 collapse-check=72
+k=88 npgl M=329208 patterns=96 dead82=88 (flag=64 killerA=24 killerB=0 collision=0) sources=b3:16,s2:8 collapse-check=88
+k=88 gsplit M=658416 patterns=144 dead82=128 (flag=96 killerA=32 killerB=0 collision=0) sources=b3:24,s2:8 collapse-check=128
+k=89 npgl M=681384 patterns=72 dead82=60 (flag=0 killerA=60 killerB=0 collision=0) sources=b3:36,s2:24 collapse-check=60
+k=89 gsplit M=1362768 patterns=96 dead82=72 (flag=0 killerA=72 killerB=0 collision=0) sources=b3:36,s2:36 collapse-check=72
+
+# realized patterns: 13987 ; dead_82: 11292 (flag 5848) ; alive_82: 2695
+# D82 predicate (flag ∨ killer ∨ collision) vs truth: 13987 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 13987 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 13987 OK, 0 FALSE-POSITIVE, 0 MISS ; FP j-classes: j41(0/1/deep): 0/0/0
+# refined ⟹ dead (W82): 10778 OK, 0 VIOLATIONS
+# blocking rules B82 vs brute force: 262602 OK, 0 VIOLATIONS
+# construction: alive 2695 OK / 0 FAIL ; non-flag dead: local-fail 824, verification-fail 4620 (collision deaths 1175, non-flag collision 824, non-flag killer-only 4620)
+# killers: A-type 5151, B-type 0 ; structure OK 5151 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:2594 b3:2497 b83:60 s41:0
+# B-type killers by k: NONE
+# collisions: 5:1175 (total 1175; non-flag 5:824 = 824)
+# witnesses: 11292 OK, 222 VIOLATIONS (allowed {2,3,5,41})
+# monotonicity: 2=>82:OK 41=>82:OK
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (2,41,82): AAA:2695 AAD:32 ADD:16 DAD:11230 DDD:14
+# witness distribution: [2]:2015 F:[2,3]:1487 [3]:1373 F:[2]:1076 [2,3]:1070 F:[3]:826 [5]:293 F:[2,7]:244 [2,5]:192 F:[7]:172 F:[2,3,7]:172 [3,5]:168 F:[3,7]:140 F:[11]:134 F:[2,11]:132 F:[2,3,5]:126 F:[2,3,11]:122 F:[3,11]:114 [2,3,5]:111 F:[2,5]:89 F:[2,19]:72 F:[2,3,19]:64 F:[19]:52 F:[3,5]:48 [83]:48 [2,83]:48 F:[3,19]:44 F:[2,23]:40 [2,3,83]:38 F:[23]:32
