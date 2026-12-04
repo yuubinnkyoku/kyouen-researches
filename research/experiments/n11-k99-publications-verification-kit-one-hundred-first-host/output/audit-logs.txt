@@ -1,0 +1,57 @@
+=== [A] 99th host kit scripts, unchanged run on this (101st) host ===
+--- verify-r528-raws-ninetyninth.py ---
+D input manifest: 9 files OK
+A gate battery: 9 rows x4 passes, 4/4 node-exact, consolidated multiset OK
+B third impl: 9 pairs node-identical, consolidated multiset OK
+C results CSV vs raws: 9 rows all fields MATCH
+scen extension rows json: 9 rows MATCH gate raws and results CSV
+FAILURES: 0
+ALL RAW-LEVEL CHECKS PASS
+--- verify-r528-vs-premeasure-ninetyninth.py ---
+1 premeasure A/B pairs 520..528: node-identical, clean
+2 r528 third pairs vs premeasure pairs: 9 rows x all fields node-identical
+3 recovered premeasure CSV rows 520..528: all fields MATCH raws
+FAILURES: 0
+CROSS-HOST CORROBORATION AUDIT PASS
+--- build-coverage-r528end-ninetyninth.py (rebuild to /tmp/k99rebuild3) ---
+1 static fields 520..703: 184 rows agree between r528end facts and r519end map
+2 coverage-map-520-703-r528end.csv: 184 rows
+3 coverage-summary-r528end.json: per_status={'gate_confirmed_loss_in_chain': 9, 'gate_confirmed_win_unpinned': 3, 'none': 70, 'premeasure_pair': 101, 'premeasure_single_pass': 1}
+  remaining 529..703 per class: {'12643': 16, '13758': 53, '14103': 53, '16513': 53}
+4 next-battery inputs: 16 rows (529 re-pair + 530..544 fresh), manifest written
+FAILURES: 0
+COVERAGE MAP + NEXT-BATTERY KIT BUILD PASS
+byte-identity: map/summary/17 inputs vs published:
+byte-identical 18/18
+
+=== [B] 97th r528-end kit replay, unchanged, this host (convergence with 99th) ===
+r519-end reproduced: rows=7735 sha=a68681dcc1bedce5
+r520-end: rows=7736 sha=d7199b2648d9c8e3 verdict=2 nodes=9046833 MATCH
+r521-end: rows=7737 sha=fcc4d482c31b7e5c verdict=2 nodes=8175733 MATCH
+r522-end: rows=7738 sha=b1ded737e1f65000 verdict=2 nodes=4263602 MATCH
+r523-end: rows=7739 sha=0dddf9b5a2eef38d verdict=2 nodes=3546727 MATCH
+r524-end: rows=7740 sha=993726bcca017af5 verdict=2 nodes=2262770 MATCH
+r525-end: rows=7741 sha=ae65effef8217734 verdict=2 nodes=6377263 MATCH
+r526-end: rows=7742 sha=58f8021cc2a637cc verdict=2 nodes=7707589 MATCH
+r527-end: rows=7743 sha=637716e720484aed verdict=2 nodes=2284335 MATCH
+r528-end: rows=7744 sha=cc44c7c6f45e6ee1 verdict=2 nodes=3366651 MATCH
+r528-end: rows=7744 sha=cc44c7c6f45e6ee1
+facts CSV (492-703) vs r528-end: 212 rows, in-chain 37 MATCH
+frontier: row 529 class 12643 key 1188967893811856384:4 legal 88
+remaining per class (492-703): [('12643', 16), ('13758', 53), ('14103', 53), ('16513', 53)]
+ALL PINS MATCH; r528-end reproduced byte-exact from published bytes.
+
+=== [C] 101st host independent verification of the 99th publications ===
+chain rebuilt: rows=7744 sha=cc44c7c6f45e6ee1 (r528-end pin MATCH)
+next-battery inputs 529-544: manifest 16/16, format ok, keys/legal match facts, all 16 ABSENT from chain
+frontier inputs 529-703: 175 rows, all keys absent from chain, 1:1 with facts CSV
+coverage map rows 520-528: gate_confirmed_loss_in_chain, verdicts equal chain rows
+carried premeasure verdicts value-checked: 13758 53/53, 14103 51/51, row 529 single-pass LOSS
+per-status counts match published summary: {'gate_confirmed_loss_in_chain': 9, 'premeasure_single_pass': 1, 'none': 70, 'premeasure_pair': 101, 'gate_confirmed_win_unpinned': 3}
+FAILURES: 0
+K99 PUBLICATIONS INDEPENDENT VERIFICATION PASS
+
+=== [D] 101st host full verification of the 100th host's class-16513 battery kit inputs (rows 651-703, all 53 files fetched from main) ===
+k100 16513 battery inputs: 53/53 rows verified (manifest sha256 + format + key/legal vs r528end facts + class 16513 + fresh)
+FAILURES: 0
+K100 16513 BATTERY INPUTS FULL VERIFICATION PASS

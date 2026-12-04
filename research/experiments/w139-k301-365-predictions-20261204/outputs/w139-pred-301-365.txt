@@ -1,0 +1,99 @@
+# w139pred: pre-registered only-f_b growth-row predictions, k=301..365 (PREDICTION, not measurement)
+# predictor: CORRECTED union (complete conflict sets, w137/K1635) — the union that was
+# machine-verified EXACT (both directions) on the complete measured band k=181..300
+# (w137 90 rows + w138 30 rows, the latter pre-registered then verified 120/120).
+
+# (A) regression of the corrected union on the published w137+w138 sweeps (k=181..300, 120 rows):
+#   pair (44,88): growth rows 36, in-union rows 36, both 36 -> EXACT (both directions)
+#   pair (34,82): growth rows 3, in-union rows 3, both 3 -> EXACT (both directions)
+#   pair (42,84): growth rows 101, in-union rows 101, both 101 -> EXACT (both directions)
+#   pair (30,90): growth rows 36, in-union rows 36, both 36 -> EXACT (both directions)
+#   REGRESSION PASS: corrected union reproduces all 120 measured rows of all four pairs.
+
+# (B) pre-registered predictions, k=301..365 (falsifiable: a measured no-growth row
+#     listed here, or a measured growth row not listed here, falsifies the predictor):
+# pair (44,88) corrected wins {16,32,89} divs {17} flagdiff p%8=1 & p%16!=1
+#   predicted growth rows: 304(win:16) 305(win:16) 306(win:16) 313(flagdiff:p=313) 320(win:16) 321(win:16) 322(win:16) 323(div:17) 328(flagdiff:p=41) 336(win:16) 337(win:16) 338(win:16) 340(div:17) 352(win:16) 353(win:16) 354(win:16) 356(win:89) 357(win:89) 358(win:89) 365(flagdiff:p=73)
+# pair (34,82) corrected wins {83,1681} divs {}
+#   predicted growth rows: 332(win:83) 333(win:83) 334(win:83)
+# pair (42,84) corrected wins {5,8,13,16,29} divs {} flagdiff p%4=1 & p%8!=1
+#   predicted growth rows: 301(win:5) 302(win:5) 303(flagdiff:p=101) 304(win:8) 305(win:5) 306(win:5) 307(win:5) 310(win:5) 311(win:5) 312(win:5) 313(win:8) 314(win:8) 315(win:5) 316(win:5) 317(win:5) 318(flagdiff:p=53) 319(win:29) 320(win:5) 321(win:5) 322(win:5) 325(win:5) 326(win:5) 327(win:5) 328(win:8) 329(win:8) 330(win:5) 331(win:5) 332(win:5) 333(flagdiff:p=37) 335(win:5) 336(win:5) 337(win:5) 338(win:8) 339(win:13) 340(win:5) 341(win:5) 342(win:5) 344(win:8) 345(win:5) 346(win:5) 347(win:5) 348(win:29) 349(win:29) 350(win:5) 351(win:5) 352(win:5) 353(win:8) 354(win:8) 355(win:5) 356(win:5) 357(win:5) 360(win:5) 361(win:5) 362(win:5) 364(win:13) 365(win:5)
+# pair (30,90) corrected wins {19,27} divs {37,181}
+#   predicted growth rows: 304(win:19) 305(win:19) 306(win:19) 323(win:19) 324(win:19) 325(win:19) 326(win:27) 333(div:37) 342(win:19) 343(win:19) 344(win:19) 351(win:27) 352(win:27) 353(win:27) 361(win:19) 362(win:19) 363(win:19)
+
+# lcm pre-check (sD u nD, engine convention; reference max measured k=299: L=26,463,294):
+#   k=301: L=26,999,700  [(42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=302: L=13,635,300  [(42,84)win:5]
+#   k=303: L=27,543,306  [(42,84)flagdiff:p=101]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=304: L=13,908,912  [(44,88)win:16, (42,84)win:8, (30,90)win:19]
+#   k=305: L=28,094,160  [(44,88)win:16, (42,84)win:5, (30,90)win:19]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=306: L=14,186,160  [(44,88)win:16, (42,84)win:5, (30,90)win:19]
+#   k=307: L=28,652,310  [(42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=310: L=14,751,660  [(42,84)win:5]
+#   k=311: L=29,790,690  [(42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=312: L=15,039,960  [(42,84)win:5]
+#   k=313: L=30,371,016  [(44,88)flagdiff:p=313, (42,84)win:8]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=314: L=15,331,992  [(42,84)win:8]
+#   k=315: L=30,958,830  [(42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=316: L=15,627,780  [(42,84)win:5]
+#   k=317: L=31,554,180  [(42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=318: L=15,927,348  [(42,84)flagdiff:p=53]
+#   k=319: L=32,157,114  [(42,84)win:29]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=320: L=16,230,720  [(44,88)win:16, (42,84)win:5]
+#   k=321: L=32,767,680  [(44,88)win:16, (42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=322: L=16,537,920  [(44,88)win:16, (42,84)win:5]
+#   k=323: L=33,385,926  [(44,88)div:17, (30,90)win:19]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=324: L=16,848,972  [(30,90)win:19]
+#   k=325: L=34,011,900  [(42,84)win:5, (30,90)win:19]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=326: L=17,163,900  [(42,84)win:5, (30,90)win:27]
+#   k=327: L=34,645,650  [(42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=328: L=17,482,728  [(44,88)flagdiff:p=41, (42,84)win:8]
+#   k=329: L=35,287,224  [(42,84)win:8]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=330: L=17,805,480  [(42,84)win:5]
+#   k=331: L=35,936,670  [(42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=332: L=18,132,180  [(34,82)win:83, (42,84)win:5]
+#   k=333: L=36,594,036  [(34,82)win:83, (42,84)flagdiff:p=37, (30,90)div:37]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=334: L=18,462,852  [(34,82)win:83]
+#   k=335: L=37,259,370  [(42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=336: L=18,797,520  [(44,88)win:16, (42,84)win:5]
+#   k=337: L=37,932,720  [(44,88)win:16, (42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=338: L=19,136,208  [(44,88)win:16, (42,84)win:8]
+#   k=339: L=38,614,134  [(42,84)win:13]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=340: L=19,478,940  [(44,88)div:17, (42,84)win:5]
+#   k=341: L=39,303,660  [(42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=342: L=19,825,740  [(42,84)win:5, (30,90)win:19]
+#   k=343: L=40,001,346  [(30,90)win:19]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=344: L=20,176,632  [(42,84)win:8, (30,90)win:19]
+#   k=345: L=40,707,240  [(42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=346: L=20,531,640  [(42,84)win:5]
+#   k=347: L=41,421,390  [(42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=348: L=20,890,788  [(42,84)win:29]
+#   k=349: L=42,143,844  [(42,84)win:29]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=350: L=21,254,100  [(42,84)win:5]
+#   k=351: L=42,874,650  [(42,84)win:5, (30,90)win:27]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=352: L=21,621,600  [(44,88)win:16, (42,84)win:5, (30,90)win:27]
+#   k=353: L=43,613,856  [(44,88)win:16, (42,84)win:8, (30,90)win:27]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=354: L=21,993,312  [(44,88)win:16, (42,84)win:8]
+#   k=355: L=44,361,510  [(42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=356: L=22,369,260  [(44,88)win:89, (42,84)win:5]
+#   k=357: L=45,117,660  [(44,88)win:89, (42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=358: L=22,749,468  [(44,88)win:89]
+#   k=360: L=23,133,960  [(42,84)win:5]
+#   k=361: L=46,655,640  [(42,84)win:5, (30,90)win:19]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=362: L=23,522,760  [(42,84)win:5, (30,90)win:19]
+#   k=363: L=47,437,566  [(30,90)win:19]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   k=364: L=23,915,892  [(42,84)win:13]
+#   k=365: L=48,228,180  [(44,88)flagdiff:p=73, (42,84)win:5]  (ABOVE k=299 max — feasibility note: w135/w136/w137/w138 ran rows by actual lcm, not estimate)
+#   range max: k=365 L=48,228,180 (above the k=299 reference; ~1.8x)
+
+# mechanism notes for k=301..365:
+#   (44,88) conflict firings: C17 (p=17) at k=306,323,340,357
+#   (30,90) conflict firings: C37 (p=37) at k=333 ; C181 (p=181) at k=362
+#   (44,88) flag-diff firings: k=313 flag p=313 ; k=328 flag p=41 ; k=356 flag p=89 ; k=365 flag p=73
+#   (42,84) flag-diff firings: k=303 flag p=101 ; k=305 flag p=5 ; k=305 flag p=61 ; k=310 flag p=5 ; k=312 flag p=13 ; k=314 flag p=157 ; k=315 flag p=5 ; k=317 flag p=317 ; k=318 flag p=53 ; k=319 flag p=29 ; k=320 flag p=5 ; k=325 flag p=5 ; k=325 flag p=13 ; k=327 flag p=109 ; k=330 flag p=5 ; k=333 flag p=37 ; k=335 flag p=5 ; k=338 flag p=13 ; k=340 flag p=5 ; k=345 flag p=5 ; k=346 flag p=173 ; k=348 flag p=29 ; k=349 flag p=349 ; k=350 flag p=5 ; k=351 flag p=13 ; k=355 flag p=5 ; k=360 flag p=5 ; k=362 flag p=181 ; k=364 flag p=13 ; k=365 flag p=5
+# next firings beyond the range (context): C181 (divs of (30,90)) 3rd at k=543; b83 5th window at
+#   k=415..417; b89 5th window at k=445..447; the (34,82) 17^2=289 window 2nd period at k=578..580
+#   (w138 only-34 break attribution: only-34 = 0 is predicted for EVERY row of 301..365).
+
+# epistemic status: (A) finite complete enumeration on the measured band (diff-level, row-independent).
+#   (B) PREDICTION. Registered 2026-12-04T04:47:53.281Z before any k>300 row was measured.

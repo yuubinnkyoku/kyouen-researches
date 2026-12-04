@@ -17,8 +17,7 @@ artifacts:
   - {path: research/experiments/w54-e1-family-stabilizer-20261202/w54-PROOF.md, role: proof, note: "定理A・系B・定理C（正規化群）・系C'（中心化群）・系D（軌道分離）・系E/Fの全称証明（全標数・成分比較）"}
   - {path: research/experiments/w54-e1-family-stabilizer-20261202/w54.js, role: verifier, note: "独立実装。q∈{2,3,4,5,7,8,9,11,13,16,25,27}でT1..T9全ALL PASS（q=13はG0全列挙4,798,248要素でN_G0(U⁻)集合一致、q≤9でC_G0(U⁻)・点安定化群の全列挙集合一致、q≤7で無秩序軌道全数）"}
   - {path: research/experiments/w54-e1-family-stabilizer-20261202/w54b.js, role: verifier, note: "定理G（flip族）検証。q∈{2,3,4,5,7,8,9,11,13,16,25,27}でT10A..T10D全ALL PASS（q≤7はG0全要素列挙でflip元集合の完全一致、標数2はStab_unord=flip族∪向き保存安定化族と一致）"}
-  - {path: research/experiments/w54-e1-family-stabilizer-20261
-202/README.md, role: manifest, note: "主張表・再現方法・実行環境開示"}
+  - {path: research/experiments/w54-e1-family-stabilizer-20261202/README.md, role: manifest, note: "主張表・再現方法・実行環境開示"}
   - {path: research/experiments/w54-e1-family-stabilizer-20261202/outputs/w54_q13.txt, role: output, note: "q=13（G0全列挙・|N|=26,364）ALL PASS・10.7s"}
 ---
 

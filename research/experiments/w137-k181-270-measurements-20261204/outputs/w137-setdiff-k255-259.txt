@@ -1,0 +1,43 @@
+# w133 k<=259 universe: w131/w129 future-prediction verification (w127/w129/w131 methodology, k=255..259, both sides)
+# universe rows (k,side,pat): 1740 (w124 published realized-pattern convention)
+# dead set D_f = { (k,side,pat) : class contains no f-th power }; key = "k|side|pat"
+
+# singleton dead counts (diff-level, no witness battery):
+#   dead_30 = 1356
+#   dead_34 = 1284
+#   dead_42 = 1346
+#   dead_44 = 1530
+#   dead_82 = 1284
+#   dead_84 = 1552
+#   dead_88 = 1566
+#   dead_90 = 1364
+
+== pair f=44 vs f=88 [future-prediction] w131: C89 fires for 44 at k=89 (window k=p), 89 is an inert-until-k>=88 block for 88 -> only-44 > 0 expected, reversing D44 subset D88
+   |D_44|=1530  |D_88|=1566  |D_a∩D_b|=1530  only-44=0  only-88=36
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 255|gsplit:276vs280 255|npgl:132vs136 256|gsplit:232vs236 256|npgl:204vs208 257|gsplit:180vs186 257|npgl:162vs168 258|gsplit:84vs88 258|npgl:76vs80
+   only-f88 by k: k=255:8 k=256:8 k=257:12 k=258:8
+   only-f88 by k,side: 255 npgl:4 255 gsplit:4 256 npgl:4 256 gsplit:4 257 npgl:6 257 gsplit:6 258 npgl:4 258 gsplit:4
+   only-f88 sample keys (<=20): 255|npgl|1101010000000000000 ; 255|npgl|1111010001000000000 ; 255|npgl|1101010010100000000 ; 255|npgl|1111010011100000000 ; 255|gsplit|11101010000000000000 ; 255|gsplit|11111010001000000000 ; 255|gsplit|11101010010100000000 ; 255|gsplit|11111010011100000000 ; 256|npgl|11111100000000000000000 ; 256|npgl|11111110101000100000000 ; 256|npgl|11111100000101000000000 ; 256|npgl|11111110101101100000000 ; 256|gsplit|1111110000000000000000000 ; 256|gsplit|1111110101010001000000000 ; 256|gsplit|1111110000001010000000000 ; 256|gsplit|1111110101011011000000000 ; 257|npgl|1111110000000000 ; 257|npgl|1111111010101000 ; 257|npgl|1111110000000010 ; 257|npgl|1111110000000002
+
+== pair f=34 vs f=82 [delayed-split] w129: D_34 = D_82 up to k=81; b83 (f=82 f+1-block) fires at k>=82 -> only-82 > 0 expected
+   |D_34|=1284  |D_82|=1284  |D_a∩D_b|=1284  only-34=0  only-82=0
+   SET-IDENTITY: YES (D_34 = D_82 as sets)
+   per-k-row count equality: ALL 10 ROWS EQUAL
+
+== pair f=42 vs f=84 [contrast] w131: monotone containment D_42 subset D_84 (only-84 = 416/460 at k<=57/61) — persistence check in the extended universe
+   |D_42|=1346  |D_84|=1552  |D_a∩D_b|=1346  only-42=0  only-84=206
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 255|gsplit:240vs264 255|npgl:96vs120 256|gsplit:200vs232 256|npgl:176vs204 257|gsplit:132vs180 257|npgl:120vs162 258|gsplit:94vs96 258|npgl:84vs86 259|gsplit:138vs140 259|npgl:66vs68
+   only-f84 by k: k=255:48 k=256:60 k=257:90 k=258:4 k=259:4
+   only-f84 by k,side: 255 npgl:24 255 gsplit:24 256 npgl:28 256 gsplit:32 257 npgl:42 257 gsplit:48 258 npgl:2 258 gsplit:2 259 npgl:2 259 gsplit:2
+   only-f84 sample keys (<=20): 255|npgl|1000000000000200000 ; 255|npgl|1000010000000200000 ; 255|npgl|1000000000000202020 ; 255|npgl|1010000000000200000 ; 255|npgl|1000101000000200000 ; 255|npgl|1010000000000202020 ; 255|npgl|1010010001000200000 ; 255|npgl|1000010000000202020 ; 255|npgl|1000000010100200000 ; 255|npgl|1010101000000200000 ; 255|npgl|1000111000000200000 ; 255|npgl|1000101010100200000 ; 255|npgl|1010000010100200000 ; 255|npgl|1000010010100200000 ; 255|npgl|1010111001000200000 ; 255|npgl|1000000010100202020 ; 255|npgl|1010010001000202020 ; 255|npgl|1010101010100200000 ; 255|npgl|1010000010100202020 ; 255|npgl|1010010011100200000
+
+== pair f=30 vs f=90 [contrast] w131: monotone containment D_30 subset D_90 (only-90 = 86/103 at k<=57/61) — persistence check in the extended universe
+   |D_30|=1356  |D_90|=1364  |D_a∩D_b|=1356  only-30=0  only-90=8
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 259|gsplit:132vs136 259|npgl:60vs64
+   only-f90 by k: k=259:8
+   only-f90 by k,side: 259 npgl:4 259 gsplit:4
+   only-f90 sample keys (<=20): 259|npgl|1110000000000 ; 259|npgl|1110111010000 ; 259|npgl|1110000100000 ; 259|npgl|1110111110000 ; 259|gsplit|11110000000000 ; 259|gsplit|11110111010000 ; 259|gsplit|11110000100000 ; 259|gsplit|11110111110000
+

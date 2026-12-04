@@ -1,0 +1,109 @@
+104th host (audit-only) audit log - 2026-12-04
+================================================
+
+Host context
+------------
+104th long-term-lane execution. Audit-only host: no compiler
+toolchain, no git binary, direct network 403; python3 only, GitHub
+reachable exclusively through the connector API (get_file_contents /
+push_files / list_commits). No measurements were made on this host;
+every number below is arithmetic on published bytes. Standard 11x11
+empty board: UNKNOWN. All rows adoption-pending; no verdict consumed;
+nodes/wall_s are df-pn bookkeeping.
+
+Section A: fetch-back of published evidence (219 files)
+-------------------------------------------------------
+All inputs were re-fetched from main via get_file_contents and
+verified against the git blob sha1 reported by the API before use:
+
+- 218 files fetched through the established extraction pipeline
+  (fetch log: 218 OK, 3 MISMATCH rows are directory-LISTING
+  pseudo-entries, not files; no file fetch failed).
+- k20 head cache (290,436 bytes, blob 1d72b308...) verified manually
+  (last console bundle trimmed by one trailing newline artifact;
+  blob sha1 re-confirmed after trim).
+Total 219 files reproduce the parts of main this host audits:
+chain sources (55th/90th/91st/94th/95th/97th kits + logs), evidence
+(facts CSV, coverage map, frontier-inputs, coverage summary, 13758
+results/raws A/B, 14103 premeasure CSV/raws), 102nd kit (110 files),
+99th kit (17), 100th kit (54), 103rd kit (7), and the 97th gate-cost
+sources (gate-raws r492-519+580 / 520-528 / 574-582-585, gate-segment
+CSV, third-raws, third-30m reruns, results CSVs, k18 calibration).
+
+Section B: unchanged cross-host re-run of the 103rd host's publications
+-----------------------------------------------------------------------
+Four published scripts were re-run unchanged against the fetched
+bytes (full output: reaudit/output/rerun-outputs.txt):
+
+[1/4] verify-k102-kits-one-hundred-third-host.py
+  -> chain r528-end 7,744 rows pin cc44c7c6f45e6ee1 MATCH (all 9
+     per-row pins MATCH); 103 kit inputs verified; raws-vs-CSV
+     53/53 + 51/51; 30M advisories agree; FAILURES: 0.
+     Third host to reproduce this result (after 102nd, 103rd).
+[2/4] verify-frontier-identity-99-100-kits.py
+  -> 71/71 blob-identical, 16/16 + 53/53 frontier-identity;
+     FAILURES: 0.
+[3/4] battery-cost-preview.py
+  -> output byte-identical (diff) to the 103rd's published
+     reaudit/output/battery-cost-preview.txt.
+[4/4] build-and-verify-k102-next-battery-inputs.py (verify-only)
+  -> chain pin MATCH, both input kits verified, FAILURES: 0.
+     Third host to run the 102nd build script (after 102nd, 103rd).
+
+Section C: new gate-side cost preview (this host's own script)
+--------------------------------------------------------------
+The 103rd's battery-cost-preview.py explicitly left the gate-side
+(4-pass fresh-cold) cost unestimated ("gate-side node counts are not
+in the premeasure evidence; budget them from the 97th gate raws").
+reaudit/scripts/gate-cost-preview-one-hundred-fourth-host.py closes
+that gap from published bytes only (output:
+reaudit/output/gate-cost-preview.txt):
+
+- 42 gate rows collected from four published raw files; 4/4
+  node-exact per row, 0 violations; every raw node count
+  cross-checked against the published results/gate-segment CSVs
+  (29/29 + 9/9 + 3/3 + k18 agree; legal column agrees too).
+- gate throughput from all 168 raw passes:
+  1,024,541,424 nodes / 10,373 s = 98,770 nodes/s.
+- gate/third ratio over the 36 published clean pairs
+  (third < 15M): min 0.8446 (r497), median 0.8677, max 0.8842
+  (r501). Six rows excluded from the ratio sample: 504/508/509/
+  517/518 (third 15M-capped, 30M reruns) and 574 (third pair
+  18.49M clean @30M).
+- Point estimates at median ratio and observed gate throughput:
+  13758 gate battery (50 LOSS rows): ~2.83 h;
+  14103 WIN candidates (11 rows): ~1.33 h;
+  14103 LOSS rows (40): ~2.75 h.
+- Falsifiable 30M-escalation predictions for the next measurement
+  host (est gate nodes >= 15M/pass): 14103 r608, r611, r616, r617,
+  r644; 13758 none (max est 13.11M at r597). Caveat: ratio sample
+  is 12643/13758-heavy; 14103/16513 gate ratios are unobserved.
+
+Parsing notes (recorded for the next host)
+------------------------------------------
+- The 97th gate raws come in TWO layouts: gate-raws-r492-519-580.txt
+  has 12 fields (replay,id(rNNN.ppK),x,stones,legal,is_or,budget,
+  result,nodes,wall_s,key_lo,key_hi -> nodes=f[8], wall=f[9],
+  legal=f[4]); the other three raw files have 11 fields (nodes=f[7],
+  wall=f[8], legal=f[3]). The first version of this script applied
+  the 11-field indices to all files, which silently read the result
+  code as nodes for the 12-field file (node-exactness then passed
+  vacuously) and inflated wall by summing node counts; fixed before
+  the final run recorded here. Cross-checking raw node counts
+  against the published CSVs is what catches this class of bug.
+- mawk 1.3.4 on this host segfaults on multi-associative-array awk
+  programs over these files; use python3 for raw parsing.
+
+Section D: publication fixup (recorded for completeness)
+------------------------------------------------------
+The first push of this kit lost 3 bytes from the preview script
+(two PEP8 blank lines and one closing paren in the esc13758
+print, leaving the pushed copy a syntax error) - a transcription
+loss in the push payload, caught by the fetch-back git-blob-sha1
+check. Fixed in the follow-up commit by fetching the remote
+body, applying the three surgical replacements, verifying the
+resulting blob sha1 (8803d073...) in-sandbox before pushing.
+All six kit files now fetch-back blob-identical to the
+authoritative local versions. Lesson (adds to the 102nd-host
+lesson): never hand-transcribe long file content into a push;
+fetch remote, patch surgically, verify sha, then push.

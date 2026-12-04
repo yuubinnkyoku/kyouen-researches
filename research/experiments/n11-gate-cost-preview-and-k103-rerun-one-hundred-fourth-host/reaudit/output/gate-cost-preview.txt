@@ -1,0 +1,14 @@
+gate raws: 42 rows, 4/4 node-exact on all (0 violations)
+gate throughput (all raw passes): 1024541424 nodes / 10373.0 s = 98770 nodes/s
+gate/third ratio over 36 published pairs: min 0.8446 (row 497) median 0.8677 max 0.8842 (row 501)
+13758 gate battery (50 LOSS rows): third 289939989 nodes -> gate est 252M/pass, 4-pass 1.01G nodes, ~2.83 h at gate throughput
+14103 WIN candidates (11 rows): third 136446993 nodes -> gate est 118M/pass, 4-pass 0.47G nodes, ~1.33 h at gate throughput
+14103 LOSS rows (40): third 282001931 nodes -> gate est 245M/pass, 4-pass 0.98G nodes, ~2.75 h at gate throughput
+14103 predicted gate-30M rows (est gate nodes >= 15M/pass): r608 (third 28316904 -> est 24.57M), r611 (third 20139304 -> est 17.48M), r616 (third 17520496 -> est 15.20M), r617 (third 18610085 -> est 16.15M), r644 (third 17463843 -> est 15.15M)
+13758 predicted gate-30M rows: none (max est 13.11M at row 597)
+fresh rows (530-544 x15, 648/650, 651-703 x53): no premeasure;
+  per-row gate bound from largest observed gate row: 15.41M nodes/pass, 4-pass ~624.2 s
+12643 row 529 (single-pass third 10,897,398): est gate 9.46M/pass
+nodes/wall_s are df-pn bookkeeping; no verdict is consumed.
+ratio extrapolation caveat: sample is 12643/13758-heavy; 14103/16513
+gate ratios are unobserved - treat section-4 predictions as falsifiable

@@ -1,0 +1,73 @@
+[A] gate raws: 42 rows / 168 passes, node-exact violations: 0
+[B] per-row CSV cross-checks: 42 rows (segment 29 + rows 520-528 x9 + winrows 3 + k18)
+[C] gate throughput: 1024541424 nodes / 10373.0 s = 98770 nodes/s
+[D] gate/third ratio over 36 clean pairs: min 0.8446 (row 497) median 0.8677 max 0.8842 (row 501)
+[E] ratio structure (new on this host):
+    class 12643 (rows 492-528) n=32 min 0.8446 med 0.8674 max 0.8842
+    class 13758 (rows 580/582/585) n= 3 min 0.8609 med 0.8743 max 0.8793
+    k18 calibration          n= 1 min 0.8717 med 0.8717 max 0.8717
+    verdict WIN (clean)      n= 4 min 0.8574 med 0.8647 max 0.8743
+    verdict LOSS (clean)     n=32 min 0.8446 med 0.8688 max 0.8842
+    larger half by gate nodes n=18 min 0.8446 med 0.8623 max 0.8688
+    smaller half by gate nodes n=18 min 0.8659 med 0.8783 max 0.8842
+    Pearson(ratio, ln third) all clean pairs: -0.8410; within class 12643 alone: -0.8331
+[F] magnitude-conditioned ratio model (new):
+    fitted on 36 clean pairs: ratio(t) = 1.1229 -0.01657 * ln(t)
+    ratio(5M)=0.8673 ratio(10M)=0.8558 ratio(15M)=0.8491 ratio(20M)=0.8443 ratio(28.3M)=0.8386
+    held-out validation on the six rows excluded from the sample:
+      r504: gate@15M 14426396 / third@30M 17033104 = 0.8470  fitted 0.8470  resid -0.0000
+      r508: gate@15M 13316010 / third@30M 15584065 = 0.8545  fitted 0.8485  resid +0.0060
+      r509: gate@15M 14242229 / third@30M 16866871 = 0.8444  fitted 0.8472  resid -0.0028
+      r517: gate@15M 13004322 / third@30M 15137063 = 0.8591  fitted 0.8490  resid +0.0101
+      r518: gate@15M 13686844 / third@30M 16088297 = 0.8507  fitted 0.8480  resid +0.0028
+      r574: gate@30M 15412011 / third@30M 18493080 = 0.8334  fitted 0.8456  resid -0.0123
+[G] budget estimates (4 passes, gate tp 98770 nodes/s):
+    13758 gate battery (50 LOSS): third 289939989 nodes
+      median-ratio  : gate/pass 252M  ~2.83 h   (min 2.75 / max 2.88 h)
+      conditioned   : gate/pass 250M  ~2.81 h   (0.6% below median-based)
+    14103 WIN candidates (11): third 136446993 nodes
+      median-ratio  : gate/pass 118M  ~1.33 h   (min 1.30 / max 1.36 h)
+      conditioned   : gate/pass 116M  ~1.30 h   (2.0% below median-based)
+    14103 LOSS rows (40): third 282001931 nodes
+      median-ratio  : gate/pass 245M  ~2.75 h   (min 2.68 / max 2.80 h)
+      conditioned   : gate/pass 242M  ~2.72 h   (1.0% below median-based)
+[H] 30M-escalation predictions (falsifiable; est gate nodes >= 15M/pass):
+    r608 third 28316904 -> median-est 24.57M [lo 23.92 / hi 25.04] ROBUST; conditioned-est 23.75M -> 30M
+    r611 third 20139304 -> median-est 17.48M [lo 17.01 / hi 17.81] ROBUST; conditioned-est 17.00M -> 30M
+    r616 third 17520496 -> median-est 15.20M [lo 14.80 / hi 15.49] BORDERLINE; conditioned-est 14.83M -> fits @15M
+    r617 third 18610085 -> median-est 16.15M [lo 15.72 / hi 16.45] ROBUST; conditioned-est 15.74M -> 30M
+    r644 third 17463843 -> median-est 15.15M [lo 14.75 / hi 15.44] BORDERLINE; conditioned-est 14.78M -> fits @15M
+    median-based set: [608, 611, 617] robust, [616, 644] borderline (within observed ratio band)
+    conditioned prediction: 30M needed for [608, 611, 617]; [616, 644] fit under 15M (~1.5% margin)
+    next host: budget 30M for [608, 611, 617]; run [616, 644] at 15M first and escalate only if capped
+    13758 battery: none at median (max 13.11M at r597); none at max observed ratio (13.36M); conditioned 12.83M
+[I] determinism checkpoint for the next measurement host (new):
+    13758 battery row 580 (key_lo 1189231845321998368, legal 82) already has published two-impl numbers:
+      gate 2208019 nodes 4/4 node-exact @15M (95th-host raws, recovered in the 97th kit)
+      third pair 2511005 clean @15M
+    the 102nd-kit input r580.input.csv carries the same key_lo, so the battery
+    run must reproduce both numbers node-exactly or something is wrong.
+[J] fresh-row planning heuristics (NOT measurements - distribution transfer):
+    rows 530-544 legal: min 80 med 87 max 95 (class 12643 rows 492-528: min 74 med 89 max 96 - similar)
+    if rows 530-544 are typical of class 12643 clean rows (third med 4.92M): third ~74M (~0.14 h at 146,204 nodes/s)
+      gate side: ~61M/pass, 4-pass ~0.68 h (conditioned ratio at that magnitude)
+    rows 648/650 legal: 100/100 - the TOP of the class 14103 range (78-100, med 91);
+      class rows with legal>=95 (n=13) have third nodes min 3.51M med 6.78M max 28.32M (vs class med 6.32M)
+      typical-of-high-legal third ~13.6M for the pair; legal is only a weak cost predictor (Pearson(ln third, legal)=0.50 in 12643)
+    16513 rows 651-703 (x53): no class history at all; legal min 73 med 87 max 95;
+      only the 104th per-row bound applies (15.41M nodes/pass gate, ~624 s/row 4-pass)
+    caveat: coordinator-selected rows may be atypically hard; treat as planning hints only.
+[K] cross-check vs the 104th's published gate-cost-preview.txt:
+    MATCH  gate raws: 42 rows, 4/4 node-exact on all (0 violations)
+    MATCH  gate throughput (all raw passes): 1024541424 nodes / 10373.0 s = 98770 nodes/s
+    MATCH  gate/third ratio over 36 published pairs: min 0.8446 (row 497) median 0.8677 max 0.8842 (row 501)
+    MATCH  13758 gate battery (50 LOSS rows): third 289939989 nodes -> gate est 252M/pass, 4-pass 1.01G nodes, ~2.83 h at gate throughput
+    MATCH  14103 WIN candidates (11 rows): third 136446993 nodes -> gate est 118M/pass, 4-pass 0.47G nodes, ~1.33 h at gate throughput
+    MATCH  14103 LOSS rows (40): third 282001931 nodes -> gate est 245M/pass, 4-pass 0.98G nodes, ~2.75 h at gate throughput
+    MATCH  r608 (third 28316904 -> est 24.57M), r611 (third 20139304 -> est 17.48M), r616 (third 17520496 -> est 15.20M), r617 (third 18610085 -> est 16.15M), r644 (third 17463843 -> est 15.15M)
+    MATCH  13758 predicted gate-30M rows: none (max est 13.11M at row 597)
+    independent arithmetic agrees with every published number
+
+FAILURES: 0
+nodes/wall_s are df-pn bookkeeping; no verdict is consumed.
+Standard 11x11 empty board: UNKNOWN. All rows adoption-pending.

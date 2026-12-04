@@ -1,0 +1,280 @@
+# w128 Theorem D63 (generalized engine): dead_63 <=> killer_63 ∨ collision_63
+# blocks {} conflicts {3,7,19,43} slack {3, 7} (depth 2) (odd f: no flag, no 2-slack)
+# refined pattern form: tw3c(A3∧nsA3 off ∧ 3|k) ∨ tw7c(A7∧nsA7 off ∧ 7|k) ∨ tw19c(A19∧nsA19 off ∧ 19|k) ∨ tw43c(A43∧nsA43 off ∧ 43|k) ∨ tw3s(pin-aware j>=1 ∧ j<v_3(m)<=v_3(f)+1 ∧ σ=ε_3) ∨ tw7s(pin-aware j>=1 ∧ j<v_7(m)<=v_7(f)+1 ∧ σ=ε_7)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {3,7,9,21}
+
+# D63-VIOLATION k=127 npgl pat=010000000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 npgl pat=010000000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 npgl pat=010000000000000 wit=[127]
+# WIT-OUT k=127 npgl pat=101000000000000 wit=[3,127]
+# D63-VIOLATION k=127 npgl pat=000000000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 npgl pat=000000000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 npgl pat=000000000000000 wit=[127]
+# D63-VIOLATION k=127 npgl pat=101010100000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 npgl pat=101010100000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 npgl pat=101010100000000 wit=[127]
+# D63-VIOLATION k=127 npgl pat=000101000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 npgl pat=000101000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 npgl pat=000101000000000 wit=[127]
+# WIT-OUT k=127 npgl pat=111000000000000 wit=[3,127]
+# WIT-OUT k=127 npgl pat=101101010100000 wit=[3,127]
+# D63-VIOLATION k=127 npgl pat=010101000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 npgl pat=010101000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 npgl pat=010101000000000 wit=[127]
+# D63-VIOLATION k=127 npgl pat=010000001000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 npgl pat=010000001000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 npgl pat=010000001000000 wit=[127]
+# WIT-OUT k=127 npgl pat=111000001000000 wit=[3,127]
+# D63-VIOLATION k=127 npgl pat=111010100000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 npgl pat=111010100000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 npgl pat=111010100000000 wit=[127]
+# WIT-OUT k=127 npgl pat=111101010100000 wit=[3,127]
+# D63-VIOLATION k=127 npgl pat=010000001001000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 npgl pat=010000001001000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 npgl pat=010000001001000 wit=[127]
+# D63-VIOLATION k=127 npgl pat=101111110110100 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 npgl pat=101111110110100 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# NAIVE-MISS k=127 npgl pat=101111110110100
+# WIT-OUT k=127 npgl pat=101111110110100 wit=[127]
+# D63-VIOLATION k=127 npgl pat=111010101000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 npgl pat=111010101000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 npgl pat=111010101000000 wit=[127]
+# NAIVE-FP k=127 npgl pat=000000000000010 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# D63-VIOLATION k=127 npgl pat=111111110110100 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 npgl pat=111111110110100 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# NAIVE-MISS k=127 npgl pat=111111110110100
+# WIT-OUT k=127 npgl pat=111111110110100 wit=[127]
+# D63-VIOLATION k=127 npgl pat=010101001000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 npgl pat=010101001000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 npgl pat=010101001000000 wit=[127]
+# WIT-OUT k=127 npgl pat=111000001001000 wit=[3,127]
+# NAIVE-FP k=127 npgl pat=010000000000002 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# WIT-OUT k=127 npgl pat=111101011100000 wit=[3,127]
+# NAIVE-FP k=127 npgl pat=010000000000010 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 npgl pat=000000000000002 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# D63-VIOLATION k=127 npgl pat=010101001001000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 npgl pat=010101001001000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 npgl pat=010101001001000 wit=[127]
+# D63-VIOLATION k=127 npgl pat=111010101001000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 npgl pat=111010101001000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 npgl pat=111010101001000 wit=[127]
+# NAIVE-FP k=127 npgl pat=101010100000010 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 npgl pat=101010100000002 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# D63-VIOLATION k=127 npgl pat=111111111110100 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 npgl pat=111111111110100 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# NAIVE-MISS k=127 npgl pat=111111111110100
+# WIT-OUT k=127 npgl pat=111111111110100 wit=[127]
+# NAIVE-FP k=127 npgl pat=000101000000010 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 npgl pat=000101000000002 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# WIT-OUT k=127 npgl pat=111101011101000 wit=[3,127]
+# NAIVE-FP k=127 npgl pat=111010100000002 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 npgl pat=010101000000010 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 npgl pat=010000001000010 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# D63-VIOLATION k=127 npgl pat=111111111111100 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 npgl pat=111111111111100 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# NAIVE-MISS k=127 npgl pat=111111111111100
+# WIT-OUT k=127 npgl pat=111111111111100 wit=[127]
+# NAIVE-FP k=127 npgl pat=010000001001002 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 npgl pat=010101000000002 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 npgl pat=111010100000010 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 npgl pat=010000001001010 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 npgl pat=010000001000002 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 npgl pat=111010101000002 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 npgl pat=111010101000010 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 npgl pat=010101001000002 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 npgl pat=010101001000010 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 npgl pat=010101001001002 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 npgl pat=010101001001010 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 npgl pat=111010101001002 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 npgl pat=111010101001010 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# D63-VIOLATION k=127 gsplit pat=0010000000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=0010000000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=0010000000000000 wit=[127]
+# WIT-OUT k=127 gsplit pat=1101000000000000 wit=[3,127]
+# D63-VIOLATION k=127 gsplit pat=1000000000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=1000000000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=1000000000000000 wit=[127]
+# D63-VIOLATION k=127 gsplit pat=0100010000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=0100010000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=0100010000000000 wit=[127]
+# D63-VIOLATION k=127 gsplit pat=0000000000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=0000000000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=0000000000000000 wit=[127]
+# D63-VIOLATION k=127 gsplit pat=1000101000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=1000101000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=1000101000000000 wit=[127]
+# WIT-OUT k=127 gsplit pat=0110000000000000 wit=[3,127]
+# D63-VIOLATION k=127 gsplit pat=1101010100000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=1101010100000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=1101010100000000 wit=[127]
+# D63-VIOLATION k=127 gsplit pat=1010000000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=1010000000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=1010000000000000 wit=[127]
+# WIT-OUT k=127 gsplit pat=0100100010000000 wit=[3,127]
+# WIT-OUT k=127 gsplit pat=1111000000000000 wit=[3,127]
+# WIT-OUT k=127 gsplit pat=0100000000000000 wit=[3,127]
+# D63-VIOLATION k=127 gsplit pat=0010100000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=0010100000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=0010100000000000 wit=[127]
+# D63-VIOLATION k=127 gsplit pat=1010000001000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=1010000001000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=1010000001000000 wit=[127]
+# WIT-OUT k=127 gsplit pat=0110000001000000 wit=[3,127]
+# WIT-OUT k=127 gsplit pat=1101101010100000 wit=[3,127]
+# D63-VIOLATION k=127 gsplit pat=1111010100000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=1111010100000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=1111010100000000 wit=[127]
+# WIT-OUT k=127 gsplit pat=0110100010000000 wit=[3,127]
+# D63-VIOLATION k=127 gsplit pat=0000100000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=0000100000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=0000100000000000 wit=[127]
+# D63-VIOLATION k=127 gsplit pat=0010000001001000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=0010000001001000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=0010000001001000 wit=[127]
+# D63-VIOLATION k=127 gsplit pat=0110010000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=0110010000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=0110010000000000 wit=[127]
+# D63-VIOLATION k=127 gsplit pat=1010101000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=1010101000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=1010101000000000 wit=[127]
+# D63-VIOLATION k=127 gsplit pat=0100110010010000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=0100110010010000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=0100110010010000 wit=[127]
+# WIT-OUT k=127 gsplit pat=1111101010100000 wit=[3,127]
+# D63-VIOLATION k=127 gsplit pat=0110010001000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=0110010001000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=0110010001000000 wit=[127]
+# NAIVE-FP k=127 gsplit pat=1000000000000010 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# D63-VIOLATION k=127 gsplit pat=0010000001000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=0010000001000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=0010000001000000 wit=[127]
+# WIT-OUT k=127 gsplit pat=1111000001000000 wit=[3,127]
+# D63-VIOLATION k=127 gsplit pat=0110110010010000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=0110110010010000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=0110110010010000 wit=[127]
+# D63-VIOLATION k=127 gsplit pat=1010101001000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=1010101001000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=1010101001000000 wit=[127]
+# WIT-OUT k=127 gsplit pat=0110000001001000 wit=[3,127]
+# D63-VIOLATION k=127 gsplit pat=1101111110110100 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=1101111110110100 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# NAIVE-MISS k=127 gsplit pat=1101111110110100
+# WIT-OUT k=127 gsplit pat=1101111110110100 wit=[127]
+# NAIVE-FP k=127 gsplit pat=1010000000000001 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# D63-VIOLATION k=127 gsplit pat=1111010101000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=1111010101000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=1111010101000000 wit=[127]
+# WIT-OUT k=127 gsplit pat=0110100011000000 wit=[3,127]
+# D63-VIOLATION k=127 gsplit pat=1111111110110100 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=1111111110110100 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# NAIVE-MISS k=127 gsplit pat=1111111110110100
+# WIT-OUT k=127 gsplit pat=1111111110110100 wit=[127]
+# NAIVE-FP k=127 gsplit pat=0010000000000010 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# WIT-OUT k=127 gsplit pat=1111000001001000 wit=[3,127]
+# NAIVE-FP k=127 gsplit pat=0000000000000001 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# D63-VIOLATION k=127 gsplit pat=0010100001001000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=0010100001001000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=0010100001001000 wit=[127]
+# WIT-OUT k=127 gsplit pat=1111101011100000 wit=[3,127]
+# D63-VIOLATION k=127 gsplit pat=0110010001001000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=0110010001001000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=0110010001001000 wit=[127]
+# NAIVE-FP k=127 gsplit pat=0100010000000010 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# D63-VIOLATION k=127 gsplit pat=1010000001001000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=1010000001001000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=1010000001001000 wit=[127]
+# NAIVE-FP k=127 gsplit pat=0100010000000001 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# D63-VIOLATION k=127 gsplit pat=0110110011010000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=0110110011010000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=0110110011010000 wit=[127]
+# NAIVE-FP k=127 gsplit pat=1000101000000010 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=1000101000000001 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# D63-VIOLATION k=127 gsplit pat=0010100001000000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=0010100001000000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=0010100001000000 wit=[127]
+# NAIVE-FP k=127 gsplit pat=1101010100000010 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=1010000000000010 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# WIT-OUT k=127 gsplit pat=0110100011001000 wit=[3,127]
+# NAIVE-FP k=127 gsplit pat=1000000000000001 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0000000000000010 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# D63-VIOLATION k=127 gsplit pat=1111111111110100 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=1111111111110100 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# NAIVE-MISS k=127 gsplit pat=1111111111110100
+# WIT-OUT k=127 gsplit pat=1111111111110100 wit=[127]
+# D63-VIOLATION k=127 gsplit pat=1010101001001000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=1010101001001000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=1010101001001000 wit=[127]
+# NAIVE-FP k=127 gsplit pat=0110010000000001 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0010100000000010 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# D63-VIOLATION k=127 gsplit pat=1111010101001000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=1111010101001000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=1111010101001000 wit=[127]
+# NAIVE-FP k=127 gsplit pat=0000100000000001 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=1101010100000001 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# WIT-OUT k=127 gsplit pat=1111101011101000 wit=[3,127]
+# NAIVE-FP k=127 gsplit pat=0010000000000001 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=1010000001000010 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# D63-VIOLATION k=127 gsplit pat=0110110011011000 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=0110110011011000 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# WIT-OUT k=127 gsplit pat=0110110011011000 wit=[127]
+# NAIVE-FP k=127 gsplit pat=1010000001001001 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0100110010010010 j-classes=[[3,2],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=1111010100000001 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0000100000000010 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0010100000000001 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=1111010100000010 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# D63-VIOLATION k=127 gsplit pat=1111111111111100 pred=false truth=true flag=false killer=none collision=null
+# FORM63-VIOLATION k=127 gsplit pat=1111111111111100 truth=true flag=false tw2=false twB={} twC={"3":false,"7":false,"19":false,"43":false} twSA={"3":false,"7":false} twSB={"3":false,"7":false}
+# NAIVE-MISS k=127 gsplit pat=1111111111111100
+# WIT-OUT k=127 gsplit pat=1111111111111100 wit=[127]
+# NAIVE-FP k=127 gsplit pat=0010000001001010 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0110010000000010 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0010000001000001 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=1010101000000010 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=1111010101000001 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=1010101000000001 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0100110010010001 j-classes=[[3,2],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=1010000001000001 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0110010001000010 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0010000001000010 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0010100001000001 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0110110010010010 j-classes=[[3,2],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=1010101001000010 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0110010001000001 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=1111010101000010 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0110110010010001 j-classes=[[3,2],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=1010101001001001 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0010100001001010 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=1111010101001001 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0110010001001010 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0010000001001001 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=1010000001001010 j-classes=[[3,0],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0110110011010010 j-classes=[[3,2],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=1010101001000001 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0010100001000010 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0110110011010001 j-classes=[[3,2],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0010100001001001 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=1010101001001010 j-classes=[[3,0],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0110010001001001 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=1111010101001010 j-classes=[[3,2],[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0110110011011010 j-classes=[[3,2],[7,1]] (naive says dead, truth alive)
+# NAIVE-FP k=127 gsplit pat=0110110011011001 j-classes=[[3,2],[7,1]] (naive says dead, truth alive)
+k=127 npgl M=2000250 patterns=72 dead63=40 (flag=0 killerA=24 killerB=0 collision=0) sources=s3:24 collapse-check=40
+k=127 gsplit M=4000500 patterns=144 dead63=80 (flag=0 killerA=48 killerB=0 collision=0) sources=s3:48 collapse-check=80
+
+# realized patterns: 216 ; dead_63: 120 (flag 0) ; alive_63: 96
+# D63 predicate (killer ∨ collision) vs truth: 168 OK, 48 VIOLATIONS
+# refined pattern form vs truth: 168 OK, 48 VIOLATIONS
+# naive pattern form vs truth: 128 OK, 80 FALSE-POSITIVE, 8 MISS ; FP j-classes: j3(0/1/deep): 48/0/32 j7(0/1/deep): 0/0/0
+# refined ⟹ dead (W63): 72 OK, 0 VIOLATIONS
+# blocking rules B63 vs brute force: 4440 OK, 0 VIOLATIONS
+# construction: alive 96 OK / 0 FAIL ; non-flag dead: local-fail 72, verification-fail 48 (collision deaths 0, non-flag collision 0, non-flag killer-only 120)
+# killers: A-type 72, B-type 0 ; structure OK 72 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:0 s3:72 s7:0
+# B-type killers by k: NONE
+# collisions: 3:0 7:0 19:0 43:0 (total 0; non-flag  = 0)
+# witnesses: 120 OK, 72 VIOLATIONS (allowed {2,3,7,19,43})
+# monotonicity: 3=>9:OK 3=>21:OK 3=>63:OK 7=>21:OK 7=>63:OK 9=>63:OK 21=>63:OK
+# dead4 regression (k<=50 rows so far): 0
+# transfer (3,7,9,21,63): AAAAA:96 AAAAD:48 DADDD:72
+# witness distribution: [127]:48 [3]:48 [3,127]:24

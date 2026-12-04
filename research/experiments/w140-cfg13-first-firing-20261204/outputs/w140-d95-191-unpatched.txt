@@ -1,0 +1,408 @@
+# w128 Theorem D95 (generalized engine): dead_95 <=> killer_95 ∨ collision_95
+# blocks {} conflicts {3,11} slack {5, 19} (depth 2) (odd f: no flag, no 2-slack)
+# refined pattern form: tw3c(A3∧nsA3 off ∧ 3|k) ∨ tw11c(A11∧nsA11 off ∧ 11|k) ∨ tw5s(pin-aware j>=1 ∧ j<v_5(m)<=v_5(f)+1 ∧ σ=ε_5) ∨ tw19s(pin-aware j>=1 ∧ j<v_19(m)<=v_19(f)+1 ∧ σ=ε_19)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {5,19}
+
+# D95-VIOLATION k=191 npgl pat=010010000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=010010000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=010010000000000
+# WIT-OUT k=191 npgl pat=010010000000000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=100000000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=100000000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=100000000000000
+# WIT-OUT k=191 npgl pat=100000000000000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=000000000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=000000000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=000000000000000
+# WIT-OUT k=191 npgl pat=000000000000000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=001000000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=001000000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=001000000000000
+# WIT-OUT k=191 npgl pat=001000000000000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=110010000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=110010000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=110010000000000
+# WIT-OUT k=191 npgl pat=110010000000000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=100100000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=100100000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=100100000000000
+# WIT-OUT k=191 npgl pat=100100000000000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=101000100000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=101000100000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=101000100000000
+# WIT-OUT k=191 npgl pat=101000100000000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=011010000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=011010000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=011010000000000
+# WIT-OUT k=191 npgl pat=011010000000000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=100100010000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=100100010000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=100100010000000
+# WIT-OUT k=191 npgl pat=100100010000000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=101100100100000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=101100100100000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=101100100100000
+# WIT-OUT k=191 npgl pat=101100100100000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=110110000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=110110000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=110110000000000
+# WIT-OUT k=191 npgl pat=110110000000000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=111010100000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=111010100000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=111010100000000
+# WIT-OUT k=191 npgl pat=111010100000000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=100001001000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=100001001000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=100001001000000
+# WIT-OUT k=191 npgl pat=100001001000000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=110110010000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=110110010000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=110110010000000
+# WIT-OUT k=191 npgl pat=110110010000000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=101100110101000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=101100110101000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=101100110101000
+# WIT-OUT k=191 npgl pat=101100110101000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=000001001000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=000001001000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=000001001000000
+# WIT-OUT k=191 npgl pat=000001001000000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=001001001000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=001001001000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=001001001000000
+# WIT-OUT k=191 npgl pat=001001001000000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=110011001010100 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=110011001010100 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=110011001010100
+# WIT-OUT k=191 npgl pat=110011001010100 wit=[191]
+# D95-VIOLATION k=191 npgl pat=111110100100000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=111110100100000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=111110100100000
+# WIT-OUT k=191 npgl pat=111110100100000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=010011001010100 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=010011001010100 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=010011001010100
+# WIT-OUT k=191 npgl pat=010011001010100 wit=[191]
+# D95-VIOLATION k=191 npgl pat=101001101000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=101001101000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=101001101000000
+# WIT-OUT k=191 npgl pat=101001101000000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=100101011000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=100101011000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=100101011000000
+# WIT-OUT k=191 npgl pat=100101011000000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=011011001010100 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=011011001010100 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=011011001010100
+# WIT-OUT k=191 npgl pat=011011001010100 wit=[191]
+# D95-VIOLATION k=191 npgl pat=100101001000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=100101001000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=100101001000000
+# WIT-OUT k=191 npgl pat=100101001000000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=110111001010100 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=110111001010100 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=110111001010100
+# WIT-OUT k=191 npgl pat=110111001010100 wit=[191]
+# D95-VIOLATION k=191 npgl pat=111110110101000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=111110110101000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=111110110101000
+# WIT-OUT k=191 npgl pat=111110110101000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=111011101010100 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=111011101010100 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=111011101010100
+# WIT-OUT k=191 npgl pat=111011101010100 wit=[191]
+# D95-VIOLATION k=191 npgl pat=101101101100000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=101101101100000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=101101101100000
+# WIT-OUT k=191 npgl pat=101101101100000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=101101111101000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=101101111101000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=101101111101000
+# WIT-OUT k=191 npgl pat=101101111101000 wit=[191]
+# D95-VIOLATION k=191 npgl pat=110111011010100 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=110111011010100 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=110111011010100
+# WIT-OUT k=191 npgl pat=110111011010100 wit=[191]
+# D95-VIOLATION k=191 npgl pat=111111101110100 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=111111101110100 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=111111101110100
+# WIT-OUT k=191 npgl pat=111111101110100 wit=[191]
+# D95-VIOLATION k=191 npgl pat=111111111111100 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 npgl pat=111111111111100 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 npgl pat=111111111111100
+# WIT-OUT k=191 npgl pat=111111111111100 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0010000000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0010000000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0010000000000000
+# WIT-OUT k=191 gsplit pat=0010000000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1100000000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1100000000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1100000000000000
+# WIT-OUT k=191 gsplit pat=1100000000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1000000000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1000000000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1000000000000000
+# WIT-OUT k=191 gsplit pat=1000000000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0000000000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0000000000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0000000000000000
+# WIT-OUT k=191 gsplit pat=0000000000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1001000000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1001000000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1001000000000000
+# WIT-OUT k=191 gsplit pat=1001000000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0110000000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0110000000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0110000000000000
+# WIT-OUT k=191 gsplit pat=0110000000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1100100000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1100100000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1100100000000000
+# WIT-OUT k=191 gsplit pat=1100100000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1010010000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1010010000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1010010000000000
+# WIT-OUT k=191 gsplit pat=1010010000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0101000100000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0101000100000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0101000100000000
+# WIT-OUT k=191 gsplit pat=0101000100000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1110010000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1110010000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1110010000000000
+# WIT-OUT k=191 gsplit pat=1110010000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0100000000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0100000000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0100000000000000
+# WIT-OUT k=191 gsplit pat=0100000000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0011000000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0011000000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0011000000000000
+# WIT-OUT k=191 gsplit pat=0011000000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1100100010000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1100100010000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1100100010000000
+# WIT-OUT k=191 gsplit pat=1100100010000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0101100100100000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0101100100100000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0101100100100000
+# WIT-OUT k=191 gsplit pat=0101100100100000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0100100010000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0100100010000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0100100010000000
+# WIT-OUT k=191 gsplit pat=0100100010000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1101000100000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1101000100000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1101000100000000
+# WIT-OUT k=191 gsplit pat=1101000100000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1110110000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1110110000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1110110000000000
+# WIT-OUT k=191 gsplit pat=1110110000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0100100000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0100100000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0100100000000000
+# WIT-OUT k=191 gsplit pat=0100100000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0111000100000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0111000100000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0111000100000000
+# WIT-OUT k=191 gsplit pat=0111000100000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1100001001000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1100001001000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1100001001000000
+# WIT-OUT k=191 gsplit pat=1100001001000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0001000000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0001000000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0001000000000000
+# WIT-OUT k=191 gsplit pat=0001000000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1101100100100000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1101100100100000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1101100100100000
+# WIT-OUT k=191 gsplit pat=1101100100100000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0110100010000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0110100010000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0110100010000000
+# WIT-OUT k=191 gsplit pat=0110100010000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1011010000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1011010000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1011010000000000
+# WIT-OUT k=191 gsplit pat=1011010000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0101100110101000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0101100110101000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0101100110101000
+# WIT-OUT k=191 gsplit pat=0101100110101000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0000001000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0000001000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0000001000000000
+# WIT-OUT k=191 gsplit pat=0000001000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1111010100000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1111010100000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1111010100000000
+# WIT-OUT k=191 gsplit pat=1111010100000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0110100000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0110100000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0110100000000000
+# WIT-OUT k=191 gsplit pat=0110100000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1001001001000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1001001001000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1001001001000000
+# WIT-OUT k=191 gsplit pat=1001001001000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1110110010000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1110110010000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1110110010000000
+# WIT-OUT k=191 gsplit pat=1110110010000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0110001000010000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0110001000010000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0110001000010000
+# WIT-OUT k=191 gsplit pat=0110001000010000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0111100100100000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0111100100100000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0111100100100000
+# WIT-OUT k=191 gsplit pat=0111100100100000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1101100110101000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1101100110101000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1101100110101000
+# WIT-OUT k=191 gsplit pat=1101100110101000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1010011001010100 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1010011001010100 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1010011001010100
+# WIT-OUT k=191 gsplit pat=1010011001010100 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0101001100000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0101001100000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0101001100000000
+# WIT-OUT k=191 gsplit pat=0101001100000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1000001001000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1000001001000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1000001001000000
+# WIT-OUT k=191 gsplit pat=1000001001000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0100101010000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0100101010000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0100101010000000
+# WIT-OUT k=191 gsplit pat=0100101010000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1111110100100000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1111110100100000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1111110100100000
+# WIT-OUT k=191 gsplit pat=1111110100100000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0011001000010000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0011001000010000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0011001000010000
+# WIT-OUT k=191 gsplit pat=0011001000010000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1100101001000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1100101001000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1100101001000000
+# WIT-OUT k=191 gsplit pat=1100101001000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0100001000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0100001000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0100001000000000
+# WIT-OUT k=191 gsplit pat=0100001000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1101001101000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1101001101000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1101001101000000
+# WIT-OUT k=191 gsplit pat=1101001101000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0110101000010000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0110101000010000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0110101000010000
+# WIT-OUT k=191 gsplit pat=0110101000010000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0111100110101000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0111100110101000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0111100110101000
+# WIT-OUT k=191 gsplit pat=0111100110101000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1100101011000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1100101011000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1100101011000000
+# WIT-OUT k=191 gsplit pat=1100101011000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1110011001010100 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1110011001010100 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1110011001010100
+# WIT-OUT k=191 gsplit pat=1110011001010100 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0001001000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0001001000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0001001000000000
+# WIT-OUT k=191 gsplit pat=0001001000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1110111001010100 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1110111001010100 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1110111001010100
+# WIT-OUT k=191 gsplit pat=1110111001010100 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0010001000010000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0010001000010000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0010001000010000
+# WIT-OUT k=191 gsplit pat=0010001000010000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0100101000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0100101000000000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0100101000000000
+# WIT-OUT k=191 gsplit pat=0100101000000000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0111001100010000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0111001100010000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0111001100010000
+# WIT-OUT k=191 gsplit pat=0111001100010000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1101101101100000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1101101101100000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1101101101100000
+# WIT-OUT k=191 gsplit pat=1101101101100000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1011011001010100 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1011011001010100 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1011011001010100
+# WIT-OUT k=191 gsplit pat=1011011001010100 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0101101110101000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0101101110101000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0101101110101000
+# WIT-OUT k=191 gsplit pat=0101101110101000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1111110110101000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1111110110101000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1111110110101000
+# WIT-OUT k=191 gsplit pat=1111110110101000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1111011101010100 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1111011101010100 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1111011101010100
+# WIT-OUT k=191 gsplit pat=1111011101010100 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1110111011010100 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1110111011010100 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1110111011010100
+# WIT-OUT k=191 gsplit pat=1110111011010100 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0111101100110000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0111101100110000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0111101100110000
+# WIT-OUT k=191 gsplit pat=0111101100110000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0110101010010000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0110101010010000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0110101010010000
+# WIT-OUT k=191 gsplit pat=0110101010010000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0101101100100000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0101101100100000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0101101100100000
+# WIT-OUT k=191 gsplit pat=0101101100100000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1111111101110100 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1111111101110100 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1111111101110100
+# WIT-OUT k=191 gsplit pat=1111111101110100 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1101101111101000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1101101111101000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1101101111101000
+# WIT-OUT k=191 gsplit pat=1101101111101000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=0111101110111000 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=0111101110111000 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=0111101110111000
+# WIT-OUT k=191 gsplit pat=0111101110111000 wit=[191]
+# D95-VIOLATION k=191 gsplit pat=1111111111111100 pred=false truth=true flag=false killer=none collision=null
+# FORM95-VIOLATION k=191 gsplit pat=1111111111111100 truth=true flag=false tw2=false twB={} twC={"3":false,"11":false} twSA={"5":false,"19":false} twSB={"5":false,"19":false}
+# NAIVE-MISS k=191 gsplit pat=1111111111111100
+# WIT-OUT k=191 gsplit pat=1111111111111100 wit=[191]
+k=191 npgl M=6858810 patterns=96 dead95=32 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=32
+k=191 gsplit M=13717620 patterns=192 dead95=64 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=64
+
+# realized patterns: 288 ; dead_95: 96 (flag 0) ; alive_95: 192
+# D95 predicate (killer ∨ collision) vs truth: 192 OK, 96 VIOLATIONS
+# refined pattern form vs truth: 192 OK, 96 VIOLATIONS
+# naive pattern form vs truth: 192 OK, 0 FALSE-POSITIVE, 96 MISS ; FP j-classes: j5(0/1/deep): 0/0/0 j19(0/1/deep): 0/0/0
+# refined ⟹ dead (W95): 0 OK, 0 VIOLATIONS
+# blocking rules B95 vs brute force: 5968 OK, 0 VIOLATIONS
+# construction: alive 192 OK / 0 FAIL ; non-flag dead: local-fail 96, verification-fail 0 (collision deaths 0, non-flag collision 0, non-flag killer-only 96)
+# killers: A-type 0, B-type 0 ; structure OK 0 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:0 s5:0 s19:0
+# B-type killers by k: NONE
+# collisions: 3:0 11:0 (total 0; non-flag  = 0)
+# witnesses: 96 OK, 96 VIOLATIONS (allowed {2,3,5,11,19})
+# monotonicity: 5=>95:OK 19=>95:OK
+# dead4 regression (k<=50 rows so far): 0
+# transfer (5,19,95): AAA:192 AAD:96
+# witness distribution: [191]:96

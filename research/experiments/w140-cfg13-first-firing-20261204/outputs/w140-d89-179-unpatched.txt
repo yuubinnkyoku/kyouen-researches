@@ -1,0 +1,120 @@
+# w128 Theorem D89 (generalized engine): dead_89 <=> killer_89 ∨ collision_89
+# blocks {} conflicts {3} slack {89} (depth 2) (odd f: no flag, no 2-slack)
+# refined pattern form: tw3c(A3∧nsA3 off ∧ 3|k) ∨ tw89s(pin-aware j>=1 ∧ j<v_89(m)<=v_89(f)+1 ∧ σ=ε_89)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {}
+
+# D89-VIOLATION k=179 npgl pat=0000000 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 npgl pat=0000000 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 npgl pat=0000000
+# WIT-OUT k=179 npgl pat=0000000 wit=[179]
+# D89-VIOLATION k=179 npgl pat=1000000 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 npgl pat=1000000 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 npgl pat=1000000
+# WIT-OUT k=179 npgl pat=1000000 wit=[179]
+# D89-VIOLATION k=179 npgl pat=0100000 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 npgl pat=0100000 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 npgl pat=0100000
+# WIT-OUT k=179 npgl pat=0100000 wit=[179]
+# D89-VIOLATION k=179 npgl pat=1101000 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 npgl pat=1101000 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 npgl pat=1101000
+# WIT-OUT k=179 npgl pat=1101000 wit=[179]
+# D89-VIOLATION k=179 npgl pat=1010100 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 npgl pat=1010100 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 npgl pat=1010100
+# WIT-OUT k=179 npgl pat=1010100 wit=[179]
+# D89-VIOLATION k=179 npgl pat=0010100 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 npgl pat=0010100 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 npgl pat=0010100
+# WIT-OUT k=179 npgl pat=0010100 wit=[179]
+# D89-VIOLATION k=179 npgl pat=0110100 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 npgl pat=0110100 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 npgl pat=0110100
+# WIT-OUT k=179 npgl pat=0110100 wit=[179]
+# D89-VIOLATION k=179 npgl pat=1111100 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 npgl pat=1111100 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 npgl pat=1111100
+# WIT-OUT k=179 npgl pat=1111100 wit=[179]
+# D89-VIOLATION k=179 gsplit pat=10000000 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 gsplit pat=10000000 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 gsplit pat=10000000
+# WIT-OUT k=179 gsplit pat=10000000 wit=[179]
+# D89-VIOLATION k=179 gsplit pat=01000000 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 gsplit pat=01000000 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 gsplit pat=01000000
+# WIT-OUT k=179 gsplit pat=01000000 wit=[179]
+# D89-VIOLATION k=179 gsplit pat=00000000 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 gsplit pat=00000000 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 gsplit pat=00000000
+# WIT-OUT k=179 gsplit pat=00000000 wit=[179]
+# D89-VIOLATION k=179 gsplit pat=11000000 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 gsplit pat=11000000 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 gsplit pat=11000000
+# WIT-OUT k=179 gsplit pat=11000000 wit=[179]
+# D89-VIOLATION k=179 gsplit pat=00100000 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 gsplit pat=00100000 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 gsplit pat=00100000
+# WIT-OUT k=179 gsplit pat=00100000 wit=[179]
+# D89-VIOLATION k=179 gsplit pat=01101000 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 gsplit pat=01101000 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 gsplit pat=01101000
+# WIT-OUT k=179 gsplit pat=01101000 wit=[179]
+# D89-VIOLATION k=179 gsplit pat=10100000 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 gsplit pat=10100000 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 gsplit pat=10100000
+# WIT-OUT k=179 gsplit pat=10100000 wit=[179]
+# D89-VIOLATION k=179 gsplit pat=01010000 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 gsplit pat=01010000 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 gsplit pat=01010000
+# WIT-OUT k=179 gsplit pat=01010000 wit=[179]
+# D89-VIOLATION k=179 gsplit pat=11101000 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 gsplit pat=11101000 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 gsplit pat=11101000
+# WIT-OUT k=179 gsplit pat=11101000 wit=[179]
+# D89-VIOLATION k=179 gsplit pat=10010100 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 gsplit pat=10010100 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 gsplit pat=10010100
+# WIT-OUT k=179 gsplit pat=10010100 wit=[179]
+# D89-VIOLATION k=179 gsplit pat=11010100 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 gsplit pat=11010100 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 gsplit pat=11010100
+# WIT-OUT k=179 gsplit pat=11010100 wit=[179]
+# D89-VIOLATION k=179 gsplit pat=00010000 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 gsplit pat=00010000 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 gsplit pat=00010000
+# WIT-OUT k=179 gsplit pat=00010000 wit=[179]
+# D89-VIOLATION k=179 gsplit pat=10110100 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 gsplit pat=10110100 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 gsplit pat=10110100
+# WIT-OUT k=179 gsplit pat=10110100 wit=[179]
+# D89-VIOLATION k=179 gsplit pat=01111000 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 gsplit pat=01111000 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 gsplit pat=01111000
+# WIT-OUT k=179 gsplit pat=01111000 wit=[179]
+# D89-VIOLATION k=179 gsplit pat=00110000 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 gsplit pat=00110000 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 gsplit pat=00110000
+# WIT-OUT k=179 gsplit pat=00110000 wit=[179]
+# D89-VIOLATION k=179 gsplit pat=11111100 pred=false truth=true flag=false killer=none collision=null
+# FORM89-VIOLATION k=179 gsplit pat=11111100 truth=true flag=false tw2=false twB={} twC={"3":false} twSA={"89":false} twSB={"89":false}
+# NAIVE-MISS k=179 gsplit pat=11111100
+# WIT-OUT k=179 gsplit pat=11111100 wit=[179]
+k=179 npgl M=5639574 patterns=24 dead89=8 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=8
+k=179 gsplit M=11279148 patterns=48 dead89=16 (flag=0 killerA=0 killerB=0 collision=0) sources=- collapse-check=16
+
+# realized patterns: 72 ; dead_89: 24 (flag 0) ; alive_89: 48
+# D89 predicate (killer ∨ collision) vs truth: 48 OK, 24 VIOLATIONS
+# refined pattern form vs truth: 48 OK, 24 VIOLATIONS
+# naive pattern form vs truth: 48 OK, 0 FALSE-POSITIVE, 24 MISS ; FP j-classes: j89(0/1/deep): 0/0/0
+# refined ⟹ dead (W89): 0 OK, 0 VIOLATIONS
+# blocking rules B89 vs brute force: 604 OK, 0 VIOLATIONS
+# construction: alive 48 OK / 0 FAIL ; non-flag dead: local-fail 24, verification-fail 0 (collision deaths 0, non-flag collision 0, non-flag killer-only 24)
+# killers: A-type 0, B-type 0 ; structure OK 0 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:0 s89:0
+# B-type killers by k: NONE
+# collisions: 3:0 (total 0; non-flag  = 0)
+# witnesses: 24 OK, 24 VIOLATIONS (allowed {2,3,89})
+# monotonicity: 
+# dead4 regression (k<=50 rows so far): 0
+# transfer (89): A:48 D:24
+# witness distribution: [179]:24

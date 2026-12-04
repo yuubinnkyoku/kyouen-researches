@@ -1,0 +1,42 @@
+# w133 k<=146 universe: w131/w129 future-prediction verification (w127/w129/w131 methodology, k=144..146, both sides)
+# universe rows (k,side,pat): 1744 (w124 published realized-pattern convention)
+# dead set D_f = { (k,side,pat) : class contains no f-th power }; key = "k|side|pat"
+
+# singleton dead counts (diff-level, no witness battery):
+#   dead_30 = 1604
+#   dead_34 = 1304
+#   dead_42 = 1564
+#   dead_44 = 1612
+#   dead_82 = 1304
+#   dead_84 = 1717
+#   dead_88 = 1664
+#   dead_90 = 1604
+
+== pair f=44 vs f=88 [future-prediction] w131: C89 fires for 44 at k=89 (window k=p), 89 is an inert-until-k>=88 block for 88 -> only-44 > 0 expected, reversing D44 subset D88
+   |D_44|=1612  |D_88|=1664  |D_a∩D_b|=1612  only-44=0  only-88=52
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 144|gsplit:224vs240 145|gsplit:508vs524 146|gsplit:156vs172 146|npgl:132vs136
+   only-f88 by k: k=144:16 k=145:16 k=146:20
+   only-f88 by k,side: 144 gsplit:16 145 gsplit:16 146 npgl:4 146 gsplit:16
+   only-f88 sample keys (<=20): 144|gsplit|111110010001000000000000000000000 ; 144|gsplit|111111010011100100000000000000000 ; 144|gsplit|111110110001000000000000000000000 ; 144|gsplit|111110011001000000000000000000000 ; 144|gsplit|111111110011100100000000000000000 ; 144|gsplit|111111011011100100000000000000000 ; 144|gsplit|111110010001001010000000000000000 ; 144|gsplit|111110111001000001000000000000000 ; 144|gsplit|111111010011101110000000000000000 ; 144|gsplit|111111111011100101000000000000000 ; 144|gsplit|111110110001001010000000000000000 ; 144|gsplit|111110011001001010000000000000000 ; 144|gsplit|111111110011101110000000000000000 ; 144|gsplit|111111011011101110000000000000000 ; 144|gsplit|111110111001001011000000000000000 ; 144|gsplit|111111111011101111000000000000000 ; 145|gsplit|11111100100010000000000 ; 145|gsplit|11111110100110101000000 ; 145|gsplit|11111101100010000000000 ; 145|gsplit|11111100110010000000000
+
+== pair f=34 vs f=82 [delayed-split] w129: D_34 = D_82 up to k=81; b83 (f=82 f+1-block) fires at k>=82 -> only-82 > 0 expected
+   |D_34|=1304  |D_82|=1304  |D_a∩D_b|=1304  only-34=0  only-82=0
+   SET-IDENTITY: YES (D_34 = D_82 as sets)
+   per-k-row count equality: ALL 6 ROWS EQUAL
+
+== pair f=42 vs f=84 [contrast] w131: monotone containment D_42 subset D_84 (only-84 = 416/460 at k<=57/61) — persistence check in the extended universe
+   |D_42|=1564  |D_84|=1717  |D_a∩D_b|=1564  only-42=0  only-84=153
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 144|gsplit:232vs248 144|npgl:176vs188 145|gsplit:492vs536 145|npgl:400vs430 146|gsplit:144vs174 146|npgl:120vs141
+   only-f84 by k: k=144:28 k=145:74 k=146:51
+   only-f84 by k,side: 144 npgl:12 144 gsplit:16 145 npgl:30 145 gsplit:44 146 npgl:21 146 gsplit:30
+   only-f84 sample keys (<=20): 144|npgl|1111101001110010000000000000000 ; 144|npgl|1111101011111010010000000000000 ; 144|npgl|1111101101110010000000000000000 ; 144|npgl|1111111011111010010000000000000 ; 144|npgl|1111111001110010000000000000000 ; 144|npgl|1111101001110111000000000000000 ; 144|npgl|1111101011111111010000000000000 ; 144|npgl|1111111101110010100000000000000 ; 144|npgl|1111111001110111000000000000000 ; 144|npgl|1111101101110111000000000000000 ; 144|npgl|1111111011111111010000000000000 ; 144|npgl|1111111101110111100000000000000 ; 144|gsplit|111101010010100000000000000000000 ; 144|gsplit|111111010011100100000000000000000 ; 144|gsplit|111111010111110100100000000000000 ; 144|gsplit|111101011010100000000000000000000 ; 144|gsplit|111111110011100100000000000000000 ; 144|gsplit|111101110010100000000000000000000 ; 144|gsplit|111111110111110100100000000000000 ; 144|gsplit|111101010010101010000000000000000
+
+== pair f=30 vs f=90 [contrast] w131: monotone containment D_30 subset D_90 (only-90 = 86/103 at k<=57/61) — persistence check in the extended universe
+   |D_30|=1604  |D_90|=1604  |D_a∩D_b|=1604  only-30=0  only-90=0
+   SET-IDENTITY: YES (D_30 = D_90 as sets)
+   per-k-row count equality: ALL 6 ROWS EQUAL
+
+(node:7911) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

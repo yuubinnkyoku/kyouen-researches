@@ -1,0 +1,120 @@
+# w128 Theorem D74 (generalized engine): dead_74 <=> flag_74 ∨ killer_74 ∨ collision_74
+# blocks {3} conflicts {5} slack {37} (depth 2) 2-slack depth 3 flag mod 2^2
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3 off) ∨ tw5c(A5∧nsA5 off ∧ 5|k) ∨ tw37s(pin-aware j>=1 ∧ j<v_37(m)<=v_37(f)+1 ∧ σ=ε_37)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,37}
+
+# WIT-OUT k=149 npgl pat=01000000000 wit=[3,149]
+# WIT-OUT k=149 npgl pat=00000000000 wit=[2,3,149]
+# D74-VIOLATION k=149 npgl pat=11000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM74-VIOLATION k=149 npgl pat=11000000000 truth=true flag=false tw2=false twB={"3":false} twC={"5":false} twSA={"37":false} twSB={"37":false}
+# NAIVE-MISS k=149 npgl pat=11000000000
+# WIT-OUT k=149 npgl pat=11000000000 wit=[149]
+# WIT-OUT k=149 npgl pat=10000000000 wit=[2,149]
+# WIT-OUT k=149 npgl pat=01100000000 wit=[3,149]
+# WIT-OUT k=149 npgl pat=10110000000 wit=[2,149]
+# WIT-OUT k=149 npgl pat=00100000000 wit=[2,3,149]
+# D74-VIOLATION k=149 npgl pat=11110000000 pred=false truth=true flag=false killer=none collision=null
+# FORM74-VIOLATION k=149 npgl pat=11110000000 truth=true flag=false tw2=false twB={"3":false} twC={"5":false} twSA={"37":false} twSB={"37":false}
+# NAIVE-MISS k=149 npgl pat=11110000000
+# WIT-OUT k=149 npgl pat=11110000000 wit=[149]
+# WIT-OUT k=149 npgl pat=01100100000 wit=[3,149]
+# WIT-OUT k=149 npgl pat=10001010000 wit=[2,149]
+# WIT-OUT k=149 npgl pat=10110101000 wit=[2,149]
+# D74-VIOLATION k=149 npgl pat=11001010100 pred=false truth=true flag=false killer=none collision=null
+# FORM74-VIOLATION k=149 npgl pat=11001010100 truth=true flag=false tw2=false twB={"3":false} twC={"5":false} twSA={"37":false} twSB={"37":false}
+# NAIVE-MISS k=149 npgl pat=11001010100
+# WIT-OUT k=149 npgl pat=11001010100 wit=[149]
+# WIT-OUT k=149 npgl pat=00100100000 wit=[2,3,149]
+# D74-VIOLATION k=149 npgl pat=11110101000 pred=false truth=true flag=false killer=none collision=null
+# FORM74-VIOLATION k=149 npgl pat=11110101000 truth=true flag=false tw2=false twB={"3":false} twC={"5":false} twSA={"37":false} twSB={"37":false}
+# NAIVE-MISS k=149 npgl pat=11110101000
+# WIT-OUT k=149 npgl pat=11110101000 wit=[149]
+# WIT-OUT k=149 npgl pat=01001010100 wit=[3,149]
+# WIT-OUT k=149 npgl pat=00001010000 wit=[2,3,149]
+# WIT-OUT k=149 npgl pat=01101010100 wit=[3,149]
+# WIT-OUT k=149 npgl pat=10111010000 wit=[2,149]
+# WIT-OUT k=149 npgl pat=00101010000 wit=[2,3,149]
+# D74-VIOLATION k=149 npgl pat=11111010100 pred=false truth=true flag=false killer=none collision=null
+# FORM74-VIOLATION k=149 npgl pat=11111010100 truth=true flag=false tw2=false twB={"3":false} twC={"5":false} twSA={"37":false} twSB={"37":false}
+# NAIVE-MISS k=149 npgl pat=11111010100
+# WIT-OUT k=149 npgl pat=11111010100 wit=[149]
+# WIT-OUT k=149 npgl pat=01101110100 wit=[3,149]
+# WIT-OUT k=149 npgl pat=10111111000 wit=[2,149]
+# WIT-OUT k=149 npgl pat=00101110000 wit=[2,3,149]
+# D74-VIOLATION k=149 npgl pat=11111111100 pred=false truth=true flag=false killer=none collision=null
+# FORM74-VIOLATION k=149 npgl pat=11111111100 truth=true flag=false tw2=false twB={"3":false} twC={"5":false} twSA={"37":false} twSB={"37":false}
+# NAIVE-MISS k=149 npgl pat=11111111100
+# WIT-OUT k=149 npgl pat=11111111100 wit=[149]
+# WIT-OUT k=149 gsplit pat=100000000000 wit=[2,3,149]
+# WIT-OUT k=149 gsplit pat=000000000000 wit=[2,3,149]
+# WIT-OUT k=149 gsplit pat=110000000000 wit=[2,149]
+# WIT-OUT k=149 gsplit pat=101000000000 wit=[3,149]
+# WIT-OUT k=149 gsplit pat=010000000000 wit=[2,149]
+# D74-VIOLATION k=149 gsplit pat=111000000000 pred=false truth=true flag=false killer=none collision=null
+# FORM74-VIOLATION k=149 gsplit pat=111000000000 truth=true flag=false tw2=false twB={"3":false} twC={"5":false} twSA={"37":false} twSB={"37":false}
+# NAIVE-MISS k=149 gsplit pat=111000000000
+# WIT-OUT k=149 gsplit pat=111000000000 wit=[149]
+# WIT-OUT k=149 gsplit pat=100100000000 wit=[2,3,149]
+# WIT-OUT k=149 gsplit pat=010110000000 wit=[2,149]
+# WIT-OUT k=149 gsplit pat=000100000000 wit=[2,3,149]
+# WIT-OUT k=149 gsplit pat=110110000000 wit=[2,149]
+# WIT-OUT k=149 gsplit pat=101100000000 wit=[3,149]
+# D74-VIOLATION k=149 gsplit pat=111110000000 pred=false truth=true flag=false killer=none collision=null
+# FORM74-VIOLATION k=149 gsplit pat=111110000000 truth=true flag=false tw2=false twB={"3":false} twC={"5":false} twSA={"37":false} twSB={"37":false}
+# NAIVE-MISS k=149 gsplit pat=111110000000
+# WIT-OUT k=149 gsplit pat=111110000000 wit=[149]
+# WIT-OUT k=149 gsplit pat=100100100000 wit=[2,3,149]
+# WIT-OUT k=149 gsplit pat=010001000000 wit=[2,149]
+# WIT-OUT k=149 gsplit pat=010110101000 wit=[2,149]
+# WIT-OUT k=149 gsplit pat=110001010000 wit=[2,149]
+# WIT-OUT k=149 gsplit pat=000100100000 wit=[2,3,149]
+# WIT-OUT k=149 gsplit pat=110110101000 wit=[2,149]
+# WIT-OUT k=149 gsplit pat=101001010100 wit=[3,149]
+# WIT-OUT k=149 gsplit pat=101100100000 wit=[3,149]
+# WIT-OUT k=149 gsplit pat=000001000000 wit=[2,3,149]
+# WIT-OUT k=149 gsplit pat=100101010000 wit=[2,3,149]
+# D74-VIOLATION k=149 gsplit pat=111110101000 pred=false truth=true flag=false killer=none collision=null
+# FORM74-VIOLATION k=149 gsplit pat=111110101000 truth=true flag=false tw2=false twB={"3":false} twC={"5":false} twSA={"37":false} twSB={"37":false}
+# NAIVE-MISS k=149 gsplit pat=111110101000
+# WIT-OUT k=149 gsplit pat=111110101000 wit=[149]
+# WIT-OUT k=149 gsplit pat=010111000000 wit=[2,149]
+# D74-VIOLATION k=149 gsplit pat=111001010100 pred=false truth=true flag=false killer=none collision=null
+# FORM74-VIOLATION k=149 gsplit pat=111001010100 truth=true flag=false tw2=false twB={"3":false} twC={"5":false} twSA={"37":false} twSB={"37":false}
+# NAIVE-MISS k=149 gsplit pat=111001010100
+# WIT-OUT k=149 gsplit pat=111001010100 wit=[149]
+# WIT-OUT k=149 gsplit pat=000101000000 wit=[2,3,149]
+# WIT-OUT k=149 gsplit pat=100001010000 wit=[2,3,149]
+# WIT-OUT k=149 gsplit pat=110111010000 wit=[2,149]
+# WIT-OUT k=149 gsplit pat=101101010100 wit=[3,149]
+# D74-VIOLATION k=149 gsplit pat=111111010100 pred=false truth=true flag=false killer=none collision=null
+# FORM74-VIOLATION k=149 gsplit pat=111111010100 truth=true flag=false tw2=false twB={"3":false} twC={"5":false} twSA={"37":false} twSB={"37":false}
+# NAIVE-MISS k=149 gsplit pat=111111010100
+# WIT-OUT k=149 gsplit pat=111111010100 wit=[149]
+# WIT-OUT k=149 gsplit pat=100101110000 wit=[2,3,149]
+# WIT-OUT k=149 gsplit pat=010111101000 wit=[2,149]
+# WIT-OUT k=149 gsplit pat=000101100000 wit=[2,3,149]
+# WIT-OUT k=149 gsplit pat=110111111000 wit=[2,149]
+# WIT-OUT k=149 gsplit pat=101101110100 wit=[3,149]
+# D74-VIOLATION k=149 gsplit pat=111111111100 pred=false truth=true flag=false killer=none collision=null
+# FORM74-VIOLATION k=149 gsplit pat=111111111100 truth=true flag=false tw2=false twB={"3":false} twC={"5":false} twSA={"37":false} twSB={"37":false}
+# NAIVE-MISS k=149 gsplit pat=111111111100
+# WIT-OUT k=149 gsplit pat=111111111100 wit=[149]
+k=149 npgl M=3241644 patterns=72 dead74=60 (flag=0 killerA=54 killerB=0 collision=0) sources=b3:36,s2:18 collapse-check=60
+k=149 gsplit M=6483288 patterns=108 dead74=96 (flag=0 killerA=90 killerB=0 collision=0) sources=b3:36,s2:54 collapse-check=96
+
+# realized patterns: 180 ; dead_74: 156 (flag 0) ; alive_74: 24
+# D74 predicate (flag ∨ killer ∨ collision) vs truth: 168 OK, 12 VIOLATIONS
+# refined pattern form vs truth: 168 OK, 12 VIOLATIONS
+# naive pattern form vs truth: 168 OK, 0 FALSE-POSITIVE, 12 MISS ; FP j-classes: j37(0/1/deep): 0/0/0
+# refined ⟹ dead (W74): 144 OK, 0 VIOLATIONS
+# blocking rules B74 vs brute force: 2310 OK, 0 VIOLATIONS
+# construction: alive 24 OK / 0 FAIL ; non-flag dead: local-fail 60, verification-fail 96 (collision deaths 0, non-flag collision 0, non-flag killer-only 156)
+# killers: A-type 144, B-type 0 ; structure OK 144 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:72 b3:72 s37:0
+# B-type killers by k: NONE
+# collisions: 5:0 (total 0; non-flag  = 0)
+# witnesses: 156 OK, 60 VIOLATIONS (allowed {2,3,5,37})
+# monotonicity: 2=>74:OK 37=>74:OK
+# dead4 regression (k<=50 rows so far): 0
+# transfer (2,37,74): AAA:24 AAD:12 DAD:144
+# witness distribution: [2,3]:36 [2]:36 [3]:24 [2,3,149]:18 [2,149]:18 [3,149]:12 [149]:12

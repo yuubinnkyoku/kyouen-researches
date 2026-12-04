@@ -1,0 +1,24 @@
+[A] kit inputs vs the 102nd's input-manifest sha256 (HEAD state):
+    13758: 50/50 input sha256 verified, (lo,hi,legal) fields agree
+    14103: 53/53 input sha256 verified, (lo,hi,legal) fields agree
+    99th kit (529-544): 16/16 input sha256 verified
+    100th kit (651-703): 53/53 input sha256 verified, (lo,hi,legal) fields agree
+    duplicate position kit inputs r580==r628, blob bfaa04c56257e881179d1fe08bbbcbe27ca2925a (determinism checkpoint intact)
+[B] kit <-> facts <-> ledger identity:
+    103 kit rows cross-identified (lo,hi,legal,s5) manifest==facts==ledger
+    53 bound-only rows cross-identified (lo,hi,legal,s5) manifest100==facts==ledger
+    172 kit input lines byte-equal the 99th frontier lines (full backlog coverage)
+[C] independent recomputation vs the published ledger CSV:
+    922 numeric cells recomputed independently, 0 mismatches
+    dedup-adjusted backlog recomputed: 606M gate/pass (published 606M)
+[D] determinism checkpoint + tamper detection on the score path:
+    r580 measured 2208019 vs pred 2206495: dev +0.07%, IN the LOO band (checkpoint reproduces)
+    +10% tamper (2428821) scores OUT of the LOO band -> detected
+[E] negative controls:
+    tampered r590 input (legal +1): manifest sha256 mismatch detected
+    tampered r608 ledger cell (+1%%): independent recomputation detects it
+    tampered facts row 600 legal: three-way identity check detects it
+
+FAILURES: 0
+nodes/wall_s are df-pn bookkeeping; no verdict is consumed.
+Standard 11x11 empty board: UNKNOWN. All rows adoption-pending.

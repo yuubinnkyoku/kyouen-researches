@@ -1,0 +1,39 @@
+# w112 Theorem D28: dead28 <=> flag28 (p ≢ 1 (mod 8)) ∨ killer28 (NO conflict primes);
+# refined pattern form: flag28 ∨ tw2(A4/A8/A16, depth 4) ∨ tw3(A3) ∨ tw5(A5) ∨ tw29(A29) ∨ tw7s(pin-aware 7-slack: v7(m)=2 ∧ σ=ε7 ∧ j7=1);
+# naive form replaces tw7s by A49-off — DIVERGENCE PREDICTION (w111/K1592 §10): B-type killers 0 (v2(6)=1<=v2(28)=2)
+# BUT naive form MUST have false positives (image(49)={1,18,30} is not a singleton). Both together separate the unified criterion.
+# monotonicity dead4=>dead28 ∧ dead7=>dead28 (28th ⊆ fourth ∩ seventh); B28 rules verified brute-force per (cylinder, prime).
+
+k=37 npgl M=46620 patterns=72 dead28=64 (flag=24 killer:2sl=16,3blk=16,5blk=8,29blk=0,7sl=0) collapse-check=64
+k=37 gsplit M=93240 patterns=108 dead28=100 (flag=36 killer:2sl=40,3blk=16,5blk=8,29blk=0,7sl=0) collapse-check=100
+k=38 npgl M=25308 patterns=36 dead28=28 (flag=12 killer:2sl=8,3blk=8,5blk=0,29blk=0,7sl=0) collapse-check=28
+k=38 gsplit M=50616 patterns=54 dead28=46 (flag=30 killer:2sl=8,3blk=8,5blk=0,29blk=0,7sl=0) collapse-check=46
+k=39 npgl M=54834 patterns=24 dead28=16 (flag=16 killer:2sl=0,3blk=0,5blk=0,29blk=0,7sl=0) collapse-check=16
+k=39 gsplit M=109668 patterns=48 dead28=40 (flag=32 killer:2sl=8,3blk=0,5blk=0,29blk=0,7sl=0) collapse-check=40
+k=40 npgl M=29640 patterns=96 dead28=92 (flag=64 killer:2sl=4,3blk=16,5blk=8,29blk=0,7sl=0) collapse-check=92
+k=40 gsplit M=59280 patterns=144 dead28=140 (flag=96 killer:2sl=12,3blk=24,5blk=8,29blk=0,7sl=0) collapse-check=140
+k=41 npgl M=63960 patterns=72 dead28=66 (flag=0 killer:2sl=18,3blk=36,5blk=12,29blk=0,7sl=0) collapse-check=66
+k=41 gsplit M=127920 patterns=96 dead28=90 (flag=0 killer:2sl=42,3blk=36,5blk=12,29blk=0,7sl=0) collapse-check=90
+k=42 npgl M=34440 patterns=72 dead28=68 (flag=48 killer:2sl=12,3blk=0,5blk=8,29blk=0,7sl=0) collapse-check=68
+k=42 gsplit M=68880 patterns=96 dead28=92 (flag=72 killer:2sl=12,3blk=0,5blk=8,29blk=0,7sl=0) collapse-check=92
+k=43 npgl M=74046 patterns=24 dead28=16 (flag=8 killer:2sl=0,3blk=8,5blk=0,29blk=0,7sl=0) collapse-check=16
+k=43 gsplit M=148092 patterns=48 dead28=40 (flag=16 killer:2sl=16,3blk=8,5blk=0,29blk=0,7sl=0) collapse-check=40
+k=44 npgl M=39732 patterns=48 dead28=40 (flag=32 killer:2sl=0,3blk=8,5blk=0,29blk=0,7sl=0) collapse-check=40
+k=44 gsplit M=79464 patterns=96 dead28=88 (flag=64 killer:2sl=8,3blk=16,5blk=0,29blk=0,7sl=0) collapse-check=88
+k=45 npgl M=85140 patterns=96 dead28=88 (flag=64 killer:2sl=16,3blk=0,5blk=8,29blk=0,7sl=0) collapse-check=88
+k=45 gsplit M=170280 patterns=144 dead28=136 (flag=96 killer:2sl=32,3blk=0,5blk=8,29blk=0,7sl=0) collapse-check=136
+
+# realized patterns: 1374 ; dead_28: 1250 (forcing flag 710) ; alive_28: 124
+# D28 predicate (flag ∨ killer) vs truth: 1374 OK, 0 VIOLATIONS
+# D28 refined form (flag ∨ tw2 ∨ tw3 ∨ tw5 ∨ tw29 ∨ tw7s pin-aware) vs truth: 1374 OK, 0 VIOLATIONS
+# D28 NAIVE form (tw7s -> A49-off) vs truth: 1374 OK, 0 FALSE-POSITIVE, 0 MISS — DIVERGENCE TEST
+# naive FP classification: j7=0 (unpinned): 0 ; j7=1 not-killer: 0 ; j7>=2 deep: 0 ; other: 0
+# tw => dead (W28, refined): 1206 OK, 0 VIOLATIONS
+# blocking rules (B28) vs brute force: 24939 OK, 0 VIOLATIONS
+# construction+verification non-forcing (succeeds <=> alive): 124 OK, 0 FAILURES ; dead via local failure: 0, via verification: 540
+# monotonicity dead4=>dead28: OK ; dead7=>dead28: OK
+# witnesses present: 1250 OK, 0 VIOLATIONS ; killer structure: 540 OK, 0 FAIL ; B-type killers: 0 (predicted 0 — K1588/w111 §3)
+# killer sources: 2-slack 252, 3-block 200, 5-block 88, 29-block 0, 7-slack 0, multi 0
+# block/slack primes need no p|k: 3-term with 3∤k: 402 ; 5-block with 5∤k: 258 ; 29-block with 29∤k: 0 ; 7-slack with 7∤k: 0
+# transfer (f4,f7,f28 dead?): AAA:124 DAD:1250
+# witness distribution: [2]:146 F:[2,3,5]:120 [2,5]:106 F:[2,3]:100 F:[2,5]:80 [2,3]:78 [3]:68 [5]:60 F:[2]:56 [2,3,5]:54 F:[3,5]:48 F:[3]:40 [3,5]:28 F:[5]:24 F:[2,3,11]:16 F:[2,11]:16 F:[2,5,37]:12 F:[2,37]:12 F:[2,19]:12 F:[2,5,7]:10 F:[2,3,5,7]:10 F:[2,7]:10 F:[2,3,7]:10 F:[5,37]:8 F:[37]:8 F:[19]:8 F:[13]:8 F:[3,13]:8 F:[43]:8 F:[3,43]:8 F:[3,11]:8 F:[11]:8 F:[2,3,5,37]:6 F:[2,3,37]:6 F:[2,3,19]:6 F:[3,37]:4 F:[3,5,37]:4 F:[3,19]:4 F:[2,13]:4 F:[2,3,13]:4 F:[5,7]:4 F:[3,5,7]:4 F:[7]:4 F:[3,7]:4 F:[2,3,43]:4 F:[2,43]:4

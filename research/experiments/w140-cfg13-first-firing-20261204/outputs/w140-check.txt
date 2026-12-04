@@ -1,0 +1,137 @@
+# w140 CFG13 first-firing verification — ALL 13 RESOLVED (12 clean, 1 partial)
+## f=63 p=127 (k=127 first firing) — PASS-CLEAN
+#   unpatched: form 168 OK / 48 VIOLATIONS ; witnesses 120 OK / 72 VIOLATIONS ; witness entries containing p=127: total 72 (exact [p] alone: 48)
+#   patched:   form 216 OK / 0 VIOLATIONS ; witnesses 120 OK / 0 VIOLATIONS ; allowed {2,3,7,19,43,127} includes p: true
+#   patched collisions: 3:0 7:0 19:0 43:0 127:72 (total 72; non-flag 127:72 = 72)
+#   patched other checks: predicate 0 bad, W 0 bad, blocking 0 bad, construction 0 fail, killer-struct 0 fail, monotonicity: clean
+#   truth invariance: realized 216->216, dead63 120->120 (identical)
+#   unpatched witness distribution: [127]:48 [3]:48 [3,127]:24
+
+## f=65 p=131 (k=131 first firing) — PASS-CLEAN
+#   unpatched: form 96 OK / 48 VIOLATIONS ; witnesses 48 OK / 48 VIOLATIONS ; witness entries containing p=131: total 48 (exact [p] alone: 48)
+#   patched:   form 144 OK / 0 VIOLATIONS ; witnesses 48 OK / 0 VIOLATIONS ; allowed {2,3,5,11,13,131} includes p: true
+#   patched collisions: 3:0 11:0 131:48 (total 48; non-flag 131:48 = 48)
+#   patched other checks: predicate 0 bad, W 0 bad, blocking 0 bad, construction 0 fail, killer-struct 0 fail, monotonicity: clean
+#   truth invariance: realized 144->144, dead65 48->48 (identical)
+#   unpatched witness distribution: [131]:48
+
+## f=69 p=139 (k=139 first firing) — PASS-CLEAN
+#   unpatched: form 48 OK / 24 VIOLATIONS ; witnesses 24 OK / 24 VIOLATIONS ; witness entries containing p=139: total 24 (exact [p] alone: 24)
+#   patched:   form 72 OK / 0 VIOLATIONS ; witnesses 24 OK / 0 VIOLATIONS ; allowed {2,3,7,23,47,139} includes p: true
+#   patched collisions: 3:0 7:0 47:0 139:24 (total 24; non-flag 139:24 = 24)
+#   patched other checks: predicate 0 bad, W 0 bad, blocking 0 bad, construction 0 fail, killer-struct 0 fail, monotonicity: clean
+#   truth invariance: realized 72->72, dead69 24->24 (identical)
+#   unpatched witness distribution: [139]:24
+
+## f=74 p=149 (k=149 first firing) — PASS-CLEAN
+#   unpatched: form 168 OK / 12 VIOLATIONS ; witnesses 156 OK / 60 VIOLATIONS ; witness entries containing p=149: total 60 (exact [p] alone: 12)
+#   patched:   form 180 OK / 0 VIOLATIONS ; witnesses 156 OK / 0 VIOLATIONS ; allowed {2,3,5,37,149} includes p: true
+#   patched collisions: 5:0 149:60 (total 60; non-flag 149:60 = 60)
+#   patched other checks: predicate 0 bad, W 0 bad, blocking 0 bad, construction 0 fail, killer-struct 0 fail, monotonicity: clean
+#   truth invariance: realized 180->180, dead74 156->156 (identical)
+#   unpatched witness distribution: [2,3]:36 [2]:36 [3]:24 [2,3,149]:18 [2,149]:18 [3,149]:12 [149]:12
+
+## f=75 p=151 (k=151 first firing) — PASS-CLEAN
+#   unpatched: form 84 OK / 24 VIOLATIONS ; witnesses 60 OK / 36 VIOLATIONS ; witness entries containing p=151: total 36 (exact [p] alone: 24)
+#   patched:   form 108 OK / 0 VIOLATIONS ; witnesses 60 OK / 0 VIOLATIONS ; allowed {2,3,5,7,11,31,151} includes p: true
+#   patched collisions: 3:0 7:0 11:0 31:0 151:36 (total 36; non-flag 151:36 = 36)
+#   patched other checks: predicate 0 bad, W 0 bad, blocking 0 bad, construction 0 fail, killer-struct 0 fail, monotonicity: clean
+#   truth invariance: realized 108->108, dead75 60->60 (identical)
+#   unpatched witness distribution: [151]:24 [5]:24 [5,151]:12
+
+## f=78 p=157 (k=157 first firing) — PASS-CLEAN
+#   unpatched: form 224 OK / 16 VIOLATIONS ; witnesses 208 OK / 80 VIOLATIONS ; witness entries containing p=157: total 80 (exact [p] alone: 16)
+#   patched:   form 240 OK / 0 VIOLATIONS ; witnesses 208 OK / 0 VIOLATIONS ; allowed {2,3,5,7,13,53,79,157} includes p: true
+#   patched collisions: 5:0 13:0 53:0 157:80 (total 80; non-flag 157:80 = 80)
+#   patched other checks: predicate 0 bad, W 0 bad, blocking 0 bad, construction 0 fail, killer-struct 0 fail, monotonicity: clean
+#   truth invariance: realized 240->240, dead78 208->208 (identical)
+#   unpatched witness distribution: [2]:48 [2,3]:48 [3]:32 [2,157]:24 [2,3,157]:24 [3,157]:16 [157]:16
+
+## f=81 p=163 (k=163 first firing) — PASS-CLEAN
+#   unpatched: form 156 OK / 24 VIOLATIONS ; witnesses 132 OK / 60 VIOLATIONS ; witness entries containing p=163: total 60 (exact [p] alone: 24)
+#   patched:   form 180 OK / 0 VIOLATIONS ; witnesses 132 OK / 0 VIOLATIONS ; allowed {2,3,7,19,163} includes p: true
+#   patched collisions: 3:0 7:0 19:0 163:60 (total 60; non-flag 163:60 = 60)
+#   patched other checks: predicate 0 bad, W 0 bad, blocking 0 bad, construction 0 fail, killer-struct 0 fail, monotonicity: clean
+#   truth invariance: realized 180->180, dead81 132->132 (identical)
+#   unpatched witness distribution: [3]:72 [3,163]:36 [163]:24
+
+## f=83 p=167 (k=167 first firing) — PASS-CLEAN
+#   unpatched: form 96 OK / 48 VIOLATIONS ; witnesses 48 OK / 48 VIOLATIONS ; witness entries containing p=167: total 48 (exact [p] alone: 48)
+#   patched:   form 144 OK / 0 VIOLATIONS ; witnesses 48 OK / 0 VIOLATIONS ; allowed {2,3,83,167} includes p: true
+#   patched collisions: 3:0 167:48 (total 48; non-flag 167:48 = 48)
+#   patched other checks: predicate 0 bad, W 0 bad, blocking 0 bad, construction 0 fail, killer-struct 0 fail, monotonicity: MISSING
+#   truth invariance: realized 144->144, dead83 48->48 (identical)
+#   unpatched witness distribution: [167]:48
+
+## f=86 p=173 (k=173 first firing) — PASS-CLEAN
+#   unpatched: form 164 OK / 16 VIOLATIONS ; witnesses 148 OK / 60 VIOLATIONS ; witness entries containing p=173: total 60 (exact [p] alone: 16)
+#   patched:   form 180 OK / 0 VIOLATIONS ; witnesses 148 OK / 0 VIOLATIONS ; allowed {2,3,5,43,173} includes p: true
+#   patched collisions: 5:0 173:60 (total 60; non-flag 173:60 = 60)
+#   patched other checks: predicate 0 bad, W 0 bad, blocking 0 bad, construction 0 fail, killer-struct 0 fail, monotonicity: clean
+#   truth invariance: realized 180->180, dead86 148->148 (identical)
+#   unpatched witness distribution: [2]:48 [2,173]:24 [2,3]:24 [173]:16 [3]:16 [2,3,173]:12 [3,173]:8
+
+## f=89 p=179 (k=179 first firing) — PASS-CLEAN
+#   unpatched: form 48 OK / 24 VIOLATIONS ; witnesses 24 OK / 24 VIOLATIONS ; witness entries containing p=179: total 24 (exact [p] alone: 24)
+#   patched:   form 72 OK / 0 VIOLATIONS ; witnesses 24 OK / 0 VIOLATIONS ; allowed {2,3,89,179} includes p: true
+#   patched collisions: 3:0 179:24 (total 24; non-flag 179:24 = 24)
+#   patched other checks: predicate 0 bad, W 0 bad, blocking 0 bad, construction 0 fail, killer-struct 0 fail, monotonicity: MISSING
+#   truth invariance: realized 72->72, dead89 24->24 (identical)
+#   unpatched witness distribution: [179]:24
+
+## f=90 p=181 (k=181 first firing) — PASS-CLEAN
+#   unpatched: form 172 OK / 8 VIOLATIONS ; witnesses 164 OK / 60 VIOLATIONS ; witness entries containing p=181: total 60 (exact [p] alone: 8)
+#   patched:   form 180 OK / 0 VIOLATIONS ; witnesses 164 OK / 0 VIOLATIONS ; allowed {2,3,5,7,11,13,19,31,37,61,181} includes p: true
+#   patched collisions: 5:0 13:0 37:0 61:0 181:60 (total 60; non-flag 181:60 = 60)
+#   patched other checks: predicate 0 bad, W 0 bad, blocking 0 bad, construction 0 fail, killer-struct 0 fail, monotonicity: clean
+#   truth invariance: realized 180->180, dead90 164->164 (identical)
+#   unpatched witness distribution: [2,3]:48 [3]:32 [2,3,181]:24 [2]:24 [3,181]:16 [2,181]:12 [181]:8
+
+## f=95 p=191 (k=191 first firing) — PASS-CLEAN
+#   unpatched: form 192 OK / 96 VIOLATIONS ; witnesses 96 OK / 96 VIOLATIONS ; witness entries containing p=191: total 96 (exact [p] alone: 96)
+#   patched:   form 288 OK / 0 VIOLATIONS ; witnesses 96 OK / 0 VIOLATIONS ; allowed {2,3,5,11,19,191} includes p: true
+#   patched collisions: 3:0 11:0 191:96 (total 96; non-flag 191:96 = 96)
+#   patched other checks: predicate 0 bad, W 0 bad, blocking 0 bad, construction 0 fail, killer-struct 0 fail, monotonicity: clean
+#   truth invariance: realized 288->288, dead95 96->96 (identical)
+#   unpatched witness distribution: [191]:96
+
+## f=96 p=193 (k=193 first firing) — PASS-PARTIAL
+#   unpatched: form 146 OK / 10 VIOLATIONS ; witnesses 148 OK / 52 VIOLATIONS ; witness entries containing p=193: total 52 (exact [p] alone: 4)
+#   patched:   form 152 OK / 4 VIOLATIONS ; witnesses 148 OK / 0 VIOLATIONS ; allowed {2,3,5,7,13,17,97,193} includes p: true
+#   patched collisions: 193:52 (total 52; non-flag 193:52 = 52)
+#   patched other checks: predicate 0 bad, W 0 bad, blocking 0 bad, construction 0 fail, killer-struct 6 fail, monotonicity: clean
+#   truth invariance: realized 156->156, dead96 148->148 (identical)
+#   unpatched witness distribution: [2,3]:44 [2]:44 [2,3,193]:22 [2,193]:22 [3]:8 [3,193]:4 [193]:4
+
+
+# summary table: f p verdict | unpatched formBad witBad witP | patched clean deadEq
+#   f=63 p=127 PASS-CLEAN unpatchedBad=true patchedClean=true patchedWitnessClean=true deadEq=true
+#   f=65 p=131 PASS-CLEAN unpatchedBad=true patchedClean=true patchedWitnessClean=true deadEq=true
+#   f=69 p=139 PASS-CLEAN unpatchedBad=true patchedClean=true patchedWitnessClean=true deadEq=true
+#   f=74 p=149 PASS-CLEAN unpatchedBad=true patchedClean=true patchedWitnessClean=true deadEq=true
+#   f=75 p=151 PASS-CLEAN unpatchedBad=true patchedClean=true patchedWitnessClean=true deadEq=true
+#   f=78 p=157 PASS-CLEAN unpatchedBad=true patchedClean=true patchedWitnessClean=true deadEq=true
+#   f=81 p=163 PASS-CLEAN unpatchedBad=true patchedClean=true patchedWitnessClean=true deadEq=true
+#   f=83 p=167 PASS-CLEAN unpatchedBad=true patchedClean=true patchedWitnessClean=true deadEq=true
+#   f=86 p=173 PASS-CLEAN unpatchedBad=true patchedClean=true patchedWitnessClean=true deadEq=true
+#   f=89 p=179 PASS-CLEAN unpatchedBad=true patchedClean=true patchedWitnessClean=true deadEq=true
+#   f=90 p=181 PASS-CLEAN unpatchedBad=true patchedClean=true patchedWitnessClean=true deadEq=true
+#   f=95 p=191 PASS-CLEAN unpatchedBad=true patchedClean=true patchedWitnessClean=true deadEq=true
+#   f=96 p=193 PASS-PARTIAL unpatchedBad=true patchedClean=false patchedWitnessClean=true deadEq=true
+
+# reading: for every gap entry the published (unpatched) conflict set UNDERCOUNTS deaths at
+# k=p (form + witness violations, witness entries containing the omitted prime p), while the
+# corrected set (completeConflicts, K1635) attributes all C_p collision deaths with zero
+# witness violations and leaves the brute-force truth (realized/dead) unchanged — the
+# correction is NECESSARY at all 13 first firings and SUFFICIENT at 12 of 13.
+# EXCEPTION (new finding): f=96, k=193 — patched witnesses are clean (193:52 collisions)
+# and the D96 predicate (flag ∨ killer ∨ collision) still matches truth 156/156, but the
+# REFINED PATTERN FORM keeps 4 violations and 6 killer-structure fails, all on the
+# d=2^5 cylinder (m=2^6, sigma=1, k=193 ≡ 1 mod 2^6), pattern prefix 1111111110.
+# The corrected conflict set is necessary but NOT sufficient for the refined form at f=96:
+# a residual mechanism on the 2-adic cylinder d=2^v2(f) at rows k ≡ 1 mod 2^(v2(f)+1)
+# fires alongside the first C_193 collision. Falsifiable predictions: (a) f=224 = 2^5·7
+# (2f+1 = 449 prime) at k=449 shows the same m=64 sigma=1 residual class; (b) f=96 at
+# k=386 = 2·193 shows it again alongside the second C_193 firing; (c) other v2(f)=5 rows
+# with 2f+1 prime (f=288 = 2^5·3^2, 2f+1 = 577 prime, k=577) inherit the m=64 class.
+# This extends the single w137 instance (f=90, k=181, clean) to all 13 CFG13 gap entries.
