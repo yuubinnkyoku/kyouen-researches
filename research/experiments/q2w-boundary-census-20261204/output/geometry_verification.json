@@ -1,0 +1,536 @@
+{
+ "description": "from-scratch brute force: all circles through >=3 grid points of w x m (exact BigInt rationals), count those with exactly 2w grid points; compared against the chord-type formula (w=3: 2(m-3)+2(m-9)+2(m-15); w=4: (m-3); w=5,6,7: 0)",
+ "all_match": true,
+ "runs": [
+  {
+   "w": 3,
+   "m": 4,
+   "grid_points": 12,
+   "nondegenerate_triples": 200,
+   "unique_circles": 90,
+   "circles_with_2w_points": 2,
+   "expected": 2,
+   "match": true
+  },
+  {
+   "w": 3,
+   "m": 5,
+   "grid_points": 15,
+   "nondegenerate_triples": 412,
+   "unique_circles": 207,
+   "circles_with_2w_points": 4,
+   "expected": 4,
+   "match": true
+  },
+  {
+   "w": 3,
+   "m": 6,
+   "grid_points": 18,
+   "nondegenerate_triples": 738,
+   "unique_circles": 393,
+   "circles_with_2w_points": 6,
+   "expected": 6,
+   "match": true
+  },
+  {
+   "w": 3,
+   "m": 7,
+   "grid_points": 21,
+   "nondegenerate_triples": 1200,
+   "unique_circles": 658,
+   "circles_with_2w_points": 8,
+   "expected": 8,
+   "match": true
+  },
+  {
+   "w": 3,
+   "m": 8,
+   "grid_points": 24,
+   "nondegenerate_triples": 1824,
+   "unique_circles": 1010,
+   "circles_with_2w_points": 10,
+   "expected": 10,
+   "match": true
+  },
+  {
+   "w": 3,
+   "m": 9,
+   "grid_points": 27,
+   "nondegenerate_triples": 2632,
+   "unique_circles": 1471,
+   "circles_with_2w_points": 12,
+   "expected": 12,
+   "match": true
+  },
+  {
+   "w": 3,
+   "m": 10,
+   "grid_points": 30,
+   "nondegenerate_triples": 3650,
+   "unique_circles": 2053,
+   "circles_with_2w_points": 16,
+   "expected": 16,
+   "match": true
+  },
+  {
+   "w": 3,
+   "m": 11,
+   "grid_points": 33,
+   "nondegenerate_triples": 4900,
+   "unique_circles": 2786,
+   "circles_with_2w_points": 20,
+   "expected": 20,
+   "match": true
+  },
+  {
+   "w": 3,
+   "m": 12,
+   "grid_points": 36,
+   "nondegenerate_triples": 6408,
+   "unique_circles": 3666,
+   "circles_with_2w_points": 24,
+   "expected": 24,
+   "match": true
+  },
+  {
+   "w": 4,
+   "m": 4,
+   "grid_points": 16,
+   "nondegenerate_triples": 516,
+   "unique_circles": 223,
+   "circles_with_2w_points": 1,
+   "expected": 1,
+   "match": true
+  },
+  {
+   "w": 4,
+   "m": 5,
+   "grid_points": 20,
+   "nondegenerate_triples": 1056,
+   "unique_circles": 500,
+   "circles_with_2w_points": 2,
+   "expected": 2,
+   "match": true
+  },
+  {
+   "w": 4,
+   "m": 6,
+   "grid_points": 24,
+   "nondegenerate_triples": 1884,
+   "unique_circles": 961,
+   "circles_with_2w_points": 3,
+   "expected": 3,
+   "match": true
+  },
+  {
+   "w": 4,
+   "m": 7,
+   "grid_points": 28,
+   "nondegenerate_triples": 3052,
+   "unique_circles": 1606,
+   "circles_with_2w_points": 4,
+   "expected": 4,
+   "match": true
+  },
+  {
+   "w": 4,
+   "m": 8,
+   "grid_points": 32,
+   "nondegenerate_triples": 4628,
+   "unique_circles": 2487,
+   "circles_with_2w_points": 5,
+   "expected": 5,
+   "match": true
+  },
+  {
+   "w": 4,
+   "m": 9,
+   "grid_points": 36,
+   "nondegenerate_triples": 6668,
+   "unique_circles": 3664,
+   "circles_with_2w_points": 6,
+   "expected": 6,
+   "match": true
+  },
+  {
+   "w": 4,
+   "m": 10,
+   "grid_points": 40,
+   "nondegenerate_triples": 9232,
+   "unique_circles": 5133,
+   "circles_with_2w_points": 7,
+   "expected": 7,
+   "match": true
+  },
+  {
+   "w": 4,
+   "m": 11,
+   "grid_points": 44,
+   "nondegenerate_triples": 12380,
+   "unique_circles": 7006,
+   "circles_with_2w_points": 8,
+   "expected": 8,
+   "match": true
+  },
+  {
+   "w": 4,
+   "m": 12,
+   "grid_points": 48,
+   "nondegenerate_triples": 16176,
+   "unique_circles": 9271,
+   "circles_with_2w_points": 9,
+   "expected": 9,
+   "match": true
+  },
+  {
+   "w": 5,
+   "m": 4,
+   "grid_points": 20,
+   "nondegenerate_triples": 1056,
+   "unique_circles": 500,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 5,
+   "m": 5,
+   "grid_points": 25,
+   "nondegenerate_triples": 2148,
+   "unique_circles": 997,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 5,
+   "m": 6,
+   "grid_points": 30,
+   "nondegenerate_triples": 3820,
+   "unique_circles": 1884,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 5,
+   "m": 7,
+   "grid_points": 35,
+   "nondegenerate_triples": 6176,
+   "unique_circles": 3155,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 5,
+   "m": 8,
+   "grid_points": 40,
+   "nondegenerate_triples": 9352,
+   "unique_circles": 4920,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 5,
+   "m": 9,
+   "grid_points": 45,
+   "nondegenerate_triples": 13456,
+   "unique_circles": 7281,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 5,
+   "m": 10,
+   "grid_points": 50,
+   "nondegenerate_triples": 18612,
+   "unique_circles": 10262,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 5,
+   "m": 11,
+   "grid_points": 55,
+   "nondegenerate_triples": 24940,
+   "unique_circles": 14087,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 5,
+   "m": 12,
+   "grid_points": 60,
+   "nondegenerate_triples": 32568,
+   "unique_circles": 18762,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 6,
+   "m": 4,
+   "grid_points": 24,
+   "nondegenerate_triples": 1884,
+   "unique_circles": 961,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 6,
+   "m": 5,
+   "grid_points": 30,
+   "nondegenerate_triples": 3820,
+   "unique_circles": 1884,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 6,
+   "m": 6,
+   "grid_points": 36,
+   "nondegenerate_triples": 6768,
+   "unique_circles": 3402,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 6,
+   "m": 7,
+   "grid_points": 42,
+   "nondegenerate_triples": 10922,
+   "unique_circles": 5639,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 6,
+   "m": 8,
+   "grid_points": 48,
+   "nondegenerate_triples": 16516,
+   "unique_circles": 8798,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 6,
+   "m": 9,
+   "grid_points": 54,
+   "nondegenerate_triples": 23740,
+   "unique_circles": 13050,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 6,
+   "m": 10,
+   "grid_points": 60,
+   "nondegenerate_triples": 32812,
+   "unique_circles": 18455,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 6,
+   "m": 11,
+   "grid_points": 66,
+   "nondegenerate_triples": 43934,
+   "unique_circles": 25309,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 6,
+   "m": 12,
+   "grid_points": 72,
+   "nondegenerate_triples": 57336,
+   "unique_circles": 33734,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 7,
+   "m": 4,
+   "grid_points": 28,
+   "nondegenerate_triples": 3052,
+   "unique_circles": 1606,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 7,
+   "m": 5,
+   "grid_points": 35,
+   "nondegenerate_triples": 6176,
+   "unique_circles": 3155,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 7,
+   "m": 6,
+   "grid_points": 42,
+   "nondegenerate_triples": 10922,
+   "unique_circles": 5639,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 7,
+   "m": 7,
+   "grid_points": 49,
+   "nondegenerate_triples": 17600,
+   "unique_circles": 9141,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 7,
+   "m": 8,
+   "grid_points": 56,
+   "nondegenerate_triples": 26588,
+   "unique_circles": 14180,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 7,
+   "m": 9,
+   "grid_points": 63,
+   "nondegenerate_triples": 38192,
+   "unique_circles": 20984,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 7,
+   "m": 10,
+   "grid_points": 70,
+   "nondegenerate_triples": 52758,
+   "unique_circles": 29712,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 7,
+   "m": 11,
+   "grid_points": 77,
+   "nondegenerate_triples": 70608,
+   "unique_circles": 40773,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 7,
+   "m": 12,
+   "grid_points": 84,
+   "nondegenerate_triples": 92112,
+   "unique_circles": 54441,
+   "circles_with_2w_points": 0,
+   "expected": 0,
+   "match": true
+  },
+  {
+   "w": 3,
+   "m": 13,
+   "grid_points": 39,
+   "nondegenerate_triples": 8196,
+   "unique_circles": 4727,
+   "circles_with_2w_points": 28,
+   "expected": 28,
+   "match": true
+  },
+  {
+   "w": 3,
+   "m": 14,
+   "grid_points": 42,
+   "nondegenerate_triples": 10290,
+   "unique_circles": 5965,
+   "circles_with_2w_points": 32,
+   "expected": 32,
+   "match": true
+  },
+  {
+   "w": 3,
+   "m": 15,
+   "grid_points": 45,
+   "nondegenerate_triples": 12712,
+   "unique_circles": 7402,
+   "circles_with_2w_points": 36,
+   "expected": 36,
+   "match": true
+  },
+  {
+   "w": 3,
+   "m": 16,
+   "grid_points": 48,
+   "nondegenerate_triples": 15488,
+   "unique_circles": 9062,
+   "circles_with_2w_points": 42,
+   "expected": 42,
+   "match": true
+  },
+  {
+   "w": 4,
+   "m": 13,
+   "grid_points": 52,
+   "nondegenerate_triples": 20672,
+   "unique_circles": 12008,
+   "circles_with_2w_points": 10,
+   "expected": 10,
+   "match": true
+  },
+  {
+   "w": 4,
+   "m": 14,
+   "grid_points": 56,
+   "nondegenerate_triples": 25936,
+   "unique_circles": 15245,
+   "circles_with_2w_points": 11,
+   "expected": 11,
+   "match": true
+  },
+  {
+   "w": 4,
+   "m": 15,
+   "grid_points": 60,
+   "nondegenerate_triples": 32024,
+   "unique_circles": 19022,
+   "circles_with_2w_points": 12,
+   "expected": 12,
+   "match": true
+  },
+  {
+   "w": 4,
+   "m": 16,
+   "grid_points": 64,
+   "nondegenerate_triples": 38996,
+   "unique_circles": 23391,
+   "circles_with_2w_points": 13,
+   "expected": 13,
+   "match": true
+  }
+ ]
+}
