@@ -37,3 +37,29 @@ FAILURES: 0
 K102 KITS SECOND-HOST INDEPENDENT VERIFICATION PASS
 
 FAILURES: 0 in every section.
+
+--- Section F: cross-host --build regeneration (addendum, same session) ---
+command: build-and-verify-k102-next-battery-inputs.py <repo_root> <scratch_kit> --build
+row sets: 13758 gate battery 50 rows (WIN [574, 582, 585] excluded, already gate-confirmed); 14103 battery 53 rows (11 WIN / 40 LOSS / 2 fresh)
+input/13758-loss-gate-battery: 50 input files + manifest + premeasure notes verified (sha256, format, facts, chain-absent, frontier-identity)
+input/14103-battery-598-650: 53 input files + manifest + premeasure notes verified (sha256, format, facts, chain-absent, frontier-identity)
+FAILURES: 0
+K102 NEXT-BATTERY INPUT KITS BUILD+VERIFY PASS
+diff -r <published kit>/input <scratch kit>/input -> byte-identical (103 inputs + 2 manifests + 2 notes)
+
+--- Section G: battery cost preview (addendum, same session) ---
+command: battery-cost-preview.py <repo_root>
+third-impl clean-pass throughput: 1156866361 nodes / 7912.7 s = 146204 nodes/s
+13758 gate battery (50 LOSS rows): third nodes 289939989 = 0.55 h at rate
+  largest row 597 (15109428 nodes); 30M advisory rows: 572 (near cap), 597
+14103 WIN candidates (11 rows, run first): third nodes 136446993 = 0.26 h at rate
+14103 LOSS rows (40): third nodes 282001931 = 0.54 h at rate
+  largest row 608 (28316904 nodes); 30M advisory rows: 606 608 611 616 617 618 644
+14103 fresh rows 648/650: no premeasure (full two-impl battery)
+12643 rows 530-544 (15) + 16513 rows 651-703 (53): no premeasure
+12643 row 529: single-pass LOSS 10,897,398 nodes (re-pair needed)
+gate-side (4-pass fresh-cold) node counts are not in the premeasure evidence;
+budget them from the 97th gate raws (rows 520-528: 2.0M-9.0M nodes @15M).
+nodes/wall_s are df-pn bookkeeping; no verdict is consumed.
+
+FAILURES: 0 in every section (A-G).

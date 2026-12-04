@@ -87,3 +87,27 @@ unchanged (529-544 first to close 12643, then 14103 WIN candidates,
 **11x11 empty board UNKNOWN. All rows adoption-pending. WIN rows
 (574/582/585 gate-confirmed; the 11 premeasure WIN candidates in
 14103) remain owner-pending.**
+
+## Addendum (same session): cross-host --build regeneration + battery cost preview
+
+- **Section F**: the 102nd script's `--build` path was re-run on this
+  host into a scratch kit directory; the regenerated input tree (103
+  inputs + 2 manifests + 2 notes) is byte-identical to the published
+  kit (`diff -r` clean). The 102nd kit is now second-host-verified in
+  both verify and build modes.
+- **Section G / `output/battery-cost-preview.txt`**
+  (`reaudit/scripts/battery-cost-preview.py`, arithmetic from
+  published premeasure evidence only): observed third-impl
+  clean-pass throughput 146,204 nodes/s (1,156,866,361 nodes /
+  7,912.7 s over both premeasure raw files); 13758 gate battery
+  third-side total 289,939,989 nodes (~0.55 h at rate, largest row 597
+  15,109,428); 14103 WIN candidates 136,446,993 nodes (~0.26 h,
+  largest row 608 28,316,904) and LOSS rows 282,001,931 (~0.54 h).
+  Gate-side 4-pass fresh-cold counts are not in the premeasure
+  evidence (budget from the 97th gate raws, 2.0M-9.0M @15M per row);
+  fresh segments (12643 530-544, 14103 648/650, 16513 651-703) have
+  no premeasure and no estimate. The two premeasured batteries are
+  cheap on the third side; the next measurement host's binding cost
+  is the gate side plus the fresh segments.
+
+**11x11 empty board UNKNOWN. All rows adoption-pending.**
