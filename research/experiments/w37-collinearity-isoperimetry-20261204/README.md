@@ -238,7 +238,19 @@ witness の index 規約は仮定せず、「その規約で本当に m-ovoid �
 `(q+1)/2`-ovoid が知られており、それらから `Δ = q` の例が出る（数値検証は q=3,5,7）。
 したがって `m` に依らず閾値は `q` で、`Δ = 1..q−1` の集合は存在しない（m-ovoid は距離 `q` で孤立）。
 
-`defect_threshold_general.py`（約 25 秒、exit 0）が Δ=1..20 の偏差プロファイル全列挙での `u ≤ Δ`、
-保存済み 8 witness での `Δ = q`（共線 swap）と `Δ = q+1`（非共線 swap）、k=2,3 swap の公式一致、
-q=7 の 150 点 witness の `Δ = 7` を assert する。§8 の Δ=7 の整数計画 witness は k=150 の
-達成例として残る（2-ovoid からの swap は k=100、4-ovoid からは k=200 を与える）。
+**Δ = q の分類（定理 C）**：`Δ = q` なら T1 が tight で `u = Δ`、`d² = d` から全 `|d| = 1`、
+荷重プロファイルは一意
+
+```
+  {m−1 : q,  m : L−2q,  m+1 : q}
+```
+
+で、荷重 `m+1` の q 本は**ある点の pencil から 1 本除いたもの**、荷重 `m−1` の q 本も同様、
+両者は**全部ねじれる**。よって **Δ = q の極値は m-ovoid の 1 点共線 swap に限る**。
+（K1650 の (7,3) witness もこの pencil 対の形をしている。）
+
+`defect_threshold_general.py`（約 50 秒、exit 0）が Δ=1..20 の偏差プロファイル全列挙での `u ≤ Δ`、
+保存済み 8 witness での `Δ = q`（共線 swap）と `Δ = q+1`（非共線 swap）、定理 C のプロファイルと
+pencil 対・全ねじれの検査、k=2,3 swap の公式一致、q=7 の 150 点 witness の `Δ = 7` を assert する。
+§8 の Δ=7 の整数計画 witness は k=150 の達成例として残る（2-ovoid からの swap は k=100、
+4-ovoid からは k=200 を与える）。

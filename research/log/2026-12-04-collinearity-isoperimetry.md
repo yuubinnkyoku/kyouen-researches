@@ -151,3 +151,11 @@ T4  C(p,2)+C(n,2) ≥ (q−1)Δ          （全 |d| = 1 のとき）
 `defect_threshold_general.py`（約 25 秒、exit 0）：Δ=1..20 の偏差プロファイル全列挙で `u ≤ Δ`、
 保存済み 8 witness で共線 swap が `Δ = q`・非共線 swap が `Δ = q+1`（K1647 の 4 表現とも一致）、
 q=5 3-ovoid の k=2,3 swap で公式一致、q=7 の 150 点 witness が `Δ = 7 ≥ q`。
+
+### 追加：Δ = q の極値の分類（定理 C）
+
+T1 が tight になる条件を詰めると、`Δ = q` の形が一意に決まる。`u = Δ` と `d² = d` から全 `|d| = 1`、
+`[PP] = [NN] = C(q,2)`、`[PN] = 0` なので、荷重 `m+1` の q 本は 1 点を通る q 本（pencil から 1 本除く）、
+`m−1` の q 本も同様で、両者は全ねじれ。プロファイルは `{m−1: q, m: L−2q, m+1: q}` に限る。
+つまり **Δ = q の極値は m-ovoid の 1 点共線 swap そのもの**で、K1650 の (7,3) witness も同じ形。
+`defect_threshold_general.py` が 8 witness の共線 swap でプロファイル・pencil 点・全ねじれを assert する。
