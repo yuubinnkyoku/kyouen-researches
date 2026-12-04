@@ -1,0 +1,88 @@
+=== n11 117th host audit log, kit 1 (audit-only) ===
+Date: 2026-12-04. Host: 117th long-term-lane execution, first kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 24 input git blob sha1s the 116th kit-1 verified are exact at
+current HEAD (23 unique blobs; the r580/r628 battery inputs are
+byte-identical as published), plus the 116th kit-1 script, output
+and audit-log blobs (27 checks, 26 unique). The 116th script/output
+md5 self-claims (script d111e536..., output 75ab747f...) and the
+37-line output claim all match this host's recomputation.
+
+--- Section B: unchanged re-execution ---
+The 116th kit-1 script was re-executed UNCHANGED twice inside this
+kit (and twice more out-of-kit before publication): all runs exit 0
+and are byte-identical to the published output (md5
+75ab747facd2000dacc1eda063f7f65d). Each run internally re-fires the
+115th, 114th, 113th and 112th chains once more, all byte-identical.
+The 116th kit 1 is now a two-host-verified publication.
+
+--- Section C: fifteenth structural variant ---
+Exact-rational fractions.Fraction arithmetic end-to-end: a
+hand-written quote-aware state-machine CSV splitter (no csv module,
+no regex), raw-moment normal equations [[n,Sx],[Sx,Sxx]] solved by
+one-step Gaussian elimination, statistics.median for all medians,
+and Decimal.ln() at prec 60 as the only transcendental ingress,
+converted to an exact rational before any further arithmetic
+(variants 1-13 were float routes, the exact-rational Fraction/Cramer
+route, and the decimal.Decimal prec-60 route). The published i/j/w
+quantile convention is re-expressed in exact rationals. Comparison
+discipline: the SAME tolerance convention the chain published
+(5e-3M on RNG order statistics, 5e-9 on the 2-significant-digit
+boundary-distance min, print-convention string equality on the
+model line); no tolerance was adjusted after seeing a comparison.
+Re-derived and matched against the 116th's published text: the
+model line under print-convention string equality (OLS
+1.1229 -0.01657, exact TS 1.1195 -0.01634, LOO env 0.0191, exact
+Siegel RM 1.1286 -0.01696), the three PCG32 CI lines with their
+dev values, the cross-generator dev-matrix line (max 0.032M), and
+the boundary-distance line (min 6.91e-07). Domain anchors under the
+exact-rational fit: 50/11/40 row sets, 4-artifact keys/legals/basis
+0 mismatch, notes 51/51, ledger pred_gate 101/101.
+
+--- Section D: new robustness layers ---
+(a) SplitMix64 as a NINTH generator (state += 0x9E3779B97F4A7C15,
+    standard finalizer xor-shift-multiply x2, high-32 index
+    (z >> 33) % 36), 2000 trials per pre-registration: fit-CI
+    [249.50M, 250.81M], [115.41M, 116.52M], [241.34M, 242.93M] -
+    deviations vs the published MT bands 0.022M / 0.016M / 0.009M,
+    all inside the pre-registered bands.
+(b) five-generator CI-midpoint dispersion: the fit-CI midpoints of
+    seed-111 MT, xorshift64, xoshiro256++, PCG32 and SplitMix64
+    recomputed under one exact fit - 15 midpoints, max midpoint
+    spread 0.024M, all inside 0.15M.
+(c) rounding-boundary distance audit under the exact-rational
+    core: min distance 6.91e-07 over the 7 print-convention
+    anchors (threshold 1e-7), matching the 116th's published value.
+
+--- Section E: negative controls ---
+A/B/C re-fired under the exact-rational variant; NEW published-text
+controls D (116th PCG32 CI endpoint 250.83M -> 250.93M), E
+(116th dev-matrix max 0.032M -> 0.132M), F (116th model-line OLS
+intercept 1.1229 -> 1.1329) and G (116th boundary-distance min
+6.91e-07 -> 5.91e-07) are all detected by this kit's own
+reverifiers, proving they read the published bytes. The reverifier
+accepts the untampered 116th text (guard). No-op replace guards
+throughout.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism). One full kit run takes about 3.5
+minutes (the in-kit x2 cascade of the 116th script dominates).
+Script: gate-battery-preregistration-second-host-verification-one-hundred-seventeenth-host.py
+  md5 36b58a34ee86cbe72ba7382a7f8fc809
+Output: second-host-verification.txt (39 lines)
+  md5 b8e89de8378655624235ecf7051780e6
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit verifies published
+arithmetic and adds robustness layers only; the pre-registrations
+verified here are falsifiable planning predictions, not evidence about
+any verdict, and no measurement has been made on this host.
