@@ -1,0 +1,84 @@
+=== n11 116th host audit log, kit 4 (audit-only) ===
+Date: 2026-12-04. Host: 116th long-term-lane execution, fourth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 16 input git blob sha1s the 115th kit-4 verified are exact at
+current HEAD (16 unique blobs), plus the 115th kit-4 script,
+output and audit-log blobs. The 115th script/output md5 self-claims
+(script d59294ea..., output 09a6fa1e...) and the 39-line output
+claim all match this host's recomputation.
+
+--- Section B: unchanged re-execution ---
+The 115th kit-4 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 09a6fa1e918a16b7515dc16cfb551872). Each run internally
+re-fires the 114th kit-4 chain once more, byte-identical. The
+115th kit 4 is now a two-host-verified publication.
+
+--- Section C: fourteenth structural variant ---
+Decimal (decimal.Decimal, prec 60) arithmetic for both fits:
+regex-driven quoted-field CSV splitting, centered-moment OLS,
+bisect-insort medians, Decimal.ln() as the only transcendental
+ingress. Comparison discipline: the SAME tolerance convention the
+chain published (string equality on print-convention values, 5e-9
+on the boundary-distance min); no tolerance was adjusted after
+seeing a comparison. Re-derived and matched against the 115th's
+published text: the fit lines under print-convention string
+equality (full 1.1229 -0.01657 env 0.0191; history refit 1.1385
+-0.01759 env_h 0.0192), the total-rule line (actual 47031503,
+point_h 46.98M, envelope [45.93M, 48.03M], falsification
+[44.88M, 49.08M]), the hat-matrix line (max 0.1973, min 0.0435,
+string equality; trace re-derived under the decimal core) and the
+boundary-distance line (min 1.05e-06 within 5e-9). Domain anchors
+under the decimal fit: 36 clean pairs, 23 clean history rows,
+per-row 9/9 INSIDE, total INSIDE.
+
+--- Section D: new robustness layers ---
+(a) DECIMAL HAT-MATRIX audit: the 23-term Decimal sum of the
+    diagonal h_ii equals 2 within 1e-50 (dev 1.66e-57) and every
+    h_ii lies in the open interval (0, 1) (max 0.1973, min
+    0.0435) - the 115th proved the identity exactly over the
+    rationals; this kit re-derives it numerically under a
+    different arithmetic.
+(b) PRESS IDENTITY: for every one of the 23 history rows the
+    leave-one-out refit residual equals resid_i / (1 - h_ii)
+    under the decimal core (max dev 6.80e-60) - the PRESS route
+    is numerically exact for this design, not just
+    algebraically.
+(c) THREE-ESTIMATOR per-row containment: the per-row rule holds
+    9/9 fresh rows INSIDE under the history OLS (1.1385
+    -0.01759), Theil-Sen (1.1272 -0.01686) and Siegel repeated-
+    median (1.1357 -0.01742) refits alike.
+
+--- Section E: negative controls ---
+A (x10 tampered fresh third escapes the falsification band) and B
+(tampered history third moves the refit) re-fired under the
+decimal variant; NEW published-text controls C (115th history-
+refit slope -0.01759 -> -0.01769), D (115th total-rule point_h
+46.98M -> 47.98M) and E (115th hat-matrix max h_ii 0.1973 ->
+0.2073) are all detected by this kit's own reverifier, proving it
+reads the published bytes. The reverifier checks the history-
+refit line, the total-rule actual + point_h and the hat-matrix
+max h_ii, and accepts the untampered 115th text (guard). No-op
+replace guards throughout.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism).
+Script: perrow-rule-retrovalidation-second-host-verification-one-hundred-sixteenth-host.py
+  md5 159512cbeec37f79084552e7fb926d3d
+Output: second-host-verification.txt (44 lines)
+  md5 29da21395302b41159ed12e28d39b23d
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit verifies published
+arithmetic and adds robustness layers only; the retro-validation
+verified here is a retrospective validation of the RULES, not evidence
+about any verdict, and no measurement has been made on this host.
