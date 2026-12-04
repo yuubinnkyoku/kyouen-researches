@@ -1,16 +1,16 @@
 ---
 id: K1528
 title: "e2-族のmaster classification: Stab_ord(e2, v) は Stab(e2) = N_G0(U⁻) 内の第2点追加固定条件として master equation で全 v ≁ e2 に一律導出され、5ケースA–Eの閉形式族・位数・構造（A≅F_q^+ グラフ型・B≅B⁻・C≅F_q^*×F_q^+・D=U⁻·K'≅(F_q,+)³・E=N全体）に完全決定される。K1525のP1–P4族はケースB/C/D/Aの特殊ケース、ペア(e2, p0)は安定化群N・軌道q(q+1)として新規決定。共役閉形式 l_[1,0,s,1]κ(c0,c2,x3)l_[1,0,s,1]⁻¹ = κ(c0−s c2, c2, x3)（全標数）"
-kind: theorem
+kind: proposition
 status: proved
-topics: [geometry, group-theory, verification]
+topics: [geometry, verification]
 aliases: [w55, e2-family-stabilizer, master-equation-classification]
 relations:
   - {type: extends, target: K1527, note: "K1527系E「P1–P4はStab(e2)内の第2点追加固定部分群として一律導出できる」をmaster equation g(v)=(αa,β,αc+(γ+βc0)a⁻¹,δ+αc0+βx3) の成分比較で完全実現。K1527のe1-族補題（StabはX-射影wのみで決まる）と対になるe2-族の統一補題。"}
   - {type: extends, target: K1525, note: "P1≅B⁻・P2≅F_q^*×F_q^+・P3≅(F_q,+)³・P4グラフ型F_q^+ の4行をケースB/C/D/Aの特殊ケースとして閉形式レベルで再生（T5集合一致）。さらに代表以外の一般v（例: v=αe0+βe1+γe2+δp0の全組み合わせ）への明示的拡張。"}
   - {type: extends, target: K1521, note: "ケースA–Dの位数 q・q(q−1)・q(q−1)・q³ と |G0|=q⁴(q²−1) から順序対軌道サイズ q³(q²−1)・q³(q+1)・q³(q+1)・q(q²−1) はK1521/K1522の位数表と厳密一致。ケースE(ペア{e2,p0})の軌道サイズ q(q+1) は新規。"}
   - {type: extends, target: K1507, note: "第1点e2（点軌道Aの代表）のペア分類の安定化群側からの閉形式化。K1507のkey分類（各keyちょうど1軌道）と、|S|がケース内で一定という事実が整合。"}
-  - {type: extended_by, target: K1529, note: "次候補(b)「無秩序化（swap族）のmaster equation化」を解決: flip存在はケース条件 v1=0（β=0）と同値で、明示flip族（ケースC: l_[−μv2,μ,−(1+μ²v2²)/μ,μv2]κ(−v3(μv2+1),μv3,x3)・ケースD: l_[−1,0,c,−1]κ(c0,−t,x3)）がK1522のP2/P3 swap族を正規化形で厳密再生しP1/P4のswapなしを統一説明。ケースDのスライス(e2,e2+tp0)がトーラスl_[a,0,0,a⁻¹]で単一順序対軌道に合流する系も付属。ケースE(ペア(e2,p0))はflipなし（b=d=0でdet=0）。"
+  - {type: related, target: K1529, note: "次候補(b)「無秩序化（swap族）のmaster equation化」を解決: flip存在はケース条件 v1=0（β=0）と同値で、明示flip族（ケースC: l_[−μv2,μ,−(1+μ²v2²)/μ,μv2]κ(−v3(μv2+1),μv3,x3)・ケースD: l_[−1,0,c,−1]κ(c0,−t,x3)）がK1522のP2/P3 swap族を正規化形で厳密再生しP1/P4のswapなしを統一説明。ケースDのスライス(e2,e2+tp0)がトーラスl_[a,0,0,a⁻¹]で単一順序対軌道に合流する系も付属。ケースE(ペア(e2,p0))はflipなし（b=d=0でdet=0）。"}
 artifacts:
   - {path: research/experiments/w55-e2-family-stabilizer-20261202/w55-PROOF.md, role: proof, note: "master equation の成分比較による全称証明（全標数）・5ケースの完全分割・群法則（共役閉形式補題から h(c0)h(c1)=h(c0+c1) を導出）・軌道サイズ整合"}
   - {path: research/experiments/w55-e2-family-stabilizer-20261202/w55.js, role: verifier, note: "独立実装。q∈{2,3,4,5,7,8,9,11,13,16,25,27}でT0..T7全ALL PASS。T1はq≤13で全v（q⁴個）、T2はN全列挙集合一致（q≤13、q≤7はG0全列挙追加照合）、T4はq≤5で軌道サイズ直接確認、T7は共役補題全数（q=27で531,441組）"}
