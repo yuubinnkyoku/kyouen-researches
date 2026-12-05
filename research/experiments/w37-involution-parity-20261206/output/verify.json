@@ -1,0 +1,116 @@
+{
+ "q3": {
+  "geometry": {
+   "points": 40,
+   "isotropic_lines": 40,
+   "hyperbolic_lines": 90
+  },
+  "proof_ingredients": {
+   "involutions": 90,
+   "distinct_projective_involutions": 45,
+   "lines_ok": 90,
+   "partition_ok": 90,
+   "no_other_fixed": 90,
+   "caps_ok": 90,
+   "fixed_expected": 8,
+   "ab_lines": 16
+  }
+ },
+ "q5": {
+  "geometry": {
+   "points": 156,
+   "isotropic_lines": 156,
+   "hyperbolic_lines": 650
+  },
+  "proof_ingredients": {
+   "involutions": 650,
+   "distinct_projective_involutions": 325,
+   "lines_ok": 650,
+   "partition_ok": 650,
+   "no_other_fixed": 650,
+   "caps_ok": 650,
+   "fixed_expected": 12,
+   "ab_lines": 36
+  }
+ },
+ "q7": {
+  "geometry": {
+   "points": 400,
+   "isotropic_lines": 400,
+   "hyperbolic_lines": 2450
+  },
+  "proof_ingredients": {
+   "involutions": 2450,
+   "distinct_projective_involutions": 1225,
+   "lines_ok": 2450,
+   "partition_ok": 2450,
+   "no_other_fixed": 2450,
+   "caps_ok": 2450,
+   "fixed_expected": 16,
+   "ab_lines": 64
+  }
+ },
+ "q7_objects": {
+  "singer_census": {
+   "0": 1,
+   "1": 0,
+   "2": 4,
+   "3": 0,
+   "4": 6,
+   "5": 0,
+   "6": 4,
+   "7": 0,
+   "8": 1
+  },
+  "orbit_sizes": [
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25
+  ],
+  "two_ovoids_pairwise_disjoint": true,
+  "two_ovoids_cover_all_points": true,
+  "four_ovoids_are_pairwise_unions_of_two_ovoids": true,
+  "six_ovoids_are_complements_of_two_ovoids": true,
+  "involution_fixed_counts_by_m": {
+   "0": 1225,
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 1225
+  },
+  "group_involutions": 2450,
+  "projective_involutions_checked": 1225,
+  "theorem_allowed_m": {
+   "3": [
+    0,
+    4
+   ],
+   "5": [
+    0,
+    3,
+    6
+   ],
+   "7": [
+    0,
+    8
+   ]
+  }
+ }
+}
