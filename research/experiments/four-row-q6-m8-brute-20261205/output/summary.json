@@ -1,0 +1,141 @@
+{
+ "claim": "from-scratch full-subset sweep of all C(32,14)=471,435,600 14-subsets of the 4x8 board finds exactly 16 maximal safe q=6 configurations, set-equal with the published mu-level census_m8_s14.jsonl",
+ "chunks": [
+  {
+   "first": 0,
+   "enumerated": 206253075,
+   "safe": 119153949,
+   "maximal_safe": 4
+  },
+  {
+   "first": 1,
+   "enumerated": 119759850,
+   "safe": 63355447,
+   "maximal_safe": 8
+  },
+  {
+   "first": 2,
+   "enumerated": 67863915,
+   "safe": 33717826,
+   "maximal_safe": 4
+  },
+  {
+   "first": 3,
+   "enumerated": 37442160,
+   "safe": 17872340,
+   "maximal_safe": 0
+  },
+  {
+   "first": 4,
+   "enumerated": 20058300,
+   "safe": 9388830,
+   "maximal_safe": 0
+  },
+  {
+   "first": 5,
+   "enumerated": 10400600,
+   "safe": 4869135,
+   "maximal_safe": 0
+  },
+  {
+   "first": 6,
+   "enumerated": 5200300,
+   "safe": 2563185,
+   "maximal_safe": 0
+  },
+  {
+   "first": 7,
+   "enumerated": 2496144,
+   "safe": 1150156,
+   "maximal_safe": 0
+  },
+  {
+   "first": 8,
+   "enumerated": 1144066,
+   "safe": 299493,
+   "maximal_safe": 0
+  },
+  {
+   "first": 9,
+   "enumerated": 497420,
+   "safe": 128542,
+   "maximal_safe": 0
+  },
+  {
+   "first": 10,
+   "enumerated": 203490,
+   "safe": 48290,
+   "maximal_safe": 0
+  },
+  {
+   "first": 11,
+   "enumerated": 77520,
+   "safe": 13355,
+   "maximal_safe": 0
+  },
+  {
+   "first": 12,
+   "enumerated": 27132,
+   "safe": 2068,
+   "maximal_safe": 0
+  },
+  {
+   "first": 13,
+   "enumerated": 8568,
+   "safe": 0,
+   "maximal_safe": 0
+  },
+  {
+   "first": 14,
+   "enumerated": 2380,
+   "safe": 0,
+   "maximal_safe": 0
+  },
+  {
+   "first": 15,
+   "enumerated": 560,
+   "safe": 0,
+   "maximal_safe": 0
+  },
+  {
+   "first": 16,
+   "enumerated": 105,
+   "safe": 0,
+   "maximal_safe": 0
+  },
+  {
+   "first": 17,
+   "enumerated": 14,
+   "safe": 0,
+   "maximal_safe": 0
+  },
+  {
+   "first": 18,
+   "enumerated": 1,
+   "safe": 0,
+   "maximal_safe": 0
+  }
+ ],
+ "chunk_sizes_match_C31f13": true,
+ "total_enumerated": 471435600,
+ "total_safe": 252562616,
+ "total_maximal_safe": 16,
+ "equals_C32_14": true,
+ "rows_set_equal_published_census": true,
+ "calibration": {
+  "m6_orig": {
+   "enumerated": 2704156,
+   "safe": 1675037,
+   "maximal_safe": 12
+  },
+  "m6_opt_identical": true,
+  "m7_orig": {
+   "enumerated": 37442160,
+   "safe": 22492304,
+   "maximal_safe": 52
+  },
+  "m7_opt_identical": true,
+  "m6_set_equal_published": true,
+  "m7_set_equal_published": true
+ }
+}
