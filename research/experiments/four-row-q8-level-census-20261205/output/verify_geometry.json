@@ -1,0 +1,110 @@
+{
+ "started": "2026-12-05T21:32:34Z",
+ "checks": {
+  "m8_all_levels": {
+   "verified": 7228,
+   "violations": 0,
+   "ok": true
+  },
+  "m9_s26_s27": {
+   "verified": 40196,
+   "violations": 0,
+   "ok": true
+  },
+  "m10_s27": {
+   "verified": 6400,
+   "violations": 0,
+   "ok": true
+  },
+  "m10_wall_sample": {
+   "verified": 10000,
+   "violations": 0,
+   "ok": true
+  },
+  "m9_wall_full": {
+   "verified": 745056,
+   "violations": 0,
+   "ok": true,
+   "streamMd5": "7a59751736aed504aefde2afc0f48a5c",
+   "ms": 5361
+  }
+ },
+ "samples": {
+  "m8_triple_direct_200": {
+   "checked": 200,
+   "failures": 0,
+   "ok": true,
+   "ms": 1079
+  },
+  "m9_triple_direct_100": {
+   "checked": 100,
+   "failures": 0,
+   "ok": true,
+   "ms": 697
+  }
+ },
+ "controls": {
+  "unsafe_single_empty_m8": {
+   "expected": "unsafe",
+   "got_safe": false,
+   "ok": true,
+   "why": "row 1 has 8 stones"
+  },
+  "unsafe_full_board_m4": {
+   "expected": "unsafe",
+   "got_safe": false,
+   "ok": true,
+   "why": "circle fully stoned: [1, 2, 4, 7, 8, 11, 13, 14]"
+  },
+  "non_maximal_extended_m8": {
+   "expected": "safe, not maximal",
+   "got_safe": true,
+   "got_maximal": false,
+   "ok": true,
+   "why": "cell 0 not blocked",
+   "witness": [
+    0,
+    8,
+    16,
+    26,
+    28,
+    29
+   ],
+   "extended": [
+    0,
+    1,
+    8,
+    16,
+    26,
+    28,
+    29
+   ]
+  },
+  "m4_circle_cells": {
+   "circleCells": [
+    1,
+    2,
+    4,
+    7,
+    8,
+    11,
+    13,
+    14
+   ]
+  }
+ },
+ "counts": {
+  "witnesses_m8_all_lines": 7228,
+  "expected": 7228,
+  "witnesses_m9_s26_s27_lines": 40196,
+  "expected_m9": 40196,
+  "witnesses_m10_s27_lines": 6400,
+  "expected_m10": 6400,
+  "witnesses_m10_wall_sample_lines": 10000,
+  "m9_wall_reenumerated": 745056,
+  "all_ok": true
+ },
+ "finished": "2026-12-05T21:32:43Z",
+ "totalMs": 9138,
+ "ALL_OK": true
+}

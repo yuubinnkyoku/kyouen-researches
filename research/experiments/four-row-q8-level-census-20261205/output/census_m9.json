@@ -1,0 +1,185 @@
+{
+ "meta": {
+  "script": "census_q8.js",
+  "stage": "m9",
+  "started": "2026-12-05T21:31:53.809Z",
+  "finished": "2026-12-05T21:31:57.459Z",
+  "totalMs": 3650
+ },
+ "boards": {
+  "m=1": {
+   "catalogCircles": 0,
+   "levels": {
+    "4": 1
+   },
+   "note": "empty catalog: every subset safe, only full board is maximal"
+  },
+  "m=2": {
+   "catalogCircles": 0,
+   "levels": {
+    "8": 1
+   },
+   "note": "empty catalog: every subset safe, only full board is maximal"
+  },
+  "m=3": {
+   "catalogCircles": 0,
+   "levels": {
+    "12": 1
+   },
+   "note": "empty catalog: every subset safe, only full board is maximal"
+  },
+  "m=9": {
+   "catalogCircles": 6,
+   "catalogStructure": [
+    [
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    [
+     [
+      3,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    [
+     [
+      4,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    [
+     [
+      5,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      6
+     ]
+    ],
+    [
+     [
+      6,
+      7
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      6,
+      7
+     ]
+    ]
+   ],
+   "levels": {
+    "26": 1720,
+    "27": 38476,
+    "28": 745056
+   },
+   "byProfile": {
+    "|E|=8": {
+     "total": 745056,
+     "byProfile": {
+      "2,2,2,2": 745056
+     }
+    },
+    "|E|=9": {
+     "total": 38476,
+     "byProfile": {
+      "2,2,2,3": 6052,
+      "2,2,3,2": 13186,
+      "2,3,2,2": 13186,
+      "3,2,2,2": 6052
+     }
+    },
+    "|E|=10": {
+     "total": 1720,
+     "byProfile": {
+      "2,2,2,4": 101,
+      "2,2,3,3": 0,
+      "2,2,4,2": 749,
+      "2,3,2,3": 0,
+      "2,3,3,2": 20,
+      "2,4,2,2": 749,
+      "3,2,2,3": 0,
+      "3,2,3,2": 0,
+      "3,3,2,2": 0,
+      "4,2,2,2": 101
+     }
+    }
+   },
+   "wallWitnessStreamMd5": "7a59751736aed504aefde2afc0f48a5c",
+   "ms": 3639
+  }
+ },
+ "expectedChecks": []
+}
