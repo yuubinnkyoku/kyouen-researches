@@ -1,0 +1,57 @@
+{
+ "method": "canonical form |.join(,join(rows)) piped to sort -u; unique count must equal line count",
+ "cells": [
+  {
+   "file": "census_m6_s13.jsonl",
+   "lines": 1372,
+   "unique": 1372
+  },
+  {
+   "file": "census_m7_s14.jsonl",
+   "lines": 1324,
+   "unique": 1324
+  },
+  {
+   "file": "census_m8_s15.jsonl",
+   "lines": 1588,
+   "unique": 1588
+  },
+  {
+   "file": "census_m9_s17.jsonl",
+   "lines": 84210,
+   "unique": 84210
+  },
+  {
+   "file": "census_m6_s14.jsonl",
+   "lines": 7066,
+   "unique": 7066
+  },
+  {
+   "file": "census_m7_s15.jsonl",
+   "lines": 11474,
+   "unique": 11474
+  },
+  {
+   "file": "census_m8_s16.jsonl",
+   "lines": 24466,
+   "unique": 24466
+  },
+  {
+   "file": "census_m9_s18.jsonl",
+   "lines": 1198152,
+   "unique": 1198152
+  },
+  {
+   "file": "census_m10_s18.jsonl",
+   "lines": 737814,
+   "unique": 737814
+  },
+  {
+   "file": "census_m11_s19.jsonl",
+   "lines": 3636670,
+   "unique": 3636670,
+   "note": "sort -u on concatenated canonical stream (per-perm files p0..p3)"
+  }
+ ],
+ "verdict": "PASS (all unique == lines; observed via sort -u runs logged in session)"
+}
