@@ -1,0 +1,10 @@
+PASS [0] dump line count :: 2554680
+PASS [0] dump global md5 :: c2d09b66271282c66f891fbce80f63d7
+PASS [1] all lines perm0/[4,5,5,5]/s19/q6/m10 :: 0
+PASS [2] (i,j) == lex indices of (rows0,rows1) :: 0
+PASS [3] dump pairs are a subset of enum pairs :: A=34912 B=52920
+PASS [3] per-pair count+md5 equal on all dump pairs :: mismatches=0 first=[]
+PASS [3] enum zero-solution pairs are exactly the absent ones :: zeroB=18008
+PASS [4] total solutions :: A=2554680 B=2554680
+PASS [4] witness pairs :: A=34912 B_nonzero=34912
+FAILURES: 0

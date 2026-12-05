@@ -1,0 +1,21 @@
+PASS [0] checksums.txt entries :: n=6
+PASS [0] output/enum_pairs.jsonl pinned-not-included (absent pre-run) :: absent
+PASS [0] sha256 output/enum_totals.json :: 0943dc06a4cdb26ca6ef46ec1482652f09c55194bcbfbc29a25051a8182c1273
+PASS [0] sha256 output/pairverify_result.txt :: 4d792bccc3b61b4d41298c0997199f0c54c5a3fd9711284e0c76ce5fb8e9f619
+PASS [0] sha256 scripts/catalog_q6_m10.py :: 4597371feae102a7ac20aa64ea0070473c0ffba1a6d1ec7edf872823568c5c37
+PASS [0] sha256 scripts/compare_dump.py :: e39e3fc8d273f37729e4ebb591662c644185da97ccdd69c9d6c348999a2a5c0e
+PASS [0] sha256 scripts/enumerate_m10_s19_perm0.py :: d56eef5c2522cec3b203cf751d84038f13fea367a2e4804924955e5c62ddd060
+PASS [0] dump md5 == 136th kit 9 pin :: c2d09b66271282c66f891fbce80f63d7
+PASS [1] independent catalog calibration m=6..16 :: 17,24,35,46,61,76,95,114,137,162,191
+PASS [2] enum run 1 stdout :: {"from": 0, "to": 52920, "solutions": 2554680}
+PASS [2] enum run 1 sha256 == published pin :: b3254178565d68746ad0e4f4eb7ad60f87dbd2ab6073272cc74365b4ee96ef93
+PASS [2] enum run 1 lines+bytes :: lines=52920 bytes=3790500
+PASS [3] enum run 2 byte-identical to run 1 :: b3254178565d68746ad0e4f4eb7ad60f87dbd2ab6073272cc74365b4ee96ef93
+PASS [4] pairverify rc == 0 :: rc=0
+PASS [4] pairverify stdout byte-identical to published result :: 4d792bccc3b61b4d41298c0997199f0c54c5a3fd9711284e0c76ce5fb8e9f619
+PASS [4] pairverify result sha256 == published pin :: 4d792bccc3b61b4d41298c0997199f0c54c5a3fd9711284e0c76ce5fb8e9f619
+PASS [5] enum_totals constants :: solutions=2554680 witness=34912 zero=18008
+PASS [A] tampered per-pair md5 detected :: rc=1 FAIL [3] per-pair count+md5 equal on all dump pairs :: mismatches=1 first=[(0, 100)]
+PASS [B] truncated dump detected at check [0] :: rc=1 FAIL [0] dump line count :: 1000
+PASS [C] tampered per-pair count detected :: rc=1 FAIL [3] per-pair count+md5 equal on all dump pairs :: mismatches=1 first=[(0, 200)]
+FAILURES: 0
