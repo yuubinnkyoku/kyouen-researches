@@ -24,8 +24,8 @@ relations:
   target: K1663
   note: "点側と直線側が別問題であるという非自己双対性を前提にする。本項はその文献的な裏づけを与える: q=7 では点側 m=3 が未決（Q9.1）、直線側 m=3 は Q(4,7) の 3-ovoid として published に存在する。しかも 400 点・400 直線なので転置の取り違えが次元的に検出できない"
 - type: related
-  target: K1689
-  note: "本項の Q(4,9) m=5 既知という事実は、K1689 が hemisystem 値 m=(q+1)/2 を代数的に特徴づけた（右辺 0）ことと整合する。m=5 が既知なのは偶然ではなく、その m だけが線形写像の核に入るからである"
+  target: K1694
+  note: "本項の Q(4,9) m=5 既知という事実は、K1694 が hemisystem 値 m=(q+1)/2 を代数的に特徴づけた（右辺 0）ことと整合する。m=5 が既知なのは偶然ではなく、その m だけが線形写像の核に入るからである"
 artifacts:
 - path: research/experiments/q91-literature-20261205/REPORT.md
   role: source
