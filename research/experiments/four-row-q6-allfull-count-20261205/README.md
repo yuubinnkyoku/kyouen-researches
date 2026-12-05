@@ -1,4 +1,4 @@
-# q=6 wall (all-full, Sigma=20) exact count N(m,20) on 4 x m, m=6..13
+# q=6 wall (all-full, Sigma=20) exact count N(m,20) on 4 x m, m=6..14
 
 Date: 2026-12-05. This is the q=6 counterpart of K1701's q=7 all-full count
 N(m,24), and it answers the future-work item K1701 records for the q=6 wall
@@ -32,6 +32,7 @@ threshold 6), the same lineage as K1705's census.
 | 11 | mu+3 | 14,293,008,281 | 7,765 | 129,115 | 5,311 | 3,573,287,618 | 5.433e-7 |
 | 12 | mu+3 | 174,185,430,798 | 41,314 | 393,912 | 0 | 43,546,466,506 | 2.372e-7 |
 | 13 | mu+2 | 1,532,384,662,044 | 170,050 | 1,314,102 | 36,500 | 383,096,545,674 | 1.110e-7 |
+| 14 | mu+1 | 10,446,708,600,778 | 576,082 | 3,071,204 | 0 | 2,611,678,062,016 | 5.514e-8 |
 
 H = horizontal-mirror-fixed (r0=r3, r1=r2), R180 = 180-degree-rotational
 (r3=flip(r0), r2=flip(r1)), V = vertical-mirror-fixed (all rows
@@ -39,29 +40,29 @@ column-palindromic; possible only for odd m, since a palindromic 5-subset
 needs the center column). D2 orbits = (N+H+V+R180)/4, the Burnside count for
 the full dihedral-2 group {e, H, V, R180} — integral at every m.
 
-### Observations (finite, m<=13)
+### Observations (finite, m<=14)
 
 * **m=6 has no wall configuration at all** (N=0): no maximal-safe config exists
   at mu+8 on 4x6. m=7 is the first wall column (N=60, and none of them is
   H- or V-symmetric).
 * Adjacent growth ratios: x1764.9 (7->8), x165.3, x40.7, x20.06, x12.19,
-  x8.797 (12->13) — monotonically decaying growth factor, the same
-  qualitative shape as q7's N(m,24) ratios (x313, x71, x32, x19, x13, x9.9,
-  x8.0, ...).
-* H-fraction decays 1.889e-5 -> 1.110e-7 with per-column factors /4.79,
-  /2.85, /2.55, /2.29, /2.14, /2.14 -> approaching ~/2 per column, the same
-  "fast early, near-geometric late" shape as q7's H-fraction (/46, /16,
-  /7.4, /5.1, /4.0, /3.4, /3.0, /2.7, /2.5). At every m<=13 the q6 wall
-  H-fraction is far below q7's at the same m.
+  x8.797 (12->13), x6.817 (13->14) — monotonically decaying growth factor, the
+  same qualitative shape as q7's N(m,24) ratios (x313, x71, x32, x19, x13,
+  x9.9, x8.0, ...).
+* H-fraction decays 1.889e-5 -> 5.514e-8 with per-column factors /4.79,
+  /2.85, /2.55, /2.29, /2.14, /2.14, /2.01 -> approaching ~/2 per column, the
+  same "fast early, near-geometric late" shape as q7's H-fraction (/46, /16,
+  /7.4, /5.1, /4.0, /3.4, /3.0, /2.7, /2.5). At every m<=14 the q6 wall
+  H-fraction is below q7's at the same m.
 * V-fraction decays much faster than H-fraction (1.72e-5 at m=9, 3.72e-7 at
   m=11, 2.38e-8 at m=13; /46 then /15.6 per two columns).
 * **Level interpretation**: with mu(4,m) = 12,13,14,16,16,17,17,18,19,19
   (m=6..15, K1662) and 20 for m>=16 (K0302, M_{4,6}=16), the wall is mu+2
-  exactly at m=13. Since mu(4,14)=19 makes mu+2 = 21 > 20 impossible, the
-  mu+2 family exists only through m=13, and N(13,20) is its wall cell —
-  the m=13 cell of K1701's cross-q prediction, now computed. (The m=12
-  mu+2 cell is Sigma=19, a sub-wall level NOT covered by this sweep and
-  still open.)
+  exactly at m=13 and mu+1 at m=14 (and m=15). Since mu(4,14)=19 makes
+  mu+2 = 21 > 20 impossible, the mu+2 family exists only through m=13, and
+  N(13,20) is its wall cell — the m=13 cell of K1701's cross-q prediction,
+  now computed. N(14,20) is the first mu+1 wall cell. (The m=12 mu+2 cell
+  is Sigma=19, a sub-wall level NOT covered by this sweep and still open.)
 * For m >= 16, M_{4,6}=16 (K0302) forces every maximal-safe config to the
   wall, so N(16,20) would equal the TOTAL number of maximal-safe
   configurations on 4x16 (the mu-level census total). Open; with this engine
@@ -99,13 +100,17 @@ totals (see output/summary.json).
    catalog): V(9)=301, V(11)=5,311, V(13)=36,500 — all match the engine's
    sweepV (`output/v_indep_m*.txt`).
 5. **Published-lineage cross-check**: the H wall counts equal K1705's
-   published hfull census at every m=8..13 (2, 69, 986, 7,765, 41,314,
-   170,050) — an independent published lineage agreeing on all six columns.
+   published hfull census at every m=8..14 (2, 69, 986, 7,765, 41,314,
+   170,050, 576,082) — an independent published lineage agreeing on all
+   seven columns.
 6. **Parity**: N-H, N-R, N-V are even at every m (involution pairing).
 7. **Burnside**: (N+H+V+R180) = 0 mod 4 at every m (D2 orbit integrality).
 8. **Two-host reproduction**: all 8 slices of m=12 and m=13 were first run
    on the producing host and re-run in full on a second host with identical
-   N/H/R180/examples (ms is wall-clock and excluded from identity).
+   N/H/R180/examples (ms is wall-clock and excluded from identity). The
+   m=14 slices (14 slices of width 143) were produced on the publishing
+   host only; their H sum equals the independently published K1705 value
+   (576,082), and slice0's file is the run's captured stdout verbatim.
 
 ## Files
 
@@ -116,9 +121,10 @@ totals (see output/summary.json).
   Fraction-circumcenter catalog; copied from the K1705 experiment so this
   experiment is self-contained).
 * `output/wall_q6_m{6..11}.json` — full-range counts (N/H/R180/V).
-* `output/wall_q6_m12_slice{0..3}.json`, `output/wall_q6_m13_slice{0..3}.json`
+* `output/wall_q6_m12_slice{0..3}.json`, `output/wall_q6_m13_slice{0..3}.json`,
+  `output/wall_q6_m14_slice{0..13}.json`
   — slice outputs (published bytes are the producing host's; the second host
-  re-ran all 8 identically).
+  re-ran all 8 m=12/13 slices identically).
 * `output/vcount_m13.json` — V(13) restricted sweep.
 * `output/brute_m{6..10}.json`, `output/debug_m{8..11}.json`,
   `output/indep_m{6,7,8}.txt`, `output/v_indep_m{9,11,13}.txt` — verification.
@@ -127,8 +133,8 @@ totals (see output/summary.json).
 
 ## Scope and limits
 
-* All counts are finite complete enumerations (computed), m = 6..13.
-  N(14,20), N(15,20) (mu+1 wall cells) and N(16,20) (the mu cell = total
+* All counts are finite complete enumerations (computed), m = 6..14.
+  N(15,20) (the other mu+1 wall cell) and N(16,20) (the mu cell = total
   maximal count on 4x16) are open.
 * Completeness inherits the published catalog lineage (all Euclidean circles
   with >= 6 board points, algebraic-key method) and the published
