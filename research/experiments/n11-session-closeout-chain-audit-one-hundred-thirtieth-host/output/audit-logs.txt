@@ -1,0 +1,122 @@
+n11 130th host (audit-only): session closeout chain audit
+window (0836487e, a4303bed] - 41 commits / 417 paths
+audit-logs.txt - sections A-F
+profile: audit-only host (python3 only, no compilers, no git
+binary, direct network 403, GitHub via connector API)
+
+================================================================
+Section A: mirror rebuild provenance (before any check ran)
+================================================================
+A1. Window enumeration via list_commits pagination: 41 commits
+    newest a4303bed (2026-12-05T11:41:00Z) down to 85019144
+    (2026-12-05T08:36:32Z); the window start 0836487e is
+    exclusive and absent from the enumeration. Per-commit file
+    lists collected with page awareness (30/first page): three
+    commits span multiple pages - 37accd3b 190 files over 7
+    pages, 1601ae6a 49 files over 2 pages, aec600b8 43 files
+    over 2 pages; per-commit page sums equal file counts.
+A2. All 156 pins embedded in the 126th kit 1 script fetched via
+    get_file_contents and git-blob-sha1 verified 156/156 exact
+    (pins126k1.json). The five window kit commits' published
+    files (5 each) fetched and md5-verified against the values
+    recorded in Knowledge: 126th kit 1 script ad48a02a/513
+    lines, output 4003cbfa/70; 125th kit 2 ed88d4ce/244,
+    dc427512/41; 126th kit 2 33d93a4a/385, f36c79ca/51; 126th
+    kit 3 be73fc86/398, 36c2fb8b/53; 126th kit 4 db6de505/250,
+    f724454b/44. Both measurement commits' 10 files each
+    fetched; MANIFEST-sha256 verified 16/16 MATCH.
+A3. Mirror layout: repo-root mirror at the sandbox, all 201
+    pinned paths git-blob-sha1-exact (verified again by the
+    kit's layer [0] at run time).
+
+================================================================
+Section B: 126th kit 1 script session re-runs
+================================================================
+B1. run126-1.txt: python3 <126th-kit1-script> <mirror>, rc=0,
+    ~107 s, byte-identical to the published output md5
+    4003cbfad88bf2f2243e0db56764ab2c (70 lines).
+B2. run126-2.txt: same command, rc=0, ~107 s, byte-identical
+    again. Together with the 126th host's original runs this
+    makes the x2 determinism evidence for the embedded
+    re-execution; the kit itself embeds a single re-run by
+    design (layer [3]).
+
+================================================================
+Section C: kit runs (this session, 130th host kit)
+================================================================
+C1. kit script: scripts/session-closeout-chain-audit-one-
+    hundred-thirtieth-host.py, md5
+    68882f7d5fba64f57d4c2c6557367d30, 746 lines, 125115 bytes.
+    Generator emitted ast.parse-clean before any run.
+C2. kit130-run1.txt: rc=0, FAILURES: 0, under the 280 s cap.
+C3. kit130-run2.txt (timed): rc=0, FAILURES: 0, real 1m47.453s,
+    user 1m22.063s, sys 0m9.609s, byte-identical to run 1
+    (cmp clean; md5 4de95bda872d8b3a0436bca4a652f0bb, 63 lines).
+    Runtime is dominated by the embedded 126th script
+    re-execution (~107 s on this 1-core profile).
+C4. All runs against the same mirror; no run consumed a
+    verdict, closed a class, or wrote to the mirror.
+C5. Host-number note: an earlier 129th-numbered build of this
+    same kit (identical window and data, different prose names)
+    was also run three times rc=0 byte-identical before the
+    renumber; only the renumbered 130th artifact is published,
+    and it was itself re-run from scratch after the rename.
+
+================================================================
+Section D: controls (embedded in the kit, layer [6])
+================================================================
+D1. control A: tampered pin detected; restore is a no-op.
+D2. control B: tampered RECOL additions detected (exact count
+    drops 39 -> 38); restore is a no-op.
+D3. control C: swapped timestamps detected (violation count
+    rises 1 -> 2); restore is a no-op.
+D4. control D: tampered output byte differs from the published
+    output; restore is a no-op.
+D5. control E: tampered manifest sha detected.
+D6. control F: tampered results verdict detected.
+
+================================================================
+Section E: measurement-publication-integrity summary (layer [5])
+================================================================
+E1. class 13758 (bae70df4, 127th host): rows 545-597 complete,
+    50 LOSS + 3 WIN (574/582/585), escalated rows 574 and 597
+    (INDET line first), k18 calibration 3206199 nodes both
+    passes, cross-host node-exact vs the 96th host CSV 53/53 on
+    (key, legal, cap, verdict, nodes, ttOverwrites).
+E2. class 14103 (a4303bed, 128th host): rows 598-650 complete,
+    42 LOSS + 11 WIN (598/599/601/608/617/618/622/635/636/638/
+    649), escalated rows 606/608/611/616/617/618/644/648 (final
+    line listed before the INDET line - opposite order from
+    13758; checks are order-agnostic and both orders pass),
+    k18 calibration 3206199 nodes both passes, cross-host
+    node-exact vs the 96th host CSV 51/51 overlapping with
+    fresh rows 648/650 absent by design.
+E3. Verdict encoding confirmed from published bytes: 1 = WIN,
+    2 = LOSS, 0 = INDET (15000001 nodes, reason runlimit:cap).
+    No verdict is consumed by this audit; all rows remain
+    adoption-pending scratch.
+
+================================================================
+Section F: push-time state
+================================================================
+F1. Pre-push re-fetch of latest main found the parallel lane's
+    129th host commit 92db738d (2026-12-05T12:34:36Z, class-14103
+    second-host verification, independent full re-measurement of
+    rows 598-650 converging with the 128th host, results CSV
+    byte-identical 0e45559b, 51/51 premeasure agreement). This
+    session had collected its window and built its kit before
+    that commit landed; the host number was ceded and this kit
+    renumbered 129th -> 130th. No content overlap: disjoint
+    namespaces, disjoint windows (92db738d falls after this
+    window's end a4303bed and belongs to the next window).
+F2. Push-time latest main HEAD re-fetched immediately before
+    the single-commit push; recorded in the session log after
+    the push.
+F3. Single commit, 5 files, direct to main per AGENTS.md (no
+    branch, no PR). Fetch-back verification: all 5 files
+    byte-equal with git blob sha1 match, recorded in the
+    session log.
+F4. 11x11 empty board: UNKNOWN at all times. 19 roots,
+    two-stone root {60,27}, third move {100,108}, closure
+    classes 12643/13758/14103/16513 all UNKNOWN. No verdict
+    consumed, no class closed, no cache advanced by this kit.
