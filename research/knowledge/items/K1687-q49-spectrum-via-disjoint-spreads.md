@@ -1,5 +1,5 @@
 ---
-id: K1685
+id: K1687
 title: "Q(4,9) の m-ovoid spectrum を明示構成で埋める: W(3,9) の互いに素な spread 4 本を MILP 連鎖で構成し、独立実装（自前 GF(9)）で 820 直線すべてが 10 点の totally isotropic PG(1,9) であること・各 spread が 820 点の分割であること・4 本が互いに素であることを検証。Union 補題で m=1,2,3,4、補集合で m=6,7,8,9 を厳密検証。m=5 だけが 5 本目の spread（pentac）を要し未構成。同じ q=9 で点側 W(3,9) は {3,7} が予想上の穴なので、両側の差は K1663 の非自己双対性の鋭い第二 witness になる"
 kind: proposition
 status: proved

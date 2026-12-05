@@ -2,7 +2,7 @@
 
 Two things live here: the table that motivates the attack, and the two pieces of
 work that came out of it. The knowledge lives in
-`research/knowledge/items/` (K1664); this directory is the primary source.
+`research/knowledge/items/` (K1686); this directory is the primary source.
 
 ## The table that motivates it
 

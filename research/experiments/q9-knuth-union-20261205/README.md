@@ -1,7 +1,7 @@
 # q9-knuth-union-20261205
 
 Four pairwise disjoint spreads of `W(3,9)`, and the consequence for `Q(4,9)`.
-The knowledge is K1685; this directory is the primary source.
+The knowledge is K1687; this directory is the primary source.
 
 ## Result
 
