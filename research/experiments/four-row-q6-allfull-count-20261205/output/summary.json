@@ -1,0 +1,175 @@
+{
+ "q": 6,
+ "wall": 20,
+ "cap": 5,
+ "mu_source": "K1662 (q6 mu(4,6..15)=12,13,14,16,16,17,17,18,19,19; m>=16: 20 per K0302)",
+ "rows": {
+  "6": {
+   "N": 0,
+   "H": 0,
+   "R180": 0,
+   "V": 0,
+   "d2_orbits": 0,
+   "h_fraction": null,
+   "r_fraction": null,
+   "v_fraction": null,
+   "level_offset": 8,
+   "checks": {
+    "N-H even": true,
+    "N-R even": true,
+    "N-V even": true,
+    "Burnside integer": true,
+    "N>=H": true,
+    "N>=R": true,
+    "N>=V": true
+   }
+  },
+  "7": {
+   "N": 60,
+   "H": 0,
+   "R180": 16,
+   "V": 0,
+   "d2_orbits": 19,
+   "h_fraction": 0.0,
+   "r_fraction": 0.26666666666666666,
+   "v_fraction": 0.0,
+   "level_offset": 7,
+   "checks": {
+    "N-H even": true,
+    "N-R even": true,
+    "N-V even": true,
+    "Burnside integer": true,
+    "N>=H": true,
+    "N>=R": true,
+    "N>=V": true
+   }
+  },
+  "8": {
+   "N": 105892,
+   "H": 2,
+   "R180": 250,
+   "V": 0,
+   "d2_orbits": 26536,
+   "h_fraction": 1.888716805802138e-05,
+   "r_fraction": 0.0023608960072526723,
+   "v_fraction": 0.0,
+   "level_offset": 6,
+   "checks": {
+    "N-H even": true,
+    "N-R even": true,
+    "N-V even": true,
+    "Burnside integer": true,
+    "N>=H": true,
+    "N>=R": true,
+    "N>=V": true
+   },
+   "ratio_from_prev": 1764.8666666666666
+  },
+  "9": {
+   "N": 17506883,
+   "H": 69,
+   "R180": 4911,
+   "V": 301,
+   "d2_orbits": 4378041,
+   "h_fraction": 3.941306970521252e-06,
+   "r_fraction": 0.0002805182395975343,
+   "v_fraction": 1.7193237654012995e-05,
+   "level_offset": 4,
+   "checks": {
+    "N-H even": true,
+    "N-R even": true,
+    "N-V even": true,
+    "Burnside integer": true,
+    "N>=H": true,
+    "N>=R": true,
+    "N>=V": true
+   },
+   "ratio_from_prev": 165.32772069655877
+  },
+  "10": {
+   "N": 712427718,
+   "H": 986,
+   "R180": 26000,
+   "V": 0,
+   "d2_orbits": 178113676,
+   "h_fraction": 1.384000053742996e-06,
+   "r_fraction": 3.64949304232433e-05,
+   "v_fraction": 0.0,
+   "level_offset": 4,
+   "checks": {
+    "N-H even": true,
+    "N-R even": true,
+    "N-V even": true,
+    "Burnside integer": true,
+    "N>=H": true,
+    "N>=R": true,
+    "N>=V": true
+   },
+   "ratio_from_prev": 40.69414972385432
+  },
+  "11": {
+   "N": 14293008281,
+   "H": 7765,
+   "R180": 129115,
+   "V": 5311,
+   "d2_orbits": 3573287618,
+   "h_fraction": 5.432726160469787e-07,
+   "r_fraction": 9.033437710354881e-06,
+   "v_fraction": 3.7158027866394127e-07,
+   "level_offset": 3,
+   "checks": {
+    "N-H even": true,
+    "N-R even": true,
+    "N-V even": true,
+    "Burnside integer": true,
+    "N>=H": true,
+    "N>=R": true,
+    "N>=V": true
+   },
+   "ratio_from_prev": 20.062397798228282
+  },
+  "12": {
+   "N": 174185430798,
+   "H": 41314,
+   "R180": 393912,
+   "V": 0,
+   "d2_orbits": 43546466506,
+   "h_fraction": 2.3718401596922977e-07,
+   "r_fraction": 2.261452052535974e-06,
+   "v_fraction": 0.0,
+   "level_offset": 3,
+   "checks": {
+    "N-H even": true,
+    "N-R even": true,
+    "N-V even": true,
+    "Burnside integer": true,
+    "N>=H": true,
+    "N>=R": true,
+    "N>=V": true
+   },
+   "ratio_from_prev": 12.186757845061098
+  },
+  "13": {
+   "N": 1532384662044,
+   "H": 170050,
+   "R180": 1314102,
+   "V": 36500,
+   "d2_orbits": 383096545674,
+   "h_fraction": 1.1097083141851317e-07,
+   "r_fraction": 8.575536107540782e-07,
+   "v_fraction": 2.381908466201547e-08,
+   "level_offset": 2,
+   "checks": {
+    "N-H even": true,
+    "N-R even": true,
+    "N-V even": true,
+    "Burnside integer": true,
+    "N>=H": true,
+    "N>=R": true,
+    "N>=V": true
+   },
+   "ratio_from_prev": 8.797433028833975
+  }
+ },
+ "all_checks_pass": true
+}

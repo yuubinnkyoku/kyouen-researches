@@ -1,0 +1,88 @@
+=== n11 134th host kit 1 audit log (audit-only) ===
+Date: 2026-12-05. Host: 134th long-term-lane execution, first kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 + node, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic
+on published bytes only, plus one host-side live re-collection
+embedded before any kit run.
+
+--- Section A: scope and mid-build collision handling ---
+This kit was built as a second-host verification of the 124th
+kit 4 (commit 0836487e). At kit-generation time the parallel
+133rd host published its kit 3 (commit 9414eee0, 16:46:27Z),
+which already re-executed the 124th kits 2 and 4 unchanged,
+closing the second-host gap this kit had targeted. Per the
+lane's collision convention the kit was NOT pushed under the
+duplicated claim; it was regenerated under its honest additive
+scope: third-host re-execution of the 124th kit 4 script, sixth
+pagination-aware live re-collection (absent from the 133rd kit
+3), and the first independent recount of the 133rd kit 3's
+published self-claims. The pre-collision v1 of this kit (same
+mirror, same re-collection, "second-host" framing) was run twice
+with FAILURES: 0 and byte-identical output before the collision
+was observed; it was not published and is superseded by this
+kit. No content of the 133rd kit 3 is duplicated verbatim.
+
+--- Section B: mirror construction provenance ---
+The 42-file mirror = the 124th kit 4's five published files, the
+133rd kit 3's nine published files (fetched after its commit
+landed), the 124th kit 2's five published files, and the 23 pins
+the 124th kit 4's script embeds (the 121st kit 2's five, the
+120th kit 1's five, the 119th kit 1's five plus the
+115th/116th/117th closeout outputs, and the 118th kit 1's five).
+The embedded pin list was extracted by loading the 124th kit 4's
+published script as a module (importlib), no transcription. All
+42 pins verified git-blob-sha1-exact locally; the kit 4
+published-file shas were cross-checked against the connector's
+directory listings and reported download SHAs (5/5). The full
+pin list is published in the kit script.
+
+--- Section C: 124th kit 4 standalone re-executions on this host ---
+Two standalone runs of the 124th kit 4 script from the mirror
+repo root: run 1 ~16:36Z (~8.3 s wall), run 2 ~16:37Z (~2.1 s
+wall). Both exit 0 with FAILURES: 0 and are byte-identical to
+the 124th kit 4's published output (md5
+129398272a9e78358b7b75066b26bb7a, 48 lines) and to each other.
+Captures published as output/run1-124k4-unchanged-rerun.out and
+output/run2-124k4-unchanged-rerun.out (sha256-identical to each
+other). Each run cascades 121st kit 2 x2 -> 120th kit 1 x2 ->
+119th kit 1 x2 -> 118th kit 1 x2 (sixteen leaf runs).
+
+--- Section D: sixth live re-collection provenance ---
+The six audited commits re-collected pagination-aware via the
+connector get_commit API (page through perPage=30 until a page
+returns fewer than 30 files), at the 134th-host verification HEAD
+(session-start 428e0941, 2026-12-05 16:39:14Z):
+  70f5d345 pages [30,30,30,30,30,30,2] stats.additions 1803, 182 files
+  0bb735da pages [30,6] stats.additions 107131, 36 files (3 raw nulls)
+  d297d74d pages [30,3] stats.additions 3138, 33 files
+  4a3ae64b pages [1] stats.additions 1, 1 file
+  e76848be pages [2] stats.additions 30, 2 files
+  c158558e pages [1] stats.additions 6, 1 file
+Total 255 paths; per-entry addsSum == stats.additions 6/6; the
+three binary .npy additions of 0bb735da returned null and are
+recorded as 0 (the chain's disclosed convention). The collection
+matches the 124th kit 4's RECOL5 6/6 and the 121st kit 2's
+RECOL4 6/6 (page sizes, stats.additions, complete file lists),
+and the raw-null set is identical to RAW_NULLS5 and RAW_NULLS4.
+
+--- Section E: kit publication runs ---
+The generated kit script (md5 4b7d82c9bd16fbcdf0b8977843e66a68,
+558 lines) was run twice from the mirror repo root: run 1
+~16:56Z (~4.4 s wall), run 2 ~16:56Z (~4.3 s wall). Both exit 0
+with FAILURES: 0 and stdout byte-identical (md5
+4780d3deec6de7e7017b97773667b429, 70 lines); run 1 is published
+as output/second-host-verification.txt. Negative controls A-E
+(tampered re-collection entry, tampered pin blob, wrong-sha pin
+entry, tampered output byte, tampered raw-null entry) all fire
+inside the kit script; no-op guards hold.
+
+--- Section F: epistemic status ---
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root
+{60,27}, third move {100,108}, and every closure class (12643,
+13758, 14103, 16513 included) are UNKNOWN at all times. No
+verdict is consumed; all rows are adoption-pending scratch;
+WIN/LOSS adjudication belongs to the chain owner; nodes/wall_s
+are df-pn bookkeeping. This kit audits observation-instrument
+integrity and published path counts only; no measurement was
+made.
