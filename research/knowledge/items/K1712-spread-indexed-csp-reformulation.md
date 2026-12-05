@@ -21,8 +21,8 @@ relations:
   target: K1697
   note: "K1697 の点側 census（Singer 不変解）は spread 不変解の一部を含む。本項は不変解の個数を主張せず、非不変解の存在も主張しない。探索が見つけた 4-ovoid は保存 4-ovoid と一致しない（交わり 98/200）が、Sp(4,7) 同値かどうかは判定していない"
 - type: related
-  target: K1711
-  note: "同じ実験ディレクトリから出た別の成果。K1711 は局所構造から 4-サイクルの強制を証明し、本項は変数変換による厳密な探索符号化を与える。両者は独立で、どちらも Q9.1 を決定しない"
+  target: K1713
+  note: "同じ実験ディレクトリから出た別の成果。K1713 は局所構造から 4-サイクルの強制を証明し、本項は変数変換による厳密な探索符号化を与える。両者は独立で、どちらも Q9.1 を決定しない"
 artifacts:
 - path: research/experiments/w37-spread-csp-20261206/spread_csp.py
   role: source
