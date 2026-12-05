@@ -1,6 +1,6 @@
 ---
 id: K1690
-title: "符号付き接続行列（K1694）の並列 Gibbs 焼きなましの校正曲線: 固定予算（12,000 段 × 256 レプリカ + 厳密降下）で q=3 m=2 は 3/3 発見（各 0.4 秒、20 点、{2:40} 検証済み）、q=5 m=3 は 2/3 発見（78 点、{3:156} 検証済み）だが、q=7 m=4 は 0/3 で energy 320〜424 に停滞する。**q=7 m=4 の hemisystem は存在が既知**（q=7 の両側国勢調査で MILP が 29 秒で構成済み）なので、この 0/3 は『解が無い』ではなく『手法が n=400 で壊れる』ことの測定である。したがって同じ手法を Q9.1（q=7 m=3、右辺 −2 でカーネル構造も無い）に当てた負の結果は証拠にならない。交互射影（projection + sign）も試したが 2 周期に落ちて使えない"
+title: "符号付き接続行列（K1696）の並列 Gibbs 焼きなましの校正曲線: 固定予算（12,000 段 × 256 レプリカ + 厳密降下）で q=3 m=2 は 3/3 発見（各 0.4 秒、20 点、{2:40} 検証済み）、q=5 m=3 は 2/3 発見（78 点、{3:156} 検証済み）だが、q=7 m=4 は 0/3 で energy 320〜424 に停滞する。**q=7 m=4 の hemisystem は存在が既知**（q=7 の両側国勢調査で MILP が 29 秒で構成済み）なので、この 0/3 は『解が無い』ではなく『手法が n=400 で壊れる』ことの測定である。したがって同じ手法を Q9.1（q=7 m=3、右辺 −2 でカーネル構造も無い）に当てた負の結果は証拠にならない。交互射影（projection + sign）も試したが 2 周期に落ちて使えない"
 kind: computation
 status: observed
 topics: [geometry, search-methods, verification]
@@ -12,8 +12,8 @@ aliases:
 - negative results from this search carry no evidential weight for Q9.1
 relations:
 - type: depends_on
-  target: K1694
-  note: "本項は K1694 の符号付き接続行列表示（m-ovoid ⟺ A y = (2m−q−1)·1, y ∈ {±1}^V）を探索に使った結果である。探索対象のエネルギー E(y) = Σ_L ((Ay)_L − c)² はそのまま K1694 の連立方程式の残差"
+  target: K1696
+  note: "本項は K1696 の符号付き接続行列表示（m-ovoid ⟺ A y = (2m−q−1)·1, y ∈ {±1}^V）を探索に使った結果である。探索対象のエネルギー E(y) = Σ_L ((Ay)_L − c)² はそのまま K1696 の連立方程式の残差"
 - type: related
   target: K1658
   note: "K1658 は緩和が盲目であることを記録した。本項は別の失敗モードを記録する: 局所探索は弛緩ではなく『近傍の壁』で失敗する。energy の下限が 0 でない値に張り付くのは、違反が全て大きさ 2 の二重欠損として現れるためで、単スピン反転では同時に直せない"
@@ -22,7 +22,7 @@ relations:
   note: "校正に使った q=7 m=4 の hemisystem は K1687 の q=7 系の一部として MILP で構成済み（29.08 秒、200 点、verified）。本項はそれを『存在が既知の対照』として使い、同じ問題を局所探索が解けないことを示す"
 - type: related
   target: K1659
-  note: "校正に使った 3 例（q=3 m=2, q=5 m=3, q=7 m=4）はいずれも m=(q+1)/2 の hemisystem 値で、K1694 の右辺 0 の場合。K1659 が記録した『既知の奇数 m は hemisystem 値だけ』という整理と整合する"
+  note: "校正に使った 3 例（q=3 m=2, q=5 m=3, q=7 m=4）はいずれも m=(q+1)/2 の hemisystem 値で、K1696 の右辺 0 の場合。K1659 が記録した『既知の奇数 m は hemisystem 値だけ』という整理と整合する"
 artifacts:
 - path: research/experiments/w37-signed-incidence-ising-20261205/ising.py
   role: solver
@@ -58,7 +58,7 @@ evidence: |
         q=5 m=3  n=156  c=0  3-ovoid 78 点が存在（同 census_q5）
         q=7 m=4  n=400  c=0  hemisystem 200 点が存在（census_q7 で MILP 29.08 秒）
       ```
-      3 例とも m = (q+1)/2、すなわち K1694 の右辺 0 の場合である。
+      3 例とも m = (q+1)/2、すなわち K1696 の右辺 0 の場合である。
 
   **(2) 結果（実行、`output/calibration.json`）**:
       ```
