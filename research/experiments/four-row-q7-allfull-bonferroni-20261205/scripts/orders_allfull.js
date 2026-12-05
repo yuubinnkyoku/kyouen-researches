@@ -16,6 +16,14 @@
 // count_allfull.js IE count; bonferroni_check.py asserts this and the
 // Bonferroni bracketing against the closed form S_1 = (m-3) V_1(m).
 //
+// KEY-PACKING FIX (2026-12-05, found via the m=20 Bonferroni violation):
+//   the old key packing `(Smask << NC) | packed` relied on JavaScript's
+//   32-bit shift; at NC=17 (m=20) Smask bits >= 2^15 are truncated and
+//   distinct Smasks merge, corrupting V(S). NC<=16 (m<=19) was exactly
+//   safe (the pattern fits in 32 bits and `>>> NC` recovers it), so all
+//   published results for m<=19 are unaffected. The fixed keys use
+//   Number arithmetic: key = Smask * 2^NC + packed (safe for NC<=26).
+//
 //   node orders_allfull.js <m>
 'use strict';
 
@@ -70,6 +78,7 @@ function generateCircles(width) {
 function buildSplit(m) {
   const circles = generateCircles(m);
   const NC = circles.length;
+  const POW = 2 ** NC;
   const outCols = [], inCols = [];   // per circle: [{row,cols}...]
   for (const c of circles) {
     const oc = [[], []], ic = [[], []];  // [row0,row3], [row1,row2]
@@ -140,7 +149,7 @@ function main() {
             Smask |= 1 << t;
             if (s >= 4) packed |= 1 << t;
           }
-          const key = (Smask << NC) | packed;
+          const key = Smask * POW + packed;
           table.set(key, (table.get(key) || 0n) + 1n);
         }
       }
@@ -151,14 +160,14 @@ function main() {
   const B = buildSide(inCols, 0, 1);
   const byS_A = new Map(), byS_B = new Map();
   for (const [key, cnt] of A) {
-    const Smask = key >>> NC;
+    const Smask = Math.floor(key / POW);
     if (!byS_A.has(Smask)) byS_A.set(Smask, []);
-    byS_A.get(Smask).push([key & ((1 << NC) - 1), cnt]);
+    byS_A.get(Smask).push([key % POW, cnt]);
   }
   for (const [key, cnt] of B) {
-    const Smask = key >>> NC;
+    const Smask = Math.floor(key / POW);
     if (!byS_B.has(Smask)) byS_B.set(Smask, []);
-    byS_B.get(Smask).push([key & ((1 << NC) - 1), cnt]);
+    byS_B.get(Smask).push([key % POW, cnt]);
   }
   let N = T;
   let nS = 0;

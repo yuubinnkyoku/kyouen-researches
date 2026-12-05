@@ -1,0 +1,15 @@
+[0] kit files: 16/16 present under the repo root and
+    git-blob-sha1 exact against the embedded second-host pins
+[1] MANIFEST recheck: the 4 published MANIFEST-sha256 files
+    recheck 16/16 against the sha256 column of the pins
+[2] kit 8: unchanged offline script re-executed twice from
+    the repo root, byte-identical with the published output
+    (md5 444503f1a026bfc6b259de86a0cc658a)
+[3] recorded live re-execution: the published outputs of kits
+    5, 6 and 7 re-read from the repo root hash to the same
+    md5 constants as the byte-identical double re-executions
+    recorded on this host (mirror-rebuild for kit 5: 65/65
+    window pins blob-exact; kit 7 census re-execution ~68 s/run)
+[4] negative controls: tampered kit file, tampered MANIFEST
+    entry and no-op restore all behave as designed
+FAILURES: 0

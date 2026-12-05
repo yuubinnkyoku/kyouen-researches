@@ -1,0 +1,17 @@
+[0] kit 9+10 files: 11/11 git blob sha1 exact; the 2 published
+    MANIFEST-sha256 files recheck 11/11; the two shipped
+    stream_dump_buf.js copies are blob-identical
+[1] engine pins exact; streaming rewrite diff == 11 changed
+    lines (search core untouched)
+[2] live regeneration: the m=10 s19 perm0 dump reproduced on
+    this host (md5 c2d09b66271282c66f891fbce80f63d7, 2554680 lines, 316438823 bytes), census
+    stdout ms-excluded deep-equal with the published JSON; this
+    closes kit 10's disclosed SKIP [3] gap (second host for the
+    316 MB dump)
+[3] recorded live re-execution: kit 9 and kit 10 published
+    outputs re-read from the repo root hash to the md5 constants
+    of this host's byte-identical double re-executions
+    (kit 9 cd77bfc321a04d670c4c02ef95ce9a0f, kit 10 f6322e1b03e1a8d895f1ed876505740a)
+[4] negative controls: tampered kit file, tampered dump md5 and
+    tampered streaming engine all detected
+FAILURES: 0
