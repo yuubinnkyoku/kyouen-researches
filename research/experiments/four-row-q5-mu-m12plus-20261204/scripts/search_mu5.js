@@ -502,11 +502,12 @@ if (mode === 'run') {
       witnesses, reachedFill, fill_stats: { max: maxFill, sum: Number(sumFill) },
       nodes_stats: { max: maxNodes, sum: Number(sumNodes) }, first_witness: firstWitness };
     outLines.push(JSON.stringify(rec));
+    if (outPath) fs.appendFileSync(outPath, JSON.stringify(rec) + '\n');
     totalPairs += pairs; totalQF += quickfail; totalSearched += searched; totalUnk += unknown; totalWit += witnesses;
     console.error(JSON.stringify({ perm: pi, profile: profile.join(','), pairs, quickfail, searched, unknown, witnesses, ms: Date.now() - t0 }));
   }
   if (dumpWitness && witLines.length) fs.appendFileSync(dumpWitness, witLines.join('\n') + '\n');
-  if (outPath) fs.appendFileSync(outPath, outLines.join('\n') + '\n');
+  // (records are already flushed per-perm above)
   console.log(JSON.stringify({ summary: 'mu5-profile-sweep', q: 5, m, sigma, permStart, permEnd: permEndC, perms: allPerms.length,
     total: { pairs: totalPairs, quickfail: totalQF, searched: totalSearched, unknown: totalUnk, witnesses: totalWit },
     ms: Date.now() - t0 }));
