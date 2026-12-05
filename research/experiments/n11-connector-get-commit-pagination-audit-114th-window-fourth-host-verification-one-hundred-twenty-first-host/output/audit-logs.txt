@@ -1,0 +1,59 @@
+n11 121st host kit 3: second-host verification of the 120th kit 2
+(audit-only host; session of 2026-12-05)
+
+Section A - scope and method
+This kit re-verifies the 120th host's kit 2 (namespace
+n11-connector-get-commit-pagination-audit-114th-window-third-host-verification-one-hundred-twentieth-host,
+commit 2d979183), which third-host verified the 119th kit 2
+(114th closeout window pagination re-audit) and recorded the
+connector's null-additions instrument observation for 1 markdown
+entry (K1656-four-row-q8-mu-values.md in ea86bc9d), on an
+independent host with the same audit-only profile (no compiler
+toolchain, no git binary, direct network 403, python3 only,
+GitHub via the connector API). All pinned inputs were fetched
+byte-exact via get_file_contents and pinned by git blob sha1
+before any check ran. All data is embedded in the kit script;
+no network is used at run time.
+
+Section B - input integrity (layer [0])
+the 120th kit 2's five published files (script, output,
+audit-logs, README, session log) are git-blob-sha1-exact at the
+repo root (5/5 pins, fetched byte-exact via the connector), and
+its own 6 embedded pins (the 119th kit 2's five published files
+plus the 114th closeout output) recount exact (6/6).
+
+Section C - unchanged re-execution (layer [1])
+the published 120th kit 2 script re-run twice from the repo
+root on this host exits 0 both times; both runs are
+byte-identical to the published output (md5
+`d3b3a6cc9cc14f2cc18fb9412504d9a1`, 40 lines) and to each
+other. Fourth host for the 114th-window pagination-audit
+content.
+
+Section D - prose-vs-data (layer [2])
+the 120th kit 2 embeds 6 pins, 11 live entries and 1 raw-null
+entry; the audited set embedded in its script machine-recounts
+at **11 commits / 84 paths** (addsSum == stats.additions 11/11);
+all audited prose phrases are found in its published bytes.
+
+Section E - live re-collection and controls (layers [3]-[4])
+all 11 window commits (multi-page ea86bc9d [30, 5] and ten
+single-page controls) re-collected pagination-aware at the
+121st-host verification HEAD match the 120th kit 2's embedded
+live data exactly (11/11: page sizes, stats.additions,
+complete file lists) and the raw-null set is identical (1
+markdown entry K1656-four-row-q8-mu-values.md in ea86bc9d;
+null -> 0 normalization as disclosed; stats.additions
+unaffected).
+a tampered re-collection entry, a tampered pin, and a tampered
+published-output byte are all detected; no-op replace guards.
+
+FAILURES: 0 across all layers. Two consecutive runs byte-identical (deterministic;
+~1.1 s per run; all data embedded, no network at run time).
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits observation-instrument
+integrity and published path counts only; no measurement was made.
