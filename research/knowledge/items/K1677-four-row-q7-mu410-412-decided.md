@@ -86,6 +86,12 @@ artifacts:
 - path: research/experiments/four-row-q7-mu-level-census-20261205/output/checksums.txt
   role: data
   note: "センサス本体出力と searched ペア CSV（293ファイル・非同梱・決定的再生成可能）の md5"
+- path: research/experiments/four-row-q7-mu-level-census-20261205/output/census_m10_s22.jsonl
+  role: data
+  note: "追試2(2026-12-05): μ+1 レベル（Σ=22）極大安全配置全 10,316 件（D2 オービット 2,599）"
+- path: research/experiments/four-row-q7-mu-level-census-20261205/output/census_m11_s23.jsonl
+  role: data
+  note: "追試2(2026-12-05): μ+1 レベル（Σ=23）極大安全配置全 23,498 件（D2 オービット 5,880）"
 status: computed
 ---
 
@@ -157,6 +163,18 @@ arrangement・7,103,936 ペア掃引）で解集合完全一致、(ii) カタロ
 Fraction 幾何検証で全 226 件が安全+極大（226/226 PASS）、(iii) 決定性
 4 回実行 byte-identical、(iv) 陽性対照（公表 witness との集合一致・
 controlW 226 件・controlK1177_10）。
+
+### 追試2: μ+1 レベル全数センサス m=10,11（同日）
+
+Σ=μ+1（m=10 Σ=22・m=11 Σ=23）の全数センサスを同一コード・同一検証
+スタックで実行: **N(10,22)=10,316・N(11,23)=23,498**（Python 独立
+fullperm 全 1,411,200 ペア掃引で解集合完全一致・カタログ不使用幾何検証
+33,814/33,814・controlW 33,814・決定性）。μレベル構造観察の境界が確定:
+(1)「外側行は常に満杯」は μレベル限定で Σ=μ+1 では外側行欠損配置が直ちに
+出現（m=10: 1,058・m=11: 3,484）、(2) 単一欠損行サイズは Σ−18
+（μレベル m−7 → μ+1 では m−6）でプロファイル則は維持、(3) D2 対称配置が
+μ+1 で再出現（m=10: 40・m=11: 11 のサイズ 2 オービット）。m=12 Σ=24 は
+290 秒で未完（長期レーン候補）。
 
 ## 根拠
 
