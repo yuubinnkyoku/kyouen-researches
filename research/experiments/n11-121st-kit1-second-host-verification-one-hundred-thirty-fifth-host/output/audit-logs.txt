@@ -1,0 +1,84 @@
+135th host session audit log (kit 1, 2026-12-05)
+==================================================
+
+Environment profile (measured on this host):
+- no git binary, no compiler toolchain, direct network 403
+- python3 3.12.14, node v22.23.5
+- cgroup cpu.max = 100000 100000 (1-core CPU quota)
+- cgroup memory.max = 1090519040 (~1 GB)
+- bash tool cap 300 s (timeout_seconds parameter)
+- background processes CAN outlive a single bash call on this
+  host (verified with a detached sleep), but are killed by
+  environment resets, which occurred at unpredictable intervals
+  (two documented kills during this session; file changes made by
+  killed background processes are rolled back)
+
+Session-start HEAD: 7a0c8689 (K1709, fast lane, 2026-12-05
+17:07:39Z). Latest n11 audit commits at session start: 2e1cf9da
+(133rd host kit 4), 8c539521 (134th host kit 1).
+
+[1] Mirror rebuild (connector get_file_contents -> local write,
+    git-blob-sha1 verified per file):
+- the 121st kit 1's five published files: 5/5 blob-exact
+  (da05d265 / 9bd5c583 / 72137039 / 4482ba59 / 7177e6d7)
+- the 120th kit 4's five published files: 5/5 blob-exact,
+  matching the 121st kit 1's embedded PINS
+- the 118th kit 6's five published files: 5/5 blob-exact,
+  matching the 120th kit 4's embedded PINS
+- the 118th kit 6 script's 46 BLOBS entries (43 unique blobs,
+  46 distinct paths): 46/46 blob-exact
+- transitive closure of the cascade scripts (111th estimator,
+  112th kit-1, 113th-117th kit-6 scripts) referenced paths:
+  58 files total, 0 missing, all fetched blob-exact
+- the 114th script/output (chain md5 targets) and the 110th
+  ratio-estimator script/output (read by the 111th script):
+  fetched blob-exact
+
+[2] Unchanged re-execution of the 121st kit 1 script:
+- run 1: detached, unbuffered, rc=0, ~165 s wall
+  (33 polling iterations x 5 s), output 3893 bytes
+- run 2: detached, unbuffered, rc=0, ~165 s wall, output 3893
+  bytes
+- both runs byte-identical to the published 121st kit 1 output
+  (md5 3b0c9afdb5707853e8b504fc837dff11, 72 lines) and to each
+  other; FAILURES: 0 in both
+- captures published as output/run1-121k1-unchanged-rerun.out and
+  output/run2-121k1-unchanged-rerun.out
+
+[3] End-to-end attempts on the 120th kit 4 script (disclosed
+    non-result, NOT a verification layer):
+- attempt 1 (detached, unbuffered, launched ~17:26Z): [0] layer
+  completed (386 bytes), killed silently ~8 min into the [1]
+  layer; output frozen mid-layer, no traceback, no FAILURES
+  line, process gone; no OOM event recorded in the (reset)
+  cgroup memory.events after the fact
+- attempt 2 (detached, unbuffered, launched 17:34:59Z): rolled
+  back by an environment reset within ~30 s of launch; the
+  capture file reverted to attempt 1's bytes and mtime
+- assessment: the concurrent cascade tree (two 118th
+  re-executions, up to 64 concurrent 112th scripts each, 254
+  process launches) does not fit the 300 s shell cap on the
+  1-core cgroup quota and does not survive environment resets in
+  the background; the item remains OPEN and carried over
+
+[4] Kit verifier (offline, deterministic):
+- verify-121k1-second-host-one-hundred-thirty-fifth-host.py run
+  twice from the repo root: both rc=0, FAILURES: 0, stdout
+  byte-identical (md5 a6ab11cf3b6fbd11e7a170717d7f9703, 53 lines)
+- one prose phrase was corrected against the published bytes
+  during kit assembly (the residual-risk sentence reads "its own
+  end-to-end byte-identity", not "the 120th kit 4's own"; the
+  first verifier draft failed on the paraphrase and was fixed to
+  quote the published bytes exactly; the failed draft was never
+  published)
+
+[5] Publication:
+- kit + log pushed to main in a single commit after a fresh
+  latest-main re-fetch (fetch-back verification recorded in the
+  session log)
+
+Epistemic state: standard 11x11 empty board UNKNOWN; 19 roots,
+two-stone root {60,27}, third move {100,108}; every closure class
+(12643, 13758, 14103, 16513 included) UNKNOWN at all times;
+verdicts not consumed; all rows adoption-pending scratch; no
+measurement was made on this host.

@@ -1,0 +1,53 @@
+[0] input integrity: the 121st kit 1's five published files
+    are git-blob-sha1-exact at the repo root (5/5 pins); its
+    embedded PINS on the 120th kit 4's five published files
+    recount (5/5, loaded as a module, no transcription); the
+    120th kit 4's own 51 embedded pins (5 PINS on the 118th
+    kit 6's published files plus the 46 BLOBS entries, 43
+    unique blobs) recount exact (51/51); the published
+    script/output md5 and line-count claims recount exactly
+    (121st kit 1 script af525c07... 373 lines, output
+    3b0c9afd... 72 lines; 120th kit 4 script cb5ee23b...
+    338 lines, output 9258e15d... 63 lines)
+[1] unchanged re-execution recount: this host re-executed the
+    published 121st kit 1 script UNCHANGED twice standalone
+    (detached, ~165 s per run on this host; both rc=0), and
+    both captures are byte-identical to its published output
+    and to each other; the 121st kit 1 script thereby has
+    four byte-identical executions across two hosts, and the
+    cascade inside it (118th -> 117th -> 116th -> 115th ->
+    114th -> 113th -> 112th kit-1 -> 111th estimator) is
+    re-verified byte-for-byte on a second host
+[2] prose-vs-data: the 121st kit 1's published prose claims
+    recount from its published bytes (output md5 3b0c9afd...
+    / 72 lines in README and log; the residual-risk sentence
+    about the 120th kit 4's end-to-end byte-identity; the
+    FAILURES: 0 / deterministic-claims shape), and the
+    phrases its script audits (K120_PHRASES) are found in the
+    120th kit 4's published bytes
+[3] negative controls: a tampered published-file pin, a
+    tampered re-execution capture byte and a tampered md5
+    constant are all detected; no-op replace guards
+
+FAILURES: 0
+
+Second-host verification of the 121st kit 1 stands: published
+bytes blob-exact at the current HEAD (5/5 own pins, 5/5
+embedded pins, 51/51 second-level pins recounted), its script
+re-executed byte-identically twice on this host (four
+byte-identical executions across two hosts, cascade
+re-verified byte-for-byte), every published prose claim
+recounted, and all negative controls fire. The 120th kit 4's
+own end-to-end script could NOT be completed on this host
+(two attempts, environment-killed; disclosed in the kit
+README), so its first second-host end-to-end execution
+remains an open carry-over item.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits published arithmetic
+and verification-chain integrity only; the RNG-robustness results qualify
+published planning predictions and are not evidence about any verdict; no
+measurement was made on this host.
