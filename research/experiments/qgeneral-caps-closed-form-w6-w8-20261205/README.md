@@ -83,8 +83,10 @@ curve-packing 上界より弱く、上界改善としては主張しない (K169
 
 - `scripts/caps_closed_form_w6_w8.py`: 全実装 (A/B verbatim + 新閉形式C) と
   ゲート。実行 2m16s (2コア sandbox)。
-- `output/caps_closed_form_w6_w8.json`: 9表の完全クラス表 (compact 行形式
-  `[profile, k, B, caps, d]`)、9前線のデッドリスト・石数集計・検証カバレッジ。
+- `output/caps_closed_form_w6_w8.json`: w=6..7 の7表は完全クラス表 (compact 行形式
+  `[profile, k, B, caps, d]`・任意の閾値 m でのデッドリスト再計算に使える)、
+  w=8 の2表はサマリ (全 37k 行はサイズのため省略・スクリプト再実行で再生)、
+  9前線のデッドリスト・石数集計・検証カバレッジ。
 
 ## 限界と次課題
 
