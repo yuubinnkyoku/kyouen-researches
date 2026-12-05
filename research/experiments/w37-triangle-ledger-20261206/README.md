@@ -1,6 +1,6 @@
 # Third-moment (triangle) ledger for m-ovoids of W(3,7)
 
-**Knowledge:** `research/knowledge/items/K1709-*.md`
+**Knowledge:** `research/knowledge/items/K1710-*.md`
 **Question in scope:** Q9.1 — does `W(3,7)` have a 3-ovoid?
 **What this directory adds:** the exact number of collinear triples in any m-ovoid,
 hence an exact necessary condition at `m = 3` that no earlier ledger reached.
