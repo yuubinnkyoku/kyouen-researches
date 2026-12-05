@@ -1,0 +1,70 @@
+n11 138th host kit 5: second-host verification of the 136th host
+kit 3 (second-host verification of the 132nd kit, session-closeout
+chain audit of the window (a4303bed, 82cd61b6])
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0] payload integrity (6 published files vs published MANIFEST)
+[0.1 6 payload pins embedded] PASS
+[0.2 pins well-formed sha256 hex] PASS
+[0.3 re-run output pin == published output pin] PASS
+[0.4 run1/run2 capture pins equal (mutually byte-identical)] PASS
+      (all 6 files re-fetched from main on this host and
+       sha256-verified against the published MANIFEST: 6/6)
+
+[1] mirror reconstruction (5 pins132 + 257 script pins + 2 captures)
+[1.1 5 pins132 embedded] PASS
+[1.2 pins well-formed sha1 hex] PASS
+[1.3 5 unique paths] PASS
+      (the 132nd kit's five files re-fetched and blob-verified
+       5/5; the 257 pinned paths re-fetched (262 fetches incl.
+       the five) and verified 257/257 through the 132nd script's
+       own verify_pins inside the published verifier's
+       re-execution on this host; the kit's run1/run2 captures
+       copied into the mirror byte-identically)
+
+[2] re-execution of the published verifier on this host
+[2.1 exit code 0 twice with the mirror as repo root (recorded)] PASS
+[2.2 run1 == run2 byte-identical (recorded)] PASS
+[2.3 runs == published output byte-identical] PASS
+      (each run re-executes the 132nd script unchanged, itself a
+       cascade over the 130th->126th scripts: the 132nd script
+       gains fresh byte-identical executions on a third host)
+
+[3] live re-collection vs the 132nd embedded RECOL/DATES/DELETIONS
+[3.1 38/38 commits] PASS
+[3.2 window bounds (a4303bed exclusive, 82cd61b6 newest)] PASS
+[3.3 808/808 path-instances] PASS
+[3.4 live addsSum == stats.additions 38/38] PASS
+[3.5 window adds 242176] PASS
+[3.6 committer dates strictly increasing (chronological)] PASS
+[3.7 first commit 92db738d, last commit the right bound] PASS
+[3.8 single raw-null reproduces (bc03e55007 part02)] PASS
+[3.9 deletions exactly 7b30ae4a:24 + 712228f1:3] PASS
+      (independent list_commits walk + one get_commit per commit;
+       all 38 shas in the same order, all 808 (path, additions)
+       pairs identical incl. the raw-null, dates equal to the
+       live committer dates 38/38, no author-date normalization
+       needed in this window)
+
+[4] pagination facts re-verified live at perPage=30
+[4.1 5 multi-page entries embedded] PASS
+[4.2 live page sizes match the embedded lists and sums] PASS
+[4.3 ff13e50b carries 431 files in LIVE_RECOL] PASS
+
+[5] negative controls (each must break its check)
+[5.T1 tampered pin detected] PASS
+[5.T2 tampered live addition detected] PASS
+[5.T3 dropped path-instance detected] PASS
+[5.T4 tampered payload pin detected] PASS
+[5.T5 tampered pagination list detected] PASS
+[5.T6 tampered raw-null detected] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits session-chain integrity and published arithmetic
+only; no measurement was made and no verdict was consumed.
+output-sha256: 3a771b342da0a30c7e0878fba09ada1a8848da4a064de83b8f9c44e62b0d1ecd
