@@ -1,0 +1,107 @@
+{
+ "experiment": "four-row-q5-mu-m12plus-20261204",
+ "q": 5,
+ "rows": 4,
+ "claim": {
+  "mu(4,12)": 12,
+  "mu(4,13)": 12,
+  "mu(4,14)": 12
+ },
+ "per_m": {
+  "10": {
+   "perms": 120,
+   "pairs": 105186,
+   "witness_records": 2,
+   "unknown": 0
+  },
+  "11": {
+   "perms": 87,
+   "pairs": 269509,
+   "witness_records": 11,
+   "unknown": 0
+  },
+  "12": {
+   "perms": 590,
+   "pairs": 577725,
+   "witness_records": 4,
+   "unknown": 0
+  },
+  "13": {
+   "perms": 590,
+   "pairs": 850214,
+   "witness_records": 2,
+   "unknown": 0
+  },
+  "14": {
+   "perms": 590,
+   "pairs": 1210304,
+   "witness_records": 2,
+   "unknown": 0
+  }
+ },
+ "calibration": {
+  "m10": {
+   "sigma_excluded": 10,
+   "witness_sigma": 11,
+   "witnesses": 2
+  },
+  "m11": {
+   "sigma_excluded": 11,
+   "witness_sigma": 12,
+   "witnesses": 11
+  },
+  "published_K1641": {
+   "mu(4,10)": 11,
+   "mu(4,11)": 12
+  }
+ },
+ "catalog_census": {
+  "m4_11_published_match": [
+   5,
+   10,
+   17,
+   28,
+   39,
+   62,
+   85,
+   112
+  ],
+  "m12_20": {
+   "12": 139,
+   "13": 170,
+   "14": 209,
+   "15": 250,
+   "16": 287,
+   "17": 328,
+   "18": 375,
+   "19": 434,
+   "20": 487
+  },
+  "sizes": {
+   "5": true,
+   "6": true,
+   "8": true,
+   "7_point_circles": "none m=4..20"
+  },
+  "max_point_incidence_m20": 48
+ },
+ "verification": {
+  "geometric_witnesses": "21/21 PASS (m=10..14) + 11/11 K1501 upper PASS",
+  "controlW_python": "21/21 PASS + 11/11 K1501 upper PASS",
+  "stage2_m12_s11_sample": {
+   "perms": 4,
+   "pairs": 1452,
+   "eliminated": 1452,
+   "verdict": "PASS"
+  },
+  "stage2_m12_s12_witness": {
+   "perms": 2,
+   "pairs": 1875,
+   "eliminated": 1873,
+   "witness_same_pair_same_rows": true,
+   "verdict": "PASS"
+  },
+  "determinism": "byte-identical rerun (m12 s11, 10 arrangements)"
+ },
+ "open": "m=15..20 (K1501 upper: 14,14,15,15,15,16 stones; M_{4,5} in {15..20})"
+}
