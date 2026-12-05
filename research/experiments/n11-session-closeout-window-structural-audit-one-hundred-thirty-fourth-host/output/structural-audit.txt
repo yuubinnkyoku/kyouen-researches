@@ -1,0 +1,33 @@
+[0] window shape: 17 commits in (82cd61b6, b154f8d2], collected live
+    via the connector (list_commits chain + get_commit per
+    commit, pagination-aware)
+[1] arithmetic: addsSum == stats.additions 17/17 exact; 243
+    path-instances; window addsSum 20854; 0 raw-null file
+    entries; 0 commits with an absent stats.additions
+[2] timestamps: 16 of 16 transitions strictly increasing in
+    chain order (b5cc5020 2026-12-05T14:26:44Z -> b154f8d2
+    17:14:47Z); no exception this window
+[3] kit isolation: 8/8 kit commits touch exactly their own
+    namespace plus their own session log (0669f8dc 131st
+    premeasure, ad043942 132nd closeout, 4ca3d292 133rd k1,
+    52412a92 133rd k2, 9414eee0 133rd k3, 8c539521 134th k1,
+    2e1cf9da 133rd k4, b154f8d2 134th k2); the 9 non-kit
+    commits touch 0 n11 paths except the 1 documented
+    exception (b97c0c6b, the 100th-host battery-kit README
+    status addendum, 1 path, additions 17)
+[4] pagination: max files in one commit 64 (986c35fa, the
+    K1705/K1706 hmirror census) > the 30-per-page default;
+    collected in 3 pages at perPage=30 (30+30+4); a naive
+    single-page default collection would miss 34 of 64 files
+[5] negative controls A-D all fire; no-op guards in place
+
+FAILURES: 0
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone
+root {60,27}, third move {100,108}, and every closure class
+(12643, 13758, 14103, 16513 included) are UNKNOWN at all
+times. No verdict is consumed, all rows are adoption-pending
+scratch, WIN/LOSS adjudication belongs to the chain owner,
+nodes/wall_s are df-pn bookkeeping. This kit audits
+session-chain integrity and published arithmetic only; no
+measurement was made.
