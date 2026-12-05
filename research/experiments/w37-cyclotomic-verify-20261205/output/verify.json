@@ -1,0 +1,1634 @@
+{
+ "experiment": "w37-cyclotomic-verify-20261205",
+ "purpose": "independent verification of five claims about W(3,7)",
+ "generated_utc": "2026-12-05T15:16:18Z",
+ "python": "3.12.13",
+ "numpy": "2.5.1",
+ "conventions": {
+  "field": "GF(7)",
+  "coordinates": "0-based x=(x0,x1,x2,x3), the 0-based form of B(x,y)=x1y2-x2y1+x3y4-x4y3",
+  "B": "x0*y1 - x1*y0 + x2*y3 - x3*y2 (mod 7)",
+  "J": [
+   [
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    6,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    6,
+    0
+   ]
+  ],
+  "points": "1-spaces, represented by the normalised vector with first non-zero entry 1",
+  "lines": "totally isotropic 2-spaces",
+  "M": "M[point][line] 0/1 incidence; the point->line operator is M^T"
+ },
+ "claim1": {
+  "verdict": "PASS",
+  "checks": {
+   "num_points": 400,
+   "num_lines": 400,
+   "line_sizes": [
+    8
+   ],
+   "point_degrees": [
+    8
+   ],
+   "perp_pairs": 11200,
+   "perp_pairs_expected": 11200,
+   "pairs_covered_by_isotropic_lines": 11200,
+   "multiplicity_of_each_covered_pair": [
+    1
+   ],
+   "every_covered_pair_is_perpendicular": true,
+   "all_lines_totally_isotropic": true,
+   "max_intersection_of_two_lines": 1,
+   "total_2spaces_in_PG(3,7)_formula": 2850,
+   "total_2spaces_bruteforce_enumerated": 2850,
+   "totally_isotropic_2spaces_bruteforce": 400,
+   "line_set_equals_bruteforce_isotropic_set": true,
+   "incidences": 3200
+  }
+ },
+ "geometry_hash": "121c9e18cf3cef58291811c4b44206b9af5711b8f81e7c0097c8f821dcbcc680",
+ "claim2": {
+  "verdict": "PASS",
+  "rank_detail": {
+   "label": "M (400x400 point-vs-line incidence)",
+   "shape": [
+    400,
+    400
+   ],
+   "mod_p_ranks": {
+    "1000003": 225,
+    "999983": 225,
+    "2147483647": 225
+   },
+   "mod_p_time_s": 0.86,
+   "rank_mod_p": 225,
+   "null_vector_certificate": {
+    "rank": 225,
+    "num_vectors": 175,
+    "complete": true,
+    "failures": 0,
+    "max_abs_entry": 59,
+    "time_s": 0.86
+   },
+   "bareiss_rank": 225,
+   "bareiss_time_s": 4.17,
+   "svd_rank": 225,
+   "rank": 225,
+   "exact": true
+  },
+  "rank": 225
+ },
+ "claim3": {
+  "verdict": "PASS",
+  "construction": {
+   "field": "GF(7^4) = GF(7)[t]/(t^4+t+1)",
+   "minimal_polynomial_of_zeta": [
+    1,
+    5,
+    5,
+    5,
+    1
+   ],
+   "minimal_polynomial_checks": {
+    "f_irreducible": true,
+    "x^25 == 1 in GF(7)[x]/(f)": true,
+    "x^5 != 1 in GF(7)[x]/(f)": true,
+    "monic": true,
+    "constant_term_1": true,
+    "self_reciprocal_a1_equals_a3": true,
+    "coeffs_low_to_high": [
+     1,
+     5,
+     5,
+     5,
+     1
+    ]
+   },
+   "minimal_polynomial_comment": "x^4+5x^3+5x^2+5x+1 is irreducible over GF(7), divides x^25-1 but not x^5-1, and f(1)=3 != 0, so it divides the 25-th cyclotomic polynomial Phi_25(x); G is thus the square of a Singer cycle.",
+   "companion_matrix": [
+    [
+     0,
+     0,
+     0,
+     6
+    ],
+    [
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     1,
+     2
+    ]
+   ],
+   "invariant_alternating_forms_dim": 2,
+   "invariant_form_A": [
+    [
+     0,
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     6,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     6,
+     0,
+     0
+    ]
+   ],
+   "S": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     5
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "G": [
+    [
+     0,
+     0,
+     0,
+     6
+    ],
+    [
+     0,
+     2,
+     1,
+     2
+    ],
+    [
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ]
+   ],
+   "note": "G = S^-1 C S with C the companion matrix of the minimal polynomial of a primitive 25-th root of unity in GF(7^4) and S a symplectic basis change carrying the C-invariant alternating form to J.",
+   "minimal_polynomial_value_at_1": 3
+  },
+  "preserves_B": true,
+  "order": 25,
+  "G^5_is_identity": false,
+  "det": 1,
+  "point_orbits": {
+   "count": 16,
+   "sizes": [
+    25
+   ],
+   "sizes_multiset": {
+    "25": 16
+   },
+   "representatives": [
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     4
+    ],
+    [
+     0,
+     0,
+     1,
+     6
+    ],
+    [
+     0,
+     1,
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     0,
+     5
+    ],
+    [
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     4
+    ],
+    [
+     0,
+     1,
+     1,
+     6
+    ],
+    [
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     0,
+     1,
+     3,
+     1
+    ],
+    [
+     0,
+     1,
+     3,
+     4
+    ],
+    [
+     0,
+     1,
+     4,
+     2
+    ],
+    [
+     1,
+     1,
+     0,
+     3
+    ]
+   ],
+   "min_point_index": [
+    0,
+    1,
+    2,
+    5,
+    7,
+    10,
+    13,
+    16,
+    19,
+    21,
+    23,
+    25,
+    30,
+    33,
+    38,
+    109
+   ]
+  },
+  "line_orbits": {
+   "count": 16,
+   "sizes": [
+    25
+   ],
+   "sizes_multiset": {
+    "25": 16
+   }
+  },
+  "N": [
+   [
+    2,
+    2,
+    0,
+    0,
+    1,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2
+   ],
+   [
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   [
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    2,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "N_uniform_per_orbit": true,
+  "N_row_sums": [
+   8
+  ],
+  "N_col_sums": [
+   8
+  ],
+  "rank_N": {
+   "label": "N (16x16 orbit-level matrix)",
+   "shape": [
+    16,
+    16
+   ],
+   "mod_p_ranks": {
+    "1000003": 9,
+    "999983": 9,
+    "2147483647": 9
+   },
+   "mod_p_time_s": 0.0,
+   "rank_mod_p": 9,
+   "null_vector_certificate": {
+    "rank": 9,
+    "num_vectors": 7,
+    "complete": true,
+    "failures": 0,
+    "max_abs_entry": 8,
+    "time_s": 0.0
+   },
+   "bareiss_rank": 9,
+   "bareiss_time_s": 0.0,
+   "rank": 9,
+   "exact": true
+  },
+  "projector_sanity": {
+   "A_times_A_equals_25A": true,
+   "B_squared_equals_5B": true,
+   "dim_V1_rank_A": 16,
+   "dim_V1_plus_V5_rank_B": 80
+  },
+  "component_dims": {
+   "order_1": 16,
+   "order_5": 64,
+   "order_25": 320
+  },
+  "orbit_indicator_functions_are_fixed": true,
+  "stacked_component_images": {
+   "shape": [
+    1200,
+    400
+   ],
+   "mod_p_ranks": {
+    "1000003": 225,
+    "999983": 225,
+    "2147483647": 225
+   },
+   "rank": 225,
+   "comment": "rank of the vertical stack of the three restricted maps; equals 225 iff the three images are independent and fill im M^T"
+  },
+  "component_ranks": {
+   "order_1": 9,
+   "order_5": 36,
+   "order_25": 180
+  },
+  "component_rank_details": {
+   "order_1": {
+    "label": "M^T P_1  (x25)",
+    "shape": [
+     400,
+     400
+    ],
+    "mod_p_ranks": {
+     "1000003": 9,
+     "999983": 9,
+     "2147483647": 9
+    },
+    "mod_p_time_s": 0.04,
+    "rank_mod_p": 9,
+    "null_vector_certificate": {
+     "rank": 9,
+     "num_vectors": 391,
+     "complete": true,
+     "failures": 0,
+     "max_abs_entry": 8,
+     "time_s": 0.19
+    },
+    "bareiss_rank": 9,
+    "bareiss_time_s": 0.38,
+    "svd_rank": 9,
+    "rank": 9,
+    "exact": true
+   },
+   "order_5": {
+    "label": "25 M^T P_5",
+    "shape": [
+     400,
+     400
+    ],
+    "mod_p_ranks": {
+     "1000003": 36,
+     "999983": 36,
+     "2147483647": 36
+    },
+    "mod_p_time_s": 0.2,
+    "rank_mod_p": 36,
+    "null_vector_certificate": {
+     "rank": 36,
+     "num_vectors": 364,
+     "complete": true,
+     "failures": 0,
+     "max_abs_entry": 51,
+     "time_s": 0.33
+    },
+    "bareiss_rank": 36,
+    "bareiss_time_s": 1.8,
+    "svd_rank": 36,
+    "rank": 36,
+    "exact": true
+   },
+   "order_25": {
+    "label": "5 M^T P_25",
+    "shape": [
+     400,
+     400
+    ],
+    "mod_p_ranks": {
+     "1000003": 180,
+     "999983": 180,
+     "2147483647": 180
+    },
+    "mod_p_time_s": 1.43,
+    "rank_mod_p": 180,
+    "null_vector_certificate": {
+     "rank": 180,
+     "num_vectors": 220,
+     "complete": true,
+     "failures": 0,
+     "max_abs_entry": 43807,
+     "time_s": 1.36
+    },
+    "bareiss_rank": 180,
+    "bareiss_time_s": 14.0,
+    "svd_rank": 180,
+    "rank": 180,
+    "exact": true
+   }
+  },
+  "component_ranks_sum": 225
+ },
+ "claim4": {
+  "verdict": "PASS",
+  "num_4_subsets_checked": 1820,
+  "two_ovoid_orbit_sets": [
+   [
+    0,
+    2,
+    10,
+    11
+   ],
+   [
+    1,
+    7,
+    13,
+    15
+   ],
+   [
+    3,
+    5,
+    8,
+    9
+   ],
+   [
+    4,
+    6,
+    12,
+    14
+   ]
+  ],
+  "num_two_ovoids": 4,
+  "direct_line_verification": [
+   {
+    "orbit_set": [
+     0,
+     2,
+     10,
+     11
+    ],
+    "num_points": 100,
+    "line_meeting_counts": {
+     "2": 400
+    }
+   },
+   {
+    "orbit_set": [
+     1,
+     7,
+     13,
+     15
+    ],
+    "num_points": 100,
+    "line_meeting_counts": {
+     "2": 400
+    }
+   },
+   {
+    "orbit_set": [
+     3,
+     5,
+     8,
+     9
+    ],
+    "num_points": 100,
+    "line_meeting_counts": {
+     "2": 400
+    }
+   },
+   {
+    "orbit_set": [
+     4,
+     6,
+     12,
+     14
+    ],
+    "num_points": 100,
+    "line_meeting_counts": {
+     "2": 400
+    }
+   }
+  ],
+  "partition": {
+   "pairwise_disjoint": true,
+   "union_size": 16,
+   "each_orbit_in_exactly_one": true
+  },
+  "orbit_union_m_ovoids_extra": {
+   "0": {
+    "count": 1,
+    "sets": [
+     []
+    ]
+   },
+   "1": {
+    "count": 0,
+    "sets": []
+   },
+   "2": {
+    "count": 4,
+    "sets": [
+     [
+      0,
+      2,
+      10,
+      11
+     ],
+     [
+      1,
+      7,
+      13,
+      15
+     ],
+     [
+      3,
+      5,
+      8,
+      9
+     ],
+     [
+      4,
+      6,
+      12,
+      14
+     ]
+    ]
+   },
+   "3": {
+    "count": 0,
+    "sets": []
+   },
+   "4": {
+    "count": 6,
+    "sets": [
+     [
+      0,
+      1,
+      2,
+      7,
+      10,
+      11,
+      13,
+      15
+     ],
+     [
+      0,
+      2,
+      3,
+      5,
+      8,
+      9,
+      10,
+      11
+     ],
+     [
+      0,
+      2,
+      4,
+      6,
+      10,
+      11,
+      12,
+      14
+     ],
+     [
+      1,
+      3,
+      5,
+      7,
+      8,
+      9,
+      13,
+      15
+     ],
+     [
+      1,
+      4,
+      6,
+      7,
+      12,
+      13,
+      14,
+      15
+     ],
+     [
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      12,
+      14
+     ]
+    ]
+   },
+   "5": {
+    "count": 0,
+    "sets": []
+   },
+   "6": {
+    "count": 4,
+    "sets": [
+     [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      15
+     ],
+     [
+      0,
+      1,
+      2,
+      4,
+      6,
+      7,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+     ],
+     [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      12,
+      13,
+      14,
+      15
+     ]
+    ]
+   },
+   "7": {
+    "count": 0,
+    "sets": []
+   },
+   "8": {
+    "count": 1,
+    "sets": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    ]
+   }
+  }
+ },
+ "claim5": {
+  "verdict": "PASS",
+  "m_values": {
+   "0": {
+    "feasible": true,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "c": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sum_c": 0,
+    "exact_verified": true,
+    "Nc": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "1": {
+    "feasible": true,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "c": [
+     0,
+     12,
+     3,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     5,
+     8,
+     4,
+     5,
+     3,
+     7
+    ],
+    "sum_c": 50,
+    "exact_verified": true,
+    "Nc": [
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25
+    ]
+   },
+   "2": {
+    "feasible": true,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "c": [
+     0,
+     0,
+     0,
+     25,
+     0,
+     25,
+     0,
+     0,
+     25,
+     25,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sum_c": 100,
+    "exact_verified": true,
+    "Nc": [
+     50,
+     50,
+     50,
+     50,
+     50,
+     50,
+     50,
+     50,
+     50,
+     50,
+     50,
+     50,
+     50,
+     50,
+     50,
+     50
+    ]
+   },
+   "3": {
+    "feasible": true,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "c": [
+     1,
+     16,
+     0,
+     20,
+     0,
+     20,
+     1,
+     0,
+     25,
+     25,
+     8,
+     7,
+     6,
+     9,
+     5,
+     7
+    ],
+    "sum_c": 150,
+    "exact_verified": true,
+    "Nc": [
+     75,
+     75,
+     75,
+     75,
+     75,
+     75,
+     75,
+     75,
+     75,
+     75,
+     75,
+     75,
+     75,
+     75,
+     75,
+     75
+    ]
+   },
+   "4": {
+    "feasible": true,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "c": [
+     0,
+     0,
+     0,
+     25,
+     25,
+     25,
+     25,
+     0,
+     25,
+     25,
+     0,
+     0,
+     25,
+     0,
+     25,
+     0
+    ],
+    "sum_c": 200,
+    "exact_verified": true,
+    "Nc": [
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100
+    ]
+   },
+   "5": {
+    "feasible": true,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "c": [
+     1,
+     25,
+     0,
+     2,
+     25,
+     12,
+     24,
+     7,
+     25,
+     15,
+     17,
+     16,
+     24,
+     20,
+     25,
+     12
+    ],
+    "sum_c": 250,
+    "exact_verified": true,
+    "Nc": [
+     125,
+     125,
+     125,
+     125,
+     125,
+     125,
+     125,
+     125,
+     125,
+     125,
+     125,
+     125,
+     125,
+     125,
+     125,
+     125
+    ]
+   },
+   "6": {
+    "feasible": true,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "c": [
+     21,
+     24,
+     25,
+     23,
+     15,
+     16,
+     13,
+     12,
+     8,
+     15,
+     21,
+     25,
+     22,
+     16,
+     24,
+     20
+    ],
+    "sum_c": 300,
+    "exact_verified": true,
+    "Nc": [
+     150,
+     150,
+     150,
+     150,
+     150,
+     150,
+     150,
+     150,
+     150,
+     150,
+     150,
+     150,
+     150,
+     150,
+     150,
+     150
+    ]
+   },
+   "7": {
+    "feasible": true,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "c": [
+     22,
+     24,
+     17,
+     22,
+     21,
+     22,
+     18,
+     19,
+     25,
+     25,
+     25,
+     20,
+     22,
+     25,
+     25,
+     18
+    ],
+    "sum_c": 350,
+    "exact_verified": true,
+    "Nc": [
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175,
+     175
+    ]
+   },
+   "8": {
+    "feasible": true,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "c": [
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25
+    ],
+    "sum_c": 400,
+    "exact_verified": true,
+    "Nc": [
+     200,
+     200,
+     200,
+     200,
+     200,
+     200,
+     200,
+     200,
+     200,
+     200,
+     200,
+     200,
+     200,
+     200,
+     200,
+     200
+    ]
+   },
+   "9": {
+    "feasible": false,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "c": null,
+    "reason": "sum_k (Nc)_k = 8 * sum_j c_j must equal 16*25*m, so sum_j c_j = 50m; with 16 entries <= 25 this needs m <= 8"
+   }
+  },
+  "m3_witness": [
+   1,
+   16,
+   0,
+   20,
+   0,
+   20,
+   1,
+   0,
+   25,
+   25,
+   8,
+   7,
+   6,
+   9,
+   5,
+   7
+  ],
+  "m1_feasible": true,
+  "m1_witness": [
+   0,
+   12,
+   3,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   5,
+   8,
+   4,
+   5,
+   3,
+   7
+  ],
+  "all_0_to_8_feasible": true,
+  "m9_reported_infeasible": true
+ },
+ "extra_checks": {
+  "G2": [
+   [
+    0,
+    6,
+    0,
+    0
+   ],
+   [
+    1,
+    6,
+    2,
+    6
+   ],
+   [
+    0,
+    2,
+    0,
+    6
+   ],
+   [
+    0,
+    2,
+    1,
+    2
+   ]
+  ],
+  "order": 25,
+  "preserves_B": true,
+  "point_orbit_count": 16,
+  "point_orbit_sizes": [
+   25
+  ],
+  "line_orbit_count": 16,
+  "line_orbit_sizes": [
+   25
+  ],
+  "rank_N2": 9,
+  "component_ranks": {
+   "order_1": 9,
+   "order_5": 36,
+   "order_25": 180
+  },
+  "num_two_ovoids": 4,
+  "consistent_with_claim3": true
+ },
+ "summary": {
+  "claim1": "PASS",
+  "claim2": "PASS",
+  "claim3": "PASS",
+  "claim4": "PASS",
+  "claim5": "PASS",
+  "all_pass": true,
+  "rank_M": 225,
+  "component_ranks": {
+   "order_1": 9,
+   "order_5": 36,
+   "order_25": 180
+  },
+  "rank_N": 9,
+  "two_ovoid_orbit_sets": [
+   [
+    0,
+    2,
+    10,
+    11
+   ],
+   [
+    1,
+    7,
+    13,
+    15
+   ],
+   [
+    3,
+    5,
+    8,
+    9
+   ],
+   [
+    4,
+    6,
+    12,
+    14
+   ]
+  ],
+  "m3_witness": [
+   1,
+   16,
+   0,
+   20,
+   0,
+   20,
+   1,
+   0,
+   25,
+   25,
+   8,
+   7,
+   6,
+   9,
+   5,
+   7
+  ],
+  "m1_feasible": true,
+  "runtime_s": 64.6
+ }
+}

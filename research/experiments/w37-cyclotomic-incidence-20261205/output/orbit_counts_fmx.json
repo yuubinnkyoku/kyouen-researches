@@ -283,7 +283,7 @@
       "witness_verified_exactly": true
     }
   },
-  "diagonal_of_N": [
+  "diagonal_form_of_N": [
     1,
     -1,
     1,
@@ -301,5 +301,6 @@
     0,
     0
   ],
+  "diagonal_form_note": "This is the diagonal of a diagonal form D = U N V with U, V unimodular, not the diagonal of N itself.  All nonzero entries being 1 forces every invariant factor of N to be 1, because the SNF is an equivalence invariant and for a diagonal matrix the invariant factors are the successive gcd quotients of the 1's, hence all 1.",
   "note": "(*) sum_j N[k][j] c_j = 25 m is an exact necessary condition on the count vector of an m-ovoid.  Integer infeasibility for some m proves no m-ovoid exists; feasibility proves nothing.  All nonzero invariant factors of N are 1, so N c = b is integrally solvable precisely when b lies in the real row space of N, and 1 does lie there because N * 1 = 8 * 1."
 }

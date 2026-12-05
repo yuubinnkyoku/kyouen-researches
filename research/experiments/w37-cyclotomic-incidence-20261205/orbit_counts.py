@@ -266,7 +266,14 @@ def main():
         "integer_solvability": table,
         "invariant_factors_nonzero": [abs(x) for x in diag if x != 0],
         "bounded_witnesses": bounded,
-        "diagonal_of_N": diag,
+        "diagonal_form_of_N": diag,
+        "diagonal_form_note": (
+            "This is the diagonal of a diagonal form D = U N V with U, V unimodular, "
+            "not the diagonal of N itself.  All nonzero entries being 1 forces every "
+            "invariant factor of N to be 1, because the SNF is an equivalence invariant "
+            "and for a diagonal matrix the invariant factors are the successive gcd "
+            "quotients of the 1's, hence all 1."
+        ),
         "note": (
             "(*) sum_j N[k][j] c_j = 25 m is an exact necessary condition on the count "
             "vector of an m-ovoid.  Integer infeasibility for some m proves no m-ovoid "
