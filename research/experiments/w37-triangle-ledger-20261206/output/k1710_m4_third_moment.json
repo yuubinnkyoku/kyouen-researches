@@ -1,0 +1,55 @@
+{
+ "design": {
+  "points": 400,
+  "isotropic": 400,
+  "pg_lines": 2850,
+  "non_isotropic": 2450
+ },
+ "rows": {
+  "2": {
+   "size": 100,
+   "iso_load_histogram": {
+    "2": 400
+   },
+   "collinear_triples_X_measured": 2100,
+   "collinear_triples_X_from_plane_type": 2100,
+   "isotropic_part": 0,
+   "non_isotropic_part": 2100,
+   "plane_type": [
+    9,
+    16
+   ],
+   "match": true
+  },
+  "4": {
+   "size": 200,
+   "iso_load_histogram": {
+    "4": 400
+   },
+   "collinear_triples_X_measured": 19800,
+   "collinear_triples_X_from_plane_type": 19800,
+   "isotropic_part": 1600,
+   "non_isotropic_part": 18200,
+   "plane_type": [
+    25,
+    32
+   ],
+   "match": true
+  },
+  "6": {
+   "size": 300,
+   "iso_load_histogram": {
+    "6": 400
+   },
+   "collinear_triples_X_measured": 67500,
+   "collinear_triples_X_from_plane_type": 67500,
+   "isotropic_part": 8000,
+   "non_isotropic_part": 59500,
+   "plane_type": [
+    41,
+    48
+   ],
+   "match": true
+  }
+ }
+}
