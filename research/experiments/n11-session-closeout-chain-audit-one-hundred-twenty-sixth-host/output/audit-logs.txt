@@ -1,0 +1,126 @@
+=== n11 126th host audit log (audit-only) ===
+Date: 2026-12-05. Host: 126th long-term-lane execution, single kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic
+on published bytes only.
+
+--- Section A: scope and method ---
+Closeout chain audit of the 4-commit window (334b38aa, 0836487e]
+containing four kit commits and zero non-kit commits -- the first
+all-kit closeout window: the parallel session's 124th host kit 2
+(b54339af, the second-host verification of the 122nd kit 2), this
+chain's own 125th host kit (71bbb84e), and the parallel session's
+124th host kits 3 and 4 (656c2e3b and 0836487e, the fifth-host
+verifications of the 121st kit 3 and the 121st kit 2). All 156
+pins were fetched byte-exact via get_file_contents and pinned
+(151 against the git blob sha1s embedded in the 125th script, the
+125th kit's five published files against their GitHub listing
+blob shas) before any check ran. All data is embedded in the kit
+script; no network is used at run time.
+
+--- Section B: mirror reconstruction provenance ---
+The 156-file mirror of the 125th kit's re-execution closure (the
+151 pins embedded in the 125th script -- the 124th kit's
+re-execution closure down to the 110th-host chains -- plus the
+125th kit's five published files) was rebuilt byte-exact from
+the connector on this host. All 151 embedded pins verified
+git-blob-sha1-exact; the 125th kit's five published files
+verified against their GitHub listing blob shas (cfce2072 /
+4b500c6f / e4ef474d / 0a0bfde0 / 68abf62a, matching the 125th
+host's published fetch-back shas exactly) and their md5/line
+counts recomputed on this host. One incident, disclosed: two of
+the 151 batch downloads returned an empty payload silently
+(the 116th-host prereg audit-logs and the 109th-host recheck
+script); the full-pin blob verification caught both before any
+kit run and both were re-fetched byte-exact. All 156 pins are
+published in the kit script, so any future host can rebuild the
+exact mirror from the pin list alone.
+
+--- Section C: 125th kit re-execution on this host (session verification) ---
+The 125th kit script was run twice from the repo root on this host
+before the 126th kit was generated: both runs exit 0 with FAILURES:
+0 and are byte-identical to the 125th kit's published output (md5
+607e038eaaa5f4c9b7a4e1816baafe16, 67 lines), at ~107.3 s each.
+Together with the 125th host's original four runs this gives six
+byte-identical executions across two hosts.
+
+--- Section D: window instrument observations ---
+No raw-null file entries this window: all four commits returned
+fully non-null additions fields, and all four fit on a single
+collection page (5 files each, max 5 < the 30-entry first page
+cap), so no pagination follow-up was needed. No commit in the
+window carries a deletions field (all four are additions-only
+kit publications, status added on every path), so the
+deletions boundary exercised by the previous window (334b38aa,
+stats.deletions = 9) is not exercised here. addsSum ==
+stats.additions holds 4/4 exactly (1245, 909, 675, 718). This is
+the first closeout window with zero non-kit commits: every path
+in the window (20/20) belongs to a kit namespace.
+
+--- Section E: 126th kit runs ---
+The 126th kit script was run four times from the repo root on this
+host: all four runs exit 0 with FAILURES: 0 and are byte-identical
+(md5 4003cbfad88bf2f2243e0db56764ab2c, 70 lines), the four timed
+runs at ~107.8 s, ~108.5 s, ~108.7 s and ~107.2 s. The embedded
+125th re-execution is single by design (the sandbox 300 s bash cap
+makes an embedded x2 the reset failure mode documented by the
+118th/120th/121st hosts); the x2 determinism evidence is
+Section C plus the 125th host's original four runs.
+
+--- Section F: push-time HEAD check ---
+At the pre-push check the branch HEAD is re-fetched immediately
+before the push. The window (334b38aa, 0836487e] is a fixed
+historical interval, so the kit's embedded data is unaffected by
+any commit landing after 0836487e; such commits belong to the next
+closeout window (0836487e, new HEAD] together with this kit's own
+commit. Machine-checked before push: any new paths and this kit's
+5 published paths are disjoint, the 126th-host namespace is
+untouched by any commit in the window or after it, and no commit
+duplicates this window's closeout audit.
+
+--- Section G: delegation adaptations and session incidents (disclosed) ---
+Three pre-publication incidents, all caught by the kit script's
+own runs before anything was published, disclosed here in full.
+First, the literal-only constant loader inherited from the 125th
+script's design raised KeyError: 'KITS' on the 125th script,
+because the 125th script's KITS list references its own NS124 /
+LOG124 names (a structure the 123rd host already met for PUB121);
+the loader was upgraded to resolve name references and string
+concatenations against the target script's own constants (at most
+8 resolution passes, per the 122nd host's lesson), and the
+resolved namespace / session log are then cross-checked against
+this kit's independently defined NS124 / LOG124 paths -- a
+stronger check than trusting the resolved bytes. Second, the
+first version of that resolver still read node.value.args instead
+of node.args inside the json.loads branch (KeyError: 'RECOL');
+caught by the run and fixed. Third, the RAW_NULL claim check
+initially wrapped the tuple elements with tuple(x) (a pattern
+copied from the 125th script's list-shaped RAW_NULLS), which
+char-split the sha string and fired a false FAIL; replaced with a
+direct tuple comparison. After the three fixes the script reports
+FAILURES: 0 and four consecutive runs are byte-identical. No
+evidence from any pre-fix run is claimed; the published output is
+from the final script only.
+
+--- Provenance ---
+Window stats: 4 commits / 20 paths; addsSum == stats.additions 4/4
+exact; 0 raw-null file entries; 0 non-kit commits (the first
+all-kit closeout window); each of the 4 kit commits touches
+exactly its own namespace (4 files) plus its own session log;
+4/4 timestamps strictly increasing (b54339af 2026-12-05T08:13:22Z
+-> 71bbb84e 08:20:22Z -> 656c2e3b 08:21:07Z -> 0836487e
+08:27:13Z), no exception this window.
+
+FAILURES: 0 across all layers. Four consecutive runs
+byte-identical (deterministic; ~108 s per run; all data embedded,
+no network at run time).
+
+Script: session-closeout-chain-audit-one-hundred-twenty-sixth-host.py / md5 ad48a02a64cee3f04c6bb40bdbfef962 / 513 lines / Output: second-host-verification.txt (70 lines) / md5 4003cbfad88bf2f2243e0db56764ab2c
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits session-chain
+integrity only; no measurement was made.

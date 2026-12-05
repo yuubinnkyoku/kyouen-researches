@@ -1,0 +1,70 @@
+[0] input integrity: the 126th-host mirror of the 125th
+    kit's re-execution closure is git-blob-sha1-exact at
+    the repo root: 156 pins (the 151 pins embedded in
+    the 125th script -- the 124th kit's re-execution
+    closure down to the 110th-host chains -- plus the
+    125th kit's five published files), 156/156 exact
+[1] window structure: 4 commits / 20 paths recount from
+    the embedded pagination-aware collection; addsSum ==
+    stats.additions 4/4 exact; 0 commits with an absent
+    stats.additions; 0 raw-null file entries; 0 non-kit
+    commits -- the first all-kit closeout window; each
+    of the 4 kit commits (the 124th host kit 2, the
+    125th host kit, the 124th host kits 3 and 4) touches
+    exactly its own namespace (4 files) plus its own
+    session log; every commit fits on a single
+    collection page (max 5 files < 30 cap)
+[2] timestamp audit: 4 of 4 commit timestamps strictly
+    increasing in list_commits chain order (b54339af
+    2026-12-05T08:13:22Z -> 71bbb84e 08:20:22Z ->
+    656c2e3b 08:21:07Z -> 0836487e 08:27:13Z); no
+    exception this window
+[3] unchanged re-execution: the 125th kit script re-runs
+    once from the repo root, exits 0 and is byte-identical
+    to its published output (md5 607e038e... / 67 lines);
+    the embedded re-execution is single by design: the
+    125th script costs ~107 s per run on this profile
+    (its own embedded 124th re-execution dominates) and
+    the sandbox 300 s bash cap makes an embedded x2 the
+    documented reset failure mode; the x2 determinism
+    evidence is the 125th host's original four runs plus
+    this host's two session runs, all byte-identical to
+    the published output and recorded in
+    output/audit-logs.txt
+[4] delegation recount: the 125th kit's five published files
+    recount exactly (output md5 607e038e... / 67 lines,
+    script md5 73f6e37a... / 456 lines, README 9f547632... /
+    161 lines, audit-logs 68ef43bc... / 117 lines, session
+    log 61263d81... / 108 lines); its script's embedded
+    self-claims recount exactly: 151 PINS (each also a
+    126th-host pin with the same sha), 2-commit / 23-path
+    RECOL, 2 DATES with 0 non-monotonic pairs, 0 RAW_NULLS,
+    window bounds (e8b07790, 334b38aa], the 124th kit
+    commit 21bdd46e carried in its KITS with matching
+    namespace / session log / addsSum 931 and every KITS
+    addsSum matched against its RECOL, PUB124 5 entries
+    each re-verified against the pinned 124th-kit bytes,
+    the 124th delegation constants carried inside it (146
+    PINS / 11 commits / 89 paths / 11 dates / 0 violations /
+    1 raw-null content-matched to the 2150a4fe entry /
+    window (7c2d793c, e8b07790] / 123rd kit sha 485761ff /
+    136-9-76-9-0-0 / window (adf63123, 7c2d793c] / 122nd
+    kit sha 206f2b90 / 131-25-174-25-0-23 / window
+    (414f8f24, adf63123] with kit sha c2c3e5a9 / PUB121 5 /
+    kit-4 arithmetic 5 + 46 = 51 with 43 unique / 118th k6
+    output md5 616bac18... / 49 lines and script md5
+    21ab265a... / 919 lines); the 118th k6 module (pinned)
+    imports and carries 46 BLOBS / 43 unique; all audited
+    prose phrases found in its README
+[5] negative controls A-E all fire; no-op guards in place
+
+FAILURES: 0
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone
+root {60,27}, third move {100,108}, and every closure class
+(12643, 13758, 14103, 16513 included) are UNKNOWN at all
+times. No verdict is consumed, all rows are adoption-pending
+scratch, WIN/LOSS adjudication belongs to the chain owner,
+nodes/wall_s are df-pn bookkeeping. This kit audits
+session-chain integrity and published arithmetic only; no
+measurement was made.
