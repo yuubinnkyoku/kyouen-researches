@@ -1,0 +1,37 @@
+{
+ "experiment": "three-row-q4-f-table-ext2-20261204",
+ "date": "2026-12-04",
+ "system": "reflect_control.js (row reflection r -> 2-r, a true symmetry of the 3 x m board, so F is invariant) + count_full_3xm_v2.js on the reflected catalog (N2-side roles swapped code path)",
+ "note": "m=20,21,22 computed in environment instance 1; m=23 in instance 2 after host reset; all four counts identical to the primary run",
+ "reflection_control_m20_23": [
+  {
+   "m": 20,
+   "count": "368238420",
+   "ms": 178921,
+   "matches_primary": true,
+   "phase": "instance-1"
+  },
+  {
+   "m": 21,
+   "count": "638505962",
+   "ms": 234585,
+   "matches_primary": true,
+   "phase": "instance-1"
+  },
+  {
+   "m": 22,
+   "count": "1067600836",
+   "ms": 1189309,
+   "matches_primary": true,
+   "phase": "instance-1"
+  },
+  {
+   "m": 23,
+   "count": "1739360778",
+   "ms": 1889496,
+   "matches_primary": true,
+   "phase": "instance-2"
+  }
+ ],
+ "all_match": true
+}
