@@ -1,0 +1,11 @@
+{
+  "publishedListCrossCheck": "PASS",
+  "source": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/ (fetched from main 2026-12-05)",
+  "files": [
+    {"file": "census_m6_s13.jsonl", "lines": 1372, "hInvariantConfigs": 0},
+    {"file": "census_m7_s14.jsonl", "lines": 1324, "hInvariantConfigs": 0},
+    {"file": "census_m8_s15.jsonl", "lines": 1588, "hInvariantConfigs": 0},
+    {"file": "census_m6_s14.jsonl", "lines": 7066, "hInvariantConfigs": 0}
+  ],
+  "note": "All four published maximal-safe census lists at q6 mu+1/mu+2 levels contain ZERO H-invariant (horizontal-mirror-fixed) configurations, consistent with the H-census finding that q6 sub-wall H-invariant maximal-safe configs do not exist. census_m7_s15.jsonl (1.3MB) and census_m8_s16 parts were not fetched directly (size); those cells are covered by the D2 orbit identity check (d2_orbit_identity.json)."
+}
