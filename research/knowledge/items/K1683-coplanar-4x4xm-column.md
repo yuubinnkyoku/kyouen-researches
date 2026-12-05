@@ -31,6 +31,9 @@ artifacts:
 - path: research/experiments/coplanar-3d-box-capacity-20261205/outputs/capCubeR-4x4x5-T12.json
   role: data
   note: (4,4,5) T=12 完全排除（16候補が (1,1,1,1) テストで全滅）
+- path: research/experiments/coplanar-3d-box-capacity-20261205/outputs/capCubeG-4x4x5-T12-crosscheck.json
+  role: data
+  note: (4,4,5) T=12 排除の第二実装による照合（capCubeG、found:false）
 - path: research/experiments/coplanar-3d-box-capacity-20261205/outputs/capR11-4x4x5-T11.json
   role: data
   note: (4,4,5) T=11 witness の発見実行（verify OK）
@@ -85,8 +88,8 @@ x-柱≤2・3スライス跨りは badMask の linMask 部分。
 
 ## 限界
 
-- (4,4,5) T=12 排除は capCubeR 単一実装（較正3件通過）。T=11 は witness で下界のみ必要。
-- min=4 の他の箱（(4,5,5), (4,5,6), (5,5,5) 等）は本項目の範囲外
-  （下界10、上界はそれぞれ12/12/15）。列の閉形式の (a,a,m) 一般化
+- (4,4,5) T=12 排除は capCubeR と capCubeG（(a,b,c) 一般化版）の2実装で一致確認済み
+  （16候補の (1,1,1,1) 全滅も両者で再現）。T=11 は witness で下界のみ必要。
+- min=4 の他の箱（min(b,c)≥5 で12）は K1684。列の閉形式の (a,a,m) 一般化
   （a=3 は 8,8 の平台で単純でない）は未整理。
 
