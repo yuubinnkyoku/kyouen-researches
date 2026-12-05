@@ -1,0 +1,38 @@
+# closeout window structural audit kit 8 - one hundred thirty-sixth host
+# window (c5a256d9, a65fe808]
+# commits: 09be8ccf (kit 5) / b9f3046f (kit 6) / a65fe808 (kit 7), all self-session
+PASS [0] pin closure 15/15 :: recol_pairs=15 pin_pairs=15
+PASS [0] pin sha format 40-hex
+PASS [1] all status added (15 paths)
+PASS [1] deletions 0 (connector stats deletions absent -> 0 normalization disclosed)
+PASS [1] addsSum == stats.additions 3/3 :: sums=587,579,337
+PASS [1] window addsSum 1503 :: got 1503
+PASS [2] fetched lines == stats additions 15/15 :: matched=15
+PASS [3] timestamps strictly increasing :: 2026-12-05T18:48:42Z<2026-12-05T18:52:48Z<2026-12-05T18:57:44Z
+PASS [4] per-commit isolation (1 ns x 4 files + 1 own log) :: 09be8ccf:ns=1,log=1; b9f3046f:ns=1,log=1; a65fe808:ns=1,log=1
+PASS [4] three pairwise-disjoint namespaces (12 ns files)
+PASS [4] session logs 3 (one per kit commit)
+PASS [5] embedded MANIFESTs 4 lines x 3 kits, path sets == published non-MANIFEST paths :: K5:4,K6:4,K7:4
+PASS [6] window (c5a256d9, a65fe808] bounds respected :: commits=09be8ccf,b9f3046f,a65fe808
+FAILURES: 0
+# controls
+control A tampered-pin bad==1: PASS
+control B missing-pin detected: PASS
+control C tampered-RECOL addsSum mismatch detected: PASS
+control D non-monotonic dates detected: PASS
+control E cross-namespace swap detected: PASS
+PASS [0] pin closure 15/15 :: recol_pairs=15 pin_pairs=15
+PASS [0] pin sha format 40-hex
+PASS [1] all status added (15 paths)
+PASS [1] deletions 0 (connector stats deletions absent -> 0 normalization disclosed)
+PASS [1] addsSum == stats.additions 3/3 :: sums=587,579,337
+PASS [1] window addsSum 1503 :: got 1503
+PASS [2] fetched lines == stats additions 15/15 :: matched=15
+PASS [3] timestamps strictly increasing :: 2026-12-05T18:48:42Z<2026-12-05T18:52:48Z<2026-12-05T18:57:44Z
+PASS [4] per-commit isolation (1 ns x 4 files + 1 own log) :: 09be8ccf:ns=1,log=1; b9f3046f:ns=1,log=1; a65fe808:ns=1,log=1
+PASS [4] three pairwise-disjoint namespaces (12 ns files)
+PASS [4] session logs 3 (one per kit commit)
+PASS [5] embedded MANIFESTs 4 lines x 3 kits, path sets == published non-MANIFEST paths :: K5:4,K6:4,K7:4
+PASS [6] window (c5a256d9, a65fe808] bounds respected :: commits=09be8ccf,b9f3046f,a65fe808
+control F no-op restore FAILURES==0: PASS
+DONE
