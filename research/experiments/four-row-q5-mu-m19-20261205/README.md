@@ -102,4 +102,3 @@ SEARCHED_PREFIX=... RESULT_FILE=... python3 scripts/verify_stage_q5.py stage2 19
 - `output/m19/consolidated/s{0..13}.jsonl` — 統合 chunk 記録
 - `output/m19/summary_s0_13.json` — Σ別集計
 - `output/stage2m19/` — stage2 証拠（searched CSV・result JSON・PASS 出力）
-

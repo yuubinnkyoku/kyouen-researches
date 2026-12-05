@@ -83,4 +83,3 @@ witness 0）し、**μ(4,19) ≥ 14** を確定。K1501 上界 15 石と併せ
   （README・scripts 7 本・consolidated s0..s13・summary・stage2 証拠）
 - K1641 を更新（title・表 m=19 列 ≥14・主張 2e・relations・artifacts・
   範囲と限界）
-
