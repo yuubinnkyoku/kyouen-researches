@@ -1,0 +1,34 @@
+[0] input integrity: the 122nd-host mirror of the 117th kit
+    7's re-execution closure is git-blob-sha1-exact at the repo
+    root: 159 pins (the kit's five published files, the 23 pins
+    its script embeds directly, the recursive closure down
+    through the 116th..112th verification chains to the
+    102nd-host input kits, and the 12 unpinned kit files its
+    line-sum layer reads), 159/159 exact
+[1] self-claim recount: the 117th kit 7's five published files
+    recount exactly (script md5 ad6dfdcb / 563 lines,
+    output md5 d3d58732 / 59 lines); the six 117th kits' embedded
+    tables recount exactly (SCR_MD5, OUT_MD5, OUT_LINES
+    39/39/38/47/50/40, additions 937/935/926/762/814/1101 as
+    the line sums of the six kits' five published files each)
+[2] unchanged re-execution: the 117th kit 7 script re-runs once
+    from the repo root, exits 0 and is byte-identical to its
+    published output (md5 d3d58732 / 59 lines); single by
+    design: ~8 min per run on this 1-core profile, over the
+    300 s bash cap, so this kit must itself be run detached on
+    this profile; the x2 determinism evidence is the 117th
+    host's original two runs plus this host's two standalone
+    detached runs plus this kit's own publication runs, all
+    byte-identical and recorded in output/audit-logs.txt
+[3] negative controls A-D all fire; no-op guards in place
+
+FAILURES: 0
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone
+root {60,27}, third move {100,108}, and every closure class
+(12643, 13758, 14103, 16513 included) are UNKNOWN at all
+times. No verdict is consumed, all rows are adoption-pending
+scratch, WIN/LOSS adjudication belongs to the chain owner,
+nodes/wall_s are df-pn bookkeeping. This kit audits
+session-chain integrity and published arithmetic only; no
+measurement was made.
