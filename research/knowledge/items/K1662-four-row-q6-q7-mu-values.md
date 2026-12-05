@@ -1,6 +1,6 @@
 ---
 id: K1662
-title: "4×m・q=6/q=7 盤の極大安全配置の最小サイズ μ(4,m): q=6 は μ(4,6)=12・μ(4,7)=13・μ(4,8)=14・μ(4,9)=16 に加え m=6..15 全確定（12,13,14,16,16,17,17,18,19,19・K1676・K1675・K1674・K1673・K1672・K1669・2固定行探索）、m≥16 は μ=20 (K0302)。q=7 は μ(4,7)=18・μ(4,8)=18・μ(4,9)=20 に加え m=7..15 全確定（18,18,20,21,22,23,24・K1677）、計数下界定理 μ(4,m)≥18 (m=7..12)。m=15 は内側行が常に満杯"
+title: "4×m・q=6/q=7 盤の極大安全配置の最小サイズ μ(4,m): q=6 は μ(4,6)=12・μ(4,7)=13・μ(4,8)=14・μ(4,9)=16 に加え m=6..15 全確定（12,13,14,16,16,17,17,18,19,19・K1676・K1675・K1674・K1673・K1672・K1669・2固定行探索）、m≥16 は μ=20 (K0302)。q=7 は μ(4,7)=18・μ(4,8)=18・μ(4,9)=20 に加え m=7..15 全確定（18,18,20,21,22,23,24・K1677）、計数下界定理 μ(4,m)≥18 (m=7..12)。m=15 は内側行が常に満杯。追試(2026-12-05): q=6 μレベル全数センサス m=6..15 → 12/52/16/1386/36/600/8/212/7736/8 件(計10,066・全 unknown=0)・公表 witness は m=6..9 で完全一致・m=10..15 では 167/8,600 の部分集合・m=6,7 は L4 不使用 from-scratch 全部分集合走査で直接再現"
 kind: proposition
 date: 2026-12-04
 experiment: research/experiments/four-row-q6-q7-mu-20261204/
@@ -197,6 +197,54 @@ artifacts:
 - path: research/experiments/four-row-q7-mu410-412-decided-20261204/README.md
   role: proof
   note: "第9実験(2026-12-04): μ(4,10)=21・μ(4,11)=22・μ(4,12)=23 の決定（行下限なし全タプル構成の2固定行探索・Σ=18..22 全 14 レベルの完全排除・独立検証スタック付き）。q=7 の μ 表を m=7..15 で完結"
+- path: research/experiments/four-row-q6-mu-level-census-20261205/README.md
+  role: proof
+  note: "追試(2026-12-05): q=6 μレベル全数センサス(m=6..15)の主張・手法(q=7 センサスの決定的機械移植・patch 再現性)・検証スタック8項(fullperm 33,585,056 ペア・geom 10,066/10,066・m=6,7 ブルートフォース全列挙)・範囲と限界"
+- path: research/experiments/four-row-q6-mu-level-census-20261205/output/census_m6_s12.jsonl
+  role: data
+  note: "μ(4,6)=12 の μレベル極大安全配置全 12 件(公表 witness リストと set equality)"
+- path: research/experiments/four-row-q6-mu-level-census-20261205/output/census_m7_s13.jsonl
+  role: data
+  note: "μ(4,7)=13 の μレベル極大安全配置全 52 件(公表 witness リストと set equality)"
+- path: research/experiments/four-row-q6-mu-level-census-20261205/output/census_m8_s14.jsonl
+  role: data
+  note: "μ(4,8)=14 の μレベル極大安全配置全 16 件(公表 witness リストと set equality)"
+- path: research/experiments/four-row-q6-mu-level-census-20261205/output/census_m9_s16.jsonl
+  role: data
+  note: "μ(4,9)=16 の μレベル極大安全配置全 1,386 件(公表 witness リストと set equality)"
+- path: research/experiments/four-row-q6-mu-level-census-20261205/output/census_m10_s16.jsonl
+  role: data
+  note: "μ(4,10)=16 の μレベル極大安全配置全 36 件(公表 witness 2 件は部分集合)"
+- path: research/experiments/four-row-q6-mu-level-census-20261205/output/census_m11_s17.jsonl
+  role: data
+  note: "μ(4,11)=17 の μレベル極大安全配置全 600 件(公表 witness 21 件は部分集合)"
+- path: research/experiments/four-row-q6-mu-level-census-20261205/output/census_m12_s17.jsonl
+  role: data
+  note: "μ(4,12)=17 の μレベル極大安全配置全 8 件(公表 witness 2 件は部分集合)"
+- path: research/experiments/four-row-q6-mu-level-census-20261205/output/census_m13_s18.jsonl
+  role: data
+  note: "μ(4,13)=18 の μレベル極大安全配置全 212 件(公表 witness 19 件は部分集合)"
+- path: research/experiments/four-row-q6-mu-level-census-20261205/output/census_m14_s19.jsonl
+  role: data
+  note: "μ(4,14)=19 の μレベル極大安全配置全 7,736 件(公表 witness 121 件は部分集合)"
+- path: research/experiments/four-row-q6-mu-level-census-20261205/output/census_m15_s19.jsonl
+  role: data
+  note: "μ(4,15)=19 の μレベル極大安全配置全 8 件(公表 witness 2 件は部分集合)"
+- path: research/experiments/four-row-q6-mu-level-census-20261205/scripts/search_mu6_census.js
+  role: verifier
+  note: "q=7 センサスエンジンの q=6 移植(全解列挙・placed マスク重複排除・calib/controlW/controlPub15/census モード)"
+- path: research/experiments/four-row-q6-mu-level-census-20261205/scripts/census_stage2_q6.py
+  role: verifier
+  note: "独立 Python 実装(fullperm 全ペア掃引で Node センサスと解集合完全一致・geom カタログ不使用幾何検証・census カタログ一致・controlW)"
+- path: research/experiments/four-row-q6-mu-level-census-20261205/scripts/patch_q6.py
+  role: verifier
+  note: "公開 q=7 スクリプトから同梱 q=6 スクリプトへの決定的変換(適用結果が同梱ファイルと byte-identical であることを確認済み)"
+- path: research/experiments/four-row-q6-mu-level-census-20261205/scripts/brute_q6.js
+  role: verifier
+  note: "from-scratch ブルートフォース全列挙(カタログ・arrangement 分解・L4 不使用・半径²有理キー)。m=6: C(24,12)=2,704,156・m=7: C(28,13)=37,442,160 全走査でセンサスと set equality"
+- path: research/experiments/four-row-q6-mu-level-census-20261205/output/checksums.txt
+  role: data
+  note: "センサス出力 56 ファイルの md5"
 status: computed
 ---
 
@@ -274,6 +322,20 @@ status: computed
 7. **カタログ census**: q=7 の危険円は 8 点局部円 C_t(m−3 個)のみ
    (m=7..15 で 7点円不存在)、各盤点の incidences ≤ 2。q=6 は 6 点円 +
    8 点局部円のみ(7点円不存在)。いずれも K0317 と一致。
+8. **追試(2026-12-05): q=6 μレベル全数センサス m=6..15**
+   (four-row-q6-mu-level-census-20261205 実験)。μレベル(Σ=μ)の極大安全配置の
+   総数は m=6..15 で **12, 52, 16, 1,386, 36, 600, 8, 212, 7,736, 8 件
+   (計 10,066)**。全 437 arrangement・33,585,056 ペアを unknown=0 で完走。
+   m=6..9 の公表 witness リストは完全センサスと set equality、
+   m=10..15 の公表 167 件は 8,600 件中の部分集合だった
+   (「witness 数は census ではない」限界を閉鎖)。検証: 2実装で解集合完全
+   一致(fullperm・独立 Python が全ペア空間を掃引)・カタログ不使用幾何検証
+   10,066/10,066・**m=6,7 は L4・カタログ・行分解に依拠しない from-scratch
+   全 σ-部分集合走査(C(24,12)+C(28,13) = 40,146,316)で直接 set equality**・
+   決定性(別環境再実行で byte-identical ex-ms)。構造観察(有限): m=10..15
+   は全配置が「満杯3行 + 欠損1行(サイズ μ−15)」プロファイルのみ・
+   D2 対称配置なし(全オービットサイズ 4)。m=7 は 4 個・m=9 は 17 個の
+   サイズ 2 オービット(対称配置)が存在。
 
 ## 根拠
 
