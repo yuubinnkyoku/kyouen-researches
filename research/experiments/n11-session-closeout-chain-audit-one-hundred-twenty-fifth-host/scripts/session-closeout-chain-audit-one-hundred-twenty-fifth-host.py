@@ -1,0 +1,456 @@
+#!/usr/bin/env python3
+# n11 125th host (audit-only): session closeout chain audit of the
+# window (e8b07790, 334b38aa], collected at the 125th-host collection
+# HEAD 2026-12-05 via the connector API (get_commit, detail=stats,
+# 30 files/page, pages listed per commit; list_commits chain order).
+#
+# The window contains one kit commit (the 124th host kit) plus one
+# non-kit commit from the parallel lanes (the K1689/K1690/K1691
+# signed-incidence m-ovoid work: the uniform-point theorem, the
+# search calibration and the Q9.1 literature status).
+#
+# Layers:
+#   [0] input integrity: 151 git-blob pins covering the full
+#       re-execution mirror this host used: the 124th kit's five
+#       published files and the 146 pins embedded in the 124th
+#       script (the 123rd kit's re-execution closure down to the
+#       110th-host chains), so a future host can rebuild the
+#       exact mirror from this pin list alone
+#   [1] window structure recount from the embedded pagination-aware
+#       collection: 2 commits / 23 paths, addsSum == stats.additions
+#       2/2 exact, 0 absent-stats commits, 0 raw-null file entries,
+#       1 non-kit commit touches 18 paths with 0 n11 paths, the
+#       1 kit commit (the 124th host kit) touches exactly its own
+#       namespace (4 files) plus its own session log, every commit
+#       fits on a single collection page (max 18 files < 30 cap)
+#   [2] timestamp audit: 2/2 strictly increasing, 0 exceptions
+#   [3] unchanged re-execution: the 124th kit script re-runs once
+#       from the repo root, rc=0, byte-identical to its published
+#       output; single embedded re-run by design (the 124th script
+#       costs ~105 s per run on this profile, dominated by its own
+#       embedded 123rd re-execution, and the sandbox 300 s bash cap
+#       makes an embedded x2 the documented reset failure mode);
+#       the x2 determinism evidence is the 124th host's original
+#       four runs plus this host's two session runs, all
+#       byte-identical to the published output and recorded in
+#       output/audit-logs.txt
+#   [4] delegation recount of the 124th kit's published bytes and
+#       embedded self-claims (146 PINS subset-checked against this
+#       kit's pins, 11/89 RECOL, 11 DATES with 0 non-monotonic
+#       pairs, 1 RAW_NULL matching the known 2150a4fe
+#       census_m9_s19.jsonl entry, window bounds (7c2d793c,
+#       e8b07790], the 123rd kit commit 485761ff carried in its
+#       KITS with matching namespace / session log / addsSum 867
+#       and every KITS addsSum matched against its RECOL, PUB123
+#       5 entries each re-verified against the pinned 123rd-kit
+#       bytes, the 123rd delegation constants carried inside it
+#       (136 PINS / 9 commits / 76 paths / 9 dates / 0 raw-nulls /
+#       window (adf63123, 7c2d793c] / 122nd kit sha 206f2b90 /
+#       131-25-174-25-0-23 / window (414f8f24, adf63123] with kit
+#       sha c2c3e5a9 / PUB121 5 / kit-4 pin arithmetic 5+46=51
+#       with 43 unique / 118th k6 md5/line claims), 118th k6
+#       module BLOBS 46/43 by import, audited prose phrases)
+#   [5] negative controls A-E (tampered pin, tampered RECOL entry,
+#       swapped timestamp pair, tampered output byte, no-op guards)
+#
+# Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root
+# {60,27}, third move {100,108}, and every closure class (12643,
+# 13758, 14103, 16513 included) are UNKNOWN at all times. No verdict
+# is consumed, all rows are adoption-pending scratch, WIN/LOSS
+# adjudication belongs to the chain owner, nodes/wall_s are df-pn
+# bookkeeping. This kit audits session-chain integrity and published
+# arithmetic only; no measurement was made and none is claimed.
+
+import ast
+import hashlib
+import importlib.util
+import json
+import os
+import subprocess
+import sys
+
+WINDOW_START = "e8b0779001677a9e3d1dbfc741f8d92079ef9603"
+WINDOW_END = "334b38aac26b0831f42c434a4e21f5eb3349270a"
+E = "research/experiments"
+NS124 = E + "/n11-session-closeout-chain-audit-one-hundred-twenty-fourth-host"
+SCR124 = NS124 + "/scripts/session-closeout-chain-audit-one-hundred-twenty-fourth-host.py"
+OUT124 = NS124 + "/output/second-host-verification.txt"
+AUD124 = NS124 + "/output/audit-logs.txt"
+RDM124 = NS124 + "/README.md"
+LOG124 = "research/log/2026-12-05-n11-session-closeout-chain-audit-one-hundred-twenty-fourth-host.md"
+NS123 = E + "/n11-session-closeout-chain-audit-one-hundred-twenty-third-host"
+LOG123 = "research/log/2026-12-05-n11-session-closeout-chain-audit-one-hundred-twenty-third-host.md"
+NS122K2 = E + "/n11-session-closeout-chain-audit-second-host-verification-one-hundred-twenty-second-host"
+LOG122K2 = "research/log/2026-12-05-n11-session-closeout-chain-audit-kit2-second-host-verification-one-hundred-twenty-second-host.md"
+NS118K6 = E + "/n11-rng-algorithm-robustness-second-host-verification-one-hundred-eighteenth-host"
+SCR118K6 = NS118K6 + "/scripts/rng-algorithm-robustness-second-host-verification-one-hundred-eighteenth-host.py"
+
+PINS = [["research/experiments/n11-12643-completion-preregistration-one-hundred-twelfth-host/output/prereg-12643-completion.txt","befdfed4d178ebae4c11cbc28a7d81ae2e1f3fe6"],["research/experiments/n11-12643-completion-preregistration-one-hundred-twelfth-host/scripts/prereg-12643-completion-one-hundred-twelfth-host.py","63cef82dc8fcd7ac581738adf69fe629957ce636"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-eighteenth-host/README.md","dce6046bba0147378a2a21ca119571202e8796d1"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-eighteenth-host/output/audit-logs.txt","c885f865a02d4ce95e09d4092561017dcd4c1934"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-eighteenth-host/output/second-host-verification.txt","20d74494a3e566b0600b7e135a0ff65f0a64ebe2"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-eighteenth-host/scripts/prereg-12643-completion-second-host-verification-one-hundred-eighteenth-host.py","2a62f93f6ce10ed484e29e7dc96614a18b2b6ae9"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-fifteenth-host/output/audit-logs.txt","388dd1af966d04c606c2fe1e8dc9af80b5af83d7"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-fifteenth-host/output/second-host-verification.txt","60a7ded405fac7a7eb76ed6274581c95b4121191"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-fifteenth-host/scripts/prereg-12643-completion-second-host-verification-one-hundred-fifteenth-host.py","5f6a746d97052ec453e14599a79d58d05f63857d"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-fourteenth-host/output/audit-logs.txt","151d4f666618d375b6c5b27990f894a35debaab8"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-fourteenth-host/output/second-host-verification.txt","572905a74d2fd78f367a1a2458d4eb1e93f5f351"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-fourteenth-host/scripts/prereg-12643-completion-second-host-verification-one-hundred-fourteenth-host.py","fb8caac3ac671583e98a07c2f0466c734e42aff2"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-seventeenth-host/output/audit-logs.txt","5731f320d4243be91e406dddf9bab1a083fcc260"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-seventeenth-host/output/second-host-verification.txt","ee24c0bbd89155cad56f7ed9498169336a9f2b7d"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-seventeenth-host/scripts/prereg-12643-completion-second-host-verification-one-hundred-seventeenth-host.py","9f6df72c9151494737b7fc979d781a6a2cf67f85"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-sixteenth-host/output/audit-logs.txt","822fd7815b0b4c63a81a158467f5977b7ce92ac1"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-sixteenth-host/output/second-host-verification.txt","863a3f50544a472deef979495be77c5f824e1b65"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-sixteenth-host/scripts/prereg-12643-completion-second-host-verification-one-hundred-sixteenth-host.py","7142cc95dac09a118b5df23f3c930a6b114d5159"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-thirteenth-host/output/audit-logs.txt","5e3aa97bdefda7ae932e68f020797e13dc4e7191"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-thirteenth-host/output/second-host-verification.txt","af4f33a5b32a35561525822a4a75d2de7a967de8"],["research/experiments/n11-12643-completion-preregistration-second-host-verification-one-hundred-thirteenth-host/scripts/prereg-12643-completion-second-host-verification-one-hundred-thirteenth-host.py","29d003e2580bca726a73655eaf53bacf9a37c125"],["research/experiments/n11-backlog-prediction-ledger-one-hundred-sixth-host/reaudit/output/ledger-report.txt","30c296ca0c267ddfef3b7fb4bc4d2e694b4eeb58"],["research/experiments/n11-backlog-prediction-ledger-one-hundred-sixth-host/reaudit/output/prediction-ledger-529-703.csv","693d2b4831e82345c2d0b0cc257f4251643bcb2a"],["research/experiments/n11-backlog-prediction-ledger-one-hundred-sixth-host/reaudit/scripts/backlog-prediction-ledger-one-hundred-sixth-host.py","f729998b51f03bb5f30b8cf96db67542e2866d67"],["research/experiments/n11-class-transfer-holdout-one-hundred-eighth-host/reaudit/output/audit-logs.txt","12d3477151ef15ca8a4f2f6bd902197441694bce"],["research/experiments/n11-class-transfer-holdout-one-hundred-eighth-host/reaudit/output/prediction-addendum-529-703.csv","f9bc50f0ff7694b40c3eb34c9206c1efa3941514"],["research/experiments/n11-class-transfer-holdout-one-hundred-eighth-host/reaudit/output/transfer-holdout-report.txt","7514fbebb9f6ea47d823a00152087fdb52b1b600"],["research/experiments/n11-class-transfer-holdout-one-hundred-eighth-host/reaudit/scripts/class-transfer-holdout-one-hundred-eighth-host.py","291f9f62a203064119612f81edf30a39385ff3e0"],["research/experiments/n11-class-transfer-holdout-second-host-audit-one-hundred-ninth-host/output/audit-logs.txt","7d41b3f67b2abae29480b131e554f71dcf8f66c0"],["research/experiments/n11-class-transfer-holdout-second-host-audit-one-hundred-ninth-host/output/independent-recheck-report.txt","e386f5e1c57ed3117d0cd76819ebda66f0d6fb7e"],["research/experiments/n11-class-transfer-holdout-second-host-audit-one-hundred-ninth-host/scripts/independent-recheck-one-hundred-ninth-host.py","f3f2f22e894234f09d763867eafdce163294680d"],["research/experiments/n11-class13758-thirdimpl-premeasure-ninety-sixth-host/output/calibration-k18.txt","9150f5f7a04b04a3d0a3676b252d284b74bd4851"],["research/experiments/n11-class13758-thirdimpl-premeasure-ninety-sixth-host/output/results-class13758-rows545-597.csv","cbc68cfc801e820471798162faefaf28407e6c43"],["research/experiments/n11-class13758-winrows-gate-kit-ninety-seventh-host/output/calibration-k18-gate.txt","76ad395fab89914179fd5598de7db4f417d7f31b"],["research/experiments/n11-class13758-winrows-gate-kit-ninety-seventh-host/output/gate-batch.log","cda43892177ef5eba36268f2b20559fd376079ba"],["research/experiments/n11-class13758-winrows-gate-kit-ninety-seventh-host/output/k18cal.pp1.out","e26d52c2cb2feb5396cfd6821e8f859acd1264fd"],["research/experiments/n11-class13758-winrows-gate-kit-ninety-seventh-host/output/k18cal.pp2.out","5c474bc2f56c7bf4b49b695583b9e2c35c7cc7b1"],["research/experiments/n11-class13758-winrows-gate-kit-ninety-seventh-host/output/k18cal.pp3.out","e26d52c2cb2feb5396cfd6821e8f859acd1264fd"],["research/experiments/n11-class13758-winrows-gate-kit-ninety-seventh-host/output/k18cal.pp4.out","e26d52c2cb2feb5396cfd6821e8f859acd1264fd"],["research/experiments/n11-class13758-winrows-gate-kit-ninety-seventh-host/output/results-class13758-winrows-574-582-585.csv","81c9df104a2c9351e37382036689fe61ffe0b291"],["research/experiments/n11-class5687-thirdimpl-premeasure-ninety-third-host/output/calibration-k18.txt","ed39266b73b8598cce75425df3d5712196784fe6"],["research/experiments/n11-connector-get-commit-pagination-audit-114th-window-one-hundred-eighteenth-host/README.md","766ce364de3c0652d86795b1d3ccdaa8e99ee0a4"],["research/experiments/n11-connector-get-commit-pagination-audit-114th-window-one-hundred-eighteenth-host/output/audit-logs.txt","1bef05a8db7f5f31bfb340969cdc04fe442f2bf7"],["research/experiments/n11-connector-get-commit-pagination-audit-114th-window-one-hundred-eighteenth-host/output/second-host-verification.txt","e3e433c3d0f4e65994cba09177602b8db7aaf584"],["research/experiments/n11-connector-get-commit-pagination-audit-114th-window-one-hundred-eighteenth-host/scripts/connector-get-commit-pagination-audit-114th-window-one-hundred-eighteenth-host.py","921139945db66ed54bb394f80e05b335b4f12d13"],["research/experiments/n11-connector-get-commit-pagination-audit-114th-window-second-host-verification-one-hundred-nineteenth-host/README.md","3c462828e17af9f2ee9148cf3ff4e32eb2c46ad8"],["research/experiments/n11-connector-get-commit-pagination-audit-114th-window-second-host-verification-one-hundred-nineteenth-host/output/audit-logs.txt","132e4867cb2365cea0efbfdb662dd9525269c19c"],["research/experiments/n11-connector-get-commit-pagination-audit-114th-window-second-host-verification-one-hundred-nineteenth-host/output/second-host-verification.txt","afa0c780650e25c77ceb31f7788ed912c66a0571"],["research/experiments/n11-connector-get-commit-pagination-audit-114th-window-second-host-verification-one-hundred-nineteenth-host/scripts/connector-get-commit-pagination-audit-114th-window-second-host-verification-one-hundred-nineteenth-host.py","49f69ab90b2a76ecd7cae3d2917f528819e05220"],["research/experiments/n11-connector-get-commit-pagination-audit-114th-window-third-host-verification-one-hundred-twentieth-host/README.md","255d2d68daecffc82e43723a66aeffd31659e8ee"],["research/experiments/n11-connector-get-commit-pagination-audit-114th-window-third-host-verification-one-hundred-twentieth-host/output/audit-logs.txt","49c20272423908c25e1edc4cbc35b70151e7080b"],["research/experiments/n11-connector-get-commit-pagination-audit-114th-window-third-host-verification-one-hundred-twentieth-host/output/second-host-verification.txt","ca6d4a86ae685e59948f0ad1407ecb3bb3a47446"],["research/experiments/n11-connector-get-commit-pagination-audit-114th-window-third-host-verification-one-hundred-twentieth-host/scripts/connector-get-commit-pagination-audit-114th-window-third-host-verification-one-hundred-twentieth-host.py","dc340914825a411ff3712aaa75d01a8f5c59bd82"],["research/experiments/n11-connector-get-commit-pagination-audit-one-hundred-eighteenth-host/README.md","6ce1c9fb51c7ccbbe56253364d2fe507f27bd026"],["research/experiments/n11-connector-get-commit-pagination-audit-one-hundred-eighteenth-host/output/audit-logs.txt","b1c1341459ff0140bccbfdbcf68693f3510ce79a"],["research/experiments/n11-connector-get-commit-pagination-audit-one-hundred-eighteenth-host/output/second-host-verification.txt","c29bd60133251fe2af6d21f6d0f2fcbdfaf8563a"],["research/experiments/n11-connector-get-commit-pagination-audit-one-hundred-eighteenth-host/scripts/connector-get-commit-pagination-audit-one-hundred-eighteenth-host.py","75c08bfdca153d081ff9547efe43e0b591af159b"],["research/experiments/n11-connector-get-commit-pagination-audit-second-host-verification-one-hundred-nineteenth-host/README.md","d498d7cb1f36a57a6362f16183ca655f2e8588fe"],["research/experiments/n11-connector-get-commit-pagination-audit-second-host-verification-one-hundred-nineteenth-host/output/audit-logs.txt","90001d75803f2eda6a8290264ed6a9416236653a"],["research/experiments/n11-connector-get-commit-pagination-audit-second-host-verification-one-hundred-nineteenth-host/output/second-host-verification.txt","3d55cd601c15b884c48554617b8cb68ebf64fc6a"],["research/experiments/n11-connector-get-commit-pagination-audit-second-host-verification-one-hundred-nineteenth-host/scripts/connector-get-commit-pagination-audit-second-host-verification-one-hundred-nineteenth-host.py","d9e0c67332d32fc0262a66f5b838279625562dcd"],["research/experiments/n11-connector-get-commit-pagination-audit-third-host-verification-one-hundred-twentieth-host/README.md","7e4fc8d36dc1532a576a4122bb8bf24e108fb9cb"],["research/experiments/n11-connector-get-commit-pagination-audit-third-host-verification-one-hundred-twentieth-host/output/audit-logs.txt","1ea045949c8edb4d00ab4930bf63a5a74ffb7286"],["research/experiments/n11-connector-get-commit-pagination-audit-third-host-verification-one-hundred-twentieth-host/output/second-host-verification.txt","542cd5d080211b478a35948a6b61b3fc60b57dae"],["research/experiments/n11-connector-get-commit-pagination-audit-third-host-verification-one-hundred-twentieth-host/scripts/connector-get-commit-pagination-audit-third-host-verification-one-hundred-twentieth-host.py","565f1d7e89a68d4d3d741f5c3345eb6fcf7dacce"],["research/experiments/n11-estimator-rng-robustness-one-hundred-eleventh-host/output/audit-logs.txt","dece5b2dab111f50eaab3c27dbd98a6224d093d8"],["research/experiments/n11-estimator-rng-robustness-one-hundred-eleventh-host/output/estimator-rng-robustness.txt","f7e6c77b1a92981ce078654b58a2c01d2713a8c0"],["research/experiments/n11-estimator-rng-robustness-one-hundred-eleventh-host/scripts/estimator-rng-robustness-one-hundred-eleventh-host.py","fe92b5600ac4809e5a0f01fa912680a9731a4fcb"],["research/experiments/n11-next-battery-input-kits-one-hundred-second-host/input/13758-loss-gate-battery/r580.input.csv","bfaa04c56257e881179d1fe08bbbcbe27ca2925a"],["research/experiments/n11-next-battery-input-kits-one-hundred-second-host/input/14103-battery-598-650/r628.input.csv","bfaa04c56257e881179d1fe08bbbcbe27ca2925a"],["research/experiments/n11-r519-end-chain-extension-kit-ninety-seventh-host/output/gate-segment-492-519-plus-580-ninetyfifth-host.csv","3448e3d34ef5c5a02884573d20b2e13ca8133f70"],["research/experiments/n11-r519-end-chain-extension-kit-ninety-seventh-host/output/premeasure-12643-492-529-recovered.csv","dd1e95c50d4cec8a190a99c521c0742b6ba876f0"],["research/experiments/n11-r519-end-chain-extension-kit-ninety-seventh-host/output/premeasure-14103-598-649-ninetysixth-host.csv","819dd3c32c0d74781be54e0b2f2f04f0168f904e"],["research/experiments/n11-r519-end-chain-extension-kit-ninety-seventh-host/output/third-30m-reruns-deferred-rows.txt","16e69956611d7cec62d5db7ca108ff554acc5d55"],["research/experiments/n11-r528-end-chain-extension-kit-ninety-seventh-host/output/results-class12643-520-528.csv","f1c972a5dc45874f7ac4ba34fe1f7df1d5abca14"],["research/experiments/n11-r528-end-chain-extension-kit-ninety-seventh-host/output/worklist-facts-492-703-r528end.csv","02f08f9446017248b204837f6f90a559f7544cca"],["research/experiments/n11-r528-end-cross-host-audit-kit-ninety-ninth-host/output/frontier-inputs-529-703.csv","cb833b56b70c55f81779128d77ccb1051f961483"],["research/experiments/n11-ratio-estimator-robustness-one-hundred-tenth-host/scripts/ratio-estimator-robustness-one-hundred-tenth-host.py","fc9c4ccbbc5837b60aabb988da36180f8c41afe7"],["research/experiments/n11-rng-algorithm-robustness-one-hundred-twelfth-host/output/rng-algorithm-robustness.txt","75f6f35424a01f54e0a9d0a06f0733eee0158180"],["research/experiments/n11-rng-algorithm-robustness-one-hundred-twelfth-host/scripts/rng-algorithm-robustness-one-hundred-twelfth-host.py","f653b8412c1e9a22a99cc376174921bca0b9717a"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-eighteenth-host/README.md","fdf1f61275b1ae0333cb2070db00fc450511377f"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-eighteenth-host/output/audit-logs.txt","17d81a0f21dd57ef6413127fd3da76b6a15d246b"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-eighteenth-host/output/second-host-verification.txt","c5f9a8e6ebbf7f0f9fcd24d3833de997c3926665"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-eighteenth-host/scripts/rng-algorithm-robustness-second-host-verification-one-hundred-eighteenth-host.py","d75a2ae7fe65beca32ed5ef9a0f10a8bc72aa3d4"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-fifteenth-host/output/audit-logs.txt","01412cf830a416ef3d33d659b10e8309f420f639"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-fifteenth-host/output/second-host-verification.txt","baff93d54c368cd6b2bdad16dfcc7c79663bf737"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-fifteenth-host/scripts/rng-algorithm-robustness-second-host-verification-one-hundred-fifteenth-host.py","56be2d946e6fe483f324d575eb97a22f080f2e5b"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-fourteenth-host/output/audit-logs.txt","79ac9975e6bf05c6b4c266f4a83047fe0b612ef7"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-fourteenth-host/output/second-host-verification.txt","69c66ddbc0e7990f42218603a5b6f29adb8388c1"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-fourteenth-host/scripts/rng-algorithm-robustness-second-host-verification-one-hundred-fourteenth-host.py","1f66eec14d6e6de61017feff1cb14aec14bc39be"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-seventeenth-host/output/audit-logs.txt","99b6932fed32840c72fb0feae5517edd4ba8e8d6"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-seventeenth-host/output/second-host-verification.txt","e9225deb1ad51947307d96cbad7db3e165763f6e"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-seventeenth-host/scripts/rng-algorithm-robustness-second-host-verification-one-hundred-seventeenth-host.py","0faa60b67f20af4de8c50d08b3d99d00ec4b4a36"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-sixteenth-host/output/audit-logs.txt","9c1b20acbaa9395ddcc1277ded545624c1654333"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-sixteenth-host/output/second-host-verification.txt","0102ca053924e4e994df85e076eab5e380128c83"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-sixteenth-host/scripts/rng-algorithm-robustness-second-host-verification-one-hundred-sixteenth-host.py","53d223c65d339c4050a3cf0d502b91090e63dd84"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-thirteenth-host/output/audit-logs.txt","5b2f7119539294d9542cb0213b45a4ed3f93ed18"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-thirteenth-host/output/second-host-verification.txt","c22d01b3e5fd3aaa59a9cac8edfb89e69c274618"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-thirteenth-host/scripts/rng-algorithm-robustness-second-host-verification-one-hundred-thirteenth-host.py","a2b632f23a1e3a5b66def8f7f7489e8acab065c0"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-twentieth-host/README.md","0418be8f9070be3410b395f1dc688af21f1d1661"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-twentieth-host/output/audit-logs.txt","0c9e26cdd4b0ca00c94591e312e418892cf0f8ca"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-twentieth-host/output/second-host-verification.txt","12aa2f577a6f56083ca02520a6348dc1d04c4319"],["research/experiments/n11-rng-algorithm-robustness-second-host-verification-one-hundred-twentieth-host/scripts/rng-algorithm-robustness-second-host-verification-one-hundred-twentieth-host.py","b0231812a7daf18cfafde9036d594aa6316292cc"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-fifteenth-host/output/second-host-verification.txt","ecefcf9045e05affd838c1f79ed2ef386b61d0ff"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-fourteenth-host/output/second-host-verification.txt","cd5dee6422c7e288edf8a185fcc2008cb919fad2"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-nineteenth-host/README.md","76d980b71f61bd92b8bd213e6953185566fbb646"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-nineteenth-host/output/audit-logs.txt","c59dae5aa01c0bfe5a257ec02820cd366230d1e2"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-nineteenth-host/output/second-host-verification.txt","4af0237919ffa45c3ab0e2a5f003abe9006c9b95"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-nineteenth-host/scripts/session-closeout-chain-audit-one-hundred-nineteenth-host.py","b4df11ff910d8ac787acbf1bd01f6d2561bc5244"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-seventeenth-host/output/second-host-verification.txt","7d0326b783378e6785a3b299b17df5b97dab208d"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-sixteenth-host/output/second-host-verification.txt","cfbafcb48d1804344b26c9854d3769aa7258a212"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-first-host/README.md","c370d3fe836e84d2eb3d41117de85adf5112f148"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-first-host/output/audit-logs.txt","33b90f0f746a35cacd78bc97fa1854bc384de3e0"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-first-host/output/second-host-verification.txt","8efc2d1fac71a3de24a87e46ec0176329ac221eb"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-first-host/scripts/session-closeout-chain-audit-one-hundred-twenty-first-host.py","d1849b87bf4184ac7db1c2c63dcb0e9161a1781d"],["research/experiments/n11-session-closeout-chain-audit-third-host-verification-one-hundred-twentieth-host/README.md","2192363ff9131a230a1e03d4bed32f5320f8654d"],["research/experiments/n11-session-closeout-chain-audit-third-host-verification-one-hundred-twentieth-host/output/audit-logs.txt","fc3ddb6c43e664728d83f0db74d93f2513bb8f36"],["research/experiments/n11-session-closeout-chain-audit-third-host-verification-one-hundred-twentieth-host/output/second-host-verification.txt","71eba09b87afbdd4f8f210cab501a0de05f3ed5f"],["research/experiments/n11-session-closeout-chain-audit-third-host-verification-one-hundred-twentieth-host/scripts/session-closeout-chain-audit-third-host-verification-one-hundred-twentieth-host.py","8761633cf632f5fd17b9fee730a0924f91acd15b"],["research/log/2026-12-04-n11-12643-completion-preregistration-second-host-verification-one-hundred-eighteenth-host.md","04ea4b22ae40cda1822243983a02e2fce0f0dbb7"],["research/log/2026-12-04-n11-connector-get-commit-pagination-audit-114th-window-one-hundred-eighteenth-host.md","bc30098539b100b73ffb0328c53c6a92eaa94a97"],["research/log/2026-12-04-n11-connector-get-commit-pagination-audit-114th-window-second-host-verification-one-hundred-nineteenth-host.md","3ee9082ec638e85483738c4fa38c141e74f4e979"],["research/log/2026-12-04-n11-connector-get-commit-pagination-audit-one-hundred-eighteenth-host.md","c4c7aa2d4aee93f1f9b5c4756b171939a15e7f78"],["research/log/2026-12-04-n11-connector-get-commit-pagination-audit-second-host-verification-one-hundred-nineteenth-host.md","c68eacbc8ccfaa62832b9cb2d755360e0311a41b"],["research/log/2026-12-04-n11-rng-algorithm-robustness-kit6-second-host-verification-one-hundred-eighteenth-host.md","aa010c0bc79d119482fc323e9f5cabe40d4819e0"],["research/log/2026-12-04-n11-session-closeout-chain-audit-one-hundred-nineteenth-host.md","3660afcce5e7ec71741a390efeea6c7ae67b905f"],["research/log/2026-12-05-n11-connector-get-commit-pagination-audit-114th-window-third-host-verification-one-hundred-twentieth-host.md","0f8462e947be0cda6c7868f7e7b43fa4cef9456f"],["research/log/2026-12-05-n11-connector-get-commit-pagination-audit-third-host-verification-one-hundred-twentieth-host.md","6a1437dafc4a7b5da85f913cbec519f533e78277"],["research/log/2026-12-05-n11-rng-algorithm-robustness-kit4-second-host-verification-one-hundred-twentieth-host.md","9412b58c10e4c76a0f6745c2e8d87eec2789a9e0"],["research/log/2026-12-05-n11-session-closeout-chain-audit-one-hundred-twenty-first-host.md","a4c1f696026c80352f2b2387ac72e2e4ed596b56"],["research/log/2026-12-05-n11-session-closeout-chain-audit-third-host-verification-one-hundred-twentieth-host.md","b099db6737c2076e07fd428759db272237914d6f"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-second-host/README.md","003aa116fed916f0d5bcbdca99d64e2c2b8e3d26"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-second-host/output/audit-logs.txt","b3b93976c04753fd9ce10bf518e48181044d1d69"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-second-host/output/second-host-verification.txt","1c57e954538b52aa540e05dddcbf3d976fae2623"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-second-host/scripts/session-closeout-chain-audit-one-hundred-twenty-second-host.py","fce98c215cb9a90c668c0809ec8a894c5d49d67c"],["research/log/2026-12-05-n11-session-closeout-chain-audit-one-hundred-twenty-second-host.md","56139febea85e187d88a92fa14927e042a846602"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-third-host/README.md","32df610a56971b336db39779a3ee7751c8d473ec"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-third-host/output/audit-logs.txt","e96e7809caea0e3748b6b199647bb5597bd1f359"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-third-host/output/second-host-verification.txt","05f6795417e996a92d7727a5171e2c1c44d09031"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-third-host/scripts/session-closeout-chain-audit-one-hundred-twenty-third-host.py","81c5c8e518d5e2558b28e8a1f61b2fd4c61c814c"],["research/log/2026-12-05-n11-session-closeout-chain-audit-one-hundred-twenty-third-host.md","09cd653d390df2708ea16525cac0daf5771af72a"],["research/experiments/n11-session-closeout-chain-audit-second-host-verification-one-hundred-twenty-second-host/README.md","f366a0d4a42573b92194f63b7871c61f98b12e80"],["research/experiments/n11-session-closeout-chain-audit-second-host-verification-one-hundred-twenty-second-host/output/audit-logs.txt","532011efa151ba629193693ce1095c93be4e30c4"],["research/experiments/n11-session-closeout-chain-audit-second-host-verification-one-hundred-twenty-second-host/output/second-host-verification.txt","3c4a1132b6ad469c258be5b6cb40d98cfdd5d799"],["research/experiments/n11-session-closeout-chain-audit-second-host-verification-one-hundred-twenty-second-host/scripts/session-closeout-chain-audit-second-host-verification-one-hundred-twenty-second-host.py","91d5beb7bc1c08f505e5f8a3513818ae8d8da69e"],["research/log/2026-12-05-n11-session-closeout-chain-audit-kit2-second-host-verification-one-hundred-twenty-second-host.md","bf1d782e9b1e0687a2d7a18e9084ca0c8ac556c8"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-fourth-host/README.md","e1d001ed5a533b06fd8b5ad7e10af76fc7dea1d0"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-fourth-host/output/audit-logs.txt","48085e5c953df182a7fb6e11f729ac8afdc9b449"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-fourth-host/output/second-host-verification.txt","a5afa75464835688a56e57e14768b6d5cd771b55"],["research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-fourth-host/scripts/session-closeout-chain-audit-one-hundred-twenty-fourth-host.py","2b80c8e6396d04cfeec12e8e4822aa3cecaac44b"],["research/log/2026-12-05-n11-session-closeout-chain-audit-one-hundred-twenty-fourth-host.md","6fec4846a1449120a8b0cd2f4758d359b164856f"]]
+
+# pagination-aware live collection of the window (e8b07790,
+# 334b38aa], oldest-first chain order:
+# [sha, pages, stats_additions (null when the connector omits the
+# key), [[file, additions (raw, null preserved)], ...]].
+RECOL = json.loads("[[\"21bdd46e648ce939cc88586a80fe5359a9e24e6d\",[5],931,[[\"research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-fourth-host/README.md\",164],[\"research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-fourth-host/output/audit-logs.txt\",114],[\"research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-fourth-host/output/second-host-verification.txt\",67],[\"research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-fourth-host/scripts/session-closeout-chain-audit-one-hundred-twenty-fourth-host.py\",444],[\"research/log/2026-12-05-n11-session-closeout-chain-audit-one-hundred-twenty-fourth-host.md\",142]]],[\"334b38aac26b0831f42c434a4e21f5eb3349270a\",[18],2312,[[\"research/experiments/w37-signed-incidence-ising-20261205/batch.py\",84],[\"research/experiments/w37-signed-incidence-ising-20261205/blindness.py\",150],[\"research/experiments/w37-signed-incidence-ising-20261205/ising.py\",325],[\"research/experiments/w37-signed-incidence-ising-20261205/output/blindness.json\",895],[\"research/experiments/w37-signed-incidence-ising-20261205/output/calibration.json\",144],[\"research/experiments/w37-signed-incidence-ising-20261205/output/ising_q3_m2_point.json\",51],[\"research/experiments/w37-signed-incidence-ising-20261205/output/ising_q5_m3_point.json\",109],[\"research/experiments/w37-signed-incidence-ising-20261205/output/ising_q7_m3_point.json\",34],[\"research/experiments/w37-signed-incidence-ising-20261205/output/ising_q7_m4_point.json\",22],[\"research/experiments/w37-signed-incidence-ising-20261205/output/proj_q5_m3_point_n0.0.json\",17],[\"research/experiments/w37-signed-incidence-ising-20261205/output/proj_q7_m4_point_n0.0.json\",17],[\"research/experiments/w37-signed-incidence-ising-20261205/output/q7_m3_stdout.json\",34],[\"research/experiments/w37-signed-incidence-ising-20261205/proj.py\",118],[\"research/knowledge/items/K1663-point-line-asymmetry-movoid.md\",4],[\"research/knowledge/items/K1687-q49-spectrum-via-disjoint-spreads.md\",5],[\"research/knowledge/items/K1689-signed-incidence-movoid-uniform-point.md\",111],[\"research/knowledge/items/K1690-signed-incidence-search-calibration.md\",86],[\"research/knowledge/items/K1691-q91-literature-status.md\",106]]]]")
+
+# every file entry the connector returned with null additions
+RAW_NULLS = json.loads("[]")
+
+# commit timestamps, oldest-first: [sha, iso8601]
+DATES = json.loads("[[\"21bdd46e648ce939cc88586a80fe5359a9e24e6d\",\"2026-12-05T06:57:24Z\"],[\"334b38aac26b0831f42c434a4e21f5eb3349270a\",\"2026-12-05T07:35:31Z\"]]")
+
+# the one kit commit in the window:
+# [sha, namespace, session-log path, addsSum]
+KITS = [["21bdd46e648ce939cc88586a80fe5359a9e24e6d", NS124, LOG124, 931]]
+
+# the 124th kit's five published files (md5, line count)
+PUB124 = {"research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-fourth-host/README.md": ["11bafbf8e4a538f00c71c421c88067aa", 164], "research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-fourth-host/output/audit-logs.txt": ["4fc09ae565242e0c734d243b78730696", 114], "research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-fourth-host/output/second-host-verification.txt": ["eb888261bd7e85b6cc2b9644331beaac", 67], "research/experiments/n11-session-closeout-chain-audit-one-hundred-twenty-fourth-host/scripts/session-closeout-chain-audit-one-hundred-twenty-fourth-host.py": ["ba4158bdd5d8bac218afd7aa954dbd5f", 444], "research/log/2026-12-05-n11-session-closeout-chain-audit-one-hundred-twenty-fourth-host.md": ["de62a19ebbb4c8dfcf88397e561aff93", 142]}
+
+# 124th-script embedded self-claims (delegation recount targets)
+A124_PINS_N = 146
+A124_RECOL_N = 11
+A124_RECOL_PATHS = 89
+A124_DATES_N = 11
+A124_DATES_VIOL = 0
+A124_RAW_NULLS_N = 1
+A124_RAW_NULL = ("2150a4fe27",
+                 "research/experiments/four-row-q7-mu-level-census-20261205/output/census_m9_s19.jsonl")
+A124_WINDOW = ("7c2d793c74dca6969678c5507f8ed435e9c68237",
+               "e8b0779001677a9e3d1dbfc741f8d92079ef9603")
+A124_KIT_SHA123 = "485761ff6792616b6a9755d595fd54ebd2d7649b"
+A124_KITS_N = 2
+A124_PUB123_N = 5
+A124_A123 = (136, 9, 76, 9, 0, 0)
+A124_WINDOW123 = ("adf6312395ea3ddaee9d8e4d270f7ff6323a96f8",
+                  "7c2d793c74dca6969678c5507f8ed435e9c68237")
+A124_KIT_SHA122 = "206f2b907ce2ec4d4bf33cc4902a639d5ceb7969"
+A124_PUB122_N = 5
+A124_A122 = (131, 25, 174, 25, 0, 23)
+A124_WINDOW122 = ("414f8f24ea1aa75caf3725e0f79239f012f1d3fb",
+                  "adf6312395ea3ddaee9d8e4d270f7ff6323a96f8",
+                  "c2c3e5a9544b09da6db328336c1c8909156e0800")
+A124_PUB121_N = 5
+A124_A121 = (30, 32, 306, 32, 2, 6)
+A124_KIT4 = (5, 46, 43, 51)
+A124_K6 = ("616bac181a109309a41e18e67ed4170e", 49,
+           "21ab265a06c0382de59b02f1b9dfe566", 919)
+A124_K6_BLOBS = (46, 43)
+
+PROSE = ["Closeout chain audit of the 11-commit window (7c2d793c, e8b07790]", "no compiler toolchain, no git binary, direct network 403", "Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root", "11 of 11 commit timestamps are strictly", "The embedded re-execution is single by design", "The next closeout window (after e8b07790) remains unaudited", "still await a measurement host"]
+
+# ---------- checks ----------
+
+FAIL = []
+
+
+def check(cond, label):
+    if not cond:
+        FAIL.append(label)
+    return cond
+
+
+def j(root, p):
+    return os.path.join(root, p)
+
+
+def md5b(data):
+    return hashlib.md5(data).hexdigest()
+
+
+def git_blob_sha1(path):
+    data = open(path, "rb").read()
+    h = hashlib.sha1()
+    h.update(("blob %d" % len(data)).encode() + b"\0" + data)
+    return h.hexdigest()
+
+
+def norm(t):
+    return " ".join(t.split())
+
+
+def verify_pins(root, pins):
+    return sum(1 for p, want in pins if git_blob_sha1(j(root, p)) != want)
+
+
+def recount(recol, raw_nulls):
+    n_paths = sum(len(e[3]) for e in recol)
+    exact = sum(1 for e in recol if e[2] is not None
+                and sum(a for _, a in e[3] if a is not None) == e[2])
+    absent = [e for e in recol if e[2] is None]
+    absent_allnull = all(all(a is None for _, a in e[3]) for e in absent)
+    nulls_in_recol = set()
+    for e in recol:
+        for f, a in e[3]:
+            if a is None:
+                nulls_in_recol.add((e[0][:10], f))
+    raw_match = nulls_in_recol == set((s, p) for s, p in raw_nulls)
+    pages_ok = all(sum(e[1]) == len(e[3]) for e in recol)
+    return n_paths, exact, absent, absent_allnull, raw_match, pages_ok
+
+
+def count_viol(dates):
+    return [(dates[i - 1][0][:10], dates[i][0][:10])
+            for i in range(1, len(dates))
+            if dates[i - 1][1] >= dates[i][1]]
+
+
+def load_consts(path):
+    """top-level constant assignments of a kit script, resolving
+    json.loads("...") calls; returns {name: value}."""
+    tree = ast.parse(open(path).read())
+    out = {}
+    for node in tree.body:
+        if isinstance(node, ast.Assign) and isinstance(node.targets[0], ast.Name):
+            name = node.targets[0].id
+            val = None
+            if isinstance(node.value, ast.Call) \
+                    and isinstance(node.value.func, ast.Attribute) \
+                    and node.value.func.attr == "loads":
+                try:
+                    val = json.loads(ast.literal_eval(node.value.args[0]))
+                except Exception:
+                    pass
+            else:
+                try:
+                    val = ast.literal_eval(node.value)
+                except Exception:
+                    pass
+            if val is not None:
+                out[name] = val
+    return out
+
+
+def main():
+    root = sys.argv[1]
+
+    # ---------- [0] input integrity: 151 blob pins ----------
+    bad = verify_pins(root, PINS)
+    check(bad == 0, "mirror files: 151 blob pins exact (bad %d)" % bad)
+    print("[0] input integrity: the 125th-host mirror of the 124th")
+    print("    kit's re-execution closure is git-blob-sha1-exact at")
+    print("    the repo root: 151 pins (the 146 pins embedded in")
+    print("    the 124th script -- the 123rd kit's re-execution")
+    print("    closure down to the 110th-host chains -- plus the")
+    print("    124th kit's five published files), 151/151 exact")
+
+    # ---------- [1] window structure recount ----------
+    n_paths, exact, absent, absent_allnull, raw_match, pages_ok = \
+        recount(RECOL, RAW_NULLS)
+    check(len(RECOL) == 2, "window enumerates 2 commits (got %d)" % len(RECOL))
+    check(RECOL[0][0].startswith("21bdd46e") and RECOL[-1][0] == WINDOW_END,
+          "window bounds: oldest 21bdd46e, newest 334b38aa")
+    check(sum(1 for e in RECOL if e[0] == WINDOW_START) == 0,
+          "window start e8b07790 is exclusive")
+    check(n_paths == 23, "window recounts at 23 paths (got %d)" % n_paths)
+    check(exact == 2, "addsSum == stats.additions for 2 commits (got %d)" % exact)
+    check(len(absent) == 0, "0 commits with absent stats.additions")
+    check(len(RAW_NULLS) == 0 and raw_match,
+          "0 raw-null file entries, matching RECOL nulls exactly")
+    kit_shas = set(k[0] for k in KITS)
+    kit_entries = [e for e in RECOL if e[0] in kit_shas]
+    nonkit = [e for e in RECOL if e[0] not in kit_shas]
+    check(len(kit_entries) == 1, "1 kit commit in window (got %d)" % len(kit_entries))
+    check(len(nonkit) == 1, "1 non-kit commit (got %d)" % len(nonkit))
+    n_nonkit_paths = sum(len(e[3]) for e in nonkit)
+    n_nonkit_n11 = sum(1 for e in nonkit for f, _ in e[3] if "n11" in f)
+    check(n_nonkit_paths == 18, "non-kit commit touches 18 paths (got %d)"
+          % n_nonkit_paths)
+    check(n_nonkit_n11 == 0, "non-kit commit touches 0 n11 paths (got %d)"
+          % n_nonkit_n11)
+    for sha, ns, log, addsum in KITS:
+        ent = [e for e in RECOL if e[0] == sha][0]
+        files = [f for f, _ in ent[3]]
+        check(len(files) == 5 and all("n11" in f for f in files),
+              "kit commit %s touches 5 paths, all n11" % sha[:10])
+        check(sum(1 for f in files if f.startswith(ns)) == 4,
+              "kit commit %s touches its own namespace (4 files)" % sha[:10])
+        check(log in files,
+              "kit commit %s touches its own session log" % sha[:10])
+        check(sum(a for _, a in ent[3]) == addsum,
+              "kit commit %s addsSum == %d" % (sha[:10], addsum))
+    check(pages_ok, "page lists sum to file counts")
+    check(all(len(e[1]) == 1 for e in RECOL),
+          "every commit fits on a single collection page")
+    check(max(len(e[3]) for e in RECOL) == 18,
+          "max files per commit is 18 (< 30 cap)")
+    print("[1] window structure: 2 commits / 23 paths recount from")
+    print("    the embedded pagination-aware collection; addsSum ==")
+    print("    stats.additions 2/2 exact; 0 commits with an absent")
+    print("    stats.additions; 0 raw-null file entries; the 1")
+    print("    non-kit commit (the K1689/K1690/K1691 signed-incidence")
+    print("    m-ovoid work) touches 18 paths, 0 of which contains")
+    print("    'n11'; the 1 kit commit (the 124th host kit) touches")
+    print("    exactly its own namespace (4 files) plus its own")
+    print("    session log; every commit fits on a single collection")
+    print("    page (max 18 files < 30 cap)")
+
+    # ---------- [2] timestamp audit ----------
+    viol = count_viol(DATES)
+    check(len(DATES) == 2, "2 timestamps embedded")
+    check(len(viol) == 0, "0 non-monotonic timestamp pairs (got %s)" % viol)
+    check(DATES[0][1] == "2026-12-05T06:57:24Z"
+          and DATES[-1][1] == "2026-12-05T07:35:31Z",
+          "window spans 06:57:24Z to 07:35:31Z")
+    print("[2] timestamp audit: 2 of 2 commit timestamps strictly")
+    print("    increasing in list_commits chain order (21bdd46e")
+    print("    2026-12-05T06:57:24Z -> 334b38aa 07:35:31Z); no")
+    print("    exception this window")
+
+    # ---------- [3] unchanged re-execution (single, by design) ----------
+    pub = open(j(root, OUT124), "rb").read()
+    check(md5b(pub) == PUB124[OUT124][0], "published output md5")
+    check(pub.count(b"\n") == PUB124[OUT124][1], "published output lines")
+    r = subprocess.run([sys.executable, j(root, SCR124), root],
+                       capture_output=True)
+    check(r.returncode == 0, "124th re-run rc=0 (got %d)" % r.returncode)
+    check(r.stdout == pub, "124th re-run byte-identical to published")
+    print("[3] unchanged re-execution: the 124th kit script re-runs")
+    print("    once from the repo root, exits 0 and is byte-identical")
+    print("    to its published output (md5 eb888261... / 67 lines);")
+    print("    the embedded re-execution is single by design: the")
+    print("    124th script costs ~105 s per run on this profile")
+    print("    (its own embedded 123rd re-execution dominates) and")
+    print("    the sandbox 300 s bash cap makes an embedded x2 the")
+    print("    documented reset failure mode; the x2 determinism")
+    print("    evidence is the 124th host's original four runs plus")
+    print("    this host's two session runs, all byte-identical to")
+    print("    the published output and recorded in")
+    print("    output/audit-logs.txt")
+
+    # ---------- [4] delegation recount of the 124th kit ----------
+    for p, (m, ln) in PUB124.items():
+        data = open(j(root, p), "rb").read()
+        check(md5b(data) == m, "124th published md5: %s" % p[-40:])
+        check(data.count(b"\n") == ln, "124th published lines: %s" % p[-40:])
+    consts = load_consts(j(root, SCR124))
+    check(len(consts.get("PINS", [])) == A124_PINS_N,
+          "124th embeds 146 PINS (got %d)" % len(consts.get("PINS", [])))
+    pinmap = dict(PINS)
+    check(all(p in pinmap and pinmap[p] == s for p, s in consts["PINS"]),
+          "124th PINS are a sha-exact subset of this kit's pins")
+    rec = consts["RECOL"]
+    check(len(rec) == A124_RECOL_N, "124th RECOL has 11 commits")
+    check(sum(len(e[3]) for e in rec) == A124_RECOL_PATHS,
+          "124th RECOL has 89 paths")
+    check(len(consts["DATES"]) == A124_DATES_N, "124th DATES has 11 entries")
+    check(len(count_viol(consts["DATES"])) == A124_DATES_VIOL,
+          "124th DATES has 0 non-monotonic pairs")
+    check(len(consts["RAW_NULLS"]) == A124_RAW_NULLS_N,
+          "124th RAW_NULLS has 1 entry")
+    check([tuple(x) for x in consts["RAW_NULLS"]] == [A124_RAW_NULL],
+          "124th RAW_NULLS is the 2150a4fe census_m9_s19.jsonl entry")
+    check((consts["WINDOW_START"], consts["WINDOW_END"]) == A124_WINDOW,
+          "124th window bounds")
+    kits124 = consts["KITS"]
+    check(len(kits124) == A124_KITS_N, "124th KITS has 2 entries")
+    k123 = [k for k in kits124 if k[0] == A124_KIT_SHA123]
+    check(len(k123) == 1 and k123[0][1] == NS123
+          and k123[0][2] == LOG123 and k123[0][3] == 867,
+          "124th KITS carries the 123rd kit commit 485761ff with"
+          " matching namespace / session log / addsSum 867")
+    recmap = {e[0]: e for e in rec}
+    check(all(k[0] in recmap
+              and sum(a for _, a in recmap[k[0]][3]) == k[3]
+              for k in kits124),
+          "every 124th KITS addsSum matches its RECOL entry")
+    pub123 = consts["PUB123"]
+    check(len(pub123) == A124_PUB123_N, "124th PUB123 has 5 entries")
+    for p, (m, ln) in pub123.items():
+        data = open(j(root, p), "rb").read()
+        check(md5b(data) == m,
+              "124th PUB123 md5 matches pinned file: %s" % p[-40:])
+        check(data.count(b"\n") == ln,
+              "124th PUB123 lines match pinned file: %s" % p[-40:])
+    check((consts["A123_PINS_N"], consts["A123_RECOL_N"],
+           consts["A123_RECOL_PATHS"], consts["A123_DATES_N"],
+           consts["A123_DATES_VIOL"], consts["A123_RAW_NULLS_N"])
+          == A124_A123, "124th 123rd delegation constants")
+    check(tuple(consts["A123_WINDOW"]) == A124_WINDOW123,
+          "124th 123rd window bounds")
+    check(consts["A123_KIT_SHA122"] == A124_KIT_SHA122,
+          "124th carries the 122nd kit sha 206f2b90")
+    check(consts["A123_PUB122_N"] == A124_PUB122_N,
+          "124th PUB122 entry count")
+    check(tuple(consts["A123_A122"]) == A124_A122,
+          "124th 122nd delegation constants")
+    check(tuple(consts["A123_WINDOW122"]) == A124_WINDOW122,
+          "124th 122nd window bounds and kit sha")
+    check(consts["A123_PUB121_N"] == A124_PUB121_N,
+          "124th PUB121 entry count")
+    check(tuple(consts["A123_A121"]) == A124_A121,
+          "124th 121st delegation constants")
+    check(tuple(consts["A123_KIT4"]) == A124_KIT4,
+          "124th kit-4 pin arithmetic 5/46/43/51")
+    check(tuple(consts["A123_K6"]) == A124_K6,
+          "124th 118th-k6 md5/line claims")
+    check(tuple(consts["A123_K6_BLOBS"]) == A124_K6_BLOBS,
+          "124th 118th-k6 BLOBS claim")
+    spec = importlib.util.spec_from_file_location("k118m", j(root, SCR118K6))
+    m6 = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m6)
+    check((len(m6.BLOBS), len(set(w for _, w in m6.BLOBS))) == A124_K6_BLOBS,
+          "118th k6 module carries 46 BLOBS / 43 unique")
+    rdm = norm(open(j(root, RDM124)).read())
+    check(all(norm(ph) in rdm for ph in PROSE),
+          "all audited prose phrases found in the 124th README")
+    print("[4] delegation recount: the 124th kit's five published files")
+    print("    recount exactly (output md5 eb888261... / 67 lines,")
+    print("    script md5 ba4158bd... / 444 lines, README 11bafbf8... /")
+    print("    164 lines, audit-logs 4fc09ae5... / 114 lines, session")
+    print("    log de62a19e... / 142 lines); its script's embedded")
+    print("    self-claims recount exactly: 146 PINS (each also a")
+    print("    125th-host pin with the same sha), 11-commit / 89-path")
+    print("    RECOL, 11 DATES with 0 non-monotonic pairs, 1 RAW_NULL")
+    print("    (the 2150a4fe census_m9_s19.jsonl entry), window bounds")
+    print("    (7c2d793c, e8b07790], the 123rd kit commit 485761ff")
+    print("    carried in its KITS with matching namespace / session")
+    print("    log / addsSum 867 and every KITS addsSum matched")
+    print("    against its RECOL, PUB123 5 entries each re-verified")
+    print("    against the pinned 123rd-kit bytes, the 123rd")
+    print("    delegation constants carried inside it (136 PINS / 9")
+    print("    commits / 76 paths / 9 dates / 0 raw-nulls / window")
+    print("    (adf63123, 7c2d793c] / 122nd kit sha 206f2b90 /")
+    print("    131-25-174-25-0-23 / window (414f8f24, adf63123] with")
+    print("    kit sha c2c3e5a9 / PUB121 5 / kit-4 arithmetic 5 + 46 =")
+    print("    51 with 43 unique / 118th k6 output md5 616bac18... /")
+    print("    49 lines and script md5 21ab265a... / 919 lines); the")
+    print("    118th k6 module (pinned) imports and carries 46 BLOBS /")
+    print("    43 unique; all audited prose phrases found in its README")
+
+    # ---------- [5] negative controls ----------
+    tpin = list(PINS)
+    tpin[0] = [tpin[0][0], ("0" if tpin[0][1][0] != "0" else "1") + tpin[0][1][1:]]
+    check(verify_pins(root, tpin) == 1, "control A: tampered pin fires")
+    trec = json.loads(json.dumps(RECOL))
+    trec[0][3][0][1] = trec[0][3][0][1] + 1
+    n2, e2, _, _, _, _ = recount(trec, RAW_NULLS)
+    check(e2 != exact, "control B: tampered RECOL entry fires")
+    tdat = list(DATES)
+    tdat[0], tdat[1] = tdat[1], tdat[0]
+    check(len(count_viol(tdat)) > 0, "control C: swapped timestamps fire")
+    tbuf = bytearray(pub)
+    tbuf[100] ^= 1
+    check(md5b(bytes(tbuf)) != PUB124[OUT124][0],
+          "control D: tampered output byte fires")
+    check(verify_pins(root, PINS) == 0 and len(count_viol(DATES)) == 0,
+          "control E: no-op guards hold")
+    print("[5] negative controls A-E all fire; no-op guards in place")
+
+    print()
+    print("FAILURES: %d" % len(FAIL))
+    for f in FAIL:
+        print("  FAIL: %s" % f)
+    print()
+    print("Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone")
+    print("root {60,27}, third move {100,108}, and every closure class")
+    print("(12643, 13758, 14103, 16513 included) are UNKNOWN at all")
+    print("times. No verdict is consumed, all rows are adoption-pending")
+    print("scratch, WIN/LOSS adjudication belongs to the chain owner,")
+    print("nodes/wall_s are df-pn bookkeeping. This kit audits")
+    print("session-chain integrity and published arithmetic only; no")
+    print("measurement was made.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
