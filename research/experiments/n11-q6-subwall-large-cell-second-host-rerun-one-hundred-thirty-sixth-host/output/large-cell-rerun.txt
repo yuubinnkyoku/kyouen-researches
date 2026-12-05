@@ -1,0 +1,14 @@
+[0] input integrity: checksums.txt sha256 pin exact and
+    the 5 published census JSONs are sha256-exact under
+    the experiment root
+[1] re-execution: the 5 largest census artifacts rerun
+    on this host (m8 s19 full cell 538,512; perm0 of
+    m9 1,439,113, m10 2,554,680, m12 253,718, m13
+    20,096), each ms-excluded deep-equal with the
+    published JSON, unknown==0 everywhere; the m10 s19
+    perm0 census count (the pairverify-gap cell) now
+    has a second host
+[2] negative controls: tampered published census, tampered
+    expected value and no-op replace guards all behave
+    as designed
+FAILURES: 0
