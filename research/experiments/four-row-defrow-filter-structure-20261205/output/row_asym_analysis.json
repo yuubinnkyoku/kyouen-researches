@@ -1,0 +1,896 @@
+{
+ "meta": {
+  "script": "row_asym_analysis.js",
+  "started": "2026-12-05T22:09:48.920Z"
+ },
+ "results": [
+  {
+   "m": 8,
+   "catalogCircles": 5,
+   "circlePatterns": [
+    [
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    [
+     [
+      3,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    [
+     [
+      4,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    [
+     [
+      5,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   ],
+   "perRow": [
+    {
+     "d": 0,
+     "serversPerCell": [
+      0,
+      1,
+      2,
+      2,
+      2,
+      2,
+      1,
+      0
+     ],
+     "colPairsInRow": [
+      {
+       "cols": "1-2",
+       "circles": 1
+      },
+      {
+       "cols": "2-3",
+       "circles": 1
+      },
+      {
+       "cols": "3-4",
+       "circles": 1
+      },
+      {
+       "cols": "4-5",
+       "circles": 1
+      },
+      {
+       "cols": "5-6",
+       "circles": 1
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "serversPerCell": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "colPairsInRow": [
+      {
+       "cols": "0-3",
+       "circles": 1
+      },
+      {
+       "cols": "1-4",
+       "circles": 1
+      },
+      {
+       "cols": "2-5",
+       "circles": 1
+      },
+      {
+       "cols": "3-6",
+       "circles": 1
+      },
+      {
+       "cols": "4-7",
+       "circles": 1
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "serversPerCell": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "colPairsInRow": [
+      {
+       "cols": "0-3",
+       "circles": 1
+      },
+      {
+       "cols": "1-4",
+       "circles": 1
+      },
+      {
+       "cols": "2-5",
+       "circles": 1
+      },
+      {
+       "cols": "3-6",
+       "circles": 1
+      },
+      {
+       "cols": "4-7",
+       "circles": 1
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "serversPerCell": [
+      0,
+      1,
+      2,
+      2,
+      2,
+      2,
+      1,
+      0
+     ],
+     "colPairsInRow": [
+      {
+       "cols": "1-2",
+       "circles": 1
+      },
+      {
+       "cols": "2-3",
+       "circles": 1
+      },
+      {
+       "cols": "3-4",
+       "circles": 1
+      },
+      {
+       "cols": "4-5",
+       "circles": 1
+      },
+      {
+       "cols": "5-6",
+       "circles": 1
+      }
+     ]
+    }
+   ],
+   "filterSurvival": {
+    "kDef4": {
+     "perRow": [
+      1,
+      13,
+      13,
+      1
+     ],
+     "total": 28
+    },
+    "kDef5": {
+     "perRow": [
+      0,
+      2,
+      2,
+      0
+     ],
+     "total": 4
+    }
+   }
+  },
+  {
+   "m": 9,
+   "catalogCircles": 6,
+   "circlePatterns": [
+    [
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    [
+     [
+      3,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    [
+     [
+      4,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    [
+     [
+      5,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      6
+     ]
+    ],
+    [
+     [
+      6,
+      7
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      6,
+      7
+     ]
+    ]
+   ],
+   "perRow": [
+    {
+     "d": 0,
+     "serversPerCell": [
+      0,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      0
+     ],
+     "colPairsInRow": [
+      {
+       "cols": "1-2",
+       "circles": 1
+      },
+      {
+       "cols": "2-3",
+       "circles": 1
+      },
+      {
+       "cols": "3-4",
+       "circles": 1
+      },
+      {
+       "cols": "4-5",
+       "circles": 1
+      },
+      {
+       "cols": "5-6",
+       "circles": 1
+      },
+      {
+       "cols": "6-7",
+       "circles": 1
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "serversPerCell": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "colPairsInRow": [
+      {
+       "cols": "0-3",
+       "circles": 1
+      },
+      {
+       "cols": "1-4",
+       "circles": 1
+      },
+      {
+       "cols": "2-5",
+       "circles": 1
+      },
+      {
+       "cols": "3-6",
+       "circles": 1
+      },
+      {
+       "cols": "4-7",
+       "circles": 1
+      },
+      {
+       "cols": "5-8",
+       "circles": 1
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "serversPerCell": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "colPairsInRow": [
+      {
+       "cols": "0-3",
+       "circles": 1
+      },
+      {
+       "cols": "1-4",
+       "circles": 1
+      },
+      {
+       "cols": "2-5",
+       "circles": 1
+      },
+      {
+       "cols": "3-6",
+       "circles": 1
+      },
+      {
+       "cols": "4-7",
+       "circles": 1
+      },
+      {
+       "cols": "5-8",
+       "circles": 1
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "serversPerCell": [
+      0,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      0
+     ],
+     "colPairsInRow": [
+      {
+       "cols": "1-2",
+       "circles": 1
+      },
+      {
+       "cols": "2-3",
+       "circles": 1
+      },
+      {
+       "cols": "3-4",
+       "circles": 1
+      },
+      {
+       "cols": "4-5",
+       "circles": 1
+      },
+      {
+       "cols": "5-6",
+       "circles": 1
+      },
+      {
+       "cols": "6-7",
+       "circles": 1
+      }
+     ]
+    }
+   ],
+   "filterSurvival": {
+    "kDef4": {
+     "perRow": [
+      8,
+      30,
+      30,
+      8
+     ],
+     "total": 76
+    },
+    "kDef5": {
+     "perRow": [
+      0,
+      9,
+      9,
+      0
+     ],
+     "total": 18
+    }
+   }
+  },
+  {
+   "m": 10,
+   "catalogCircles": 7,
+   "circlePatterns": [
+    [
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    [
+     [
+      3,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    [
+     [
+      4,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    [
+     [
+      5,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      6
+     ]
+    ],
+    [
+     [
+      6,
+      7
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      6,
+      7
+     ]
+    ],
+    [
+     [
+      7,
+      8
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      8
+     ]
+    ]
+   ],
+   "perRow": [
+    {
+     "d": 0,
+     "serversPerCell": [
+      0,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      0
+     ],
+     "colPairsInRow": [
+      {
+       "cols": "1-2",
+       "circles": 1
+      },
+      {
+       "cols": "2-3",
+       "circles": 1
+      },
+      {
+       "cols": "3-4",
+       "circles": 1
+      },
+      {
+       "cols": "4-5",
+       "circles": 1
+      },
+      {
+       "cols": "5-6",
+       "circles": 1
+      },
+      {
+       "cols": "6-7",
+       "circles": 1
+      },
+      {
+       "cols": "7-8",
+       "circles": 1
+      }
+     ]
+    },
+    {
+     "d": 1,
+     "serversPerCell": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "colPairsInRow": [
+      {
+       "cols": "0-3",
+       "circles": 1
+      },
+      {
+       "cols": "1-4",
+       "circles": 1
+      },
+      {
+       "cols": "2-5",
+       "circles": 1
+      },
+      {
+       "cols": "3-6",
+       "circles": 1
+      },
+      {
+       "cols": "4-7",
+       "circles": 1
+      },
+      {
+       "cols": "5-8",
+       "circles": 1
+      },
+      {
+       "cols": "6-9",
+       "circles": 1
+      }
+     ]
+    },
+    {
+     "d": 2,
+     "serversPerCell": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "colPairsInRow": [
+      {
+       "cols": "0-3",
+       "circles": 1
+      },
+      {
+       "cols": "1-4",
+       "circles": 1
+      },
+      {
+       "cols": "2-5",
+       "circles": 1
+      },
+      {
+       "cols": "3-6",
+       "circles": 1
+      },
+      {
+       "cols": "4-7",
+       "circles": 1
+      },
+      {
+       "cols": "5-8",
+       "circles": 1
+      },
+      {
+       "cols": "6-9",
+       "circles": 1
+      }
+     ]
+    },
+    {
+     "d": 3,
+     "serversPerCell": [
+      0,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      0
+     ],
+     "colPairsInRow": [
+      {
+       "cols": "1-2",
+       "circles": 1
+      },
+      {
+       "cols": "2-3",
+       "circles": 1
+      },
+      {
+       "cols": "3-4",
+       "circles": 1
+      },
+      {
+       "cols": "4-5",
+       "circles": 1
+      },
+      {
+       "cols": "5-6",
+       "circles": 1
+      },
+      {
+       "cols": "6-7",
+       "circles": 1
+      },
+      {
+       "cols": "7-8",
+       "circles": 1
+      }
+     ]
+    }
+   ],
+   "filterSurvival": {
+    "kDef4": {
+     "perRow": [
+      26,
+      69,
+      69,
+      26
+     ],
+     "total": 190
+    },
+    "kDef5": {
+     "perRow": [
+      4,
+      28,
+      28,
+      4
+     ],
+     "total": 64
+    }
+   }
+  }
+ ]
+}

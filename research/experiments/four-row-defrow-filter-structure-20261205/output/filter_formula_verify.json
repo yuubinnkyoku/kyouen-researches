@@ -1,0 +1,3334 @@
+{
+ "meta": {
+  "script": "filter_formula_verify.js",
+  "started": "2026-12-05T22:09:30.693Z"
+ },
+ "checks": [
+  {
+   "name": "A(1,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(1,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(1,1) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(1,1) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(2,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(2,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(2,1) formula==dp",
+   "a": 2,
+   "b": 2,
+   "ok": true
+  },
+  {
+   "name": "A(2,1) formula==brute",
+   "a": 2,
+   "b": 2,
+   "ok": true
+  },
+  {
+   "name": "A(2,2) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(2,2) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(3,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(3,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(3,1) formula==dp",
+   "a": 3,
+   "b": 3,
+   "ok": true
+  },
+  {
+   "name": "A(3,1) formula==brute",
+   "a": 3,
+   "b": 3,
+   "ok": true
+  },
+  {
+   "name": "A(3,2) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(3,2) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(3,3) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(3,3) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(4,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(4,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(4,1) formula==dp",
+   "a": 4,
+   "b": 4,
+   "ok": true
+  },
+  {
+   "name": "A(4,1) formula==brute",
+   "a": 4,
+   "b": 4,
+   "ok": true
+  },
+  {
+   "name": "A(4,2) formula==dp",
+   "a": 4,
+   "b": 4,
+   "ok": true
+  },
+  {
+   "name": "A(4,2) formula==brute",
+   "a": 4,
+   "b": 4,
+   "ok": true
+  },
+  {
+   "name": "A(4,3) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(4,3) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(4,4) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(4,4) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(5,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(5,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(5,1) formula==dp",
+   "a": 5,
+   "b": 5,
+   "ok": true
+  },
+  {
+   "name": "A(5,1) formula==brute",
+   "a": 5,
+   "b": 5,
+   "ok": true
+  },
+  {
+   "name": "A(5,2) formula==dp",
+   "a": 8,
+   "b": 8,
+   "ok": true
+  },
+  {
+   "name": "A(5,2) formula==brute",
+   "a": 8,
+   "b": 8,
+   "ok": true
+  },
+  {
+   "name": "A(5,3) formula==dp",
+   "a": 3,
+   "b": 3,
+   "ok": true
+  },
+  {
+   "name": "A(5,3) formula==brute",
+   "a": 3,
+   "b": 3,
+   "ok": true
+  },
+  {
+   "name": "A(5,4) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(5,4) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(5,5) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(5,5) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(6,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(6,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(6,1) formula==dp",
+   "a": 6,
+   "b": 6,
+   "ok": true
+  },
+  {
+   "name": "A(6,1) formula==brute",
+   "a": 6,
+   "b": 6,
+   "ok": true
+  },
+  {
+   "name": "A(6,2) formula==dp",
+   "a": 13,
+   "b": 13,
+   "ok": true
+  },
+  {
+   "name": "A(6,2) formula==brute",
+   "a": 13,
+   "b": 13,
+   "ok": true
+  },
+  {
+   "name": "A(6,3) formula==dp",
+   "a": 10,
+   "b": 10,
+   "ok": true
+  },
+  {
+   "name": "A(6,3) formula==brute",
+   "a": 10,
+   "b": 10,
+   "ok": true
+  },
+  {
+   "name": "A(6,4) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(6,4) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(6,5) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(6,5) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(6,6) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(6,6) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(7,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(7,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(7,1) formula==dp",
+   "a": 7,
+   "b": 7,
+   "ok": true
+  },
+  {
+   "name": "A(7,1) formula==brute",
+   "a": 7,
+   "b": 7,
+   "ok": true
+  },
+  {
+   "name": "A(7,2) formula==dp",
+   "a": 19,
+   "b": 19,
+   "ok": true
+  },
+  {
+   "name": "A(7,2) formula==brute",
+   "a": 19,
+   "b": 19,
+   "ok": true
+  },
+  {
+   "name": "A(7,3) formula==dp",
+   "a": 22,
+   "b": 22,
+   "ok": true
+  },
+  {
+   "name": "A(7,3) formula==brute",
+   "a": 22,
+   "b": 22,
+   "ok": true
+  },
+  {
+   "name": "A(7,4) formula==dp",
+   "a": 8,
+   "b": 8,
+   "ok": true
+  },
+  {
+   "name": "A(7,4) formula==brute",
+   "a": 8,
+   "b": 8,
+   "ok": true
+  },
+  {
+   "name": "A(7,5) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(7,5) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(7,6) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(7,6) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(7,7) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(7,7) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(8,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(8,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(8,1) formula==dp",
+   "a": 8,
+   "b": 8,
+   "ok": true
+  },
+  {
+   "name": "A(8,1) formula==brute",
+   "a": 8,
+   "b": 8,
+   "ok": true
+  },
+  {
+   "name": "A(8,2) formula==dp",
+   "a": 26,
+   "b": 26,
+   "ok": true
+  },
+  {
+   "name": "A(8,2) formula==brute",
+   "a": 26,
+   "b": 26,
+   "ok": true
+  },
+  {
+   "name": "A(8,3) formula==dp",
+   "a": 40,
+   "b": 40,
+   "ok": true
+  },
+  {
+   "name": "A(8,3) formula==brute",
+   "a": 40,
+   "b": 40,
+   "ok": true
+  },
+  {
+   "name": "A(8,4) formula==dp",
+   "a": 26,
+   "b": 26,
+   "ok": true
+  },
+  {
+   "name": "A(8,4) formula==brute",
+   "a": 26,
+   "b": 26,
+   "ok": true
+  },
+  {
+   "name": "A(8,5) formula==dp",
+   "a": 4,
+   "b": 4,
+   "ok": true
+  },
+  {
+   "name": "A(8,5) formula==brute",
+   "a": 4,
+   "b": 4,
+   "ok": true
+  },
+  {
+   "name": "A(8,6) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(8,6) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(8,7) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(8,7) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(8,8) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(8,8) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(9,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(9,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(9,1) formula==dp",
+   "a": 9,
+   "b": 9,
+   "ok": true
+  },
+  {
+   "name": "A(9,1) formula==brute",
+   "a": 9,
+   "b": 9,
+   "ok": true
+  },
+  {
+   "name": "A(9,2) formula==dp",
+   "a": 34,
+   "b": 34,
+   "ok": true
+  },
+  {
+   "name": "A(9,2) formula==brute",
+   "a": 34,
+   "b": 34,
+   "ok": true
+  },
+  {
+   "name": "A(9,3) formula==dp",
+   "a": 65,
+   "b": 65,
+   "ok": true
+  },
+  {
+   "name": "A(9,3) formula==brute",
+   "a": 65,
+   "b": 65,
+   "ok": true
+  },
+  {
+   "name": "A(9,4) formula==dp",
+   "a": 61,
+   "b": 61,
+   "ok": true
+  },
+  {
+   "name": "A(9,4) formula==brute",
+   "a": 61,
+   "b": 61,
+   "ok": true
+  },
+  {
+   "name": "A(9,5) formula==dp",
+   "a": 22,
+   "b": 22,
+   "ok": true
+  },
+  {
+   "name": "A(9,5) formula==brute",
+   "a": 22,
+   "b": 22,
+   "ok": true
+  },
+  {
+   "name": "A(9,6) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(9,6) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(9,7) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(9,7) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(9,8) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(9,8) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(9,9) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(9,9) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(10,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(10,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(10,1) formula==dp",
+   "a": 10,
+   "b": 10,
+   "ok": true
+  },
+  {
+   "name": "A(10,1) formula==brute",
+   "a": 10,
+   "b": 10,
+   "ok": true
+  },
+  {
+   "name": "A(10,2) formula==dp",
+   "a": 43,
+   "b": 43,
+   "ok": true
+  },
+  {
+   "name": "A(10,2) formula==brute",
+   "a": 43,
+   "b": 43,
+   "ok": true
+  },
+  {
+   "name": "A(10,3) formula==dp",
+   "a": 98,
+   "b": 98,
+   "ok": true
+  },
+  {
+   "name": "A(10,3) formula==brute",
+   "a": 98,
+   "b": 98,
+   "ok": true
+  },
+  {
+   "name": "A(10,4) formula==dp",
+   "a": 120,
+   "b": 120,
+   "ok": true
+  },
+  {
+   "name": "A(10,4) formula==brute",
+   "a": 120,
+   "b": 120,
+   "ok": true
+  },
+  {
+   "name": "A(10,5) formula==dp",
+   "a": 70,
+   "b": 70,
+   "ok": true
+  },
+  {
+   "name": "A(10,5) formula==brute",
+   "a": 70,
+   "b": 70,
+   "ok": true
+  },
+  {
+   "name": "A(10,6) formula==dp",
+   "a": 13,
+   "b": 13,
+   "ok": true
+  },
+  {
+   "name": "A(10,6) formula==brute",
+   "a": 13,
+   "b": 13,
+   "ok": true
+  },
+  {
+   "name": "A(10,7) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(10,7) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(10,8) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(10,8) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(10,9) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(10,9) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(10,10) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(10,10) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(11,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(11,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(11,1) formula==dp",
+   "a": 11,
+   "b": 11,
+   "ok": true
+  },
+  {
+   "name": "A(11,1) formula==brute",
+   "a": 11,
+   "b": 11,
+   "ok": true
+  },
+  {
+   "name": "A(11,2) formula==dp",
+   "a": 53,
+   "b": 53,
+   "ok": true
+  },
+  {
+   "name": "A(11,2) formula==brute",
+   "a": 53,
+   "b": 53,
+   "ok": true
+  },
+  {
+   "name": "A(11,3) formula==dp",
+   "a": 140,
+   "b": 140,
+   "ok": true
+  },
+  {
+   "name": "A(11,3) formula==brute",
+   "a": 140,
+   "b": 140,
+   "ok": true
+  },
+  {
+   "name": "A(11,4) formula==dp",
+   "a": 211,
+   "b": 211,
+   "ok": true
+  },
+  {
+   "name": "A(11,4) formula==brute",
+   "a": 211,
+   "b": 211,
+   "ok": true
+  },
+  {
+   "name": "A(11,5) formula==dp",
+   "a": 171,
+   "b": 171,
+   "ok": true
+  },
+  {
+   "name": "A(11,5) formula==brute",
+   "a": 171,
+   "b": 171,
+   "ok": true
+  },
+  {
+   "name": "A(11,6) formula==dp",
+   "a": 61,
+   "b": 61,
+   "ok": true
+  },
+  {
+   "name": "A(11,6) formula==brute",
+   "a": 61,
+   "b": 61,
+   "ok": true
+  },
+  {
+   "name": "A(11,7) formula==dp",
+   "a": 5,
+   "b": 5,
+   "ok": true
+  },
+  {
+   "name": "A(11,7) formula==brute",
+   "a": 5,
+   "b": 5,
+   "ok": true
+  },
+  {
+   "name": "A(11,8) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(11,8) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(11,9) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(11,9) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(11,10) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(11,10) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(11,11) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(11,11) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(12,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(12,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(12,1) formula==dp",
+   "a": 12,
+   "b": 12,
+   "ok": true
+  },
+  {
+   "name": "A(12,1) formula==brute",
+   "a": 12,
+   "b": 12,
+   "ok": true
+  },
+  {
+   "name": "A(12,2) formula==dp",
+   "a": 64,
+   "b": 64,
+   "ok": true
+  },
+  {
+   "name": "A(12,2) formula==brute",
+   "a": 64,
+   "b": 64,
+   "ok": true
+  },
+  {
+   "name": "A(12,3) formula==dp",
+   "a": 192,
+   "b": 192,
+   "ok": true
+  },
+  {
+   "name": "A(12,3) formula==brute",
+   "a": 192,
+   "b": 192,
+   "ok": true
+  },
+  {
+   "name": "A(12,4) formula==dp",
+   "a": 343,
+   "b": 343,
+   "ok": true
+  },
+  {
+   "name": "A(12,4) formula==brute",
+   "a": 343,
+   "b": 343,
+   "ok": true
+  },
+  {
+   "name": "A(12,5) formula==dp",
+   "a": 356,
+   "b": 356,
+   "ok": true
+  },
+  {
+   "name": "A(12,5) formula==brute",
+   "a": 356,
+   "b": 356,
+   "ok": true
+  },
+  {
+   "name": "A(12,6) formula==dp",
+   "a": 192,
+   "b": 192,
+   "ok": true
+  },
+  {
+   "name": "A(12,6) formula==brute",
+   "a": 192,
+   "b": 192,
+   "ok": true
+  },
+  {
+   "name": "A(12,7) formula==dp",
+   "a": 40,
+   "b": 40,
+   "ok": true
+  },
+  {
+   "name": "A(12,7) formula==brute",
+   "a": 40,
+   "b": 40,
+   "ok": true
+  },
+  {
+   "name": "A(12,8) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(12,8) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(12,9) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(12,9) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(12,10) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(12,10) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(12,11) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(12,11) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(12,12) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(12,12) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(13,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(13,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(13,1) formula==dp",
+   "a": 13,
+   "b": 13,
+   "ok": true
+  },
+  {
+   "name": "A(13,1) formula==brute",
+   "a": 13,
+   "b": 13,
+   "ok": true
+  },
+  {
+   "name": "A(13,2) formula==dp",
+   "a": 76,
+   "b": 76,
+   "ok": true
+  },
+  {
+   "name": "A(13,2) formula==brute",
+   "a": 76,
+   "b": 76,
+   "ok": true
+  },
+  {
+   "name": "A(13,3) formula==dp",
+   "a": 255,
+   "b": 255,
+   "ok": true
+  },
+  {
+   "name": "A(13,3) formula==brute",
+   "a": 255,
+   "b": 255,
+   "ok": true
+  },
+  {
+   "name": "A(13,4) formula==dp",
+   "a": 526,
+   "b": 526,
+   "ok": true
+  },
+  {
+   "name": "A(13,4) formula==brute",
+   "a": 526,
+   "b": 526,
+   "ok": true
+  },
+  {
+   "name": "A(13,5) formula==dp",
+   "a": 665,
+   "b": 665,
+   "ok": true
+  },
+  {
+   "name": "A(13,5) formula==brute",
+   "a": 665,
+   "b": 665,
+   "ok": true
+  },
+  {
+   "name": "A(13,6) formula==dp",
+   "a": 483,
+   "b": 483,
+   "ok": true
+  },
+  {
+   "name": "A(13,6) formula==brute",
+   "a": 483,
+   "b": 483,
+   "ok": true
+  },
+  {
+   "name": "A(13,7) formula==dp",
+   "a": 171,
+   "b": 171,
+   "ok": true
+  },
+  {
+   "name": "A(13,7) formula==brute",
+   "a": 171,
+   "b": 171,
+   "ok": true
+  },
+  {
+   "name": "A(13,8) formula==dp",
+   "a": 19,
+   "b": 19,
+   "ok": true
+  },
+  {
+   "name": "A(13,8) formula==brute",
+   "a": 19,
+   "b": 19,
+   "ok": true
+  },
+  {
+   "name": "A(13,9) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(13,9) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(13,10) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(13,10) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(13,11) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(13,11) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(13,12) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(13,12) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(14,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(14,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(14,1) formula==dp",
+   "a": 14,
+   "b": 14,
+   "ok": true
+  },
+  {
+   "name": "A(14,1) formula==brute",
+   "a": 14,
+   "b": 14,
+   "ok": true
+  },
+  {
+   "name": "A(14,2) formula==dp",
+   "a": 89,
+   "b": 89,
+   "ok": true
+  },
+  {
+   "name": "A(14,2) formula==brute",
+   "a": 89,
+   "b": 89,
+   "ok": true
+  },
+  {
+   "name": "A(14,3) formula==dp",
+   "a": 330,
+   "b": 330,
+   "ok": true
+  },
+  {
+   "name": "A(14,3) formula==brute",
+   "a": 330,
+   "b": 330,
+   "ok": true
+  },
+  {
+   "name": "A(14,4) formula==dp",
+   "a": 771,
+   "b": 771,
+   "ok": true
+  },
+  {
+   "name": "A(14,4) formula==brute",
+   "a": 771,
+   "b": 771,
+   "ok": true
+  },
+  {
+   "name": "A(14,5) formula==dp",
+   "a": 1148,
+   "b": 1148,
+   "ok": true
+  },
+  {
+   "name": "A(14,5) formula==brute",
+   "a": 1148,
+   "b": 1148,
+   "ok": true
+  },
+  {
+   "name": "A(14,6) formula==dp",
+   "a": 1050,
+   "b": 1050,
+   "ok": true
+  },
+  {
+   "name": "A(14,6) formula==brute",
+   "a": 1050,
+   "b": 1050,
+   "ok": true
+  },
+  {
+   "name": "A(14,7) formula==dp",
+   "a": 534,
+   "b": 534,
+   "ok": true
+  },
+  {
+   "name": "A(14,7) formula==brute",
+   "a": 534,
+   "b": 534,
+   "ok": true
+  },
+  {
+   "name": "A(14,8) formula==dp",
+   "a": 120,
+   "b": 120,
+   "ok": true
+  },
+  {
+   "name": "A(14,8) formula==brute",
+   "a": 120,
+   "b": 120,
+   "ok": true
+  },
+  {
+   "name": "A(14,9) formula==dp",
+   "a": 6,
+   "b": 6,
+   "ok": true
+  },
+  {
+   "name": "A(14,9) formula==brute",
+   "a": 6,
+   "b": 6,
+   "ok": true
+  },
+  {
+   "name": "A(14,10) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(14,10) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(14,11) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(14,11) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(14,12) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(14,12) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(15,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(15,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(15,1) formula==dp",
+   "a": 15,
+   "b": 15,
+   "ok": true
+  },
+  {
+   "name": "A(15,1) formula==brute",
+   "a": 15,
+   "b": 15,
+   "ok": true
+  },
+  {
+   "name": "A(15,2) formula==dp",
+   "a": 103,
+   "b": 103,
+   "ok": true
+  },
+  {
+   "name": "A(15,2) formula==brute",
+   "a": 103,
+   "b": 103,
+   "ok": true
+  },
+  {
+   "name": "A(15,3) formula==dp",
+   "a": 418,
+   "b": 418,
+   "ok": true
+  },
+  {
+   "name": "A(15,3) formula==brute",
+   "a": 418,
+   "b": 418,
+   "ok": true
+  },
+  {
+   "name": "A(15,4) formula==dp",
+   "a": 1090,
+   "b": 1090,
+   "ok": true
+  },
+  {
+   "name": "A(15,4) formula==brute",
+   "a": 1090,
+   "b": 1090,
+   "ok": true
+  },
+  {
+   "name": "A(15,5) formula==dp",
+   "a": 1866,
+   "b": 1866,
+   "ok": true
+  },
+  {
+   "name": "A(15,5) formula==brute",
+   "a": 1866,
+   "b": 1866,
+   "ok": true
+  },
+  {
+   "name": "A(15,6) formula==dp",
+   "a": 2058,
+   "b": 2058,
+   "ok": true
+  },
+  {
+   "name": "A(15,6) formula==brute",
+   "a": 2058,
+   "b": 2058,
+   "ok": true
+  },
+  {
+   "name": "A(15,7) formula==dp",
+   "a": 1373,
+   "b": 1373,
+   "ok": true
+  },
+  {
+   "name": "A(15,7) formula==brute",
+   "a": 1373,
+   "b": 1373,
+   "ok": true
+  },
+  {
+   "name": "A(15,8) formula==dp",
+   "a": 483,
+   "b": 483,
+   "ok": true
+  },
+  {
+   "name": "A(15,8) formula==brute",
+   "a": 483,
+   "b": 483,
+   "ok": true
+  },
+  {
+   "name": "A(15,9) formula==dp",
+   "a": 65,
+   "b": 65,
+   "ok": true
+  },
+  {
+   "name": "A(15,9) formula==brute",
+   "a": 65,
+   "b": 65,
+   "ok": true
+  },
+  {
+   "name": "A(15,10) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(15,10) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(15,11) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(15,11) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(15,12) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(15,12) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(16,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(16,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(16,1) formula==dp",
+   "a": 16,
+   "b": 16,
+   "ok": true
+  },
+  {
+   "name": "A(16,1) formula==brute",
+   "a": 16,
+   "b": 16,
+   "ok": true
+  },
+  {
+   "name": "A(16,2) formula==dp",
+   "a": 118,
+   "b": 118,
+   "ok": true
+  },
+  {
+   "name": "A(16,2) formula==brute",
+   "a": 118,
+   "b": 118,
+   "ok": true
+  },
+  {
+   "name": "A(16,3) formula==dp",
+   "a": 520,
+   "b": 520,
+   "ok": true
+  },
+  {
+   "name": "A(16,3) formula==brute",
+   "a": 520,
+   "b": 520,
+   "ok": true
+  },
+  {
+   "name": "A(16,4) formula==dp",
+   "a": 1496,
+   "b": 1496,
+   "ok": true
+  },
+  {
+   "name": "A(16,4) formula==brute",
+   "a": 1496,
+   "b": 1496,
+   "ok": true
+  },
+  {
+   "name": "A(16,5) formula==dp",
+   "a": 2892,
+   "b": 2892,
+   "ok": true
+  },
+  {
+   "name": "A(16,5) formula==brute",
+   "a": 2892,
+   "b": 2892,
+   "ok": true
+  },
+  {
+   "name": "A(16,6) formula==dp",
+   "a": 3732,
+   "b": 3732,
+   "ok": true
+  },
+  {
+   "name": "A(16,6) formula==brute",
+   "a": 3732,
+   "b": 3732,
+   "ok": true
+  },
+  {
+   "name": "A(16,7) formula==dp",
+   "a": 3088,
+   "b": 3088,
+   "ok": true
+  },
+  {
+   "name": "A(16,7) formula==brute",
+   "a": 3088,
+   "b": 3088,
+   "ok": true
+  },
+  {
+   "name": "A(16,8) formula==dp",
+   "a": 1500,
+   "b": 1500,
+   "ok": true
+  },
+  {
+   "name": "A(16,8) formula==brute",
+   "a": 1500,
+   "b": 1500,
+   "ok": true
+  },
+  {
+   "name": "A(16,9) formula==dp",
+   "a": 356,
+   "b": 356,
+   "ok": true
+  },
+  {
+   "name": "A(16,9) formula==brute",
+   "a": 356,
+   "b": 356,
+   "ok": true
+  },
+  {
+   "name": "A(16,10) formula==dp",
+   "a": 26,
+   "b": 26,
+   "ok": true
+  },
+  {
+   "name": "A(16,10) formula==brute",
+   "a": 26,
+   "b": 26,
+   "ok": true
+  },
+  {
+   "name": "A(16,11) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(16,11) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(16,12) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(16,12) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(17,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(17,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(17,1) formula==dp",
+   "a": 17,
+   "b": 17,
+   "ok": true
+  },
+  {
+   "name": "A(17,1) formula==brute",
+   "a": 17,
+   "b": 17,
+   "ok": true
+  },
+  {
+   "name": "A(17,2) formula==dp",
+   "a": 134,
+   "b": 134,
+   "ok": true
+  },
+  {
+   "name": "A(17,2) formula==brute",
+   "a": 134,
+   "b": 134,
+   "ok": true
+  },
+  {
+   "name": "A(17,3) formula==dp",
+   "a": 637,
+   "b": 637,
+   "ok": true
+  },
+  {
+   "name": "A(17,3) formula==brute",
+   "a": 637,
+   "b": 637,
+   "ok": true
+  },
+  {
+   "name": "A(17,4) formula==dp",
+   "a": 2003,
+   "b": 2003,
+   "ok": true
+  },
+  {
+   "name": "A(17,4) formula==brute",
+   "a": 2003,
+   "b": 2003,
+   "ok": true
+  },
+  {
+   "name": "A(17,5) formula==dp",
+   "a": 4312,
+   "b": 4312,
+   "ok": true
+  },
+  {
+   "name": "A(17,5) formula==brute",
+   "a": 4312,
+   "b": 4312,
+   "ok": true
+  },
+  {
+   "name": "A(17,6) formula==dp",
+   "a": 6369,
+   "b": 6369,
+   "ok": true
+  },
+  {
+   "name": "A(17,6) formula==brute",
+   "a": 6369,
+   "b": 6369,
+   "ok": true
+  },
+  {
+   "name": "A(17,7) formula==dp",
+   "a": 6294,
+   "b": 6294,
+   "ok": true
+  },
+  {
+   "name": "A(17,7) formula==brute",
+   "a": 6294,
+   "b": 6294,
+   "ok": true
+  },
+  {
+   "name": "A(17,8) formula==dp",
+   "a": 3923,
+   "b": 3923,
+   "ok": true
+  },
+  {
+   "name": "A(17,8) formula==brute",
+   "a": 3923,
+   "b": 3923,
+   "ok": true
+  },
+  {
+   "name": "A(17,9) formula==dp",
+   "a": 1373,
+   "b": 1373,
+   "ok": true
+  },
+  {
+   "name": "A(17,9) formula==brute",
+   "a": 1373,
+   "b": 1373,
+   "ok": true
+  },
+  {
+   "name": "A(17,10) formula==dp",
+   "a": 211,
+   "b": 211,
+   "ok": true
+  },
+  {
+   "name": "A(17,10) formula==brute",
+   "a": 211,
+   "b": 211,
+   "ok": true
+  },
+  {
+   "name": "A(17,11) formula==dp",
+   "a": 7,
+   "b": 7,
+   "ok": true
+  },
+  {
+   "name": "A(17,11) formula==brute",
+   "a": 7,
+   "b": 7,
+   "ok": true
+  },
+  {
+   "name": "A(17,12) formula==dp",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(17,12) formula==brute",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "A(18,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(18,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(18,1) formula==dp",
+   "a": 18,
+   "b": 18,
+   "ok": true
+  },
+  {
+   "name": "A(18,1) formula==brute",
+   "a": 18,
+   "b": 18,
+   "ok": true
+  },
+  {
+   "name": "A(18,2) formula==dp",
+   "a": 151,
+   "b": 151,
+   "ok": true
+  },
+  {
+   "name": "A(18,2) formula==brute",
+   "a": 151,
+   "b": 151,
+   "ok": true
+  },
+  {
+   "name": "A(18,3) formula==dp",
+   "a": 770,
+   "b": 770,
+   "ok": true
+  },
+  {
+   "name": "A(18,3) formula==brute",
+   "a": 770,
+   "b": 770,
+   "ok": true
+  },
+  {
+   "name": "A(18,4) formula==dp",
+   "a": 2626,
+   "b": 2626,
+   "ok": true
+  },
+  {
+   "name": "A(18,4) formula==brute",
+   "a": 2626,
+   "b": 2626,
+   "ok": true
+  },
+  {
+   "name": "A(18,5) formula==dp",
+   "a": 6226,
+   "b": 6226,
+   "ok": true
+  },
+  {
+   "name": "A(18,5) formula==brute",
+   "a": 6226,
+   "b": 6226,
+   "ok": true
+  },
+  {
+   "name": "A(18,6) formula==dp",
+   "a": 10351,
+   "b": 10351,
+   "ok": true
+  },
+  {
+   "name": "A(18,6) formula==brute",
+   "a": 10351,
+   "b": 10351,
+   "ok": true
+  },
+  {
+   "name": "A(18,7) formula==dp",
+   "a": 11892,
+   "b": 11892,
+   "ok": true
+  },
+  {
+   "name": "A(18,7) formula==brute",
+   "a": 11892,
+   "b": 11892,
+   "ok": true
+  },
+  {
+   "name": "A(18,8) formula==dp",
+   "a": 9069,
+   "b": 9069,
+   "ok": true
+  },
+  {
+   "name": "A(18,8) formula==brute",
+   "a": 9069,
+   "b": 9069,
+   "ok": true
+  },
+  {
+   "name": "A(18,9) formula==dp",
+   "a": 4246,
+   "b": 4246,
+   "ok": true
+  },
+  {
+   "name": "A(18,9) formula==brute",
+   "a": 4246,
+   "b": 4246,
+   "ok": true
+  },
+  {
+   "name": "A(18,10) formula==dp",
+   "a": 1050,
+   "b": 1050,
+   "ok": true
+  },
+  {
+   "name": "A(18,10) formula==brute",
+   "a": 1050,
+   "b": 1050,
+   "ok": true
+  },
+  {
+   "name": "A(18,11) formula==dp",
+   "a": 98,
+   "b": 98,
+   "ok": true
+  },
+  {
+   "name": "A(18,11) formula==brute",
+   "a": 98,
+   "b": 98,
+   "ok": true
+  },
+  {
+   "name": "A(18,12) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(18,12) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(19,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(19,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(19,1) formula==dp",
+   "a": 19,
+   "b": 19,
+   "ok": true
+  },
+  {
+   "name": "A(19,1) formula==brute",
+   "a": 19,
+   "b": 19,
+   "ok": true
+  },
+  {
+   "name": "A(19,2) formula==dp",
+   "a": 169,
+   "b": 169,
+   "ok": true
+  },
+  {
+   "name": "A(19,2) formula==brute",
+   "a": 169,
+   "b": 169,
+   "ok": true
+  },
+  {
+   "name": "A(19,3) formula==dp",
+   "a": 920,
+   "b": 920,
+   "ok": true
+  },
+  {
+   "name": "A(19,3) formula==brute",
+   "a": 920,
+   "b": 920,
+   "ok": true
+  },
+  {
+   "name": "A(19,4) formula==dp",
+   "a": 3381,
+   "b": 3381,
+   "ok": true
+  },
+  {
+   "name": "A(19,4) formula==brute",
+   "a": 3381,
+   "b": 3381,
+   "ok": true
+  },
+  {
+   "name": "A(19,5) formula==dp",
+   "a": 8749,
+   "b": 8749,
+   "ok": true
+  },
+  {
+   "name": "A(19,5) formula==brute",
+   "a": 8749,
+   "b": 8749,
+   "ok": true
+  },
+  {
+   "name": "A(19,6) formula==dp",
+   "a": 16159,
+   "b": 16159,
+   "ok": true
+  },
+  {
+   "name": "A(19,6) formula==brute",
+   "a": 16159,
+   "b": 16159,
+   "ok": true
+  },
+  {
+   "name": "A(19,7) formula==dp",
+   "a": 21153,
+   "b": 21153,
+   "ok": true
+  },
+  {
+   "name": "A(19,7) formula==brute",
+   "a": 21153,
+   "b": 21153,
+   "ok": true
+  },
+  {
+   "name": "A(19,8) formula==dp",
+   "a": 19095,
+   "b": 19095,
+   "ok": true
+  },
+  {
+   "name": "A(19,8) formula==brute",
+   "a": 19095,
+   "b": 19095,
+   "ok": true
+  },
+  {
+   "name": "A(19,9) formula==dp",
+   "a": 11257,
+   "b": 11257,
+   "ok": true
+  },
+  {
+   "name": "A(19,9) formula==brute",
+   "a": 11257,
+   "b": 11257,
+   "ok": true
+  },
+  {
+   "name": "A(19,10) formula==dp",
+   "a": 3923,
+   "b": 3923,
+   "ok": true
+  },
+  {
+   "name": "A(19,10) formula==brute",
+   "a": 3923,
+   "b": 3923,
+   "ok": true
+  },
+  {
+   "name": "A(19,11) formula==dp",
+   "a": 665,
+   "b": 665,
+   "ok": true
+  },
+  {
+   "name": "A(19,11) formula==brute",
+   "a": 665,
+   "b": 665,
+   "ok": true
+  },
+  {
+   "name": "A(19,12) formula==dp",
+   "a": 34,
+   "b": 34,
+   "ok": true
+  },
+  {
+   "name": "A(19,12) formula==brute",
+   "a": 34,
+   "b": 34,
+   "ok": true
+  },
+  {
+   "name": "A(20,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(20,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(20,1) formula==dp",
+   "a": 20,
+   "b": 20,
+   "ok": true
+  },
+  {
+   "name": "A(20,1) formula==brute",
+   "a": 20,
+   "b": 20,
+   "ok": true
+  },
+  {
+   "name": "A(20,2) formula==dp",
+   "a": 188,
+   "b": 188,
+   "ok": true
+  },
+  {
+   "name": "A(20,2) formula==brute",
+   "a": 188,
+   "b": 188,
+   "ok": true
+  },
+  {
+   "name": "A(20,3) formula==dp",
+   "a": 1088,
+   "b": 1088,
+   "ok": true
+  },
+  {
+   "name": "A(20,3) formula==brute",
+   "a": 1088,
+   "b": 1088,
+   "ok": true
+  },
+  {
+   "name": "A(20,4) formula==dp",
+   "a": 4285,
+   "b": 4285,
+   "ok": true
+  },
+  {
+   "name": "A(20,4) formula==brute",
+   "a": 4285,
+   "b": 4285,
+   "ok": true
+  },
+  {
+   "name": "A(20,5) formula==dp",
+   "a": 12012,
+   "b": 12012,
+   "ok": true
+  },
+  {
+   "name": "A(20,5) formula==brute",
+   "a": 12012,
+   "b": 12012,
+   "ok": true
+  },
+  {
+   "name": "A(20,6) formula==dp",
+   "a": 24388,
+   "b": 24388,
+   "ok": true
+  },
+  {
+   "name": "A(20,6) formula==brute",
+   "a": 24388,
+   "b": 24388,
+   "ok": true
+  },
+  {
+   "name": "A(20,7) formula==dp",
+   "a": 35816,
+   "b": 35816,
+   "ok": true
+  },
+  {
+   "name": "A(20,7) formula==brute",
+   "a": 35816,
+   "b": 35816,
+   "ok": true
+  },
+  {
+   "name": "A(20,8) formula==dp",
+   "a": 37356,
+   "b": 37356,
+   "ok": true
+  },
+  {
+   "name": "A(20,8) formula==brute",
+   "a": 37356,
+   "b": 37356,
+   "ok": true
+  },
+  {
+   "name": "A(20,9) formula==dp",
+   "a": 26620,
+   "b": 26620,
+   "ok": true
+  },
+  {
+   "name": "A(20,9) formula==brute",
+   "a": 26620,
+   "b": 26620,
+   "ok": true
+  },
+  {
+   "name": "A(20,10) formula==dp",
+   "a": 12092,
+   "b": 12092,
+   "ok": true
+  },
+  {
+   "name": "A(20,10) formula==brute",
+   "a": 12092,
+   "b": 12092,
+   "ok": true
+  },
+  {
+   "name": "A(20,11) formula==dp",
+   "a": 3088,
+   "b": 3088,
+   "ok": true
+  },
+  {
+   "name": "A(20,11) formula==brute",
+   "a": 3088,
+   "b": 3088,
+   "ok": true
+  },
+  {
+   "name": "A(20,12) formula==dp",
+   "a": 343,
+   "b": 343,
+   "ok": true
+  },
+  {
+   "name": "A(20,12) formula==brute",
+   "a": 343,
+   "b": 343,
+   "ok": true
+  },
+  {
+   "name": "A(21,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(21,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(21,1) formula==dp",
+   "a": 21,
+   "b": 21,
+   "ok": true
+  },
+  {
+   "name": "A(21,1) formula==brute",
+   "a": 21,
+   "b": 21,
+   "ok": true
+  },
+  {
+   "name": "A(21,2) formula==dp",
+   "a": 208,
+   "b": 208,
+   "ok": true
+  },
+  {
+   "name": "A(21,2) formula==brute",
+   "a": 208,
+   "b": 208,
+   "ok": true
+  },
+  {
+   "name": "A(21,3) formula==dp",
+   "a": 1275,
+   "b": 1275,
+   "ok": true
+  },
+  {
+   "name": "A(21,3) formula==brute",
+   "a": 1275,
+   "b": 1275,
+   "ok": true
+  },
+  {
+   "name": "A(21,4) formula==dp",
+   "a": 5356,
+   "b": 5356,
+   "ok": true
+  },
+  {
+   "name": "A(21,4) formula==brute",
+   "a": 5356,
+   "b": 5356,
+   "ok": true
+  },
+  {
+   "name": "A(21,5) formula==dp",
+   "a": 16163,
+   "b": 16163,
+   "ok": true
+  },
+  {
+   "name": "A(21,5) formula==brute",
+   "a": 16163,
+   "b": 16163,
+   "ok": true
+  },
+  {
+   "name": "A(21,6) formula==dp",
+   "a": 35763,
+   "b": 35763,
+   "ok": true
+  },
+  {
+   "name": "A(21,6) formula==brute",
+   "a": 35763,
+   "b": 35763,
+   "ok": true
+  },
+  {
+   "name": "A(21,7) formula==dp",
+   "a": 58201,
+   "b": 58201,
+   "ok": true
+  },
+  {
+   "name": "A(21,7) formula==brute",
+   "a": 58201,
+   "b": 58201,
+   "ok": true
+  },
+  {
+   "name": "A(21,8) formula==dp",
+   "a": 68860,
+   "b": 68860,
+   "ok": true
+  },
+  {
+   "name": "A(21,8) formula==brute",
+   "a": 68860,
+   "b": 68860,
+   "ok": true
+  },
+  {
+   "name": "A(21,9) formula==dp",
+   "a": 57607,
+   "b": 57607,
+   "ok": true
+  },
+  {
+   "name": "A(21,9) formula==brute",
+   "a": 57607,
+   "b": 57607,
+   "ok": true
+  },
+  {
+   "name": "A(21,10) formula==dp",
+   "a": 32418,
+   "b": 32418,
+   "ok": true
+  },
+  {
+   "name": "A(21,10) formula==brute",
+   "a": 32418,
+   "b": 32418,
+   "ok": true
+  },
+  {
+   "name": "A(21,11) formula==dp",
+   "a": 11257,
+   "b": 11257,
+   "ok": true
+  },
+  {
+   "name": "A(21,11) formula==brute",
+   "a": 11257,
+   "b": 11257,
+   "ok": true
+  },
+  {
+   "name": "A(21,12) formula==dp",
+   "a": 2058,
+   "b": 2058,
+   "ok": true
+  },
+  {
+   "name": "A(21,12) formula==brute",
+   "a": 2058,
+   "b": 2058,
+   "ok": true
+  },
+  {
+   "name": "A(22,0) formula==dp",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(22,0) formula==brute",
+   "a": 1,
+   "b": 1,
+   "ok": true
+  },
+  {
+   "name": "A(22,1) formula==dp",
+   "a": 22,
+   "b": 22,
+   "ok": true
+  },
+  {
+   "name": "A(22,1) formula==brute",
+   "a": 22,
+   "b": 22,
+   "ok": true
+  },
+  {
+   "name": "A(22,2) formula==dp",
+   "a": 229,
+   "b": 229,
+   "ok": true
+  },
+  {
+   "name": "A(22,2) formula==brute",
+   "a": 229,
+   "b": 229,
+   "ok": true
+  },
+  {
+   "name": "A(22,3) formula==dp",
+   "a": 1482,
+   "b": 1482,
+   "ok": true
+  },
+  {
+   "name": "A(22,3) formula==brute",
+   "a": 1482,
+   "b": 1482,
+   "ok": true
+  },
+  {
+   "name": "A(22,4) formula==dp",
+   "a": 6613,
+   "b": 6613,
+   "ok": true
+  },
+  {
+   "name": "A(22,4) formula==brute",
+   "a": 6613,
+   "b": 6613,
+   "ok": true
+  },
+  {
+   "name": "A(22,5) formula==dp",
+   "a": 21368,
+   "b": 21368,
+   "ok": true
+  },
+  {
+   "name": "A(22,5) formula==brute",
+   "a": 21368,
+   "b": 21368,
+   "ok": true
+  },
+  {
+   "name": "A(22,6) formula==dp",
+   "a": 51156,
+   "b": 51156,
+   "ok": true
+  },
+  {
+   "name": "A(22,6) formula==brute",
+   "a": 51156,
+   "b": 51156,
+   "ok": true
+  },
+  {
+   "name": "A(22,7) formula==dp",
+   "a": 91338,
+   "b": 91338,
+   "ok": true
+  },
+  {
+   "name": "A(22,7) formula==brute",
+   "a": 91338,
+   "b": 91338,
+   "ok": true
+  },
+  {
+   "name": "A(22,8) formula==dp",
+   "a": 120835,
+   "b": 120835,
+   "ok": true
+  },
+  {
+   "name": "A(22,8) formula==brute",
+   "a": 120835,
+   "b": 120835,
+   "ok": true
+  },
+  {
+   "name": "A(22,9) formula==dp",
+   "a": 116116,
+   "b": 116116,
+   "ok": true
+  },
+  {
+   "name": "A(22,9) formula==brute",
+   "a": 116116,
+   "b": 116116,
+   "ok": true
+  },
+  {
+   "name": "A(22,10) formula==dp",
+   "a": 78133,
+   "b": 78133,
+   "ok": true
+  },
+  {
+   "name": "A(22,10) formula==brute",
+   "a": 78133,
+   "b": 78133,
+   "ok": true
+  },
+  {
+   "name": "A(22,11) formula==dp",
+   "a": 34606,
+   "b": 34606,
+   "ok": true
+  },
+  {
+   "name": "A(22,11) formula==brute",
+   "a": 34606,
+   "b": 34606,
+   "ok": true
+  },
+  {
+   "name": "A(22,12) formula==dp",
+   "a": 9069,
+   "b": 9069,
+   "ok": true
+  },
+  {
+   "name": "A(22,12) formula==brute",
+   "a": 9069,
+   "b": 9069,
+   "ok": true
+  },
+  {
+   "name": "m=8 kDef=4 perRow",
+   "a": [
+    1,
+    13,
+    13,
+    1
+   ],
+   "b": [
+    1,
+    13,
+    13,
+    1
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=8 kDef=5 perRow",
+   "a": [
+    0,
+    2,
+    2,
+    0
+   ],
+   "b": [
+    0,
+    2,
+    2,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=8 kDef=6 perRow",
+   "a": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=8 kDef=7 perRow",
+   "a": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=9 kDef=4 perRow",
+   "a": [
+    8,
+    30,
+    30,
+    8
+   ],
+   "b": [
+    8,
+    30,
+    30,
+    8
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=9 kDef=5 perRow",
+   "a": [
+    0,
+    9,
+    9,
+    0
+   ],
+   "b": [
+    0,
+    9,
+    9,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=9 kDef=6 perRow",
+   "a": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "b": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=9 kDef=7 perRow",
+   "a": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=10 kDef=4 perRow",
+   "a": [
+    26,
+    69,
+    69,
+    26
+   ],
+   "b": [
+    26,
+    69,
+    69,
+    26
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=10 kDef=5 perRow",
+   "a": [
+    4,
+    28,
+    28,
+    4
+   ],
+   "b": [
+    4,
+    28,
+    28,
+    4
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=10 kDef=6 perRow",
+   "a": [
+    0,
+    4,
+    4,
+    0
+   ],
+   "b": [
+    0,
+    4,
+    4,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=10 kDef=7 perRow",
+   "a": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=11 kDef=4 perRow",
+   "a": [
+    61,
+    136,
+    136,
+    61
+   ],
+   "b": [
+    61,
+    136,
+    136,
+    61
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=11 kDef=5 perRow",
+   "a": [
+    22,
+    80,
+    80,
+    22
+   ],
+   "b": [
+    22,
+    80,
+    80,
+    22
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=11 kDef=6 perRow",
+   "a": [
+    1,
+    16,
+    16,
+    1
+   ],
+   "b": [
+    1,
+    16,
+    16,
+    1
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=11 kDef=7 perRow",
+   "a": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=12 kDef=4 perRow",
+   "a": [
+    120,
+    240,
+    240,
+    120
+   ],
+   "b": [
+    120,
+    240,
+    240,
+    120
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=12 kDef=5 perRow",
+   "a": [
+    70,
+    192,
+    192,
+    70
+   ],
+   "b": [
+    70,
+    192,
+    192,
+    70
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=12 kDef=6 perRow",
+   "a": [
+    13,
+    64,
+    64,
+    13
+   ],
+   "b": [
+    13,
+    64,
+    64,
+    13
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=12 kDef=7 perRow",
+   "a": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "b": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=13 kDef=4 perRow",
+   "a": [
+    211,
+    392,
+    392,
+    211
+   ],
+   "b": [
+    211,
+    392,
+    392,
+    211
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=13 kDef=5 perRow",
+   "a": [
+    171,
+    408,
+    408,
+    171
+   ],
+   "b": [
+    171,
+    408,
+    408,
+    171
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=13 kDef=6 perRow",
+   "a": [
+    61,
+    224,
+    224,
+    61
+   ],
+   "b": [
+    61,
+    224,
+    224,
+    61
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=13 kDef=7 perRow",
+   "a": [
+    5,
+    48,
+    48,
+    5
+   ],
+   "b": [
+    5,
+    48,
+    48,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=14 kDef=4 perRow",
+   "a": [
+    343,
+    602,
+    602,
+    343
+   ],
+   "b": [
+    343,
+    602,
+    602,
+    343
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=14 kDef=5 perRow",
+   "a": [
+    356,
+    768,
+    768,
+    356
+   ],
+   "b": [
+    356,
+    768,
+    768,
+    356
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=14 kDef=6 perRow",
+   "a": [
+    192,
+    577,
+    577,
+    192
+   ],
+   "b": [
+    192,
+    577,
+    577,
+    192
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=14 kDef=7 perRow",
+   "a": [
+    40,
+    228,
+    228,
+    40
+   ],
+   "b": [
+    40,
+    228,
+    228,
+    40
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=15 kDef=4 perRow",
+   "a": [
+    526,
+    882,
+    882,
+    526
+   ],
+   "b": [
+    526,
+    882,
+    882,
+    526
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=15 kDef=5 perRow",
+   "a": [
+    665,
+    1329,
+    1329,
+    665
+   ],
+   "b": [
+    665,
+    1329,
+    1329,
+    665
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=15 kDef=6 perRow",
+   "a": [
+    483,
+    1259,
+    1259,
+    483
+   ],
+   "b": [
+    483,
+    1259,
+    1259,
+    483
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=15 kDef=7 perRow",
+   "a": [
+    171,
+    711,
+    711,
+    171
+   ],
+   "b": [
+    171,
+    711,
+    711,
+    171
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=16 kDef=4 perRow",
+   "a": [
+    771,
+    1244,
+    1244,
+    771
+   ],
+   "b": [
+    771,
+    1244,
+    1244,
+    771
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=16 kDef=5 perRow",
+   "a": [
+    1148,
+    2150,
+    2150,
+    1148
+   ],
+   "b": [
+    1148,
+    2150,
+    2150,
+    1148
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=16 kDef=6 perRow",
+   "a": [
+    1050,
+    2420,
+    2420,
+    1050
+   ],
+   "b": [
+    1050,
+    2420,
+    2420,
+    1050
+   ],
+   "ok": true
+  },
+  {
+   "name": "m=16 kDef=7 perRow",
+   "a": [
+    534,
+    1704,
+    1704,
+    534
+   ],
+   "b": [
+    534,
+    1704,
+    1704,
+    534
+   ],
+   "ok": true
+  },
+  {
+   "name": "below_mu m=8|E|=8 recorded",
+   "a": 4,
+   "b": 4,
+   "ok": true
+  },
+  {
+   "name": "below_mu m=8|E|=8 formula==recorded",
+   "a": 4,
+   "b": 4,
+   "ok": true
+  },
+  {
+   "name": "below_mu m=9|E|=11 recorded",
+   "a": 18,
+   "b": 18,
+   "ok": true
+  },
+  {
+   "name": "below_mu m=9|E|=11 formula==recorded",
+   "a": 18,
+   "b": 18,
+   "ok": true
+  },
+  {
+   "name": "below_mu m=9|E|=12 recorded",
+   "a": 2,
+   "b": 2,
+   "ok": true
+  },
+  {
+   "name": "below_mu m=9|E|=12 formula==recorded",
+   "a": 2,
+   "b": 2,
+   "ok": true
+  },
+  {
+   "name": "below_mu m=10|E|=14 recorded",
+   "a": 64,
+   "b": 64,
+   "ok": true
+  },
+  {
+   "name": "below_mu m=10|E|=14 formula==recorded",
+   "a": 64,
+   "b": 64,
+   "ok": true
+  },
+  {
+   "name": "below_mu m=10|E|=15 recorded",
+   "a": 8,
+   "b": 8,
+   "ok": true
+  },
+  {
+   "name": "below_mu m=10|E|=15 formula==recorded",
+   "a": 8,
+   "b": 8,
+   "ok": true
+  },
+  {
+   "name": "below_mu m=10|E|=16 recorded",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "below_mu m=10|E|=16 formula==recorded",
+   "a": 0,
+   "b": 0,
+   "ok": true
+  },
+  {
+   "name": "pc m=8 filter symmetric",
+   "a": true,
+   "b": true,
+   "ok": true
+  },
+  {
+   "name": "pc m=8 leaves >= filter",
+   "a": true,
+   "b": true,
+   "ok": true
+  },
+  {
+   "name": "pc m=9 filter symmetric",
+   "a": true,
+   "b": true,
+   "ok": true
+  },
+  {
+   "name": "pc m=9 leaves >= filter",
+   "a": true,
+   "b": true,
+   "ok": true
+  },
+  {
+   "name": "pc m=10 filter symmetric",
+   "a": true,
+   "b": true,
+   "ok": true
+  },
+  {
+   "name": "pc m=10 leaves >= filter",
+   "a": true,
+   "b": true,
+   "ok": true
+  }
+ ],
+ "failures": 0,
+ "finished": "2026-12-05T22:09:30.925Z"
+}
