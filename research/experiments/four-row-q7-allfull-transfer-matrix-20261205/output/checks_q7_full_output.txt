@@ -1,0 +1,128 @@
+=== checks ===
+PASS [0] published m=7
+PASS [0] published m=8
+PASS [0] published m=9
+PASS [0] published m=10
+PASS [0] published m=11
+PASS [0] published m=12
+PASS [0] published m=13
+PASS [0] published m=14
+PASS [0] published m=15
+PASS [0] published m=16
+PASS [0] published m=17
+PASS [0] published m=18
+PASS [0] published m=19
+PASS [1] python-dp m=7
+PASS [1] python-dp m=8
+PASS [1] python-dp m=9
+PASS [1] python-dp m=10
+PASS [1] python-dp m=11
+PASS [1] python-dp m=12
+PASS [1] brute m=7
+PASS [1] brute m=8
+PASS [2] README T m=20
+PASS [2] README T-S1 m=20
+PASS [2] README T m=21
+PASS [2] README T-S1 m=21
+PASS [2] README T m=22
+PASS [2] README T-S1 m=22
+PASS [2] README T m=23
+PASS [2] README T-S1 m=23
+PASS [2] README T m=24
+PASS [2] README T-S1 m=24
+PASS [2] README T m=25
+PASS [2] README T-S1 m=25
+PASS [2] README m=19 T-S1
+PASS [2] README m=19 upper
+PASS [2] README V1 m=7
+PASS [2] README V1 m=8
+PASS [2] README V1 m=9
+PASS [3] s1 identity m=7
+PASS [3] s1 identity m=8
+PASS [3] s1 identity m=9
+PASS [3] s1 identity m=10
+PASS [3] s1 identity m=11
+PASS [3] s1 identity m=12
+PASS [3] s1 identity m=13
+PASS [3] s1 identity m=14
+PASS [3] s1 identity m=15
+PASS [3] s1 identity m=16
+PASS [3] s1 identity m=17
+PASS [3] s1 identity m=18
+PASS [3] s1 identity m=19
+PASS [3] s1 identity m=20
+PASS [3] s1 identity m=21
+PASS [3] s1 identity m=22
+PASS [3] s1 identity m=23
+PASS [3] s1 identity m=24
+PASS [3] s1 identity m=25
+PASS [3] s1 identity m=26
+PASS [3] s1 identity m=27
+PASS [3] s1 identity m=28
+PASS [3] s1 identity m=29
+PASS [3] s1 identity m=30
+PASS [4] sandwich m=20
+PASS [4] sandwich m=21
+PASS [4] sandwich m=22
+PASS [4] sandwich m=23
+PASS [4] sandwich m=24
+PASS [4] sandwich m=25
+PASS [4] sandwich m=26
+PASS [4] sandwich m=27
+PASS [4] sandwich m=28
+PASS [4] sandwich m=29
+PASS [4] sandwich m=30
+PASS [6] gap<bndratio m=20
+PASS [6] gap<bndratio m=21
+PASS [6] gap<bndratio m=22
+PASS [6] gap<bndratio m=23
+PASS [6] gap<bndratio m=24
+PASS [6] gap<bndratio m=25
+PASS [6] gap<bndratio m=26
+PASS [6] gap<bndratio m=27
+PASS [6] gap<bndratio m=28
+PASS [6] gap<bndratio m=29
+PASS [6] gap<bndratio m=30
+total=84 failures=0
+
+=== [5] adjacent ratios (obs vs first-order theory) ===
+m->m+1  observed      limit((m+1)/(m-5))^4  dev_obs     dev_pred(s1 diff)  obs/pred
+19->20  4.186804  4.164931  5.252e-03  5.199e-03  1.0102
+20->21  3.856072  3.841600  3.767e-03  3.739e-03  1.0075
+21->22  3.584269  3.574463  2.743e-03  2.728e-03  1.0056
+22->23  3.357332  3.350547  2.025e-03  2.017e-03  1.0042
+23->24  3.165279  3.160494  1.514e-03  1.509e-03  1.0032
+24->25  3.000838  2.997406  1.145e-03  1.142e-03  1.0024
+25->26  2.858599  2.856100  8.751e-04  8.734e-04  1.0019
+26->27  2.734457  2.732611  6.754e-04  6.744e-04  1.0015
+27->28  2.625245  2.623864  5.261e-04  5.255e-04  1.0012
+28->29  2.528483  2.527439  4.133e-04  4.130e-04  1.0009
+29->30  2.442205  2.441406  3.273e-04  3.271e-04  1.0007
+
+=== [6] gap = S_2 - S_3 + ... vs proved S_2 bound growth ===
+m   gap=N-(T-S1)            ratio      bnd_ratio   m^14       ratio/bnd
+20  161419850841197            2.3513  2.5506  2.0505  0.9218
+21  360925741958174            2.2359  2.4065  1.9799  0.9291
+22  769646701931211            2.1324  2.2860  1.9180  0.9328
+23  1573569488614694           2.0445  2.1838  1.8633  0.9362
+24  3098417091345971           1.9690  2.0961  1.8145  0.9394
+25  5897898607005622           1.9035  2.0202  1.7709  0.9422
+26  10888418290089003          1.8462  1.9538  1.7317  0.9449
+27  19550386314999684          1.7955  1.8953  1.6962  0.9473
+28  34223341745787209          1.7505  1.8434  1.6639  0.9496
+29  58531123393792286          1.7103  1.7971  1.6344  0.9517
+30  97984718349130547          1.6741  1.7554  1.6074  0.9536
+
+=== deficiency table (new cells) ===
+m   T=C(m,6)^4                    N(m,24)                        (T-N)/S1   S1/T
+20  2257018264373760000            2222301771651513197            0.9954  1.545e-02
+21  8670561364418236416            8569356468263375390            0.9964  1.171e-02
+22  30992599837999853361           30714878998663088697           0.9972  8.986e-03
+23  103842149055515582481          103120060700259644675          0.9978  6.969e-03
+24  328192471089036902656          326403755691337277502          0.9983  5.460e-03
+25  983726214648100000000          979484874614963833872          0.9986  4.318e-03
+26  2809620441656438410000         2799954769442672412619         0.9989  3.444e-03
+27  7677600882010784010000         7656356213096709009684         0.9991  2.770e-03
+28  20144984323702361760000        20099810749450951297209        0.9992  2.244e-03
+29  50915214916515200160000        50822039594920451452286        0.9994  1.831e-03
+30  124304723917273437890625       124117858919382052724297       0.9995  1.504e-03
