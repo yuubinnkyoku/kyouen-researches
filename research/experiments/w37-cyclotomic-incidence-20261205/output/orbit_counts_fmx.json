@@ -1,0 +1,305 @@
+{
+  "rank_N": 9,
+  "kernel_dim": 7,
+  "checks": {
+    "row_sums_all_8": true,
+    "col_sums_all_8": true,
+    "num_two_ovoids": 4,
+    "two_ovoids_partition_16_orbits": true,
+    "all_invariant_factors_are_1": true
+  },
+  "two_ovoid_orbit_sets": [
+    [
+      0,
+      5,
+      11,
+      14
+    ],
+    [
+      1,
+      3,
+      8,
+      15
+    ],
+    [
+      2,
+      4,
+      6,
+      12
+    ],
+    [
+      7,
+      9,
+      10,
+      13
+    ]
+  ],
+  "integer_solvability": {
+    "0": {
+      "rhs": 0,
+      "integer_solution_exists": true
+    },
+    "1": {
+      "rhs": 25,
+      "integer_solution_exists": true
+    },
+    "2": {
+      "rhs": 50,
+      "integer_solution_exists": true
+    },
+    "3": {
+      "rhs": 75,
+      "integer_solution_exists": true
+    },
+    "4": {
+      "rhs": 100,
+      "integer_solution_exists": true
+    },
+    "5": {
+      "rhs": 125,
+      "integer_solution_exists": true
+    },
+    "6": {
+      "rhs": 150,
+      "integer_solution_exists": true
+    },
+    "7": {
+      "rhs": 175,
+      "integer_solution_exists": true
+    },
+    "8": {
+      "rhs": 200,
+      "integer_solution_exists": true
+    }
+  },
+  "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "bounded_witnesses": {
+    "0": {
+      "solver_success": true,
+      "witness": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness_verified_exactly": true
+    },
+    "1": {
+      "solver_success": true,
+      "witness": [
+        9,
+        12,
+        1,
+        5,
+        1,
+        0,
+        0,
+        0,
+        7,
+        3,
+        1,
+        7,
+        0,
+        2,
+        2,
+        0
+      ],
+      "witness_verified_exactly": true
+    },
+    "2": {
+      "solver_success": true,
+      "witness": [
+        0,
+        25,
+        0,
+        25,
+        0,
+        0,
+        0,
+        0,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        25
+      ],
+      "witness_verified_exactly": true
+    },
+    "3": {
+      "solver_success": true,
+      "witness": [
+        25,
+        25,
+        6,
+        18,
+        0,
+        1,
+        15,
+        1,
+        7,
+        8,
+        0,
+        10,
+        9,
+        9,
+        16,
+        0
+      ],
+      "witness_verified_exactly": true
+    },
+    "4": {
+      "solver_success": true,
+      "witness": [
+        25,
+        0,
+        25,
+        0,
+        25,
+        25,
+        25,
+        0,
+        0,
+        0,
+        0,
+        25,
+        25,
+        0,
+        25,
+        0
+      ],
+      "witness_verified_exactly": true
+    },
+    "5": {
+      "solver_success": true,
+      "witness": [
+        25,
+        24,
+        11,
+        11,
+        18,
+        24,
+        18,
+        0,
+        13,
+        16,
+        3,
+        25,
+        25,
+        13,
+        24,
+        0
+      ],
+      "witness_verified_exactly": true
+    },
+    "6": {
+      "solver_success": true,
+      "witness": [
+        25,
+        25,
+        12,
+        25,
+        12,
+        25,
+        12,
+        13,
+        25,
+        13,
+        13,
+        25,
+        12,
+        13,
+        25,
+        25
+      ],
+      "witness_verified_exactly": true
+    },
+    "7": {
+      "solver_success": true,
+      "witness": [
+        21,
+        25,
+        19,
+        24,
+        24,
+        25,
+        16,
+        20,
+        25,
+        20,
+        17,
+        24,
+        21,
+        23,
+        22,
+        24
+      ],
+      "witness_verified_exactly": true
+    },
+    "8": {
+      "solver_success": true,
+      "witness": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "witness_verified_exactly": true
+    }
+  },
+  "diagonal_of_N": [
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "note": "(*) sum_j N[k][j] c_j = 25 m is an exact necessary condition on the count vector of an m-ovoid.  Integer infeasibility for some m proves no m-ovoid exists; feasibility proves nothing.  All nonzero invariant factors of N are 1, so N c = b is integrally solvable precisely when b lies in the real row space of N, and 1 does lie there because N * 1 = 8 * 1."
+}

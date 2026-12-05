@@ -1,0 +1,11 @@
+geometry: {'num_points': 400, 'num_lines': 400, 'points_per_line': 8, 'lines_per_point': 8, 'all_lines_totally_isotropic': True, 'perpendicular_pairs': 11200, 'perp_pairs_equal_400_times_C8_2': True, 'perp_pair_on_unique_line': True}
+rank(M) mod p = 225
+singer matrix: [[4, 5, 2, 3], [0, 0, 3, 6], [5, 1, 5, 3], [3, 3, 5, 6]]
+point orbit sizes: [25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25]
+line orbit sizes: [25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25]
+M is g-invariant: OK
+d=1: rank=9 dim=16 r_d=9.0 kernel=7
+d=5: rank=36 dim=64 r_d=9.0 kernel=28
+d=25: rank=180 dim=320 r_d=9.0 kernel=140
+sum of component ranks = 225  rank(M) = 225
+wrote output/cyclotomic_rank.json
