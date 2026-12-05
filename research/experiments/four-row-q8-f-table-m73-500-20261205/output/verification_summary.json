@@ -1,0 +1,22 @@
+{
+ "regression_m8_72": {
+  "checked": 65,
+  "mismatches": 0
+ },
+ "f73_cross_check_gdp": {
+  "F73_anchored_dfs": "7047838374182607563919621845900165131",
+  "F73_gdp_published_engine": "7047838374182607563919621845900165131",
+  "match": true
+ },
+ "census": {
+  "values_checked": 39,
+  "all_match": true,
+  "m_range": [
+   74,
+   200
+  ]
+ },
+ "determinism": "two independent full runs (pre/post per-depth patch) agree on F, N, P, T3, depth for all 181 values",
+ "n_formula": "N(m)=(m-3)+2(m-73) holds at all 181 values",
+ "max_ie_depth": 4
+}
