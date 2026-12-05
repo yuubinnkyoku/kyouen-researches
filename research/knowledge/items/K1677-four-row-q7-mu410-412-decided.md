@@ -1,11 +1,11 @@
 ---
 id: K1677
-title: "4×m・q=7 盤の極大安全配置の最小サイズ μ(4,10)=21・μ(4,11)=22・μ(4,12)=23 の決定 — 行下限なし全タプル構成のプロファイル別2固定行探索で Σ=18..20 / 18..21 / 18..22 の全 14 レベルを完全排除（59,651,258 ペア・unknown 0）。q=7 の μ 表は m=7..15 全確定"
+title: "4×m・q=7 盤の極大安全配置の最小サイズ μ(4,10)=21・μ(4,11)=22・μ(4,12)=23 の決定 — 行下限なし全タプル構成のプロファイル別2固定行探索で Σ=18..20 / 18..21 / 18..22 の全 14 レベルを完全排除（59,651,258 ペア・unknown 0）。q=7 の μ 表は m=7..15 全確定。追試(2026-12-05): μレベル全数センサス 12/16/20 件・D2 オービット分解で「witness 数は census ではない」限界を m=10..12 で閉鎖"
 kind: proposition
 date: 2026-12-04
 experiment: research/experiments/four-row-q7-mu410-412-decided-20261204/
 topics: [rectangles, maximal-safe, variants]
-aliases: [mu four-row q7 m10 m11 m12, 極大安全配置最小サイズ 4行q7 m=10..12, μ(4,10) μ(4,11) μ(4,12) q7]
+aliases: [mu four-row q7 m10 m11 m12, 極大安全配置最小サイズ 4行q7 m=10..12, μ(4,10) μ(4,11) μ(4,12) q7, μレベル センサス 4行q7]
 relations:
 - type: extends
   target: K1676
@@ -53,6 +53,27 @@ artifacts:
 - path: research/experiments/four-row-q7-mu410-412-decided-20261204/output/checksums.txt
   role: data
   note: "本体出力と searched ペア CSV（本体非同梱・決定的再生成可能）の md5"
+- path: research/experiments/four-row-q7-mu-level-census-20261205/README.md
+  role: proof
+  note: "追試(2026-12-05): μレベル全数センサスの主張・手法・検証スタック6項・再現コマンド・範囲と限界。本項の「witness 数は census ではない」限界を m=10..12 で閉鎖"
+- path: research/experiments/four-row-q7-mu-level-census-20261205/output/census_m10_s21.jsonl
+  role: data
+  note: "μ(4,10)=21 の μレベル極大安全配置全 12 件（D2 オービット 3 個×サイズ 4）"
+- path: research/experiments/four-row-q7-mu-level-census-20261205/output/census_m11_s22.jsonl
+  role: data
+  note: "μ(4,11)=22 の μレベル極大安全配置全 16 件（D2 オービット 4 個×サイズ 4）"
+- path: research/experiments/four-row-q7-mu-level-census-20261205/output/census_m12_s23.jsonl
+  role: data
+  note: "μ(4,12)=23 の μレベル極大安全配置全 20 件（D2 オービット 5 個×サイズ 4・K1177 witness を含む）"
+- path: research/experiments/four-row-q7-mu-level-census-20261205/scripts/search_mu7_census.js
+  role: verifier
+  note: "census モード追加版主探索器（全解列挙・placed マスク重複排除。fillAll/visit は solutions===null で先行実験の first-witness 意味に復元）"
+- path: research/experiments/four-row-q7-mu-level-census-20261205/scripts/census_stage2.py
+  role: verifier
+  note: "独立 Python 実装の拡張（fullperm: 全ペア掃引で Node センサスと解集合完全一致を判定・geom: カタログ不使用幾何検証・census: カタログ一致）"
+- path: research/experiments/four-row-q7-mu-level-census-20261205/output/checksums.txt
+  role: data
+  note: "センサス本体出力と searched ペア CSV（34ファイル・非同梱・決定的再生成可能）の md5"
 status: computed
 ---
 
@@ -84,6 +105,38 @@ status: computed
    全部分集合対を走査、**合計 59,651,258 ペア（m=10: 5,418,080・
    m=11: 15,710,694・m=12: 38,522,484）で全レベル unknown=0・
    witness 0**（μレベルを除く）。よって μ 未満の極大安全配置は存在しない。
+
+## 追試: μレベル全数センサス（2026-12-05）
+
+先行走査の限界「witness 数は census ではない」を閉じるため、μレベル
+（Σ=μ）の全 arrangement を witness 打ち切りなしで全走査した
+（`four-row-q7-mu-level-census-20261205` 実験）。
+
+**μレベル極大安全配置の総数**:
+
+| m | Σ=μ | センサス総数 | 公表 witness | D2 オービット数 | オービットサイズ |
+|---|-----|------------|--------------|-----------------|------------------|
+| 10 | 21 | **12** | 2 | 3 | 全 4 |
+| 11 | 22 | **16** | 2 | 4 | 全 4 |
+| 12 | 23 | **20** | 1 (K1177) | 5 | 全 4 |
+
+合計 5,807,592 ペア（m=10: 989,856・m=11: 1,890,504・m=12: 2,927,232）・
+全 arrangement unknown=0。公表 witness はすべてセンサス解集合に含まれる。
+
+**構造観察（有限観測 m=10..12・全称主張ではない）**:
+
+1. μレベル配置のプロファイルは必ず (6,6,m−7,6) 系（3 満杯行 + 内側 1 行が
+   m−7 石）。欠損行は常に内側行（row 1/2）。外側行欠損 arrangement の
+   witness は 0。
+2. μ = m + 11、センサス総数 = 4(m−7)、D2 オービット数 = m−7
+   （= 欠損行サイズ）。全オービットフルサイズ 4（対称配置なし・解集合は
+   D2 で閉）。
+
+検証: (i) 独立 Python 実装による**完全ペア空間再センサス**（全 34
+arrangement・5,807,592 ペア掃引）で解集合完全一致（20/20・10/10・4/4）、
+(ii) カタログ不使用 Fraction 幾何検証で全 48 件が安全+極大（48/48 PASS）、
+(iii) 決定性 4 回実行 byte-identical、(iv) 陽性対照（公表 witness ⊆
+センサス・controlW 48 件・controlK1177_10）。
 
 ## 根拠
 
@@ -124,9 +177,10 @@ status: computed
 
 - 計数定理 v(m)=18 による Σ ≤ 17 排除は出版済み証明の引用であり
   本項で再証明しない。この前提が崩れれば下界の開始点が変わる。
-- witness 数は census ではない: run モードは各 arrangement の最初の
-  witness で打ち切るため、μレベルの極大安全配置の総数はこれより
-  大きい可能性がある（m=10 Σ=21・m=11 Σ=22 は各 2 件のみ記録）。
+- ~~witness 数は census ではない~~ → **追試で閉鎖（m=10..12）**:
+  μレベルの極大安全配置の総数は 12・16・20 件と全数確定した
+  （2026-12-05 センサス・上記追試節）。m=7..9 の μレベルの総数は
+  依然として census でない（first-witness のみ）。
 - Stage 1 は系統サンプル（step=7/31）。ただし Stage 2 が quickfail
   通過全ペアを独立再探索しており分類の両側をカバーする。
 - witness の最小性は保証しない（上界は「このサイズの極大が実在する」
@@ -134,4 +188,7 @@ status: computed
 - 本項で q=7 の μ(4,m) は m≥7 全域で確定。4×m μ表の残る未確定は
   q=5 の m≥12 のみ（K1641）。q=5 移植には NEED=0 の円ブロック処理
   （5点円の存在）など新規論点がある。
+- センサスの構造観察（プロファイル (6,6,m−7,6) 系・μ=m+11・
+  オービット数=m−7）は m=10..12 の有限観測であり一般 m への全称主張では
+  ない。D2 より大きな同型性（平行移動・行順序を除く同値）は未分類。
 - μ は極大サイズ最小の量で勝敗・Grundy を含まない。11×11 との接続なし。
