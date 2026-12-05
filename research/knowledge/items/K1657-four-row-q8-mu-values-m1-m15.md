@@ -25,6 +25,9 @@ relations:
 - type: related
   target: K1654
   note: "3行版 μ(3,m) の q≥7 tail（3·min(m,q−1)）に対し、4行 q=8 は q=2w 境界で円違反が残るケース。μ(4,8..10)=25,26,27 の m+17 帯は 3行版にない構造"
+- type: related
+  target: K1718
+  note: "本項実験出力の deficientHist（|E| キー・Σ=4m−|E|）・witnessCountAtMax・family 内訳・dfs rowfilter 分割が、K1718 の仮定なし幾何直接センサス（E特徴づけ定理不使用・from-scratch カタログ・定義通りの安全/極大判定）と完全一致。μ..壁の全レベル表は K1718 で確定"
 artifacts:
 - path: research/experiments/four-row-q8-mu-minimal-maximal-20261204/README.md
   role: proof
@@ -103,6 +106,10 @@ status: computed
   （m=10 の |E|=14 排除は機械のみ。|E|=15,16 は手証明あり）。
   m=1..7 は証明+仮定なし全数列挙の双方。m≥16 は K0077（証明済み）に還元し、
   本項の独立再検証は m=15 まで。
-- m=8..10 のμ未満レベルのヒストグラムは未取得（μ値には影響なし）。
-- min(3m+3, m+17, 28) の m≥16 直接証明（K0077 不使用）は open。
+- m=8..10 のμ..壁レベルのヒストグラムは本実験出力に含まれる
+  （mu4m_q8_results_slim.json の deficientHist・キーは |E|=空きセル総数・
+  Σ=4m−|E| で読む。項目本文では μレベル witness 数のみ展開していた）。
+  μ未満レベルは定義より 0（dfs は m=8 |E|=8・m=9 |E|=11,12・
+  m=10 |E|=14..16 も走査済みで空）。全レベルの独立確定と
+  |E| キー解釈の確認は K1718（2026-12-05 追記）。- min(3m+3, m+17, 28) の m≥16 直接証明（K0077 不使用）は open。
 - μは極大サイズ最小の量で勝敗・Grundyを含まない（m≥11 の Grundy は K0077 の帰結としてのみ言及）。
