@@ -7,7 +7,8 @@
   "mu(4,13)": 12,
   "mu(4,14)": 12,
   "mu(4,15)": 13,
-  "mu(4,16)": 13
+  "mu(4,16)": 13,
+  "mu(4,17)": 14
  },
  "per_m": {
   "10": {
@@ -49,6 +50,12 @@
   "16": {
    "perms": 600,
    "pairs": 3664725,
+   "witness_records": 1,
+   "unknown": 0
+  },
+  "17": {
+   "perms": 611,
+   "pairs": 6244940,
    "witness_records": 1,
    "unknown": 0
   }
@@ -100,8 +107,8 @@
   "max_point_incidence_m20": 48
  },
  "verification": {
-  "geometric_witnesses": "23/23 PASS (m=10..16) + 11/11 K1501 upper PASS",
-  "controlW_python": "23/23 PASS + 11/11 K1501 upper PASS",
+  "geometric_witnesses": "24/24 PASS (m=10..17) + 11/11 K1501 upper PASS",
+  "controlW_python": "24/24 PASS + 11/11 K1501 upper PASS",
   "stage2_m12_s11_sample": {
    "perms": 4,
    "pairs": 1452,
@@ -115,9 +122,10 @@
    "witness_same_pair_same_rows": true,
    "verdict": "PASS"
   },
-  "determinism": "byte-identical rerun (m12 s11, 10 arrangements)"
+  "determinism": "byte-identical rerun (m12 s11, 10 arrangements)",
+  "pair_chunk_invariance": "PASS (m12 s11 perm3: 400+392 split reproduces full-run counts exactly)"
  },
- "open": "m=17..20 (K1501 upper: 15,15,15,16 stones; mu(4,17) likely 14)",
+ "open": "m=18..20 (K1501 upper: 15,15,16 stones; mu(4,18) in {14,15})",
  "witnesses_m15_m16": {
   "m15": {
    "sigma": 13,
@@ -180,6 +188,39 @@
      6,
      7,
      8
+    ]
+   ]
+  },
+  "m17": {
+   "sigma": 14,
+   "profile": [
+    2,
+    4,
+    4,
+    4
+   ],
+   "rows": [
+    [
+     0,
+     5
+    ],
+    [
+     3,
+     5,
+     12,
+     14
+    ],
+    [
+     5,
+     7,
+     10,
+     12
+    ],
+    [
+     6,
+     7,
+     8,
+     9
     ]
    ]
   }

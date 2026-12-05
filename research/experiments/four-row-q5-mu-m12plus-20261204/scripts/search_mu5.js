@@ -452,6 +452,8 @@ if (mode === 'run') {
   const capBig = BigInt(process.env.CAP_NODES || '20000000');
   const fillCapBig = parseInt(process.env.CAP_FILL || '2000000');
   const dumpPrefix = process.env.DUMP_SEARCHED || null;
+  const pairFrom = parseInt(process.env.PAIR_FROM || '0');
+  const pairTo = parseInt(process.env.PAIR_TO || '-1'); // -1 = no upper bound
   const dumpWitness = process.env.DUMP_WITNESS || null;
   const outPath = process.env.OUT || null;
   const t0 = Date.now();
@@ -470,8 +472,13 @@ if (mode === 'run') {
     let maxNodes = 0, sumNodes = 0n, maxFill = 0, sumFill = 0n, reachedFill = 0;
     let firstWitness = null;
     const searchedPairs = [];
+    const permPairs = A0.length * A1.length;
+    let pairIdx = -1;
     outer:
     for (let i = 0; i < A0.length; i++) for (let j = 0; j < A1.length; j++) {
+      pairIdx++;
+      if (pairIdx < pairFrom) continue;
+      if (pairTo >= 0 && pairIdx >= pairTo) break outer;
       pairs++;
       const res = searchPair([A0[i], A1[j]], cat, arr.targets, arr.completion, capBig, fillCapBig);
       if (res.status === 'quickfail') { quickfail++; continue; }
@@ -490,6 +497,7 @@ if (mode === 'run') {
     }
     if (dumpPrefix) fs.writeFileSync(`${dumpPrefix}_s${sigma}_p${pi}.csv`, searchedPairs.join('\n') + (searchedPairs.length ? '\n' : ''));
     const rec = { perm: pi, profile, fix: arr.fix, free: arr.free, targets: arr.targets, completion: arr.completion,
+      pairFrom, pairTo: pairTo < 0 ? permPairs : Math.min(pairTo, permPairs), permPairs, partial: pairFrom > 0 || (pairTo >= 0 && pairTo < permPairs),
       fixSizes: [profile[arr.fix[0]], profile[arr.fix[1]]], pairs, quickfail, searched, eliminated, unknown,
       witnesses, reachedFill, fill_stats: { max: maxFill, sum: Number(sumFill) },
       nodes_stats: { max: maxNodes, sum: Number(sumNodes) }, first_witness: firstWitness };
