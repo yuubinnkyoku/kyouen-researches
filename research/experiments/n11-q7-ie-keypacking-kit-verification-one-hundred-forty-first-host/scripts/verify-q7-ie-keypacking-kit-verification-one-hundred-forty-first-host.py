@@ -122,11 +122,6 @@ def load_jsonl(path):
     return recs
 
 
-def run_js(script, m, cwd=None):
-    return subprocess.run(["node", script, str(m)], cwd=cwd,
-                          capture_output=True, text=True)
-
-
 def main():
     if len(sys.argv) != 2:
         print("usage: verify-...py <repo_root>")
@@ -237,7 +232,7 @@ def main():
     fixed = orig / "scripts" / "orders_allfull.js"
     check("6.1 original experiment's published fixed script blob pin",
           blobsha(fixed) == "5b2b73fbfa8bd29650071a5a19efd494a0bad0b9")
-    r = run_js(str(fixed), 8)
+    r = subprocess.run(["node", str(fixed), "8"], capture_output=True, text=True)
     check("6.2 published fixed script exits nonzero (live, original dir)",
           r.returncode != 0, f"rc={r.returncode}")
     check("6.3 failure is ReferenceError: POW is not defined",
