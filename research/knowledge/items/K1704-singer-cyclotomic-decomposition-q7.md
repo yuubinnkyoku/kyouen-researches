@@ -61,9 +61,15 @@ artifacts:
 - path: research/experiments/w37-cyclotomic-incidence-20261205/output/validate_three_cover_fmx.json
   role: data
   note: "実在 3-cover の検証。150 本、被覆ヒストグラム {3:400}、直線軌道カウント [7,8,5,10,13,12,10,12,10,7,10,9,13,6,6,12]（16 個すべて 0 と 25 の間）、集約は全 16 点軌道で 75、aggregate_all_75 true"
-- path: research/experiments/w37-cyclotomic-verify-20261205/
-  role: verification
-  note: "独立検証（別実装、本文参照）。output/verify.json と output/comparison.json に 5 項目すべて PASS の記録。Bareiss による厳密階数と 175 本の整数ゼロベクトル検証、mod p 3 素数、SVD の三系統で rank 225。成分階数 9/36/180 を Q 上 exact に再計算。m=1 の証人を点レベル（全 400 直線で 1）でも確認"
+- path: research/experiments/w37-cyclotomic-verify-20261205/src/verify_w37.py
+  role: verifier
+  note: "独立検証の本体（別実装）。自前の GF(7)、PG(3,7) の全 2850 直線の総当たり列挙、Bareiss による厳密階数。本項のコードは一切 import しない"
+- path: research/experiments/w37-cyclotomic-verify-20261205/output/verify.json
+  role: data
+  note: "独立検証の結果。claim1 から claim5 まで全て PASS、geometry_hash 121c9e18。Bareiss と mod p 3 素数と SVD で rank 225、整数ゼロベクトル 175 本を厳密検証、成分次元 16/64/320 と制限階数 9/36/180 を Q 上 exact に再計算"
+- path: research/experiments/w37-cyclotomic-verify-20261205/output/witness_pointlevel.json
+  role: data
+  note: "m=1 と m=3 の軌道カウント証人を N を経由せず点レベルで検証した記録。全 400 直線で 1 および 3 になることを確認"
 scope: "q=7 の 1 つの Singer 部分群（位数 25）に関する exact な線形代数と、その軌道カウント緩和の整数可解性。2 つの非同値な symplectic 基底で同じ数値を確認したが、Singer 部分群は各基底で 1 個ずつ、独立検証を含めて 3 個を見ただけである。**Q9.1 は決定しない。**本項が示すのは (a) 175 次元核の指標別の位置と一様性、(b) 軌道カウント緩和が全ての m で整数解を持つこと、(c) その緩和が厳密に弱いこと（m=1 が feasible）であって、3-ovoid の非存在でも存在でもない。数え上げ・パラメータ・合同式・パリティ型の議論が無力であることの証明であり、非線形な議論の可能性は排除しない。"
 evidence: |
   幾何の検証（form_std と form_fmx の両方で同一）
