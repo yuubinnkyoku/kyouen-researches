@@ -87,6 +87,16 @@ cap on each, and `S` containing exactly one cap — is K1610 (9). What is new he
 is the closed-form size count `m = (α+β)(q+1)/2`, the `q ≡ 1 (mod 4)` condition,
 the stabiliser corollary, and the `q = 5` construction.
 
+## Prime `q` only
+
+`w37.py` does arithmetic modulo `q`, which is a field only when `q` is prime, so
+the computational checks cover `F_p` for `p = 3, 5, 7`. The theorem itself only
+needs `q` to be an odd prime power. A `q = 9` probe (which would give a second
+realised instance of the exception) was written and dropped: the builder's point
+count assertion fired with `821 != 820`, because `3` is not a unit modulo `9` and
+the normalisation silently produced the zero vector. Reaching `q = 9` needs a
+real `F_9`, and no `F_9` result is claimed here.
+
 The `q = 7` Singer census (`2^16` subsets) and the four-partition it reveals are
 reproductions of K1653/K1695/K1697, kept as calibrations: the implementation
 must reproduce `4 / 6 / 4` before its negative results are worth reading.

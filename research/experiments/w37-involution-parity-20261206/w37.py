@@ -113,17 +113,6 @@ def mat_inv(a, F):
     return [[x % q for x in row[n:]] for row in aug]
 
 
-def mat_order(m, F, limit=2000):
-    q, n = F.q, len(m)
-    ident = [[1 if i == j else 0 for j in range(n)] for i in range(n)]
-    cur = ident
-    for k in range(1, limit + 1):
-        cur = mat_mul(cur, m, q)
-        if cur == ident:
-            return k
-    return None
-
-
 class W3q:
     def __init__(self, q):
         self.q = q
