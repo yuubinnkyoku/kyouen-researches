@@ -1,0 +1,54 @@
+[0] input integrity: the 121st kit 4's five published files
+    are git-blob-sha1-exact at the repo root (5/5 pins); its
+    embedded PINS on the 120th kit 3's five published files
+    recount (5/5, loaded as a module, no transcription); the
+    120th kit 3's own 30-pin check (5 pins of the 119th kit
+    3's published files plus the 119th kit 3's 25 kit-file
+    pins) recounts exact (30/30); the published md5 and
+    line-count claims recount exactly (121st kit 4 script
+    f9a512e2... 279 lines, output 1f8d9000... 41 lines; 120th
+    kit 3 output dfff782d... 39 lines); its embedded RECOL4
+    window recounts structurally (22 commits, 22 dates, 0
+    raw-null entries, 88 paths, addsSum == stats.additions
+    22/22)
+[1] unchanged re-execution recount: this host re-executed the
+    published 121st kit 4 script UNCHANGED twice standalone
+    (~100 s per run on this host; both rc=0), and both
+    captures are byte-identical to its published output and
+    to each other; each run internally re-executes the 120th
+    kit 3 script, which re-executes the 119th kit 3 script
+    and the five window kit scripts (transitively the prereg
+    chain 112th-118th), so the window chain-audit content is
+    now FIFTH-host verified and the 121st kit 4 script has
+    four byte-identical executions across two hosts
+[2] prose-vs-data: the 121st kit 4's published prose claims
+    recount from its published bytes (its output md5
+    1f8d9000... / 41 lines claim; the 120th kit 3's output
+    md5 dfff782d... / 39 lines claim; the residual-risk
+    sentence about the (b77e442a, HEAD] window; the
+    FAILURES: 0 / deterministic shape), and the phrases its
+    script audits (PHRASES) are found in the 120th kit 3's
+    published bytes
+[3] negative controls: a tampered published-file pin, a
+    tampered re-execution capture byte, a tampered RECOL4
+    addsSum entry and a tampered md5 constant are all
+    detected; no-op replace guards
+
+FAILURES: 0
+
+Second-host verification of the 121st kit 4 stands: published
+bytes blob-exact at the current HEAD (5/5 own pins, 5/5
+embedded pins, 30/30 second-level pins recounted), its
+script re-executed byte-identically twice on this host (four
+byte-identical executions across two hosts; the window
+chain-audit content now fifth-host verified), every
+published prose claim recounted, the embedded RECOL4 window
+recounted structurally, and all negative controls fire.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits observation-instrument
+integrity and published path counts only; no measurement was made on this
+host.
