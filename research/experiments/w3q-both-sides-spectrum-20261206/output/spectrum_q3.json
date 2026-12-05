@@ -1,0 +1,168 @@
+{
+ "q": 3,
+ "n": 40,
+ "form": "<x,y> = x1*y2 - x2*y1 + x3*y4 - x4*y3",
+ "transvection_point_orbit": 40,
+ "transvection_line_orbit": 40,
+ "time_limit_s": 60.0,
+ "symmetry_break": true,
+ "results": {
+  "point_m1": {
+   "side": "point",
+   "m": 1,
+   "status": "infeasible",
+   "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "seconds": 0.1,
+   "fixed_first": true
+  },
+  "point_m2": {
+   "side": "point",
+   "m": 2,
+   "status": "optimal",
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "seconds": 0.0,
+   "fixed_first": true,
+   "witness_size": 20,
+   "histogram": {
+    "2": 40
+   },
+   "witness_ok": true,
+   "witness": [
+    0,
+    2,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    16,
+    20,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    31,
+    34,
+    36
+   ]
+  },
+  "point_m3": {
+   "side": "point",
+   "m": 3,
+   "status": "infeasible",
+   "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "seconds": 0.1,
+   "fixed_first": true
+  },
+  "line_m1": {
+   "side": "line",
+   "m": 1,
+   "status": "optimal",
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "seconds": 0.0,
+   "fixed_first": true,
+   "witness_size": 10,
+   "histogram": {
+    "1": 40
+   },
+   "witness_ok": true,
+   "witness": [
+    0,
+    5,
+    10,
+    15,
+    24,
+    26,
+    28,
+    33,
+    35,
+    37
+   ]
+  },
+  "line_m2": {
+   "side": "line",
+   "m": 2,
+   "status": "optimal",
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "seconds": 0.0,
+   "fixed_first": true,
+   "witness_size": 20,
+   "histogram": {
+    "2": 40
+   },
+   "witness_ok": true,
+   "witness": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    11,
+    13,
+    15,
+    16,
+    19,
+    22,
+    25,
+    26,
+    29,
+    30,
+    31,
+    35,
+    36,
+    37,
+    39
+   ]
+  },
+  "line_m3": {
+   "side": "line",
+   "m": 3,
+   "status": "optimal",
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "seconds": 0.0,
+   "fixed_first": true,
+   "witness_size": 30,
+   "histogram": {
+    "3": 40
+   },
+   "witness_ok": true,
+   "witness": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    7,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    17,
+    18,
+    20,
+    21,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    32,
+    33,
+    34,
+    36,
+    37,
+    38,
+    39
+   ]
+  }
+ },
+ "elapsed_s": 0.3
+}
