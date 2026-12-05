@@ -1,0 +1,111 @@
+=== n11 130th host kit 3 audit log (audit-only) ===
+Date: 2026-12-05. Host: 130th long-term-lane execution, third kit
+of the session (renumbered from 129th after a host-number
+collision with a parallel lane's commit 92db738d; the session's
+first kit was published as c5d78185, the second as a3a5f5da).
+Audit-only (no compiler toolchain, no git binary, direct network
+403, python3 only, GitHub via the connector API). No
+measurements; everything below is machine-verified arithmetic on
+published bytes only, plus one host-side live re-collection
+embedded before any kit run.
+
+--- Section A: scope and method ---
+Seventh-host verification of the 126th host kit 3 (commit
+45732d77, the 126th host's sixth-host verification of the 124th
+kit 4, the pagination-audit chain: the 118th k1 window audit's
+6-commit / 255-path re-collection set). The 126th kit 3 script
+had never been re-executed on a second host. All 33 pins were
+verified git-blob-sha1-exact before any check ran. All data is
+embedded in the kit script; no network is used at run time.
+
+--- Section B: mirror construction provenance ---
+The 33-file mirror = the 126th kit 3's five published files plus
+its 28 embedded pins (the 124th kit 4's five, the 121st kit 2's
+five, the 120th kit 1's five, the 119th kit 1's five, the 118th
+kit 1's five, and the 115th/116th/117th closeout outputs). The
+pin closure was extracted by fetching the 126th kit 3 script and
+reading its PINS constant (regex on the published bytes, re-read
+via importlib module load for the kit itself), no transcription.
+All 33 files were fetched fresh via get_file_contents and
+verified blob-exact before kit generation. The full pin list is
+published in the kit script.
+
+--- Section C: 126th kit 3 standalone re-executions ---
+The kit's embedded x2 re-execution (layer [2]) ran the 126th kit
+3 script twice inside each of the two kit runs (four embedded
+executions total): all exit 0, FAILURES: 0, and are
+byte-identical to the published output (md5
+36c2fb8b08c9d637d3468a91a42def39, 53 lines). No pre-kit
+standalone runs were performed for this kit on this host; the
+126th host's original five runs remain the first-host evidence.
+
+--- Section D: eighth live re-collection ---
+The 6 window commits were re-collected pagination-aware at the
+130th-host verification HEAD (main, 2026-12-05, 2ed841da at
+collection time) using the chain's procedure (get_commit
+detail="stats", page 1, 2, ..., stopping at a page with fewer
+than 30 files): 70f5d345 pages [30, 30, 30, 30, 30, 30, 2] (182
+files, the chain's largest multi-page commit), 0bb735da [30, 6]
+(36 files), d297d74d [30, 3] (33 files), and three single-page
+controls 4a3ae64b [1], e76848be [2], c158558e [1]. All 6 entries
+match the 126th kit 3's embedded RECOL7 exactly (page sizes,
+stats.additions: 1803, 107131, 3138, 1, 30, 6; complete file
+lists), and the raw-null set is identical (3 binary entries:
+research/experiments/w37-lineside-independent-20261205/outputs/
+A_q3.npy, A_q5.npy, A_q7.npy in 0bb735da, null -> 0 per the
+chain's disclosed convention). The collection was embedded as
+RECOL8 in the kit script before any kit run (the 126th kit 3's
+own embedded collection is RECOL7; this fresh collection is the
+eighth in the chain); the kit compares it machine-checked
+against the pinned 126th kit 3's RECOL7, which in turn matches
+the 124th kit 4's RECOL5 6/6 (embedded-chain consistency, no
+transcription). The sha list for the collection was re-extracted
+from the pinned 126th kit 3 module (not hand-copied), following
+the session's kit 2 sha-typo lesson.
+
+--- Section E: kit runs ---
+The kit script was run twice on this host: both runs exit 0 with
+FAILURES: 0 and are byte-identical (md5
+1e4dc770ca6c6737d345570623f3cff4, 63 lines), at ~8.4 s wall each
+(8345 ms and 8460 ms). The x2 re-execution of the 126th kit 3
+script is embedded: the whole cascade costs ~4 s per embedded run
+on this profile, far inside the 300 s bash cap.
+
+--- Section F: incidents (disclosed) ---
+- No generator bugs, no syntax failures and no kit FAILURES were
+  observed at any point for this kit. The placeholder-without-
+  quotes embedding pattern (established in the session's kit 2)
+  was reused for PINS/RECOL8/RAW_NULLS8 and passed ast.parse on
+  the first generation.
+- The session-level incidents (mid-session environment reset
+  during kit 2 work; one mistyped sha in the kit 2 live
+  re-collection) are documented in the kit 2 audit log and do
+  not affect this kit; the kit 3 mirror and collection were
+  built entirely after the reset.
+
+--- Provenance ---
+The 126th kit 3's five published files recount exactly (script
+md5 be73fc8630dc84c6a6c07751bc1e39f4 / 398 lines, output md5
+36c2fb8b08c9d637d3468a91a42def39 / 53 lines, README md5
+e853553f46e3d6c285812de613b18810 / 110 lines, audit-logs md5
+9de6717df74900a365463b67528bcaa5 / 99 lines, session log md5
+ee1b01d2822104d21343d6382f4b883f / 74 lines); its embedded
+claims recount exactly (28 pins, each also a 130th-host pin with
+the same sha; the 124th kit 4's published script md5
+d9dbd9135c26ee7913d2500687238fb2 / 364 lines and output md5
+129398272a9e78358b7b75066b26bb7a / 48 lines; 6 live entries with
+per-entry addsSum == stats.additions 6/6 over 255 paths; 3
+raw-null entries), all read from the pinned script module.
+
+FAILURES: 0 across all layers. Two consecutive kit runs
+byte-identical (deterministic; ~8.4 s per run; all data embedded,
+no network at run time).
+
+Script: connector-get-commit-pagination-audit-seventh-host-verification-one-hundred-thirtieth-host.py / md5 22e8115c33748129d1995266fc0731b6 / Output: second-host-verification.txt (63 lines) / md5 1e4dc770ca6c6737d345570623f3cff4
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits observation-instrument
+integrity and published path counts only; no measurement was made.
