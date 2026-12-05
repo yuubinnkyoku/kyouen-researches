@@ -227,6 +227,12 @@ arrangement・1,411,200 ペア完全掃引・解集合完全一致 10/10+4/4）�
 33,814/33,814・決定性 4 走 byte-identical・オービットの D2 閉性
 （全解集合で確認）。
 
-（μ+1 解全リストは `output/census_m10_s22.jsonl`（10,316 行）・
-`output/census_m11_s23.jsonl`（23,498 行）・オービット統計は
-`output/orbit_summary_mu1.json`。searched CSV は非同梱・md5 記録。）
+（μ+1 解全リスト: m=10 は `output/census_m10_s22.jsonl`（10,316 行・
+単一ファイル）。m=11 は 23,498 行 3.1MB が sandbox 転写経路の
+メモリ上限を超えるため **2 分割** `output/census_m11_s23_part1.jsonl`
+（行 1..11,749）+ `output/census_m11_s23_part2.jsonl`（行 11,750..23,498）
+で同梱。`cat census_m11_s23_part1.jsonl census_m11_s23_part2.jsonl >
+census_m11_s23.jsonl` で単一ファイルを再構成（md5
+d933fb7204848250399f2bc8148e0362）。両 part の git blob sha は
+fetch-back 照合済み。オービット統計は `output/orbit_summary_mu1.json`。
+searched CSV は非同梱・md5 記録。）

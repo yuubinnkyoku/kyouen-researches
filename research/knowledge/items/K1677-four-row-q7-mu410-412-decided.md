@@ -89,9 +89,9 @@ artifacts:
 - path: research/experiments/four-row-q7-mu-level-census-20261205/output/census_m10_s22.jsonl
   role: data
   note: "追試2(2026-12-05): μ+1 レベル（Σ=22）極大安全配置全 10,316 件（D2 オービット 2,599）"
-- path: research/experiments/four-row-q7-mu-level-census-20261205/output/census_m11_s23.jsonl
+- path: research/experiments/four-row-q7-mu-level-census-20261205/output/census_m11_s23_part1.jsonl
   role: data
-  note: "追試2(2026-12-05): μ+1 レベル（Σ=23）極大安全配置全 23,498 件（D2 オービット 5,880）"
+  note: "追試2(2026-12-05): μ+1 レベル（Σ=23）極大安全配置 23,498 件の前半 11,749 行（part2 と連結で全リスト・md5 d933fb7204848250399f2bc8148e0362）"
 status: computed
 ---
 
