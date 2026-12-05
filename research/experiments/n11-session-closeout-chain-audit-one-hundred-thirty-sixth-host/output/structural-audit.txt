@@ -1,0 +1,42 @@
+[0] window shape: 9 commits in (b154f8d2, 055eb25e], collected live
+    via the connector (list_commits chain + get_commit per
+    commit, detail=stats, perPage=100 single page per commit)
+[1] arithmetic: addsSum == stats.additions 9/9 exact; 128
+    path-instances; raw window addsSum 9672; 0 raw-null file
+    entries; 0 commits with an absent stats.additions
+[2] timestamps: 8 of 8 transitions strictly increasing in
+    chain order (db91a11b 2026-12-05T17:16:59Z -> 055eb25e
+    18:13:17Z); no exception this window
+[3] kit isolation: the 5 kit commits (66ce4f04 + 3ba5e5cd the
+    134th kit 3 + its fixup, bfe5c166 135th k1, da9f22ea
+    135th k2, 055eb25e 136th k1) touch only their own
+    namespace or their own session log, and the 66ce4f04 +
+    3ba5e5cd pair jointly covers the namespace plus the log;
+    the non-kit commits db91a11b, 95f0d692, 55534277 touch 0
+    n11 paths; the merge b9811d5e is the documented exception
+    (32 n11 paths: 28 experiment files within previous-window
+    kit namespaces + 4 session logs of the same kits)
+[4] merge double-count fact: the merge b9811d5e's 71 files /
+    3977 additions are exactly the union of the 5 second-parent-
+    side commits of the previous window (9414eee0, 8c539521,
+    2e1cf9da, 7a0c8689, b154f8d2; 71/71 filenames equal in
+    both directions, 71/71 per-file additions equal); the
+    merge introduces zero new content; the branch point is
+    428e0941 (db91a11b's parent); the window's new-content
+    addsSum is 5695 and new-content path-instances 57
+[5] pagination: max files in one commit 71 (the merge
+    b9811d5e) > the 30-per-page default; collected 30+30+11
+    at perPage=30 (live-verified on this host); a naive
+    single-page default collection would miss 41 of 71 files
+[6] negative controls A-E all fire; no-op guards in place
+
+FAILURES: 0
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone
+root {60,27}, third move {100,108}, and every closure class
+(12643, 13758, 14103, 16513 included) are UNKNOWN at all
+times. No verdict is consumed, all rows are adoption-pending
+scratch, WIN/LOSS adjudication belongs to the chain owner,
+nodes/wall_s are df-pn bookkeeping. This kit audits
+session-chain integrity and published arithmetic only; no
+measurement was made.
