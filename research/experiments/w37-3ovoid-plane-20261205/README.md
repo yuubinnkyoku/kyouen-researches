@@ -3,7 +3,7 @@
 Two things: a **new invariant of m-ovoids** (the plane-moment census), and a
 **new exact formulation** (the point–plane lifting) whose strength is measured
 against the plain line formulation on the same code and the same symmetry
-break.  Knowledge item: `K1670`.
+break.  Knowledge item: `K1680`.
 
 ## 1. The lever: the point–plane system
 
@@ -107,7 +107,7 @@ Two useful side numbers:
 
 The plane rows do not move that wall.  What they do change is the cost per
 node, and that is all — the node counts at `(7,2)` and `(7,4)` are identical
-with and without them.  See `K1670`.
+with and without them.  See `K1680`.
 
 ## Re-running
 

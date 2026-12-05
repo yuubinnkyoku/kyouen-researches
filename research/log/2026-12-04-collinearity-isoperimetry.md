@@ -261,7 +261,7 @@ q=3,5,7 で F_p 上の消去により階数を計算し `(q²+1)(q+2)/2` と一�
 
 ## 第 7 弾：平面モーメント検閲と極性リフト（2026-12-05）
 
-`research/experiments/w37-3ovoid-plane-20261205/`、K1670。
+`research/experiments/w37-3ovoid-plane-20261205/`、K1680。
 
 ### 発想
 
