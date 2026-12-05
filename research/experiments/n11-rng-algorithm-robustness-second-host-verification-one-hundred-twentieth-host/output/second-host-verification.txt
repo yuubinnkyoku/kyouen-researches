@@ -1,0 +1,63 @@
+[0] input integrity: the 118th kit 6's five published files
+    (script, output, audit-logs, README, session log) and the
+    46 git blob sha1 entries its script embeds are
+    git-blob-sha1-exact at the repo root (51/51 pins; the 46
+    entries carry 43 unique blobs); the published script md5
+    21ab265a... (919 lines) and output md5 616bac18... (49
+    lines) also recount exactly
+[1] unchanged re-execution of the 118th kit 6 script x2,
+    launched as concurrent read-only subprocesses (every
+    cascade script is read-only; outputs captured via pipes,
+    so determinism is unaffected): both exit 0 and both runs
+    are byte-identical to the published output; each run
+    internally re-executes the 117th kit-6 script twice, so
+    the cascade re-runs the 116th kit-6 4 more times, the
+    115th 8 more, the 114th 16 more, the 113th 32 more and
+    the 112th kit-1 64 more per run, all byte-identical; the
+    118th kit 6 script thereby re-executed on a second host,
+    the 117th on a third, the 116th on a fourth, the 115th on
+    a fifth, the 114th on a sixth, the 113th on a seventh,
+    the 112th kit-1 on an eighth and the 111th estimator on
+    a ninth host
+[2] prose-vs-data: the 118th kit 6's embedded self-claims
+    recount exactly from its published script bytes: 46 blob
+    entries / 43 unique, CAP 15000000, and all 13 chain md5
+    claims (full 32-char constants for the 117th/116th/115th
+    script+output, 8-char prefixes for the 114th/113th/111st
+    script+output and the 112th output: 173ac54a.../
+    e3b66cc5..., 81cf88b8.../8dde541d..., 2e52eed4.../
+    85f52e98..., e1370215/509e9590, 06f04229/a2c023c7,
+    3bfc519a/8aadadbd, ea02dc33) match this host's
+    recomputation, and the 40-line claim on the 117th output
+    is exact; all audited prose phrases are found in its
+    published bytes
+[3] published-text cross-claims: every md5 prefix the 118th's
+    published output asserts about the chain files (13
+    prefixes in its [0] line) matches this host's
+    recomputation, the full 117th-output md5 appears in its
+    [1] line, and the 46/46 exact / 43 unique blobs /
+    FAILURES: 0 / 49-line shape all recount from its
+    published bytes
+[4] negative controls: a tampered pin blob, a tampered
+    published-output byte, a tampered BLOBS entry and a
+    tampered chain md5 constant are all detected; no-op
+    replace guards
+
+FAILURES: 0
+
+Second-host verification of the 118th kit 6 stands: published
+bytes blob-exact at the current HEAD (51/51 pins), unchanged
+re-execution byte-identical on a second host (the 117th kit-6
+thereby on a third host and the whole 116th-111th cascade
+transitively, every RNG-stream line re-verified byte-for-byte),
+every embedded chain constant and every published-text
+cross-claim recounted exactly, and all negative controls fire.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits published arithmetic
+and verification-chain integrity only; the RNG-robustness results qualify
+published planning predictions and are not evidence about any verdict; no
+measurement was made on this host.
