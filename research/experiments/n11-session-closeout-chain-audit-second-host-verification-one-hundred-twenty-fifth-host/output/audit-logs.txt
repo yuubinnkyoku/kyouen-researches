@@ -1,0 +1,112 @@
+=== n11 125th host kit 2 audit log (audit-only) ===
+Date: 2026-12-05. Host: 125th long-term-lane execution, second kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic
+on published bytes only.
+
+--- Section A: scope and method ---
+Second-host verification of the 124th kit 2 (commit b54339af, the
+124th host's second-host verification of the 122nd kit 2, commit
+441bbe0f). The 124th kit 2 was published 7 minutes before this
+host's kit 1 push and belongs to the next closeout window
+(334b38aa, new HEAD]; its ~6.5 min re-execution had only ever run
+on its own host. This kit closes that gap on a second host: the
+full 169-file mirror closure is published as a pin list, the 124th
+kit 2's self-claims are recounted from pinned bytes with no
+transcription, and the re-execution is performed detached. All 169
+pins were fetched byte-exact via get_file_contents and pinned by
+git blob sha1 before any check ran. All data is embedded in the
+kit script; no network is used at run time.
+
+--- Section B: mirror construction provenance ---
+The 169-file mirror = the 164 pins the 124th kit 2 script embeds
+(the 122nd kit 2's five published files and the 159 pins that
+script embeds -- the 117th kit 7's five published files, the 23
+pins that script embeds, the recursive pin closure down through
+the 116th/115th/114th/113rd/112th verification chains to the
+102nd-host input kits, and the 12 unpinned kit files its line-sum
+layer reads) plus the 124th kit 2's five published files. The pin
+list was re-extracted from the published 124th kit 2 script fetched
+via the connector API; all 169 files were fetched and verified
+git-blob-sha1-exact, bad = 0, before kit generation. The full pin
+list is published in the kit script.
+
+--- Section C: 124th kit 2 standalone re-executions on this host ---
+Two standalone detached runs of the 124th kit 2 script from the
+repo root: both exit 0 with FAILURES: 0 and are byte-identical to
+the 124th kit 2's published output (md5
+3c5f146a245a417ed1df3fc343b4f201, 41 lines), at ~6.4 min and
+~6.3 min wall (08:30:22Z -> 08:36:43Z and 08:38:28Z -> 08:44:46Z,
+detached with setsid, polled under the 3-minute idle-gap limit).
+Together with the 124th host's original two runs this gives four
+byte-identical executions across two hosts before this kit's own
+runs.
+
+--- Section D: kit runs ---
+The kit script was run twice detached on this host: both runs exit
+0 with FAILURES: 0 and are byte-identical (md5
+dc427512f3e2d40bdba017bf4d863761, 41 lines), at ~6.3 min wall each
+(08:46:22Z -> 08:52:42Z and 08:54:20Z -> 09:00:39Z), dominated by
+the single embedded re-execution of the 124th kit 2 script (which
+itself re-executes the 122nd kit 2 script, cascading through the
+117th kit 7 and the 116th..112th chains). The embedded
+re-execution is single by design; the x2 determinism evidence is
+Section C plus the 124th host's original two runs plus these two
+kit runs.
+
+--- Section E: incidents (disclosed) ---
+One workspace reset hit this session earlier, between this host's
+kit 1 push and the start of this kit 2: a 120 s-timeout shell
+command during the Knowledge-entry verification wiped the sandbox
+filesystem (fifth documented occurrence of this failure mode).
+Lost: the kit 1 working tree (mirror, run logs, fetch-back
+evidence files). Nothing published was lost -- the 125th host kit
+1 was already pushed (commit 71bbb84e), its fetch-back verified
+5/5 byte-equal before the reset, and its Knowledge entry saved.
+This kit 2 was then built entirely from published bytes: the pin
+list re-extracted from the published 124th kit 2 script, all 169
+mirror files re-fetched and re-verified blob-exact, and every run
+performed post-reset. No in-flight evidence predates the reset.
+
+--- Provenance ---
+The 124th kit 2's five published files recount exactly (script md5
+3461ed5fc9d93b2e40483184f1cc9608 / 911 lines, output md5
+3c5f146a245a417ed1df3fc343b4f201 / 41 lines); its embedded claims
+recount exactly (the 122nd kit 2 script md5
+19e33b2ef057680d8d0fe37e7c78519b / 868 lines, output md5
+95c182e1b3d06416cab8f33613312fb0 / 34 lines; its 164-pin list a
+sha-exact subset of this kit's 169 pins), all parsed from the
+pinned script bytes and recounted with no transcription.
+
+FAILURES: 0 across all layers. Two consecutive kit runs
+byte-identical (deterministic; ~6.3 min per run; all data
+embedded, no network at run time).
+
+Script: session-closeout-chain-audit-second-host-verification-one-hundred-twenty-fifth-host.py / md5 ed88d4cea229365680df9e88b60fcc99 / Output: second-host-verification.txt (41 lines) / md5 dc427512f3e2d40bdba017bf4d863761
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits session-chain
+integrity only; no measurement was made.
+
+--- Section F: push-time HEAD situation (recorded before push) ---
+Between this kit's last detached run and its push, the parallel
+lane kept moving. The 126th host kit (commit 9ebd0e78, 09:02:24Z)
+closed the closeout window (334b38aa, 0836487e] over 4 commits,
+all kit commits: b54339af (124th kit 2, this kit's subject),
+71bbb84e (this host's kit 1), 656c2e3b (124th kit 3, fifth-host
+verification of the 121st kit 3) and 0836487e (124th kit 4,
+fifth-host verification of the 121st kit 2). Per its commit
+message the 126th kit re-ran this host's 125th kit script and
+obtained byte-identical output (156 pins), which gives this host's
+kit 1 a second-host reproduction. No commit in that window is a
+second-host verification of the 124th kit 2, so this kit 2 is not
+a duplicate. This kit 2 therefore stacks on a HEAD at or after
+9ebd0e78 and belongs to the next closeout window
+(0836487e, new HEAD]. Immediately before this push, latest main
+was re-fetched and the target namespace was confirmed absent
+(get_file_contents 404 on the experiment directory), so no
+concurrent write to these five paths exists at push time.

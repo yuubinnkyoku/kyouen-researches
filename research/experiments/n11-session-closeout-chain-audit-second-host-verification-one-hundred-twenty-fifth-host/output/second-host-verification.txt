@@ -1,0 +1,41 @@
+[0] input integrity: the 125th-host mirror of the 124th kit
+    2's re-execution closure is git-blob-sha1-exact at the repo
+    root: 169 pins (the kit's five published files and the 164
+    pins its script embeds directly -- the 122nd kit 2's five
+    published files and the 159 pins that script embeds -- the
+    117th kit 7's five published files, the 23 pins that script
+    embeds, the recursive closure down through the 116th..112th
+    verification chains to the 102nd-host input kits, and the
+    12 unpinned kit files its line-sum layer reads),
+    169/169 exact
+[1] self-claim recount: the 124th kit 2's five published files
+    recount exactly (script md5 3461ed5f / 911 lines, output md5
+    3c5f146a / 41 lines); its embedded claims recount exactly
+    (the 122nd kit 2 script md5 19e33b2e / 868 lines, output md5
+    95c182e1 / 34 lines; its 164-pin list a sha-exact subset of
+    this kit's 169 pins), all parsed from the pinned script
+    bytes and recounted with no transcription
+[2] unchanged re-execution: the 124th kit 2 script re-runs
+    once from the repo root, exits 0 and is byte-identical
+    to its published output (md5 3c5f146a / 41 lines); single by
+    design: ~6.5 min per run on this 1-core profile (its own
+    layer [2] re-executes the 122nd kit 2 script, which
+    re-executes the 117th kit 7 script, cascading through
+    the 116th..112th chains), over the 300 s bash cap, so
+    this kit must itself be run detached on this profile;
+    the x2 determinism evidence is the 124th host's
+    original two runs plus this host's two standalone
+    detached runs plus this kit's own publication runs, all
+    byte-identical and recorded in output/audit-logs.txt
+[3] negative controls A-D all fire; no-op guards in place
+
+FAILURES: 0
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone
+root {60,27}, third move {100,108}, and every closure class
+(12643, 13758, 14103, 16513 included) are UNKNOWN at all
+times. No verdict is consumed, all rows are adoption-pending
+scratch, WIN/LOSS adjudication belongs to the chain owner,
+nodes/wall_s are df-pn bookkeeping. This kit audits
+session-chain integrity and published arithmetic only; no
+measurement was made.
