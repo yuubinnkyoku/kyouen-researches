@@ -24,7 +24,7 @@
 - **徹底的 move-repair**: E=1 配置 4 例から 1 手 (816/816/859/859 手)・2 手
   (枝刈り完全: 42,418/34,200/31,382/26,205 組)・3 手 (1,425,602/1,204,306/
   827,394/686,414 ノード) すべて 0 件。再実行でカウント bit-exact。
-- **q>=5 計数クラス一般化 (K1692)**: K1202 需給不等式の q>=5 拡張を導出・
+- **q>=5 計数クラス一般化 (K1693)**: K1202 需給不等式の q>=5 拡張を導出・
   2実装で全クラス計算・q=4 出版値 5 点と生存 15 クラスで較正。
   (4,5) 4x22: 22/69 クラス、(5,5) 5x28: 26/125 クラス、(5,6) 5x23: 30/251 クラスが
   プロファイルのみで厳密に死滅 (死滅は k<=7 に限定、生存クラスへの主張なし)。
@@ -46,7 +46,7 @@
 - 実験: `research/experiments/five-row-q5-q6-frontier-sa-counting-20261205/`
   (README・scripts 8 点・output: caps_table_q5_q6.json・records.jsonl・
   E=1 配置・witness・正の対照)。
-- 知識: `research/knowledge/items/K1692-five-row-q5-q6-counting-class-generalization.md`
+- 知識: `research/knowledge/items/K1693-five-row-q5-q6-counting-class-generalization.md`
   (仮番号、衝突時は再採番規約に従う)。
 - CSV: (4,5)/(5,5)/(5,6) 行に source・note 追記 (下記 push 鎖)。
 
