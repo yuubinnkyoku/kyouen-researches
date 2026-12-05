@@ -1,0 +1,11 @@
+{
+ "tool": "enumerate_m10_s19_perm0.py",
+ "pairs": 52920,
+ "witness_pairs": 34912,
+ "zero_solution_pairs": 18008,
+ "solutions": 2554680,
+ "enum_pairs_jsonl_sha256": "b3254178565d68746ad0e4f4eb7ad60f87dbd2ab6073272cc74365b4ee96ef93",
+ "enum_pairs_jsonl_bytes": 3790500,
+ "regeneration": "python3 scripts/enumerate_m10_s19_perm0.py enum 0 52920 output/enum_pairs.jsonl (~77 s, byte-identical determinism verified)",
+ "published_dump_md5": "c2d09b66271282c66f891fbce80f63d7"
+}
