@@ -1,0 +1,102 @@
+{
+ "q": 2,
+ "n": 15,
+ "form": "<x,y> = x1*y2 - x2*y1 + x3*y4 - x4*y3",
+ "transvection_point_orbit": 15,
+ "transvection_line_orbit": 15,
+ "time_limit_s": 60.0,
+ "symmetry_break": true,
+ "results": {
+  "point_m1": {
+   "side": "point",
+   "m": 1,
+   "status": "optimal",
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "seconds": 0.0,
+   "fixed_first": true,
+   "witness_size": 5,
+   "histogram": {
+    "1": 15
+   },
+   "witness_ok": true,
+   "witness": [
+    0,
+    2,
+    5,
+    9,
+    13
+   ]
+  },
+  "point_m2": {
+   "side": "point",
+   "m": 2,
+   "status": "optimal",
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "seconds": 0.0,
+   "fixed_first": true,
+   "witness_size": 10,
+   "histogram": {
+    "2": 15
+   },
+   "witness_ok": true,
+   "witness": [
+    0,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    13,
+    14
+   ]
+  },
+  "line_m1": {
+   "side": "line",
+   "m": 1,
+   "status": "optimal",
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "seconds": 0.0,
+   "fixed_first": true,
+   "witness_size": 5,
+   "histogram": {
+    "1": 15
+   },
+   "witness_ok": true,
+   "witness": [
+    0,
+    5,
+    7,
+    11,
+    14
+   ]
+  },
+  "line_m2": {
+   "side": "line",
+   "m": 2,
+   "status": "optimal",
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "seconds": 0.0,
+   "fixed_first": true,
+   "witness_size": 10,
+   "histogram": {
+    "2": 15
+   },
+   "witness_ok": true,
+   "witness": [
+    0,
+    1,
+    3,
+    5,
+    7,
+    8,
+    9,
+    12,
+    13,
+    14
+   ]
+  }
+ },
+ "elapsed_s": 0.0
+}
