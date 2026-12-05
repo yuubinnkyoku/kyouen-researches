@@ -1,0 +1,48 @@
+[0] input integrity: the 134th kit 3's five published files
+    are git-blob-sha1-exact (5/5 pins); its MANIFEST-sha256
+    entries recount (4/4 sha256); the published output md5
+    30795b8f... / 33 lines and script md5 58698f9d... / 459
+    lines recount; the 134th script loaded as a module (no
+    transcription) satisfies its own structural constants
+    (17 commits, 243 path-instances, window addsSum 20854,
+    addsSum == stats.additions 17/17, 8 kit namespaces, max
+    files 64) and its own checker baseline is clean
+[1] unchanged re-execution recount: the published 134th
+    script re-executed UNCHANGED twice on this host (both
+    rc=0, ~0.03 s per run); both captures byte-identical to
+    the published output (md5 30795b8f..., 33 lines) and to
+    each other; the script thereby has four byte-identical
+    executions across two hosts
+[2] live re-collection recount: this host independently
+    re-collected the window (82cd61b6, b154f8d2] live via
+    the connector (list_commits chain + one get_commit per
+    commit, detail=stats, perPage=100 single page per
+    commit); the live RECOL2 (published as
+    output/recol2-live-136th.json, sha256 72dccec5...) equals
+    the 134th script's embedded RECOL entry by entry:
+    17/17 shas, dates, stats.additions; deletions equal
+    after the documented absent->0 normalization; 243/243
+    path-instances (filename, status first-letter,
+    additions) exact and in order; live per-commit addsSum
+    == stats.additions 17/17; 0 raw-null file entries; the
+    pagination fact re-verified live (986c35fa at perPage=30
+    -> 30+30+4 = 64 files, matching the embedded MAX_FILES)
+[3] prose-vs-data: the 134th kit 3's published prose claims
+    (README + session log) recount from its published bytes,
+    and every number in the audited phrases equals the value
+    machine-derived in this kit
+[4] negative controls: a tampered blob pin, a tampered
+    re-execution capture byte, a tampered RECOL2 entry and a
+    tampered pagination constant are all detected; no-op
+    replace guards in place
+
+FAILURES: 0
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone
+root {60,27}, third move {100,108}, and every closure class
+(12643, 13758, 14103, 16513 included) are UNKNOWN at all
+times. No verdict is consumed, all rows are adoption-pending
+scratch, WIN/LOSS adjudication belongs to the chain owner,
+nodes/wall_s are df-pn bookkeeping. This kit audits
+published arithmetic, verification-chain integrity and the
+live re-collection only; no measurement was made.
