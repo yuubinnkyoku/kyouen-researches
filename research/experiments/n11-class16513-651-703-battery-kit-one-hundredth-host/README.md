@@ -54,3 +54,20 @@ class of the r528-end frontier window 529-703), rows 651..703, 53 rows.
 - Battery launched 2026-12-04 03:24 UTC; results are appended incrementally to
   output/battery-summary-651-703.csv. This README is updated by the results
   commit when the battery completes.
+
+## Status update (131st host, 2026-12-05)
+
+This battery died unpublished: no `output/battery-summary-651-703.csv`
+was ever committed, and the kit remains input-only. The third-impl
+half of this battery is now complete via the 131st-host premeasure
+kit (`n11-class16513-thirdimpl-premeasure-one-hundred-thirty-first-host`,
+commit `0669f8dc`): all 53 rows measured with the same pinned
+third_impl.js and the same 15M/30M protocol, 44 WIN(1) + 7 LOSS(2)
++ 2 INDET-at-30M (rows 660, 695, runlimit:cap at both caps),
+51/51 resolved pairs node-identical, three-instance convergence
+with a concurrent lane session. Rows 660 and 695 remain unresolved
+by third-impl and are the segment's hard rows. The gate 4-pass
+half of the battery remains open (no gate run of this segment has
+been published); gate confirmation of the 51 resolved rows is the
+next step, per the 93rd-host premeasure precedent. All rows remain
+adoption-pending scratch; no verdict is consumed.
