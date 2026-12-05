@@ -1,0 +1,84 @@
+n11 138th host kit 1: closeout chain audit of the window (feaf86fb, 2f90acb9]
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0] window shape
+[0.1 two commits] PASS
+[0.2 head is RIGHT] PASS
+[0.3 second is D9] PASS
+[0.4 left bound excluded] PASS
+
+[1] per-commit arithmetic
+[1.a 2f90acb9 addsSum 438 == stats.additions 438] PASS
+[1.b 2f90acb9 delsSum 0 == stats.deletions 0] PASS
+[1.c 2f90acb9 no raw-null entries] PASS
+[1.a d9dc0d19 addsSum 8 == stats.additions 8] PASS
+[1.b d9dc0d19 delsSum 5 == stats.deletions 5] PASS
+[1.c d9dc0d19 no raw-null entries] PASS
+[1.d 8 path-instances] PASS
+[1.e raw window addsSum 446] PASS
+
+[2] timestamp monotonicity in chain order
+[2.1 strictly increasing (1/1 pair)] PASS
+
+[3] kit-namespace isolation
+[3.1 d9dc0d19 touches 0 n11 paths] PASS
+[3.2 d9dc0d19 touches exactly 3 paths] PASS
+[3.3 merge n11 paths are exactly the left-bound kit namespace] PASS
+      (documented exception: the merge carries the left-bound
+       commit feaf86fb's own kit files; see [4])
+
+[4] merge characterization (blob level)
+[4.1 merge stats.additions == feaf86fb stats.additions (438)] PASS
+[4.2 merge stats.deletions == feaf86fb stats.deletions (0)] PASS
+[4.3 5/5 filenames equal in both directions] PASS
+[4.4 5/5 per-file additions equal] PASS
+[4.5 5/5 merge-side blob identity facts embedded] PASS
+[4.6 5/5 blob shas well-formed (40 hex)] PASS
+[4.7 3/3 first-parent-side blob identity facts embedded] PASS
+[4.8 zero new content in the merge] PASS
+[4.9 new-content addsSum 446-438=8] PASS
+[4.10 new-content path-instances 8-5=3] PASS
+      branch structure (live, sha-scoped list_commits):
+        from d9dc0d19: d9dc0d19 -> 0adc2e4e -> c8578a77 -> caaa8302
+        from feaf86fb: feaf86fb -> caaa8302 -> 979102fc -> 61b3103e
+        branch point caaa8302; merge first parent d9dc0d19,
+        second parent feaf86fb; merge diff vs first parent is
+        exactly the 137th-kit namespace (see [3]/[4]).
+
+[5] pagination fact
+[5.1 max files per commit 5 < 30 default cap] PASS
+[5.2 live perPage=2 pagination of the merge: 2+2+1 = 5] PASS
+      (no default-page truncation hazard in this window; the
+       perPage=2 run demonstrates the collection is pagination-aware)
+
+[6] renumber consistency (deep layer for d9dc0d19)
+[6.1 K1717 item exists on main (blob embedded)] PASS
+[6.2 K1716 item exists on main (blob embedded)] PASS
+[6.3 w3q README exists on main (blob embedded)] PASS
+[6.4 zero stale K1715 mentions in the 3 w3q-lane files] PASS
+[6.5 K1716 references K1717] PASS
+[6.6 K1717 references K1716] PASS
+[6.7 w3q README references K1717 and K1716] PASS
+[6.8 rename source K1715-w37-two-cover-and-q47-two-ovoid.md absent] PASS
+[6.9 surviving K1715 is the transfer-matrix item] PASS
+[6.10 d9dc0d19 did not touch the K1715 transfer-matrix item] PASS
+
+[7] negative controls (each must break its check)
+[7.T1 tampered stats.additions 8->9 detected] PASS
+[7.T2 tampered stats.deletions 5->6 detected] PASS
+[7.T3 swapped timestamps detected] PASS
+[7.T4 foreign n11 kit path detected] PASS
+[7.T5 dropped merge exception detected] PASS
+[7.T6 tampered blob sha detected] PASS
+[7.T7 injected stale K1715 mention detected] PASS
+[7.T8 tampered K1715 title constant detected] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits session-chain integrity and published arithmetic
+only; no measurement was made and no verdict was consumed.
+output-sha256: fe03b6e3b078e33b0ae6d2390c63cb606c43488391e12cd493860d8ba6ddecba
