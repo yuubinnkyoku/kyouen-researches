@@ -11,14 +11,14 @@ aliases:
 - line side of W(3,9) is complete while the point side has conjectured holes
 - spread packing governs Q(4,q) m-ovoids, not the point side
 - pentac obstruction at q=9
-- Ball-Storme-Govaerts forces the packing number to be 1 at prime q
+- Ball-Govaerts-Storme forces the packing number to be 1 at prime q
 relations:
 - type: depends_on
   target: K1663
   note: "点側と直線側は q 奇数で別問題（転置で別問題になる）という主定理を前提にする。本項はその差を q=9 で数として出す: 直線側は m=1..4,6..9 を構成でき、点側は K1519 の予想で {3,7} が穴になる"
 - type: depends_on
   target: K1515
-  note: "q 素数のとき 2 つの spread は必ず交わる（Ball–Storme–Govaerts）ため、直線側の m-ovoid は spread packing 数で支配される。q=9 は素数でないので packing 数が 4 以上になり、これが q=9 で spectrum が埋まる理由である"
+  note: "q 素数のとき 2 つの spread は必ず交わる（Ball–Govaerts–Storme）ため、直線側の m-ovoid は spread packing 数で支配される。q=9 は素数でないので packing 数が 4 以上になり、これが q=9 で spectrum が埋まる理由である"
 - type: related
   target: K1519
   note: "K1519 は『m-ovoid が存在するのは m 偶数、または m=(q+1)/2、または（q 偶数の）m=1』という一貫する予想と、W(3,q) に published な非存在定理が Thas の m=1 以外に無いことを記録した。本項はその予想を点側の話として尊重しつつ、直線側（= Q(4,q)）は別問題で、q=9 では実際に全 m が埋まることを示す"
@@ -41,7 +41,7 @@ artifacts:
 - path: research/experiments/q9-knuth-union-20261205/output/singer_pairs_q9.json
   role: data
   note: "lane の Singer 探索。射影位数 41、点軌道 20 個（41·20 = 820）、直線軌道 20 個、spread を作る軌道対は 1 組のみ（[1,11]）で、その族の中の最大互いに素本数は 1。よって本項の 4 本は Singer 軌道の族からは出てこない"
-scope: "Q(4,9) の m-ovoid（= W(3,9) の m-cover）。構成と検証は m=1,2,3,4,6,7,8,9。m=5 は未構成、m=0,10 は自明。『4 本に互いに素な 5 本目が無い』は lane の MILP の結果で、本項では再現していない。文献の 5 個の互いに素な Knuth ovoid の記述は corpus（K1663 §7）経由の引用で、今段で文献の再確認はしていない。W(3,9) の点側は未決で、本項は何も主張しない。**文献の q=9 の表（どの m が Known / Unknown か）は今段で確認していないので、本項の構成が文献に対して新規かどうかは未確定である**。本項が保証するのは「明示構成が存在し、それが厳密に検証された」ことだけである。"
+scope: "Q(4,9) の m-ovoid（= W(3,9) の m-cover）。構成と検証は m=1,2,3,4,6,7,8,9。m=5 は未構成、m=0,10 は自明。『4 本に互いに素な 5 本目が無い』は lane の MILP の結果で、本項では再現していない。文献の 5 個の互いに素な Knuth ovoid の記述は corpus（K1663 §7）経由の引用で、今段で文献の再確認はしていない。W(3,9) の点側は未決で、本項は何も主張しない。**文献の位置づけは K1691 で確定した**（本項の作成時点では未確認だった）。BLT の唯一の表 Table 1 は `Q(4,q)` のもので、q=9 の行は known {1,3,4,5,6,7,9} / unknown {2,8}。よって (i) m=5 は hemisystem 値として文献で既知であり、本項の『m=5 未構成』は**自分の構成の穴**であって文献の穴ではない。(ii) 一方 Table 1 が unknown としている q=9 の 2 値 **m=2 と m=8 は本項の明示構成が含む**ので、そこは表を実際に埋めている。(iii) m=3 は Table 1 で known であり本項も構成済み。本項が保証するのは「明示構成が存在し、それが厳密に検証された」ことである。"
 evidence: |
   記号：W(3,9) は Ω（820 点）と Λ（820 本の totally isotropic 直線、各 10 点、各点 10 本）。
   Klein 対応で Λ は Q(4,9) の点集合なので、Λ の m-cover（各点がちょうど m 本に載る）は
@@ -93,7 +93,7 @@ evidence: |
       0..10 の全て**になる。本項は m=5 を構成していないので、そこは主張しない。
 
   **(5) なぜ q=9 で埋まるのか（構造）**: q 素数では 2 つの spread が必ず交わる
-      （Ball–Storme–Govaerts: Q(4,p) の ovoid は全て楕円二次曲面で、2 つは必ず交わる。
+      （Ball–Govaerts–Storme: Q(4,p) の ovoid は全て楕円二次曲面で、2 つは必ず交わる。
       K1663 §4 が q=3,5 で完全探索により確認）。したがって素数 q では直線側の
       m-ovoid は m ∈ {0,1,q,q+1} しか作れない。**q=9 は素数でないので packing 数が
       4 以上になり、その差がそのまま spectrum の差になる。**
@@ -131,7 +131,7 @@ Q(4,9) は m = 1,2,3,4,6,7,8,9 の m-ovoid を持つ（明示構成、被覆次�
 ## 2. なぜ効くのか
 
 `W(3,q)` の直線側の m-ovoid は、Klein 対応で `Q(4,q)` の点側の m-ovoid になる。
-`q` 素数では 2 つの spread が必ず交わる（Ball–Storme–Govaerts）ので、素数 `q` では
+`q` 素数では 2 つの spread が必ず交わる（Ball–Govaerts–Storme）ので、素数 `q` では
 `m ∈ {0,1,q,q+1}` しか作れない。`q=9` は素数でないから packing 数が 4 以上になり、
 その差がそのまま spectrum の差になる。
 

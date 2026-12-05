@@ -1,6 +1,6 @@
 ---
 id: K1663
-title: "m-ovoid の点側 A x = m·1 と直線側 Aᵀy = m·1 は転置で別問題になる: q=3 では点側 m=3 が存在せず（K1661 の完全全列挙）直線側 m=3 は存在する（spread の補集合 30 本、各点 3 本）ので、双対対称な議論は Q9.1 を原理的に決められない。両側の国勢調査は q=3,5 で完了、q=7 は m=1 と m=4 のみ決着。spread が互いに交わることは文献定理（Ball–Storme–Govaerts）で、本項は q=3,5,7 で完全探索により確認した"
+title: "m-ovoid の点側 A x = m·1 と直線側 Aᵀy = m·1 は転置で別問題になる: q=3 では点側 m=3 が存在せず（K1661 の完全全列挙）直線側 m=3 は存在する（spread の補集合 30 本、各点 3 本）ので、双対対称な議論は Q9.1 を原理的に決められない。両側の国勢調査は q=3,5 で完了、q=7 は m=1 と m=4 のみ決着。spread が互いに交わることは文献定理（Ball–Govaerts–Storme）で、本項は q=3,5,7 で完全探索により確認した"
 kind: proposition
 status: proved
 topics: [geometry, verification, search-methods, maximum-safe]
@@ -30,7 +30,7 @@ relations:
   note: "rank A = rank Aᵀ = (q²+1)(q+2)/2、ker A = ker Aᵀ = V_s なので階数・核・ghost (m/(q+1))·1 は両側で完全に一致する。本項はその一致にもかかわらず 0/1 解の有無が食い違う例を与える"
 - type: related
   target: K1652
-  note: "点側の spread 分解（各 spread 直線とちょうど m 点）は直線側では意味が変わる。直線側の自然な分解は『直線集合を spread に分ける』ことで、定理（Ball–Storme–Govaerts）により q 素数では不可能である"
+  note: "点側の spread 分解（各 spread 直線とちょうど m 点）は直線側では意味が変わる。直線側の自然な分解は『直線集合を spread に分ける』ことで、定理（Ball–Govaerts–Storme）により q 素数では不可能である"
 - type: related
   target: K1519
   note: "K1519 は『GQ(7,7) に 3-object が無い』と言ってはいけないというスコープ警告を記録した。本項はその警告を q=3 の決着済みの対で具体化し、証明戦略の除外則に変える"
@@ -101,7 +101,7 @@ evidence: |
       転置対称なので、この定理の意味で原理的に盲目である。符号化を変えても通らない。
 
   **(4) spread は互いに交わる（文献定理 + q=3,5,7 での確認）**:
-      Ball–Storme–Govaerts (Des. Codes Cryptogr. 38 (2006) 131–145) により
+      Ball–Govaerts–Storme (Des. Codes Cryptogr. 38 (2006) 131–145) により
       **q 素数のとき Q(4,q) の ovoid はすべて楕円二次曲面**であり、2 つの楕円二次曲面
       ovoid は必ず交わる（交わりは平面 π = Π₁∩Π₂ 上の非退化形式の等方点で空でない）。
       よって BGSR 2024 の言い方で「**Q(4,p) の点を ovoid に分割することはできない**」。
@@ -222,7 +222,7 @@ ILP、独立再帰の三者が一致）。一方、spread（10 本が 40 点を�
 - spread は `(L_1)` の解、その補集合は `(L_q)` の解（全 `q`、証明）。
 - 「互いに素な spread を j 個合わせる」と `(L_j)` ができる——**が、この道は空である。**
   `q` 素数では `Q(4,q)` の ovoid はすべて楕円二次曲面で、2 つは必ず交わる
-  （Ball–Storme–Govaerts 2006、BGSR 2024 の「`Q(4,p)` の点は ovoid に分割できない」）。
+  （Ball–Govaerts–Storme 2006、BGSR 2024 の「`Q(4,p)` の点は ovoid に分割できない」）。
   `q=3,5,7` で完全探索により確認した（`q=7` で 29,349 ノード・176 秒、完走）。
 
 したがって `(L_2)` や `(L_3)` は、存在するとしても spread の合併ではない非自明な対象である。

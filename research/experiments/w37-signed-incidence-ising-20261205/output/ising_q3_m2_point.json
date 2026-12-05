@@ -1,0 +1,51 @@
+{
+ "q": 3,
+ "m": 2,
+ "side": "point",
+ "hemisystem_value": 2.0,
+ "c": 0,
+ "n_spins": 40,
+ "n_blocks": 40,
+ "sweeps": 12000,
+ "target_size": 20,
+ "attempts": [
+  {
+   "seed": 0,
+   "energy": 0.0,
+   "exact_violations": 0,
+   "worst_deficit": 0
+  }
+ ],
+ "solution": {
+  "size": 20,
+  "size_expected": 20,
+  "histogram": {
+   "2": 40
+  },
+  "verified": true,
+  "chosen": [
+   0,
+   2,
+   4,
+   9,
+   10,
+   13,
+   16,
+   17,
+   18,
+   20,
+   21,
+   24,
+   25,
+   26,
+   27,
+   29,
+   30,
+   32,
+   38,
+   39
+  ]
+ },
+ "found": true,
+ "wall_s": 0.51
+}
