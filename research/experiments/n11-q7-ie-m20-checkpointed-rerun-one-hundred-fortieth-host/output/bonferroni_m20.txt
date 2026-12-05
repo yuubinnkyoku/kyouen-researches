@@ -1,0 +1,134 @@
+PASS [0] input covers N_TABLE range (got [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20])
+PASS [1] m=7 N == N_TABLE (1)
+PASS [1] m=7 S1 == (m-3)*V1cf (6500)
+PASS [1] m=7 dropped_orders == 0
+PASS [1] m=8 N == N_TABLE (42055)
+PASS [1] m=8 S1 == (m-3)*V1cf (1063125)
+PASS [1] m=8 dropped_orders == 0
+PASS [1] m=9 N == N_TABLE (13168790)
+PASS [1] m=9 S1 == (m-3)*V1cf (52221750)
+PASS [1] m=9 dropped_orders == 0
+PASS [1] m=10 N == N_TABLE (931544571)
+PASS [1] m=10 S1 == (m-3)*V1cf (1243718000)
+PASS [1] m=10 dropped_orders == 0
+PASS [1] m=11 N == N_TABLE (29504907548)
+PASS [1] m=11 S1 == (m-3)*V1cf (18147411072)
+PASS [1] m=11 dropped_orders == 0
+PASS [1] m=12 N == N_TABLE (557013901121)
+PASS [1] m=12 S1 == (m-3)*V1cf (185534874000)
+PASS [1] m=12 dropped_orders == 0
+PASS [1] m=13 N == N_TABLE (7293503915070)
+PASS [1] m=13 S1 == (m-3)*V1cf (1446823620000)
+PASS [1] m=13 dropped_orders == 0
+PASS [1] m=14 N == N_TABLE (72503724824297)
+PASS [1] m=14 S1 == (m-3)*V1cf (9113654644875)
+PASS [1] m=14 dropped_orders == 0
+PASS [1] m=15 N == N_TABLE (580273785151647)
+PASS [1] m=15 S1 == (m-3)*V1cf (48297664915500)
+PASS [1] m=15 dropped_orders == 0
+PASS [1] m=16 N == N_TABLE (3893976591084570)
+PASS [1] m=16 S1 == (m-3)*V1cf (221885326884221)
+PASS [1] m=16 dropped_orders == 0
+PASS [1] m=17 N == N_TABLE (22565741816094424)
+PASS [1] m=17 S1 == (m-3)*V1cf (904006567122750)
+PASS [1] m=17 dropped_orders == 0
+PASS [1] m=18 N == N_TABLE (115467136113758835)
+PASS [1] m=18 S1 == (m-3)*V1cf (3324514109280000)
+PASS [1] m=18 dropped_orders == 0
+PASS [1] m=19 N == N_TABLE (530787099713037432)
+PASS [1] m=19 S1 == (m-3)*V1cf (11191397063168000)
+PASS [1] m=19 dropped_orders == 0
+PASS [1] m=20 N == N_TABLE (2222301771651513197)
+PASS [1] m=20 S1 == (m-3)*V1cf (34877912573088000)
+PASS [1] m=20 dropped_orders == 0
+PASS [2] m=7 S1/T == (m-3)(a^4+8a^3b)
+PASS [2] m=8 S1/T == (m-3)(a^4+8a^3b)
+PASS [2] m=9 S1/T == (m-3)(a^4+8a^3b)
+PASS [2] m=10 S1/T == (m-3)(a^4+8a^3b)
+PASS [2] m=11 S1/T == (m-3)(a^4+8a^3b)
+PASS [2] m=12 S1/T == (m-3)(a^4+8a^3b)
+PASS [2] m=13 S1/T == (m-3)(a^4+8a^3b)
+PASS [2] m=14 S1/T == (m-3)(a^4+8a^3b)
+PASS [2] m=15 S1/T == (m-3)(a^4+8a^3b)
+PASS [2] m=16 S1/T == (m-3)(a^4+8a^3b)
+PASS [2] m=17 S1/T == (m-3)(a^4+8a^3b)
+PASS [2] m=18 S1/T == (m-3)(a^4+8a^3b)
+PASS [2] m=19 S1/T == (m-3)(a^4+8a^3b)
+PASS [2] m=20 S1/T == (m-3)(a^4+8a^3b)
+PASS [2] m=21 S1/T == (m-3)(a^4+8a^3b)
+PASS [2] m=22 S1/T == (m-3)(a^4+8a^3b)
+PASS [2] m=23 S1/T == (m-3)(a^4+8a^3b)
+PASS [2] m=24 S1/T == (m-3)(a^4+8a^3b)
+PASS [2] m=25 S1/T == (m-3)(a^4+8a^3b)
+PASS [3] m=7 T-S1 <= N <= T
+PASS [4] m=7 N <= T-S1+S2
+PASS [5] m=7 T-S1+S2-S3 <= N
+PASS [5b] m=7 S2 <= C(m-3,2)*2517*(6/m)^12*T
+PASS [3] m=8 T-S1 <= N <= T
+PASS [4] m=8 N <= T-S1+S2
+PASS [5] m=8 T-S1+S2-S3 <= N
+PASS [5b] m=8 S2 <= C(m-3,2)*2517*(6/m)^12*T
+PASS [3] m=9 T-S1 <= N <= T
+PASS [4] m=9 N <= T-S1+S2
+PASS [5] m=9 T-S1+S2-S3 <= N
+PASS [5b] m=9 S2 <= C(m-3,2)*2517*(6/m)^12*T
+PASS [3] m=10 T-S1 <= N <= T
+PASS [4] m=10 N <= T-S1+S2
+PASS [5] m=10 T-S1+S2-S3 <= N
+PASS [5b] m=10 S2 <= C(m-3,2)*2517*(6/m)^12*T
+PASS [3] m=11 T-S1 <= N <= T
+PASS [4] m=11 N <= T-S1+S2
+PASS [5] m=11 T-S1+S2-S3 <= N
+PASS [5b] m=11 S2 <= C(m-3,2)*2517*(6/m)^12*T
+PASS [3] m=12 T-S1 <= N <= T
+PASS [4] m=12 N <= T-S1+S2
+PASS [5] m=12 T-S1+S2-S3 <= N
+PASS [5b] m=12 S2 <= C(m-3,2)*2517*(6/m)^12*T
+PASS [3] m=13 T-S1 <= N <= T
+PASS [4] m=13 N <= T-S1+S2
+PASS [5] m=13 T-S1+S2-S3 <= N
+PASS [5b] m=13 S2 <= C(m-3,2)*2517*(6/m)^12*T
+PASS [3] m=14 T-S1 <= N <= T
+PASS [4] m=14 N <= T-S1+S2
+PASS [5] m=14 T-S1+S2-S3 <= N
+PASS [5b] m=14 S2 <= C(m-3,2)*2517*(6/m)^12*T
+PASS [3] m=15 T-S1 <= N <= T
+PASS [4] m=15 N <= T-S1+S2
+PASS [5] m=15 T-S1+S2-S3 <= N
+PASS [5b] m=15 S2 <= C(m-3,2)*2517*(6/m)^12*T
+PASS [3] m=16 T-S1 <= N <= T
+PASS [4] m=16 N <= T-S1+S2
+PASS [5] m=16 T-S1+S2-S3 <= N
+PASS [5b] m=16 S2 <= C(m-3,2)*2517*(6/m)^12*T
+PASS [3] m=17 T-S1 <= N <= T
+PASS [4] m=17 N <= T-S1+S2
+PASS [5] m=17 T-S1+S2-S3 <= N
+PASS [5b] m=17 S2 <= C(m-3,2)*2517*(6/m)^12*T
+PASS [3] m=18 T-S1 <= N <= T
+PASS [4] m=18 N <= T-S1+S2
+PASS [5] m=18 T-S1+S2-S3 <= N
+PASS [5b] m=18 S2 <= C(m-3,2)*2517*(6/m)^12*T
+PASS [3] m=19 T-S1 <= N <= T
+PASS [4] m=19 N <= T-S1+S2
+PASS [5] m=19 T-S1+S2-S3 <= N
+PASS [5b] m=19 S2 <= C(m-3,2)*2517*(6/m)^12*T
+PASS [3] m=20 T-S1 <= N <= T
+PASS [4] m=20 N <= T-S1+S2
+PASS [5] m=20 T-S1+S2-S3 <= N
+PASS [5b] m=20 S2 <= C(m-3,2)*2517*(6/m)^12*T
+[6] adjacent ratios: m  N(m+1)/N(m)  ((m+1)/(m-5))^4  first-order pred  rel.dev
+    m=7: 42055.000000  256.000000  0.427380  1.63e+02
+    m=8: 313.132564  81.000000  0.067021  2.87e+00
+    m=9: 70.738813  39.062500  -7.371992  8.11e-01
+    m=10: 31.673103  23.425600  1.669007  3.52e-01
+    m=11: 18.878687  16.000000  1.239010  1.80e-01
+    m=12: 13.093935  11.895460  1.117605  1.01e-01
+    m=13: 9.940863  9.378906  1.065766  5.99e-02
+    m=14: 8.003365  7.716049  1.039527  3.72e-02
+    m=15: 6.710585  6.553600  1.024932  2.40e-02
+    m=16: 5.795038  5.704597  1.016300  1.59e-02
+    m=17: 5.116922  5.062500  1.010965  1.07e-02
+    m=18: 4.596867  4.562900  1.007552  7.44e-03
+    m=19: 4.186804  4.164931  1.005308  5.25e-03
+TOTAL 118 PASS
+OVERALL PASS
