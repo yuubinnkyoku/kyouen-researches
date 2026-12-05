@@ -1,0 +1,82 @@
+Python 3.12.13
+== main run ==
+==============================================================================
+Feng-Momihara-Xiang 3-ovoid of Q(4,7)   (a = 1, d = 3, mu = 3 + t)
+==============================================================================
+
+-- Q(4,7) -------------------------------------------------------------------
+[PASS] |Q(4,7)| = 400   -> 400
+[PASS] the number of lines of Q(4,7) is 400   -> 400
+[PASS] every line carries q+1 = 8 points   -> [8]
+[PASS] 8 lines pass through every point   -> [8]
+[PASS] every point of every line lies on the quadric
+
+-- the group A = <H, sigma, tau> --------------------------------------------
+[PASS] |H| = 3 * 8 = 24 (the action on V is faithful)   -> 24
+[PASS] |A| = |<H, sigma, tau>| = 96   -> 96
+[PASS] every element of A preserves f (M^T A_f M = A_f), hence acts on Q(4,7)
+[PASS] A permutes the 400 points of Q(4,7)
+       A-orbits on Q(4,7): sizes {2: 1, 6: 1, 8: 1, 24: 4, 48: 6}, total 400
+
+-- S (FMX (2.1) with a = 1, z = 1) ---------------------------------------
+       algebraic conditions alone        : 576 vectors
+       vectors that lie on Q(4,7)        : 48 (= |S|, projectively distinct)
+[PASS] |S| = (q-5)(q^2-1)/2 = 48 at q = 7   -> 48
+[PASS] S consists of points of Q(4,7)
+[PASS] S has z = 1 and x1 x2 != 0 in the z = 1 chart
+       derived characterisation: Norm(y) in {5: 48}, x1*x2 in {3: 48}
+[PASS] S = { x1 x2 = 3, Norm(y) = -2 = 5 } (forced by f = 0 together with the square condition)
+
+-- M = S united with four A-orbits -------------------------------------------
+[PASS] d^2 = a^{-2} + 1 = 2   -> d = 3, d^2 = 2
+[PASS] mu = 3 + t has mu^8 = -1   -> mu^8 = (6, 0); 8 solutions of y^8 = -1, first = (2, 2)
+       O.1  (1,0,1,1)   f = 0, |orbit| =  48   (predicted 48)
+       O.2  (1,1,mu,0)  f = 0, |orbit| =  24   (predicted 24)
+       O.3  (1,1,0,1)   f = 0, |orbit| =   6   (predicted 6)
+       O.4  (-1,1,ad,a) f = 0, |orbit| =  24   (predicted 24)
+[PASS] all four listed representatives are points of Q(4,7) (f = 0)
+[PASS] the orbit lengths are 48, 24, 6, 24 as predicted at q = 7   -> [48, 24, 6, 24]
+[PASS] the four orbits are pairwise disjoint   -> 102
+[PASS] the four orbits are disjoint from S
+[PASS] |M| = 48 + 48 + 24 + 6 + 24 = 150   -> 150
+[PASS] every point of M is a point of Q(4,7)
+
+-- verification: |L cap M| = 3 for all 400 lines -------------------------------
+       line-intersection histogram: {3: 400}
+[PASS] histogram = {3: 400}: M is a 3-ovoid of Q(4,7)   -> {3: 400}
+[PASS] each point of M lies on 8 lines of Q(4,7) (consistency)
+[PASS] the complement is a 5-ovoid (histogram {5: 400}), as it must be   -> {5: 400}
+[PASS] S is a single A-orbit of size 48   -> 48
+[PASS] M is invariant under A (so M is a union of five A-orbits)
+
+-- dualisation: an explicit 3-cover of W(3,7) --------------------------------
+[PASS] |points of W(3,7)| = |PG(3,7)| = 400   -> 400
+[PASS] |H cap Q_K| = |Q(4,7)| = 400 (Klein images of the lines of W(3,7))   -> 400
+[PASS] the 400 Klein images give 400 distinct Lagrangian 2-spaces, i.e. 400 lines of W(3,7)   -> 400
+[PASS] every line of W(3,7) carries q+1 = 8 points
+[PASS] 8 lines of W(3,7) pass through every point   -> [8]
+[PASS] the hyperplane section H cap Q_K is a non-degenerate Q(4,7) in PG(4,7)   -> det = 3
+       canonical diagonals: V -> [1, 1, 1, 3, 3]   H -> [1, 1, 3, 3, 3]
+       (in vector dimension 5 the discriminant scales by c^5 = c, so it is an invariant
+        of the form but NOT of the quadric: the two models are similar, not isometric, as forms)
+[PASS] an explicit linear map T: V -> H with T^T (c A_g) T = A_f exists (a similarity)   -> c = 3
+[PASS] T maps the 400 points of Q(4,7) onto the 400 points of H cap Q_K (f(x) = 0 <=> g(Tx) = 0)
+[PASS] all 150 points of M land on lines of W(3,7)   -> missing = 0
+[PASS] the 150 W-lines are distinct   -> 150
+[PASS] the 150 W-lines are totally isotropic
+       W(3,7) point-cover histogram: {3: 400} (400 points covered)
+[PASS] every one of the 400 points of W(3,7) lies on exactly 3 of the 150 lines (histogram {3: 400})   -> {3: 400}
+[PASS] the 150 lines cover 3 * 400 / 8 = 150 lines worth of incidences   -> 1200 = 1200
+[PASS] the 400 lines of Q(4,7) give 400 distinct points of W(3,7)   -> 400
+[PASS] the duality preserves the full incidence: p on L in Q(4,7) <=> W-point(L) on W-line(p) in W(3,7)   -> 160000 point-line pairs
+[PASS] the 3-cover is exactly the dual image of M   -> 150 lines
+
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\q47-fmx-three-ovoid-20261205\output\three_ovoid.json
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\q47-fmx-three-ovoid-20261205\output\w37_dual.json
+
+==============================================================================
+|M| = 150     |S| = 48     histogram = {3: 400}
+orbit lengths = [48, 24, 6, 24]   (predicted [48, 24, 6, 24])
+W(3,7): 150 lines over 400 points, cover histogram {'3': 400}
+checks: 42/42 passed
+ALL CHECKS PASSED

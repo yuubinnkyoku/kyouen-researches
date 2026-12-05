@@ -1,0 +1,31 @@
+== independent verification ==
+[PASS] the group A rebuilt independently has order 96   -> 96
+[PASS] |S| recomputed independently from the stated conditions (with f = 0) is 48   -> 48
+[PASS] the four independently rebuilt orbit lengths are 48, 24, 6, 24   -> [48, 24, 6, 24]
+[PASS] the four orbits are pairwise disjoint and disjoint from S
+[PASS] the independently rebuilt set M (S + 4 orbits) has 150 points   -> 150
+[PASS] the 150 points in the JSON are EXACTLY the independently rebuilt FMX set   -> 0 symmetric difference
+[PASS] the JSON lists 150 points   -> 150
+[PASS] all 150 are distinct projective points
+[PASS] all 150 satisfy f = 0, recomputed independently from the definition of f
+[PASS] the number of 2-spaces of GF(7)^5 is the Gaussian binomial [5 choose 2]_7 = 140050   -> 140050
+[PASS] exactly 140050 2-spaces were enumerated   -> 140050
+[PASS] exactly 400 of them are totally isotropic, i.e. |lines of Q(4,7)| = 400   -> 400
+[PASS] each such line consists of 8 points
+[PASS] the JSON point_list has 400 entries   -> 400
+[PASS] the JSON point_list is exactly the set of points lying on the 400 independent lines   -> 400
+[PASS] the JSON line_list agrees with the independently enumerated 400 lines   -> 400 vs 400
+       independent line-intersection histogram: {3: 400}
+[PASS] every one of the 400 lines meets the 150 points in exactly 3 points   -> {3: 400}
+[PASS] the JSON histogram agrees   -> {'3': 400}
+[PASS] 150 * 8 = 400 * 3 incidences
+[PASS] |PG(3,7)| = 400   -> 400
+[PASS] the dual file lists 150 lines   -> 150
+[PASS] they are all totally isotropic for <x,y> = x1y2-x2y1+x3y4-x4y3
+[PASS] they are pairwise distinct
+[PASS] every one of the 150 W-lines carries q+1 = 8 points
+       independent W(3,7) point-cover histogram: {3: 400}
+[PASS] every point of W(3,7) lies on exactly 3 of the 150 lines (a 3-cover)   -> {3: 400}
+[PASS] the point sets recorded in the dual file agree with the recomputation
+
+INDEPENDENT VERIFICATION: ALL CHECKS PASSED
