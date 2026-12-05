@@ -46,6 +46,9 @@ artifacts:
 - path: research/experiments/coplanar-3d-box-capacity-20261205/outputs/capZ11-4x4x4-T11-p3233.json
   role: data
   note: T=11 排除・反射照合2
+- path: research/experiments/coplanar-3d-box-capacity-20261205/outputs/capR11-4x4x4-T11-crosscheck.json
+  role: data
+  note: T=11 排除の第二実装による照合（スライスBased一般化 capR11、found:false）
 - path: research/experiments/coplanar-3d-box-capacity-20261205/outputs/capZ11-4x4x4-T10-p3.3.3.1.json
   role: data
   note: T=10 witness その1
@@ -83,15 +86,17 @@ K(4,4,4) = 10。すなわち B(4,4,4) に11石以上の安全配置は存在せ�
 - **T=11 排除**: z-スライスは各≤3石（軸平行スライスは平面）で4枚の和が11
   ⟹ 充填は多重集合 {3,3,3,2} の4配置のいずれか。capZ11.js で4配置すべてを
   完全排除（反射ペア (3,3,3,2)/(2,3,3,3) と (3,3,2,3)/(3,2,3,3) で相互照合）。
+  さらに capR11.js（T=3a−1 へのスライスBased一般化、独立アルゴリズム）でも
+  found:false で一致（2実装での排除）。
 - **T=10 witness**: 4個（z-パターン (3,3,3,1), (3,3,1,3), (3,3,2,2), (3,2,3,2)）。
   代表: (0,0,0),(1,0,0),(3,3,0),(3,1,1),(0,2,1),(3,3,1),(2,0,2),(0,1,2),(1,3,2),(2,1,3)。
   すべて JS 内蔵幾何検証 OK かつ Python 独立検証 PASS。
 
 ## 限界
 
-- T=11 排除は capZ11 単一実装（パターンごとのDFSは完全、刈り込みは違反・
-  マージンの単調条件のみ）。パターン制約なしの全探索（capW）は115秒で
-  完走せず、証拠には使っていない。
+- T=11 排除は capZ11（z-パターン cell DFS）と capR11（スライスBased一般化）の
+  2実装で一致確認済み。パターン制約なしの全探索（capW）は115秒で完走せず、
+  証拠には使っていない。
 - 単一盤面の有限計算であり、立方体系列 K(a,a,a) への外挿はしない。
   既知: K(2,2,2)=5、K(3,3,3)=8、K(4,4,4)=10（3a−1 でも 3a−2 でもない）。
 - Grundy 値・強解決は本項目の範囲外。
