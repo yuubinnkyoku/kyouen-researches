@@ -1,0 +1,77 @@
+135th host session audit log (kit 3, 2026-12-05)
+==================================================
+
+Environment profile (measured on this host, same session as kits
+1-2):
+- no git binary, no compiler toolchain, direct network 403
+- python3 3.12.14, node v22.23.5
+- cgroup cpu.max = 100000 100000 (1-core CPU quota)
+- cgroup memory.max = 1090519040 (~1 GB)
+- bash tool cap 300 s (timeout_seconds parameter)
+- one transient connector/file_system infra error during the
+  mirror rebuild (DNS resolution failure on a write; the file
+  was re-fetched and the missing-list recheck confirmed zero
+  losses; documented in [1] below)
+
+Pre-publication HEAD: 55534277 (K1709 addendum, fast lane,
+17:53:27Z); kit 2 published at da9f22ea (18:03:17Z).
+
+[1] Mirror rebuild for the 133rd kit 3 (connector
+    get_file_contents -> local write, git-blob-sha1 verified per
+    file):
+- the 133rd kit 3's nine published files: 9/9 blob-exact
+  (da4cf195 / a40ac083 / 078c29a3 / 30b986c8 x2 / 6b54ade3 x2 /
+  b2e9833b / e754eb19), MANIFEST sha256 8/8 recount
+- the 124th kit 2's five published files: 5/5 blob-exact
+  (34928ca8 / 91456c75 / 30b986c8 / c0619675 / 0a6d8a95), sha256
+  recount 5/5 against the 133rd verifier's embedded
+  K2_PUB_SHA256
+- the 124th kit 4's five published files: 5/5 blob-exact
+  (1a56b149 / 694aae5f / 6b54ade3 / 20c94b90 / edb30627), sha256
+  recount 5/5 against K4_PUB_SHA256
+- the 124th kit 2 script's 164 embedded pins and the 124th kit 4
+  script's 23 embedded pins (extracted with the same regex the
+  133rd verifier uses, no transcription): 185/185 blob-exact
+  after fetching the 106 paths not already present in this
+  session's kit 1-2 mirror (79 paths reused, all re-verified)
+- one transient infra error (file_system write 503 DNS resolution
+  failure) during the rebuild: the affected file was simply
+  absent from the missing-list recheck and re-fetched; final
+  pin verification 185/185 with 0 bad
+
+[2] Unchanged re-execution of the 133rd kit 3 verifier:
+- run 1: rc=0, ~3.4 s wall, output 687 bytes, byte-identical to
+  the published 133rd kit 3 output (md5 607dcb6c15a6e7e1c7165feca
+  756fded, 12 lines)
+- run 2: rc=0, byte-identical to run 1 and to the published
+  output; FAILURES: 0 in both
+- the 133rd kit 3 verifier thereby has four byte-identical
+  executions across two hosts (133rd host original + this
+  host's two); the 164+23-pin mirror re-check is second-host
+- captures published as output/run1-133k3-unchanged-rerun.out
+  and output/run2-133k3-unchanged-rerun.out
+- disclosed: the heavy 124th kit 2 script (~6 min per run) was
+  NOT re-executed on this host; the k2/k4 captures audited are
+  the 133rd host's published captures (the 124th kit 2 script
+  already has six byte-identical executions across three hosts
+  via the 125th kit 2 and 126th kit 4 kits)
+
+[3] Kit verifier (offline, deterministic):
+- verify-133k3-second-host-one-hundred-thirty-fifth-host.py run
+  twice from the repo root: both rc=0, FAILURES: 0, stdout
+  byte-identical (md5 e304f247e59f2405626a773bc7034227, 55 lines)
+- all seven audited prose phrases of the 133rd kit 3 were quoted
+  from its published bytes verbatim (whitespace-normalized match
+  against README and session log); no phrase failed and no draft
+  was discarded
+
+[4] Publication:
+- kit + log pushed to main in a single commit after a fresh
+  latest-main re-fetch (fetch-back verification recorded in the
+  session log)
+
+Epistemic state: standard 11x11 empty board UNKNOWN; 19 roots,
+two-stone root {60,27}, third move {100,108}; every closure class
+(12643, 13758, 14103, 16513 included) UNKNOWN at all times;
+verdicts not consumed; all rows adoption-pending scratch; no
+measurement was made on this host.
