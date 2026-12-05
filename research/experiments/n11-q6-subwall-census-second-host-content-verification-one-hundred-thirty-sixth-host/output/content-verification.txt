@@ -1,0 +1,24 @@
+[0] checksums: checksums.txt pinned by sha256 and git
+    blob sha1 (== kit 5 pin); 57/57 sha256 exact,
+    coverage exact (57 files on disk == 57 listed), 4
+    dump lines well-formed; the '# non-published
+    full-solution dumps' comment line appears twice in
+    the published bytes (cosmetic, sha-pinned)
+[1] content cross-check: 12 single cells + 4 perm sums +
+    21 calib cells + 15 indep cells + 13 pairverify
+    entries + S(11,19) composition + shadow-identity
+    arithmetic all match the embedded expectations; K1711
+    title numbers and 9 artifact paths verified on disk
+[2] engine re-execution: calib PASS (catalog 17..191 @
+    m=6..16) and 4 census cells (6,19),(6,15),(7,19),
+    (6,18) rerun on this host, each ms-excluded deep-equal
+    with the published JSON (rc=3 for the zero-solution
+    cell is the engine's documented exit convention)
+[3] independent-verifier re-execution: indep_census_q6.py
+    rerun from a temp copy (pinned tree untouched), 4
+    cells (6,15),(6,18),(6,19),(7,19) with N/S exactly
+    matching the published indep_full_results entries
+[4] negative controls: tampered file bytes (sha256),
+    tampered expected value, tampered parsed census and
+    no-op replace guards all behave as designed
+FAILURES: 0
