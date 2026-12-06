@@ -36,6 +36,22 @@ $m=3$ に残る 2 本のモーメント関係）は **本実験の発見では�
 * `q=7, m=2` のスペクトルは 1 パラメータ族 `n_0=n_4=a`, `n_1=n_3=2100-4a`, `n_2=6a-1750`
   (`292 <= a <= 525`) をなし、観測値はすべてこの族に入る。
 
+## 主結果: 4-ovoid は 2 つの 2-ovoid の合併とは限らない
+
+4-ovoid `S`（200 点、全 W 直線に 4 点）が「互いに素な 2-ovoid 2 個の合併」であるとは、
+`T subset S` で全 W 直線にちょうど 2 点を持つものが存在すること（すると `S-T` も 2-ovoid）。
+これは exact-2 cover なので厳密 DFS で決まる（`splitting.py`）。
+
+* **対照**: 互いに素な 2-ovoid 2 個の合併は分割を持ち、DFS が実際に分割を見つけて
+  `T` と `S-T` の両方が 2-ovoid であることを確認した（`valid_2ovoid=True`）。
+  この対照が最初の実装の propagation バグを検出した。
+* **8 個の 4-ovoid witness はすべて分割を持たない**（各 0.5〜1.3 秒で全数探索が閉じる）。
+  独立な HiGHS 実装（`splitting_milp.py`）も同じ判定: 対照 status 0、8 個すべて status 2。
+
+K1518 §5 の既知の 6 個は 4 個の 2-ovoid の合併で 3 軌道。分割可能性は群不変量なので、
+分割不能な上の 8 個は既知の 3 軌道の外側にあり、スペクトルが 6 通りに分かれることと合わせて
+**W(3,7) の 4-ovoid は少なくとも 9 軌道**、「合併型」「非合併型」の 2 種類が存在する。
+
 ## ファイル
 
 | file | 役割 |
@@ -44,7 +60,10 @@ $m=3$ に残る 2 本のモーメント関係）は **本実験の発見では�
 | `search.py` | 焼きなまし（点の交換、defect = `Σ_L (|S∩L|-m)^2`）と総当たり列挙。defect 0 のときだけ採用 |
 | `run.py` | `q=5` の driver。witness を全直線で検証し、スペクトルと JSON を書く |
 | `invariant_witness.py` | `q=7` の driver。群不変に落として軌道変数の 0/1 問題を作り HiGHS で解き、候補を整数で全直線に対して再検証する。no-good cut で相異なる解を列挙 |
+| `splitting.py` | 4-ovoid が 2 つの 2-ovoid の合併かを厳密 DFS で決める（対照つき） |
+| `splitting_milp.py` | 同じ決定問題の独立な MILP 実装（交差検査） |
 | `output/q5.json`, `output/q7_m2.json`, `output/q7_m4.json` | witness の bitmask と、全直線での検査結果・スペクトル |
+| `output/q7_m4_splitting.json`, `output/q7_m4_splitting_milp.json` | 分割可能性の判定（厳密 DFS と MILP） |
 
 ## 使い方
 
@@ -52,6 +71,8 @@ $m=3$ に残る 2 本のモーメント関係）は **本実験の発見では�
 python run.py --q 5 --ms 2 3 --witnesses 3 --steps 60000 --restarts 6 --out output/q5.json
 python invariant_witness.py --m 2 --witnesses 6 --out output/q7_m2.json
 python invariant_witness.py --m 4 --witnesses 4 --out output/q7_m4.json
+python splitting.py          # 厳密 DFS（対照つき）
+python splitting_milp.py     # 独立な MILP 交差検査
 ```
 
 `q=7` は幾何構成に約 20 秒、`m=2` の 12 witness に約 230 秒、`m=4` の 8 witness に約 100 秒。

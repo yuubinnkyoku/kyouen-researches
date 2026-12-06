@@ -1,6 +1,6 @@
 ---
 id: K1782
-title: "極線スペクトル n_j で軌道を分離する方法（先行は K1604）を q=7 の 2-ovoid と 4-ovoid に適用し、それぞれ少なくとも 6 軌道あることを示す（K1771 の 2-ovoid ≥3・K1518 の 4-ovoid 3 軌道を強化）。恒等式は K1603/K1579、方法の先行は K1604 で、本項の増分は数値だけである"
+title: "q=7 の 4-ovoid は 2 つの 2-ovoid の合併とは限らない: 明示的な 8 個はいずれも分割を持たず（厳密探索＋独立 MILP の一致、対照は合格）、既知の 6 個（K1518）は合併なので別の軌道である。スペクトル分離（方法の先行は K1604）と合わせて W(3,7) の 4-ovoid は少なくとも 9 軌道、2-ovoid は少なくとも 6 軌道ある。恒等式は K1603/K1579 のもので本項の増分は数値と分割不能性だけ"
 kind: computation
 status: computed
 topics: [geometry, search-methods, verification]
@@ -8,7 +8,9 @@ aliases:
 - "the n_j spectrum separates m-ovoid orbits (method from K1604)"
 - "distinct polar-line spectra imply non-conjugate m-ovoids"
 - "W(3,7) has at least 6 orbits of two-ovoids"
-- "W(3,7) has at least 6 orbits of four-ovoids"
+- "W(3,7) has at least 6 orbits of four-ovoids and at least 9 in total"
+- "not every four-ovoid of W(3,7) is a union of two disjoint two-ovoids"
+- "the eight explicit four-ovoids have no exact-2 splitting, verified exhaustively with a passing control"
 - "W(3,5) has at least 3 orbits of two-ovoids and at least 2 orbits of three-ovoids"
 - "the six observed two-ovoid spectra of W(3,7) have n_0 = 386, 388, 390, 398, 420, 450"
 relations:
@@ -49,6 +51,18 @@ artifacts:
 - path: research/experiments/w3q-polar-pairing-20261207/run.py
   role: solver
   note: "q=5 用の焼きなまし（defect=Σ_L(|S∩L|−m)^2、点の交換）。defect 0 のときだけ採用し全直線で検証する。"
+- path: research/experiments/w3q-polar-pairing-20261207/splitting.py
+  role: verifier
+  note: "4-ovoid S が 2 つの 2-ovoid の合併か（= T⊆S で全 W 直線にちょうど 2 点）を厳密 DFS で決める。対照（互いに素な 2-ovoid 2 個の合併）では分割を見つけ、8 個の 4-ovoid では全数探索で分割なし。 propagation のバグ（点を in にしたとき現行直線だけ更新）を対照が検出して修正した。"
+- path: research/experiments/w3q-polar-pairing-20261207/splitting_milp.py
+  role: verifier
+  note: "同じ決定問題を HiGHS で解く独立実装。対照は status 0（実行可能）、8 個はすべて status 2（実行不可能）。浮動小数点なので証拠扱い、判定は厳密 DFS 側。"
+- path: research/experiments/w3q-polar-pairing-20261207/output/q7_m4_splitting.json
+  role: data
+  note: "厳密 DFS の結果: split=0, non_split=8。"
+- path: research/experiments/w3q-polar-pairing-20261207/output/q7_m4_splitting_milp.json
+  role: data
+  note: "MILP の交差検査: control_status=0、8 個すべて status=2。"
 - path: research/experiments/w3q-polar-pairing-20261207/pg.py
   role: source
   note: "PG(3,q) の全直線・等方直線・極性 L→L^⊥ の自己完結模型（対合性・等方直線の不動性・非交差を assert）。"
@@ -83,7 +97,7 @@ e n_j(S')$ なら $S$ と $S'$ は共役でない。K1604 が使ったのと同�
 | $q$ | $m$ | witness | 全直線での違反 | 観測した $n_0$ | 本項の下界 | 先行 |
 |---|---|---|---|---|---|---|
 | 7 | 2 | 12 | 0 / 2850 | 386, 388, 390, 398, 420, 450 | **6** | K1771 が 3、K1604 が 2 個を分離 |
-| 7 | 4 | 8 | 0 / 2850 | 10, 12, 17, 18, 20, 30 | **6** | K1518 が 3、K1604 が 3 個を分離 |
+| 7 | 4 | 8 | 0 / 2850 | 10, 12, 17, 18, 20, 30 | **6**（+既知 3 = 9） | K1518 が 3、K1604 が 3 個を分離。8 個とも分割不能 |
 | 5 | 2 | 3 | 0 / 806 | 88, 94, 96 | 3 | 確認した範囲で先行なし |
 | 5 | 3 | 3 | 0 / 806 | 16, 19 | （2） | K1604 が ≥54 で本項は足さない |
 
@@ -93,6 +107,23 @@ e n_j(S')$ なら $S$ と $S'$ は共役でない。K1604 が使ったのと同�
 * $q=7$, $m=4$ は $2m=q+1=8$ なので上界ではなく相補性 $k+k\circ\iota=8$。$n_0$ は 10 から 30 まで動く。
 * K1579 が報告した $q=7,m=2$ の $n_j=(388,548,578,548,388)$ は本項の独立模型でも同じ値として
   再現した（独立 reproduction）。本項が上の表で追加するのは他の 5 値である。
+
+## 4-ovoid は 2 つの 2-ovoid の合併とは限らない（本項の主結果）
+
+$S$ を 4-ovoid（$|S|=200$、全 $W$ 直線に 4 点）とする。$S$ が互いに素な 2-ovoid 2 個の合併であるとは、
+$T\subset S$ で全 $W$ 直線にちょうど 2 点を持つものが存在することである（すると $S\setminus T$ も
+2-ovoid になり、$|T|=100$ は自動）。これは exact-2 cover なので厳密 DFS で決まる。
+
+* **対照**: 互いに素な 2-ovoid 2 個の合併（本項の witness から構成、4-ovoid であることも検証）は
+  分割を持ち、DFS が実際に $T$ を見つけて $T$ と $S\setminus T$ の両方が 2-ovoid であることを確認した。
+* **8 個の 4-ovoid witness はすべて分割を持たない**（各 0.5〜1.3 秒で全数探索が閉じる）。
+  独立な MILP 実装も同じ判定（対照 status 0、8 個すべて status 2）を与えた。
+
+K1518 §5 は「既知の 6 個の 4-ovoid は 4 個の 2-ovoid の合併で、ちょうど 3 軌道を占める」と
+記録している。分割可能性は群不変量（$S=T\sqcup T'$ なら $gS=gT\sqcup gT'$）なので、
+分割を持たない上の 8 個は**既知の 3 軌道の外側**にある。さらに 8 個のスペクトルは 6 通りに分かれる
+ので、4-ovoid は少なくとも $3+6=9$ 軌道、しかも「合併型」と「非合併型」という 2 種類が存在する。
+
 
 ## 限界
 
