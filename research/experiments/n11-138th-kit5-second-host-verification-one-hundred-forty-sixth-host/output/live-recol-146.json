@@ -1,0 +1,4550 @@
+{
+ "protocol": "independent list_commits walk from 82cd61b6 back to the exclusive bound a4303bed (45 entries, a4303bed at index 38) + one get_commit per commit, detail=stats, perPage=100; ff13e50b re-collected in 5 pages at perPage=100; pagination facts re-verified at perPage=30",
+ "window": {
+  "start_exclusive": "a4303beddc4fc40be319978cc3e752128ed1bb3d",
+  "end": "82cd61b63393e9a3617644d93e6faa147f6be595",
+  "commits": 38
+ },
+ "commits": [
+  {
+   "sha": "92db738dfec96a57a220cd428ad5962f13e4f07a",
+   "author_date": "2026-12-05T12:34:36Z",
+   "committer_date": "2026-12-05T12:34:36Z",
+   "stats": {
+    "additions": 896,
+    "total": 896
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-class14103-second-host-verification-one-hundred-twenty-ninth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 17
+    },
+    {
+     "filename": "research/experiments/n11-class14103-second-host-verification-one-hundred-twenty-ninth-host/README.md",
+     "status": "added",
+     "additions": 184
+    },
+    {
+     "filename": "research/experiments/n11-class14103-second-host-verification-one-hundred-twenty-ninth-host/output/calibration-k18.txt",
+     "status": "added",
+     "additions": 2
+    },
+    {
+     "filename": "research/experiments/n11-class14103-second-host-verification-one-hundred-twenty-ninth-host/output/crosscheck-vs-128th.txt",
+     "status": "added",
+     "additions": 7
+    },
+    {
+     "filename": "research/experiments/n11-class14103-second-host-verification-one-hundred-twenty-ninth-host/output/raw-indet-15m.txt",
+     "status": "added",
+     "additions": 8
+    },
+    {
+     "filename": "research/experiments/n11-class14103-second-host-verification-one-hundred-twenty-ninth-host/output/raw-passA.txt",
+     "status": "added",
+     "additions": 61
+    },
+    {
+     "filename": "research/experiments/n11-class14103-second-host-verification-one-hundred-twenty-ninth-host/output/raw-passB.txt",
+     "status": "added",
+     "additions": 53
+    },
+    {
+     "filename": "research/experiments/n11-class14103-second-host-verification-one-hundred-twenty-ninth-host/output/results-class14103-rows598-650.csv",
+     "status": "added",
+     "additions": 54
+    },
+    {
+     "filename": "research/experiments/n11-class14103-second-host-verification-one-hundred-twenty-ninth-host/reference/128th-kit/PROVENANCE.txt",
+     "status": "added",
+     "additions": 11
+    },
+    {
+     "filename": "research/experiments/n11-class14103-second-host-verification-one-hundred-twenty-ninth-host/reference/128th-kit/output/calibration-k18.txt",
+     "status": "added",
+     "additions": 2
+    },
+    {
+     "filename": "research/experiments/n11-class14103-second-host-verification-one-hundred-twenty-ninth-host/reference/128th-kit/output/raw-indet-15m.txt",
+     "status": "added",
+     "additions": 8
+    },
+    {
+     "filename": "research/experiments/n11-class14103-second-host-verification-one-hundred-twenty-ninth-host/reference/128th-kit/output/raw-passA.txt",
+     "status": "added",
+     "additions": 61
+    },
+    {
+     "filename": "research/experiments/n11-class14103-second-host-verification-one-hundred-twenty-ninth-host/reference/128th-kit/output/raw-passB.txt",
+     "status": "added",
+     "additions": 53
+    },
+    {
+     "filename": "research/experiments/n11-class14103-second-host-verification-one-hundred-twenty-ninth-host/reference/128th-kit/output/results-class14103-rows598-650.csv",
+     "status": "added",
+     "additions": 54
+    },
+    {
+     "filename": "research/experiments/n11-class14103-second-host-verification-one-hundred-twenty-ninth-host/reference/128th-kit/scen/queue14103.csv",
+     "status": "added",
+     "additions": 53
+    },
+    {
+     "filename": "research/experiments/n11-class14103-second-host-verification-one-hundred-twenty-ninth-host/scen/queue14103.csv",
+     "status": "added",
+     "additions": 53
+    },
+    {
+     "filename": "research/experiments/n11-class14103-second-host-verification-one-hundred-twenty-ninth-host/scripts/driver14103.sh",
+     "status": "added",
+     "additions": 43
+    },
+    {
+     "filename": "research/experiments/n11-class14103-second-host-verification-one-hundred-twenty-ninth-host/scripts/verify-vs-128th.py",
+     "status": "added",
+     "additions": 65
+    },
+    {
+     "filename": "research/log/2026-12-05-n11-class14103-second-host-verification-one-hundred-twenty-ninth-host.md",
+     "status": "added",
+     "additions": 107
+    }
+   ]
+  },
+  {
+   "sha": "c5d781858b3df6f24d29375acbbb02aa7821ca0a",
+   "author_date": "2026-12-05T12:55:41Z",
+   "committer_date": "2026-12-05T12:55:41Z",
+   "stats": {
+    "additions": 1221,
+    "total": 1221
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-session-closeout-chain-audit-one-hundred-thirtieth-host/README.md",
+     "status": "added",
+     "additions": 167
+    },
+    {
+     "filename": "research/experiments/n11-session-closeout-chain-audit-one-hundred-thirtieth-host/output/audit-logs.txt",
+     "status": "added",
+     "additions": 122
+    },
+    {
+     "filename": "research/experiments/n11-session-closeout-chain-audit-one-hundred-thirtieth-host/output/second-host-verification.txt",
+     "status": "added",
+     "additions": 63
+    },
+    {
+     "filename": "research/experiments/n11-session-closeout-chain-audit-one-hundred-thirtieth-host/scripts/session-closeout-chain-audit-one-hundred-thirtieth-host.py",
+     "status": "added",
+     "additions": 746
+    },
+    {
+     "filename": "research/log/2026-12-05-n11-session-closeout-chain-audit-one-hundred-thirtieth-host.md",
+     "status": "added",
+     "additions": 123
+    }
+   ]
+  },
+  {
+   "sha": "820c77a6b0878c90459593fc846a1ca0e3c6d397",
+   "author_date": "2026-12-05T13:03:34Z",
+   "committer_date": "2026-12-05T13:03:34Z",
+   "stats": {
+    "additions": 1367,
+    "total": 1367
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/README.md",
+     "status": "added",
+     "additions": 143
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/scripts/analyze_d2_node.js",
+     "status": "added",
+     "additions": 66
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/scripts/analyze_mu6_levels.py",
+     "status": "added",
+     "additions": 46
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/scripts/search_mu6_census.js",
+     "status": "added",
+     "additions": 572
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/scripts/verify_fast_geom.py",
+     "status": "added",
+     "additions": 78
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/scripts/verify_mu6_census.py",
+     "status": "added",
+     "additions": 462
+    }
+   ]
+  },
+  {
+   "sha": "bb45c0ce7d51558bafa1b48dd12193bb9740983b",
+   "author_date": "2026-12-05T13:04:02Z",
+   "committer_date": "2026-12-05T13:04:02Z",
+   "stats": {
+    "additions": 2149,
+    "total": 2149
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/analyze_m10_s18.txt",
+     "status": "added",
+     "additions": 6
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/analyze_m11_s19.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/analyze_m12_s18.txt",
+     "status": "added",
+     "additions": 5
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/calib_node.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/calib_py.json",
+     "status": "added",
+     "additions": 12
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/census_m10_s17.json",
+     "status": "added",
+     "additions": 870
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/census_m10_s18.err",
+     "status": "added",
+     "additions": 10
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/census_m10_s18.json",
+     "status": "added",
+     "additions": 442
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/census_m10_s18.jsonl.md5",
+     "status": "added",
+     "additions": 2
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/census_m11_s19_p0.json",
+     "status": "added",
+     "additions": 64
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/census_m11_s19_p1.json",
+     "status": "added",
+     "additions": 64
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/census_m11_s19_p2.json",
+     "status": "added",
+     "additions": 64
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/census_m11_s19_p3.json",
+     "status": "added",
+     "additions": 64
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/census_m12_s18.err",
+     "status": "added",
+     "additions": 10
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/census_m12_s18.json",
+     "status": "added",
+     "additions": 442
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/checksums.txt",
+     "status": "added",
+     "additions": 69
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/controlW_node.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/controlW_py.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/determinism.json",
+     "status": "added",
+     "additions": 10
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fastgeom_m10_s18.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fastgeom_m11_s19.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fastgeom_m12_s18.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/geom_m10_s17.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/geom_m10_s18_head2k.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/geom_m11_s19_head2k.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/geom_m12_s18.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/m11_s19_perm_md5.txt",
+     "status": "added",
+     "additions": 4
+    }
+   ]
+  },
+  {
+   "sha": "18fda0e71829adfa4a4fcf98a5d9b435ac4c0120",
+   "author_date": "2026-12-05T13:04:31Z",
+   "committer_date": "2026-12-05T13:04:31Z",
+   "stats": {
+    "additions": 4089,
+    "total": 4089
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m10_s18_p0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m10_s18_p1.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m10_s18_p2.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m10_s18_p3.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m10_s18_p4.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m10_s18_p5.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m10_s18_p6.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m10_s18_p7.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m10_s18_p8.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m10_s18_p9.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p0_i0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p0_i132.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p0_i198.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p0_i264.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p0_i66.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p1_i0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p1_i231.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p1_i308.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p1_i385.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p2_i0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p2_i231.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p2_i308.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p2_i385.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p3_i0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p3_i154.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p3_i231.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p3_i308.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p3_i385.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m11_s19_p3_i77.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m12_s18_p0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m12_s18_p1.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m12_s18_p2.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m12_s18_p3.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m12_s18_p4.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m12_s18_p5.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m12_s18_p6.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m12_s18_p7.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m12_s18_p8.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/fullperm_m12_s18_p9.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/sample_m10_s18_head2k.jsonl",
+     "status": "added",
+     "additions": 2000
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/sample_m10_s18_head50.jsonl",
+     "status": "added",
+     "additions": 50
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/sample_m11_s19_head2k.jsonl",
+     "status": "added",
+     "additions": 2000
+    }
+   ]
+  },
+  {
+   "sha": "2c008bd2e54cd1774a10b9e184dabe71d2582f53",
+   "author_date": "2026-12-05T13:05:02Z",
+   "committer_date": "2026-12-05T13:05:02Z",
+   "stats": {
+    "additions": 12328,
+    "total": 12328
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-20261205/output/census_m12_s18.jsonl",
+     "status": "added",
+     "additions": 12328
+    }
+   ]
+  },
+  {
+   "sha": "2ed841da5c16ba0012229080a507996b0ed0d6a9",
+   "author_date": "2026-12-05T13:05:43Z",
+   "committer_date": "2026-12-05T13:05:43Z",
+   "stats": {
+    "additions": 397,
+    "total": 397
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/README.md",
+     "status": "added",
+     "additions": 89
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m6_s12.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m6_s12_orig.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m7_s13.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m7_s13_orig.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f1.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f10.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f11.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f12.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f13.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f14.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f15.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f16.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f17.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f18.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f2.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f3.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f4.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f5.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f6.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f7.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f8.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/brute_m8_s14_f9.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/checksums.txt",
+     "status": "added",
+     "additions": 24
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/output/summary.json",
+     "status": "added",
+     "additions": 141
+    },
+    {
+     "filename": "research/experiments/four-row-q6-m8-brute-20261205/scripts/brute_q6_m8.js",
+     "status": "added",
+     "additions": 120
+    }
+   ]
+  },
+  {
+   "sha": "a3a5f5da7ebd398cfbe38e10e2ed096e7d96c676",
+   "author_date": "2026-12-05T13:08:44Z",
+   "committer_date": "2026-12-05T13:08:44Z",
+   "stats": {
+    "additions": 855,
+    "total": 855
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-connector-get-commit-pagination-audit-114th-window-seventh-host-verification-one-hundred-thirtieth-host/README.md",
+     "status": "added",
+     "additions": 127
+    },
+    {
+     "filename": "research/experiments/n11-connector-get-commit-pagination-audit-114th-window-seventh-host-verification-one-hundred-thirtieth-host/output/audit-logs.txt",
+     "status": "added",
+     "additions": 111
+    },
+    {
+     "filename": "research/experiments/n11-connector-get-commit-pagination-audit-114th-window-seventh-host-verification-one-hundred-thirtieth-host/output/second-host-verification.txt",
+     "status": "added",
+     "additions": 62
+    },
+    {
+     "filename": "research/experiments/n11-connector-get-commit-pagination-audit-114th-window-seventh-host-verification-one-hundred-thirtieth-host/scripts/connector-get-commit-pagination-audit-114th-window-seventh-host-verification-one-hundred-thirtieth-host.py",
+     "status": "added",
+     "additions": 472
+    },
+    {
+     "filename": "research/log/2026-12-05-n11-connector-get-commit-pagination-audit-kit2-seventh-host-verification-one-hundred-thirtieth-host.md",
+     "status": "added",
+     "additions": 83
+    }
+   ]
+  },
+  {
+   "sha": "7b30ae4abd277bb05c53795ecd5a7754d8baeb66",
+   "author_date": "2026-12-05T13:09:02Z",
+   "committer_date": "2026-12-05T13:09:02Z",
+   "stats": {
+    "additions": 324,
+    "deletions": 24,
+    "total": 348
+   },
+   "files": [
+    {
+     "filename": "research/knowledge/items/K1662-four-row-q6-q7-mu-values.md",
+     "status": "modified",
+     "additions": 24
+    },
+    {
+     "filename": "research/knowledge/items/K1698-four-row-q6-mu-plus-one-census-m10-m11.md",
+     "status": "modified",
+     "additions": 48
+    },
+    {
+     "filename": "research/knowledge/items/K1699-four-row-q6-mu-plus-two-census-m10-m11.md",
+     "status": "added",
+     "additions": 128
+    },
+    {
+     "filename": "research/log/2026-12-05-four-row-q6-mu1p2-census.md",
+     "status": "added",
+     "additions": 124
+    }
+   ]
+  },
+  {
+   "sha": "03d3421d035cdfb7e1d75b92fd371d83591e7286",
+   "author_date": "2026-12-05T13:15:24Z",
+   "committer_date": "2026-12-05T13:15:24Z",
+   "stats": {
+    "additions": 860,
+    "total": 860
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-connector-get-commit-pagination-audit-seventh-host-verification-one-hundred-thirtieth-host/README.md",
+     "status": "added",
+     "additions": 122
+    },
+    {
+     "filename": "research/experiments/n11-connector-get-commit-pagination-audit-seventh-host-verification-one-hundred-thirtieth-host/output/audit-logs.txt",
+     "status": "added",
+     "additions": 111
+    },
+    {
+     "filename": "research/experiments/n11-connector-get-commit-pagination-audit-seventh-host-verification-one-hundred-thirtieth-host/output/second-host-verification.txt",
+     "status": "added",
+     "additions": 63
+    },
+    {
+     "filename": "research/experiments/n11-connector-get-commit-pagination-audit-seventh-host-verification-one-hundred-thirtieth-host/scripts/connector-get-commit-pagination-audit-seventh-host-verification-one-hundred-thirtieth-host.py",
+     "status": "added",
+     "additions": 485
+    },
+    {
+     "filename": "research/log/2026-12-05-n11-connector-get-commit-pagination-audit-kit3-seventh-host-verification-one-hundred-thirtieth-host.md",
+     "status": "added",
+     "additions": 79
+    }
+   ]
+  },
+  {
+   "sha": "69dc9b3f0877136ffa690d7d9e56226df45e30a7",
+   "author_date": "2026-12-05T13:31:30Z",
+   "committer_date": "2026-12-05T13:31:30Z",
+   "stats": {
+    "additions": 1845,
+    "total": 1845
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/README.md",
+     "status": "added",
+     "additions": 196
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/scripts/analyze_mu6p1.py",
+     "status": "added",
+     "additions": 55
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/scripts/analyze_mu6p2.py",
+     "status": "added",
+     "additions": 134
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/scripts/fullperm_driver.sh",
+     "status": "added",
+     "additions": 8
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/scripts/merge_census.py",
+     "status": "added",
+     "additions": 36
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/scripts/search_mu6_census.js",
+     "status": "added",
+     "additions": 572
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/scripts/verify_mu6_census.py",
+     "status": "added",
+     "additions": 462
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/scripts/verify_mu6p2_digest.py",
+     "status": "added",
+     "additions": 180
+    },
+    {
+     "filename": "research/knowledge/items/K1700-four-row-q6-mu1p2-census-m6-m9.md",
+     "status": "added",
+     "additions": 114
+    },
+    {
+     "filename": "research/log/2026-12-05-four-row-q6-mu1p2-census-m6-m9.md",
+     "status": "added",
+     "additions": 88
+    }
+   ]
+  },
+  {
+   "sha": "e7f4e4c124c96509b0dbc41b482befd450fd1e02",
+   "author_date": "2026-12-05T13:31:41Z",
+   "committer_date": "2026-12-05T13:31:41Z",
+   "stats": {
+    "additions": 21231,
+    "total": 21231
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/analysis_mu1.txt",
+     "status": "added",
+     "additions": 21
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/analysis_mu2.txt",
+     "status": "added",
+     "additions": 21
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m10_s18.json",
+     "status": "added",
+     "additions": 442
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m10_s18.log",
+     "status": "added",
+     "additions": 10
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m11_s19.json",
+     "status": "added",
+     "additions": 200
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m11_s19.log",
+     "status": "added",
+     "additions": 21
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m11_s19_p0.json",
+     "status": "added",
+     "additions": 64
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m11_s19_p0.log",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m11_s19_p1.json",
+     "status": "added",
+     "additions": 64
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m11_s19_p1.log",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m11_s19_p2.json",
+     "status": "added",
+     "additions": 64
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m11_s19_p2.log",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m11_s19_p3.json",
+     "status": "added",
+     "additions": 64
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m11_s19_p3.log",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m6_s13.json",
+     "status": "added",
+     "additions": 4570
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m6_s13.log",
+     "status": "added",
+     "additions": 104
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m6_s14.json",
+     "status": "added",
+     "additions": 3492
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m6_s14.log",
+     "status": "added",
+     "additions": 80
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m7_s14.json",
+     "status": "added",
+     "additions": 3492
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m7_s14.log",
+     "status": "added",
+     "additions": 80
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m7_s15.json",
+     "status": "added",
+     "additions": 2434
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m7_s15.log",
+     "status": "added",
+     "additions": 56
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m8_s15.json",
+     "status": "added",
+     "additions": 2434
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m8_s15.log",
+     "status": "added",
+     "additions": 56
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m8_s16.json",
+     "status": "added",
+     "additions": 1519
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m8_s16.log",
+     "status": "added",
+     "additions": 35
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m9_s17.json",
+     "status": "added",
+     "additions": 870
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m9_s17.log",
+     "status": "added",
+     "additions": 20
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m9_s18.json",
+     "status": "added",
+     "additions": 442
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m9_s18.log",
+     "status": "added",
+     "additions": 10
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/checksums.txt",
+     "status": "added",
+     "additions": 9
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/control10.json",
+     "status": "added",
+     "additions": 34
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/control10z.json",
+     "status": "added",
+     "additions": 35
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/d2_orbit_stats.json",
+     "status": "added",
+     "additions": 95
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/d2_orbit_stats_mu1.json",
+     "status": "added",
+     "additions": 88
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/d2_orbit_stats_mu2.json",
+     "status": "added",
+     "additions": 90
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/dedup_check.json",
+     "status": "added",
+     "additions": 57
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/determinism.json",
+     "status": "added",
+     "additions": 85
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/geom_m10_s18_sample.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/geom_m11_s19_sample.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/geom_m6_s13.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/geom_m6_s14.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/geom_m7_s14.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/geom_m7_s15.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/geom_m8_s15.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/geom_m8_s16.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/geom_m9_s17.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/geom_m9_s18_sample.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/node_calib.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/py_census_calib.json",
+     "status": "added",
+     "additions": 12
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/py_controlW.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/second_host_vs_k1699.json",
+     "status": "added",
+     "additions": 45
+    }
+   ]
+  },
+  {
+   "sha": "ff13e50b1f35b7313dd2800c45a42cacd69a9ab6",
+   "author_date": "2026-12-05T13:32:02Z",
+   "committer_date": "2026-12-05T13:32:02Z",
+   "stats": {
+    "additions": 431,
+    "total": 431
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm1.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm10.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm100.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm101.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm102.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm103.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm11.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm12.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm13.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm14.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm15.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm16.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm17.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm18.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm19.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm2.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm20.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm21.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm22.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm23.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm24.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm25.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm26.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm27.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm28.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm29.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm3.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm30.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm31.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm32.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm33.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm34.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm35.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm36.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm37.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm38.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm39.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm4.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm40.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm41.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm42.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm43.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm44.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm45.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm46.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm47.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm48.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm49.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm5.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm50.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm51.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm52.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm53.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm54.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm55.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm56.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm57.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm58.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm59.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm6.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm60.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm61.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm62.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm63.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm64.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm65.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm66.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm67.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm68.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm69.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm7.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm70.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm71.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm72.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm73.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm74.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm75.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm76.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm77.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm78.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm79.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm8.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm80.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm81.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm82.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm83.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm84.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm85.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm86.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm87.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm88.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm89.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm9.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm90.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm91.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm92.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm93.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm94.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm95.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm96.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm97.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm98.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s13/perm99.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm1.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm10.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm11.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm12.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm13.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm14.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm15.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm16.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm17.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm18.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm19.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm2.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm20.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm21.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm22.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm23.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm24.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm25.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm26.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm27.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm28.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm29.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm3.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm30.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm31.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm32.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm33.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm34.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm35.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm36.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm37.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm38.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm39.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm4.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm40.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm41.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm42.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm43.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm44.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm45.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm46.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm47.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm48.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm49.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm5.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm50.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm51.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm52.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm53.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm54.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm55.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm56.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm57.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm58.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm59.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm6.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm60.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm61.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm62.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm63.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm64.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm65.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm66.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm67.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm68.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm69.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm7.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm70.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm71.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm72.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm73.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm74.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm75.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm76.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm77.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm78.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm79.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm8.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m6_s14/perm9.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm1.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm10.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm11.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm12.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm13.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm14.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm15.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm16.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm17.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm18.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm19.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm2.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm20.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm21.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm22.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm23.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm24.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm25.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm26.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm27.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm28.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm29.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm3.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm30.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm31.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm32.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm33.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm34.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm35.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm36.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm37.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm38.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm39.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm4.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm40.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm41.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm42.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm43.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm44.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm45.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm46.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm47.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm48.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm49.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm5.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm50.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm51.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm52.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm53.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm54.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm55.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm56.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm57.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm58.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm59.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm6.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm60.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm61.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm62.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm63.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm64.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm65.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm66.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm67.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm68.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm69.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm7.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm70.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm71.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm72.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm73.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm74.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm75.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm76.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm77.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm78.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm79.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm8.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s14/perm9.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm1.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm10.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm11.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm12.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm13.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm14.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm15.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm16.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm17.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm18.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm19.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm2.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm20.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm21.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm22.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm23.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm24.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm25.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm26.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm27.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm28.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm29.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm3.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm30.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm31.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm32.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm33.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm34.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm35.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm36.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm37.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm38.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm39.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm4.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm40.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm41.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm42.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm43.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm44.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm45.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm46.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm47.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm48.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm49.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm5.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm50.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm51.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm52.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm53.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm54.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm55.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm6.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm7.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm8.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m7_s15/perm9.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm1.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm10.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm11.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm12.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm13.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm14.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm15.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm16.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm17.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm18.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm19.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm2.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm20.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm21.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm22.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm23.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm24.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm25.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm26.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm27.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm28.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm29.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm3.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm30.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm31.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm32.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm33.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm34.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm35.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm36.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm37.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm38.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm39.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm4.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm40.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm41.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm42.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm43.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm44.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm45.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm46.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm47.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm48.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm49.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm5.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm50.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm51.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm52.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm53.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm54.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm55.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm6.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm7.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm8.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s15/perm9.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm1.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm10.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm11.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm12.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm13.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm14.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm15.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm16.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm17.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm18.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm19.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm2.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm20.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm21.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm22.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm23.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm24.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm25.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm26.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm27.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm28.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm29.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm3.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm30.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm31.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm32.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm33.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm34.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm4.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm5.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm6.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm7.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm8.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m8_s16/perm9.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm1.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm10.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm11.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm12.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm13.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm14.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm15.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm16.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm17.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm18.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm19.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm2.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm3.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm4.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm5.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm6.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm7.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm8.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_m9_s17/perm9.json",
+     "status": "added",
+     "additions": 1
+    }
+   ],
+   "pagination100": [
+    {
+     "page": 1,
+     "n": 100
+    },
+    {
+     "page": 2,
+     "n": 100
+    },
+    {
+     "page": 3,
+     "n": 100
+    },
+    {
+     "page": 4,
+     "n": 100
+    },
+    {
+     "page": 5,
+     "n": 31
+    }
+   ]
+  },
+  {
+   "sha": "e3afa497a2215f5c661dfaa86c51096f42b497c3",
+   "author_date": "2026-12-05T13:32:10Z",
+   "committer_date": "2026-12-05T13:32:10Z",
+   "stats": {
+    "additions": 30,
+    "total": 30
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m10_s18/perm0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m10_s18/perm1.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m10_s18/perm2.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m10_s18/perm3.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m10_s18/perm4.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m10_s18/perm5.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m10_s18/perm6.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m10_s18/perm7.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m10_s18/perm8.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m10_s18/perm9.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m11_s19/perm0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m11_s19/perm1.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m11_s19/perm2.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m11_s19/perm3.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m9_s18/perm0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m9_s18/perm1.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m9_s18/perm2.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m9_s18/perm3.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m9_s18/perm4.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m9_s18/perm5.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m9_s18/perm6.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m9_s18/perm7.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m9_s18/perm8.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/fullperm_digest_m9_s18/perm9.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/spotcheck/m10_p0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/spotcheck/m10_p5.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/spotcheck/m11_p0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/spotcheck/m11_p1.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/spotcheck/m9_p0.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/spotcheck/m9_p5.json",
+     "status": "added",
+     "additions": 1
+    }
+   ]
+  },
+  {
+   "sha": "2aab0b6c216df6454ae6826af052f36bb649ec66",
+   "author_date": "2026-12-05T13:32:35Z",
+   "committer_date": "2026-12-05T13:32:35Z",
+   "stats": {
+    "additions": 4284,
+    "total": 4284
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m6_s13.jsonl",
+     "status": "added",
+     "additions": 1372
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m7_s14.jsonl",
+     "status": "added",
+     "additions": 1324
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m8_s15.jsonl",
+     "status": "added",
+     "additions": 1588
+    }
+   ]
+  },
+  {
+   "sha": "cfd87b3da65e6523ed9d1e27f8869299553d4cb9",
+   "author_date": "2026-12-05T13:32:44Z",
+   "committer_date": "2026-12-05T13:32:44Z",
+   "stats": {
+    "additions": 7066,
+    "total": 7066
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m6_s14.jsonl",
+     "status": "added",
+     "additions": 7066
+    }
+   ]
+  },
+  {
+   "sha": "1631bed39813f64ff15218d0982ea8cc5b8ed85e",
+   "author_date": "2026-12-05T13:32:54Z",
+   "committer_date": "2026-12-05T13:32:54Z",
+   "stats": {
+    "additions": 11474,
+    "total": 11474
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m7_s15.jsonl",
+     "status": "added",
+     "additions": 11474
+    }
+   ]
+  },
+  {
+   "sha": "e873a3a188f679861055b44bfada5cbde6848ccb",
+   "author_date": "2026-12-05T13:33:04Z",
+   "committer_date": "2026-12-05T13:33:04Z",
+   "stats": {
+    "additions": 11193,
+    "total": 11193
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m8_s16.part00",
+     "status": "added",
+     "additions": 11193
+    }
+   ]
+  },
+  {
+   "sha": "bc03e5500759231929c0fe664bf3715e9cc3bf36",
+   "author_date": "2026-12-05T13:33:13Z",
+   "committer_date": "2026-12-05T13:33:13Z",
+   "stats": {
+    "additions": 11151,
+    "total": 11151
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m8_s16.part01",
+     "status": "added",
+     "additions": 11151
+    },
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m8_s16.part02",
+     "status": "added",
+     "additions": null
+    }
+   ]
+  },
+  {
+   "sha": "678392ae1100fa1eaf4f3cd2e34a0be38701780a",
+   "author_date": "2026-12-05T13:33:39Z",
+   "committer_date": "2026-12-05T13:33:39Z",
+   "stats": {
+    "additions": 11060,
+    "total": 11060
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m9_s17.part00",
+     "status": "added",
+     "additions": 11060
+    }
+   ]
+  },
+  {
+   "sha": "f938d430e9853c1cc58e28706de64c635dad389f",
+   "author_date": "2026-12-05T13:33:48Z",
+   "committer_date": "2026-12-05T13:33:48Z",
+   "stats": {
+    "additions": 10998,
+    "total": 10998
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m9_s17.part01",
+     "status": "added",
+     "additions": 10998
+    }
+   ]
+  },
+  {
+   "sha": "b68f778034499a1ffc49b873c751b983567ea6c7",
+   "author_date": "2026-12-05T13:33:57Z",
+   "committer_date": "2026-12-05T13:33:57Z",
+   "stats": {
+    "additions": 10940,
+    "total": 10940
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m9_s17.part02",
+     "status": "added",
+     "additions": 10940
+    }
+   ]
+  },
+  {
+   "sha": "eaa766c33e2051bff9ed3483f796639907c0ad0f",
+   "author_date": "2026-12-05T13:34:08Z",
+   "committer_date": "2026-12-05T13:34:08Z",
+   "stats": {
+    "additions": 10899,
+    "total": 10899
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m9_s17.part03",
+     "status": "added",
+     "additions": 10899
+    }
+   ]
+  },
+  {
+   "sha": "438f55843d774dcb8b44a983b9de90fe59d7c94f",
+   "author_date": "2026-12-05T13:34:17Z",
+   "committer_date": "2026-12-05T13:34:17Z",
+   "stats": {
+    "additions": 10937,
+    "total": 10937
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m9_s17.part04",
+     "status": "added",
+     "additions": 10937
+    }
+   ]
+  },
+  {
+   "sha": "196051f4576c72b1dbe4aca1350d3e32457171a1",
+   "author_date": "2026-12-05T13:34:25Z",
+   "committer_date": "2026-12-05T13:34:25Z",
+   "stats": {
+    "additions": 10911,
+    "total": 10911
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m9_s17.part05",
+     "status": "added",
+     "additions": 10911
+    }
+   ]
+  },
+  {
+   "sha": "ad62332b7efc9a98636bf14a200a05f27b571a82",
+   "author_date": "2026-12-05T13:34:33Z",
+   "committer_date": "2026-12-05T13:34:33Z",
+   "stats": {
+    "additions": 10951,
+    "total": 10951
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m9_s17.part06",
+     "status": "added",
+     "additions": 10951
+    }
+   ]
+  },
+  {
+   "sha": "85b9f4878adee7907a4d614cfe204e3f3c96f355",
+   "author_date": "2026-12-05T13:34:42Z",
+   "committer_date": "2026-12-05T13:34:42Z",
+   "stats": {
+    "additions": 7514,
+    "total": 7514
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m9_s17.part07",
+     "status": "added",
+     "additions": 7514
+    }
+   ]
+  },
+  {
+   "sha": "f0325980c4c84025b88847e3d8231c684686a95a",
+   "author_date": "2026-12-05T13:35:45Z",
+   "committer_date": "2026-12-05T13:35:45Z",
+   "stats": {
+    "additions": 2122,
+    "total": 2122
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q6-mu1p2-census-m6-m9-20261205/output/census_m8_s16.part02",
+     "status": "modified",
+     "additions": 2122
+    }
+   ]
+  },
+  {
+   "sha": "d57e2c8861963b414cf8fd27f9ea01dc6f67e053",
+   "author_date": "2026-12-05T13:58:09Z",
+   "committer_date": "2026-12-05T13:58:09Z",
+   "stats": {
+    "additions": 1284,
+    "total": 1284
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/README.md",
+     "status": "added",
+     "additions": 104
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/brute_mitm_node.jsonl",
+     "status": "added",
+     "additions": 8
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/brute_py.jsonl",
+     "status": "added",
+     "additions": 3
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/calib_node.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/calib_py.json",
+     "status": "added",
+     "additions": 10
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/census_m7_s24.jsonl",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/census_result_m7_s24.json",
+     "status": "added",
+     "additions": 64
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/checksums.txt",
+     "status": "added",
+     "additions": 2
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/controlW_node.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/controlW_py.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/enum_m7_m9.jsonl",
+     "status": "added",
+     "additions": 3
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/enum_m8_regen.log",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/geom_m7_s24.log",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/geom_m8_s24.log",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/ie_node_m14_m16.jsonl",
+     "status": "added",
+     "additions": 9
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/ie_node_m7_m13.jsonl",
+     "status": "added",
+     "additions": 21
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/ie_py_m14.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/ie_py_m15.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/ie_py_m16.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/ie_py_m7_m13.jsonl",
+     "status": "added",
+     "additions": 7
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/tamper_tests.jsonl",
+     "status": "added",
+     "additions": 3
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/scripts/count_allfull.js",
+     "status": "added",
+     "additions": 279
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/scripts/count_allfull.py",
+     "status": "added",
+     "additions": 135
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/scripts/count_allfull_tamper1.js",
+     "status": "added",
+     "additions": 279
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/scripts/enum_allfull.py",
+     "status": "added",
+     "additions": 77
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/scripts/tamper_binding4.py",
+     "status": "added",
+     "additions": 135
+    },
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/scripts/tamper_sign.py",
+     "status": "added",
+     "additions": 135
+    }
+   ]
+  },
+  {
+   "sha": "f357150d7fb4db6c460919f7b3d00d8a329158ad",
+   "author_date": "2026-12-05T13:58:22Z",
+   "committer_date": "2026-12-05T13:58:22Z",
+   "stats": {
+    "additions": 4466,
+    "total": 4466
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/README.md",
+     "status": "added",
+     "additions": 71
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/output/analysis_m10_s23.json",
+     "status": "added",
+     "additions": 116
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/output/census_m10_s22.err",
+     "status": "added",
+     "additions": 10
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/output/census_m10_s23.err",
+     "status": "added",
+     "additions": 4
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/output/census_m10_s23.md5",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/output/census_m10_s23_rerun.err",
+     "status": "added",
+     "additions": 4
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/output/census_m11_s23.err",
+     "status": "added",
+     "additions": 4
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/output/census_result_m10_s22.json",
+     "status": "added",
+     "additions": 442
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/output/census_result_m10_s23.json",
+     "status": "added",
+     "additions": 190
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/output/census_result_m10_s23_rerun.json",
+     "status": "added",
+     "additions": 190
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/output/census_result_m11_s23.json",
+     "status": "added",
+     "additions": 190
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/output/fastgeom_m10_s23.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/output/fullperm_m10_s23_p0.log",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/output/fullperm_m10_s23_p1.log",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/output/fullperm_m10_s23_p2.log",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/output/fullperm_m10_s23_p3.log",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/output/geom_m10_s23_head2k.log",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/output/sample_m10_s23_head2k.jsonl",
+     "status": "added",
+     "additions": 2000
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/scripts/analyze_m10_s23.py",
+     "status": "added",
+     "additions": 57
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/scripts/census_stage2_q7.py",
+     "status": "added",
+     "additions": 532
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/scripts/search_mu7_census.js",
+     "status": "added",
+     "additions": 561
+    },
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/scripts/verify_fast_geom_q7.py",
+     "status": "added",
+     "additions": 88
+    }
+   ]
+  },
+  {
+   "sha": "ad2675d4ad0bdb5bbedddbbdbbed9796aa6a96c0",
+   "author_date": "2026-12-05T13:58:30Z",
+   "committer_date": "2026-12-05T13:58:30Z",
+   "stats": {
+    "additions": 316,
+    "total": 316
+   },
+   "files": [
+    {
+     "filename": "research/knowledge/items/K1701-four-row-q7-allfull-count.md",
+     "status": "added",
+     "additions": 127
+    },
+    {
+     "filename": "research/knowledge/items/K1702-four-row-q7-mu2-m10-census.md",
+     "status": "added",
+     "additions": 95
+    },
+    {
+     "filename": "research/log/2026-12-05-four-row-q7-allfull-count-mu2-census.md",
+     "status": "added",
+     "additions": 94
+    }
+   ]
+  },
+  {
+   "sha": "55dd38108681c6b70b4d1a9ddd9447a760ff0b4f",
+   "author_date": "2026-12-05T13:58:46Z",
+   "committer_date": "2026-12-05T13:58:46Z",
+   "stats": {
+    "additions": 10514,
+    "total": 10514
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/census_m8_s24.part00",
+     "status": "added",
+     "additions": 10514
+    }
+   ]
+  },
+  {
+   "sha": "f9e581edb0dc2ca087f9045af0a927eeb29a66cb",
+   "author_date": "2026-12-05T13:59:15Z",
+   "committer_date": "2026-12-05T13:59:15Z",
+   "stats": {
+    "additions": 10514,
+    "total": 10514
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/census_m8_s24.part01",
+     "status": "added",
+     "additions": 10514
+    }
+   ]
+  },
+  {
+   "sha": "e2fff42daaee5e17770ec23aee872d472f8f4545",
+   "author_date": "2026-12-05T13:59:36Z",
+   "committer_date": "2026-12-05T13:59:36Z",
+   "stats": {
+    "additions": 10514,
+    "total": 10514
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/census_m8_s24.part02",
+     "status": "added",
+     "additions": 10514
+    }
+   ]
+  },
+  {
+   "sha": "fcde3f3fbb785b3447d484960123bc124687f0be",
+   "author_date": "2026-12-05T13:59:51Z",
+   "committer_date": "2026-12-05T13:59:51Z",
+   "stats": {
+    "additions": 10513,
+    "total": 10513
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q7-allfull-count-20261205/output/census_m8_s24.part03",
+     "status": "added",
+     "additions": 10513
+    }
+   ]
+  },
+  {
+   "sha": "712228f191ca2a13bf905f56a8e1e662cb0dc294",
+   "author_date": "2026-12-05T14:01:25Z",
+   "committer_date": "2026-12-05T14:01:25Z",
+   "stats": {
+    "additions": 3,
+    "deletions": 3,
+    "total": 6
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q7-mu2-census-20261205/README.md",
+     "status": "modified",
+     "additions": 1
+    },
+    {
+     "filename": "research/knowledge/items/K1702-four-row-q7-mu2-m10-census.md",
+     "status": "modified",
+     "additions": 2
+    }
+   ]
+  },
+  {
+   "sha": "be38d403705f207242de1b9b4c1ce7be0678a5dd",
+   "author_date": "2026-12-05T14:06:17Z",
+   "committer_date": "2026-12-05T14:06:17Z",
+   "stats": {
+    "additions": 14384,
+    "total": 14384
+   },
+   "files": [
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/README.md",
+     "status": "added",
+     "additions": 73
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_m7_s19.err",
+     "status": "added",
+     "additions": 56
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_m7_s20.err",
+     "status": "added",
+     "additions": 35
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_m7_s21.err",
+     "status": "added",
+     "additions": 20
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_m7_s22.err",
+     "status": "added",
+     "additions": 10
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_m7_s23.err",
+     "status": "added",
+     "additions": 4
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_m8_s19.err",
+     "status": "added",
+     "additions": 56
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_m8_s20.err",
+     "status": "added",
+     "additions": 35
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_m8_s21.err",
+     "status": "added",
+     "additions": 20
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_m8_s22.err",
+     "status": "added",
+     "additions": 10
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_m8_s23.err",
+     "status": "added",
+     "additions": 4
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_m9_s21.err",
+     "status": "added",
+     "additions": 20
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_m9_s22.err",
+     "status": "added",
+     "additions": 10
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_m9_s23.err",
+     "status": "added",
+     "additions": 4
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_result_m7_s19.json",
+     "status": "added",
+     "additions": 2434
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_result_m7_s20.json",
+     "status": "added",
+     "additions": 1519
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_result_m7_s21.json",
+     "status": "added",
+     "additions": 870
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_result_m7_s22.json",
+     "status": "added",
+     "additions": 442
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_result_m7_s23.json",
+     "status": "added",
+     "additions": 190
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_result_m8_s19.json",
+     "status": "added",
+     "additions": 2434
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_result_m8_s20.json",
+     "status": "added",
+     "additions": 1519
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_result_m8_s21.json",
+     "status": "added",
+     "additions": 870
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_result_m8_s22.json",
+     "status": "added",
+     "additions": 442
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_result_m8_s23.json",
+     "status": "added",
+     "additions": 190
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_result_m9_s21.json",
+     "status": "added",
+     "additions": 870
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_result_m9_s22.json",
+     "status": "added",
+     "additions": 442
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/census_result_m9_s23.json",
+     "status": "added",
+     "additions": 190
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/checksums.txt",
+     "status": "added",
+     "additions": 18
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fastgeom_census_m7_s19.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fastgeom_census_m7_s20.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fastgeom_census_m7_s21.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fastgeom_census_m7_s22.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fastgeom_census_m7_s23.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fastgeom_census_m8_s19.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fastgeom_census_m8_s20.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fastgeom_census_m8_s21.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fastgeom_census_m8_s22.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fastgeom_census_m8_s23.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fastgeom_census_m9_s21.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fastgeom_census_m9_s22.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fastgeom_census_m9_s23.json",
+     "status": "added",
+     "additions": 1
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fullperm_m7_s19.log",
+     "status": "added",
+     "additions": 56
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fullperm_m7_s20.log",
+     "status": "added",
+     "additions": 35
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fullperm_m7_s21.log",
+     "status": "added",
+     "additions": 20
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fullperm_m7_s22.log",
+     "status": "added",
+     "additions": 10
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fullperm_m7_s23.log",
+     "status": "added",
+     "additions": 4
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fullperm_m8_s19.log",
+     "status": "added",
+     "additions": 56
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fullperm_m8_s20.log",
+     "status": "added",
+     "additions": 35
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fullperm_m8_s21.log",
+     "status": "added",
+     "additions": 20
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fullperm_m8_s22.log",
+     "status": "added",
+     "additions": 10
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fullperm_m8_s23.log",
+     "status": "added",
+     "additions": 4
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fullperm_m9_s21.log",
+     "status": "added",
+     "additions": 20
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fullperm_m9_s22.log",
+     "status": "added",
+     "additions": 10
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/fullperm_m9_s23.log",
+     "status": "added",
+     "additions": 4
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/sample_m7_s19_head100.jsonl",
+     "status": "added",
+     "additions": 100
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/sample_m7_s20_head100.jsonl",
+     "status": "added",
+     "additions": 100
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/sample_m7_s21_head100.jsonl",
+     "status": "added",
+     "additions": 100
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/sample_m7_s22_head100.jsonl",
+     "status": "added",
+     "additions": 100
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/sample_m7_s23_head100.jsonl",
+     "status": "added",
+     "additions": 100
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/sample_m8_s19_head100.jsonl",
+     "status": "added",
+     "additions": 100
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/sample_m8_s20_head100.jsonl",
+     "status": "added",
+     "additions": 100
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/sample_m8_s21_head100.jsonl",
+     "status": "added",
+     "additions": 100
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/sample_m8_s22_head100.jsonl",
+     "status": "added",
+     "additions": 100
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/sample_m8_s23_head100.jsonl",
+     "status": "added",
+     "additions": 100
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/sample_m9_s21_head100.jsonl",
+     "status": "added",
+     "additions": 100
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/sample_m9_s22_head100.jsonl",
+     "status": "added",
+     "additions": 100
+    },
+    {
+     "filename": "research/experiments/four-row-q7-level-frequency-table-20261205/output/sample_m9_s23_head100.jsonl",
+     "status": "added",
+     "additions": 100
+    }
+   ]
+  },
+  {
+   "sha": "82cd61b63393e9a3617644d93e6faa147f6be595",
+   "author_date": "2026-12-05T14:06:25Z",
+   "committer_date": "2026-12-05T14:06:25Z",
+   "stats": {
+    "additions": 145,
+    "total": 145
+   },
+   "files": [
+    {
+     "filename": "research/knowledge/items/K1703-four-row-q7-level-frequency-table.md",
+     "status": "added",
+     "additions": 90
+    },
+    {
+     "filename": "research/log/2026-12-05-four-row-q7-level-frequency-table.md",
+     "status": "added",
+     "additions": 55
+    }
+   ]
+  }
+ ],
+ "pagination100_ff13e50b": [
+  {
+   "page": 1,
+   "n": 100
+  },
+  {
+   "page": 2,
+   "n": 100
+  },
+  {
+   "page": 3,
+   "n": 100
+  },
+  {
+   "page": 4,
+   "n": 100
+  },
+  {
+   "page": 5,
+   "n": 31
+  }
+ ],
+ "pagination30": {
+  "18fda0e7": [
+   30,
+   12
+  ],
+  "e7f4e4c1": [
+   30,
+   22
+  ],
+  "e3afa497": [
+   30,
+   0
+  ],
+  "be38d403": [
+   30,
+   30,
+   7
+  ],
+  "ff13e50b": [
+   30,
+   30,
+   30,
+   30,
+   30,
+   30,
+   30,
+   30,
+   30,
+   30,
+   30,
+   30,
+   30,
+   30,
+   11
+  ]
+ }
+}
