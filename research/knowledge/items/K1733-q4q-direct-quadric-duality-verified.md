@@ -16,7 +16,7 @@ relations:
 - type: verifies
   target: K1716
   note: "K1716 (8) は q=3 の点側 0/432/0 と直線側 36/324/36 を完全探索で確定した。本項は直線側 36/324/36 が『双対越しの Q(4,3)』ではなく、quadric から直接構成した Q(4,3) 自身の個数であることを、双対を仮定せずに測って確認する。道具は同じ enumerate_exact.py"
-- type: corrects
+- type: related
   target: K1731
   note: "K1731 は transvection の閉包 25920 を『点への忠実作用の全体』としたが、それは PSp(4,3) で全群の指数 2。similitude λg も等方性を保つので collineation であり、全群は位数 51840。K1731 の 2-cover 162+162 はこの指数 2 部分群での分解で、全群では 1 軌道 324（固定群 160）。本項 (5) がその実測"
 - type: related
