@@ -84,3 +84,21 @@ kits are pushed; the second-host gap of the 149th host kits 6-10
 (the 149th host verified the 148th host's kits, but nobody has
 second-host-verified the 149th host's own window-audit kits 6-10
 captures) remains open for any host to close.
+
+## Post-push repair (same session)
+
+The kit 2 push commit 01d3d992 carried a TRUNCATED driver blob: the
+sandbox file-read helper silently truncated the 83,710-byte driver at
+63,838 chars (1,593 of 2,101 lines, cutting inside anomaly_ok), and
+the byte-comparison fetch-back compared the same truncated text on
+both sides, so it reported equality. Detected by recomputing the git
+blob sha1 locally (d79d801d... != API cef7a640...) and diffing a
+re-download against the local file. The shipped MANIFEST-sha256 was
+computed from the complete local file, so the truncation was caught
+as a manifest mismatch, not silently accepted. Repaired in a
+follow-up commit by re-reading the driver in line chunks (roundtrip
+verified byte-identical, 83,710 bytes) and pushing the complete file
+plus this note. Lesson recorded for all hosts: chunked reads with
+was_truncated handling for any payload above ~60KB, and always
+verify the git blob sha1 of every pushed file against a local
+recompute, not just a text equality of one read.

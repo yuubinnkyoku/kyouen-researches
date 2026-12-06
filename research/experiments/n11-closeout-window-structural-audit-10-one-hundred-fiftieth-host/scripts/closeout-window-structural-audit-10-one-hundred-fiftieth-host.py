@@ -1591,3 +1591,511 @@ def anomaly_ok(data):
     if new_nl - old_nl != api_readme_add:
         return False
     # true additions: README delta + measured lines of the 29 added
+    # files; every visible per-file addition equals the measured line
+    # count; the stat-less file measures 59 lines
+    true_adds = new_nl - old_nl
+    statless_lines = None
+    for f in rec["files"]:
+        if f["filename"] == readme:
+            continue
+        m = mb[f["filename"] + "@" + b]
+        lines = m["nl"] if m["trailing"] else m["nl"] + 1
+        if f["additions"] is not None:
+            if f["additions"] != lines:
+                return False
+        else:
+            statless_lines = lines
+        true_adds += lines
+    if statless_lines != 59:
+        return False
+    if true_adds != a["true_diffstat"]["additions"]:
+        return False
+    if a["true_diffstat"]["deletions"] != 0:
+        return False
+    # the inflation is exactly stats minus true
+    if (a["stats_minus_true"]["additions"]
+            != a["api_stats"]["additions"] - true_adds):
+        return False
+    if (a["stats_minus_true"]["deletions"]
+            != a["api_stats"]["deletions"]):
+        return False
+    return True
+
+
+def chain_dates_ok(data):
+    by = recs_by_sha(data)
+    dates = [by[s]["committer_date"] for s in data["chain_head_first"]]
+    return all(dates[i] > dates[i + 1] for i in range(len(dates) - 1))
+
+
+def authors_ok(data):
+    return all(c["author_date"] == c["committer_date"]
+               for c in all_records(data))
+
+
+def dates_distinct(data):
+    ds = [c["committer_date"] for c in all_records(data)]
+    return len(set(ds)) == len(ds)
+
+
+def adjacency_ok(data):
+    w = data["walks_perPage3"]
+    merge_shas = {m["merge"] for m in data["merges"]}
+    chain = data["chain_head_first"]
+    for i, s in enumerate(chain):
+        if s in merge_shas:
+            continue
+        nxt = chain[i + 1] if i + 1 < len(chain) else data["chain_exit"]
+        if w[s][1] != nxt:
+            return False
+    # the bypass: the chain exit is NOT the bound, but IS the bound's
+    # parent (new variant of the series)
+    if data["chain_exit"] == data["bound"]:
+        return False
+    if w[data["bound"]][1] != data["chain_exit"]:
+        return False
+    arms = data["side_arms"]
+    if len(arms) != 5:
+        return False
+    # arm 1: the 149th host kits 11-14 chain into the common ancestor
+    # 8bc077af of merge ae00b2f1
+    m2 = [x for x in data["merges"]
+          if x["merge"].startswith("ae00b2f1")][0]
+    for i, s in enumerate(arms[:4]):
+        nxt = arms[i + 1] if i + 1 < 4 else m2["common_ancestor"]
+        if w[s][1] != nxt:
+            return False
+    # arm 2: 37154dc8 chains into the bound
+    if w[arms[4]][1] != data["bound"]:
+        return False
+    return True
+
+
+def merge_walks_ok(data):
+    w = data["walks_perPage3"]
+    by = recs_by_sha(data)
+    for m in data["merges"]:
+        ent = w[m["merge"]]
+        if ent[0] != m["merge"]:
+            return False
+        if m["merge"].startswith("8bc077af"):
+            # both parents at walk positions 1-2
+            if {ent[1], ent[2]} != {m["first_parent"],
+                                    m["second_parent"]}:
+                return False
+        else:
+            # ae00b2f1: first parent at position 1; the second parent
+            # is NOT in the perPage=3 walk; it sits at position 3 of
+            # the perPage=4 walk, explained by date order
+            if ent[1] != m["first_parent"]:
+                return False
+            if m["second_parent"] in ent[:3]:
+                return False
+            w4 = data["second_merge_walk_perPage4"]
+            if w4[0] != m["merge"] or w4[3] != m["second_parent"]:
+                return False
+            if w4[1] != m["first_parent"]:
+                return False
+            # the intervening entry is dated strictly between the two
+            if (by[m["second_parent"]]["committer_date"]
+                    >= by[w4[2]]["committer_date"]):
+                return False
+    return True
+
+
+def merge_signature_ok(data, m8):
+    """Net-line formulation (kit 9 phenomenon (a)): every file in the
+    merge diff is created within the side (first touch status
+    \"added\") and absent at the first parent, so merge additions ==
+    side additions - side deletions (final line count) and merge
+    deletions == 0."""
+    by = recs_by_sha(data)
+    m = [x for x in data["merges"] if x["merge"].startswith(m8)][0]
+    net = {}
+    first_touch = {}
+    for sc in m["side_commits"]:
+        for f in by[sc]["files"]:
+            e = net.setdefault(f["filename"],
+                               {"additions": 0, "deletions": 0})
+            e["additions"] += (f["additions"] if f["additions"]
+                               is not None else 0)
+            e["deletions"] += f["deletions"]
+            first_touch.setdefault(f["filename"], f["status"])
+    mf = {f["filename"]: f for f in by[m["merge"]]["files"]}
+    if set(mf) != set(net):
+        return False
+    for k in net:
+        if first_touch[k] != "added":
+            return False
+        if mf[k]["additions"] != net[k]["additions"] - net[k]["deletions"]:
+            return False
+        if mf[k]["deletions"] != 0:
+            return False
+    # every second-side commit links into the side or to the ancestor
+    for sc in m["side_commits"]:
+        w = data["walks_perPage3"][sc]
+        if w[1] != m["common_ancestor"] and w[1] not in m["side_commits"]:
+            return False
+    # both merges' second parents are window side arms
+    if m["second_parent"] not in data["side_arms"]:
+        return False
+    # the 8bc077af second side contains the bound itself
+    if m["merge"].startswith("8bc077af"):
+        if data["bound"] not in m["side_commits"]:
+            return False
+    return True
+
+
+def probes_ok(data):
+    by = recs_by_sha(data)
+    for p in data["probes"]:
+        m = [x for x in data["merges"] if x["merge"] == p["merge"]][0]
+        if p["at_first_parent"].get("present"):
+            return False
+        if not p["at_second_parent"].get("present"):
+            return False
+        if not p["at_merge"].get("present"):
+            return False
+        if p["at_second_parent"].get("len") != p["at_merge"].get("len"):
+            return False
+        if not p.get("sp_bytes_eq_mg"):
+            return False
+        side_files = set()
+        for sc in m["side_commits"]:
+            side_files |= {f["filename"] for f in by[sc]["files"]}
+        if p["file"] not in side_files:
+            return False
+    return len(data["probes"]) == 2
+
+
+def ancestry_ok(data):
+    """Prefix shape: all 12 window members dated after the bound, so
+    hw[0:12] == the window (as a set; date-ordered) and hw[12] == the
+    bound."""
+    hw = data["head_walk_perPage25"]
+    bw = data["bound_walk_perPage15"]
+    winset = {c["sha"] for c in data["commit_records"]}
+    if len(winset) != 12:
+        return False
+    if set(hw[0:12]) != winset:
+        return False
+    if hw[12] != data["bound"]:
+        return False
+    if hw[13:25] != bw[1:13]:
+        return False
+    # the prefix is date-ordered (strictly decreasing committer dates)
+    by = recs_by_sha(data)
+    dates = [by[s]["committer_date"] for s in hw[0:13]]
+    if not all(dates[i] > dates[i + 1] for i in range(len(dates) - 1)):
+        return False
+    return True
+
+
+def expdir(p):
+    parts = p.split("/")
+    if (len(parts) >= 3 and parts[0] == "research"
+            and parts[1] == "experiments"):
+        return parts[2]
+    return None
+
+
+def separation_ok(data):
+    kit_ns = {
+        "63976e47": "n11-148th-kit6-second-host-verification"
+                    "-one-hundred-fiftieth-host",
+        "37154dc8": "n11-closeout-window-structural-audit-9"
+                    "-one-hundred-forty-ninth-host",
+        "f9c02888": "n11-148th-kit10-second-host-verification"
+                    "-one-hundred-forty-ninth-host",
+        "68b8ae70": "n11-148th-kit9-second-host-verification"
+                    "-one-hundred-forty-ninth-host",
+        "1cfcc3d5": "n11-148th-kit8-second-host-verification"
+                    "-one-hundred-forty-ninth-host",
+        "509a8d22": "n11-148th-kit7-second-host-verification"
+                    "-one-hundred-forty-ninth-host",
+    }
+    by = recs_by_sha(data)
+    for c in all_records(data):
+        paths = [f["filename"] for f in c["files"]]
+        if not all(p.startswith("research/") for p in paths):
+            return False
+        s8 = c["sha"][:8]
+        if s8 in kit_ns:
+            ns = kit_ns[s8]
+            for p in paths:
+                if not (ns in p or p.startswith("research/log/")):
+                    return False
+        elif s8 in ("7b79638f", "c24ba37a"):
+            for p in paths:
+                if not p.startswith("research/knowledge/items/"):
+                    return False
+        elif s8 in ("eb50bf88", "b53564a6"):
+            for p in paths:
+                if not p.startswith(
+                        "research/experiments/"
+                        "w37-odd-order-symmetry-20261206/"):
+                    return False
+    # each merge's experiment dirs are exactly its second side's
+    for m in data["merges"]:
+        side_dirs = set()
+        for sc in m["side_commits"]:
+            for f in by[sc]["files"]:
+                d = expdir(f["filename"])
+                if d:
+                    side_dirs.add(d)
+        mdirs = ({expdir(p) for p in
+                  (f["filename"] for f in by[m["merge"]]["files"])}
+                 - {None})
+        if mdirs != side_dirs:
+            return False
+    return True
+
+
+def pins_ok(data):
+    for p in data["blob_pins_at_head"]:
+        if not HEX40.match(p["api_blob_sha1"]):
+            return False
+        if p["api_blob_sha1"] != p["local_git_blob_sha1"]:
+            return False
+    return len(data["blob_pins_at_head"]) == 5
+
+
+def continuity_ok(data):
+    return (data["bound_commit_record"] == KIT10_HEAD_RECORD
+            and data["kit10_dataset_sha256_at_head"] == KIT10_DATASET_SHA256)
+
+
+def main():
+    print("n11 150th host kit 2: structural closeout chain audit of")
+    print("the window (3db2b139, 63976e47] - 12 commits (7 chain + 5")
+    print("side arms), 2 merges (both series firsts), fifth")
+    print("bound-bypass window of the series with a new variant: the")
+    print("chain exit e505fa2f IS the bound's parent. New walk")
+    print("phenomenon: ae00b2f1's second parent sits at walk position")
+    print("3 (date-ordered), gated via second_merge_walk_perPage4. New")
+    print("stats phenomenon (b): b53564a6's API stats (+6950/-12) are")
+    print("irreproducible from the API per-file data (+6130/-0, one")
+    print("stat-less file); a 31-blob measurement gives the true")
+    print("diffstat +6189/-0, so the API stats are inflated by")
+    print("+761/-12, re-derived and gated from measured_blobs.")
+    print("audit-only; no game-theoretic measurement; standard 11x11")
+    print("empty board UNKNOWN; all rows adoption-pending; verdict not")
+    print("consumed; nodes/wall_s are df-pn bookkeeping.")
+    print()
+
+    # [0] own payload integrity
+    man = {}
+    for line in (KIT / "MANIFEST-sha256").read_text().splitlines():
+        if line.strip():
+            h, p = line.split("  ", 1)
+            man[p] = h
+    payload = ["README.md",
+               "scripts/closeout-window-structural-audit-10"
+               "-one-hundred-fiftieth-host.py",
+               "output/window-audit-data-150-kit2.json"]
+    check("0.1 own manifest covers exactly the payload files",
+          set(man) == set(payload), f"{len(man)} entries")
+    check("0.2 own manifest sha256 all match",
+          all(sha256f(KIT / p) == man[p] for p in payload))
+    dj = KIT / "output" / "window-audit-data-150-kit2.json"
+    check("0.3 shipped data JSON sha256 == pinned constant",
+          sha256f(dj) == DATA_SHA256)
+    shipped = json.loads(dj.read_text())
+    check("0.4 shipped data JSON == embedded DATA", shipped == DATA)
+
+    w = DATA["window"]
+
+    # [1] window shape
+    shas = [c["sha"] for c in DATA["commit_records"]]
+    chain_set = set(s[:8] for s in DATA["chain_head_first"])
+    side_set = set(s[:8] for s in DATA["side_arms"])
+    check("1.1 window has 12 commits, all distinct",
+          len(shas) == w["commits"] and len(set(shas)) == 12,
+          str(len(shas)))
+    check("1.2 chain (7) + side arms (5) partition the window",
+          len(chain_set) == 7 and len(side_set) == 5
+          and chain_set.isdisjoint(side_set)
+          and chain_set | side_set == set(s[:8] for s in shas))
+    check("1.3 head/bound/chain-exit recorded; exit != bound and "
+          "exit == the bound's parent (new bypass variant)",
+          DATA["head"] == shas[0]
+          and DATA["bound"]
+          == "3db2b139fd48de816fe562ed89984ada53fdb705"
+          and DATA["chain_exit"]
+          == "e505fa2fcaae126221e29dcfa8f3c6fac09ba466"
+          and DATA["chain_exit"] != DATA["bound"])
+    check("1.4 continuity: bound record == kit 10 head record; kit 10",
+          continuity_ok(DATA))
+
+    # [2] arithmetic
+    check("2.1 per-file sums equal recorded stats (12/13 records; "
+          "b53564a6 deferred to 2.3)",
+          per_commit_sums_ok(DATA))
+    pi, adds, dels = stats_aggregates(DATA)
+    check("2.2 window aggregates re-derived from stats (12 records; "
+          "API-stats-based, see 2.3)",
+          (pi, adds, dels) == (w["path_instances"], w["adds_sum"],
+                               w["dels_sum"]),
+          f"{pi} / {adds} / {dels}")
+    check("2.3 b53564a6 stats anomaly: visible sums +6130/-0, one "
+          "stat-less file, 31-blob measurement, true +6189/-0, "
+          "inflation +761/-12",
+          anomaly_ok(DATA))
+
+    # [3] dates
+    check("3.1 chain committer dates strictly decreasing toward exit",
+          chain_dates_ok(DATA))
+    check("3.2 author == committer (13/13)", authors_ok(DATA))
+    check("3.3 all 13 committer dates distinct", dates_distinct(DATA))
+
+    # [4] adjacency
+    check("4.1 chain links + exit link + both side-arm chains + bound "
+          "parent link == chain exit (new variant)",
+          adjacency_ok(DATA))
+
+    # [5] merge characterization
+    check("5.1 merge 8bc077af: both parents in walk(M, perPage=3)",
+          merge_walks_ok(DATA))
+    check("5.2 merge ae00b2f1: first parent at walk(M,3) position 1, "
+          "second parent at walk(M,4) position 3 (date-ordered, "
+          "gated)",
+          merge_walks_ok(DATA))
+    check("5.3 merge 8bc077af diff == net-line signature of the "
+          "2-commit second side (3db2b139+37154dc8)",
+          merge_signature_ok(DATA, "8bc077af"))
+    check("5.4 merge ae00b2f1 diff == net-line signature of the "
+          "4-commit second side (509a8d22+1cfcc3d5+68b8ae70+f9c02888)",
+          merge_signature_ok(DATA, "ae00b2f1"))
+    check("5.5 content probes consistent with first-parent "
+          "conclusions",
+          probes_ok(DATA), f"{len(DATA['probes'])} probes")
+
+    # [6] ancestry (prefix shape)
+    check("6.1 hw[0:12] == window (date-ordered set), hw[12] == "
+          "bound, continuation hw[13:25] == bw[1:13], deepest "
+          "5ec13ec2",
+          ancestry_ok(DATA), DATA["head_walk_perPage25"][24][:8])
+
+    # [7] separation
+    check("7.1 all paths in research namespaces; publishing commits "
+          "confined to own namespace + log; math commits one "
+          "experiment dir; K1733 commits knowledge items only; each "
+          "merge's dirs == its side's dirs",
+          separation_ok(DATA))
+
+    # [8] blob pins
+    check("8.1 blob pins at head: API sha == local recompute (5/5)",
+          pins_ok(DATA), str(len(DATA["blob_pins_at_head"])))
+
+    # [9] negative controls
+    t = copy.deepcopy(DATA)
+    t["commit_records"][0]["files"][0]["additions"] += 1
+    check("9.N1 tampered per-file addition detected",
+          not per_commit_sums_ok(t))
+
+    t = copy.deepcopy(DATA)
+    del t["commit_records"][0]["files"][0]
+    pi2, _, _ = stats_aggregates(t)
+    check("9.N2 removed path-instance detected",
+          pi2 != w["path_instances"] or not per_commit_sums_ok(t))
+
+    t = copy.deepcopy(DATA)
+    t["commit_records"][0]["committer_date"] = "2026-12-06T10:00:00Z"
+    check("9.N3 tampered chain date detected", not chain_dates_ok(t))
+
+    t = copy.deepcopy(DATA)
+    t["walks_perPage3"][
+        "c24ba37a4a8a823d675693d435e20abaa7aa5ca3"][1] = "0" * 40
+    check("9.N4 broken chain link detected", not adjacency_ok(t))
+
+    t = copy.deepcopy(DATA)
+    for f in t["commit_records"][8]["files"]:
+        if f.get("additions"):
+            f["additions"] += 1
+    check("9.N5 tampered merge diff (net-line, 8bc077af) detected",
+          not merge_signature_ok(t, "8bc077af"))
+
+    t = copy.deepcopy(DATA)
+    t["head_walk_perPage25"][13] = "1" * 40
+    check("9.N6 tampered ancestry continuation position detected",
+          not ancestry_ok(t))
+
+    t = copy.deepcopy(DATA)
+    t["blob_pins_at_head"][0]["local_git_blob_sha1"] = "2" * 40
+    check("9.N7 wrong blob pin detected", not pins_ok(t))
+
+    t = copy.deepcopy(DATA)
+    t["window"]["adds_sum"] += 1
+    _, adds2, _ = stats_aggregates(t)
+    check("9.N8 tampered window aggregate detected",
+          adds2 != t["window"]["adds_sum"])
+
+    t = copy.deepcopy(DATA)
+    t["chain_exit"] = t["bound"]
+    check("9.N9 chain exit rewritten to the bound (bypass erased) "
+          "detected", not adjacency_ok(t))
+
+    t = copy.deepcopy(DATA)
+    t["commit_records"][7]["files"][0]["additions"] += 1
+    check("9.N10 tampered second-side record breaks the net-line "
+          "merge signature (ae00b2f1)",
+          not merge_signature_ok(t, "ae00b2f1"))
+
+    t = copy.deepcopy(DATA)
+    t["merges"].append({"merge": DATA["head"], "first_parent": "a" * 40,
+                        "second_parent": "b" * 40,
+                        "common_ancestor": "c" * 40, "side_commits": []})
+    check("9.N11 fake merge injection detected", not merge_walks_ok(t))
+
+    t = copy.deepcopy(DATA)
+    t["bound_commit_record"]["msg_head"] += "x"
+    check("9.N12 broken kit 10 continuity pin detected",
+          not continuity_ok(t))
+
+    t = copy.deepcopy(DATA)
+    t["head_walk_perPage25"][4] = "3" * 40
+    check("9.N13 tampered side-arm position (hw offset 4) detected",
+          not ancestry_ok(t))
+
+    t = copy.deepcopy(DATA)
+    key = ("research/experiments/w37-odd-order-symmetry-20261206/"
+           "output/orbinc_p3_00_lines.txt@b53564a6"
+           "bb7f4f4c3dbca184a3d956dda36fff3b")
+    t["b53564a6_stats_anomaly"]["measured_blobs"][key]["nl"] += 1
+    check("9.N14 tampered measured blob line count detected",
+          not anomaly_ok(t))
+
+    t = copy.deepcopy(DATA)
+    rec = [c for c in t["commit_records"]
+           if c["sha"].startswith("b53564a6")][0]
+    for f in rec["files"]:
+        if f["additions"] is None:
+            f["additions"] = 59
+    check("9.N15 stat-less file given fake stats detected",
+          not anomaly_ok(t))
+
+    t = copy.deepcopy(DATA)
+    t["second_merge_walk_perPage4"][3] = "4" * 40
+    check("9.N16 tampered second-parent walk position detected",
+          not merge_walks_ok(t))
+
+    t = copy.deepcopy(DATA)
+    t["b53564a6_stats_anomaly"]["stats_minus_true"]["additions"] += 1
+    check("9.N17 tampered stats inflation constant detected",
+          not anomaly_ok(t))
+
+    print()
+    if failures:
+        print(f"summary: FAILURES: {len(failures)} ({', '.join(failures)})")
+        raise SystemExit(1)
+    print("summary: ALL GATES PASS")
+    print("epistemic state: standard 11x11 empty board, 19 central-reply")
+    print("roots, two-stone root {60,27}, third move {100,108}, S2 and all")
+    print("closure classes remain UNKNOWN at every point of this kit. This")
+    print("kit is a structural audit of the repository closeout chain")
+    print("only; it performs no game-theoretic measurement and makes no")
+    print("claim about any verdict.")
+
+
+if __name__ == "__main__":
+    main()
