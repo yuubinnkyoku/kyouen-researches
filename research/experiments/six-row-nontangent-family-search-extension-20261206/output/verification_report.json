@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-06",
+ "claimedRange": "11 <= m <= 98049 (t* <= 196098 = 2(98049-1)+margin)",
+ "masterList": "families_merged_t196098.json",
+ "F1_formulaAtRecordedPoints": {
+  "familiesChecked": 158,
+  "bad": 0
+ },
+ "F2_spotDirectScanVsFormula": {
+  "bad": 0
+ },
+ "F3_totals": {
+  "20000": {
+   "directScanSum": 71132,
+   "formulaSum": 71132,
+   "match": true
+  },
+  "50000": {
+   "directScanSum": 124884,
+   "formulaSum": 124884,
+   "match": true
+  },
+  "98049": {
+   "directScanSum": 197064,
+   "formulaSum": 197064,
+   "match": true
+  }
+ },
+ "NT": {
+  "20000": {
+   "nontangent": 71132,
+   "tangent_2m_minus_10": 39980,
+   "total7point": 111112
+  },
+  "50000": {
+   "nontangent": 124884,
+   "tangent_2m_minus_10": 99980,
+   "total7point": 224864
+  },
+  "98049": {
+   "nontangent": 197064,
+   "tangent_2m_minus_10": 196078,
+   "total7point": 393142
+  }
+ },
+ "F4_published96Reproduction": {
+  "count": 96,
+  "exact": true
+ },
+ "F5_negativeControl": {
+  "droppedFamilyM0": 12694,
+  "NT20000_reducedFormula": 63892,
+  "NT20000_direct": 71132,
+  "detects": true
+ },
+ "F6_relaxedIndependentSearch": {
+  "description": "g<=8, no g<=3 lemma, no top-2 labelling, full 17-row window profile; complete for m0 <= T/2",
+  "t25000": {
+   "families": 126,
+   "m0_le_12500": 96,
+   "equalsPublished96": true
+  },
+  "t32000Combined": {
+   "relOnlyExtraVsFast_m0_le_16000": 0,
+   "fastMissingFromRelaxed_m0_le_16000": 0,
+   "bothComplete_m0_le_16000_agree": true
+  }
+ },
+ "F7_allRelaxedInMergedWithIdenticalOcc": true,
+ "F8_fam4PublishedCrosscheck": {
+  "placements": 6,
+  "m0": 98049,
+  "w": 7253,
+  "occ": [
+   105301,
+   90795,
+   73479,
+   50543
+  ],
+  "perPlacementCountAt98049": 2,
+  "totalAt98049": 12,
+  "formulaTotalAt98049": 12,
+  "formulaTotalAt98050": 24,
+  "publishedK1726": {
+   "m98048": 0,
+   "m98049": 12,
+   "m98050": 24
+  },
+  "match": true
+ },
+ "determinism": {
+  "fastT25000": "3 runs, runs 2-3 byte-identical, sha256 b5b0f52bc62e5781528452b85d8e9a3d62e9df39926401020cc48aa7a1ab7f5c",
+  "relaxedT25000": "2 runs byte-identical"
+ },
+ "summary": {
+  "totalFamilies": 158,
+  "inRangeM0le98049": 138,
+  "newRClassesInRange": 13,
+  "newPlacementsInRange": 42,
+  "beyondRangeRClasses": [
+   "1395939046430120660",
+   "1662137511519537130",
+   "3367788475034828650",
+   "3616421147806420850",
+   "377569587185879650",
+   "491974217315935250"
+  ],
+  "beyondRangePlacements": 20,
+  "note": "beyond-range list is a partial census (t* <= 196098 enumerated; complete m0 census would need t* <= 2(m0-1))"
+ }
+}
