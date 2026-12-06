@@ -759,8 +759,10 @@ Sum2(ℓ)={c_o(P1)+c_o(P2)} は**箱内の全 o 行にわたって互いに素**
   `output/hunt/calib_T/` (修正ツール較正 5 件)、
   `output/k2d/witness_5x11_14.json`・`witness_5x12_15_ind.json`
   (K1783 交叉検証 witness)。
-  (2,6,7) T=22・(2,6,8) T=23・(2,6,9) T=25・(2,5,9) T=22 の完全列挙
-  レポートは実行中 (値の確定には不要・witness と T+1 排除で確定済み)
+  (2,6,7) T=22 の完全列挙レポートは **4 解・complete (674s)**
+  (`decide_2_6_7_T22_v2.json`・witness 4 件すべて catalog-free 検査 0 違反)。
+  (2,6,8) T=23・(2,6,9) T=25・(2,5,9) T=22 の完全列挙レポートは実行中
+  (値の確定には不要・witness と T+1 排除で確定済み)
 - 第5ラウンド後半追加: `scripts/box_capacity_bb6.js`・`scripts/box_capacity_bb7.js`
   (チェックポイント/レジューム付き完全 B&B、z 軸版/全3軸版)、
   `scripts/check_3axis_sum2_lemma.py` (3軸対和補題の全称機械検証)、
