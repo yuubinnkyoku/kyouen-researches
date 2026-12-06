@@ -1,0 +1,26 @@
+n11 143rd host kit 2: second-host verification of the 140th host
+kit 1 (q=7 IE m=20 checkpointed rerun), raw side-table layer.
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 140th kit MANIFEST-sha256 verifies 31/31 in the mirror] PASS  31/31
+[1.1 140th verifier re-run live: OVERALL PASS] PASS  rc=0
+[1.2 live transcript byte-identical to the 140th shipped capture] PASS
+[1.3 md5(transcript) == 6fc636ed198250460d357dd1c9533091] PASS
+[2.A side A regenerated table == shipped (keys+values, 38521 keys)] PASS  38521 keys
+[2.B side B regenerated table == shipped (keys+values, 32366 keys)] PASS  32366 keys
+[2.S both sides complete (nextA==rows==38760, done, 2 parts each)] PASS
+[3.1 ie merge over regenerated partials == shipped record (ms/ckpt_* excluded)] PASS
+[3.2 N == 2222301771651513197 (K1715 transfer-matrix value)] PASS
+[4.1 tampered regenerated entry detected] PASS
+[4.2 merging only chunk 0 differs from the full side table] PASS
+[4.3 merging only chunk 1 differs from the full side table] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits reproducibility of a q=7 wall-counting IE experiment
+(raw side-table layer included); it performs no game-theoretic
+measurement and makes no claim about any verdict.
