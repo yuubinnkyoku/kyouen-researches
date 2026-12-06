@@ -1,0 +1,69 @@
+PASS geometry: W(3,7) has 400 points and 400 lines  [400 / 400]
+PASS pseudo: one similitude factor, equal to 1  [[1]]
+PASS pseudo: g^2 = -I, order exactly 4
+PASS pseudo: no fixed point, 200 orbits of size 2  [0]
+PASS outer: one similitude factor, equal to 6  [[6]]
+PASS outer: g^2 = I, order exactly 2
+PASS outer: 16 fixed points, 192 orbits of size 2
+PASS outer: exactly 2 pointwise-fixed lines (the two eigenspaces)  [2]
+PASS class4: one similitude factor, equal to 6  [[6]]
+PASS class4: g^2 = -I, order exactly 4
+PASS class4: no fixed point, 200 orbits of size 2  [0]
+PASS W33-identity-m2: dumped header matches the model
+PASS W33-identity-m2: every dumped equation equals the model's
+PASS W33-identity-m2: search is complete (capped = limited = timeout = 0)  [exhausted]
+PASS W33-identity-m2: stored solutions == reported count  [432 vs 432]
+PASS W33-identity-m2: json agrees with the log
+PASS W33-identity-m2: all 432 stored solutions meet all 40 lines of W(3,3) in exactly 2 points  [0 failures, sizes [20]]
+PASS pseudo-m3: dumped header matches the model
+PASS pseudo-m3: every dumped equation equals the model's
+PASS pseudo-m3: search is complete (capped = limited = timeout = 0)  [exhausted]
+PASS pseudo-m3: stored solutions == reported count  [0 vs 0]
+PASS pseudo-m3: json agrees with the log
+PASS pseudo-m3: all 0 stored solutions meet all 400 lines of W(3,7) in exactly 3 points  [0 failures, sizes []]
+PASS pseudo-m3: all 0 solutions are unions of g-orbits  [0/0]
+PASS pseudo-m2: dumped header matches the model
+PASS pseudo-m2: every dumped equation equals the model's
+PASS pseudo-m2: search is complete (capped = limited = timeout = 0)  [exhausted]
+PASS pseudo-m2: stored solutions == reported count  [47040 vs 47040]
+PASS pseudo-m2: json agrees with the log
+PASS pseudo-m2: all 47040 stored solutions meet all 400 lines of W(3,7) in exactly 2 points  [0 failures, sizes [100]]
+PASS pseudo-m2: all 47040 solutions are unions of g-orbits  [47040/47040]
+PASS outer-m3: dumped header matches the model
+PASS outer-m3: every dumped equation equals the model's
+PASS outer-m3: search is complete (capped = limited = timeout = 0)  [exhausted]
+PASS outer-m3: stored solutions == reported count  [0 vs 0]
+PASS outer-m3: json agrees with the log
+PASS outer-m3: all 0 stored solutions meet all 400 lines of W(3,7) in exactly 3 points  [0 failures, sizes []]
+PASS outer-m3: all 0 solutions are unions of g-orbits  [0/0]
+PASS outer-m2: dumped header matches the model
+PASS outer-m2: every dumped equation equals the model's
+PASS outer-m2: search is complete (capped = limited = timeout = 0)  [exhausted]
+PASS outer-m2: stored solutions == reported count  [13104 vs 13104]
+PASS outer-m2: json agrees with the log
+PASS outer-m2: all 13104 stored solutions meet all 400 lines of W(3,7) in exactly 2 points  [0 failures, sizes [100]]
+PASS outer-m2: all 13104 solutions are unions of g-orbits  [13104/13104]
+PASS class4-m3: dumped header matches the model
+PASS class4-m3: every dumped equation equals the model's
+PASS class4-m3: search is complete (capped = limited = timeout = 0)  [exhausted]
+PASS class4-m3: stored solutions == reported count  [0 vs 0]
+PASS class4-m3: json agrees with the log
+PASS class4-m3: all 0 stored solutions meet all 400 lines of W(3,7) in exactly 3 points  [0 failures, sizes []]
+PASS class4-m3: all 0 solutions are unions of g-orbits  [0/0]
+PASS class4-m2: dumped header matches the model
+PASS class4-m2: every dumped equation equals the model's
+PASS class4-m2: search is complete (capped = limited = timeout = 0)  [exhausted]
+PASS class4-m2: stored solutions == reported count  [16464 vs 16464]
+PASS class4-m2: json agrees with the log
+PASS class4-m2: all 16464 stored solutions meet all 400 lines of W(3,7) in exactly 2 points  [0 failures, sizes [100]]
+PASS class4-m2: all 16464 solutions are unions of g-orbits  [16464/16464]
+PASS class4-m2 and outer-m2 are disjoint  [intersection 0]
+PASS class4-m2 and pseudo-m2 are disjoint  [intersection 0]
+PASS outer-m2 and pseudo-m2 are disjoint  [intersection 0]
+PASS lower bound N_2 >= 76608 (disjoint union of the three families)  [76608]
+PASS m=3: zero invariant 3-ovoids for all four involution classes
+PASS m=3 outer cell reproduces K1741's 21670 nodes  [21670]
+PASS the m=2 positive controls of the same three cells are not empty  [['47040', '13104', '16464']]
+PASS W(3,3) m=2 calibration reproduces K1716's 432
+
+67 checks, 0 failures
