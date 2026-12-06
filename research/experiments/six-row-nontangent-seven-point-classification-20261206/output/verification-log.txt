@@ -63,3 +63,14 @@ R=120250 occ=[73,63,51,35] = K1722 fam2 chords (35,51,63,73), m0=69 = fam2 clip 
 R=243215461450 occ=[2773,2391,1935,1331] = K1723 fam3 chords, m0=2583 = fam3 threshold m>=2583
 placement counts differ by board: 4xm has 2 placements/family (4*min), 6xm has 6 (12*min)
 fam4 (sigma=105301, clip board 98049) is beyond t*<=12000 and beyond m<=6000: correctly absent
+=== addendum (same session, later run): direct census spot checks in (290, 6000] ===
+compare2.js (memory-lean direct census) vs formula, one m at a time:
+m=1000: range [1000,1000] mismatches=0
+m=2000: range [2000,2000] mismatches=0
+m=3000: range [3000,3000] mismatches=0
+m=4000: range [4000,4000] mismatches=0
+m=5000: range [5000,5000] mismatches=0
+m=6000: range [6000,6000] mismatches=0
+all PASS: the formula is now directly census-verified at m=1000,2000,3000,4000,5000,6000
+(previously only m<=290 full range + spots {323,325,510,875..880}; the (290,6000] gap
+ relied solely on the reduction+search completeness argument)
