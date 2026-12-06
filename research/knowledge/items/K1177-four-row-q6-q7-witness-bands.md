@@ -42,6 +42,9 @@ artifacts:
 - path: research/log/2026-11-21-four-row-q6-q7-witness-frontier-single-owner-note.md
   role: log
   note: "single-owner lane declaration (commit 528ec9605bfe9bebf1978011c0c4affecde5e235, 2026-11-21T00:45Z)"
+- path: research/experiments/sat-census-clip-inclusion-audit-20261206/README.md
+  role: verifier
+  note: "事後監査（2026-12-06）: census 生成器（sat2.js buildCensus）はクリップ 7 点円を含む。def-UNSAT 掃引への影響なし"
 scope: "'finite machine verification (kissat 4.0.4 linux-amd64, md5 3a5eba830aa6008a604fcc9bbe99a325): 4xm q=6 widths 6..29 and 4xm q=7 widths 7..85, plus boundary cross-encodings and capacity instances. No claim about unswept widths >= 30 (q=6) resp. >= 86 (q=7; m=86 is an encoding resource wall, not a decided instance), no claim about the standard 11x11 board.'"
 evidence: "'complete-enumeration-by-SAT: per-width def-mode UNSAT is a complete deterministic nonexistence proof for that width (INDET 0 among deciding instances); witnesses verified by 3 independent systems; positive control (6,16,6) reproduced bit-exact (CNF md5 22dd41ba…, conflicts 46).'"
 ---
@@ -153,3 +156,12 @@ M_{4,7} = 13 が K1182 で閉じた（本項出版後の closure レーンによ
 2. 以上より q=6 witness band は m=6..15 のまま、witness-free band は **m=16..34** に伸びる。K0821/K1134 規約の鋭い形は **M_{4,6} = 16 or M_{4,6} >= 35**、代入上界 U_{4,6}=103（K0318）と組み合わせて **M_{4,6} = 16 or ∈ [35,103]**（残る未掃引幅 35..102 の 68 幅）。
 3. m=35 以降は未掃引。前セッション同様の実行環境の detached 実行の不安定さにより第2実行の確定まで 2 度のインフラ打切り（いずれも判定には非寄与）を要した。外挿では 1 幅あたり ~330-430 s で単調な conflicts 増加が継続しており、残り 68 幅の閉包は生成壁なし・計算資源の逐次投入で可能。
 4. 本節は主張 1・2・4 の q=6 側の数値を本節のとおり読み替えるものとする（確定幅 16..33 → 16..34・候補帯 [34,103] → [35,103]）。それ以外の本文・scope に変更はなく、q=7 側と m=6..15 witness・capacity・lex 項目は不変。第2次・第3次帯延伸節は当時時点の記録としてそのまま残す。
+## 事後監査: クリップ円とcensus生成器（2026-12-06）
+
+K1722 が発見したクリップ7点円（最小盤幅 m=69）が本項の def-UNSAT 掃引の
+census 生成器（sat2.js buildCensus・q=6 帯 m=16..29 / q=7 帯 m=13..85）に
+含まれるかを事後監査した。結果: **三つ組 from-scratch census はクリップ円を含む**
+（独立再実装で w=4 q=7 の ≥7点円数が K1722 補正カタログと完全一致: m=68: 65・
+69: 70（クリップ4）・73: 90（クリップ20）・74: 93・80: 111）。q=6 掃引帯は
+m ≤ 34 < 69 で自明に無影響。本項の掃引結果に変更なし。
+詳細: research/experiments/sat-census-clip-inclusion-audit-20261206/
