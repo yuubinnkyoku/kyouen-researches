@@ -1,0 +1,106 @@
+{
+ "full_perm_double_coverage": [
+  {
+   "perm": 0,
+   "this_pairs": 662796,
+   "prev_pairs": 662796,
+   "this_nodes_sum": 84594824,
+   "prev_nodes_sum": 84594824,
+   "this_eliminated": 662796,
+   "prev_eliminated": 662796,
+   "match": true
+  },
+  {
+   "perm": 1,
+   "this_pairs": 938961,
+   "prev_pairs": 938961,
+   "this_nodes_sum": 55279859,
+   "prev_nodes_sum": 55279859,
+   "this_eliminated": 938961,
+   "prev_eliminated": 938961,
+   "match": true
+  },
+  {
+   "perm": 2,
+   "this_pairs": 938961,
+   "prev_pairs": 938961,
+   "this_nodes_sum": 31447633,
+   "prev_nodes_sum": 31447633,
+   "this_eliminated": 938961,
+   "prev_eliminated": 938961,
+   "match": true
+  },
+  {
+   "perm": 3,
+   "this_pairs": 938961,
+   "prev_pairs": 938961,
+   "this_nodes_sum": 44460617,
+   "prev_nodes_sum": 44460617,
+   "this_eliminated": 938961,
+   "prev_eliminated": 938961,
+   "match": true
+  }
+ ],
+ "byte_identical_reruns": [
+  {
+   "tag": "perm6_[0,300000)",
+   "byte_identical": true,
+   "md5_this": "5013e2134de1b9feb2aeaab34ea06a31",
+   "md5_prev": "5013e2134de1b9feb2aeaab34ea06a31"
+  },
+  {
+   "tag": "perm8_[0,300000)",
+   "byte_identical": true,
+   "md5_this": "a4878dc7d2931e05b45fa355b2cbea5f",
+   "md5_prev": "a4878dc7d2931e05b45fa355b2cbea5f"
+  }
+ ],
+ "log_tally_cross_checks": [
+  {
+   "perm": 4,
+   "prev_log_pairs": 662796,
+   "prev_log_unknown": 0,
+   "prev_log_witnesses": 0,
+   "this_pairs": 662796,
+   "this_unknown": 0,
+   "this_witnesses": 0,
+   "note": "prev v1 runs lost JSONL records; .log tallies compared with this-session full sweep",
+   "match": true
+  },
+  {
+   "perm": 7,
+   "prev_log_pairs": 662796,
+   "prev_log_unknown": 0,
+   "prev_log_witnesses": 0,
+   "this_pairs": 662796,
+   "this_unknown": 0,
+   "this_witnesses": 0,
+   "note": "prev v1 runs lost JSONL records; .log tallies compared with this-session full sweep",
+   "match": true
+  },
+  {
+   "perm": 9,
+   "prev_log_pairs": 662796,
+   "prev_log_unknown": 0,
+   "prev_log_witnesses": 0,
+   "this_pairs": 662796,
+   "this_unknown": 0,
+   "this_witnesses": 0,
+   "note": "prev v1 runs lost JSONL records; .log tallies compared with this-session full sweep",
+   "match": true
+  },
+  {
+   "perm": 5,
+   "range": "[0,330000)",
+   "prev_log_pairs": 330000,
+   "prev_log_unknown": 0,
+   "prev_log_witnesses": 0,
+   "this_pairs": 330000,
+   "this_unknown": 0,
+   "this_witnesses": 0,
+   "note": "split coverage: this session re-ran the range whose prev v1 record was lost; prev records cover [330000,938961)",
+   "match": true
+  }
+ ],
+ "verdict": "PASS"
+}
