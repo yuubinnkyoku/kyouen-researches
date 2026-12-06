@@ -1,0 +1,55 @@
+n11 148th host kit 1: second-host verification of the 147th kit 1
+closeout chain audit window (2f90acb9, a630ca6c] - live re-collection at HEAD 451ff71a
+audit-only; no measurements; verdicts not consumed
+
+[0] payload integrity of the 147th kit 1 (4 files + session log):
+  4/4 kit files + MANIFEST (+ log when provided) sha256-exact vs pins
+
+[1] 147th verifier re-run unchanged (x2) from the mirror:
+  rc=0 x2, runs byte-identical, byte-identical to published output,
+  md5 304b93df599b8cac409e61a5b9db96a3, 48 lines
+
+[2] embedded DATA extraction (importlib, zero transcription):
+  COMMITS 139 / PARENTS 139 / ANCESTRY 961 / BLOBS 21
+
+[3] shipped live re-collection (output/live-recol-148.json):
+  sha256 pin exact; collection HEAD 451ff71a; window head at position 9
+  head walk 1300 positions, tail walk 1100 positions, 139 get_commit stats,
+  139 sha-scoped parents, 21 READMEs x 2 refs with local git-blob-sha1
+
+[4] chain vs embedded COMMITS order:
+  139/139 window shas in exact order at head-walk positions [9,148),
+  bound 2f90acb9 at position 148, 998ed63f at position 8, HEAD 451ff71a at 0
+
+[5] commit records vs embedded COMMITS:
+  139/139 (sha, cd, ad, sa, sd, message-line) equal; 746/746 path-instances
+  equal in order incl. raw-null deletions/additions
+
+[6] sha-scoped parents vs embedded PARENTS:
+  139/139 scoped[0]==chain, scoped[1]==PARENTS (linear no-merge chain)
+
+[7] ancestry vs embedded 961-entry ANCESTRY:
+  head-side positions [247,1208) equal 961/961;
+  tail-side positions [100,1061) equal 961/961; mid-pin 9acfb1d0 at tail[599]
+
+[8] kit README blobs vs embedded BLOBS:
+  21/21 (dir, publishing commit) equal; local git-blob-sha1 == bc at the
+  publishing commit and == bh at collection HEAD (no README changed after
+  the 147th collection)
+
+[9] negative controls (each must be flagged):
+  T1 per-file addition tamper flagged (1 mismatches)
+  T2 chain sha swap flagged (1)
+  T3 parent sha tamper flagged (1)
+  T4 ancestry sha tamper flagged (1)
+  T5 blob sha tamper flagged (1)
+  T6 on-disk recol tamper flagged by the sha256 pin
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root
+{60,27}, third move {100,108}, S2 and all closure classes
+(12643/13758/14103/16513 included) are UNKNOWN at all times.
+Verdicts are not consumed; all rows are adoption-pending scratch;
+WIN/LOSS adjudication belongs to the chain owner; nodes/wall_s are
+df-pn bookkeeping.
+FAILURES: 0
+output-sha256: b4eccec07599c1f6aa45318c332ff5c4c03b20e587e116adbd07beb163a3a910
