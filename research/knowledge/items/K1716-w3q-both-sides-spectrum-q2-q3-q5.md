@@ -34,6 +34,12 @@ artifacts:
 - path: research/experiments/w3q-both-sides-spectrum-20261206/spectrum_mip.py
   role: solver
   note: "本体。q を引数に取り、F_q の交代形式から W(3,q) を構成して GQ(q,q) を assert し、transvection 群の軌道が点でも直線でも n/n であることを確認してから x[0]=1 の対称性破りを使う。点側は N（行=直線）、直線側は Nᵀ（行=点）に対して Nx = m·1, x∈{0,1}^n を HiGHS で解く。feasible なら witness を座標から再検証して histogram が {m:n} になることを assert"
+- path: research/experiments/w3q-both-sides-spectrum-20261206/spreads.py
+  role: solver
+  note: "spread の全数探索。作業点をビットマスクで持ち、未被覆の最小添字点を通る直線だけを分枝するので各 spread は一意な経路で 1 回だけ生成される。得られた spread は全点をちょうど 1 回覆うことを assert。互いに素な組の判定は直線ごとの spread 添字ビットセットで行う"
+- path: research/experiments/w3q-both-sides-spectrum-20261206/output/spreads_small_q.json
+  role: data
+  note: "q=3: 36 spreads, q=5: 300 spreads, どちらも disjoint pair 0、探索は cap に達していない (capped=false)"
 - path: research/experiments/w3q-both-sides-spectrum-20261206/output/spectrum_q2.json
   role: data
   note: "q=2 の対照。点側 m=1,2 と直線側 m=1,2 がすべて optimal で 5/10 点・5/10 本。W(3,2) ≅ Q(4,2) の自己双対性から両側一致が必須で、実装の対照になる。n=15"
@@ -90,6 +96,15 @@ evidence: |
   **(5) 共点補題**: W(3,q) で pairwise に交わる 3 直線は必ず 1 点で共点。
       直線の交差グラフの三角形を q=3,5,7 で全数調べ（160 / 3120 / 22400 組）、
       3 直線の共通部分がちょうど 1 点でないものは **0 組**だった。
+
+  **(7) spread の全数**: W(3,q) の spread（q²+1 本の互いに素な直線で全点を覆う、
+      つまり 1-cover）を q=3,5 で全数列挙した。**q=3 は 36 個、q=5 は 300 個**で、
+      どの 2 つも互いに素でない（disjoint pair は 0 組）。よって素数 q=3,5 では
+      「互いに素な 2 本の spread」構成が使えないことが網羅的に確認できた。
+      一方 q=3,5 には 2-cover が存在する（表 (1)）ので、2-cover は spread の合併
+      では作れないことが具体的に確定する。q=9=3² で 4 本の互いに素な spread が
+      取れる（K1687）のと対照的で、素数性が効いていることが分かる。q=7 の spread
+      全数は 400 直線では本項の DFS の範囲外なので何も主張しない。
 
   **(6) spread との関係**: k 本の互いに素な spread の合併は k-cover なので、双対で
       `Q(4,q)` の k-ovoid になる。K1687 が `Q(4,9)` を 4 本の spread で埋めたのは
