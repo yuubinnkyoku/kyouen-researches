@@ -121,11 +121,15 @@ def mvec(M, v, q=Q):
 
 
 # standard symplectic form, basis order (e1, e2, f1, f2)
-J4 = tuple(
-    tuple((1 if (i, j) in ((0, 2), (1, 3)) else -1 if (i, j) in ((2, 0), (3, 1)) else 0) % Q
-          for j in range(N))
-    for i in range(N)
-)
+def Jmatrix(q=Q):
+    return tuple(
+        tuple((1 if (i, j) in ((0, 2), (1, 3)) else -1 if (i, j) in ((2, 0), (3, 1)) else 0) % q
+              for j in range(N))
+        for i in range(N)
+    )
+
+
+J4 = Jmatrix(Q)
 
 
 def Bform(x, y, q=Q):
@@ -279,22 +283,22 @@ def block_diag(mats, q=Q):
 
 
 # --------------------------------------------- invariant alternating forms
-def alternating_basis():
-    """6 alternating matrices spanning the space of alternating forms."""
+def alternating_basis(q=Q):
+    """6 alternating matrices spanning the space of alternating forms over F_q."""
     out = []
     for i, j in itertools.combinations(range(N), 2):
         M = [[0] * N for _ in range(N)]
         M[i][j], M[j][i] = 1, -1
-        out.append(tuple(tuple(x % Q for x in r) for r in M))
+        out.append(tuple(tuple(x % q for x in r) for r in M))
     return out
 
 
-ALT = alternating_basis()
+ALT = alternating_basis(Q)
 
 
 def invariant_form_space(C, q=Q):
     """Basis of {J alternating : C^T J C = J} over F_q, as integer combinations."""
-    # unknowns = coefficients of the 6 alternating basis matrices
+    ALT = alternating_basis(q)
     rows = []
     for i in range(N):
         for j in range(N):
@@ -336,7 +340,7 @@ def invariant_form_space(C, q=Q):
 
 def form_from_coeffs(v, q=Q):
     M = [[0] * N for _ in range(N)]
-    for c, A in zip(v, ALT):
+    for c, A in zip(v, alternating_basis(q)):
         for i in range(N):
             for j in range(N):
                 M[i][j] = (M[i][j] + c * A[i][j]) % q
@@ -418,8 +422,13 @@ def primary_blocks(q=Q, nmax=N):
             base = ord_of_x_mod(p, q)
             cur, e = p, 1
             while len(cur) - 1 <= nmax:
+                # a Jordan block of size e contributes q^ceil(log_q e) to the order
+                mult, t = 1, 1
+                while t < e:
+                    t *= q
+                    mult *= q
                 out.append(dict(poly=cur, base=p, e=e, deg=len(cur) - 1,
-                                order=base * (q if e >= 2 else 1)))
+                                order=base * mult))
                 cur = pmul(cur, p, q)
                 e += 1
     return out
