@@ -1,0 +1,261 @@
+{
+ "rows": [
+  {
+   "instance": "p3_00",
+   "order": 3,
+   "class_id": 1,
+   "jordan_type": [],
+   "ker_dims": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "fixed_points": 0,
+   "class_size": 137200,
+   "conjugate_to": null,
+   "points_dfs_complete": false,
+   "points_ilp_infeasible": true,
+   "lines_dfs_complete": false
+  },
+  {
+   "instance": "p3_01",
+   "order": 3,
+   "class_id": 2,
+   "jordan_type": [
+    1,
+    1
+   ],
+   "ker_dims": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "fixed_points": 8,
+   "class_size": 137200,
+   "conjugate_to": null,
+   "points_dfs_complete": false,
+   "points_ilp_infeasible": true,
+   "lines_dfs_complete": false
+  },
+  {
+   "instance": "p5_02",
+   "order": 5,
+   "class_id": 3,
+   "jordan_type": [],
+   "ker_dims": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "fixed_points": 0,
+   "class_size": 5531904,
+   "conjugate_to": null,
+   "points_dfs_complete": false,
+   "points_ilp_infeasible": true,
+   "lines_dfs_complete": false
+  },
+  {
+   "instance": "p7_03",
+   "order": 7,
+   "class_id": 4,
+   "jordan_type": [
+    2,
+    1,
+    1
+   ],
+   "ker_dims": [
+    3,
+    4,
+    4,
+    4
+   ],
+   "fixed_points": 57,
+   "class_size": 1200,
+   "conjugate_to": null,
+   "points_dfs_complete": false,
+   "points_ilp_infeasible": true,
+   "lines_dfs_complete": true
+  },
+  {
+   "instance": "q7_211a",
+   "order": 7,
+   "class_id": 4,
+   "jordan_type": [
+    2,
+    1,
+    1
+   ],
+   "ker_dims": [
+    3,
+    4,
+    4,
+    4
+   ],
+   "fixed_points": 57,
+   "class_size": 1200,
+   "conjugate_to": 4,
+   "points_dfs_complete": false,
+   "points_ilp_infeasible": true,
+   "lines_dfs_complete": true
+  },
+  {
+   "instance": "p7_04",
+   "order": 7,
+   "class_id": 5,
+   "jordan_type": [
+    2,
+    2
+   ],
+   "ker_dims": [
+    2,
+    4,
+    4,
+    4
+   ],
+   "fixed_points": 8,
+   "class_size": 67200,
+   "conjugate_to": null,
+   "points_dfs_complete": true,
+   "points_ilp_infeasible": true,
+   "lines_dfs_complete": true
+  },
+  {
+   "instance": "q7_22b",
+   "order": 7,
+   "class_id": 5,
+   "jordan_type": [
+    2,
+    2
+   ],
+   "ker_dims": [
+    2,
+    4,
+    4,
+    4
+   ],
+   "fixed_points": 8,
+   "class_size": 67200,
+   "conjugate_to": 5,
+   "points_dfs_complete": true,
+   "points_ilp_infeasible": true,
+   "lines_dfs_complete": true
+  },
+  {
+   "instance": "p7_05",
+   "order": 7,
+   "class_id": 6,
+   "jordan_type": [
+    4
+   ],
+   "ker_dims": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "fixed_points": 1,
+   "class_size": 2822400,
+   "conjugate_to": null,
+   "points_dfs_complete": true,
+   "points_ilp_infeasible": true,
+   "lines_dfs_complete": true
+  },
+  {
+   "instance": "q7_4b",
+   "order": 7,
+   "class_id": 6,
+   "jordan_type": [
+    4
+   ],
+   "ker_dims": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "fixed_points": 1,
+   "class_size": 2822400,
+   "conjugate_to": 6,
+   "points_dfs_complete": true,
+   "points_ilp_infeasible": true,
+   "lines_dfs_complete": true
+  },
+  {
+   "instance": "q7_211b",
+   "order": 7,
+   "class_id": 7,
+   "jordan_type": [
+    2,
+    1,
+    1
+   ],
+   "ker_dims": [
+    3,
+    4,
+    4,
+    4
+   ],
+   "fixed_points": 57,
+   "class_size": 1200,
+   "conjugate_to": null,
+   "points_dfs_complete": false,
+   "points_ilp_infeasible": true,
+   "lines_dfs_complete": true
+  },
+  {
+   "instance": "q7_22a",
+   "order": 7,
+   "class_id": 8,
+   "jordan_type": [
+    2,
+    2
+   ],
+   "ker_dims": [
+    2,
+    4,
+    4,
+    4
+   ],
+   "fixed_points": 8,
+   "class_size": 50400,
+   "conjugate_to": null,
+   "points_dfs_complete": false,
+   "points_ilp_infeasible": true,
+   "lines_dfs_complete": true
+  },
+  {
+   "instance": "q7_4a",
+   "order": 7,
+   "class_id": 9,
+   "jordan_type": [
+    4
+   ],
+   "ker_dims": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "fixed_points": 1,
+   "class_size": 2822400,
+   "conjugate_to": null,
+   "points_dfs_complete": true,
+   "points_ilp_infeasible": true,
+   "lines_dfs_complete": true
+  }
+ ],
+ "checks": {
+  "order3_classes": 2,
+  "order3_elements": 274400,
+  "order5_classes": 1,
+  "order5_elements": 5531904,
+  "order7_classes": 6,
+  "order7_elements": 5764800,
+  "order7_total": 5764800,
+  "order7_target_q8_minus_1": 5764800,
+  "complete": true
+ }
+}
