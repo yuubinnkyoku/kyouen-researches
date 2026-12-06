@@ -1,0 +1,36 @@
+{
+ "py_4x9": {
+  "a": 4,
+  "m": 9,
+  "found": true,
+  "witness": [
+   0,
+   4,
+   5,
+   9,
+   11,
+   13,
+   22,
+   24,
+   26,
+   27,
+   30,
+   35
+  ],
+  "nodes": 8393,
+  "leaves": 4707
+ },
+ "py_5x11": {
+  "a": 5,
+  "m": 11,
+  "found": false,
+  "nodes": 8017782,
+  "leaves": 3617292
+ },
+ "js_5x11_norefl": {
+  "found": false,
+  "nodes": 8017782,
+  "leaves": 3617292
+ },
+ "crosscheck_pass": true
+}
