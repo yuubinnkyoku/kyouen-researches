@@ -1,4 +1,4 @@
-# n11 150th host kit 4 (audit-only): second-host verification of the 149th host kit 8 (structural closeout chain audit of the window (e8a6f2de, 1ed17999], the continuity bound of the kit 9 re-verified by the 150th kit 4)
+# n11 150th host kit 5 (audit-only): second-host verification of the 149th host kit 8 (structural closeout chain audit of the window (e8a6f2de, 1ed17999], the continuity bound of the kit 9 re-verified by the 150th kit 4)
 
 Experiment date: 2026-12-06. Long-term lane, 150th host execution, fifth
 kit of the session. Audit-only profile identical to the recent hosts
