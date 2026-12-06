@@ -1,0 +1,14 @@
+2026-11-17T15:07:15+00:00 solve branch=0 budget=1000000 status=UNKNOWN exit=0 wall=348.831s
+2026-11-17T15:23:07+00:00 solve branch=1 budget=1000000 status=UNKNOWN exit=0 wall=724.422s
+2026-11-17T15:24:48+00:00 solve branch=2 budget=1000000 status=UNKNOWN exit=0 wall=827.446s
+2026-11-17T20:57:17+00:00 solve branch=0 budget=5000000 status=UNKNOWN exit=0 wall=3437.883s
+2026-11-17T23:41:03+00:00 solve branch=0 budget=10000000 status=UNKNOWN exit=0 wall=5530.940s
+2026-11-18T03:56:55+00:00 solve branch=0 budget=20000000 status=UNKNOWN exit=0 wall=7082.583s
+2026-11-19T15:02:31+00:00 solve branch=0 budget=35000000 status=SOLVER_UNSAT exit=20 wall=9548.088s
+2026-11-19T15:28:22+00:00 solve branch=1 budget=5000000 status=UNKNOWN exit=0 wall=1547.284s
+2026-11-19T16:25:52+00:00 solve branch=1 budget=10000000 status=UNKNOWN exit=0 wall=3440.428s
+2026-11-19T19:43:00+00:00 solve branch=1 budget=20000000 status=UNKNOWN exit=0 wall=6527.148s
+2026-11-21T07:59:44+00:00 solve branch=1 budget=35000000 status=SOLVER_UNSAT exit=20 wall=8507.873s
+2026-11-21T08:07:24+00:00 solve branch=2 budget=5000000 status=SOLVER_UNSAT exit=20 wall=458.627s
+2026-11-23T11:55:12+09:00 verify branch=2 verdict=VERIFIED
+2026-11-23T03:14:25+00:00 verify branch=0 verdict=REJECTED

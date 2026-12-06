@@ -1,0 +1,370 @@
+=== chain start 2026-12-01T10:21:59+09:00 pid 12840
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve start 2026-12-01T10:21:59+09:00 budget=5000000
+=== chain start 2026-12-01T01:34:32+00:00 pid 2438
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve start 2026-12-01T01:34:32+00:00 budget=5000000
+[chain] /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical --lrat rc=20 wall_s=556.2 maxrss_kb=45416
+[b2] solve OK 2026-12-01T01:44:03+00:00
+[b2] check start 2026-12-01T01:44:03+00:00
+[chain] /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check sub.cnf rc=0 wall_s=100.8 maxrss_kb=45108
+[b2] CHECK FAILED 2026-12-01T01:45:44+00:00
+chain STOP: smoke check failed
+=== chain start 2026-12-01T01:50:23+00:00 pid 4373
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-01T01:50:23+00:00
+[b2] check skip (already VERIFIED) 2026-12-01T01:50:23+00:00
+=== smoke OK 2026-12-01T01:50:23+00:00
+[b0] solve start 2026-12-01T01:50:23+00:00 budget=35000000
+=== chain start 2026-12-01T03:30:55+00:00 pid 2505
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-01T03:30:55+00:00
+[b2] check skip (already VERIFIED) 2026-12-01T03:30:55+00:00
+=== smoke OK 2026-12-01T03:30:55+00:00
+[b0] solve start 2026-12-01T03:30:55+00:00 budget=35000000
+=== chain start 2026-12-01T05:24:27+00:00 pid 2050
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-01T05:24:27+00:00
+[b2] check skip (already VERIFIED) 2026-12-01T05:24:27+00:00
+=== smoke OK 2026-12-01T05:24:27+00:00
+[b0] solve start 2026-12-01T05:24:27+00:00 budget=35000000
+=== chain start 2026-12-01T07:47:13+00:00 pid 2018
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-01T07:47:14+00:00
+[b2] check skip (already VERIFIED) 2026-12-01T07:47:14+00:00
+=== smoke OK 2026-12-01T07:47:14+00:00
+[b0] solve start 2026-12-01T07:47:14+00:00 budget=35000000
+=== chain start 2026-12-01T09:26:59+00:00 pid 2165
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-01T09:26:59+00:00
+[b2] check skip (already VERIFIED) 2026-12-01T09:26:59+00:00
+=== smoke OK 2026-12-01T09:26:59+00:00
+[b0] solve start 2026-12-01T09:26:59+00:00 budget=35000000
+=== chain start 2026-12-01T11:32:10+00:00 pid 2528
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-01T11:32:10+00:00
+[b2] check skip (already VERIFIED) 2026-12-01T11:32:10+00:00
+=== smoke OK 2026-12-01T11:32:10+00:00
+[b0] solve start 2026-12-01T11:32:10+00:00 budget=35000000
+=== chain start 2026-12-01T13:28:08+00:00 pid 2063
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-01T13:28:08+00:00
+[b2] check skip (already VERIFIED) 2026-12-01T13:28:08+00:00
+=== smoke OK 2026-12-01T13:28:08+00:00
+[b0] solve start 2026-12-01T13:28:08+00:00 budget=35000000
+=== chain start 2026-12-01T15:33:49+00:00 pid 2056
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-01T15:33:50+00:00
+[b2] check skip (already VERIFIED) 2026-12-01T15:33:50+00:00
+=== smoke OK 2026-12-01T15:33:50+00:00
+[b0] solve start 2026-12-01T15:33:50+00:00 budget=35000000
+=== chain start 2026-12-01T17:33:38+00:00 pid 2331
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-01T17:33:39+00:00
+[b2] check skip (already VERIFIED) 2026-12-01T17:33:39+00:00
+=== smoke OK 2026-12-01T17:33:39+00:00
+[b0] solve start 2026-12-01T17:33:39+00:00 budget=35000000
+=== chain start 2026-12-01T19:33:52+00:00 pid 1946
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-01T19:33:52+00:00
+[b2] check skip (already VERIFIED) 2026-12-01T19:33:52+00:00
+=== smoke OK 2026-12-01T19:33:52+00:00
+[b0] solve start 2026-12-01T19:33:52+00:00 budget=35000000
+=== chain start 2026-12-01T21:35:36+00:00 pid 2255
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-01T21:35:36+00:00
+[b2] check skip (already VERIFIED) 2026-12-01T21:35:36+00:00
+=== smoke OK 2026-12-01T21:35:36+00:00
+[b0] solve start 2026-12-01T21:35:36+00:00 budget=35000000
+[chain] /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical --lrat rc=20 wall_s=10150.4 maxrss_kb=139136
+[b0] solve OK 2026-12-02T00:27:41+00:00
+[b0] check start 2026-12-02T00:27:41+00:00
+[chain] /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check sub.cnf rc=0 wall_s=1331.2 maxrss_kb=151976
+[b0] check VERIFIED 2026-12-02T00:49:52+00:00
+=== branch-0 VERIFIED 2026-12-02T00:49:52+00:00
+[b1] solve start 2026-12-02T00:49:52+00:00 budget=35000000
+=== chain start 2026-12-02T01:24:27+00:00 pid 2091
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-02T01:24:27+00:00
+[b2] check skip (already VERIFIED) 2026-12-02T01:24:27+00:00
+=== smoke OK 2026-12-02T01:24:27+00:00
+[b0] solve skip (already UNSAT) 2026-12-02T01:24:27+00:00
+[b0] check skip (already VERIFIED) 2026-12-02T01:24:27+00:00
+=== branch-0 VERIFIED 2026-12-02T01:24:27+00:00
+[b1] solve start 2026-12-02T01:24:27+00:00 budget=35000000
+=== chain start 2026-12-02T03:24:03+00:00 pid 1901
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-02T03:24:03+00:00
+[b2] check skip (already VERIFIED) 2026-12-02T03:24:03+00:00
+=== smoke OK 2026-12-02T03:24:03+00:00
+[b0] solve skip (already UNSAT) 2026-12-02T03:24:03+00:00
+[b0] check skip (already VERIFIED) 2026-12-02T03:24:03+00:00
+=== branch-0 VERIFIED 2026-12-02T03:24:03+00:00
+[b1] solve start 2026-12-02T03:24:03+00:00 budget=35000000
+=== chain start 2026-12-02T05:23:25+00:00 pid 1999
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-02T05:23:25+00:00
+[b2] check skip (already VERIFIED) 2026-12-02T05:23:25+00:00
+=== smoke OK 2026-12-02T05:23:25+00:00
+[b0] solve skip (already UNSAT) 2026-12-02T05:23:25+00:00
+[b0] check skip (already VERIFIED) 2026-12-02T05:23:25+00:00
+=== branch-0 VERIFIED 2026-12-02T05:23:25+00:00
+[b1] solve start 2026-12-02T05:23:25+00:00 budget=35000000
+=== chain start 2026-12-02T07:27:20+00:00 pid 2140
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-02T07:27:20+00:00
+[b2] check skip (already VERIFIED) 2026-12-02T07:27:20+00:00
+=== smoke OK 2026-12-02T07:27:20+00:00
+[b0] solve skip (already UNSAT) 2026-12-02T07:27:21+00:00
+[b0] check skip (already VERIFIED) 2026-12-02T07:27:21+00:00
+=== branch-0 VERIFIED 2026-12-02T07:27:21+00:00
+[b1] solve start 2026-12-02T07:27:21+00:00 budget=35000000
+=== chain start 2026-12-02T09:28:25+00:00 pid 2165
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-02T09:28:25+00:00
+[b2] check skip (already VERIFIED) 2026-12-02T09:28:25+00:00
+=== smoke OK 2026-12-02T09:28:25+00:00
+[b0] solve skip (already UNSAT) 2026-12-02T09:28:25+00:00
+[b0] check skip (already VERIFIED) 2026-12-02T09:28:26+00:00
+=== branch-0 VERIFIED 2026-12-02T09:28:26+00:00
+[b1] solve start 2026-12-02T09:28:26+00:00 budget=35000000
+=== chain start 2026-12-02T11:26:50+00:00 pid 2247
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-02T11:26:50+00:00
+[b2] check skip (already VERIFIED) 2026-12-02T11:26:50+00:00
+=== smoke OK 2026-12-02T11:26:50+00:00
+[b0] solve skip (already UNSAT) 2026-12-02T11:26:50+00:00
+[b0] check skip (already VERIFIED) 2026-12-02T11:26:50+00:00
+=== branch-0 VERIFIED 2026-12-02T11:26:50+00:00
+[b1] solve start 2026-12-02T11:26:50+00:00 budget=35000000
+=== chain start 2026-12-02T13:28:07+00:00 pid 2182
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-02T13:28:07+00:00
+[b2] check skip (already VERIFIED) 2026-12-02T13:28:07+00:00
+=== smoke OK 2026-12-02T13:28:07+00:00
+[b0] solve skip (already UNSAT) 2026-12-02T13:28:07+00:00
+[b0] check skip (already VERIFIED) 2026-12-02T13:28:07+00:00
+=== branch-0 VERIFIED 2026-12-02T13:28:07+00:00
+[b1] solve start 2026-12-02T13:28:07+00:00 budget=35000000
+=== chain start 2026-12-02T15:47:05+00:00 pid 1923
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-02T15:47:05+00:00
+[b2] check skip (already VERIFIED) 2026-12-02T15:47:05+00:00
+=== smoke OK 2026-12-02T15:47:05+00:00
+[b0] solve skip (already UNSAT) 2026-12-02T15:47:05+00:00
+[b0] check skip (already VERIFIED) 2026-12-02T15:47:05+00:00
+=== branch-0 VERIFIED 2026-12-02T15:47:05+00:00
+[b1] solve start 2026-12-02T15:47:05+00:00 budget=35000000
+=== chain start 2026-12-02T17:32:40+00:00 pid 1977
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-02T17:32:40+00:00
+[b2] check skip (already VERIFIED) 2026-12-02T17:32:40+00:00
+=== smoke OK 2026-12-02T17:32:40+00:00
+[b0] solve skip (already UNSAT) 2026-12-02T17:32:40+00:00
+[b0] check skip (already VERIFIED) 2026-12-02T17:32:40+00:00
+=== branch-0 VERIFIED 2026-12-02T17:32:40+00:00
+[b1] solve start 2026-12-02T17:32:40+00:00 budget=35000000
+=== chain start 2026-12-02T19:33:10+00:00 pid 1926
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-02T19:33:10+00:00
+[b2] check skip (already VERIFIED) 2026-12-02T19:33:10+00:00
+=== smoke OK 2026-12-02T19:33:10+00:00
+[b0] solve skip (already UNSAT) 2026-12-02T19:33:10+00:00
+[b0] check skip (already VERIFIED) 2026-12-02T19:33:10+00:00
+=== branch-0 VERIFIED 2026-12-02T19:33:10+00:00
+[b1] solve start 2026-12-02T19:33:10+00:00 budget=35000000
+=== chain start 2026-12-02T21:34:54+00:00 pid 1939
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-02T21:34:54+00:00
+[b2] check skip (already VERIFIED) 2026-12-02T21:34:54+00:00
+=== smoke OK 2026-12-02T21:34:54+00:00
+[b0] solve skip (already UNSAT) 2026-12-02T21:34:54+00:00
+[b0] check skip (already VERIFIED) 2026-12-02T21:34:54+00:00
+=== branch-0 VERIFIED 2026-12-02T21:34:54+00:00
+[b1] solve start 2026-12-02T21:34:54+00:00 budget=35000000
+=== chain start 2026-12-02T23:58:50+00:00 pid 2284
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-02T23:58:50+00:00
+[b2] check skip (already VERIFIED) 2026-12-02T23:58:50+00:00
+=== smoke OK 2026-12-02T23:58:50+00:00
+[b0] solve skip (already UNSAT) 2026-12-02T23:58:50+00:00
+[b0] check skip (already VERIFIED) 2026-12-02T23:58:50+00:00
+=== branch-0 VERIFIED 2026-12-02T23:58:50+00:00
+[b1] solve start 2026-12-02T23:58:50+00:00 budget=35000000
+=== chain start 2026-12-03T00:19:13+00:00 pid 2116
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-03T00:19:13+00:00
+[b2] check skip (already VERIFIED) 2026-12-03T00:19:13+00:00
+=== smoke OK 2026-12-03T00:19:13+00:00
+[b0] solve skip (already UNSAT) 2026-12-03T00:19:13+00:00
+[b0] check skip (already VERIFIED) 2026-12-03T00:19:13+00:00
+=== branch-0 VERIFIED 2026-12-03T00:19:13+00:00
+[b1] solve start 2026-12-03T00:19:13+00:00 budget=35000000
+=== chain start 2026-12-03T01:39:09+00:00 pid 2142
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-03T01:39:09+00:00
+[b2] check skip (already VERIFIED) 2026-12-03T01:39:09+00:00
+=== smoke OK 2026-12-03T01:39:09+00:00
+[b0] solve skip (already UNSAT) 2026-12-03T01:39:09+00:00
+[b0] check skip (already VERIFIED) 2026-12-03T01:39:09+00:00
+=== branch-0 VERIFIED 2026-12-03T01:39:09+00:00
+[b1] solve start 2026-12-03T01:39:09+00:00 budget=35000000
+=== chain start 2026-12-03T03:55:32+00:00 pid 2478
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-03T03:55:32+00:00
+[b2] check skip (already VERIFIED) 2026-12-03T03:55:32+00:00
+=== smoke OK 2026-12-03T03:55:32+00:00
+[b0] solve skip (already UNSAT) 2026-12-03T03:55:32+00:00
+[b0] check skip (already VERIFIED) 2026-12-03T03:55:32+00:00
+=== branch-0 VERIFIED 2026-12-03T03:55:32+00:00
+[b1] solve start 2026-12-03T03:55:32+00:00 budget=35000000
+=== chain start 2026-12-03T05:38:10+00:00 pid 2007
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-03T05:38:10+00:00
+[b2] check skip (already VERIFIED) 2026-12-03T05:38:10+00:00
+=== smoke OK 2026-12-03T05:38:10+00:00
+[b0] solve skip (already UNSAT) 2026-12-03T05:38:10+00:00
+[b0] check skip (already VERIFIED) 2026-12-03T05:38:10+00:00
+=== branch-0 VERIFIED 2026-12-03T05:38:10+00:00
+[b1] solve start 2026-12-03T05:38:11+00:00 budget=35000000
+=== chain start 2026-12-03T07:37:08+00:00 pid 2001
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-03T07:37:08+00:00
+[b2] check skip (already VERIFIED) 2026-12-03T07:37:08+00:00
+=== smoke OK 2026-12-03T07:37:08+00:00
+[b0] solve skip (already UNSAT) 2026-12-03T07:37:08+00:00
+[b0] check skip (already VERIFIED) 2026-12-03T07:37:08+00:00
+=== branch-0 VERIFIED 2026-12-03T07:37:08+00:00
+[b1] solve start 2026-12-03T07:37:08+00:00 budget=35000000
+=== chain start 2026-12-03T09:39:14+00:00 pid 1895
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-03T09:39:14+00:00
+[b2] check skip (already VERIFIED) 2026-12-03T09:39:14+00:00
+=== smoke OK 2026-12-03T09:39:14+00:00
+[b0] solve skip (already UNSAT) 2026-12-03T09:39:14+00:00
+[b0] check skip (already VERIFIED) 2026-12-03T09:39:14+00:00
+=== branch-0 VERIFIED 2026-12-03T09:39:14+00:00
+[b1] solve start 2026-12-03T09:39:14+00:00 budget=35000000
+=== chain start 2026-12-03T11:41:54+00:00 pid 2105
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-03T11:41:54+00:00
+[b2] check skip (already VERIFIED) 2026-12-03T11:41:54+00:00
+=== smoke OK 2026-12-03T11:41:54+00:00
+[b0] solve skip (already UNSAT) 2026-12-03T11:41:54+00:00
+[b0] check skip (already VERIFIED) 2026-12-03T11:41:54+00:00
+=== branch-0 VERIFIED 2026-12-03T11:41:54+00:00
+[b1] solve start 2026-12-03T11:41:54+00:00 budget=35000000
+=== chain start 2026-12-03T13:43:59+00:00 pid 2277
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-03T13:43:59+00:00
+[b2] check skip (already VERIFIED) 2026-12-03T13:43:59+00:00
+=== smoke OK 2026-12-03T13:43:59+00:00
+[b0] solve skip (already UNSAT) 2026-12-03T13:43:59+00:00
+[b0] check skip (already VERIFIED) 2026-12-03T13:43:59+00:00
+=== branch-0 VERIFIED 2026-12-03T13:43:59+00:00
+[b1] solve start 2026-12-03T13:43:59+00:00 budget=35000000
+=== chain start 2026-12-03T15:42:15+00:00 pid 1934
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already UNSAT) 2026-12-03T15:42:15+00:00
+[b2] check skip (already VERIFIED) 2026-12-03T15:42:15+00:00
+=== smoke OK 2026-12-03T15:42:15+00:00
+[b0] solve skip (already UNSAT) 2026-12-03T15:42:15+00:00
+[b0] check skip (already VERIFIED) 2026-12-03T15:42:15+00:00
+=== branch-0 VERIFIED 2026-12-03T15:42:15+00:00
+[b1] solve start 2026-12-03T15:42:15+00:00 budget=35000000
+=== chain start 2026-12-03T17:45:21+00:00 pid 2130
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve start 2026-12-03T17:45:21+00:00 budget=5000000
+Terminated
+=== chain start 2026-12-03T17:46:40+00:00 pid 2319
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already VERIFIED) 2026-12-03T17:46:40+00:00
+[b2] check skip (already VERIFIED) 2026-12-03T17:46:40+00:00
+=== smoke OK 2026-12-03T17:46:40+00:00
+[b0] solve skip (already VERIFIED) 2026-12-03T17:46:40+00:00
+[b0] check skip (already VERIFIED) 2026-12-03T17:46:40+00:00
+=== branch-0 VERIFIED 2026-12-03T17:46:40+00:00
+[b1] solve start 2026-12-03T17:46:41+00:00 budget=35000000
+=== chain start 2026-12-03T19:44:48+00:00 pid 2090
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already VERIFIED) 2026-12-03T19:44:48+00:00
+[b2] check skip (already VERIFIED) 2026-12-03T19:44:48+00:00
+=== smoke OK 2026-12-03T19:44:48+00:00
+[b0] solve skip (already VERIFIED) 2026-12-03T19:44:48+00:00
+[b0] check skip (already VERIFIED) 2026-12-03T19:44:48+00:00
+=== branch-0 VERIFIED 2026-12-03T19:44:48+00:00
+[b1] solve start 2026-12-03T19:44:48+00:00 budget=35000000
+=== chain start 2026-12-03T21:47:35+00:00 pid 2147
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already VERIFIED) 2026-12-03T21:47:35+00:00
+[b2] check skip (already VERIFIED) 2026-12-03T21:47:35+00:00
+=== smoke OK 2026-12-03T21:47:35+00:00
+[b0] solve skip (already VERIFIED) 2026-12-03T21:47:35+00:00
+[b0] check skip (already VERIFIED) 2026-12-03T21:47:35+00:00
+=== branch-0 VERIFIED 2026-12-03T21:47:35+00:00
+[b1] solve start 2026-12-03T21:47:35+00:00 budget=35000000
+=== chain start 2026-12-03T23:57:54+00:00 pid 1996
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already VERIFIED) 2026-12-03T23:57:54+00:00
+[b2] check skip (already VERIFIED) 2026-12-03T23:57:54+00:00
+=== smoke OK 2026-12-03T23:57:54+00:00
+[b0] solve skip (already VERIFIED) 2026-12-03T23:57:54+00:00
+[b0] check skip (already VERIFIED) 2026-12-03T23:57:54+00:00
+=== branch-0 VERIFIED 2026-12-03T23:57:54+00:00
+[b1] solve start 2026-12-03T23:57:54+00:00 budget=35000000
+=== chain start 2026-12-04T02:03:43+00:00 pid 2420
+26a5daca4f95b2fc4970e735e91fd18031d74e1dcef0f9435ce01c3f8d2fde41  /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical
+e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8  /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check
+[b2] solve skip (already VERIFIED) 2026-12-04T02:03:43+00:00
+[b2] check skip (already VERIFIED) 2026-12-04T02:03:43+00:00
+=== smoke OK 2026-12-04T02:03:43+00:00
+[b0] solve skip (already VERIFIED) 2026-12-04T02:03:43+00:00
+[b0] check skip (already VERIFIED) 2026-12-04T02:03:43+00:00
+=== branch-0 VERIFIED 2026-12-04T02:03:43+00:00
+[b1] solve start 2026-12-04T02:03:43+00:00 budget=35000000
+[chain] /home/hatch/workspace/kyouen-omp/bin/cadical-src/build/cadical --lrat rc=20 wall_s=9832.6 maxrss_kb=137880
+[b1] solve OK 2026-12-04T04:50:17+00:00
+[b1] check start 2026-12-04T04:50:17+00:00
+[chain] /home/hatch/workspace/kyouen-omp/tasks/drat-trim-src/lrat-check sub.cnf rc=0 wall_s=1280.8 maxrss_kb=154772
+[b1] check VERIFIED 2026-12-04T05:11:38+00:00
+=== branch-1 VERIFIED 2026-12-04T05:11:38+00:00
+=== chain ALL DONE 2026-12-04T05:11:38+00:00
