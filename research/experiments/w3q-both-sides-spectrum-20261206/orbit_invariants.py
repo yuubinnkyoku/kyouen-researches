@@ -197,6 +197,26 @@ def main():
         info["H_isomorphic_between_orbits"] = same
         print(f"H(orbit0) isomorphic to H(orbit1): {same}", flush=True)
 
+    # does the intersection size mod 3 decide the orbit, for ALL pairs?
+    sols = sorted(fam, key=sorted)
+    V = np.zeros((len(sols), n), dtype=np.int64)
+    for i, sol in enumerate(sols):
+        for o in sol:
+            V[i, o] = 1
+    lab = np.array([label[sol] for sol in sols])
+    M = V @ V.T
+    same = lab[:, None] == lab[None, :]
+    mask = ~np.eye(len(sols), dtype=bool)
+    mod = M % 3
+    crit_all = bool(((mod == 2) == same)[mask].all())
+    info["criterion_all_pairs"] = {
+        "pairs": int(mask.sum()),
+        "mod3_on_same_orbit": sorted({int(x) for x in mod[same & mask]}),
+        "mod3_on_cross_orbit": sorted({int(x) for x in mod[~same & mask]}),
+        "intersection_mod3_2_iff_same_orbit": crit_all,
+    }
+    print(f"all-pairs criterion |Y cap Y'| == 2 mod 3 iff same orbit: {crit_all}", flush=True)
+
     # relative position: intersections with a fixed representative
     rep0 = reps[0]
     dist = {0: Counter(), 1: Counter()}
