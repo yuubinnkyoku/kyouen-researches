@@ -1,0 +1,40 @@
+{
+ "q": 3,
+ "n_points": 40,
+ "group_order": 51840,
+ "generators_used": 28,
+ "note": "orbits under the FULL collineation group, i.e. |O(5,3)|/2 = 51840",
+ "families": {
+  "ovoid_m1": {
+   "count": 36,
+   "nodes": 506,
+   "orbits": [
+    36
+   ],
+   "stabiliser_order": [
+    1440
+   ]
+  },
+  "twoovoid_m2": {
+   "count": 324,
+   "nodes": 19824,
+   "orbits": [
+    324
+   ],
+   "stabiliser_order": [
+    160
+   ]
+  },
+  "threeovoid_m3": {
+   "count": 36,
+   "nodes": 20636,
+   "orbits": [
+    36
+   ],
+   "stabiliser_order": [
+    1440
+   ]
+  }
+ },
+ "complement_of_twoovoid_is_twoovoid": true
+}
