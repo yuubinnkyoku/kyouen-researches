@@ -1,0 +1,50 @@
+n11 149th host kit 13: second-host verification of the 148th
+host kit 9 (n11 149th kit 4 second-host verification, commit
+4d5a29f2), itself the SH verification of the 149th kit 4
+(ba680fa3), itself the SH verification of the 148th kit 1
+(2ccc042c), itself the SH verification of the 147th kit 1
+closeout window (2f90acb9, a630ca6c] structural audit
+(139 commits / 746 path-instances / 961 ancestry).
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 own manifest covers exactly the payload files] PASS  3 entries
+[0.2 own manifest sha256 all match] PASS
+[1.1 148th kit 9 mirror has 4 files] PASS  4
+[1.2 148th kit 9 manifest has 3 entries and matches] PASS  3 entries
+[1.3 148th kit 9 sha256 pins (README/driver/capture)] PASS
+[1.4 148th kit 9 git blob sha1 pins (4 files)] PASS
+[2.1 149th kit 4 mirror has 5 files] PASS  5
+[2.2 149th kit 4 manifest has 5 entries (4 kit + log), kit files matching] PASS  5 entries
+[2.3 149th kit 4 sha256 pins (README/driver/capture/recol/MANIFEST)] PASS
+[2.4 149th kit 4 git blob sha1 pins (5 files)] PASS
+[3.1 148th kit 1 mirror has 5 files] PASS  5
+[3.2 148th kit 1 manifest has 5 entries (4 kit + log), kit files matching] PASS  5 entries
+[3.3 148th kit 1 sha256 pins (README/driver/capture/recol/MANIFEST)] PASS
+[3.4 148th kit 1 git blob sha1 pins (5 files)] PASS
+[4.1 147th kit 1 mirror has 4 files] PASS  4
+[4.2 147th kit 1 manifest has 4 entries (3 kit + log), kit files matching] PASS  4 entries
+[4.3 147th kit 1 sha256 pins (README/driver/output/MANIFEST)] PASS
+[4.4 147th kit 1 git blob sha1 pins (4 files)] PASS
+[5.1 147th session log sha256 pin] PASS
+[5.2 148th session log sha256 pin] PASS
+[6.1 unchanged 148th kit 9 driver rc=0 (run 1)] PASS  rc=0
+[6.2 unchanged 148th kit 9 driver rc=0 (run 2)] PASS  rc=0
+[6.3 determinism (run 1 == run 2)] PASS
+[6.4 live run byte-identical with the 148th host's published capture] PASS  8939baa63907c244...
+[6.5 live run reports ALL GATES PASS (30 gate lines)] PASS  30 gates
+[6.6 live run re-pins the 149th kit 4 published capture sha256 (its gate 4.4)] PASS
+[7.T1 tampered 148th live-recol rejected by the unchanged 148th kit 9 driver (rc=1, exactly 7 gates: embedded-pin, git-blob-pin, internal live runs, byte-identity, FAILURES-report, re-pin)] PASS  rc=1 fails=['2.1', '2.4', '4.1', '4.2', '4.4', '4.5', '5.1']
+[7.T2 tampered 148th kit 9 mirror detected by its own manifest check] PASS  rc=1 fails=['0.2']
+[7.T3 fail-closed self-checks (wrong pins rejected)] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits reproducibility of a repository closeout-chain
+structural audit, its second-host verification, and a
+triple-agreement fresh re-collection; it performs no
+game-theoretic measurement and makes no claim about any
+verdict.
