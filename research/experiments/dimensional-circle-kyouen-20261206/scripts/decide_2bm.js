@@ -185,7 +185,7 @@ function safeFull(gpts) {
 // ---- main search ------------------------------------------------------------
 const t0 = Date.now();
 let arrangementsTotal = 0, arrangementsProcessed = 0;
-let patternPairs = 0, pairChecks = 0, solutions = [];
+let patternPairs = 0, pairChecks = 0, solutions = [], solutionCount = 0;
 const typeCount = new Map();
 for (const arr of arrangements()) {
   arrangementsTotal++;
@@ -198,6 +198,7 @@ for (const arr of arrangements()) {
   const sig = arr.slice().sort((x, y) => y - x).join('');
   const p0 = arr.slice(0, b), p1 = arr.slice(b);
   const c0list = sliceConfigs(p0), c1list = sliceConfigs(p1);
+  if (arrangementsProcessed % 25 === 0) console.error('prog arr=' + arrangementsProcessed + '/' + arrangementsTotal + ' c0=' + c0list.length + ' c1=' + c1list.length + ' sols=' + solutionCount + ' heap=' + (process.memoryUsage().heapUsed >> 20) + 'MB t=' + ((Date.now() - t0) / 1000 | 0) + 's');
   patternPairs++;
   arrangementsProcessed++;
   if (!typeCount.has(sig)) typeCount.set(sig, 0);
@@ -228,8 +229,8 @@ for (const arr of arrangements()) {
         const ok = safeFull(gpts);
         typeCount.set(sig, typeCount.get(sig) + 1);
         if (ok) {
+          solutionCount++;
           if (solutions.length < maxRecord) solutions.push({ type: sig, witness: gpts });
-          else solutions.push({ type: sig, witness: null });
         } else {
           throw new Error('INTERNAL ERROR: candidate failed full catalog check: ' + JSON.stringify(gpts));
         }
@@ -243,7 +244,7 @@ const report = {
   p_slice_mismatch: pMismatch, c_quads: Cq.length,
   arrangements_total: arrangementsTotal, arrangements_processed: arrangementsProcessed,
   pattern_pairs: patternPairs, pair_checks: pairChecks,
-  solutions_found: solutions.length,
+  solutions_found: solutionCount,
   solutions_by_type: Object.fromEntries(typeCount),
   witnesses: solutions.filter(s => s.witness).slice(0, 5).map(s => s.witness),
   complete: true, wall_ms: Date.now() - t0,

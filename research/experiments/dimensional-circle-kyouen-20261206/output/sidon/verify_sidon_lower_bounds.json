@@ -1,0 +1,97 @@
+{
+ "verifier": "scripts/verify_sidon_hypercube.py (Python, code-disjoint from JS)",
+ "criteria": [
+  "C1 pair-sum distinctness (proved Sidon characterization)",
+  "C2 no 4 coplanar (independent exact integer rank check; proved bridge prop: forbidden <=> coplanar in {0,1}^d)"
+ ],
+ "results": [
+  {
+   "file": "output/sidon/sidon_d6_witness.json",
+   "d": 6,
+   "size": 15,
+   "pairs": 105,
+   "distinct_pair_sums": 105,
+   "pair_sum_duplicates": 0,
+   "distinct_diff_classes": 105,
+   "c1_sidon_pass": true,
+   "quads_checked": 1365,
+   "coplanar_4subsets": 0,
+   "c2_geometry_pass": true,
+   "counting_bound_d6": 27,
+   "overall_pass": true,
+   "witness_file": "output/sidon/sidon_d6_witness.json"
+  },
+  {
+   "file": "output/sidon/sidon_d7_witness.json",
+   "d": 7,
+   "size": 22,
+   "pairs": 231,
+   "distinct_pair_sums": 231,
+   "pair_sum_duplicates": 0,
+   "distinct_diff_classes": 231,
+   "c1_sidon_pass": true,
+   "quads_checked": 7315,
+   "coplanar_4subsets": 0,
+   "c2_geometry_pass": true,
+   "counting_bound_d6": 47,
+   "overall_pass": true,
+   "witness_file": "output/sidon/sidon_d7_witness.json"
+  },
+  {
+   "file": "output/sidon/sidon_d8_witness.json",
+   "d": 8,
+   "size": 31,
+   "pairs": 465,
+   "distinct_pair_sums": 465,
+   "pair_sum_duplicates": 0,
+   "distinct_diff_classes": 465,
+   "c1_sidon_pass": true,
+   "quads_checked": 31465,
+   "coplanar_4subsets": 0,
+   "c2_geometry_pass": true,
+   "counting_bound_d6": 81,
+   "overall_pass": true,
+   "witness_file": "output/sidon/sidon_d8_witness.json"
+  },
+  {
+   "file": "output/sidon/sidon_d9_witness.json",
+   "d": 9,
+   "size": 43,
+   "pairs": 903,
+   "distinct_pair_sums": 903,
+   "pair_sum_duplicates": 0,
+   "distinct_diff_classes": 903,
+   "c1_sidon_pass": true,
+   "quads_checked": 123410,
+   "coplanar_4subsets": 0,
+   "c2_geometry_pass": true,
+   "counting_bound_d6": 140,
+   "overall_pass": true,
+   "witness_file": "output/sidon/sidon_d9_witness.json"
+  },
+  {
+   "file": "output/sidon/sidon_d10_witness.json",
+   "d": 10,
+   "size": 60,
+   "pairs": 1770,
+   "distinct_pair_sums": 1770,
+   "pair_sum_duplicates": 0,
+   "distinct_diff_classes": 1770,
+   "c1_sidon_pass": true,
+   "quads_checked": 487635,
+   "coplanar_4subsets": 0,
+   "c2_geometry_pass": true,
+   "counting_bound_d6": 243,
+   "overall_pass": true,
+   "witness_file": "output/sidon/sidon_d10_witness.json"
+  }
+ ],
+ "all_pass": true,
+ "lower_bounds": {
+  "6": 15,
+  "7": 22,
+  "8": 31,
+  "9": 43,
+  "10": 60
+ }
+}
