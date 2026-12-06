@@ -1,0 +1,60 @@
+n11 149th host kit 4: second-host verification of the 148th kit 1
+closeout chain audit window (2f90acb9, a630ca6c] - fresh re-collection at HEAD 0f4e1c30
+audit-only; no measurements; verdicts not consumed
+
+[0] payload integrity of the 148th kit 1 (4 kit files + session log):
+  4/4 kit files + MANIFEST (5 entries) + log sha256-exact vs pins
+
+[1] 148th kit 1 driver re-run unchanged (x2) from the mirrors:
+  rc=0 x2, runs byte-identical, byte-identical to the published capture,
+  sha256 301c17bd78c481870ab4eb6b87a3af2cca59b85627a6ff45dc56e85bdefe5f18
+
+[2] embedded DATA extraction (importlib from the 147th mirror, zero transcription):
+  COMMITS 139 / PARENTS 139 / ANCESTRY 961 / BLOBS 21
+
+[3] shipped live collections:
+  148th recol: sha256 pin exact; HEAD 451ff71a; k=9; walks 1300/1100
+  this host's recol: sha256 pin exact; HEAD 0f4e1c30; k=35; walks 1326/1100
+  (this head walk is 26 positions longer: suffix [26,1326) covers the 148th walk)
+
+[4] chain vs embedded COMMITS order and the 148th walk:
+  139/139 window shas in exact order at fresh positions [35,174),
+  bound 2f90acb9 at 174, 998ed63f at 34, 451ff71a at 26, HEAD 0f4e1c30 at 0
+  fresh head-walk suffix [26,1326) == the 148th 1300-position walk
+
+[5] commit records, triple agreement (embedded / 148th shipped / fresh):
+  139/139 x 3 (sha, cd, ad, sa, sd incl. raw nulls, message-line) equal;
+  746/746 path-instances equal in order x 3; fresh raw records equal the
+  shipped ones with zero normalization (same falsy-omission pattern)
+
+[6] sha-scoped parents vs embedded PARENTS (both collections):
+  139/139 scoped[0]==chain and scoped[1]==PARENTS in both collections
+  (linear no-merge chain confirmed at three collection times)
+
+[7] ancestry vs the embedded 961-entry ANCESTRY:
+  fresh head-side [273,1234) equal 961/961; 148th head-side [247,1208)
+  re-verified; tail-side [100,1061) equal 961/961; mid-pin 9acfb1d0
+  at tail[599]; fresh tail walk == 148th tail walk 1100/1100
+
+[8] kit README blobs vs embedded BLOBS (both collections):
+  21/21 x 2 (dir, publishing commit) equal; local git-blob-sha1 == bc at
+  the publishing commit and == bh at both collection HEADs (no kit
+  README changed after the 147th collection)
+
+[9] negative controls (each must be flagged):
+  T1 per-file addition tamper flagged (1 mismatches)
+  T2 chain sha swap flagged (2)
+  T3 parent sha tamper flagged (1)
+  T4 ancestry sha tamper flagged (1)
+  T5 blob sha tamper flagged (1)
+  T6 shipped-148th commit tamper flagged by the embedded comparator (1)
+  T7 on-disk recol tamper flagged by the sha256 pin
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root
+{60,27}, third move {100,108}, S2 and all closure classes
+(12643/13758/14103/16513 included) are UNKNOWN at all times.
+Verdicts are not consumed; all rows are adoption-pending scratch;
+WIN/LOSS adjudication belongs to the chain owner; nodes/wall_s are
+df-pn bookkeeping.
+FAILURES: 0
+output-sha256: 834eef9c4d48a455d1dbd69c26181e51d6d3cf25bd5f8a354a3a3648ea2bd967
