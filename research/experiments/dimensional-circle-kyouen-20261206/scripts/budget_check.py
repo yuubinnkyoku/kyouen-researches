@@ -2,11 +2,11 @@
 """Machine calibration for the row-pair-sum budget theorem on B(2,b,m).
 
 Theorem (hand proof, universal; this script only CALIBRATES on witnesses):
-  For a safe set S in B(2,b,m) with A = S∩{x=0}, B = S∩{x=1} and row
+  For a safe set S in B(2,b,m) with A = S cap {x=0}, B = S cap {x=1} and row
   projections A_y, B_y (y=0..b-1):
     (i)   |A_y|, |B_y| <= 3                        (row cap: 4 collinear)
     (ii)  Sum2(A_y) pairwise disjoint over y      (planar bisector lemma)
-    (iii) Sum2(A_y) ∩ Sum2(B_y') = ∅ for all y,y'  (classification case C)
+    (iii) Sum2(A_y) cap Sum2(B_y') = empty for all y,y'  (classification case C)
     (iv)  all sums in [1, 2m-3]
   Hence sum_y C(a_y,2) + sum_y C(b_y,2) <= 2m-3, and maximizing
   |S| = sum(a_y+b_y) under this budget (slots cost 0,0,1,3 for size 0..3)
@@ -51,8 +51,8 @@ def check(path):
         for y in range(b):
             zs = [p[2] for p in P if p[1] == y]
             sets.append(sum2(zs))
-            names.append(f"{'AB'[sl]}{y}")
-            rows[f"{'AB'[sl]}{y}"] = len(zs)
+            names.append(('A' if sl == 0 else 'B') + str(y))
+            rows[('A' if sl == 0 else 'B') + str(y)] = len(zs)
     cap_ok = all(v <= 3 for v in rows.values())
     lo, hi = 1, 2 * m - 3
     range_ok = all(lo <= s <= hi for S in sets for s in S)
