@@ -1,0 +1,65 @@
+=== six-row non-tangent 7-point classification: verification log (2026-12-06) ===
+
+--- [1] family search T=6000 vs T=12000 (completeness for m<=6000 needs t*<=2(m-1)<=11998) ---
+T=6000 : families=88 R-classes=26 (2 runs, deterministic, identical output)
+T=12000: pairs=83017996 hits=166 cands=636 familiesWith7=88 time=42.2s
+diff of sorted family sets (R,b): IDENTICAL
+
+--- [2] closed-form machine check (closedform.js, /tmp/fam12000.json) ---
+families=88 occ!=4: 0 closedform mismatches=0
+additional: c(m)=0 for m<m0 else 2*min(w,m-m0+1) vs raw curve, 88 families x m=11..6000:
+checks=527120 mismatches=0 ; firstM==m0 for all 88
+
+--- [3] formula vs direct census (compare2.js, /tmp/fam12000.json) ---
+m=11..290 full range: range [11,290] mismatches=0
+spot m=323: range [323,323] mismatches=0
+spot m=325: range [325,325] mismatches=0
+spot m=510: range [510,510] mismatches=0
+spot m=875: range [875,875] mismatches=0
+spot m=876: range [876,876] mismatches=0
+spot m=877: range [877,877] mismatches=0
+spot m=878: range [878,878] mismatches=0
+spot m=879: range [879,879] mismatches=0
+spot m=880: range [880,880] mismatches=0
+
+--- [4] independent verification A: assumption-free triple enumeration (Python, exact integer arithmetic) ---
+all circles through >=3 grid points via 4D cross product; m=11..20; vs Node census:
+m=11: python T=2 N=8 | node T=2 N=8
+m=12: python T=4 N=8 | node T=4 N=8
+m=13: python T=6 N=8 | node T=6 N=8
+m=14: python T=8 N=8 | node T=8 N=8
+m=15: python T=10 N=12 | node T=10 N=12
+m=16: python T=12 N=12 | node T=12 N=12
+m=17: python T=14 N=12 | node T=14 N=12
+m=18: python T=16 N=12 | node T=16 N=12
+m=19: python T=18 N=20 | node T=18 N=20
+m=20: python T=20 N=20 | node T=20 N=20
+ALL MATCH
+
+--- [5] independent verification B: Python port of pair census ---
+m=30 tangent=40 nontangent=32
+m=60 tangent=100 nontangent=80
+m=120 tangent=220 nontangent=164
+m=290 tangent=560 nontangent=528
+Node census: m=30 T=40 N=32 / m=60 T=100 N=80 / m=120 T=220 N=164 / m=290 T=560 N=528 -> all identical
+
+--- [6] negative control (a): drop family R=130 from formula ---
+MISMATCH m=11: census total=10 tangent=2 | formula=2
+MISMATCH m=12: census total=12 tangent=4 | formula=4
+MISMATCH m=13: census total=14 tangent=6 | formula=6
+range [11,13] mismatches=3
+
+--- [7] negative control (b): truncated search T=100 (misses R=2053490, t*=107, m0=151) ---
+MISMATCH m=151: census total=514 tangent=282 | formula=510
+range [150,151] mismatches=1
+full set for contrast: range [150,151] mismatches=0
+
+--- [8] branch classification of the 88 families (max vs second-max chord placement) ---
+branch A (same side): 88 ; branch B (across zero): 0 ; tied max pair: 0
+(branch B and tie cases are covered by the search for completeness but yield no families at T<=12000)
+
+--- [9] cross-check with K1722 4xm families ---
+R=120250 occ=[73,63,51,35] = K1722 fam2 chords (35,51,63,73), m0=69 = fam2 clip threshold m>=69
+R=243215461450 occ=[2773,2391,1935,1331] = K1723 fam3 chords, m0=2583 = fam3 threshold m>=2583
+placement counts differ by board: 4xm has 2 placements/family (4*min), 6xm has 6 (12*min)
+fam4 (sigma=105301, clip board 98049) is beyond t*<=12000 and beyond m<=6000: correctly absent

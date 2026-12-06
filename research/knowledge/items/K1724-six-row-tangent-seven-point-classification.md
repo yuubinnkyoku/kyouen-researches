@@ -135,3 +135,12 @@ K1725（survivor class 解析・M ∈ [2,300]・窓 10^15）により、{1,2,5} 
 本項は L3 を u₁ > 10⁴⁰ の追加解に対してのみ適用しており、定理・個数公式への
 影響はない。H=10 一意性は依然として予想（UNKNOWN・還元先は n, m > 10^15）。
 詳細: K1725 および research/experiments/pell-lucas-intersection-h10-uniqueness-structure-20261206-one-hundred-forty-fourth-host/
+
+## 事後進展: K1726 による非接線 7 点円の分類 (残課題の解決、2026-12-06)
+
+K1724 が残課題として残した「6×m の非接線 7 点円 (行パターン 2221 型) の分類」は
+K1726 により **11 ≤ m ≤ 6000** で解決された。非接線 7 点円は 88 個の (R, b) 有限族
+(26 R 級) に完全分解され、各族の寄与は閉形式 c(m) = 2·min(w, m−m₀+1)
+(m ≥ m₀)、NT(m) = Σ c_f(m)。本項の接線成分 2(m−10) と合わせ、6×m の 7 点円総数は
+11 ≤ m ≤ 6000 で閉形式化された。m > 6000 は fam4 型 (K0317) 以降の新族が未処理で OPEN。
+詳細: K1726 および research/experiments/six-row-nontangent-seven-point-classification-20261206/
