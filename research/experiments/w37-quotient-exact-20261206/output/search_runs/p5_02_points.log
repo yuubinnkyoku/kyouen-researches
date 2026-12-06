@@ -1,0 +1,25 @@
+quotient_search: nvars=80 ncons=81 terms=700 forced=0
+# quotient_search output/systems/p5_02_points.txt
+# options heur=file branch=subset varpick=first nu=0 node_cap=0 time_limit=0 max_solutions=0 check_state=0
+nvars 80
+ncons 81
+terms 700
+status exhausted
+solutions 0
+nodes 27519
+entries 68756
+conflicts 43114
+forced 526226
+dp_calls 1281100
+nu_applied 0
+choose_calls 27519
+prop_deaths 41237
+dp_deaths 1
+dead_single 0
+max_depth 13
+capped 0
+limited 0
+timeout 0
+elapsed_s 0.127896
+nodes_per_s 215166
+# exhaustive: the whole tree was searched, so 0 is the exact number of 0/1 solutions

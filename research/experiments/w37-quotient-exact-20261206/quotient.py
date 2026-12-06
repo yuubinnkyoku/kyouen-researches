@@ -305,6 +305,7 @@ def fixed_line_forcing(pts, lines, pp, lp, porb, pidx, m, p):
         if not poss:
             impossible = True
             log.append(dict(line=li, fixed_points=f_L, possible_f_S=[],
+                            forced_out=0,
                             note="no admissible f_S: cell impossible"))
             continue
         killed = 0

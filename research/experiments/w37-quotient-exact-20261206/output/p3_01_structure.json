@@ -1,0 +1,158 @@
+[
+ {
+  "name": "p3_01",
+  "side": "points",
+  "order": 3,
+  "nvars": 140,
+  "reduced_vars": 130,
+  "ncons": 145,
+  "trivial_fail": false,
+  "forced": {
+   "0": 10
+  },
+  "n_forced": 10,
+  "weights": {
+   "1": 1008,
+   "3": 162
+  },
+  "equation_sizes": {
+   "2": 16,
+   "7": 16,
+   "8": 112,
+   "130": 1
+  },
+  "rhs": {
+   "3": 144,
+   "150": 1
+  },
+  "target_size": 150,
+  "point_orbits": 140,
+  "line_orbits": 144,
+  "orbit_sizes": [
+   1,
+   3
+  ],
+  "line_orbit_sizes": [
+   1,
+   3
+  ],
+  "fixed_lines": 16,
+  "lemma_impossible": false,
+  "frac_density": 0.05763546798029557
+ },
+ {
+  "name": "p3_00",
+  "side": "points",
+  "order": 3,
+  "nvars": 144,
+  "reduced_vars": 128,
+  "ncons": 139,
+  "trivial_fail": true,
+  "forced": {
+   "0": 16
+  },
+  "n_forced": 16,
+  "weights": {
+   "1": 1008,
+   "3": 144
+  },
+  "equation_sizes": {
+   "2": 8,
+   "7": 32,
+   "8": 98,
+   "128": 1
+  },
+  "rhs": {
+   "3": 138,
+   "150": 1
+  },
+  "target_size": 150,
+  "point_orbits": 144,
+  "line_orbits": 140,
+  "orbit_sizes": [
+   1,
+   3
+  ],
+  "line_orbit_sizes": [
+   1,
+   3
+  ],
+  "fixed_lines": 10,
+  "lemma_impossible": false,
+  "frac_density": 0.05755395683453238
+ },
+ {
+  "name": "p5_02",
+  "side": "points",
+  "order": 5,
+  "nvars": 80,
+  "reduced_vars": 80,
+  "ncons": 81,
+  "trivial_fail": false,
+  "forced": {},
+  "n_forced": 0,
+  "weights": {
+   "1": 600,
+   "2": 20,
+   "5": 80
+  },
+  "equation_sizes": {
+   "7": 20,
+   "8": 60,
+   "80": 1
+  },
+  "rhs": {
+   "3": 80,
+   "150": 1
+  },
+  "target_size": 150,
+  "point_orbits": 80,
+  "line_orbits": 80,
+  "orbit_sizes": [
+   5
+  ],
+  "line_orbit_sizes": [
+   5
+  ],
+  "fixed_lines": 0,
+  "lemma_impossible": false,
+  "frac_density": 0.10802469135802469
+ },
+ {
+  "name": "q7_22a",
+  "side": "points",
+  "order": 7,
+  "nvars": 64,
+  "reduced_vars": 64,
+  "ncons": 59,
+  "trivial_fail": false,
+  "forced": {},
+  "n_forced": 0,
+  "weights": {
+   "1": 472,
+   "7": 56
+  },
+  "equation_sizes": {
+   "8": 58,
+   "64": 1
+  },
+  "rhs": {
+   "3": 58,
+   "150": 1
+  },
+  "target_size": 150,
+  "point_orbits": 64,
+  "line_orbits": 58,
+  "orbit_sizes": [
+   1,
+   7
+  ],
+  "line_orbit_sizes": [
+   1,
+   7
+  ],
+  "fixed_lines": 1,
+  "lemma_impossible": false,
+  "frac_density": 0.13983050847457626
+ }
+]

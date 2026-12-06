@@ -1,0 +1,137 @@
+{
+ "cells": [
+  {
+   "cell": "p3_00",
+   "side": "points",
+   "order": 3,
+   "jordan": "(0,2,2)",
+   "status": "trivial_fail",
+   "solutions": 0,
+   "nodes": 0,
+   "capped": 0,
+   "elapsed_s": 0.002378
+  },
+  {
+   "cell": "p3_01",
+   "side": "points",
+   "order": 3,
+   "jordan": "(2,1,1)",
+   "status": "exhausted",
+   "solutions": 0,
+   "nodes": 1523683,
+   "capped": 0,
+   "elapsed_s": 15.249735
+  },
+  {
+   "cell": "p5_02",
+   "side": "points",
+   "order": 5,
+   "jordan": "irreducible Phi_5",
+   "status": "exhausted",
+   "solutions": 0,
+   "nodes": 27519,
+   "capped": 0,
+   "elapsed_s": 0.156535
+  },
+  {
+   "cell": "p7_03",
+   "side": "points",
+   "order": 7,
+   "jordan": "(2,1,1) = q7_211a",
+   "status": "exhausted",
+   "solutions": 0,
+   "nodes": 650521,
+   "capped": 0,
+   "elapsed_s": 3.18037
+  },
+  {
+   "cell": "q7_211b",
+   "side": "points",
+   "order": 7,
+   "jordan": "(2,1,1)",
+   "status": "exhausted",
+   "solutions": 0,
+   "nodes": 647347,
+   "capped": 0,
+   "elapsed_s": 3.210401
+  },
+  {
+   "cell": "q7_22a",
+   "side": "points",
+   "order": 7,
+   "jordan": "(2,2)",
+   "status": "exhausted",
+   "solutions": 0,
+   "nodes": 3817,
+   "capped": 0,
+   "elapsed_s": 0.013643
+  },
+  {
+   "cell": "p7_04",
+   "side": "points",
+   "order": 7,
+   "jordan": "(2,2) = q7_22b",
+   "status": "exhausted",
+   "solutions": 0,
+   "nodes": 1,
+   "capped": 0,
+   "elapsed_s": 0.002418
+  },
+  {
+   "cell": "p7_05",
+   "side": "points",
+   "order": 7,
+   "jordan": "(4) = q7_4b",
+   "status": "exhausted",
+   "solutions": 0,
+   "nodes": 1,
+   "capped": 0,
+   "elapsed_s": 0.001762
+  },
+  {
+   "cell": "q7_4a",
+   "side": "points",
+   "order": 7,
+   "jordan": "(4)",
+   "status": "exhausted",
+   "solutions": 0,
+   "nodes": 1,
+   "capped": 0,
+   "elapsed_s": 0.002181
+  }
+ ],
+ "controls": [
+  {
+   "cell": "W33-identity-m2",
+   "side": "points",
+   "m": 2,
+   "q": 3,
+   "status": "exhausted",
+   "solutions": 432,
+   "nodes": 805,
+   "capped": 0
+  },
+  {
+   "cell": "p5_02",
+   "side": "lines",
+   "m": 3,
+   "q": 5,
+   "status": "exhausted",
+   "solutions": 140,
+   "nodes": 30769,
+   "capped": 0
+  }
+ ],
+ "all_excluded": true,
+ "n_representatives": 9,
+ "n_classes": 9,
+ "order_counts": {
+  "3": 2,
+  "5": 1,
+  "7": 6
+ },
+ "calibration_ok": true,
+ "positive_control_ok": true,
+ "group_order_sp": "2^9*3^2*5^2*7^4 = 276595200",
+ "group_order_psp": "138297600"
+}
