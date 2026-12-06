@@ -1,0 +1,37 @@
+n11 154th host kit 5: second-host verification of the 151st
+host kit 1, the structural closeout chain audit of the
+window (63976e47, 337bffb8] - 2 commits, fully linear, a
+create-then-repair pair in the audit-10 namespace (01d3d992
+published the audit-10 payload with a truncated driver
+blob; 337bffb8 repaired it with byte-prefix preservation).
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 own manifest covers exactly the payload files] PASS  3 entries
+[0.2 own manifest sha256 all match] PASS
+[1.1 151st kit 1 mirror has 5 files] PASS  5
+[1.2 151st kit 1 manifest has 3 entries and matches] PASS  3 entries
+[1.3 151st kit 1 sha256 pins (README/driver/data; capture and MANIFEST disclosed non-entries)] PASS
+[1.4 151st kit 1 git blob sha1 pins (5 files)] PASS
+[2.1 151st kit 1 session log sha256 pin] PASS
+[3.1 unchanged 151st kit 1 driver rc=0 (run 1)] PASS  rc=0
+[3.2 unchanged 151st kit 1 driver rc=0 (run 2)] PASS  rc=0
+[3.3 determinism (run 1 == run 2)] PASS
+[3.4 live run byte-identical with the 151st host's published capture] PASS  e3c3280352833d7a...
+[3.5 live run reports ALL GATES PASS (36 gate lines)] PASS  36 gates
+[4.1 shipped data JSON window facts match the pins (head/bound/2 commits/linear/merge-free)] PASS  head=337bffb8 bound=63976e47
+[4.2 window aggregates re-derived from the shipped records (path-instances 8 / additions 3710 / deletions 0; the live run's gate 2.2 detail prints the same)] PASS  8 / 3710 / 0
+[4.3 the driver's fourteen internal negative controls (10.N1-10.N14) all PASS inside the live run (they operate on the embedded data, isolated from command-line mirrors)] PASS  14 internal controls
+[5.T1 tampered 151st kit 1 mirror README detected by the driver's own manifest check (rc=1, exactly {0.2})] PASS  rc=1 fails=['0.2'] lines=36
+[5.T2 tampered data JSON rejected on exactly three gates (manifest 0.2, pinned sha256 constant 0.3, shipped == embedded 0.4)] PASS  rc=1 fails=['0.2', '0.3', '0.4'] lines=36
+[5.T2b consistent data+manifest tamper still rejected on exactly two gates (pinned sha256 constant 0.3, shipped == embedded 0.4)] PASS  rc=1 fails=['0.3', '0.4'] lines=36
+[5.T3 fail-closed self-checks (wrong pins rejected)] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits reproducibility of a repository closeout-chain
+structural audit; it performs no game-theoretic measurement
+and makes no claim about any verdict.
