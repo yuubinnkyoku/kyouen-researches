@@ -2,13 +2,14 @@
 // For each (M, W): max over R,c in Z/M of #{k<W: (R-(c+2k)^2) mod M in SQ(M)}.
 // Also report one achieving (R,c) for spot-checking.
 function sqSet(M) { const s = new Set(); for (let x = 0; x < M; x++) s.add((x*x) % M); return s; }
+function mod(n, M) { return ((n % M) + M) % M; }  // fixed: proper non-negative mod
 function maxhits(M, W) {
   const SQ = sqSet(M);
   let best = -1, br = 0, bc = 0;
   for (let R = 0; R < M; R++) {
     for (let c = 0; c < M; c++) {
       let n = 0;
-      for (let k = 0; k < W; k++) { const v = (c + 2*k) % M; if (SQ.has((R - v*v + 100*M) % M)) n++; }
+      for (let k = 0; k < W; k++) { const v = (c + 2*k) % M; if (SQ.has(mod(R - v*v, M))) n++; }
       if (n > best) { best = n; br = R; bc = c; }
     }
   }
