@@ -1,6 +1,6 @@
 ---
 id: K1716
-title: "W(3,q) の点側 (m-ovoid) と直線側 (m-cover) を同じ整数計画 Nx = m·1 の別の辺として q=2,3,5 で exact に決めた: 点側は q=3 で m=2 のみ、q=5 で m=2,3,4 のみで、これは BLT §9 の予想 {偶数 m} ∪ {(q+1)/2} と完全一致する。一方で直線側は q=2,3,5 のすべてで非自明な全 m が実現する。q=2 は W(3,2) ≅ Q(4,2) の自己双対により両側が一致し（{1,2}）、対照になる。feasible 判定は座標で検証した witness を持ち、infeasible 判定は既知の定理（Thas の奇数 q 非存在、補集合、K1695 の全数 0）と一致する。付随して、2-cover は (q+1)-正則・三角形なし・二部でない H グラフと同値で二部性は 2 本の互いに素な spread への分解と同値であること、W(3,q) で pairwise に交わる 3 直線は必ず共点であること（q=3,5,7 で全数確認）を与える"
+title: "W(3,q) の点側 (m-ovoid) と直線側 (m-cover) を同じ整数計画 Nx = m·1 の別の辺として q=2,3,5 で exact に決めた: 点側は q=3 で m=2 のみ、q=5 で m=2,3,4 のみで、これは BLT §9 の予想 {偶数 m} ∪ {(q+1)/2} と完全一致する。一方で直線側は q=2,3,5 のすべてで非自明な全 m が実現する。q=2 は W(3,2) ≅ Q(4,2) の自己双対により両側が一致し（{1,2}）、対照になる。feasible 判定は座標で検証した witness を持ち、infeasible 判定は既知の定理（Thas の奇数 q 非存在、補集合、K1695 の全数 0）と一致する。付随して、2-cover は (q+1)-正則・三角形なし・二部でない H グラフと同値で二部性は 2 本の互いに素な spread への分解と同値であること、W(3,q) で pairwise に交わる 3 直線は必ず共点であること（q=3,5,7 で全数確認）を与える さらに q=3 では MIP ではなく完全探索で厳密な個数を出し、点側 0/432/0・直線側 36/324/36 (m=1,2,3) を得た（432 は K1695 の個数、36 は spread の全数と一致し、補集合対称で m=1 と m=3 が等しい）。capped なしなので打ち切りなしの厳密値"
 kind: computation
 status: computed
 topics: [geometry, search-methods, verification]
@@ -34,6 +34,12 @@ artifacts:
 - path: research/experiments/w3q-both-sides-spectrum-20261206/spectrum_mip.py
   role: solver
   note: "本体。q を引数に取り、F_q の交代形式から W(3,q) を構成して GQ(q,q) を assert し、transvection 群の軌道が点でも直線でも n/n であることを確認してから x[0]=1 の対称性破りを使う。点側は N（行=直線）、直線側は Nᵀ（行=点）に対して Nx = m·1, x∈{0,1}^n を HiGHS で解く。feasible なら witness を座標から再検証して histogram が {m:n} になることを assert"
+- path: research/experiments/w3q-both-sides-spectrum-20261206/enumerate_exact.py
+  role: solver
+  note: "完全探索。状態 = 選んだ対象と各制約の被覆数、次の制約は常に最小添字の未飽和制約なので解は一意な経路で 1 回だけ生成される。点側と直線側は対象と制約を入れ替えた同じ探索。得た解は全数（先頭 2000 件）を座標で再検証"
+- path: research/experiments/w3q-both-sides-spectrum-20261206/output/enum_q3.json
+  role: data
+  note: "q=3 の厳密な個数。点側 0/432/0、直線側 36/324/36 (m=1,2,3)。capped=false、ノード数は最大 67419"
 - path: research/experiments/w3q-both-sides-spectrum-20261206/spreads.py
   role: solver
   note: "spread の全数探索。作業点をビットマスクで持ち、未被覆の最小添字点を通る直線だけを分枝するので各 spread は一意な経路で 1 回だけ生成される。得られた spread は全点をちょうど 1 回覆うことを assert。互いに素な組の判定は直線ごとの spread 添字ビットセットで行う"
@@ -96,6 +102,22 @@ evidence: |
   **(5) 共点補題**: W(3,q) で pairwise に交わる 3 直線は必ず 1 点で共点。
       直線の交差グラフの三角形を q=3,5,7 で全数調べ（160 / 3120 / 22400 組）、
       3 直線の共通部分がちょうど 1 点でないものは **0 組**だった。
+
+  **(8) q=3 の厳密な個数**: MIP ではなく完全探索（未被覆の最小制約で分枝するので
+      各解は一意な経路で 1 回だけ生成される。2026-12-06 の `enumerate_exact.py`）で
+      q=3 の全 m を数えた。解は全て座標で再検証した。
+
+      | 側 | m=1 | m=2 | m=3 |
+      |---|---|---|---|
+      | 点側 (m-ovoid) | 0 | **432** | 0 |
+      | 直線側 (m-cover) | **36** | **324** | **36** |
+
+      3 重に整合する: (a) 点側 m=2 の 432 は K1695 が別実装で得た個数と一致、
+      (b) 直線側 m=1 の 36 は (7) の spread 全数と一致、(c) q+1=4 なので補集合が
+      m ↔ 4−m の全単射を作るから m=1 と m=3 の個数は等しく、実際 36=36。
+      点側も m=1 と m=3 が 0 で揃う。よって **Q(4,3) は ovoid を 36 個、
+      2-ovoid を 324 個、3-ovoid を 36 個持つ**（双対）。capped=false、
+      探索ノードは最大 67419 なので打ち切りなしの厳密値。
 
   **(7) spread の全数**: W(3,q) の spread（q²+1 本の互いに素な直線で全点を覆う、
       つまり 1-cover）を q=3,5 で全数列挙した。**q=3 は 36 個、q=5 は 300 個**で、
