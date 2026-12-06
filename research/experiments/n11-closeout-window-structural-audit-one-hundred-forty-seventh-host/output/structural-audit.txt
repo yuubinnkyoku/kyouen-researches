@@ -1,0 +1,48 @@
+closeout window structural audit (2f90acb9, a630ca6c] - 147th host
+audit-only; no measurements; verdicts not consumed
+
+[0] window shape: 139 commits, head a630ca6c, tail cf0a0a17,
+    left bound 2f90acb9 excluded (tail parent == bound)
+[1] arithmetic: 746 path-instances, addsSum 313245, delsSum 1760,
+    statuses 700 added / 44 modified / 2 removed, 139/139 addsSum ==
+    stats.additions, 22/22 delsSum == stats.deletions, 714 raw-null
+    deletions + 2 raw-null (removed) additions normalized to 0,
+    exactly 1 empty commit (3f8de0b9, disclosed q8 no-op re-push)
+[2] timestamps: committer dates strictly non-increasing 139/139,
+    author date == committer date 139/139
+[3] parents: 139/139 sha-scoped adjacency (chain[i] next-ancestor ==
+    chain[i+1]; tail next-ancestor == 2f90acb9), 0 merge-prefixed
+    messages -> the window is a linear first-parent chain
+[4] ancestry: head-vs-tail listing comparison over head
+    positions [239,1200) (961 entries) identical on both sides;
+    any extra window ancestor dated >= 2026-11-30T03:00:38Z
+    (ac5a8fe5, tail position 1060) would shift/mismatch the range
+    and is therefore excluded; mid-pin 9acfb1d0 at 2026-12-03T06:15:31Z;
+    sequence disjoint from window and bound
+[5] isolation: 83 commits touch n11 kit paths, each within exactly
+    1 kit dir (21 unique dirs), 0 commits mix n11 paths with
+    knowledge or foreign experiments; single disclosed exception:
+    44740513 in-place foreign MANIFEST repair (1 file, message says
+    repair); all log paths well-formed
+[6] blobs: 21/21 kit README git-blob-sha1 identical at the
+    README-publishing commit and at collection-time HEAD 998ed63f
+[7] negative controls T1-T8: all detected (see below)
+
+[7] T1 tampered per-file addition: detected
+[7] T2 tampered stats.additions: detected
+[7] T3 swapped committer dates: detected
+[7] T4 injected foreign n11 path: detected
+[7] T5 tampered parent sha: detected
+[7] T6 tampered blob pin: detected
+[7] T7 dropped commit: detected
+[7] T8 ancestry/window intersection: detected
+
+FAILURES: 0
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root
+{60,27}, third move {100,108}, S2 and all closure classes
+(12643/13758/14103/16513) are UNKNOWN at all times. Verdicts are
+not consumed; all rows are adoption-pending scratch; WIN/LOSS
+adjudication belongs to the chain owner; nodes/wall_s are df-pn
+bookkeeping.
+output-sha256: 694bdad9e45d6ad1e2aba59c5b55d1342a15d4f8daa0e157ab866c9c801a2596
