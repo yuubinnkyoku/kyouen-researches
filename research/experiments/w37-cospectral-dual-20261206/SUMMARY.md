@@ -65,8 +65,10 @@ each: 150 lines, load histogram {3: 400}, defect 0
       t − (3/8)·1 is a −8 eigenvector of A_Q, residual 0.0, ||w_6||² < 1.1e-28
 ```
 
-The stored round-41 JSON for this cell recorded a single solution because it
-ran with a limit; this run enumerates all of them. Note `A_Q` is the
+The count 140 at 30769 nodes is already recorded in K1739; this run reproduces
+it independently and adds the identification as a 3-ovoid of `Q(4,7)`, the
+`-8` eigenvector check and the explicit solution set.  The per-cell round-41
+JSON holds only one solution because it ran with a limit. Note `A_Q` is the
 line-intersection graph, and its spectrum is again `56^1 6^224 (-8)^175`.
 
 ## 3. Why the layered construction is unavailable (`spreads.py`)
