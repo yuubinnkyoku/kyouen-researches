@@ -1,0 +1,42 @@
+n11 147th host: second-host verification of the 139th host kit 1
+(w3q-both-sides-spectrum-20261206, K1716/K1717) after its payload
+repair (commit 105e91b0)
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 own manifest covers exactly the payload files] PASS  6 entries
+[0.2 own manifest sha256 all match] PASS
+[1.1 repaired kit manifest has 31 entries] PASS  31 entries
+[1.2 every manifest file exists in the mirror] PASS  []
+[1.3 all 31 mirror sha256 match the manifest] PASS  []
+[1.4 repaired manifest sha256 pin] PASS
+[1.5 repaired manifest git blob sha1 pin] PASS
+[2.0 embedded original manifest sha256 pin] PASS
+[2.1 original manifest has 32 entries] PASS  32
+[2.2 repaired = original minus exactly the pyc line] PASS
+[2.3 the removed line is the pyc entry] PASS
+[3.1 restored objects file sha256 equals the original manifest's own pin for that path] PASS
+[3.2 restored objects file byte-identical with the on-main rerun artifact] PASS
+[3.3 restored objects file git blob sha1 pin] PASS
+[4.1 unchanged 139th driver rc=0 (run 1)] PASS  rc=0
+[4.2 unchanged 139th driver rc=0 (run 2)] PASS  rc=0
+[4.3 determinism (run 1 == run 2)] PASS
+[4.4 live run byte-identical with this host's recorded capture] PASS  18b25a79c8848cd0f544731821290264f4adcbd743ec70eda822a26b81039ce6
+[4.5 live run reports ALL GATES PASS] PASS
+[4.6 live run gate 0.1 reports 31 entries] PASS
+[5.1 published capture sha256 pin] PASS
+[5.2 published capture differs from the live run in exactly one detail line (32 vs 31 entries), all gate results identical] PASS  [(5, '[0.1 manifest covers exactly the payload files] PASS  32 entries', '[0.1 manifest covers exactly the payload files] PASS  31 entries')]
+[6.T1 tampered payload rejected by the 139th driver (rc=1, exactly gates 0.2/1.9/3.q3/3.4q3)] PASS  rc=1 fails=['0.2 all manifest sha256 match', '1.9 blob sha1 spectrum_q3.json', '3.4q3 kit-recorded rerun spectrum_q3.json structurally equal published', '3.q3 q=3 re-solve statuses/sizes/histograms equal published']
+[6.T2 tampered manifest sha256 detected] PASS
+[6.T3 re-added pyc entry detected as missing file] PASS
+[6.T4 wrong pinned blob sha detected] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits reproducibility of a W(3,q) incidence-counting and
+ILP-feasibility experiment and the payload repair of its
+publishing kit only; it performs no game-theoretic measurement
+and makes no claim about any verdict.
