@@ -1,12 +1,12 @@
 """Class 4 of the involutions of Aut(W(3,7)): g^2 = -I and similitude -1.
 
 The three classes already handled are (g^2, similitude) = (I, +1) [inner, K1714],
-(-I, +1) [pseudo, K1755] and (I, -1) [outer, K1741].  The square class of the
+(-I, +1) [pseudo, K1759] and (I, -1) [outer, K1741].  The square class of the
 matrix square is an invariant of the projective class, because scaling u -> mu u
 multiplies u^2 by the square mu^2, and -1 is a non-square mod 7.  So (-I, -1) is a
 fourth class.  It is realised by multiplication by i in an F_49-structure where
 the symplectic form is *self*-adjoint, B(ux,uy) = -B(x,y), instead of anti-self-
-adjoint as in the pseudo case (K1755).
+adjoint as in the pseudo case (K1759).
 
 This script builds that operator in the coordinates of quotient.py by matching a
 symplectic basis, and then the standard quotient model is run at m = 3 and m = 2.

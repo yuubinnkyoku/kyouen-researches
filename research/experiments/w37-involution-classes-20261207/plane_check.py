@@ -1,7 +1,7 @@
 """Every plane of PG(4,q) meets Q(4,q), exhaustively, for q = 3, 5, 7.
 
 Q(4,q) is the quadric of the form x0x1 + x2x3 + x4^2 in PG(4,q).  The claim is
-the corollary of the Witt-index lemma in K1756: a 5-dimensional non-degenerate
+the corollary of the Witt-index lemma in K1760: a 5-dimensional non-degenerate
 quadratic space of Witt index 2 has no anisotropic 3-dimensional subspace, so no
 plane of the ambient PG(4,q) is disjoint from the quadric.  This script checks
 it by brute force over *all* planes (all 3-dimensional subspaces), not a sample.
