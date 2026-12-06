@@ -1,5 +1,5 @@
 ---
-id: K1761
+id: K1772
 title: "PG(4,q) のどの平面も Q(4,q) と交わる（Witt index 2 の 5 次元空間に異方的 3 次元部分空間は無い）ので、超平面切断の ovoid は 2 つとも交わり、「互いに素な古典的 ovoid の和で Q(4,q) の全 m を作る」という pencil 構成は不可能である"
 kind: proposition
 status: proved

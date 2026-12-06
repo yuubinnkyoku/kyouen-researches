@@ -1,5 +1,5 @@
 ---
-id: K1759
+id: K1770
 title: "Aut(W(3,7)) の対合は不変量 (g^2 の平方類, 相似倍率) で 4 類に分かれ、K1714 と K1741 が扱っていない 2 類（g^2 = -I の相似倍率 +1 と -1）の m=3 セルはどちらも 1 ノードで 0 解、同じ 2 セルは m=2 で 47040 解・16464 解を持つ（正の対照）。3 つの類で 3-ovoid の安定化群に偶数位数の元が入らないことが完全になり、第 4 の類は代表元 1 個で 0 を確認"
 kind: proposition
 status: proved
@@ -29,8 +29,8 @@ relations:
   target: K1716
   note: "W(3,3), m=2 の全数 432 を較正として同じ模型で再現した（805 ノード、432 解）。"
 - type: related
-  target: K1760
-  note: "本項の 3 つの m=2 セル（47040, 13104, 16464）の点集合としての非重なりと、2-ovoid が 1 軌道ではないことを K1760 が扱う。"
+  target: K1771
+  note: "本項の 3 つの m=2 セル（47040, 13104, 16464）の点集合としての非重なりと、2-ovoid が 1 軌道ではないことを K1771 が扱う。"
 artifacts:
 - path: research/experiments/w37-involution-classes-20261207/census.py
   role: solver
