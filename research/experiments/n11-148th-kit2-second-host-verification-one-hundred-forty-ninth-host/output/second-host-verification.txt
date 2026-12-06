@@ -1,0 +1,40 @@
+n11 149th host: second-host verification of the 148th host kit 2
+(second-host verification of the 147th host kit 3, structural
+closeout chain audit of the window (a630ca6c, 451ff71a])
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 own manifest covers exactly the payload files] PASS  3 entries
+[0.2 own manifest sha256 all match] PASS
+[0.3 own live-recol sha256 pin] PASS
+[1.1 148th kit 2 manifest has 3 entries] PASS  3 entries
+[1.2 all payload sha256 match the manifest] PASS  []
+[1.3 all 5 git blob sha1 pins match main] PASS  []
+[1.4 shipped live-recol sha256 pin] PASS
+[2.1 unchanged 148th kit 2 driver rc=0 (run 1)] PASS  rc=0
+[2.2 unchanged 148th kit 2 driver rc=0 (run 2)] PASS  rc=0
+[2.3 determinism (run 1 == run 2)] PASS
+[2.4 live run byte-identical with the publishing host's published capture] PASS  78b216ee355df8c1175e74cd198a8cf1dc2f3df2ee2fb0722a8990dcdf4333e7
+[2.5 live run reports ALL GATES PASS] PASS
+[3.1 window aggregates equal] PASS  {'commits': 9, 'path_instances': 97, 'adds_sum': 29830, 'dels_sum': 17}
+[3.2 commit records normalized equal (9 commits, 97 path-instances, every field)] PASS
+[3.3 parents equal 9/9] PASS
+[3.4 parent walks equal 9/9] PASS
+[3.5 ancestry equal (head 45 / bound 35 / offset / compared / deepest)] PASS
+[3.6 blob pins equal 5/5] PASS
+[3.7 re-derived per-commit arithmetic (stats == per-file sums) 9/9] PASS
+[3.8 date monotonicity and author == committer 9/9] PASS
+[4.N1 tampered additions detected by the commit comparison] PASS
+[4.N2 tampered parent detected by the parent comparison] PASS
+[4.N3 dropped commit detected by shape + commit comparison] PASS
+[4.N4 tampered blob pin detected by the blob pin comparison] PASS
+[4.N5 tampered ancestry offset detected by the ancestry comparison] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit is a structural second-host verification of a repository
+closeout-chain audit only; it performs no game-theoretic
+measurement and makes no claim about any verdict.
