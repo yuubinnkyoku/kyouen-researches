@@ -1,0 +1,43 @@
+{
+ "ctrl_a_filter_tamper": {
+  "description": "x_1 seed tampered 3->4 in filter construction (K=120 natural W=1e18); survivor set must differ from clean reproduction",
+  "clean_equals_144th_published_Sn": true,
+  "clean_count": 10368,
+  "tampered_count": 41472,
+  "symmetric_difference": 31104,
+  "detected": true
+ },
+ "ctrl_b_window_boundary": {
+  "description": "W = min_surviving_ge2 - 1 must exclude that survivor; W = min must include exactly it",
+  "side": "n",
+  "min_ge2": "41088919836444479",
+  "w_minus1_contains": false,
+  "w_minus1_count": 1,
+  "w_exact_contains": true,
+  "w_exact_count": 2,
+  "exact_one_added": true,
+  "prefix_property_vs_prod": true,
+  "detected": true
+ },
+ "ctrl_c_kill_tamper": {
+  "description": "one kill witness M replaced by base modulus 299 (which the survivor passes); verify mode must fail",
+  "tampered_entry": {
+   "r": "213981495518722932001",
+   "M": 299
+  },
+  "verify_kills_ok": false,
+  "violation": {
+   "r": "213981495518722932001",
+   "M": 299,
+   "val": 3
+  },
+  "detected": true
+ },
+ "ctrl_d_fake_survivor": {
+  "description": "fake survivor (real survivor + 2) injected into scan; verify mode must fail",
+  "injected": "8435834457162512401",
+  "survivors_pass_all": false,
+  "violation_M": 61,
+  "detected": true
+ }
+}
