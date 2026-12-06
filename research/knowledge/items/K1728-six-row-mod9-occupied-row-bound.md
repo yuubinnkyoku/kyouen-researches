@@ -17,6 +17,18 @@ relations:
   target: K1726
   note: "K1726 が T≤25000 の計算事実としていた 5 占有行族 (22111 型) の不在を全称 (任意の m≥1) に昇格。K1726 の帰着が暗黙に仮定した『非接線 7 点円は 2 点行を 3 つ持つ』も本項の系 2 (2221 構造) から従う。K1726 の 96 族計数公式自体には変更なし"
 - type: related
+  target: K0072
+  note: "mod-9 QR 窓枠組み (「6 連続行の二重行は高々 4」) は K0072 の中核。本項の定理はそれを接点行 (disc=0・QR₀) 込みに強化した変体で、独立再発見にあたる"
+- type: related
+  target: K0763
+  note: "P(6)=8 は K0763 の既存の全称定理 (d≤4 + 接点行排除の二段証明)。本項の「≤8 点」系は d+s≤4 の一段証明による別証明。本項の新規内容は P≤8 から従わない占有行構造 (2221・22111 全称排除)"
+- type: related
+  target: K0767
+  note: "Vieta ケースで P≤2(d+s) と数える QR₀ 混合会計は K0767 の観察 (w=9..18)。本項は同会計の w=6 適用。追実験では単一 modulus 窓カウントが w=9..15 で P(w)/2 に一致 (M=9,63,11,9,49,49,63) し、K0767 標準形窓カウントを w=10,13..18 で改善"
+- type: related
+  target: K0813
+  note: "P(5)=8 は K0813 の既存の全称定理 (K0763 からの単調性)。本項の 5×m 系 (系 4) は別証明"
+- type: related
   target: K1724
   note: "接線 7 点円族 (R=100・b∈{0,10}) の弦行は v∈{0,6,8,10} の 4 行で本項の上限 4 と整合。接線成分 2(m−10) と非接線成分 NT(m) の構造分解が全 m で意味を持つことを本項が保証"
 - type: related
@@ -59,6 +71,21 @@ artifacts:
 - path: research/experiments/six-row-occupied-row-bound-mod9-20261206/output/census-m141-150.txt
   role: data
   note: "独立 census m=141..150 (C1–C6 PASS・分割実行後半)"
+- path: research/experiments/six-row-occupied-row-bound-mod9-20261206/scripts/modulus_scan.py
+  role: verifier
+  note: "追実験: 全 modulus M∈[2,150] × 窓幅 W∈[1,18] の QR₀ 窓カウント hits(M,W) と h(W)=min_M。単一法で w=9..15 が P(w)/2 に一致"
+- path: research/experiments/six-row-occupied-row-bound-mod9-20261206/scripts/verify_hits.js
+  role: verifier
+  note: "追実験の独立実装 (主要 24 値を全再現・達成 (R,c) 報告つき)"
+- path: research/experiments/six-row-occupied-row-bound-mod9-20261206/output/modulus-scan-w1-12.txt
+  role: data
+  note: "modulus scan W=1..12 の全出力"
+- path: research/experiments/six-row-occupied-row-bound-mod9-20261206/output/modulus-scan-w13-18.txt
+  role: data
+  note: "modulus scan W=13..18 の全出力"
+- path: research/experiments/six-row-occupied-row-bound-mod9-20261206/output/verify-hits.txt
+  role: data
+  note: "独立実装 24/24 PASS の全出力"
 - path: research/experiments/six-row-occupied-row-bound-mod9-20261206/MANIFEST-sha256
   role: data
   note: "実験一式の sha256 正本"
@@ -131,9 +158,44 @@ K1726 の「範囲と限界」では 5 占有行族 (22111 型) の不在は T�
 K1726 の計数公式 (96 族・m≤12500) 自体は変更なし。m > 12500 の fam4 型
 拡張でも弦行 ≤4 が枝刈りとして使える。
 
+## 既存の P(w) プログラムとの関係 (2026-12-06 同日修正)
+
+本項の出版後に repo の固定幅円点数プログラムを精査し、位置づけを修正する:
+
+- **P(6)=8 は K0763 の既存の全称定理**、**P(5)=8 は K0813 の既存の全称定理**。
+  本項の系 1・系 4 の「≤8 点」は、接点行 (disc=0) を mod-9 窓カウントに
+  含めた一段証明 (d+s≤4) による**別証明**であり、新規の点数上界ではない。
+  この QR₀ 会計 (Vieta ケースで P≤2(d+s)) は K0767 の観察、mod-9 QR 窓
+  枠組みは K0072 の中核。
+- **本項の新規内容**: (a) 6×m の 7 点円の占有行構造 2221 (22111 型の全称
+  排除) — K1726 の gap 解決 (P≤8 からは従わない)、(b) R=2353705250 の
+  5 弦プロファイルが 6 窓に入らない理由の説明、(c) m=11..150 の独立
+  census 交叉検証、(d) 下記の単一 modulus 窓カウント表。
+
+### 備考: 単一 modulus 窓カウント表 (追実験・M ≤ 150)
+
+本項の手法 (QR₀・接点行込み) を一般幅 W に拡張し、h(W) = min_{M≤150}
+max_{R,c} #{k<W: R−(c+2k)² ∈ QR₀(M)} を計算 (modulus_scan.py・独立実装
+verify_hits.js で 24/24 再現):
+
+```
+W      5  6  7  8  9  10  11  12  13  14  15  16  17  18
+h(W)   4  4  5  6  6   6   7   8   8   8   8   9  10  10
+達成法  9  9 7,9 7,9,11 9 63  11  9,11 49,63 49,63 63  63 63,99 63,99
+```
+
+w=9..15 で h(w) = P(w)/2 (K0767 確定値 12,12,14,16,16,16,16 の半分) に
+単一法で一致し、K0767 の標準形窓カウント (W₉..W₁₈=6,7,8,8,9,10,10,11,
+12,12) を w=10,13..18 で改善する (w=13..15 は最終的な d+s≤8 が窓カウント
+単独で出る・w=16 は 9>8 で証明書仕事が依然必要)。本表は Vieta ケースの
+必要条件の強さの測定であり、単独で P(w) 決定を主張しない。M≤150 の走査は
+有限事実。
+
 ## 範囲と限界
 
 - 定理と系は全称 (手証明の mod 9 場合分けによる。機械全列挙は鏡像検証)。
+  ただし系 1・系 4 の点数上界 (≤8) 自体は K0763 (P(6)=8)・K0813 (P(5)=8)
+  の既存全称定理の別証明であり、新規の点数上界ではない (上記修正節参照)。
 - census 交叉検証は m=11..150 の有限範囲。brute は有限 sanity であり
   証明ではない。
 - 5×m 系 (系 4) は 5 行盤の極大配置・witness 探索レーン (K0810–K0815 系)
