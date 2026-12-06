@@ -19,6 +19,9 @@ relations:
 - type: extends
   target: K1501
   note: "μ(4,19)=15 を決定（2026-12-06、m19-s14 実験）: Σ=14 全 10 構成・8,284,950 ペアを完全排除（unknown 0）し、K1501 上界 witness 15 石（outer15）を幾何検証。μ(4,m) 表は m=4..19 で完結"
+- type: extends
+  target: K1501
+  note: "μ(4,19)=15 の第二ホスト確認（2026-12-06、full-resweep second-host 実験）: 出版とは独立の単一セッションが Σ=14 全 8,284,950 ペアをフル再掃引（unknown 0・witness 0・nodes 総和 488,113,907）。nodes 総和は perms 5..9 で出版値と完全一致・perms 0..3 で出版両ホスト和の半分と厳密一致"
 - type: depends_on
   target: K1501
   note: "盤構造の簡約（非水平直線は 4 点以下・行キャップ・遮断円は 5 点以上円）と 12 石 witness を継承"
@@ -77,6 +80,12 @@ artifacts:
 - path: research/experiments/four-row-q5-mu-m19-s14-20261206/scripts/xhost_check.py
   role: verifier
   note: "ホスト間一致検証（フル完走の nodes 総和一致・チャンク再走査 byte-identical・紛失レコードの .log 集計一致）"
+- path: research/experiments/four-row-q5-mu-m19-s14-full-resweep-second-host-20261206/README.md
+  role: proof
+  note: "μ(4,19)=15 の第二ホスト全再掃引: 単一セッションで Σ=14 全 8,284,950 ペア（出版の紛失レコード perms 4,7,9 も記録レベルで完全）・出版値との nodes 不変量一致・controlW/幾何 5/5・stage2 120,000 ペア・決定性"
+- path: research/experiments/four-row-q5-mu-m19-s14-full-resweep-second-host-20261206/output/verify/comparison_vs_published.json
+  role: data
+  note: "第二ホスト全再掃引と出版 summary_s14.json の構成別比較（pairs・unknown・witness・nodes 総和・関係の解釈付き）"
 status: computed
 ---
 
@@ -190,6 +199,19 @@ rows [[0,4,9],[5,6,9,16],[3,9,12,13],[5,6,9,10]]）で幾何検証済み）
   (v) stage2 — 両プロファイル型・両ホストから 4×30,000 ペアを独立
   Python 実装で再排除（全件 eliminated）、(vi) 決定性 — 再実行
   byte-identical。stage1 は Σ=14 全チャンク quickfail=0 のため空（開示）。
+- μ(4,19) の第二ホスト全再掃引（2026-12-06、full-resweep second-host 実験）:
+  出版とは独立の毎時並走実行が同一結論に到達し、第二ホスト検証として
+  出版。単一セッションで Σ=14 全 10 構成・8,284,950 ペアをフル再掃引
+  （unknown 0・witness 0・nodes 総和 488,113,907・全 61 チャンクが完全な
+  JSONL レコードで、出版版でレコードを紛失した perms 4,7,9 も記録レベルで
+  完全）。検証: (i) タイリング — 出版 verify_tiling.py 不改変で PASS
+  （かつ pairs 総和==permPairs の重複なし検査）、(ii) 出版値との一致 —
+  nodes 総和が perms 5..9 で出版 nodes_sum_all_chunks と完全一致
+  （perm 5 は出版の分割被覆和と一致）、perms 0..3 で出版両ホスト和の
+  半分と厳密一致、(iii) controlW・幾何検証 — 出版と同一の witness 5 件で
+  5/5、(iv) stage2 — perms 0,5 の 60,000 ペアずつ計 120,000 ペアを独立
+  Python 実装で再排除（全件 eliminated）、(v) 決定性 — perm 1 [0,200000)
+  と perm 5 [0,100000) の再実行が byte-identical。
 
 ## 範囲と限界
 
