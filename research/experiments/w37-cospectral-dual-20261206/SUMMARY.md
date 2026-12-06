@@ -119,6 +119,27 @@ The last two rows are the point: the line system has 140 verified solutions and
 both a tabu search and a MIP solver fail on it. Therefore the point side's
 floor at 14 measures the kernel, not the geometry.
 
+## 5b. m = 2, both sides (`m2_census.py`)
+
+The same model at `m = 2` (size 100), over all 12 prime-order representatives.
+
+| side | found | exhaustive? | nodes |
+|---|---|---|---|
+| points (2-ovoid of `W(3,7)`) | `p5_02` only: 100 points, `bad = 0` | 12/12, no caps | 17439 |
+| lines (2-ovoid of `Q(4,7)`) | none | 12/12, no caps | 1152 |
+
+The point side is a positive control (BLT Thm 5.1 partitions `W(3,q)` into
+2-ovoids for odd `q`); the line side is therefore informative: no element of
+order 3, 5 or 7 fixes a 2-ovoid of `Q(4,7)`. BLT Table 1 lists `m = 2` for
+`q = 7` as unknown, and this does **not** fill that cell — "no invariant
+solution" is not "no solution". Order 2 is not covered: the central
+involution fixes all 400 lines, and the resulting 200-variable / 400-equation
+system did not finish inside the budget, so it is recorded as a boundary (K1748).
+
+Note the contrast with `m = 3`: there the order-5 element has 140 invariant
+line-side solutions, here zero. Invariant existence depends on `m` and on the
+side independently.
+
 ## 6. What this changes
 
 * Q9.1 stays open, but its search space is now split correctly: everything
@@ -134,6 +155,8 @@ floor at 14 measures the kernel, not the geometry.
 `geom.py` geometry and verification; `spectral.py` spectra, 8-cliques, defect
 identity; `lineside_witness.py` witness extraction and re-verification;
 `dualsearch.py` same-kernel comparison; `q5_control.py` m=3 control at q=5;
-`spreads.py` exact cover and disjoint-spread search; `milp_q47.py` HiGHS run.
+`spreads.py` exact cover and disjoint-spread search; `milp_q47.py` HiGHS run;
+`m2_census.py` the m=2 census on both sides.
 Outputs in `output/`: `spectral.json`, `lineside_witness.json`,
-`search_compare.json`, `q5_control.json`, `spreads_q7.json`, `milp_q47.json`.
+`search_compare.json`, `q5_control.json`, `spreads_q7.json`, `milp_q47.json`,
+`m2_census.json`.
