@@ -1,0 +1,35 @@
+n11 143rd host kit 4: second-host verification of the 138th
+host kit 1 (closeout chain audit of the window (feaf86fb,
+2f90acb9]) - live re-collection equals every published layer
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 published kit payload sha256-exact against its MANIFEST (4 files incl. session log)] PASS  4 entries
+[1.1 published verifier re-run unchanged: rc=0] PASS  rc=0
+[1.2 live output byte-identical to the published output/structural-audit.txt] PASS
+[1.3 published output sha256 pin] PASS
+[2.1 chain from RIGHT: RIGHT -> D9 -> LEFT (first parents)] PASS
+[2.2 window (LEFT, RIGHT] contains exactly the 2 commits RIGHT and D9] PASS
+[2.3 branch point caaa8302 (both sha-scoped chains)] PASS
+[2.4 published LEFT/RIGHT/D9 pins equal the live shas] PASS
+[3.1 live RECOL equals the published RECOL exactly (2 commits, all fields)] PASS
+[3.2 live FEAF_STATS equals the published FEAF_STATS exactly] PASS
+[3.3 raw window addsSum 446 (live re-collection)] PASS
+[4.1 live BLOB_PAIRS equal the published BLOB_PAIRS 8/8 (path, ref_a, ref_b, sha)] PASS
+[4.2 the 8 live blob fetches agree at both refs (merge zero-new-content; first-parent side preserved)] PASS
+[5.1 live perPage=2 pagination reproduces 2+2+1=5 with the published groupings and the log file as the 5th] PASS
+[6.1 live RENUM facts equal the published RENUM on all 11 keys] PASS  11/11
+[6.2 K1717/K1716/w3q README blob pins equal the corresponding published BLOB_PAIRS entries] PASS
+[7.T1 bumped stats.additions 438->439 makes the published verifier fail (rc=1)] PASS  rc=1
+[7.T2 tampered BLOB_PAIRS path makes the published verifier fail (rc=1)] PASS  rc=1
+[7.T3 swapped timestamps make the published verifier fail (rc=1)] PASS  rc=1
+[7.T0 the three tampered variants differ from the published source text] PASS
+[0.4 shipped live-recol.json matches the embedded constants] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits session-chain integrity and published arithmetic
+only; no measurement was made and no verdict was consumed.
