@@ -28,6 +28,9 @@ relations:
 - type: related
   target: K1754
   note: "K1754 は群を平均する議論が盲目であることを示した。本項の 47040・13104 は平均ではなく軌道商の全数探索であり、群平均では出ない量である（平均は |S| しか与えない）。"
+- type: related
+  target: K1782
+  note: "本項の 3 軌道という下界を K1782 が 6 に強める。K1782 は極線スペクトル（非等方直線との交点数分布）を群を使わない軌道不変量として使い、相異なる 6 つのスペクトルを示す。本項の 3 族（47040/13104/16464 個）がそのスペクトル類のどれに入るかは未検査。"
 artifacts:
 - path: research/experiments/w37-involution-classes-20261207/output/runs/pseudo-m2.log
   role: log
