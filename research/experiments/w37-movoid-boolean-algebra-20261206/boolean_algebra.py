@@ -306,19 +306,18 @@ def main():
         },
         "two_valued": twoval,
         "coxeter_torus": torus,
-        "elapsed_s": round(time.time() - t0, 2),
         "note": ("Exhaustive: every set invariant under the element is enumerated, so "
                  "these are complete invariant censuses, not samples. Nothing here says "
                  "anything about m-ovoids with trivial stabiliser."),
     }
     assert bool_ok and counts_match and comp_ok and comp_ok_line
     path = os.path.join(HERE, "output", "boolean_algebra.json")
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(out, f, indent=1)
+    with open(path, "wb") as f:
+        f.write((json.dumps(out, indent=1) + chr(10)).encode("utf-8"))
     print(json.dumps({k: out[k] for k in
                       ("order25", "boolean_algebra", "two_valued", "coxeter_torus")},
                      indent=1)[:7000])
-    print("WROTE", path, out["elapsed_s"], "s")
+    print("WROTE", path, "in", round(time.time() - t0, 2), "s")
 
 
 if __name__ == "__main__":

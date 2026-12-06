@@ -58,3 +58,13 @@ Outputs: `output/boolean_algebra.json`, `output/hadamard_square.json`.
 
 Both scripts are exhaustive over the invariant part and say nothing about
 m-ovoids with trivial stabiliser. Neither decides Q9.1.
+
+## Reproduction pins
+
+Two consecutive runs of both scripts produce byte-identical output; the
+artifacts are written as LF with the timing kept out of the JSON.
+
+```
+output/boolean_algebra.json   sha256 0d894a3fa7ae23b5ff0792a4c9d933d06df3328da17c4929d8fe59645e126d0a
+output/hadamard_square.json   sha256 f652f79fd8c98da200547abb38a0fc0f070ed8907745a6f7e93a5ea6aa1efb57
+```

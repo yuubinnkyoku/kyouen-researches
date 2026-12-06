@@ -185,8 +185,8 @@ def main():
                       "space, not an identity, so the two-valued reformulation of "
                       "the m-ovoid problem has content.")
     path = os.path.join(HERE, "output", "hadamard_square.json")
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(report, f, indent=1)
+    with open(path, "wb") as f:
+        f.write((json.dumps(report, indent=1) + chr(10)).encode("utf-8"))
     print(json.dumps(report, indent=1)[:4000])
     print("WROTE", path)
 
