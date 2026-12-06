@@ -134,7 +134,7 @@ order 3, 5 or 7 fixes a 2-ovoid of `Q(4,7)`. BLT Table 1 lists `m = 2` for
 `q = 7` as unknown, and this does **not** fill that cell — "no invariant
 solution" is not "no solution". Order 2 is not covered: the central
 involution fixes all 400 lines, and the resulting 200-variable / 400-equation
-system did not finish inside the budget, so it is recorded as a boundary (K1748).
+system did not finish inside the budget, so it is recorded as a boundary (K1749).
 
 Note the contrast with `m = 3`: there the order-5 element has 140 invariant
 line-side solutions, here zero. Invariant existence depends on `m` and on the
