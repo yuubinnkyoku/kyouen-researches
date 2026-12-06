@@ -165,3 +165,10 @@ census 生成器（sat2.js buildCensus・q=6 帯 m=16..29 / q=7 帯 m=13..85）�
 69: 70（クリップ4）・73: 90（クリップ20）・74: 93・80: 111）。q=6 掃引帯は
 m ≤ 34 < 69 で自明に無影響。本項の掃引結果に変更なし。
 詳細: research/experiments/sat-census-clip-inclusion-audit-20261206/
+
+第二ホスト独立確認（142nd host・出版はアクセス障害回復後の翌セッション）:
+def-mode 掃引 CNF を m=69/74/85 で再生成すると本項 records.jsonl の
+cnf_md5 pin と byte 一致（`7248650f…`/`f3784960…`/`2f78307d…`）し、
+kissat が解いた CNF バイト列そのものがクリップ円入り完全カタログ由来と確定。
+census 実測（m=68..85）も補正カタログと全一致。
+詳細: research/experiments/four-row-q7-sat2-clip-circles-impact-audit-20261206-one-hundred-forty-second-host/
