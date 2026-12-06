@@ -1,0 +1,38 @@
+{
+ "runs": [
+  {
+   "info": {
+    "name": "p5_02",
+    "q": 7,
+    "m": 3,
+    "order": 5,
+    "side": "lines",
+    "points": 400,
+    "lines": 400,
+    "point_orbits": 80,
+    "line_orbits": 80,
+    "orbit_sizes": [
+     5
+    ],
+    "line_orbit_sizes": [
+     5
+    ],
+    "target_size": 150,
+    "constraints": 81,
+    "fixed_lines": [],
+    "forced_out": 0,
+    "lemma_impossible": false
+   },
+   "solutions": 1,
+   "capped": false,
+   "nodes": 600,
+   "verified": [
+    {
+     "size": 150,
+     "bad_lines": 0
+    }
+   ],
+   "verdict": "complete: 1 solutions"
+  }
+ ]
+}

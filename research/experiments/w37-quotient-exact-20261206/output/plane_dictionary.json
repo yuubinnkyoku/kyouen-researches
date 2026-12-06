@@ -1,0 +1,64 @@
+{
+ "classes": {
+  "q7_211a": {
+   "fixed_plane": 57,
+   "spokes": 8,
+   "other_lines": 49,
+   "fibers": 49,
+   "fiber_sizes": [
+    7
+   ],
+   "fibers_are_orbits": true,
+   "line_count_checked": 392,
+   "bijection": true,
+   "pair_identity": 153,
+   "branches": {
+    "r_in_T=False": {
+     "T_size": 24,
+     "C_size": 18,
+     "sum_C_cP2_forced": 120,
+     "sum_C_cP2_required": 153,
+     "verdict": "contradiction: pair counts differ"
+    },
+    "r_in_T=True": {
+     "T_size": 17,
+     "C_size": 19,
+     "sum_C_cP2_forced": 136,
+     "sum_C_cP2_required": 171,
+     "verdict": "contradiction: pair counts differ"
+    }
+   },
+   "excluded": true
+  },
+  "q7_211b": {
+   "fixed_plane": 57,
+   "spokes": 8,
+   "other_lines": 49,
+   "fibers": 49,
+   "fiber_sizes": [
+    7
+   ],
+   "fibers_are_orbits": true,
+   "line_count_checked": 392,
+   "bijection": true,
+   "pair_identity": 153,
+   "branches": {
+    "r_in_T=False": {
+     "T_size": 24,
+     "C_size": 18,
+     "sum_C_cP2_forced": 120,
+     "sum_C_cP2_required": 153,
+     "verdict": "contradiction: pair counts differ"
+    },
+    "r_in_T=True": {
+     "T_size": 17,
+     "C_size": 19,
+     "sum_C_cP2_forced": 136,
+     "sum_C_cP2_required": 171,
+     "verdict": "contradiction: pair counts differ"
+    }
+   },
+   "excluded": true
+  }
+ }
+}
