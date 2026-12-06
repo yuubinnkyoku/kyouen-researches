@@ -41,6 +41,9 @@ artifacts:
 - path: research/experiments/q9-knuth-union-20261205/output/singer_pairs_q9.json
   role: data
   note: "lane の Singer 探索。射影位数 41、点軌道 20 個（41·20 = 820）、直線軌道 20 個、spread を作る軌道対は 1 組のみ（[1,11]）で、その族の中の最大互いに素本数は 1。よって本項の 4 本は Singer 軌道の族からは出てこない"
+- path: research/experiments/q9-knuth-union-20261205/output/m5_cover.json
+  role: data
+  note: "m=5 の直接 exact-5 cover（W(3,9) の 410 直線が 820 点を各ちょうど 5 回覆う 0/1 系、820 変数・820 行）を HiGHS で 1800 秒解いた記録。status=1（時間上限）、verified_m_cover=false、ノード数は報告されず。よって m=5 については何も判定していない（時間切れは非存在の証拠ではない、K1747 と同じ理由）。同じ JSON の encoding 検査は全 820 点が 10-cover であること ok=true で通っており、符号化自体は正しい。"
 scope: "Q(4,9) の m-ovoid（= W(3,9) の m-cover）。構成と検証は m=1,2,3,4,6,7,8,9。m=5 は未構成、m=0,10 は自明。『4 本に互いに素な 5 本目が無い』は lane の MILP の結果で、本項では再現していない。文献の 5 個の互いに素な Knuth ovoid の記述は corpus（K1663 §7）経由の引用で、今段で文献の再確認はしていない。W(3,9) の点側は未決で、本項は何も主張しない。**文献の位置づけは K1691 で確定した**（本項の作成時点では未確認だった）。BLT の唯一の表 Table 1 は `Q(4,q)` のもので、q=9 の行は known {1,3,4,5,6,7,9} / unknown {2,8}。よって (i) m=5 は hemisystem 値として文献で既知であり、本項の『m=5 未構成』は**自分の構成の穴**であって文献の穴ではない。(ii) 一方 Table 1 が unknown としている q=9 の 2 値 **m=2 と m=8 は本項の明示構成が含む**ので、そこは表を実際に埋めている。(iii) m=3 は Table 1 で known であり本項も構成済み。本項が保証するのは「明示構成が存在し、それが厳密に検証された」ことである。"
 evidence: |
   記号：W(3,9) は Ω（820 点）と Λ（820 本の totally isotropic 直線、各 10 点、各点 10 本）。

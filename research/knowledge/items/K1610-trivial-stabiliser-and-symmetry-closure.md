@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K1520
   note: 極性・群の構造
+- type: related
+  target: K1753
+  note: "（6）末尾の『障害は mod 3 / mod 7 の算術でのみ現れる』は訂正される。12 セルの整数緩和はすべて可解で、p ≤ 19 のいずれでも rank 差は出ない。算術的不整合は固定直線強制後の p3_00（p=2）のみで、それはサイズ補題（trivial_fail）の反映である。"
 artifacts:
 - path: research/experiments/w37-k53-20261202/independent_h4/PROOF15.md
   role: proof
