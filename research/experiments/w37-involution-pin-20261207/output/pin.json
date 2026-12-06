@@ -1,0 +1,80 @@
+{
+  "cells": {
+    "3": {
+      "every_line_through_fixed_point_is_mixed": true,
+      "mixed_line_meets_each_plane_once": true,
+      "mixed_lines_are_all_fixed_by_g": true,
+      "n_fixed_lines": 16,
+      "n_fixed_lines_inside_planes": 0,
+      "n_fixed_points": 8,
+      "n_fixed_points_Vminus": 4,
+      "n_fixed_points_Vplus": 4,
+      "n_lines": 40,
+      "n_mixed_lines": 16,
+      "n_points": 40,
+      "pin_prediction": {
+        "n_fixed_points_in_S": 4,
+        "odd_m_implies_2m": 4
+      },
+      "q": 3,
+      "symplectic_involution": true
+    },
+    "5": {
+      "every_line_through_fixed_point_is_mixed": true,
+      "mixed_line_meets_each_plane_once": true,
+      "mixed_lines_are_all_fixed_by_g": true,
+      "n_fixed_lines": 36,
+      "n_fixed_lines_inside_planes": 0,
+      "n_fixed_points": 12,
+      "n_fixed_points_Vminus": 6,
+      "n_fixed_points_Vplus": 6,
+      "n_lines": 156,
+      "n_mixed_lines": 36,
+      "n_points": 156,
+      "pin_prediction": {
+        "n_fixed_points_in_S": 6,
+        "odd_m_implies_2m": 6
+      },
+      "q": 5,
+      "symplectic_involution": true
+    },
+    "7": {
+      "every_line_through_fixed_point_is_mixed": true,
+      "mixed_line_meets_each_plane_once": true,
+      "mixed_lines_are_all_fixed_by_g": true,
+      "n_fixed_lines": 64,
+      "n_fixed_lines_inside_planes": 0,
+      "n_fixed_points": 16,
+      "n_fixed_points_Vminus": 8,
+      "n_fixed_points_Vplus": 8,
+      "n_lines": 400,
+      "n_mixed_lines": 64,
+      "n_points": 400,
+      "pin_prediction": {
+        "n_fixed_points_in_S": 8,
+        "odd_m_implies_2m": 8
+      },
+      "q": 7,
+      "symplectic_involution": true
+    }
+  },
+  "identity": "sum over the class of g of |S n Fix(g')| = (q+1)|cl| and = |S| * 2(q+1)/((q+1)(q^2+1)) * |cl| = 2m|cl|, so 2m = q+1",
+  "involution": "diag(-1,-1,1,1)",
+  "positive_control": {
+    "2m_equals_q_plus_1": true,
+    "is_genuine_3_ovoid": true,
+    "line_load_histogram": {
+      "3": 156
+    },
+    "m": 3,
+    "n_fixed_points_in_S": 6,
+    "n_fixed_points_in_S_Vminus": 4,
+    "n_fixed_points_in_S_Vplus": 2,
+    "note": "q+1 = 6 = 2m here only because 2m = q+1 holds at q = 5; the per-mixed-line pin is false, see output/invariant_pin.json",
+    "q": 5,
+    "total_equals_q_plus_1": true,
+    "total_expected_from_2m": 6,
+    "witness_size": 78
+  },
+  "side": "points"
+}

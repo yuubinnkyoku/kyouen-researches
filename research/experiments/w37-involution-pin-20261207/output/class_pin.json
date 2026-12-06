@@ -1,0 +1,73 @@
+{
+  "cells": [
+    {
+      "class_size_formula": 650,
+      "class_size_matches_formula": true,
+      "fixed_points_per_involution": 12,
+      "identity_holds_actual": true,
+      "label": "q5_m3_real_3_ovoid",
+      "m": 3,
+      "n_degenerate_2spaces": 156,
+      "n_lines": 156,
+      "n_nondegenerate_2spaces": 650,
+      "n_points": 156,
+      "per_element_transitivity_side": 6,
+      "per_involution_counts": {
+        "6": 650
+      },
+      "pin_condition_2m_eq_q_plus_1": true,
+      "pin_holds_for_every_involution": true,
+      "q": 5,
+      "q_plus_1": 6,
+      "sum_over_class_left_actual": 3900,
+      "sum_pin_side": 3900,
+      "sum_transitivity_side": 3900,
+      "two_m": 6
+    },
+    {
+      "class_size_formula": 650,
+      "class_size_matches_formula": true,
+      "fixed_points_per_involution": 12,
+      "identity_holds_actual": true,
+      "label": "q5_m2_even_control",
+      "m": 2,
+      "n_degenerate_2spaces": 156,
+      "n_lines": 156,
+      "n_nondegenerate_2spaces": 650,
+      "n_points": 156,
+      "per_element_transitivity_side": 4,
+      "per_involution_counts": {
+        "4": 650
+      },
+      "pin_condition_2m_eq_q_plus_1": false,
+      "pin_holds_for_every_involution": false,
+      "q": 5,
+      "q_plus_1": 6,
+      "sum_over_class_left_actual": 2600,
+      "sum_pin_side": 3900,
+      "sum_transitivity_side": 2600,
+      "two_m": 4
+    },
+    {
+      "class_size_formula": 2450,
+      "class_size_matches_formula": true,
+      "fixed_points_per_involution": 16,
+      "identity_would_require": false,
+      "label": "q7_arithmetic_m3",
+      "m": 3,
+      "n_degenerate_2spaces": 400,
+      "n_lines": 400,
+      "n_nondegenerate_2spaces": 2450,
+      "n_points": 400,
+      "per_element_transitivity_side": 6,
+      "pin_condition_2m_eq_q_plus_1": false,
+      "q": 7,
+      "q_plus_1": 8,
+      "sum_pin_side": 19600,
+      "sum_transitivity_side": 14700,
+      "two_m": 6
+    }
+  ],
+  "identity": "sum_U |S n Fix(g_U)| = |cl| (q+1) if m is odd, and equals |S| 2(q+1)/|P| = 2m|cl| always, so odd m forces 2m = q+1",
+  "source": "research/experiments/w3q-both-sides-spectrum-20261206/output/spectrum_q5.json"
+}

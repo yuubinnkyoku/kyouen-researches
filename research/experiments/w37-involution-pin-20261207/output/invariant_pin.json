@@ -1,0 +1,37 @@
+{
+  "n_nondegenerate_2spaces": 650,
+  "point_m2": {
+    "invariant_pin_holds_count": 0,
+    "invariant_pin_violations": [],
+    "m": 2,
+    "n_involutions_preserving_S": 0,
+    "size": 52,
+    "witness": "point_m2"
+  },
+  "point_m3": {
+    "invariant_pin_holds_count": 0,
+    "invariant_pin_violations": [],
+    "m": 3,
+    "n_involutions_preserving_S": 0,
+    "size": 78,
+    "witness": "point_m3"
+  },
+  "q": 5,
+  "refutation": {
+    "histogram_fixed_points_of_S_per_mixed_line": {
+      "0": 8,
+      "1": 20,
+      "2": 8
+    },
+    "m": 3,
+    "n_fixed_points_of_S": 6,
+    "n_mixed_lines": 36,
+    "note": "|S n Fix| = q+1 happens to hold here because 2m = q+1 at q = 5; the per-line mechanism does not, so it is a coincidence, not a proof",
+    "pin_would_require": "every mixed line contributes exactly 1",
+    "q": 5,
+    "q_plus_1": 6,
+    "refuted": true,
+    "two_m": 6,
+    "witness": "point_m3"
+  }
+}
