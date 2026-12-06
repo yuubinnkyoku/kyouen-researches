@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# classify_check.py — machine verification of the SPLIT CLASSIFICATION theorem for
+# classify_check.py - machine verification of the SPLIT CLASSIFICATION theorem for
 # boxes B(2,b,c) = {0,1} x {0..b-1} x {0..c-1}  (x in {0,1}).
 #
 # THEOREM (split classification).  A 4-set Q of distinct points of B(2,b,c) is
@@ -27,11 +27,11 @@
 #
 # This script checks BOTH inclusions on a concrete box, with geometry code that
 # shares nothing with the JS implementation:
-#   [A] catalog \u2286 classification: every quad of the JS 3D catalog (direct 3D
+#   [A] catalog subset classification: every quad of the JS 3D catalog (direct 3D
 #       geometry) has split 4+0 / 0+4 (then it must be a planar forbidden quad of
 #       the b x c grid, re-tested by an independent Fraction planar test) or 2+2
 #       (then the projected pairs must be parallel and satisfy (*)).
-#   [B] classification \u2286 catalog: the set of all (P) quads (built by an
+#   [B] classification subset catalog: the set of all (P) quads (built by an
 #       independent Python planar catalog of the b x c grid, lifted to both
 #       slices) plus all (C) quads (all 2+2 combos with parallel projections
 #       satisfying (*)) equals the JS catalog quad set exactly.
