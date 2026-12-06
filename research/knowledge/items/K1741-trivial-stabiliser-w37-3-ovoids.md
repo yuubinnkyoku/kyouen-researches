@@ -52,6 +52,12 @@ artifacts:
 - path: research/experiments/w37-quotient-exact-20261206/output/search_runs/summary.json
   role: data
   note: "各セルの生ログ・解ファイル・検証結果を 1 枚にまとめた表。dump_matches_model、全方程式の再検査、quotient.verify_solution による全 400 直線の検査を通した結果が入る"
+- path: research/experiments/w37-quotient-exact-20261206/p3_01_exact_probe.py
+  role: verifier
+  note: "forcing 後の p3_01 の系を GF(2), GF(3), GF(5), GF(7), GF(11), GF(13) に落として rank と consistency を厳密に判定する。全素数で consistent（rank 81, 72, 81, 81, 81, 81）なので有限体緩和では排除できない"
+- path: research/experiments/w37-quotient-exact-20261206/p3_01_ilp.py
+  role: solver
+  note: "同じ系を HiGHS の整数計画に渡す。p3_01 は infeasible を返すが、これは浮動小数点の判定で証明ではない（K1717）。LP 緩和は feasible なので、緩和と整数の差だけが障害であることを示す対比として残す"
 - path: research/experiments/w37-quotient-exact-20261206/output/p3_01_structure.json
   role: data
   note: "forcing 後の p3_01 の系の形: 130 変数・145 本、重みは 1 と 3 のみ、等式のサイズは 2 が 16 本・7 が 16 本・8 が 112 本・130 が 1 本。16 本のサイズ 2 が K1740 の 16 本の固定直線にあたる"
