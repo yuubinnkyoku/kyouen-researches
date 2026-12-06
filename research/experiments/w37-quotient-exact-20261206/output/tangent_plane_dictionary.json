@@ -1,0 +1,38 @@
+{
+ "checks": [
+  {
+   "name": "p3_01",
+   "q": 0,
+   "spokes_fixed": true,
+   "fibers_g_invariant": false,
+   "T3_checked": 392,
+   "T3_bijection": true,
+   "pair_identity": 153
+  },
+  {
+   "name": "p3_01",
+   "q": 8,
+   "spokes_fixed": true,
+   "fibers_g_invariant": false,
+   "T3_checked": 392,
+   "T3_bijection": true,
+   "pair_identity": 153
+  },
+  {
+   "name": "q7_211a",
+   "q": 57,
+   "spokes_fixed": true,
+   "fibers_g_invariant": true,
+   "T3_checked": 392,
+   "T3_bijection": true,
+   "pair_identity": 153
+  }
+ ],
+ "p3_01_count": {
+  "T": 24,
+  "C": 18,
+  "forced": 120,
+  "required": 153,
+  "contradiction": true
+ }
+}

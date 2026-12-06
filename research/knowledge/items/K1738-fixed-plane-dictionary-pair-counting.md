@@ -30,6 +30,12 @@ artifacts:
 - path: research/experiments/w37-quotient-exact-20261206/plane_dictionary.py
   role: proof
   note: "辞書の 2 補題を代表元 q7_211a と q7_211b の両方で検査する。(1) Pi の非スポーク 49 直線それぞれの X -> X^perp cap Pi による逆像がちょうど 7 点で、その 7 点が 1 つの <g> 軌道であること。(2) Pi の各点 P に対し |L cap Pi| = 1 の等方直線 L が 7 本あり、その 7 点の Pi 外の点が P を通る非スポーク 7 直線に全単射すること（392 本すべてで検査）。(3) 標本の C で sum_P C(c_P,2) = C(18,2) = 153 という対の等式が実際の平面で成り立つこと"
+- path: research/experiments/w37-quotient-exact-20261206/tangent_plane_dictionary.py
+  role: verifier
+  note: "固定点 q における tangent plane q^perp で同じ辞書 (T1)-(T3) を検査する。q7_211a ではファイバーが g 不変であることを確認し、p3_01 では false になることを見て、論法が位数 7 固有であることを示す"
+- path: research/experiments/w37-quotient-exact-20261206/output/tangent_plane_dictionary.json
+  role: data
+  note: "p3_01 の q2, q4 と q7_211a の radical について、spokes_fixed=true, T3_bijection=true, pair_identity=153, および fibres_g_invariant が p3_01 では false、q7_211a では true"
 - path: research/experiments/w37-quotient-exact-20261206/output/plane_dictionary.json
   role: data
   note: "両類について fixed_plane=57, spokes=8, other_lines=49, fibres=49, fiber_sizes=[7], fibres_are_orbits=true, line_count_checked=392, bijection=true、および 2 分岐の数値（r not in T: |T|=24, |C|=18, 強制 120 対 必要 153、r in T: |T|=17, |C|=19, 強制 136 対 必要 171）と excluded=true"
@@ -93,6 +99,22 @@ sum_{P in Pi, P != r} C(c_P, 2) = C(|C|, 2)
 ## 検査
 
 `plane_dictionary.py` は (1) と (2) を両類で全数検査し、さらに標本の `C`（49 直線のうち 18 本）で `sum_P C(c_P,2) = 153 = C(18,2)` を実際の平面で確かめる。数値の 120・136・153・171 は手計算で、`output/plane_dictionary.json` に両分岐が記録されている。
+
+## 境界: なぜ位数 3 には移らないか
+
+この議論を位数 3 の類 2（`p3_01`）に移せない理由は、固定平面ではなく**ファイバーの大きさと軌道の大きさが割り切れないこと**にある。`p3_01` の固定点は「`P(E_1)` の 8 点 + 孤立 2 点 `q2, q4`」で平面を作らないが、`q2^perp` は `p3_01` にとっても tangent plane で radical は `q2`、`q2` を通る 8 直線はすべて `g` 固定である。実際 `tangent_plane_dictionary.py` は `q = q2, q4` の両方で (T1)(T2)(T3) と対の等式 153 を検査し、すべて成り立つ。
+
+しかし `p3_01` の位数は 3 で、ファイバーは 7 点、軌道は 3 点なので **7 は 3 で割り切れない**。したがってファイバーは `<g>` 軌道の合併にならず、`S \ Pi` が「選んだ直線の集合 `C` のファイバーの合併」という形にならない（`tangent_plane_dictionary.py` の `fibers_g_invariant` は `p3_01` で false、`q7_211a` で true）。3-ovoid 条件は「`C` の選び方」ではなく「343 点それぞれの選択」に依存し、`c_P` という 1 変数に潰れない。
+
+位数 3 で残るのは、392 本の「`Pi` と 1 点で交わる直線」についての和
+
+```
+392 * 3 = 7 * |S cap Pi| + 8 * |S \ Pi|
+```
+
+だけで、`|S| = 150` を入れると `|S cap Pi| = 24` が出る。これは矛盾ではなく、既に 8 本のスポークから出していた値の再確認である。
+
+同じ理由で (2,1,1) の議論も「位数 7 かつファイバーが 7 点」という偶然に依存している。一般の位数 p ではファイバーが p 点かどうかが分岐点になる。
 
 ## 限界
 

@@ -119,6 +119,19 @@ class Model:
                 self.incid[v].append(len(self.cons) - 1)
         self.names = names
 
+    def shuffle(self, seed):
+        """Reorder the equations; the branch heuristic breaks ties by position,
+        so the order changes the search tree but not the solution set."""
+        import random
+        rng = random.Random(seed)
+        order = list(range(len(self.cons)))
+        rng.shuffle(order)
+        self.cons = [self.cons[i] for i in order]
+        self.incid = [[] for _ in range(self.nvars)]
+        for ci, (_rhs, terms) in enumerate(self.cons):
+            for v, _w in terms:
+                self.incid[v].append(ci)
+
     # -- feasible-completion counters, used for branch selection -----------
     @staticmethod
     def count_completions(weights, target):
@@ -398,6 +411,7 @@ def main():
     ap.add_argument("--node-cap", type=int, default=None)
     ap.add_argument("--calibrate", action="store_true")
     ap.add_argument("--side", choices=["points", "lines"], default="points")
+    ap.add_argument("--shuffle", type=int, default=None)
     ap.add_argument("--limit", type=int, default=None,
                     help="stop after this many solutions (positive control)")
     args = ap.parse_args()
@@ -435,10 +449,15 @@ def main():
     cells = args.cells or ["p3_01", "p5_02", "q7_211a", "q7_211b", "q7_22a"]
     outpath = (HERE / "output" /
                ("quotient_runs.json" if len(cells) > 1
-                else f"quotient_runs_{cells[0]}_{args.side}.json"))
+                else f"quotient_runs_{cells[0]}_{args.side}"
+                     + (f"_s{args.shuffle}" if args.shuffle is not None else "")
+                     + ".json"))
     for name in cells:
         print(f"[{name}]")
         mod, info, geo = model_for(name, reps[name], q=7, m=3, side=args.side)
+        if args.shuffle is not None:
+            mod.shuffle(args.shuffle)
+            info["shuffle"] = args.shuffle
         want_all = args.limit is None
         sols, stats, capped = mod.solve(node_cap=args.node_cap,
                                         want_all=want_all)
