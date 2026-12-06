@@ -1,0 +1,43 @@
+PASS script sha256 == MANIFEST pin
+PASS published catalog.json sha256
+PASS published family3.json sha256
+PASS published incidence.json sha256
+PASS published pairfix.jsonl sha256
+PASS published sample_s1.jsonl sha256
+PASS published sample_s2.jsonl sha256
+PASS published smallsum_s3.jsonl sha256
+PASS published smallsum_s4.jsonl sha256
+PASS published wall.json sha256
+PASS rerun catalog.json byte-identical
+PASS rerun wall.json byte-identical
+PASS rerun family3.json byte-identical
+PASS rerun incidence.json byte-identical
+PASS rerun pairfix.jsonl ms-stripped identical (23 lines)
+PASS rerun smallsum_s3.jsonl ms-stripped identical (22 lines)
+PASS rerun smallsum_s4.jsonl ms-stripped identical (2 lines)
+PASS rerun sample_s1.jsonl ms-stripped identical (22 lines)
+PASS rerun sample_s2.jsonl ms-stripped identical (8 lines)
+PASS control E: raw outputs differ in ms only (strip is non-vacuous)
+PASS catalog allOk
+PASS pairfix 23 rows all pointSetsEqual
+PASS smallsum S=3 22 rows violations=0
+PASS smallsum S=4 2 rows violations=0
+PASS smallsum S=4 m=73 combos=18682672
+PASS smallsum S=4 m=74 combos=19731028
+PASS sample_s1 22 rows violations=0
+PASS sample_s2 8 rows violations=0
+PASS wall allOk
+PASS family3 all good
+PASS incidence allOk
+PASS control A: catalog count tamper detected
+PASS control B: pairfix tamper detected
+PASS control C: smallsum_s4 tamper detected
+PASS control D: script tamper changes sha256
+PASS control E2: truncated pairfix detected (22 vs 23 lines)
+--- canonical (ms-stripped, sorted-keys) sha256 of rerun outputs ---
+dc6a460914218d72f21ec83f8e14f3db521a696d367529f9e672580f018bfce5  pairfix.jsonl
+71472f3f5117a765e2f49771ea0b44fdd51fe0bacdce7d93312c470ba468fbee  sample_s1.jsonl
+347e89c3b59813dae622b1a423bfd95a12edc8917d4af0c4e67579dbc6e253e3  sample_s2.jsonl
+9a72bc648cc54a3d0e288e1022abc506b5d7a8cf1a00f53ffb44120466b6b3b7  smallsum_s3.jsonl
+8ead4c7245b99589c80f0992c379e94d6a7b37a14562e617b5c78207914b4e78  smallsum_s4.jsonl
+FAILURES: 0
