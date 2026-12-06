@@ -1,0 +1,64 @@
+n11 150th host kit 2: structural closeout chain audit of
+the window (3db2b139, 63976e47] - 12 commits (7 chain + 5
+side arms), 2 merges (both series firsts), fifth
+bound-bypass window of the series with a new variant: the
+chain exit e505fa2f IS the bound's parent. New walk
+phenomenon: ae00b2f1's second parent sits at walk position
+3 (date-ordered), gated via second_merge_walk_perPage4. New
+stats phenomenon (b): b53564a6's API stats (+6950/-12) are
+irreproducible from the API per-file data (+6130/-0, one
+stat-less file); a 31-blob measurement gives the true
+diffstat +6189/-0, so the API stats are inflated by
++761/-12, re-derived and gated from measured_blobs.
+audit-only; no game-theoretic measurement; standard 11x11
+empty board UNKNOWN; all rows adoption-pending; verdict not
+consumed; nodes/wall_s are df-pn bookkeeping.
+
+[0.1 own manifest covers exactly the payload files] PASS  3 entries
+[0.2 own manifest sha256 all match] PASS
+[0.3 shipped data JSON sha256 == pinned constant] PASS
+[0.4 shipped data JSON == embedded DATA] PASS
+[1.1 window has 12 commits, all distinct] PASS  12
+[1.2 chain (7) + side arms (5) partition the window] PASS
+[1.3 head/bound/chain-exit recorded; exit != bound and exit == the bound's parent (new bypass variant)] PASS
+[1.4 continuity: bound record == kit 10 head record; kit 10] PASS
+[2.1 per-file sums equal recorded stats (12/13 records; b53564a6 deferred to 2.3)] PASS
+[2.2 window aggregates re-derived from stats (12 records; API-stats-based, see 2.3)] PASS  102 / 20536 / 14
+[2.3 b53564a6 stats anomaly: visible sums +6130/-0, one stat-less file, 31-blob measurement, true +6189/-0, inflation +761/-12] PASS
+[3.1 chain committer dates strictly decreasing toward exit] PASS
+[3.2 author == committer (13/13)] PASS
+[3.3 all 13 committer dates distinct] PASS
+[4.1 chain links + exit link + both side-arm chains + bound parent link == chain exit (new variant)] PASS
+[5.1 merge 8bc077af: both parents in walk(M, perPage=3)] PASS
+[5.2 merge ae00b2f1: first parent at walk(M,3) position 1, second parent at walk(M,4) position 3 (date-ordered, gated)] PASS
+[5.3 merge 8bc077af diff == net-line signature of the 2-commit second side (3db2b139+37154dc8)] PASS
+[5.4 merge ae00b2f1 diff == net-line signature of the 4-commit second side (509a8d22+1cfcc3d5+68b8ae70+f9c02888)] PASS
+[5.5 content probes consistent with first-parent conclusions] PASS  2 probes
+[6.1 hw[0:12] == window (date-ordered set), hw[12] == bound, continuation hw[13:25] == bw[1:13], deepest 5ec13ec2] PASS  5ec13ec2
+[7.1 all paths in research namespaces; publishing commits confined to own namespace + log; math commits one experiment dir; K1733 commits knowledge items only; each merge's dirs == its side's dirs] PASS
+[8.1 blob pins at head: API sha == local recompute (5/5)] PASS  5
+[9.N1 tampered per-file addition detected] PASS
+[9.N2 removed path-instance detected] PASS
+[9.N3 tampered chain date detected] PASS
+[9.N4 broken chain link detected] PASS
+[9.N5 tampered merge diff (net-line, 8bc077af) detected] PASS
+[9.N6 tampered ancestry continuation position detected] PASS
+[9.N7 wrong blob pin detected] PASS
+[9.N8 tampered window aggregate detected] PASS
+[9.N9 chain exit rewritten to the bound (bypass erased) detected] PASS
+[9.N10 tampered second-side record breaks the net-line merge signature (ae00b2f1)] PASS
+[9.N11 fake merge injection detected] PASS
+[9.N12 broken kit 10 continuity pin detected] PASS
+[9.N13 tampered side-arm position (hw offset 4) detected] PASS
+[9.N14 tampered measured blob line count detected] PASS
+[9.N15 stat-less file given fake stats detected] PASS
+[9.N16 tampered second-parent walk position detected] PASS
+[9.N17 tampered stats inflation constant detected] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit is a structural audit of the repository closeout chain
+only; it performs no game-theoretic measurement and makes no
+claim about any verdict.
