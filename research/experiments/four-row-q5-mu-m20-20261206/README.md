@@ -75,11 +75,15 @@ m=20 に適用。実行は PAIR_FROM/PAIR_TO チャンク分割
   （output/stage2_s14_p0.txt・output/stage2_s14_p1.txt）。
 * 決定性: Σ=14 の代表チャンク 2 件（perm 0・perm 1 の [0,100000)）の
   再実行が byte-identical（output/determinism_s14.txt）。
+  追加で本セッション完走チャンク 2 件（perm 5 [0,100000)・
+  perm 8 [1200000,1299600)）の再実行も byte-identical
+  （output/determinism_s14_addendum.txt・3 セッション分のチャンクを被覆）。
 * Σ≤13 統合: 全 610 (σ,perm) 组の区間タイリング PASS・ペア総和
   15,164,513・unknown 0・witness 0
   （output/tiling0_13.txt・output/summary0_13.txt・verify_m20.py）。
 * calib/census: m=20 カタログ 487 円（5 点 168・6 点 302・8 点 17・
-  7 点円 0）が K1641 公表値と一致（kit STATUS.md 記録・census モード）。
+  7 点円 0）が K1641 公表値と一致（kit STATUS.md 記録・census モード・
+  決定セッションでも再実行し同一値・addendum 記録）。
 
 ## 範囲と限界
 
@@ -128,4 +132,5 @@ python3 scripts/verify_witness_q5.py output/witness_upper15_m20.jsonl
 - `output/witness_verify_m20.txt` — 上界 witness 幾何検証記録
 - `output/stage2_s14_p0.txt` / `output/stage2_s14_p1.txt` — stage2 独立再排除
 - `output/determinism_s14.txt` — 決定性再実行記録
+- `output/determinism_s14_addendum.txt` — 決定性追加（本セッション分チャンク・calib 再実行）
 - `output/MANIFEST-sha256` — 全ファイルの sha256
