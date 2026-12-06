@@ -1,0 +1,85 @@
+{
+ "parts_are_2_ovoids": true,
+ "parts_are_disjoint_and_cover": true,
+ "a0_line_sums_zero": true,
+ "a0_A_W_equals_minus_8a0": true,
+ "part_span_squares_have_constant_line_sums": true,
+ "part_span_detail": {
+  "01": {
+   "line_sums_distinct": [
+    32
+   ],
+   "values_of_y": [
+    -2,
+    2
+   ]
+  },
+  "02": {
+   "line_sums_distinct": [
+    32
+   ],
+   "values_of_y": [
+    -2,
+    2
+   ]
+  },
+  "03": {
+   "line_sums_distinct": [
+    32
+   ],
+   "values_of_y": [
+    -2,
+    2
+   ]
+  },
+  "12": {
+   "line_sums_distinct": [
+    32
+   ],
+   "values_of_y": [
+    -2,
+    2
+   ]
+  },
+  "13": {
+   "line_sums_distinct": [
+    32
+   ],
+   "values_of_y": [
+    -2,
+    2
+   ]
+  },
+  "23": {
+   "line_sums_distinct": [
+    32
+   ],
+   "values_of_y": [
+    -2,
+    2
+   ]
+  }
+ },
+ "translate_is_2_ovoid": true,
+ "translate_line_sums_zero": true,
+ "translate_square_line_sums": {
+  "distinct": [
+   32,
+   64,
+   96
+  ],
+  "min": 32,
+  "max": 96,
+  "spread": 64
+ },
+ "E_minus8_closed_under_hadamard_square": false,
+ "two_valued_condition_is_nontrivial": true,
+ "witness_lines": {
+  "L_max": 55,
+  "L_min": 0,
+  "coordinate_sum_of_v": 0,
+  "inner_product_with_square": 64
+ },
+ "forced_Pi6_nonzero": true,
+ "note": "Both sides exact integer arithmetic. The point is that Pi_6(y*y) = 0 is a real quadratic constraint on the ghost space, not an identity, so the two-valued reformulation of the m-ovoid problem has content."
+}
