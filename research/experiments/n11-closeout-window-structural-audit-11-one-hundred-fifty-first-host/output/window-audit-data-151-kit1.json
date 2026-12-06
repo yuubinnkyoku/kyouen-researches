@@ -1,0 +1,295 @@
+{
+ "collected_at_utc": "2026-12-06",
+ "collection_note": "All facts collected live from main via the connector API on 2026-12-06, sha-pinned at the 150th host kit 2 repair push 337bffb8 (the window head). The main HEAD observed at final collection was the head itself (no parallel-lane commits outside the window at collection time). Window fixed as (63976e47, 337bffb8]: 2 commits, fully LINEAR - no merges, no side arms, and no bound bypass: the 2-commit first-parent chain of the head (337bffb8 -> 01d3d992) reaches the bound 63976e47 directly. This is the first linear window since the 149th host kit 7 (audit-6) and the first window of the series whose two members form a CREATE-THEN-REPAIR pair in the same namespace: 01d3d992 published the 150th host kit 2 payload (the audit-10 window audit) with a TRUNCATED driver blob (63,982 bytes, 1,593 of 2,101 lines - the sandbox file-read helper silently truncated the 83,710-byte file at 63,838 chars, cutting inside a comment line within the anomaly_ok function body; the truncated blob is syntactically valid Python but lacks the remaining checks, main() and the entry point), and 337bffb8 repaired it by appending exactly the missing 508 lines (19,728 bytes; byte-prefix preserved) plus an 18-line post-push repair note appended to the session log (byte-prefix preserved). The shipped MANIFEST-sha256 was already computed from the COMPLETE local driver at 01d3d992, so the truncated push was internally inconsistent (sha256 of the truncated blob 375eea73... != manifest pin 59f1e10d...); the repair restored exactly the manifest-pinned content (sha256 of the head driver == the pin). The other four payload blobs (README, dataset, capture, MANIFEST) are byte-identical at both commits. Continuity: the bound 63976e47 was the HEAD of the audit-10 window; its commit record collected fresh for this kit equals the audit-10 shipped dataset's head record field-for-field (pinned in the driver as KIT2_HEAD_RECORD); the audit-10 dataset sha256 at the head is recorded. Ancestry is date-order prefix shaped: both window members are dated after the bound; hw[0:2] == window, hw[2] == bound, hw[3:17] == bw[1:15].",
+ "window": {
+  "commits": 2,
+  "chain": 2,
+  "side": 0,
+  "path_instances": 8,
+  "adds_sum": 3710,
+  "dels_sum": 0
+ },
+ "head": "337bffb87f474a502573844c4ae2ec8107ee5f0b",
+ "bound": "63976e47eedde881907d67dfd0462d11ae56ac12",
+ "chain_head_first": [
+  "337bffb87f474a502573844c4ae2ec8107ee5f0b",
+  "01d3d99240d56eaea16bd4f36c65f9d02da9c1c2"
+ ],
+ "side_arms": [],
+ "commit_records": [
+  {
+   "sha": "337bffb87f474a502573844c4ae2ec8107ee5f0b",
+   "msg_head": "n11 150th host kit 2 repair: push the COMPLETE driver (the 01d3d992 push carried a silently truncated 63,838-char read of the 83,710-byte file; caught by local git blob sha1 recompute vs API, manifest mismatch) plus a post-push repair note in the session log; no other payload file affected (dataset/capture/README/manifest blobs verified byte-exact at 01d3d992); audit-only; standard 11x11 empty board UNKNOWN",
+   "author_date": "2026-12-06T10:27:09Z",
+   "committer_date": "2026-12-06T10:27:09Z",
+   "stats": {
+    "additions": 526,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/scripts/closeout-window-structural-audit-10-one-hundred-fiftieth-host.py",
+     "status": "modified",
+     "additions": 508,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-06-n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host.md",
+     "status": "modified",
+     "additions": 18,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "01d3d99240d56eaea16bd4f36c65f9d02da9c1c2",
+   "msg_head": "n11 150th host kit 2: structural closeout chain audit of the window (3db2b139, 63976e47] - 12 commits (7 chain + 5 side arms), 2 merges (series firsts), fifth bound-bypass window with a new variant (chain exit e505fa2f IS the bound's parent); new walk phenomenon (ae00b2f1 second parent at walk4 position 3, date-ordered) and new stats phenomenon (b53564a6 API stats +6950/-12 irreproducible from per-file +6130/-0; 31-blob measurement gives true +6189/-0, inflation +761/-12); audit-only, 28 gates ALL PASS, 17/17 negative controls detected, 3 runs byte-identical; standard 11x11 empty board UNKNOWN",
+   "author_date": "2026-12-06T10:25:47Z",
+   "committer_date": "2026-12-06T10:25:47Z",
+   "stats": {
+    "additions": 3184,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 3,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/README.md",
+     "status": "added",
+     "additions": 173,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/output/structural-audit.txt",
+     "status": "added",
+     "additions": 64,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/output/window-audit-data-150-kit2.json",
+     "status": "added",
+     "additions": 1265,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/scripts/closeout-window-structural-audit-10-one-hundred-fiftieth-host.py",
+     "status": "added",
+     "additions": 1593,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-06-n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host.md",
+     "status": "added",
+     "additions": 86,
+     "deletions": 0
+    }
+   ]
+  }
+ ],
+ "bound_commit_record": {
+  "sha": "63976e47eedde881907d67dfd0462d11ae56ac12",
+  "msg_head": "n11 150th host kit 1: second-host verification of the 148th host kit 6 (5ec13ec2/7696dafb repair pair, the SH verification of the 149th kit 1 / 147th kit 2 / 139th kit 1 w3q chain) - payload mirror pins (4 kits, 45 files), unchanged driver 2 runs byte-identical with the published capture ece8dee4..., live scipy/HiGHS MIP re-solves through three nested driver generations, T1 tampered-driver control (9 gates fail-closed, measured then pinned), T2/T3 controls, 22 checks ALL PASS; closes the 148th kits 6-10 second-host gap completely; audit-only, standard 11x11 empty board UNKNOWN",
+  "author_date": "2026-12-06T10:09:34Z",
+  "committer_date": "2026-12-06T10:09:34Z",
+  "stats": {
+   "additions": 675,
+   "deletions": 0
+  },
+  "files": [
+   {
+    "filename": "research/experiments/n11-148th-kit6-second-host-verification-one-hundred-fiftieth-host/MANIFEST-sha256",
+    "status": "added",
+    "additions": 3,
+    "deletions": 0
+   },
+   {
+    "filename": "research/experiments/n11-148th-kit6-second-host-verification-one-hundred-fiftieth-host/README.md",
+    "status": "added",
+    "additions": 141,
+    "deletions": 0
+   },
+   {
+    "filename": "research/experiments/n11-148th-kit6-second-host-verification-one-hundred-fiftieth-host/output/second-host-verification.txt",
+    "status": "added",
+    "additions": 41,
+    "deletions": 0
+   },
+   {
+    "filename": "research/experiments/n11-148th-kit6-second-host-verification-one-hundred-fiftieth-host/scripts/verify-148th-kit6-second-host-one-hundred-fiftieth-host.py",
+    "status": "added",
+    "additions": 382,
+    "deletions": 0
+   },
+   {
+    "filename": "research/log/2026-12-06-n11-148th-kit6-second-host-verification-one-hundred-fiftieth-host.md",
+    "status": "added",
+    "additions": 108,
+    "deletions": 0
+   }
+  ]
+ },
+ "merge_second_side_records": [],
+ "merges": [],
+ "walks_perPage3": {
+  "337bffb87f474a502573844c4ae2ec8107ee5f0b": [
+   "337bffb87f474a502573844c4ae2ec8107ee5f0b",
+   "01d3d99240d56eaea16bd4f36c65f9d02da9c1c2",
+   "63976e47eedde881907d67dfd0462d11ae56ac12"
+  ],
+  "01d3d99240d56eaea16bd4f36c65f9d02da9c1c2": [
+   "01d3d99240d56eaea16bd4f36c65f9d02da9c1c2",
+   "63976e47eedde881907d67dfd0462d11ae56ac12",
+   "ae00b2f1445228be4d12a256c91d769bfee3c18d"
+  ],
+  "63976e47eedde881907d67dfd0462d11ae56ac12": [
+   "63976e47eedde881907d67dfd0462d11ae56ac12",
+   "ae00b2f1445228be4d12a256c91d769bfee3c18d",
+   "b53564a6bb7f4f4c3dbca184a3d956dda36fff3b"
+  ]
+ },
+ "head_walk_perPage25": [
+  "337bffb87f474a502573844c4ae2ec8107ee5f0b",
+  "01d3d99240d56eaea16bd4f36c65f9d02da9c1c2",
+  "63976e47eedde881907d67dfd0462d11ae56ac12",
+  "ae00b2f1445228be4d12a256c91d769bfee3c18d",
+  "b53564a6bb7f4f4c3dbca184a3d956dda36fff3b",
+  "eb50bf883ece5b023bd446908b6a9c5d36a0099b",
+  "f9c02888280252101aacbef7b5bcd88de629d9ee",
+  "68b8ae70d6c58e763403b4d8d92794c842749619",
+  "1cfcc3d5d91c638cac04b8a46b6616be12701fdd",
+  "509a8d2214b842ae608165a6c575c6e17c8cff3b",
+  "8bc077afac00079b935a4401628ce7aefc7909e2",
+  "7b79638f415f5109fb674b6c5f0048c61207419d",
+  "37154dc860509848bf1f4bd903c35006c5daa022",
+  "c24ba37a4a8a823d675693d435e20abaa7aa5ca3",
+  "3db2b139fd48de816fe562ed89984ada53fdb705",
+  "e505fa2fcaae126221e29dcfa8f3c6fac09ba466",
+  "11f63d6216fc64f370037c3a0ffb6743e8df78ab",
+  "cb763d0054af395fec8d13a11e22cd51326c8b72",
+  "4d5a29f23f2466956b609df341857ce8b564d4d7",
+  "247269827edbb2b7c5726a7c5366351bffeb3865",
+  "ad7dc6f80328bc1ba30872d23eb41011537130f5",
+  "7918a4fd256c234d3d9db2137c171ea49febd7cf",
+  "3cf67123aaf7b1be7bd57f8e5dc0463262ed65fc",
+  "1ed17999c20d35842cc38cd85062d491fb86aa65",
+  "29cfd28defd9138d31491a000debd284696c5f5e"
+ ],
+ "bound_walk_perPage15": [
+  "63976e47eedde881907d67dfd0462d11ae56ac12",
+  "ae00b2f1445228be4d12a256c91d769bfee3c18d",
+  "b53564a6bb7f4f4c3dbca184a3d956dda36fff3b",
+  "eb50bf883ece5b023bd446908b6a9c5d36a0099b",
+  "f9c02888280252101aacbef7b5bcd88de629d9ee",
+  "68b8ae70d6c58e763403b4d8d92794c842749619",
+  "1cfcc3d5d91c638cac04b8a46b6616be12701fdd",
+  "509a8d2214b842ae608165a6c575c6e17c8cff3b",
+  "8bc077afac00079b935a4401628ce7aefc7909e2",
+  "7b79638f415f5109fb674b6c5f0048c61207419d",
+  "37154dc860509848bf1f4bd903c35006c5daa022",
+  "c24ba37a4a8a823d675693d435e20abaa7aa5ca3",
+  "3db2b139fd48de816fe562ed89984ada53fdb705",
+  "e505fa2fcaae126221e29dcfa8f3c6fac09ba466",
+  "11f63d6216fc64f370037c3a0ffb6743e8df78ab"
+ ],
+ "probes": [],
+ "repair_pair": {
+  "created_commit": "01d3d99240d56eaea16bd4f36c65f9d02da9c1c2",
+  "repair_commit": "337bffb87f474a502573844c4ae2ec8107ee5f0b",
+  "driver_path": "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/scripts/closeout-window-structural-audit-10-one-hundred-fiftieth-host.py",
+  "driver_blob_at_created": {
+   "api_blob_sha1": "cef7a6400647ce1dea3791ccfb7757946ca93c72",
+   "bytes": 63982,
+   "nl": 1593,
+   "trailing": true,
+   "sha256": "375eea73f846fdfb5925ea7f3cc7b33772c537668f790765a30ef77f68531a95"
+  },
+  "driver_blob_at_head": {
+   "api_blob_sha1": "d79d801d83cbc948f4b8f041bde3e1b5ba59bc30",
+   "bytes": 83710,
+   "nl": 2101,
+   "trailing": true,
+   "sha256": "59f1e10df9278fd8342e62d2fe821fc738e1e3df374871df955cfad577142814"
+  },
+  "driver_prefix_preserved": true,
+  "driver_bytes_appended": 19728,
+  "driver_lines_appended": 508,
+  "log_path": "research/log/2026-12-06-n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host.md",
+  "log_blob_at_created": {
+   "api_blob_sha1": "1af5b7b6cc33674335f855cc81c5b0aa47694177",
+   "bytes": 4476,
+   "nl": 86,
+   "trailing": true
+  },
+  "log_blob_at_head": {
+   "api_blob_sha1": "209f2aeadf85cf323c3677a4ff24b76ed562de47",
+   "bytes": 5494,
+   "nl": 104,
+   "trailing": true
+  },
+  "log_prefix_preserved": true,
+  "log_bytes_appended": 1018,
+  "log_lines_appended": 18,
+  "manifest_path": "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/MANIFEST-sha256",
+  "manifest_blob_sha1_at_created": "b28527515f5ea4bb7f777bf6ea0445f207b2c28d",
+  "manifest_blob_sha1_at_head": "b28527515f5ea4bb7f777bf6ea0445f207b2c28d",
+  "manifest_entries": {
+   "README.md": "1e565bcce73472cd8aaf68eaf87e3712efc4da8b1251ee5d74c25a640aac7a3c",
+   "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/scripts/closeout-window-structural-audit-10-one-hundred-fiftieth-host.py": "59f1e10df9278fd8342e62d2fe821fc738e1e3df374871df955cfad577142814",
+   "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/output/window-audit-data-150-kit2.json": "0f7bac57651f2a0289d5f19e9d7a8e97842513486c2f32697a8a002acc0cbcd8"
+  },
+  "manifest_pins_complete_driver_already_at_created": true,
+  "historical_manifest_mismatch_at_created": true,
+  "truncated_driver_syntactically_valid": true,
+  "truncated_driver_cut_location": "inside a comment line within the anomaly_ok function body; main() and the __main__ entry point are absent from the truncated blob",
+  "other_payload_blobs_unchanged": {
+   "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/README.md": "c4571872d0c14da6ed60c1040fe6d1e07a64bb79",
+   "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/output/structural-audit.txt": "7637c02eaa97a61e222ff4353ac68964e597f75c",
+   "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/output/window-audit-data-150-kit2.json": "1403f6b59ef77c418c824d699bba639d6d156b0a",
+   "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/MANIFEST-sha256": "b28527515f5ea4bb7f777bf6ea0445f207b2c28d"
+  }
+ },
+ "blob_pins_at_head": [
+  {
+   "path": "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/README.md",
+   "api_blob_sha1": "c4571872d0c14da6ed60c1040fe6d1e07a64bb79",
+   "local_git_blob_sha1": "c4571872d0c14da6ed60c1040fe6d1e07a64bb79",
+   "first_text": "# n11 150th host kit 2: structural closeout chain audit of"
+  },
+  {
+   "path": "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/MANIFEST-sha256",
+   "api_blob_sha1": "b28527515f5ea4bb7f777bf6ea0445f207b2c28d",
+   "local_git_blob_sha1": "b28527515f5ea4bb7f777bf6ea0445f207b2c28d",
+   "first_text": "1e565bcce73472cd8aaf68eaf87e3712efc4da8b1251ee5d74c25a640aac7a3c"
+  },
+  {
+   "path": "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/scripts/closeout-window-structural-audit-10-one-hundred-fiftieth-host.py",
+   "api_blob_sha1": "d79d801d83cbc948f4b8f041bde3e1b5ba59bc30",
+   "local_git_blob_sha1": "d79d801d83cbc948f4b8f041bde3e1b5ba59bc30",
+   "first_text": "\"\"\"Structural closeout chain audit of the window (3db2b139, 63976e47]"
+  },
+  {
+   "path": "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/output/structural-audit.txt",
+   "api_blob_sha1": "7637c02eaa97a61e222ff4353ac68964e597f75c",
+   "local_git_blob_sha1": "7637c02eaa97a61e222ff4353ac68964e597f75c",
+   "first_text": "n11 150th host kit 2: structural closeout chain audit of"
+  },
+  {
+   "path": "research/experiments/n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host/output/window-audit-data-150-kit2.json",
+   "api_blob_sha1": "1403f6b59ef77c418c824d699bba639d6d156b0a",
+   "local_git_blob_sha1": "1403f6b59ef77c418c824d699bba639d6d156b0a",
+   "first_text": "{\n \"collected_at_utc\": \"2026-12-06\","
+  },
+  {
+   "path": "research/log/2026-12-06-n11-closeout-window-structural-audit-10-one-hundred-fiftieth-host.md",
+   "api_blob_sha1": "209f2aeadf85cf323c3677a4ff24b76ed562de47",
+   "local_git_blob_sha1": "209f2aeadf85cf323c3677a4ff24b76ed562de47",
+   "first_text": "# n11 session log: 150th host kit 2 - structural closeout chain audit"
+  }
+ ],
+ "kit2_dataset_sha256_at_head": "0f7bac57651f2a0289d5f19e9d7a8e97842513486c2f32697a8a002acc0cbcd8",
+ "main_head_at_collection": "337bffb87f474a502573844c4ae2ec8107ee5f0b"
+}
