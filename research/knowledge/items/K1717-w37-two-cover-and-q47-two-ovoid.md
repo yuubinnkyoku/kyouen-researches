@@ -40,10 +40,16 @@ artifacts:
 - path: research/experiments/w3q-both-sides-spectrum-20261206/output/audit_two_cover.json
   role: data
   note: "独立監査の結果。witness_size 100、point_histogram {2:400}、complement_histogram {6:400}、all_chosen_are_isotropic_lines true、H = {vertices 100, degree [8], triangles 0, bipartite false}"
+- path: research/experiments/w3q-both-sides-spectrum-20261206/output/spectrum_q7_point_m3.json
+  role: data
+  note: "点側 m=3 (Q9.1) の 2400 秒走行。status timeout、witness なし。負の校正 (直線側 m=3 も timeout) があるので存在の否定ではない"
+- path: research/experiments/w3q-both-sides-spectrum-20261206/output/spectrum_q7_line_m3.json
+  role: data
+  note: "負の校正。直線側 m=3 を 900 秒回して timeout。この cell は K1692 が 150 本の 3-cover を構成して存在が確定しているので、timeout が存在の否定にならないことの実例"
 - path: research/experiments/w3q-both-sides-spectrum-20261206/README.md
   role: data
   note: "実験の一次記録。両側スペクトル表、検証したこと・していないこと、H と共点補題のメモ"
-scope: "q=7 の直線側（= 双対により Q(4,7) の点側）の m=2 と m=6 だけを対象にする。**Q9.1（W(3,7) の点側 m=3）については何も主張しない。**点側 m=3,5 は 2400 秒の MIP でも解けず未決のまま。双対辞書 m-cover of W(3,q) = m-ovoid of Q(4,q) は古典的であり本項の新規性ではない。BLT Table 1 の原文との照合、および 2009 年以降に同表が更新されたかは offline では確認できない。2-cover の個数・分類・Singer 不変でないことの直接確認（K1708 の 0 からの帰結としてのみ述べる）は行っていない。"
+scope: "q=7 の直線側（= 双対により Q(4,7) の点側）の m=2 と m=6 だけを対象にする。**Q9.1（W(3,7) の点側 m=3）については何も主張しない。**点側 m=3,5 は 2400 秒の MIP でも解けず未決のまま。さらに**同じ実装は直線側 m=3 でも 900 秒で解けない**（K1692 が 3-cover の存在を証明している cell で timeout する）ので、q=7 の timeout は存在について何の情報も持たない。双対辞書 m-cover of W(3,q) = m-ovoid of Q(4,q) は古典的であり本項の新規性ではない。BLT Table 1 の原文との照合、および 2009 年以降に同表が更新されたかは offline では確認できない。2-cover の個数・分類・Singer 不変でないことの直接確認（K1708 の 0 からの帰結としてのみ述べる）は行っていない。"
 evidence: |
   **(1) 探索**: `N x = 2·1, x ∈ {0,1}^400`（N は 400 直線 × 400 点の接続行列、
       x は直線添字）を HiGHS で解いた。対称性破り `x[0] = 1` は、変換群の直線への
@@ -64,7 +70,14 @@ evidence: |
       記録した BLT Table 1 の q=7 行は既知 `{1,3,4,5,7}`・未決 `{2,6}` だったので、
       未決 2 値がどちらも実現し、`m = 0..8` の全値が揃う。
 
-  **(5) H の構造**: Y を頂点、点を辺とする導出グラフ H は 100 頂点・400 辺・
+  **(5) 負の校正**: 同じ実装・同じ q=7 の幾何で、直線側 m=3 を 900 秒回すと
+      `timeout`（`output/spectrum_q7_line_m3.json`）。しかし直線側 m=3 は K1692 が
+      150 本の 3-cover を明示構成して存在を確定している cell である。つまり
+      **存在が既知の cell でも timeout する**ので、点側 m=3 の 2400 秒 timeout は
+      「解が無い」ことの証拠にはならない。この校正は m=2 で 256 秒かかったこと
+      とも整合する（m が増えると難しくなる）。
+
+  **(6) H の構造**: Y を頂点、点を辺とする導出グラフ H は 100 頂点・400 辺・
       8-正則・単純・三角形 0・**非二部**（監査で assert）。H が二部であることは
       Y が互いに素な 2 本の spread の和であることと同値なので、この 2-cover は
       spread の合併では作れない。素数 q で 2 本の互いに素な spread が取れない
@@ -92,6 +105,10 @@ m 本が通る直線集合）を `N x = m·1, x ∈ {0,1}^400` の整数計画�
 
 対象は `W(3,7)` の**直線側** m=2,6 であって、**点側 m=3（Q9.1）ではない**。Q9.1 に
 ついては何も主張しない。点側 m=3,5 は同じ実装で 2400 秒かけても解けず、本項の
-時点で未決である。双対辞書は古典的で新規性は無い。BLT Table 1 の q=7 の未決が
+時点で未決である。しかも同じ実装は直線側 m=3 でも 900 秒で解けない。直線側 m=3 は
+K1692 が 150 本の 3-cover を構成して**存在が確定している** cell なので、この timeout
+は「解が無い」ことの証拠にならず、点側 m=3 の timeout も同じく何も言わない。
+つまりこの整数計画は q=7 の m=3 を判定する道具になっていない。双対辞書は古典的で
+新規性は無い。BLT Table 1 の q=7 の未決が
 2009 年以降に埋められていないかは offline では確認できないので、「文献の未決を
 解いた」ではなく「本項の辞書と構成により `Q(4,7)` の m=2,6 が存在する」と述べる。

@@ -34,6 +34,9 @@ artifacts:
 - path: research/experiments/w3q-both-sides-spectrum-20261206/spectrum_mip.py
   role: solver
   note: "本体。q を引数に取り、F_q の交代形式から W(3,q) を構成して GQ(q,q) を assert し、transvection 群の軌道が点でも直線でも n/n であることを確認してから x[0]=1 の対称性破りを使う。点側は N（行=直線）、直線側は Nᵀ（行=点）に対して Nx = m·1, x∈{0,1}^n を HiGHS で解く。feasible なら witness を座標から再検証して histogram が {m:n} になることを assert"
+- path: research/experiments/w3q-both-sides-spectrum-20261206/output/spectrum_q2.json
+  role: data
+  note: "q=2 の対照。点側 m=1,2 と直線側 m=1,2 がすべて optimal で 5/10 点・5/10 本。W(3,2) ≅ Q(4,2) の自己双対性から両側一致が必須で、実装の対照になる。n=15"
 - path: research/experiments/w3q-both-sides-spectrum-20261206/output/spectrum_q3.json
   role: data
   note: "q=3。点側 m=1 infeasible・m=2 optimal（20 点）・m=3 infeasible、直線側 m=1 optimal（10 本）・m=2 optimal（20 本）・m=3 optimal（30 本）。n=40"
