@@ -1,0 +1,217 @@
+{
+ "collected_by": "148th host, live connector re-collection",
+ "collected_date": "2026-12-06",
+ "main_head_at_collection": "c2ffea745cd0889390fb0db17582cbdce17d1e01",
+ "note": "Recursive directory listings via connector get_file_contents; sha is the git blob sha1 reported by the API; sizes are bytes. The 139th kit tree equals the tree collected at session start (all 33 blob sha1s identical), confirming the kit dir is unchanged since the 147th host repair commit 105e91b0.",
+ "kit_147th_kit2_dir": "research/experiments/n11-139th-kit1-second-host-verification-one-hundred-forty-seventh-host",
+ "kit_147th_kit2_tree": [
+  {
+   "path": "MANIFEST-sha256",
+   "blob_sha1": "ff3d4cf16df65ee4a74e4227e4172eaa68934042",
+   "size": 595
+  },
+  {
+   "path": "README.md",
+   "blob_sha1": "1448a48df7870ed9b3a4b539a94e1a1c81d38771",
+   "size": 8420
+  },
+  {
+   "path": "output/pre-repair-main-only-run.txt",
+   "blob_sha1": "d39778630d95b8d995a35d438683b8419982fbc9",
+   "size": 3402
+  },
+  {
+   "path": "output/provisioned-run.txt",
+   "blob_sha1": "bc9b5cf1963a894063abff37a1ba9dad504492c4",
+   "size": 3386
+  },
+  {
+   "path": "output/repaired-run.txt",
+   "blob_sha1": "955370ac956f3bee1b58f0125b57c532edf7d147",
+   "size": 3355
+  },
+  {
+   "path": "output/second-host-verification.txt",
+   "blob_sha1": "45422e2b772d91af77cfba55ba95da8969c2d40c",
+   "size": 2677
+  },
+  {
+   "path": "output/tamper-control-run.txt",
+   "blob_sha1": "28f7a24beb08229fd3846993072d291e4e1f711b",
+   "size": 3557
+  },
+  {
+   "path": "scripts/verify-139th-kit1-second-host-one-hundred-forty-seventh-host.py",
+   "blob_sha1": "d86f2995059d5183611f810ee491d08eb89ce7ee",
+   "size": 16063
+  }
+ ],
+ "kit_139th_dir": "research/experiments/n11-w3q-spectrum-second-host-one-hundred-thirty-ninth-host",
+ "kit_139th_tree": [
+  {
+   "path": "MANIFEST-sha256",
+   "blob_sha1": "9241f77c482c508aec0f5c2443bcee54b6866096",
+   "size": 3114
+  },
+  {
+   "path": "README.md",
+   "blob_sha1": "32395add23f77364a1a82e97e742ba92107c8f3e",
+   "size": 6144
+  },
+  {
+   "path": "output/published/audit_two_cover.json",
+   "blob_sha1": "8fc8fc482894199b017efbf7c4d362e8c0566898",
+   "size": 291
+  },
+  {
+   "path": "output/published/objects_and_structure.json",
+   "blob_sha1": "1fcaadaabcc5e87b61a5537d1b907ff99b3febbc",
+   "size": 24601
+  },
+  {
+   "path": "output/published/q7_line_m2.log",
+   "blob_sha1": "22b385831f227838652a1c66e8462d2ce3121f08",
+   "size": 184
+  },
+  {
+   "path": "output/published/q7_point_m3.log",
+   "blob_sha1": "40444e8ef48b669bc72acf3d2af2bc44d302c608",
+   "size": 113
+  },
+  {
+   "path": "output/published/spectrum_q3.json",
+   "blob_sha1": "eb0d21124a74db951883beeacce8f1b71d76c984",
+   "size": 2508
+  },
+  {
+   "path": "output/published/spectrum_q5.json",
+   "blob_sha1": "c7c439b80fcc449d1a8e77587dc9c8e164bcf600",
+   "size": 8297
+  },
+  {
+   "path": "output/published/spectrum_q7_line_m2.json",
+   "blob_sha1": "4cb77d8b450787088e54897bbdbe88c31ed97d5b",
+   "size": 1408
+  },
+  {
+   "path": "output/published/split_cover_q7.json",
+   "blob_sha1": "71429f43e554366e6eea8612725e6cdf30ce4412",
+   "size": 44
+  },
+  {
+   "path": "output/rerun/analyse.log",
+   "blob_sha1": "6f0735b8ea7a852a8e3d297b4d2a4001489bc7dc",
+   "size": 474
+  },
+  {
+   "path": "output/rerun/audit_new_witness.log",
+   "blob_sha1": "bf555940e88a28bb2a16e8e1f7b97beaf48e1017",
+   "size": 449
+  },
+  {
+   "path": "output/rerun/audit_published_witness.log",
+   "blob_sha1": "bf555940e88a28bb2a16e8e1f7b97beaf48e1017",
+   "size": 449
+  },
+  {
+   "path": "output/rerun/audit_two_cover_new.json",
+   "blob_sha1": "8fc8fc482894199b017efbf7c4d362e8c0566898",
+   "size": 291
+  },
+  {
+   "path": "output/rerun/objects_and_structure_rerun.json",
+   "blob_sha1": "5ba2d2b9d971dd96b84ecec3ae6a87525e3a9905",
+   "size": 24601
+  },
+  {
+   "path": "output/rerun/q2.log",
+   "blob_sha1": "9ec264ae52c6e12a09cdda5f028af685cdce627f",
+   "size": 384
+  },
+  {
+   "path": "output/rerun/q3.log",
+   "blob_sha1": "c221c90c648ea4fb61f39a0fe677060d081b704b",
+   "size": 535
+  },
+  {
+   "path": "output/rerun/q5.log",
+   "blob_sha1": "75c5867ff634e8b5b0cf9831c1c090cbcb6d15b4",
+   "size": 822
+  },
+  {
+   "path": "output/rerun/q7_line_m2.log",
+   "blob_sha1": "ee6b0bb8be74c94e57af5c65a5ea6cd484cca710",
+   "size": 185
+  },
+  {
+   "path": "output/rerun/q7_line_m2_nosym.log",
+   "blob_sha1": "ec6b9e2ae727f56bef9f6001120d40fdb08d4622",
+   "size": 184
+  },
+  {
+   "path": "output/rerun/selftests.log",
+   "blob_sha1": "6f696950426f4d142a7fd607138d052ad7cfa306",
+   "size": 666
+  },
+  {
+   "path": "output/rerun/spectrum_q2.json",
+   "blob_sha1": "ea05c4ccfb3ecb2fa31b7c00f041af4062178bb9",
+   "size": 1642
+  },
+  {
+   "path": "output/rerun/spectrum_q3.json",
+   "blob_sha1": "8b8ecec48539630fd243cdb45c2f205239028bd2",
+   "size": 2508
+  },
+  {
+   "path": "output/rerun/spectrum_q5.json",
+   "blob_sha1": "64e9b61b47cdf17ea7f06fd4ff57807235cba5ef",
+   "size": 8284
+  },
+  {
+   "path": "output/rerun/spectrum_q7_line_m2.json",
+   "blob_sha1": "e59e06ff49cc2773b1a7fab94b351a0a242f24fd",
+   "size": 458
+  },
+  {
+   "path": "output/rerun/spectrum_q7_line_m2_nosym.json",
+   "blob_sha1": "cb8383cf6014fa695f24044c20306bcffce0d6fe",
+   "size": 1403
+  },
+  {
+   "path": "output/second-host-verification.txt",
+   "blob_sha1": "c54f7d22ff3228a3ac873a232ac7728a6ae1ff9a",
+   "size": 3355
+  },
+  {
+   "path": "scripts/published/analyse.py",
+   "blob_sha1": "c32c0bb6cb343a86a39a1dd55e09ad43261662c6",
+   "size": 6185
+  },
+  {
+   "path": "scripts/published/audit_two_cover.py",
+   "blob_sha1": "d071fe2366ade21d1a2b26db27f634199eed8bbf",
+   "size": 5967
+  },
+  {
+   "path": "scripts/published/output/objects_and_structure.json",
+   "blob_sha1": "5ba2d2b9d971dd96b84ecec3ae6a87525e3a9905",
+   "size": 24601
+  },
+  {
+   "path": "scripts/published/spectrum_mip.py",
+   "blob_sha1": "8b7ca9bdcf0e4532f576beb1d2b5b646745ab8db",
+   "size": 9307
+  },
+  {
+   "path": "scripts/published/split_cover.py",
+   "blob_sha1": "b3248fb6f721feea639b714d59f304400cfb29bb",
+   "size": 5195
+  },
+  {
+   "path": "scripts/verify-w3q-spectrum-second-host-one-hundred-thirty-ninth-host.py",
+   "blob_sha1": "2301e5866e41874e8c106278926b66f86c0acd2c",
+   "size": 15234
+  }
+ ]
+}
