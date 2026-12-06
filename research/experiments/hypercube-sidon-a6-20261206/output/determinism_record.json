@@ -1,0 +1,69 @@
+{
+ "purpose": "determinism and cross-run agreement records for the a(6)=15 determination",
+ "entries": [
+  {
+   "pair": [
+    "dec16_bb3_w3",
+    "dec16_bb3_w3_rerun"
+   ],
+   "identical_modulo_elapsed_s": true,
+   "elapsed_s_original": 5.6,
+   "elapsed_s_rerun": 5.3
+  },
+  {
+   "pair": [
+    "dec16_bb3_w4",
+    "dec16_bb3_w4_rerun"
+   ],
+   "identical_modulo_elapsed_s": true,
+   "elapsed_s_original": 0,
+   "elapsed_s_rerun": 0
+  },
+  {
+   "pair": [
+    "twohalf_dec16",
+    "twohalf_dec16_rerun"
+   ],
+   "identical_modulo_elapsed_s": true,
+   "elapsed_s_original": 34.5,
+   "elapsed_s_rerun": 34.6
+  },
+  {
+   "check": "w1 per-rep node counts across 2 independent runs",
+   "agree": true,
+   "reps": 10
+  },
+  {
+   "check": "w2 first per-rep node counts across 2 independent runs",
+   "agree": true,
+   "reps_compared": 5
+  }
+ ],
+ "grand_total_dec16_nodes": 82734809,
+ "dec16_branch_nodes": {
+  "w1": 41709326,
+  "w2": 39617401,
+  "w3": 1407885,
+  "w4": 195,
+  "w5": 2,
+  "w6": 0
+ },
+ "twohalf_dec16": {
+  "bCanonicalTotal": 11312,
+  "processed": 11312,
+  "totalNodes": 182845523,
+  "contradiction": null,
+  "admitted_by_b": {
+   "b4": 0,
+   "b5": 0,
+   "b6": 0,
+   "b7": 0,
+   "b8": 0,
+   "b9": 0,
+   "b10": 0,
+   "b11": 0,
+   "b12": 0
+  }
+ },
+ "ALL_PASS": true
+}
