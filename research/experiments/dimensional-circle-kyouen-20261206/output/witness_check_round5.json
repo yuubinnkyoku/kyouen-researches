@@ -1,0 +1,209 @@
+{
+ "verifier": "scripts/witness_check.py (Fraction-exact 4-point concyclicity/collinearity, catalog-free)",
+ "round": "dimensional-circle-kyouen round5 (fast lane)",
+ "verified_at_head": "34e08bb7ead3917e6df92fa4d096d84af857ac4c",
+ "note": "Cross-verification of parallel-run (round4b) witnesses published on main, plus this round's own witnesses and two negative controls. Negative controls must have safe=false.",
+ "results": [
+  {
+   "file": "output/greedy_2_3_9.json",
+   "box": [
+    2,
+    3,
+    9
+   ],
+   "size": 16,
+   "distinct": 16,
+   "quads_checked": 1820,
+   "forbidden_quads": 0,
+   "safe": true,
+   "repo_path": "output/greedy_2_3_9.json",
+   "provenance": [
+    "main@34e08bb7",
+    "parallel-run round4b witness, cross-verified here"
+   ]
+  },
+  {
+   "file": "output/greedy_2_3_10.json",
+   "box": [
+    2,
+    3,
+    10
+   ],
+   "size": 17,
+   "distinct": 17,
+   "quads_checked": 2380,
+   "forbidden_quads": 0,
+   "safe": true,
+   "repo_path": "output/greedy_2_3_10.json",
+   "provenance": [
+    "main@34e08bb7",
+    "parallel-run round4b witness, cross-verified here"
+   ]
+  },
+  {
+   "file": "output/greedy_2_3_11.json",
+   "box": [
+    2,
+    3,
+    11
+   ],
+   "size": 18,
+   "distinct": 18,
+   "quads_checked": 3060,
+   "forbidden_quads": 0,
+   "safe": true,
+   "repo_path": "output/greedy_2_3_11.json",
+   "provenance": [
+    "main@34e08bb7",
+    "parallel-run round4b witness, cross-verified here"
+   ]
+  },
+  {
+   "file": "output/greedy_2_3_12.json",
+   "box": [
+    2,
+    3,
+    12
+   ],
+   "size": 18,
+   "distinct": 18,
+   "quads_checked": 3060,
+   "forbidden_quads": 0,
+   "safe": true,
+   "repo_path": "output/greedy_2_3_12.json",
+   "provenance": [
+    "main@34e08bb7",
+    "parallel-run round4b witness, cross-verified here"
+   ]
+  },
+  {
+   "file": "output/greedy_2_4_6.json",
+   "box": [
+    2,
+    4,
+    6
+   ],
+   "size": 16,
+   "distinct": 16,
+   "quads_checked": 1820,
+   "forbidden_quads": 0,
+   "safe": true,
+   "repo_path": "output/greedy_2_4_6.json",
+   "provenance": [
+    "main@34e08bb7",
+    "parallel-run round4b witness, cross-verified here"
+   ]
+  },
+  {
+   "file": "output/seed_2_4_5.json",
+   "box": [
+    2,
+    4,
+    5
+   ],
+   "size": 14,
+   "distinct": 14,
+   "quads_checked": 1001,
+   "forbidden_quads": 0,
+   "safe": true,
+   "repo_path": "output/seed_2_4_5.json",
+   "provenance": [
+    "main@34e08bb7",
+    "parallel-run round4b witness, cross-verified here"
+   ]
+  },
+  {
+   "file": "output/cap_2_4_5.json",
+   "box": [
+    2,
+    4,
+    5
+   ],
+   "size": 14,
+   "distinct": 14,
+   "quads_checked": 1001,
+   "forbidden_quads": 0,
+   "safe": true,
+   "repo_path": "output/cap_2_4_5.json",
+   "provenance": [
+    "main@34e08bb7",
+    "parallel-run round4b capacity witness (2,4,5)=14, cross-verified here"
+   ]
+  },
+  {
+   "file": "output/pairwitness_2_3_11.json",
+   "box": [
+    2,
+    3,
+    11
+   ],
+   "size": 18,
+   "distinct": 18,
+   "quads_checked": 3060,
+   "forbidden_quads": 0,
+   "safe": true,
+   "repo_path": "output/pairwitness_2_3_11.json",
+   "provenance": [
+    "this round",
+    "pairing-method 18-point witness for (2,3,11)"
+   ]
+  },
+  {
+   "file": "output/seed_3_3_8.json",
+   "box": [
+    3,
+    3,
+    8
+   ],
+   "size": 19,
+   "distinct": 19,
+   "quads_checked": 3876,
+   "forbidden_quads": 0,
+   "safe": true,
+   "repo_path": "output/seed_3_3_8.json",
+   "provenance": [
+    "this round",
+    "greedy 19-point witness for (3,3,8) lower bound"
+   ]
+  },
+  {
+   "file": null,
+   "box": [
+    2,
+    3,
+    9
+   ],
+   "size": 4,
+   "distinct": 4,
+   "quads_checked": 1,
+   "forbidden_quads": 1,
+   "safe": false,
+   "repo_path": null,
+   "provenance": [
+    "this round",
+    "negative control: 4 concyclic points, must be unsafe"
+   ]
+  },
+  {
+   "file": null,
+   "box": [
+    2,
+    3,
+    9
+   ],
+   "size": 4,
+   "distinct": 4,
+   "quads_checked": 1,
+   "forbidden_quads": 1,
+   "safe": false,
+   "repo_path": null,
+   "provenance": [
+    "this round",
+    "negative control: 4 collinear points, must be unsafe"
+   ]
+  }
+ ],
+ "negative_controls_fail_as_expected": true,
+ "all_witnesses_safe": true,
+ "overall": "PASS"
+}
