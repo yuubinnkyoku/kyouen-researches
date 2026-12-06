@@ -1,0 +1,372 @@
+{
+ "lemma": "cross-row pair-sum (2D, general a x m): concyclic <=> pair sums equal",
+ "L1_boxes": [
+  {
+   "a": 2,
+   "m": 5,
+   "subsets": 10,
+   "collinear_triples": 0,
+   "viol_concyclic_sums_differ": 0,
+   "viol_sums_equal_not_concyclic": 0
+  },
+  {
+   "a": 2,
+   "m": 6,
+   "subsets": 15,
+   "collinear_triples": 0,
+   "viol_concyclic_sums_differ": 0,
+   "viol_sums_equal_not_concyclic": 0
+  },
+  {
+   "a": 2,
+   "m": 8,
+   "subsets": 28,
+   "collinear_triples": 0,
+   "viol_concyclic_sums_differ": 0,
+   "viol_sums_equal_not_concyclic": 0
+  },
+  {
+   "a": 3,
+   "m": 4,
+   "subsets": 54,
+   "collinear_triples": 0,
+   "viol_concyclic_sums_differ": 0,
+   "viol_sums_equal_not_concyclic": 0
+  },
+  {
+   "a": 3,
+   "m": 5,
+   "subsets": 90,
+   "collinear_triples": 0,
+   "viol_concyclic_sums_differ": 0,
+   "viol_sums_equal_not_concyclic": 0
+  },
+  {
+   "a": 3,
+   "m": 6,
+   "subsets": 135,
+   "collinear_triples": 0,
+   "viol_concyclic_sums_differ": 0,
+   "viol_sums_equal_not_concyclic": 0
+  },
+  {
+   "a": 3,
+   "m": 7,
+   "subsets": 189,
+   "collinear_triples": 0,
+   "viol_concyclic_sums_differ": 0,
+   "viol_sums_equal_not_concyclic": 0
+  },
+  {
+   "a": 3,
+   "m": 9,
+   "subsets": 324,
+   "collinear_triples": 0,
+   "viol_concyclic_sums_differ": 0,
+   "viol_sums_equal_not_concyclic": 0
+  },
+  {
+   "a": 4,
+   "m": 5,
+   "subsets": 360,
+   "collinear_triples": 0,
+   "viol_concyclic_sums_differ": 0,
+   "viol_sums_equal_not_concyclic": 0
+  },
+  {
+   "a": 4,
+   "m": 6,
+   "subsets": 540,
+   "collinear_triples": 0,
+   "viol_concyclic_sums_differ": 0,
+   "viol_sums_equal_not_concyclic": 0
+  },
+  {
+   "a": 4,
+   "m": 7,
+   "subsets": 756,
+   "collinear_triples": 0,
+   "viol_concyclic_sums_differ": 0,
+   "viol_sums_equal_not_concyclic": 0
+  },
+  {
+   "a": 4,
+   "m": 8,
+   "subsets": 1008,
+   "collinear_triples": 0,
+   "viol_concyclic_sums_differ": 0,
+   "viol_sums_equal_not_concyclic": 0
+  },
+  {
+   "a": 5,
+   "m": 7,
+   "subsets": 2100,
+   "collinear_triples": 0,
+   "viol_concyclic_sums_differ": 0,
+   "viol_sums_equal_not_concyclic": 0
+  },
+  {
+   "a": 5,
+   "m": 8,
+   "subsets": 2800,
+   "collinear_triples": 0,
+   "viol_concyclic_sums_differ": 0,
+   "viol_sums_equal_not_concyclic": 0
+  }
+ ],
+ "L1_pass": true,
+ "L2_witnesses": [
+  {
+   "file": "output/k2d_3x9.json",
+   "box": [
+    3,
+    9
+   ],
+   "size": 9,
+   "max_row": 3,
+   "rows_gt3": 0,
+   "sum2_collisions": 0,
+   "budget_used": 3
+  },
+  {
+   "file": "output/k2d_3x10.json",
+   "box": [
+    3,
+    10
+   ],
+   "size": 9,
+   "max_row": 3,
+   "rows_gt3": 0,
+   "sum2_collisions": 0,
+   "budget_used": 3
+  },
+  {
+   "file": "output/k2d_5x7.json",
+   "box": [
+    5,
+    7
+   ],
+   "size": 11,
+   "max_row": 3,
+   "rows_gt3": 0,
+   "sum2_collisions": 0,
+   "budget_used": 5
+  },
+  {
+   "file": "output/k2d_5x8.json",
+   "box": [
+    5,
+    8
+   ],
+   "size": 12,
+   "max_row": 3,
+   "rows_gt3": 0,
+   "sum2_collisions": 0,
+   "budget_used": 6
+  }
+ ],
+ "L2_pass": true,
+ "L3_budget_vs_exact": [
+  {
+   "a": 2,
+   "m": 2,
+   "exact": 3,
+   "budget_bound": 3,
+   "ok": true,
+   "tight": true
+  },
+  {
+   "a": 2,
+   "m": 3,
+   "exact": 4,
+   "budget_bound": 4,
+   "ok": true,
+   "tight": true
+  },
+  {
+   "a": 2,
+   "m": 4,
+   "exact": 5,
+   "budget_bound": 5,
+   "ok": true,
+   "tight": true
+  },
+  {
+   "a": 2,
+   "m": 5,
+   "exact": 6,
+   "budget_bound": 6,
+   "ok": true,
+   "tight": true
+  },
+  {
+   "a": 2,
+   "m": 12,
+   "exact": 6,
+   "budget_bound": 6,
+   "ok": true,
+   "tight": true
+  },
+  {
+   "a": 3,
+   "m": 4,
+   "exact": 6,
+   "budget_bound": 7,
+   "ok": true,
+   "tight": false
+  },
+  {
+   "a": 3,
+   "m": 5,
+   "exact": 7,
+   "budget_bound": 8,
+   "ok": true,
+   "tight": false
+  },
+  {
+   "a": 3,
+   "m": 6,
+   "exact": 8,
+   "budget_bound": 9,
+   "ok": true,
+   "tight": false
+  },
+  {
+   "a": 3,
+   "m": 7,
+   "exact": 9,
+   "budget_bound": 9,
+   "ok": true,
+   "tight": true
+  },
+  {
+   "a": 3,
+   "m": 9,
+   "exact": 9,
+   "budget_bound": 9,
+   "ok": true,
+   "tight": true
+  },
+  {
+   "a": 3,
+   "m": 10,
+   "exact": 9,
+   "budget_bound": 9,
+   "ok": true,
+   "tight": true
+  },
+  {
+   "a": 4,
+   "m": 5,
+   "exact": 9,
+   "budget_bound": 9,
+   "ok": true,
+   "tight": true
+  },
+  {
+   "a": 4,
+   "m": 6,
+   "exact": 9,
+   "budget_bound": 10,
+   "ok": true,
+   "tight": false
+  },
+  {
+   "a": 4,
+   "m": 7,
+   "exact": 10,
+   "budget_bound": 11,
+   "ok": true,
+   "tight": false
+  },
+  {
+   "a": 4,
+   "m": 8,
+   "exact": 11,
+   "budget_bound": 12,
+   "ok": true,
+   "tight": false
+  },
+  {
+   "a": 4,
+   "m": 9,
+   "exact": 12,
+   "budget_bound": 12,
+   "ok": true,
+   "tight": true
+  },
+  {
+   "a": 5,
+   "m": 7,
+   "exact": 11,
+   "budget_bound": 13,
+   "ok": true,
+   "tight": false
+  },
+  {
+   "a": 5,
+   "m": 8,
+   "exact": 12,
+   "budget_bound": 14,
+   "ok": true,
+   "tight": false
+  },
+  {
+   "a": 5,
+   "m": 9,
+   "exact": 13,
+   "budget_bound": 15,
+   "ok": true,
+   "tight": false
+  },
+  {
+   "a": 5,
+   "m": 10,
+   "exact": 14,
+   "budget_bound": 15,
+   "ok": true,
+   "tight": false
+  },
+  {
+   "a": 4,
+   "m": 4,
+   "exact": 7,
+   "budget_bound": 8,
+   "ok": true,
+   "tight": false
+  },
+  {
+   "a": 5,
+   "m": 5,
+   "exact": 9,
+   "budget_bound": 11,
+   "ok": true,
+   "tight": false
+  },
+  {
+   "a": 5,
+   "m": 6,
+   "exact": 10,
+   "budget_bound": 12,
+   "ok": true,
+   "tight": false
+  },
+  {
+   "a": 6,
+   "m": 6,
+   "exact": 11,
+   "budget_bound": 13,
+   "ok": true,
+   "tight": false
+  },
+  {
+   "a": 6,
+   "m": 7,
+   "exact": 13,
+   "budget_bound": 14,
+   "ok": true,
+   "tight": false
+  }
+ ],
+ "L3_pass": true
+}
