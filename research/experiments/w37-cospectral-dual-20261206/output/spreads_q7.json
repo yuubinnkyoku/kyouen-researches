@@ -1,0 +1,180 @@
+{
+ "geometry": {
+  "both_srg_ok": true,
+  "dual_point_graph_degree": [
+   56
+  ],
+  "dual_point_graph_degree_ok": true,
+  "expected_lines": 400,
+  "expected_points": 400,
+  "incidences": 3200,
+  "incidences_ok": true,
+  "line_sizes": [
+   8
+  ],
+  "line_sizes_ok": true,
+  "lines": 400,
+  "lines_isotropic_ok": true,
+  "lines_maximal_ok": true,
+  "lines_ok": true,
+  "lines_per_point": [
+   8
+  ],
+  "lines_per_point_ok": true,
+  "nonmaximal_lines_sampled": 0,
+  "nonorthogonal_pairs_on_lines": 0,
+  "orthogonal_pairs_off_lines": 0,
+  "perpendicular_is_collinear_ok": true,
+  "points": 400,
+  "points_ok": true,
+  "points_on_xperp": 57,
+  "points_on_xperp_ok": true,
+  "srg_local": {
+   "Q": {
+    "degree": [
+     56
+    ],
+    "lambda": [
+     6
+    ],
+    "mu": [
+     8
+    ],
+    "n": 400,
+    "ok": true
+   },
+   "W": {
+    "degree": [
+     56
+    ],
+    "lambda": [
+     6
+    ],
+    "mu": [
+     8
+    ],
+    "n": 400,
+    "ok": true
+   }
+  }
+ },
+ "search_log": [
+  {
+   "nodes": 90886,
+   "ok": false,
+   "spreads": 1,
+   "try": 0
+  },
+  {
+   "nodes": 87431,
+   "ok": false,
+   "spreads": 1,
+   "try": 1
+  },
+  {
+   "nodes": 89155,
+   "ok": false,
+   "spreads": 1,
+   "try": 2
+  },
+  {
+   "nodes": 88840,
+   "ok": false,
+   "spreads": 1,
+   "try": 3
+  },
+  {
+   "nodes": 93782,
+   "ok": false,
+   "spreads": 1,
+   "try": 4
+  },
+  {
+   "nodes": 93916,
+   "ok": false,
+   "spreads": 1,
+   "try": 5
+  },
+  {
+   "nodes": 89758,
+   "ok": false,
+   "spreads": 1,
+   "try": 6
+  },
+  {
+   "nodes": 88794,
+   "ok": false,
+   "spreads": 1,
+   "try": 7
+  }
+ ],
+ "spreads": [
+  [
+   4,
+   9,
+   23,
+   29,
+   38,
+   40,
+   50,
+   59,
+   66,
+   72,
+   79,
+   88,
+   95,
+   101,
+   111,
+   116,
+   126,
+   128,
+   141,
+   150,
+   159,
+   174,
+   179,
+   183,
+   192,
+   203,
+   210,
+   212,
+   220,
+   229,
+   235,
+   246,
+   253,
+   265,
+   280,
+   285,
+   289,
+   298,
+   304,
+   313,
+   316,
+   328,
+   331,
+   340,
+   352,
+   358,
+   369,
+   381,
+   392,
+   398
+  ]
+ ],
+ "tries": 40,
+ "verification": {
+  "distinct_lines": 50,
+  "each_spread_partitions_points": true,
+  "is_3_cover": false,
+  "line_disjointness_ok": true,
+  "n_spreads": 1,
+  "point_loads": [
+   1
+  ],
+  "sizes": [
+   50
+  ],
+  "total_lines": 50
+ }
+}
