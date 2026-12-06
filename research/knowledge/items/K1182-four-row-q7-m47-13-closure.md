@@ -114,3 +114,9 @@ K1722 の補正カタログ（クリップ7点円・m ≥ 69）に対し、本�
 に完全一致することを確認した。genfast3 の弦対抽象は 1点行（k=0 単点）を計上し
 盤外点を計上しない構造で、K1721 型の盤外根棄却バグを持たない。本項の closure 主張に変更なし。
 詳細: research/experiments/sat-census-clip-inclusion-audit-20261206/
+
+第二ホスト独立確認（142nd host・出版はアクセス障害回復後の翌セッション）:
+genfast3 (4,85,7) CNF が sat2.js CNF と byte-identical（md5 `2f78307d…`・
+本項の較正主張の独立再現）。sat2.js 掃引 CNF の records.jsonl pin 再生成一致
+（m=69/74/85）も同実験で確定。
+詳細: research/experiments/four-row-q7-sat2-clip-circles-impact-audit-20261206-one-hundred-forty-second-host/
