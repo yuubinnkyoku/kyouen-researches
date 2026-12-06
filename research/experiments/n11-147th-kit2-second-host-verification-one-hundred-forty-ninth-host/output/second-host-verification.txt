@@ -1,0 +1,32 @@
+n11 149th host: second-host verification of the 147th host kit 2
+(second-host verification of the 139th host kit 1,
+w3q-both-sides-spectrum-20261206, K1716/K1717, after the payload
+repair at 105e91b0)
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 own manifest covers exactly the payload files] PASS  2 entries
+[0.2 own manifest sha256 all match] PASS
+[1.1 147th kit 2 manifest has 6 entries] PASS  6 entries
+[1.2 every manifest file exists in the payload mirror] PASS  []
+[1.3 all payload sha256 match the manifest] PASS  []
+[1.4 all 8 git blob sha1 pins match main] PASS  []
+[1.5 published capture sha256 pin] PASS  7ccf3372185ee60c8a2408d83b09a0cc491809e0826b2c97458295de9ee67ae8
+[2.1 unchanged 147th kit 2 driver rc=0 (run 1)] PASS  rc=0
+[2.2 unchanged 147th kit 2 driver rc=0 (run 2)] PASS  rc=0
+[2.3 determinism (run 1 == run 2)] PASS
+[2.4 live run byte-identical with the publishing host's published capture] PASS  7ccf3372185ee60c8a2408d83b09a0cc491809e0826b2c97458295de9ee67ae8
+[2.5 live run reports ALL GATES PASS] PASS
+[3.T1 tampered 139th mirror rejected by the unchanged 147th driver (rc=1, gate 1.3 FAIL, summary reports FAILURES)] PASS  rc=1
+[3.T2 tampered 147th kit 2 manifest sha256 detected] PASS
+[3.T3 phantom manifest entry detected as missing file] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits reproducibility of a second-host verification kit and
+the W(3,q) incidence-counting and ILP-feasibility experiment it
+verifies; it performs no game-theoretic measurement and makes no
+claim about any verdict.
