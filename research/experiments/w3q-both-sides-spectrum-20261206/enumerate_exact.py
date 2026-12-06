@@ -33,8 +33,8 @@ import spectrum_mip as S
 OUT = Path(__file__).parent / "output"
 
 
-def enumerate_side(q, N, m, side, cap):
-    """Yield solutions as frozensets of object indices.  Returns (list, capped, nodes)."""
+def enumerate_side(q, N, m, side, cap, max_store=400):
+    """All solutions up to `max_store` (the count is always exact)."""
     n = N.shape[0]
     assert n == N.shape[1]
     if side == "line":
@@ -50,6 +50,7 @@ def enumerate_side(q, N, m, side, cap):
     seen = [0] * n
     chosen = set()
     found = []
+    count = [0]
     state = {"nodes": 0, "capped": False}
 
     def rec(start):
@@ -60,7 +61,9 @@ def enumerate_side(q, N, m, side, cap):
         target = next((c for c in range(start, n) if seen[c] < m), None)
         if target is None:
             if all(s == m for s in seen):
-                found.append(frozenset(chosen))
+                count[0] += 1
+                if len(found) < max_store:
+                    found.append(frozenset(chosen))
             return
         if seen[target] > m:
             return
@@ -88,7 +91,7 @@ def enumerate_side(q, N, m, side, cap):
                 return
 
     rec(0)
-    return found, state["capped"], state["nodes"]
+    return found, count[0], state["capped"], state["nodes"]
 
 
 def main():
@@ -96,6 +99,7 @@ def main():
     ap.add_argument("--q", type=int, default=3)
     ap.add_argument("--cap", type=int, default=3 * 10 ** 6)
     ap.add_argument("--max-report", type=int, default=3)
+    ap.add_argument("--sides", default="point,line")
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
 
@@ -105,9 +109,9 @@ def main():
     print(f"W(3,{q}): {n} points, {n} lines", flush=True)
 
     payload = {"q": q, "n": n, "sides": {}}
-    for side in ("point", "line"):
+    for side in args.sides.split(","):
         for m in range(1, q + 1):
-            found, capped, nodes = enumerate_side(q, N, m, side, args.cap)
+            found, total, capped, nodes = enumerate_side(q, N, m, side, args.cap)
             # independent re-verification of every reported solution
             other = ([set(np.nonzero(N[l])[0].tolist()) for l in range(n)]
                      if side == "point"
@@ -115,10 +119,10 @@ def main():
             for sol in found[:2000]:
                 for s in other:
                     assert len(s & sol) == m, (side, m, len(s & sol))
-            print(f"q={q} {side:5s} m={m}: count={len(found)} capped={capped} "
+            print(f"q={q} {side:5s} m={m}: count={total} capped={capped} "
                   f"nodes={nodes}", flush=True)
             payload["sides"][f"{side}_m{m}"] = {
-                "count": len(found),
+                "count": total,
                 "capped": capped,
                 "nodes": nodes,
                 "examples": [sorted(s) for s in sorted(found, key=sorted)[:args.max_report]],
