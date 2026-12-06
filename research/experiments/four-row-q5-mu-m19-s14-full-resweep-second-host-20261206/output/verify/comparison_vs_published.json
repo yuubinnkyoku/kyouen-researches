@@ -1,0 +1,256 @@
+{
+ "experiment": "four-row-q5-mu-m19-s14-full-resweep-second-host-20261206",
+ "compares_to": "research/experiments/four-row-q5-mu-m19-s14-20261206 (commit 82791052)",
+ "claim": "mu(4,19) = 15 (independent full re-sweep, third host for perms 0..3, second host with complete JSONL records for perms 4,7,9)",
+ "perms": [
+  {
+   "perm": 0,
+   "profile": [
+    2,
+    4,
+    4,
+    4
+   ],
+   "permPairs": 662796,
+   "my_searched": 662796,
+   "my_unknown": 0,
+   "my_witnesses": 0,
+   "pub_union_covered": 662796,
+   "pub_unknown": 0,
+   "pub_witnesses": 0,
+   "my_nodes_sum": 84594824,
+   "pub_nodes_sum_all_chunks": 169189648,
+   "pub_hosts": [
+    "prev",
+    "this"
+   ],
+   "relation": "half",
+   "nodes_match": true
+  },
+  {
+   "perm": 1,
+   "profile": [
+    3,
+    3,
+    4,
+    4
+   ],
+   "permPairs": 938961,
+   "my_searched": 938961,
+   "my_unknown": 0,
+   "my_witnesses": 0,
+   "pub_union_covered": 938961,
+   "pub_unknown": 0,
+   "pub_witnesses": 0,
+   "my_nodes_sum": 55279859,
+   "pub_nodes_sum_all_chunks": 110559718,
+   "pub_hosts": [
+    "prev",
+    "this"
+   ],
+   "relation": "half",
+   "nodes_match": true
+  },
+  {
+   "perm": 2,
+   "profile": [
+    3,
+    4,
+    3,
+    4
+   ],
+   "permPairs": 938961,
+   "my_searched": 938961,
+   "my_unknown": 0,
+   "my_witnesses": 0,
+   "pub_union_covered": 938961,
+   "pub_unknown": 0,
+   "pub_witnesses": 0,
+   "my_nodes_sum": 31447633,
+   "pub_nodes_sum_all_chunks": 62895266,
+   "pub_hosts": [
+    "prev",
+    "this"
+   ],
+   "relation": "half",
+   "nodes_match": true
+  },
+  {
+   "perm": 3,
+   "profile": [
+    3,
+    4,
+    4,
+    3
+   ],
+   "permPairs": 938961,
+   "my_searched": 938961,
+   "my_unknown": 0,
+   "my_witnesses": 0,
+   "pub_union_covered": 938961,
+   "pub_unknown": 0,
+   "pub_witnesses": 0,
+   "my_nodes_sum": 44460617,
+   "pub_nodes_sum_all_chunks": 88921234,
+   "pub_hosts": [
+    "prev",
+    "this"
+   ],
+   "relation": "half",
+   "nodes_match": true
+  },
+  {
+   "perm": 4,
+   "profile": [
+    4,
+    2,
+    4,
+    4
+   ],
+   "permPairs": 662796,
+   "my_searched": 662796,
+   "my_unknown": 0,
+   "my_witnesses": 0,
+   "pub_union_covered": 662796,
+   "pub_unknown": 0,
+   "pub_witnesses": 0,
+   "my_nodes_sum": 38979112,
+   "pub_nodes_sum_all_chunks": 49841634,
+   "pub_hosts": [
+    "prev",
+    "this"
+   ],
+   "relation": "pub_includes_prev_partial_log",
+   "nodes_match": null
+  },
+  {
+   "perm": 5,
+   "profile": [
+    4,
+    3,
+    3,
+    4
+   ],
+   "permPairs": 938961,
+   "my_searched": 938961,
+   "my_unknown": 0,
+   "my_witnesses": 0,
+   "pub_union_covered": 938961,
+   "pub_unknown": 0,
+   "pub_witnesses": 0,
+   "my_nodes_sum": 81853425,
+   "pub_nodes_sum_all_chunks": 81853425,
+   "pub_hosts": [
+    "prev",
+    "this"
+   ],
+   "relation": "partition",
+   "nodes_match": true
+  },
+  {
+   "perm": 6,
+   "profile": [
+    4,
+    3,
+    4,
+    3
+   ],
+   "permPairs": 938961,
+   "my_searched": 938961,
+   "my_unknown": 0,
+   "my_witnesses": 0,
+   "pub_union_covered": 938961,
+   "pub_unknown": 0,
+   "pub_witnesses": 0,
+   "my_nodes_sum": 31328318,
+   "pub_nodes_sum_all_chunks": 31328318,
+   "pub_hosts": [
+    "prev"
+   ],
+   "relation": "single_pass",
+   "nodes_match": true
+  },
+  {
+   "perm": 7,
+   "profile": [
+    4,
+    4,
+    2,
+    4
+   ],
+   "permPairs": 662796,
+   "my_searched": 662796,
+   "my_unknown": 0,
+   "my_witnesses": 0,
+   "pub_union_covered": 662796,
+   "pub_unknown": 0,
+   "pub_witnesses": 0,
+   "my_nodes_sum": 22874159,
+   "pub_nodes_sum_all_chunks": 22874159,
+   "pub_hosts": [
+    "this"
+   ],
+   "relation": "single_pass",
+   "nodes_match": true
+  },
+  {
+   "perm": 8,
+   "profile": [
+    4,
+    4,
+    3,
+    3
+   ],
+   "permPairs": 938961,
+   "my_searched": 938961,
+   "my_unknown": 0,
+   "my_witnesses": 0,
+   "pub_union_covered": 938961,
+   "pub_unknown": 0,
+   "pub_witnesses": 0,
+   "my_nodes_sum": 56083268,
+   "pub_nodes_sum_all_chunks": 56083268,
+   "pub_hosts": [
+    "prev"
+   ],
+   "relation": "single_pass",
+   "nodes_match": true
+  },
+  {
+   "perm": 9,
+   "profile": [
+    4,
+    4,
+    4,
+    2
+   ],
+   "permPairs": 662796,
+   "my_searched": 662796,
+   "my_unknown": 0,
+   "my_witnesses": 0,
+   "pub_union_covered": 662796,
+   "pub_unknown": 0,
+   "pub_witnesses": 0,
+   "my_nodes_sum": 41212692,
+   "pub_nodes_sum_all_chunks": 41212692,
+   "pub_hosts": [
+    "this"
+   ],
+   "relation": "single_pass",
+   "nodes_match": true
+  }
+ ],
+ "grand": {
+  "my_pairs_total": 8284950,
+  "my_nodes_total": 488113907,
+  "pub_grand": {
+   "pairs": 8284950,
+   "arrangements": 10,
+   "unknown": 0,
+   "witnesses": 0
+  },
+  "pairs_match": true,
+  "unknown_zero": true,
+  "witness_zero": true
+ }
+}
