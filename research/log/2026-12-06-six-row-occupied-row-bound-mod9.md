@@ -147,3 +147,45 @@ K1728 item 備考更新 (単一法が w=9..16 全帯到達)・scripts/hunt.py・
 scripts/verify_hits.js (修正版)・scripts/verify_hunt2.js・
 output/modulus-hunt-w16-20.txt・output/verify-hits.txt (再生成・同一)・
 output/verify-hunt.txt・log 本追記。
+
+## 追記 (同日・第4セッション): CRT マスク分解 — w=17..20 も単一法で最終値に到達
+
+第3セッションの curate 探索 (M≤1100) で「w=17..20 は届かず証明書仕事が
+本質的」としたが、これは探索範囲の限界だった。CRT マスク分解 (互いに素な
+m_i に対し maxhits(積, W) = 成分ヒットパターンの AND の最大 popcount —
+R−(c+2k)² が積の平方数 ⟺ 各成分の平方数) と反鎖刈り込み (包含被支配
+マスクは最大値計算から落とせる・prefix で保存) により、構造化積法を
+桁違いの大きさまで厳密評価できる。強い素数冪成分 (solo ≤ minSolo+3) の積上
+の DFS (prune h>best.h+3 は開示) + best-level ノードへの全成分追加で:
+
+- **W=17: maxhits=8 (M=208593=3²·7²·11・43・witness R=109894, c=106706)**
+  — DFS 完走 (10507 nodes)。M=360297=3²·7²·19·43 も 8。
+- **W=18: maxhits=8 (M=360297=3²·7²·19·43・witness R=318487, c=125669)**
+  — 240s time cap で打ち切り (正の結果は恒等式により厳密)。
+- **W=19: maxhits=9 (M=1323=3³·7²・witness R=130, c=1298)** — universe 徹底。
+- **W=20: maxhits=9 (M=1323=3³·7²・witness R=130, c=1296)** — universe 徹底。
+
+**単一 modulus は w=9..20 の全帯で Vieta 側の目標値に到達**。「w≥17 は
+証明書仕事が本質的」は撤回 (単一法の限界としての評価だった)。3³·7²=1323 が
+W=19,20 を直接 9 にする点は 3²·7²=441 (W=16 まで) と対照的。各 witness は
+成分毎検証と単一 QR0(M) 直接検証の二重で一致、mask 法は出版済み直接値
+(63/441/693) を全て再現。
+
+**障害 (正直記録)**: W=16 (目標 7) の実行中に実行環境の FS が全面的に
+利用不能になり (bash・read_file・write_file 全滅・upgrade 再実行でも
+復旧せず)、残作業は GitHub API 経由のみで実施した。このため:
+(a) Python 独立実装による mask 法の交叉検証は未実施 (次回に繰越)。
+(b) maskhunt.js と実行記録はコンソール転写で出版 (blob SHA 照合済み・
+再実行差分確認は次回に繰越・timings 行を除けば決定性あり)。
+(c) W=16 で 8 を下回る法の探索は未実施 (次回に繰越)。
+(d) TS サンドボックス内に SHA-1/SHA-256 を実装し FIPS ベクトルと出版済み
+README の実ハッシュ (sha256 c3747fa3…・blob 536db3e7…) で検証してから
+fetch-back 照合に使用した。MANIFEST は GitHub から取得した旧 21 行を
+ベースに新 2 行を加え README 行を更新して TS 内 sha256 で再計算した
+(sha256sum による再検証は次回に繰越)。
+
+**エピステミック状態**: 正の結果 (h(17)≤8 等) は CRT 恒等式により厳密
+(手証明可能な恒等式 + 機械列挙の成分マスク)。探索の被覆はヒューリスティック
+(prune・universe・W=18 time cap) で、報告した M の最小性は主張しない。
+11×11 空盤・19 roots・二石 root {60,27}・第三手 {100,108}・S2・全 closure
+class は全時点 UNKNOWN・verdict 不消費。check.py/build.py 未実行 (開示)。
