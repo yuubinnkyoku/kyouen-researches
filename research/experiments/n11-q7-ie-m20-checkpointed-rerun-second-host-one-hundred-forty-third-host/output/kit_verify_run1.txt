@@ -1,0 +1,37 @@
+PASS [0] repaired script git blob sha1 == published pin
+PASS [0] bonferroni_check.py git blob sha1 == published pin
+PASS [0] MANIFEST sha256 all files exact
+PASS [0] make_ckpt.py regenerates runner rc=0
+PASS [0] regenerated runner sha256 == shipped runner
+PASS [1] m=17 direct re-run == published record (ms-excluded)
+PASS [2] m=17 ckpt cycle (multi-chunk) == published record
+PASS [2] m=17 ckpt cycle used >=2 chunks per side (resume exercised)
+PASS [3] m=19 partials tile [0,27132) exactly ()
+PASS [3] m=19 ie merge from shipped partials == published record
+PASS [4] m=20 run1 partials tile [0,38760) exactly ()
+PASS [4] m=20 run1 ie merge == published record
+PASS [5] m=20 run2 partials tile [0,38760) exactly ()
+PASS [5] m=20 run2 ie merge == published record
+PASS [5] m=20 run1 == run2 (chunk-boundary independence)
+PASS [5] run1 and run2 chunk boundaries differ
+PASS [6] m=20 N == K1715 transfer-matrix value (3rd algorithm)
+PASS [6] m=20 structural constants (NC/rows/subsets_used/dropped)
+PASS [7] assembled file covers m=7..20 in order
+PASS [7] assembled m=17/19/20 lines == this kit's own outputs
+PASS [7] assembled other-m lines byte-match the published reference (ms-excluded)
+PASS [7] published bonferroni_check.py OVERALL PASS (118 checks)
+PASS [7] fresh bonferroni output byte-identical to shipped capture
+PASS [8] m=17 S1 == (m-3)*V1cf closed form
+PASS [8] m=19 S1 == (m-3)*V1cf closed form
+PASS [8] m=20 S1 == (m-3)*V1cf closed form
+PASS [9] T1 load-bearing partial entry found
+PASS [9] T1 tampered partial count detected (result differs)
+PASS [9] T2 missing partial detected (rc != 0)
+PASS [9] T3 incomplete state detected (rc != 0)
+PASS [9] T4 tampered pin comparator fires
+PASS [9] T5 tampered append changes regenerated runner sha
+PASS [10] side log matches shipped partials (a0/a1/entries)
+PASS [10] m=17 session side log tiles [0,12376) per side
+TOTAL 34 PASS
+FAILURES: 0
+OVERALL PASS
