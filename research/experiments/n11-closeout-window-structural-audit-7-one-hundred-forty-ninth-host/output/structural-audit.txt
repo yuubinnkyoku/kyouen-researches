@@ -1,0 +1,51 @@
+n11 149th host kit 8: structural closeout chain audit of the
+window (e8a6f2de, 1ed17999] - 5 commits, 1 merge, second
+bound-bypass window of the series (chain exits to 386610a2,
+a merge two windows back; bound reached only via the merge
+second side, a DEEP second side of 4 commits spanning the
+previous two windows, carried as bound_commit_record +
+merge_second_side_records)
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 own manifest covers exactly the payload files] PASS  3 entries
+[0.2 own manifest sha256 all match] PASS
+[0.3 shipped data JSON sha256 == pinned constant] PASS
+[0.4 shipped data JSON == embedded DATA] PASS
+[1.1 window has 5 commits, all distinct] PASS  5
+[1.2 chain (5) + side arms (0) partition the window] PASS
+[1.3 head/bound/chain-exit recorded; exit != bound (bypass)] PASS
+[1.4 continuity: bound record == kit 7 head record; kit 7] PASS
+[2.1 per-file sums equal recorded stats (9/9 incl bound+side)] PASS
+[2.2 window aggregates re-derived (5 window records only)] PASS  36 / 6823 / 7
+[3.1 chain committer dates strictly decreasing toward exit] PASS
+[3.2 author == committer (9/9)] PASS
+[3.3 all 9 committer dates distinct] PASS
+[4.1 chain links + exit link (bypass) + bound parent link] PASS
+[5.1 both parents of the merge in walk(M, perPage=3)] PASS
+[5.2 merge b923c724 diff == 4-commit deep second side net (2db7c4d6+22fd58ed+71ce8c48+e8a6f2de)] PASS
+[5.3 content probe consistent with first-parent conclusion] PASS  1 probe
+[6.1 window [0:5], bound at 5, bound walk continuation (15), deepest 0f4e1c30] PASS  0f4e1c30
+[7.1 all paths in research namespaces; kit publishing commits confined to own namespace + log; <=2 experiment dirs per commit] PASS
+[8.1 blob pins at head: API sha == local recompute (6/6)] PASS  6
+[9.N1 tampered per-file addition detected] PASS
+[9.N2 removed path-instance detected] PASS
+[9.N3 tampered chain date detected] PASS
+[9.N4 broken chain link detected] PASS
+[9.N5 tampered merge diff signature detected] PASS
+[9.N6 tampered ancestry position detected] PASS
+[9.N7 wrong blob pin detected] PASS
+[9.N8 tampered window aggregate detected] PASS
+[9.N9 chain exit rewritten to the bound (bypass erased) detected] PASS
+[9.N10 tampered second-side record breaks merge signature] PASS
+[9.N11 fake merge injection detected] PASS
+[9.N12 broken kit 7 continuity pin detected] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit is a structural audit of the repository closeout chain
+only; it performs no game-theoretic measurement and makes no
+claim about any verdict.
