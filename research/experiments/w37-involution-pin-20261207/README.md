@@ -36,10 +36,13 @@ points, and the degenerate 2-spaces are exactly the lines.
    real witnesses give `3900 = 2*3*650` (m=3) and `2600 = 2*2*650` (m=2): both
    agree because the identity is forced. No count over a conjugacy class can
    constrain `m`.
-2. **The pin needs invariance.** If `S` is `g`-invariant and `m` is odd then
-   running the parity argument line by line is valid and gives `|S n Fix(g)| = q+1`
-   together with `P(U) subset S` (or the mirror image). Without invariance it is
-   false:
+2. **The pin needs invariance, and the invariant version is already known.**
+   If `S` is `g`-invariant and `m` is odd then the parity argument runs line by
+   line and gives `|S n Fix(g)| = q+1` together with `P(U) subset S` (or the
+   mirror image). That is not new: K1610 (9) has the lemma and K1714 has the
+   closed form `m = (alpha+beta)(q+1)/2` with `m in {0, (q+1)/2, q+1}`, of which
+   `|S n Fix| = q+1` is the immediate corollary. What the code here shows is that
+   dropping the invariance hypothesis makes the statement false:
 3. **Refutation.** The real 3-ovoid of `W(3,5)` distributes its fixed points over
    the 36 mixed lines as `{0: 8, 1: 20, 2: 8}`. Its total is `6 = q+1 = 2m`, which
    is exactly why a naive check passes: at q=5 the numbers `q+1` and `2m` coincide.
