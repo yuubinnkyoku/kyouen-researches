@@ -34,6 +34,12 @@ artifacts:
 - path: research/experiments/w3q-both-sides-spectrum-20261206/spectrum_mip.py
   role: solver
   note: "本体。q を引数に取り、F_q の交代形式から W(3,q) を構成して GQ(q,q) を assert し、transvection 群の軌道が点でも直線でも n/n であることを確認してから x[0]=1 の対称性破りを使う。点側は N（行=直線）、直線側は Nᵀ（行=点）に対して Nx = m·1, x∈{0,1}^n を HiGHS で解く。feasible なら witness を座標から再検証して histogram が {m:n} になることを assert"
+- path: research/experiments/w3q-both-sides-spectrum-20261206/gfext.py
+  role: solver
+  note: "GF(p^m) の表（add/mul/neg/inv）と、その上の W(3,q) 構成。要素は p 進 m 桁を多項式とみなす。__main__ で GF(4)/GF(8)/GF(9) の体公理と W(3,8)=585・W(3,9)=820 の GQ 性を自己検査する"
+- path: research/experiments/w3q-both-sides-spectrum-20261206/spectrum_mip_ff.py
+  role: solver
+  note: "gfext 上で同じ整数計画 Nx = m·1 を回すドライバ。素数冪 q を扱える。symmetry break は transvection 群の推移性を確認した側だけで使う。q=3 で旧実装と同じ結論 (m=1,2 とも optimal) を出し、直線への orbit も 40/40 で一致する"
 - path: research/experiments/w3q-both-sides-spectrum-20261206/enumerate_exact.py
   role: solver
   note: "完全探索。状態 = 選んだ対象と各制約の被覆数、次の制約は常に最小添字の未飽和制約なので解は一意な経路で 1 回だけ生成される。点側と直線側は対象と制約を入れ替えた同じ探索。得た解は全数（先頭 2000 件）を座標で再検証"
@@ -131,6 +137,19 @@ evidence: |
       点側も m=1 と m=3 が 0 で揃う。よって **Q(4,3) は ovoid を 36 個、
       2-ovoid を 324 個、3-ovoid を 36 個持つ**（双対）。capped=false、
       探索ノードは最大 67419 なので打ち切りなしの厳密値。
+
+  **(6b) 素数冪への拡張**: 本体の構成は整数 mod q の逆元で点を正規化するので
+      **素数 q でしか正しくない**（mod 8 は体ではなく、q=8 を渡すと点が 585 個でなく
+      2341 個になって assert が落ちる。q=9 も同様）。これを解くため、GF(p^m) の
+      加算・乗算・逆元を前計算した表として実装し（`gfext.py`）、そこで W(3,q) を
+      構成し直した。体の公理（全ての非零元が逆元を持つこと）と GQ(q,q) の公理
+      （直線あたり q+1 点・点あたり q+1 直線・2 直線は高々 1 点で交わる・
+      交わる直線対が n(q+1)q 個）を assert している。
+      **検証**: q=3,5,7 で新構成と旧構成が同じ点/直線数を与え、点グラフと
+      直線交差グラフのスペクトルが完全一致する（同型不変量なので、体の実装が
+      正しければ一致するはず）。これで **W(3,4) 85 点・W(3,8) 585 点・W(3,9) 820 点**
+      が構成できる。q=8 は K1688 (even-q) が m=2..7 を未決として残した値であり、
+      次に試す価値のある完成予想の検証点である。
 
   **(7) spread の全数**: W(3,q) の spread（q²+1 本の互いに素な直線で全点を覆う、
       つまり 1-cover）を q=3,5 で全数列挙した。**q=3 は 36 個、q=5 は 300 個**で、
