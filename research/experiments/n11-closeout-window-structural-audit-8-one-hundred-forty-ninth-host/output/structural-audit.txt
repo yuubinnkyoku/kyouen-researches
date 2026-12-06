@@ -1,0 +1,55 @@
+n11 149th host kit 9: structural closeout chain audit of the
+window (1ed17999, 24726982] - 5 commits, 1 merge, third
+bound-bypass window of the series (chain exits to b923c724,
+the merge one window back; bound reached only via the merge
+second side). Two series firsts: (a) NET-LINE merge
+signature - the second side contains a create-then-modify
+placeholder+repair pair, so merge additions == side adds -
+side dels per file; (b) the window is NOT a date-order
+prefix - 29cfd28d is dated before the bound and sits at
+head-walk offset 5, recorded as window_member_below_bound
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 own manifest covers exactly the payload files] PASS  3 entries
+[0.2 own manifest sha256 all match] PASS
+[0.3 shipped data JSON sha256 == pinned constant] PASS
+[0.4 shipped data JSON == embedded DATA] PASS
+[1.1 window has 5 commits, all distinct] PASS  5
+[1.2 chain (5) + side arms (0) partition the window] PASS
+[1.3 head/bound/chain-exit recorded; exit != bound (bypass)] PASS
+[1.4 continuity: bound record == kit 8 head record; kit 8] PASS
+[2.1 per-file sums equal recorded stats (8/8 incl bound+side)] PASS
+[2.2 window aggregates re-derived (5 window records only)] PASS  29 / 4749 / 4
+[3.1 chain committer dates strictly decreasing toward exit] PASS
+[3.2 author == committer (8/8)] PASS
+[3.3 all 8 committer dates distinct] PASS
+[4.1 chain links + exit link (bypass) + bound parent link] PASS
+[5.1 both parents of the merge in walk(M, perPage=3)] PASS
+[5.2 merge 3cf67123 diff == net-line signature of the 3-commit second side (5ec13ec2+7696dafb+1ed17999, create-then-modify aware)] PASS
+[5.3 content probe consistent with first-parent conclusion] PASS  1 probe
+[6.1 hw[0:4] window prefix, bound at 4, below-bound member at 5, continuation hw[6:20] == bw[1:15], deepest bd6c4f00] PASS  bd6c4f00
+[7.1 all paths in research namespaces; kit publishing commits confined to own namespace + log; <=2 experiment dirs per commit] PASS
+[8.1 blob pins at head: API sha == local recompute (6/6)] PASS  6
+[9.N1 tampered per-file addition detected] PASS
+[9.N2 removed path-instance detected] PASS
+[9.N3 tampered chain date detected] PASS
+[9.N4 broken chain link detected] PASS
+[9.N5 tampered merge diff (net-line) detected] PASS
+[9.N6 tampered ancestry continuation position detected] PASS
+[9.N7 wrong blob pin detected] PASS
+[9.N8 tampered window aggregate detected] PASS
+[9.N9 chain exit rewritten to the bound (bypass erased) detected] PASS
+[9.N10 tampered second-side record breaks net-line merge signature] PASS
+[9.N11 fake merge injection detected] PASS
+[9.N12 broken kit 8 continuity pin detected] PASS
+[9.N13 tampered below-bound window member position detected] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit is a structural audit of the repository closeout chain
+only; it performs no game-theoretic measurement and makes no
+claim about any verdict.
