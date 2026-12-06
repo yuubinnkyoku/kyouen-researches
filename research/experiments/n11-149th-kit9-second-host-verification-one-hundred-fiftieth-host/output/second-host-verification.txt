@@ -1,0 +1,41 @@
+n11 150th host kit 4: second-host verification of the 149th
+host kit 9 (structural closeout chain audit of the window
+(1ed17999, 24726982] - 5 commits, 1 merge, third bound-
+bypass window, two series firsts: net-line merge signature
+and non-prefix window; the kit whose dataset head record and
+dataset sha256 are the continuity bound of the kit 10, itself
+re-verified by the 150th host kit 3)
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 own manifest covers exactly the payload files] PASS  3 entries
+[0.2 own manifest sha256 all match] PASS
+[1.1 149th kit 9 mirror has 5 files] PASS  5
+[1.2 149th kit 9 manifest has 3 entries and matches] PASS  3 entries
+[1.3 149th kit 9 README sha256 pin] PASS
+[1.4 149th kit 9 driver sha256 pin] PASS
+[1.5 149th kit 9 dataset sha256 pin] PASS
+[1.6 149th kit 9 published capture sha256 pin] PASS
+[1.7 149th kit 9 manifest sha256 + git blob sha1 pins] PASS
+[1.8 all 5 mirror git blob sha1 match the live tree pins] PASS  []
+[2.1 mirror dataset head record == the KIT9_HEAD_RECORD constant of the published 149th kit 10 driver] PASS  24726982
+[2.2 dataset sha256 == the f23756e2... constant pinned by both the kit 9 driver source (DATA_SHA256) and the kit 10 driver (KIT9_DATASET_SHA256)] PASS
+[3.1 unchanged 149th kit 9 driver rc=0 (run 1)] PASS  rc=0
+[3.2 run 1 byte-identical with the 149th host's published capture] PASS  cb0ebcf841e28693...
+[3.3 run 2 rc=0 and byte-identical with run 1] PASS  rc=0
+[3.4 live run reports ALL GATES PASS (33 gate lines)] PASS  33 gates
+[4.1 live run re-pins the window (1ed17999, 24726982], the chain exit b923c724 and the merge 3cf67123] PASS
+[4.2 live run re-pins the kit 8 continuity gate and the deepest continuation bd6c4f00] PASS
+[5.T1 tampered dataset rejected by the unchanged kit 9 driver (rc=1, exactly the three measured gates)] PASS  rc=1 fails=['0.2', '0.3', '0.4']
+[5.T2 tampered mirror README rejected by the unchanged kit 9 driver (rc=1, exactly the one measured gate)] PASS  rc=1 fails=['0.2']
+[5.T3 fail-closed self-checks (wrong pins rejected)] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits reproducibility of a repository closeout chain
+structural audit and its continuity pins; it performs no
+game-theoretic measurement and makes no claim about any
+verdict.
