@@ -309,7 +309,14 @@ def fixed_line_forcing(pts, lines, pp, lp, porb, pidx, m, p):
                             note="no admissible f_S: cell impossible"))
             continue
         killed = 0
-        if m not in poss:
+        # Force the fixed points of L out only when f_S = 0 is the ONE
+        # admissible value.  The earlier test was `m not in poss`, which is
+        # wrong whenever f_L < m: for p = 2, m = 3, f_L = 2 the admissible
+        # values are poss = [1], and forcing out would contradict f_S = 1.
+        # For p = 3 (poss = [0] when f_L = 2) and p = 7 (poss = [3] when
+        # f_L = 8) the two tests agree, which is why the bug never showed on
+        # the prime-order classes K1735 lists.
+        if poss == [0]:
             for x in L:
                 if pp[x] == x:
                     forced[pidx[x]] = 0
