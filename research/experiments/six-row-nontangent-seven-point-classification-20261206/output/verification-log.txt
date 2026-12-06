@@ -74,3 +74,22 @@ m=6000: range [6000,6000] mismatches=0
 all PASS: the formula is now directly census-verified at m=1000,2000,3000,4000,5000,6000
 (previously only m<=290 full range + spots {323,325,510,875..880}; the (290,6000] gap
  relied solely on the reduction+search completeness argument)
+
+=== addendum 2 (same session): range extension to m<=12500 via T=25000 ===
+family_search.js 25000 11 12500: pairs=360281941 hits=191 cands=720 familiesWith7=96
+(two runs 180.7s / 180.3s after an environment reset, identical output — determinism reconfirmed)
+new R-classes vs the T=12000 set (old 88 families' R,b,occ,firstM all unchanged; 26 -> 29 R-classes):
+  R=3683180397650   occ 8399,7429,6893,5671   w=485  m0=7915  2 placements  maxC=970
+  R=21021253750250  occ 10081,8059,6827,3151  w=1011 m0=9071  2 placements  maxC=2022
+  R=43180604493650  occ 10291,8923,5201,875   w=684  m0=9608  4 placements  maxC=1368
+completeness: T=25000 covers t*<=25000 >= 2(m-1) for all m<=12501 -> complete for m<=12500
+closed form: 96 families x m=11..12500 = 1,199,040 checks, mismatches=0, firstM==m0 for all 96
+formula vs direct census (compare2.js with the T=25000 curve set), one m per command:
+m=7000: range [7000,7000] mismatches=0
+m=7915: range [7915,7915] mismatches=0   <- threshold of new family R=3683180397650
+m=9071: range [9071,9071] mismatches=0   <- threshold of new family R=21021253750250
+m=9608: range [9608,9608] mismatches=0   <- threshold of new family R=43180604493650
+m=10000: range [10000,10000] mismatches=0
+m=12500: range [12500,12500] mismatches=0  <- range endpoint
+fam4-type (K0317, sigma=105301, expected m0=(105301+90795)/2+1=98049) stays beyond the range
+(t*=105301>25000, m0>12500): consistent with its absence from the T=25000 family set.
