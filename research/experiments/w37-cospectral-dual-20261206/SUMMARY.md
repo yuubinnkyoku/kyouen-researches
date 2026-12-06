@@ -81,7 +81,7 @@ exist:
 |---|---|---|---|
 | 3 | 10 lines | none (exhaustive) | 46 |
 | 5 | 26 lines | none (exhaustive) | 2219 |
-| 7 | 50 lines | none (exhaustive, 40 independent tries) | 87k–94k each, cap 2M never hit |
+| 7 | 50 lines | none (exhaustive, 40 independent tries) | 87k–98k each, cap 2M never hit |
 
 `q=3` and `q=5` agree with the existing complete censuses (36 and 300 spreads,
 zero disjoint pairs), which is the cross-check that the exact cover is right.

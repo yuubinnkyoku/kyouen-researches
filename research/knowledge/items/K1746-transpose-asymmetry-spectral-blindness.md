@@ -42,7 +42,7 @@ artifacts:
   note: "直線集合の完全被覆（spread）を全数探索で求め、与えた spread と直線を共有しない spread を探す。q=3 では 10 本の spread が 11 ノード、q=5 では 26 本が 27 ノードで見つかり、いずれも disjoint な相手は存在しない（既存の全数 census と一致）"
 - path: research/experiments/w37-cospectral-dual-20261206/output/spreads_q7.json
   role: data
-  note: "q=7: 40 回の独立な試行すべてで spread は見つかるが、その spread と disjoint な spread は存在しない（各試行は残り 350 本の全数探索、ノード数 87k-94k、上限 2M 未達）。したがって 3 個の disjoint spread の union としての 3-ovoid 構成は q=7 では使えない"
+  note: "q=7: 40 回の独立な試行すべてで spread は見つかるが、その spread と disjoint な spread は存在しない（各試行は残り 350 本の全数探索、ノード数 87k-98k、上限 2M 未達）。したがって 3 個の disjoint spread の union としての 3-ovoid 構成は q=7 では使えない"
 - path: research/experiments/w37-cospectral-dual-20261206/geom.py
   role: source
   note: "W(3,7) の点・直線と双対 Q(4,7) の入射を 1 枚の表から作り、両方の点グラフが SRG(400,56,6,8) であること、直線が極大等方であること、x^perp が 57 点であることを assert する"

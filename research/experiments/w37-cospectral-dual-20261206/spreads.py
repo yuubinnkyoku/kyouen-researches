@@ -150,7 +150,7 @@ def main():
     for entry in log[:6]:
         print("   ", entry)
 
-    out = {"geometry": res, "search_log": log[:8], "tries": tries}
+    out = {"geometry": res, "search_log": log, "tries": tries}
     if len(spreads) == 3:
         v = verify_spreads(g, spreads)
         print("verification:", json.dumps(v, sort_keys=True))
