@@ -88,3 +88,16 @@ V4 付値照合・VW kill witness）+ Python 独立実装（FAILURES: 0）+
   次の一手は survivor class 内での付値・評価論的絞り込み。
 - 11×11 空盤・19 roots・二石 root {60,27}・第三手 {100,108}・S2・
   全 closure class は全時点 UNKNOWN。verdict 不消費。
+
+## 事後進展: K1727 による還元窓の拡大（2026-12-06）
+
+K1727（survivor スキャナの Uint32Array ワード表現化と greedy 法順序による
+メモリ効率化・ピーク class 数の激減）により、本項が還元した
+「追加解は n > 10^15 かつ m > 10^15」は **n > 10^22 かつ m > 10^24** に強化された。
+窓 [0,10^22]/[0,10^24] の全 survivor（n 側 580,086・m 側 549,577 個・rep ≥ 2）が
+法 M ∈ [311,422]/[311,353] で個別撃殺され未撃殺 0。
+毒入り class 1 内の追加解は n > Λ_A(300) ≈ 4.13×10^30・
+m > Λ_B(300) ≈ 5.75×10^31 に明示化された。
+個数公式 2(m−10) の有効範囲も 2·(3+2√2)^{10^22+1} に自動拡大。
+H=10 一意性は依然として予想（UNKNOWN）。
+詳細: K1727 および research/experiments/pell-lucas-h10-survivor-window-extension-20261206-one-hundred-forty-fifth-host/
