@@ -1,0 +1,31 @@
+{
+ "box": [
+  2,
+  5,
+  5
+ ],
+ "target": 17,
+ "budget_universe": 7,
+ "catalog_quads": 3016,
+ "p_quads": [
+  826,
+  826
+ ],
+ "p_slice_mismatch": 0,
+ "c_quads": 1364,
+ "arrangements_total": 120,
+ "arrangements_processed": 60,
+ "pattern_pairs": 60,
+ "pair_checks": 704,
+ "solutions_found": 0,
+ "solutions_by_type": {
+  "2222222111": 0
+ },
+ "witnesses": [],
+ "complete": true,
+ "wall_ms": 4021,
+ "depends_on": [
+  "K1755 budget theorem (row cap 3 + Sum2 disjoint in [1,2m-3])",
+  "split classification theorem (P/C only, no 3+1)"
+ ]
+}
