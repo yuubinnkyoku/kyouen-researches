@@ -18,7 +18,7 @@ the continuity chain one window further back.
 
 Checks:
   [0] this kit's own payload integrity (MANIFEST-sha256 recompute)
-  [1] the 149th kit 9 mirror: 5 files, its 3-entry manifest
+  [1] the 149th kit 7 mirror: 5 files, its 3-entry manifest
       matching, README/driver/dataset/capture sha256 pins,
       manifest sha256 + git-blob-sha1 pins, all 5 git blob sha1s
       equal to the live main tree pins
@@ -28,7 +28,7 @@ Checks:
       driver; the dataset sha256 equals the bd8d7758... constant
       pinned by both the kit 7 driver source (its DATA_SHA256)
       and the kit 8 driver (its KIT7_DATASET_SHA256)
-  [3] live unchanged re-execution of the 149th kit 9 driver,
+  [3] live unchanged re-execution of the 149th kit 7 driver,
       twice: rc=0 both runs, byte-identical with each other and
       whose output sha256 is pinned inside the published
       composite capture (5b47c8f6...), ALL GATES PASS
@@ -51,7 +51,7 @@ Usage:
 
 The mirror must be fetched fresh from main (connector
 get_file_contents, recursive; keep the directory layout, the
-kit 9 driver resolves its kit dir from its own script path);
+kit 7 driver resolves its kit dir from its own script path);
 this driver is offline. The kit 7 driver is pure python (no
 scipy/HiGHS), so one live run takes seconds; the driver executes
 two live runs plus two tamper controls (four kit-7-driver
@@ -195,7 +195,7 @@ def main():
     check("0.2 own manifest sha256 all match",
           all(man0.get(p) == h for p, h in actual0.items()))
 
-    # [1] the 149th kit 9 mirror
+    # [1] the 149th kit 7 mirror
     nfiles149 = len([p for p in sorted(m149.rglob("*")) if p.is_file()])
     check("1.1 149th kit 7 mirror has 5 files", nfiles149 == 5,
           f"{nfiles149}")
