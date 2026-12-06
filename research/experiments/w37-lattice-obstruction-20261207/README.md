@@ -102,10 +102,15 @@ credits mod 3 / mod 7 arithmetic for the exclusion.
 ## What this does not do
 
 It does not decide Q9.1 and gives no bound on the number of 3-ovoids.  It
-removes one family of possible proofs.  What remains is exactly the Boolean
-condition: the {0,1} points of a 175-dimensional affine space over `Q`
-(400 variables, 400 equations), where the symmetry route is closed (K1610) and
-the spectral route is closed (K1746).
+removes one family of possible proofs: everything that looks only at whether
+the *linear* system is solvable — congruences mod p^k, Smith normal form,
+lattice saturation, LP integrality, binary codes.  A genuinely nonlinear use of
+the 0/1 condition (for instance counting {0,1} solutions with character sums
+mod p) is outside its scope; but such an argument could only prove
+non-existence by showing a count is non-zero mod p, which is counting again.
+What remains is exactly the Boolean condition: the {0,1} points of a
+175-dimensional affine space over `Q` (400 variables, 400 equations), where the
+symmetry route is closed (K1610) and the spectral route is closed (K1746).
 
 ## Files
 
