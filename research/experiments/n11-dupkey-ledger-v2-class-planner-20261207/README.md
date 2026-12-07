@@ -152,6 +152,18 @@ third comparison is not applicable there.
   partner row instead can save those measurements if the partner
   segment is scheduled anyway.
 
+### Part 4: ledger-vs-worklist consistency check (`output/ledger-vs-worklist-check.txt`)
+
+Follow-up check (same session, after the 3-commit publication): all
+1,259 ledger-measured rows that carry a probe_order were matched
+against the pinned worklist (`input/probe-worklist.csv`, sha256
+202992f5...) on (lo:hi key, legal, serving_class). Result:
+**1,259/1,259 agree on all three fields** - 0 key mismatches, 0
+legal mismatches, 0 serving_class differences. The ledger's
+row->key attribution is therefore consistent with the worklist the
+lanes actually consumed, so the Part 1 cross-check groups and the
+Part 3 planner queue rest on verified row/key/class data.
+
 ## Incidents (honest record)
 
 1. Two execution-environment timeouts during the first gather
