@@ -16,6 +16,9 @@ relations:
 - type: related
   target: K0232
   note: 窓種類数の q≤2 側スペクトラム構造（Layer 2/3 の逆転帯・穴）の理論的基礎を供給
+- type: related
+  target: K1833
+  note: 拡張E（接点⟹m−1・m−3両方実現）の正方形窓版は一般点集合には拡張できない（K1833 の5点十字形が証明付き反例・サイズ3中間類がlo円では不可能なのが境界）。矩形窓版は一般点集合で反例なし（K1833 予想3）
 artifacts:
 - path: research/experiments/lo-circle-excluded13-theorem-20261207/README.md
   role: proof

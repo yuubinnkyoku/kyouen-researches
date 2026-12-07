@@ -16,6 +16,9 @@ relations:
 - type: related
   target: K1830
   note: 残課題だった m=8 の count 5 欠落（除外ちょうど3点）は K1830 で解決・証明付き。lo円では接点 ⟺ 単独極値点（K1830 補題1）なので本補題と K1830 の除外1・3点定理が同一の接点機構で m−1・m−3 の実現を完全に決定する
+- type: related
+  target: K1833
+  note: 本補題の m−1 特徴付けを一般点集合の正方形窓 m−3 へ拡張できないことを K1833 が証明付きで確定（5点十字形が最小反例・十字形は4つの単独極値点を持ち本補題と整合）。矩形窓版の含意は反例なしで予想として残る
 artifacts:
 - path: research/experiments/point-set-extreme-lemma-20261207/README.md
   role: proof
