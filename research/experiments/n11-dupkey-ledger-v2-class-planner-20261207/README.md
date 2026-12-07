@@ -164,6 +164,19 @@ row->key attribution is therefore consistent with the worklist the
 lanes actually consumed, so the Part 1 cross-check groups and the
 Part 3 planner queue rest on verified row/key/class data.
 
+### Part 5: reproducibility re-run (`output/rerun-determinism.txt`)
+
+Second follow-up (commit 5): the published kit was copied to a
+clean directory, output/ emptied, and both published scripts re-run
+from the published chunked inputs only. **All five script outputs
+are byte-identical to the published files (5/5, cmp)**, and the
+re-run stdout reproduces every headline number (3,597 groups, 10
+closed / 10 PASS node-exact / FAIL 0, 224 pending, 1,785 measured
+rows, 1,611 keys, 26 == 26 secured, queue head 16686 with 4
+remaining keys). The kit is self-contained and deterministic; the
+only session-recorded (non-republished) item remains the 22:20Z
+union-dump cross-check, as disclosed above.
+
 ## Incidents (honest record)
 
 1. Two execution-environment timeouts during the first gather

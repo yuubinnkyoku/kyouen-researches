@@ -42,6 +42,10 @@ evening.
    key/legal/serving_class - 1,259/1,259 full agreement, 0
    mismatches on all three fields. Output pinned as
    output/ledger-vs-worklist-check.txt.
+9. Reproducibility re-run (commit 5): clean-copy re-run of both
+   published scripts from published inputs only - all 5 outputs
+   byte-identical, every headline number reproduced. Output
+   pinned as output/rerun-determinism.txt.
 
 ## Epistemic state
 
