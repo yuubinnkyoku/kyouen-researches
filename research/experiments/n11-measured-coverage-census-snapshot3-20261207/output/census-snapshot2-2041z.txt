@@ -1,0 +1,33 @@
+CONFLICT row 1690 (0, 30000000, '30000000', '_n11-172nd-class5535-lane') vs (2, 30363350, '100000000') _n11-211th-r1690-indef100m-battery
+CONFLICT row 1254 (0, 30000000, '30000000', '_n11-164th-class12857-lane') vs (1, 40839599, '100000000') _n11-188th-r1254-indef100m-battery
+CONFLICT row 818 (0, 30000000, '30000000', '_n11-153rd-class16901-lane') vs (2, 31239701, '100000000') _n11-189th-r818r847-indef100m-battery
+CONFLICT row 847 (0, 30000000, '30000000', '_n11-153rd-class16901-lane') vs (1, 33154651, '100000000') _n11-189th-r818r847-indef100m-battery
+measured rows total: 996  WIN=254 LOSS=736 INDET=6
+INDET rows: [735, 750, 985, 1079, 1112, 1119]
+dup groups >=2 measured: 10  PASS(node-exact): 10  FAIL: 0
+unique keys with >=1 measurement: 986 of 59962 (1.64%)
+  _n11-120th-lane: 30
+  _n11-143rd-gate-lane: 109
+  _n11-150th-class31600-lane: 53
+  _n11-153rd-class10968-lane: 53
+  _n11-153rd-class16901-lane: 51
+  _n11-153rd-class19749-lane: 53
+  _n11-154th-class23482-lane: 53
+  _n11-156th-class25835-lane: 21
+  _n11-160th-class30565-lane: 36
+  _n11-161st-class5690-lane: 53
+  _n11-162nd-class34263-lane: 53
+  _n11-163rd-class34948-lane: 53
+  _n11-164th-class12857-lane: 53
+  _n11-165th-class8956-lane: 54
+  _n11-166th-class34912-lane: 4
+  _n11-172nd-class5535-lane: 54
+  _n11-173rd-class6040-lane: 35
+  _n11-174th-class11641-lane: 31
+  _n11-188th-r1254-indef100m-battery: 1
+  _n11-189th-r818r847-indef100m-battery: 2
+  _n11-199th-class14295-lane: 50
+  _n11-205th-class14338-lane: 44
+  _n11-208th-class16686-lane: 37
+  _n11-209th-class16513-lane: 12
+  _n11-211th-r1690-indef100m-battery: 1
