@@ -1,0 +1,751 @@
+{
+ "audit": "closeout-window-structural-audit-14",
+ "window": {
+  "start_exclusive": "e648e910230fd7623f555589b4543e960906af63",
+  "end": "fe5ae07c49e788827b1b5d8d17f3a1d2bc71c730",
+  "end_pinned_note": "window end pinned at the HEAD at collection start (2026-12-07 ~09:45Z); commits landing during the audit belong to the next window (fe5ae07c, new HEAD]"
+ },
+ "commits": [
+  {
+   "sha": "0c7eaafbb9f719530191551f9645e793ab7af2ca",
+   "date": "2026-12-07T07:42:37Z",
+   "message_first_line": "n11 174th host: closeout window structural audit 13 - window (c05e2e41, e648e910] 17 commits, addsSum==additions 17/17 and deletions 17/17 exact, 0 raw-nulls, strictly increasing timestamps (0 reversals/0 ties), linear window (0 merges), FULL blob census: 241/241 added files git sha1 exact + 241/241 line counts (852,342 bytes, 0 transport failures - first 100% coverage window), 10 gates + 5 tamper controls, 4 runs byte-identical (md5 1a17d6f4e2d0fda59fd201158a668a0e); audit-only, verdicts NOT consumed, 11x11 UNKNOWN",
+   "stats": {
+    "additions": 2472,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-13-one-hundred-seventy-fourth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 6,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-13-one-hundred-seventy-fourth-host/README.md",
+     "status": "added",
+     "additions": 90,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-13-one-hundred-seventy-fourth-host/output/blob-results-174.jsonl",
+     "status": "added",
+     "additions": 241,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-13-one-hundred-seventy-fourth-host/output/structural-audit.txt",
+     "status": "added",
+     "additions": 12,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-13-one-hundred-seventy-fourth-host/output/window-audit-data-174.json",
+     "status": "added",
+     "additions": 1836,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-13-one-hundred-seventy-fourth-host/scripts/closeout-window-structural-audit-13-one-hundred-seventy-fourth-host.py",
+     "status": "added",
+     "additions": 217,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-closeout-window-structural-audit-13-one-hundred-seventy-fourth-host.md",
+     "status": "added",
+     "additions": 70,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "d10ae842a2cc97cef48843955195abde99437928",
+   "date": "2026-12-07T09:01:42Z",
+   "message_first_line": "planar-k2d a8 small-m: (8,9) k=17 witness + Fraction verify + k17/k18 SA seeds + ext data (K1797 evidence)",
+   "stats": {
+    "additions": 19,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x9_k17_s1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x9_k17_s2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x9_k17_s3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x9_k18_s1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x9_k18_s2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x9_k18_s3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_8x9_k17_s2.json",
+     "status": "added",
+     "additions": 12,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/wit_8x9_k17_s2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "61521de847c49163cd4e76ea3e3f54fea4e7f8cc",
+   "date": "2026-12-07T09:02:30Z",
+   "message_first_line": "planar-k2d: (8,9) constructive-extension data + (7,10) k=16 SA witnesses all 4 seeds (K1797/K1798 evidence)",
+   "stats": {
+    "additions": 339,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/ext_8x9_k17_6x7base.json",
+     "status": "added",
+     "additions": 109,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/ext_8x9_k17_6x7base_all.json",
+     "status": "added",
+     "additions": 109,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/ext_8x9_k17_all.json",
+     "status": "added",
+     "additions": 92,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_7x10_k16_s1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_7x10_k16_s2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_7x10_k16_s3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_7x10_k16_s4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/wit_7x10_k16_s1.json",
+     "status": "added",
+     "additions": 25,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "3ce200450569b8aa46947bbbe4f8a51f4d2be05e",
+   "date": "2026-12-07T09:03:15Z",
+   "message_first_line": "planar-k2d: (7,10) k=16 Fraction verify x4 + constructive-extension all/new data (K1798 evidence)",
+   "stats": {
+    "additions": 334,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/ext_7x10_k16_all.json",
+     "status": "added",
+     "additions": 143,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/ext_7x10_k16_new.json",
+     "status": "added",
+     "additions": 143,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_7x10_k16_s1.json",
+     "status": "added",
+     "additions": 12,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_7x10_k16_s2.json",
+     "status": "added",
+     "additions": 12,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_7x10_k16_s3.json",
+     "status": "added",
+     "additions": 12,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_7x10_k16_s4.json",
+     "status": "added",
+     "additions": 12,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "d95bbb8ac58fe06bb8feccf4fc09d47bb25a7134",
+   "date": "2026-12-07T09:04:07Z",
+   "message_first_line": "K1797: planar K_2D(8,9) >= 17 (a=8 column small-m first lower bound, k=17 SA witness seed 2, Fraction 2380 quads 0 violations, transpose K_2D(9,8) >= 17, constructive extension fully negative)",
+   "stats": {
+    "additions": 141,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/knowledge/items/K1797-planar-k2d-8x9-lower-17.md",
+     "status": "added",
+     "additions": 91,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-planar-k2d-8x9-lower-17.md",
+     "status": "added",
+     "additions": 50,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "0d46f2e6094e1d34818e20a525d7741e8824c1aa",
+   "date": "2026-12-07T09:04:50Z",
+   "message_first_line": "K1798: planar K_2D(7,10) >= 16 (a=7 column m=10 first lower bound, k=16 SA all 4 seeds found, Fraction 1820 quads 0 violations, constructive extension fully negative, range [16,21])",
+   "stats": {
+    "additions": 167,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/knowledge/items/K1798-planar-k2d-7x10-lower-16.md",
+     "status": "added",
+     "additions": 113,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-planar-k2d-7x10-lower-16.md",
+     "status": "added",
+     "additions": 54,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "fe5ae07c49e788827b1b5d8d17f3a1d2bc71c730",
+   "date": "2026-12-07T09:33:39Z",
+   "message_first_line": "n11 171st host (transport): second-host verification of the 154th host kit 4 (150th kit 10 SH chain, deepest 5-generation nesting) - completed kit transported from a dead parallel session; publishing host re-verified the unchanged driver byte-identical with the pinned capture (42 gates ALL PASS, sha256 edcba634...), closing the 154th host kits 1-6 SH series; audit-only, verdicts NOT consumed, 11x11 UNKNOWN",
+   "stats": {
+    "additions": 973,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-154th-kit4-second-host-verification-one-hundred-seventy-first-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 3,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-154th-kit4-second-host-verification-one-hundred-seventy-first-host/README.md",
+     "status": "added",
+     "additions": 167,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-154th-kit4-second-host-verification-one-hundred-seventy-first-host/output/second-host-verification.txt",
+     "status": "added",
+     "additions": 64,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-154th-kit4-second-host-verification-one-hundred-seventy-first-host/scripts/verify-154th-kit4-second-host-one-hundred-seventy-first-host.py",
+     "status": "added",
+     "additions": 583,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-154th-kit4-second-host-verification-one-hundred-seventy-first-host.md",
+     "status": "added",
+     "additions": 156,
+     "deletions": 0
+    }
+   ]
+  }
+ ],
+ "census": [
+  {
+   "sha": "fe5ae07c49e788827b1b5d8d17f3a1d2bc71c730",
+   "filename": "research/experiments/n11-154th-kit4-second-host-verification-one-hundred-seventy-first-host/MANIFEST-sha256",
+   "additions": 3,
+   "bannerBlob": "74e6de7a1531d8bb4fdbae91c1f30cb7b92e1789",
+   "localBlob": "74e6de7a1531d8bb4fdbae91c1f30cb7b92e1789",
+   "shaMatch": true,
+   "lineCount": 3,
+   "linesMatch": true,
+   "bytes": 316
+  },
+  {
+   "sha": "fe5ae07c49e788827b1b5d8d17f3a1d2bc71c730",
+   "filename": "research/experiments/n11-154th-kit4-second-host-verification-one-hundred-seventy-first-host/README.md",
+   "additions": 167,
+   "bannerBlob": "860d2da9e7839973a111abae4b454ee367e1f4a0",
+   "localBlob": "860d2da9e7839973a111abae4b454ee367e1f4a0",
+   "shaMatch": true,
+   "lineCount": 167,
+   "linesMatch": true,
+   "bytes": 8954
+  },
+  {
+   "sha": "fe5ae07c49e788827b1b5d8d17f3a1d2bc71c730",
+   "filename": "research/experiments/n11-154th-kit4-second-host-verification-one-hundred-seventy-first-host/output/second-host-verification.txt",
+   "additions": 64,
+   "bannerBlob": "d7dd8b1c7ca224637c909fdef5e3e3f455ceb1db",
+   "localBlob": "d7dd8b1c7ca224637c909fdef5e3e3f455ceb1db",
+   "shaMatch": true,
+   "lineCount": 64,
+   "linesMatch": true,
+   "bytes": 4159
+  },
+  {
+   "sha": "fe5ae07c49e788827b1b5d8d17f3a1d2bc71c730",
+   "filename": "research/experiments/n11-154th-kit4-second-host-verification-one-hundred-seventy-first-host/scripts/verify-154th-kit4-second-host-one-hundred-seventy-first-host.py",
+   "additions": 583,
+   "bannerBlob": "f64eaa801fc33ae3bf28395c842f9d5bc6cd27c0",
+   "localBlob": "f64eaa801fc33ae3bf28395c842f9d5bc6cd27c0",
+   "shaMatch": true,
+   "lineCount": 583,
+   "linesMatch": true,
+   "bytes": 26124
+  },
+  {
+   "sha": "fe5ae07c49e788827b1b5d8d17f3a1d2bc71c730",
+   "filename": "research/log/2026-12-07-n11-154th-kit4-second-host-verification-one-hundred-seventy-first-host.md",
+   "additions": 156,
+   "bannerBlob": "5a29f7c0fe81fc7dd3336643b1240eada4a6d8c5",
+   "localBlob": "5a29f7c0fe81fc7dd3336643b1240eada4a6d8c5",
+   "shaMatch": true,
+   "lineCount": 156,
+   "linesMatch": true,
+   "bytes": 7989
+  },
+  {
+   "sha": "0d46f2e6094e1d34818e20a525d7741e8824c1aa",
+   "filename": "research/knowledge/items/K1798-planar-k2d-7x10-lower-16.md",
+   "additions": 113,
+   "bannerBlob": "791214bcb2cd49af9b2af562e110b8136d5b09e5",
+   "localBlob": "791214bcb2cd49af9b2af562e110b8136d5b09e5",
+   "shaMatch": true,
+   "lineCount": 113,
+   "linesMatch": true,
+   "bytes": 8232
+  },
+  {
+   "sha": "0d46f2e6094e1d34818e20a525d7741e8824c1aa",
+   "filename": "research/log/2026-12-07-planar-k2d-7x10-lower-16.md",
+   "additions": 54,
+   "bannerBlob": "2b030c14b05b8a4a773c6c3397e6352046bca383",
+   "localBlob": "2b030c14b05b8a4a773c6c3397e6352046bca383",
+   "shaMatch": true,
+   "lineCount": 54,
+   "linesMatch": true,
+   "bytes": 3482
+  },
+  {
+   "sha": "d95bbb8ac58fe06bb8feccf4fc09d47bb25a7134",
+   "filename": "research/knowledge/items/K1797-planar-k2d-8x9-lower-17.md",
+   "additions": 91,
+   "bannerBlob": "0e18f7a1bf172a3beebfd7f32ed832773fe2a965",
+   "localBlob": "0e18f7a1bf172a3beebfd7f32ed832773fe2a965",
+   "shaMatch": true,
+   "lineCount": 91,
+   "linesMatch": true,
+   "bytes": 6288
+  },
+  {
+   "sha": "d95bbb8ac58fe06bb8feccf4fc09d47bb25a7134",
+   "filename": "research/log/2026-12-07-planar-k2d-8x9-lower-17.md",
+   "additions": 50,
+   "bannerBlob": "95b2d762d297814e4d4cb93e6f28a41909977967",
+   "localBlob": "95b2d762d297814e4d4cb93e6f28a41909977967",
+   "shaMatch": true,
+   "lineCount": 50,
+   "linesMatch": true,
+   "bytes": 2973
+  },
+  {
+   "sha": "3ce200450569b8aa46947bbbe4f8a51f4d2be05e",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/ext_7x10_k16_all.json",
+   "additions": 143,
+   "bannerBlob": "7f67bfb322d750bc0c683736d237526ecd1f645a",
+   "localBlob": "7f67bfb322d750bc0c683736d237526ecd1f645a",
+   "shaMatch": true,
+   "lineCount": 143,
+   "linesMatch": true,
+   "bytes": 2235
+  },
+  {
+   "sha": "3ce200450569b8aa46947bbbe4f8a51f4d2be05e",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/ext_7x10_k16_new.json",
+   "additions": 143,
+   "bannerBlob": "6a4c849aae4495e67d9781f592a27b634c4072fa",
+   "localBlob": "6a4c849aae4495e67d9781f592a27b634c4072fa",
+   "shaMatch": true,
+   "lineCount": 143,
+   "linesMatch": true,
+   "bytes": 2234
+  },
+  {
+   "sha": "3ce200450569b8aa46947bbbe4f8a51f4d2be05e",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_7x10_k16_s1.json",
+   "additions": 12,
+   "bannerBlob": "fd58023989b469ead395bdfde9e65ca930e0c5cb",
+   "localBlob": "fd58023989b469ead395bdfde9e65ca930e0c5cb",
+   "shaMatch": true,
+   "lineCount": 12,
+   "linesMatch": true,
+   "bytes": 134
+  },
+  {
+   "sha": "3ce200450569b8aa46947bbbe4f8a51f4d2be05e",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_7x10_k16_s2.json",
+   "additions": 12,
+   "bannerBlob": "e4bd7e6b2208c1723ee02b762de42334987765aa",
+   "localBlob": "e4bd7e6b2208c1723ee02b762de42334987765aa",
+   "shaMatch": true,
+   "lineCount": 12,
+   "linesMatch": true,
+   "bytes": 134
+  },
+  {
+   "sha": "3ce200450569b8aa46947bbbe4f8a51f4d2be05e",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_7x10_k16_s3.json",
+   "additions": 12,
+   "bannerBlob": "8338305c122857764c2419c4ea9fcb4b3437e00e",
+   "localBlob": "8338305c122857764c2419c4ea9fcb4b3437e00e",
+   "shaMatch": true,
+   "lineCount": 12,
+   "linesMatch": true,
+   "bytes": 134
+  },
+  {
+   "sha": "3ce200450569b8aa46947bbbe4f8a51f4d2be05e",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_7x10_k16_s4.json",
+   "additions": 12,
+   "bannerBlob": "13241ea0ab4bbb74270b67ff16567f24a128bf0b",
+   "localBlob": "13241ea0ab4bbb74270b67ff16567f24a128bf0b",
+   "shaMatch": true,
+   "lineCount": 12,
+   "linesMatch": true,
+   "bytes": 134
+  },
+  {
+   "sha": "61521de847c49163cd4e76ea3e3f54fea4e7f8cc",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/ext_8x9_k17_6x7base.json",
+   "additions": 109,
+   "bannerBlob": "953b65babd0f2ae0174752d2a57a36b9f3398e17",
+   "localBlob": "953b65babd0f2ae0174752d2a57a36b9f3398e17",
+   "shaMatch": true,
+   "lineCount": 109,
+   "linesMatch": true,
+   "bytes": 1768
+  },
+  {
+   "sha": "61521de847c49163cd4e76ea3e3f54fea4e7f8cc",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/ext_8x9_k17_6x7base_all.json",
+   "additions": 109,
+   "bannerBlob": "7ee00de6426543a8bedfb76593e1c6499d103ae7",
+   "localBlob": "7ee00de6426543a8bedfb76593e1c6499d103ae7",
+   "shaMatch": true,
+   "lineCount": 109,
+   "linesMatch": true,
+   "bytes": 1770
+  },
+  {
+   "sha": "61521de847c49163cd4e76ea3e3f54fea4e7f8cc",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/ext_8x9_k17_all.json",
+   "additions": 92,
+   "bannerBlob": "c9b33eee0b595a557c3e9038d546ed146afd2fe3",
+   "localBlob": "c9b33eee0b595a557c3e9038d546ed146afd2fe3",
+   "shaMatch": true,
+   "lineCount": 92,
+   "linesMatch": true,
+   "bytes": 1538
+  },
+  {
+   "sha": "61521de847c49163cd4e76ea3e3f54fea4e7f8cc",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_7x10_k16_s1.json",
+   "additions": 1,
+   "bannerBlob": "6708beaef0a26203a51903cf4dd9eec2bdd92d4d",
+   "localBlob": "6708beaef0a26203a51903cf4dd9eec2bdd92d4d",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 147
+  },
+  {
+   "sha": "61521de847c49163cd4e76ea3e3f54fea4e7f8cc",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_7x10_k16_s2.json",
+   "additions": 1,
+   "bannerBlob": "e35f45e405547b31c3776f2544def646a05db57f",
+   "localBlob": "e35f45e405547b31c3776f2544def646a05db57f",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 147
+  },
+  {
+   "sha": "61521de847c49163cd4e76ea3e3f54fea4e7f8cc",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_7x10_k16_s3.json",
+   "additions": 1,
+   "bannerBlob": "cffeafd456bf7f98de5299043f94782b140804ab",
+   "localBlob": "cffeafd456bf7f98de5299043f94782b140804ab",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 147
+  },
+  {
+   "sha": "61521de847c49163cd4e76ea3e3f54fea4e7f8cc",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_7x10_k16_s4.json",
+   "additions": 1,
+   "bannerBlob": "d44fb5d41c7373d447b9cd8238337e88566fe7a4",
+   "localBlob": "d44fb5d41c7373d447b9cd8238337e88566fe7a4",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 149
+  },
+  {
+   "sha": "61521de847c49163cd4e76ea3e3f54fea4e7f8cc",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/wit_7x10_k16_s1.json",
+   "additions": 25,
+   "bannerBlob": "2be053318759a7684c101ce506fdd6545fb87dfd",
+   "localBlob": "2be053318759a7684c101ce506fdd6545fb87dfd",
+   "shaMatch": true,
+   "lineCount": 25,
+   "linesMatch": true,
+   "bytes": 184
+  },
+  {
+   "sha": "d10ae842a2cc97cef48843955195abde99437928",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x9_k17_s1.json",
+   "additions": 1,
+   "bannerBlob": "5262f8708c881484faff871086b3e7c19be25d98",
+   "localBlob": "5262f8708c881484faff871086b3e7c19be25d98",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 107
+  },
+  {
+   "sha": "d10ae842a2cc97cef48843955195abde99437928",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x9_k17_s2.json",
+   "additions": 1,
+   "bannerBlob": "d110a1e732ada4df4db65007644332fd762c3fd6",
+   "localBlob": "d110a1e732ada4df4db65007644332fd762c3fd6",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 151
+  },
+  {
+   "sha": "d10ae842a2cc97cef48843955195abde99437928",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x9_k17_s3.json",
+   "additions": 1,
+   "bannerBlob": "d20a4b7004b5575c13fb3076c1e521aae148cd8f",
+   "localBlob": "d20a4b7004b5575c13fb3076c1e521aae148cd8f",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 107
+  },
+  {
+   "sha": "d10ae842a2cc97cef48843955195abde99437928",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x9_k18_s1.json",
+   "additions": 1,
+   "bannerBlob": "bc1462c88b9fad97e9c9f3c68431be052d5dfd89",
+   "localBlob": "bc1462c88b9fad97e9c9f3c68431be052d5dfd89",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 107
+  },
+  {
+   "sha": "d10ae842a2cc97cef48843955195abde99437928",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x9_k18_s2.json",
+   "additions": 1,
+   "bannerBlob": "cb0c8e5c34a290fc266a0e1fe0b7752f67bd3f43",
+   "localBlob": "cb0c8e5c34a290fc266a0e1fe0b7752f67bd3f43",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 107
+  },
+  {
+   "sha": "d10ae842a2cc97cef48843955195abde99437928",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x9_k18_s3.json",
+   "additions": 1,
+   "bannerBlob": "45a5fc6a997add962ef6b14eedfbcb8c414bb595",
+   "localBlob": "45a5fc6a997add962ef6b14eedfbcb8c414bb595",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 107
+  },
+  {
+   "sha": "d10ae842a2cc97cef48843955195abde99437928",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_8x9_k17_s2.json",
+   "additions": 12,
+   "bannerBlob": "6d98744bbb10ca0e0c7e2246636fbe965336d271",
+   "localBlob": "6d98744bbb10ca0e0c7e2246636fbe965336d271",
+   "shaMatch": true,
+   "lineCount": 12,
+   "linesMatch": true,
+   "bytes": 132
+  },
+  {
+   "sha": "d10ae842a2cc97cef48843955195abde99437928",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/wit_8x9_k17_s2.json",
+   "additions": 1,
+   "bannerBlob": "2cb181e3f6887a654d21690a223663e08248f4ba",
+   "localBlob": "2cb181e3f6887a654d21690a223663e08248f4ba",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 96
+  },
+  {
+   "sha": "0c7eaafbb9f719530191551f9645e793ab7af2ca",
+   "filename": "research/experiments/n11-closeout-window-structural-audit-13-one-hundred-seventy-fourth-host/MANIFEST-sha256",
+   "additions": 6,
+   "bannerBlob": "61a53ac47b2aacec84e490356b5a3baae30d93e8",
+   "localBlob": "61a53ac47b2aacec84e490356b5a3baae30d93e8",
+   "shaMatch": true,
+   "lineCount": 6,
+   "linesMatch": true,
+   "bytes": 595
+  },
+  {
+   "sha": "0c7eaafbb9f719530191551f9645e793ab7af2ca",
+   "filename": "research/experiments/n11-closeout-window-structural-audit-13-one-hundred-seventy-fourth-host/README.md",
+   "additions": 90,
+   "bannerBlob": "f4e53a725bfa9a0a9f47c6a01e7a122c04491fef",
+   "localBlob": "f4e53a725bfa9a0a9f47c6a01e7a122c04491fef",
+   "shaMatch": true,
+   "lineCount": 90,
+   "linesMatch": true,
+   "bytes": 4832
+  },
+  {
+   "sha": "0c7eaafbb9f719530191551f9645e793ab7af2ca",
+   "filename": "research/experiments/n11-closeout-window-structural-audit-13-one-hundred-seventy-fourth-host/output/blob-results-174.jsonl",
+   "additions": 241,
+   "bannerBlob": "208a261be37ac389b1e2bde69eb4ac354672191e",
+   "localBlob": "208a261be37ac389b1e2bde69eb4ac354672191e",
+   "shaMatch": true,
+   "lineCount": 241,
+   "linesMatch": true,
+   "bytes": 82625
+  },
+  {
+   "sha": "0c7eaafbb9f719530191551f9645e793ab7af2ca",
+   "filename": "research/experiments/n11-closeout-window-structural-audit-13-one-hundred-seventy-fourth-host/output/structural-audit.txt",
+   "additions": 12,
+   "bannerBlob": "d1b85249172169b411428ab458736bc5fc17d1ad",
+   "localBlob": "d1b85249172169b411428ab458736bc5fc17d1ad",
+   "shaMatch": true,
+   "lineCount": 12,
+   "linesMatch": true,
+   "bytes": 597
+  },
+  {
+   "sha": "0c7eaafbb9f719530191551f9645e793ab7af2ca",
+   "filename": "research/experiments/n11-closeout-window-structural-audit-13-one-hundred-seventy-fourth-host/output/window-audit-data-174.json",
+   "additions": 1836,
+   "bannerBlob": "f2dc55193e8d910f286f4d07a6c56011163007d2",
+   "localBlob": "f2dc55193e8d910f286f4d07a6c56011163007d2",
+   "shaMatch": true,
+   "lineCount": 1836,
+   "linesMatch": true,
+   "bytes": 48009
+  },
+  {
+   "sha": "0c7eaafbb9f719530191551f9645e793ab7af2ca",
+   "filename": "research/experiments/n11-closeout-window-structural-audit-13-one-hundred-seventy-fourth-host/scripts/closeout-window-structural-audit-13-one-hundred-seventy-fourth-host.py",
+   "additions": 217,
+   "bannerBlob": "f4465a0d8587bff2a920e09a46acde36687bb307",
+   "localBlob": "f4465a0d8587bff2a920e09a46acde36687bb307",
+   "shaMatch": true,
+   "lineCount": 217,
+   "linesMatch": true,
+   "bytes": 8523
+  },
+  {
+   "sha": "0c7eaafbb9f719530191551f9645e793ab7af2ca",
+   "filename": "research/log/2026-12-07-n11-closeout-window-structural-audit-13-one-hundred-seventy-fourth-host.md",
+   "additions": 70,
+   "bannerBlob": "56a644c4a01a5176325aab019f79fd5bdd5280e1",
+   "localBlob": "56a644c4a01a5176325aab019f79fd5bdd5280e1",
+   "shaMatch": true,
+   "lineCount": 70,
+   "linesMatch": true,
+   "bytes": 3521
+  }
+ ],
+ "totals": {
+  "commits": 7,
+  "paths": 38,
+  "added": 38,
+  "modified": 0,
+  "removed": 0,
+  "additions": 4445,
+  "deletions": 0,
+  "census_bytes": 228988,
+  "census_sha_exact": 38,
+  "census_lines_exact": 38,
+  "raw_null_additions": 0,
+  "log_less_commits": 3,
+  "merge_message_commits": 0,
+  "multi_experiment_ns_commits": 0
+ }
+}
