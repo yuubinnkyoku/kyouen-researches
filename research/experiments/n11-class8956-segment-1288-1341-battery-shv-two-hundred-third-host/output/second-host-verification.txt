@@ -1,0 +1,95 @@
+gate 0.1 PASS manifest sha256 pinned
+gate 0.2 PASS manifest entries 68==68
+gate 0.3 PASS 68/68 sha256 exact (bad=[])
+gate 1.1 PASS k18cal lines 9==9
+gate 1.2 PASS k18cal structure
+gate 1.3.pp1 PASS pp1 replay fields 4-8
+gate 1.3.pp2 PASS pp2 replay fields 4-8
+gate 1.4 PASS k18cal pp1==pp2 node-exact
+gate 1.5 PASS k18cal third prefix
+gate 1.6 PASS k18cal third key/clean
+gate 1.7 PASS k18 input pin
+gate 6.1.r1288 PASS r1288 input shape
+gate 6.1.r1289 PASS r1289 input shape
+gate 6.1.r1290 PASS r1290 input shape
+gate 6.1.r1291 PASS r1291 input shape
+gate 6.1.r1292 PASS r1292 input shape
+gate 6.1.r1293 PASS r1293 input shape
+gate 6.1.r1294 PASS r1294 input shape
+gate 6.1.r1295 PASS r1295 input shape
+gate 6.1.r1296 PASS r1296 input shape
+gate 6.1.r1297 PASS r1297 input shape
+gate 6.1.r1298 PASS r1298 input shape
+gate 6.1.r1299 PASS r1299 input shape
+gate 6.1.r1300 PASS r1300 input shape
+gate 6.1.r1301 PASS r1301 input shape
+gate 6.1.r1302 PASS r1302 input shape
+gate 6.1.r1303 PASS r1303 input shape
+gate 6.1.r1304 PASS r1304 input shape
+gate 6.1.r1305 PASS r1305 input shape
+gate 6.1.r1306 PASS r1306 input shape
+gate 6.1.r1307 PASS r1307 input shape
+gate 6.1.r1308 PASS r1308 input shape
+gate 6.1.r1309 PASS r1309 input shape
+gate 6.1.r1310 PASS r1310 input shape
+gate 6.1.r1311 PASS r1311 input shape
+gate 6.1.r1312 PASS r1312 input shape
+gate 6.1.r1313 PASS r1313 input shape
+gate 6.1.r1314 PASS r1314 input shape
+gate 6.1.r1315 PASS r1315 input shape
+gate 6.1.r1316 PASS r1316 input shape
+gate 6.1.r1317 PASS r1317 input shape
+gate 6.1.r1318 PASS r1318 input shape
+gate 6.1.r1319 PASS r1319 input shape
+gate 6.1.r1320 PASS r1320 input shape
+gate 6.1.r1321 PASS r1321 input shape
+gate 6.1.r1322 PASS r1322 input shape
+gate 6.1.r1323 PASS r1323 input shape
+gate 6.1.r1324 PASS r1324 input shape
+gate 6.1.r1325 PASS r1325 input shape
+gate 6.1.r1326 PASS r1326 input shape
+gate 6.1.r1327 PASS r1327 input shape
+gate 6.1.r1328 PASS r1328 input shape
+gate 6.1.r1329 PASS r1329 input shape
+gate 6.1.r1330 PASS r1330 input shape
+gate 6.1.r1331 PASS r1331 input shape
+gate 6.1.r1332 PASS r1332 input shape
+gate 6.1.r1333 PASS r1333 input shape
+gate 6.1.r1334 PASS r1334 input shape
+gate 6.1.r1335 PASS r1335 input shape
+gate 6.1.r1336 PASS r1336 input shape
+gate 6.1.r1337 PASS r1337 input shape
+gate 6.1.r1338 PASS r1338 input shape
+gate 6.1.r1339 PASS r1339 input shape
+gate 6.1.r1340 PASS r1340 input shape
+gate 6.1.r1341 PASS r1341 input shape
+gate 2.1 PASS gate lines 864==864
+gate 2.2 PASS 54x4x4 tagged block structure
+gate 2.3 PASS 4/4 node-exact per row (replay fields 4-8)
+gate 2.4 PASS key/legal agreement vs inputs 54/54
+gate 2.5 PASS all caps 15M, all resolved (no INDET, no 30M)
+gate 3.1 PASS third lines 108==108
+gate 3.2 PASS A/B node-identical (fields 1-8,10-), clean, 54/54
+gate 3.3 PASS third key/legal agreement 54/54
+gate 3.4 PASS two-implementation agreement 54/54
+gate 4.1 PASS csv header+55 rows
+gate 4.2 PASS csv re-derivation 54/54
+gate 4.3 PASS sums gate 304834840==304834840 third 352512952==352512952
+gate 4.4 PASS WIN rows [1292, 1321, 1332] with pinned node counts
+gate 5.1 PASS verify-report exact re-derivation (BAD=0)
+gate 6.2 PASS facts vs inputs 54/54
+gate 6.3 PASS queue 1288..1341
+gate 7.1 PASS 4 START lines with pins
+gate 7.2 PASS k18cal OK line
+gate 7.3 PASS 57 row-START lines, key/legal agree 54 rows
+gate 7.4 PASS 54 node-exact lines agree with transcripts
+gate 7.5 PASS 54 third lines agree with transcripts
+gate 7.6 PASS 90 SKIP lines
+gate 7.7 PASS r1331 restoration log line
+gate 7.8 PASS DONE line
+gate 8.1 PASS fresh-live binary/third pins
+gate 8.2 PASS fresh-live k18cal node-exact vs kit transcripts
+gate 8.3 PASS fresh-live WIN rows 1292/1321/1332 node-exact vs kit transcripts
+gate 8.4 PASS fresh-live r1331 pp1 node-exact (restoration cross-check)
+rc=0 failed=0
+

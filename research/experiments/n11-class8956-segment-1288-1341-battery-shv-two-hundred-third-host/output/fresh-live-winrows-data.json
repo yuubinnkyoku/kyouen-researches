@@ -1,0 +1,112 @@
+{
+ "pins": {
+  "host_bin_sha256": "36542394eb3f7ab0134d063626afde375f31f9569fb9254f6e28ffed4702b7fb",
+  "third_impl_sha256": "08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998",
+  "gate_protocol": "fresh-cold passes @15M: host_bin --n=11 --memo=22 --only=5 --exact-order=count --exact-replay=<row csv> --exact-replay-budget=15000000",
+  "third_protocol": "node third_impl.js --lo=<lo> --hi=<hi> --stones=5 --legal=<legal> --row=<row> --cap=15000000 (A/B pair)"
+ },
+ "meta": {
+  "host": "203rd-host session (long-term lane), 2026-12-07",
+  "nice": 19,
+  "note": "fresh independent re-measurement on a third host; k18 calibration, the three WIN rows of the 198th kit, and the r1331 pp1 restoration cross-check. Verdicts NOT consumed; all rows remain adoption-pending scratch."
+ },
+ "k18cal": {
+  "pp1": {
+   "text": "# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0\n# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi\nreplay,0,5,88,0,15000000,2,2794769,13,1152921504606848033,268435456\n# replay_done rows=1 wall_s=13\n",
+   "sha256": "1c14d04ce8aa9b9508ab9cfc42572cc2206c8e16911d3d3c2b7b58323d110bdf"
+  },
+  "pp2": {
+   "text": "# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0\n# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi\nreplay,0,5,88,0,15000000,2,2794769,13,1152921504606848033,268435456\n# replay_done rows=1 wall_s=13\n",
+   "sha256": "1c14d04ce8aa9b9508ab9cfc42572cc2206c8e16911d3d3c2b7b58323d110bdf"
+  },
+  "third": {
+   "text": "third,k18cal,5,88,88,2,3206199,1825665,22.41,1152921504606848033,268435456,clean,quads=95670,ttOverwrites=66792,memoPower=22\n",
+   "sha256": "32fccf7021e4428318a5c275ae3c61d40f976f89f18b2bda2568443f1c9a33fa"
+  }
+ },
+ "rows": {
+  "1292": {
+   "pp1": {
+    "text": "# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0\n# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi\nreplay,0,5,82,0,15000000,1,4296620,21,1153484729438175232,1040\n# replay_done rows=1 wall_s=21\n",
+    "sha256": "026930794687ed0fc89083611d01e582b410fa037dbf6b6f46535816a32ee4a2"
+   },
+   "pp2": {
+    "text": "# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0\n# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi\nreplay,0,5,82,0,15000000,1,4296620,15,1153484729438175232,1040\n# replay_done rows=1 wall_s=15\n",
+    "sha256": "ea863f1bee0aa6c6f08ae7acbe3cabba5195b0d47d9e4092cb50bffe6ad5e032"
+   },
+   "pp3": {
+    "text": "# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0\n# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi\nreplay,0,5,82,0,15000000,1,4296620,8,1153484729438175232,1040\n# replay_done rows=1 wall_s=8\n",
+    "sha256": "bbff4ceaca70577ac9a416855c84c6318669cdeff54ff65d235fffda45998cd7"
+   },
+   "pp4": {
+    "text": "# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0\n# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi\nreplay,0,5,82,0,15000000,1,4296620,9,1153484729438175232,1040\n# replay_done rows=1 wall_s=9\n",
+    "sha256": "4318beefa4a64642d588fed6ca9fea5221fe92a76383ceddc990a33543ad144e"
+   },
+   "third_A": {
+    "text": "third,1292,5,82,82,1,4902153,2868943,15.58,1153484729438175232,1040,clean,quads=95670,ttOverwrites=848808,memoPower=22\n",
+    "sha256": "0e4af27ac7374076c01bf7f2617dedf93980193321a54cb20a3458f621da4d18"
+   },
+   "third_B": {
+    "text": "third,1292,5,82,82,1,4902153,2868943,16.74,1153484729438175232,1040,clean,quads=95670,ttOverwrites=848808,memoPower=22\n",
+    "sha256": "399dd87aa07433b2f8bb10c1d1546454c8fc132348ceaab96caef39e3dc420a6"
+   }
+  },
+  "1321": {
+   "pp1": {
+    "text": "# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0\n# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi\nreplay,0,5,80,0,15000000,1,9512876,20,1152921779484753920,1048\n# replay_done rows=1 wall_s=20\n",
+    "sha256": "be8ef2a2822643fa1b06e5610a9dbdca0425340b15f8ee4cf5b0f86b484731e9"
+   },
+   "pp2": {
+    "text": "# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0\n# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi\nreplay,0,5,80,0,15000000,1,9512876,20,1152921779484753920,1048\n# replay_done rows=1 wall_s=20\n",
+    "sha256": "be8ef2a2822643fa1b06e5610a9dbdca0425340b15f8ee4cf5b0f86b484731e9"
+   },
+   "pp3": {
+    "text": "# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0\n# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi\nreplay,0,5,80,0,15000000,1,9512876,22,1152921779484753920,1048\n# replay_done rows=1 wall_s=22\n",
+    "sha256": "8e2841cd6dd4fc83e6cabf42a1505bd2100d9c10af310159e934df4d3929f1e5"
+   },
+   "pp4": {
+    "text": "# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0\n# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi\nreplay,0,5,80,0,15000000,1,9512876,22,1152921779484753920,1048\n# replay_done rows=1 wall_s=22\n",
+    "sha256": "8e2841cd6dd4fc83e6cabf42a1505bd2100d9c10af310159e934df4d3929f1e5"
+   },
+   "third_A": {
+    "text": "third,1321,5,80,80,1,11198331,6299638,36.04,1152921779484753920,1048,clean,quads=95670,ttOverwrites=7004027,memoPower=22\n",
+    "sha256": "7c2ae79e0e3a90557df078c58073d999217a720f9c648db85a9f8bdccd256337"
+   },
+   "third_B": {
+    "text": "third,1321,5,80,80,1,11198331,6299638,34.58,1152921779484753920,1048,clean,quads=95670,ttOverwrites=7004027,memoPower=22\n",
+    "sha256": "a53cacfa47f4bee100b4b9dc97786586c10f4e929b594a0616c0de6e8bacf409"
+   }
+  },
+  "1332": {
+   "pp1": {
+    "text": "# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0\n# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi\nreplay,0,5,76,0,15000000,1,8241616,17,1152921779484753920,1072\n# replay_done rows=1 wall_s=17\n",
+    "sha256": "df694694f8b81444b7ed22cf15e3ca0ce03b9b70a0362b650e018861afc8dd1f"
+   },
+   "pp2": {
+    "text": "# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0\n# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi\nreplay,0,5,76,0,15000000,1,8241616,17,1152921779484753920,1072\n# replay_done rows=1 wall_s=17\n",
+    "sha256": "df694694f8b81444b7ed22cf15e3ca0ce03b9b70a0362b650e018861afc8dd1f"
+   },
+   "pp3": {
+    "text": "# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0\n# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi\nreplay,0,5,76,0,15000000,1,8241616,18,1152921779484753920,1072\n# replay_done rows=1 wall_s=18\n",
+    "sha256": "67bf04b9509db8e09730f1d8465d43b6acc8c137b8402dba44fec2e5610495b0"
+   },
+   "pp4": {
+    "text": "# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0\n# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi\nreplay,0,5,76,0,15000000,1,8241616,17,1152921779484753920,1072\n# replay_done rows=1 wall_s=17\n",
+    "sha256": "df694694f8b81444b7ed22cf15e3ca0ce03b9b70a0362b650e018861afc8dd1f"
+   },
+   "third_A": {
+    "text": "third,1332,5,76,76,1,9555487,5467770,29.49,1152921779484753920,1072,clean,quads=95670,ttOverwrites=5361192,memoPower=22\n",
+    "sha256": "9711e20a861e592596e6298f1c0e5306a21f34ee4211ac54ac8a62feb2fd464c"
+   },
+   "third_B": {
+    "text": "third,1332,5,76,76,1,9555487,5467770,29.90,1152921779484753920,1072,clean,quads=95670,ttOverwrites=5361192,memoPower=22\n",
+    "sha256": "3bfa0e8de2aeb1fa31b491c932be72c7163e3ccf865478cbbcde55e4d62728e3"
+   }
+  }
+ },
+ "r1331_pp1": {
+  "text": "# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0\n# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi\nreplay,0,5,97,0,15000000,2,5651361,11,1157495472978395140,262144\n# replay_done rows=1 wall_s=11\n",
+  "sha256": "46d294cbf5f4c0714947fd281ddd27defa883c0c475bc2474da67cd0ae343e65"
+ }
+}
+
