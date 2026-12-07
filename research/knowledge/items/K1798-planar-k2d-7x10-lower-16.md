@@ -4,7 +4,7 @@ title: 平面 K_2D(7,10) ≥ 16（a=7 列 m=10 の最初の確定下界・k=16 =
 kind: proposition
 status: proved
 topics: [circle-4, planar-grid, capacity, column-exact, stabilization-length, sa-heuristic, lower-bound]
-aliases: [k2d 7x10 lower bound 16, k2d 7x10 witness, a7 column m10, k2d 3a-5 type, sa all-seeds-found first case]
+aliases: [k2d 7x10 lower bound 16, k2d 7x10 witness, a7 column m10, k2d 3a-5 type, sa all-seeds-found first case, k2d 10x7 transpose, k2d 8x10 embedding]
 relations:
 - type: extends
   target: K1791
@@ -87,6 +87,11 @@ scope: >-
 6. **次の課題**: k=17 (=3a−4) の完全列挙（列不足和 4・pack_enum6・
    交叉検証済み）で K_2D(7,10) = 16 か ≥ 17 かが決定する。
    =16 なら a=7 の線形域 K=m+6 は m=10 まで延伸（m=10..14 の5連続）。
+7. **転置・埋め込みの系（追記）**: 禁止条件は座標転置で不変なので
+   **K_2D(10,7) ≥ 16**（a=10 列最初の確定値）も従う。また 7×10 は
+   8×10 に埋め込み可能なので **K_2D(8,10) ≥ 16** も従う
+   （旧下界は (6,10)=15 の埋め込みによる 15）。いずれも主張1の
+   witness の自明な系であり、独立の計算は不要。
 
 ## 方式
 
