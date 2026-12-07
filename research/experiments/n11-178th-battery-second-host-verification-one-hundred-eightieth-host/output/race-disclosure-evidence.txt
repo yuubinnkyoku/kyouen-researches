@@ -1,0 +1,41 @@
+=== RACE EVIDENCE: lane34948.log (merged final state, knowledge mount) ===
+--- all 3 driver banners ---
+2026-12-07 09:13:27 LANE34948_START pid=719 deadline=1796645607 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+2026-12-07 10:10:58 LANE34948_START pid=238 deadline=1796645456 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+2026-12-07 10:37:44 LANE34948_START pid=438 deadline=1796650663 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+--- SKIP line count (31 by pid 238 + 50 by pid 438 = 81) ---
+81
+--- clobber fragments between pid438 banner and its SKIP sweep (log lines 188-190) ---
+2026-12-07 10:37:44 LANE34948_START pid=438 deadline=1796650663 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+00 result=2 nodes=6159219
+10:37:20 START r1232 key=1152921504608945153:70368744177664 legal=93
+--- pid 438 driver r1231-r1233 + DONE (its own lines) ---
+10:37:20 START r1232 key=1152921504608945153:70368744177664 legal=93
+10:37:53 START r1231 key=1152921504606848003:70368744177664 legal=84
+10:38:15 r1231 15M 4/4 node-exact result=2 nodes=5265573
+10:38:56 r1231 third pair node-identical cap=15000000 result=2 nodes=6159219
+10:38:56 START r1232 key=1152921504608945153:70368744177664 legal=93
+10:40:09 r1232 third pair node-identical cap=15000000 result=2 nodes=5377280
+10:40:09 START r1233 key=1152921504606848001:105553116266496 legal=93
+10:41:12 r1233 15M 4/4 node-exact result=2 nodes=7420733
+10:41:41 r1233 third pair node-identical cap=15000000 result=2 nodes=8822744
+10:41:41 LANE34948_DONE (queue complete)
+--- final 2 lines present on the mount but ABSENT from the published log copy ---
+10:41:41 r1233 third pair node-identical cap=15000000 result=2 nodes=8822744
+10:41:41 LANE34948_DONE (queue complete)
+
+=== PUBLISHED LOG TAIL (kit output/lane34948.log, commit 7025cd06) ===
+10:40:09 r1232 third pair node-identical cap=15000000 result=2 nodes=5377280
+10:40:09 START r1233 key=1152921504606848001:105553116266496 legal=93
+10:41:12 r1233 15M 4/4 node-exact result=2 nodes=7420733
+--- published log DONE-line count: 0 ---
+
+=== r1233 third file mtimes (out-of-order: B 10:40 [pid 238] vs A 10:41 [pid 438]) ===
+-rw-r--r-- 1 root root 131 10:41:41 _n11-163rd-class34948-lane/output/r1233.third.A.15000000
+-rw-r--r-- 1 root root 131 10:40:20 _n11-163rd-class34948-lane/output/r1233.third.B.15000000
+-rw-r--r-- 1 root root  34 10:41:41 _n11-163rd-class34948-lane/output/r1233.third.done
+
+=== r1233 A-side wallS: local mount vs published raw-third.txt ===
+r1233,15000000,A,third,1233,5,93,93,2,8822744,4659446,27.92,1152921504606848001,105553116266496,clean,quads=95670,ttOverwrites=4628461,memoPower=22
+r1233,15000000,A,third,1233,5,93,93,2,8822744,4659446,25.19,1152921504606848001,105553116266496,clean,quads=95670,ttOverwrites=4628461,memoPower=22
+--- nodes identical (8822744), wallS differs (27.92 local vs 25.19 published): wallS is excluded from third-pair identity (fields 1-8,10-) ---
