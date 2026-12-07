@@ -86,7 +86,7 @@ scope: >-
 
 - 下界 witness は hunt20_sa.js（K1790 出版コード・xorshift seed 指定）で
   発見し、verify_witness.py（Python/Fraction・外心明示・列挙器とコード非共有）
-  で検査。catalog は 8×11（sha256 pin 9d876bc1…・36,240 quads・
+  で検査。catalog は 8×11（sha256 pin 62c18a02…・36,240 quads（2026-12-07 errata 修正: 初出では 8×10 の pin 9d876bc1… を誤記。quads 数 36,240 は初出から正しく、計算・検証には影響なし）・
   gen_catalog --verify PASS・DET=0 健全性+完全性双方向）。
 - 構成的延長探索は extend_k23.js（catalog-free 直接 det 検査・
   K1794 addendum と同一コード・検証 5 ゲート PASS 済み）。
