@@ -1,0 +1,7 @@
+# pack_enum7 checkpoint/resume exactness test (v2.2 semantics)
+# Config: SE mode S1E=0,1 on (8,11), catalog quads_8x11.json (pin 62c18a02..., 36240 quads).
+# Uninterrupted run: found:false, nodes=143083402, dead=142216219, wall_ms=56867.
+# Interrupted run: 42 consecutive budget-exit cycles (budgetMs=1500, ckpt save every 15s
+# within each cycle) followed by a completing cycle; final line semantically identical
+# (found/nodes/dead/witness all equal; wall_ms differs by construction).
+# Conclusion: multi-session resume loses no nodes and finds the same result.

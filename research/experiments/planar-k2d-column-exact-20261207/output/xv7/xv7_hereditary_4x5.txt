@@ -1,0 +1,5 @@
+# Hereditary consistency: published xv6 (4,5) k=8 brute (142 safe sets, byte-identical
+# regeneration) vs new k=7 brute (2816 safe sets).
+# Every 7-subset of every k=8 safe set must be safe (safety is downward-hereditary).
+# Checked incidences: 142 x 8 = 1136; misses: 0. CONSISTENT.
+# Also cross-validates the k=7 brute against the published k=8 census (xv6).

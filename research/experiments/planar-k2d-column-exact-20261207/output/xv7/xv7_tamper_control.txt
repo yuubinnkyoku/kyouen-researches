@@ -1,0 +1,8 @@
+configs to run: 24
+TAMPER control fired on ["3P1S",{"TRIP1S":"0,1,2,3"}]
+PER-CONFIG COMPLETENESS FAIL ["3P1S",{"TRIP1S":"0,1,2,3"}] found= true bruteMatch= 216
+brute patterns: {"23":64,"113":252,"122":1600,"1112":900}
+positive configs: 23 negative: 1
+brute sets found as witnesses: 23 / 2816
+soundness/mode/config-columns/completeness fails: 1 pattern-closure fails: 0 brute sets not orbit-covered: 0
+VERDICT: FAIL

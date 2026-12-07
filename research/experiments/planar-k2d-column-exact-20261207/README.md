@@ -191,6 +191,47 @@ k 点安全集合の列不足 d_i = 3 − n_i ≥ 0 の和は 3a − k。**各�
    （519,053,932/516,694,596/false・1,342,711,942/1,336,608,660/false。
    det_S_2.json・det_2P_1_3.json・det_status.txt）。
 
+## pack_enum7（k=3a−5 列挙器）と xv7 交叉検証（追記 12:45Z）
+
+`scripts/pack_enum7.js`: pack_enum6 を拡張し**欠損和 5（k=3a−5）**を網羅する列挙器。
+既存モード（T/P/2P/S/3P/PS/E/4P/2P1S/S2/PE）のコードパスは pack_enum6 と
+意味等価（(4,7) 10構成で回帰照合・`output/xv7/xv7_regression_equiv.txt`）。
+新モードは欠損 5 の分割 {1,1,1,1,1}/{1,1,1,2}/{1,2,2}/{1,1,3}/{2,3} に対応する
+**5P/3P1S/P2S/2P1E/SE の5族**（x 反射軌道の代表制約は各モードのヘッダ論法。
+5P: 和 ≤ ⌊5(a−1)/2⌋、3P1S: ≤ 2(a−1)、P2S/2P1E: ≤ ⌊3(a−1)/2⌋、SE: ≤ a−1）。
+checkpoint/resume は 42 中断サイクルで無中断実行と意味完全一致
+（`output/xv7/xv7_resume_equiv.txt`・(8,11) SE 構成 143,083,402 nodes）。
+
+**xv7 交叉検証**（`scripts/xv7_driver.js`・`output/xv7/`）: 構造仮定なし brute
+（brute.js --all）と 7 箱で照合。xv6 より強い**構成ごとの完全性検査**を追加:
+各構成の列割り当てに一致する brute 安全集合数 matchCount に対し
+`run.found === (matchCount > 0)` を全構成で機械検証（探索漏れ・幻発見の両方を捕捉）。
+
+| 箱 | k | brute 安全集合 | パターン分布 (23/113/122/1112/11111) | 判定 |
+|---|---|---|---|---|
+| (4,5) | 7 | 2,816 | 64/252/1600/900/−（5P は a=4 で構造的不可能） | PASS |
+| (4,6) | 7 | 33,060 | 1692/4236/17420/9712/− | PASS |
+| (4,7) | 7 | 187,296 | 12824/27676/95032/51764/− | PASS |
+| (5,5) | 10 | 0（全陰性対照・既刊 K_2D(5,5)=9 と整合） | − | PASS |
+| (5,6) | 10 | 392 | 0/6/76/276/34 | PASS |
+| (5,7) | 10 | 34,278 | 388/2378/10960/18696/1856 | PASS |
+| (5,8) | 10 | 716,008 | 14664/63520/244582/358380/34862 | PASS |
+
+全 7 箱で soundness（実行 witness ∈ brute 集合）・モード意味論・構成列一致・
+構成ごとの完全性・軌道被覆 0 fail。5 モードすべてに陽性対照（(5,6)/(5,7)/(5,8)
+の 11111・1112・122・113・23）。2 走 byte-identical（5 箱・`xv7_r2_*.txt`）。
+TAMPER 対照は意図的不整合を正しく検出（`xv7_tamper_control.txt`）。
+hereditary 整合: 既刊 xv6 (4,5) k=8 の 142 集合の全 7 点部分集合 1,136 件が
+k=7 brute に全含（`xv7_hereditary_4x5.txt`）。大型 dump（4x6/4x7/5x7/5x8）は
+概要+sha256 pin のみ出版（`brute_*_summary.json`・xv6 の先例に同じ）。
+使用 catalog は 7 個とも gen_catalog --verify PASS・pin は `xv7_catalog_pins.txt`。
+
+**レーン（進行中・本コミット時点で主張なし）**: (8,13) k=21（3a−3・pack_enum5・
+64 構成: 3P 28 + PS 32 + E 4）と (8,11) k=19（3a−5・pack_enum7・384 構成:
+5P 28 + 3P1S 156 + P2S 84 + 2P1E 84 + SE 32）の完全列挙を起動
+（checkpoint/resume・900s budget loop・ SKIP-done）。全陰性なら
+K_2D(8,13)=20（下界は K1801）・K_2D(8,11)=18（下界は K1799）が確定する。
+
 ## 観測（予想であり定理ではない）
 
 - a=6 列: (6,6)=11, (6,7)=13, (6,8)=13, **(6,9)=14, (6,10)=15, (6,11)=16,
@@ -254,6 +295,10 @@ k 点安全集合の列不足 d_i = 3 − n_i ≥ 0 の和は 3a − k。**各�
   列挙器（k=3a−4 対応・(4,5)/(4,6) 交叉検証済み・本パッケージの新設計）
 - `scripts/xv6_driver.js`, `scripts/t710_runner.sh`, `scripts/t710_configs.txt`:
   xv6 交叉検証ドライバと t710 レーンの runner・軌道設定 116ラン
+- `scripts/pack_enum7.js`: T/P/2P/S/3P/PS/E/4P/2P1S/S2/PE に 5P/3P1S/P2S/2P1E/SE
+  を加えた列挙器（k=3a−5 対応・7 箱交叉検証済み・本パッケージの新設計）
+- `scripts/xv7_driver.js`, `output/xv7/`: xv7 交叉検証ドライバと 7 箱の検査結果
+  （構成ごとの完全性検査付・brute dump は小箱全文+大箱概要+pin）
 - `catalog_sha256.txt`: 使用 catalog の sha256 pin（catalog 本体は非出版・再生成可）
 
 ## エピステミック状態
