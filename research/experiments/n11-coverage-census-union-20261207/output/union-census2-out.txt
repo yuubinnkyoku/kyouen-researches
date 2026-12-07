@@ -1,0 +1,35 @@
+worklist rows: 63758
+measured rows total (union): 1737  with gate result: 1031  WIN=263 LOSS=768 INDET=0
+INDET rows (unresolved at best cap): []
+true conflicts: 0
+dup groups >=2 measured: 10  PASS(node-exact): 10  FAIL: 0
+unique keys with >=1 measurement: 1563 of 59962 (2.61%)
+contiguous measured prefix: rows 1..989
+gaps in 1..2165 (21):
+  rows 990..1021  (32 rows)
+  rows 1058..1074  (17 rows)
+  rows 1348..1395  (48 rows)
+  rows 1398..1450  (53 rows)
+  rows 1453..1670  (218 rows)
+  rows 1763..1780  (18 rows)
+  rows 1814..1835  (22 rows)
+  rows 1889..1890  (2 rows)
+  rows 1938..1945  (8 rows)
+  rows 1993..1997  (5 rows)
+  rows 1999..2000  (2 rows)
+  rows 2003..2009  (7 rows)
+  rows 2011..2039  (29 rows)
+  rows 2041..2049  (9 rows)
+  rows 2051..2055  (5 rows)
+  rows 2062..2064  (3 rows)
+  rows 2066..2098  (33 rows)
+  rows 2100..2106  (7 rows)
+  rows 2108..2152  (45 rows)
+  rows 2154..2163  (10 rows)
+  rows 2165..2165  (1 rows)
+ledger-only coverage rows (no raw .done in scanned dirs): 706
+  sample: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+dumped measured-rows-union.csv
+classes total: 789  fully-measured: 25  partial: 111  untouched: 653
+fully-measured classes: ['1518', '2634', '5535', '5687', '5690', '5830', '8106', '8785', '8811', '8956', '10968', '12643', '12857', '13758', '14103', '16131', '16513', '16901', '16930', '19749', '23482', '23964', '31600', '34263', '34948']
+worklist rows inside fully-measured classes: 1290
