@@ -1,0 +1,27 @@
+[0.1 own kit layout (driver at scripts/, capture at output/)] PASS
+[0.2 own MANIFEST-sha256 intake (all listed files exact)] PASS  4/4 entries exact
+[0.3 mirror-180k2 dir argument with all 15 kit files present] PASS  all present
+[1.1 mirror-180k2 sha256 pins (15 files)] PASS  15/15
+[1.2 mirror-180k2 git blob sha1 pins (15 files, locally recomputed)] PASS  15/15
+[1.3 mirror-180k2 MANIFEST self-consistency (14 entries re-hash)] PASS  14/14 exact
+[2.1 180th-driver reruns: 3 runs rc=0] PASS  rcs=[0, 0, 0]
+[2.2 180th-driver reruns: byte-identical, md5 pin, stdout size pin] PASS  md5=a8cc6838d9e167b3c04526675166f46f bytes=364
+[2.3 published verify-gates-output.txt == rerun stdout + trailing 'rc=0' line (capture convention)] PASS  report=369B expect=369B
+[3.1 raw structure: 4 third lines well-formed (15 fields, tagged fields parse)] PASS  4/4 well-formed
+[3.2 A/B pair node-identity per row on fields 1-8,10- (wallS excluded)] PASS  2/2 pairs node-identical
+[3.3 verdicts/nodes/status/budget vs pinned constants] PASS  r724 1/31766947/clean, r730 2/31233637/clean, both <60M
+[3.4 stronger pins: field 7, quads, ttOverwrites, memoPower per row; wallS positive] PASS  f7/quads/ttOverwrites/memoPower pinned; wallS positive
+[3.5 two-implementation agreement with the 150th-host gate constants] PASS  r724 WIN(1) 26474935 @30M; r730 LOSS(2) 25735327 @30M
+[3.6 err sidecars: exact benign UNDICI-EHPA pair (pids 200/201/232/233), nothing else] PASS  4/4 sidecars exactly the benign warning pair
+[3.7 summary document quotes exactly the 4 raw 60M lines; 30M reference lines match gate constants] PASS  4 raw 60M lines + 2 30M reference lines quoted exactly
+[3.8 mirrored driver source: FACTS result == gate_result for both rows (V4-redundancy note, machine-checked)] PASS  FACTS result == gate_result on both rows
+[4.1 verified kit README carries the epistemic-state banner (UNKNOWN, no verdict consumed)] PASS
+
+summary: ALL GATES PASS
+
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and
+all closure classes (31600 included) remain UNKNOWN at every
+point of this kit. Second-host verification only: no verdict
+consumed, no measurement made; nodes/wall_s figures in the
+verified kit's raws are df-pn bookkeeping owned by its lane.
