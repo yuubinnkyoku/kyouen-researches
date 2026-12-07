@@ -1,0 +1,1825 @@
+{
+ "window": "(2a6e821a4151d27848baa3327fcfc044ada0765b, 71dae0bd5f28cd3e95e048dd08f1089675f24dcf]",
+ "window_start_exclusive": "2a6e821a4151d27848baa3327fcfc044ada0765b",
+ "window_end": "71dae0bd5f28cd3e95e048dd08f1089675f24dcf",
+ "commits": [
+  {
+   "sha": "223d8ca15575fec311faabe02f334ae32c9cdbb5",
+   "date": "2026-12-07T11:51:05Z",
+   "message": "K1802: planar K_2D(9,14) >= 22 (a=9 column second value, linear regime K=m+a-1 two consecutive; SA witness seed 5 after 4 plateau seeds, Fraction 7315 quads 0 viol by two independent implementations; constructive extension negative for all 18 embeddable published bases incl. the (9,13) k21 witness at need 1 - both modes complete; upper bound 27 via K1758; experiment README + 11 output files + MANIFEST 59)",
+   "stats": {
+    "additions": 926,
+    "deletions": 2
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/MANIFEST-sha256.txt",
+     "status": "modified",
+     "additions": 13,
+     "deletions": 2
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/README.md",
+     "status": "modified",
+     "additions": 15,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/ext_9x14_k22_all.json",
+     "status": "added",
+     "additions": 317,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/ext_9x14_k22_new.json",
+     "status": "added",
+     "additions": 317,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/extend_k23_a9t14.js",
+     "status": "added",
+     "additions": 136,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/indep_verify_9x14_k22_s5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/sa_9x14_k22_s1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/sa_9x14_k22_s2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/sa_9x14_k22_s3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/sa_9x14_k22_s4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/sa_9x14_k22_s5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/verify_9x14_k22_s5.json",
+     "status": "added",
+     "additions": 12,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/wit_9x14_k22_s5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/knowledge/items/K1802-planar-k2d-9x14-lower-22.md",
+     "status": "added",
+     "additions": 95,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-planar-k2d-a9-column-open.md",
+     "status": "modified",
+     "additions": 14,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "f3ac471eedc0ac8fdf05c0eedbe4eca52b41457b",
+   "date": "2026-12-07T12:00:51Z",
+   "message": "n11 182nd host: closeout window structural audit 17 - window (fb394c58, 2a6e821a] 20 commits (incl. this session's own 181st audit-16 SH publish and the 179th audit-16, self-audited), 199 changed paths (185 added + 14 modified), addsSum==additions 20/20 and deletions 20/20 exact, 0 raw-nulls, strictly increasing timestamps, linear (0 merges), FULL blob census 199/199 git sha1 exact (616,769 bytes) + 185/185 added-file line counts, edd3b647=56 files=2 pages (first multi-page get_commit since the audit-15 pagination pitfall), 12 log-less commits disclosed, 29 gates + 5 tamper controls, 4 runs byte-identical (md5 ed2d57a1); audit-only, verdicts NOT consumed, 11x11 UNKNOWN",
+   "stats": {
+    "additions": 4301,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-17-one-hundred-eighty-second-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 5,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-17-one-hundred-eighty-second-host/README.md",
+     "status": "added",
+     "additions": 107,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-17-one-hundred-eighty-second-host/output/structural-audit.txt",
+     "status": "added",
+     "additions": 36,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-17-one-hundred-eighty-second-host/output/window-audit-data-182.json",
+     "status": "added",
+     "additions": 3830,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-17-one-hundred-eighty-second-host/scripts/closeout-window-structural-audit-17-one-hundred-eighty-second-host.py",
+     "status": "added",
+     "additions": 209,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-17-one-hundred-eighty-second-host/session-log.md",
+     "status": "added",
+     "additions": 57,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-closeout-window-structural-audit-17-one-hundred-eighty-second-host.md",
+     "status": "added",
+     "additions": 57,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "7f243085cae4d9fa092c9e9cb042e6af933c4105",
+   "date": "2026-12-07T12:06:19Z",
+   "message": "planar-k2d t710: (7,10) k=17 (=3a-4) complete enumeration 116 runs ALL found:false (4P 20 + 2P1S 60 + S2 12 + PE 24, total 14,102,243,640 nodes, pack_enum6, checkpoint/resume across 2 env resets) + runner + orbit configs",
+   "stats": {
+    "additions": 255,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_1_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_1_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_1_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_1_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_1_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_2_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_2_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_2_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_2_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_2_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_3_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_3_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_3_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_3_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_3_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_4_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_4_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_4_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_4_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_5_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_5_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_5_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_5_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_6_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_6_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_0_6_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_1_2_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_1_2_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_1_2_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_1_2_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_1_2_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_1_3_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_1_3_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_1_3_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_1_3_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_1_4_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_1_4_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_1_4_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_1_5_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_1_5_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_1_5_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_1_6_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_1_6_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_2_3_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_2_3_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_2_3_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_2_4_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_2_4_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_2_4_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_2_5_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_2_5_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_2_6_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_2_6_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_3_4_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_3_4_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_3_4_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_3_5_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_3_5_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_3_6_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_2P1S_4_5_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_0_1_2_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_0_1_2_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_0_1_2_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_0_1_2_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_0_1_3_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_0_1_3_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_0_1_3_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_0_1_4_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_0_1_4_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_0_1_5_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_0_2_3_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_0_2_3_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_0_2_3_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_0_2_4_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_0_2_4_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_0_3_4_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_1_2_3_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_1_2_3_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_1_2_3_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_4P_1_2_4_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_0_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_0_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_0_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_0_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_0_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_0_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_1_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_1_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_1_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_1_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_1_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_2_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_2_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_2_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_2_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_3_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_3_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_3_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_4_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_4_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_4_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_5_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_5_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_PE_6_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_S2_0_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_S2_0_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_S2_0_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_S2_0_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_S2_0_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_S2_0_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_S2_1_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_S2_1_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_S2_1_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_S2_1_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_S2_2_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t710/out_t710_S2_2_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/scripts/t710_configs.txt",
+     "status": "added",
+     "additions": 116,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/scripts/t710_runner.sh",
+     "status": "added",
+     "additions": 23,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "cf83b256777556fb2420e6787a6cb72a8fca0d86",
+   "date": "2026-12-07T12:10:18Z",
+   "message": "n11 183rd host: second-host verification of the 182nd closeout window structural audit 17 - mirror 6/6 git blob sha1 exact, unmodified driver 3 runs rc=0 byte-identical == published capture (md5 ed2d57a1), tamper T1-T5 rc=1 pinned fail sets, live re-collection 20 commits / 199 per-file records 0 mismatches (totals adds=10800 dels=24 paths=199), census sample 19/19 blob sha1 exact at pinned head 2a6e821a (all 11 unique modified + 8 largest added); 22 gates ALL PASS, fixed-point 3-run byte-identical capture; audit-only, verdicts NOT consumed, 11x11 UNKNOWN",
+   "stats": {
+    "additions": 2163,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-audit17-second-host-verification-one-hundred-eighty-third-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 4,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-audit17-second-host-verification-one-hundred-eighty-third-host/README.md",
+     "status": "added",
+     "additions": 69,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-audit17-second-host-verification-one-hundred-eighty-third-host/output/live-recol-audit17-183.json",
+     "status": "added",
+     "additions": 1757,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-audit17-second-host-verification-one-hundred-eighty-third-host/output/second-host-verification.txt",
+     "status": "added",
+     "additions": 26,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-audit17-second-host-verification-one-hundred-eighty-third-host/scripts/verify-audit17-second-host-one-hundred-eighty-third-host.py",
+     "status": "added",
+     "additions": 219,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-audit17-second-host-verification-one-hundred-eighty-third-host.md",
+     "status": "added",
+     "additions": 88,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "3ffc5345a710c4d22d9ba98b1f223f1ac7b196a4",
+   "date": "2026-12-07T12:11:34Z",
+   "message": "planar-k2d xv6: cross-validate pack_enum6 (k=3a-4) against structure-free brute force: (4,5)+(4,6) k=8 all-config runs PASS (soundness + orbit coverage + mode semantics + pattern counts, 2 independent runs) + brute_4x5_k8.json (142 witnesses) + brute_4x6_k8_summary.json (7,284 safe sets, full dump pinned sha256 c4cb6f79...) + xv6_rerun.txt + pack_enum6.js + xv6_driver.js",
+   "stats": {
+    "additions": 525,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv6/brute_4x5_k8.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv6/brute_4x6_k8_summary.json",
+     "status": "added",
+     "additions": 65,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv6/xv6_rerun.txt",
+     "status": "added",
+     "additions": 17,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/scripts/pack_enum6.js",
+     "status": "added",
+     "additions": 372,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/scripts/xv6_driver.js",
+     "status": "added",
+     "additions": 70,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "4487e27be30a2006faae2b6fa14f0dac6ebcbe96",
+   "date": "2026-12-07T12:12:59Z",
+   "message": "planar-k2d experiment docs: README ((7,10)=16 exact via 116-run k=17 complete enumeration 14.1B nodes all found:false + a=8 sweep table + xv6 pack_enum6 cross-validation record) + MANIFEST-sha256 293->416 (t710 118 files + xv6 5 files + README re-pin 3624dc81)",
+   "stats": {
+    "additions": 159,
+    "deletions": 19
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/MANIFEST-sha256",
+     "status": "modified",
+     "additions": 124,
+     "deletions": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/README.md",
+     "status": "modified",
+     "additions": 35,
+     "deletions": 18
+    }
+   ]
+  },
+  {
+   "sha": "f18fabaec83fb1c2294b8c09b1283661c1eb2b54",
+   "date": "2026-12-07T12:13:52Z",
+   "message": "n11 184th host kit 1/3: audit-17 cross-method verification core - README + MANIFEST + session log + 55-gate driver (3 runs byte-identical md5 b93cd326, tamper T1-T8 all rc=1) + cross-method claims; full-coverage agreement 179+14+6 records 0 disagreements vs the 182nd sha-pinned census, version-pin layer 11 chains audit-16 cross-anchored, connector pinning pitfall (branch arg ignored, sha is correct) disclosed, 5ad8fdac full-sha transcription corrected before publish; audit-only, verdicts NOT consumed, 11x11 UNKNOWN",
+   "stats": {
+    "additions": 935,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-17-cross-method-one-hundred-eighty-fourth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 10,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-17-cross-method-one-hundred-eighty-fourth-host/README.md",
+     "status": "added",
+     "additions": 129,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-17-cross-method-one-hundred-eighty-fourth-host/output/cross-method-data-184.json",
+     "status": "added",
+     "additions": 127,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-17-cross-method-one-hundred-eighty-fourth-host/output/structural-audit.txt",
+     "status": "added",
+     "additions": 67,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-17-cross-method-one-hundred-eighty-fourth-host/scripts/closeout-window-structural-audit-17-cross-method-one-hundred-eighty-fourth-host.py",
+     "status": "added",
+     "additions": 544,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-17-cross-method-one-hundred-eighty-fourth-host/session-log.md",
+     "status": "added",
+     "additions": 58,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "70a36cd20f9bd5353d197d80e2ee05aeb7021cbd",
+   "date": "2026-12-07T12:14:03Z",
+   "message": "n11 184th host kit 2/3: audit-17 cross-method data files - sub-window dataset (19 commits (fb394c58, 29ee2c12], 193 paths, census 193/193 sha1 exact, version_pin layer: 173/179 added recon exact + 6 chain-covered exceptions + 11 patch chains, corrections) + version-pin data (11 chains with patches, 6 added bases reconstructed from adding-commit patches, 5 pinned bases cross-anchored to the published audit-16 dataset); audit-only, verdicts NOT consumed, 11x11 UNKNOWN",
+   "stats": {
+    "additions": 5108,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-17-cross-method-one-hundred-eighty-fourth-host/output/subwindow-audit-data-184.json",
+     "status": "added",
+     "additions": 4733,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-17-cross-method-one-hundred-eighty-fourth-host/output/version-pin-data.json",
+     "status": "added",
+     "additions": 375,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "955cdcffe0c92ae61503ab30a48f0fae88a35ee7",
+   "date": "2026-12-07T12:14:14Z",
+   "message": "n11 184th host kit 3/3: audit-17 cross-method verification publish - stored verbatim copies of the 182nd published dataset (sha256-gated) and structural-audit capture + this host byte-identical rerun capture (md5 ed2d57a1) + session log; 55 gates ALL PASS, cross-method agreement 199 relevant records 0 disagreements, second-host-consistent driver rerun, connector pinning pitfall disclosed and repaired; audit-only, verdicts NOT consumed, 11x11 UNKNOWN",
+   "stats": {
+    "additions": 3945,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-17-cross-method-one-hundred-eighty-fourth-host/output/182nd-published/structural-audit-published.txt",
+     "status": "added",
+     "additions": 36,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-17-cross-method-one-hundred-eighty-fourth-host/output/182nd-published/structural-audit-rerun.txt",
+     "status": "added",
+     "additions": 36,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-17-cross-method-one-hundred-eighty-fourth-host/output/182nd-published/window-audit-data-182.json",
+     "status": "added",
+     "additions": 3830,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-closeout-window-structural-audit-17-cross-method-one-hundred-eighty-fourth-host.md",
+     "status": "added",
+     "additions": 43,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "44783134ca8f2c763d0b4ddaeef0b6d96001c7c6",
+   "date": "2026-12-07T12:14:42Z",
+   "message": "K1803: planar K_2D(7,10)=16 exact (a=7 column m=10..16 complete; k=17 =3a-4 complete enumeration 116 runs 14.1B nodes all found:false + xv6-validated pack_enum6; lower bound K1798 k=16 SA x4; linear regime K=m+6 now five consecutive m=10..14) + log + K1798 related relation (range [16,21] closed by K1803)",
+   "stats": {
+    "additions": 139,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/knowledge/items/K1798-planar-k2d-7x10-lower-16.md",
+     "status": "modified",
+     "additions": 3,
+     "deletions": 0
+    },
+    {
+     "filename": "research/knowledge/items/K1803-planar-k2d-7x10-exact-16.md",
+     "status": "added",
+     "additions": 87,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-planar-k2d-7x10-exact-16.md",
+     "status": "added",
+     "additions": 49,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "f2296596947e87c03fd438b6deab5bff482f3019",
+   "date": "2026-12-07T12:15:54Z",
+   "message": "n11 185th host: second-host verification of the 176th closeout window structural audit 15 - mirror 6/6 git blob sha1 exact, unmodified driver 3 runs rc=0 byte-identical == published capture (md5 4c0213ce), tamper T1-T5 rc=1 pinned fail sets identical to the 176th session record, live re-collection 16 commits / 153 per-file records 0 mismatches (totals adds=4057 dels=10 paths=153), census sample 11/11 blob sha1 exact at pinned head 19129fa5 (all 3 modified + 8 largest added); 21 gates ALL PASS, fixed-point 3-run byte-identical capture; host ordinal moved 184->185 (parallel session took 184th for audit-17 cross-method kits at 12:13Z); audit-only, verdicts NOT consumed, 11x11 UNKNOWN",
+   "stats": {
+    "additions": 1587,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-audit15-second-host-verification-one-hundred-eighty-fifth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 4,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-audit15-second-host-verification-one-hundred-eighty-fifth-host/README.md",
+     "status": "added",
+     "additions": 70,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-audit15-second-host-verification-one-hundred-eighty-fifth-host/output/live-recol-audit15-185.json",
+     "status": "added",
+     "additions": 1189,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-audit15-second-host-verification-one-hundred-eighty-fifth-host/output/second-host-verification.txt",
+     "status": "added",
+     "additions": 26,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-audit15-second-host-verification-one-hundred-eighty-fifth-host/scripts/verify-audit15-second-host-one-hundred-eighty-fifth-host.py",
+     "status": "added",
+     "additions": 218,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-audit15-second-host-verification-one-hundred-eighty-fifth-host.md",
+     "status": "added",
+     "additions": 80,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "61d25a4ce449f2e428bd9b3998b76cbc1525849e",
+   "date": "2026-12-07T12:16:37Z",
+   "message": "n11 183rd kit repair: README and session log gate count 22 -> 21 (the 22 counted the summary line; real gate lines = 21, capture and driver unchanged, byte-identical re-run confirmed ALL GATES PASS), MANIFEST README entry re-pinned; caught while applying the 154th session's checks-count lesson to the 185th kit",
+   "stats": {
+    "additions": 3,
+    "deletions": 3
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-audit17-second-host-verification-one-hundred-eighty-third-host/MANIFEST-sha256",
+     "status": "modified",
+     "additions": 1,
+     "deletions": 1
+    },
+    {
+     "filename": "research/experiments/n11-audit17-second-host-verification-one-hundred-eighty-third-host/README.md",
+     "status": "modified",
+     "additions": 1,
+     "deletions": 1
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-audit17-second-host-verification-one-hundred-eighty-third-host.md",
+     "status": "modified",
+     "additions": 1,
+     "deletions": 1
+    }
+   ]
+  },
+  {
+   "sha": "8947dbeaa8d6d5b5db9523ec68ff64b465cc319d",
+   "date": "2026-12-07T12:18:32Z",
+   "message": "n11 186th host: full-census second-host verification of the 176th closeout window structural audit 15 - mirror 6/6 sha256+git blob sha1 exact, unmodified driver 3 runs rc=0 byte-identical == published capture (md5 4c0213ce), tamper T1-T5 rc=1 pinned fail sets identical to the 176th record (T4 fires 9.2 modified-files disclosure gate), FULL census re-fetch 153/153 blob sha1 exact at pinned commit SHAs (Python hashlib, independent of the 176th pure-JS SHA-1; bytes 153/153 sum 269204, lines 153/153, status 153/153), live re-collection 16 commits / 153 per-file records 0 mismatches, digest-pinned rederivation data (commits 59cae007, census c4ce5a60); 37 gates ALL PASS, fixed-point 3-run byte-identical capture; extends the 185th host census sample (11/11, parallel session f2296596) to 100% coverage, distinct directory, no overwrite; audit-only, verdicts NOT consumed, 11x11 UNKNOWN",
+   "stats": {
+    "additions": 3203,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-audit15-full-census-second-host-verification-one-hundred-eighty-sixth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 4,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-audit15-full-census-second-host-verification-one-hundred-eighty-sixth-host/README.md",
+     "status": "added",
+     "additions": 127,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-audit15-full-census-second-host-verification-one-hundred-eighty-sixth-host/output/audit15-sh-rederivation-data.json",
+     "status": "added",
+     "additions": 2528,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-audit15-full-census-second-host-verification-one-hundred-eighty-sixth-host/output/second-host-verification.txt",
+     "status": "added",
+     "additions": 44,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-audit15-full-census-second-host-verification-one-hundred-eighty-sixth-host/scripts/verify-audit15-full-census-second-host-one-hundred-eighty-sixth-host.py",
+     "status": "added",
+     "additions": 392,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-audit15-full-census-second-host-verification-one-hundred-eighty-sixth-host/session-log.md",
+     "status": "added",
+     "additions": 54,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-audit15-full-census-second-host-verification-one-hundred-eighty-sixth-host.md",
+     "status": "added",
+     "additions": 54,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "fb931b6f31faf8a030abada6c8cca67804f4dafb",
+   "date": "2026-12-07T12:26:44Z",
+   "message": "K1758 erratum 3: saturation conjecture m_stab(a)=2a+1 refuted at a=5 (K1783: m_stab(5)=12) and a=7 (K1790: m_stab(7)=16); relations K1783/K1784/K1790 added; modified conjecture (even a: 2a+1, odd a>=5: 2a+2); a=8 decision state",
+   "stats": {
+    "additions": 20,
+    "deletions": 1
+   },
+   "files": [
+    {
+     "filename": "research/knowledge/items/K1758-planar-sum2-budget-column.md",
+     "status": "modified",
+     "additions": 20,
+     "deletions": 1
+    }
+   ]
+  },
+  {
+   "sha": "76cce4740d2d310fef1e18265d36da5a8ee542e8",
+   "date": "2026-12-07T12:29:49Z",
+   "message": "K1804: planar K_2D universal closures a=5,6,7 (K_2D(5,m)=15 forall m>=12, K_2D(6,m)=18 forall m>=13, K_2D(7,m)=21 forall m>=16) - embedding lower bound + column-cap upper bound; a=2..7 family tails complete; independent re-verification of the three 3a witnesses (BigInt determinant, catalog-free, 1365+3060+5985 quads 0 violations)",
+   "stats": {
+    "additions": 395,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-universal-closures-20261207/MANIFEST-sha256",
+     "status": "added",
+     "additions": 3,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-universal-closures-20261207/README.md",
+     "status": "added",
+     "additions": 67,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-universal-closures-20261207/output/indep_verify_3a_witnesses.json",
+     "status": "added",
+     "additions": 88,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-universal-closures-20261207/scripts/indep_verify_closure.js",
+     "status": "added",
+     "additions": 101,
+     "deletions": 0
+    },
+    {
+     "filename": "research/knowledge/items/K1804-planar-k2d-universal-closures-a567.md",
+     "status": "added",
+     "additions": 89,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-planar-k2d-universal-closures-a567.md",
+     "status": "added",
+     "additions": 47,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "5b0cd498c3f087687e6092fc058a84b903065685",
+   "date": "2026-12-07T12:33:30Z",
+   "message": "n11 187th host: second-host verification of the 181st kit (audit-16 SHV) - mirror 11/11 blob-exact, 181st driver 3 runs byte-identical == published capture, tamper T1-T5 exact, independent live re-derivation 7/7 commits + 64/64 census digests equal, 20-gate driver ALL PASS",
+   "stats": {
+    "additions": 1890,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-audit16-shv-second-host-verification-one-hundred-eighty-seventh-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 5,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-audit16-shv-second-host-verification-one-hundred-eighty-seventh-host/README.md",
+     "status": "added",
+     "additions": 108,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-audit16-shv-second-host-verification-one-hundred-eighty-seventh-host/output/audit16-shv-reverification-data.json",
+     "status": "added",
+     "additions": 1199,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-audit16-shv-second-host-verification-one-hundred-eighty-seventh-host/output/shv-verification.txt",
+     "status": "added",
+     "additions": 29,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-audit16-shv-second-host-verification-one-hundred-eighty-seventh-host/scripts/verify-audit16-shv-second-host-one-hundred-eighty-seventh-host.py",
+     "status": "added",
+     "additions": 398,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-audit16-shv-second-host-verification-one-hundred-eighty-seventh-host/session-log.md",
+     "status": "added",
+     "additions": 61,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-audit16-shv-second-host-verification-one-hundred-eighty-seventh-host.md",
+     "status": "added",
+     "additions": 90,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "c50d83e39ca1d40ec85aa83b2ad607f6b01caa86",
+   "date": "2026-12-07T12:38:44Z",
+   "message": "planar-k2d: pack_enum7 (deficit-5 / k=3a-5 enumerator, 5 new modes) + xv7 cross-validation 7 boxes ALL PASS (config-level completeness check added); lanes launched: (8,13) k=21 and (8,11) k=19 - tool+verification only, no K-value claims",
+   "stats": {
+    "additions": 872,
+    "deletions": 1
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/MANIFEST-sha256",
+     "status": "modified",
+     "additions": 27,
+     "deletions": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/README.md",
+     "status": "modified",
+     "additions": 45,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/brute_4x5_k7.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/brute_4x6_k7_summary.json",
+     "status": "added",
+     "additions": 17,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/brute_4x7_k7_summary.json",
+     "status": "added",
+     "additions": 17,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/brute_5x5_k10.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/brute_5x6_k10.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/brute_5x7_k10_summary.json",
+     "status": "added",
+     "additions": 18,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/brute_5x8_k10_summary.json",
+     "status": "added",
+     "additions": 18,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/xv7_4x5_out.txt",
+     "status": "added",
+     "additions": 6,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/xv7_4x6_out.txt",
+     "status": "added",
+     "additions": 6,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/xv7_4x7_out.txt",
+     "status": "added",
+     "additions": 6,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/xv7_5x5_out.txt",
+     "status": "added",
+     "additions": 6,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/xv7_5x6_out.txt",
+     "status": "added",
+     "additions": 6,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/xv7_5x7_out.txt",
+     "status": "added",
+     "additions": 6,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/xv7_5x8_out.txt",
+     "status": "added",
+     "additions": 6,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/xv7_catalog_pins.txt",
+     "status": "added",
+     "additions": 7,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/xv7_hereditary_4x5.txt",
+     "status": "added",
+     "additions": 5,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/xv7_r2_4x5.txt",
+     "status": "added",
+     "additions": 6,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/xv7_r2_4x6.txt",
+     "status": "added",
+     "additions": 6,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/xv7_r2_4x7.txt",
+     "status": "added",
+     "additions": 6,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/xv7_r2_5x6.txt",
+     "status": "added",
+     "additions": 6,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/xv7_r2_5x7.txt",
+     "status": "added",
+     "additions": 6,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/xv7_regression_equiv.txt",
+     "status": "added",
+     "additions": 13,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/xv7_resume_equiv.txt",
+     "status": "added",
+     "additions": 7,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/xv7/xv7_tamper_control.txt",
+     "status": "added",
+     "additions": 8,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/scripts/pack_enum7.js",
+     "status": "added",
+     "additions": 461,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/scripts/xv7_driver.js",
+     "status": "added",
+     "additions": 85,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-planar-k2d-pack-enum7-xv7.md",
+     "status": "added",
+     "additions": 69,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "dcd05a6097acda05688f92d1fd1ae5fcc4fe6413",
+   "date": "2026-12-07T12:44:25Z",
+   "message": "n11 188th host: second-host verification of the 180th kit (class-5690 indef-100m battery SHV) - mirror 33/33 git blob sha1 exact (5 + 28), 180th driver 3 staged reruns byte-identical md5 04848d65, capture convention pinned (report == stdout + rc=0 line), independent re-derivation 41 checks bad=0 + 24-gate driver ALL PASS, tamper T1-T5 exact",
+   "stats": {
+    "additions": 970,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-indef100m-battery-class5690-shv-second-host-verification-one-hundred-eighty-eighth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 5,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-indef100m-battery-class5690-shv-second-host-verification-one-hundred-eighty-eighth-host/README.md",
+     "status": "added",
+     "additions": 123,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-indef100m-battery-class5690-shv-second-host-verification-one-hundred-eighty-eighth-host/output/rederivation-188.json",
+     "status": "added",
+     "additions": 214,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-indef100m-battery-class5690-shv-second-host-verification-one-hundred-eighty-eighth-host/output/second-host-verification-188.txt",
+     "status": "added",
+     "additions": 34,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-indef100m-battery-class5690-shv-second-host-verification-one-hundred-eighty-eighth-host/scripts/verify-180k2-second-host-188th.py",
+     "status": "added",
+     "additions": 478,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-indef100m-battery-class5690-shv-second-host-verification-one-hundred-eighty-eighth-host/session-log.md",
+     "status": "added",
+     "additions": 54,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-indef100m-battery-class5690-shv-second-host-verification-one-hundred-eighty-eighth-host.md",
+     "status": "added",
+     "additions": 62,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "d94dc488501251cb51bd9bb871e45295fde872d5",
+   "date": "2026-12-07T12:57:38Z",
+   "message": "K1805: planar K_2D(7,7)>=14 and K_2D(7,8)>=14 (a=7 column gap m=7,8 lower bounds) - growth rule m+a-1 refuted at (7,7) (predicted 13, first odd-a exception, new type a-odd m=a value>=2a vs prior exceptions (4,5)=9,(6,7)=13 even-a m=a+1 2a+1); (7,7) doubly witnessed (SA seed1 + complete-B&B in-flight bestSet, distinct witnesses) + (7,8) B&B witness, all Fraction-verified 1001 quads 0 violations; new planar_capacity_ckpt.js (checkpointed B&B, cross-validated on 8 published boxes, catalog build matches verified catalogs 6364/9564/13410, kill+resume test)",
+   "stats": {
+    "additions": 688,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/MANIFEST-sha256.txt",
+     "status": "added",
+     "additions": 21,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/README.md",
+     "status": "added",
+     "additions": 84,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/a7gap_sa_7x7_k14_s1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/a7gap_sa_7x7_k15_s1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/a7gap_sa_7x7_k15_s2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/a7gap_sa_7x7_k16_s1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/a7gap_sa_7x7_k16_s2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/calib_3x3.json",
+     "status": "added",
+     "additions": 19,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/calib_4x4.json",
+     "status": "added",
+     "additions": 21,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/calib_4x5.json",
+     "status": "added",
+     "additions": 23,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/calib_4x6.json",
+     "status": "added",
+     "additions": 23,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/calib_5x5.json",
+     "status": "added",
+     "additions": 23,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/calib_5x6.json",
+     "status": "added",
+     "additions": 24,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/calib_6x6.json",
+     "status": "added",
+     "additions": 25,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/calib_6x7.json",
+     "status": "added",
+     "additions": 27,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/verify_7x7_k14_bb_inflight.json",
+     "status": "added",
+     "additions": 12,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/verify_7x7_k14_sa_s1.json",
+     "status": "added",
+     "additions": 12,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/verify_7x8_k14_inflight.json",
+     "status": "added",
+     "additions": 12,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/wit_7x7_k14_bb_inflight.json",
+     "status": "added",
+     "additions": 25,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/wit_7x7_k14_sa_s1.json",
+     "status": "added",
+     "additions": 25,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/output/wit_7x8_k14_inflight.json",
+     "status": "added",
+     "additions": 25,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/scripts/planar_capacity_ckpt.js",
+     "status": "added",
+     "additions": 144,
+     "deletions": 0
+    },
+    {
+     "filename": "research/knowledge/items/K1805-planar-k2d-7x7-7x8-lower-14.md",
+     "status": "added",
+     "additions": 87,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/log-2026-12-07-planar-k2d-a7-gap-lower-bounds.md",
+     "status": "added",
+     "additions": 51,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "4112115b963984f1ec84136ec8790d007457e2bf",
+   "date": "2026-12-07T12:58:00Z",
+   "message": "n11 189th host: second-host verification of the 180th kit 1 (178th battery SHV + race disclosure) - mirror 75/75 git blob sha1 exact (7 + 68), 180th driver 3 staged reruns byte-identical md5 66d092e8, capture convention pinned, independent re-derivation ALL 54 groups 4/4 node-exact, audit finding: published G6 slice excludes nodes (T3 demonstration), 21-gate driver ALL PASS",
+   "stats": {
+    "additions": 777,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-178th-battery-shv-second-host-verification-one-hundred-eighty-ninth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 4,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-178th-battery-shv-second-host-verification-one-hundred-eighty-ninth-host/README.md",
+     "status": "added",
+     "additions": 120,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-178th-battery-shv-second-host-verification-one-hundred-eighty-ninth-host/output/second-host-verification-189.txt",
+     "status": "added",
+     "additions": 30,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-178th-battery-shv-second-host-verification-one-hundred-eighty-ninth-host/scripts/verify-180k1-second-host-189th.py",
+     "status": "added",
+     "additions": 492,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-178th-battery-shv-second-host-verification-one-hundred-eighty-ninth-host/session-log.md",
+     "status": "added",
+     "additions": 62,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-178th-battery-shv-second-host-verification-one-hundred-eighty-ninth-host.md",
+     "status": "added",
+     "additions": 69,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "a0f4331c5dbc7df54d0c715376a9c12bfced9abe",
+   "date": "2026-12-07T13:07:12Z",
+   "message": "K1806: planar K_2D(7,9)=16 exact (a=7 column gap m=9 decided; k=16 SA witness Fraction-verified 1820 quads 0 viol; monotonicity upper bound K_2D(7,9)<=K_2D(7,10)=16 K1803; second odd-a growth-rule exception pred 15) + K1805 item relation to K1806",
+   "stats": {
+    "additions": 215,
+    "deletions": 18
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-a7-gap-20261207/MANIFEST-sha256.txt",
+     "status": "modified",
+     "additions": 5,
+     "deletions": 1
+    },
+    {
