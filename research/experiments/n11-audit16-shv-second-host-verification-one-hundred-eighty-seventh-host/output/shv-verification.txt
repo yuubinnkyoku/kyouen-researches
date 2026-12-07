@@ -1,0 +1,29 @@
+[0.1 own kit layout (driver at scripts/, reverification data at output/)] PASS
+[0.2 own MANIFEST-sha256 intake (all listed files exact)] PASS  all entries exact
+[0.3 mirror-181 dir argument with all 5 kit files present] PASS
+[0.4 mirror-179 dir argument with all 6 kit files present] PASS
+[1.1 mirror-181 sha256 pins (5 files)] PASS  5/5
+[1.2 mirror-181 git blob sha1 pins (5 files, locally recomputed)] PASS  5/5
+[2.1 mirror-179 sha256 pins (6 files)] PASS  6/6
+[2.2 mirror-179 git blob sha1 pins (6 files, locally recomputed)] PASS  6/6
+[3.1 unmodified 181st driver 3 runs all rc=0] PASS  rcs=[0, 0, 0]
+[3.2 3 runs byte-identical] PASS
+[3.3 rerun output == 181st published capture (byte-identical)] PASS  sha256=f4298040bb7cbaf4... pin=f4298040bb7cbaf4...
+[3.4 published capture shape (40 lines, 34 PASS, md5 pin)] PASS  lines=40 passes=34
+[4.1 181st-driver tamper controls T1..T5 fire exactly the published sets (rc=1)] PASS  T1:OK T2:OK T3:OK T4:OK T5:OK
+[5.1 window agreement (both re-derivations pin the same window shape)] PASS
+[5.2 commits canonical digest agreement (mine == 181st == pin)] PASS  a3ec0663fb76c94d...
+[5.3 census canonical digest agreement (mine == 181st == pin)] PASS  24fcf3860916e9a0...
+[5.4 totals agreement (mine == 181st == pinned totals)] PASS  {"added": 60, "additions": 4800, "census_bytes": 239945, "commits": 7, "deletions": 7, "modified": 4, "paths": 64}
+[5.5 added-file lineCount == per-file additions (60/60, own data)] PASS  60/60
+[5.6 census blob self-consistency (myBlob == bannerBlob, 64/64, own data)] PASS  64/64
+[6.1 181st capture carries the epistemic-state block (UNKNOWN, no verdict consumption)] PASS
+
+summary: ALL GATES PASS
+
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and
+all closure classes remain UNKNOWN at every point of this
+kit. Second-host verification only: no verdict consumed, no
+measurement made; nodes/wall_s figures in the verified kits'
+audited commits are df-pn bookkeeping owned by their lanes.
