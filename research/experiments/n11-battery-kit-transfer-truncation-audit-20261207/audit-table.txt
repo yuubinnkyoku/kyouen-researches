@@ -1,0 +1,23 @@
+Published segment-battery kits: published output/raw-gate-passes.txt size
+vs lane-local consolidated size (bytes), and input worklist-copy presence.
+Truncation signature: published size < local size with published bytes a
+strict prefix (cut at ~64KB).
+
+kit (host)                                published  lane-local  verdict
+class10968 (153rd)                           74740       74740  complete
+class19749 (155th)                           73225       73225  complete
+class23482 (159th)                           73004       73004  complete
+class16901 (158th)                           84612       84612  complete
+class31600 (163rd)                          103376      103376  complete
+class5690 (175th)                            99260       99260  complete
+class34263 (173rd)                           75283       75283  complete
+class34948 (178th)                           77779       77779  complete
+class12857 (193rd)                           78178       78178  complete
+class8956 (198th)                            75919       75919  complete
+class5535 (213th)  [before repair]           63916       92292  TRUNCATED (rows 1708-1725 + r1707 pp4 lost)
+class5535 (213th)  [after repair 22:27Z]      92292       92292  complete (restored)
+class14295 (216th)                            79012       79012  complete (bundle-transfer method)
+
+Worklist copies in kit input/: present only in class5535 (63,966-byte
+truncated prefix of the 3,686,880-byte pinned worklist; removed by the
+repair). All other kits: absent (consistent with their READMEs).
