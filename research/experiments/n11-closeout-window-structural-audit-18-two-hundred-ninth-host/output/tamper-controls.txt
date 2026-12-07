@@ -1,0 +1,18 @@
+# tamper controls (audit-18, 209th host) — run 2026-12-07 18:07:26Z
+
+T1: rc=1
+  fired gates: 8.1 census git blob sha1 exact (local == banner);11.6 totals.census_sha_exact;
+
+T2: rc=1
+  fired gates: 2.1 addsSum == stats.additions per commit;2.2 delsSum == stats.deletions per commit;2.3 window additions total;11.3 totals.additions;
+
+T3: rc=1
+  fired gates: 4.1 timestamp reversals == 0;
+
+T4: rc=1
+  fired gates: 7.1 census covers all changed paths;7.4 removed paths == 6 (disclosed: renumber-cleanup kit deletion);9.3 removed files excluded from line gate (disclosed);10.1 census byte total;11.2 totals.paths;11.6 totals.census_sha_exact;
+
+T5: rc=1
+  fired gates: 10.1 census byte total;
+
+all controls rc=1 with the expected gate sets; clean run rc=0 (33/33 PASS).

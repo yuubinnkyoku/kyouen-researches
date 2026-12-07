@@ -26,7 +26,7 @@ m≥16 は K1804 の tail）。
    と同一集合）。
    上界: **完全 B&B（planar_capacity_ckpt.js）が 15点安全集合の非存在を証明**
    （1,281,956,085 nodes・complete true・環境リセットとチェックポイント破損事故を
-   またぐ再実行で完走）。
+   またぐ再実行で完走・pin 版 planar_capacity.js との新規フルラン交叉検験で capacity 一致）。
    成長則 K_2D(a,m)=m+a−1 の予測値 14 と一致（(7,7)=14・(7,9)=16 の
    例外セルに挟まれた非例外セル）。
 
@@ -78,7 +78,7 @@ id = x + 7y。
   のローテーション運用で from-scratch 再実行し完走した。
 - 最終状態: capacity 14・complete true・nodes 1,281,956,085・bestSet は witness。
   15点安全集合は存在しない（尽くし）。
-- 交叉検証: pin 版 planar_capacity.js による (7,8) の新規フルランは実行中（完了時に output/xval_7x8_pinned.json を追記）。ckpt 版は8箱較正済み・(7,7) では pin 版とノード数完全一致（K1807）。
+- 交叉検証: pin 版 planar_capacity.js（sha256 pin c9f98b44…）を (7,8) で新規フルランし capacity 14 が一致（output/xval_7x8_pinned.json・nodes 1,281,956,086）。
 - k=15 の行プロファイル・センサス（C4 と同じ意味論・m=8）: 予算可能な
   プロファイルは (t,u,v,R0) = (0,7,1,0), (1,5,2,0), (1,6,0,1), (2,3,3,0),
   (2,4,1,1), (3,1,4,0), (3,2,2,1) の7種ですべて 2t+u = a+R0（K1808 の
