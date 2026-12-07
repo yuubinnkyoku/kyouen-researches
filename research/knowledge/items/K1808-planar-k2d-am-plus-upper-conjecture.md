@@ -13,9 +13,6 @@ relations:
   target: K1807
   note: 最も決定的なテストセル (7,7)=14=a+m（等号）。k=15 の予算可能行プロファイル3種 ((t,u,v,R0)=(1,6,0,0),(2,4,1,0),(3,2,2,0)) はすべて完全 B&B で否定済み
 - type: related
-  target: K1809
-  note: 帰結セル (9,9) の k=18 witness 2本が発見・2実装で検証済み（行 (2,5,2,0)/(3,3,3,0)・列 (3,3,3,0)/(2,5,2,0)・等号形 2t+u=a+R0=9 を両方向飽和・予算は非飽和 3t+u=11 < 15）。予想の下で (9,9)=18。k=19 SA 2 seeds 陰性は弱い支持証拠
-- type: related
   target: K1805
   note: 例外セル (7,7)≥14・(7,8)≥14 の witness はすべて行プロファイル形で等号またはスラック1
 - type: related
@@ -33,6 +30,9 @@ relations:
 - type: related
   target: K1790
   note: m_stab(7)=16=2a+2（(7,15)=20 < m+a−1=21 の停滞）。(7,15)=20 ≤ a+m=22・(7,16)=21 ≤ 23 で無矛盾
+- type: related
+  target: K1810
+  note: (7,8) は引き続き予想と整合（K_2D(7,8)=14 < a+m=15・非等号セル）。k=15 の予算可能行プロファイル7種はすべて等号形 2t+u=a+R0 で、完全 B&B ですべて否定された。k=16 の予算可能プロファイル5種はすべて予想違反で、capacity 16 なら予想反証だった
 artifacts:
 - path: research/experiments/planar-k2d-am-plus-conjecture-20261207/scripts/check_am_conjecture.js
   role: verifier
@@ -117,4 +117,3 @@ k = 3t+2u+v・m = t+u+v+R0 なので
   refuted に更新し、例外の構造（どのプロファイルが実現するか）を記録する。
 - 標準 11×11 空盤の勝敗・closure class はすべて UNKNOWN のまま。
 - check.py/build.py は本 sandbox で実行していない（repo 全体を取得していない・慣例開示）。
-

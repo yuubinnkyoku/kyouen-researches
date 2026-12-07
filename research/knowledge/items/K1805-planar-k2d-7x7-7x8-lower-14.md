@@ -24,6 +24,9 @@ relations:
 - type: related
   target: K1807
   note: K1807 が (7,7) を完全 B&B（168,603,540 nodes 完走・pin 版 planar_capacity.js 交叉検証と node 数完全一致）で 14 に確定。bestSet は本項目の witness B と同一。a=7 列の未確定は (7,8) のみになる
+- type: related
+  target: K1810
+  note: K1810 が (7,8) を完全 B&B（1,281,956,085 nodes 完走）で 14 に確定し、主張2の下界を閉じた。bestSet は本項目の (7,8) witness と同一。これにより a=7 列（m=1..10）が完結
 artifacts:
 - path: research/experiments/planar-k2d-a7-gap-20261207/README.md
   role: proof

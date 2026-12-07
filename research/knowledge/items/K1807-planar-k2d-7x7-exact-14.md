@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K1808
   note: (7,7) は a+m 上界予想の最も決定的なテストセルだった。(7,7)=14=a+m で予想は生存し、k=15 の予算可能行プロファイル3種はすべて B&B で否定された
+- type: related
+  target: K1810
+  note: K1810 が残る最後の未確定セル (7,8) を 14 に確定し、a=7 列（m=1..10）を完結させた（3,6,9,10,11,13,14,14,16,16）
 artifacts:
 - path: research/experiments/planar-k2d-a7-gap-20261207/README.md
   role: proof
