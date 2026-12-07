@@ -1,0 +1,44 @@
+[0.1 own kit layout (driver at scripts/, rederivation data at output/)] PASS
+[0.2 own MANIFEST-sha256 intake (all listed files exact)] PASS  all entries exact
+[0.3 mirror dir argument with all 6 kit files present] PASS
+[1.1 mirror README.md sha256 pin] PASS
+[1.2 mirror MANIFEST-sha256 sha256 pin] PASS
+[1.3 mirror session-log.md sha256 pin] PASS
+[1.4 mirror driver.py sha256 pin] PASS
+[1.5 mirror capture.txt sha256 pin] PASS
+[1.6 mirror dataset.json sha256 pin] PASS
+[1.7 mirror git blob sha1 pins (6 files, locally recomputed)] PASS  6/6
+[2.1 mirror driver unmodified runs rc=0 (3/3)] PASS  rcs=[0, 0, 0]
+[2.2 mirror driver 3 runs byte-identical] PASS
+[2.3 mirror driver output == published capture (byte-identical)] PASS
+[2.4 published capture shape (29 gate lines: 28 PASS + 12.1 informational, md5 pin, 36 lines)] PASS  md5=4c0213ceb6fcedfaf7d4aa5e4cc5fa8d gates=29 pass=28
+[2.5 capture epistemic tail present] PASS
+[3.1 mirror driver --tamper=T1 fires exactly the published gate set, rc=1] PASS  fired=['11.4', '11.6', '3.1', '8.1']
+[3.2 mirror driver --tamper=T2 fires exactly the published gate set, rc=1] PASS  fired=['11.3', '2.1', '2.3']
+[3.3 mirror driver --tamper=T3 fires exactly the published gate set, rc=1] PASS  fired=['4.1']
+[3.4 mirror driver --tamper=T4 fires exactly the published gate set, rc=1] PASS  fired=['10.1', '11.6', '7.1', '8.1', '9.2']
+[3.5 mirror driver --tamper=T5 fires exactly the published gate set, rc=1] PASS  fired=['10.1']
+[4.1 window shape (16 commits, pins, unique shas)] PASS
+[4.2 addsSum/delsSum == stats per commit (own re-implementation)] PASS  16/16 16/16
+[4.3 window totals (4057 additions, 10 deletions)] PASS  4057/10
+[4.4 timestamps strictly increasing (0 reversals, 0 ties)] PASS
+[4.5 status counts and census coverage (153 paths: 150 added, 3 modified, 0 removed)] PASS
+[4.6 census self-consistency (shaMatch true, localBlob == bannerBlob, 153/153)] PASS
+[4.7 census byte total == 269204 == totals.census_bytes] PASS  269204
+[4.8 added-file census lineCount == per-file additions (150/150)] PASS  150/150
+[4.9 raw-null additions == 0 (own re-implementation)] PASS  0
+[4.10 merge-message commits == 0 (linear window)] PASS  0
+[4.11 multi-experiment-namespace commits == 0] PASS  0
+[4.12 modified census entries: 3, all blob-verified, excluded from the line gate (disclosed)] PASS  3/3
+[5.1 window agreement (live list_commits order reversed == dataset order)] PASS
+[5.2 commit-level agreement dataset vs live re-derivation (16/16)] PASS  16/16
+[5.3 census agreement dataset vs live re-derivation (153/153: blob, bytes, lines, status)] PASS  153/153
+[5.4 re-derivation data digest self-check (canonical sha256 pins)] PASS
+[5.5 re-derivation totals (16 commits, 153 paths, 4057/10, 269204 bytes, 150 added, 3 modified)] PASS
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and
+all closure classes remain UNKNOWN at every point of this
+kit. Second-host verification only: no verdict consumed, no
+measurement made; nodes/wall_s figures in the verified kit's
+audited commits are df-pn bookkeeping owned by their lanes.
