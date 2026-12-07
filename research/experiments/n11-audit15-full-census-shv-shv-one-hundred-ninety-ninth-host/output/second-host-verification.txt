@@ -1,0 +1,29 @@
+PASS 0.1 own kit layout
+PASS 0.2 own MANIFEST intake 4 entries
+PASS 0.3 mirror-186 layout (6 files)
+PASS 0.4 mirror-176 layout (6 files)
+PASS 1.1 mirror-186 MANIFEST 4/4
+PASS 1.2 mirror-186 extra sha256 pins (MANIFEST self, session-log)
+PASS 1.3 mirror-186 git blob sha1 6/6
+PASS 1.4 mirror-176 MANIFEST 5/5
+PASS 1.5 mirror-176 MANIFEST self sha256 pin
+PASS 1.6 mirror-176 git blob sha1 6/6
+PASS 2.1 186th driver 3 runs rc=0 ([0, 0, 0])
+PASS 2.2 3 runs byte-identical
+PASS 2.3 output == published 186th capture (byte-identical)
+PASS 2.4 capture shape (37 gates ALL PASS + epistemic tail)
+PASS 3.1 window shape (16 commits, boundary pins, order == 186th dataset)
+PASS 3.2 commits canonical digest == pin (59cae0076258d12f...)
+PASS 3.3 census canonical digest == pin (c4ce5a60da003106...)
+PASS 3.4 totals re-derived from my records == pins ({'commits': 16, 'paths': 153, 'additions': 4057, 'deletions': 10, 'census_bytes': 269204, 'added': 150, 'modified': 3})
+PASS 3.5 field-exact agreement with 186th dataset: commits 16/16, census 153/153
+PASS 3.6 186th dataset digest self-check (recomputed from its own records)
+PASS 4.1 bannerBlob == myBlob 153/153
+PASS 4.2 status counts {'added': 150, 'modified': 3} (150 added, 3 modified, 0 removed)
+FAILURES: 0
+epistemic state: standard 11x11 empty board, 19 roots, two-stone root
+{60,27}, third move {100,108}, S2 and all closure classes remain
+UNKNOWN at every point. Third-host verification only: no verdict
+consumed, no measurement made; nodes/wall_s figures in the audited
+commits are df-pn bookkeeping owned by their lanes.
+rc=0
