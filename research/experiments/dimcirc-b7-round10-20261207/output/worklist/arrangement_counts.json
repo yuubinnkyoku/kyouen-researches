@@ -1,0 +1,14 @@
+{
+ "tool": "scripts/count_arrangements.js (replicates decide_2bm_v4 arrangements() generator + x-swap symmetry precheck + budget precheck; pure enumeration, no search)",
+ "note": "kept_after_sw is the exact denominator of the v4 main loop for each (box, T); total_patterns is before the x-swap halving",
+ "counts": [
+  {"box": [2,7,7],  "target": 24, "kept_after_sw": 10066, "total_patterns": 20111, "by_type": {"22222222221111": 511, "22222222222110": 546, "32222222211111": 9009}},
+  {"box": [2,7,8],  "target": 25, "kept_after_sw": 47320, "total_patterns": 94640, "by_type": {"22222222222111": 182, "22222222222210": 91, "32222222221111": 5005, "32222222222110": 6006, "33222222211111": 36036}},
+  {"box": [2,7,8],  "target": 26, "kept_after_sw": 2058,  "total_patterns": 4109,  "by_type": {"22222222222211": 49, "22222222222220": 7, "32222222222111": 2002}},
+  {"box": [2,7,9],  "target": 27, "kept_after_sw": 10654, "total_patterns": 21308, "by_type": {"22222222222221": 7, "32222222222211": 546, "32222222222220": 91, "33222222222111": 10010}},
+  {"box": [2,7,9],  "target": 28, "kept_after_sw": 92,    "total_patterns": 183,   "by_type": {"22222222222222": 1, "32222222222221": 91}},
+  {"box": [2,7,10], "target": 29, "kept_after_sw": 553,   "total_patterns": 1106,  "by_type": {"32222222222222": 7, "33222222222221": 546}},
+  {"box": [2,6,10], "target": 26, "kept_after_sw": 1026,  "total_patterns": 2046,  "by_type": {"332222222222": 36, "333222222221": 990}},
+  {"box": [2,5,10], "target": 21, "kept_after_sw": 11525, "total_patterns": 23050, "by_type": {"3222222222": 5, "3322222221": 180, "3332222211": 1260, "3332222220": 420, "3333222111": 2100, "3333222210": 3150, "3333321111": 630, "3333322110": 3780}}
+ ]
+}
