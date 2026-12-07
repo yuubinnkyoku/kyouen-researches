@@ -1,0 +1,71 @@
+# planar-k2d-a9-column-20261207
+
+平面格子 {0..a−1}×{0..m−1}（禁止 = 4相異点が同一円周上 or 同一直線上）の
+最大安全集合サイズ K_2D(a,m) の **a=9 列開設** パッケージ。
+2026-12-07 高速レーンセッション（10:37Z run）。共有コード（hunt20_sa.js・
+gen_catalog.js・verify_witness.py・extend_k23.js）は
+`research/experiments/planar-k2d-column-exact-20261207/scripts/` を使用
+（本 dir には新規・派生コードのみ同梱）。
+
+## 新結果
+
+| 格子 | 区間 | 根拠 |
+|---|---|---|
+| K_2D(9,13) | **[21, 27]** | 下界: k=21 SA witness（seed 1・530.5s・3,260,871 moves・Fraction 検査 C(21,4)=5985 組 0違反・独立実装でも 0違反）。上界: K1758 予算定理 min(3a, m+2a−3) = min(27, 28) = 27 |
+
+- **K_2D(9,13) ≥ 21 は a=9 列の最初の確定値**で、線形域予測 K=m+a−1=21 の
+  開幕値でもある（a=6: m+5・a=7: m+6・a=8: 仮説 m+7 に続き a=9 は m+8）。
+- 旧下界は (7,13)=19（K1792）の 9×13 埋め込み（空列追加）による 19。
+  本 witness は +2 更新。転置対称により **K_2D(13,9) ≥ 21** も従う。
+- witness: `[0,3,7,15,20,22,30,32,44,52,63,67,75,82,90,91,104,105,107,109,116]`
+  （box [9,13,1]・id = x + 9y）。列点数は x0,x1,x3,x8 が3点・x4,x5,x6,x7 が
+  2点・x2 が1点（列不足和 6 = 3a−k・k=3a−6 型・分割 {1,1,1,1,2}）。
+  行 y6 は空行、行帽 ≤3。
+- **構成的延長は全陰性（完全）**: 9×13 に埋め込み可能な全出版 witness 基底
+  14種（(8,12) k19・(7,13) k19・(6,13) k18・(7,12) k18・(8,11) k18・
+  (6,12) k17×2・(7,11) k17・(8,10) k17・(6,11) k16・(6,13) k16・(7,10) k16・
+  (8,9) k17・(6,9) k14）を all・new 両モードで完全排除
+  （budget 中断ゼロ・`output/ext_9x13_k21_{all,new}.json`）。
+  witness は既知構造の延長でない新構造。
+- 陰性は「k=21 witness が出版済み witness を部分集合として含む」構成族の
+  完全排除であり、一般の非存在証明ではない。
+
+## 独立検証（第二ホスト・独立実装）
+
+- `output/indep_verify_witness.py`: verify_witness.py とコード非共有の
+  from-scratch Fraction 検証器（3点の外接円を明示的に解き残り1点の円上判定・
+  共線4点も別経路で判定）。対照実験: 正方形4点（共円）と水平4点（共線）で
+  ともに violation 検出（`output/shv_indep/control_*.json`・rc=1）。
+- (9,13) k21 witness は本検証器でも 5985 組 0違反
+  （`output/indep_verify_9x13_k21_s1.json`）。
+- **出版済み 7 witness の第二ホスト独立再検証**（`output/shv_indep/`・
+  すべて 0違反・safe）: (8,14) k21・(7,13) k19・(8,11) k18・(8,12) k19・
+  (8,10) k17・(7,10) k16・(8,9) k17。検証対象は
+  planar-k2d-column-exact-20261207 の出版 witness データ
+  （wit_*.json・本セッションの work 領域の同一バイト列）。
+  ただし (8,12) k19 witness は 10:34Z 時点で未出版（並走セッションが
+  出版予定）であり、本 dir の記録は独立交叉検証記録にすぎない。
+
+## catalog
+
+- 9×13 catalog（quads_9x13.json・82,541 quads・gen_catalog --verify PASS
+  〔listed=generated・det非ゼロ0・欠落0・余分0〕・
+  sha256 `fd6457d9f3e044796182d57c3593ade23b5ee57112b13e7ce40a0456edf8bdb4`）。
+  ファイルは非出版（pin のみ）。SA 検索のみに使用し、下界の正当性は
+  witness の catalog-free Fraction 検査に依存する。
+
+## エピステミック状態
+
+K_2D(9,13) ≥ 21 は Fraction 検査 witness による厳密下界。上界 27 は
+K1758 出版予算定理。SA はヒューリスティック（陰性は何も証明しない）。
+k=22 (=3a−5) 完全列挙モードは未構築（本項目の主張には未使用）。
+標準 11×11 空盤・19 roots・二石 root {60,27}・第三手 {100,108}・
+全 closure class は全時点 UNKNOWN・verdict 不消費。check.py/build.py 未実行
+（sandbox に repo 全体なし・慣例開示）。
+
+## 進行中（本セッション、未完・非出版）
+
+- (9,14) k=22・(9,12) k=20・(9,15) k=23・(9,11) k=19 の SA 探索
+  （a9lane2・seed 1-6×600s・witness 発見で verify→出版は次バッチ）。
+- (8,17) k=24 DFS p0 resume（m_stab(8) ≤ 17 の witness 探し・
+  pack_enum2 v2.3・ckpt 15s・budget 16h・10:38Z 再開）。
