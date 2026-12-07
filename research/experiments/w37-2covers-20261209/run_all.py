@@ -24,6 +24,48 @@ def dump(name, obj):
         encoding="utf-8", newline="\n")
 
 
+def srg_params(q, masks):
+    """Adjacency = "share exactly one line"; return degree and the two constants."""
+    N = len(masks)
+    nb = [0] * N
+    for i in range(N):
+        mi = masks[i]
+        acc = 0
+        for j in range(N):
+            if i != j and (mi & masks[j]).bit_count() == 1:
+                acc |= 1 << j
+        nb[i] = acc
+    deg = sorted(set(bin(x).count("1") for x in nb))
+    lam = set()
+    mu = set()
+    for i in range(N):
+        for j in range(N):
+            if i == j:
+                continue
+            c = (nb[i] & nb[j]).bit_count()
+            if (nb[i] >> j) & 1:
+                lam.add(c)
+            else:
+                mu.add(c)
+    v = N
+    k = deg[0] if len(deg) == 1 else None
+    return {
+        "q": q,
+        "vertices": v,
+        "degrees": deg,
+        "lambda_values": sorted(lam),
+        "mu_values": sorted(mu),
+        "strongly_regular": (len(deg) == 1 and len(lam) <= 1 and len(mu) <= 1),
+        "predicted_v": q * q * (q * q - 1) // 2,
+        "predicted_k": (q - 1) * (q * q + 1),
+        "predicted_lambda": (q - 1) * (q + 2),
+        "predicted_mu": 2 * q * (q - 1),
+        "parameters_match": (len(deg) == 1 and deg[0] == (q - 1) * (q * q + 1)
+                             and sorted(lam) == [(q - 1) * (q + 2)]
+                             and sorted(mu) == [2 * q * (q - 1)]),
+    }
+
+
 def spread_census(q):
     s, spreads, n = enumerate_spreads(q, 6_000_000)
     masks = []
@@ -117,6 +159,15 @@ def k_covers(q, kmax):
 def main():
     for q in (2, 3, 5, 7):
         dump("spreads_q%d.json" % q, spread_census(q))
+    for q in (3, 5, 7):
+        s, spreads, n = enumerate_spreads(q, 6_000_000)
+        masks = []
+        for sp in spreads:
+            m = 0
+            for li in sp:
+                m |= 1 << li
+            masks.append(m)
+        dump("srg_q%d.json" % q, srg_params(q, masks))
     for q in (2, 3, 5):
         dump("q4ovoids_q%d.json" % q, q_ovoids(q))
     dump("sections_q3.json", section_census(3))

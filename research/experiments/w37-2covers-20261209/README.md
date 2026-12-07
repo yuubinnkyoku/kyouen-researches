@@ -46,6 +46,19 @@
 - 交差数の値は **つねに 1 か `q+1`** の 2 種類だけである。
 - **互いに素な 2 つの spread は存在しない**（全ペア検査。q=7 は 690,900 ペア）。
 
+### spread グラフは強正則（K1821）
+
+「ちょうど 1 本共有する」を隣接とすると、spread 全体は強正則グラフになる。
+
+| q | v | k | λ | μ | パラメータ | 固有値と多重度 |
+|---|---|---|---|---|---|---|
+| 3 | 36 | 20 | 10 | 12 | SRG(36,20,10,12) | 20, 2^20, −4^15 |
+| 5 | 300 | 104 | 28 | 40 | SRG(300,104,28,40) | 104, 4^234, −16^65 |
+| 7 | 1176 | 300 | 54 | 84 | SRG(1176,300,54,84) | 300, 6^1000, −36^175 |
+
+閉形式 `v=q²(q²−1)/2`, `k=(q−1)(q²+1)`, `λ=(q−1)(q+2)`, `μ=2q(q−1)` に 3 点すべて一致する。
+出力は `output/srg_q{3,5,7}.json`。
+
 ### 双対側 `Q(4,q)` の ovoid（完全）
 
 | q | `W(3,q)` の spread | `Q(4,q)` の ovoid |
@@ -108,6 +121,9 @@ ee0bf012d44d494d02f71b59f6fd80e4b02ca95df07b0f806da184739b392add  output/section
 1a5336b44701c16924ae8e4fbd11d490fb9d1efb07ef1cf0fa4cf25464449bc2  output/spreads_q3.json
 dc3a5494abbe95c9103a81ad4a44dee3712292fcd32bcea296021f11e14c836b  output/spreads_q5.json
 cd0c17e8d692b20f8c33e909c82b55880bc38f40251af14d96907a8c083309da  output/spreads_q7.json
+4bdacc3ff7465f672da5074a2fd07fa760ee8e2d318a66b23822d1a7735d8065  output/srg_q3.json
+37b0906a51b7499e19a93f7eb76caac20adc4c54337d1dca15ed54d4f4c12ea5  output/srg_q5.json
+ea2c6af3451507e0d3becee42d58ae7e9e19e20ad367c021fe0fca99125c27dd  output/srg_q7.json
 ```
 
 ## 文献の状態（2026-12 時点の調査）
