@@ -1,0 +1,2958 @@
+{
+ "audit": "closeout-window-structural-audit-15",
+ "window": {
+  "start_exclusive": "fe5ae07c49e788827b1b5d8d17f3a1d2bc71c730",
+  "end": "19129fa5053f3bf73befabc32fe0d6b740aa9d0c",
+  "end_pinned_note": "window end pinned at the HEAD at collection start (2026-12-07 ~09:59Z); commits landing during the audit belong to the next window (19129fa5, new HEAD]"
+ },
+ "commits": [
+  {
+   "sha": "7f01db13035cf79e7aa09c541096116a513d0fbb",
+   "date": "2026-12-07T09:44:21Z",
+   "message_first_line": "n11 175th host: closeout window structural audit 14 - window (e648e910, fe5ae07c] 7 commits, addsSum==additions 7/7 and deletions 7/7 exact (all zero), 0 raw-nulls, strictly increasing timestamps (0 reversals/0 ties), linear window (0 merges), FULL blob census: 38/38 added files git sha1 exact + 38/38 line counts (228,988 bytes, 0 transport failures), 23 gates + 5 tamper controls, 4 runs byte-identical (md5 13c9ac16...); audit-only, verdicts NOT consumed, 11x11 UNKNOWN",
+   "stats": {
+    "additions": 1210,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-14-one-hundred-seventy-fifth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 4,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-14-one-hundred-seventy-fifth-host/README.md",
+     "status": "added",
+     "additions": 101,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-14-one-hundred-seventy-fifth-host/output/structural-audit.txt",
+     "status": "added",
+     "additions": 30,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-14-one-hundred-seventy-fifth-host/output/window-audit-data-175.json",
+     "status": "added",
+     "additions": 751,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-14-one-hundred-seventy-fifth-host/scripts/closeout-window-structural-audit-14-one-hundred-seventy-fifth-host.py",
+     "status": "added",
+     "additions": 188,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-closeout-window-structural-audit-14-one-hundred-seventy-fifth-host.md",
+     "status": "added",
+     "additions": 136,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "2a2bf1ea6d2ac1723da8bc7f5f15f68b575519bb",
+   "date": "2026-12-07T09:49:16Z",
+   "message_first_line": "planar-k2d t712: (7,12) k=19 complete enumeration outputs 1/2 (2P configs, all found:false)",
+   "stats": {
+    "additions": 8,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_0_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_0_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_0_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_0_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_0_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_0_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_1_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_1_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "date": "2026-12-07T09:49:47Z",
+   "message_first_line": "n11 175th host kit 2: class-5690 segment 1075-1127 battery [1/3] input (53 row inputs, k18, facts, queue)",
+   "stats": {
+    "additions": 160,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/k18.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1075.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1076.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1077.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1078.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1079.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1080.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1081.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1082.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1083.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1084.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1085.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1086.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1087.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1088.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1089.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1090.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1091.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1092.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1093.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1094.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1095.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1096.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1097.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1098.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1099.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1100.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1101.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1102.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1103.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1104.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1105.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1106.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1107.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1108.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1109.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1110.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1111.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1112.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1113.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1114.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1115.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1116.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1117.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1118.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1119.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1120.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1121.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1122.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1123.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1124.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1125.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1126.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1127.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/rows1075-1127-facts.txt",
+     "status": "added",
+     "additions": 53,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/queue.txt",
+     "status": "added",
+     "additions": 53,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "cb5d04d09e1ccf44cafe5254fdc0d640b9a067fc",
+   "date": "2026-12-07T09:49:56Z",
+   "message_first_line": "n11 175th host kit 2: class-5690 segment 1075-1127 battery [2/3] output (lane log, raw third/k18cal, results CSV, verify report) + scripts",
+   "stats": {
+    "additions": 927,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/output/lane5690.log",
+     "status": "added",
+     "additions": 374,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/output/raw-k18cal.txt",
+     "status": "added",
+     "additions": 9,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/output/raw-third.txt",
+     "status": "added",
+     "additions": 126,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/output/results-gate-5690.csv",
+     "status": "added",
+     "additions": 54,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/output/verify-report-5690.txt",
+     "status": "added",
+     "additions": 8,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/scripts/assemble_lane5690.py",
+     "status": "added",
+     "additions": 147,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/scripts/consolidate_lane5690.py",
+     "status": "added",
+     "additions": 60,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/scripts/gen_manifest.py",
+     "status": "added",
+     "additions": 21,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/scripts/lane5690.sh",
+     "status": "added",
+     "additions": 128,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "58102ab4ef0b246924d515643266996bf5f573d5",
+   "date": "2026-12-07T09:50:05Z",
+   "message_first_line": "n11 175th host kit 2: class-5690 segment 1075-1127 battery [2/3b] output raw-gate-passes.txt (1136 gate lines, pushed separately for size)",
+   "stats": {
+    "additions": 1136,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/output/raw-gate-passes.txt",
+     "status": "added",
+     "additions": 1136,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "2ab239125b2698bb8b0e11e2a20ef03a712b2544",
+   "date": "2026-12-07T09:50:10Z",
+   "message_first_line": "planar-k2d t712: (7,12) k=19 complete enumeration outputs 2/2 (2P remainder + S configs, all found:false, total 24,251,290,672 nodes)",
+   "stats": {
+    "additions": 8,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_1_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_1_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_2_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_2_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_S_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_S_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_S_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_S_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "18bf7c6418e774720a30d7aa0a45f5be53c572fa",
+   "date": "2026-12-07T09:50:16Z",
+   "message_first_line": "n11 175th host kit 2: class-5690 segment 1075-1127 battery [3/3] README + MANIFEST-sha256 + session log (53/53 measured, 19 WIN / 31 LOSS / 3 gate-indef-30m, two-impl 50/50, BAD=0, 18 rows escalated to 30M - heaviest escalation share of the series; WIN density 35.8% vs class-34263 7.5%; verdicts NOT consumed, 11x11 UNKNOWN)",
+   "stats": {
+    "additions": 290,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 67,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/README.md",
+     "status": "added",
+     "additions": 126,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host.md",
+     "status": "added",
+     "additions": 97,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "6e766191a897c703025279cc51f71c9121f6dd95",
+   "date": "2026-12-07T09:51:03Z",
+   "message_first_line": "planar-k2d t711: (7,11) k=18 complete enumeration outputs 1/6 (3P configs, all found:false)",
+   "stats": {
+    "additions": 8,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_1_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_1_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_1_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_1_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_1_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_2_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_2_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_2_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "d1c02263e26b2b225a48611eaf69d2c13e54f23f",
+   "date": "2026-12-07T09:51:48Z",
+   "message_first_line": "planar-k2d t711: (7,11) k=18 complete enumeration outputs 2/6 (3P configs, all found:false)",
+   "stats": {
+    "additions": 8,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_2_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_3_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_3_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_3_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_4_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_1_2_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_1_2_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_1_2_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "0384bcfd202054018afde3c7715938c26736f685",
+   "date": "2026-12-07T09:52:32Z",
+   "message_first_line": "planar-k2d t711: (7,11) k=18 complete enumeration outputs 3/6 (3P remainder + E configs, all found:false)",
+   "stats": {
+    "additions": 8,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_1_2_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_1_3_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_1_3_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_2_3_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_E_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_E_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_E_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_E_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "e45d2d83cc77b370bed6e171476f0586a8980768",
+   "date": "2026-12-07T09:53:22Z",
+   "message_first_line": "planar-k2d t711: (7,11) k=18 complete enumeration outputs 4/6 (PS configs, all found:false)",
+   "stats": {
+    "additions": 8,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_0_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_0_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_0_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_0_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_0_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_0_6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_1_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_1_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "9d6ba6a8e35239e888bbee308e3f5df8bfe72e67",
+   "date": "2026-12-07T09:54:06Z",
+   "message_first_line": "planar-k2d t711: (7,11) k=18 complete enumeration outputs 5/6 (PS configs, all found:false)",
+   "stats": {
+    "additions": 8,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_1_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_1_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_1_5.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_2_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_2_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_2_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_2_4.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_3_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "d6d1df34a272dd8aa09c28a82f0c491c3c406d68",
+   "date": "2026-12-07T09:54:48Z",
+   "message_first_line": "planar-k2d t711: (7,11) k=18 complete enumeration outputs 6/6 (PS remainder, all found:false, total 22,336,707,364 nodes -> K_2D(7,11) <= 17)",
+   "stats": {
+    "additions": 8,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_3_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_3_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_4_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_4_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_4_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_5_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_5_1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_6_0.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "9ab460056672ae3400a92aa46d22bff538c3706b",
+   "date": "2026-12-07T09:55:35Z",
+   "message_first_line": "planar-k2d: (7,12) k=18 + (7,11) k=17 witnesses, Fraction verifies (incl. reruns), determinism checks det_S_2/det_2P_1_3 (K1796 evidence)",
+   "stats": {
+    "additions": 55,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/det_2P_1_3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/det_S_2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/det_status.txt",
+     "status": "added",
+     "additions": 3,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_7x11_k17_s2.json",
+     "status": "added",
+     "additions": 12,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_7x11_k17_s2_rerun.json",
+     "status": "added",
+     "additions": 12,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_7x12_k18_s3.json",
+     "status": "added",
+     "additions": 12,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_7x12_k18_s3_rerun.json",
+     "status": "added",
+     "additions": 12,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/wit_7x11_k17_s2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/wit_7x12_k18_s3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "fc77b41087d9541cb50f92e84023700f56220ad5",
+   "date": "2026-12-07T09:56:26Z",
+   "message_first_line": "K1796: planar K_2D(7,12)=18, K_2D(7,11)=17 (a=7 column m=11..16 complete; k=19 2P/S 16 runs + k=18 3P/PS/E 48 runs complete enumeration all found:false, 46,587,998,036 nodes total; linear regime K=m+6 four consecutive)",
+   "stats": {
+    "additions": 154,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/knowledge/items/K1796-planar-k2d-7x12-18-7x11-17.md",
+     "status": "added",
+     "additions": 93,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-07-planar-k2d-a7-column-complete.md",
+     "status": "added",
+     "additions": 61,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "19129fa5053f3bf73befabc32fe0d6b740aa9d0c",
+   "date": "2026-12-07T09:56:49Z",
+   "message_first_line": "planar-k2d: K1798 addendum (transpose K_2D(10,7)>=16, embedding K_2D(8,10)>=16) + experiment README update ((7,11)=17, (7,12)=18, (8,9)/[17,22], (7,10)/[16,21], catalog pins 7x10+8x9)",
+   "stats": {
+    "additions": 61,
+    "deletions": 10
+   },
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/README.md",
+     "status": "modified",
+     "additions": 50,
+     "deletions": 7
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/catalog_sha256.txt",
+     "status": "modified",
+     "additions": 5,
+     "deletions": 2
+    },
+    {
+     "filename": "research/knowledge/items/K1798-planar-k2d-7x10-lower-16.md",
+     "status": "modified",
+     "additions": 6,
+     "deletions": 1
+    }
+   ]
+  }
+ ],
+ "census": [
+  {
+   "sha": "7f01db13035cf79e7aa09c541096116a513d0fbb",
+   "filename": "research/experiments/n11-closeout-window-structural-audit-14-one-hundred-seventy-fifth-host/MANIFEST-sha256",
+   "additions": 4,
+   "status": "added",
+   "bannerBlob": "c1acec0b2dc8414b4b5a3cd878872cf5e586a3e7",
+   "localBlob": "c1acec0b2dc8414b4b5a3cd878872cf5e586a3e7",
+   "shaMatch": true,
+   "lineCount": 4,
+   "linesMatch": true,
+   "bytes": 414
+  },
+  {
+   "sha": "7f01db13035cf79e7aa09c541096116a513d0fbb",
+   "filename": "research/experiments/n11-closeout-window-structural-audit-14-one-hundred-seventy-fifth-host/README.md",
+   "additions": 101,
+   "status": "added",
+   "bannerBlob": "ffd093e37f666b056faaba40db3cae3d68527a63",
+   "localBlob": "ffd093e37f666b056faaba40db3cae3d68527a63",
+   "shaMatch": true,
+   "lineCount": 101,
+   "linesMatch": true,
+   "bytes": 5397
+  },
+  {
+   "sha": "7f01db13035cf79e7aa09c541096116a513d0fbb",
+   "filename": "research/experiments/n11-closeout-window-structural-audit-14-one-hundred-seventy-fifth-host/output/structural-audit.txt",
+   "additions": 30,
+   "status": "added",
+   "bannerBlob": "cb7d7821e50411eb8816a8bc91c9a71fdce62c94",
+   "localBlob": "cb7d7821e50411eb8816a8bc91c9a71fdce62c94",
+   "shaMatch": true,
+   "lineCount": 30,
+   "linesMatch": true,
+   "bytes": 1332
+  },
+  {
+   "sha": "7f01db13035cf79e7aa09c541096116a513d0fbb",
+   "filename": "research/experiments/n11-closeout-window-structural-audit-14-one-hundred-seventy-fifth-host/output/window-audit-data-175.json",
+   "additions": 751,
+   "status": "added",
+   "bannerBlob": "edc9ecea64a304dbf8fc74a79046e31c5a1d57e5",
+   "localBlob": "edc9ecea64a304dbf8fc74a79046e31c5a1d57e5",
+   "shaMatch": true,
+   "lineCount": 751,
+   "linesMatch": true,
+   "bytes": 26014
+  },
+  {
+   "sha": "7f01db13035cf79e7aa09c541096116a513d0fbb",
+   "filename": "research/experiments/n11-closeout-window-structural-audit-14-one-hundred-seventy-fifth-host/scripts/closeout-window-structural-audit-14-one-hundred-seventy-fifth-host.py",
+   "additions": 188,
+   "status": "added",
+   "bannerBlob": "5325728752432b5f48dc22c242582bb90e26ebfc",
+   "localBlob": "5325728752432b5f48dc22c242582bb90e26ebfc",
+   "shaMatch": true,
+   "lineCount": 188,
+   "linesMatch": true,
+   "bytes": 7871
+  },
+  {
+   "sha": "7f01db13035cf79e7aa09c541096116a513d0fbb",
+   "filename": "research/log/2026-12-07-n11-closeout-window-structural-audit-14-one-hundred-seventy-fifth-host.md",
+   "additions": 136,
+   "status": "added",
+   "bannerBlob": "6fa6f9a11621941fd74641b7ed2a932c7d71bd1e",
+   "localBlob": "6fa6f9a11621941fd74641b7ed2a932c7d71bd1e",
+   "shaMatch": true,
+   "lineCount": 136,
+   "linesMatch": true,
+   "bytes": 6878
+  },
+  {
+   "sha": "2a2bf1ea6d2ac1723da8bc7f5f15f68b575519bb",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_0_1.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "3266e70a015bda67680e6a13937910f6399dff32",
+   "localBlob": "3266e70a015bda67680e6a13937910f6399dff32",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 107
+  },
+  {
+   "sha": "2a2bf1ea6d2ac1723da8bc7f5f15f68b575519bb",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_0_2.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "6b3f2ea1ee92bc3562e244828914cec367afed82",
+   "localBlob": "6b3f2ea1ee92bc3562e244828914cec367afed82",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 108
+  },
+  {
+   "sha": "2a2bf1ea6d2ac1723da8bc7f5f15f68b575519bb",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_0_3.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "927824a54ccb1ffa829446cbb20a63196d744e8b",
+   "localBlob": "927824a54ccb1ffa829446cbb20a63196d744e8b",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 109
+  },
+  {
+   "sha": "2a2bf1ea6d2ac1723da8bc7f5f15f68b575519bb",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_0_4.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "cde75ab64fe6201d44026a942ada4f47c19256d8",
+   "localBlob": "cde75ab64fe6201d44026a942ada4f47c19256d8",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 109
+  },
+  {
+   "sha": "2a2bf1ea6d2ac1723da8bc7f5f15f68b575519bb",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_0_5.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "7d2b55d10a13f30805e770211c9eb96d0a604ec4",
+   "localBlob": "7d2b55d10a13f30805e770211c9eb96d0a604ec4",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 108
+  },
+  {
+   "sha": "2a2bf1ea6d2ac1723da8bc7f5f15f68b575519bb",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_0_6.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "7a92eb6327d7eed81268df2e92e787f29fc62a72",
+   "localBlob": "7a92eb6327d7eed81268df2e92e787f29fc62a72",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 108
+  },
+  {
+   "sha": "2a2bf1ea6d2ac1723da8bc7f5f15f68b575519bb",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_1_2.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "93e8d7f76b08a63d0791e29309aa8bcdfd88873a",
+   "localBlob": "93e8d7f76b08a63d0791e29309aa8bcdfd88873a",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 108
+  },
+  {
+   "sha": "2a2bf1ea6d2ac1723da8bc7f5f15f68b575519bb",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_1_3.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "5c64e34d9dd331b329f24ce831ecfbc2ee7feed4",
+   "localBlob": "5c64e34d9dd331b329f24ce831ecfbc2ee7feed4",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 109
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/k18.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "1e6565e17d35ea1642438febe8baa26c1d2f8a95",
+   "localBlob": "1e6565e17d35ea1642438febe8baa26c1d2f8a95",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 54
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1075.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "d91c33397d5914735d7b448cb76c8eb54b102711",
+   "localBlob": "d91c33397d5914735d7b448cb76c8eb54b102711",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1076.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "c4d820186b05b2e2fc122e84580ff194d3f653d3",
+   "localBlob": "c4d820186b05b2e2fc122e84580ff194d3f653d3",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1077.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "2e81292ee90cc57910979fb8c32cbf468f6be195",
+   "localBlob": "2e81292ee90cc57910979fb8c32cbf468f6be195",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1078.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "09d94ea51796f2b88cf2e2a60247eda40c227062",
+   "localBlob": "09d94ea51796f2b88cf2e2a60247eda40c227062",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1079.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "0981114bc5f9180751606c589697ecbc185c720b",
+   "localBlob": "0981114bc5f9180751606c589697ecbc185c720b",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1080.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "4133cd4dc9746e34c1f4f76bf37769d137595ba6",
+   "localBlob": "4133cd4dc9746e34c1f4f76bf37769d137595ba6",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1081.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "f404d3dd578bc9c671af11a177fda8cbbeca8c91",
+   "localBlob": "f404d3dd578bc9c671af11a177fda8cbbeca8c91",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1082.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "828ddc98600db4f50e2023b628aa4a3cccba6873",
+   "localBlob": "828ddc98600db4f50e2023b628aa4a3cccba6873",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1083.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "f357e2fa89860ccd348f2a7ef903fa262a586b6d",
+   "localBlob": "f357e2fa89860ccd348f2a7ef903fa262a586b6d",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1084.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "ee2f2e4c2993cee642eed8f77caf046712ed980c",
+   "localBlob": "ee2f2e4c2993cee642eed8f77caf046712ed980c",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1085.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "daac01d01f0f60808557c2b00707c154ceb0d7b8",
+   "localBlob": "daac01d01f0f60808557c2b00707c154ceb0d7b8",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1086.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "c6149d80661b8c414c592c807116107b321c3404",
+   "localBlob": "c6149d80661b8c414c592c807116107b321c3404",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1087.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "88de323771438e940130b47f7e11a996ae504579",
+   "localBlob": "88de323771438e940130b47f7e11a996ae504579",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1088.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "c1efa1435aeaa68271a7feb0aa1d9aa9bed205bb",
+   "localBlob": "c1efa1435aeaa68271a7feb0aa1d9aa9bed205bb",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1089.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "2d015060844da080aea0f567c30ea73efb97b756",
+   "localBlob": "2d015060844da080aea0f567c30ea73efb97b756",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1090.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "7de792d0331515076ef2c6394e1c2f7d36a8999e",
+   "localBlob": "7de792d0331515076ef2c6394e1c2f7d36a8999e",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1091.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "9c3f0eeec0c41517942ff68a03b211f32b8488ce",
+   "localBlob": "9c3f0eeec0c41517942ff68a03b211f32b8488ce",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1092.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "c6a0e063865141c0eb58a260001f6811347810e1",
+   "localBlob": "c6a0e063865141c0eb58a260001f6811347810e1",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1093.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "1b142051f49121eca98a911ed72f0b215aa4aba9",
+   "localBlob": "1b142051f49121eca98a911ed72f0b215aa4aba9",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1094.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "e46508d38c44a7edccf678c9e32dfd3400fab4d1",
+   "localBlob": "e46508d38c44a7edccf678c9e32dfd3400fab4d1",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1095.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "3390492080b3691fae1fb685f5fc5161239431ab",
+   "localBlob": "3390492080b3691fae1fb685f5fc5161239431ab",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1096.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "47552c91e45bd1580842a8b96209bdf47f46de90",
+   "localBlob": "47552c91e45bd1580842a8b96209bdf47f46de90",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1097.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "ce916c68229613a1b1718094914281f9b5e30151",
+   "localBlob": "ce916c68229613a1b1718094914281f9b5e30151",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1098.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "4d2ea7963a77e84a4e3ddf2a05214ed3c1d643ca",
+   "localBlob": "4d2ea7963a77e84a4e3ddf2a05214ed3c1d643ca",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1099.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "92442aa0f882f4d1f50a9516b175c6b3646f3cf3",
+   "localBlob": "92442aa0f882f4d1f50a9516b175c6b3646f3cf3",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1100.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "7b446f75c7a43f6c04130b0cd878cf7385383884",
+   "localBlob": "7b446f75c7a43f6c04130b0cd878cf7385383884",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1101.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "09841274d37ac31b29cd83f262ceac7357d1c31b",
+   "localBlob": "09841274d37ac31b29cd83f262ceac7357d1c31b",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1102.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "d7a0d9cc231e5579e4768d40af647adcc8ff9c23",
+   "localBlob": "d7a0d9cc231e5579e4768d40af647adcc8ff9c23",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 46
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1103.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "95960ef41231bef44b5eb5b35dcce69171dfb66e",
+   "localBlob": "95960ef41231bef44b5eb5b35dcce69171dfb66e",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1104.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "55361865762bffee93b324def5b712f40cfd26cb",
+   "localBlob": "55361865762bffee93b324def5b712f40cfd26cb",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1105.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "9e6f141d4d0ed716e9c02160ee940efc38b7f076",
+   "localBlob": "9e6f141d4d0ed716e9c02160ee940efc38b7f076",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1106.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "1b223de88b693a2a6e98ade83f63bab49bf56d92",
+   "localBlob": "1b223de88b693a2a6e98ade83f63bab49bf56d92",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1107.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "c353ef2307416adbd2656186616500f944426b1b",
+   "localBlob": "c353ef2307416adbd2656186616500f944426b1b",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 47
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1108.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "6d58cfeff6fcac87cb8359102243fcebd8d2f93a",
+   "localBlob": "6d58cfeff6fcac87cb8359102243fcebd8d2f93a",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1109.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "03420df19409079e7c8ef12115a519ea0b30c4c8",
+   "localBlob": "03420df19409079e7c8ef12115a519ea0b30c4c8",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1110.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "c390639dfd76ff6b85a58eccac8fe510ae28dcc4",
+   "localBlob": "c390639dfd76ff6b85a58eccac8fe510ae28dcc4",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1111.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "cc6d541535fb3f3b7e202694b86e7e9214a77534",
+   "localBlob": "cc6d541535fb3f3b7e202694b86e7e9214a77534",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1112.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "0ebca2899a3ea098e757a65c724b3612f2087083",
+   "localBlob": "0ebca2899a3ea098e757a65c724b3612f2087083",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 47
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1113.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "4e7231bdfe36e2abbf65d1ffb3a6317d76e717d5",
+   "localBlob": "4e7231bdfe36e2abbf65d1ffb3a6317d76e717d5",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1114.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "599f7bc25ecfddaa2f4870d0d7dd51866df851a4",
+   "localBlob": "599f7bc25ecfddaa2f4870d0d7dd51866df851a4",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1115.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "86c87ef03731c6000ed02a7f5da069678926ede1",
+   "localBlob": "86c87ef03731c6000ed02a7f5da069678926ede1",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1116.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "dbe457b56145fb6564f277ba6e27d654fa923157",
+   "localBlob": "dbe457b56145fb6564f277ba6e27d654fa923157",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 47
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1117.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "59640a8ad24a4e6293ca386932753e2a298980b2",
+   "localBlob": "59640a8ad24a4e6293ca386932753e2a298980b2",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1118.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "be6eef4257af2e1ff69cb7acd2d0002c2faa5966",
+   "localBlob": "be6eef4257af2e1ff69cb7acd2d0002c2faa5966",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1119.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "172b3324723a1dfc36759a355bd791eb9fac119d",
+   "localBlob": "172b3324723a1dfc36759a355bd791eb9fac119d",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1120.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "59a6907d19d90724547df01a013643bc66c39cb2",
+   "localBlob": "59a6907d19d90724547df01a013643bc66c39cb2",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 47
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1121.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "bdd44cfc9d3a2ba79689cb6086e1990fadfd8d74",
+   "localBlob": "bdd44cfc9d3a2ba79689cb6086e1990fadfd8d74",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1122.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "6bd617fbbd110af601981c7d817ab0a8f0c33e31",
+   "localBlob": "6bd617fbbd110af601981c7d817ab0a8f0c33e31",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1123.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "0247f40f77d8ca0421b4acc81ccd216653281af3",
+   "localBlob": "0247f40f77d8ca0421b4acc81ccd216653281af3",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1124.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "5823698917a74cd0d9990ba2b5f14a6146f1765b",
+   "localBlob": "5823698917a74cd0d9990ba2b5f14a6146f1765b",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1125.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "156aefed3dddc956702f46deabcd9c69b9b50957",
+   "localBlob": "156aefed3dddc956702f46deabcd9c69b9b50957",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1126.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "9a90282007c32d720dd40cef6b1424c1b5098045",
+   "localBlob": "9a90282007c32d720dd40cef6b1424c1b5098045",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/r1127.input.csv",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "5c1088066bb9372c4cf81df6afa83604e5fb4708",
+   "localBlob": "5c1088066bb9372c4cf81df6afa83604e5fb4708",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 48
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/input/rows1075-1127-facts.txt",
+   "additions": 53,
+   "status": "added",
+   "bannerBlob": "d463c5e18d32d734ffbf34255b5185db2b23bec1",
+   "localBlob": "d463c5e18d32d734ffbf34255b5185db2b23bec1",
+   "shaMatch": true,
+   "lineCount": 53,
+   "linesMatch": true,
+   "bytes": 1638
+  },
+  {
+   "sha": "08d3866e753fa52d621f5dabc9c9ef45cc2c4832",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/queue.txt",
+   "additions": 53,
+   "status": "added",
+   "bannerBlob": "38089ac1d14ce2ef191257f22e3c724b8e6b82f7",
+   "localBlob": "38089ac1d14ce2ef191257f22e3c724b8e6b82f7",
+   "shaMatch": true,
+   "lineCount": 53,
+   "linesMatch": true,
+   "bytes": 265
+  },
+  {
+   "sha": "cb5d04d09e1ccf44cafe5254fdc0d640b9a067fc",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/output/lane5690.log",
+   "additions": 374,
+   "status": "added",
+   "bannerBlob": "4f2dc4112f0de36cd025ed8e8e61bc3b09f27124",
+   "localBlob": "4f2dc4112f0de36cd025ed8e8e61bc3b09f27124",
+   "shaMatch": true,
+   "lineCount": 374,
+   "linesMatch": true,
+   "bytes": 17319
+  },
+  {
+   "sha": "cb5d04d09e1ccf44cafe5254fdc0d640b9a067fc",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/output/raw-k18cal.txt",
+   "additions": 9,
+   "status": "added",
+   "bannerBlob": "c7c1dfe8e0a8b7df10e8ecb277ef6642c06762c9",
+   "localBlob": "c7c1dfe8e0a8b7df10e8ecb277ef6642c06762c9",
+   "shaMatch": true,
+   "lineCount": 9,
+   "linesMatch": true,
+   "bytes": 867
+  },
+  {
+   "sha": "cb5d04d09e1ccf44cafe5254fdc0d640b9a067fc",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/output/raw-third.txt",
+   "additions": 126,
+   "status": "added",
+   "bannerBlob": "c20d9548cdda1cfb0239a97408530f15728a589e",
+   "localBlob": "c20d9548cdda1cfb0239a97408530f15728a589e",
+   "shaMatch": true,
+   "lineCount": 126,
+   "linesMatch": true,
+   "bytes": 17351
+  },
+  {
+   "sha": "cb5d04d09e1ccf44cafe5254fdc0d640b9a067fc",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/output/results-gate-5690.csv",
+   "additions": 54,
+   "status": "added",
+   "bannerBlob": "c7bae21c509b22701f1d5e86396d91385ce731df",
+   "localBlob": "c7bae21c509b22701f1d5e86396d91385ce731df",
+   "shaMatch": true,
+   "lineCount": 54,
+   "linesMatch": true,
+   "bytes": 4293
+  },
+  {
+   "sha": "cb5d04d09e1ccf44cafe5254fdc0d640b9a067fc",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/output/verify-report-5690.txt",
+   "additions": 8,
+   "status": "added",
+   "bannerBlob": "deecaea60f3e5ec180214bf7dc8ae054de5738ce",
+   "localBlob": "deecaea60f3e5ec180214bf7dc8ae054de5738ce",
+   "shaMatch": true,
+   "lineCount": 8,
+   "linesMatch": true,
+   "bytes": 432
+  },
+  {
+   "sha": "cb5d04d09e1ccf44cafe5254fdc0d640b9a067fc",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/scripts/assemble_lane5690.py",
+   "additions": 147,
+   "status": "added",
+   "bannerBlob": "9465add03ed507234de38eefc410538cf69dcc57",
+   "localBlob": "9465add03ed507234de38eefc410538cf69dcc57",
+   "shaMatch": true,
+   "lineCount": 147,
+   "linesMatch": true,
+   "bytes": 6317
+  },
+  {
+   "sha": "cb5d04d09e1ccf44cafe5254fdc0d640b9a067fc",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/scripts/consolidate_lane5690.py",
+   "additions": 60,
+   "status": "added",
+   "bannerBlob": "17fe0bc4cb6a659d316da5dc738a5a23cab45c4e",
+   "localBlob": "17fe0bc4cb6a659d316da5dc738a5a23cab45c4e",
+   "shaMatch": true,
+   "lineCount": 60,
+   "linesMatch": true,
+   "bytes": 2522
+  },
+  {
+   "sha": "cb5d04d09e1ccf44cafe5254fdc0d640b9a067fc",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/scripts/gen_manifest.py",
+   "additions": 21,
+   "status": "added",
+   "bannerBlob": "26cad6d208bb40e331910c99bcff8e2ec9ef3cac",
+   "localBlob": "26cad6d208bb40e331910c99bcff8e2ec9ef3cac",
+   "shaMatch": true,
+   "lineCount": 21,
+   "linesMatch": true,
+   "bytes": 754
+  },
+  {
+   "sha": "cb5d04d09e1ccf44cafe5254fdc0d640b9a067fc",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/scripts/lane5690.sh",
+   "additions": 128,
+   "status": "added",
+   "bannerBlob": "0f702e53140254e55e19112075f2c5d448f5f5ec",
+   "localBlob": "0f702e53140254e55e19112075f2c5d448f5f5ec",
+   "shaMatch": true,
+   "lineCount": 128,
+   "linesMatch": true,
+   "bytes": 7610
+  },
+  {
+   "sha": "58102ab4ef0b246924d515643266996bf5f573d5",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/output/raw-gate-passes.txt",
+   "additions": 1136,
+   "status": "added",
+   "bannerBlob": "d51fd02cf60834623aba4eb8a48668ddb34d74e1",
+   "localBlob": "d51fd02cf60834623aba4eb8a48668ddb34d74e1",
+   "shaMatch": true,
+   "lineCount": 1136,
+   "linesMatch": true,
+   "bytes": 99260
+  },
+  {
+   "sha": "2ab239125b2698bb8b0e11e2a20ef03a712b2544",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_1_4.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "f84addd8133c2e1c80552a6da0c78cb411fb9320",
+   "localBlob": "f84addd8133c2e1c80552a6da0c78cb411fb9320",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 108
+  },
+  {
+   "sha": "2ab239125b2698bb8b0e11e2a20ef03a712b2544",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_1_5.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "2e7c3e8a7f7dc081dee29132d0f904664ddde83b",
+   "localBlob": "2e7c3e8a7f7dc081dee29132d0f904664ddde83b",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 109
+  },
+  {
+   "sha": "2ab239125b2698bb8b0e11e2a20ef03a712b2544",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_2_3.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "b009b6d0b33e57a0b0105a38fc683e08f20f8b18",
+   "localBlob": "b009b6d0b33e57a0b0105a38fc683e08f20f8b18",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 109
+  },
+  {
+   "sha": "2ab239125b2698bb8b0e11e2a20ef03a712b2544",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_2P_2_4.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "a994c95cfd1ca9a32674665407a1c4c67d2447ca",
+   "localBlob": "a994c95cfd1ca9a32674665407a1c4c67d2447ca",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 109
+  },
+  {
+   "sha": "2ab239125b2698bb8b0e11e2a20ef03a712b2544",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_S_0.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "905990d1b74b84869ff82eb65a50375b82a40539",
+   "localBlob": "905990d1b74b84869ff82eb65a50375b82a40539",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 104
+  },
+  {
+   "sha": "2ab239125b2698bb8b0e11e2a20ef03a712b2544",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_S_1.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "7a789b006ec57289cbaae4739449fd6b9f220d6b",
+   "localBlob": "7a789b006ec57289cbaae4739449fd6b9f220d6b",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 104
+  },
+  {
+   "sha": "2ab239125b2698bb8b0e11e2a20ef03a712b2544",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_S_2.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "6d33dc70cc39ec6906d0c733d4bf0cb7f12adc02",
+   "localBlob": "6d33dc70cc39ec6906d0c733d4bf0cb7f12adc02",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "2ab239125b2698bb8b0e11e2a20ef03a712b2544",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t712/out_t712_S_3.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "dae7dd78c121a9a6e78b811066aceee1374f76b3",
+   "localBlob": "dae7dd78c121a9a6e78b811066aceee1374f76b3",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 104
+  },
+  {
+   "sha": "18bf7c6418e774720a30d7aa0a45f5be53c572fa",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/MANIFEST-sha256",
+   "additions": 67,
+   "status": "added",
+   "bannerBlob": "01a6bea2ca6fbdd5ba74b6dd797cfe5aedb7e558",
+   "localBlob": "01a6bea2ca6fbdd5ba74b6dd797cfe5aedb7e558",
+   "shaMatch": true,
+   "lineCount": 67,
+   "linesMatch": true,
+   "bytes": 5912
+  },
+  {
+   "sha": "18bf7c6418e774720a30d7aa0a45f5be53c572fa",
+   "filename": "research/experiments/n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host/README.md",
+   "additions": 126,
+   "status": "added",
+   "bannerBlob": "a8b25d054acb0fd045974f40e97760f801b37bc7",
+   "localBlob": "a8b25d054acb0fd045974f40e97760f801b37bc7",
+   "shaMatch": true,
+   "lineCount": 126,
+   "linesMatch": true,
+   "bytes": 6652
+  },
+  {
+   "sha": "18bf7c6418e774720a30d7aa0a45f5be53c572fa",
+   "filename": "research/log/2026-12-07-n11-class5690-segment-1075-1127-battery-one-hundred-seventy-fifth-host.md",
+   "additions": 97,
+   "status": "added",
+   "bannerBlob": "0e868cd9e054d4bf819fabcdd8e83166cf5f908e",
+   "localBlob": "0e868cd9e054d4bf819fabcdd8e83166cf5f908e",
+   "shaMatch": true,
+   "lineCount": 97,
+   "linesMatch": true,
+   "bytes": 4873
+  },
+  {
+   "sha": "6e766191a897c703025279cc51f71c9121f6dd95",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_1_2.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "de9f8e53bd2ffdb7cd31c0397837d758dc27222c",
+   "localBlob": "de9f8e53bd2ffdb7cd31c0397837d758dc27222c",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 105
+  },
+  {
+   "sha": "6e766191a897c703025279cc51f71c9121f6dd95",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_1_3.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "1fac3bf94f0abfce255fee43bc142150e9a42f6f",
+   "localBlob": "1fac3bf94f0abfce255fee43bc142150e9a42f6f",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 106
+  },
+  {
+   "sha": "6e766191a897c703025279cc51f71c9121f6dd95",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_1_4.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "2fe066832508f9f4017dce4b0688514feb6322c1",
+   "localBlob": "2fe066832508f9f4017dce4b0688514feb6322c1",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 105
+  },
+  {
+   "sha": "6e766191a897c703025279cc51f71c9121f6dd95",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_1_5.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "b3f0d6941c7841b5a4b041ee9e7cf7612048f23f",
+   "localBlob": "b3f0d6941c7841b5a4b041ee9e7cf7612048f23f",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 106
+  },
+  {
+   "sha": "6e766191a897c703025279cc51f71c9121f6dd95",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_1_6.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "86ba119b3b7a441f054d0e46ee7cfa097d56a894",
+   "localBlob": "86ba119b3b7a441f054d0e46ee7cfa097d56a894",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 108
+  },
+  {
+   "sha": "6e766191a897c703025279cc51f71c9121f6dd95",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_2_3.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "49b79411595e7035fe553d3751e757f27790ffc3",
+   "localBlob": "49b79411595e7035fe553d3751e757f27790ffc3",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 106
+  },
+  {
+   "sha": "6e766191a897c703025279cc51f71c9121f6dd95",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_2_4.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "12dda18b2dbfd33ecd6be80e1c9d2e70071320d7",
+   "localBlob": "12dda18b2dbfd33ecd6be80e1c9d2e70071320d7",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 106
+  },
+  {
+   "sha": "6e766191a897c703025279cc51f71c9121f6dd95",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_2_5.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "913aaa10cc990f5e8d08004287b4bbab7b252cf3",
+   "localBlob": "913aaa10cc990f5e8d08004287b4bbab7b252cf3",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 106
+  },
+  {
+   "sha": "d1c02263e26b2b225a48611eaf69d2c13e54f23f",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_2_6.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "0c90afc7aa61bdd603368f27e549b28ae467d01b",
+   "localBlob": "0c90afc7aa61bdd603368f27e549b28ae467d01b",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 108
+  },
+  {
+   "sha": "d1c02263e26b2b225a48611eaf69d2c13e54f23f",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_3_4.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "2ce86394b7fac1c88a324fd2bdad2f1a9a6a4d79",
+   "localBlob": "2ce86394b7fac1c88a324fd2bdad2f1a9a6a4d79",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 106
+  },
+  {
+   "sha": "d1c02263e26b2b225a48611eaf69d2c13e54f23f",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_3_5.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "94eb1b3fc82a2752c45b4aff304c0e5c00edd316",
+   "localBlob": "94eb1b3fc82a2752c45b4aff304c0e5c00edd316",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 106
+  },
+  {
+   "sha": "d1c02263e26b2b225a48611eaf69d2c13e54f23f",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_3_6.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "aa31c666bcce07a134f0239a8b65aeccb1850cf4",
+   "localBlob": "aa31c666bcce07a134f0239a8b65aeccb1850cf4",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 108
+  },
+  {
+   "sha": "d1c02263e26b2b225a48611eaf69d2c13e54f23f",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_0_4_5.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "b34aba3da7de01dbde6efab39a5d911b616b2bd9",
+   "localBlob": "b34aba3da7de01dbde6efab39a5d911b616b2bd9",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 106
+  },
+  {
+   "sha": "d1c02263e26b2b225a48611eaf69d2c13e54f23f",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_1_2_3.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "0366cd556636f5cf4292a18558a67910d3d6e8cd",
+   "localBlob": "0366cd556636f5cf4292a18558a67910d3d6e8cd",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 106
+  },
+  {
+   "sha": "d1c02263e26b2b225a48611eaf69d2c13e54f23f",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_1_2_4.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "57bb0b189979ef14d49359c7f32007f112c2e7f5",
+   "localBlob": "57bb0b189979ef14d49359c7f32007f112c2e7f5",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 106
+  },
+  {
+   "sha": "d1c02263e26b2b225a48611eaf69d2c13e54f23f",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_1_2_5.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "260473738d4eaf21ffbc0d0ea9a1a079c392592e",
+   "localBlob": "260473738d4eaf21ffbc0d0ea9a1a079c392592e",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 106
+  },
+  {
+   "sha": "0384bcfd202054018afde3c7715938c26736f685",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_1_2_6.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "9df72af846312ceb1b078cf6a0ce2ae474408856",
+   "localBlob": "9df72af846312ceb1b078cf6a0ce2ae474408856",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 108
+  },
+  {
+   "sha": "0384bcfd202054018afde3c7715938c26736f685",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_1_3_4.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "9b83e438896b0fd17cf15c64798d6f063a78c436",
+   "localBlob": "9b83e438896b0fd17cf15c64798d6f063a78c436",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 106
+  },
+  {
+   "sha": "0384bcfd202054018afde3c7715938c26736f685",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_1_3_5.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "217ab2c645f8981d46d9b82a9324a444124e06b9",
+   "localBlob": "217ab2c645f8981d46d9b82a9324a444124e06b9",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 106
+  },
+  {
+   "sha": "0384bcfd202054018afde3c7715938c26736f685",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_3P_2_3_4.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "9a58de37989625a0c28054cda00bee88f6950145",
+   "localBlob": "9a58de37989625a0c28054cda00bee88f6950145",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 106
+  },
+  {
+   "sha": "0384bcfd202054018afde3c7715938c26736f685",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_E_0.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "631acd98e7d6222d16501515ba6adc3cc506b81f",
+   "localBlob": "631acd98e7d6222d16501515ba6adc3cc506b81f",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 99
+  },
+  {
+   "sha": "0384bcfd202054018afde3c7715938c26736f685",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_E_1.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "abed3e1af864543cf0ed71a4284f3ad3c89d4b48",
+   "localBlob": "abed3e1af864543cf0ed71a4284f3ad3c89d4b48",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 100
+  },
+  {
+   "sha": "0384bcfd202054018afde3c7715938c26736f685",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_E_2.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "19ec0c190de675c7aa6413f127ac5a128e9d5c27",
+   "localBlob": "19ec0c190de675c7aa6413f127ac5a128e9d5c27",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 99
+  },
+  {
+   "sha": "0384bcfd202054018afde3c7715938c26736f685",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_E_3.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "b188d53bb4fbaea643526605e1fada06ae9194f5",
+   "localBlob": "b188d53bb4fbaea643526605e1fada06ae9194f5",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 100
+  },
+  {
+   "sha": "e45d2d83cc77b370bed6e171476f0586a8980768",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_0_1.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "d2f30f8e75245efcf6994f0c263411bdb6d782f2",
+   "localBlob": "d2f30f8e75245efcf6994f0c263411bdb6d782f2",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "e45d2d83cc77b370bed6e171476f0586a8980768",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_0_2.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "f58f2b19889e0fa5f5050e49486084164c286cba",
+   "localBlob": "f58f2b19889e0fa5f5050e49486084164c286cba",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "e45d2d83cc77b370bed6e171476f0586a8980768",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_0_3.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "7d7ff19f866455733e36ba791f45e6c3129a1d4c",
+   "localBlob": "7d7ff19f866455733e36ba791f45e6c3129a1d4c",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "e45d2d83cc77b370bed6e171476f0586a8980768",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_0_4.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "afe79ad93db44eae5af52f42feeb98c631011a2a",
+   "localBlob": "afe79ad93db44eae5af52f42feeb98c631011a2a",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "e45d2d83cc77b370bed6e171476f0586a8980768",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_0_5.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "475109503d1ecddcdb80f9d4be1e48c8123cf2e4",
+   "localBlob": "475109503d1ecddcdb80f9d4be1e48c8123cf2e4",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "e45d2d83cc77b370bed6e171476f0586a8980768",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_0_6.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "49e686816ca1e5954b748267278d9767824d87e4",
+   "localBlob": "49e686816ca1e5954b748267278d9767824d87e4",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "e45d2d83cc77b370bed6e171476f0586a8980768",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_1_0.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "40701193303e42c23cd583cc4527f9716a25591d",
+   "localBlob": "40701193303e42c23cd583cc4527f9716a25591d",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "e45d2d83cc77b370bed6e171476f0586a8980768",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_1_2.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "3ab963bf640b075c1b5f22482396313a595375b1",
+   "localBlob": "3ab963bf640b075c1b5f22482396313a595375b1",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "9d6ba6a8e35239e888bbee308e3f5df8bfe72e67",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_1_3.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "7eaa026925f3d023fb3defba54640333bc5a1602",
+   "localBlob": "7eaa026925f3d023fb3defba54640333bc5a1602",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "9d6ba6a8e35239e888bbee308e3f5df8bfe72e67",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_1_4.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "3786c31db5a9f4f773e590d052ba32ab9ff6595e",
+   "localBlob": "3786c31db5a9f4f773e590d052ba32ab9ff6595e",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "9d6ba6a8e35239e888bbee308e3f5df8bfe72e67",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_1_5.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "745bd31eb68000aefa47c60d74c70f3af3831e99",
+   "localBlob": "745bd31eb68000aefa47c60d74c70f3af3831e99",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 104
+  },
+  {
+   "sha": "9d6ba6a8e35239e888bbee308e3f5df8bfe72e67",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_2_0.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "f483be0d5826990e2283b62cd28187858876dd89",
+   "localBlob": "f483be0d5826990e2283b62cd28187858876dd89",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "9d6ba6a8e35239e888bbee308e3f5df8bfe72e67",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_2_1.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "00eb954b6b63706dd8cd78ffb4b971414e838946",
+   "localBlob": "00eb954b6b63706dd8cd78ffb4b971414e838946",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "9d6ba6a8e35239e888bbee308e3f5df8bfe72e67",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_2_3.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "eb798dd753ef8adfe96cd6608ad9f15dabd9da2e",
+   "localBlob": "eb798dd753ef8adfe96cd6608ad9f15dabd9da2e",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 104
+  },
+  {
+   "sha": "9d6ba6a8e35239e888bbee308e3f5df8bfe72e67",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_2_4.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "c935089d6235351513a429731fab8e3a082ecc61",
+   "localBlob": "c935089d6235351513a429731fab8e3a082ecc61",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "9d6ba6a8e35239e888bbee308e3f5df8bfe72e67",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_3_0.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "bade9f8a90c0a0170c23e6c75d37e87e6aa2bdb1",
+   "localBlob": "bade9f8a90c0a0170c23e6c75d37e87e6aa2bdb1",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "d6d1df34a272dd8aa09c28a82f0c491c3c406d68",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_3_1.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "5a1713b579d487c30baceddabfa211cd1d77b572",
+   "localBlob": "5a1713b579d487c30baceddabfa211cd1d77b572",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "d6d1df34a272dd8aa09c28a82f0c491c3c406d68",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_3_2.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "141f1b6e950f6e952c55015cef148958f0b6035e",
+   "localBlob": "141f1b6e950f6e952c55015cef148958f0b6035e",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "d6d1df34a272dd8aa09c28a82f0c491c3c406d68",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_4_0.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "e0d33cfd857833a5d2995388c777ab00379764f6",
+   "localBlob": "e0d33cfd857833a5d2995388c777ab00379764f6",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "d6d1df34a272dd8aa09c28a82f0c491c3c406d68",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_4_1.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "e1dc0479e7c7618db6e6834dd6a0019f8f30a0bb",
+   "localBlob": "e1dc0479e7c7618db6e6834dd6a0019f8f30a0bb",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "d6d1df34a272dd8aa09c28a82f0c491c3c406d68",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_4_2.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "894977a720c0db620e32486dc41bcd4371450223",
+   "localBlob": "894977a720c0db620e32486dc41bcd4371450223",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "d6d1df34a272dd8aa09c28a82f0c491c3c406d68",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_5_0.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "1e59921b86e16093e4293a0fb3399f6112e05ac9",
+   "localBlob": "1e59921b86e16093e4293a0fb3399f6112e05ac9",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "d6d1df34a272dd8aa09c28a82f0c491c3c406d68",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_5_1.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "0bd6a596ba2ab3cc62e4ca6022ccbaac91377360",
+   "localBlob": "0bd6a596ba2ab3cc62e4ca6022ccbaac91377360",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 103
+  },
+  {
+   "sha": "d6d1df34a272dd8aa09c28a82f0c491c3c406d68",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/t711/out_t711_PS_6_0.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "ba11d1731ec81e09b5babd691a73fff577f1d320",
+   "localBlob": "ba11d1731ec81e09b5babd691a73fff577f1d320",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 104
+  },
+  {
+   "sha": "9ab460056672ae3400a92aa46d22bff538c3706b",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/det_2P_1_3.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "7b98b36d101d3ac17218a6c8b525896ddd69bab6",
+   "localBlob": "7b98b36d101d3ac17218a6c8b525896ddd69bab6",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 109
+  },
+  {
+   "sha": "9ab460056672ae3400a92aa46d22bff538c3706b",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/det_S_2.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "a93c8178e7c48fbb945b7dace094922ad510e1a0",
+   "localBlob": "a93c8178e7c48fbb945b7dace094922ad510e1a0",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 104
+  },
+  {
+   "sha": "9ab460056672ae3400a92aa46d22bff538c3706b",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/det_status.txt",
+   "additions": 3,
+   "status": "added",
+   "bannerBlob": "ce9504828338ac8a3f487650a7b33757ff9357bf",
+   "localBlob": "ce9504828338ac8a3f487650a7b33757ff9357bf",
+   "shaMatch": true,
+   "lineCount": 3,
+   "linesMatch": true,
+   "bytes": 72
+  },
+  {
+   "sha": "9ab460056672ae3400a92aa46d22bff538c3706b",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_7x11_k17_s2.json",
+   "additions": 12,
+   "status": "added",
+   "bannerBlob": "5f72d4aa6c1992b22782ed551e00d04fdd0b1895",
+   "localBlob": "5f72d4aa6c1992b22782ed551e00d04fdd0b1895",
+   "shaMatch": true,
+   "lineCount": 12,
+   "linesMatch": true,
+   "bytes": 134
+  },
+  {
+   "sha": "9ab460056672ae3400a92aa46d22bff538c3706b",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_7x11_k17_s2_rerun.json",
+   "additions": 12,
+   "status": "added",
+   "bannerBlob": "5f72d4aa6c1992b22782ed551e00d04fdd0b1895",
+   "localBlob": "5f72d4aa6c1992b22782ed551e00d04fdd0b1895",
+   "shaMatch": true,
+   "lineCount": 12,
+   "linesMatch": true,
+   "bytes": 134
+  },
+  {
+   "sha": "9ab460056672ae3400a92aa46d22bff538c3706b",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_7x12_k18_s3.json",
+   "additions": 12,
+   "status": "added",
+   "bannerBlob": "14b0f02b882fa1bc43e432147d48566d6ca6826b",
+   "localBlob": "14b0f02b882fa1bc43e432147d48566d6ca6826b",
+   "shaMatch": true,
+   "lineCount": 12,
+   "linesMatch": true,
+   "bytes": 134
+  },
+  {
+   "sha": "9ab460056672ae3400a92aa46d22bff538c3706b",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_7x12_k18_s3_rerun.json",
+   "additions": 12,
+   "status": "added",
+   "bannerBlob": "14b0f02b882fa1bc43e432147d48566d6ca6826b",
+   "localBlob": "14b0f02b882fa1bc43e432147d48566d6ca6826b",
+   "shaMatch": true,
+   "lineCount": 12,
+   "linesMatch": true,
+   "bytes": 134
+  },
+  {
+   "sha": "9ab460056672ae3400a92aa46d22bff538c3706b",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/wit_7x11_k17_s2.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "babcbe9362b8e057c8bfd48579d3895b32fc1221",
+   "localBlob": "babcbe9362b8e057c8bfd48579d3895b32fc1221",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 83
+  },
+  {
+   "sha": "9ab460056672ae3400a92aa46d22bff538c3706b",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/wit_7x12_k18_s3.json",
+   "additions": 1,
+   "status": "added",
+   "bannerBlob": "0995b3abd805b69cac231cf730f3814a601f6c15",
+   "localBlob": "0995b3abd805b69cac231cf730f3814a601f6c15",
+   "shaMatch": true,
+   "lineCount": 1,
+   "linesMatch": true,
+   "bytes": 85
+  },
+  {
+   "sha": "fc77b41087d9541cb50f92e84023700f56220ad5",
+   "filename": "research/knowledge/items/K1796-planar-k2d-7x12-18-7x11-17.md",
+   "additions": 93,
+   "status": "added",
+   "bannerBlob": "fc56b6d544b98681c59e09973cf7dc980b7f31aa",
+   "localBlob": "fc56b6d544b98681c59e09973cf7dc980b7f31aa",
+   "shaMatch": true,
+   "lineCount": 93,
+   "linesMatch": true,
+   "bytes": 5770
+  },
+  {
+   "sha": "fc77b41087d9541cb50f92e84023700f56220ad5",
+   "filename": "research/log/2026-12-07-planar-k2d-a7-column-complete.md",
+   "additions": 61,
+   "status": "added",
+   "bannerBlob": "288bcf02167193557858854ba8d65f776537a0cc",
+   "localBlob": "288bcf02167193557858854ba8d65f776537a0cc",
+   "shaMatch": true,
+   "lineCount": 61,
+   "linesMatch": true,
+   "bytes": 3825
+  },
+  {
+   "sha": "19129fa5053f3bf73befabc32fe0d6b740aa9d0c",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/README.md",
+   "additions": 50,
+   "status": "modified",
+   "bannerBlob": "b097523f00abe3c39337386468d88cf6117c85cd",
+   "localBlob": "b097523f00abe3c39337386468d88cf6117c85cd",
+   "shaMatch": true,
+   "lineCount": 208,
+   "linesMatch": null,
+   "bytes": 15657
+  },
+  {
+   "sha": "19129fa5053f3bf73befabc32fe0d6b740aa9d0c",
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/catalog_sha256.txt",
+   "additions": 5,
+   "status": "modified",
+   "bannerBlob": "cf87d8868da258ca5503510913229c668beb3e2d",
+   "localBlob": "cf87d8868da258ca5503510913229c668beb3e2d",
+   "shaMatch": true,
+   "lineCount": 13,
+   "linesMatch": null,
+   "bytes": 1063
+  },
+  {
+   "sha": "19129fa5053f3bf73befabc32fe0d6b740aa9d0c",
+   "filename": "research/knowledge/items/K1798-planar-k2d-7x10-lower-16.md",
+   "additions": 6,
+   "status": "modified",
+   "bannerBlob": "0721bd6ebe04c3209649ec6df33dcf55bf2cc2c6",
+   "localBlob": "0721bd6ebe04c3209649ec6df33dcf55bf2cc2c6",
+   "shaMatch": true,
+   "lineCount": 118,
+   "linesMatch": null,
+   "bytes": 8674
+  }
+ ],
+ "totals": {
+  "commits": 16,
+  "paths": 153,
+  "added": 150,
+  "modified": 3,
+  "removed": 0,
+  "additions": 4057,
+  "deletions": 10,
+  "census_bytes": 269204,
+  "census_sha_exact": 153,
+  "census_lines_exact": 150,
+  "raw_null_additions": 0,
+  "log_less_commits": 13,
+  "merge_message_commits": 0,
+  "multi_experiment_ns_commits": 0
+ }
+}

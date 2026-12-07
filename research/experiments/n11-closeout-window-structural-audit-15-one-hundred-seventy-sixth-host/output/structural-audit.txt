@@ -1,0 +1,36 @@
+[1.1 window has 16 commits] PASS  16
+[1.2 window start pin] PASS
+[1.3 window end pin] PASS
+[1.4 boundary commit not inside window] PASS
+[1.5 unique commit shas] PASS
+[2.1 addsSum == stats.additions per commit] PASS  16/16
+[2.2 delsSum == stats.deletions per commit] PASS  16/16
+[2.3 window additions total] PASS  4057
+[2.4 window deletions total] PASS  10
+[3.1 raw-null additions == 0] PASS  0
+[4.1 timestamp reversals == 0] PASS  0
+[4.2 timestamp ties == 0] PASS  0
+[5.1 merge-message commits == 0 (linear window)] PASS  0
+[6.1 multi-experiment-namespace commits == 0] PASS  0
+[7.1 census covers all changed paths] PASS  153/153
+[7.2 added paths == 150] PASS  150
+[7.3 modified paths == 3] PASS  3
+[8.1 census git blob sha1 exact (local == banner)] PASS  153/153
+[9.1 census line counts == per-file additions (added files)] PASS  150/150
+[9.2 modified files excluded from line gate (disclosed)] PASS  3
+[10.1 census byte total] PASS  269204
+[11.1 totals.commits] PASS
+[11.2 totals.paths] PASS
+[11.3 totals.additions] PASS
+[11.4 totals.raw_null_additions] PASS
+[11.5 totals.log_less_commits (disclosed, not gated elsewhere)] PASS  13
+[11.6 totals.census_sha_exact] PASS
+[11.7 totals.modified] PASS
+[12.1 data file sha256 (informational)] 7598d8d7b957535389914be2614ae7ad85481a674c9600fd713425685dfe4ae2
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and
+all closure classes remain UNKNOWN at every point of this
+kit. Audit-only: no verdict consumed, no measurement made;
+nodes/wall_s figures in the audited commits are df-pn
+bookkeeping owned by their respective lanes.
