@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K1797
   note: 同日出版の (8,9) ≥ 17 と対称的な小 m 側下界項目。(8,9) は seed 1/3 停滞中に seed 2 が発見したのに対し、本項は全 seed が発見（初事例）
+- type: related
+  target: K1803
+  note: k=17 (=3a−4) 完全列挙 116ラン（4P 20 + 2P1S 60 + S2 12 + PE 24・全 found:false・合計 14,102,243,640 nodes・pack_enum6）により上界 ≤16 が確定し、本項目の下界 16 と合わせて K_2D(7,10)=16 が確定（K1803・値域 [16,21] は閉じた）。本項目の witness はタイトだった
 artifacts:
 - path: research/experiments/planar-k2d-column-exact-20261207/output/sa_7x10_k16_s1.json
   role: data
