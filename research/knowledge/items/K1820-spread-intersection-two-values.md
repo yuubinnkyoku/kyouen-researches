@@ -8,7 +8,7 @@ aliases:
 - "any two spreads of W(3,q) share exactly 1 or q+1 lines"
 - "the spread intersection spectrum of W(3,q) has two values only"
 - "W(3,q) has q^2(q^2-1)/2 spreads"
-- "each spread has (q-1)(q^2+1) partners meeting it in exactly one line"
+- "each spread has (q-1)(q^2+1) partners meeting it in exactly one line and (q^2(q-1)^2-2q)/2 meeting it in q+1 lines"
 - "ovoids of Q(4,q) are exactly the elliptic hyperplane sections for q = 3, 5"
 - "the hyperplane sections of Q(4,q) split as q^2(q^2-1)/2 elliptic, q^2(q^2+1)/2 hyperbolic and (q+1)(q^2+1) cones"
 - "W(3,2) has 6 spreads and every pair meets in exactly one line"
@@ -84,7 +84,10 @@ scope: "q ≤ 7 の素数 q（模型が素体限定）。交差数の 2 値性�
 
 `q=7` は 690900 ペア。`(q=2 の 15, q=3 の 630, q=5 の 44850, q=7 の 690900)` はすべて全数。
 交差数の値はつねに `1` か `q+1` で、中間値は現れない。1 本だけ共有する相手の個数は
-`(q−1)(q²+1)`（5, 20, 104, 300）で 4 点すべて一致する。
+`(q−1)(q²+1)`（5, 20, 104, 300）で 4 点すべて一致する。`q+1` 本共有する相手の個数も
+`(q²(q−1)²−2q)/2`（0, 15, 195, 875）で 4 点すべて一致し、両者の和は
+`(q−1)(q²+1) + (q²(q−1)²−2q)/2 = q²(q²−1)/2 − 1`（= 相手の総数）になる。
+`q=2` では `q+1` の値が現れない（公式も 0 を与える）。
 
 **(2) spread の個数.** `q²(q²−1)/2` が q=2,3,5,7 で一致（6, 36, 300, 1176）。
 `q=7` の 1176 は K1513 の独立記録と一致する。
