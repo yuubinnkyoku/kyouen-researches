@@ -102,3 +102,28 @@ missing 0・extra 0（`audit_*.json` 21件・`audit_status.txt`）。
   witness は新構造。
 - 9×14 catalog: sha256 pin 837d81db…・101,025 quads・
   gen_catalog --verify PASS + 独立監査 PASS（catalog_audit addendum）。
+
+## 追記: K_2D(9,9) ≥ 18（14:38Z・K1809）
+
+| 格子 | 区間 | 根拠 |
+|---|---|---|
+| K_2D(9,9) | **[18, 21]** | 下界: k=18 SA witness 2本（seed 3・442.4s・seed 4・580.6s・相異なる集合・Fraction 検査 C(18,4)=3060 組 0違反・2実装で両 witness 検証）。上界: K1758 予算定理（行対和予算 3t+u ≤ 15 の下で k を最大にするプロファイル (3,6,0,0)・k=21） |
+
+- 奇数正方格で成長則 m+a−1 の予測 17 を反証。奇数 a 例外は
+  (7,7)=14・(7,9)=16 に続き3例目。K1808 予想の下で (9,9)=18。
+- witness A `[4,8,9,10,12,24,26,30,35,41,45,57,61,63,65,74,78,79]`
+  （行 (t,u,v,R0)=(2,5,2,0)・列 (3,3,3,0)）・
+  witness B `[1,3,7,16,18,19,29,32,34,44,49,54,60,63,65,77,78,80]`
+  （行 (3,3,3,0)・列 (2,5,2,0)・A の転置型プロファイル）。
+  両 witness とも K1808 等号形 2t+u=a+R0=9 を行・列両方向で飽和
+  （行対和予算は非飽和 3t+u=11 < 15・(7,9) k16 witness と同型）。
+- 検証スタック: verify_witness.py（Fraction・catalog-free・外心明示）+
+  indep_verify_witness.py（main 出版版を byte-exact 取得）の2実装で
+  両 witness 3060 組 0違反。タンパーコントロール（witness 1点置換→
+  9違反検出）正しく発火（shv_indep/control_tamper_9x9_k18.json）。
+- k=19 の SA 2 seeds は陰性（best_score 3/3・600s each・非証明）。
+  k=19 witness は K1808 を反証する（2t+u−R0=10 > a=9 を要求）。
+- 9×9 catalog（quads_9x9.json・29,152 quads・gen_catalog --verify PASS・
+  sha256 e108c39c…）は SA 探索のみに使用（非出版・pin 記録のみ）。
+  下界の正当性は catalog-free Fraction 検査に依存する。
+
