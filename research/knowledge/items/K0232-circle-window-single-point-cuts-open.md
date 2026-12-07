@@ -53,3 +53,14 @@ Scope clarification: B457 decomposed into four layers. Layer 0 (q>=3 no-holes) p
 Next steps: aggregate round4 fixed-side data to confirm minimal Layer 2 counterexample; separate Layer 2 as explicit open question; specify population or withdraw statistical tendency. The local draft proposed open, but the unspecified statistical quantifiers keep the current status scope-unclear.
 
 統合監査（2026-10-20）: 上記2026-10-17の追記はローカル研究時点の報告であり、今回すべての探索・測定を再実行したものではない。再検証の範囲は `research/experiments/local-main-integration-20261020/README.md` に記す。既存の未解決性・量化の限界を維持する。
+
+## 2026-12-07 Layer 2 確定
+
+次ステップの「round4 fixed-side データの集計による最小 Layer 2 反例の確認」を完了した（K1825）。
+出版13円の点集合からの独立再計算で156件の fixed_side_checks がすべて一致し、
+最小反例は (m, n) = (4, 2)（kinds_2: q=3 で 3 種、q=1 で 4 種）と、候補だった (6, 5) より小さいことが確定した。
+逆転帯は m=4 で n ∈ [2, 5]（安定onset n=6）、m=6 で n ∈ {3} ∪ [5, 12]（onset n=13）。
+種類数の 0 を除外する規約でも同一。無制限全称読みは反証されたが Layer 1 とは矛盾せず、
+Layer 3 の統計的量化は引き続き未指定のため status は scope-unclear を維持する。
+詳細は K1825（kind: computation, status: computed）と実験
+`research/experiments/circle-window-kinds-reversal-20261207/` に移した。
