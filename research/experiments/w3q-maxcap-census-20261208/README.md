@@ -89,7 +89,7 @@ not a proof; `χ(5) ∈ [9,11]` of `K1826` stands.
 | `enum_max.c` | exhaustive `K`-clique enumeration with Tomita colouring bound; `--pin0` for the through-a-point count; `--graph` for the brute-force test |
 | `geom.py` | `W(3,q)` collinearity graph in two coordinate models, cross-checked |
 | `run_all.py` | deterministic driver; writes `output/census.json` (LF, sorted keys, no timestamps) |
-| `test_enum.py` | brute-force validation and packing search |
+| `test_enum.py` | brute-force validation: 200 random (graph, K) pairs, exits 0 on zero mismatches |
 | `search_cover.py` | the 9-colouring attack through maximum caps |
 | `output/census.json` | every number in this README |
 
