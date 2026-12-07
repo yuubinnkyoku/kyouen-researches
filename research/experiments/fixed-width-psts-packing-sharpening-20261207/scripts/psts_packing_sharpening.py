@@ -231,6 +231,31 @@ def punctured_sts13():
     return [tuple(sorted(relabel[p] for p in b)) for b in kept]
 
 
+def crossrow_witness_12():
+    """The 20 punctured-STS(13) blocks are cross-row under the row partition
+    {0,1,2,3} / {4,5,6,7} / {8,9,10,11} (original labels {1,2,3,4} etc.).
+
+    Type-1 circles take <= 2 stones per external row, so their external
+    3-sets never sit inside one row. This witness shows the row structure
+    does NOT reduce the per-stone packing bound below 20 for (4,5): the
+    parity bound 20 is attained even by cross-row-only blocks. Hence the
+    packing route is exhausted at 20 for (4,5); further U improvement needs
+    structure beyond packing integrality.
+    """
+    blocks = punctured_sts13()
+    rows = [{0, 1, 2, 3}, {4, 5, 6, 7}, {8, 9, 10, 11}]
+    assert len(blocks) == 20
+    seen = set()
+    for b in blocks:
+        spans = sum(1 for r in rows if set(b) & r)
+        assert spans >= 2, f"block {b} sits inside one row"
+        for p in itertools.combinations(b, 2):
+            assert p not in seen
+            seen.add(p)
+    assert len(seen) == 60
+    return {"rows": [sorted(r) for r in rows], "blocks": blocks}
+
+
 # ---------------------------------------------------------------------------
 # Geometry: curve catalogs on 4 x m boards (ported from the published script)
 # ---------------------------------------------------------------------------
@@ -355,6 +380,13 @@ def main():
     assert len(seen_pairs) == 20 * 3
     out["punctured_sts13_blocks"] = punc
     out["D12_note"] = "D(12,3,2) = 20: <= 20 by odd-leave parity, >= 20 by punctured cyclic STS(13)"
+
+    # cross-row witness: the 20 blocks are cross-row under the 3x4 partition,
+    # so the row structure cannot reduce the per-stone bound below 20.
+    cw = crossrow_witness_12()
+    out["crossrow_witness_12"] = cw
+    print("cross-row witness: 20 blocks span >= 2 rows under partition",
+          cw["rows"], flush=True)
 
     # --- V3: U table -------------------------------------------------------
     # published-formula reproduction (must match the K0318 table exactly)
