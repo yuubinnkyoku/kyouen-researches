@@ -1,6 +1,6 @@
 successfully downloaded text file (SHA: 833a1aeafcb0cd71e34842dfd3e0bde21927f82e)---
 id: K1758
-title: 平面格子の行間対和補題（K1744の2×m特性付けの一般化）と2D予算定理 K_2D(a,m) ≤ min(3a, m+2a−3)、K_2D(4,m)列の完結（(4,6)=9・(4,7)=10・(4,8)=11・(4,9)=12、m≥9で12=3aに安定する全称閉包）、K_2D(5,9)=13、飽和則 m_stab(a)=2a+1 の予想と3a決定手続き hunt_2d_3a.js
+title: 平面格子の行間対和補題（K1744の2×m特性付けの一般化）と2D予算定理 K_2D(a,m) ≤ min(3a, m+2a−3)、K_2D(4,m)列の完結（(4,6)=9・(4,7)=10・(4,8)=11・(4,9)=12、m≥9で12=3aに安定する全称閉包）、K_2D(5,9)=13、飽和則 m_stab(a)=2a+1 の予想と3a決定手続き hunt_2d_3a.js（予想はK1783/K1790により修正）
 kind: proposition
 status: proved
 topics: [circle-4, planar-grid, capacity, column-exact, universal-closure, budget-theorem, stabilization-length]
@@ -21,6 +21,15 @@ relations:
 - type: related
   target: K1757
   note: 同レーン第6ラウンドの平面値 K_2D(5,7)=11・(5,8)=12 の延長として (5,9)=13 を追加
+- type: related
+  target: K1783
+  note: m_stab(5)=12=2a+2 — 飽和則予想 m_stab(a)=2a+1 の第1反例。K_2D(5,11)=14・(5,12)=15=3a
+- type: related
+  target: K1784
+  note: m_stab(6)=13=2a+1 — 予想は a=6 で成立。K_2D(6,13)=18=3a
+- type: related
+  target: K1790
+  note: m_stab(7)=16=2a+2 — 第2反例。修正予想: 偶数aは2a+1・奇数a≥5は2a+2（正誤3参照）
 artifacts:
 - path: research/experiments/dimensional-circle-kyouen-20261206/scripts/check_sum2_lemma.js
   role: verifier
@@ -154,3 +163,13 @@ witness_check.py・box [4,9,1] で C(12,4)=495 組中 1 違反・safe: false）�
   212,055,150 nodes（K1783 と陰性一致）・(5,12)T=15 発見（K1783 とは
   異なる独立 witness）・(5,11)T=14 正対照発見）すべて既知値と一致。
   → K1786。
+
+## 正誤 3 (erratum 3・2026-12-07 飽和則予想 m_stab(a)=2a+1 の反証と修正予想)
+
+本項の「飽和則（予想） m_stab(a)=2a+1」は出版後に **a=5 と a=7 で反証された**。
+
+- **反例**: m_stab(5)=12（K1783: K_2D(5,11)=14<15・K_2D(5,12)=15=3a・2a+1 予測の 11 に対し +1）・m_stab(7)=16（K1790: (7,15)=20・(7,16)=21=3a・予測 15 に対し +1）。a=6 は K1784 で m_stab(6)=13=2a+1 と予想どおり。
+- **確定値列**: m_stab(2)=5・m_stab(3)=7・m_stab(4)=9・m_stab(5)=12・m_stab(6)=13・m_stab(7)=16。
+- **修正予想（K1783/K1790 で提示）**: 偶数 a は 2a+1・**奇数 a≥5 は 2a+2**。
+- **a=8 の決定状況（2026-12-07 時点）**: (8,16) k=23 (=3a−1) Pモード完全列挙が進行中（全陰性なら K_2D(8,16)≤22 より m_stab(8)≥17）。(8,17) k=24 (=3a) の DFS ハントが m_stab(8)=17（偶数則どおり）対 ≥18（偶数も破れる）を決める。
+- **成長則 m+a−1 の例外族の更新**: 本項の例外 (4,5)=9・(6,7)=13（a 偶数・m=a+1・値 2a+1）に (8,9)≥17（K1797・下界のみ）が加わり3データ点目。奇数 a の (3,4)=6・(5,6)=10 は線上のまま。
