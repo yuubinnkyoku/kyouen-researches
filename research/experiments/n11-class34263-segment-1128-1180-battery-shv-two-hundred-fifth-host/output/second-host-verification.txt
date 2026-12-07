@@ -1,0 +1,21 @@
+[0.1] PASS  own kit layout (5 files)
+[1.1] PASS  mirror layout 68 files (found 68)
+[1.2] PASS  MANIFEST-sha256 67/67 exact (README pinned hash exact)
+[1.3] PASS  MANIFEST self-hash pinned (588c225117e7c360)
+[2.1] PASS  k18cal 2-pass exact 88,0,15000000,2,2794769 + third prefix (ttO 66792, quads 95670); k18 input pin
+[2.2] PASS  gate transcripts 848 lines, 53 rows x 4 passes node-exact @15M, zero 30M lines, all rows decisive (no INDET), keys/legal vs facts 53/53
+[2.3] PASS  third transcripts 106 lines, A/B node-identical 53/53 resolving pairs (wallS excluded), all clean @15M, quads 95670, keys/legal vs facts
+[2.4] PASS  two-implementation agreement 53/53 (gate verdict == third verdict on every row)
+[2.5] PASS  results-gate-34263.csv re-derivation byte-exact (54 lines)
+[2.6] PASS  verify-report re-derivation byte-exact (win=4 loss=49 indef=0, win_rows=[1136, 1137, 1170, 1180], BAD=0)
+[2.7] PASS  WIN rows [1136, 1137, 1170, 1180] node-exact vs published pins (gate/third @15M: 5,638,052/6,602,327; 3,306,094/3,804,765; 9,024,422/10,600,882; 3,443,598/3,874,483)
+[2.8] PASS  cross-segment duplicate rows re-measured fresh: r1136(=r668) third 6,602,327 / exp 3,739,685 / ttO 2,413,231; r1137(=r703) third 3,804,765 / exp 2,108,283 / ttO 211,137 (README pins, both WIN)
+[2.9] PASS  largest row r1164 (LOSS) node-exact vs README pin (gate 12,515,248 / third 14,478,356) and is the segment max on both implementations
+[3.1] PASS  lane log: 7 START banners (pids 461/255/385/545/215/192/216, bin/third pins), 1 k18cal OK line, 53 gate + 53 third lines == transcripts, 59 row STARTs (6 restart duplicates: r1144/r1149/r1151/r1155/r1156/r1172) == facts, 159 SKIP, zero escalation lines, DONE 06:20:47Z
+[3.2] PASS  queue 1128..1180 in order; facts 53 rows; per-row inputs key/legal vs facts 53/53
+[3.3] PASS  README protocol pins present (gate binary, third_impl, worklist sha, k18 gate/third calibration)
+[4.1] PASS  rederivation-data.json byte-exact vs re-derivation (15257 bytes)
+[5.1] PASS  epistemic state: standard 11x11 empty board UNKNOWN; 19 roots, two-stone root {60,27}, third move {100,108}, S2 and all closure classes (34263 included) remain UNKNOWN at every point of this kit. No verdict is consumed by this verification; all rows remain adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner; nodes/wall_s are df-pn bookkeeping.
+ALL PASS
+rc=0
+rc=0
