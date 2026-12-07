@@ -53,7 +53,7 @@ live collection, pinned by sha256 inside the driver.
 
 ## Gates
 
-22 gates: 0.1-0.2 (own kit layout + MANIFEST intake), 1.1-1.4 (mirror
+21 gates: 0.1-0.2 (own kit layout + MANIFEST intake), 1.1-1.4 (mirror
 pins), 2.1-2.5 (unmodified driver), 3.T1-3.T5 (tamper controls), 4.1-4.4
 (live re-collection agreement), 5.1 (census sample blob agreement).
 Fixed-point capture: 3 consecutive byte-identical runs at the pinned

@@ -50,7 +50,7 @@ output/second-host-verification.txt, output/live-recol-audit17-183.json).
 
 ## Driver
 
-22 gates, ALL GATES PASS, fixed-point capture: 3 consecutive runs
+21 gates, ALL GATES PASS, fixed-point capture: 3 consecutive runs
 byte-identical at the pinned MANIFEST (bootstrap: placeholder-capture
 MANIFEST -> all-pass run -> re-pin -> byte-identical re-run). Capture
 sha256
