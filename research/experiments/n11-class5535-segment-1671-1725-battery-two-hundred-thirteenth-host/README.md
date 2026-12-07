@@ -107,3 +107,47 @@ scratch.
    lane protocol it was NOT escalated to 100M inside the lane (100M
    escalation is separate battery jurisdiction) and was resolved by
    the 211th-host battery published at 19:59:23Z.
+
+## Repair (2026-12-07, ~22:4xZ session; commits in the repair series)
+
+1. **output/raw-gate-passes.txt was published truncated.** The
+   213th push cut this file at 63,916 bytes (a ~64KB transfer cap
+   in the publishing toolchain): the published copy was a strict
+   byte-prefix of the intended file and lost the gate transcripts
+   of rows 1708-1725 plus r1707's pp4 (18.25 of 55 rows). The
+   kit's own MANIFEST-sha256 already pinned the FULL file
+   (a2016c512394b3edad651f7fb41a625914f64710356df39580445f3b053ce810,
+   92,292 bytes), so a clean checkout failed the manifest on this
+   file. The repair commit replaces it with the complete
+   lane-consolidated transcript (byte-identical to the lane dir
+   `_n11-172nd-class5535-lane/output/raw-gate-passes.txt`, sha
+   a2016c51...); the manifest pin is unchanged and now verifies.
+2. **input/probe-worklist.csv was a truncated staging artifact and
+   is removed.** The published copy was a 63,966-byte prefix of
+   the 3,686,880-byte pinned worklist (rows 1..1160 only; the
+   manifest pinned the full-file sha 202992f5..., so the checkout
+   also failed on it). This kit's own README states "the worklist
+   itself is not republished in this kit" and no other battery kit
+   includes it; the file is deleted and its manifest line removed
+   for consistency.
+3. **r1690 third-impl record wording corrected.** The Results
+   section above says "third A/B pair INDET runlimit:cap at
+   30,000,001 nodes"; the raw record contains only side A
+   (15M A INDET @15,000,001 and 30M A INDET @30,000,001; the lane
+   protocol skips side B when A is INDET at the cap). The results
+   CSV's third_verdict=None is the accurate record; no B-side
+   pass existed for this row.
+4. **Audit of the other published segment-battery kits** (10968,
+   19749, 23482, 16901, 31600, 5690, 34263, 34948, 12857, 8956):
+   each published output/raw-gate-passes.txt size exactly equals
+   its lane-local consolidated size (73,004-103,376 bytes) and no
+   kit includes a worklist copy; the truncation is isolated to
+   this 213th publication. The 216th kit (class-14295) was
+   fetch-back verified byte-exact at publication time.
+5. **Independent re-parse after repair:** a generic re-parser
+   (published separately) re-derives all 55 rows from this kit's
+   published raw transcripts + results CSV: WIN rows [1672,
+   1692, 1693, 1694, 1696, 1703, 1704, 1709, 1722], gate resolving
+   node sum 503,984,326, third resolving node sum 590,621,573 -
+   all exactly matching the Results section above; r1690 is the
+   only INDET-at-30M row (gate cap-exhausted, third A INDET).
