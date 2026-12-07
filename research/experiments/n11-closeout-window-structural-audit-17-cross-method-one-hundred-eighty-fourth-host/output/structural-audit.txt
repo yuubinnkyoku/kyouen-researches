@@ -1,0 +1,67 @@
+[0.1 sub-window data file] PASS
+[0.2 version-pin data file] PASS
+[0.3 cross-method claims file] PASS
+[0.4 182nd dataset stored copy] PASS
+[0.5 182nd published capture] PASS
+[0.6 second-host rerun capture] PASS
+[1.1 window has 19 commits] PASS  19
+[1.2 window start pin] PASS
+[1.3 window end pin] PASS
+[1.4 boundary commit not inside window] PASS
+[1.5 unique commit shas] PASS
+[2.1 addsSum == connector stats.additions per commit] PASS  19/19
+[2.2 delsSum == connector stats.deletions per commit] PASS  19/19
+[2.3 window additions total] PASS  9007
+[2.4 window deletions total] PASS  24
+[3.1 raw-null / sha-mismatch records == 0] PASS  0
+[4.1 timestamp reversals == 0] PASS  0
+[4.2 timestamp ties == 0] PASS  0
+[5.1 merge-message commits == 0 (linear window)] PASS  0
+[6.1 multi-experiment-namespace commits == 0] PASS  0
+[7.1 census covers all changed paths] PASS  193/193
+[7.2 added paths] PASS  179
+[7.3 modified paths] PASS  14
+[8.1 census git blob sha1 exact (local == banner)] PASS  193/193
+[9.1 added-file line counts == per-file additions (or chain-covered)] PASS  177/179 exceptions=['c852a9c7/MANIFEST-sha256.txt', 'c852a9c7/README.md']
+[10.1 census byte total (UTF-8, from verified content)] PASS  547314
+[11.1 totals.commits] PASS
+[11.2 totals.paths] PASS
+[11.3 totals.additions] PASS
+[11.4 totals.deletions] PASS
+[11.5 totals.raw_null_additions] PASS
+[11.6 totals.census_sha_exact] PASS
+[11.7 totals.log_less_commits (disclosed)] PASS  12
+[11.8 totals.added/modified] PASS
+[12.1 sub-window data file sha256 (informational)] a2399e8a2c36698e9400e09108643fe26a089bfc15733c36e4d8a00eeaeb60c1
+[13.1 added records: patch reconstruction == census blob] PASS  173/173
+[13.2 reconstruction exceptions == added-chain bases == dataset self-claim (6)] PASS  ['c852a9c7', 'c852a9c7', 'c95ca039', 'edd3b647', 'f670f4bb', 'f670f4bb']
+[13.3 exception reconSha == chain base_sha] PASS
+[13.4 dataset chains == version-pin-data chains] PASS  11 chains
+[13.5 chain re-application from shipped bases: every version sha matches] PASS  11/11
+[13.6 pinned-fetch chain bases == cross-anchors (audit-16 dataset, 179th host)] PASS  5/5
+[13.7 all 14 modified records covered by chain steps, no duplicate steps] PASS  14 modified, 14 steps
+[13.8 sha-parameter pinning validation records (3)] PASS  3
+[14.1 182nd dataset stored copy sha256 == claims] PASS
+[14.2 182nd stored dataset internal: census blob sha exact] PASS  199/199
+[14.3 182nd stored dataset internal: added-file line counts] PASS  185/185
+[14.4 182nd stored dataset internal: paths and additions totals] PASS  paths=199 added=185 additions=10800
+[14.5 cross-method: added records agree (patch reconstruction == pinned fetch)] PASS  179/179
+[14.6 cross-method: chain steps (modified versions) agree] PASS  14/14
+[14.7 cross-method: added-then-modified base versions agree] PASS  6/6
+[14.8 sub-window totals: 182nd subset == this dataset totals] PASS  commits=19 paths=193 added=179 modified=14 additions=9007 deletions=24
+[14.9 per-commit stats/date/message agreement (19/19)] PASS  19/19
+[14.10 claims cross-method counts self-consistent] PASS
+[15.1 rerun capture byte-identical with published capture] PASS
+[15.2 published capture md5 == claims (ed2d57a1...)] PASS  ed2d57a13aed1cdc191ddefc844c1c35
+[15.3 published capture reports ALL GATES PASS] PASS
+[15.4 claims: independent driver-rerun flags (consistent with the 183rd host second-host verification)] PASS
+[16.1 5ad8fdac transcription error corrected (wrong sha absent, right sha present)] PASS
+[16.2 corrections entry recorded in dataset and claims] PASS
+[16.3 all 19 full shas recorded and == dataset shas] PASS
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and
+all closure classes remain UNKNOWN at every point of this
+kit. Audit-only: no verdict consumed, no measurement made;
+nodes/wall_s figures in the audited commits are df-pn
+bookkeeping owned by their respective lanes.
