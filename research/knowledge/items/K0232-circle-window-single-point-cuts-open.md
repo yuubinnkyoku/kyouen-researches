@@ -64,3 +64,19 @@ Next steps: aggregate round4 fixed-side data to confirm minimal Layer 2 countere
 Layer 3 の統計的量化は引き続き未指定のため status は scope-unclear を維持する。
 詳細は K1825（kind: computation, status: computed）と実験
 `research/experiments/circle-window-kinds-reversal-20261207/` に移した。
+
+## 2026-12-07 Layer 3 最初の実例化
+
+「母集団を指定するか統計的傾向を撤回するか」の前者を最初に実行した（K1828）。
+母集団 Pop(m; Q=8, R2=100)（中心の正確な共通分母 q≤8・radius²≤100・完全点数 m、
+整数並進類の代表ちょうど1つ、総 716,500 円を厳密整数演算で全列挙）、
+窓 n=2..32、集計量（クラス別 kinds_n 統計・全異クラス組の3方向分割・組ごとの逆転 onset）
+を明示して全数測定した。結果: 逆転（kinds_n(q≥3) < kinds_n(q≤2)）は
+どこかの n∈[2,19] で m=2 48.7%・m=4 63.4%・m=6 74.1%・m=8 84.8% の組で発生し（多数派の経験）、
+m=4 ではクラス平均も n=2..4 で lo > hi。一方、n ≥ 20（m=8 は n ≥ 19）で逆転は全組で消滅し
+以降持続し、n ≥ 20 側は K0299（hi は常に kinds_n = M_n+1）と hi 最大スパン 20 からの系として証明できる。
+元の B457 文言の量化は依然未指定であり、母集団・集計量の選択によって数値は変わるため、
+status は scope-unclear を維持する。ただし Layer 3 の次ステップは「未指定」から
+「最初の実例化が存在し、その最初の実例では統計的傾向が小窓で反転する」へ更新された。
+詳細は K1828（kind: computation, status: computed）と実験
+`research/experiments/circle-window-kinds-population-20261207/` に移した。
