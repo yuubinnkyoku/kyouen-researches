@@ -78,6 +78,28 @@ p0 (L0 [0,172)) = 16.1B nodes・p172 ([172,344)) = 18.3B nodes まで到達
 - 出版前に必ず既存 K 項目を検索（K1784 重複を回避できた）。
 - SA 停滞（best 2,2,1）の直後に seed 4 がヒット: 3 事例目。
 
+## 追記 07:35Z: 構成的延長の完全排除・witness maximality・extend_k23.js
+
+- `scripts/extend_k23.js` を新設計（catalog-free・det[[x²+y²,x,y,1]]=0 の
+  直接整数検査・DFS + 増分枝刈り）。検証 5 ゲート ALL-PASS
+  （`output/extend_k23_validation.txt`）: 組み込み self-test・独立 4×4
+  Laplace 行列式との 281,627 quads 0 不一致・**8×14 全 C(112,4) 7,053,052
+  subset と出版 catalog 70,518 quads の完全一致（偽陽性・偽陰性とも 0）**・
+  witness 1 点復元の end-to-end テスト（Fraction 0違反）・決定性再実行。
+- **開発中に実バグを検出**: dwx マイナーの展開誤り（x·x 項）。
+  組み込み self-test は通過したが独立行列式との照合で ~0.9% の quad で
+  不一致・7 違反の偽 witness を生成。V2 照合が唯一検出した。
+  **lesson: 行列式コードの検証は独立実装との全数/大規模照合が必須で、
+  組み込み self-test だけでは不十分。**
+- (8,16) k=23・(8,15) k=22 の構成的延長を全 17 出版 witness 基底・
+  new/all 両モードで完走（68 組合せ・budget 中断ゼロ）: **全陰性**。
+  (8,15) k=22 は K1794 の 2 基底から全基底・全配置へ拡張。
+  k=22/23 witness は既存 witness の単純延長ではない。
+- **k21 witness は 8×14 で inclusion-maximal**（非 witness 91 セルすべてが
+  ≥1 禁止四つ組を完成・最小 2）: この witness への 1 点追加は不可能。
+  上界とは独立な構造事実（`output/wit8x14_k21_violation_profile.json`）。
+
+
 ## 次回の課題
 
 1. k=22 2P/S 20ランの完走（S 系4ランが近い・2P 系は要複数セッション）。

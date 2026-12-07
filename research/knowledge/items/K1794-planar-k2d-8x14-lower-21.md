@@ -63,6 +63,17 @@ scope: >-
    240s 停滞し、seed 4 が 141.1s で witness を発見。(7,14) k20
    （K1791・列挙が発見）・(7,13) k19（K1792・seed 4 が発見）と同じ
    「停滞直後に発見」パターン。
+6. **追記（2026-12-07 07:35Z）: 構成的延長の全基底拡張と maximality**。
+   extend_k23.js（catalog-free 直接 det 検査・検証 5 ゲート PASS・
+   8×14 全 7,053,052 subset で出版 catalog 70,518 quads と完全一致）で
+   (a) (8,15) k=22 の構成的延長を全 17 出版 witness 基底・new/all 両
+   モードで完全排除（主張4の 2 基底から全基底へ拡張）、(b) (8,16) k=23
+   も同様に全基底・両モードで陰性、(c) **本項目の witness は 8×14 上で
+   inclusion-maximal**（非 witness 全 91 セルが witness 3 点との禁止
+   四つ組を ≥1 完成・最小 2）: この witness への 1 点追加は存在しない。
+   実験 dir README「構成的延長の完全排除と witness の maximality」節・
+   output/ext_*.json・wit8x14_k21_violation_profile.json 参照。
+
 
 ## 方式
 

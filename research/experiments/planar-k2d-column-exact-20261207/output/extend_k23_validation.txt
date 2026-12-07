@@ -1,0 +1,54 @@
+extend_k23.js validation record (2026-12-07, fast-lane session)
+==============================================================
+
+Component under test
+--------------------
+scripts/extend_k23.js — catalog-free constructive extension search.
+Forbidden quad test: det[[x^2+y^2, x, y, 1]] (4 rows) = 0  <=>  4 points on a
+common circle or a common line. All-integer, exact in double precision
+(entries <= 274 for A,B <= 16; 3x3 minors <= 6*274^3 ~ 1.2e8; |det4| < 2^53).
+
+Gates (all PASS)
+----------------
+V1  Arithmetic self-tests embedded in the script (run before every search):
+    unit-square corners concyclic -> forbidden; 4 collinear points ->
+    forbidden; (0,0),(1,0),(0,1),(2,3) -> allowed. PASS.
+V2  Random cross-check vs an independent generic 4x4 Laplace determinant
+    (permutation-sum implementation, no shared code): 281,627 random 4-subsets
+    of the 7x14 grid, 0 mismatches. PASS.
+    NOTE: this gate caught a real bug during development — the dwx minor was
+    initially mis-expanded (x*x terms); the first version passed the embedded
+    self-tests but failed V2 at ~0.9% of quads and produced a witness with 7
+    Fraction violations. After the fix: 0 mismatches. Recorded as a lesson:
+    embedded self-tests alone are NOT sufficient for determinant code.
+V3  Exhaustive cross-check vs the published, independently verified catalog
+    quads_8x14.json (sha256 614905cd..., --verify PASS at generation time):
+    all C(112,4) = 7,053,052 four-subsets of the 8x14 grid scanned;
+    forbidden() fires on exactly the 70,518 catalog quads — 0 false
+    positives, 0 false negatives. PASS.
+V4  End-to-end witness-recovery test: the published K_2D(7,14)=20 witness
+    (wit_7x14_k20.json) with one point (id 97) removed; extension search
+    (mode=all, need=1) re-discovers a 20-point safe completion including the
+    removed point; verify_witness.py Fraction check: 4,845 quads,
+    0 violations, safe=true. PASS.
+V5  Determinism: full re-run of the (8,16) k=23 'new' search; all search
+    fields (results, nodes, found, witness) byte-identical; only wall-clock
+    "ms" fields differ. PASS.
+
+Search completeness disclosure
+------------------------------
+All 68 base/mode/target combinations reported in output/ext_*.json ran to
+completion (aborted=false everywhere): no budget aborts, no partial trees.
+Each negative result is therefore a complete enumeration of the stated
+constructive family (fixed embedded base witness + extra points in the stated
+candidate set), not a heuristic sample.
+
+Epistemic status
+----------------
+Constructive negativity is NOT a nonexistence proof for k=22/k=23 witnesses
+on 8x15/8x16 — it only rules out witnesses that contain a published smaller
+witness as a subset (in the stated embedding). SA/randomized search and full
+enumeration remain the applicable tools. Standard 11x11 empty board, 19
+roots, two-stone root {60,27}, third move {100,108}, all closure classes
+UNKNOWN at all times, verdict not consumed, check.py/build.py not run
+(no full repo checkout in sandbox; customary disclosure).

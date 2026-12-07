@@ -34,6 +34,30 @@
   byte-identical の結果（223,614,881 nodes・Fraction 3060 組 0違反）:
   pack_enum2（K1784）と pack_enum4（本 dir）の T モード交叉検証として記録。
 
+## 構成的延長の完全排除と witness の maximality（追記 07:35Z）
+
+`scripts/extend_k23.js`（catalog-free・det[[x²+y²,x,y,1]]=0 直接検査・
+検証記録 `output/extend_k23_validation.txt`）で、出版済み全 17 種の小 witness
+（(8,14) k21・(7,16) k21・(7,15) k20×2・(7,14) k20・(7,15)/(7,13)/(7,14) k19×4・
+(6,13)/(7,12) k18・(6,12)/(7,11) k17・(6,11)/(6,13) k16・(6,9) k14）を
+原点角落としに埋め込んだ構成的延長探索を完走（全 68 base×モード×対象、
+**budget 中断ゼロ・全列挙**）:
+
+- **(8,16) k=23**: new モード（基底箱外セルのみ）・all モード（盤面全体の
+  空セル）とも全 17 基底で陰性（`output/ext_8x16_k23_{new,all}.json`）。
+- **(8,15) k=22**: all・new 両モード、全基底（7×16 は埋め込み不可で skip）で
+  陰性（`output/ext_8x15_k22_{all,new}.json`）。K1794 の 2 基底のみの
+  陰性を全基底・全配置に拡張。
+- 陰性は「k=22/23 witness が出版済み witness を部分集合として含む」
+  という構成族の完全排除であり、一般の非存在証明ではない（README
+  エピステミック状態参照）。SA・完全列挙が引き続き適用可能。
+- **k21 witness は 8×14 上で inclusion-maximal**: 非 witness 全 91 セルが
+  witness の 3 点と禁止四つ組を少なくとも 1 つ完成させる（最小 2・
+  ヒストグラム {2:1, 4:3, 5:7, ..., 18:1}・
+  `output/wit8x14_k21_violation_profile.json`）。この witness への
+  1 点追加拡張は存在しない（有限全数検査）。K_2D(8,14) の上界とは独立な
+  この witness の構造的事実。
+
 ## 列構造とモード
 
 box は a 列 × m 行（点 id = x + a·y）。列キャップ ≤3（同一列4点は共線禁止）より、
@@ -117,6 +141,8 @@ k 点安全集合の列不足 d_i = 3 − n_i ≥ 0 の和は 3a − k。**各�
 - `scripts/pack_enum5.js`: T/P/2P/S/3P/PS/E モード列挙器（k=3a−3 対応・
   (4,6) 交叉検証済み・K1793 の新設計）
 - `scripts/brute.js`: 構造仮定なし全部分集合検査器（交叉検証用）
+- `scripts/extend_k23.js`: 構成的延長探索器（catalog-free 直接 det 検査・
+  追記セクションの全陰性と maximality プロファイルの根拠）
 - `scripts/gen_catalog.js`, `scripts/verify_witness.py`, `scripts/hunt20_sa.js`:
   catalog 生成・witness 検査・SA（a7 実験 dir と同一コードのコピー）
 - `output/`: 列挙・SA・検査結果（上表の根拠）
