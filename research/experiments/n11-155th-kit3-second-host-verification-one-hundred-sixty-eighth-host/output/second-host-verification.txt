@@ -1,0 +1,46 @@
+n11 168th host: second-host verification of the 155th host
+kit 3 (the second-host verification of the 151st host kit 3,
+itself the second-host verification of the 150th host kit 4,
+itself the second-host verification of the 149th host kit 9,
+structural closeout chain audit of the window (1ed17999,
+24726982], published as push 91e51e23; the 155th kit 3
+closed the 151st chain, this kit gives that closure a
+second host).
+Audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s
+are df-pn bookkeeping.
+
+[0.1 mirror155k3 layout (4 files)] PASS  4/4
+[0.2 mirror155k3 MANIFEST recompute (3 entries)] PASS  3 entries
+[0.3 embedded sha256 pins of the 155th kit 3 payload (README/MANIFEST/driver/capture)] PASS
+[0.4 embedded git blob sha1 pins of the mirror155k3 files (fetch-banner provenance)] PASS
+[1.1 mirror-of-151st-kit3 layout (4 files)] PASS  4/4
+[1.2 mirror-of-151st-kit3 sha256 pins (README/MANIFEST/driver/capture)] PASS
+[1.3 mirror-of-151st-kit3 git blob sha1 pins (4 files)] PASS
+[2.1 mirror-of-150th-kit4 layout (4 files)] PASS  4/4
+[2.2 mirror-of-150th-kit4 sha256 pins (README/MANIFEST/driver/capture)] PASS
+[2.3 mirror-of-150th-kit4 git blob sha1 pins (4 files)] PASS
+[3.1 mirror-of-149th-kit9 layout (5 files)] PASS  5/5
+[3.2 mirror-of-149th-kit9 sha256 pins (README/MANIFEST/driver/dataset/capture)] PASS
+[3.3 mirror-of-149th-kit9 git blob sha1 pins (5 files)] PASS
+[4.1 unchanged 155th kit 3 driver rc=0 (3 runs)] PASS  rc=0,0,0
+[4.2 determinism (3 runs byte-identical)] PASS
+[4.3 live run byte-identical with the 155th host's published capture] PASS  de9b776e57b0192d...
+[4.4 live run reports 28 gate lines and ALL GATES PASS] PASS  28 gate lines
+[5.1 chain fact: the live run's gate 5.2 detail carries the 151st kit 3 capture sha prefix bda0c22449e8a5c2 (now reproduced by 3 independent host lineages: 151st -> 155th k3 -> this kit; inside each run the unchanged 150th kit 4 driver is spawned four times per kit 3 execution, a fourth host lineage for the kit 4 capture adcfc7d6..., and each kit 4 run spawns the unchanged 149th kit 9 driver four times, so the 149th kit 9 capture cb0ebcf8... is transitively byte-verified by a fifth host lineage)] PASS
+[6.T1 tampered mirror155k3 README detected by the 155th driver's own manifest check (rc=1, exactly {0.2})] PASS  rc=1 fails=['0.2']
+[6.T2 tampered mirror-of-151st-kit3 README rejected (rc=1, exactly {1.2,1.3,1.7,5.1,5.2,5.3,5.4,7.T2,7.T2b})] PASS  rc=1 fails=['1.2', '1.3', '1.7', '5.1', '5.2', '5.3', '5.4', '7.T2', '7.T2b']
+[6.T3 tampered mirror-of-150th-kit4 README rejected (rc=1, exactly {2.2,2.3,5.1,5.2,5.3,5.4,7.T1,7.T2b})] PASS  rc=1 fails=['2.2', '2.3', '5.1', '5.2', '5.3', '5.4', '7.T1', '7.T2b']
+[6.T4 tampered mirror-of-149th-kit9 dataset (head-record addition bumped) rejected (rc=1, exactly {3.2,3.3,4.1,4.2,5.1,5.2,5.3,5.4,7.T1,7.T2})] PASS  rc=1 fails=['3.2', '3.3', '4.1', '4.2', '5.1', '5.2', '5.3', '5.4', '7.T1', '7.T2']
+[6.T5 tampered mirror-of-149th-kit9 README rejected (rc=1, exactly {3.2,3.3,5.1,5.2,5.3,5.4,7.T1,7.T2,7.T2b})] PASS  rc=1 fails=['3.2', '3.3', '5.1', '5.2', '5.3', '5.4', '7.T1', '7.T2', '7.T2b']
+[6.T6 usage error (no arguments) -> rc=1 (the 155th driver's own usage convention)] PASS  rc=1
+[7.1 fail-closed wrong-pin self-checks (wrong pins rejected)] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits reproducibility of a repository closeout chain
+structural audit and its continuity pins; it performs no
+game-theoretic measurement and makes no claim about any
+verdict.
