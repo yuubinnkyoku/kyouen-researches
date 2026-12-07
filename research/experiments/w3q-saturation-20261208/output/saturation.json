@@ -1,0 +1,1546 @@
+{
+ "boards": {
+  "2": {
+   "line_counting_floor": 3,
+   "line_minimum": 3,
+   "line_spectrum": {
+    "3": 20,
+    "5": 6
+   },
+   "line_v": 15,
+   "maximum_witness_profile": [
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      0,
+      1,
+      6,
+      10,
+      14
+     ],
+     "profile": [
+      0,
+      0,
+      10,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       30,
+       30
+      ],
+      "sum_n": [
+       10,
+       10
+      ],
+      "sum_tn": [
+       30,
+       30
+      ],
+      "t_max": 3
+     },
+     "size": 5
+    }
+   ],
+   "minimal_stratum": {
+    "all_nondeg_are_maximal": true,
+    "bad": [],
+    "bounds_consistent": true,
+    "counting_floor": 3,
+    "lines": 15,
+    "lines_formula": 15,
+    "nondeg": 20,
+    "nondeg_formula": 20,
+    "perp_pair_is_maximal": 20,
+    "q": 2,
+    "two_spaces": 35,
+    "two_spaces_formula": 35,
+    "v": 15,
+    "v_formula": 15
+   },
+   "models_agree": true,
+   "point_counting_floor": 3,
+   "point_maximum": 5,
+   "point_minimum": 3,
+   "point_minimum_witnesses": [
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      0,
+      1,
+      2
+     ],
+     "profile": [
+      9,
+      0,
+      3,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       9,
+       9
+      ],
+      "sum_n": [
+       12,
+       12
+      ],
+      "sum_tn": [
+       18,
+       18
+      ],
+      "t_max": 3
+     },
+     "size": 3
+    },
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      0,
+      5,
+      6
+     ],
+     "profile": [
+      9,
+      0,
+      3,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       9,
+       9
+      ],
+      "sum_n": [
+       12,
+       12
+      ],
+      "sum_tn": [
+       18,
+       18
+      ],
+      "t_max": 3
+     },
+     "size": 3
+    },
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      0,
+      9,
+      10
+     ],
+     "profile": [
+      9,
+      0,
+      3,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       9,
+       9
+      ],
+      "sum_n": [
+       12,
+       12
+      ],
+      "sum_tn": [
+       18,
+       18
+      ],
+      "t_max": 3
+     },
+     "size": 3
+    }
+   ],
+   "point_spectrum": {
+    "3": 20,
+    "5": 6
+   },
+   "srg": {
+    "k": 6,
+    "lambda": [
+     1
+    ],
+    "mu": [
+     3
+    ]
+   },
+   "v": 15
+  },
+  "3": {
+   "line_counting_floor": 4,
+   "line_minimum": 5,
+   "line_spectrum": {
+    "10": 36,
+    "5": 432,
+    "8": 135
+   },
+   "line_v": 40,
+   "maximum_witness_profile": [
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      0,
+      1,
+      2,
+      9,
+      18,
+      27,
+      36
+     ],
+     "profile": [
+      7,
+      9,
+      9,
+      8,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       84,
+       84
+      ],
+      "sum_n": [
+       33,
+       33
+      ],
+      "sum_tn": [
+       84,
+       84
+      ],
+      "t_max": 4
+     },
+     "size": 7
+    }
+   ],
+   "minimal_stratum": {
+    "all_nondeg_are_maximal": true,
+    "bad": [],
+    "bounds_consistent": true,
+    "counting_floor": 4,
+    "lines": 40,
+    "lines_formula": 40,
+    "nondeg": 90,
+    "nondeg_formula": 90,
+    "perp_pair_is_maximal": 90,
+    "q": 3,
+    "two_spaces": 130,
+    "two_spaces_formula": 130,
+    "v": 40,
+    "v_formula": 40
+   },
+   "models_agree": true,
+   "point_counting_floor": 4,
+   "point_maximum": 7,
+   "point_minimum": 4,
+   "point_minimum_witnesses": [
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "profile": [
+      32,
+      0,
+      0,
+      4,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       24,
+       24
+      ],
+      "sum_n": [
+       36,
+       36
+      ],
+      "sum_tn": [
+       48,
+       48
+      ],
+      "t_max": 4
+     },
+     "size": 4
+    },
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      0,
+      7,
+      8,
+      9
+     ],
+     "profile": [
+      32,
+      0,
+      0,
+      4,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       24,
+       24
+      ],
+      "sum_n": [
+       36,
+       36
+      ],
+      "sum_tn": [
+       48,
+       48
+      ],
+      "t_max": 4
+     },
+     "size": 4
+    },
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      0,
+      10,
+      11,
+      12
+     ],
+     "profile": [
+      32,
+      0,
+      0,
+      4,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       24,
+       24
+      ],
+      "sum_n": [
+       36,
+       36
+      ],
+      "sum_tn": [
+       48,
+       48
+      ],
+      "t_max": 4
+     },
+     "size": 4
+    }
+   ],
+   "point_spectrum": {
+    "4": 90,
+    "7": 2880
+   },
+   "srg": {
+    "k": 12,
+    "lambda": [
+     2
+    ],
+    "mu": [
+     4
+    ]
+   },
+   "v": 40
+  },
+  "5": {
+   "hyperplane_census": {
+    "hyperplanes": 156,
+    "hyperplanes_with_target_cap": 0,
+    "max_cap_in_hyperplane": 6,
+    "target": 7
+   },
+   "line_counting_floor": 6,
+   "line_exact": {
+    "6": {
+     "nodes": 18716,
+     "verdict": "none",
+     "witness": null
+    },
+    "7": {
+     "nodes": 94916,
+     "verdict": "none",
+     "witness": null
+    },
+    "8": {
+     "nodes": 550854,
+     "verdict": "none",
+     "witness": null
+    },
+    "9": {
+     "nodes": 3979451,
+     "verdict": "none",
+     "witness": null
+    }
+   },
+   "line_greedy_histogram": {
+    "13": 6,
+    "14": 18,
+    "15": 42,
+    "16": 23,
+    "17": 33,
+    "18": 56,
+    "19": 35,
+    "20": 33,
+    "22": 28,
+    "24": 21,
+    "26": 5
+   },
+   "line_greedy_witnesses": [
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      2,
+      30,
+      40,
+      42,
+      49,
+      52,
+      72,
+      95,
+      103,
+      107,
+      125,
+      143,
+      155
+     ],
+     "profile": [
+      30,
+      39,
+      36,
+      21,
+      12,
+      5,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       468,
+       468
+      ],
+      "sum_n": [
+       143,
+       143
+      ],
+      "sum_tn": [
+       390,
+       390
+      ],
+      "t_max": 6
+     },
+     "size": 13
+    },
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      2,
+      7,
+      18,
+      28,
+      35,
+      63,
+      71,
+      79,
+      92,
+      100,
+      117,
+      129,
+      134,
+      136
+     ],
+     "profile": [
+      22,
+      35,
+      40,
+      26,
+      10,
+      9,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       546,
+       546
+      ],
+      "sum_n": [
+       142,
+       142
+      ],
+      "sum_tn": [
+       420,
+       420
+      ],
+      "t_max": 6
+     },
+     "size": 14
+    },
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      4,
+      7,
+      23,
+      27,
+      32,
+      38,
+      44,
+      48,
+      64,
+      72,
+      86,
+      94,
+      98,
+      135,
+      142
+     ],
+     "profile": [
+      20,
+      25,
+      38,
+      31,
+      20,
+      7,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       630,
+       630
+      ],
+      "sum_n": [
+       141,
+       141
+      ],
+      "sum_tn": [
+       450,
+       450
+      ],
+      "t_max": 6
+     },
+     "size": 15
+    },
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      15,
+      20,
+      24,
+      31,
+      39,
+      53,
+      67,
+      79,
+      81,
+      102,
+      106,
+      115,
+      124,
+      139,
+      150,
+      153
+     ],
+     "profile": [
+      14,
+      19,
+      48,
+      22,
+      26,
+      11,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       720,
+       720
+      ],
+      "sum_n": [
+       140,
+       140
+      ],
+      "sum_tn": [
+       480,
+       480
+      ],
+      "t_max": 6
+     },
+     "size": 16
+    },
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      10,
+      21,
+      26,
+      35,
+      36,
+      42,
+      49,
+      52,
+      61,
+      68,
+      74,
+      80,
+      82,
+      104,
+      108,
+      133,
+      142
+     ],
+     "profile": [
+      12,
+      17,
+      28,
+      45,
+      22,
+      15,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       816,
+       816
+      ],
+      "sum_n": [
+       139,
+       139
+      ],
+      "sum_tn": [
+       510,
+       510
+      ],
+      "t_max": 6
+     },
+     "size": 17
+    },
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      4,
+      23,
+      26,
+      30,
+      38,
+      44,
+      51,
+      69,
+      75,
+      84,
+      86,
+      92,
+      103,
+      106,
+      113,
+      130,
+      143,
+      147
+     ],
+     "profile": [
+      0,
+      28,
+      32,
+      24,
+      32,
+      22,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       918,
+       918
+      ],
+      "sum_n": [
+       138,
+       138
+      ],
+      "sum_tn": [
+       540,
+       540
+      ],
+      "t_max": 6
+     },
+     "size": 18
+    },
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      6,
+      14,
+      22,
+      29,
+      31,
+      40,
+      45,
+      47,
+      62,
+      66,
+      73,
+      79,
+      86,
+      95,
+      99,
+      113,
+      120,
+      122,
+      140
+     ],
+     "profile": [
+      6,
+      9,
+      26,
+      39,
+      30,
+      27,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       1026,
+       1026
+      ],
+      "sum_n": [
+       137,
+       137
+      ],
+      "sum_tn": [
+       570,
+       570
+      ],
+      "t_max": 6
+     },
+     "size": 19
+    },
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      0,
+      8,
+      13,
+      33,
+      62,
+      68,
+      71,
+      80,
+      85,
+      86,
+      92,
+      99,
+      109,
+      115,
+      116,
+      123,
+      139,
+      145,
+      148,
+      152
+     ],
+     "profile": [
+      0,
+      16,
+      16,
+      36,
+      32,
+      36,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       1140,
+       1140
+      ],
+      "sum_n": [
+       136,
+       136
+      ],
+      "sum_tn": [
+       600,
+       600
+      ],
+      "t_max": 6
+     },
+     "size": 20
+    },
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      2,
+      10,
+      12,
+      27,
+      31,
+      50,
+      52,
+      58,
+      66,
+      74,
+      77,
+      82,
+      90,
+      96,
+      103,
+      107,
+      114,
+      116,
+      130,
+      136,
+      143,
+      150
+     ],
+     "profile": [
+      0,
+      12,
+      0,
+      24,
+      48,
+      50,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       1386,
+       1386
+      ],
+      "sum_n": [
+       134,
+       134
+      ],
+      "sum_tn": [
+       660,
+       660
+      ],
+      "t_max": 6
+     },
+     "size": 22
+    },
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      2,
+      10,
+      13,
+      23,
+      33,
+      39,
+      44,
+      55,
+      56,
+      68,
+      74,
+      77,
+      81,
+      88,
+      95,
+      97,
+      109,
+      115,
+      122,
+      126,
+      139,
+      145,
+      146,
+      153
+     ],
+     "profile": [
+      0,
+      0,
+      0,
+      36,
+      0,
+      96,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       1656,
+       1656
+      ],
+      "sum_n": [
+       132,
+       132
+      ],
+      "sum_tn": [
+       720,
+       720
+      ],
+      "t_max": 6
+     },
+     "size": 24
+    },
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      5,
+      8,
+      13,
+      22,
+      27,
+      30,
+      38,
+      41,
+      46,
+      54,
+      59,
+      63,
+      66,
+      75,
+      81,
+      90,
+      92,
+      104,
+      106,
+      113,
+      125,
+      127,
+      133,
+      142,
+      146,
+      154
+     ],
+     "profile": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      130,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       1950,
+       1950
+      ],
+      "sum_n": [
+       130,
+       130
+      ],
+      "sum_tn": [
+       780,
+       780
+      ],
+      "t_max": 6
+     },
+     "size": 26
+    }
+   ],
+   "line_shrink_sizes": [
+    13,
+    14,
+    15,
+    16,
+    18
+   ],
+   "line_shrink_witness": [
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      10,
+      14,
+      24,
+      48,
+      59,
+      61,
+      95,
+      99,
+      102,
+      106,
+      134,
+      140,
+      151
+     ],
+     "profile": [
+      30,
+      41,
+      32,
+      21,
+      16,
+      3,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       468,
+       468
+      ],
+      "sum_n": [
+       143,
+       143
+      ],
+      "sum_tn": [
+       390,
+       390
+      ],
+      "t_max": 6
+     },
+     "size": 13
+    }
+   ],
+   "line_v": 156,
+   "minimal_stratum": {
+    "all_nondeg_are_maximal": true,
+    "bad": [],
+    "bounds_consistent": true,
+    "counting_floor": 6,
+    "lines": 156,
+    "lines_formula": 156,
+    "nondeg": 650,
+    "nondeg_formula": 650,
+    "perp_pair_is_maximal": 650,
+    "q": 5,
+    "two_spaces": 806,
+    "two_spaces_formula": 806,
+    "v": 156,
+    "v_formula": 156
+   },
+   "models_agree": true,
+   "point_counting_floor": 6,
+   "point_exact": {
+    "10": {
+     "count_all": null,
+     "count_fixed0": 0,
+     "exhausted": false,
+     "nodes": 300001,
+     "sample": null,
+     "verdict": "undecided"
+    },
+    "11": {
+     "count_all": null,
+     "count_fixed0": 8681,
+     "exhausted": false,
+     "nodes": 300001,
+     "sample": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      15,
+      40,
+      65,
+      90,
+      115,
+      140
+     ],
+     "verdict": "exists"
+    },
+    "12": {
+     "count_all": null,
+     "count_fixed0": 0,
+     "exhausted": false,
+     "nodes": 300001,
+     "sample": null,
+     "verdict": "undecided"
+    },
+    "13": {
+     "count_all": null,
+     "count_fixed0": 0,
+     "exhausted": false,
+     "nodes": 300001,
+     "sample": null,
+     "verdict": "undecided"
+    },
+    "14": {
+     "count_all": null,
+     "count_fixed0": 8535,
+     "exhausted": false,
+     "nodes": 300001,
+     "sample": [
+      0,
+      1,
+      2,
+      3,
+      14,
+      15,
+      39,
+      44,
+      64,
+      69,
+      92,
+      125,
+      127,
+      139
+     ],
+     "verdict": "exists"
+    },
+    "15": {
+     "count_all": null,
+     "count_fixed0": 4270,
+     "exhausted": false,
+     "nodes": 300001,
+     "sample": [
+      0,
+      1,
+      2,
+      3,
+      14,
+      15,
+      39,
+      44,
+      64,
+      69,
+      92,
+      117,
+      127,
+      139,
+      148
+     ],
+     "verdict": "exists"
+    },
+    "16": {
+     "count_all": null,
+     "count_fixed0": 770,
+     "exhausted": false,
+     "nodes": 300001,
+     "sample": [
+      0,
+      1,
+      2,
+      3,
+      14,
+      15,
+      39,
+      44,
+      64,
+      69,
+      92,
+      94,
+      117,
+      127,
+      148,
+      150
+     ],
+     "verdict": "exists"
+    },
+    "17": {
+     "count_all": null,
+     "count_fixed0": 0,
+     "exhausted": false,
+     "nodes": 300001,
+     "sample": null,
+     "verdict": "undecided"
+    },
+    "18": {
+     "count_all": null,
+     "count_fixed0": 0,
+     "exhausted": false,
+     "nodes": 300001,
+     "sample": null,
+     "verdict": "undecided"
+    },
+    "6": {
+     "count_all": null,
+     "count_fixed0": 1,
+     "exhausted": false,
+     "nodes": 300001,
+     "sample": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "verdict": "exists"
+    },
+    "7": {
+     "count_all": null,
+     "count_fixed0": 0,
+     "exhausted": false,
+     "nodes": 300001,
+     "sample": null,
+     "verdict": "undecided"
+    },
+    "8": {
+     "count_all": null,
+     "count_fixed0": 0,
+     "exhausted": false,
+     "nodes": 300001,
+     "sample": null,
+     "verdict": "undecided"
+    },
+    "9": {
+     "count_all": null,
+     "count_fixed0": 0,
+     "exhausted": false,
+     "nodes": 300001,
+     "sample": null,
+     "verdict": "undecided"
+    }
+   },
+   "point_greedy_histogram": {
+    "14": 30,
+    "15": 45,
+    "16": 47,
+    "17": 158,
+    "18": 20
+   },
+   "point_greedy_witnesses": [
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      11,
+      22,
+      36,
+      43,
+      48,
+      66,
+      79,
+      96,
+      100,
+      121,
+      135,
+      138,
+      148,
+      155
+     ],
+     "profile": [
+      21,
+      42,
+      27,
+      33,
+      12,
+      7,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       546,
+       546
+      ],
+      "sum_n": [
+       142,
+       142
+      ],
+      "sum_tn": [
+       420,
+       420
+      ],
+      "t_max": 6
+     },
+     "size": 14
+    },
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      9,
+      18,
+      22,
+      25,
+      26,
+      32,
+      43,
+      57,
+      79,
+      81,
+      106,
+      132,
+      137,
+      138,
+      139
+     ],
+     "profile": [
+      5,
+      60,
+      20,
+      25,
+      21,
+      10,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       630,
+       630
+      ],
+      "sum_n": [
+       141,
+       141
+      ],
+      "sum_tn": [
+       450,
+       450
+      ],
+      "t_max": 6
+     },
+     "size": 15
+    },
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      9,
+      19,
+      20,
+      32,
+      41,
+      57,
+      76,
+      79,
+      83,
+      101,
+      103,
+      104,
+      106,
+      135,
+      141,
+      145
+     ],
+     "profile": [
+      10,
+      26,
+      46,
+      26,
+      16,
+      16,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       720,
+       720
+      ],
+      "sum_n": [
+       140,
+       140
+      ],
+      "sum_tn": [
+       480,
+       480
+      ],
+      "t_max": 6
+     },
+     "size": 16
+    },
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      8,
+      13,
+      34,
+      51,
+      71,
+      85,
+      86,
+      90,
+      97,
+      100,
+      108,
+      121,
+      133,
+      136,
+      137,
+      152,
+      153
+     ],
+     "profile": [
+      10,
+      21,
+      30,
+      35,
+      30,
+      13,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       816,
+       816
+      ],
+      "sum_n": [
+       139,
+       139
+      ],
+      "sum_tn": [
+       510,
+       510
+      ],
+      "t_max": 6
+     },
+     "size": 17
+    },
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      7,
+      16,
+      28,
+      29,
+      40,
+      42,
+      45,
+      70,
+      73,
+      75,
+      82,
+      86,
+      93,
+      97,
+      100,
+      117,
+      122,
+      131
+     ],
+     "profile": [
+      0,
+      24,
+      40,
+      24,
+      24,
+      26,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       918,
+       918
+      ],
+      "sum_n": [
+       138,
+       138
+      ],
+      "sum_tn": [
+       540,
+       540
+      ],
+      "t_max": 6
+     },
+     "size": 18
+    }
+   ],
+   "point_shrink_sizes": [
+    14,
+    15,
+    16
+   ],
+   "point_shrink_witness": [
+    {
+     "is_cap": true,
+     "is_maximal": true,
+     "points": [
+      8,
+      17,
+      23,
+      52,
+      60,
+      64,
+      82,
+      89,
+      96,
+      97,
+      128,
+      138,
+      149,
+      153
+     ],
+     "profile": [
+      27,
+      26,
+      41,
+      27,
+      16,
+      5,
+      0
+     ],
+     "profile_identity": {
+      "ok": true,
+      "sum_c2n": [
+       546,
+       546
+      ],
+      "sum_n": [
+       142,
+       142
+      ],
+      "sum_tn": [
+       420,
+       420
+      ],
+      "t_max": 6
+     },
+     "size": 14
+    }
+   ],
+   "srg": {
+    "k": 30,
+    "lambda": [
+     4
+    ],
+    "mu": [
+     6
+    ]
+   },
+   "v": 156
+  }
+ },
+ "meta": {
+  "node_caps": {
+   "line": 4200000,
+   "long": true,
+   "point": 300000
+  },
+  "round": 53,
+  "seeds": {
+   "greedy": 20261208,
+   "shrink": 12
+  },
+  "source_sha256": {
+   "geom.py": "1936dafed39ee728d9297d82f319e3e401b09dede9ad326de8e947a6f7743be5",
+   "run_all.py": "9116c38e14f7688ead3f4e6d402ba8524b5eb641b76d6d3ff75216fbd52f7f74",
+   "sat.py": "3467ace0abb28a44f3e67d10a3d8a9f547cee7854a4ed715141b8d3359bc5a51"
+  },
+  "topic": "smallest saturated partial ovoid (independent domination) of W(3,q)"
+ }
+}
