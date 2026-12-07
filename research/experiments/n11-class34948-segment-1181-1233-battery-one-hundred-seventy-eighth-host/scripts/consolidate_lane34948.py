@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""consolidate_lane34948.py -- consolidate the 163rd-prep lane raw per-pass files into
+"""consolidate_lane34948.py -- consolidate the 163rd-prep lane per-pass raw files into
 publishable raw transcripts (full raw lines, tagged with row/cap/pass).
 
 Emits, in LANE/output:
