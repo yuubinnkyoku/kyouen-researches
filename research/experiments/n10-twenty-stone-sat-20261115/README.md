@@ -130,3 +130,48 @@ CNF を build_n10_cuts.py で再生成 (md5 58408731… 照合) し
 `/sys/fs/cgroup/cpu.max` = `100000 100000` = **実効 1.0 CPU quota**
 (nproc=2 は表示上のみ)。以降の「2コア」記載は 1.0 quota の分割として
 読み替える。並走 kissat との共存中は cap が実効的に目減りする。
+
+## 追記: 1-D分割の初回実行と2-D分割への細分化 (2026-12-07 高速レーン)
+
+### 経緯
+
+- 2026-12-07 19:58Z、repo のスクリプト4本 (build_n10_sat.py・
+  build_n10_cuts.py・split_ge20cuts.py・n10_split_driver.sh) から
+  再現プロトコルを全実行: 制御 C1-C4 PASS (ge20 CNF md5
+  d9d060d3292664f879dac2baadd24f94 一致)・制御 K1-K4 PASS (base cuts CNF
+  md5 584087313e50ec614e3c35c1935d224e 一致)・10サブCNF の md5 10/10
+  split_gen.log と一致。1-D driver (CAP 3600) を起動した。
+- **重要な環境lesson: knowledge mount (FUSE/rclone) 上のバイナリは
+  chmod +x しても実行できない** (rc=126 Permission denied)。
+  1-D driver の初回起動は全インスタンスが0秒で偽INDET記録になった。
+  偽レコードを破棄し、kissat を /tmp にコピーして実行する方式に
+  修正 (driver 内で md5 3a5eba830aa6008a604fcc9bbe99a325 検証つき)。
+- 修正後の1-D tj0 は1125秒・50.6万conflicts でも未決着で継続。
+  環境リセット (5-30分間隔) が長時間単発実行の最大の障害であるため、
+  per-instance記録による進捗永続化を最大化するよう分割を1段細かくした。
+
+### |S∩T| = j × |S∩U| = j' 完全2-D場合分割 (split2d_ge20cuts.py + n10_split2d_driver.sh)
+
+- 1-D分割に加えて **U 恒等像カットブロック** (20セル逐次カウンタ・k=10、
+  s(20,j) = 4030+j) の **|S∩U| = j' (j' = 0..9)** もピンする
+  100サブインスタンス。base CNF は |S∩T|≤9 かつ |S∩U|≤9 を課すため、
+  (j, j') の100通りが base CNF の全モデルを完全被覆し、
+  **100サブインスタンス全 UNSAT ⟺ base CNF UNSAT** (1-D分割の健全性
+  議論の1段細分化。各サブCNF = base CNF + ユニット2〜4節)。
+- **制御 (bit-exact)**: 2-D (j, j'=0) サブCNF からU-blockユニット
+  (-4031) を除去したCNFは、出版済み1-D tj CNF と **10/10 md5完全一致**
+  (split_gen.log の出版値と照合)。2-D生成が同一base・同一T-block
+  ピン意味論であることを機械検証。
+- driver は `bash n10_split2d_driver.sh` (CAP 環境変数・既定 1800s・
+  records は `n10_split2d_records.jsonl`、key = tj{J}u{J'}・
+  SAT/UNSAT skip・同一CAP INDET skip・rc=126/127 は EXEC_FAILURE として
+  即時異常終了)。
+- 全 UNSAT の解釈は1-D版と同一: **K_10 ≤ 19 (X1/X2 完全列挙前提)**、
+  K0035 の19石証人と合わせて K_10 = 19。
+- 100サブCNF の md5 は `split2d_gen.log` に全記録。
+
+### 実行進捗 (2026-12-07、逐次追記)
+
+- tj0u0: **UNSAT** (254.5s・6,975,616 conflicts) @20:23:39Z。
+- 以降の決着は `n10_split2d_records.jsonl` に時系列で蓄積される
+  (本READMEの再掲は省略。recordsファイルが第一情報源)。
