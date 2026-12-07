@@ -1,10 +1,10 @@
 ---
 id: K1790
-title: 平面 K_2D(7,16)=21=3a・m_stab(7)=16=2a+2 の確定。飽和則予想 m_stab(a)=2a+1 の第2反例（a=7）。(7,15)・(7,14) の 3a 非存在（有限完全列挙）と K_2D(7,15)∈{19,20}。pack_enum2 の2バグ（L0分割がメタデータ専用・resume 保留候補スキップ）の発見・修正・較正
+title: 平面 K_2D(7,16)=21=3a・m_stab(7)=16=2a+2 の確定。飽和則予想 m_stab(a)=2a+1 の第2反例（a=7）。(7,15)=20・(7,14) の 3a 非存在（有限完全列挙）。pack_enum2 の2バグ（L0分割がメタデータ専用・resume 保留候補スキップ）の発見・修正・較正
 kind: proposition
 status: proved
 topics: [circle-4, planar-grid, capacity, column-exact, stabilization-length, saturation-verification, decision-procedure, exhaustive-enumeration, incremental-pruning, simulated-annealing-witness]
-aliases: [k2d 7x16, m_stab(7)=16, saturation law second exception a=7, pack_enum2 v2.1 split fix, pack_enum2 v2.2 resume fix, K_2D(7,15) bounds 19-20]
+aliases: [k2d 7x16, k2d 7x15 = 20, m_stab(7)=16, saturation law second exception a=7, pack_enum2 v2.1 split fix, pack_enum2 v2.2 resume fix]
 relations:
 - type: extends
   target: K1784
@@ -73,9 +73,12 @@ artifacts:
 - path: research/experiments/planar-k2d-saturation-a7-20261207/output/pack_7x14_b.json
   role: data
   note: (7,14) split [91,182) found:false・1,324,410,087 nodes・416.5s。2分割の nodes 和 = 4,096,018,654 が旧 v2 単発実行（K1784 セッション・found:false）と桁まで一致
+- path: research/experiments/planar-k2d-saturation-a7-20261207/output/wit_7x15_k20_s2.json
+  role: data
+  note: (7,15) 20点 witness [1,6,9,10,19,20,23,27,40,42,43,52,61,64,73,81,93,95,98,102]（SA seed 2・254.0s・1,233,591 moves）。Fraction 検査 C(20,4)=4845 組 0違反 → K_2D(7,15) ≥ 20・主張2と合わせて =20
 - path: research/experiments/planar-k2d-saturation-a7-20261207/output/wit_7x15_k19_s12.json
   role: data
-  note: (7,15) 19点 witness [5,6,10,12,14,15,26,28,31,52,57,69,72,79,88,93,95,99,102]（SA seed 12・53.7s）。Fraction 検査 C(19,4)=3876 組 0違反 → K_2D(7,15) ≥ 19
+  note: (7,15) 19点 witness [5,6,10,12,14,15,26,28,31,52,57,69,72,79,88,93,95,99,102]（SA seed 12・53.7s）。Fraction 検査 C(19,4)=3876 組 0違反 → K_2D(7,15) ≥ 19（=20 決定後は別系統の補助 witness）
 - path: research/experiments/planar-k2d-saturation-a7-20261207/output/ck_7x15_w0_final.json
   role: data
   note: 旧 v2 全空間 worker w0 の最終 checkpoint（stack[0]=122・nodes 17,076,322,304・dead 17,038,791,920）。[0,122) を旧コードで完走した交叉検証側の証拠（dead は resume 2回の保留候補再計上抜きで −2、test_pending 検査済み・開示）
@@ -93,7 +96,7 @@ scope: >-
   最大安全集合サイズ K_2D(a,m) の a=7 決定: (7,16)=21=3a（witness+予算上界）、
   (7,15)≤20・(7,14)≤20（3a 安全集合の有限完全列挙・非存在）、飽和長
   m_stab(7)=16=2a+2 の確定、飽和則予想 m_stab(a)=2a+1 の第2反例と修正予想
-  （偶数 a は 2a+1・奇数 a≥5 は 2a+2）、K_2D(7,15)∈{19,20} の挟撃、
+  （偶数 a は 2a+1・奇数 a≥5 は 2a+2）、K_2D(7,15)=20 の決定、
   および pack_enum2 の2バグ（L0 分割メタデータ専用・resume 保留候補スキップ）
   の発見・修正・較正と K1784 結果への無影響確認。
 ---
@@ -117,9 +120,12 @@ scope: >-
    K_2D(7,15) ≤ 20 < 21）。よって **飽和則予想 m_stab(a)=2a+1（K1758）は
    a=7 でも反例**であり、既知の反例は a=5（m_stab(5)=12、K1783）と a=7。
    飽和列: m_stab(2)=5, (3)=7, (4)=9, (5)=12, (6)=13, **(7)=16**。
-5. **K_2D(7,15) ∈ {19, 20}**: 19点 witness
+5. **K_2D(7,15) = 20**（新厳密値）: 20点 witness
+   `[1, 6, 9, 10, 19, 20, 23, 27, 40, 42, 43, 52, 61, 64, 73, 81, 93, 95, 98, 102]`
+   （SA seed 2・254.0s・1,233,591 moves・Fraction 検査 C(20,4)=4845 組 0違反）で
+   ≥20、主張2の有限完全列挙で ≤20。19点 witness
    `[5, 6, 10, 12, 14, 15, 26, 28, 31, 52, 57, 69, 72, 79, 88, 93, 95, 99, 102]`
-   （Fraction 検査 C(19,4)=3876 組 0違反）で ≥19、主張2で ≤20。
+   （C(19,4)=3876 組 0違反）も別系統として同梱。
 6. **修正飽和則予想**: m_stab(a) = 2a+1（a 偶数および a=3）・2a+2（奇数 a≥5）。
    予測: m_stab(8)=17・m_stab(9)=20（未検証）。
 7. **pack_enum2 の2バグ**（v2.1/v2.2 で修正・較正済み）:
@@ -145,6 +151,9 @@ catalog-clean であり、発見 ⟺ witness、尽くし ⟺ 3a 安全集合な�
   旧コード w0 が [0,122) を 17,076,322,304 nodes で別途走査し found:false。
 - (7,14): 2分割 [0,91)+[91,182) の nodes 和 4,096,018,654 が旧 v2 単発実行と
   桁まで一致（バグ修正リファクタを跨ぐ再現）。
+- (7,15)=20: 主張2の完全列挙（≤20）と 20点 witness（≥20）の一致で =20。SA
+  ハンターは k=20 を seed 1（300s・best_score 1・不発）→ seed 2（254.0s・
+  best_score 0・発見）で解に到達。
 - (7,16): 予算上界 21 と witness 21 の一致で =21。SA ハンター
   （hunt20_sa.js・スコア=完成禁止組数）が seed 2 で score 0 に到達し、
   witness は catalog-free Fraction 検査で安全確認後に下界として採用。
@@ -177,7 +186,6 @@ K_2D(7,16)=21 は witness（catalog-free 幾何検査）+ 証明済み予算上�
 バッテリ・(d) py prefix 4 点一致・(e) 旧/新実装の node 桁一致で支えられる。
 (7,15) の Python 全領域完走（~25.1B nodes）は未実施・将来課題（py checkpoint
 残置）。m_stab(7)=16 は主張1+2+単調性の直接帰結。修正飽和則予想は有限データ
-（a=2..7）に基づく予想。K_2D(7,15) の 19 vs 20 の決定は未着手（20点の
-完全列挙は別構成が必要）。標準 11×11 空盤・19 roots・二石 root {60,27}・第三手
+（a=2..7）に基づく予想。K_2D(7,15)=20 は 20点 witness と主張2の完全列挙の一致で厳密。標準 11×11 空盤・19 roots・二石 root {60,27}・第三手
 {100,108}・全 closure class は全時点 UNKNOWN・verdict 不消費・check.py/build.py
 未実行（sandbox に repo 全体なし・慣例開示）。

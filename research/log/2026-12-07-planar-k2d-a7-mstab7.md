@@ -141,11 +141,15 @@ Python 独立実装の全領域完走は起動したが（py_7x14_b.ck.json・10
 純粋な交叉検証側になった。7×16 catalog の Fraction 両方向検査もこの間に
 PASS（67,590 組一致）。
 
-### K_2D(7,15) の 19 vs 20（未決・開示）
+### K_2D(7,15) = 20 の決定（follow-up）
 
-SA で (7,15) k=20 を probe（seed 1・300s・4,809,594 moves）: best_score 1 で
-20点 witness には届かず。K_2D(7,15) ∈ {19,20} のまま（20点の完全列挙は
-21点と別構成が必要で未着手）。
+SA で (7,15) k=20 を probe: seed 1（300s・4,809,594 moves）は best_score 1 で
+届かず、**seed 2（254.0s・1,233,591 moves）が found:true（best_score 0）**。
+20点 witness
+`[1,6,9,10,19,20,23,27,40,42,43,52,61,64,73,81,93,95,98,102]`
+を catalog-free Fraction 検査（C(20,4)=4845 組）で 0違反・safe。
+→ **K_2D(7,15) = 20**（完全列挙の上界 20 と一致）。K1790・実験 README を
+follow-up commit で更新し witness/SA raw を追加出版。
 
 ### 出版
 
