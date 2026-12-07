@@ -1,0 +1,34 @@
+PASS 0.1 mirror files present 18/18
+PASS 0.2 MANIFEST sha256 17/17
+PASS 0.3 MANIFEST self sha256 pin
+PASS 1.1 git blob sha1 18/18
+PASS 2.1 k18cal pp1==pp2 byte-identical
+PASS 2.2 k18cal gate fields 4-8 = 88,0,15000000,2,2794769 / 88,0,15000000,2,2794769 (expect 88,0,15000000,2,2794769 both)
+PASS 2.3 k18cal third prefix exact (38 chars)
+PASS 2.4 k18cal keys == k18.input.csv
+PASS 3.1 gate transcripts well-formed (replay + replay_done, 4 passes)
+PASS 3.2 gate node-exact 4/4 fields 4-8 = 95,0,100000000,1,40839599
+PASS 3.3 gate wallS = ['197', '181', '188', '186'] (distinct, excluded from exactness)
+PASS 3.4 r1254.input.csv == target,0,5,1188950301626863648,0,95,0,0,0,0,0
+PASS 3.5 gate resolution: result=1 at 40,839,599 nodes < 100M budget (not runlimit)
+PASS 4.1 third A/B node-identical on fields 1-8,10- (wallS excluded)
+PASS 4.2 third result=1 nodes=48950725 (A=1,48950725 B=1,48950725)
+PASS 4.3 third wallS A=317.18 B=323.87 (differ, excluded)
+PASS 4.4 third status clean + quads/ttOverwrites/memoPower pins (both)
+PASS 5.1 two-impl agreement: gate result=1 == third result=1
+PASS 5.2 impl node counts differ as expected (gate 40839599 vs third 48950725); agreement is on result only
+PASS 6.1 upstream lane-log INDET lines == 193rd kit live-main pins (4 lines)
+PASS 6.2 row key 1188950301626863648:0 consistent (input, gate, third)
+PASS 7.1 battery log: 3 START lines (env-reset incident record), bin/third sha prefixes pinned on all
+PASS 7.2 battery log: k18cal OK line matches raw calibration
+PASS 7.3 battery log: gate line matches raw transcripts (result=1 nodes=40839599)
+PASS 7.4 battery log: third line matches raw transcripts (result=1 nodes=48950725)
+PASS 7.5 battery log: BATTERY100M_DONE terminal
+PASS 8.1 results.md gate table == re-derived raw values
+PASS 8.2 results.md third table == re-derived raw values
+PASS 8.3 results.md two-impl section == raw node counts
+PASS 9.1 battery100m.sh static pins: row constants, k18cal expectations, resume guards
+PASS 9.2 README pins: bin/third sha256 + results summary == re-derived
+PASS 10.1 own-kit MANIFEST intake 3 entries
+FAILURES: 0
+rc=0
