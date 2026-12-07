@@ -142,3 +142,19 @@ layout). The fresh-live JSON is located relative to the driver
 - check.py/build.py not run (sandbox has no repo clone; customary
   disclosure).
 
+## Transport fix (2026-12-07, follow-up commit, same day)
+
+The post-push fetch-back check on a fresh host found that the original
+publication commit had placed every one of the 7 kit files on main
+with one extra trailing newline byte relative to the verified local
+bytes (remote sha256 no longer matched this MANIFEST-sha256). The
+read path was proven faithful first: the 198th kit's MANIFEST-sha256
+round-trips byte-identical (6000 bytes), so the defect was in the
+push-time content construction on the publishing host (shell-captured
+stdout gained a trailing newline), not in GitHub storage. The
+follow-up commit re-pushes all 7 files with byte-exact content
+constructed from base64 of the verified bytes, so MANIFEST-sha256
+matches the files on main again. No output, script or JSON byte
+changed; the 93-gate capture output/second-host-verification.txt is
+unchanged from the original publication. Only this README (this
+note) and MANIFEST-sha256 (regenerated) differ from the first push.

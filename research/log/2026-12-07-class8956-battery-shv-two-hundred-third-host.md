@@ -85,3 +85,16 @@ WIN/LOSS adjudication is chain-owner only; nodes/wall_s are df-pn
 bookkeeping. check.py/build.py not run (no repo clone in the
 sandbox; customary disclosure).
 
+## Transport fix (follow-up commit, 2026-12-07 ~16:35Z)
+
+Fetch-back on a fresh host found every published file one byte longer
+than the verified local bytes (extra trailing newline; remote sha256
+mismatched the kit's own MANIFEST-sha256). Read path proven faithful
+via the 198th kit MANIFEST round-trip (byte-identical, 6000 bytes),
+so the defect was push-time content construction on the publishing
+host (shell-captured stdout gained a trailing newline). Re-pushed
+all 7 files byte-exact (content constructed from base64 of the
+verified bytes); the kit README gained a transport-fix note and
+MANIFEST-sha256 was regenerated. No output/script/JSON byte changed.
+Lesson: construct push content from base64 of the verified bytes,
+never from shell-captured stdout.
