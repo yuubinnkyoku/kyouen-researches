@@ -1,0 +1,152 @@
+{
+ "tool": "scripts/extend_any.js",
+ "search": "complete DFS over all k-subsets (k=1..3) of individually-addable points",
+ "maximality_lemma": "every witness produced by greedy_2bm_T.js / greedy_2bm_T2.js is maximal (no point is individually addable): at the end of a greedy pass every unchosen point either has conflict>0 (a forbidden quad with 3 chosen points) or was rejected because all 3 partners of some forbidden quad were already chosen; hence addable==0 is structural for greedy bases, and all k>=1 extensions of a greedy base are trivially negative. Bases that are exact optima (e.g. the (2,6,9) 25pt decide witness, K_circ(2,6,9)=25) are maximal for the stronger reason that K+1 points cannot be safe.",
+ "runs": [
+  {
+   "catalog": "cat_2_7_7.json",
+   "base": "base_2_7_7_23.json",
+   "base_desc": "published greedy (2,7,7) 23pt witness (greedy_2_7_7_24c.json)",
+   "base_size": 23,
+   "base_verified_safe": true,
+   "addable_points": 0,
+   "results": [
+    {
+     "k": 1,
+     "witnesses_found": 0,
+     "dfs_nodes": 0,
+     "wall_ms": 1
+    },
+    {
+     "k": 2,
+     "witnesses_found": 0,
+     "dfs_nodes": 0,
+     "wall_ms": 0
+    },
+    {
+     "k": 3,
+     "witnesses_found": 0,
+     "dfs_nodes": 0,
+     "wall_ms": 0
+    }
+   ],
+   "witnesses_found_total": 0
+  },
+  {
+   "catalog": "cat_2_7_8.json",
+   "base": "base_2_7_8_24.json",
+   "base_desc": "published greedy (2,7,8) 24pt witness (greedy_2_7_8_26.json)",
+   "base_size": 24,
+   "base_verified_safe": true,
+   "addable_points": 0,
+   "results": [
+    {
+     "k": 1,
+     "witnesses_found": 0,
+     "dfs_nodes": 0,
+     "wall_ms": 1
+    },
+    {
+     "k": 2,
+     "witnesses_found": 0,
+     "dfs_nodes": 0,
+     "wall_ms": 0
+    },
+    {
+     "k": 3,
+     "witnesses_found": 0,
+     "dfs_nodes": 0,
+     "wall_ms": 0
+    }
+   ],
+   "witnesses_found_total": 0
+  },
+  {
+   "catalog": "cat_2_7_9.json",
+   "base": "base_2_7_9_25.json",
+   "base_desc": "published greedy (2,7,9) 25pt witness (greedy_2_7_9_27.json)",
+   "base_size": 25,
+   "base_verified_safe": true,
+   "addable_points": 0,
+   "results": [
+    {
+     "k": 1,
+     "witnesses_found": 0,
+     "dfs_nodes": 0,
+     "wall_ms": 1
+    },
+    {
+     "k": 2,
+     "witnesses_found": 0,
+     "dfs_nodes": 0,
+     "wall_ms": 0
+    },
+    {
+     "k": 3,
+     "witnesses_found": 0,
+     "dfs_nodes": 0,
+     "wall_ms": 0
+    }
+   ],
+   "witnesses_found_total": 0
+  },
+  {
+   "catalog": "cat_2_7_10.json",
+   "base": "base_2_7_10_26.json",
+   "base_desc": "new round10 greedy (2,7,10) 26pt witness (greedy_2_7_10_T29_s777.json)",
+   "base_size": 26,
+   "base_verified_safe": true,
+   "addable_points": 0,
+   "results": [
+    {
+     "k": 1,
+     "witnesses_found": 0,
+     "dfs_nodes": 0,
+     "wall_ms": 0
+    },
+    {
+     "k": 2,
+     "witnesses_found": 0,
+     "dfs_nodes": 0,
+     "wall_ms": 0
+    },
+    {
+     "k": 3,
+     "witnesses_found": 0,
+     "dfs_nodes": 0,
+     "wall_ms": 0
+    }
+   ],
+   "witnesses_found_total": 0
+  },
+  {
+   "catalog": "cat_2_7_10.json",
+   "base": "base_269_into_2710.json",
+   "base_desc": "published decide (2,6,9) 25pt witness id-mapped b:6->7 into (2,7,10)",
+   "base_size": 25,
+   "base_verified_safe": true,
+   "addable_points": 0,
+   "results": [
+    {
+     "k": 1,
+     "witnesses_found": 0,
+     "dfs_nodes": 0,
+     "wall_ms": 0
+    },
+    {
+     "k": 2,
+     "witnesses_found": 0,
+     "dfs_nodes": 0,
+     "wall_ms": 0
+    },
+    {
+     "k": 3,
+     "witnesses_found": 0,
+     "dfs_nodes": 0,
+     "wall_ms": 0
+    }
+   ],
+   "witnesses_found_total": 0
+  }
+ ]
+}
