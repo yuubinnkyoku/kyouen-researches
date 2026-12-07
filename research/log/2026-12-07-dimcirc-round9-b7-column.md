@@ -161,10 +161,14 @@ decide は予算上界 29 と合わせて値を確定)。
 ## 9. 出版記録 (2026-12-07 00:2xZ)
 
 本ラウンドの全成果は **K1787** として main に出版
-(計 9 コミット: [1] K1787 item + 本ログ・[2] scripts 3 件 (decide_2bm_v3.js・
+(計 10 コミット: [1] K1787 item + 本ログ・[2] scripts 3 件 (decide_2bm_v3.js・
 extend_witness.js・greedy_2bm_T.js)・[3] decide レポート 5 + 拡張探索 9 +
-witness 3 + wcheck 1・[4] cat_check 4 + catverify 4・[5a-d] カタログ 4 箱
-(1 コミット 1 箱)・[6] README + MANIFEST)。
+witness 3 + wcheck 1・[4] cat_check 4 + catverify 4・[5] trailing newline
+修復 (push パイプラインが末尾改行を落とすため byte-exact 再 push・31
+ファイル)・[6a-d] カタログ 4 箱 (1 コミット 1 箱)・[7] README + MANIFEST)。
+**インフラ lesson**: sandbox の file read (cat) は stdout 末尾の改行 1 文字を
+落とす。byte-exact push には `cat file; printf MARK` 形式の読み出しと
+JS 側での MARK 分離が必要 (blob sha1 照合で検出・修復)。
 **MANIFEST 修復**: round8 の MANIFEST push はチャンク落ちで 39 ファイル分の
 エントリが欠落した状態で main に載っていた (実ファイルはすべて存在・
 fetch した MANIFEST は 22,447 bytes で git blob sha1 一致を確認の上、
