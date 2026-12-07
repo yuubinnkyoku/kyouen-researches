@@ -1,0 +1,24 @@
+{
+ "pack_enum5": "k=3a-3 modes 3P/PS/E, cross-validated on (4,6) k=9 vs structure-free brute",
+ "brute_46_k9": {
+  "safe_count": 388,
+  "types": {
+   "3P": 240,
+   "PS": 148,
+   "E": 0
+  }
+ },
+ "checks": {
+  "membership_and_structure": "PASS (all 10 found-run witnesses are brute members with mode-consistent column structures)",
+  "orbit_coverage_all_388": "PASS (every brute safe set has its mirror-orbit representative among the launched runs)",
+  "E_consistency": "PASS (0 E-type sets in brute; E runs found:false)",
+  "negative_semantics_k10": "PASS",
+  "determinism_69_3P_rerun": "PASS (nodes/dead/found identical on independent rerun)"
+ },
+ "suite_6x9_k15": {
+  "runs": 31,
+  "total_nodes": 266096655,
+  "all_found_false": true
+ },
+ "conclusion": "K_2D(6,9) <= 14 (complete enumeration); with k=14 witness (Fraction-verified) K_2D(6,9) = 14"
+}
