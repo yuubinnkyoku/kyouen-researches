@@ -10,7 +10,9 @@ recorded per (q, side, m).  Outputs are deterministic: fixed seed, sorted keys,
 no timing fields.
 """
 
+import io
 import json
+import os
 import sys
 from itertools import combinations
 from math import comb
@@ -168,7 +170,12 @@ def main(argv):
                          ms_lines=[1, 2, 3, 6]))
     results.append(run_q(13, ms_points=[1, 2, 3],
                          ms_lines=[1, 2, 3]))
-    print(json.dumps({"seed": 20261208, "results": results}, indent=1, sort_keys=True))
+    # Write the file directly with LF endings: redirecting stdout would pick up
+    # the platform newline translation and break the pinned hash.
+    text = json.dumps({"seed": 20261208, "results": results}, indent=1, sort_keys=True) + "\n"
+    os.makedirs("output", exist_ok=True)
+    with io.open("output/singer_ladder.json", "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
     return 0
 
 

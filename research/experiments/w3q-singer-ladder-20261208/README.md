@@ -61,7 +61,7 @@ useful control but not a new result. The new content is the two closed forms and
 - Complement symmetry `m ↔ q+1−m` holds in every complete table, as it must.
 - Orbit structure checked per `q`: `2(q+1)` orbits of `(q²+1)/2` on both sides.
 - Deterministic output (fixed seed, no timing fields). Two runs are byte identical:
-  `sha256 = dd77c94e721e363db4f5111681773897e4c3d7b22fbfbb4d2ed29ab3a0104c83`.
+  `sha256 = 76b7b9959a39f86c6cf9dd7d9acb85afc500eaaf4fa1bb20a1065b66e534e955` (LF endings; the script writes the file itself, so the hash does not depend on shell newline translation).
 
 ## Failures and traps
 
@@ -84,7 +84,7 @@ useful control but not a new result. The new content is the two closed forms and
 
 ```sh
 cd research/experiments/w3q-singer-ladder-20261208
-python run_all.py > output/singer_ladder.json
+python run_all.py            # writes output/singer_ladder.json with LF endings
 # two runs must be byte identical; the sweep takes several minutes, q=13 dominating
 sha256sum output/singer_ladder.json
 ```
