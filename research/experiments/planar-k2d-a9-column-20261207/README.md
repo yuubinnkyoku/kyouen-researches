@@ -69,3 +69,21 @@ k=22 (=3a−5) 完全列挙モードは未構築（本項目の主張には未�
   （a9lane2・seed 1-6×600s・witness 発見で verify→出版は次バッチ）。
 - (8,17) k=24 DFS p0 resume（m_stab(8) ≤ 17 の witness 探し・
   pack_enum2 v2.3・ckpt 15s・budget 16h・10:38Z 再開）。
+
+## 独立 catalog 監査（第二ホスト・別アルゴリズム・追記 11:10Z）
+
+`output/catalog_audit/catalog_audit_indep.js`: gen_catalog.js の 4点 det 検査と
+は別アルゴリズム（全3点組の外接円を BigInt で厳密に解き円バケット＋
+方向正規化した直線バケットを構築し、4点以上の円・直線から禁止4点組を
+再構成）で catalog の健全性+完全性を監査。
+**21 catalog すべて PASS**: expected == catalog_size（逐一致）、
+missing 0・extra 0（`audit_*.json` 21件・`audit_status.txt`）。
+対照実績: 初回実装は同心円で (ux,uy,D) キーが衝突するバグがあり
+6×12 で 2,239 件の偽 extra を検出 → r² をキーに追加して全 catalog で
+完全一致。監査対象は本レーン work 領域の catalog で、
+`local_catalog_sha256.txt` に全 sha256 を記録。
+出版済み pin（7×14 f7f22cea…・7×12 dcc2bcb9…・7×11 19df64f2…・
+7×10 41b8c8f0…・8×14 614905cd…・8×10 9d876bc1…・8×9 da18397e…）は
+すべて監査済みローカルファイルと byte 一致。
+8×17 catalog（120,228 quads・現在小 m_stab(8) 探索で使用中）も PASS。
+9×19/9×20 catalog は未監査（コスト大・SA 陰性 probe 専用で主張未使用）。
