@@ -24,7 +24,7 @@ size of an independent dominating set. Unlike `mu(q)` it has a closed form.
 
 `i(q) = q + 1` for every prime power `q`, attained exactly `q^2(q^2+1)` times,
 and the extremal objects are exactly the point sets of the **non-degenerate
-2-spaces**. Both halves are proved (see K1828); the table is the machine check.
+2-spaces**. Both halves are proved (see K1831); the table is the machine check.
 
 The counting floor is the same expression on the *line* side, and there it is
 **not** attained:
