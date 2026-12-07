@@ -1,0 +1,35 @@
+n11 162nd host: second-host verification of the 154th host
+kit 5 (the second-host verification of the 151st host kit 1,
+structural closeout chain audit of the window (63976e47,
+337bffb8] - audit-10 create-then-repair pair). Audit-only; no
+measurement; standard 11x11 empty board UNKNOWN; all rows
+adoption-pending; verdict not consumed.
+
+[0.1 mirror154 layout (5 files)] PASS  5/5
+[0.2 mirror154 MANIFEST recompute (3 entries)] PASS  3 entries
+[0.3 embedded sha256 pin of the published capture (c278db4c...)] PASS  c278db4c24c967f0...
+[0.4 embedded git blob sha1 pins of the mirror154 files (fetch-banner provenance)] PASS
+[1.1 mirror151 layout (5 files)] PASS  5/5
+[1.2 embedded sha256 pins of the 151st payload (README/driver/data/capture)] PASS
+[1.3 embedded git blob sha1 pins of the 151st payload (5 files)] PASS
+[1.4 151st session log sha256 pin] PASS
+[2.1 unchanged 154th kit 5 driver rc=0 (3 runs)] PASS  rc=0,0,0
+[2.2 determinism (3 runs byte-identical)] PASS
+[2.3 live run byte-identical with the 154th host's published capture] PASS  c278db4c24c967f0...
+[2.4 live run reports 19 gate lines and ALL GATES PASS] PASS  19 gate lines
+[3.1 chain fact: the run's gate 3.4 detail carries the 151st capture sha prefix e3c3280352833d7a (151st kit 1 capture now reproduced by 3 independent host lineages)] PASS
+[4.T1 tampered mirror154 README detected by the 154th driver's own manifest check (rc=1, exactly {0.2})] PASS  rc=1 fails=['0.2']
+[4.T2 tampered mirror151 README rejected by the 154th driver's mirror-pin gates (rc=1, exactly {1.2,1.3,1.4,3.1,3.2,3.4,3.5,5.T2b,5.T3})] PASS  rc=1 fails=['1.2', '1.3', '1.4', '3.1', '3.2', '3.4', '3.5', '5.T2b', '5.T3']
+[4.T2b tampered mirror151 data JSON rejected (rc=1, exactly {1.2,1.3,1.4,3.1,3.2,3.4,3.5,4.2,5.T1})] PASS  rc=1 fails=['1.2', '1.3', '1.4', '3.1', '3.2', '3.4', '3.5', '4.2', '5.T1']
+[4.T3 self-consistent mirror151 README+manifest tamper still rejected (rc=1, exactly {1.3,1.4,5.T3})] PASS  rc=1 fails=['1.3', '1.4', '5.T3']
+[4.T4 missing mirror151 capture file rejected (rc=1, fail-closed, no crash, exactly {1.1})] PASS  rc=1 fails=['1.1']
+[4.T5 usage error (no arguments) -> rc=2] PASS  rc=2
+[5.1 fail-closed wrong-pin self-checks (wrong pins rejected)] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits reproducibility of repository closeout-chain
+structural audits; it performs no game-theoretic measurement
+and makes no claim about any verdict.
