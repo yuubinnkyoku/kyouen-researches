@@ -1,0 +1,34 @@
+{
+ "box": [
+  8,
+  9
+ ],
+ "k": 18,
+ "deficit": 6,
+ "a": 8,
+ "generated": "2026-12-07",
+ "script": "census_t89k18_coverage.py",
+ "configs_total": 758,
+ "configs_per_mode": {
+  "6P": 16,
+  "4P1S": 140,
+  "2P2S": 234,
+  "3S": 28,
+  "3P1E": 156,
+  "P1S1E": 168,
+  "2E": 16
+ },
+ "count_vectors_sum_k": 1428,
+ "vectors_per_mode": {
+  "2E": 28,
+  "P1S1E": 336,
+  "3P1E": 280,
+  "3S": 56,
+  "2P2S": 420,
+  "4P1S": 280,
+  "6P": 28
+ },
+ "uncovered_vectors": 0,
+ "catalog_reflection_closure": "quads_8x9.json 20512 quads 0 non-closed (verified 2026-12-07)",
+ "status": "PASS"
+}

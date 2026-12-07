@@ -34,6 +34,9 @@ relations:
   target: K1810
   note: (7,8) は引き続き予想と整合（K_2D(7,8)=14 < a+m=15・非等号セル）。k=15 の予算可能行プロファイル7種はすべて等号形 2t+u=a+R0 で、完全 B&B ですべて否定された。k=16 の予算可能プロファイル5種はすべて予想違反で、capacity 16 なら予想反証だった
 artifacts:
+- type: related
+  target: K1811
+  note: (8,9)=17=a+m は予想の5番目の等号セル（(4,5)・(6,7)・(7,7)・(7,9) に続く）。k=18 の予算可能行プロファイル7種はすべて予想違反形（2t+u > a+R0）で、758 設定の完全列挙ですべて否定された。陽性なら予想反証だったため、この確定値は K1808 に非依存で無条件
 - path: research/experiments/planar-k2d-am-plus-conjecture-20261207/scripts/check_am_conjecture.js
   role: verifier
   note: C1: 既知確定値の両方向 a+m 検査。C2: 出版 witness の行プロファイル検査（恒等式 k−a−m=2t+u−a−R0 の数値検証つき）。C3: 未確定セルでの予算定理との比較。C4: (7,7) k=15 プロファイルセンサス

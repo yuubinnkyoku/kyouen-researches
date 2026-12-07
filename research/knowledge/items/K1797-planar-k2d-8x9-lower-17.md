@@ -19,6 +19,9 @@ relations:
   target: K1793
   note: 旧下界は (6,9)=14（K1793）の 8×9 埋め込みによる 14。本 witness は +3 の更新
 artifacts:
+- type: related
+  target: K1811
+  note: K1811 が k=18=3a−6 完全列挙（pack_enum8・758 設定すべて陰性）で上界 17 を確立。本項目の下界 17 と一致し K_2D(8,9)=17 が確定値に閉じた
 - path: research/experiments/planar-k2d-column-exact-20261207/output/sa_8x9_k17_s2.json
   role: data
   note: (8,9) k=17 SA seed 2 found:true・witness 発見（183.2s・3,070,162 moves・best_score 0）→ K_2D(8,9) ≥ 17
