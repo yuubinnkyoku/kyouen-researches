@@ -16,6 +16,9 @@ relations:
 - type: related
   target: K0232
   note: B457のLayer 3読みに最初の完全指定された測定を供給。元の文言の量化は依然未指定なのでK0232のstatusは変更しない
+- type: related
+  target: K1830
+  note: m=8 lo 70円の穴 {5,7} と m=4 lo の穴 {3}・全107円の count 1 実現が K1830 の接点ダイコトミー定理（lo円）で全窓サイズ・全位置・全半径に一般化されて完全説明。m≡0 (mod 8) の lo円は接点を持たず count m−1・m−3 が無条件に不可能
 artifacts:
 - path: research/experiments/circle-window-kinds-population-20261207/README.md
   role: source
