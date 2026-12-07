@@ -31,7 +31,7 @@
   非共有）で C(14,4)=1001 組すべて非共円・非共線・violations 0（完走後の
   再検査・output/verify_7x8_k14_final.json）。
 - 上界は完全 B&B の尽くし（1,281,956,085 nodes・complete true）。
-  - 交叉検証: pin 版 planar_capacity.js の (7,8) フルランは本出版時点で実行中（完了時に追記）。ckpt 版の検証スタックは8箱較正（(4,5),(4,6),(5,6),(6,7) の非正方形箱を含む）・(7,7) ノード数完全一致・カタログ一致・kill+resume 再現。
+  - 交叉検証: pin 版 planar_capacity.js（sha256 pin c9f98b44…）の (7,8) 新規フルランが capacity 14 で一致（nodes 1,281,956,086・output/xval_7x8_pinned.json）。ckpt 版と pin 版の2実装が独立に上界を確定した。
 - k=15 の予算可能行プロファイル7種（すべて K1808 の等号形 2t+u=a+R0・
   k=15=a+m）は B&B ですべて否定された。k=16 の予算可能プロファイル5種は
   すべて K1808 違反（2t+u>a+R0）で、capacity 16 は予想を直接反証する

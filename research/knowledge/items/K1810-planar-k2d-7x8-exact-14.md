@@ -66,7 +66,7 @@ violations 0・safe true を返すことで確定する。∎（有限完全列�
 完全に列挙する。実行は 1,281,956,085 nodes でスタック空（complete true）に
 到達し、best=14 のまま終了した。よって 15 点安全集合は存在しない。∎
 
-交叉検証: pin 版 planar_capacity.js による (7,8) の新規フルラン交叉検証は本出版時点で実行中（完了時に output/xval_7x8_pinned.json として追記する）。上界の健全性は8箱較正（非正方形箱を含む）・(7,7) での pin 版とのノード数完全一致・カタログ検証からなる既出版の検証スタックに依拠する。
+交叉検証: pin 版 planar_capacity.js を (7,8) で新規フルランし capacity 14 が一致（nodes 1,281,956,086・output/xval_7x8_pinned.json）。ckpt 版（1,281,956,085 nodes）と pin 版の両方が 15 点安全集合の不在を独立に尽くした。
 
 両者の一致により K_2D(7,8) = 14。∎
 
