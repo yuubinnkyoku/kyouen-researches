@@ -1,0 +1,416 @@
+{
+ "c1": {
+  "pass": true,
+  "boxes": 114,
+  "equal": [
+   "4x5=9 (K1743)",
+   "5x4=9 (K1743)",
+   "6x7=13 (K1758r7)",
+   "7x6=13 (K1758r7)",
+   "7x7=14 (K1807)",
+   "7x7=14 (K1807)",
+   "7x9=16 (K1806)",
+   "9x7=16 (K1806)"
+  ],
+  "violations": []
+ },
+ "c2": {
+  "pass": true,
+  "witnesses": [
+   {
+    "box": "4x5",
+    "k": 9,
+    "t": 1,
+    "u": 2,
+    "v": 2,
+    "R0": 0,
+    "lhs": 4,
+    "rhs": 4,
+    "ok": true,
+    "algebra_identity": true,
+    "src": "planar-k2d-a7-gap-20261207/output/calib_4x5.json"
+   },
+   {
+    "box": "6x7",
+    "k": 13,
+    "t": 1,
+    "u": 4,
+    "v": 2,
+    "R0": 0,
+    "lhs": 6,
+    "rhs": 6,
+    "ok": true,
+    "algebra_identity": true,
+    "src": "planar-k2d-a7-gap-20261207/output/calib_6x7.json"
+   },
+   {
+    "box": "7x7",
+    "k": 14,
+    "t": 1,
+    "u": 5,
+    "v": 1,
+    "R0": 0,
+    "lhs": 7,
+    "rhs": 7,
+    "ok": true,
+    "algebra_identity": true,
+    "src": "planar-k2d-a7-gap-20261207/output/wit_7x7_k14_sa_s1.json"
+   },
+   {
+    "box": "7x7",
+    "k": 14,
+    "t": 2,
+    "u": 3,
+    "v": 2,
+    "R0": 0,
+    "lhs": 7,
+    "rhs": 7,
+    "ok": true,
+    "algebra_identity": true,
+    "src": "planar-k2d-a7-gap-20261207/output/wit_7x7_k14_bb_inflight.json"
+   },
+   {
+    "box": "7x8",
+    "k": 14,
+    "t": 2,
+    "u": 3,
+    "v": 2,
+    "R0": 1,
+    "lhs": 7,
+    "rhs": 8,
+    "ok": true,
+    "algebra_identity": true,
+    "src": "planar-k2d-a7-gap-20261207/output/wit_7x8_k14_inflight.json"
+   },
+   {
+    "box": "7x9",
+    "k": 16,
+    "t": 2,
+    "u": 4,
+    "v": 2,
+    "R0": 1,
+    "lhs": 8,
+    "rhs": 8,
+    "ok": true,
+    "algebra_identity": true,
+    "src": "planar-k2d-a7-gap-20261207/output/wit_7x9_k16_s1.json"
+   },
+   {
+    "box": "8x9",
+    "k": 17,
+    "t": 2,
+    "u": 4,
+    "v": 3,
+    "R0": 0,
+    "lhs": 8,
+    "rhs": 8,
+    "ok": true,
+    "algebra_identity": true,
+    "src": "planar-k2d-column-exact-20261207/output/wit_8x9_k17_s2.json"
+   }
+  ],
+  "equal": [
+   "4x5 k9 (calib_4x5.json)",
+   "6x7 k13 (calib_6x7.json)",
+   "7x7 k14 (wit_7x7_k14_sa_s1.json)",
+   "7x7 k14 (wit_7x7_k14_bb_inflight.json)",
+   "7x9 k16 (wit_7x9_k16_s1.json)",
+   "8x9 k17 (wit_8x9_k17_s2.json)"
+  ]
+ },
+ "c3": {
+  "open_cells": [
+   {
+    "box": "7x7",
+    "published_interval": [
+     14,
+     16
+    ],
+    "am_bound": 14,
+    "budget_bound": 16,
+    "conjecture_stronger_by": 2,
+    "conjecture_interval": [
+     14,
+     14
+    ]
+   },
+   {
+    "box": "7x8",
+    "published_interval": [
+     14,
+     16
+    ],
+    "am_bound": 15,
+    "budget_bound": 17,
+    "conjecture_stronger_by": 2,
+    "conjecture_interval": [
+     14,
+     15
+    ]
+   },
+   {
+    "box": "8x9",
+    "published_interval": [
+     17,
+     22
+    ],
+    "am_bound": 17,
+    "budget_bound": 19,
+    "conjecture_stronger_by": 2,
+    "conjecture_interval": [
+     17,
+     17
+    ]
+   },
+   {
+    "box": "8x10",
+    "published_interval": [
+     17,
+     23
+    ],
+    "am_bound": 18,
+    "budget_bound": 20,
+    "conjecture_stronger_by": 2,
+    "conjecture_interval": [
+     17,
+     18
+    ]
+   },
+   {
+    "box": "8x11",
+    "published_interval": [
+     18,
+     24
+    ],
+    "am_bound": 19,
+    "budget_bound": 21,
+    "conjecture_stronger_by": 2,
+    "conjecture_interval": [
+     18,
+     19
+    ]
+   },
+   {
+    "box": "8x12",
+    "published_interval": [
+     19,
+     24
+    ],
+    "am_bound": 20,
+    "budget_bound": 22,
+    "conjecture_stronger_by": 2,
+    "conjecture_interval": [
+     19,
+     20
+    ]
+   },
+   {
+    "box": "8x13",
+    "published_interval": [
+     20,
+     24
+    ],
+    "am_bound": 21,
+    "budget_bound": 23,
+    "conjecture_stronger_by": 2,
+    "conjecture_interval": [
+     20,
+     21
+    ]
+   },
+   {
+    "box": "8x14",
+    "published_interval": [
+     21,
+     24
+    ],
+    "am_bound": 22,
+    "budget_bound": 24,
+    "conjecture_stronger_by": 2,
+    "conjecture_interval": [
+     21,
+     22
+    ]
+   },
+   {
+    "box": "8x15",
+    "published_interval": [
+     21,
+     24
+    ],
+    "am_bound": 23,
+    "budget_bound": 24,
+    "conjecture_stronger_by": 1,
+    "conjecture_interval": [
+     21,
+     23
+    ]
+   },
+   {
+    "box": "8x16",
+    "published_interval": [
+     21,
+     26
+    ],
+    "am_bound": 24,
+    "budget_bound": 24,
+    "conjecture_stronger_by": 0,
+    "conjecture_interval": [
+     21,
+     24
+    ]
+   },
+   {
+    "box": "9x9",
+    "published_interval": [
+     17,
+     21
+    ],
+    "am_bound": 18,
+    "budget_bound": 21,
+    "conjecture_stronger_by": 3,
+    "conjecture_interval": [
+     17,
+     18
+    ]
+   },
+   {
+    "box": "9x10",
+    "published_interval": [
+     18,
+     25
+    ],
+    "am_bound": 19,
+    "budget_bound": 22,
+    "conjecture_stronger_by": 3,
+    "conjecture_interval": [
+     18,
+     19
+    ]
+   },
+   {
+    "box": "9x11",
+    "published_interval": [
+     19,
+     26
+    ],
+    "am_bound": 20,
+    "budget_bound": 23,
+    "conjecture_stronger_by": 3,
+    "conjecture_interval": [
+     19,
+     20
+    ]
+   },
+   {
+    "box": "9x12",
+    "published_interval": [
+     20,
+     27
+    ],
+    "am_bound": 21,
+    "budget_bound": 24,
+    "conjecture_stronger_by": 3,
+    "conjecture_interval": [
+     20,
+     21
+    ]
+   },
+   {
+    "box": "9x13",
+    "published_interval": [
+     21,
+     28
+    ],
+    "am_bound": 22,
+    "budget_bound": 25,
+    "conjecture_stronger_by": 3,
+    "conjecture_interval": [
+     21,
+     22
+    ]
+   },
+   {
+    "box": "9x14",
+    "published_interval": [
+     22,
+     29
+    ],
+    "am_bound": 23,
+    "budget_bound": 26,
+    "conjecture_stronger_by": 3,
+    "conjecture_interval": [
+     22,
+     23
+    ]
+   },
+   {
+    "box": "9x15",
+    "published_interval": [
+     22,
+     30
+    ],
+    "am_bound": 24,
+    "budget_bound": 27,
+    "conjecture_stronger_by": 3,
+    "conjecture_interval": [
+     22,
+     24
+    ]
+   }
+  ]
+ },
+ "c4": {
+  "profiles": [
+   {
+    "t": 1,
+    "u": 6,
+    "v": 0,
+    "R0": 0,
+    "pair_sums": 9,
+    "violates_conjecture": true
+   },
+   {
+    "t": 2,
+    "u": 4,
+    "v": 1,
+    "R0": 0,
+    "pair_sums": 10,
+    "violates_conjecture": true
+   },
+   {
+    "t": 3,
+    "u": 2,
+    "v": 2,
+    "R0": 0,
+    "pair_sums": 11,
+    "violates_conjecture": true
+   }
+  ]
+ },
+ "summary": {
+  "c1": "PASS 114 orientation-boxes, equality at 8",
+  "c1_equality_cells": [
+   "4x5=9 (K1743)",
+   "5x4=9 (K1743)",
+   "6x7=13 (K1758r7)",
+   "7x6=13 (K1758r7)",
+   "7x7=14 (K1807)",
+   "7x7=14 (K1807)",
+   "7x9=16 (K1806)",
+   "9x7=16 (K1806)"
+  ],
+  "c2": "PASS 7 witnesses, tight at 6",
+  "c2_tight": [
+   "4x5 k9 (calib_4x5.json)",
+   "6x7 k13 (calib_6x7.json)",
+   "7x7 k14 (wit_7x7_k14_sa_s1.json)",
+   "7x7 k14 (wit_7x7_k14_bb_inflight.json)",
+   "7x9 k16 (wit_7x9_k16_s1.json)",
+   "8x9 k17 (wit_8x9_k17_s2.json)"
+  ],
+  "c3_note": "conjecture a+m strictly below corrected budget bound on every open cell listed",
+  "c4_note": "(7,7) k=15: 3 budget-feasible profiles, 3 violate the conjecture; DECIDED: complete B&B (168,603,540 nodes) found capacity 14, no 15-point safe set exists, all three profiles refuted",
+  "c5_note": "decisive test (7,7): capacity B&B complete -> K_2D(7,7)=14=a+m, equality cell, conjecture survives its strongest test"
+ }
+}
