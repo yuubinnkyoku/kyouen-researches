@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K1791
   note: 埋め込みによる従来の下界 (7,7) ≥ 13・(7,8) ≥ 13（(6,7)=13・(6,8)=13）を 14 に更新
+- type: related
+  target: K1806
+  note: K1806 が残るギャップ m=9 を K_2D(7,9)=16 に確定し、(7,8) の上界を単調性で 16 に更新。a=7 列の未確定は (7,7)・(7,8) のみになる
 artifacts:
 - path: research/experiments/planar-k2d-a7-gap-20261207/README.md
   role: proof
