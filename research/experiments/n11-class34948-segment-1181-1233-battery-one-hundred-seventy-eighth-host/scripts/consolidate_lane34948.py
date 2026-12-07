@@ -50,7 +50,7 @@ for i in (1, 2):
                 line = line.rstrip("\n")
                 if line.startswith("replay,") or line.startswith("#"):
                     k18.append(f"k18cal,15000000,pp{i},{line}")
-p = os.path.join(OUT, "k18cal.third.txt"))
+p = os.path.join(OUT, "k18cal.third.txt")
 if os.path.exists(p):
     with open(p, "r", errors="replace") as f:
         k18.append("k18cal,15000000,third," + f.read().rstrip("\n"))
