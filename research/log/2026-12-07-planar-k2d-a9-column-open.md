@@ -49,3 +49,17 @@ K_2D(9,13) ≥ 21 は厳密下界（witness + 2実装 Fraction 検査）。
 上界 27 は K1758。標準 11×11 空盤・19 roots・二石 root {60,27}・
 第三手 {100,108}・全 closure class は全時点 UNKNOWN・verdict 不消費。
 check.py/build.py 未実行（sandbox に repo 全体なし・慣例開示）。
+
+## 追記: (9,14) k=22 witness（11:50Z・K1802）
+
+- (9,14) k=22 SA seed 1-4 は陰性（best 2/1/1/2・各600s）、seed 5 が
+  493.3s・2,377,629 moves で witness を発見。verify_witness.py と
+  indep_verify_witness.py の双方で 7315 組 0違反 → **K_2D(9,14) ≥ 22**
+  （線形域予測 m+8 の2連続目）。
+- 構成的延長探索（全18基底・(9,13) k21〔K1800〕を含む・all/new 両モード・
+  budget 中断ゼロ）は完全陰性。(9,13) witness + 1点では届かない。
+- K1802 として出版（番号は push 直前に最新 main で再照合）。
+- lesson: (9,14) の extension 実行は BASES に (9,13) k21 witness を
+  忘れた状態で一度走ってしまい、K1800 出版 witness を追加して再実行
+  （初回結果は破棄）。出版済み基底リストは新 witness 出版のたびに更新
+  しないと構成的延長の主張に穴が開く。

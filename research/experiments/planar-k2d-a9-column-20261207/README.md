@@ -87,3 +87,18 @@ missing 0・extra 0（`audit_*.json` 21件・`audit_status.txt`）。
 すべて監査済みローカルファイルと byte 一致。
 8×17 catalog（120,228 quads・現在小 m_stab(8) 探索で使用中）も PASS。
 9×19/9×20 catalog は未監査（コスト大・SA 陰性 probe 専用で主張未使用）。
+
+## 追記: K_2D(9,14) ≥ 22（11:50Z・K1802）
+
+| 格子 | 区間 | 根拠 |
+|---|---|---|
+| K_2D(9,14) | **[22, 27]** | 下界: k=22 SA witness（seed 5・493.3s・2,377,629 moves・seed 1-4 は best 1-2 停滞後に発見・Fraction 検査 7315 組 0違反・独立実装でも 0違反）。上界: K1758 予算定理 min(27, 29) = 27 |
+
+- a=9 列で線形域予測 K=m+a−1 の **2連続目**（(9,13) ≥ 21 に続き (9,14) ≥ 22）。
+- witness 構造: 3点列 x0,x1,x4,x8 + 2点列 x2,x3,x5,x6,x7
+  （列不足和 5 = 3a−k・5ペア列）・行 y9 空行。
+- **(9,13) witness（K1800）への1点追加では k=22 に届かない**
+  （構成的延長探索・全18出版基底・all/new 両モード・完全陰性）。
+  witness は新構造。
+- 9×14 catalog: sha256 pin 837d81db…・101,025 quads・
+  gen_catalog --verify PASS + 独立監査 PASS（catalog_audit addendum）。
