@@ -27,6 +27,8 @@ ROWS = [
     (3, 5), (4, 5), (4, 6), (4, 7), (5, 5), (5, 6), (5, 7), (5, 8), (5, 9),
     (6, 6), (6, 7), (6, 8), (6, 9), (6, 10), (6, 11), (7, 7), (7, 8),
 ]
+# Additional DONE row files present in output/ are picked up automatically,
+# so harvested rows (e.g. 7x7 k=9) extend the census without editing this list.
 
 def curve_through(xs, ys, a, b, c):
     x1, y1, x2, y2, x3, y3 = xs[a], ys[a], xs[b], ys[b], xs[c], ys[c]
@@ -76,8 +78,26 @@ def point_data(N, stones):
 def main():
     base = os.path.dirname(os.path.abspath(__file__))
     outdir = os.path.join(os.path.dirname(base), "rho")
+    outbase = os.path.join(os.path.dirname(base), "output")
+    # auto-discover additional DONE rows beyond the hardcoded list
+    import glob
+    import re as _re
+    have = set(ROWS)
+    for p in glob.glob(os.path.join(outbase, "maximal_n*_k*.json")):
+        m = _re.match(r"maximal_n(\d+)_k(\d+)\.json$", os.path.basename(p))
+        if not m:
+            continue
+        key = (int(m.group(1)), int(m.group(2)))
+        if key not in have:
+            try:
+                d = json.load(open(p))
+                if d["done"]["status"] == "DONE" and d.get("witnesses"):
+                    have.add(key)
+            except Exception:
+                pass
+    rows = sorted(have)
     result = {"rows": []}
-    for N, K in ROWS:
+    for N, K in rows:
         path = os.path.join(os.path.dirname(base), "output", f"maximal_n{N}_k{K}.json")
         row = json.load(open(path))
         assert row["N"] == N and row["K"] == K and row["done"]["status"] == "DONE"

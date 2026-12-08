@@ -48,3 +48,9 @@ Next steps: enumerate missing maximal sizes or find general proof. Status remain
 New finite evidence (K1917): complete rho/minb/tau/b census over ALL complete maximal-safe rows of n=3..6 plus the 7x7 rows of sizes 7 and 8 (16 + 29,752 configurations; two independent implementations, JS catalog-based and Python catalog-free integer geometry, agree on every aggregate field, 17/17 rows VERIFY PASS). All 7x7 size-7 and size-8 maximals are rho=1 (minb=1), closing the size 7-8 part of the gap below. Across all 397,208 censused configurations, rho=2 occurs only in 5x5 k=9 (2 orbits), 6x6 k=10 (21 orbits) and 6x6 k=11 (21 orbits); rho>=3 is absent. Structural separation of b and tau: the 4x4 maximum row has minb=2 on all 8 orbits yet rho=1, so absence of a singly-covered point does not imply rho>1.
 
 Coverage gaps now: 7x7 maximals of sizes 9-11 (size-9 full enumeration in flight) and 8x8 maximals of sizes 9-14 not enumerated. Status remains open.
+
+## 2026-12-08 bounded advance (round 4, s11 lane)
+
+New finite evidence: the complete 7x7 size-9 maximal-safe row is now fully enumerated (K1919: 162,015 D4 orbits, 1,295,820 configurations, every witness independently re-verified for safety, maximality and orbit distinctness) and censused for rho (K1917 addendum): **all 1,295,820 configurations are rho=1** (JS catalog-based and Python catalog-free integer-geometry implementations agree on every aggregate field). This closes the size-9 part of the gap below. On 7x7, rho=2 remains confined to sizes 12-14 (2026-10-17 measurements: 16 max 14-stone all rho=2; 568 of 1,952 13-stone; 3,768 of 152,776 12-stone), while sizes 7, 8 and 9 (complete enumerations, two implementations) contain no rho=2 witness; rho>=3 remains absent across all 1,693,028 censused configurations.
+
+Coverage gaps now: 7x7 maximals of sizes 10-11 and 8x8 maximals of sizes 9-14 not enumerated. Status remains open.

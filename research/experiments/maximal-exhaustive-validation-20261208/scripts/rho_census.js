@@ -185,9 +185,9 @@ const out = {
   minb_config_histogram: minbConfigHist,
   tau_over_empty_points: tauOverPoints,
   b_over_empty_points: bOverPoints,
-  max_rho: Math.max(...orbitRecords.map((r) => r.rho)),
-  max_tau_over_points: Math.max(...orbitRecords.map((r) => r.maxTau)),
-  max_b_over_points: Math.max(...orbitRecords.map((r) => r.maxB)),
+  max_rho: orbitRecords.reduce((m, r) => Math.max(m, r.rho), 0),
+  max_tau_over_points: orbitRecords.reduce((m, r) => Math.max(m, r.maxTau), 0),
+  max_b_over_points: orbitRecords.reduce((m, r) => Math.max(m, r.maxB), 0),
   rho_ge2_orbit_count: rhoGe2.length,
   rho_ge2_examples: rhoGe2.slice(0, 200),
 };
