@@ -105,3 +105,10 @@ published レポートの全フィールド照合。カタログは box_catalog.
 - 実行環境のリセット 1 回に遭遇し、スクリプト・カタログ・較正・
   witness を再生成して再現した (greedy は決定論 PRNG で bit 再現)。
 - check.py / build.py 未実行 (sandbox に repo なし・慣例開示)。
+
+## 事後進展 (2026-12-08 worklist round12)
+
+- 本項が開始した (2,7,7) T=24 チャインドが完走 (0 解・complete・
+  分母照合 20,111/10,066)。**K_circ(2,7,7) = 23** (K1838)。
+  判断規則どおり例外帯予想 (予測 24) の反例。worklist の queue は
+  T28_279 (7/92) に移行。
