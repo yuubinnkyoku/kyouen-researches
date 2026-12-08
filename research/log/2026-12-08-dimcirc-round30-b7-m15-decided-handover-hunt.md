@@ -59,9 +59,16 @@ r28 (dimcirc) の K1869/K1870 (14:30-14:32Z) と h34 レーンの K1869/K1870 (1
 - moot skip: 残り c14_32 3 seed + w14_32 4 run を .done marker で skip (下界確定で情報価値喪失)。
 - 予想 (heuristic): K_circ(2,7,14) = 32・deficit 帯 m=9..14。決定は T=33 不存在証明 (長期レーン)。
 
-## エピステミック整理
+## 9. 基底相対完全列挙による構造的陰性 (2,7,14) T=33 / (2,7,17) T=36 (厳密な有限列挙・非存在証明ではない)
 
-witness + cap 一致は厳密 (決定)。K1872/K1873/K1874 は代数証明 + 機械検証 (proved)。SA 陰性はヒューリスティック・非証明 (decide は長期レーン)。11×11 空盤・19 roots は全時点 UNKNOWN・verdict 不消費。check.py/build.py 未実行 (sandbox に repo checkout なし・慣例開示)。
+- ツール 4 本 (scripts/): scan_addable_r30.py (k1/k2 addable 走査)・scan_pairs_r30.py (W+2 の完全ペア走査)・chain_bfs_r30.py (addable チェーン BFS)・surgery_r30.py (remove-1 add-2 完全走査)。安全性はカタログ (cat_2_7_{14,17}.json・r27 出版の独立検証済み quad 数と一致) で判定。コントロール: (2,7,16) 35点 witness の全 r で r が base=W−{r} の k1-safe に含まれることを確認 (パイプライン整合)・W 内カタログ quad 0 (Fraction 検査と交差一致)。
+- **(2,7,14) T=33 側 (K=32 予想の傍証)**: 32点 witness 2 本 (s12345/s777) は B(2,7,14) 内で **k=1・k=2 とも極大** (addable 0・安全ペア 0)。さらに **remove-1 add-2 完全走査 (全 32 r × 全候補対) も 0** → 33点安全集合が存在すれば各 witness と**共有点 ≤ 30**。T=33 SA 14 run 全陰性と合わせ K_circ(2,7,14)=32 の三重傍証 (いずれも非証明・decide は長期レーン)。
+- **(2,7,17) T=36 側 (K=35 予想の傍証)**: (2,7,16) 35点 witness の B(2,7,17) 埋め込みは **k=1・k=2 とも極大**・**remove-1 add-2 完全走査 0** (全 35 r) → 36点安全集合が存在すれば共有点 ≤ 33。(2,7,15) 34点 witness の m=17 埋め込みは k1-safe 候補 1 のみ・安全ペア 0。(2,7,14) 32点 witness 2 本の m=17 埋め込みは addable 1〜2 で 33 点に到達後チェーン死亡 (BFS 全走査・breadth cap 60 で未到達分なし: 各レベル生成集合数 1..2)。T=36 SA 14 run 全陰性 (cold 6 + warm 8) と合わせ K_circ(2,7,17)=35 の強い傍証。ただし m=15/16 が予算等号 (34/35) であるため m=17 だけ deficit は構造的に不自然で、(2,8,12) T=32 (4M で発見) の前例どおり長バジェット逆転の可能性は残る (laneC 4M 延長実行中)。
+- エピステミック状態: 上記はすべて「既知 witness 基底相対の完全列挙」であり、一般の 33/36 点安全集合の不存在は主張しない。witness の安全性自体は Fraction 三重検査済み。
+
+## エピステミック整理 (全体)
+
+witness + cap 一致は厳密 (決定)。K1872/K1873/K1874 は代数証明 + 機械検証 (proved)。SA 陰性・基底相対陰性はヒューリスティック・非証明 (decide は長期レーン)。11×11 空盤・19 roots は全時点 UNKNOWN・verdict 不消費。check.py/build.py 未実行 (sandbox に repo checkout なし・慣例開示)。
 
 ## 成果物
 
@@ -70,6 +77,8 @@ witness + cap 一致は厳密 (決定)。K1872/K1873/K1874 は代数証明 + 機
 - witness_2_7_14_32lb_s{12345,777}.json・witness_2_14_7_32_transposed.json・witness_2_{8,9,10}_14_32_embed.json・wcheck_2714_32.json・wcheck_2714_family.json (output/worklist/)
 - verify_branch_profile_thm.py・verify_branch_profile_thm.json・profile_closedform_r30.py・profile_closedform_check_r30.json・family_r30.py (scripts/・output/worklist/)
 - verify_capk_profile_thm.py・verify_capk_profile_thm.json (scripts/・output/worklist/)
+- scan_addable_r30.py・scan_pairs_r30.py・chain_bfs_r30.py・surgery_r30.py (scripts/)
+- scan_addable_2717_35.json・scan_addable_2717_from32{,b}.json・scan_pairs_2717_from34.json・chain_bfs_2717_from{32,32b,35,34}.json・scan_addable_2714_32_s{12345,777}.json・surgery_2714_32_s{12345,777}.json・surgery_2717_35.json (output/worklist/)
 - 本ログ。
 
 ※ profile_sweep_r30.py/json (cap 値の (b,m) 全域スキャン・session-local) は K1869/K1872 の閉形式に全称的に包含されるため出版対象外 (探索的前段として本ログにのみ記録)。

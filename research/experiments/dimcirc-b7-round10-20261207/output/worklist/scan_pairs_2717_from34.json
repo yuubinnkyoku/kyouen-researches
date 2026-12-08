@@ -1,0 +1,21 @@
+{
+ "source": "out/w30_w15_34_w33_s777.json",
+ "box": [
+  2,
+  7,
+  15
+ ],
+ "target_box": [
+  2,
+  7,
+  17
+ ],
+ "witness_size": 34,
+ "catalog_quads": 232907,
+ "candidates": 204,
+ "k1_safe": 1,
+ "k2_pairs_found": 0,
+ "pairs": [],
+ "complete_k1_scan": true,
+ "note": "pair safe iff both k1-safe and no quad {p,q,x,y} x,y in W; scan complete (not sampled) up to max_pairs report cap"
+}

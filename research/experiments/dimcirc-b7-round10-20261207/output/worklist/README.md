@@ -1702,3 +1702,34 @@ pre-registration の非目標で本レーン所有と明記済み。
   witness_2_7_14_32lb_s{12345,777}.json・witness_2_14_7_32_transposed.json・
   witness_2_{8,9,10}_14_32_embed.json・wcheck_2714_32.json・wcheck_2714_family.json・
   round30 log 更新版 (2026-12-08-dimcirc-round30-b7-m15-decided-handover-hunt.md)。
+
+
+## round30 addendum 2 (2026-12-08 15:2xZ): 基底相対完全列挙による構造的陰性 — (2,7,14) T=33 / (2,7,17) T=36 (有限列挙・非存在証明ではない) + laneC 4M 延長 launch
+
+- **ツール 4 本 (scripts/・カタログベース完全安全性判定・コントロール済み)**:
+  scan_addable_r30.py (k1/k2 addable 走査)・scan_pairs_r30.py (W+{p,q} 完全ペア走査)・
+  chain_bfs_r30.py (addable チェーン BFS)・surgery_r30.py (remove-1 add-2 完全走査)。
+  コントロール: (2,7,16) 35点 witness の全 r で r が base=W−{r} の k1-safe に含まれる
+  ことを確認・W 内カタログ quad 0 (Fraction 三重検査と交差一致)。
+- **(2,7,14) T=33 側 (K=32 予想の傍証)**: 32点 witness 2 本 [K1875] は B(2,7,14) 内で
+  **k=1・k=2 とも極大** (addable 0・安全ペア 0)・**remove-1 add-2 完全走査 (全 32 r) も 0**
+  → 33点安全集合が存在すれば各 witness と**共有点 ≤ 30**。T=33 SA 14 run 全陰性と合わせ
+  K_circ(2,7,14)=32 の三重傍証 (いずれも非証明・decide は長期レーン)。
+- **(2,7,17) T=36 側 (K=35 予想の傍証)**: (2,7,16) 35点 witness の B(2,7,17) 埋め込みは
+  **k=1・k=2 とも極大**・**remove-1 add-2 完全走査 0 (全 35 r)** → 36点安全集合が存在すれば
+  共有点 ≤ 33。(2,7,15) 34点 witness の m=17 埋め込みは k1-safe 候補 1 のみ・安全ペア 0。
+  (2,7,14) 32点 witness 2 本の m=17 埋め込みは addable 1〜2 で 33 点到達後チェーン死亡
+  (BFS・各レベル生成集合 1..2 で breadth cap 60 に遠く未到達)。T=36 SA 14 run 全陰性
+  (cold 6 + warm 8) と合わせ K_circ(2,7,17)=35 の強い傍証。ただし m=15/16 が予算等号
+  (34/35) で m=17 だけ deficit は構造的に不自然なため、(2,8,12) T=32 (4M で発見) の
+  前例どおり長バジェット逆転の可能性は残す。
+- **laneC 4M 延長 (README round30 経過の登録どおり launch 済み・resume-safe .done marker)**:
+  laneCA = (2,7,17) T=36 cold 6 seed × 4M (e17_36_s*)・laneCB = (2,7,14) T=33 warm
+  4 状態 × 2 seed × 4M (e14_33_w*)。witness 発見時は三重検査の上セル確定
+  (m=17 → K_circ(2,7,17)=36 決定・一次予測成立 / m=14 → K=33 決定・予想反転)。
+  完了時は .log から sa_negative_round30.json を生成して集計出版 (moot skip 14 run は除外記録)。
+- **エピステミック状態**: 上記陰性はすべて「既知 witness 基底相対の完全列挙」であり、
+  一般の 33/36 点安全集合の不存在は主張しない。11×11 空盤・19 roots は全時点 UNKNOWN・
+  verdict 不消費。check.py/build.py 未実行 (sandbox に repo checkout なし・慣例開示)。
+- **成果物**: scripts 4 本・scan/pair/chain/surgery レポート 13 件 (output/worklist/)・
+  round30 log 更新版 (section 9 追記)。
