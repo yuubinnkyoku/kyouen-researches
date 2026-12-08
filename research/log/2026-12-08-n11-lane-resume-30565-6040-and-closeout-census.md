@@ -61,3 +61,44 @@ NOT owned by this session (left to their current owners):
 
 Incidents, corrections and final numbers will be appended below as
 they happen.
+
+## 4. Census kit published (61283d51) + concurrent-rewrite incident (repair in progress)
+
+The 23960-closeout coverage census kit was published at
+`research/experiments/n11-coverage-census-23960-closeout-20261208/`
+(61283d51, 14 files): class 23960 row+key-secured (29th), dup group
+[968,2099] closed node-exact (12th closed group, FAIL 0), row-secured
+29 == key-secured 29, free cross-class completions 0, measured keys
+1,747/59,962, fresh closeout queue.
+
+**Incident (honest record, repair in progress):** between this
+session's snapshot split (~03:15Z) and its push (~03:16Z), a parallel
+session rewrote the kit's working directory twice (a fresh re-gather
++ re-split of the snapshot, and earlier a mid-gather revert of the
+snapshot/progress files that destroyed this session's first complete
+gather). The shared knowledge volume's cross-sandbox replication is
+eventually consistent: the parallel session's 03:16Z snapshot is
+MISSING this session's own 30565 r1071/r1072 done markers (written
+03:10-03:12Z, present in this session's 03:13-03:15Z gather) while
+carrying newer 22637 rows. Consequence: the published parts (6,988
+lines, the parallel session's snapshot) do not match the published
+MANIFEST pins (this session's 6,984-line split) nor the published
+outputs (computed from the 6,984-line snapshot) — the same
+stale-pin defect class as the 213th kit (ad42cc24). Repair: after the
+30565 closeout (imminent: r1073 third in flight, r1074 last), this
+session will do one final clean gather from its own (most current)
+view, re-run both scripts, and push a fully consistent repair of
+README/MANIFEST/parts/outputs, disclosing the incident in the kit
+README.
+
+## 5. Ownership claim: class-11490 lane (168th) — this session
+
+The 11490 lane's driver (relaunched by an earlier session at 02:13Z)
+has been silent since 03:09:04Z (r1503 START, no further writes; ~10
+min) and is presumed dead with the session that owned it. The lane is
+UNCLAIMED (the fc66689e and 218kit-reparse sessions did not claim it)
+and is the closeout queue's #2 with only 3 rows remaining
+(r1503-r1505). THIS SESSION CLAIMS the 11490 lane and will relaunch
+its driver (setsid, resume-safe, pins re-verified) as soon as its own
+30565 driver completes (core budget: 2). Other sessions should not
+relaunch 11490.
