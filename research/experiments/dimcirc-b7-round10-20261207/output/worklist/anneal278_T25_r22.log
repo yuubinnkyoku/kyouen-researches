@@ -1,0 +1,130 @@
+=== anneal (2,7,8) T=25 START 12:13:20 ===
+/home/user/knowledge/kyouen-research/_dimcirc-worklist-lane/scripts/anneal_2bm_any.js:104
+  sumMask[0] &= ~rowMask[r][0]; sumMask[1] &= ~rowMask[r][1];
+                           ^
+
+TypeError: Cannot read properties of null (reading '0')
+    at removeRow (/home/user/knowledge/kyouen-research/_dimcirc-worklist-lane/scripts/anneal_2bm_any.js:104:28)
+    at Object.<anonymous> (/home/user/knowledge/kyouen-research/_dimcirc-worklist-lane/scripts/anneal_2bm_any.js:354:20)
+    at Module._compile (node:internal/modules/cjs/loader:1781:14)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+
+Node.js v22.23.5
+cfg D25 seed 278301 done 12:13:20
+prog it=400000 viol=21 best=5 acc=71957/138782 t=6s
+prog it=800000 viol=12 best=4 acc=140003/277446 t=12s
+prog it=1400000 viol=12 best=4 acc=236185/486006 t=20s
+prog it=2000000 viol=21 best=4 acc=323571/695182 t=30s
+prog it=2200000 viol=14 best=4 acc=351082/764399 t=33s
+prog it=2400000 viol=16 best=4 acc=377337/833816 t=36s
+FLUSH REFUSED: not safeFull (violated=3)
+FLUSH REFUSED: not safeFull (violated=2)
+prog it=3200000 viol=18 best=2 acc=475586/1112190 t=48s
+prog it=4200000 viol=9 best=2 acc=581631/1460854 t=62s
+prog it=4400000 viol=10 best=2 acc=599927/1530775 t=65s
+prog it=4800000 viol=9 best=2 acc=636859/1671721 t=72s
+prog it=5000000 viol=7 best=2 acc=654184/1742409 t=75s
+prog it=5200000 viol=11 best=2 acc=671446/1811045 t=78s
+prog it=5800000 viol=15 best=2 acc=718885/2021311 t=89s
+prog it=6000000 viol=4 best=2 acc=734253/2092233 t=92s
+FLUSH REFUSED: not safeFull (violated=1)
+prog it=6200000 viol=10 best=1 acc=749091/2163488 t=95s
+prog it=6800000 viol=6 best=1 acc=791928/2376998 t=104s
+prog it=7200000 viol=7 best=1 acc=820380/2519221 t=110s
+prog it=8000000 viol=2 best=1 acc=872168/2803485 t=125s
+prog it=9000000 viol=1 best=1 acc=952917/3161016 t=140s
+prog it=9200000 viol=1 best=1 acc=969366/3232419 t=143s
+prog it=10000000 viol=1 best=1 acc=1036446/3519086 t=151s
+prog it=10200000 viol=1 best=1 acc=1053223/3590619 t=152s
+prog it=11600000 viol=1 best=1 acc=1169541/4091913 t=171s
+prog it=12400000 viol=1 best=1 acc=1235935/4377940 t=184s
+prog it=12600000 viol=1 best=1 acc=1252420/4449108 t=188s
+prog it=13000000 viol=1 best=1 acc=1285592/4591937 t=195s
+prog it=13200000 viol=1 best=1 acc=1302374/4663450 t=197s
+prog it=13400000 viol=1 best=1 acc=1318996/4735041 t=200s
+prog it=13600000 viol=1 best=1 acc=1335337/4806695 t=203s
+prog it=14000000 viol=1 best=1 acc=1368616/4950052 t=208s
+prog it=14400000 viol=1 best=1 acc=1402021/5093096 t=215s
+prog it=15200000 viol=1 best=1 acc=1468541/5379338 t=227s
+prog it=15400000 viol=1 best=1 acc=1485087/5450836 t=230s
+prog it=15800000 viol=1 best=1 acc=1517979/5594059 t=236s
+prog it=16000000 viol=1 best=1 acc=1534589/5665478 t=238s
+prog it=16600000 viol=1 best=1 acc=1584472/5880417 t=246s
+prog it=17800000 viol=1 best=1 acc=1684357/6310285 t=265s
+prog it=18800000 viol=1 best=1 acc=1767591/6668880 t=279s
+prog it=19000000 viol=1 best=1 acc=1784208/6740564 t=282s
+prog it=19200000 viol=1 best=1 acc=1800705/6812153 t=285s
+{"found":false,"iters":20000000,"seed":278302,"best":1,"wall_ms":296680}
+FLUSH REFUSED: not safeFull (violated=1)
+(node:1076) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+cfg E25 seed 278302 done 12:18:17
+prog it=200000 viol=16 best=6 acc=36528/69535 t=2s
+prog it=400000 viol=24 best=6 acc=72363/138825 t=5s
+prog it=600000 viol=24 best=6 acc=106722/208101 t=8s
+prog it=1200000 viol=17 best=5 acc=205144/416478 t=15s
+prog it=1400000 viol=17 best=4 acc=236173/486247 t=17s
+FLUSH REFUSED: not safeFull (violated=3)
+prog it=2600000 viol=12 best=3 acc=403223/902595 t=34s
+FLUSH REFUSED: not safeFull (violated=2)
+prog it=4200000 viol=12 best=2 acc=579594/1461641 t=57s
+prog it=4800000 viol=9 best=2 acc=635242/1671498 t=67s
+prog it=5200000 viol=4 best=2 acc=669772/1812601 t=74s
+prog it=5600000 viol=8 best=2 acc=701312/1953623 t=81s
+prog it=6000000 viol=7 best=2 acc=732233/2095439 t=89s
+FLUSH REFUSED: not safeFull (violated=1)
+prog it=6200000 viol=8 best=1 acc=746262/2165362 t=92s
+prog it=6400000 viol=3 best=1 acc=762112/2235800 t=95s
+prog it=6800000 viol=5 best=1 acc=790052/2379732 t=101s
+prog it=7000000 viol=4 best=1 acc=805505/2441678 t=104s
+prog it=7400000 viol=4 best=1 acc=832794/2585432 t=110s
+FOUND at iter 7772543
+{"found":true,"iters":7772543,"seed":278303,"wall_ms":120258,"witness":[1,6,7,12,17,20,24,27,28,30,35,45,50,54,61,66,70,74,79,85,88,95,98,106,111]}
+cfg F25 seed 278303 done 12:20:24
+/home/user/knowledge/kyouen-research/_dimcirc-worklist-lane/scripts/anneal_2bm_any.js:104
+  sumMask[0] &= ~rowMask[r][0]; sumMask[1] &= ~rowMask[r][1];
+                           ^
+
+TypeError: Cannot read properties of null (reading '0')
+    at removeRow (/home/user/knowledge/kyouen-research/_dimcirc-worklist-lane/scripts/anneal_2bm_any.js:104:28)
+    at Object.<anonymous> (/home/user/knowledge/kyouen-research/_dimcirc-worklist-lane/scripts/anneal_2bm_any.js:354:20)
+    at Module._compile (node:internal/modules/cjs/loader:1781:14)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+
+Node.js v22.23.5
+cfg D25 seed 278304 done 12:20:25
+prog it=400000 viol=17 best=6 acc=71867/138363 t=7s
+prog it=1600000 viol=21 best=6 acc=264522/553088 t=24s
+prog it=2200000 viol=17 best=4 acc=349077/762815 t=34s
+prog it=2600000 viol=19 best=4 acc=401361/901978 t=40s
+prog it=2800000 viol=17 best=4 acc=426566/972126 t=43s
+FLUSH REFUSED: not safeFull (violated=3)
+FLUSH REFUSED: not safeFull (violated=2)
+prog it=4800000 viol=9 best=2 acc=634832/1671533 t=75s
+FLUSH REFUSED: not safeFull (violated=1)
+prog it=5600000 viol=5 best=1 acc=701231/1950782 t=89s
+prog it=5800000 viol=6 best=1 acc=718414/2020914 t=93s
+prog it=6400000 viol=7 best=1 acc=761433/2234653 t=103s
+prog it=6600000 viol=11 best=1 acc=775653/2305496 t=107s
+prog it=7000000 viol=8 best=1 acc=806018/2448165 t=114s
+prog it=7200000 viol=5 best=1 acc=819595/2519338 t=117s
+prog it=7600000 viol=3 best=1 acc=847011/2660431 t=123s
+prog it=7800000 viol=4 best=1 acc=860795/2731637 t=124s
+prog it=8000000 viol=5 best=1 acc=873559/2801734 t=126s
+prog it=8200000 viol=3 best=1 acc=883869/2872938 t=129s
+prog it=8400000 viol=1 best=1 acc=900211/2944470 t=133s
+prog it=10200000 viol=1 best=1 acc=1051053/3584515 t=154s
+prog it=10600000 viol=1 best=1 acc=1084374/3726996 t=160s
+prog it=11400000 viol=1 best=1 acc=1151771/4012185 t=170s
+prog it=12000000 viol=1 best=1 acc=1202349/4226363 t=175s
+prog it=13000000 viol=1 best=1 acc=1286166/4583094 t=192s

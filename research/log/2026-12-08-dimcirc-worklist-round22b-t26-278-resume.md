@@ -122,3 +122,31 @@ FLUSH は全て REFUSED (violated>0・full-catalog 再検査付き)。
 - 標準 11×11 空盤・19 roots・全 closure class は全時点 UNKNOWN・
   verdict 不消費。check.py / build.py 未実行 (repo checkout なし・
   慣例開示)。パソコン到達不可 (scheduled task 実行)。
+
+## 25 点 witness 発見 → K_circ(2,7,8) ≥ 25 (12:20Z 発見)
+
+- T=25 witness 探索 (構造強制 SA anneal_2bm_any.js・warm start 3 構成):
+  - D25: 空行バグで crash 2 回 (seed 278301・278304・既報告の空行バグと同一)
+  - E25: seed 278302・20M iters・best violated=1・未発見
+  - **F25: seed 278303・iter 7,772,543 (wall 120,258ms) で 25 点 witness 発見**
+- witness (witness_2_7_8_25.json):
+  [1,6,7,12,17,20,24,27,28,30,35,45,50,54,61,66,70,74,79,85,88,95,98,106,111]
+- 独立検証 (wcheck_2_7_8_25.json): witness_check.py (catalog-free Fraction・
+  JS 実装と独立) で size=25・distinct=25・C(25,4)=12,650 組すべて検査・
+  禁止 4 点組 0・safe。
+- **主張 (厳密): K_circ(2,7,8) ≥ 25**。従来下界 24 [K1787] から更新。
+  上界 K ≤ 26 [K1787 命題2・T=27 decide 0 解] と合わせ
+  **K_circ(2,7,8) ∈ {25,26}** に狭窄。
+- 決着条件: T26_278 decide の完走が完全決定。0 解 → K=25・解あり → K=26。
+  (2026-12-08T12:26:03.482Z 時点: yielded=555・processed=482・0 解・driver 稼働中)
+- 解釈の更新: greedy/SA の T=26 陰性 (累計 ~76M iters) は「K ≤ 25 側」の
+  傍証として維持 (ヒューリスティック・非証明)。T=25 は 120s で発見できた
+  のに対し T=26 は 2 系統で一貫して未到達であり、m=b+1 の deficit が
+  b=7 で −2 に深化する (予算 27 に対し K=25) 可能性が強まった。
+- 証拠ファイル: anneal278_T25_r22.log (全 run ログ)・
+  anneal278_T25_w_F25_278303.json (SA 生出力)・warm278_{D25,E25,F25}.json
+  (warm start 構成)・T26_278.state.json (snapshot)。
+- エピステミック状態: witness + catalog-free 検査は厳密主張。SA 陰性は
+  ヒューリスティック。decide は完走でない限り値を確定しない。
+  標準 11×11 空盤・19 roots・全 closure class は全時点 UNKNOWN・
+  verdict 不消費・check.py/build.py 未実行 (repo checkout なし・慣例開示)。
