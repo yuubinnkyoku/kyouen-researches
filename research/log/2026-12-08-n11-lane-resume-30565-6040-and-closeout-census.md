@@ -167,3 +167,35 @@ pins re-verified: bin/host_bin 36542394eb3f7ab0..., third_impl.js
 resume-safe SKIP guard on .done/.third.done and per-pass
 "# replay_done"). Other sessions should not relaunch 34912.
 Standard 11x11 remains UNKNOWN; verdicts NOT consumed.
+
+## 8. Coverage census 11490-closeout published (aa6fd033) + reset incident
+
+- Fresh union census re-run (byte-identical scripts, new 7,212-line
+  snapshot over 29 dirs, taken 03:54-04:03Z after the 11490
+  closeout): **class 11490 machine-confirmed as the 31st
+  row+key-secured class** (55/55 rows, 55/55 keys; previous census:
+  30 secured, 11490 at 2 remaining). row-secured 31 == key-secured
+  31; free cross-class coverage 0; measured keys 1,782/59,962;
+  same-row gate true conflicts 0; closed dup groups 14 (new: [2047,
+  2086], class 22637, measured by the parallel-owned lane), all PASS
+  node-exact, FAIL 0. Closeout queue: 22637(1) > 6040(6) > 11641(13)
+  > 25835(19) > 34912(47) > 5160(50) > 23966(51). Kit published as
+  research/experiments/n11-coverage-census-11490-closeout-20261208/
+  (aa6fd033, 14 files, fetch-back 14/14 git blob sha1 exact,
+  determinism re-run all 5 outputs byte-identical).
+- Gather incident (honest record): first gather invocation died in
+  a remote-command infrastructure failure after 6 dirs (resumable
+  script, writes persisted); the resumed invocation hit the 290s
+  wall limit at 22/29 dirs, which reset the sandbox and killed BOTH
+  lane drivers (6040 mid r1774 third pair, 34912 mid r1348 third
+  pair). Both relaunched 04:01:28Z resume-safe (SKIP guards
+  confirmed, partial passes restart from scratch by design, no
+  measurement loss). Final 7 dirs gathered under a timeout-140
+  wrapper with no further reset. Lesson: long knowledge-mount
+  passes must run under an explicit inner 'timeout' so the outer
+  bash call returns before the environment reset kills drivers.
+- Lane state at 04:05Z: 6040 driver alive (r1774 WIN(1) gate
+  @16,696,491 30M resolved before the reset; third pair re-running),
+  34912 driver alive (r1348 gate WIN(1) @10,087,660 before the
+  reset; third pair re-running). 11x11 UNKNOWN; verdicts NOT
+  consumed.
