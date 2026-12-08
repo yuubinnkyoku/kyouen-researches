@@ -72,7 +72,7 @@ T24_277 は yielded 20,111 / processed 10,066 が正しい。
    半減させる (2026-12-08 実測) ので、完走可能なターゲット 1 本に
    集中する方が効率的**。state は走行中も上書きされるため、push 前に
    ローカルの最新を使うこと。T26_278 は 1 arrangement が重い
-   (~80-160s) のので chunk 実行向き。)
+   (~80-160s) ので chunk 実行向き。)
 3. 解が FLUSH_FILE に追記されたら直ちに witness_check.py
    (catalog-free Fraction) で検証し、解の存在自体が結果
    (例: T=28 witness → K_circ(2,7,9)=28)。
