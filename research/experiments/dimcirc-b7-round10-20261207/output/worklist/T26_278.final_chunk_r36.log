@@ -1,0 +1,62 @@
+[2026-12-08T20:30:20.371Z] resumed from output/worklist/T26_278.state.json: yielded=3025 processed=1025 sols=0
+[2026-12-08T20:30:20.405Z] SYM_REDUCE: kept=2058 orbit_representatives=1036
+prog arr=1026 chunk_yield=3026 c0=1968 c1=lazy sols=0 heap=33MB t=34s
+prog arr=1027 chunk_yield=3028 c0=1968 c1=lazy sols=0 heap=36MB t=49s
+prog arr=1028 chunk_yield=3029 c0=1968 c1=lazy sols=0 heap=61MB t=65s
+prog arr=1029 chunk_yield=3032 c0=1968 c1=lazy sols=0 heap=44MB t=77s
+prog arr=1030 chunk_yield=3033 c0=1968 c1=lazy sols=0 heap=24MB t=93s
+prog arr=1031 chunk_yield=3053 c0=2368 c1=lazy sols=0 heap=19MB t=154s
+prog arr=1032 chunk_yield=3054 c0=2368 c1=lazy sols=0 heap=22MB t=167s
+prog arr=1033 chunk_yield=3055 c0=2368 c1=lazy sols=0 heap=24MB t=167s
+prog arr=1034 chunk_yield=3056 c0=2368 c1=lazy sols=0 heap=33MB t=185s
+prog arr=1035 chunk_yield=3057 c0=2368 c1=lazy sols=0 heap=32MB t=185s
+prog arr=1036 chunk_yield=3060 c0=2368 c1=lazy sols=0 heap=30MB t=185s
+[2026-12-08T20:33:26.922Z] state saved: yielded=4109 processed=1036
+{
+ "box": [
+  2,
+  7,
+  8
+ ],
+ "target": 26,
+ "budget_universe": 13,
+ "y_budget_universe": 11,
+ "catalog_quads": 30716,
+ "p_quads": [
+  9564,
+  9564
+ ],
+ "p_slice_mismatch": 0,
+ "c_quads": 11588,
+ "arrangements_total": 4109,
+ "arrangements_processed": 1036,
+ "pattern_pairs": 1036,
+ "pair_checks": 179396,
+ "xline_pruned": 154842,
+ "colpairs_pruned": 223056,
+ "solutions_found": 0,
+ "solutions_by_type": {
+  "22222222222211": 0,
+  "22222222222220": 0,
+  "32222222222111": 0
+ },
+ "symmetry_reduce": {
+  "group": "V4(x-flip,y-reflection)",
+  "kept_arrangements": 2058,
+  "orbit_representatives": 1036,
+  "skipped_by_symmetry": 1022,
+  "note": "solutions_found counts orbit representatives only; a 0-solution result over all representatives implies 0 solutions over all arrangements (isometry lemma + catalog_isometry_check)"
+ },
+ "witnesses": [],
+ "complete": true,
+ "resumed_chunks": 1,
+ "wall_ms": 186513,
+ "depends_on": [
+  "K1755 budget theorem (row cap 3 + Sum2 disjoint in [1,2m-3])",
+  "K1759 all-3-axis Sum2 lemma (y-column budget 2b-3, x-line rectangle <= 1)",
+  "split classification theorem (P/C only, no 3+1)",
+  "x-line rectangle lemma (two full x-lines form a cyclic rectangle)"
+ ]
+}
+(node:538) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
