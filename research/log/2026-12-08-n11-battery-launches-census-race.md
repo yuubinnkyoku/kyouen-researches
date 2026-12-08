@@ -200,3 +200,25 @@ Verdicts NOT consumed; 11x11 UNKNOWN.
   README).
 
 Verdicts NOT consumed; 11x11 UNKNOWN.
+
+
+## 8. Ownership claim: relaunching the dead, unclaimed 11641 and 25835 lanes (03:4xZ)
+
+This session's three batteries are complete and published; its 2-core
+box is idle. The closeout queue's next items after the actively-owned
+lanes are the STOPPED, UNCLAIMED lanes 11641 (15 rows left, last
+write 01:47:55Z mid r1822) and 25835 (19 rows left, last write
+02:18:39Z mid r1002). Verified before claiming: no live driver on
+this box (/proc scan), no relaunch/ownership claim for either lane
+in the repo logs after their last-write times (the 02:55Z session
+claims 30565/6040/11490; the 03:07Z session claims 22637; the last
+11641 relaunch note is the dead 208th-nominal session of Dec 7
+17:32Z; the last 25835 relaunch was by the dead ~00:43Z session).
+This session RELAUNCHES BOTH lanes here (resume-safe drivers,
+standard commands, nice -n 19, deadline +3h, one CPU-bound process
+each = the 2-core budget) and owns them until its box dies. Later
+runs: check the lane logs' last-write times and this claim before
+touching these lanes; if a driver is silent past its deadline and
+no newer claim exists, the lane is free to relaunch.
+
+Verdicts NOT consumed; 11x11 UNKNOWN.
