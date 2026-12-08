@@ -118,3 +118,46 @@ Machine-checked at preparation (all by this session):
 Epistemic state unchanged: standard 11x11 empty board UNKNOWN; all
 rows adoption-pending scratch; verdicts NOT consumed; WIN/LOSS
 adjudication chain-owner only.
+
+## Addendum 3 (10:25Z): class-4725 lane STAGED (PREPARED, NOT STARTED)
+
+This session also staged the next-next frontier segment as
+`_n11-175th-class4725-lane/` (rows 2332-2387, 56 rows, FULL CLASS in
+one lane; closeout-queue rank 22 in the 0600Z census, class-planner
+row 4725 = 56 rows / 1 measured / 55 remaining / first_row 2332 /
+last_row 2387). A completed lane closes class 4725 outright.
+
+Machine-checked at preparation (all by this session):
+
+- All four sha256 pins cmp-verified byte-identical against the 4137
+  lane copies (same pinned values as the claim above).
+- Boundary: row 2331 = class 4137, row 2388 = class 5596; class 4725
+  spans exactly rows 2332-2387.
+- Dupkey (awk + independent python string-keyed dict, both agree):
+  intra 0; **backward r2377 = r363** (class 5830, s5_index 178520,
+  key 4035788216094162944:0, legal 89; row 363 ledger-measured WIN(1)
+  via r544end.cache, verdict-cache source with NO published
+  lane-battery node pin; lane's fresh r2377 measurement is the first
+  full battery measurement of this key, agreement expected, conflict
+  must be flagged at assembly); **forward r2380 = r7038** (partner
+  unmeasured, no pin obligation yet, r1717 mechanism).
+- Observation recorded for the ledger: class 5830 is
+  verdict-cache-dense — both frontier backward dups found by this
+  session (r2317=r350 and r2377=r363) point INTO class 5830 rows
+  measured via r544end.cache. No action needed here.
+- facts-vs-input 56/56 exact; independent worklist-vs-facts
+  re-derivation 56/56 exact, serving_class uniform {4725}; legal
+  range 82..103; 41 rows with hi=0 keys (normal, precedents).
+- Scripts adapted by ordered string replacement from the 4137 lane
+  (bash -n OK, py-compile OK, stale-token sweep clean); the driver
+  INHERITS the three r1508-lesson guards implemented at 4137 prep;
+  assembler dry-run on the empty lane: 56 pending, BAD=0; dry-run
+  artifacts removed, output/ pristine (0 files).
+- Launch is a future session's call per the claim protocol; this
+  session's box keeps 1 CPU-bound driver (6203, healthy at addendum
+  time: r2221-r2223 measured LOSS(2) two-impl node-exact, r2224 gate
+  in progress, pace ~1.5-2 min/row).
+
+Epistemic state unchanged: standard 11x11 empty board UNKNOWN; all
+rows adoption-pending scratch; verdicts NOT consumed; WIN/LOSS
+adjudication chain-owner only.
