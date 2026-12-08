@@ -1,0 +1,62 @@
+#!/usr/bin/env bash
+# Gather every lane-era raw done marker (rNNN.done / rNNN.third.done)
+# into one sequential snapshot file, in batches small enough to survive
+# a slow knowledge mount (see README "Incidents": a single mount-wide
+# pass twice hit the execution-environment timeout; the per-directory
+# batching below is the fix - ~0.2s per file open on a busy mount).
+#
+# Usage: from the kit root.  Output: input/raw-done-snapshot.txt
+# (line format: "### DIR <lane>/output" headers, then for each file a
+# "==> <filename> <==" header line followed by its content lines, as
+# produced by `tail -n +1`).  Re-running skips directories already
+# recorded in input/.gather-progress.txt, so an interrupted gather can
+# be resumed by re-invoking this script.
+
+set -u
+ROOT=/home/user/knowledge/kyouen-research
+HERE="$(cd "$(dirname "$0")/.." && pwd)"
+SNAP="$HERE/input/raw-done-snapshot.txt"
+PROG="$HERE/input/.gather-progress.txt"
+touch "$SNAP" "$PROG"
+
+DIRS="
+_n11-120th-lane/output
+_n11-143rd-gate-lane/output
+_n11-150th-class31600-lane/output
+_n11-153rd-class10968-lane/output
+_n11-153rd-class16901-lane/output
+_n11-153rd-class19749-lane/output
+_n11-154th-class23482-lane/output
+_n11-156th-class25835-lane/output
+_n11-160th-class30565-lane/output
+_n11-161st-class5690-lane/output
+_n11-162nd-class34263-lane/output
+_n11-163rd-class34948-lane/output
+_n11-164th-class12857-lane/output
+_n11-165th-class8956-lane/output
+_n11-166th-class34912-lane/output
+_n11-167th-class5160-lane/output
+_n11-168th-class11490-lane/output
+_n11-172nd-class5535-lane/output
+_n11-173rd-class6040-lane/output
+_n11-174th-class11641-lane/output
+_n11-199th-class14295-lane/output
+_n11-205th-class14338-lane/output
+_n11-208th-class16686-lane/output
+_n11-209th-class16513-lane/output
+_n11-210th-class22637-lane/output
+_n11-212th-class23960-lane/output
+_n11-211th-r1690-indef100m-battery/output
+_n11-188th-r1254-indef100m-battery/output
+_n11-189th-r818r847-indef100m-battery/output
+"
+
+for d in $DIRS; do
+  grep -q "$d" "$PROG" && continue
+  if ls "$ROOT/$d"/r*.done >/dev/null 2>&1; then
+    echo "### DIR $d" >> "$SNAP"
+    (cd "$ROOT/$d" && tail -n +1 r*.done) >> "$SNAP" 2>/dev/null
+  fi
+  echo "$d" >> "$PROG"
+done
+wc -l "$SNAP"
