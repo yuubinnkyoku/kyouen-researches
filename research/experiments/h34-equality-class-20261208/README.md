@@ -69,11 +69,11 @@ python -m unittest test_equality_class -v   # 15 tests, 約 52 秒
 
 ### 転送定理と `H(3,4)` の非自己双対性
 
-**定理。** 一般化四角形 `G` がその双対 `G^D` に同型（自己双対）なら、
+**定理（`K1871`）。** 一般化四角形 `G` がその双対 `G^D` に同型（自己双対）なら、
 極大 cap のサイズ・個数のスペクトルと極大 partial spread のそれは一致する。
 絶対極性はこの特別な場合である。
 
-**系。** スペクトルが一致しなければ自己双対でない。
+**系（`K1871`）。** スペクトルが一致しなければ自己双対でない。
 `H(3,4)` は点側 `{5,7,9}`、直線側 `{5,6}` で一致しないので、
 **双対も絶対極性も持たない**。
 
@@ -110,9 +110,9 @@ census だけを用いる（群の分類に依存しない）。主張自体は 
 
 ```
 e8f1631c4f197bd1fa3d8ce3bfb92f2a96b6e99c2bc8bf1c0d62c25a414c2fcf  unitary.py
-7c39b7bde96d33a239efeee95310b190774f5b0fa6245f862506dc46f4774115  run.py
-4e856dbba2ce5cbf0f29bc5084367291e8044ddd69fb111e1bab04229e0e912b  test_equality_class.py
-7ca5e9528098e832970ccaeda696409def8d50b32f64d487ac1ae69ff5983c54  output/h34-orbit.json
+a4732f94d2cc6f99813a14df5c1bbe7e8cbee864312537ed9275efceb1523fac  run.py
+066cad39f2ee5a28fd04ea16f9dae2ee7fbf8364ec940cf17da317aae3688c60  test_equality_class.py
+bc33994775c154c0c4028fe89b91ddd4fca4cf90771459d81bcccf5cbfab3f9a  output/h34-orbit.json
 ```
 
 依存は round 56 の `../h34-saturation-20261208/{gfext,herm,sat}.py`（そちらの

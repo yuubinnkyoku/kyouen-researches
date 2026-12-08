@@ -84,7 +84,7 @@ class SpectrumTests(unittest.TestCase):
         self.assertEqual(ref["line_side"]["counts"], {str(k): v for k, v in got.items()})
 
     def test_supports_differ(self):
-        """The transfer theorem of K1868: unequal supports kill duality/polarity."""
+        """The transfer theorem of K1871: unequal supports kill duality/polarity."""
         self.assertNotEqual(sorted(STATE["pspec"]), sorted(STATE["lspec"]))
 
     def test_doily_control_agrees_on_both_sides(self):
