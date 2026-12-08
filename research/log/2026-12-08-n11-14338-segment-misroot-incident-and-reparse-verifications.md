@@ -110,14 +110,67 @@ READMEs; no duplicate drivers (SKIP guards confirmed). Alive and
 progressing at 01:50Z: 23960 at r2090 (gate passes), 22637 at r2023
 (30M escalation pass in flight).
 
-## 6. Next steps
+## 6. Coverage census refresh: class-14338 closeout confirmed (kit published)
 
-- Monitor both relaunched drivers; on completion perform
+Fresh gather (02:04-02:10Z, 29 dirs, 6,594 lines) + unchanged pinned
+ledger v2 / class-planner scripts; determinism re-run byte-identical;
+kit published as 5 commits (296b8d62..1e645ed9) at
+`research/experiments/n11-coverage-census-14338-closeout-20261208/`
+(13 files, MANIFEST-pinned; all published blobs verified
+byte-identical to the local kit after push).
+
+- **class 14338: 55/55 rows measured, remaining_keys 0, row-secured
+  AND key-secured — 28th secured class, second consecutive
+  closeout-queue #1 completion.**
+- raw gate rows 1,156 / third 1,021 / measured rows 1,858 / measured
+  keys 1,684 of 59,962; same-row gate conflicts 0; closed dup groups
+  11 (unchanged; both 14338 groups [1717,1895] and [1732,1893] were
+  already closed at the 00:50Z census; no new closure, free
+  cross-class completions still 0).
+- Fresh closeout queue: 30565 (6 remaining, active) > 6040 (12,
+  active) > 23960 (12, ours, active) > 11641 (15, active) > 25835
+  (21, active) > 22637 (29, ours, active) > 11490 (41) > 34912 (48)
+  > 5160 (50) > 5746/34197 (52) > 14171 (53) > 23966 (53,
+  r2111-r2165, r2153 last free cross-check).
+
+Census incidents (disclosed in the kit README): the first gather
+(01:52-01:57Z) hit the 290s timeout with a mid-directory kill,
+producing a torn write (r1275.done line cut mid-content) and a
+duplicated 164th section; a naive sed repair was attempted before the
+torn-write cause was understood; the snapshot file was then
+accidentally deleted during split preparation. Resolution: clean
+full re-gather (no torn lines, no duplicates), all outputs and the
+determinism check recomputed from the clean snapshot; the discarded
+first gather is not published. Lessons: never repair a torn snapshot
+line in place (re-gather), and keep the original file until the
+publish split is complete.
+
+## 7. class-11490 lane (168th) relaunched
+
+Found dead (last activity 22:40Z Dec 7); relaunched 02:13:12Z
+(setsid, deadline +3h) after pin re-verification (bin
+36542394eb3f7ab0, third 08ea958ff59c3234, worklist 202992f5434aeeaa).
+SKIP guards confirmed (r1463/r1464 skipped); computing r1465 at
+launch. Relaunch note appended to the lane README. Queue position:
+rank 7, 41 remaining keys.
+
+## 8. Independent verification of the 218th kit by a parallel session
+
+A parallel session published
+`research/experiments/n11-class14338-battery-published-raws-reparse-20261208/`
+(b1fedee4): ALL PASS (70/70 MANIFEST pins incl. lane-local input
+identity, 55/55 gate 4/4 node-exact, r1942 30M escalation reproduced,
+third pairs identical, two-impl 55/55, CSV field-exact 55/55, tally
+win=7/loss=48/indef=0; dup groups r1893=r1732 and r1895=r1717 closed
+node-exact vs partner lane raws).
+
+## 9. Next steps
+
+- Monitor the three drivers (23960, 22637, 11490); on completion
   assemble -> consolidate -> kit -> publish (ordinal re-check against
   main before push; 218th is used, next is 219th+).
-- Re-run the coverage census / class-planner: with 14338 closed
-  (55/55) the planner queue-top is expected to change; confirm
-  before staging the next lane.
-- Resume candidates remain 16513 (20/53), 11490 (14/55), 34912
-  (6/54), 5160 (5/55), 14743 (3/55), 15453/16008/23966 (not yet
-  launched). r2153 (23966 lane) is the last free cross-check.
+- Queue-top 30565 (6 remaining) belongs to another session's active
+  lane; do not duplicate.
+- Remaining resume candidates: 16513 (20/53), 34912 (6/54), 5160
+  (5/55), 14743 (3/55), 15453/16008/23966 (not yet launched). r2153
+  (23966 lane) is the last free cross-check.
