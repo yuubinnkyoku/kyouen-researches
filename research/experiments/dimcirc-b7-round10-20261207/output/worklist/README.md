@@ -91,6 +91,12 @@ T24_277 は yielded 20,111 / processed 10,066 が正しい。
    集中する方が効率的**。state は走行中も上書きされるため、push 前に
    ローカルの最新を使うこと。T26_278 は 1 arrangement が重い
    (~80-160s) ので chunk 実行向き。)
+   **driver 起動前の生存判定 (2026-12-08 追加・round14 log 追記6)**:
+   /proc 走査に加えて**対象 state の saved_at が 15 秒以上停滞して
+   いること**を確認してから起動する。並走セッションは同一
+   filesystem・別 sandbox で動くことがあり、**自 sandbox の /proc には
+   並走 sandbox の driver が見えない** (2026-12-08 に T26_278 を誤死亡
+   判定した実例)。saved_at が進んでいれば誰かが稼働中なので起動禁止。
 3. 解が FLUSH_FILE に追記されたら直ちに witness_check.py
    (catalog-free Fraction) で検証し、解の存在自体が結果
    (例: T=28 witness → K_circ(2,7,9)=28)。
@@ -211,3 +217,12 @@ T=28 で witness が見つかれば K=28 (予算等号) で予測は即否定。
    05:22Z に起動 (round12 の state yielded=4 から resume・0 解)。
    完走 0 解なら K_circ(2,7,8) ∈ {24,25}・解ありなら K ∈ {26,27}
    (m=b+1 の deficit が初めてデータで確定するセル)。
+6. **round14 補完 (05:33-05:45Z・別セッション・commit 6cd2da53)**:
+   両 27 点 witness は **B(2,7,9) 内で極大** (extend_any.js step-1・
+   addable_points=0・28 点 witness への拡張ルートは閉鎖・K の確定は
+   T28_279 完走が最短)。**2 解は単一 rhoz 軌道** (witness-02 =
+   rhoz(witness-01)・witness_orbit_2_7_9_27.json・「2 sols」は本質 1 個)。
+   第 2 セッションで witness_check.py を再実行し 17,550 組 0 違反を
+   再現 (独立検証)。下界 26/27 への安価ルート (出版 witness の埋め込み
+   拡張・greedy T2 1M restarts) は完全陰性 (round14 log 追記4・
+   greedy は T1 400k と合わせ計 1.4M restarts で 25 どまり)。
