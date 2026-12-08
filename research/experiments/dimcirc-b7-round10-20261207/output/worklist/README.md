@@ -2024,3 +2024,26 @@ pre-registration の非目標で本レーン所有と明記済み。
 - **成果物**: K1885 更新（addendum 段落）・verify_capk_belowk_band.py
   更新（V5 統合）・verify_capk_belowk_band.json 更新（v5_cells 追加）・
   round33 log 更新（§7）・本 README セクション。
+
+## round34 pre-registration (2026-12-08 16:49Z・BEFORE relaunch: T26_278 takeover (r28 handover・2nd reclaim) owned by this session (r34))
+
+- **T26_278 takeover claim (BEFORE relaunch)**: state saved_at=14:36:50Z から 2 時間以上停滞
+  (yielded=783/1,036 (75.6%)・processed=655・0 解。r28 driver が 14:36Z の env reset 波で死亡・
+  これは r28 経過記録 (arr=629・yielded=757 @14:25Z) より 26 代表元進んだ最終 snapshot)。
+  /proc 走査で node decide_2bm_v5.js なし (生存判定規則 [r22b/r28] 満たす・停滞のみでなく
+  /proc も確認)。最新 main (HEAD 26228205 16:34Z) に 14:36Z 以降の T26_278 claim は存在しない
+  (16:3xZ commits は n11 lane reclaim・dimcirc r33/r33 addendum のみ)。
+  main の state は yielded=610 (12:29Z) で local (783) が上回る → local を採用し今回 main に反映
+  (resume-safe・yielded prefix)。driver は driver278_r22.sh と同一コマンド
+  (v5 SYM_REDUCE=1・RESUME_FILE・SAVE_INTERVAL_MS=15000・FLUSH_FILE・heap 2048MB)。
+- **判断規則 (変更なし・r28 事前登録を継承)**: 完走 0 解なら **K_circ(2,7,8) = 25**
+  (下界 25 [round22b witness] と上界 26 [K1787 命題2] で確定)・転置 [K1858] で
+  **(2,8,7) = 25 も同時決定**。解ありなら K_circ(2,7,8) = 26・(2,8,7) = 26
+  (最初の witness を witness_check.py catalog-free Fraction で検証後出版・driver 停止)。
+- **事前予測 (登録・r28 予測を継承)**: **完走 0 解 (K_circ(2,7,8) = 25)**。
+  根拠: 783/1,036 (75.6%) で 0 解・greedy 累計 1.9M restarts・SA ~76M iters の
+  T=26 陰性 [round22b]・25 点 witness の B(2,7,8) 内極大性。
+- **非目標**: n11 レーン・n6q8 band5 (並走)・b=7 m=14..17 (r30 handover)・
+  laneC/laneD (r30 addendum 2/3)・(2,5,13) (r17-2513)・N(m) DP (並走)。
+- エピステミック規約: 11×11 空盤・19 roots は全時点 UNKNOWN・verdict 不消費・
+  check.py/build.py 未実行 (sandbox に repo checkout なし・慣例開示)。
