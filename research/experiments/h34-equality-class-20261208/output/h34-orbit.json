@@ -1,0 +1,228 @@
+{
+  "board": {
+    "lines": 27,
+    "points": 45,
+    "projective_semilinear": 51840,
+    "q": 2
+  },
+  "doily_control": {
+    "line_counts": {
+      "3": 20,
+      "5": 6
+    },
+    "line_support": [
+      3,
+      5
+    ],
+    "note": "GQ(2,2) is self-dual and admits an absolute polarity, so K1864 and K1868 both force the two support sets to agree",
+    "point_counts": {
+      "3": 20,
+      "5": 6
+    },
+    "point_support": [
+      3,
+      5
+    ],
+    "spectra_agree": true
+  },
+  "floor_class": {
+    "coplanar_4_subsets_hist": {
+      "0": 216
+    },
+    "count": 216,
+    "distinct_secant_third_points_hist": {
+      "10": 216
+    },
+    "profile_histogram": {
+      "{\"1\": 30, \"3\": 10}": 216
+    },
+    "span_rank_hist": {
+      "4": 216
+    },
+    "third_point_sees_complement": [
+      2160,
+      2160
+    ]
+  },
+  "group": {
+    "PU_action_faithful": true,
+    "all_elements_preserve_incidence": true,
+    "frobenius_in_PU": false,
+    "line_action_faithful": true,
+    "ordered_unitary_matrices": 77760,
+    "projective_semilinear": 51840,
+    "projective_unitary": 25920
+  },
+  "middle_class": {
+    "coplanar_4_subsets_hist": {
+      "3": 4320
+    },
+    "count": 4320,
+    "span_rank_hist": {
+      "4": 4320
+    }
+  },
+  "ovoids": {
+    "count": 200,
+    "orbit_sizes": [
+      160,
+      40
+    ],
+    "plane": 40,
+    "spanning": 160
+  },
+  "strata": {
+    "line": {
+      "5": {
+        "all_blocks_are_orbits": true,
+        "blocks_under_subgroup": 1,
+        "count": 216,
+        "orbit_sizes": [
+          216
+        ],
+        "orbits": [
+          {
+            "is_single_orbit": true,
+            "orbit_stabiliser": 216,
+            "size": 216,
+            "stab": 240
+          }
+        ],
+        "stabiliser_orders": [
+          240
+        ]
+      },
+      "6": {
+        "all_blocks_are_orbits": true,
+        "blocks_under_subgroup": 1,
+        "count": 72,
+        "orbit_sizes": [
+          72
+        ],
+        "orbits": [
+          {
+            "is_single_orbit": true,
+            "orbit_stabiliser": 72,
+            "size": 72,
+            "stab": 720
+          }
+        ],
+        "stabiliser_orders": [
+          720
+        ]
+      }
+    },
+    "point": {
+      "5": {
+        "all_blocks_are_orbits": true,
+        "blocks_under_subgroup": 1,
+        "count": 216,
+        "orbit_sizes": [
+          216
+        ],
+        "orbits": [
+          {
+            "is_single_orbit": true,
+            "orbit_stabiliser": 216,
+            "size": 216,
+            "stab": 240
+          }
+        ],
+        "stabiliser_orders": [
+          240
+        ]
+      },
+      "7": {
+        "all_blocks_are_orbits": true,
+        "blocks_under_subgroup": 1,
+        "count": 4320,
+        "orbit_sizes": [
+          4320
+        ],
+        "orbits": [
+          {
+            "is_single_orbit": true,
+            "orbit_stabiliser": 4320,
+            "size": 4320,
+            "stab": 12
+          }
+        ],
+        "stabiliser_orders": [
+          12
+        ]
+      },
+      "9": {
+        "all_blocks_are_orbits": true,
+        "blocks_under_subgroup": 2,
+        "count": 200,
+        "orbit_sizes": [
+          160,
+          40
+        ],
+        "orbits": [
+          {
+            "is_single_orbit": true,
+            "orbit_stabiliser": 160,
+            "size": 160,
+            "stab": 324
+          },
+          {
+            "is_single_orbit": true,
+            "orbit_stabiliser": 40,
+            "size": 40,
+            "stab": 1296
+          }
+        ],
+        "stabiliser_orders": [
+          324,
+          1296
+        ]
+      }
+    }
+  },
+  "transfer_test": {
+    "line_support": [
+      5,
+      6
+    ],
+    "point_support": [
+      5,
+      7,
+      9
+    ],
+    "supports_agree": false,
+    "verdict": "H(3,4) has unequal point and line spectra, so by K1868 it admits neither a duality nor an absolute polarity"
+  },
+  "two_216": {
+    "line_side": {
+      "count": 216,
+      "orbits_on_lines": [
+        10,
+        10,
+        5,
+        2
+      ],
+      "orbits_on_points": [
+        20,
+        15,
+        10
+      ],
+      "stab": 240
+    },
+    "point_side": {
+      "count": 216,
+      "orbits_on_lines": [
+        15,
+        12
+      ],
+      "orbits_on_points": [
+        30,
+        10,
+        5
+      ],
+      "stab": 240
+    },
+    "stabilisers_conjugate": false,
+    "test": "conjugation preserves the orbit multisets on the 45 points and on the 27 lines, so a mismatch proves the stabilisers are not conjugate"
+  }
+}
