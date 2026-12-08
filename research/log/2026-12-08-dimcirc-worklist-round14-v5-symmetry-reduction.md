@@ -178,3 +178,94 @@ T28_279 の手集計アーティファクトと rows が完全一致すること
   c0=12 の "2322222 系" (3 が slice 0 の行 1・1 が slice 1 側) は
   c0list 生成が 200-400s/代表元と重い (出力 12 config までの
   枝刈り DFS が広い: 3 行 C(9,3)=84 × 2 行 C(9,2)=36 の 6 重積)。18/47 完了時点で 0 解。
+
+## 追記 4 (2026-12-08 05:33Z): K_circ(2,7,9) ≥ 26/27 の安価ルートは完全陰性
+
+事前予測「K=27」の検証に必要な下界サイド (T=27 witness) への
+安価な到達ルートを 3 つ完全に検査した (すべて有限完全探索・
+ヒューリスティックは greedy のみ):
+
+1. **(2,6,9) 25 点 decide witness [K1786] の埋め込み + k 点追加**:
+   B(2,6,9) ⊂ B(2,7,9) (id = x+2(y+b*z) を y,z 保存で写像)。
+   結果: **addable_points = 0 (極大)**。k=1,2 はもちろん全 k≥1 の
+   拡張が完全陰性 (extend_any.js の step-1 により自明)。
+   埋め込み自体は safe (safeFull 検証済み) で K ≥ 25 の独立下界。
+2. **(2,6,8) 23 点 decide witness [K1786] の埋め込み + k 点追加**:
+   同様に **addable_points = 0 (極大)**・全 k≥1 陰性。
+   - 構造観察: 出版 decide witness は sub-box で K+1 不能により
+     極大だが、**super-box (2,7,9) 内でも極大** (126 点中 103 点の
+     すべてが禁止 quad の第3点として衝突)。round10 の greedy
+     極大性補題とは別メカニズムの強い飽和。
+3. **greedy T2 1M restarts (seed 20261208・warm start は出版
+   greedy_2_7_9_27.json の 25 点・iterated seed bias)**:
+   **best = 25・target 27 未到達** (wall 1,620s・~50% core)。
+   出版 T1 400k restarts (seed 777・best 25) と合わせ
+   **計 1.4M restarts で 25 を超えない**。
+
+**結論**: K_circ(2,7,9) ≥ 26 の witness は greedy 簡単には見つからず・
+出版 witness からの拡張も閉じている。下界 26/27 を確定する残ルートは
+**T=27 decide (v5・5,346 代表元・838 キー) の early-stop witness 探索**
+のみ (長期レーン級)。T28_279 完走 (≤27) との組み合わせで
+K ∈ {25,26,27} から順に絞る。greedy 陰性は K≤25 の証拠ではない
+(ヒューリスティックの失敗は上界を与えない)。
+
+成果物: `output/worklist/extend_2_7_9_from_2_6_9_report.json`・
+`extend_2_7_9_from_2_6_8_report.json`・`base_2_7_9_from_2_6_9_25.json`・
+`base_2_7_9_from_2_6_8_23.json`・`warm_2_7_9_25.json`・
+`greedy_2_7_9_T27_t2.json` (scripts extend_any.js・greedy_2bm_T2.js は
+round10 で出版済み・同一実装を使用)。
+
+## 追記 5 (2026-12-08 05:40Z): round15 の T=27 witness 発見を受けた下界確定と補完分析
+
+並走 round15 セッション (同一 sandbox・別会話) が追記 4 の直後に精度化
+ステップ 2 を実行し、下界が確定した。本追記はその補完分析と運用記録。
+
+1. **round15 の成果 (commit 57e89eaa・詳細は worklist README round15 節)**:
+   T27_279w (v5 SYM_REDUCE・5,346 代表元・838 distinct キー) を 04:56Z に
+   起動し、**arrangement 1 (type 22222222222221) で 2 witness を発見**
+   (05:18Z・pair_checks 827,464)。ともに 27 点・catalog-free Fraction
+   検査で C(27,4)=17,550 組 0 違反。**K_circ(2,7,9) ≥ 27**・
+   区間は **{27, 28}** に縮小。追記 4 「下界 26/27 の残ルートは T=27
+   decide の early-stop witness 探索のみ」の予測どおり、witness は
+   greedy でも埋め込みでもなく decide レーンから発見された
+   (greedy 1.4M restarts が 25 どまりだったことと整合)。
+2. **本セッションの補完分析 3 点 (すべて機械検証・成果物付き)**:
+   a. **両 27 点 witness は B(2,7,9) 内で極大** (extend_any.js step-1・
+      addable_points=0・よって全 k≥1 拡張が完全陰性)。
+      28 点 witness への拡張ルートも閉じ、K の確定は T28_279 完走が
+      最短ルート。K=27 なら 27 点安全集合はすべて自動的に極大なので
+      整合 (極大性は K=27 の証拠ではない・K=28 を否定しない)。
+      追記 4 の構造観察 (decide witness は super-box でも極大) の
+      T=27 側での追認にもなった。
+   b. **arrangement 1 の 2 解は単一 rhoz 軌道**: witness-02 =
+      rhoz(witness-01) ((x,y,z)→(x,y,8−z)・id = x+2(y+7z)・
+      w01∩w02 = 4 点)。rhoz は (2,7,9) カタログ不変
+      (catalog_isometry_check) かつ各 arrangement を点ごとに保つ
+      (slice は (x,y) 添字の z 直線・slice サイズは rhoz で不変) ので、
+      解は arrangement 内で rhoz 対をなす。「2 sols」は実質 1 個の
+      本質的 witness。v6 分析 (rhoz は pair 位相のみに作用) と整合。
+   c. **独立再検証 (第 2 セッション)**: witness_check.py
+      (catalog-free Fraction・JS 非依存) を再実行し、両 witness
+      17,550 組 0 違反を再現 (round15 の wcheck_2_7_9_27.json と一致)。
+3. **T28_279 進捗**: 21/47 代表元完了・0 解 (arr 19-21 は c0=12 の
+   重い代表元で 575-787s/本・1 core)。残り 26 代表元・完走まで複数
+   セッション規模。0 解完走なら **K_circ(2,7,9) = 27 確定**
+   (事前予測「K=27 = 予算 28 − 1」的中・下界は既に確定済み)。
+   28 点 witness が見つかれば K=28 (予算等号・予測否定)。
+4. **T26_278 driver 死亡**: round15 が 05:22Z に起動した driver は
+   ~05:32Z までに死亡 (原因未特定・state は yielded=8/1,036・0 解で
+   安全保存済み)。本セッションでは再起動しない (1 core 集中規則・
+   T28_279 を優先)。次回実行での resume 判断に委ねる。
+5. **運用記録**: round15 の 04:54Z driver と本セッションの 05:00:02Z
+   driver が 05:00-05:26Z に二重稼働し、arrangement 18-20 をそれぞれ
+   独立に処理した (両者とも 0 解・意味論的無害・CPU 浪費。state は
+   最終書込み勝ちで現在も単調)。現存 driver は本セッション起動の
+   1 本のみ (cmdline の FLUSH_FILE で識別・round15 の launch279 には
+   FLUSH_FILE がない)。**毎時並走の同一 sandbox では driver 起動前に
+   /proc 走査で既存 driver を確認すべき** (教訓・README 再開手順に
+   汎化可能)。
+
+成果物 (追記 4 の 6 ファイルに加え):
+`output/worklist/extend_2_7_9_from_27w01_report.json`・
+`extend_2_7_9_from_27w02_report.json` (極大性・完全 step-1 検査)・
+`witness_orbit_2_7_9_27.json` (rhoz 軌道の機械検証レコード)。

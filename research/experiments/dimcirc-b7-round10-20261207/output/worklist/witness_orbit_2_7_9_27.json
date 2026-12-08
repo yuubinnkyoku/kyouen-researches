@@ -1,0 +1,16 @@
+{
+ "claim": "T=27 arrangement-1 solutions form a single z-reflection (rhoz) orbit: witness-02 = rhoz(witness-01)",
+ "box": [
+  2,
+  7,
+  9
+ ],
+ "group_element": "rhoz: (x,y,z) -> (x,y,m-1-z), id = x+2*(y+b*z)",
+ "w01_size": 27,
+ "w02_size": 27,
+ "rhoz_w01_equals_w02": true,
+ "intersection_size": 4,
+ "catalog_invariance": "isometry_check_2_7_9.json (rhoz invariant, 0 missing 0 extra)",
+ "note": "rhoz preserves every arrangement pointwise (slices are z-lines indexed by (x,y)), so solutions pair up under rhoz within an arrangement; 2 sols = 1 essential witness. Consistent with round14 v6 analysis: rhoz acts on the pair phase, not the generation phase.",
+ "verified_by": "independent 2nd-session re-run: witness_check.py catalog-free Fraction, 17550 quads each, 0 violations (wcheck_2_7_9_27.json reproduces)"
+}
