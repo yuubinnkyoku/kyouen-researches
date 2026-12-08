@@ -1116,3 +1116,39 @@ pre-registration の非目標で本レーン所有と明記済み。
 - **非目標**: b=8 列 m=8..12 (r25)・(2,6,18..20) (r23)・(2,5,13) (r17-2513)・
   (2,7,8) (r22+T26_278)・b=7 m=10..13 (r24b)・n11 レーン・N(m) DP
   (並走)。
+
+## round27 pre-registration (2026-12-08 12:5xZ・BEFORE launch: b=7 budget-target re-hunt with any2 (tool-gap follow-up) + (2,6,10) T=26・r27 session owns)
+
+- **動機 (round25 tool-gap 発見の系)**: r24b の b=7 予算ターゲット SA 陰性
+  ((2,7,10) T=29・(2,7,11) T=30・(2,7,12) T=31・(2,7,13) T=32) と
+  (2,6,10) T=26 陰性は**すべて anneal_2bm_gen.js ({2,3}-行制限版)** による
+  (sa_negative_round24_addendum.json: tool = "published r23 version, unmodified")。
+  round25 は同ツールの {2,3}-行制限が実際の witness を落とすことを
+  (2,8,12) T=32 で実証した (gen 3 seed 1.2M iters 不発 vs any2 seed 777
+  1.05M iters 25.3s で発見・発見 witness は 1-行 3 本を含むプロファイル
+  (3,10,3))。**b=7 予算セルの陰性はツールギャップのアーティファクトの
+  可能性が残る**ため、1-行を含む 0..3 パターン空間 + move E/F の
+  anneal_2bm_any2.js (round26 修正版・空行 rowMask バグ修正済み) で再探索する。
+- **対象 (r27 セッション所有・r24b の完了済み結果 (12:1xZ 出版) の上の追試)**:
+  - (2,6,10) T=26 (セル {25,26}・cap m+16=26 [K1755])
+  - (2,7,10) T=29 (セル {28,29}・cap m+19=29)
+  - (2,7,11) T=30 (セル {29,30}・cap 30)
+  - (2,7,12) T=31 (セル {30,31}・cap 31)
+  - (2,7,13) T=32 (セル {31,32}・cap 32)
+  witness 発見ならそのセルは予算等号で即決定 (witness + K1755 cap)。
+  b=7 で 4 セルとも等号なら deficit 帯は m=8,9 に縮小し、修正予想
+  「m≥b+3 予算等号」は b=7 で復活する。
+- **事前予測 (登録・全 run 実行前)**:
+  - 一次予測: **5 ターゲットのうち少なくとも 2 つで any2 が予算 witness を
+    発見** (tool-gap 仮説: r24b 陰性は {2,3}-行制限のアーティファクト)。
+    中でも (2,6,10) T=26 は gen 6 seed で best=1 (最接近)・埋め込み極大は
+    greedy witness 由来で any2 空間の外の 1-行プロファイルを排除しない。
+  - 対抗予測: 本物の deficit 帯 (b=7 T=29..32 が any2 多 seed でも不発なら
+    「b=7 m=10..13 は予算−1帯」仮説が強化される・非証明)。
+- **手法**: anneal_2bm_any2.js・各ターゲット seed
+  12345/777/31337/121212/424242/999983 の 6 seed × 2M iters
+  (不発なら追加 seed)。FLUSH_FILE witness は三重検査
+  (witness_check.py catalog-free Fraction・カタログ交差 0・構造検査
+  (行サイズ 0..3・Sum2 disjoint ≤ 2m−3))。
+- **非目標**: b=8 m=8..12 (r25)・b=9 m=8..12 (r26)・(2,6,18..20) (r23)・
+  (2,5,13) (r17-2513)・(2,7,8) (r22+T26_278)・n11 レーン・N(m) DP (並走)。
