@@ -32,6 +32,7 @@ T24_277 は yielded 20,111 / processed 10,066 が正しい。
 | (2,5,10) | 23 | 690 (yielded 1,380) | **決定済み: 解あり → K_circ(2,5,10)=23 (2026-12-08 round13・K1840)** census (全解計数) は state で続行中 |
 | (2,5,11) | 24 | 740 kept → 378 代表元 (v5) | **決定済み: witness ルート → K_circ(2,5,11)=24 (2026-12-08 round16・K1843)**。decide 完走は不要 (census は未実施・arrangement 1 の c1 列挙が既定ヒープで OOM 2回・round13/16 記録) |
 | (2,5,12) | 25 | (witness ルート・decide 未実施) | **決定済み: witness ルート → K_circ(2,5,12)=25 (2026-12-08 round16・K1844)**。24点プール 301件の 5/301 が1点拡張可能 (addable は新 z=11 層) |
+| (2,5,13) | 26 | 290 kept → 152 代表元 (v5) | **r17 セッション所有 (07:00Z 主張 commit 55d23c3d・driver 稼働中)**。カタログ独立検証済み (cat_check_2_5_13.json・C(130,4)=11,358,880・禁止 42,812・双方向差分 0・sets_equal)。事前予測登録: K=26 (予算等号)・対抗予想 (round17・b=6 類推) は K=25 (予算−1) |
 
 ## 完走記録
 
@@ -67,6 +68,14 @@ T24_277 は yielded 20,111 / processed 10,066 が正しい。
 
 ## 現在のキュー
 
+- **T26_2513 (r17 セッション所有・07:00Z 主張)**: (2,5,13) T=26 完全決定。
+  実探索分母は v5 SYM_REDUCE で **152 代表元** (kept 290・orbit 152・fixed 14・
+  pair 138・orbits_2_5_13_T26.json)。事前予測 (07:00Z・結果判明前):
+  **K_circ(2,5,13)=26** (予算等号・修正予想 m≥b+3 の b=5 6点目)。
+  round17 の対抗予想 (b=6 の予算−1帯との類推) は K=25。decide が裁定。
+  driver (launch2513_r17.sh・NODE_OPTIONS=--max-old-space-size=2048):
+  arrangement 1 が重い (07:50Z 時点 ~50 分・state 未保存・RSS ~290MB・
+  cgroup 1GB 内・OOM なし)。(2,5,11) OOM 教訓のヒープ増加は適用済み。
 - **T28_279 (首位・v5 移行済み)**: (2,7,9) T=28 完全決定。実探索分母は
   v5 SYM_REDUCE で **47 代表元** (v4 では 92 kept・yielded 分母 183)。
   2026-12-08 04:24Z 時点で 8 代表元完了・0 解 (先頭 8 yield はすべて
@@ -130,6 +139,10 @@ T24_277 は yielded 20,111 / processed 10,066 が正しい。
 - T28_279 完走 report の solutions_found==0 なら
   **K_circ(2,7,9) ≤ 27** (b=7 例外帯上界 24/26/27 が確定)。
   solutions>0 なら **K_circ(2,7,9)=28** (予算等号)。
+- T26_2513 完走 report の solutions_found==0 なら
+  **K_circ(2,5,13)=25** (b=5 で m≥b+3 予算等号の最初の反例・round17 の
+  b=6 類推予想が的中・07:00Z 事前予測は否定)。solutions>0 なら
+  **K_circ(2,5,13)=26** (予算等号・07:00Z 事前予測的中・b=6 類推予想は否定)。
 - T26_278 完走 report の solutions_found==0 なら
   **K_circ(2,7,8) ∈ {24,25}** (例外帯予想 26 の反例)。
   solutions>0 なら **K_circ(2,7,8)=26** (例外帯どおり)。
