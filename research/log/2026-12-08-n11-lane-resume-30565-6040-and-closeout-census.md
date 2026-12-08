@@ -238,3 +238,17 @@ Standard 11x11 remains UNKNOWN; verdicts NOT consumed.
 - Standard 11x11 empty board: **UNKNOWN**. 19 roots, two-stone root
   {60,27}, third move {100,108}, S2 and every closure class
   UNKNOWN. No verdict consumed anywhere in this session.
+
+## 10. Claim: r1764 100M battery (class-6040 gate-indef-30m row) — this session
+
+The 6040 closeout (section 9) leaves exactly one open measurement
+question: r1764 (key 1155314059088756736:128, legal 96), gate 4/4
+node-exact INDET at 30M and third A/B INDET at 30M - the same
+gate-indef-30m class resolved by the r2023/r1816 100M batteries
+(parallel session). No session has claimed an r1764 battery (latest
+main checked). THIS SESSION CLAIMS the r1764 exploratory 100M
+battery (gate 4 fresh-cold passes @100M node-exact, then third A/B
+pair @100M node-identical; 4/4 INDET at 100M -> recorded
+indef-100m, no further escalation; resume-safe replay_done/skip
+guards; verdicts NOT consumed) and launches it now. Other sessions
+should not start an r1764 battery.
