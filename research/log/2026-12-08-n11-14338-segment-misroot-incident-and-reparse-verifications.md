@@ -164,13 +164,66 @@ third pairs identical, two-impl 55/55, CSV field-exact 55/55, tally
 win=7/loss=48/indef=0; dup groups r1893=r1732 and r1895=r1717 closed
 node-exact vs partner lane raws).
 
-## 9. Next steps
+## 9. class-23960 segment 2056-2110 CLOSED: 219th host kit (two-session closeout race, disclosed)
 
-- Monitor the three drivers (23960, 22637, 11490); on completion
-  assemble -> consolidate -> kit -> publish (ordinal re-check against
-  main before push; 218th is used, next is 219th+).
-- Queue-top 30565 (6 remaining) belongs to another session's active
-  lane; do not duplicate.
-- Remaining resume candidates: 16513 (20/53), 34912 (6/54), 5160
-  (5/55), 14743 (3/55), 15453/16008/23966 (not yet launched). r2153
-  (23966 lane) is the last free cross-check.
+- LANE23960_DONE 02:39:20Z (final driver generation 02:00:33Z by a
+  parallel session; this session's 01:19Z generation drove r2075-r2092
+  before dying in the ~01:58Z reset). 55/55 rows: **2 WIN [2065,
+  2102], 53 LOSS, 0 INDET**; two_impl 55/55; BAD=0; one 30M
+  escalation r2067 (result=2 @17,754,847 gate / @20,636,567 third).
+- **r2099 = r968 dup closure CONFIRMED node-exact (gate+third)**:
+  r2099 gate 4/4 result=2 @4,978,251, third pair result=2 @5,656,829
+  pair-identical — byte-exact reproduction of the 154th-class23482
+  lane's r968 across hosts and implementations. The ledger closes
+  group [968, 2099] on its next run. r2086=r2047 forward cross-check
+  stays pending the 22637 lane; r2065=r6 and r2107=r73 are first
+  measurements (no anchor).
+- **Closeout race (honest record)**: this session claimed assemble
+  ownership in the lane README at 02:45Z and assembled/consolidated
+  (BAD=0), but a parallel session independently assembled the same
+  lane (identical tally) and began publishing the 219th host kit
+  first (f67abc3e: README + MANIFEST + 28 inputs). Lane-README
+  ownership notes are LOCAL and invisible to parallel sessions —
+  the lesson is that ownership claims must be a repo commit to be
+  effective. This session then completed the kit at the same path
+  (6e51ede6 core, 910715a1 inputs r2083-r2110 + facts, 99ccef6d
+  outputs); the two sessions' inputs were verified byte-identical,
+  and the final published kit verifies 70/70 files byte-identical
+  to the MANIFEST. The two independent assembles agreeing on all 55
+  rows is itself a double-verification of the closeout.
+- Kit path:
+  `research/experiments/n11-class23960-segment-2056-2110-battery-two-hundred-nineteenth-host/`.
+- Lane log caveat (disclosed in the kit README): the log begins at
+  20:46:10Z Dec 7 mid-lane, so at least one early driver generation's
+  log entries were lost (likely a truncation during a reset); the
+  per-row guards and replay transcripts carry the ground truth.
+
+## 10. CORRECTION: the aa10c571 root-README restore was TRUNCATED (found and fixed by a parallel session)
+
+This session's earlier claim that aa10c571 restored root README.md
+"byte-identical" was WRONG: the restore source was read through
+file_system.read_file, whose 64KB cap truncated the 79,102-byte file
+to 62,789 bytes. A parallel session discovered this (65d539aa
+diagnosis), proved push_files CAN deliver a 79,102-byte single file
+(transport cap test, since removed: 8637de5c/e4f790e0), and restored
+the full content (48b8bc94; their log section 4 at 11227b1e). Current
+root README.md verified 49,965 chars with the proper ending. Lesson:
+a restore sourced through read_file must check was_truncated and
+compare lengths against the original blob, or split the read.
+
+## 11. Next steps
+
+- Monitor the remaining drivers (22637 at r2027, 11490 at r1491 at
+  ~02:55Z; both alive); on completion assemble -> consolidate -> kit
+  -> publish (ordinal re-check against main before push; 219th is
+  now used, next is 220th+; PUBLISH the ownership claim as a repo
+  commit before assembling).
+- Queue-top 30565 (was 6 remaining at the census) belongs to another
+  session's active lane; do not duplicate.
+- Remaining resume candidates: 34912 (48), 5160 (50), 5746/34197
+  (52), 14171 (53), 23966 (53; r2111-r2165, r2153 last free
+  cross-check), 15453/16008 (not yet staged). The 16513 lane's
+  remaining rows are coverage-redundant (class already row+key-secured
+  per the census) but provide fresh raw cross-checks if resumed.
+- Re-run the coverage census after 23960/30565 closeouts to confirm
+  the new queue-top and the [968, 2099] ledger closure.
