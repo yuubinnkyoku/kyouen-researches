@@ -273,3 +273,63 @@ CPU-bound driver (6203).
 Epistemic state unchanged: standard 11x11 empty board UNKNOWN; all
 rows adoption-pending scratch; verdicts NOT consumed; WIN/LOSS
 adjudication chain-owner only.
+
+## Addendum 6: class-14170 lane staged (178th prep, NOT started)
+
+Same session, ~10:55-11:05Z: staged the class-14170 FULL-CLASS lane
+`_n11-178th-class14170-lane/` (probe worklist rows 5912-5969, 58
+rows, closeout-queue rank 15 in the 0600Z census, third lane of the
+rank-13..20 58-row-class block). Same staging protocol: 4 sha256
+pins cmp-verified against the 14168 lane copy; boundary check row
+5911 = class 14168 (staged-unstarted), row 5970 = class 34796;
+serving_class uniform {14170}; legal range 82..109; 0 rows with
+hi=0 keys.
+
+Dupkey disclosure (awk + independent python derivation, both agree;
+58 distinct keys / 58 rows; intra 0; backward 7, forward 0):
+- **r5929 = r1278** (class 12857, 193rd kit): **WIN pin** — gate 15M
+  result=**1** @6,295,954 AND third pair result=**1** @7,348,597
+  @15M pair-identical (results-gate-12857.csv row 1278, key
+  1152921504607895584:68719476738, re-fetched from latest main and
+  re-read at prep).
+- **r5947 = r597** (class 13758, 143rd gate lane, gate-only): gate
+  15M result=2 @12,769,284; no third pin exists (lane's third pair
+  is a new measurement).
+- **r5954 = r649** (class 14103, 143rd gate lane, gate-only):
+  **WIN pin** — gate 15M result=**1** @4,207,891; no third pin
+  exists; the lane's third pair must agree with the WIN gate
+  verdict. Census ledger already carries r5954 as verdict-inherited
+  WIN via 143rd-asm-14103.
+- r5960 = r5794 (14161 staged-unstarted), r5964 = r5853 (14165
+  staged-unstarted), r5967 = r5910 (14168 staged-unstarted, same
+  staging session), r5969 = r2779 (14171 staged-unstarted):
+  UNMEASURED — r1717 mechanism, no current obligation. Forward:
+  none.
+
+Ledger context: census counted class 14170 as 2 measured rows
+(r5947 LOSS(2) via 143rd-asm-13758, r5954 WIN(1) via
+143rd-asm-14103); the lane re-measures both fresh (gate+third).
+r5929 was NOT counted as measured (partner r1278 sits in class
+12857); the lane's fresh measurement discharges the WIN pin and
+adds the row to the measured ledger. NOTE: this lane carries TWO
+WIN-keyed pins (r5929, r5954) — the highest WIN-pin count of any
+staged lane of the block so far.
+
+facts-vs-input 58/58 exact; worklist-vs-facts awk diff 58/58 exact.
+Scripts adapted by ordered string replacement from the 14168 lane
+(bash -n OK, py-compile OK, stale-token sweep clean — the single
+remaining "14168" string in the assembler is the intentional
+r5967=r5910 dupkey disclosure); the driver INHERITS the three
+r1508-lesson guards; assembler dry-run on the empty lane: 58
+pending, BAD=0; dry-run artifacts removed, output/ pristine
+(0 files). README written with the full pin-obligation disclosure.
+
+6203 lane status: driver alive (pid 402), r2221-r2229 measured (all
+LOSS(2) so far, r2225 only 30M escalation), r2230 in flight at
+10:25:33Z; pace ~2 min/row. Launch of 14170 is a future session's
+call per the claim protocol; this session's box keeps 1 CPU-bound
+driver (6203).
+
+Epistemic state unchanged: standard 11x11 empty board UNKNOWN; all
+rows adoption-pending scratch; verdicts NOT consumed; WIN/LOSS
+adjudication chain-owner only.
