@@ -623,3 +623,20 @@ T=28 で witness が見つかれば K=28 (予算等号) で予測は即否定。
    greedy_sweep_stats_b3b4.jsonã»cat_checkÃ11ã»T24_268.report.jsonã»
    K1854ã»K1851 æ­£èª¤çã»log
    2026-12-08-dimcirc-round20-b3b4-columns-t24-268-completion.mdã
+
+## round21 pre-registration (2026-12-08 10:5xZ・BEFORE launch: T24_2414 ((2,4,14) T=24 decide)・r21 session owns)
+
+- タスク: B(2,4,14) の T=24 decide（decide_2bm_v5・SYM_REDUCE=1・カタログ cat_2_4_14.json
+  （既出版・cat_check 29,040 quads 双方向 PASS））。完了すれば (2,4,14) が単独で確定する全決定 run。
+- 探索空間: count_arrangements.js (4,14,24) は total_patterns=1・kept_after_sw=1
+  （行パターンは「8行すべて3点」のみ・budget 前提で他の全行パターンが排除済み・
+  sw 自己対称なので orbit representative も1個）。完走 = T=24 全列挙の完了。
+- 予測（launch 前登録）:
+  - **0 解なら K_circ(2,4,14) = 23**（下界: (2,4,13) 23点 witness の id 保存埋め込み
+    （B(2,4,14) で極大・wcheck 済み）・上界: decide）。この場合 b=4 列の m=14 が
+    予算 24 に対する初の deficit セル（min(m+10,24) は m=14 で不成立）・
+    b=4 tail は m≥14 の各セルで {23,24} に再開放。
+  - **1 解以上なら K_circ(2,4,14) = 24**（予算等号）・tail K_circ(2,4,m)=24 ∀m≥14
+    （埋め込み + 6b cap）で b=4 列が閉形式 min(m+10,24) ∀m≥6 として完結。
+- 背景（ヒューリスティック・非証明）: 24点 witness は greedy 計 700k restarts
+  （cold 400k + warm 300k・3 seeds）で未発見（best 23）。decide はこれに優先する。
