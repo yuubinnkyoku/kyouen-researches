@@ -1,0 +1,39 @@
+{
+ "box": [
+  2,
+  7,
+  7
+ ],
+ "target": 24,
+ "budget_universe": 11,
+ "y_budget_universe": 11,
+ "catalog_quads": 20952,
+ "p_quads": [
+  6364,
+  6364
+ ],
+ "p_slice_mismatch": 0,
+ "c_quads": 8224,
+ "arrangements_total": 20111,
+ "arrangements_processed": 10066,
+ "pattern_pairs": 10066,
+ "pair_checks": 1408510,
+ "xline_pruned": 1202100,
+ "colpairs_pruned": 2015990,
+ "solutions_found": 0,
+ "solutions_by_type": {
+  "22222222221111": 0,
+  "22222222222110": 0,
+  "32222222211111": 0
+ },
+ "witnesses": [],
+ "complete": true,
+ "resumed_chunks": 1,
+ "wall_ms": 2673593,
+ "depends_on": [
+  "K1755 budget theorem (row cap 3 + Sum2 disjoint in [1,2m-3])",
+  "K1759 all-3-axis Sum2 lemma (y-column budget 2b-3, x-line rectangle <= 1)",
+  "split classification theorem (P/C only, no 3+1)",
+  "x-line rectangle lemma (two full x-lines form a cyclic rectangle)"
+ ]
+}
