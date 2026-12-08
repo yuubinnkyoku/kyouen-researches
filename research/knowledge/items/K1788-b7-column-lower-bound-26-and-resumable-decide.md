@@ -112,3 +112,29 @@ published レポートの全フィールド照合。カタログは box_catalog.
   分母照合 20,111/10,066)。**K_circ(2,7,7) = 23** (K1838)。
   判断規則どおり例外帯予想 (予測 24) の反例。worklist の queue は
   T28_279 (7/92) に移行。
+
+## 事後進展 (2026-12-08 worklist round14 追記7)
+
+- **K_circ(2,7,10) ≥ 28**: r15 の T=27 arrangement-1 witness-01
+  (27 点・K_circ(2,7,9) ≥ 27 の根拠) を B(2,7,9) ⊂ B(2,7,10) に
+  埋め込み (b 同士・id 保存)、extend_any.js の完全 k=1 検査で
+  **唯一の addable 点 139 = (x,y,z)=(1,6,9) (新 z=9 層)** を発見。
+  **28 点 witness が存在** (witness_2_7_10_28.json・safeFull
+  (カタログ 56,225 quad) + witness_check.py (catalog-free Fraction・
+  C(28,4)=20,475 組 0 違反) の二重検証)。139 が唯一の addable 点
+  なので 28 点 witness は B(2,7,10) 内で極大。
+  **区間は {26..29} → {28,29}** (上界は予算 29 [K1755])。
+  決着は T=29 decide (長期格下げ中・280 代表元) 完走時:
+  0 解なら **K=28 (m=b+3 予算等号予想の b=7 反例)**・
+  解ありなら **K=29 (予算等号)**。T=28 decide は不要になった。
+- 本項 3. の「拡張陰性」リストへの補足: **「元の box で極大なら
+  super-box でも極大」は偽** (反例: witness-01 は B(2,7,9) で極大
+  (addable 0) だが B(2,7,10) では 1 点拡張可能)。対照: (2,6,9)
+  25 点 decide witness [K1786] の B(2,6,10) 埋め込みは極大
+  (addable 0・K_circ(2,6,10) ∈ {25,26} 不変)。
+  極大性は box の組ごとに決まる有限確定値。
+- 成果物: research/experiments/dimcirc-b7-round10-20261207/output/
+  witness_2_7_10_28.json・wcheck_2_7_10_28.json・output/worklist/
+  extend_2_7_10_from_27w01_report.json・
+  extend_2_6_10_from_2_6_9_25_report.json (log 2026-12-08-dimcirc-
+  worklist-round14-v5-symmetry-reduction.md 追記7・commit d41f7064)。
