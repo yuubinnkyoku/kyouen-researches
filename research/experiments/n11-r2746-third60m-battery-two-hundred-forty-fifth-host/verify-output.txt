@@ -1,0 +1,10 @@
+PASS V1.third-impl-pin 08ea958f... fleet
+PASS V2.input key 1152921504607109152:70368744177666 legal 93
+PASS V3.pair-node-identical result=2 nodes=33906560 second=17717861 ttOverwrites=29712256 (wall 96.92 vs 95.85 excluded)
+PASS V3.verdict LOSS(2) @33,906,560 (second 17,717,861) clean @60M
+PASS V4.two-impl-vs-gate gate LOSS(2) @28,655,829 @30M (4/4 node-exact, 15M INDET escalation) == third LOSS(2) @33,906,560 @60M; cap-asymmetry pair, verdict-only cross-cap comparison per the ledger-v2 pair rule
+PASS V5.battery-log START 22:40:50Z -> A 22:42:27 -> B 22:44:03 -> DONE 22:44:04
+PASS V6.err-files both .err are the benign node EnvHttpProxyAgent warning (same class as the 234th kit's 177-byte .err files)
+
+VERIFY_BAD=0
+Epistemic state: 11x11 empty board UNKNOWN; all closure classes (incl. 14171) UNKNOWN; verdicts NOT consumed; r2746 remains adoption-pending scratch; WIN/LOSS adjudication chain-owner only.

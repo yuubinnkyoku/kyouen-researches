@@ -1,0 +1,39 @@
+r2746 third-60M battery summary (245th host kit)
+================================================
+
+Row: r2746, key 1152921504607109152:70368744177666, legal 93,
+class-14171 segment (rows 2724-2779, 218th staging).
+
+Problem (from the 14171 lane raws, independently re-derived in the
+in-flight preverify ad398fa2, PREVERIFY_BAD=0):
+- gate: 15M 4/4 INDET -> 30M escalation -> 30M 4/4 node-exact
+  LOSS(2) @28,655,829 (lane log 16:42:05Z)
+- third: pinned third_impl.js A-side runlimit at both caps
+  (15,000,001 @15M; 30,000,001 @30M), B skipped per lane protocol,
+  .third.done = "0 30000001 30000000 indef" (16:47:01Z)
+- no dupkey partner (preverify P7), so only an external battery can
+  resolve the third side.
+
+Battery (prereg 49ce0d8a pushed BEFORE launch, 22:55Z plan):
+- pinned third_impl.js 08ea958ff59c3234... A/B independent runs at
+  the 60M cap, launched 22:40:50Z (setsid nohup nice -n 19)
+- A done 22:42:27Z: LOSS(2) @33,906,560 (second 17,717,861,
+  ttOverwrites 29,712,256, clean, wall 96.92s)
+- B done 22:44:03Z: LOSS(2) @33,906,560 (second 17,717,861,
+  ttOverwrites 29,712,256, clean, wall 95.85s)
+- pair node-identical (wall_s excluded); THIRD60M_R2746_DONE
+  22:44:04Z
+
+Result: r2746 = LOSS(2) two-impl.
+- gate LOSS(2) @28,655,829 @30M (df-pn first implementation)
+- third LOSS(2) @33,906,560 @60M (pinned third_impl.js second
+  implementation)
+- cap-asymmetry pair: verdict-only cross-cap comparison per the
+  ledger-v2 pair rule (the 30M third attempt runlimited; the 60M
+  pair is the first decisive third measurement for this key).
+
+Verdicts NOT consumed; r2746 remains adoption-pending scratch;
+WIN/LOSS adjudication is chain-owner only. 11x11 empty board UNKNOWN
+at all times. The 14171 lane owner session retains closeout
+authority; this kit is the external resolution of record for the
+r2746 third side (234th-host r1564 precedent).
