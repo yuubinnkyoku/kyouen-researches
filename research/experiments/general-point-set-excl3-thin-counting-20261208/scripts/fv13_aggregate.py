@@ -63,9 +63,14 @@ agg["crossCheckSampleByRSmat"] = {
 ms = json.load(open(WORK + "/output/ms_dp_T13_20.json"))
 if "13" in ms and "byRS" in ms.get("13", {}):
     by = ms["13"]["byRS"]
-    ok = all(agg["byRSmat"].get(k) == int(v) for k, v in by.items()) and \
-        sum(int(v) for v in by.values()) == agg["matrices"]
-    agg["crossCheckMultisetByRS"] = {"match": ok, "cells": len(by)}
+    # multiset DP byRS counts BLOCKS per (r,s) cell -> compare against the
+    # census byRS (blocks), not byRSmat (matrices = 2x blocks).
+    ok = all(agg["byRS"].get(k) == int(v) for k, v in by.items()) and \
+        sum(int(v) for v in by.values()) == agg["blocks"]
+    agg["crossCheckMultisetByRS"] = {
+        "match": ok, "cells": len(by),
+        "note": "multiset byRS counts blocks; compared against census byRS (blocks)",
+    }
 agg["N"] = 2 * agg["blocks"]
 
 with open(WORK + "/output/js_T13_fullverify.json", "w") as f:
