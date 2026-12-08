@@ -1,0 +1,170 @@
+{
+ "tool": "verify_capk_double_constraint.py",
+ "sections": {
+  "A": {
+   "status": "PASS",
+   "grid": "b=1..14 k=0..10 m=2..3b+8",
+   "cells": 4543,
+   "mismatches": 0,
+   "band_cells": 933,
+   "band_mismatches": 0,
+   "W_zero_on_A_region_violations": 0,
+   "collapse_W_eq_H_band_cells_b_ge_k": 439,
+   "collapse_W_eq_H_violations": []
+  },
+  "B": {
+   "status": "PASS",
+   "band_nonempty_iff_b_le_2k": true,
+   "N_ge1_iff_T_ge0_in_band_with_witness": true,
+   "violations": [],
+   "collapse_sharpness_b_lt_k_W_ne_H_examples": [
+    [
+     1,
+     4,
+     2
+    ],
+    [
+     1,
+     4,
+     3
+    ],
+    [
+     1,
+     5,
+     3
+    ],
+    [
+     1,
+     2,
+     4
+    ],
+    [
+     1,
+     3,
+     4
+    ],
+    [
+     1,
+     4,
+     4
+    ],
+    [
+     1,
+     5,
+     4
+    ],
+    [
+     1,
+     6,
+     4
+    ]
+   ],
+   "collapse_sharpness_count_b1_12_k0_12": 479
+  },
+  "C": {
+   "status": "PASS",
+   "checked_C": "0..500",
+   "H_values_C0_24": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    10,
+    12,
+    14,
+    16,
+    19,
+    21,
+    24,
+    27,
+    30,
+    33,
+    37,
+    40,
+    44,
+    48,
+    52,
+    56,
+    61
+   ],
+   "floor_form": "H(C) = floor((C^2+6C+12)/12)",
+   "quasi_form": "H(6t+r) = 3t^2+(r+3)t+d_r, d=[1,1,2,3,4,5]"
+  },
+  "D": {
+   "status": "PASS",
+   "grid": "b=1..14 k=0..10 m=2..3b+8",
+   "cells": 4543,
+   "mismatches": 0,
+   "V1_hcap_implied_for_k_le_2b_plus_1": true,
+   "V1_collapse_violations": [],
+   "branch_band_nonempty_predicate": "(k even: b<=2k-1) / (k odd: b<=2k-2)",
+   "branch_band_nonempty_ok": true,
+   "Tprime_ge0_but_M0_in_band_count": 60,
+   "Tprime_ge0_but_M0_examples": [
+    [
+     1,
+     6,
+     4,
+     7
+    ],
+    [
+     1,
+     7,
+     4,
+     9
+    ],
+    [
+     1,
+     7,
+     5,
+     8
+    ],
+    [
+     1,
+     8,
+     5,
+     10
+    ],
+    [
+     1,
+     7,
+     6,
+     7
+    ],
+    [
+     1,
+     8,
+     6,
+     9
+    ],
+    [
+     1,
+     9,
+     6,
+     11
+    ],
+    [
+     1,
+     10,
+     6,
+     13
+    ]
+   ]
+  },
+  "E": {
+   "status": "PASS",
+   "grid": "b=1..14 k=0..10 m=2..3b+8"
+  },
+  "F": {
+   "status": "PASS",
+   "census_path": "research/experiments/dimcirc-b7-round10-20261207/output/worklist/capk_boundary_census.json (script-relative resolution; run cross-checked the identical round31-published census)",
+   "cells_checked": 2226,
+   "band_cells": 489
+  }
+ },
+ "verdict": "PASS"
+}
