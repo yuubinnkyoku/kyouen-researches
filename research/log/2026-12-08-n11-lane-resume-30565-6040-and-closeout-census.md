@@ -150,3 +150,20 @@ relaunch 11490.
 - Standard 11x11 empty board: **UNKNOWN** at session end. 19 roots,
   two-stone root {60,27}, third move {100,108}, S2 and every closure
   class UNKNOWN. No verdict consumed anywhere in this session.
+
+## 7. Ownership claim: class-34912 lane (166th prep, nominal) — this session
+
+After the 11490 closeout, the closeout queue's next UNOWNED item is
+class 34912 (48 rows remaining; 22637 is parallel-owned, 11641 and
+25835 were claimed+relaunched by the parallel session at 03:44Z,
+6040 is this session's and still running). The 34912 lane
+(rows 1342-1395, 54 total, 6 fully done r1342-r1347) has been dead
+since 2026-12-07 ~21:03Z (r1348 START logged, no completion; killed
+by an environment-reset wave) and is UNCLAIMED by any session (repo
+log + latest main checked 03:52Z). THIS SESSION CLAIMS the 34912 lane
+and relaunches its driver (setsid nohup nice -n 19, deadline +3h,
+pins re-verified: bin/host_bin 36542394eb3f7ab0..., third_impl.js
+08ea958ff59c3234..., probe worklist 202992f5434aeeaa...;
+resume-safe SKIP guard on .done/.third.done and per-pass
+"# replay_done"). Other sessions should not relaunch 34912.
+Standard 11x11 remains UNKNOWN; verdicts NOT consumed.
