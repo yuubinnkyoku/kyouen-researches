@@ -346,6 +346,24 @@ def _binom(n, k):
 
 # ----------------------------------------------------------------- the board
 
+def board(name):
+    """load_board plus the board's own name, which the census check needs."""
+    b = L.load_board(name)
+    b["name"] = name
+    return b
+
+
+# Owner of each maximum-cap census.  Round 61 enumerates every maximum layer
+# itself; these constants are the independent quotation it is checked against.
+EXPECTED_MAXCAPS = {
+    "doily": 6,        # K1826: W(3,2) has exactly 6 ovoids, pairwise meeting once
+    "GQ(2,4)": 72,     # K1867 line side {5:216, 6:72}; also K1890/K1891
+    "W(3,3)": 2880,    # K1827 (q=3) and K1463
+    "H(3,4)": 200,     # K1867 point side {5:216, 7:4320, 9:200}
+    "W(3,4)": 120,     # K1863 saturation spectrum {..., 17:120}
+}
+
+
 def maxcap_matrix(b):
     """Incidence vectors of every maximum cap, as bitmasks over the points."""
     maxcaps, info = L.maximum_layer(b)
@@ -364,11 +382,23 @@ def analyse(b, primes=(3, 5, 7), budget=1 << 20, zbudget=1_500_000):
     sups = [tuple(E.bits(m)) for m in maxcaps]
     inc = [set(s) for s in sups]
 
+    # Real census cross-check: the count of maximum caps is compared against the
+    # item that owns it, so a broken enumeration cannot pass silently.  These
+    # constants are quoted, not recomputed.
+    name = b.get("name")
+    assert name is not None, "board() must tag the board with its name"
+    assert name in EXPECTED_MAXCAPS, "no cited census for board %r" % name
+    assert ncap == EXPECTED_MAXCAPS[name], (
+        "maximum-cap count %d disagrees with the cited census %d for %s"
+        % (ncap, EXPECTED_MAXCAPS[name], name))
+
     deg = [0] * n
     for s in sups:
         for x in s:
             deg[x] += 1
-    assert sum(deg) == ncap * alpha, "incidence count is not |MAX| * alpha"
+    # sum(deg) == ncap * alpha is a tautology (every cap contributes exactly
+    # alpha incidences); the informative half is that the degree is constant.
+    assert sum(deg) == ncap * alpha
     assert min(deg) > 0, "a point lies in no maximum cap, so d_perp = 1"
 
     rows = [[1 if x in inc[j] else 0 for j in range(ncap)] for x in range(n)]
@@ -425,31 +455,37 @@ def analyse(b, primes=(3, 5, 7), budget=1 << 20, zbudget=1_500_000):
                     [tuple(j for j in range(ncap) if rows[x][j]) for x in range(n)],
                     int(pstr), ncap)
                 break
-        if rowsel is not None:
-            mat = [[rows[rowsel[i]][qcols[j]] for j in range(rq)]
-                   for i in range(rq)]
-            det = abs(determinant(mat))
-            assert det != 0, "the rank-r minor is singular"
-            rep["rank_minor_det"] = det
-            rep["primitive"] = (det == 1)
-            for p, m in rep["mult_p"].items():
-                v = 0
-                while det % (int(p) ** (v + 1)) == 0:
-                    v += 1
-                assert v >= m, "rank minor has fewer %s-factors than Smith invariants" % p
-            # The saturation index divides every rank-r minor and is divisible
-            # by p^mult_p for each p.  When the valuations of the minor match
-            # mult_p exactly and the minor has no prime factor outside the
-            # tested set, the two bounds meet and the index *is* the minor.
-            tested = {int(p) for p in rep["mult_p"]}
-            rest = det
-            for q in _small_primes(det):
-                while rest % q == 0:
-                    rest //= q
-            if (rest == 1
-                    and all(_valuation(det, int(p)) == m
-                            for p, m in rep["mult_p"].items())):
-                rep["saturation_index"] = det
+        assert rowsel is not None, (
+            "no tested prime attains rank_Q, so no rank-r minor could be formed; "
+            "the lattice section would be silently empty")
+        mat = [[rows[rowsel[i]][qcols[j]] for j in range(rq)]
+               for i in range(rq)]
+        det = abs(determinant(mat))
+        assert det != 0, "the rank-r minor is singular"
+        rep["rank_minor_det"] = det
+        rep["primitive"] = (det == 1)
+        for p, m in rep["mult_p"].items():
+            v = 0
+            while det % (int(p) ** (v + 1)) == 0:
+                v += 1
+            assert v >= m, "rank minor has fewer %s-factors than Smith invariants" % p
+        # The saturation index divides every rank-r minor and is divisible
+        # by p^mult_p for each p.  When the valuations of the minor match
+        # mult_p exactly and the minor has no prime factor outside the
+        # tested set, the two bounds meet and the index *is* the minor.
+        tested = {int(p) for p in rep["mult_p"]}
+        factors = _small_primes(det)
+        rest = det
+        for q in factors:
+            while rest % q == 0:
+                rest //= q
+        # Sound only if every prime factor of the minor was actually tested:
+        # a factor outside {2,3,5,7} would leave its valuation unconstrained.
+        if (rest == 1
+                and all(q in tested for q in factors)
+                and all(_valuation(det, int(p)) == m
+                        for p, m in rep["mult_p"].items())):
+            rep["saturation_index"] = det
 
     # --- enumerators, where affordable
     piv = rref_bitrows(maxcaps)
@@ -503,11 +539,29 @@ def analyse(b, primes=(3, 5, 7), budget=1 << 20, zbudget=1_500_000):
                                           sorted(_hist(cov).items())}
         if _binom(ncap, w2) <= zbudget:
             rep["min_even_cover_count"] = count_zero_sums(maxcaps, w2, zbudget)
+    # Second, independent route for kappa, available exactly when the kernel is
+    # small enough to enumerate: list every element of ker(A mod 2) and take the
+    # minimum weight.  This is not the same algorithm as the meet in the middle.
+    if kerdim and kerdim <= 20:
+        pivA = rref_bitrows([
+            sum(1 << j for j in range(ncap) if x in inc[j]) for x in range(n)])
+        kb = kernel_basis(pivA, ncap)
+        assert len(kb) == kerdim, "kernel dimension disagrees with |MAX| - dim C"
+        _, kwords = enumerate_code(kb, budget)
+        kmin = min(bin(w).count("1") for w in kwords if w)
+        if w2 is not None:
+            assert kmin == w2, "the two kappa routes disagree"
+        else:
+            assert kmin > verified2, "kernel enumeration beat the kappa lower bound"
     # An exhaustive dual enumeration settles the dual distance outright; the
     # meet-in-the-middle result must agree with it.
     if "min_weight_Cperp" in rep:
         if rep.get("dual_distance") is not None:
             assert rep["dual_distance"] == rep["min_weight_Cperp"],                 "meet-in-the-middle and the dual enumerator disagree"
+        else:
+            # The enumerator found a word the meet-in-the-middle could not reach;
+            # its certified lower bound must still be strictly below it.
+            assert rep["min_weight_Cperp"] > verified,                 "the dual enumerator beat the meet-in-the-middle lower bound"
         rep["dual_distance"] = rep["min_weight_Cperp"]
         rep.pop("dual_distance_lower_bound", None)
     return rep, maxcaps

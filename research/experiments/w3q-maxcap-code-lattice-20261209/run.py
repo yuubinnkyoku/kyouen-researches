@@ -23,16 +23,20 @@ def main():
     boards = {}
     for name in BOARDS:
         t0 = time.time()
-        board = CL.L.load_board(name)
+        board = CL.board(name)
         rep, _ = CL.analyse(board)
         rep["srg"] = CL.L.check_strong_regularity(board)
         boards[name] = rep
+        # The JSON always carries the key, possibly as None with a separate
+        # lower bound; the console line must show the bound, not "None".
+        dd = rep["dual_distance"]
+        dd_text = dd if dd is not None else ">=%d" % rep["dual_distance_lower_bound"]
+        kk = rep["min_even_cover"]
+        kk_text = kk if kk is not None else ">=%d" % rep["min_even_cover_lower_bound"]
         print("%-9s v=%-4d alpha=%-3d |MAX|=%-5d rank_Q=%-3d dim_C=%-3d "
-              "d_perp=%-4s kappa=%-4s  %.1fs"
+              "d_perp=%-5s kappa=%-5s  %.1fs"
               % (name, rep["points"], rep["alpha"], rep["maxcaps"],
-                 rep["rank_Q"], rep["dim_C"],
-                 rep.get("dual_distance", ">%d" % (rep.get("dual_distance_lower_bound", 0) - 1)),
-                 rep.get("min_even_cover", ">%d" % (rep.get("min_even_cover_lower_bound", 0) - 1)),
+                 rep["rank_Q"], rep["dim_C"], dd_text, kk_text,
                  time.time() - t0))
 
     payload = {

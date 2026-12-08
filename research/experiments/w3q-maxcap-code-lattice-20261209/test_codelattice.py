@@ -137,7 +137,24 @@ class TestKernelAndDual(unittest.TestCase):
             self.assertEqual(len(words), 2 ** (ncols - len(piv)))
 
 
+def brute_det(m):
+    """Determinant by the Leibniz formula, independent of Bareiss."""
+    n = len(m)
+    total = 0
+    for perm in itertools.permutations(range(n)):
+        p = list(perm)
+        inv = sum(1 for i in range(n) for j in range(i + 1, n) if p[i] > p[j])
+        prod = 1
+        for i in range(n):
+            prod *= m[i][perm[i]]
+        total += (-1) ** inv * prod
+    return total
+
+
 class TestLattice(unittest.TestCase):
+    def brute(self, m):
+        return brute_det(m)
+
     def test_index_against_gcd_of_minors(self):
         """Full-rank case: the index is the gcd of all n x n minors."""
         rng = random.Random(99)
@@ -152,7 +169,9 @@ class TestLattice(unittest.TestCase):
                 continue
             g = 0
             for cols in itertools.combinations(range(m), n):
-                d = CL.determinant([[mat[i][j] for j in cols] for i in range(n)])
+                # permutation determinant, not CL.determinant: the oracle must
+                # not call the routine it is checking
+                d = self.brute([[mat[i][j] for j in cols] for i in range(n)])
                 g = abs(d) if g == 0 else _gcd(g, abs(d))
             self.assertEqual(idx, g, mat)
 
@@ -203,7 +222,7 @@ class TestDoily(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        cls.board = CL.L.load_board("doily")
+        cls.board = CL.board("doily")
         cls.maxcaps, _ = CL.maxcap_matrix(cls.board)
         cls.rep, _ = CL.analyse(cls.board)
 
@@ -270,20 +289,20 @@ class TestDoily(unittest.TestCase):
 
 class TestCrossBoard(unittest.TestCase):
     def test_gq24_dual_is_the_all_ones_vector(self):
-        rep, mc = CL.analyse(CL.L.load_board("GQ(2,4)"))
+        rep, mc = CL.analyse(CL.board("GQ(2,4)"))
         self.assertEqual(rep["dim_Cperp"], 1)
         self.assertEqual(rep["dual_word_count"], 1)
         n = rep["points"]
         self.assertEqual(rep["dual_distance"], n)
 
     def test_h34_two_independent_methods_agree_on_the_dual_distance(self):
-        rep, _ = CL.analyse(CL.L.load_board("H(3,4)"))
+        rep, _ = CL.analyse(CL.board("H(3,4)"))
         # the exhaustive dual enumerator and the meet-in-the-middle must agree
         self.assertEqual(rep["dual_distance"], rep["min_weight_Cperp"])
         self.assertEqual(rep["dual_distance"], 8)
 
     def test_h34_lattice_is_primitive(self):
-        rep, _ = CL.analyse(CL.L.load_board("H(3,4)"))
+        rep, _ = CL.analyse(CL.board("H(3,4)"))
         self.assertTrue(rep["primitive"])
         self.assertEqual(rep["saturation_index"], 1)
 

@@ -12,12 +12,16 @@ and put
 
     C = < 1_M : M in MAX >  over F_2          L = < 1_M >  over Z.
 
-Prior art check: `ripgrep` over `research/knowledge/items/` returns zero hits
-for `binary code`, `linear code`, `weight enumerator`, `Smith normal`,
-`dual code`, `self-orthogonal`, `rank over`, `Gaussian elimination`; the 34
-`lattice` hits are all unrelated (occupancy lattices, lattice points). The
-covering lens is `K1826` (cap partitions / chromatic number), designs and ranks
-are `K1596`/`K1660`, the Gram/span lens is `K1834`/`K1835`. This lens is free.
+Prior art check: before writing the items, `ripgrep` over
+`research/knowledge/items/` returned zero hits for `binary code`, `linear code`,
+`weight enumerator`, `Smith normal`, `dual code`, `self-orthogonal`, `rank over`
+and `Gaussian elimination` (they now hit this round's own item). The 34 English
+`lattice` hits are unrelated, but the *toolbox* is not unique: `K1752` uses
+congruences, Smith normal form and lattice saturation on the m-ovoid cover
+system of W(3,7), and `K1753` is its cell version — a different object, the same
+arithmetic. What is new here is applying it to the maximum-cap layer. The
+covering lens is `K1826` (cap partitions / chromatic number); designs and ranks
+are `K1596`/`K1660`.
 
 ## Four elementary lemmas
 
@@ -30,6 +34,10 @@ are `K1596`/`K1660`, the Gram/span lens is `K1834`/`K1835`. This lens is free.
    `L = M_alpha` exactly — both are full-rank lattices of the same index.
 3. **Duality dictionary.** `x ∈ C^perp` iff `|supp(x) ∩ M|` is even for every
    maximum cap `M`. Hence `d^perp = 1` iff some point lies in no maximum cap,
+   and, **when every point lies in at least one maximum cap**, `d^perp = 2` iff
+   two points lie in exactly the same maximum caps (without that hypothesis only
+   the forward direction holds: two uncovered points have the same empty
+   family). So `d^perp` is a separation invariant of the layer.
    and `d^perp = 2` iff two points lie in exactly the same maximum caps. The
    dual distance is a separation invariant of the layer.
 4. **Smith counts.** With `r = rank_Q(A)` and Smith normal form
@@ -52,7 +60,8 @@ of maximum caps covering every point an even number of times. Its minimum weight
 | W(3,4) | 85 | 17 | 120 | 35 | 25 | 35 | 35 | 35 | 25 | 5 | > 5 |
 
 Lattice data: the doily's lattice has saturation index 2; `GQ(2,4)` has full
-index `4374 = 2 · 3^7` (so one invariant factor is divisible by 9 and six by 3);
+index `4374 = 2 · 3^7` (six invariant factors are divisible by 3 and exactly
+one of those six, 18, by 9);
 `W(3,3)` has full index `7 = alpha`, hence `L = M_7`; `H(3,4)` is **primitive**
 (rank 25, saturation index 1, so every invariant factor is 1); `W(3,4)` has rank
 35 with a rank-35 minor of determinant `2^12`, and `mult_2 = 10` of its Smith
@@ -70,29 +79,36 @@ the 120 ovoids in 0 or 2 points.
   are enumerated only when `2^dim <= 2^20`; the identity is asserted, so a wrong
   enumerator cannot pass. It fires on the doily, the only board where both sides
   are small enough.
-* `d^perp` and `kappa` are computed twice where possible: by exhaustive
-  enumeration of the relevant code when its dimension is small, and by
-  meet-in-the-middle on zero-sum subsets otherwise. `H(3,4)` agrees at 8 by both
-  routes, the doily at 3, and `GQ(2,4)` reaches 27 by enumeration while the
-  meet-in-the-middle only certifies `>= 14` — the two are consistent and the
-  assertion checks the overlap.
+* `d^perp` is computed twice wherever both routes exist: by exhaustive
+  enumeration of `C^perp` when its dimension is small, and by meet-in-the-middle
+  on zero-sum subsets otherwise. `H(3,4)` agrees at 8 and the doily at 3.
+  `GQ(2,4)` reaches 27 by enumeration while the meet-in-the-middle only certifies
+  `>= 14`; the ranges do not overlap, so the code asserts `27 > 13` rather than
+  comparing the two values.
+* `kappa` has two routes only when `N - dim C <= 20`, where `ker(A mod 2)` can be
+  enumerated outright. That happens on the doily alone (kernel dimension 1), where
+  both routes give 6. On the other boards `kappa` rests on the meet-in-the-middle
+  and the claim is the certified lower bound.
 * The index is computed twice for full-rank boards: by an incremental HNF basis
   and by an explicit nonsingular minor, with `minor % index == 0` asserted.
-* `|MAX|` is cross-checked against `K1826` (doily 6), `K1827` (72, 2,880),
-  `K1867` (200) and `K1863` (120), and every board's SRG parameters are asserted
-  from its own adjacency data.
+* `|MAX|` is asserted against `EXPECTED_MAXCAPS`, quoting `K1826` (doily 6),
+  `K1867` (GQ(2,4) 72 and H(3,4) 200), `K1827` (W(3,3) 2,880) and `K1863`
+  (W(3,4) 120); every board's SRG parameters are asserted from its own adjacency
+  data. Two further assertions (no duplicate maximum cap, `sum(deg) == N·alpha`)
+  are structurally true and are not gates.
 * `test_codelattice.py` re-derives the doily's code from `frozenset` symmetric
   differences (no bitmask elimination), the cut/cycle space of `K_6` from
   scratch, the determinant from permutations, the rank over `F_p` from explicit
   Gauss–Jordan, and the minimum zero-sum from brute-force subset enumeration.
-  19 tests.
+  The gcd-of-minors oracle for the lattice index uses the permutation
+  determinant, not the routine under test. 19 tests.
 
 ## Reproducibility
 
     python run.py          # writes output/code.json
 
 Deterministic: no timings or paths in the payload, keys sorted. Two runs give
-the same md5 `343b96a62e1110ffffba215a6a4ccfcf` (4,974 bytes).
+the same md5 `343b96a62e1110ffffba215a6a4ccfcf` (4,975 bytes, 309 lines).
 
 ## Not computed
 
@@ -100,5 +116,7 @@ the same md5 `343b96a62e1110ffffba215a6a4ccfcf` (4,974 bytes).
   both far above the enumeration budget, so only ranks are reported there.
 * `W(3,3)`'s `kappa`: the kernel has dimension 2,840 over 2,880 caps and the
   meet-in-the-middle stops at weight 2; the report says `kappa > 2` only.
-* `W(3,4)`'s exact saturation index: known only to divide `2^12`.
+* `W(3,4)`'s exact saturation index: the data give `2^10 <= sat <= 2^12` (the
+  rank-35 minor bounds it above, `mult_2 = 10` bounds it below). Pinning it
+  needs a Smith normal form, which this experiment does not compute.
 * q = 5 and q = 7 are not enumerated; no board beyond the five is touched.
