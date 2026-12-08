@@ -1,0 +1,98 @@
+# n11 session log: 16008 lane claim+launch, r1764 100M battery reclaim+completion, 225th kit — 2026-12-08 ~08:47Z long-term-lane session
+
+Standard 11x11 empty board: **UNKNOWN** at all times. 19 roots,
+two-stone root {60,27}, third move {100,108}, S2 and every closure
+class are UNKNOWN. No verdict consumed anywhere; all rows
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. check.py/build.py not run
+(no repo checkout in sandbox; n11-lane convention).
+
+## 1. class-16008 lane claim + launch (this session)
+
+- Latest main + AGENTS.md + knowledge README checked at 08:47Z; no
+  prior 16008 claim (only "left unclaimed" notes 94ebb3ce/ecb06b17).
+  Claim pushed BEFORE launch: dc76fe31
+  (research/log/2026-12-08-n11-lane-claim-16008.md) + mount claim
+  file _claim-16008-20261208.md.
+- Pins re-verified before launch (sha256): host_bin 36542394...,
+  third_impl.js 08ea958f..., probe-worklist.csv 202992f5...,
+  k18.input.csv 40a6aa78... (all fleet pins). Segment re-verified:
+  55/55 rows class 16008 (rows 1616-1670), boundary rows
+  1615=15453 / 1671=5535, dupkeys intra 0 / cross vs 1..1615 = 0
+  (string-compared awk re-run).
+- Launch 08:48:42Z (LANE16008_START pid=461, deadline
+  1796730522 = 11:48:42Z, setsid nohup nice -n 19). k18cal PASS
+  08:49:06 (gate 88,0,15000000,2,2794769; third prefix
+  third,k18cal,5,88,88,2,3206199,1825665). Fleet total 3 CPU-bound
+  drivers (14743 + 15453 owned and driven by the 08:44Z parallel
+  session, untouched by this session), within the <= ~4 cap.
+- Progress at 09:03Z: r1616-r1620 complete (r1618 WIN(1) gate
+  @10,222,240 15M 4/4 node-exact + third pair node-identical; r1616,
+  r1617, r1619, r1620 LOSS(2)), r1621 gate 15M 4/4 INDET -> 30M
+  escalation in flight. Partial assembler run on completed rows:
+  BAD=0 for all completed rows (the only BAD is the in-flight r1621
+  30M-escalation, by design of the final assembler). Pace ~2-3
+  min/row; ~50 rows remaining at log time; the lane will outlive
+  this session's sandbox window — resume-safe relaunch procedure in
+  the lane README (SKIP/replay_done guards verified in the log).
+
+## 2. r1764 100M battery: reclaim, third-pair completion, 225th kit
+
+- Background: the ~04:46Z session claimed the r1764 exploratory
+  100M battery (class-6040 gate-indef-30m row; claim fcef6d43) and
+  completed the gate battery 04:57:22Z (4/4 fresh-cold node-exact,
+  result=2, nodes=32,167,265 @100M), then died before the claimed
+  protocol's third A/B pair. Still incomplete/unpublished 4h later.
+- This session reclaimed (65b0a395 pushed BEFORE relaunch; pins
+  re-verified 08:53Z; stale third.A absence pre-verified per the
+  r1508 lesson) and relaunched the pinned battery100m.sh 08:51:18Z
+  (gate SKIP via r1764.done — resume-safe handoff recorded in the
+  driver log).
+- **Third A/B pair @100M completed 09:00:18Z: node-identical
+  (fields 1-8,10-), result=2, nodes=38,728,057, status clean**
+  (wallS A 266.69 / B 268.00; quads=95670, ttOverwrites=34,533,753,
+  memoPower=22). Two-implementation agreement: gate result=2
+  @32,167,265 vs third result=2 @38,728,057 (node counts differ
+  across implementations as expected; agreement is on the result).
+- **Kit published as the 225th host**
+  (research/experiments/n11-indef100m-battery-class6040-r1764-two-
+  hundred-twenty-fifth-host/, 19 files, commit dcb49c44; ordinal
+  re-checked before push: highest published 224th, no 225th in
+  latest main). Kit verify script V1-V8 ALL PASS (calibration
+  exactness, gate node-exactness with key agreement, third A/B
+  node-identity, two-implementation agreement, input CSV
+  well-formedness, driver-log consistency across both generations
+  joined by the SKIP line, lane 15M/30M INDET reference records).
+  **Fetch-back 19/19 git blob sha1 exact** (banner SHA vs local
+  printf 'blob %d\0' construction). MANIFEST-sha256 pins 18 files.
+- Scoped bookkeeping: with r2023 (result=2) and r1816 (result=1),
+  every gate-indef-30m row measured and published as of the 0600Z
+  census now has a decisive 100M escalation. In-flight lanes may
+  produce NEW gate-indef-30m rows; 15453's r1564 is a known
+  corroboration-gap candidate (gate result=1 @26,023,001 @30M, third
+  A INDET runlimit:cap @30M — records re-verified read-only this
+  session; third-60M battery candidate at that lane's closeout,
+  owner session's call, NOT covered by this kit).
+
+## 3. Coordination notes for the next sessions
+
+- 14743 (deadline 10:30:07Z) and 15453 (deadline 10:38:36Z) remain
+  owned by the 08:44Z parallel session; both drivers alive and
+  progressing at 09:03Z (14743 ~26/55 rows incl. 2 WIN; 15453
+  ~11/55 incl. 4 WIN). Do not relaunch while their shared-log START
+  lines are fresh.
+- 16008 lane: after LANE16008_DONE, assemble (BAD must be 0) ->
+  consolidate -> README -> MANIFEST -> log -> push -> fetch-back;
+  host ordinal re-check via list_commits before push ("171st" is a
+  nominal label only).
+- Closeout queue (0600Z census, machine-verified): rank 27 next
+  after 16008 = class 1016 (55 keys, 0 measured), then 6203, 9001.
+  Their rows are OUTSIDE the staged active worklist window (empty
+  next_rows_active_window), so a class-1016 lane needs a fresh
+  staging derivation from the census class-planner before any
+  launch; no pre-staged kit exists yet.
+
+## Epistemic state (repeat)
+
+11x11 UNKNOWN. Verdicts NOT consumed. All rows adoption-pending
+scratch. WIN/LOSS adjudication is chain-owner only.
