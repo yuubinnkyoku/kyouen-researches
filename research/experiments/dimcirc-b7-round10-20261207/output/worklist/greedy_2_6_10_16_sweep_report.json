@@ -1,0 +1,28 @@
+{
+ "report": "b=6 column sweep m=10..16 (greedy + chain), following the b=5 tail determination (K1845)",
+ "budget": "K_circ(2,6,m) <= min(m+3*6-2, 6*6) = min(m+16, 36) [K1755]",
+ "known_before": "K(2,6,6)=20, (2,6,7)=22, (2,6,8)=23, (2,6,9)=25 [K1786]; (2,6,9) 25-pt witness maximal in B(2,6,10) [round15 contrast]",
+ "runs": [
+  { "box": [2, 6, 10], "target": 26, "seed": 20261208, "restarts": 180000, "best_size": 25, "reached_target": false, "note": "warm from (2,6,9)=25 witness; never improved. Evidence K(2,6,10)=25 (budget 26 loose)" },
+  { "box": [2, 6, 11], "target": 27, "seed": 20261208, "restarts": 140000, "best_size": 26, "reached_target": false, "witness_file": "witness_2_6_11_26.json", "note": "26 at restart 66826" },
+  { "box": [2, 6, 12], "target": 28, "seed": 20261208, "restarts": 100000, "best_size": 27, "reached_target": false, "witness_file": "witness_2_6_12_27.json", "note": "27 at restart 1 (warm 26 + addable in new z=11 layer)" },
+  { "box": [2, 6, 13], "target": 29, "method": "chain (+1 addable 146)", "best_size": 28, "witness_file": "witness_2_6_13_28.json", "note": "27-pt witness extensible in B(2,6,13)" },
+  { "box": [2, 6, 14], "target": 30, "method": "chain (+1 addable 164)", "best_size": 29, "witness_file": "witness_2_6_14_29.json", "note": "chain continues" },
+  { "box": [2, 6, 15], "target": 30, "seed": 20261208, "restarts": 60000, "best_size": 29, "reached_target": false, "note": "29-pt (m=14) witness maximal in B(2,6,15) and B(2,6,16); greedy did not improve" },
+  { "box": [2, 6, 16], "target": 31, "seed": 20261208, "restarts": 40000, "best_size": 30, "reached_target": false, "witness_file": "witness_2_6_16_30.json", "note": "30 at restart 5038" }
+ ],
+ "column_state_after_sweep": {
+  "m=6..9": "20, 22, 23, 25 (decided [K1786])",
+  "m=10": "{25,26} (greedy evidence 25; budget 26)",
+  "m=11": "{26,27} (witness 26)",
+  "m=12": "{27,28} (witness 27)",
+  "m=13": "{28,29} (witness 28)",
+  "m=14": "{29,30} (witness 29)",
+  "m=15": "{29,30} (witness 29 by embedding)",
+  "m=16": "{30,31} (witness 30)"
+ },
+ "observation": "after the budget-equality cell m=9 (=b+3), the b=6 column tracks budget-1 (25,26,27,28,29,-,30 for m=10..16 with a plateau at 29 for m=14,15), mirroring the b=5 post-streak behavior (m=13..17 at budget-1). Growth is roughly +1 per 1-2 layers",
+ "verification": "all 5 new witnesses catalog-free verified in wcheck_2_6_11_16_witnesses.json (Fraction-exact, every 4-subset)",
+ "epistemic_status": "lower bounds are proved witnesses; greedy negatives (m=10 at 25, m=15 at 29) are heuristic, not proofs",
+ "date": "2026-12-08"
+}
