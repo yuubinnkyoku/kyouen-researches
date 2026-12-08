@@ -1562,7 +1562,7 @@ pre-registration の非目標で本レーン所有と明記済み。
   - 帰結: b=8 の 3 cap セルは b=7 m=10..17 [round27] と同じ **2 プロファイル構造**
     (gen + full-cover)。予算 witness はこの 2 プロファイルのいずれかでなければ
     ならないことが証明済み (witness の存在自体は未解決のまま)。
-- **full-cover warm 構成 (構成的・make_werm27.js ではなく make_warm27.js)**: 3 cap セル
+- **full-cover warm 構成 (構成的・make_warm27.js)**: 3 cap セル
   × 3 状態 = 9 状態 (warm_2_8_{13_35,12_34,11_33}_s{1,2,3}.json・全状態 行サイズ ≤ 3・
   Sum2 full-cover disjoint 検査済み)。full-cover プロファイルの b=8 での実行可能性の
   構成証明。any2 の initRandom では full-cover 側に到達しにくい → cap セルの witness
