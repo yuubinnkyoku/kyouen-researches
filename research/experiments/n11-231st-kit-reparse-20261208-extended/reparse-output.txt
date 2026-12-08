@@ -1,0 +1,39 @@
+# 231st host kit independent second-host re-parse (2026-12-08 ~16:4x-17:0xZ session)
+# kit: research/experiments/n11-class23966-segment-2111-2165-battery-two-hundred-thirty-first-host
+
+## fetch-back
+files_fetched=71 (70 kit files + MANIFEST-sha256)
+sha256_pin_verify=70/70 byte-exact (0 MISMATCH, 0 MISSING)
+transport: github get_file_contents resource-text extraction (placeholder heuristic NOT used; 81-byte lesson applied)
+
+## independent re-parse (reparse_231.py; no code shared with assemble_lane23966.py)
+concat sha256: 327a4578cfeb4b7713d5e676df67b43739824ea7136567119637032b7d19e0cd
+rows=55 win=1[2142] loss=54 indef=0
+two_impl agree 55/55
+gate sum=260073338 max=9997338@r2157; third sum=301895094 max=11725770@r2157
+
+REPARSE_BAD=0
+
+## determinism
+two consecutive runs byte-identical (cmp); exit code 0 both
+
+## cross-segment dupkey anchors (vs knowledge-mount lane raws, NOT the kit README)
+r2142 = r2054 [22637 lane results CSV]: key 1152921504675004416:68719477760; gate WIN(1) @8,197,596 + third WIN(1) @9,723,098 @15M -> PASS node-exact
+r2153 = r961  [23482 lane results CSV]: key 1157425104234221568:269484032; gate LOSS(2) @3,362,084 + third LOSS(2) @3,808,677 @15M -> PASS node-exact
+r2161 = r2108 [23960 lane results CSV]: key 1157425172953698304:268435456; gate LOSS(2) @4,858,468 + third LOSS(2) @5,639,817 @15M -> PASS node-exact
+r2164 = r77   [no measurement in any lane output on mount (grep across lane results CSVs)] -> first measurement confirmed, no obligation
+
+## dupkey re-derivation from pinned worklist (sha256 202992f5434aeeaa... verified byte-exact on mount)
+intra-segment dup groups: 0
+cross dups vs rows 1..2110: 4 [(2142,2054),(2153,961),(2161,2108),(2164,77)]
+forward dups: 17 r23916=r2134 r30042=r2136 r30812=r2125 r31459=r2120 r36059=r2150 r40264=r2130 r40487=r2148 r40592=r2163 r44417=r2135 r48460=r2121 r52561=r2162 r54020=r2155 r54104=r2124 r54242=r2165 r54435=r2149 r54530=r2132 r56434=r2131
+serving_class 23966 uniform 55/55; boundary rows 2110=23960 / 2166=1016; legal range 92..110
+
+## README claim cross-check
+all-15M segment: PASS (zero gate/third escalations, all caps 15000000)
+WIN detail r2142: PASS (gate 15M WIN @8,197,596; third pair-identical WIN @9,723,098)
+node sums: gate 260,073,338 / max decisive 9,997,338 @r2157; third 301,895,094 / max 11,725,770 @r2157 (README states max value without row; consistent)
+k18cal pins: gate 88,0,15000000,2,2794769 x2 + third prefix third,k18cal,5,88,88,2,3206199,1825665 -> PASS
+queue.txt 55 rows -> PASS
+
+REPARSE_BAD=0
