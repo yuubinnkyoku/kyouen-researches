@@ -416,3 +416,57 @@ claim protocol; this session's box keeps 1 CPU-bound driver (6203).
 Epistemic state unchanged: standard 11x11 empty board UNKNOWN; all
 rows adoption-pending scratch; verdicts NOT consumed; WIN/LOSS
 adjudication chain-owner only.
+
+## Addendum 8: classes 8816 + 14102 staged (184th/185th prep, NOT started)
+
+Same session, ~12:00-12:20Z: staged the next two full-class lanes
+BEYOND the rank-13..20 block, extending the launch-ready pipeline
+through closeout-queue ranks 23-24 (ranks 21-22, classes 4137 and
+4725, were already staged by this session):
+
+- `_n11-184th-class8816-lane/` (rows 2612-2667, 56 rows, rank 23,
+  1 measured row). Dupkey: intra 0; backward 1: **r2653 = r128
+  (class 8811) — CACHE-SOURCED verdict** (r544end.cache,
+  verdict-inherited LOSS(2)): no node-exact pin exists or is
+  possible from a cache entry; the lane's gate+third battery is the
+  FIRST real two-implementation measurement of this key. A
+  battery-vs-cache disagreement is a cache conflict (not a node
+  pin conflict) and must be flagged immediately. Forward 2:
+  r2651=r5494 (8661), r2667=r12397 (8825), both unmeasured, r1717
+  mechanism. Legal 78..103, 0 hi=0 rows.
+- `_n11-185th-class14102-lane/` (rows 3284-3339, 56 rows, rank 24,
+  1 measured row). Dupkey: intra 0; backward 1: **r3338 = r634
+  (class 14103, 143rd gate lane, gate-only)**: PIN gate 15M
+  result=2 @7,230,832 (key 1190357676509364256:0, an hi=0 key);
+  no third pin exists (lane's third pair is a new measurement).
+  Forward 1: r3293=r26286 (12301, unmeasured). Legal 82..104,
+  **26 of 56 rows have hi=0 keys** (second substantial hi=0
+  population after 8583's 30).
+
+Both lanes: 4 sha256 pins cmp-verified chain; boundary checks clean
+(8816: r2611=8247 / r2668=13938; 14102: r3283=26776 / r3340=1924);
+serving_class uniform per segment; facts-vs-input 56/56 exact and
+worklist-vs-facts awk diff 56/56 exact per lane; dupkey awk +
+independent python derivations agree per lane; scripts adapted by
+ordered string replacement (bash -n OK, py-compile OK, stale-token
+sweeps clean); assembler dry-runs 56 pending BAD=0 per lane;
+dry-run artifacts removed, output/ pristine (0 files) per lane;
+READMEs written with full disclosures (including the cache-sourced
+verdict caveat for 8816, a new disclosure type for staged lanes).
+
+Context: the 1030Z coverage census was published at 10:33Z by the
+parallel session (measured keys 1954/59962, +113 since 0600Z,
+conflicts 0, secured 32 unchanged, no new secured class); it does
+not change the standing of the staged classes. Staged-unstarted
+lane inventory after this addendum: 4137, 4725, 14161 (other
+session), 14165, 14168, 14170, 8583, 18683, 19299, 20417, 20423,
+8816, 14102, 14171 (other session) — 14 lanes launch-ready.
+
+6203 lane: still running (relaunch of 10:31Z), all rows so far
+LOSS(2) two-impl node-exact. Launch of the staged lanes is future
+sessions' call per the claim protocol; this session's box keeps 1
+CPU-bound driver (6203).
+
+Epistemic state unchanged: standard 11x11 empty board UNKNOWN; all
+rows adoption-pending scratch; verdicts NOT consumed; WIN/LOSS
+adjudication chain-owner only.
