@@ -289,6 +289,74 @@ class TestDoilyModules(unittest.TestCase):
                                  self.payload["delta"]["psi"][ci])
 
 
+class TestSixSets(unittest.TestCase):
+    """The two transitive 6-sets of S_6 are separated by the signed character."""
+
+    @staticmethod
+    def factorizations():
+        pts = list(range(6))
+        matchings = []
+
+        def rec(rem, acc):
+            if not rem:
+                matchings.append(tuple(sorted(acc)))
+                return
+            a = rem[0]
+            for b in rem[1:]:
+                rec([x for x in rem if x not in (a, b)], acc + [(a, b)])
+
+        rec(pts, [])
+        facts = []
+        for five in itertools.combinations(matchings, 5):
+            if len(set(e for m in five for e in m)) == 15:
+                facts.append(five)
+        facts = sorted(set(facts))
+        return facts, {f: i for i, f in enumerate(facts)}
+
+    @staticmethod
+    def induced(sig, facts, pos):
+        out = []
+        for f in facts:
+            moved = [tuple(sorted(tuple(sorted((sig[a], sig[b]))) for (a, b) in m))
+                     for m in f]
+            out.append(pos[tuple(sorted(moved))])
+        return tuple(out)
+
+    @staticmethod
+    def signed_h1(perm):
+        m = len(perm)
+        fixed = sum(1 for i in range(m) if perm[i] == i)
+        edges = 0
+        for a in range(m):
+            for b in range(a + 1, m):
+                if {perm[a], perm[b]} == {a, b}:
+                    edges += 1 if (perm[a] == a and perm[b] == b) else -1
+        return 1 - (fixed - edges)
+
+    def test_natural_versus_exotic(self):
+        facts, pos = self.factorizations()
+        self.assertEqual(len(facts), 6)
+        sig = (1, 0, 2, 3, 4, 5)
+        exh = self.induced(sig, facts, pos)
+        self.assertEqual(K.cycle_type(exh), (2, 2, 2))
+        self.assertEqual(self.signed_h1(sig), 2)
+        self.assertEqual(self.signed_h1(exh), -2)      # the sign twin
+        # same unsigned count for both, which is why the sign is essential
+        def unsigned(perm):
+            fixed = sum(1 for i in range(6) if perm[i] == i)
+            edges = sum(1 for a in range(6) for b in range(a + 1, 6)
+                        if {perm[a], perm[b]} == {a, b})
+            return 1 - fixed + edges
+        self.assertEqual(unsigned(sig), unsigned(exh))
+
+    def test_doily_ovoids_are_the_natural_six_set(self):
+        b, maxcaps, _ = doily()
+        pairs, raw = K.doily_model()
+        g = [p for p, s in raw if s == (1, 0, 2, 3, 4, 5)][0]
+        ovoids = K.ovoid_permutation(g, maxcaps, b["n"])
+        self.assertEqual(K.cycle_type(ovoids), (2, 1, 1, 1, 1))
+        self.assertEqual(sum(1 for i in range(6) if ovoids[i] == i), 4)
+
 class TestQuotedConstants(unittest.TestCase):
     ROUND62 = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                            "cap-complex-homology-20261209", "output", "complexes.json")

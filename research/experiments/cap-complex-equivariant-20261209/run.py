@@ -5,6 +5,7 @@ Writes output/characters.json (deterministic; the hash is printed and stored).
 """
 
 import hashlib
+import itertools
 import json
 import os
 import sys
@@ -84,6 +85,64 @@ def doily_block(payload, raw):
     }
 
 
+def six_set_block(maxcaps, n):
+    """The two transitive 6-sets of S_6: signed H_1(K_6) separates them."""
+    matchings = []
+
+    def rec(rem, acc):
+        if not rem:
+            matchings.append(tuple(sorted(acc)))
+            return
+        a = rem[0]
+        for b in rem[1:]:
+            rec([x for x in rem if x not in (a, b)], acc + [(a, b)])
+
+    rec(list(range(6)), [])
+    facts = []
+    for five in itertools.combinations(matchings, 5):
+        if len(set(e for m in five for e in m)) == 15:
+            facts.append(five)
+    facts = sorted(set(facts))
+    pos = {f: i for i, f in enumerate(facts)}
+    assert len(facts) == 6, ("not six one-factorizations", len(facts))
+
+    def induced(sig):
+        out = []
+        for f in facts:
+            moved = [tuple(sorted(tuple(sorted((sig[a], sig[b]))) for (a, b) in m))
+                     for m in f]
+            out.append(pos[tuple(sorted(moved))])
+        return tuple(out)
+
+    def signed_h1(perm):
+        m = len(perm)
+        fixed = sum(1 for i in range(m) if perm[i] == i)
+        edges = 0
+        for a in range(m):
+            for b in range(a + 1, m):
+                if {perm[a], perm[b]} == {a, b}:
+                    edges += 1 if (perm[a] == a and perm[b] == b) else -1
+        return 1 - (fixed - edges)
+
+    def unsigned_h1(perm):
+        fixed = sum(1 for i in range(6) if perm[i] == i)
+        edges = sum(1 for a in range(6) for b in range(a + 1, 6)
+                    if {perm[a], perm[b]} == {a, b})
+        return 1 - fixed + edges
+
+    transposition = (1, 0, 2, 3, 4, 5)
+    exotic = induced(transposition)
+    assert K.cycle_type(exotic) == (2, 2, 2)
+    return {
+        "n_one_factorizations": len(facts),
+        "natural_signed_h1_at_transposition": signed_h1(transposition),
+        "exotic_signed_h1_at_transposition": signed_h1(exotic),
+        "natural_unsigned_h1_at_transposition": unsigned_h1(transposition),
+        "exotic_unsigned_h1_at_transposition": unsigned_h1(exotic),
+        "conclusion": "the signed invariant separates the two 6-sets, the unsigned does not",
+    }
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     t0 = time.time()
@@ -112,7 +171,9 @@ def main():
     assert m_bettis == [1, 1, 1], ("W(3,3): M homology is not three lines", m_bettis)
     w33["maxcap_action_trivial"] = True
 
-    boards["doily"]["s6"] = doily_block(boards["doily"], K.analyse("doily")[1])
+    doily_raw = K.analyse("doily")[1]
+    boards["doily"]["s6"] = doily_block(boards["doily"], doily_raw)
+    boards["doily"]["six_sets"] = six_set_block(doily_raw["maxcaps"], doily_raw["n"])
 
     artifact = {
         "round": 63,
