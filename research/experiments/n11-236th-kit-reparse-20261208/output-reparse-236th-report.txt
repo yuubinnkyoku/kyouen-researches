@@ -1,0 +1,29 @@
+V1-manifest-pins: PASS 11 ok, 0 bad
+V2-third-pin: PASS 
+V3-ab-node-identical: PASS fields=15 wall A=439.91 B=199.73
+V4-third-verdict: PASS result=1 nodes=30333867 status=clean (within 60M budget)
+V5-gate-4of4-node-exact: PASS result=1 @25,074,499 @30M orders=['0', '0', '0', '0']
+V5b-15m-indef-escalation: PASS 15M 4/4 INDET at cap -> 30M escalation (lane protocol)
+V5c-r1016-done: PASS 1 25074499 30000000
+V5d-third-indef-record: PASS 0 30000001 30000000 indef
+V5e-lane-third-30m-runlimit: PASS result=0 nodes=30000001 status=runlimit:cap (budget insufficiency, the documented r989/r1814/r2026 pattern)
+V6a-worklist-pin: PASS 
+V6b-key-legal: PASS key=1152921504607928320:33556480 legal=96 class=25835
+V7-two-impl-agree: PASS gate WIN(1) @25,074,499 @30M + third WIN(1) @30,333,867 @60M
+
+lane raw evidence sha256 (this snapshot):
+  ba5064cf39a8a23429453bf76bbb35e4bf85836cda0c3d7c9fb4e71963a0a89e  output/r1016.30000000.pp1.out
+  6b083ff97ccdc38ef2619d985c4162d4a21fa1632a0ae7d4a8fd06c26429b17a  output/r1016.30000000.pp2.out
+  b3889b47d1cc76ae036888a3ca2057144b0c2f096b3d2c4f6cf7f2d2f38e4b24  output/r1016.30000000.pp3.out
+  6f8978e5a84c5f83590930c12826c01c53dc200da1e01ef8ea15b276b1816bbb  output/r1016.30000000.pp4.out
+  2debcbc138bdf7131b7d64feaa773959065a7d3f0121e0ab3e5b8b5d2d0758c5  output/r1016.15000000.pp1.out
+  0042c0c7defd60484065e0610ce3ba8e2e595a17eeae4a4dd7901c98c0619b07  output/r1016.15000000.pp2.out
+  e4e782eda1814855507aa48879571dacd88ddee685a7b76cab028362dae4477c  output/r1016.15000000.pp3.out
+  4ac61b01fc0920a452f1245e6ee09bd73dfec3c96f4483ddc639e265b3c27bd1  output/r1016.15000000.pp4.out
+  c7db12d52ce91cc197e552f1e7d635ac4d3003521bc5a691822f6e997f6e08e3  output/r1016.done
+  e77bc591f4353cabf5625c485f9aa68615a6fd6ae6e1c9dd9ad6b84263c74104  output/r1016.third.done
+  a091b8f883680129ce65c02af1b1f325e9f7711ad841c184c602f2d40ea2f3f7  output/r1016.third.A.30000000
+
+REPARSE_BAD=0 (236th kit second-host re-parse ALL PASS)
+r1016 = WIN(1) two-impl (adoption-pending scratch, verdict NOT consumed)
+Standard 11x11 empty board: UNKNOWN
