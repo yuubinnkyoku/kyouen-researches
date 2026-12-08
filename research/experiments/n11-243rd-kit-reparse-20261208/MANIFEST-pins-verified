@@ -1,0 +1,37 @@
+# 243rd kit re-parse pins-verified record
+# target kit: research/experiments/n11-class34912-segment-1342-1395-battery-two-hundred-forty-third-host @ main commit e425f9fa (2026-12-08T22:08:05Z)
+# verifier: 2026-12-08 ~22:1xZ long-term-lane session (second host, not the publisher)
+# method: all 70 kit files fetched via GitHub API get_file_contents (resource-side text extraction),
+# sha256 recomputed locally and compared against the kit's own MANIFEST-sha256.
+#
+kit-manifest-pins: 70/70 byte-exact, 0 mismatch, 0 missing
+k18-input-fleet-pin: 40a6aa78aa4eb7696b06347057d89e6baea2181a60cc0391759234b88ffb2629 (match)
+worklist-pin: 202992f5434aeeaa8f35e145b5842d7cf8499413c090c5a9d0b0cd9811fdb0aa (match, lane-mount fleet copy)
+#
+# mount cross-check (different transport path: persistent lane mount output dir,
+# local cp -r snapshot ~22:14Z; kit files fetched from main):
+mount-cmp raw-k18cal.txt: byte-exact
+mount-cmp raw-third.txt: byte-exact
+mount-cmp lane34912.log: byte-exact
+mount-cmp results-gate-34912.csv: byte-exact
+mount-cmp verify-report-34912.txt: byte-exact
+mount-cmp raw-gate-passes.txt: byte-exact (kit part1of2+part2of2 concatenation == mount single file, 78928 bytes)
+primary-rebuild raw-gate-passes.txt: byte-exact from 220 per-pass .out transcripts
+primary-rebuild raw-third.txt: byte-exact from 110 per-side third files
+done-markers: 54/54 gate WIN(1) + third pair-identical; r1369 gate+third @30M; r1360 third @30M cap-asymmetry
+err-files: 222 present, all 0 bytes
+#
+# verdict re-derivation (independent from-scratch parser, no code shared with the kit assembler):
+verdicts: 54 WIN / 0 LOSS / 0 INDET (all-54-WIN observation confirmed by second host)
+two-impl: 54/54 (gate vs third verdict + third A/B node-identical incl. second counter)
+escalations: gate-30M r1369 (1 @15,167,819); third-30M r1360 (1 @15,208,491) + r1369 (1 @18,185,333)
+k18cal: gate 88,0,15000000,2,2794769 x2; third 2 @3,206,199 second 1,825,665
+dupkey: intra 0; cross vs rows 1..1341 = 0; forward exactly r1345=r7110 (class-7212) + r1347=r7249 (class-12184), node pins match README predictions
+lane-log: every row exactly 1 gate + 1 third completion; 464 SKIP; LANE34912_DONE 22:00:57Z; k18cal OK line
+REPARSE_BAD=0 (31/31 checks PASS, 2 runs byte-identical)
+CROSSCHECK_BAD=0 (6/6 layers PASS, 2 runs byte-identical)
+#
+# ERRATUM (cosmetic, per-row data unaffected; published README left untouched per convention):
+kit README says "16 driver generations in the log" but lane34912.log contains 17 LANE34912_START lines,
+and the README's own timestamp list enumerates 17 (3 on Dec 7 + 14 on Dec 8). The commit message of part 3/5
+repeats the same "16 generations" figure. Correct count: 17 driver generations (1 initial + 16 resume relaunches).

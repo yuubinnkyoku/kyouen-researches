@@ -1,0 +1,9 @@
+PASS L1.kit-vs-mount 6/6 files byte-exact incl. 2-part gate reconstruction
+PASS L2.gate-rebuild 220 primary .out transcripts -> raw-gate-passes.txt byte-exact
+PASS L3.third-rebuild 110 primary third files -> raw-third.txt byte-exact
+PASS L4.done-markers 54/54 gate WIN(1) + third pair-identical
+PASS L4.escalation-caps r1369 gate+third @30M; r1360 third @30M (cap-asymmetry)
+PASS L5.err-files 222 .err files, all 0 bytes
+
+CROSSCHECK_BAD=0
+Epistemic state: 11x11 empty board UNKNOWN; all closure classes (incl. 34912) UNKNOWN; verdicts NOT consumed; rows adoption-pending scratch; WIN/LOSS adjudication chain-owner only.
