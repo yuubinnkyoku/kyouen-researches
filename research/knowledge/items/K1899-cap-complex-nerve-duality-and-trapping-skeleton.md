@@ -40,7 +40,7 @@ artifacts:
   role: data
   note: "4 盤の f-vector・Betti 数（Δ/M/相対）・境界写像のランク・Euler 数・τ・被覆数・nerve。sha256 ccbaaabed29d5137e497ee9050394de049e71fa8941cce45f38020b69d4e450a"
 - path: research/experiments/cap-complex-homology-20261209/test_capcomplex.py
-  role: test
+  role: verifier
   note: "35 テスト。手計算複体（1 点・2 点・中空三角形・充填三角形・K_4・中空四面体・非連結和）、別実装の F_2 ランク（疎集合・最小ピボット）、F_p の密行列オラクル、Bron–Kerbosch による別経路の列挙、doily の数値固定"
 - path: research/experiments/cap-complex-homology-20261209/README.md
   role: source

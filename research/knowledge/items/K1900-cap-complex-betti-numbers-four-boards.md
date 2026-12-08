@@ -53,7 +53,7 @@ artifacts:
   role: solver
   note: "盤ごとに output/boards/<name>.json を書き、assemble が唯一の正本を組み立てる。payload に時刻・経路を入れないので artifact は決定的"
 - path: research/experiments/cap-complex-homology-20261209/test_capcomplex.py
-  role: test
+  role: verifier
   note: "35 テスト。独立オラクル（手計算複体・別実装ランク・Bron–Kerbosch 列挙）と doily/GQ(2,4) の数値固定"
 - path: research/experiments/cap-complex-homology-20261209/README.md
   role: source
