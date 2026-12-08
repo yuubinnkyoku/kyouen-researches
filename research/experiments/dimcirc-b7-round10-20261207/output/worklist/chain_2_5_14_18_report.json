@@ -1,0 +1,18 @@
+{
+ "report": "chain extension of b=5 witness pools into super-boxes B(2,5,m), m=14..18",
+ "method": "complete addable-point DFS (increasing point id, every prefix safe; addable(W+S) subseteq addable(W) so the DFS over step-1 addable points is complete for all k)",
+ "base_pools": {
+  "pool_2_5_13_25.jsonl": 32,
+  "pool_2_5_12_25.jsonl": 5
+ },
+ "results": [
+  { "m": 14, "n_points": 140, "extensible_bases": "2/37", "best_chain_size": 26, "added": [136], "note": "addable 136=(0,3,13) new z=13 layer; both 26-pt results maximal in B(2,5,14)" },
+  { "m": 15, "n_points": 150, "extensible_bases": "8/37", "best_chain_size": 26, "added": [146], "note": "146=(0,3,14)" },
+  { "m": 16, "n_points": 160, "extensible_bases": "17/37", "best_chain_size": 26, "added": [158], "note": "158=(0,4,15)" },
+  { "m": 17, "n_points": 170, "extensible_bases": "22/37", "best_chain_size": 27, "added": [156, 167], "note": "156=(0,3,15), 167=(1,3,16)" },
+  { "m": 18, "n_points": 180, "extensible_bases": "computed", "best_chain_size": 27, "added": [171, 178], "note": "171=(1,0,17), 178=(0,4,17); visited=143 DFS nodes" }
+ ],
+ "structure_observation": "chain addable points occur exclusively in the newest z-layers; growth is about +1 point per 1-2 new layers, so the m+13 budget is not reached by chaining beyond m=12 (budget equality streak m=8..12 ends)",
+ "superseded_by_greedy": "chain lower bounds 26,26,26,27,27 for m=14..18 were superseded by greedy witnesses 26,27,28,29,29 (see greedy_2_5_14_19_sweep_report.json); chain files kept as structure evidence",
+ "verification": "all chain witnesses catalog-free verified (witness_check.py, Fraction-exact); superseding greedy witnesses in wcheck_2_5_14_19_witnesses.json"
+}

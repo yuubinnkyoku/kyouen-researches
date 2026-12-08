@@ -1,0 +1,24 @@
+{
+ "report": "greedy sweep over the b=5 column m=14..19 (greedy_2bm_T2.js, iterated seed bias, best-so-far flush re-verified full-catalog)",
+ "runs": [
+  { "box": [2, 5, 14], "target": 27, "seed": 20261208, "restarts": 180000, "best_size": 26, "reached_target": false, "witness_file": "witness_2_5_14_26.json", "note": "warm from chain 26; never improved" },
+  { "box": [2, 5, 15], "target": 28, "seed": 20261208, "restarts": 80000, "best_size": 27, "reached_target": false, "witness_file": "witness_2_5_15_27.json", "note": "27 found at restart 29032" },
+  { "box": [2, 5, 16], "target": 29, "seed": 20261208, "restarts": 0, "best_size": 28, "reached_target": false, "witness_file": "witness_2_5_16_28.json", "note": "run killed by sandbox reset ~06:54Z; flushed best 28 verified" },
+  { "box": [2, 5, 17], "target": 30, "seed": "20261208+314159", "restarts": 120000, "best_size": 29, "reached_target": false, "witness_file": "witness_2_5_17_29.json", "note": "28 at restart 1074, 29 at restart 45684" },
+  { "box": [2, 5, 18], "target": 30, "seed": "271828+141421", "restarts": 120000, "best_size": 29, "reached_target": false, "witness_file": "witness_2_5_18_29.json", "note": "fresh run (warm file absent), 29 at restart 5780" },
+  { "box": [2, 5, 19], "target": 30, "seed": 173205, "restarts": 0, "best_size": 30, "reached_target": true, "wall_ms": 156351, "witness_file": "witness_2_5_19_30.json", "note": "warm from m=18 29-pt witness; TARGET REACHED => K_circ(2,5,19)=30 with the cap" }
+ ],
+ "key_consequence": "K_circ(2,5,m) = 30 for ALL m >= 19 (30-pt witness in B(2,5,19) embeds id-preserving into every B(2,5,m); cap K_circ(2,5,m) <= 30 for m >= 17 by the budget theorem min(m+13,30) [K1755])",
+ "column_state_after_sweep": {
+  "m=13": "{25,26} (T=26 decide running, parallel session lane)",
+  "m=14": "{26,27} (witness 26; pool-relative negatives + greedy evidence for 26)",
+  "m=15": "{27,28} (witness 27)",
+  "m=16": "{28,29} (witness 28)",
+  "m=17": "{29,30} (witness 29)",
+  "m=18": "{29,30} (witness 29)",
+  "m>=19": "30 (decided)"
+ },
+ "conjecture_updated": "K_circ(2,5,m) = m+12 for m=13..17 and =30 for m>=18 is consistent with all current evidence except the parallel session's pre-registered prediction K_circ(2,5,13)=26 (m+13); the m=13 decide resolves it",
+ "verification": "all 6 witnesses catalog-free verified in wcheck_2_5_14_19_witnesses.json (Fraction-exact, every 4-subset); 30-pt witness additionally maximal in B(2,5,19) and B(2,5,20) (scan_addable, consistent with the cap)",
+ "date": "2026-12-08"
+}
