@@ -1383,3 +1383,123 @@ pre-registration の非目標で本レーン所有と明記済み。
 - **非目標**: b=8 列 (r25/r28)・b=9 列 (r26)・b=7 m=10..17 (r24b/r27)・
   (2,6,18..20) (r23)・(2,5,13) (r17-2513)・(2,7,8) (r22+T26_278+r28)・
   n11 レーン・N(m) DP (並走)。
+
+## round27 結果 (2026-12-08 14:1xZ・**K_circ(2,7,16) = 35 決定** (転置で (2,16,7) = 35 も) + b=7 cap セルの行プロファイル 2 分類 (機械検証全称) + full-cover warm 構成 (構成的) + 予算ターゲット any2/warm 再探索広範陰性 (tool-gap 仮説の反証) + b=7 m=14..17 初期化・r27 セッション所有・事前登録 0f98ff1e/80316771 予測判定)
+
+- **行プロファイル 2 分類 (proved・有限全列挙・profile_scan27.py)**: 安全
+  T-集合の必要条件 (K1759: 行サイズ ≤ 3・K1755/K1848: 全行 Sum2
+  pairwise disjoint ⊆ [1, 2m−3]・行数 2b・Σs_i = T) を満たす行サイズ
+  プロファイル (n3,n2,n1,n0) を全列挙したところ、**b=7 の全 cap セル
+  m=10..17 と (2,6,10) の予算 T=cap に feasible プロファイルは
+  ちょうど 2 つ**: gen-reachable (Sum2 使用 U−1) と full-cover
+  (Sum2 使用 U ちょうど・プロファイル (m−8, 21−m, 1, 0) at b=7)。
+  0-行・1-行を含むプロファイルは full-cover 側にのみ出現 → any2 の
+  0..3 全パターン空間はこの 2 プロファイルで漏れなく被覆
+  (profile_scan27.json)。**予算 witness はこの 2 プロファイルの
+  いずれかでなければならないことが証明された** (witness の存在
+  自体は未解決のまま)。
+- **b=8/9 への波及 (proved・profile_scan_b8b9.json・r25/r26 所有セルの
+  補強)**: 行ベース線形 cap T=3b+m−2 での列挙で
+  **(2,8,8) T=30: 0 プロファイル → K_circ(2,8,8) ≤ 29**、
+  **(2,9,9) T=34: 0 プロファイル → K_circ(2,9,9) ≤ 33**、
+  (2,9,8) T=33: 0 プロファイル → K ≤ 32 (r26 full-branch cap 31 より
+  弱いが独立に整合)。0 プロファイル = 必要条件を満たす行割り付けが
+  存在しないことの全列挙証明で、**予算到達不能の別証明**
+  (r26 の full-branch cap 修正と独立な手法による再現・一致)。
+  (2,8,9) T=31 と (2,9,10) T=35 は **full-cover のみ** → この 2 セルの
+  予算 witness 探索は full-cover warm start に集中すればよい
+  (r25/r26 レーンへの構造的寄与)。
+- **full-cover warm 構成 (構成的・make_warm27.js)**: 上記 2 プロファイル
+  のうち full-cover 側の初期状態を Sum2-perfect (全 sum スロット
+  使用) 構成で決定論的に生成 (b=7 m=10..17 予算+中間・(2,6,10)・
+  44 状態・warm27_*.json・全状態 Sum2 disjoint 検査済み)。
+  full-cover プロファイルの実行可能性 (空でないこと) の構成証明。
+- **予算ターゲット再探索 (heuristic・非証明・事前登録 0f98ff1e)**:
+  r24b 陰性が tool-gap アーティファクトかを検定する目的で、
+  anneal_2bm_any2.js (0..3 全行パターン・round26 fix 2b 済み) の
+  cold 6 seed × 2M iters + full-cover warm 8 run (4 warm × 2 seed)
+  を実行。**m=10..13 + (2,6,10) の 5 ターゲット全陰性**
+  (sa_negative_round27.json): (2,7,10) T=29 cold best=4・warm
+  best=4・(2,7,11) T=30 best=2/3・(2,7,12) T=31 best=2/1・
+  (2,7,13) T=32 best=1/1・(2,6,10) T=26 best=1/1。
+  **一次予測 (tool-gap 仮説: ≥2 セルで witness 発見) は反証**、
+  対抗予測 (本物の deficit 帯) が強化。プロファイル空間が 2 つに
+  決まっているため、両プロファイルを warm/cold で被覆しても不発
+  という陰性はこれまでで最も強い傍証 (decide は長期レーン・非証明)。
+- **整合性開示 (lane8)**: (2,6,10) T=26 cold の最初の 6 run は
+  12:53Z の誤 launch (カタログ名 cat_6_10.json タイポ) で ENOENT
+  即死、正しい launch 后の 13:00Z env reset でログ喪失 → 同 seed
+  6 run + (2,7,10) のログ喪失 2 seed を再実行 (lane8.log・log
+  保存済み・全陰性 best=1/4)。集計は再実行値を使用。
+- **b=7 m=14..17 初期化 (事前登録 80316771)**: カタログ
+  cat_2_7_{14..17}.json 生成 (N=196/210/224/238・quads=
+  137,803/165,796/197,528/232,907) + catalog_check2.js 独立全
+  4-subset 双方向照合 **4/4 sets_equal**
+  (59.6M/75.0M/91.1M/108.6M subsets・cat_check_2_7_1{4..7}.json.out)。
+  下界: (2,7,13) 31点 witness [round24 addendum] の id 保存埋め込み
+  (各 31,465 4-subset 検査・全 safe・witness_2_7_1{4..7}_31_embed.json・
+  wcheck_embed_2713_31.json) で m=14..17 ≥ 31。
+- **主発見: K_circ(2,7,16) = 35 (decided・witness + K1755 cap)**:
+  sweep27 の予算ターゲット (2,7,16) T=35 cold で seed 424242 が
+  iter 766,857 に 35点 witness を発見 (witness_2_7_16_35cap.json)。
+  三重検査 PASS (catalog-free Fraction 52,360 quads safe・
+  カタログ交差 197,528 quads contained=0・構造: 行 (8,5,1,0) =
+  **full-cover プロファイル・Sum2 使用 = U = 29 ちょうど** =
+  プロファイル分類の予測どおり・wcheck_2716_35.json)。
+  cap [K1755] min(16+19,42) = 35 と一致 → **K_circ(2,7,16) = 35**。
+  b=7 列で m=10..15 が広範陰性 (下記) なのに対し m=16 で予算等号が
+  復活 → b=7 の deficit 帯は (暫定) m=9..15。
+- **転置・埋め込みによる即時帰結 (K1858・全 witness_check.py
+  catalog-free 検査済み・wcheck_2716_family.json)**:
+  - **K_circ(2,16,7) = 35** (τ(x,y,z)=(x,z,y) 等長写像・
+    witness_2_16_7_35_transposed.json・(2,16,7) の行ベース cap 53 より
+    真に強い = 転置 sharpened cap の又一例)
+  - **(2,7,17) ≥ 35** (id 保存埋め込み・witness_2_7_17_35_embed.json・
+    カタログ交差 0) → セル {31..36} → **{35,36}** (T=36 hunt 進行中)
+  - **(2,8,16) ≥ 35・(2,9,16) ≥ 35・(2,10,16) ≥ 35**
+    (cross-b 埋め込み・B(2,7,16) ⊂ B(2,b,16)・
+    witness_2_{8,9,10}_16_35_embed.json) → 各列の m=16 セル下界更新
+    ((2,8,16) {35,38}・(2,9,16) {35,41}・(2,10,16) {35,44})
+  - (2,17,7) = (2,7,17) ∈ {35,36} (K1858)
+- **m=14/15 sweep 経過 (heuristic・非証明)**: 予算ターゲット
+  (2,7,14) T=33・(2,7,15) T=34 の cold 6 seed は全陰性 (best=1/1・
+  m=14 の値はリセット前集計から復元・後述)。m=15 warm・中間
+  T=cap−1 (sweep27 后半・campaign27w2) はキュー投入済みで
+  **バックグラウンド継続** (.done マーカーで損失ゼロ再開可)。
+  m=17 (T=36) cold は進行中 (2 seed best=2)。
+  一次予測 (≥2/4 セルで予算等号) は m=16 で 1 つ成立・判定は
+  m=17 と warm 完了后に次回確定。
+- **13:52Z env reset によるログ喪失と復元 (開示)**: 第二 env reset
+  (poll コマンドの `find /` が原因) で稼働中 driver の
+  campaign27w.log・sweep27.log の旧行が喪失。影響: (a) warm
+  m=10..13 + (2,6,10) の 40 run と cold m=14/15/16 の 15 run の
+  found 行喪失 → 完了マーカー + FLUSH witness 不在で found=false は
+  確定、best 値はリセット前の集計出力 (セッション記録) から復元
+  (sa_negative_round27.json の recovered=true フラグ・merge_recovered27.py)、
+  (b) 値が完全喪失した 3 run ((2,7,16) s121212・(2,7,14) warm w11×2)
+  は lane9 で再実走行 (resume-safe・完了で次回差し替え)。
+- **エピステミック整理**: プロファイル分類・0 プロファイル cap・
+  warm 構成・埋め込み下界は厳密 (全列挙/構成/三重検査)。
+  SA 陰性は非証明。11×11 空盤・19 roots は全時点 UNKNOWN・
+  verdict 不消費。check.py/build.py 未実行 (sandbox に repo
+  checkout なし・慣例開示)。
+- **成果物**: profile_scan27.py・make_warm27.js・compile27.py・
+  wcheck27.py (scripts/)・profile_scan27.json・profile_scan_b8b9.json・
+  profile_scan27_inter.json・warm27_*.json (44)・
+  sa_negative_round27.json・witness_2_7_1{4..7}_31_embed.json・
+  wcheck_embed_2713_31.json・cat_check_2_7_1{4..7}.json.out
+  (output/worklist/)・anneal_2bm_any2.js round26 fix 2b 版の
+  scripts/ 反映 (空行 rowMask null バグ修正・main の旧版からの
+  差分は move C の null mask 処理のみ)。
+- **次回引き継ぎ (r27 系)**: sweep27 (m=17 T=36 残り seed・中間
+  T=cap−1)・campaign27w (m=15..17 warm)・campaign27w2 (中間 warm)・
+  lane9 (再実走行 43 run) は .done マーカー付き driver。env reset 后は
+  `sh sweep27.sh`・`sh campaign27w.sh`・`sh campaign27w2.sh`・
+  `sh lane9.sh` を再 launch するだけで損失ゼロ再開 (driver は
+  1 インスタンス制・二重 launch 注意・/proc 走査で確認可)。
+  全完了后 `python3 compile27.py | python3 merge_recovered27.py >
+  sa_negative_round27.json` で再集計して差分出版 (lane9 完了分で
+  recovered エントリを置換)。witness 発見時は三重検査
+  (witness_check.py catalog-free Fraction・カタログ交差 0・構造検査)
+  を経てセル確定。**m=17 で T=36 witness が見つかれば
+  K_circ(2,7,17) = 36・一次予測 (≥2/4 セル等号) 成立**。
