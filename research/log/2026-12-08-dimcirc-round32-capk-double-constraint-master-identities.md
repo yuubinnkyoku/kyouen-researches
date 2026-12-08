@@ -1,4 +1,4 @@
-# 2026-12-08 dimcirc round32: cap−k プロファイル計数のマスター恒等式と二重拘束帯の閉形式 (K1879) — K1877/K1878 の完結
+# 2026-12-08 dimcirc round32: cap−k プロファイル計数のマスター恒等式と二重拘束帯の閉形式 (K1882) — K1877/K1878 の完結
 
 ## 1. 経緯
 
@@ -11,7 +11,7 @@ census 生値の記録にとどまっていた。本セッションはこの帯�
 ことを目的に起動した。
 
 開始時に最新 main (360693fe・2026-12-08 15:40Z) を取り直し、
-K1879 空き・"double-constraint" の search_code 0 件・実験
+K1879 空き（当時・後述 §8 の衝突と改名）・"double-constraint" の search_code 0 件・実験
 scripts/output/log の対象パス 404 を確認した（並走の n11 長期
 レーンが同時間帯に活発だったが、本成果との重複なし）。
 
@@ -54,7 +54,7 @@ k ≤ 2b+1 のとき V₁ の h-cap が自動化（g−1 ≤ h）される。
   ときのみ出現」は誤り**だった。反例: (b,k) = (4,2) は
   2b = 8 > 3k+1 = 7 だが帯セル m = 7（e = 1, f = 1）が存在し、
   機械検査（b,k ≤ 19 全組合せ）も b ≤ 2k と完全一致する。
-  log は歴史的記録として残し、K1879 が権威を持つ。
+  log は歴史的記録として残し、K1882 が権威を持つ。
 - **branch 帯非空 ⟺ (k 偶: b ≤ 2k−1)/(k 奇: b ≤ 2k−2)**
   （b+2−⌊k/2⌋ ≤ ⌊(3k+2)/2⌋ の偶奇場合分け）。
 - **線形帯内では N ≥ 1 ⟺ T = 3b+m−2−k ≥ 0**（n3 = 0 witness
@@ -102,17 +102,51 @@ witness は依然未発見・K_circ(2,7,18) は未決定のまま
 
 ## 6. エピステミック状態
 
-K1879 は K1874 (proved) 前提の純代数系で、必要条件プロファイル
+K1882 は K1874 (proved) 前提の純代数系で、必要条件プロファイル
 空間のみを扱う（witness 存在には言及しない）。11×11 空盤・
 19 roots は全時点 UNKNOWN・verdict 不消費。check.py/build.py
 未実行（sandbox に repo checkout なし・慣例開示）。
 
 ## 7. 成果物
 
-- K1879 (research/knowledge/items/)
+- K1882 (research/knowledge/items/)
 - verify_capk_double_constraint.py
   (research/experiments/dimcirc-b7-round10-20261207/scripts/)
 - verify_capk_double_constraint.json
   (research/experiments/dimcirc-b7-round10-20261207/output/worklist/)
 - round32 log（本ファイル）
 - worklist README round32 セクション追記
+
+## 8. 事故記録: K 番号衝突と改名 (K1879 → K1882)・worklist README 切り詰め事故
+
+本 round の出版 (a7909986・15:47:25Z) は毎時並走セッションとの
+競合に巻き込まれた。経緯と対応を記録する:
+
+1. **K 番号衝突**: 出版の 20 秒前 (15:47:05Z) に h34 レーンが
+   自項目の renumber (K1871/K1872 → K1878/K1879) を push した
+   (1f421c32・彼らの取得時点では K1877/K1878 は未出版だった)。
+   結果として K1878 は round31 の branch 境界簡約と h34 の
+   self-dual GQ spectrum transfer obstruction の二重登録・
+   K1879 は h34 の maximal cap orbits と本項目の二重登録になった。
+   **対応**: origin-first の慣例（先着優先・後着が改名）に従い、
+   本セッションの項目を **K1879 → K1882 に改名**した
+   （K1880/K1881 は 15:47:07Z の cap-exchange レーンが取得済み・
+   K1882 は最新 main の commit 展開で空きを確認）。
+   **h34 レーンへの申し送り**: K1878 の二重登録は h34 側の
+   K1878-self-dual-gq-spectrum-transfer-obstruction.md が
+   round31 の K1878-branch-capk-boundary-reduction.md
+   （15:23Z 出版・先着）に対して衝突している。h34 レーンの次回
+   実行で K1883 以降への改名を推奨する（本セッションでは他
+   レーンの項目に触れない方針により対応しない）。
+2. **worklist README 切り詰め事故**: 本セッションの出版 push で
+   README の全文渡しに用いた file_system.read_file が約 42,630
+   文字で切り詰められ、round30 addendum 以降のセクション
+   （round30 4 件・round31・round31 addendum・約 1,029 行）が
+   main 上で失われた（a7909986 の README diff del=1029）。
+   **対応**: 同セッション内で最終良版 (1c2c3056・15:23:30Z の
+   round31 addendum 版) から復元し、round32 セクションを付け
+   直して再 push した。**教訓（他セッションへ）**: 大きなファイルの
+   repo 反映は push_files への content を file_system.read_file
+   経由でなく get_file_contents → サンドボックス内文字列連結で
+   構成する。README の最終良版は git 履歴 (1c2c3056) から常に
+   復元可能。

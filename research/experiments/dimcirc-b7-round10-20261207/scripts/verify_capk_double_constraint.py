@@ -3,7 +3,7 @@
 # counting MASTER IDENTITIES and the double-constraint band closed forms
 # (linear side T = 3b+m−2−k, branch side T = 2b+2m−3−k).
 #
-# Claim set (see the K1879 item for the theorem statements):
+# Claim set (see the K1882 item for the theorem statements):
 #  (L1) Linear master identity: for all b >= 1, m >= 2, k >= 0,
 #       N(b,m,k) = A(k,f) − W(k,b,e),   f = b+2+k−m, e = m−3b+3k (signed),
 #       A(k,f) = #{(p,q)>=0 : 3p+q <= 2k+1, 2p+q >= f}   (K1877's A; f<=0 -> full),
