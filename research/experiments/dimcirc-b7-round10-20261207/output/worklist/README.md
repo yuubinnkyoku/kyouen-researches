@@ -89,6 +89,15 @@ T24_277 は yielded 20,111 / processed 10,066 が正しい。
   ~15-30 分)・完走は複数セッション規模。47 代表元の 0 解で
   **K_circ(2,7,9) ≤ 27** (例外帯 m=b+2 の上界が b=7 で確定)。
   解ありなら K=28 (予算等号)。
+  - **r18 反論（08:58Z・実測）**: r19 の「再試行なし」診断は不完全。
+    08:35:56Z の直接実行失敗（nohup Permission denied）の 30 秒後、
+    08:36:26Z に sh 経由の再試行が成功（driver279-r18.log:
+    resumed from output/worklist/T28_279.state.json: yielded=41
+    processed=38 sols=0・SYM_REDUCE 47 代表元）。r18 driver は生存・
+    arr 39（151s）・arr 40（753s）完了・0 解・08:49Z 時点 yielded=42/47。
+    r19 driver 並走は無害（先に完走したセッションが出版。0解完走なら
+    K_circ(2,7,9)=27・m=b+2 例外帯）。死亡診断は saved_at 停滞だけではなく
+    driver ログ行数の増加でも行うこと（state は両 driver の書き込みが混在）。
 - T26_278: (2,7,8) T=26 完全決定 (実探索分母 2,058・yielded 分母 4,109)。
   完了時 0 解なら K_circ(2,7,8) ∈ {24,25} (例外帯予想 26 の反例)・
   解ありなら K=26。2026-12-07 に 4 arrangements 実行後一時停止
@@ -436,3 +445,39 @@ T=28 で witness が見つかれば K=28 (予算等号) で予測は即否定。
      計 ~340k restarts・4 seed で 31 点未発見 → m=16 プラトー候補
      (30 = 予算 32 − 2) を強化 (ヒューリスティック・非証明)。
      証拠: greedy_2_6_16_T31_r2513_report.json。
+
+## round18 (2026-12-08 08:58Z・対和パッキング K1848/K1849・catalog_check 10 セル・(2,6,17) witness 追証)
+
+1. **K1848 (対和パッキング精密化・バンド全域で空・proved)**: K1755 の
+   対和必要条件（2b 行の対和が [1,2m−3] に disjoint 収容・行サイズ≤3）
+   だけでは予算−1 上界はどこにも出ないことを 30 セルの完全 DFS scan で
+   確定。バンド 20 セル（b=5 m=13..18・b=6 m=10..20・b=7 m=8..10）は
+   すべて N=予算 で packing-feasible（witness 同梱）・較正 10 セルは
+   理論どおり（計数等号セル 9 個は count-infeasible・(2,5,7) は
+   packing-feasible）。予算−1 が真なら原因は対和条件の外の幾何。
+   → items/K1848-sumpack-refinement-band-vacuous.md
+   （sumpack_scan_20261208.json・sumpack_refine.js・sumpack_verify.py・
+   Python 独立検証 ALL PASS）。
+2. **K1849 (半普遍構成定理・proved・主成果)**: 1 ≤ b ≤ m ≤ 182 の全
+   16,652 セルで N=予算 の対和パッキングを構成的に生成（還元補題 L1-L5:
+   regime 1 m ≤ b+1 は全 m に明示構成・regime 3 は (b,3b+2) 基底 b≤60
+   から単調埋め込み・regime 2 は基底移動 + b 帰納）。JS 構成エンジンと
+   Python 独立再実装（コード非共有）の両方で 16,652/16,652 ALL PASS。
+   計数側も b=2..30 × m ≤ 5b の 1,885 セルで予算+1 は常に計数禁止。
+   系: この範囲のどのセルでも対和条件からは K ≤ 予算−1 が導けない
+   （対和手法の厳密な最適性）。予算−1 の値確定は decide か幾何構造論に
+   委ねられることが定理級で確定。→ items/K1849-sumpack-universal-constructive.md
+   （sumpack_construct.js・sumpack_construct_verify.py・sumpack_r3bases.json・
+   sumpack_construct_m182_digest.md）。
+3. **catalog_check 10 セル PASS（r17 繰越⑤解消）**: (2,6,m) m=11..17・
+   (2,5,m) m=18,19,20 を Python/Fraction 全 4-subset 双方向照合
+   （計 ~4.1 億 subset・cat_2_6_17 は 70,058,751 subset・約 14 分）。
+   全セル sets_equal・only_in_python=only_in_catalog=0
+   （cat_check_2_*.json.out 10 ファイル）。
+4. **(2,6,17) 32 点 witness 独立追証**: 並走出版済み（K1846 v2・6f7ed38b）
+   の witness を catalog-free witness_check.py で再検証・C(32,4)=35,960 組
+   0 違反（第2系統による追証）。
+5. **(2,5,17) T=30 decide は長期レーンに格下げ**: 予算タイトのため代表元
+   1 個だが sliceConfigs 列挙が 900s で未完（(2,7,10) T=29 と同型）。
+6. **T28_279**: r18 引継ぎ（ebc92d2b）は有効・driver 生存（上記反論）。
+   詳細は log/2026-12-08-dimcirc-worklist-round18-sumpack-refinement.md。
