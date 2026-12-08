@@ -1,6 +1,6 @@
 ---
 id: K1845
-title: K_circ(2,5,m)=30 の全 m≥17 での決定（b=5 列 tail の完全確定・30点 witness と cap 30 の一致・構造強制 SA）・m=14..16 の下界 26,27,28（witness）・(2,5,14) T=27 プール相対陰性・旧予想 K=m+12 の m=17 での反証
+title: b=5 列 m≥14 の完全決定 K_circ(2,5,m)=min(m+13,30)（予算等号・m=14,15,16 は 27,28,29 に・m≥17 は 30 に・いずれも witness と cap の一致・構造強制 SA）・(2,5,14) T=27 プール相対陰性の witness による反転・旧予想 K=m+12 の m=14..17 での反証
 kind: proposition
 status: proved
 topics: [circle-4, 3d-box, capacity, column-exact, budget-theorem, tail-determination, witness, greedy-search, worklist-protocol]
@@ -8,7 +8,7 @@ aliases: [b5 column tail 30 decided, circ 2 5 m19 equals 30, circ 2 5 m17 equals
 relations:
 - type: extends
   target: K1844
-  note: b=5 列の確定を m≥17 の全てに拡張（16, 18, 19, 21, 22, 23, 24, 25 に続き m≥17 はすべて 30）。m=13..16 は残り2値に窄化。round17 の更新予想 K=m+12（m=13..17）は m=17 で反証
+  note: b=5 列の確定を m≥14 の全てに拡張（16, 18, 19, 21, 22, 23, 24, 25 に続き m≥14 はすべて予算等号）。m=13 のみ残る。round17 の更新予想 K=m+12（m=13..17）は m=14..17 で反証
 - type: depends_on
   target: K1755
   note: 上界は行対和予算定理 K_circ(2,b,m) ≤ min(m+3b−2, 6b) = min(m+13, 30)（b=5・m≥17 で cap 30・全称証明+機械検証済み）
@@ -16,6 +16,27 @@ relations:
   target: K1843
   note: チェーン/プール拡張ルートは m=13,14 では予算等号に届かず（greedy が m=15..17 で下界を回復）、m=19 で greedy が cap 到達 witness を発見
 artifacts:
+- path: research/experiments/dimcirc-b7-round10-20261207/output/worklist/witness_2_5_14_27cap.json
+  role: data
+  note: 27点 witness（B(2,5,14)・汎用構造強制 SA anneal_2bm_gen.js・seed 9000・470,963 iters・7.5s）→ cap 27 と一致し K_circ(2,5,14)=27。greedy 180k restarts 陰性・プール相対陰性を反転。独立第2 witness は witness_2_5_14_27cap_b.json
+- path: research/experiments/dimcirc-b7-round10-20261207/output/worklist/wcheck_2_5_14_27cap.json
+  role: verifier
+  note: (2,5,14) 27点 witness 2個の三重検査（catalog-free Fraction 0 違反・カタログ交差 0・構造 行サイズ 2,2,2,3×7・Sum2 24個 disjoint ≤ 25）verdict PASS
+- path: research/experiments/dimcirc-b7-round10-20261207/output/worklist/witness_2_5_15_28cap.json
+  role: data
+  note: 28点 witness（B(2,5,15)・seed 8000・633,924 iters・13.2s）→ cap 28 と一致し K_circ(2,5,15)=28。独立第2 witness は witness_2_5_15_28cap_b.json
+- path: research/experiments/dimcirc-b7-round10-20261207/output/worklist/wcheck_2_5_15_28cap.json
+  role: verifier
+  note: (2,5,15) 28点 witness 2個の三重検査（Fraction 0 違反・カタログ交差 0・構造 行サイズ 2,2,3×8・Sum2 26個 disjoint ≤ 27）verdict PASS
+- path: research/experiments/dimcirc-b7-round10-20261207/output/worklist/witness_2_5_16_29cap.json
+  role: data
+  note: 29点 witness（B(2,5,16)・seed 7000・453,652 iters・12.2s）→ cap 29 と一致し K_circ(2,5,16)=29。独立第2 witness は witness_2_5_16_29cap_b.json
+- path: research/experiments/dimcirc-b7-round10-20261207/output/worklist/wcheck_2_5_16_29cap.json
+  role: verifier
+  note: (2,5,16) 29点 witness 2個の三重検査（Fraction 0 違反・カタログ交差 0/78,620・構造 行サイズ 2,3×9・Sum2 28個 disjoint ≤ 29）verdict PASS
+- path: research/experiments/dimcirc-b7-round10-20261207/scripts/anneal_2bm_gen.js
+  role: code
+  note: 汎用構造強制 SA（T∈[4b,6b]・行サイズ {2,3} 強制・move A/B/C/D/E・2語 Sum2 mask）。b=5 m=14,15,16 の cap witness 発見に使用
 - path: research/experiments/dimcirc-b7-round10-20261207/output/worklist/witness_2_5_17_30.json
   role: data
   note: 30点 witness（B(2,5,17)・構造強制 SA anneal_2bm_cap3.js・seed 999・iter 139,757・warm start は Sum2 欠落値 μ=10 の exact cover）。cap 30 と一致し K_circ(2,5,17)=30・旧予想 K=m+12（m=17 で 29）の反例
@@ -82,16 +103,20 @@ artifacts:
 - path: research/log/2026-12-08-dimcirc-round22-2517-30-anneal-maskfix.md
   role: log
   note: ラウンド22: (2,5,17)=30 witness 発見（構造強制 SA）・Sum2 mask バグ修正・(2,5,18)=30 の記録の経過
+- path: research/log/2026-12-08-dimcirc-round23-b5-m141516-cap-witnesses.md
+  role: log
+  note: ラウンド23: b=5 m=14,15,16 の cap witness 発見（汎用構造強制 SA）・b=5 列 m≥14 予算等号確定・r23 事前登録予測の即時確認の経過
 scope: >-
-  共円4点ゲームの 3D 箱 B(2,5,m) の容量について、K_circ(2,5,m)=30 が
-  全ての m≥17 で厳密に決定されたこと（下界: catalog-free 検証済み 30点
-  witness（m=17 は構造強制 SA・m=18 は構造強制 SA・m≥19 は greedy）の
-  id 保存埋め込み・上界: 行対和予算定理の cap 30）、
-  b=5 列の m=14..16 における下界（26, 27, 28・いずれも検証済み witness）、
-  (2,5,14) T=27 に対するプール相対の完全陰性、チェーン拡張の構造観察
-  （addable 点は新 z 層のみ・予算等号はチェーンでは m=12 まで）、
-  および旧予想 K=m+12（m=13..17）の m=17 での反証と
-  新作業予想 K=min(m+13,30)（予算等号）への更新。
+  共円4点ゲームの 3D 箱 B(2,5,m) の容量について、b=5 列が m≥14 の
+  全てで予算等号 K_circ(2,5,m)=min(m+13,30) に厳密に確定されたこと
+  （m=14,15,16 は 27,28,29・m≥17 は 30・いずれも下界は catalog-free
+  検証済み cap サイズ witness（構造強制 SA・各セル独立2個）・上界は
+  行対和予算定理の cap）、(2,5,14) T=27 のプール相対陰性・greedy 陰性
+  の witness による反転（非存在証明にならない3度目の事例）、
+  チェーン拡張の構造観察（addable 点は新 z 層のみ・予算等号は
+  チェーンでは m=12 まで）、旧予想 K=m+12（m=13..17）の m=14..17
+  での反証、および新作業予想 K=min(m+13,30)（予算等号）∀m≥13
+  （残る未判定は m=13 のみ・並走 decide 待ち）。
 ---
 
 ## 命題
@@ -117,31 +142,47 @@ scope: >-
    **旧更新予想 K=m+12（m=13..17）は m=17 で反証**（予想値 29 に対し
    K=30）。m=18 の予想値 30 は的中。
 
-2. **b=5 列 m=14..16 の下界（いずれも proved witness 下界）。**
-   - K_circ(2,5,14) ≥ 26（チェーン witness・addable 136=(0,3,13)）→ {26,27}
-   - K_circ(2,5,15) ≥ 27（greedy witness）→ {27,28}
-   - K_circ(2,5,16) ≥ 28（greedy witness）→ {28,29}
-   - K_circ(2,5,17) = 30・K_circ(2,5,18) = 30（命題1）
-   単調性（B(2,5,m) ⊂ B(2,5,m') で id 保存）により
-   K_circ(2,5,m) ≥ 30 が全 m ≥ 17 で成り立つ。m=14..16 の witness は
-   `wcheck_2_5_14_19_witnesses.json` で catalog-free 検証済み。
+2. **K_circ(2,5,14) = 27・K_circ(2,5,15) = 28・K_circ(2,5,16) = 29
+   （いずれも cap 到達 witness による厳密決定・予算等号）。**
+   汎用構造強制 SA（anneal_2bm_gen.js・T<6b に行サイズ {2,3} 構造を
+   一般化・move A/B/C/D/E・2語 Sum2 mask）が各セルで cap サイズの
+   witness を発見（各セル2個の独立 witness）:
+   - m=14: 27点（seed 9000・470,963 iters・7.5s / seed 509000・
+     629,960 iters・10.1s）→ cap min(14+13,30)=27 と一致し **K=27**。
+   - m=15: 28点（seed 8000・633,924 iters・13.2s / seed 508000・
+     261,614 iters・5.3s）→ cap 28 と一致し **K=28**。
+   - m=16: 29点（seed 7000・453,652 iters・12.2s / seed 507000・
+     716,657 iters・19.3s）→ cap 29 と一致し **K=29**。
+   全 witness 三重検査済み（catalog-free Fraction・カタログ交差・
+   構造検査: 行サイズは 2^c・3^a（c=6b−T）・Sum2 2T−8b 個 distinct
+   ≤ 2m−3）。**旧予想 K=m+12 は m=14,15,16 でも反証**（予想値
+   26,27,28 に対し K=27,28,29）。単調性により K_circ(2,5,m) ≥ 29
+   (m≥16)・≥30 (m≥17)。**b=5 列は m≥14 の全てで予算等号
+   min(m+13,30) に確定**（m=13 のみ並走 decide 待ち）。
+   注意: T<6b では行サイズ {2,3} 以外（1 を含むパターン等）も
+   予算上可能だが、K の決定は witness（検証済み）と cap [K1755] のみに
+   依存し、SA の探索構造の完全性には依存しない。
 
-3. **(2,5,14) T=27 のプール相対完全陰性（全称ではない）。**
+3. **(2,5,14) T=27 のプール相対陰性は witness により反転された。**
    23点プール（T23_2510 census 2158件）k=4 拡張: 711 基底・0 witness。
    24点プール（301件）k=3 拡張: 102 基底・0 witness。25点プール（37件）
    チェーン（全 k）: 最大 26。greedy T=27（180k restarts・warm 26）も
-   best=26。K_circ(2,5,14) ∈ {26,27} は T=27 decide で決着。
+   best=26。**しかし命題2 の 27点 witness が実在した**（構造強制 SA が
+   7.5s で発見）。プール相対陰性・greedy 陰性は非存在の証明にならない
+   3度目の確定事例（(2,4,14) 24点 [K1755 命題4]・(2,5,17/18) 30点に続き）。
+   教訓: cap セルの witness 探索は行対和構造を強制した SA が greedy より
+   桁違いに強力。
 
 4. **構造観察（有限実験に基づく・全称主張ではない）。**
    チェーン拡張の addable 点は常に最新 z 層のみに現れ、成長は
    約 +1点 / 1-2層。m=8..12 の予算等号列はチェーンでは m=12 で終わり、
    greedy が m=15..17 で下界を予算−1まで回復、m=19 で cap 30 に到達。
    旧更新予想 K_circ(2,5,m) = m+12（m=13..17）・=30（m≥18）は
-   **m=17 で反証**（構造強制 SA が 30点 witness を発見・K=30）。
-   生存範囲は m=13..16。**新作業予想: K_circ(2,5,m) = min(m+13, 30)
-   （予算等号）∀m≥13**（m=17,18 が新たに支持・m=14,15,16 は
-   T=27/28/29 witness 未発見・T<6b では行2点を許す構造強制への
-   一般化が必要）。並走セッションの事前登録予測
+   **m=14..17 の全てで反証**（構造強制 SA が各 cap の witness を発見）。
+   **新作業予想: K_circ(2,5,m) = min(m+13, 30)（予算等号）∀m≥13 は
+   m≥14 で全て確定済み**（r23 セッションの事前登録予測（11:02Z・
+   b=5 m=14,15,16 → 27,28,29）と一致・r22 セッションの独立発見による
+   即時確認）。残るは m=13 のみ。並走セッションの事前登録予測
    K_circ(2,5,13)=26（m+13・予算等号）は m=13 decide で判定される。
 
 ## エピステミック状態
@@ -151,12 +192,15 @@ scope: >-
   有限観察。
 - 構造強制 SA は発見手段（ヒューリスティック）であって証明の一部では
   ない。witness の効力は三重検査（catalog-free Fraction・カタログ交差・
-  構造検査）で独立に確定される。
+  構造検査）で独立に確定される。T<6b の行サイズ {2,3} 構造は必要条件
+  （行 cap 3 は共線・Sum2 disjoint は [K1755/K1848]）に基づく探索制限で
+  あり、K の決定（witness + cap）はこの制限の完全性に依存しない。
 - ツールノート: 旧 anneal_2bm_cap.js の Sum2 mask は JS `1 << s` を
   使用し s=31 で負化（pair-sum 31 の行が crash/黙禁止）・s=32,33 は
   ビット折り返しで sum 1,2 と偽衝突した。m=18 witness は独立検証済み
   で効力に影響なし。修正版（2語 mask [lo,hi]・move C/D 追加）が
-  `scripts/anneal_2bm_cap3.js` として出版済み。
+  `scripts/anneal_2bm_cap3.js` として、T<6b 汎用版（行サイズ {2,3}・
+  move E）が `scripts/anneal_2bm_gen.js` として出版済み。
 - greedy 陰性（m=14 T=27 の未到達）は証明にならない。
   m=17/18 T=30 の greedy 陰性は witness 発見で解消済み。
 - m=13 の T=26 decide は並走セッションのレーン（事前登録 55d23c3d）。

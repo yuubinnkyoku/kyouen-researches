@@ -1,0 +1,9 @@
+{
+ "box": [2, 5, 14],
+ "finder": "anneal_2bm_gen.js (generalized structure-forced SA, T<6b, moves A/B/C/D/E, two-word Sum2 mask)",
+ "seed": 9000,
+ "iters": 470963,
+ "wall_ms": 7474,
+ "note": "27-point witness at the cap min(m+13,30)=27. Overturns greedy 180k-restart negativity (best=26) and pool-relative negatives for T=27 [K1845 prop 3]. Independent second witness in witness_2_5_14_27cap_b.json",
+ "witness": [3, 6, 10, 13, 14, 21, 26, 33, 38, 44, 59, 65, 66, 75, 79, 80, 81, 91, 92, 107, 112, 125, 128, 130, 132, 137, 138]
+}
