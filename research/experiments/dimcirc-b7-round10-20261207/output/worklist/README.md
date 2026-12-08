@@ -718,3 +718,40 @@ T=28 で witness が見つかれば K=28 (予算等号) で予測は即否定。
    エピステミック状態: 命題1・2 は witness（完全4組検査・Fraction 厳密）
    と出版済み予算定理による厳密決定。SA は発見手段（ヒューリスティック）
    であって証明の一部ではない。m=13..16 の各値は未決定のまま。
+
+## round23 pre-registration (2026-12-08 11:02Z・BEFORE launch: b=6 cap tail (2,6,20) T=36 + T<6b 構造強制 SA 一般化 (b=5 m=14..16・b=6 m=18,19)・r23 セッション所有)
+
+- **インシデント開示 (10:55:55Z・commit 00a05abb)**: 本セッションの最初の
+  事前登録 push は get_file_contents の返り構造誤読 (result.content 配列の
+  [1].resource.text でなく r.content を読み) 空本文 + 追記節のみを push し
+  README を 7 秒間 clobber した。**r22 セッションの round22 push
+  (10:56:02Z・cdeff57d) が clobber 前の全内容を基に復元したため実害は
+  消失** (現 README は完全・当該 round23 節は消滅)。教訓: push 前に
+  抽出結果が本文先頭 ("# worklist") で始まることを必ず検査する
+  (本 push で実装済み)。
+- **対象 1: (2,6,20) T=36 (6b cap セル・b=6 で 6b cap に届く最小 m)**:
+  cap = min(20+16, 36) = 36 [K1755]。現状 {33..36} (下界 33 = m=18
+  witness の id 保存埋め込み・上界 36)。**36 点 witness 発見で
+  K_circ(2,6,m) = 36 (∀m ≥ 20) が tail 一括確定**。不発なら tail 未解決
+  のまま (cap での deficit のヒューリスティック傍証・非証明)。
+  手法: 出版済み anneal_2bm_cap3.js (2語 Sum2 mask 修正 + move C/D)。
+  カタログ cat_2_6_20.json は未生成 → box_catalog.js (2 6 20) で生成し
+  **catalog_check.py 独立検証 (C(240,4)=134,797,054 subset) を出版前に
+  実行**。
+- **対象 2: T<6b 構造強制 SA の一般化 (r22 round22 記載の未着手課題)**:
+  6b 未満の cap セル (b=5 m=14..16 T=27..29・b=6 m=18,19 T=34,35) は
+  行サイズ 3 固定の pigeonhole が使えず、行サイズ 0..3 のパターン探索
+  (対和必要条件 [K1755・K1848]: 行 cap 3・全行内対和の [1,2m-3] 内
+  disjoint は safe set の必要条件) への一般化が必要。
+  warm start は K1848 sumpack_scan (b=5 m=13..18・b=6 m=10..20 の
+  packing witness 同梱) から。
+  **予測 (登録)**: r22 の新予想「K_circ(2,5,m)=min(m+13,30) ∀m≥13」に
+  沿い b=5 m=14,15,16 は **witness 発見 → K=27,28,29 (予算等号)**。
+  b=6 m=18,19 は不確実 (m=10..18 が deficit−1 帯・等号復帰地点不明)。
+  いずれも witness 発見時のみ値更新 (不発は非証明)。
+- **事前予測 (対象 1・全 run 実行前)**: 一次予測 **witness 発見 →
+  K_circ(2,6,20)=36 (cap 等号)**。対抗仮説: deficit−1 帯の延長で 35。
+  anneal/greedy 不発はいずれも排除しない (35/36 の決定判定は decide
+  長期レーンに委ねる)。
+- **非目標**: (2,7,8) (r22 greedy 実行中)・T26_2513 (r17 所有)・
+  N(m) DP (並走セッション)・n11 レーン一式・(2,5,17) (r22 が決定済み)。
