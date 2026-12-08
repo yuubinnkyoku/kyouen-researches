@@ -1,9 +1,41 @@
 {
- "box": [2, 5, 17],
- "finder": "anneal_2bm_cap3.js (structure-forced SA, moves A/B/C/D, two-word Sum2 mask fix)",
- "init": "warm start from exact-cover structural state (missing Sum2 value mu=10)",
- "seed": 999,
- "iters": 139757,
- "wall_ms": 17112,
- "witness": [6, 10, 13, 16, 26, 27, 30, 37, 53, 54, 63, 67, 69, 74, 88, 94, 98, 101, 105, 115, 118, 120, 129, 131, 141, 142, 152, 155, 162, 169]
+ "box": [
+  2,
+  5,
+  17
+ ],
+ "anneal_size": 30,
+ "witness": [
+  1,
+  2,
+  5,
+  11,
+  16,
+  25,
+  26,
+  30,
+  33,
+  46,
+  59,
+  60,
+  69,
+  71,
+  73,
+  84,
+  93,
+  117,
+  127,
+  132,
+  138,
+  142,
+  144,
+  147,
+  149,
+  150,
+  155,
+  158,
+  164,
+  168
+ ],
+ "source": "anneal_2bm_cap.js structure-forced SA (seed 91001, iter 230363, wall 4.6s) - all-rows-3 forced by 6b cap + K1755 row cap, Sum2 hard constraint, catalog violation score"
 }
