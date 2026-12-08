@@ -1,0 +1,9 @@
+# lane 5160/5746 combined pre-verify #2 header
+snapshot: 2026-12-08 ~17:43-44Z (local cp of both lane output dirs; drivers LIVE)
+TOTAL BAD rows: 0
+in-flight at snapshot (NOT verdicts): 5160 r1417 (15M 4/4 INDET -> 30M escalation,
+  30M pp1 result=1 @19,965,303 complete, pp2+ running); 5746 r5408 (gate 15M pp1
+  result=2 @5,885,787 complete, pp2+ running).
+NOTE: the parser's WIN/LOSS lists include these two in-flight rows (verdict of
+the single complete pass); completed-row counts are 5160: 21 (13W/8L),
+5746: 18 (3W/15L).
