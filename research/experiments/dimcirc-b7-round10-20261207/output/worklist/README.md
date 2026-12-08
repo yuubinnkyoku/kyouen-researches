@@ -125,6 +125,12 @@ T24_277 は yielded 20,111 / processed 10,066 が正しい。
   k=1,2 とも 0 witness・catalog-free Python Fraction 87×C(25,3) 独立一致)。
   (2,7,9) の 27 点 witness と同様の極大性。K=26 とすれば全 26 点解は
   本 witness と共有点 ≤24 (非証明の K=25 傍証が更に 1 つ追加)。
+  **【12:30Z・系 (厳密)】cross-b 埋め込み系**: witness の B(2,8,8)・
+  B(2,9,8) 埋め込み (base_2_8_8_from_278_25.json・base_2_9_8_from_278_25.json・
+  wcheck_embed_278_25.json・両方 catalog-free 検査 safe) により
+  **K_circ(2,8,8) ≥ 25** (r25 セル・{23..29}→{25..29})・
+  **K_circ(2,9,8) ≥ 25** (r26 セル・{23..31}→{25..31})。
+  r25/r26 の事前予測区間 ({27,28,29} / 29 予測) は影響なし。
 - **b=7 列 m=11,12 sweep (r19 セッション所有・08:46Z)**: (2,7,11) は予算
   min(m+19,42)=30・既知下界 28 (witness_2_7_10_28 の id 保存埋め込み)。
   (2,7,12) は予算 31。埋め込み拡張 (scan_addable) + greedy (warm) で

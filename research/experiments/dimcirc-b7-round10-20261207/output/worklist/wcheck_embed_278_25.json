@@ -1,0 +1,32 @@
+{
+ "tool": "witness_check.py (catalog-free Fraction)",
+ "files": [
+  {
+   "file": "output/worklist/base_2_8_8_from_278_25.json",
+   "box": [
+    2,
+    8,
+    8
+   ],
+   "size": 25,
+   "distinct": 25,
+   "quads_checked": 12650,
+   "forbidden_quads": 0,
+   "safe": true
+  },
+  {
+   "file": "output/worklist/base_2_9_8_from_278_25.json",
+   "box": [
+    2,
+    9,
+    8
+   ],
+   "size": 25,
+   "distinct": 25,
+   "quads_checked": 12650,
+   "forbidden_quads": 0,
+   "safe": true
+  }
+ ],
+ "note": "Cross-b embedding corollary of witness_2_7_8_25.json: K_circ(2,8,8) >= 25 and K_circ(2,9,8) >= 25 (both were >= 23 via (2,6,8)). Cells owned by r25/r26; interval updates: (2,8,8) {25..29} (cap 29 per K1755 full-branch formula, round26 correction), (2,9,8) {25..31} (cap 31)."
+}
