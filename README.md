@@ -135,3 +135,71 @@ READMEと主要な研究ノートでは、基本的に次の意味で使いま�
 | 幅w固定長m可変の標準整数格子; 連続整数行 | [K0799](research/knowledge/items/K0799-width66-pw32-plateau-completion.md) · proved | strong; conditional | all-safe-grundy; P(66)=32 は全称・全 m≧1・全安全局面 | mathematical-proof | 窓マスク完備候補生成（mod 9×11・unique=maximal 3,300）+ bit-set DFS level 17 全滅（maximal mask 3,300の全走査・REST6 2フェーズ・ノード上限チャンク・lastDone冪等再開）+ K0797 g0≧2 convention-B classMax 会計 + 2210 witness 下界; S*制御（w26 L12・width65-pruning-audit実装）・2210 witness下界（v-span 94）・ノード会計のチャンク毎検証（54,811,799=34,019,316〔chunks 1-14〕+20,792,483〔chunks 15-23〕）・unique=maximal=3,300は各チャンク実行で再確認; heavy bandはw=65と同じ非単調構造でほぼ同じ位置: 第一帯~772..999・~1000 dip・第二帯~1190..1313（w=65は1190..1302）→1314以降は軽い帯（5.8k..7.5k/mask）が残り約3/5を占めた。総ノード54.8Mはw=65実績42.6Mの×1.29（成長則~1.35と整合）で外挿~55Mと一致。resume_from=lastDone規約（+1するとmaskを飛ばす）を厳守し境界gapは0件 |
 | 幅w固定長m可変の標準整数格子（証明方法論の有効範囲）; 連続整数行 | [K0800](research/knowledge/items/K0800-joint-g0-accounting-w114.md) · proved | strong; conditional | all-safe-grundy; level 17 全滅 ⟹ P(w) ≤ 32 論法の非標準形（g0 ≥ 2）側の前提が全 w ≤ 114 で正当 | mathematical-proof, exhaustive-enumeration | 全 (a,u)（coprime CRT独立走査）で joint 生存数; DFS ≡ BFS ≡ 直接ブルートフォース（size29）・K0797既知値再現（s27:16@343・s28:16・s29:17@31）・K0797失敗witness (0,1)@31 s29の17行生存再現（誤殺でないことの確認）・cm49≡cm343; K0797の『w≥85は会計不成立（g3）・合同式以外の手法が必要』は訂正: 単一法classMax=17でもjoint証明書は存在した。正しい会計量はjoint通過数で、単一法classMax<17は1法証明書の特別例。ただしK0785(P(83)≥34)によりlevel 17 extinctionはw≥83で偽なので、P(w)への実務的寄与はw≤82で尽きる。本結果の価値は方法論的（合同証明書の到達限界精密化・法リスト冗長性発見・K0797見立ての訂正）。g3 size39..44(w=115..132)はDFS予算内(120M/25M nodes, depth 6)でopen。 |
 | 幅w固定長m可変の標準整数格子; 連続整数行 | [K0801](research/knowledge/items/K0801-width67-pw32-plateau-completion.md) · proved | strong; conditional | all-safe-grundy; P(67)=32 は全称・全 m≧1・全安全局面 | mathematical-proof | 窓マスク完備候補生成（mod 9×11・unique=maximal 3,300）+ bit-set DFS level 17 全滅（maximal mask 3,300の全走査・REST6 2フェーズ・ノード上限チャンク・lastDone冪等再開）+ K0797 g0≧2 convention-B classMax 会計 + 2210 witness 下界; harness制御（w64/65/66のunique=maximal完全再現）・w=66前置区間一致（chunks 1-2 word-ops完全一致）・ノード会計のチャンク毎検証（78,319,651=60,000,000〔chunks 1-23〕+16,800,000〔chunks 24-30〕+1,519,651〔chunk 31完走分〕）・2210 witness下界（v-span 94・K0798で再計数済み）; heavy band構造はw=65/66と同一位相だが第一帯入り口は約3倍重い（~343k/mask）: 第一帯~770..987 → dip ~987..1155（~14.3k/mask）→ 第二帯~1190..1320 → 以降軽い帯~7..13k/mask。第二帯終点は右肩上がり則1302→1313→1320を維持（窓位相は法9×11の構造で決まり終点はwとともに右へずれる）。総ノード78.3Mはw=66実績54.8Mの×1.43（成長則~1.35よりやや高く第一帯加重の反映）。resume_from=lastDone規約を厳守し境界gapは0件 |
+| 幅w固定長m可変の標準整数格子; 連続整数行 | [K0802](research/knowledge/items/K0802-width68-pw32-plateau-completion.md) · proved | strong; conditional | all-safe-grundy; P(68)=32 は全称・全 m≧1・全安全局面 | mathematical-proof | 窓マスク完備候補生成（mod 9×11・unique=maximal 3,300）+ bit-set DFS level 17 全滅（maximal mask 3,300の全走査・REST6 2フェーズ・ノード上限チャンク・lastDone冪等再開）+ K0797 g0≧2 convention-B classMax 会計 + 2210 witness 下界; ネイティブNode.js全幅再実行（from=0・単一連続・96,626,896 nodes・leaves=0・生残0）・交差制御3種（chunks 1-6 wordOps完全一致・classifyOne mask 788/807 node数完全一致・w26 L12 S* 1生残）・harness制御（w64/65/66/67のunique=maximal完全再現）・2210 witness下界（v-span 94・K0798で再計数済み）; heavy band構造: 第一帯~770..984（~46..480k/mask・最重要部は880..890の~480kで局在）→ ~1000沈み込み（~17k/mask）→ 第二帯~1190..1308（~31..240k/mask）。第二帯終点はw=67の1320を下回り右肩上がり則1302→1313→1320はw=68で反例（終点はmask位相で単調に右へずれるわけではない）。総ノードは2経路で92.8M（継続走査+gap証明）と96.6M（単一連続再実行）— 後者がgapなしの全走査。ネイティブNode実行はsandbox実行の約70倍高速（2.4M chunkあたり0.84秒）で以後のw掃引の実行コストの壁は実質的に消滅 |
+| level 17 標準形掃引 harness（mod 9×11・(a,u) 全列挙窓マスク）; L=17・mod 9×11 窓マスク生成・連続整数行 | [K0803](research/knowledge/items/K0803-maximal-mask-plateau-universal.md) · proved | strong; conditional | all-safe-grundy; 全幅 w≧99（掃引 mask 構造に関する全称・上限なし） | mathematical-proof, exhaustive-enumeration | 周期性補題 + パターン順序同型 + CRT popcount 積 + popcount ギャップ [7,17] 空き + big パターン全通過 + 小パターン支配補題（w=99 exhaustive 計算 3,630/3,300 が基底）; 4 機械検査（periodicity99・CRT 不一致 0・gap7to17Empty・dominationCheck 例外 0）PASS・sampled 9 幅の直接 exhaustive が理論値と完全一致・広幅プローブ w=296/396（unique 増加と maximal 不変の両面を実証・w=396 は unique の理論会計と完全一致）; maximal-mask-saturation-20261113 の有限観測（w=62..132・maximal 3,300 プラトー）の予想『w<198 まで維持』を支配補題で全 w≧99 に拡張して全称定理に昇格。L≠17 は未検証（L≦12 では小パターンが早期参入し要再検証）。w≧198 帯の unique の増加様式は \|T(w)\|=k\|P\|+\|P∩[0,rem)\|≧17 の会計で完全に決定可能（閉形式） |
+| 幅w固定長m可変の標準整数格子; 連続整数行 | [K0804](research/knowledge/items/K0804-width69-82-pw32-plateau.md) · proved | strong; conditional | all-safe-grundy; P(w)=32 (w=69..82) は全称・全 m≧1・全安全局面 | mathematical-proof | 窓マスク完備候補生成（mod 9×11）+ bit-set DFS level 17 全滅（maximal mask 3,300の全走査・REST6 2フェーズ・lastDone冪等再開）× 2独立実装 + K0797 g0≧2 convention-B classMax 会計 + 2210 witness 下界; 2独立実装の二重走査（全幅leaves=0・生残0・uniqueMasks 14/14一致）・回帰制御（w=68 96,626,896 nodes完全再現・w=69..72ノード総数一致）・w=26 L12制御S* 1生残・K0803とのmaximal 3,300整合; 総ノードは2実装・2プロトコルで4組の値が存在する（詳細はdual_run_independent_sweep.json）。独立実装の単一連続（clean）走査値: w69 122,980,751 / w70 160,083,797 / w71 202,737,214 / w72 255,040,369 / w73 278,993,737 / w74 343,218,984 / w75 416,763,974 / w76 509,510,835 / w77 615,580,292 / w78 747,684,447 / w79 915,374,175 / w80 1,103,319,150 / w81 1,318,611,397 / w82 1,593,581,640。2.4M cap連続値は各state_wXX.json参照。成長率~1.20..1.22/w。uniqueMasksはw≧73で3300を超えて増加（小パターン\|P\|≦6の\|T\|≧17参入）するがmaximalは全幅3300のまま（K0803支配補題と整合） |
+| level 17 標準形掃引 harness（mod 9×11・(a,u) 全列挙窓マスク）; L=17・mod 9×11 窓マスク生成・連続整数行 | [K0805](research/knowledge/items/K0805-mask-census-closed-form.md) · proved | strong; conditional | all-safe-grundy; 全幅 w≧17（センサス関数 unique(w)/maximal(w) に関する全称・上限なし） | mathematical-proof, exhaustive-enumeration | prefix 単射（w=17..98 衝突 0）+ 通過条件の閉形式 + 区間支配判定（ordered pair 完全走査）+ w≧99 反鎖 3300 + 全既知観測点との一致; 検証器は K0803/K0804 の全 published 制御点（census 18 点・dual-run unique 14 点・unique(296)=3663・unique(396)=3960・maximal(99..132)=3300）を内部 assert で照合・w=73 の非 maximal 13 mask の支配例を直接検出（\|P\|=21 ⊂ \|P'\|=35）し per-width 直接 pairwise 計算と一致; K0803 は maximal=3300 を w≧99 で証明したが 66..98 は有限測定（サンプル点）だった。本項目は 66..98 の全整数幅を区間支配判定で厳密化し、unique の全幅閉形式（K0803 note の予告を実現）と 3 つの鋭い閾値（unique 3630 は w=96・初出現 w=37・maximal 3300 は w=66 から）を確定。小パターン参入窓 [265,286]/[309,363]/[529,561] により広幅帯の unique が一括ではなく段階的増加であることも確定（unique(265)=3632・unique(561)=3993=3,994−1〔空〕）。L≠17 は K0803 と同じく未検証 |
+| 幅w固定長m可変の標準整数格子; 連続整数行 | [K0807](research/knowledge/items/K0807-width83-positive-control-revival-point.md) · proved | strong; conditional | all-safe-grundy; w=83..86の生残パターン完全特定は各幅全3,300 maximal maskの全走査による全称（有限計算）。P(83)..P(86)≥34は全m≥1でのwitness | mathematical-proof, exhaustive-enumeration | 幅83..86 REST6 level 17 掃引完走（2.42G / 2.88G / 3.48G / 4.25G nodes）+ 生残mask・生残集合の帰属再現（probe・制御込み）+ REST16 16法再検査 + 11050円全窓の直接列挙一致（2/4/6/10窓）+ R'≤1e6 実現スキャン（realizerは5525のみ・修正checkでw84/85再スキャン済み）; probe の帰属（w83: mask456/3119・w84: mask456/1909/2612/3119・w85: +2696/3052・w86: +126/169/1376/3249・各1 leaf）・w83公表生残のbit-exact再現・11050円の独立直接列挙（w83 2窓・w84 4窓・w85 6窓・w86 10窓・34点17行）・REST16再検査（全幅全通過）・実現スキャン（1,964円・realizer 5525 のみ・修正checkでw84..86全パターン再確認）・w84 node総数2回の独立完走で一致（2,876,302,072）・state_w83..w86.json; w=83 は K0797 会計（g0≥2形・w≤84）の範囲内だが、witness が既知のため level 17 全滅は P≤32 を与えない（K0804の限界どおり）。本項の価値は (i) 掃引機の生存検出感度の正制御が4幅で通過（w≤82全滅の信頼性の実証的裏付け）・(ii) 復活点の実測確定・(iii) 生残パターンの孤立性（realizerは11050円のみ）・(iv) 事前予測プロトコルの反証→原因特定→修正→的中→的中のサイクル（w84手書き予測leaves=2は窓列挙の数え落としで反証・実窓は4 → 修正された機械census予測は w85 leaves≥6 がちょうど6・w86 leaves≥10 がユニークちょうど10で連続完全的中）。教訓: (1) 生残数の事前予測は必ず機械による窓全列挙から導出する。(2) aborted chunk 境界で leaf が二重計上されうる（w86で初観測: leaves計上11 vs ユニーク10）・生残数は survPats の unique 化で読むこと |
+| 6×m・5×m（q=5,6,8・q=6）; q点共円・共線禁止・標準整数格子 | [K0810](research/knowledge/items/K0810-sat-row-deficient-witnesses.md) · proved | weak; conditional | root; (6,5) m=22・(6,6) m=17,19・(6,8) m=12..17・(5,6) m=16,17,19 の各盤 | exact-search, independent-enumeration | SAT model（全witnessがcensus不使用独立検証で safe+maximal PASS）; 別プロセスでの再検証・2ソルバ相互検証・全列挙制御（2×8/2×9）・fuzz 800題; 下界更新のみ。timeout した m（(6,8) m=18・(5,6) m=18・(5,7) m=19・(6,7) m=20・(6,6) m=18,20,21）は未解決であり不在証明ではない。(5,7) m=19 は fastsat seed portfolio（5設定・110-125k conflicts/run）でも抵抗 |
+| 6×m・5×m（q=5,6,8・q=6）; q点共円・共線禁止・標準整数格子 | [K0811](research/knowledge/items/K0811-sa-row-deficient-witnesses.md) · proved | weak; conditional | root; (6,5) m=22..28・(6,6) m=17..21・(5,6) m=16..18・(6,8) m=12..15 の各盤 | independent-enumeration | witness座標（全witnessがcensus不使用独立検証で safe+maximal PASS）; 別アルゴリズム（石ペア直線・石3点組円の全列挙・整数演算のみ）による安全性・極大性の直接判定; 下界更新のみ。抵抗した m（(6,5) m=29,30・(6,6) m=22・(5,6) m=19・(6,8) m=16・(5,7) m=19,20）は未解決であり不在証明ではない。(5,6) m=19 はその後 fastsat seed portfolio が SAT 解決（下界20・K0810） |
+| 幅w=2..5固定長m可変の標準整数格子; 連続整数行・円はa≠0の真円（直線は含めない）・系はq>P(5)=8かつq>5 | [K0813](research/knowledge/items/K0813-width2-5-circle-point-max-and-q9-q10-row-formula.md) · proved | strong; conditional | all-safe-grundy; P(w)はw=2..5で全称決定・系は(w=5,q≥9)で全m≥1・全安全局面 | mathematical-proof, independent-enumeration | witness円(2x−3)²+(2y−3)²=10（整係数形x²+y²−3x−3y+2=0・行0..3各2点）とP(5)別witness円(2x−7)²+(2y−7)²=50; 対偶導出（K0069/K0070/K0077/K0331の確定M値とK0767系）がwitness下界と完全一致・全円列挙スクリプトで窓内最大一致; P(w)表はw=2..82で連続に。P(17)=P(18)=16はK0778で全称確定。 |
+| 6×m（q=5,6,7,8）・5×m（q=6,7）・6×12（q=8）; q点共円・共線禁止・標準整数格子 | [K0815](research/knowledge/items/K0815-witness-column-extension-kissat-bounds.md) · proved | weak; conditional | root; (6,5) 6×29,30・(6,6) 6×22,23・(5,6) 5×20,21・(6,7) 6×20,21・(6,8) 6×18 の各盤の欠損極大witness・6×12 q=8 の37石極大安全配置 | independent-enumeration | witness座標（全witnessがJS census不使用独立検証器とPython別実装検証器の2系統で safe+maximal PASS）; 別言語・別アルゴリズム（石ペア直線・石3点組円の全列挙・Fraction厳密演算）による直接判定の一致; 下界更新のみ（第1〜3弾）。第4弾で6×12 q=8 cap=36 が UNSAT（totalizer+lex 符号化 10,225,097 conflicts・K0810元符号化 20,469,242 conflicts の2符号化で一致）に決着し、6×12 q=8 最小極大サイズ=37 が確定。第5弾で 6×30 (q=5)・6×23 (q=6) に欠損極大witnessが実在し M_{6,5}=30・M_{6,6}=23 の可能性が反証。6×31 (q=5)・6×24 (q=6)・5×22 (q=6)・6×22 (q=7) は未決着であり不在証明ではない（6×21 q=7 は第7弾でwitness実在・6×22 q=7 class {2} は単発280秒5.04M conflictsでINDET）。6×19 (q=8) は K0818（全35正準欠損クラスのclass-split UNSAT）で・5×20 (q=7) は K0816 で欠損極大不在が確定済み。5×19 (q=7) は K0738–K0759 の occupancy 完全列挙で不在が確定済み（第3弾参照） |
+| 幅7固定長m可変（m ≤ 15001）の標準整数格子; 真円（a≠0）・連続整数行 7 本・弦上界と R 上界の両検証範囲内 | [K0830](research/knowledge/items/K0830-seven-row-ten-point-circle-classification.md) · computed | strong; conditional | all-safe-grundy; ≥10点円の分類は 7×m・m ≤ 15001 で完備（弦 ≤ 15000・R ≤ 10¹⁵） | mathematical-proof, independent-enumeration, exhaustive-enumeration | 定理A: m ≤ 1079 は 50 族のみ（stripsearch_u 1078）。定理B: 例外は弦 1079・R=2353705250 のみ（stripsearch_u 15000・stripsearch R ≤ 10¹⁵ 一致）。50 族の位置数 m−7/族は代数的に厳密（α ∈ [3.5, m−4.5] の半整数）。; crosscheck.js（独立実装・R ≤ 10⁶）と例外表現直接全走査の一致; 弦 > 15000 かつ R > 10¹⁵ の追加例外の不在は主張しない。例外が無限族か sporadic かは open。 |
+| 幅w固定長m可変の標準整数格子（w×m・全m≥1）・禁止族=直線と円; 連続整数行・セル数≥q−1（(2)(3)(5)の盤面条件） | [K0855](research/knowledge/items/K0855-q23-complete-degeneracy.md) · proved | strong; conditional | all-safe-grundy; q∈{2,3}・全w≥1・全m≥1・全安全局面 | mathematical-proof, exhaustive-enumeration | 2点の直線決定性・3点の共線/外接円二分と定義展開; 全曲線census 5検査・14構成全PASS・部分集合全列挙・Grundy完全逆算（q23_degeneracy_check.py）; q=3 では def-mode SAT 符号化は全幅で 2石witness を返す(正の制御族)。欠損 witness 探索・M 値確定の全てが q∈{2,3} で閉形式で解決する |
+<!-- END GENERATED SOLUTION STATUS -->
+
+## 読み方
+
+- 現在の研究結果と未解決問題：[knowledgeの入口](research/knowledge/README.md)、[全K項目](research/knowledge/generated/index.md)、[検証境界・警告](research/knowledge/generated/summary.md)。
+- ルール・使い方・証明方式：[reader向け文書](docs/README.md)。
+- 再現コード・入力・出力・監査：[実験の入口](research/experiments/README.md)。
+- 発見順・判断・失敗：[研究ログ](research/log/README.md)。旧計画・撤回済みまとめ・当時の索引：[archive](research/archive/README.md)。
+- 構造整理の履歴とprovenance：[MIGRATION](research/MIGRATION.md)。
+
+## リポジトリ構成
+
+```text
+research/
+  knowledge/       現在知識の正本items、生成ビュー、schema、語彙、template
+  experiments/     再現可能な実験単位：scripts、input/output、report、hash
+  log/             研究の時系列、発見・失敗・引き継ぎ
+  archive/         歴史的資料、旧索引、移行時のpath対応表
+  README.md        研究全体の恒久的な入口
+  MIGRATION.md     移行履歴
+docs/             現在有効なreader向け説明
+results/          公開・横断集計のmachine-readable outputs
+certificates/     証明書の案内・公開資産
+tools/knowledge/  knowledge検査・生成と参照検査
+cpp/              共通C++ solver・証明書生成器・検査器
+scripts/          共通再現runner・監査・共有研究ライブラリ
+rust/             独立verifier
+Kyouen/           Leanのルール・証明書健全性定理
+```
+
+実験固有の小さな出力は各experimentのoutputに置き、横断集計をresultsに置きます。
+巨大証明書の圧縮配布とhashは[release-assets](release-assets/README.md)を参照してください。
+
+## ビルドと検査
+
+repo rootで実行します。
+
+```sh
+uv sync --locked
+uv run --locked python tools/knowledge/check.py
+uv run --locked python -m unittest discover -s tools/knowledge/tests
+uv run --locked python tools/knowledge/build.py
+git diff --exit-code -- README.md research/knowledge/generated
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build --parallel 2
+lake build
+```
+
+C++検査器の使用方法は[reproducibility guide](docs/REPRODUCIBILITY.md)、
+証明書形式は[順位付きAND/OR形式](docs/CERTIFICATE_FORMAT.md)と[KYOENC4](docs/KYOENC4.md)、
+検証の信頼境界は[証明方式の説明](docs/PROOF_STATUS.md)を参照してください。
+CIは小盤証明書、固定幅・幾何・ゲーム構造・飽和配置の既存回帰検査、Lean、knowledge integrityを検査します。
+
+## English
+
+Research on Kyouen covers square-board optimal play, fixed-width q-point games, misère play, safe configurations and lattice geometry.
+The canonical current knowledge is in research/knowledge/items; experiments, chronological logs and historical archives have separate physical homes.
