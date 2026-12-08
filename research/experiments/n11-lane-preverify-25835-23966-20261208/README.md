@@ -81,3 +81,40 @@ build.py not run (no repo checkout in sandbox; n11-lane convention).
 - output/report-25835-1525z.txt - 25835 snapshot report (BAD=0)
 - output/report-23966-1530z.txt - 23966 snapshot report (BAD=0)
 - MANIFEST-sha256 - pins for the above
+
+## CORRECTION (2026-12-08 ~15:40Z, same session): r989 third already resolved by the 221st battery
+
+Finding 1 above ("r989 is a gate-only WIN row ... needs an external
+third battery") was WRONG: the external third battery for r989
+already exists. The 221st third-60M battery
+(_n11-221st-r989-r2026-third60m-battery on the knowledge mount,
+published with the 221st host kit) resolved r989's third pair at
+the 60M cap:
+
+- r989.third.A.60000000: third,989,5,91,91,1,31602512,15874832,
+  wall 228.17, key 1152921504606982208:8, clean
+- r989.third.B.60000000: same node fields, wall 209.59
+  (A/B node-identical on fields 1-8,10-; wall_s excluded)
+- key 1152921504606982208:8 and legal=91 match the pinned worklist
+  row 989 exactly (machine-checked at correction time), i.e. the
+  SAME row as class-25835's r989.
+- Verdict: third WIN(1) @31,602,512 @60M, two-impl agreement with
+  the lane gate WIN(1) @26,328,003 @30M. r989 is NOT gate-only;
+  the 25835 closeout cites the 221st battery for the third side
+  (same pattern as the 14743 closeout citing 841f37fe).
+
+Root cause of the error: this preverify scanned only the lane
+directory for third evidence; cross-lane battery kits were not in
+scope. Lesson recorded: a lane preverify must also check the
+known external battery kits (221st/222nd third-60M, r985/r1009
+indef-100m, r1538/r1560/r1827 third-60M) for third-side evidence
+of the segment's rows.
+
+Finding 2 (r1009 needs an external battery) remains correct, and
+a pinned 100M battery kit for r1009 was staged by the parallel
+15:2xZ session at 15:01/15:19Z (_n11-r1009-indef100m
+-battery-20261208; host_bin/third_impl.js/k18 pins fleet-verified,
+r1009.input.csv byte-identical to the lane copy, sha256 prefix
+9bfc3fc2d12fb06c, machine-checked by this session at ~15:38Z);
+launch ownership stays with that session. Findings 3-5 are
+unaffected.
