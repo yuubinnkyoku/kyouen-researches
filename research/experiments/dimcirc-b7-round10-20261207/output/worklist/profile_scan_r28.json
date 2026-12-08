@@ -1,0 +1,309 @@
+{
+ "tool": "profile_scan27.py",
+ "kind": "finite enumeration of necessary-condition-feasible row profiles (rigorous; says nothing about witness existence)",
+ "conditions": [
+  "3n3+2n2+n1=T",
+  "3n3+n2<=2m-3 (Sum2 budget U)",
+  "n3+n2+n1+n0=2b",
+  "row size <= 3 (K1759)"
+ ],
+ "cells": [
+  {
+   "box": [
+    2,
+    8,
+    13
+   ],
+   "T": 35,
+   "U": 23,
+   "n_profiles": 2,
+   "profiles": [
+    {
+     "n3": 3,
+     "n2": 13,
+     "n1": 0,
+     "n0": 0,
+     "sum2_used": 22,
+     "sum2_bound": 23,
+     "kind": "gen-reachable"
+    },
+    {
+     "n3": 4,
+     "n2": 11,
+     "n1": 1,
+     "n0": 0,
+     "sum2_used": 23,
+     "sum2_bound": 23,
+     "kind": "full-cover"
+    }
+   ]
+  },
+  {
+   "box": [
+    2,
+    8,
+    13
+   ],
+   "T": 34,
+   "U": 23,
+   "n_profiles": 5,
+   "profiles": [
+    {
+     "n3": 2,
+     "n2": 14,
+     "n1": 0,
+     "n0": 0,
+     "sum2_used": 20,
+     "sum2_bound": 23,
+     "kind": "gen-reachable"
+    },
+    {
+     "n3": 3,
+     "n2": 12,
+     "n1": 1,
+     "n0": 0,
+     "sum2_used": 21,
+     "sum2_bound": 23,
+     "kind": "other"
+    },
+    {
+     "n3": 4,
+     "n2": 10,
+     "n1": 2,
+     "n0": 0,
+     "sum2_used": 22,
+     "sum2_bound": 23,
+     "kind": "other"
+    },
+    {
+     "n3": 4,
+     "n2": 11,
+     "n1": 0,
+     "n0": 1,
+     "sum2_used": 23,
+     "sum2_bound": 23,
+     "kind": "full-cover"
+    },
+    {
+     "n3": 5,
+     "n2": 8,
+     "n1": 3,
+     "n0": 0,
+     "sum2_used": 23,
+     "sum2_bound": 23,
+     "kind": "full-cover"
+    }
+   ]
+  },
+  {
+   "box": [
+    2,
+    8,
+    13
+   ],
+   "T": 33,
+   "U": 23,
+   "n_profiles": 9,
+   "profiles": [
+    {
+     "n3": 1,
+     "n2": 15,
+     "n1": 0,
+     "n0": 0,
+     "sum2_used": 18,
+     "sum2_bound": 23,
+     "kind": "gen-reachable"
+    },
+    {
+     "n3": 2,
+     "n2": 13,
+     "n1": 1,
+     "n0": 0,
+     "sum2_used": 19,
+     "sum2_bound": 23,
+     "kind": "other"
+    },
+    {
+     "n3": 3,
+     "n2": 11,
+     "n1": 2,
+     "n0": 0,
+     "sum2_used": 20,
+     "sum2_bound": 23,
+     "kind": "other"
+    },
+    {
+     "n3": 3,
+     "n2": 12,
+     "n1": 0,
+     "n0": 1,
+     "sum2_used": 21,
+     "sum2_bound": 23,
+     "kind": "other"
+    },
+    {
+     "n3": 4,
+     "n2": 9,
+     "n1": 3,
+     "n0": 0,
+     "sum2_used": 21,
+     "sum2_bound": 23,
+     "kind": "other"
+    },
+    {
+     "n3": 4,
+     "n2": 10,
+     "n1": 1,
+     "n0": 1,
+     "sum2_used": 22,
+     "sum2_bound": 23,
+     "kind": "other"
+    },
+    {
+     "n3": 5,
+     "n2": 7,
+     "n1": 4,
+     "n0": 0,
+     "sum2_used": 22,
+     "sum2_bound": 23,
+     "kind": "other"
+    },
+    {
+     "n3": 5,
+     "n2": 8,
+     "n1": 2,
+     "n0": 1,
+     "sum2_used": 23,
+     "sum2_bound": 23,
+     "kind": "full-cover"
+    },
+    {
+     "n3": 6,
+     "n2": 5,
+     "n1": 5,
+     "n0": 0,
+     "sum2_used": 23,
+     "sum2_bound": 23,
+     "kind": "full-cover"
+    }
+   ]
+  },
+  {
+   "box": [
+    2,
+    8,
+    12
+   ],
+   "T": 34,
+   "U": 21,
+   "n_profiles": 2,
+   "profiles": [
+    {
+     "n3": 2,
+     "n2": 14,
+     "n1": 0,
+     "n0": 0,
+     "sum2_used": 20,
+     "sum2_bound": 21,
+     "kind": "gen-reachable"
+    },
+    {
+     "n3": 3,
+     "n2": 12,
+     "n1": 1,
+     "n0": 0,
+     "sum2_used": 21,
+     "sum2_bound": 21,
+     "kind": "full-cover"
+    }
+   ]
+  },
+  {
+   "box": [
+    2,
+    8,
+    12
+   ],
+   "T": 33,
+   "U": 21,
+   "n_profiles": 5,
+   "profiles": [
+    {
+     "n3": 1,
+     "n2": 15,
+     "n1": 0,
+     "n0": 0,
+     "sum2_used": 18,
+     "sum2_bound": 21,
+     "kind": "gen-reachable"
+    },
+    {
+     "n3": 2,
+     "n2": 13,
+     "n1": 1,
+     "n0": 0,
+     "sum2_used": 19,
+     "sum2_bound": 21,
+     "kind": "other"
+    },
+    {
+     "n3": 3,
+     "n2": 11,
+     "n1": 2,
+     "n0": 0,
+     "sum2_used": 20,
+     "sum2_bound": 21,
+     "kind": "other"
+    },
+    {
+     "n3": 3,
+     "n2": 12,
+     "n1": 0,
+     "n0": 1,
+     "sum2_used": 21,
+     "sum2_bound": 21,
+     "kind": "full-cover"
+    },
+    {
+     "n3": 4,
+     "n2": 9,
+     "n1": 3,
+     "n0": 0,
+     "sum2_used": 21,
+     "sum2_bound": 21,
+     "kind": "full-cover"
+    }
+   ]
+  },
+  {
+   "box": [
+    2,
+    8,
+    11
+   ],
+   "T": 33,
+   "U": 19,
+   "n_profiles": 2,
+   "profiles": [
+    {
+     "n3": 1,
+     "n2": 15,
+     "n1": 0,
+     "n0": 0,
+     "sum2_used": 18,
+     "sum2_bound": 19,
+     "kind": "gen-reachable"
+    },
+    {
+     "n3": 2,
+     "n2": 13,
+     "n1": 1,
+     "n0": 0,
+     "sum2_used": 19,
+     "sum2_bound": 19,
+     "kind": "full-cover"
+    }
+   ]
+  }
+ ]
+}

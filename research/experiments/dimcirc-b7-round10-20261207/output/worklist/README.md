@@ -1541,3 +1541,64 @@ pre-registration の非目標で本レーン所有と明記済み。
 - **非目標**: b=8 列 (r25/r28)・b=9 列 (r26)・b=10 列 (r29)・b=7 m=10..13 予算セル
   (r27 完了・広範陰性)・(2,7,8) (r22+T26_278+r28)・(2,6,18..20) (r23)・(2,5,13) (r17-2513)・
   n11 レーン・N(m) DP (並走)。
+
+
+## round28 経過 (2026-12-08 14:3xZ・b=8 m=13 カタログ独立検証 + b=8 cap セルのプロファイル 2 分類 (有限全列挙・機械検証) + full-cover warm 構成 9 状態 + m=12 T=33 長バジェット 6 seed 全陰性 (一次予測の一部反証) + cap セル cold+warm chain 実行中・r28 セッション所有)
+
+- **cat_2_8_13.json 生成+独立検証 (厳密)**: box_catalog.js で生成 (N=208・quads=169,948)。
+  catalog_check2.js 独立全 4-subset 双方向照合 **PASS** (subsets_tested=75,760,620=C(208,4)・
+  sets_equal・only_in_js=0・only_in_catalog=0・cat_check2_2_8_13.json)。
+- **b=8 ターゲットの行プロファイル分類 (proved・有限全列挙・profile_scan27.py・
+  profile_scan_r28.json)**: 必要条件 (行サイズ ≤ 3 [K1759]・Sum2 全行 pairwise
+  disjoint ⊆ [1,2m−3] [K1755/K1848]・行数 2b・Σs_i = T) を満たす行サイズプロファイル
+  (n3,n2,n1,n0) を全列挙:
+  - **(2,8,13) T=35 (cap): ちょうど 2 プロファイル** — gen-reachable (3,13,0,0)
+    (Sum2 使用 22/23) + full-cover (4,11,1,0) (23/23 ちょうど)。
+  - (2,8,13) T=34: 5 プロファイル (gen (2,14,0,0) + full-cover 2 種 + other 2 種)。
+    T=33: 9 プロファイル (gen 1 + other 6 + full-cover 2)。
+  - **(2,8,12) T=34 (cap): ちょうど 2** — gen (2,14,0,0) + full-cover (3,12,1,0)。
+    T=33: 5 プロファイル (full-cover 2 種を含む)。
+  - **(2,8,11) T=33 (cap): ちょうど 2** — gen (1,15,0,0) + full-cover (2,13,1,0)。
+  - 帰結: b=8 の 3 cap セルは b=7 m=10..17 [round27] と同じ **2 プロファイル構造**
+    (gen + full-cover)。予算 witness はこの 2 プロファイルのいずれかでなければ
+    ならないことが証明済み (witness の存在自体は未解決のまま)。
+- **full-cover warm 構成 (構成的・make_werm27.js ではなく make_warm27.js)**: 3 cap セル
+  × 3 状態 = 9 状態 (warm_2_8_{13_35,12_34,11_33}_s{1,2,3}.json・全状態 行サイズ ≤ 3・
+  Sum2 full-cover disjoint 検査済み)。full-cover プロファイルの b=8 での実行可能性の
+  構成証明。any2 の initRandom では full-cover 側に到達しにくい → cap セルの witness
+  探索は cold (gen 側) + warm (full-cover 側) で必要条件プロファイル空間を完全被覆。
+- **m=12 T=33 長バジェット再探索 (heuristic・非証明・sa_negative_r28.json)**:
+  cold 6 seed × 8M iters **全陰性** (best=1/3/3/2/3/2・777 は session 記録の prog 行から
+  復元・log ブロック喪失は開示)。→ 事前登録一次予測の「m=12 T=33 は 8M+ バジェットで
+  発見」は **反証** (heuristic)。(2,8,12) ∈ {32,33} (予算−1帯) の可能性が強化。
+  T=33 は 5 プロファイル (full-cover 2 種を含む) → m=12 T=33 用 full-cover warm の
+  構成・追加探索は次回課題。
+- **m=13 T=35 (cap セル) cold 経過**: seed 12345 8M 陰性 (best=4)。chain v2
+  (hunt_chain_v2_r28.sh・今回出版) が (2,8,13) T=35 cold 777/31337 → full-cover warm
+  3 状態 × 2 seed → (2,8,12) T=34 (cold+warm) → (2,8,11) T=33 (cold+warm) →
+  (2,8,13) T=34/T=33 の順に実行中。**3 cap セルとも witness 発見で即決定**
+  ((2,8,13)=35・(2,8,12)=34・(2,8,11)=33・いずれも cap [K1755 線形領域] と一致で decide)。
+- **T26_278 driver 経過 (r28 takeover・実行中)**: arr=629/1,036・yielded=757・sols=0
+  (14:25Z 時点)。**注意: 重い arrangement では state の saved_at が 20〜40 分停滞する**
+  (save は arrangement 完了時のみ) — 停滞だけで死亡判定しない (必ず /proc で
+  node decide_2bm_v5.js の生存を確認)。env reset 後は `sh scripts/driver278_r22.sh`
+  (今回出版・session-local パスは環境に合わせ読み替え) を再 launch (state は
+  yielded prefix で resume-safe)。完走 0 解なら **K_circ(2,7,8) = 25**・転置 [K1858] で
+  **(2,8,7) = 25** が同時決定 (事前登録予測は 0 解)。解ありなら = 26 (witness 検証後
+  出版して driver 停止)。
+- **エピステミック整理**: プロファイル分類・warm 構成・カタログ検証は厳密
+  (有限全列挙/構成/独立照合)。SA 陰性はヒューリスティック・非証明。11×11 空盤・
+  19 roots は全時点 UNKNOWN・verdict 不消費。check.py/build.py 未実行 (sandbox に
+  repo checkout なし・慣例開示)。
+- **成果物**: profile_scan_r28.json・cat_check2_2_8_13.json・sa_negative_r28.json・
+  warm_2_8_{13_35,12_34,11_33}_s{1,2,3}.json (9) (output/worklist/)・hunt_warm_r28.sh・
+  hunt_chain_v2_r28.sh・driver278_r22.sh (scripts/)。driver・chain script 内の絶対
+  パスは session-local (再 launch 時に読み替え)。
+- **次回引き継ぎ (r28)**: (1) chain v2 は witness_*.json flush file が存在する phase を
+  自動 skip → env reset 後の再 launch で完了済み cap セルを飛ばして継続 (同一 phase 内の
+  完了 seed は再実行されるが SA 1 run ≈ 6 分で損失小)。witness 発見時は三重検査
+  (witness_check.py catalog-free Fraction・カタログ交差 0・構造検査) を経てセル確定・
+  K item (次の空き番号・push 時に再確認) で出版。(2) T26_278 は driver 完走まで継続・
+  二重 launch 禁止 (/proc で確認)。(3) cap セルが cold+warm とも陰性の場合は deficit 帯の
+  b=8 版 (b=7 m=9..15 対応) の傍証として集計。(4) m=12 T=33 用 full-cover warm
+  (profile (3,12,0,1)・(4,9,3,0)) の構成が残務。
