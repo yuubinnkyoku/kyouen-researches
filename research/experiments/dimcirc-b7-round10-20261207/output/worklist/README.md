@@ -1733,3 +1733,48 @@ pre-registration の非目標で本レーン所有と明記済み。
   verdict 不消費。check.py/build.py 未実行 (sandbox に repo checkout なし・慣例開示)。
 - **成果物**: scripts 4 本・scan/pair/chain/surgery レポート 13 件 (output/worklist/)・
   round30 log 更新版 (section 9 追記)。
+
+
+## round30 addendum 3 (2026-12-08 15:5xZ): **K_circ(2,7,17) = 36 決定 (K1876・proved・round30 一次予測的中)** + b=7 行の等号帯 m=15..17 確定 + SA budget アーティファクトの確定 + slack-k gen warm 構成器 + laneD (m=14 T=33 gen 側) 登録
+
+- **K_circ(2,7,17) = 36 決定 (K1876・witness + cap・全称)**: laneCA (4M 延長・cold)
+  の seed 121212 (iter 1,370,123) と seed 31337 (iter 1,368,064) が 36点 witness を
+  **独立発見**。三重検査 PASS × 2 (catalog-free Fraction C(36,4)=58,905 組 0 違反・
+  カタログ交差 contained=0 (cat_2_7_17.json 232,907 quads)・構造 PASS)。プロファイル
+  **(8,6,0,0) = K1869 gen 予測 (m−b−2, 3b−m+2, 0, 0) どおり**・Sum2 30 = U−1。
+  cap 36 [K1755] と一致で決定。転置 [K1858] で **(2,17,7) = 36**・cross-b 埋め込み
+  [K1857] で **(2,8,17)/(2,9,17)/(2,10,17) ≥ 36** (family 4 witness・全 catalog-free
+  検査 safe・wcheck_2717_family.json)。
+- **b=7 行の確定状態 (本決定後)**: 予算等号帯 **m=15..17 (34/35/36)**・deficit 帯
+  **m=9..14** (m=9 = 27 decide 済み [K1852]・m=10..13 は {cap−1, cap} で SA 広範陰性
+  (2M)・m=14 は {32,33} [K1875]・予想 32)。r27 一次予測「≥2/4 セルで予算等号」は
+  m=15/16/17 の 3 セルで成立。
+- **SA budget アーティファクトの確定 (方法論)**: 同一 seed s121212 が 2M run で
+  陰性 (best=3)・4M run で 1.37M iter に witness 発見。SA のアニーリングスケジュールは
+  総 iteration budget に依存し同 seed でも軌道が変わる ((2,7,16) の同一 budget 再現
+  [round30 キャリブレーション] と整合)。round25 の (2,8,12) T=32 教訓 (1.2-2M 不発 →
+  4M 発見) の再現・**cap セルでも確定**。addendum 2 の基底相対陰性 (35-embed 極大・
+  surgery 0) が witness の非存在を意味しないことも実証 (実際の witness は既知
+  witness と共有点 ≤ 33 の位置)。
+- **slack-k gen warm 構成器 (make_warm_gen_r30.py・新ツール)**: K1869 gen プロファイル
+  (Sum2 slack ≥ 1) の warm start。exact-cover DFS (missing sum μ → [1,U]\{μ} を
+  n3 triple + n2 pair で被覆) + seeded 行割当。(2,7,17) T=36 (8,6,0,0) 4 状態と
+  **(2,7,14) T=33 gen 側 (5,9,0,0) 4 状態**を生成・行サイズ/Sum2 検査済み
+  (warm30_7_{17_T36,14_T33}_gen_s{11,22,33,44}.json)。m=17 は cold 4M で決定したため
+  前者は未使用に終わったが再利用可能。
+- **laneD 登録 (BEFORE launch・本 push 直後に laneCA の解放枠で launch)**:
+  (2,7,14) T=33 の gen 側 (5,9,0,0) warm 4 状態 × 2 seed × 4M iters
+  (hunt_r30d.sh・g14_33_w*_*・resume-safe)。full-cover 側は laneCB (w11..w44 4M)
+  実行中・cold 側は r27/r30 の 2M 6 seed 済みで、これで K1869 の 2 プロファイル
+  (gen + full-cover) を warm 構造化 + 長バジェットで完全被覆。
+  witness 発見なら **K_circ(2,7,14) = 33 決定 (予算等号・deficit 帯は m=9..13 に
+  確定)**・不発なら K=32 予想の傍証追加 (非証明)。
+- **moot skip**: e17_36_s999983 を .done marker で skip (セル決定済み)。
+- **エピステミック状態**: 決定は witness + cap のみに依存 (厳密)。SA 陰性は
+  ヒューリスティック。11×11 空盤・19 roots は全時点 UNKNOWN・verdict 不消費。
+  check.py/build.py 未実行 (sandbox に repo checkout なし・慣例開示)。
+- **成果物**: K1876 (items/)・witness_2_7_17_36cap_s{121212,31337}.json・
+  wcheck_2717_36.json・witness_2_17_7_36_transposed.json・
+  witness_2_{8,9,10}_17_36_embed.json・wcheck_2717_family.json・
+  make_warm_gen_r30.py・compile_r30.py・hunt_r30c.sh・hunt_r30d.sh・
+  warm30_*_gen_s*.json (8)・round30 log 更新版 (section 10/11 追記)。

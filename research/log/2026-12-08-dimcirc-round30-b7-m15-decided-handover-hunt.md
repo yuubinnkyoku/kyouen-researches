@@ -66,18 +66,34 @@ r28 (dimcirc) の K1869/K1870 (14:30-14:32Z) と h34 レーンの K1869/K1870 (1
 - **(2,7,17) T=36 側 (K=35 予想の傍証)**: (2,7,16) 35点 witness の B(2,7,17) 埋め込みは **k=1・k=2 とも極大**・**remove-1 add-2 完全走査 0** (全 35 r) → 36点安全集合が存在すれば共有点 ≤ 33。(2,7,15) 34点 witness の m=17 埋め込みは k1-safe 候補 1 のみ・安全ペア 0。(2,7,14) 32点 witness 2 本の m=17 埋め込みは addable 1〜2 で 33 点に到達後チェーン死亡 (BFS 全走査・breadth cap 60 で未到達分なし: 各レベル生成集合数 1..2)。T=36 SA 14 run 全陰性 (cold 6 + warm 8) と合わせ K_circ(2,7,17)=35 の強い傍証。ただし m=15/16 が予算等号 (34/35) であるため m=17 だけ deficit は構造的に不自然で、(2,8,12) T=32 (4M で発見) の前例どおり長バジェット逆転の可能性は残る (laneC 4M 延長実行中)。
 - エピステミック状態: 上記はすべて「既知 witness 基底相対の完全列挙」であり、一般の 33/36 点安全集合の不存在は主張しない。witness の安全性自体は Fraction 三重検査済み。
 
+## 10. 主成果 2: K_circ(2,7,17) = 36 決定 (K1876・proved・round30 一次予測的中)
+
+- laneCA (4M 延長) の cold run で seed 121212 (iter 1,370,123)・seed 31337 (iter 1,368,064) が **36点 witness を独立発見**。
+- 三重検査 PASS × 2 (catalog-free Fraction C(36,4)=58,905 組 0 違反・カタログ交差 0 (232,907 quads)・構造 PASS)。プロファイル (8,6,0,0) = **K1869 gen 予測どおり**・Sum2 30 = U−1。
+- cap 36 [K1755] と一致で **K_circ(2,7,17) = 36 決定**。転置で (2,17,7) = 36・cross-b 埋め込みで (2,8/9/10,17) ≥ 36 (全 catalog-free 検査 safe)。
+- **b=7 行の予算等号帯は m=15..17 (34/35/36) に確定**・deficit 帯は m=9..14 に確定 (m=14 は {32,33} [K1875]・予想 32)。b=7 行で残る未確定は m=10..13 の {cap−1, cap} と m=14 のみ。
+- **方法論的確定**: 同一 seed s121212 が 2M run で陰性 (best=3)・4M run で 1.37M iter に発見 → SA スケジュールは総 budget 依存で短バジェット陰性はアーティファクト (round25 (2,8,12) 教訓の再現・section 9 の基底相対陰性が非存在を意味しないことの実証)。
+- 残り e17_36_s424242 (実行中) の結果に関わりなく s999983 を moot skip (.done marker)。
+
+## 11. 追加ツール: slack-k gen warm 構成 (make_warm_gen_r30.py)
+
+- K1869 gen プロファイル (Sum2 slack ≥ 1) の warm start 構成器。exact-cover DFS (missing sum μ → [1,U]\{μ} を n3 triple + n2 pair で被覆) + seeded 行割当。b=7 m=17 T=36 (8,6,0,0) で 4 状態を生成・行サイズ/Sum2 検査済み (warm30_7_17_T36_gen_s{11,22,33,44}.json)。m=17 は cold 4M で決定したため本 target では未使用に終わったが、(2,7,14) T=33 gen 側 (5,9,0,0)・その他 cap セルの gen warm に再利用可能。
+
 ## エピステミック整理 (全体)
 
 witness + cap 一致は厳密 (決定)。K1872/K1873/K1874 は代数証明 + 機械検証 (proved)。SA 陰性・基底相対陰性はヒューリスティック・非証明 (decide は長期レーン)。11×11 空盤・19 roots は全時点 UNKNOWN・verdict 不消費。check.py/build.py 未実行 (sandbox に repo checkout なし・慣例開示)。
 
 ## 成果物
 
-- K1871 (items/)・K1872 (items/)・K1873 (items/)・K1874 (items/)・K1875 (items/)
+- K1871 (items/)・K1872 (items/)・K1873 (items/)・K1874 (items/)・K1875 (items/)・K1876 (items/)
 - witness_2_7_15_34cap.json・witness_2_15_7_34_transposed.json・witness_2_{8,9,10}_15_34_embed.json・wcheck_2715_34.json・wcheck_2715_family.json (output/worklist/)
 - witness_2_7_14_32lb_s{12345,777}.json・witness_2_14_7_32_transposed.json・witness_2_{8,9,10}_14_32_embed.json・wcheck_2714_32.json・wcheck_2714_family.json (output/worklist/)
 - verify_branch_profile_thm.py・verify_branch_profile_thm.json・profile_closedform_r30.py・profile_closedform_check_r30.json・family_r30.py (scripts/・output/worklist/)
 - verify_capk_profile_thm.py・verify_capk_profile_thm.json (scripts/・output/worklist/)
 - scan_addable_r30.py・scan_pairs_r30.py・chain_bfs_r30.py・surgery_r30.py (scripts/)
+- make_warm_gen_r30.py・hunt_r30c.sh・compile_r30.py (scripts/)
+- witness_2_7_17_36cap_s{121212,31337}.json・witness_2_17_7_36_transposed.json・witness_2_{8,9,10}_17_36_embed.json・wcheck_2717_36.json・wcheck_2717_family.json (output/worklist/)
+- warm30_7_17_T36_gen_s{11,22,33,44}.json (warm/ → output/worklist/)
 - scan_addable_2717_35.json・scan_addable_2717_from32{,b}.json・scan_pairs_2717_from34.json・chain_bfs_2717_from{32,32b,35,34}.json・scan_addable_2714_32_s{12345,777}.json・surgery_2714_32_s{12345,777}.json・surgery_2717_35.json (output/worklist/)
 - 本ログ。
 
