@@ -1,0 +1,16 @@
+{
+ "box": [2, 8, 13],
+ "target": 34,
+ "note": "T=34 SA runs of round37 (heuristic, anneal_2bm_any2.js, catalog regenerated this session). All runs found=false, best=1, no flush. run a is the deterministic completion of r35c's registered interrupted run (same warm W33+194, same seed 777, same 8M iters).",
+ "runs": [
+  {"id": "a", "warm": "W33+194 (=W+{194,201}, viol 1)", "seed": 777, "iters": 8000000, "found": false, "best": 1, "wall_ms": 476028, "note": "completes r35c K1901's registered run"},
+  {"id": "b", "warm": "W33+163 (viol 3)", "seed": 31337, "iters": 8000000, "found": false, "best": 1, "wall_ms": 482161, "note": "new trajectory"},
+  {"id": "c", "warm": "W33+194 (viol 1)", "seed": 20251208, "iters": 12000000, "found": false, "best": 1, "wall_ms": 746878, "note": "new seed, slower cooling"},
+  {"id": "d", "warm": "cold init", "seed": 424242, "iters": 12000000, "found": false, "best": 1, "wall_ms": 750977, "note": "cold start also reaches the viol=1 barrier"}
+ ],
+ "wave3": {
+  "note": "launched 21:08Z from pure misses-2 shell viol=1 warm starts (misses2_viol1_candidates.json), 12M iters, seeds 777001/777002, results next session",
+  "warm_e": "rm=[0,170]+add=[100,109,192]",
+  "warm_f": "rm=[0,177]+add=[109,146,192]"
+ }
+}
