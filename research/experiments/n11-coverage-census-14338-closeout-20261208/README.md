@@ -77,6 +77,19 @@ python3 scripts/dupkey_ledger_v2.py             # writes output/ledger-v2-report
 python3 scripts/class_planner.py                # writes class-planner.csv, closeout-queue.csv, key-secured-gain.txt
 ```
 
+**WARNING (verified footgun, this session): the concatenation step is
+NOT optional.** The parts are a midpoint BYTE split, so one snapshot
+line is cut in half at the boundary. Running the scripts directly on
+part1of2+part2of2 silently loses that one record (measured in this
+kit's own data: raw gate rows drop 1,156 -> 1,155 and class 14338
+falls to 54/55, losing its row-secured status). With part1of1 present
+the glob reads the intact line first and the duplicate records from
+the parts collapse harmlessly (row-keyed dicts); the two boundary
+fragments parse as unattributable garbage and are skipped. Following
+the instructions exactly reproduces all five outputs byte-identically
+(verified this session from the published blobs in a clean
+directory).
+
 verify/determinism-check.txt records that an immediate second run of
 both scripts reproduced all five outputs byte-identically. Note: the
 report header inside ledger-v2-report.txt says "gathered 2026-12-07
