@@ -66,8 +66,9 @@ Self-consistency gates, all of them failing loudly rather than silently:
   * on the doily the nerve is the 1-skeleton of K_6, so beta_1(N) must be 10.
 
 W(3,4) is out of budget and is skipped with an explicit reason, not silently:
-its cap complex has more than 1.3 million faces (388,960 4-caps and 2,052,512
-5-caps already, K1863).
+its cap complex has 2,487,797 faces in its five smallest layers alone (85 points,
+2,720 3-caps, 43,520 4-caps, 388,960 5-caps and 2,052,512 6-caps -- the layer
+counts are K1890's, the maximal 17-caps are K1863's).
 """
 
 import importlib.util
@@ -346,6 +347,43 @@ def point_stars(maxcaps, n):
     return stars
 
 
+def nerve_face_counts(maxcaps, n, subset_budget=4_000_000):
+    """f-vector of the nerve, one cardinality at a time to bound memory.
+
+    The full Betti numbers of the nerve need a rank computation whose columns
+    are as long as the number of faces of the previous cardinality (347,490 bits
+    for GQ(2,4)), which is out of budget.  The Euler characteristic needs only
+    the counts, so a second instance of theorem A stays affordable.
+    """
+    stars = point_stars(maxcaps, n)
+    cost = sum(2 ** popcount(s) for s in stars)
+    info = {"stars": len(stars), "subset_cost": cost, "exhausted": False}
+    if cost > subset_budget or not stars:
+        return None, info
+    top = max(popcount(s) for s in stars)
+    counts = []
+    for size in range(1, top + 1):
+        seen = set()
+        for star in stars:
+            if popcount(star) < size:
+                continue
+            for sub in submasks(star, size):
+                seen.add(sub)
+        counts.append(len(seen))
+    info["exhausted"] = True
+    info["faces"] = sum(counts)
+    return counts, info
+
+
+def euler_of_counts(counts):
+    """chi from an f-vector listed by cardinality f_1, f_2, ...
+
+    A face of cardinality k has dimension k-1, so its sign is (-1)^(k-1).
+    """
+    return sum((-1) ** (k - 1) * counts[k - 1]
+               for k in range(1, len(counts) + 1))
+
+
 def nerve_levels(maxcaps, n, subset_budget=4_000_000):
     """The nerve of the maximum-cap cover, grouped by size.
 
@@ -377,8 +415,8 @@ def nerve_levels(maxcaps, n, subset_budget=4_000_000):
 
 # ------------------------------------------------------------------- analyse
 
-def analyse(name, nerve_budget=4_000_000, prime_probe=False,
-            node_cap=40_000_000):
+def analyse(name, nerve_budget=4_000_000, nerve_euler_budget=0,
+            prime_probe=False, node_cap=40_000_000):
     """Every invariant of this round for one board."""
     b = board(name)
     n, alpha = b["n"], b["alpha"]
@@ -466,6 +504,23 @@ def analyse(name, nerve_budget=4_000_000, prime_probe=False,
             "subset_cost": nerve_info["subset_cost"],
         }
 
+    # Theorem A on the Euler characteristic: cheap where the Betti numbers are
+    # not, and still a relation between two independent computations.
+    nerve_euler_payload = None
+    counts, count_info = nerve_face_counts(maxcaps, n,
+                                           subset_budget=nerve_euler_budget)
+    if counts is not None:
+        nerve_chi = euler_of_counts(counts)
+        assert nerve_chi == m_chi, (name, "nerve Euler characteristic", nerve_chi,
+                                    m_chi)
+        nerve_euler_payload = {
+            "f_vector": counts,
+            "euler": nerve_chi,
+            "faces": count_info["faces"],
+            "stars": count_info["stars"],
+            "subset_cost": count_info["subset_cost"],
+        }
+
     payload = {
         "n": n,
         "alpha": alpha,
@@ -496,6 +551,7 @@ def analyse(name, nerve_budget=4_000_000, prime_probe=False,
                 u == 0 for i, u in enumerate(uncovered) if i + 1 != tau),
         },
         "nerve": nerve_payload,
+        "nerve_euler": nerve_euler_payload,
     }
 
     if prime_probe:

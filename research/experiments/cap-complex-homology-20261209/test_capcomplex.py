@@ -367,7 +367,8 @@ class TestGQ24(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        cls.payload = C.analyse("GQ(2,4)", nerve_budget=0)
+        cls.payload = C.analyse("GQ(2,4)", nerve_budget=0,
+                                nerve_euler_budget=2_000_000)
 
     def test_spectrum_and_betti(self):
         self.assertEqual(self.payload["f_vector"], [27, 216, 720, 1080, 648, 72])
@@ -404,6 +405,18 @@ class TestGQ24(unittest.TestCase):
     def test_relative_homology_vanishes_below_tau_minus_1(self):
         rel = self.payload["relative"]["betti"]
         self.assertEqual(rel[:4], [0, 0, 0, 0])
+
+    def test_nerve_euler_characteristic_matches_M(self):
+        # Theorem A on the Euler characteristic: the nerve of the 72 maximum
+        # caps has 1,764,189 faces and chi = -189 = chi(M).  Its Betti numbers
+        # are out of budget (columns of 347,490 bits), the Euler characteristic
+        # is not.
+        nerve = self.payload["nerve_euler"]
+        self.assertEqual(nerve["euler"], self.payload["maxcap_complex"]["euler"])
+        self.assertEqual(nerve["euler"], -189)
+        self.assertEqual(nerve["stars"], 27)
+        self.assertEqual(nerve["faces"], 1764189)
+        self.assertEqual(self.payload["nerve"], None)
 
 
 class TestEnumerationOracle(unittest.TestCase):

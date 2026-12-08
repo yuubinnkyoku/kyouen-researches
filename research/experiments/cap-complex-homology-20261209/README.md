@@ -42,11 +42,12 @@ and the maximal faces of `N` are the point stars `S_p = { O in MAX : p in O }`,
 `p in V` (a face with nonempty intersection is contained in `S_p` for any `p`
 in that intersection, so maximality forces equality).
 
-Consequence, and the reason the theorem is worth stating separately: **the
-homotopy type of `M` is a function of the dual incidence structure (points
-against maximum caps) alone** — the same double-count data round 60 measured.
-Two boards with the same `(V, MAX)` incidence but different collinearity graphs
-would have homotopy equivalent `M`.
+Consequence: `M` may be replaced by a complex whose vertices are the maximum
+caps themselves and whose faces are the subfamilies with a common point. The
+price is that `N` is large exactly when the dual incidence is dense (its face
+count is at most `sum_p 2^{|S_p|}`); the payoff is that a statement about the
+homotopy type of `M` becomes a statement about a complex built from the
+point-star incidences round 60 measured.
 
 ## Theorem B — the trapping skeleton
 
@@ -93,10 +94,15 @@ the quotient complex, not read off the long exact sequence.
 | W(3,3) | 40 | 7 | 2,880 | 4 | (1,0,0,89,1,0,1) | (1,0,1,0,1,0,1) | (0,0,0,90,0,0,0) | 90 | -86 | 4 |
 | H(3,4) | 45 | 9 | 200 | 4 | (1,0,0,0,387,24,1,0,0) | (1,0,0,1796,0,0,0,0,0) | (0,0,0,0,2183,24,1,0,0) | 30,240 | 365 | -1,795 |
 
+The nerve `N` could be enumerated for the doily (21 faces, `beta = (1,10)`,
+matching `M`) and for `GQ(2,4)` (1,764,189 faces, `chi = -189`, matching
+`chi(M) = -189`); its Betti numbers for `GQ(2,4)` are out of budget.
+
 `W(3,4)` is out of budget and skipped explicitly, not silently: its cap complex
-already has 388,960 4-caps and 2,052,512 5-caps (`K1863`), more than 1.3 million
-faces, and the boundary matrices would be three orders of magnitude past the
-ones computed here.
+has 2,487,797 faces in its five smallest layers alone (85 points, 2,720
+3-caps, 43,520 4-caps, 388,960 5-caps, 2,052,512 6-caps; the layer counts are
+`K1890`'s, the maximal spectrum `K1863`'s), and the boundary matrices would be
+three orders of magnitude past the ones computed here.
 
 ## The doily, twice
 
@@ -106,8 +112,10 @@ of them collinear exactly when the 2-subsets are disjoint, lines the 15
 `K1826` uses for `chi = 4`), and `Delta` is the complex of pairwise-intersecting
 families of 2-subsets of `[6]`.
 
-`MAX` is the six stars. Any two stars meet in exactly one edge and no point lies
-in three (`K1826`), so the nerve is the 1-skeleton of `K_6` and
+`MAX` is the six stars. Any two stars meet in exactly one edge (`K1826`) and no
+point lies in three of them — that follows by counting, not from `K1826`: 30
+incidences over 15 points with `C(6,2) = 15` pairwise meetings force every point
+into exactly two stars. So the nerve is the 1-skeleton of `K_6` and
 
     M  ~=  K_6  ~=  v_10 S^1,      beta_1(M) = 15 - 6 + 1 = 10
 
@@ -158,8 +166,14 @@ when the complex is 4-dimensional, and no homotopy type is claimed for `Delta`.
   algorithm on a different graph — and compared, for `W(3,3)` among others.
   Round 60 shipped an enumeration bug, so enumeration is tested independently of
   the homology that consumes it.
-* `F_3` probe on the two smallest boards: Betti numbers agree with `F_2`, so no
-  2- or 3-torsion there.
+* `F_3` probe on the two smallest boards: Betti numbers agree with `F_2`. That
+  is *consistent with* torsion-freeness and does not prove it — matching ranks
+  over two primes can hide torsion (a `Z/2` in one degree and a `Z/3` in the
+  degree below cancel). Reported as "no 2- or 3-torsion detected".
+* The nerve's Euler characteristic against `chi(M)`: the doily in full
+  (`beta(N) = (1,10)`), and `GQ(2,4)` with 1,764,189 faces and `chi(N) = -189`.
+  Its Betti numbers are out of budget (the rank would need columns of 347,490
+  bits), the Euler characteristic is not.
 * The artifact is deterministic: `run.py assemble` twice, `cmp` clean.
 
 ## Corrections made during the round
@@ -173,6 +187,14 @@ when the complex is 4-dimensional, and no homotopy type is claimed for `Delta`.
 * The relative complex initially keyed its boundary rows only on faces outside
   `M`, so a boundary term landing in `M` raised `KeyError` instead of being the
   zero entry the quotient requires.
+* The nerve's Euler characteristic was first summed as `sum_k (-1)^k f_k` over
+  *cardinalities*, giving `+9` for the doily instead of `-9`; a face of
+  cardinality `k` has dimension `k-1`, so the sign is `(-1)^(k-1)`.
+* Attribution fixes found by an independent audit: the layer counts 388,960 and
+  2,052,512 belong to `K1890`, not `K1863` (whose spectrum is the *maximal*
+  caps); the 72 six-caps of `GQ(2,4)` belong to `K1867`'s line side, not to
+  `K1827`; and "no point lies in three stars" is a counting consequence, not a
+  statement of `K1826`.
 
 ## Reproduction
 
@@ -183,16 +205,19 @@ when the complex is 4-dimensional, and no homotopy type is claimed for `Delta`.
     uv run --locked python -m unittest test_capcomplex   # 35 tests, under a second
 
 `output/complexes.json` sha256
-`ccbaaabed29d5137e497ee9050394de049e71fa8941cce45f38020b69d4e450a`, reproduced
+`253eb5cc360005e5f6d8c5ab94e58bbb1f0daa4e2dc8a8cd5d108fcd2d7c29db`, reproduced
 byte for byte.
 
 ## What is not established
 
 * `W(3,4)`: no homology at all. Only the doily's `M` has a proved homotopy type;
   every other entry is a homology computation.
-* The nerve was enumerable only on the doily (`27 * 2^16` subsets for `GQ(2,4)`,
-  `40` stars of size 504 for `W(3,3)`), so theorem A is *verified* in one
-  instance and *proved* in general, not verified on four boards.
+* The nerve's *Betti numbers* were computed only for the doily. For `GQ(2,4)`
+  the enumeration is affordable (1,769,472 subsets) and the Euler characteristic
+  matches, but the rank computation needed for `beta(N)` is not. For `W(3,3)`
+  the stars have size 504 and for `H(3,4)` size 40, so even the enumeration is
+  out. Theorem A is proved in general and verified in one instance in full plus
+  one in Euler characteristic.
 * Betti numbers are over `F_2` except the two-board `F_3` probe. No integral
   homology claim is made.
 * No general law for which degrees carry homology, and no formula for the ranks

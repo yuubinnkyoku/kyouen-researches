@@ -29,10 +29,14 @@ def board_path(name):
 
 
 def compute(name):
-    # The nerve is only enumerable on the doily: for GQ(2,4) the subset cost is
-    # 27 * 2^16 = 1.77M, and the point stars for W(3,3) are 40 sets of size 504.
+    # The full Betti numbers of the nerve need a rank whose columns are as long
+    # as the previous face count (347,490 bits for GQ(2,4)), so only the doily
+    # gets them.  The Euler characteristic is affordable for the doily and for
+    # GQ(2,4) (27 * 2^16 = 1.77M subsets); W(3,3) would need 40 * 2^504 and
+    # H(3,4) 45 * 2^40, both far past the budget.
     nerve_budget = 10 ** 6 if name == "doily" else 0
     payload = C.analyse(name, nerve_budget=nerve_budget,
+                        nerve_euler_budget=2_000_000,
                         prime_probe=name in ("doily", "GQ(2,4)"))
     os.makedirs(BOARDS_DIR, exist_ok=True)
     text = json.dumps(payload, indent=1, sort_keys=True) + "\n"
@@ -44,6 +48,8 @@ def compute(name):
           "| tau", payload["maxcap_complex"]["tau"],
           "| nerve", None if payload["nerve"] is None
           else payload["nerve"]["betti"],
+          "| chi(N)", None if payload["nerve_euler"] is None
+          else payload["nerve_euler"]["euler"],
           flush=True)
     return payload
 
@@ -60,8 +66,10 @@ def assemble():
         "theorem_B": ("H_i(Delta) = H_i(M) for i <= tau-3, and "
                       "H_{tau-2}(Delta) is a quotient of H_{tau-2}(M)"),
         "skipped": {
-            "W(3,4)": ("cap complex has more than 1.3e6 faces "
-                       "(388960 4-caps, 2052512 5-caps, K1863), out of budget"),
+            "W(3,4)": ("cap complex has 2,487,797 faces in its five smallest "
+                       "layers alone (K1890: 2720 3-caps, 43520 4-caps, 388960 "
+                       "5-caps, 2052512 6-caps; K1863: 120 17-caps), out of "
+                       "budget"),
         },
         "boards": boards,
     }

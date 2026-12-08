@@ -26,16 +26,16 @@ relations:
   note: "doily の最大 cap 6 個（どの 2 個も 1 点で交わる）を引用。この値は実験側で再列挙して一致を確認した"
 - type: depends_on
   target: K1827
-  note: "GQ(2,4) の 6-cap 72 個、W(3,3) の 7-cap 2,880 個を引用（実験側で再列挙）"
+  note: "W(3,3) の 7-cap 2,880 個を引用（実験側で再列挙）。GQ(2,4) の 72 は K1827 ではなく K1867 の直線側 {5:216, 6:72} が正本"
 - type: depends_on
   target: K1867
-  note: "H(3,4) の 9-cap 200 個と極大層 216/4,320/200 を引用。本項の H(3,4) の uncovered_by_size（サイズ 4・5・6・7 に 1,080・11,880・12,960・4,320）は K1890 の層被覆と同値"
+  note: "H(3,4) の 9-cap 200 個、極大層 216/4,320/200、および直線側 GQ(2,4) の 6-cap 72 個（{5:216, 6:72}）を引用。本項の H(3,4) の uncovered_by_size（サイズ 4・5・6・7 に 1,080・11,880・12,960・4,320）は K1890 の層被覆と同値"
 - type: depends_on
   target: K1463
   note: "W(3,3) の極大 cap サイズ 4 が 90 個・サイズ 7 が 2,880 個。本項の W(3,3) の相対ホモロジーが Z^90 になるのは、この 90 個（サイズ 4 = τ）が M の外の cap の全体だから"
 - type: depends_on
   target: K1863
-  note: "W(3,4) を計算しなかった根拠として、K1863 の飽和スペクトル（4-cap 388,960・5-cap 2,052,512・17-cap 120）を引く"
+  note: "W(3,4) を計算しなかった根拠として、K1890 の層の全数（3-cap 2,720・4-cap 43,520・5-cap 388,960・6-cap 2,052,512）と K1863 の極大スペクトル（5:272・9:340,680・11:217,600・13:8,160・17:120）を引く。388,960 と 2,052,512 は K1863 ではなく K1890 の層の数"
 - type: verifies
   target: K1899
   note: "定理 B の 2 つの主張（τ-2 未満の一致、τ-2 での商界）を 4 盤すべてで、Δ と M の別々の homology 計算の関係として検査した。単一サイズ trapping の系も 3 盤で数値一致。定理の証明自体を検証するものではなく、量化の各盤での成立を確認するもの"
@@ -48,7 +48,7 @@ relations:
 artifacts:
 - path: research/experiments/cap-complex-homology-20261209/output/complexes.json
   role: data
-  note: "4 盤の f-vector・境界ランク・Betti 数（Δ/M/相対）・Euler 数・τ・被覆数・nerve。sha256 ccbaaabed29d5137e497ee9050394de049e71fa8941cce45f38020b69d4e450a、再実行で byte 一致"
+  note: "4 盤の f-vector・境界ランク・Betti 数（Δ/M/相対）・Euler 数・τ・被覆数・nerve。sha256 253eb5cc360005e5f6d8c5ab94e58bbb1f0daa4e2dc8a8cd5d108fcd2d7c29db、再実行で byte 一致"
 - path: research/experiments/cap-complex-homology-20261209/run.py
   role: solver
   note: "盤ごとに output/boards/<name>.json を書き、assemble が唯一の正本を組み立てる。payload に時刻・経路を入れないので artifact は決定的"
@@ -91,12 +91,13 @@ artifacts:
 * K1890 のスペクトル・層被覆数・τ を定数として引用し、独立に再現して一致を要求；
 * doily の nerve（K_6）と M の Betti 数の一致（定理 A の 1 実例）；
 * 面リストを **補グラフ上の Bron–Kerbosch** で作り直して一致を要求（別アルゴリズム・別グラフ。round 60 に列挙バグがあったため、列挙は homology と独立に検査する）；
-* doily と `GQ(2,4)` の `F_3` 一致（2-・3-torsion なしの範囲）；
+* doily と `GQ(2,4)` の `F_3` 一致（2-・3-torsion が **検出されない** という範囲。ランクが一致しても torsion は消えないので、これは検出限界であって torsion-free の証明ではない）；
+* doily と `GQ(2,4)` の nerve の Euler 数が `χ(M)` と一致（定理 A の 2 例目。`GQ(2,4)` の nerve は面 1,764,189 個、`χ(N) = -189`）；
 * artifact の決定性（`assemble` 2 回で `cmp` 一致）。
 
 ## 限界
 
-* `W(3,4)` は無い（130 万面超、K1863）。`M` の homotopy 型が証明されているのは doily のみ。
+* `W(3,4)` は無い（最小 5 層だけで 2,487,797 面）。`M` の homotopy 型が証明されているのは doily のみ。
 * Betti 数は `F_2`。`F_3` は 2 盤だけ。整数 homology の主張はしない。
-* nerve を列挙できたのは doily のみ。
+* nerve を列挙できたのは doily と `GQ(2,4)`（Euler 数のみ）。`β(N)` を出せたのは doily のみ。
 * どの次数に homology が立つかの一般則、および `H(3,4)` の相対 3 次数 (2183, 24, 1) の説明は無い。
