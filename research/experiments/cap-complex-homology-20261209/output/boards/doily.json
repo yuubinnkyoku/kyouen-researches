@@ -1,0 +1,99 @@
+{
+ "alpha": 5,
+ "betti": [
+  1,
+  0,
+  10,
+  0,
+  0
+ ],
+ "boundary_ranks": {
+  "0": 0,
+  "1": 14,
+  "2": 46,
+  "3": 24,
+  "4": 6,
+  "5": 0
+ },
+ "euler": 11,
+ "explored_nodes": 520,
+ "f_vector": [
+  15,
+  60,
+  80,
+  30,
+  6
+ ],
+ "max_caps": 6,
+ "maxcap_complex": {
+  "betti": [
+   1,
+   10,
+   0,
+   0,
+   0
+  ],
+  "betti_agreement_below_tau_minus_2": [
+   0
+  ],
+  "boundary_ranks": {
+   "0": 0,
+   "1": 14,
+   "2": 36,
+   "3": 24,
+   "4": 6,
+   "5": 0
+  },
+  "euler": -9,
+  "f_vector": [
+   15,
+   60,
+   60,
+   30,
+   6
+  ],
+  "tau": 3,
+  "uncovered_by_size": [
+   0,
+   0,
+   20,
+   0,
+   0
+  ]
+ },
+ "n": 15,
+ "nerve": {
+  "betti": [
+   1,
+   10
+  ],
+  "f_vector": [
+   6,
+   15
+  ],
+  "faces": 21,
+  "stars": 15,
+  "subset_cost": 60
+ },
+ "prime_probe": {
+  "F3": {
+   "M": [
+    1,
+    10,
+    0,
+    0,
+    0
+   ],
+   "delta": [
+    1,
+    0,
+    10,
+    0,
+    0
+   ],
+   "equal_to_F2": true
+  }
+ },
+ "s": 2,
+ "t": 2
+}
