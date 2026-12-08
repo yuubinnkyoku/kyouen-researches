@@ -1,0 +1,50 @@
+{
+ "box": [
+  2,
+  9,
+  13
+ ],
+ "target": 34,
+ "source": "W33 (K1901) embedded in B(2,9,13) + point 232 = (0,8,12) (fresh empty row y=8, first point consumes no Sum2)",
+ "witness": [
+  0,
+  11,
+  12,
+  13,
+  15,
+  19,
+  23,
+  26,
+  30,
+  42,
+  47,
+  56,
+  65,
+  82,
+  85,
+  93,
+  96,
+  108,
+  131,
+  136,
+  147,
+  158,
+  166,
+  177,
+  180,
+  187,
+  190,
+  199,
+  202,
+  205,
+  207,
+  212,
+  225,
+  232
+ ],
+ "added": [
+  232
+ ],
+ "violated": 0,
+ "note": "found by complete k=1 enumeration (29 necessary-condition-feasible candidates, enumerate_ext_2813.js with cat_2_9_13.json); unique safe one"
+}
