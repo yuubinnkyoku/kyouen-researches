@@ -1,0 +1,85 @@
+{
+ "target": "K_circ(2,7,18): T=37 = cap = min(m+3b-2, 6b) = min(18+19, 42) = 37 [K1755] - hunt AT the cap",
+ "tool": "anneal_2bm_any2.js (published, byte-exact with main; git blob sha1 42fb1073)",
+ "catalog": "cat_2_7_18.json (252 points, 272245 quads; local regeneration, box_catalog.js calibrated at (2,7,10)=140/56225 and (2,7,19)=266/316278 published values)",
+ "cold_runs": [
+  {
+   "seed": 12345,
+   "best": 1,
+   "note": "round32 cold negative (this lane, session record)"
+  },
+  {
+   "seed": 777,
+   "best": 2,
+   "note": "round32 cold negative (this lane, session record)"
+  },
+  {
+   "seed": 31337,
+   "best": 2,
+   "note": "round32 cold negative (this lane, session record)"
+  },
+  {
+   "seed": 121212,
+   "iters": 8000000,
+   "best": 1,
+   "found": false,
+   "wall_ms": 1237176,
+   "artifact": "e18_37_s121212.json",
+   "note": "r35 cold negative, 8M iters ~20.6 min"
+  }
+ ],
+ "killed_runs": [
+  {
+   "seed": 424242,
+   "note": "launched r35 cold, terminated at decision, no flush produced (empty output)"
+  },
+  {
+   "seed": 8888,
+   "note": "launched r35 cold, terminated at decision, no flush produced (empty output)"
+  }
+ ],
+ "warm_start": {
+  "constructor": "make_warm37_2718.js (published in this round)",
+  "base": "witness_2_7_17_36cap_s121212.json (published m=17 budget-equality 36pt witness)",
+  "method": "id-preserving embed into B(2,7,18) + 1 point; K1755 necessary-condition pruning left exactly 1 candidate (add to a size-2 row)",
+  "file": "warm37_s121212_0.json",
+  "state": "37 points, 1 forbidden quad (not safe) - SA starting state only",
+  "catalog_free_check": {
+   "quads_checked": 66045,
+   "forbidden": 1,
+   "safe": false
+  }
+ },
+ "warm_runs": [
+  {
+   "seed": 777,
+   "iters": 1500000,
+   "best": 1,
+   "found": false,
+   "wall_ms": 267792,
+   "artifact": "nmrun_w777.json"
+  },
+  {
+   "seed": 777,
+   "iters": 500000,
+   "best": 1,
+   "found": false,
+   "wall_ms": 79984,
+   "artifact": "nmrun_w777b.json (rerun with NEARMISS_FILE harvest)"
+  },
+  {
+   "seed": 31337,
+   "iters": 3405348,
+   "found": true,
+   "wall_ms": 557232,
+   "artifact": "g18_37_warm_s31337.json",
+   "note": "DISCOVERY - witness_2_7_18_37cap_s31337.json"
+  }
+ ],
+ "nearmiss_repair": {
+  "input": "nm_e18_37_w777_v2.json (37pt, violated=2)",
+  "result": "repair_2718_w777.json: found=false, tried=368080, complete for k<=2 scope"
+ },
+ "interpretation": "5 cold seeds (up to 8M iters) never reached best=0 (best 1..2); the warm start from the adjacent m=17 budget-equality witness starts at best=1 and the witness was found at 3.4M iters (seed 31337). Methodological observation (heuristic, single cell): warm-start-from-adjacent-cell-witness was decisive here; the near-miss repair route (k<=2) was not.",
+ "epistemic_status": "SA negatives are heuristic (not non-existence proofs). The decision K_circ(2,7,18)=37 rests on the triple-verified witness (lower bound) and cap=37 [K1755] (upper bound), both rigorous."
+}

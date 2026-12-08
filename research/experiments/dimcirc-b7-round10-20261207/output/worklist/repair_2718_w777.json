@@ -1,0 +1,23 @@
+{
+ "input": "nm_e18_37_w777_v2.json",
+ "input_state": {
+  "box": [
+   2,
+   7,
+   18
+  ],
+  "T": 37,
+  "violated_quads": 2,
+  "V_size": 8,
+  "seed": 777,
+  "note": "near-miss harvested by anneal_2bm_any3.js (NEARMISS_FILE) from the warm s777 run"
+ },
+ "tool": "repair_nearmiss.js (published in this round; complete for its scope, not a heuristic)",
+ "scope": "k<=2 removals from V (points covered by the 2 violated quads), unrestricted adds, K1755 necessary-condition pruning (row<=3, Sum2 distinct across rows, <= U=33), catalog containment check",
+ "complete_for_scope": true,
+ "found": false,
+ "tried": 368080,
+ "wall_s": 4.1,
+ "provenance": "r35 original run and r35 pre-publication regeneration agree (tried=368080, found=false)",
+ "interpretation": "the warm s777 near-miss is not repairable by removing <=2 points from the violated quad cover and re-adding any 2 points; a witness from this state needs a deeper edit (heuristic observation)"
+}
