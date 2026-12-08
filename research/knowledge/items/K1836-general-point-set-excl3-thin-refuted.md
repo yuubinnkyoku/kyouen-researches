@@ -1,6 +1,6 @@
 ---
 id: K1836
-title: K1834定理3（全類サイズ≤3⟹count m−1⟹count m−3）の反証と薄類内反例の完全分類 — 対角二重単独極値（DC構造）⟺薄類反例（証明付き）・第4 witness P10（m=10・スペクトラム[0,m]∖{m−3}）・薄類m=10反例は18圧縮類行列=6二面体類型（完全列挙）・全m≥10で薄類反例が存在（構成定理T4）・m=11全数538・m=12全数14,424・m=13全数390,992（全検証）・m=14全数10,974,444・N(15)=323,120,692・N(16)=10,024,170,768・N(17)=328,054,694,384（DCブロック列挙+列状態DP）・follow-upでN(m)をm=30まで計数（multiset DP・多倍長・N(18),N(19)は3実装）・follow-up 2でN(31)..N(38)を計数しA(m)=N/(2^(m−2)(m−1)!)はm=32で極小の後6ステップ連続で増加（A(35),A(36)事前予測登録2/2的中・初期の減衰振動読みはT=33..36で棄却に近い・A(m)の漸近挙動はopen）・成長比ρ(m)→2m収束の観察（予想）・周辺類≤3緩和版も否定・6×6完全列挙6,200万検査で同値性違反0
+title: K1834定理3（全類サイズ≤3⟹count m−1⟹count m−3）の反証と薄類内反例の完全分類 — 対角二重単独極値（DC構造）⟺薄類反例（証明付き）・第4 witness P10（m=10・スペクトラム[0,m]∖{m−3}）・薄類m=10反例は18圧縮類行列=6二面体類型（完全列挙）・全m≥10で薄類反例が存在（構成定理T4）・m=11全数538・m=12全数14,424・m=13全数390,992（全検証）・m=14全数10,974,444・N(15)=323,120,692・N(16)=10,024,170,768・N(17)=328,054,694,384（DCブロック列挙+列状態DP）・follow-upでN(m)をm=30まで計数（multiset DP・多倍長・N(18),N(19)は3実装）・follow-up 2でN(31)..N(38)を計数しA(m)=N/(2^(m−2)(m−1)!)はm=32で極小の後6ステップ連続で増加（A(35),A(36)事前予測登録2/2的中・初期の減衰振動読みはT=33..36で棄却に近い・A(m)の漸近挙動はopen）・成長比ρ(m)→2m収束の観察（予想）・周辺類≤3緩和版も否定・6×6完全列挙6,200万検査で同値性違反0・follow-up 3でN(39)..N(42)を計数（A(m)はm=40で5×10⁻⁷超過・m=32極小後10ステップ連続増加・δの単調増加はm=42で初めて破れ比増分一定読みは棄却）
 kind: proposition
 status: proved
 topics:
@@ -86,9 +86,18 @@ artifacts:
 - path: research/experiments/general-point-set-excl3-thin-counting-20261208/output/py_ms_T25_28.json
   role: data
   note: follow-up 2。Python multiset による T=25..28 の独立再計数。blocks・byRS が msjs_dp_T25_28.json と全エントリ一致（169/196/225/225）し N(27)..N(30) は2言語一致に昇格
+- path: research/experiments/general-point-set-excl3-thin-counting-20261208/output/msjs_dp_T37_40.json
+  role: data
+  note: follow-up 3。multiset JS BigInt による T=37..40 (N(39)..N(42)) の計数出力（実行 499/598/665/718 秒・blocks=N/2 全単射・byRS 総和一致 441/462/483/460 エントリ）
+- path: research/experiments/general-point-set-excl3-thin-counting-20261208/output/prediction_A_m39_42.json
+  role: data
+  note: follow-up 3。A(39)..A(42) の事前予測登録（2026-12-08T06:59Z・N(39) 計算前）。判定 3/4 帯内・A(42) は帯外（下側・減速の始まり）
+- path: research/experiments/general-point-set-excl3-thin-counting-20261208/output/prediction_A_m43_44.json
+  role: data
+  note: follow-up 3。A(43), A(44) の事前予測登録（2026-12-08T07:45Z・T=41..42 起動前）。減速継続予測（δ(42)<δ(41)・A(44)>A(43)）
 - path: research/experiments/general-point-set-excl3-thin-counting-20261208/output
   role: data
-  note: 全出力（js_T8..T11 full・js_T12/T13 sample・js_dp_T8_15・py_dp_T8_14〔follow-upでstale版を正しい再生成版に差し替え〕・py_dfs_T11・twocorr_50k・js_dp_ext_T8_15・js_dp_ext_T16_17・ms_dp_T8_12・ms_dp_T13_20・ms_dp_T21_24・msjs_dp_T16_24・msjs_dp_T25_28・follow-up 2 分: js_T8..T13_fullverify・fv13_sub_* 25件・fv13_witnesses・fv14_min_*・fv14_row5_*・witness_T12/T13_pyverify・witness_T14_types_compact・violation_probes・prediction_A_m31_34・prediction_A_m35_36・msjs_dp_T29_32・msjs_dp_T33_34・msjs_dp_T35_36・py_ms_T25_28・py_ms_T29_32）
+  note: 全出力（js_T8..T11 full・js_T12/T13 sample・js_dp_T8_15・py_dp_T8_14〔follow-upでstale版を正しい再生成版に差し替え〕・py_dfs_T11・twocorr_50k・js_dp_ext_T8_15・js_dp_ext_T16_17・ms_dp_T8_12・ms_dp_T13_20・ms_dp_T21_24・msjs_dp_T16_24・msjs_dp_T25_28・follow-up 2 分: js_T8..T13_fullverify・fv13_sub_* 25件・fv13_witnesses・fv14_min_*・fv14_row5_*・witness_T12/T13_pyverify・witness_T14_types_compact・violation_probes・prediction_A_m31_34・prediction_A_m35_36・msjs_dp_T29_32・msjs_dp_T33_34・msjs_dp_T35_36・py_ms_T25_28・py_ms_T29_32・follow-up 3 分: msjs_dp_T37_40・prediction_A_m39_42・prediction_A_m43_44）
 ---
 
 # K1834定理3の反証と薄類内反例の完全分類（DC構造定理）
@@ -198,6 +207,27 @@ artifacts:
    違反はスペクトラム単一穴性4件のみで計数不変・詳細は K1841）、
    N(15) も全数検証（323,120,692 行列・fail 0・25 (R,S) サブジョブ）。
 
+12. **系C16（follow-up 3・m=39..42 の計数と δ の初めての減少・2026-12-08 追加）**:
+   multiset JS（T=37..40・較正 T=8..10 は公表値 N(10)=18・N(11)=538・
+   N(12)=14,424 と完全一致・実行 499/598/665/718 秒・blocks=N/2 全単射・
+   byRS 総和一致）により
+   **N(39) = 35,875,288,028,881,260,005,849,178,249,183,839,375,915,843,913,600**、
+   **N(40) = 2,805,716,320,649,903,805,727,765,838,532,959,277,649,867,349,798,400**、
+   **N(41) = 225,092,643,456,592,980,433,995,457,356,104,220,244,384,111,488,268,800**、
+   **N(42) = 18,500,837,218,967,131,742,668,578,732,435,286,971,499,519,797,820,454,400**
+   を計数。A(39)..A(42) は計算前に予測登録（prediction_A_m39_42.json・
+   2026-12-08T06:59Z）し **3/4 帯内・A(42) は帯外**（比 +0.002343 < 帯下端
+   0.00312）。**A(m) は m=32 極小後 10 ステップ連続で増加**
+   （A(40) = 5.004018×10⁻⁷ で 5×10⁻⁷ を超過・A(42) = 5.029938×10⁻⁷）する一方、
+   **δ(m) = ρ(m−1) − 2(m−1) の単調増加は m=42 で初めて破れる**
+   （+0.2264 → +0.1921・増分は +0.0274 → +0.0290 → +0.0303 → +0.0302 →
+   +0.0189 → −0.0343 と m=40 から減速し m=42 で負に転じる）。比
+   A(m)/A(m−1) の増分も +0.000347 → +0.000327 → +0.000170 → −0.000488 と
+   3ステップ連続で減少し、follow-up 2 の「増分 ≈ +0.00035 に漸近」の読みは
+   棄却。A(m) の漸近挙動は open（増加継続・减速して収束・極大を経て減少の
+   いずれも排除されず・A(43), A(44) の予測は prediction_A_m43_44.json に
+   事前登録済み・T=41..42 の計数が最初の分岐検査）。
+
 ## 証明の骨格
 
 ⟹（反例ならDC構造）: WLOG 単独極値 p ∈ X_1。薄類+D2（b=|X_r|∉{2,3}）
@@ -266,22 +296,33 @@ C(p,z,v)）、c=3 は B=Y_1=3 で frame 3、c=2 は C(p,w,v) で frame 3、
   （T=13 sample の検証失敗1件は K1841 の m=15 違反100件のうちの1件
   と特定済み）。
 
+- **計数延長 follow-up 3（2026-12-08・N(39)..N(42)）**: multiset JS を
+  T=37..40 に延長。較正: T=8..10 は公表値（N(10)=18・N(11)=538・
+  N(12)=14,424）と完全一致。構造検査: blocks = N/2（全単射）・byRS 総和 =
+  blocks（441/462/483/460 エントリ）すべて PASS。A(39)..A(42) は計算前
+  予測登録 (06:59Z) に対して判定し 3/4 帯内・A(42) 帯外（系C16）。
+  N(39)..N(42) は multiset JS 単独（Py 照合は今後課題）。
+
 ## 限界
 
 - 一般（非薄類）反例の完全分類は open（b ≥ 4 型・W10B 型 c,d ≥ 4 分岐）。
 - m=11 の 6×6 暴力列挙は未実施だが、系C11 が DCブロック列挙経由で
   全数 538 を確定済み（7×7 グリッド列挙による独立再確認は今後課題）。
-- **N(m) は m = 38 まで確定（系C13+C14+C15+追記）**。m ≥ 39 は open。
+- **N(m) は m = 42 まで確定（系C13+C14+C15+系C16）**。m ≥ 43 は open。
   内訳: N(18), N(19) は3実装（packed+multiset 2言語）、
   N(20)..N(34) は multiset 2言語（T=25..32 は follow-up 2 で Py 再計数が
-  blocks・byRS 全一致）、N(35)..N(38) は multiset JS 単独
+  blocks・byRS 全一致）、N(35)..N(42) は multiset JS 単独
   （Py 照合は今後課題）。packed DP は T=17 まで（T=18 は状態配列
   4^14×8B×2 ≈ 4.3GB で本環境のメモリ超過。multiset DP はこの制約なし）。
   ρ(m) → 2m は有限計算に基づく経験則（証明なし）・漸近形の定数と
   補正項は open。A(m) の極小位置 m=32 は有限観察。初期に観察した
   ρ(m)−2m の減衰振動（周期 ≈ 11・振幅半減）は T=33..36 の追記で
-  棄却に近い（δ は m=38 まで単調増加）・A(m) の漸近挙動は open。
-  N(16)..N(34) は DP 計数のみで DFS 全列挙未実施
+  棄却に近い（δ は m=41 まで単調増加）が **m=42 で初めて減少**
+  （+0.2264 → +0.1921・follow-up 2 の「比増分 ≈ +0.00035 一定」読みも
+  3ステップ連続減少で棄却）・A(m) の漸近挙動は open（A(m) 自体は
+  m=42 まで10ステップ連続増加・A(43), A(44) の予測は
+  prediction_A_m43_44.json に登録済み）。
+  N(16)..N(42) は DP 計数のみで DFS 全列挙未実施
   （N(10)..N(15) は DFS 全数検証済み: m=10..13 は元実験・m=14,15 は
   follow-up 2 の全数検証に昇格。DP 側は T2 とブロック不変量で CE 性を担保）。
 - 系C10〜C13の「類型」は圧縮類行列の二面体同型（行反転・列反転・転置）による

@@ -1,0 +1,14 @@
+{
+ "registered_at": "2026-12-08T07:45:00Z",
+ "registered_before": "N(43), N(44) computation (T=41..42 not yet started)",
+ "basis": "N(39)..N(42) [follow-up 3]: A(m) increasing 10 consecutive steps since m=32 minimum (A(42)=5.029938e-7); but delta(m)=rho(m-1)-2(m-1) broke its monotonic increase at m=42 (+0.2264 -> +0.1921, increments +0.0189 then -0.0343); A-ratio increments +0.000347 -> +0.000327 -> +0.000170 -> -0.000488 (three consecutive decreases). Convention: delta(m) = rho(m-1) - 2(m-1) (K1836 item convention).",
+ "predictions": {
+  "A43_ratio_minus_1": {"center": 0.0015, "band": [0.0006, 0.0024]},
+  "A44_ratio_minus_1": {"center": 0.0009, "band": [-0.0002, 0.0020]},
+  "delta42": {"center": 0.126, "band": [0.050, 0.202]},
+  "delta43": {"center": 0.076, "band": [-0.010, 0.162]},
+  "qualitative": "deceleration continues: delta(42) < delta(41)=0.1921 and delta(43) < delta(42); A(43) > A(42) and A(44) > A(43) (A still increasing through m=44, ratio stays positive)"
+ },
+ "refutation_conditions": "delta(42) >= 0.1921, or delta(43) >= delta(42), or any ratio outside its band, or A(44) <= A(43)",
+ "note": "wide bands: the m=42 downturn is a single-point observation; a rebound (as happened with earlier oscillation readings in this lane) is not excluded by the bands but is excluded for delta(42) by the qualitative condition"
+}
