@@ -40,9 +40,11 @@ remain UNKNOWN.
 - point-in-time sampling of active lanes at the gather window
   (mid-flight rows are NOT yet in the snapshot; every driver listed
   below was alive and progressing at gather time unless noted):
-  - 14743 (169th lane): 34/55 rows (r1506-r1539; r1508 third missing
-    from the 01:49Z driver death, re-measurement pending closeout);
-    driver mid r1539 third pair at gather, completed 10:22:51Z.
+  - 14743 (169th lane): 34/55 rows (r1506-r1539; r1508's third, lost in
+    the 01:49Z driver death, was manually repaired 07:31:45Z by the
+    07:30Z session, log commit 4cd540d2, and IS in the snapshot; the
+    one third missing at gather was r1539's, mid-flight, completed
+    10:22:51Z); driver mid r1539 third pair at gather.
   - 15453 (170th lane): 24/55 rows (r1561-r1584, all complete pairs);
     driver mid r1585 (30M escalation) at gather.
   - 16008 (171st lane): 22/55 rows (r1616-r1637); driver dead since the
