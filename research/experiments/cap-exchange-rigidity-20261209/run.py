@@ -29,6 +29,8 @@ def board(name):
              "ladj": None, "lines": None}
     elif name == "W(3,4)":
         b = E.symp_board(4)
+    elif name == "W(3,3)":
+        b = E.symp_board(3)
     else:
         raise KeyError(name)
     BOARDS[name] = b
@@ -41,6 +43,9 @@ STRATA = [
     ("H(3,4)", 5), ("H(3,4)", 7), ("H(3,4)", 9),
     ("GQ(2,4)", 5), ("GQ(2,4)", 6),
     ("W(3,4)", 5), ("W(3,4)", 17),
+    # out of sample: W(3,3) was not used to form the distance law, and its
+    # 7-caps are the maximum caps by K1824's mu(3) = 7
+    ("W(3,3)", 7),
 ]
 
 TRIPLE_LIMIT = 300      # strata up to this size get the full p^l_ij census
@@ -183,17 +188,17 @@ def stratum(board_name, k):
     profs = E.profiles(masks, M)
     summary = E.profile_summary(profs)
     regular = len(summary) == 1
-    profile = summary[0]["profile"] if regular else None
 
     nbrs, swapinfo = E.exchange_graph(adj, n, masks)
     comps = E.components(nbrs)
     edges = sum(len(s) for s in nbrs) // 2
     val = sorted({len(s) for s in nbrs})
 
-    if regular:
-        predicted_edges = N * profile.get(k - 1, 0) // 2
-    else:
-        predicted_edges = None
+    # Summing each cap's own count at intersection k-1 is valid whether or not
+    # the profile is uniform, so the edge identity is a real check everywhere.
+    # Using N * profile[k-1] // 2 instead would report a spurious disagreement
+    # on the one stratum whose profile varies.
+    predicted_edges = sum(p.get(k - 1, 0) for p in profs) // 2
 
     # The separation is a property of the table, not of profile uniformity:
     # a stratum whose profile varies still has a well defined maximum

@@ -1,5 +1,5 @@
 ---
-id: K1878
+id: K1882
 title: "一般化四角形が自己双対なら極大 cap のスペクトルと極大 partial spread のスペクトルは一致する — 不一致を自己双対性の判定器として使い、H(3,4) が双対も絶対極性も持たないことを census だけで示す"
 kind: proposition
 status: proved
