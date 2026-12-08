@@ -1,0 +1,4335 @@
+{
+ "tool": "verify_capk_profile_count.py",
+ "sections": {
+  "A_brute_vs_theorem": {
+   "grid": "b=1..12, m=b+2..3b+4, k=0..8",
+   "modes": "quadruple loop b<=8; exhaustive (n3,n2) double loop b=9..12",
+   "cells_checked": 1728,
+   "mismatches": [],
+   "generic_cells": 364,
+   "generic_mismatches": [],
+   "verdict": "PASS"
+  },
+  "B_published_crosscheck": {
+   "files": {
+    "profile_scan27.json": {
+     "cells": 9,
+     "bad": 0
+    },
+    "profile_scan27_inter.json": {
+     "cells": 4,
+     "bad": 0
+    },
+    "profile_scan_b8b9.json": {
+     "cells": 10,
+     "bad": 0
+    },
+    "profile_scan_r28.json": {
+     "cells": 6,
+     "bad": 0
+    },
+    "verify_cap_profile_thm.json": {
+     "cells": 192,
+     "bad": 0
+    },
+    "verify_capm1_profile_thm.json": {
+     "cells": 192,
+     "bad": 0
+    }
+   },
+   "mismatches": [],
+   "verdict": "PASS"
+  },
+  "C_witness_rowdensity": {
+   "files": {
+    "warm27_6_10_T26_w11.json": {
+     "box": [
+      2,
+      6,
+      10
+     ],
+     "T": 26,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      3,
+      8,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_6_10_T26_w22.json": {
+     "box": [
+      2,
+      6,
+      10
+     ],
+     "T": 26,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      3,
+      8,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_6_10_T26_w33.json": {
+     "box": [
+      2,
+      6,
+      10
+     ],
+     "T": 26,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      3,
+      8,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_6_10_T26_w44.json": {
+     "box": [
+      2,
+      6,
+      10
+     ],
+     "T": 26,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      3,
+      8,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_10_T29_w11.json": {
+     "box": [
+      2,
+      7,
+      10
+     ],
+     "T": 29,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      2,
+      11,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_10_T29_w22.json": {
+     "box": [
+      2,
+      7,
+      10
+     ],
+     "T": 29,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      2,
+      11,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_10_T29_w33.json": {
+     "box": [
+      2,
+      7,
+      10
+     ],
+     "T": 29,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      2,
+      11,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_10_T29_w44.json": {
+     "box": [
+      2,
+      7,
+      10
+     ],
+     "T": 29,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      2,
+      11,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_11_T30_w11.json": {
+     "box": [
+      2,
+      7,
+      11
+     ],
+     "T": 30,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      3,
+      10,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_11_T30_w22.json": {
+     "box": [
+      2,
+      7,
+      11
+     ],
+     "T": 30,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      3,
+      10,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_11_T30_w33.json": {
+     "box": [
+      2,
+      7,
+      11
+     ],
+     "T": 30,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      3,
+      10,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_11_T30_w44.json": {
+     "box": [
+      2,
+      7,
+      11
+     ],
+     "T": 30,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      3,
+      10,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_12_T31_w11.json": {
+     "box": [
+      2,
+      7,
+      12
+     ],
+     "T": 31,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      4,
+      9,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_12_T31_w22.json": {
+     "box": [
+      2,
+      7,
+      12
+     ],
+     "T": 31,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      4,
+      9,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_12_T31_w33.json": {
+     "box": [
+      2,
+      7,
+      12
+     ],
+     "T": 31,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      4,
+      9,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_12_T31_w44.json": {
+     "box": [
+      2,
+      7,
+      12
+     ],
+     "T": 31,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      4,
+      9,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_13_T32_w11.json": {
+     "box": [
+      2,
+      7,
+      13
+     ],
+     "T": 32,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      5,
+      8,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_13_T32_w22.json": {
+     "box": [
+      2,
+      7,
+      13
+     ],
+     "T": 32,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      5,
+      8,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_13_T32_w33.json": {
+     "box": [
+      2,
+      7,
+      13
+     ],
+     "T": 32,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      5,
+      8,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_13_T32_w44.json": {
+     "box": [
+      2,
+      7,
+      13
+     ],
+     "T": 32,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      5,
+      8,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_14_T32_w11.json": {
+     "box": [
+      2,
+      7,
+      14
+     ],
+     "T": 32,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      7,
+      4,
+      3,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 3,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 1
+    },
+    "warm27_7_14_T32_w22.json": {
+     "box": [
+      2,
+      7,
+      14
+     ],
+     "T": 32,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      7,
+      4,
+      3,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 3,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 1
+    },
+    "warm27_7_14_T33_w11.json": {
+     "box": [
+      2,
+      7,
+      14
+     ],
+     "T": 33,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      6,
+      7,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_14_T33_w22.json": {
+     "box": [
+      2,
+      7,
+      14
+     ],
+     "T": 33,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      6,
+      7,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_14_T33_w33.json": {
+     "box": [
+      2,
+      7,
+      14
+     ],
+     "T": 33,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      6,
+      7,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_14_T33_w44.json": {
+     "box": [
+      2,
+      7,
+      14
+     ],
+     "T": 33,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      6,
+      7,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_15_T33_w11.json": {
+     "box": [
+      2,
+      7,
+      15
+     ],
+     "T": 33,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      8,
+      3,
+      3,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 3,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 1
+    },
+    "warm27_7_15_T33_w22.json": {
+     "box": [
+      2,
+      7,
+      15
+     ],
+     "T": 33,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      8,
+      3,
+      3,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 3,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 1
+    },
+    "warm27_7_15_T34_w11.json": {
+     "box": [
+      2,
+      7,
+      15
+     ],
+     "T": 34,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      7,
+      6,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_15_T34_w22.json": {
+     "box": [
+      2,
+      7,
+      15
+     ],
+     "T": 34,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      7,
+      6,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_15_T34_w33.json": {
+     "box": [
+      2,
+      7,
+      15
+     ],
+     "T": 34,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      7,
+      6,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_15_T34_w44.json": {
+     "box": [
+      2,
+      7,
+      15
+     ],
+     "T": 34,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      7,
+      6,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_16_T34_w11.json": {
+     "box": [
+      2,
+      7,
+      16
+     ],
+     "T": 34,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      9,
+      2,
+      3,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 3,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 1
+    },
+    "warm27_7_16_T34_w22.json": {
+     "box": [
+      2,
+      7,
+      16
+     ],
+     "T": 34,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      9,
+      2,
+      3,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 3,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 1
+    },
+    "warm27_7_16_T35_w11.json": {
+     "box": [
+      2,
+      7,
+      16
+     ],
+     "T": 35,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      8,
+      5,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_16_T35_w22.json": {
+     "box": [
+      2,
+      7,
+      16
+     ],
+     "T": 35,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      8,
+      5,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_16_T35_w33.json": {
+     "box": [
+      2,
+      7,
+      16
+     ],
+     "T": 35,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      8,
+      5,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_16_T35_w44.json": {
+     "box": [
+      2,
+      7,
+      16
+     ],
+     "T": 35,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      8,
+      5,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_17_T35_w11.json": {
+     "box": [
+      2,
+      7,
+      17
+     ],
+     "T": 35,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      10,
+      1,
+      3,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 3,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 1
+    },
+    "warm27_7_17_T35_w22.json": {
+     "box": [
+      2,
+      7,
+      17
+     ],
+     "T": 35,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      10,
+      1,
+      3,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 3,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 1
+    },
+    "warm27_7_17_T36_w11.json": {
+     "box": [
+      2,
+      7,
+      17
+     ],
+     "T": 36,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      9,
+      4,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_17_T36_w22.json": {
+     "box": [
+      2,
+      7,
+      17
+     ],
+     "T": 36,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      9,
+      4,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_17_T36_w33.json": {
+     "box": [
+      2,
+      7,
+      17
+     ],
+     "T": 36,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      9,
+      4,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "warm27_7_17_T36_w44.json": {
+     "box": [
+      2,
+      7,
+      17
+     ],
+     "T": 36,
+     "safe": false,
+     "row_max": 3,
+     "profile": [
+      9,
+      4,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "witness_2_10_16_35_embed.json": {
+     "box": [
+      2,
+      10,
+      16
+     ],
+     "T": 35,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      8,
+      5,
+      1,
+      6
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 19,
+     "row_density_rhs": 19,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 9
+    },
+    "witness_2_12_8_32_transposed.json": {
+     "box": [
+      2,
+      12,
+      8
+     ],
+     "T": 32,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      2,
+      5,
+      16,
+      1
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 19,
+     "row_density_rhs": 21,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 2,
+     "k_from_cap": 10
+    },
+    "witness_2_12_8_32b_transposed.json": {
+     "box": [
+      2,
+      12,
+      8
+     ],
+     "T": 32,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      2,
+      7,
+      12,
+      3
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 21,
+     "row_density_rhs": 21,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 10
+    },
+    "witness_2_16_7_35_transposed.json": {
+     "box": [
+      2,
+      16,
+      7
+     ],
+     "T": 35,
+     "safe": true,
+     "row_max": 2,
+     "profile": [
+      0,
+      8,
+      19,
+      5
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 34,
+     "row_density_rhs": 37,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 3,
+     "k_from_cap": 18
+    },
+    "witness_2_2_4_8b.json": {
+     "box": [
+      2,
+      2,
+      4
+     ],
+     "T": 8,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      1,
+      2,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "witness_2_3_10_17.json": {
+     "box": [
+      2,
+      3,
+      10
+     ],
+     "T": 17,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      5,
+      1,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_3_11_18.json": {
+     "box": [
+      2,
+      3,
+      11
+     ],
+     "T": 18,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      6,
+      0,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_3_5_12.json": {
+     "box": [
+      2,
+      3,
+      5
+     ],
+     "T": 12,
+     "safe": true,
+     "row_max": 2,
+     "profile": [
+      0,
+      6,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_3_9_16.json": {
+     "box": [
+      2,
+      3,
+      9
+     ],
+     "T": 16,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_4_10_20.json": {
+     "box": [
+      2,
+      4,
+      10
+     ],
+     "T": 20,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      4,
+      4,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_4_11_21.json": {
+     "box": [
+      2,
+      4,
+      11
+     ],
+     "T": 21,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      5,
+      3,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_4_12_22.json": {
+     "box": [
+      2,
+      4,
+      12
+     ],
+     "T": 22,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      6,
+      2,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_4_13_23.json": {
+     "box": [
+      2,
+      4,
+      13
+     ],
+     "T": 23,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      7,
+      1,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_4_14_24_K1755.json": {
+     "box": [
+      2,
+      4,
+      14
+     ],
+     "T": 24,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      8,
+      0,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_4_6_16.json": {
+     "box": [
+      2,
+      4,
+      6
+     ],
+     "T": 16,
+     "safe": true,
+     "row_max": 2,
+     "profile": [
+      0,
+      8,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_4_7_17.json": {
+     "box": [
+      2,
+      4,
+      7
+     ],
+     "T": 17,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      2,
+      5,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "witness_2_4_8_18.json": {
+     "box": [
+      2,
+      4,
+      8
+     ],
+     "T": 18,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      2,
+      6,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_4_9_19.json": {
+     "box": [
+      2,
+      4,
+      9
+     ],
+     "T": 19,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      3,
+      5,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_5_14_26.json": {
+     "box": [
+      2,
+      5,
+      14
+     ],
+     "T": 26,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      6,
+      4,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 3,
+     "k_from_cap": 1
+    },
+    "witness_2_5_14_27cap.json": {
+     "box": [
+      2,
+      5,
+      14
+     ],
+     "T": 27,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      7,
+      3,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_5_14_27cap_b.json": {
+     "box": [
+      2,
+      5,
+      14
+     ],
+     "T": 27,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      7,
+      3,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_5_15_27.json": {
+     "box": [
+      2,
+      5,
+      15
+     ],
+     "T": 27,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      7,
+      3,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 3,
+     "k_from_cap": 1
+    },
+    "witness_2_5_15_28cap.json": {
+     "box": [
+      2,
+      5,
+      15
+     ],
+     "T": 28,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      8,
+      2,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_5_15_28cap_b.json": {
+     "box": [
+      2,
+      5,
+      15
+     ],
+     "T": 28,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      8,
+      2,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_5_15_chain_26.json": {
+     "box": [
+      2,
+      5,
+      15
+     ],
+     "T": 26,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      6,
+      4,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 5,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 5,
+     "k_from_cap": 2
+    },
+    "witness_2_5_16_28.json": {
+     "box": [
+      2,
+      5,
+      16
+     ],
+     "T": 28,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      8,
+      2,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 3,
+     "k_from_cap": 1
+    },
+    "witness_2_5_16_29cap.json": {
+     "box": [
+      2,
+      5,
+      16
+     ],
+     "T": 29,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      9,
+      1,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_5_16_29cap_b.json": {
+     "box": [
+      2,
+      5,
+      16
+     ],
+     "T": 29,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      9,
+      1,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_5_16_chain_26.json": {
+     "box": [
+      2,
+      5,
+      16
+     ],
+     "T": 26,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      6,
+      4,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 7,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 7,
+     "k_from_cap": 3
+    },
+    "witness_2_5_17_29.json": {
+     "box": [
+      2,
+      5,
+      17
+     ],
+     "T": 29,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      9,
+      1,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 3,
+     "k_from_cap": 1
+    },
+    "witness_2_5_17_30.json": {
+     "box": [
+      2,
+      5,
+      17
+     ],
+     "T": 30,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      10,
+      0,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_5_17_chain_27.json": {
+     "box": [
+      2,
+      5,
+      17
+     ],
+     "T": 27,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      7,
+      3,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 7,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 7,
+     "k_from_cap": 3
+    },
+    "witness_2_5_18_29.json": {
+     "box": [
+      2,
+      5,
+      18
+     ],
+     "T": 29,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      9,
+      1,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 5,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 5,
+     "k_from_cap": 2
+    },
+    "witness_2_5_18_30.json": {
+     "box": [
+      2,
+      5,
+      18
+     ],
+     "T": 30,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      10,
+      0,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 3,
+     "k_from_cap": 1
+    },
+    "witness_2_5_18_chain_27.json": {
+     "box": [
+      2,
+      5,
+      18
+     ],
+     "T": 27,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      7,
+      3,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 9,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 9,
+     "k_from_cap": 4
+    },
+    "witness_2_5_19_30.json": {
+     "box": [
+      2,
+      5,
+      19
+     ],
+     "T": 30,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      10,
+      0,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 5,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 5,
+     "k_from_cap": 2
+    },
+    "witness_2_6_11_26.json": {
+     "box": [
+      2,
+      6,
+      11
+     ],
+     "T": 26,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      2,
+      10,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 3,
+     "k_from_cap": 1
+    },
+    "witness_2_6_11_27cap.json": {
+     "box": [
+      2,
+      6,
+      11
+     ],
+     "T": 27,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      3,
+      9,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_6_12_27.json": {
+     "box": [
+      2,
+      6,
+      12
+     ],
+     "T": 27,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      3,
+      9,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 3,
+     "k_from_cap": 1
+    },
+    "witness_2_6_12_28cap.json": {
+     "box": [
+      2,
+      6,
+      12
+     ],
+     "T": 28,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      4,
+      8,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_6_13_28.json": {
+     "box": [
+      2,
+      6,
+      13
+     ],
+     "T": 28,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      4,
+      8,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 3,
+     "k_from_cap": 1
+    },
+    "witness_2_6_13_29cap.json": {
+     "box": [
+      2,
+      6,
+      13
+     ],
+     "T": 29,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      5,
+      7,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_6_14_29.json": {
+     "box": [
+      2,
+      6,
+      14
+     ],
+     "T": 29,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      5,
+      7,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 3,
+     "k_from_cap": 1
+    },
+    "witness_2_6_14_30cap.json": {
+     "box": [
+      2,
+      6,
+      14
+     ],
+     "T": 30,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      6,
+      6,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_6_15_30.json": {
+     "box": [
+      2,
+      6,
+      15
+     ],
+     "T": 30,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      6,
+      6,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 3,
+     "k_from_cap": 1
+    },
+    "witness_2_6_15_31cap.json": {
+     "box": [
+      2,
+      6,
+      15
+     ],
+     "T": 31,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      7,
+      5,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_6_16_30.json": {
+     "box": [
+      2,
+      6,
+      16
+     ],
+     "T": 30,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      6,
+      6,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 5,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 5,
+     "k_from_cap": 2
+    },
+    "witness_2_6_16_31cap.json": {
+     "box": [
+      2,
+      6,
+      16
+     ],
+     "T": 31,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      7,
+      5,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 3,
+     "k_from_cap": 1
+    },
+    "witness_2_6_16_32cap.json": {
+     "box": [
+      2,
+      6,
+      16
+     ],
+     "T": 32,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_6_17_32.json": {
+     "box": [
+      2,
+      6,
+      17
+     ],
+     "T": 32,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 3,
+     "k_from_cap": 1
+    },
+    "witness_2_6_17_33cap.json": {
+     "box": [
+      2,
+      6,
+      17
+     ],
+     "T": 33,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      9,
+      3,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 0
+    },
+    "witness_2_6_18_33.json": {
+     "box": [
+      2,
+      6,
+      18
+     ],
+     "T": 33,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      9,
+      3,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 3,
+     "k_from_cap": 1
+    },
+    "witness_2_7_11_29.json": {
+     "box": [
+      2,
+      7,
+      11
+     ],
+     "T": 29,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      1,
+      13,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 3,
+     "k_from_cap": 1
+    },
+    "witness_2_7_12_29.json": {
+     "box": [
+      2,
+      7,
+      12
+     ],
+     "T": 29,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      1,
+      13,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 5,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 5,
+     "k_from_cap": 2
+    },
+    "witness_2_7_12_30.json": {
+     "box": [
+      2,
+      7,
+      12
+     ],
+     "T": 30,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      2,
+      12,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 3,
+     "k_from_cap": 1
+    },
+    "witness_2_7_13_30.json": {
+     "box": [
+      2,
+      7,
+      13
+     ],
+     "T": 30,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      5,
+      6,
+      3,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 3,
+     "row_density_rhs": 5,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 2,
+     "k_from_cap": 2
+    },
+    "witness_2_7_13_31.json": {
+     "box": [
+      2,
+      7,
+      13
+     ],
+     "T": 31,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      3,
+      11,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 3,
+     "k_from_cap": 1
+    },
+    "witness_2_7_14_31_embed.json": {
+     "box": [
+      2,
+      7,
+      14
+     ],
+     "T": 31,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      3,
+      11,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 5,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 5,
+     "k_from_cap": 2
+    },
+    "witness_2_7_15_31_embed.json": {
+     "box": [
+      2,
+      7,
+      15
+     ],
+     "T": 31,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      3,
+      11,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 7,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 7,
+     "k_from_cap": 3
+    },
+    "witness_2_7_16_31_embed.json": {
+     "box": [
+      2,
+      7,
+      16
+     ],
+     "T": 31,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      3,
+      11,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 9,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 9,
+     "k_from_cap": 4
+    },
+    "witness_2_7_16_35cap.json": {
+     "box": [
+      2,
+      7,
+      16
+     ],
+     "T": 35,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      8,
+      5,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 1,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 0
+    },
+    "witness_2_7_17_31_embed.json": {
+     "box": [
+      2,
+      7,
+      17
+     ],
+     "T": 31,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      3,
+      11,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 11,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 11,
+     "k_from_cap": 5
+    },
+    "witness_2_7_17_35_embed.json": {
+     "box": [
+      2,
+      7,
+      17
+     ],
+     "T": 35,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      8,
+      5,
+      1,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 1,
+     "row_density_rhs": 3,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 2,
+     "k_from_cap": 1
+    },
+    "witness_2_7_8_25.json": {
+     "box": [
+      2,
+      7,
+      8
+     ],
+     "T": 25,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      1,
+      9,
+      4,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 4,
+     "row_density_rhs": 5,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 2
+    },
+    "witness_2_8_12_32.json": {
+     "box": [
+      2,
+      8,
+      12
+     ],
+     "T": 32,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      3,
+      10,
+      3,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 3,
+     "row_density_rhs": 5,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 2,
+     "k_from_cap": 2
+    },
+    "witness_2_8_12_32b.json": {
+     "box": [
+      2,
+      8,
+      12
+     ],
+     "T": 32,
+     "safe": true,
+     "row_max": 2,
+     "profile": [
+      0,
+      16,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 5,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 5,
+     "k_from_cap": 2
+    },
+    "witness_2_8_13_32_from_2_8_12.json": {
+     "box": [
+      2,
+      8,
+      13
+     ],
+     "T": 32,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      3,
+      10,
+      3,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 3,
+     "row_density_rhs": 7,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 4,
+     "k_from_cap": 3
+    },
+    "witness_2_8_13_32b_from_2_8_12.json": {
+     "box": [
+      2,
+      8,
+      13
+     ],
+     "T": 32,
+     "safe": true,
+     "row_max": 2,
+     "profile": [
+      0,
+      16,
+      0,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 0,
+     "row_density_rhs": 7,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 7,
+     "k_from_cap": 3
+    },
+    "witness_2_8_16_35_embed.json": {
+     "box": [
+      2,
+      8,
+      16
+     ],
+     "T": 35,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      8,
+      5,
+      1,
+      2
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 7,
+     "row_density_rhs": 7,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 3
+    },
+    "witness_2_8_5_21_transposed.json": {
+     "box": [
+      2,
+      8,
+      5
+     ],
+     "T": 21,
+     "safe": true,
+     "row_max": 2,
+     "profile": [
+      0,
+      6,
+      9,
+      1
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 12,
+     "row_density_rhs": 13,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 6
+    },
+    "witness_2_8_6_23_transposed.json": {
+     "box": [
+      2,
+      8,
+      6
+     ],
+     "T": 23,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      1,
+      6,
+      8,
+      1
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 11,
+     "row_density_rhs": 11,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 5
+    },
+    "witness_2_9_16_35_embed.json": {
+     "box": [
+      2,
+      9,
+      16
+     ],
+     "T": 35,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      8,
+      5,
+      1,
+      4
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 13,
+     "row_density_rhs": 13,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 0,
+     "k_from_cap": 6
+    },
+    "witness_2_9_7_27_transposed.json": {
+     "box": [
+      2,
+      9,
+      7
+     ],
+     "T": 27,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      1,
+      7,
+      10,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 10,
+     "row_density_rhs": 11,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 5
+    },
+    "witness_2_9_8_27_transposed.json": {
+     "box": [
+      2,
+      9,
+      8
+     ],
+     "T": 27,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      1,
+      7,
+      10,
+      0
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 10,
+     "row_density_rhs": 13,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 3,
+     "k_from_cap": 6
+    },
+    "witness_orbit_2_7_9_27.json": {
+     "skipped": "no witness array (metadata record)"
+    },
+    "greedy_2_7_8_T26_warm.json": {
+     "box": [
+      2,
+      7,
+      8
+     ],
+     "T": 24,
+     "safe": true,
+     "row_max": 3,
+     "profile": [
+      1,
+      9,
+      3,
+      1
+     ],
+     "sum2_disjoint": true,
+     "sum2_in_range": true,
+     "usage_identity_ok": true,
+     "slack_identity_ok": true,
+     "row_density_lhs": 6,
+     "row_density_rhs": 7,
+     "row_density_ok": true,
+     "slack_U_minus_usage": 1,
+     "k_from_cap": 3
+    }
+   },
+   "mismatches": [],
+   "quads_checked_total": 3407611,
+   "safe_files": 75,
+   "unsafe_files": 44,
+   "unsafe_records": [
+    {
+     "file": "warm27_6_10_T26_w11.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       0,
+       5,
+       0
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       5,
+       1
+      ],
+      [
+       0,
+       4,
+       2
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_6_10_T26_w22.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       0,
+       2,
+       0
+      ],
+      [
+       0,
+       5,
+       0
+      ],
+      [
+       0,
+       3,
+       5
+      ],
+      [
+       0,
+       4,
+       5
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_6_10_T26_w33.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       3,
+       0
+      ],
+      [
+       0,
+       2,
+       6
+      ],
+      [
+       0,
+       3,
+       6
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_6_10_T26_w44.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       3,
+       0
+      ],
+      [
+       1,
+       4,
+       1
+      ],
+      [
+       1,
+       4,
+       4
+      ],
+      [
+       1,
+       0,
+       5
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_10_T29_w11.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       6
+      ],
+      [
+       0,
+       4,
+       6
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_10_T29_w22.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       4
+      ],
+      [
+       0,
+       6,
+       5
+      ],
+      [
+       0,
+       5,
+       6
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_10_T29_w33.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       1,
+       3,
+       1
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_10_T29_w44.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       0,
+       2,
+       0
+      ],
+      [
+       1,
+       4,
+       1
+      ],
+      [
+       1,
+       5,
+       4
+      ],
+      [
+       0,
+       4,
+       6
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_11_T30_w11.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       5,
+       6
+      ],
+      [
+       1,
+       6,
+       6
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_11_T30_w22.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       4,
+       2
+      ],
+      [
+       0,
+       5,
+       7
+      ],
+      [
+       1,
+       3,
+       10
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_11_T30_w33.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       3,
+       0
+      ],
+      [
+       1,
+       4,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       0,
+       6
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_11_T30_w44.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       0,
+       2,
+       0
+      ],
+      [
+       0,
+       3,
+       3
+      ],
+      [
+       0,
+       3,
+       4
+      ],
+      [
+       0,
+       0,
+       9
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_12_T31_w11.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       6
+      ],
+      [
+       0,
+       4,
+       6
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_12_T31_w22.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       4,
+       2
+      ],
+      [
+       1,
+       5,
+       4
+      ],
+      [
+       1,
+       5,
+       7
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_12_T31_w33.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       3,
+       0
+      ],
+      [
+       1,
+       4,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       0,
+       6
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_12_T31_w44.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       0,
+       2,
+       0
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       6
+      ],
+      [
+       0,
+       0,
+       10
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_13_T32_w11.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       2,
+       10
+      ],
+      [
+       1,
+       3,
+       12
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_13_T32_w22.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       4,
+       2
+      ],
+      [
+       1,
+       5,
+       4
+      ],
+      [
+       1,
+       5,
+       7
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_13_T32_w33.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       3,
+       0
+      ],
+      [
+       1,
+       4,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       0,
+       6
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_13_T32_w44.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       0,
+       2,
+       0
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       5,
+       4
+      ],
+      [
+       0,
+       6,
+       12
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_14_T32_w11.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       8
+      ],
+      [
+       1,
+       2,
+       11
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_14_T32_w22.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       5,
+       4
+      ],
+      [
+       1,
+       4,
+       6
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_14_T33_w11.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       8
+      ],
+      [
+       1,
+       2,
+       11
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_14_T33_w22.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       4,
+       2
+      ],
+      [
+       1,
+       5,
+       4
+      ],
+      [
+       1,
+       5,
+       7
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_14_T33_w33.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       3,
+       0
+      ],
+      [
+       1,
+       4,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       0,
+       6
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_14_T33_w44.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       0,
+       2,
+       0
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       5,
+       4
+      ],
+      [
+       0,
+       6,
+       12
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_15_T33_w11.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       6,
+       7
+      ],
+      [
+       1,
+       5,
+       10
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_15_T33_w22.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       5,
+       4
+      ],
+      [
+       1,
+       4,
+       6
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_15_T34_w11.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       8
+      ],
+      [
+       1,
+       2,
+       11
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_15_T34_w22.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       4,
+       2
+      ],
+      [
+       1,
+       5,
+       4
+      ],
+      [
+       1,
+       5,
+       7
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_15_T34_w33.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       3,
+       0
+      ],
+      [
+       1,
+       4,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       0,
+       6
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_15_T34_w44.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       4,
+       0
+      ],
+      [
+       1,
+       1,
+       6
+      ],
+      [
+       1,
+       1,
+       7
+      ],
+      [
+       1,
+       3,
+       12
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_16_T34_w11.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       6,
+       7
+      ],
+      [
+       1,
+       5,
+       10
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_16_T34_w22.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       5,
+       4
+      ],
+      [
+       1,
+       4,
+       6
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_16_T35_w11.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       6,
+       7
+      ],
+      [
+       1,
+       5,
+       10
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_16_T35_w22.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       4,
+       2
+      ],
+      [
+       1,
+       5,
+       4
+      ],
+      [
+       1,
+       5,
+       7
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_16_T35_w33.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       3,
+       0
+      ],
+      [
+       1,
+       4,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       0,
+       6
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_16_T35_w44.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       4,
+       0
+      ],
+      [
+       1,
+       1,
+       6
+      ],
+      [
+       1,
+       1,
+       7
+      ],
+      [
+       1,
+       3,
+       12
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_17_T35_w11.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       3,
+       0
+      ],
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_17_T35_w22.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_17_T36_w11.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       8
+      ],
+      [
+       1,
+       2,
+       11
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_17_T36_w22.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       2
+      ],
+      [
+       1,
+       5,
+       4
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_17_T36_w33.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       3,
+       0
+      ],
+      [
+       1,
+       4,
+       0
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    },
+    {
+     "file": "warm27_7_17_T36_w44.json",
+     "why": "forbidden quad",
+     "quad": [
+      [
+       1,
+       4,
+       0
+      ],
+      [
+       1,
+       1,
+       6
+      ],
+      [
+       1,
+       1,
+       7
+      ],
+      [
+       1,
+       3,
+       12
+      ]
+     ],
+     "still_satisfies_row_density": true,
+     "still_satisfies_slack_identity": true,
+     "still_sum2_disjoint": true
+    }
+   ],
+   "files_checked": 120,
+   "unsafe_all_still_satisfy_inequality": true,
+   "verdict": "PASS"
+  },
+  "D_census": {
+   "file": "capk_boundary_census.json",
+   "rows": 108,
+   "note": "exact N(b,m,k) for all b=1..12, k=0..8, m=1..3b+6 (0 entries omitted outside generic domain)"
+  },
+  "E_closed_forms": {
+   "k_range": [
+    0,
+    60
+   ],
+   "mismatches": [],
+   "generic_independence_k4": [
+    22
+   ],
+   "verdict": "PASS"
+  },
+  "F_boundary_reduction": {
+   "collapse_checks": 2575,
+   "mismatches": [],
+   "domain_checks": 61,
+   "side_fact_checks": 418,
+   "verdict": "PASS"
+  }
+ },
+ "overall_verdict": "PASS"
+}
