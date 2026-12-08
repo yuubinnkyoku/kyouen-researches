@@ -1,13 +1,13 @@
 ---
 id: K1832
-title: "W(3,q) の飽和スペクトル（極大 partial ovoid のサイズ集合）: 点側 q=2,3 は完全に {3,5} と {4,7}、q=5 は最小 6 と 11・14..18、直線側は同じ床 q+1 に届かず q=3 で最小 5、q=5 ではサイズ 6,7,8,9 が全数排除"
+title: "W(3,q) の飽和スペクトル（極大 partial ovoid のサイズ集合）: 点側 q=2,3 は完全に {3,5} と {4,7}、q=5 は最小 6 と 11・14..18、直線側は奇数 q では同じ床 q+1 に届かず q=3 で最小 5、q=5 ではサイズ 6,7,8,9 が全数排除"
 kind: computation
 status: computed
 topics: [geometry, maximal-safe, statistics]
 aliases:
 - saturation spectrum of maximal partial ovoids of W(3,q)
 - maximal partial spreads of W(3,3) have sizes 5, 8, 10 with 432, 135, 36
-- the line side never attains the counting floor q+1
+- the line side does not attain the counting floor at q=3 or q=5
 - two non-isomorphic SRG(40,12,2,4) with different independent domination numbers
 relations:
 - type: related
@@ -28,6 +28,12 @@ relations:
 - type: related
   target: K1827
   note: "K1827 の 910,000 はサイズ 18 = μ(5) の極大 partial ovoid の全数で、本項の飽和スペクトルの最大端の個数にあたる"
+- type: related
+  target: K1836
+  note: "K1836 が q=4 を計算し、直線側が {5:272, 9:340680, 11:217600, 13:8160, 17:120} で点側と完全一致することを示した。本項の『直線側は床に届かない』は q=3,5 の観測としては正しいが一般命題としては誤りで、q=4 では直線側も床 5 に 272 = q²(q²+1) 回到達する。本項のタイトルと alias を奇数 q に限定する訂正を行った"
+- type: related
+  target: K1837
+  note: "K1837 が理由を与える: 自己双対な一般化四角形では点側と直線側の飽和スペクトルが一致する。q 偶数では W(3,q) ≅ Q(4,q) なので両側一致かつ直線側が床に到達し、届かないのは W(3,q) ≇ Q(4,q) な奇数 q に限られる"
 - type: related
   target: K1716
   note: "K1716 は Nx = m·1 の m-ovoid/m-cover スペクトル（m ごとの解の個数）を扱う。本項の飽和スペクトルは『極大集合のサイズの集合』で別の不変量であり、混同しない。K1716 の直線側 m=2 の 324 と本項の 432（サイズ 5 の極大 partial spread）は無関係"
@@ -76,6 +82,12 @@ evidence: "点側は geom.py の 2 模型（交代形式と等方直線）が全
 
 `q=3` の最大 `10 = q²+1` で個数 36 は K1820 の spread 数の閉形式
 `q²(q²−1)/2 = 36` と一致する。`q=5` の最大 `26 = q²+1` も spread。
+
+**訂正（第54ラウンド）**: 上の 2 行から「直線側は床に届かない」を一般命題として読むのは誤り。
+`q=4` では直線側も床 `5` に到達し、個数も点側と同じ `272 = q²(q²+1)`
+（`K1836`）。これは `q` 偶数で `W(3,q) ≅ Q(4,q)` という自己双対性の帰結で、
+届かないのは `W(3,q) ≇ Q(4,q)` な奇数 `q` に限られる（`K1837`）。
+本項の数値は `q=3,5` の観測としてはそのまま正しい。
 
 ## 読み方
 

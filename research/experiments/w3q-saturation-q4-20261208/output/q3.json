@@ -1,0 +1,494 @@
+{
+  "all_sizes_odd": false,
+  "floor": 4,
+  "floor_count": 90,
+  "floor_ok": true,
+  "floor_predicted_count": 90,
+  "floor_span_dims": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "floor_span_ok": true,
+  "k1820_ok": true,
+  "k1820_spread_formula": 36,
+  "line_census": {
+    "3": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 232,
+      "witnesses": []
+    },
+    "4": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 787,
+      "witnesses": []
+    },
+    "5": {
+      "count_all": 432,
+      "count_fixed": 54,
+      "exhausted": true,
+      "nodes": 1219,
+      "witnesses": [
+        [
+          0,
+          5,
+          11,
+          23,
+          33
+        ],
+        [
+          0,
+          5,
+          11,
+          25,
+          37
+        ],
+        [
+          0,
+          5,
+          14,
+          24,
+          32
+        ],
+        [
+          0,
+          5,
+          14,
+          28,
+          34
+        ],
+        [
+          0,
+          5,
+          22,
+          32,
+          37
+        ],
+        [
+          0,
+          5,
+          22,
+          33,
+          34
+        ]
+      ]
+    },
+    "6": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 1480,
+      "witnesses": []
+    },
+    "7": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 1630,
+      "witnesses": []
+    },
+    "8": {
+      "count_all": 135,
+      "count_fixed": 27,
+      "exhausted": true,
+      "nodes": 1684,
+      "witnesses": [
+        [
+          0,
+          5,
+          10,
+          15,
+          23,
+          28,
+          33,
+          34
+        ],
+        [
+          0,
+          5,
+          10,
+          15,
+          24,
+          25,
+          32,
+          37
+        ],
+        [
+          0,
+          5,
+          10,
+          15,
+          26,
+          30,
+          35,
+          39
+        ],
+        [
+          0,
+          5,
+          11,
+          22,
+          26,
+          33,
+          35,
+          37
+        ],
+        [
+          0,
+          5,
+          11,
+          23,
+          25,
+          30,
+          31,
+          39
+        ],
+        [
+          0,
+          5,
+          14,
+          22,
+          30,
+          32,
+          34,
+          39
+        ]
+      ]
+    },
+    "9": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 1702,
+      "witnesses": []
+    },
+    "10": {
+      "count_all": 36,
+      "count_fixed": 9,
+      "exhausted": true,
+      "nodes": 1711,
+      "witnesses": [
+        [
+          0,
+          5,
+          10,
+          15,
+          23,
+          25,
+          30,
+          32,
+          34,
+          39
+        ],
+        [
+          0,
+          5,
+          10,
+          15,
+          24,
+          26,
+          28,
+          33,
+          35,
+          37
+        ],
+        [
+          0,
+          5,
+          11,
+          14,
+          22,
+          26,
+          30,
+          31,
+          35,
+          39
+        ],
+        [
+          0,
+          6,
+          9,
+          15,
+          24,
+          25,
+          29,
+          32,
+          36,
+          37
+        ],
+        [
+          0,
+          6,
+          11,
+          13,
+          22,
+          27,
+          29,
+          33,
+          35,
+          37
+        ],
+        [
+          0,
+          6,
+          11,
+          13,
+          23,
+          25,
+          30,
+          31,
+          36,
+          38
+        ]
+      ]
+    },
+    "11": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 1711,
+      "witnesses": []
+    }
+  },
+  "line_spectrum": {
+    "10": 36,
+    "5": 432,
+    "8": 135
+  },
+  "line_srg": {
+    "degrees": [
+      12
+    ],
+    "lambda": [
+      2
+    ],
+    "mu": [
+      4
+    ],
+    "n": 40
+  },
+  "max_cap_size": 7,
+  "missing_below_max": [
+    5,
+    6
+  ],
+  "ovoids_found": null,
+  "point_census": {
+    "3": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 256,
+      "profile_classes": 0,
+      "profiles": {},
+      "witnesses": []
+    },
+    "4": {
+      "count_all": 90,
+      "count_fixed": 9,
+      "exhausted": true,
+      "nodes": 914,
+      "profile_classes": 1,
+      "profiles": {
+        "0,32,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0": 9
+      },
+      "witnesses": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          7,
+          8,
+          9
+        ],
+        [
+          0,
+          10,
+          11,
+          12
+        ],
+        [
+          0,
+          16,
+          17,
+          18
+        ],
+        [
+          0,
+          19,
+          20,
+          21
+        ],
+        [
+          0,
+          25,
+          26,
+          27
+        ]
+      ]
+    },
+    "5": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 1808,
+      "profile_classes": 0,
+      "profiles": {},
+      "witnesses": []
+    },
+    "6": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 2618,
+      "profile_classes": 0,
+      "profiles": {},
+      "witnesses": []
+    },
+    "7": {
+      "count_all": 2880,
+      "count_fixed": 504,
+      "exhausted": true,
+      "nodes": 3122,
+      "profile_classes": 1,
+      "profiles": {
+        "0,7,9,9,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0": 504
+      },
+      "witnesses": [
+        [
+          0,
+          1,
+          2,
+          9,
+          18,
+          27,
+          36
+        ],
+        [
+          0,
+          1,
+          2,
+          9,
+          18,
+          27,
+          38
+        ],
+        [
+          0,
+          1,
+          2,
+          9,
+          18,
+          29,
+          36
+        ],
+        [
+          0,
+          1,
+          2,
+          9,
+          18,
+          29,
+          38
+        ],
+        [
+          0,
+          1,
+          2,
+          9,
+          20,
+          27,
+          36
+        ],
+        [
+          0,
+          1,
+          2,
+          9,
+          20,
+          27,
+          38
+        ]
+      ]
+    },
+    "8": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 3122,
+      "profile_classes": 0,
+      "profiles": {},
+      "witnesses": []
+    },
+    "9": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 3122,
+      "profile_classes": 0,
+      "profiles": {},
+      "witnesses": []
+    },
+    "10": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 3122,
+      "profile_classes": 0,
+      "profiles": {},
+      "witnesses": []
+    },
+    "11": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 3122,
+      "profile_classes": 0,
+      "profiles": {},
+      "witnesses": []
+    }
+  },
+  "point_spectrum": {
+    "4": 90,
+    "7": 2880
+  },
+  "point_srg": {
+    "degrees": [
+      12
+    ],
+    "lambda": [
+      2
+    ],
+    "mu": [
+      4
+    ],
+    "n": 40
+  },
+  "profile_classes": {
+    "3": 0,
+    "4": 1,
+    "5": 0,
+    "6": 0,
+    "7": 1,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0
+  },
+  "q": 3,
+  "sides_agree": false,
+  "spreads_found": 36,
+  "total_maximal": 2970,
+  "v": 40
+}
