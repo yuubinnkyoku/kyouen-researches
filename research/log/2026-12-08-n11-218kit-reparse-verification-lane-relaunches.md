@@ -212,3 +212,34 @@ the class-23482 lane's own raw files (gate verdict=2 @4,978,251,
 third verdict=2 @5,656,829), independent of the census pin. Two
 README documentation discrepancies recorded in the kit README, not
 correctively pushed. Verdicts NOT consumed; 11x11 UNKNOWN.
+
+## 7. Corroboration-gap census (gate-decisive rows with third runlimit at cap): r989 and r2026 are the only OPEN gaps; third-60M battery staged
+
+Measurement over the measured frontier (~938 CSV rows across 21
+lanes + direct third-file inspection of every hit, including the
+CSV-less 16513 lane): rows whose gate verdict is decisive but whose
+pinned third_impl.js hit runlimit:cap at the lane's final cap are
+exactly r724 and r730 (class-31600; already resolved by the 180th
+battery at 60M: clean 31.77M / 31.23M), r660 (class-16513; already
+resolved in-lane by a thirdx 100M escalation on Dec 7, A/B pair
+clean node-identical WIN(1) @32,196,566), **r989** (class-25835,
+gate 30M WIN(1) @26,328,003, third runlimit at 30M) and **r2026**
+(class-22637, gate 30M WIN(1) @29,074,428, third runlimit at 30M,
+measured during this session's watch of the in-flight 22637 lane).
+r989 and r2026 are the only OPEN two-implementation corroboration
+gaps; a third-60M escalation battery for exactly these two rows is
+STAGED (not started; launches when a core frees, 180th-host
+r724/r730 precedent, expected resolution just above the 30M cap).
+
+False positives ruled out at the raw level: r1057 and r1472 show
+third_verdict=None in their lanes' PARTIAL stale CSVs, but their
+third A/B pairs are decisive, clean and node-identical in the raw
+files (r1057 WIN(1) @7,388,292; r1472 LOSS(2) @8,008,988); the
+CSVs predate third completion and will be regenerated at closeout.
+r2023 remains a different category (gate INDET at 30M; 100M battery
+staged separately).
+
+Operational note: the 16513 lane (rows 651-703) is stalled at
+20/53 since Dec 7 21:29Z (dead driver, no closeout claimed) — a
+relaunch candidate after 11641. Verdicts NOT consumed; 11x11
+UNKNOWN.
