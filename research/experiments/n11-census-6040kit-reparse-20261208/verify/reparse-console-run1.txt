@@ -1,0 +1,25 @@
+worklist rows: 63758 (sha256 202992f5434aeeaa...)
+raw gate rows: 1320  raw third rows: 1182  ledger coverage rows: 1259
+same-row gate true conflicts: 0
+union-dump cross-check: skipped (22:20Z union dump not republished; session-recorded result agree=1071 mismatch=0 snap-only=11 union-only=0, see README)
+dup groups: 3597
+closed (>=2 raw gate members): 14  PASS node-exact: 14  PASS verdict-only: 0  FAIL: 0
+pending (1 raw / raw+ledger): 273   pending (0 raw): 3310
+wrote output/ledger-v2-report.txt, output/closed-groups.csv
+measured rows: 2016 (raw 1320 + ledger-only 696)
+measured keys: 1841
+classes: 789  row-secured: 32  key-secured: 32  key-secured-but-not-row-secured: 0
+wrote class-planner.csv, closeout-queue.csv, key-secured-gain.txt
+closest to key-closeout (remaining_keys):
+  class 22637: remaining_keys=1 rows=55 measured=54
+  class 11641: remaining_keys=12 rows=55 measured=43
+  class 25835: remaining_keys=18 rows=53 measured=35
+  class 23966: remaining_keys=31 rows=55 measured=22
+  class 34912: remaining_keys=34 rows=54 measured=20
+  class 5160: remaining_keys=44 rows=55 measured=11
+  class 5746: remaining_keys=48 rows=58 measured=10
+  class 14743: remaining_keys=49 rows=55 measured=6
+  class 34197: remaining_keys=50 rows=56 measured=6
+  class 14171: remaining_keys=53 rows=56 measured=2
+  class 15601: remaining_keys=54 rows=56 measured=2
+  class 14161: remaining_keys=55 rows=58 measured=2
