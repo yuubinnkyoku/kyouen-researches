@@ -2047,3 +2047,46 @@ pre-registration の非目標で本レーン所有と明記済み。
   laneC/laneD (r30 addendum 2/3)・(2,5,13) (r17-2513)・N(m) DP (並走)。
 - エピステミック規約: 11×11 空盤・19 roots は全時点 UNKNOWN・verdict 不消費・
   check.py/build.py 未実行 (sandbox に repo checkout なし・慣例開示)。
+
+## round33 addendum 2 (2026-12-08 17:5xZ): **K_circ(2,7,19) ≥ 37 (K1886・witness + cap でセル {37,38} に狭窄)** + b=7 m=19 addable scan 陰性 + T=38 SA 15M 陰性 + 派生 (2,19,7)/(2,8..10,19) ≥ 37
+
+- **K1886 (m=19 セル・result・proved)**: b=7 列の完全未着手セル
+  (2,7,19) で **37点 witness を発見** (anneal_2bm_any2.js・cold
+  start・seed 12345・iter 99,140・wall 約 5 秒)。三重検査 PASS
+  (catalog-free Fraction C(37,4) = 66,045 組 0 違反・catalog 交差
+  contained = 0 [cat_2_7_19.json 266点・316,278 quads]・構造
+  プロファイル (9,5,0,0)・Sum2 32 distinct・max 35 ≤ 2m−3)。
+  cap 38 [K1755 min(m+3b−2, 6b) = min(38, 42)] と合わせて
+  **K_circ(2,7,19) ∈ {37, 38}**。
+- **m=19 addable scan 陰性**: K1876 の 36点 witness 2本
+  (s121212/s31337) を B(2,7,19) に id 保存埋め込み → 両方とも極大
+  (addable = 0)。新 37点 witness も極大。38点集合は既知 witness の
+  1点拡張では不可。
+- **T=38 SA 陰性 (ヒューリスティック・非証明)**: 6 run 計 15M
+  iteration すべて不発 (best = 1..3・seed 31337 の 2M で best=1)。
+  T=38 の必要条件プロファイルは counting から (11,2,1,0) 型
+  (35 pair-sum が [1,35] を完全被覆) か (10,4,0,0) 型に限られ
+  T=37 の (9,5,0,0) よりタイト。K = 37 予想の傍証 (断定しない・
+  (2,7,16)/(2,8,12) の 2M→4M 教訓)。
+- **派生 (各 catalog-free 66,045 quads safe)**: (2,19,7) ≥ 37
+  [K1858 反射 transpose・実際は等号で (2,19,7) ∈ {37,38}]・
+  (2,8,19) ≥ 37 [K1857・セル {37..41}]・(2,9,19) ≥ 37
+  [{37..44}]・(2,10,19) ≥ 37 [{37..47}]。
+- **b=7 列の現況**: m=7 = 23・m=9 = 27・m=10 {28,29}・m=11..13
+  {cap−1, cap} (SA 陰性)・m=14 {32,33}・m=15..17 予算等号
+  34/35/36・m=18 {36,37}・**m=19 {37,38} (本 addendum)**。
+- **env reset インシデント (§3 に記録)**: T=38 並列 4 run が 300s
+  timeout で bash 打ち切り → 環境リセット・作業ディレクトリ消失
+  (round30 addendum 4 と同種)。witness は会話ログから復元し再検証
+  PASS・カタログ再生成で数値完全一致・K1885 出版済みで成果損失ゼロ。
+  教訓: SA は 1 プロセスずつ timeout 余裕を持って実行 (並列は CPU
+  争奪で timeout リスクが跳ね上がる)。
+- **エピステミック状態**: 下界・上界は厳密 (witness 三重検査 +
+  K1755)。SA 陰性はヒューリスティック。11×11 空盤・19 roots は
+  全時点 UNKNOWN・verdict 不消費。check.py/build.py 未実行
+  (sandbox に repo checkout なし・慣例開示)。
+- **成果物**: K1886 (items/)・witness_2_7_19_37cap_s12345.json・
+  witness_2_19_7_37_transposed.json・witness_2_{8,9,10}_19_37_embed.json
+  (以上 output/worklist/)・wcheck_2719_37.json・
+  wcheck_2719_family.json (同)・round33b log
+  (2026-12-08-dimcirc-round33b-2719-37cap-witness.md)・本 README セクション。
