@@ -337,8 +337,14 @@ for (let it = 0; it < ITERS; it++) {
     const mk1 = n1.length ? maskOf(n1) : maskEmpty;
     const mk2 = maskOf(n2);
     if (!mk1 || !mk2) continue;
-    const other0 = sumMask[0] & ~rowMask[r1][0] & ~rowMask[r2][0];
-    const other1 = sumMask[1] & ~rowMask[r1][1] & ~rowMask[r2][1];
+    // any2 fix 2b (round26, disclosed): rows[r2] may be empty here (transfer
+    // into an empty row is legal), but removeRow sets rowMask[r2] = null for
+    // empty rows -> TypeError at the mask reads below (observed: m=11 T=34
+    // seed 31337). Treat null as the zero mask; semantics unchanged (an empty
+    // row contributes nothing to sumMask).
+    const rm2 = rowMask[r2] || [0, 0];
+    const other0 = sumMask[0] & ~rowMask[r1][0] & ~rm2[0];
+    const other1 = sumMask[1] & ~rowMask[r1][1] & ~rm2[1];
     if (((other0 & (mk1[0] | mk2[0]))) | ((other1 & (mk1[1] | mk2[1])))) continue;
     if (maskCollide(mk1, mk2)) continue;
     removeRow(r1); removeRow(r2);
