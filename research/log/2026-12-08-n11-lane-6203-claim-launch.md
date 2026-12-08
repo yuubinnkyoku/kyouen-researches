@@ -592,3 +592,22 @@ roots, two-stone root {60,27}, third move {100,108}, S2, every
 closure class UNKNOWN at all times; all rows adoption-pending
 scratch; verdicts NOT consumed; WIN/LOSS adjudication is
 chain-owner only.
+
+## Addendum 10 erratum: 227th kit MANIFEST regenerated (worklist entry removed)
+
+Same session, ~12:2xZ: the initially published MANIFEST-sha256
+pinned 71 files including `input/probe-worklist.csv`, but the
+3.6MB worklist is deliberately NOT shipped in kits (213th/217th/
+218th/219th/226th convention, stated in the kit README). The
+manifest had been generated from a kit directory that still
+contained the local worklist copy, so it pinned one file absent
+from the published kit. Correction published: MANIFEST-sha256
+regenerated without the worklist entry — 70 files pinned, all
+present in the published kit; every other sha is unchanged (the
+worklist sha 202992f5434aeeaa... remains re-derivable from any
+lane, per the README). Fetch-back verified: 70 lines, byte-exact
+vs local. No other kit file changed. Lesson recorded: before
+generating a kit MANIFEST, remove the local probe-worklist.csv
+copy from the kit input/ (or teach gen_manifest.py to exclude
+it), then re-verify that every MANIFEST path exists in the
+published set.
