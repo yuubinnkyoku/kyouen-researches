@@ -544,7 +544,11 @@ def _one_orbit(rec, sub, sub_masks, sub_idx, stab, gens_pts, n, k, table_limit):
         rec["orbital_self_dual"] = None
         ks = sample_ks(r, top)
         asym = []
+        tested = 0
         for kk in ks:
+            # the loop stops at the first witness, so the number of columns
+            # actually evaluated is not the planned sample size
+            tested += 1
             h = column_hist(sub, sub_idx, invs, label, blocks, reps[kk])
             # identities every p^k column must satisfy, so that a negative
             # commutativity verdict cannot come from a broken column
@@ -566,8 +570,9 @@ def _one_orbit(rec, sub, sub_masks, sub_idx, stab, gens_pts, n, k, table_limit):
             if asym:
                 break
         rec["commutativity_scope"] = ("every k" if len(ks) == r
-                                      else "k in a stride sample of %d" % len(ks))
-        rec["k_tested"] = len(ks)
+                                      else "stopped at the first witness")
+        rec["k_tested"] = tested
+        rec["k_planned"] = len(ks)
         if asym:
             rec["commutative"] = False
             rec["commutativity_witness"] = list(asym[0])

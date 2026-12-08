@@ -1118,7 +1118,7 @@
   {
    "board": "H(3,4)",
    "commutative": false,
-   "commutativity_scope": "k in a stride sample of 21",
+   "commutativity_scope": "stopped at the first witness",
    "commutativity_witness": [
     1,
     4,
@@ -1289,7 +1289,8 @@
    "group_order": 51840,
    "intersection_classes_total": 8,
    "k": 7,
-   "k_tested": 21,
+   "k_planned": 21,
+   "k_tested": 2,
    "max_intersection_partners": 6,
    "min_separation": 1,
    "n_points": 45,
@@ -4168,7 +4169,7 @@
   {
    "board": "W(3,3)",
    "commutative": false,
-   "commutativity_scope": "k in a stride sample of 23",
+   "commutativity_scope": "stopped at the first witness",
    "commutativity_witness": [
     2,
     3,
@@ -4300,7 +4301,8 @@
    "group_order": 25920,
    "intersection_classes_total": 8,
    "k": 7,
-   "k_tested": 23,
+   "k_planned": 23,
+   "k_tested": 2,
    "max_intersection_partners": 7,
    "min_separation": 1,
    "n_points": 40,
