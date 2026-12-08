@@ -37,12 +37,11 @@ r2245=r13404, r2255=r39956, r2260=r55470, r2262=r34849, r2275=r17691
 
 ## Launch
 
-Launched immediately after this push (resume-safe, SKIP guards):
+Launched immediately after the claim push (resume-safe, SKIP guards):
 ```
 cd /home/user/knowledge/kyouen-research/_n11-173rd-class6203-lane
 setsid nohup nice -n 19 bash scripts/lane6203.sh $(( $(date +%s) + 10800 )) < /dev/null > /tmp/d6203.log 2>&1 &
 ```
-Launch result and k18cal will be recorded in a follow-up addendum.
 
 ## Epistemic state
 
@@ -50,3 +49,72 @@ Standard 11x11 empty board UNKNOWN. All rows adoption-pending scratch;
 verdicts NOT consumed; WIN/LOSS adjudication is chain-owner only.
 check.py/build.py not run (no repo checkout in sandbox; n11-lane
 convention).
+
+## Addendum 1 (10:11Z): launch result + k18cal + first rows
+
+- Driver started 10:07:17Z (LANE6203_START pid=402, deadline
+  1796735237 = 13:07:17Z, bin=36542394eb3f7ab0,
+  third=08ea958ff59c3234 — both pins match the staging README).
+- k18cal PASS (gate 2 passes node-exact `88,0,15000000,2,2794769`,
+  third prefix exact `third,k18cal,5,88,88,2,3206199,1825665`),
+  k18cal.gate.ok written 10:07:40Z.
+- r2221 LOSS(2): gate 15M 4/4 node-exact @3,508,332 (10:08:08Z),
+  third pair node-identical result=2 @4,001,074 (10:08:34Z).
+- r2222 LOSS(2): gate 15M 4/4 node-exact @3,379,284 (10:09:02Z),
+  third pair node-identical result=2 @3,849,404 (10:09:27Z).
+- r2223 gate in progress at addendum time. Pace ~55s gate + ~26s
+  third per row so far (~1.4 min/row, faster than the ~3 min/row
+  planning estimate); 55 rows ETA roughly 11:30-12:30Z, within the
+  13:07Z deadline. All measurements fresh-cold two-implementation;
+  verdicts NOT consumed; rows adoption-pending scratch.
+
+## Addendum 2 (10:20Z): class-4137 lane STAGED (PREPARED, NOT STARTED)
+
+This session also staged the next frontier segment as
+`_n11-174th-class4137-lane/` (rows 2276-2331, 56 rows, FULL CLASS
+in one lane; closeout-queue rank 21 in the 0600Z census, class-planner
+row 4137 = 56 rows / 1 measured / 55 remaining / first_row 2276 /
+last_row 2331). A completed lane closes class 4137 outright.
+
+Machine-checked at preparation (all by this session):
+
+- All four sha256 pins cmp-verified byte-identical against the 6203
+  lane copies (same pinned values as above).
+- Boundary: row 2275 = class 6203, row 2332 = class 4725; class 4137
+  spans exactly rows 2276-2331.
+- Dupkey (awk + independent python string-keyed dict, both agree):
+  intra 0; **backward r2317 = r350** (class 5830, s5_index 153601,
+  key 4035788216077389824:0, legal 90; row 350 is ledger-measured
+  WIN(1) via r544end.cache — a verdict-cache source with NO published
+  lane-battery node-count pin; the lane's fresh measurement of r2317
+  is the first full battery measurement of this key, agreement
+  expected, WIN/LOSS conflict must be flagged at assembly);
+  **forward r2328 = r7026** (partner unmeasured, no pin obligation
+  yet, r1717 mechanism applies).
+- facts-vs-input 56/56 exact; independent worklist-vs-facts
+  re-derivation 56/56 exact, serving_class uniform {4137}; legal
+  range 85..103; 41 rows with hi=0 keys (normal, 5535/1016
+  precedents).
+- Scripts adapted by ordered string replacement from the 6203 lane
+  (bash -n OK, py-compile OK, stale-token sweep clean); assembler
+  dry-run on the empty lane: 56 pending, BAD=0; dry-run artifacts
+  removed, output/ pristine (0 files).
+- **Robustness improvements implementing the r1508 lesson** (diff vs
+  lane6203.sh is exactly: labels/paths + three guards; guard logic
+  machine-verified by a 4-case standalone test — valid line OK,
+  GATE_FAIL-shaped corrupt detected, header-only truncated
+  detected, INDET field6=0 correctly valid):
+  1. FACTS_READ_FAIL guard (empty key/legal -> explicit log line +
+     row skip; root-cause fix for the r1508 empty-facts transient),
+  2. third.A content validation (prefix `third` + field6 in
+     {0,1,2}, else logged stale/corrupt and re-run — no more silent
+     skips),
+  3. third.B content validation (a corrupt B would otherwise loop
+     PAIR_MISMATCH forever on resume).
+- Launch is a future session's call per the claim protocol (claim
+  BEFORE launch, latest-main re-fetch, pins re-verify, driver-absence
+  check); this session's box keeps 1 CPU-bound driver (6203).
+
+Epistemic state unchanged: standard 11x11 empty board UNKNOWN; all
+rows adoption-pending scratch; verdicts NOT consumed; WIN/LOSS
+adjudication chain-owner only.
