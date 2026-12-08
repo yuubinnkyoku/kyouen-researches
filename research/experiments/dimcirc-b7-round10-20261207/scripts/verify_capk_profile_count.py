@@ -71,6 +71,10 @@
 #      with generic-domain flags.
 #   E. closed-form checks: floor formula = sum formula = quasi-polynomial
 #      for k=0..60, and generic-domain count independence spot checks.
+#   G. branch side (T = 2b+2m-3-k, K1874 part A): independent parametrization
+#      check against brute force, and the branch boundary reduction (BR2):
+#      below the upper domain edge the count is independent of b; above the
+#      lower edge it depends only on k and m-b.
 #   F. boundary reduction (BR): collapse check over the full census grid
 #      (b=1..12, k=0..8, m=1..3b+6) against independently computed A/B
 #      lattice counts, domain consistency A(k,0)=B(k,0)=N(k) for k=0..60,
@@ -171,6 +175,65 @@ def B_count(k, e):
         if qhi >= 0:
             n += qhi + 1
         p += 1
+    return n
+
+
+# ---------- branch side (T = 2b+2m-3-k, K1874 part A) ----------
+
+def branch_points(b, m, k):
+    """K1874 branch parametrization read directly: triangle lattice points
+    (n3,s) with n3,s >= 0, n3+s <= k, filtered by feasibility n1,n2 >= 0,
+    where n1 = 2b-2m+3-k+3n3+2s, n2 = 2m-3-s-3n3."""
+    pts = []
+    for n3 in range(0, k + 1):
+        for s in range(0, k - n3 + 1):
+            if 3 * n3 + 2 * s >= 2 * m - 2 * b - 3 + k and 3 * n3 + s <= 2 * m - 3:
+                pts.append((n3, s))
+    return pts
+
+
+def branch_profile(b, m, k, n3, s):
+    return (n3, 2 * m - 3 - s - 3 * n3, 2 * b - 2 * m + 3 - k + 3 * n3 + 2 * s,
+            k - n3 - s)
+
+
+def branch_brute(b, m, k):
+    """Independent enumeration of (i)-(iv) profiles at branch T."""
+    T = 2 * b + 2 * m - 3 - k
+    U = 2 * m - 3
+    R = 2 * b
+    out = []
+    for n3 in range(R + 1):
+        for n2 in range(R - n3 + 1):
+            n1 = T - 3 * n3 - 2 * n2
+            if n1 < 0:
+                continue
+            n0 = R - n3 - n2 - n1
+            if n0 < 0:
+                continue
+            if 3 * n3 + n2 > U:
+                continue
+            out.append((n3, n2, n1, n0))
+    return out
+
+
+def branch_below_count(k, m):
+    """#{(n3,s) >= 0 : n3+s <= k, 3n3+s <= 2m-3}  — no b dependence."""
+    n = 0
+    for n3 in range(0, k + 1):
+        for s in range(0, k - n3 + 1):
+            if 3 * n3 + s <= 2 * m - 3:
+                n += 1
+    return n
+
+
+def branch_above_count(k, d):
+    """#{(n3,s) >= 0 : n3+s <= k, 3n3+2s >= 2d-3+k}  — depends on d = m-b only."""
+    n = 0
+    for n3 in range(0, k + 1):
+        for s in range(0, k - n3 + 1):
+            if 3 * n3 + 2 * s >= 2 * d - 3 + k:
+                n += 1
     return n
 
 
@@ -579,6 +642,76 @@ def main():
                    "tables": tables}, f, indent=1)
     secF["verdict"] = "PASS" if not secF["mismatches"] else "FAIL"
     report["sections"]["F_boundary_reduction"] = secF
+
+    # --- Section G: branch-side parametrization + boundary reduction ---
+    # (BR2) For the branch value T = 2b+2m-3-k (K1874 part A), with the
+    # generic domain ceil((3k+3)/2) <= m <= floor((2b+3-k)/2) (nonempty iff
+    # b >= 2k):
+    #   - if m <= floor((2b+3-k)/2)  (n1 >= 0 is automatic on this range):
+    #       M(b,m,k) = Bp(k, m) := #{(n3,s) >= 0 : n3+s <= k, 3n3+s <= 2m-3}
+    #     — independent of b.
+    #   - if m >= ceil((3k+3)/2)  (n2 >= 0 is implied by the triangle):
+    #       M(b,m,k) = Ap(k, m-b) := #{(n3,s) >= 0 : n3+s <= k,
+    #                                  3n3+2s >= 2(m-b)-3+k}
+    #     — depends only on k and m-b.
+    #   - on the domain both give the triangle count (k+1)(k+2)/2.
+    # Proof: n1 = 2b-2m+3-k+3n3+2s >= 2b-2m+3-k >= 0 iff m <= (2b+3-k)/2;
+    # n2: 3n3+s <= 3(n3+s) <= 3k <= 2m-3 iff m >= (3k+3)/2.
+    secG = {"param_cells": 0, "reduction_checks": 0, "domain_checks": 0,
+            "mismatches": []}
+    for b in range(1, 13):
+        for k in range(0, 9):
+            for m in range(1, 3 * b + 7):
+                bp = branch_points(b, m, k)
+                bb = branch_brute(b, m, k)
+                profs = sorted(set(branch_profile(b, m, k, n3, s) for (n3, s) in bp))
+                if sorted(bb) != profs or len(bp) != len(profs):
+                    secG["mismatches"].append(
+                        {"b": b, "m": m, "k": k, "side": "parametrization",
+                         "brute": len(bb), "param": len(profs)})
+                secG["param_cells"] += 1
+                lo = -((-(3 * k + 3)) // 2)  # ceil((3k+3)/2)
+                hi = (2 * b + 3 - k) // 2    # floor((2b+3-k)/2)
+                if b >= 2 * k:
+                    if m <= hi:
+                        if len(bp) != branch_below_count(k, m):
+                            secG["mismatches"].append(
+                                {"b": b, "m": m, "k": k, "side": "below",
+                                 "got": len(bp), "Bp": branch_below_count(k, m)})
+                        secG["reduction_checks"] += 1
+                    if m >= lo:
+                        if len(bp) != branch_above_count(k, m - b):
+                            secG["mismatches"].append(
+                                {"b": b, "m": m, "k": k, "side": "above",
+                                 "got": len(bp),
+                                 "Ap": branch_above_count(k, m - b)})
+                        secG["reduction_checks"] += 1
+                    if lo <= m <= hi:
+                        tri = (k + 1) * (k + 2) // 2
+                        if len(bp) != tri:
+                            secG["mismatches"].append(
+                                {"b": b, "m": m, "k": k, "side": "domain",
+                                 "got": len(bp), "tri": tri})
+                        secG["domain_checks"] += 1
+    # domain consistency Ap = Bp = triangle for k=0..30 (via a b large enough)
+    for k in range(0, 31):
+        b = 2 * k + 4
+        lo = -((-(3 * k + 3)) // 2)  # ceil((3k+3)/2)
+        hi = (2 * b + 3 - k) // 2
+        m = lo  # in-domain probe point (lo <= hi for b = 2k+4)
+        if not (lo <= m <= hi):
+            secG["mismatches"].append({"k": k, "side": "domain-probe",
+                                       "lo": lo, "m": m, "hi": hi})
+            continue
+        tri = (k + 1) * (k + 2) // 2
+        if not (branch_below_count(k, m) == tri
+                and branch_above_count(k, m - b) == tri):
+            secG["mismatches"].append(
+                {"k": k, "side": "domain-consistency",
+                 "Bp": branch_below_count(k, m),
+                 "Ap": branch_above_count(k, m - b), "tri": tri})
+    secG["verdict"] = "PASS" if not secG["mismatches"] else "FAIL"
+    report["sections"]["G_branch_boundary_reduction"] = secG
 
     report["overall_verdict"] = ("PASS" if all(
         s.get("verdict") == "PASS" for s in report["sections"].values()
