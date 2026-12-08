@@ -62,6 +62,25 @@ byte-identical)
   indef-100M battery resolutions (r985, r1009, r2023, r1816, r1764,
   r1690, r1254/r847 family) - small sample, no rate claim.
 
+## Addendum (~18:2xZ): free key-securing projection
+(scripts/coverage_projection.py, output/coverage-projection.txt,
+deterministic re-run byte-identical)
+
+- Projecting the completion of the 14 active full-class lanes
+  (1016, 5160, 5746, 14161, 14165, 14168, 14170, 14171, 15453,
+  15601, 16008, 25835, 34197, 34912 - each secures its own class):
+  **0 INACTIVE classes become key-secured for free via cross-class
+  duplicate keys.** 26 inactive classes advance by exactly 1 key
+  each (the maximum spillover any inactive class receives from the
+  whole active fleet); no class gains more.
+- Coordinator reading: cross-class dup spillover is marginal at
+  the class level, so (a) every additional secured class requires
+  its own lane or a targeted battery on its own rows - there are
+  no "free wins" being missed by the current queue, and (b) the
+  closeout queue's remaining_keys ranking is a faithful cost model
+  (no rank distortions from anticipated free coverage). This
+  justifies continuing the one-lane-per-class grind in queue order.
+
 ## Epistemic state
 
 Standard 11x11 empty board UNKNOWN. 19 roots, two-stone root
