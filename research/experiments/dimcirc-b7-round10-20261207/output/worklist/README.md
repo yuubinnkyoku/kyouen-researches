@@ -1503,3 +1503,41 @@ pre-registration の非目標で本レーン所有と明記済み。
   (witness_check.py catalog-free Fraction・カタログ交差 0・構造検査)
   を経てセル確定。**m=17 で T=36 witness が見つかれば
   K_circ(2,7,17) = 36・一次予測 (≥2/4 セル等号) 成立**。
+
+## round30 pre-registration (2026-12-08 14:2xZ・BEFORE launch: r27 handover takeover — b=7 m=14..17 予算/中間セル SA hunt・r30 セッション所有)
+
+- **takeover claim (BEFORE launch)**: r27 handover の driver (sweep27・campaign27w・campaign27w2・lane9)
+  は r27 セッションの env reset で失われた (script が session-local だったため再 launch 不能)。
+  最新 main (HEAD f00002cf 14:13:24Z) に r27 系の新規 claim は存在しない。本セッション (r30) が
+  r27 handover item を出版済み成果物 (anneal_2bm_any2.js・warm27_*.json・box_catalog.js) から
+  再構成して実行する。カタログ cat_2_7_{14..17}.json は box_catalog.js で再生成し
+  (r27 出版の quad 数 137,803/165,796/197,528/232,907 と一致で較正)、
+  witness の採用は catalog-free witness_check.py 三重検査のみに依存する
+  (カタログは探索効率のみに寄与し、誤カタログは witness を偽造できない)。
+- **対象 (r30 セッション所有・優先順)**:
+  (1) **(2,7,17) T=36** (decide セル・最優先): cold any2 6 seed (12345/777/31337/121212/424242/999983)
+  + warm 4 状態 × 2 seed (full-cover・warm27_7_17_T36_w11..w44)。2M iters 開始・不発なら
+  4M+ 延長 (round25 lesson: 短バジェット陰性は iteration budget のアーティファクト)。
+  (2) (2,7,15) T=34 warm 4 × 2 seed (cold 6 seed は r27 完了済み・全陰性 best=1)。
+  (3) (2,7,14) T=33 warm 4 × 2 seed (cold 6 seed は r27 完了済み・全陰性 best=1)。
+  (4) 中間 (2,7,14) T=32・(2,7,15) T=33 (cold + warm)・(2,7,16) T=34 warm 2 × 2。
+- **事前予測 (登録・全 run 実行前)**:
+  - 一次予測: **(2,7,17) T=36 witness 発見 → K_circ(2,7,17) = 36 決定** (cap 36 [K1755] と一致)。
+    この場合 r27 の一次予測 (≥2/4 セルで予算等号) が成立・転置 [K1858] で **(2,17,7) = 36**・
+    cross-b 埋め込みで (2,8,17)/(2,9,17)/(2,10,17) ≥ 36。
+  - 対抗予測: (a) m=17 T=36 広範陰性 (cold+warm 合計 14 run) → deficit 帯が m≥16 まで延長の
+    傍証 (非証明)・(2,7,17) ∈ {35,36} は未決定のまま。(b) m=14 (T=33) または m=15 (T=34) の
+    warm で witness 発見 → 当該セル決定・deficit 帯の上限が m=13 に確定 (m=14/15 は等号)。
+    (c) m=14/15 とも不発 → 帯は (暫定) m=9..15 (m=16 は等号・r27 決定)。
+  - 中間予測: b=7 の既存 pattern (中間 cap−1 は発見・予算 cap は不発) に従い
+    (2,7,14) T=32・(2,7,15) T=33 は witness 発見 → 下界 (2,7,14) ≥ 32・(2,7,15) ≥ 33。
+- **判定規則**: witness は三重検査 (witness_check.py catalog-free Fraction 全 4-subset・
+  カタログ交差 contained=0・構造検査 (行サイズ ≤ 3・Sum2 全行 disjoint ⊆ [1,2m−3])) を経てのみ
+  採用。SA 陰性はヒューリスティック・非証明 (decide は長期レーン)。
+- **lane9 再実走行の扱い**: r27 の 13:52Z ログ喪失分 43 run (warm m=10..13+(2,6,10) 40・
+  (2,7,16) s121212・(2,7,14) warm w11×2) は sa_negative_round27.json の recovered フラグ
+  (リセット前集計から復元・開示済み) で代用し、本セッションでは再実走行しない
+  (m=14..17 hunt より情報価値が低いため。値は復元済みで集計は完全)。
+- **非目標**: b=8 列 (r25/r28)・b=9 列 (r26)・b=10 列 (r29)・b=7 m=10..13 予算セル
+  (r27 完了・広範陰性)・(2,7,8) (r22+T26_278+r28)・(2,6,18..20) (r23)・(2,5,13) (r17-2513)・
+  n11 レーン・N(m) DP (並走)。
