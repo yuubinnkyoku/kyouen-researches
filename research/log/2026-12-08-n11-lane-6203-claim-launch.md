@@ -161,3 +161,51 @@ Machine-checked at preparation (all by this session):
 Epistemic state unchanged: standard 11x11 empty board UNKNOWN; all
 rows adoption-pending scratch; verdicts NOT consumed; WIN/LOSS
 adjudication chain-owner only.
+
+## Addendum 4 (10:40Z): class-14165 lane STAGED (PREPARED, NOT STARTED) — first lane for the rank-13..20 58-row-class block
+
+This session also staged `_n11-176th-class14165-lane/` (rows
+5796-5853, 58 rows, FULL CLASS in one lane; closeout-queue rank 13
+in the 0600Z census, class-planner row 14165 = 58 rows / 2 measured /
+55 remaining keys / first_row 5796 / last_row 5853). A completed lane
+closes class 14165 outright. This is the FIRST staged lane for the
+rank-13..20 block of 58-row classes (14165/14168/14170/8583/18683/
+19299/20417/20423, worklist rows 5796-6955) — verified by
+enumerating all 40 `_n11-*-lane` dirs before staging (the 207th/
+208th duplicate-staging lesson).
+
+Machine-checked at preparation (all by this session):
+
+- All four sha256 pins cmp-verified byte-identical against the 4725
+  lane copies (same pinned values as the claim above).
+- Boundary: row 5795 = class 14161 (staged-unstarted), row 5854 =
+  class 14168 (no lane yet); class 14165 spans exactly rows 5796-5853.
+- Dupkey (awk + independent python, both agree; 58 distinct keys):
+  intra 0; backward 5, forward 2. **Three backward partners carry
+  PUBLISHED pin obligations** (fetched and re-read at prep):
+  - r5813 = r1285 (class 12857, 193rd host kit): gate 15M result=2
+    @5,379,289 AND third pair result=2 @6,200,989 @15M
+    pair-identical.
+  - r5830 = r588 (class 13758, 143rd gate lane, gate-only): gate 15M
+    result=2 @4,227,341; no third pin exists (lane's third pair is a
+    new measurement).
+  - r5838 = r641 (class 14103, 143rd gate lane, gate-only): gate 15M
+    result=2 @4,301,231; same no-third-pin note.
+  The other partners (r5844=r5791 in staged-unstarted 14161,
+  r5851=r2775 in staged-unstarted 14171, forward r5850=r5906 in
+  14168, r5853=r5964 in 14170) are UNMEASURED — r1717 mechanism,
+  no current obligation.
+- facts-vs-input 58/58 exact; independent worklist-vs-facts
+  re-derivation 58/58 exact, serving_class uniform {14165}; legal
+  range 82..110; 0 rows with hi=0 keys.
+- Scripts adapted by ordered string replacement from the 4725 lane
+  (bash -n OK, py-compile OK, stale-token sweep clean); the driver
+  INHERITS the three r1508-lesson guards; assembler dry-run on the
+  empty lane: 58 pending, BAD=0; dry-run artifacts removed,
+  output/ pristine (0 files).
+- Launch is a future session's call per the claim protocol; this
+  session's box keeps 1 CPU-bound driver (6203).
+
+Epistemic state unchanged: standard 11x11 empty board UNKNOWN; all
+rows adoption-pending scratch; verdicts NOT consumed; WIN/LOSS
+adjudication chain-owner only.
