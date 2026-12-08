@@ -1,0 +1,62 @@
+gate records (worklist rows with a raw gate done marker): 1766
+cap    15000000:  1549 ( 87.7%)  WIN   308 ( 19.9%)
+cap    30000000:   210 ( 11.9%)  WIN   131 ( 62.4%)
+cap   100000000:     7 (  0.4%)  WIN     3 ( 42.9%)
+
+30M-escalated rows: 210; WIN among them 131 (62.4%)
+15M-resolved WIN rate: 19.9%
+=> a row that fails to resolve at 15M is ~3.1x more likely WIN than one that resolves at 15M
+
+per-class escalation (classes with >=20 gate rows, sorted by escalation rate):
+class    25835: rows  48  escalated  21 (43.8%)  WIN  36  mean_nodes 14,285,562
+class    31600: rows  53  escalated  21 (39.6%)  WIN  39  mean_nodes 13,589,233
+class     5690: rows  53  escalated  18 (34.0%)  WIN  19  mean_nodes 12,393,346
+class     5160: rows  21  escalated   7 (33.3%)  WIN  13  mean_nodes 11,561,339
+class    16513: rows  47  escalated  14 (29.8%)  WIN  45  mean_nodes 11,328,070
+class    15601: rows  22  escalated   6 (27.3%)  WIN   8  mean_nodes 11,380,407
+class    14165: rows  22  escalated   6 (27.3%)  WIN   5  mean_nodes 11,639,279
+class     6040: rows  55  escalated  14 (25.5%)  WIN  33  mean_nodes 11,494,711
+class    11641: rows  55  escalated  13 (23.6%)  WIN  21  mean_nodes 11,142,882
+class    30565: rows  53  escalated  12 (22.6%)  WIN  47  mean_nodes 10,792,850
+class    15453: rows  43  escalated   9 (20.9%)  WIN  13  mean_nodes 10,146,925
+class     5535: rows  55  escalated  11 (20.0%)  WIN   9  mean_nodes 9,715,412
+class    34197: rows  21  escalated   4 (19.0%)  WIN   3  mean_nodes 8,889,088
+class    14171: rows  30  escalated   5 (16.7%)  WIN   7  mean_nodes 9,770,662
+class    16901: rows  53  escalated   8 (15.1%)  WIN  14  mean_nodes 9,407,971
+class    14743: rows  55  escalated   8 (14.5%)  WIN   5  mean_nodes 8,676,629
+class    16008: rows  47  escalated   6 (12.8%)  WIN   9  mean_nodes 7,896,718
+class    14161: rows  29  escalated   3 (10.3%)  WIN   6  mean_nodes 9,355,868
+class    14103: rows  53  escalated   5 ( 9.4%)  WIN  11  mean_nodes 7,334,836
+class    22637: rows  55  escalated   5 ( 9.1%)  WIN   6  mean_nodes 7,691,497
+class     6203: rows  55  escalated   4 ( 7.3%)  WIN   4  mean_nodes 6,244,596
+class    12857: rows  54  escalated   2 ( 3.7%)  WIN   6  mean_nodes 6,298,718
+class    34912: rows  41  escalated   1 ( 2.4%)  WIN  41  mean_nodes 9,371,831
+class    13758: rows  53  escalated   1 ( 1.9%)  WIN   3  mean_nodes 5,191,764
+class    10968: rows  53  escalated   1 ( 1.9%)  WIN   0  mean_nodes 4,091,198
+class    34948: rows  53  escalated   1 ( 1.9%)  WIN   1  mean_nodes 4,721,033
+class    11490: rows  55  escalated   1 ( 1.8%)  WIN   4  mean_nodes 5,488,635
+class    14295: rows  55  escalated   1 ( 1.8%)  WIN   5  mean_nodes 5,272,860
+class    14338: rows  55  escalated   1 ( 1.8%)  WIN   7  mean_nodes 6,086,094
+class    16686: rows  55  escalated   1 ( 1.8%)  WIN   4  mean_nodes 5,297,133
+class    23960: rows  55  escalated   1 ( 1.8%)  WIN   2  mean_nodes 3,456,567
+class    19749: rows  53  escalated   0 ( 0.0%)  WIN   1  mean_nodes 4,105,434
+class    23482: rows  53  escalated   0 ( 0.0%)  WIN   0  mean_nodes 3,195,827
+class    34263: rows  53  escalated   0 ( 0.0%)  WIN   4  mean_nodes 4,649,817
+class     8956: rows  54  escalated   0 ( 0.0%)  WIN   3  mean_nodes 5,645,089
+class    23966: rows  55  escalated   0 ( 0.0%)  WIN   1  mean_nodes 4,728,606
+
+expected-cost multiplier per remaining row (1 + escalation_rate; a 30M pass costs ~2x a 15M pass):
+rank  1 class  25835: remaining   5  measured  48  esc_rate 43.8%  cost_mult ~1.44x  expected_gate_cost ~7.2 row-units
+rank  2 class  16008: remaining   8  measured  47  esc_rate 12.8%  cost_mult ~1.13x  expected_gate_cost ~9.0 row-units
+rank  3 class  15453: remaining  12  measured  43  esc_rate 20.9%  cost_mult ~1.21x  expected_gate_cost ~14.5 row-units
+rank  4 class  34912: remaining  13  measured  41  esc_rate  2.4%  cost_mult ~1.02x  expected_gate_cost ~13.3 row-units
+rank  5 class  14171: remaining  24  measured  32  esc_rate 16.7%  cost_mult ~1.17x  expected_gate_cost ~28.0 row-units
+rank  6 class  14161: remaining  27  measured  31  esc_rate 10.3%  cost_mult ~1.10x  expected_gate_cost ~29.8 row-units
+rank  7 class  15601: remaining  32  measured  24  esc_rate 27.3%  cost_mult ~1.27x  expected_gate_cost ~40.7 row-units
+rank  8 class  34197: remaining  33  measured  23  esc_rate 19.0%  cost_mult ~1.19x  expected_gate_cost ~39.3 row-units
+rank  9 class  14165: remaining  34  measured  24  esc_rate 27.3%  cost_mult ~1.27x  expected_gate_cost ~43.3 row-units
+rank 10 class   5160: remaining  34  measured  21  esc_rate 33.3%  cost_mult ~1.33x  expected_gate_cost ~45.3 row-units
+rank 11 class   5746: remaining  35  measured  23  esc_rate 15.8%  cost_mult ~1.16x  expected_gate_cost ~40.5 row-units
+rank 12 class  14168: remaining  38  measured  20  esc_rate 16.7%  cost_mult ~1.17x  expected_gate_cost ~44.3 row-units
+rank 13 class   1016: remaining  48  measured   7  esc_rate  0.0%  cost_mult ~1.00x  expected_gate_cost ~48.0 row-units
+rank 14 class  14170: remaining  55  measured   2  esc_rate  0.0%  cost_mult ~1.00x  expected_gate_cost ~55.0 row-units
