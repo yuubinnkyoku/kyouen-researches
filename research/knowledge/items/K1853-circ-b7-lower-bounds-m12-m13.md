@@ -37,6 +37,9 @@ artifacts:
 - path: research/experiments/dimcirc-b7-round10-20261207/output/worklist/cat_check_2_7_12.json
   role: verifier
   note: (2,7,12) カタログ独立検証 PASS（n=168・91,310 禁止組・32,018,910 subset 双方向差分 0）
+- path: research/experiments/dimcirc-b7-round10-20261207/output/worklist/cat_check_2_7_13.json
+  role: verifier
+  note: (2,7,13) カタログ独立検証 PASS（n=182・113,009 禁止組・44,224,635 subset 双方向差分 0・09:54Z）
 - path: research/experiments/dimcirc-b7-round10-20261207/output/worklist/README.md
   role: data
   note: round19 セクション（b=7 m=11,12,13 スイープの全結果・陰性データ含む）
@@ -91,10 +94,9 @@ scope: >-
 - (2,7,10): greedy T=29（seed 2710002・200k・warm 28点）best=28 → {28,29} 不変。
 - (2,7,12): greedy T=30（seed 2712003・200k・warm 29点）best=29
   （30点は witness ルートで既に確保済みのため探索上の陰性のみ）。
-- カタログ独立検証: cat_2_7_11.json・cat_2_7_12.json とも
-  catalog_check.py（Python Fraction・JS とコード非共有）で双方向差分 0
-  （PASS）。cat_2_7_13.json（n=182・113,009 禁止組）は生成済み・
-  検証は後続セッションに繰越。
+- カタログ独立検証: cat_2_7_11.json・cat_2_7_12.json・cat_2_7_13.json
+  とも catalog_check.py（Python Fraction・JS とコード非共有）で
+  双方向差分 0（PASS・(2,7,13) は 44,224,635 subset・09:54Z 追加検証）。
 
 ## エピステミック状態
 

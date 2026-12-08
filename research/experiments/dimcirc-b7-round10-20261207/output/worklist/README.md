@@ -569,10 +569,10 @@ T=28 で witness が見つかれば K=28 (予算等号) で予測は即否定。
      m=11 {28,29,30} 不変。
    - カタログ独立検証 PASS: cat_2_7_11.json (n=154・72,474 禁止組・
      22,533,126 subset・差分 0)・cat_2_7_12.json (n=168・91,310・
-     32,018,910・差分 0)。cat_2_7_13.json (n=182・113,009) は生成済み・
-     catalog_check は後続セッションに繰越。
+     32,018,910・差分 0)・cat_2_7_13.json (n=182・113,009・
+     44,224,635・差分 0・09:54Z 追加検証・3 セルとも sets_equal)。
    証拠: witness×2・wcheck×2・greedy report×4・extend report×7・
-   base×6・cat_check×2・K1853・log
+   base×6・cat_check×3・K1853・log
    2026-12-08-dimcirc-worklist-round19-t28-279-takeover-b7-m11-m12.md。
 3. 運用: r18 driver との並走は最終レグで二重検証として作用 (r18 反論
    08:58Z を受け r19 の引継ぎ診断は「08:43Z 時点観測としては正しいが
