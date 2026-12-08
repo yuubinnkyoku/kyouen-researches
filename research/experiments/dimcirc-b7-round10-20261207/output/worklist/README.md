@@ -1882,9 +1882,9 @@ pre-registration の非目標で本レーン所有と明記済み。
   (section 7 追記)。
 
 
-## round32 (2026-12-08 15:5xZ): cap−k プロファイル計数のマスター恒等式と二重拘束帯の閉形式 (K1882・proved・K1877/K1878 の完結)
+## round32 (2026-12-08 15:5xZ): cap−k プロファイル計数のマスター恒等式と二重拘束帯の閉形式 (K1884・proved・K1877/K1878 の完結)
 
-- **K1882 (マスター恒等式・proved・K1874 の系)**: 線形側
+- **K1884 (マスター恒等式・proved・K1874 の系)**: 線形側
   T=3b+m−2−k の feasible プロファイル数 N(b,m,k) は**全セル**
   (b ≥ 1, m ≥ 2, k ≥ 0) で **N = A(k,f) − W(k,b,e)**
   （f = b+2+k−m・e = m−3b+3k・A は K1877 の A・W は A 集合内の
@@ -1908,7 +1908,7 @@ pre-registration の非目標で本レーン所有と明記済み。
   - 線形帯非空 ⟺ **b ≤ 2k**（一般域非空 ⟺ b ≥ 2k+1 と恰好補余の
     二分法）。**round31 log の「帯は 2b < 3k+1 のときのみ出現」は
     誤りだった**（反例 (b,k)=(4,2): 2b=8 > 3k+1=7 だが帯セル
-    m=7 が存在・機械検査 b,k ≤ 19 全組合せで確認）。K1882 が権威。
+    m=7 が存在・機械検査 b,k ≤ 19 全組合せで確認）。K1884 が権威。
   - branch 帯非空 ⟺ (k 偶: b ≤ 2k−1)/(k 奇: b ≤ 2k−2)。
   - 線形帯内 **N ≥ 1 ⟺ T ≥ 0**（n3=0 witness プロファイル
     (0, max(0,b+m−2−k), T−2n2, 2b−T+n2)）。**branch 帯内では
@@ -1934,20 +1934,24 @@ pre-registration の非目標で本レーン所有と明記済み。
   再開（環境リセットで中断したため resume-safe 再 launch・
   e18_37_s12345 は中断時に viol=2 まで到達・witness はまだ
   なし・K_circ(2,7,18) は未決定のまま）。
-- **事故記録 (round32 log §8)**: 出版 20 秒前に h34 レーンが
+- **事故記録 (round32 log §8-9)**: 出版 20 秒前に h34 レーンが
   K1878/K1879 に renumber したため番号二重登録が発生。本項目は
-  origin-first 慣例により **K1879 → K1882 に改名**して出版し直した
-  （K1878 の二重登録 [h34 vs round31] は h34 レーン次回実行での
-  改名を推奨・申し送り記録）。あわせて本セッション初回 push の
+  origin-first 慣例により K1879 → K1882 に改名したが、6 分後に
+  h34 レーンが同じ K1882 へ rename してきたため（相手の main
+  取得が本セッションの push より前だった）最終的に **K1884 に
+  再改名**した（K1883 は相手の自己修正用に意図的空き・K1878 の
+  二重登録は相手の K1882 移動で解消済み・現在未解消の重複なし）。あわせて本セッション初回 push の
   README 全文渡しで file 読み取りが約 42,630 文字で切り詰められ
   round30 以降のセクションが一時失われた（最終良版 1c2c3056 から
   復元・本セクションがそれ）。**教訓: 大きいファイルの push は
   get_file_contents → サンドボックス内連結で content を構成する**。
-- **エピステミック状態**: K1882 は K1874 (proved) 前提の純代数系・
+- **エピステミック状態**: K1884 は K1874 (proved) 前提の純代数系・
   必要条件空間のみ (witness 存在には言及しない)。11×11 空盤・
   19 roots は全時点 UNKNOWN・verdict 不消費。check.py/build.py
   未実行 (sandbox に repo checkout なし・慣例開示)。
-- **成果物**: K1882 (items/)・verify_capk_double_constraint.py
+- **成果物**: K1884 (items/)・verify_capk_double_constraint.py
   (scripts/)・verify_capk_double_constraint.json (output/worklist/)・
   round32 log (2026-12-08-dimcirc-round32-capk-double-constraint-
-  master-identities.md・§8 事故記録付き)・本 README round32 セクション。
+  master-identities.md・§8-9 事故記録付き)・compile_r31.py (scripts/・
+  round30+31 集計器: e18_37_/g18_37_/g14_33_ tag 対応・log と .done の
+  found-JSON 両方を読む・m18_best サマリ付き)・本 README round32 セクション。

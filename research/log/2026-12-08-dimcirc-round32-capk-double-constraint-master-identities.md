@@ -1,4 +1,4 @@
-# 2026-12-08 dimcirc round32: cap−k プロファイル計数のマスター恒等式と二重拘束帯の閉形式 (K1882) — K1877/K1878 の完結
+# 2026-12-08 dimcirc round32: cap−k プロファイル計数のマスター恒等式と二重拘束帯の閉形式 (K1884) — K1877/K1878 の完結
 
 ## 1. 経緯
 
@@ -54,7 +54,7 @@ k ≤ 2b+1 のとき V₁ の h-cap が自動化（g−1 ≤ h）される。
   ときのみ出現」は誤り**だった。反例: (b,k) = (4,2) は
   2b = 8 > 3k+1 = 7 だが帯セル m = 7（e = 1, f = 1）が存在し、
   機械検査（b,k ≤ 19 全組合せ）も b ≤ 2k と完全一致する。
-  log は歴史的記録として残し、K1882 が権威を持つ。
+  log は歴史的記録として残し、K1884 が権威を持つ。
 - **branch 帯非空 ⟺ (k 偶: b ≤ 2k−1)/(k 奇: b ≤ 2k−2)**
   （b+2−⌊k/2⌋ ≤ ⌊(3k+2)/2⌋ の偶奇場合分け）。
 - **線形帯内では N ≥ 1 ⟺ T = 3b+m−2−k ≥ 0**（n3 = 0 witness
@@ -102,14 +102,14 @@ witness は依然未発見・K_circ(2,7,18) は未決定のまま
 
 ## 6. エピステミック状態
 
-K1882 は K1874 (proved) 前提の純代数系で、必要条件プロファイル
+K1884 は K1874 (proved) 前提の純代数系で、必要条件プロファイル
 空間のみを扱う（witness 存在には言及しない）。11×11 空盤・
 19 roots は全時点 UNKNOWN・verdict 不消費。check.py/build.py
 未実行（sandbox に repo checkout なし・慣例開示）。
 
 ## 7. 成果物
 
-- K1882 (research/knowledge/items/)
+- K1884 (research/knowledge/items/)
 - verify_capk_double_constraint.py
   (research/experiments/dimcirc-b7-round10-20261207/scripts/)
 - verify_capk_double_constraint.json
@@ -117,7 +117,7 @@ K1882 は K1874 (proved) 前提の純代数系で、必要条件プロファイ�
 - round32 log（本ファイル）
 - worklist README round32 セクション追記
 
-## 8. 事故記録: K 番号衝突と改名 (K1879 → K1882)・worklist README 切り詰め事故
+## 8. 事故記録: K 番号衝突と改名・worklist README 切り詰め事故
 
 本 round の出版 (a7909986・15:47:25Z) は毎時並走セッションとの
 競合に巻き込まれた。経緯と対応を記録する:
@@ -129,9 +129,9 @@ K1882 は K1874 (proved) 前提の純代数系で、必要条件プロファイ�
    self-dual GQ spectrum transfer obstruction の二重登録・
    K1879 は h34 の maximal cap orbits と本項目の二重登録になった。
    **対応**: origin-first の慣例（先着優先・後着が改名）に従い、
-   本セッションの項目を **K1879 → K1882 に改名**した
+   本セッションの項目を **K1879 → K1882 に改名**した（後に §9 のとおり K1884 へ再改名）
    （K1880/K1881 は 15:47:07Z の cap-exchange レーンが取得済み・
-   K1882 は最新 main の commit 展開で空きを確認）。
+   K1882 は当時の最新 main の commit 展開で空きを確認）。
    **h34 レーンへの申し送り**: K1878 の二重登録は h34 側の
    K1878-self-dual-gq-spectrum-transfer-obstruction.md が
    round31 の K1878-branch-capk-boundary-reduction.md
@@ -150,3 +150,31 @@ K1882 は K1874 (proved) 前提の純代数系で、必要条件プロファイ�
    経由でなく get_file_contents → サンドボックス内文字列連結で
    構成する。README の最終良版は git 履歴 (1c2c3056) から常に
    復元可能。
+
+## 9. 追記 (16:0xZ): 第二の番号衝突 (K1882) と最終改名 (K1884)
+
+§8 の対応 (K1879 → K1882・bb6971a3 15:50:05Z) の 6 分後、h34/
+cap-exchange レーンが自項目 K1878-self-dual-gq-spectrum-transfer-
+obstruction.md を **K1882 に rename してきた** (6799e141・
+15:56:13Z・commit message「the branch lane took 1878 in the same
+pull」)。彼らの main 取得は本セッションの 15:50Z push より前で、
+K1882 が取得済みであることを確認できなかったもの。
+
+**対応**: 今度は K1882 スロットでは本セッションが先着 (15:50:05Z)
+だったが、相手レーンが稼働中で次回の自己修正先として K1883 を
+空けておくため、**本項目を K1884 に再度改名**した（K1883 は意図的
+な空き・番号ギャップは無害）。これにより:
+- K1878: round31 の branch 境界簡約が唯一の所有者 (先着 15:23Z)
+  ではない — h34 側が 15:56Z に K1882 へ移動したため、K1878 の
+  二重登録は**解消済み**になった（round31 が K1878・h34 が K1882）。
+- K1879: h34 の maximal-cap-orbits が所有 (本セッションは回避済み)。
+- K1882: h34 の self-dual-gq が所有 (本セッションは K1884 へ退避)。
+- K1884: 本項目 (cap−k マスター恒等式)。
+- 残る未解消の重複: なし (K1883 は空き)。
+
+**教訓**: 毎時並走で複数レーンが同時に出版する時間帯 (15:4x-16:0xZ)
+は K 番号の取得が競合する。出版直前の list_commits に加えて
+items/ の直近コミット展開 (get_commit) で最新の番号状況を確認
+しても、push の 1-2 分後に別レーンが同じ番号へ rename してくる
+ケースは回避不能。対処は (a) 自項目を次々と退避して相手の自己
+修正先を空ける、(b) スキップ番号を許容する、の運用で安定する。
