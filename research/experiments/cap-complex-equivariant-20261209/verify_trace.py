@@ -1,13 +1,16 @@
-"""Fourth route to the character of H_1(M): exact rational linear algebra.
+"""Fourth route to the characters: exact rational linear algebra on the chains.
 
 The Hopf trace formula (capchar.signed_orbit_sum) gives H_1(M)'s character from
 invariant-face counts, and the equivariant nerve lemma gives it again from the
 nerve K_6.  Neither touches a boundary matrix.  This script does, and it does
 not assume there is only one nonzero homology degree:
 
-    tr(g | H_1(M)) = tr(g | ker d_1) - tr(g | im d_2),
+    tr(g | H_j) = tr(g | ker d_j) - tr(g | im d_{j+1}),
 
-which holds because g preserves both spaces and im d_2 sits inside ker d_1.
+which holds because g preserves both spaces and im d_{j+1} sits inside ker d_j.
+Both complexes are checked: H_1(M) against -psi_M, and H_2(Delta) against psi_D,
+so the doily's two 10-dimensional modules each get a route that never uses the
+character table.
 
 The catch that makes this check worth writing: the action on oriented chains is
 a *signed* permutation.  g sends [v_0 ... v_j] to [g v_0 ... g v_j], which is
@@ -20,6 +23,10 @@ c = G^{-1} B^T v the coordinates of v in B, the matrix of g in basis B is
 assembled column by column and its trace taken.
 
 Run:  python verify_trace.py        (asserts agreement, exits non-zero on drift)
+
+Two complexes are checked: H_1(M) against -psi_M and H_2(Delta) against psi_Δ.
+""
+
 """
 
 import sys
@@ -118,6 +125,61 @@ def trace_on_subspace(basis, n, perm):
     return int(total)
 
 
+def sorted_sign(image):
+    """The sign of reordering ``image`` into increasing order."""
+    sign, seen = 1, [False] * len(image)
+    for i in range(len(image)):
+        if seen[i]:
+            continue
+        length, j = 0, i
+        order = {v: k for k, v in enumerate(sorted(image))}
+        j = order[image[i]]
+        while not seen[j]:
+            seen[j] = True
+            length += 1
+            j = order[image[j]]
+        if length % 2 == 0:
+            sign = -sign
+    return sign
+
+
+def face_permutation(perm, n, levels, j):
+    """(target index, orientation sign) for every j-face."""
+    index = {f: i for i, f in enumerate(levels[j])}
+    out = []
+    for f in levels[j]:
+        verts = [i for i in range(n) if (f >> i) & 1]
+        out.append((index[K.apply_mask(perm, f)],
+                    sorted_sign([perm[v] for v in verts])))
+    return out
+
+
+def boundary(levels, index, j, n):
+    cols = []
+    for face in levels[j]:
+        col = [0] * len(levels[j - 1])
+        verts = [i for i in range(n) if (face >> i) & 1]
+        for k, v in enumerate(verts):
+            col[index[j - 1][face ^ (1 << v)]] += (-1) ** k
+        cols.append(col)
+    return cols
+
+
+def homology_trace(levels, index, perm, n, j):
+    """tr(perm | H_j) for one complex and one group element."""
+    dj = boundary(levels, index, j, n)
+    dnext = boundary(levels, index, j + 1, n)
+    rows = [[dj[c][r] for c in range(len(dj))] for r in range(len(levels[j - 1]))]
+    ker = nullspace(rows, len(levels[j]))
+    im = column_space(dnext, len(levels[j]))
+    for v in im:
+        assert all(sum(row[i] * v[i] for i in range(len(v))) == 0
+                   for row in rows), "im d_{j+1} is not inside ker d_j"
+    fp = face_permutation(perm, n, levels, j)
+    return (trace_on_subspace(ker, len(levels[j]), fp)
+            - trace_on_subspace(im, len(levels[j]), fp))
+
+
 def main():
     b = K.board("doily")
     n, alpha, adj = b["n"], b["alpha"], b["adj"]
@@ -125,7 +187,7 @@ def main():
     levels = K.C62.subcomplex_generated(maxcaps, alpha)
     index = [{f: i for i, f in enumerate(level)} for level in levels]
 
-    def boundary(j):
+    def boundary_local(j):
         cols = []
         for face in levels[j]:
             col = [0] * len(levels[j - 1])
@@ -135,7 +197,7 @@ def main():
             cols.append(col)
         return cols
 
-    d1, d2 = boundary(1), boundary(2)
+    d1, d2 = boundary_local(1), boundary_local(2)
     # d1 d2 = 0, checked directly rather than assumed.
     for col in d2:
         out = [0] * len(levels[0])
@@ -158,28 +220,41 @@ def main():
     model = raw2["model6"]
     labels = [K.cycle_type(model[g]) for g in raw2["reps"]]
     psi_m = dict(zip(labels, payload["maxcap"]["psi"]))
+    psi_d = dict(zip(labels, payload["delta"]["psi"]))
     index_of = {g: i for i, g in enumerate(raw2["elems"])}
     class_of = raw2["class_of"]
 
-    print("dim ker d1 %d  dim im d2 %d  dim H_1 %d" % (len(ker1), len(im2), 10))
+    print("M: dim ker d1 %d  dim im d2 %d  dim H_1 %d"
+          % (len(ker1), len(im2), len(ker1) - len(im2)))
+
+    delta_levels, _ = K.C62.cap_levels(b)
+    delta_index = [{f: i for i, f in enumerate(level)} for level in delta_levels]
+    rows2 = [[boundary(delta_levels, delta_index, 2, n)[c][r]
+              for c in range(len(delta_levels[2]))]
+             for r in range(len(delta_levels[1]))]
+    ker2 = nullspace(rows2, len(delta_levels[2]))
+    im3 = column_space(boundary(delta_levels, delta_index, 3, n),
+                       len(delta_levels[2]))
+    print("Delta: dim ker d2 %d  dim im d3 %d  dim H_2 %d"
+          % (len(ker2), len(im3), len(ker2) - len(im3)))
+    assert len(ker1) - len(im2) == 10 and len(ker2) - len(im3) == 10
     checked = 0
     for sig in [(0, 1, 2, 3, 4, 5), (1, 0, 2, 3, 4, 5), (1, 2, 0, 3, 4, 5),
                 (1, 0, 3, 2, 4, 5), (1, 2, 0, 4, 5, 3), (0, 2, 3, 4, 1, 5)]:
         g = [p for p, s in raw if s == sig][0]
-        perm1 = []
-        for f in levels[1]:
-            verts = [i for i in range(n) if (f >> i) & 1]
-            image = [g[v] for v in verts]
-            perm1.append((index[1][K.apply_mask(g, f)],
-                          1 if image == sorted(image) else -1))
+        perm1 = face_permutation(g, n, levels, 1)
         tr_ker = trace_on_subspace(ker1, len(levels[1]), perm1)
         tr_im = trace_on_subspace(im2, len(levels[1]), perm1)
         tr_h1 = tr_ker - tr_im
         want = -psi_m[labels[class_of[g]]]      # H_1 sits in degree 1
-        print("  %-22s tr(ker) %3d  tr(im) %3d  tr(H_1) %3d  hopf %3d"
-              % (str(sig), tr_ker, tr_im, tr_h1, want))
-        assert tr_h1 == want, ("linear algebra and the trace formula disagree",
+        tr_h2 = homology_trace(delta_levels, delta_index, g, n, 2)
+        want2 = psi_d[labels[class_of[g]]]      # H_2 sits in degree 2
+        print("  %-22s H_1 %3d hopf %3d | H_2 %3d hopf %3d"
+              % (str(sig), tr_h1, want, tr_h2, want2))
+        assert tr_h1 == want, ("M: linear algebra and the trace formula disagree",
                                sig, tr_h1, want)
+        assert tr_h2 == want2, ("Delta: linear algebra and the trace formula disagree",
+                                sig, tr_h2, want2)
         checked += 1
     print("agreement on %d elements" % checked)
 

@@ -35,7 +35,7 @@ artifacts:
   note: "signed_orbit_sum（商グラフ上の独立集合 DP、重みは軌道ごとに -1）、m_signed_orbit_sum（最大 cap の軌道の core 上での列挙）、nerve_psi、S_6 の Murnaghan-Nakayama 表、類の BFS、ゲート群"
 - path: research/experiments/cap-complex-equivariant-20261209/verify_trace.py
   role: verifier
-  note: "境界行列を陽に作り、tr(g|H_1) = tr(g|ker d_1) - tr(g|im d_2) を有理数厳密で計算する第 4 の経路。符号付き鎖写像（面ごとの向き符号）を使わないと trace が非整数になる"
+  note: "境界行列を陽に作り、tr(g|H_j) = tr(g|ker d_j) - tr(g|im d_{j+1}) を有理数厳密で計算する第 4 の経路。H_1(M) と H_2(Δ) の両方を 6 元で検査。符号付き鎖写像（面ごとの向き符号）を使わないと trace が非整数になる"
 - path: research/experiments/cap-complex-equivariant-20261209/output/characters.json
   role: data
   note: "4 盤の ψ（Δ と M）、類サイズ、ノルム、自明指標の重複度、点置換指標との内積、k-cap の軌道数。sha256 6227f022..."

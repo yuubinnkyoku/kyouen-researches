@@ -121,9 +121,10 @@ Four independent routes agree on `H_1(M)`:
 2. the nerve `K_6` and Theorem 4 — the six ovoids form the *natural* 6-set of
    `S_6` (a transposition fixes 4 ovoids), and `H_1(K_6)` with the orientation
    signs has character `chi^(4,1,1)`;
-3. exact rational linear algebra on `M`'s chain complex
-   (`verify_trace.py`: `tr(g|H_1) = tr(g|ker d_1) - tr(g|im d_2)`), which gives
-   10, 2, 1, -2, 1, 0 on six sample elements and matches the trace formula;
+3. exact rational linear algebra on the chain complexes (`verify_trace.py`:
+   `tr(g|H_j) = tr(g|ker d_j) - tr(g|im d_{j+1})`), which gives 10, 2, 1, -2, 1,
+   0 on six sample elements for `H_1(M)` **and** 10, -2, 1, -2, 1, 0 for
+   `H_2(Delta)` — both sides, and neither uses a character table;
 4. hand computation on the transposition: fixed vertices 4, fixed edges 5
    (six fixed with both endpoints fixed, one swapped with sign `-1`), so
    `tr = 1 - (4-5) = 2`.
@@ -180,8 +181,8 @@ Every one of them fails loudly rather than silently:
 ## Reproducing
 
     python run.py            # output/characters.json, sha256 6227f022...
-    python -m unittest -v test_capchar      # 23 tests, ~2 s
-    python verify_trace.py   # exact linear algebra, asserts agreement
+    python -m unittest -v test_capchar      # 24 tests, ~6 s
+    python verify_trace.py   # exact linear algebra on H_1(M) and H_2(Delta)
 
 Boards and cap enumeration are imported from rounds 56-62, not copied.
 

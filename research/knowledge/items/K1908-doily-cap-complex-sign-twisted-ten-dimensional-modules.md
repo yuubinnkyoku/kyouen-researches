@@ -38,7 +38,7 @@ artifacts:
   note: "doily の s6 ブロック（類ラベル・ψ の値・分解）と six_sets ブロック（自然/外側の符号付き H_1 値）"
 - path: research/experiments/cap-complex-equivariant-20261209/verify_trace.py
   role: verifier
-  note: "境界行列による第 3 経路。tr(g|H_1) = tr(g|ker d_1) - tr(g|im d_2) を厳密有理数で計算し、6 元で K1907 の ψ と一致することを assert"
+  note: "境界行列による第 3 経路。tr(g|H_j) = tr(g|ker d_j) - tr(g|im d_{j+1}) を厳密有理数で計算し、H_1(M)（6 元）と H_2(Δ)（同 6 元）の両方が K1907 の ψ と一致することを assert。向き符号を落とすと trace が 122/15 になり assert が落ちる"
 - path: research/experiments/cap-complex-equivariant-20261209/test_capchar.py
   role: verifier
   note: "23 テスト。H_2(Δ) = χ^(3,1,1,1) と H_1(M) = χ^(4,1,1)、符号ツイスト、nerve の全 720 元一致、2 つの 6 点集合の分離を固定"
@@ -72,7 +72,7 @@ doily（GQ(2,2)）の 15 点に `S_6 = Sp(4,2)` が作用する（点 = 6 点集
 
 1. K1907 の符号付きトレース公式を `M` の 171 面に適用。
 2. nerve `K_6` と K1899 定理 A（係数付き nerve lemma）。`M ≃_G K_6` なので指標は一致しなければならない。11 類すべてで一致（テストでは全 720 元）。
-3. 境界行列による厳密有理数線形代数（`verify_trace.py`）。`tr(g|H_1) = tr(g|ker d_1) − tr(g|im d_2)` を 6 元で計算し、10, 2, 1, −2, 1, 0 が経路 1 と一致。
+3. 境界行列による厳密有理数線形代数（`verify_trace.py`）。`tr(g|H_j) = tr(g|ker d_j) − tr(g|im d_{j+1})` を 6 元で計算し、`H_1(M)` が 10, 2, 1, −2, 1, 0、さらに `H_2(Δ)` が 10, −2, 1, −2, 1, 0 で経路 1 と一致（**Δ 側も文字表を一切使わない経路で確認**）。
 4. 位数 2 の元での手計算：固定頂点 4、符号付き固定辺 5（両端固定 6 個が `+1`、入れ替わる 1 個が `−1`）だから `tr = 1 − (4−5) = 2`。
 
 経路 3 は罠の最良の説明にもなる：**向き符号を落とすと trace が `122/15` のような非整数になる**。置換作用の trace が非整数になることはあり得ないので、これは鎖写像でないことの証拠である。

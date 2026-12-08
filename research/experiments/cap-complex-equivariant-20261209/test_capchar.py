@@ -289,6 +289,39 @@ class TestDoilyModules(unittest.TestCase):
                                  self.payload["delta"]["psi"][ci])
 
 
+class TestLinearAlgebraRoute(unittest.TestCase):
+    """The exact chain-level route, with its orientation signs."""
+
+    def test_homology_trace_matches_the_character(self):
+        import verify_trace as V
+        b, maxcaps, _ = doily()
+        n = b["n"]
+        levels = K.C62.subcomplex_generated(maxcaps, b["alpha"])
+        index = [{f: i for i, f in enumerate(level)} for level in levels]
+        delta_levels, _ = K.C62.cap_levels(b)
+        payload, raw = K.analyse("doily")
+        labels = [K.cycle_type(raw["model6"][g]) for g in raw["reps"]]
+        psi_d = dict(zip(labels, payload["delta"]["psi"]))
+        psi_m = dict(zip(labels, payload["maxcap"]["psi"]))
+        pairs, model = K.doily_model()
+        for sig in [(0, 1, 2, 3, 4, 5), (1, 0, 2, 3, 4, 5)]:
+            g = [p for p, s in model if s == sig][0]
+            fp = V.face_permutation(g, n, levels, 1)
+            d1 = V.boundary(levels, index, 1, n)
+            d2 = V.boundary(levels, index, 2, n)
+            rows = [[d1[c][r] for c in range(len(d1))] for r in range(len(levels[0]))]
+            ker = V.nullspace(rows, len(levels[1]))
+            im = V.column_space(d2, len(levels[1]))
+            tr_h1 = (V.trace_on_subspace(ker, len(levels[1]), fp)
+                     - V.trace_on_subspace(im, len(levels[1]), fp))
+            self.assertEqual(tr_h1, -psi_m[labels[raw["class_of"][g]]])
+            self.assertEqual(V.homology_trace(delta_levels,
+                                              [{f: i for i, f in enumerate(level)}
+                                               for level in delta_levels],
+                                              g, n, 2),
+                             psi_d[labels[raw["class_of"][g]]])
+
+
 class TestSixSets(unittest.TestCase):
     """The two transitive 6-sets of S_6 are separated by the signed character."""
 
