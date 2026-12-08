@@ -48,11 +48,14 @@
    "seeds": [
     12345,
     777,
-    424242
+    424242,
+    121212,
+    999983,
+    13579
    ],
    "iters_per_seed": "1.8M",
    "best_violated": 2,
-   "note": "cell stays {29,30} after T=29 witness found"
+   "note": "6 seeds all failed; cell stays {29,30}"
   },
   {
    "box": [
@@ -72,7 +75,17 @@
    ],
    "iters_per_seed": "1.5M-1.8M",
    "best_violated": 1,
-   "note": "7 seeds all failed at best=1; T=31 also negative (3 seeds, best=3). Cell stays {29,30,31}"
+   "note": "7 seeds failed at best=1, 8th seed (121212) FOUND 30pt witness -> K_circ(2,7,12) >= 30, cell {29,30,31}->{30,31}. Budget target T=31 remains negative.",
+   "seeds_failed": [
+    12345,
+    777,
+    424242,
+    31337,
+    91001,
+    55555,
+    80808
+   ],
+   "seed_found": 121212
   },
   {
    "box": [
@@ -102,12 +115,15 @@
     777,
     424242,
     31337,
-    91001
+    91001,
+    121212,
+    999983,
+    13579
    ],
    "iters_per_seed": "1.5M-1.8M",
    "best_violated": 2,
-   "note": "5 seeds all failed; cell stays {31,32} after T=31 witness found"
+   "note": "8 seeds all failed; cell stays {31,32}"
   }
  ],
- "observation": "b=7 budget targets m=10..13 are SA-resistant (best 1-5 across 3-7 seeds each), in sharp contrast with b=6 m=11..17 where every budget target was found within 4 seeds. Together with the proven deficit at (2,7,9)=27 [K1852], this suggests the corrected conjecture 'm>=b+3 budget equality' fails for b=7: the first column with a deficit band that appears real under structure-forced SA. (2,6,10) similarly resists 6 seeds + greedy 180k + maximal embedding. All non-proof."
+ "observation": "REVISED after m=12 T=30 breakthrough: b=7 INTERMEDIATE targets (T=budget-1) succeed with enough seeds (m=11 T=29, m=12 T=30 at 8th seed, m=13 T=31), while b=7 BUDGET targets (m=10 T=29 3 seeds best=5, m=11 T=30 6 seeds best=2, m=12 T=31 3 seeds best=3, m=13 T=32 8 seeds best=2) remain negative. Together with the proven deficit at (2,7,9)=27 [K1852], this suggests b=7 m=10..13 form a genuine deficit-1 band (K = budget-1), the first column where the corrected conjecture 'm>=b+3 budget equality' appears to fail. Contrast: b=6 budget targets m=11..17 all found within 4 seeds. (2,6,10) T=26 resists 6 seeds + greedy 180k + maximal embedding. All non-proof; decide runs are long-lane candidates."
 }

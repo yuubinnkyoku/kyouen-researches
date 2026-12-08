@@ -1,5 +1,5 @@
 {
- "round": "round24 addendum (2026-12-08)",
+ "round": "round24 addendum (2026-12-08, rev2)",
  "method": "catalog cross-check + structure on top of catalog-free Fraction checks (witness_check.py, all 4-subsets)",
  "fraction_checks": {
   "witness_2_6_11_27cap.json": {
@@ -14,6 +14,11 @@
   },
   "witness_2_7_11_29.json": {
    "quads_checked": 23751,
+   "forbidden": 0,
+   "safe": true
+  },
+  "witness_2_7_12_30.json": {
+   "quads_checked": 27405,
    "forbidden": 0,
    "safe": true
   },
@@ -58,6 +63,18 @@
    "distinct": 16,
    "max": 19,
    "bound": 19,
+   "verdict": "PASS"
+  },
+  {
+   "file": "witness_2_7_12_30.json",
+   "size": 30,
+   "catalog_quads": 91310,
+   "contained": 0,
+   "row_sizes": "2,3,3,2,2,2,2,2,2,2,2,2,2,2",
+   "sum2": 18,
+   "distinct": 18,
+   "max": 21,
+   "bound": 21,
    "verdict": "PASS"
   },
   {
