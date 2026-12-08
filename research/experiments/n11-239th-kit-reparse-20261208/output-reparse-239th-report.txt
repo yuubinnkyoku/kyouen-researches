@@ -1,0 +1,15 @@
+V1-manifest-pins: PASS 6 ok, 0 bad
+V2-third-pin: PASS
+V3-ab-node-identical: PASS fields=15 wall A=90.22 B=88.36
+V4-third-verdict: PASS result=1 nodes=31921560 clean=clean
+V5-gate-4of4-node-exact: PASS result=1 @26,656,768 @30M orders=[0, 0, 0, 0]
+V5b-15M-escalation: PASS 4/4 INDET at cap
+V5c-done-markers: PASS gate='1 26656768 30000000' third='0 30000001 30000000 indef'
+V5d-lane-third-30m: PASS runlimit at cap (indef; resolved by kit 60M)
+V6-key-legal: PASS key=1152921504606851104:68719476738 legal=104 class=14170
+V7-two-impl-agree: PASS gate WIN(1) @26,656,768 @30M + third WIN(1) @31,921,560 @60M
+V8-kit-log: PASS START/A/B/PAIR/END banners + node values
+
+REPARSE_BAD=0 (239th kit second-host re-parse ALL PASS)
+r5931 = WIN(1) two-impl (adoption-pending scratch, verdict NOT consumed)
+Standard 11x11 empty board: UNKNOWN
