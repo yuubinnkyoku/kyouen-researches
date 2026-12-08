@@ -1,6 +1,6 @@
 ---
 id: K1918
-title: "ブロッキング組族のguard集合二分法: 任意の盤・q≥4で|G(p)|∈{0,1,q−1}（|G|=2は不可能）、τ(p)=1の点は「一重被覆点」と「単独guard石」のちょうど2型 + 完全行17行のguard・難点センサス"
+title: "ブロッキング組族のguard集合二分法: 任意の盤・q≥4で|G(p)|∈{0,1,q−1}（|G|=2は不可能）、τ(p)=1の点は「一重被覆点」と「単独guard石」のちょうど2型 + 完全行18行のguard・難点センサス"
 kind: proposition
 status: proved
 topics:
@@ -11,7 +11,7 @@ aliases:
 relations:
 - type: depends_on
   target: K1907
-  note: 行カタログ（3×3〜6×6全行・7×7 k=7/k=8）をguardセンサスの入力とする
+  note: 行カタログ（3×3〜6×6全行・7×7 k=7/k=8/k=9）をguardセンサスの入力とする
 - type: extends
   target: K1917
   note: ρ/minb/τ/bセンサスの観察4（bとτの構造的分離）を、τ(p)=1点の2型分類として厳密化
@@ -27,13 +27,13 @@ relations:
 artifacts:
 - path: research/experiments/maximal-exhaustive-validation-20261208/scripts/guard_analysis.py
   role: solver
-  note: カタログ非依存の整数幾何によるguard集合解析（17行全軌道・3つの同一性検査つき）
+  note: カタログ非依存の整数幾何によるguard集合解析（18行全軌道・3つの同一性検査つき・行自動検出）
 - path: research/experiments/maximal-exhaustive-validation-20261208/scripts/analyze_rho2_witnesses.py
   role: solver
   note: ρ≥2証人44軌道の難点（τ≥2点）構造分析
 - path: research/experiments/maximal-exhaustive-validation-20261208/output/guard_analysis.json
   role: data
-  note: 17行のguard統計（|G|ヒストグラム・universal guard・被覆率）
+  note: 18行のguard統計（|G|ヒストグラム・universal guard・被覆率）
 - path: research/experiments/maximal-exhaustive-validation-20261208/output/rho2_analysis.json
   role: data
   note: 44証人1,103難点のb・τ・三つ組族・位置・距離のデータ（50例外点と5×5証人は全文三つ組つき）
@@ -43,8 +43,8 @@ artifacts:
 - path: research/experiments/maximal-exhaustive-validation-20261208/output/exception_family_types.json
   role: data
   note: 50例外点の同型タイプ集計（4タイプ・全タイプτ=2）とポイント別明細
-scope: 補題は任意の有限盤・q≥4の全称命題。センサスはn≤6全行+7×7 k=7/k=8の有限範囲に限定
-evidence: three_line_unique_curve_proof_plus_17row_census_with_three_field_identities_and_third_independent_derivation_of_rho_ge2_counts
+scope: 補題は任意の有限盤・q≥4の全称命題。センサスはn≤6全行+7×7 k=7/k=8/k=9の有限範囲に限定
+evidence: three_line_unique_curve_proof_plus_18row_census_with_three_field_identities_and_third_independent_derivation_of_rho_ge2_counts
 ---
 
 # guard集合二分法（全称補題）と完全行のguardセンサス
@@ -84,20 +84,21 @@ q−1個、ブロッキング組は C∩S のみに一意に定まる。∎
   2つのopen問題は独立であり、K0297の反例はK0298の反例を意味しない。
 - ρ(S)≥2 ⟺ すべての空点が第1型でも第2型でもない（G(p)=∅）。
 
-## 有限センサス（17行・第三の独立導出つき）
+## 有限センサス（18行・第三の独立導出つき）
 
 guard_analysis.py（カタログ非依存・整数幾何。verify_rho_census.pyと同一の曲線構成
-だがguard集合を新規に計算）で17個の非空行の全軌道を再計算した:
+だがguard集合を新規に計算）で18個の非空行（n≤6全行+7×7 k=7/k=8/k=9。
+k=9行はaddendum 2で追加）の全軌道を再計算した:
 
-- **|G|ヒストグラムは全行で{1,3}のみ**（|G|=2は712,416個のτ=1点のうち0回）。
+- **|G|ヒストグラムは全行で{1,3}のみ**（|G|=2は4,276,819個のτ=1点のうち0回）。
   補題のq=4インスタンスの大規模確認。
-- **3つの同一性が17/17行で一致**:
-  (i) b=1点数 ≡ |G|=3点数（311,934点、補題3の実証）
-  (ii) τ=1点数 ≡ センサスのtau_over_empty_points['1']（712,416点）
+- **3つの同一性が18/18行で一致**:
+  (i) b=1点数 ≡ |G|=3点数（2,071,032点、補題3の実証）
+  (ii) τ=1点数 ≡ センサスのtau_over_empty_points['1']（4,276,819点）
   (iii) τ=1点を持たない軌道数 ≡ ρ≥2軌道数（5×5 k=9: 2、6×6 k=10: 21、
   6×6 k=11: 21 — K1917のJS/Python 2系に続く**第三の独立導出**）
 - **universal guard石（単独で全空点を守る石）はほぼ不在**: 3×3 k=5の8軌道中3軌道
-  のみ。他の16行では0軌道。guard役は多数の石に分散する。
+  のみ。他の17行では0軌道。guard役は多数の石に分散する。
 - **難点（τ≥2点）の族構造**（ρ=2証人44軌道・1,103点）: 1,053点（95.5%）は
   互いに素な2つのブロッキング三つ組を持ち、残る50点は「交わるが共通頂点なし」
   （族サイズ3〜5、合計石数6〜7）。
@@ -108,7 +109,7 @@ guard_analysis.py（カタログ非依存・整数幾何。verify_rho_census.py�
 
 - 補題は証明済みの全称命題（任意の有限盤・q≥4）。本文の証明は3行の
   一意曲線論法であり、機械検証は今後の課題（Lean形式化は本項目に含めない）。
-- センサスは有限範囲（n≤6全行+7×7 k=7/k=8）の計算であり、一般盤への外挿でない。
+- センサスは有限範囲（n≤6全行+7×7 k=7/k=8/k=9）の計算であり、一般盤への外挿でない。
 - universal guardの希少性・guard被覆率の分布は観察（有限）であり一般主張でない。
 
 ## 2026-12-08 addendum: 50例外点の同型分類（ちょうど4タイプ・すべてτ=2）
@@ -130,3 +131,27 @@ classify_exception_families.py（石の置換による正規形・全置換走�
 ちょうどその交点対になる）。Pasch型は各石がちょうど2本の曲線に乗る 2-正則配置。
 τ=2の「非自明な」成立機構はこの有限センサスではこの4タイプに限られる
 （残る1,053点は互いに素対による自明なτ≥2）。
+
+## 2026-12-08 addendum 2: 第18行（7×7 k=9）のguardセンサス・3同一性18/18・初版本文2数値のerratum
+
+guard_analysis.py（行自動検出改修版）でk=9行を含む18行を再実行した。既存17行分は
+出版済みguard_analysis.jsonと行ごとに完全一致することを再確認したうえで、
+第18行を追加して再公開する:
+
+- **第18行（7×7 k=9・162,015軌道・6,480,600空点）**: τ=1点は3,596,297点。
+  |G|ヒストグラム {1: 1,834,499, 3: 1,761,798}（|G|=2は0回）。universal guard石は
+  0軌道・τ=1点を持たない軌道は0（K1917 addendumの全162,015軌道ρ=1と一致）。
+- **3つの同一性が18/18行で一致**（k=9行: (i) b=1点 ≡ |G|=3点 = 1,761,798、
+  (ii) τ=1点 ≡ センサスtau_over_empty_points['1'] = 3,596,297、
+  (iii) τ=1点なし軌道数 ≡ ρ≥2軌道数 = 0 ≡ 0）。
+- **erratum（初版本文の2数値を訂正）**: 初版本文は17行合計を「τ=1点712,416点」
+  「b=1点 ≡ |G|=3点311,934点」と記載していたが、これは出版済みデータファイル
+  （guard_analysis.json・rho_census_rows_n3_n7.json）の17行合計
+  （**680,522点・309,234点**）と一致しない誤記だった。JS census・Python verify・
+  guard分析の3系が行別・合計とも一致し、今回の18行再実行でも既存17行分が全行同一。
+  本文の合計は18行合計（4,276,819点・2,071,032点）に更新した。行別の同一性・
+  universal guard・no-τ1軌道・難点分類（50例外点・4タイプ）は影響を受けない。
+- **minb=2の5軌道（K1917 addendum）はすべて第2型（単独guard石）**: b=1点を
+  持たないためτ=1点はすべて|G|=1型で、ρ=1は第2型機構で成立する
+  （「minb=2でもρ=1」が7×7最大行でも維持）。
+- k=9行のbest_guard_coverageは最小50パーミル（2軌道）〜最大675パーミル（2軌道）。
