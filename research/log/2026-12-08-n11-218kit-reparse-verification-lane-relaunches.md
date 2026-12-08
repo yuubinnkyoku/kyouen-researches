@@ -243,3 +243,56 @@ Operational note: the 16513 lane (rows 651-703) is stalled at
 20/53 since Dec 7 21:29Z (dead driver, no closeout claimed) — a
 relaunch candidate after 11641. Verdicts NOT consumed; 11x11
 UNKNOWN.
+
+
+## 8. Continuation (03:04-03:2xZ): ownership claims, 6040 duplicate-driver
+incident (resolved), r1814/r1816 census addenda, 22637 lane watch
+
+The ~03:0xZ reset wave killed both drivers this session had been
+watching (6040 mid-r1769-third, 22637 mid-r2027 gate pp3). This
+continuation relaunched both at 03:05Z — then discovered the 03:00Z
+session's ownership claim (6ce7c5c7: 30565 + 6040, published before
+its relaunch). This session killed its own duplicate 6040 driver at
+~03:06:40Z (verified zombie) and stepped down; the 03:00Z session's
+6040 driver was then confirmed ALIVE (r1769 third.A.15000000 grew
+0B -> 129B at 03:06:51Z, after this session's driver died). Overlap
+was ~2.5 min, start-of-pass artifacts only (123B/0B headers, no
+replay_done, no torn gate raws; r1769 gate pp1-pp4 all 275B
+consistent). 6040 remains the 03:00Z session's.
+
+This session's 22637 ownership claim is published as 07a80f3b
+(research/log/2026-12-08-n11-22637-ownership-claim-and-6040-duplicate-driver-incident.md),
+per the claim protocol the 03:00Z session initiated (they left
+22637 explicitly unclaimed).
+
+Census addenda (amending section 7): the raw-level census continued
+past the section-7 publication and found TWO more rows:
+- **r1814** (class-11641, key 1152921504606912512:12292, legal 99):
+  gate 30M WIN(1) @27,612,566, third runlimit:cap at 30M
+  (x=14,947,552) — a third corroboration gap. The staged third-60M
+  battery now covers exactly r989 + r1814 + r2026 (the only OPEN
+  gaps; section 7's "r989 and r2026" was current at its publication
+  time).
+- **r1816** (class-11641, key 1152921504606912512:34359742468, legal
+  99): gate INDET at BOTH 15M and 30M (result=0 @30,000,000) and
+  third runlimit at 30M — a NEW gate-indef-30m row, amending the
+  r2023 battery's "only known row" claim (true at its 02:2xZ
+  preparation). A dedicated r1816 100M battery is staged alongside
+  the r2023 one (both await a free core; run sequentially).
+
+22637 lane watch (this session's driver, all rows two-impl,
+third pairs re-verified node-identical at the raw level by an
+independent field-wise check: 29/29 clean pairs ok, 0 mismatches;
+r2023/r2026 recorded indef as expected):
+- r2025: 30M escalation WIN(1) — gate 4/4 @22,643,388, third pair
+  clean node-identical @26,893,379 (x=13,787,985).
+- r2027 LOSS(2) @14,282,678 (x=7,422,342); r2028 LOSS(2) @5,412,180;
+  r2029 LOSS(2); r2030 LOSS(2) @6,244,579; r2031 LOSS(2) @9,851,054
+  (all 15M, clean pairs).
+In-lane cross-checks still pending ahead: r2040 = r945 (expected
+exact reproduction: gate result=2 @9,116,305, third @10,574,340) and
+r2047 = r2086 (expected: gate result=2 @9,321,958, third
+result=2 @11,014,333, x=5,768,806, ttOverwrites=6,820,029).
+
+Verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication chain-owner only. 11x11 UNKNOWN.
