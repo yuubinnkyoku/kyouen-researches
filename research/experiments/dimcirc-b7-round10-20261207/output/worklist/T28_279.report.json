@@ -1,0 +1,45 @@
+{
+ "box": [
+  2,
+  7,
+  9
+ ],
+ "target": 28,
+ "budget_universe": 15,
+ "y_budget_universe": 11,
+ "catalog_quads": 42279,
+ "p_quads": [
+  13410,
+  13410
+ ],
+ "p_slice_mismatch": 0,
+ "c_quads": 15459,
+ "arrangements_total": 183,
+ "arrangements_processed": 47,
+ "pattern_pairs": 47,
+ "pair_checks": 8544,
+ "xline_pruned": 7420,
+ "colpairs_pruned": 12528,
+ "solutions_found": 0,
+ "solutions_by_type": {
+  "22222222222222": 0,
+  "32222222222221": 0
+ },
+ "symmetry_reduce": {
+  "group": "V4(x-flip,y-reflection)",
+  "kept_arrangements": 92,
+  "orbit_representatives": 47,
+  "skipped_by_symmetry": 45,
+  "note": "solutions_found counts orbit representatives only; a 0-solution result over all representatives implies 0 solutions over all arrangements (isometry lemma + catalog_isometry_check)"
+ },
+ "witnesses": [],
+ "complete": true,
+ "resumed_chunks": 1,
+ "wall_ms": 2049217,
+ "depends_on": [
+  "K1755 budget theorem (row cap 3 + Sum2 disjoint in [1,2m-3])",
+  "K1759 all-3-axis Sum2 lemma (y-column budget 2b-3, x-line rectangle <= 1)",
+  "split classification theorem (P/C only, no 3+1)",
+  "x-line rectangle lemma (two full x-lines form a cyclic rectangle)"
+ ]
+}
