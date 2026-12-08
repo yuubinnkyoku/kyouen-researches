@@ -1,0 +1,32 @@
+P0-pins: bin/third/worklist 3/3 fleet match
+P8-r5410-partial (pre-reclaim snapshot): 15M 4/4 INDET node-exact @15000000; 30M pp1-2 (dead gen) node-identical result=2 nodes=16297088
+P8b: pp3/pp4 absent-or-in-flight at snapshot time (new generation, disclosed; not asserted)
+P9-k18cal: gate 2x result=2 @2,794,769, third result=2 @3,206,199 (fleet pins intact)
+
+== lane 5746 preverify v2 (post-reclaim snapshot): WIN 3 [5391, 5402, 5405]
+   LOSS 17 [5390, 5392, 5393, 5394, 5395, 5396, 5397, 5398, 5399, 5400, 5401, 5403, 5404, 5406, 5407, 5408, 5409]
+   INDEF 0 []
+   done rows total: 20 (r5390..r5409) + r5410 partial
+   r5390: LOSS@15000000 gate_nodes=2237400 | third res2@2535639@15000000
+   r5391: WIN@15000000 gate_nodes=8120312 | third res1@9415663@15000000
+   r5392: LOSS@15000000 gate_nodes=4140782 | third res2@4813444@15000000
+   r5393: LOSS@15000000 gate_nodes=9415599 | third res2@11113386@15000000
+   r5394: LOSS@15000000 gate_nodes=5011491 | third res2@5835481@15000000
+   r5395: LOSS@15000000 gate_nodes=8239749 | third res2@9735348@15000000
+   r5396: LOSS@15000000 gate_nodes=7150563 | third res2@8502978@15000000
+   r5397: LOSS@30000000 gate_nodes=20536013 | third res2@24683343@30000000
+   r5398: LOSS@15000000 gate_nodes=5525415 | third res2@6479668@15000000
+   r5399: LOSS@15000000 gate_nodes=12316034 | third res2@14773186@15000000
+   r5400: LOSS@15000000 gate_nodes=5127337 | third res2@6038136@15000000
+   r5401: LOSS@15000000 gate_nodes=5414199 | third res2@6359102@15000000
+   r5402: WIN@30000000 gate_nodes=20736291 | third res1@24669604@30000000
+   r5403: LOSS@15000000 gate_nodes=8606353 | third res2@10048773@15000000
+   r5404: LOSS@15000000 gate_nodes=6186233 | third res2@7232904@15000000
+   r5405: WIN@30000000 gate_nodes=15607905 | third res1@18638653@30000000
+   r5406: LOSS@15000000 gate_nodes=4031012 | third res2@4682247@15000000
+   r5407: LOSS@15000000 gate_nodes=5472462 | third res2@6362576@15000000
+   r5408: LOSS@15000000 gate_nodes=5885787 | third res2@6987259@15000000
+   r5409: LOSS@15000000 gate_nodes=8904278 | third res2@10474516@15000000
+
+TOTAL BAD rows: 0
+Standard 11x11 empty board: UNKNOWN (verdicts NOT consumed, adoption-pending scratch)
