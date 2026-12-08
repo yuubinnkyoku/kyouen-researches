@@ -84,7 +84,7 @@ if [ ! -s "$BAT/output/r${ROW}.third.done" ]; then
   A=$(cut -d, -f1-8,10- "$BAT/output/r${ROW}.third.A.${CAP}")
   B=$(cut -d, -f1-8,10- "$BAT/output/r${ROW}.third.B.${CAP}")
   if [ "$A" = "$B" ]; then
-    res=$(cut -d, -f6 "$BAT/output/r${ROW}.thiri.A.${CAP}")
+    res=$(cut -d, -f6 "$BAT/output/r${ROW}.third.A.${CAP}")
     nodes=$(cut -d, -f7 "$BAT/output/r${ROW}.third.A.${CAP}")
     echo "$(date -u +%T) r$ROW third pair node-identical cap=$CAP result=$res nodes=$nodes" >> "$LOG"
     echo "$res $nodes $CAP pair-identical" > "$BAT/output/r${ROW}.third.done"
