@@ -43,3 +43,8 @@ Scope clarification: evidence consistent with C=2 on tested families only. Cover
 Next steps: enumerate missing maximal sizes or find general proof. Status remains open.
 
 統合監査（2026-10-20）: 上記2026-10-17の追記はローカル研究時点の報告であり、今回すべての探索・測定を再実行したものではない。再検証の範囲は `research/experiments/local-main-integration-20261020/README.md` に記す。既存の未解決性・量化の限界を維持する。
+## 2026-12-08 bounded advance (round 3, s11 lane K1917)
+
+New finite evidence (K1917): complete rho/minb/tau/b census over ALL complete maximal-safe rows of n=3..6 plus the 7x7 rows of sizes 7 and 8 (16 + 29,752 configurations; two independent implementations, JS catalog-based and Python catalog-free integer geometry, agree on every aggregate field, 17/17 rows VERIFY PASS). All 7x7 size-7 and size-8 maximals are rho=1 (minb=1), closing the size 7-8 part of the gap below. Across all 397,208 censused configurations, rho=2 occurs only in 5x5 k=9 (2 orbits), 6x6 k=10 (21 orbits) and 6x6 k=11 (21 orbits); rho>=3 is absent. Structural separation of b and tau: the 4x4 maximum row has minb=2 on all 8 orbits yet rho=1, so absence of a singly-covered point does not imply rho>1.
+
+Coverage gaps now: 7x7 maximals of sizes 9-11 (size-9 full enumeration in flight) and 8x8 maximals of sizes 9-14 not enumerated. Status remains open.

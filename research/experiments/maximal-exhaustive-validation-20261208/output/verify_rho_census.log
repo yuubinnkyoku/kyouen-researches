@@ -1,0 +1,35 @@
+VERIFY PASS N=3 K=5 orbits=8 rho_orbit={1: 8} minb_orbit={1: 8} maxrho=1
+exit=0 row=3 k=5
+VERIFY PASS N=4 K=5 orbits=22 rho_orbit={1: 22} minb_orbit={1: 22} maxrho=1
+exit=0 row=4 k=5
+VERIFY PASS N=4 K=6 orbits=87 rho_orbit={1: 87} minb_orbit={1: 82, 2: 5} maxrho=1
+exit=0 row=4 k=6
+VERIFY PASS N=4 K=7 orbits=8 rho_orbit={1: 8} minb_orbit={2: 8} maxrho=1
+exit=0 row=4 k=7
+VERIFY PASS N=5 K=5 orbits=1 rho_orbit={1: 1} minb_orbit={1: 1} maxrho=1
+exit=0 row=5 k=5
+VERIFY PASS N=5 K=6 orbits=143 rho_orbit={1: 143} minb_orbit={1: 143} maxrho=1
+exit=0 row=5 k=6
+VERIFY PASS N=5 K=7 orbits=1413 rho_orbit={1: 1413} minb_orbit={1: 1411, 2: 2} maxrho=1
+exit=0 row=5 k=7
+VERIFY PASS N=5 K=8 orbits=543 rho_orbit={1: 543} minb_orbit={2: 105, 1: 438} maxrho=1
+exit=0 row=5 k=8
+VERIFY PASS N=5 K=9 orbits=13 rho_orbit={1: 11, 2: 2} minb_orbit={1: 2, 2: 6, 3: 5} maxrho=2
+exit=0 row=5 k=9
+VERIFY PASS N=6 K=6 orbits=1 rho_orbit={1: 1} minb_orbit={1: 1} maxrho=1
+exit=0 row=6 k=6
+VERIFY PASS N=6 K=7 orbits=494 rho_orbit={1: 494} minb_orbit={1: 494} maxrho=1
+exit=0 row=6 k=7
+VERIFY PASS N=6 K=8 orbits=14441 rho_orbit={1: 14441} minb_orbit={1: 14436, 2: 5} maxrho=1
+exit=0 row=6 k=8
+VERIFY PASS N=6 K=9 orbits=24898 rho_orbit={1: 24898} minb_orbit={1: 24504, 2: 394} maxrho=1
+exit=0 row=6 k=9
+VERIFY PASS N=6 K=10 orbits=3814 rho_orbit={1: 3793, 2: 21} minb_orbit={2: 1077, 1: 2722, 3: 15} maxrho=2
+exit=0 row=6 k=10
+VERIFY PASS N=6 K=11 orbits=58 rho_orbit={2: 21, 1: 37} minb_orbit={4: 1, 2: 30, 3: 19, 1: 8} maxrho=2
+exit=0 row=6 k=11
+VERIFY PASS N=7 K=7 orbits=2 rho_orbit={1: 2} minb_orbit={1: 2} maxrho=1
+exit=0 row=7 k=7
+VERIFY PASS N=7 K=8 orbits=3722 rho_orbit={1: 3722} minb_orbit={1: 3722} maxrho=1
+exit=0 row=7 k=8
+ALLDONE
