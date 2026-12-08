@@ -36,7 +36,13 @@ artifacts:
   note: 17行のguard統計（|G|ヒストグラム・universal guard・被覆率）
 - path: research/experiments/maximal-exhaustive-validation-20261208/output/rho2_analysis.json
   role: data
-  note: 44証人1,103難点のb・τ・三つ組族・位置・距離の全文データ
+  note: 44証人1,103難点のb・τ・三つ組族・位置・距離のデータ（50例外点と5×5証人は全文三つ組つき）
+- path: research/experiments/maximal-exhaustive-validation-20261208/scripts/classify_exception_families.py
+  role: solver
+  note: 50例外点のブロッキング三つ組族の同型分類（石置換による正規形）
+- path: research/experiments/maximal-exhaustive-validation-20261208/output/exception_family_types.json
+  role: data
+  note: 50例外点の同型タイプ集計（4タイプ・全タイプτ=2）とポイント別明細
 scope: 補題は任意の有限盤・q≥4の全称命題。センサスはn≤6全行+7×7 k=7/k=8の有限範囲に限定
 evidence: three_line_unique_curve_proof_plus_17row_census_with_three_field_identities_and_third_independent_derivation_of_rho_ge2_counts
 ---
@@ -104,3 +110,23 @@ guard_analysis.py（カタログ非依存・整数幾何。verify_rho_census.py�
   一意曲線論法であり、機械検証は今後の課題（Lean形式化は本項目に含めない）。
 - センサスは有限範囲（n≤6全行+7×7 k=7/k=8）の計算であり、一般盤への外挿でない。
 - universal guardの希少性・guard被覆率の分布は観察（有限）であり一般主張でない。
+
+## 2026-12-08 addendum: 50例外点の同型分類（ちょうど4タイプ・すべてτ=2）
+
+classify_exception_families.py（石の置換による正規形・全置換走査）で、難点1,103個の
+うち互いに素なブロッキング三つ組対を持たない50例外点の族を同型分類した。
+**ちょうど4タイプで、すべてτ=2**:
+
+| タイプ | 頂点数 | 辺数 | 標準形 | 出現数 |
+|---|---:|---:|---|---:|
+| 三角形型 | 6 | 3 | {012, 034, 135} | 34 |
+| 三角形+1辺 | 7 | 4 | {012, 034, 056, 135} | 10 |
+| 三角形+2辺 | 7 | 5 | {012, 034, 056, 135, 146} | 4 |
+| Pasch型 | 6 | 4 | {012, 034, 135, 245}（各頂点次数2） | 2 |
+
+全タイプについて構造不変量（ペアワイズ交差・空コア）を機械検証済み。
+幾何的意味: 三角形型は「pを通る3本のリッチ曲線がp以外でペアワイズにちょうど1点
+ずつ交わる」配置である（2曲線の交点は高々2点なので、ペアワイズ共有石とpが
+ちょうどその交点対になる）。Pasch型は各石がちょうど2本の曲線に乗る 2-正則配置。
+τ=2の「非自明な」成立機構はこの有限センサスではこの4タイプに限られる
+（残る1,053点は互いに素対による自明なτ≥2）。
