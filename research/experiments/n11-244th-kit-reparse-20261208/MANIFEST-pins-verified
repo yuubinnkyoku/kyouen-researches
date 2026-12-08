@@ -1,0 +1,44 @@
+244th host kit second-host re-parse pin record (2026-12-08 ~22:33Z)
+====================================================================
+
+Kit: research/experiments/n11-class15453-segment-1561-1615-battery-two-hundred-forty-fourth-host
+Main commits: e7cb23d8 940c780b ff63d1dc 864cb830 db234bfd (22:20:01-22:20:43Z)
+Closeout log: 501ca194 (22:21:27Z)
+
+MANIFEST-sha256: 91 entries.
+- 89/91 fetched via GitHub API, sha256-verified byte-exact.
+- 2/91 zero-byte .err files unfetchable via API (patch restore cannot
+  reproduce empty files), disclosed as empty-sha pins
+  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855:
+    output/r1572-100m-battery/k18cal.pp1.err
+    output/r1572-100m-battery/k18cal.pp2.err
+  (241st-precedent convention; both are stderr captures of clean
+  passes, consistent with all 266 lane .err files being 0 bytes.)
+
+Fleet pins re-verified:
+- k18 input 40a6aa78aa4eb7696b06347057d89e6baea2181a60cc0391759234b88ffb2629
+- probe worklist 202992f5434aeeaa8f35e145b5842d7cf8499413c090c5a9d0b0cd9811fdb0aa
+
+Cross-kit pins verified (fetched from main earlier this session):
+- vs 242nd kit MANIFEST (r1572-100m-battery): 12/12 content files
+  byte-identical, incl. k18cal.pp2.out = 5adcbadc7dc73899e291cf15bd18a5e29084f8793aae54f9c6ac3b6cabd0255a
+  (publisher-amended value; the 242nd re-parse had disclosed the
+  original manifest typo).
+- vs 234th kit MANIFEST (r1564-60m-battery): A/B third files and both
+  .err files 4/4 byte-identical
+  (A 5ec5e7a848d015755ca2dc2512adba014f769c1449e8eec411984f43faa651c7,
+   B ac804c1c0fb1bcec83da62db72d68cb4622cd12c5bc96a4931fef0e8fe360720).
+- third60m.log: 244th copy (612B, ca1cf4bd77f96534aa7e402450909dfe5d0fe998265f90af6d7d74e897e307b4)
+  = 234th original (421B, 45105295688accc42baf70badd66a8136c26a9e4a38a02b1083e75781df1f455)
+  + 191B disclosed 22:17:20Z prereg-relaunch SKIP block (prefix-exact).
+
+Results: REPARSE_BAD=0 (43/43), CROSSCHECK_BAD=0 (7/7).
+Verdicts: 19 WIN / 36 LOSS / 0 unresolved (55/55 measured, all
+adoption-pending scratch, NOT consumed; chain-owner adjudication
+only). Class 15453 = row-secured-class CANDIDATE pending the next
+coverage census. 11x11 empty board UNKNOWN.
+
+ERRATUM recorded (kit README untouched, 229th-kit convention):
+"Verbatim raw copies in output/r1564-60m-battery/" is imprecise for
+third60m.log (strict superset, see above); the other 4 files are
+verbatim. No data affected.
