@@ -1,12 +1,12 @@
 === n11 dup-key cross-check ledger v2 (raw snapshot gathered 2026-12-07 ~22:30-22:45Z) ===
 worklist sha256 202992f5434aeeaa8f35e145b5842d7cf8499413c090c5a9d0b0cd9811fdb0aa
 
-raw gate rows: 1221  raw third rows: 1087  ledger coverage rows: 1259
+raw gate rows: 1237  raw third rows: 1102  ledger coverage rows: 1259
 same-row gate true conflicts: 0
 union-dump cross-check: skipped (22:20Z union dump not republished; session-recorded result agree=1071 mismatch=0 snap-only=11 union-only=0, see README)
 
 dup groups (>=2 rows): 3597
-closed (>=2 raw gate members): 12  PASS node-exact: 12  PASS verdict-only: 0  FAIL: 0
+closed (>=2 raw gate members): 13  PASS node-exact: 13  PASS verdict-only: 0  FAIL: 0
 
 --- closed groups ---
 1188950370345291808:0 rows=[560, 1264] -> PASS node-exact (gate)
@@ -30,6 +30,9 @@ closed (>=2 raw gate members): 12  PASS node-exact: 12  PASS verdict-only: 0  FA
 1153203598058848256:32 rows=[870, 1980] -> PASS node-exact (gate+third)
     r870 gate=(2,2790916,15000000,_n11-153rd-class19749-lane/output) third=(2, 3151299, '15000000', '_n11-153rd-class19749-lane/output')
     r1980 gate=(2,2790916,15000000,_n11-208th-class16686-lane/output) third=(2, 3151299, '15000000', '_n11-208th-class16686-lane/output')
+1152921573594763264:16 rows=[945, 2040] -> PASS node-exact (gate+third)
+    r945 gate=(2,9116305,15000000,_n11-154th-class23482-lane/output) third=(2, 10574340, '15000000', '_n11-154th-class23482-lane/output')
+    r2040 gate=(2,9116305,15000000,_n11-210th-class22637-lane/output) third=(2, 10574340, '15000000', '_n11-210th-class22637-lane/output')
 1152922604185583616:66560 rows=[968, 2099] -> PASS node-exact (gate+third)
     r968 gate=(2,4978251,15000000,_n11-154th-class23482-lane/output) third=(2, 5656829, '15000000', '_n11-154th-class23482-lane/output')
     r2099 gate=(2,4978251,15000000,_n11-212th-class23960-lane/output) third=(2, 5656829, '15000000', '_n11-212th-class23960-lane/output')
@@ -190,7 +193,6 @@ closed (>=2 raw gate members): 12  PASS node-exact: 12  PASS verdict-only: 0  FA
 1152921573596856320:16 rows=[937, 54518] (1 raw + ledger-only member)
 1152921573595283456:16 rows=[939, 44406] (1 raw + ledger-only member)
 1152921573595021312:16 rows=[940, 30029] (1 raw + ledger-only member)
-1152921573594763264:16 rows=[945, 2040] (1 raw + ledger-only member)
 1152921573628313600:16 rows=[951, 40461] (1 raw + ledger-only member)
 1152930369687781376:16 rows=[952, 54424] (1 raw + ledger-only member)
 1152925971641270272:16 rows=[953, 36048] (1 raw + ledger-only member)
@@ -217,6 +219,8 @@ closed (>=2 raw gate members): 12  PASS node-exact: 12  PASS verdict-only: 0  FA
 1152921573863194624:1081344 rows=[1062, 16683] (1 raw member)
 1152921505143718016:1081344 rows=[1065, 52025] (1 raw member)
 1152921505143980032:1081344 rows=[1066, 60914] (1 raw member)
+1152921505143717889:1081344 rows=[1072, 20678] (1 raw member)
+1152921505143721984:1081344 rows=[1074, 20741] (1 raw member)
 1152921505680592897:67108864 rows=[1174, 3054] (1 raw + ledger-only member)
 1152921504623625216:73014444032 rows=[1175, 3058] (1 raw + ledger-only member)
 1153484454560269313:70368744177664 rows=[1183, 3508] (1 raw member)
@@ -287,6 +291,9 @@ closed (>=2 raw gate members): 12  PASS node-exact: 12  PASS verdict-only: 0  FA
 1152921504877383680:16 rows=[2022, 54504] (1 raw member)
 1152921504875810816:16 rows=[2025, 44392] (1 raw member)
 1152921504875548672:16 rows=[2026, 30015] (1 raw member)
+1152921504908840960:16 rows=[2035, 40447] (1 raw member)
+1152930300968308736:16 rows=[2036, 54408] (1 raw member)
+1152925902921797632:16 rows=[2037, 36032] (1 raw member)
 1152921504675004416:66560 rows=[2047, 2086] (1 raw member)
 1152921504673955840:66592 rows=[2067, 31481] (1 raw member)
 1153062242162311168:66560 rows=[2068, 48476] (1 raw member)
@@ -307,7 +314,7 @@ closed (>=2 raw gate members): 12  PASS node-exact: 12  PASS verdict-only: 0  FA
 1152921504673955840:16843776 rows=[2109, 52556] (1 raw member)
 1152921504673955840:33620992 rows=[2110, 40586] (1 raw member)
 
---- pending groups (0 raw members): 3328 ---
+--- pending groups (0 raw members): 3323 ---
 (list omitted from the report; fully derivable from the pinned
  worklist duplicate-key map plus the published measured-set
  inputs - see README)
