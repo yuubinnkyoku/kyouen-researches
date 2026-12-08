@@ -5,20 +5,20 @@ environment reset (a bash call hit its 60s timeout and the
 environment was abandoned), killing all three owned lane drivers
 mid-flight. Evidence: simultaneous last-write timestamps in the
 three lane output dirs (25835 r1016.third.A.15000000 at
-17:18:10; 16008 r1662.15000000.pp2.out at 17:38:31 - correction:
-17:18:31; 34912 r1382.third.A.15000000 at 17:18:38) and no lane
-processes alive at 17:37Z.
+17:18:10; 16008 r1662.15000000.pp2.out at 17:18:31; 34912
+r1382.third.A.15000000 at 17:18:38) and no lane processes alive
+at 17:37Z.
 
 State at death (all consistent with the resume-safe design; no
 marker/transcript disagreement):
 
 - 25835: r1016 gate done (WIN @30M, 25,074,499); third A side
-@15M completed with `runlimit:cap` (15,000,001 nodes, INDET),
-B side and the 30M escalation pending.
+  @15M completed with `runlimit:cap` (15,000,001 nodes, INDET),
+  B side and the 30M escalation pending.
 - 16008: r1662 gate pp1/pp2 @15M completed, pp3/pp4 and the
-4/4 verdict pending; no r1662.done marker.
+  4/4 verdict pending; no r1662.done marker.
 - 34912: r1382 gate done (WIN @15M, 8,472,983); third A side
-@15M completed clean WIN (10,075,747 nodes), B side pending.
+  @15M completed clean WIN (10,075,747 nodes), B side pending.
 
 Relaunch: 17:38:28-17:38:56Z by the same owner session (lanes
 claimed at 62bed4cb), `setsid nohup nice -n 19 bash
