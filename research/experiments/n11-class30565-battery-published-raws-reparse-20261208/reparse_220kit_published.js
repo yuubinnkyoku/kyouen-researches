@@ -92,8 +92,9 @@ function main() {
     if (m) pins[m[2]] = m[1];
   }
   let v1 = 0;
-  for (const p of FETCH_LIST) { if (sha256hex(F[p]) === pins[p]) v1++; else FAIL.push(`V1 ${p} sha mismatch`); }
-  R.push(`V1 sha256 pins: ${v1}/${FETCH_LIST.length} exact`);
+  // MANIFEST-sha256 is fetched but not self-pinned; the pin check covers the rest
+  for (const p of FETCH_LIST) { if (p === "MANIFEST-sha256") continue; if (sha256hex(F[p]) === pins[p]) v1++; else FAIL.push(`V1 ${p} sha mismatch`); }
+  R.push(`V1 sha256 pins: ${v1}/${FETCH_LIST.length - 1} exact`);
 
   const gate = F["output/raw-gate-passes.txt.part1of2"].trim().split("\n")
     .concat(F["output/raw-gate-passes.txt.part2of2"].trim().split("\n"));
