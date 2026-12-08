@@ -1,0 +1,24 @@
+{
+ "verifier": "verify_capk_belowk_band.py",
+ "round": 33,
+ "date": "2026-12-08",
+ "v1_cells": 10800,
+ "v1_spot": 93150,
+ "v2_cells": 1274,
+ "v3_cells": 10800,
+ "v4_cells": 10800,
+ "failures": [],
+ "status": "PASS",
+ "forms": {
+  "W": "H(C) - A - B0 + Ov",
+  "H": "floor((C^2+6C+12)/12)",
+  "A": "max(0,2*delta-ceil(C/2)) * max(0,2*delta-floor(C/2))",
+  "B0": "sum_{s=0}^{C-K'} (floor((K'+s)/3) - floor((2K'+2s-C+2)/3) + 1)",
+  "Ov": "sum_{p=ceil((2K'-C)/3)}^{4*delta-2-C} (floor((C-3p)/2) - max(K'-3p, C-2*delta+1-p) + 1)",
+  "positivity": {
+   "A": "C <= 4*delta-2",
+   "B0": "C-K' >= 1 or (C-K' == 0 and K' % 3 == 0)",
+   "Ov": "C <= 4*delta-2*b-5 (in-band forces delta >= 2*b+6)"
+  }
+ }
+}

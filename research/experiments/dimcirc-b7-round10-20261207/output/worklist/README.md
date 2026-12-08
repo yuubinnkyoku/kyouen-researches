@@ -1955,3 +1955,47 @@ pre-registration の非目標で本レーン所有と明記済み。
   master-identities.md・§8-9 事故記録付き)・compile_r31.py (scripts/・
   round30+31 集計器: e18_37_/g18_37_/g14_33_ tag 対応・log と .done の
   found-JSON 両方を読む・m18_best サマリ付き)・本 README round32 セクション。
+
+## round33 (2026-12-08 16:5xZ): cap−k 計数 b < k 帯の閉形式 (K1885・proved・K1884 の残件を解決・全グリッド閉形式評価の完結) + (2,7,18) addable scan 陰性
+
+- **K1885 (b < k 帯閉形式・proved・K1884 の残件)**: K1884 が
+  sharpness 479 反例で「崩壊しない」とした b < k 帯の W を
+  分割恒等式 **W = H(C) − A − B0 + Ov** で閉形式化
+  （C = e−1・δ = k−b・D = C−2δ・K′ = 2k+2・帯内 C = m+3δ−1 ≥ 3δ+1
+  が全場合分けを消す鍵）。
+  - **A（D-cap 違反・積公式）**: max(0, 2δ−⌈C/2⌉)·max(0, 2δ−⌊C/2⌋)。
+    **A > 0 ⟺ C ≤ 4δ−2**（u = p+w 等差級数・帯内で D+1 > C/3 が保証）。
+  - **B0（K-line 違反・floor-sum）**: C < K′ なら 0・そうでなければ
+    Σ_{s=0}^{r}(⌊(K′+s)/3⌋ − ⌊(2K′+2s−C+2)/3⌋ + 1)（r = C−K′・
+    s = 3p+w−K′ slack で各区間非空・**B0 > 0 ⟺ r ≥ 1 or (r=0 ∧ 3|K′)**・
+    ψ/σ(α)=α+1 恒等式で周期 3 準多項式に展開可能）。
+  - **Ov（コーナー A∩B0・スリバー）**: **Ov > 0 ⟺ C ≤ 4δ−2b−5**
+    （必要十分・場合分け不要の p-区間解析: K-line 側 p ≥ ⌈(2K′−C)/3⌉・
+    D-cap 側 p ≤ 4δ−2−C・区間非空と w 実行可能性が同値）。帯内では
+    δ ≥ 2b+6 が自動従属（C ≥ 3δ+1 との合わせ技・round32 メモの必要条件
+    が実は帯内同値）。非零時は明示 sum（項数 ≤ δ−2b−5・スリバー幅
+    δ−2b−5 セル・例 (1,2,9) で Ov=1）。
+  - **帰結**: (b,m,k) グリッド全セルが閉形式で O(1) 評価可能に
+    （b < k 帯内 N = A(k,f) − H(C) + A + B0 − Ov・他域は K1877/K1884）。
+    **cap−k プロファイル計数理論は代数的に完結**。sharpness 479 反例は
+    Ov スリバー内のセルだと解剖された（W=H 崩壊の失敗 = コーナー二重
+    計上は帯の深部のみの現象）。
+- **検証 (verify_capk_belowk_band.py・overall PASS)**: V1 閉形式 W vs
+  出版済み W_count（別導出）帯内 b<k 全セル b≤20・k≤30（10800 セル）+
+  k≤60 スポット（93150 セル）0 不一致・V2 master identity vs brute (i)–(iv)
+  k≤14（1274 セル）0 不一致・V3 Ov 閉形式 vs 二重ループ（10800 セル）
+  0 不一致・V4 正値性閾値 A/B0/Ov 全セル同値。
+- **(2,7,18) addable scan 陰性（log のみ）**: K1876 の 36点 witness
+  2本（s121212/s31337）を B(2,7,18) に id 保存埋め込み・scan_addable.js
+  完全 k=1 検査で**両 witness とも極大 (addable=0)**。較正: cat_2_7_17
+  再生成が出版値 232,907 quads と完全一致。帰結: 37点 witness は既知
+  witness の 1点拡張では得られない・K_circ(2,7,18) ∈ {36,37} のまま
+  （SA laneEC は並走 round32 セッション所有のため不触）。
+- **エピステミック状態**: K1885 は K1874/K1877/K1884 前提の純代数系・
+  必要条件空間のみ。11×11 空盤・19 roots は全時点 UNKNOWN・verdict
+  不消費。check.py/build.py 未実行 (sandbox に repo checkout なし・
+  慣例開示)。K1883 は h34 レーン用に引き続き空き。
+- **成果物**: K1885 (items/)・verify_capk_belowk_band.py (scripts/)・
+  verify_capk_belowk_band.json (output/worklist/)・round33 log
+  (2026-12-08-dimcirc-round33-capk-belowk-band-closed-form.md・§2 に
+  (2,7,18) addable scan 陰性を記録)・本 README round33 セクション。
