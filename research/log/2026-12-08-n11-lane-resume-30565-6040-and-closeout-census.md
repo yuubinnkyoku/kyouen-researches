@@ -199,3 +199,42 @@ Standard 11x11 remains UNKNOWN; verdicts NOT consumed.
   34912 driver alive (r1348 gate WIN(1) @10,087,660 before the
   reset; third pair re-running). 11x11 UNKNOWN; verdicts NOT
   consumed.
+
+## 9. 6040 closeout + 223rd host kit (LANE6040_DONE 04:37:58Z)
+
+- The 6040 lane completed its full segment r1726-r1780 under this
+  session's ownership (final rows r1771-r1780 driven across two
+  generations, including the 04:01:28Z post-reset relaunch).
+  55/55 rows measured: **33 WIN / 21 LOSS / 1 INDET [r1764]**.
+  r1764 is gate-indef-30m (gate 4/4 node-exact INDET at 30M, third
+  A/B INDET at 30M) - the r2023/r1816 100M-battery class; left for a
+  future battery, verdict NOT consumed. Two-implementation agreement
+  54/54 on the decisive rows; assembler BAD=0; 14 gate-30M
+  escalations; 21 third pairs at the 30M cap, all node-identical;
+  gate node sum 630,041,861 / third 707,993,243; k18cal exact
+  (gate 88,0,15000000,2,2794769; third prefix
+  third,k18cal,5,88,88,2,3206199,1825665). Cross-segment duplicate
+  r1751=r1703 (the only one) is already a closed PASS node-exact
+  group in the aa6fd033 census. 16 driver generations, 483 SKIP
+  lines, one resolved duplicate-driver incident (02:55-03:05Z,
+  recorded 07a80f3b/0decb581).
+- Kit published as the **223rd host**
+  (research/experiments/n11-class6040-segment-1726-1780-battery-
+  two-hundred-twenty-third-host/): 688b60a1 core / c59a091c inputs
+  / 8af87a6e outputs, 71 files, fetch-back 71/71 git blob sha1
+  exact. Ordinal re-checked before push (highest published: this
+  session's 222nd; the parallel 221st triple collision is
+  disclosed; 223rd next free).
+- Class 6040 becomes the 32nd secured class pending the next
+  census machine-confirmation (bookkeeping only; verdicts NOT
+  consumed). r1764 remains the lane's only open measurement
+  question.
+- 34912 lane (this session's, claimed b4915a30): alive and
+  progressing at 04:40Z (r1348-r1355 measured, all WIN(1) so far;
+  ~40 rows remaining; left running for the next session
+  generation, deadline +3h from 04:01Z relaunch).
+- Corroboration: a parallel session independently re-parsed the
+  aa6fd033 census kit - all 5 outputs byte-identical (9c461712).
+- Standard 11x11 empty board: **UNKNOWN**. 19 roots, two-stone root
+  {60,27}, third move {100,108}, S2 and every closure class
+  UNKNOWN. No verdict consumed anywhere in this session.
