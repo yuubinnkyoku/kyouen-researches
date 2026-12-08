@@ -1,0 +1,31 @@
+# 235th host kit independent second-host re-parse (2026-12-08 ~17:3xZ session)
+# kit: research/experiments/n11-indef100m-batteries-r985-r1009-two-hundred-thirty-fifth-host
+# re-parser: the class-25835 lane owner session (r985/r1009 are this lane's rows)
+
+## fetch-back
+files_fetched=34 (33 pinned kit files + MANIFEST-sha256)
+sha256_pin_verify=33/33 byte-exact (0 MISMATCH, 0 MISSING; pure-TS sha256, empty/abc self-test PASS)
+input/k18.input.csv = fleet k18 pin 40a6aa78aa4eb7696b06347057d89e6baea2181a60cc0391759234b88ffb2629 MATCH
+note: the GitHub dir listing API omitted output/r985.third.done; direct fetch confirms it exists, is pinned, and verifies (listing artifact, not a repo defect)
+
+## independent re-derivation from the kit raw transcripts
+r985 gate 4/4: replay,0,5,91,0,100000000,1,33210132 (pp1-pp4 node-exact, wall_s 343/319/397/412) -> result=1 @33,210,132 @100M PASS
+r985 third A/B: third,r985x100m,5,91,91,1,39762602,20271822,<666.70/658.01>,1152921504606983168,8,clean -> pair node-identical, result=1 @39,762,602 @100M clean PASS
+r985.done '91,0,100000000,1,33210132' consistent PASS; r985.third.done '1 39762602 100000000 pair-identical' consistent PASS
+r1009 gate 4/4: replay,0,5,92,0,100000000,1,31555497 (pp1-pp4 node-exact) -> result=1 @31,555,497 @100M PASS (first 100M resolution)
+r1009 third A/B: third,r1009x100m,5,92,92,1,37256800,19307762,<690.43/680.60>,1161928703861723136,8,clean -> pair node-identical, result=1 @37,256,800 @100M clean PASS
+r1009.done '92,0,100000000,1,31555497' consistent PASS; r1009.third.done '1 37256800 100000000 pair-identical' consistent PASS
+k18cal (both batteries): gate[88,0,15000000,2,2794769] node-exact both passes; third clean; gate.ok 'ok' PASS
+battery100m-r985.log: START 15:48:44 (pid 1289, dead host) -> resume START 15:52:10 (pid 196) -> gate 16:17:00 -> third 16:39:08 ALL_COMPLETE (honest dead-host recovery record) PASS
+battery100m-r1009.log: same resume pattern (15:48:45 pid 1288 -> 15:52:10 pid 195) PASS
+
+## cross-check vs knowledge-mount class-25835 lane records (this session's own lane, not the kit README)
+r985.done (lane, 30M): '0 30000000 30000000 indef' + r985.third.done '0 30000001 30000000 indef' -> gate-indef-30m premise confirmed PASS
+r1009.done (lane, 30M): '0 30000000 30000000 indef' + r1009.third.done '0 30000001 30000000 indef' -> gate-indef-30m premise confirmed PASS
+lane log START r985 01:17:26 key=1152921504606983168:8 legal=91 -> matches kit input/r985.input.csv PASS
+lane log START r1009 14:31:13 key=1161928703861723136:8 legal=92 -> matches kit input/r1009.input.csv PASS
+lane log 12-07 EXPLORATORY r985 100M: gate [91,0,100000000,1,33210132] + thirdx [1,39762602] -> kit reproduces BOTH node-exactly PASS
+two-impl agreement: gate result 1 == third result 1 on both rows PASS
+bc65310c r985 BAD flag -> resolved as no-conflict (kit node-exactly reproduces the exploratory run the flag questioned) PASS
+
+REPARSE_BAD=0
