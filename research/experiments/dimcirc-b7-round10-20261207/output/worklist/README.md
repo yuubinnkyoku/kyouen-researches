@@ -1622,3 +1622,20 @@ pre-registration の非目標で本レーン所有と明記済み。
   完全一致。r30 の (2,7,17) T=36 には gen (8,6,0,0)・full-cover (9,4,1,0) を予測。
 - 帰結: 全 cap セルの witness 探索「cold (gen) + full-cover warm」2 プロファイル
   被覆の全称正当化・full-cover witness の構造制約・K1755 分岐構造の説明。
+
+
+## round28 addendum 2 (2026-12-08 15:0xZ): cap−1 プロファイル完全分類定理 (K1870・proved)
+
+- K1869 と同じ手法を中間ターゲット T = cap−1 = 3b+m−3 に適用:
+  feasible プロファイルは一般域 b+3 ≤ m ≤ 3b−3 で**ちょうど 5 つ**
+  P1 (m−b−3, 3b−m+3, 0, 0)・P2 (m−b−2, 3b−m+1, 1, 0)・
+  P3 (m−b−1, 3b−m−1, 2, 0)・P4 (m−b−1, 3b−m, 0, 1)・
+  P5 (m−b, 3b−m−3, 3, 0)（Sum2 使用 U−3/U−2/U−1/U−1/U・full-cover は
+  1 点行 3 つの P5）。端点は n3 < 0 / n2 < 0 で脱落（個数 4/4/3/2/1/0）。
+- 独立検証: verify_capm1_profile_thm.py・192 セル mismatches=0 PASS。
+  (2,8,13) T=34・(2,8,12) T=33 [profile_scan_r28.json]・b=7 m=14..17
+  中間 [round27] と完全一致。
+- 帰結: 中間セルの witness 探索は P1..P4 cold + P5 warm で必要条件
+  プロファイル空間を被覆。cap (full-cover は 1 点行 1 つ) と cap−1
+  (1 点行 3 つ) の対比から Sum2 全使い切り witness の行構造が T で
+  決まる。開放問題: cap−k のプロファイル数の一般公式 (2, 5, 9, ...)。
