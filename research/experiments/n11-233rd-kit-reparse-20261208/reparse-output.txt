@@ -1,1 +1,25 @@
-[object Object]
+# 233rd host kit independent second-host re-parse (2026-12-08 ~17:0xZ session)
+# kit: research/experiments/n11-third60m-battery-r3006-two-hundred-thirty-third-host
+
+## fetch-back
+files_fetched=12 (11 kit files + MANIFEST-sha256)
+sha256_pin_verify=11/11 byte-exact (0 MISMATCH, 0 MISSING)
+scripts/third_impl.js sha256 = 08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998 (fleet pin) MATCH
+
+## independent re-derivation from the kit raw transcripts
+third A: third,3006,5,89,89,1,30500189,15850951,412.02,1153484455634010113,67108864,clean,quads=95670,ttOverwrites=26305885,memoPower=22
+third B: third,3006,5,89,89,1,30500189,15850951,407.80,1153484455634010113,67108864,clean,quads=95670,ttOverwrites=26305885,memoPower=22
+A/B pair node-identical on all fields except wall_s -> PASS
+verdict: result=1 (WIN) @30,500,189 nodes @60M cap, status clean -> resolves within budget PASS
+summary file consistent with both raw sides PASS
+.err sidecars benign (UNDICI experimental warning only) PASS
+
+## cross-check vs knowledge-mount primary sources (not the kit README)
+probe worklist r3006: key 1153484455634010113:67108864, legal 89, serving_class 34197 -> matches kit facts PASS
+class-34197 lane r3006.done: '1 25812344 30000000' (gate result=1 @25,812,344 @30M) -> matches README reference PASS
+class-34197 lane r3006.30000000.pp1-4: 4/4 node-exact result=1 @25,812,344 (wall_s excluded) -> PASS
+class-34197 lane r3006.15000000.pp1-4: 4/4 INDET (result=0 nodes=15,000,000) -> escalation trigger confirmed PASS
+class-34197 lane r3006.third.done: '0 30000001 30000000 indef' + third.A.30000000 runlimit:cap @30,000,001 -> the corroborated gap confirmed PASS
+two-implementation agreement: gate result=1 (lane) + third result=1 (battery @60M) -> complete agreement PASS
+
+REPARSE_BAD=0
