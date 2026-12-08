@@ -1655,3 +1655,50 @@ pre-registration の非目標で本レーン所有と明記済み。
 - **番号重複の記録 (要・次回以降の整理)**: r28 (dimcirc) の K1869/K1870 (14:30-14:32Z) と h34 レーンの K1869/K1870 (14:37:48Z・K1869-self-dual-gq-spectrum-transfer-obstruction / K1870-h34-maximal-cap-orbits-and-floor-frames) が同一番号で重複。本 round は K1871..K1873 を使用 (重複なしを検索確認済み)。整理は両レーンの合意が必要なため手付けず・記録のみ。
 - **エピステミック整理**: 決定 (witness+cap)・定理 (代数証明+機械検証) は厳密。SA 陰性はヒューリスティック・非証明 (decide は長期レーン)。11×11 空盤・19 roots は全時点 UNKNOWN・verdict 不消費。check.py/build.py 未実行 (sandbox に repo checkout なし・慣例開示)。
 - **成果物**: K1871・K1872・K1873 (items/)・witness_2_7_15_34cap.json・witness_2_15_7_34_transposed.json・witness_2_{8,9,10}_15_34_embed.json・wcheck_2715_34.json・wcheck_2715_family.json・verify_branch_profile_thm.{py,json}・profile_closedform_r30.{py,json}・family_r30.py・round30 log (2026-12-08-dimcirc-round30-b7-m15-decided-handover-hunt.md)。
+
+
+## round30 addendum (2026-12-08 15:1xZ): cap−k プロファイル計数公式 (K1874・proved・K1870/K1873 開放問題の解決) + K_circ(2,7,14) ≥ 32 (K1875・{32,33} に狭窄)
+
+- **K1874 (cap−k パラメトライゼーション・計数公式・proved)**: K1872/K1873 の
+  (n3,s)/(d,s) 変数を k 一般化。branch 値 T=2b+2m−3−k の feasible プロファイル
+  候補は三角形格子点 {(n3,s): n3,s ≥ 0, n3+s ≤ k} (計数 (k+1)(k+2)/2 =
+  1,3,6,10,…)・線形値 T=3b+m−2−k は多角形 P_k = {(d,s): −k ≤ d ≤ k+1,
+  0 ≤ s ≤ k+1−d, 3d+2s ≥ k+2} (d = n3−(m−b−2))。計数 |P_k| は準多項式
+  2+k(k+5)/2+3q(q−1)/2+(r+1)q (q=⌊k/3⌋, r=k mod 3) = 2,5,9,15,22,30,40,51,…
+  ・第 1 階差 k+2+⌊k/3⌋・漸近 (2/3)k²。**K1870 帰結の開放問題「cap−k プロファイル
+  数の一般公式 (2, 5, 9, …)」と K1873 帰結 4「branch 側の成長様式 (1, 3, …)」を
+  解決**。一般域達成条件 b ≥ 2k (branch) / b ≥ 2k+1 (線形)・m=b+2 接合の全称版
+  (線形 cap−k ≡ branch cap−(k+1)・T=4b−k)。機械検証: verify_capk_profile_thm.py・
+  集合一致 5755 セル (k=0..6 × b=1..15 × m=2..3b+8 両領域+接合) mismatches=0・
+  計数達成 k=0..12・3 公式一致 k=0..200・M(k+6)=M(k)+4 周期 6 帰納 k=1..200・
+  **verdict=PASS** (verify_capk_profile_thm.json)。(2,8,13) T=33 の観測 9
+  [profile_scan_r28.json] は k=2 値と一致。
+- **K1875 (K_circ(2,7,14) ≥ 32・proved・{32,33} に狭窄)**: laneB 中間 c14_32
+  (T=32) で 2 seed が 32点 witness (s12345 iter 879,665・s777 iter 717,227・
+  独立 2 点集合)。三重検査 PASS × 2 (catalog-free Fraction C(32,4)=35,960 組
+  0 違反・カタログ交差 contained=0 (cat_2_7_14.json 137,803 quads)・構造 PASS
+  (行サイズ ≤ 3・Sum2 distinct ≤ 25))。cap 33 [K1755 線形領域] と合わせ
+  **32 ≤ K_circ(2,7,14) ≤ 33 が厳密に確定**。T=33 SA 全陰性 (cold 6 + warm 8・
+  heuristic) と合わせ予想 K=32 (deficit 帯 m=9..14・決定は T=33 decide 長期レーン)。
+- **K1874 の実証 (K1875 帰結 5)**: 2 witness の行プロファイルは K1874 線形
+  cap−1 分類 P_1 (5 点) のうち 2 点を正確に実現 — s12345 → (4,10,0,0) =
+  P_1 点 (d,s)=(−1,3) (Sum2 22 = U−3)・s777 → (6,6,2,0) = P_1 点 (1,1)
+  (Sum2 24 = U−1)。feasible 分類が達成可能プロファイルを予測することを 2 点で実証。
+- **family (厳密・全 catalog-free 検査 safe)**: 転置 [K1858] で
+  **(2,14,7) ≥ 32**・cross-b 埋め込み [K1857] で
+  **(2,8,14)/(2,9,14)/(2,10,14) ≥ 32** (witness_2_14_7_32_transposed.json・
+  witness_2_{8,9,10}_14_32_embed.json・wcheck_2714_family.json)。
+- **moot skip**: 下界 32 確定により残り c14_32 3 seed + w14_32 4 run を
+  .done marker で skip (MOOT_SKIPPED)。**b=7 行 (m=2..17) は全セルで
+  [下界, cap] 幅 ≤ 1 になった**。
+- **lane 状態 (heuristic・非証明)**: (2,7,17) T=36 cold 6 + warm 5 run 陰性
+  (best 1..3)・w33_s777/w44×2 実行中。(2,7,14) T=33 は cold 6 + warm 8 全陰性。
+  laneC (4M 延長: m=17 T=36 cold・m=14 T=33 warm) は登録済み・レーン枠解放後に launch。
+- **エピステミック状態**: K1874 は代数証明 + 機械検証 (proved)。K1875 の下界・上界は
+  厳密 (witness + cap)。「(2,7,14)=32」は予想 (SA 陰性はヒューリスティック・非証明)。
+  11×11 空盤・19 roots は全時点 UNKNOWN・verdict 不消費。check.py/build.py 未実行
+  (sandbox に repo checkout なし・慣例開示)。
+- **成果物**: K1874・K1875 (items/)・verify_capk_profile_thm.{py,json}・
+  witness_2_7_14_32lb_s{12345,777}.json・witness_2_14_7_32_transposed.json・
+  witness_2_{8,9,10}_14_32_embed.json・wcheck_2714_32.json・wcheck_2714_family.json・
+  round30 log 更新版 (2026-12-08-dimcirc-round30-b7-m15-decided-handover-hunt.md)。
