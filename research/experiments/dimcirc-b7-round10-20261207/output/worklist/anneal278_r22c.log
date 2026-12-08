@@ -1,0 +1,146 @@
+=== anneal (2,7,8) T=26 batch3 START 11:34:40 ===
+[seed 278201 warm278_A] TypeError: Cannot read properties of null (reading '0') at removeRow (anneal_2bm_any.js:104) - empty-row warm state crash (13 rows used, 1 empty)
+cfg A seed 278201 done 11:34:40 [CRASH - tool bug, see round22b log]
+[cfg B seed 278202]
+prog it=400000 viol=15 best=10 acc=64470/124418 t=2s
+prog it=1000000 viol=19 best=7 acc=155652/311283 t=6s
+prog it=1200000 viol=13 best=7 acc=184334/373737 t=7s
+prog it=2600000 viol=15 best=5 acc=365912/810024 t=17s
+prog it=3400000 viol=14 best=5 acc=455376/1059906 t=22s
+prog it=3600000 viol=17 best=5 acc=476597/1122795 t=24s
+prog it=4600000 viol=10 best=5 acc=575002/1435422 t=31s
+prog it=5400000 viol=14 best=5 acc=647365/1685385 t=36s
+prog it=6400000 viol=8 best=4 acc=728895/2000089 t=43s
+prog it=7600000 viol=5 best=4 acc=822284/2376104 t=52s
+FLUSH REFUSED: not safeFull (violated=3)
+prog it=8200000 viol=6 best=3 acc=870066/2563768 t=56s
+prog it=8600000 viol=6 best=3 acc=900566/2689862 t=59s
+prog it=8800000 viol=7 best=3 acc=913217/2754065 t=60s
+prog it=10400000 viol=5 best=3 acc=1040038/3249186 t=71s
+prog it=10600000 viol=5 best=3 acc=1056844/3309907 t=73s
+prog it=11400000 viol=5 best=3 acc=1124839/3554289 t=78s
+prog it=13200000 viol=5 best=3 acc=1276538/4102876 t=90s
+prog it=13400000 viol=5 best=3 acc=1293395/4163796 t=91s
+prog it=13600000 viol=5 best=3 acc=1310211/4224799 t=93s
+prog it=14600000 viol=5 best=3 acc=1394241/4529242 t=99s
+prog it=15200000 viol=5 best=3 acc=1444814/4712036 t=103s
+prog it=15400000 viol=5 best=3 acc=1461595/4772800 t=105s
+prog it=16400000 viol=5 best=3 acc=1546321/5078400 t=111s
+prog it=17600000 viol=5 best=3 acc=1647501/5443813 t=119s
+prog it=17800000 viol=5 best=3 acc=1664300/5504713 t=120s
+prog it=19000000 viol=5 best=3 acc=1765062/5869716 t=128s
+prog it=19600000 viol=5 best=3 acc=1815617/6052646 t=132s
+{"found":false,"iters":20000000,"seed":278202,"best":3,"wall_ms":135125}
+FLUSH REFUSED: not safeFull (violated=5)
+cfg B seed 278202 done 11:36:55
+[cfg C seed 278203]
+prog it=200000 viol=25 best=7 acc=32750/62305 t=1s
+prog it=400000 viol=17 best=7 acc=64689/124626 t=2s
+prog it=1400000 viol=22 best=7 acc=212675/436831 t=8s
+prog it=3800000 viol=6 best=5 acc=497131/1186033 t=24s
+prog it=4200000 viol=12 best=5 acc=536582/1310949 t=27s
+prog it=4800000 viol=13 best=5 acc=595093/1497954 t=31s
+prog it=5000000 viol=10 best=5 acc=613582/1560423 t=33s
+prog it=5200000 viol=10 best=4 acc=632124/1623117 t=34s
+prog it=5600000 viol=8 best=4 acc=667410/1747577 t=37s
+FLUSH REFUSED: not safeFull (violated=3)
+prog it=6400000 viol=5 best=3 acc=730666/2001254 t=43s
+prog it=6600000 viol=14 best=3 acc=745426/2064768 t=44s
+prog it=6800000 viol=6 best=3 acc=757639/2130099 t=46s
+prog it=7600000 viol=3 best=3 acc=819197/2364878 t=51s
+prog it=8400000 viol=4 best=3 acc=881739/2587079 t=57s
+prog it=8800000 viol=6 best=3 acc=915467/2709204 t=60s
+prog it=9000000 viol=4 best=3 acc=932317/2770315 t=61s
+prog it=9600000 viol=5 best=3 acc=980579/2954743 t=65s
+prog it=10200000 viol=4 best=3 acc=1027346/3140162 t=69s
+prog it=10800000 viol=4 best=3 acc=1077807/3324062 t=73s
+prog it=11000000 viol=4 best=3 acc=1094324/3385113 t=74s
+prog it=14600000 viol=4 best=3 acc=1394342/4487506 t=99s
+prog it=15200000 viol=4 best=3 acc=1444740/4671161 t=103s
+prog it=16000000 viol=4 best=3 acc=1511264/4915835 t=108s
+prog it=16800000 viol=4 best=3 acc=1578088/5161185 t=114s
+prog it=17400000 viol=4 best=3 acc=1627944/5344740 t=118s
+prog it=18000000 viol=4 best=3 acc=1677707/5528065 t=122s
+prog it=18200000 viol=4 best=3 acc=1694279/5588947 t=123s
+prog it=18800000 viol=4 best=3 acc=1744288/5772660 t=127s
+prog it=19000000 viol=4 best=3 acc=1760999/5833594 t=128s
+{"found":false,"iters":20000000,"seed":278203,"best":3,"wall_ms":135623}
+FLUSH REFUSED: not safeFull (violated=4)
+cfg C seed 278203 done 11:39:18
+[seed 278204 warm278_A] TypeError: Cannot read properties of null (reading '0') at anneal_2bm_any.js:335 (move F path) - same empty-row crash
+cfg A seed 278204 done 11:39:18 [CRASH - tool bug]
+[cfg B seed 278205]
+prog it=2600000 viol=20 best=6 acc=367429/811025 t=17s
+prog it=3600000 viol=12 best=5 acc=478088/1123775 t=24s
+prog it=4000000 viol=13 best=4 acc=518838/1248349 t=27s
+prog it=4200000 viol=9 best=4 acc=539043/1310499 t=28s
+prog it=4800000 viol=13 best=4 acc=596856/1498051 t=33s
+FLUSH REFUSED: not safeFull (violated=3)
+prog it=5800000 viol=8 best=3 acc=688039/1809591 t=39s
+prog it=6400000 viol=4 best=3 acc=733772/1998633 t=44s
+prog it=6800000 viol=4 best=3 acc=764921/2123133 t=47s
+prog it=7200000 viol=4 best=3 acc=791819/2249575 t=49s
+prog it=7800000 viol=4 best=3 acc=840394/2435931 t=53s
+prog it=9200000 viol=4 best=3 acc=955857/2868302 t=63s
+prog it=9400000 viol=4 best=3 acc=972238/2930102 t=64s
+prog it=10800000 viol=4 best=3 acc=1086878/3361102 t=74s
+prog it=11200000 viol=4 best=3 acc=1119773/3484476 t=76s
+prog it=11600000 viol=4 best=3 acc=1152604/3607227 t=79s
+prog it=11800000 viol=4 best=3 acc=1168949/3668656 t=80s
+prog it=12000000 viol=4 best=3 acc=1185233/3730505 t=82s
+prog it=12600000 viol=4 best=3 acc=1234461/3915608 t=86s
+prog it=12800000 viol=4 best=3 acc=1250881/3972023 t=87s
+prog it=14000000 viol=4 best=3 acc=1348976/4345188 t=96s
+prog it=15200000 viol=4 best=3 acc=1446831/4713905 t=104s
+prog it=15400000 viol=4 best=3 acc=1463164/4775528 t=105s
+prog it=18800000 viol=4 best=3 acc=1741785/5822611 t=128s
+prog it=19400000 viol=4 best=3 acc=1790460/6006762 t=132s
+prog it=19800000 viol=4 best=3 acc=1822981/6129752 t=135s
+{"found":false,"iters":20000000,"seed":278205,"best":3,"wall_ms":136691}
+FLUSH REFUSED: not safeFull (violated=4)
+cfg B seed 278205 done 11:41:35
+[cfg C seed 278206]
+prog it=200000 viol=26 best=10 acc=32788/62451 t=1s
+prog it=1200000 viol=15 best=7 acc=184367/374874 t=8s
+prog it=1400000 viol=26 best=7 acc=212603/437611 t=9s
+prog it=1600000 viol=27 best=7 acc=239508/500396 t=10s
+prog it=2400000 viol=11 best=6 acc=342748/749928 t=15s
+prog it=2800000 viol=13 best=6 acc=390885/874851 t=18s
+prog it=3200000 viol=15 best=6 acc=435864/1000203 t=21s
+prog it=3400000 viol=14 best=6 acc=457747/1062644 t=22s
+prog it=3600000 viol=13 best=6 acc=479225/1124809 t=24s
+prog it=4200000 viol=14 best=5 acc=539600/1312209 t=28s
+prog it=4400000 viol=8 best=4 acc=558346/1374850 t=29s
+FLUSH REFUSED: not safeFull (violated=3)
+prog it=5200000 viol=10 best=3 acc=630696/1625248 t=35s
+FLUSH REFUSED: not safeFull (violated=2)
+prog it=5400000 viol=4 best=2 acc=647687/1687250 t=36s
+prog it=6200000 viol=11 best=2 acc=713762/1937203 t=42s
+prog it=6800000 viol=6 best=2 acc=762265/2124255 t=46s
+prog it=7400000 viol=3 best=2 acc=810460/2311595 t=50s
+prog it=8400000 viol=4 best=2 acc=868489/2644065 t=58s
+prog it=8600000 viol=4 best=2 acc=874168/2717013 t=60s
+prog it=9000000 viol=5 best=2 acc=891532/2855748 t=63s
+prog it=9600000 viol=4 best=2 acc=907071/3075691 t=69s
+prog it=9800000 viol=4 best=2 acc=912254/3149081 t=71s
+prog it=10800000 viol=4 best=2 acc=938171/3517027 t=80s
+prog it=12000000 viol=4 best=2 acc=968650/3959562 t=90s
+prog it=12600000 viol=4 best=2 acc=984035/4180413 t=96s
+prog it=12800000 viol=4 best=2 acc=989051/4253929 t=97s
+prog it=13000000 viol=4 best=2 acc=994114/4327555 t=99s
+prog it=14000000 viol=4 best=2 acc=1019651/4695556 t=108s
+prog it=14200000 viol=4 best=2 acc=1024834/4769376 t=110s
+prog it=15200000 viol=4 best=2 acc=1050406/5136940 t=119s
+prog it=16200000 viol=4 best=2 acc=1076088/5505156 t=128s
+prog it=17600000 viol=4 best=2 acc=1111611/6020373 t=141s
+prog it=18000000 viol=4 best=2 acc=1121667/6167320 t=144s
+prog it=18600000 viol=4 best=2 acc=1136731/6387934 t=150s
+prog it=18800000 viol=4 best=2 acc=1141863/6461706 t=151s
+prog it=19000000 viol=4 best=2 acc=1147001/6535480 t=153s
+prog it=19400000 viol=4 best=2 acc=1157117/6682712 t=157s
+prog it=19800000 viol=4 best=2 acc=1167212/6830295 t=160s
+{"found":false,"iters":20000000,"seed":278206,"best":2,"wall_ms":162619}
+FLUSH REFUSED: not safeFull (violated=4)
+cfg C seed 278206 done 11:44:19
+=== batch3 END 11:44:19 ===
+(summary: 7 completed SA runs, ~74M iterations total, best violated 2-4 plateau, no witness; 2 crashes on empty-row warm state = anneal_2bm_any.js bug)
