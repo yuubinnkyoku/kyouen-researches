@@ -495,3 +495,14 @@ T=28 で witness が見つかれば K=28 (予算等号) で予測は即否定。
    → items/K1850-sumpack-universal-parametric.md
    （sumpack_r3param.js・sumpack_r3param_verify.py・sumpack_universal3.js・
    univ3_sweep_*.json・univ3_spots.txt）。
+
+## round18 追記2 (2026-12-08 09:30Z・K1851: 小箱 m=b+2 セル 3 決定・例外帯の下端は b=5)
+
+1. **K1851 (3 セル決定・proved)**: K_circ(2,2,4) = 8・K_circ(2,3,5) = 12・
+   K_circ(2,4,6) = 16（いずれも予算 4b 等号・witness 独立検証 safe・
+   (2,4,6) は T=16 decide 完走 15/15 代表元 26 解）。**m=b+2 例外帯の
+   予算−1 は b ≤ 4 に拡張しない**（下端は b=5・K1757 (2,5,7)=19）。
+   「m=b+2 一律予算−1」型の帯定理は偽。(2,6,8) ∈ [22,24] は未決定
+   （greedy 100k で 23 未発見・T=24 decide が次の一手）。
+   → items/K1851-small-boxes-budget-equality.md
+   （witness 3・wcheck 3・greedy 4・decide 解リスト 3・log 追記2）。
