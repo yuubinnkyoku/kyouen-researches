@@ -180,3 +180,49 @@ T=34 SA は計 6 run すべて viol=1 障壁・不発
   一旦消失したが JSONL resume で完走（durable 書き込みの効果を
   初めて実証）。K 番号は K1909=r35f・K1910=r35f・K1911=s11 が
   21:37Z までに取得済みで、本項目は K1912 に採番。
+
+## §14 K1909 新 witness まわりの T=34 SA — 34点 witness 発見（K1913）
+
+§13 (b) を実施。r35f の log を確認し (2,8,13) T=34 の新 witness
+warm SA は未実施であることを確認（r35f は (2,8,12) T=34 を
+実行中・(2,8,13) 側は warm 候補の取得のみ）。
+
+- warm 構成: K1909 新 witness の B(2,8,13) 埋め込み
+  （witness_2_8_13_33new.json を main から回復・viol=0 再確認）
+  + 199（K1909 k=1 列挙の最小 viol=1・本セッションで viol=1 を
+  再確認）→ warm34_2813_newsa.json。
+- run g: seed 613371・12M iters → **FOUND at iter 5,708,873**
+  （wall 447s）。
+- run h: 同一 warm・seed 90210・12M → found=false・best=1
+  （wall 559s）。
+
+**三重検査**: (a) catalog 169,948 quads viol=0・(b) witness_check.py
+catalog-free C(34,4)=46,376 組 forbidden 0・(c) maxRow=3・Sum2 22/23
+clean。**K_circ(2,8,13) ≥ 34 決定・セル {33..35} → {34..35}**。
+m 単調性 [K1906] で **(2,8,14) ≥ 34**・セル {33..36} → {34..36}。
+witness は W33/W/W' の各 28 点を欠き（共通 5/4/4）、K1908/K1912
+の misses ≥3 と事後整合（dist_check_2813_34sa.json・witness は
+両 item 出版後に発見・非循環）。warm base から 27 点移動。
+
+教訓（K1909 と同型の再実証）: W33 系 6 run 陰性の後、別 witness
+の viol=1 拡張 warm から 1 run で発見。**SA 陰性の重ね合わせは
+非存在の証拠にならない**。T=34 は W33 近傍では硬かったが
+大域には存在した。→ K1913 として出版。
+
+## §15 (2,8,12) T=34 decide 実測（長期レーン確定）
+
+§13 (c) を実施。v5 SYM_REDUCE で kept=3,704・代表元 1,856。
+arrangement 1 が 280 秒（SA 2 run と CPU 競合）でも完了せず
+→ **T29_2710・T35_2813 と同型の長期レーン行き**。完走すれば
+0 解なら (2,8,12) ≤ 33（K1909 の ≥33 と合わせ =33・セル
+{33..34} の上側確定）・解あれば =34。
+
+### 本 round 最終の b=8 列現況
+
+- m=12 {33..34} [K1909]・m=13 **{34..35}** [K1913]・
+  m=14 **{34..36}** [K1913 + K1906 cap]。
+- 次の候補: (a) T=35 (2,8,13) decide（長期レーン・代表元 5,600・
+  完走で K=34/35 即決定）。(b) 新 34点 witness のまわりの
+  k=1/k=2 拡張完全列挙（35 の候補を絞る・K1909 と同型の
+  キャンペーン）。(c) misses-2 dump・新 witness 近傍の
+  viol=1 候補からの SA warm（seed 分散）。
