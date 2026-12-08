@@ -974,3 +974,27 @@ T=28 で witness が見つかれば K=28 (予算等号) で予測は即否定。
    K1856 追記・log round24b 追記。エピステミック状態: 下界更新は
    witness による厳密主張。陰性は非存在証明にならない。
    標準 11×11 空盤・19 roots は全時点 UNKNOWN・verdict 不消費。
+
+
+## round25 pre-registration (2026-12-08T11:49Z・BEFORE launch: b=8 列 m=8..12 cap-cell witness hunt owned by this session (r25))
+
+- **対象**: b=8 列（初着手）。B(2,8,m) m=8..12 の cap セル witness hunt。
+  cap [K1755] = min(m+22, 48): m=8: 30・m=9: 31・m=10: 32・m=11: 33・m=12: 34。
+  既知下界（cross-b 埋め込み: B(2,7,m) ⊂ B(2,8,m)・禁止 quad は 3D 幾何
+  （共円/共線）で箱パラメータ非依存のため点集合の safe 性は保存される）:
+  m=9 ≥ 27・m=10 ≥ 28・m=11 ≥ 29・m=12 ≥ 30（m=8 は (2,6,8)=23 埋め込み
+  ≥ 23 から開始・(2,7,8) witness は本登録時点で未確認）。
+- **事前予測 (登録・全 run 実行前)**:
+  - 一次予測: **(2,8,11) = 33・(2,8,12) = 34**（予算等号・修正予想
+    「m ≥ b+3 予算等号」は b=8 で生存・b=7 型の拡張 deficit は b=7 固有）。
+    **(2,8,10) = 31**（m=b+2 の deficit −1 は b=5,6,7 に続き継続）。
+    (2,8,9) ∈ {30, 31}・(2,8,8) ∈ {27,28,29}（m=b の deficit は −2 以上）。
+  - 対抗予測: b=7 型拡張 deficit 帯（予算ターゲット (2,8,11) T=33・
+    (2,8,12) T=34 が広範陰性・中間ターゲットのみ発見）。
+- **手法**: box_catalog.js で cat_2_8_{8..12}.json 生成 →
+  catalog_check.py 独立検証（バックグラウンド）→
+  anneal_2bm_gen.js (T ≥ 32) / anneal_2bm_any.js (T < 32) multi-seed hunt。
+  witness は三重検査（witness_check.py catalog-free Fraction・カタログ交差・
+  構造検査）。
+- **非目標**: (2,6,18..20)（r23）・(2,5,13)（r17-2513）・(2,7,8)（r22 +
+  T26_278 decide）・b=7 m=10..13（r24b）・n11 レーン・N(m) DP。
