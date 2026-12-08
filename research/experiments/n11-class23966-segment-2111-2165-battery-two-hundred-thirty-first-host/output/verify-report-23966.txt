@@ -1,0 +1,8 @@
+rows_total=55 measured=55 pending=0
+win=1 loss=54 indef=0
+win_rows=[2142]
+indef_rows=[]
+pending_rows=[]
+two_impl_measured=55 agree=55
+dupkey cross-check: intra 0; cross vs rows 1..2110 = 4 (r2142 = r2054 [class-22637 lane, in flight at prep, no r2054.done]; r2161 = r2108 [class-23960 lane, staged not started at prep]; r2153 = r961 [class-25835 lane, partially measured 21/53 at snapshot, no r961.done]; r2164 = r77 [no measurement found in any lane output]; all four anchors UNMEASURED at prep 2026-12-07 ~20:0xZ, so all four segment rows are first measurements of their keys and forward anchors; 17 forward duplicates exist at later worklist rows; string-compared, machine-checked at prep by awk and python independent derivations; re-checkable via the awk one-liner in the lane README)
+BAD=0
