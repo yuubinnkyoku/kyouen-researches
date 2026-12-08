@@ -1,0 +1,27 @@
+V0-manifest-pins: PASS 16 ok, 0 bad
+facts: 53 rows 969..1021
+worklist: 63758 rows
+dupkey: intra=0 cross=0 (vs rows 1..968)
+gate: rows=53 15M-resolved=30 30M-resolved=20 indef@30M=3
+third: A-lines rows=53 paired rows=48 two-impl agree=48
+derived in-lane: win=40 loss=10 indef=3
+  indef_rows=[985, 1009, 1019]
+  loss_rows=[983, 987, 988, 990, 997, 998, 1000, 1006, 1011, 1014]
+CSV cross-check: 53 rows, mismatches=0
+verify-report win=(\d+): report=40 derived=40 OK
+verify-report loss=(\d+): report=10 derived=10 OK
+verify-report indef=(\d+): report=3 derived=3 OK
+verify-report two_impl_measured=(\d+): report=48 derived=48 OK
+verify-report agree=(\d+): report=48 derived=48 OK
+verify-report measured=(\d+): report=53 derived=53 OK
+verify-report rows_total=(\d+): report=53 derived=53 OK
+k18cal: gate 2x result=2 nodes=2794769, third result=2 nodes=3206199, key/legal match input csv
+lane log: START=72 (distinct rows=53, re-STARTs after interruptions=19) SKIP=561 15M-resolved=30 30M-completed=23 gate-indef-30m=3 thirdPairs=48 DONE=1
+exploratory r985 100M: gate 4/4 node-exact result=1 nodes=33210132; thirdx A/B pair-identical result=1 nodes=39762602 aux=20271822
+
+=== SUMMARY ===
+problems: 0
+in-lane: win=40 loss=10 indef=3 (indef rows externally resolved: {985: '235th', 1009: '235th', 989: '221st', 1016: '236th', 1019: '240th'})
+with external rows counted as reported provenance: win=43 loss=10 unresolved=0
+two-impl: 48/48
+r985 in-kit 100M exploratory: WIN (gate 4/4 + thirdx pair)
