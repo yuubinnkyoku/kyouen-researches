@@ -409,3 +409,21 @@ T=28 で witness が見つかれば K=28 (予算等号) で予測は即否定。
    不正確だった。K1846 item は訂正版を出版。witness はすべて正しい。
 3. m=16 の 30 は b=5 の 29-プラトー (m=17,18) と相同のプラトー候補。
    予算−1帯の観測は m=16 を除き維持。
+4. **r17-2513 セッション follow-up (08:40Z・独立検証・seed 分散・m=16
+   第4Run)**:
+   - **独立検証 PASS**: 追記2 の m=15 (30点)・m=17 (32点)・m=18 (33点)
+     witness を第2セッションとして witness_check.py (catalog-free
+     Fraction) で再検査 → 3件とも safe (27,405/35,960/40,920 組・
+     0 違反・wcheck_2_6_15_18_witnesses_r2513.json)。
+   - **m=15 seed 分散のデータポイント**: (2,6,15) T=30 greedy
+     200,000 restarts (seed 251301・warm: chain 29点) は best=29
+     (reached_target: false・wall 1308s)。追記2 の seed 999 が 17.8s
+     で到達したのと対照的 (**seed 選択の分散が restarts 数より支配的*
+     という手法論的観察・greedy 陰性の解釈には複数 seed が必須)。
+     証拠: greedy_2_6_15_T30_r2513_report.json。
+   - **m=16 第4Run 陰性**: (2,6,16) T=31 greedy 200,000 restarts
+     (seed 251302・warm: 30点 witness) は best=30 (reached_target:
+     false・wall 995s)。追記2 の 3 run (~140k) と合わせ4 run
+     計 ~340k restarts・4 seed で 31 点未発見 → m=16 プラトー候補
+     (30 = 予算 32 − 2) を強化 (ヒューリスティック・非証明)。
+     証拠: greedy_2_6_16_T31_r2513_report.json。
