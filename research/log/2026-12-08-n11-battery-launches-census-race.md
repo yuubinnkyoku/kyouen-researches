@@ -131,3 +131,41 @@ unpushed-at-03:05 log plan, not yet visible in main).
    comment-fix, and the concurrent-session context.
 
 Verdicts NOT consumed; 11x11 UNKNOWN.
+
+
+## 6. Final battery results and kit publications (03:2x-03:3xZ update)
+
+- **third-60M battery COMPLETE 03:30:07Z (THIRD60M_DONE)**: all
+  three rows resolve WIN(1), status clean, A/B pairs node-identical
+  on fields 1-8,10- (wallS excluded): r989 @31,602,512 nodes
+  (wallS 228.17/209.59), r1814 @33,084,666 (216.03/206.38), r2026
+  @34,311,625 (225.40/221.84). Full two-implementation agreement
+  with the published gate verdicts (r989 WIN(1) @26,328,003; r1814
+  WIN(1) @27,612,566; r2026 WIN(1) @29,074,428; all @30M 4/4
+  node-exact). The corroboration-gap census's OPEN gap set is now
+  EMPTY (r724/r730 closed by the 180th battery, r660 in-lane,
+  r1057/r1472 stale-CSV false positives, r989/r1814/r2026 this
+  battery). Kit published:
+  research/experiments/n11-third60m-battery-r989-r1814-r2026-two-hundred-twenty-first-host/
+  (commit 9a700df3, 03:31:06Z; scripts/verify-third60m-221st.py
+  gates V1-V6 all PASS; fetch-back verified byte-identical).
+- **r2023 100M battery COMPLETE 03:30:32Z
+  (BATTERY100M_ALL_COMPLETE)**: gate 4/4 node-exact result=2
+  @38,096,570 nodes (wallS 195/189/177/174); third A/B
+  node-identical result=2 @45,180,875, clean (wallS 295.23/250.25).
+  Two-implementation agreement. The class-22637 lane's first
+  fully-INDET row (gate+third INDET at 30M) resolves decisively to
+  result=2 at the 100M budget. Kit published:
+  research/experiments/n11-indef100m-battery-class22637-r2023-two-hundred-twenty-first-host/
+  (commit 32e8738d; scripts/verify-battery100m-r2023.py gates
+  V1-V7 all PASS; fetch-back verified byte-identical).
+- **r1816 100M battery LAUNCHED 03:30:36Z** (pid 1466, deadline
+  +4h, nice -n 19) after the third-60M completion freed a core:
+  k18cal exact at 03:30:58 (gate 2 passes + third prefix), gate
+  pp1 in flight at log time. Launch record appended to the battery
+  staging README. Results to be recovered by a later run.
+- Host ordinal: 221st used for both kits (re-checked against main
+  immediately before each push; 219th taken by the class-23960
+  kit; 220th unclaimed at push time).
+
+Verdicts NOT consumed; 11x11 UNKNOWN.
