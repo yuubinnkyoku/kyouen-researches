@@ -1,13 +1,13 @@
 ---
 id: K1914
-title: K_circ(2,8,14) ≥ 35 決定 — K1913 の 34点 witness の m 単調埋め込みへの k=1 完全列挙（Sum2 フィルタ・190点中3候補）で新レイヤー点 (0,3,13)=id 214 が唯一の安全拡張であり 35点 witness S35 を得る・三重検査済み（catalog 206,632 quads viol=0・catalog-free Fraction C(35,4)=52,360 組 0 違反・maxRow=3・Sum2 23/25 clean）・セル {34..36} → {35..36}・S34 は B(2,8,13) 内で 35-完全不活性（k=1: 174点中 feasible 1・viol=5）・S35 は B(2,8,14) 内で 36-完全不活性（k=1: 189点中 feasible 1・viol=5）・b=8 列は m=12/13/14 で K ∈ {m+21, m+22} のパターンに・(2,8,14) catalog は新規再生成（(2,8,13) の 169,948 quads がすべて含まれることを確認・禁形の箱非依存性と整合）
+title: K_circ(2,8,14) ≥ 35 決定 — K1915 の 34点 witness の m 単調埋め込みへの k=1 完全列挙（Sum2 フィルタ・190点中3候補）で新レイヤー点 (0,3,13)=id 214 が唯一の安全拡張であり 35点 witness S35 を得る・三重検査済み（catalog 206,632 quads viol=0・catalog-free Fraction C(35,4)=52,360 組 0 違反・maxRow=3・Sum2 23/25 clean）・セル {34..36} → {35..36}・S34 は B(2,8,13) 内で 35-完全不活性（k=1: 174点中 feasible 1・viol=5）・S35 は B(2,8,14) 内で 36-完全不活性（k=1: 189点中 feasible 1・viol=5）・b=8 列は m=12/13/14 で K ∈ {m+21, m+22} のパターンに・(2,8,14) catalog は新規再生成（(2,8,13) の 169,948 quads がすべて含まれることを確認・禁形の箱非依存性と整合）
 kind: result
 status: proved
 topics: [circle-4, 3d-box, capacity, b8-row, lower-bound, witness, edit-neighborhood, inertness, m-monotone]
 aliases: [2814 35 witness, fresh-layer extension, b8 column pattern]
 relations:
 - type: depends_on
-  target: K1913
+  target: K1915
   note: base witness（34点・B(2,8,13)）とその m 単調埋め込み。k=1 列挙の出発点
 - type: depends_on
   target: K1755
@@ -21,7 +21,7 @@ relations:
 artifacts:
 - path: research/experiments/dimcirc-b7-round10-20261207/output/worklist/witness_2_8_14_35_from_34sa.json
   role: certificate
-  note: 35点 witness（box [2,8,14]・witness 35 ids・source: K1913 witness + 214 via k=1・catalog_viol 0）
+  note: 35点 witness（box [2,8,14]・witness 35 ids・source: K1915 witness + 214 via k=1・catalog_viol 0）
 - path: research/experiments/dimcirc-b7-round10-20261207/output/worklist/wcheck_2_8_14_35_from_34sa.json
   role: verifier
   note: witness_check.py catalog-free Fraction 検査（C(35,4)=52,360 組・forbidden 0・safe true）+ (2,8,14) catalog の (2,8,13) quads 完全包含チェック（169,948/169,948・欠落 0）
@@ -36,7 +36,7 @@ artifacts:
   note: S34 の B(2,8,13) 内 k=1 完全列挙（feasible 1/174・safe 0・+55 viol=5）→ 35-完全不活性
 - path: research/log/2026-12-08-dimcirc-round37-2813-misses2-shell.md
   role: log
-  note: 経緯（§16・K1913 出版後の新レイヤー拡張キャンペーン）
+  note: 経緯（§16・K1915 出版後の新レイヤー拡張キャンペーン）
 scope: >-
   共円4点ゲームの 3D 箱 B(2,b,m) の容量研究における b=8 列 m=14
   セルの下界更新。{34..36} から {35..36} に狭まり、b=8 列は
@@ -47,7 +47,7 @@ scope: >-
 
 ## 結果
 
-**(1) 下界更新（厳密）**: K_circ(2,8,14) ≥ 35。K1913 の 34点
+**(1) 下界更新（厳密）**: K_circ(2,8,14) ≥ 35。K1915 の 34点
 witness を id 保存で B(2,8,14) に埋め込み（catalog viol=0 を再確認
 ・m 単調性 [K1906]）、k=1 完全列挙（Sum2/行 cap 必要条件
 [K1755] で 190 非 witness 点中 3 候補まで刈り込み）:
@@ -67,12 +67,12 @@ catalog-free Fraction（C(35,4)=52,360 組・forbidden 0・safe true）・
 **(2) 不活性（厳密・完全列挙）**:
 
 - S34 は B(2,8,13) 内で 35-完全不活性（k=1: 174 点中 Sum2
-  feasible は +55 の1点のみ・viol=5）[K1913 witness の剛性]。
+  feasible は +55 の1点のみ・viol=5）[K1915 witness の剛性]。
 - S35 は B(2,8,14) 内で 36-完全不活性（k=1: 189 点中 feasible
   は +55 の1点のみ・viol=5）。T=36 は S35 を含まない集合のみが残る。
 
 **(3) b=8 列のパターン（観察）**: m=12 {33..34} [K1909]・
-m=13 {34..35} [K1913]・m=14 {35..36} [本項目] と、3 セル連続で
+m=13 {34..35} [K1915]・m=14 {35..36} [本項目] と、3 セル連続で
 **K ∈ {m+21, m+22}**。cap = m+22 [K1755] と下界 m+21 が
 並走。各セルの残る問いは「cap 等号の 2m+11 点 witness が
 あるか」に単一化された。
