@@ -1,0 +1,74 @@
+Second-host re-parse of the 242nd host kit (r1572 indef-100M
+battery, class-15453 gate-indef-30m row), executed 2026-12-08
+~21:50Z by a session that is NOT the kit publisher (242nd kit
+published in 4fdaf7cf by the 21:38Z session; battery takeover
+lineage per 9aa57cd1).
+
+Kit-side provenance (16/16 evidence files fetched and hashed):
+
+- All 16 non-script kit files (README, both input CSVs,
+  battery100m.log, the k18cal chain, r1572 100M gate pp1-4,
+  r1572.done, third A/B raws, r1572.third.done) fetched from
+  latest main via the GitHub API and sha256-hashed.
+- 15/16 match the kit's published MANIFEST-sha256 byte-exact.
+- **1 MANIFEST discrepancy found and disclosed**: the
+  MANIFEST-sha256 line for output/k18cal.pp2.out prints
+  7adcbadc7dc73899e291cf15bd18a5e29084f8793aae54f9c6ac3b6cabd0255a,
+  but the file bytes on main hash to
+  5adcbadc7dc73899e291cf15bd18a5e29084f8793aae54f9c6ac3b6cabd0255a
+  (single leading-hex-char difference; the file was re-fetched
+  twice with identical bytes, ruling out transport). The file
+  CONTENT is sound: identical to k18cal.pp1.out except the
+  wall_s field (28 vs 29), with the k18 known-answer values
+  (result=2 @2,794,769; key/legal matching k18.input.csv) intact.
+  wall_s is excluded from every verdict check. This is a
+  MANIFEST-side transcription error, not an evidence problem.
+  The kit publisher should amend that one MANIFEST line; this
+  re-parse did NOT touch the 242nd kit directory (no conflicting
+  write). No verdict is affected.
+
+Lane-side provenance (gate evidence, read-only):
+
+- 170th class-15453 lane transcripts on the persistent
+  knowledge mount: r1572.done = "0 30000000 30000000 indef" and
+  r1572.third.done = "0 30000001 30000000 indef" (the in-lane
+  30M gate-indef record this battery resolves; budget
+  insufficiency, the r985/r1009/r1019 pattern, not a conflict).
+- probe-worklist.csv (fleet pin 202992f5434aeeaa...) row 1572:
+  lo=1153202979583557896, hi=16777216, legal=94,
+  serving_class=15453.
+
+Parser provenance:
+
+- reparse_242nd.py (published alongside this record) is the
+  actual parser executed (py_compile clean, exit 0). It does NOT
+  use the kit's own verify-indef100m-242nd.py and re-derives the
+  verdict chain from raw evidence (gates V1-V8), pinning the
+  fetched bytes by their ACTUAL hashes (with the MANIFEST typo
+  audited separately in V1b).
+
+Honest disclosures:
+
+1. The kit log shows the disclosed 4-generation lineage: first
+   start 17:13:41Z (pid 2915, interrupted), second 17:48:50Z
+   (pid 7122, completed the 100M gate 4/4 at 17:57:17Z), third
+   21:16:44Z (pid 785, gate SKIP done, third interrupted), and
+   the final 21:24:49Z start (pid 195) completing the third pair
+   at 21:36:18Z with ALL_COMPLETE. Resume-safe SKIPs behaved
+   correctly; no completed pass was re-run.
+2. check.py / build.py not run (no repo checkout; standing
+   disclosure).
+3. Scheduled long-term-lane run WITHOUT desktop-app access: the
+   user's computer was unreachable all session. All evidence came
+   from latest main (GitHub API) and the persistent knowledge
+   mount.
+
+Result: REPARSE_BAD=0, all gates PASS (see
+output-reparse-242nd-report.txt). r1572 = WIN(1) two-impl @100M:
+gate 4/4 node-exact WIN(1) @32,567,492 + third A/B pair
+node-identical WIN(1) @38,920,541 (wall 428.00/686.73, clean).
+This unblocks the 15453 closeout (r1572 was its
+indef-100M prerequisite).
+
+Standard 11x11 empty board: UNKNOWN. r1572 stays adoption-pending
+scratch; verdict NOT consumed.
