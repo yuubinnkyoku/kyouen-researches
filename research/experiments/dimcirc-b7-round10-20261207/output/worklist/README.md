@@ -1287,3 +1287,50 @@ pre-registration の非目標で本レーン所有と明記済み。
   (4M+) run (m=12 T=32 の 4M 発見例が示すように短バジェット陰性は
   反転可能)・m=13 の探索・(2,8,8) T=29 完全充填構造
   (5,184 ペア系 × 行割当) の decide 前調査は長期レーン候補。
+
+## round28 pre-registration (2026-12-08 13:3xZ・BEFORE launch: T26_278 takeover + b=8 m=13 cell init + b=8 cap/intermediate long-budget re-hunt owned by this session (r28))
+
+- **T26_278 takeover claim (BEFORE relaunch)**: state saved_at=12:30:48Z から 60 分以上
+  停滞 (SAVE_INTERVAL_MS=15・生存判定規則 [r22b] を満たす)。yielded=611/1,036
+  (59.0%)・processed=538・0 解。最新 main (HEAD 2195a847 13:19Z) に 12:30Z 以降の
+  T26_278 claim は存在しない (commits 13:0xZ は r27 b=7 m=14..17 登録のみ)。
+  r22b の「次回実行: state の saved_at 停滞 (15s+) 確認後に同一 driver で resume」
+  の指示に従い takeover。driver は scripts/driver278_r22.sh と同一コマンド
+  (v5 SYM_REDUCE=1・RESUME_FILE・SAVE_INTERVAL_MS=15000・FLUSH_FILE・heap 2048MB)。
+  判断規則 (変更なし): 完走 0 解なら **K_circ(2,7,8) = 25** (下界 25 [round22b] と
+  上界 26 [K1787 命題2] で確定)・転置 [K1858] で **(2,8,7) = 25 も同時決定**。
+  解ありなら K_circ(2,7,8) = 26・(2,8,7) = 26 (witness は最初の 1 件で
+  witness_check.py 検証の上出版して driver 停止)。
+  事前予測 (登録): **完走 0 解 (K_circ(2,7,8) = 25)**。根拠: 611/1,036 で 0 解・
+  greedy 累計 1.9M restarts・SA ~76M iters の T=26 陰性 [round22b]・
+  25 点 witness の B(2,7,8) 内極大性。
+- **b=8 m=13 セル初期化 (埋め込み・本登録前に検証済み・厳密)**:
+  (2,8,12) 32 点 witness 2 件 [round25] の id 保存埋め込み
+  (B(2,8,12) ⊂ B(2,8,13)・id = x+2(y+8z) は m 非依存・禁止 quad は 3D 座標のみで
+  決定 → safe 性は保存) を witness_check.py (catalog-free Fraction) で再検証:
+  両 witness とも size=32・C(32,4)=35,960 組 0 違反
+  (witness_2_8_13_32_from_2_8_12.json・witness_2_8_13_32b_from_2_8_12.json・
+  wcheck_2_8_13_embed32.json)。
+  **主張 (厳密): K_circ(2,8,13) ≥ 32** (round25 出版の ≥ 31 から更新。
+  m 単調性 K_circ(2,b,m) ≤ K_circ(2,b,m+1) の b=8 適用)。
+  セル {31,35} → **{32,35}** (cap 35 [K1755 線形領域 m ≥ b+2])。
+- **対象 (r28 セッション所有)**:
+  (1) b=8 m=13 SA hunt (T=33・34・35。cat_2_8_13.json を box_catalog.js で生成 →
+  catalog_check2.js 独立検証 (出版前完了))。
+  (2) m=12 T=33・T=34・m=11 T=33 の長バジェット (8M+ iters) multi-seed 再探索
+  (round25 lesson「短バジェット陰性は iteration budget のアーティファクト」の
+  適用・any2 は 0..3 行パターン全空間を走る)。
+- **事前予測 (登録・全 run 実行前)**:
+  - 一次予測: **(2,8,13) = 35** (m ≥ b+3 予算等号・修正予想)。**m=12 T=33 は
+    8M+ バジェットで発見** (m=12 T=32 は 4M で発見・T=33 の 4M best=2 は接近) →
+    (2,8,12) ∈ {32,34} → {33,34} に狭窄。
+  - 対抗予測: (a) (2,8,13) は中間 T=33/34 のみ発見・cap T=35 不発
+    (b=7 型 deficit 帯の b=8 版)。(b) m=12 T=33 不発 ((2,8,12) が予算−1帯
+    {32,33} の可能性・非証明)。
+- **手法**: anneal_2bm_any2.js (実行可能パターン全列挙 init・空行 rowMask バグ
+  修正済み [round25])・seed 12345/777/31337/121212/424242/999983・8M iters から開始
+  (不発なら追加 seed・バジェット増)。FLUSH witness は三重検査
+  (witness_check.py catalog-free Fraction・カタログ交差 0・構造検査
+  (行サイズ 0..3・Sum2 全行 disjoint ⊆ [1,2m−3]))。
+- **非目標**: b=9 m=8..12 (r26)・b=7 m=10..17 (r24b/r27)・(2,7,8) SA (r22b 完了)・
+  (2,6,18..20) (r23)・(2,5,13) (r17-2513)・n11 レーン・N(m) DP (並走)。
