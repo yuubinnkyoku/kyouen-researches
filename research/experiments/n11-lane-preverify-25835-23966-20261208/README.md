@@ -118,3 +118,16 @@ r1009.input.csv byte-identical to the lane copy, sha256 prefix
 9bfc3fc2d12fb06c, machine-checked by this session at ~15:38Z);
 launch ownership stays with that session. Findings 3-5 are
 unaffected.
+
+## Addendum (2026-12-08 ~15:40Z): 23966 COMPLETE-lane pre-verify (55/55, BAD=0)
+
+The 23966 lane finished at 15:35:13Z (LANE23966_DONE, queue
+complete). A fresh full-lane run of the same parser
+(output/report-23966-1540z-complete.txt) re-derived ALL 55 rows
+from the raws: 1 WIN (r2142) / 54 LOSS / 0 gate-indef / 0
+pending, BAD=0 (every gate 4/4 node-exact, every third pair
+node-identical, keys consistent, two-impl agreement on all 55).
+The r2142 = r2054 dupkey anchor values are unchanged from the
+15:30Z snapshot. This is a complete independent pre-closeout
+verification of the finished lane for the closeout owner
+(13:52Z session); it does not consume verdicts.
