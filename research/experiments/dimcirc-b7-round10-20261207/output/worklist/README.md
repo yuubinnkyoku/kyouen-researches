@@ -799,3 +799,33 @@ T=28 で witness が見つかれば K=28 (予算等号) で予測は即否定。
    wcheck_2_5_15_28cap.json・witness_2_5_16_29cap{,_b}.json・
    wcheck_2_5_16_29cap.json・scripts/anneal_2bm_gen.js・
    K1845 更新版・log 2026-12-08-dimcirc-round23-b5-m141516-cap-witnesses.md。
+
+## round24 pre-registration (2026-12-08 11:12Z・BEFORE launch: b=6 m=13..17 予算等号 witness hunt・本セッション（round21 レーン）所有)
+
+- **対象（いずれも K1846 で未決定・他セッション未所有のセル）**:
+  (2,6,13) T=29（現状 {28,29}）・(2,6,14) T=30（{29,30}）・
+  (2,6,15) T=31（{30,31}）・(2,6,16) T=31 → T=32（{30,31,32}・deficit-2）・
+  (2,6,17) T=33（{32,33}）。上界は予算定理 [K1755]
+  K_circ(2,6,m) ≤ min(m+16, 36)。**各 witness 発見でそのセルが予算等号で決着**。
+- **手法**: 出版済み anneal_2bm_gen.js（行サイズ {2,3} 一般化・move A-E・
+  2語 Sum2 mask・r23 版をそのまま使用）。カタログ cat_2_6_13..17.json は
+  既存（cat_check_2_6_1[3-7].json.out すべて独立 Python 全列挙と
+  sets_equal・catalog_check 済み）。
+- **事前予測（全 run 実行前・登録）**:
+  - 一次予測: **m=14..17 の T=30..33 に予算等号 witness が存在し SA が発見**
+    （根拠: b=5 の greedy deficit 带 m=14..16 は SA で全て反転した前例。
+    b=6 の deficit-1 帯は greedy/チェーンのみに基づく）。
+  - m=13（T=29・Sum2 packing 22/23 で最もタイト）は不確実・失敗なら
+    deficit-1 帯の継続と整合（非証明）。
+  - 対抗仮説: deficit-1 帯が b=6 で本物（全 hunt 不発）→ K1846 命題3 の
+    観測を SA でも補強（いずれも非証明・セルは未決定のまま）。
+  - m=16 は T=31 witness で {31,32}・T=32 witness で =32。
+- **重複発見の開示**: 本セッションは (2,5,17)=30 の 30点 witness を
+  r22 出版（cdeff57d・10:56Z）と独立に発見していた（seed 91001・
+  iter 230,363・4.6s・ids は r22 witness と別物）。三重検査済み
+  （catalog-free Fraction 27,405 組 0 違反・カタログ交差 0/94,238・
+  構造 全行3点・Sum2 30個 disjoint ≤31）。**決着の帰属は r22**・
+  本 witness は第二 witness としての独立傍証にのみ使用（値変更なし）。
+- **非目標**: (2,6,18),(2,6,19),(2,6,20)（r23 所有）・(2,5,13) T=26
+  decide（r17-2513 所有）・(2,7,8)（r22 greedy 実行中）・n11 レーン・
+  N(m) DP（並走所有）。
