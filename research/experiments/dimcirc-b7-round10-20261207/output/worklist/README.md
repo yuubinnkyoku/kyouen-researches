@@ -76,7 +76,10 @@ T24_277 は yielded 20,111 / processed 10,066 が正しい。
   driver (launch2513_r17.sh・NODE_OPTIONS=--max-old-space-size=2048):
   arrangement 1 が重い (07:50Z 時点 ~50 分・state 未保存・RSS ~290MB・
   cgroup 1GB 内・OOM なし)。(2,5,11) OOM 教訓のヒープ増加は適用済み。
-- **T28_279 (首位・v5 移行済み)**: (2,7,9) T=28 完全決定。実探索分母は
+- **T28_279 (首位・v5 移行済み・r18 セッション所有・08:35Z 引継ぎ主張)**:
+  (2,7,9) T=28 完全決定。前 driver (r17 系) は 08:18:36Z に 41/47・0 解を
+  最後に 16 分超停滞 (死亡診断) → 本セッションが resume-safe 再起動
+  (driver279-r18.log・起動は主張 push 後)。実探索分母は
   v5 SYM_REDUCE で **47 代表元** (v4 では 92 kept・yielded 分母 183)。
   2026-12-08 04:24Z 時点で 8 代表元完了・0 解 (先頭 8 yield はすべて
   代表元・v4 からの移行で冗長なし)。実測 ~7-14 分/arrangement (1 core では
