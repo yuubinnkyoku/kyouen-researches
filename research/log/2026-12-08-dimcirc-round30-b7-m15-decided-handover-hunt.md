@@ -98,3 +98,14 @@ witness + cap 一致は厳密 (決定)。K1872/K1873/K1874 は代数証明 + 機
 - 本ログ。
 
 ※ profile_sweep_r30.py/json (cap 値の (b,m) 全域スキャン・session-local) は K1869/K1872 の閉形式に全称的に包含されるため出版対象外 (探索的前段として本ログにのみ記録)。
+
+## 12. env reset インシデント (2026-12-08 15:5xZ) と再構成手順
+
+- push #4 (5ec7811b) 後の box_catalog.js (2 7 18) 実行で Koyeb remote command 失敗 → 実行環境リセット・作業ディレクトリ消失 (r27 13:52Z と同種のインシデント)。稼働中だった laneCB と laneDA の node プロセスは死亡。
+- **消失前の確定済み結果 (セッション記録から・.log は喪失)**:
+  - e17_36 (m=17 T=36 cold 4M・laneCA): s12345 陰性 best=1・s777 陰性 best=3・s31337 **witness** (出版済み K1876)・s121212 **witness** (同)・s424242 陰性 (完了 rc=0・found なし)・s999983 MOOT_SKIPPED。**laneCA 全完了**。
+  - e14_33 (m=14 T=33 full-cover warm 4M・laneCB): w11_s12345 陰性 best=2・w11_s777 陰性 best=2・w22_s12345 陰性 best=1・w22_s777 陰性 best=2 の 4 run 完了・w33_s12345 はリセット時実行中 (結果不明・要再実行)・w33_s777/w44×2 未着手。
+  - g14_33 (laneDA・gen warm (5,9,0,0) 4M): w11_s12345 はリセット時実行開始直後 (結果不明・要再実行)・他 7 run 未着手。
+- **影響評価**: 出版済み成果 (K1871..K1876・witness・wcheck・定理検証・ツール) は push #1..#4 で全て main 済み・損失ゼロ。未出版損失は上記 lane の .log/.done marker のみ (結果は本節に記録・SA は決定論的で再実行により損失ゼロ再開可能)。
+- **再構成手順 (次回実行)**: repo から anneal_2bm_any2.js・box_catalog.js・warm27_7_14_T33_w*.json・warm30_7_14_T33_gen_s*.json・hunt_r30c.sh・hunt_r30d.sh・compile_r30.py を取得 → box_catalog.js で cat_2_7_{14,17}.json 再生成 (quad 数 137,803/232,907 で較正) → 上記確定済み run の .done marker を再作成 → hunt_r30c.sh laneCB・hunt_r30d.sh laneDA/laneDB を relaunch (resume-safe)。
+- **次回の高価値候補**: (1) laneCB/laneD 残り run の完了と sa_negative_round30.json 集計出版 (compile_r30.py)。witness 発見なら (2,7,14)=33 決定 (deficit 帯は m=9..13 に確定)。(2) b=7 m=18 tail 延長: cat_2_7_18.json 生成 → K1876 の 36点 witness の addable scan → 37点 witness なら **(2,7,18) = 37 決定** (予算等号・m ∈ {36,37})。(3) m=19 以降も同様 (cap 38・埋め込み下界 36 or 37)。

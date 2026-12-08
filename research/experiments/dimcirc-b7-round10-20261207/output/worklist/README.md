@@ -1780,62 +1780,9 @@ pre-registration の非目標で本レーン所有と明記済み。
   warm30_*_gen_s*.json (8)・round30 log 更新版 (section 10/11 追記)。
 
 
-## round31 (2026-12-08 15:xxZ): cap−k プロファイル計数の境界簡約系 (K1877・proved) + K1874 の独立第二セッション検証
+## round30 addendum 4 (2026-12-08 15:5xZ): env reset インシデント記録 + laneC/laneD 状態と再構成手順 (次回実行用)
 
-- **経緯 (並走重複の回避)**: 本 round は round28 addendum 2 の開放問題「cap−k
-  プロファイル数の一般公式 (2, 5, 9, …)」の解決を (n0,n1) 座標系で独立に
-  完了 (パラメトライゼーション・計数 N(k) = ⌊(k+2)(2k+3)/3⌋・機械検証) した
-  段階で、最新 main を取り直し **並走 round30 addendum が K1874 として同一定理
-  を出版済み** (14:55:56Z・branch 側と m=b+2 接合まで含む完全形) であることを
-  確認。数値列 2,5,9,15,22,30,40,51,… は本セッションの結果と完全一致。
-  **重複 K item の出版は行わず**、K1874 に含まれない資産のみを出版:
-  (1) 境界簡約系 (K1877・新規)・(2) 別実装・別座標系による K1874 独立検証
-  (K1874 検証器にない出版データ交差検証 413 セルと witness/warm 120 ファイル
-  監査を含む)・(3) 完全境界 census。
-- **K1877 (境界簡約系・proved・K1874 の系)**: 線形値 T=3b+m−2−k の feasible
-  プロファイル数 N(b,m,k) は**一般域 [b+2+k, 3b−3k] の外では (b,m) の個別値に
-  依存せず k と域境界からの片側距離のみで決まる**。m ≤ 3b−3k では
-  N = A(k, f)（f = max(0, b+2+k−m)・A(k,f) = #{(p,q) ≥ 0: 3p+q ≤ 2k+1,
-  2p+q ≥ f}・(n2≥0) 制約は Sum2 予算から自動的に従い消える）・m ≥ b+2+k では
-  N = B(k, e)（e = max(0, m−(3b−3k))・B(k,e) = #{(p,q) ≥ 0: 3p+q ≤ 2k+1,
-  3p+2q ≤ 4k+2−e}・(n3≥0) 制約は自明）。域上では A(k,0)=B(k,0)=N(k)。
-  サポート: A(k,f)=0 ⟺ f ≥ 2k+2（m ≤ b−k で空）・B(k,e) ≥ 1 ⟺ e ≤ 4k+2
-  （m ≥ 3b+k+3 で空）。**k=0 の B 側空集合は行数上限 T ≤ 6b (m ≤ 3b+2) を
-  ちょうど回復**。二重拘束域 (一般域が空の 2b < 3k+1 で出現) は簡約外・
-  census に生値を記録。第 3 閉形式 N(k) = ⌊(k+2)(2k+3)/3⌋ (K1874 準多項式の
-  1 行表記・k mod 3 場合分けで厳密) も記録。
-- **独立機械検証 (verify_capk_profile_count.py・overall PASS・K1874 の
-  verify_capk_profile_thm.py とは独立実装)**:
-  - Section A: brute-force (b≤8 四重ループ・b=9..12 は (n3,n2) 二重ループ+
-    導出 (n1,n0)) vs (S)(A)(B) 直接列挙が **b=1..12 × m=b+2..3b+4 × k=0..8 の
-    1728 セルで 0 不一致**。
-  - Section B (K1874 検証器にない検査): **出版データ交差検証 413 セル**
-    (profile_scan27: 9・profile_scan27_inter: 4・profile_scan_b8b9: 10・
-    profile_scan_r28: 6・verify_cap_profile_thm: 192・verify_capm1_profile_thm:
-    192)。出版プロファイル集合が定理の feasible 集合と完全一致・全出版
-    プロファイルが 3n0+n1 ≤ 2k+1 を満たす。
-  - Section C: **witness/warm 120 ファイル監査** (catalog-free Fraction 幾何・
-    3,407,611 quad)。safe 75 (witness 74 + greedy warm 1) は行サイズ ≤ 3・
-    Sum2 disjoint・使用量/slack 恒等式・行密度不等式すべて OK。warm27 44 は
-    **安全集合ではない** (禁止 quad 含有 — SA warm start が Sum2-perfect でも
-    quad-safe でないという既知の運用事実の確認) のため (C) の検証対象から分離
-    し unsafe_records に正直記録。ただし全 44 が行密度不等式・slack 恒等式を
-    満たすことを観察として記録 (定理の拡張ではない)。orbit witness 1 は
-    metadata record で skip。
-  - Section D: 完全境界 census (b=1..12 × k=0..8 × m=1..3b+6・
-    capk_boundary_census.json)。
-  - Section E: 床式 = 和式 = 準多項式が k=0..60 で一致・k=4 の一般域全 (b,m) で
-    N=22。
-  - Section F (K1877 本体): **崩壊検査 2575** (census 全グリッドで m ≤ 3b−3k 側
-    は A(k,f) と・m ≥ b+2+k 側は B(k,e) と独立実装で照合・0 不一致)・
-    A(k,0)=B(k,0)=N(k) を k=0..60 で確認・サポート事実 418 検査。
-- **エピステミック状態**: K1877 は K1874 (proved) を前提とする純代数の系で
-  必要条件空間の性質のみ (witness の存在には言及しない)。「warm state も
-  不等式を満たす」は安全集合外の観察。11×11 空盤・19 roots は全時点 UNKNOWN・
-  verdict 不消費。check.py/build.py 未実行 (sandbox に repo checkout なし・
-  慣例開示)。
-- **成果物**: K1877 (items/)・verify_capk_profile_count.py (scripts/)・
-  verify_capk_profile_count.json・capk_boundary_census.json・
-  capk_boundary_AB_tables.json・witness_rowdensity_check.json
-  (output/worklist/)・round31 log
-  (2026-12-08-dimcirc-round31-capk-boundary-reduction.md)。
+- **インシデント**: push #4 (5ec7811b) 後の box_catalog.js (2 7 18) 実行でリモート実行失敗 → 環境リセット・作業ディレクトリ消失 (r27 13:52Z と同種)。laneCB/laneDA 稼働中プロセス死亡。**出版済み成果 (K1871..K1876・witness・wcheck・ツール) は全て main 済みで損失ゼロ**。
+- **消失前の確定済み結果 (round30 log section 12 に全文記録)**: laneCA (m=17 T=36 cold 4M) は全完了 (witness 2 本 [K1876] + 陰性 3 + moot 1)。laneCB (m=14 T=33 full-cover warm 4M) は 4 run 陰性 (w11×2 best=2・w22×2 best=1,2)・w33_s12345 はリセット時実行中 (要再実行)・w33_s777/w44×2 未着手。laneDA (gen warm) は w11_s12345 実行開始直後に死亡 (要再実行)。
+- **次回の再構成手順と高価値候補**: round30 log section 12 に記載 (repo からのツール再取得 → カタログ再生成 (quad 数較正) → 確定済み .done 再作成 → laneCB/laneDA/laneDB relaunch → 完了後 compile_r30.py で sa_negative_round30.json 集計出版。witness なら (2,7,14)=33 決定)。加えて **b=7 m=18 tail 延長** (cat_2_7_18.json → K1876 witness の addable scan → 37点で (2,7,18)=37 決定) が未実施の高価値候補。
+- エピステミック状態: 変更なし (決定は witness + cap・SA 陰性はヒューリスティック)。
