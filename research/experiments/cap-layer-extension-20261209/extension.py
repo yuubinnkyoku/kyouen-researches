@@ -27,22 +27,33 @@ Two facts drive everything below, and neither needs a computer.
 
        n_j = |MAX| * C(alpha, j) / I_j,     I_j = number of j-caps.
 
-2. Integrality obstruction.  So if the group is transitive on ``j``-caps and
-   every ``j``-cap extends to a maximum cap, then that quotient is an integer.
-   A non-integral quotient proves that *some* ``j``-cap is trapped, with no
-   enumeration at all.  At ``j = 2`` the quotient is integral on all five
-   boards -- the maximum layer is a uniform cover of the hyperbolic lines, with
-   constants 1, 5, 112, 6, 10.  At ``j = 3`` it is non-integral on four of the
-   five boards, so on those four the top layer leaves holes three points down.
+2. Integrality obstruction, one direction only.  If the group is transitive on
+   ``j``-caps then ``n_j`` is constant, so the quotient is an integer.  The
+   contrapositive is what can be used: a non-integral quotient proves that the
+   group is *not* transitive on ``j``-caps, given that the layer is covered.
+   It does **not** prove that a cap is trapped.  At ``j = 3`` the quotient is
+   non-integral on four of the five boards and the spectra show both outcomes:
+   W(3,3) and H(3,4) split into two values with no hole, while W(3,4) and the
+   doily have holes.  Writing ``n_j`` as constant requires the transitivity
+   hypothesis, which is exactly what the non-integrality refutes.
 
-   ``I_j`` is computed exactly, by enumeration, and the formulae used for the
-   integrality arithmetic are re-derived from the adjacency data rather than
-   assumed: ``I_2`` is the number of non-edges and ``I_3`` the number of
-   independent triples.
+   ``I_j`` is computed by enumeration.  The pair layer is stated in terms of
+   non-collinear *pairs*, not "hyperbolic lines": a non-collinear pair spans a
+   non-degenerate 2-space, and any two distinct points of such a space are
+   non-collinear, so a cap may contain a whole one.  The objects covered
+   uniformly here are therefore pairs.
 
-The enumeration is exhaustive and every level is checked against (identity),
-which is a completeness test: a missed cap makes the computed sum fall short of
-``|MAX| * C(alpha, j)``.  The check is used as a gate, not as a report.
+Completeness gates.  Every level is checked against (identity).  That gate is
+blind to a missed *uncovered* cap, since all terms are non-negative and such a
+term is zero, and it is invariant under deleting a whole maximum cap (both
+sides drop by ``C(alpha, j)``).  So a second gate is applied: for a fixed point
+``p`` the layer is enumerated again with ``p`` forced, and the count must
+satisfy ``#(caps through p) * v == #caps * j``.  A missing cap anywhere breaks
+that equality by ``j - v != 0``.  The equality holds only because these boards
+are point-transitive, so the gate tests completeness and point-transitivity
+together; if it ever fires the message says so.  ``|MAX|`` itself is not
+checked by either gate -- it is checked against the censuses of K1827, K1863
+and K1867, and by the independent maximal-cap solver.
 """
 
 import importlib.util
@@ -147,6 +158,14 @@ def caps_of_size(adj, n, size, node_cap=40_000_000, fix0=None):
     """
     out = []
     nodes = 0
+    # With fix0 = p the point p is chosen up front and the remaining size-1
+    # points are taken in increasing order from V minus {p}.  Restricting the
+    # *whole* cap to indices above p instead would silently drop every cap in
+    # which some other point precedes p; that bug is what the second gate in
+    # layer_report catches.
+    skip = -1 if fix0 is None else fix0
+    start_mask = 0 if fix0 is None else (1 << fix0)
+    need0 = size if fix0 is None else size - 1
 
     def rec(start, mask, need):
         nonlocal nodes
@@ -157,14 +176,11 @@ def caps_of_size(adj, n, size, node_cap=40_000_000, fix0=None):
             out.append(mask)
             return
         for x in range(start, n - need + 1):
-            if adj[x] & mask:
+            if x == skip or adj[x] & mask:
                 continue
             rec(x + 1, mask | (1 << x), need - 1)
 
-    if fix0 is None:
-        rec(0, 0, size)
-    else:
-        rec(fix0 + 1, 1 << fix0, size - 1)
+    rec(0, start_mask, need0)
     # Structural gate.  The caller's double-count identity would also catch a
     # malformed enumeration, but only in aggregate; this catches it per cap and
     # names the failure.  A repeated bit makes a mask of the wrong size, which
@@ -215,6 +231,20 @@ def layer_report(b, maxcaps, j, by_point, node_cap=40_000_000):
     """Count, spectrum and coverage of layer j, gated by the double-count identity."""
     caps, nodes = caps_of_size(b["adj"], b["n"], j, node_cap=node_cap)
     assert len(set(caps)) == len(caps), "duplicate cap at size %d" % j
+    # Second gate, sensitive to missed caps with n_j = 0 (see the module
+    # docstring).  Point transitivity is part of the hypothesis, so the two
+    # counts are compared at two base points rather than assumed.
+    fix0 = {}
+    for p in (0, 1):
+        sub, _ = caps_of_size(b["adj"], b["n"], j, node_cap=node_cap, fix0=p)
+        fix0[p] = len(sub)
+    assert fix0[0] == fix0[1], (
+        "caps through point 0 and point 1 disagree at j=%d (%d vs %d): either "
+        "the enumeration is incomplete or the board is not point-transitive"
+        % (j, fix0[0], fix0[1]))
+    assert fix0[0] * b["n"] == len(caps) * j, (
+        "fixed-point count is not j/v of the layer at j=%d (%d*%d != %d*%d): "
+        "the enumeration missed a cap" % (j, fix0[0], b["n"], len(caps), j))
     counts = extension_counts(caps, by_point)
     spec = Counter(counts)
     total = sum(counts)
@@ -239,6 +269,8 @@ def layer_report(b, maxcaps, j, by_point, node_cap=40_000_000):
         "identity_target": expected,
         "avg_n": round(total / len(caps), 9) if caps else None,
         "witnesses": [named_witness(b, mask) for mask in uncovered[:4]],
+        "fix0": {"through_point": fix0[0], "layer_times_j": len(caps) * j,
+                 "points": b["n"]},
     }
     return report, caps, counts
 

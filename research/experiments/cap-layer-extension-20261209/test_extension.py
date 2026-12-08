@@ -78,6 +78,18 @@ class TestBruteForce(unittest.TestCase):
             self.assertEqual(X.extension_counts(caps, self.by_point),
                              brute_force_counts(caps, self.maxcaps))
 
+    def test_fixed_point_enumeration_agrees_with_scanning(self):
+        # The fix0 path is a separate traversal, and its first version silently
+        # dropped every cap in which a point below p appeared.  Compare it with
+        # a scan of the full layer, for every base point.
+        for size in (2, 3, 4):
+            caps, _ = X.caps_of_size(self.b["adj"], self.b["n"], size)
+            for p in range(self.b["n"]):
+                sub, _ = X.caps_of_size(self.b["adj"], self.b["n"], size, fix0=p)
+                want = [m for m in caps if m >> p & 1]
+                self.assertEqual(sorted(sub), sorted(want), "size %d point %d"
+                                 % (size, p))
+
     def test_spectra_match_subset_enumeration(self):
         for size in (2, 3, 4):
             rep, caps, _ = X.layer_report(self.b, self.maxcaps, size, self.by_point)
