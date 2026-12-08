@@ -84,6 +84,39 @@ def B0_piece(C, Kp):
                for s in range(0, r + 1))
 
 
+def psi(n):
+    """psi(n) = sum_{j=0}^{n} floor(j/3); psi(-1) = 0.
+    Closed form: psi(3t+j) = 3t(t-1)/2 + (j+1)*t, j in {0,1,2}."""
+    if n < 0:
+        return 0
+    t, j = n // 3, n % 3
+    return 3 * t * (t - 1) // 2 + (j + 1) * t
+
+
+def B0_quasi(C, Kp):
+    """Explicit quasipolynomial form of B0 (no sums, added in the round33
+    addendum).  With r = C - K' >= 0:
+        B0 = S1 - S2 + (r+1)
+        S1 = psi(K'+r) - psi(K'-1)
+        S2 = 3q(q-1) + q(alpha+1) + 2*q*rho + (rho*alpha + rho*(rho-1) - R)/3
+    where r+1 = 3q+rho (rho in {0,1,2}), alpha = 2K'-C+2, a = alpha % 3,
+    R(rho,a) = 0 / a / {0:2,1:1,2:3}[a] for rho = 0/1/2
+    (R = sum of ((alpha+2v) mod 3) over v = 0..rho-1).
+    Derivation: sigma(alpha) = floor(alpha/3)+floor((alpha+2)/3)+
+    floor((alpha+4)/3) = alpha+1 makes the full period-3 blocks exact."""
+    r = C - Kp
+    if r < 0:
+        return 0
+    S1 = psi(Kp + r) - psi(Kp - 1)
+    q, rho = (r + 1) // 3, (r + 1) % 3
+    alpha = 2 * Kp - C + 2
+    a = alpha % 3
+    R = 0 if rho == 0 else (a if rho == 1 else {0: 2, 1: 1, 2: 3}[a])
+    S2 = 3 * q * (q - 1) + q * (alpha + 1) + 2 * q * rho + \
+        (rho * alpha + rho * (rho - 1) - R) // 3
+    return S1 - S2 + (r + 1)
+
+
 def Ov_piece(C, delta, Kp, b):
     hi = 4 * delta - 2 - C
     if hi < 0:
@@ -195,16 +228,27 @@ def main():
             fail("V4c", f"b={b} k={k} m={m}: Ov>0={ov_pos} but thr={ov_thr}")
     print(f"V4: {n4} cells positivity thresholds: OK" if not fails else "V4 done")
 
+    # V5 (round33 addendum): B0 explicit quasipolynomial vs floor sum
+    n5 = 0
+    for C in range(0, 300):
+        for Kp in range(0, 200):
+            n5 += 1
+            if B0_quasi(C, Kp) != B0_piece(C, Kp):
+                fail("V5", f"C={C} K'={Kp}: quasi {B0_quasi(C, Kp)} "
+                           f"!= sum {B0_piece(C, Kp)}")
+    print(f"V5: {n5} (C,K') cells B0 quasipolynomial vs floor-sum: OK")
+
     res.update({
         "v1_cells": n1, "v1_spot": n1s,
         "v2_cells": n2, "v3_cells": n3, "v4_cells": n4,
+        "v5_cells": n5,
         "failures": fails,
         "status": "PASS" if not fails else "FAIL",
         "forms": {
             "W": "H(C) - A - B0 + Ov",
             "H": "floor((C^2+6C+12)/12)",
             "A": "max(0,2*delta-ceil(C/2)) * max(0,2*delta-floor(C/2))",
-            "B0": "sum_{s=0}^{C-K'} (floor((K'+s)/3) - floor((2K'+2s-C+2)/3) + 1)",
+            "B0": "sum_{s=0}^{C-K'} (floor((K'+s)/3) - floor((2K'+2s-C+2)/3) + 1) = psi(K'+r)-psi(K'-1)-S2+(r+1) [quasipolynomial, V5]",
             "Ov": "sum_{p=ceil((2K'-C)/3)}^{4*delta-2-C} (floor((C-3p)/2) - max(K'-3p, C-2*delta+1-p) + 1)",
             "positivity": {
                 "A": "C <= 4*delta-2",
@@ -219,7 +263,7 @@ def main():
         json.dump(res, fh, indent=1)
     print(json.dumps({k: res[k] for k in
                       ("status", "v1_cells", "v1_spot", "v2_cells",
-                       "v3_cells", "v4_cells", "failures")}, indent=1))
+                       "v3_cells", "v4_cells", "v5_cells", "failures")}, indent=1))
     return 0 if not fails else 1
 
 

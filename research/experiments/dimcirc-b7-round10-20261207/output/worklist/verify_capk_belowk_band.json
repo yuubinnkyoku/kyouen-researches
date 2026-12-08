@@ -7,13 +7,14 @@
  "v2_cells": 1274,
  "v3_cells": 10800,
  "v4_cells": 10800,
+ "v5_cells": 60000,
  "failures": [],
  "status": "PASS",
  "forms": {
   "W": "H(C) - A - B0 + Ov",
   "H": "floor((C^2+6C+12)/12)",
   "A": "max(0,2*delta-ceil(C/2)) * max(0,2*delta-floor(C/2))",
-  "B0": "sum_{s=0}^{C-K'} (floor((K'+s)/3) - floor((2K'+2s-C+2)/3) + 1)",
+  "B0": "sum_{s=0}^{C-K'} (floor((K'+s)/3) - floor((2K'+2s-C+2)/3) + 1) = psi(K'+r)-psi(K'-1)-S2+(r+1) [quasipolynomial, V5]",
   "Ov": "sum_{p=ceil((2K'-C)/3)}^{4*delta-2-C} (floor((C-3p)/2) - max(K'-3p, C-2*delta+1-p) + 1)",
   "positivity": {
    "A": "C <= 4*delta-2",

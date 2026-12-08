@@ -1999,3 +1999,28 @@ pre-registration の非目標で本レーン所有と明記済み。
   verify_capk_belowk_band.json (output/worklist/)・round33 log
   (2026-12-08-dimcirc-round33-capk-belowk-band-closed-form.md・§2 に
   (2,7,18) addable scan 陰性を記録)・本 README round33 セクション。
+
+## round33 addendum (2026-12-08 17:1xZ): B0 の完全準多項式展開（K1885 残件を即日解決）— N は Ov スリバー外で純粋な準多項式の差
+
+- **B0 準多項式（round33 本体の floor-sum を展開）**:
+  ψ(n) := Σ_{j=0}^{n}⌊j/3⌋ の閉形式 ψ(3t+j) = 3t(t−1)/2+(j+1)t
+  （j ∈ {0,1,2}・ψ(−1) = 0）と σ(α) = ⌊α/3⌋+⌊(α+2)/3⌋+⌊(α+4)/3⌋ =
+  α+1 恒等式により、r = C−K′ ≥ 0 として
+  **B0 = ψ(K′+r) − ψ(K′−1) − S2 + (r+1)**・
+  **S2 = 3q(q−1) + q(α+1) + 2qρ + (ρα+ρ(ρ−1)−R)/3**
+  （r+1 = 3q+ρ・α = 2K′−C+2・R(ρ, α mod 3) = ρ=0: 0 / ρ=1: a /
+  ρ=2: {0:2, 1:1, 2:3}・R は Σ_{v<ρ}((α+2v) mod 3)）。
+- **検証 V5（verify_capk_belowk_band.py に統合・全体 PASS）**:
+  (C,K′) ∈ [0,300)×[0,200) の 60000 セルで準多項式版 vs floor-sum 版
+  0 不一致・ψ 閉形式は n = 0..399 で 0 不一致。
+- **帰結**: N(b,m,k) は Ov スリバー外の全グリッドセルで純粋な
+  準多項式の差（H・A・B0 すべて明示式・A は積公式）。Ov スリバー内
+  （δ ≥ 2b+6 ∧ C ≤ 4δ−2b−5・幅 δ−2b−5 セル）のみ薄い sum が残る。
+- **b=7 行への系**: Ov > 0 には k ≥ 2b+6+b = 27 が必要なため
+  アクティブな b=7 レーンセル（k ≈ 10..13）では常に Ov = 0・
+  N = A(k,f) − H(C) + A + B0（準多項式のみ）。
+- **エピステミック状態**: K1885 と同一（純代数系・必要条件空間のみ・
+  11×11 UNKNOWN・verdict 不消費・check.py/build.py 未実行・慣例開示）。
+- **成果物**: K1885 更新（addendum 段落）・verify_capk_belowk_band.py
+  更新（V5 統合）・verify_capk_belowk_band.json 更新（v5_cells 追加）・
+  round33 log 更新（§7）・本 README セクション。
