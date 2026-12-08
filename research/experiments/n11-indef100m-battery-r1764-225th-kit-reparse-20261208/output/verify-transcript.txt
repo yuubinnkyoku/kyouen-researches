@@ -1,0 +1,11 @@
+V1 PASS (k18cal gate 2 passes exact)
+V2 PASS (k18cal third prefix exact)
+V3 PASS (gate 4/4 node-exact 96,0,100000000,2,32167265)
+V4 PASS (third A/B node-identical result=2 nodes=38728057 clean)
+V5 PASS (two-implementation agreement on result=2)
+V6 PASS (input CSVs well-formed)
+V7 PASS (driver log banners and result lines consistent, both generations)
+V8 PASS (lane 15M/30M INDET reference records present)
+ALL GATES PASS (V1-V8): r1764 resolves result=2 at 100M with two-implementation agreement
+Verdict-neutral: row remains adoption-pending scratch; no verdict consumed.
+exit=0
