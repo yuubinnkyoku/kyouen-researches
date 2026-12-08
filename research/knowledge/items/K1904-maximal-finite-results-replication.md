@@ -25,6 +25,9 @@ relations:
 - type: verifies
   target: K0032
   note: 8×8のk=7排除（s_8=8の下界側）の再現
+- type: verifies
+  target: K1226
+  note: n7k8・n8k9行の出版証人・leader 6個の安全性・極大性を第三実装（カタログ機構）で再検証
 artifacts:
 - path: research/experiments/maximal-exhaustive-validation-20261208/reports/solver-validation-20261208.md
   role: source
@@ -32,7 +35,10 @@ artifacts:
 - path: research/experiments/maximal-exhaustive-validation-20261208/output/verify_n11.log
   role: verifier
   note: 11×11カタログ独立検証（Fraction外心方式）の実行記録
-scope: 6×6全行・7×7 k6/k7・8×8 k7・11×11カタログの独立実装による再現
+- path: research/experiments/maximal-exhaustive-validation-20261208/scripts/verify_k1226.js
+  role: verifier
+  note: K1226出版証人6個の安全性・極大性第三実装検証
+scope: 3×3〜6×6全行（K0030公表表の全要素）・7×7 k6/k7・8×8 k7・11×11カタログ・K1226証人6個の独立実装による再現
 evidence: independent_implementation_replication_exact_counts
 ---
 
@@ -45,6 +51,30 @@ K1903のソルバ（JS実装・整数係数カタログ）とは独立の経路�
 
 6×6（644曲線・ΣC(|C|,4)=2,491）、7×7（1,625・6,364）、11×11（21,079・95,670）で
 リッチ曲線の点集合族が完全一致。11×11の95,670は既刊の禁止四点組数と一致。
+
+## 3×3〜5×5 極大安全分布（K0030公表表の全要素と厳密一致）
+
+| 盤面 | K | 軌道数 | 軌道サイズ分布 | 総配置数 | K0030公表値 |
+|---|---:|---:|---|---:|---:|
+| 3×3 | 5 | 8 | {4:2, 8:6} | 56 | 56 |
+| 4×4 | 5 | 22 | {8:22} | 176 | 176 |
+| 4×4 | 6 | 87 | {4:2, 8:85} | 688 | 688 |
+| 4×4 | 7 | 8 | {8:8} | 64 | 64 |
+| 5×5 | 5 | 1 | {4:1} | 4 | 4 |
+| 5×5 | 6 | 143 | {4:2, 8:141} | 1,136 | 1,136 |
+| 5×5 | 7 | 1,413 | {4:6, 8:1407} | 11,280 | 11,280 |
+| 5×5 | 8 | 543 | {4:1, 8:542} | 4,340 | 4,340 |
+| 5×5 | 9 | 13 | {4:1, 8:12} | 100 | 100 |
+
+ゼロ行（3×3 k6/k7・4×4 k8..11・5×5 k10/k11）も全て0証人で完了。K0030の注記
+「5×5の最小5石4配置は単一D4軌道」も再現。不変条件ビルド（search2dbg.js）は
+3×3 k5・4×4 k5/6/7・5×5 k5..k9 の9走行すべてで全ノード整合（mismatch時はthrowする設計）。
+
+## K1226 出版証人の第三実装検証
+
+n7k8・n8k9行の出版証人・census leader 計6個（n7k8 main [17,19,22,26,27,28,30,31]・
+n8k9 w1/w2・180°回転不変leader・三点共線ゼロleader 2個）がすべて本カタログ機構で
+安全かつ極大と再検証された（verify_k1226.js）。
 
 ## 6×6 極大安全分布（K0030公表値と厳密一致）
 

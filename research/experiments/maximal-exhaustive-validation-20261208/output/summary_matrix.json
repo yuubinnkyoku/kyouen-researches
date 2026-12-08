@@ -2,6 +2,183 @@
  "date": "2026-12-08",
  "runs": [
   {
+   "N": 3,
+   "K": 5,
+   "status": "DONE",
+   "nodes": 54,
+   "orbits": 8,
+   "orbit_sizes": {
+    "4": 2,
+    "8": 6
+   },
+   "total_configs": 56
+  },
+  {
+   "N": 3,
+   "K": 6,
+   "status": "DONE",
+   "nodes": 54,
+   "orbits": 0,
+   "orbit_sizes": {},
+   "total_configs": 0
+  },
+  {
+   "N": 3,
+   "K": 7,
+   "status": "DONE",
+   "nodes": 54,
+   "orbits": 0,
+   "orbit_sizes": {},
+   "total_configs": 0
+  },
+  {
+   "N": 4,
+   "K": 5,
+   "status": "DONE",
+   "nodes": 518,
+   "orbits": 22,
+   "orbit_sizes": {
+    "8": 22
+   },
+   "total_configs": 176
+  },
+  {
+   "N": 4,
+   "K": 6,
+   "status": "DONE",
+   "nodes": 742,
+   "orbits": 87,
+   "orbit_sizes": {
+    "4": 2,
+    "8": 85
+   },
+   "total_configs": 688
+  },
+  {
+   "N": 4,
+   "K": 7,
+   "status": "DONE",
+   "nodes": 755,
+   "orbits": 8,
+   "orbit_sizes": {
+    "8": 8
+   },
+   "total_configs": 64
+  },
+  {
+   "N": 4,
+   "K": 8,
+   "status": "DONE",
+   "nodes": 755,
+   "orbits": 0,
+   "orbit_sizes": {},
+   "total_configs": 0
+  },
+  {
+   "N": 4,
+   "K": 9,
+   "status": "DONE",
+   "nodes": 755,
+   "orbits": 0,
+   "orbit_sizes": {},
+   "total_configs": 0
+  },
+  {
+   "N": 4,
+   "K": 10,
+   "status": "DONE",
+   "nodes": 755,
+   "orbits": 0,
+   "orbit_sizes": {},
+   "total_configs": 0
+  },
+  {
+   "N": 4,
+   "K": 11,
+   "status": "DONE",
+   "nodes": 755,
+   "orbits": 0,
+   "orbit_sizes": {},
+   "total_configs": 0
+  },
+  {
+   "N": 5,
+   "K": 5,
+   "status": "DONE",
+   "nodes": 2400,
+   "orbits": 1,
+   "orbit_sizes": {
+    "4": 1
+   },
+   "total_configs": 4
+  },
+  {
+   "N": 5,
+   "K": 6,
+   "status": "DONE",
+   "nodes": 11980,
+   "orbits": 143,
+   "orbit_sizes": {
+    "4": 2,
+    "8": 141
+   },
+   "total_configs": 1136
+  },
+  {
+   "N": 5,
+   "K": 7,
+   "status": "DONE",
+   "nodes": 18027,
+   "orbits": 1413,
+   "orbit_sizes": {
+    "4": 6,
+    "8": 1407
+   },
+   "total_configs": 11280
+  },
+  {
+   "N": 5,
+   "K": 8,
+   "status": "DONE",
+   "nodes": 19061,
+   "orbits": 543,
+   "orbit_sizes": {
+    "4": 1,
+    "8": 542
+   },
+   "total_configs": 4340
+  },
+  {
+   "N": 5,
+   "K": 9,
+   "status": "DONE",
+   "nodes": 19085,
+   "orbits": 13,
+   "orbit_sizes": {
+    "4": 1,
+    "8": 12
+   },
+   "total_configs": 100
+  },
+  {
+   "N": 5,
+   "K": 10,
+   "status": "DONE",
+   "nodes": 19085,
+   "orbits": 0,
+   "orbit_sizes": {},
+   "total_configs": 0
+  },
+  {
+   "N": 5,
+   "K": 11,
+   "status": "DONE",
+   "nodes": 19085,
+   "orbits": 0,
+   "orbit_sizes": {},
+   "total_configs": 0
+  },
+  {
    "N": 6,
    "K": 4,
    "status": "DONE",
@@ -109,6 +286,25 @@
   }
  ],
  "published_reference": {
+  "K0030_n3_k5": 56,
+  "K0030_n4_k5_k7": [
+   176,
+   688,
+   64,
+   0,
+   0,
+   0,
+   0
+  ],
+  "K0030_n5_k5_k9": [
+   4,
+   1136,
+   11280,
+   4340,
+   100,
+   0,
+   0
+  ],
   "K0030_n6": [
    0,
    0,
@@ -122,6 +318,14 @@
   "K1224_n7k7": {
    "configs": 16,
    "orbits": 2
+  },
+  "K1226_witness_third_impl_check": {
+   "n7k8_main": "safe+maximal",
+   "n8k9_w1": "safe+maximal",
+   "n8k9_w2": "safe+maximal",
+   "n7k8_rot2leader": "safe+maximal",
+   "n7k8_nocollin1": "safe+maximal",
+   "n7k8_nocollin2": "safe+maximal"
   }
  }
 }
