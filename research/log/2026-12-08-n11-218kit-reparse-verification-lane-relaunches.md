@@ -195,3 +195,20 @@ correctively pushed, per the concurrent-write rule):
 
 Verdicts NOT consumed; all rows adoption-pending scratch; 11x11
 empty board UNKNOWN.
+
+## 6. 219th-kit independent re-parse verification published (ALL PASS)
+
+The re-parse verifier (deliberately structured differently from the
+published assembler) was published as
+`research/experiments/n11-class23960-battery-published-raws-reparse-20261208/`
+(commit `0a003b8c`, fetch-back 4/4 blob-exact). Result: 0 FAILS —
+70/70 MANIFEST pins; parts concatenate byte-exact (79,003B; the
+published byte-midpoint split cuts the r2083 line, concatenation
+mandatory); 55/55 gate 4/4 node-exact, third pairs node-identical,
+two-impl agreement, CSV field-exact; tally win=2 [2065, 2102] /
+loss=53 / indef=0; r2067 the single 30M escalation; and the
+r2099 = r968 dup group closed node-exact by DIRECT comparison against
+the class-23482 lane's own raw files (gate verdict=2 @4,978,251,
+third verdict=2 @5,656,829), independent of the census pin. Two
+README documentation discrepancies recorded in the kit README, not
+correctively pushed. Verdicts NOT consumed; 11x11 UNKNOWN.
