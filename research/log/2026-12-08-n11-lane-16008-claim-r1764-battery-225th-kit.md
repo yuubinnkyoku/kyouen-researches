@@ -184,3 +184,37 @@ scratch. WIN/LOSS adjudication is chain-owner only.
 
 11x11 UNKNOWN. Verdicts NOT consumed. All rows adoption-pending
 scratch. WIN/LOSS adjudication is chain-owner only.
+
+---
+
+# n11 session log addendum 3: forward-dup disclosure for the three active lanes — ~09:20Z
+
+Same ~08:47Z session. Forward-dup sweep (string-compared, awk) of the
+three active lane segments vs all later worklist rows, with each
+partner checked against the 0600Z census measured-rows ledger:
+
+- **16008 (rows 1616-1670, this session's lane)**: 11 forward dups —
+  r1623=r21098, r1632=r8793, r1641=r16820, r1646=r16510,
+  r1647=r43320, r1654=r57155, r1663=r8855, r1666=r21289,
+  r1668=r21162, r1669=r8558, r1670=r15161. All 11 partners
+  UNMEASURED -> no current pin obligations. Recorded in the lane
+  README (mount).
+- **15453 (rows 1561-1615, 08:44Z session's lane — recorded here for
+  its owner, lane dir untouched)**: 11 forward dups —
+  r1568=r9147, r1578=r22674, r1584=r17006, r1591=r19965,
+  r1592=r35229, r1600=r48688, r1608=r22801, r1611=r22737,
+  r1613=r9030, r1614=r20217, r1615=r15030. All UNMEASURED.
+- **14743 (rows 1506-1560, 08:44Z session's lane — recorded here for
+  its owner, lane dir untouched)**: 6 forward dups —
+  r1511=r17382, r1512=r13013, r1514=r18015, r1515=r3087,
+  r1519=r47880, r1536=r49025. All UNMEASURED.
+- Mechanism: whichever side of a pair is measured first creates a
+  node-exact reproduction obligation for the other at its own
+  assembly (213th-kit r1717=r1895 precedent). No obligations exist
+  now; closeout READMEs of these lanes should carry these lists.
+- 16008 progress at 09:12Z: 6 full rows (WIN r1618 @10,222,240 15M,
+  WIN r1621 @20,329,998 30M escalation + third @24,110,131; LOSS x4),
+  r1622 gate done LOSS @12,585,645, third in flight.
+
+11x11 UNKNOWN. Verdicts NOT consumed. All rows adoption-pending
+scratch. WIN/LOSS adjudication is chain-owner only.
