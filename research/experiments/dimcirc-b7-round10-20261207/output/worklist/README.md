@@ -111,8 +111,10 @@ T24_277 は yielded 20,111 / processed 10,066 が正しい。
     driver ログ行数の増加でも行うこと（state は両 driver の書き込みが混在）。
 - T26_278: (2,7,8) T=26 完全決定 (実探索分母 2,058・yielded 分母 4,109)。
   完了時 0 解なら K_circ(2,7,8) ∈ {24,25} (例外帯予想 26 の反例)・
-  解ありなら K=26。2026-12-07 に 4 arrangements 実行後一時停止
-  (state 保存済み・再開可能)。実測 ~80-160s/arrangement で長期戦。
+  解ありなら K=26。【round22b 進捗 12:11Z】yielded=463・processed=390
+  (代表元 1,036 の 37.6%)・0 解・driver 稼働中 (10:51Z takeover・
+  state 15 秒保存・push 済み)。greedy 700k + 構造強制 SA 74M iters
+  は 26 点未到達 (ヒューリスティック陰性・round22b log 参照)。
 - **b=7 列 m=11,12 sweep (r19 セッション所有・08:46Z)**: (2,7,11) は予算
   min(m+19,42)=30・既知下界 28 (witness_2_7_10_28 の id 保存埋め込み)。
   (2,7,12) は予算 31。埋め込み拡張 (scan_addable) + greedy (warm) で
@@ -998,3 +1000,48 @@ T=28 で witness が見つかれば K=28 (予算等号) で予測は即否定。
   構造検査）。
 - **非目標**: (2,6,18..20)（r23）・(2,5,13)（r17-2513）・(2,7,8)（r22 +
   T26_278 decide）・b=7 m=10..13（r24b）・n11 レーン・N(m) DP。
+
+
+## round22b (2026-12-08 10:50Z session・T26_278 takeover・(2,7,8) T=26 greedy/SA 陰性)
+
+※ 並走 round22 (11:xxZ・(2,5,17/18)・b=6 列) との番号衝突回避のため
+本セッション (10:50Z) は round22b とする。(2,7,8) は round25
+pre-registration の非目標で本レーン所有と明記済み。
+
+- **T26_278 takeover (10:41Z 判定・10:51:05Z driver 起動)**: state が
+  06:53Z から 3.8 時間停滞 (yielded=151・processed=78・0 解) のため
+  生存判定を満たし takeover。v5 SYM_REDUCE (代表元 1,036)・
+  SAVE_INTERVAL_MS=15000・heap 2048MB。
+  第 1 レグ 10:51-11:29Z (yielded 151→370・0 解) は 11:29-30Z の
+  環境リセットで死亡 (state は atomic rename で生存)。
+  第 2 レグ 11:46Z- 再開。**12:11Z 時点: yielded=463・processed=390
+  (37.6%)・0 解・driver 継続**。本セッション進捗 +312 yielded。
+- **(2,7,8) T=26 greedy T2 (10:44-10:49Z)**: cold 200k (seed 278001)
+  best 24・warm 23点 base 200k (seed 278002) best 24・cold 300k
+  (seed 278003) best 23。計 700k restarts で 26 未到達
+  (旧 greedy 1.2M 陰性 [K1787] と整合・best 24 は既知下界と同値)。
+- **(2,7,8) T=26 構造強制 SA (anneal_2bm_any.js・11:32-11:44Z)**:
+  (2,7,8) は Sum2 宇宙 U=2m−3=13 が極めて狭く initRandom が
+  400 試行全失敗するため、決定論構成の Sum2 充足 warm start
+  (12行×2+2行×1 / 1行×3+10行×2+3行×1 / 12行×2+2行×1 の 3 構成)
+  で SA。7 完走 (3M×3・20M×4)・計 ~74M iteration で
+  best violated 2-4 のプラトー・witness 未発見 (FLUSH 全 REFUSED)。
+  b=6 列では同 SA が予算等号 witness を数十秒で発見している
+  (round22-24) のに対し一貫して届かない。
+  **→ K_circ(2,7,8) ∈ {24,25} 側の傍証** (ヒューリスティック・非証明。
+  m=b+1 deficit が b=7 で −2 に深まる可能性)。
+- **ツールバグ報告**: anneal_2bm_any.js は空行を含む warm state
+  (13 行使用・1 行空) で removeRow/move F が rowMask null の行に触れて
+  TypeError crash (seed 278201/278204・anneal278_r22c.log)。
+  14 行全使用 warm では再現しない。ツール所有セッションの修正期待。
+- **小箱スイープ重複判定**: 本セッションが並行実施していた b=2,3,4 列
+  スイープ (witness 26 件・regime-1 decide 5 完走・brute-force 独立
+  検証) は round20/21 (K1854) と K1743/K1744/K1755 の網羅と完全重複
+  と判明したため出版せず。T24_268 fresh rerun も round20 出版済みの
+  ため kill。詳細は round22b log。
+- 成果物: T26_278.state.json (463 snapshot)・greedy_2_7_8_T26_*.json
+  (3 件)・greedy_2_7_8_T26_r22.log・anneal278_r22{b,c}.log・
+  warm278_{structure,A,B,C}.json・log
+  2026-12-08-dimcirc-worklist-round22b-t26-278-resume.md。
+- 次回実行: state の saved_at 停滞 (15s+) 確認後に同一 driver で
+  resume。完走 0 解なら K_circ(2,7,8) ∈ {24,25}・解ありなら =26。
