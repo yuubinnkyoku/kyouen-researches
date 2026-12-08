@@ -1847,3 +1847,36 @@ pre-registration の非目標で本レーン所有と明記済み。
   capk_boundary_AB_tables.json・witness_rowdensity_check.json
   (output/worklist/)・round31 log
   (2026-12-08-dimcirc-round31-capk-boundary-reduction.md)。
+
+
+## round31 addendum (2026-12-08 15:3xZ): branch 側 cap−k プロファイル計数の境界簡約 (K1878・proved・K1877 の branch 側対応) — 両領域の境界ふるまいが完成
+
+- **K1878 (branch 側境界簡約・proved・K1874 part A の系)**: branch 値
+  T=2b+2m−3−k の feasible プロファイル数 M(b,m,k) は b ≥ 2k（一般域非空）
+  のとき **m ≤ ⌊(2b+3−k)/2⌋ では M = Bp(k,m) := #{(n3,s) ≥ 0: n3+s ≤ k,
+  3n3+s ≤ 2m−3}（b に非依存）**（n1 制約 3n3+2s ≥ 2m−2b−3+k は
+  m ≤ (2b+3−k)/2 で全候補自明）・**m ≥ ⌈(3k+3)/2⌉ では
+  M = Ap(k,m−b) := #{(n3,s) ≥ 0: n3+s ≤ k, 3n3+2s ≥ 2(m−b)−3+k}
+  （k と m−b のみ）**（n2 制約 3n3+s ≤ 2m−3 は三角形から
+  3n3+s ≤ 3(n3+s) ≤ 3k ≤ 2m−3 で自動）・一般域上では Bp = Ap =
+  三角数 (k+1)(k+2)/2。二重拘束域（b < 2k・域空）は簡約外。線形側 K1877
+  の A/B が「域境界からの距離」で書かれたのに対し、branch 側は Bp が m
+  そのもの・Ap が m−b で書かれる（branch 予算値が b・m を対称に含む反映）。
+- **機械検証 (verify_capk_profile_count.py Section G 追加・overall PASS)**:
+  (a) branch パラメトライゼーション vs 独立 brute-force（(i)-(iv) 直接列挙）
+  が b=1..12 × k=0..8 × m=1..3b+6 の **2754 セルでプロファイル集合レベル
+  完全一致**（K1874 branch 側の独立第二実装検証を兼ねる）・(b) 簡約照合
+  **1667 検査 0 不一致**（下側は b を変えても同一値であることを全グリッド
+  で確認）・(c) 一般域 224 セルすべて三角数・(d) 域一致性 k=0..30。
+- **両側の完成**: K1877（線形）+ K1878（branch）で cap−k プロファイル計数
+  の境界ふるまいは両領域とも完全に決定（二重拘束域の閉形式のみ残る）。
+  m < b+2 の小セル（r26 full-branch cap・(2,8,8)/(2,9,8)/(2,9,9) の
+  0 プロファイル領域）の探索設計で、プロファイル空間の大きさが (k,m) だけ
+  で決まる。
+- **エピステミック状態**: K1878 は K1874 (proved) 前提の純代数系・必要条件
+  空間のみ (witness 存在には言及しない)。11×11 空盤・19 roots は全時点
+  UNKNOWN・verdict 不消費。check.py/build.py 未実行 (sandbox に repo
+  checkout なし・慣例開示)。
+- **成果物**: K1878 (items/)・verify_capk_profile_count.py (Section G 追加
+  版)・verify_capk_profile_count.json (sections A..G)・round31 log
+  (section 7 追記)。
