@@ -573,7 +573,7 @@ def min_zero_sum(cols, budget=1_500_000):
         if c in seen:
             return 2, None
         seen.add(c)
-    verified = 2
+    verified = min(2, n)
     for w in range(3, n + 1):
         a = w // 2 if w % 2 else w // 2 - 1
         b = w - a
