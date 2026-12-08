@@ -528,3 +528,67 @@ keeps 1 CPU-bound driver (6203).
 Epistemic state unchanged: standard 11x11 empty board UNKNOWN; all
 rows adoption-pending scratch; verdicts NOT consumed; WIN/LOSS
 adjudication chain-owner only.
+
+## Addendum 10: class-6203 segment 2221-2275 CLOSED — 227th host kit published
+
+Same session, 11:51-12:05Z: LANE6203_DONE 11:51:01Z (queue
+complete). Assemble re-parse from raw files only: 55/55 rows
+measured, BAD=0. Consolidate -> kit -> publication.
+
+Results (all adoption-pending scratch, verdicts NOT consumed):
+
+- 4 WIN [r2241, r2249, r2267, r2268], 51 LOSS, 0 gate-INDET.
+- Two-implementation agreement 52/52. r2241 (gate 15M WIN
+  @6,435,328 + third 15M WIN @7,450,635, pair-identical) and
+  r2249 (gate 15M WIN @13,890,369 + third 30M WIN @16,504,811,
+  pair-identical) are two-impl WIN rows.
+- 3 rows have third runs INDET at the 30M cap and are excluded
+  from the two-impl count (gate verdicts stand as
+  single-implementation measurements): r2263 (gate 30M LOSS
+  @26,185,778), r2267 (gate 30M WIN @27,507,768), r2268 (gate
+  30M WIN @25,817,476). r2267/r2268 are WIN-keyed rows whose
+  third impl did not resolve at 30M — disclosed here; they
+  remain adoption-pending like every other row.
+- 4 gate escalations (r2225/r2263/r2267/r2268), all resolved
+  node-exact 4/4 at 30M; r2225 resolved as two-impl LOSS (third
+  30M LOSS @25,009,489). Gate node sum 343,452,797 (mean ~6.24M,
+  max 27,507,768).
+- Dup disclosure re-verified at closeout by awk re-derivation
+  from the pinned worklist: intra-segment 0, cross vs rows
+  1..2220 = 0; 11 rows have 14 forward dup partners (r2224=r37537/
+  49758, r2228=r18382, r2231=r30513, r2234=r11371, r2241=r10856,
+  r2244=r28963/39868, r2245=r13404, r2255=r27537/39956,
+  r2260=r42089/55470, r2262=r34849, r2275=r17691), all unmeasured
+  and unstaged as of the 1030Z census and the lane segments known
+  to this session, so no node-exact reproduction obligation arises
+  at this closeout. r2241 is a WIN-keyed dup (partner r10856) —
+  flagged: a future partner measurement must reproduce its node
+  count exactly (r1717 mechanism).
+
+227th host kit published to main as
+research/experiments/n11-class6203-segment-2221-2275-battery-two-hundred-twenty-seventh-host/
+(71 files: README, MANIFEST-sha256, queue, 57 input, 7 output
+[raw-gate-passes 2-part midpoint byte split, direct concatenation
+reconstructs; per the 213th-kit 64KB lesson], 4 scripts). Host
+ordinal re-checked immediately before push: the 226th host kit
+(class 22637) was published 10:59-11:11Z by another session; no
+227th+ existed; no competing class-6203 closeout claim on main.
+Fetch-back verification: directory listings 2+1+57+7+4 = 71
+files; MANIFEST-sha256 byte-exact vs local; results-gate-6203.csv,
+verify-report-6203.txt, raw-k18cal.txt, raw-third.txt, both
+raw-gate-passes parts, lane6203.log, all 4 scripts, README,
+k18.input.csv, facts, queue.txt, r2241.input.csv all byte-exact
+vs local kit.
+
+Operational: two env resets killed the driver mid-run (~10:31Z,
+~11:34Z); both recovered by resume-safe relaunch of the unchanged
+driver (58 SKIP guards total; no pass was ever re-run after
+completing). k18cal chain pins held at every launch (gate
+88,0,15000000,2,2794769 x2; third prefix
+third,k18cal,5,88,88,2,3206199,1825665).
+
+Epistemic state unchanged: standard 11x11 empty board UNKNOWN; 19
+roots, two-stone root {60,27}, third move {100,108}, S2, every
+closure class UNKNOWN at all times; all rows adoption-pending
+scratch; verdicts NOT consumed; WIN/LOSS adjudication is
+chain-owner only.
