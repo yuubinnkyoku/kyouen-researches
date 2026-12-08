@@ -1,0 +1,379 @@
+{
+ "record": "round25 b=8 column SA search log (heuristic, non-proof). Found witnesses are separately machine-verified (witness_check.py catalog-free Fraction).",
+ "box_family": "B(2,8,m), m=8..12",
+ "caps": {
+  "8": 29,
+  "9": 31,
+  "10": 32,
+  "11": 33,
+  "12": 34
+ },
+ "lower_bounds_after_round25": {
+  "8": 25,
+  "9": 27,
+  "10": 28,
+  "11": 29,
+  "12": 32
+ },
+ "entries": [
+  {
+   "box": [
+    2,
+    8,
+    8
+   ],
+   "target": 28,
+   "tool": "anneal_2bm_any2.js",
+   "runs": 3,
+   "seeds": [
+    "999983",
+    "424242",
+    "['777', '31337', '12345']"
+   ],
+   "iters_per_run": 2000000,
+   "best_violated": 4,
+   "found": false,
+   "note": "negative (heuristic, non-proof)"
+  },
+  {
+   "box": [
+    2,
+    8,
+    8
+   ],
+   "target": 29,
+   "tool": "anneal_2bm_any2.js",
+   "runs": 2,
+   "seeds": [
+    "12345",
+    "777"
+   ],
+   "iters_per_run": 2000000,
+   "best_violated": 10,
+   "found": false,
+   "note": "negative (heuristic, non-proof)"
+  },
+  {
+   "box": [
+    2,
+    8,
+    8
+   ],
+   "target": 29,
+   "tool": "anneal_2bm_any2.js+WARM(sum2-perfect)",
+   "runs": 4,
+   "seeds": [
+    "1001",
+    "1002",
+    "1003",
+    "['1001', '1002', '1003']"
+   ],
+   "iters_per_run": 3000000,
+   "best_violated": 8,
+   "found": false,
+   "note": "negative (heuristic, non-proof)"
+  },
+  {
+   "box": [
+    2,
+    8,
+    8
+   ],
+   "target": 30,
+   "tool": "anneal_2bm_any2.js",
+   "runs": 2,
+   "seeds": [
+    "12345",
+    "777"
+   ],
+   "iters_per_run": 2000000,
+   "best_violated": null,
+   "found": false,
+   "note": "negative (heuristic, non-proof)"
+  },
+  {
+   "box": [
+    2,
+    8,
+    9
+   ],
+   "target": 30,
+   "tool": "anneal_2bm_any2.js",
+   "runs": 2,
+   "seeds": [
+    "12345",
+    "777"
+   ],
+   "iters_per_run": 2000000,
+   "best_violated": 6,
+   "found": false,
+   "note": "negative (heuristic, non-proof)"
+  },
+  {
+   "box": [
+    2,
+    8,
+    9
+   ],
+   "target": 31,
+   "tool": "anneal_2bm_any2.js",
+   "runs": 2,
+   "seeds": [
+    "12345",
+    "777"
+   ],
+   "iters_per_run": 2000000,
+   "best_violated": 12,
+   "found": false,
+   "note": "negative (heuristic, non-proof)"
+  },
+  {
+   "box": [
+    2,
+    8,
+    9
+   ],
+   "target": 31,
+   "tool": "anneal_2bm_any2.js+WARM(sum2-perfect)",
+   "runs": 3,
+   "seeds": [
+    "2001",
+    "2002",
+    "['2001', '2002']"
+   ],
+   "iters_per_run": 3000000,
+   "best_violated": 10,
+   "found": false,
+   "note": "negative (heuristic, non-proof)"
+  },
+  {
+   "box": [
+    2,
+    8,
+    10
+   ],
+   "target": 31,
+   "tool": "anneal_2bm_any2.js",
+   "runs": 2,
+   "seeds": [
+    "12345",
+    "777"
+   ],
+   "iters_per_run": 2000000,
+   "best_violated": 6,
+   "found": false,
+   "note": "negative (heuristic, non-proof)"
+  },
+  {
+   "box": [
+    2,
+    8,
+    10
+   ],
+   "target": 32,
+   "tool": "anneal_2bm_any2.js",
+   "runs": 2,
+   "seeds": [
+    "12345",
+    "777"
+   ],
+   "iters_per_run": 2000000,
+   "best_violated": 10,
+   "found": false,
+   "note": "negative (heuristic, non-proof)"
+  },
+  {
+   "box": [
+    2,
+    8,
+    10
+   ],
+   "target": 32,
+   "tool": "anneal_2bm_gen.js",
+   "runs": 4,
+   "seeds": [
+    "91001",
+    "31337",
+    "121212",
+    "3 pre-compaction"
+   ],
+   "iters_per_run": 2000000,
+   "best_violated": 8,
+   "found": false,
+   "note": "negative (heuristic, non-proof)"
+  },
+  {
+   "box": [
+    2,
+    8,
+    11
+   ],
+   "target": 32,
+   "tool": "anneal_2bm_any2.js",
+   "runs": 2,
+   "seeds": [
+    "12345",
+    "777"
+   ],
+   "iters_per_run": 2000000,
+   "best_violated": 3,
+   "found": false,
+   "note": "negative (heuristic, non-proof)"
+  },
+  {
+   "box": [
+    2,
+    8,
+    11
+   ],
+   "target": 32,
+   "tool": "anneal_2bm_gen.js",
+   "runs": 5,
+   "seeds": [
+    "555",
+    "31337",
+    "121212",
+    "999983",
+    "999983"
+   ],
+   "iters_per_run": 4000000,
+   "best_violated": 3,
+   "found": false,
+   "note": "negative (heuristic, non-proof)"
+  },
+  {
+   "box": [
+    2,
+    8,
+    11
+   ],
+   "target": 33,
+   "tool": "anneal_2bm_any2.js",
+   "runs": 2,
+   "seeds": [
+    "12345",
+    "777"
+   ],
+   "iters_per_run": 2000000,
+   "best_violated": 6,
+   "found": false,
+   "note": "negative (heuristic, non-proof)"
+  },
+  {
+   "box": [
+    2,
+    8,
+    11
+   ],
+   "target": 33,
+   "tool": "anneal_2bm_gen.js",
+   "runs": 4,
+   "seeds": [
+    "555",
+    "31337",
+    "121212",
+    "7 total (555,31337,121212,999983,+3 pre-compaction)"
+   ],
+   "iters_per_run": 2000000,
+   "best_violated": 6,
+   "found": false,
+   "note": "negative (heuristic, non-proof)"
+  },
+  {
+   "box": [
+    2,
+    8,
+    12
+   ],
+   "target": 32,
+   "tool": "anneal_2bm_any2.js",
+   "runs": 2,
+   "seeds": [
+    "12345",
+    "777"
+   ],
+   "iters_per_run": 2000000,
+   "best_violated": 1,
+   "found": true,
+   "note": "FOUND witness #1 (m=12 T=32, profile (3,10,3) with 1-rows) -> witness_2_8_12_32.json"
+  },
+  {
+   "box": [
+    2,
+    8,
+    12
+   ],
+   "target": 32,
+   "tool": "anneal_2bm_gen.js",
+   "runs": 5,
+   "seeds": [
+    "12345",
+    "777",
+    "424242",
+    "999983",
+    "121212"
+   ],
+   "iters_per_run": 4000000,
+   "best_violated": 1,
+   "found": true,
+   "note": "FOUND witness #2 (m=12 T=32, profile (0,16,0), all 2-rows, 4M-iter run) -> witness_2_8_12_32b.json"
+  },
+  {
+   "box": [
+    2,
+    8,
+    12
+   ],
+   "target": 33,
+   "tool": "anneal_2bm_any2.js",
+   "runs": 2,
+   "seeds": [
+    "12345",
+    "777"
+   ],
+   "iters_per_run": 2000000,
+   "best_violated": 2,
+   "found": false,
+   "note": "negative (heuristic, non-proof)"
+  },
+  {
+   "box": [
+    2,
+    8,
+    12
+   ],
+   "target": 33,
+   "tool": "anneal_2bm_gen.js",
+   "runs": 5,
+   "seeds": [
+    "555",
+    "31337",
+    "121212",
+    "999983",
+    "999983"
+   ],
+   "iters_per_run": 4000000,
+   "best_violated": 2,
+   "found": false,
+   "note": "negative (heuristic, non-proof)"
+  },
+  {
+   "box": [
+    2,
+    8,
+    12
+   ],
+   "target": 34,
+   "tool": "anneal_2bm_gen.js",
+   "runs": 2,
+   "seeds": [
+    "31337",
+    "4 pre-compaction"
+   ],
+   "iters_per_run": 4000000,
+   "best_violated": 4,
+   "found": false,
+   "note": "negative (heuristic, non-proof)"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "box": [
+  2,
+  8,
+  6
+ ],
+ "target": 23,
+ "witness": [
+  0,
+  3,
+  6,
+  11,
+  18,
+  21,
+  24,
+  27,
+  33,
+  37,
+  38,
+  46,
+  58,
+  61,
+  62,
+  63,
+  65,
+  67,
+  68,
+  76,
+  84,
+  87,
+  94
+ ],
+ "source": "transpose (x,y,z)->(x,z,y) of witness_2_6_8_23_decide.json",
+ "lemma": "K_circ(2,b,m) = K_circ(2,m,b) via reflection across y=z (round25)"
+}
