@@ -1,0 +1,28 @@
+=== independent re-run 1: dupkey_ledger_v2.py (2026-12-08 ~04:31Z) ===
+worklist rows: 63758 (sha256 202992f5434aeeaa...)
+raw gate rows: 1259  raw third rows: 1124  ledger coverage rows: 1259
+same-row gate true conflicts: 0
+union-dump cross-check: skipped (22:20Z union dump not republished; session-recorded result agree=1071 mismatch=0 snap-only=11 union-only=0, see README)
+dup groups: 3597
+closed (>=2 raw gate members): 14  PASS node-exact: 14  PASS verdict-only: 0  FAIL: 0
+pending (1 raw / raw+ledger): 265   pending (0 raw): 3318
+wrote output/ledger-v2-report.txt, output/closed-groups.csv
+
+=== independent re-run 1: class_planner.py ===
+measured rows: 1957 (raw 1259 + ledger-only 698)
+measured keys: 1782
+classes: 789  row-secured: 31  key-secured: 31  key-secured-but-not-row-secured: 0
+wrote class-planner.csv, closeout-queue.csv, key-secured-gain.txt
+closest to key-closeout (remaining_keys):
+  class 22637: remaining_keys=1 rows=55 measured=54
+  class 6040: remaining_keys=6 rows=55 measured=49
+  class 11641: remaining_keys=13 rows=55 measured=42
+  class 25835: remaining_keys=19 rows=53 measured=34
+  class 34912: remaining_keys=47 rows=54 measured=7
+  class 5160: remaining_keys=50 rows=55 measured=5
+  class 23966: remaining_keys=51 rows=55 measured=2
+  class 5746: remaining_keys=52 rows=58 measured=6
+  class 34197: remaining_keys=52 rows=56 measured=4
+  class 14171: remaining_keys=53 rows=56 measured=2
+  class 15601: remaining_keys=54 rows=56 measured=2
+  class 14161: remaining_keys=55 rows=58 measured=2
