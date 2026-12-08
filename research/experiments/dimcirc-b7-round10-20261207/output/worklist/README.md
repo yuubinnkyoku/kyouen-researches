@@ -1602,3 +1602,23 @@ pre-registration の非目標で本レーン所有と明記済み。
   二重 launch 禁止 (/proc で確認)。(3) cap セルが cold+warm とも陰性の場合は deficit 帯の
   b=8 版 (b=7 m=9..15 対応) の傍証として集計。(4) m=12 T=33 用 full-cover warm
   (profile (3,12,0,1)・(4,9,3,0)) の構成が残務。
+
+
+## round28 addendum (2026-12-08 14:5xZ): cap プロファイル完全分類定理 (K1869・proved)
+
+- 上記「b=8 cap セルのプロファイル 2 分類」を **全称定理化**: 線形 cap
+  T = 3b+m−2 (m ≥ b+2) における feasible 行プロファイルは (b,m) によらず
+  **m ≤ 3b でちょうど 2 つ** — gen (m−b−2, 3b−m+2, 0, 0) (Sum2 使用 U−1) と
+  full-cover (m−b−1, 3b−m, 1, 0) (Sum2 使用 U ちょうど・**1 点行ちょうど
+  1 つ・空行なし**)。m = 3b+1/3b+2 は gen のみ (m=3b+2 は all-3s で線形分支
+  と 6b 分支が 6b で一致)・**m ≥ 3b+3 は 0 プロファイル** (線形値は Sum2 予算
+  で到達不能 → K1755 の分岐境界 m = 3b+2 が Sum2 予算のみから独立に導出される)。
+- 証明: n0 ≥ 0・n1 ≥ 0・Sum2 予算の 3 不等式で n3 ∈ {m−b−2, m−b−1} に狭窄し
+  各ケースで n2 が両側から一意に確定 (K1869 に全文)。
+- 独立検証: verify_cap_profile_thm.py が定理予測 vs 早期打ち切りなし
+  quadruple loop 全列挙を b=1..12 × m=b+2..3b+4 の **192 セルで比較・
+  mismatches=0 PASS** (verify_cap_profile_thm.json)。b=7 [round27]・b=8
+  [本セッション]・b=10 m=13 gen (1,19,0,0) [round29 pre-reg] の既存データと
+  完全一致。r30 の (2,7,17) T=36 には gen (8,6,0,0)・full-cover (9,4,1,0) を予測。
+- 帰結: 全 cap セルの witness 探索「cold (gen) + full-cover warm」2 プロファイル
+  被覆の全称正当化・full-cover witness の構造制約・K1755 分岐構造の説明。
