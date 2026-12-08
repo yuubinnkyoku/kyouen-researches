@@ -1,0 +1,90 @@
+{
+ "method": "independent brute force over all C(N^2,K) subsets; direct coordinate geometry (orientation + circle through non-collinear triple); no curve catalog, no pruning, no D4 canonicity; counts configurations, cross-checked against published total_configurations",
+ "rows": {
+  "n3_k4": {
+   "maximal_safe_configurations": 0,
+   "elapsed_ms": 0
+  },
+  "n3_k5": {
+   "maximal_safe_configurations": 56,
+   "elapsed_ms": 18
+  },
+  "n4_k4": {
+   "maximal_safe_configurations": 0,
+   "elapsed_ms": 388
+  },
+  "n4_k5": {
+   "maximal_safe_configurations": 176,
+   "elapsed_ms": 778
+  },
+  "n4_k6": {
+   "maximal_safe_configurations": 688,
+   "elapsed_ms": 546
+  },
+  "n4_k7": {
+   "maximal_safe_configurations": 64,
+   "elapsed_ms": 516
+  },
+  "n5_k4": {
+   "maximal_safe_configurations": 0,
+   "elapsed_ms": 298
+  },
+  "n5_k5": {
+   "maximal_safe_configurations": 4,
+   "elapsed_ms": 1620
+  },
+  "n5_k6": {
+   "maximal_safe_configurations": 1136,
+   "elapsed_ms": 7716
+  },
+  "n5_k7": {
+   "maximal_safe_configurations": 11280,
+   "elapsed_ms": 17592
+  },
+  "n5_k8": {
+   "maximal_safe_configurations": 4340,
+   "elapsed_ms": 27314
+  },
+  "n5_k9": {
+   "maximal_safe_configurations": 100,
+   "elapsed_ms": 47600
+  },
+  "n6_k4": {
+   "maximal_safe_configurations": 0,
+   "elapsed_ms": 695
+  },
+  "n6_k5": {
+   "maximal_safe_configurations": 0,
+   "elapsed_ms": 7385
+  },
+  "n6_k6": {
+   "maximal_safe_configurations": 8,
+   "elapsed_ms": 75400
+  },
+  "n6_k7": {
+   "maximal_safe_configurations": 3952,
+   "elapsed_ms": 415604
+  },
+  "n7_k4": {
+   "maximal_safe_configurations": 0,
+   "elapsed_ms": 2126
+  },
+  "n7_k5": {
+   "maximal_safe_configurations": 0,
+   "elapsed_ms": 42386
+  },
+  "n7_k6": {
+   "maximal_safe_configurations": 0,
+   "elapsed_ms": 530300
+  },
+  "n8_k4": {
+   "maximal_safe_configurations": 0,
+   "elapsed_ms": 5014
+  },
+  "n8_k5": {
+   "maximal_safe_configurations": 0,
+   "elapsed_ms": 155524
+  }
+ },
+ "note": "new rows (n3k4,n4k4,n5k4,n7k4,n7k5) and independent re-verification of published rows; all values match the search2.js complete enumerations and K0030/K0032 published totals"
+}
