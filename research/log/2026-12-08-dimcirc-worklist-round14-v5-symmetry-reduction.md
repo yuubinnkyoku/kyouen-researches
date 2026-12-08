@@ -269,3 +269,39 @@ round10 で出版済み・同一実装を使用)。
 `output/worklist/extend_2_7_9_from_27w01_report.json`・
 `extend_2_7_9_from_27w02_report.json` (極大性・完全 step-1 検査)・
 `witness_orbit_2_7_9_27.json` (rhoz 軌道の機械検証レコード)。
+
+## 追記 6 (2026-12-08 05:42Z): 追記 5 の訂正 — T26_278 driver は生存 (並走 sandbox・/proc 非可視)
+
+追記 5 の 2 点を訂正する (観測更新・誠実記録)。
+
+1. **「T26_278 driver 死亡」は誤り**。T26_278.state.json は
+   yielded 8 (05:32:07Z) → 11 (05:36:56Z) と継続進行中。
+   round15 セッションは**別 sandbox** で動いており、sandbox の /proc
+   は並走 sandbox のプロセスを見られない (n11 レーンの既知 lesson
+   「Sandbox /proc cannot see parallel-session drivers」と同一)。
+   本セッションの /proc 走査で見えないからといって死亡判定はできない。
+   **driver 生存判定は state の saved_at が進んでいるか (15s+ 更新) で
+   行うべき** (ファイルは共有・proc は sandbox 局所)。
+2. **「T28 の二重稼働」の検証も訂正**: T28_279 の state 書込みは
+   yielded 19 (05:26:10Z) → 20 (05:35:44Z) と単調で、保存間隔も
+   本セッション driver 単独の arrangement 完了周期と整合する。
+   少なくとも 05:26Z 以降に T28 への第二の書き手はいない。
+   round15 の 04:54Z driver は (おそらく r15 sandbox のリセットで)
+   05:00Z 前後に死亡し、現存する T28 driver は本セッションの
+   05:00:02Z 起動の 1 本のみ、とが最も整合する。05:00-05:26Z に
+   二重稼働があったかは state から確定できない (各 driver が
+   in-memory カウンタを持つため書込みが交错すれば yielded が
+   振動するはずだが、観測した範囲では振動なし)。
+3. **運用規則の更新 (次回以降)**: 並走セッションとファイルを共有する
+   ため、(a) driver 起動前は /proc に加えて**対象 state の saved_at
+   が 15 秒以上停滞していること**を確認する (停滞していない=誰かが
+   稼働中=起動禁止)。(b) 死亡判定を /proc 非可視だけで下さない。
+   (c) 1 セッション 1 driver・driver 1 本につき 1 state への書き込み
+   (並走が別 target の driver を持つのは可・T28 と T278 の並走は
+   CPU 競合するが sandbox 単位の cgroup なので本 sandbox の
+   T28 driver は r15 sandbox の T278 driver と相互に減速しない
+   可能性が高い・要実測)。
+
+本訂正で追記 5 の 4. (T26_278 死亡) と 5. の一部 (二重稼働の
+確定記述) を撤回する。T26_278 は round15 セッションが所有・稼働中
+(05:36:56Z 時点 11/1,036・0 解)・本セッションは触らない。
