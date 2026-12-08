@@ -1,0 +1,23 @@
+# 234th host kit independent second-host re-parse (2026-12-08 ~17:2xZ session)
+# kit: research/experiments/n11-third60m-battery-r1564-two-hundred-thirty-fourth-host
+
+## fetch-back
+files_fetched=12 (11 pinned kit files + MANIFEST-sha256)
+sha256_pin_verify=11/11 byte-exact (0 MISMATCH; MANIFEST does not self-pin, by design)
+sha256 self-test vectors (empty/abc) PASS before use
+scripts/third_impl.js = fleet pin 08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998 MATCH
+
+## independent re-derivation from the kit raw transcripts
+r1564 A: third,1564,5,93,93,1,31268647,16296455,454.62,5764888998010945792,16777216,clean,quads=95670,ttOverwrites=27074343,memoPower=22
+r1564 B: same on all fields except wall_s (468.59) -> pair node-identical PASS
+result=1 @31,268,647 nodes @60M, status clean, within budget PASS
+third-60m-summary.txt consistent with both raw sides PASS; .err sidecars benign (UNDICI warning only) PASS
+third60m.log: START 16:57:44, A done 17:05:20, B done 17:13:10, DONE PASS
+
+## cross-check vs knowledge-mount class-15453 lane records (not the kit README)
+r1564.done (gate): '1 26023001 30000000' -> two-impl agreement (gate 1 == third 1) PASS
+r1564.third.done: '0 30000001 30000000 indef' -> confirms the kit's premise (third @30M runlimit, budget insufficiency not verdict conflict) PASS
+lane log START 07:51:35: key=5764888998010945792:16777216 legal=93 -> matches kit facts PASS
+lane third/third_impl.js sha256 = fleet pin 08ea958f... PASS
+
+REPARSE_BAD=0
