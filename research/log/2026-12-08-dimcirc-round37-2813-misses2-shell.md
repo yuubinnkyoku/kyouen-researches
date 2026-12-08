@@ -273,3 +273,13 @@ arrangement 1 が 280 秒（SA 2 run と CPU 競合）でも完了せず
 - 次回候補追加: m=16 以降の k=1 ladder（catalog 再生成コスト
   増大・S35 base では m=15 で飽和の可能性）、(2,8,15) の現行
   セルの確認（m 単調で ≥35 は確定済み）。
+
+### §17.1 T=35 SA 結果（本セッション内で完走・陰性）
+
+- run i: seed 31415・12M iters → found=false・best=4（wall 621s）。
+- run j: seed 271828・12M iters → found=false・best=5（wall 618s）。
+- flush なし。S34+55 warm は viol=5 からの改善が best=4 までで
+  T=35 (2,8,13) は引き続き open（K ∈ {34, 35}）。ヒューリスティック
+  陰性・非証明。S34 の 35-完全不活性 [K1913] と合わせ、T=35 は
+  「S34 を含まない全く別の構造」でのみあり得る。長期 decide
+  （代表元 5,600・arrangement 1 が 110s+ [§6]）が残る正攻法。
