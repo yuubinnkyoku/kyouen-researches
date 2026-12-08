@@ -143,3 +143,55 @@ path remains `tools/knowledge/build.py` (not runnable in this
 session's sandbox; convention disclosure). The restored content is
 byte-identical to the last legitimately-generated state, so no
 generated-area drift was introduced.
+
+## 5. class-23960 lane closeout: two-session race, final state verified 70/70 (no corrective push)
+
+LANE23960_DONE 02:39:20Z (55/55 measured, assembler BAD=0, win=2
+[2065, 2102] / loss=53 / indef=0, two-impl 55/55, one 30M escalation
+r2067). This session assembled -> consolidated -> staged the kit and
+pushed the full 71-file 219th-host kit as ONE commit at 02:45:58Z
+(`f67abc3e`). A parallel long-term-lane session performed the SAME
+closeout concurrently and pushed the SAME directory in a 4-commit
+series 02:47:06-02:48:14Z (`6e51ede6` 1/4 core+MANIFEST, `910715a157`
+2/4 inputs r2083-r2110+facts, `99ccef6d16` 3/4 outputs; their 2/4
+message discloses the race: "r2056-r2082 + k18 already published
+byte-identical by the parallel session's f67abc3e batch").
+
+Post-hoc verification of the FINAL repo state by this session:
+
+- 67 of 71 files are byte-identical to this session's push
+  (blob-sha1 exact: input 57/57, scripts 4/4, queue.txt, lane log,
+  raw-k18cal, raw-third, results CSV, verify report). The differing
+  files are the parallel session's README.md, MANIFEST-sha256, and
+  the two raw-gate-passes parts.
+- Their MANIFEST verified **70/70 pins** against the actual repo
+  content (their byte-midpoint parts reconstructed locally from the
+  original raw file: head -c 39501 / tail -c 39502; sha256 exact).
+  The published kit is internally consistent and complete.
+- Both sessions independently confirm the same tally and the
+  r2099 = r968 dup-group closure (gate result=2 @4,978,251 / third
+  result=2 @5,656,829, byte-exact vs the census pin). r2086 = r2047
+  forward cross-check pending the 22637 lane; r2065 = r6 and
+  r2107 = r73 are first measurements.
+
+Two documentation notes for future re-parsers (recorded, NOT
+correctively pushed, per the concurrent-write rule):
+
+1. The published raw-gate-passes parts use a midpoint BYTE split
+   that cuts one line: part1of2 ends `r2083,15` and part2of2 begins
+   `000000,pp1,...`. Direct concatenation reconstructs the original
+   byte-exact (39,501 + 39,502 = 79,003B), but scripts must NOT run
+   on the parts directly — the exact trap documented in the census
+   kit addendum (commit 4925ba8034). This session's line-aligned
+   split (at the 448-line block boundary, no line cut) remains in
+   git history at `f67abc3e`.
+2. The published README's log caveat says the lane log "begins at
+   20:46:10Z with a k18cal OK line" and its header says "first
+   launch ~20:0xZ", but the published lane23960.log begins at
+   20:44:23Z with `LANE23960_START pid=1027` (generation 1); no
+   pre-20:44:23 generation appears in it. Non-load-bearing (per-row
+   .done/.third.done guards + the 224 replay transcripts carry the
+   per-row ground truth); recorded for the honest record.
+
+Verdicts NOT consumed; all rows adoption-pending scratch; 11x11
+empty board UNKNOWN.
