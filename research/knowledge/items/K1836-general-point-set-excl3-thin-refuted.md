@@ -1,6 +1,6 @@
 ---
 id: K1836
-title: K1834定理3（全類サイズ≤3⟹count m−1⟹count m−3）の反証と薄類内反例の完全分類 — 対角二重単独極値（DC構造）⟺薄類反例（証明付き）・第4 witness P10（m=10・スペクトラム[0,m]∖{m−3}）・薄類m=10反例は18圧縮類行列=6二面体類型（完全列挙）・全m≥10で薄類反例が存在（構成定理T4）・m=11全数538・m=12全数14,424・m=13全数390,992（全検証）・m=14全数10,974,444・N(15)=323,120,692・N(16)=10,024,170,768・N(17)=328,054,694,384（DCブロック列挙+列状態DP）・follow-upでN(m)をm=30まで計数（multiset DP・多倍長・N(18),N(19)は3実装）・follow-up 2でN(31)..N(34)を計数しA(m)=N/(2^(m−2)(m−1)!)はm=32で極小・ρ(m)−2mは減衰振動（周期≈11・振幅半減・m≈31.5で正に反転・予想）・成長比ρ(m)→2m収束の観察（予想）・周辺類≤3緩和版も否定・6×6完全列挙6,200万検査で同値性違反0
+title: K1834定理3（全類サイズ≤3⟹count m−1⟹count m−3）の反証と薄類内反例の完全分類 — 対角二重単独極値（DC構造）⟺薄類反例（証明付き）・第4 witness P10（m=10・スペクトラム[0,m]∖{m−3}）・薄類m=10反例は18圧縮類行列=6二面体類型（完全列挙）・全m≥10で薄類反例が存在（構成定理T4）・m=11全数538・m=12全数14,424・m=13全数390,992（全検証）・m=14全数10,974,444・N(15)=323,120,692・N(16)=10,024,170,768・N(17)=328,054,694,384（DCブロック列挙+列状態DP）・follow-upでN(m)をm=30まで計数（multiset DP・多倍長・N(18),N(19)は3実装）・follow-up 2でN(31)..N(38)を計数しA(m)=N/(2^(m−2)(m−1)!)はm=32で極小の後6ステップ連続で増加（A(35),A(36)事前予測登録2/2的中・初期の減衰振動読みはT=33..36で棄却に近い・A(m)の漸近挙動はopen）・成長比ρ(m)→2m収束の観察（予想）・周辺類≤3緩和版も否定・6×6完全列挙6,200万検査で同値性違反0
 kind: proposition
 status: proved
 topics:
@@ -70,7 +70,13 @@ artifacts:
   note: follow-up。multiset正準化DP（Python多倍長）。状態=列カウント多重集合・遷移多重度 C(n_j,k_j)。T=8..24 を計数（公表値・DFS byRS・packed DP・JS multiset と完全一致）
 - path: research/experiments/general-point-set-excl3-thin-counting-20261208/scripts/dc_dp_multiset.js
   role: verifier
-  note: follow-up。multiset DP の JS BigInt 実装。T=8..32 を計数（Python multiset と T=16..28 で blocks・byRS 完全一致）。T=29..32 (N(31)..N(34)) は本実装のみ
+  note: follow-up。multiset DP の JS BigInt 実装。T=8..36 を計数（Python multiset と T=16..32 で blocks・byRS 完全一致）。T=33..36 (N(35)..N(38)) は本実装のみ
+- path: research/experiments/general-point-set-excl3-thin-counting-20261208/output/prediction_A_m35_36.json
+  role: data
+  note: follow-up 2 追記。N(35), N(36) 計算前（2026-12-08T04:24Z）に登録した事前予測（線形トレンド外挿 + 带）。判定: 2件とも带内（+0.0013% / +0.0047%）
+- path: research/experiments/general-point-set-excl3-thin-counting-20261208/output/msjs_dp_T33_34.json
+  role: data
+  note: follow-up 2 追記。multiset JS BigInt による T=33..36 (N(35)..N(38)) の計数出力。msjs_dp_T35_36 は兄弟ファイル（バッチ形式・byRS 内訳・m/ms/N 付き）
 - path: research/experiments/general-point-set-excl3-thin-counting-20261208/output/prediction_A_m31_34.json
   role: data
   note: follow-up 2。N(31)..N(34) 計算前（2026-12-08T03:03Z）に登録した事前予測（A(m) 単調減少帯・帯幅・外挿レシピ）。判定: 4件中3件が帯内、m=34 は +0.023% 超過で帯外
@@ -82,7 +88,7 @@ artifacts:
   note: follow-up 2。Python multiset による T=25..28 の独立再計数。blocks・byRS が msjs_dp_T25_28.json と全エントリ一致（169/196/225/225）し N(27)..N(30) は2言語一致に昇格
 - path: research/experiments/general-point-set-excl3-thin-counting-20261208/output
   role: data
-  note: 全出力（js_T8..T11 full・js_T12/T13 sample・js_dp_T8_15・py_dp_T8_14〔follow-upでstale版を正しい再生成版に差し替え〕・py_dfs_T11・twocorr_50k・js_dp_ext_T8_15・js_dp_ext_T16_17・ms_dp_T8_12・ms_dp_T13_20・ms_dp_T21_24・msjs_dp_T16_24・msjs_dp_T25_28・follow-up 2 分: js_T8..T13_fullverify・fv13_sub_* 25件・fv13_witnesses・fv14_min_*・fv14_row5_*・witness_T12/T13_pyverify・witness_T14_types_compact・prediction_A_m31_34・msjs_dp_T29_32・py_ms_T25_28）
+  note: 全出力（js_T8..T11 full・js_T12/T13 sample・js_dp_T8_15・py_dp_T8_14〔follow-upでstale版を正しい再生成版に差し替え〕・py_dfs_T11・twocorr_50k・js_dp_ext_T8_15・js_dp_ext_T16_17・ms_dp_T8_12・ms_dp_T13_20・ms_dp_T21_24・msjs_dp_T16_24・msjs_dp_T25_28・follow-up 2 分: js_T8..T13_fullverify・fv13_sub_* 25件・fv13_witnesses・fv14_min_*・fv14_row5_*・witness_T12/T13_pyverify・witness_T14_types_compact・violation_probes・prediction_A_m31_34・prediction_A_m35_36・msjs_dp_T29_32・msjs_dp_T33_34・msjs_dp_T35_36・py_ms_T25_28・py_ms_T29_32）
 ---
 
 # K1834定理3の反証と薄類内反例の完全分類（DC構造定理）
@@ -165,14 +171,29 @@ artifacts:
    **N(34) = 18,460,786,133,314,007,443,241,514,776,192,244,789,600**。
    正規化定数 **A(m) = N(m)/(2^(m−2)·(m−1)!)** は m=32 で極小
    **4.945445×10⁻⁷** を取り、以後増加に転じる（A(31)→A(34) は
-   減・減・増）。**観察（予想・未証明）**: ρ(m) − 2m は減衰振動し、
+   減・減・増）。**観察（予想・未証明・後に下方修正）**: ρ(m) − 2m は減衰振動し、
    周期 ≈ 11、振幅は半減（+0.082 → +0.041）、m ≈ 31.5 でゼロを
-   通過して正に反転する。A(m) が下に凸の極小を持つことは
-   ρ(m) − 2m が m ≈ 31.5 で上昇に転じることと整合する。
+   通過して正に反転する、と観察したが、**T=33..36 の追記でこの読みは
+   棄却に近いことが判明**（下記追記: δ は m=38 まで単調増加）。
    **事前予測登録**: 計算前に A(m) の継続減少予測（帯幅つき）を
    登録（prediction_A_m31_34.json・2026-12-08T03:03Z）し、判定は
    **4件中3件が帯内・m=34 は +0.023% 超過で帯外**（減少帯の
    終端が予測より1点だけ早かった）。
+   **追記（同日・T=33..36）**: multiset JS で
+   **N(35) = 1,256,529,176,500,791,379,238,860,083,956,216,102,412,000**、
+   **N(36) = 88,070,827,256,700,800,632,057,773,653,474,565,264,182,400**、
+   **N(37) = 6,351,494,671,853,461,122,147,338,919,745,401,115,220,851,200**、
+   **N(38) = 470,944,357,368,983,682,139,062,747,081,570,540,567,157,094,400**
+   を計数。A(35), A(36) は計算前に予測登録（prediction_A_m35_36.json・
+   2026-12-08T04:24Z・線形トレンド外挿）し**2件とも帯内**
+   （+0.0013% / +0.0047%）。A(m) は m=32 極小後 6 ステップ連続で増加
+   （A(38) = 4.979123×10⁻⁷）し、δ(m) = ρ(m−1) − 2(m−1) は m=32→38 で
+   −0.0000 → +0.0648 → +0.0906 → +0.1180 → +0.1470 と単調増加。
+   **上方修正**: 上記の「減衰振動・周期 ≈ 11・振幅半減」の観察は
+   m=35..38 で支持されず棄却に近い（m=34 がピークなら δ(35) は減少するはずが
+   実際は増加）。比 A(m)/A(m−1) の増分は +0.000320 → +0.000348 と
+   ほぼ一定（≈0.00035）に漸近し、A(m) の漸近挙動（定数収束・長周期振動・
+   緩やかな増加のいずれか）は open。
    同 follow-up 2 で N(14) は全数検証に昇格（10,974,444 行列・
    違反はスペクトラム単一穴性4件のみで計数不変・詳細は K1841）、
    N(15) も全数検証（323,120,692 行列・fail 0・25 (R,S) サブジョブ）。
@@ -250,15 +271,16 @@ C(p,z,v)）、c=3 は B=Y_1=3 で frame 3、c=2 は C(p,w,v) で frame 3、
 - 一般（非薄類）反例の完全分類は open（b ≥ 4 型・W10B 型 c,d ≥ 4 分岐）。
 - m=11 の 6×6 暴力列挙は未実施だが、系C11 が DCブロック列挙経由で
   全数 538 を確定済み（7×7 グリッド列挙による独立再確認は今後課題）。
-- **N(m) は m = 34 まで確定（系C13+C14+C15）**。m ≥ 35 は open。
+- **N(m) は m = 38 まで確定（系C13+C14+C15+追記）**。m ≥ 39 は open。
   内訳: N(18), N(19) は3実装（packed+multiset 2言語）、
-  N(20)..N(30) は multiset 2言語（T=25..28 は follow-up 2 で Py 再計数が
-  blocks・byRS 全一致）、N(31)..N(34) は multiset JS 単独
+  N(20)..N(34) は multiset 2言語（T=25..32 は follow-up 2 で Py 再計数が
+  blocks・byRS 全一致）、N(35)..N(38) は multiset JS 単独
   （Py 照合は今後課題）。packed DP は T=17 まで（T=18 は状態配列
   4^14×8B×2 ≈ 4.3GB で本環境のメモリ超過。multiset DP はこの制約なし）。
   ρ(m) → 2m は有限計算に基づく経験則（証明なし）・漸近形の定数と
-  補正項は open。A(m) の極小位置 m=32・ρ(m)−2m の減衰振動
-  （周期 ≈ 11・振幅半減）も有限観察であり、N(35) 以降の検証は今後課題。
+  補正項は open。A(m) の極小位置 m=32 は有限観察。初期に観察した
+  ρ(m)−2m の減衰振動（周期 ≈ 11・振幅半減）は T=33..36 の追記で
+  棄却に近い（δ は m=38 まで単調増加）・A(m) の漸近挙動は open。
   N(16)..N(34) は DP 計数のみで DFS 全列挙未実施
   （N(10)..N(15) は DFS 全数検証済み: m=10..13 は元実験・m=14,15 は
   follow-up 2 の全数検証に昇格。DP 側は T2 とブロック不変量で CE 性を担保）。
