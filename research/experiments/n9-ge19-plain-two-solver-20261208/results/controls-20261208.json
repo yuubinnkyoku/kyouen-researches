@@ -1,0 +1,124 @@
+{
+  "schema": "n9-ge19-plain-two-solver-controls-1",
+  "date": "2026-12-08",
+  "lane": "n9-ge19-plain-two-solver-20261208",
+  "generator": {
+    "script": "gen_n9_cnf.mjs (byte-exact from n9-k9-upper-sat-20261115, 18478 bytes)",
+    "result": "ALL CHECKS PASSED",
+    "F9": 29152,
+    "collinearQuads": 3156,
+    "cocircularQuads": 25996,
+    "ge18_fnv1a64": "071f58f725768801",
+    "ge18_bytes": 586502,
+    "ge19_fnv1a64": "e7dfa0c0c01cbf81",
+    "ge19_bytes": 590502,
+    "ge19_vars": 1449,
+    "ge19_clauses": 34525
+  },
+  "w9_control": {
+    "cells": [
+      5,
+      6,
+      8,
+      9,
+      11,
+      18,
+      24,
+      31,
+      44,
+      47,
+      50,
+      52,
+      54,
+      55,
+      70,
+      73,
+      75,
+      79
+    ],
+    "ge18_violated_clauses": 0,
+    "det4x4_zero": 0,
+    "det4x4_checked": 3060
+  },
+  "solver_controls": [
+    {
+      "solver": "fastsat",
+      "instance": "n5_ge9",
+      "verdict": "SAT",
+      "conflicts": 294,
+      "sec": 0
+    },
+    {
+      "solver": "fastsat",
+      "instance": "n5_ge10",
+      "verdict": "UNSAT",
+      "conflicts": 5340,
+      "sec": 0.2
+    },
+    {
+      "solver": "fastsat",
+      "instance": "n7_ge14",
+      "verdict": "SAT",
+      "conflicts": 34459,
+      "sec": 1.9
+    },
+    {
+      "solver": "fastsat",
+      "instance": "n8_ge15",
+      "verdict": "SAT",
+      "conflicts": 2350,
+      "sec": 0.2
+    },
+    {
+      "solver": "fastsat",
+      "instance": "n7_ge15",
+      "verdict": "TIMEOUT",
+      "conflicts": 2692001,
+      "sec": 180,
+      "note": "mini=1 occupied; 4-config portfolio also TIMEOUT at 220s (772k-835k conflicts each under 4-way contention)"
+    },
+    {
+      "solver": "minicdcl",
+      "instance": "n7_ge14",
+      "verdict": "SAT",
+      "note": "prior run this lane"
+    },
+    {
+      "solver": "minicdcl",
+      "instance": "n7_ge15",
+      "verdict": "UNSAT",
+      "conflicts": 572840,
+      "decisions": 679001,
+      "restarts": 19,
+      "reductions": 34,
+      "wall_s": 97.2,
+      "note": "deterministic; conflicts match prior same-day run exactly"
+    },
+    {
+      "solver": "minicdcl",
+      "instance": "n8_ge15",
+      "verdict": "SAT",
+      "conflicts": 106853,
+      "sec": 7.5,
+      "note": "prior run this lane"
+    },
+    {
+      "solver": "minicdcl",
+      "instance": "n8_ge16",
+      "verdict": "TIMEOUT",
+      "note": ">1.6M conflicts at 270s (scaling calibration)"
+    }
+  ],
+  "minicdcl_fuzz": {
+    "instances": 900,
+    "mismatches": 0,
+    "model_violations": 0,
+    "pigeonhole": "PHP(3..7,holes-1)=UNSAT / PHP(2..6)=SAT all correct"
+  },
+  "fastsat_identity": {
+    "source": "research/experiments/sat-fastcdcl-20261114/scripts/fastsat.js",
+    "bytes": 16954,
+    "fetch_sha": "8bc27d03bfa38f37c866824938a5e38e687fd4e5",
+    "byte_exact_recheck": true
+  }
+}
