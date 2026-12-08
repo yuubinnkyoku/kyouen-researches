@@ -470,3 +470,61 @@ CPU-bound driver (6203).
 Epistemic state unchanged: standard 11x11 empty board UNKNOWN; all
 rows adoption-pending scratch; verdicts NOT consumed; WIN/LOSS
 adjudication chain-owner only.
+
+## Addendum 9: 9001/11426/11779 cluster staged (186th-188th prep, NOT started)
+
+Same session, ~12:20-12:35Z: staged the three 59-row zero-measured
+classes of closeout-queue ranks 29-31, completing the linked
+9001/11426/11779/8583 dup cluster (all four lanes now staged):
+
+- `_n11-186th-class9001-lane/` (rows 7663-7721, 59 rows, rank 29,
+  0 measured). Dups: backward 4 (r7666=r1748/6040, r7667=r1709/5535,
+  r7673=r1896/14338 — all unmeasured; r7693=r6407/8583
+  staged-unstarted), forward 2 (r7679=r7904/11779, r7721=r7788/11426,
+  both staged-unstarted). NO pin obligations. Legal 79..110, 0 hi=0.
+- `_n11-187th-class11426-lane/` (rows 7781-7839, 59 rows, rank 30,
+  0 measured). Dups: backward 5 (r7783=r1682/5535, r7785=r1779/6040,
+  r7819=r1901/14338 — unmeasured; r7786=r6389/8583,
+  r7788=r7721/9001 — staged-unstarted), forward 1 (r7822=r7931/11779).
+  NO pin obligations. Legal 82..110, **29 of 59 rows hi=0** (third
+  substantial hi=0 population after 8583's 30 and 14102's 26).
+- `_n11-188th-class11779-lane/` (rows 7899-7957, 59 rows, rank 31,
+  0 measured). Dups: backward 6 (r7901=r1738/6040, r7903=r1697/5535,
+  r7911=r1899/14338 — unmeasured; r7904=r7679/9001,
+  r7906=r6416/8583, r7931=r7822/11426 — staged-unstarted), forward 0.
+  NO pin obligations. Legal 89..110, 0 hi=0.
+
+Cluster topology (machine-derived at prep): the four cluster lanes
+are mutually linked by 6 intra-cluster dup pairs (r7679=r7904,
+r7721=r7788, r7822=r7931, r6407=r7693, r6389=r7786, r6416=r7906)
+and share unmeasured dup partners in classes 5535/6040/14338 (no
+lanes). Whichever cluster lane measures a shared key first creates
+the node-exact reproduction obligation for the partner lane's
+closeout (r1717 mechanism). All three lanes add 59 fresh rows each
+(177 rows total, zero verdict-inherited) — the largest clean
+fresh-measurement batch staged in this session.
+
+All three lanes: 4 sha256 pins cmp-verified chain; boundary checks
+clean (9001: r7662=6490/r7722=10738; 11426: r7780=10738/r7840=11735;
+11779: r7898=11735/r7958=12213); serving_class uniform per segment;
+facts-vs-input 59/59 exact and worklist-vs-facts awk diff 59/59
+exact per lane; dupkey awk + independent python derivations agree
+per lane; scripts adapted by ordered string replacement (bash -n OK,
+py-compile OK, stale-token sweeps clean); assembler dry-runs 59
+pending BAD=0 per lane; dry-run artifacts removed, output/ pristine
+(0 files) per lane; READMEs written.
+
+Staged-unstarted lane inventory after this addendum: 4137, 4725,
+14161 (other session), 14165, 14168, 14170, 8583, 18683, 19299,
+20417, 20423, 8816, 14102, 9001, 11426, 11779, 14171 (other
+session) — 17 lanes launch-ready, covering closeout-queue ranks
+13-24 and 29-31 (ranks 25-28 are the four running lanes).
+
+6203 lane: still running (relaunch of 10:31Z), all completed rows
+LOSS(2) two-impl node-exact so far. Launch of the staged lanes is
+future sessions' call per the claim protocol; this session's box
+keeps 1 CPU-bound driver (6203).
+
+Epistemic state unchanged: standard 11x11 empty board UNKNOWN; all
+rows adoption-pending scratch; verdicts NOT consumed; WIN/LOSS
+adjudication chain-owner only.
