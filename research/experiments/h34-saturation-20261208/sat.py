@@ -1,0 +1,481 @@
+"""Generic bitset search for maximal caps (independent dominating sets).
+
+Copied verbatim from w3q-saturation-q4-20261208/sat.py (round 54), with one
+change: the three constructors that read the symplectic board through geom.py
+(two_spaces, span_dim, minimal_stratum) are removed, because this experiment
+never builds W(3,q) -- the symplectic side of the story is already on main and
+geom.py is prime-only anyway.  Everything else, including the three Lemmas in
+the header, is the round-53 code that the tests calibrate against brute force.
+
+The functions take the graph as `adj`, a list of bitmasks, so they are
+independent of which generalized quadrangle produced it.
+"""
+
+
+from itertools import combinations
+
+
+# ---------------------------------------------------------------- basic bits
+
+
+def adj_bits(adj, mask):
+    """Union of the neighbourhoods of the members of mask."""
+    out = 0
+    m = mask
+    while m:
+        low = m & -m
+        out |= adj[low.bit_length() - 1]
+        m ^= low
+    return out
+
+
+def closed_bits(adj, mask):
+    """Union of the closed neighbourhoods (a point covers itself)."""
+    return adj_bits(adj, mask) | mask
+
+
+def is_cap(adj, mask):
+    m = mask
+    while m:
+        low = m & -m
+        i = low.bit_length() - 1
+        if adj[i] & (mask ^ low):
+            return False
+        m ^= low
+    return True
+
+
+def is_maximal(adj, n, mask):
+    """A cap is maximal iff every point outside it sees a member."""
+    return closed_bits(adj, mask) == (1 << n) - 1
+
+
+def profile(adj, n, mask):
+    """n_t = number of points outside mask adjacent to exactly t members."""
+    counts = [0] * (n + 1)
+    outside = ((1 << n) - 1) ^ mask
+    m = outside
+    while m:
+        low = m & -m
+        i = low.bit_length() - 1
+        counts[bin(adj[i] & mask).count("1")] += 1
+        m ^= low
+    return counts
+
+
+# ---------------------------------------------------------------- enumeration
+
+
+def caps_of_size(adj, n, k):
+    """All caps of size exactly k, as a list of masks (increasing vertex order).
+
+    The running `closed` is the union of the closed neighbourhoods of the
+    members; a vertex may be added exactly when it lies outside it.
+    """
+    out = []
+
+    def rec(mask, closed, start):
+        if mask.bit_count() == k:
+            out.append(mask)
+            return
+        for v in range(start, n):
+            if not (closed >> v) & 1:
+                rec(mask | (1 << v), closed | adj[v] | (1 << v), v + 1)
+
+    rec(0, 0, 0)
+    return out
+
+
+def all_caps(adj, n, max_size=None):
+    """Every cap, grouped by size.  Only for small boards (v <= 40)."""
+    out = {}
+
+    def rec(mask, closed, start):
+        out.setdefault(mask.bit_count(), []).append(mask)
+        if max_size is not None and mask.bit_count() >= max_size:
+            return
+        for v in range(start, n):
+            if not (closed >> v) & 1:
+                rec(mask | (1 << v), closed | adj[v] | (1 << v), v + 1)
+
+    rec(0, 0, 0)
+    return out
+
+
+def saturation_spectrum(adj, n):
+    """{size: [masks]} over all maximal caps.  Exhaustive; small boards only."""
+    spec = {}
+    for size, masks in all_caps(adj, n).items():
+        for mask in masks:
+            if is_maximal(adj, n, mask):
+                spec.setdefault(size, []).append(mask)
+    return spec
+
+
+# ------------------------------------------------- clearing the counting floor
+
+
+def counting_floor(q):
+    """Smallest k with k q (q+1) >= v - k, i.e. the Lemma 1 bound."""
+    v = (q + 1) * (q * q + 1)
+    k = 1
+    while k * q * (q + 1) < v - k:
+        k += 1
+    return k
+
+
+def profile_identity(q, k, counts):
+    """Check the three inclusion-exclusion identities for a maximal k-cap."""
+    v = (q + 1) * (q * q + 1)
+    s0 = sum(counts)
+    s1 = sum(t * c for t, c in enumerate(counts))
+    s2 = sum(t * (t - 1) // 2 * c for t, c in enumerate(counts))
+    return {
+        "sum_n": (s0, v - k),
+        "sum_tn": (s1, k * q * (q + 1)),
+        "sum_c2n": (s2, (q + 1) * k * (k - 1) // 2),
+        "t_max": max([t for t, c in enumerate(counts) if c] or [0]),
+        "ok": s0 == v - k
+        and s1 == k * q * (q + 1)
+        and s2 == (q + 1) * k * (k - 1) // 2,
+    }
+
+
+# ------------------------------------------------------ non-degenerate 2-spaces
+
+
+# ------------------------------------------------------- exact search, min IDS
+
+
+class Budget(Exception):
+    pass
+
+
+def find_independent_dominating(adj, n, k, node_cap=2_000_000, fix0=True,
+                                want_all=False):
+    """Exact search for a cap of size exactly k that dominates every point.
+
+    Returns dict(status, nodes, found, count).  status is "found" (search
+    stopped at the first hit unless want_all), "none" (the search completed,
+    so no such cap exists) or "budget" (node cap hit, verdict unknown).
+
+    With fix0 the vertex 0 is forced into the set, which is sound because the
+    collinearity graph is vertex-transitive; the number of all such sets is
+    then count_fixed0 * v / k.  Branching is fail-first on the undominated
+    point with the fewest possible dominators, and the bound is the greedy
+    dominator-matching lower bound: pick undominated points whose dominator
+    sets are pairwise disjoint, each needs a distinct new member.
+    """
+    full = (1 << n) - 1
+    maxdeg = max(bin(adj[i]).count("1") for i in range(n))
+    nodes = [0]
+    found = []
+    exhausted = [True]
+
+    def lower_bound(und):
+        """Greedy number of further members forced by disjoint dominators."""
+        used = 0
+        count = 0
+        cand = []
+        m = und
+        while m:
+            low = m & -m
+            u = low.bit_length() - 1
+            d = (adj[u] & ~closed_stack[-1]) | low
+            cand.append((d.bit_count(), d))
+            m ^= low
+        cand.sort()
+        for _, d in cand:
+            if d & used == 0:
+                used |= d
+                count += 1
+        return count
+
+    closed_stack = [0]
+
+    def rec(mask, closed):
+        nodes[0] += 1
+        if nodes[0] > node_cap:
+            exhausted[0] = False
+            raise Budget
+        size = mask.bit_count()
+        if closed == full:
+            if size == k:
+                found.append(mask)
+                return not want_all
+            return False
+        if size >= k:
+            return False
+        und = full & ~closed
+        if size + -(-und.bit_count() // (maxdeg + 1)) > k:
+            return False
+        closed_stack.append(closed)
+        try:
+            if size + lower_bound(und) > k:
+                return False
+        finally:
+            closed_stack.pop()
+        # fail-first: the undominated point with the fewest dominators
+        best_u, best_d, best_c = -1, None, 10 ** 9
+        m = und
+        while m:
+            low = m & -m
+            u = low.bit_length() - 1
+            d = (adj[u] & ~closed) | low
+            c = d.bit_count()
+            if c < best_c:
+                best_u, best_d, best_c = u, d, c
+            m ^= low
+        u, dom_u = best_u, best_d
+        # branch 1: put the undominated point u itself into the cap
+        if rec(mask | (1 << u), closed | adj[u] | (1 << u)):
+            return True
+        # branch 2: dominate u by one of its available neighbours
+        cand = dom_u & ~(1 << u)
+        while cand:
+            low = cand & -cand
+            cand ^= low
+            v = low.bit_length() - 1
+            if rec(mask | low, closed | adj[v] | low):
+                return True
+        return False
+
+    try:
+        if fix0:
+            rec(1, adj[0] | 1)
+        else:
+            rec(0, 0)
+    except Budget:
+        pass
+    if found:
+        status = "found"
+    elif exhausted[0]:
+        status = "none"
+    else:
+        status = "budget"
+    return {
+        "k": k,
+        "status": status,
+        "nodes": nodes[0],
+        "witness": sorted(i for i in range(n) if (found[0] >> i) & 1) if found else None,
+        "count_fixed0": len(found),
+        "count_all_estimate": len(found) * n // k if found and (len(found) * n) % k == 0 else None,
+    }
+
+
+# ------------------------------------------------------------ local search
+
+
+class Xor:
+    """Deterministic xorshift, so the run is byte-stable across platforms."""
+
+    def __init__(self, seed):
+        self.s = seed & 0xFFFFFFFF or 0x9E3779B9
+
+    def next(self):
+        x = self.s
+        x ^= (x << 13) & 0xFFFFFFFF
+        x ^= x >> 17
+        x ^= (x << 5) & 0xFFFFFFFF
+        self.s = x & 0xFFFFFFFF
+        return self.s
+
+    def below(self, n):
+        return self.next() % n
+
+
+def greedy_maximal(adj, n, rng, order=None):
+    """Grow a random cap until it saturates.  Always returns a maximal cap."""
+    mask = 0
+    adj_union = 0
+    while True:
+        free = ((1 << n) - 1) & ~closed_bits(adj, mask) & ~adj_union & ~mask
+        cand = []
+        f = free
+        while f:
+            low = f & -f
+            cand.append(low.bit_length() - 1)
+            f ^= low
+        if not cand:
+            return mask
+        mask |= 1 << cand[rng.below(len(cand))]
+        adj_union = adj_bits(adj, mask)
+
+
+def shrink_once(adj, n, mask, rng):
+    """Drop a member and repair greedily; returns a maximal cap, maybe smaller."""
+    members = [i for i in range(n) if (mask >> i) & 1]
+    if len(members) <= 1:
+        return mask
+    drop = members[rng.below(len(members))]
+    base = mask & ~(1 << drop)
+    return repair(adj, n, base, rng)
+
+
+def repair(adj, n, mask, rng):
+    """Extend mask to a cap, greedily, then saturate it."""
+    adj_union = adj_bits(adj, mask)
+    mask &= ~adj_union
+    adj_union = adj_bits(adj, mask)
+    while True:
+        free = ((1 << n) - 1) & ~closed_bits(adj, mask) & ~adj_union & ~mask
+        if not free:
+            return mask
+        cand = []
+        f = free
+        while f:
+            low = f & -f
+            cand.append(low.bit_length() - 1)
+            f ^= low
+        mask |= 1 << cand[rng.below(len(cand))]
+        adj_union = adj_bits(adj, mask)
+
+
+def shrink_search(adj, n, rounds, seed, start=None):
+    """Iterated drop-and-repair; returns {size: witness mask} for sizes seen."""
+    rng = Xor(seed)
+    mask = start if start is not None else greedy_maximal(adj, n, rng)
+    best = {mask.bit_count(): mask}
+    for _ in range(rounds):
+        mask = shrink_once(adj, n, mask, rng)
+        if not is_maximal(adj, n, mask):
+            raise AssertionError("repair produced a non-maximal cap")
+        size = mask.bit_count()
+        if size not in best:
+            best[size] = mask
+        if size == counting_floor_of(adj, n):
+            break
+    return best
+
+
+def counting_floor_of(adj, n):
+    deg = bin(adj[0]).count("1")
+    k = 1
+    while k * deg < n - k:
+        k += 1
+    return k
+
+
+# ------------------------------------------- enumeration with domination lookahead
+
+
+def enumerate_maximal_caps(adj, n, k, fix0=True, node_cap=5_000_000,
+                           keep=0, on_cap=None):
+    """Enumerate every maximal cap of size exactly k.
+
+    Unlike find_independent_dominating this walks caps in increasing vertex
+    order and prunes with a domination lookahead: an undominated point u can
+    only ever be dominated by a future member v >= start that is not adjacent
+    to any current member.  If no such v exists, the branch is dead.  This is
+    what makes a complete (not merely heuristic) census of small maximal caps
+    affordable.  With fix0 the search is restricted to caps containing vertex
+    0: the total count is then count * v / k by vertex-transitivity.
+    """
+    full = (1 << n) - 1
+    nodes = [0]
+    count = [0]
+    exhausted = [True]
+    samples = []
+
+    def lookahead_ok(closed, start, mask):
+        und = full & ~closed
+        m = und
+        # candidate future members: vertices >= start outside `closed`
+        avail = full & ~closed & ~((1 << start) - 1)
+        while m:
+            low = m & -m
+            u = low.bit_length() - 1
+            if (adj[u] & avail) == 0 and not (avail >> u) & 1:
+                return False
+            m ^= low
+        return True
+
+    def rec(mask, closed, start):
+        nodes[0] += 1
+        if nodes[0] > node_cap:
+            exhausted[0] = False
+            raise Budget
+        size = mask.bit_count()
+        if size == k:
+            if closed == full:
+                count[0] += 1
+                if on_cap is not None:
+                    on_cap(mask)
+                if len(samples) < keep:
+                    samples.append(sorted(i for i in range(n) if (mask >> i) & 1))
+            return
+        if not lookahead_ok(closed, start, mask):
+            return
+        for v in range(start, n):
+            if not (closed >> v) & 1:
+                rec(mask | (1 << v), closed | adj[v] | (1 << v), v + 1)
+
+    try:
+        if fix0:
+            rec(1, adj[0] | 1, 1)
+        else:
+            rec(0, 0, 0)
+    except Budget:
+        pass
+    total = count[0] * n // k if fix0 and (count[0] * n) % k == 0 else None
+    return {
+        "k": k,
+        "fix0": fix0,
+        "count_fixed": count[0],
+        "count_all": total,
+        "nodes": nodes[0],
+        "exhausted": exhausted[0],
+        "samples": samples,
+    }
+
+
+def shrink_multi(adj, n, rounds, seed, start=None, drop_max=3):
+    """Destroy several members and repair with maximum-coverage choices.
+
+    A single drop can never shrink a maximal cap, because the repair adds back
+    the first point that restores saturation.  Dropping r members at once and
+    then always choosing the available point that dominates the most still
+    undominated points gives the repair a chance to finish with fewer members.
+    Every returned set is asserted maximal, so a size found here is a witness.
+    """
+    rng = Xor(seed)
+    mask = start if start is not None else greedy_maximal(adj, n, rng)
+    best = {mask.bit_count(): mask}
+    full = (1 << n) - 1
+    for _ in range(rounds):
+        members = [i for i in range(n) if (mask >> i) & 1]
+        r = 2 + rng.below(drop_max - 1)
+        r = min(r, len(members) - 1)
+        if r < 2:
+            break
+        drop = set()
+        while len(drop) < r:
+            drop.add(members[rng.below(len(members))])
+        base = mask
+        for i in drop:
+            base &= ~(1 << i)
+        closed = closed_bits(adj, base)
+        # repair: always take the available point covering the most new points
+        while closed != full:
+            und = full & ~closed
+            avail = full & ~closed
+            best_v, best_gain = None, -1
+            a = avail
+            while a:
+                low = a & -a
+                v = low.bit_length() - 1
+                gain = bin(adj[v] & und).count("1")
+                if gain > best_gain:
+                    best_v, best_gain = v, gain
+                a ^= low
+            if best_v is None:
+                break
+            base |= 1 << best_v
+            closed |= adj[best_v] | (1 << best_v)
+        if not is_maximal(adj, n, base):
+            continue
+        mask = base
+        size = mask.bit_count()
+        if size < min(best):
+            best[size] = mask
+    return best
