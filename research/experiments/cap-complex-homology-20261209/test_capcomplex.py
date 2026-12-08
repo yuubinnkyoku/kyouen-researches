@@ -349,6 +349,19 @@ class TestDoily(unittest.TestCase):
                          [1, 10, 0, 0, 0])
         self.assertEqual(self.payload["betti"], [1, 0, 10, 0, 0])
 
+    def test_relative_homology_is_the_trapped_caps(self):
+        # All caps outside M have size 3 = tau, so the quotient complex is
+        # concentrated in degree 2 with zero differential: Z^20.
+        rel = self.payload["relative"]
+        self.assertEqual(rel["f_vector"], [0, 0, 20, 0, 0])
+        self.assertEqual(rel["betti"], [0, 0, 20, 0, 0])
+        self.assertEqual(rel["betti"][2], rel["trapped_total"])
+        self.assertTrue(rel["single_size_trapping"])
+        # and the long exact sequence agrees: beta_2(Delta) + beta_1(M) = 20
+        self.assertEqual(self.payload["betti"][2]
+                         + self.payload["maxcap_complex"]["betti"][1],
+                         rel["trapped_total"])
+
 
 class TestGQ24(unittest.TestCase):
 
@@ -381,6 +394,16 @@ class TestGQ24(unittest.TestCase):
         beta_m = self.payload["maxcap_complex"]["betti"]
         degree = self.payload["maxcap_complex"]["tau"] - 1
         self.assertEqual(beta[degree] + beta_m[degree - 1], trapped)
+
+    def test_relative_homology_computed_directly(self):
+        rel = self.payload["relative"]
+        self.assertEqual(rel["betti"], [0, 0, 0, 0, 216, 0])
+        self.assertEqual(rel["betti"][4], rel["trapped_total"])
+        self.assertTrue(rel["single_size_trapping"])
+
+    def test_relative_homology_vanishes_below_tau_minus_1(self):
+        rel = self.payload["relative"]["betti"]
+        self.assertEqual(rel[:4], [0, 0, 0, 0])
 
 
 class TestEnumerationOracle(unittest.TestCase):

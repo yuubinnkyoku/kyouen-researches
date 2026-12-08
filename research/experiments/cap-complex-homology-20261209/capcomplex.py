@@ -234,12 +234,20 @@ def subcomplex_generated(maxcaps, alpha):
     return levels
 
 
-def boundary_columns(levels, j, p=2):
+def boundary_columns(levels, j, p=2, strict=True):
     """Columns of the boundary d_j : C_j -> C_{j-1}.
 
     ``levels[s-1]`` holds the s-faces, so d_j is indexed by the (j+1)-faces and
     takes values on the j-faces.  Over F_2 a column is an int; over F_p it is a
-    dict row -> coefficient, with all coefficients +-1.
+    dict row -> coefficient.
+
+    The sign over F_p is the standard simplicial one, (-1) to the position of
+    the omitted vertex among the sorted vertices of the face, and not the
+    enumeration order of ``submasks``; the two differ, and only the standard
+    choice gives d^2 = 0.
+
+    ``strict=False`` is for the *relative* complex C_*(Delta)/C_*(M), where a
+    boundary term that lands in M is a zero column entry rather than an error.
     """
     lower = {mask: i for i, mask in enumerate(levels[j - 1])}
     columns = []
@@ -247,16 +255,26 @@ def boundary_columns(levels, j, p=2):
         if p == 2:
             col = 0
             for sub in submasks(mask, j):
-                col |= 1 << lower[sub]
+                row = lower.get(sub)
+                if row is None:
+                    assert not strict, ("face missing its facet", mask, sub)
+                    continue
+                col |= 1 << row
         else:
             col = {}
-            for i, sub in enumerate(submasks(mask, j)):
-                col[lower[sub]] = 1 if i % 2 == 0 else p - 1
+            for sub in submasks(mask, j):
+                row = lower.get(sub)
+                if row is None:
+                    assert not strict, ("face missing its facet", mask, sub)
+                    continue
+                omitted = mask ^ sub
+                position = popcount(mask & (omitted - 1))
+                col[row] = 1 if position % 2 == 0 else p - 1
         columns.append(col)
     return columns
 
 
-def betti_numbers(levels, p=2):
+def betti_numbers(levels, p=2, strict=True):
     """Betti numbers of a finite simplicial complex over F_p, and the ranks.
 
     beta_i = dim C_i - rank d_i - rank d_{i+1}, with d_0 = 0.  Only the rank of
@@ -268,17 +286,36 @@ def betti_numbers(levels, p=2):
     # and d_depth is the zero map out of C_depth = 0.
     ranks = {0: 0, depth: 0}
     for j in range(1, depth):
-        ranks[j] = rank2(boundary_columns(levels, j, 2)) if p == 2 \
-            else rank_mod_p(boundary_columns(levels, j, p), p)
+        ranks[j] = rank2(boundary_columns(levels, j, 2, strict)) if p == 2 \
+            else rank_mod_p(boundary_columns(levels, j, p, strict), p)
     betti = []
     for i in range(depth):
         betti.append(len(levels[i]) - ranks[i] - ranks[i + 1])
     return betti, ranks
 
 
+def relative_levels(levels, m_levels):
+    """Faces of Delta outside M, grouped by size.
+
+    These carry the quotient chain complex C_*(Delta)/C_*(M), whose homology is
+    the relative homology H_*(Delta, M) by definition of the latter.
+    """
+    out = []
+    for size in range(1, len(levels) + 1):
+        inside = set(m_levels[size - 1]) if size <= len(m_levels) else set()
+        out.append(sorted(set(levels[size - 1]) - inside))
+    return out
+
+
+def relative_betti(levels, m_levels):
+    """Betti numbers of the pair (Delta, M), computed on the quotient complex."""
+    rel = relative_levels(levels, m_levels)
+    betti, ranks = betti_numbers(rel, strict=False)
+    return betti, ranks, rel
+
+
 def euler_from_faces(levels):
     return sum((-1) ** i * len(levels[i]) for i in range(len(levels)))
-
 
 def euler_from_betti(betti):
     return sum((-1) ** i * b for i, b in enumerate(betti))
@@ -388,6 +425,25 @@ def analyse(name, nerve_budget=4_000_000, prime_probe=False,
         (name, "tau-2 Betti is not bounded by M", betti[tau - 2],
          m_betti[tau - 2])
 
+    # The relative homology, computed on the quotient complex and not derived
+    # from the long exact sequence, so the two can be compared.
+    rel_betti, rel_ranks, rel_levels = relative_betti(levels, m_levels)
+    rel_f_vector = [len(level) for level in rel_levels]
+    rel_chi = check_euler("Delta,M", levels=rel_levels, betti=rel_betti,
+                          what=name)
+    assert rel_chi == chi - m_chi, (name, "relative Euler characteristic")
+    # Fact (B) in chain-level form: nothing survives below degree tau-1.
+    for i in range(0, max(0, tau - 1)):
+        assert rel_betti[i] == 0, (name, "relative homology below tau-1", i,
+                                   rel_betti[i])
+    # If the only caps outside M have size exactly tau, the relative complex is
+    # concentrated in degree tau-1 with zero differential, so its homology is
+    # free on the trapped caps.  Check that against the enumeration.
+    if all(u == 0 for i, u in enumerate(uncovered) if i + 1 != tau):
+        assert rel_betti[tau - 1] == sum(uncovered), \
+            (name, "relative group is not the trapped caps", rel_betti[tau - 1],
+             sum(uncovered))
+
     nerve, nerve_info = nerve_levels(maxcaps, n, subset_budget=nerve_budget)
     nerve_payload = None
     if nerve is not None:
@@ -429,6 +485,15 @@ def analyse(name, nerve_budget=4_000_000, prime_probe=False,
             "uncovered_by_size": uncovered,
             "tau": tau,
             "betti_agreement_below_tau_minus_2": agree,
+        },
+        "relative": {
+            "f_vector": rel_f_vector,
+            "betti": rel_betti,
+            "boundary_ranks": {str(j): r for j, r in sorted(rel_ranks.items())},
+            "euler": rel_chi,
+            "trapped_total": sum(uncovered),
+            "single_size_trapping": all(
+                u == 0 for i, u in enumerate(uncovered) if i + 1 != tau),
         },
         "nerve": nerve_payload,
     }
