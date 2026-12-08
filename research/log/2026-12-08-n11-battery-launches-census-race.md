@@ -169,3 +169,34 @@ Verdicts NOT consumed; 11x11 UNKNOWN.
   kit; 220th unclaimed at push time).
 
 Verdicts NOT consumed; 11x11 UNKNOWN.
+
+
+## 7. r1816 100M battery complete and published (03:4xZ update)
+
+- **r1816 100M battery COMPLETE 03:39:16Z
+  (BATTERY100M_ALL_COMPLETE)**, in a single driver window
+  (03:30:36Z-03:39:16Z, no reset, complete log): gate 4/4
+  node-exact result=1 @33,667,673 nodes (wallS 68/65/67/64); third
+  A/B node-identical result=1 @40,052,920, clean (wallS
+  110.59/111.10). Two-implementation agreement. r1816 (class
+  11641, key 1152921504606912512:34359742468, legal 99), the
+  second gate-indef-30m row found by the ~03:1xZ census, resolves
+  decisively to result=1 at the 100M budget. Kit published:
+  research/experiments/n11-indef100m-battery-class11641-r1816-two-hundred-twenty-first-host/
+  (commit e28de25b, 03:43:17Z;
+  scripts/verify-battery100m-r1816.py gates V1-V7 all PASS;
+  fetch-back verified byte-identical).
+- With this, every gate-indef-30m row measured and published as of
+  the census time has a decisive 100M escalation: r2023 result=2
+  and r1816 result=1 (this session), plus the 170th/177th/180th/
+  188th/189th/194th/197th/211th batteries. In-flight lanes may
+  still produce NEW gate-indef-30m rows.
+- Concurrent-session note: the 02:55Z session published its
+  class-11490 segment 1451-1505 battery as the 222nd kit
+  (61f25723/1b52a07a/22be74c7, 03:40-03:41Z) while this session
+  assembled the r1816 kit; no ordinal or path collision (this
+  session's kits are all 221st; the "222nd" in the r1816 battery's
+  staging directory name was a nominal label, disclosed in the kit
+  README).
+
+Verdicts NOT consumed; 11x11 UNKNOWN.
