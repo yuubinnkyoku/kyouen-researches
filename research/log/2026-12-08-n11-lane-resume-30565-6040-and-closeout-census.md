@@ -102,3 +102,51 @@ and is the closeout queue's #2 with only 3 rows remaining
 its driver (setsid, resume-safe, pins re-verified) as soon as its own
 30565 driver completes (core budget: 2). Other sessions should not
 relaunch 11490.
+
+## 6. Final results and publications (this session, closeout edition)
+
+- **30565 closeout + 220th host kit**: LANE30565_DONE 03:25:20Z;
+  53/53 rows, WIN 47 / LOSS 6 [1024,1029,1032,1041,1065,1067] /
+  INDET 0, two-impl 53/53, BAD=0, gate 30M escalations 12 rows, gate
+  node sum 572,021,099 / third 674,105,991, k18cal exact. Kit
+  published in 3 commits (f077d036 core / 05186f40 inputs / b7f95b0a
+  outputs), 69 files, fetch-back 69/69 git blob sha1 exact.
+- **Census repair (444e6e2a)**: consistent edition of 61283d51 after
+  the concurrent-rewrite incident (section 4); one final clean gather,
+  both scripts re-run, all PASS node-exact, FAIL 0. Class 23960
+  row+key-secured (29th), class 30565 row+key-secured (30th), dup
+  groups [968,2099] and [945,2040] closed (13 closed groups total),
+  row-secured 30 == key-secured 30, free cross-class completions 0,
+  measured keys 1,762/59,962. Closeout queue after the census:
+  11490(2) > 6040(10) > 22637(12) > 11641(15) > 25835(19) > 34912(48).
+- **11490 closeout + 222nd host kit**: this session relaunched the
+  dead lane's final driver generation 03:26:16Z (SKIP guards verified;
+  6 generations total in the lane log, 76 SKIP lines, no
+  duplicate-driver incident). LANE11490_DONE 03:37:02Z; 55/55 rows,
+  WIN 4 [1452,1480,1485,1502] / LOSS 51 / INDET 0, two-impl 55/55,
+  BAD=0; gate 30M escalation 1 row (r1485 WIN(1) @21,067,372); third
+  pairs at 30M cap 2 rows (r1462 LOSS(2) @16,566,437; r1485 WIN(1)
+  @25,139,066); gate node sum 301,874,962 / third 350,321,177; k18cal
+  exact. Kit published in 3 commits (61f25723 core / 1b52a07a inputs /
+  22be74c7 outputs), 71 files, fetch-back 71/71 git blob sha1 exact.
+  Class 11490 becomes the 31st secured class pending the next
+  census machine-confirmation (bookkeeping only; verdicts NOT
+  consumed).
+- **Ordinal record (honest)**: at the 222nd push (03:40:48-03:41:08Z)
+  the published ordinals were the 219th, this session's 220th, and two
+  parallel kits both labeled 221st (9a700df3 third-60M battery,
+  32e8738d r2023 100M battery); 222nd was the next free number above
+  the highest published. AFTER the 222nd push the parallel session
+  published a THIRD kit labeled 221st (e28de25b, r1816 100M battery,
+  03:43:17Z) - that ordinal collision is on the parallel side and is
+  disclosed here; this session's 222nd remains valid.
+- **11641 lane**: claimed and relaunched by the parallel session
+  (d5a651b5, 03:44:30Z); this session does not touch it.
+- **6040 lane (this session, ongoing)**: r1771 WIN(1) gate @17,242,513
+  (30M) / third @20,555,951; r1772 LOSS(2) @6,283,616 / third
+  @7,262,990; r1773 LOSS(2) @20,213,965 (30M) / third @23,992,052;
+  r1774 in flight (30M escalation) at 03:50Z. Driver alive and
+  resume-safe; left running for the next session generation.
+- Standard 11x11 empty board: **UNKNOWN** at session end. 19 roots,
+  two-stone root {60,27}, third move {100,108}, S2 and every closure
+  class UNKNOWN. No verdict consumed anywhere in this session.
