@@ -1,0 +1,13 @@
+[1] MANIFEST pins: 9/9 fetched files match sha256-exact (missing pins: 0)
+[2] queue rows: 55 rows, contiguous 1946..2000 OK
+[3] gate re-parse: 55/55 rows resolved with 4/4 node-exact passes (wall_s excluded); BAD=0
+[4] k18cal: gate 2 passes OK [expect 88,0,15000000,2,2794769 x2 node-exact], third prefix OK [expect third,k18cal,5,88,88,2,3206199,1825665]
+[5] third re-parse: 55/55 rows A/B node-identical at the resolving cap, result agrees with gate; BAD=0
+[6] results CSV cross-check: 55/55 rows agree with independent re-derivation; BAD=0
+[7] tally: win=4 loss=51 indef=0 win_rows=[1948, 1949, 1982, 1998]
+    claim 'win=4 loss=51 indef=0': PASS
+    claim 'win_rows=[1948, 1949, 1982, 1998]': PASS
+    claim 'indef_rows=[]': PASS
+    claim 'two_impl 55/55': PASS
+    claim 'measured=55 pending=0': PASS
+[8] OVERALL: ALL PASS (verdicts NOT consumed; rows remain adoption-pending scratch)
