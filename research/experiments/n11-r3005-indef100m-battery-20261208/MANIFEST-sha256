@@ -1,0 +1,25 @@
+# MANIFEST-sha256 - n11-r3005-indef100m-battery-20261208 (result kit)
+# sha256 of the published file bytes; verify with: sha256sum <file>
+552ab427f5f8842563a7abcd046f401c38db00d13df9e9e025c95c9c1cd2d86a  scripts/battery100m_r3005.sh
+19db0beff7c7ce63d2eb4910e6239e5fd45155c83af7eeda32dcd857f3bfe190  input/r3005.input.csv
+40a6aa78aa4eb7696b06347057d89e6baea2181a60cc0391759234b88ffb2629  input/k18.input.csv
+71398b2f53daa1c1dc1549ae01999f4a188087f21febd941f4f8e67658cee6e4  output/battery100m_r3005.log
+dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22  output/k18cal.gate.ok
+1c14d04ce8aa9b9508ab9cfc42572cc2206c8e16911d3d3c2b7b58323d110bdf  output/k18cal.pp1.out
+eb87772a035a62e903c2227040cb4655485ce752a3a05f6fc15759b68c4a5f8e  output/k18cal.pp2.out
+6d434794a02973531c2d9e2372edfb719ac1f866e0a0072ba5a5b755284f2356  output/k18cal.third.txt
+8ef378fcefe42d2e465ff93d2b95717759bc29f9a5d2c17d596daba18e103328  output/r3005.100000000.pp1.out
+3d21b0bc62d317675bf68f6cd89616f536e0b0946b923409dcd57b0a55cae123  output/r3005.100000000.pp2.out
+805257efcfa9478215005f85d30b79aae18515e76062aba90a8c2c70011200ba  output/r3005.100000000.pp3.out
+3d21b0bc62d317675bf68f6cd89616f536e0b0946b923409dcd57b0a55cae123  output/r3005.100000000.pp4.out
+46f85bccc30a8b1fa0ff04a26fa6b880ad4a0970a4c2ea60aab4034bf985a145  output/r3005.done
+820778ae98b05a3354d2c0809db209865a5763ce3b430416c12aa9999a966362  output/r3005.third.A.100000000
+a41deea1a50a6d0d944fb840d6ad9f0368e906f5b4b28a3055f50fc19df8a15d  output/r3005.third.B.100000000
+6e89ff1ceaa041de0db59ee4f03ead0bda8fe8d38fde99d2b9476def17167bdc  output/r3005.third.done
+# not published as files (0 bytes each, all six stderr captures):
+#   e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  k18cal.pp1.err k18cal.pp2.err r3005.100000000.pp1-4.err
+# not published (14,559,624 bytes; fleet binary pinned in the pre-registration log):
+#   36542394eb3f7ab0134d063626afde375f31f9569fb9254f6e28ffed4702b7fb  bin/host_bin
+# not duplicated (byte-identical to n11-k07-958080-thirdimpl-20261129/scripts/third_impl.js):
+#   08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998  third_impl.js
+# note: pp2.out and pp4.out are byte-identical (incl. integer wall_s=302); see README disclosure.
