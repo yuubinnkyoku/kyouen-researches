@@ -150,3 +150,21 @@ FLUSH は全て REFUSED (violated>0・full-catalog 再検査付き)。
   ヒューリスティック。decide は完走でない限り値を確定しない。
   標準 11×11 空盤・19 roots・全 closure class は全時点 UNKNOWN・
   verdict 不消費・check.py/build.py 未実行 (repo checkout なし・慣例開示)。
+
+## 25 点 witness の極大性 (12:28Z・厳密)
+
+- extend_any.js (catalog-based・k=1..2 完全拡張探索) を
+  witness_2_7_8_25.json に適用: **step-1 addable points = 0**・
+  k=1・k=2 とも witness 0 (dfs_nodes=0・全 k≥1 で自明陰性)。
+  → **25 点 witness は B(2,7,8) 内で極大**。
+- 独立検証: catalog-free Python Fraction で候補 87 点 ×
+  C(25,3)=2,300 triple を全検査・addable 0 (両手法一致)。
+  証拠: extend_2_7_8_25.json。
+- 含意: K_circ(2,7,8)=26 ならば任意の 26 点 safe 配置は本 witness と
+  共有点 ≤24。(2,7,9) の 27 点 witness が B(2,7,9) で極大だった
+  (round14 補完) と同じ挙動。極大性は K=25 の非証明傍証 (1 追加)。
+- 決定は引き続き T26_278 decide 完走時 (2026-12-08T12:28:33.860Z 時点: yielded=601・
+  processed=528・0 解・driver 稼働中)。
+- エピステミック状態: 極大性は完全探索による厳密主張。K の値の確定は
+  decide 完走による。標準 11×11 空盤・19 roots は全時点 UNKNOWN・
+  verdict 不消費。

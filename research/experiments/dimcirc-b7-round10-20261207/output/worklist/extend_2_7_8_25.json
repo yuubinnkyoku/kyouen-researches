@@ -1,0 +1,14 @@
+{
+ "tool": "extend_any.js (catalog-based, k=1..2 complete extension search) + independent catalog-free Python Fraction step-1 check",
+ "base_witness": "witness_2_7_8_25.json",
+ "box": [
+  2,
+  7,
+  8
+ ],
+ "result": "MAXIMAL: addable_points=0 at step 1; k=1 and k=2 extensions both 0 witnesses (0 dfs_nodes). No 26-point safe set contains this 25-witness.",
+ "implication": "If K_circ(2,7,8)=26, every 26-point safe config shares at most 24 points with this witness. Consistent with (2,7,9) 27-witnesses being maximal in B(2,7,9) (round14). Non-proof of K=25: other 26-configs may exist; T26_278 decide settles.",
+ "catalog_quads": 30716,
+ "levels": null,
+ "cross_check": "catalog-free Fraction Python: 87 candidates x C(25,3)=2300 triples, 0 addable - agrees"
+}

@@ -120,6 +120,11 @@ T24_277 は yielded 20,111 / processed 10,066 が正しい。
   (10:51Z takeover・state 15 秒保存)。greedy 700k + 構造強制 SA 76M+ iters
   は 26 点未到達 (ヒューリスティック陰性・K=25 側の傍証・round22b log 参照)。
   T=25 は SA 120s で発見の対照あり。
+  **【12:28Z 追記・厳密】25 点 witness は B(2,7,8) 内で極大**
+  (extend_2_7_8_25.json・extend_any.js k=1..2 完全探索: step-1 addable=0・
+  k=1,2 とも 0 witness・catalog-free Python Fraction 87×C(25,3) 独立一致)。
+  (2,7,9) の 27 点 witness と同様の極大性。K=26 とすれば全 26 点解は
+  本 witness と共有点 ≤24 (非証明の K=25 傍証が更に 1 つ追加)。
 - **b=7 列 m=11,12 sweep (r19 セッション所有・08:46Z)**: (2,7,11) は予算
   min(m+19,42)=30・既知下界 28 (witness_2_7_10_28 の id 保存埋め込み)。
   (2,7,12) は予算 31。埋め込み拡張 (scan_addable) + greedy (warm) で
