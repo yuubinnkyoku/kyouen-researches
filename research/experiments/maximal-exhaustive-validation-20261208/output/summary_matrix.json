@@ -283,6 +283,54 @@
     "8": 2
    },
    "total_configs": 16
+  },
+  {
+   "N": 8,
+   "K": 4,
+   "status": "DONE",
+   "nodes": 5436,
+   "orbits": 0,
+   "orbit_sizes": {},
+   "total_configs": 0
+  },
+  {
+   "N": 8,
+   "K": 5,
+   "status": "DONE",
+   "nodes": 83342,
+   "orbits": 0,
+   "orbit_sizes": {},
+   "total_configs": 0
+  },
+  {
+   "N": 8,
+   "K": 6,
+   "status": "DONE",
+   "nodes": 934240,
+   "orbits": 0,
+   "orbit_sizes": {},
+   "total_configs": 0
+  },
+  {
+   "N": 8,
+   "K": 7,
+   "status": "DONE",
+   "nodes": 11495102,
+   "orbits": 0,
+   "orbit_sizes": {},
+   "total_configs": 0
+  },
+  {
+   "N": 7,
+   "K": 8,
+   "status": "DONE",
+   "nodes": 9476562,
+   "orbits": 3722,
+   "orbit_sizes": {
+    "4": 6,
+    "8": 3716
+   },
+   "total_configs": 29752
   }
  ],
  "published_reference": {
@@ -326,6 +374,16 @@
    "n7k8_rot2leader": "safe+maximal",
    "n7k8_nocollin1": "safe+maximal",
    "n7k8_nocollin2": "safe+maximal"
+  },
+  "K0032_n8_k4_k7": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "K1226_n7k8_bounded_census": {
+   "leaders": 331,
+   "subset_of_K1907": "331/331"
   }
  }
 }
