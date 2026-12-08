@@ -1,0 +1,113 @@
+{
+ "round": "round24 addendum (2026-12-08)",
+ "kind": "SA negative runs (heuristic, NOT a proof of non-existence)",
+ "tool": "anneal_2bm_gen.js (published r23 version, unmodified)",
+ "runs": [
+  {
+   "box": [
+    2,
+    6,
+    10
+   ],
+   "T": 26,
+   "seeds": [
+    12345,
+    777,
+    424242,
+    31337,
+    55555,
+    80808
+   ],
+   "iters_per_seed": "1.5M-2M",
+   "best_violated": 1,
+   "note": "6 seeds all failed; combined with K1846 greedy 180k negative + maximal embedding, K_circ(2,6,10)=25 hypothesis strengthened (cell stays {25,26})"
+  },
+  {
+   "box": [
+    2,
+    7,
+    10
+   ],
+   "T": 29,
+   "seeds": [
+    12345,
+    777,
+    424242
+   ],
+   "iters_per_seed": "1.8M",
+   "best_violated": 5,
+   "note": "cell stays {28,29}"
+  },
+  {
+   "box": [
+    2,
+    7,
+    11
+   ],
+   "T": 30,
+   "seeds": [
+    12345,
+    777,
+    424242
+   ],
+   "iters_per_seed": "1.8M",
+   "best_violated": 2,
+   "note": "cell stays {29,30} after T=29 witness found"
+  },
+  {
+   "box": [
+    2,
+    7,
+    12
+   ],
+   "T": 30,
+   "seeds": [
+    12345,
+    777,
+    424242,
+    31337,
+    91001,
+    55555,
+    80808
+   ],
+   "iters_per_seed": "1.5M-1.8M",
+   "best_violated": 1,
+   "note": "7 seeds all failed at best=1; T=31 also negative (3 seeds, best=3). Cell stays {29,30,31}"
+  },
+  {
+   "box": [
+    2,
+    7,
+    12
+   ],
+   "T": 31,
+   "seeds": [
+    12345,
+    777,
+    424242
+   ],
+   "iters_per_seed": "1.8M",
+   "best_violated": 3,
+   "note": "budget target negative"
+  },
+  {
+   "box": [
+    2,
+    7,
+    13
+   ],
+   "T": 32,
+   "seeds": [
+    12345,
+    777,
+    424242,
+    31337,
+    91001
+   ],
+   "iters_per_seed": "1.5M-1.8M",
+   "best_violated": 2,
+   "note": "5 seeds all failed; cell stays {31,32} after T=31 witness found"
+  }
+ ],
+ "observation": "b=7 budget targets m=10..13 are SA-resistant (best 1-5 across 3-7 seeds each), in sharp contrast with b=6 m=11..17 where every budget target was found within 4 seeds. Together with the proven deficit at (2,7,9)=27 [K1852], this suggests the corrected conjecture 'm>=b+3 budget equality' fails for b=7: the first column with a deficit band that appears real under structure-forced SA. (2,6,10) similarly resists 6 seeds + greedy 180k + maximal embedding. All non-proof."
+}
