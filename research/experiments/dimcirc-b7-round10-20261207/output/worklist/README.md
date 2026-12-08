@@ -506,3 +506,15 @@ T=28 で witness が見つかれば K=28 (予算等号) で予測は即否定。
    （greedy 100k で 23 未発見・T=24 decide が次の一手）。
    → items/K1851-small-boxes-budget-equality.md
    （witness 3・wcheck 3・greedy 4・decide 解リスト 3・log 追記2）。
+
+## round18 追記3 (2026-12-08 09:36Z・T24_268 事前登録: (2,6,8) T=24 decide・r18 所有)
+
+1. **T24_268 ((2,6,8) T=24 decide・r18 セッション所有・09:30:48Z 起動)**:
+   SYM_REDUCE kept=67・**34 orbit representatives**。09:35Z 時点 9/34・0 解
+   (~28s/代表元・c0=1574)。**事前予測**: 0 解なら K_circ(2,6,8) ∈ {22, 23}
+   （予算 24。b=6 が m=b+2 例外帯（b ≥ 5 連続）なら 23 = 予算−1・
+   greedy 100k restarts で 23 未発見なので 22 = 予算−2 も除外不能）・
+   解ありなら K = 24（予算等号・b ≤ 4 と同じ挙動）。
+   K1851 の例外帯下端 b=5 に対し b=6 が連続帯か島（b=5,7 のみ）かを分ける。
+   下界 22 は greedy witness（greedy_2_6_8_T23.json・best 22）。
+   state: output/worklist/T24_268.state.json・driver268.log。
