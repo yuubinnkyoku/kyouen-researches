@@ -481,3 +481,17 @@ T=28 で witness が見つかれば K=28 (予算等号) で予測は即否定。
    1 個だが sliceConfigs 列挙が 900s で未完（(2,7,10) T=29 と同型）。
 6. **T28_279**: r18 引継ぎ（ebc92d2b）は有効・driver 生存（上記反論）。
    詳細は log/2026-12-08-dimcirc-worklist-round18-sumpack-refinement.md。
+
+## round18 追記 (2026-12-08 09:27Z・K1850: 対和パッキングの全称化・regime-3 基底のパラメトリック構成)
+
+1. **K1850 (全称構成定理・proved)**: regime-3 基底 (b,3b+2) のパラメトリック
+   構成を発見（P2(1) 起点の P2↔P5 交互帰納・シフト +3 + 定数充填行
+   {[0,1,2],[1,3,5]} / {[0,1,3],[0,5,6]}・欠落値 2/5 交互・純集合代数で証明）。
+   K1849 の L1-L4 と合わせ、対和パッキングの N=予算 実行可能性が
+   **全 1 ≤ b ≤ m（m 上界なし）** に拡張。対和条件からはどのセルでも
+   予算−1 が導けないことが無制限に確定（K1849 の m ≤ 182 限定を除去）。
+   検証: JS/Python 二重（基底 b ≤ 2000）・sweep 380,099 + 180,900 セル全 OK・
+   極点セル (10000,100000)・(2,10^6) 等すべて OK。
+   → items/K1850-sumpack-universal-parametric.md
+   （sumpack_r3param.js・sumpack_r3param_verify.py・sumpack_universal3.js・
+   univ3_sweep_*.json・univ3_spots.txt）。
