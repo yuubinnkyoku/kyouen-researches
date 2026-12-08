@@ -1,4 +1,4 @@
-# dimcirc round35d (2026-12-08 20:3x-20:5xZ) — (2,8,13)/(2,8,12) 編集シェル完全排除（K1902）・r35d セッション所有
+# dimcirc round35d (2026-12-08 20:3x-20:5xZ) — (2,8,13)/(2,8,12) 編集シェル完全排除（K1905）・r35d セッション所有
 
 ## 背景
 
@@ -92,4 +92,15 @@ K1898 の手術列挙手法を b=8 m=12/13 に系統的に適用した。
   surgery_2812_W_33.json・surgery_2812_Wb_33.json・
   surgery_crosscheck_2813.json（以上 output/worklist/）
 - scripts: surgery_ext_2813.js・surgery_ext_k.js
-- K item: K1902-2bm-2813-2812-editshell-exclusions.md
+- K item: K1905-2bm-2813-2812-editshell-exclusions.md
+
+## 補記（K 番号衝突と修正・開示）
+
+- 本 round の最初の出版コミット (de2459c1) は項目を K1902 として出版
+  したが、並走する r36 セッションが数分前に自分の (2,7,8) = 25 決定
+  を K1901 → K1902 に改名済みだった（検索 index の未反映で事前
+  確査では 0 hit・r36 の df285456 と本 commit の間の競合）。
+- 修正: 本項目を K1902 → **K1905** に改名（K1903/K1904 は s11 レーン
+  使用済み・9c7890b2）。旧 K1902-2bm-2813-2812-editshell-exclusions.md
+  は削除。r36 の K1902-2bm-278-25cap-decided.md は正しい K1902 として
+  存続。
