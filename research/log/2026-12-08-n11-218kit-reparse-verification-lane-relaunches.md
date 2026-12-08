@@ -86,3 +86,60 @@ vs 9/9 for the 16686 re-parse).
   resume candidates remain 16513 (20/53), 11490 (14/55), 34912
   (6/54), 5160 (5/55), 14743 (3/55), 15453/16008/23966 (staged,
   not yet launched).
+
+## 4. DEFECT FOUND AND REPAIRED: the aa10c571 README restoration was truncated (root README.md now fully restored)
+
+While verifying the mis-root incident repair (second-host check that the
+repo root is back to the pre-incident set), the root listing matched
+(26/26 entries, no strays) but the root README.md did NOT:
+
+- True pre-incident README (at `4cfe204d`/`3179459f`, unchanged since
+  `14de6150` 2026-11-25): **79,102 bytes / 49,965 chars / 205 lines**,
+  sha256 `1bedfffac517b216...`.
+- README at the repair commit `aa10c571` (and at HEAD before this
+  session's fix): **62,789 bytes / 39,453 chars / 137 lines** — exactly
+  the first 137 lines. Missing: generated-table rows K0802, K0803,
+  K0804, K0805, K0807, K0810, K0811, K0813, K0815, K0830, K0855, the
+  `<!-- END GENERATED SOLUTION STATUS -->` marker, and the entire
+  static tail (読み方 / リポジトリ構成 / ビルドと検査 / English
+  sections). The repair session's claim "restored byte-identical to
+  the state at 3179459f" was therefore FALSE.
+
+**Root cause (identified and measured):** the ~64KB single-call read
+cap is BYTE-based. Reading the 79,102-byte UTF-8 file through the
+capped tool returns a line-boundary prefix of 62,789 bytes = 39,453
+chars = exactly the 137-line truncated README that was pushed as the
+"restoration". The aa10c571 session read the old README through this
+cap and pushed the truncated prefix believing it complete. (Same cap
+family as the 213th-kit raw transcript truncation, but the failure
+point here was the READ, not the push.)
+
+**Repair (this session, all commits on main):**
+
+1. `8637de5c`: transport test — pushed the full 49,965-char content
+   to a temporary file inside this session's own experiment dir and
+   fetched it back: **byte-identical** (push_files transports a
+   79KB single file intact when the string is assembled from
+   sub-cap line-chunk reads). Test file removed by a follow-up
+   delete commit (02:13:58Z).
+2. `48b8bc9428`: root README.md restored to the FULL pre-incident
+   content (79,102 bytes), assembled from two line-chunk reads
+   (lines 1-137 + 138-205). **Fetch-back verified byte-exact**
+   (sha256 `1bedfffac517b216...` == the `4cfe204d` README).
+   An intermediate push attempt `65d539aa` produced an empty commit
+   (the content had been read through the capped single read again,
+   yielding the identical truncated prefix); discarded harmlessly.
+
+**Operational rule (going beyond the 218th-kit lesson):** for any
+file > ~62KB bytes, never trust a single read; assemble from
+line-chunk reads (offset/limit) and verify the assembled length
+against the expected char count before pushing. The ~64KB cap cuts
+BYTES at a line boundary — for CJK-heavy UTF-8 content the char
+count visible in the tool result (39,453) is far below the byte
+size (79,102), so "it looks complete" is not evidence.
+
+The README is a generated file; the canonical long-term refresh
+path remains `tools/knowledge/build.py` (not runnable in this
+session's sandbox; convention disclosure). The restored content is
+byte-identical to the last legitimately-generated state, so no
+generated-area drift was introduced.
