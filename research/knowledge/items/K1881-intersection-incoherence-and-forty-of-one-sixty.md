@@ -19,6 +19,9 @@ relations:
   target: K1820
   note: W(3,4) 120 ovoid 層の交差クラスが {1,5} で 2 クラスとも fibre 1、すなわち交差サイズについて regular である。これは K1820 の「1 本または q+1 本」の双対の q=4 の場合で、新規ではない
 - type: related
+  target: K1889
+  note: "K1889 が orbital 数 r を厳密に与えた。fibre 数は r の下界である（同じ orbital の 2 元は G 同値なので p-vector が一致する）。5 層で両者は一致し、H(3,4) 7-cap 層は 194 ≤ 446、W(3,3) 7-cap 層は 64 ≤ 392 で狭義。本項の fibre 数は交差サイズが見える情報の不足を測る量としては正しいが、orbital 数そのものではない"
+- type: related
   target: K1461
   note: doily のサイズ 3 極大 cap 20 個を K6 の star/triangle として持つ。本項目の 20 は同じ対象で、追加は不交差対の 90/100 の内訳と 180/20 の fibre 分裂
 artifacts:
