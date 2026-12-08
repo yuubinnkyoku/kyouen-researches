@@ -1,0 +1,31 @@
+# class-34197 lane: r3005 primary records (re-derived from the lane's raw
+# transcript files and .done markers at kit-assembly time, 2026-12-08 ~16:2xZ).
+# The lane driver log (lane34197.log) was under a transient EIO at assembly
+# time (stat OK, read EIO; same class as the 14171/14161 incident) and the
+# live driver was left untouched, so the log's own r3005 lines are not
+# reproduced here; every fact below is from the raw files, which the
+# pre-registration log (research/log/2026-12-08-n11-r3005-indef100m-battery-staging.md)
+# already machine-checked against the lane log START lines at staging.
+# Lane input pin: input/r3005.input.csv sha256
+# 19db0beff7c7ce63d2eb4910e6239e5fd45155c83af7eeda32dcd857f3bfe190 (cmp-identical
+# to this kit's input copy).
+
+## gate 15M (4 passes, all INDET cap-exhausted)
+r3005.15000000.pp1.out: replay,0,5,99,0,15000000,0,15000000,146,10376293542535364609,67108864
+r3005.15000000.pp2.out: replay,0,5,99,0,15000000,0,15000000,161,10376293542535364609,67108864
+r3005.15000000.pp3.out: replay,0,5,99,0,15000000,0,15000000,151,10376293542535364609,67108864
+r3005.15000000.pp4.out: replay,0,5,99,0,15000000,0,15000000,145,10376293542535364609,67108864
+
+## gate 30M (4 passes, all INDET cap-exhausted, node-exact)
+r3005.30000000.pp1.out: replay,0,5,99,0,30000000,0,30000000,319,10376293542535364609,67108864
+r3005.30000000.pp2.out: replay,0,5,99,0,30000000,0,30000000,301,10376293542535364609,67108864
+r3005.30000000.pp3.out: replay,0,5,99,0,30000000,0,30000000,320,10376293542535364609,67108864
+r3005.30000000.pp4.out: replay,0,5,99,0,30000000,0,30000000,301,10376293542535364609,67108864
+
+## third A (15M, 30M; both runlimit:cap INDET; B not run per lane protocol)
+r3005.third.A.15000000: third,3005,5,99,99,0,15000001,7884759,92.27,10376293542535364609,67108864,runlimit:cap,quads=95670,ttOverwrites=10805687,memoPower=22
+r3005.third.A.30000000: third,3005,5,99,99,0,30000001,15675841,222.11,10376293542535364609,67108864,runlimit:cap,quads=95670,ttOverwrites=25805687,memoPower=22
+
+## done markers
+r3005.done: 0 30000000 30000000 indef
+r3005.third.done: 0 30000001 30000000 indef
