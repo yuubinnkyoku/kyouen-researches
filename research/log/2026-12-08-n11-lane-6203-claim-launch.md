@@ -333,3 +333,86 @@ driver (6203).
 Epistemic state unchanged: standard 11x11 empty board UNKNOWN; all
 rows adoption-pending scratch; verdicts NOT consumed; WIN/LOSS
 adjudication chain-owner only.
+
+## Addendum 7: rank-13..20 block staging COMPLETED (179th-183rd prep, NOT started)
+
+Same session, ~11:10-12:00Z: staged the remaining FIVE full-class
+lanes of the rank-13..20 58-row-class block, completing launch-ready
+staging for ALL EIGHT classes of the block:
+
+- `_n11-179th-class8583-lane/` (rows 6376-6433, rank 16, **0
+  measured rows** — the largest single-class fresh-measurement gain
+  available in the block, 58 new rows; **30 of 58 rows have hi=0
+  keys**, the first substantial hi=0 population in a staged block
+  lane, recorded for assembly-time expectations; 3 backward dups
+  r6378=r1694 (5535), r6379=r1780 (6040), r6409=r1898 (14338) and 3
+  forward dups r6389=r7786 (11426), r6407=r7693 (9001),
+  r6416=r7906 (11779), ALL unmeasured, NO pin obligations).
+- `_n11-180th-class18683-lane/` (rows 6666-6723, rank 17; **r6677
+  = r860 is a WIN pin** — 153rd class-16901 lane FULL battery: gate
+  15M result=1 @5,041,501, third result=1 @5,829,819
+  pair-identical; r6706 = r888 LOSS pin gate 15M result=2 @4,569,398,
+  third @5,261,541 pair-identical, 153rd class-19749 lane; r6675 =
+  r1964 (16686) unmeasured; 4 forward dups into 19299/20418/20423/
+  20417, all staged-unstarted).
+- `_n11-181st-class19299-lane/` (rows 6782-6839, rank 18; 2 LOSS
+  pins from the 153rd lanes: r6793 = r862 gate @3,531,578 third
+  @4,022,698; r6822 = r894 gate @3,240,501 third @3,679,363, both
+  pair-identical; r6791 = r1973 (16686) unmeasured; r6810 = r6701
+  (18683) staged-unstarted; 3 forward dups).
+- `_n11-182nd-class20417-lane/` (rows 6840-6897, rank 19; 2 LOSS
+  pins from the 153rd lanes: r6849 = r842 gate @6,115,460 third
+  @7,010,880; r6884 = r912 gate @2,448,637 third @2,748,333, both
+  pair-identical; r6851 = r1995 (16686) unmeasured; r6869 = r6723
+  (18683), r6876 = r6838 (19299) staged-unstarted; 2 forward dups).
+- `_n11-183rd-class20423-lane/` (rows 6898-6955, rank 20; 2 LOSS
+  pins from the 153rd lanes: r6907 = r835 gate @5,755,092 third
+  @6,623,275; r6942 = r914 gate @2,731,189 third @3,078,646, both
+  pair-identical; r6909 = r1994 (16686) unmeasured; r6927 = r6717
+  (18683), r6936 = r6837 (19299), r6951 = r6896 (20417)
+  staged-unstarted; 1 forward dup r6952 = r8252 (20418)).
+
+All 153rd-lane pin values were re-read at prep from the authoritative
+local .done files (_n11-153rd-class16901-lane/output/,
+_n11-153rd-class19749-lane/output/), cross-checked against the 0600Z
+census raw-done snapshot. All five lanes: 4 sha256 pins cmp-verified
+chain (host_bin 36542394..., third_impl.js 08ea958f...,
+probe-worklist.csv 202992f5..., k18.input.csv 40a6aa78...);
+boundary checks clean; serving_class uniform per segment; facts-vs-
+input 58/58 exact and worklist-vs-facts awk diff 58/58 exact per
+lane; dupkey awk + independent python derivations agree per lane;
+scripts adapted by ordered string replacement (bash -n OK,
+py-compile OK, stale-token sweeps clean — remaining cross-class
+strings are intentional dupkey disclosures only); assembler
+dry-runs 58 pending BAD=0 per lane; dry-run artifacts removed,
+output/ pristine (0 files) per lane; READMEs written with full
+pin-obligation disclosures.
+
+Block-level dup topology note (machine-derived at prep): the eight
+staged lanes are mutually linked by 12 intra-block dup pairs
+(14165<->14168: r5850=r5906; 14165<->14170: r5853=r5964; 14168<->
+14170: r5910=r5967; 18683<->19299: r6701=r6810; 18683<->20417:
+r6723=r6869; 18683<->20423: r6717=r6927; 19299<->20417:
+r6838=r6876; 19299<->20423: r6837=r6936; 20417<->20423:
+r6896=r6951; plus 14161/14171 cross-links noted in prior addenda).
+Whichever lane measures a shared key first creates a node-exact
+reproduction obligation for the partner lane's closeout (r1717
+precedent). Total published pin obligations across the block: 11
+(3 in 14165, 3 in 14168, 3 in 14170, 2 in 18683, 2 in 19299, 2 in
+20417, 2 in 20423 — of which 3 are WIN-keyed: r5871 (14168),
+r5929+r5954 (14170), r6677 (18683)).
+
+6203 lane status at this addendum: the sandbox environment reset
+~10:31Z killed the original driver (pid 402) mid-r2233; relaunched
+resume-safe at 10:31:41Z (SKIP guards confirmed: r2221-r2232 SKIP
+(done), r2233 third pair completed node-identical, r2234 in flight);
+25 .done guards persisted through the reset (knowledge mount);
+deadline extended to ~13:10Z. All rows so far LOSS(2) two-impl
+node-exact (r2221-r2233), r2225 the only 30M escalation.
+
+Launch of any of these lanes is a future session's call per the
+claim protocol; this session's box keeps 1 CPU-bound driver (6203).
+
+Epistemic state unchanged: standard 11x11 empty board UNKNOWN; all
+rows adoption-pending scratch; verdicts NOT consumed; WIN/LOSS
+adjudication chain-owner only.
