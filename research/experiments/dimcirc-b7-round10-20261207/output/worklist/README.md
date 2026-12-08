@@ -1639,3 +1639,19 @@ pre-registration の非目標で本レーン所有と明記済み。
   プロファイル空間を被覆。cap (full-cover は 1 点行 1 つ) と cap−1
   (1 点行 3 つ) の対比から Sum2 全使い切り witness の行構造が T で
   決まる。開放問題: cap−k のプロファイル数の一般公式 (2, 5, 9, ...)。
+
+
+## round30 経過 (2026-12-08 14:2x-15:0xZ・r27 handover takeover: K_circ(2,7,15)=34 決定 [K1871] + branch プロファイル分類定理 2 本 [K1872/K1873] + m=17/m=14 cap セル hunt 実行中・r30 セッション所有)
+
+- **事前登録**: commit 75bf6a24 (14:21:45Z)。r27 handover (b=7 m=14..17 予算/中間セル) の takeover・予測登録済み。
+- **キャリブレーション完全再現 (厳密)**: cat_2_7_{14..17}.json 再生成が r27 出版の quad 数 (137,803/165,796/197,528/232,907・N=196/210/224/238) と一致。(2,7,16) T=35 cold seed 424242 が r27 と**同一 iter 766,857・同一 witness** を再発見 → SA (anneal_2bm_any2.js) の決定論性と catalog→warm→anneal→三重検査パイプラインの完全性を検証。
+- **K_circ(2,7,15) = 34 決定 (K1871・proved)**: laneB warm (warm27_7_15_T34_w33.json) seed 777 が iter 630,750 で 34 点 witness を発見。三重検査 PASS (catalog-free Fraction C(34,4)=46,376 組 0 違反・カタログ交差 contained=0 (cat_2_7_15.json 165,796 quads)・構造 (6,8,0,0) = K1869 gen 予測 (m−b−2, 3b−m+2, 0, 0)・Sum2 26 = U−1・26 distinct)。cap 34 [K1755 線形領域] と一致で決定。転置 [K1858] で **(2,15,7) = 34**・cross-b 埋め込み [K1857] で **(2,8,15)/(2,9,15)/(2,10,15) ≥ 34** (family_r30.py 生成・全 witness catalog-free 検査 safe)。r27 対抗予測 (b) の m=15 側成立 → **b=7 deficit 帯の上端は m ≤ 14 に確定・m=14 T=33 が b=7 列最後の未確定予算セル**。
+- **branch プロファイル分類定理 2 本 (K1872/K1873・proved)**: r27 handover 中間名目で独立導出した cap 値閉形式のうち線形領域分は r28 の K1869 と重複と判明 → 未着手だった **branch 領域 (2 ≤ m ≤ b+1)** のみ新規定理化。
+  - **K1872 (branch cap 一意分類)**: T=2b+2m−3 で feasible プロファイルは 2 ≤ m ≤ b+1 でちょうど 1 つ (0, 2m−3, 2b−2m+3, 0) (Sum2-perfect・3点行なし・空行なし)・m ≥ b+2 で ∅。キー恒等式 n0 = σ−n3−U (σ=3n3+n2) で n3=n0=0・σ=U が強制 (3 行証明)。帰結: regime-1 cap witness の行構造完全決定 (例: (2,7,8) cap 27 witness は (0,13,1,0))・**K1755 branch 境界 m=b+1 の Sum2 予算からの独立導出** (K1869 帰結 3 の双対)・K1869 と併せ cap 値プロファイル分類が全 m ≥ 2 で完結・K1849 L1 構成が一意プロファイルを slack 0 で実現。
+  - **K1873 (branch cap−1 分類)**: T=2b+2m−4 で 3 ≤ m ≤ b+1 はちょうど 3 つ Q1 (0,2m−3,2b−2m+2,1) Sum2=U・Q2 (0,2m−4,2b−2m+4,0) U−1・Q3 (1,2m−6,2b−2m+5,0) Sum2=U。m=2 は {Q1,Q2}・**m=b+2 は {Q2,Q3} = K1869 の gen+full-cover そのもの** (T=2b+2m−4 = 3b+m−2 = 4b で branch 分類と線形分類が接合)・m ≥ b+3 は ∅。
+  - 機械検証: verify_branch_profile_thm.py・b=1..15 × m=2..b+6・390 チェック mismatches=0・接合 15/15・K1849 L1 整合 true・**PASS**。補助: profile_closedform_r30.py (cap 値 4 領域閉形式・b=2..15 × m=2..45 の **616 セル全一致**)。
+- **SA hunt 経過 (heuristic・非証明)**: (2,7,17) T=36 (一次予測ターゲット): cold 6 seed × 2M **全陰性** (best=1..3)・warm 8 run 実行中 (w11×2 陰性 best=2..3)。プロファイル予測 [K1869]: gen (8,6,0,0)・full-cover (9,4,1,0)。(2,7,14) T=33 (b=7 最後の未確定セル): warm 8 run 実行中 (w11/w22 × 2 seed 陰性 best=1..2)。witness なら (2,7,14)=33 決定 (deficit 帯は m=9..13 に確定)。
+- **moot 化と予算再配分 (本セッション中の追加登録)**: (2,7,15)=34・(2,7,16)=35 決定により c15_33/w15_33/w16_34 計 14 run を .done marker で skip。浮いた予算を **(2,7,17) T=36 cold 4M 延長・(2,7,14) T=33 warm 4M 延長** (laneC・本 push 後に launch) に再配分。
+- **番号重複の記録 (要・次回以降の整理)**: r28 (dimcirc) の K1869/K1870 (14:30-14:32Z) と h34 レーンの K1869/K1870 (14:37:48Z・K1869-self-dual-gq-spectrum-transfer-obstruction / K1870-h34-maximal-cap-orbits-and-floor-frames) が同一番号で重複。本 round は K1871..K1873 を使用 (重複なしを検索確認済み)。整理は両レーンの合意が必要なため手付けず・記録のみ。
+- **エピステミック整理**: 決定 (witness+cap)・定理 (代数証明+機械検証) は厳密。SA 陰性はヒューリスティック・非証明 (decide は長期レーン)。11×11 空盤・19 roots は全時点 UNKNOWN・verdict 不消費。check.py/build.py 未実行 (sandbox に repo checkout なし・慣例開示)。
+- **成果物**: K1871・K1872・K1873 (items/)・witness_2_7_15_34cap.json・witness_2_15_7_34_transposed.json・witness_2_{8,9,10}_15_34_embed.json・wcheck_2715_34.json・wcheck_2715_family.json・verify_branch_profile_thm.{py,json}・profile_closedform_r30.{py,json}・family_r30.py・round30 log (2026-12-08-dimcirc-round30-b7-m15-decided-handover-hunt.md)。
