@@ -1,0 +1,27 @@
+n11 coverage census 1530Z - determinism and integrity verification (2026-12-08 ~15:5xZ)
+
+1. Determinism: dupkey_ledger_v2.py + class_planner.py were re-run
+   from the pinned inputs after the first full run; all five outputs
+   (class-planner.csv, closed-groups.csv, closeout-queue.csv,
+   key-secured-gain.txt, ledger-v2-report.txt) were byte-identical
+   (cmp) across the two runs.
+
+2. Torn-header repair invariance: after removing the orphaned
+   duplicate 5690 section header left by the timeout-killed first
+   gather invocation (preserved as
+   input/raw-done-snapshot.txt.torn-1st-gather), the ledger+planner
+   were re-run; class-planner.csv and closeout-queue.csv were
+   byte-identical (cmp) to the pre-repair run, confirming the
+   orphaned header carried no records.
+
+3. Snapshot integrity (verify/integrity-run.log): 45 sections
+   verified against the live lane dirs; 38 quiescent sections
+   byte-identical; 7 sections drifted (verify/active-drift.log),
+   all of them lanes with a driver running at check time
+   (25835, 34912, 5160, 5746, 34197, 15601, 14161); file-list
+   growth only, expected mid-flight drift, no quiescent section
+   drifted.
+
+4. Parts reassembly: the 5 line-aligned snapshot parts reassemble
+   byte-exact (cmp) to input/raw-done-snapshot.txt (9,627 lines,
+   sha256 5885fd5b6c4bd869c341451bfbda8863...).
