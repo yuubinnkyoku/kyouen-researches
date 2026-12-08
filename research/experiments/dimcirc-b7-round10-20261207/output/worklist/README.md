@@ -30,6 +30,7 @@ T24_277 は yielded 20,111 / processed 10,066 が正しい。
 | (2,6,10) | 26 | 1,026 (yielded 2,046) | b=6 列 m=10 (予想 26)。round13 実測: arrangement 1 (type 332222222222・c0=3,470) が約20分で未完 → 長期レーン行き (カタログ検証済み cat_check_2_6_10.json) |
 | (2,5,10) | 21 | 11,525 (yielded 23,050) | 誤目標 (round13 で訂正: B(2,5,9)⊂B(2,5,10) と (2,5,9)=22 [K1786] の埋め込みで T≤22 は自明陽性・実行不要) |
 | (2,5,10) | 23 | 690 (yielded 1,380) | **決定済み: 解あり → K_circ(2,5,10)=23 (2026-12-08 round13・K1840)** census (全解計数) は state で続行中 |
+| (2,5,11) | 24 | 740 kept → 378 代表元 (v5) | **決定済み: witness ルート → K_circ(2,5,11)=24 (2026-12-08 round16・K1843)**。decide 完走は不要 (census は未実施・arrangement 1 の c1 列挙が既定ヒープで OOM 2回・round13/16 記録) |
 
 ## 完走記録
 
@@ -50,6 +51,18 @@ T24_277 は yielded 20,111 / processed 10,066 が正しい。
   2026-12-08-dimcirc-worklist-round13-2510-decided.md。
   census (690 arrangement の全解計数) は未完・state 保存で続行可能
   (決定には不要・任意継続)。
+- **T24_2511 (2026-12-08 06:08Z 決定・round16・witness ルート)**: (2,5,11) T=24 は
+  解あり (decide 完走でなく witness プール1点拡張で確定)。
+  T23_2510 プール (2,158 件) を B(2,5,11) に埋め込み (id 保存)、
+  scan_addable.js (新規ツール) の走査で 296 件が拡張可能
+  (addable 点はすべて新 z=10 層・有限観察)。extend_any.js の完全 k=1
+  検査で 24点 witness (witness_2_5_11_24.json・addable 105=(1,2,10))。
+  catalog-free Fraction 検査 C(24,4)=10,626 組 0 違反。
+  **K_circ(2,5,11) = 24** (下界 witness・上界は予算定理
+  min(m+3b−2, 6b)=24)。修正予想 (m≥b+3 等号) の b=5 4点目。
+  詳細は K1843・log 2026-12-08-dimcirc-worklist-round16-2511-decided.md。
+  なお decide driver は arrangement 1 の c1 列挙で OOM 死亡 2 回
+  (round13 03:18Z・round16 05:58Z・state 未保存)・値確定に不要。
 
 ## 現在のキュー
 
@@ -123,6 +136,10 @@ T24_277 は yielded 20,111 / processed 10,066 が正しい。
   **適用済み (2026-12-08): 解あり (arrangement 1 で 1,344 解) →
   K_circ(2,5,10)=23** (予算等号・修正予想の b=5 3点目)。census 完走時は
   全解数を report に記録する。
+- ~~T24_2511 完走 report の solutions_found==0 なら K_circ(2,5,11) ≤ 23~~
+  **適用済み (2026-12-08): witness プール1点拡張で 24点 witness が存在 →
+  K_circ(2,5,11)=24** (予算等号・修正予想の b=5 4点目)。decide 完走・
+  census とも値確定に不要 (witness ルートで下界確定)。
 - チャンクを何度重ねても yielded が全然進まない (e.g. 1 チャンクで
   1 arrangement 未満) 場合は state の進捗率を log に記録し、
   キューの継続判断を次回実行に委ねる。
@@ -236,3 +253,36 @@ T=28 で witness が見つかれば K=28 (予算等号) で予測は即否定。
    witness の B(2,6,10) 埋め込みは極大 (addable 0)・K(2,6,10) ∈
    {25,26} 不変。**「元の box で極大なら super-box でも極大」は偽**
    (w1 は B(2,7,9) で極大だが B(2,7,10) では 1 点拡張可能)。
+
+## round16 (2026-12-08 06:08Z・K_circ(2,5,11)=24 決定・witnessプール1点拡張ルート)
+
+1. **K_circ(2,5,11) = 24 決定** (下界: 24点 witness・上界: 予算定理
+   min(11+15−2, 30)=24 [K1755]・K1843)。
+   - 事前条件: (2,5,11) カタログ独立検証 (cat_check_2_5_11.json・
+     C(110,4)=5,773,185・禁止 26,669・sets_equal・r15 残務)。
+   - T23_2510 witness プール (2,158 件) を B(2,5,11) に埋め込み
+     (b 同士で id 保存)・scan_addable.js (新規ツール) で全プール走査:
+     **296 件が 1 点拡張可能**・addable 点はすべて新 z=10 層
+     {101,103,104,105,106,107,108,109} (100・102 は不出現・有限観察)。
+   - extend_any.js 完全 k=1 検査 (base safeFull 再検証・addable_points=1)
+     で 24点 witness (witness_2_5_11_24.json・点 105=(1,2,10))。
+     witness_check.py (catalog-free Fraction) C(24,4)=10,626 組 0 違反。
+   - 修正予想 (m≥b+3 等号) の b=5 4点目 (m=8,9,10,11)。1点拡張ルートは
+     K1788 follow-up ((2,7,10)≥28) に続き 2例目・値確定到達は初例。
+     対照 (2,6,9)→(2,6,10) は陰性 (極大)。
+2. **T24_2511 decide driver の OOM (2 回)**: (2,5,11) T=24
+   arrangement 1 の c0=830 完了後、c1 (lazy) 列挙が node 既定ヒープ
+   (~512MB) を超過 (round13 03:18Z・round16 05:58Z・~480-526s・
+   heap ~516MB)。state 未保存。**値確定は witness ルートで完了したため
+   decide 完走は不要**。census には --max-old-space-size 増加か c1
+   ストリーミング化が必要。
+3. **並走B (T28_279・T26_278 所有) の死亡判定 (06:07Z)**: 両 state が
+   05:51-05:52Z から 15-16 分停滞 (T26 は ~75s/rep で 13 rep 分)。
+   T28_279 は main の state (yielded=21・05:42Z) が local (20) より
+   進んでいたため **remote を採用** (rep 21 の再処理を回避) して
+   06:07:30Z に再開 (driver279-r16.log)。T26_278 は 27/1,036 の state
+   を main に反映して一時停止 (1 core cgroup・T28_279 完走優先)。
+   r15 が宣言した T24_2511・T26_2610 の 05:55Z 起動は実行されて
+   いなかった (log・state 不存在)。
+4. T28_279 進捗: 21/47・0 解 (arr 22 処理中)。完走 0 解なら
+   K_circ(2,7,9)=27 確定 (事前予測 04:32Z 登録の的中)。
