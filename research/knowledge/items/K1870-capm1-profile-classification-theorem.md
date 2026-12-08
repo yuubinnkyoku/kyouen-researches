@@ -1,6 +1,6 @@
 ---
 id: K1870
-title: cap−1 プロファイル完全分類定理（全称）— 線形 cap の 1 つ下 T = 3b+m−3 における feasible 行プロファイルは（一般域 b+3 ≤ m ≤ 3b−3 で）ちょうど 5 つ P1 (m−b−3, 3b−m+3, 0, 0)・P2 (m−b−2, 3b−m+1, 1, 0)・P3 (m−b−1, 3b−m−1, 2, 0)・P4 (m−b−1, 3b−m, 0, 1)・P5 (m−b, 3b−m−3, 3, 0)（Sum2 使用 U−3・U−2・U−1・U−1・U）・端点では n3 < 0 / n2 < 0 の候補が脱落・b=1..12 全 192 セル独立 brute-force 検証 PASS
+title: cap−1 プロファイル完全分類定理（全称）— 線形 cap の 1 つ下 T = 3b+m−3 における feasible 行プロファイルは（一般域 b+3 ≤ m ≤ 3b−3 で）ちょうど 5 つ P1 (m−b−3, 3b−m+3, 0, 0)・P2 (m−b−2, 3b−m+1, 1, 0)・P3 (m−b−1, 3b−m−1, 2, 0)・P4 (m−b−1, 3b−m, 0, 1)・P5 (m−b, 3b−m−3, 3, 0)（Sum2 使用 U−3・U−2・U−1・U・U・full-cover は P4 と P5 の 2 つ）・端点では n3 < 0 / n2 < 0 の候補が脱落・b=1..12 全 192 セル独立 brute-force 検証 PASS
 kind: proposition
 status: proved
 topics: [circle-4, 3d-box, capacity, budget-theorem, row-profile, sum2, necessary-conditions, warm-start]
@@ -38,8 +38,9 @@ scope: >-
   共円4点ゲームの 3D 箱 B(2,b,m) の容量研究における行プロファイル分類
   の全称定理（K1869 の cap−1 版）。中間ターゲット T = 3b+m−3 における
   必要条件 feasible プロファイルの完全決定。一般域ではちょうど 5
-  プロファイルで Sum2 使用が U−3, U−2, U−1, U−1, U と刻み・
-  full-cover（Sum2 = U）は n1 = 3（1 点行 3 つ）の P5 に限られる。
+  プロファイルで Sum2 使用が U−3, U−2, U−1, U, U と刻み・
+  full-cover（Sum2 = U）は P4（空行 1 つ・1 点行なし）と
+  P5（1 点行 3 つ・空行なし）の 2 形態。
   cap・cap−1 の両ターゲットの witness 探索のプロファイル被覆戦略の
   全称根拠。
 ---
@@ -56,7 +57,7 @@ U = 2m−3・R = 2b。(i) 3n3+2n2+n1 = T・(ii) 3n3+n2 ≤ U・
 | P1 | (m−b−3, 3b−m+3, 0, 0) | 2m−6 = U−3 | gen (n1=n0=0) |
 | P2 | (m−b−2, 3b−m+1, 1, 0) | 2m−5 = U−2 | |
 | P3 | (m−b−1, 3b−m−1, 2, 0) | 2m−4 = U−1 | |
-| P4 | (m−b−1, 3b−m, 0, 1) | 2m−4 = U−1 | |
+| P4 | (m−b−1, 3b−m, 0, 1) | 2m−3 = U | full-cover・空行 1 つ |
 | P5 | (m−b, 3b−m−3, 3, 0) | 2m−3 = U | full-cover・1 点行 3 つ |
 
 特に **b+3 ≤ m ≤ 3b−3 では 5 つとも feasible でちょうど 5 プロファイル**。
@@ -92,16 +93,27 @@ b=7 m=14..17 の中間列挙 [round27 profile_scan27_inter.json] は
 ## 帰結
 
 1. **中間ターゲットの探索戦略（全称）**: cap−1 の witness は
-   P1..P5 のいずれか。cold any2 は P1..P4 に到達しやすく、full-cover
-   P5（Sum2 全使い切り・1 点行 3 つ・空行なし）は warm start が要る。
+   P1..P5 のいずれか。cold any2 は P1..P3 に到達しやすく、full-cover の
+   P4（空行 1 つ）・P5（1 点行 3 つ）は warm start が要る。
    cap−1 が広範陰性の b=7 m=10..15 では P1..P5 の cold+warm 被覆で
    陰性の意味が確定する。
 2. **full-cover 構造の cap との対比**: cap では full-cover は
-   1 点行ちょうど 1 つ (K1869)・cap−1 では 1 点行 3 つ。Sum2 予算を
-   ちょうど使い切る witness の行構造が T から完全に決まる。
+   1 点行ちょうど 1 つ (K1869)・cap−1 では空行 1 つ (P4) または
+   1 点行 3 つ (P5) の 2 形態。Sum2 予算をちょうど使い切る witness の
+   行構造の候補が T から完全に決まる。
 3. **開放問題**: cap−k でのプロファイル数の一般公式（cap: 2・
    cap−1: 5 の次は列挙で 9 が観測済み ((2,8,13) T=33)）。成長様式
    （k に対する多項式か・構造式があるか）は未解決。
+
+## 訂正履歴
+
+- 2026-12-08 15:1xZ: 初版で P4 の Sum2 を 2m−4 (U−1) と誤記し
+  「full-cover は P5 のみ」としていた。P4 = (m−b−1, 3b−m, 0, 1) の
+  Sum2 は 3n3+n2 = 2m−3 = U で **P4 も full-cover**（空行 1 つ・
+  1 点行なしの形態）。profile_scan_r28.json の (2,8,12) T=33・
+  (2,8,13) T=34 の full-cover 2 種 ((3,12,0,1)/(4,9,3,0)・
+  (4,11,0,1)/(5,8,3,0)) と整合するように修正。プロファイル集合の
+  分類（機械検証 192/192 PASS の本体）は無影響。
 
 ## エピステミック整理
 

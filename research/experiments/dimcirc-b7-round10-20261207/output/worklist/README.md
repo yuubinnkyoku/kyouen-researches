@@ -1630,8 +1630,8 @@ pre-registration の非目標で本レーン所有と明記済み。
   feasible プロファイルは一般域 b+3 ≤ m ≤ 3b−3 で**ちょうど 5 つ**
   P1 (m−b−3, 3b−m+3, 0, 0)・P2 (m−b−2, 3b−m+1, 1, 0)・
   P3 (m−b−1, 3b−m−1, 2, 0)・P4 (m−b−1, 3b−m, 0, 1)・
-  P5 (m−b, 3b−m−3, 3, 0)（Sum2 使用 U−3/U−2/U−1/U−1/U・full-cover は
-  1 点行 3 つの P5）。端点は n3 < 0 / n2 < 0 で脱落（個数 4/4/3/2/1/0）。
+  P5 (m−b, 3b−m−3, 3, 0)（Sum2 使用 U−3/U−2/U−1/U/U・full-cover は
+  P4（空行 1 つ）と P5（1 点行 3 つ）の 2 形態）。端点は n3 < 0 / n2 < 0 で脱落（個数 4/4/3/2/1/0）。
 - 独立検証: verify_capm1_profile_thm.py・192 セル mismatches=0 PASS。
   (2,8,13) T=34・(2,8,12) T=33 [profile_scan_r28.json]・b=7 m=14..17
   中間 [round27] と完全一致。
