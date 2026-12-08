@@ -1,6 +1,6 @@
 ---
 id: K1836
-title: K1834定理3（全類サイズ≤3⟹count m−1⟹count m−3）の反証と薄類内反例の完全分類 — 対角二重単独極値（DC構造）⟺薄類反例（証明付き）・第4 witness P10（m=10・スペクトラム[0,m]∖{m−3}）・薄類m=10反例は18圧縮類行列=6二面体類型（完全列挙）・全m≥10で薄類反例が存在（構成定理T4）・m=11全数538・m=12全数14,424（DCブロック列挙）・周辺類≤3緩和版も否定・6×6完全列挙6,200万検査で同値性違反0
+title: K1834定理3（全類サイズ≤3⟹count m−1⟹count m−3）の反証と薄類内反例の完全分類 — 対角二重単独極値（DC構造）⟺薄類反例（証明付き）・第4 witness P10（m=10・スペクトラム[0,m]∖{m−3}）・薄類m=10反例は18圧縮類行列=6二面体類型（完全列挙）・全m≥10で薄類反例が存在（構成定理T4）・m=11全数538・m=12全数14,424・m=13全数390,992（全検証）・m=14全数10,974,444・N(15)=323,120,692・N(16)=10,024,170,768・N(17)=328,054,694,384（DCブロック列挙+列状態DP）・周辺類≤3緩和版も否定・6×6完全列挙6,200万検査で同値性違反0
 kind: proposition
 status: proved
 topics:
@@ -19,6 +19,9 @@ relations:
 - type: related
   target: K1830
   note: lo円補題1（類サイズ 0/2・接点のみ1）はDC構造を排除する（対角2隅+第2類3が円では起これない）ため、lo円の m−1⟹m−3 は定理T3の帰結として再説明可能
+- type: related
+  target: K1837
+  note: 2-thin系（全類 ≤2 なら反例なし）はT3+DC第2類条件からの直接送。N(m) 計数延長は後続実験 general-point-set-excl3-thin-counting-20261208
 artifacts:
 - path: research/experiments/general-point-set-excl3-thin-20261208/README.md
   role: proof
@@ -41,6 +44,24 @@ artifacts:
 - path: research/experiments/general-point-set-excl3-thin-20261208/output/dc_block_enum_out.json
   role: data
   note: follow-up 全出力（ブロック数・行列数 N(10)=18, N(11)=538, N(12)=14,424・by_rs 内訳・T4 レシピ検証）
+- path: research/experiments/general-point-set-excl3-thin-counting-20261208/README.md
+  role: proof
+  note: 計数延長の正本。N(13)=390,992（JS DFS 全検証 + 公表系 Py DFS 全検証の二重全検証・重複0・by_rs 完全一致）・N(14)=10,974,444（sample 検証）・N(15)..N(17)（列状態DP・2言語一致）・二面体類型数 m=12:1,934・m=13:49,402・DPキャップ判定バグの事故記録
+- path: research/experiments/general-point-set-excl3-thin-counting-20261208/scripts/dc_block_enum2.js
+  role: verifier
+  note: JS DFS 独立再実装（T=8..11 full・T=12,13 sample）。T=8,9,10 は公表値と完全一致で較正（blocks・matrices・by_rs・類型数6/22・m=11 r,s≤6=130）
+- path: research/experiments/general-point-set-excl3-thin-counting-20261208/scripts/dc_dp_count.js
+  role: verifier
+  note: 列状態DP（列個数2ビットパック・予算枝刈り・ペア完成キャップ判定）。DFSとは独立アルゴリズムで T=8..15 を計数
+- path: research/experiments/general-point-set-excl3-thin-counting-20261208/scripts/dc_dp_count.py
+  role: verifier
+  note: 列状態DPの Python 実装。T=8..14 で JS DP と完全一致（T=13: 161,560,346・T=14: 5,012,085,384）
+- path: research/experiments/general-point-set-excl3-thin-counting-20261208/scripts/py_dfs_T11.py
+  role: verifier
+  note: 公表系 dc_block_enum.py の単T制限版。T=11 全行列 390,992 を全検証（fail 0・重複 0・by_rs JS と完全一致）
+- path: research/experiments/general-point-set-excl3-thin-counting-20261208/output
+  role: data
+  note: 全出力（js_T8..T11 full・js_T12/T13 sample・js_dp_T8_15・py_dp_8_14・py_dfs_T11・twocorr_50k）
 ---
 
 # K1834定理3の反証と薄類内反例の完全分類（DC構造定理）
@@ -86,6 +107,15 @@ artifacts:
    T3 経由の全数確定で交叉検証）。
 8. **系C12（m=12 全数）**: 薄類 m=12 反例は圧縮類行列でちょうど
    **14,424 個**（7,212 ブロック全列挙・全検証済み）。
+9. **系C13（m=13..17 全数計数・2026-12-08 追加）**: DCブロック全単射により
+   **N(13) = 390,992**（195,496 ブロック。JS DFS 独立再実装と公表系 Python DFS
+   の二重全検証・fail 0・重複 0・by_rs 完全一致）、
+   **N(14) = 10,974,444**（5,487,222 ブロック・500番目ごと全検証）、
+   **N(15) = 323,120,692**（161,560,346）、**N(16) = 10,024,170,768**、
+   **N(17) = 328,054,694,384**（T=13..15 は列状態DP 2言語一致・
+   T=15 は float64 仮数53ビット内で厳密）。二面体類型数（r≠sも転置込み）は
+   m=12: **1,934**、m=13: **49,402**。成長比は 26.8→32.7 と増加傾向
+   （N(13) の旧見積「約5万ブロック」は4倍過小だった）。
 
 ## 証明の骨格
 
@@ -126,15 +156,26 @@ C(p,z,v)）、c=3 は B=Y_1=3 で frame 3、c=2 は C(p,w,v) で frame 3、
   全数確定）、**m=12: 7,212ブロック→14,424行列**（全検証済み）。
   定理T4 のレシピは m = 10..60 の 51 ケースを block_ok 不変量検査込みで
   機械検証（51/51・両対角形で CE 検証）。
+- **計数延長（2026-12-08・4実装2アルゴリズム）**: JS DFS 独立再実装
+  （T=8..10 は公表値完全一致で較正）が **T=11 を全列挙・全検証
+  （390,992 行列・fail 0・全単射確認）**。公表系 Python DFS の単T版が
+  同じ全検証で完全一致。さらに列状態DP（DFSとは独立の計数アルゴリズム）
+  を JS/Python の2言語で実装し、**T=8..14 の全てで DFS と完全一致**
+  （T=12 の初回照合で DP のキャップ判定 ALL/ANY バグによる 185,486 個の
+  不一致を検出・修正後一致。事故記録は実験README）。
+  T=15 は JS DP 単独（N(17) = 328,054,694,384 < 2^53 で float64 厳密）。
 
 ## 限界
 
 - 一般（非薄類）反例の完全分類は open（b ≥ 4 型・W10B 型 c,d ≥ 4 分岐）。
 - m=11 の 6×6 暴力列挙は未実施だが、系C11 が DCブロック列挙経由で
   全数 538 を確定済み（7×7 グリッド列挙による独立再確認は今後課題）。
-- **m=13 以降の全数計数 N(m) は open**（ブロック列挙の count-only 化で
-  m=13 は約5万ブロック見込み・計算量は急増）。
-- 系C10〜C12の「類型」は圧縮類行列の二面体同型（行反転・列反転・転置）による
+- **N(m) は m = 17 まで確定（系C13）**。m ≥ 18 は open
+  （T=16 の DP は状態数 4^12 ≈ 1.7千万で実行可能だが 2^53 超過に
+  対する多倍長計数が今後課題。N(18) は概算 1.1×10¹³ 規模）。
+  N(15)..N(17) は DP 計数のみで DFS 全列挙未実施（T2 とブロック不変量
+  で CE 性は担保）。
+- 系C10〜C13の「類型」は圧縮類行列の二面体同型（行反転・列反転・転置）による
   分類であり、点集合としての完全同型判定（類の非一様な再配列込み）は
   別概念であることに注意。
 - 標準 11×11 空盤・19 roots・二石 root {60,27}・第三手 {100,108}・
