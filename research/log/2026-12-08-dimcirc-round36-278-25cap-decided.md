@@ -1,8 +1,8 @@
-# round36: K_circ(2,7,8) = 25 決定 (K1901) — T26_278 完走 0 解・takeover・カタログ独立再生成・終端 resume 整合
+# round36: K_circ(2,7,8) = 25 決定 (K1902) — T26_278 完走 0 解・takeover・カタログ独立再生成・終端 resume 整合
 
 - 日付: 2026-12-08
 - レーン: dimcirc 高速レーン (round36・round35b に続く第 1 成果)
-- 成果: K1901 (result・proved・decided)・T26_278.report.json (完走)・
+- 成果: K1902 (result・proved・decided)・T26_278.report.json (完走)・
   終端 state・最終 chunk transcript・witness 再検査・本 log
 - エピステミック状態: 11×11 空盤・19 roots は全時点 UNKNOWN・verdict 不消費。
   check.py/build.py 未実行 (sandbox に repo checkout なし・慣例開示)。
@@ -71,13 +71,13 @@
 m=7:23・**m=8:25 (本 round)**・m=9:27・m=10 {28,29}・m=11..13
 {cap−1,cap}・m=14 {32,33}・m=15..18 予算等号 34/35/36/37・m=19
 {37,38} [K1886/K1898]・m=20..22 {cap−1,cap} [K1892/K1893/K1894]。
-予算 (m+3b−2) との差は m=7,8,9 で 3,2,1 と単調収束 (K1901 の観察表)。
+予算 (m+3b−2) との差は m=7,8,9 で 3,2,1 と単調収束 (K1902 の観察表)。
 
 ## §7 worklist README の扱い
 
 - r34c 以降の慣例 (42,630 字切り詰め事故の再発防止) により README の
   「完了で K∈{25,26} 決着」行は本 round では更新しない。本 log と
-  K1901 が権威。次回 README 再構築時に反映すること。
+  K1902 が権威。次回 README 再構築時に反映すること。
 
 ## §8 次の候補 (本セッションの続き)
 
@@ -85,3 +85,23 @@ m=7:23・**m=8:25 (本 round)**・m=9:27・m=10 {28,29}・m=11..13
   失われている → warm34_2813_2 (違反 1) から再 launch)。
 - b=7 m=23 (cap = 42 = 6b の最初のセル) は並走着手の可能性があるため
   push 前に main を再検索。
+
+## §9 K番号衝突と再採番 (正直記録・round32 §8-9 と同型)
+
+- 本 round の K item は当初 K1901 として出版した (commit 9977911d・
+  20:39Z・commit message にも K1901 と記載・変更不可) が、**4 分前に
+  並走 r35c session が K_circ(2,8,13) ≥ 33 の item を同じ K1901 で
+  出版していた** (d48bcb77・20:35:23Z・K1901-2bm-2813-33witness-inertness.md)。
+- 本セッションの K1901 空き確認 (search_commits) は相手 push の前の
+  HEAD で実施したもので、最初の push 試行が「not a fast forward」で
+  失敗した時点で再確認すべきだった (失敗の原因が相手 push だったため)。
+  **lesson: push が fast-forward 失敗で拒否されたら、再 push の前に
+  K番号の空きを再度確認する**。
+- AGENTS.md の規約 (main に既に存在する K 番号は変更しない・衝突する
+  新規項目を再採番) に従い、**本項目を K1902 に再採番**した
+  (相手の K1901 (2,8,13 ≥ 33) は維持)。旧ファイル
+  K1901-2bm-278-25cap-decided.md は削除し、本 log の K1901 参照は
+  すべて K1902 に更新。commit 9977911d の message の「K1901」は
+  履歴として残る (上記のとおり)。
+- 内容への影響なし (T26_278 の測定・決定・検証はすべて再採番前に完了
+  済み・K番号はラベルのみ)。
