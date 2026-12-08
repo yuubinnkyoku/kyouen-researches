@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent read-only pre-verify of an n11 lane's raws.
+"""Independent read-only pre-verify of the class-25835 lane raws.
 
 From-scratch parser (does NOT use the lane's assemble/consolidate
 scripts). Re-derives, for every row that has raw transcripts:
@@ -18,11 +18,7 @@ scripts). Re-derives, for every row that has raw transcripts:
 Read-only: never writes inside the lane directory. Writes only a
 report to the path given as argv[2] (outside the lane dir).
 
-Usage: preverify_lane.py <lane_dir> <report_path>
-
-Identical to research/experiments/n11-lane-preverify-25835-23966-20261208/scripts/preverify_lane.py
-(commit 1228f1f1, 15:25Z session); byte-copied for reuse on the
-14165/15453/14168 orphan lanes.
+Usage: preverify_25835.py <lane_dir> <report_path>
 """
 import os, re, sys
 
@@ -100,8 +96,7 @@ for row in queue:
     gd = read(gdone).split()
     # gd: result nodes budget [indef]
     gate_indef = len(gd) >= 4 and gd[3] == "indef"
-    caps = sorted(set(int(m.group(1)) for fn in os.listdir(odir)
-                      for m in [re.match(r"r%d\.(\d+)\.pp1\.out$" % row, fn)] if m))
+    caps = caps_with("r%d." % row)
     caps = [c for c in caps if os.path.exists(os.path.join(odir, "r%d.%d.pp1.out" % (row, c)))]
     verdict = None
     gate_node_exact = True
@@ -217,7 +212,7 @@ third_pending = [r["row"] for r in rows if r.get("third") == "PENDING"]
 two_impl = [r["row"] for r in rows if r.get("third") and r["gate"] not in ("PENDING",) and "INDEF" not in r["gate"] and "INDEF" not in r.get("third", "") and r.get("third") not in (None, "BAD")]
 
 rep = []
-rep.append("# lane independent read-only pre-verify (%s)" % os.path.basename(lane))
+rep.append("# class-25835 lane independent read-only pre-verify (%s)" % os.path.basename(lane))
 rep.append("")
 rep.append("From-scratch parser; lane assemble/consolidate scripts NOT used.")
 rep.append("Lane dir: %s" % lane)
