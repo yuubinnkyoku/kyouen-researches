@@ -1,0 +1,13 @@
+# v3 gather test (2026-12-08 ~18:0xZ, this session)
+# fresh gather of the same 54 DIRS into a scratch kit (not overwriting the
+# published snapshot); one pass completed within the 270s window (the
+# per-directory temp+mv section writes are also faster than v2's direct
+# appends on this mount).
+# - 49 sections (48 + the r1572 battery section, whose .done markers
+#   appeared mid-test: the 17:48Z takeover host overwrote the dead
+#   16:15Z host's transient INDEF-content markers with the real
+#   WIN(1) @32,567,492 @100M record at 17:57Z - the integrity FAIL
+#   below is that transient, not a defect)
+# - 0 orphaned/duplicate headers (v2's torn-header incident class: echo #   structurally impossible with v3's atomic section files)
+# - headers: 49
+# - duplicate headers: 0

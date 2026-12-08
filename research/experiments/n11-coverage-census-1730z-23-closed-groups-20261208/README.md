@@ -101,6 +101,44 @@ key groups, all PASS node-exact, and re-ranks the closeout queue.
   gather window for THIS kit is 17:36-17:49Z as stated above. Same
   disclosure as the 1530Z kit.
 
+## Addendum (~18:1xZ, same session): gather v3 (torn-header-proof) + done-marker format audit
+
+- **scripts/gather_snapshot_v3.sh (NEW, tested, not yet used for a
+  published census):** same output format and same 54-entry DIRS
+  list as this kit's v2 gather, but each directory's section is
+  written to a temp file and moved into place atomically
+  (per-directory .section files), and the final snapshot is
+  assembled from complete sections only. This makes the torn-header
+  incident class of the v2 editions (1140Z/1530Z/1730Z: timeout kill
+  between the header append and the content append leaves orphaned
+  duplicate headers) structurally impossible. Test (fresh gather of
+  the same 54 DIRS into a scratch kit, verify/v3-test-report.txt +
+  verify/v3-test-integrity-run.log): one pass, 49 sections, 0
+  orphaned/duplicate headers; the single integrity FAIL is the
+  r1572 battery section caught mid-write (the 17:48Z takeover host
+  overwrote the dead 16:15Z host's transient INDEF-content markers
+  with the real WIN(1) @32,567,492 @100M record at 17:57Z) -
+  expected mid-flight drift, not a defect. The NEXT census can use
+  v3 as-is (the ledger/planner inputs are unchanged).
+- **Done-marker format audit (disclosed observation, currently
+  zero-impact):** two done-marker formats exist across battery
+  generations. Whitespace `result nodes cap [label]` (all lanes,
+  r3005/r1572 indef-100M batteries) is what the census parsers read;
+  CSV `legal,0,cap,result,nodes` (r985/r1009 indef-100M battery,
+  235th kit) is silently skipped by both dupkey_ledger_v2.py and
+  class_planner.py (`len(parts) < 3`). Impact at this snapshot:
+  NONE - r985/r1009 remain counted as measured rows via their
+  lanes' INDEF markers (the census's coverage notion counts a raw
+  gate record regardless of verdict), and machine-verification
+  shows r985, r1009, r3005, r1572, r1564 all have ZERO duplicate
+  rows elsewhere in the worklist, so no dup-group pair check misses
+  anything. Latent hazard: a future CSV-format battery row WITH a
+  dup partner would be invisible to the census-level pair check
+  (kit-level re-parses would still catch it). Recommendation for
+  the next census edition: extend the parsers to also read the CSV
+  format (result=field[3], nodes=field[4], cap=field[2]), or have
+  battery scripts write the whitespace format.
+
 ## Epistemic state
 
 Standard 11x11 empty board UNKNOWN. 19 roots, two-stone root
