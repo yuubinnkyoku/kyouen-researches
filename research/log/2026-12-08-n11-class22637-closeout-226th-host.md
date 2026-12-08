@@ -86,3 +86,27 @@ only.**
 
 check.py / build.py were not run in this session (repo not fully
 fetched; convention disclosure as in prior lane kits).
+
+## Correction (published ~11:2xZ, same session)
+
+The first edition of this log and of the kit README described
+r2026's corroboration gap as OPEN with a third-60M battery as a
+future closeout candidate. That was stale at push time: the
+03:0xZ session had already run the third-60M battery
+(THIRD60M_DONE 03:30:07Z) and published it as the 221st kit
+`n11-third60m-battery-r989-r1814-r2026-two-hundred-twenty-first-host`
+(commit 9a700df3, 03:31:06Z). r2026's third A/B pair @60M is
+result=1 @34,311,625 node-identical, in agreement with the
+22637 lane's gate WIN(1) @29,074,428. Likewise r2023's 100M
+resolution kit (commit 32e8738d) and the r1816 100M kit (commit
+e28de25b) were already published by that session. With these,
+all 55 class-22637 rows have two-implementation agreement
+across budgets (53 in-lane, r2023 @100M, r2026 @60M); the
+segment has zero unresolved rows and zero open corroboration
+gaps. The kit README's r2026 section and the follow-up list
+above are corrected by the same commit as this addendum; the
+lane raw files were always accurate. Lesson: before publishing
+a closeout README, re-check the repo (not only the lane's own
+staging notes) for follow-up batteries that other sessions may
+have already run and published against the same rows. Verdicts
+NOT consumed; 11x11 UNKNOWN.

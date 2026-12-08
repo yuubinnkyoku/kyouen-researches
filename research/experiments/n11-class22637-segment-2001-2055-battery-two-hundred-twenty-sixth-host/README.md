@@ -40,21 +40,33 @@ distance.**
   node-exact; third prefix `third,k18cal,5,88,88,2,3206199,1825665`
   (raw-k18cal.txt).
 
-## The 1 INDET row and the 1 corroboration gap
+## The 1 INDET row and the 1 corroboration gap (both resolved by the published 221st batteries)
 
 - **r2023 (gate INDET + third INDET at 30M) is RESOLVED by the
-  r2023 indef-100M battery** (separate kit, staged 2026-12-08):
-  gate 4/4 node-exact result=2 @38,096,570 @100M, third pair
-  result=2 @45,180,875 pair-identical. The class-22637 segment
-  therefore has zero unresolved rows at publication time; the
-  INDET here is a 30M cap artifact, resolved by escalation.
-- **r2026 is a corroboration gap**: gate WIN(1) @29,074,428 @30M
-  (4/4 node-exact) but third hit the 30M cap INDET
-  (`runlimit:cap`, 30,000,001 nodes, raw-third.txt), so the
-  two-implementation agreement does not yet cover r2026. A
-  third-60M battery is the closeout-time follow-up candidate
-  (same precedent as r1564/r1538/r1399). The verdict is NOT
-  consumed either way; the row counts as measured for coverage.
+  r2023 indef-100M battery** (published kit
+  `n11-indef100m-battery-class22637-r2023-two-hundred-twenty-first-host`,
+  commit 32e8738d): gate 4/4 node-exact result=2 @38,096,570
+  @100M, third pair result=2 @45,180,875 pair-identical.
+- **r2026's corroboration gap is CLOSED by the third-60M
+  battery** (published kit
+  `n11-third60m-battery-r989-r1814-r2026-two-hundred-twenty-first-host`,
+  commit 9a700df3, THIRD60M_DONE 03:30:07Z): third A/B pair @60M
+  result=1 @34,311,625 node-identical (fields 1-8,10-, wall_s
+  excluded), in agreement with this lane's gate WIN(1)
+  @29,074,428 @30M.
+- With these, all 55 rows have two-implementation agreement
+  across budgets: 53 in-lane (@15M/30M), r2023 @100M, r2026
+  @60M. The class-22637 segment has zero unresolved rows and
+  zero open corroboration gaps at publication time. Verdicts
+  are NOT consumed; these are coverage/corroboration
+  statements only.
+- **Correction record**: the first edition of this README
+  (commit a3f01948, ~11:0xZ) described the r2026 gap as OPEN
+  with a third-60M battery as a future closeout candidate.
+  That was stale at push time: the 221st battery had already
+  run (03:15-03:30Z) and published (03:31:06Z). The lane raw
+  files were always accurate; this section is corrected by the
+  present commit with the publication-time disclosure.
 
 ## Cross-segment duplicate keys
 
