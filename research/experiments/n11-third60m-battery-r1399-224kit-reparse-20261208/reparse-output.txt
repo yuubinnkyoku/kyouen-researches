@@ -1,0 +1,12 @@
+PASS V1 manifest-sha256 11/11
+PASS V2 A/B pair node-identical (fields 1-8,10-; wallS excluded)  A wallS=383.49 B wallS=330.89
+PASS V3 result/nodes/status  result=2 nodes=31336736 status=clean
+PASS V4 worklist facts  key=1153485622791372804:0 legal=94,94 stones=5
+PASS V5 gate agreement (lane marker)  lane gate=(2,25884778,30000000) third-battery result=2
+PASS V5b pre-battery third was INDET@30M (gap real)  lane third.done=0 30000001 30000000 indef
+PASS V6 lane-local mirror byte-identical
+PASS V7 stderr benign
+PASS V8 log consistency  START lines=2
+PASS V9 summary==raws
+
+ALL PASS
