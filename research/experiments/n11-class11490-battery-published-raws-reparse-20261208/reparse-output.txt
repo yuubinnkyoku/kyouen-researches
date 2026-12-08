@@ -1,0 +1,17 @@
+V1 core-blob sha256 pins: 10/10 exact (MANIFEST itself not self-pinned; 11th fetch is the manifest)
+V1b sample pin verification (k18.input.csv, r1451/r1485/r1505 inputs, 4 scripts): 8/8 exact
+V2 part lines=448+448 total=896 replay=224 done=224 groups=56
+V3 node-exact groups: 56/56
+V4 WIN=4 LOSS=51 INDET=0 win=[1452,1480,1485,1502] escalations=[1485] gateNodeSum=301874962 (README 301874962)
+V5 pairs=55/55 agree=55/55 thirdNodeSum=350321177 (README 350321177) third30M=[1462,1485] (README [r1462 LOSS @16566437, r1485 WIN @25139066])
+V6 k18cal=true (gate 88,0,15000000,2,2794769 x2; third prefix third,k18cal,5,88,88,2,3206199,1825665)
+V7 csv verified: 55/55
+V8 verify-report reproduced=true (rows 55/55/0, win=4 loss=51 indef=0, win_rows elementwise, two_impl 55/55, BAD=0)
+V9 facts verified: 55/55
+V10 lane log: starts=6 skips=76 done=true consistent=true (README claims 6 generations / 76 SKIP lines)
+
+ALL PASS (V1, V1b, V2-V10) — 222nd kit re-parse
+
+Notes:
+- r1485 facts key 1234267772876292096:0 (key_hi=0); input CSV carries key_lo/key_hi as separate fields (field-wise check passes, naive substring check would not).
+- Verifier adapted from reparse_220kit_published.js with kit constants (224 replay lines, 56 groups, sums 301874962/350321177, win rows [1452,1480,1485,1502], third30M [1462,1485], log 6 starts/76 skips/LANE11490_DONE).
