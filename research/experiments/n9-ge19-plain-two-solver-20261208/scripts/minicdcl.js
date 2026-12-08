@@ -406,7 +406,17 @@ for (const cl of clauses) {
   if (cl.length >= 2) { S.attach(id); S.originals.push(id); }
 }
 let dratStream = null;
-if (typeof opts.drat === "string") dratStream = fs.createWriteStream(opts.drat);
+if (typeof opts.drat === "string") {
+  // Synchronous DRAT writer: the solve loop blocks the event loop, so a
+  // fs.createWriteStream would never flush before exit (bug found 2026-12-08:
+  // --drat silently produced no file). Buffer chunks and writeSync instead.
+  const dratFd = fs.openSync(opts.drat, "w");
+  let buf = "";
+  dratStream = {
+    write(s) { buf += s; if (buf.length >= (1 << 22)) { fs.writeSync(dratFd, buf); buf = ""; } },
+    end() { if (buf) { fs.writeSync(dratFd, buf); buf = ""; } fs.closeSync(dratFd); }
+  };
+}
 if (opts.phase === "true") for (let v = 0; v < nVars; v++) S.phase[v] = 1;
 if (opts.phase === "false") for (let v = 0; v < nVars; v++) S.phase[v] = 0;
 if (opts.cellphase === "true") { for (let v = 0; v < Math.min(81, nVars); v++) S.phase[v] = 1; }
