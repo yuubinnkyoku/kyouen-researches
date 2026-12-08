@@ -372,7 +372,7 @@ def main():
         "spectra_agree": sorted(dspec_p) == sorted(dspec_l),
         "note": (
             "GQ(2,2) is self-dual and admits an absolute polarity, so K1864 and "
-            "K1871 both force the two support sets to agree"
+            "K1878 both force the two support sets to agree"
         ),
     }
 
@@ -381,7 +381,7 @@ def main():
         "line_support": sorted(lspec),
         "supports_agree": sorted(pspec) == sorted(lspec),
         "verdict": (
-            "H(3,4) has unequal point and line spectra, so by K1871 it admits "
+            "H(3,4) has unequal point and line spectra, so by K1878 it admits "
             "neither a duality nor an absolute polarity"
         ),
     }
