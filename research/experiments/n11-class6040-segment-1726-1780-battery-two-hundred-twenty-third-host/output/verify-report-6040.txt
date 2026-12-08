@@ -1,0 +1,8 @@
+rows_total=55 measured=55 pending=0
+win=33 loss=21 indef=1
+win_rows=[1726, 1727, 1728, 1731, 1732, 1733, 1734, 1735, 1739, 1740, 1742, 1743, 1745, 1747, 1748, 1749, 1750, 1751, 1752, 1753, 1754, 1755, 1757, 1759, 1760, 1763, 1765, 1766, 1768, 1769, 1771, 1774, 1775]
+indef_rows=[1764]
+pending_rows=[]
+two_impl_measured=54 agree=54
+dupkey cross-check: intra 0; cross vs rows 1..1725 = 1 (r1751 = r1703, the only cross-segment duplicate; string-compared, machine-checked at prep 2026-12-07 by awk and python independent derivations; re-checkable via the awk one-liner in the lane README)
+BAD=0
