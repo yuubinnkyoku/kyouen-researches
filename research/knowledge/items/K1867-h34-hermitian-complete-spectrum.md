@@ -43,7 +43,7 @@ artifacts:
   role: data
   note: "全数値。point_side.counts = {5:216, 7:4320, 9:200}、line_side.counts = {5:216, 6:72}、ovoids = 200（平面 40・非平面 160、span 次元 {3:40, 4:160}）、planes.section_size_histogram = {9:40, 13:45}、spreads = 0。sha256 e46a45ed785dfb0b8e07c42bac4d39907f6d26cf66965df9fb8fcf4f6fdb0c2a"
 - path: research/experiments/h34-saturation-20261208/README.md
-  role: documentation
+  role: manifest
   note: "結果表・較正・未解決（q=3 の最小は未決定）・manifest（6 ファイルの sha256）"
 scope: "H(3,4)（45 点・27 直線・位数 (4,2)）の点側とその双対 GQ(2,4)（27 点）の全極大 cap。両側とも全数・完全。q=3（H(3,9)、280 点）は K1866 の区間 [10,28] だけが証明済みで最小は未決定（全数は未計算）。q ≥ 4 は未計算。"
 evidence: "点側: 45 点の全極大 cap は 4,736 個でサイズ {5:216, 7:4320, 9:200}。禁止サイズは 6, 8, 10 以上。各層の外点 profile は一意：5 → (n_1,n_2,n_3) = (30,0,10)、7 → (9,12,17)、9 → (0,0,36)。直線側（= H(3,4) の極大 partial spread）: 27 点の全極大 cap は 288 個で {5:216, 6:72}。ovoid: サイズ 9 の 200 個はすべて 27 直線とちょうど 1 点で交わる（真の ovoid）。うち 40 個は平面内にあり、それは H(3,4) と 9 点（unital）で交わる 40 個の平面の切断そのもの（残り 45 平面は 13 点で交わる）。160 個は 4 次元全体に張る。spread（9 本の互いに交わらない直線による 45 点の分割）は 0 個。較正: 直線側 {5:216, 6:72} は arXiv:2211.16580 §4.1 の q=2 全数（216 maximal skew sets of size 5, 72 of size 6）と一致。ovoid 200 と 40/160 分割は Brouwer–Wilbrink（Saniga arXiv:1001.0659 が plane ovoids 40 と tripods 160 として引用）と一致。doily {3:20, 5:6} は K1462 と一致。K1517 の 45/27・280/112・perp 合併 21/64 を独立構成から再現。機械検査: 全 5,050 個（H(3,4) 4,736 + GQ(2,4) 288 + doily 26）で極大性・cap 性・3 モーメント・欠損重みの 4 恒等式が厳密成立。枝刈りなし列挙との完全一致、2 回の実行が byte 一致（sha256 e46a45ed…）、15 テスト通過。文献状況: Giuzzi (arXiv:1210.2600) は『H(3,q²) の完備 cap のサイズスペクトルを決めるのは未解決問題』と明記しており、本項は q=2 での完全解。Metsch の予想『q 偶数で q²+1 と q²+q+1 の間に極大 partial ovoid は無い』は q=2 で成立（サイズ 6 不在）。Klein–Metsch『ovoid でない最大の極大 partial ovoid は q³+1−q』は q=2 で 7 となり、実測の第 2 層 7 と一致。"
