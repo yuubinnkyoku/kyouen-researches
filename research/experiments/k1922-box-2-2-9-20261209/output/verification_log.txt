@@ -1,0 +1,92 @@
+=== quads_check.js (12-box calibration vs published exact families) ===
+2,2,2: n=8 quads=12 expected=12 OK
+2,2,3: n=12 quads=33 expected=33 OK
+2,2,4: n=16 quads=80 expected=80 OK
+2,3,3: n=18 quads=112 expected=112 OK
+2,2,5: n=20 quads=161 expected=161 OK
+2,2,6: n=24 quads=300 expected=300 OK
+2,2,7: n=28 quads=513 expected=513 OK
+2,2,8: n=32 quads=832 expected=832 OK
+2,3,4: n=24 quads=294 expected=294 OK
+3,3,3: n=27 quads=468 expected=468 OK
+2,3,5: n=30 quads=551 expected=551 OK
+2,4,4: n=32 quads=808 expected=808 OK
+ALL 12 BOXES MATCH PUBLISHED EXACT-FAMILY COUNTS
+
+=== witness verification (2,2,9) all maximal sizes ===
+--- size 8 ---
+V1 safety: |S|=8 forbidden-subsets=0 -> PASS
+V2 maximality: extendable-points=0 -> PASS
+WITNESS VERIFIED
+--- size 9 ---
+V1 safety: |S|=9 forbidden-subsets=0 -> PASS
+V2 maximality: extendable-points=0 -> PASS
+WITNESS VERIFIED
+--- size 10 ---
+V1 safety: |S|=10 forbidden-subsets=0 -> PASS
+V2 maximality: extendable-points=0 -> PASS
+WITNESS VERIFIED
+--- size 11 ---
+V1 safety: |S|=11 forbidden-subsets=0 -> PASS
+V2 maximality: extendable-points=0 -> PASS
+WITNESS VERIFIED
+--- size 12 ---
+V1 safety: |S|=12 forbidden-subsets=0 -> PASS
+V2 maximality: extendable-points=0 -> PASS
+WITNESS VERIFIED
+
+=== tau4 witness verification ===
+quads=1281
+V1 S safe: PASS
+V2 S maximal: PASS
+V3 b=5 (JS said 5): PASS
+V4 tau=4 (JS said 4): PASS
+V5 |G|=0 (expect 0): PASS
+TAU4 WITNESS VERIFIED
+
+=== small-box grundy independent Python mask DP (JS-vs-PY) ===
+JS-vs-PY MATCH: True
+JS-vs-PY MATCH: True
+JS-vs-PY MATCH: True
+JS-vs-PY MATCH: True
+JS-vs-PY MATCH: True
+
+=== downset g1 verification (2,2,9) 5 orbit representatives ===
+{"box":[2,2,9],"p0":[0,0,0],"downset_nodes":5578871,"g_single":0,"g_hist_downset":{"0":1463324,"1":1616209,"2":1030430,"3":1051340,"4":265777,"5":136203,"6":14337,"7":1246,"8":5},"hist_sum":5578871,"runtime_s":15.016}
+{"box":[2,2,9],"p0":[0,0,1],"downset_nodes":5268947,"g_single":0,"g_hist_downset":{"0":1383506,"1":1516759,"2":960250,"3":1005343,"4":250403,"5":135129,"6":15985,"7":1570,"8":2},"hist_sum":5268947,"runtime_s":13.754}
+{"box":[2,2,9],"p0":[0,0,2],"downset_nodes":5179648,"g_single":2,"g_hist_downset":{"0":1354799,"1":1477319,"2":931560,"3":989938,"4":257663,"5":147489,"6":18840,"7":2040},"hist_sum":5179648,"runtime_s":13.186}
+{"box":[2,2,9],"p0":[0,0,3],"downset_nodes":5039345,"g_single":2,"g_hist_downset":{"0":1304526,"1":1421779,"2":920819,"3":987193,"4":247895,"5":138153,"6":17134,"7":1843,"8":3},"hist_sum":5039345,"runtime_s":12.985}
+{"box":[2,2,9],"p0":[0,0,4],"downset_nodes":5132609,"g_single":0,"g_hist_downset":{"0":1336501,"1":1454262,"2":946537,"3":1001637,"4":242328,"5":134118,"6":15744,"7":1478,"8":4},"hist_sum":5132609,"runtime_s":13.235}
+
+=== orbit constancy all boxes ===
+grundy_2_2_2.json: n=8 uniform=True orbit_constant=True 
+grundy_2_2_3.json: n=12 uniform=True orbit_constant=True 
+grundy_2_2_4.json: n=16 uniform=True orbit_constant=True 
+grundy_2_2_5.json: n=20 uniform=True orbit_constant=True 
+grundy_2_2_6.json: n=24 uniform=True orbit_constant=True 
+grundy_2_2_7.json: n=28 uniform=True orbit_constant=True 
+grundy_2_2_8.json: n=32 uniform=True orbit_constant=True 
+grundy_2_2_9.json: n=36 uniform=False orbit_constant=True 
+grundy_2_2_9_rerun.json: n=36 uniform=False orbit_constant=True 
+grundy_2_3_3.json: n=18 uniform=False orbit_constant=True 
+DONE
+
+=== determinism reruns ===
+census byte-identical (ex-runtime): True
+grundy byte-identical (ex-runtime): True
+guard byte-identical (ex-runtime): True
+
+=== pairing full-system rerun (plain z-flip added to extras) ===
+P1 (m=2..9 published 7 sigmas) all dangerous: true
+P2 (Lemma C explicit rectangles, m=2..12) all forbidden+pair: true
+P3 (m=2 cube: all 13 fixed-point-free isometric involutions dangerous): true
+P4 (even m=4..12 extra 3 involutions incl. plain z-flip) all dangerous: true
+per_m/cube_m2/lemmaC identical to first run (jq -S diff): true
+z-flip dangerous counts m=4,6,8,10,12: 28,114,312,670,1236
+
+=== pairing final rerun (Lemma C extended to all 10 involutions incl. 3 extras) ===
+P1 (m=2..9 published 7 sigmas) all dangerous: true
+P2 (Lemma C explicit rectangles, 10 involutions x m=2..12) all forbidden+pair+distinct: 0 violations
+P3 (m=2 cube: 13 fixed-point-free isometric involutions) all dangerous: true
+P4 (even m=4..12 extra 3 involutions incl. plain z-flip) all dangerous: true
+per_m/cube_m2/extra_even identical across both reruns (jq -S diff): true
