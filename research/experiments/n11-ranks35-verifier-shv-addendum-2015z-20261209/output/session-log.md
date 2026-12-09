@@ -168,3 +168,4 @@ eliminates; both approaches agree). The re-execution console outputs are
 not republished. The two sessions reached identical conclusions from
 different staging methods: a free cross-method reproduction of the
 ranks 3-5 verifier's fixture logic tests.
+
