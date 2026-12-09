@@ -1,0 +1,149 @@
+R1 ok: kit-A MANIFEST parses to 20 pins
+R1 ok: kit-B MANIFEST parses to 18 pins
+R1 ok: pin output/battery.log sha256 matches (1d4b2296cc3a...)
+R1 ok: pin output/k18cal.gate.ok sha256 matches (dc51b8c96c2d...)
+R1 ok: pin output/k18cal.pp1.out sha256 matches (f65cb47d3214...)
+R1 ok: pin output/k18cal.pp2.out sha256 matches (882cfab172be...)
+R1 ok: pin output/k18cal.third.txt sha256 matches (b05de92fbf86...)
+R1 ok: pin output/r3024.100000000.pp1.err sha256 matches (e3b0c44298fc...)
+R1 ok: pin output/r3024.100000000.pp1.out sha256 matches (4750f10eb823...)
+R1 ok: pin output/r3024.100000000.pp2.err sha256 matches (e3b0c44298fc...)
+R1 ok: pin output/r3024.100000000.pp2.out sha256 matches (4750f10eb823...)
+R1 ok: pin output/r3024.100000000.pp3.err sha256 matches (e3b0c44298fc...)
+R1 ok: pin output/r3024.100000000.pp3.out sha256 matches (f0414868a298...)
+R1 ok: pin output/r3024.100000000.pp4.err sha256 matches (e3b0c44298fc...)
+R1 ok: pin output/r3024.100000000.pp4.out sha256 matches (3389302985ec...)
+R1 ok: pin output/r3024.done sha256 matches (760f4aab58c5...)
+R1 ok: pin output/r3024.third.A.100000000 sha256 matches (d878c556089f...)
+R1 ok: pin output/r3024.third.B.100000000 sha256 matches (d7275f1655df...)
+R1 ok: pin output/r3024.third.done sha256 matches (cd2ddc586100...)
+R1 ok: pin scripts/battery100m_r3024.sh sha256 matches (62b3477042a1...)
+R1 ok: pin scripts/third_impl.js sha256 matches (08ea958ff59c...)
+R1 ok: pin verify-indef100m-249th.py sha256 matches (c55a25bd55d1...)
+R1 ok: pin README.md sha256 matches (b998427453f2...)
+R1 ok: pin input/k18.input.csv sha256 matches (40a6aa78aa4e...)
+R1 ok: pin input/r2795.input.csv sha256 matches (74fa01bef44b...)
+R1 ok: pin output/battery100m_r2795.log sha256 matches (6fb46af8bf19...)
+R1 ok: pin output/k18cal.gate.ok sha256 matches (dc51b8c96c2d...)
+R1 ok: pin output/k18cal.pp1.out sha256 matches (882cfab172be...)
+R1 ok: pin output/k18cal.pp2.out sha256 matches (1c14d04ce8aa...)
+R1 ok: pin output/k18cal.third.txt sha256 matches (701e7ae412a6...)
+R1 ok: pin output/r2795.100000000.pp1.out sha256 matches (6aad57c14d78...)
+R1 ok: pin output/r2795.100000000.pp2.out sha256 matches (69846d9e0dcb...)
+R1 ok: pin output/r2795.100000000.pp3.out sha256 matches (8f6e9959a159...)
+R1 ok: pin output/r2795.100000000.pp4.out sha256 matches (7acb2afecc2e...)
+R1 ok: pin output/r2795.done sha256 matches (b05a2c2f7ea6...)
+R1 ok: pin output/r2795.third.A.100000000 sha256 matches (4cb4e6dbe1ad...)
+R1 ok: pin output/r2795.third.B.100000000 sha256 matches (5b5790f7f5af...)
+R1 ok: pin output/r2795.third.done sha256 matches (f7a62626df83...)
+R1 ok: pin scripts/battery100m_r2795.sh sha256 matches (f765f14a0957...)
+R1 ok: pin scripts/verify-indef100m-249th.py sha256 matches (25aeb206301a...)
+R2 ok: kit-A mount primary battery.log == pin (two-transport byte-exact)
+R2 ok: kit-A mount primary k18cal.gate.ok == pin (two-transport byte-exact)
+R2 ok: kit-A mount primary k18cal.pp1.out == pin (two-transport byte-exact)
+R2 ok: kit-A mount primary k18cal.pp2.out == pin (two-transport byte-exact)
+R2 ok: kit-A mount primary k18cal.third.txt == pin (two-transport byte-exact)
+R2 ok: kit-A mount primary r3024.100000000.pp1.err == pin (two-transport byte-exact)
+R2 ok: kit-A mount primary r3024.100000000.pp1.out == pin (two-transport byte-exact)
+R2 ok: kit-A mount primary r3024.100000000.pp2.err == pin (two-transport byte-exact)
+R2 ok: kit-A mount primary r3024.100000000.pp2.out == pin (two-transport byte-exact)
+R2 ok: kit-A mount primary r3024.100000000.pp3.err == pin (two-transport byte-exact)
+R2 ok: kit-A mount primary r3024.100000000.pp3.out == pin (two-transport byte-exact)
+R2 ok: kit-A mount primary r3024.100000000.pp4.err == pin (two-transport byte-exact)
+R2 ok: kit-A mount primary r3024.100000000.pp4.out == pin (two-transport byte-exact)
+R2 ok: kit-A mount primary r3024.done == pin (two-transport byte-exact)
+R2 ok: kit-A mount primary r3024.third.A.100000000 == pin (two-transport byte-exact)
+R2 ok: kit-A mount primary r3024.third.B.100000000 == pin (two-transport byte-exact)
+R2 ok: kit-A mount primary r3024.third.done == pin (two-transport byte-exact)
+R2 ok: kit-B mount primary k18.input.csv == pin
+R2 ok: kit-B mount primary r2795.input.csv == pin
+R2 ok: kit-B mount primary battery100m_r2795.log == pin
+R2 ok: kit-B mount primary k18cal.gate.ok == pin
+R2 ok: kit-B mount primary k18cal.pp1.out == pin
+R2 ok: kit-B mount primary k18cal.pp2.out == pin
+R2 ok: kit-B mount primary k18cal.third.txt == pin
+R2 ok: kit-B mount primary r2795.100000000.pp1.out == pin
+R2 ok: kit-B mount primary r2795.100000000.pp2.out == pin
+R2 ok: kit-B mount primary r2795.100000000.pp3.out == pin
+R2 ok: kit-B mount primary r2795.100000000.pp4.out == pin
+R2 ok: kit-B mount primary r2795.done == pin
+R2 ok: kit-B mount primary r2795.third.A.100000000 == pin
+R2 ok: kit-B mount primary r2795.third.B.100000000 == pin
+R2 ok: kit-B mount primary r2795.third.done == pin
+R3 ok: battery-A host_bin fleet pin 36542394eb3f7ab0...
+R3 ok: battery-A third_impl.js fleet pin 08ea958ff59c3234...
+R3 ok: battery-B host_bin fleet pin 36542394eb3f7ab0...
+R3 ok: battery-B third_impl.js fleet pin 08ea958ff59c3234...
+R3 ok: host_bin byte-identical across the two batteries
+R3 ok: third_impl.js byte-identical across the two batteries
+R3 ok: battery-A k18.input.csv fleet pin 40a6aa78aa4eb769...
+R3 ok: battery-B k18.input.csv fleet pin 40a6aa78aa4eb769...
+R4 ok: probe-worklist.csv pin 202992f5434a...
+R4 ok: worklist row 3024: key 1152921505680719873:67108864 legal 98 class 34197
+R4 ok: worklist row 2795: key 1154056200606711809:64 legal 98 class 15601
+R4 ok: kit-A battery input row == worklist row 3024
+R4 ok: kit-B battery input row == worklist row 2795
+R5 ok: r3024 gate 4/4 node-exact WIN(1) @ 31,775,130 @100M (walls [141, 141, 140, 148])
+R5 ok: r3024 r3024.done marker == gate row
+R5 ok: r3024 third A/B node-identical (fields 1-8,10-): WIN(1) @ 37,968,773 second 19,152,926 clean quads=95670 tt ttOverwrites=33774469
+R5 ok: r3024 ttOverwrites=33774469 both sides
+R5 ok: r3024 third.done marker consistent
+R5 ok: r2795 gate 4/4 node-exact WIN(1) @ 52,449,892 @100M (walls [257, 270, 252, 269])
+R5 ok: r2795 r2795.done marker == gate row
+R5 ok: r2795 third A/B node-identical (fields 1-8,10-): WIN(1) @ 62,742,681 second 30,941,849 clean quads=95670 tt ttOverwrites=58548377
+R5 ok: r2795 ttOverwrites=58548377 both sides
+R5 ok: r2795 third.done marker consistent
+R6 ok: k18cal gate rows node-identical across BOTH batteries: LOSS(2) @2,794,769 @15M (4 rows)
+R6 ok: k18cal third rows node-identical across BOTH batteries: LOSS(2) @3,206,199 second 1,825,665 tt 66,792
+R6 ok: k18cal.gate.ok marker present (kit-r3024)
+R6 ok: k18cal.gate.ok marker present (kit-r2795)
+R7 ok: r3024 two-impl agreement: gate WIN(1) == third WIN(1) (gate @ 31,775,130, third @ 37,968,773)
+R7 ok: r2795 two-impl agreement: gate WIN(1) == third WIN(1) (gate @ 52,449,892, third @ 62,742,681)
+R8 ok: kit-A battery log: SINGLE clean generation (START 02:25:34 pid 2393)
+R8 ok: kit-A log gate summary line == re-derived gate row
+R8 ok: kit-A log third summary line == re-derived third row
+R8 ok: kit-A ALL_COMPLETE 02:44:32 present
+R8 ok: kit-B battery log: TWO generations honestly encoded (gen-1 02:31:58 pid 3969, gen-2 02:50:38 pid 492)
+R8 ok: kit-B k18cal OK exactly once (gen-1; gen-2 SKIPped via guard)
+R8 ok: kit-B log gate summary line == re-derived gate row
+R8 ok: kit-B log third summary line == re-derived third row
+R8 ok: kit-B ALL_COMPLETE 03:18:31 present
+R8 ok: kit-B mount mtimes confirm the generation boundary: pp1 02:37:08 (gen-1) < gen-2 START 02:50:38 <= pp2 02:55:08, thirdB 03:18:27
+R9 ok: kit-A all 6 .err sidecars empty (sha e3b0c44298fc...)
+R9 ok: kit-A pin output/r3024.100000000.pp1.err == empty-file sha
+R9 ok: kit-A pin output/r3024.100000000.pp2.err == empty-file sha
+R9 ok: kit-A pin output/r3024.100000000.pp3.err == empty-file sha
+R9 ok: kit-A pin output/r3024.100000000.pp4.err == empty-file sha
+R10 ok: lane r3024.done full-INDET marker as claimed
+R10 ok: lane r3024 30M gate 4/4 node-exact INDET @cap (result=0, nodes=30,000,000)
+R10 ok: lane r3024 third A @30M runlimit:cap @30,000,001 nodes (second 15,181,309)
+R10 ok: lane r2795.done full-INDET marker as claimed
+R10 ok: lane r2795 30M gate 4/4 node-exact INDET @cap (result=0, nodes=30,000,000)
+R10 ok: lane r2795 third A @30M runlimit:cap @30,000,001 nodes (second 15,045,722)
+R11 ok: prereg-A (31423a99) row facts == worklist row 3024 == battery raws
+R11 ok: prereg-A full-INDET lineage claim == lane r3024.done
+R11 ok: prereg-B (dc4b7a33) row facts == worklist row 2795 == battery raws
+R11 ok: prereg-B full-INDET lineage claim == lane r2795.done
+R11 ok: prereg-B third-30M quote == lane r2795.third.A.30000000 byte-level numbers
+R12 ok: kit-A README claim '31,775,130' present and == re-derived
+R12 ok: kit-A README claim '37,968,773' present and == re-derived
+R12 ok: kit-A README claim '254.39' present and == re-derived
+R12 ok: kit-A README claim '247.60' present and == re-derived
+R12 ok: kit-A README claim '33,774,469' present and == re-derived
+R12 ok: kit-A README claim '[98,0,100000000,1,31775130]' present and == re-derived
+R12 ok: kit-A README claim '08ea958f' present and == re-derived
+R12 ok: kit-A README claim '36542394eb3f7ab0' present and == re-derived
+R12 ok: kit-B README claim '52,449,892' present and == re-derived
+R12 ok: kit-B README claim '62,742,681' present and == re-derived
+R12 ok: kit-B README claim '58,548,377' present and == re-derived
+R12 ok: kit-B README claim 'quads=95670' present and == re-derived
+R12 ok: kit-B README claim '257/270/252/269' present and == re-derived
+R12 ok: kit-B README claim '08ea958ff59c3234' present and == re-derived
+R12 ok: kit-B README claim '40a6aa78' present and == re-derived
+R12 ok: kit-A third walls 254.39/247.60 == raws
+R12 ok: kit-B gate walls 257/270/252/269 == raws ['257', '270', '252', '269']
+R13 ok: ERRATUM CONFIRMED: two kits both titled '249th host kit' (r3024 a6be80bb 02:46:44Z first, r2795 53ea773e 03:20:36Z second)
+R13 ok: kit-B 'no 249th at push time' claim identified as the erroneous check (kit-A a6be80bb was already on main)
+R13 ok: renumber candidate per AGENTS.md convention: kit-B (r2795) -> effective 250th at integration; main dirs unchanged here (chain owner adjudicates)
+
+REPARSE_OK=147 REPARSE_BAD=0
