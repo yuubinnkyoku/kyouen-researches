@@ -1,0 +1,104 @@
+reparse_r5961: second-session independent re-parse of r5961 indef-100M CLOSED kit (3ae5b24b)
++ third-party verification of preregs 41902921 (r5853 reverse) and a3f1dac6 (r5964 third-60M)
+REPARSE_OK=100 BAD=0
+OK   Q1.manifest-count entries=19
+OK   Q1.sha256:README.md 
+OK   Q1.sha256:input/k18.input.csv 
+OK   Q1.sha256:input/r5961.input.csv 
+OK   Q1.sha256:output/battery100m_r5961.log 
+OK   Q1.sha256:output/k18cal.gate.ok 
+OK   Q1.sha256:output/k18cal.pp1.out 
+OK   Q1.sha256:output/k18cal.pp2.out 
+OK   Q1.sha256:output/k18cal.third.txt 
+OK   Q1.sha256:output/r5961.100000000.pp1.out 
+OK   Q1.sha256:output/r5961.100000000.pp2.out 
+OK   Q1.sha256:output/r5961.100000000.pp3.out 
+OK   Q1.sha256:output/r5961.100000000.pp4.out 
+OK   Q1.sha256:output/r5961.done 
+OK   Q1.sha256:output/r5961.third.A.100000000 
+OK   Q1.sha256:output/r5961.third.B.100000000 
+OK   Q1.sha256:output/r5961.third.done 
+OK   Q1.sha256:scripts/battery100m_r5961.sh 
+OK   Q1.sha256:scripts/third_impl.js 
+OK   Q1.sha256:verify-r5961-100m.py 
+OK   Q2.mount:input/k18.input.csv 
+OK   Q2.mount:input/r5961.input.csv 
+OK   Q2.mount:output/battery100m_r5961.log 
+OK   Q2.mount:output/k18cal.gate.ok 
+OK   Q2.mount:output/k18cal.pp1.out 
+OK   Q2.mount:output/k18cal.pp2.out 
+OK   Q2.mount:output/k18cal.third.txt 
+OK   Q2.mount:output/r5961.done 
+OK   Q2.mount:output/r5961.third.A.100000000 
+OK   Q2.mount:output/r5961.third.B.100000000 
+OK   Q2.mount:output/r5961.third.done 
+OK   Q2.mount:scripts/battery100m_r5961.sh 
+OK   Q2.mount:scripts/third_impl.js 
+OK   Q2.mount:output/r5961.100000000.pp1.out 
+OK   Q2.mount:output/r5961.100000000.pp2.out 
+OK   Q2.mount:output/r5961.100000000.pp3.out 
+OK   Q2.mount:output/r5961.100000000.pp4.out 
+OK   Q3.gate-pp1-parse 
+OK   Q3.gate-pp1-key 
+OK   Q3.gate-pp2-parse 
+OK   Q3.gate-pp2-key 
+OK   Q3.gate-pp3-parse 
+OK   Q3.gate-pp3-key 
+OK   Q3.gate-pp4-parse 
+OK   Q3.gate-pp4-key 
+OK   Q3.gate-4of4-node-exact [109,0,100000000,2,33441202]
+OK   Q3.gate-decisive nodes=33441202 < cap=100000000
+OK   Q3.done-consistency '109,0,100000000,2,33441202'
+OK   Q3.third-A-parse 
+OK   Q3.third-A-row-legal 
+OK   Q3.third-A-key 
+OK   Q3.third-A-status 
+OK   Q3.third-B-parse 
+OK   Q3.third-B-row-legal 
+OK   Q3.third-B-key 
+OK   Q3.third-B-status 
+OK   Q3.third-pair-node-identical 
+OK   Q3.third-decisive result=2 nodes=39965718
+OK   Q3.third-done-consistency 
+OK   Q4.two-impl-agreement gate=LOSS(2) third=LOSS(2)
+OK   Q4.node-ratio-band third/gate=1.1951
+OK   Q4.lane-gate-full-indet-30m '0 30000000 30000000 indef'
+OK   Q4.lane-third-indef-30m '0 30000001 30000000 indef'
+OK   Q4.lane-thirdA-15M-runlimit 
+OK   Q4.lane-thirdA-30M-runlimit 
+OK   Q5.worklist-pin 
+OK   Q5.r5961-row 5961,483908,1152921504606847008,68719484930,109,14170,58,5,100,3
+OK   Q5.r5961-key-unique occurrences=1
+OK   Q6.third_impl-pin 
+OK   Q6.host_bin-pin 
+OK   Q6.k18csv-pin 
+OK   Q7.log-start 
+OK   Q7.log-k18cal-ok 
+OK   Q7.log-gate-4of4 
+OK   Q7.log-third-pair 
+OK   Q7.log-all-complete 
+OK   Q7.log-one-generation starts=1
+OK   Q7.prereg-before-launch 1bfc6cce 10:40:46Z < START 10:41:43Z (commit list)
+OK   Q7.kit-verify-outputs-identical 
+OK   Q8.k18cal-gate-x2 
+OK   Q8.k18cal-third-prefix third,k18cal,5,88,88,2,3206199,1825665,41.09,11529
+OK   Q8.k18cal-gate-ok 
+OK   P1.worklist-5853 5853,483946,1152921504606847008,68719542274,104,14165,58,5,80,2
+OK   P1.worklist-5964 5964,483946,1152921504606847008,68719542274,104,14170,58,5,100,2
+OK   P2.dupkey-pair-only occurrences=2
+OK   P3.gate-15M-4of4-indet 
+OK   P3.gate-30M-4of4-loss 
+OK   P3.r5964-done 
+OK   P3.thirdA-15M-runlimit 
+OK   P3.thirdA-30M-runlimit 
+OK   P3.r5964-third-done 
+OK   P3.no-third-B 
+OK   P4.battery-start-after-prereg first START line present
+OK   P4.battery-starts-all-after-prereg starts=['11:17:32', '11:25:04']
+OK   P4.driver-before-5853 
+OK   P5.input-csv-key target,0,5,1152921504606847008,68719542274,104,0,0,0,0,0
+OK   P5.script-batdir 
+OK   P5.script-cap-60M 
+OK   P5.script-row 
+OK   P5.battery-engine-pin 
+11x11 empty board: UNKNOWN; verdicts NOT consumed; WIN/LOSS adjudication is chain-owner only

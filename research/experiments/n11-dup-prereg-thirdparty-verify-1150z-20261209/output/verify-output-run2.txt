@@ -1,0 +1,38 @@
+verify_preregs_dup: third-party dup machine check + prereg verification (2026-12-09 ~11:45Z)
+VERIFY_OK=25 BAD=0 PENDING=10
+OK   D.pin-file:14165 
+OK   D.pin-file:14170 
+OK   D.14165-r5830-gate MATCH '2 4227341 15000000'
+OK   D.14165-r5838-gate MATCH '2 4302131 15000000'
+PEND D.14165-r5844-gate not reached yet (obligation open)
+PEND D.14165-r5850-gate not reached yet (obligation open)
+PEND D.14165-r5851-gate not reached yet (obligation open)
+OK   D.14170-r5960-gate MATCH '2 11227634 15000000'
+PEND D.14170-r5967-gate not reached yet (obligation open)
+PEND D.14170-r5969-gate not reached yet (obligation open)
+PEND D.14165-r5844-third not reached yet (obligation open)
+PEND D.14165-r5850-third not reached yet (obligation open)
+PEND D.14165-r5851-third not reached yet (obligation open)
+OK   D.14170-r5960-third MATCH '2 13241289 15000000 pair-identical'
+PEND D.14170-r5967-third not reached yet (obligation open)
+PEND D.14170-r5969-third not reached yet (obligation open)
+OK   P.worklist-pin 
+OK   P.worklist-rows rows=63758
+OK   P.worklist-5853 5853,483946,1152921504606847008,68719542274,104,14165,58,5,80,2
+OK   P.worklist-5964 5964,483946,1152921504606847008,68719542274,104,14170,58,5,100,2
+OK   P.dupkey-pair-only occurrences=2
+OK   P.gate-15M-4of4-indet 
+OK   P.gate-30M-4of4-loss 
+OK   P.r5964-done 
+OK   P.thirdA-15M-runlimit 
+OK   P.thirdA-30M-runlimit 
+OK   P.r5964-third-done 
+OK   P.no-third-B 
+OK   P.battery-starts-after-prereg starts=['11:17:32', '11:25:04'] (prereg a3f1dac6 11:17:18Z)
+OK   P.battery-engine-pin 
+OK   P.input-csv-key target,0,5,1152921504606847008,68719542274,104,0,0,0,0,0
+OK   P.script-batdir 
+OK   P.script-cap-60M 
+OK   P.script-row 
+OK   P.driver-before-5844-5853 
+11x11 empty board: UNKNOWN; verdicts NOT consumed; WIN/LOSS adjudication is chain-owner only
