@@ -1,4 +1,4 @@
-# n11 coverage census 0545Z: measured keys 2,522, row-secured classes 41 -> 42 (14161 machine-confirmed, lane queue complete 58/58), 7 newly closed dup-key groups all PASS node-exact (35 total, 0 FAIL)
+successfully downloaded text file (SHA: b5df83d02d665db94b12198c86dec11cf774669b)# n11 coverage census 0545Z: measured keys 2,522, row-secured classes 41 -> 42 (14161 machine-confirmed, lane queue complete 58/58), 7 newly closed dup-key groups all PASS node-exact (35 total, 0 FAIL)
 
 Fresh union re-run of the pinned census parser **v4**
 (`dupkey_ledger_v4.py` + `class_planner_v4.py`, byte-identical
@@ -44,10 +44,13 @@ MANIFEST-sha256 and pinned in this session's staging directory
   pins, reference there until re-published).
 - verify/parser-run1.log, parser-run2.log, planner-run1.log,
   planner-run2.log.
-- verify/integrity-run.log: the snapshot integrity run was still
-  executing at publication time (block-buffered log, 0 bytes at
-  06:14Z); the completed log will be published with its result
-  summary in the follow-up commit.
+- verify/integrity-run.log: COMPLETED 06:43:50Z, published in the
+  follow-up commit (this push): 57/57 sections verified, bad=7, ZERO
+  content mismatches - every file present in the snapshot matched
+  its live bytes exactly. All 7 FAILs are file-list growth on
+  driver-active lanes (5160/34197/14171/15601/14168/14170/8583, all
+  closing rows after the 05:45Z snapshot bound), the same explainable
+  pattern as the 2345Z edition.
 
 ## Results (output/, determinism re-run byte-identical, see verify/)
 
