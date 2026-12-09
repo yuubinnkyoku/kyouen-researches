@@ -1,0 +1,29 @@
+OK S0.1 manifest pins re-hashed: 9/9 non-verify entries MATCH (verify/* post-run pins excluded: 2)
+OK S1.0 inventory parsed: 315 files (expect 315)
+OK S1.1 latest artifact: r7805.15000000.pp1.out @ 2026-12-09T21:31:10Z
+OK S1.2 no r7805 pp2/pp3/pp4 artifacts (driver never started pp2)
+OK S1.3 no r7806..r7839 artifacts (rows 7806+ never started)
+OK S1.4 no DONE marker file in the output dir
+OK S1.5 no r7805 .done / .third.* records (gate incomplete)
+OK S2.1 log line 1: LANE11426_START pid=470 (the stalled driver)
+OK S2.2 log last line: START r7805 (no further driver activity logged)
+OK S2.3 row START lines: 25 (r7781..r7805, expect 25)
+OK S2.4 no LANE11426_DONE line (lane incomplete)
+OK S2.5 k18cal calibration OK line present
+OK S2.6 no DEADLINE_STOP / FACTS_READ_FAIL / MISMATCH lines (clean stall, not an error abort)
+OK S3.1 r7805 pp1 replay line: result=2 nodes=3360587 key=1155314110628429824
+OK S3.2 r7805 pp1 has # replay_done marker (resume-safe skip on reclaim)
+OK S4.1 queue: 59 rows r7781..r7839 (expect 59)
+OK S5.1 freeze manifest staged byte-exact (git blob sha1 8611b6b2...)
+OK S5.2 frozen rows header: r7781..r7804 (24 rows)
+OK S5.3 freeze manifest entries: 312 (expect 312)
+OK S5.4 real file entries: 311 (+1 virtual frozenrows, expect 311)
+OK S6.1 frozen files re-hashed against the live lane dir: 311/311 unchanged during the stall
+OK S6.2 frozen-row log lines hash reproduced from the live lane log (4648 bytes)
+OK S7.1 24 rows have gate .done AND third .done (r7781..r7804)
+OK S7.2 r7805 artifacts: pp1.out + pp1.err only (resume point = r7805 gate pp2)
+OK S8.1 lane script skips rows with gate .done + third .done
+OK S8.2 lane script skips passes whose .out has # replay_done
+OK S8.3 lane script emits LANE11426_DONE at queue end
+OK S8.4 lane script pinned to the 187th lane dir (reclaim = re-run lane11426.sh)
+SUMMARY STALL11426_OK=28 BAD=0
