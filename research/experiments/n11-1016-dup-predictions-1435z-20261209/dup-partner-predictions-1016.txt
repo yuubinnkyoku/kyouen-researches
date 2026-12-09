@@ -1,0 +1,17 @@
+# 1016-lane dup-partner predictions, pinned 2026-12-09 ~14:3xZ BEFORE relaunch
+# (lane stalled since 2026-12-08 22:55:28Z mid-r2175-third; resume-safe
+# relaunch strictly AFTER this pin is published on main).
+# Sources: lane README prep dup map (awk + python string-key, 0 intra /
+# 0 backward / 12 forward), pinned worklist 202992f5, 1445Z census
+# closeout-queue rank 2 (10/55 measured at census time).
+# Forward-dup rows (this lane's row = first raw measurement of the key;
+# partner classes per README prep): r2173=r24342(919), r2175=r40913(1018),
+# r2183=r18695(14767), r2186=r56685(1026), r2188=r41116(1030),
+# r2191=r13027(7486), r2197=r12655(6503), r2198=r44971(1054),
+# r2199=r28821(1044), r2201=r9555(4364), r2207=r17434(9463),
+# r2209=r18064(12225). All partners UNMEASURED (no verdict expectations;
+# whichever side measures first creates a node-exact reproduction
+# obligation for the other).
+# Already-measured 1016-side dup rows (pinned primaries):
+r2173: gate 2 2280500 15000000 + third 2 2577372 15000000 pair-identical
+r2175: gate 2 2578893 15000000 (third pending; expect LOSS(2) pair-identical at 15M or 30M, third/gate family ratio 1.18-1.21 -> ~3.0-3.1M nodes if decisive at 15M)
