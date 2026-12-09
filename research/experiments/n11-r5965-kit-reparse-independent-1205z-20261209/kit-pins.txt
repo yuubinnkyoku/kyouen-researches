@@ -1,0 +1,36 @@
+# kit-pins.txt -- r5965 independent re-parse (2026-12-09 ~12:05Z)
+# GitHub blob SHAs fetched by THIS session via github_app.get_file_contents
+# on main, kit published at commit 82943b28 (2026-12-09T11:57:45Z).
+
+# CLOSED-kit files (research/experiments/n11-r5965-third60m-battery-closed-20261209/)
+6fb9c91fb771b604be3d451145b4ff27818a6cf8  MANIFEST-sha256
+6bdcdef979e889ecf7a3f5dcc4f7dd56cfc42611  README.md
+3c220c7c194bc49c95a33537144c1175a2662fd3  input/r5965.input.csv
+270df2d99f6f3fc292c630733003c483cc874e1c  output/r5965.third.A.60000000
+03c7c8a124f4589a226c6ccee5b3d01ecd837a29  output/r5965.third.A.60000000.err
+370b3fa667fcd42d9f734bb956f376d8caac7a2c  output/r5965.third.B.60000000
+0257509be3ca7d48c4c20d26a7fc179031cbbd9a  output/r5965.third.B.60000000.err
+fdc2f815bee6a9ed1751546582392a45c6117049  output/third60m.log
+754ae70d31b0d81c3cbf91096b80fc0e42c5b683  output/verify-output.txt
+754ae70d31b0d81c3cbf91096b80fc0e42c5b683  output/verify-output-run2.txt
+2fe056d4de6aa06da9fed4b5d7d9a9977fa3f7aa  scripts/third60m_r5965.sh
+75fe206adf8fba5a37b4154b43ffaeb7d1bfc385  scripts/third_impl.js
+107dad70615cefca2ff084c898b2bc602fe2e656  verify-r5965-60m.py
+
+# prereg (research/log/2026-12-09-n11-r5965-third60m-battery-prereg-1145z.md)
+d46b1b963bf24a26f0b0b72771b8c773a8a03715  prereg-r5965.md (commit 8ffcb938, 2026-12-09T11:44:21Z)
+
+# fleet pins
+202992f5434aeeaa8f35e145b5842d7cf8499413c090c5a9d0b0cd9811fdb0aa  probe-worklist.csv (14170 lane, sha256)
+08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998  third_impl.js (fleet engine, sha256)
+
+# commit refs
+8ffcb938  prereg BEFORE launch (11:44:21Z < START 11:44:24Z)
+60021c5c  verify script BEFORE completion (11:45:21Z < ALL_COMPLETE 11:55:39Z)
+82943b28  CLOSED kit published (11:57:45Z)
+
+# this re-parse kit (sha256)
+57d47a8e7516383e62f91774bda3a0e3ea3424d7e3b90d67fc079c9ad6e5c425  reparse_r5965.py
+7680caf61354dee9da7bcda341bd6d266435afbf3a7982954386c561fc515926  prereg-r5965.md
+6acdd00408dfc09ebdce5d6bfbca3871cf72a6a5f181438df6251bbbe2265134  output/reparse-run1.txt
+6acdd00408dfc09ebdce5d6bfbca3871cf72a6a5f181438df6251bbbe2265134  output/reparse-run2.txt
