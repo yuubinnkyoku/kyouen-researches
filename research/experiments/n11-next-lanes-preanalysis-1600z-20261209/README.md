@@ -97,3 +97,33 @@ reproduces node-exactly).
   convention disclosure).
 - No verdict is consumed anywhere in this kit; WIN/LOSS adjudication remains
   chain-owner only. **11x11 empty board: UNKNOWN.**
+
+## Addendum 2 (2026-12-09 ~15:5xZ): ledger-verdict check CLOSED + ranks 10-19 pins
+
+1. **Checklist step 2 is closed from repo data** (machine record:
+   `output/ranks6-9-ledger-verdict-check.txt`, LEDGER_CHECK_OK=48 BAD=0): the
+   8 ledger-covered rows' own ledger verdicts (r6677/r6706/r6793/r6822/r6849/
+   r6884/r6907/r6942) all equal the partner raw verdicts pinned here (ledger
+   propagation sources: gate-16901 / gate-19749). WIN/LOSS conflicts: 0. The
+   same run re-derived all 24 pinned partner raws byte-exact from the 1445Z
+   snapshot (independent re-derivation of both pin files, 24/24) and confirmed
+   the 16 unmeasured pinned rows are absent from the chain ledger (16/16).
+   All 12 sources sha256-verified against the published kit MANIFESTs.
+2. **Ranks 10-19 pre-analysis** (`output/ranks10-19-dup-pins.txt`, 14 pins over
+   10 classes, EXT_CHECK_OK=14 BAD=0): 9 raw-partner pins (node-exact
+   obligations, incl. r3338 whose partner r634 is gate-only so no third
+   expectation is pinned) and 5 ledger-only-both-sides pins (r2317/r2377/
+   r2653/r5626/r5627: no raw exists on either side; verdict-level obligation
+   only, against the chain ledger, sources r544end.cache). No escalation
+   flags (all raw partners at 15M). Group counts == planner measured_keys
+   for all 10 classes.
+3. **Parser-annotation observation** (verified against the pinned parser
+   source dupkey_ledger_v4.py): the pending-group label "1 raw +
+   ledger-only member" is a fixed template emitted whenever (raw +
+   ledger-only) >= 2; it does NOT assert a raw exists. Readers of
+   ledger-v2-report.txt must not infer raw presence from that label.
+
+Both new outputs computed twice, byte-identical (sha256 08ff8161... /
+28f056a5...). Limitations item 1 (ledger verdicts not directly inspected)
+is resolved; the mount session can proceed to checklist steps 3-5 for
+ranks 3-19. No verdict consumed; 11x11 empty board UNKNOWN.

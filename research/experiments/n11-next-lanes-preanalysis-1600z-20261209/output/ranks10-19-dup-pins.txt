@@ -1,0 +1,56 @@
+# Dup pins for closeout-queue ranks 10-19 (classes 4137/4725/6239/8247/8816/10237/14102/20418/11566/8522)
+# Authored 2026-12-09 ~15:5xZ from repo data only (no mount access).
+# Sources: 1445Z census ledger-v2-report.txt pending-groups (sha256 7e920e3a...),
+#   1445Z census raw-done-snapshot parts 1-5 + class-planner.csv + closeout-queue.csv
+#   (all sha256-verified, see ranks6-9-ledger-verdict-check.txt integrity block).
+# Derivation: for each class, pending groups with exactly one member row inside the
+#   planner class range [first_row,last_row]; group-count == planner measured_keys for
+#   all 10 classes (machine-checked, see check lines below).
+# Columns: class,row,ledger_group_key,partner_row,partner_lane,gate_expect,third_expect,kind
+#
+# OBSERVATION (report-annotation semantics, verified against the pinned parser source
+#   n11-census-parser-v4-csv-markers-20261208/scripts/dupkey_ledger_v4.py): the pending-group
+#   label '1 raw + ledger-only member' is a FIXED template emitted whenever
+#   (raw members + ledger-only members) >= 2; it does NOT assert that a raw exists.
+#   5 of the groups below (r2317/r2377/r2653/r5626/r5627) have ZERO raws on either side:
+#   both members are chain-ledger rows (sources r544end.cache). For those rows the
+#   obligation is VERDICT-LEVEL ONLY (agree with the ledger verdict; no node-exact
+#   expectation exists); the upcoming lane's fresh measurement becomes the first raw
+#   for the key. All other pins carry node-exact gate(+third) expectations.
+4137,2317,4035788216077389824:0,350,none-ledger-only,ledger WIN(1),none,ledger-only-both-sides
+4725,2377,4035788216094162944:0,363,none-ledger-only,ledger WIN(1),none,ledger-only-both-sides
+6239,2464,1153485622791372800:128,1430,_n11-167th-class5160-lane,1 3826299 15000000,1 4445847 15000000 pair-identical,backward-dup
+8247,2558,1153485897669279744:0,1415,_n11-167th-class5160-lane,1 4318696 15000000,1 5010375 15000000 pair-identical,backward-dup
+8816,2653,6052838174063853568:64,128,none-ledger-only,ledger LOSS(2),none,ledger-only-both-sides
+10237,3087,1224979098653163520:33554434,1515,_n11-169th-class14743-lane,2 6064545 15000000,2 6931559 15000000 pair-identical,backward-dup
+14102,3338,1190357676509364256:0,634,_n11-143rd-gate-lane,2 7230832 15000000,none,ledger-covered+raw-partner
+20418,8203,1155454779397242881:131072,817,_n11-153rd-class16901-lane,1 3670429 15000000,1 4219297 15000000 pair-identical,ledger-covered+raw-partner
+20418,8205,1155173304420532225:131328,1997,_n11-208th-class16686-lane,2 6566159 15000000,2 7889833 15000000 pair-identical,backward-dup
+20418,8238,1153062242095203328:589824,907,_n11-153rd-class19749-lane,1 4343605 15000000,1 4995320 15000000 pair-identical,ledger-covered+raw-partner
+11566,5626,1224979373522681888:1,189,none-ledger-only,ledger LOSS(2),none,ledger-only-both-sides
+11566,5627,1224979098644774944:262145,230,none-ledger-only,ledger LOSS(2),none,ledger-only-both-sides
+8522,6369,1152921504606847008:263184,1843,_n11-199th-class14295-lane,1 3648189 15000000,1 4152176 15000000 pair-identical,backward-dup
+8522,6370,1157495747856302080:262144,1315,_n11-165th-class8956-lane,2 4581245 15000000,2 5290559 15000000 pair-identical,backward-dup
+# Row counts: 14 pins over 10 classes; raw-partner pins 9 (WIN(1) x5, LOSS(2) x4), ledger-only-both-sides pins 5 (WIN(1) x2, LOSS(2) x3).
+# Consistency anchors with published kits: r1415==r2558 and r1430==r2464 match the 5160
+#   closeout dup map (fb0eed93 lineage); r1997 (partner of r8205) raw matches the 208th-lane
+#   partner raws pinned in ranks6-9-dup-pins.txt; r634 is the known gate-only 143rd-gate-lane
+#   row (third_expect=none: the partner has no third, so no third expectation is pinned).
+# No verdict is consumed here; 11x11 empty board UNKNOWN.
+
+## Per-class check lines (group counts vs planner measured_keys; ledger verdict checks)
+OK class=4137 row=2317 ledger-only-both-sides row=WIN(1) partner(r350,class 5830)=WIN(1) s5=153601 src=r544end.cache
+OK class=4725 row=2377 ledger-only-both-sides row=WIN(1) partner(r363,class 5830)=WIN(1) s5=178520 src=r544end.cache
+OK class=6239 row=2464 backward-dup no-ledger-entry key-entries=0
+OK class=8247 row=2558 backward-dup no-ledger-entry key-entries=0
+OK class=8816 row=2653 ledger-only-both-sides row=LOSS(2) partner(r128,class 8811)=LOSS(2) s5=310130 src=r544end.cache
+OK class=10237 row=3087 backward-dup no-ledger-entry key-entries=0
+OK class=14102 row=3338 ledger=LOSS(2)==raw=2 src=143rd-asm-14103
+OK class=20418 row=8203 ledger=WIN(1)==raw=1 src=gate-16901
+OK class=20418 row=8238 ledger=WIN(1)==raw=1 src=gate-19749
+OK class=20418 row=8205 backward-dup no-ledger-entry key-entries=0
+OK class=11566 row=5626 ledger-only-both-sides row=LOSS(2) partner(r189,class 8785)=LOSS(2) s5=251373 src=r544end.cache
+OK class=11566 row=5627 ledger-only-both-sides row=LOSS(2) partner(r230,class 8785)=LOSS(2) s5=312960 src=r544end.cache
+OK class=8522 row=6370 backward-dup no-ledger-entry key-entries=0
+OK class=8522 row=6369 backward-dup no-ledger-entry key-entries=0
+EXT_CHECK_OK=14 EXT_CHECK_BAD=0

@@ -68,3 +68,27 @@ Bonus: the 8583 kit README independently records the same pending pairings
 worklist — an independent derivation path confirming this kit's ledger-based
 pairings. Machine record: `output/partner-raws-second-source-check.txt`
 (MANIFEST updated).
+
+## Addendum 2 (~15:5xZ): ranks 6-9 ledger-verdict check (step 2 CLOSED, 0 conflicts) + ranks 10-19 pins (14) + parser-label observation
+
+- Checklist step 2 closed from repo data: all 8 ledger-covered rows' ledger
+  verdicts == partner raw verdicts (ledger sources gate-16901/gate-19749),
+  0 WIN/LOSS conflicts. 24/24 pins re-derived byte-exact from the 1445Z
+  snapshot; 16/16 unmeasured rows absent from the chain ledger; 12/12
+  source sha256 pins verified. LEDGER_CHECK_OK=48 BAD=0. Machine record:
+  output/ranks6-9-ledger-verdict-check.txt (byte-identical x2,
+  sha256 08ff8161...).
+- Ranks 10-19 pins (14 over 10 classes): 9 raw-partner (node-exact, incl.
+  gate-only partner r634 for r3338) + 5 ledger-only-both-sides
+  (r2317/r2377/r2653/r5626/r5627, ledger sources r544end.cache,
+  verdict-level obligation only: no raw exists on either side). Group
+  counts == planner measured_keys 10/10; no escalation flags. Machine
+  record: output/ranks10-19-dup-pins.txt (byte-identical x2,
+  sha256 28f056a5...).
+- Observation (pinned parser source dupkey_ledger_v4.py): the report's
+  pending-group label '1 raw + ledger-only member' is a fixed template
+  (emitted whenever raw+ledger-only >= 2), NOT a raw-presence assertion;
+  5 ranks-10-19 groups carry the label with zero raws. Do not infer raw
+  existence from that label when reading ledger-v2-report.txt.
+- No verdict consumed; WIN/LOSS adjudication chain-owner only.
+  11x11 empty board UNKNOWN.
