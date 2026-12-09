@@ -1,0 +1,57 @@
+OK S0.1 prereg file present /home/user/work/r7784v/scripts/../input/prereg-71cf1999.md
+OK S0.2 prereg git-blob sha1 dd9668f21eadd2c0 == pin dd9668f21eadd2c0
+OK S1.0 prereg baseline pins parsed: 6 (expect 6)
+OK S1.1 prereg gate form parsed: verdict=1 nodes=26104448 cap=30000000
+OK S1.2 prereg third-indef form parsed: nodes=30000001 cap=30000000
+OK S1.3 prereg key/legal parsed: 1731774794212376576:97
+OK S1.4 prereg battery cap parsed: 60000000
+OK S1.5 prereg fleet engine pin parsed: 08ea958ff59c3234
+OK S2.third_impl.js lane pin third_impl.js 08ea958ff59c3234 (prereg 08ea958ff59c3234)
+OK S2.probe-worklist.csv lane pin probe-worklist.csv 202992f5434aeeaa (prereg 202992f5434aeeaa)
+OK S2.r7784.done lane pin r7784.done cfb0345c4344b98f (prereg cfb0345c4344b98f)
+OK S2.r7784.third.done lane pin r7784.third.done e77bc591f4353cab (prereg e77bc591f4353cab)
+OK S2.r7784.third.A.15000000 lane pin r7784.third.A.15000000 eabd9452bdee4ef1 (prereg eabd9452bdee4ef1)
+OK S2.r7784.third.A.30000000 lane pin r7784.third.A.30000000 2715368be1b0db2d (prereg 2715368be1b0db2d)
+OK S3.1 battery engine == lane engine pin (08ea958ff59c3234)
+OK S3.2 battery engine == prereg fleet pin (08ea958ff59c3234)
+OK S4.1 worklist row 7784 count 1 (expect 1)
+OK S4.2 worklist row fields key/hi/legal 1731774794212376576:0/97
+OK S4.3 worklist serving_class 11426 (expect 11426)
+OK S4.4 worklist key occurrence count 1 (expect 1, no dupkey partner)
+OK S5.1 facts row 7784: ['7784,1731774794212376576:0,97']
+OK S6.1 r7784.done '1 26104448 30000000' == prereg gate form
+OK S6.2 r7784.third.done '0 30000001 30000000 indef' == prereg third form
+OK S7.1 third A 15M runlimit form: f6=0 f7=15000001 f12=runlimit:cap
+OK S7.2 third A 30M runlimit form: f6=0 f7=30000001 f12=runlimit:cap
+OK S7.3 third A cap runs key/hi fields
+OK S7.4 no r7784.third.B.* in lane dir (B skipped per protocol)
+OK S8.1 battery A/B 60M outputs present
+OK S8.2 A header fields third,7784,5,97,97
+OK S8.3 A key/hi 1731774794212376576:0
+OK S8.4 B header fields third,7784,5,97,97
+OK S8.5 B key/hi 1731774794212376576:0
+OK S8.6 A field6 1 == gate verdict 1
+OK S8.7 A nodes 31079135 <= cap 60000000
+OK S8.8 A field12 clean
+OK S8.9 B field6 1 == gate verdict 1
+OK S8.10 B nodes 31079135 <= cap 60000000
+OK S8.11 B field12 clean
+OK S8.12 decisive form, not the indef form
+OK S8.13 A/B pair-identical on fields 1-8,10- (wall excluded)
+OK S8.14 A/B wall differs (A 88.08 vs B 86.86) as independent runs
+OK S8.15 node monotonicity 15000001 < 30000001 < 31079135 (> 30M cap, explains the runlimit)
+OK S8.16 quads constant across all four runs (quads=95670)
+OK S9.A A.err benign (176 bytes, UNDICI warning only)
+OK S9.B B.err benign (176 bytes, UNDICI warning only)
+OK S10.1 log THIRD60M_START engine pin
+OK S10.2 log A done line == raw A fields 1-12
+OK S10.3 log B done line == raw B fields 1-12
+OK S10.4 log pair-identical line
+OK S10.5 log PAIR_VERDICT identical
+OK S10.6 log THIRD60M_ALL_COMPLETE
+OK S11.1 lane log r7784 START line
+OK S11.2 lane log r7784 15M INDET escalation
+OK S11.3 lane log r7784 30M node-exact
+OK S11.4 lane log r7784 third INDET at 30M
+OK S11.5 lane log LANE11426_START engine pin
+SUMMARY THIRD60M_R7784_VERIFY_OK=56 BAD=0
