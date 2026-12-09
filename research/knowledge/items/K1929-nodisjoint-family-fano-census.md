@@ -21,7 +21,7 @@ artifacts:
   note: 方法・検証スタック・行別タイプ表・開示
 - path: research/experiments/nodisjoint-census-20261209/output/census_results.json
   role: data
-  note: 21行のタイプ別点数（ρ≥2軌道内訳つき）
+  note: 19行のタイプ別点数（ρ≥2軌道内訳つき）
 - path: research/experiments/nodisjoint-census-20261209/scripts/families_census.ts
   role: verifier
   note: TS独立実装（整数曲線・guard_analysis.pyと同一式・チャンク実行）
