@@ -64,6 +64,22 @@ r7931) and r2182 are snapshot-absent; ranks 3-5 classes have zero
 snapshot rows; 1016's snapshot rows are exactly r2166-r2175 and
 r2176-r2220 are snapshot-absent.
 
+## Addendum (~18:3xZ): r2182's INDET third does NOT block the 1016 closeout
+
+Machine-derived from the sha-pinned 1445Z snapshot + planner
+(scripts/indet_third_precedent.py, 11 checks BAD=0, x2 byte-identical):
+a row can carry several done-markers across snapshot dirs (later
+re-measurement supersedes earlier), so both readings were pinned. ANY
+reading: 56 rows ever carried an INDET third marker, in 20 distinct
+classes. FINAL reading: 37 rows' last marker is INDET, in 15 classes.
+Every one of those classes is row_secured=True AND key_secured=True with
+measured_rows == rows in the planner. 32 rows share r2182's exact FINAL
+profile (decisive gate + INDET third); 5 are full-INDET. 19 INDET thirds
+were later superseded by decisive re-measurements (escalation/battery
+path -- INDET third is not necessarily terminal). Conclusion: r2182's
+pinned third-INDET does not block class 1016 from completing
+row-secured/key-secured, and the queue-drain expectations stand.
+
 ## Epistemic state
 
 No verdict is consumed anywhere; all rows remain adoption-pending

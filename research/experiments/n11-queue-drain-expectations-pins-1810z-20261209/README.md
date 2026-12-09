@@ -27,6 +27,16 @@ Authored by the long-lane session at ~18:10Z on 2026-12-09. Baseline: the
   `0 30000001 30000000 indef` (INDET @30M, weaker evidence, DISCLOSED).
 - `output/partner-recheck.txt` -- the machine recheck output (copy of
   `verify/run1.log`; run2 byte-identical, see `verify/determinism-check.txt`).
+- `output/indet-third-precedent.txt` + `scripts/indet_third_precedent.py`
+  (ADDENDUM, ~18:3xZ) -- closes the "does r2182's pinned INDET third block
+  the 1016 closeout?" risk: NO. 11 checks BAD=0, x2 byte-identical. All 56
+  rows that ever carried an INDET third marker (any reading) sit in 20
+  classes, and all 37 rows whose FINAL marker is INDET sit in 15 classes --
+  every one of those classes is row-secured AND key-secured with
+  measured_rows == rows in the 1445Z planner. 32 rows share r2182's exact
+  FINAL profile (decisive gate + INDET third). 19 INDET thirds were later
+  superseded by decisive re-measurements (the escalation/battery path;
+  INDET third is not necessarily terminal).
 - `scripts/partner_recheck.py` -- 34 checks BAD=0, x2 byte-identical,
   re-deriving from the sha-pinned 1445Z snapshot + ledger parts alone:
   P1 the 12 backward-dup partner values of the ranks 3-5 pins (commit
@@ -74,7 +84,9 @@ Inputs are NOT republished here; the two scripts read the sha-pinned files
 inherited from the 1815Z kit's `input/` (see MANIFEST-sha256, external
 input pins): `raw-done-snapshot.txt.part1of5..part5of5` (the 1445Z raw
 done-marker snapshot) and `ledger-measured-rows.csv.part1of2..part2of2`.
-To re-run, place those seven files in `input/` next to this kit.
+To re-run, place those seven files plus `baseline-class-planner.csv`
+(sha-pinned below; needed only by the addendum script) in `input/` next to
+this kit.
 
 Pin sources cited: ranks 3-5 pins commit a16cf405 (3 pin files);
 preanalysis commits dec6716e + 61d95637 + ecab8add; cross-pair addendum

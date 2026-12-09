@@ -31,6 +31,15 @@ Chronology (UTC):
   byte-identical; generated output/queue-drain-expectations.csv,
   output/partner-recheck.txt, verify/ logs + determinism check.
 - ~18:2xZ published this kit + the research/log entry to main.
+- ~18:3xZ ADDENDUM: indet_third_precedent.py (11 checks BAD=0, x2
+  byte-identical) machine-closed the "does r2182's INDET third block the
+  1016 closeout?" question from the sha-pinned snapshot + planner alone:
+  all 20 (any) / 15 (final) classes carrying INDET-third rows are fully
+  row+key-secured; 32 rows share r2182's exact FINAL profile (decisive
+  gate + INDET third); 19 INDET thirds were later superseded by decisive
+  re-measurements. First script draft misread multi-marker rows with a
+  last-occurrence-only parser (37 vs 56); the published version checks
+  both readings explicitly.
 
 Three script bugs were caught and fixed during bring-up (tuple-length and
 str-vs-int cap comparison in P1; CRLF line endings in the generated CSV,

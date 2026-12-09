@@ -13,3 +13,7 @@ scripts/queue_drain_expectations.py
 
 Both scripts are pure functions of their inputs (no clock, no randomness,
 no network). Full rebuild is deterministic.
+
+ADDENDUM scripts/indet_third_precedent.py
+  run1: TOTAL OK=11 BAD=0  (output/indet-third-precedent.txt)
+  run2: TOTAL OK=11 BAD=0  (byte-identical to run1, cmp-verified)
