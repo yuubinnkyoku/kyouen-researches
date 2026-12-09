@@ -1,0 +1,12 @@
+M1 PASS: 14 kit files git-blob-SHA1-verified against the main listing
+M1 PASS: 11 MANIFEST-sha256 pins recomputed byte-exact
+M2 PASS: A/B third LOSS(2) @ 33,906,560 @ 60M clean, node-identical fields 1-8,10- (walls 96.92/95.85 excluded), key/legal/quads/tt/memo re-parsed
+M3 PASS: gate LOSS(2) @ 28,655,829 @ 30M re-derived 4/4 node-exact from lane pp raws; two-impl agreement with third LOSS(2)
+M4 PASS: in-lane third escalation raws present: 15M/30M runlimit:cap INDET (result 0, no verdict value); 60M battery decisive
+M5 PASS: battery.log: 1 generation, start 22:40:50Z -> A done 22:42:27Z -> B done 22:44:03Z -> DONE 22:44:04Z; done lines embed the raws byte-exactly
+M6 PASS: key 1152921504607109152:70368744177666 appears exactly once in the pinned worklist (row 2746, legal 93, serving class 14171): no dupkey partner
+M7 PASS: prereg linkage: commit 49ce0d8a (2026-12-08T22:40:38Z, GitHub commit record verified this session) strictly BEFORE THIRD60M_R2746_START 22:40:50Z; kit engine == fleet pin 08ea958f... == prereg-pinned engine
+M8 PASS: mount-vs-kit provenance: all 8 kit copies byte-identical to the original battery files in _r2746-third60m-battery (battery log, A/B raws + errs, driver script, engine, input csv)
+M9 PASS: third/gate node ratio 1.183 consistent with the r2770/r2774 LOSS(2) precedents (1.19/1.18)
+M10 PASS: .err files carry only the benign UNDICI EnvHttpProxyAgent experimental warning
+REPARSE_R2746B_OK=11 REPARSE_R2746B_BAD=0
