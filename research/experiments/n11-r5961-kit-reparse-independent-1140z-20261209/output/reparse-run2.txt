@@ -1,0 +1,13 @@
+P1 OK: 22 kit files git-blob-verified byte-exact against this session's GitHub fetch
+P2 OK: 17 kit copies byte-identical to knowledge-mount battery originals
+P3 OK: gate 4/4 node-exact LOSS(2) @33,441,202 @100M + third A/B node-identical LOSS(2) @39,965,718 clean, re-derived from mount raws (ratio 1.195)
+P4 OK: third_impl.js full sha256 == fleet pin 08ea958f...
+P4 OK: host_bin FULL sha256 == prereg pin 36542394eb3f7ab0...2b7fb (64-hex, stronger than the kit verifier's 16-hex prefix check)
+P5 OK: key 1152921504606847008:68719484930 appears exactly once in the 63,758-row pinned worklist (no dupkey partner)
+P5 OK: r5961 worklist row facts (key/legal/class 14170) re-derived
+P6 OK: in-lane escalation re-derived: gate 4/4 INDET at BOTH 15M and 30M (all 8 pp files), third A runlimit:cap at both caps, lane .done indef -- full-INDET at 30M confirmed
+P7 OK: battery log: one generation pid 895, deadline 1796823900 (13:45Z) == prereg launch plan, ordered START 10:41:43 -> k18cal OK 10:42:42 -> gate 10:59:37 -> third 11:11:38 -> ALL_COMPLETE
+P8 OK: prereg blob-verified (703cc653), all pins present (host_bin full sha, engine, input csvs, deadline, k18 expectations), no-verdict-prediction stated; GitHub commit date 2026-12-09T10:40:46Z < BATTERY_START 10:41:43Z (prereg BEFORE launch)
+P9 OK: 5-way cross-consistency: r5961 key/legal agree across input csv / worklist / gate pp raws / third raws / battery log; k18 calibration gate x2 node-exact + third prefix all re-derived
+P10 OK: driver script: R5961 banner labels correct (gen-1 cosmetic sed bug absent from shipped script), 100M caps present, resume/skip guards present
+REPARSE_R5961_OK=12 REPARSE_R5961_BAD=0

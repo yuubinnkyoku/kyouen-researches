@@ -1,0 +1,30 @@
+# kit-pins.txt -- git blob SHA1 of every file of
+# research/experiments/n11-r5961-indef100m-battery-closed-20261209/
+# as fetched from GitHub main by this session (2nd transport, 2026-12-09 ~11:2xZ).
+# All 22 verified byte-exact against the local assembly (P1) and, for the
+# 17 mount-backed files, against the knowledge-mount originals (P2).
+fa832a83c624d9d8053fbb09b291202c35510aa2  MANIFEST-sha256
+f75e89de11eb5561ca3e109d8b4bdf495d44e808  README.md
+1e6565e17d35ea1642438febe8baa26c1d2f8a95  input/k18.input.csv
+dba9157a2ff5a552520afbb00e83d7ac8d2f8e3e  input/r5961.input.csv
+330d4c7edb6fffcb0c7a496dc23667b98aff9041  output/battery100m_r5961.log
+9766475a4185a151dc9d56d614ffb9aaea3bfd42  output/k18cal.gate.ok
+9002706694df4c0aa9e050519898fa3fc63d461b  output/k18cal.pp1.out
+3e4c9376d8107e60e9fdde28ac40c1a82a7ef357  output/k18cal.pp2.out
+0e71cd86c588ba79eb13d4cdf9ebd02c8cd41bb6  output/k18cal.third.txt
+85a134cc81378bf25b5fd56b4b34ba8d21b60386  output/r5961.100000000.pp1.out
+58adf72943bdbfdff5c96c53bfce6e6a4b0c286d  output/r5961.100000000.pp2.out
+42800e4d2634d164166a697b28fd7789f3d3cf09  output/r5961.100000000.pp3.out
+9cf5a2ec53d14ae3632bce619688bd8da433f031  output/r5961.100000000.pp4.out
+5ae6545cc044d25f9a06912b8860890732c6e173  output/r5961.done
+5d43e8e63673dd0ec33b57d36ead298c0e80a897  output/r5961.third.A.100000000
+6300c949bf6a1cd1fa6ae6adfbd3b9188475c628  output/r5961.third.B.100000000
+457768fa8025bf11d81ef9e7a36a5601420162e6  output/r5961.third.done
+defe5f551d2f06ec749546f900a09a5df3d455b2  output/verify-output-run2.txt
+defe5f551d2f06ec749546f900a09a5df3d455b2  output/verify-output.txt
+1864b216d8c10f795c5c6ad9daba4b4c86de869b  scripts/battery100m_r5961.sh
+75fe206adf8fba5a37b4154b43ffaeb7d1bfc385  scripts/third_impl.js
+2d4d850c543bad73113e336b8fbcad0e62553c96  verify-r5961-100m.py
+
+# prereg (research/log/2026-12-09-n11-r5961-indef100m-battery-prereg.md @ 1bfc6cce)
+703cc653133bc47f14ce74e6e731756b7e13ccec  prereg-r5961.md
