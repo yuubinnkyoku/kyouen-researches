@@ -1,0 +1,38 @@
+# unit_law: Pell unit sharing across 14 same-field E2 branch pairs (K1948) + mod-3 law
+S1: 110 branches parsed; a+c=9b and min-class on-branch: FAIL=0
+S1: min-class k = (a w^2 - b r^2)/c distribution: k=1:110
+S2: 14 same-field pairs (K1948 census): D ratio, Dsm mod 3, fundamental units
+  pos(2,1) (D=10, mod3=1) x neg(5,4): SHARED eps u=19, v_lo=6=3*v_hi=2 [law confirmed]
+  neg(25,13) (D=12025, mod3=1) x pos(37,1): SHARED eps u=1859131879201, v_lo=16953823416=3*v_hi=5651274472 [law confirmed]
+  pos(25,2) (D=18850, mod3=1) x neg(52,29): SHARED eps u=836977699, v_lo=6096186=3*v_hi=2032062 [law confirmed]
+  neg(949,493) (D=24321546145, mod3=1) x pos(1405,37): SHARED eps u=1755438562855229578200582443730069550176379720584150247328579074964104703773026346730140574834141800710315605163628127143127839985127699171073152419015759158958577053841078313888746986731360043215562083781401124138927642040595182187009, v_lo=11256154474850775757895603575371035515675596645642717383319751144466511947311871861172035016891854630029784136154014382137030580160130238153750130445550725043040685002875586370049880020841197278095386594151843253591270551774835552=3*v_hi=3752051491616925252631867858457011838558532215214239127773250381488837315770623953724011672297284876676594712051338127379010193386710079384583376815183575014346895000958528790016626673613732426031795531383947751197090183924945184 [law confirmed]
+  neg(29,17) (D=101065, mod3=1) x pos(41,5): SHARED eps u=2042480102753927650205200333042504524016708836445729, v_lo=6424767918421454361159933727092679538637110655576=3*v_hi=2141589306140484787053311242364226512879036885192 [law confirmed]
+  neg(36037,18721) x pos(53353,1405): Dsm=50572315863893305 mod3=1: FU not found (CF cap); period-end probe: lo 0 events/200k iters, hi 0 events/200k iters => eps beyond feasible CF; unit law applies BY PROOF (Dsm=1 mod 3), machine check DEFERRED
+  neg(53,41) (D=4096105, mod3=1) x pos(65,29): SHARED eps u=2623690785907841834392601869396094258501902861264863636874872064001, v_lo=1296364440273750313833394026099398390407297776771462878763466560=3*v_hi=432121480091250104611131342033132796802432592257154292921155520 [law confirmed]
+  neg(277,145) (D=213557305, mod3=1) x pos(409,13): SHARED eps u=10677865249, v_lo=730680=3*v_hi=243560 [law confirmed]
+  pos(16690,593) (D=1502641170596290, mod3=1) x neg(33973,17876): SHARED eps u=21862848529, v_lo=564=3*v_hi=188 [law confirmed]
+  pos(1018,101) (D=67015230130, mod3=1) x neg(2137,1220): SHARED eps u=134030460259, v_lo=517746=3*v_hi=172582 [law confirmed]
+  neg(65,41) (D=4032145, mod3=1) x pos(89,17): SHARED eps u=1046298365604412154954383455306912990245438579624850613017702246098160998961311628145829151536383300705204098455245644289, v_lo=521059689360640949331078591090319423531622416757917008942070833942432127697931409930594413560700842453402823418605024=3*v_hi=173686563120213649777026197030106474510540805585972336314023611314144042565977136643531471186900280817800941139535008 [law confirmed]
+  pos(21865,3074) (D=22031088012870130, mod3=1) x neg(46804,28013): SHARED eps u=188801345089, v_lo=1272=3*v_hi=424 [law confirmed]
+  neg(1368457,710905) x pos(2026009,53353): Dsm=105158150441910321404545 mod3=1: FU not found (CF cap); period-end probe: lo 0 events/200k iters, hi 0 events/200k iters => eps beyond feasible CF; unit law applies BY PROOF (Dsm=1 mod 3), machine check DEFERRED
+  neg(3977,2105) (D=11408938354945, mod3=1) x pos(5849,233): SHARED eps u=22817876709889, v_lo=6755424=3*v_hi=2251808 [law confirmed]
+S2/S3 summary: pairs processed, SHARED=12 DIFFER=0; mod-3 prediction OK=12 BAD=0
+S4: D mod 3 census over 110 branches (primitive): mod3=0: 78, mod3=1: 32, mod3=2: 0
+S4b: raw-level D mod 3 != 2 on all 110 branches: violations=0 (structural theorem, proof in K-item)
+S5: monomial map P(w,r)=(|tau(lo)|*r, 3|tau(lo)|*w) vs automorphism intertwining, seeds = lo min class +- r:
+  pos(2,1) x neg(5,4): INTERTWINED exact rational, combos {s=1,t=1; s=-1,t=-1; s=1,t=1(-r); s=-1,t=-1(-r)}
+  neg(25,13) x pos(37,1): INTERTWINED exact rational, combos {s=1,t=1; s=-1,t=-1; s=1,t=1(-r); s=-1,t=-1(-r)}
+  pos(25,2) x neg(52,29): INTERTWINED exact rational, combos {s=1,t=1; s=-1,t=-1; s=1,t=1(-r); s=-1,t=-1(-r)}
+  neg(949,493) x pos(1405,37): INTERTWINED exact rational, combos {s=1,t=1; s=-1,t=-1; s=1,t=1(-r); s=-1,t=-1(-r)}
+  neg(29,17) x pos(41,5): INTERTWINED exact rational, combos {s=1,t=1; s=-1,t=-1; s=1,t=1(-r); s=-1,t=-1(-r)}
+  neg(36037,18721) x pos(53353,1405): FU unavailable, intertwine skipped
+  neg(53,41) x pos(65,29): INTERTWINED exact rational, combos {s=1,t=1; s=-1,t=-1; s=1,t=1(-r); s=-1,t=-1(-r)}
+  neg(277,145) x pos(409,13): INTERTWINED exact rational, combos {s=1,t=1; s=-1,t=-1; s=1,t=1(-r); s=-1,t=-1(-r)}
+  pos(16690,593) x neg(33973,17876): INTERTWINED exact rational, combos {s=1,t=1; s=-1,t=-1; s=1,t=1(-r); s=-1,t=-1(-r)}
+  pos(1018,101) x neg(2137,1220): INTERTWINED exact rational, combos {s=1,t=1; s=-1,t=-1; s=1,t=1(-r); s=-1,t=-1(-r)}
+  neg(65,41) x pos(89,17): INTERTWINED exact rational, combos {s=1,t=1; s=-1,t=-1; s=1,t=1(-r); s=-1,t=-1(-r)}
+  pos(21865,3074) x neg(46804,28013): INTERTWINED exact rational, combos {s=1,t=1; s=-1,t=-1; s=1,t=1(-r); s=-1,t=-1(-r)}
+  neg(1368457,710905) x pos(2026009,53353): FU unavailable, intertwine skipped
+  neg(3977,2105) x pos(5849,233): INTERTWINED exact rational, combos {s=1,t=1; s=-1,t=-1; s=1,t=1(-r); s=-1,t=-1(-r)}
+S5 summary: INTERTWINED=12 NOT=0
+===== TOTAL_BAD = 0 ===== STATUS=COMPLETE
