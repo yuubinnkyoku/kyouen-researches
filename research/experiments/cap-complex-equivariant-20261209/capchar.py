@@ -69,7 +69,8 @@ Guards, all failing loudly:
   * every inner product must come out a non-negative integer.
 
 W(3,4) is out of reach for the same reason as in rounds 59-62: its collineation
-group has order 652800 and the cap complex has 2.49M faces.
+group has order 979200 (|Sp(4,4)| = |PSp(4,4)|) and the cap complex has 2.49M
+faces.
 """
 
 import importlib.util

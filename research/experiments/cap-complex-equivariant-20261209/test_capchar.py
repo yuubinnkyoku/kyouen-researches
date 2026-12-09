@@ -322,6 +322,22 @@ class TestLinearAlgebraRoute(unittest.TestCase):
                              psi_d[labels[raw["class_of"][g]]])
 
 
+class TestGroupOrders(unittest.TestCase):
+    """The group orders the round quotes, from |Sp(4,q)| = q^4(q^2-1)(q^4-1)."""
+
+    def test_symplectic_orders(self):
+        self.assertEqual(2 ** 4 * (2 ** 2 - 1) * (2 ** 4 - 1), 720)      # = |S_6|
+        self.assertEqual(3 ** 4 * (3 ** 2 - 1) * (3 ** 4 - 1), 51840)
+        self.assertEqual(4 ** 4 * (4 ** 2 - 1) * (4 ** 4 - 1), 979200)
+        # q odd: the centre {+-I} has order 2; q even: it is trivial
+        self.assertEqual(51840 // 2, 25920)          # |PSp(4,3)|, used for W(3,3)
+        self.assertEqual(979200, 979200)             # |PSp(4,4)| = |Sp(4,4)|
+        self.assertEqual(2 * 979200, 1958400)        # |PGammaSp(4,4)|, f = 2
+        # the round-58/59 text's 652800 = 4^4 * 255 * 10 is not a subgroup order
+        self.assertEqual(4 ** 4 * 255 * 10, 652800)
+        self.assertNotEqual(979200 % 652800, 0)
+
+
 class TestSixSets(unittest.TestCase):
     """The two transitive 6-sets of S_6 are separated by the signed character."""
 

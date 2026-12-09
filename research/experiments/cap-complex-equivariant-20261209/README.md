@@ -87,7 +87,7 @@ number, so every `lambda_i(g) = 1`. QED.
 This applies to W(3,3): `psi_M` is the constant 3 and `beta_2 = beta_4 = beta_6
 = 1`. So **`PSp(4,3)` acts trivially on all three homology classes of the
 maximum-cap complex** — the opposite of what happens on `Delta`, whose character
-takes five distinct values.
+takes six distinct values.
 
 ## Theorem 4 — nerve duality with coefficients
 
@@ -155,7 +155,7 @@ twin that `H_1(M)` does not.
 - **GQ(2,4)**: `H_4(Delta)` is 26-dimensional with norm 2 (a sum of exactly two
   distinct irreducibles), `H_3(M)` is 190-dimensional with norm 4, and they are
   orthogonal. No invariant classes on either side.
-- **W(3,3)**: `H_*(M)` trivial (Theorem 3); `psi_D` has norm 8 and takes five
+- **W(3,3)**: `H_*(M)` trivial (Theorem 3); `psi_D` has norm 8 and takes six
   distinct values, so `Delta`'s homology is where the action lives.
 - **H(3,4)**: `M`'s single degree carries a 1,796-dimensional module of norm 84;
   `Delta`'s virtual character has norm 10 and the two overlap
@@ -181,14 +181,14 @@ Every one of them fails loudly rather than silently:
 ## Reproducing
 
     python run.py            # output/characters.json, sha256 6227f022...
-    python -m unittest -v test_capchar      # 24 tests, ~6 s
+    python -m unittest -v test_capchar      # 25 tests, ~6 s
     python verify_trace.py   # exact linear algebra on H_1(M) and H_2(Delta)
 
 Boards and cap enumeration are imported from rounds 56-62, not copied.
 
 ## Limits
 
-`W(3,4)` is out: order 652,800 and 2.49M faces. No character table is available
+`W(3,4)` is out: `|PSp(4,4)| = 979,200` (`|PGammaSp(4,4)| = 1,958,400`) and 2.49M faces. No character table is available
 offline for `PGammaU(4,2)` or `PSp(4,3)`, so those boards carry norms and
 orthogonality relations rather than irreducible decompositions — the norms are
 exact, the decompositions are not claimed. `psi` is a *virtual* character on the
