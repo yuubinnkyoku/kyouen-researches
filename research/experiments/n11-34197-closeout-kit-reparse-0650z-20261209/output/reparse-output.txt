@@ -1,0 +1,141 @@
+Q1 ok: api-README.md sha256 == pin 6e06a5eedf7c6919... (API transport)
+Q1 ok: api-preverify_34197.py sha256 == pin 99f366d4dec9753e... (API transport)
+Q1 ok: api-kit-preverify-output.txt sha256 == pin 8fb8b4112d6c804a... (API transport)
+Q1 ok: api-kit-snapshot.txt sha256 == pin ed6d6bc25a95de66... (API transport)
+Q1 ok: api-kit-hashes-manifest.txt sha256 == pin 22a66b8b1264756a... (API transport)
+Q2 ok: probe worklist sha256 == pinned 202992f5434aeeaa...
+Q2 ok: class-34197 segment: 56 rows, probe_order 3004..3059 contiguous
+Q2 ok: 56/56 gate-done and 56/56 third-done markers, exactly the worklist segment
+Q3 ok: r3004 gate 2 @ 2920647 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3005 gate INDET @ 30000000: 4/4 runlimit node-exact at 15M and 30000000, facts == worklist
+Q3 ok: r3006 gate 1 @ 25812344 @ 30000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3007 gate 2 @ 21551337 @ 30000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3008 gate 2 @ 3566202 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3009 gate 2 @ 2871516 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3010 gate 2 @ 3236068 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3011 gate 2 @ 3066302 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3012 gate 2 @ 6077562 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3013 gate 1 @ 6674221 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3014 gate 1 @ 10959714 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3015 gate 2 @ 2874272 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3016 gate 2 @ 10345208 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3017 gate 2 @ 5468401 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3018 gate 2 @ 7190287 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3019 gate 2 @ 2045110 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3020 gate 2 @ 2364672 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3021 gate 2 @ 3242679 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3022 gate 2 @ 1105892 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3023 gate 2 @ 5298415 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3024 gate INDET @ 30000000: 4/4 runlimit node-exact at 15M and 30000000, facts == worklist
+Q3 ok: r3025 gate 2 @ 6796727 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3026 gate 2 @ 3147376 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3027 gate 2 @ 3850257 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3028 gate 2 @ 2852624 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3029 gate 1 @ 29892243 @ 30000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3030 gate 2 @ 3669437 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3031 gate 2 @ 5079624 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3032 gate 2 @ 4084072 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3033 gate 2 @ 3609236 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3034 gate 2 @ 7009672 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3035 gate 2 @ 3860285 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3036 gate 2 @ 6076413 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3037 gate 2 @ 8064617 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3038 gate 2 @ 4134331 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3039 gate 2 @ 13928338 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3040 gate 2 @ 3254521 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3041 gate 2 @ 5262656 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3042 gate 2 @ 4352868 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3043 gate 2 @ 9562421 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3044 gate 2 @ 8191578 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3045 gate 1 @ 19511061 @ 30000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3046 gate 2 @ 4392905 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3047 gate 2 @ 5920118 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3048 gate 2 @ 3660637 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3049 gate 2 @ 5524279 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3050 gate 2 @ 6372852 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3051 gate 2 @ 4958467 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3052 gate 2 @ 4327981 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3053 gate 1 @ 20718052 @ 30000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3054 gate 2 @ 2853238 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3055 gate 2 @ 2756200 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3056 gate 2 @ 5233868 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3057 gate 1 @ 8282404 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3058 gate 2 @ 2875877 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: r3059 gate 1 @ 7171339 @ 15000000: 4/4 pp node-exact, facts == worklist
+Q3 ok: gate distribution 8W/46L/2I re-derived; INDET rows [3005, 3024]
+Q4 ok: r3004 third 2 @ 3323350 @ 15000000: A/B node-identical (walls 53.83/42.69 excluded), clean, nodes<cap
+Q4 ok: r3005 third INDEF: A-side runlimit:cap at caps [15000000, 30000000], marker indef
+Q4 ok: r3006 third INDEF: A-side runlimit:cap at caps [15000000, 30000000], marker indef
+Q4 ok: r3007 third 2 @ 26073847 @ 30000000: A/B node-identical (walls 292.10/176.07 excluded), clean, nodes<cap
+Q4 ok: r3008 third 2 @ 4114244 @ 15000000: A/B node-identical (walls 27.42/27.82 excluded), clean, nodes<cap
+Q4 ok: r3009 third 2 @ 3266384 @ 15000000: A/B node-identical (walls 24.40/24.51 excluded), clean, nodes<cap
+Q4 ok: r3010 third 2 @ 3703598 @ 15000000: A/B node-identical (walls 24.14/24.50 excluded), clean, nodes<cap
+Q4 ok: r3011 third 2 @ 3490757 @ 15000000: A/B node-identical (walls 24.61/25.09 excluded), clean, nodes<cap
+Q4 ok: r3012 third 2 @ 7097485 @ 15000000: A/B node-identical (walls 49.71/47.51 excluded), clean, nodes<cap
+Q4 ok: r3013 third 1 @ 7828962 @ 15000000: A/B node-identical (walls 51.98/49.19 excluded), clean, nodes<cap
+Q4 ok: r3014 third 1 @ 13066851 @ 15000000: A/B node-identical (walls 87.09/89.01 excluded), clean, nodes<cap
+Q4 ok: r3015 third 2 @ 3297847 @ 15000000: A/B node-identical (walls 23.00/22.91 excluded), clean, nodes<cap
+Q4 ok: r3016 third 2 @ 12160556 @ 15000000: A/B node-identical (walls 77.52/82.81 excluded), clean, nodes<cap
+Q4 ok: r3017 third 2 @ 6421538 @ 15000000: A/B node-identical (walls 43.09/40.08 excluded), clean, nodes<cap
+Q4 ok: r3018 third 2 @ 8450165 @ 15000000: A/B node-identical (walls 51.34/59.11 excluded), clean, nodes<cap
+Q4 ok: r3019 third 2 @ 2299489 @ 15000000: A/B node-identical (walls 15.23/16.80 excluded), clean, nodes<cap
+Q4 ok: r3020 third 2 @ 2675568 @ 15000000: A/B node-identical (walls 19.17/17.44 excluded), clean, nodes<cap
+Q4 ok: r3021 third 2 @ 3725852 @ 15000000: A/B node-identical (walls 24.71/25.32 excluded), clean, nodes<cap
+Q4 ok: r3022 third 2 @ 1236245 @ 15000000: A/B node-identical (walls 9.59/8.96 excluded), clean, nodes<cap
+Q4 ok: r3023 third 2 @ 6180663 @ 15000000: A/B node-identical (walls 44.38/38.15 excluded), clean, nodes<cap
+Q4 ok: r3024 third INDEF: A-side runlimit:cap at caps [15000000, 30000000], marker indef
+Q4 ok: r3025 third 2 @ 8022047 @ 15000000: A/B node-identical (walls 52.71/60.80 excluded), clean, nodes<cap
+Q4 ok: r3026 third 2 @ 3617072 @ 15000000: A/B node-identical (walls 29.44/26.71 excluded), clean, nodes<cap
+Q4 ok: r3027 third 2 @ 4418425 @ 15000000: A/B node-identical (walls 33.69/34.41 excluded), clean, nodes<cap
+Q4 ok: r3028 third 2 @ 3254811 @ 15000000: A/B node-identical (walls 23.80/22.27 excluded), clean, nodes<cap
+Q4 ok: r3029 third INDEF: A-side runlimit:cap at caps [15000000, 30000000], marker indef
+Q4 ok: r3030 third 2 @ 4225454 @ 15000000: A/B node-identical (walls 31.11/30.74 excluded), clean, nodes<cap
+Q4 ok: r3031 third 2 @ 5830188 @ 15000000: A/B node-identical (walls 43.50/42.83 excluded), clean, nodes<cap
+Q4 ok: r3032 third 2 @ 4618083 @ 15000000: A/B node-identical (walls 33.02/32.43 excluded), clean, nodes<cap
+Q4 ok: r3033 third 2 @ 4164603 @ 15000000: A/B node-identical (walls 27.91/30.40 excluded), clean, nodes<cap
+Q4 ok: r3034 third 2 @ 8199031 @ 15000000: A/B node-identical (walls 61.21/59.47 excluded), clean, nodes<cap
+Q4 ok: r3035 third 2 @ 4474379 @ 15000000: A/B node-identical (walls 35.32/31.97 excluded), clean, nodes<cap
+Q4 ok: r3036 third 2 @ 7031282 @ 15000000: A/B node-identical (walls 51.93/37.43 excluded), clean, nodes<cap
+Q4 ok: r3037 third 2 @ 9455404 @ 15000000: A/B node-identical (walls 67.30/67.00 excluded), clean, nodes<cap
+Q4 ok: r3038 third 2 @ 4786138 @ 15000000: A/B node-identical (walls 71.59/58.18 excluded), clean, nodes<cap
+Q4 ok: r3039 third 2 @ 16593563 @ 30000000: A/B node-identical (walls 238.97/257.01 excluded), clean, nodes<cap
+Q4 ok: r3040 third 2 @ 3748371 @ 15000000: A/B node-identical (walls 56.78/75.52 excluded), clean, nodes<cap
+Q4 ok: r3041 third 2 @ 6130531 @ 15000000: A/B node-identical (walls 113.90/121.97 excluded), clean, nodes<cap
+Q4 ok: r3042 third 2 @ 5084147 @ 15000000: A/B node-identical (walls 99.71/114.60 excluded), clean, nodes<cap
+Q4 ok: r3043 third 2 @ 11292571 @ 15000000: A/B node-identical (walls 225.10/195.57 excluded), clean, nodes<cap
+Q4 ok: r3044 third 2 @ 9785119 @ 15000000: A/B node-identical (walls 174.40/190.85 excluded), clean, nodes<cap
+Q4 ok: r3045 third 1 @ 23013161 @ 30000000: A/B node-identical (walls 150.19/151.09 excluded), clean, nodes<cap
+Q4 ok: r3046 third 2 @ 5105102 @ 15000000: A/B node-identical (walls 33.84/33.01 excluded), clean, nodes<cap
+Q4 ok: r3047 third 2 @ 6926249 @ 15000000: A/B node-identical (walls 48.46/71.28 excluded), clean, nodes<cap
+Q4 ok: r3048 third 2 @ 4240440 @ 15000000: A/B node-identical (walls 46.98/54.89 excluded), clean, nodes<cap
+Q4 ok: r3049 third 2 @ 6434730 @ 15000000: A/B node-identical (walls 89.50/94.28 excluded), clean, nodes<cap
+Q4 ok: r3050 third 2 @ 7489758 @ 15000000: A/B node-identical (walls 179.59/103.58 excluded), clean, nodes<cap
+Q4 ok: r3051 third 2 @ 5827293 @ 15000000: A/B node-identical (walls 91.31/98.33 excluded), clean, nodes<cap
+Q4 ok: r3052 third 2 @ 5036315 @ 15000000: A/B node-identical (walls 162.90/148.32 excluded), clean, nodes<cap
+Q4 ok: r3053 third 1 @ 24452643 @ 30000000: A/B node-identical (walls 589.20/719.57 excluded), clean, nodes<cap
+Q4 ok: r3054 third 2 @ 3244254 @ 15000000: A/B node-identical (walls 49.89/46.97 excluded), clean, nodes<cap
+Q4 ok: r3055 third 2 @ 3129846 @ 15000000: A/B node-identical (walls 44.77/48.91 excluded), clean, nodes<cap
+Q4 ok: r3056 third 2 @ 6071899 @ 15000000: A/B node-identical (walls 87.52/97.39 excluded), clean, nodes<cap
+Q4 ok: r3057 third 1 @ 9614749 @ 15000000: A/B node-identical (walls 131.40/116.02 excluded), clean, nodes<cap
+Q4 ok: r3058 third 2 @ 3298421 @ 15000000: A/B node-identical (walls 52.29/35.79 excluded), clean, nodes<cap
+Q4 ok: r3059 third 1 @ 8554313 @ 15000000: A/B node-identical (walls 141.30/132.28 excluded), clean, nodes<cap
+Q4 ok: third distribution 6W/46L/4I re-derived; INDEF rows [3005, 3006, 3024, 3029]
+Q5 ok: two-impl agreement 52/52, 0 conflicts; both-INDET [3005, 3024]; gate-decided/third-INDEF [3006, 3029] (two-impl OPEN)
+Q6 ok: r3006 gate 1 @ 25812344 @ 30000000 (kit headline value re-derived)
+Q6 ok: r3029 gate 1 @ 29892243 @ 30000000 (kit headline value re-derived)
+Q6 ok: r3058 gate 2 @ 2875877 @ 15000000 (kit headline value re-derived)
+Q6 ok: r3059 gate 1 @ 7171339 @ 15000000 (kit headline value re-derived)
+Q6 ok: r3058 third 2 @ 3298421, r3059 third 1 @ 8554313 (kit headline values)
+Q7 ok: lane log: 69 START lines, all key/legal == worklist
+Q7 ok: LANE34197_DONE 06:12:49 (queue complete) present in lane log
+Q8 ok: r3054 == r1174 by worklist key ('1152921505680592897', '67108864')
+Q8 ok: r3013 == r659 by worklist key ('1153202980657299457', '67108864')
+Q8 ok: r3014 == r696 by worklist key ('1152921505680588801', '67109120')
+Q8 ok: r3058 == r1175 by worklist key ('1152921504623625216', '73014444032')
+Q8 ok: r3058 == r1175 cross-lane node-exact: gate LOSS(2) @2,875,877 @15M 4/4 + third LOSS(2) @3,298,421 A/B clean (162nd class-34263 lane raws, independent driver)
+Q9 ok: kit snapshot.txt re-derived byte-exact (741 entries; lane static post-DONE)
+Q10 ok: kit hashes-manifest: 458 pins recomputed, all match
+Q11 ok: kit preverify-output SUMMARY (56=8W/46L/2I; 56=6W/46L/4I; 52/52) and PREVERIFY_OK=171 BAD=0 consistent with this re-derivation
+Q12 ok: erratum cross-refs re-derived from battery raws: r3005 battery gate marker 99,0,100000000,2,41580593; r3005 battery gate 4/4 node-exact LOSS(2) @41,580,593 @100M; r3005 battery third A/B node-identical LOSS(2) @49,313,183 @100M clean; r3006 battery third A/B node-identical WIN(1) @30,500,189 @60M clean; r3024 battery gate 4/4 node-exact WIN(1) @31,775,130 @100M + third A/B WIN(1) @37,968,773 clean; r3029 battery third A/B node-identical WIN(1) @35,618,404 @60M clean - battery-internal two-impl agreement on r3005/r3024, battery-third == lane-gate on r3006/r3029; corrected closeout state 56/56 decisive two-impl, OPEN set EMPTY
+Q13 ok: published README (post-erratum 7e7278e8) line 1 is a stray connector download-marker embedding the pre-erratum blob SHA 5d9c6971c614... - cosmetic publication defect (non-verdict); clean README blob re-derived 5d9c6971c614
+REPARSE_OK=140 REPARSE_BAD=0
