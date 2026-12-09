@@ -62,5 +62,23 @@ TOTAL_BAD=0 / QUARTET_MASTER_PASS で終わる。
 ## ファイル
 
 - scripts/quartet_master.js — 検証・探索スクリプト（S1..S7）
+- scripts/seed_search.js — 種完全走査スクリプト（K1952次回課題(c)・追加分）
 - scripts/branches_110.txt — 入力（K1947正本・sha256 e9935149…）
 - output/quartet_master.log — 実行ログ（2回実行byte-identical・TOTAL_BAD=0）
+- output/seed_search.log — 種走査ログ（T_MAX=50000000・2回実行byte-identical・TOTAL_BAD=0）
+
+## 種完全走査（seed_search.js・追加分）
+
+各適格pair-2（k=1条件 3|s₂・G₂=1、110分岐中32個）のPell型方程式
+**a₂s² − 9b₂t² = 18G₁²/g₀′**（primitive係数・G₁∈{1,2}・s≡t (mod 2)・gcd(p₁,q₁)=1）
+を t ≤ 50,000,000 で総当たりし、各ヒットをK1952の全チェーン
+（on-branch点・span等値）で検証する。結果（2回実行byte-identical）:
+
+- ヒットは**既知7種 + 族n=5**（neg(51965329,26995669)・出版済みbox外予測の独立再発見）のみで、
+  **新種なし**。
+- Q1・Q2のpair-2（neg(33973,17876)・neg(46804,28013)）は第2種なし
+  （次のquartet partnerは t > 5·10⁷・対応する単位群が巨大であることと整合）。
+- 残り29個の適格pair-2はこの範囲に種なし（quartetの稀少性の定量的裏付け）。
+
+スクリプトは T_MAX 環境変数で上限を変えられる（デフォルト300000）。決定論的
+（乱数・日時不使用）。
