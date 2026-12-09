@@ -140,6 +140,23 @@ identity and a cross-implementation check of two different round-60 and
 round-67 code paths — not an independent discovery, and not a statement about
 `H^0` of anything.
 
+## Why the Massey family cannot help next
+
+The standard next invariant after the cup product is the Massey product family,
+and on these eight complexes it is provably vacuous. A triple Massey product
+`<x,y,z>` of classes of degrees `p, q, r > 0` lives in `H^{p+q+r-1}`. Running
+over the artifact's Betti vectors, for every one of the eight complexes and
+**every** triple of positive degrees with `beta > 0` in all three, either
+`p+q+r-1` exceeds the dimension or that cohomology group vanishes. All eight
+complexes, all triples, no exceptions.
+
+So no triple Massey product on these complexes can be non-zero, whether or not
+it is defined: if it is defined, its value lies in a group that is zero. That
+settles the obvious follow-up question in the negative, and it means a
+refinement of these verdicts has to come from something else — Steenrod
+operations, integral coefficients, or the group action — and not from the
+Massey family.
+
 ## Honest limits
 
 - The criterion is one-directional, and vanishing products are weak: *every*
@@ -149,9 +166,9 @@ round-67 code paths — not an independent discovery, and not a statement about
   *not* evidence for a wedge. Only `W(3,3)/M` is decided, negatively.
 - `H(3,4)` has no live pair in either complex, so nothing is known about its
   ring: in `Delta` the products land in degrees 8 and above (`beta_8 = 0`), in
-  `M` the only product lands in degree 6 (`beta_6 = 0`).
-  Deciding whether `Delta(H(3,4))` is a wedge needs a different invariant
-  (Massey products, or integral Steenrod operations), not this one.
+  `M` the only product lands in degree 6 (`beta_6 = 0`). Deciding whether
+  `Delta(H(3,4))` is a wedge needs a different invariant, and by the section
+  above it cannot be a triple Massey product.
 - Everything is over `F_2`. The criterion holds over any field, but the odd
   primary structure is not computed.
 - The asymmetric calibration is a *zero*. There is no fixture in this round
