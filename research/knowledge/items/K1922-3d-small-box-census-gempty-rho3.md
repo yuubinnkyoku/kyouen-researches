@@ -4,7 +4,7 @@ title: "3D曲線q=4小箱センサスの拡張（(2,2,4)・(2,2,5)・(2,3,3)）:
 kind: proposition
 status: computed
 topics: [higher-dimensional, grundy, maximal-safe, guard, capacity, pairing]
-aliases: [3D small box census extension, g-empty zero pattern, rho=3 first appearance, pairing negative result, curve capacity equals circle capacity, g-empty nonmonotone, rho=4 first appearance, 234-quads erratum 294, cube 333 census, g-empty twelve boxes, single-stone grundy uniformity, js 32bit truncation guard, verify grundy array bisect, 229 first n over 32 box, g1 uniformity refuted, orbit theorem g1, tau4 first in 22m family, capacity agreement thirteen boxes, g-empty first value 2, max grundy 9, b-max 9 record, capacity agreement fifteen boxes, s 23m growth collapse at m 6, g-empty alternating 23m, tau4 four boxes, 236 334 census]
+aliases: [3D small box census extension, g-empty zero pattern, rho=3 first appearance, pairing negative result, curve capacity equals circle capacity, g-empty nonmonotone, rho=4 first appearance, 234-quads erratum 294, cube 333 census, g-empty twelve boxes, single-stone grundy uniformity, js 32bit truncation guard, verify grundy array bisect, 229 first n over 32 box, g1 uniformity refuted, orbit theorem g1, tau4 first in 22m family, capacity agreement thirteen boxes, g-empty first value 2, max grundy 9, b-max 9 record, capacity agreement fifteen boxes, s 23m growth collapse at m 6, g-empty alternating 23m, tau4 four boxes, 236 334 census, addendum 7 forty-point boxes, s nine two boxes, tau5 first 3d box, b-max 10 record, capacity agreement eighteen boxes, 237 335 2210 census]
 relations:
 - type: depends_on
   target: K1921
@@ -764,5 +764,89 @@ g1軌道定数性は全15箱（新2箱を含む）で機械確認（orbit_check.
 - s(2,3,m)のm=6崩壊・g(∅)の偶奇交互・(3,3,m)の単調成長はいずれも
   有限観察（全称予想としては未証明）。
 - g(∅)の予測子・s列のm→∞挙動・ρの非有界性は未解決のまま。
+- check.py/build.py未実行（repo checkoutなし・慣例開示）。
+- パソコン到達不可（scheduled task実行）。・Addendum 7: (2,3,7)/(3,3,5)/(2,2,10)（40-45点箱3件・n>36の初例）はs=9・9・8・容量14/15/12=K_circ厳密一致（容量一致18箱）・τ=5が3D箱で初出現・b_max=10新記録
+
+
+## Addendum 7: (2,3,7)・(3,3,5)・(2,2,10)センサス（42/45/40点・n>36の初の3箱）— s=9の2箱同時確定・s=8・容量14/15/12=K_circ厳密一致・τ=5の3D箱初出現・b_max=10新記録
+
+（番号の注記: 実験dir READMEのAddendum 6は並走K1925レーンが使用済みのため、
+本addendumはitem・READMEともにAddendum 7とする。）
+
+Addendum 5の次課題（(2,3,7)/(3,3,5)/(2,2,10)のcensus+guard・K_circ
+予測14/15/12との照合）を実行した。36点を超える箱はこの3箱が初めて。
+Addendum 4/5と同じスタック（boxlib.js・census.js・guard.js・Python
+Fraction厳密検証器）を使用し、downset DPはメモリ制約（Map版はn=42で
+数GBに達する）のため開番地Float64ハッシュ版grundy_downset2.jsを新規に
+作成し、(2,2,9)公表5代表との完全一致で較正した。
+
+### (2,3,7)・(3,3,5)・(2,2,10) 極大センサス（確定値）
+
+| 盤 | 点 | 禁止組 | 安全集合 | 極大サイズ別 | s | 容量 |
+|---|---:|---:|---:|---|---:|---:|
+| (2,3,7) | 42 | 1,466 | 307,674,596 | 9:708・10:161,272・11:2,498,520・12:4,178,100・13:939,880・14:19,312 | **9** | **14** |
+| (3,3,5) | 45 | 1,981 | 558,037,716 | 9:3,496・10:428,272・11:5,866,544・12:8,442,920・13:1,426,984・14:31,648・15:32 | **9** | **15** |
+| (2,2,10) | 40 | 1,900 | 77,878,175 | 8:168・9:22,880・10:1,029,416・11:1,887,952・12:190,720 | **8** | **12** |
+
+- 極大集合総数は(2,3,7)が7,797,792・(3,3,5)が16,199,896・(2,2,10)が3,131,136。
+- **容量14・15・12はK1743のK_circ(2,3,7)=14・K_circ(3,3,5)=15（完全B&B厳密値）・
+  K1744のK_circ(2,2,m)=12（m≥8閉形式）と厳密一致 → 容量一致は18箱**。
+  これで**測定済みの全18箱（(2,2,m) m=2..10・(2,3,m) m=3..7・(3,3,m) m=3..5・
+  (2,4,4)）のすべてで曲線ゲーム容量=K_circ**（共線禁止の追加はここでも
+  容量を下げない・有限観察）。(2,3,m)の閉形式min(m+7,18)（K1755/K1756）は
+  m=7で14を与え一致。
+- **s(2,3,m)列 m=3..7 = 6,7,8,8,9**: m=6で停滞した+1成長はm=7で回復
+  （停滞は1回限りだった）。**s(3,3,m)列 m=2..5 = 6,7,8,9**: +1成長は
+  m=5でも継続し、Addendum 5の予測（9）が的中。**s(2,2,m)列 m=2..10 =
+  4,5,6,7,7,7,8,8,8**: m=8で+1した後m=9,10で2回連続停滞（(2,2,m)の
+  停滞はm=5,6に次ぐ3回目・2箱連続は初めて）。
+- **サイズ14・15の極大安全集合は測定箱で初出現**（(2,3,7)に19,312個・
+  (3,3,5)に32個）。(3,3,5)のサイズ15は軌道16×2で安定化群は自明。
+- 全証人（(2,3,7) 6件・(3,3,5) 7件・(2,2,10) 5件・サイズ8..15）が
+  VERIFIED。(2,3,7)/(3,3,5)はPython Fraction厳密、(2,2,10)は
+  TS BigInt 4×4行列式（第3経路・拡大行列マイナー消滅判定）。
+  quads 1,466/1,981/1,900はいずれも独立再導出と一致。
+
+### guard（(2,3,7)）
+
+- ブロック点 235,778,444・二分法（|G|∈{0,1,3}・τ=1⟺G≠∅）全点PASS。
+- τ_hist {1:103,221,648・2:115,227,708・3:17,185,624・4:143,456・**5:8**}・
+  G_hist {0:132,556,796・1:40,943,576・3:62,278,072}。
+- **τ=5が3D箱族で初出現**（2D行センサスの7×7 k=13に次ぐ全体2例目）。
+  8点すべて容量行（サイズ14）の極大集合のブロック点
+  （size×ρ "14,5": 8）。τ=5証人はverify_tau_general.pyでV1-V5 ALL
+  VERIFIED（S安全・S極大・b再導出・τ全組合せ厳密再計算・二分法整合）。
+- **b_max=10（全箱新記録・(2,3,6)/(3,3,4)の9を更新）**・b_histは
+  b=1..10の全レンジに出現（{1:62,278,072・2:85,996,952・3:56,609,808・
+  4:23,286,212・5:6,373,152・6:1,106,368・7:116,608・8:10,696・9:560・10:16}）。
+
+### guard（(2,2,10)）
+
+- ブロック点 91,687,904・二分法全点PASS。
+- τ_hist {1:42,618,152・2:45,750,392・3:3,312,432・**4:6,928**}・
+  G_hist {0:49,069,752・1:22,824,984・3:19,793,168}。
+- **τ_max=4（τ=5なし）**。τ=4に到達するブロック点6,928個はすべて
+  容量行（size×ρ "12,4"）。**b_max=6**・b_histはb=1..6の全レンジに出現
+  （{1:19,793,168・2:32,576,864・3:27,761,232・4:10,391,584・5:1,145,856・
+  6:19,200}）。maximal_total=3,131,136はcensusとクロス一致。
+- τ証人2/3/4がTS BigInt第3経路でV1-V5 ALL VERIFIED
+  （verify_tau_2_2_10.log・V4は全体点インデックス規約
+  idx=x*(b*c)+y*c+z でtriples集合比較）。
+
+### guard（(3,3,5)）
+
+TBD（guard走行完了後に記載）
+
+### g(∅)予測のdownset検証（grundy_downset2.js・新規第3実装）
+
+TBD（downset走行完了後に記載）
+
+### エピステミック状態（本addendum）
+
+- 3箱のcensus数値は有限完全列挙の確定値（証人Python検証・quads独立
+  再導出・決定論性rerun・guardとのmaximal_totalクロス一致）。
+- s列の挙動（停滞と回復・+1成長の継続）は有限観察。
+- τ=5の出現は有限観察（ρの非有界性は引き続き未解決・本結果は
+  有界性反例の方向を示す追加データ）。
 - check.py/build.py未実行（repo checkoutなし・慣例開示）。
 - パソコン到達不可（scheduled task実行）。
