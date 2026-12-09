@@ -378,7 +378,7 @@ if races:
 logf = [f for f in lane_files if f.startswith("lane14171") and f.endswith(".log")]
 if logf:
     log = (read_or_race(f"{LANE}/{logf[0]}") or "").splitlines()
-    gens = [l for l in log if "LANE14170_START" in l]
+    gens = [l for l in log if "LANE14171_START" in l]
     skips = [l for l in log if "SKIP" in l]
     check("P8.lane-log", True,
           f"{len(gens)} generations, {len(skips)} SKIP, "
