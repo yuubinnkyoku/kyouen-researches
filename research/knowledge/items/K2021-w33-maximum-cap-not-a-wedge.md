@@ -1,6 +1,6 @@
 ---
 id: K2021
-title: "W(3,3) の最大 cap 複体 M は球面の wedge ではない — H^*(M;F_2) = F_2[a]/(a³)（|a|=2）で a² と a³ が非零。8 複体中 wedge が反証されたのはこの 1 複体のみ、他の 7 行は consistent（6 行は次数で自明）"
+title: "W(3,3) の最大 cap 複体 M は球面の wedge ではない — H^*(M;F_2) = F_2[a]/(a⁴)（|a|=2）で a² と a³ が非零。8 複体中 wedge が反証されたのはこの 1 複体のみ、他の 7 行は consistent（6 行は次数で自明）"
 kind: computation
 status: computed
 topics: [geometry, verification]
@@ -23,13 +23,13 @@ relations:
 artifacts:
 - path: research/experiments/cap-complex-cup-products-20261210/output/cohomology-ring.json
   role: data
-  note: "8 複体の f-vector・β・live な積の有無・積行列の rank と非零成分数・判定。canonical JSON、sha256 df327be16a5f00bbdb6a0760386315472f5c665e219c094f0d9351f9c666b66d、2 回連続実行で byte 一致"
+  note: "8 複体の f-vector・β・live な積の有無・積行列の rank と非零成分数・判定。canonical JSON、sha256 fceafe1458be282a4d95fd7e3d2146eed3108db448acd2084d0bca7dd3494be9、2 回連続実行で byte 一致"
 - path: research/experiments/cap-complex-cup-products-20261210/run.py
   role: solver
   note: "全複体の β を F_2 で再計算し K1900 と照合、live な対ごとに積行列を計算して判定を書くドライバ"
 - path: research/experiments/cap-complex-cup-products-20261210/test_cohomology.py
   role: verifier
-  note: "21 テスト。W(3,3)/M の (2,2) と (2,4) の rank 1 を固定し、artifact の判定が rank と一致することも検査"
+  note: "27 テスト。W(3,3)/M の (2,2) と (2,4) の rank 1 を固定し、artifact の判定が rank と一致することも検査。重心細分不変性と単体 1 個での公式手展開を含む"
 - path: research/experiments/cap-complex-cup-products-20261210/README.md
   role: proof
   note: "判定定理・結果表・限界"
@@ -56,7 +56,7 @@ artifacts:
 
 1. **`M(W(3,3))` は球面の wedge に homotopy 同値でない。** `H²` の唯一の類 `a`
    について `a² ≠ 0 ∈ H⁴`、`a·a² ≠ 0 ∈ H⁶`。`β = (1,0,1,0,1,0,1)` なので
-   `H^*(M;F_2) = F_2[a]/(a³)`、`|a| = 2`。ホモロジーは `S²∨S⁴∨S⁶` のものと
+   `H^*(M;F_2) = F_2[a]/(a⁴)`、`|a| = 2`。ホモロジーは `S²∨S⁴∨S⁶` のものと
    同じで、homotopy type はそうではない。
 2. **`Δ(W(3,3))` は consistent。** 40,054 面・`H³` の 89 類について 89×89 の積形式は
    恒等的に 0。wedge を排除できない（証明もしていない）。
@@ -71,8 +71,12 @@ artifacts:
 
 ## 検証
 
-- 較正は `K2020` の表（`T²` rank 2、`RP²` rank 1、`S¹∨S²` live で 0、`S²` live な対
-  なし）と Leibniz 則のランダム検査。
+- 較正は `K2020` の表（`T²` 写像の rank 1・非零の積 2 対、`RP²` rank 1、`S¹∨S²` live で 0、
+  `S²` live な対なし、`T²∨S³` 非対称 live で 0）と Leibniz 則のランダム検査、単体 1 個での
+  公式手展開、重心細分不変性。
+- 積の rank は**写像** `H^p×H^q→H^{p+q}` の rank（対ごとに 1 行、標的の類ごとに 1 列）で
+  定義する。`M(W(3,3))` の 2 つの live な対はどちらも 1×1（標的が 1 次元）なので、
+  「非零パターンの rank」との区別はこの項の数値を変えない。
 - `W(3,3)/M` の rank 1 はテストで固定。artifact の判定は rank から再計算して一致を
   確認（`test_the_only_refutation_is_w33_maximum_cap`）。
 - artifact は canonical JSON、タイミングを含まず、2 回連続実行で byte 一致。

@@ -81,39 +81,64 @@ def wedge_circle_sphere():
     return C.Complex([verts, edges, tris])
 
 
+def torus_wedge_sphere3():
+    """T^2 v S^3, glued at one shared vertex, so beta = (1, 2, 1, 1).
+
+    The only live asymmetric pair is (1, 2) -> 3, and its product is zero by
+    hand: H^1 = <u, v> and H^2 = <uv> both come from the torus, so
+    u u uv = 0 and v u uv = 0, while H^3 sits on the other summand.  A zero
+    does not pin a non-zero answer, but it does pin the enumeration: an
+    asymmetric pair must be listed, must be sized by the Betti numbers, and
+    must come out zero rather than empty.
+    """
+    tor = torus_3x3()
+    off = 9
+    verts = list(tor.levels[0]) + [1 << (off + k) for k in range(4)]
+    edges = set(tor.levels[1])
+    tris = set(tor.levels[2])
+
+    def bit(v):
+        return 1 << (0 if v == 0 else off + v - 1)
+
+    for a, b in itertools.combinations(range(5), 2):
+        edges.add(bit(a) | bit(b))
+    for t in itertools.combinations(range(5), 3):
+        tris.add(bit(t[0]) | bit(t[1]) | bit(t[2]))
+    tets = sorted(bit(t[0]) | bit(t[1]) | bit(t[2]) | bit(t[3])
+                  for t in itertools.combinations(range(5), 4))
+    return C.Complex([verts, sorted(edges), sorted(tris), tets], "torus v S3")
+
+
 # ---------------------------------------------------------------- oracle
 
 def dense_rank_mod_two(columns, nrows):
+    """The column rank over F_2, eliminated on the transpose.
+
+    `Complex.echelon` eliminates the columns themselves, keyed by their
+    highest set bit.  This builds the transpose -- one row per row of the
+    original, one bit per column -- and eliminates there, so agreement is a
+    check on the elimination rather than a restatement of it.  The nullity
+    computed from it is what `Complex.kernel` must match.
+    """
+    if not columns:
+        return 0
     rows = [0] * nrows
-    for col in columns:
-        for r, v in col.items():
-            if v & 1:
-                rows[r] ^= 0  # placeholder, replaced below
-    # build row vectors over the columns instead
-    ncols = len(columns)
-    mat = []
-    for r in range(nrows):
-        bits = 0
-        for j, col in enumerate(columns):
-            if col.get(r, 0) & 1:
-                bits |= 1 << j
-        mat.append(bits)
-    rank = 0
-    for r in range(nrows):
-        pivot = -1
-        for r2 in range(r, nrows):
-            if mat[r2]:
-                pivot = r2
+    for j, col in enumerate(columns):
+        x = col
+        while x:
+            bit = x & -x
+            x ^= bit
+            rows[bit.bit_length() - 1] |= 1 << j
+    pivots = {}
+    for r in rows:
+        while r:
+            b = r.bit_length() - 1
+            if b in pivots:
+                r ^= pivots[b]
+            else:
+                pivots[b] = r
                 break
-        if pivot < 0:
-            break
-        mat[r], mat[pivot] = mat[pivot], mat[r]
-        low = mat[r] & -mat[r]
-        for r2 in range(r + 1, nrows):
-            if mat[r2] & low:
-                mat[r2] ^= mat[r]
-        rank += 1
-    return rank
+    return len(pivots)
 
 
 class TestLinearAlgebra(unittest.TestCase):
@@ -165,6 +190,20 @@ class TestLinearAlgebra(unittest.TestCase):
                         x ^= bit
                         acc ^= cols[bit.bit_length() - 1]
                     self.assertEqual(acc, 0, (name, p))
+
+    def test_kernel_dimension_against_the_transposed_rank(self):
+        """dim ker delta_p = f_p - rank delta_p, by an independent elimination."""
+        for name, K in (("torus", torus_3x3()), ("rp2", rp2()),
+                        ("sphere", sphere()),
+                        ("wedge", wedge_circle_sphere()),
+                        ("torus v S3", torus_wedge_sphere3())):
+            for p in range(len(K.levels)):
+                cols = K.coboundary_columns(p)
+                nrows = len(K.levels[p + 1]) if p + 1 < len(K.levels) else 0
+                self.assertEqual(
+                    len(K.kernel(p)),
+                    len(K.levels[p]) - dense_rank_mod_two(cols, nrows),
+                    (name, p))
 
     def test_betti_of_the_torus_and_rp2(self):
         self.assertEqual(torus_3x3().betti(), [1, 2, 1])
@@ -221,9 +260,13 @@ class TestKnownRings(unittest.TestCase):
         K = torus_3x3()
         self.assertEqual(K.betti(), [1, 2, 1])
         rows = K.product_matrix(1, 1)
-        self.assertEqual(len(rows), 2)
-        # H^1 x H^1 -> H^2 is the determinant pairing: rank 2 over F_2
-        self.assertEqual(C.rank_of_rows(rows), 2)
+        self.assertEqual(len(rows), 4)                # beta_1 * beta_1 pairs
+        # H^1 x H^1 -> H^2 is the determinant pairing, an isomorphism onto a
+        # one-dimensional space: rank 1, not 2.  Two of the four products are
+        # non-zero (u v and v u), which is a third number again.
+        self.assertEqual(C.rank_of_rows(rows), 1)
+        pattern = C.nonzero_pairs(rows, 2)
+        self.assertEqual(sum(bin(r).count("1") for r in pattern), 2)
 
     def test_rp2(self):
         K = rp2()
@@ -242,6 +285,77 @@ class TestKnownRings(unittest.TestCase):
         K = sphere()
         live = [r for r in C.live_pairs(K.betti()) if r[2]]
         self.assertEqual(live, [])
+
+
+class TestAlexanderWhitneyFormula(unittest.TestCase):
+    """The formula itself, expanded by hand on a single 2-simplex.
+
+    Written out because every rank in the artifact is downstream of it, and
+    because an off-by-one in the split position is invisible on a complex all
+    of whose classes live in one degree.
+    """
+
+    def one_simplex(self):
+        # vertices 0, 1, 2; edges 01, 02, 12; one triangle
+        return C.Complex([[1, 2, 4], [3, 5, 6], [7]], "triangle")
+
+    def test_the_split_is_at_p(self):
+        K = self.one_simplex()
+        self.assertEqual(K.levels[1], [3, 5, 6])      # 01, 02, 12
+        e01, e02, e12 = 1 << 0, 1 << 1, 1 << 2
+        # (a u b)(0 1 2) = a(0 1) * b(1 2): the split is after the p-th vertex
+        self.assertEqual(K.cup(1, 1, e01, e12), 1)
+        self.assertEqual(K.cup(1, 1, e01, e02), 0)
+        self.assertEqual(K.cup(1, 1, e01, e01), 0)
+        self.assertEqual(K.cup(1, 1, e12, e01), 0)    # the back edge is 12
+
+    def test_the_formula_is_asymmetric(self):
+        K = self.one_simplex()
+        v0, v2, tri = 1 << 0, 1 << 2, 1 << 0
+        # (a u b)(012) = a(0) * b(012), but (a u b)(012) = a(012) * b(2)
+        self.assertEqual(K.cup(0, 2, v0, tri), 1)
+        self.assertEqual(K.cup(0, 2, v2, tri), 0)
+        self.assertEqual(K.cup(2, 0, tri, v2), 1)
+        self.assertEqual(K.cup(2, 0, tri, v0), 0)
+
+
+class TestAsymmetricPairs(unittest.TestCase):
+    def test_torus_wedge_sphere3(self):
+        K = torus_wedge_sphere3()
+        self.assertEqual(K.betti(), [1, 2, 1, 1])
+        live = [(p, q, p + q) for p, q, ok, _why in C.live_pairs(K.betti()) if ok]
+        self.assertIn((1, 2, 3), live)
+        # zero by hand: u u uv = v u uv = 0 in the exterior algebra
+        self.assertEqual(C.rank_of_rows(K.product_matrix(1, 2)), 0)
+        self.assertEqual(C.rank_of_rows(K.product_matrix(1, 1)), 1)
+
+
+class TestSubdivision(unittest.TestCase):
+    """The ring is a homeomorphism invariant, so subdivision must not move it.
+
+    This is the oracle for the split rule: the cells of the subdivision are
+    chains in the face poset, so their vertex counts have nothing to do with
+    the vertex counts of the cells they refine.  A wrong split position
+    survives a relabelling; it does not survive a change of cell structure.
+    """
+
+    def test_every_product_rank_is_invariant(self):
+        for name, make in (("torus", torus_3x3), ("rp2", rp2),
+                           ("sphere", sphere),
+                           ("wedge", wedge_circle_sphere),
+                           ("torus v S3", torus_wedge_sphere3)):
+            K = make()
+            S = C.subdivide(K)
+            self.assertEqual(S.betti(), K.betti(), name)
+            self.assertEqual(C.coincident_products(S)[1],
+                             C.coincident_products(K)[1], name)
+
+    def test_the_subdivision_is_strictly_finer(self):
+        K = torus_3x3()
+        S = C.subdivide(K)
+        self.assertGreater(sum(len(l) for l in S.levels),
+                           sum(len(l) for l in K.levels))
+        self.assertEqual(len(S.levels), len(K.levels))
 
 
 class TestLivePairs(unittest.TestCase):
@@ -310,6 +424,10 @@ class TestBoardW33MaximumCap(unittest.TestCase):
                 z ^= bit
                 acc ^= cols2[bit.bit_length() - 1]
             self.assertEqual(acc, 0)
+            # the two products need not be the same cochain, but they are
+            # the same class: their difference is a coboundary of degree 4
+            self.assertEqual(
+                K.reduce(K.cup(2, 2, a2, a2) ^ K.cup(2, 2, a, a), 3), 0)
             self.assertNotEqual(K.reduce(K.cup(2, 2, a2, a2), 3), 0)
 
     def test_the_ring_is_truncated_polynomial(self):
@@ -341,8 +459,10 @@ class TestArtifact(unittest.TestCase):
                     if not prod["live"]:
                         self.assertEqual(prod["rank"], 0)
                     else:
-                        self.assertEqual(prod["shape"], [row["betti"][prod["p"]],
-                                                         row["betti"][prod["q"]]])
+                        self.assertEqual(
+                            prod["shape"],
+                            [row["betti"][prod["p"]] * row["betti"][prod["q"]],
+                             row["betti"][prod["target"]]])
 
     def test_verdicts_follow_the_ranks(self):
         a = self.load()

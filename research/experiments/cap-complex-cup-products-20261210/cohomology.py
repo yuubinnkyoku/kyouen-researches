@@ -13,9 +13,11 @@ There is one cheap invariant that does see it: the *ring* structure.
     In a wedge of spheres, every cup product of two positive-degree classes
     vanishes.
 
-Reason: let X = v_i S^{d_i} and let a have positive degree.  Then a = pi_j^*(a_j)
-for the collapse map pi_j onto one summand, so a u b = pi_j^*(a_j) u b, and
-a_j u (pi_j)_* b lives in H^{2 d_j}(S^{d_j}) = 0 because 2 d_j > d_j.  So
+Reason: for X = v_i S^{d_i} the ring is a product, so a = sum_i pi_i^*(a_i) and
+b = sum_i pi_i^*(b_i) with pi_i the collapse onto the i-th summand; hence
+a u b = sum_i pi_i^*(a_i u b_i), and a_i u b_i lies in H^{|a_i|+|b_i|}(S^{d_i}),
+which vanishes unless |a_i| + |b_i| = d_i.  A positive-degree class on S^{d_i} has
+degree d_i, so both have degree d_i and 2 d_i > d_i.  So
 
     some cup product != 0   =>   X is not homotopy equivalent to a wedge of spheres,
 
@@ -23,9 +25,9 @@ which is a *decisive* negative test.  The converse is false -- vanishing product
 are only consistent with a wedge -- and this round says so everywhere it reports
 a zero.
 
-What is computed: for every pair of degrees (p, q) with both Betti numbers
-positive, the product matrix H^p x H^q -> H^{p+q} over F_2, on the full
-simplicial complex (no compression: cup products are not natural under a
+What is computed: for every pair of degrees (p, q) with p <= q, both Betti
+numbers positive and `beta_{p+q} > 0`, the product matrix H^p x H^q -> H^{p+q}
+over F_2, on the full simplicial complex (no compression: cup products are not natural under a
 homotopy equivalence without carrying a chain-level comparison, and the linear
 algebra turned out to be cheap enough to avoid that).
 
@@ -136,6 +138,17 @@ class Complex:
             self._echelon[p] = pivots
         return self._echelon[p]
 
+    def delta(self, p, v):
+        """delta_p applied to a p-cochain ``v``, as a (p+1)-cochain."""
+        cols = self.coboundary_columns(p)
+        out = 0
+        x = v
+        while x:
+            bit = x & -x
+            x ^= bit
+            out ^= cols[bit.bit_length() - 1]
+        return out
+
     def rank(self, p):
         if p < 0 or p + 1 >= len(self.levels):
             return 0
@@ -210,8 +223,9 @@ class Complex:
                     pivots[r] = v
                     reps.append(v)
                     break
-        assert len(reps) == len(self.kernel(p)) - self.rank(p - 1), \
-            (self.name, p, "complement basis has the wrong size")
+        if len(reps) != len(self.kernel(p)) - self.rank(p - 1):
+            raise RuntimeError("%s: complement basis of H^%d has the wrong size"
+                               % (self.name, p))
         return reps
 
     # -- cup product -------------------------------------------------------
@@ -235,14 +249,16 @@ class Complex:
                 bit = rest & -rest
                 rest ^= bit
                 bits.append(bit)
-            assert len(bits) == n + 1
+            if len(bits) != n + 1:
+                raise RuntimeError("face does not have the expected size")
             left = 0
             for b in bits[:p + 1]:
                 left |= b
             right = 0
             for b in bits[p:]:
                 right |= b
-            assert left | right == tau and left & right == bits[p]
+            if not (left | right == tau and left & right == bits[p]):
+                raise RuntimeError("split of a face is malformed")
             tables[idx_p[left]].append((index_n[tau], idx_q[right]))
         return tables
 
@@ -262,38 +278,90 @@ class Complex:
                     out |= 1 << t
         return out
 
-    def product_matrix(self, p, q):
-        """The matrix of H^p x H^q -> H^{p+q}, as a list of rows over F_2.
+    def cohomology_coords(self, z, n):
+        """The class of the cocycle ``z`` in the basis ``cohomology_basis(n)``.
 
-        Row i is a bitmask over the classes of H^q; bit j is set when the
-        product of the i-th class of H^p with the j-th class of H^q is a
-        non-zero class.  Products are tested by reducing the Alexander-Whitney
-        cochain modulo the coboundaries of degree p+q.
+        A bitmask over that basis.  A product is an element of H^{p+q}, not a
+        yes/no answer; two different pairs can land on the same class, and only
+        the *vector* keeps them apart.  Ranking the non-vanishing pattern
+        instead -- which this module did at first -- is not the rank of
+        anything: on the torus it reports 2 for H^1 x H^1 -> H^2, whose target
+        is one-dimensional.
+        """
+        if self.delta(n, z):
+            raise RuntimeError("%s: %r is not a cocycle" % (self.name, n))
+        # One elimination over coboundaries *and* the class basis together.
+        # Reducing modulo coboundaries first and then modulo the classes is
+        # wrong: a vector whose top bit is pivot-free is not the unique such
+        # representative, so the two halves can disagree below the top bit.
+        table = {pivot: (vec, 0) for pivot, vec in
+                 (self.echelon(n - 1).items() if n >= 1 else [])}
+        for i, w in enumerate(self.cohomology_basis(n)):
+            x, coef, dependent = w, 1 << i, True
+            while x:
+                b = x.bit_length() - 1
+                if b in table:
+                    pv, pc = table[b]
+                    x ^= pv
+                    coef ^= pc
+                else:
+                    table[b] = (x, coef)
+                    dependent = False
+                    break
+            if dependent:
+                raise RuntimeError("%s: the basis of H^%d is dependent"
+                                   % (self.name, n))
+        out, v = 0, z
+        while v:
+            b = v.bit_length() - 1
+            if b not in table:
+                raise RuntimeError("%s: a class of degree %d is outside the basis"
+                                   % (self.name, n))
+            pv, pc = table[b]
+            v ^= pv
+            out ^= pc
+        return out
+
+    def product_matrix(self, p, q):
+        """The matrix of the product map H^p (x) H^q -> H^{p+q}, over F_2.
+
+        One row per pair (i, j) of basis classes, in the order i * beta_q + j,
+        and one column per class of H^{p+q}: the row is the coordinate vector
+        of [a_i u b_j].  `rank_of_rows` of this is the rank of the product map,
+        and it is zero exactly when every product vanishes, which is what the
+        wedge criterion needs in either direction.
         """
         A = self.cohomology_basis(p)
         B = self.cohomology_basis(q)
         n = p + q
+        if n >= len(self.levels):
+            return [0] * (len(A) * len(B))
         rows = []
         for a in A:
-            row = 0
-            for j, b in enumerate(B):
-                if self.reduce(self.cup(p, q, a, b), n - 1):
-                    row |= 1 << j
-            rows.append(row)
+            for b in B:
+                z = self.cup(p, q, a, b)
+                # z must be a cocycle for "coords" to mean "the class of the
+                # product"; reducing a non-cocycle would report a class.
+                if self.delta(n, z):
+                    raise RuntimeError("the product of two cocycles is not a cocycle")
+                rows.append(self.cohomology_coords(z, n))
         return rows
 
-    def product_rank(self, p, q):
-        rows = self.product_matrix(p, q)
-        pivots = {}
-        for v in rows:
-            while v:
-                r = v.bit_length() - 1
-                if r in pivots:
-                    v ^= pivots[r]
-                else:
-                    pivots[r] = v
-                    break
-        return len(pivots), sum(bin(r).count("1") for r in rows)
+def nonzero_pairs(rows, nq):
+    """From coordinate rows to the pattern of non-vanishing pairs.
+
+    Row i of the result is a bitmask over the q-basis of the pairs whose
+    product is a non-zero class.  It is read off the coordinate rows, so the
+    pattern and the rank can never disagree about which products vanish.
+    """
+    out = []
+    for i in range(len(rows) // nq):
+        bits = 0
+        for j in range(nq):
+            if rows[i * nq + j]:
+                bits |= 1 << j
+        out.append(bits)
+    return out
 
 
 def rank_of_rows(rows):
@@ -315,6 +383,59 @@ def board_complexes(name):
     """Delta and M of a board, with round 62's and 65's f-vectors as gates."""
     levels, m_levels = X66.M65.board_complexes(name)
     return levels, m_levels
+
+
+# ------------------------------------------------------- subdivision oracle
+
+def subdivide(K, name=None):
+    """The barycentric subdivision of K.
+
+    Subdivision is a homeomorphism, and the cohomology *ring* is a homotopy
+    invariant, so every product rank must be unchanged.  It is an oracle for
+    the Alexander-Whitney split rule that shares no index with the original
+    complex: the cells of the subdivision are chains in the face poset, so
+    their vertex counts have nothing to do with the vertex counts of the cells
+    they refine.  A wrong split position survives the fixtures but dies here.
+
+    A chain, not a cell: two different chains have different cell sets, hence
+    different vertex sets, so the result really is a simplicial complex.
+    """
+    labels = []          # (dimension, face mask), one per cell of K
+    for d in range(len(K.levels)):
+        for mask in K.levels[d]:
+            labels.append((d, mask))
+    vert = {lab: i for i, lab in enumerate(labels)}
+    # strict containment, as an adjacency list downwards
+    below = []
+    for d, mask in labels:
+        row = []
+        for e in range(d):
+            for other in K.levels[e]:
+                if other & ~mask == 0:
+                    row.append((e, other))
+        below.append(row)
+
+    levels = [[] for _ in range(max(d + 1 for d, _ in labels))]
+    def walk(chain):
+        levels[len(chain) - 1].append(sum(1 << vert[c] for c in chain))
+        for nxt in below[vert[chain[-1]]]:
+            walk(chain + [nxt])
+    for lab in labels:
+        walk([lab])
+    for lv in levels:
+        lv.sort()
+    return Complex(levels, name=name or (K.name + "/sdr"))
+
+
+def coincident_products(K):
+    """Every live product rank of K, as (p, q, rank), for oracle comparisons."""
+    betti = K.betti()
+    out = []
+    for p, q, live, _why in live_pairs(betti):
+        if not live:
+            continue
+        out.append((p, q, rank_of_rows(K.product_matrix(p, q))))
+    return betti, out
 
 
 def live_pairs(betti):

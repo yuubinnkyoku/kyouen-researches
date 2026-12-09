@@ -13,10 +13,15 @@ Round 67 replaces the count with a *ring*.
 > **In a wedge of spheres, every cup product of two positive-degree classes
 > vanishes.**
 
-Proof: let `X = v_i S^{d_i}` and let `a` have positive degree. Then
-`a = pi_j^*(a_j)` for the collapse map onto one summand, so
-`a u b = pi_j^*(a_j) u b`, and `a_j u (pi_j)_* b` lies in `H^{2 d_j}(S^{d_j})`,
-which is zero because `2 d_j > d_j`.
+Proof: `H^*(v_i S^{d_i}) = prod_i H^*(S^{d_i})` as a ring, so write
+`a = sum_i pi_i^*(a_i)` and `b = sum_i pi_i^*(b_i)` with `pi_i` the collapse onto
+the `i`-th summand. Then
+
+    a u b = sum_i pi_i^*(a_i u b_i),
+
+and each `a_i u b_i` lies in `H^{|a_i| + |b_i|}(S^{d_i})`, which is zero unless
+`|a_i| + |b_i| = d_i`; but a positive-degree class on `S^{d_i}` has degree `d_i`,
+so `|a_i| = |b_i| = d_i` whenever both are non-zero, and `2 d_i > d_i`.
 
 So
 
@@ -36,25 +41,54 @@ satisfies the Leibniz rule exactly over `F_2`, so it descends to cohomology and
 is independent of the cocycle representatives. Over `F_2` there are no signs to
 get wrong, which is the whole reason for working there.
 
-Implementation: cochains are bitmasks over the faces of one dimension; `delta_p`
-is a list of bitmask columns; kernel, image and reduction are bitmask Gaussian
-elimination. A product is a cochain, and its class is tested by reducing it
-modulo the coboundaries of degree `p+q`. `cohomology.py` has no other linear
-algebra.
+A product is an **element** of `H^{p+q}`, not a yes/no answer, and two different
+pairs of classes can land on the same class. So `product_matrix` returns one row
+per pair `(i,j)` of basis classes and one column per class of the target: the
+row is the coordinate vector of `[a_i u b_j]` in `cohomology_basis(p+q)`, and
+`rank_of_rows` of the whole thing is the rank of the product map
+`H^p (x) H^q -> H^{p+q}`.
 
-Validation is on spaces whose rings are known, plus one structural identity:
+This is worth stating because the first version of this module got it wrong. It
+ranked the *non-vanishing pattern* — one row per class of `H^p`, one column per
+class of `H^q`, a bit wherever the product happened to be non-zero. That object
+is not the matrix of anything linear, and its rank is not an invariant of the
+ring. On the torus, where `H^1 x H^1 -> H^2` is the determinant pairing onto a
+one-dimensional space, the pattern matrix has rank 2 while the map has rank 1.
+Every published row of this round survived the correction — the targets there
+are all one-dimensional, so the two notions coincide — but the calibration did
+not, and that is how the defect was found.
+
+## Calibration
+
+Validation is on spaces whose rings are known, plus three structural identities:
 
 | fixture | `beta` | product | expected | got |
 |---|---|---|---|---|
-| `T^2` (3x3 torus) | (1,2,1) | `H^1 x H^1 -> H^2` | determinant pairing, rank 2 | 2 |
+| `T^2` (3x3 torus) | (1,2,1) | `H^1 x H^1 -> H^2` | determinant pairing, map rank 1 | 1 (2 non-zero pairs) |
 | `RP^2` (6 vertices) | (1,1,1) | `H^1 x H^1 -> H^2` | `a^2 != 0`, rank 1 | 1 |
 | `S^1 v S^2` | (1,1,1) | `H^1 x H^1 -> H^2` | live pair, forced 0 | 0 |
 | `S^2` | (1,0,1) | — | no live pair | — |
+| `T^2 v S^3` | (1,2,1,1) | `H^1 x H^2 -> H^3` | asymmetric, forced 0 | 0 |
 
 The third row is the important one: a *live* pair whose product must vanish, so
-the machinery can return zero as well as non-zero. And `TestLeibniz` checks
-`delta(a u b) = delta a u b + a u delta b` on random cochains of four
-complexes, which is what would fail if the split convention were wrong.
+the machinery can return zero as well as non-zero. The fifth row is the only
+asymmetric live pair available in a fixture this size, and it is a zero by hand
+(`u u uv = 0` in the exterior algebra of the torus); a zero there pins the
+enumeration and the sizing, not a non-zero answer.
+
+Three identities do the load-bearing work:
+
+- `TestLeibniz` checks `delta(a u b) = delta a u b + a u delta b` on random
+  cochains of five complexes.
+- `TestAlexanderWhitneyFormula` expands the formula by hand on a single
+  simplex, including its asymmetry: `(a u b)(012) = a(01) b(12)`, so the split
+  is after the `p`-th vertex and the two arguments are not interchangeable.
+- **`TestSubdivision` is the oracle for the split rule.** Barycentric
+  subdivision is a homeomorphism and the ring is a homotopy invariant, so every
+  product rank must be unchanged; but the cells of the subdivision are chains in
+  the face poset, so their vertex counts have nothing to do with the vertex
+  counts of the cells they refine. A wrong split position survives a relabelling
+  and dies here. It is also what exposed the pattern-versus-map defect above.
 
 ## Where the criterion bites: three pairs out of eight complexes
 
@@ -84,7 +118,7 @@ simplicial complex, independently of rounds 62 and 66, and agree with both.
 degree-2 class `a` satisfies `a u a != 0` in `H^4` and `a u a^2 != 0` in `H^6`,
 so with `beta = (1,0,1,0,1,0,1)` its mod-2 cohomology ring is
 
-    H^*(M(W(3,3)); F_2)  =  F_2[a]/(a^3),   |a| = 2.
+    H^*(M(W(3,3)); F_2)  =  F_2[a]/(a^4),   |a| = 2.
 
 Its homology is that of `S^2 v S^4 v S^6`, and its homotopy type is not. This
 is the concrete realisation, on a board, of the abstract Hopf warning from
@@ -101,37 +135,52 @@ predicted either answer.
 `ker delta_3` for `W(3,3)/Delta` is 2,828-dimensional, and 90 of its basis
 elements are single faces. A weight-1 cocycle is a face with no coface, i.e. a
 **maximal** cap: there are exactly 90 maximal 4-caps, matching round 60's
-trapped count `90/9450` for `W(3,3)` at `tau = 4`. The trapping phenomenon is
-visible in the cochain complex as `H^0` of the "no coface" structure, which is
-a second, independent way to count those caps.
+trapped count `90/9450` for `W(3,3)` at `tau = 4`. That is a definitional
+identity and a cross-implementation check of two different round-60 and
+round-67 code paths — not an independent discovery, and not a statement about
+`H^0` of anything.
 
 ## Honest limits
 
-- The criterion is one-directional. Seven rows read "consistent with a wedge",
-  and six of those are vacuous by degree, so they are *not* evidence for a
-  wedge. Only `W(3,3)/M` is decided, and it is decided negatively.
+- The criterion is one-directional, and vanishing products are weak: *every*
+  suspension has vanishing cup products, and `Sigma RP^2` is a suspension whose
+  `H_2` is `Z/2`, so it is not a wedge of spheres either. Seven rows read
+  "consistent with a wedge", six of them vacuously by degree, and they are
+  *not* evidence for a wedge. Only `W(3,3)/M` is decided, negatively.
 - `H(3,4)` has no live pair in either complex, so nothing is known about its
-  ring: its products land in degrees 8 and above, where cohomology vanishes.
+  ring: in `Delta` the products land in degrees 8 and above (`beta_8 = 0`), in
+  `M` the only product lands in degree 6 (`beta_6 = 0`).
   Deciding whether `Delta(H(3,4))` is a wedge needs a different invariant
   (Massey products, or integral Steenrod operations), not this one.
 - Everything is over `F_2`. The criterion holds over any field, but the odd
   primary structure is not computed.
+- The asymmetric calibration is a *zero*. There is no fixture in this round
+  whose asymmetric product is known to be non-zero by hand; the two non-zero
+  asymmetric rows in the artifact are 1x1 matrices, so they do not exercise a
+  rank computation, only a non-vanishing one.
 - No compression is used: cup products are not natural under a homotopy
   equivalence without carrying a chain-level comparison, and the elimination
-  turned out to be cheap (0.5 s for `beta` of a 40,054-face complex, 87 s for
+  turned out to be cheap (0.5 s for `beta` of a 40,054-face complex, 146 s for
   the 89x89 product matrix). The largest single cost is that one matrix.
 
 ## Reproduction
 
-    python run.py --write        # ~2 min, writes output/cohomology-ring.json
+    python run.py --write        # ~2.5 min, writes output/cohomology-ring.json
     python -m unittest test_cohomology
 
 `run.py` gates every complex: the `F_2` Betti numbers computed here equal round
-62's, and every product matrix has shape `beta_p x beta_q`. Every gate raises;
-none is an `assert`. The artifact is canonical JSON with no timings and the
-construction is seeded, so two consecutive runs are byte-identical: sha256
-`df327be16a5f00bbdb6a0760386315472f5c665e219c094f0d9351f9c666b66d`.
+62's; the number of classes found in each degree equals the Betti number, so
+every matrix shape is measured rather than transcribed; and no product may leave
+the target basis. `cohomology.py` raises `RuntimeError` on every one of its own
+gates — it holds no `assert` — but this is a statement about *this* module only:
+round 62's `morse.py` still uses `assert`, and `Delta` and `M` differ by only
+part of their face sets, so the `EXPECTED_F` gate there does real work.
 
-`test_cohomology.py` has 21 tests. Its oracles are a from-scratch dense
-elimination, the Leibniz rule on random cochains, and four fixtures with known
-rings including one live-but-zero control.
+The artifact is canonical JSON with no timings and the construction is seeded,
+so two consecutive runs are byte-identical: sha256
+`fceafe1458be282a4d95fd7e3d2146eed3108db448acd2084d0bca7dd3494be9`.
+
+`test_cohomology.py` has 27 tests. Its oracles are a from-scratch dense
+elimination on the transpose (for `dim ker = f_p - rank`), the Leibniz rule on
+random cochains, the hand-expanded formula, subdivision invariance, and five
+fixtures with known rings including two live-but-zero controls.

@@ -1,14 +1,15 @@
 """Driver: compute the cohomology ring of every cap complex, write the artifact.
 
-Usage:  python run.py [--write] [--only NAME] [--betti-limit N]
+Usage:  python run.py [--write] [--only NAME]
 
 Gates applied to every complex before it enters the artifact:
 
-  * the Betti numbers computed here over F_2 equal round 62's (K1900), except
-    where the F_2 elimination is out of budget, in which case they are taken
-    from round 66 (K2011) and the row says so;
-  * every product matrix is a matrix over a basis of H^p and H^q whose sizes
-    are the Betti numbers, so a size mismatch is caught by construction.
+  * the Betti numbers computed here over F_2 equal the ones round 66 recorded
+    in its artifact, which are round 62's (K1900/K2011);
+  * the number of cohomology classes found in each degree equals that Betti
+    number, so a product matrix's shape is measured, not asserted;
+  * every product of two cocycles is checked to be a cocycle before it is
+    reduced modulo coboundaries (see `Complex.product_matrix`).
 
 The verdict is one-directional and the artifact says which direction:
 
@@ -27,26 +28,20 @@ sys.path.insert(0, HERE)
 
 import cohomology as C  # noqa: E402
 
-BETTI_LIMIT = 200000
+
 
 
 def fail(message, *args):
     raise RuntimeError("%s: %r" % (message, args))
 
 
-def analyse(levels, name, expected, betti_limit=BETTI_LIMIT):
+def analyse(levels, name, expected):
     t0 = time.time()
     K = C.Complex(levels, name)
     faces = sum(len(level) for level in K.levels)
-    if faces <= betti_limit:
-        betti = K.betti()
-        source = "computed over F_2 in this round"
-        if betti != list(expected):
-            fail("Betti numbers disagree with round 62", betti, expected)
-    else:
-        betti = list(expected)
-        source = ("taken from K1900/K2011; the F_2 elimination is out of budget "
-                  "at this size in this round")
+    betti = K.betti()
+    if betti != list(expected):
+        fail("Betti numbers disagree with round 62", betti, expected)
     print("  %-16s faces=%-6d betti=%-28s %.1fs"
           % (name, faces, betti, time.time() - t0), flush=True)
 
@@ -56,20 +51,31 @@ def analyse(levels, name, expected, betti_limit=BETTI_LIMIT):
         if not live:
             row["reason"] = why
             row["rank"] = 0
-            row["nnz"] = 0
+            row["nonzero_pairs"] = 0
+            row["pairs"] = 0
             row["computed"] = False
         else:
             t1 = time.time()
+            basis_p = K.cohomology_basis(p)
+            basis_q = K.cohomology_basis(q)
             rows = K.product_matrix(p, q)
+            nq = len(basis_q)
+            pattern = C.nonzero_pairs(rows, nq)
             row["rank"] = C.rank_of_rows(rows)
-            row["nnz"] = sum(bin(r).count("1") for r in rows)
-            row["shape"] = [len(rows), betti[q]]
+            row["nonzero_pairs"] = sum(1 for r in rows if r)
+            row["pairs"] = len(basis_p) * nq
+            # measured, not transcribed from the Betti vector: one row per
+            # pair, one column per class of the target
+            row["shape"] = [len(basis_p) * nq, betti[p + q]]
+            row["pattern"] = pattern
             row["computed"] = True
-            print("    H^%d x H^%d -> H^%d: rank %d, %d non-zero entries, %.0fs"
-                  % (p, q, p + q, row["rank"], row["nnz"], time.time() - t1),
-                  flush=True)
-            if len(rows) != betti[p]:
-                fail("product matrix has the wrong number of rows", p, q)
+            print("    H^%d x H^%d -> H^%d: rank %d of %d pairs, %d non-zero, "
+                  "%.0fs" % (p, q, p + q, row["rank"], row["pairs"],
+                             row["nonzero_pairs"], time.time() - t1), flush=True)
+            if [len(basis_p), len(basis_q)] != [betti[p], betti[q]]:
+                fail("cohomology basis has the wrong size", p, q)
+            if any(r >> betti[p + q] for r in rows):
+                fail("a product left the target basis", p, q)
         products.append(row)
 
     nonzero = [r for r in products if r["rank"] > 0]
@@ -78,7 +84,7 @@ def analyse(levels, name, expected, betti_limit=BETTI_LIMIT):
         "f_vector": [len(level) for level in K.levels],
         "faces": faces,
         "betti": betti,
-        "betti_source": source,
+        "betti_source": "computed over F_2 in this round",
         "products": products,
         "live_products": len([r for r in products if r["live"]]),
         "nonzero_products": len(nonzero),
@@ -93,7 +99,12 @@ def analyse(levels, name, expected, betti_limit=BETTI_LIMIT):
 
 
 def stored_betti(name, tag):
-    """Round 62's Betti numbers, read from the round 66 artifact."""
+    """Round 62's Betti numbers, read from the round 66 artifact.
+
+    This is the gate oracle: the transcription in `cohomology.EXPECTED_BETTI`
+    is kept in step with it by `test_cohomology`, but the driver reads the
+    published artifact rather than a copy.
+    """
     path = os.path.join(os.path.dirname(HERE), "cap-complex-morse-compression-20261210",
                         "output", "morse-complex.json")
     with open(path, encoding="utf-8") as fh:
@@ -105,10 +116,6 @@ def main(argv):
     only = None
     if "--only" in argv:
         only = argv[argv.index("--only") + 1]
-    limit = BETTI_LIMIT
-    if "--betti-limit" in argv:
-        limit = int(argv[argv.index("--betti-limit") + 1])
-
     boards = {}
     for name in C.BOARD_ORDER:
         if only and name != only:
@@ -118,7 +125,7 @@ def main(argv):
         payload = {}
         for tag, lv in (("delta", levels), ("M", m_levels)):
             payload[tag] = analyse(lv, "%s/%s" % (name, tag),
-                                   C.EXPECTED_BETTI[(name, tag)], betti_limit=limit)
+                                   stored_betti(name, tag))
         boards[name] = payload
         print("%-9s done in %.0fs" % (name, time.time() - t0), flush=True)
 
@@ -129,6 +136,9 @@ def main(argv):
                     "positive-degree classes vanishes, so a non-zero product "
                     "refutes a wedge; vanishing refutes nothing"),
         "product": "Alexander-Whitney cochain product over F_2",
+        "rank": ("the rank of the product map H^p (x) H^q -> H^{p+q}: one row "
+                 "per pair of basis classes, one column per target class"),
+        "nonzero_pairs": "pairs whose product is a non-zero class",
         "boards": boards,
     }
     blob = json.dumps(artifact, sort_keys=True, indent=1) + "\n"
