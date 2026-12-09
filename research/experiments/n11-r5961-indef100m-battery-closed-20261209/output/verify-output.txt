@@ -1,0 +1,23 @@
+V1 PASS: third engine pin 08ea958ff59c3234... (fleet pin 08ea958f)
+V1 PASS: gate host_bin pin 36542394eb3f7ab0... (fleet pin, knowledge-mount battery copy; 14.5 MB binary not shipped in-kit)
+V2 PASS: A/B node-identical on fields 1-8,10- (wall 355.53/358.48 excluded)
+V3 PASS: third LOSS(2) @ 39,965,718 @ 100M cap, clean, key 1152921504606847008:68719484930, legal 109, quads=95670, row label r5961x100m
+V3 PASS: r5961.third.done marker agrees (2 39965718 100000000 pair-identical)
+V4 PASS: r5961 worklist facts match (key/legal/serving_class 14170)
+V4 PASS: no dupkey partner anywhere in the pinned worklist (key unique)
+V4 PASS: kit input csv row agrees (target key/legal)
+V4 PASS: kit k18 calibration input csv agrees
+V5 PASS: r5961.done = 109,0,100000000,2,33441202 (gate LOSS(2) @33,441,202 @100M)
+V5 PASS: gate 100M 4/4 pp node-exact re-derived from kit raws: LOSS(2) @33,441,202
+V5 PASS: two-impl agreement: gate LOSS(2) == third LOSS(2) (third/gate node ratio 1.195)
+V5 PASS: k18 calibration re-derived: gate 2 passes node-exact + third prefix match
+V5 PASS: k18cal.gate.ok marker present
+V5 PASS: in-lane escalation verified: gate 15M/30M 4/4 INDET, third A runlimit:cap at 15M/30M (full-INDET at 30M), resolved decisively only at the battery's 100M
+V6 PASS: 1 BATTERY_START generation in the published log (pid 895, 10:41:43Z, complete run; gen-1 pid 860 10:40:49Z was killed ~50s in during k18cal for the cosmetic banner fix and its log was removed pre-relaunch -- disclosed)
+V6 PASS: gen-2 BATTERY_START 10:41:43Z strictly AFTER prereg push 1bfc6cce 2026-12-09T10:40:46Z (GitHub record; prereg BEFORE launch, also before gen-1 10:40:49Z)
+V6 PASS: k18cal OK line present (10:42:42Z; gen-1 partial k18cal outputs skip-guarded and re-verified here)
+V6 PASS: gate 4/4 node-exact line present (10:59:37Z)
+V6 PASS: third pair node-identical line present
+V6 PASS: BATTERY100M_R5961_ALL_COMPLETE present (clean termination)
+V7 PASS: 19 MANIFEST pins verified byte-exact
+VERIFY_R5961_OK=22 VERIFY_R5961_BAD=0
