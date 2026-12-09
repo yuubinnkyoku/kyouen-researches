@@ -38,6 +38,9 @@ artifacts:
 - path: research/experiments/three-row-q4-family-windows-20261204/scripts/check_pattern.py
   role: verifier
   note: "カタログ不使用・Fraction 厳密の安全+極大検証器（4点共円・共線と空セル円ブロック）"
+- path: research/experiments/three-row-mu-band-reenum-20261209/README.md
+  role: verifier
+  note: "2026-12-09 enum8 較正復元: K1654 公表 enum_mu3m.js を cap=8 で再実行し m=11..13・18・19 の 7/8石個数を再較正（m=20..23 は進行中/次課題）"
 status: proved
 ---
 
@@ -115,7 +118,12 @@ m=19 以外の全幅で絶滅（全称）。両端石 0・18 が C の両端を�
   実行環境リセットで原本を喪失した（未コミットだった）。較正記録
   （m=10: 8石 44696、m=17: 936+1784+936=3656・sr=2 は sr=0 の鏡映で node 数まで一致、
   m=19 cap=7: μ=7・8件・249,745,929 nodes）は本項と実験 README に保持される。
-  再実装・再較正は次課題。
+  **2026-12-09 update（較正復元）**: K1654 公表 enum_mu3m.js（不改変）を cap=8 で
+  再実行する形で enum8 相当の較正機能を復元した
+  （research/experiments/three-row-mu-band-reenum-20261209/）。
+  m=18 cap=7 較正ランは公表値と nodes 155,940,459 まで完全一致、
+  m=11..13 の8石 64200/68896/54344・m=19 の 7石8・8石578 が公表値と一致、
+  m=19 witness 8件は独立検証器で全件 PASS。m=20..23 の cap=8 再較正は次課題。
 - μ(3,m) 表そのものは K1654 が既に完答済みであり、本項はその構造的説明
   （7→8ジャンプ = 標準族の m≥22 絶滅、8→9ジャンプ = 全族の m=24 手前絶滅）
   と独立検証を供給する。

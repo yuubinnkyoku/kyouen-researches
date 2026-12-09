@@ -71,6 +71,9 @@ artifacts:
 - path: research/experiments/three-row-q4-m19-m23-20261204/output/witness_samples_m1_m18.json
   role: data
   note: "m=1..18 の witness サンプル（サイズ別先頭10件）"
+- path: research/experiments/three-row-mu-band-reenum-20261209/README.md
+  role: verifier
+  note: "2026-12-09 cap=8 再列挙: 公表 enum_mu3m.js 不改変で m=19 {7:8, 8:578} を再現、m=11..13 の8石 64200/68896/54344 と一致、m=18 cap=7 較正ランは nodes 155,940,459 まで完全一致"
 status: computed
 ---
 
@@ -138,7 +141,10 @@ status: computed
   (ii) 全 2,624 witness が独立検証器（全 C(s,q) 共円共線 + 全空セル×C(s,q−1)）で
   安全・極大・サイズ 0 不一致、(iii) K1183 の第三独立系（q=4 m=4..8）と
   欠損+満容量分解で厳密一致、(iv) q=6 m=9 が K0070・q=5 m=11 の 11 石極大
-  64 件が K0071 の下界根拠と整合（正の対照）、(v) 決定論的再現。
+  64 件が K0071 の下界根拠と整合（正の対照）、(v) 決定論的再現、
+  (vi) cap=8 再列挙（2026-12-09・three-row-mu-band-reenum-20261209）:
+  m=19 の 7石8・8石578 が公表スクリプト不改変の再実行（714,370,665節点）で
+  再現され、最小 witness 8件が独立検証器で全件 PASS。
 
 ## 範囲と限界
 
