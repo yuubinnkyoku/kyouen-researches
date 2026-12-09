@@ -1,0 +1,25 @@
+PASS S1-two-start-lines gen-1 03:18:49 pid1316 / gen-2 04:18:14 pid5302, same engine pins, deadline 05:41Z both
+PASS S2-log-sequence 9 events: gen-1 gate complete then mid-A death; gen-2 third-only resume, no partial state
+PASS S3-gen2-skip-guard gen-2 START lines show no gate re-run lines in log (gate skipped via r2802.done resume guard; k18cal not re-run - OK recorded once)
+PASS S4-k18cal-gate-2pass node-exact pair @2,794,769 (walls 11/12)
+PASS S5-k18cal-third k18 third pinned LOSS(2) @3,206,199 tt=66,792 (fleet k18 identity, 3rd battery confirmed)
+PASS S6-gate-4pass-node-exact 4/4 WIN(1) @48,747,560 @100M walls=256/247/249/248
+PASS S7-gate-replay-done-markers all 4 passes complete (no torn pass)
+PASS S8-gate-decisive 48,747,560 < 100,000,000: decisive, not runlimit
+PASS S9-gate-done-marker r2802.done exact
+PASS S10-third-pair-node-identical A/B identical except wall_s (363.08 vs 365.81)
+PASS S11-third-decisive 58,565,986 < 100M cap: decisive
+PASS S12-third-done-marker r2802.third.done exact
+PASS S13-two-impl-agreement gate WIN(1) == third WIN(1): two-impl agreement, decisive both sides
+PASS S14-input-pins r2802.input d70442c3... k18.input 40a6aa78... (recomputed)
+PASS S15-binary-pins-recomputed host_bin 36542394eb... third_impl 08ea958ff... recomputed from mount bytes
+PASS S16-input-byte-identical-lane battery copy == 15601 lane copy
+PASS S17-worklist-row key:hi:legal:class = 1154047404513689603:64:96:15601
+PASS S18-worklist-fleet-pin worklist 202992f5... fleet pin
+PASS S19-lane-full-indet-history gate INDET @30M cap + third runlimit @30,000,001: full-INDET @30M, escalation justified
+PASS S20-script-params ROW/LO/HI/LEGAL/CAP/BAT all match worklist row and mount
+PASS S21-prereg-before-launch prereg ebe388c3 (2026-12-09T03:18:45Z) < launch 03:18:49 (log) - 4s margin, BEFORE launch per convention
+PASS S22-kit-publish-after-completion ALL_COMPLETE 04:30:31 < kit publish 2868abed (2026-12-09T04:32:23Z)
+PASS S23-kit-manifest-self-consistent owner 2-run byte-identical (same sha in MANIFEST)
+PASS S24-reparse-vs-kit-claims all kit-README numeric claims re-derived identically from primary raws
+SUMMARY ok=24 bad=0
