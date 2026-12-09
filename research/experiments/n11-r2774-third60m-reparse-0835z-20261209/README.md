@@ -84,3 +84,14 @@ adoption-pending scratch; nodes/wall_s are df-pn bookkeeping, not
 win/loss distance. check.py / build.py not run (no repo checkout;
 customary disclosure). User's computer unreachable (scheduled task
 run).
+
+## Erratum (2026-12-09 08:55Z, this session)
+
+This README's intro sentence "completing the 14171 lane's two-impl
+closure set at 56/56" repeated the r2774 kit's premature accounting:
+at the r2774 kit's publication (08:04Z) r2746's external 60M battery
+closure was still unpublished, so class 14171 stood at 55/56 published
+closures (52 in-lane + 3 external). The r2746 CLOSED kit (`61be95ec`,
+08:33Z) completes the set: 52 in-lane + 4 external = 56. r2774's own
+facts verified by this kit are unaffected. See
+`research/experiments/n11-r2746-third60m-reparse-0855z-20261209/`.

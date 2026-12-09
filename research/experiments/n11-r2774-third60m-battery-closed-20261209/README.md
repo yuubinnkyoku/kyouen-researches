@@ -84,3 +84,20 @@ adoption-pending scratch; WIN/LOSS adjudication chain-owner only;
 nodes/wall_s are df-pn bookkeeping, not win/loss distance. check.py /
 build.py not run (no repo checkout; customary disclosure). User's
 computer unreachable (scheduled task run).
+
+## Erratum (2026-12-09 08:55Z, third-party re-parse session)
+
+The claims "After this battery the 14171 lane's third-INDET set is
+empty" and "all 56 rows of class 14171 now have two-impl closures
+from primary raws (53 in-lane + 3 via external batteries)" were
+premature at this kit's publication time (08:04Z): r2746's in-lane
+third was INDET @30M (`r2746.third.done` = `0 30000001 30000000
+indef`, lane mount) and its external 60M battery closure (run
+2026-12-08 22:40:50-22:44:04Z under prereg `49ce0d8a`) was
+unpublished until commit `61be95ec` (08:33:52Z). Correct accounting:
+**52 in-lane + 4 external (r2746, r2770, r2773, r2774) = 56**, as
+published by the r2746 kit itself. No verdict is affected; the 56/56
+two-impl closure of class 14171 stands after `61be95ec`. Recorded by
+the second-session re-parse
+(`research/experiments/n11-r2746-third60m-reparse-0855z-20261209/`,
+M1-M10 11/11 PASS with mount-provenance checks).
