@@ -1,0 +1,27 @@
+Second-host sha256 pin verification (Vibe session, 2026-12-09 ~19:37Z)
+pins from the 1810Z kit MANIFEST-sha256 (external inputs + scripts +
+published outputs/logs), all fetched or staged then hashed locally
+PASS input/raw-done-snapshot.txt.part1of5 5af294aee9afb3d28e67929ba2f69536e379c134951a8c681240dd81674b7fed
+PASS input/raw-done-snapshot.txt.part2of5 88d264198449c17d38f8e8dd28124b8456de0bd76c5ef76e81a52d7531b967b2
+PASS input/raw-done-snapshot.txt.part3of5 a5e19aab604ec70f8f5c7e1e0dfb85b3379f9b6a5d2b93c1d9072d426000ee83
+PASS input/raw-done-snapshot.txt.part4of5 1872ababeebe4c22f8f6252f61c130ee5ab8529ce3552fa15aa30af8d93fec1a
+PASS input/raw-done-snapshot.txt.part5of5 335a42602f13fecb2d274f693a44a3e1606c887dfea483a29fc4a97224c0d6d1
+PASS input/ledger-measured-rows.csv.part1of2 d0d611de2b1730e43bfa42ba48d115921d0af3bd18172faace6e33f1cc4bc596
+PASS input/ledger-measured-rows.csv.part2of2 26ea737bdef5ab671c5d39c5ef56dcc9e25c724ce8e25a2f0596ce3ca7521add
+PASS input/baseline-class-planner.csv 6c7af2a863ab011987516992612e9442d36c351117a844e9ffbf85f5ab4106c0
+PASS scripts/queue_drain_expectations.py 2d1d43884a59bf0233f1e122027f266234cdcc7a1511872be7152c6eed05def9
+PASS scripts/partner_recheck.py 50d0e90974135401743b9cbe64332bda953be35cf33e143136e58a0ec888fa49
+PASS scripts/indet_third_precedent.py 664caed6ab21e90083f9de647cffb177df58624f985f31902b07d529f0e5f503
+PASS scripts/drain_check.py 5fe0b1c3f3cd02df911cc7cb84c572e9018c7a240e559de721da4a3abf3452e7
+PASS published/queue-drain-expectations.csv b2ef2ef8cda16ff2769d198f200618d7bf4e41eada020372cc4625c0b93f0179
+PASS published/partner-recheck.txt e57a9c6fb41801e0254fdb384910d98a53fd2e02dd5e6b93e8fc2fb7653cb509
+PASS published/indet-third-precedent.txt 9034647f38ca1b9b3e043ad48b769a6cf243efce4ba44c15946767e2b7831832
+PASS published/expectations-run1.log f592d43a7d18b53ba97b707c44d45f212694878354cea81d181b86626c861a63
+PASS published/expectations-run2.log f592d43a7d18b53ba97b707c44d45f212694878354cea81d181b86626c861a63
+PASS published/drain-check-baseline.log af104d67732a27383a5f682cabbf5a4425f4e8e47a197a62cff56ddf43fa4eaa
+SUMMARY SHV_PINS_OK=18 BAD=0 / 18
+notes: the planner CSV is CRLF in the repo (36,521 B); it was staged in
+CRLF-restored form (see the 1935z census-delta re-execution kit for the
+fetch-time CRLF lesson). output/r2182-remeasure-prediction.txt (pin
+1d2bc60f) is a hand-authored document, not script-generated, and is
+therefore outside this re-execution (cross-read only).

@@ -1,0 +1,21 @@
+OK  S0.baseline union arithmetic (2202+674=2876)
+OK  S0.baseline secured classes 51/51
+OK  S.1016 key arithmetic (new_raw 39 >= new_keys 39)
+OK  S.1016 row-secured == key-secured (52)
+OK  S.9001 key arithmetic (new_raw 59 >= new_keys 55)
+OK  S.9001 row-secured == key-secured (53)
+OK  S.11426 key arithmetic (new_raw 59 >= new_keys 55)
+OK  S.11426 row-secured == key-secured (54)
+OK  S.11779 key arithmetic (new_raw 59 >= new_keys 55)
+OK  S.11779 row-secured == key-secured (55)
+OK  S9.final_raw_gate=2418 (expect 2418)
+OK  S9.final_raw_third=2285 (expect 2285)
+OK  S9.final_ledger_only=674 (expect 674)
+OK  S9.final_measured_rows=3092 (expect 3092)
+OK  S9.final_measured_keys=2885 (expect 2885)
+OK  S9.final_row_secured=55 (expect 55)
+OK  S9.final_key_secured=55 (expect 55)
+OK  S9.final_closed_groups=64 (expect 64 = 49+4+5+6)
+OK  S9.closed_decomposition 49+4+5+6=64
+== wrote /home/user/work/qde/output/queue-drain-expectations.csv
+== TOTAL OK=19 BAD=0

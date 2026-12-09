@@ -1,0 +1,19 @@
+OK  I0.snapshot_parts=5 (expect 5)
+OK  I1.any_indet_third_rows=56 (expect 56)
+OK  I1b every INDET third marker byte-identical to the canonical form
+OK  I2.final_indet_third_rows=37 (expect 37)
+OK  I3.superseded_indet_thirds=19 (expect 19; INDET third is not necessarily terminal)
+OK  I0.planner_classes=789 (expect 789)
+OK  I4.every INDET-third row maps to a planner class
+OK  I5.ANY set: 56 rows in 20 classes, all row-secured AND key-secured (expect 20 classes, all secured)
+OK  I6.FINAL set: 37 rows in 15 classes, all row-secured AND key-secured (expect 15 classes, all secured)
+OK  I7.FINAL profile {'gate_decisive': 32, 'gate_indet': 5} (expect 32 decisive-gate [r2182 profile] + 5 full-INDET)
+OK  I8.indet_gate_rows any=24 final=16 (expect 24 / 16)
+
+Conclusion: a third-INDET row does NOT block its class from
+completing row-secured and key-secured. 32 rows share r2182's
+exact FINAL profile (decisive gate + INDET third), and all 20
+(any) / 15 (final) classes carrying INDET-third rows are fully
+secured in the planner. 19 INDET thirds were later superseded by
+decisive re-measurements (escalation/battery path).
+== TOTAL OK=11 BAD=0
