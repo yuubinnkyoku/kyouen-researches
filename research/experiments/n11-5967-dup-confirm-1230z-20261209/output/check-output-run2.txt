@@ -1,0 +1,28 @@
+OK   pin-file-contains-r5967-gate 
+OK   pin-file-contains-r5967-third 
+OK   pin-file-claims-5910 
+OK   C1.gate-pp1-key 
+OK   C1.gate-pp2-key 
+OK   C1.gate-pp3-key 
+OK   C1.gate-pp4-key 
+OK   C1.gate-4of4-node-exact [104,0,15000000,2,14766033]
+OK   C1.gate-done-byte-exact-vs-prediction '2 14766033 15000000'
+OK   C2.thirdA-15M-runlimit 
+OK   C2.third-pair-node-identical 
+OK   C2.third-verdict result=2 nodes=17614366
+OK   C2.third-decisive 
+OK   C2.third-status 
+OK   C2.third-done-byte-exact-vs-prediction '2 17614366 30000000 pair-identical'
+OK   C3.two-impl-agreement gate=LOSS(2) third=LOSS(2)
+OK   S.r5966-gate-pp1-key 
+OK   S.r5966-gate-pp2-key 
+OK   S.r5966-gate-pp3-key 
+OK   S.r5966-gate-pp4-key 
+OK   S.r5966-gate-4of4-node-exact [97,0,30000000,2,27783895]
+OK   S.r5966-gate-done '2 27783895 30000000'
+OK   S.r5966-third-runlimit-15M-30M 
+OK   S.r5966-third-done-indef '0 30000001 30000000 indef'
+CHECK_R5967_OK=24 BAD=0
+r5967==r5910 dup reproduction CONFIRMED byte-exact (gate+third) per pinned predictions
+supplementary: r5966 gate LOSS(2) @27,783,895 @30M 4/4 node-exact, third indef @30M (two-impl-open)
+11x11 empty board: UNKNOWN; verdicts NOT consumed; WIN/LOSS adjudication is chain-owner only
