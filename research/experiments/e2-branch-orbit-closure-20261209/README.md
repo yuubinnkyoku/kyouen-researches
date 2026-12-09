@@ -12,7 +12,7 @@ K1945でspan-111分岐neg(52,29)の軌道構造とT6/T7補題を確立した。�
 - `scripts/sweep_branches.js` — 完全性掃引。X=aw, D=ab, N=ac に変換すると全軌道（符号・rフリップを除く）は √|N|≤|α|<√|N|·ε の窓に代表元を持つ（|α|·|conj α|=|N|より）。|w|<√|ac|·ε/a は窓のスーパーセットで完全性を保つ。剰余類float前置+BigInt確認で窓内全解を列挙し軌道分類・再構成状態（UNIFORM/mixed）を判定。6分岐は完全決定、13分岐は基本単元が巨大（ε~10⁶⁰〜10²⁰⁵・候補数>6×10⁸）のため正直に未決定と記録。実行: `node scripts/sweep_branches.js`
 - `scripts/brute_q24m.js` — 副産物: Q(2,4,m) m=2,3,4 の全平面全組合せによる独立計算（K1943公表値 80/294/808 と一致確認）
 - `output/branch_orbits.log` — 19分岐の軌道・点・検証全出力（TOTAL_BAD=0、2回実行byte-identical）
-- `output/sweep_branches.log` — 掃引結果（6分岐完全決定・13分岐INFEASIBLE記録、2回実行byte-identical）
+- `output/sweep_branches.log` — 掃引結果（6分岐完全決定・13分岐INFEASIBLE記録。2回実行でデータ行（候補数・解・軌道・再構成状態）は完全一致、wall-clockタイミング行のみ実行ごとに変化）
 - `output/brute_q24m.log` — Q(2,4,m)独立確認
 
 ## 主結果

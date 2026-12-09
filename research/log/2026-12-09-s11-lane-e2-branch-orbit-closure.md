@@ -20,7 +20,7 @@ K1945出版（3e71c44c）の直後セッション。K1945の未解決①（T8の
 - BigInt sortコンパレータは減算不可（TypeError）: `a < b ? -1 : a > b ? 1 : 0`。
 - 掃引の完全性: |w|<√|ac|·ε/a は窓のスーパーセット（窓は√|N|/a=√|ac|/a ≤ |w| < √|N|ε/a）。floatで剰余類ごとに範囲計算し、各候補はBigIntで再確認する2段構えで9.6×10⁷候補を46秒で処理。
 - τは既約分数で持つ（num/den分離）。den(τ)の可除性判定がL4の核心。
-- branch_orbits.js・sweep_branches.jsとも2回実行byte-identical確認済み（スクリプト自身がoutput/*.logを書く）。
+- branch_orbits.jsは2回実行byte-identical確認済み（スクリプト自身がoutput/branch_orbits.logを書く・タイミング行なし）。sweep_branches.jsはデータ行（候補数・解・軌道・再構成状態）が2回実行で完全一致だが、wall-clockタイミング行（"in 46.78s" vs "in 47.32s" 等）は実行ごとに変化するためファイル全体はbyte-identicalでない（エラッタム: 初版READMEの「2回実行byte-identical」表現を修正済み・判定・軌道数への影響なし）。
 
 ## 次回への引き継ぎ（情報価値順）
 
