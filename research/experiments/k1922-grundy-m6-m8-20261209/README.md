@@ -1,58 +1,85 @@
-# k1922-grundy-m6-m8-20261209 — 3D曲線q=4小箱のGrundy・極大・guardセンサス（m=6..8・新3箱）
+# K1922 Addendum 2+3 実験キット: 3D小箱のGrundy・極大・guardセンサス拡張（m=6..8・(2,3,5)・(3,3,3)・(2,4,4)）
 
-K1922（3D小箱センサス）Addendum 2 の一次資料。2026-12-09 s11高速レーン。
+対応item: `research/knowledge/items/K1922-3d-small-box-census-gempty-rho3.md` Addendum 2・3
+対応log: `research/log/2026-12-09-s11-lane-grundy-m6-m8.md`
 
 ## 内容
 
-- (2,2,6)・(2,2,7)・(2,3,4)の全Grundy値（g(∅)・g_hist・max_g）。
-  g(∅)=1,0,1（(2,3,4)は294組族）。g(∅)列 m=2..7 = 0,0,0,0,0,1,0（非単調）。
-- (2,2,8)の極大・guardセンサス（s=8・容量12=K_circ飽和値・6,454,832ブロック点二分法PASS）。
-- (2,2,7) guardセンサス（1,569,400ブロック点二分法PASS）。
-- 新3箱 (3,3,3)・(2,3,5)・(2,4,4) の極大・guardセンサス（Fraction厳密468/551/808組族）。
-  (3,3,3)のGrundy値 g(∅)=1。(2,4,4)でρ=4初出現。(2,3,5)でb_max=8。
-- (2,3,4)公表値（292組族）のerratum: 正しく294組族（浮動小数点円心計算の
-  引数順依存による見落とし2組）。全箱の浮動小数点慣例 vs Fraction厳密の
-  比較が check_quads_exact.log。
+- **Grundy**: (2,2,6)・(2,2,7)・(2,3,4)294組族のg(∅)=1,0,1確定
+  （dimbox.js 2^nマスクDP・dimgrundy_big.js ハッシュDP・verify_grundy*.py V1-V6
+  の3独立実装一致）。g(∅)列 m=2..7 = 0,0,0,0,0,1,0（非単調・発見1予想のm=6反証）。
+  **さらに(2,2,8)=0・(3,3,3)=1・(2,3,5)=0・(2,4,4)=0（Addendum 3・
+  dimgrundy_big.js+verify_grundy_array.py/dimbox.jsの2実装一致・
+  max gは8まで・単独局面のgは測定7箱すべてで一様）**。
+- **極大・guardセンサス**: (2,2,8)・(2,3,5)・(3,3,3)・(2,4,4)
+  （dimdfs.js・quadsはFraction厳密族・決定論性再実行一致）。
+  容量 12/12/10/12 = K_circ（K1743/K1744）と4箱すべて一致。
+  s値 8/8/7/7。**(2,4,4)でτ=4ブロック点が初出現**（32点・dichotomy PASS・
+  verify_tau_witness.pyで独立確定）。
+- **(2,3,4)禁止組erratum**: 292→294組（check_quads_exact.pyの全系測定で
+  (2,2,m)族以外は浮動小数点述語が過少計数であることを確定）。
 
-## 実装（3独立系）
+## ファイル
 
-- `dimbox.js` — 2^nマスクDP（n≤24）。(2,2,5)公表値と全面一致較正済み。
-  box_2_2_*.json / box_2_3_4*.json（Grundy・guard・パリティ公式・拡大一意性）。
-- `dimdfs.js` — canonical DFS極大・guardセンサス（任意n≤32・int32正規化済み）。
-  (2,2,6)/(2,2,7)で公表Python DFS値と完全一致較正。dfs_2_2_8.json・box_3_3_3_exact.json等。
-- `dimgrundy_big.js` — DFS+開番地ハッシュmex DP（大きい箱のGrundy）。
-  (2,2,7)でdimbox.jsと完全一致較正。gbig_*.json。
-- `dim_maximal_dfs.py`（公表Python実装・浮動小数点述語）と
-  `dim_maximal_dfs_exact.py`（Fraction厳密述語版）。
-- `gen_quads.py` / `gen_quads_exact.py` — 禁止4点組のマスクJSON生成（浮動小数点/Fraction）。
-- `dumpsafe.js`（2^n版）・`dumpsafe_dfs.js`（DFS版） — 安全マスク族のUint32バイナリダンプ。
-- `verify_grundy.py` / `verify_grundy_exact.py` — 安全族ダンプへの独立検証V1-V6
-  （節点数・直接安全・下方閉性・極大ヒスト・独立mex DP・win/loss帰納）。
-- `verify_witness.py` / `verify_witness_exact.py` — 証人直接検証（安全+極大+ρ条件）。
-- `check_quads_exact.py` — 浮動小数点慣例 vs Fraction厳密の全C(n,4)組比較。
+- `scripts/`: 生成・探索・検証の全コード。
+  - gen_quads.py（float慣例）/ gen_quads_exact.py（Fraction厳密）
+  - dimbox.js（2^nマスクDP Grundy）/ dimgrundy_big.js（ハッシュDP・n≤32）
+  - dimdfs.js（canonical DFS極大+guard・n≤32・n>32でthrow）
+  - dumpsafe.js（2^n配列binダンプ・n≤28・g1も計算）
+  - dumpsafe_dfs.js / dumpsafe_big.js（DFS binダンプ・n≤32・
+    後者がAddendum 3の(2,2,8)/(2,3,5)/(2,4,4)検証に使用）
+  - dim_maximal_dfs.py（Python DFS・float慣例）/ dim_maximal_dfs_exact.py（厳密）
+  - v1/v2（dim_grundy_census*.py）はk1918実験dir参照
+  - verify_grundy.py / verify_grundy_exact.py（V1-V6独立検証・dict/set版）
+  - verify_grundy_array.py（bisect版V1-V6・6M級でもOOMしない・Addendum 3）
+  - verify_witness.py / verify_witness_exact.py（証人安全+極大の直接検証）
+  - verify_tau_witness.py（guard証人のb・G・τ厳密独立計算）
+  - check_quads_exact.py（float vs Fraction全組比較）
+- `output/`:
+  - quads_*.json / quads_exact_*.json（禁止4点組・maskリストつき）
+  - box_2_2_5/2_2_6/2_2_7/2_3_4/2_3_4_exact.json（dimbox.js Grundy出力）・
+    box_3_3_3.json（dimbox.js全マスクDP・(3,3,3) Grundy+guard・Addendum 3）
+  - box_2_3_5_exact.json / box_2_4_4_exact.json / box_3_3_3_exact.json・
+    dfs_2_2_8.json（dimdfs.js出力・guardセンサスつき）
+  - maximal_2_2_8.json / maximal_2_3_5_exact.json / maximal_2_4_4_exact.json /
+    maximal_3_3_3_exact.json（dim_maximal_dfs.py float族・Addendum 2時点の
+    独立DFS一次資料）・maximal_2_3_4_exact.json（294組族Python DFS）
+  - pydfs_exact_2_2_8/2_3_5/2_4_4/3_3_3.json（dim_maximal_dfs_exact.py・
+    Fraction厳密独立DFS・4箱すべてdimdfs.jsと完全一致・Addendum 3）
+  - g1_*.json（単独局面g）・gbig_2_2_7.json（ハッシュDP較正）・
+    gbig_2_2_8/2_3_5/2_4_4.json（Addendum 3のGrundy・g_single全点列挙）・
+    gbig_3_3_3.json
+  - 検証ログ（verify_*.log・*_fresh.log・determinism_check.log・
+    check_quads_exact.log）
+- K1922本文の5箱資料（dim_census5.json・dim_pairing_guard.json・
+  guard_226_234.json・maximal_2_2_6/2_2_7/2_3_4.json）はk1918実験dir。
+- `.bin`（安全族バイナリ）は容量省略のため除外。dumpsafe*.jsで再生成可能。
 
-## 検証結果（要約）
+## 検証の考え方
 
-- verify_226/234/234exact/333exact.log: V1-V6 ALL PASS
-  （226・234exact・333exactはフル、227はV2のみ5万サンプル）。
-- verify_witness_228.log・verify_witness_newboxes.log: 全証人PASS
-  （新3箱は54検査・ρ=4証人のmin-τ≥4含む）。
-- (2,2,8)のPython独立DFS（dim_maximal_dfs.py 2 2 8）との極大ヒストグラム一致は
-  maximal_2_2_8.json（292/294問題なし: (2,2,8)は浮動小数点==Fraction厳密）。
-- K1743実験JSON（cap_*.json）の禁止組数 294/468/551/808 は本dirの
-  Fraction厳密族と完全一致（K1743は最初から厳密族で計算済み）。
+- 幾何述語はすべてFraction厳密（有理数演算のみ・引数順非依存）。
+  測定7箱ではfloat慣例は(2,2,6)/(2,2,7)/(2,2,8)のみ厳密族と一致
+  （他4箱は過少・check_quads_exact.log）。
+- 探索は全安全集合をちょうど1回訪問するcanonical DFS（dfs_nodes=|安全族|）。
+- 極大ヒストグラムはJS/Python 2実装で一致（(2,2,8)/(2,3,5)/(3,3,3)/(2,4,4)
+  の4箱がpydfs_exact_*.jsonで厳密一致・(2,3,4)はmaximal_2_3_4_exact.json）。
+- Grundyは3実装一致+V1-V6独立検証（別環境再実行ALL PASS・
+  Addendum 3の3箱はbisect版V1-V6で2実装一致）。
+- guard証人（τ=3・τ=4含む）は安全・極大・τ値までFraction厳密で直接検証。
+- 決定論性: dimdfs.js再実行で数値完全一致（相違はruntime_sのみ）。
 
-## 再現
+## 再実行
 
+```sh
+python3 scripts/gen_quads_exact.py 2 4 4
+node scripts/dimdfs.js output/quads_exact_2_4_4.json        # 極大+guard
+node scripts/dimgrundy_big.js output/quads_2_2_8.json        # Grundy
+python3 scripts/dim_maximal_dfs_exact.py 2 4 4               # Python独立
+python3 scripts/verify_witness_exact.py 2 4 4 output/box_2_4_4_exact.json
+python3 scripts/verify_tau_witness.py 2 4 4 output/box_2_4_4_exact.json rho4 size12
 ```
-python3 scripts/gen_quads_exact.py 2 3 4        # 294組族
-node scripts/dimbox.js output/quads_exact_2_3_4.json > box.json
-node scripts/dimdfs.js output/quads_exact_3_3_3.json > box333.json
-node scripts/dimgrundy_big.js output/quads_exact_3_3_3.json > gbig333.json
-node scripts/dumpsafe_dfs.js output/quads_exact_3_3_3.json safe.bin
-python3 scripts/verify_grundy_exact.py 3 3 3 safe.bin gbig333.json maximal333.json <safe数> --full
-```
 
-エピステミック状態: 全数値は有限完全列挙の確定値。(2,2,8)のGrundy値は
-gbig_2_2_8.json（計算完了時に同梱）。check.py/build.py未実行
-（repo checkoutなし・慣例開示）。
+## エピステミック状態
+
+有限完全列挙の確定値。全称主張なし。check.py/build.py未実行
+（repo checkoutなし・慣例開示）。パソコン到達不可（scheduled task実行）。
