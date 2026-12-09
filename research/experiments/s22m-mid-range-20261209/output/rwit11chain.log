@@ -1,0 +1,93 @@
+=== RWIT11 m=19 start 06:25:51Z ===
+RWIT-START m=19 sigma=11 budget=900s cfgs=4
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=4 (0.0s)
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=3 (0.0s)
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=2 (0.0s)
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=1 (0.0s)
+RWIT-PROG restart=7 cfg=3,3,2,3 bestDef=0 (0.2s)
+RWIT m=19 sigma=11 cfg=3,3,2,3 geom=VERIFIED witness=[[6,7,8],[4,7,12],[1,11],[2,4,16]] restarts=7 (0.3s)
+=== RWIT11 m=19 rc=0 06:25:51Z ===
+=== RWIT11 m=20 start 06:25:51Z ===
+RWIT-START m=20 sigma=11 budget=900s cfgs=4
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=6 (0.0s)
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=5 (0.0s)
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=2 (0.0s)
+RWIT-PROG restart=10 cfg=3,2,3,3 bestDef=1 (0.1s)
+RWIT-PROG restart=19 cfg=3,3,2,3 bestDef=0 (0.1s)
+RWIT m=20 sigma=11 cfg=3,3,2,3 geom=VERIFIED witness=[[0,1,13],[1,16,19],[3,5],[2,7,19]] restarts=19 (0.2s)
+=== RWIT11 m=20 rc=0 06:25:52Z ===
+=== RWIT11 m=21 start 06:25:52Z ===
+RWIT-START m=21 sigma=11 budget=900s cfgs=4
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=8 (0.0s)
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=3 (0.0s)
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=2 (0.0s)
+RWIT-PROG restart=32 cfg=3,3,3,2 bestDef=1 (0.7s)
+RWIT-PROG restart=32 cfg=3,3,3,2 bestDef=0 (0.7s)
+RWIT m=21 sigma=11 cfg=3,3,3,2 geom=VERIFIED witness=[[3,8,12],[1,8,18],[3,13,20],[4,9]] restarts=32 (0.7s)
+=== RWIT11 m=21 rc=0 06:25:53Z ===
+=== RWIT11 m=22 start 06:25:53Z ===
+RWIT-START m=22 sigma=11 budget=900s cfgs=4
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=5 (0.0s)
+RWIT-PROG restart=4 cfg=3,3,3,2 bestDef=4 (0.1s)
+RWIT-PROG restart=5 cfg=2,3,3,3 bestDef=3 (0.1s)
+RWIT-PROG restart=6 cfg=3,2,3,3 bestDef=2 (0.1s)
+RWIT-PROG restart=18 cfg=3,2,3,3 bestDef=1 (0.3s)
+RWIT-PROG restart=344 cfg=3,3,3,2 bestDef=0 (2.1s)
+RWIT m=22 sigma=11 cfg=3,3,3,2 geom=VERIFIED witness=[[5,6,14],[3,6,12],[1,5,16],[0,7]] restarts=344 (2.2s)
+=== RWIT11 m=22 rc=0 06:25:56Z ===
+=== RWIT11 m=23 start 06:25:56Z ===
+RWIT-START m=23 sigma=11 budget=900s cfgs=4
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=13 (0.0s)
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=11 (0.0s)
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=10 (0.0s)
+RWIT-PROG restart=2 cfg=3,2,3,3 bestDef=7 (0.1s)
+RWIT-PROG restart=3 cfg=3,3,2,3 bestDef=6 (0.1s)
+RWIT-PROG restart=3 cfg=3,3,2,3 bestDef=5 (0.1s)
+RWIT-PROG restart=4 cfg=3,3,3,2 bestDef=4 (0.2s)
+RWIT-PROG restart=7 cfg=3,3,2,3 bestDef=3 (0.2s)
+RWIT-PROG restart=27 cfg=3,3,2,3 bestDef=2 (0.6s)
+RWIT-PROG restart=259 cfg=3,3,2,3 bestDef=1 (3.1s)
+RWIT-PROG restart=2540 cfg=3,3,3,2 bestDef=0 (20.8s)
+RWIT m=23 sigma=11 cfg=3,3,3,2 geom=VERIFIED witness=[[1,9,18],[1,6,11],[9,13,16],[7,8]] restarts=2540 (20.8s)
+=== RWIT11 m=23 rc=0 06:26:17Z ===
+=== RWIT11 m=24 start 06:26:17Z ===
+RWIT-START m=24 sigma=11 budget=900s cfgs=4
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=12 (0.0s)
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=10 (0.0s)
+RWIT-PROG restart=2 cfg=3,2,3,3 bestDef=9 (0.1s)
+RWIT-PROG restart=2 cfg=3,2,3,3 bestDef=7 (0.1s)
+RWIT-PROG restart=3 cfg=3,3,2,3 bestDef=6 (0.1s)
+RWIT-PROG restart=5 cfg=2,3,3,3 bestDef=4 (0.2s)
+RWIT-PROG restart=5 cfg=2,3,3,3 bestDef=3 (0.2s)
+RWIT-PROG restart=48 cfg=3,3,3,2 bestDef=2 (0.7s)
+RWIT-PROG restart=613 cfg=2,3,3,3 bestDef=1 (4.9s)
+RWIT-PROG restart=10321 cfg=2,3,3,3 bestDef=0 (62.9s)
+RWIT m=24 sigma=11 cfg=2,3,3,3 geom=VERIFIED witness=[[19,21],[5,16,17],[11,18,23],[8,11,17]] restarts=10321 (62.9s)
+=== RWIT11 m=24 rc=0 06:27:20Z ===
+=== RWIT11 m=25 start 06:27:20Z ===
+RWIT-START m=25 sigma=11 budget=900s cfgs=4
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=9 (0.1s)
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=7 (0.1s)
+RWIT-PROG restart=4 cfg=3,3,3,2 bestDef=5 (0.1s)
+RWIT-PROG restart=4 cfg=3,3,3,2 bestDef=4 (0.2s)
+RWIT-PROG restart=5 cfg=2,3,3,3 bestDef=3 (0.2s)
+RWIT-PROG restart=183 cfg=3,3,2,3 bestDef=2 (2.6s)
+RWIT-PROG restart=624 cfg=3,3,3,2 bestDef=1 (6.6s)
+RWIT-PROG restart=43128 cfg=3,3,3,2 bestDef=0 (383.9s)
+RWIT m=25 sigma=11 cfg=3,3,3,2 geom=VERIFIED witness=[[13,15,20],[5,10,15],[0,13,18],[11,12]] restarts=43128 (383.9s)
+=== RWIT11 m=25 rc=0 06:33:44Z ===
+=== RWIT11 m=26 start 06:33:44Z ===
+RWIT-START m=26 sigma=11 budget=900s cfgs=4
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=10 (0.0s)
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=9 (0.0s)
+RWIT-PROG restart=1 cfg=2,3,3,3 bestDef=8 (0.0s)
+RWIT-PROG restart=3 cfg=3,3,2,3 bestDef=7 (0.1s)
+RWIT-PROG restart=5 cfg=2,3,3,3 bestDef=6 (0.1s)
+RWIT-PROG restart=11 cfg=3,3,2,3 bestDef=5 (0.3s)
+RWIT-PROG restart=11 cfg=3,3,2,3 bestDef=4 (0.3s)
+RWIT-PROG restart=80 cfg=3,3,3,2 bestDef=3 (0.7s)
+RWIT-PROG restart=80 cfg=3,3,3,2 bestDef=2 (0.7s)
+RWIT-PROG restart=558 cfg=3,2,3,3 bestDef=1 (3.5s)
+RWIT m=26 sigma=11 NONE budget=900s restarts=122454 bestDef=1
+=== RWIT11 m=26 rc=0 06:48:45Z ===
+RWIT11_CHAIN_DONE
