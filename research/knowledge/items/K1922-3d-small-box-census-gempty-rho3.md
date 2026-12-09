@@ -1,20 +1,20 @@
 ---
 id: K1922
-title: "3D曲線q=4小箱センサスの拡張（(2,2,4)・(2,2,5)・(2,3,3)）: g(∅)=0が5箱連続（空盤は後手勝ち）・Grundy値は5まで成長・guard ρ=3の初出現（二分法はρ=3でも成立）・ρ=2の「容量行のみ」観察の棄却・等長対合ペアリングの全系否定（x/y-flipは全2×k×l箱で矩形共円補題により不成立）・曲線容量はK_circと一致（m≤5）・Addendum 2: g(∅)列は非単調（m=6で反証）・(2,2,8)はs=8・容量12=K_circ飽和値・新3箱で容量一致12箱・ρ=4初出現・(2,3,4)禁止組294組erratum・Addendum 3: g(∅)は12箱確定（m=2..8で0,0,0,0,0,1,0,0）・単独局面Grundy一様性・n>32 JS 32bitガード・Addendum 4: (2,2,9)（36点・初のn>32箱）はs=8・容量12=K_circ飽和（容量一致13箱）・g(∅)=1で2つ目のスパイク・g1一様性予想は(2,3,3)/(2,2,9)で反証（g1は等長軌道上定数・軌道定理）・τ=4が(2,2,m)族で初出現"
+title: "3D曲線q=4小箱センサスの拡張（(2,2,4)・(2,2,5)・(2,3,3)）: g(∅)=0が5箱連続（空盤は後手勝ち）・Grundy値は5まで成長・guard ρ=3の初出現（二分法はρ=3でも成立）・ρ=2の「容量行のみ」観察の棄却・等長対合ペアリングの全系否定（x/y-flipは全2×k×l箱で矩形共円補題により不成立）・曲線容量はK_circと一致（m≤5）・Addendum 2: g(∅)列は非単調（m=6で反証）・(2,2,8)はs=8・容量12=K_circ飽和値・新3箱で容量一致12箱・ρ=4初出現・(2,3,4)禁止組294組erratum・Addendum 3: g(∅)は12箱確定（m=2..8で0,0,0,0,0,1,0,0）・単独局面Grundy一様性・n>32 JS 32bitガード・Addendum 4: (2,2,9)（36点・初のn>32箱）はs=8・容量12=K_circ飽和（容量一致13箱）・g(∅)=1で2つ目のスパイク・g1一様性予想は(2,3,3)/(2,2,9)で反証（g1は等長軌道上定数・軌道定理）・τ=4が(2,2,m)族で初出現・Addendum 5: (2,3,6)/(3,3,4)（36点箱2件）はs=8・容量13=K_circ厳密値（容量一致15箱）・g(∅)=2が(3,3,4)で初出現・max g=9・b_max=9の新記録・s(2,3,m)はm=6で+1成長崩壊・g(∅)の(2,3,m)偶奇交互・τ=4が4箱に"
 kind: proposition
 status: computed
 topics: [higher-dimensional, grundy, maximal-safe, guard, capacity, pairing]
-aliases: [3D small box census extension, g-empty zero pattern, rho=3 first appearance, pairing negative result, curve capacity equals circle capacity, g-empty nonmonotone, rho=4 first appearance, 234-quads erratum 294, cube 333 census, g-empty twelve boxes, single-stone grundy uniformity, js 32bit truncation guard, verify grundy array bisect, 229 first n over 32 box, g1 uniformity refuted, orbit theorem g1, tau4 first in 22m family, capacity agreement thirteen boxes]
+aliases: [3D small box census extension, g-empty zero pattern, rho=3 first appearance, pairing negative result, curve capacity equals circle capacity, g-empty nonmonotone, rho=4 first appearance, 234-quads erratum 294, cube 333 census, g-empty twelve boxes, single-stone grundy uniformity, js 32bit truncation guard, verify grundy array bisect, 229 first n over 32 box, g1 uniformity refuted, orbit theorem g1, tau4 first in 22m family, capacity agreement thirteen boxes, g-empty first value 2, max grundy 9, b-max 9 record, capacity agreement fifteen boxes, s 23m growth collapse at m 6, g-empty alternating 23m, tau4 four boxes, 236 334 census]
 relations:
 - type: depends_on
   target: K1921
   note: Q3・(2,2,3)センサスの拡張。二分法（|G|∈{0,1,3}・τ=1⟺G≠∅）をρ=3点まで検証。v2 DP実装はv1 DFS実装とQ3・(2,2,3)の全数値で一致（第三実装）
 - type: related
   target: K1743
-  note: 容量の交差検証。曲線ゲーム容量（共線+共円禁止）が共円容量K_circと一致（(2,2,m) m=2..8・(2,3,3)/(2,3,4)/(2,3,5)/(3,3,3)/(2,4,4)の13箱・Addendum 2で拡大）
+  note: 容量の交差検証。曲線ゲーム容量（共線+共円禁止）が共円容量K_circと一致（(2,2,m) m=2..8・(2,3,3)/(2,3,4)/(2,3,5)/(3,3,3)/(2,4,4)/(2,2,9)/(2,3,6)/(3,3,4)の15箱・Addendum 5で拡大）
 - type: related
   target: K1744
-  note: K_circ(2,2,m)列 m=2..7 = 5,6,8,9,10,11・閉形式12 (m≥8)。本項の曲線容量はm≤8と(2,3,3)/(2,3,4)/(2,3,5)/(3,3,3)/(2,4,4)で一致（計13箱・Addendum 2）
+  note: K_circ(2,2,m)列 m=2..7 = 5,6,8,9,10,11・閉形式12 (m≥8)。本項の曲線容量はm≤9と(2,3,3)/(2,3,4)/(2,3,5)/(2,3,6)/(3,3,3)/(3,3,4)/(2,4,4)で一致（計15箱・Addendum 5）
 - type: related
   target: K0024
   note: 2D固定幅の安定化定理・パリティ公式。本項の5箱ではいずれも不成立（極大サイズ混在）
@@ -124,6 +124,39 @@ artifacts:
 - path: research/experiments/k1922-box-2-2-9-20261209/output/verification_log.txt
   role: data
   note: 独立検証ログ（12箱較正・証人検証・τ=4・JS-vs-PY一致・軌道定数・決定論性再実行）
+- path: research/experiments/k1922-box-2-2-9-20261209/scripts/verify_tau_general.py
+  role: code
+  note: τ証人の独立検証の一般化版（任意箱・任意τ・guard JSON内の全証人を一括V1-V5検証）。Addendum 5で(2,3,6)τ=2/3/4・(3,3,4)τ=3/4・(2,2,9)τ=4回帰に使用
+- path: research/experiments/k1922-box-2-2-9-20261209/output/census_2_3_6.json
+  role: data
+  note: (2,3,6)極大センサス（36,329,797安全・1,164,948極大・s=8・容量13・全サイズ証人つき）
+- path: research/experiments/k1922-box-2-2-9-20261209/output/grundy_2_3_6.json
+  role: data
+  note: (2,3,6)Grundy完全計算（g(∅)=1・max g=9全箱初・g_hist・g1全36点一様0）
+- path: research/experiments/k1922-box-2-2-9-20261209/output/guard_2_3_6.json
+  role: data
+  note: (2,3,6)guardセンサス（29,356,528ブロック点・二分法PASS・b_max=9新記録・τ=4が3,720点）
+- path: research/experiments/k1922-box-2-2-9-20261209/output/census_3_3_4.json
+  role: data
+  note: (3,3,4)極大センサス（22,835,197安全・1,031,440極大・s=8・容量13・全サイズ証人つき）
+- path: research/experiments/k1922-box-2-2-9-20261209/output/grundy_3_3_4.json
+  role: data
+  note: (3,3,4)Grundy完全計算（g(∅)=2全箱初・max g=8・g_hist・g1非一様{0,1}パターンつき）
+- path: research/experiments/k1922-box-2-2-9-20261209/output/guard_3_3_4.json
+  role: data
+  note: (3,3,4)guardセンサス（26,648,096ブロック点・二分法PASS・b_max=9・τ=4が1,264点）
+- path: research/experiments/k1922-box-2-2-9-20261209/output/downset_3_3_4.log
+  role: data
+  note: (3,3,4)のg1軌道代表4点のdownset DP独立検証（grundy_downset.js・全予測と一致）
+- path: research/experiments/k1922-box-2-2-9-20261209/output/witness_verify_236_334.log
+  role: data
+  note: (2,3,6)/(3,3,4)全サイズ8..13極大証人12件のPython Fraction厳密検証ログ（全VERIFIED・quads 931/1117独立再導出一致）
+- path: research/experiments/k1922-box-2-2-9-20261209/output/tau_verify_236_334.log
+  role: data
+  note: τ証人5件+回帰1件のverify_tau_general.py検証ログ（V1-V5全PASS）
+- path: research/experiments/k1922-box-2-2-9-20261209/output/orbit_check_236_334.log
+  role: data
+  note: g1軌道定数性の全15箱機械検査ログ（新2箱含む・全PASS）
 - path: research/experiments/k1922-box-2-2-9-20261209/MANIFEST-sha256.txt
   role: manifest
   note: 実験dir全ファイルのsha256ピン
@@ -136,6 +169,8 @@ scope: >-
   拡張（Grundyは合計12箱確定・DFS+ハッシュDP+全マスクDP）。
   Addendum 4で(2,2,9)（36点・JS 32bitと2^n全マスクの両限界を超える初の箱）
   に拡張（g(∅)は13箱・容量のK_circ一致は13箱・g1は13箱測定で非一様性を含む）。
+  Addendum 5で36点箱の残り2件（(2,3,6)・(3,3,4)）に拡張（g(∅)は15箱・
+  容量のK_circ一致は15箱・g(∅)=2とmax g=9とb_max=9の初出現・新記録）。
 ---
 
 ## 命題（有限確定値）
@@ -659,5 +694,75 @@ K1925に昇格（等長対合ペアリングはいかなる(2,2,m)でも後手�
 - ペアリング全系否定はK1925として全称定理（証明+機械検証）。
 - s列のm→∞挙動・g(∅)の予測子・ρの非有界性は未解決のまま。
   g(∅)列の非単調性（2スパイク）は有限観察。
+- check.py/build.py未実行（repo checkoutなし・慣例開示）。
+- パソコン到達不可（scheduled task実行）。
+
+## Addendum 5: (2,3,6)・(3,3,4)センサス（36点箱2件）・g(∅)=2の初出現・max g=9・b_max=9・τ=4が4箱に・容量一致15箱・s(2,3,m)のm=6崩壊（2026-12-09）
+
+Addendum 4のn=36スタック（boxlib.js・census.js・grundy.js・guard.js）をそのまま
+再用し、36点箱の残り2件（(2,3,6)・(3,3,4)）を計算した。τ証人検証は
+verify_tau4_py.py（(2,2,9)限定）を一般化したverify_tau_general.py（新規・
+任意箱・任意τ・JSON内全証人を一括検証）に置き換えた（(2,2,9)τ=4での
+回帰検証PASS）。較正: quads 931/1,117はPython Fraction厳密述語で独立再導出
+一致、全サイズ8..13の極大証人12件（2箱×6サイズ）が安全+極大ともVERIFIED、
+census/grundy/guardの再実行は両箱ともruntime以外byte-identical、
+g1軌道定数性は全15箱（新2箱を含む）で機械確認（orbit_check.py）。
+
+### (2,3,6)・(3,3,4) 極大・Grundy・guardセンサス（確定値）
+
+| 盤 | 点 | 禁止組 | 安全集合 | 極大サイズ別 | s | 容量 | g(∅) | max g |
+|---|---:|---:|---:|---|---:|---:|---:|---:|
+| (2,3,6) | 36 | 931 | 36,329,797 | 8:48・9:17,520・10:341,672・11:664,144・12:139,100・13:2,464 | **8** | **13** | **1** | **9** |
+| (3,3,4) | 36 | 1,117 | 22,835,197 | 8:1,200・9:120,720・10:627,544・11:271,504・12:10,456・13:16 | **8** | **13** | **2** | 8 |
+
+- 極大集合総数は(2,3,6)が1,164,948・(3,3,4)が1,031,440。
+- **容量13はK1743のK_circ(2,3,6)=13・K_circ(3,3,4)=13（いずれも厳密値）と
+  一致 → 容量一致は15箱**（Addendum 4の13箱+本2箱）。共線禁止の追加は
+  15箱すべてで一度も容量を下げない。(2,3,m)のK_circは閉形式min(m+7,18)
+  （K1755/K1756）に昇格済みで、曲線容量もm=6で13に一致。
+- **s(2,3,m)列 m=3..6 = 6,7,8,8**: +1成長はm=6で初めて崩壊。
+  (2,2,m)（4,5,6,7,7,7,8,8）も初停滞はm=6 → 2族ともm=6で成長が崩壊
+  （並行観察・有限）。
+- guard: (2,3,6) 29,356,528ブロック点・(3,3,4) 26,648,096点、二分法
+  （|G|∈{0,1,3}・τ=1⟺G≠∅）は全点PASS。
+  - (2,3,6): τ_hist {1:14,077,312, 2:13,827,288, 3:1,448,208, 4:3,720}・
+    G_hist {0:15,279,216, 1:5,583,720, 3:8,493,592}・**b_max=9**（(2,3,5)の
+    8を更新する全箱新記録）。
+  - (3,3,4): τ_hist {1:12,738,680, 2:12,685,760, 3:1,222,392, 4:1,264}・
+    G_hist {0:13,909,416, 1:5,675,064, 3:7,063,616}・b_max=9。
+- **τ=4は2箱とも出現**（(2,4,4)・(2,2,9)に次ぐ3・4箱目）。(2,3,6)は
+  3,720ブロック点（ρ=4の極大3,608集合: サイズ11:48・12:3,136・13:424）で
+  容量行（13）以外のサイズ11・12にも出現。(3,3,4)は1,264点（ρ=4極大
+  1,168集合: 11:192・12:960・13:16）。τ=2/3/4の全証人（(2,3,6)3件・
+  (3,3,4)2件）がverify_tau_general.pyでV1-V5全PASS（S安全・S極大・b再導出・
+  τ全組合せ厳密再計算・二分法整合）。
+- Grundy:
+  - **(2,3,6): max g=9（全箱初の9**・g=9の局面は84個）・g(∅)=1。
+    g_hist {0:8,568,530, 1:9,257,091, 2:6,215,972, 3:7,357,308, 4:2,479,512,
+    5:1,881,456, 6:457,132, 7:106,040, 8:6,672, 9:84}（総和=安全数✓）。
+    **g1一様（全36点0）**でg(∅)=mex{0}=1 ✓。
+  - **(3,3,4): g(∅)=2（測定15箱で初の2**・max g=8。g_hist {0:5,423,827,
+    1:5,976,975, 2:4,179,299, 3:4,728,336, 4:1,469,984, 5:874,520, 6:162,632,
+    7:18,960, 8:664}（総和=安全数✓）。**g1非一様（3箱目の反例・値{0,1}）**:
+    パターンはx=0とx=2のスライスでは(y,z) 3×4格子の角4点（(0,0),(0,3),
+    (2,0),(2,3)）が0・x=1スライスでは(y,z)=(1,1),(1,2)が0・残りは1
+    （x↔2−x対称・y/z反転でも不変）。g(∅)=mex{0,1}=2 ✓。
+    4軌道代表（(0,0,0)→0・(0,0,1)→1・(1,1,1)→0・(0,1,0)→1）が独立実装
+    grundy_downset.js（Number累乗マスク・bit演算不使用）で完全一致
+    （downset_3_3_4.log）。
+- **g(∅)の新パターン（有限観察）**: (2,3,m)列 m=3..6 = 0,1,0,1（偶奇で
+  交互・(2,2,m)のスパイク型とは異なる）。(3,3,m)列 m=2,3,4 = 0,1,2
+  （単調+1・(3,3,2)は(2,3,3)と同一箱）。g(∅)=1の既知箱は5箱
+  （(2,2,6)・(2,2,9)・(2,3,4)・(2,3,6)・(3,3,3)）、g(∅)=2は(3,3,4)のみ。
+  予測子は引き続き未解決。(3,3,5)のg(∅)=3・(2,3,7)のg(∅)=0（交互予想）
+  はdownset DPの軌道代表計算で検証可能な未実行予測。
+
+### エピステミック状態（本addendum）
+
+- (2,3,6)・(3,3,4)の全数値は有限完全列挙の確定値（独立Python検証・
+  決定論性再実行一致・downset別経路一致）。
+- s(2,3,m)のm=6崩壊・g(∅)の偶奇交互・(3,3,m)の単調成長はいずれも
+  有限観察（全称予想としては未証明）。
+- g(∅)の予測子・s列のm→∞挙動・ρの非有界性は未解決のまま。
 - check.py/build.py未実行（repo checkoutなし・慣例開示）。
 - パソコン到達不可（scheduled task実行）。
