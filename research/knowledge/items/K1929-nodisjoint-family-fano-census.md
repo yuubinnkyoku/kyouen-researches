@@ -15,6 +15,9 @@ relations:
 - type: related
   target: K1917
   note: ρ/minb/τ/bセンサス定義
+- type: related
+  target: K1932
+  note: Fano−0（完全Fano平面）はK1932により全称不可能と確定・階層の上限が閉じた
 artifacts:
 - path: research/experiments/nodisjoint-census-20261209/README.md
   role: proof
@@ -55,7 +58,8 @@ census済み19行（n≤6全行15行・7×7 k=7/8/13/14の4行）の全witness�
    （欠落直線: 2-triple=5本・3-star/三角形=4本・三角形+1辺/Pasch=3本・
    三角形+2辺=2本・Fano−1=1本）。τ≥2タイプはすべてFano−k（k=1..4）、
    pencilはFano−4/−5に該当。4-star（union 9）のみFano外。
-   **Fano−0（7直線・完全Fano平面）は19行中どこにも未出現**。
+   **Fano−0（7直線・完全Fano平面）は19行中どこにも未出現**（K1932により
+   有限観測でなく全称不可能と確定済み）。
 4. **K1918の50例外点の完全独立再現**: ρ≥2軌道内のno-disjoint-pair点は
    5×9:1点・6×10:41点・6×11:8点の計50点で、タイプ内訳は三角形型34・
    三角形+1辺10・Pasch型2・三角形+2辺4とK1918 addendumの分類に
@@ -109,6 +113,8 @@ no-disjoint-pair点なし。）
 線形性と「pを通る曲線族の交差構造はSTS(7)の部分構造に落着く」という
 予想を導く: **空交わり（τ≥2）の実現タイプはすべてFano平面の部分系で
 ある**（19行で反例なし・一般全称は未証明の予想として記録）。
+階層の上端はK1932（反転+Sylvester-GallaiによるFano−0不可能性定理）で
+閉じた: 実現可能なのは真部分系（Fano−1..−4）とFano外（4-star）のみ。
 
 ## 追記（2026-12-09・6×9行の追加）
 
