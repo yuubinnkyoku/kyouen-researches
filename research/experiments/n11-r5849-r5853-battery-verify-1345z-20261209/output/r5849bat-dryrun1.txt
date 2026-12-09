@@ -1,0 +1,32 @@
+FAIL B1_engine_pin_battery :: 08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998
+PASS B1b_engine_pin_lane
+FAIL B2_raws_present :: 2
+PASS B3_pair_node_identical
+FAIL B3_result_loss2_prereg :: 2
+PASS B3_nodes_lt_cap
+FAIL B3_status_clean :: clean
+FAIL B3_key :: 1152921504606847008 33619970
+FAIL B3_legal :: 99
+FAIL B3_quads :: 95670
+FAIL B3_row_stones :: 5849 5
+PASS B4_worklist_pin
+PASS B4_worklist_row
+PASS B4_key_unique
+PASS B4_input_csv_facts
+PASS B5_gate_done
+PASS B5_gate_4pp_node_exact
+PASS B5_gate_15m_indef
+PASS B5_third_15m_runlimit
+PASS B5_third_30m_runlimit
+PASS B5_third_done_indef
+FAIL B5_two_impl_agreement :: 
+FAIL B6_at_least_one_start :: 1
+FAIL B6_one_A_done :: 1
+FAIL B6_one_B_done :: 1
+FAIL B6_pair_summary :: 1
+FAIL B6_all_complete :: 1
+PASS B7_input_byte_identity
+PASS B7b_input_sha_known
+PASS B8_err_benign
+SUMMARY R5849BAT CONFLICTS=0 NODE_EXACT_VIOLATIONS=0
+VERIFY_R5849BAT_OK=16 BAD=14
