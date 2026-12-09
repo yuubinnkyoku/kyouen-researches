@@ -1,0 +1,16 @@
+Second-host re-execution checks (Vibe session, 2026-12-09 ~19:33Z; upgraded env, python3)
+
+python3 scripts/delta_census.py > verify/run1.log   # exit 0
+python3 scripts/delta_census.py > verify/run2.log   # exit 0
+
+cmp output/delta-census-report.txt published/delta-census-report.txt -> identical
+cmp output/delta-summary.csv published/delta-summary.csv -> identical
+cmp output/closeout-queue-delta.csv published/closeout-queue-delta.csv -> identical
+cmp verify/run1.log published/run1.log -> identical
+cmp verify/run1.log verify/run2.log -> identical
+stderr: empty on both runs
+
+SUMMARY line (both runs): SUMMARY DELTA_CENSUS_OK=104 BAD=0
+
+All three published outputs and the published run log are reproduced
+byte-exactly from the 16 pinned inputs + the published script alone.

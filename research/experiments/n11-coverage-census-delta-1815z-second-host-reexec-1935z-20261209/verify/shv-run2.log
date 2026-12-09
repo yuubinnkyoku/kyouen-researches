@@ -1,0 +1,123 @@
+== S0 input sha256 pins
+PASS S0.assemble-verify-report-5746.txt
+PASS S0.baseline-class-planner.csv
+PASS S0.baseline-closeout-queue.csv
+PASS S0.baseline-key-secured-gain.txt
+PASS S0.lane5746-closeout-log.txt
+PASS S0.ledger-measured-rows.csv.part1of2
+PASS S0.ledger-measured-rows.csv.part2of2
+PASS S0.preverify-5746-output.txt
+PASS S0.raw-done-snapshot.txt.part1of5
+PASS S0.raw-done-snapshot.txt.part2of5
+PASS S0.raw-done-snapshot.txt.part3of5
+PASS S0.raw-done-snapshot.txt.part4of5
+PASS S0.raw-done-snapshot.txt.part5of5
+PASS S0.real-midlane-16of55-preverify-run1.txt
+PASS S0.real-midlane-16of55-v2-run1.txt
+PASS S0.results-gate-5746.csv
+== S1 baseline reproduction (1445Z snapshot + ledger only)
+PASS S1.sections=59 (expect 59)
+PASS S1.gate_headers=2195 (expect 2195)
+PASS S1.third_headers=2047 (expect 2047)
+PASS S1.raw_gate_rows=2163 (expect 2163)
+PASS S1.raw_third_rows=2028 (expect 2028)
+PASS S1.ledger_rows=1259 (expect 1259)
+PASS S1.raw_and_ledger=582 (expect 582)
+PASS S1.ledger_only=677 (expect 677)
+PASS S1.union_measured_rows=2840 (expect 2840)
+PASS S1.baseline_classes=789 (expect 789)
+PASS S1.baseline_row_secured=50 (expect 50)
+PASS S1.baseline_key_secured=50 (expect 50)
+PASS S1.baseline_class_5746=58rows/28measured/58keys/28measured/30remaining
+PASS S1.baseline_class_1016=55rows/10measured/55keys/10measured/45remaining
+PASS S1.baseline_measured_keys=2645_of_59962
+PASS S1.baseline_gain_measured_rows_line
+PASS S1.baseline_queue_head_5746_remaining_30
+PASS S1.baseline_queue_2_1016_remaining_45
+PASS S1.baseline_queue_3_9001_remaining_55
+PASS S1.derived_5746_measured=25raw+3ledgeronly (expect 28)
+PASS S1.derived_1016_measured=10raw+0ledger (expect 10)
+== S2 5746 pre-state (snapshot vs results-gate-5746.csv)
+PASS S2.results_csv_rows=58 (expect 58)
+PASS S2.pre_gate_rows=r5390-r5414 (25)
+PASS S2.pre_third_rows=r5390-r5413 (24)
+PASS S2.pre_state_49_records_match_results_csv
+== S3 5746 post-state (results CSV vs published preverify/assemble/log)
+PASS S3.verdict_dist={2: 44, 1: 14} (expect 14 WIN(1)/44 LOSS(2))
+PASS S3.all_58_gate_records_match_preverify_S3
+PASS S3.all_58_third_records_match_preverify_S4
+PASS S3.preverify_summary_OK=191_BAD=0
+PASS S3.two_impl_58_of_58
+PASS S3.assemble_58_measured_0_pending
+PASS S3.assemble_14W_44L_0I
+PASS S3.assemble_BAD=0
+PASS S3.assemble_two_impl_agree_58
+PASS S3.lane_log_LANE5746_DONE
+PASS S3.lane_log_last_row_r5447_third
+PASS S3.new_gate_rows=33 (r5415-r5447, expect 33)
+PASS S3.new_third_rows=34 (r5414-r5447, expect 34)
+== S4 1016 pre/post (snapshot + real-midlane preverify)
+PASS S4.pre_gate_rows=r2166-r2175 (10)
+PASS S4.pre_third_rows=r2166-r2174 (9)
+PASS S4.pre_state_19_records_match_preverify
+PASS S4.post_gate_rows=r2166-r2181 (16)
+PASS S4.post_third_rows=r2166-r2181 (16)
+PASS S4.post_gate_all_LOSS(2)
+PASS S4.post_third_all_LOSS(2)
+PASS S4.preverify_gate_dist_16x2
+PASS S4.preverify_third_dist_16x2
+PASS S4.two_impl_16_of_16
+PASS S4.preverify_summary_OK=66_BAD=0
+PASS S4.v2_summary_OK=167_BAD=0
+PASS S4.v2_pending_39_gate_16_third_16
+PASS S4.new_gate_rows=6 (r2176-r2181, expect 6)
+PASS S4.new_third_rows=7 (r2175-r2181, expect 7)
+PASS S4.r2175_gate_pre_third_new
+PASS S4.r2182_pending_in_v2 (excluded: raws lost, disclosed)
+== S5 ledger anchors (6 dup-key pairs)
+  r5390 vs r140: key 4035225266258247680:0 == 4035225266258247680:0: True; verdict 2 vs 2: MATCH
+PASS S5.partner_r140_absent_from_raw
+  r5391 vs r178: key 10448914085452972032:128 == 10448914085452972032:128: True; verdict 1 vs 1: MATCH
+PASS S5.partner_r178_absent_from_raw
+  r5412 vs r360: key 4035788216077451264:0 == 4035788216077451264:0: True; verdict 1 vs 1: MATCH
+PASS S5.partner_r360_absent_from_raw
+  r5442 vs r487: key 4035225266124029984:0 == 4035225266124029984:0: True; verdict 2 vs 2: MATCH
+PASS S5.partner_r487_absent_from_raw
+  r5443 vs r491: key 1189513251579232256:129 == 1189513251579232256:129: True; verdict 1 vs 1: MATCH
+PASS S5.partner_r491_absent_from_raw
+  r5445 vs r384: key 3531385057811890176:128 == 3531385057811890176:128: True; verdict 1 vs 1: MATCH
+PASS S5.partner_r384_absent_from_raw
+PASS S5.anchor_6_of_6_key_and_verdict_MATCH
+PASS S5.5746_keys_intersect_ledger=exactly_6_anchor_keys
+PASS S5.r5442_ledger_only_in_baseline
+PASS S5.r5443_ledger_only_in_baseline
+PASS S5.r5445_ledger_only_in_baseline
+PASS S5.r5390_raw_and_ledger_in_baseline
+PASS S5.r5391_raw_and_ledger_in_baseline
+PASS S5.r5412_raw_and_ledger_in_baseline
+PASS S5.no_1016_rows_in_ledger
+PASS S5.r2176_r2181_absent_from_13pair_map
+PASS S5.preverify5746_S8_6_obligations_all_MATCH
+== S6 delta computation
+PASS S6.post_raw_gate_rows=2202 (expect 2202)
+PASS S6.post_raw_third_rows=2069 (expect 2069)
+PASS S6.post_ledger_only=674 (expect 674)
+PASS S6.post_union_measured_rows=2876 (expect 2876)
+PASS S6.delta_measured_rows=36 (expect +36)
+PASS S6.post_measured_keys=2681 (expect 2681)
+PASS S6.post_1016_remaining_keys=39
+PASS S6.post_row_secured=51 (expect 51)
+PASS S6.post_key_secured=51 (expect 51)
+PASS S6.5746_row_secured_58_of_58
+PASS S6.1016_16_of_55_not_secured
+PASS S6.closed_groups_49_unchanged_partners_not_raw
+S6.closed_dup_groups=49 (unchanged; 6 anchor obligations close at VERDICT level, 6/6 MATCH)
+S6.dup_groups=3597 (worklist property, unchanged)
+== S7 conflict scan (post-state)
+PASS S7.same_row_gate_true_conflicts=0 (expect 0)
+PASS S7.5746_keys_distinct=58/58
+PASS S7.anchor_pairs_6_of_6_no_verdict_conflict
+PASS S7.5746_gate_third_verdict_agreement_58_of_58
+
+SUMMARY DELTA_CENSUS_OK=104 BAD=0
+EPISTEMIC: 11x11 empty board UNKNOWN; no verdict consumed; r2182 and 9001 k18cal+r7665 raws lost (excluded, disclosed)
