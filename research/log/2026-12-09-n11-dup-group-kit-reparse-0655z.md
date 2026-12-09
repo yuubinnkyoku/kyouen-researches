@@ -57,12 +57,14 @@ The 06:30Z session's torn-write repair completed, but a parallel
 session's prepend had landed above the frontmatter (frontmatter
 sunk to line 20). Restored frontmatter to top atomically
 (tmp+os.replace); file re-verified: valid UTF-8, 23 entries, own
-06:30Z entry intact, expected tail. Also: bulk base64 transfer of
-repo files through one tool result was found lossy (README title
-line dropped, MANIFEST truncated) - detected by git blob SHA1
-verification, worked around via the owner's byte-verified local
-staging copy. Lesson: never trust large single-return transfers
-without hash verification.
+06:30Z entry intact, expected tail. Also corrected in follow-up:
+the initially suspected "lossy bulk transfer" was in fact a local
+download-marker stripping bug (the marker line carries no trailing
+newline; slicing at the first newline silently dropped the first
+content line). Detected by git blob SHA1 verification, worked
+around via the owner's byte-verified local staging copy. Lesson:
+always hash-verify reconstructed file contents against the repo
+blob SHA before use.
 
 ## Epistemic status
 
