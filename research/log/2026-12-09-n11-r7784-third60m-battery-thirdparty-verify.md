@@ -40,7 +40,7 @@ adoption-pending scratch.
 - Checker bring-up bugs (2 BAD + 1 crash + 1 vacuous check) were
   all checker-side and are recorded in the kit session-log; no data
   check ever failed.
-- Parallel 2150z mount census `0d38eafc` cross-checked the same
+- Parallel 2150z repo-side census `0d38eafc` cross-checked the same
   prereg baseline pins (4/4 MATCH); no path overlap with this kit.
 - This session's lane-log snapshot is frozen at 21:31:03Z (r7805
   START); the 11426 closeout verification after LANE11426_DONE

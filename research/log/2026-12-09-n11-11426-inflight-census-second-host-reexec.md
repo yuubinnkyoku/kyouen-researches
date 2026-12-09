@@ -34,7 +34,7 @@ Same session as the r7784 third-60M battery third-party verification
 (`98d0e19b`): that kit verifies the battery outputs against the
 pre-registered forms; this kit verifies the lane-side frozen census.
 The live-lane monitoring and the post-LANE11426_DONE closeout remain
-with the 2150z mount-side-adjacent session / later runs (queue order
+with the 2150z repo-side session / later runs (queue order
 11426 -> 11779).
 
 ## Epistemic state

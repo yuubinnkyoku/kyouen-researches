@@ -52,7 +52,7 @@ task (no mount write access; knowledge root synced read-only).
 
 ## Parallel-run situation
 
-- The 2150z mount session published `0d38eafc` (11426 mid-flight
+- The parallel 2150z repo-side session published `0d38eafc` (11426 mid-flight
   census) while this kit was being prepared; it cross-checked the
   same prereg's baseline pins (4/4 MATCH) and registered r7784 as
   TWO-IMPL-OPEN from the lane's perspective (the battery result is

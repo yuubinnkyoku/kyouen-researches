@@ -61,7 +61,7 @@ only.**
   `input/prereg-71cf1999.md` (git blob SHA-1
   `dd9668f21eadd2c0eac3c703ca55f2a508b4169e`, == the repo blob at
   `71cf1999`; enforced by checker S0.2).
-- The 2150z mount session's mid-flight census (`0d38eafc`)
+- The parallel 2150z repo-side session's mid-flight census (`0d38eafc`)
   independently cross-checked 4/4 baseline pins against the same
   prereg; this kit complements it by verifying the battery OUTPUTS
   themselves against the pre-registered forms.
