@@ -63,7 +63,7 @@ function enumerateQuads(pts) {
 
 // 各点p: quads中でpを含む組の「他3点」情報。
 // 戻り値: perPoint[p] = { q: Int32Array(3*m), restLo/restHi: Uint32Array(3*m) }
-//   3*m = pを含む組数×3。組ごとに3連続エントリ (q, rest=Q\\{p,q})。
+//   3*m = pを含む組数×3。組ごとに3連続エントリ (q, rest=Q\{p,q})。
 //   restは2分割マスク（lo=bit0..31, hi=bit32..63）。n<=64対応。
 function buildPerPoint(pts, quads) {
   const n = pts.length;
