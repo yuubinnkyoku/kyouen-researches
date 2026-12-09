@@ -1,0 +1,10 @@
+V0 pins: 4/4 OK
+V1 input-vs-worklist: 58/58 exact
+V2 dup scan: intra=0 cross=4 FAIL
+V3 k18cal: OK
+rows total=58 PASS=47 FAIL=1 PENDING=9 INFLIGHT-THIRD=1
+PASS verdicts: 9 WIN / 38 LOSS / 0 INDET
+INFLIGHT-THIRD r5786: gate 4/4 verified result=2 nodes=8010719 cap=15000000, third not yet written
+  FAIL r5757 (LOSS): third escalation: third.A at gate cap 15000000 missing or result!=0
+PENDING rows: r5787 r5788 r5789 r5790 r5791 r5792 r5793 r5794 r5795
+PREVERIFY_BAD=5
