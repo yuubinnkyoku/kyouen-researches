@@ -40,7 +40,9 @@ artifacts:
 
 全ての行で Morse 不等式 `cᵢ ≥ βᵢ` と Euler 恒等式
 `Σ(-1)ⁱcᵢ = Σ(-1)ⁱfᵢ` が成立する。この 2 つは matching が壊れていれば落ちる
-ゲートで、構成時・driver・テストの 3 箇所で検査している。
+ゲートで、構成時・driver・テストの 3 箇所で検査している。ただし Euler 恒等式は
+妥当な matching なら各対が `(-1)^d + (-1)^{d+1} = 0` を寄与するため自動的に成り立つ。
+実際に効くゲートは `validate`（対が face で codim 1・重複なし）と `acyclic` である。
 
 ## 読み方
 
@@ -56,11 +58,13 @@ artifacts:
 
 ## 検証
 
-- artifact は canonical JSON で、2 回の実行が byte 一致（sha256 `accecb00…`）。
+- artifact は canonical JSON で、2 回の実行が byte 一致（sha256 `cb8d8787…`）。
 - `verify_certificate` が face list から critical 数・対の数・Euler を再導出し、
   driver がそれを報告値と突き合わせてから artifact に書く。
-- 頂点ラベルを変えた再計算（複体あたり 3〜12 回）でも、acyclic になったものは
-  同じゲートを満たす。
+- 頂点ラベルを変えた再計算でも、acyclic になった生存者だけが同じゲートを満たす。
+  試行回数は複体あたり 12 回（面数 50,000 超では 3 回）で、artifact の
+  `relabellings_trials` が試行、`relabellings_checked` が生存者の数である
+  （生存者は 1〜4 程度で、大半のラベル替えは巡回になる）。
 
 ## 限界
 

@@ -11,7 +11,7 @@ aliases:
 relations:
 - type: depends_on
   target: K1899
-  note: 完全 matching の判定基準となる Betti 数と、M ≃ N の別経路（nerve lemma）を提供する
+  note: M ≃ N ≃ K₆ という nerve lemma による別経路を与える（本項目の matching 証明とは独立）
 - type: depends_on
   target: K1900
   note: Δ と M の Betti 数（4 盤）を照合対象として使う
@@ -24,10 +24,10 @@ artifacts:
   note: matching の構成（default facet・repair・augmentation）と acyclicity 判定、Euler/Morse ゲート
 - path: research/experiments/cap-complex-morse-20261210/test_morse.py
   role: verifier
-  note: 定義レベルの V-path 列挙を独立オラクルとする 19 テスト（手計算複体を含む）
+  note: 定義レベルの V-path 列挙を独立オラクルとする 31 テスト（手計算複体・保存済み証明の再検査を含む）
 - path: research/experiments/cap-complex-morse-20261210/output/morse.json
   role: certificate
-  note: doily の Δ（90 対）と M（80 対）の matching を全対 hex で収録。sha256 accecb00…
+  note: doily の Δ（90 対）と M（80 対）の matching を全対 hex で収録。sha256 cb8d8787…
 - path: research/experiments/cap-complex-morse-20261210/README.md
   role: proof
   note: 定理・系・構成法・結果表と限界
@@ -43,22 +43,29 @@ artifacts:
 （各 `(σᵢ, τᵢ)` が matching の対）で定義し、閉 V-path が自明なものしかないとき
 matching を **acyclic** と呼ぶ。どの対にも入らない面を **critical** と呼ぶ。
 
-> **定理（Morse certificate）.** `K` が次元 `i` に `cᵢ` 個の critical cell を持つ
-> acyclic matching を持つなら、`K` は次元 `i` に `cᵢ` 個の cell を持つ CW 複体 `X` に
-> ホモトピー同値で、その cellular chain complex は Morse 複体に一致する。
+> **定理（Morse certificate; Forman の discrete Morse theory の標準結果）.** `K` が
+> 次元 `i` に `cᵢ` 個の critical cell を持つ acyclic matching を持つなら、`K` は次元 `i`
+> に `cᵢ` 個の cell を持つ CW 複体 `X` にホモトピー同値で、その cellular chain complex
+> は Morse 複体に一致する。
 >
-> **系.** さらに `cᵢ = βᵢ(K)` が全ての `i` で成り立ち、critical cell が正の次数を高々
-> 1 個 `d` しか占めないなら `K ≃ ⋁_{c_d} S^d`（および `c₀` 個の離散点）。
+> **系（wedge certificate）.** critical cell が正の次数を高々 1 個 `d` しか占めないなら
+> `K ≃ ⋁_{c_d} S^d`（および `c₀` 個の離散点）。
 
-系の根拠: `cᵢ = βᵢ` のとき Morse 複体は各次数で生成元 `βᵢ` 個・ホモロジー `βᵢ` 次元なので
-`dᵢ = 0` が全ての `i` で従う。
+系の根拠は cell の次元だけ: `X` は次数 0 と `d` にしか cell を持たないので、各 `d`-cell は
+離散的な 0-skeleton に貼られ、接着写像は `d ≥ 2` で定値、`d = 1` では graph になる。
+**微分が消えることは使っていない。**
 
-**微分が消えるだけでは足りない。** 差は実在する: `S²` に Hopf 写像で 4-cell を貼ると
-cellular chain complex の微分は 0 で Betti 数は `(1, 0, 1, 0, 1)` だが、`π₃(S²) = Z`
-なので `S² ∨ S⁴` ではない。効くのはより強い仮説のほうで、cell が次数 0 と `d` にしか
-ないなら各 `d`-cell は離散的な 0-skeleton に貼られるので接着写像は `d ≥ 2` で定値、
-`d = 1` では graph になる。doily の 2 行はこれを満たす（critical 次数 `{0,2}` と `{0,1}`）。
-`wedge_condition` がこの判定を実装し、artifact が行ごとに記録する。
+実際それは足りない。`S²` に Hopf 写像で 4-cell を貼ると cellular 微分は 0 で Betti 数は
+`(1, 0, 1, 0, 1)` だが `π₃(S²) = Z` なので `S² ∨ S⁴` ではない。matching の水準でも
+反例がある: 三角形分割した torus は critical vector `(1, 2, 1)` が Betti vector に一致する
+acyclic matching を持つが、`T²` は `S¹ ∨ S¹ ∨ S²` ではない（`π₁ = Z²`）。
+「`c = β` だから wedge」は仮説なしには偽である。
+
+したがって完全性 `cᵢ = βᵢ` は matching の**検査**であって証明の機構ではない
+（matching がホモロジーの許す最小まで縮んだことを言う）。ここで使う `βᵢ` は `K1900` の
+`F₂` Betti 数なので、`cᵢ = βᵢ` が強制するのは `F₂` 上の Morse 微分の消滅である。
+doily では整係数ホモロジーも torsion-free で同じ階数を持つ。
+`wedge_condition` が単一次数の判定を実装し、artifact が行ごとに記録する。
 
 ## 適用結果（doily, W(3,2), 15 点）
 
@@ -71,10 +78,11 @@ cellular chain complex の微分は 0 で Betti 数は `(1, 0, 1, 0, 1)` だが�
 
     Δ ≃ ∨₁₀ S²,        M ≃ ∨₁₀ S¹.
 
-`K1899` は `H₂(Δ) = Z¹⁰` までしか述べておらず、`Z¹⁰` は 2-sphere の wedge とも
+`K1900` は `β₂(Δ) = 10` までしか述べておらず、`Z¹⁰` は 2-sphere の wedge とも
 homology 2-sphere とも両立する。本項目はその曖昧さを消す。`M` については
 `K1899` の nerve lemma による `M ≃ N ≅ K₆ ≃ ∨₁₀S¹` と、matching による証明が
-独立に一致する（nerve は matching の構成に一切使っていない）。
+独立に一致する（nerve は matching の構成に一切使っていない）。M のこの主張自体は
+`K1899` に既にあるので、本項目の新規性は証明の独立経路と Δ 側の wedge 決定にある。
 
 ## 証明の構成
 

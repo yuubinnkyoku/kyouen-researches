@@ -253,6 +253,46 @@ class TestBoards(unittest.TestCase):
         self.check(m_levels, morse.EXPECTED_M_BETTI["GQ(2,4)"], "GQ(2,4)/M")
 
 
+class TestCertificateParsing(unittest.TestCase):
+    """A corrupt certificate must be rejected, not silently shrunk."""
+
+    def test_duplicate_lower_end(self):
+        levels = triangle_boundary()
+        with self.assertRaises(AssertionError):
+            morse.verify_certificate(levels, [(1, 3), (1, 5)])
+
+    def test_duplicate_upper_end(self):
+        levels = triangle_boundary()
+        with self.assertRaises(AssertionError):
+            morse.verify_certificate(levels, [(1, 3), (2, 3)])
+
+    def test_empty_face_is_not_a_face(self):
+        with self.assertRaises(AssertionError):
+            morse.validate([[0b1], [0b0]], {0b1: 0b0})
+
+    def test_empty_complex_is_refused(self):
+        with self.assertRaises(AssertionError):
+            morse.certificate([], [])
+
+    def test_stored_doily_certificates_pass_the_definition_oracle(self):
+        """The artifact's own pairs, checked by the V-path enumerator."""
+        import json
+        path = os.path.join(HERE, "output", "morse.json")
+        if not os.path.exists(path):
+            self.skipTest("artifact not built")
+        with open(path, encoding="utf-8") as fh:
+            data = json.load(fh)
+        levels, m_levels = morse.board_complexes("doily")
+        for tag, lv in (("delta", levels), ("M", m_levels)):
+            raw = data["certificates"]["doily"][tag]
+            pairs = [tuple(int(x, 16) for x in s.split(":")) for s in raw]
+            low = dict(pairs)
+            self.assertFalse(brute_has_cycle(low), tag)
+            again = morse.verify_certificate(lv, pairs)
+            self.assertEqual(again["critical"],
+                             data["boards"]["doily"][tag]["critical"], tag)
+
+
 class TestWedgeCondition(unittest.TestCase):
     """The corollary's hypothesis, including the case that motivates it."""
 
@@ -267,6 +307,23 @@ class TestWedgeCondition(unittest.TestCase):
 
     def test_two_positive_degrees(self):
         self.assertFalse(morse.wedge_condition([1, 0, 0, 89, 1, 0, 1]))
+
+    def test_torus_vector_is_not_a_wedge(self):
+        # A triangulated torus has an acyclic matching with c = beta = (1,2,1)
+        # and is not S^1 v S^1 v S^2: pi_1 = Z^2.
+        self.assertFalse(morse.wedge_condition([1, 2, 1]))
+
+
+class TestMorseInequalities(unittest.TestCase):
+    def test_perfect_rows_pass(self):
+        self.assertTrue(morse.morse_ok([1, 0, 10, 0, 0], [1, 0, 10, 0, 0]))
+        self.assertTrue(morse.morse_ok([1, 10], [1, 10]))
+
+    def test_weak_violation_fails(self):
+        self.assertFalse(morse.morse_ok([1, 0, 9], [1, 0, 10]))
+
+    def test_length_mismatch_fails(self):
+        self.assertFalse(morse.morse_ok([1, 2], [1]))
 
 
 class TestBudget(unittest.TestCase):

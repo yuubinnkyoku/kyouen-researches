@@ -40,8 +40,12 @@ def analyse_board(name):
         payload[tag] = report
         if report["perfect"]:
             certificates[tag] = [hexpair(a, b) for a, b in sorted(low.items())]
+        trials = 12 if sum(len(l) for l in lv) <= 50_000 else 3
+        # Counts survivors that passed the gates, not trials; see the
+        # docstring of permutation_crosscheck.
+        payload[tag]["relabellings_trials"] = trials
         payload[tag]["relabellings_checked"] = morse.permutation_crosscheck(
-            lv, betti, trials=12 if sum(len(l) for l in lv) <= 50_000 else 3)
+            lv, betti, trials=trials)
     return payload, certificates
 
 
@@ -56,7 +60,8 @@ def main(argv):
     artifact = {
         "artifact": "cap-complex-morse",
         "round": 65,
-        "theorem": "perfect acyclic matching => wedge of spheres",
+        "theorem": ("acyclic matching with critical cells in at most one "
+                    "positive degree => wedge of spheres"),
         "boards": boards,
         "certificates": certificates,
     }

@@ -36,6 +36,7 @@
     "pairs": 1171,
     "perfect": false,
     "relabellings_checked": 3,
+    "relabellings_trials": 12,
     "repaired": 0,
     "wedge": false
    },
@@ -73,6 +74,7 @@
     "pairs": 1354,
     "perfect": false,
     "relabellings_checked": 3,
+    "relabellings_trials": 12,
     "repaired": 0,
     "wedge": false
    }
@@ -121,6 +123,7 @@
     "pairs": 32946,
     "perfect": false,
     "relabellings_checked": 1,
+    "relabellings_trials": 3,
     "repaired": 0,
     "wedge": false
    },
@@ -167,6 +170,7 @@
     "pairs": 44371,
     "perfect": false,
     "relabellings_checked": 1,
+    "relabellings_trials": 3,
     "repaired": 0,
     "wedge": false
    }
@@ -209,6 +213,7 @@
     "pairs": 19416,
     "perfect": false,
     "relabellings_checked": 4,
+    "relabellings_trials": 12,
     "repaired": 0,
     "wedge": false
    },
@@ -249,6 +254,7 @@
     "pairs": 19419,
     "perfect": false,
     "relabellings_checked": 4,
+    "relabellings_trials": 12,
     "repaired": 0,
     "wedge": false
    }
@@ -285,6 +291,7 @@
     "pairs": 80,
     "perfect": true,
     "relabellings_checked": 2,
+    "relabellings_trials": 12,
     "repaired": 1,
     "wedge": true
    },
@@ -319,6 +326,7 @@
     "pairs": 90,
     "perfect": true,
     "relabellings_checked": 3,
+    "relabellings_trials": 12,
     "repaired": 0,
     "wedge": true
    }
@@ -503,5 +511,5 @@
   }
  },
  "round": 65,
- "theorem": "perfect acyclic matching => wedge of spheres"
+ "theorem": "acyclic matching with critical cells in at most one positive degree => wedge of spheres"
 }

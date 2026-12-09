@@ -21,27 +21,35 @@ appearing in at most one pair. A **V-path** is
 with every `(sigma_i, tau_i)` in the matching. The matching is **acyclic** if
 every closed V-path is trivial. A face in no pair is **critical**.
 
-> **Theorem.** Let `K` have an acyclic matching with `c_i` critical cells in
+> **Theorem** (Forman's discrete Morse theory). Let `K` have an acyclic matching with `c_i` critical cells in
 > dimension `i`. Then `K` is homotopy equivalent to a CW complex `X` with `c_i`
 > cells in dimension `i`, whose cellular chain complex is the Morse complex.
 >
-> **Corollary.** If moreover `c_i = beta_i(K)` for every `i`, every Morse
-> differential vanishes. If in addition the critical cells occupy at most one
+> **Corollary (wedge certificate).** If the critical cells occupy at most one
 > positive degree `d`, then `K ~= v_{c_d} S^d` (together with `c_0` points).
 
-The corollary is what makes a perfect matching a proof rather than an
-estimate: with `c_i = beta_i` the Morse complex has `beta_i` generators and
-`beta_i`-dimensional homology in each degree, so `d_i = 0` for all `i`.
+The proof is cell-theoretic and needs no algebra: `X` has cells only in
+dimensions `0` and `d`, so every `d`-cell attaches to the discrete
+0-skeleton; the attaching map is constant for `d >= 2`, and for `d = 1` the
+result is a graph. Both doily rows satisfy the hypothesis, with critical cells
+in degrees `{0, 2}` and `{0, 1}`; `wedge_condition` in `morse.py` implements
+the test and the artifact records it per row.
 
-**Zero differential alone is not enough**, and the gap is real. Take `S^2` and
-attach a 4-cell by the Hopf map: the cellular chain complex has zero
-differential and Betti numbers `(1, 0, 1, 0, 1)`, but `pi_3(S^2) = Z`, so the
-result is not `S^2 v S^4`. What saves the argument here is the stronger
-hypothesis: with cells only in dimensions `0` and `d`, every `d`-cell attaches
-to the discrete 0-skeleton, so the attaching map is constant for `d >= 2` and
-gives a graph for `d = 1`. Both doily rows satisfy it, with critical cells in
-degrees `{0, 2}` and `{0, 1}`. `wedge_condition` in `morse.py` implements the
-test and the artifact records it per row.
+**Vanishing differentials are not enough**, and the gap is real in two ways.
+Take `S^2` and attach a 4-cell by the Hopf map: the cellular chain complex has
+zero differential and Betti numbers `(1, 0, 1, 0, 1)`, but `pi_3(S^2) = Z`,
+so the result is not `S^2 v S^4`. And at the level of matchings: a
+triangulated torus carries an acyclic matching with critical vector
+`(1, 2, 1)` **equal to its Betti vector**, yet `T^2` is not
+`S^1 v S^1 v S^2` (`pi_1 = Z^2`). Any statement of the form "`c = beta`,
+therefore a wedge" is false; the single-degree hypothesis is what does the
+work.
+
+Perfection `c_i = beta_i` is therefore a *check* on the matching, not the
+mechanism: it says the matching is as small as the homology allows. The
+`beta_i` quoted here are round 62's `F_2` Betti numbers (`K1900`), so
+`c_i = beta_i` makes the Morse differentials vanish over `F_2`; on the doily
+the integral homology is torsion-free with the same ranks.
 
 The matching is a small, locally checkable object. `verify_certificate` in
 `morse.py` re-derives everything from the face list: validity, acyclicity,
@@ -80,10 +88,12 @@ matching may exist.
 | H(3,4) | `Delta` | 45, 720, 5280, 19080, 34200, 29280, 11520, 1800, 200 | 1, 31, 422, 2334, 5310, 4144, 1141, 0, 0 | 1, 0, 0, 0, 387, 24, 1, 0, 0 | no |
 | H(3,4) | `M` | 45, 720, 5280, 18000, 22320, 16320, 7200, 1800, 200 | 1, 31, 474, 3281, 1527, 582, 97, 0, 0 | 1, 0, 0, 1796, 0, 0, 0, 0, 0 | no |
 
-Every row satisfies the Morse inequalities `c_i >= beta_i` and the Euler
-identity `sum (-1)^i c_i = sum (-1)^i f_i`; those are the gates a broken
-matching cannot pass, and they are asserted in `morse.py`, in `run.py`, and in
-the tests.
+Every row satisfies the weak and strong Morse inequalities against `beta`, and
+the Euler identity `sum (-1)^i c_i = sum (-1)^i f_i`. The Euler identity is
+automatic once the matching is valid (each pair contributes `(-1)^d +
+(-1)^{d+1} = 0`), so it catches bookkeeping slips rather than bad mathematics;
+the gates that genuinely bite are `validate` and `acyclic`. All of them are
+asserted in `morse.py`, in `run.py` and in the tests.
 
 ## The doily, proved
 
@@ -103,7 +113,7 @@ character table.
 
 ## What is not proved
 
-* The five non-perfect rows are **upper bounds** from this search. `GQ(2,4)/M`
+* The six non-perfect rows are **upper bounds** from this search. `GQ(2,4)/M`
   is closest: `196` critical 3-cells against `beta_3 = 190`, with eight
   surplus critical cells in dimensions 1 and 2. Reaching a perfect matching
   there would need Morse cancellation (computing the Morse differential and
@@ -117,12 +127,12 @@ character table.
 
 ```sh
 cd research/experiments/cap-complex-morse-20261210
-python -m unittest test_morse          # 19 tests
+python -m unittest test_morse          # 31 tests
 python run.py --write                  # writes output/morse.json
 ```
 
 The artifact is canonical JSON; two runs are byte-identical at
-`accecb003ed90b4a0c6ca8d6f809be822427b4c24a3809c510b3912a2dbb292a`.
+`cb8d87870b482490c3aff72db5f7b73d1d01e371689811794b8e767b9738c59c`.
 
 Inputs: the board builders and the round-60/62 spectra are loaded from
 `cap-complex-homology-20261209`, and their `EXPECTED_*` constants are asserted

@@ -16,39 +16,49 @@ most one pair.  A V-path is
 with (sigma_i, tau_i) in the matching.  The matching is acyclic if every
 closed V-path is trivial.
 
-Theorem (Morse certificate).  Let K be a finite simplicial complex with an
-acyclic matching whose critical cells -- the faces in no pair -- number c_i
-in dimension i.  Then K is homotopy equivalent to a CW complex X with c_i
-cells in dimension i whose cellular chain complex is the Morse complex.
+Theorem (Morse certificate, Forman's discrete Morse theory).  Let K be a
+finite simplicial complex with an acyclic matching whose critical cells --
+the faces in no pair -- number c_i in dimension i.  Then K is homotopy
+equivalent to a CW complex X with c_i cells in dimension i whose cellular
+chain complex is the Morse complex.
 
-Corollary (perfect certificate).  If in addition c_i = beta_i(K) for every
-i, and the critical cells occupy at most one positive degree d, then
+Corollary (wedge certificate).  If the critical cells occupy at most one
+positive degree d, then
 
     K  ~=  v_{c_d} S^d       (together with c_0 discrete points).
 
-Zero Morse differential is not enough by itself, and the difference matters.
-A vanishing cellular differential does not make an attaching map
-null-homotopic: S^2 with a 4-cell attached by the Hopf map has cellular chain
-complex with zero differential and Betti numbers (1, 0, 1, 0, 1), but pi_3(S^2)
-is Z, so it is not S^2 v S^4.  The hypothesis used here is stronger and does
-the work: with cells only in dimensions 0 and d, every d-cell attaches to the
-0-skeleton, which is discrete, so the attaching map is constant for d >= 2 and
-gives a graph for d = 1.  Both doily certificates satisfy it -- critical cells
-in degrees {0, 2} and {0, 1} respectively.
+The proof is cell-theoretic and needs no algebra: X has cells only in
+dimensions 0 and d, so every d-cell attaches to the 0-skeleton, which is
+discrete; the attaching map is therefore constant for d >= 2, and for d = 1
+X is a graph.  Note what is *not* used: vanishing differentials.  Those are
+not enough, and the gap is real -- S^2 with a 4-cell attached by the Hopf map
+has cellular chain complex with zero differential and Betti numbers
+(1, 0, 1, 0, 1), but pi_3(S^2) = Z, so it is not S^2 v S^4.  A triangulated
+torus shows the same at the level of matchings: it carries an acyclic
+matching with critical vector (1, 2, 1) equal to its Betti vector, and T^2 is
+not S^1 v S^1 v S^2.  Any claim of the form "c = beta, therefore a wedge"
+is false without the single-degree hypothesis.
+
+Perfection (c_i = beta_i) is therefore a *check* on the matching, not the
+mechanism of the proof: it says the matching is as small as the homology
+allows.  The beta_i used here are round 62's F_2 Betti numbers (K1900), so
+c_i = beta_i forces the Morse differentials to vanish over F_2.  On the doily
+the integral homology is torsion-free with the same ranks, so nothing hides
+there.
+
+Conventions: levels[d] holds the faces of dimension d, so levels[0] holds the
+vertices and the empty face is not a face of the complex.
 
 What is certified here:
 
-  * doily, Delta: a perfect matching with critical cells (1, 0, 10, 0, 0),
-    so Delta is homotopy equivalent to a wedge of ten 2-spheres.  Round 62
-    knew only beta = (1, 0, 10, 0, 0).
-  * doily, M: a perfect matching with critical cells (1, 10, 0, 0, 0), so
-    M ~= v_10 S^1.  This agrees with round 62's nerve computation
-    M ~= K_6 ~= v_10 S^1, by an independent route: the nerve never enters
-    the matching.
-  * GQ(2,4), W(3,3), H(3,4): the best acyclic matchings this round finds
-    are *not* perfect; their critical vectors are recorded as honest upper
-    bounds (Morse numbers), together with the Morse inequalities, which are
-    the theorem-level gate that catches a broken matching.
+  * doily, Delta: 90 pairs, critical cells (1, 0, 10, 0, 0), so
+    Delta ~= v_10 S^2.  Round 62 knew only beta = (1, 0, 10, 0, 0).
+  * doily, M: 80 pairs, critical cells (1, 10, 0, 0, 0), so M ~= v_10 S^1.
+    Round 62 already had this statement by the nerve route M ~= N ~= K_6;
+    this is a second, independent proof, not a new theorem.
+  * GQ(2,4), W(3,3), H(3,4): the best acyclic matchings this round finds are
+    not perfect; their critical vectors are recorded as upper bounds (Morse
+    numbers), checked against the weak and strong Morse inequalities.
 
 Nothing about the larger boards is claimed beyond those inequalities.
 """
@@ -152,6 +162,7 @@ def validate(levels, low):
     known = set()
     for level in levels:
         known |= set(level)
+    assert 0 not in known,         "the empty face is not a face here; levels[0] holds the vertices"
     covered = set()
     for a, b in low.items():
         assert a in known and b in known, ("pair is not made of faces", a, b)
@@ -250,10 +261,24 @@ def wedge_condition(counts):
 
 
 def morse_ok(counts, betti):
-    """The Morse inequalities: c_i >= beta_i, and c_i - c_{i-1} + ... >= ..."""
+    """The weak and strong Morse inequalities.
+
+    Weak: c_i >= beta_i for every i.
+    Strong: for every i, sum_{j<=i} (-1)^(i-j) c_j >= sum_{j<=i} (-1)^(i-j) beta_j.
+
+    Both must hold for a genuine acyclic matching; a violation is a bug in the
+    matching or in the counts, never a mathematical discovery.
+    """
     if len(counts) != len(betti):
         return False
-    return all(counts[i] >= betti[i] for i in range(len(betti)))
+    if not all(counts[i] >= betti[i] for i in range(len(betti))):
+        return False
+    for i in range(len(betti)):
+        lhs = sum((-1) ** (i - j) * counts[j] for j in range(i + 1))
+        rhs = sum((-1) ** (i - j) * betti[j] for j in range(i + 1))
+        if lhs < rhs:
+            return False
+    return True
 
 
 # ---------------------------------------------------------------- constructions
@@ -338,7 +363,17 @@ def augment(levels, set_levels, universe, low, covered, rng, budget):
 
 
 def verify_certificate(levels, pairs):
-    """Re-check a certificate from the face list alone.  Returns the report."""
+    """Re-check a certificate from the face list alone.  Returns the report.
+
+    ``pairs`` is a sequence, not a mapping.  A corrupt certificate can name the
+    same lower end twice; ``dict(pairs)`` would silently keep the last one and
+    under-count, so duplicates are rejected before the mapping is built.
+    """
+    pairs = [(int(a), int(b)) for a, b in pairs]
+    lowers = [a for a, _ in pairs]
+    uppers = [b for _, b in pairs]
+    assert len(set(lowers)) == len(lowers), "duplicate lower end in certificate"
+    assert len(set(uppers)) == len(uppers), "duplicate upper end in certificate"
     low = dict(pairs)
     covered = validate(levels, low)
     assert acyclic(low), "certificate matching is not acyclic"
@@ -357,6 +392,7 @@ def certificate(levels, betti, augment_budget=0, rng_seed=7):
     in which a better count is reported without the pair set that achieves
     it, because such a report would not be a certificate.
     """
+    assert levels and levels[0], "empty complex: nothing to certify"
     set_levels = [set(level) for level in levels]
     universe = universe_of(levels)
     low = default_facet(levels, set_levels, universe)
@@ -394,10 +430,12 @@ def board_complexes(name):
     """Delta and M of a board, with the round-62 spectra as gates."""
     b = C.board(name)
     levels, _ = C.cap_levels(b)
+    C.check_closure(levels, what=name)
     assert [len(l) for l in levels] == EXPECTED_F[name], (name, "f-vector")
     maxcaps, info = C.L.maximum_layer(b)
     assert info["exhausted"], (name, "maximum-cap enumeration did not exhaust")
     m_levels = C.subcomplex_generated(maxcaps, b["alpha"])
+    C.check_closure(m_levels, what=name + "/M")
     assert [len(l) for l in m_levels] == EXPECTED_M_F[name], (name, "M f-vector")
     return levels, m_levels
 
@@ -412,13 +450,17 @@ def budget_for(total_faces):
 
 
 def permutation_crosscheck(levels, betti, trials=40, seed=0):
-    """Relabel the vertices and rerun the default matching.
+    """Relabel the vertices and rerun the raw default matching.
 
-    The vertex labelling is an implementation detail of `default_facet`, so
-    every relabelling must still produce a valid acyclic matching whose
-    critical counts satisfy the Morse inequalities and the Euler identity.
-    A defect in `acyclic` or `critical` shows up here, on the same complex,
-    without any new mathematics.
+    Most relabellings make the default rule cyclic and are skipped; the return
+    value counts the *survivors* that were actually checked, not the trials.
+    Every survivor must satisfy validity, acyclicity, the Morse inequalities
+    and the Euler identity, so a defect in `acyclic` or `critical` shows up
+    here, on the same complex, without any new mathematics.  Repair and
+    augmentation are not exercised here.
+
+    The number of survivors depends on the labelling, so the artifact field
+    `relabellings_checked` is a count of checks, not of attempts.
     """
     ident = list(range(len(levels[0])))
     rng = random.Random(seed)
