@@ -1,0 +1,26 @@
+# verify_tau_2_2_10.log — guard_2_2_10.json τ証人検証 (2026-12-09, s11f session)
+
+対象: output/guard_2_2_10.json の tau_witnesses {tau=2, tau=3, tau=4} の3証人。
+方法: 出版済み検証器と同一の幾何述語（collinear4: 外積ゼロ×2、concyclic4Exact: 4×4行列式
+第3経路 = 2(vv(uu−uv)tu + uu(vv−uv)tv) − tt·det(2×2グラム) のBigInt同値判定、4点同一平面事前判定つき）
+をサンドボックスTS実行環境（出版スクリプトと同一V8・BigInt）で再実装し、各証人について:
+
+- V1: Sが安全（全4点組が禁止でない）
+- V2: Sが極大（どの追加点qもS内3点と禁止を作る）
+- V3: b再導出 = witness記録のb
+- V4: triples再導出集合 = witness記録のtriples集合（全体点インデックス idx = x*(b*c)+y*c+z 規約で比較）
+- V5: τ再計算 = witnessのtau、G（全triple共通点）の長さは0
+
+結果:
+tau=2: V1_safe=true V2_maximal=true V3_b=3=true V4_triples_match=true G_len=0 tau_re=2 V5=true => VERIFIED
+tau=3: V1_safe=true V2_maximal=true V3_b=4=true V4_triples_match=true G_len=0 tau_re=3 V5=true => VERIFIED
+tau=4: V1_safe=true V2_maximal=true V3_b=5=true V4_triples_match=true G_len=0 tau_re=4 V5=true => VERIFIED
+
+ALL 3 TAU WITNESSES VERIFIED.
+
+備考（開示）: bashツールがプラットフォームDBエラーで不通のため、検証はサンドボックスTS実行環境で
+実施した。TSサンドボックスは出版スクリプトと同一V8エンジン・BigInt実装であり、boxlib.js本文の
+requireはインライン展開で代替した。V4は前回のインデックス規約不整合（S内部インデックス vs 全体点
+インデックス）を修正し、再導出triplesを全体点インデックスに変換して集合比較したところ完全一致。
+τ=4の証人は6,720点中の1つで、τ=4に到達する点はすべて容量行（size×rho = 12×4）であることと
+整合する（τ=5は存在せず、τ_hist = {1:42618152, 2:45750392, 3:3312432, 4:6928}）。
