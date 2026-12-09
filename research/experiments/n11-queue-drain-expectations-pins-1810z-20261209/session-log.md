@@ -40,6 +40,13 @@ Chronology (UTC):
   re-measurements. First script draft misread multi-marker rows with a
   last-occurrence-only parser (37 vs 56); the published version checks
   both readings explicitly.
+- ~18:4xZ ADDENDUM 2: scripts/drain_check.py -- a per-class stage checker
+  for the next census (robust to other lanes), fixture-validated on
+  baseline/COMPLETE/CORRUPT/STAGE1ONLY planners (all x2 byte-identical,
+  corruption detected with exit 1). Also confirmed from the published
+  verify_closeout_1016_v2.sh source that r2182's pinned profile ends as
+  STATE TWO-IMPL-OPEN (not FAIL) and still counts toward S4's
+  third-done=55, so the closeout pipeline tolerates it end-to-end.
 
 Three script bugs were caught and fixed during bring-up (tuple-length and
 str-vs-int cap comparison in P1; CRLF line endings in the generated CSV,

@@ -80,6 +80,22 @@ path -- INDET third is not necessarily terminal). Conclusion: r2182's
 pinned third-INDET does not block class 1016 from completing
 row-secured/key-secured, and the queue-drain expectations stand.
 
+## Addendum 2 (~18:4xZ): drain_check.py -- machine attribution of the next census against the expectations
+
+`scripts/drain_check.py` (fixture-validated, x2 byte-identical runs):
+given the next census's fresh class-planner CSV, it attributes each of
+1016/9001/11426/11779 to its drain stage per-class (robust to other
+lanes' global counters), re-derives the expectations CSV stage
+arithmetic (12/12), and flags overshoot/inconsistency as BAD with exit
+1. Fixture evidence in verify/drain-check-*.log: baseline 1445Z planner
+(OK=19 BAD=0 PARTIAL=4), COMPLETE (4/4 DRAIN_STAGE_COMPLETE, OK=23
+BAD=0), CORRUPT 9001 overshoot (BAD=1, exit 1), STAGE1ONLY (OK=20
+BAD=0 PARTIAL=3). Additionally confirmed from the published
+verify_closeout_1016_v2.sh source: r2182's pinned profile (decisive
+gate + INDET third) is reported as STATE TWO-IMPL-OPEN, not FAIL, and
+the third.done marker counts toward S4's third-done=55 -- the closeout
+pipeline tolerates the pinned profile end-to-end.
+
 ## Epistemic state
 
 No verdict is consumed anywhere; all rows remain adoption-pending

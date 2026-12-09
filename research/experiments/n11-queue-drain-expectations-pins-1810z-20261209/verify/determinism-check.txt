@@ -17,3 +17,14 @@ no network). Full rebuild is deterministic.
 ADDENDUM scripts/indet_third_precedent.py
   run1: TOTAL OK=11 BAD=0  (output/indet-third-precedent.txt)
   run2: TOTAL OK=11 BAD=0  (byte-identical to run1, cmp-verified)
+
+ADDENDUM 2 scripts/drain_check.py (fixture-validated stage checker for the
+next census; fixtures derived from the sha-pinned 1445Z planner)
+  baseline planner run: OK=19 BAD=0 PARTIAL=4 (1016 mid-drain 10/55,
+    ranks 3-5 not started; stage arithmetic re-derived 12/12) x2 identical
+  fixture COMPLETE (all four classes 55/59/59/59 measured+secured):
+    OK=23 BAD=0 PARTIAL=0, 4/4 DRAIN_STAGE_COMPLETE x2 identical
+  fixture CORRUPT (9001 measured 60 > rows 59): BAD=1 detected, exit 1,
+    x2 identical
+  fixture STAGE1ONLY (1016 complete, rest not started): OK=20 BAD=0
+    PARTIAL=3 x2 identical

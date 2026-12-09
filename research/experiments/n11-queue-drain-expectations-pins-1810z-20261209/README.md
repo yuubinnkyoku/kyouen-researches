@@ -37,6 +37,14 @@ Authored by the long-lane session at ~18:10Z on 2026-12-09. Baseline: the
   FINAL profile (decisive gate + INDET third). 19 INDET thirds were later
   superseded by decisive re-measurements (the escalation/battery path;
   INDET third is not necessarily terminal).
+- `scripts/drain_check.py` (ADDENDUM 2, ~18:4xZ) -- fixture-validated
+  stage checker for the NEXT census: given a fresh class-planner CSV it
+  attributes each drained class to its stage (baseline run on the 1445Z
+  planner: OK=19 BAD=0 PARTIAL=4; COMPLETE fixture: 4/4
+  DRAIN_STAGE_COMPLETE OK=23 BAD=0; CORRUPT fixture with 9001 overshoot:
+  BAD=1 detected exit 1; STAGE1ONLY fixture: OK=20 BAD=0 PARTIAL=3; all
+  x2 byte-identical, see verify/drain-check-*.log). Per-class, so robust
+  to other lanes' global-counter movements.
 - `scripts/partner_recheck.py` -- 34 checks BAD=0, x2 byte-identical,
   re-deriving from the sha-pinned 1445Z snapshot + ledger parts alone:
   P1 the 12 backward-dup partner values of the ranks 3-5 pins (commit
