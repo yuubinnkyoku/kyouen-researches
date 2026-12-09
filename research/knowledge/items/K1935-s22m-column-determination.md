@@ -43,6 +43,9 @@ artifacts:
 - path: research/experiments/s22m-mid-range-20261209/scripts/verify_m26.js
   role: code
   note: m=26 証人4つの独立幾何検証（スタンドアロン・整数厳密述語）
+- path: research/experiments/s22m-mid-range-20261209/scripts/verify_all.js
+  role: code
+  note: 出版証人 m=11..26 全16個の一括独立幾何検証（ALL_VERIFIED）
 - path: research/experiments/s22m-mid-range-20261209/output/
   role: data
   note: scan_fixed.log・rwit11chain.log・famrun1.log・famrun2.log・m26enum.log・xval.log・count_m10_101112.log・census_2_2_11.json 等
@@ -186,7 +189,8 @@ m=17 は {3,3,2,2} 型、m=18..26 は {3,3,3,2} 型。m=17 の証人は ADJ-X �
 - **交差検証 (xval)**: m=12,13,17 各2万ランダムサンプルでモデル判定と幾何述語が
   完全一致（mismatches=0・ALL_MATCH）。
 - **幾何検証**: 全証人は collinear4 || concyclic4Exact（BigInt・整数厳密）による
-  安全・極大の独立検証（VERIFIED）。
+  安全・極大の独立検証（VERIFIED）。**verify_all.js が出版証人 m=11..26 の
+  16個すべてを一括再検証（unsafe=0・unblocked=0・ALL_VERIFIED・output/verify_all.log）**。
 - **(2,2,11) 完全センサス**（census.js・公表 (2,2,10) センサスと同一コード・
   output/census_2_2_11.json・実行 2,563.6s）: 安全集合総数 245,686,393・
   極大集合総数 10,017,080・サイズ別極大数 **{9: 3,936, 10: 1,107,152, 11: 6,945,456,
