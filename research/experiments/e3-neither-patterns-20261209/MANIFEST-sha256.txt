@@ -1,0 +1,18 @@
+# MANIFEST-sha256: e3-neither-patterns-20261209
+# 2回実行byte-identical確認済み (run1 == run2、全6ログ対でdiff一致)
+# 入力2件はK1947正本と同一bytes (branches_110.txt e9935149…, e2_w_census_span16m.log ef6249ba…)
+b19eb3be836a292882a91e305d25da809f056d4ad00f704d325616bc2b0cfdfa  scripts/e3_neither_patterns.js
+e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6  scripts/branches_110.txt
+ef6249ba1dbf8349ff06eaa9295cb0baab75e5ad1a9d6173df26c00702f84b57  scripts/e2_w_census_span16m.log
+92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430  output/run1/analysis.log
+f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf  output/run1/search-1.log
+e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4  output/run1/search-2.log
+e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec  output/run1/search-3.log
+afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae  output/run1/search-4.log
+d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e  output/run1/search-5.log
+92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430  output/run2/analysis.log
+f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf  output/run2/search-1.log
+e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4  output/run2/search-2.log
+e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec  output/run2/search-3.log
+afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae  output/run2/search-4.log
+d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e  output/run2/search-5.log
