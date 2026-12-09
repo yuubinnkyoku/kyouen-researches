@@ -56,7 +56,7 @@ artifacts:
 
 ## 検証
 
-- artifact は canonical JSON で、2 回の実行が byte 一致（sha256 `83922bac…`）。
+- artifact は canonical JSON で、2 回の実行が byte 一致（sha256 `accecb00…`）。
 - `verify_certificate` が face list から critical 数・対の数・Euler を再導出し、
   driver がそれを報告値と突き合わせてから artifact に書く。
 - 頂点ラベルを変えた再計算（複体あたり 3〜12 回）でも、acyclic になったものは

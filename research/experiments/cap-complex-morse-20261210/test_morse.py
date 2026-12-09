@@ -212,6 +212,7 @@ class TestDoily(unittest.TestCase):
     def test_delta_is_a_wedge_of_ten_spheres(self):
         report, low = morse.certificate(self.levels, morse.EXPECTED_BETTI["doily"])
         self.assertTrue(report["perfect"])
+        self.assertTrue(report["wedge"])
         self.assertEqual(report["critical"], [1, 0, 10, 0, 0])
         again = morse.verify_certificate(self.levels, sorted(low.items()))
         self.assertEqual(again["pairs"], report["pairs"])
@@ -221,6 +222,7 @@ class TestDoily(unittest.TestCase):
         report, low = morse.certificate(self.m_levels,
                                         morse.EXPECTED_M_BETTI["doily"])
         self.assertTrue(report["perfect"])
+        self.assertTrue(report["wedge"])
         self.assertEqual(report["critical"], [1, 10, 0, 0, 0])
         morse.verify_certificate(self.m_levels, sorted(low.items()))
 
@@ -249,6 +251,22 @@ class TestBoards(unittest.TestCase):
         levels, m_levels = morse.board_complexes("GQ(2,4)")
         self.check(levels, morse.EXPECTED_BETTI["GQ(2,4)"], "GQ(2,4)/delta")
         self.check(m_levels, morse.EXPECTED_M_BETTI["GQ(2,4)"], "GQ(2,4)/M")
+
+
+class TestWedgeCondition(unittest.TestCase):
+    """The corollary's hypothesis, including the case that motivates it."""
+
+    def test_single_positive_degree(self):
+        self.assertTrue(morse.wedge_condition([1, 0, 10, 0, 0]))
+        self.assertTrue(morse.wedge_condition([1, 10]))
+        self.assertTrue(morse.wedge_condition([1]))
+
+    def test_hopf_attachment_is_not_a_wedge(self):
+        # S^2 u_eta e^4: zero differential, Betti (1,0,1,0,1), not a wedge.
+        self.assertFalse(morse.wedge_condition([1, 0, 1, 0, 1]))
+
+    def test_two_positive_degrees(self):
+        self.assertFalse(morse.wedge_condition([1, 0, 0, 89, 1, 0, 1]))
 
 
 class TestBudget(unittest.TestCase):

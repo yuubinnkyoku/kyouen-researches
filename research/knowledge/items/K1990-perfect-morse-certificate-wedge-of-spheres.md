@@ -27,7 +27,7 @@ artifacts:
   note: 定義レベルの V-path 列挙を独立オラクルとする 19 テスト（手計算複体を含む）
 - path: research/experiments/cap-complex-morse-20261210/output/morse.json
   role: certificate
-  note: doily の Δ（90 対）と M（80 対）の matching を全対 hex で収録。sha256 83922bac…
+  note: doily の Δ（90 対）と M（80 対）の matching を全対 hex で収録。sha256 accecb00…
 - path: research/experiments/cap-complex-morse-20261210/README.md
   role: proof
   note: 定理・系・構成法・結果表と限界
@@ -47,11 +47,18 @@ matching を **acyclic** と呼ぶ。どの対にも入らない面を **critica
 > acyclic matching を持つなら、`K` は次元 `i` に `cᵢ` 個の cell を持つ CW 複体 `X` に
 > ホモトピー同値で、その cellular chain complex は Morse 複体に一致する。
 >
-> **系.** さらに `cᵢ = βᵢ(K)` が全ての `i` で成り立つなら、全ての Morse 微分が消え、
-> 接着写像は自明となり `K ≃ ⋁ᵢ (⋁_{βᵢ} Sⁱ)`。
+> **系.** さらに `cᵢ = βᵢ(K)` が全ての `i` で成り立ち、critical cell が正の次数を高々
+> 1 個 `d` しか占めないなら `K ≃ ⋁_{c_d} S^d`（および `c₀` 個の離散点）。
 
 系の根拠: `cᵢ = βᵢ` のとき Morse 複体は各次数で生成元 `βᵢ` 個・ホモロジー `βᵢ` 次元なので
-`dᵢ = 0` が全ての `i` で従う。cellular 微分が消える CW 複体は球面の wedge である。
+`dᵢ = 0` が全ての `i` で従う。
+
+**微分が消えるだけでは足りない。** 差は実在する: `S²` に Hopf 写像で 4-cell を貼ると
+cellular chain complex の微分は 0 で Betti 数は `(1, 0, 1, 0, 1)` だが、`π₃(S²) = Z`
+なので `S² ∨ S⁴` ではない。効くのはより強い仮説のほうで、cell が次数 0 と `d` にしか
+ないなら各 `d`-cell は離散的な 0-skeleton に貼られるので接着写像は `d ≥ 2` で定値、
+`d = 1` では graph になる。doily の 2 行はこれを満たす（critical 次数 `{0,2}` と `{0,1}`）。
+`wedge_condition` がこの判定を実装し、artifact が行ごとに記録する。
 
 ## 適用結果（doily, W(3,2), 15 点）
 

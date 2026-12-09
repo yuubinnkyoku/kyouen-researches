@@ -22,14 +22,19 @@ in dimension i.  Then K is homotopy equivalent to a CW complex X with c_i
 cells in dimension i whose cellular chain complex is the Morse complex.
 
 Corollary (perfect certificate).  If in addition c_i = beta_i(K) for every
-i, then every Morse differential vanishes, so X has trivial attaching maps
-and
+i, and the critical cells occupy at most one positive degree d, then
 
-    K  ~=  v_{i>=0} (v_{beta_i} S^i) .
+    K  ~=  v_{c_d} S^d       (together with c_0 discrete points).
 
-This is a proof, not a computation: the matching is a finite object that
-can be checked by hand or by an independent program (`verify_certificate`
-does exactly that, from the face list alone).
+Zero Morse differential is not enough by itself, and the difference matters.
+A vanishing cellular differential does not make an attaching map
+null-homotopic: S^2 with a 4-cell attached by the Hopf map has cellular chain
+complex with zero differential and Betti numbers (1, 0, 1, 0, 1), but pi_3(S^2)
+is Z, so it is not S^2 v S^4.  The hypothesis used here is stronger and does
+the work: with cells only in dimensions 0 and d, every d-cell attaches to the
+0-skeleton, which is discrete, so the attaching map is constant for d >= 2 and
+gives a graph for d = 1.  Both doily certificates satisfy it -- critical cells
+in degrees {0, 2} and {0, 1} respectively.
 
 What is certified here:
 
@@ -232,6 +237,18 @@ def euler_from_counts(counts):
     return sum((-1) ** i * c for i, c in enumerate(counts))
 
 
+def wedge_condition(counts):
+    """The corollary's hypothesis: critical cells in at most one positive degree.
+
+    A single positive degree d forces every d-cell to attach to the discrete
+    0-skeleton, which is what makes the attaching maps trivial.  Two positive
+    degrees do not suffice in general, even non-adjacent ones: the Hopf
+    attachment S^2 u_eta e^4 has zero differential and Betti (1, 0, 1, 0, 1)
+    and is not a wedge, because pi_3(S^2) is Z.
+    """
+    return len([i for i, c in enumerate(counts) if c > 0 and i >= 1]) <= 1
+
+
 def morse_ok(counts, betti):
     """The Morse inequalities: c_i >= beta_i, and c_i - c_{i-1} + ... >= ..."""
     if len(counts) != len(betti):
@@ -360,6 +377,7 @@ def certificate(levels, betti, augment_budget=0, rng_seed=7):
         "critical": counts,
         "betti": list(betti),
         "perfect": counts == list(betti),
+        "wedge": counts == list(betti) and wedge_condition(counts),
         "morse_ok": morse_ok(counts, betti),
         "euler_faces": euler_from_faces(levels),
         "euler_critical": euler_from_counts(counts),

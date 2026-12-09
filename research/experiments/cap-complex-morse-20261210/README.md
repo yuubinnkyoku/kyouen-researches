@@ -26,13 +26,22 @@ every closed V-path is trivial. A face in no pair is **critical**.
 > cells in dimension `i`, whose cellular chain complex is the Morse complex.
 >
 > **Corollary.** If moreover `c_i = beta_i(K)` for every `i`, every Morse
-> differential vanishes, the attaching maps of `X` are trivial, and
-> `K ~= v_i (v_{beta_i} S^i)`.
+> differential vanishes. If in addition the critical cells occupy at most one
+> positive degree `d`, then `K ~= v_{c_d} S^d` (together with `c_0` points).
 
 The corollary is what makes a perfect matching a proof rather than an
 estimate: with `c_i = beta_i` the Morse complex has `beta_i` generators and
-`beta_i`-dimensional homology in each degree, so `d_i = 0` for all `i`, and a
-CW complex whose cellular differentials vanish is a wedge of spheres.
+`beta_i`-dimensional homology in each degree, so `d_i = 0` for all `i`.
+
+**Zero differential alone is not enough**, and the gap is real. Take `S^2` and
+attach a 4-cell by the Hopf map: the cellular chain complex has zero
+differential and Betti numbers `(1, 0, 1, 0, 1)`, but `pi_3(S^2) = Z`, so the
+result is not `S^2 v S^4`. What saves the argument here is the stronger
+hypothesis: with cells only in dimensions `0` and `d`, every `d`-cell attaches
+to the discrete 0-skeleton, so the attaching map is constant for `d >= 2` and
+gives a graph for `d = 1`. Both doily rows satisfy it, with critical cells in
+degrees `{0, 2}` and `{0, 1}`. `wedge_condition` in `morse.py` implements the
+test and the artifact records it per row.
 
 The matching is a small, locally checkable object. `verify_certificate` in
 `morse.py` re-derives everything from the face list: validity, acyclicity,
@@ -113,7 +122,7 @@ python run.py --write                  # writes output/morse.json
 ```
 
 The artifact is canonical JSON; two runs are byte-identical at
-`83922bac3276c6dd6e3effa3bcd1103311161f2868366845c28131b6ac6d0ca0`.
+`accecb003ed90b4a0c6ca8d6f809be822427b4c24a3809c510b3912a2dbb292a`.
 
 Inputs: the board builders and the round-60/62 spectra are loaded from
 `cap-complex-homology-20261209`, and their `EXPECTED_*` constants are asserted
