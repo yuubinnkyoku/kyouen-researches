@@ -1,0 +1,17 @@
+V1 PASS: third engine pin 08ea958ff59c3234... (fleet)
+V2 PASS: A/B node-identical on fields 1-8,10- (wall 455.92/326.50 excluded)
+V3 PASS: third LOSS(2) @ 36023868 @ 60M cap, clean, key 1152921504606847008:65542, legal 110, quads=95670
+V4 PASS: r5840 worklist facts match (key/legal/serving_class 14165)
+V4 PASS: key unique in the pinned worklist (no dup partner)
+V4 PASS: kit input csv row agrees
+V5 PASS: lane r5840.done = 2 29642973 30000000 (gate LOSS(2) @29,642,973 @30M)
+V5 PASS: gate 30M 4/4 node-exact LOSS(2) @29,642,973 re-derived from lane raws
+V5 PASS: two-impl agreement: gate LOSS(2) == third LOSS(2) (third nodes 36023868)
+V5 PASS: in-lane escalation verified: gate 15M 4/4 INDET -> 30M LOSS(2); third A runlimit:cap at 15M (7,491,016) and 30M (14,838,492); resolved decisively only at the battery's 60M
+V6 PASS: 1 START generation (pid 2104, 11:48:45Z, complete run)
+V6 PASS: START 11:48:45Z strictly AFTER prereg push 4737b735 2026-12-09T11:48:42Z (GitHub record)
+V6 PASS: A and B completion lines present
+V6 PASS: pair node-identical summary line present
+V6 PASS: ALL_COMPLETE present (clean termination)
+V7 PASS: 10 MANIFEST pins verified byte-exact
+VERIFY_R5840_OK=16 VERIFY_R5840_BAD=0
