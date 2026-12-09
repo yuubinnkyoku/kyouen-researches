@@ -132,6 +132,6 @@ none is an `assert`. The artifact is canonical JSON with no timings and the
 construction is seeded, so two consecutive runs are byte-identical: sha256
 `df327be16a5f00bbdb6a0760386315472f5c665e219c094f0d9351f9c666b66d`.
 
-`test_cohomology.py` has 20 tests. Its oracles are a from-scratch dense
+`test_cohomology.py` has 21 tests. Its oracles are a from-scratch dense
 elimination, the Leibniz rule on random cochains, and four fixtures with known
 rings including one live-but-zero control.

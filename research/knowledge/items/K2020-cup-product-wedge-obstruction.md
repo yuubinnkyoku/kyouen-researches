@@ -26,7 +26,7 @@ artifacts:
   note: "ビットマスク コチェイン・delta の列・核/像/剰余・Alexander–Whitney 積・積行列"
 - path: research/experiments/cap-complex-cup-products-20261210/test_cohomology.py
   role: verifier
-  note: "20 テスト。稠密消去の自作実装、Leibniz 則のランダム検査、既知環（T²・RP²・S²・S¹∨S²）"
+  note: "21 テスト。稠密消去の自作実装、Leibniz 則のランダム検査、既知環（T²・RP²・S²・S¹∨S²）"
 - path: research/experiments/cap-complex-cup-products-20261210/README.md
   role: proof
   note: "判定定理の証明・積の定義・較正表・結果表・限界"

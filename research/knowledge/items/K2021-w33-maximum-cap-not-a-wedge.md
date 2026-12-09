@@ -29,7 +29,7 @@ artifacts:
   note: "全複体の β を F_2 で再計算し K1900 と照合、live な対ごとに積行列を計算して判定を書くドライバ"
 - path: research/experiments/cap-complex-cup-products-20261210/test_cohomology.py
   role: verifier
-  note: "20 テスト。W(3,3)/M の (2,2) と (2,4) の rank 1 を固定し、artifact の判定が rank と一致することも検査"
+  note: "21 テスト。W(3,3)/M の (2,2) と (2,4) の rank 1 を固定し、artifact の判定が rank と一致することも検査"
 - path: research/experiments/cap-complex-cup-products-20261210/README.md
   role: proof
   note: "判定定理・結果表・限界"

@@ -281,6 +281,37 @@ class TestBoardW33MaximumCap(unittest.TestCase):
         rows = self.K.product_matrix(2, 4)
         self.assertEqual(C.rank_of_rows(rows), 1)
 
+    def test_the_product_is_representative_independent(self):
+        """Adding a coboundary to the class must not change the product class.
+
+        This is the property that makes the answer a statement about
+        cohomology rather than about one lucky choice of cocycle, and it is the
+        cheapest way to catch a product that is defined on cochains only.
+        """
+        K = self.K
+        a = K.cohomology_basis(2)[0]
+        rng = random.Random(1)
+        for _ in range(6):
+            x = rng.getrandbits(len(K.levels[1]))
+            a2 = a
+            cols = K.coboundary_columns(1)
+            y = x
+            while y:
+                bit = y & -y
+                y ^= bit
+                a2 ^= cols[bit.bit_length() - 1]
+            self.assertNotEqual(a2, a)
+            # a2 is still a cocycle: it differs from a by a coboundary
+            z = a2
+            acc = 0
+            cols2 = K.coboundary_columns(2)
+            while z:
+                bit = z & -z
+                z ^= bit
+                acc ^= cols2[bit.bit_length() - 1]
+            self.assertEqual(acc, 0)
+            self.assertNotEqual(K.reduce(K.cup(2, 2, a2, a2), 3), 0)
+
     def test_the_ring_is_truncated_polynomial(self):
         # one class a in degree 2 with a^2 and a^3 non-zero, a^4 = 0 by degree
         b = self.K.betti()
