@@ -84,3 +84,32 @@ K1936-33m-forbidden-quad-classification.md はpush直前のget_file_contentsで
 - check.py/build.py は未実行（リポジトリチェックアウトなし・パソコン到達不可）。
 - 実験一式は research/experiments/33m-forbidden-quad-classification-20261209/
   （scripts 7件・output 10件・README・MANIFEST-sha256）。
+
+## Addendum（同日継続セッション・zeroJ曲線の代数幾何）
+
+10. **zeroJ曲線の𝔽_p可解性（zeroj_modp.js）**: p≤500 の全素数でアフィン解あり
+    （p=2:4解, p=3:5解, p=5:12解, p=7:6解, p=11:18解, p=13:10解, …・EMPTY素数なし）。
+    → 局所障害法は不成立。ℤ₂解存在（zeroj_padic.js）と合わせ、合同式手法では
+    zeroJ非存在を原理的に証明不可（全称的制約の記録）。
+11. **zeroJ曲線のℚ既約性・非特異性・種数3（zeroj_geometry.js・全機械検証）**:
+    - 主形式 = 4(2K−C)(8K³−11K²C+7KC²−2C³)（数値検証一致・3次因子はℚ既約）。
+    - λ-展開 F(K,2K+λZ,Z) = 8λK³Z+(28λ²+24)K²Z²+(20λ³+24λ)KZ³+
+      (8λ⁴+20λ²+12)Z⁴（数値検証・全点一致。初版でK²Z²項の+24とKZ³項の
+      符号を取りこぼしたバグを修正済み）。λ-係数4多項式のgcd=定数 →
+      線形因子なし → ℚ既約。
+    - 無限遠: f(t)=64t⁴−120t³+100t²−44t+8 は平方自由（gcd(f,f')=非零定数）。
+    - アフィン: Res_k(F,∂F/∂k)・Res_k(F,∂F/∂c)（次数12・多項式Sylvester行列式・
+      9点で数値Sylvester照合一致・既知値 Res(Φ5,Φ5')=125・Res(x⁴−1,4x³)=−256 で
+      実装検証）の gcd=非零定数 → 特異点なし。
+      ※ 4次判別式の項リスト公式はランダム4次式で数値Sylvesterと不一致
+      （差864）を確認したため破棄し、全て多項式Sylvester直接計算に統一した。
+    - **結論（全称）**: C は ℚ既約・非特異な平面4次曲線 → 種数3。
+      Faltingsより C(ℚ) 有限 → **zeroJ例外 m は有限集合**。ただし
+      C(ℚ) 完全決定（=例外ゼロ証明）は未解決。無限遠点 [1:2:0] ∈ C(ℚ)。
+      次の攻撃路: Chabauty型手法・Mordell-Weil sieve・種数1被覆の降下。
+
+### Addendumの主成果
+
+- **zeroJ曲線 = 種数3のℚ既約・非特異平面4次曲線（全称・機械検証）**。
+  Faltings適用で zeroJ例外の有限性を確定。局所法（p≤500全素数可解+ℤ₂解）
+  の全称的不可も記録。K1936 item に Addendum 1 として反映。

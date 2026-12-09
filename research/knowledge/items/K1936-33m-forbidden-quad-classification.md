@@ -3,7 +3,7 @@ id: K1936
 title: "B(3,3,m)禁止4点組の完全分類定理（全称）: 禁止組は(a)4同列・(b)2+2対和一致・(c)スライス2+1+1（K1933条件）・(d)対角線2+1+1（新規±16条件）・(e)4列分散（15 D4軌道・差分座標ディオファントス条件: 矩形bc=0・乗積=−1型3種・ペル型3種(b²+4bc+c²=−2, c²−6bc+6b²=1, 10b²−8bc+c²=1)・退化2直線族・零軌道2種）の5型のみ。Q=9C(m,4)+36Σ_s N_s²+3C₂₃(m)+E(m)+F(m)、F(m)=10(2m²−m)+72(m−2)+4N_C+8N_D+4N_E+8N_F（ペル計数）。共円条件多項式P4=Q·Rの厳密因数分解（R正定値）で全称証明。Q(3,3,3..5)=468/1117/1981はcensus較正済み・Q(3,3,6..30)初確定"
 kind: theorem
 status: proved
-topics: [circle-4, collinear-4, 3d-box, classification, closed-form, number-theory, pell-equation, diophantine-quadratic, d4-orbits, sum-of-two-squares, combinatorial-model]
+topics: [circle-4, collinear-4, 3d-box, classification, closed-form, number-theory, pell-equation, diophantine-quadratic, d4-orbits, sum-of-two-squares, combinatorial-model, algebraic-curve, genus-3, faltings, local-solvability]
 aliases: [33m forbidden quad classification, five-type theorem 33m, quads closed form 33m, diagonal slice algebraic conditions, pell family num quads, F-orbit diophantine conditions, zero orbit positivity]
 relations:
 - type: related
@@ -31,6 +31,12 @@ artifacts:
 - path: research/experiments/33m-forbidden-quad-classification-20261209/output/fmodel_xcheck.log
   role: data
   note: 検証結果。15軌道×m=3..12でモデルと幾何の完全一致・m=8..12全成分OK
+- path: research/experiments/33m-forbidden-quad-classification-20261209/scripts/zeroj_geometry.js
+  role: code
+  note: Addendum 1。zeroJ曲線のℚ既約性・非特異性の厳密確定（BigInt有理数演算・多項式Sylvester行列式・9点数値照合・既知値検証）。種数3・Faltings有限性の元データ
+- path: research/experiments/33m-forbidden-quad-classification-20261209/scripts/zeroj_modp.js
+  role: code
+  note: Addendum 1。zeroJ曲線の𝔽_p可解性走査（p≤500全素数・EMPTYなし）→局所障害法の全称的不可
 - path: research/experiments/33m-forbidden-quad-classification-20261209/README.md
   role: doc
   note: 実験一式の説明・軌道条件表・Q表・MANIFEST-sha256
@@ -152,5 +158,44 @@ m=3,4,5 は公表census値と一致（較正）。表は実験README参照。
 - (3,3,m) の s・容量・Grundy の組合せ化の足場（K1931と同様の位置づけ）。
 - numC/numD/numF のペル計数は ℚ(√3)・ℚ(√6) の単数群で構造化できる可能性
   （K1934のランプ分解との関連は要調査）。
-- zeroJ の4次曲線 P4'(k,c)=0 の整数点不存在: 未解決課題（ℤ₂解存在済み・
-  実漸近分枝あり。種数1ならSiegelで有限、効率的判定が残る）。
+- zeroJ の4次曲線 P4'(k,c)=0 の整数点不存在: Addendum 1 参照。曲線は
+  ℚ既約・非特異・種数3と確定し、Faltingsより整数解は有限個・zeroJの例外 m
+  は有限集合（全称）。C(ℚ) の完全決定（例外ゼロの証明）が残る未解決課題。
+
+## Addendum 1（2026-12-09）: zeroJ曲線の代数幾何 — 種数3・Faltings有限性・局所法不可
+
+zeroJ軌道の寄与 N_J(m)=0 の一般証明に必要な、4次曲線 C: P4'(k,c)=0
+（斉次化 F(K,C,Z)・b=2k 座標）の代数幾何的性質を厳密確定した
+（zeroj_geometry.js・BigInt有理数演算・全機械検証）:
+
+1. **ℚ既約性（全称）**: 主形式（斉次4次部分）は
+   4(2K−C)(8K³−11K²C+7KC²−2C³) と因数分解され（数値検証一致）、3次因子は
+   有理根なしでℚ既約。F のℚ-分解は 1+3 または 2+2 のみ可能。
+   1+3 分割の線形因子は主形式の (2K−C) に比例するため (2K−C+λZ) の形
+   （λ∈ℚ）が必要だが、F(K,2K+λZ,Z) =
+   8λK³Z+(28λ²+24)K²Z²+(20λ³+24λ)KZ³+(8λ⁴+20λ²+12)Z⁴
+   （数値検証・全点一致）のλ-係数4多項式 L1=8λ, L2=28λ²+24, L3=20λ³+24λ,
+   L4=8λ⁴+20λ²+12 の gcd は非零定数 → 共通根なし。2+2 分割は
+   (2K−C)×既約3次 を2次×2次に分割できず不可能。→ **F は ℚ 上既約**。
+2. **非特異性（全称・ℂ上）**: 無限遠は f(t)=64t⁴−120t³+100t²−44t+8 の
+   平方自由性（gcd(f,f')=非零定数・機械計算）で特異点なし。アフィン特異点の
+   c座標は Res_k(F,∂F/∂k) と Res_k(F,∂F/∂c)（いずれも次数12のc-多項式・
+   多項式Sylvester行列式で厳密計算・c=0,1,2,3,5,7,11,−2,−5 の9点で数値
+   Sylvesterと一致・既知値 Res(Φ5,Φ5')=125・Res(x⁴−1,4x³)=−256 で
+   実装検証）の共通根だが、gcd = 非零定数 → **アフィン特異点なし**。
+3. **種数3とFaltings有限性（全称）**: ℚ既約・非特異な平面4次曲線の幾何種数
+   は g=(4−1)(4−2)/2=3。Faltings（Mordell予想）より C(ℚ) は有限。
+   → **N_J(m)>0 なる m の集合は有限**（zeroJ例外の有限性・全称主張）。
+   ただし C(ℚ) の完全決定は含まない（m≤1001 は走査で既に除外済み）。
+4. **局所法の全称的不可**: p≤500 の全素数で 𝔽_p アフィン解が存在
+   （zeroj_modp.js・EMPTY素数なし: p=2:4解, p=3:5解, p=5:12解, p=7:6解,
+   p=11:18解, p=13:10解, …）し、ℤ₂ にも解が存在（zeroj_padic.js）。
+   → 合同式・局所障害法では zeroJ の非存在を原理的に証明不可能。
+5. **無限遠点**: [1:2:0] ∈ C(ℚ)（f(1/2)=0・非特異）。C(ℚ)≠∅ かつ種数3
+   なので、次の攻撃路は Chabauty型手法・Mordell-Weil sieve・被覆曲線の
+   降下（種数1の被覆でSiegel適用）。
+
+検証の区別: (1)(2) は係数レベルの厳密計算（有限計算だが全称結論を導く形式
+証明）、(3) は Faltings 定理（文献事実）の適用、(4) は有限素数走査
+（p>500 は走査外だが ℤ₂ 解の存在が局所法の失敗を全称的に保証）、
+N_J(m)=0 自体は引き続き |k|,|c|≤1000 走査（m≤1001）のみが無条件。
