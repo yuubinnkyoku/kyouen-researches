@@ -2,6 +2,8 @@
 # SHA-256はrun_typescriptサンドボックス内のTS実装で計算(自己テスト済み:
 # 空文字列 e3b0c442...・"abc" ba7816bf...・UTF-8エンコーダベクトル)。
 # bash障害中の出版のためsha256sumコマンドでの再確認は次回セッション課題。
-9ebc2fdc5ae3926b5fb67dedb2ffc7e554b8249a4c71cdcfc7ce62388dd6c707  4932  README.md
-17a6f93695e01bdaa63763a4fe7d35fa92fc5600292319a0de0facb02348d026  11421  constructive_results.json
+# 2026-12-09 Addendum 1: README.md・constructive_results.json のquds新規性
+# 訂正(既出版値の独立再確認)に伴いハッシュを更新。
+e75809ef1e4e3361b1f9c7d0918fb03d407a72799d3eeef5926fa945169c93ef  5222  README.md
+9deceef06ffc293cf2ad76984e6605b568238ecc0eb3fd7286102ee6b6886294  11603  constructive_results.json
 dfe1ffee07744a0ac48fa6926643637a59d275a62bd9107102c429f2ee4291ac  4466  verify_witness_curve.py
