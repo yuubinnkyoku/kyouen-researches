@@ -1,0 +1,67 @@
+# quartet_master.js - quartet bilinear identities reduce to the master identity (K1948 update kit, s11 2026-12-09)
+# input: branches_110.txt sha256=e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6
+# branches parsed: 110
+
+== S1: tau(neg)=-(p-q)/(p+q), tau(pos)=(p+q)/(p-q) vs sigma0/mu on all 110 branches ==
+OK 110 tau parameter formula checks; S1_BAD=0
+
+== S2: master identity 18*p1q1*p2q2 - s1^2*s2^2 = 9*G1^2 (k=1) for Q1, Q2, DEG ==
+  Q1: 18*53*41*33973*17876 - 94^2*51849^2 = 36; 9*G1^2 = 36; G1=2  HOLDS
+  Q2: 18*65*41*46804*28013 - 106^2*74817^2 = 36; 9*G1^2 = 36; G1=2  HOLDS
+  DEG: 18*1*1*5*4 - 2^2*9^2 = 36; 9*G1^2 = 36; G1=2  HOLDS
+OK 3 master identity checks; S2_BAD=0
+
+== S3: (A)/(B) on-branch chain + w/r bilinear identities vs published table min points ==
+  Q1: common w=-812301; r(neg(53,41))=756559 = den(tau N1)*num(tau N2) = 47*16097; r(neg(33973,17876))=311094 = num(tau N1)*den(tau N2) = 6*51849; table w match: true, |r| match: true
+  Q2: common w=-1321767; r(neg(65,41))=995923 = den(tau N1)*num(tau N2) = 53*18791; r(neg(46804,28013))=897804 = num(tau N1)*den(tau N2) = 12*74817; table w match: true, |r| match: true
+  DEG: common w=-3; r(neg(1,1))=1 = den(tau N1)*num(tau N2) = 1*1; r(neg(5,4))=0 = num(tau N1)*den(tau N2) = 0*9; table w match: true, |r| match: true
+OK 12 (A)/(B) on-branch + table identity checks; S3_BAD=0
+
+== S4: monomial map images = pos collision points; common pos w = n1*n2; crossed r ==
+  Q1: pos common w=96582 (=n1*n2=6*16097); r(pos(65,29))=-311094=-n1*den(tau N2); r(pos(16690,593))=-756559=-den(tau N1)*n2; table w match: true, |r| match: true
+  Q2: pos common w=225492 (=n1*n2=12*18791); r(pos(89,17))=-897804=-n1*den(tau N2); r(pos(21865,3074))=-995923=-den(tau N1)*n2; table w match: true, |r| match: true
+  DEG: P1 degenerate (Phi(neg(1,1)) has c'=0); pos-side skipped (K1948: partial structure)
+OK 8 monomial image + pos table identity checks; S4_BAD=0
+
+== S5: spans from master equation d2 roots; shared neg span; crossed pos spans ==
+  Q1: span(neg(53,41))=891686 span(neg(33973,17876))=891686 shared=true; d2 roots N1: 891686(span 891686), 677174(span 891686)
+  Q1: span(pos(65,29))=311094 = |r(neg(33973,17876))|=311094: true; span(pos(16690,593))=756559 = |r(neg(53,41))|=756559: true
+  Q2: span(neg(65,41))=1495001 span(neg(46804,28013))=1495001 shared=true; d2 roots N1: 1495001(span 1495001), 822689(span 1495001)
+  Q2: span(pos(89,17))=897804 = |r(neg(46804,28013))|=897804: true; span(pos(21865,3074))=995923 = |r(neg(65,41))|=995923: true
+  DEG: span(neg(1,1))=3 span(neg(5,4))=3 shared=true; d2 roots N1: 1(span 3), 1(span 3)
+OK 17 span checks (master equation recompute + shared/crossed); S5_BAD=0
+
+== S6: search all neg-neg census pairs for master identity hits (both variants, both orientations) ==
+ordered pairs tested: 2352; master identity hits: 7
+  KNOWN neg(1,1)|neg(5,4) k=1: w=-3 r(neg(1,1))=1 r(neg(5,4))=0 on-branch A/B: true/true spans A:3/3 B:3/3
+  NEW neg(25,13)|neg(5,4) k=1: w=-57 r(neg(25,13))=19 r(neg(5,4))=54 on-branch A/B: true/true spans A:62/62 B:62/62
+  NEW neg(949,493)|neg(5,4) k=1: w=-2163 r(neg(949,493))=721 r(neg(5,4))=2052 on-branch A/B: true/true spans A:2354/2354 B:2354/2354
+  NEW neg(36037,18721)|neg(5,4) k=1: w=-82137 r(neg(36037,18721))=27379 r(neg(5,4))=77922 on-branch A/B: true/true spans A:89390/89390 B:89390/89390
+  KNOWN neg(53,41)|neg(33973,17876) k=1: w=-812301 r(neg(53,41))=756559 r(neg(33973,17876))=311094 on-branch A/B: true/true spans A:891686/891686 B:891686/891686
+  KNOWN neg(65,41)|neg(46804,28013) k=1: w=-1321767 r(neg(65,41))=995923 r(neg(46804,28013))=897804 on-branch A/B: true/true spans A:1495001/1495001 B:1495001/1495001
+  KNOWN neg(1368457,710905)|neg(5,4) k=1: w=-3119043 r(neg(1368457,710905))=1039681 r(neg(5,4))=2958984 on-branch A/B: true/true spans A:3394466/3394466 B:3394466/3394466
+OK 14 hit chain on-branch checks; S6_BAD=0; NEW hits beyond known collisions: 3
+
+== S6b: Pell-type reformulation A2*s1^2 - 9*p2q2*t1^2 = 18*G1^2 + side conditions (3|s2, G2=1) ==
+  neg(1,1)|neg(5,4): A2=18 Pell-type HOLDS; 3|s2:true; G2=1
+  neg(25,13)|neg(5,4): A2=18 Pell-type HOLDS; 3|s2:true; G2=1
+  neg(949,493)|neg(5,4): A2=18 Pell-type HOLDS; 3|s2:true; G2=1
+  neg(36037,18721)|neg(5,4): A2=18 Pell-type HOLDS; 3|s2:true; G2=1
+  neg(53,41)|neg(33973,17876): A2=89074530 Pell-type HOLDS; 3|s2:true; G2=1
+  neg(65,41)|neg(46804,28013): A2=604917090 Pell-type HOLDS; 3|s2:true; G2=1
+  neg(1368457,710905)|neg(5,4): A2=18 Pell-type HOLDS; 3|s2:true; G2=1
+OK 14 Pell-type reformulation + side conditions; S6b_BAD=0
+
+== S7: Pell family s^2-10t^2=4 (recurrence (s,t)->(19s+60t, 6s+19t)): full quartet theorem ==
+  n=0: neg(1,1) (P1 degenerate); w_neg=-3 w_pos=0; spans N1/N2=3 P1=- P2=2; on-branch N1:true N2:true P2:true
+  n=1: neg(25,13) / pos(37,1); w_neg=-57 w_pos=6; spans N1/N2=62 P1=54 P2=19; on-branch N1:true N2:true P1:true P2:true
+  n=2: neg(949,493) / pos(1405,37); w_neg=-2163 w_pos=228; spans N1/N2=2354 P1=2052 P2=721; on-branch N1:true N2:true P1:true P2:true
+  n=3: neg(36037,18721) / pos(53353,1405); w_neg=-82137 w_pos=8658; spans N1/N2=89390 P1=77922 P2=27379; on-branch N1:true N2:true P1:true P2:true
+  n=4: neg(1368457,710905) / pos(2026009,53353); w_neg=-3119043 w_pos=328776; spans N1/N2=3394466 P1=2958984 P2=1039681; on-branch N1:true N2:true P1:true P2:true
+  n=5: neg(51965329,26995669) / pos(76934989,2026009); w_neg=-118441497 w_pos=12484830; spans N1/N2=128900318 P1=112363470 P2=39480499; on-branch N1:true N2:true P1:true P2:true  [BEYOND-CENSUS PREDICTION]
+  n=6: neg(1973314045,1025124517) / pos(2921503573,76934989); w_neg=-4497657843 w_pos=474094764; spans N1/N2=4894817618 P1=4266852876 P2=1499219281; on-branch N1:true N2:true P1:true P2:true  [BEYOND-CENSUS PREDICTION]
+OK 89 Pell family theorem checks (n=0..6, closed-form roots, span formulas, census match n<=4); S7_BAD=0
+
+== FINAL ==
+TOTAL_BAD=0
+QUARTET_MASTER_PASS
