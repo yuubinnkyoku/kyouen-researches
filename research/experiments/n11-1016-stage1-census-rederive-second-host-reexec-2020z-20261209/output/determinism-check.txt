@@ -1,0 +1,6 @@
+determinism check (two consecutive runs, same staged inputs, second host)
+report.txt:          byte-identical  sha256=507e504b22570039647dc79cceec8d243319ecf6b14b8b8b0a1f52fb83006c88
+stage1-summary.csv:  byte-identical  sha256=b59e121000628a80cad788910b7a3f04791572e10f094b39e443ccd6c7abe186
+diff run1 run2: empty (both files)
+conclusion: deterministic; STAGE1_REDERIVE_OK=159 STAGE1_REDERIVE_BAD=0 both runs
+note: identical values to the 1955z kit's own verify/determinism-check.txt
