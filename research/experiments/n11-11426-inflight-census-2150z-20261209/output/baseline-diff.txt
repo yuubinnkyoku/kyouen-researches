@@ -1,0 +1,366 @@
+7,9c7,10
+< STATE P5.preanalysis-kit absent from the repo checkout (git pull main; the S-block table below carries the expectations itself)
+< STATE P6.k18cal-gate-ok absent (lane not yet calibrated/launched)
+< STATE P7.k18cal-third absent (no calibration file on this lane; exact pin deferred to a mount session)
+---
+> PASS P5.preanalysis-kit-pin
+> PASS P6.k18cal-gate-ok
+> PASS P7.k18cal-third-exact
+> PASS P7.k18cal-third-fleet-identical-5746-wall-excluded
+13c14,17
+< STATE P11.per-lane-predictions-pin absent (preanalysis checklist step 3: publish it BEFORE launch, quoting dec6716e)
+---
+> PASS P11.prediction-file-r7783
+> PASS P11.prediction-file-r7785
+> PASS P11.prediction-file-r7786
+> PASS P11.prediction-file-r7819
+16c20,29
+< STATE r7781 PENDING (driver has not reached)
+---
+> PASS T1.7781.done-format
+> PASS T2.7781.gate-4pass-at-max-budget
+> PASS T3.7781.gate-node-exact-at-max
+> PASS T4.7781.done-vs-replay
+> PASS T6.7781.pp-err-empty
+> PASS T7.7781.third-AB-identical@15000000
+> PASS T8.7781.third-done-prefix
+> PASS T8.7781.third-done-suffix
+> PASS T9.7781.two-impl-agreement
+> STATE r7781 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+18c31,40
+< STATE r7782 PENDING (driver has not reached)
+---
+> PASS T1.7782.done-format
+> PASS T2.7782.gate-4pass-at-max-budget
+> PASS T3.7782.gate-node-exact-at-max
+> PASS T4.7782.done-vs-replay
+> PASS T6.7782.pp-err-empty
+> PASS T7.7782.third-AB-identical@15000000
+> PASS T8.7782.third-done-prefix
+> PASS T8.7782.third-done-suffix
+> PASS T9.7782.two-impl-agreement
+> STATE r7782 CLOSED (gate 1 == third 1 decisive; 4/4 node-exact + pair-identical)
+20c42,54
+< STATE r7783 PENDING (driver has not reached)
+---
+> PASS T1.7783.done-format
+> PASS T2.7783.gate-4pass-at-max-budget
+> PASS T3.7783.gate-node-exact-at-max
+> PASS T4.7783.done-vs-replay
+> PASS T5.7783.esc-15000000-4pass
+> PASS T5.7783.esc-15000000-node-exact
+> PASS T5.7783.esc-15000000-indef
+> PASS T6.7783.pp-err-empty
+> PASS T7.7783.third-AB-identical@30000000
+> PASS T8.7783.third-done-prefix
+> PASS T8.7783.third-done-suffix
+> PASS T9.7783.two-impl-agreement
+> STATE r7783 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+22c56,68
+< STATE r7784 PENDING (driver has not reached)
+---
+> PASS T1.7784.done-format
+> PASS T2.7784.gate-4pass-at-max-budget
+> PASS T3.7784.gate-node-exact-at-max
+> PASS T4.7784.done-vs-replay
+> PASS T5.7784.esc-15000000-4pass
+> PASS T5.7784.esc-15000000-node-exact
+> PASS T5.7784.esc-15000000-indef
+> PASS T6.7784.pp-err-empty
+> PASS T7.7784.no-B-expected-indef@30000000
+> PASS T8.7784.third-done-prefix
+> PASS T8.7784.third-indef-nodes
+> PASS T9.7784.third-indef-format
+> STATE r7784 TWO-IMPL-OPEN (gate 1 decisive @30000000, third indef @30000000; external battery path)
+24c70,79
+< STATE r7785 PENDING (driver has not reached)
+---
+> PASS T1.7785.done-format
+> PASS T2.7785.gate-4pass-at-max-budget
+> PASS T3.7785.gate-node-exact-at-max
+> PASS T4.7785.done-vs-replay
+> PASS T6.7785.pp-err-empty
+> PASS T7.7785.third-AB-identical@15000000
+> PASS T8.7785.third-done-prefix
+> PASS T8.7785.third-done-suffix
+> PASS T9.7785.two-impl-agreement
+> STATE r7785 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+26c81,90
+< STATE r7786 PENDING (driver has not reached)
+---
+> PASS T1.7786.done-format
+> PASS T2.7786.gate-4pass-at-max-budget
+> PASS T3.7786.gate-node-exact-at-max
+> PASS T4.7786.done-vs-replay
+> PASS T6.7786.pp-err-empty
+> PASS T7.7786.third-AB-identical@15000000
+> PASS T8.7786.third-done-prefix
+> PASS T8.7786.third-done-suffix
+> PASS T9.7786.two-impl-agreement
+> STATE r7786 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+28c92,101
+< STATE r7787 PENDING (driver has not reached)
+---
+> PASS T1.7787.done-format
+> PASS T2.7787.gate-4pass-at-max-budget
+> PASS T3.7787.gate-node-exact-at-max
+> PASS T4.7787.done-vs-replay
+> PASS T6.7787.pp-err-empty
+> PASS T7.7787.third-AB-identical@15000000
+> PASS T8.7787.third-done-prefix
+> PASS T8.7787.third-done-suffix
+> PASS T9.7787.two-impl-agreement
+> STATE r7787 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+30c103,112
+< STATE r7788 PENDING (driver has not reached)
+---
+> PASS T1.7788.done-format
+> PASS T2.7788.gate-4pass-at-max-budget
+> PASS T3.7788.gate-node-exact-at-max
+> PASS T4.7788.done-vs-replay
+> PASS T6.7788.pp-err-empty
+> PASS T7.7788.third-AB-identical@15000000
+> PASS T8.7788.third-done-prefix
+> PASS T8.7788.third-done-suffix
+> PASS T9.7788.two-impl-agreement
+> STATE r7788 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+32c114,123
+< STATE r7789 PENDING (driver has not reached)
+---
+> PASS T1.7789.done-format
+> PASS T2.7789.gate-4pass-at-max-budget
+> PASS T3.7789.gate-node-exact-at-max
+> PASS T4.7789.done-vs-replay
+> PASS T6.7789.pp-err-empty
+> PASS T7.7789.third-AB-identical@15000000
+> PASS T8.7789.third-done-prefix
+> PASS T8.7789.third-done-suffix
+> PASS T9.7789.two-impl-agreement
+> STATE r7789 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+34c125,134
+< STATE r7790 PENDING (driver has not reached)
+---
+> PASS T1.7790.done-format
+> PASS T2.7790.gate-4pass-at-max-budget
+> PASS T3.7790.gate-node-exact-at-max
+> PASS T4.7790.done-vs-replay
+> PASS T6.7790.pp-err-empty
+> PASS T7.7790.third-AB-identical@15000000
+> PASS T8.7790.third-done-prefix
+> PASS T8.7790.third-done-suffix
+> PASS T9.7790.two-impl-agreement
+> STATE r7790 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+36c136,145
+< STATE r7791 PENDING (driver has not reached)
+---
+> PASS T1.7791.done-format
+> PASS T2.7791.gate-4pass-at-max-budget
+> PASS T3.7791.gate-node-exact-at-max
+> PASS T4.7791.done-vs-replay
+> PASS T6.7791.pp-err-empty
+> PASS T7.7791.third-AB-identical@15000000
+> PASS T8.7791.third-done-prefix
+> PASS T8.7791.third-done-suffix
+> PASS T9.7791.two-impl-agreement
+> STATE r7791 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+38c147,156
+< STATE r7792 PENDING (driver has not reached)
+---
+> PASS T1.7792.done-format
+> PASS T2.7792.gate-4pass-at-max-budget
+> PASS T3.7792.gate-node-exact-at-max
+> PASS T4.7792.done-vs-replay
+> PASS T6.7792.pp-err-empty
+> PASS T7.7792.third-AB-identical@15000000
+> PASS T8.7792.third-done-prefix
+> PASS T8.7792.third-done-suffix
+> PASS T9.7792.two-impl-agreement
+> STATE r7792 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+40c158,167
+< STATE r7793 PENDING (driver has not reached)
+---
+> PASS T1.7793.done-format
+> PASS T2.7793.gate-4pass-at-max-budget
+> PASS T3.7793.gate-node-exact-at-max
+> PASS T4.7793.done-vs-replay
+> PASS T6.7793.pp-err-empty
+> PASS T7.7793.third-AB-identical@15000000
+> PASS T8.7793.third-done-prefix
+> PASS T8.7793.third-done-suffix
+> PASS T9.7793.two-impl-agreement
+> STATE r7793 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+42c169,178
+< STATE r7794 PENDING (driver has not reached)
+---
+> PASS T1.7794.done-format
+> PASS T2.7794.gate-4pass-at-max-budget
+> PASS T3.7794.gate-node-exact-at-max
+> PASS T4.7794.done-vs-replay
+> PASS T6.7794.pp-err-empty
+> PASS T7.7794.third-AB-identical@15000000
+> PASS T8.7794.third-done-prefix
+> PASS T8.7794.third-done-suffix
+> PASS T9.7794.two-impl-agreement
+> STATE r7794 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+44c180,189
+< STATE r7795 PENDING (driver has not reached)
+---
+> PASS T1.7795.done-format
+> PASS T2.7795.gate-4pass-at-max-budget
+> PASS T3.7795.gate-node-exact-at-max
+> PASS T4.7795.done-vs-replay
+> PASS T6.7795.pp-err-empty
+> PASS T7.7795.third-AB-identical@15000000
+> PASS T8.7795.third-done-prefix
+> PASS T8.7795.third-done-suffix
+> PASS T9.7795.two-impl-agreement
+> STATE r7795 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+46c191,200
+< STATE r7796 PENDING (driver has not reached)
+---
+> PASS T1.7796.done-format
+> PASS T2.7796.gate-4pass-at-max-budget
+> PASS T3.7796.gate-node-exact-at-max
+> PASS T4.7796.done-vs-replay
+> PASS T6.7796.pp-err-empty
+> PASS T7.7796.third-AB-identical@15000000
+> PASS T8.7796.third-done-prefix
+> PASS T8.7796.third-done-suffix
+> PASS T9.7796.two-impl-agreement
+> STATE r7796 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+48c202,211
+< STATE r7797 PENDING (driver has not reached)
+---
+> PASS T1.7797.done-format
+> PASS T2.7797.gate-4pass-at-max-budget
+> PASS T3.7797.gate-node-exact-at-max
+> PASS T4.7797.done-vs-replay
+> PASS T6.7797.pp-err-empty
+> PASS T7.7797.third-AB-identical@15000000
+> PASS T8.7797.third-done-prefix
+> PASS T8.7797.third-done-suffix
+> PASS T9.7797.two-impl-agreement
+> STATE r7797 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+50c213,222
+< STATE r7798 PENDING (driver has not reached)
+---
+> PASS T1.7798.done-format
+> PASS T2.7798.gate-4pass-at-max-budget
+> PASS T3.7798.gate-node-exact-at-max
+> PASS T4.7798.done-vs-replay
+> PASS T6.7798.pp-err-empty
+> PASS T7.7798.third-AB-identical@15000000
+> PASS T8.7798.third-done-prefix
+> PASS T8.7798.third-done-suffix
+> PASS T9.7798.two-impl-agreement
+> STATE r7798 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+52c224,233
+< STATE r7799 PENDING (driver has not reached)
+---
+> PASS T1.7799.done-format
+> PASS T2.7799.gate-4pass-at-max-budget
+> PASS T3.7799.gate-node-exact-at-max
+> PASS T4.7799.done-vs-replay
+> PASS T6.7799.pp-err-empty
+> PASS T7.7799.third-AB-identical@15000000
+> PASS T8.7799.third-done-prefix
+> PASS T8.7799.third-done-suffix
+> PASS T9.7799.two-impl-agreement
+> STATE r7799 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+54c235,244
+< STATE r7800 PENDING (driver has not reached)
+---
+> PASS T1.7800.done-format
+> PASS T2.7800.gate-4pass-at-max-budget
+> PASS T3.7800.gate-node-exact-at-max
+> PASS T4.7800.done-vs-replay
+> PASS T6.7800.pp-err-empty
+> PASS T7.7800.third-AB-identical@15000000
+> PASS T8.7800.third-done-prefix
+> PASS T8.7800.third-done-suffix
+> PASS T9.7800.two-impl-agreement
+> STATE r7800 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+56c246,255
+< STATE r7801 PENDING (driver has not reached)
+---
+> PASS T1.7801.done-format
+> PASS T2.7801.gate-4pass-at-max-budget
+> PASS T3.7801.gate-node-exact-at-max
+> PASS T4.7801.done-vs-replay
+> PASS T6.7801.pp-err-empty
+> PASS T7.7801.third-AB-identical@15000000
+> PASS T8.7801.third-done-prefix
+> PASS T8.7801.third-done-suffix
+> PASS T9.7801.two-impl-agreement
+> STATE r7801 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+58c257,266
+< STATE r7802 PENDING (driver has not reached)
+---
+> PASS T1.7802.done-format
+> PASS T2.7802.gate-4pass-at-max-budget
+> PASS T3.7802.gate-node-exact-at-max
+> PASS T4.7802.done-vs-replay
+> PASS T6.7802.pp-err-empty
+> PASS T7.7802.third-AB-identical@15000000
+> PASS T8.7802.third-done-prefix
+> PASS T8.7802.third-done-suffix
+> PASS T9.7802.two-impl-agreement
+> STATE r7802 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+60c268,277
+< STATE r7803 PENDING (driver has not reached)
+---
+> PASS T1.7803.done-format
+> PASS T2.7803.gate-4pass-at-max-budget
+> PASS T3.7803.gate-node-exact-at-max
+> PASS T4.7803.done-vs-replay
+> PASS T6.7803.pp-err-empty
+> PASS T7.7803.third-AB-identical@15000000
+> PASS T8.7803.third-done-prefix
+> PASS T8.7803.third-done-suffix
+> PASS T9.7803.two-impl-agreement
+> STATE r7803 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+62c279,288
+< STATE r7804 PENDING (driver has not reached)
+---
+> PASS T1.7804.done-format
+> PASS T2.7804.gate-4pass-at-max-budget
+> PASS T3.7804.gate-node-exact-at-max
+> PASS T4.7804.done-vs-replay
+> PASS T6.7804.pp-err-empty
+> PASS T7.7804.third-AB-identical@15000000
+> PASS T8.7804.third-done-prefix
+> PASS T8.7804.third-done-suffix
+> PASS T9.7804.two-impl-agreement
+> STATE r7804 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+137c363,365
+< STATE r7783 PENDING (backward-dup obligation vs partner r1682 not yet measured)
+---
+> PASS S2.r7783.gate-done-node-exact
+> PASS S3.r7783.third-done-node-exact
+> STATE r7783 backward-dup obligation vs partner r1682 (class 5535) verified node-exact
+141c369,371
+< STATE r7785 PENDING (backward-dup obligation vs partner r1779 not yet measured)
+---
+> PASS S2.r7785.gate-done-node-exact
+> PASS S3.r7785.third-done-node-exact
+> STATE r7785 backward-dup obligation vs partner r1779 (class 6040) verified node-exact
+145c375,377
+< STATE r7786 PENDING (backward-dup obligation vs partner r6389 not yet measured)
+---
+> PASS S2.r7786.gate-done-node-exact
+> PASS S3.r7786.third-done-node-exact
+> STATE r7786 backward-dup obligation vs partner r6389 (class 8583) verified node-exact
+158c390,391
+< STATE S7.r7788 PENDING (cross-pair obligation vs r7721, class 9001)
+---
+> PASS S7.r7788-vs-r7721.gate-node-exact
+> PASS S7.r7788-vs-r7721.third-node-exact
+164,166c397,400
+< STATE S5.r7783 PENDING (30M escalation flag from dec6716e)
+< STATE S6.closeout-completeness LANE11426_DONE line not found (mid-lane run or lane log absent); PENDING=59 INFLIGHT=0 gate-done=0 third-done=0 recorded
+< SUMMARY CLOSEOUT11426V1_OK=31 BAD=0
+---
+> PASS S5.r7783-escalation-decisive-at-30M
+> NOTE S5.r7783 15M rung must appear as 4/4 INDET (T5 checks every rung below the decisive budget)
+> STATE S6.closeout-completeness LANE11426_DONE line not found (mid-lane run or lane log absent); PENDING=35 INFLIGHT=0 gate-done=24 third-done=24 recorded
+> SUMMARY CLOSEOUT11426V1_OK=270 BAD=0
