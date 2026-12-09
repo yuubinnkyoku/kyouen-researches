@@ -72,3 +72,18 @@ pinned script, same primaries, byte-equal verdict text.
 adoption-pending scratch; WIN/LOSS adjudication chain-owner only.
 check.py/build.py not executed (no repo checkout; disclosed per
 convention). Personal computer unreachable (scheduled task run).
+
+
+## Erratum (fixed in-commit, 14:2xZ)
+
+The first publication of output/r5853bat-run1.txt and run2.txt
+(commit 16fa4cee) accidentally dropped one PASS line
+("PASS B4_worklist_pin", 21 bytes) during transcription; the
+published files were 825 bytes instead of 846 and their git blob
+(05e0cdf4...) did not match the local run outputs
+(a129d50f...). Caught by the standard fetch-back blob comparison
+immediately after push. This commit restores the byte-exact run
+outputs (846 bytes, blob a129d50f...). The verdict arithmetic was
+unaffected in spirit but the published file was NOT the actual run
+output; the corrected files are. The r5849 outputs were verified
+byte-exact on first push (blob d6956033...).
