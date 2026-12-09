@@ -56,6 +56,7 @@ function popcount49(lo, hi) {
   return PC16[lo & 0xffff] + PC16[(lo >>> 16) & 0xffff] + PC16[hi & 0xffff] + PC16[(hi >>> 16) & 0x1ffff];
 }
 function himask(P) { const r = P - 32; return r <= 0 ? 0 : (r >= 32 ? 0xffffffff : ((1 << r) - 1)); }
+function lomask(P) { return P >= 32 ? 0xffffffff : ((1 << P) - 1); }
 
 function maskToPoints(lo, hi, N) {
   const pts = [];
@@ -152,7 +153,8 @@ function run(N, minSize, outdir, maxSeconds) {
       let slo = 0, shi = 0;
       for (let i = 0; i < L; i++) { const q = path_[i]; if (q < 32) slo |= 1 << q; else shi |= 1 << (q - 32); }
       if (c < 32) slo |= 1 << c; else shi |= 1 << (c - 32);
-      const availLo = (~(slo | nlo)) >>> 0, availHi = ((~(shi | nhi)) & HM) >>> 0;
+      const LM = lomask(P);
+      const availLo = (~(slo | nlo) & LM) >>> 0, availHi = ((~(shi | nhi)) & HM) >>> 0;
       const avail = popcount49(availLo, availHi);
       prog.visited[size]++;
       nodesVisited++;

@@ -17,6 +17,15 @@ relations:
 - type: related
   target: K2024
   note: 残件（G_10以下のテスト・小成分の調査）を完了した計算項目
+- type: related
+  target: K2025
+  note: G_3普遍連結定理により本項目の「最小k」の枠組みを修正
+- type: related
+  target: K2026
+  note: stranded極大11石の幾何学的特徴付け（55 D4軌道）と小盤G_kセンサス
+- type: related
+  target: K2027
+  note: 臨界点定理とstranded全数のminBlock>=2
 artifacts:
 - path: research/log/discovery-cycles/DISCOVERY_CORNER_GATE_AND_COMPONENTS.md
   role: source
@@ -50,4 +59,4 @@ New finite evidence (K2024, independent implementation): the 2026-10-17 G_11 num
 
 Scope clarification: n=7 G_8 remains uncomputed (memory bound); maximal subsets of size < 9 (n=7) / < 7 (n=6) are out of scope (s_7=7). Status remains open (question kind); the n=6,7 finite cases of "G_10 and below / small components" are settled, other boards and n=7 G_8 remain.
 
-Next steps: n=7 G_8 (external-memory union-find); geometric characterization of the 428 stranded maximal-11; n-dependence of the minimal k with "all size>=k+1 in one component" (K_6-4 for n=6, K_7-5 for n=7).
+Next steps: n=7 G_8 (external-memory union-find). Update (same day, K2025/K2026/K2027): the geometric characterization of the 428 stranded maximal-11 is complete (55 D4 orbits = 52x8 + 3x4 with r180 stabilizer, 8 double-star pairs, all minBlock>=2), and the minimal-k framing is corrected: G_3 is connected on every board (K2025 proof), so the property holds from k=3; the correct invariant is k*(n)=max{k: P(k)} = 5 (n=4), 7 (n=5), 8 (n=6), >=9 (n=7, G_8 uncomputed).
