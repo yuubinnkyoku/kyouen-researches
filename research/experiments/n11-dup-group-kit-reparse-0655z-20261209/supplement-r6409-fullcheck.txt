@@ -1,0 +1,7 @@
+PASS r6409(8583)==r1898(14338)-gate-done gate .done '1 4003684 15000000' == '1 4003684 15000000' (node-exact, independent drivers)
+PASS r6409(8583)==r1898(14338)-gate-4pass 4/4 node-exact both sides result=1 nodes=4003684 cap=15000000
+PASS r6409(8583)==r1898(14338)-third-done third .done '1 4602586 15000000 pair-identical' == '1 4602586 15000000 pair-identical'
+PASS r6409(8583)==r1898(14338)-third-raws A-side raw fields identical third nodes=4602586
+PASS r5947(14170)==r597(13758)-gate-done gate .done '2 12769284 15000000' == '2 12769284 15000000'
+PASS r5947(14170)==r597(13758)-gate-4pass 4/4 node-exact both sides result=2 nodes=12769284 cap=15000000
+SUMMARY ok=6 bad=0
