@@ -1,0 +1,218 @@
+=== S0: input pins ===
+branches_110.txt sha256 = e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6 [PIN OK]
+analysis.log sha256 = 92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430 [PIN OK]
+search-1.log sha256 = f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf [PIN OK]
+search-2.log sha256 = e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4 [PIN OK]
+search-3.log sha256 = e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec [PIN OK]
+search-4.log sha256 = afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae [PIN OK]
+search-5.log sha256 = d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e [PIN OK]
+=== S1: branch table (110) ===
+branches parsed: 110
+gcd(C,pq)=1: 110/110; max v2(pq)=2
+=== S2: T4' effective-unit re-derivation ===
+impossible parsed: 15, candidates parsed: 95
+units re-derivation: 95/95; effUnits>=2: 95/95; lifts: 95/95; mixed: 95/95; 95+15=110 partition OK
+=== S3: 10x-window census verification (412 points) ===
+points parsed: 412
+totals: main=180 flip=180 both=48 neither=4 beyond=4
+=== S4: epsilon' (CF) + threshold classification ===
+PASS=9 OPEN=86
+PASS list: pos(37,1) pos(409,13) pos(1018,101) neg(33973,17876) pos(21865,3074) neg(2137,1220) neg(46804,28013) pos(5849,233) pos(8753,850)
+  OPEN neg(260,181) [period=110 epsdigits=72]
+  OPEN neg(100,89) [period=126 epsdigits=72]
+  OPEN neg(101,52) [period=38 epsdigits=25]
+  OPEN pos(53,17) [period=382 epsdigits=206]
+  OPEN neg(181,116) [period=138 epsdigits=77]
+  OPEN neg(1109,772) [period=614 epsdigits=323]
+  OPEN pos(1405,37) [period=370 epsdigits=235]
+  OPEN neg(949,493) [period=197 epsdigits=235]
+  OPEN pos(257,5) [period=766 epsdigits=409]
+  OPEN pos(229,13) [period=422 epsdigits=239]
+  OPEN neg(1949,1061) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(941,221) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(181,73) [period=634 epsdigits=350]
+  OPEN pos(85,13) [period=102 epsdigits=51]
+  OPEN pos(554,109) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(500,337) [period=42 epsdigits=36]
+  OPEN neg(2809,1921) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(577,145) [period=906 epsdigits=499]
+  OPEN pos(773,17) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(41,5) [period=94 epsdigits=52]
+  OPEN pos(365,149) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(257,148) [period=310 epsdigits=174]
+  OPEN pos(11629,1369) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(377,197) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(932,661) [period=1246 epsdigits=670]
+  OPEN pos(53353,1405) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(661,500) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(3809,3137) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(36037,18721) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(689,5) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(67076,46693) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(5473,1) [period=406 epsdigits=239]
+  OPEN neg(1972,1097) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(1109,857) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(1601,17) [period=550 epsdigits=281]
+  OPEN neg(2333,1636) [period=1558 epsdigits=789]
+  OPEN pos(65,29) [period=110 epsdigits=67]
+  OPEN pos(1465,2) [period=804 epsdigits=439]
+  OPEN pos(53954,5017) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(128644,98093) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(4373,3293) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(1525,337) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(286117,199172) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(8465,8356) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(28225,1261) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(89,17) [period=206 epsdigits=121]
+  OPEN pos(12385,109) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(2957,10) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(471745,99793) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(313921,113797) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(449,388) [period=302 epsdigits=171]
+  OPEN neg(252601,127513) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(2026009,53353) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(4181,3137) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(949,157) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(1338397,1020548) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(8149,949) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(142297,72164) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(24373,12356) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(9962,6997) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(9685,73) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(10933,3265) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(13108,9113) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(10996,7877) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(48281,11237) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(697,356) [period=462 epsdigits=245]
+  OPEN neg(5317,2965) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(54793,38132) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(43165,397) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(2992580,1533781) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(1097,593) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(449,233) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(247253,18833) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(17305348,12046613) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(823021,1537) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN neg(244,197) [period=266 epsdigits=155]
+  OPEN pos(301729,60817) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(2062141,205) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(121138,35369) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(8875105,825266) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(67405,17077) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(1313,521) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(46705,24578) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(45901,40933) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(2197,1945) [period>2000 eps>fib(2002)*sqrtD]
+  OPEN pos(639097,575521) [period>2000 eps>fib(2002)*sqrtD]
+=== S5: window-representative + T5 spot checks ===
+window-rep checked: 172, skipped (no eps'): 240, T5 spot checks: 172
+=== S6a: S4-lemma machine check (mixed patterns, 2 reps) ===
+mixed patterns: 566, reps factored: 1132, undecided: 0, S4 violations: 0
+=== S6b: z-class orbit-count bound vs known census orbits ===
+bound consistency: 95/95, unfactored: 0
+  pos(37,1) pts=8 known=4 bound=864 gap=860
+  neg(260,181) pts=4 known=2 bound=240 gap=238
+  neg(100,89) pts=4 known=4 bound=198 gap=194
+  neg(101,52) pts=4 known=4 bound=864 gap=860
+  pos(53,17) pts=4 known=2 bound=144 gap=142
+  neg(181,116) pts=4 known=4 bound=198 gap=194
+  neg(1109,772) pts=4 known=2 bound=432 gap=430
+  pos(1405,37) pts=4 known=2 bound=624 gap=622
+  neg(949,493) pts=4 known=2 bound=45 gap=43
+  pos(257,5) pts=4 known=2 bound=432 gap=430
+  pos(229,13) pts=4 known=2 bound=286 gap=284
+  neg(1949,1061) pts=4 known=4 bound=135 gap=131
+  pos(941,221) pts=4 known=4 bound=816 gap=812
+  pos(181,73) pts=4 known=2 bound=198 gap=196
+  pos(85,13) pts=4 known=2 bound=208 gap=206
+  pos(554,109) pts=4 known=4 bound=27 gap=23
+  neg(500,337) pts=4 known=4 bound=198 gap=194
+  neg(2809,1921) pts=4 known=4 bound=135 gap=131
+  pos(577,145) pts=4 known=4 bound=6732 gap=6728
+  pos(773,17) pts=4 known=2 bound=594 gap=592
+  pos(41,5) pts=8 known=4 bound=144 gap=140
+  pos(365,149) pts=4 known=4 bound=286 gap=282
+  neg(257,148) pts=4 known=2 bound=252 gap=250
+  pos(11629,1369) pts=4 known=2 bound=1782 gap=1780
+  neg(377,197) pts=4 known=4 bound=45 gap=41
+  neg(932,661) pts=4 known=4 bound=198 gap=194
+  pos(53353,1405) pts=4 known=2 bound=1782 gap=1780
+  neg(661,500) pts=4 known=2 bound=198 gap=196
+  neg(3809,3137) pts=4 known=2 bound=45 gap=43
+  neg(36037,18721) pts=4 known=2 bound=135 gap=133
+  pos(689,5) pts=4 known=4 bound=432 gap=428
+  neg(67076,46693) pts=4 known=2 bound=144 gap=142
+  pos(5473,1) pts=4 known=4 bound=6048 gap=6044
+  neg(1972,1097) pts=4 known=4 bound=432 gap=428
+  pos(1109,857) pts=4 known=4 bound=2592 gap=2588
+  pos(1601,17) pts=4 known=2 bound=816 gap=814
+  neg(2333,1636) pts=4 known=2 bound=420 gap=418
+  pos(65,29) pts=4 known=4 bound=144 gap=140
+  pos(1465,2) pts=4 known=2 bound=81 gap=79
+  pos(53954,5017) pts=4 known=4 bound=162 gap=158
+  neg(128644,98093) pts=4 known=4 bound=1296 gap=1292
+  pos(4373,3293) pts=4 known=2 bound=858 gap=856
+  pos(1525,337) pts=4 known=4 bound=594 gap=590
+  neg(286117,199172) pts=4 known=2 bound=432 gap=430
+  pos(409,13) pts=8 known=4 bound=432 gap=428
+  neg(8465,8356) pts=4 known=4 bound=594 gap=590
+  pos(28225,1261) pts=4 known=4 bound=1296 gap=1292
+  pos(1018,101) pts=8 known=4 bound=27 gap=23
+  neg(33973,17876) pts=4 known=1 bound=432 gap=431
+  pos(89,17) pts=8 known=8 bound=208 gap=200
+  pos(21865,3074) pts=4 known=1 bound=81 gap=80
+  pos(12385,109) pts=4 known=2 bound=1296 gap=1294
+  neg(2137,1220) pts=8 known=4 bound=144 gap=140
+  pos(2957,10) pts=4 known=4 bound=27 gap=23
+  neg(46804,28013) pts=4 known=1 bound=594 gap=593
+  pos(471745,99793) pts=4 known=2 bound=4284 gap=4282
+  pos(313921,113797) pts=4 known=2 bound=1782 gap=1780
+  neg(449,388) pts=4 known=4 bound=198 gap=194
+  neg(252601,127513) pts=4 known=2 bound=810 gap=808
+  pos(2026009,53353) pts=4 known=2 bound=7344 gap=7342
+  pos(4181,3137) pts=4 known=2 bound=432 gap=430
+  pos(949,157) pts=4 known=2 bound=624 gap=622
+  neg(1338397,1020548) pts=4 known=4 bound=3888 gap=3884
+  pos(8149,949) pts=4 known=4 bound=1680 gap=1676
+  neg(142297,72164) pts=4 known=4 bound=990 gap=986
+  neg(24373,12356) pts=4 known=2 bound=1296 gap=1294
+  pos(9962,6997) pts=4 known=4 bound=27 gap=23
+  pos(9685,73) pts=4 known=2 bound=594 gap=592
+  pos(10933,3265) pts=4 known=4 bound=594 gap=590
+  neg(13108,9113) pts=4 known=4 bound=198 gap=194
+  neg(10996,7877) pts=4 known=2 bound=252 gap=250
+  pos(48281,11237) pts=4 known=4 bound=1386 gap=1382
+  neg(697,356) pts=4 known=4 bound=252 gap=248
+  neg(5317,2965) pts=4 known=4 bound=45 gap=41
+  neg(54793,38132) pts=4 known=4 bound=2160 gap=2156
+  pos(43165,397) pts=4 known=4 bound=1734 gap=1730
+  neg(2992580,1533781) pts=4 known=4 bound=1080 gap=1076
+  neg(1097,593) pts=4 known=4 bound=75 gap=71
+  pos(5849,233) pts=8 known=4 bound=1122 gap=1118
+  pos(449,233) pts=4 known=4 bound=286 gap=282
+  pos(247253,18833) pts=4 known=4 bound=2754 gap=2750
+  neg(17305348,12046613) pts=4 known=2 bound=18144 gap=18142
+  pos(823021,1537) pts=4 known=4 bound=1296 gap=1292
+  neg(244,197) pts=4 known=4 bound=1440 gap=1436
+  pos(301729,60817) pts=4 known=2 bound=14688 gap=14686
+  pos(2062141,205) pts=4 known=2 bound=4284 gap=4282
+  pos(121138,35369) pts=4 known=4 bound=27 gap=23
+  pos(8875105,825266) pts=4 known=4 bound=81 gap=77
+  pos(8753,850) pts=8 known=4 bound=27 gap=23
+  pos(67405,17077) pts=4 known=4 bound=858 gap=854
+  pos(1313,521) pts=4 known=2 bound=624 gap=622
+  pos(46705,24578) pts=4 known=4 bound=81 gap=77
+  pos(45901,40933) pts=4 known=4 bound=858 gap=854
+  pos(2197,1945) pts=4 known=2 bound=432 gap=430
+  pos(639097,575521) pts=4 known=2 bound=624 gap=622
+=== S6c: countPP brute-force cross-check ===
+brute-forced prime powers: 1553, mismatches: 0
+=== S7: family pairing identities + summary ===
+pair pos(21865,3074) <-> neg(46804,28013): aL(pos(21865,3074)) == pq(neg(46804,28013)) : OK
+pair pos(1018,101) <-> neg(2137,1220): aL(pos(1018,101)) == pq(neg(2137,1220)) : OK
+pair pos(16690,593) <-> neg(33973,17876): aL(pos(16690,593)) == pq(neg(33973,17876)) : OK
+--- summary ---
+PASS (global neither-free by threshold): pos(37,1) pos(409,13) pos(1018,101) neg(33973,17876) pos(21865,3074) neg(2137,1220) neg(46804,28013) pos(5849,233) pos(8753,850)
+T4'-inverse counterexamples (effUnits>=2, globally no neither): 9
+mixed patterns: 566; S4 (z-side) obstruction possible: NO (violations=0, undecided reps=0)
+TOTAL_BAD=0
