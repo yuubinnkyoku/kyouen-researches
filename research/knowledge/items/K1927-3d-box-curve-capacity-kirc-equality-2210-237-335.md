@@ -89,3 +89,16 @@ capacity ≤ K_circ は常に成立（自明）。一方、構成的証人（con
   （scheduled task実行）。bash DB障害（2026-12-09T05:03Z〜）のため
   Node/Pythonは未実行（全計算はrun_typescriptサンドボックスのTS実装）。
 - K1927はAGENTS.md慣例の仮番号（K1926は並走k12行レーンが05:13Zに取得済みのため変更）。
+
+## Addendum 1（2026-12-09・同日夕：K1928出版に伴う訂正と拡張）
+
+- **訂正**: 本項目の「禁止組の確定値」(2,2,10)=1,900・(2,3,7)=1,466・(3,3,5)=1,981
+  は既出版値の独立再確認であった（cap_2_2_10.json・cap_2_3_7.json の
+  n_forbidden_quads・cat_big_3_3_5_slim.json。いずれも
+  dimensional-circle-kyouen-20261206）。本レーンのTS列挙はこれらと完全一致
+  （実装独立の十字検証）。本項目の新規性は容量のcensus-free確定・s上限・
+  証人移転観察にある。
+- **拡張**: K1928が本項目の3箱を含む2全称列
+  （capacity(2,2,m)=12 ∀m≥8・capacity(2,3,m)=min(m+7,18) ∀m≥5）を確定し、
+  census-free確定を7箱に拡張した。容量=K_circ一致は本項目の18箱から
+  2全称列+census-free 7箱へ拡張。
