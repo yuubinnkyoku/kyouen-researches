@@ -1,0 +1,23 @@
+# 11779-lane dup-partner predictions, pinned 2026-12-09 ~17:1xZ BEFORE launch
+# (lane staged unlaunched; launch strictly AFTER this pin is published on main).
+# Sources: preanalysis kit n11-next-lanes-preanalysis-1600z-20261209
+#   output/ranks3-5-backward-dup-pins.txt (sha256
+#   a61123b2b3a8c57ccb0b3e1e04a1a170ec30c4230acc95e12c20225248ae7b99,
+#   commits dec6716e + addenda 61d95637/ecab8add) for the 4 backward-dup rows;
+#   ranks35 cross-pair addendum (kit n11-ranks35-closeout-verifier-1650z-20261209
+#   input/ranks35-cross-pair-addendum.md) for the 2 cross-pairs.
+# Polarity: BACKWARD dup (partner already measured with a published raw).
+#   The lane's fresh measurement of each pinned row must reproduce the
+#   partner's verdict AND node count exactly (gate done and third done).
+# Backward-dup rows (partner values pinned; node-exact reproduction obligation):
+r7901: gate 2 6015947 15000000 + third 2 7117839 15000000 pair-identical (partner r1738 class 6040, key 1153484454560333824:544)
+r7903: gate 2 3089328 15000000 + third 2 3550888 15000000 pair-identical (partner r1697 class 5535, key 1152921504606912512:672)
+r7906: gate 2 4004771 15000000 + third 2 4650316 15000000 pair-identical (partner r6416 class 8583, key 1441152018197512192:131073)
+r7911: gate 2 2922363 15000000 + third 2 3323757 15000000 pair-identical (partner r1899 class 14338, key 1152921504606912544:544)
+# Cross-pair rows (BOTH sides unmeasured at this pin; NO verdict expectations;
+#   node-exact reproduction obligation on whichever side measures second;
+#   queue order 9001 -> 11426 -> 11779, so the 11779 side measures second):
+r7904 = r7679 (class 9001), key 1152921779484819456:544 -- pair A; 11779's r7904 must reproduce node-exactly once 9001 measures r7679 (backward for this lane under queue order)
+r7931 = r7822 (class 11426), key 1224979236083728384:131073 -- pair C; 11779's r7931 must reproduce node-exactly once 11426 measures r7822 (backward for this lane under queue order)
+# No verdict is consumed here; all rows remain adoption-pending scratch;
+# WIN/LOSS adjudication is chain-owner only. 11x11 empty board: UNKNOWN.

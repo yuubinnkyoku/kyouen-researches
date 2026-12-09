@@ -1,0 +1,23 @@
+# 9001-lane dup-partner predictions, pinned 2026-12-09 ~17:1xZ BEFORE launch
+# (lane staged unlaunched; launch strictly AFTER this pin is published on main).
+# Sources: preanalysis kit n11-next-lanes-preanalysis-1600z-20261209
+#   output/ranks3-5-backward-dup-pins.txt (sha256
+#   a61123b2b3a8c57ccb0b3e1e04a1a170ec30c4230acc95e12c20225248ae7b99,
+#   commits dec6716e + addenda 61d95637/ecab8add) for the 4 backward-dup rows;
+#   ranks35 cross-pair addendum (kit n11-ranks35-closeout-verifier-1650z-20261209
+#   input/ranks35-cross-pair-addendum.md) for the 2 cross-pairs.
+# Polarity: BACKWARD dup (partner already measured with a published raw).
+#   The lane's fresh measurement of each pinned row must reproduce the
+#   partner's verdict AND node count exactly (gate done and third done).
+# Backward-dup rows (partner values pinned; node-exact reproduction obligation):
+r7666: gate 1 5235335 15000000 + third 1 6066105 15000000 pair-identical (partner r1748 class 6040, key 1153484729438175232:544)
+r7667: gate 1 9724252 15000000 + third 1 11514405 15000000 pair-identical (partner r1709 class 5535, key 1152921779484753920:672)
+r7673: gate 2 3262828 15000000 + third 2 3772538 15000000 pair-identical (partner r1896 class 14338, key 1152921779484753952:544)
+r7693: gate 2 4816207 15000000 + third 2 5598757 15000000 pair-identical (partner r6407 class 8583, key 6052838036624900096:131072)
+# Cross-pair rows (BOTH sides unmeasured; NO verdict expectations; node-exact
+#   reproduction obligation on whichever side measures second; queue order
+#   9001 -> 11426 -> 11779, so the 9001 side measures first):
+r7679 = r7904 (class 11779), key 1152921779484819456:544 -- pair A; 11779's r7904 must reproduce node-exactly once 9001 measures r7679
+r7721 = r7788 (class 11426), key 5836665254511116288:131072 -- pair B; 11426's r7788 must reproduce node-exactly once 9001 measures r7721
+# No verdict is consumed here; all rows remain adoption-pending scratch;
+# WIN/LOSS adjudication is chain-owner only. 11x11 empty board: UNKNOWN.
