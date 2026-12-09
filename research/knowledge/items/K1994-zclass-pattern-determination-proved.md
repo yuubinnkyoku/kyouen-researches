@@ -15,6 +15,9 @@ relations:
 - type: related
   target: K1993
   note: e4のz類上界（Σ_g Z(|N'|/g²)）は本項により「実現類の個数の上界」から #MIXED類（scooped分岐）へ精密化。4目標分岐で27→6
+- type: related
+  target: K2012
+  note: 系Eのsoft分類2件（j=0・ℓ≡1 mod 4、t=2・j=0）はK2012補題Jにより正誤（いずれも常にhard）。系FはK2012系F″へ一般化され、系E基準のhard計数はcap基準の下界だった
 artifacts:
 - path: research/experiments/e5-zclass-pattern-20261209/scripts/e5_zclass_pattern.js
   role: verifier
@@ -225,6 +228,9 @@ well-defined な類を持ち、K1992補題4により相異なる軌道は相異�
   v_ℓ(s⁺) ≤ 0 < k。**hard**。
 - j = 0, ℓ ≡ 1 (mod 4): w² ≡ −1 (mod ℓ^k) が起こり得、**soft**
   （v_ℓ(s⁺) = k、すなわち両側被覆が可能）。
+  **〔正誤（K2012補題J）〕** 実現点では v_ℓ(s⁺) = k は ℓ^k | w と ℓ^k | r
+  を強制し j ≥ k と矛盾するため不成立。この単位は常にhardである
+  （softでない）。softは2単位 j = t−1 の場合に限る（K2012）。
 
 2単位 2^t（t ≥ 1, pq 奇数, σ = +1, j < t）: (0.4) から
 v₂(s⁺s⁻) = 1 + 2t + v₂(w²+1) で v₂(s⁻) ≥ 2t − j より
@@ -234,6 +240,8 @@ v₂(s⁺) ≤ 1 + j + v₂(w²+1)、v₂(w²+1) ≤ 1（w 偶数で 0、w 奇�
 - j = 0: v₂(s⁺) ≤ 1 + v₂(w²+1) ≤ 2。w 偶数なら常に hard、
   w 奇数なら hard ⟺ t ≥ 3。よって無条件 hard ⟺ t ≥ 3。
 - t = 1 は常に soft、t = 2 は j = 0 のとき w の偶奇に依存（点依存）。
+  **〔正誤（K2012補題J・2単位版）〕** t = 2, j = 0 は常にhard
+  （blocked側 ≥ 2 は j ≥ 1 を強制し矛盾）。softなのは j = t−1 ちょうど。
 
 **系F.** scooped分岐のMIXED類で、全決定単位がhardなら、その類を
 実現する点はすべてneither（**hard-neither類**）。
@@ -252,3 +260,16 @@ v₂(s⁺) ≤ 1 + j + v₂(w²+1)、v₂(w²+1) ≤ 1（w 偶数で 0、w 奇�
   ε'が巨大なOPEN分岐では個別の実現判定（形式類群・主性判定）が必要で、
   長期レーンの対象。hard-neither類（例: pos(121138,35369) の6類）は
   「実現 ⟺ neither」が系Fで確定しており、実現判定のみが残る。
+
+## 7. 正誤（2026-12-09、K2012補題J）
+
+系Eのsoft分類のうち次の2件は、K2012補題J（blocked側cap）により
+実現点では起こり得ないことが証明された:
+
+- j = 0, ℓ ≡ 1 (mod 4) のsoft性（w² ≡ −1 (mod ℓ^k) による脱出）。
+- t = 2, j = 0 の点依存soft性。
+
+いずれも常にhard。softが実現するのは 2単位 j = t−1 の場合のみ。
+系Eのhard判定は保守側であり、系Eに基づく計数（K1999のhardF = 16,646）
+は下界だった（K2012系F″では 39,390、K2013）。補題A/B、軌道類不変性命題、
+系D、系Fの主張は影響を受けない。
