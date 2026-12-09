@@ -28,7 +28,7 @@ artifacts:
   note: "path_weights（逆位相スイープ）・incidence・boundary_matrices・rank_mod_p・rank_over_q・torsion_ranks"
 - path: research/experiments/cap-complex-morse-compression-20261210/test_compression.py
   role: verifier
-  note: "27 テスト。密行列の自作 Gauss 消去、メモ化なしの定義レベル V-path 再帰、13 面の符号反例を含む"
+  note: "35 テスト。密行列の自作 Gauss 消去、メモ化なしの定義レベル V-path 再帰、13 面の符号反例を含む"
 - path: research/experiments/cap-complex-morse-compression-20261210/README.md
   role: proof
   note: "定理・Schur 補因子による符号の導出・圧縮率表・限界"
@@ -76,12 +76,14 @@ artifacts:
 
 を満たす。`f` が上端点（下向きに pair されている）のときは経路が続かず寄与
 しない。この漸化式が `K1990` の V-path の重み付き和と一致することは、次の
-1 行で確かめられる：下端点 `g` の `w(y)` における係数は直接項 `[g:y]` と
-漸化項 `−[g:y][g:low[g]]·[g:low[g]]` の和で、後者は `w(low[g])` の `g` に
-おける（枝刈り前の）値が `[g:low[g]]` であることから `−[g:y]`。よって
-下端点の係数は必ず消え、残るのは critical 面と上端点だけである。すなわち
-**下端点の係数が消えること**が Schur 補の内容で、「下向き incidence の積に
-還元される」のではない（還元先は critical 面への総和）。
+1 行で確かめられる。ただし以下の計算は**枝刈り前の列**についてのもので、
+実装は零係数を落とし、上端点の面への寄与は書かない（so 上端点は最終結果に
+現れない）。下端点 `g` の `w(y)` における係数は、直接項 `[g:y]` と漸化項
+`−[g:y][g:low[g]]·w(low[g])[g]` の和である。`w(low[g])` の `g` における
+（枝刈り前の）値は `[g:low[g]]` だから漸化項は `−[g:y]`。よって下端点の
+係数は必ず消える。すなわち **下端点の係数が消えること**が Schur 補の内容で、
+「下向き incidence の積に還元される」のではない（還元先は critical 面への
+総和である）。
 
 符号の検証は 2 段で行った。(i) 13 面の反例で 2 つの読みが実際に異なり、
 Schur の読みだけが `d²=0` と `β` を満たすこと、(ii) 8 複体すべてで `d² = 0`

@@ -24,12 +24,12 @@ numbers over F_2, and F_2 Betti numbers are not integral homology:
 
     beta_i(F_p) = beta_i(Z) + t_i(p) + t_{i-1}(p),
 
-where ``t_i(p)`` is the number of Z/p summands in H_i.  A Z/2 in H_2 and a
+where ``t_i(p)`` counts the summands of H_i whose order is divisible by p.  A Z/2 in H_2 and a
 Z/2 in H_1 are therefore indistinguishable from F_2 ranks alone, and F_2
 ranks can be strictly larger than the integral ones.  Recomputing ranks on
 the *compressed* complex is cheap, so the ambiguity is resolvable on every
-board where the compressed matrix fits -- and it does on all eight complexes
-in at least the F_2 and F_3 readings.
+board where the compressed matrix fits, and it does on all eight complexes at
+five primes.
 
 The integral ranks are computed by exact fraction elimination, on every row,
 including both H(3,4) rows: the largest block is 5,310 x 2,334 and takes 46 s.
@@ -103,9 +103,13 @@ def incidence(f, x):
 
     With vertices ordered by bit position, the boundary of x is
     sum_j (-1)^j (x minus its j-th vertex), so the sign is the parity of the
-    number of vertices of x below the omitted one.  This is the only place a
-    sign enters the Morse boundary: the matched steps of a V-path are a
-    bijection, not an incidence, and contribute none.
+    number of vertices of x below the omitted one.
+
+    Both a downward step and a matched step need this sign.  A matched pair
+    `(f, low[f])` is a bijection, so no *sum* is taken over it -- but the
+    incidence number `[f:low[f]]` is +-1 and enters the Morse differential as a
+    sign; dropping it is the naive reading that fails `d^2 = 0`.  See
+    `path_weights`.
     """
     assert f & ~x == 0 and size(x) == size(f) + 1, (f, x)
     omitted = x ^ f
@@ -153,10 +157,10 @@ def path_weights(levels, low, p):
     by  col(y) - ([f:y]/[f:tau]) col(tau),  so the step multiplier is
     -[f:y][f:tau].  A plausible misreading -- "the product of the incidences
     along a V-path" taken to mean the downward incidences only -- gives a
-    matrix with the right shape and, on most boards, the right ranks, but it
-    does *not* square to zero.  That is what happened in this round: the doily
-    `Delta` could not catch it (its Morse complex has no nonzero differential
-    to square), and GQ(2,4) did.
+    matrix with the right shape, but it does *not* square to zero and its ranks
+    are wrong on five of the six small rows.  It is right only on the doily
+    `Delta`, where every differential vanishes.  That is what happened in this
+    round: the doily `Delta` could not catch it, and GQ(2,4) did.
 
     The dependency w(x) -> w(low[f]) stays inside dimension p, and it is
     acyclic exactly when the matching is: a closed V-path is precisely a

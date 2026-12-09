@@ -3,16 +3,23 @@
 Usage:  python run.py [--write] [--only NAME]
 
 Without --write it prints the table and the artifact hash; with --write it also
-writes output/morse-complex.json.  The artifact is canonical JSON (sorted keys)
-so two runs are byte-identical.
+writes output/morse-complex.json.  The artifact is canonical JSON with no
+timings and the construction is seeded, so two runs are byte-identical.
 
 Gates applied to every complex before it is allowed into the artifact:
 
-  * the critical vector is the one round 65 recorded (same matching);
+  * the critical vector is the one round 65 recorded, and where round 65 also
+    stored the pair list (the two perfect doily matchings) the pairs are
+    compared one for one;
   * the compressed differential squares to zero;
-  * the compressed differential is supported on critical cells only;
   * the F_2 Betti numbers are round 62's, which is an independent computation;
+  * beta(F_p) = beta_Z for every tested prime;
   * Euler characteristics agree: sum (-1)^i f_i = sum (-1)^i beta_i.
+
+Support of the compressed differential on critical cells is *not* in this list:
+it holds by construction of the recurrence, so it is recorded as an invariant
+rather than checked as if it could fail.  Nor is round 65's own module free of
+`assert` -- `certificate` uses them -- so only this file's gates are `-O`-proof.
 """
 
 import hashlib
@@ -27,6 +34,10 @@ sys.path.insert(0, HERE)
 import compression as X  # noqa: E402
 
 EXP65 = os.path.join(os.path.dirname(HERE), "cap-complex-morse-20261210")
+
+# The rows where round 65 stored its matching pair by pair (it wrote them only
+# for perfect matchings).
+CERTIFIED_ROWS = {"doily": ("delta", "M")}
 
 PRIMES = (2, 3, 5, 7, 11)
 
@@ -72,6 +83,7 @@ def analyse(lv, betti_f2, expected_critical, certificate=None, primes=PRIMES):
               for p in range(1, len(crit)) for x in crit[p])
     if off != 0:
         fail("support invariant broken", off)
+    # nnz[0] is 0 by convention: there is no d_0.
     nnz = [sum(len(row) for row in boundary[p].values()) for p in range(len(crit))]
 
     idx = [{b: i for i, b in enumerate(crit[p])} for p in range(len(crit))]
@@ -132,15 +144,17 @@ def stored_certificates(name, tag):
     """Round 65's stored pair list, for the rows where it stored one.
 
     Round 65 wrote certificates only for perfect matchings, i.e. the two doily
-    rows.  For the other six the pair list was not recorded, so there the gate
-    is the critical vector and the determinism of `certificate`.
+    rows, so this is only called for those.  A missing file or missing entry
+    raises: degrading to the count gate would silently reopen the hole this
+    gate exists to close.
     """
     path = os.path.join(EXP65, "output", "morse.json")
-    if not os.path.exists(path):
-        return None
     with open(path, encoding="utf-8") as fh:
         old = json.load(fh)
-    return old.get("certificates", {}).get(name, {}).get(tag)
+    cert = old.get("certificates", {}).get(name, {}).get(tag)
+    if cert is None:
+        raise RuntimeError("round 65 stored no certificate for %s/%s" % (name, tag))
+    return cert
 
 
 def main(argv):
@@ -155,9 +169,11 @@ def main(argv):
         levels, m_levels = X.M65.board_complexes(name)
         payload = {}
         for tag, lv in (("delta", levels), ("M", m_levels)):
+            cert = (stored_certificates(name, tag)
+                    if tag in CERTIFIED_ROWS.get(name, ()) else None)
             payload[tag] = analyse(lv, X.EXPECTED_BETTI_F2[(name, tag)],
                                    X.EXPECTED_CRITICAL[(name, tag)],
-                                   certificate=stored_certificates(name, tag))
+                                   certificate=cert)
         boards[name] = payload
         print("%-9s done in %.0fs" % (name, time.time() - t0), flush=True)
 

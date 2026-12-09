@@ -8,9 +8,9 @@ The oracles are deliberately independent of the code under test:
     memoisation are both under test;
   * dense Gaussian elimination written from scratch to check the sparse
     modular and rational rank routines;
-  * a 13-face witness where the textbook "product of the downward incidences"
-    reading gives d^2 = 2 and the Schur-complement sign gives d^2 = 0, which
-    pins the one sign convention this round had to get right;
+  * a 13-face witness where a plausible misreading ("the product of the
+    downward incidences") gives d^2 = 2 and the Schur-complement sign gives
+    d^2 = 0, which pins the one sign convention this round had to get right;
   * arithmetic: the Euler characteristic and the Morse inequalities must hold
     for counts that came from a genuine matching;
   * a positive control for the torsion machinery: a 6-vertex triangulation of

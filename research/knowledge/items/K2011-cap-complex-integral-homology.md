@@ -24,13 +24,13 @@ relations:
 artifacts:
 - path: research/experiments/cap-complex-morse-compression-20261210/output/morse-complex.json
   role: data
-  note: "8 複体の f-vector・critical 数・d²・off-critical mass・mod p 階数・整階数・Betti 数・Euler 数。canonical JSON、sha256 e7d69bd35c7db89a4ccef3f28719f11677b5c0f3b27f04764eddee62c173faa1、再実行で byte 一致"
+  note: "8 複体の f-vector・critical 数・d²・nnz・支持不変量・mod p 階数・整階数・Betti 数・torsion 階数・Euler 数。canonical JSON、sha256 d2dc4909fd45c93e83d8fd4183ba160629323c34ee704fcdb71cfadfa62058ac、2 回連続実行で byte 一致"
 - path: research/experiments/cap-complex-morse-compression-20261210/run.py
   role: solver
-  note: "全複体にゲートを課すドライバ（critical 数 = K1990、d²=0、off-critical 0、F_2 Betti = K1900、Euler 一致）"
+  note: "全複体にゲートを課すドライバ（critical 数 = K1990、doily は pair 列も 1 対 1、d²=0、F_2 Betti = K1900、β(F_p)=β_Z、Euler 一致）"
 - path: research/experiments/cap-complex-morse-compression-20261210/test_compression.py
   role: verifier
-  note: "27 テスト。artifact の内部整合（β = 階数の交代和、Euler 一致、mod p と整の一致）を含む"
+  note: "35 テスト。artifact の内部整合（β = 階数の交代和、Euler 一致、mod p と整の一致）を含む"
 - path: research/experiments/cap-complex-morse-compression-20261210/README.md
   role: proof
   note: "整ホモロジーの論法（普遍係数）・結果表・限界"
@@ -82,9 +82,11 @@ critical 数、`r_i` は圧縮微分 `d_i` の整階数、`β` は整 Betti 数�
 
 ## 検証
 
-- 全 8 複体で `d² = 0`、圧縮微分の off-critical mass `= 0`、critical 数が
-  `K1990` の記録と一致、`F_2` Betti 数が `K1900` と一致、面の Euler 数と
-  Betti 数の Euler 数が一致。すべてドライバが assert する。
+- 全 8 複体で `d² = 0`、critical 数が `K1990` の記録と一致（doily は pair 列も
+  1 対 1）、`F_2` Betti 数が `K1900` と一致、`β(F_p) = β_Z`、面の Euler 数と
+  Betti 数の Euler 数が一致。run.py のゲートはすべて明示的に例外を投げる。
+  圧縮微分が critical 面に収まることは漸化式の構成から自動なので、ゲートでは
+  なく不変量として記録している（`K2010`）。
 - `β = c − r − r_{shift}` を artifact から再計算して一致を確認（テスト）。
 - artifact は canonical JSON で、再実行により byte 一致（sha256 は
   `README.md` に記録。artifact 自身はタイミングを持たないので

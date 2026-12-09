@@ -52,14 +52,15 @@ gives
                         weight  -[f:x][f:low[f]]   (Schur)
 
 and the misreading is not a small error. It produces a matrix of the right
-shape and, on most boards, the right ranks, but one that does *not* square to
-zero.
+shape that does *not* square to zero, and its ranks are wrong on five of the
+six small rows.
 
-Calibrating this is where the doily fails as a test. Its `Delta` Morse complex
-has no nonzero differential to square, so `d^2 = 0` holds for any sign there;
-its `M` is better but still weak, since the misreading only shifts a rank by
-one. `GQ(2,4)` is where it breaks: `d^2 = 14` on `Delta` and `12` on `M` under
-the misreading, `0` on both under the Schur sign.
+Calibrating this is where the doily `Delta` fails as a test: its Morse complex
+has no nonzero differential to square, so `d^2 = 0` holds for any sign there,
+and it is the one row where the misreading's ranks are right. Its `M` already
+sees the misreading, through `beta_0`. `GQ(2,4)` is where it breaks loudly:
+`d^2 = 14` on `Delta` and `12` on `M` under the misreading, `0` on both under
+the Schur sign.
 
 The minimal witness is 13 faces — the 2-skeleton of a tetrahedron with one
 triangle removed, a contractible disk:
@@ -71,9 +72,9 @@ with critical cells `(1, 1, 1)` and `beta = (1, 0, 0)`. The misreading gives
 `d^2 = 2`; the Schur reading gives `d^2 = 0` and rank `d_2 = 1`, which is what
 `beta` forces. `test_compression.py` pins both readings.
 
-Two gates run on every complex before it enters the artifact: the differential
-must square to zero, and the critical vector must match round 65's. A third
-property, that the compressed differential is supported on critical cells, holds
+Two of the gates concern the differential: it must square to zero, and its
+Betti numbers must match round 62's. One property that looks like a third gate,
+that the compressed differential is supported on critical cells, holds
 *by construction* of the recurrence — every key it writes is either critical or
 comes from another cell's already-computed weights — so the artifact records it
 as an invariant, not as evidence. Presenting it as a check would be a mistake
@@ -160,8 +161,11 @@ possible — and not an independent measurement:
 
 What *is* independent is the number of nonzero entries (`nnz` in the artifact):
 it says which of those ranks are carried by a differential that vanishes
-identically. Both doily rows have `nnz = 0` in every degree, which is what makes
-their critical vector equal to their Betti vector.
+identically. Both doily rows have `nnz = 0` in every degree -- there the
+causality runs the other way, `c_i = beta_i` is why every differential must
+vanish, and `nnz = 0` is the consequence. On the other six `nnz` is positive in
+the middle degrees, so the compression is visible in the model rather than only
+in the counts.
 
 A lower bound is worth recording separately: any CW complex homotopy equivalent
 to `K` has at least `beta_i` cells in dimension `i`, since cellular homology is
@@ -186,12 +190,14 @@ other six.
     python run.py --write        # ~4 min, writes output/morse-complex.json
     python -m unittest test_compression
 
-`run.py` gates every complex: critical vector equals round 65's (pair for pair
-on the two doily rows), `d^2 = 0`, the support invariant, `F_2` Betti numbers
-equal round 62's, `beta(F_p) = beta_Z`, and the Euler characteristic of the
-faces equals that of the Betti numbers. Every gate raises; none of them is an
-`assert`, so `python -O` cannot switch them off. The artifact is canonical JSON
-and carries no timings, so two consecutive runs are byte-identical: sha256
+`run.py` gates every complex: critical vector equals round 65's -- and pair for
+pair on the two doily rows, where round 65 stored the pairs -- `d^2 = 0`,
+`F_2` Betti numbers equal round 62's, `beta(F_p) = beta_Z`, and the Euler
+characteristic of the faces equals that of the Betti numbers. `run.py`'s own
+gates raise, so `python -O` cannot switch them off; round 65's module still
+uses `assert` internally, which is outside this round's scope. The artifact is
+canonical JSON with no timings and the construction is seeded, so it is
+deterministic: two consecutive runs are byte-identical, sha256
 `d2dc4909fd45c93e83d8fd4183ba160629323c34ee704fcdb71cfadfa62058ac`.
 
 `test_compression.py` has 35 tests and does not rebuild any board larger than
