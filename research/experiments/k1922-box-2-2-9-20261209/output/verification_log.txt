@@ -141,3 +141,7 @@ classified=brute+2m at even m). Both fixed; final script produced the published 
 reproduction: run with the repo-published scripts/boxlib.js (sha256 385fb123..., superset of the local
 stripped copy used during development: same points/forbidden/collinear4/concyclic4Exact/coplanar4)
 produces a log identical to closed_form_verify.log (77/77 setEq=true countOk=true)
+=== Addendum 6b: extrapolation check m=17,18 (closed_form_verify.js 18 -> closed_form_verify_m18.log) ===
+m=17: antipodal=289 xz=yz=305 (closed forms match, setEq=true)
+m=18: antipodal=318 xz=yz=300 z-flip=4662 transpose=anti-transpose=2670 z-halfturn=4854 (all match, setEq=true)
+total 87/87 setEq=true countOk=true, ALL_CLASSIFIED_AND_CLOSED: true

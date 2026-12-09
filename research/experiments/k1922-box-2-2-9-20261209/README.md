@@ -182,7 +182,8 @@ Addendum 4と同じn=36スタックで36点箱の残り2件を計算した。
 一致: **77/77 setEq=true countOk=true・ALL_CLASSIFIED_AND_CLOSED: true**。
 2回の実行で内容byte-identical（node警告行を除く・決定論性）。
 較正: all_count.jsのm=2..9の全10対合の値は公表数表（K1922/K1925）と
-完全一致。m=10..16は新規確定値。
+完全一致。m=10..16は新規確定値。**外挿検証: m=17,18でも全10ケース
+setEq=true countOk=true**（closed_form_verify_m18.log・87/87累計）。
 
 追加ファイル: scripts/closed_form_verify.js・scripts/all_count.js・
 output/closed_form_verify.log・output/closed_form_verify_rerun.log・

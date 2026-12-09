@@ -299,7 +299,8 @@ c候補数）= 3q²−q（m=4q）/ 3q²+3q+1（m=4q+2）。閉じると上の
 **機械検証（定理6-10）**: closed_form_verify.jsがm=2..16（偶数限定
 対合は偶数m）の全77ケースで「危険組の集合 == 分類族の集合」（全等）
 かつ閉形式との一致を確認（**ALL_CLASSIFIED_AND_CLOSED: true・
-77/77 setEq=true countOk=true**・2回実行で内容byte-identical）。
+77/77 setEq=true countOk=true**・2回実行で内容byte-identical）。外挿:
+m=17,18でも全10ケースsetEq=true countOk=true（87/87累計）。
 較正: all_count.jsのm=2..9の全10対合は公表値と完全一致。
 
 ## 注記: z-halfturnの位置づけ
@@ -343,8 +344,8 @@ z-halfturn σ(z)=(z+m/2) mod m（偶数m）はm>2では**等長変換ではな�
 - 数表の危険組数は有限確定値。**全10対合の危険組数閉形式が確定**
   （定理4: x/y-flip=m(2m−1)・定理5: xy-flip=m²・定理6: antipodal・
   定理7: xz/yz-flip・定理8: z-flip=m³−4m²+7m・定理9: transpose系・
-  定理10: z-halfturn。分類集合の機械検証はm=2..16・m=17以降は
-  個数外挿未実施）。
+  定理10: z-halfturn。分類集合の機械検証はm=2..18・それ以降は
+  証明のみ）。
 - 等長でない一般の不動点なし対合で補題Aを満たすものが(2,2,m)に存在するかは
   未解決（補題Aは禁止族の保存を要求し、探索空間は大きい）。g(∅)列の
   予測子も未解決。
