@@ -1,4 +1,4 @@
-# n11 34197 lane closeout preverify (06:25Z, queue complete 56/56): ALL PASS, 4 rows INDEF at the 30M cap
+successfully downloaded text file (SHA: 5d9c6971c614645d0200f7a36b269a927b419b45)# n11 34197 lane closeout preverify (06:25Z, queue complete 56/56): ALL PASS, 4 rows INDEF at the 30M cap
 
 Owner-side closeout re-verification of the 34197 lane (mount
 `_n11-217th-class34197-lane/output/`). The lane driver finished its
@@ -109,3 +109,34 @@ class-34197 segment of the pinned probe-worklist
 check.py / build.py were not run (repo not fully fetched; convention
 disclosure as in prior kits). User's computer unreachable (scheduled
 task run).
+
+## Erratum (2026-12-09 ~06:40Z session, appended after publication)
+
+The "Two-impl OPEN rows" disclosure above implied that no external
+resolution existed for the 4 INDEF rows; that was wrong at publication
+time - all four rows were already resolved by published high-cap
+batteries (the 232nd/233rd on 2026-12-08, the 248th/249th at 02:23 /
+02:44Z, all hours before this kit):
+
+- r3005: two-impl LOSS(2) @100M - gate 4/4 node-exact LOSS(2)
+  @41,580,593 + third A/B node-identical LOSS(2) @49,313,183 clean
+  (232nd host kit,
+  n11-indef100m-battery-class34197-r3005-two-hundred-thirty-second-host).
+- r3006: two-impl WIN(1) - gate WIN(1) @25,812,344 @30M + third A/B
+  node-identical WIN(1) @30,500,189 @60M clean (233rd host kit,
+  n11-third60m-battery-r3006-two-hundred-thirty-third-host).
+- r3024: two-impl WIN(1) @100M - gate 4/4 node-exact WIN(1)
+  @31,775,130 + third A/B node-identical WIN(1) @37,968,773 clean
+  (249th host kit, log 2026-12-09-n11-r3024-indef100m-249th-kit.md).
+- r3029: two-impl WIN(1) - gate WIN(1) @29,892,243 @30M + third A/B
+  node-identical WIN(1) @35,618,404 @60M clean (248th host kit,
+  n11-r3029-third60m-battery-two-hundred-forty-eighth-host).
+
+The lane-side statements above (runlimit:cap at the 30M protocol cap,
+INDEF markers in the lane dir) remain correct as lane-protocol
+records. Corrected closeout state: 56/56 rows carry decisive two-impl
+agreement (52 within the lane 30M protocol + 4 via the external
+batteries); the class-34197 two-impl OPEN set is EMPTY. The preverify
+result itself (PREVERIFY_OK=171 / BAD=0, 2 runs byte-identical) is
+unchanged. No verdict is consumed; all rows remain adoption-pending
+scratch; WIN/LOSS adjudication is chain-owner only.

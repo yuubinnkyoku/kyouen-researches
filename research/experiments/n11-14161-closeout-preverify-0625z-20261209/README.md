@@ -1,4 +1,4 @@
-# n11 14161 lane closeout preverify (06:25Z, queue complete 58/58): ALL PASS
+successfully downloaded text file (SHA: 4b855bb6192a2378627e6aad582a91264c529785)# n11 14161 lane closeout preverify (06:25Z, queue complete 58/58): ALL PASS
 
 Owner-side closeout re-verification of the 14161 lane (mount
 `_n11-220th-class14161-lane/output/`). The lane driver finished its
@@ -92,3 +92,23 @@ class-14161 segment of the pinned probe-worklist
 check.py / build.py were not run (repo not fully fetched; convention
 disclosure as in prior kits). User's computer unreachable (scheduled
 task run).
+
+## Erratum (2026-12-09 ~06:40Z session, appended after publication)
+
+The r5778 bullet above ("Two-impl closure for this row remains OPEN")
+was stale at publication time: the preregistered 60M third battery had
+already run and closed before this kit was pushed. The 247th host kit
+(research/experiments/n11-r5778-third60m-battery-two-hundred-forty-seventh-host/,
+session log 2026-12-09-n11-247th-kit-r5778-battery-0215z.md, published
+02:15Z - about 4 hours BEFORE this kit) closed r5778 two-impl WIN(1):
+gate WIN(1) @29,379,147 @30M (lane record, re-derived above) + third
+A/B node-identical WIN(1) @34,961,532 @60M clean (walls 607.39 / 220.18
+excluded; 4 battery generations honestly disclosed in that kit), and
+was independently replicated by n11-247th-kit-reparse-20261209 (0420Z).
+Corrected closeout state: 58/58 rows carry decisive two-impl agreement
+(57 within the lane 30M protocol + r5778 via the external 60M battery);
+the class-14161 two-impl OPEN set is EMPTY. The preverify result itself
+(PREVERIFY_OK=180 / BAD=0, 2 runs byte-identical) is unchanged - this
+erratum corrects only the cross-reference to already-published external
+batteries. No verdict is consumed; all rows remain adoption-pending
+scratch; WIN/LOSS adjudication is chain-owner only.
