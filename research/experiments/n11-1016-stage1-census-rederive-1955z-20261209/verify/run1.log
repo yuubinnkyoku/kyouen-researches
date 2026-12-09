@@ -1,0 +1,5 @@
+$ python3 scripts/stage1_rederive.py --input input --output output
+OK=159 BAD=0
+exit=0
+sha256(output/report.txt)=507e504b22570039647dc79cceec8d243319ecf6b14b8b8b0a1f52fb83006c88
+sha256(output/stage1-summary.csv)=b59e121000628a80cad788910b7a3f04791572e10f094b39e443ccd6c7abe186

@@ -1,0 +1,182 @@
+== S0 input sha256 pins (public blobs as published on main)
+OK  S0.pin MANIFEST-sha256-closeout == f8aa308a9d41b4a7...
+OK  S0.pin census1445z/MANIFEST-sha256 == 9059b3e5f7482a79...
+OK  S0.pin census1445z/class-planner.csv == 6c7af2a863ab0119...
+OK  S0.pin census1445z/closed-groups.csv == 37d6af258c709539...
+OK  S0.pin census1445z/closeout-queue.csv == 1982784b87968600...
+OK  S0.pin census1445z/key-secured-gain.txt == c37916f9cdfc3ff6...
+OK  S0.pin census1445z/ledger-v2-report.txt == 7e920e3aaf3d4acd...
+OK  S0.pin census1445z/raw-done-snapshot.txt.part1of5 == 5af294aee9afb3d2...
+OK  S0.pin census1445z/raw-done-snapshot.txt.part2of5 == 88d264198449c17d...
+OK  S0.pin census1445z/raw-done-snapshot.txt.part3of5 == a5e19aab604ec70f...
+OK  S0.pin census1445z/raw-done-snapshot.txt.part4of5 == 1872ababeebe4c22...
+OK  S0.pin census1445z/raw-done-snapshot.txt.part5of5 == 335a42602f13fecb...
+OK  S0.pin closeout-queue-delta.csv == c89d551f0ba36bc3...
+OK  S0.pin delta-census-report.txt == 9f12faab374fca78...
+OK  S0.pin delta-summary.csv == cd2d43489f5a6af2...
+OK  S0.pin hashes-manifest.txt == 2dd48d2bbdd3db2f...
+OK  S0.pin indet-third-precedent.txt == 9034647f38ca1b9b...
+OK  S0.pin lane1016.log == 5b91c620c7be7fcf...
+OK  S0.pin ledger-measured-rows.csv.part1of2 == d0d611de2b1730e4...
+OK  S0.pin ledger-measured-rows.csv.part2of2 == 26ea737bdef5ab67...
+OK  S0.pin partner-recheck.txt == e57a9c6fb41801e0...
+OK  S0.pin preverify-run1.txt == 1aad29ae09afabef...
+OK  S0.pin queue-drain-expectations.csv == b2ef2ef8cda16ff2...
+OK  S0.pin r2182-remeasure-prediction.txt == 1d2bc60f4e5b2d60...
+OK  S0.pin raw-gate-passes.txt == 51a71d414f92823c...
+OK  S0.pin raw-third.txt == 5a047c3abe9c8831...
+OK  S0.pin results-gate-1016.csv == 6b871b592c97d579...
+OK  S0.pin results-gate-5746.csv == 270dcd263f00ec1d...
+OK  S0.pin snapshot.txt == 4d7bd4aac0285d59...
+OK  S0.pin v2-run1.txt == b2005405141f0f81...
+OK  S0.pin assemble-run1.txt public-blob 6cc30cda1cc0453b... AND manifest-form (content+LF) 506cc4c6ba5dae41...
+OK  S0.pin raw-k18cal.txt public-blob 1f58fd0a16cba29a... AND manifest-form (content+LF) 68eb325939b5d15e...
+== S0b census-kit MANIFEST cross-check (1445Z kit internal manifest)
+OK  S0b.kit-manifest census1445z/raw-done-snapshot.txt.part1of5 == 5af294aee9afb3d2...
+OK  S0b.kit-manifest census1445z/raw-done-snapshot.txt.part2of5 == 88d264198449c17d...
+OK  S0b.kit-manifest census1445z/raw-done-snapshot.txt.part3of5 == a5e19aab604ec70f...
+OK  S0b.kit-manifest census1445z/raw-done-snapshot.txt.part4of5 == 1872ababeebe4c22...
+OK  S0b.kit-manifest census1445z/raw-done-snapshot.txt.part5of5 == 335a42602f13fecb...
+OK  S0b.kit-manifest census1445z/class-planner.csv == 6c7af2a863ab0119...
+OK  S0b.kit-manifest census1445z/closed-groups.csv == 37d6af258c709539...
+OK  S0b.kit-manifest census1445z/closeout-queue.csv == 1982784b87968600...
+OK  S0b.kit-manifest census1445z/key-secured-gain.txt == c37916f9cdfc3ff6...
+OK  S0b.kit-manifest census1445z/ledger-v2-report.txt == 7e920e3aaf3d4acd...
+== B baseline re-derivation (1445Z snapshot + ledger + planner)
+OK  B.sections=59 (got 59)
+OK  B.gate_headers=2195 (got 2195)
+OK  B.third_headers=2047 (got 2047)
+OK  B.raw_gate_rows=2163 unique row ids (got 2163)
+OK  B.raw_third_rows=2028 unique row ids (got 2028)
+OK  B.same_row_gate_true_conflicts=0
+OK  B.same_row_third_true_conflicts=0
+OK  B.multi_marker_rows gate=32 third=19 (re-listed rows: older INDEF + newer decisive re-measurement)
+OK  B.multi_marker_rows_disjoint_from_5746/1016_ranges (all D/E value comparisons single-marker)
+OK  B.gate_csv_markers=11 (got 11)
+OK  B.third_partition_anyINDET=56 + clean=1972 (=2028; census semantics: a row that ever carried an INDET third marker counts as INDET)
+OK  B.third_canonical=37 final-INDET + 19 superseded (matches indet-third-precedent I2/I3)
+OK  B.third_indet_markers=56 all byte-identical canonical form
+OK  B.gate_anyINDET=24 (rows that ever carried an INDEF gate marker; clean=2139)
+NOTE B.gate_canonical final-INDET=[735, 750, 1079, 1112, 1119] superseded=19 (of which csv-form=11; the indet-third-precedent I8 'final=16' counts the 11 csv-superseded rows as still-INDET -- provenance-level difference, disclosed)
+OK  B.ledger_rows=1259 (got 1259)
+NOTE B.ledger_keys=1089 distinct for 1259 rows (key column NOT unique; raw-vs-ledger matching is by row id / probe_order, per the census)
+OK  B.raw_and_ledger=582 row ids (got 582)
+OK  B.ledger_only=677 (got 677)
+OK  B.union_measured_rows=2840 (got 2840)
+OK  B.raw_ledger_decisive_verdict_agreement (0 conflicts on decisive-gate rows)
+NOTE B.raw_ledger_indef_gate_rows_with_ledger_verdict=[735, 750, 1079] (canonical gate INDEF; ledger carries a verdict from the s5-cache lineage -- both count as measured; disclosed)
+OK  B.planner_classes=789 (got 789)
+OK  B.row_secured=50 (got 50)
+OK  B.key_secured=50 (got 50)
+OK  B.planner_1016=55rows/r2166-r2220/10measured/45remaining
+OK  B.planner_5746=58rows/r5390-r5447/28measured/30remaining
+OK  B.planner_9001=59rows/0measured/4keys/remaining55
+OK  B.planner_11426=59rows/0measured/4keys/remaining55
+OK  B.planner_11779=59rows/0measured/4keys/remaining55
+OK  B.gain_measured_rows_line=2840(raw2163+ledger677)
+OK  B.gain_measured_keys=2645_of_59962 (PUBLIC CONSTANT, worklist-derived; cited, not re-derived here)
+OK  B.gain_classes_line=789/50/50
+OK  B.closed_groups=49 groups (98 rows)
+OK  B.closed_groups_split=48 node-exact + 1 verdict-only
+OK  B.ledger_v2_report_counts_line
+OK  B.ledger_v2_report_csv_markers=11
+OK  B.ledger_v2_report_conflicts=0
+OK  B.dup_groups=3597 (worklist property; PUBLIC CONSTANT via ledger-v2-report + delta-summary)
+OK  B.ledger_v2_report_closed_49_48_1_0
+== T 1016 closeout transcripts (1850Z kit, public blobs)
+OK  T.gate_transcript_lines=896 (got 896)
+OK  T.gate_pass_groups=56 (54 rows @15M + r2182 @15M + r2182 @30M) (got 56)
+OK  T.gate_rows=54 = r2166-r2220 minus r2182
+OK  T.gate_54_rows_4of4_node_exact @15M
+OK  T.r2182_15M=4/4 INDET result=0 nodes=15000000 (cap-exhaustion)
+OK  T.r2182_30M=4/4 node-exact LOSS(2) @26230967 (escalation)
+OK  T.third_transcript_lines=110 (got 110)
+OK  T.third_54_rows_pair_identical (A==B on all deterministic fields) + r2182 (55 rows)
+OK  T.r2182_third=INDET @15M(nodes 15000001) and @30M(nodes 30000001), runlimit:cap
+OK  T.k18cal_lines=9 (got 9)
+OK  T.k18cal_gate_pp1_pp2_node_exact [88,0,15000000,2,2794769]
+OK  T.k18cal_third_pin=third,k18cal,5,88,88,2,3206199,1825665
+OK  T.results1016_rows=55 r2166-r2220
+OK  T.results1016_keys_intra_unique=55/55
+OK  T.results1016_gate_all_LOSS(2) 55/55
+OK  T.results1016_third=54xLOSS(2)+r2182 None (INDET not adopted)
+OK  T.results1016_gate_nodes==transcript 54/54
+OK  T.results1016_third==transcript 54/54
+OK  T.r2182_csv=cap30M/LOSS(2)/nodes26230967/third None
+OK  T.results1016_key_legal==transcript 54/54
+OK  T.preverify_OK=195_BAD=0
+OK  T.preverify_S3_gate_rows=55
+OK  T.preverify_S9_k18cal_third_pin
+OK  T.v2_OK=525_BAD=0
+OK  T.assemble_55measured_55L_two_impl_54_BAD0_dupkey_intra0_cross0
+OK  T.lane1016_DONE
+OK  T.lane1016_start_distinct_rows=55 r2166-r2220 (log spans dead gen-2/4/5 drivers + final run; restarts included)
+OK  T.hashes_manifest_entries=451 (got 451; SHV F2)
+OK  T.hashes_manifest_worklist_pin=202992f5...
+OK  T.hashes_manifest_lane1016_pin matches local blob
+OK  T.snapshot1850_entries=677 (got 677)
+OK  T.snapshot1850_done_entries=110 (55 gate + 55 third) (got 110)
+OK  T.r2182_prediction_gate_pin present
+OK  T.r2182_prediction_third_form_pin present
+OK  T.r2182_prediction_gate_pin REPRODUCED by the closeout (LOSS 26230967 @30M)
+OK  T.r2182_prediction_third_form_pin REPRODUCED (INDET, canonical form @30M)
+== D 5746 delta re-derivation (results CSV vs snapshot + ledger)
+OK  D.results5746_rows=58 r5390-r5447
+OK  D.results5746_keys_intra_unique=58/58
+OK  D.results5746_verdicts=14WIN(1)/44LOSS(2)
+OK  D.pre_gate_rows=r5390-r5414 (25, snapshot-present)
+OK  D.pre_third_rows=r5390-r5413 (24, snapshot-present)
+OK  D.pre_gate_values==snapshot 25/25
+OK  D.pre_third_values==snapshot 24/24
+OK  D.new_gate_rows=33 (r5415-r5447, snapshot-absent)
+OK  D.new_third_rows=34 (r5414-r5447, snapshot-absent)
+OK  D.anchors_6of6 key+verdict MATCH vs ledger rows r140/r178/r360/r487/r491/r384
+OK  D.5746_keys_intersect_ledger=6 (exactly the anchor keys)
+OK  D.pre_anchors_raw_in_snapshot (r5390/r5391/r5412); new anchor ledger-partners r487/r491/r384 are ledger-ONLY in the baseline
+OK  D.new_anchors_r5442/r5443/r5445 snapshot-absent (new raw rows)
+OK  D.new_keys=58-25pre-3ledger_anchored=30
+OK  D.5746_keys_intersect_1016_keys=0
+== E 1016 delta re-derivation (snapshot + ledger + 13-pair map)
+OK  E.1016_keys_intersect_ledger=0
+OK  E.pre_gate_rows=r2166-r2175 (10, snapshot-present)
+OK  E.pre_third_rows=r2166-r2174 (9, snapshot-present)
+OK  E.pre_gate_values==snapshot 10/10
+OK  E.pre_third_values==snapshot 9/9
+OK  E.r2175_gate_pre_state_third_new (third measured at the closeout: nodes 2936119)
+OK  E.midlane_r2176-r2181 snapshot-absent (6 rows, measured at 1815Z)
+OK  E.fresh_r2182-r2220 snapshot-absent (39 rows, measured at the 1850Z closeout)
+OK  E.s8_obligations=13 (got 13)
+OK  E.s8_obligation_1016_rows=12 distinct (r2173 r2175 r2183 r2186 r2188 r2191 r2197 r2198 r2199 r2201 r2207 r2209; r2198 doubled)
+OK  E.s8_partners_snapshot-absent (13/13 UNMEASURED)
+OK  E.s8_partners_not_5746_rows
+OK  E.s8_obligation_keys==results1016 keys 13/13
+OK  E.1016_keys_intersect_closed_group_keys=0 (no 1016 key is in a closed dup group)
+OK  E.fresh_39_keys new vs ledger∪5746∪1016_prestate16 (public key sets)
+NOTE E.fresh_39_keys worklist-level uniqueness rests on the published 13-pair map completeness claim (1435Z kit, SHV-verified sha; partners all UNMEASURED) -- DISCLOSED dependency, not re-derived here
+== C stage-1 census arithmetic (independent derivation)
+OK  C.stage1=gate 2241 + third 2108 + ledger-only 674 + union 2915 + keys 2720
+OK  C.midstate_1815z=gate 2202 third 2069 union 2876 keys 2681
+OK  C.class5746_row_secured_58of58 (25 pre + 33 new raw rows)
+OK  C.class1016_row_secured_55of55 (10 pre + 45 new raw rows)
+OK  C.row_secured=50+1(5746)+1(1016)=52
+NOTE C.key_secured=row_secured invariant (planner property; 50=50 at baseline, 52=52 at stage-1)
+OK  C.closed_groups=49 UNCHANGED (13 forward pairs have UNMEASURED partners -> 0 closures; 1016 keys disjoint from closed-group keys)
+NOTE C.dup_groups=3597 UNCHANGED (worklist property; public constant)
+NOTE C.class1016_measured_rows: 10 (1445Z) -> 16 (1815Z, +6 midlane) -> 55 (stage-1, +39 fresh)
+NOTE C.class5746_measured_rows: 28 (1445Z) -> 58 (5746 closeout) -> 58
+== X published expectations cross-check
+OK  X.expectations_rows=6 (header+baseline+4 stages)
+OK  X.stage1_row_12of12 == derived (gate 2241 third 2108 ledger-only 674 union 2915 keys 2720 row-sec 52 key-sec 52 closed 49)
+OK  X.baseline_row(post-1815Z) == derived mid-state
+OK  X.delta_summary_13metrics == independently derived baseline/mid-state
+OK  X.delta_census_report_headlines agree (mount-side 1815Z run; independently reproduced here)
+OK  X.closeout_queue_delta: 1016 head 45->39, 5746 left (58/58)
+OK  X.partner_recheck_34OK (P7a/P5c agree with this derivation)
+OK  X.indet_third_precedent_11OK (any=56/final=37/superseded=19 reproduced; INDET-third rows do not block row/key securing)
+== SUMMARY
+NOTE 11x11 empty board: UNKNOWN. No verdict consumed. WIN/LOSS adjudication is chain-owner only.
+NOTE All rows adoption-pending scratch; nodes are df-pn bookkeeping, not game-theoretic depth.
+NOTE check.py/build.py not run (no repo checkout; standing convention disclosure).
+NOTE Baseline measured keys 2645 is a worklist-derived PUBLIC CONSTANT (key-secured-gain.txt), cited not re-derived.
+NOTE 13-pair map completeness (1016 dup keys) is a published worklist claim (1435Z kit; SHV-verified) -- DISCLOSED dependency.
+STAGE1_REDERIVE_OK=159 STAGE1_REDERIVE_BAD=0
