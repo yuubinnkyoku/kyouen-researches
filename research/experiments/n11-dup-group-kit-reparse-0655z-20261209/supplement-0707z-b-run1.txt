@@ -1,0 +1,17 @@
+PASS r3058(34197)==r1175(34263)-key key 1152921504623625216:73014444032 identical in pinned worklist (legal 82, classes 34197/34263)
+PASS r3058(34197)==r1175(34263)-gate-done gate .done '2 2875877 15000000' == '2 2875877 15000000' LOSS(2) @2,875,877 @15M both sides
+PASS r3058(34197)==r1175(34263)-gate-4pass 4/4 node-exact both lanes (legal,is_or,budget,result,nodes,key) result=2 nodes=2875877 independent drivers
+PASS r3058(34197)==r1175(34263)-third-done third .done '2 3298421 15000000 pair-identical' == '2 3298421 15000000 pair-identical' LOSS(2) @3,298,421 @15M pair-identical both sides
+PASS r3058(34197)==r1175(34263)-third-pair-lane1 lane 34197 A/B node-identical fields 1-8,10- (wall excluded)
+PASS r3058(34197)==r1175(34263)-third-pair-lane2 lane 34263 A/B node-identical fields 1-8,10- (wall excluded)
+PASS r3058(34197)==r1175(34263)-third-crosslane A-side and B-side raw fields identical across the two lanes (stones/legal/result/nodes/second-inner/key/status/quads/tt/memo; row id and wall excluded by design)
+PASS r3058(34197)==r1175(34263)-FULLY-VERIFIED upgraded to fully-verified dup pair (gate two-lane node-exact + third pair-identical both lanes + cross-lane third raw identity)
+PASS r5911(14168)==r2777(14171)-key key 1152921504606847008:70368811286530 identical in pinned worklist (legal 100, classes 14168/14171)
+PASS r5911(14168)==r2777(14171)-gate-done gate .done '2 10287374 15000000' == '2 10287374 15000000' LOSS(2) @10,287,374 @15M both sides
+PASS r5911(14168)==r2777(14171)-gate-4pass 4/4 node-exact both lanes (legal,is_or,budget,result,nodes,key) result=2 nodes=10287374 independent drivers
+PASS r5911(14168)==r2777(14171)-third-done third .done '2 12166790 15000000 pair-identical' == '2 12166790 15000000 pair-identical' LOSS(2) @12,166,790 @15M pair-identical both sides
+PASS r5911(14168)==r2777(14171)-third-pair-lane1 lane 14168 A/B node-identical fields 1-8,10- (wall excluded)
+PASS r5911(14168)==r2777(14171)-third-pair-lane2 lane 14171 A/B node-identical fields 1-8,10- (wall excluded)
+PASS r5911(14168)==r2777(14171)-third-crosslane A-side and B-side raw fields identical across the two lanes (stones/legal/result/nodes/second-inner/key/status/quads/tt/memo; row id and wall excluded by design)
+PASS r5911(14168)==r2777(14171)-FULLY-VERIFIED upgraded to fully-verified dup pair (gate two-lane node-exact + third pair-identical both lanes + cross-lane third raw identity)
+SUPPB_OK=16 SUPPB_BAD=0
