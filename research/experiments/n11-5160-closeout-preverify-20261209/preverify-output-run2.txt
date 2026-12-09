@@ -1,0 +1,188 @@
+S1 snapshot: 826 files at snapshot time
+S1 ok: snapshot taken: 826 entries (lane driver live; bounded set)
+S2 ok: probe worklist sha256 == pinned 202992f5434aeeaa...
+S2 ok: class-5160 worklist rows: 55
+S2 ok: worklist dupkey groups: 3597 (recorded; none expected to touch 15601)
+S2 note: dupkey group ('1152921504875806720', '272') rows ['4', '44360']
+S2 note: dupkey group ('1152921504875282688', '272') rows ['5', '30759']
+S2 note: dupkey group ('1152921504673955840', '66624') rows ['6', '2065']
+S2 note: dupkey group ('1152921504875282432', '784') rows ['7', '31447']
+S2 note: dupkey group ('1155173304688967680', '272') rows ['8', '48441']
+S1 ok: snapshot contains 55 gate-done rows, 55 third-done rows
+S2 ok: all 110 done rows are pinned worklist rows
+S3 ok: r1396 gate 2 @ 6896071 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1397 gate 2 @ 7079746 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1398 gate 1 @ 16261567 @ 30000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1399 gate 2 @ 25884778 @ 30000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1400 gate 2 @ 6617770 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1401 gate 2 @ 7758804 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1402 gate 2 @ 9113591 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1403 gate 1 @ 7589017 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1404 gate 1 @ 12619062 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1405 gate 1 @ 22878570 @ 30000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1406 gate 2 @ 15254068 @ 30000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1407 gate 1 @ 14295796 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1408 gate 1 @ 19262488 @ 30000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1409 gate 1 @ 11490482 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1410 gate 1 @ 17549229 @ 30000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1411 gate 1 @ 8406400 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1412 gate 1 @ 16628653 @ 30000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1413 gate 2 @ 4037170 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1414 gate 1 @ 4840738 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1415 gate 1 @ 4318696 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1416 gate 1 @ 4005442 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1417 gate 1 @ 19965303 @ 30000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1418 gate 1 @ 12846460 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1419 gate 1 @ 10145897 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1420 gate 2 @ 8676365 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1421 gate 1 @ 9940994 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1422 gate 1 @ 11923301 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1423 gate 1 @ 12724415 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1424 gate 1 @ 15504428 @ 30000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1425 gate 1 @ 4823934 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1426 gate 2 @ 7485624 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1427 gate 1 @ 14684681 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1428 gate 2 @ 9360677 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1429 gate 2 @ 20532160 @ 30000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1430 gate 1 @ 3826299 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1431 gate 2 @ 4123778 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1432 gate 2 @ 6713545 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1433 gate 1 @ 4195616 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1434 gate 1 @ 8273256 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1435 gate 1 @ 6438245 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1436 gate 1 @ 11802261 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1437 gate 1 @ 6232057 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1438 gate 1 @ 11025502 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1439 gate 1 @ 15903204 @ 30000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1440 gate 1 @ 23104434 @ 30000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1441 gate 1 @ 19742464 @ 30000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1442 gate 1 @ 11719021 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1443 gate 1 @ 20101906 @ 30000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1444 gate 1 @ 6019109 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1445 gate 1 @ 13193206 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1446 gate 1 @ 11772325 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1447 gate 1 @ 15247883 @ 30000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1448 gate 1 @ 7162191 @ 15000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1449 gate 1 @ 26964405 @ 30000000: 4/4 pp node-exact, key/legal == worklist
+S3 ok: r1450 gate 1 @ 15349068 @ 30000000: 4/4 pp node-exact, key/legal == worklist
+S3 gate verdict distribution: {'2': 14, '1': 41}
+S4 ok: r1396 third 2 @ 8039347 @ 15000000: A/B node-identical (wall 117.78/119.01 excluded), facts == worklist, pair-identical
+S4 ok: r1397 third 2 @ 8391176 @ 15000000: A/B node-identical (wall 123.29/128.40 excluded), facts == worklist, pair-identical
+S4 ok: r1398 third 1 @ 19251703 @ 30000000: A/B node-identical (wall 262.11/265.37 excluded), facts == worklist, pair-identical
+S4 ok: r1399 third INDEF: A-side runlimit:cap at caps [15000000, 30000000], third.done 0 30000001 30000000 indef (INDEF at the protocol 30M cap; high-cap battery is a chain-owner decision)
+S4 ok: r1400 third 2 @ 7834092 @ 15000000: A/B node-identical (wall 142.62/123.33 excluded), facts == worklist, pair-identical
+S4 ok: r1401 third 2 @ 9086282 @ 15000000: A/B node-identical (wall 66.24/86.69 excluded), facts == worklist, pair-identical
+S4 ok: r1402 third 2 @ 10855404 @ 15000000: A/B node-identical (wall 148.00/137.87 excluded), facts == worklist, pair-identical
+S4 ok: r1403 third 1 @ 8896424 @ 15000000: A/B node-identical (wall 134.19/72.61 excluded), facts == worklist, pair-identical
+S4 ok: r1404 third 1 @ 14984195 @ 15000000: A/B node-identical (wall 112.50/99.36 excluded), facts == worklist, pair-identical
+S4 ok: r1405 third 1 @ 28336803 @ 30000000: A/B node-identical (wall 361.67/417.67 excluded), facts == worklist, pair-identical
+S4 ok: r1406 third 2 @ 17910002 @ 30000000: A/B node-identical (wall 255.39/116.95 excluded), facts == worklist, pair-identical
+S4 ok: r1407 third 1 @ 16934875 @ 30000000: A/B node-identical (wall 112.66/119.42 excluded), facts == worklist, pair-identical
+S4 ok: r1408 third 1 @ 23151112 @ 30000000: A/B node-identical (wall 161.21/165.81 excluded), facts == worklist, pair-identical
+S4 ok: r1409 third 1 @ 13420826 @ 15000000: A/B node-identical (wall 87.69/87.32 excluded), facts == worklist, pair-identical
+S4 ok: r1410 third 1 @ 21098018 @ 30000000: A/B node-identical (wall 129.42/139.80 excluded), facts == worklist, pair-identical
+S4 ok: r1411 third 1 @ 9874108 @ 15000000: A/B node-identical (wall 65.93/64.20 excluded), facts == worklist, pair-identical
+S4 ok: r1412 third 1 @ 19797202 @ 30000000: A/B node-identical (wall 133.58/142.18 excluded), facts == worklist, pair-identical
+S4 ok: r1413 third 2 @ 4654773 @ 15000000: A/B node-identical (wall 33.27/31.22 excluded), facts == worklist, pair-identical
+S4 ok: r1414 third 1 @ 5558062 @ 15000000: A/B node-identical (wall 36.13/37.97 excluded), facts == worklist, pair-identical
+S4 ok: r1415 third 1 @ 5010375 @ 15000000: A/B node-identical (wall 34.80/39.05 excluded), facts == worklist, pair-identical
+S4 ok: r1416 third 1 @ 4619627 @ 15000000: A/B node-identical (wall 30.09/31.11 excluded), facts == worklist, pair-identical
+S4 ok: r1417 third 1 @ 23913368 @ 30000000: A/B node-identical (wall 260.38/237.48 excluded), facts == worklist, pair-identical
+S4 ok: r1418 third 1 @ 15130132 @ 30000000: A/B node-identical (wall 203.81/218.90 excluded), facts == worklist, pair-identical
+S4 ok: r1419 third 1 @ 12108662 @ 15000000: A/B node-identical (wall 184.40/168.88 excluded), facts == worklist, pair-identical
+S4 ok: r1420 third 2 @ 10125526 @ 15000000: A/B node-identical (wall 204.11/188.39 excluded), facts == worklist, pair-identical
+S4 ok: r1421 third 1 @ 11675570 @ 15000000: A/B node-identical (wall 229.18/239.49 excluded), facts == worklist, pair-identical
+S4 ok: r1422 third 1 @ 14160641 @ 15000000: A/B node-identical (wall 231.17/269.43 excluded), facts == worklist, pair-identical
+S4 ok: r1423 third 1 @ 15074979 @ 30000000: A/B node-identical (wall 113.07/264.21 excluded), facts == worklist, pair-identical
+S4 ok: r1424 third 1 @ 18349303 @ 30000000: A/B node-identical (wall 542.20/556.02 excluded), facts == worklist, pair-identical
+S4 ok: r1425 third 1 @ 5523732 @ 15000000: A/B node-identical (wall 168.08/170.21 excluded), facts == worklist, pair-identical
+S4 ok: r1426 third 2 @ 8758161 @ 15000000: A/B node-identical (wall 245.18/257.19 excluded), facts == worklist, pair-identical
+S4 ok: r1427 third 1 @ 17287461 @ 30000000: A/B node-identical (wall 478.04/502.21 excluded), facts == worklist, pair-identical
+S4 ok: r1428 third 2 @ 10883933 @ 15000000: A/B node-identical (wall 169.20/164.31 excluded), facts == worklist, pair-identical
+S4 ok: r1429 third 2 @ 24446855 @ 30000000: A/B node-identical (wall 245.10/221.80 excluded), facts == worklist, pair-identical
+S4 ok: r1430 third 1 @ 4445847 @ 15000000: A/B node-identical (wall 46.40/40.78 excluded), facts == worklist, pair-identical
+S4 ok: r1431 third 2 @ 4760366 @ 15000000: A/B node-identical (wall 60.12/51.50 excluded), facts == worklist, pair-identical
+S4 ok: r1432 third 2 @ 7913685 @ 15000000: A/B node-identical (wall 105.11/89.61 excluded), facts == worklist, pair-identical
+S4 ok: r1433 third 1 @ 4794658 @ 15000000: A/B node-identical (wall 55.29/52.38 excluded), facts == worklist, pair-identical
+S4 ok: r1434 third 1 @ 9745780 @ 15000000: A/B node-identical (wall 200.48/170.87 excluded), facts == worklist, pair-identical
+S4 ok: r1435 third 1 @ 7424163 @ 15000000: A/B node-identical (wall 74.91/63.20 excluded), facts == worklist, pair-identical
+S4 ok: r1436 third 1 @ 13892363 @ 15000000: A/B node-identical (wall 88.69/176.99 excluded), facts == worklist, pair-identical
+S4 ok: r1437 third 1 @ 7242627 @ 15000000: A/B node-identical (wall 56.54/41.31 excluded), facts == worklist, pair-identical
+S4 ok: r1438 third 1 @ 12927417 @ 15000000: A/B node-identical (wall 89.43/82.32 excluded), facts == worklist, pair-identical
+S4 ok: r1439 third 1 @ 18872410 @ 30000000: A/B node-identical (wall 127.99/119.72 excluded), facts == worklist, pair-identical
+S4 ok: r1440 third 1 @ 27471542 @ 30000000: A/B node-identical (wall 179.11/171.77 excluded), facts == worklist, pair-identical
+S4 ok: r1441 third 1 @ 23527698 @ 30000000: A/B node-identical (wall 69.69/68.08 excluded), facts == worklist, pair-identical
+S4 ok: r1442 third 1 @ 13848044 @ 15000000: A/B node-identical (wall 39.86/39.34 excluded), facts == worklist, pair-identical
+S4 ok: r1443 third 1 @ 24099501 @ 30000000: A/B node-identical (wall 68.36/69.41 excluded), facts == worklist, pair-identical
+S4 ok: r1444 third 1 @ 7061836 @ 15000000: A/B node-identical (wall 20.52/20.68 excluded), facts == worklist, pair-identical
+S4 ok: r1445 third 1 @ 15546703 @ 30000000: A/B node-identical (wall 45.58/46.23 excluded), facts == worklist, pair-identical
+S4 ok: r1446 third 1 @ 13950937 @ 15000000: A/B node-identical (wall 40.77/41.28 excluded), facts == worklist, pair-identical
+S4 ok: r1447 third 1 @ 18492635 @ 30000000: A/B node-identical (wall 53.03/54.11 excluded), facts == worklist, pair-identical
+S4 ok: r1448 third 1 @ 8338194 @ 15000000: A/B node-identical (wall 24.12/24.76 excluded), facts == worklist, pair-identical
+S4 ok: r1449 third INDEF: A-side runlimit:cap at caps [15000000, 30000000], third.done 0 30000001 30000000 indef (INDEF at the protocol 30M cap; high-cap battery is a chain-owner decision)
+S4 ok: r1450 third 1 @ 18373750 @ 30000000: A/B node-identical (wall 53.67/52.65 excluded), facts == worklist, pair-identical
+S4 third verdict distribution: {'2': 13, '1': 40, '0': 2}
+S5 ok: r1396 two-impl agreement: gate 2 @ 6896071 @ 15000000 == third 2 @ 8039347 @ 15000000
+S5 ok: r1397 two-impl agreement: gate 2 @ 7079746 @ 15000000 == third 2 @ 8391176 @ 15000000
+S5 ok: r1398 two-impl agreement: gate 1 @ 16261567 @ 30000000 == third 1 @ 19251703 @ 30000000
+S5 ok: r1400 two-impl agreement: gate 2 @ 6617770 @ 15000000 == third 2 @ 7834092 @ 15000000
+S5 ok: r1401 two-impl agreement: gate 2 @ 7758804 @ 15000000 == third 2 @ 9086282 @ 15000000
+S5 ok: r1402 two-impl agreement: gate 2 @ 9113591 @ 15000000 == third 2 @ 10855404 @ 15000000
+S5 ok: r1403 two-impl agreement: gate 1 @ 7589017 @ 15000000 == third 1 @ 8896424 @ 15000000
+S5 ok: r1404 two-impl agreement: gate 1 @ 12619062 @ 15000000 == third 1 @ 14984195 @ 15000000
+S5 ok: r1405 two-impl agreement: gate 1 @ 22878570 @ 30000000 == third 1 @ 28336803 @ 30000000
+S5 ok: r1406 two-impl agreement: gate 2 @ 15254068 @ 30000000 == third 2 @ 17910002 @ 30000000
+S5 ok: r1407 two-impl agreement: gate 1 @ 14295796 @ 15000000 == third 1 @ 16934875 @ 30000000
+S5 ok: r1408 two-impl agreement: gate 1 @ 19262488 @ 30000000 == third 1 @ 23151112 @ 30000000
+S5 ok: r1409 two-impl agreement: gate 1 @ 11490482 @ 15000000 == third 1 @ 13420826 @ 15000000
+S5 ok: r1410 two-impl agreement: gate 1 @ 17549229 @ 30000000 == third 1 @ 21098018 @ 30000000
+S5 ok: r1411 two-impl agreement: gate 1 @ 8406400 @ 15000000 == third 1 @ 9874108 @ 15000000
+S5 ok: r1412 two-impl agreement: gate 1 @ 16628653 @ 30000000 == third 1 @ 19797202 @ 30000000
+S5 ok: r1413 two-impl agreement: gate 2 @ 4037170 @ 15000000 == third 2 @ 4654773 @ 15000000
+S5 ok: r1414 two-impl agreement: gate 1 @ 4840738 @ 15000000 == third 1 @ 5558062 @ 15000000
+S5 ok: r1415 two-impl agreement: gate 1 @ 4318696 @ 15000000 == third 1 @ 5010375 @ 15000000
+S5 ok: r1416 two-impl agreement: gate 1 @ 4005442 @ 15000000 == third 1 @ 4619627 @ 15000000
+S5 ok: r1417 two-impl agreement: gate 1 @ 19965303 @ 30000000 == third 1 @ 23913368 @ 30000000
+S5 ok: r1418 two-impl agreement: gate 1 @ 12846460 @ 15000000 == third 1 @ 15130132 @ 30000000
+S5 ok: r1419 two-impl agreement: gate 1 @ 10145897 @ 15000000 == third 1 @ 12108662 @ 15000000
+S5 ok: r1420 two-impl agreement: gate 2 @ 8676365 @ 15000000 == third 2 @ 10125526 @ 15000000
+S5 ok: r1421 two-impl agreement: gate 1 @ 9940994 @ 15000000 == third 1 @ 11675570 @ 15000000
+S5 ok: r1422 two-impl agreement: gate 1 @ 11923301 @ 15000000 == third 1 @ 14160641 @ 15000000
+S5 ok: r1423 two-impl agreement: gate 1 @ 12724415 @ 15000000 == third 1 @ 15074979 @ 30000000
+S5 ok: r1424 two-impl agreement: gate 1 @ 15504428 @ 30000000 == third 1 @ 18349303 @ 30000000
+S5 ok: r1425 two-impl agreement: gate 1 @ 4823934 @ 15000000 == third 1 @ 5523732 @ 15000000
+S5 ok: r1426 two-impl agreement: gate 2 @ 7485624 @ 15000000 == third 2 @ 8758161 @ 15000000
+S5 ok: r1427 two-impl agreement: gate 1 @ 14684681 @ 15000000 == third 1 @ 17287461 @ 30000000
+S5 ok: r1428 two-impl agreement: gate 2 @ 9360677 @ 15000000 == third 2 @ 10883933 @ 15000000
+S5 ok: r1429 two-impl agreement: gate 2 @ 20532160 @ 30000000 == third 2 @ 24446855 @ 30000000
+S5 ok: r1430 two-impl agreement: gate 1 @ 3826299 @ 15000000 == third 1 @ 4445847 @ 15000000
+S5 ok: r1431 two-impl agreement: gate 2 @ 4123778 @ 15000000 == third 2 @ 4760366 @ 15000000
+S5 ok: r1432 two-impl agreement: gate 2 @ 6713545 @ 15000000 == third 2 @ 7913685 @ 15000000
+S5 ok: r1433 two-impl agreement: gate 1 @ 4195616 @ 15000000 == third 1 @ 4794658 @ 15000000
+S5 ok: r1434 two-impl agreement: gate 1 @ 8273256 @ 15000000 == third 1 @ 9745780 @ 15000000
+S5 ok: r1435 two-impl agreement: gate 1 @ 6438245 @ 15000000 == third 1 @ 7424163 @ 15000000
+S5 ok: r1436 two-impl agreement: gate 1 @ 11802261 @ 15000000 == third 1 @ 13892363 @ 15000000
+S5 ok: r1437 two-impl agreement: gate 1 @ 6232057 @ 15000000 == third 1 @ 7242627 @ 15000000
+S5 ok: r1438 two-impl agreement: gate 1 @ 11025502 @ 15000000 == third 1 @ 12927417 @ 15000000
+S5 ok: r1439 two-impl agreement: gate 1 @ 15903204 @ 30000000 == third 1 @ 18872410 @ 30000000
+S5 ok: r1440 two-impl agreement: gate 1 @ 23104434 @ 30000000 == third 1 @ 27471542 @ 30000000
+S5 ok: r1441 two-impl agreement: gate 1 @ 19742464 @ 30000000 == third 1 @ 23527698 @ 30000000
+S5 ok: r1442 two-impl agreement: gate 1 @ 11719021 @ 15000000 == third 1 @ 13848044 @ 15000000
+S5 ok: r1443 two-impl agreement: gate 1 @ 20101906 @ 30000000 == third 1 @ 24099501 @ 30000000
+S5 ok: r1444 two-impl agreement: gate 1 @ 6019109 @ 15000000 == third 1 @ 7061836 @ 15000000
+S5 ok: r1445 two-impl agreement: gate 1 @ 13193206 @ 15000000 == third 1 @ 15546703 @ 30000000
+S5 ok: r1446 two-impl agreement: gate 1 @ 11772325 @ 15000000 == third 1 @ 13950937 @ 15000000
+S5 ok: r1447 two-impl agreement: gate 1 @ 15247883 @ 30000000 == third 1 @ 18492635 @ 30000000
+S5 ok: r1448 two-impl agreement: gate 1 @ 7162191 @ 15000000 == third 1 @ 8338194 @ 15000000
+S5 ok: r1450 two-impl agreement: gate 1 @ 15349068 @ 30000000 == third 1 @ 18373750 @ 30000000
+S5 note: r1399 gate-decided 2 @ 25884778 @ 30000000 but third INDEF at 30M: two-impl closure OPEN within the lane (external high-cap battery is chain-owner work; NO battery kit published for this row at preverify time 10:2xZ)
+S5 note: r1449 gate-decided 1 @ 26964405 @ 30000000 but third INDEF at 30M: two-impl closure OPEN within the lane (external high-cap battery is chain-owner work; NO battery kit published for this row at preverify time 10:2xZ)
+S5 two-impl agreement: 53/53 resolved-third rows; third-INDEF rows: [1399, 1449] (gate-also-INDEF: []; gate-decided/two-impl-open: [1399, 1449])
+S6 files read and hashed: 441
+S7 ok: lane log: 79 START lines for worklist rows, all key/legal agree
+S8 ok: dup map r1396..r1450 is exactly [(1415, 2558), (1416, 3625), (1430, 2464)] (recomputed from pinned worklist)
+S8 ok: r1415 == r2558: partner UNMEASURED at 22:30Z census snapshot (ledger + raw-done-snapshot re-checked); byte-check obligation activates upon partner measurement; this lane's r1415 values pinned: '1 4318696 15000000'
+S8 ok: r1416 == r3625: partner UNMEASURED at 22:30Z census snapshot (ledger + raw-done-snapshot re-checked); byte-check obligation activates upon partner measurement; this lane's r1416 values pinned: '1 4005442 15000000'
+S8 ok: r1430 == r2464: partner UNMEASURED at 22:30Z census snapshot (ledger + raw-done-snapshot re-checked); byte-check obligation activates upon partner measurement; this lane's r1430 values pinned: '1 3826299 15000000'
+SUMMARY: gate 55 rows = 41W/14L/0I; third 55 rows = 40W/13L/2I; two-impl closed 53/53 resolved-third rows (+2 gate-decided rows with third INDEF, two-impl OPEN); class-5160 worklist 55 rows, 55 gate-done, 0 pending
+PREVERIFY_OK=174 PREVERIFY_BAD=0
