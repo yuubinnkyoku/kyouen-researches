@@ -1,0 +1,40 @@
+# Source integrity check for this kit's inputs (authored 2026-12-09 ~16:0xZ)
+# Method: all six source files were fetched from main via the GitHub connector
+# (get_file_contents, full resource text) and hashed with a from-scratch pure
+# TypeScript SHA-256 implementation (no library). Digests compared against the
+# sha256 pins in the 1445Z census kit MANIFEST-sha256
+# (research/experiments/n11-coverage-census-1445z-50-row-secured-20261209/).
+
+file: output/ledger-v2-report.txt
+  fetched sha256: 7e920e3aaf3d4acd57d607132e37457af66e411f165059f124e8dcb9e032319a
+  MANIFEST pin:  7e920e3aaf3d4acd57d607132e37457af66e411f165059f124e8dcb9e032319a
+  => MATCH (byte-exact)
+
+file: input/raw-done-snapshot.txt.part1of5
+  fetched sha256: 5af294aee9afb3d28e67929ba2f69536e379c134951a8c681240dd81674b7fed
+  MANIFEST pin:  5af294aee9afb3d28e67929ba2f69536e379c134951a8c681240dd81674b7fed
+  => MATCH (byte-exact)
+
+file: input/raw-done-snapshot.txt.part2of5
+  fetched sha256: 88d264198449c17d38f8e8dd28124b8456de0bd76c5ef76e81a52d7531b967b2
+  MANIFEST pin:  88d264198449c17d38f8e8dd28124b8456de0bd76c5ef76e81a52d7531b967b2
+  => MATCH (byte-exact)
+
+file: input/raw-done-snapshot.txt.part3of5
+  fetched sha256: a5e19aab604ec70f8f5c7e1e0dfb85b3379f9b6a5d2b93c1d9072d426000ee83
+  MANIFEST pin:  a5e19aab604ec70f8f5c7e1e0dfb85b3379f9b6a5d2b93c1d9072d426000ee83
+  => MATCH (byte-exact)
+
+file: input/raw-done-snapshot.txt.part4of5
+  fetched sha256: 1872ababeebe4c22f8f6252f61c130ee5ab8529ce3552fa15aa30af8d93fec1a
+  MANIFEST pin:  1872ababeebe4c22f8f6252f61c130ee5ab8529ce3552fa15aa30af8d93fec1a
+  => MATCH (byte-exact)
+
+file: input/raw-done-snapshot.txt.part5of5
+  fetched sha256: 335a42602f13fecb2d274f693a44a3e1606c887dfea483a29fc4a97224c0d6d1
+  MANIFEST pin:  335a42602f13fecb2d274f693a44a3e1606c887dfea483a29fc4a97224c0d6d1
+  => MATCH (byte-exact)
+
+SUMMARY: 6/6 sources byte-exact vs pinned sha256. All row extractions in this
+kit (5746 primaries crosscheck, ranks 3-5 pins, ranks 6-9 pins) derive from
+these verified bytes. 11x11 empty board UNKNOWN.
