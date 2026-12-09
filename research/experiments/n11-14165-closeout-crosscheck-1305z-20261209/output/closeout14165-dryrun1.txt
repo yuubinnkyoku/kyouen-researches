@@ -1,0 +1,603 @@
+-- row r5796
+PASS T1.5796.done-format
+PASS T2.5796.gate-4pass-at-max-budget
+PASS T3.5796.gate-node-exact-at-max
+PASS T4.5796.done-vs-replay
+PASS T5.5796.esc-15000000-4pass
+PASS T5.5796.esc-15000000-node-exact
+PASS T5.5796.esc-15000000-indef
+PASS T6.5796.pp-err-empty
+PASS T7.5796.no-B-expected-indef@30000000
+PASS T8.5796.third-done-prefix
+PASS T8.5796.third-indef-nodes
+PASS T9.5796.third-indef-format
+STATE r5796 TWO-IMPL-OPEN (gate 1 decisive @30000000, third indef @30000000; external battery path)
+-- row r5797
+PASS T1.5797.done-format
+PASS T2.5797.gate-4pass-at-max-budget
+PASS T3.5797.gate-node-exact-at-max
+PASS T4.5797.done-vs-replay
+PASS T6.5797.pp-err-empty
+PASS T7.5797.third-AB-identical@15000000
+PASS T8.5797.third-done-prefix
+PASS T8.5797.third-done-suffix
+PASS T9.5797.two-impl-agreement
+STATE r5797 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5798
+PASS T1.5798.done-format
+PASS T2.5798.gate-4pass-at-max-budget
+PASS T3.5798.gate-node-exact-at-max
+PASS T4.5798.done-vs-replay
+PASS T6.5798.pp-err-empty
+PASS T7.5798.third-AB-identical@15000000
+PASS T8.5798.third-done-prefix
+PASS T8.5798.third-done-suffix
+PASS T9.5798.two-impl-agreement
+STATE r5798 CLOSED (gate 1 == third 1 decisive; 4/4 node-exact + pair-identical)
+-- row r5799
+PASS T1.5799.done-format
+PASS T2.5799.gate-4pass-at-max-budget
+PASS T3.5799.gate-node-exact-at-max
+PASS T4.5799.done-vs-replay
+PASS T6.5799.pp-err-empty
+PASS T7.5799.third-AB-identical@15000000
+PASS T8.5799.third-done-prefix
+PASS T8.5799.third-done-suffix
+PASS T9.5799.two-impl-agreement
+STATE r5799 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5800
+PASS T1.5800.done-format
+PASS T2.5800.gate-4pass-at-max-budget
+PASS T3.5800.gate-node-exact-at-max
+PASS T4.5800.done-vs-replay
+PASS T5.5800.esc-15000000-4pass
+PASS T5.5800.esc-15000000-node-exact
+PASS T5.5800.esc-15000000-indef
+PASS T6.5800.pp-err-empty
+PASS T7.5800.third-AB-identical@30000000
+PASS T8.5800.third-done-prefix
+PASS T8.5800.third-done-suffix
+PASS T9.5800.two-impl-agreement
+STATE r5800 CLOSED (gate 1 == third 1 decisive; 4/4 node-exact + pair-identical)
+-- row r5801
+PASS T1.5801.done-format
+PASS T2.5801.gate-4pass-at-max-budget
+PASS T3.5801.gate-node-exact-at-max
+PASS T4.5801.done-vs-replay
+PASS T5.5801.esc-15000000-4pass
+PASS T5.5801.esc-15000000-node-exact
+PASS T5.5801.esc-15000000-indef
+PASS T6.5801.pp-err-empty
+PASS T7.5801.third-AB-identical@30000000
+PASS T8.5801.third-done-prefix
+PASS T8.5801.third-done-suffix
+PASS T9.5801.two-impl-agreement
+STATE r5801 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5802
+PASS T1.5802.done-format
+PASS T2.5802.gate-4pass-at-max-budget
+PASS T3.5802.gate-node-exact-at-max
+PASS T4.5802.done-vs-replay
+PASS T6.5802.pp-err-empty
+PASS T7.5802.third-AB-identical@15000000
+PASS T8.5802.third-done-prefix
+PASS T8.5802.third-done-suffix
+PASS T9.5802.two-impl-agreement
+STATE r5802 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5803
+PASS T1.5803.done-format
+PASS T2.5803.gate-4pass-at-max-budget
+PASS T3.5803.gate-node-exact-at-max
+PASS T4.5803.done-vs-replay
+PASS T5.5803.esc-15000000-4pass
+PASS T5.5803.esc-15000000-node-exact
+PASS T5.5803.esc-15000000-indef
+PASS T6.5803.pp-err-empty
+PASS T7.5803.third-AB-identical@30000000
+PASS T8.5803.third-done-prefix
+PASS T8.5803.third-done-suffix
+PASS T9.5803.two-impl-agreement
+STATE r5803 CLOSED (gate 1 == third 1 decisive; 4/4 node-exact + pair-identical)
+-- row r5804
+PASS T1.5804.done-format
+PASS T2.5804.gate-4pass-at-max-budget
+PASS T3.5804.gate-node-exact-at-max
+PASS T4.5804.done-vs-replay
+PASS T6.5804.pp-err-empty
+PASS T7.5804.third-AB-identical@15000000
+PASS T8.5804.third-done-prefix
+PASS T8.5804.third-done-suffix
+PASS T9.5804.two-impl-agreement
+STATE r5804 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5805
+PASS T1.5805.done-format
+PASS T2.5805.gate-4pass-at-max-budget
+PASS T3.5805.gate-node-exact-at-max
+PASS T4.5805.done-vs-replay
+PASS T6.5805.pp-err-empty
+PASS T7.5805.third-AB-identical@15000000
+PASS T8.5805.third-done-prefix
+PASS T8.5805.third-done-suffix
+PASS T9.5805.two-impl-agreement
+STATE r5805 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5806
+PASS T1.5806.done-format
+PASS T2.5806.gate-4pass-at-max-budget
+PASS T3.5806.gate-node-exact-at-max
+PASS T4.5806.done-vs-replay
+PASS T6.5806.pp-err-empty
+PASS T7.5806.third-AB-identical@15000000
+PASS T8.5806.third-done-prefix
+PASS T8.5806.third-done-suffix
+PASS T9.5806.two-impl-agreement
+STATE r5806 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5807
+PASS T1.5807.done-format
+PASS T2.5807.gate-4pass-at-max-budget
+PASS T3.5807.gate-node-exact-at-max
+PASS T4.5807.done-vs-replay
+PASS T6.5807.pp-err-empty
+PASS T7.5807.third-AB-identical@30000000
+PASS T8.5807.third-done-prefix
+PASS T8.5807.third-done-suffix
+PASS T9.5807.two-impl-agreement
+STATE r5807 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5808
+PASS T1.5808.done-format
+PASS T2.5808.gate-4pass-at-max-budget
+PASS T3.5808.gate-node-exact-at-max
+PASS T4.5808.done-vs-replay
+PASS T6.5808.pp-err-empty
+PASS T7.5808.third-AB-identical@15000000
+PASS T8.5808.third-done-prefix
+PASS T8.5808.third-done-suffix
+PASS T9.5808.two-impl-agreement
+STATE r5808 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5809
+PASS T1.5809.done-format
+PASS T2.5809.gate-4pass-at-max-budget
+PASS T3.5809.gate-node-exact-at-max
+PASS T4.5809.done-vs-replay
+PASS T5.5809.esc-15000000-4pass
+PASS T5.5809.esc-15000000-node-exact
+PASS T5.5809.esc-15000000-indef
+PASS T6.5809.pp-err-empty
+PASS T7.5809.third-AB-identical@30000000
+PASS T8.5809.third-done-prefix
+PASS T8.5809.third-done-suffix
+PASS T9.5809.two-impl-agreement
+STATE r5809 CLOSED (gate 1 == third 1 decisive; 4/4 node-exact + pair-identical)
+-- row r5810
+PASS T1.5810.done-format
+PASS T2.5810.gate-4pass-at-max-budget
+PASS T3.5810.gate-node-exact-at-max
+PASS T4.5810.done-vs-replay
+PASS T6.5810.pp-err-empty
+PASS T7.5810.third-AB-identical@15000000
+PASS T8.5810.third-done-prefix
+PASS T8.5810.third-done-suffix
+PASS T9.5810.two-impl-agreement
+STATE r5810 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5811
+PASS T1.5811.done-format
+PASS T2.5811.gate-4pass-at-max-budget
+PASS T3.5811.gate-node-exact-at-max
+PASS T4.5811.done-vs-replay
+PASS T5.5811.esc-15000000-4pass
+PASS T5.5811.esc-15000000-node-exact
+PASS T5.5811.esc-15000000-indef
+PASS T6.5811.pp-err-empty
+PASS T7.5811.third-AB-identical@30000000
+PASS T8.5811.third-done-prefix
+PASS T8.5811.third-done-suffix
+PASS T9.5811.two-impl-agreement
+STATE r5811 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5812
+PASS T1.5812.done-format
+PASS T2.5812.gate-4pass-at-max-budget
+PASS T3.5812.gate-node-exact-at-max
+PASS T4.5812.done-vs-replay
+PASS T6.5812.pp-err-empty
+PASS T7.5812.third-AB-identical@15000000
+PASS T8.5812.third-done-prefix
+PASS T8.5812.third-done-suffix
+PASS T9.5812.two-impl-agreement
+STATE r5812 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5813
+PASS T1.5813.done-format
+PASS T2.5813.gate-4pass-at-max-budget
+PASS T3.5813.gate-node-exact-at-max
+PASS T4.5813.done-vs-replay
+PASS T6.5813.pp-err-empty
+PASS T7.5813.third-AB-identical@15000000
+PASS T8.5813.third-done-prefix
+PASS T8.5813.third-done-suffix
+PASS T9.5813.two-impl-agreement
+STATE r5813 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5814
+PASS T1.5814.done-format
+PASS T2.5814.gate-4pass-at-max-budget
+PASS T3.5814.gate-node-exact-at-max
+PASS T4.5814.done-vs-replay
+PASS T6.5814.pp-err-empty
+PASS T7.5814.third-AB-identical@15000000
+PASS T8.5814.third-done-prefix
+PASS T8.5814.third-done-suffix
+PASS T9.5814.two-impl-agreement
+STATE r5814 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5815
+PASS T1.5815.done-format
+PASS T2.5815.gate-4pass-at-max-budget
+PASS T3.5815.gate-node-exact-at-max
+PASS T4.5815.done-vs-replay
+PASS T6.5815.pp-err-empty
+PASS T7.5815.third-AB-identical@15000000
+PASS T8.5815.third-done-prefix
+PASS T8.5815.third-done-suffix
+PASS T9.5815.two-impl-agreement
+STATE r5815 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5816
+PASS T1.5816.done-format
+PASS T2.5816.gate-4pass-at-max-budget
+PASS T3.5816.gate-node-exact-at-max
+PASS T4.5816.done-vs-replay
+PASS T6.5816.pp-err-empty
+PASS T7.5816.third-AB-identical@15000000
+PASS T8.5816.third-done-prefix
+PASS T8.5816.third-done-suffix
+PASS T9.5816.two-impl-agreement
+STATE r5816 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5817
+PASS T1.5817.done-format
+PASS T2.5817.gate-4pass-at-max-budget
+PASS T3.5817.gate-node-exact-at-max
+PASS T4.5817.done-vs-replay
+PASS T6.5817.pp-err-empty
+PASS T7.5817.third-AB-identical@15000000
+PASS T8.5817.third-done-prefix
+PASS T8.5817.third-done-suffix
+PASS T9.5817.two-impl-agreement
+STATE r5817 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5818
+PASS T1.5818.done-format
+PASS T2.5818.gate-4pass-at-max-budget
+PASS T3.5818.gate-node-exact-at-max
+PASS T4.5818.done-vs-replay
+PASS T5.5818.esc-15000000-4pass
+PASS T5.5818.esc-15000000-node-exact
+PASS T5.5818.esc-15000000-indef
+PASS T6.5818.pp-err-empty
+PASS T7.5818.third-AB-identical@30000000
+PASS T8.5818.third-done-prefix
+PASS T8.5818.third-done-suffix
+PASS T9.5818.two-impl-agreement
+STATE r5818 CLOSED (gate 1 == third 1 decisive; 4/4 node-exact + pair-identical)
+-- row r5819
+PASS T1.5819.done-format
+PASS T2.5819.gate-4pass-at-max-budget
+PASS T3.5819.gate-node-exact-at-max
+PASS T4.5819.done-vs-replay
+PASS T6.5819.pp-err-empty
+PASS T7.5819.third-AB-identical@30000000
+PASS T8.5819.third-done-prefix
+PASS T8.5819.third-done-suffix
+PASS T9.5819.two-impl-agreement
+STATE r5819 CLOSED (gate 1 == third 1 decisive; 4/4 node-exact + pair-identical)
+-- row r5820
+PASS T1.5820.done-format
+PASS T2.5820.gate-4pass-at-max-budget
+PASS T3.5820.gate-node-exact-at-max
+PASS T4.5820.done-vs-replay
+PASS T6.5820.pp-err-empty
+PASS T7.5820.third-AB-identical@15000000
+PASS T8.5820.third-done-prefix
+PASS T8.5820.third-done-suffix
+PASS T9.5820.two-impl-agreement
+STATE r5820 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5821
+PASS T1.5821.done-format
+PASS T2.5821.gate-4pass-at-max-budget
+PASS T3.5821.gate-node-exact-at-max
+PASS T4.5821.done-vs-replay
+PASS T5.5821.esc-15000000-4pass
+PASS T5.5821.esc-15000000-node-exact
+PASS T5.5821.esc-15000000-indef
+PASS T6.5821.pp-err-empty
+PASS T7.5821.third-AB-identical@30000000
+PASS T8.5821.third-done-prefix
+PASS T8.5821.third-done-suffix
+PASS T9.5821.two-impl-agreement
+STATE r5821 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5822
+PASS T1.5822.done-format
+PASS T2.5822.gate-4pass-at-max-budget
+PASS T3.5822.gate-node-exact-at-max
+PASS T4.5822.done-vs-replay
+PASS T6.5822.pp-err-empty
+PASS T7.5822.third-AB-identical@15000000
+PASS T8.5822.third-done-prefix
+PASS T8.5822.third-done-suffix
+PASS T9.5822.two-impl-agreement
+STATE r5822 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5823
+PASS T1.5823.done-format
+PASS T2.5823.gate-4pass-at-max-budget
+PASS T3.5823.gate-node-exact-at-max
+PASS T4.5823.done-vs-replay
+PASS T6.5823.pp-err-empty
+PASS T7.5823.third-AB-identical@15000000
+PASS T8.5823.third-done-prefix
+PASS T8.5823.third-done-suffix
+PASS T9.5823.two-impl-agreement
+STATE r5823 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5824
+PASS T1.5824.done-format
+PASS T2.5824.gate-4pass-at-max-budget
+PASS T3.5824.gate-node-exact-at-max
+PASS T4.5824.done-vs-replay
+PASS T6.5824.pp-err-empty
+PASS T7.5824.third-AB-identical@15000000
+PASS T8.5824.third-done-prefix
+PASS T8.5824.third-done-suffix
+PASS T9.5824.two-impl-agreement
+STATE r5824 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5825
+PASS T1.5825.done-format
+PASS T2.5825.gate-4pass-at-max-budget
+PASS T3.5825.gate-node-exact-at-max
+PASS T4.5825.done-vs-replay
+PASS T5.5825.esc-15000000-4pass
+PASS T5.5825.esc-15000000-node-exact
+PASS T5.5825.esc-15000000-indef
+PASS T6.5825.pp-err-empty
+PASS T7.5825.third-AB-identical@30000000
+PASS T8.5825.third-done-prefix
+PASS T8.5825.third-done-suffix
+PASS T9.5825.two-impl-agreement
+STATE r5825 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5826
+PASS T1.5826.done-format
+PASS T2.5826.gate-4pass-at-max-budget
+PASS T3.5826.gate-node-exact-at-max
+PASS T4.5826.done-vs-replay
+PASS T6.5826.pp-err-empty
+PASS T7.5826.third-AB-identical@15000000
+PASS T8.5826.third-done-prefix
+PASS T8.5826.third-done-suffix
+PASS T9.5826.two-impl-agreement
+STATE r5826 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5827
+PASS T1.5827.done-format
+PASS T2.5827.gate-4pass-at-max-budget
+PASS T3.5827.gate-node-exact-at-max
+PASS T4.5827.done-vs-replay
+PASS T6.5827.pp-err-empty
+PASS T7.5827.third-AB-identical@15000000
+PASS T8.5827.third-done-prefix
+PASS T8.5827.third-done-suffix
+PASS T9.5827.two-impl-agreement
+STATE r5827 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5828
+PASS T1.5828.done-format
+PASS T2.5828.gate-4pass-at-max-budget
+PASS T3.5828.gate-node-exact-at-max
+PASS T4.5828.done-vs-replay
+PASS T5.5828.esc-15000000-4pass
+PASS T5.5828.esc-15000000-node-exact
+PASS T5.5828.esc-15000000-indef
+PASS T6.5828.pp-err-empty
+PASS T7.5828.third-AB-identical@30000000
+PASS T8.5828.third-done-prefix
+PASS T8.5828.third-done-suffix
+PASS T9.5828.two-impl-agreement
+STATE r5828 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5829
+PASS T1.5829.done-format
+PASS T2.5829.gate-4pass-at-max-budget
+PASS T3.5829.gate-node-exact-at-max
+PASS T4.5829.done-vs-replay
+PASS T6.5829.pp-err-empty
+PASS T7.5829.third-AB-identical@15000000
+PASS T8.5829.third-done-prefix
+PASS T8.5829.third-done-suffix
+PASS T9.5829.two-impl-agreement
+STATE r5829 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5830
+PASS T1.5830.done-format
+PASS T2.5830.gate-4pass-at-max-budget
+PASS T3.5830.gate-node-exact-at-max
+PASS T4.5830.done-vs-replay
+PASS T6.5830.pp-err-empty
+PASS T7.5830.third-AB-identical@15000000
+PASS T8.5830.third-done-prefix
+PASS T8.5830.third-done-suffix
+PASS T9.5830.two-impl-agreement
+STATE r5830 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5831
+PASS T1.5831.done-format
+PASS T2.5831.gate-4pass-at-max-budget
+PASS T3.5831.gate-node-exact-at-max
+PASS T4.5831.done-vs-replay
+PASS T6.5831.pp-err-empty
+PASS T7.5831.third-AB-identical@15000000
+PASS T8.5831.third-done-prefix
+PASS T8.5831.third-done-suffix
+PASS T9.5831.two-impl-agreement
+STATE r5831 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5832
+PASS T1.5832.done-format
+PASS T2.5832.gate-4pass-at-max-budget
+PASS T3.5832.gate-node-exact-at-max
+PASS T4.5832.done-vs-replay
+PASS T6.5832.pp-err-empty
+PASS T7.5832.third-AB-identical@15000000
+PASS T8.5832.third-done-prefix
+PASS T8.5832.third-done-suffix
+PASS T9.5832.two-impl-agreement
+STATE r5832 CLOSED (gate 1 == third 1 decisive; 4/4 node-exact + pair-identical)
+-- row r5833
+PASS T1.5833.done-format
+PASS T2.5833.gate-4pass-at-max-budget
+PASS T3.5833.gate-node-exact-at-max
+PASS T4.5833.done-vs-replay
+PASS T6.5833.pp-err-empty
+PASS T7.5833.third-AB-identical@15000000
+PASS T8.5833.third-done-prefix
+PASS T8.5833.third-done-suffix
+PASS T9.5833.two-impl-agreement
+STATE r5833 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5834
+PASS T1.5834.done-format
+PASS T2.5834.gate-4pass-at-max-budget
+PASS T3.5834.gate-node-exact-at-max
+PASS T4.5834.done-vs-replay
+PASS T6.5834.pp-err-empty
+PASS T7.5834.third-AB-identical@15000000
+PASS T8.5834.third-done-prefix
+PASS T8.5834.third-done-suffix
+PASS T9.5834.two-impl-agreement
+STATE r5834 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5835
+PASS T1.5835.done-format
+PASS T2.5835.gate-4pass-at-max-budget
+PASS T3.5835.gate-node-exact-at-max
+PASS T4.5835.done-vs-replay
+PASS T6.5835.pp-err-empty
+PASS T7.5835.third-AB-identical@15000000
+PASS T8.5835.third-done-prefix
+PASS T8.5835.third-done-suffix
+PASS T9.5835.two-impl-agreement
+STATE r5835 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5836
+PASS T1.5836.done-format
+PASS T2.5836.gate-4pass-at-max-budget
+PASS T3.5836.gate-node-exact-at-max
+PASS T4.5836.done-vs-replay
+PASS T6.5836.pp-err-empty
+PASS T7.5836.third-AB-identical@15000000
+PASS T8.5836.third-done-prefix
+PASS T8.5836.third-done-suffix
+PASS T9.5836.two-impl-agreement
+STATE r5836 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5837
+PASS T1.5837.done-format
+PASS T2.5837.gate-4pass-at-max-budget
+PASS T3.5837.gate-node-exact-at-max
+PASS T4.5837.done-vs-replay
+PASS T6.5837.pp-err-empty
+PASS T7.5837.third-AB-identical@15000000
+PASS T8.5837.third-done-prefix
+PASS T8.5837.third-done-suffix
+PASS T9.5837.two-impl-agreement
+STATE r5837 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5838
+PASS T1.5838.done-format
+PASS T2.5838.gate-4pass-at-max-budget
+PASS T3.5838.gate-node-exact-at-max
+PASS T4.5838.done-vs-replay
+PASS T6.5838.pp-err-empty
+PASS T7.5838.third-AB-identical@15000000
+PASS T8.5838.third-done-prefix
+PASS T8.5838.third-done-suffix
+PASS T9.5838.two-impl-agreement
+STATE r5838 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5839
+PASS T1.5839.done-format
+PASS T2.5839.gate-4pass-at-max-budget
+PASS T3.5839.gate-node-exact-at-max
+PASS T4.5839.done-vs-replay
+PASS T6.5839.pp-err-empty
+PASS T7.5839.third-AB-identical@15000000
+PASS T8.5839.third-done-prefix
+PASS T8.5839.third-done-suffix
+PASS T9.5839.two-impl-agreement
+STATE r5839 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5840
+PASS T1.5840.done-format
+PASS T2.5840.gate-4pass-at-max-budget
+PASS T3.5840.gate-node-exact-at-max
+PASS T4.5840.done-vs-replay
+PASS T5.5840.esc-15000000-4pass
+PASS T5.5840.esc-15000000-node-exact
+PASS T5.5840.esc-15000000-indef
+PASS T6.5840.pp-err-empty
+PASS T7.5840.no-B-expected-indef@30000000
+PASS T8.5840.third-done-prefix
+PASS T8.5840.third-indef-nodes
+PASS T9.5840.third-indef-format
+STATE r5840 TWO-IMPL-OPEN (gate 2 decisive @30000000, third indef @30000000; external battery path)
+-- row r5841
+PASS T1.5841.done-format
+PASS T2.5841.gate-4pass-at-max-budget
+PASS T3.5841.gate-node-exact-at-max
+PASS T4.5841.done-vs-replay
+PASS T6.5841.pp-err-empty
+PASS T7.5841.third-AB-identical@15000000
+PASS T8.5841.third-done-prefix
+PASS T8.5841.third-done-suffix
+PASS T9.5841.two-impl-agreement
+STATE r5841 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5842
+PASS T1.5842.done-format
+PASS T2.5842.gate-4pass-at-max-budget
+PASS T3.5842.gate-node-exact-at-max
+PASS T4.5842.done-vs-replay
+PASS T6.5842.pp-err-empty
+PASS T7.5842.third-AB-identical@15000000
+PASS T8.5842.third-done-prefix
+PASS T8.5842.third-done-suffix
+PASS T9.5842.two-impl-agreement
+STATE r5842 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5843
+PASS T1.5843.done-format
+PASS T2.5843.gate-4pass-at-max-budget
+PASS T3.5843.gate-node-exact-at-max
+PASS T4.5843.done-vs-replay
+PASS T6.5843.pp-err-empty
+PASS T7.5843.third-AB-identical@15000000
+PASS T8.5843.third-done-prefix
+PASS T8.5843.third-done-suffix
+PASS T9.5843.two-impl-agreement
+STATE r5843 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5844
+PASS T1.5844.done-format
+PASS T2.5844.gate-4pass-at-max-budget
+PASS T3.5844.gate-node-exact-at-max
+PASS T4.5844.done-vs-replay
+PASS T6.5844.pp-err-empty
+PASS T7.5844.third-AB-identical@30000000
+PASS T8.5844.third-done-prefix
+PASS T8.5844.third-done-suffix
+PASS T9.5844.two-impl-agreement
+STATE r5844 CLOSED (gate 1 == third 1 decisive; 4/4 node-exact + pair-identical)
+-- row r5845
+PASS T1.5845.done-format
+PASS T2.5845.gate-4pass-at-max-budget
+PASS T3.5845.gate-node-exact-at-max
+PASS T4.5845.done-vs-replay
+PASS T5.5845.esc-15000000-4pass
+PASS T5.5845.esc-15000000-node-exact
+PASS T5.5845.esc-15000000-indef
+PASS T6.5845.pp-err-empty
+PASS T7.5845.third-AB-identical@30000000
+PASS T8.5845.third-done-prefix
+PASS T8.5845.third-done-suffix
+PASS T9.5845.two-impl-agreement
+STATE r5845 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5846
+STATE r5846 PENDING (driver has not reached)
+-- row r5847
+STATE r5847 PENDING (driver has not reached)
+-- row r5848
+STATE r5848 PENDING (driver has not reached)
+-- row r5849
+STATE r5849 PENDING (driver has not reached)
+-- row r5850
+STATE r5850 PENDING (driver has not reached)
+-- row r5851
+STATE r5851 PENDING (driver has not reached)
+-- row r5852
+STATE r5852 PENDING (driver has not reached)
+-- row r5853
+STATE r5853 PENDING (driver has not reached)
+SUMMARY CLOSEOUT14165_OK=486 BAD=0
