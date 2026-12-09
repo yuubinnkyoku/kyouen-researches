@@ -42,7 +42,7 @@ run_row () {
       echo "$(date -u +%T) r${row} $side DEADLINE-STOP" >> "$LOG"
       return 1
     fi
-    ( cd "$WORK" && nice -n 19 node "$TJS" --lo=$lo --hi=$hi --stones=5 --legal=$legal --row=$row --cap=$CAP \
+    ( cd "$WORK" && node "$TJS" --lo=$lo --hi=$hi --stones=5 --legal=$legal --row=$row --cap=$CAP \
       > "$out" 2> "$out.err" )
     echo "$(date -u +%T) r${row} $side done: $(head -c 120 "$out")" >> "$LOG"
   done
