@@ -1,0 +1,25 @@
+PASS R1-start-line single START 05:02:03, engine pins in START line
+PASS R2-deadline-armed deadline=1796799360 (06:56Z) armed; NOTE prereg plan said 1796794860 (05:41Z) - extended at launch, benign (ALL_COMPLETE 05:21:23 precedes both)
+PASS R3-log-sequence single generation, 6 events, no resume/teardown lines
+PASS R4-k18cal-gate-2pass node-exact pair @2,794,769 (walls 11/12)
+PASS R5-k18cal-third k18 third pinned LOSS(2) @3,206,199 second=1,825,665 tt=66,792 (cross-battery k18 identity, cf. 249th re-parse)
+PASS R6-gate-4pass-node-exact 4/4 LOSS(2) @32,144,573 @100M walls=141/147/153/152
+PASS R7-gate-replay-done-markers all 4 passes complete (no torn pass)
+PASS R8-gate-decisive 32,144,573 < 100,000,000: decisive, not runlimit
+PASS R9-gate-done-marker r2770.done exact
+PASS R10-third-pair-node-identical A/B identical on all fields except wall_s (252.36 vs 259.92)
+PASS R11-third-decisive 38,214,942 < 100M cap: decisive
+PASS R12-third-done-marker r2770.third.done exact
+PASS R13-two-impl-agreement gate LOSS(2) == third LOSS(2): two-impl agreement, decisive both sides
+PASS R14-input-pins r2770.input c24a6206... k18.input 40a6aa78... (recomputed)
+PASS R15-binary-pins-recomputed host_bin 36542394eb... third_impl 08ea958ff... recomputed directly (bash available this session, unlike the owner session)
+PASS R16-input-byte-identical-lane battery copy == 14171 lane copy (59B)
+PASS R17-worklist-row key:hi:legal:class = 1152921504606847008:70368744177682:97:14171
+PASS R18-worklist-fleet-pin worklist 202992f5... fleet pin
+PASS R19-lane-full-indet-history gate INDET @30M cap + third runlimit @30,000,001: full-INDET @30M, escalation justified
+PASS R20-script-params ROW/LO/HI/LEGAL/CAP/BAT all match worklist row and mount
+PASS R21-prereg-before-launch prereg a2e3c48c (2026-12-09T04:33:24Z) < launch 05:02:03 (log); condition 'after r2809 completes' met 05:00:59 (r2809 ALL_COMPLETE, kit f4917a65)
+PASS R22-prereg-no-prediction prereg states WIN/LOSS/INDET all live (no observation-free prediction to falsify); sibling r2795/r2802 WIN(1) explicitly not evidence - r2770 resolved LOSS(2), consistent with the no-prediction stance
+PASS R23-kit-manifest-self-consistent owner 2-run byte-identical (same sha in MANIFEST); kit publish 302e4d70 (2026-12-09T05:24:23Z), bundled py verifier executed by third session 5b5cb66f (2026-12-09T05:38:27Z)
+PASS R24-reparse-vs-kit-claims all kit-README numeric claims re-derived identically from primary raws
+SUMMARY ok=24 bad=0
