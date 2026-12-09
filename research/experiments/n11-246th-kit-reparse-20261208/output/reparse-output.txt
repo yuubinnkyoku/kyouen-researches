@@ -1,0 +1,123 @@
+R1 ok: MANIFEST parses to 14 pins (README + 9 output + 4 scripts)
+R1 ok: pin README.md sha256 matches (1495e7ee79163967...)
+R1 ok: pin output/battery.log sha256 matches (7364948233cfdf20...)
+R1 ok: pin output/r5919.third.A.60000000 sha256 matches (3c78116cdceb8f7d...)
+R1 ok: pin output/r5919.third.A.60000000.err sha256 matches (37329f569d957bf4...)
+R1 ok: pin output/r5919.third.B.60000000 sha256 matches (19e31efc912adf4f...)
+R1 ok: pin output/r5919.third.B.60000000.err sha256 matches (14f39ad3fbe55e4d...)
+R1 ok: pin output/r5931.third.A.60000000 sha256 matches (7c38cc3a1e075881...)
+R1 ok: pin output/r5931.third.A.60000000.err sha256 matches (0468e5ea58b4f05c...)
+R1 ok: pin output/r5931.third.B.60000000 sha256 matches (723d87549ed85c6c...)
+R1 ok: pin output/r5931.third.B.60000000.err sha256 matches (33b0eb3e73a531bc...)
+R1 ok: pin scripts/third60m_r5919_r5931.sh sha256 matches (dc1fecf34b243757...)
+R1 ok: pin scripts/third_impl.js sha256 matches (08ea958ff59c3234...)
+R1 ok: pin scripts/verify-output.txt sha256 matches (3c7b6d8565760334...)
+R1 ok: pin scripts/verify-third60m-246th.py sha256 matches (02430bf7f9c1dceb...)
+R2 ok: mount primary battery.log == pin (7364948233cfdf20...)
+R2 ok: kit copy battery.log byte-identical to mount primary
+R2 ok: mount primary r5919.third.A.60000000 == pin (3c78116cdceb8f7d...)
+R2 ok: kit copy r5919.third.A.60000000 byte-identical to mount primary
+R2 ok: mount primary r5919.third.A.60000000.err == pin (37329f569d957bf4...)
+R2 ok: kit copy r5919.third.A.60000000.err byte-identical to mount primary
+R2 ok: mount primary r5919.third.B.60000000 == pin (19e31efc912adf4f...)
+R2 ok: kit copy r5919.third.B.60000000 byte-identical to mount primary
+R2 ok: mount primary r5919.third.B.60000000.err == pin (14f39ad3fbe55e4d...)
+R2 ok: kit copy r5919.third.B.60000000.err byte-identical to mount primary
+R2 ok: mount primary r5931.third.A.60000000 == pin (7c38cc3a1e075881...)
+R2 ok: kit copy r5931.third.A.60000000 byte-identical to mount primary
+R2 ok: mount primary r5931.third.A.60000000.err == pin (0468e5ea58b4f05c...)
+R2 ok: kit copy r5931.third.A.60000000.err byte-identical to mount primary
+R2 ok: mount primary r5931.third.B.60000000 == pin (723d87549ed85c6c...)
+R2 ok: kit copy r5931.third.B.60000000 byte-identical to mount primary
+R2 ok: mount primary r5931.third.B.60000000.err == pin (33b0eb3e73a531bc...)
+R2 ok: kit copy r5931.third.B.60000000.err byte-identical to mount primary
+R3 ok: probe worklist sha256 == pinned 202992f5434aeeaa...
+R3 ok: worklist r5919 id 417869
+R3 ok: worklist r5919: key 1152921504606847009:68719476738 legal 97 class 14170
+R3 ok: worklist r5931 id 442274
+R3 ok: worklist r5931: key 1152921504606851104:68719476738 legal 104 class 14170
+R4 ok: r5919A re-derived: result=1 nodes=30483305 second=15459509 tt=26289001 clean
+R4 ok: r5919B re-derived: result=1 nodes=30483305 second=15459509 tt=26289001 clean
+R4 ok: r5931A re-derived: result=1 nodes=31921560 second=16071825 tt=27727256 clean
+R4 ok: r5931B re-derived: result=1 nodes=31921560 second=16071825 tt=27727256 clean
+R4 ok: r5919 A/B node-identical (fields 1-8,10-, wallS excluded); walls 545.94/481.85 differ (load, allowed)
+R4 ok: r5931 A/B node-identical (fields 1-8,10-, wallS excluded); walls 542.62/573.91 differ (load, allowed)
+R5 ok: r5919A node-identical to published 237th kit raw (walls 202.10/545.94 differ, load, allowed)
+R5 ok: r5919B node-identical to published 237th kit raw (walls 194.72/481.85 differ, load, allowed)
+R5 ok: r5931A node-identical to published 239th kit raw (walls 90.22/542.62 differ, load, allowed)
+R5 ok: r5931B node-identical to published 239th kit raw (walls 88.36/573.91 differ, load, allowed)
+R6 ok: r5919.done: gate 1 @ 24981947 @30M
+R6 ok: r5919 gate 30M 4/4 pp replays node-exact @ 24981947
+R6 ok: r5919.third.done: 0 30000001 30000000 indef (pre-battery state)
+R6 ok: r5919 third A @15000000: runlimit nodes=15000001 second=7687768 (prereg claim)
+R6 ok: r5919 third A @30000000: runlimit nodes=30000001 second=15222405 (prereg claim)
+R6 ok: r5931.done: gate 1 @ 26656768 @30M
+R6 ok: r5931 gate 30M 4/4 pp replays node-exact @ 26656768
+R6 ok: r5931.third.done: 0 30000001 30000000 indef (pre-battery state)
+R6 ok: r5931 third A @15000000: runlimit nodes=15000001 second=7556348 (prereg claim)
+R6 ok: r5931 third A @30000000: runlimit nodes=30000001 second=15069742 (prereg claim)
+R7 ok: r5919 two-impl agreement: third result=1 == gate WIN(1) (third 30483305 ~ 1.22x gate 24981947)
+R7 ok: r5931 two-impl agreement: third result=1 == gate WIN(1) (third 31921560 ~ 1.20x gate 26656768)
+R8 ok: log has exactly one: 2026-12-08 23:17:49 BATTERY_START pid=1057 engine=08ea958ff59c32
+R8 ok: log has exactly one: 2026-12-09 00:09:44 BATTERY_RESUME pid=936
+R8 ok: log has exactly one: (claim 04f5c9e1 lineage acc00d42)
+R8 ok: log has exactly one: 2026-12-09 00:19:24 BATTERY_END
+R8 ok: log 'SKIP (done)' count == 3
+R8 ok: log 'BATTERY_START' count == 1
+R8 ok: log 'BATTERY_RESUME' count == 1
+R8 ok: log 'BATTERY_END' count == 1
+R8 ok: log 'done:' count == 4
+R8 ok: gen-1 23:26:59 r5919 A done line == raw (120-char truncation ok)
+R8 ok: gen-1 23:35:02 r5919 B done line == raw (120-char truncation ok)
+R8 ok: gen-1 23:44:07 r5931 A done line == raw (120-char truncation ok)
+R8 ok: gen-2 00:19:22 r5931 B done line == raw (120-char truncation ok)
+R8 ok: summary line r5919 A == raw
+R8 ok: summary line r5919 B == raw
+R8 ok: summary r5919 pair-identical line verdict/nodes 1,30483305
+R8 ok: summary line r5931 A == raw
+R8 ok: summary line r5931 B == raw
+R8 ok: summary r5931 pair-identical line verdict/nodes 1,31921560
+R9 ok: r5919A.err benign (177 bytes)
+R9 ok: r5919B.err benign (177 bytes)
+R9 ok: r5931A.err benign (177 bytes)
+R9 ok: r5931B.err benign (176 bytes)
+R10 ok: kit verify-output.txt reports VERIFY_BAD=0, no FAIL lines
+R10 ok: kit verify-output carries re-derived fact 30483305
+R10 ok: kit verify-output carries re-derived fact 31921560
+R10 ok: kit verify-output carries re-derived fact 24981947
+R10 ok: kit verify-output carries re-derived fact 1152921504606847009:68719476738 legal 97
+R10 ok: kit verify-output carries re-derived fact 1152921504606851104:68719476738 legal 104
+R10 ok: kit verify-output carries re-derived fact benign (177 bytes)
+R10 ok: kit verify-output carries re-derived fact benign (176 bytes)
+R10 ok: kit verify-output V3 r5931 line displays pinned GATE value 266656768 (see R11 erratum)
+R11 ok: kit GATE pin r5919 == machine-derived 24981947
+R11 ERRATUM (cosmetic, non-verdict-affecting): kit verify script GATE pin for r5931 nodes is 266656768; machine-derived lane value is 26656768 (r5931.done + 4/4 pp replays). The script's comparison logic uses only the verdict field gv; gn appears solely in the ok/fail display string, so VERIFY_BAD=0 is unaffected. Echoed in verify-output.txt V3 r5931 line.
+R11 ok: erratum recorded: GATE r5931 display pin 266656768 vs true 26656768; logic unaffected
+R12 ok: prereg claim present and machine-agreed: r5919 gate (WIN(1) @24,981,947)
+R12 ok: prereg claim present and machine-agreed: r5931 gate (WIN(1) @26,656,768)
+R12 ok: prereg claim present and machine-agreed: r5919 third 15M (nodes=15,000,001 second=7,687,768 @15M)
+R12 ok: prereg claim present and machine-agreed: r5919 third 30M (nodes=30,000,001 second=15,222,405 @30M)
+R12 ok: prereg claim present and machine-agreed: r5931 third 15M (second=7,556,348 @15M)
+R12 ok: prereg claim present and machine-agreed: r5931 third 30M (second=15,069,742 @30M)
+R12 ok: prereg claim present and machine-agreed: r5919 key (1152921504606847009:68719476738, legal 97)
+R12 ok: prereg claim present and machine-agreed: r5931 key (1152921504606851104:68719476738, legal 104)
+R12 ok: prereg claim present and machine-agreed: r5919 third.done (0 30000001 30000000 indef)
+R12 ok: prereg r5919 gate value == lane raw (24,981,947)
+R12 ok: prereg r5931 gate value == lane raw (26,656,768; note kit verify script pin typo in R11)
+R13 ok: README claim present and machine-agreed: r5919 third
+R13 ok: README claim present and machine-agreed: r5931 third
+R13 ok: README claim present and machine-agreed: r5919 gate
+R13 ok: README claim present and machine-agreed: r5931 gate
+R13 ok: README claim present and machine-agreed: r5919 walls
+R13 ok: README claim present and machine-agreed: r5931 walls
+R13 ok: README claim present and machine-agreed: ttOverwrites
+R13 ok: README claim present and machine-agreed: worklist pin
+R13 ok: README claim present and machine-agreed: engine pin
+R13 ok: README wall r5919A 545.94 == raw
+R13 ok: README wall r5919B 481.85 == raw
+R13 ok: README wall r5931A 542.62 == raw
+R13 ok: README wall r5931B 573.91 == raw
+R13 ERRATUM (cosmetic): README cites 237th kit commit time 18:54:26Z; GitHub API author=committer date is 18:54:19Z (7s off). Does not affect the duplication timeline (still ~4.4h before prereg acc00d42 23:17:34Z).
+R13 ok: erratum recorded: README 237th commit time 18:54:26Z vs API 18:54:19Z
+R13 ok: README 239th commit time 19:46:34Z == API committer date
+REPARSE_OK=120 REPARSE_BAD=0
