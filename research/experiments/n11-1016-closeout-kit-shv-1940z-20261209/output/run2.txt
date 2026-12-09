@@ -1,0 +1,108 @@
+SRC sha256 ae4f15988d01d305ea3c22665cd93f8f26a35c4032fb80bcbf2c474ee6ad24b2 lines 512 bytes 34465
+SHV-1016-CLOSEOUT second-host verification of n11-1016-closeout-kit-1850z-20261209
+all inputs fetched at pinned commit 4f941636; no mount access; repo-data only
+
+OK S0.sha256-abc sha256("abc") vector
+OK S0.sha256-empty sha256("") vector
+OK S0.sha1-abc sha1("abc") vector
+OK S0.gitblob-empty git blob of empty file vector
+OK H1.kit-manifest 15 kit files vs MANIFEST-sha256
+FINDING F1 3 published files differ from MANIFEST-sha256 by exactly one trailing LF: output/assemble-run1.txt and output/assemble-run2.txt (manifest hash = content+LF), and output/raw-k18cal.txt (published WITHOUT any final LF; manifest hash = content+LF). The 12 other files match as-is. The manifest was evidently computed on mount-side files carrying one more trailing LF than the published blobs; the loss mechanism (push-side content handling) is not identifiable from published data.
+OK H2.predictions-pin dup-partner-predictions-1016.txt (1435Z kit) sha256
+OK H3.addendum-pin addendum md sha256
+OK H4.r2182-pin r2182 re-measure pin sha256 vs 1810Z manifest
+OK H5.expectations-pin queue-drain-expectations.csv sha256 vs 1810Z manifest
+OK H6.preverify-script preverify_1016.py sha256 vs 1630Z manifest
+OK H7.v2-script verify_closeout_1016_v2.sh sha256 vs 1630Z manifest
+OK H8.preverify-blob git blob sha1 of published preverify_1016.py (pinned in the 1850Z kit README provenance table)
+OK H9.v2-blob git blob sha1 of published verify_closeout_1016_v2.sh (pinned in the 1850Z kit README provenance table)
+OK H10.preverify-run1eq2 preverify run1 vs run2 byte-identity
+OK H11.v2-run1eq2 v2 run1 vs run2 byte-identity
+OK H12.assemble-run1eq2 assemble run1 vs run2 byte-identity
+OK G1.gate-lines gate transcript line count (54x16 + r2182x32)
+OK G2.gate-rows gate transcript distinct rows
+OK G3.r2182 15M 4/4 runlimit INDET + 30M 4/4 node-exact LOSS(2) @26,230,967 (escalation structure)
+OK G4.gate-verdicts gate verdict distribution at done cap
+OK G5.gate-rows-covered rows with re-derived decisive gate
+OK D1.third-lines third transcript line count (54xA+B + r2182xA@15M,A@30M)
+OK D3.r2182 third INDET at both caps, A-side runlimit:cap (0/15000001@15M, 0/30000001@30M)
+OK D2.pair-identical A/B pair node-identity (wall-excluded) rows
+OK D4.third-verdicts third verdict distribution (54 resolved LOSS + r2182 INDET)
+OK D5.two-impl two-impl agreement (54/54 agree, r2182 two-impl-open)
+OK K0.k18cal-lines k18cal transcript line count (2 passes x 4 + third)
+OK K1.k18cal-gate-passes k18cal gate replay passes
+OK K1.k18cal-gate both passes node-exact vs pinned gate[88,0,15000000,2,2794769]
+OK K2.k18cal-third k18cal third fields 4-11 vs 5746-inherited exact pin
+OK P1.r2173 r2173 pinned primary (predictions pin)
+OK P2.r2175-gate r2175 pinned primary gate
+OK P2.r2175-third-verdict r2175 third verdict LOSS(2) as pinned
+OK P2.r2175-node-range third/gate family ratio 1.1385 < 1.18 pinned range (node-range clause MISSED, verdict-level pin held; recorded not FAILed per reclaim claim b22b3613)
+OK P3.csv-rows results CSV lines (header + 55)
+OK P3.intra-dup-keys intra-class key uniqueness (55 unique keys)
+OK P4.csv-vs-transcripts results CSV cross-check vs gate+third transcripts (all fields)
+OK P5.forward-dup-rows 12 forward-dup first-side rows all measured (obligations created; partners unmeasured)
+OK P6.r2198-triple-key r2198 key (triple key with r32524 class 1088 / r44971 class 1054, addendum 13th pair)
+OK L1.done LANE1016_DONE line count
+OK L1.done-timestamp done line exact
+OK L2.generations LANE1016_START generation count
+OK L2.gen6-relaunch gen-6 relaunch LANE1016_START at 2026-12-09 18:23:38 (log time; kit README says 18:23:41Z)
+OK L3.start-lines per-row START lines with key/legal matching the results CSV
+OK L3.start-total total row-START lines (restarts included)
+OK L4.gate-log-lines gate log lines node-exact vs transcripts (54 non-escalated rows)
+OK L4.third-log-lines third log lines pair-identical vs transcripts (54 rows)
+OK L5.r2182-log r2182 escalation + third INDET log lines
+OK L6.k18cal-log k18cal OK log line with pinned gate values
+OK S1.snapshot-count snapshot file count
+OK S1.snapshot-done snapshot .done count
+OK S1.snapshot-third-done snapshot .third.done count
+OK S1.snapshot-predictions predictions + addendum txt in lane output dir
+OK S2.hm-entries hashes-manifest entry count
+OK S2.hm-unique hashes-manifest unique names
+FINDING F2 the C6 commit message (4f941636) claims "per-file sha256 manifest (677 entries)" but hashes-manifest.txt contains 451 entries (446 unique names). 233 snapshot files are unhashed: 226 zero-byte .err files, 6 .out files (k18cal.pp1/pp2.out and the four r2182 15M-escalation .out files), and dup-partner-predictions-1016-addendum-1605z.txt. 2 manifest entries (probe-worklist.csv, queue.txt) are input-dir files outside the output-dir snapshot. The manifest is a partial hash listing, not a 677-entry per-file manifest.
+FINDING F3 k18cal.third.txt appears TWICE in hashes-manifest.txt with CONFLICTING hashes (c5a23853a89e9c31fe84c905426c68628811b443e27bee5fd215d17b98924f5b then 265311512015ed6c86f8b898cb93e64a4b505bf41e50557256d1302b8a9a6f95, adjacent entries): the file was rewritten between two hashing passes and the manifest does not identify the final state. 4 other duplicate names (lane1016.log, r2173.done, r2175.done, r2173.third.done) carry identical hashes (benign double-hashing).
+OK S3.unhashed-composition unhashed snapshot files by category (other=dup-partner-predictions-1016-addendum-1605z.txt)
+OK S4.lanelog-hash lane1016.log sha in hashes-manifest vs kit MANIFEST
+OK C1.new-rows stage-1 new raw rows (55 - 16 previously measured)
+OK C1.new-keys stage-1 new measured keys
+OK C1.raw-gate raw gate after = baseline 2202 + 39
+OK C1.raw-third raw third after = baseline 2069 + 39
+OK C1.measured-rows measured rows after = baseline 2876 + 39
+OK C1.measured-keys measured keys after = baseline 2681 + 39
+OK C1.row-secured row-secured 51 -> 52
+OK C1.key-secured key-secured 51 -> 52
+OK C1.closed-groups closed dup groups 49 unchanged (13 forward pairs first-side only)
+OK C1.ledger-only ledger-only 674 unchanged
+OK C2.new-row-range new rows are exactly r2182..r2220 (39)
+OK C3.readme-rawgate kit README claim present: rawgate
+OK C3.readme-rawthird kit README claim present: rawthird
+OK C3.readme-measuredkeys kit README claim present: measuredkeys
+OK C3.readme-rowsecured kit README claim present: rowsecured
+OK C3.readme-keysecured kit README claim present: keysecured
+OK C3.readme-closedgroups kit README claim present: closedgroups
+OK C3.readme-26min kit README claim present: 26min
+OK C3.readme-gate-battery kit README claim present: gate-battery
+OK C3.readme-third-battery kit README claim present: third-battery
+OK C4.keys-arithmetic-scope measured-keys +39 is consistent with intra-class dup 0 (P3) and the 13 forward partners being unmeasured (cross-class keys); collision vs the ledger-measured set is not re-checkable from published data alone and is covered by the fresh census gather (mount session, in flight)
+OK V1.preverify-ok-count preverify log ok-line count
+OK V1.preverify-summary preverify summary line
+OK V1.preverify-677 preverify snapshot claims
+OK V2.v2-pass-count v2 log PASS count
+OK V2.v2-fail-count v2 log FAIL count
+OK V2.v2-summary v2 summary line
+OK V2.v2-s4 v2 S4 completeness lines
+OK V2.v2-state v2 STATE line (completeness enforced)
+OK V3.assemble-claims assemble log claims match SHV re-derivations (G4/D2/D5)
+OK R1.r2182-gate-pin 1810Z pin gate marker text
+OK R2.r2182-reproduced r2182 re-measurement reproduces the pinned gate done-marker components and the pinned INDET third form components
+NOTE N1 kit README and session-log state "gen-6 relaunch 18:23:41Z" but lane1016.log shows the gen-6 LANE1016_START at 18:23:38 (18:23:41 is the last SKIP-walk second). Documentation imprecision only; the deadline (1796845218 = 19:40:18Z) matches.
+
+SUMMARY: SHV_OK=89 SHV_BAD=0 FINDINGS=3 (F1, F2, F3)
+scope: published-artifact verification only. The lane binary, third impl, worklist and per-row
+mount raws are NOT republished, so the on-mount binary pins (host_bin 36542394, third_impl
+08ea958f, worklist 202992f5, k18 input 40a6aa78) are NOT re-verified here (v2 P1-P4 PASS lines
+are cross-read only). The 13 forward-dup node-exact reproduction obligations remain open (partners
+unmeasured). Census stage-1 values (2,241/2,108/674/2,915/2,720/52/52/49) are arithmetic
+expectations, to be machine-checked by the fresh census gather (mount session, in flight).
+epistemic state: 11x11 empty board UNKNOWN; class 1016 UNKNOWN (all rows adoption-pending scratch;
+verdicts NOT consumed; WIN/LOSS adjudication is chain-owner only; nodes are df-pn bookkeeping).
+check.py/build.py not run (no repo checkout; standing convention disclosure).
