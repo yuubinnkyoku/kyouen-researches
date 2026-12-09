@@ -14,11 +14,17 @@ relations:
 - type: depends_on
   target: K0272
   note: ''
+- type: related
+  target: K2024
+  note: 残件（G_10以下のテスト・小成分の調査）を完了した計算項目
 artifacts:
 - path: research/log/discovery-cycles/DISCOVERY_CORNER_GATE_AND_COMPONENTS.md
   role: source
   note: 命題・対象範囲・根拠を記した出典
   commit: 9a574ca80380e35ef46fbbc99324218a38c7551e
+- path: research/experiments/g-reconfiguration-census-20261209/README.md
+  role: source
+  note: 2026-12-09 G_9/G_10全成分センサス・G_11独立再検証（K2024）
 ---
 
 # 11石を許したG11で最大由来八成分が全て接続するか未確定
@@ -36,3 +42,12 @@ Scope clarification: result limited to maximum-derived components; G_11 overall 
 Next steps: test G_10 and below; investigate small components. Status remains open (question kind does not allow proved/computed).
 
 統合監査（2026-10-20）: 上記2026-10-17の追記はローカル研究時点の報告であり、今回すべての探索・測定を再実行したものではない。再検証の範囲は `research/experiments/local-main-integration-20261020/README.md` に記す。既存の未解決性・量化の限界を維持する。
+
+
+## 2026-12-09 bounded advance
+
+New finite evidence (K2024, independent implementation): the 2026-10-17 G_11 numbers are now independently re-verified bit-exact (3,886,980 vertices / 2,136,309 components / 5,816 twelve-stone outside main / 16 maxima in one component). The flagged next steps are settled for n=7 and n=6: G_10 fully classified (27,365,848 vertices, 4,745,717 components = main 22,615,424 containing all size>=12 and all but 428 of the 3,707,028 size-11 + 4,745,296 isolated maximal-10 + 412 twelve-vertex stars + 8 twenty-three-vertex double stars around exactly the 428 stranded maximal-11), G_9 fully classified (82,539,172 vertices, 1,295,821 components = single 81,243,352 component containing ALL size>=10 subsets + 1,295,820 isolated maximal-9; bridge unions 4,745,716 = G_10 components - 1), and n=6 tested down to G_7 (main 3,713,368 containing all size>=8 + 3,952 isolated maximal-7; G_8..G_11 bit-exact vs batch-07).
+
+Scope clarification: n=7 G_8 remains uncomputed (memory bound); maximal subsets of size < 9 (n=7) / < 7 (n=6) are out of scope (s_7=7). Status remains open (question kind); the n=6,7 finite cases of "G_10 and below / small components" are settled, other boards and n=7 G_8 remain.
+
+Next steps: n=7 G_8 (external-memory union-find); geometric characterization of the 428 stranded maximal-11; n-dependence of the minimal k with "all size>=k+1 in one component" (K_6-4 for n=6, K_7-5 for n=7).

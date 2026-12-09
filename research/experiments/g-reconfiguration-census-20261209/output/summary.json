@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-09",
+ "boards": {
+  "n7": {
+   "safe_subset_counts": {
+    "9": 55173324,
+    "10": 23478868,
+    "11": 3707028,
+    "12": 177760,
+    "13": 2176,
+    "14": 16
+   },
+   "maximal_by_size_9_to_14": {
+    "9": 1295820,
+    "10": 4745296,
+    "11": 2131684,
+    "12": 152776,
+    "13": 1952,
+    "14": 16
+   },
+   "maxima": {
+    "count": 16,
+    "with_center": 8,
+    "without_center": 8
+   },
+   "G14": {
+    "vertices": 16,
+    "components": 16,
+    "largest": 1
+   },
+   "G13": {
+    "vertices": 2192,
+    "components": 1968,
+    "largest": 15,
+    "isolated": 1952,
+    "structure": "16 comps of 15 (1 maximum + its 14 13-subsets) + 1952 isolated maximal-13"
+   },
+   "G12": {
+    "vertices": 179952,
+    "components": 153576,
+    "largest": 903,
+    "isolated": 152776,
+    "maxima_components": 8,
+    "maxima_comp_composition": {
+     "12": 817,
+     "13": 84,
+     "14": 2,
+     "total": 903
+    },
+    "outside_max_comps_by_size": {
+     "13": 1504
+    },
+    "nonmax_comp_hist": {
+     "1": 152776,
+     "14": 568,
+     "27": 136,
+     "40": 8,
+     "50": 32,
+     "53": 16,
+     "109": 8,
+     "112": 8,
+     "163": 8,
+     "311": 8
+    }
+   },
+   "G11": {
+    "vertices": 3886980,
+    "components": 2136309,
+    "largest": 1680928,
+    "isolated": 2131684,
+    "maxima_in_main": "16/16",
+    "outside_main_by_size": {
+     "12": 5816,
+     "13": 0,
+     "14": 0
+    },
+    "reverification_of_K0282_20261017": {
+     "vertices_ge11": 3886980,
+     "components": 2136309,
+     "twelve_outside_main": 5816,
+     "maxima_in_one_component": true
+    }
+   },
+   "G10": {
+    "vertices": 27365848,
+    "components": 4745717,
+    "largest": 22615424,
+    "isolated": 4745296,
+    "maxima_in_main": "16/16",
+    "outside_main_by_size": {
+     "11": 428,
+     "12": 0,
+     "13": 0,
+     "14": 0
+    },
+    "structure": "main 22615424 + 4745296 isolated maximal-10 + 412 star comps of 12 (stranded maximal-11 + its 11 ten-subsets) + 8 double-star comps of 23 (two stranded maximal-11 sharing one 10-subset); all 428 stranded are maximal-11 (addCount=0)"
+   },
+   "G9": {
+    "vertices": 82539172,
+    "components": 1295821,
+    "largest": 81243352,
+    "isolated_maximal9": 1295820,
+    "structure": "single component of 81243352 containing ALL size>=10 vertices + 1295820 isolated maximal-9; bridge_unions = 4745716 = G10 components - 1",
+    "outside_main_by_size_ge10": {}
+   }
+  },
+  "n6": {
+   "safe_subset_counts": {
+    "7": 1783296,
+    "8": 1459292,
+    "9": 438952,
+    "10": 35316,
+    "11": 464
+   },
+   "maximal_by_size_7_to_11": {
+    "7": 3952,
+    "8": 115496,
+    "9": 199184,
+    "10": 30492,
+    "11": 464
+   },
+   "G11": {
+    "vertices": 464,
+    "components": 464,
+    "isolated": 464
+   },
+   "G10": {
+    "vertices": 35780,
+    "components": 32121,
+    "largest": 117,
+    "maxima_in": "248 comps / 464 maxima"
+   },
+   "G9": {
+    "vertices": 474732,
+    "components": 267435,
+    "largest": 272364,
+    "maxima_in_main": "464/464"
+   },
+   "G8": {
+    "vertices": 1934024,
+    "components": 115497,
+    "largest": 1818528,
+    "isolated": 115496,
+    "structure": "main + 115496 isolated maximal-8",
+    "maxima_in_main": "464/464",
+    "reverification_of_batch07": {
+     "vertices": 1934024,
+     "largest": 1818528
+    }
+   },
+   "G7": {
+    "vertices": 3717320,
+    "components": 3953,
+    "largest": 3713368,
+    "isolated": 3952,
+    "structure": "main 3713368 (ALL size>=8 vertices) + 3952 isolated maximal-7"
+   }
+  }
+ },
+ "validation": {
+  "bad_table": "all C(49,4)=211876 (n=7) resp. C(36,4)=58905 (n=6) 4-subsets match independent Leibniz 4x4 determinant (0 mismatches)",
+  "n6_batch07_bitexact": [
+   "G8 V=1934024",
+   "G8 largest=1818528",
+   "G9 V=474732",
+   "G9 largest=272364",
+   "G10 248 maxima comps largest=117",
+   "G11 464 isolated",
+   "size-11 = 464"
+  ],
+  "n7_K0282_20261017_bitexact": [
+   "V(>=11)=3886980",
+   "components=2136309",
+   "12-stone outside main=5816",
+   "16 maxima in one component"
+  ],
+  "n7_discoverydoc_G12_bitexact": [
+   "8 components x 903",
+   "composition 817/84/2"
+  ],
+  "internal_consistency": [
+   "G_k isolated count == maximal-k count for all k",
+   "G10 accounting: 22615424 + 4745296 + 412*12 + 8*23 = 27365848",
+   "G9 accounting: 81243352 + 1295820 = 82539172",
+   "G9 bridge unions 4745716 = G10 components - 1",
+   "c(10..14) identical across two independent enumeration runs (minSize=10 and minSize=9)",
+   "G13 hist {15:16, 1:1952}: 16*15 + 1952 = 2192"
+  ]
+ },
+ "method": {
+  "safety": "4x4 determinant (s2,x,y,1) = 0 <=> 4 points collinear or concyclic; BAD[pair][c] bitmask table",
+  "enumeration": "canonical-order DFS with incremental banned-mask B(S+c) = B(S) | OR_{pairs in S} BAD[pair][c], reach-pruning size+avail<minSize, checkpointed per (p0,p1) task",
+  "connectivity": "edges recorded at each vertex S (size>=minSize+1) as (idS, x) for x in S; union-find with radix-sorted mask binary search",
+  "G9": "bridge decomposition: G9 = G10 components + unions over 9-subsets of the roots of their safe extensions; maximal-9 counted as isolated"
+ }
+}
