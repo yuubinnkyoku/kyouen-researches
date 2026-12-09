@@ -2,16 +2,22 @@
 
 The oracles are deliberately independent of the code under test:
 
-  * a definition-level V-path enumerator that computes the same numbers by
-    recursion without memoisation, so it exercises the topological ordering and
-    the DP but not the sign rule;
+  * a definition-level V-path enumerator that recomputes the same numbers by
+    recursion without memoisation, which is compared against the DP directly
+    (``TestWalkerAgreesWithDP``) -- so the topological ordering and the
+    memoisation are both under test;
   * dense Gaussian elimination written from scratch to check the sparse
     modular and rational rank routines;
   * a 13-face witness where the textbook "product of the downward incidences"
     reading gives d^2 = 2 and the Schur-complement sign gives d^2 = 0, which
     pins the one sign convention this round had to get right;
   * arithmetic: the Euler characteristic and the Morse inequalities must hold
-    for counts that came from a genuine matching.
+    for counts that came from a genuine matching;
+  * a positive control for the torsion machinery: a 6-vertex triangulation of
+    RP^2 carries an acyclic matching whose compressed differential is
+    ``Z --0--> Z --2--> Z``, so it reports beta_Z = (1,0,0) but beta(F_2) =
+    (1,1,1).  Without a case where torsion actually exists, "no torsion" on the
+    eight cap complexes would be an untested claim.
 
 Nothing here rebuilds a board larger than GQ(2,4): the big boards are gated in
 run.py, where their critical vectors are compared to round 65's.
@@ -120,6 +126,20 @@ def squared(boundary, crit):
                 worst = max(worst, abs(v))
     return worst
 
+
+# The 6-vertex triangulation of RP^2, and an acyclic matching on it whose
+# critical cells are one per dimension.  Both are fixtures, not search output:
+# the matching was found once and is pinned here.
+RP2_TRIS = [(1, 2, 3), (1, 2, 4), (1, 3, 5), (1, 4, 6), (1, 5, 6),
+            (2, 3, 6), (2, 4, 5), (2, 5, 6), (3, 4, 5), (3, 4, 6)]
+RP2_VERTS = [1 << (v - 1) for v in range(1, 7)]
+RP2_EDGES = sorted({sum(1 << (v - 1) for v in ab)
+                    for t in RP2_TRIS for ab in itertools.combinations(t, 2)})
+RP2_TRIANGLES = sorted(sum(1 << (v - 1) for v in t) for t in RP2_TRIS)
+RP2_LEVELS = [RP2_VERTS, RP2_EDGES, RP2_TRIANGLES]
+RP2_PAIRS = [(2, 3), (4, 5), (6, 7), (8, 9), (10, 11), (12, 28), (16, 17),
+             (18, 50), (20, 21), (24, 26), (32, 33), (36, 38), (40, 41),
+             (48, 49)]
 
 DISK_LEVELS = [[1, 2, 4, 8], [3, 5, 6, 9, 10, 12], [7, 11, 14]]
 DISK_PAIRS = [(1, 5), (2, 6), (3, 11), (8, 12), (10, 14)]
@@ -259,12 +279,99 @@ class TestSignWitness(unittest.TestCase):
         self.assertNotEqual({d: a[d] for d in (1, 2)}, {d: b[d] for d in (1, 2)})
 
 
+class TestWalkerAgreesWithDP(unittest.TestCase):
+    """The memoised sweep and the plain recursive walker must agree.
+
+    Before this test the walker existed but was only ever run with the *naive*
+    multiplier, so nothing checked the DP against it.
+    """
+
+    def compare(self, levels, low, degrees):
+        for p in degrees:
+            self.assertEqual(X.path_weights(levels, low, p),
+                             naive_path_sums(levels, low, p, lambda s, e: -s * e),
+                             p)
+
+    def test_disk(self):
+        self.compare(DISK_LEVELS, dict(DISK_PAIRS), (1, 2))
+
+    def test_rp2(self):
+        self.compare(RP2_LEVELS, dict(RP2_PAIRS), (1, 2))
+
+    def test_doily(self):
+        levels, m_levels = X.M65.board_complexes("doily")
+        for lv, key in ((levels, ("doily", "delta")), (m_levels, ("doily", "M"))):
+            report, low = X.M65.certificate(lv, X.EXPECTED_BETTI_F2[key])
+            self.compare(lv, low, range(1, len(lv)))
+
+    def test_gq24_maximum_cap(self):
+        _, m_levels = X.M65.board_complexes("GQ(2,4)")
+        key = ("GQ(2,4)", "M")
+        budget = X.M65.budget_for(sum(len(level) for level in m_levels))
+        report, low = X.M65.certificate(m_levels, X.EXPECTED_BETTI_F2[key],
+                                        augment_budget=budget["augment"])
+        self.compare(m_levels, low, (1, 2, 3))
+
+
+class TestTorsionPositiveControl(unittest.TestCase):
+    """RP^2: a case where the torsion machinery has something to find."""
+
+    def ranks(self, levels, low, p):
+        boundary, crit = X.boundary_matrices(levels, low)
+        idx = [{b: i for i, b in enumerate(crit[d])} for d in range(len(crit))]
+        if p is None:
+            return [0] + [X.rank_over_q([{idx[d - 1][b]: v
+                                         for b, v in boundary[d][x].items()}
+                                        for x in crit[d]])
+                          for d in range(1, len(crit))], crit
+
+        def r(columns):
+            return X.rank_mod_p(columns, p)
+        return [0] + [r([{idx[d - 1][b]: v for b, v in boundary[d][x].items()}
+                         for x in crit[d]])
+                      for d in range(1, len(crit))], crit
+
+    def test_compressed_differential_is_multiplication_by_two(self):
+        boundary, crit = X.boundary_matrices(RP2_LEVELS, dict(RP2_PAIRS))
+        self.assertEqual([len(c) for c in crit], [1, 1, 1])
+        self.assertEqual(X.check_d_squared_zero(boundary, crit), 0)
+        entry = boundary[2][crit[2][0]]
+        self.assertEqual(list(entry.values()), [-2])
+
+    def test_torsion_is_detected(self):
+        rq, crit = self.ranks(RP2_LEVELS, dict(RP2_PAIRS), None)
+        r2, _ = self.ranks(RP2_LEVELS, dict(RP2_PAIRS), 2)
+        r3, _ = self.ranks(RP2_LEVELS, dict(RP2_PAIRS), 3)
+        counts = [len(c) for c in crit]
+        self.assertEqual(X.betti_from_ranks(counts, rq), [1, 0, 0])
+        self.assertEqual(X.betti_from_ranks(counts, r2), [1, 1, 1])
+        self.assertEqual(X.betti_from_ranks(counts, r3), [1, 0, 0])
+        diff = [a - b for a, b in zip(X.betti_from_ranks(counts, r2),
+                                      X.betti_from_ranks(counts, rq))]
+        self.assertEqual(X.torsion_ranks(diff), [0, 1, 0])
+
+    def test_the_control_would_fail_a_no_torsion_claim(self):
+        # A cap complex reports beta(F_2) == beta_Z; this one does not, so the
+        # equality is a real test rather than a property of the method.
+        rq, crit = self.ranks(RP2_LEVELS, dict(RP2_PAIRS), None)
+        r2, _ = self.ranks(RP2_LEVELS, dict(RP2_PAIRS), 2)
+        counts = [len(c) for c in crit]
+        self.assertNotEqual(X.betti_from_ranks(counts, rq),
+                            X.betti_from_ranks(counts, r2))
+
+
 class TestClosedVPath(unittest.TestCase):
     def test_cycle_is_rejected(self):
         low = dict(CYCLE_PAIRS)
         self.assertFalse(X.M65.acyclic(low))
         with self.assertRaises(AssertionError):
             X.path_weights(CYCLE_LEVELS, low, 1)
+
+    def test_boundary_matrices_rejects_a_cycle_globally(self):
+        # `path_weights` only visits dimensions with critical cells on both
+        # sides, so the compression entry point has to check acyclicity itself.
+        with self.assertRaises(AssertionError):
+            X.boundary_matrices(CYCLE_LEVELS, dict(CYCLE_PAIRS))
 
     def test_clean_fixture_is_accepted(self):
         low = dict(DISK_PAIRS)
@@ -372,8 +479,13 @@ class TestArtifact(unittest.TestCase):
                 row = a["boards"][name][tag]
                 self.assertEqual(row["critical"], X.EXPECTED_CRITICAL[(name, tag)])
                 self.assertEqual(row["d_squared"], 0)
-                self.assertEqual(row["off_critical"], 0)
-                self.assertTrue(row["integral_exact"])
+                self.assertEqual(row["support_on_critical"], "by construction")
+                self.assertEqual(row["rank_method"],
+                                 "exact rational elimination (fractions), all degrees")
+                self.assertEqual(len(row["nnz"]), len(row["critical"]))
+                for p, t in row["torsion_ranks"].items():
+                    self.assertEqual(t, [0] * len(t), (name, tag, p))
+                self.assertEqual(row["torsion_free_at"], [2, 3, 5, 7, 11])
                 # Euler characteristic of the faces equals that of the Betti
                 # numbers: a matching cannot change it.
                 self.assertEqual(sum((-1) ** i * c for i, c in enumerate(row["critical"])),

@@ -31,12 +31,14 @@ the *compressed* complex is cheap, so the ambiguity is resolvable on every
 board where the compressed matrix fits -- and it does on all eight complexes
 in at least the F_2 and F_3 readings.
 
-Honest limits, stated once here and repeated in the artifact: agreement of
-rank over several primes does not *exclude* torsion at a prime outside the
-tested set.  Where exact rational elimination is affordable (every complex
-except H(3,4)) the ranks below are exact rational ranks and the statement is
-unconditional.  For H(3,4) the integral ranks are the common value over the
-tested primes and no torsion is detected at those primes.
+The integral ranks are computed by exact fraction elimination, on every row,
+including both H(3,4) rows: the largest block is 5,310 x 2,334 and takes 46 s.
+So the integral Betti numbers do not rely on any prime.  The modular ranks are
+a separate cross-check, and their agreement with the integral ones is what
+rules out p-torsion at the primes tested.
+
+Honest limit, stated once here and repeated in the artifact: agreement at
+p in {2,3,5,7,11} does not *exclude* torsion at a prime outside that set.
 """
 
 import importlib.util
@@ -86,10 +88,6 @@ EXPECTED_BETTI_F2 = {
     ("H(3,4)", "M"): [1, 0, 0, 1796, 0, 0, 0, 0, 0],
 }
 
-SMALL_PRIMES = (2, 3, 5, 7, 11)
-BIG_PRIMES = (1000003, 1000033)
-
-
 # ---------------------------------------------------------------- face algebra
 
 def facets(mask):
@@ -135,8 +133,8 @@ def path_weights(levels, low, p):
     """Signed V-path totals from every p-cell to every critical (p-1)-cell.
 
     Returns ``{x: {b: coefficient}}`` for all p-cells ``x``.  Zero
-    coefficients are pruned, so an empty dict means "no V-path from x to a
-    critical face".
+    coefficients are pruned, so an empty dict means the signed V-path weights
+    cancel, not that there were no V-paths.
 
     The recurrence is
 
@@ -153,18 +151,24 @@ def path_weights(levels, low, p):
     The sign is not a convention to be guessed.  Cancelling a pair (f, tau)
     is a Schur complement: every other coface y of f has its column replaced
     by  col(y) - ([f:y]/[f:tau]) col(tau),  so the step multiplier is
-    -[f:y][f:tau].  Taking only the naive product of the downward incidences
-    -- which is the textbook phrasing of "the product of the incidences along
-    a V-path" -- gives a matrix that is still supported on critical cells and
-    still has the right ranks, but does *not* square to zero.  That is exactly
-    what happened in this round: the doily could not catch it (its Morse
-    complex has no nonzero differential to square), and GQ(2,4) did.
+    -[f:y][f:tau].  A plausible misreading -- "the product of the incidences
+    along a V-path" taken to mean the downward incidences only -- gives a
+    matrix with the right shape and, on most boards, the right ranks, but it
+    does *not* square to zero.  That is what happened in this round: the doily
+    `Delta` could not catch it (its Morse complex has no nonzero differential
+    to square), and GQ(2,4) did.
 
     The dependency w(x) -> w(low[f]) stays inside dimension p, and it is
     acyclic exactly when the matching is: a closed V-path is precisely a
     directed cycle of that digraph, up to relabelling by ``low``.  A cycle
     raises here, because such a matching is not a discrete Morse function and
     compresses nothing.
+
+    Note what this recurrence cannot produce: every key it writes is either a
+    critical face or comes from another cell's already-computed weights, so the
+    result is supported on critical faces *by construction*.  That is an
+    invariant of the code, not a check on the mathematics, and the artifact
+    records it under that name.
     """
     assert 0 < p < len(levels), p
     lowinv = {b: a for a, b in low.items()}
@@ -232,7 +236,16 @@ def _topological_order(succ, live):
 
 
 def boundary_matrices(levels, low):
-    """The Morse differential: ``out[p][x][b]`` for critical x of dim p, b of dim p-1."""
+    """The Morse differential: ``out[p][x][b]`` for critical x of dim p, b of dim p-1.
+
+    Acyclicity is checked globally, once, before any dimension is touched.
+    Checking it only inside ``path_weights`` is not enough: a dimension with
+    an empty critical set is skipped there, so a matching that is cyclic but
+    has no critical cells in the affected dimension would compress silently to
+    zero.
+    """
+    if M65.find_cycle(low) is not None:
+        raise AssertionError("closed V-path: the matching is not a Morse function")
     crit = critical_faces(levels, low)
     out = [dict() for _ in levels]
     for p in range(1, len(levels)):
@@ -252,6 +265,11 @@ def check_d_squared_zero(boundary, crit):
     A necessary condition for the Morse complex to be a chain complex.  A
     failure means the sign convention is wrong, so this is a real gate and not
     a formality.
+
+    It detects *spurious* entries only.  A complex whose compressed
+    differential is identically zero passes whatever the sign convention, so
+    pair this with the ranks; ``nnz`` is recorded next to the result in the
+    artifact for exactly that reason.
     """
     worst = 0
     for p in range(1, len(boundary)):
@@ -269,15 +287,6 @@ def check_d_squared_zero(boundary, crit):
 
 
 # ---------------------------------------------------------------- linear algebra
-
-def columns_of(boundary_p, targets):
-    """Turn ``{x: {b: c}}`` into a column list over the ordered targets."""
-    idx = {b: i for i, b in enumerate(targets)}
-    cols = []
-    for x in sorted(boundary_p):
-        cols.append({idx[b]: c for b, c in boundary_p[x].items() if c})
-    return cols
-
 
 def rank_mod_two(columns):
     """Rank over F_2 of integer columns packed into Python ints."""

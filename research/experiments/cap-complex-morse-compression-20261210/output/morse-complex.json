@@ -74,9 +74,16 @@
      72
     ],
     "faces": 2547,
-    "integral_exact": true,
-    "off_critical": 0,
+    "nnz": [
+     0,
+     0,
+     3,
+     198,
+     0,
+     0
+    ],
     "pairs": 1171,
+    "rank_method": "exact rational elimination (fractions), all degrees",
     "ranks_mod": {
      "11": [
       0,
@@ -127,13 +134,56 @@
      0,
      0
     ],
+    "support_on_critical": "by construction",
     "torsion_free_at": [
      2,
      3,
      5,
      7,
      11
-    ]
+    ],
+    "torsion_ranks": {
+     "11": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "2": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "3": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "5": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
    },
    "delta": {
     "betti_mod": {
@@ -207,9 +257,16 @@
      72
     ],
     "faces": 2763,
-    "integral_exact": true,
-    "off_critical": 0,
+    "nnz": [
+     0,
+     0,
+     6,
+     32,
+     91,
+     0
+    ],
     "pairs": 1354,
+    "rank_method": "exact rational elimination (fractions), all degrees",
     "ranks_mod": {
      "11": [
       0,
@@ -260,13 +317,56 @@
      2,
      0
     ],
+    "support_on_critical": "by construction",
     "torsion_free_at": [
      2,
      3,
      5,
      7,
      11
-    ]
+    ],
+    "torsion_ranks": {
+     "11": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "2": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "3": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "5": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
    }
   },
   "H(3,4)": {
@@ -366,9 +466,19 @@
      200
     ],
     "faces": 71885,
-    "integral_exact": true,
-    "off_critical": 0,
+    "nnz": [
+     0,
+     0,
+     743,
+     8763,
+     7188,
+     3106,
+     582,
+     0,
+     0
+    ],
     "pairs": 32946,
+    "rank_method": "exact rational elimination (fractions), all degrees",
     "ranks_mod": {
      "11": [
       0,
@@ -437,13 +547,71 @@
      0,
      0
     ],
+    "support_on_critical": "by construction",
     "torsion_free_at": [
      2,
      3,
      5,
      7,
      11
-    ]
+    ],
+    "torsion_ranks": {
+     "11": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "2": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "3": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "5": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
    },
    "delta": {
     "betti_mod": {
@@ -541,9 +709,19 @@
      200
     ],
     "faces": 102125,
-    "integral_exact": true,
-    "off_critical": 0,
+    "nnz": [
+     0,
+     0,
+     724,
+     6719,
+     22510,
+     22800,
+     7706,
+     0,
+     0
+    ],
     "pairs": 44371,
+    "rank_method": "exact rational elimination (fractions), all degrees",
     "ranks_mod": {
      "11": [
       0,
@@ -612,13 +790,71 @@
      0,
      0
     ],
+    "support_on_critical": "by construction",
     "torsion_free_at": [
      2,
      3,
      5,
      7,
      11
-    ]
+    ],
+    "torsion_ranks": {
+     "11": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "2": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "3": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "5": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
    }
   },
   "W(3,3)": {
@@ -702,9 +938,17 @@
      2880
     ],
     "faces": 39964,
-    "integral_exact": true,
-    "off_critical": 0,
+    "nnz": [
+     0,
+     0,
+     0,
+     409,
+     1552,
+     2178,
+     716
+    ],
     "pairs": 19416,
+    "rank_method": "exact rational elimination (fractions), all degrees",
     "ranks_mod": {
      "11": [
       0,
@@ -761,13 +1005,61 @@
      237,
      122
     ],
+    "support_on_critical": "by construction",
     "torsion_free_at": [
      2,
      3,
      5,
      7,
      11
-    ]
+    ],
+    "torsion_ranks": {
+     "11": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "2": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "3": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "5": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
    },
    "delta": {
     "betti_mod": {
@@ -849,9 +1141,17 @@
      2880
     ],
     "faces": 40054,
-    "integral_exact": true,
-    "off_critical": 0,
+    "nnz": [
+     0,
+     0,
+     0,
+     456,
+     1621,
+     2036,
+     698
+    ],
     "pairs": 19419,
+    "rank_method": "exact rational elimination (fractions), all degrees",
     "ranks_mod": {
      "11": [
       0,
@@ -908,13 +1208,61 @@
      239,
      115
     ],
+    "support_on_critical": "by construction",
     "torsion_free_at": [
      2,
      3,
      5,
      7,
      11
-    ]
+    ],
+    "torsion_ranks": {
+     "11": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "2": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "3": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "5": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
    }
   },
   "doily": {
@@ -982,9 +1330,15 @@
      6
     ],
     "faces": 171,
-    "integral_exact": true,
-    "off_critical": 0,
+    "nnz": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
     "pairs": 80,
+    "rank_method": "exact rational elimination (fractions), all degrees",
     "ranks_mod": {
      "11": [
       0,
@@ -1029,13 +1383,51 @@
      0,
      0
     ],
+    "support_on_critical": "by construction",
     "torsion_free_at": [
      2,
      3,
      5,
      7,
      11
-    ]
+    ],
+    "torsion_ranks": {
+     "11": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "2": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "3": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "5": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "7": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
    },
    "delta": {
     "betti_mod": {
@@ -1101,9 +1493,15 @@
      6
     ],
     "faces": 191,
-    "integral_exact": true,
-    "off_critical": 0,
+    "nnz": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
     "pairs": 90,
+    "rank_method": "exact rational elimination (fractions), all degrees",
     "ranks_mod": {
      "11": [
       0,
@@ -1148,13 +1546,51 @@
      0,
      0
     ],
+    "support_on_critical": "by construction",
     "torsion_free_at": [
      2,
      3,
      5,
      7,
      11
-    ]
+    ],
+    "torsion_ranks": {
+     "11": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "2": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "3": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "5": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "7": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
    }
   }
  },

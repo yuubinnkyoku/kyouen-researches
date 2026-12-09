@@ -26,16 +26,31 @@ sys.path.insert(0, HERE)
 
 import compression as X  # noqa: E402
 
+EXP65 = os.path.join(os.path.dirname(HERE), "cap-complex-morse-20261210")
+
 PRIMES = (2, 3, 5, 7, 11)
 
 
-def analyse(lv, betti_f2, expected_critical, primes=PRIMES):
+def fail(message, *args):
+    """Every gate raises.  `assert` disappears under `python -O`, and a gate
+    that can be switched off by a command-line flag is not a gate."""
+    raise RuntimeError("%s: %r" % (message, args))
+
+
+def analyse(lv, betti_f2, expected_critical, certificate=None, primes=PRIMES):
     """Compress one complex and read every invariant off the small model."""
     # Round 65's own gate needs a Betti vector; passing the F_2 one is what it
-    # was given in round 65, so the matching is reproduced exactly.
+    # was given in round 65, so the matching is reproduced.
     budget = X.M65.budget_for(sum(len(level) for level in lv))
     report, low = X.M65.certificate(lv, betti_f2, augment_budget=budget["augment"])
-    assert report["critical"] == expected_critical, (report["critical"], expected_critical)
+    if report["critical"] != expected_critical:
+        fail("critical vector differs from round 65", report["critical"], expected_critical)
+    # The counts are shared by many matchings, so where round 65 stored the
+    # pairs themselves, compare the pairs.
+    if certificate is not None:
+        again = ["%x:%x" % (a, b) for a, b in sorted(low.items())]
+        if again != certificate:
+            fail("matching differs from round 65's stored certificate")
 
     t0 = time.time()
     boundary, crit = X.boundary_matrices(lv, low)
@@ -43,15 +58,21 @@ def analyse(lv, betti_f2, expected_critical, primes=PRIMES):
     print("  boundary sweep %.1fs" % seconds, flush=True)
 
     counts = [len(c) for c in crit]
-    assert counts == expected_critical
+    if counts != expected_critical:
+        fail("critical vector", counts, expected_critical)
 
     d2 = X.check_d_squared_zero(boundary, crit)
-    assert d2 == 0, ("compressed differential does not square to zero", d2)
+    if d2 != 0:
+        fail("compressed differential does not square to zero", d2)
 
+    # Support on critical cells holds by construction of the recurrence, so it
+    # is recorded as an invariant, not as evidence about the sign.
     crit_sets = [set(c) for c in crit]
     off = sum(sum(abs(v) for b, v in boundary[p][x].items() if b not in crit_sets[p - 1])
               for p in range(1, len(crit)) for x in crit[p])
-    assert off == 0, ("compressed differential leaves the critical cells", off)
+    if off != 0:
+        fail("support invariant broken", off)
+    nnz = [sum(len(row) for row in boundary[p].values()) for p in range(len(crit))]
 
     idx = [{b: i for i, b in enumerate(crit[p])} for p in range(len(crit))]
     columns = {}
@@ -72,33 +93,54 @@ def analyse(lv, betti_f2, expected_critical, primes=PRIMES):
     rq = [0] + [X.rank_over_q(columns[d]) for d in range(1, len(crit))]
     betti_z = X.betti_from_ranks(counts, rq)
 
+    torsion = {}
     for p in primes:
-        assert betti[p] == betti_z, ("torsion at a tested prime", p, betti[p], betti_z)
+        if betti[p] != betti_z:
+            fail("torsion at a tested prime", p, betti[p], betti_z)
+        torsion[str(p)] = X.torsion_ranks([a - b for a, b in zip(betti[p], betti_z)])
 
-    assert betti_z == betti_f2, ("round 62 disagreement: torsion or a bug",
-                                 betti_z, betti_f2)
+    if betti_z != betti_f2:
+        fail("round 62 disagreement: torsion or a bug", betti_z, betti_f2)
 
     euler_faces = sum((-1) ** i * len(level) for i, level in enumerate(lv))
     euler_betti = sum((-1) ** i * b for i, b in enumerate(betti_z))
-    assert euler_faces == euler_betti, (euler_faces, euler_betti)
+    if euler_faces != euler_betti:
+        fail("Euler characteristic", euler_faces, euler_betti)
 
     return {
         "f_vector": [len(level) for level in lv],
         "pairs": len(low),
         "critical": counts,
         "d_squared": d2,
-        "off_critical": off,
+        "nnz": nnz,
+        "support_on_critical": "by construction",
+        "rank_method": "exact rational elimination (fractions), all degrees",
         "ranks_mod": {str(p): ranks[p] for p in primes},
         "betti_mod": {str(p): betti[p] for p in primes},
         "ranks_z": rq,
         "betti_z": betti_z,
-        "integral_exact": True,
-        "torsion_free_at": list(primes),
+        "torsion_ranks": torsion,
+        "torsion_free_at": [p for p in primes if not any(torsion[str(p)])],
         "euler_faces": euler_faces,
         "euler_betti": euler_betti,
         "faces": sum(len(level) for level in lv),
         "cells": sum(counts),
     }
+
+
+def stored_certificates(name, tag):
+    """Round 65's stored pair list, for the rows where it stored one.
+
+    Round 65 wrote certificates only for perfect matchings, i.e. the two doily
+    rows.  For the other six the pair list was not recorded, so there the gate
+    is the critical vector and the determinism of `certificate`.
+    """
+    path = os.path.join(EXP65, "output", "morse.json")
+    if not os.path.exists(path):
+        return None
+    with open(path, encoding="utf-8") as fh:
+        old = json.load(fh)
+    return old.get("certificates", {}).get(name, {}).get(tag)
 
 
 def main(argv):
@@ -114,7 +156,8 @@ def main(argv):
         payload = {}
         for tag, lv in (("delta", levels), ("M", m_levels)):
             payload[tag] = analyse(lv, X.EXPECTED_BETTI_F2[(name, tag)],
-                                   X.EXPECTED_CRITICAL[(name, tag)])
+                                   X.EXPECTED_CRITICAL[(name, tag)],
+                                   certificate=stored_certificates(name, tag))
         boards[name] = payload
         print("%-9s done in %.0fs" % (name, time.time() - t0), flush=True)
 

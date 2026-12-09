@@ -1,16 +1,16 @@
 ---
 id: K2011
-title: "キャップ複体 8 複体の整ホモロジー — 全 8 複体で β_Z が F_2 の Betti 数（K1900）と一致し、p=2,3,5,7,11 に torsion なし。圧縮微分の階数と最小セル数下界 β_i も確定（達成は doily のみ）"
+title: "キャップ複体 8 複体の整ホモロジー — 全 8 複体で β_Z が F_2 の Betti 数（K1900）と一致し、p=2,3,5,7,11 に torsion なし。RP² を正例の対照として同じ実装が Z/2 を検出することを確認。最小セル数下界 β_i の達成は doily のみ"
 kind: computation
 status: computed
 topics: [geometry, verification]
 aliases:
 - integral homology of the cap complex
 - the cap complex has no 2-torsion
-- ranks of the Morse differential on the cap complex
+- the Morse differential realises the Betti numbers in the only possible way
 - minimal cell count of the cap complex
 - キャップ複体の整ホモロジー
-- 圧縮微分の階数
+- 圧縮微分の階数は c と β から強制される
 relations:
 - type: depends_on
   target: K2010
@@ -57,14 +57,23 @@ critical 数、`r_i` は圧縮微分 `d_i` の整階数、`β` は整 Betti 数�
 
 1. **整 Betti 数は `F_2` の値と一致する。** 8 複体すべてで `β_Z` が `K1900` の
    `F_2` Betti 数と全次数で一致した。普遍係数定理より
-   `β_i(F_p) = β_i(Z) + t_i(p) + t_{i-1}(p)`（`t_i(p)` は `H_i` の `Z/p` 直和因子の
-   個数）で、`β(F_2) = β_Z` は `t_i(2) + t_{i-1}(2) = 0`、すなわち **2-torsion が
-   無い**ことを意味する。同じ等式を `p = 3,5,7,11` でも確認したので、これらの
-   素数には torsion が無い。
+   `β_i(F_p) = β_i(Z) + t_i(p) + t_{i-1}(p)`（`t_i(p)` は `H_i` の直和因子のうち
+   位数が `p` で割れるものの個数）で、`β(F_2) = β_Z` は
+   `t_i(2) + t_{i-1}(2) = 0`、すなわち **2-torsion が無い**ことを意味する。
+   同じ等式を `p = 3,5,7,11` でも確認したので、これらの素数には torsion が無い。
+   この等式は「torsion を検出できない実装」でも成立してしまうので、正例の
+   対照を置いた：6 頂点の `RP²` 三角形分割に 14 対の acyclic matching があり、
+   圧縮微分は `Z --0--> Z --2--> Z`。同じ実装が `β_Z = (1,0,0)`、
+   `β(F_2) = (1,1,1)`、`t(2) = (0,1,0)` を返す（`test_compression.py` が固定）。
 2. **整 rank は厳密に取った。** `β_Z` は mod `p` の外挿ではなく有理数体上の消去で
    求めた（最大ブロックは 5,310 × 2,334、46 秒）。従って上の表の `β_Z` と `r` は
    素数集合に依存しない。
-3. **最小セル数下界.** `m_i` 個の `i`-セルを持つ任意の CW 複体で
+3. **微分の階数は新しい情報ではない.** `β_i = c_i − r_i − r_{i+1}` と `r_0 = 0`
+   から `r_{i+1} = c_i − β_i − r_i` が従い、`r` は `c` と `β` だけで決まる。
+   表の `r` は「計算した微分が Betti 数を唯一の仕方で実現している」ことの
+   整合性検査であって、独立な測定ではない。独立なのは非零成分の個数
+   （artifact の `nnz`）で、これが 0 かどうかが微分の消滅を分ける。
+4. **最小セル数下界.** `m_i` 個の `i`-セルを持つ任意の CW 複体で
    `β_i = rank H_i ≤ m_i`。よって `K` に homotopy 同値な CW 複体は各次数で
    少なくとも `β_i` セルを要する。Morse 模型は `c_i` セルを持つので、この下界を
    達成するのは `c_i = β_i` のときに限り、**doily の `Δ` と `M` が達成**、他の
@@ -78,7 +87,8 @@ critical 数、`r_i` は圧縮微分 `d_i` の整階数、`β` は整 Betti 数�
   Betti 数の Euler 数が一致。すべてドライバが assert する。
 - `β = c − r − r_{shift}` を artifact から再計算して一致を確認（テスト）。
 - artifact は canonical JSON で、再実行により byte 一致（sha256 は
-  `README.md` と artifact に記録）。
+  `README.md` に記録。artifact 自身はタイミングを持たないので
+  2 回連続実行で同じ digest になる）。
 
 ## 限界
 

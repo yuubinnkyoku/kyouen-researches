@@ -8,7 +8,7 @@ only a critical *count* — an upper bound on how small the complex is.
 Round 62 produced Betti numbers over `F_2`. Over `F_2` the rank cannot tell
 `Z^2` from `Z + Z/2`, so "the Betti numbers" were never integral homology.
 
-Both gaps are the same gap. Round 65 knew the critical cells; nobody had
+Both gaps meet at the same object. Round 65 knew the critical cells; nobody had
 computed the *differential* between them. This round computes it, and the
 reason it is cheap is exactly acyclicity.
 
@@ -31,9 +31,10 @@ a DAG, and then the total signed weight of V-paths from a cell to every
 critical cell of one lower dimension satisfies a linear recurrence that one
 reverse-topological sweep evaluates. No path is ever enumerated.
 
-`path_weights` in `compression.py` is that sweep; `_topological_order` raises
-if the matching has a cycle, because such a matching is not a Morse function
-and compresses nothing.
+`path_weights` in `compression.py` is that sweep. `_topological_order` raises
+if the matching has a cycle, and `boundary_matrices` re-checks acyclicity
+globally before it starts: checking only inside the sweep is not enough, since
+a dimension with no critical cells is skipped there.
 
 ## The sign, which is the one place this can go wrong
 
@@ -43,17 +44,22 @@ of `f` has its column replaced by
     col(y)  <-  col(y) - ([f:y] / [f:tau]) col(tau),
 
 so the per-step multiplier is `-[f:y][f:tau]`: the downward incidence times
-the *matched* incidence, with a minus. A reading of "the signed product of the
-incidences along a V-path" that multiplies only the downward incidences gets
+the *matched* incidence, with a minus. A plausible misreading — "the product
+of the incidences along a V-path", taken to mean the downward incidences only —
+gives
 
-    x -> f -> low[f] :  weight  [f:x]        (wrong)
-                        weight  -[f:x][f:low[f]]  (right)
+    x -> f -> low[f] :  weight  [f:x]              (misreading)
+                        weight  -[f:x][f:low[f]]   (Schur)
 
-and the wrong one is not a small error. On the doily it is invisible: the
-doily's Morse complex has no nonzero differential to square, so `d^2 = 0`
-holds for any sign. On `GQ(2,4)` the naive reading gives `d^2 = 12` and `14`
-on `M` and `Delta`; the Schur reading gives `0` on both. It also keeps the
-cochain complex supported on critical cells, which the naive reading does not.
+and the misreading is not a small error. It produces a matrix of the right
+shape and, on most boards, the right ranks, but one that does *not* square to
+zero.
+
+Calibrating this is where the doily fails as a test. Its `Delta` Morse complex
+has no nonzero differential to square, so `d^2 = 0` holds for any sign there;
+its `M` is better but still weak, since the misreading only shifts a rank by
+one. `GQ(2,4)` is where it breaks: `d^2 = 14` on `Delta` and `12` on `M` under
+the misreading, `0` on both under the Schur sign.
 
 The minimal witness is 13 faces — the 2-skeleton of a tetrahedron with one
 triangle removed, a contractible disk:
@@ -61,19 +67,22 @@ triangle removed, a contractible disk:
     levels  [[1,2,4,8], [3,5,6,9,10,12], [7,11,14]]
     pairs   (1,5) (2,6) (3,11) (8,12) (10,14)
 
-with critical cells `(1, 1, 1)` and `beta = (1, 0, 0)`. The naive reading gives
+with critical cells `(1, 1, 1)` and `beta = (1, 0, 0)`. The misreading gives
 `d^2 = 2`; the Schur reading gives `d^2 = 0` and rank `d_2 = 1`, which is what
 `beta` forces. `test_compression.py` pins both readings.
 
-Two other gates run on every complex before it enters the artifact: the
-differential must square to zero, and it must be supported on critical cells
-(the off-critical mass must be zero). Both are properties of a genuine
-compression and neither is automatic.
+Two gates run on every complex before it enters the artifact: the differential
+must square to zero, and the critical vector must match round 65's. A third
+property, that the compressed differential is supported on critical cells, holds
+*by construction* of the recurrence — every key it writes is either critical or
+comes from another cell's already-computed weights — so the artifact records it
+as an invariant, not as evidence. Presenting it as a check would be a mistake
+this round made at first: the naive reading keeps that support too.
 
 ## What compresses, and how far
 
 `faces` is the number of faces of the complex, `cells` the number of critical
-cells. The matching is round 65's, reproduced exactly — the driver asserts it.
+cells.
 
 | board | complex | faces | cells | ratio | critical vector |
 |---|---|---|---|---|---|
@@ -90,17 +99,23 @@ The largest complex is the *least* compressed in relative terms. That is not a
 paradox: the critical count grows with the complex, and the matching is a
 greedy construction, not an optimiser.
 
+The matching is round 65's. Round 65 stored the pair lists only for its two
+perfect matchings, so those two are compared pair for pair against the stored
+certificate; for the other six the gate is the critical vector plus the
+determinism of `certificate`, and the counts alone do not pin the matching.
+
 ## Integral homology
 
 For a chain complex of free abelian groups,
 
     beta_i(F_p) = beta_i(Z) + t_i(p) + t_{i-1}(p),
 
-where `t_i(p)` is the number of `Z/p` summands in `H_i`. So `F_p` ranks can
-exceed the integral ones, and round 62's numbers were `F_2` numbers. On the
-compressed complex the ranks are cheap enough to compute exactly over `Q`
-(fraction elimination on matrices of at most 5,310 x 2,334, 46 s for the
-largest block), which settles the integral Betti numbers outright.
+where `t_i(p)` counts the summands of `H_i` whose order is divisible by `p`.
+So `F_p` ranks can exceed the integral ones, and round 62's numbers were `F_2`
+numbers. On the compressed complex the ranks are cheap enough to compute
+*exactly over `Q`* (fraction elimination, matrices of at most 5,310 x 2,334,
+46 s for the largest block), which settles the integral Betti numbers without
+appealing to any prime. The modular ranks are then a separate cross-check.
 
 Every one of the eight complexes gives the same answer:
 
@@ -110,14 +125,31 @@ Every one of the eight complexes gives the same answer:
   `p`-torsion in any `H_i` at those primes.
 
 An `F_2` Betti number that was secretly `Z + Z/2` would have shown up as
-`beta(F_2) > beta_Z` in the first bullet, and it does not. The remaining
-honest caveat: torsion at a prime outside `{2,3,5,7,11}` is not excluded by
-this computation, and the Euler characteristic would not notice it either.
+`beta(F_2) > beta_Z` in the first bullet, and it does not.
 
-## What the differential says
+That claim needs a control, because a method that never detects torsion would
+pass it too. The control is a 6-vertex triangulation of `RP^2` with a 14-pair
+acyclic matching whose compressed differential is `Z --0--> Z --2--> Z`: the
+same machinery reports `beta_Z = (1,0,0)` but `beta(F_2) = (1,1,1)` and
+`torsion_ranks = (0,1,0)`. So the equality on the eight cap complexes is a
+finding about them, not an artefact of the method.
 
-The ranks of the compressed differential are new data — round 62 had only the
-Betti numbers, which are their alternating combination with the cell counts.
+The remaining honest caveat: torsion at a prime outside `{2,3,5,7,11}` is not
+excluded by this computation, and the Euler characteristic would not notice it
+either.
+
+## What the differential does not say
+
+It is tempting to present the ranks of the compressed differential as new
+data. They are not. Since `beta_i = c_i - r_i - r_{i+1}` and `r_0 = 0`, the
+recurrence
+
+    r_{i+1} = c_i - beta_i - r_i
+
+*determines* every `r_i` from the critical vector and the Betti numbers. The
+rank vectors in the artifact are therefore a consistency check — they confirm
+that the computed differential realises the Betti numbers in the only way
+possible — and not an independent measurement:
 
 | board | complex | ranks of `d_1, d_2, ...` | `beta` |
 |---|---|---|---|
@@ -126,17 +158,16 @@ Betti numbers, which are their alternating combination with the cell counts.
 | W(3,3) | `M` | 0, 0, 47, 158, 237, 122 | (1,0,1,0,1,0,1) |
 | H(3,4) | `Delta` | 0, 31, 391, 1943, 2980, 1140, 0, 0 | (1,0,0,0,387,24,1,0,0) |
 
-For `GQ(2,4)`, `M` has `196` critical 3-cells and `beta_3 = 190`, so 6 of them
-must be killed by 2-cells; the model shows the killing is done by `d_3` of
-rank exactly 6 with `d_2` of rank 1. On `H(3,4)`, `Delta` has `5,310` critical
-4-cells and `beta_4 = 387`, and the differential kills `4,923` of them — the
-compression preserves the topology but not the smallness.
+What *is* independent is the number of nonzero entries (`nnz` in the artifact):
+it says which of those ranks are carried by a differential that vanishes
+identically. Both doily rows have `nnz = 0` in every degree, which is what makes
+their critical vector equal to their Betti vector.
 
-A lower bound follows and is worth recording separately from any theorem about
-the minimum: any CW complex homotopy equivalent to `K` has at least `beta_i`
-cells in dimension `i`, since cellular homology is computed from at most
-`m_i` generators. The Morse model attains that bound exactly on the doily,
-where `c_i = beta_i` in every degree, and on none of the other six.
+A lower bound is worth recording separately: any CW complex homotopy equivalent
+to `K` has at least `beta_i` cells in dimension `i`, since cellular homology is
+computed from at most `m_i` generators. The Morse model attains that bound
+exactly on the doily, where `c_i = beta_i` in every degree, and on none of the
+other six.
 
 ## Honest limits
 
@@ -144,8 +175,8 @@ where `c_i = beta_i` in every degree, and on none of the other six.
   of budget and `H(3,9)` is far out.
 - No Morse **cancellation** is implemented. A perfect matching might exist for
   some of the six non-perfect rows; nothing here says it does not. The
-  recorded critical vectors remain upper bounds, and the gap `c_i - beta_i`
-  is the size of the remaining search.
+  recorded critical vectors remain upper bounds, and `c_i - beta_i` is the size
+  of the remaining search.
 - The matching is round 65's greedy construction, so the compression ratios
   above measure that construction, not the best possible.
 - Torsion at primes outside `{2,3,5,7,11}` is not excluded.
@@ -155,13 +186,15 @@ where `c_i = beta_i` in every degree, and on none of the other six.
     python run.py --write        # ~4 min, writes output/morse-complex.json
     python -m unittest test_compression
 
-`run.py` gates every complex: critical vector equals round 65's, `d^2 = 0`,
-zero off-critical mass, `F_2` Betti numbers equal round 62's, and the Euler
-characteristic of the faces equals that of the Betti numbers. The artifact is
-canonical JSON and is byte-identical on rerun (two consecutive runs, same
-digest): sha256 `e7d69bd35c7db89a4ccef3f28719f11677b5c0f3b27f04764eddee62c173faa1`.
-The artifact carries no timings, for exactly that reason.
+`run.py` gates every complex: critical vector equals round 65's (pair for pair
+on the two doily rows), `d^2 = 0`, the support invariant, `F_2` Betti numbers
+equal round 62's, `beta(F_p) = beta_Z`, and the Euler characteristic of the
+faces equals that of the Betti numbers. Every gate raises; none of them is an
+`assert`, so `python -O` cannot switch them off. The artifact is canonical JSON
+and carries no timings, so two consecutive runs are byte-identical: sha256
+`d2dc4909fd45c93e83d8fd4183ba160629323c34ee704fcdb71cfadfa62058ac`.
 
-`test_compression.py` has 27 tests and does not rebuild any board larger than
+`test_compression.py` has 35 tests and does not rebuild any board larger than
 `GQ(2,4)`. Its oracles are a from-scratch dense elimination, a definition-level
-recursive V-path walker without memoisation, and the 13-face sign witness.
+recursive V-path walker compared directly against the sweep, the 13-face sign
+witness, and the `RP^2` torsion control.
