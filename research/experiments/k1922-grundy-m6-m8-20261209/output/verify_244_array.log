@@ -1,0 +1,10 @@
+V0 predicate: n=32 quads=808
+V1 safe count: 5743465 expected=5743465 -> PASS
+V2 direct safety (sample 50000): bad=0 -> PASS
+V3 downward closure: bad=0 -> PASS
+V4 maximal hist: computed={8: 5480, 9: 120432, 7: 96, 10: 145272, 11: 17360, 12: 216} published={7: 96, 8: 5480, 9: 120432, 10: 145272, 11: 17360, 12: 216} -> PASS
+V5 grundy: g_empty=0 node=0 -> PASS
+V5 g_hist match: PASS
+V5 max_g: py=8 node=8
+V6 win/loss: win_empty=False (g_empty=0) NP-consistency bad=0 -> PASS
+DONE

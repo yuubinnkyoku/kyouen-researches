@@ -1,0 +1,5 @@
+# dimdfs.js determinism: fresh-environment re-run vs published run (2026-12-09)
+# numeric fields compared with python json equality; only runtime_s differs
+2_2_8: numeric-identical = True
+3_3_3: numeric-identical = True
+2_3_5: numeric-identical = True
