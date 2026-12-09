@@ -1,0 +1,95 @@
+-- 14165 r5813 == r1285 verified-before-pin; pin file records actual gate+third
+OK   P.14165.r5813-pin-gate '2 5379289 15000000'
+OK   P.14165.r5813-pin-third '2 6200989 15000000 pair-identical'
+OK   P.14165.r5813-pin-claims-r1285 
+OK   C.14165.r5813-gate-vs-expectation actual '2 5379289 15000000' expect '2 5379289 15000000'
+OK   S.14165.r5813-gate-replays-present n=4
+OK   S.14165.r5813-gate-node-identical@max budget=15000000 n=4
+OK   S.14165.r5813-gate-done-consistent done='2 5379289 15000000' vs replay 2 5379289 15000000
+OK   C.14165.r5813-third-vs-expectation actual '2 6200989 15000000 pair-identical' expect '2 6200989 15000000 pair-identical'
+OK   S.14165.r5813-third-AB-node-identical cap=15000000
+OK   S.14165.r5813-third-done-consistent done='2 6200989 15000000 pair-identical' vs A 2 6200989 15000000
+OK   C.14165.r5813-two-impl-agreement gate=2 third=2
+-- 14165 r5830 == r588 gate-only partner (no third obligation; in-lane third exists)
+OK   P.14165.r5830-pin-gate '2 4227341 15000000'
+OK   P.14165.r5830-pin-claims-r588 
+OK   C.14165.r5830-gate-vs-expectation actual '2 4227341 15000000' expect '2 4227341 15000000'
+OK   S.14165.r5830-gate-replays-present n=4
+OK   S.14165.r5830-gate-node-identical@max budget=15000000 n=4
+OK   S.14165.r5830-gate-done-consistent done='2 4227341 15000000' vs replay 2 4227341 15000000
+OK   S.14165.r5830-third-AB-node-identical cap=15000000
+OK   S.14165.r5830-third-done-consistent done='2 4865836 15000000 pair-identical' vs A 2 4865836 15000000
+OK   C.14165.r5830-two-impl-agreement gate=2 third=2
+-- 14165 r5838 == r641 gate-only partner (no third obligation; in-lane third exists)
+OK   P.14165.r5838-pin-gate '2 4302131 15000000'
+OK   P.14165.r5838-pin-claims-r641 
+OK   C.14165.r5838-gate-vs-expectation actual '2 4302131 15000000' expect '2 4302131 15000000'
+OK   S.14165.r5838-gate-replays-present n=4
+OK   S.14165.r5838-gate-node-identical@max budget=15000000 n=4
+OK   S.14165.r5838-gate-done-consistent done='2 4302131 15000000' vs replay 2 4302131 15000000
+OK   S.14165.r5838-third-AB-node-identical cap=15000000
+OK   S.14165.r5838-third-done-consistent done='2 4902270 15000000 pair-identical' vs A 2 4902270 15000000
+OK   C.14165.r5838-two-impl-agreement gate=2 third=2
+-- 14165 r5844 == r5791 
+OK   P.14165.r5844-pin-gate '1 14107041 15000000'
+OK   P.14165.r5844-pin-third '1 16848100 30000000 pair-identical'
+OK   P.14165.r5844-pin-claims-r5791 
+OK   C.14165.r5844-gate-vs-expectation actual '1 14107041 15000000' expect '1 14107041 15000000'
+OK   S.14165.r5844-gate-replays-present n=4
+OK   S.14165.r5844-gate-node-identical@max budget=15000000 n=4
+OK   S.14165.r5844-gate-done-consistent done='1 14107041 15000000' vs replay 1 14107041 15000000
+OK   C.14165.r5844-third-vs-expectation actual '1 16848100 30000000 pair-identical' expect '1 16848100 30000000 pair-identical'
+OK   S.14165.r5844-third-AB-node-identical cap=30000000
+OK   S.14165.r5844-third-done-consistent done='1 16848100 30000000 pair-identical' vs A 1 16848100 30000000
+OK   C.14165.r5844-two-impl-agreement gate=1 third=1
+-- 14165 r5850 == r5906 
+OK   P.14165.r5850-pin-gate '2 11864790 15000000'
+OK   P.14165.r5850-pin-third '2 13945250 15000000 pair-identical'
+OK   P.14165.r5850-pin-claims-r5906 
+PENDING 14165 r5850 (driver has not reached this row)
+-- 14165 r5851 == r2775 
+OK   P.14165.r5851-pin-gate '1 5114744 15000000'
+OK   P.14165.r5851-pin-third '1 5988723 15000000 pair-identical'
+OK   P.14165.r5851-pin-claims-r2775 
+PENDING 14165 r5851 (driver has not reached this row)
+-- 14165 r5853 == r5964 reverse obligation per owner reverse prereg 41902921 (r5964 measured first)
+PENDING 14165 r5853 (driver has not reached this row)
+-- 14170 r5960 == r5794 
+OK   P.14170.r5960-pin-gate '2 11227634 15000000'
+OK   P.14170.r5960-pin-third '2 13241289 15000000 pair-identical'
+OK   P.14170.r5960-pin-claims-r5794 
+OK   C.14170.r5960-gate-vs-expectation actual '2 11227634 15000000' expect '2 11227634 15000000'
+OK   S.14170.r5960-gate-replays-present n=4
+OK   S.14170.r5960-gate-node-identical@max budget=15000000 n=4
+OK   S.14170.r5960-gate-done-consistent done='2 11227634 15000000' vs replay 2 11227634 15000000
+OK   C.14170.r5960-third-vs-expectation actual '2 13241289 15000000 pair-identical' expect '2 13241289 15000000 pair-identical'
+OK   S.14170.r5960-third-AB-node-identical cap=15000000
+OK   S.14170.r5960-third-done-consistent done='2 13241289 15000000 pair-identical' vs A 2 13241289 15000000
+OK   C.14170.r5960-two-impl-agreement gate=2 third=2
+-- 14170 r5964 == r5853 measured-first side; third later closed at 60M by r5964 battery (LOSS(2) @33,381,208)
+OK   C.14170.r5964-gate-vs-expectation actual '2 28217209 30000000' expect '2 28217209 30000000'
+OK   S.14170.r5964-gate-replays-present n=8
+OK   S.14170.r5964-gate-node-identical@max budget=30000000 n=4
+OK   S.14170.r5964-gate-done-consistent done='2 28217209 30000000' vs replay 2 28217209 30000000
+OK   C.14170.r5964-third-vs-expectation actual '0 30000001 30000000 indef' expect '0 30000001 30000000 indef'
+OK   S.14170.r5964-third-done-consistent done='0 30000001 30000000 indef' vs A 0 30000001 30000000
+-- 14170 r5967 == r5910 
+OK   P.14170.r5967-pin-gate '2 14766033 15000000'
+OK   P.14170.r5967-pin-third '2 17614366 30000000 pair-identical'
+OK   P.14170.r5967-pin-claims-r5910 
+OK   C.14170.r5967-gate-vs-expectation actual '2 14766033 15000000' expect '2 14766033 15000000'
+OK   S.14170.r5967-gate-replays-present n=4
+OK   S.14170.r5967-gate-node-identical@max budget=15000000 n=4
+OK   S.14170.r5967-gate-done-consistent done='2 14766033 15000000' vs replay 2 14766033 15000000
+OK   C.14170.r5967-third-vs-expectation actual '2 17614366 30000000 pair-identical' expect '2 17614366 30000000 pair-identical'
+OK   S.14170.r5967-third-AB-node-identical cap=30000000
+OK   S.14170.r5967-third-done-consistent done='2 17614366 30000000 pair-identical' vs A 2 17614366 30000000
+OK   C.14170.r5967-two-impl-agreement gate=2 third=2
+-- 14170 r5969 == r2779 
+OK   P.14170.r5969-pin-gate '2 7147849 15000000'
+OK   P.14170.r5969-pin-third '2 8417208 15000000 pair-identical'
+OK   P.14170.r5969-pin-claims-r2779 
+PENDING 14170 r5969 (driver has not reached this row)
+LEDGER_CONFIRMED=7 PENDING=4 OK=77 BAD=0
+WIN/LOSS conflicts: 0 ; node-exact violations: 0 (see BAD lines)
+11x11 empty board: UNKNOWN; verdicts NOT consumed; WIN/LOSS adjudication is chain-owner only
