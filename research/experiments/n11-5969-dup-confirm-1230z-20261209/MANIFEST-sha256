@@ -1,0 +1,11 @@
+# MANIFEST-sha256 — n11-5969-dup-confirm-1230z-20261209 (result edition, 2026-12-09 ~13:00Z)
+
+02b9cd88de55d8f6b6a3e987c3731e22db3674d18f047b970556b84075b6ca72  README-result.md
+614d6d3d9b421d2a1da55c2764e53afd991e584be5c3599a93bd9f5396161564  output/verify-run1.txt
+614d6d3d9b421d2a1da55c2764e53afd991e584be5c3599a93bd9f5396161564  output/verify-run2.txt
+523638fcef08f1817dc12b8a5f81f73cae0e54b3906cc716b6a420dd4b30dd39  README.md
+a2970d4111771673b515c596421148868cd5cb32c48e7ad37b1624f69c14dbd8  verify_dup_closure2.sh
+
+# verify-run1/run2 byte-identical (both 614d6d3d9b421d2a...).
+# README.md / verify_dup_closure2.sh are the pre-published script-first
+# edition (62d8760f); hashes here pin the same bytes as published.
