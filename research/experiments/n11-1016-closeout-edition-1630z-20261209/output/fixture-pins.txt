@@ -1,0 +1,11 @@
+# fixture pins used by the sed re-pinned test copies (run_all.sh)
+# byte-exact pinned inputs (transcribed from main, sha256-verified):
+  315ff084edd29a979c011172395c03b55728208ee2019df20cf2348ac09f4b59  dup-partner-predictions-1016.txt
+  0f95aadb46130f24d5240cebd8c866d396fe4bd525220075ca43e8cfc920ab02  n11-1016-dup-predictions-addendum-1605z-20261209.md
+# fixtureE engine/input dummy bytes + synthetic worklist (sed-substituted into the test copies):
+  d802f9587e481c1de3502ca11840abcc246b4e6c403399a4d9c32fb33ad4e755  fixtures/fixtureE/_n11-172nd-class1016-lane/bin/host_bin
+  48e8ff036a1788c2a018cec5a145b33c464f3ca52558d90799eb98d838a8363e  fixtures/fixtureE/_n11-172nd-class1016-lane/third/third_impl.js
+  fc1d8824cb7aa70a875d56da3f4b1821161b91517c078bd21dc67096f5aa7b04  fixtures/fixtureE/_n11-172nd-class1016-lane/input/k18.input.csv
+  98bfa577c7f501dbeb4fa5b7cf9173295c13613cbf84f77ae32ced7d145a030b  fixtures/fixtureE/_n11-172nd-class1016-lane/input/probe-worklist.csv
+# published v1 mid-lane edition transcription (git blob SHA-1):
+  a91f22b118dc538e8008054a816c7365b5c904f1  verify_closeout_1016_v1_transcribed.sh (== published blob, byte-exact)
