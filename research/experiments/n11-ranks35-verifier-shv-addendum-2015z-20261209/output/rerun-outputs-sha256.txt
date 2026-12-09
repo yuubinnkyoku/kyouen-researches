@@ -1,0 +1,18 @@
+# rerun-outputs-sha256.txt -- second-host re-executed fixture outputs vs the published MANIFEST pins
+# re-execution: build_fixtures_r35.sh (deterministic rebuild) + run_all_r35.sh x2 per fixture
+# generated: 2026-12-09T19:58:23Z
+#
+MATCH  e69ae574a0db763960a3da3a57e32a71d08439fccb7122303d021c82a7dc21bf  output/fixtureE35-run1.txt (re-run == published blob, byte-identical)
+MATCH  e69ae574a0db763960a3da3a57e32a71d08439fccb7122303d021c82a7dc21bf  output/fixtureE35-run2.txt (re-run == published blob, byte-identical)
+MATCH  39a31bf655003b01fcc812d16cb87e417cf4accade457fcd6eb2118a7a8815f2  output/fixtureG35-run1.txt (re-run == published blob, byte-identical)
+MATCH  39a31bf655003b01fcc812d16cb87e417cf4accade457fcd6eb2118a7a8815f2  output/fixtureG35-run2.txt (re-run == published blob, byte-identical)
+MATCH  c3dc056f4f5ac3111a608c484439db02164154a030936fe779232df1db64bdfb  output/fixtureH35-run1.txt (re-run == published blob, byte-identical)
+MATCH  c3dc056f4f5ac3111a608c484439db02164154a030936fe779232df1db64bdfb  output/fixtureH35-run2.txt (re-run == published blob, byte-identical)
+#
+# fixture rebuild pins (rebuild vs the published output/fixture-pins.txt values):
+host_bin  d802f9587e481c1de3502ca11840abcc246b4e6c403399a4d9c32fb33ad4e755 (fixture-pins.txt: d802f9587e481c1de3502ca11840abcc246b4e6c403399a4d9c32fb33ad4e755) MATCH
+third_impl 48e8ff036a1788c2a018cec5a145b33c464f3ca52558d90799eb98d838a8363e (fixture-pins.txt: 48e8ff036a1788c2a018cec5a145b33c464f3ca52558d90799eb98d838a8363e) MATCH
+k18.input fc1d8824cb7aa70a875d56da3f4b1821161b91517c078bd21dc67096f5aa7b04 (fixture-pins.txt: fc1d8824cb7aa70a875d56da3f4b1821161b91517c078bd21dc67096f5aa7b04) MATCH
+fixtureE35 worklist 1d59d650008683381a7dd8f9ea365f7e0e252d7f1facae518454a95735d21091 (fixture-pins.txt: 1d59d650008683381a7dd8f9ea365f7e0e252d7f1facae518454a95735d21091) MATCH
+fixtureG35 worklist 41dd82b1d5b7a1a7bfcf5218a45940cbad4904bb4c8a97ec75d60279d6fadd41 (fixture-pins.txt: 41dd82b1d5b7a1a7bfcf5218a45940cbad4904bb4c8a97ec75d60279d6fadd41) MATCH
+fixtureH35 worklist 2c5f147dd4b757274cfa0326e165cacce747c674227bfbedaf6524178d8331a3 (fixture-pins.txt: 2c5f147dd4b757274cfa0326e165cacce747c674227bfbedaf6524178d8331a3) MATCH

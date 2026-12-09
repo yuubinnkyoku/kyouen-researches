@@ -1,0 +1,11 @@
+FAIL P7.k18cal-third-exact :: expected [third,k18cal,5,88,88,2,3206199,1825665] got [third,k18cal,5,88,88,2,3206200,1825665]
+FAIL P7.k18cal-third-fleet-identical-5746-wall-excluded :: deterministic fields (1-8,10-) differ from the 5746 lane calibration
+FAIL T8.7903.third-done-prefix :: expected [2 3550888 15000000] got [1 3550888 15000000]
+FAIL S3.r7903.third-done-node-exact :: expected [2 3550888 15000000 pair-identical] got [1 3550888 15000000 pair-identical]
+FAIL S1.r7906.partner-class-vs-worklist :: expected [8583] got []
+FAIL S4.backward-pairs :: expected [6] got [5]
+FAIL S4.map-exact-vs-pin :: derived same-key map differs from the merged pinned table (kit 4 + addendum cross-pairs)
+FAIL S7.r7931-vs-r7822.gate-node-exact :: expected [2 3960000 15000000] got [2 3960001 15000000]
+FAIL S6.closeout-pending-zero :: expected [0] got [1]
+FAIL S6.closeout-gate-done-59 :: expected [59] got [58]
+FAIL S6.closeout-third-done-59 :: expected [59] got [58]
