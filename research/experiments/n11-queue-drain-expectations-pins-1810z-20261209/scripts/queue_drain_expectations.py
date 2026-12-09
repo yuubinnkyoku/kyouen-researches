@@ -32,6 +32,8 @@ and 24 INDET gate markers), so r2182's pinned INDET third does not change the
 row arithmetic; it only keeps 1016 at 54/55 two-impl row-closed.
 
 Usage: queue_drain_expectations.py [output_csv_path]
+(output CSV uses LF line endings, matching the repo-side normalization
+observed on push; CRLF would make local and published blobs differ)
 """
 
 import csv
@@ -134,7 +136,7 @@ def main():
 
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, 'w', newline='') as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator='\n')
         w.writerow(['stage', 'class', 'rows_total', 'rows_measured_before',
                     'new_raw_rows', 'new_measured_keys', 'raw_gate_after',
                     'raw_third_after', 'ledger_only_after',

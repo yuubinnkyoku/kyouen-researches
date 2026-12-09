@@ -32,8 +32,12 @@ Chronology (UTC):
   output/partner-recheck.txt, verify/ logs + determinism check.
 - ~18:2xZ published this kit + the research/log entry to main.
 
-Two script bugs were caught and fixed during bring-up (tuple-length and
-str-vs-int cap comparison in P1); both fixes are in the published script,
-and the published verify logs are from the fixed version only.
+Three script bugs were caught and fixed during bring-up (tuple-length and
+str-vs-int cap comparison in P1; CRLF line endings in the generated CSV,
+which the push connector normalizes to LF -- the script now emits LF so the
+local and published blobs are byte-identical, verified by git blob SHA-1
+2636c59d56a213563e9efa7a8aeb23b3a79f6d70 on both sides); all fixes are in
+the published script, and the published verify logs are from the fixed
+version only.
 
 11x11 empty board: UNKNOWN. Verdicts NOT consumed.
