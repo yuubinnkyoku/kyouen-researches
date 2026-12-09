@@ -1,8 +1,8 @@
 ---
 id: K1973
 title: "K1956正誤: 主張4「Pell(10)族k=5のpos像 (12498330,−39480499) はbox内だがcensus不在=master阻害」は誤り。真のk=5 pos像は (w,r)=(12484830,−39480499) で、その円はcensusに実在（8行: R1・鏡映・rフリップ・フリップ鏡映、span 39,480,499と141,385,148）。master阻害は存在せず、族のcensus実現はpos側ちょうどk=0..5・neg側k=0..4。原因はK1956キット e2_collision_census.js 539行目のハードコード定数の桁誤り（12484830→12498330、39480499²−10·12498330²=−3,372,726,599,999≠1）。副次: キットのcensus入力はK1947正本と末尾改行1バイルのみ異なる（sha256 88071f03 vs ef6249ba、「同一bytes」主張も誤り）。さらに検証中にK1947分岐表 e2_branch_table_16m.log のpos(823021,1537) M:N列の1桁データ誤りを発見（印刷5679135036、真値5679135076）。K1956の他の結果（衝突28/28・5点円108/108・220/668・前像全射）は全て不影響"
-kind: erratum
-status: machine-verified
+kind: verification
+status: verified
 topics: [circle-4, census, erratum, pell-equation, master-equation, branch-structure, quartet, data-integrity]
 aliases: [K1956 erratum, Pell(10) k=5 pos image, master obstruction retraction, census byte difference, branch table M:N typo]
 relations:

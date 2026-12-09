@@ -1,8 +1,8 @@
 ---
 id: K1974
 title: "E2 master-validity統一判定定理: 分岐上の点(w,r)の4点円再構成が整数となるのは (P−Q)|(r+3w) [pos] / (p+q)|(r+3w) [neg] のときかつそのときに限る（K1946 L1の2条件「τ(r+3w)∈ℤ ∧ 偶奇」は単一線形条件に崩壊、偶奇条件が可除性を含む）。閉形式d2、rフリップは(r−3w)。系1: pos(2,1)はP−Q=1ゆえPell(10)全解が無条件master-valid、in-grid実現はちょうどk=0..5（44行完全記述、独立掃引確認）、k≥6はgrid外だが円は存在しmaster阻害は空集合。系2: neg(5,4)=分岐Cは三分法 u≡−w（mainのみ=S1鎖）/ u≡w（フリップのみ=S2鎖）/ 3|u,w（両側=族軌道）、neither不可能、76行=20+20+36、フリップ有効36/76、K1944の鎖spanと厳密一致、mod 3類はε軌道不変で3軌道=3類"
-kind: theorem
-status: proven
+kind: proposition
+status: proved
 topics: [circle-4, branch-structure, master-equation, pell-equation, reconstruction, integrality, flip-dichotomy, census, trichotomy]
 aliases: [unified master-validity criterion, single linear criterion, d2 closed form, pos(2,1) unconditional validity, branch C trichotomy, neither-side impossibility]
 relations:
