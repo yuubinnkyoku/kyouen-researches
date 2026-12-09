@@ -1,0 +1,15 @@
+Determinism check (2026-12-09 ~18:1xZ, 1810Z queue-drain expectations kit)
+
+scripts/partner_recheck.py   (input: the 1815Z kit's sha-pinned snapshot+ledger parts)
+  run1: TOTAL OK=34 BAD=0  (verify/run1.log)
+  run2: TOTAL OK=34 BAD=0  (verify/run2.log)
+  cmp run1.log run2.log: byte-identical
+
+scripts/queue_drain_expectations.py
+  run1: TOTAL OK=19 BAD=0  (verify/expectations-run1.log)
+  run2: TOTAL OK=19 BAD=0  (verify/expectations-run2.log)
+  cmp expectations-run1.log expectations-run2.log: byte-identical
+  output/queue-drain-expectations.csv regenerated identically on both runs
+
+Both scripts are pure functions of their inputs (no clock, no randomness,
+no network). Full rebuild is deterministic.
