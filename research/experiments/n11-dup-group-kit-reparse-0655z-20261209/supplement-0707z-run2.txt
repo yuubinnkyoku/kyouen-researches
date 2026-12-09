@@ -1,0 +1,17 @@
+PASS r5947(14170)==r597(13758)-key key 1152922604118474784:68719476738 identical in pinned worklist (legal 94, class 14170/13758)
+PASS r5947(14170)==r597(13758)-gate-done gate .done '2 12769284 15000000' == '2 12769284 15000000' LOSS(2) @12,769,284 @15M both sides
+PASS r5947(14170)==r597(13758)-gate-4pass 4/4 node-exact both sides (legal,is_or,budget,result,nodes,key) result=2 nodes=12769284 independent drivers
+PASS r5947(14170)==r597(13758)-third-done 14170 third .done '2 15109428 30000000 pair-identical' LOSS(2) @15,109,428 @30M pair-identical
+PASS r5947(14170)==r597(13758)-third-pair A/B node-identical fields 1-8,10- (wall 106.12/104.41 excluded), clean
+PASS r5947(14170)==r597(13758)-partner-gate-only 13758 is a gate-only pin (no third raws, no third obligation); pair fully verified at gate level + 14170 third self-consistency
+PASS r5947(14170)==r597(13758)-FULLY-VERIFIED upgraded to fully-verified dup pair (gate two-lane node-exact + third pair-identical on the measuring side)
+PASS r5969(14170)==r2779(14171)-key key 1152921504606847008:70437463654402 identical in pinned worklist (legal 100)
+PASS r5969(14170)==r2779(14171)-14171-measured 14171 r2779 gate .done '2 7147849 15000000' LOSS(2) @7,147,849 @15M
+PASS r5969(14170)==r2779(14171)-14171-gate-4pass 4/4 node-exact re-derived from primary raws: result=2 nodes=7147849 cap=15000000 key 1152921504606847008:70437463654402
+PASS r5969(14170)==r2779(14171)-14171-third-state 14171 r2779 third not yet done (gate-only so far)
+PASS r5969(14170)==r2779(14171)-14170-unmeasured 14170 r5969 still unmeasured -> OBLIGATION NOW OPEN for the 14170 lane: r5969 must reproduce gate '2 7147849 15000000' node-exactly (r1717 precedent)
+PASS r5969(14170)==r2779(14171)-OBLIGATION-FLIPPED pinned script's no-obligation line for this pair is now obsolete (fresh run FAILs it); census/kit text should record the flip
+PASS r5960(14170) obligation re-state 14170 r5960 unmeasured; partner 14161 r5794 .done '2 11227634 15000000' - obligation open, unchanged
+PASS r5967(14170) obligation re-state 14170 r5967 unmeasured; partner 14168 r5910 .done '2 14766033 15000000' - obligation open, unchanged
+PASS r5954(14170) obligation re-state 14170 r5954 unmeasured; partner 14103 r649 .done '1 4207891 15000000' - obligation open, unchanged
+SUPPLEMENT_OK=16 SUPPLEMENT_BAD=0
