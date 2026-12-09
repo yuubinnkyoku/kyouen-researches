@@ -1,0 +1,18 @@
+Determinism re-run protocol (1445Z census edition):
+- dupkey_ledger_v4.py run1 vs run2: output/ledger-v2-report.txt and
+  output/closed-groups.csv byte-identical (cmp); verify/parser-run1.log
+  and verify/parser-run2.log byte-identical (cmp).
+- class_planner_v4.py run1 vs run2: output/class-planner.csv,
+  output/closeout-queue.csv and output/key-secured-gain.txt
+  byte-identical (cmp); verify/planner-run1.log and
+  verify/planner-run2.log byte-identical (cmp).
+- raw-done-snapshot.txt split into 5 parts (2546 lines each, last 2542);
+  cat of the 5 parts byte-identical with the assembled snapshot (cmp).
+- Parser and planner scripts are the pinned v4 bytes:
+  dupkey_ledger_v4.py  sha256 575dab808f88795810e5c8a660e9ac8a7abb7caec307cf58c0a03aa8be487285
+  class_planner_v4.py  sha256 9bff90bd03eeff5090f64795f8f28c5bbd918fbd667b2c8cc57027f7e2c1b200
+  (identical to the 0545Z/0800Z/1130Z census kit pins; sha256sum-verified
+  in this session before the first parser run).
+- snapshot-integrity.py sha256 f8eebb9162da094ac97e194662214afcb472be967a83a609cb5908e7499ba209
+  (identical to the 0545Z/0800Z/1130Z kit pin).
+All checks passed; no nondeterminism observed.
