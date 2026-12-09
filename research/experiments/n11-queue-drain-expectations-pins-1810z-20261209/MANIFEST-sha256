@@ -1,6 +1,6 @@
 # published files
-fe8e503c6382ea57a0f7d44b9ae93fcf017f181ceec40815d27c3ba4821e016d  README.md
-d8618973b49f7fea89356b1397ca37c170f3019560aeb6ebacef58d72613ba3c  session-log.md
+4c5f90125bd494332a7836806c12c1c521b187f40c78168d33211a00b9d9153d  README.md
+f2e19825ba2cd0ddc0b87a62d7d658c0cfd895d0f7817db6d3c6d43f27238803  session-log.md
 b2ef2ef8cda16ff2769d198f200618d7bf4e41eada020372cc4625c0b93f0179  output/queue-drain-expectations.csv
 1d2bc60f4e5b2d60cd8c649d7ee5a8e8621bc7d77d245eeeebf82e92014dd58e  output/r2182-remeasure-prediction.txt
 e57a9c6fb41801e0254fdb384910d98a53fd2e02dd5e6b93e8fc2fb7653cb509  output/partner-recheck.txt
@@ -18,6 +18,11 @@ f359554b3e176c93fee8d97be8fedc89167dbbf6db4c9493a06dc778acaf05ec  verify/drain-c
 4f9609678bfb1cc2feca9d3005dab035703420a97ec27366b460507763312a66  verify/determinism-check.txt
 664caed6ab21e90083f9de647cffb177df58624f985f31902b07d529f0e5f503  scripts/indet_third_precedent.py
 9034647f38ca1b9b3e043ad48b769a6cf243efce4ba44c15946767e2b7831832  output/indet-third-precedent.txt
+
+# added by the 2100Z erratum publication (commit b3666a6a, 2026-12-09);
+# pins machine-verified against repo bytes by the 2100Z session
+d64d7fc97e2323a8e7df9c719a866f858375a715a16ec27de5681a2a97ad925e  ERRATUM-stage34-measured-keys.md
+ff447325b7e0f1e7e6e281156b75cbf01fa7f02e5e28f7a348fdd74e138d5628  output/queue-drain-expectations.corrected.csv
 
 # external input pins (inherited from the 1815Z kit input/, NOT republished here;
 # place these eight files in input/ to re-run the scripts)
