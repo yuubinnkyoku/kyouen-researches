@@ -52,3 +52,19 @@ ranks 6-9, predictions pin, r7783 escalation, closeout verifier extension).
 No verdict consumed; WIN/LOSS adjudication chain-owner only.
 **11x11 empty board: UNKNOWN.** These are coverage/closure mechanics, not
 verdicts about the empty board.
+
+## Addendum (~16:2xZ): partner-raws second-source verification (24/24)
+
+Every partner raw pinned in this kit was re-verified against a second,
+independent published source: 20 rows via the Dec 7 ledger-kit snapshot
+(sha256 852a52b5.../4b5e9b97... both MATCH, gather v2 = different gather
+run and script generation than the 1445Z v3 snapshot), and the remaining
+3 rows (r6389/r6407/r6416, 179th-class8583 lane, not in the Dec 7 DIRS) via
+the 8583 closeout preverify kit's independent third-party output
+(preverify8583-output.txt: gate/third values and A/B node-identity records).
+All 24 match byte-for-byte; 0 verdict conflicts, 0 node-count discrepancies.
+Bonus: the 8583 kit README independently records the same pending pairings
+(r6389==r7786, r6407==r7693, r6416==r7906), derived on mount from the
+worklist — an independent derivation path confirming this kit's ledger-based
+pairings. Machine record: `output/partner-raws-second-source-check.txt`
+(MANIFEST updated).

@@ -30,6 +30,10 @@ Two independent results, both machine-derived from sha-verified repo sources:
   partner raws (gate + third lines, with source lane dirs).
 - 1445Z census kit `output/class-planner.csv`, `output/closeout-queue.csv` —
   per-class counts and queue ranks.
+- Addendum (second-source verification): every partner raw re-verified
+  against an independent published source (Dec 7 ledger-kit snapshot for
+  20 rows; 8583 closeout preverify output for r6389/r6407/r6416) —
+  24/24 match, see `output/partner-raws-second-source-check.txt`.
 
 ## Findings
 
