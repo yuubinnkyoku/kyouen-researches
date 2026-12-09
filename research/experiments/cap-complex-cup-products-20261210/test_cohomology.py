@@ -438,6 +438,89 @@ class TestBoardW33MaximumCap(unittest.TestCase):
         self.assertEqual(C.rank_of_rows(self.K.product_matrix(2, 4)), 1)
 
 
+class TestBockstein(unittest.TestCase):
+    """Sq^1, which is non-zero exactly when the class is 2-torsion.
+
+    The calibration has to work in both directions or a zero result is
+    worthless: RP^2 must give a non-zero Bockstein and the torus must give zero.
+    """
+
+    def test_rp2_has_two_torsion_and_the_bockstein_sees_it(self):
+        K = rp2()
+        self.assertEqual(K.betti(), [1, 1, 1])
+        flags = [zero for _cochain, zero in K.bocksteins(1)]
+        self.assertEqual(flags, [False])            # H^1(RP^2;Z) = Z/2
+        self.assertEqual([z for _c, z in K.bocksteins(2)], [True])
+
+    def test_the_bockstein_of_rp2_is_the_square(self):
+        K = rp2()
+        a = K.cohomology_basis(1)[0]
+        cochain, zero = K.bockstein(1, a)
+        self.assertFalse(zero)
+        # Sq^1 of the degree-one generator is its square, the generator of H^2
+        self.assertEqual(
+            K.reduce(cochain ^ K.cup(1, 1, a, a), 1), 0)
+
+    def test_torsion_free_fixtures_have_zero_bockstein(self):
+        for name, K in (("torus", torus_3x3()), ("sphere", sphere()),
+                        ("wedge", wedge_circle_sphere()),
+                        ("torus v S3", torus_wedge_sphere3())):
+            for p in range(1, len(K.levels) - 1):
+                for _cochain, zero in K.bocksteins(p):
+                    self.assertTrue(zero, (name, p))
+
+    def test_the_bockstein_is_representative_independent(self):
+        K = rp2()
+        a = K.cohomology_basis(1)[0]
+        base, _ = K.bockstein(1, a)
+        rng = random.Random(4)
+        cols = K.coboundary_columns(0)
+        for _ in range(5):
+            x = rng.getrandbits(len(K.levels[0]))
+            y, shift = x, 0
+            while y:
+                bit = y & -y
+                y ^= bit
+                shift ^= cols[bit.bit_length() - 1]
+            other, _ = K.bockstein(1, a ^ shift)
+            self.assertEqual(K.reduce(other ^ base, 1), 0)
+
+    def test_a_non_cocycle_is_refused(self):
+        K = rp2()
+        with self.assertRaises(RuntimeError):
+            K.bockstein(1, 1 << 0)                  # a single edge is not a cycle
+
+
+class TestBocksteinArtifact(unittest.TestCase):
+    PATH = os.path.join(HERE, "output", "bockstein.json")
+
+    def load(self):
+        if not os.path.exists(self.PATH):
+            self.skipTest("artifact not built yet")
+        with open(self.PATH, encoding="utf-8") as fh:
+            return json.load(fh)
+
+    def test_class_counts_follow_the_betti_numbers(self):
+        a = self.load()
+        total = 0
+        for name in C.BOARD_ORDER:
+            for tag in ("delta", "M"):
+                row = a["boards"][name][tag]
+                betti = C.EXPECTED_BETTI[(name, tag)]
+                expect = sum(betti[p] for p in range(1, len(betti) - 1))
+                self.assertEqual(row["classes"], expect, (name, tag))
+                self.assertEqual(sum(d["classes"] for d in row["degrees"]), expect)
+                total += expect
+        self.assertEqual(total, 2536)
+
+    def test_no_class_is_detected_as_two_torsion(self):
+        a = self.load()
+        for name in C.BOARD_ORDER:
+            for tag in ("delta", "M"):
+                self.assertEqual(a["boards"][name][tag]["bockstein_nonzero"], 0,
+                                 (name, tag))
+
+
 class TestArtifact(unittest.TestCase):
     PATH = os.path.join(HERE, "output", "cohomology-ring.json")
 

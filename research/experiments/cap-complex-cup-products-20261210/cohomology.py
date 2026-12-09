@@ -322,6 +322,69 @@ class Complex:
             out ^= pc
         return out
 
+    # -- the first Steenrod square ----------------------------------------
+    def integer_coboundary(self, v, p):
+        """delta_p over Z on the 0/1 lift of ``v``, as {face index: integer}.
+
+        A (p+1)-face tau with vertices w_0 < ... < w_{p+1} has tau minus w_i as
+        its i-th face and the sign (-1)^i.  Over F_2 the signs vanish, which is
+        why nothing else in this module carries them; the Bockstein needs them
+        because halving a cochain is only possible with consistent orientations.
+        """
+        acc = {}
+        cols = self.coboundary_columns(p)
+        levels_next = self.levels[p + 1]
+        x = v
+        while x:
+            bit = x & -x
+            x ^= bit
+            sigma = self.levels[p][bit.bit_length() - 1]
+            cof = cols[bit.bit_length() - 1]
+            while cof:
+                b2 = cof & -cof
+                cof ^= b2
+                j = b2.bit_length() - 1
+                tau = levels_next[j]
+                missing = tau & ~sigma
+                if missing == 0 or missing & (missing - 1):
+                    raise RuntimeError("%s: a coface differs by more than a vertex"
+                                       % self.name)
+                i = bin(tau & (missing - 1)).count("1")
+                acc[j] = acc.get(j, 0) + (1 if i % 2 == 0 else -1)
+        return acc
+
+    def bockstein(self, p, v):
+        """Sq^1 of a p-cocycle, as a (p+1)-cochain over F_2, and whether it vanishes.
+
+        ``beta([z]) = (1/2) delta_Z(z~) mod 2`` for the 0/1 lift ``z~``.  A
+        non-zero value proves the integral cohomology has 2-torsion; zero says
+        this class is the reduction of an integral class, which is not the same
+        as the integral cohomology being torsion-free.  The calibration is exact
+        in both directions: RP^2 has 2-torsion in H^1 and beta(a) = a^2 != 0,
+        the torus is torsion-free and beta is identically zero.
+        """
+        if p + 1 >= len(self.levels):
+            return 0, True
+        if self.delta(p, v):
+            raise RuntimeError("%s: the Bockstein needs a cocycle" % self.name)
+        acc = self.integer_coboundary(v, p)
+        out = 0
+        for j, value in acc.items():
+            if value % 2:
+                # impossible if the sign rule is right: the lift of a mod 2
+                # cocycle has an even coboundary
+                raise RuntimeError("%s: the integer lift of a cocycle is not even"
+                                   % self.name)
+            if (value // 2) % 2:
+                out |= 1 << j
+        if self.delta(p + 1, out):
+            raise RuntimeError("%s: the Bockstein is not a cocycle" % self.name)
+        return out, self.reduce(out, p) == 0
+
+    def bocksteins(self, p):
+        """[(cochain, whether it is the zero class)] for a basis of H^p."""
+        return [self.bockstein(p, c) for c in self.cohomology_basis(p)]
+
     def product_matrix(self, p, q):
         """The matrix of the product map H^p (x) H^q -> H^{p+q}, over F_2.
 

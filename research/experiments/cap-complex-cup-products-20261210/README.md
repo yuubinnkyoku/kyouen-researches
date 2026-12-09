@@ -140,6 +140,30 @@ identity and a cross-implementation check of two different round-60 and
 round-67 code paths — not an independent discovery, and not a statement about
 `H^0` of anything.
 
+## The integral question: no 2-torsion is detected
+
+Everything above is over `F_2`, which leaves open whether the ring statement
+rests on 2-torsion. The Bockstein of the coefficient sequence
+`0 -> Z/2 -> Z/4 -> Z/2 -> 0` settles that at the resolution of `Sq^1`, and it
+is cheap: `(1/2) delta_Z(z~) mod 2` for the 0/1 lift `z~` of a mod 2 cocycle, so
+one integer coboundary per class and a halving — no integral linear algebra, and
+no Smith normal form.
+
+On all eight complexes, all **2,536** positive-degree classes have a vanishing
+Bockstein (`H^0` is excluded: its Bockstein is zero because the unit class
+lifts). So no class is detected as 2-torsion, and the mod 2 ring above is the
+reduction of integral classes wherever `Sq^1` can tell.
+
+The calibration is two-sided, which is the only reason a zero result means
+anything: `RP^2` has `H^1(;Z) = Z/2` and its Bockstein is non-zero — in fact
+`Sq^1 a = a^2`, which the tests check as cochains and not merely as a verdict —
+while the torus, `S^2`, `S^1 v S^2` and `T^2 v S^3` have torsion-free
+cohomology and an identically zero Bockstein.
+
+Limits: this probes 2-torsion only. Odd torsion is invisible to `Sq^1`, and
+vanishing is necessary, not sufficient, for the integral cohomology to be
+torsion-free.
+
 ## Why the Massey family cannot help next
 
 The standard next invariant after the cup product is the Massey product family,
@@ -170,7 +194,8 @@ Massey family.
   `Delta(H(3,4))` is a wedge needs a different invariant, and by the section
   above it cannot be a triple Massey product.
 - Everything is over `F_2`. The criterion holds over any field, but the odd
-  primary structure is not computed.
+  primary structure is not computed; the Bockstein section rules out hidden
+  2-torsion and says nothing about odd torsion.
 - The asymmetric calibration is a *zero*. There is no fixture in this round
   whose asymmetric product is known to be non-zero by hand; the two non-zero
   asymmetric rows in the artifact are 1x1 matrices, so they do not exercise a
@@ -182,7 +207,8 @@ Massey family.
 
 ## Reproduction
 
-    python run.py --write        # ~2.5 min, writes output/cohomology-ring.json
+    python run.py --write        # ~2.5 min, output/cohomology-ring.json
+    python bockstein.py --write  # ~20 s, output/bockstein.json
     python -m unittest test_cohomology
 
 `run.py` gates every complex: the `F_2` Betti numbers computed here equal round
@@ -197,7 +223,11 @@ The artifact is canonical JSON with no timings and the construction is seeded,
 so two consecutive runs are byte-identical: sha256
 `fceafe1458be282a4d95fd7e3d2146eed3108db448acd2084d0bca7dd3494be9`.
 
-`test_cohomology.py` has 27 tests. Its oracles are a from-scratch dense
+The Bockstein artifact is canonical JSON as well, sha256
+`fcd54eacd766fefb5202370f4ee67ffb122502d929ae529a46f9279cf6df7889`.
+
+`test_cohomology.py` has 34 tests. Its oracles are a from-scratch dense
 elimination on the transpose (for `dim ker = f_p - rank`), the Leibniz rule on
-random cochains, the hand-expanded formula, subdivision invariance, and five
-fixtures with known rings including two live-but-zero controls.
+random cochains, the hand-expanded formula, subdivision invariance, the
+Bockstein on a space with 2-torsion and on four without, and five fixtures with
+known rings including two live-but-zero controls.

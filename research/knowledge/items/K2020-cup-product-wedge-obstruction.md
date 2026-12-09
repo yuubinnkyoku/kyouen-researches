@@ -26,7 +26,13 @@ artifacts:
   note: "ビットマスク コチェイン・delta の列・核/像/剰余・類の座標・Alexander–Whitney 積・積写像の行列・重心細分"
 - path: research/experiments/cap-complex-cup-products-20261210/test_cohomology.py
   role: verifier
-  note: "27 テスト。転置行列の稠密消去による dim ker = f_p - rank、Leibniz 則のランダム検査、単体 1 個での公式手展開、重心細分不変性、既知環（T²・RP²・S²・S¹∨S²・T²∨S³）"
+  note: "34 テスト。転置行列の稠密消去による dim ker = f_p - rank、Leibniz 則のランダム検査、単体 1 個での公式手展開、重心細分不変性、既知環（T²・RP²・S²・S¹∨S²・T²∨S³）、2-torsion のある RP² と無い 4 複体での Bockstein"
+- path: research/experiments/cap-complex-cup-products-20261210/bockstein.py
+  role: solver
+  note: "0 → Z/2 → Z/4 → Z/2 → 0 の Bockstein を (1/2)δ_Z(z~) mod 2 で全 8 複体に適用するドライバ"
+- path: research/experiments/cap-complex-cup-products-20261210/output/bockstein.json
+  role: data
+  note: "8 複体・正次数 2,536 類の Bockstein。全類で 0（2-torsion 検出なし）。canonical JSON、sha256 fcd54eacd766fefb5202370f4ee67ffb122502d929ae529a46f9279cf6df7889"
 - path: research/experiments/cap-complex-cup-products-20261210/README.md
   role: proof
   note: "判定定理の証明・積の定義・較正表・結果表・限界"
@@ -92,6 +98,26 @@ artifacts:
   だから、積の rank はすべて不変でなければならない。しかし細分のセルは面束の鎖なので、
   頂点数の構造はもとのセルと無関係である。分割位置の誤りは貼り替え（relabelling）では
   生き残り、細分では死ぬ。この検査が上の「パターン対写像」の欠陥も検出した。
+
+## 整係数の問い：2-torsion は検出されない
+
+上の計算はすべて `F_2` 上なので、環の主張が 2-torsion に乗っているかが残る。
+`0 → Z/2 → Z/4 → Z/2 → 0` の Bockstein が `Sq¹` の解像度でそれを決着させる。
+計算は安い：mod 2 コサイクルの 0/1 リフト `z~` に対し `(1/2)δ_Z(z~) mod 2`。
+類ごとに 1 回の整係数コバウンダリと 2 での割り算だけで、整係数線型代数も
+Smith 標準形も要らない。
+
+8 複体すべて、正次数の類 **2,536 個**すべてで Bockstein が消える（`H⁰` は除く：
+単位類はリフトを持つので Bockstein は定義から 0）。したがって 2-torsion として
+検出される類は無く、上の mod 2 の環は `Sq¹` が見る限り整係数類の reduction である。
+
+較正は両方向に効く（これが無いと 0 という結果に意味が無い）：`RP²` は
+`H¹(;Z) = Z/2` で Bockstein が非零、しかも `Sq¹a = a²` が**コチェインとして**
+一致する（テストで固定）。一方トーラス・`S²`・`S¹∨S²`・`T²∨S³` は整係数
+コホモロジーが torsion-free で Bockstein は恒等的に 0。
+
+限界：これは 2-torsion のみ。奇数 torsion は `Sq¹` では見えない。消えることは
+整係数コホモロジーが torsion-free であるための必要条件であって十分条件ではない。
 
 ## Massey 積では次に進めない
 
