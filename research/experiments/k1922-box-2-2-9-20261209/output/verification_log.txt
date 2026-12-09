@@ -122,3 +122,22 @@ all 15 measured boxes (incl. reruns): orbit_constant=True, 0 violations
 
 === Addendum 5: determinism reruns (2,3,6)/(3,3,4) ===
 census/grundy/guard x both boxes: byte-identical (ex-runtime): True (6/6)
+
+=== Addendum 6: closed forms for the remaining 6 involutions (closed_form_verify.js, K1925 theorems 6-10) ===
+7 sigma entries (yz-flip and anti-transpose-z-flip verified as conjugates) x m=2..16 (even-only sigmas on even m):
+77/77 cases: brute dangerous quad SET == classified family SET (setEq=true) AND count == closed form (countOk=true)
+ALL_CLASSIFIED_AND_CLOSED: true
+closed forms verified:
+  antipodal: odd m^2+m-1-8*floor((m-1)/6), even m^2+m-8*floor((m+2)/6)
+  xz-flip=yz-flip: odd m^2+2m-2-8*floor((m-1)/6), even m^2-8*floor((m+2)/6)
+  z-flip (even): m^3-4m^2+7m
+  transpose-z-flip=anti-transpose-z-flip (even): m^3/2-m^2+5m-4*floor((m+2)/6)
+  z-halfturn (even): 4|m: m(4m^2-13m+4)/4, m=2 mod 4: (m-2)^2(4m+3)/4+3m
+determinism: 2nd run (closed_form_verify_rerun.log) byte-identical to 1st run (ex node UNDICI warning lines)
+calibration: all_count.js m=2..9 all 10 involutions match published tables (K1922 discovery 5 / K1925); m=10..16 new determinations
+bug disclosure: initial xz w-rectangle family had 4th point height w instead of -w (caught by setEq=false at m=2,
+classified=8 vs brute=4); initial 0-t rectangle family ran for even m where centered Z=0 is not in Zr (caught by
+classified=brute+2m at even m). Both fixed; final script produced the published logs.
+reproduction: run with the repo-published scripts/boxlib.js (sha256 385fb123..., superset of the local
+stripped copy used during development: same points/forbidden/collinear4/concyclic4Exact/coplanar4)
+produces a log identical to closed_form_verify.log (77/77 setEq=true countOk=true)

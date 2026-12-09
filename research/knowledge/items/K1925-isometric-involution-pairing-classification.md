@@ -1,10 +1,10 @@
 ---
 id: K1925
-title: "等長対合ペアリングの完全分類による全系否定: (2,2,m)の不動点なし等長対合はm=2で13個・奇数m≥3で6個・偶数m≥4で9個と完全に列挙され、そのすべてが明示的な危険矩形（共円4点組で対{p,σ(p)}を含む）により補題Aの条件を満たさない。ゆえに等長対合ペアリングはいかなる(2,2,m)でも後手勝ちを証明しない。さらにx-flip/y-flipの危険組数=m(2m−1)（危険組=相異なる2つのx辺の和集合そのもの）・xy-flip=m²（対角対の和集合+スライス正方形）が証明済み閉形式"
+title: "等長対合ペアリングの完全分類による全系否定: (2,2,m)の不動点なし等長対合はm=2で13個・奇数m≥3で6個・偶数m≥4で9個と完全に列挙され、そのすべてが明示的な危険矩形（共円4点組で対{p,σ(p)}を含む）により補題Aの条件を満たさない。ゆえに等長対合ペアリングはいかなる(2,2,m)でも後手勝ちを証明しない。さらに全10対合の危険組数が閉形式で確定: x-flip/y-flip=m(2m−1)・xy-flip=m²（定理4・5）・antipodal・xz/yz-flip（定理6・7）・偶数m専用3対合とz-halfturn（定理8-10）"
 kind: proposition
 status: proved
 topics: [higher-dimensional, pairing, strategy, symmetry, guard]
-aliases: [isometric involution pairing classification, box isometry group D4xC2, fixed-point-free involution census, dangerous quad explicit family, pairing universal negative, lemma C rectangle family, dangerous count closed form, edge union classification]
+aliases: [isometric involution pairing classification, box isometry group D4xC2, fixed-point-free involution census, dangerous quad explicit family, pairing universal negative, lemma C rectangle family, dangerous count closed form, edge union classification, antipodal trapezoid family, vertical pair-of-pairs concyclic]
 relations:
 - type: depends_on
   target: K1922
@@ -31,6 +31,21 @@ artifacts:
 - path: research/experiments/k1922-box-2-2-9-20261209/output/pairing_closed_form.json
   role: data
   note: 分類検証結果（m=2..12・ALL_CLASSIFIED: true・数式一致）
+- path: research/experiments/k1922-box-2-2-9-20261209/scripts/closed_form_verify.js
+  role: code
+  note: 定理6-10の分類の機械検証（残り6対象7σ記述・危険組「集合」が分類族集合と全等しいことをm=2..16で全数比較・閉形式とも照合）
+- path: research/experiments/k1922-box-2-2-9-20261209/scripts/all_count.js
+  role: code
+  note: 全10不動点なし対合の危険組数 m=2..16（z-halfturn/z-flip/transpose系は偶数mのみ）。m=2..9は公表値と完全一致較正
+- path: research/experiments/k1922-box-2-2-9-20261209/output/closed_form_verify.log
+  role: data
+  note: 定理6-10分類検証結果（m=2..16・77/77 setEq=true countOk=true・ALL_CLASSIFIED_AND_CLOSED: true）
+- path: research/experiments/k1922-box-2-2-9-20261209/output/closed_form_verify_rerun.log
+  role: data
+  note: 決定論性再実行（1回目と内容byte-identical・node警告行除く）
+- path: research/experiments/k1922-box-2-2-9-20261209/output/all_count.log
+  role: data
+  note: 全10対合×m=2..16の危険組数表（m=10..16は新規確定値）
 - path: research/experiments/k1922-box-2-2-9-20261209/MANIFEST-sha256.txt
   role: manifest
   note: 実験dir全ファイルのsha256ピン
@@ -39,7 +54,7 @@ scope: >-
   B_m={0,1}×{0,1}×{0..m−1}（m≥2）における、boxの等長変換であって
   不動点なし対合であるものの完全分類と、補題A（K1922）のペアリング
   条件を満たすものが存在しないことの全称証明。全てのm≥2が対象
-  （有限計算はm=2..12で機械検証・群の分類と明示的矩形族は全mで証明）。
+  （有限計算はm=2..16で機械検証・群の分類と明示的矩形族は全mで証明）。
 ---
 
 ## 命題（全称・証明済み）
@@ -53,8 +68,8 @@ scope: >-
 証明: B_mは直方体[0,1]²×[0,m−1]の整数点全体であり、等長変換は
 B_mの凸包（この直方体）をそれ自身に写す。よってIsom(B_m)は直方体の
 等長群の部分群で、逆に直方体の等長変換は整数点集合B_mを保つ
-（B_m=直方体内の整数点全体）。m≥3ではz辺の長さm−1≥2が他の辺（長さ1）
-と異なるためz軸は固定され、群は(x,y)正方形のD4とz反転C2の直積。∎
+（B_m=直方体内の整数点全体）。m≥3ではz辺の長さm−1≥2が他の辺（長さ1）と
+異なるためz軸は固定され、群は(x,y)正方形のD4とz反転C2の直積。∎
 
 ### 定理2（不動点なし等長対合の完全分類）
 
@@ -107,7 +122,7 @@ g(∅)=0の戦略の正体（m=2,3,4,5,7,8で成立）は引き続き未解決�
 
 ## 数表（有限確定値・危険組数）
 
-公表7対合（m=2..9・z-halfturnは偶数mのみ）:
+公表7対合（m=2..16・z-halfturnは偶数mのみ）:
 
 | m | x | y | xy | xz | yz | antipodal | z-half |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -119,6 +134,13 @@ g(∅)=0の戦略の正体（m=2,3,4,5,7,8で成立）は引き続き未解決�
 | 7 | 91 | 91 | 49 | 53 | 53 | 47 | — |
 | 8 | 120 | 120 | 64 | 56 | 56 | 64 | 312 |
 | 9 | 153 | 153 | 81 | 89 | 89 | 81 | — |
+| 10 | 190 | 190 | 100 | 84 | 84 | 94 | 718 |
+| 11 | 231 | 231 | 121 | 133 | 133 | 123 | — |
+| 12 | 276 | 276 | 144 | 128 | 128 | 140 | 1272 |
+| 13 | 325 | 325 | 169 | 177 | 177 | 165 | — |
+| 14 | 378 | 378 | 196 | 180 | 180 | 194 | 2166 |
+| 15 | 435 | 435 | 225 | 237 | 237 | 223 | — |
+| 16 | 496 | 496 | 256 | 232 | 232 | 248 | 3280 |
 
 偶数m≥4の追加3対合:
 
@@ -129,6 +151,8 @@ g(∅)=0の戦略の正体（m=2,3,4,5,7,8で成立）は引き続き未解決�
 | 8 | 312 | 228 | 228 |
 | 10 | 670 | 442 | 442 |
 | 12 | 1,236 | 772 | 772 |
+| 14 | 2,058 | 1,238 | 1,238 |
+| 16 | 3,184 | 1,860 | 1,860 |
 
 m=2立方体の13不動点なし等長対合: 単座標反転7個（危険組6,6,4,4,4,6,6）・
 座標置換入り6個（すべて危険組10）。**全13個が危険**。
@@ -160,6 +184,7 @@ x成分なし）ゆえ矩形=共円=禁止組（4点distinct）。個数はx辺2
 （z<z'）、(III) zスライス正方形A_z∪B_z。個数は2C(m,2)+m=m²。**
 （A_z={(0,0,z),(1,1,z)}・B_z={(0,1,z),(1,0,z)}はzスライスの2対角対。）
 
+
 証明: 対角線{(τ,τ,z)}・{x+y=1,z固定}は箱内に2点しか持たないため
 共線4点組なし。Qが対A_zを含み共円とする（B_z側はr90: (x,y)→(1−y,x)
 がσと可換なbox等長変換でA↔Bを移すので対称）。P1=(0,0,z),
@@ -182,6 +207,101 @@ A∩B=型IIIのみなので、2(C(m,2)+m)−m=m²。∎
 （ALL_CLASSIFIED: true・数式 m(2m−1)/m² とも全一致）。外挿検証
 pairing_ext.jsはm=10..14でも数式全一致。
 
+### 定理6（antipodalの危険組の完全分類・閉形式）
+
+**antipodalの危険組数は 奇数m: m²+m−1−8⌊(m−1)/6⌋、
+偶数m: m²+m−8⌊(m+2)/6⌋。**危険組は次の2族（+鏡像）の和集合:
+**(ORG)** 等ノルムの相異なる2対の和集合{P,−P}∪{Q,−Q}（|P|=|Q|）。
+**(TRAP)** 対A_z={(1,1,z),(−1,−1,−z)}と同種列内extras
+(1,1,h),(−1,−1,h+2z)（h∈Zr・h+2z∈Zr・h∉{z,−z,−3z}）。B列側も対称。
+
+証明: centered座標で対は{P,−P}（A_z: P=(1,1,z)型・B_z: P=(1,−1,z)型）。
+Qを対{P,−P}を含む禁止組とする。extrasがA型・B型の混合なら、共面性から
+平面は原点を含み、4点は{±P,±Q}形（Qの対がもう1つのantipodal対）となり
+ORG（円条件は|P|=|Q|のみ）。extrasが対と同種列（例: A列）なら2D問題
+（列内座標s=±1・高さ）に帰着し、円の中心の連立からh2=h+2zが強制される
+（もう一方の解h2=−zは4点distinctで退化）。extrasが3点同列は共線。
+h=−zのTRAPはA_z∪A_{−z}=ORGに一致するためTRAPからは除外。個数:
+ORGは等ノルム類ごとの対ペア（|z|>0の類4対→6・|z|=0（奇数m）の類
+2対→1）、TRAPはzごとに候補m−|z|（z≠0）/m−1（z=0）から除外
+1+2[3|z|≤m−1]個。和を閉じると上の閉形式（算術は機械検証で確認）。∎
+
+### 定理7（xz-flip=yz-flipの危険組の完全分類・閉形式）
+
+**xz-flip（よって共役なyz-flipも）の危険組数は 奇数m:
+m²+2m−2−8⌊(m−1)/6⌋、偶数m: m²−8⌊(m+2)/6⌋。**危険組は次の3族:
+**(within-slab)** 各スライブY内の対{(1,Y,z),(−1,Y,−z)}とextras
+(1,Y,h),(−1,Y,h+2z)（h∉{z,−3z}・h=−zは2対長方形として有効）。
+**(cross w-rect)** {(1,Y,w),(−1,Y,−w),(1,−Y,w),(−1,−Y,−w)}
+（w∈Zr・2対・w=0はZ=0正方形）。**(cross 0-t)** 奇数mのみ:
+{(1,Y,0),(−1,Y,0),(1,−Y,t),(−1,−Y,t)}（t∈Zr∖{0}・1対・矩形）。
+
+証明: 対を含むQのextrasの所在で場合分け。両方が同スライブなら定理6と
+同じ2D解析でh2=h+2z。両方が反対スライブなら、共面性はc=d+2z（extras
+(1,−Y,c),(−1,−Y,d)）で、z≠0のとき第4の等距離制約が
+c²−8cz+8z²=0、すなわちc/z=4±2√2（無理数）を要求し整数解なし。
+z=0のときはc=d（0-t族）で矩形として共円。1点ずつの場合は3点同スライブ
+で共線か、平面がスライブ平面になり不成立。w-rectは2対を含み矩形。
+yz-flipは(x,y)入れ替えでxz-flipに共役なので同数。個数の算術は
+機械検証で確認。∎
+
+### 定理8（z-flipの危険組の完全分類・閉形式・偶数m）
+
+**z-flip（偶数m）の危険組数は m³−4m²+7m。**対は対称垂直対
+V_{c,z}={(X,Y,z),(X,Y,−z)}（z∈Zr・z>0）。危険組は次の2族:
+**(collinear)** ある列の4点で対称対を含むもの（C(m,4)−16C(m/2,4)個/列）。
+**(pair-of-pairs)** 相異なる列の対称垂直対2個の和集合。
+
+証明: 対を含むQでextrasが同列ならcollinear。1点ずつなら3点同列で
+禁止組外。両方が他列なら、円の中心は対の垂直二等分面（Z=0）上にあり、
+extras (c),(c')についてc²=c'²すなわちc'=−c、extrasも対称垂直対。
+2つの平行な垂直直線は常に共面で、中心(s0,0)の方程式
+(s2−s0)²+w²=(s1−s0)²+z²はs0について常に可解、よって**異なる列の
+対称垂直対2個は常に共円**（3点同線もない）。個数:
+4[C(m,4)−16C(m/2,4)] + [C(2m,2)−4C(m/2,2)] = m³−4m²+7m。∎
+
+### 定理9（transpose∘z-flip=anti-transpose∘z-flipの完全分類・閉形式・偶数m）
+
+**transpose∘z-flip（偶数m）の危険組数は m³/2−m²+5m−4⌊(m+2)/6⌋**
+（anti-transpose∘z-flipはy-flip共役で同数）。対はA列の対称垂直対
+（A_z^V={(1,1,z),(1,1,−z)}等）とB対角対D_z={(1,−1,z),(−1,1,−z)}
+（=antipodalのB対）。危険組は次の4族: **(V-collinear)** A列内4点
+（対称対含有・C(m,4)−16C(m/2,4)個/列×2列）。**(V-concyclic)**
+A垂直対+他列の対称対（定理8と同じ理由で常に共円・5m²/4個）。
+**(D-inB)** B平面内の2D台形族（定理6のTRAPと同じ (z,h)族・B列）。
+**(D-crossORG)** D_z∪A_w^anti（A_w^anti={(1,1,w),(−1,−1,−w)}・|w|=|z|・
+2m個・ORG型で円条件は|z|=|w|）。
+
+証明: A垂直対を含む組は定理8の解析と同一（extrasは対称対、他列）。
+D対を含む組は定理6の解析で、extrasはB列内TRAP型・またはA列の
+antipodal対（共面性がextrasを−(1,1,h)に強制し、円条件が|z|=|h|）。
+族間の重なりは不存在を順に確認（A列点とB列点の混在は共面しない等）。
+個数の算術は機械検証で確認。∎
+
+### 定理10（z-halfturnの危険組の完全分類・閉形式・偶数m）
+
+**z-halfturn σ(z)=(z+m/2) mod m（偶数m）の危険組数は
+4|m: m(4m²−13m+4)/4、m≡2 (mod 4): (m−2)²(4m+3)/4+3m。**
+対はH_{c,z}={(X,Y,z),(X,Y,z+m)}（z∈Zr・z<0）。危険組は次の2族:
+**(collinear)** 列内4点でhalfturn対{z,z+m}を含むもの
+（C(m,4)−16C(m/2,4)個/列）。**(concyclic)** 対H_{c1,z}と他列のextras
+(c, c')でc'=2z+m−c≠cのもの（中心の高さはz+m/2に強制される）。
+
+証明: collinear側は定理8と同一の組合せ論。concyclic側: 対の垂直二等分
+面は高さz+m/2で、extrasが同列c²=c'²からc'=2z+m−c（c≠c'）、このとき
+中心(s0, z+m/2)の方程式はs0について常に可解で共円（2点ずつの2列は
+常に共面・3点同線なし）。extrasがhalfturn対になるのはc=zのときで、
+その組は両側から二重計上される。個数: collinear 4[C(m,4)−16C(m/2,4)]
++ concyclic 12S(m)−3m、ただしS(m)=Σ_t n_t（n_tは対の位相tごとの
+c候補数）= 3q²−q（m=4q）/ 3q²+3q+1（m=4q+2）。閉じると上の
+閉形式（算術は機械検証で確認）。∎
+
+**機械検証（定理6-10）**: closed_form_verify.jsがm=2..16（偶数限定
+対合は偶数m）の全77ケースで「危険組の集合 == 分類族の集合」（全等）
+かつ閉形式との一致を確認（**ALL_CLASSIFIED_AND_CLOSED: true・
+77/77 setEq=true countOk=true**・2回実行で内容byte-identical）。
+較正: all_count.jsのm=2..9の全10対合は公表値と完全一致。
+
 ## 注記: z-halfturnの位置づけ
 
 z-halfturn σ(z)=(z+m/2) mod m（偶数m）はm>2では**等長変換ではない**
@@ -190,6 +310,8 @@ z-halfturn σ(z)=(z+m/2) mod m（偶数m）はm>2では**等長変換ではな�
 すべて危険）。m=2ではz-flipと一致し立方体13対合に含まれる。
 定理3の対象は等長対合のみであり、z-halfturnが禁止族を保存するかは
 未証明（保存しない場合は補題A自体が適用不能で、否定はさらに強い）。
+定理10はこのz-halfturnの危険組数の閉形式である（等長性は不要・
+対合と禁止組の定義のみを使用）。
 
 ## 実装と検証
 
@@ -202,18 +324,27 @@ z-halfturn σ(z)=(z+m/2) mod m（偶数m）はm>2では**等長変換ではな�
 - 決定論性: 追加対合を2回に分けて導入した2回の再実行で
   per_m/cube_m2/extra_evenが完全一致（jq正規化diff・
   verification_log.txt）。
+- closed_form_verify.js（定理6-10）: 各対合の分類族を明示構築し、
+  危険組集合との全等（集合として）と閉形式個数をm=2..16で検証。
+  決定論性: 2回の実行で内容byte-identical（node警告行を除く）。
+- all_count.js: 全10対合×m=2..16の危険組数。m=2..9は公表値と
+  完全一致（較正）・m=10..16は新規確定値。
 - バグ開示: 初回実装のMap値型不一致（像を点配列で格納しキー文字列と
   比較して全ゼロ）は自明に誤りと判別し修正、m=4較正で確認。
+  closed_form_verify.jsの初期版2件のバグ（w長方形の4点目の高さ、
+  0-t族の偶数mでの誤生成）はsetEq=false/個数不一致として検証器が
+  捕捉し修正済み（詳細はverification_log.txt）。
 
 ## エピステミック状態
 
-- 定理1-5は全称命題で証明済み（群論の場合分け+明示的矩形の幾何学的
+- 定理1-10は全称命題で証明済み（群論の場合分け+明示的矩形の幾何学的
   証明+整合同定の代数的証明+機械検証）。m=2の13対合は有限全列挙
   （単一の有限ケース）。
-- 数表の危険組数は有限確定値。定理4・5によりx/y-flip=m(2m−1)・
-  xy-flip=m²は全m≥2で確定（m=2..12で分類集合の機械検証・
-  m=13,14は個数のみ外挿検証）。antipodal・xz/yz-flipの閉形式は
-  未解決（数表は非単調で自明でない）。
+- 数表の危険組数は有限確定値。**全10対合の危険組数閉形式が確定**
+  （定理4: x/y-flip=m(2m−1)・定理5: xy-flip=m²・定理6: antipodal・
+  定理7: xz/yz-flip・定理8: z-flip=m³−4m²+7m・定理9: transpose系・
+  定理10: z-halfturn。分類集合の機械検証はm=2..16・m=17以降は
+  個数外挿未実施）。
 - 等長でない一般の不動点なし対合で補題Aを満たすものが(2,2,m)に存在するかは
   未解決（補題Aは禁止族の保存を要求し、探索空間は大きい）。g(∅)列の
   予測子も未解決。

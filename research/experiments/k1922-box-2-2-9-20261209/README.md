@@ -142,6 +142,52 @@ Addendum 4と同じn=36スタックで36点箱の残り2件を計算した。
   （*_rerun.json 6件・verification_log.txt）。
 
 
+## Addendum 6: 残り6対合の危険組数閉形式（K1925定理6-10・証明済み・closed_form_verify.js）
+
+定理4・5で残っていた「antipodal・xz/yz-flip（奇偶両方）・偶数m専用
+3対合（z-flip・transpose/anti-transpose∘z-flip）・z-halfturn」の危険組数
+閉形式をすべて導出・証明した（合計6対象・yzとanti-transposeは共役で同数）。
+座標系はcentered (X,Y,Z)=(2x−1,2y−1,2z−(m−1))・Zr={−(m−1)+2i}。
+
+| 対合σ | 危険組数の閉形式（定理） |
+|---|---|
+| antipodal（定理6） | 奇数m: m²+m−1−8⌊(m−1)/6⌋ / 偶数m: m²+m−8⌊(m+2)/6⌋ |
+| xz-flip = yz-flip（定理7） | 奇数m: m²+2m−2−8⌊(m−1)/6⌋ / 偶数m: m²−8⌊(m+2)/6⌋ |
+| z-flip（定理8・偶数m） | m³−4m²+7m |
+| transpose∘z-flip = anti-transpose∘z-flip（定理9・偶数m） | m³/2−m²+5m−4⌊(m+2)/6⌋ |
+| z-halfturn（定理10・偶数m） | 4\|m: m(4m²−13m+4)/4 / m≡2: (m−2)²(4m+3)/4+3m |
+
+分類の骨子（証明はK1925 item本文）:
+
+- **定理6 antipodal**: 2族。ORG（等ノルム対ペア{P,−P}∪{Q,−Q}・円条件は
+  |P|=|Q|のみ）+ TRAP（同種列内台形 (z,h): extrasが(1,1,h),(−1,−1,h+2z)、
+  h∉{z,−z,−3z}、h=−zはORGに一致）。2D化した円の中心条件がh2=h+2zを強制。
+- **定理7 xz/yz**: 3族。within-slab台形 (Y,z,h)（h∉{z,−3z}・h=−zは2対長方形
+  として許容）+ cross-slab w長方形（2対・w∈Zr・w=0はZ=0正方形）+
+  cross-slab 0-t長方形（奇数mのみ・1対）。cross-slabでz≠0のextrasは
+  共円にならない: 第4制約がc²−8cz+8z²=0 ⟺ c/z=4±2√2（無理数）。
+- **定理8 z-flip**: 2族。列内4点共線（対称対{z,−z}を含むC(m,4)選択:
+  C(m,4)−16C(m/2,4)/列）+ 対称垂直対×対称垂直対（異なる列なら
+  **常に**共円: 中心Z=0・s0は常に可解・平行2直線は常に共面）。
+  個数 4[C(m,4)−16C(m/2,4)] + 3m²/2 = m³−4m²+7m。
+- **定理9 transpose∘z-flip**: 4族。V-collinear（A列内）+ V-concyclic
+  （A垂直対+他列の対称対・5m²/4）+ D-inB（B平面2D台形族）+ D-crossORG
+  （B対角対+antipodal A対・|z|=|w|・2m個）。anti-transposeはy-flip共役。
+- **定理10 z-halfturn**: 2族。列内4点共線（halfturn対{z,z+m}を含む）+
+  concyclic（対{z,z+m}+他列extras (c, 2z+m−c)・中心高さはz+m/2に強制）。
+  concyclic個数は12S(m)−3m、S(m)=3q²−q（m=4q）/3q²+3q+1（m=4q+2）。
+
+**機械検証（closed_form_verify.js）**: m=2..16（偶数限定対合は偶数m）の
+全77ケースで「危険組の**集合** == 分類族の集合」（全等）かつ閉形式と
+一致: **77/77 setEq=true countOk=true・ALL_CLASSIFIED_AND_CLOSED: true**。
+2回の実行で内容byte-identical（node警告行を除く・決定論性）。
+較正: all_count.jsのm=2..9の全10対合の値は公表数表（K1922/K1925）と
+完全一致。m=10..16は新規確定値。
+
+追加ファイル: scripts/closed_form_verify.js・scripts/all_count.js・
+output/closed_form_verify.log・output/closed_form_verify_rerun.log・
+output/all_count.log（MANIFEST 57ファイル）。
+
 ## 実装
 
 - `boxlib.js`: 禁止組のBigInt厳密列挙（concyclic4は整数化した外接円判定・

@@ -1,0 +1,28 @@
+m=2: x-flip=6 y-flip=6 xy-flip=4 xz-flip=4 yz-flip=4 antipodal=6 z-halfturn=6 z-flip=6 transpose-z-flip=10 anti-transpose-z-flip=10
+m=3: x-flip=15 y-flip=15 xy-flip=9 xz-flip=13 yz-flip=13 antipodal=11
+m=4: x-flip=28 y-flip=28 xy-flip=16 xz-flip=8 yz-flip=8 antipodal=12 z-halfturn=16 z-flip=28 transpose-z-flip=32 anti-transpose-z-flip=32
+m=5: x-flip=45 y-flip=45 xy-flip=25 xz-flip=33 yz-flip=33 antipodal=29
+m=6: x-flip=66 y-flip=66 xy-flip=36 xz-flip=28 yz-flip=28 antipodal=34 z-halfturn=126 z-flip=114 transpose-z-flip=98 anti-transpose-z-flip=98
+m=7: x-flip=91 y-flip=91 xy-flip=49 xz-flip=53 yz-flip=53 antipodal=47
+m=8: x-flip=120 y-flip=120 xy-flip=64 xz-flip=56 yz-flip=56 antipodal=64 z-halfturn=312 z-flip=312 transpose-z-flip=228 anti-transpose-z-flip=228
+m=9: x-flip=153 y-flip=153 xy-flip=81 xz-flip=89 yz-flip=89 antipodal=81
+m=10: x-flip=190 y-flip=190 xy-flip=100 xz-flip=84 yz-flip=84 antipodal=94 z-halfturn=718 z-flip=670 transpose-z-flip=442 anti-transpose-z-flip=442
+m=11: x-flip=231 y-flip=231 xy-flip=121 xz-flip=133 yz-flip=133 antipodal=123
+m=12: x-flip=276 y-flip=276 xy-flip=144 xz-flip=128 yz-flip=128 antipodal=140 z-halfturn=1272 z-flip=1236 transpose-z-flip=772 anti-transpose-z-flip=772
+m=13: x-flip=325 y-flip=325 xy-flip=169 xz-flip=177 yz-flip=177 antipodal=165
+m=14: x-flip=378 y-flip=378 xy-flip=196 xz-flip=180 yz-flip=180 antipodal=194 z-halfturn=2166 z-flip=2058 transpose-z-flip=1238 anti-transpose-z-flip=1238
+m=15: x-flip=435 y-flip=435 xy-flip=225 xz-flip=237 yz-flip=237 antipodal=223
+m=16: x-flip=496 y-flip=496 xy-flip=256 xz-flip=232 yz-flip=232 antipodal=248 z-halfturn=3280 z-flip=3184 transpose-z-flip=1860 anti-transpose-z-flip=1860
+x-flip: m2:6 m3:15 m4:28 m5:45 m6:66 m7:91 m8:120 m9:153 m10:190 m11:231 m12:276 m13:325 m14:378 m15:435 m16:496
+y-flip: m2:6 m3:15 m4:28 m5:45 m6:66 m7:91 m8:120 m9:153 m10:190 m11:231 m12:276 m13:325 m14:378 m15:435 m16:496
+xy-flip: m2:4 m3:9 m4:16 m5:25 m6:36 m7:49 m8:64 m9:81 m10:100 m11:121 m12:144 m13:169 m14:196 m15:225 m16:256
+xz-flip: m2:4 m3:13 m4:8 m5:33 m6:28 m7:53 m8:56 m9:89 m10:84 m11:133 m12:128 m13:177 m14:180 m15:237 m16:232
+yz-flip: m2:4 m3:13 m4:8 m5:33 m6:28 m7:53 m8:56 m9:89 m10:84 m11:133 m12:128 m13:177 m14:180 m15:237 m16:232
+antipodal: m2:6 m3:11 m4:12 m5:29 m6:34 m7:47 m8:64 m9:81 m10:94 m11:123 m12:140 m13:165 m14:194 m15:223 m16:248
+z-halfturn: m2:6 m4:16 m6:126 m8:312 m10:718 m12:1272 m14:2166 m16:3280
+z-flip: m2:6 m4:28 m6:114 m8:312 m10:670 m12:1236 m14:2058 m16:3184
+transpose-z-flip: m2:10 m4:32 m6:98 m8:228 m10:442 m12:772 m14:1238 m16:1860
+anti-transpose-z-flip: m2:10 m4:32 m6:98 m8:228 m10:442 m12:772 m14:1238 m16:1860
+DONE
+(node:530) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
