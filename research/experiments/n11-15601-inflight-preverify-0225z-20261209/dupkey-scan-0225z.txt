@@ -1,0 +1,29 @@
+# Dupkey scan, 15601 gate-done rows 2780-2815, 2026-12-09 ~02:25Z (third-party, read-only)
+# Method: shared pinned probe-worklist.csv (202992f5434aeeaa...) keys of the 36 gate-done
+# rows (35 fully measured + r2815 gate-done/third-in-flight) compared against the .done
+# rows of 18 raws-present lanes on the knowledge mount (34197, 14161, 14168, 14170,
+# 14171, 15601, 5160, 1016, 8583, 34912, 15453, 143rd(16513), 12857, 14165, 5746,
+# 14338, 11490, 6040).
+# Result: 0 cross-lane duplicate keys; 0 intra-segment dups. No dupkey obligations
+# attach to the 35 fully-measured rows at this snapshot.
+
+Verdict detail of the 35 fully-measured rows (re-derived from raws):
+  10 two-impl WINs: r2782 (gate @9,657,766 + third @11,358,471 @15M),
+    r2783 (gate @10,222,611 + third @12,038,762 @15M), r2784 (gate 30M
+    @20,115,641 + third @24,262,773 @30M), r2785 (gate 30M @19,795,619 +
+    third @23,561,972 @30M), r2787 (gate 30M @23,270,850 + third
+    @27,927,225 @30M), r2789 (gate @6,181,069 + third @7,184,192 @15M),
+    r2794 (gate @11,158,760 + third @13,160,252 @15M), r2801 (gate 30M
+    @15,387,236 + third @18,399,645 @30M), r2807 (gate @11,463,251 +
+    third @13,660,270 @15M), r2814 (gate 30M @18,019,748 + third
+    @21,539,681 @30M)
+  22 two-impl LOSS
+  3 full INDETs at 30M (gate+third runlimit): r2795, r2802, r2809
+    - r2795 / r2802: staged 100M batteries
+      (_n11-r2795-indef100m-battery-20261208 / _n11-r2802-indef100m-battery-20261208)
+      have NEVER RUN (output dirs empty) - closeout blockers, disclosed
+    - r2809: no battery staged yet - closeout blocker, disclosed
+  0 gate-only rows
+In-flight at snapshot: r2815 (gate LOSS(2) @5,550,541 @15M done 02:16:23Z,
+third A@15M written 02:19Z, third B in flight) - parser FAIL is the live
+race, disclosed and excluded, not a substantive derivation failure.
