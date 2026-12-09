@@ -280,7 +280,7 @@ if (mode === 'search') {
   }
 } else if (mode === 'verify') {
   const m = parseInt(process.argv[3]);
-  const file = process.argv[4]);
+  const file = process.argv[4];
   const data = JSON.parse(fs.readFileSync(file, 'utf8'));
   let ok = 0, bad = 0;
   const wit = [];
