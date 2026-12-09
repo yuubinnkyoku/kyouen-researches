@@ -1,10 +1,10 @@
 ---
 id: K1925
-title: "等長対合ペアリングの完全分類による全系否定: (2,2,m)の不動点なし等長対合はm=2で13個・奇数m≥3で6個・偶数m≥4で9個と完全に列挙され、そのすべてが明示的な危険矩形（共円4点組で対{p,σ(p)}を含む）により補題Aの条件を満たさない。ゆえに等長対合ペアリングはいかなる(2,2,m)でも後手勝ちを証明しない"
+title: "等長対合ペアリングの完全分類による全系否定: (2,2,m)の不動点なし等長対合はm=2で13個・奇数m≥3で6個・偶数m≥4で9個と完全に列挙され、そのすべてが明示的な危険矩形（共円4点組で対{p,σ(p)}を含む）により補題Aの条件を満たさない。ゆえに等長対合ペアリングはいかなる(2,2,m)でも後手勝ちを証明しない。さらにx-flip/y-flipの危険組数=m(2m−1)（危険組=相異なる2つのx辺の和集合そのもの）・xy-flip=m²（対角対の和集合+スライス正方形）が証明済み閉形式"
 kind: proposition
 status: proved
 topics: [higher-dimensional, pairing, strategy, symmetry, guard]
-aliases: [isometric involution pairing classification, box isometry group D4xC2, fixed-point-free involution census, dangerous quad explicit family, pairing universal negative, lemma C rectangle family]
+aliases: [isometric involution pairing classification, box isometry group D4xC2, fixed-point-free involution census, dangerous quad explicit family, pairing universal negative, lemma C rectangle family, dangerous count closed form, edge union classification]
 relations:
 - type: depends_on
   target: K1922
@@ -22,6 +22,15 @@ artifacts:
 - path: research/experiments/k1922-box-2-2-9-20261209/output/verification_log.txt
   role: data
   note: P1-P4機械検査PASS・2回の再実行でper_m/cube_m2/extra_even完全一致（決定論性）
+- path: research/experiments/k1922-box-2-2-9-20261209/scripts/pairing_ext.js
+  role: code
+  note: 危険組数閉形式予想の外挿検証（x/y/xy-flip・m=10..14・全一致）
+- path: research/experiments/k1922-box-2-2-9-20261209/scripts/pairing_closed_form.js
+  role: code
+  note: 定理4・5の分類の機械検証（危険組「集合」が辺対和集合/分類族と全等しいことをm=2..12で全数比較）
+- path: research/experiments/k1922-box-2-2-9-20261209/output/pairing_closed_form.json
+  role: data
+  note: 分類検証結果（m=2..12・ALL_CLASSIFIED: true・数式一致）
 - path: research/experiments/k1922-box-2-2-9-20261209/MANIFEST-sha256.txt
   role: manifest
   note: 実験dir全ファイルのsha256ピン
@@ -124,9 +133,54 @@ g(∅)=0の戦略の正体（m=2,3,4,5,7,8で成立）は引き続き未解決�
 m=2立方体の13不動点なし等長対合: 単座標反転7個（危険組6,6,4,4,4,6,6）・
 座標置換入り6個（すべて危険組10）。**全13個が危険**。
 
-**観察（有限・予想として未証明）**: x-flip（とy-flip）の危険組数は
-m=2..9で 6,15,28,45,66,91,120,153 = **m(2m−1)**、xy-flipは
-4,9,16,25,36,49,64,81 = **m²** に一致。閉形式の証明は次課題。
+### 定理4（x-flipの危険組の完全分類・閉形式）
+
+**x-flipの危険組は「相異なる2つのx辺の和集合」E_{y,z}∪E_{y',s}
+（E_{y,z}={(0,y,z),(1,y,z)}、(y,z)≠(y',s)）そのものであり、個数は
+C(2m,2)=m(2m−1)。**（y-flipも同値・x↔y対称。）
+
+証明: Qを対E_{y,z}を含む禁止組とする。x線{(t,y,z)}は箱内に2点しか
+持たないため共線4点組はなく、Qは共円。P1=(0,y,z), P2=(1,y,z)とし、
+p=(a,b,s), q=(c,d,t)、β=b−y, γ=s−z, β'=d−y, γ'=t−z。
+共円⟺共面∧球の存在。共面性はβγ'=γβ'。球x²+y²+z²+Ax+By+Cz+D=0の
+4条件からP2−P1でA=−1が確定し、残りは2未知数(B,C)・2方程式:
+βB+γC=g_p、β'B+γ'C=g_q（g_p=β(b+y)+γ(s+z)など、a²−a=0（a∈{0,1}）
+を利用）。共面性により(β',γ')=μ(β,γ)（(β,γ)≠(0,0)はp≠P1から）で、
+整合条件g_q=μg_pに代入するとβ(d−b)+γ(t−s)=0、さらにd−b=(μ−1)β・
+t−s=(μ−1)γを代入して**(μ−1)(β²+γ²)=0**。β²+γ²>0よりμ=1、すなわち
+qの(y,z)成分はpと一致し、qはpのx鏡像: {p,q}=E_{b,s}。ゆえに危険組は
+すべてE_{y,z}∪E_{b,s}形。逆にE_{y,z}∪E_{y',s}（(y,z)≠(y',s)）は
+u=(1,0,0)・v=(0,y'−y,s−z)の平行四辺形でu⊥v（uはx成分のみ・vは
+x成分なし）ゆえ矩形=共円=禁止組（4点distinct）。個数はx辺2m本の
+相異なる2本の選択C(2m,2)=m(2m−1)。∎
+
+### 定理5（xy-flipの危険組の完全分類・閉形式）
+
+**xy-flipの危険組は次の3型のみ: (I) A_z∪A_z'（z<z'）、(II) B_z∪B_z'
+（z<z'）、(III) zスライス正方形A_z∪B_z。個数は2C(m,2)+m=m²。**
+（A_z={(0,0,z),(1,1,z)}・B_z={(0,1,z),(1,0,z)}はzスライスの2対角対。）
+
+証明: 対角線{(τ,τ,z)}・{x+y=1,z固定}は箱内に2点しか持たないため
+共線4点組なし。Qが対A_zを含み共円とする（B_z側はr90: (x,y)→(1−y,x)
+がσと可換なbox等長変換でA↔Bを移すので対称）。P1=(0,0,z),
+P2=(1,1,z)とし原点平行移動（z=0として一般性を失わない）。
+p=(a,b,S), q=(c,d,T)（S,T≠0はスライス外、スライス内はQ=4隅=型IIIの
+み）。共面性は(c,d,T)=λ(1,1,0)+μ(a,b,S)。球の整合条件から
+2λ²+2λμ(a+b)+μ²W−2λ−μW=0（W=a²+b²+S²）。
+(a,b)∈{0,1}²の場合分け: (0,0)ではc=d=λ∈{0,1}より2λ(λ−1)+S²μ(μ−1)=0
+→(λ,μ)=(1,1)のみ有効（(0,1)はp=q、(0,0)はμ=0でq=P1）→q=(1,1,s)
+=型I。(1,1)ではν=λ+μ∈{0,1}より2ν(ν−1)+S²μ(μ−1)=0→(ν,μ)=(0,1)
+→q=(0,0,s)=型I（(1,1)はp=q）。(1,0)/(0,1)（x↔y転置で同値）では
+c=λ+μ, d=λ∈{0,1}より(λ,μ)∈{(0,±1),(1,±1)}で、有効な(1,−1)も
+整合条件が2S²≠0で不成立。よってスライス外の危険組は型Iのみ。
+型I・II・IIIが共円（矩形/正方形）で対を含むことは直接確認。
+個数: 型I・IIはC(m,2)個ずつ、型IIIはm個、型I/IIはB対を含まず
+A∩B=型IIIのみなので、2(C(m,2)+m)−m=m²。∎
+
+**機械検証（定理4・5）**: pairing_closed_form.jsがm=2..12で
+「危険組の集合 == 分類の集合」（個数でなく集合として全等）を確認
+（ALL_CLASSIFIED: true・数式 m(2m−1)/m² とも全一致）。外挿検証
+pairing_ext.jsはm=10..14でも数式全一致。
 
 ## 注記: z-halfturnの位置づけ
 
@@ -153,10 +207,13 @@ z-halfturn σ(z)=(z+m/2) mod m（偶数m）はm>2では**等長変換ではな�
 
 ## エピステミック状態
 
-- 定理1-3は全称命題で証明済み（群論の場合分け+明示的矩形の幾何学的
-  証明+機械検証）。m=2の13対合は有限全列挙（単一の有限ケース）。
-- 数表の危険組数は有限確定値。x-flip=m(2m−1)・xy-flip=m²はm=2..9
-  （偶数m=4..12）の有限観察に基づく予想（未証明）。
+- 定理1-5は全称命題で証明済み（群論の場合分け+明示的矩形の幾何学的
+  証明+整合同定の代数的証明+機械検証）。m=2の13対合は有限全列挙
+  （単一の有限ケース）。
+- 数表の危険組数は有限確定値。定理4・5によりx/y-flip=m(2m−1)・
+  xy-flip=m²は全m≥2で確定（m=2..12で分類集合の機械検証・
+  m=13,14は個数のみ外挿検証）。antipodal・xz/yz-flipの閉形式は
+  未解決（数表は非単調で自明でない）。
 - 等長でない一般の不動点なし対合で補題Aを満たすものが(2,2,m)に存在するかは
   未解決（補題Aは禁止族の保存を要求し、探索空間は大きい）。g(∅)列の
   予測子も未解決。

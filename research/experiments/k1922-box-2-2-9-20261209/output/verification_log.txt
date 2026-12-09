@@ -90,3 +90,8 @@ P2 (Lemma C explicit rectangles, 10 involutions x m=2..12) all forbidden+pair+di
 P3 (m=2 cube: 13 fixed-point-free isometric involutions) all dangerous: true
 P4 (even m=4..12 extra 3 involutions incl. plain z-flip) all dangerous: true
 per_m/cube_m2/extra_even identical across both reruns (jq -S diff): true
+
+=== closed-form classification check (theorems 4-5) ===
+x-flip dangerous set == edge-union set, m=2..12: ALL_CLASSIFIED true (counts 6..276 = m(2m-1))
+xy-flip dangerous set == {A-pair union, B-pair union, slice square}, m=2..12: ALL_CLASSIFIED true (counts 4..144 = m^2)
+extrapolation m=13,14: x-flip 325,378 / xy-flip 169,196 (all match formulas)
