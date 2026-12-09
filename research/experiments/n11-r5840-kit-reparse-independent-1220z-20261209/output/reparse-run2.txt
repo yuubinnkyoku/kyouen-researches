@@ -1,0 +1,14 @@
+P1 OK: 13 kit files git-blob-verified byte-exact against this session's GitHub fetch (incl. verify-output run1==run2 blob ccba5db8: 2-run byte-identical claim confirmed at blob level)
+P2 OK: 8 kit copies byte-identical to knowledge-mount battery originals
+P3 OK: third A/B node-identical LOSS(2) @36,023,868 @60M (visited 17,837,483, clean, walls 455.92/326.50), re-derived from mount raws (vs gate ratio 1.2153; README prints 1.214, see ERRATUM-3)
+P4 OK: third_impl.js full sha256 == fleet pin 08ea958f... (no host_bin in this battery: gate already decided in-lane, third-only escalation)
+P5 OK: key 1152921504606847008:65542 appears exactly once in the 63,758-row pinned worklist (no dupkey partner)
+P5 OK: r5840 worklist row facts (s5_index 483837, key/legal/serving_class 14165) re-derived
+P6 OK: in-lane escalation re-derived: gate 4/4 INDET @15M -> 4/4 node-exact LOSS(2) @29,642,973 @30M (all 8 pp files), third A runlimit:cap at both caps (7,491,016 / 14,838,492 visited), lane .done 2 29642973 30000000 + third .done indef -- two-impl-open at 30M confirmed
+P7 OK: battery log: one generation pid 2106, deadline 1796834700, engine pin in START line, ordered START 11:48:45 -> A done 11:56:25 -> B done 12:01:52 -> ALL_COMPLETE 12:01:53
+ERRATUM-2 (disclosed, cosmetic): README.md and kit verifier V6 message print 'pid 2104'; primary log START line says pid=2106. The kit verifier never parses the pid (hardcoded string in verify-r5840-60m.py line 184), so no check was bypassed; verdict chain unaffected. Same pattern as r5965 (1661 vs 1663, ERRATUM-1 in the r5965 re-parse kit): systematic in the owning session's third-60M CLOSED kits.
+ERRATUM-3 (disclosed, cosmetic): README prints third/gate node ratio '1.214'; actual 36023868/29642973 = 1.2153 (rounding slip). Primary node counts 36,023,868 and 29,642,973 are re-derived and correct.
+P8 OK: prereg blob-verified (c1d2504a), all pins present (engine, worklist, key/legal, measured gate/third state, 60M cap, LOSS(2) pair-identical prediction, no-consume + UNKNOWN + 4th-process CPU disclosure); GitHub commit date 2026-12-09T11:48:42Z < BATTERY_START 11:48:45Z (prereg BEFORE launch, 3s margin); prediction held exactly (LOSS(2) @36,023,868 A/B node-identical); verify script 92509d78 2026-12-09T11:49:18Z published before completion 12:01:53Z
+P9 OK: cross-consistency: key/legal agree across input csv / worklist / gate pp raws / third raws / battery log; all 10 MANIFEST sha256 pins independently re-verified; A/B stderr sidecars benign (UNDICI env-proxy warning only)
+P10 OK: driver script: THIRD60M_R5840 banner, CAP=60000000, resume/skip + deadline guards present, no-nice per 1-core cgroup erratum b5f22cac
+REPARSE_R5840_OK=11 REPARSE_R5840_BAD=0
