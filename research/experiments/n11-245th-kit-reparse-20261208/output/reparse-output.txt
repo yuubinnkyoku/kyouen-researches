@@ -1,0 +1,20 @@
+PASS R1.manifest-parsed 12 pins
+PASS R2.kit-only-pins 4/4 sha256 MATCH (README.md, verify-output.txt, output/third-60m-summary.txt, scripts/verify-third60m-245th.py)
+PASS R3.evidence-pins-via-mount 8/8 mount sha256 == kit MANIFEST pins (kit API copies byte-equal to mount, see README)
+PASS R4.third-impl-fleet-pin 08ea958f... fleet pin
+PASS R4.input key 1152921504607109152:70368744177666 legal 93 stones 5
+PASS R5.worklist row 2746 key lo/hi + legal 93 + serving_class 14171, key occurs 1x (no dupkey partner)
+PASS R6.pair-node-identical result=2 nodes=33906560 second=17717861 ttOverwrites=29712256 (wall 96.92 vs 95.85 excluded)
+PASS R6.verdict third LOSS(2) @33,906,560 (second 17,717,861) clean @60M
+PASS R7.gate-15M-INDET-4of4 15M 4/4 INDET (result=0, nodes=15000000 budget)
+PASS R7.gate-30M-LOSS-4of4-node-exact 30M 4/4 LOSS(2) @28,655,829 node-exact (wall excluded)
+PASS R7.gate-done-marker r2746.done = '2 28655829 30000000'
+PASS R8.lane-third-runlimits A-side runlimit:cap at both caps; .third.done indef
+PASS R9.two-impl gate LOSS(2) @28,655,829 @30M == third LOSS(2) @33,906,560 @60M; cap-asymmetry pair, verdict-only cross-cap comparison per the ledger-v2 pair rule
+PASS R10.battery-log START 22:40:50Z -> A 22:42:27 -> B 22:44:03 -> DONE 22:44:04, engine pin echoed in START line
+PASS R11.err-files battery .err = benign UNDICI-EHPA warning only; all 8 lane gate .err files 0 bytes
+PASS R12.kit-verify-output the kit's own verify output agrees with every value re-derived here (checked as data; the kit verifier itself not executed)
+PASS R13.prereg prereg 49ce0d8a (pushed 22:40:38Z, before battery START 22:40:50Z) documents the exact gate verdict, both third runlimits and the pinned 60M A/B plan
+
+REPARSE_BAD=0
+Epistemic state: 11x11 empty board UNKNOWN; 19 roots, two-stone root {60,27}, third move {100,108}, S2 and every closure class (incl. 14171) UNKNOWN at all times; verdicts NOT consumed; r2746 remains adoption-pending scratch; WIN/LOSS adjudication chain-owner only; nodes are df-pn bookkeeping, not win/loss distance.
