@@ -1,0 +1,20 @@
+worklist rows: 63758 (sha256 202992f5434aeeaa...)
+raw gate rows: 2300  raw third rows: 2167  ledger coverage rows: 1259
+csv-format gate markers recognized (v4): 11
+  r3005: 99,0,100000000,2,41580593 (_n11-r3005-indef100m-battery-20261208/output)
+  r985: 91,0,100000000,1,33210132 (_n11-r985-indef100m-battery-20261208/output)
+  r1009: 92,0,100000000,1,31555497 (_n11-r1009-indef100m-battery-20261208/output)
+  r2795: 98,0,100000000,1,52449892 (_n11-r2795-indef100m-battery-20261208/output)
+  r2802: 96,0,100000000,1,48747560 (_n11-r2802-indef100m-battery-20261208/output)
+  r3024: 98,0,100000000,1,31775130 (_n11-r3024-indef100m-battery-20261208/output)
+  r1019: 90,0,100000000,1,32535891 (_n11-r1019-indef100m-battery-20261208/output)
+  r2809: 98,0,100000000,2,34554078 (_n11-r2809-indef100m-battery-20261209/output)
+  r2770: 97,0,100000000,2,32144573 (_n11-r2770-indef100m-battery-20261209/output)
+  r5950: 109,0,100000000,2,36145025 (_n11-r5950-indef100m-battery-20261209/output)
+  r5961: 109,0,100000000,2,33441202 (_n11-r5961-indef100m-battery-20261209/output)
+same-row gate true conflicts: 0
+union-dump cross-check: skipped (22:20Z union dump not republished; session-recorded result agree=1071 mismatch=0 snap-only=11 union-only=0, see README)
+dup groups: 3597
+closed (>=2 raw gate members): 53  PASS node-exact: 52  PASS verdict-only: 1  FAIL: 0
+pending (1 raw / raw+ledger): 322   pending (0 raw): 3222
+wrote output/ledger-v2-report.txt, output/closed-groups.csv

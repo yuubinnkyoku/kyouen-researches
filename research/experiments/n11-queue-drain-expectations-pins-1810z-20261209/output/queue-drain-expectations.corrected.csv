@@ -1,0 +1,6 @@
+stage,class,rows_total,rows_measured_before,new_raw_rows,new_measured_keys,raw_gate_after,raw_third_after,ledger_only_after,measured_rows_after,measured_keys_after,row_secured_after,key_secured_after,closed_groups_after,notes
+baseline,-,-,-,-,-,2202,2069,674,2876,2681,51,51,49,"post-1815Z delta census (commit c8876500); dup groups 3597 (worklist property, unchanged)"
+1,1016,55,16,39,39,2241,2108,674,2915,2720,52,52,49,"queue head; r2182 re-measure pinned (gate LOSS 26230967 @30M, third expected INDET @30M -> 55/55 measured but 54/55 two-impl row-closed); 13 forward pairs measure FIRST sides only (partners unmeasured) so 0 groups close"
+2,9001,59,0,59,55,2300,2167,674,2974,2775,53,53,53,"+4 backward-dup groups close (r7666/r7667/r7673/r7693, partners raw-verified); cross-pair A (r7679) and B (r7721) first sides measured, still open"
+3,11426,59,0,59,54,2359,2226,674,3033,2829,54,54,58,+4 backward-dup groups close; cross-pair B closes (r7788 second side); pair C (r7822) first side measured; r7783 requires the 30M escalation (partner r1682 @30M)
+4,11779,59,0,59,53,2418,2285,674,3092,2882,55,55,64,+4 backward-dup groups close; cross-pairs A (r7904) and C (r7931) close as second sides; drain complete
