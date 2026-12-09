@@ -1,0 +1,17 @@
+V1 PASS: third engine pin 08ea958ff59c3234... (fleet)
+V2 PASS: A/B node-identical on fields 1-8,10- (wall 453.24/432.90 excluded)
+V3 PASS: third LOSS(2) @ 33381208 @ 60M cap, clean, key 1152921504606847008:68719542274, legal 104, quads=95670
+V4 PASS: key's only two worklist rows: r5853 (class 14165) + r5964 (class 14170), both legal 104
+V4 PASS: kit input csv row agrees
+V5 PASS: lane r5964.done = 2 28217209 30000000 (gate LOSS(2) @28,217,209 @30M)
+V5 PASS: gate 30M 4/4 node-exact LOSS(2) @28,217,209 re-derived from lane raws
+V5 PASS: two-impl agreement: gate LOSS(2) == third LOSS(2) (third nodes 33381208)
+V5 PASS: in-lane escalation verified: gate 15M 4/4 INDET -> 30M LOSS(2); third A runlimit:cap at 15M (7,536,422) and 30M (14,942,236), no B runs; resolved decisively only at the battery's 60M
+V6 PASS: 2 START generations (gen-1 11:17:32Z nice-19 script, killed by ~11:22Z env reset, ZERO output; gen-2 11:25:04Z corrected nice-free script) - both disclosed in erratum b5f22cac
+V6 PASS: gen-1 START 11:17:32Z strictly AFTER prereg a3f1dac6 2026-12-09T11:17:18Z (prereg BEFORE first launch)
+V6 PASS: gen-2 START 11:25:04Z strictly AFTER corrected-script push b5f22cac 2026-12-09T11:24:59Z
+V6 PASS: A and B completion lines present (gen-2)
+V6 PASS: pair node-identical summary line present
+V6 PASS: ALL_COMPLETE present (clean termination)
+V7 PASS: 10 MANIFEST pins verified byte-exact
+VERIFY_R5964_OK=16 VERIFY_R5964_BAD=0
