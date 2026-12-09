@@ -1,0 +1,29 @@
+TS sandbox independent verification of the 7x7 k=12 maximal row (2026-12-09 05:05-05:12Z)
+source: run/prod_n7_k12.log (sha256 7620d15021edef001bcf255a0bc594370917a6ac91dcd121d66916399d5425e7, 828452 bytes)
+DONE nodes=22477148 leaves=19106 witnesses=19106
+prunes F=540206 skip=243518 force=0 width=0 canon=10343476 U=0
+depthNodes [1,10,171,2397,25930,204481,1099717,3711197,7116237,6896789,2934998,463379,21841]
+
+[pass1] catalog-mask verification (rich curves of output/catalog_n7.json, popcount on 24+25-bit masks):
+witnessesSeen=19106 processed=19106 unsafe=0 nonMax=0 badSize=0 dupCanon=0 distinctCanon=19106
+orbitHist={"4":18,"8":19088}  total=18*4+19088*8=152776  (5230 ms)
+
+[pass2] rho/minb/tau/b census (integer homogeneous coordinates, catalog-free, brute-force hitting-set tau):
+nRep=19106 rhoOrbits={"1":18634,"2":472} minbOrbits={"1":12603,"2":6292,"3":211}
+tauHist={"1":72374,"2":339478,"3":274249,"4":20800,"5":21} maxTau=5 maxB=13  (2099 ms)
+
+[pass2b] b histogram, explicit tau=5 hitting sets, hard-point classification:
+bHist={"1":21122,"2":71134,"3":134587,"4":167347,"5":145857,"6":94572,"7":46603,"8":18269,"9":5678,"10":1373,"11":327,"12":49,"13":4}
+b1points=21122  tau5verified=21 tau5failed=0
+examples: rep310 pt8 b=10 hitting=[0,1,2,7,10] / rep1038 pt4 b=10 hitting=[0,1,4,5,7] / rep1099 pt36 b=12 hitting=[0,2,8,9,10]
+rho2Orbits=472 hardDisjoint=16934 hardNoDisjoint=530
+famSizes={"3":394,"4":122,"5":14} unionSizes={"6":404,"7":126}  (2753 ms)
+
+[pass2c] guard identities:
+tau1Total=72374 universalGuardOrbits=0 noTau1Orbits=472  (1988 ms)
+
+[pass3] config-weighted histograms:
+rhoConfig={"1":149008,"2":3768} minbConfig={"1":100808,"2":50288,"3":1680}  (9144 ms)
+
+K1918 identities: (i) b=1 points = |G|=3 points = 21122  (ii) tau=1 points = census tau_over_empty_points[1] = 72374
+(iii) no-tau1 orbits = rho>=2 orbits = 472.  |G|=2 absent (K1918 lemma). ALL TS CHECKS CONSISTENT.
