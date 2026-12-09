@@ -1,0 +1,483 @@
+{
+ "artifact": "cap-complex-cohomology-ring",
+ "boards": {
+  "GQ(2,4)": {
+   "M": {
+    "betti": [
+     1,
+     0,
+     0,
+     190,
+     0,
+     0
+    ],
+    "betti_source": "computed over F_2 in this round",
+    "f_vector": [
+     27,
+     216,
+     720,
+     1080,
+     432,
+     72
+    ],
+    "faces": 2547,
+    "live_products": 0,
+    "name": "GQ(2,4)/M",
+    "nonzero_products": 0,
+    "products": [
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 3,
+      "q": 3,
+      "rank": 0,
+      "reason": "H^{p+q} = 0, above the top degree",
+      "target": 6
+     }
+    ],
+    "verdict": "consistent with a wedge of spheres",
+    "verdict_reason": "every cup product of positive-degree classes vanishes; this is necessary for a wedge and does not prove one"
+   },
+   "delta": {
+    "betti": [
+     1,
+     0,
+     0,
+     0,
+     26,
+     0
+    ],
+    "betti_source": "computed over F_2 in this round",
+    "f_vector": [
+     27,
+     216,
+     720,
+     1080,
+     648,
+     72
+    ],
+    "faces": 2763,
+    "live_products": 0,
+    "name": "GQ(2,4)/delta",
+    "nonzero_products": 0,
+    "products": [
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 4,
+      "q": 4,
+      "rank": 0,
+      "reason": "H^{p+q} = 0, above the top degree",
+      "target": 8
+     }
+    ],
+    "verdict": "consistent with a wedge of spheres",
+    "verdict_reason": "every cup product of positive-degree classes vanishes; this is necessary for a wedge and does not prove one"
+   }
+  },
+  "H(3,4)": {
+   "M": {
+    "betti": [
+     1,
+     0,
+     0,
+     1796,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "betti_source": "computed over F_2 in this round",
+    "f_vector": [
+     45,
+     720,
+     5280,
+     18000,
+     22320,
+     16320,
+     7200,
+     1800,
+     200
+    ],
+    "faces": 71885,
+    "live_products": 0,
+    "name": "H(3,4)/M",
+    "nonzero_products": 0,
+    "products": [
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 3,
+      "q": 3,
+      "rank": 0,
+      "reason": "beta_{p+q} = 0",
+      "target": 6
+     }
+    ],
+    "verdict": "consistent with a wedge of spheres",
+    "verdict_reason": "every cup product of positive-degree classes vanishes; this is necessary for a wedge and does not prove one"
+   },
+   "delta": {
+    "betti": [
+     1,
+     0,
+     0,
+     0,
+     387,
+     24,
+     1,
+     0,
+     0
+    ],
+    "betti_source": "computed over F_2 in this round",
+    "f_vector": [
+     45,
+     720,
+     5280,
+     19080,
+     34200,
+     29280,
+     11520,
+     1800,
+     200
+    ],
+    "faces": 102125,
+    "live_products": 0,
+    "name": "H(3,4)/delta",
+    "nonzero_products": 0,
+    "products": [
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 4,
+      "q": 4,
+      "rank": 0,
+      "reason": "beta_{p+q} = 0",
+      "target": 8
+     },
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 4,
+      "q": 5,
+      "rank": 0,
+      "reason": "H^{p+q} = 0, above the top degree",
+      "target": 9
+     },
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 4,
+      "q": 6,
+      "rank": 0,
+      "reason": "H^{p+q} = 0, above the top degree",
+      "target": 10
+     },
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 5,
+      "q": 5,
+      "rank": 0,
+      "reason": "H^{p+q} = 0, above the top degree",
+      "target": 10
+     },
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 5,
+      "q": 6,
+      "rank": 0,
+      "reason": "H^{p+q} = 0, above the top degree",
+      "target": 11
+     },
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 6,
+      "q": 6,
+      "rank": 0,
+      "reason": "H^{p+q} = 0, above the top degree",
+      "target": 12
+     }
+    ],
+    "verdict": "consistent with a wedge of spheres",
+    "verdict_reason": "every cup product of positive-degree classes vanishes; this is necessary for a wedge and does not prove one"
+   }
+  },
+  "W(3,3)": {
+   "M": {
+    "betti": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1
+    ],
+    "betti_source": "computed over F_2 in this round",
+    "f_vector": [
+     40,
+     540,
+     3240,
+     9360,
+     13824,
+     10080,
+     2880
+    ],
+    "faces": 39964,
+    "live_products": 2,
+    "name": "W(3,3)/M",
+    "nonzero_products": 2,
+    "products": [
+     {
+      "computed": true,
+      "live": true,
+      "nnz": 1,
+      "p": 2,
+      "q": 2,
+      "rank": 1,
+      "shape": [
+       1,
+       1
+      ],
+      "target": 4
+     },
+     {
+      "computed": true,
+      "live": true,
+      "nnz": 1,
+      "p": 2,
+      "q": 4,
+      "rank": 1,
+      "shape": [
+       1,
+       1
+      ],
+      "target": 6
+     },
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 2,
+      "q": 6,
+      "rank": 0,
+      "reason": "H^{p+q} = 0, above the top degree",
+      "target": 8
+     },
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 4,
+      "q": 4,
+      "rank": 0,
+      "reason": "H^{p+q} = 0, above the top degree",
+      "target": 8
+     },
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 4,
+      "q": 6,
+      "rank": 0,
+      "reason": "H^{p+q} = 0, above the top degree",
+      "target": 10
+     },
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 6,
+      "q": 6,
+      "rank": 0,
+      "reason": "H^{p+q} = 0, above the top degree",
+      "target": 12
+     }
+    ],
+    "verdict": "not a wedge of spheres",
+    "verdict_reason": "a non-zero cup product of positive-degree classes rules out a wedge"
+   },
+   "delta": {
+    "betti": [
+     1,
+     0,
+     0,
+     89,
+     1,
+     0,
+     1
+    ],
+    "betti_source": "computed over F_2 in this round",
+    "f_vector": [
+     40,
+     540,
+     3240,
+     9450,
+     13824,
+     10080,
+     2880
+    ],
+    "faces": 40054,
+    "live_products": 1,
+    "name": "W(3,3)/delta",
+    "nonzero_products": 0,
+    "products": [
+     {
+      "computed": true,
+      "live": true,
+      "nnz": 0,
+      "p": 3,
+      "q": 3,
+      "rank": 0,
+      "shape": [
+       89,
+       89
+      ],
+      "target": 6
+     },
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 3,
+      "q": 4,
+      "rank": 0,
+      "reason": "H^{p+q} = 0, above the top degree",
+      "target": 7
+     },
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 3,
+      "q": 6,
+      "rank": 0,
+      "reason": "H^{p+q} = 0, above the top degree",
+      "target": 9
+     },
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 4,
+      "q": 4,
+      "rank": 0,
+      "reason": "H^{p+q} = 0, above the top degree",
+      "target": 8
+     },
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 4,
+      "q": 6,
+      "rank": 0,
+      "reason": "H^{p+q} = 0, above the top degree",
+      "target": 10
+     },
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 6,
+      "q": 6,
+      "rank": 0,
+      "reason": "H^{p+q} = 0, above the top degree",
+      "target": 12
+     }
+    ],
+    "verdict": "consistent with a wedge of spheres",
+    "verdict_reason": "every cup product of positive-degree classes vanishes; this is necessary for a wedge and does not prove one"
+   }
+  },
+  "doily": {
+   "M": {
+    "betti": [
+     1,
+     10,
+     0,
+     0,
+     0
+    ],
+    "betti_source": "computed over F_2 in this round",
+    "f_vector": [
+     15,
+     60,
+     60,
+     30,
+     6
+    ],
+    "faces": 171,
+    "live_products": 0,
+    "name": "doily/M",
+    "nonzero_products": 0,
+    "products": [
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 1,
+      "q": 1,
+      "rank": 0,
+      "reason": "beta_{p+q} = 0",
+      "target": 2
+     }
+    ],
+    "verdict": "consistent with a wedge of spheres",
+    "verdict_reason": "every cup product of positive-degree classes vanishes; this is necessary for a wedge and does not prove one"
+   },
+   "delta": {
+    "betti": [
+     1,
+     0,
+     10,
+     0,
+     0
+    ],
+    "betti_source": "computed over F_2 in this round",
+    "f_vector": [
+     15,
+     60,
+     80,
+     30,
+     6
+    ],
+    "faces": 191,
+    "live_products": 0,
+    "name": "doily/delta",
+    "nonzero_products": 0,
+    "products": [
+     {
+      "computed": false,
+      "live": false,
+      "nnz": 0,
+      "p": 2,
+      "q": 2,
+      "rank": 0,
+      "reason": "beta_{p+q} = 0",
+      "target": 4
+     }
+    ],
+    "verdict": "consistent with a wedge of spheres",
+    "verdict_reason": "every cup product of positive-degree classes vanishes; this is necessary for a wedge and does not prove one"
+   }
+  }
+ },
+ "product": "Alexander-Whitney cochain product over F_2",
+ "round": 67,
+ "theorem": "in a wedge of spheres every cup product of two positive-degree classes vanishes, so a non-zero product refutes a wedge; vanishing refutes nothing"
+}
