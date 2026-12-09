@@ -1,0 +1,14 @@
+P1 PASS: 8 staged kit files byte-exact vs main (git blob SHA1, 2nd transport)
+P2 PASS: pinned preverify rerun x2: exit 0, byte-identical to published output; regenerated snapshot.txt/hashes-manifest.txt byte-identical to published (lane output dir unchanged since closeout)
+P3 PASS: pinned worklist sha OK; class-15601 rows = 56 (r2780-r2835)
+P3 PASS: 53 resolved gate rows: 4/4 pp node-exact at done cap, key/legal == worklist (independent re-derivation)
+P3 PASS: 3 INDET gate rows (r2795/r2802/r2809): 4/4 runlimit node-exact at 15M AND 30M, marker indef, facts == worklist
+P3 PASS: 53 resolved third rows: A/B node-identical (fields 1-8,10-), clean, nodes < cap, marker pair-identical, facts == worklist
+P3 PASS: 3 INDET third rows: A-side runlimit:cap at every A cap, third.done indef (in-lane INDEF at protocol 30M cap)
+P3 PASS: two-impl agreement 53/53 resolved-third rows, 0 conflicts
+P3 PASS: distributions: gate 19W/34L/3I, third 19W/34L/3I (56 rows each)
+P3 PASS: single LANE15601_DONE line at 08:47:16 (queue complete 56/56)
+P3 NOTE: all in-lane checks passed with the fresh implementation
+P4 PASS: 3 full-INDET rows closed externally, re-derived from mount battery raws: r2795 WIN(1) gate@52,449,892 third@62,742,681; r2802 WIN(1) gate@48,747,560 third@58,565,986; r2809 LOSS(2) gate@34,554,078 third@41,673,622; all 4/4 node-exact @100M + A/B pair-identical + two-impl agreement; matches published kits 53ea773e/2868abed/f4917a65 (each already second-session re-parsed)
+P5 PASS: lane log: 73 START lines for worklist rows, all key/legal agree (independent regex)
+REPARSE_OK=12 REPARSE_BAD=0
