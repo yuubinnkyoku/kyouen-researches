@@ -1,0 +1,33 @@
+OK  E1 worklist sha256 pin | 202992f5434aeeaa8f35e145b5842d7cf8499413c090c5a9d0b0cd9811fdb0aa
+E2 dup map for 14170 queue r5959..r5969 (recomputed):
+  r5959 key=1152921504606847008:68719476770 partners=NONE
+  r5960 key=1152921504606847008:68719476802 partners=[5794]
+  r5961 key=1152921504606847008:68719484930 partners=NONE
+  r5962 key=1152921504606847008:68719493122 partners=NONE
+  r5963 key=1152921504606847008:68719509506 partners=NONE
+  r5964 key=1152921504606847008:68719542274 partners=[5853]
+  r5965 key=1152921504606847008:68736253954 partners=NONE
+  r5966 key=1152921504606847008:68753031170 partners=NONE
+  r5967 key=1152921504606847008:68786585602 partners=[5910]
+  r5968 key=1152921504606847008:103079215106 partners=NONE
+  r5969 key=1152921504606847008:70437463654402 partners=[2779]
+OK  E2 dup rows are exactly r5960,r5964,r5967,r5969 | [5960, 5964, 5967, 5969]
+E3 partner .done byte-contents at pin time:
+OK  E3 r2779.done byte-match | '2 7147849 15000000'
+OK  E3 r2779.third.done byte-match | '2 8417208 15000000 pair-identical'
+OK  E3 r5794.done byte-match | '2 11227634 15000000'
+OK  E3 r5794.third.done byte-match | '2 13241289 15000000 pair-identical'
+OK  E3 r5910.done byte-match | '2 14766033 15000000'
+OK  E3 r5910.third.done byte-match | '2 17614366 30000000 pair-identical'
+OK  E3 r5853 open (unmeasured on 14165 mount)
+PREREG_OK=9 BAD=0
+PINNED PREDICTIONS for 14170 driver (BEFORE measurement):
+  r5960 == r5794: expect gate .done = "2 11227634 15000000"
+                  expect third .done = "2 13241289 15000000 pair-identical"
+  r5964 == r5853: OPEN mutual obligation (14165 lane has not reached r5853)
+  r5967 == r5910: expect gate .done = "2 14766033 15000000"
+                  expect third .done = "2 17614366 30000000 pair-identical"
+  r5969 == r2779: expect gate .done = "2 7147849 15000000"
+                  expect third .done = "2 8417208 15000000 pair-identical"
+Any result-code deviation (1 vs 2) = WIN/LOSS conflict -> immediate report.
+Any node-count deviation = node-exact violation -> engine/pin mismatch investigation.
