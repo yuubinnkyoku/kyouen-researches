@@ -1,0 +1,237 @@
+2026-12-09 17:06:34 LANE9001_START pid=268822 deadline=1796846400 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+17:07:19 k18cal OK gate[88,0,15000000,2,2794769] third-pair-prefix-ok
+17:07:19 START r7663 key=1297036967560609792:544 legal=93
+17:08:55 r7663 15M 4/4 node-exact result=2 nodes=5325775
+17:10:58 r7663 third pair node-identical cap=15000000 result=2 nodes=6200369
+17:11:09 START r7664 key=1152921779618971648:544 legal=96
+17:12:27 r7664 15M 4/4 node-exact result=2 nodes=4636246
+17:13:54 r7664 third pair node-identical cap=15000000 result=2 nodes=5382433
+17:13:54 START r7665 key=1729382531788177408:544 legal=93
+17:18:58 r7665 15M 4/4 INDET -> 30M escalation
+2026-12-09 17:30:11 LANE9001_START pid=751 deadline=1796846400 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+17:30:11 r7663 SKIP (done)
+17:30:11 r7664 SKIP (done)
+17:30:12 START r7665 key=1729382531788177408:544 legal=93
+17:30:14 r7665 15M 4/4 INDET -> 30M escalation
+17:37:20 r7665 30M 4/4 node-exact result=1 nodes=24607968
+17:45:20 r7665 third pair node-identical cap=30000000 result=1 nodes=29561601
+17:45:20 START r7666 key=1153484729438175232:544 legal=84
+17:46:57 r7666 15M 4/4 node-exact result=1 nodes=5235335
+17:48:17 r7666 third pair node-identical cap=15000000 result=1 nodes=6066105
+17:48:17 START r7667 key=1152921779484753920:672 legal=92
+17:51:18 r7667 15M 4/4 node-exact result=1 nodes=9724252
+17:53:52 r7667 third pair node-identical cap=15000000 result=1 nodes=11514405
+17:53:52 START r7668 key=1152921779484753921:544 legal=102
+17:55:36 r7668 15M 4/4 node-exact result=2 nodes=5594485
+17:57:00 r7668 third pair node-identical cap=15000000 result=2 nodes=6587797
+17:57:04 START r7669 key=1152921779484753922:544 legal=104
+17:58:27 r7669 15M 4/4 node-exact result=2 nodes=4567088
+17:59:38 r7669 third pair node-identical cap=15000000 result=2 nodes=5275011
+17:59:38 START r7670 key=1152921779484753924:544 legal=107
+18:02:03 r7670 15M 4/4 node-exact result=2 nodes=7029359
+18:03:50 r7670 third pair node-identical cap=15000000 result=2 nodes=8230756
+18:04:01 START r7671 key=1152921779484753928:544 legal=103
+18:05:52 r7671 15M 4/4 node-exact result=2 nodes=6700505
+18:07:51 r7671 third pair node-identical cap=15000000 result=2 nodes=7850138
+18:07:51 START r7672 key=1152921779484753936:544 legal=108
+18:09:06 r7672 15M 4/4 node-exact result=2 nodes=4735982
+18:10:10 r7672 third pair node-identical cap=15000000 result=2 nodes=5677459
+18:10:21 START r7673 key=1152921779484753952:544 legal=90
+18:11:17 r7673 15M 4/4 node-exact result=2 nodes=3262828
+18:12:25 r7673 third pair node-identical cap=15000000 result=2 nodes=3772538
+18:12:25 START r7674 key=1152921779484755968:544 legal=109
+18:14:03 r7674 15M 4/4 node-exact result=2 nodes=5509075
+18:15:16 r7674 third pair node-identical cap=15000000 result=2 nodes=6384682
+18:15:16 START r7675 key=1152921779484758016:544 legal=106
+18:16:45 r7675 15M 4/4 node-exact result=2 nodes=4701604
+18:18:11 r7675 third pair node-identical cap=15000000 result=2 nodes=5470778
+18:18:11 START r7676 key=1152921779484762112:544 legal=99
+18:19:08 r7676 15M 4/4 node-exact result=2 nodes=3134609
+18:19:45 r7676 third pair node-identical cap=15000000 result=2 nodes=3600074
+18:19:45 START r7677 key=1152921779484770304:544 legal=99
+2026-12-09 18:23:39 LANE9001_START pid=1129 deadline=1796857200 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+18:23:39 r7663 SKIP (done)
+18:23:39 r7664 SKIP (done)
+18:23:39 r7665 SKIP (done)
+18:23:39 r7666 SKIP (done)
+18:23:39 r7667 SKIP (done)
+18:23:39 r7668 SKIP (done)
+18:23:39 r7669 SKIP (done)
+18:23:40 r7670 SKIP (done)
+18:23:40 r7671 SKIP (done)
+18:23:40 r7672 SKIP (done)
+18:23:40 r7673 SKIP (done)
+18:23:41 r7674 SKIP (done)
+18:23:41 r7675 SKIP (done)
+18:23:42 r7676 SKIP (done)
+18:23:42 START r7677 key=1152921779484770304:544 legal=99
+18:24:09 r7677 15M 4/4 node-exact result=2 nodes=2880791
+18:24:53 r7677 third pair node-identical cap=15000000 result=2 nodes=3318749
+18:24:53 START r7678 key=1152921779484786688:544 legal=109
+18:26:41 r7678 15M 4/4 node-exact result=2 nodes=5098659
+18:28:29 r7678 third pair node-identical cap=15000000 result=2 nodes=5896737
+18:28:29 START r7679 key=1152921779484819456:544 legal=102
+18:29:51 r7679 15M 4/4 node-exact result=2 nodes=4317721
+18:31:09 r7679 third pair node-identical cap=15000000 result=2 nodes=4997170
+18:31:09 START r7680 key=1152921779488948224:544 legal=108
+18:33:52 r7680 15M 4/4 node-exact result=2 nodes=8277408
+18:36:01 r7680 third pair node-identical cap=15000000 result=2 nodes=9819131
+18:36:12 START r7681 key=1152921779493142528:544 legal=104
+18:37:52 r7681 15M 4/4 node-exact result=2 nodes=4614230
+18:39:04 r7681 third pair node-identical cap=15000000 result=2 nodes=5367899
+18:39:04 START r7682 key=1152921779501531136:544 legal=103
+18:40:10 r7682 15M 4/4 node-exact result=2 nodes=4196393
+18:41:24 r7682 third pair node-identical cap=15000000 result=2 nodes=4834446
+18:41:35 START r7683 key=1152921779551862784:544 legal=97
+18:43:12 r7683 15M 4/4 node-exact result=2 nodes=4628183
+18:44:30 r7683 third pair node-identical cap=15000000 result=2 nodes=5344337
+18:44:30 START r7684 key=1152921788074688512:544 legal=103
+18:45:19 r7684 15M 4/4 node-exact result=2 nodes=2690274
+18:45:52 r7684 third pair node-identical cap=15000000 result=2 nodes=3049367
+18:45:52 START r7685 key=1152921796664623104:544 legal=99
+18:47:28 r7685 15M 4/4 node-exact result=2 nodes=4663572
+18:48:34 r7685 third pair node-identical cap=15000000 result=2 nodes=5388116
+18:48:34 START r7686 key=1152921813844492288:544 legal=107
+18:50:18 r7686 15M 4/4 node-exact result=2 nodes=8149228
+18:51:40 r7686 third pair node-identical cap=15000000 result=2 nodes=9420673
+18:51:40 START r7687 key=1152921848204230656:544 legal=99
+18:52:17 r7687 15M 4/4 node-exact result=2 nodes=3115163
+18:52:41 r7687 third pair node-identical cap=15000000 result=2 nodes=3539691
+18:52:41 START r7688 key=1441152155636465664:544 legal=101
+18:54:18 r7688 15M 4/4 node-exact result=2 nodes=10386791
+18:55:32 r7688 third pair node-identical cap=15000000 result=2 nodes=11996752
+18:55:32 START r7689 key=1152921916923707392:544 legal=90
+18:56:21 r7689 15M 4/4 node-exact result=2 nodes=5854258
+18:57:03 r7689 third pair node-identical cap=15000000 result=2 nodes=6854887
+18:57:14 START r7690 key=1152939371670798336:544 legal=105
+18:58:00 r7690 15M 4/4 node-exact result=2 nodes=5592473
+18:58:41 r7690 third pair node-identical cap=15000000 result=2 nodes=6545662
+18:58:41 START r7691 key=1152956963856842752:544 legal=105
+18:59:06 r7691 15M 4/4 node-exact result=2 nodes=1835150
+18:59:24 r7691 third pair node-identical cap=15000000 result=2 nodes=2075693
+18:59:24 START r7692 key=1152992148228931584:544 legal=105
+19:00:04 r7692 15M 4/4 node-exact result=2 nodes=4912192
+19:00:41 r7692 third pair node-identical cap=15000000 result=2 nodes=5760734
+19:00:41 START r7693 key=6052838036624900096:131072 legal=100
+19:01:21 r7693 15M 4/4 node-exact result=2 nodes=4816207
+19:01:56 r7693 third pair node-identical cap=15000000 result=2 nodes=5598757
+19:01:56 START r7694 key=1153062516973109248:544 legal=103
+19:03:00 r7694 15M 4/4 node-exact result=2 nodes=6326330
+19:03:47 r7694 third pair node-identical cap=15000000 result=2 nodes=7297021
+19:03:47 START r7695 key=1153203254461464576:544 legal=108
+19:06:07 r7695 15M 4/4 INDET -> 30M escalation
+19:10:00 r7695 30M 4/4 node-exact result=1 nodes=25869677
+2026-12-09 19:19:15 LANE9001_START pid=399 deadline=1796857200 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+19:19:15 r7663 SKIP (done)
+19:19:16 r7664 SKIP (done)
+19:19:16 r7665 SKIP (done)
+19:19:16 r7666 SKIP (done)
+19:19:16 r7667 SKIP (done)
+19:19:16 r7668 SKIP (done)
+19:19:16 r7669 SKIP (done)
+19:19:16 r7670 SKIP (done)
+19:19:17 r7671 SKIP (done)
+19:19:17 r7672 SKIP (done)
+19:19:17 r7673 SKIP (done)
+19:19:17 r7674 SKIP (done)
+19:19:17 r7675 SKIP (done)
+19:19:17 r7676 SKIP (done)
+19:19:17 r7677 SKIP (done)
+19:19:17 r7678 SKIP (done)
+19:19:18 r7679 SKIP (done)
+19:19:18 r7680 SKIP (done)
+19:19:18 r7681 SKIP (done)
+19:19:19 r7682 SKIP (done)
+19:19:19 r7683 SKIP (done)
+19:19:19 r7684 SKIP (done)
+19:19:19 r7685 SKIP (done)
+19:19:19 r7686 SKIP (done)
+19:19:19 r7687 SKIP (done)
+19:19:19 r7688 SKIP (done)
+19:19:19 r7689 SKIP (done)
+19:19:20 r7690 SKIP (done)
+19:19:20 r7691 SKIP (done)
+19:19:20 r7692 SKIP (done)
+19:19:20 r7693 SKIP (done)
+19:19:21 r7694 SKIP (done)
+19:19:31 START r7695 key=1153203254461464576:544 legal=108
+19:21:03 r7695 third INDET at 30M
+19:21:03 START r7696 key=1188950576503717888:544 legal=102
+19:21:41 r7696 15M 4/4 node-exact result=2 nodes=4419763
+19:22:15 r7696 third pair node-identical cap=15000000 result=2 nodes=5118443
+19:22:15 START r7697 key=1224979373522681856:544 legal=102
+19:22:43 r7697 15M 4/4 node-exact result=2 nodes=3513514
+19:23:09 r7697 third pair node-identical cap=15000000 result=2 nodes=4043795
+19:23:09 START r7698 key=1152921779484753920:548 legal=97
+19:23:59 r7698 15M 4/4 node-exact result=2 nodes=4087920
+19:24:31 r7698 third pair node-identical cap=15000000 result=2 nodes=4698472
+19:24:35 START r7699 key=1152921779484753920:552 legal=100
+19:25:10 r7699 15M 4/4 node-exact result=2 nodes=4080115
+19:25:42 r7699 third pair node-identical cap=15000000 result=2 nodes=4712123
+19:25:42 START r7700 key=1152921779484753920:560 legal=79
+19:26:32 r7700 15M 4/4 node-exact result=2 nodes=6031739
+19:27:17 r7700 third pair node-identical cap=15000000 result=2 nodes=6985090
+19:27:17 START r7701 key=1152921779484753920:8736 legal=109
+19:28:14 r7701 15M 4/4 node-exact result=2 nodes=6639629
+19:29:13 r7701 third pair node-identical cap=15000000 result=2 nodes=7699186
+19:29:13 START r7702 key=5764607660473188356:131072 legal=106
+19:29:38 r7702 15M 4/4 node-exact result=2 nodes=2929092
+19:30:01 r7702 third pair node-identical cap=15000000 result=2 nodes=3359256
+19:30:05 START r7703 key=5764607660473188354:131072 legal=110
+19:30:43 r7703 15M 4/4 node-exact result=2 nodes=4566347
+19:31:18 r7703 third pair node-identical cap=15000000 result=2 nodes=5352820
+19:31:18 START r7704 key=5764607660473188353:131072 legal=108
+19:32:10 r7704 15M 4/4 node-exact result=2 nodes=5815290
+19:32:55 r7704 third pair node-identical cap=15000000 result=2 nodes=6759876
+19:32:55 START r7705 key=1152921779484753920:16928 legal=102
+19:33:36 r7705 15M 4/4 node-exact result=2 nodes=4986179
+19:34:27 r7705 third pair node-identical cap=15000000 result=2 nodes=5753313
+19:34:27 START r7706 key=5764607660473196544:131072 legal=102
+19:35:10 r7706 15M 4/4 node-exact result=2 nodes=5049922
+19:35:48 r7706 third pair node-identical cap=15000000 result=2 nodes=5840089
+19:35:59 START r7707 key=5764607660473192448:131072 legal=99
+19:36:22 r7707 15M 4/4 node-exact result=2 nodes=2871708
+19:36:43 r7707 third pair node-identical cap=15000000 result=2 nodes=3269999
+19:36:43 START r7708 key=5764607660473190400:131072 legal=106
+19:37:34 r7708 15M 4/4 node-exact result=2 nodes=5953509
+19:38:17 r7708 third pair node-identical cap=15000000 result=2 nodes=6959465
+19:38:18 START r7709 key=1152921779484753920:33312 legal=105
+19:38:54 r7709 15M 4/4 node-exact result=2 nodes=4384903
+19:39:47 r7709 third pair node-identical cap=15000000 result=2 nodes=5064758
+19:39:47 START r7710 key=5764607660489965568:131072 legal=101
+19:40:23 r7710 15M 4/4 node-exact result=2 nodes=4036812
+19:40:54 r7710 third pair node-identical cap=15000000 result=2 nodes=4628669
+19:40:54 START r7711 key=5764607660481576960:131072 legal=102
+19:41:44 r7711 15M 4/4 node-exact result=2 nodes=4803536
+19:42:21 r7711 third pair node-identical cap=15000000 result=2 nodes=5566860
+19:42:21 START r7712 key=5764607660477382656:131072 legal=110
+19:43:28 r7712 15M 4/4 node-exact result=2 nodes=7976472
+19:44:48 r7712 third pair node-identical cap=15000000 result=2 nodes=9445570
+19:44:48 START r7713 key=1152921779484753920:66080 legal=99
+19:46:37 r7713 15M 4/4 node-exact result=2 nodes=12776195
+19:48:55 r7713 third pair node-identical cap=30000000 result=2 nodes=15185668
+19:49:06 START r7714 key=5764607694832926720:131072 legal=104
+19:50:17 r7714 15M 4/4 node-exact result=2 nodes=5958264
+19:51:02 r7714 third pair node-identical cap=15000000 result=2 nodes=6909296
+19:51:02 START r7715 key=5764607669063122944:131072 legal=108
+19:51:34 r7715 15M 4/4 node-exact result=2 nodes=3952687
+19:52:05 r7715 third pair node-identical cap=15000000 result=2 nodes=4581673
+19:52:05 START r7716 key=1152921779484753920:608 legal=87
+19:53:30 r7716 15M 4/4 node-exact result=2 nodes=10449485
+19:54:44 r7716 third pair node-identical cap=15000000 result=2 nodes=12254915
+19:54:54 START r7717 key=5764748397961543680:131072 legal=99
+19:56:40 r7717 15M 4/4 node-exact result=2 nodes=10955634
+19:57:59 r7717 third pair node-identical cap=15000000 result=2 nodes=12980295
+19:57:59 START r7718 key=5764678029217366016:131072 legal=100
+19:58:50 r7718 15M 4/4 node-exact result=2 nodes=5973844
+19:59:34 r7718 third pair node-identical cap=15000000 result=2 nodes=6990736
+19:59:34 START r7719 key=5764642844845277184:131072 legal=104
+20:00:39 r7719 15M 4/4 node-exact result=2 nodes=4091714
+20:01:12 r7719 third pair node-identical cap=15000000 result=2 nodes=4721505
+20:01:12 START r7720 key=5764625252659232768:131072 legal=110
+20:01:45 r7720 15M 4/4 node-exact result=2 nodes=4145195
+20:02:16 r7720 third pair node-identical cap=15000000 result=2 nodes=4839142
+20:02:16 START r7721 key=5836665254511116288:131072 legal=102
+20:02:58 r7721 15M 4/4 node-exact result=2 nodes=4990242
+20:03:35 r7721 third pair node-identical cap=15000000 result=2 nodes=5835523
+20:03:35 LANE9001_DONE (queue complete)

@@ -1,0 +1,25 @@
+Determinism check: n11 9001 closeout delta census kit (2110z, 2026-12-09)
+
+Run 1 (mount-strong, --worklist probe-worklist.csv --draincheck):
+  exit 0, last line DELTA9001_OK=102 DELTA9001_BAD=0
+Run 2 (same arguments, fresh output dir):
+  exit 0, last line DELTA9001_OK=102 DELTA9001_BAD=0
+Run 3 (public-only, no --worklist):
+  exit 0, last line DELTA9001_OK=86 DELTA9001_BAD=0
+
+sha256:
+  run1.log  7da5ea6c61238143f30f80fcfeb405ab199d84e975048a147d6b7cdf1af9797a
+  run2.log  7da5ea6c61238143f30f80fcfeb405ab199d84e975048a147d6b7cdf1af9797a
+  -> run1 == run2 byte-identical
+  run1 output constructed-post9001-planner.csv
+            24aabe7beb142510a7a6c47114a9067d3ecec910f0d2d25ea828eb4c37685a70
+  run2 output constructed-post9001-planner.csv
+            24aabe7beb142510a7a6c47114a9067d3ecec910f0d2d25ea828eb4c37685a70
+  -> byte-identical
+  public-only-run.log
+            07de4631bd75e3530b2528a1d0f2029e1bb9b7d43b25749ed92aedfb2bfcf0ad
+
+Environment: Python 3.12.14, pure stdlib, no network, second host
+(non-mount). The two prior sessions' pin-gate hand-transcription
+incidents (1955z session log) did not recur: every kit blob was
+batch-fetched and sha-verified before the runs recorded here.

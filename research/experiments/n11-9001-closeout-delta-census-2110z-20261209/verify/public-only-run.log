@@ -1,0 +1,128 @@
+== S0 input pins
+OK  S0.pin census1445z/class-planner.csv MATCH
+OK  S0.pin census1445z/closed-groups.csv MATCH
+OK  S0.pin census1445z/key-secured-gain.txt MATCH
+OK  S0.pin census1445z/ledger-v2-report.txt MATCH
+OK  S0.pin census1445z/raw-done-snapshot.txt.part1of5 MATCH
+OK  S0.pin census1445z/raw-done-snapshot.txt.part2of5 MATCH
+OK  S0.pin census1445z/raw-done-snapshot.txt.part3of5 MATCH
+OK  S0.pin census1445z/raw-done-snapshot.txt.part4of5 MATCH
+OK  S0.pin census1445z/raw-done-snapshot.txt.part5of5 MATCH
+OK  S0.pin ledger-measured-rows.csv.part1of2 MATCH
+OK  S0.pin ledger-measured-rows.csv.part2of2 MATCH
+OK  S0.pin partner-recheck.txt MATCH
+OK  S0.pin queue-drain-expectations.csv MATCH
+OK  S0.pin results-gate-1016.csv MATCH
+OK  S0.pin results-gate-5746.csv MATCH
+OK  S0.pin stage1_rederive.py MATCH
+OK   S0.lane_pin dup-partner-predictions-9001.txt af4c51de5826ea9cd6a3ee3c88e6715f61bde540d044ec9d78924dd66ac1f4e7
+OK   S0.lane_pin k18cal.gate.ok dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22
+OK   S0.lane_pin k18cal.third.txt 5f845b7238e46d9888f65ed3c1240dcfce13711cb231152e32c54a3debc6b928
+OK   S0.lane_pin lane9001.log fd5a1e832c6b333a076d85221291b259973b52881220b1e83de9395adda3443d
+OK   S0.lane_pin raw-done-9001.txt 021edbebf32e80ec4060727037e3a62326139de97b1feedf84916e548681069d
+OK   S0.lane_pin results-gate-9001.csv 4fc97acb0a730eb87ba73fc3433df4f87fdd745921f7f0aaac684b2a1d397614
+OK   S0.lane_pin worklist-9001-segment.csv ca41f5cbc02affbc4cdcb901137e6a92e044319767ec0d8e37870363ff90b089
+== S1 lane 9001 raws
+OK  S1.gate_markers=59/59 (got 59)
+OK  S1.third_markers=59/59 (got 59)
+OK  S1.single_marker_per_row (no multi-marker rows in the lane)
+OK  S1.indef_third_rows=['r7695'] (expect exactly r7695)
+OK  S1.r7695_gate=1 25869677 30000000 (decisive WIN @30M, escalated)
+OK  S1.r7695_third_form=0 30000001 30000000 indef (canonical INDET @30M)
+OK  S1.escalated_gate_rows_decisive ['r7665', 'r7695']
+OK  S1.results_csv_rows=59 (got 59)
+OK  S1.results_csv_consistent_with_markers 59/59
+OK  S1.k18cal_gate_ok
+OK  S1.k18cal_third_prefix==pinned (fields 1-8)
+OK  S1.LANE9001_DONE_in_log
+OK  S1.log_distinct_START_rows=59 (got 59)
+OK  S1.dup_predictions_blob_present (pin af4c51de... recorded in S0)
+== S2 key structure
+OK  S2.distinct_keys=59 (intra-class dup 0; got 59)
+OK  S2.segment_rows=59 (got 59)
+OK  S2.worklist_segment_keys==results_csv_keys 59/59
+OK  S2.partner_rows=6 (got 6)
+OK  S2.pin_blob_present r7666=r1748 (pinned 1715z kit af4c51de)
+OK  S2.pin_blob_present r7667=r1709 (pinned 1715z kit af4c51de)
+OK  S2.pin_blob_present r7673=r1896 (pinned 1715z kit af4c51de)
+OK  S2.pin_blob_present r7693=r6407 (pinned 1715z kit af4c51de)
+OK  S2.cross_pair_pinned r7679=r7904
+OK  S2.cross_pair_pinned r7721=r7788
+OK  S2.9001_rows_snapshot_absent 59/59 (rows_measured_before=0)
+OK  S2.partner_gate_in_snapshot r1748==1 5235335 15000000
+OK  S2.partner_third_in_snapshot r1748==1 6066105 15000000
+OK  S2.r7666_node_exact_reproduction_of_r1748 (gate+third, both sides equal)
+OK  S2.partner_gate_in_snapshot r1709==1 9724252 15000000
+OK  S2.partner_third_in_snapshot r1709==1 11514405 15000000
+OK  S2.r7667_node_exact_reproduction_of_r1709 (gate+third, both sides equal)
+OK  S2.partner_gate_in_snapshot r1896==2 3262828 15000000
+OK  S2.partner_third_in_snapshot r1896==2 3772538 15000000
+OK  S2.r7673_node_exact_reproduction_of_r1896 (gate+third, both sides equal)
+OK  S2.partner_gate_in_snapshot r6407==2 4816207 15000000
+OK  S2.partner_third_in_snapshot r6407==2 5598757 15000000
+OK  S2.r7693_node_exact_reproduction_of_r6407 (gate+third, both sides equal)
+OK  S2.cross_partner_unmeasured_in_baseline r7904
+OK  S2.cross_partner_unmeasured_in_baseline r7788
+NOTE S2.pair B (r7721=r7788): the 11426 lane is IN FLIGHT at kit time (launched 20:32Z by the mount session); r7788 must reproduce r7721 node-exactly when measured. Pair A (r7679=r7904): 11779 not launched (queue order). Neither is consumed here.
+OK  S2.new_nondup_keys=53 (got 53)
+== S3 ledger accounting
+OK  S3.ledger_rows=1259 (got 1259)
+OK  S3.ledger_distinct_keys=1089 (got 1089)
+OK  S3.9001_keys_intersect_ledger_keys=0 (got [])
+NOTE S3 without the worklist the ledger-only recomputation uses the published stage-1 derivation (report.txt of the 1955z kit): ledger-only 674.
+== S4 census arithmetic (pre-registered stage-2 row)
+OK  S4.snapshot_unique_gate_rows=2163 (got 2163)
+OK  S4.snapshot_unique_third_rows=2028 (got 2028)
+OK  S4.stage1_baseline=gate 2241 third 2108 (pinned 1850Z)
+OK  S4.baseline_closed_group_rows=98 (got 98)
+OK  S4.baseline_closed_groups=49 (distinct keys; got 49)
+OK  S4.baseline_closed_groups_all_two_member_rows
+OK  S4.9001_keys_disjoint_from_closed_group_keys (no baseline group changes)
+OK  S4.4_backward_dup_keys_not_already_closed
+OK  S4.prereg_stage2_row_12of12 (got 12/12; pre-registered 1810Z commit b1818757 BEFORE any drain measurement)
+OK  S4.prereg_notes_backward4_crosspairA_B (pre-registered wording)
+NOTE S4.post9001_state=gate 2300 third 2167 ledger-only 674 union 2974 keys 2775 row-sec 53 key-sec 53 closed 53
+NOTE S4 dup groups total 3597 (worklist property, public constant, unchanged)
+OK  S4.row_secured_52+1(9001)=53
+== S5 r7695 profile (external battery disclosed, not consumed)
+NOTE S5 r7695 gate 1 25869677 30000000 decisive; third INDEF @30M in-lane. The external third-60M battery (mount kit 4947f40b + third-party verification 51ebcc4d) resolved the third at 60M matching the gate verdict (WIN @30,847,534). That resolution is ADOPTION-PENDING and is NOT consumed by this census: the in-lane INDEF form marker is what counts as the raw third row here, exactly as r2182 (class 1016) was counted at the 1850Z stage-1 census.
+OK  S5.r7695_third_counts_as_raw_third_row (INDEF form, census semantics)
+== S6 drain stage judgment (published drain_check.py)
+OK  S6.planner_classes=789 (got 789)
+NOTE S6 constructed planner = pinned 1445Z planner + the two completed drain stages only (1016 stage-1: 55/55 secured; 9001 stage-2: 59/59 secured). 11426/11779 rows left at their pre-drain 0-measured values: the 11426 lane is in flight at kit time and its completions belong to stage 3.
+OK  S6.drain_check_pin MATCH
+OK  D0.planner_classes=789 (expect 789)
+OK  D0.expectation_stages=4 (expect 4)
+OK  D1.class_1016_rows=55 (expect 55)
+OK  D1.class_1016_DRAIN_STAGE_COMPLETE (55/55 measured, remaining_keys 0, secured)
+OK  D2.class_9001_rows=59 (expect 59)
+OK  D2.class_9001_DRAIN_STAGE_COMPLETE (59/59 measured, remaining_keys 0, secured)
+OK  D3.class_11426_rows=59 (expect 59)
+PARTIAL  class_11426 not started (0/59 rows measured; planner edition predates the drain)
+OK  D4.class_11779_rows=59 (expect 59)
+PARTIAL  class_11779 not started (0/59 rows measured; planner edition predates the drain)
+OK  D5.baseline_row_present
+OK  D5.stage_1_raw_deltas==new_raw_rows (39/39)
+OK  D5.stage_1_keys_delta==new_measured_keys (39)
+OK  D5.stage_1_union_delta==gate_delta (39)
+OK  D5.stage_2_raw_deltas==new_raw_rows (59/59)
+OK  D5.stage_2_keys_delta==new_measured_keys (55)
+OK  D5.stage_2_union_delta==gate_delta (59)
+OK  D5.stage_3_raw_deltas==new_raw_rows (59/59)
+OK  D5.stage_3_keys_delta==new_measured_keys (55)
+OK  D5.stage_3_union_delta==gate_delta (59)
+OK  D5.stage_4_raw_deltas==new_raw_rows (59/59)
+OK  D5.stage_4_keys_delta==new_measured_keys (55)
+OK  D5.stage_4_union_delta==gate_delta (59)
+== TOTAL OK=21 BAD=0 PARTIAL=2
+OK  S6.drain_check_exit_0 (BAD=0)
+OK  S6.drain_1016_COMPLETE
+OK  S6.drain_9001_COMPLETE
+OK  S6.drain_11426_not_complete (in flight, as constructed)
+OK  S6.drain_11779_not_started
+OK  S6.drain_check_TOTAL_BAD=0
+== SUMMARY
+NOTE 11x11 empty board: UNKNOWN. No verdict consumed. WIN/LOSS adjudication is chain-owner only. All rows adoption-pending scratch; nodes are df-pn bookkeeping, not game-theoretic depth.
+NOTE check.py/build.py not run (no repo checkout; standing convention disclosure).
+NOTE Primary lane data: mount dir _n11-186th-class9001-lane (mount session output, not a repo blob); transported as the pinned lane blobs listed in S0.
+DELTA9001_OK=86 DELTA9001_BAD=0
