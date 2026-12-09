@@ -42,7 +42,7 @@ battery level, class 1016 is now 55/55 two-impl row-closed and class
   fields are pair-identical.
 - Lane markers NOT modified: r2182.third.done / r7695.third.done in the
   lane dirs keep their 30M indef records (`0 30000001 30000000
-indef`); adoption of the 60M results into lane-level bookkeeping is
+  indef`); adoption of the 60M results into lane-level bookkeeping is
   the chain owner's call (236th-host precedent: lane markers stay).
 
 ## Verification
