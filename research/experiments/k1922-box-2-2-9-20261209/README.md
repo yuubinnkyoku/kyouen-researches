@@ -1,5 +1,5 @@
 # K1922 Addendum 4・5 実験キット: (2,2,9)・(2,3,6)・(3,3,4)センサス（36点箱3件）・g1一様性予想の反証・等長対合ペアリングの全系検査・g(∅)=2の初出現
-・Addendum 7: (2,3,7)/(3,3,5)/(2,2,10)センサス（40-45点箱3件・n>36の初例）— s=9の2箱同時確定・容量14/15/12=K_circ厳密一致（容量一致18箱）・τ=5の3D箱初出現・b_max=10新記録・K1930禁止組分類・K1931 s(2,2,m)=12 (m≥27)・K1933 (2,3,m)禁止組分類・K1934 C(m)ランプ分解
+・Addendum 7: (2,3,7)/(3,3,5)/(2,2,10)センサス（40-45点箱3件・n>36の初例）— s=9の2箱同時確定・容量14/15/12=K_circ厳密一致（容量一致18箱）・τ=5の3D箱初出現・b_max=11新記録・K1930禁止組分類・K1931 s(2,2,m)=12 (m≥27)・K1933 (2,3,m)禁止組分類・K1934 C(m)ランプ分解
 
 対応item: `research/knowledge/items/K1922-3d-small-box-census-gempty-rho3.md` Addendum 4・5
 + `research/knowledge/items/K1925-isometric-involution-pairing-classification.md`
@@ -261,13 +261,32 @@ downset DPはメモリ制約のため開番地Float64ハッシュ版grundy_downs
   τ証人2/3/4がV1-V5 ALL VERIFIED（verify_tau_2_2_10.log・
   TS BigInt第3経路・triplesは全体点インデックス規約で集合一致）。
 
-### g(∅)予測のdownset検証（grundy_downset2.js・開番地Float64ハッシュ版）
+### g(∅)予測のdownset検証（grundy_downset2.js・grundy_downset3.js・第2セッション完了）
 
-[(2,3,7)のdownset走行は環境メモリ制約で全8軌道代表が起動直後にOOM-Killed
-（chainA2.log・05:35:01-16Z）。grundy_downset2.jsは36点(2,2,9)まで較正済みだが
-42点(2,3,7)のdown-set状態空間は本環境に収まらない。(3,3,5)(45点)も全9軌道代表がOOM-Killed（chainB3.log・05:05:40Z）。
-(2,2,10)(40点)はchainB3でdownset走行予定・結果待ち。g(∅)予測検証は別実装
-（状態数削減・ディスクベース）が必要・次回課題。]
+- **(2,2,10)（40点）**: 5軌道代表（p0=(0,0,z) z=0..4）をgrundy_downset2.js
+  （log2slots 26）で走行し**全代表 g_single=0 → g(∅)(2,2,10)=1**
+  （output/downset_g1_2_2_10.json・Addendum 7本文のとおり）。第2セッション
+  （06:4x-07:2xZ）の同一スクリプト・同一パラメータ再実行は全5代表で
+  downset_nodes・g_single・g_hist_downsetが完全一致（二重実行決定論・
+  output/downset_g1_2_2_10_rerun.json）。
+- **(2,3,7)（42点）**: Addendum 7でOOM-Killedだった42点箱を、新規実装
+  **grundy_downset3.js**（Uint32+Uint16パック・6B/slot開番地コンパクト
+  ハッシュ・log2slots 27=805MB）で走行。全8軌道代表（p0=(0,0,z) z=0..3・
+  (0,1,z) z=0..3・軌道サイズ8/8/8/4/4/4/4/2で42点を被覆）が
+  **すべて g_single=1 → g(∅)(2,3,7)=mex{1}=0**
+  （output/downset_g1_2_3_7.json・downset_nodes計548,147,455・各~181-222s）。
+  **Addendum 5の偶奇交互予測（m奇数でg(∅)=0）がm=7で的中**。
+  g(∅)(2,3,m)列は m=3..7 = 0,1,0,1,0。軌道定理より42点すべてg1=1で
+  **g1一様箱は測定17箱中14箱**。rep(0,1,3)の二重実行はruntime以外完全一致。
+  downset内のGrundy値は**g=10に到達**（5代表で14局面・
+  この箱族の測定で初のg≥10出現・(2,3,6)の全域max g=9を超える。
+  (2,3,7)の全域max gは全体センサス未実行のため≥10のみ確定）。
+  較正: (2,2,9)公表5代表（g 0,0,2,2,0）・(2,2,10) z0（downset2実測）と
+  downset_nodes・g_single・g_hist_downsetが全一致
+  （output/downset3_calib_2_2_9.json・downset3_calib_2_2_10.json）。
+- **(3,3,5)（45点）**: 9軌道代表のdown-set状態数は本環境のメモリ上限
+  （cgroup約1.09GB）に収まらず未実行（downset3のlog2slots 28=1.6GBが必要・
+  次回課題）。g(∅)=3予測（(3,3,m)単調+1）は引き続き未検証。
 
 ### 全称定理4件（K1930・K1931・K1933・K1934・本セッションの理論成果）
 
@@ -326,6 +345,16 @@ downset DPはメモリ制約のため開番地Float64ハッシュ版grundy_downs
   quads_check.js較正12箱ALL PASS・(2,2,8) census較正が公表
   census_2_2_8.jsonと完全一致（calib_census_2_2_8.json）。
 - grundy_downset2.js（新規）: (2,2,9)公表5軌道代表と全統計完全一致で較正。
+- grundy_downset3.js（第2セッション・新規コンパクトハッシュ）: (2,2,9)公表
+  5軌道代表・(2,2,10) z0（downset2実測）と全統計完全一致で較正。
+  (2,3,7) rep(0,1,3)二重実行はruntime以外完全一致。
+- guard(3,3,5)独立再実行（第2セッション）: guard_split.js（(p1,p2)2点
+  プレフィックス990分割・stride並列・guard_merge.pyでマージ）が公表
+  guard_3_3_5.json（単体guard.js・2913.5s）と全統計（block_points
+  539,839,768・maximal_total 16,199,896・tau_hist・G_hist・b_hist・size×ρ・
+  dichotomy_pass・b_max=11・tau_max=5）完全一致
+  （output/guard_3_3_5_rerun.json・別実装経路による再現）。τ=5証人
+  （|S|=14・p=(2,0,3)・b=9）も公表と同一。
 - 証人18件VERIFIED・quads独立再導出3箱一致（verify_witnesses_*.log・
   verify_cross3_237_335_2210.log）。
 - τ証人: (2,3,7) τ=3/4/5がV1-V5 ALL VERIFIED（verify_tau_2_3_7.log）。
@@ -364,6 +393,12 @@ downset DPはメモリ制約のため開番地Float64ハッシュ版grundy_downs
   公表値と完全一致。
 - `grundy_downset.js`: 点p0を含むdown-set限定DP（Number累乗マスク・Map・
   bit演算不使用）。較正: (2,2,7) p=(0,0,0) でg1=3（公表値）。
+- `grundy_downset3.js`（第2セッション・新規）: 同じ数学・6B/slot開番地
+  コンパクトハッシュ（Uint32 keyLo+Uint16 keyHiVal）。log2slots 27=805MBで
+  42点箱が1.09GB環境に収まる。有効範囲n≤44・g≤15。較正は上記検証スタック。
+- `guard_split.js` / `guard_merge.py`（第2セッション・新規）: guard.jsの
+  (p1,p2)2点プレフィックス分割版（予算付きチャンク・進捗ファイル・マージ）。
+  300s制限のbash環境で(3,3,5)の990プレフィックス全走行に使用。
 - `verify_witness_py.py` / `verify_grundy_mask_py.py` / `verify_tau4_py.py` /
   `verify_tau_general.py`（Addendum 5・任意箱・任意τに一般化）:
   Python Fraction厳密述語による独立検証（JS実装と共有コードなし）。
@@ -392,7 +427,9 @@ downset DPはメモリ制約のため開番地Float64ハッシュ版grundy_downs
 ## エピステミック状態
 
 - (2,2,9)・(2,3,6)・(3,3,4)の全数値と小型箱の再計算値は有限完全列挙の確定値。
-- s(2,3,m)のm=6崩壊・g(∅)の偶奇交互・(3,3,m)の単調成長は有限観察。
+- s(2,3,m)のm=6崩壊・(3,3,m)の単調成長は有限観察。g(∅)の偶奇交互
+  （(2,3,m) m=3..7 = 0,1,0,1,0）はm=7までの有限観察（Addendum 5予測は
+  m=7で的中・予測子としては未証明）。
 - g1一様性予想は反証済み（2反例・2実装確認）。軌道定理は証明済み（全称）。
 - ペアリング全系否定（K1925）は全称定理（証明+機械検証）。
 - s(2,2,m)のm→∞挙動はK1931で確定（s=12 ∀m≥27・極大⟺最大・(3,3,3,3)型のみ）。s(2,3,m)/(3,3,m)列・g(∅)の予測子・ρの非有界性は未解決のまま。
