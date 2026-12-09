@@ -1,10 +1,10 @@
 ---
 id: K1922
-title: "3D曲線q=4小箱センサスの拡張（(2,2,4)・(2,2,5)・(2,3,3)）: g(∅)=0が5箱連続（空盤は後手勝ち）・Grundy値は5まで成長・guard ρ=3の初出現（二分法はρ=3でも成立）・ρ=2の「容量行のみ」観察の棄却・等長対合ペアリングの全系否定（x/y-flipは全2×k×l箱で矩形共円補題により不成立）・曲線容量はK_circと一致（m≤5）・Addendum 2: g(∅)列は非単調（m=6で反証）・(2,2,8)はs=8・容量12=K_circ飽和値・新3箱で容量一致12箱・ρ=4初出現・(2,3,4)禁止組294組erratum・Addendum 3: g(∅)は12箱確定（m=2..8で0,0,0,0,0,1,0,0）・単独局面Grundy一様性・n>32 JS 32bitガード"
+title: "3D曲線q=4小箱センサスの拡張（(2,2,4)・(2,2,5)・(2,3,3)）: g(∅)=0が5箱連続（空盤は後手勝ち）・Grundy値は5まで成長・guard ρ=3の初出現（二分法はρ=3でも成立）・ρ=2の「容量行のみ」観察の棄却・等長対合ペアリングの全系否定（x/y-flipは全2×k×l箱で矩形共円補題により不成立）・曲線容量はK_circと一致（m≤5）・Addendum 2: g(∅)列は非単調（m=6で反証）・(2,2,8)はs=8・容量12=K_circ飽和値・新3箱で容量一致12箱・ρ=4初出現・(2,3,4)禁止組294組erratum・Addendum 3: g(∅)は12箱確定（m=2..8で0,0,0,0,0,1,0,0）・単独局面Grundy一様性・n>32 JS 32bitガード・Addendum 4: (2,2,9)（36点・初のn>32箱）はs=8・容量12=K_circ飽和（容量一致13箱）・g(∅)=1で2つ目のスパイク・g1一様性予想は(2,3,3)/(2,2,9)で反証（g1は等長軌道上定数・軌道定理）・τ=4が(2,2,m)族で初出現"
 kind: proposition
 status: computed
 topics: [higher-dimensional, grundy, maximal-safe, guard, capacity, pairing]
-aliases: [3D small box census extension, g-empty zero pattern, rho=3 first appearance, pairing negative result, curve capacity equals circle capacity, g-empty nonmonotone, rho=4 first appearance, 234-quads erratum 294, cube 333 census, g-empty twelve boxes, single-stone grundy uniformity, js 32bit truncation guard, verify grundy array bisect]
+aliases: [3D small box census extension, g-empty zero pattern, rho=3 first appearance, pairing negative result, curve capacity equals circle capacity, g-empty nonmonotone, rho=4 first appearance, 234-quads erratum 294, cube 333 census, g-empty twelve boxes, single-stone grundy uniformity, js 32bit truncation guard, verify grundy array bisect, 229 first n over 32 box, g1 uniformity refuted, orbit theorem g1, tau4 first in 22m family, capacity agreement thirteen boxes]
 relations:
 - type: depends_on
   target: K1921
@@ -24,6 +24,9 @@ relations:
 - type: related
   target: K1918
   note: guard二分法の拡張検証。(2,4,4)で初出現のτ=4ブロック点（32点・Addendum 2ではρ=4として公表）でも|G|∈{0,1,3}・τ=1⟺G≠∅は全ブロック点で成立し、verify_tau_witness.py（Addendum 3）でτ=4が独立確定された
+- type: related
+  target: K1925
+  note: 等長対合ペアリングの完全分類（Addendum 4の機械検査を全称化）。m=2立方体13対合・奇数m≥3は6対合・偶数m≥4は9対合のすべてが補題Aの条件を満たさない（明示的危険矩形族つき）
 artifacts:
 - path: research/experiments/k1918-dim-extension-20261208/scripts/dim_grundy_census2.py
   role: code
@@ -76,6 +79,54 @@ artifacts:
 - path: research/experiments/k1922-grundy-m6-m8-20261209/MANIFEST-sha256.txt
   role: manifest
   note: 実験dir全69ファイルのsha256ピン（本dirの完全性検証用）
+- path: research/experiments/k1922-box-2-2-9-20261209/scripts/boxlib.js
+  role: code
+  note: BigInt厳密禁止組列挙（Addendum 4実装の共通ライブラリ・12箱の禁止組数が公表厳密族と完全一致）
+- path: research/experiments/k1922-box-2-2-9-20261209/scripts/census.js
+  role: code
+  note: canonical DFS+増分blockCount極大センサス（n>32も可・2分割マスク）。(2,2,7)/(2,2,8)/(2,4,4)公表値と完全一致較正
+- path: research/experiments/k1922-box-2-2-9-20261209/scripts/grundy.js
+  role: code
+  note: 辞書順post-order mex DP（n≤52・2分割マスク+開番地ハッシュ）。(2,2,6)/(2,2,7)/(2,2,8)公表g_histと完全一致較正
+- path: research/experiments/k1922-box-2-2-9-20261209/scripts/guard.js
+  role: code
+  note: 全ブロック点のb・τ・G計算（τはr=1..6全組合せ）。(2,2,8)公表統計と完全一致較正
+- path: research/experiments/k1922-box-2-2-9-20261209/scripts/grundy_downset.js
+  role: code
+  note: p0を含むdown-set限定DP（Number累乗マスク・bit演算不使用の独立経路）。g1軌道代表の独立検証
+- path: research/experiments/k1922-box-2-2-9-20261209/scripts/pairing.js
+  role: code
+  note: 等長対合ペアリング全系検査（K1925の機械検証・公表7+追加3対合×m、m=2立方体48元全列挙）
+- path: research/experiments/k1922-box-2-2-9-20261209/scripts/verify_witness_py.py
+  role: code
+  note: Python Fraction厳密述語による極大証人独立検証（(2,2,9)全サイズ・bit31バグの捕捉器）
+- path: research/experiments/k1922-box-2-2-9-20261209/scripts/verify_grundy_mask_py.py
+  role: code
+  note: Python全マスクDP（Fraction厳密・JSと共有コードなし）。小型箱のg_hist・g1配列の全数一致検証
+- path: research/experiments/k1922-box-2-2-9-20261209/scripts/verify_tau4_py.py
+  role: code
+  note: τ=4証人の独立検証（S安全+極大+b再導出+τ全組合せ再計算+G=∅）
+- path: research/experiments/k1922-box-2-2-9-20261209/scripts/orbit_check.py
+  role: code
+  note: g1の等長軌道定数性の機械検査（全測定箱）
+- path: research/experiments/k1922-box-2-2-9-20261209/output/census_2_2_9.json
+  role: data
+  note: (2,2,9)極大センサス（22,908,151安全・962,520極大・s=8・容量12・全サイズ証人つき）
+- path: research/experiments/k1922-box-2-2-9-20261209/output/grundy_2_2_9.json
+  role: data
+  note: (2,2,9)Grundy完全計算（g(∅)=1・max g=8・g_hist・g1全36点）
+- path: research/experiments/k1922-box-2-2-9-20261209/output/guard_2_2_9.json
+  role: data
+  note: (2,2,9)guardセンサス（24,759,384ブロック点・二分法PASS・τ=4が384点・size×ρ）
+- path: research/experiments/k1922-box-2-2-9-20261209/output/pairing_full.json
+  role: data
+  note: ペアリング全系検査結果（公表7対合m=2..9・追加3対合偶数m=4..12・立方体13対合・補題C全10対合）
+- path: research/experiments/k1922-box-2-2-9-20261209/output/verification_log.txt
+  role: data
+  note: 独立検証ログ（12箱較正・証人検証・τ=4・JS-vs-PY一致・軌道定数・決定論性再実行）
+- path: research/experiments/k1922-box-2-2-9-20261209/MANIFEST-sha256.txt
+  role: manifest
+  note: 実験dir全ファイルのsha256ピン
 scope: >-
   3D曲線q=4ゲーム（禁止=4共線 or 4共円、normal play）の小箱5種
   （{0,1}^3・(2,2,3)・(2,2,4)・(2,3,3)・(2,2,5)）における全安全局面の
@@ -83,6 +134,8 @@ scope: >-
   よる後手勝ち証明の可能性の系統的否定。全て有限完全計算（2^8〜2^20）。
   Addendum 1-3で(2,2,6)..(2,2,8)・(2,3,4)・(2,3,5)・(3,3,3)・(2,4,4)に
   拡張（Grundyは合計12箱確定・DFS+ハッシュDP+全マスクDP）。
+  Addendum 4で(2,2,9)（36点・JS 32bitと2^n全マスクの両限界を超える初の箱）
+  に拡張（g(∅)は13箱・容量のK_circ一致は13箱・g1は13箱測定で非一様性を含む）。
 ---
 
 ## 命題（有限確定値）
@@ -435,6 +488,8 @@ g=0、(2,2,7)は全g=3、(2,2,8)・(2,3,5)・(2,4,4)は全g=1
 下ではg(∅)=1 ⟺ 全単独局面がP局面（g=0）であり、上記7箱すべてでこの
 整合が成立している。**予想（未証明）**: 任意の3D箱で全単独局面の
 Grundy値は等しい。反例探索は次課題。
+（**更新2026-12-09・Addendum 4**: この予想は(2,3,3)・(2,2,9)で反証された。
+正しい不変量は等長軌道定数性（軌道定理）。詳細はAddendum 4。）
 
 ### τ=4の独立確定（verify_tau_witness.py・新規）
 
@@ -492,5 +547,117 @@ PASS。τ=4点を含む極大集合はサイズ11×16・サイズ12×16の32集�
   verify_grundy_array.py V1-V6の2実装一致。極大センサスは3実装一致）。
 - 単独局面一様性は7箱の有限観察（全称主張なし・反例探索は次課題）。
 - g(∅)列・max g・s列・b_maxの成長は有限観察。
+- check.py/build.py未実行（repo checkoutなし・慣例開示）。
+- パソコン到達不可（scheduled task実行）。
+
+## Addendum 4: (2,2,9)センサス（36点・初のn>32箱）・g1一様性予想の反証と軌道定理・τ=4の(2,2,m)族初出現・容量一致13箱（2026-12-09）
+
+n=36は2^n全マスクDPも公表dimgrundy_big.js（JS 32bit）も超える初めての
+箱である。新実装3本（共通boxlib.js: BigInt厳密禁止組、census.js: canonical
+DFS+増分blockCount、grundy.js: 辞書順post-order mex DP、guard.js）で計算し、
+Python Fraction厳密述語の独立検証器4本（verify_witness_py.py・
+verify_grundy_mask_py.py・verify_tau4_py.py・orbit_check.py）と別経路DP
+（grundy_downset.js）で検証した。較正: 12箱の禁止組数が公表厳密族
+（12/33/80/112/161/300/513/832/294/468/551/808）と完全一致
+（quads_check.js）、census.jsは(2,2,7)/(2,2,8)/(2,4,4)の安全数・極大
+ヒストグラム・s・容量が公表値と完全一致、grundy.jsは(2,2,6)/(2,2,7)/(2,2,8)
+のg(∅)・g_hist・max_gが公表値と完全一致、guard.jsは(2,2,8)の全統計
+（6,454,832点・τ_hist・G_hist・b_max・size×ρ）が公表値と完全一致。
+(2,2,9)のcensus/grundy/guardは再実行でruntime以外byte-identical。
+
+### (2,2,9) 極大・Grundy・guardセンサス（確定値）
+
+| 盤 | 点 | 禁止組 | 安全集合 | 極大サイズ別 | s | 容量 | g(∅) | max g |
+|---|---:|---:|---:|---|---:|---:|---:|---:|
+| (2,2,9) | 36 | 1,281 | 22,908,151 | 8:464・9:65,208・10:574,544・11:312,336・12:9,968 | **8** | **12** | **1** | 8 |
+
+- 極大集合総数962,520。**s列 m=2..9 = 4,5,6,7,7,7,8,8**（m=9でも8）。
+- **容量12はK1744のK_circ閉形式飽和値（m≥8）と一致 → 容量一致は13箱**
+  （Addendum 3 erratumの12箱+(2,2,9)）。共線禁止の追加は13箱すべてで
+  一度も容量を下げない。
+- g_hist {0:5,754,030, 1:6,247,727, 2:4,216,648, 3:4,644,478, 4:1,208,792,
+  5:725,300, 6:99,248, 7:11,904, 8:24}（総和=安全数と一致）。
+  **g(∅)列 m=2..9 = 0,0,0,0,0,1,0,0,1**: m=6に続く2つ目のスパイク。
+  g(∅)=1の既知箱は(2,2,6)・(2,3,4)・(3,3,3)・(2,2,9)の4箱。
+- guard: ブロック点24,759,384点すべてで二分法（|G|∈{0,1,3}・τ=1⟺G≠∅）
+  PASS。τ_hist {1:12,024,744, 2:11,982,000, 3:752,256, 4:384}・
+  G_hist {0:12,734,640, 1:5,883,088, 3:6,141,656}・b_max=6。
+- **τ=4が(2,2,m)族で初出現**（全体では(2,4,4)に次ぐ2箱目）。384点は
+  すべて容量行（サイズ12）の極大集合（size×ρ: 12,4:384）。
+  τ=4証人（b=5・5三つ組）はverify_tau4_py.pyで独立検証VERIFIED
+  （S安全+極大+b再導出+τ=4全組合せ再計算+G=∅）。
+- 全サイズ（8..12）の最初の極大証人がPython Fraction厳密述語で
+  安全+極大ともVERIFIED（verification_log.txt）。
+
+### g1一様性予想の反証と軌道定理
+
+Addendum 3の予想「任意の3D箱で全単独局面のGrundy値は等しい」は**偽**
+（反例2箱・g1測定は計13箱で一様11箱・非一様2箱）:
+
+- **(2,3,3)**: g1は3×3格子パターン（(y,z)平面・x非依存）:
+  角=3・辺中点=2・中心=1（[3,2,3;2,1,2;3,2,3]）。JS grundy.jsと独立
+  Python全マスクDP（verify_grundy_mask_py.py・Fraction厳密）が
+  g_hist・g1配列含め全数値一致。g(∅)=0=mex{1,2,3} ✓。
+- **(2,2,9)**: g1はzパターン [0,0,2,2,0,2,2,0,0]
+  （z∈{2,3,5,6}→2・z∈{0,1,4,7,8}→0・x,y非依存・z↔8−z対称）。
+  5軌道代表（z=0,1,2,3,4）が独立実装grundy_downset.js（Number累乗
+  マスク・Map・bit演算不使用の別経路）で完全一致。
+  g(∅)=1=mex{0,2} ✓。
+  （注: 当初このパターンを「周期4」と記述したが、z=5の値が2であること
+  から周期4でないことが判明した。データは最初から正しく、記述のみ訂正。）
+
+**軌道定理（全称・証明済み）**: box Bの等長変換σは禁止族（4共線・4共円）
+を保存する（共線性・共円性はユークリッド等長変換で不変）。ゲーム木は
+禁止族のみで決まるため、任意の局面Sで **g(σ(S))=g(S)**。特にg1
+（単独局面のGrundy値）はbox等長群の軌道上で定数。全測定箱（10箱の
+g1データ）で機械確認（orbit_check.py・反例2箱も軌道定数は満たす）。
+証明: ゲームの合法手関係は「S+pが安全」すなわち「S+pがいかなる禁止組も
+含まない」で定まり、σ(禁止組)=禁止組よりS+p安全⟺σ(S)+σ(p)安全。
+よってσはゲーム木の同型を誘導し、normal playのGrundy値は同型で保たれる。∎
+
+g1非一様性は「等長軌道をまたぐ変動」であり、軌道定理と矛盾しない。
+(2,2,9)のパターンはz↔8−z対称（z-flip軌道）、(2,3,3)は(y,z)格子の
+D4軌道（角4点・辺中点4点・中心1点）でそれぞれ軌道内一様。
+
+### ペアリングの全系検査（K1925へ昇格）
+
+(2,2,m)の等長対合ペアリングを公表7対合についてm=2..9で危険組の全数
+計算（m=4は公表値x:28/y:28/xy:16/xz:8/yz:8/antipodal:12/z-half:16と
+完全一致較正）、偶数m≥4の追加3対合（plain z-flip・transpose∘z-flip・
+anti-transpose∘z-flip）をm=4..12で、m=2立方体は等長群48元を全列挙して
+不動点なし対合13個すべてを検査した。**すべて危険**。明示的危険矩形族
+（全10対合×m=2..12）の機械検査と群構造の分類により全称定理として
+K1925に昇格（等長対合ペアリングはいかなる(2,2,m)でも後手勝ちを証明
+しない）。詳細・数表はK1925。
+
+### 実装ノート（バグ開示・正直記録・すべて検証器が捕捉）
+
+1. **buildPerPointのrestマスク比較（bit31）**: restLoをUint32Arrayにした
+   ため、bit31を含むrestマスクとの`===`比較が（int32負値 vs unsigned
+   正値で）常に偽になった。n≤32ではbit31が必ず最大インデックスの点に
+   なるためrestに現れず発動不能。(2,2,9)（bit31=(1,1,4)が最大でない）で
+   初発動し、最初の走行は偽の容量13（size13極大20個）を出した。
+   **Python証人検証が即捕捉**（size13証人が4共線{31,32,34,35}を含み
+   REJECT）。修正: restLo→Int32Array。公表dimdfs.jsのquad mask≥2^31
+   バグと同型で、n>32では符号付き比較が必須。
+2. **grundy.jsのmexバッファクリア漏れ**: seen[]を0..mexまでしかクリア
+   せず、mex超過のインデックスが次ノードに残存してg値が不当に増大
+   （max_g=29>nという不可能値）。公表g_histとの較正が捕捉。
+   修正: seen[0..n]クリア。
+3. **pairing.js初回のMap値型不一致**: σの像を点配列で格納しキー文字列
+   集合と比較して全ゼロ（自明に誤りと判別）。修正後にm=4公表値一致。
+4. **README記述の誤り（数値は不変）**: (2,2,9)のg1パターンを当初
+   「周期4」と記述したがz=5で反例（実データは最初から正しい）。
+   「一様性は12箱中11箱」も数え直すと13箱中11箱。いずれも計算結果に
+   影響なし・訂正済み。
+
+### エピステミック状態（本addendum）
+
+- (2,2,9)の全数値と小型箱の再計算値は有限完全列挙の確定値
+  （2実装一致または独立Python検証済み・決定論性再実行一致）。
+- g1一様性予想は反証済み（2反例・2実装）。軌道定理は全称（証明+機械検証）。
+- ペアリング全系否定はK1925として全称定理（証明+機械検証）。
+- s列のm→∞挙動・g(∅)の予測子・ρの非有界性は未解決のまま。
+  g(∅)列の非単調性（2スパイク）は有限観察。
 - check.py/build.py未実行（repo checkoutなし・慣例開示）。
 - パソコン到達不可（scheduled task実行）。
