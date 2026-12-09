@@ -137,6 +137,22 @@
    }
   },
   {
+   "row": "6x9",
+   "orbits": 24898,
+   "noTau1Orbits": 0,
+   "chunks": 6,
+   "types": {
+    "012|034": 146524,
+    "012|034|056": 16194,
+    "012|034|056|078": 172,
+    "012|034|135": 55573,
+    "012|034|056|135": 12112,
+    "012|034|135|245": 1644,
+    "012|034|056|135|146": 1101,
+    "012|034|056|135|146|236": 17
+   }
+  },
+  {
    "row": "6x10",
    "orbits": 3814,
    "noTau1Orbits": 21,
@@ -287,10 +303,10 @@
   "rhoOrbitMatch": "16/16 rows match published rho_census_rows_n3_n7.json",
   "k1918Reproduction": "rho>=2-orbit no-disjoint points: triangle 34, tri+1e 10, pasch 2, tri+2e 4 = 50 total, exact match to K1918 addendum",
   "invSampleVerification": "6x8/6x10/7x8: invariant grouping + 30-sample canon agreement per class, 0 mismatch",
-  "fanoCheck": "30 labeled Fano planes generated (7!/168), membership machine-verified for all 7 union<=7 types"
+  "fanoCheck": "30 labeled Fano planes generated (7!/168), membership machine-verified for all 7 union<=7 types",
+  "row6x9": "24898 orbits in 6 witness-range chunks; all chunks noTau1Orbits=0 and canon-sample mismatch=0; orbits=24898 and rho_ge2_orbit_count=0 match published rho_census_rows_n3_n7.json (cross-check extended to 17/17 rows); first 3 chunks re-executed in the publishing session, exact match with prior session records"
  },
  "notProcessed": [
-  "6x9",
   "7x9 (8-way split witnesses)",
   "7x12 (rho>=2 portion published as K1926)"
  ]
