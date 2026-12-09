@@ -1,0 +1,21 @@
+Pins of the published 14170 closeout FINAL kit files verified by this
+session (git blob SHA-1, fetched from main and compared byte-exactly
+after local transfer):
+
+66910e0560ca3b0c9a087a08bda64e4ffe32ffb5  verify_closeout_14170.sh
+  (research/experiments/n11-14170-closeout-final-1300z-20261209/verify_closeout_14170.sh,
+  published script-first at 47fd2497 BEFORE lane completion)
+11c9d560c19c939b2a14f8e4f0780edc4afed7b9  output/closeout14170-final-run1.txt
+11c9d560c19c939b2a14f8e4f0780edc4afed7b9  output/closeout14170-final-run2.txt
+  (published run1 == run2 identical blobs, as claimed by 919dda7f)
+
+Local transfer verification: sha1("blob <len>\0" + content) recomputed
+after tools.file_system.write_file transfer; both files match the
+GitHub blob SHAs above byte-exactly.
+
+Re-run protocol: bash verify_closeout_14170.sh executed twice in this
+session's environment against the live 14170 lane raws
+(_n11-178th-class14170-lane/output, unchanged since LANE14170_DONE
+12:55:58Z; battery raws live in separate battery dirs). Both runs
+byte-identical with each other AND with the published
+closeout14170-final-run1.txt (cmp).
