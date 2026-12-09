@@ -1,0 +1,14 @@
+=== quad_classify_33m.js mode=full: m=2..7 構成別「幾何⟺モデル」双方向検証 + 完全列挙総数照合 ===
+m=2: geoTotal=112 compTotal=112 | A=0/0 B=36/36(vB=0) C=0/0(mid=0 edge=0) E=0/0(dmid=0 dend=0) F=76(tl=0 gen=76)
+  viol: 31=0 211=0 noneGeo=0 Ftl=0 | checks A=true B=true C=true E=true 211=true Ftl=true tot=true EXACT
+m=3: geoTotal=468 compTotal=468 | A=0/0 B=108/108(vB=0) C=30/30(mid=6 edge=24) E=16/16(dmid=0 dend=16) F=314(tl=0 gen=314)
+  viol: 31=0 211=0 noneGeo=0 Ftl=0 | checks A=true B=true C=true E=true 211=true Ftl=true tot=true EXACT
+m=4: geoTotal=1117 compTotal=1117 | A=9/9 B=288/288(vB=0) C=180/180(mid=60 edge=120) E=40/40(dmid=8 dend=32) F=600(tl=0 gen=600)
+  viol: 31=0 211=0 noneGeo=0 Ftl=0 | checks A=true B=true C=true E=true 211=true Ftl=true tot=true EXACT
+m=5: geoTotal=1981 compTotal=1981 | A=45/45 B=576/576(vB=0) C=330/330(mid=114 edge=216) E=88/88(dmid=24 dend=64) F=942(tl=0 gen=942)
+  viol: 31=0 211=0 noneGeo=0 Ftl=0 | checks A=true B=true C=true E=true 211=true Ftl=true tot=true EXACT
+m=6: geoTotal=3207 compTotal=3207 | A=135/135 B=1044/1044(vB=0) C=480/480(mid=168 edge=312) E=184/184(dmid=56 dend=128) F=1364(tl=0 gen=1364)
+  viol: 31=0 211=0 noneGeo=0 Ftl=0 | checks A=true B=true C=true E=true 211=true Ftl=true tot=true EXACT
+m=7: geoTotal=4775 compTotal=4775 | A=315/315 B=1692/1692(vB=0) C=654/654(mid=222 edge=432) E=280/280(dmid=88 dend=192) F=1834(tl=0 gen=1834)
+  viol: 31=0 211=0 noneGeo=0 Ftl=0 | checks A=true B=true C=true E=true 211=true Ftl=true tot=true EXACT
+FULL: ALL_EXACT m=2..7（双方向違反0・総数一致）
