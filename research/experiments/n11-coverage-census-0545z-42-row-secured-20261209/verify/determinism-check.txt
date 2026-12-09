@@ -1,0 +1,10 @@
+verify/determinism-check.txt - census 0545Z edition
+run1: dupkey_ledger_v4.py + class_planner_v4.py over input/ (snapshot parts 1-5)
+run2: same commands re-run immediately after run1
+comparison: cmp per output file
+  class-planner.csv      IDENTICAL
+  closed-groups.csv      IDENTICAL
+  closeout-queue.csv     IDENTICAL
+  key-secured-gain.txt   IDENTICAL
+  ledger-v2-report.txt   IDENTICAL
+result: DETERMINISM 5/5 byte-identical
