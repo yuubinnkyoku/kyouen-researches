@@ -1,0 +1,17 @@
+V1 PASS: third engine pin 08ea958ff59c3234... (fleet)
+V2 PASS: A/B node-identical on fields 1-8,10- (wall 258.39/408.70 excluded)
+V3 PASS: third WIN(1) @ 30369928 @ 60M cap, clean, key 1152921504606847008:68736253954, legal 104, quads=95670
+V4 PASS: r5965 worklist facts match (key/legal/serving_class 14170)
+V4 PASS: key unique in the pinned worklist (no dup partner)
+V4 PASS: kit input csv row agrees
+V5 PASS: lane r5965.done = 1 25162746 30000000 (gate WIN(1) @25,162,746 @30M)
+V5 PASS: gate 30M 4/4 node-exact WIN(1) @25,162,746 re-derived from lane raws
+V5 PASS: two-impl agreement: gate WIN(1) == third WIN(1) (third nodes 30369928)
+V5 PASS: in-lane escalation verified: gate 15M 4/4 INDET -> 30M WIN(1); third A runlimit:cap at 15M (7,396,857) and 30M (14,762,384); resolved decisively only at the battery's 60M
+V6 PASS: 1 START generation (pid 1661, 11:44:24Z, complete run)
+V6 PASS: START 11:44:24Z strictly AFTER prereg push 8ffcb938 2026-12-09T11:44:21Z (GitHub record)
+V6 PASS: A and B completion lines present
+V6 PASS: pair node-identical summary line present
+V6 PASS: ALL_COMPLETE present (clean termination)
+V7 PASS: 10 MANIFEST pins verified byte-exact
+VERIFY_R5965_OK=16 VERIFY_R5965_BAD=0
