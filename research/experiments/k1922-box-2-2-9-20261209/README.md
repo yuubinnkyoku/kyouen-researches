@@ -1,6 +1,6 @@
-# K1922 Addendum 4 実験キット: (2,2,9)センサス（36点箱・初のn>32箱）・g1一様性予想の反証・等長対合ペアリングの全系検査
+# K1922 Addendum 4・5 実験キット: (2,2,9)・(2,3,6)・(3,3,4)センサス（36点箱3件）・g1一様性予想の反証・等長対合ペアリングの全系検査・g(∅)=2の初出現
 
-対応item: `research/knowledge/items/K1922-3d-small-box-census-gempty-rho3.md` Addendum 4
+対応item: `research/knowledge/items/K1922-3d-small-box-census-gempty-rho3.md` Addendum 4・5
 + `research/knowledge/items/K1925-isometric-involution-pairing-classification.md`
 対応log: `research/log/2026-12-09-s11-lane-box-2-2-9.md`
 
@@ -90,6 +90,58 @@ Grundyを再計算し、Addendum 3の「単独局面Grundy一様性」予想の�
   ALL_CLASSIFIED: true）。外挿: m=13,14でも数式一致
   （pairing_ext.js・x-flip 325,378・xy-flip 169,196）。
 
+## Addendum 5: (2,3,6)・(3,3,4)センサス（36点箱2件）
+
+Addendum 4と同じn=36スタックで36点箱の残り2件を計算した。
+
+### 極大センサス（census_2_3_6.json・census_3_3_4.json）
+
+| 盤 | 点 | 禁止組 | 安全集合 | 極大サイズ別 | s | 容量 |
+|---|---:|---:|---:|---|---:|---:|
+| (2,3,6) | 36 | 931 | 36,329,797 | 8:48・9:17,520・10:341,672・11:664,144・12:139,100・13:2,464 | **8** | **13** |
+| (3,3,4) | 36 | 1,117 | 22,835,197 | 8:1,200・9:120,720・10:627,544・11:271,504・12:10,456・13:16 | **8** | **13** |
+
+- 極大総数 1,164,948 / 1,031,440。**容量13はK1743のK_circ(2,3,6)=13・
+  K_circ(3,3,4)=13（厳密値）と一致 → 容量一致は15箱**。
+- **s(2,3,m)列 m=3..6 = 6,7,8,8**: +1成長はm=6で崩壊（(2,2,m)と同じm=6）。
+- 全サイズ8..13の極大証人12件（2箱×6サイズ）がPython Fraction厳密述語で
+  安全+極大ともVERIFIED（witness_verify_236_334.log・quads 931/1,117も
+  独立再導出一致）。
+
+### Grundy（grundy_2_3_6.json・grundy_3_3_4.json）
+
+- **(2,3,6): g(∅)=1・max g=9（全箱初の9**・g=9の局面84個）・
+  **g1一様（全36点0）**。g_hist {0:8,568,530, 1:9,257,091, 2:6,215,972,
+  3:7,357,308, 4:2,479,512, 5:1,881,456, 6:457,132, 7:106,040, 8:6,672, 9:84}。
+- **(3,3,4): g(∅)=2（測定15箱で初の2**・max g=8。**g1非一様（値{0,1}・
+  3箱目の反例）**: x=0/2スライスは(y,z)角4点が0・x=1スライスは
+  (y,z)=(1,1),(1,2)が0・残り1（x↔2−x対称）。g(∅)=mex{0,1}=2 ✓。
+  4軌道代表がgrundy_downset.js（Number累乗マスク・別経路）で完全一致
+  （downset_3_3_4.log）。
+- **g(∅)の新パターン（有限観察）**: (2,3,m) m=3..6 = 0,1,0,1（偶奇交互）。
+  (3,3,m) m=2,3,4 = 0,1,2（単調+1）。g(∅)=1は5箱・g(∅)=2は(3,3,4)のみ。
+
+### guard（guard_2_3_6.json・guard_3_3_4.json）
+
+- (2,3,6) 29,356,528点・(3,3,4) 26,648,096点、二分法全点PASS。
+- **b_max=9（両箱・(2,3,5)の8を更新する全箱新記録）**。
+- **τ=4が両箱に出現**（(2,4,4)・(2,2,9)に次ぐ3・4箱目）。
+  (2,3,6): τ_hist {1:14,077,312, 2:13,827,288, 3:1,448,208, 4:3,720}。
+  (3,3,4): τ_hist {1:12,738,680, 2:12,685,760, 3:1,222,392, 4:1,264}。
+  τ=2/3/4の全証人5件がverify_tau_general.py（verify_tau4_py.pyの一般化・
+  新規）でV1-V5全PASS・(2,2,9)τ=4で回帰検証もPASS
+  （tau_verify_236_334.log）。
+
+### 検証スタック（Addendum 5分・すべてPASS）
+
+- 極大証人12件VERIFIED（witness_verify_236_334.log）。
+- τ証人5件+回帰1件VERIFIED（tau_verify_236_334.log）。
+- downset g1代表4点一致（downset_3_3_4.log）。
+- g1軌道定数性 全15箱PASS（orbit_check_236_334.log）。
+- 決定論性: census/grundy/guard×2箱の再実行はruntime以外byte-identical
+  （*_rerun.json 6件・verification_log.txt）。
+
+
 ## 実装
 
 - `boxlib.js`: 禁止組のBigInt厳密列挙（concyclic4は整数化した外接円判定・
@@ -107,7 +159,8 @@ Grundyを再計算し、Addendum 3の「単独局面Grundy一様性」予想の�
   公表値と完全一致。
 - `grundy_downset.js`: 点p0を含むdown-set限定DP（Number累乗マスク・Map・
   bit演算不使用）。較正: (2,2,7) p=(0,0,0) でg1=3（公表値）。
-- `verify_witness_py.py` / `verify_grundy_mask_py.py` / `verify_tau4_py.py`:
+- `verify_witness_py.py` / `verify_grundy_mask_py.py` / `verify_tau4_py.py` /
+  `verify_tau_general.py`（Addendum 5・任意箱・任意τに一般化）:
   Python Fraction厳密述語による独立検証（JS実装と共有コードなし）。
 - `orbit_check.py`: g1の等長軌道定数性の機械検査。
 - `compare_rerun.py`: 決定論性（(2,2,9)のcensus/grundy/guard再実行は
@@ -133,7 +186,8 @@ Grundyを再計算し、Addendum 3の「単独局面Grundy一様性」予想の�
 
 ## エピステミック状態
 
-- (2,2,9)の全数値と小型箱の再計算値は有限完全列挙の確定値。
+- (2,2,9)・(2,3,6)・(3,3,4)の全数値と小型箱の再計算値は有限完全列挙の確定値。
+- s(2,3,m)のm=6崩壊・g(∅)の偶奇交互・(3,3,m)の単調成長は有限観察。
 - g1一様性予想は反証済み（2反例・2実装確認）。軌道定理は証明済み（全称）。
 - ペアリング全系否定（K1925）は全称定理（証明+機械検証）。
 - s列のm→∞挙動・g(∅)の予測子・ρの非有界性は未解決のまま。

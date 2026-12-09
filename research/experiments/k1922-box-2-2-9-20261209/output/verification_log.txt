@@ -95,3 +95,30 @@ per_m/cube_m2/extra_even identical across both reruns (jq -S diff): true
 x-flip dangerous set == edge-union set, m=2..12: ALL_CLASSIFIED true (counts 6..276 = m(2m-1))
 xy-flip dangerous set == {A-pair union, B-pair union, slice square}, m=2..12: ALL_CLASSIFIED true (counts 4..144 = m^2)
 extrapolation m=13,14: x-flip 325,378 / xy-flip 169,196 (all match formulas)
+
+=== Addendum 5: witness verification (2,3,6)/(3,3,4) all maximal sizes ===
+(see witness_verify_236_334.log for full output)
+box=(2,3,6) n=36 forbidden_quads=931 (independent Python re-derivation, matches JS)
+box=(3,3,4) n=36 forbidden_quads=1117 (independent Python re-derivation, matches JS)
+12/12 witnesses (6 sizes x 2 boxes) V1 safety PASS + V2 maximality PASS -> WITNESS VERIFIED
+
+=== Addendum 5: tau witness verification (verify_tau_general.py, generalizes verify_tau4_py.py) ===
+(see tau_verify_236_334.log for full output)
+(2,3,6): tau=2 (b=5), tau=3 (b=4), tau=4 (b=7) all V1-V5 PASS -> VERIFIED
+(3,3,4): tau=3 (b=5), tau=4 (b=8) all V1-V5 PASS -> VERIFIED
+regression (2,2,9): tau=4 (b=5) V1-V5 PASS -> VERIFIED (matches Addendum 4 verify_tau4_py.py)
+
+=== Addendum 5: downset g1 verification (3,3,4) 4 orbit representatives ===
+(see downset_3_3_4.log)
+(0,0,0)->0 (predicted 0) OK / (0,0,1)->1 (predicted 1) OK
+(1,1,1)->0 (predicted 0) OK / (0,1,0)->1 (predicted 1) OK
+all 4 representatives match grundy.js g1 array (independent Number-mask DP)
+
+=== Addendum 5: orbit constancy all 15 boxes ===
+(see orbit_check_236_334.log)
+grundy_2_3_6.json: uniform=True orbit_constant=True
+grundy_3_3_4.json: uniform=False orbit_constant=True
+all 15 measured boxes (incl. reruns): orbit_constant=True, 0 violations
+
+=== Addendum 5: determinism reruns (2,3,6)/(3,3,4) ===
+census/grundy/guard x both boxes: byte-identical (ex-runtime): True (6/6)
