@@ -1,0 +1,22 @@
+# kit-pins: dup-group kit re-parse 0655Z 2026-12-09 (third-party session)
+
+## Source kit (repo path research/experiments/n11-dup-group-verify-8583-14170-20261209/, commit de8a7c1f)
+# file | sha256 (repo==local staging, byte-verified; git blob sha1s in README) | bytes
+README.md | c1a8f319f0b7131e367280c9d226b9f4d88d6168941ef39fb337bb9de600d1da | 3915
+MANIFEST.sha256 | 28174e9eeb66284cbfb2be0edaa5725a2b16c1f98a88a1cb3274d40829f7d3f2 | 178
+verify_dup_groups.py | 599fcdffcdc190f6bc956d511f151750d423732b311eec146b64f0d664750619 | 6926
+output/verify-output.txt | bc01125fdb2c459bdd4ff9fbd57745fdbc0d32c18d916b64f19f7c901f8051f9 | 3336
+output/verify-output-run2.txt | bc01125fdb2c459bdd4ff9fbd57745fdbc0d32c18d916b64f19f7c901f8051f9 | 3336
+
+## Re-parse outputs (this session)
+reparse-run1.txt | ef598c3d83e0ca5042b9607c1db755a5dd975a37683aef86c99d38ad212b2a2e | 3235
+reparse-run2.txt | ef598c3d83e0ca5042b9607c1db755a5dd975a37683aef86c99d38ad212b2a2e | 3235
+supplement-r6409-fullcheck.txt | e88107b31f000d89988a72f10947bf20dadd145bd1d0ea49dc1aac1cb90fb8a7 | 677
+supplement-run2.txt | e88107b31f000d89988a72f10947bf20dadd145bd1d0ea49dc1aac1cb90fb8a7 | 677
+README.md | db8d93742b1b89bbef691b3f2155fef51682c7125094fd2a74706763d34dbcb0 | 5678
+
+## Lane mounts read (read-only; owner sessions in flight)
+# 8583=_n11-179th-class8583-lane 14170=_n11-178th-class14170-lane 5535=_n11-172nd-class5535-lane
+# 6040=_n11-173rd-class6040-lane 14338=_n11-205th-class14338-lane 12857=_n11-164th-class12857-lane
+# 14161=_n11-220th-class14161-lane 14168=_n11-177th-class14168-lane 13758/14103=_n11-143rd-gate-lane
+# 14171=_n11-218th-class14171-lane (paths pinned in kit verify_dup_groups.py)
