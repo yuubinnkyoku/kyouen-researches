@@ -1,0 +1,5 @@
+# E1/E2 closed-form vs comp table, m=1..40:
+# ALL_MATCH m=1..40 (E1 and E2 closed forms)
+# spot: E1(40)=25812 (expect 25812), E2(40)=4648 (expect 4648), E1(1)=8, E2(2)=4
+# Q = A+A'+B+C+E1+E2 reconstruction: ALL_MATCH m=1..40
+# Q(2,4,4) = 808 (comp table 808, census value 808)
