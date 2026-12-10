@@ -50,4 +50,8 @@ published the e3 second-host re-exec kit, 0340z).
 
 ## Post-push fetch-back
 
-(to be filled by the fetch-back step)
+Push commit 5d5c2bf5eb4a60214e5e9351ea9d9db9f20fd288 (0410z). All 14
+pushed files (13 kit files + companion log) re-fetched zero-transcription
+from main and verified: 14/14 byte-exact vs the local kit copies (cmp
+clean) and 14/14 git blob SHA-1 MATCH (local recomputation vs fetch
+notification). Publication complete.
