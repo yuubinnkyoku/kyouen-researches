@@ -5,7 +5,7 @@ kind: proposition
 date: 2026-12-10
 experiment: research/experiments/three-row-q4-template-equation-20261210/
 topics: [integer-theory, asymptotics, density, divisor-theory, q4, rectangles, verification, pell-equations, quadratic-fields]
-aliases: [boundary function B(n), branch parity theorem, mod 72 support, hD slice, D-H error decomposition, oscillation sweep 1e8, z-alternation lemma, dp-odd density c_odd conjecture, branch density theorem H_dpod c_odd / H_dpeven c/5 (amend 1), mod 72 infinitude families (amend 2), orbit class formula A(n) = 2*prod(f+1), window theorem, s-window identity B = swin/2 (amend 3), pell characterization of A=2, eligible decomposition A(n) = 2*tau(m), per-prime reciprocal distribution, euler product P(inf), kappa = 5/4, c = (5/8)P(inf) conjecture (amend 4)]
+aliases: [boundary function B(n), branch parity theorem, mod 72 support, hD slice, D-H error decomposition, oscillation sweep 1e8, z-alternation lemma, dp-odd density c_odd conjecture, branch density theorem H_dpod c_odd / H_dpeven c/5 (amend 1), mod 72 infinitude families (amend 2), orbit class formula A(n) = 2*prod(f+1), window theorem, s-window identity B = swin/2 (amend 3), pell characterization of A=2, eligible decomposition A(n) = 2*tau(m), per-prime reciprocal distribution, euler product P(inf), kappa = 5/4, c = (5/8)P(inf) conjecture (amend 4), euler product closed-form theorem P(inf) = (2/pi)L(1,chi_8) (amend 5)]
 relations:
 - type: extends
   target: K2073
@@ -35,6 +35,8 @@ artifacts:
 - {path: research/experiments/three-row-q4-template-equation-20261210/output/box_sum_ladder_2e4.log, role: box-sum-run-log}
 - {path: research/experiments/three-row-q4-template-equation-20261210/scripts/pell_structure.js, role: pell-structure-and-euler-product-verifier}
 - {path: research/experiments/three-row-q4-template-equation-20261210/output/pell_structure_20000.log, role: pell-structure-run-log}
+- {path: research/experiments/three-row-q4-template-equation-20261210/scripts/euler_limit_theorem.js, role: euler-product-closed-form-verifier}
+- {path: research/experiments/three-row-q4-template-equation-20261210/output/euler_limit_theorem.log, role: euler-limit-theorem-run-log}
 ---
 
 ## 主結果
@@ -426,6 +428,52 @@ QMAX=500・YMAX=10⁹・全チェック true・output/pell_structure_20000.log�
 4 の P の収束値と 5 の P(∞) 閉形式・Κ_∞ = 5/4・c = (5/8)P(∞) は
 予想（数値検証・打ち切り誤差が支配）。
 
+## アメンド 5（2026-12-10 深夜: Euler 積の閉形式定理 P(∞) = (2/π)L(1,χ₈)・アメンド 4 予想の解決）
+
+**スクリプト**: scripts/euler_limit_theorem.js（QMAX=10⁸・V1MAX=10⁶・
+全チェック PASS・output/euler_limit_theorem.log）。
+
+**定理（Euler 積閉形式・紙証明+機械検証）**:
+P(∞) = Π_{q≡1(8)}(q+1)/(q−1)·Π_{q≡3(8)}(q−1)/(q+1) =
+**(2/π)·L(1,χ₈) = 2log(1+√2)/(√2π) = 0.3967575105**。
+
+**証明**（アメンド 4 で予想だった値の完全評価）:
+1. a(q) := 1_{q≡1(8)} − 1_{q≡3(8)} = **(χ₋₄(q)+χ₈(q))/2**
+   （(Z/8)* 上の文字直交性・χ₋₄ = (−4/·)・χ₈ = (8/·) = (2/·)・
+   機械検証: 素数 78497 個で違反 0）。log P =
+   Σ_q a(q)·log((q+1)/(q−1)) = Σ_{k odd≥1} (1/k)[T_k(χ₋₄)+T_k(χ₈)]、
+   T_k(χ) = Σ_q χ(q)/q^k。
+2. 非主指標に対し log L(1,χ) = Σ_{m≥1}(1/m)S_m(χ)（S_m = P(m)−2^{−m}
+   （m 偶）・T_m（m 奇））より T_1(χ) = log L(1,χ) − E_χ、
+   E_χ = Σ_{m≥2}(1/m)S_m(χ)（絶対収束）。
+3. **奇数次 m ≥ 3 部分の完全キャンセル**: E_χ の奇数 m ≥ 3 項と
+   ステップ 1 の k ≥ 3 和は同一の絶対収束級数で符号違い →
+   log P(∞) = log[L(1,χ₋₄)L(1,χ₈)] − (E₋₄+E₈−R)、
+   R = Σ_{k odd≥3}(1/k)[T_k(χ₋₄)+T_k(χ₈)]。
+4. 残る偶数部分: E₋₄+E₈−R = 2Σ_j (P(2j)−2^{−2j})/(2j) =
+   −log Π_{q 奇}(1−q^{−2}) = **−log(8/π²)**（ζ(2) = π²/6・
+   Π_{q 奇}(1−q^{−2}) = (6/π²)/(3/4) = 8/π²）。
+5. L(1,χ₋₄) = π/4（Leibniz）・L(1,χ₈) = 2log(1+√2)/√8
+   （Q(√2) の類数公式・直接和でも 1.8·10⁻¹² 一致）より
+   log P(∞) = log[(π/4)·L(1,χ₈)·(π²/8)] = **log[(2/π)L(1,χ₈)]**。∎
+
+**機械検証**（euler_limit_theorem.js・ALL PASS）: V1 直交性 78497 素数
+違反 0・V4 キャンセル恒等式 E₋₄+E₈−R = log(π²/8)（独立な素数和から
+5.2·10⁻¹⁰ 一致・tail bound 10⁻⁸）・V5 偶数部分（和形・積形両方で
+5.3·10⁻¹⁰ 一致）・V2 L(1,χ₈) 閉形式（1.8·10⁻¹²）・V3 Leibniz
+（Euler 変換・6·10⁻¹⁴）・V6 出版ラダーとの整合（P(10⁹) − P(∞) =
+1.65·10⁻⁶・ギャップ比 3.9・2.5 で Y^{−1/2} 型減衰）。
+
+**系**: アメンド 4 の予想は定理に昇格。c = (5/8)P(∞) は純代数恒等式
+（(5/8)·(2/π)L(1,χ₈) = 5·asinh(1)/(4√2π) = c）となり、アメンド 3 の
+予想 ΣA ~ 4cX は **ΣA/X → (5/2)·P(∞) = 5log(1+√2)/(√2π)** と
+同値。残る予想は係数 5/2（素朴 per-prime モデルは 3/2・A=2 の
+Pell 薄性などの補正で 5/3 倍・Κ_∞ = 5/4 ⟺ ΣA ~ 4cX）。
+
+**エピステミック**: 定理と証明は全称（紙証明+機械検証・V1..V6）。
+ΣA/X → (5/2)P(∞)（= ΣA ~ 4cX・Κ_∞ = 5/4）は引き続き予想
+（10⁶ で比 0.99964）。
+
 ## 次の課題
 
 1. **構造部分は解決済み（アメンド 3・4）**: 解集合の ⟨ε²⟩ 分解
@@ -435,8 +483,8 @@ QMAX=500・YMAX=10⁹・全チェック true・output/pell_structure_20000.log�
    閉形式 A = 2τ(m)（適格分解）と A = 2 の Pell 特徴付けが解決。
    残り: ヒット率 1/2 の証明（軌道位相の均衡分布）・B(n) の
    値ごとの閉形式・偶数 n の精度の異常（−6.9 @10⁷）の解明・
-   予想 P(∞) = (2/π)L(1,χ₈)（⟺ Κ_∞ = 5/4 ⟺ c = (5/8)P(∞)）の
-   証明。
+   係数 5/2 の導出（素朴 per-prime モデル 3/2 との差 5/3 の
+   説明・P(∞) の閉形式はアメンド 5 で解決済み）。
 2. **解決済み（アメンド 1）**: H_dpod → c_odd・H_dpeven → c/5
    を Wiener–Ikehara + 部分和分で証明・c_even = c_odd + c/5 が
    啓発和レベルで確定。D レベルへの昇格は K2073 の均衡分布
