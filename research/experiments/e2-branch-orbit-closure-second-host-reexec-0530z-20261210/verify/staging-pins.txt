@@ -1,0 +1,33 @@
+staging-pins: e2-branch-orbit-closure second-host re-exec input integrity (0530z, 2026-12-10)
+==================================================================================
+
+Inputs fetched zero-transcription from repo main (GitHub API get_file_contents ->
+sandbox write -> hash gate). Two independent gates applied to every file:
+
+(1) git blob SHA-1 gate: locally computed sha1("blob <len>\0" + bytes) vs the
+    blob SHA reported by the GitHub API for the repo file.
+(2) sha256 pin gate: sha256(bytes) vs the target kit's MANIFEST-sha256.txt pin.
+
+Results: 6/6 sha256 pin DIRECT MATCH (this kit's pins equal repo bytes exactly;
+the +LF law of the 79ba75b5 author-session kits does NOT apply here).
+
+file                        sha256 (local == MANIFEST pin == repo bytes)
+scripts/branch_orbits.js    3710078e3c79888f8dd6a4a8894ac06a54899f5dd4974274bcf347aeff38815a
+scripts/sweep_branches.js   0e2b50679ff41461105b9069bf661905929988ded08696687f8dcb8455af6408
+scripts/brute_q24m.js       f02fcd994905985dac83f741660b19733a114769abe8edd248804cd3ee23a9c9
+output/branch_orbits.log    2879093663fb47d2eabd4efcdebff7d3371c86dc6eb1a8b04526c988b6fcbcd6
+output/sweep_branches.log   60fd160110932be3043ab38068922ef4fe99e5dacd19e836c2e4b76fe807bcad
+output/brute_q24m.log       e587c4d86065bec78ae768efad6dc69d995be4ba48c68c36c036ca2b84f0fe98
+
+Notes
+- This kit has no branches_110.txt input: branch_orbits.js/sweep_branches.js
+  embed their branch constants internally (19 branches), and brute_q24m.js is
+  self-contained. The three published output logs double as the comparison
+  reference (see verify/determinism-check.txt).
+- The published sweep_branches.log contains wall-clock timing lines
+  ("swept N candidates in X.XXXs") that legitimately vary per run; the target
+  kit README itself discloses this. Comparison uses token normalization
+  ([0-9]+(\.[0-9]+)?s -> Ts) on those lines only; every data line is compared
+  raw.
+- Environment: node v22.23.5, Python 3.12.14, fresh sandbox host (no repo
+  checkout; GitHub API only).

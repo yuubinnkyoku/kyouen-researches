@@ -1,0 +1,66 @@
+determinism-check: e2-branch-orbit-closure second-host re-exec (0530z, 2026-12-10)
+===============================================================================
+
+Protocol
+--------
+Two isolated staging directories (run1/, run2/), each with a fresh copy of the
+three pinned scripts (kit layout scripts/ + ../output/), executed cold:
+
+  node scripts/branch_orbits.js   (~0.2 s)   -> output/branch_orbits.log
+  node scripts/brute_q24m.js      (~0.2 s)  -> stdout (published as brute_q24m.log)
+  node scripts/sweep_branches.js  (~210 s)   -> output/sweep_branches.log
+
+All runs exit 0. stderr contains only the sandbox node startup warning
+(UNDICI-EHPA, PID varies by run; no script output on stderr).
+
+Byte-identity results (sha256)
+------------------------------
+output              run1 == run2 == published?
+branch_orbits.log   YES, BYTE-IDENTICAL, sha256 2879093663fb47d2eabd4efcdebff7d3371c86dc6eb1a8b04526c988b6fcbcd6
+                    (== target-kit MANIFEST pin; 257,557 bytes)
+brute_q24m.log      YES, BYTE-IDENTICAL, sha256 e587c4d86065bec78ae768efad6dc69d995be4ba48c68c36c036ca2b84f0fe98
+                    (== target-kit MANIFEST pin; 312 bytes)
+sweep_branches.log  DATA LINES BYTE-IDENTICAL after timing-token normalization
+                    ([0-9]+(\.[0-9]+)?s -> Ts); run1 sha256 264c5214..., run2
+                    sha256 ad904296..., published 60fd1601... The ONLY raw
+                    differences are the 6 wall-clock values in the
+                    "swept N candidates in X.XXXs" lines (run1: 46.9s/37.356s/
+                    110.158s/...; run2 differs; published 47.32s/37.108s/...).
+                    The target kit README itself discloses that this log's
+                    timing lines vary per run while data lines are identical.
+                    Candidate counts, solution counts, orbit classifications and
+                    reconstruction statuses are raw-compared and identical.
+
+Reproduced content summary (from the re-executed logs)
+-----------------------------------------------------
+branch_orbits.log (19 branches: 17 sporadic + pos(1,2) family + neg(5,4) branch C):
+  V1a a+c=9b, V1b lambda/mu/sigma0/tau constants, V2 symbolic identity proof
+  (fraction-free), fundamental units, orbit walking, per-member BigInt gates
+  G=lambda*c0, AB=mu*c0, s^2=disc, s=|sigma0|*c0, t=tau*B, Dfun=0, master
+  equation MN=16c0^2, M:N=p^2:q^2 both directions, recurrences t/d1/d2/r.
+  TOTAL_BAD=0.
+sweep_branches.log (completeness sweep, classical window |w| < sqrt(|ac|)*eps/a):
+  neg(52,29): swept 95,908,320 candidates -> 16 window solutions -> exactly
+    4 orbits (2 r-flip pairs), reconstructing orbits exactly 2
+    (orbit(99,-54), orbit(91889,50196)), all UNIFORM (mixed-status = 0):
+    no additional orbits (K1945 open item 3 closed, reproduced).
+  neg(277,145): 2 orbits, reconstructing 1 (529407,192619).
+  pos(2,25): 2 orbits, reconstructing 1 (9282,50975).
+  pos(13,409): 2 orbits, reconstructing 1 (46483,383271).
+  pos(1,2): 1 orbit, reconstructing 1 (0,1).
+  neg(5,4): 3 orbits, reconstructing 2 ((3,0),(7,6)), branch C included
+    (K1945 open item 4, reproduced).
+  13 huge-unit branches (eps ~ 10^60..10^205, candidates > 6e8): honestly
+    recorded INFEASIBLE, orbit count not determined by sweep.
+  SWEEP DONE, no BAD gates triggered.
+brute_q24m.log: Q(2,4,m) m=2,3,4 independent brute force:
+  points 16/24/32, Q=80/294/808 (line 4/6/20, circle 76/288/788),
+  same-plane-1111 circle 4/20/56 (trapezoid-pattern 2/6/12), line 4/6/12.
+  Matches K1943 published values.
+
+Conclusion
+----------
+The K1946 kit is fully reproducible on a second host: the two deterministic
+outputs regenerate byte-exactly; the sweep output regenerates with identical
+data lines and only wall-clock timing noise (disclosed by the target kit).
+Runtime ~3.5 min per sweep run on this host.
