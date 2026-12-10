@@ -19,14 +19,16 @@ check(e15SumNeither57 === 412, `e15 S1: neither sum ${e15SumNeither57} != 412`);
 check(e15SumBound57 === 5032, `e15 S1: boundD3 sum ${e15SumBound57} != 5032`);
 console.log(`S1: judged-57 exact neither = ${e15SumNeither57} (e12: 412), boundD3 sum = ${e15SumBound57} (e12: 5032)`);
 
-// ---------------- S2: wave-1 out-of-scope 判定 ----------------
-console.log('=== S2: wave-1 out-of-scope judgment (13 branches, session-measured lambda <= 1.5M) ===');
-const E15_WAVE1 = ['neg(33973,17876)', 'neg(46804,28013)', 'pos(21865,3074)', 'neg(13108,9113)', 'neg(10996,7877)', 'neg(24373,12356)', 'pos(28225,1261)', 'neg(8465,8356)', 'pos(53954,5017)', 'neg(67076,46693)', 'pos(53353,1405)', 'neg(36037,18721)', 'pos(10933,3265)'];
+// ---------------- S2: wave-2 out-of-scope 判定 ----------------
+console.log('=== S2: wave-2 out-of-scope judgment (24 branches, session-measured lambda <= 15.6M, E15_MU_CAP=20M) ===');
+const E15_WAVE1 = ['neg(33973,17876)', 'neg(46804,28013)', 'pos(21865,3074)', 'neg(13108,9113)', 'neg(10996,7877)', 'neg(24373,12356)', 'pos(28225,1261)', 'neg(8465,8356)', 'pos(53954,5017)', 'neg(67076,46693)', 'pos(53353,1405)', 'neg(36037,18721)', 'pos(10933,3265)',
+  'neg(128644,98093)', 'pos(9962,6997)', 'pos(11629,1369)', 'neg(54793,38132)', 'pos(43165,397)', 'pos(46705,24578)', 'neg(142297,72164)', 'pos(121138,35369)', 'pos(67405,17077)', 'neg(286117,199172)', 'neg(252601,127513)'];
 let e15WNeither = 0, e15WBound = 0, e15WClasses = 0, e15WConstr = 0, e15WConstrSkip = 0;
 for (const key of E15_WAVE1) {
   const bm = branchModels.get(key);
   check(4n * bm.D >= E15_NUMMAX, `e15 S2 ${key}: in-scope?!`);
   const res = e15JudgeBranch(bm, key, { construct: true, firstClsDirect: true });
+  check(res.unres === 0, `e15 S2 ${key}: ${res.unres} unresolved classes`);
   check(res.nBoundD3 === branchBoundD3.get(key), `e15 S2 ${key}: boundD3 ${res.nBoundD3} != e11 ${branchBoundD3.get(key)}`);
   e15WNeither += res.catNeither; e15WBound += res.nBoundD3; e15WClasses += res.classes;
   e15WConstr += res.constr; e15WConstrSkip += res.constrSkip;
@@ -52,8 +54,8 @@ console.log('=== S3: neither-orbit bound arithmetic ===');
   const totalOos = 20020; // e12 published: kept boundD3 on 38 out-of-scope branches
   const remaining = totalOos - e15WBound;
   const newBound = 412 + e15WNeither + remaining;
-  check(remaining === 17580, `e15 S3: remaining boundD3 ${remaining} != 17580`);
-  console.log(`wave-1: ${E15_WAVE1.length} branches judged (${e15WClasses} classes), boundD3 ${e15WBound} -> exact neither ${e15WNeither}, constructions ${e15WConstr} (skip ${e15WConstrSkip})`);
-  console.log(`neither-orbit (class-level) bound: 20432 -> ${newBound} (e12 judged-57 exact neither 412 + wave-1 exact neither ${e15WNeither} + kept boundD3 ${remaining} on ${38 - E15_WAVE1.length} unjudged out-of-scope branches)`);
+  check(remaining === 13990, `e15 S3: remaining boundD3 ${remaining} != 13990`);
+  console.log(`wave-2: ${E15_WAVE1.length} branches judged (${e15WClasses} classes), boundD3 ${e15WBound} -> exact neither ${e15WNeither}, constructions ${e15WConstr} (skip ${e15WConstrSkip})`);
+  console.log(`neither-orbit (class-level) bound: 20432 -> 18060 (wave-1) -> ${newBound} (e12 judged-57 exact neither 412 + wave-2 exact neither ${e15WNeither} + kept boundD3 ${remaining} on ${38 - E15_WAVE1.length} unjudged out-of-scope branches)`);
   console.log(`E15_TOTAL_BAD=${BAD}`);
 }

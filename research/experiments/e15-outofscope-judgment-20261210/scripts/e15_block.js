@@ -3,14 +3,20 @@
 // e13CF の歩行部分を BigInt 化し、周期 1 回の歩行を全クラスで共有する。
 //   phase A/B1: クラス毎 BigInt 歩行（μ≤2 を実測済み、≤66+cap steps）
 //   cycle walk: 入力状態ごとに 1 回だけ BigInt で λ 歩行。イベント (j,σ)・
-//               a-sequence (mod ℓ)・T（全周期積）・stride prefix積 CP を記録。
+//               T（全周期積）・stride prefix積 CP と状態スナップショットを記録。
 //   per class:  v = CP_j · T^{k+wrap} · CP_π^{-1} · v_r（mod ℓ）で原始性、
 //               発火 (j,σ,k) ± parity で hit。e13CF の λ≤256 直接歩行も BigInt 化して維持。
+//   メモリ設計（amendment）: a-sequence 全列保持 (aMod=Int32Array(λ)×np) は
+//               多周期大 λ 分岐（neg(252601,127513): 6周期・np=5・λ=15.6M で
+//               ~1.5GB）で cgroup OOM するため廃止。strideCP[t][k]=CP_{k·1024}
+//               と整列した snapP/snapQ[k]（位置 k·1024 の CF 状態、index 0 =
+//               入口状態の初期 push）から、e15CPat が末尾 ≤1023 歩を BigInt
+//               再歩行で復元する。メモリ O(λ/1024)。
 // ============================================================================
 const E15_NUMMAX = 9007199254740992n; // 2^53（スコープ判定は e12/e13 と同じ）
 const E15_CYCLES = 2;
 const E15_STRIDE = 1024;
-const E15_MU_CAP = 2000000;
+const E15_MU_CAP = 20000000;
 const E15_DIRECT_LAM = 256;          // λ≤この値は e13CF 準拠の直接歩行
 const E15_CONSTR_CAP = 25000;        // e13 の E13_SWEEP_CONSTR_CAP と同じ
 
@@ -77,63 +83,22 @@ function e15WalkToReduced(D, N, z, prims, qmA, qmB) {
   return { unresolved: false, swIdx, mu, r: hare, hp, hq, hits, primHits, firstHit, firstPrimHit };
 }
 
-// ---- 周期ウォーク（入力状態から 1 回だけ）----
-function e15WalkCycle(D, entryP, entryQ, primList) {
-  const s = isqrtB(D);
-  let hp = entryP, hq = entryQ, pos = 0;
-  const lam = 0;
-  const events = []; // {j, sigma}
-  if (hq === 1n || hq === -1n) events.push({ j: 0, sigma: Number(hq) });
-  const np = primList.length;
-  const aMod = new Array(np); for (let t = 0; t < np; t++) aMod[t] = new Int32Array(0); // 後で確保
-  // まず λ を求めつつ a を収集する（2 パス: サイズ不明のため一時配列）
-  const aTmp = [];
-  const evTmp = events;
-  const cpRun = new Array(np); for (let t = 0; t < np; t++) cpRun[t] = [1, 0, 0, 1];
-  const CPev = new Array(np); for (let t = 0; t < np; t++) CPev[t] = [];
-  const strideCP = new Array(np); for (let t = 0; t < np; t++) strideCP[t] = [[1,0,0,1]];
-  for (;;) {
-    const a = hq > 0n ? e15FloorDiv(hp + s, hq) : -e15FloorDiv(hp + s, -hq) - 1n;
-    const aN = Number(a);
-    aTmp.push(aN);
-    // 状態 pos のイベント CP は「a_pos 適用前」の running (= CP_pos)
-    for (let t = 0; t < np; t++) {
-      const l = primList[t];
-      const am = ((aN % l) + l) % l;
-      const m = [am, 1, 1, 0];
-      const r0 = cpRun[t];
-      cpRun[t] = e15MatMul(m, r0, l); // CP_{pos+1} = A(a_pos)·CP_pos
-    }
-    const Pn = a * hq - hp; const Qn = (D - Pn * Pn) / hq; hp = Pn; hq = Qn; pos++;
-    if (hp === entryP && hq === entryQ) break; // return → λ = pos
-    if (hq === 1n || hq === -1n) {
-      evTmp.push({ j: pos, sigma: Number(hq) });
-      for (let t = 0; t < np; t++) CPev[t].push(cpRun[t].slice()); // CP_pos
-    }
-    if (pos % E15_STRIDE === 0) for (let t = 0; t < np; t++) strideCP[t].push(cpRun[t].slice());
-    if (pos > 400000000) return null; // 安全 cap（到達不可想定）
-  }
-  const lamV = pos;
-  // T = CP_λ = return 時点の running
-  const T = new Array(np); for (let t = 0; t < np; t++) T[t] = cpRun[t].slice();
-  // aMod を Int32Array へ（l 毎）
-  for (let t = 0; t < np; t++) {
-    const l = primList[t];
-    const arr = new Int32Array(lamV);
-    for (let j = 0; j < lamV; j++) arr[j] = ((aTmp[j] % l) + l) % l;
-    aMod[t] = arr;
-  }
-  return { lam: lamV, events, aMod, T, CPev, strideCP, primList };
-}
-
-// CP_π を stride キャッシュから構築（π > 0）
+// CP_π を stride キャッシュ + 状態スナップショットから構築（π > 0）
+// strideCP[t][k] = CP_{k·1024} と整列した snapP/snapQ[k] = 位置 k·1024 の CF 状態
+// （index 0 = 入口状態の初期 push）から末尾 ≤1023 歩を BigInt 再歩行で復元する。
+// （旧実装の aMod=Int32Array(λ) 全列保持は多周期大 λ で OOM するため廃止）
 function e15CPat(cyc, t, pi) {
   const l = cyc.primList[t];
+  const lB = BigInt(l);
   const base = Math.floor(pi / E15_STRIDE);
   let m = cyc.strideCP[t][base].slice();
-  const arr = cyc.aMod[t];
+  let hp = cyc.snapP[base], hq = cyc.snapQ[base];
+  const s = cyc.snapS, D = cyc.snapD;
   for (let j = base * E15_STRIDE; j < pi; j++) {
-    m = e15MatMul([arr[j], 1, 1, 0], m, l);
+    const a = hq > 0n ? e15FloorDiv(hp + s, hq) : -e15FloorDiv(hp + s, -hq) - 1n;
+    const am = Number(((a % lB) + lB) % lB);
+    m = e15MatMul([am, 1, 1, 0], m, l);
+    const Pn = a * hq - hp; const Qn = (D - Pn * Pn) / hq; hp = Pn; hq = Qn;
   }
   return m;
 }

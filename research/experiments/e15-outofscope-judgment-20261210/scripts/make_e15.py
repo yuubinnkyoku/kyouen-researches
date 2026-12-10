@@ -26,8 +26,10 @@ judgment machine for out-of-scope branches):
                  to the reduced state, mu <= 2 observed), e15WalkCycleMatch
                  (one BigInt cycle walk per distinct reduced entry state,
                  matching all classes that share the cycle, recording
-                 events/CP/T/stride snapshots), e15CPat (stride-prefix
-                 reconstruction), e15JudgeAlgebra (algebraic judgment
+                 events/CP/T/stride snapshots snapP/snapQ at 1024-step
+                 alignment, memory O(lambda/1024)), e15CPat (stride-prefix
+                 reconstruction by <=1023-step BigInt re-walk from the
+                 snapshot state), e15JudgeAlgebra (algebraic judgment
                  v = CP_j * T^(k+wrap) * CP_pi^-1 * v_r), e15JudgeDirect
                  (lambda <= 256 direct walk), e15ConstructAt (pure-BigInt
                  constructive point)
@@ -37,8 +39,8 @@ judgment machine for out-of-scope branches):
                  and first-class direct cross-walk for lambda <= 500k,
                  constructive-point 4-check for wave-1)
   e15_sections.js: S1 (57 in-scope branches reproduced column-by-column vs
-                 pinned e12.log), S2 (wave-1: 13 out-of-scope branches with
-                 session-measured representative lambda <= 1.5M judged
+                 pinned e12.log), S2 (wave-2: 24 out-of-scope branches with
+                 session-measured representative lambda <= 15.6M judged
                  exactly, with explicit neither-point constructions),
                  S3 (neither-orbit bound arithmetic)
 

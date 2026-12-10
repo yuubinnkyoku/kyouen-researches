@@ -121,6 +121,10 @@ function e15JudgeBranch(bm, bkey, opts) {
 }
 
 // 周期ウォーク（pending グループの状態照合つき）
+// メモリ設計（amendment）: a-sequence 全列保持 (aTmp/aMod) を廃止し、
+// strideCP[t][k]=CP_{k·1024} と整列した snapP/snapQ[k]（位置 k·1024 の CF 状態、
+// index 0 = 入口状態の初期 push が必須: λ<1024 分岐で base=0 再歩行がこれを使用）
+// を記録する。e15CPat が末尾 ≤1023 歩を BigInt 再歩行で復元。メモリ O(λ/1024)。
 function e15WalkCycleMatch(D, entryP, entryQ, primList, pending) {
   const s = isqrtB(D);
   let hp = entryP, hq = entryQ, pos = 0;
@@ -130,13 +134,12 @@ function e15WalkCycleMatch(D, entryP, entryQ, primList, pending) {
   const cpRun = new Array(np); for (let t = 0; t < np; t++) cpRun[t] = [1, 0, 0, 1];
   const CPev = new Array(np); for (let t = 0; t < np; t++) CPev[t] = [];
   const strideCP = new Array(np); for (let t = 0; t < np; t++) strideCP[t] = [[1, 0, 0, 1]];
-  const aTmp = [];
+  const snapP = [entryP], snapQ = [entryQ]; // index 0 = 入口状態（初期 push 必須）
   if (hq === 1n || hq === -1n) { events.push({ j: 0, sigma: Number(hq) }); for (let t = 0; t < np; t++) CPev[t].push([1, 0, 0, 1]); }
   // 位置 0 の状態照合（自分自身）
   for (;;) {
     const a = hq > 0n ? e15FloorDiv(hp + s, hq) : -e15FloorDiv(hp + s, -hq) - 1n;
     const aN = Number(a);
-    aTmp.push(aN);
     for (let t = 0; t < np; t++) {
       const l = primList[t];
       const am = ((aN % l) + l) % l;
@@ -148,7 +151,7 @@ function e15WalkCycleMatch(D, entryP, entryQ, primList, pending) {
       events.push({ j: pos, sigma: Number(hq) });
       for (let t = 0; t < np; t++) CPev[t].push(cpRun[t].slice());
     }
-    if (pos % E15_STRIDE === 0) for (let t = 0; t < np; t++) strideCP[t].push(cpRun[t].slice());
+    if (pos % E15_STRIDE === 0) { for (let t = 0; t < np; t++) strideCP[t].push(cpRun[t].slice()); snapP.push(hp); snapQ.push(hq); }
     const k2 = hp.toString() + '/' + hq.toString();
     const g2 = pending.get(k2);
     if (g2 && g2.pi < 0) { g2.pi = pos; matched.push(g2); pending.delete(k2); }
@@ -156,12 +159,5 @@ function e15WalkCycleMatch(D, entryP, entryQ, primList, pending) {
   }
   const lamV = pos;
   const T = new Array(np); for (let t = 0; t < np; t++) T[t] = cpRun[t].slice();
-  const aMod = new Array(np);
-  for (let t = 0; t < np; t++) {
-    const l = primList[t];
-    const arr = new Int32Array(lamV);
-    for (let j = 0; j < lamV; j++) arr[j] = ((aTmp[j] % l) + l) % l;
-    aMod[t] = arr;
-  }
-  return { cyc: { lam: lamV, events, aMod, T, CPev, strideCP, primList }, matched };
+  return { cyc: { lam: lamV, events, T, CPev, strideCP, primList, snapP, snapQ, snapD: D, snapS: s }, matched };
 }
