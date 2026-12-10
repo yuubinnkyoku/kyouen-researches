@@ -8,3 +8,5 @@ K1953（`research/experiments/e2-quartet-unitorbit-20261209/`、定理A quartet�
 - 出版ログはstdoutのみでnode起動警告行を含まない（stderrは分離捕捉・データ行は無正規化でbyte-identical）。
 - キット: `research/experiments/e2-quartet-unitorbit-second-host-reexec-0510z-20261210/`（README・MANIFEST・session-log・scripts/・output/run1,2）。
 - 位置づけ: 再現性確認のみで新規数学主張なし。11x11空盤はUNKNOWN。verdicts不消費。WIN/LOSS裁定はchain ownerのみ。check.py/build.py未実行（repo checkoutなし）。
+
+- 出版コミット: afd21503（キット8ファイル・1コミット）。fetch-back 8/8 byte-exact。
