@@ -58,9 +58,16 @@ node scripts/e2_split_flip.js --write run2.log   # exit 0, ~2.4s
 `file_system.read_file → github_app.push_files` のゼロ転写経路で 10 ファイルを 1 コミットで
 main に直接反映 (branch/PR なし・AGENTS.md 規約どおり)。
 
-## S5: fetch-back 検証
+## S5: fetch-back 検証 (出版後・2026-12-10T04:46Z)
 
-(出版後に記録を追記する。OK/NG を全ファイル sha256 で照合。)
+push コミット f7d4679d (2026-12-10T04:45:09Z) の全 10 ファイルを GitHub コネクタで
+再取得し tool-result JSON から byte-exact 抽出して push 原盤 (ローカル) と照合:
+
+- **fetch-back 10/10 byte-exact MATCH** (cmp 全件一致)。
+- git blob SHA-1 スポットチェック 3/3 一致 (run1/run2 ログ 99bfe6ab…・
+  e2_split_flip.js 54e523ec…)。
+- 出版直前の main HEAD は 710bd14f (04:44:59Z, 並走の e2-quartet-master fetch-back
+  コミット・パス重複なし) に移動していたが、e2-split-flip 再実行の競合なしを確認済み。
 
 ## 開示
 
