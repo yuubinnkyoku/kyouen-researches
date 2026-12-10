@@ -1,0 +1,234 @@
+{
+ "board": "W(3,3)",
+ "f_vector": [
+  40,
+  540,
+  3240,
+  9360,
+  13824,
+  10080,
+  2880
+ ],
+ "faces": 39964,
+ "facets": 2880,
+ "links_classified": 37084,
+ "max_facets_tried": 13,
+ "sha256": "baf72ee50d375027477263a5c7ffb69ac30aba66152a5c3d6784916b3ae76a20",
+ "side": "M",
+ "theorem": {
+  "hypotheses_verified": [
+   "dim 0 links: exactly 2 points.",
+   "dim 1 links: connected and 2-regular, so a single cycle.",
+   "dim >= 2 links: pure, connected, every vertex link is a PL sphere of one dimension lower (this is the induction the pass performs), and deleting one facet leaves a collapsible complex."
+  ],
+  "lemmas": [
+   "Whitehead: a compact PL manifold with boundary that collapses to a point is a PL ball.  Only this direction is used; the converse fails (Bing's house is a non-collapsible 3-ball), so a failed search would have proved nothing.",
+   "If K is a PL d-manifold and K minus the interior of a facet sigma collapses to a point, then K is sigma glued to a PL d-ball along its boundary, i.e. a PL d-sphere.",
+   "If every link of a finite simplicial complex is a PL sphere of the right dimension, the stars are PL balls and give PL charts, so the complex is a PL manifold."
+  ],
+  "not_claimed": [
+   "PL homeomorphism with CP^3.  K2095 gives a homotopy equivalence; upgrading it to a PL homeomorphism is a surgery structure-set question, not a finite computation.",
+   "Smoothability, or any statement about a smooth CP^3.",
+   "Minimality of the triangulation: 40 vertices and 2,880 facets are what the cap complex has, not a lower bound."
+  ],
+  "statement": "Every nonempty link of M(W(3,3)) is a PL sphere of its dimension, and therefore M(W(3,3)) is a combinatorial, hence PL, 6-manifold."
+ },
+ "total_collapse_steps": 693320,
+ "types": [
+  {
+   "digest": "a74a75878e9ff24d1d2f108514390e7c73fdd728622474c19a92842fb8e39b92",
+   "dim": 0,
+   "euler": 2,
+   "f_vector": [
+    2
+   ],
+   "facets_tried": [
+    0
+   ],
+   "first_choice_worked": 0,
+   "multiplicity": 10080,
+   "steps": [
+    0
+   ],
+   "verdict": "PL sphere",
+   "vertices": 2
+  },
+  {
+   "digest": "529822e8fe02f824a2d29ffc4e0a7a9fbc3f6492d1200daaf5fa4088ee345d0b",
+   "dim": 1,
+   "euler": 0,
+   "f_vector": [
+    4,
+    4
+   ],
+   "facets_tried": [
+    0
+   ],
+   "first_choice_worked": 0,
+   "multiplicity": 8640,
+   "steps": [
+    0
+   ],
+   "verdict": "PL sphere",
+   "vertices": 4
+  },
+  {
+   "digest": "0b7a0ea01a894b3728b7716acee22878a185bb943324f2d66809c5fcf45b3469",
+   "dim": 1,
+   "euler": 0,
+   "f_vector": [
+    5,
+    5
+   ],
+   "facets_tried": [
+    0
+   ],
+   "first_choice_worked": 0,
+   "multiplicity": 5184,
+   "steps": [
+    0
+   ],
+   "verdict": "PL sphere",
+   "vertices": 5
+  },
+  {
+   "digest": "7debd98c92a33a7f07e0b5a2943ea1711d99407e4c148dd61430b9e37d4e11a4",
+   "dim": 2,
+   "euler": 2,
+   "f_vector": [
+    6,
+    12,
+    8
+   ],
+   "facets_tried": [
+    1
+   ],
+   "first_choice_worked": 2880,
+   "multiplicity": 2880,
+   "steps": [
+    12
+   ],
+   "verdict": "PL sphere",
+   "vertices": 6
+  },
+  {
+   "digest": "9c938a3962006b6785358f8d6ac3ed4c2772e39d6ce86b7091715ad84bb719d5",
+   "dim": 2,
+   "euler": 2,
+   "f_vector": [
+    8,
+    18,
+    12
+   ],
+   "facets_tried": [
+    1
+   ],
+   "first_choice_worked": 6480,
+   "multiplicity": 6480,
+   "steps": [
+    18
+   ],
+   "verdict": "PL sphere",
+   "vertices": 8
+  },
+  {
+   "digest": "1a74708de4e737d06d55a70498f5787a764d1351820a3763fb6b3b719e0b3cbc",
+   "dim": 3,
+   "euler": 0,
+   "f_vector": [
+    8,
+    24,
+    32,
+    16
+   ],
+   "facets_tried": [
+    1
+   ],
+   "first_choice_worked": 360,
+   "multiplicity": 360,
+   "steps": [
+    39
+   ],
+   "verdict": "PL sphere",
+   "vertices": 8
+  },
+  {
+   "digest": "19a433004e821ca6dcf4d7d7c88b8f870212969c0edc97d4e8192a79fba47462",
+   "dim": 3,
+   "euler": 0,
+   "f_vector": [
+    12,
+    45,
+    66,
+    33
+   ],
+   "facets_tried": [
+    1,
+    2
+   ],
+   "first_choice_worked": 2871,
+   "multiplicity": 2880,
+   "steps": [
+    77
+   ],
+   "verdict": "PL sphere",
+   "vertices": 12
+  },
+  {
+   "digest": "803f217493f02ddcedd19822902633776f33d1d0d8fc15d823954584740378b1",
+   "dim": 4,
+   "euler": 2,
+   "f_vector": [
+    18,
+    104,
+    256,
+    280,
+    112
+   ],
+   "facets_tried": [
+    1,
+    2
+   ],
+   "first_choice_worked": 512,
+   "multiplicity": 540,
+   "steps": [
+    384
+   ],
+   "verdict": "PL sphere",
+   "vertices": 18
+  },
+  {
+   "digest": "0042a68ebfaa7d6fb29f168795beaa41a17dffb3f7269539ed23bd206c368b9b",
+   "dim": 5,
+   "euler": 0,
+   "f_vector": [
+    27,
+    243,
+    936,
+    1728,
+    1512,
+    504
+   ],
+   "facets_tried": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12,
+    13
+   ],
+   "first_choice_worked": 11,
+   "multiplicity": 40,
+   "steps": [
+    2474
+   ],
+   "verdict": "PL sphere",
+   "vertices": 27
+  }
+ ]
+}

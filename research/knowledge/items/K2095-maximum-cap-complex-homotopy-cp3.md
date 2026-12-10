@@ -28,6 +28,9 @@ relations:
   target: K2033
   note: "mod 2 環 F_2[a]/(a⁴) と f-vector。K2033 は『Betti と環が CP³ と一致しても homotopy type は決まらない』と留保した。本項は次数 1 写像を足してその留保を閉じる"
 - type: related
+  target: K2096
+  note: "本項の土台。各リンクが homotopy 球面であることを PL 球面に上げ、M が PL 6 多様体であることを collapse 証明書で示す。本項の homotopy 同値はそこで PL の圏の意味を持つ"
+- type: related
   target: K2078
   note: "双対盤 Δ(Q(4,3)) は同じ 40 点・同じ SRG パラメータでも単一次数の wedge。次数 1 写像も CP³ 型の環ももたない。本項の結論は W(3,3) の点側に固有で、双対性では移らない"
 artifacts:
@@ -95,9 +98,11 @@ K2011 の時点で `M` の mod 2 Betti は `CP³` と一致していた。しか
 - **同相・微分同相は主張しない。** homotopy 同値は自動では同相に上がらない。
   6 次元では `CP³` の structure set に関する surgery の問題で、本項は決めて
   いない。「homotopy CP³ は CP³ に同相か」はここでは開いたままにする。
-- **triangulation が PL であることも主張しない。** 各リンクは整数 homology
-  球面（K2090）だが、4 次元リンク 540 個が PL 標準かは 4 次元 PL Poincaré
-  問題そのもので、開いている。PL 構造の存在は別に Kirby–Siebenmann 障害を
-  持つ。
+- **triangulation が PL であることは本項では主張しない。** 本項の時点では各リンクは
+  整数 homology 球面（K2090）でしかなく、4 次元リンク 540 個が PL 標準かは 4 次元
+  PL Poincaré 問題そのものだった。**この留保は K2096 が閉じた**: 37,084 リンクすべてが
+  facet 1 枚を落として collapse する証明書を持ち、`M` は combinatorial（したがって
+  PL）6 多様体である。したがって本項の homotopy 同値は PL の圏で意味を持つ。ただし
+  PL 同相は依然として主張しない（上の structure set の問題）。
 - したがって「最大 cap 複体は CP³ である」と言うときの「である」は
   **homotopy type** の意味に限る。

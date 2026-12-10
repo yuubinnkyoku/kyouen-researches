@@ -21,6 +21,9 @@ relations:
   target: K2010
   note: "圧縮 differential の Schur 符号。本項の SNF はこの differential を入力にする"
 - type: related
+  target: K2096
+  note: "同じ 37,084 リンクを collapse 証明書で PL 球面と判定する版。本項の homotopy 球面性（と χ）はあちらの gate に使われ、あちらは本項の『位相多様体』を『PL 多様体』に上げる"
+- type: related
   target: K2061
   note: "9 型の懸垂判定と 2 ≤ p ≤ 97 の 25 素数の torsion scan。本項は素数走査を捨て、同じ 9 型を整数で確定させる"
 - type: related
@@ -108,6 +111,10 @@ homotopy 球面から位相球面への移行は 2 段階で、第 1 段（球�
   280 s で終わらなかった。K2011 の matching を使うのが筋で、素数 11 超の torsion は
   盤面については未決のまま。
 - homotopy 同値は同相ではない。位相多様体性は上に列挙した分類定理に依存する。
+- **その後の強化**: 各リンクは整数 homology 球面であるだけでなく PL 球面でもあり、
+  `M` は combinatorial（したがって PL）6 多様体である（K2096）。あちらは homology を
+  経由せず、リンクごとの collapse 証明書だけで結論する。本項の分類定理の鎖は不要に
+  なったが、間違っていたわけではない（PL 球面は位相球面である）。
 - 9 型への分類は f-vector による表示上のもので、定理は 1 個ずつの判定に載っている。
   表の `critical`・`pairs`・`drops` は各類で最初に処理したリンクの値で、canonical な
   代表ではない。
