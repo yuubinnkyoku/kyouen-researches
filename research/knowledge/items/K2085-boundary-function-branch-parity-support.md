@@ -5,7 +5,7 @@ kind: proposition
 date: 2026-12-10
 experiment: research/experiments/three-row-q4-template-equation-20261210/
 topics: [integer-theory, asymptotics, density, divisor-theory, q4, rectangles, verification, pell-equations, quadratic-fields]
-aliases: [boundary function B(n), branch parity theorem, mod 72 support, hD slice, D-H error decomposition, oscillation sweep 1e8, z-alternation lemma, dp-odd density c_odd conjecture, branch density theorem H_dpod c_odd / H_dpeven c/5 (amend 1), mod 72 infinitude families (amend 2), orbit class formula A(n) = 2*prod(f+1), window theorem, s-window identity B = swin/2 (amend 3)]
+aliases: [boundary function B(n), branch parity theorem, mod 72 support, hD slice, D-H error decomposition, oscillation sweep 1e8, z-alternation lemma, dp-odd density c_odd conjecture, branch density theorem H_dpod c_odd / H_dpeven c/5 (amend 1), mod 72 infinitude families (amend 2), orbit class formula A(n) = 2*prod(f+1), window theorem, s-window identity B = swin/2 (amend 3), pell characterization of A=2, eligible decomposition A(n) = 2*tau(m), per-prime reciprocal distribution, euler product P(inf), kappa = 5/4, c = (5/8)P(inf) conjecture (amend 4)]
 relations:
 - type: extends
   target: K2073
@@ -33,6 +33,8 @@ artifacts:
 - {path: research/experiments/three-row-q4-template-equation-20261210/output/orbit_structure_3000.log, role: orbit-structure-run-log}
 - {path: research/experiments/three-row-q4-template-equation-20261210/output/orbit_density_1e6.log, role: orbit-density-run-log}
 - {path: research/experiments/three-row-q4-template-equation-20261210/output/box_sum_ladder_2e4.log, role: box-sum-run-log}
+- {path: research/experiments/three-row-q4-template-equation-20261210/scripts/pell_structure.js, role: pell-structure-and-euler-product-verifier}
+- {path: research/experiments/three-row-q4-template-equation-20261210/output/pell_structure_20000.log, role: pell-structure-run-log}
 ---
 
 ## 主結果
@@ -366,14 +368,75 @@ c_odd : c/5 : c_odd/2 : c_odd/2（10⁷ 実測 991755 : 495934 :
 ΣB ~ cX は K2073 の D(X) ~ cX と同一主張（独立実装による
 再確認）。D−H 分散解析（次課題 3）への入力供給。
 
+## アメンド 4（2026-12-10 深夜: A(n) の Pell 構造・適格分解 A = 2τ(m)・Euler 積と c の閉形式予想）
+
+**スクリプト**: scripts/pell_structure.js（NMAX=20000・XMAX=10⁶・
+QMAX=500・YMAX=10⁹・全チェック true・output/pell_structure_20000.log）。
+
+1. **定理（A = 2 の完全特徴付け・紙証明+機械検証）**:
+   A(n) = 2 ⟺ n = 1 または n = 4k で b² − 2k² = 1（Pell 方程式）・
+   b の素因数がすべて q ≡ 3 (8)。Pell ラダー (b,k) = (3,2)·(3+2√2)ʲ
+   の各解（j ≤ 6・b ≤ 114243）で n = 4k の A 値が
+   A(4k) = 2·Π_{q ≡ 1(8), q^e‖b}(2e+1) と n²+8 = 8b² の完全
+   因数分解の両方で厳密一致（pell_pred_ok）。
+   **A = 2 類は Pell 薄**: #{n ≤ X: A(n) = 2} = 1 + O(log X)
+   （Pell 解の指数増大ゆえ）・10⁶ での A=2 値 {1, 8, 280, 9512}
+   は出版 A ヒストグラム "2":4 と完全一致（pell_hist_match・
+   A=6 は {48, 1632}・A=18 は {55440, 323128}・いずれも Pell
+   ラダー上）。
+2. **定理（適格分解・紙証明+機械検証）**: n が適格（A(n) > 0）
+   ⟺ n²+8 = 2^a·m·b²（a ∈ {0,3}・m は q ≡ 1(8) のみの数・
+   b は q ≡ 3(8) のみの数）で、このとき **A(n) = 2τ(m)** が
+   値ごとの閉形式として厳密に成立（n ≤ 20000 の適格 3130 個で
+   0 不一致・elig_decomp_ok・A ヒストグラム {2:4, 4:1741, 6:2,
+   8:1161, 12:29, 16:183, 20:1, 24:6, 32:3} は 2τ(m) 構造
+   そのもの・n 偶は a = 3・n 奇は a = 0）。アメンド 3 の類数
+   公式の値ごとの形。
+3. **検証（per-prime 完全逆数・機械検証）**: v_q(n²+8) の分布は
+   P(v_q ≥ 1) = 2/q（q ≡ 1,3 (8) は −8 が QR・根は 2 個）で
+   Hensel リフトにより幾何分布になり、適格条件側
+   P(v_q 奇) → 2/(q+1)（q ≡ 3(8)・不適格確率）・因数増幅側
+   E[(v_q+1)] → (q+1)/(q−1)（q ≡ 1(8)・類数公式の増幅そのもの）。
+   q ≤ 500 の両クラス 45 素数すべてで誤差 ≤ 2·10⁻⁶
+   （prime_dist_model・極限値は一様分布+Hensel リフトの初等
+   論法で紙証明可能）。適格条件 (q−1)/(q+1) と因数増幅
+   (q+1)/(q−1) が per-prime で正確に逆数 → 両クラスの
+   (1/2)log log X 発散がキャンセルし ΣA/X が定数に収束する
+   構造的理由（独立 per-prime モデル）。
+4. **Euler 積と補正**: P(Y) = Π_{q ≤ Y, q≡1(8)}(q+1)/(q−1) ·
+   Π_{q ≤ Y, q≡3(8)}(q−1)/(q+1)（セグメント篩・YMAX = 10⁹・
+   2P ラダー 0.8333 → 0.7935233 → 0.7935183・収束は Y^{-1/2} 型）。
+   補正比 Κ(X) = (ΣA/2X)/P: 1.2552 → 1.2495（X = 10³..10⁶）・
+   4c/(2P(10⁹)) = 1.249995 ≈ 5/4。
+5. **予想（全称主張しない・数値検証）**: P(∞) =
+   2log(1+√2)/(√2π) = (2/π)L(1,χ₈) = 0.3967575105
+   （L(1,χ₈) = 2log(1+√2)/√8 は Q(√2) の類数公式・
+   2P(∞) = (4/π)L(1,χ₈)）。同値な形: **Κ_∞ = 5/4** ⟺
+   **c = (5/8)·P(∞)**（(5/8)·(2/π)L(1,χ₈) = 5·asinh(1)/(4√2π)
+   = c の解析定数と厳密一致）。検証: (5/8)P(10⁹) = 0.24797447
+   vs 出版 c = 0.24797344（相対 4.2·10⁻⁶・10⁸ では
+   1.05·10⁻⁵ から改善・P の打ち切り誤差 ~3·10⁻⁶ が支配で
+   矛盾なし・2P ラダーは候補極限 0.7935150 に Y^{-1/2} 型で
+   接近継続）。A = 2 類の Pell 薄性（O(log X)・独立
+   per-prime モデルでは Θ(X) 個期待）が Κ > 1 のずれの
+   説明候補。
+
+**エピステミック**: 1・2 は紙証明+機械検証（全称）。3 の極限値は
+一様分布+Hensel リフトで紙証明可能・機械検証済み（q ≤ 500）。
+4 の P の収束値と 5 の P(∞) 閉形式・Κ_∞ = 5/4・c = (5/8)P(∞) は
+予想（数値検証・打ち切り誤差が支配）。
+
 ## 次の課題
 
-1. **構造部分は解決済み（アメンド 3）**: 解集合の ⟨ε²⟩ 分解
+1. **構造部分は解決済み（アメンド 3・4）**: 解集合の ⟨ε²⟩ 分解
    で A(n) = 2·Π_{q ≡ 1 (8)}(f+1) 類・各類箱高々 1・
    B = (1/2)·s 窓ヒット類・B ≤ A/2 が確定し 2 の冪ヒストグラム
-   の説明と B の上界構造を供給。残り: ヒット率 1/2 の証明
-   （軌道位相の均衡分布）・B(n) の値ごとの閉形式・偶数 n の
-   精度の異常（−6.9 @10⁷）の解明。
+   の説明と B の上界構造を供給。アメンド 4 で A(n) 側の値ごとの
+   閉形式 A = 2τ(m)（適格分解）と A = 2 の Pell 特徴付けが解決。
+   残り: ヒット率 1/2 の証明（軌道位相の均衡分布）・B(n) の
+   値ごとの閉形式・偶数 n の精度の異常（−6.9 @10⁷）の解明・
+   予想 P(∞) = (2/π)L(1,χ₈)（⟺ Κ_∞ = 5/4 ⟺ c = (5/8)P(∞)）の
+   証明。
 2. **解決済み（アメンド 1）**: H_dpod → c_odd・H_dpeven → c/5
    を Wiener–Ikehara + 部分和分で証明・c_even = c_odd + c/5 が
    啓発和レベルで確定。D レベルへの昇格は K2073 の均衡分布
