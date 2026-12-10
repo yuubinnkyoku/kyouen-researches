@@ -1,0 +1,148 @@
+verify3018: pattern pair (11,26|3,54)/(3,54|11,26) complete parametrization
+  dumps: output/classes133_39.json (108212), output/classes133_40.json (114170)
+V1/V2: family vs census, spans 3..39
+  s=3 fam=0 target=0 (0/0) exc=0
+  s=4 fam=0 target=0 (0/0) exc=0
+  s=5 fam=0 target=0 (0/0) exc=0
+  s=6 fam=0 target=0 (0/0) exc=0
+  s=7 fam=0 target=0 (0/0) exc=0
+  s=8 fam=0 target=0 (0/0) exc=0
+  s=9 fam=0 target=0 (0/0) exc=0
+  s=10 fam=0 target=0 (0/0) exc=0
+  s=11 fam=0 target=0 (0/0) exc=0
+  s=12 fam=0 target=0 (0/0) exc=0
+  s=13 fam=112 target=112 (56/56) exc=0
+  s=14 fam=28 target=28 (14/14) exc=0
+  s=15 fam=28 target=28 (14/14) exc=0
+  s=16 fam=28 target=28 (14/14) exc=0
+  s=17 fam=28 target=28 (14/14) exc=0
+  s=18 fam=28 target=28 (14/14) exc=0
+  s=19 fam=32 target=32 (16/16) exc=0
+  s=20 fam=28 target=28 (14/14) exc=0
+  s=21 fam=32 target=32 (16/16) exc=0
+  s=22 fam=32 target=32 (16/16) exc=0
+  s=23 fam=32 target=32 (16/16) exc=0
+  s=24 fam=32 target=32 (16/16) exc=0
+  s=25 fam=32 target=32 (16/16) exc=0
+  s=26 fam=32 target=32 (16/16) exc=0
+  s=27 fam=32 target=32 (16/16) exc=0
+  s=28 fam=32 target=32 (16/16) exc=0
+  s=29 fam=32 target=32 (16/16) exc=0
+  s=30 fam=32 target=32 (16/16) exc=0
+  s=31 fam=32 target=32 (16/16) exc=0
+  s=32 fam=32 target=32 (16/16) exc=0
+  s=33 fam=32 target=32 (16/16) exc=0
+  s=34 fam=32 target=32 (16/16) exc=0
+  s=35 fam=32 target=32 (16/16) exc=0
+  s=36 fam=32 target=32 (16/16) exc=0
+  s=37 fam=32 target=32 (16/16) exc=0
+  s=38 fam=32 target=32 (16/16) exc=0
+  s=39 fam=32 target=32 (16/16) exc=0
+  totals: fam=920 target=920 exc=0
+V4: extra-211 equations, exact universal solve (all a in Z, p=0 frame)
+  equations solved: 96 (each linear in a -> exact rational solution)
+  integer solutions found: 82
+    a=7 m=3 c=13 d=4 [B4a x0 c=13 d=4] EXCL-A
+    a=7 m=3 c=13 d=4 [B4a x11 c=13 d=4] EXCL-A
+    a=55 m=51 c=13 d=4 [B4a xm c=13 d=4]
+    a=4 m=0 c=13 d=4 [B7a x0 c=13 d=4] EXCL-A EXCL-M
+    a=4 m=0 c=13 d=4 [B7a x11 c=13 d=4] EXCL-A EXCL-M
+    a=4 m=0 c=13 d=4 [B7a xm c=13 d=4] EXCL-A EXCL-M
+    a=15 m=11 c=13 d=4 [A0m x4 c=13 d=4] EXCL-M
+    a=15 m=11 c=13 d=4 [A0m x7 c=13 d=4] EXCL-M
+    a=4 m=0 c=13 d=4 [A11m x4 c=13 d=4] EXCL-A EXCL-M
+    a=4 m=0 c=13 d=4 [A11m x7 c=13 d=4] EXCL-A EXCL-M
+    a=4 m=0 c=13 d=4 [A11m xa c=13 d=4] EXCL-A EXCL-M
+    a=7 m=3 c=-2 d=4 [B4a x0 c=-2 d=4] EXCL-A
+    a=7 m=3 c=-2 d=4 [B4a x11 c=-2 d=4] EXCL-A
+    a=4 m=0 c=-2 d=4 [B7a x0 c=-2 d=4] EXCL-A EXCL-M
+    a=4 m=0 c=-2 d=4 [B7a x11 c=-2 d=4] EXCL-A EXCL-M
+    a=4 m=0 c=-2 d=4 [B7a xm c=-2 d=4] EXCL-A EXCL-M
+    a=15 m=11 c=-2 d=4 [A0m x4 c=-2 d=4] EXCL-M
+    a=15 m=11 c=-2 d=4 [A0m x7 c=-2 d=4] EXCL-M
+    a=4 m=0 c=-2 d=4 [A11m x4 c=-2 d=4] EXCL-A EXCL-M
+    a=4 m=0 c=-2 d=4 [A11m x7 c=-2 d=4] EXCL-A EXCL-M
+    a=4 m=0 c=-2 d=4 [A11m xa c=-2 d=4] EXCL-A EXCL-M
+    a=7 m=0 c=13 d=7 [B4a x0 c=13 d=7] EXCL-A EXCL-M
+    a=7 m=0 c=13 d=7 [B4a x11 c=13 d=7] EXCL-A EXCL-M
+    a=7 m=0 c=13 d=7 [B4a xm c=13 d=7] EXCL-A EXCL-M
+    a=4 m=-3 c=13 d=7 [B7a x0 c=13 d=7] EXCL-A
+    a=4 m=-3 c=13 d=7 [B7a x11 c=13 d=7] EXCL-A
+    a=18 m=11 c=13 d=7 [A0m x4 c=13 d=7] EXCL-M
+    a=18 m=11 c=13 d=7 [A0m x7 c=13 d=7] EXCL-M
+    a=7 m=0 c=13 d=7 [A11m x4 c=13 d=7] EXCL-A EXCL-M
+    a=7 m=0 c=13 d=7 [A11m x7 c=13 d=7] EXCL-A EXCL-M
+    a=7 m=0 c=13 d=7 [A11m xa c=13 d=7] EXCL-A EXCL-M
+    a=7 m=0 c=-2 d=7 [B4a x0 c=-2 d=7] EXCL-A EXCL-M
+    a=7 m=0 c=-2 d=7 [B4a x11 c=-2 d=7] EXCL-A EXCL-M
+    a=7 m=0 c=-2 d=7 [B4a xm c=-2 d=7] EXCL-A EXCL-M
+    a=4 m=-3 c=-2 d=7 [B7a x0 c=-2 d=7] EXCL-A
+    a=4 m=-3 c=-2 d=7 [B7a x11 c=-2 d=7] EXCL-A
+    a=18 m=11 c=-2 d=7 [A0m x4 c=-2 d=7] EXCL-M
+    a=18 m=11 c=-2 d=7 [A0m x7 c=-2 d=7] EXCL-M
+    a=7 m=0 c=-2 d=7 [A11m x4 c=-2 d=7] EXCL-A EXCL-M
+    a=7 m=0 c=-2 d=7 [A11m x7 c=-2 d=7] EXCL-A EXCL-M
+    a=7 m=0 c=-2 d=7 [A11m xa c=-2 d=7] EXCL-A EXCL-M
+    a=7 m=14 c=13 d=-7 [B4a x0 c=13 d=-7] EXCL-A
+    a=7 m=14 c=13 d=-7 [B4a x11 c=13 d=-7] EXCL-A
+    a=4 m=11 c=13 d=-7 [B7a x0 c=13 d=-7] EXCL-A EXCL-M
+    a=4 m=11 c=13 d=-7 [B7a x11 c=13 d=-7] EXCL-A EXCL-M
+    a=4 m=11 c=13 d=-7 [B7a xm c=13 d=-7] EXCL-A EXCL-M
+    a=4 m=11 c=13 d=-7 [A0m x4 c=13 d=-7] EXCL-A EXCL-M
+    a=4 m=11 c=13 d=-7 [A0m x7 c=13 d=-7] EXCL-A EXCL-M
+    a=4 m=11 c=13 d=-7 [A0m xa c=13 d=-7] EXCL-A EXCL-M
+    a=-7 m=0 c=13 d=-7 [A11m x4 c=13 d=-7] EXCL-M
+    a=-7 m=0 c=13 d=-7 [A11m x7 c=13 d=-7] EXCL-M
+    a=7 m=14 c=-2 d=-7 [B4a x0 c=-2 d=-7] EXCL-A
+    a=7 m=14 c=-2 d=-7 [B4a x11 c=-2 d=-7] EXCL-A
+    a=4 m=11 c=-2 d=-7 [B7a x0 c=-2 d=-7] EXCL-A EXCL-M
+    a=4 m=11 c=-2 d=-7 [B7a x11 c=-2 d=-7] EXCL-A EXCL-M
+    a=4 m=11 c=-2 d=-7 [B7a xm c=-2 d=-7] EXCL-A EXCL-M
+    a=4 m=11 c=-2 d=-7 [A0m x4 c=-2 d=-7] EXCL-A EXCL-M
+    a=4 m=11 c=-2 d=-7 [A0m x7 c=-2 d=-7] EXCL-A EXCL-M
+    a=4 m=11 c=-2 d=-7 [A0m xa c=-2 d=-7] EXCL-A EXCL-M
+    a=-7 m=0 c=-2 d=-7 [A11m x4 c=-2 d=-7] EXCL-M
+    a=-7 m=0 c=-2 d=-7 [A11m x7 c=-2 d=-7] EXCL-M
+    a=7 m=11 c=13 d=-4 [B4a x0 c=13 d=-4] EXCL-A EXCL-M
+    a=7 m=11 c=13 d=-4 [B4a x11 c=13 d=-4] EXCL-A EXCL-M
+    a=7 m=11 c=13 d=-4 [B4a xm c=13 d=-4] EXCL-A EXCL-M
+    a=4 m=8 c=13 d=-4 [B7a x0 c=13 d=-4] EXCL-A
+    a=4 m=8 c=13 d=-4 [B7a x11 c=13 d=-4] EXCL-A
+    a=7 m=11 c=13 d=-4 [A0m x4 c=13 d=-4] EXCL-A EXCL-M
+    a=7 m=11 c=13 d=-4 [A0m x7 c=13 d=-4] EXCL-A EXCL-M
+    a=7 m=11 c=13 d=-4 [A0m xa c=13 d=-4] EXCL-A EXCL-M
+    a=-4 m=0 c=13 d=-4 [A11m x4 c=13 d=-4] EXCL-M
+    a=-4 m=0 c=13 d=-4 [A11m x7 c=13 d=-4] EXCL-M
+    a=7 m=11 c=-2 d=-4 [B4a x0 c=-2 d=-4] EXCL-A EXCL-M
+    a=7 m=11 c=-2 d=-4 [B4a x11 c=-2 d=-4] EXCL-A EXCL-M
+    a=7 m=11 c=-2 d=-4 [B4a xm c=-2 d=-4] EXCL-A EXCL-M
+    a=4 m=8 c=-2 d=-4 [B7a x0 c=-2 d=-4] EXCL-A
+    a=4 m=8 c=-2 d=-4 [B7a x11 c=-2 d=-4] EXCL-A
+    a=-44 m=-40 c=-2 d=-4 [B7a xm c=-2 d=-4]
+    a=7 m=11 c=-2 d=-4 [A0m x4 c=-2 d=-4] EXCL-A EXCL-M
+    a=7 m=11 c=-2 d=-4 [A0m x7 c=-2 d=-4] EXCL-A EXCL-M
+    a=7 m=11 c=-2 d=-4 [A0m xa c=-2 d=-4] EXCL-A EXCL-M
+    a=-4 m=0 c=-2 d=-4 [A11m x4 c=-2 d=-4] EXCL-M
+    a=-4 m=0 c=-2 d=-4 [A11m x7 c=-2 d=-4] EXCL-M
+  valid (non-excluded) extra-211 solutions: 2
+    a=55 m=51 c=13 d=4 [B4a xm c=13 d=4]
+    a=-44 m=-40 c=-2 d=-4 [B7a xm c=-2 d=-4]
+  V4 OK: the ONLY extra-211 solutions in the entire family (all a in Z) are
+    a=55 (c=13,d=4,m=51): pair {4,55} hits x=m=51  [span 55]
+    a=-44 (c=-2,d=-4,m=-40): pair {7,-44} hits x=m=-40  [x-mirror, span 55]
+    -> unique sporadic enrichment at span 55, exactly 4 classes (2 configs x 2 arrangements)
+V4b: brute-force cross-check, a in [-120,120]
+  V4b OK: brute force finds exactly the 2 sporadic solutions (a=55, a=-44)
+V5: N(s) formula vs census
+  V5 OK: N(s)=0 (s<=12), 112 (s=13), 28 (s=14..18,20), 32 (s=19, s>=21); total 920 over spans 3..39
+  census total spans 3..37: 856 (K2082 census: 856 = 2 x 428)
+V6: family-side extension, spans 40..80 (expect 32; s=55: 28 pure + 4 enriched)
+    s=55 enriched: a=-44 d=-4 c=-2 arr=1 perU=[6,13,5,0] pk=null
+    s=55 enriched: a=-44 d=-4 c=-2 arr=2 perU=[6,13,5,0] pk=null
+    s=55 enriched: a=55 d=4 c=13 arr=1 perU=[6,13,5,0] pk=null
+    s=55 enriched: a=55 d=4 c=13 arr=2 perU=[6,13,5,0] pk=null
+  V6 OK: family size 32 at every span 40..80; at s=55 exactly 4 classes carry one extra 211
+  V6 total classes spans 40..80: 1312
+ALL CHECKS PASS
+(node:5313) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
