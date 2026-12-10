@@ -74,10 +74,18 @@ node scripts/supplement.js         # exit 0, ~0.12s
 `file_system.read_file → github_app.push_files` のゼロ転写経路で 11 ファイルを 1 コミットで
 main に直接反映 (branch/PR なし・AGENTS.md 規約どおり)。
 
-## S5: fetch-back 検証 (出版後)
+## S5: fetch-back 検証 (出版後・2026-12-10T04:58Z)
 
-push コミットの全 11 ファイルを GitHub コネクタで再取得し byte-exact 照合
-(結果は本セッションログの追記と MANIFEST repin の fixup コミットで反映)。
+push コミット 8d7f8d79 (2026-12-10T04:56Z 頃) の全 11 ファイルを GitHub コネクタで
+再取得し byte-exact 照合:
+
+- **fetch-back 11/11 byte-exact MATCH** (cmp 全件一致・出版原盤と完全同一)。
+- git blob SHA-1 gate (fetch-back 通知 SHA vs 再計算): **11/11 一致**。
+- ピン済みコピー 5 件 (branches_110.txt 9c024e34…・mod3_obstruction.js 05f02460…・
+  supplement.js b23d9da5…・run ログ 1b4b6c24…/92845344…) は元キットの git blob と
+  同一 SHA=バイト完全同一を git オブジェクトレベルで確認。
+- 出版直前の main HEAD は 1a41bc72 (04:48:58Z, 並走の 11426 reclaim claim・
+  パス重複なし)。e2-branch-local-obstruction 再実行の並走出版なし。
 
 ## 開示
 
