@@ -1,0 +1,152 @@
+S1: parsed 110 class rows -> 110 unique branches
+S1b: a+c=9b on ALL 110 branches: FAIL=0
+S2: same-field pair pos(2,1) (D=10) <-> neg(5,4) (D=90): ratio = 9 exactly: true; pos-neg mixed: true
+S2: same-field pair neg(25,13) (D=12025) <-> pos(37,1) (D=108225): ratio = 9 exactly: true; pos-neg mixed: true
+S2: same-field pair pos(25,2) (D=18850) <-> neg(52,29) (D=169650): ratio = 9 exactly: true; pos-neg mixed: true
+S2: same-field pair neg(949,493) (D=24321546145) <-> pos(1405,37) (D=218893915305): ratio = 9 exactly: true; pos-neg mixed: true
+S2: same-field pair neg(29,17) (D=101065) <-> pos(41,5) (D=909585): ratio = 9 exactly: true; pos-neg mixed: true
+S2: same-field pair neg(36037,18721) (D=50572315863893305) <-> pos(53353,1405) (D=455150842775039745): ratio = 9 exactly: true; pos-neg mixed: true
+S2: same-field pair neg(53,41) (D=4096105) <-> pos(65,29) (D=36864945): ratio = 9 exactly: true; pos-neg mixed: true
+S2: same-field pair neg(277,145) (D=213557305) <-> pos(409,13) (D=1922015745): ratio = 9 exactly: true; pos-neg mixed: true
+S2: same-field pair pos(16690,593) (D=1502641170596290) <-> neg(33973,17876) (D=13523770535366610): ratio = 9 exactly: true; pos-neg mixed: true
+S2: same-field pair pos(1018,101) (D=67015230130) <-> neg(2137,1220) (D=603137071170): ratio = 9 exactly: true; pos-neg mixed: true
+S2: same-field pair neg(65,41) (D=4032145) <-> pos(89,17) (D=36289305): ratio = 9 exactly: true; pos-neg mixed: true
+S2: same-field pair pos(21865,3074) (D=22031088012870130) <-> neg(46804,28013) (D=198279792115831170): ratio = 9 exactly: true; pos-neg mixed: true
+S2: same-field pair neg(1368457,710905) (D=105158150441910321404545) <-> pos(2026009,53353) (D=946423353977192892640905): ratio = 9 exactly: true; pos-neg mixed: true
+S2: same-field pair neg(3977,2105) (D=11408938354945) <-> pos(5849,233) (D=102680445194505): ratio = 9 exactly: true; pos-neg mixed: true
+S2 total: 14 same-field pairs
+
+S3: monomial swap maps:
+  pos(2,1) -> neg(5,4): kap=3/1 lam=9/1
+  neg(25,13) -> pos(37,1): kap=6/19 lam=18/19
+  pos(25,2) -> neg(52,29): kap=27/23 lam=81/23
+  neg(949,493) -> pos(1405,37): kap=228/721 lam=684/721
+  neg(29,17) -> pos(41,5): kap=6/23 lam=18/23
+  neg(36037,18721) -> pos(53353,1405): kap=8658/27379 lam=25974/27379
+  neg(53,41) -> pos(65,29): kap=6/47 lam=18/47
+  neg(277,145) -> pos(409,13): kap=66/211 lam=198/211
+  pos(16690,593) -> neg(33973,17876): kap=17283/16097 lam=51849/16097
+  pos(1018,101) -> neg(2137,1220): kap=1119/917 lam=3357/917
+  neg(65,41) -> pos(89,17): kap=12/53 lam=36/53
+  pos(21865,3074) -> neg(46804,28013): kap=24939/18791 lam=74817/18791
+  neg(1368457,710905) -> pos(2026009,53353): kap=328776/1039681 lam=986328/1039681
+  neg(3977,2105) -> pos(5849,233): kap=936/3041 lam=2808/3041
+
+S4: general field-element map (gamma = zeta_hi^0/zeta_lo^0), exact verification:
+  pos(2,1) -> neg(5,4): 1/1 exact, integer images 1/1
+  neg(25,13) -> pos(37,1): 1/1 exact, integer images 1/1
+  pos(25,2) -> neg(52,29): 1/1 exact, integer images 1/1
+  neg(949,493) -> pos(1405,37): 1/1 exact, integer images 1/1
+  neg(29,17) -> pos(41,5): 1/1 exact, integer images 1/1
+  neg(36037,18721) -> pos(53353,1405): 1/1 exact, integer images 1/1
+  neg(53,41) -> pos(65,29): 1/1 exact, integer images 1/1
+  neg(277,145) -> pos(409,13): 1/1 exact, integer images 1/1
+  pos(16690,593) -> neg(33973,17876): 1/1 exact, integer images 1/1
+  pos(1018,101) -> neg(2137,1220): 1/1 exact, integer images 1/1
+  neg(65,41) -> pos(89,17): 1/1 exact, integer images 1/1
+  pos(21865,3074) -> neg(46804,28013): 1/1 exact, integer images 1/1
+  neg(1368457,710905) -> pos(2026009,53353): 1/1 exact, integer images 1/1
+  neg(3977,2105) -> pos(5849,233): 1/1 exact, integer images 1/1
+
+S5: monomial swap-map verification:
+  pos(2,1) -> neg(5,4): kap=3/1 lam=9/1: 1/1 exact, integer images 1/1
+  neg(25,13) -> pos(37,1): kap=6/19 lam=18/19: 1/1 exact, integer images 1/1
+  pos(25,2) -> neg(52,29): kap=27/23 lam=81/23: 1/1 exact, integer images 0/1
+  neg(949,493) -> pos(1405,37): kap=228/721 lam=684/721: 1/1 exact, integer images 1/1
+  neg(29,17) -> pos(41,5): kap=6/23 lam=18/23: 1/1 exact, integer images 0/1
+  neg(36037,18721) -> pos(53353,1405): kap=8658/27379 lam=25974/27379: 1/1 exact, integer images 1/1
+  neg(53,41) -> pos(65,29): kap=6/47 lam=18/47: 1/1 exact, integer images 1/1
+  neg(277,145) -> pos(409,13): kap=66/211 lam=198/211: 1/1 exact, integer images 0/1
+  pos(16690,593) -> neg(33973,17876): kap=17283/16097 lam=51849/16097: 1/1 exact, integer images 1/1
+  pos(1018,101) -> neg(2137,1220): kap=1119/917 lam=3357/917: 1/1 exact, integer images 0/1
+  neg(65,41) -> pos(89,17): kap=12/53 lam=36/53: 1/1 exact, integer images 1/1
+  pos(21865,3074) -> neg(46804,28013): kap=24939/18791 lam=74817/18791: 1/1 exact, integer images 1/1
+  neg(1368457,710905) -> pos(2026009,53353): kap=328776/1039681 lam=986328/1039681: 1/1 exact, integer images 1/1
+  neg(3977,2105) -> pos(5849,233): kap=936/3041 lam=2808/3041: 1/1 exact, integer images 0/1
+
+S6: Phi(neg(a,b,c)) = reduce(9b, a, 9(a-b)) for all neg branches:
+  neg(1,1) -> Phi=(9,1,0) L1preserved=true (no pq form) census=false
+  neg(5,4) -> Phi=(10,1,-1) L1preserved=true = pos(2,1) census=true
+  neg(25,13) -> Phi=(2925,37,-2592) L1preserved=true = pos(37,1) census=true
+  neg(52,29) -> Phi=(754,25,-529) L1preserved=true = pos(25,2) census=true
+  neg(260,181) -> Phi=(23530,1921,-6241) L1preserved=true = pos(113,34) census=false
+  neg(100,89) -> Phi=(4450,481,-121) L1preserved=true = pos(37,26) census=false
+  neg(101,52) -> Phi=(2626,25,-2401) L1preserved=true = pos(50,1) census=false
+  neg(181,116) -> Phi=(10498,697,-4225) L1preserved=true = pos(82,17) census=false
+  neg(1109,772) -> Phi=(428074,34945,-113569) L1preserved=true = pos(482,145) census=false
+  neg(949,493) -> Phi=(4210713,51985,-3742848) L1preserved=true = pos(1405,37) census=true
+  neg(1949,1061) -> Phi=(18611001,490801,-14193792) L1preserved=true = pos(2837,173) census=false
+  neg(500,337) -> Phi=(84250,6409,-26569) L1preserved=true = pos(221,58) census=false
+  neg(2809,1921) -> Phi=(48564801,3819001,-14193792) L1preserved=true = pos(3697,1033) census=false
+  neg(257,148) -> Phi=(19018,793,-11881) L1preserved=true = pos(122,13) census=false
+  neg(377,197) -> Phi=(668421,9469,-583200) L1preserved=true = pos(557,17) census=false
+  neg(29,17) -> Phi=(4437,205,-2592) L1preserved=true = pos(41,5) census=true
+  neg(932,661) -> Phi=(308026,26065,-73441) L1preserved=true = pos(401,130) census=false
+  neg(661,500) -> Phi=(165250,15481,-25921) L1preserved=true = pos(274,113) census=false
+  neg(3809,3137) -> Phi=(107539497,11045665,-8128512) L1preserved=true = pos(4481,2465) census=false
+  neg(36037,18721) -> Phi=(6071838093,74960965,-5397189408) L1preserved=true = pos(53353,1405) census=true
+  neg(67076,46693) -> Phi=(1565989834,127835905,-415466689) L1preserved=true = pos(29153,8770) census=false
+  neg(1972,1097) -> Phi=(1081642,35113,-765625) L1preserved=true = pos(949,74) census=false
+  neg(2333,1636) -> Phi=(1908394,158065,-485809) L1preserved=true = pos(1010,313) census=false
+  neg(128644,98093) -> Phi=(6309537946,597352705,-933363601) L1preserved=true = pos(53065,22514) census=false
+  neg(286117,199172) -> Phi=(28493247562,2325979393,-7559433025) L1preserved=true = pos(124354,37409) census=false
+  neg(8465,8356) -> Phi=(35366770,3928321,-11881) L1preserved=true = pos(2858,2749) census=false
+  neg(277,145) -> Phi=(361485,5317,-313632) L1preserved=true = pos(409,13) census=true
+  neg(33973,17876) -> Phi=(303650674,4948585,-259113409) L1preserved=true = pos(16690,593) census=true
+  neg(53,41) -> Phi=(19557,1885,-2592) L1preserved=true = pos(65,29) census=true
+  neg(2137,1220) -> Phi=(1303570,51409,-840889) L1preserved=true = pos(1018,101) census=true
+  neg(46804,28013) -> Phi=(655560226,33606505,-353101681) L1preserved=true = pos(21865,3074) census=true
+  neg(65,41) -> Phi=(23985,1513,-10368) L1preserved=true = pos(89,17) census=true
+  neg(449,388) -> Phi=(87106,9265,-3721) L1preserved=true = pos(170,109) census=false
+  neg(252601,127513) -> Phi=(289889201817,915895825,-281646139392) L1preserved=true = pos(377689,2425) census=false
+  neg(1368457,710905) -> Phi=(8755586312265,108093658177,-7782743388672) L1preserved=true = pos(2026009,53353) census=true
+  neg(1338397,1020548) -> Phi=(682949190778,64657911553,-101027986801) L1preserved=true = pos(552082,234233) census=false
+  neg(142297,72164) -> Phi=(5134360354,23969185,-4918637689) L1preserved=true = pos(70810,677) census=false
+  neg(24373,12356) -> Phi=(150576394,685345,-144408289) L1preserved=true = pos(12130,113) census=false
+  neg(13108,9113) -> Phi=(59726602,4862953,-15960025) L1preserved=true = pos(5701,1706) census=false
+  neg(10996,7877) -> Phi=(43307746,3731065,-9728161) L1preserved=true = pos(4705,1586) census=false
+  neg(697,356) -> Phi=(124066,865,-116281) L1preserved=true = pos(346,5) census=false
+  neg(5317,2965) -> Phi=(141884145,4701097,-99574272) L1preserved=true = pos(7669,613) census=false
+  neg(436,293) -> Phi=(63874,4825,-20449) L1preserved=true = pos(193,50) census=false
+  neg(54793,38132) -> Phi=(1044683338,85232713,-277588921) L1preserved=true = pos(23818,7157) census=false
+  neg(2992580,1533781) -> Phi=(2294981172490,18542961121,-2128094522401) L1preserved=true = pos(1483793,24994) census=false
+  neg(1097,593) -> Phi=(5854689,142489,-4572288) L1preserved=true = pos(1601,89) census=false
+  neg(3977,2105) -> Phi=(75344265,1362817,-63078912) L1preserved=true = pos(5849,233) census=true
+  neg(17305348,12046613) -> Phi=(104235415093162,8509013476993,-27654293800225) L1preserved=true = pos(7521361,2262626) census=false
+  neg(244,197) -> Phi=(24034,2425,-2209) L1preserved=true = pos(97,50) census=false
+S6: 49 neg branches, 14 with census pos partner via Phi
+
+S7: tau-product identity tau(lo)*tau(hi) and kappa=|tau(lo)|:
+  pos(2,1) tau=3/1 | neg(5,4) tau=-1/9 | product=-1/3 (= -1/3: true) | kappa=|tau(lo)|: true
+  neg(25,13) tau=-6/19 | pos(37,1) tau=19/18 | product=-1/3 (= -1/3: true) | kappa=|tau(lo)|: true
+  pos(25,2) tau=27/23 | neg(52,29) tau=-23/81 | product=-1/3 (= -1/3: true) | kappa=|tau(lo)|: true
+  neg(949,493) tau=-228/721 | pos(1405,37) tau=721/684 | product=-1/3 (= -1/3: true) | kappa=|tau(lo)|: true
+  neg(29,17) tau=-6/23 | pos(41,5) tau=23/18 | product=-1/3 (= -1/3: true) | kappa=|tau(lo)|: true
+  neg(36037,18721) tau=-8658/27379 | pos(53353,1405) tau=27379/25974 | product=-1/3 (= -1/3: true) | kappa=|tau(lo)|: true
+  neg(53,41) tau=-6/47 | pos(65,29) tau=47/18 | product=-1/3 (= -1/3: true) | kappa=|tau(lo)|: true
+  neg(277,145) tau=-66/211 | pos(409,13) tau=211/198 | product=-1/3 (= -1/3: true) | kappa=|tau(lo)|: true
+  pos(16690,593) tau=17283/16097 | neg(33973,17876) tau=-16097/51849 | product=-1/3 (= -1/3: true) | kappa=|tau(lo)|: true
+  pos(1018,101) tau=1119/917 | neg(2137,1220) tau=-917/3357 | product=-1/3 (= -1/3: true) | kappa=|tau(lo)|: true
+  neg(65,41) tau=-12/53 | pos(89,17) tau=53/36 | product=-1/3 (= -1/3: true) | kappa=|tau(lo)|: true
+  pos(21865,3074) tau=24939/18791 | neg(46804,28013) tau=-18791/74817 | product=-1/3 (= -1/3: true) | kappa=|tau(lo)|: true
+  neg(1368457,710905) tau=-328776/1039681 | pos(2026009,53353) tau=1039681/986328 | product=-1/3 (= -1/3: true) | kappa=|tau(lo)|: true
+  neg(3977,2105) tau=-936/3041 | pos(5849,233) tau=3041/2808 | product=-1/3 (= -1/3: true) | kappa=|tau(lo)|: true
+S7: tau-product = -1/3 for 14/14 pairs; kappa=|tau(lo)| for 14/14
+
+S8: d1-preservation / span-sharing on corresponding members (integer images only):
+  pos(2,1) -> neg(5,4): 1 corresponding reconstructing member pairs; shared span: 0/1; shared d1: 1/1
+  neg(25,13) -> pos(37,1): 1 corresponding reconstructing member pairs; shared span: 0/1; shared d1: 1/1
+  pos(25,2) -> neg(52,29): 0 corresponding reconstructing member pairs; shared span: 0/0; shared d1: 0/0
+  neg(949,493) -> pos(1405,37): 1 corresponding reconstructing member pairs; shared span: 0/1; shared d1: 1/1
+  neg(29,17) -> pos(41,5): 0 corresponding reconstructing member pairs; shared span: 0/0; shared d1: 0/0
+  neg(36037,18721) -> pos(53353,1405): 1 corresponding reconstructing member pairs; shared span: 0/1; shared d1: 1/1
+  neg(53,41) -> pos(65,29): 1 corresponding reconstructing member pairs; shared span: 0/1; shared d1: 1/1
+  neg(277,145) -> pos(409,13): 0 corresponding reconstructing member pairs; shared span: 0/0; shared d1: 0/0
+  pos(16690,593) -> neg(33973,17876): 1 corresponding reconstructing member pairs; shared span: 0/1; shared d1: 1/1
+  pos(1018,101) -> neg(2137,1220): 0 corresponding reconstructing member pairs; shared span: 0/0; shared d1: 0/0
+  neg(65,41) -> pos(89,17): 1 corresponding reconstructing member pairs; shared span: 0/1; shared d1: 1/1
+  pos(21865,3074) -> neg(46804,28013): 1 corresponding reconstructing member pairs; shared span: 0/1; shared d1: 1/1
+  neg(1368457,710905) -> pos(2026009,53353): 1 corresponding reconstructing member pairs; shared span: 0/1; shared d1: 1/1
+  neg(3977,2105) -> pos(5849,233): 0 corresponding reconstructing member pairs; shared span: 0/0; shared d1: 0/0
+
+DONE
