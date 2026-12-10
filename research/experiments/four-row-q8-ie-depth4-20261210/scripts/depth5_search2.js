@@ -1,1 +1,171 @@
-{"path":"/home/user/work/pub/four-row-q8-ie-depth4-20261210/scripts/depth5_search2.js","content":"#!/usr/bin/env node\n// depth5_search2.js <repIndex> — exhaustive search for 5-sets of DISTINCT\n// catalog circles with u_r <= 7 for all rows (nonzero depth-5 IE terms).\n// See depth5_search.js header for the completeness argument (connected\n// sharing graph + spanning order). This version:\n//  - excludes candidates identical to an existing circle,\n//  - incremental row-union tracking (Map point->count, mutate/undo),\n//  - numeric dedupe keys, per-rep invocation, progress logging.\n// Output: stdout log; found sets appended to depth5_found_rep<repIndex>.jsonl\n\n'use strict';\n\nconst repIndex = parseInt(process.argv[2] || '0', 10);\n\nconst FAMILIES = [\n  [1, 3, 3, 1],\n  [35, 51, 63, 73],\n  [1331, 1935, 2391, 2773],\n  [50543, 73479, 90795, 105301],\n  [445465, 715719, 908883, 1067653],\n  [98119, 1096275, 1547259, 1893727],\n];\n\nconst TPL = [];\nTPL.push({ name: 'local', W: FAMILIES[0] });\nfor (let i = 1; i < FAMILIES.length; i++) {\n  const W = FAMILIES[i];\n  TPL.push({ name: 'f' + i + 'T', W });\n  TPL.push({ name: 'f' + i + 'M', W: [W[3], W[2], W[1], W[0]] });\n}\nconst NT = TPL.length;\n\n// offset tables: TAB[a*NT+b] = Map d2 -> rowCount (weight of that pair at that offset)\nconst TAB = [];\nfor (let a = 0; a < NT; a++) {\n  for (let b = 0; b < NT; b++) {\n    const m = new Map();\n    const Wa = TPL[a].W, Wb = TPL[b].W;\n    for (let r = 0; r < 4; r++) {\n      for (const d2 of [Wa[r] + Wb[r], Wa[r] - Wb[r], -(Wa[r] + Wb[r]), -(Wa[r] - Wb[r])]) {\n        if (a === b && d2 === 0) continue;\n        m.set(d2, (m.get(d2) || 0) + 1);\n      }\n    }\n    TAB[a * NT + b] = m;\n  }\n}\n// sanity: no offset with weight > 2 (same-row double share) for a!=b\nfor (let a = 0; a < NT; a++)\n  for (let b = 0; b < NT; b++) {\n    if (a === b) continue;\n    for (const w of TAB[a * NT + b].values()) if (w > 2) throw new Error('pair weight>2 ' + a + ',' + b);\n  }\n\nconst REPS = [0, 1, 3, 5, 7, 9]; // local, f1T, f2T, f3T, f4T, f5T\nconst t1 = REPS[repIndex];\n\n// state\nconst rowMap = [new Map(), new Map(), new Map(), new Map()]; // point -> count\nconst rowSize = [0, 0, 0, 0];\nconst circles = []; // {t, p}\nlet w = 0; // total pair weight so far\nlet nodeCount = [0, 0, 0, 0, 0, 0];\nlet candCount = 0;\nlet foundCount = 0;\nconst t0 = Date.now();\nlet lastLog = t0;\n\nconst fs = require('fs');\nconst outPath = '/home/user/work/depth5_found_rep' + repIndex + '.jsonl';\n\nfunction addCircle(t, p) {\n  const W = TPL[t].W;\n  for (let r = 0; r < 4; r++) {\n    const a = (p - W[r]) / 2, b = (p + W[r]) / 2;\n    const m = rowMap[r];\n    let ca = m.get(a) || 0; m.set(a, ca + 1); if (ca === 0) rowSize[r]++;\n    let cb = m.get(b) || 0; m.set(b, cb + 1); if (cb === 0) rowSize[r]++;\n  }\n}\nfunction removeCircle(t, p) {\n  const W = TPL[t].W;\n  for (let r = 0; r < 4; r++) {\n    const a = (p - W[r]) / 2, b = (p + W[r]) / 2;\n    const m = rowMap[r];\n    let ca = m.get(a); if (ca === 1) { m.delete(a); rowSize[r]--; } else m.set(a, ca - 1);\n    let cb = m.get(b); if (cb === 1) { m.delete(b); rowSize[r]--; } else m.set(b, cb - 1);\n  }\n}\n// check whether adding (t,p) keeps all rowSize <= 7; return added weight (dw) or -1\n// also returns -2 if candidate equals an existing circle\nfunction tryAdd(t, p, j) {\n  for (let q = 0; q < j; q++) if (circles[q].t === t && circles[q].p === p) return -2;\n  let dw = 0;\n  for (let q = 0; q < j; q++) {\n    const rows = TAB[circles[q].t * NT + t].get(p - circles[q].p);\n    if (rows) dw += rows;\n  }\n  if (dw === 0) return -1; // spanning order: must share with >=1 earlier\n  const W = TPL[t].W;\n  for (let r = 0; r < 4; r++) {\n    const a = (p - W[r]) / 2, b = (p + W[r]) / 2;\n    const m = rowMap[r];\n    let add = 2;\n    if (m.has(a)) add--;\n    if (m.has(b)) add--;\n    if (rowSize[r] + add > 7) return -1;\n  }\n  return dw;\n}\n\nfunction dfs(j) {\n  nodeCount[j]++;\n  if (j === 5) {\n    // full check: rowSize all <= 7 guaranteed incrementally; verify weight >= 12\n    if (w >= 12) {\n      foundCount++;\n      const snap = circles.map((c) => [TPL[c.t].name, c.p / 2]);\n      // minimal board width m for this configuration (points are (p+-W)/2)\n      let mn = Infinity, mx = -Infinity;\n      for (const c of circles) {\n        const W = TPL[c.t].W;\n        for (let r = 0; r < 4; r++) {\n          mn = Math.min(mn, (c.p - W[r]) / 2);\n          mx = Math.max(mx, (c.p + W[r]) / 2);\n        }\n      }\n      const u = rowSize.slice();\n      fs.appendFileSync(outPath, JSON.stringify({ circles: snap, u, weight: w, minM: mx - mn + 1 }) + '\\n');\n      if (foundCount <= 5) console.log('FOUND', JSON.stringify(snap), 'u=', u, 'minM=', mx - mn + 1);\n    }\n    return;\n  }\n  const seen = new Set();\n  for (let i = 0; i < j; i++) {\n    const ci = circles[i];\n    for (let u = 0; u < NT; u++) {\n      const tab = TAB[ci.t * NT + u];\n      for (const d2 of tab.keys()) {\n        const p = ci.p + d2;\n        const key = u * 33554432 + (p + 16777216);\n        if (seen.has(key)) continue;\n        seen.add(key);\n        candCount++;\n        const dw = tryAdd(u, p, j);\n        if (dw < 0) continue;\n        const w2 = w + dw;\n        const rem = 4 - j;\n        const remPairs = (rem * (rem - 1)) / 2 + (j + 1) * rem;\n        if (w2 + 2 * remPairs < 12) continue;\n        circles.push({ t: u, p });\n        const oldW = w; w = w2;\n        addCircle(u, p);\n        dfs(j + 1);\n        removeCircle(u, p);\n        w = oldW;\n        circles.pop();\n      }\n    }\n  }\n  const now = Date.now();\n  if (j === 3 && now - lastLog > 10000) {\n    lastLog = now;\n    console.log('rep', repIndex, TPL[t1].name, 'depth', j, 'nodes', nodeCount.join(','), 'cands', candCount, 'found', foundCount, 'elapsed', ((now - t0) / 1000).toFixed(1) + 's');\n  }\n}\n\ncircles.push({ t: t1, p: 0 });\naddCircle(t1, 0);\ndfs(1);\nconsole.log('REP DONE', repIndex, TPL[t1].name, 'nodes', nodeCount.join(','), 'cands', candCount, 'found', foundCount, 'elapsed', ((Date.now() - t0) / 1000).toFixed(1) + 's');\n","file_size_bytes":5869,"returned_bytes":5869,"offset":0,"lines_read":171,"was_truncated":false,"total_lines":171,"next_offset":null}
+#!/usr/bin/env node
+// depth5_search2.js <repIndex> — exhaustive search for 5-sets of DISTINCT
+// catalog circles with u_r <= 7 for all rows (nonzero depth-5 IE terms).
+// See depth5_search.js header for the completeness argument (connected
+// sharing graph + spanning order). This version:
+//  - excludes candidates identical to an existing circle,
+//  - incremental row-union tracking (Map point->count, mutate/undo),
+//  - numeric dedupe keys, per-rep invocation, progress logging.
+// Output: stdout log; found sets appended to depth5_found_rep<repIndex>.jsonl
+
+'use strict';
+
+const repIndex = parseInt(process.argv[2] || '0', 10);
+
+const FAMILIES = [
+  [1, 3, 3, 1],
+  [35, 51, 63, 73],
+  [1331, 1935, 2391, 2773],
+  [50543, 73479, 90795, 105301],
+  [445465, 715719, 908883, 1067653],
+  [98119, 1096275, 1547259, 1893727],
+];
+
+const TPL = [];
+TPL.push({ name: 'local', W: FAMILIES[0] });
+for (let i = 1; i < FAMILIES.length; i++) {
+  const W = FAMILIES[i];
+  TPL.push({ name: 'f' + i + 'T', W });
+  TPL.push({ name: 'f' + i + 'M', W: [W[3], W[2], W[1], W[0]] });
+}
+const NT = TPL.length;
+
+// offset tables: TAB[a*NT+b] = Map d2 -> rowCount (weight of that pair at that offset)
+const TAB = [];
+for (let a = 0; a < NT; a++) {
+  for (let b = 0; b < NT; b++) {
+    const m = new Map();
+    const Wa = TPL[a].W, Wb = TPL[b].W;
+    for (let r = 0; r < 4; r++) {
+      for (const d2 of [Wa[r] + Wb[r], Wa[r] - Wb[r], -(Wa[r] + Wb[r]), -(Wa[r] - Wb[r])]) {
+        if (a === b && d2 === 0) continue;
+        m.set(d2, (m.get(d2) || 0) + 1);
+      }
+    }
+    TAB[a * NT + b] = m;
+  }
+}
+// sanity: no offset with weight > 2 (same-row double share) for a!=b
+for (let a = 0; a < NT; a++)
+  for (let b = 0; b < NT; b++) {
+    if (a === b) continue;
+    for (const w of TAB[a * NT + b].values()) if (w > 2) throw new Error('pair weight>2 ' + a + ',' + b);
+  }
+
+const REPS = [0, 1, 3, 5, 7, 9]; // local, f1T, f2T, f3T, f4T, f5T
+const t1 = REPS[repIndex];
+
+// state
+const rowMap = [new Map(), new Map(), new Map(), new Map()]; // point -> count
+const rowSize = [0, 0, 0, 0];
+const circles = []; // {t, p}
+let w = 0; // total pair weight so far
+let nodeCount = [0, 0, 0, 0, 0, 0];
+let candCount = 0;
+let foundCount = 0;
+const t0 = Date.now();
+let lastLog = t0;
+
+const fs = require('fs');
+const outPath = '/home/user/work/depth5_found_rep' + repIndex + '.jsonl';
+
+function addCircle(t, p) {
+  const W = TPL[t].W;
+  for (let r = 0; r < 4; r++) {
+    const a = (p - W[r]) / 2, b = (p + W[r]) / 2;
+    const m = rowMap[r];
+    let ca = m.get(a) || 0; m.set(a, ca + 1); if (ca === 0) rowSize[r]++;
+    let cb = m.get(b) || 0; m.set(b, cb + 1); if (cb === 0) rowSize[r]++;
+  }
+}
+function removeCircle(t, p) {
+  const W = TPL[t].W;
+  for (let r = 0; r < 4; r++) {
+    const a = (p - W[r]) / 2, b = (p + W[r]) / 2;
+    const m = rowMap[r];
+    let ca = m.get(a); if (ca === 1) { m.delete(a); rowSize[r]--; } else m.set(a, ca - 1);
+    let cb = m.get(b); if (cb === 1) { m.delete(b); rowSize[r]--; } else m.set(b, cb - 1);
+  }
+}
+// check whether adding (t,p) keeps all rowSize <= 7; return added weight (dw) or -1
+// also returns -2 if candidate equals an existing circle
+function tryAdd(t, p, j) {
+  for (let q = 0; q < j; q++) if (circles[q].t === t && circles[q].p === p) return -2;
+  let dw = 0;
+  for (let q = 0; q < j; q++) {
+    const rows = TAB[circles[q].t * NT + t].get(p - circles[q].p);
+    if (rows) dw += rows;
+  }
+  if (dw === 0) return -1; // spanning order: must share with >=1 earlier
+  const W = TPL[t].W;
+  for (let r = 0; r < 4; r++) {
+    const a = (p - W[r]) / 2, b = (p + W[r]) / 2;
+    const m = rowMap[r];
+    let add = 2;
+    if (m.has(a)) add--;
+    if (m.has(b)) add--;
+    if (rowSize[r] + add > 7) return -1;
+  }
+  return dw;
+}
+
+function dfs(j) {
+  nodeCount[j]++;
+  if (j === 5) {
+    // full check: rowSize all <= 7 guaranteed incrementally; verify weight >= 12
+    if (w >= 12) {
+      foundCount++;
+      const snap = circles.map((c) => [TPL[c.t].name, c.p / 2]);
+      // minimal board width m for this configuration (points are (p+-W)/2)
+      let mn = Infinity, mx = -Infinity;
+      for (const c of circles) {
+        const W = TPL[c.t].W;
+        for (let r = 0; r < 4; r++) {
+          mn = Math.min(mn, (c.p - W[r]) / 2);
+          mx = Math.max(mx, (c.p + W[r]) / 2);
+        }
+      }
+      const u = rowSize.slice();
+      fs.appendFileSync(outPath, JSON.stringify({ circles: snap, u, weight: w, minM: mx - mn + 1 }) + '\n');
+      if (foundCount <= 5) console.log('FOUND', JSON.stringify(snap), 'u=', u, 'minM=', mx - mn + 1);
+    }
+    return;
+  }
+  const seen = new Set();
+  for (let i = 0; i < j; i++) {
+    const ci = circles[i];
+    for (let u = 0; u < NT; u++) {
+      const tab = TAB[ci.t * NT + u];
+      for (const d2 of tab.keys()) {
+        const p = ci.p + d2;
+        const key = u * 33554432 + (p + 16777216);
+        if (seen.has(key)) continue;
+        seen.add(key);
+        candCount++;
+        const dw = tryAdd(u, p, j);
+        if (dw < 0) continue;
+        const w2 = w + dw;
+        const rem = 4 - j;
+        const remPairs = (rem * (rem - 1)) / 2 + (j + 1) * rem;
+        if (w2 + 2 * remPairs < 12) continue;
+        circles.push({ t: u, p });
+        const oldW = w; w = w2;
+        addCircle(u, p);
+        dfs(j + 1);
+        removeCircle(u, p);
+        w = oldW;
+        circles.pop();
+      }
+    }
+  }
+  const now = Date.now();
+  if (j === 3 && now - lastLog > 10000) {
+    lastLog = now;
+    console.log('rep', repIndex, TPL[t1].name, 'depth', j, 'nodes', nodeCount.join(','), 'cands', candCount, 'found', foundCount, 'elapsed', ((now - t0) / 1000).toFixed(1) + 's');
+  }
+}
+
+circles.push({ t: t1, p: 0 });
+addCircle(t1, 0);
+dfs(1);
+console.log('REP DONE', repIndex, TPL[t1].name, 'nodes', nodeCount.join(','), 'cands', candCount, 'found', foundCount, 'elapsed', ((Date.now() - t0) / 1000).toFixed(1) + 's');

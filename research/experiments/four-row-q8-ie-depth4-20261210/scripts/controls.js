@@ -1,1 +1,141 @@
-{"path":"/home/user/work/pub/four-row-q8-ie-depth4-20261210/scripts/controls.js","content":"#!/usr/bin/env node\n// controls.js <mode> — validation controls for depth5_search2.js machinery.\n//  mode=A: positive control: add a synthetic template W=(1,1,1,1); 5 of them\n//          at consecutive positions have u=(5,5,5,5) <= 7, so the search\n//          MUST find 5-sets (machinery end-to-end test).\n//  mode=B: relaxed threshold u <= 8 on the real catalog, rep 0 (local):\n//          the 5-set {local@0..4} (u=(6,8,8,6)) MUST be found; with\n//          threshold 7 it is correctly absent.\n'use strict';\n\nconst mode = process.argv[2] || 'A';\nconst THRESH = mode === 'B' ? 8 : 7;\n\nconst FAMILIES = [\n  [1, 3, 3, 1],\n  [35, 51, 63, 73],\n  [1331, 1935, 2391, 2773],\n  [50543, 73479, 90795, 105301],\n  [445465, 715719, 908883, 1067653],\n  [98119, 1096275, 1547259, 1893727],\n];\n\nconst TPL = [];\nTPL.push({ name: 'local', W: FAMILIES[0] });\nfor (let i = 1; i < FAMILIES.length; i++) {\n  const W = FAMILIES[i];\n  TPL.push({ name: 'f' + i + 'T', W });\n  TPL.push({ name: 'f' + i + 'M', W: [W[3], W[2], W[1], W[0]] });\n}\nif (mode === 'A') TPL.push({ name: 'fake', W: [1, 1, 1, 1] });\nconst NT = TPL.length;\n\nconst TAB = [];\nfor (let a = 0; a < NT; a++) {\n  for (let b = 0; b < NT; b++) {\n    const m = new Map();\n    const Wa = TPL[a].W, Wb = TPL[b].W;\n    for (let r = 0; r < 4; r++) {\n      for (const d2 of [Wa[r] + Wb[r], Wa[r] - Wb[r], -(Wa[r] + Wb[r]), -(Wa[r] - Wb[r])]) {\n        if (a === b && d2 === 0) continue;\n        m.set(d2, (m.get(d2) || 0) + 1);\n      }\n    }\n    TAB[a * NT + b] = m;\n  }\n}\n\nconst rowMap = [new Map(), new Map(), new Map(), new Map()];\nconst rowSize = [0, 0, 0, 0];\nconst circles = [];\nlet w = 0;\nlet foundCount = 0;\nlet leafCount = 0;\nconst t0 = Date.now();\n\nfunction addCircle(t, p) {\n  const W = TPL[t].W;\n  for (let r = 0; r < 4; r++) {\n    const a = (p - W[r]) / 2, b = (p + W[r]) / 2;\n    const m = rowMap[r];\n    let ca = m.get(a) || 0; m.set(a, ca + 1); if (ca === 0) rowSize[r]++;\n    let cb = m.get(b) || 0; m.set(b, cb + 1); if (cb === 0) rowSize[r]++;\n  }\n}\nfunction removeCircle(t, p) {\n  const W = TPL[t].W;\n  for (let r = 0; r < 4; r++) {\n    const a = (p - W[r]) / 2, b = (p + W[r]) / 2;\n    const m = rowMap[r];\n    let ca = m.get(a); if (ca === 1) { m.delete(a); rowSize[r]--; } else m.set(a, ca - 1);\n    let cb = m.get(b); if (cb === 1) { m.delete(b); rowSize[r]--; } else m.set(b, cb - 1);\n  }\n}\nfunction tryAdd(t, p, j) {\n  for (let q = 0; q < j; q++) if (circles[q].t === t && circles[q].p === p) return -2;\n  let dw = 0;\n  for (let q = 0; q < j; q++) {\n    const rows = TAB[circles[q].t * NT + t].get(p - circles[q].p);\n    if (rows) dw += rows;\n  }\n  if (dw === 0) return -1;\n  const W = TPL[t].W;\n  for (let r = 0; r < 4; r++) {\n    const a = (p - W[r]) / 2, b = (p + W[r]) / 2;\n    const m = rowMap[r];\n    let add = 2;\n    if (m.has(a)) add--;\n    if (m.has(b)) add--;\n    if (rowSize[r] + add > THRESH) return -1;\n  }\n  return dw;\n}\n\nfunction dfs(j) {\n  if (j === 5) {\n    leafCount++;\n    if (w >= 12) {\n      foundCount++;\n      const snap = circles.map((c) => [TPL[c.t].name, c.p / 2]);\n      console.log('FOUND', JSON.stringify(snap), 'u=', rowSize.slice(), 'w=', w);\n    }\n    return;\n  }\n  const seen = new Set();\n  for (let i = 0; i < j; i++) {\n    const ci = circles[i];\n    for (let u = 0; u < NT; u++) {\n      const tab = TAB[ci.t * NT + u];\n      for (const d2 of tab.keys()) {\n        const p = ci.p + d2;\n        const key = u * 33554432 + (p + 16777216);\n        if (seen.has(key)) continue;\n        seen.add(key);\n        const dw = tryAdd(u, p, j);\n        if (dw < 0) continue;\n        const w2 = w + dw;\n        const rem = 4 - j;\n        const remPairs = (rem * (rem - 1)) / 2 + (j + 1) * rem;\n        if (w2 + 2 * remPairs < 12) continue;\n        circles.push({ t: u, p });\n        const oldW = w; w = w2;\n        addCircle(u, p);\n        dfs(j + 1);\n        removeCircle(u, p);\n        w = oldW;\n        circles.pop();\n      }\n    }\n  }\n}\n\nlet t1;\nif (mode === 'A') {\n  t1 = NT - 1; // fake template\n} else {\n  t1 = 0; // local\n}\ncircles.push({ t: t1, p: 0 });\naddCircle(t1, 0);\ndfs(1);\nconsole.log('CONTROL', mode, 'THRESH', THRESH, 'leaves', leafCount, 'found', foundCount, 'elapsed', ((Date.now() - t0) / 1000).toFixed(1) + 's');\n","file_size_bytes":4219,"returned_bytes":4219,"offset":0,"lines_read":141,"was_truncated":false,"total_lines":141,"next_offset":null}
+#!/usr/bin/env node
+// controls.js <mode> — validation controls for depth5_search2.js machinery.
+//  mode=A: positive control: add a synthetic template W=(1,1,1,1); 5 of them
+//          at consecutive positions have u=(5,5,5,5) <= 7, so the search
+//          MUST find 5-sets (machinery end-to-end test).
+//  mode=B: relaxed threshold u <= 8 on the real catalog, rep 0 (local):
+//          the 5-set {local@0..4} (u=(6,8,8,6)) MUST be found; with
+//          threshold 7 it is correctly absent.
+'use strict';
+
+const mode = process.argv[2] || 'A';
+const THRESH = mode === 'B' ? 8 : 7;
+
+const FAMILIES = [
+  [1, 3, 3, 1],
+  [35, 51, 63, 73],
+  [1331, 1935, 2391, 2773],
+  [50543, 73479, 90795, 105301],
+  [445465, 715719, 908883, 1067653],
+  [98119, 1096275, 1547259, 1893727],
+];
+
+const TPL = [];
+TPL.push({ name: 'local', W: FAMILIES[0] });
+for (let i = 1; i < FAMILIES.length; i++) {
+  const W = FAMILIES[i];
+  TPL.push({ name: 'f' + i + 'T', W });
+  TPL.push({ name: 'f' + i + 'M', W: [W[3], W[2], W[1], W[0]] });
+}
+if (mode === 'A') TPL.push({ name: 'fake', W: [1, 1, 1, 1] });
+const NT = TPL.length;
+
+const TAB = [];
+for (let a = 0; a < NT; a++) {
+  for (let b = 0; b < NT; b++) {
+    const m = new Map();
+    const Wa = TPL[a].W, Wb = TPL[b].W;
+    for (let r = 0; r < 4; r++) {
+      for (const d2 of [Wa[r] + Wb[r], Wa[r] - Wb[r], -(Wa[r] + Wb[r]), -(Wa[r] - Wb[r])]) {
+        if (a === b && d2 === 0) continue;
+        m.set(d2, (m.get(d2) || 0) + 1);
+      }
+    }
+    TAB[a * NT + b] = m;
+  }
+}
+
+const rowMap = [new Map(), new Map(), new Map(), new Map()];
+const rowSize = [0, 0, 0, 0];
+const circles = [];
+let w = 0;
+let foundCount = 0;
+let leafCount = 0;
+const t0 = Date.now();
+
+function addCircle(t, p) {
+  const W = TPL[t].W;
+  for (let r = 0; r < 4; r++) {
+    const a = (p - W[r]) / 2, b = (p + W[r]) / 2;
+    const m = rowMap[r];
+    let ca = m.get(a) || 0; m.set(a, ca + 1); if (ca === 0) rowSize[r]++;
+    let cb = m.get(b) || 0; m.set(b, cb + 1); if (cb === 0) rowSize[r]++;
+  }
+}
+function removeCircle(t, p) {
+  const W = TPL[t].W;
+  for (let r = 0; r < 4; r++) {
+    const a = (p - W[r]) / 2, b = (p + W[r]) / 2;
+    const m = rowMap[r];
+    let ca = m.get(a); if (ca === 1) { m.delete(a); rowSize[r]--; } else m.set(a, ca - 1);
+    let cb = m.get(b); if (cb === 1) { m.delete(b); rowSize[r]--; } else m.set(b, cb - 1);
+  }
+}
+function tryAdd(t, p, j) {
+  for (let q = 0; q < j; q++) if (circles[q].t === t && circles[q].p === p) return -2;
+  let dw = 0;
+  for (let q = 0; q < j; q++) {
+    const rows = TAB[circles[q].t * NT + t].get(p - circles[q].p);
+    if (rows) dw += rows;
+  }
+  if (dw === 0) return -1;
+  const W = TPL[t].W;
+  for (let r = 0; r < 4; r++) {
+    const a = (p - W[r]) / 2, b = (p + W[r]) / 2;
+    const m = rowMap[r];
+    let add = 2;
+    if (m.has(a)) add--;
+    if (m.has(b)) add--;
+    if (rowSize[r] + add > THRESH) return -1;
+  }
+  return dw;
+}
+
+function dfs(j) {
+  if (j === 5) {
+    leafCount++;
+    if (w >= 12) {
+      foundCount++;
+      const snap = circles.map((c) => [TPL[c.t].name, c.p / 2]);
+      console.log('FOUND', JSON.stringify(snap), 'u=', rowSize.slice(), 'w=', w);
+    }
+    return;
+  }
+  const seen = new Set();
+  for (let i = 0; i < j; i++) {
+    const ci = circles[i];
+    for (let u = 0; u < NT; u++) {
+      const tab = TAB[ci.t * NT + u];
+      for (const d2 of tab.keys()) {
+        const p = ci.p + d2;
+        const key = u * 33554432 + (p + 16777216);
+        if (seen.has(key)) continue;
+        seen.add(key);
+        const dw = tryAdd(u, p, j);
+        if (dw < 0) continue;
+        const w2 = w + dw;
+        const rem = 4 - j;
+        const remPairs = (rem * (rem - 1)) / 2 + (j + 1) * rem;
+        if (w2 + 2 * remPairs < 12) continue;
+        circles.push({ t: u, p });
+        const oldW = w; w = w2;
+        addCircle(u, p);
+        dfs(j + 1);
+        removeCircle(u, p);
+        w = oldW;
+        circles.pop();
+      }
+    }
+  }
+}
+
+let t1;
+if (mode === 'A') {
+  t1 = NT - 1; // fake template
+} else {
+  t1 = 0; // local
+}
+circles.push({ t: t1, p: 0 });
+addCircle(t1, 0);
+dfs(1);
+console.log('CONTROL', mode, 'THRESH', THRESH, 'leaves', leafCount, 'found', foundCount, 'elapsed', ((Date.now() - t0) / 1000).toFixed(1) + 's');
