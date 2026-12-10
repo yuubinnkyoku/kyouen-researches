@@ -1,0 +1,274 @@
+=== S0: input pins ===
+branches_110.txt sha256=e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6 [PIN OK]
+e10.log sha256=b464a9b955c6d8016d7ea5456252e8be9e9a3249c3f7da7aefab0e76cc2ea2f8 [PIN OK]
+e3_analysis.log sha256=92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430 [PIN OK]
+e3_search-1.log sha256=f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf [PIN OK]
+e3_search-2.log sha256=e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4 [PIN OK]
+e3_search-3.log sha256=e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec [PIN OK]
+e3_search-4.log sha256=afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae [PIN OK]
+e3_search-5.log sha256=d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e [PIN OK]
+=== S1: branch table (110) ===
+branches parsed: 110
+gcd(C,pq)=1: 110/110
+candidates: 95
+e10.log parsed: S8 rows=95 S14 deltas=44 S14 bounds=44
+points parsed: 412 (main=180 flip=180 both=48 neither=4 beyond=4)
+=== S2: prime classification + closed forms (bound product) ===
+=== S3: full class enumeration + type/hard classification (vs e10 S8) ===
+=== S4: core lock DEAD3 + bound sharpening ===
+bound match vs e10 S8: 95/95; DEAD 95/95; MIXED 95/95; hardF 95/95; hardFprime 95/95; hardFpp 95/95
+total classes enumerated: 117170 (e10: 117170); DEAD=37974 MIXED=44254 hardF=16646 hardFprime=26422 hardFpp=39390 (e10: 39390)
+DEAD2 (j2=t all types): 6054 (e10: 6054); DEAD2 in hardFpp: 1458 (e10: 1458)
+product structure check (lockOK = total*surv/heavy): 60/60
+--- DEAD3 (core lock) per heavy branch ---
+branches with heavy core: 20
+  pos(37,1) heavy=[5^2] hardFpp=72 D2=0 D3=60 bound 72 -> 12
+  neg(101,52) heavy=[5^2] hardFpp=108 D2=0 D3=90 bound 108 -> 18
+  pos(554,109) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(577,145) heavy=[17^2] hardFpp=1296 D2=0 D3=1224 bound 1296 -> 72
+  pos(5473,1) heavy=[5^2] hardFpp=1716 D2=36 D3=1430 bound 1680 -> 280
+  pos(1109,857) heavy=[5^2] hardFpp=564 D2=36 D3=470 bound 528 -> 88
+  pos(1465,2) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+  pos(53954,5017) heavy=[2^2(2),5^2] hardFpp=36 D2=0 D3=32 bound 36 -> 4
+  pos(1018,101) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(21865,3074) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+  pos(2957,10) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  neg(252601,127513) heavy=[5^2] hardFpp=360 D2=72 D3=300 bound 288 -> 48
+  pos(9962,6997) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  neg(17305348,12046613) heavy=[41^2] hardFpp=4788 D2=0 D3=4674 bound 4788 -> 114
+  neg(244,197) heavy=[5^2] hardFpp=216 D2=0 D3=180 bound 216 -> 36
+  pos(301729,60817) heavy=[5^2] hardFpp=5604 D2=228 D3=4670 bound 5376 -> 896
+  pos(121138,35369) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(8875105,825266) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+  pos(8753,850) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(46705,24578) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+Delta3 total (hardFpp & lock-violating): 13190
+global neither bound: 37932 -> 24742 (D2 bound minus D3; overlap with DEAD2 excluded in per-branch boundD3)
+global neither bound (exact, per-branch boundD3 sum): 25052
+live classes: 73142 -> 45692 (non-DEAD, j2!=t, lock-OK)
+=== S5: point-level verification (412 points) ===
+points: 412/412 processed; z^2==D mod M: 412; core-lock violations: 0 (expect 0)
+neither->MIXED: 4/4 (all neither pts must be MIXED)
+realizedHardFpp (hardFpp classes confirmed neither) match vs e10 S8: 95/95
+cross-tab cls x type (hardF/hardFprime/hardFpp = MIXED with all-E-hard / each-side-E-hard / each-side-cap-hard):
+  flip: PURE=132 MIXED=48 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+  main: PURE=132 MIXED=48 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+  both: PURE=48 MIXED=0 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+  neither: PURE=0 MIXED=4 DEAD=0 hardF=4 hardFprime=4 hardFpp=4
+=== S5b: representative census points (e2 census, all main-valid) ===
+rep points: 95/95; lock violations 0; j2=t 0 (expect 0)
+rep cross-tab: PURE=71 MIXED=24 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+hardFpp classes confirmed realized (main/flip/both window+rep pts): 0 on 0 branches
+realized MIXED points by cls: [["flip",48],["main",48]]
+note: realized MIXED pts (window main/flip) = 96; both-MIXED = 0; rep-MIXED = 24; all avoid hardF/hardFprime/hardFpp (soft-forcing connection: realized 2-unit pts sit at j2=t-1)
+=== S6: E11 summary ===
+inputs: 8 files, all sha256 PIN OK
+census reproduction: bound/DEAD/MIXED/hardF/hardFprime/hardFpp 95/95 each; classes 117170; hardFpp 39390; DEAD2 1458
+core lock (DEAD3): heavy-core branches 20; Delta3 = 13190 hardFpp classes unrealizable
+neither-orbit bound: 37932 -> 25052 (Delta 12880)
+neither-orbit bound (DEAD4: minus window-confirmed realized hardFpp): 25052 (confirmed realized 0 on 0 branches)
+live-class bound: 73142 -> 45692
+point-level: 412 points, core lock holds on all realized points (violations 0)
+E11_TOTAL_BAD=0
+=== S7 (E13): constructive points + independent CF principal machine ===
+e12.log sha256=f13a903ad1a6680bfc3f244f585bcc673115e76cad4818ed27758975d955b37d [PIN OK]
+e12.log parsed: branch rows=57, known-point details=10
+  [BAD] my pos(301729,60817): enum mismatch vs out-of-scope-38 (hf 5604/5604 d2 228/228 d3 4480/4670 bd3 896/896 live 1440/1440)
+MY pos(301729,60817): classes=14688 DEAD=5508 live=1440 hardFpp=5604 D2=228 D3=4480 boundD3=896 primUnion=5 groups=14688 unresReduce=0 (enum+reduce 0.8s)
+MY pos(301729,60817): cycle#1 lam=28210232 groups=80 classes=80 walkSec=13.1 rate=2.15M/s
+MY pos(301729,60817): cycle#2 lam=28213724 groups=90 classes=90 walkSec=20.5 rate=1.38M/s
+MY pos(301729,60817): cycle#3 lam=14102949 groups=48 classes=48 walkSec=8.6 rate=1.64M/s
+MY pos(301729,60817): cycle#4 lam=14101003 groups=54 classes=54 walkSec=12.1 rate=1.16M/s
+MY pos(301729,60817): cycle#5 lam=28184570 groups=80 classes=80 walkSec=16.5 rate=1.71M/s
+MY pos(301729,60817): cycle#6 lam=28190002 groups=90 classes=90 walkSec=20.7 rate=1.36M/s
+MY pos(301729,60817): cycle#7 lam=14095935 groups=48 classes=48 walkSec=4.9 rate=2.87M/s
+MY pos(301729,60817): cycle#8 lam=14097091 groups=54 classes=54 walkSec=5.7 rate=2.47M/s
+MY pos(301729,60817): cycle#9 lam=14105069 groups=48 classes=48 walkSec=6.8 rate=2.08M/s
+MY pos(301729,60817): cycle#10 lam=14102695 groups=54 classes=54 walkSec=10.5 rate=1.34M/s
+MY pos(301729,60817): cycle#11 lam=28190894 groups=80 classes=80 walkSec=20.1 rate=1.40M/s
+MY pos(301729,60817): cycle#12 lam=28200540 groups=90 classes=90 walkSec=22.1 rate=1.28M/s
+MY pos(301729,60817): cycle#13 lam=28204264 groups=80 classes=80 walkSec=18.0 rate=1.57M/s
+MY pos(301729,60817): cycle#14 lam=28206142 groups=90 classes=90 walkSec=11.7 rate=2.41M/s
+MY pos(301729,60817): cycle#15 lam=14095935 groups=48 classes=48 walkSec=6.8 rate=2.07M/s
+MY pos(301729,60817): cycle#16 lam=14097091 groups=54 classes=54 walkSec=12.1 rate=1.16M/s
+MY pos(301729,60817): cycle#17 lam=28210232 groups=80 classes=80 walkSec=13.2 rate=2.14M/s
+MY pos(301729,60817): cycle#18 lam=28213724 groups=90 classes=90 walkSec=23.4 rate=1.21M/s
+MY pos(301729,60817): cycle#19 lam=14105069 groups=48 classes=48 walkSec=9.6 rate=1.47M/s
+MY pos(301729,60817): cycle#20 lam=14102695 groups=54 classes=54 walkSec=11.2 rate=1.26M/s
+MY pos(301729,60817): cycle#21 lam=14102949 groups=48 classes=48 walkSec=12.5 rate=1.13M/s
+MY pos(301729,60817): cycle#22 lam=14101003 groups=54 classes=54 walkSec=5.1 rate=2.76M/s
+MY pos(301729,60817): cycle#23 lam=28201278 groups=80 classes=80 walkSec=14.2 rate=1.99M/s
+MY pos(301729,60817): cycle#24 lam=28216778 groups=90 classes=90 walkSec=11.4 rate=2.47M/s
+MY pos(301729,60817): cycle#25 lam=14104047 groups=48 classes=48 walkSec=9.9 rate=1.42M/s
+MY pos(301729,60817): cycle#26 lam=14111531 groups=54 classes=54 walkSec=11.9 rate=1.19M/s
+MY pos(301729,60817): cycle#27 lam=28192630 groups=80 classes=80 walkSec=20.6 rate=1.37M/s
+MY pos(301729,60817): cycle#28 lam=28199054 groups=90 classes=90 walkSec=17.7 rate=1.59M/s
+MY pos(301729,60817): cycle#29 lam=14100289 groups=48 classes=48 walkSec=5.7 rate=2.48M/s
+MY pos(301729,60817): cycle#30 lam=14102923 groups=54 classes=54 walkSec=5.2 rate=2.71M/s
+MY pos(301729,60817): cycle#31 lam=14100289 groups=48 classes=48 walkSec=5.8 rate=2.44M/s
+MY pos(301729,60817): cycle#32 lam=14102923 groups=54 classes=54 walkSec=5.7 rate=2.46M/s
+MY pos(301729,60817): cycle#33 lam=28192630 groups=80 classes=80 walkSec=11.1 rate=2.55M/s
+MY pos(301729,60817): cycle#34 lam=28199054 groups=90 classes=90 walkSec=12.3 rate=2.29M/s
+MY pos(301729,60817): cycle#35 lam=28199948 groups=80 classes=80 walkSec=21.9 rate=1.29M/s
+MY pos(301729,60817): cycle#36 lam=28199592 groups=90 classes=90 walkSec=21.6 rate=1.31M/s
+MY pos(301729,60817): cycle#37 lam=14096365 groups=48 classes=48 walkSec=9.3 rate=1.52M/s
+MY pos(301729,60817): cycle#38 lam=14102623 groups=54 classes=54 walkSec=7.0 rate=2.01M/s
+MY pos(301729,60817): cycle#39 lam=28199948 groups=80 classes=80 walkSec=21.8 rate=1.29M/s
+MY pos(301729,60817): cycle#40 lam=28199592 groups=90 classes=90 walkSec=19.9 rate=1.42M/s
+MY pos(301729,60817): cycle#41 lam=14096365 groups=48 classes=48 walkSec=5.7 rate=2.47M/s
+MY pos(301729,60817): cycle#42 lam=14102623 groups=54 classes=54 walkSec=5.4 rate=2.62M/s
+MY pos(301729,60817): cycle#43 lam=14095729 groups=48 classes=48 walkSec=11.3 rate=1.24M/s
+MY pos(301729,60817): cycle#44 lam=14099217 groups=54 classes=54 walkSec=10.4 rate=1.35M/s
+MY pos(301729,60817): cycle#45 lam=28202326 groups=160 classes=160 walkSec=22.3 rate=1.26M/s
+MY pos(301729,60817): cycle#46 lam=28207744 groups=180 classes=180 walkSec=22.6 rate=1.25M/s
+MY pos(301729,60817): cycle#47 lam=14103995 groups=96 classes=96 walkSec=10.7 rate=1.32M/s
+MY pos(301729,60817): cycle#48 lam=14099843 groups=108 classes=108 walkSec=12.8 rate=1.10M/s
+MY pos(301729,60817): cycle#49 lam=28202326 groups=160 classes=160 walkSec=22.1 rate=1.28M/s
+MY pos(301729,60817): cycle#50 lam=28207744 groups=180 classes=180 walkSec=17.1 rate=1.65M/s
+MY pos(301729,60817): cycle#51 lam=14103995 groups=96 classes=96 walkSec=5.6 rate=2.53M/s
+MY pos(301729,60817): cycle#52 lam=14099843 groups=108 classes=108 walkSec=12.3 rate=1.15M/s
+MY pos(301729,60817): cycle#53 lam=14096365 groups=96 classes=96 walkSec=8.9 rate=1.58M/s
+MY pos(301729,60817): cycle#54 lam=14103443 groups=108 classes=108 walkSec=10.7 rate=1.32M/s
+MY pos(301729,60817): cycle#55 lam=28211666 groups=160 classes=160 walkSec=24.2 rate=1.17M/s
+MY pos(301729,60817): cycle#56 lam=28208706 groups=180 classes=180 walkSec=16.8 rate=1.68M/s
+MY pos(301729,60817): cycle#57 lam=28201278 groups=80 classes=80 walkSec=13.3 rate=2.12M/s
+MY pos(301729,60817): cycle#58 lam=28216778 groups=90 classes=90 walkSec=16.4 rate=1.72M/s
+MY pos(301729,60817): cycle#59 lam=28204264 groups=80 classes=80 walkSec=13.2 rate=2.14M/s
+MY pos(301729,60817): cycle#60 lam=28206142 groups=90 classes=90 walkSec=15.5 rate=1.82M/s
+MY pos(301729,60817): cycle#61 lam=28208070 groups=80 classes=80 walkSec=23.4 rate=1.21M/s
+MY pos(301729,60817): cycle#62 lam=28200312 groups=90 classes=90 walkSec=24.5 rate=1.15M/s
+MY pos(301729,60817): cycle#63 lam=14102485 groups=48 classes=48 walkSec=11.8 rate=1.20M/s
+MY pos(301729,60817): cycle#64 lam=14095913 groups=54 classes=54 walkSec=6.9 rate=2.04M/s
+MY pos(301729,60817): cycle#65 lam=28203586 groups=80 classes=80 walkSec=14.5 rate=1.94M/s
+MY pos(301729,60817): cycle#66 lam=28200408 groups=90 classes=90 walkSec=21.2 rate=1.33M/s
+MY pos(301729,60817): cycle#67 lam=14098249 groups=48 classes=48 walkSec=5.6 rate=2.51M/s
+MY pos(301729,60817): cycle#68 lam=14100023 groups=54 classes=54 walkSec=9.6 rate=1.47M/s
+MY pos(301729,60817): cycle#69 lam=14099965 groups=48 classes=48 walkSec=8.0 rate=1.76M/s
+MY pos(301729,60817): cycle#70 lam=14100981 groups=54 classes=54 walkSec=11.9 rate=1.19M/s
+MY pos(301729,60817): cycle#71 lam=28196884 groups=80 classes=80 walkSec=19.0 rate=1.48M/s
+MY pos(301729,60817): cycle#72 lam=28194182 groups=90 classes=90 walkSec=17.8 rate=1.58M/s
+MY pos(301729,60817): cycle#73 lam=28210694 groups=80 classes=80 walkSec=23.6 rate=1.19M/s
+MY pos(301729,60817): cycle#74 lam=28212310 groups=90 classes=90 walkSec=11.5 rate=2.45M/s
+MY pos(301729,60817): cycle#75 lam=14104115 groups=48 classes=48 walkSec=6.1 rate=2.31M/s
+MY pos(301729,60817): cycle#76 lam=14105467 groups=54 classes=54 walkSec=5.8 rate=2.43M/s
+MY pos(301729,60817): cycle#77 lam=28204886 groups=80 classes=80 walkSec=16.3 rate=1.73M/s
+MY pos(301729,60817): cycle#78 lam=28208054 groups=90 classes=90 walkSec=11.3 rate=2.50M/s
+MY pos(301729,60817): cycle#79 lam=14100467 groups=48 classes=48 walkSec=10.7 rate=1.32M/s
+MY pos(301729,60817): cycle#80 lam=14099215 groups=54 classes=54 walkSec=7.8 rate=1.81M/s
+MY pos(301729,60817): cycle#81 lam=14100865 groups=48 classes=48 walkSec=5.8 rate=2.43M/s
+MY pos(301729,60817): cycle#82 lam=14099621 groups=54 classes=54 walkSec=6.4 rate=2.21M/s
+MY pos(301729,60817): cycle#83 lam=28202190 groups=80 classes=80 walkSec=12.8 rate=2.20M/s
+MY pos(301729,60817): cycle#84 lam=28204774 groups=90 classes=90 walkSec=19.1 rate=1.48M/s
+MY pos(301729,60817): cycle#85 lam=14099347 groups=48 classes=48 walkSec=5.9 rate=2.39M/s
+MY pos(301729,60817): cycle#86 lam=14097591 groups=54 classes=54 walkSec=6.2 rate=2.27M/s
+MY pos(301729,60817): cycle#87 lam=28203320 groups=80 classes=80 walkSec=15.5 rate=1.82M/s
+MY pos(301729,60817): cycle#88 lam=28211818 groups=90 classes=90 walkSec=21.6 rate=1.31M/s
+MY pos(301729,60817): cycle#89 lam=14100329 groups=48 classes=48 walkSec=9.6 rate=1.47M/s
+MY pos(301729,60817): cycle#90 lam=14099411 groups=54 classes=54 walkSec=9.5 rate=1.49M/s
+MY pos(301729,60817): cycle#91 lam=14098787 groups=48 classes=48 walkSec=10.3 rate=1.36M/s
+MY pos(301729,60817): cycle#92 lam=14097593 groups=54 classes=54 walkSec=9.5 rate=1.48M/s
+MY pos(301729,60817): cycle#93 lam=28196646 groups=80 classes=80 walkSec=22.3 rate=1.26M/s
+MY pos(301729,60817): cycle#94 lam=28197972 groups=90 classes=90 walkSec=19.0 rate=1.48M/s
+MY pos(301729,60817): cycle#95 lam=28206204 groups=80 classes=80 walkSec=10.0 rate=2.82M/s
+MY pos(301729,60817): cycle#96 lam=28210340 groups=90 classes=90 walkSec=10.0 rate=2.82M/s
+MY pos(301729,60817): cycle#97 lam=14103197 groups=48 classes=48 walkSec=6.1 rate=2.31M/s
+MY pos(301729,60817): cycle#98 lam=14109793 groups=54 classes=54 walkSec=5.3 rate=2.67M/s
+MY pos(301729,60817): cycle#99 lam=28204988 groups=80 classes=80 walkSec=11.3 rate=2.49M/s
+MY pos(301729,60817): cycle#100 lam=28216948 groups=90 classes=90 walkSec=23.1 rate=1.22M/s
+MY pos(301729,60817): cycle#101 lam=14104193 groups=48 classes=48 walkSec=7.4 rate=1.90M/s
+MY pos(301729,60817): cycle#102 lam=14101885 groups=54 classes=54 walkSec=9.8 rate=1.44M/s
+MY pos(301729,60817): cycle#103 lam=14102975 groups=48 classes=48 walkSec=11.4 rate=1.23M/s
+MY pos(301729,60817): cycle#104 lam=14101379 groups=54 classes=54 walkSec=12.3 rate=1.15M/s
+MY pos(301729,60817): cycle#105 lam=28198210 groups=160 classes=160 walkSec=11.7 rate=2.41M/s
+MY pos(301729,60817): cycle#106 lam=28200064 groups=180 classes=180 walkSec=20.1 rate=1.40M/s
+MY pos(301729,60817): cycle#107 lam=14101041 groups=96 classes=96 walkSec=6.2 rate=2.29M/s
+MY pos(301729,60817): cycle#108 lam=14094371 groups=108 classes=108 walkSec=5.6 rate=2.52M/s
+MY pos(301729,60817): cycle#109 lam=28190048 groups=160 classes=160 walkSec=20.0 rate=1.41M/s
+MY pos(301729,60817): cycle#110 lam=28189606 groups=180 classes=180 walkSec=21.2 rate=1.33M/s
+MY pos(301729,60817): cycle#111 lam=14095621 groups=96 classes=96 walkSec=9.2 rate=1.53M/s
+MY pos(301729,60817): cycle#112 lam=14093771 groups=108 classes=108 walkSec=10.4 rate=1.35M/s
+MY pos(301729,60817): cycle#113 lam=14091877 groups=96 classes=96 walkSec=9.0 rate=1.56M/s
+MY pos(301729,60817): cycle#114 lam=14091095 groups=108 classes=108 walkSec=9.3 rate=1.52M/s
+MY pos(301729,60817): cycle#115 lam=28195906 groups=160 classes=160 walkSec=16.0 rate=1.76M/s
+MY pos(301729,60817): cycle#116 lam=28187998 groups=180 classes=180 walkSec=19.4 rate=1.45M/s
+MY pos(301729,60817): cycle#117 lam=28199922 groups=80 classes=80 walkSec=15.2 rate=1.85M/s
+MY pos(301729,60817): cycle#118 lam=28202108 groups=90 classes=90 walkSec=18.2 rate=1.55M/s
+MY pos(301729,60817): cycle#119 lam=28199746 groups=80 classes=80 walkSec=15.3 rate=1.84M/s
+MY pos(301729,60817): cycle#120 lam=28203488 groups=90 classes=90 walkSec=12.1 rate=2.33M/s
+MY pos(301729,60817): cycle#121 lam=28204886 groups=80 classes=80 walkSec=18.2 rate=1.55M/s
+MY pos(301729,60817): cycle#122 lam=28208054 groups=90 classes=90 walkSec=12.3 rate=2.30M/s
+MY pos(301729,60817): cycle#123 lam=14100865 groups=48 classes=48 walkSec=7.7 rate=1.83M/s
+MY pos(301729,60817): cycle#124 lam=14099621 groups=54 classes=54 walkSec=5.3 rate=2.66M/s
+MY pos(301729,60817): cycle#125 lam=28203586 groups=80 classes=80 walkSec=11.0 rate=2.56M/s
+MY pos(301729,60817): cycle#126 lam=28200408 groups=90 classes=90 walkSec=14.1 rate=2.00M/s
+MY pos(301729,60817): cycle#127 lam=14104115 groups=48 classes=48 walkSec=7.9 rate=1.78M/s
+MY pos(301729,60817): cycle#128 lam=14105467 groups=54 classes=54 walkSec=6.2 rate=2.26M/s
+MY pos(301729,60817): cycle#129 lam=14100467 groups=48 classes=48 walkSec=7.4 rate=1.90M/s
+MY pos(301729,60817): cycle#130 lam=14099215 groups=54 classes=54 walkSec=7.9 rate=1.79M/s
+MY pos(301729,60817): cycle#131 lam=28196884 groups=80 classes=80 walkSec=15.1 rate=1.87M/s
+MY pos(301729,60817): cycle#132 lam=28194182 groups=90 classes=90 walkSec=10.8 rate=2.61M/s
+MY pos(301729,60817): cycle#133 lam=28199746 groups=80 classes=80 walkSec=16.1 rate=1.75M/s
+MY pos(301729,60817): cycle#134 lam=28203488 groups=90 classes=90 walkSec=11.2 rate=2.51M/s
+MY pos(301729,60817): cycle#135 lam=14098249 groups=48 classes=48 walkSec=8.9 rate=1.59M/s
+MY pos(301729,60817): cycle#136 lam=14100023 groups=54 classes=54 walkSec=9.4 rate=1.50M/s
+MY pos(301729,60817): cycle#137 lam=28208070 groups=80 classes=80 walkSec=20.4 rate=1.38M/s
+MY pos(301729,60817): cycle#138 lam=28200312 groups=90 classes=90 walkSec=19.4 rate=1.45M/s
+MY pos(301729,60817): cycle#139 lam=14099965 groups=48 classes=48 walkSec=6.6 rate=2.14M/s
+MY pos(301729,60817): cycle#140 lam=14100981 groups=54 classes=54 walkSec=4.8 rate=2.92M/s
+MY pos(301729,60817): cycle#141 lam=14102485 groups=48 classes=48 walkSec=5.7 rate=2.47M/s
+MY pos(301729,60817): cycle#142 lam=14095913 groups=54 classes=54 walkSec=5.8 rate=2.44M/s
+MY pos(301729,60817): cycle#143 lam=28199922 groups=80 classes=80 walkSec=18.4 rate=1.53M/s
+MY pos(301729,60817): cycle#144 lam=28202108 groups=90 classes=90 walkSec=15.4 rate=1.83M/s
+MY pos(301729,60817): cycle#145 lam=14099347 groups=48 classes=48 walkSec=10.0 rate=1.41M/s
+MY pos(301729,60817): cycle#146 lam=14097591 groups=54 classes=54 walkSec=5.2 rate=2.72M/s
+MY pos(301729,60817): cycle#147 lam=28196646 groups=80 classes=80 walkSec=13.2 rate=2.13M/s
+MY pos(301729,60817): cycle#148 lam=28197972 groups=90 classes=90 walkSec=9.8 rate=2.89M/s
+MY pos(301729,60817): cycle#149 lam=14098787 groups=48 classes=48 walkSec=5.4 rate=2.60M/s
+MY pos(301729,60817): cycle#150 lam=14097593 groups=54 classes=54 walkSec=5.2 rate=2.72M/s
+MY pos(301729,60817): cycle#151 lam=14100329 groups=48 classes=48 walkSec=6.4 rate=2.19M/s
+MY pos(301729,60817): cycle#152 lam=14099411 groups=54 classes=54 walkSec=4.9 rate=2.85M/s
+MY pos(301729,60817): cycle#153 lam=28203320 groups=80 classes=80 walkSec=13.3 rate=2.12M/s
+MY pos(301729,60817): cycle#154 lam=28211818 groups=90 classes=90 walkSec=17.7 rate=1.59M/s
+MY pos(301729,60817): cycle#155 lam=28204988 groups=80 classes=80 walkSec=9.8 rate=2.88M/s
+MY pos(301729,60817): cycle#156 lam=28216948 groups=90 classes=90 walkSec=9.4 rate=3.00M/s
+MY pos(301729,60817): cycle#157 lam=14104193 groups=48 classes=48 walkSec=7.1 rate=1.99M/s
+MY pos(301729,60817): cycle#158 lam=14101885 groups=54 classes=54 walkSec=8.6 rate=1.63M/s
+MY pos(301729,60817): cycle#159 lam=28206204 groups=80 classes=80 walkSec=15.0 rate=1.88M/s
+MY pos(301729,60817): cycle#160 lam=28210340 groups=90 classes=90 walkSec=14.4 rate=1.95M/s
+MY pos(301729,60817): cycle#161 lam=14103197 groups=48 classes=48 walkSec=7.2 rate=1.97M/s
+MY pos(301729,60817): cycle#162 lam=14109793 groups=54 classes=54 walkSec=4.4 rate=3.20M/s
+MY pos(301729,60817): cycle#163 lam=14102975 groups=48 classes=48 walkSec=4.8 rate=2.95M/s
+MY pos(301729,60817): cycle#164 lam=14101379 groups=54 classes=54 walkSec=5.0 rate=2.80M/s
+MY pos(301729,60817): cycle#165 lam=28190048 groups=160 classes=160 walkSec=12.1 rate=2.33M/s
+MY pos(301729,60817): cycle#166 lam=28189606 groups=180 classes=180 walkSec=9.3 rate=3.04M/s
+MY pos(301729,60817): cycle#167 lam=14095621 groups=96 classes=96 walkSec=5.6 rate=2.52M/s
+MY pos(301729,60817): cycle#168 lam=14093771 groups=108 classes=108 walkSec=9.7 rate=1.46M/s
+MY pos(301729,60817): cycle#169 lam=28198210 groups=160 classes=160 walkSec=11.9 rate=2.36M/s
+MY pos(301729,60817): cycle#170 lam=28200064 groups=180 classes=180 walkSec=9.5 rate=2.97M/s
+MY pos(301729,60817): cycle#171 lam=14101041 groups=96 classes=96 walkSec=8.8 rate=1.61M/s
+MY pos(301729,60817): cycle#172 lam=14094371 groups=108 classes=108 walkSec=9.2 rate=1.53M/s
+MY pos(301729,60817): cycle#173 lam=14091877 groups=96 classes=96 walkSec=10.2 rate=1.38M/s
+MY pos(301729,60817): cycle#174 lam=14091095 groups=108 classes=108 walkSec=9.8 rate=1.44M/s
+MY pos(301729,60817): cycle#175 lam=28195906 groups=160 classes=160 walkSec=18.9 rate=1.49M/s
+MY pos(301729,60817): cycle#176 lam=28187998 groups=180 classes=180 walkSec=17.9 rate=1.58M/s
+MY pos(301729,60817): cycle#177 lam=28202190 groups=80 classes=80 walkSec=9.7 rate=2.91M/s
+MY pos(301729,60817): cycle#178 lam=28204774 groups=90 classes=90 walkSec=9.5 rate=2.97M/s
+MY pos(301729,60817): cycle#179 lam=28210694 groups=80 classes=80 walkSec=9.9 rate=2.84M/s
+MY pos(301729,60817): cycle#180 lam=28212310 groups=90 classes=90 walkSec=9.6 rate=2.94M/s
+MY pos(301729,60817): CENSUS cycles=180 sumLam=3807232302 maxLam=28216948 assignedGroups=14688/14688 remainingGroups=0 remainingClasses=0 exceeded=false censusSec=2176.9 totalSec=2179.2
+MY pos(313921,113797): classes=1782 DEAD=486 live=1152 hardFpp=756 D2=68 D3=0 boundD3=688 primUnion=4 groups=1746 unresReduce=0 (enum+reduce 0.1s)
+MY pos(313921,113797): walk pos=100000000 assigned=189/1746 rate=1.93M/s
+MY pos(313921,113797): cycle#1 lam=154362012 groups=307 classes=315 walkSec=82.2 rate=1.88M/s
+MY pos(313921,113797): walk pos=100000000 assigned=453/1746 rate=2.15M/s
+MY pos(313921,113797): cycle#2 lam=154353376 groups=236 classes=252 walkSec=71.0 rate=2.17M/s
+MY pos(313921,113797): walk pos=100000000 assigned=764/1746 rate=2.18M/s
+MY pos(313921,113797): cycle#3 lam=154371836 groups=356 classes=360 walkSec=69.2 rate=2.23M/s
+MY pos(313921,113797): walk pos=100000000 assigned=1072/1746 rate=1.32M/s
+MY pos(313921,113797): cycle#4 lam=154350290 groups=280 classes=288 walkSec=109.6 rate=1.41M/s
+MY pos(313921,113797): walk pos=100000000 assigned=1374/1746 rate=1.76M/s
+MY pos(313921,113797): cycle#5 lam=154354572 groups=315 classes=315 walkSec=81.3 rate=1.90M/s
+MY pos(313921,113797): walk pos=100000000 assigned=1649/1746 rate=1.64M/s
+MY pos(313921,113797): cycle#6 lam=154345498 groups=252 classes=252 walkSec=90.3 rate=1.71M/s
+MY pos(313921,113797): CENSUS cycles=6 sumLam=926137584 maxLam=154371836 assignedGroups=1746/1746 remainingGroups=0 remainingClasses=0 exceeded=false censusSec=503.6 totalSec=503.7
+MY_TOTAL_BAD=1
+MY_DONE

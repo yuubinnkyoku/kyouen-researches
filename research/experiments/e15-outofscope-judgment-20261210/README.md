@@ -448,3 +448,153 @@ log to 8419a387...). The commit chain showed no interleaved parallel
 pushes (d1d9d57fa9 -> ecaaceaee1 -> 8d2926a016 directly on top of
 5717e6a4c0). This note is itself the only post-push addition; the
 MANIFEST README line was re-pinned accordingly.
+
+## Amendment 4 (wave-6a/6b): the wave-4 timeout branch pos(2062141,205) - full period census and exact streaming judgment - plus the census-feasible branch pos(313921,113797)
+
+**Amendment 4 (~1230Z session, same day): wave-6a (the wave-4
+lambda-measurement timeout branch) and wave-6b (the census-feasible
+branch). The neither-orbit (class-level) bound moves 12764 (wave-4)
+-> 10966 (wave-6a) -> 10326 (wave-6b). A companion parallel session
+(wave-5b) judges pos(2026009,53353) under an independent accounting;
+the two amendments compose.**
+
+### The timeout diagnosis (full period census)
+
+The wave-4 lambda measurement of pos(2062141,205) returned lam=-1
+(timeout at the 400M walk cap). `scripts/my_e15census.js` (NEW; sha256
+2f6f774b9e1e851336d14a90062934b9f73ac0fe0f2a5e0be2a9a8d0cd6f4e0c =
+the pinned e11_corelock.js head-1513 + a lean census tail:
+`scripts/base_head.js`, `scripts/my_tail.js`) walks every distinct
+cycle of a branch to completion with no matrices or snapshots and
+assigns every group (deterministic order, same enum semantics as
+e15JudgeBranch; the e11 out-of-scope-38 table cross-checks all
+columns, MY_TOTAL_BAD=0):
+
+- pos(2062141,205): classes=4284 DEAD=918 live=3168 hardFpp=2242 D2=98
+  D3=0 boundD3=2144 primUnion=4 groups=4284 unresReduce=0.
+  **Exactly 4 distinct cycles**: lam=438,332,491 (810 groups) /
+  438,216,049 (720) / 876,556,598 (1458) / 876,491,642 (1296);
+  sum-lambda 2,629,596,780; all 4284 groups assigned, remaining 0,
+  exceeded=false (418.8s, ~6.2M/s lean).
+- **Diagnosis**: the timeout was purely the 400M cap - the smallest
+  cycle is 438,216,049 > 400M. All periods are finite; maxlam
+  876,556,598. No e16 design is needed for this branch:
+  E15_WALK_CAP=900000000 suffices for the streaming judge.
+
+### Census of the other unjudged branches (e16 triage)
+
+All 8 unjudged branches were censused by the same script
+(`data/census-*.log`; MY_MODE=first walks only each branch's first
+cycle, cap 2G):
+
+| branch | boundD3 | period census | judgment class |
+|---|---|---|---|
+| pos(2062141,205) | 2144 | FULL: 4 cycles {438332491 (810), 438216049 (720), 876556598 (1458), 876491642 (1296)}, sum-lambda 2,629,596,780, all 4284 groups | judged (wave-6a) |
+| neg(1338397,1020548) | 1770 | partial: cycle#1 lam=1,107,293,354 (72 grp/75 cls); cycle#2 passed 800M steps at ~50/3857 groups, so sum-lambda is est. tens of G | e16 required |
+| pos(301729,60817) | 896 | FULL: 180 cycles, lam in [14,091,095, 28,216,948], sum-lambda 3,807,232,302, all 14,688 groups | feasible (~70 min/run); wave-6c candidate |
+| pos(313921,113797) | 688 | FULL: 6 cycles, lam in [154,345,498, 154,371,836], sum-lambda 926,137,584, all 1746 groups | judged (wave-6b) |
+| neg(2992580,1533781) | 474 | cycle#1 lam > 2,000,000,001 (EXCEEDED at cap 2G, 54/1050 groups) | e16 required |
+| pos(639097,575521) | 152 | cycle#1 lam=484,088,358 (38/624 groups; 16+ cycles, sum-lambda ~8G est.) | e16-class (long) |
+| neg(17305348,12046613) | 114 | cycle#1 lam > 2,000,000,001 (EXCEEDED, 22/16882 groups) | e16 required |
+| pos(8875105,825266) | 24 | cycle#1 lam > 2,000,000,001 (EXCEEDED; smallest branch, 81 classes) | e16 required |
+
+Triage: 3 of the 8 branches are reachable by the current streaming
+judge (2062141 and 313921 judged in this amendment; 301729 a ~70
+min/run wave-6c candidate); 5 need the constructive e16 design
+(per-cycle or sum-lambda beyond any reasonable walk cap).
+
+### Wave-6a judgment (new scripts, published blocks unchanged)
+
+- `scripts/make_e15w6a.py` (NEW): regenerates `e15w6a_wave6a.js`
+  (84,594 B, sha256 9a5dfcd89696ada0bb1fbb32a378299b5d4be2c308a37de0bde7b05fd7e25582)
+  from the sha256-pinned published blocks (e11 41291ee2, e13_block
+  118281a6, e15_block 8bb8b321, e15_sections_w5-s1src 0b065ea8) plus
+  `scripts/e15_main_stream_fast.js` (c1216a87e3aed8ac473ad129847739d3e63188046dc00e88f0e12fcdcec9f3c6;
+  the parallel session's fast streaming driver - nested-BigInt-Map
+  cycle bookkeeping with a graceful E15_WALK_CAP timeout - whose
+  regression gate re-executed the published wave-3 26-branch kit
+  byte-identical to run5, 768d8369; splice boundary asserted at line
+  382, exactly as make_e15.py).
+- `scripts/my_sections_w6a.js` (NEW): S1 = the published 57-branch
+  regression verbatim; S2 = the single branch pos(2062141,205) with
+  construct=true under E15_WALK_CAP=900000000 (>= maxlam 876,556,598);
+  S3 asserts e15WBound===2144 and remaining===9478 (independent
+  accounting: 20020 - 8398 published judged - 2144; the 9478 kept
+  boundD3 = 5360 wave-5 pending + 4118 six smaller unjudged).
+- Cross-validation: the streaming judge's per-cycle census lines
+  (lam/groups per cycle) reproduce the lean census exactly
+  (438,332,491/810, 438,216,049/720, 876,556,598/1458,
+  876,491,642/1296, the last with events=1) - two independent walk
+  implementations agree on every cycle.
+
+### Wave-6a results
+
+- pos(2062141,205): classes 4284, DEAD 918, live 3168, hardFpp 2242,
+  D2 98, D3 0, boundD3 2144, pl 504, census 78/78/2/**neither 346**,
+  unreal 2664, maxlam 876,556,598, maxwin 1,753,113,348, unres=0,
+  constr 1 (a non-neither class; neitherConstr is empty, so all 346
+  are exact census counts) / skip 503, diffAlg 0/0.
+- **neither-orbit (class-level) bound: 12764 -> 10966** = 412 + 730
+  published exact neither + 346 + kept boundD3 9478 (9 branches).
+  S3 asserts remaining == 9478 (arithmetic: 20020 - 8398 - 2144).
+
+### Wave-6b judgment and results
+
+- `scripts/make_e15w6b.py` + `scripts/my_sections_w6b.js` (NEW):
+  same six pins as wave-6a; S2 = the single branch
+  pos(313921,113797) (construct=true, E15_WALK_CAP=900000000 >=
+  maxlam 154,371,836); S3 asserts e15WBound===688 and
+  remaining===8790 (arithmetic: 20020 - 8398 - 2144 - 688), with the
+  wave-6a exact neither 346 pinned as a constant from its run pair.
+  Generated `e15w6b_wave6b.js` (84,827 B, sha256
+  38922e4058eee9c91d219c56447ea6d6ea4258bb142976650c92cc96b5f5db92).
+- pos(313921,113797): classes 1782, DEAD 486, live 1152, hardFpp
+  756, D2 68, D3 0, boundD3 688, pl 72, census 12/12/0/**neither
+  48**, unreal 1080, maxlam 154,371,836, maxwin 308,743,817, unres=0,
+  constr 1 (non-neither class; all 48 are exact census counts) /
+  skip 71, diffAlg 0/0. All six streaming cycle lines reproduce the
+  lean census exactly (154,362,012/307, 154,353,376/236,
+  154,371,836/356, 154,350,290/280, 154,354,572/315, 154,345,498/252).
+- **neither-orbit (class-level) bound: 10966 -> 10326** = 412 + 730 +
+  346 (wave-6a) + 48 + kept boundD3 8790 (8 branches).
+
+### Coordination with the parallel wave-5 lane
+
+- The parallel session's part-1 push (13:49Z) published the wave-5r
+  sections (`scripts/e15_sections_w5.js`, 29 branches: wave-4 28 +
+  pos(313921,113797), S3 remaining=10934 under an independent
+  accounting from the wave-4 baseline that does not subtract
+  pos(2062141,205)). **pos(313921,113797) is therefore judged by both
+  lanes**: when their run pair lands, its W line cross-validates this
+  amendment's neither=48 (their driver is the published wave-4
+  e15_main_stream.js, a third independent implementation for that
+  branch). The composed accounting after both amendments is the one
+  asserted here: 30 branches judged, kept boundD3 8790.
+- `scripts/e15_sections_w5-s1src.js` (NEW, sha256
+  0b065ea8647e29ed0555f8409c771e5960ee0883b5f93b7ee49f9906d10b7b89,
+  5,414 B) restores the 30-branch wave-5 draft sections that
+  make_e15w5.py's reconstruction note records as lost to an
+  execution-host restart (wave-4 28 + pos(2026009,53353) +
+  pos(471745,99793), S3 remaining=6262). This session's staging held a
+  byte-exact copy. Its lines 1-21 (S1) are byte-identical to the
+  published e15_sections_w5.js, and the wave-6a/6b generators pin it
+  as their S1 source.
+
+### Scope and status after wave-6a/6b
+
+- Wave-6a/6b cover 30 of 38 out-of-scope branches (28 published +
+  pos(2062141,205) + pos(313921,113797)); 8 remain unjudged (kept
+  boundD3 8790): pos(2026009,53353) 3216 and pos(471745,99793) 2144
+  (the parallel wave-5b lane, independent accounting), and the six
+  census-triaged branches (largest neg(1338397,1020548) 1770,
+  pos(301729,60817) 896 - the only remaining walk-feasible one,
+  neg(2992580,1533781) 474, pos(639097,575521) 152,
+  neg(17305348,12046613) 114, pos(8875105,825266) 24). The five
+  e16-class branches need a constructive checkpoint/resume or
+  per-cycle decomposition design rather than longer walks.
+- 11x11 empty-board outcome: UNKNOWN. This amendment changes no
+  verdict; verdicts are NOT consumed; WIN/LOSS adjudication is
+  chain-owner-only. pn/dn and solved counts are not distances or
+  outcomes.
+- check.py/build.py not run (no repo checkout in this environment;
+  standing disclosure). Author computer unreachable this session.
