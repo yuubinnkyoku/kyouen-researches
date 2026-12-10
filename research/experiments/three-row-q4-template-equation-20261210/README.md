@@ -87,6 +87,18 @@
     ALL PASS。構成全単射（construct_check.js）: (1,2,2) クラス
     キー 102 ↔ 102（K < u 解を含む）・鏡映 (2,2,1) 完全一致・
     m=76 出版ダンプでも span ≤75 全点 PASS。
+15. **(1,2,3) 族の構造定理とスパン表（K2076 アメンド 9）**:
+    counter123.js（4 分岐完備ドライバー・m=7..26 で出版重い検証器
+    perProfile と全点一致・comp2/comp3 ≡ 0）。**comp1 厳密性定理
+    （全称・紙証明レベル・行割当・行高さ・実数列に依存しない）**:
+    3 平行線上の {3,2,1} 6 点集合を被覆する 3 原子トリプルは必ず
+    1×220+2×211（comp0/comp2/comp3 不可能）。comp0 の Diophantine
+    探索（(TX) 因数分解・|b| ≤ 3000・0 解）が独立確認。per-U トリプル
+    数 = 1（m=7..20 全 1588 ユニオンが (有効 211=2, 220=1,
+    トリプル=1) の単一シグネチャ・機械検証）から T(1,2,3)(m) =
+    Σ_s n(s)(m−s)（m=26 で 500 = 出版値）。スパン表 m ≤ 26 =
+    {6,7,9,15,17,18,21}（クラス数 8/4/4/4/4/12/4）でスロープ階段
+    12→16→20→24→36→40 と厳密一致・スパン > 21 の流入は m ≤ 26 になし。
 
 ## ファイル
 
@@ -165,6 +177,20 @@
   実行ログ（m=100 と m=76 交叉検証・ALL PASS）。
 - `output/counter_100_dump.log` — m=100 DUMP 実行のカウンターログ
   （identities は出版値と全一致）。
+- `scripts/counter123.js` — (1,2,3) 構造カウンター（4 分岐完備
+  ドライバー・出版 perProfile m=7..26 全点一致・スパン表印刷・
+  DUMPCLASSES で per-クラス計数ダンプ・K2076 アメンド 9）。
+- `scripts/atomdump123.js` — (1,2,3) ユニオンの原子レベル検査
+  （有効 211・220・トリプルのヒストグラム・m ≤ 20 全 1588 ユニオン
+  で単一シグネチャ (2,1,1)）。
+- `scripts/comp0search.js` — comp0 の Diophantine 直接探索（(TX)
+  因数分解 (u−2b)(v−2b) = 2(b²+1)・x=1/x=2 とも |b| ≤ 3000 で
+  0 解・det4zero と 168 ケース一致）。
+- `output/counter123_val_26.log` — counter123.js m=7..26 検証ログ
+  （統合 20 点 + 6 perm キー 120 点・ALL PASS・スパン表印刷）。
+- `output/atomdump123_20.log` — 原子ヒストグラムログ（単一
+  シグネチャ "2,1,1,0100" × 1588）。
+- `output/comp0search_3000.log` — comp0 探索ログ（0 解）。
 - `output/density_analysis.log` — D(X)・H(X) の X=10³..10⁷ ラダー
   実行ログ（K2073・H/X → c = 0.2479734 の収束記録）。
 - `output/classes_30.json`, `classes_50.json`, `classes_54.json`,
@@ -203,6 +229,9 @@ node scripts/span100_check.js output/classes_100.json 100  # 全スパン表 <=9
 node scripts/construct_check.js output/classes_100.json 100 # 構成全単射
 python3 scripts/ie_tier_analysis.py            # IE 階層ブッキング検証（K2076）
 MMIN=31 MMAX=35 node scripts/verify_q4_delta3_fast.js # 重い δ₃（数時間）
+MMIN=7 MMAX=26 node scripts/counter123.js        # (1,2,3) 検証（出版値・K2076 T6h）
+MMAX=20 node scripts/atomdump123.js              # (1,2,3) 原子ヒストグラム
+BMAX=3000 node scripts/comp0search.js             # comp0 Diophantine 探索
 ```
 
 ## エピステミック状態
@@ -279,3 +308,10 @@ MMIN=31 MMAX=35 node scripts/verify_q4_delta3_fast.js # 重い δ₃（数時間
   0 不一致）・(1,2,2) クラスは構成全単射でクラスキー単位まで機械
   検証済み（construct_check.js・102↔102・K < u 解を含む）。全 m での
   全単射は紙証明レベル（per-U 補題の整備は次課題）。
+- アメンド 9（T6h・counter123.js）: (1,2,3) の comp1 厳密性は紙証明
+  レベルの全称証明（行割当・行高さ・実数列非依存・K2076 アメンド 9 に
+  スキーマ）で、結論は m=7..26 全列挙（出版 perProfile 全点一致・
+  comp2/comp3 ≡ 0）と comp0 Diophantine 探索（|b| ≤ 3000・0 解）で
+  機械確認。per-U トリプル数 = 1 は m ≤ 20 直接 + m ≤ 26 クラス一貫の
+  機械検証（全称主張せず・m ≤ 100 拡張実行中）。T(1,2,3)(m) =
+  Σn(s)(m−s) はこの機械検証範囲で厳密。

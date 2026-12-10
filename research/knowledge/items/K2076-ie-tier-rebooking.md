@@ -4,7 +4,7 @@ kind: proposition
 date: 2026-12-10
 experiment: research/experiments/three-row-q4-template-equation-20261210/
 topics: [rectangles, generalization, q4, asymptotics, inclusion-exclusion, verification, erratum, integer-theory]
-aliases: [IE tier rebooking, delta3 tier structure, t-block weight 108/m^5, second tier 1666.96, third tier 80572, turnaround m*=77-82, (0,3,3) exact 18/m^3, big-union classes 59200/m^4, profile classes |u|=5..9, erratum K2071 weight, erratum K2074/K2075 tier constant, (1,2,3) m^-4 tier ~90/m^4 amend, big-class m^-3 tightened 0..350 (m=32), count-side 2-term fits, m=32 extension C1x/C2x, t-block 1667 confirmed at m=32, t-block trajectory 2160(A+C)/(m-1)^2, upturn at m=34 span-33 inflow, A/m^2 -> beta/2, C-side slower convergence, trajectory to m=10^6 gap 0.04, k-table s(k)=hD[k], T6g]
+aliases: [IE tier rebooking, delta3 tier structure, t-block weight 108/m^5, second tier 1666.96, third tier 80572, turnaround m*=77-82, (0,3,3) exact 18/m^3, big-union classes 59200/m^4, profile classes |u|=5..9, erratum K2071 weight, erratum K2074/K2075 tier constant, (1,2,3) m^-4 tier ~90/m^4 amend, big-class m^-3 tightened 0..350 (m=32), count-side 2-term fits, m=32 extension C1x/C2x, t-block 1667 confirmed at m=32, t-block trajectory 2160(A+C)/(m-1)^2, upturn at m=34 span-33 inflow, A/m^2 -> beta/2, C-side slower convergence, trajectory to m=10^6 gap 0.04, k-table s(k)=hD[k], T6g, (1,2,3) comp1 exactness theorem, counter123 4-branch driver, per-U triple = 1, T(1,2,3) = sum n(s)(m-s), (1,2,3) span table m<=26, T6h]
 relations:
 - type: extends
   target: K2066
@@ -282,6 +282,59 @@ K2066 の weight-assembly 恒等式と完全プロファイルデータ（m=4..2
    - **重い検証器 m=33..35 への予測供給**（perProfile 直接照合用）:
      T(1,2,2) = 4870/5200/5530・C = 214/228/242・T(2,1,2) =
      4280/4560/4840・contrib·m³ = 1478.672/1483.636/1485.467。
+9. **T6h（次課題 5 前半・(1,2,3) 族の構造定理・counter123.js）**:
+   - **4 分岐完備ドライバー**: (1,2,3) ユニオン U（行サイズ {3,2,1}・
+     6 点）内の 211 はペア行が 2 点行（type-Y・3 候補）か 3 点行
+     （type-X・6 候補）の 2 型 9 候補で、(1,2,2) の 2 分岐（ペア行 =
+     2 点行）では type-X を発見原子にできず過小カウントになる。
+     ドライバーは R=2 点行（3 点行は S か T）と R=3 点行（2 点行は
+     S か T）の 4 分岐で全 211 を訪問し、U 内の有効 211 最小キーの
+     訪問でのみ計上（正準化・各候補の真の原子キーは (S,T) =
+     OTHERS[R] 順序で一意）。**m=7..26 で出版重い検証器 perProfile
+     と全点一致**（統合 20 点・6 perm キー 120 点・鏡映ペア・
+     ALL PASS）。
+   - **comp1 厳密性定理（全称・紙証明・行割当 6 キー・行高さ・実数列
+     に依存しない）**: 3 平行線上の {3,2,1} 6 点集合を被覆する 3
+     原子トリプルは必ず comp1（1×220 + 2×211）。証明: (i) 原子は
+     220（2 点行ペア + 3 点行ペア）と 211（type-X: 3 点行ペア +
+     2 点行単点 + c / type-Y: 2 点行ペア + 3 点行単点 + c）のみ
+     （同一行 3 点は共線で真円不存在）で、全 211 は 1 点行の点 c を
+     含む。(ii) 220 の円方程式 D 係数比較で弦和 b1+b2 = a_i+a_j・
+     3 点行の 3 ペアの和は全て異なる → 220 は高々 1 個 → comp2/
+     comp3 は構造的不可能。(iii) Γ = circle(c,b1,b2) とすると
+     type-Y 原子はすべて Γ 上（Γ∩3 点行 ≤ 2 なので高々 2 個）。
+     自明補題: c・b_w ∈ {b1,b2}・Γ 根（Γ∩3 点行の点）を通る真円は
+     Γ と一致（3 共有点・共線の場合は当該原子が真円であることで
+     排除）。(iv) 同 b 補題: 同じ b_w を通る 2 つの type-X 原子は
+     不可能（トリプルは相異なる原子なのでペアは異なり、同一 3 点
+     集合の異なる 2-subset は 1 点 a_s を共有 → 2 円は c・b_w・a_s
+     の 3 共有点で一致 → 一致円が 3 点行と 3 点で交わり矛盾）。
+     (v) x = #type-X の場合分け: x=0 は 3 個の type-Y が必要だが
+     高々 2 個。x=3 は b 被覆の鳩の巣で同 b_w が 2 つ → (iv)。
+     x=1 は 2 つの type-Y 根から Γ∩3 点行 = {a_i,a_j} が確定し、
+     type-X のペアは第 3 点 a_k を含み（被覆）2-subset なので必ず
+     Γ 根を含み、補題でその円 = Γ → a_k ∈ Γ で矛盾。x=2 は同 b_w
+     なら (iv)。異 b でペア一致なら 2 円がペア + c で一致し
+     b1・b2・c を含んで = Γ → Γ∩3 点行 ≥ 3 で矛盾。ペア不一致
+     （共有 a_s）なら type-Y の根 a_i ∈ {a_s, a_t, a_k} の全
+     サブケースで少なくとも一方の円が Γ 根を通り = Γ → a_s ∈ Γ
+     からもう一方も = Γ → Γ∩3 点行 ≥ 3 で矛盾。よって comp0 は
+     不可能で、(ii) と合わせて全トリプルは comp1 = Ω + 211 ペア
+     {A,B}（A∪B が c と Ω の落とす第 3 点 a_k を被覆すれば被覆
+     成立・c は全 211 が包含）。機械確認: m=7..26 全列挙で
+     c0=c2=c3≡0・comp0search.js（(TX) 因数分解 (u−2b)(v−2b) =
+     2(b²+1)・c=0 正規化・det4zero と 168 ケース一致）で x=1/x=2
+     の整数解を |b| ≤ 3000 で探索し 0 解。
+   - **per-U トリプル数 = 1（機械検証・全称主張せず）**: atomdump123.js
+     の原子レベル検査で m=7..20 の全 1588 トリプル持ちユニオンが
+     (有効 211 = 2, 220 = 1, トリプル = 1) の単一シグネチャ。
+     クラス表 perU = (0,1) も m=7..26 全 40 クラスで一貫。よって
+     **T(1,2,3)(m) = Σ_s n(s)(m−s)**（n(s) = span s のクラス数）が
+     機械検証範囲で厳密（m=26: 8·20+4·19+4·17+4·11+4·9+12·8+4·5
+     = 500 = 出版値）。スパン表 m ≤ 26 = {6,7,9,15,17,18,21}
+     （クラス数 8/4/4/4/4/12/4）で流入 m = s+1 がスロープ階段
+     12→16→20→24→36→40 と厳密対応。スパン > 21 の流入は m ≤ 26 に
+     なし（m ≤ 100 拡張は実行中・次回回収）。
 
 ## エピステミック状態
 
@@ -300,6 +353,14 @@ K2066 の weight-assembly 恒等式と完全プロファイルデータ（m=4..2
   方程式特徴付け（紙証明レベル + ≤99 機械検証 + X1 k 表
   cross-check @SMAX=11000）条件付きの厳密値。次課題 3 は YES
   （m=34 で上昇転換）で解決。
+  T6h（アメンド 9）: (1,2,3) の comp1 厳密性は紙証明レベルの全称証明
+  （アメンド 9 にスキーマ (i)〜(v)・行割当・行高さ・実数列非依存）で、
+  結論は m=7..26 全列挙（counter123.js・出版 perProfile 全点一致・
+  comp2/comp3 ≡ 0）と comp0 の Diophantine 探索（|b| ≤ 3000・0 解）で
+  機械確認。per-U トリプル数 = 1 は m ≤ 20 直接（1588 ユニオン単一
+  シグネチャ）+ m ≤ 26 クラス perU = (0,1) 一貫の機械検証（全称主張
+  しない・m ≤ 100 拡張実行中）。T(1,2,3)(m) = Σn(s)(m−s) はこの
+  機械検証範囲で厳密。
 - 階層分類（どのクラスがどの階層に寄与するか）とフィット値は
   **m ≤ 32 の経験則**（大クラスは m=32 まで拡張済み・アメンド 5）。
   (1,2,3) の m⁻⁴ 判定は contrib·m⁴ 平坦性からの強い経験則だが、
@@ -334,5 +395,8 @@ K2066 の weight-assembly 恒等式と完全プロファイルデータ（m=4..2
    アメンド 8 に供給済み））。
 4. m\* ≈ 77-82 予測の検証: δ₃·m³ の m 依存の転反点の実測
    （κ₄ の確定とセット・m=33..35 のデータ点が最初の検証チャンス）。
-5. (1,2,3) のスパン表の完成（サブプロファイル分解は T5 で完了・
-   残るは各スパン族の構造的正体とスパン > 26 の流入予測）。
+5. ~~(1,2,3) のスパン表の完成~~（→ アメンド 9 で前半解決: comp1 厳密性
+   定理（全称証明）・per-U トリプル数 = 1（機械検証）・T(1,2,3)(m) =
+   Σn(s)(m−s)・スパン表 m ≤ 26 = {6,7,9,15,17,18,21}（40 クラス・
+   スロープ階段と厳密一致）。残るはスパン > 21 の流入の m ≤ 100 拡張
+   （counter123.js DUMP 実行中・次回回収）と各スパン族の構造的正体）。
