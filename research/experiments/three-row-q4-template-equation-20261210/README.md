@@ -304,6 +304,15 @@
     因数分解構成 (u−x)(u+x)・周期は一次性で完備・被覆は有限
     完備列挙）。⊆ と合わせ mod 72 支持集合定理は完全化。
     系: **B(2k²+1) ≥ 1（∀k ≥ 1）**・**B(4m(m+1)) ≥ 1（∀m ≥ 2）**。
+    **軌道構造定理（K2085 アメンド 3・紙証明+機械検証）**:
+    n²+8 に q ≡ 5,7 (8) は不成立（(−8/q) = −1）・解集合は
+    ⟨ε²⟩ で A(n) = 2·Π_{q^f‖n²+8, q≡1(8)}(f+1) 類に分解
+    （q ≡ 3(8) は偶乗必要・n ≡ 2 (4) は解なし・520 適格 n
+    ≤ 3000 で formulaMismatch = 0）・各類は箱に高々 1 要素
+    （窓比率 1+√2 < ε²・twoInBox = 0）・**B(n) = (1/2)·
+    #s窓ヒット類**（n ≥ 3・swin = 2B）・B ≤ A/2。予想:
+    **ΣA ~ 4cX = 10·c_odd·X**（10⁶ 篩で比 0.99964）・
+    ΣB ~ cX（2·10⁴ で比 0.9979・出版 D 値と全一致）。
 
 22. **第 2 位パターン (3,−2|3,−2) の完全パラメトライゼーションと
     全称計数公式・センサスのスパン 38・39 延長（K2086・
@@ -662,6 +671,20 @@
   被覆・独立 B(n) 計数・ALL CHECKS PASS）。
 - `output/mod72_families.log` — 実行ログ（族表・クラス別 witness
   表・メンバー (n, B) 表）。
+- `scripts/orbit_structure.js` — 解集合の ⟨ε²⟩ 類分解検証
+  （正準化縮約 1 ≤ |α| < ε²・類数 = A(n) = 2·Π(f+1) 公式・
+  窓定理 twoInBox = 0・swin = 2B 恒等式・B ≤ A・NMAX で X 設定）。
+- `scripts/orbit_density.js` — A(n) の篩因数分解計数
+  （Tonelli–Shanks・q ≡ 1,3(8) のみマーク・10⁶ まで O(X log log X)）
+  と ΣA ~ 4cX ラダー検証。
+- `scripts/box_sum_ladder.js` — B(n) の直接計数和ラダー
+  （ΣB ~ cX 検証・出版 D(20000) = 4949 と全一致）。
+- `output/orbit_structure_3000.log` — NMAX=3000 実行ログ
+  （formulaMismatch = 0・twoInBox = 0・swin = 2·box+2）。
+- `output/orbit_density_1e6.log` — XMAX=10⁶ ラダー
+  （ΣA/X = 0.991536 vs 4c = 0.9918938・比 0.99964）。
+- `output/box_sum_ladder_2e4.log` — XMAX=20000 ラダー
+  （ΣB/X = 0.247450 vs c = 0.2479734）。
 
 ## 再現手順
 
@@ -727,6 +750,9 @@ SMAX=10000000 node scripts/branch_parity_analysis.js # 分岐パリティ + mod 
 XBIG=100000000 node --max-old-space-size=2560 scripts/oscillation_sweep.js # 10⁸ 誤差分解掃引（~10 分）
 XBIG=10000000 node scripts/branch_density_split.js # 分岐密度分割 H 和の極限検証（~1 分）
 node scripts/mod72_infinite_families.js            # 25 クラス無限性 6 二次族の検証（数秒）
+NMAX=3000 node scripts/orbit_structure.js          # 軌道類分解・窓定理・swin=2B（~2 分）
+XMAX=1000000 node scripts/orbit_density.js         # A(n) 篩計数 ΣA~4cX ラダー（~1 分）
+XMAX=20000 node scripts/box_sum_ladder.js          # ΣB~cX 直接ラダー（~1 分）
 ```
 
 ## エピステミック状態
@@ -988,6 +1014,27 @@ node scripts/mod72_infinite_families.js            # 25 クラス無限性 6 二
   延長 40..80 全て 32・総計 1312）。上位 5 パターンの A(s) 寄与が
   すべてスパン定数（640・160・320・320・320/スパン）で奇偶振動に
   非寄与・K2082 の f ≥ 21 スパイク帰属を継続強化。11×11 空盤は
+  UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
+  check.py/build.py 未実行（repo checkout なし・慣例開示）・
+  パソコン到達不可（scheduled task 実行）。
+
+- アメンド 28（K2085 アメンド 3・orbit_structure.js / orbit_density.js /
+  box_sum_ladder.js）: 軌道構造定理は全称（紙証明+機械検証）:
+  (i) n²+8 の奇素因数は q ≡ 1,3 (8) のみ（(−8/q) = −1 の紙証明・
+  10⁶ 篩違反 0）・(ii) v₂ ∈ {0,2,3} で 2 進部分は類数に非寄与・
+  (iii) 類数公式 A(n) = 2·Π_{q≡1(8)}(f+1)（q ≡ 3(8) 偶乗必要・
+  違反で解なし）は Z[√2] の単数軌道の標準論法で紙証明・
+  n ≤ 3000 の適格 520 個で類数一致 formulaMismatch = 0
+  （正準化は 1 ≤ |α| < ε² の符号込み厳密縮約・比較関数の
+  e < 0 場の e² > 2f² 判定に注意）・(iv) 窓定理（箱要素は
+  α ∈ (√N, (1+√2)√N]・比率 1+√2 < ε² で各類高々 1）は紙証明・
+  twoInBox = 0・(v) B = (1/2)·s窓ヒット類（n ≥ 3・swin = 2B・
+  n=1 は +2）は紙証明（s ≡ n (2) 自動・s = n, n−1 否決）・
+  実測 496 = 2·247+2・1474 = 2·736+2・(vi) B ≤ A/2。予想
+  （全称主張しない）: ヒット率 1/2 = log(1+√2)/log(ε²)
+  （ちょうど 1/2）・ΣA ~ 4cX = 10·c_odd·X（10⁶ で 0.99964・
+  適格密度は LR 型減衰 0.191 → 0.130）・ΣB ~ cX（2·10⁴ で
+  0.9979・出版 D(20000) = 4949 と全一致）。11×11 空盤は
   UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
   check.py/build.py 未実行（repo checkout なし・慣例開示）・
   パソコン到達不可（scheduled task 実行）。

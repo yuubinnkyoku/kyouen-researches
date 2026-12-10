@@ -1,0 +1,8 @@
+# box_sum_ladder.js XMAX=20000 (K2085 amend 3): direct B(n) sum ladder, testing Sum B(n) ~ c X (c = 0.2479734...)
+# cross-check: X=1000 -> 247 = orbit_structure boxTotal
+# c = 0.2479734441
+# X, sumB, sumB/X, ratio-to-c, sumB-per-eligible-approx
+1000 247 0.247000 0.99607
+3000 736 0.245333 0.98935
+10000 2480 0.248000 1.00011
+20000 4949 0.247450 0.99789

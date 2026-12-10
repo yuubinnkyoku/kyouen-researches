@@ -5,7 +5,7 @@ kind: proposition
 date: 2026-12-10
 experiment: research/experiments/three-row-q4-template-equation-20261210/
 topics: [integer-theory, asymptotics, density, divisor-theory, q4, rectangles, verification, pell-equations, quadratic-fields]
-aliases: [boundary function B(n), branch parity theorem, mod 72 support, hD slice, D-H error decomposition, oscillation sweep 1e8, z-alternation lemma, dp-odd density c_odd conjecture, branch density theorem H_dpod c_odd / H_dpeven c/5 (amend 1), mod 72 infinitude families (amend 2)]
+aliases: [boundary function B(n), branch parity theorem, mod 72 support, hD slice, D-H error decomposition, oscillation sweep 1e8, z-alternation lemma, dp-odd density c_odd conjecture, branch density theorem H_dpod c_odd / H_dpeven c/5 (amend 1), mod 72 infinitude families (amend 2), orbit class formula A(n) = 2*prod(f+1), window theorem, s-window identity B = swin/2 (amend 3)]
 relations:
 - type: extends
   target: K2073
@@ -27,6 +27,12 @@ artifacts:
 - {path: research/experiments/three-row-q4-template-equation-20261210/output/branch_density_split_1e7.log, role: branch-density-run-log}
 - {path: research/experiments/three-row-q4-template-equation-20261210/scripts/mod72_infinite_families.js, role: mod72-infinitude-families-verifier}
 - {path: research/experiments/three-row-q4-template-equation-20261210/output/mod72_families.log, role: mod72-families-run-log}
+- {path: research/experiments/three-row-q4-template-equation-20261210/scripts/orbit_structure.js, role: orbit-class-structure-verifier}
+- {path: research/experiments/three-row-q4-template-equation-20261210/scripts/orbit_density.js, role: orbit-density-sieve-1e6}
+- {path: research/experiments/three-row-q4-template-equation-20261210/scripts/box_sum_ladder.js, role: box-sum-ladder}
+- {path: research/experiments/three-row-q4-template-equation-20261210/output/orbit_structure_3000.log, role: orbit-structure-run-log}
+- {path: research/experiments/three-row-q4-template-equation-20261210/output/orbit_density_1e6.log, role: orbit-density-run-log}
+- {path: research/experiments/three-row-q4-template-equation-20261210/output/box_sum_ladder_2e4.log, role: box-sum-run-log}
 ---
 
 ## 主結果
@@ -304,11 +310,70 @@ c_odd : c/5 : c_odd/2 : c_odd/2（10⁷ 実測 991755 : 495934 :
 列挙）。クラス内の B>0 密度（0.29〜0.39）は引き続き観測値で
 本定理の対象外。
 
+## アメンド 3（2026-12-10 深夜: B(n) の軌道構造・次の課題 1 の構造部分解決）
+
+解集合を Z[√2] の単数群 ⟨ε²⟩（ε = 1+√2・N(ε²) = +1）で分解
+し、B(n) の上界構造と類数公式を確定した。
+
+1. **補題（紙証明）**: n²+8 は q ≡ 5,7 (mod 8) の素因数を持たない
+   （(−8/q) = −1）。奇素因数は q ≡ 1,3 (mod 8) のみ。
+   10⁶ 篩で違反 0（orbit_density.js・sanityFails = 0）。
+2. **補題（紙証明）**: v₂(n²+8) ∈ {0,2,3}: n 奇 → 0・
+   n ≡ 2 (mod 4) → 2（奇部分 ≡ 3 (mod 8) は q ≡ 3 (8) の奇乗を
+   含む → 解なし）・n ≡ 0 (mod 4) → 3。2 進部分は類数に非寄与。
+3. **定理（類数公式・紙証明+機械検証）**: s²−2u² = −(n²+8) の
+   解集合は ⟨ε²⟩ でちょうど
+   **A(n) = 2·Π_{q^f ‖ odd(n²+8), q ≡ 1 (8)}(f+1)**
+   個の類に分解する（q ≡ 3 (8) がすべて偶乗のとき。違反または
+   n ≡ 2 (mod 4) なら A(n) = 0・解なし）。機械検証: n ≤ 3000 の
+   適格 520 個すべてで類数 = A(n)（formulaMismatch = 0・
+   orbit_structure.js・符号込み正準化 1 ≤ |α| < ε² による
+   厳密縮約・u 両符号の全列挙）。
+4. **定理（窓定理・紙証明+機械検証）**: 箱内要素 (0 < s ≤ n−2,
+   u ≥ 1) はすべて α = s+u√2 ∈ (√N, (1+√2)√N] にある
+   （s² ≤ (n−2)² < N−8·2u²·... の初等不等式で α² = N+2s u√2
+   側から確定）。窓比率 1+√2 < ε² = (1+√2)² ゆえ
+   **各 ⟨ε²⟩ 類は箱に高々 1 要素寄与**（twoInBox = 0 @ n ≤ 3000・
+   736 箱ヒット類すべて相異なる）。
+5. **恒等式（紙証明+機械検証）**: 解は自動的に s ≡ n (mod 2)・
+   s = n, n−1 は解になり得ない（u²−n² = 4 の因数分解で否決）。
+   ゆえ n ≥ 3 では s 窓 (0, √N] は箱と u 符号を除いて一致し、
+   共役（u → −u）が別類を与えることから
+   **B(n) = (1/2)·#(s 窓ヒット類)**（swin = 2B・n = 1 は
+   例外的に s = 3 = √N を含み swin = 2B+2）。実測:
+   496 = 2·247+2 @ X=10³・1474 = 2·736+2 @ X=3·10³。
+6. **系**: **B(n) ≤ A(n)/2**（共役ペア {(s,u),(s,−u)} あたり
+   箱ヒットは高々 1）。実測 B/A = 1/4 が支配的
+   （515/520・残りは B=0 が 3・A=12 で B=2 が 2）。
+7. **予想（ヒット率 1/2・log 窓恒等式）**:
+   log(1+√2)/log(ε²) = ちょうど 1/2 なので、軌道位相の均衡分布
+   の下で各類の s 窓ヒット率は 1/2 → B = A/4（平均）。帰結:
+   **Σ_{n≤X} A(n) ~ 4cX = 10·c_odd·X = 5·asinh(1)/(√2π)·X ≈
+   0.9918938X**（orbit_density.js・Tonelli–Shanks 篩因数分解
+   10⁶: ΣA/X = 0.991536・比 0.99964・ラダー 10³..10⁶ すべて
+   0.6% 以内・適格密度は LR 型減衰 0.191 → 0.130）・
+   **Σ B(n) ~ cX**（box_sum_ladder.js・2·10⁴ で 0.247450・
+   比 0.9979・X = 20000 で出版 D(20000) = 4949 と全一致・
+   X = 1000 で orbit_structure boxTotal = 247 と全一致）。
+8. **主結果 6 の 2 の冪ヒストグラムの説明**: A(n) = 2·Π(f+1)
+   は f+1 の小積に限られ（q ≡ 1 (8) の素因数の指数+1 の積）・
+   ヒット率 1/2 と合わせて B の 2 の冪支配（1:480553・2:503338・
+   4:176038 に対し 3:6359・5:23）と整合する。
+
+**エピステミック**: 補題 1・2・類数公式・窓定理・恒等式・系は
+紙証明+機械検証（全称）。ヒット率 1/2・ΣA ~ 4cX・ΣB ~ cX は
+予想（10⁶/2·10⁴ 数値検証・軌道位相均衡分布の仮定を含む）。
+ΣB ~ cX は K2073 の D(X) ~ cX と同一主張（独立実装による
+再確認）。D−H 分散解析（次課題 3）への入力供給。
+
 ## 次の課題
 
-1. **B(n) の閉形式**: B(n) を n²+8 の Z[√2] における約数構造
-   （2^ω 型・分岐 O は y²+4 の約数対）で書く。2 の冪ヒスト
-   グラムの説明・偶数 n の精度の異常（−6.9 @10⁷）の解明。
+1. **構造部分は解決済み（アメンド 3）**: 解集合の ⟨ε²⟩ 分解
+   で A(n) = 2·Π_{q ≡ 1 (8)}(f+1) 類・各類箱高々 1・
+   B = (1/2)·s 窓ヒット類・B ≤ A/2 が確定し 2 の冪ヒストグラム
+   の説明と B の上界構造を供給。残り: ヒット率 1/2 の証明
+   （軌道位相の均衡分布）・B(n) の値ごとの閉形式・偶数 n の
+   精度の異常（−6.9 @10⁷）の解明。
 2. **解決済み（アメンド 1）**: H_dpod → c_odd・H_dpeven → c/5
    を Wiener–Ikehara + 部分和分で証明・c_even = c_odd + c/5 が
    啓発和レベルで確定。D レベルへの昇格は K2073 の均衡分布
