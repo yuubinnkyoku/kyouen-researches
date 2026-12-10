@@ -36,13 +36,16 @@ Three controls pin the construction, and all three were fixed in advance:
 | control | requirement | result |
 |:--|:--|:--|
 | doily is self-dual | the two sides are **isomorphic as complexes**, not merely equinumerous | explicit bijection found; face sets agree |
-| dual of `H(3,4)` is `GQ(2,4)` | `Σ(H(3,4))` has the `GQ(2,4)` spectrum | `[27,216,720,1080,648,72]` exact |
+| dual of `H(3,4)` is `GQ(2,4)` | `Σ(H(3,4))` has the `GQ(2,4)` spectrum | `[27,216,720,1080,648,72]` exact — but this is an identity of the builder (`GQ(2,4)` *is* `H(3,4)`'s line side), so it checks the implementation, not the geometry |
 | dual of `GQ(2,4)` is `H(3,4)` | `Σ(GQ(2,4))` has the `H(3,4)` spectrum | `[45,720,…,1800,200]` exact |
 
-The point side of each board is also re-derived from scratch and gated against
-round 60 (spectrum, top layer, trapping depth), round 62 (`complexes.json`,
-`Δ` and `M`), and round 70 (the doily's `M`). All gates pass, so the new board is
-not an artefact of the builder.
+The point side of three of the four boards is also re-derived from scratch and gated against
+round 60 (spectrum, top layer, trapping depth) and round 62 (`complexes.json`,
+`Δ` and `M`). `H(3,4)`'s point side is the one board not recomputed: it is the
+same complex as `GQ(2,4)`'s dual, and it is taken from there under an f-vector
+gate. There is no round-70 gate in the code (the doily's `M` is gated against
+round 62's constants). All the gates that exist pass, so the new board is not an
+artefact of the builder.
 
 ## The fifth board
 
@@ -79,14 +82,21 @@ and nothing else, so by the round-69 criterion (simply connected, reduced
 homology concentrated in one degree) it is homotopy equivalent to a wedge of
 282 four-spheres.
 
-The same criterion makes five of the eight listed complexes wedges in a single
-degree: both sides of the doily (`∨₁₀S²`), both sides of the `(2,4)/(4,2)` pair
-on their 27-point side (`∨₂₆S⁴`), and `Δ(Q(4,3))` (`∨₂₈₂S⁴`). Exactly two are
-not: `Δ(H(3,4))` with `(387, 24, 1)` in degrees 4, 5, 6, and `Δ(W(3,3))` with
-`(89, 1, 1)` in degrees 3, 4, 6. Both are point sides, but not every point side
-is a non-wedge (the doily's and `GQ(2,4)`'s are). Two examples, no law — in
-particular "more points, not a wedge" is false, since `Δ(Q(4,3))` has the same
-40 points as `Δ(W(3,3))` and is a wedge.
+There are five distinct cap complexes in the census, and the criterion decides
+all of them: `Δ(doily)` (`∨₁₀S²`), `Δ(GQ(2,4))` (`∨₂₆S⁴`) and `Δ(Q(4,3))`
+(`∨₂₈₂S⁴`) are wedges in a single degree, while `Δ(W(3,3))` (`(89, 1, 1)` in
+degrees 3, 4, 6) and `Δ(H(3,4))` (`(387, 24, 1)` in degrees 4, 5, 6) are not.
+
+Counting the eight `(board, side)` entries rather than the five complexes gives
+5 wedges and 3 non-wedges, because `Δ(H(3,4))` appears twice — as `H(3,4)`'s own
+point side and as `GQ(2,4)*`, the two being the same complex by construction.
+That is the only double count, and it is also the one entry whose "control" is an
+identity of the builder rather than a check.
+
+Both non-wedges are point sides, but not every point side is a non-wedge (the
+doily's and `GQ(2,4)`'s are). Two examples, no law — in particular "more points,
+not a wedge" is false: `Δ(Q(4,3))` has the same 40 points as `Δ(W(3,3))` and is
+a wedge.
 
 **The `CP³` is not dual-invariant.** It is a property of the symplectic member of
 the pair `(W(3,3), Q(4,3))`, not of the order `(3,3)` and not of the parameters
@@ -117,8 +127,10 @@ computed on a 10-dimensional complex by a 8-dimensional one built from 36
 vertices — a genuine two-route check, not a restatement.
 
 The trapping depth on the dual side is `τ* = 4`: every partial spread of size
-`≤ 3` extends to a spread, and 7 290 of the 9 450 four-partial-spreads do not.
-The point side has `τ = 4` as well, by coincidence rather than by duality.
+`≤ 3` extends to a spread, and of the 9 450 four-partial-spreads 7 290 do extend
+and 2 160 do not. (The covered count 7 290 is also `f₃` of `M(Q(4,3))`, which is
+the same statement read on the subcomplex.) The point side has `τ = 4` as well,
+by coincidence rather than by duality.
 
 ## What the round does not do
 
@@ -134,7 +146,7 @@ The point side has `τ = 4` as well, by coincidence rather than by duality.
 | file | role |
 |:--|:--|
 | `dualside.py` | line/dual construction, cap enumeration, exact ranks, nerve, structure tests, `π₁` bridge |
-| `run.py` | driver; every quoted number is recomputed and gated |
+| `run.py` | driver; every quoted number is recomputed and gated, except `H(3,4)`'s point side, which is the same complex as `GQ(2,4)`'s dual by construction and is reused under an f-vector gate (`reused_from` in the artifact) |
 | `test_dualside.py` | 24 tests, including the self-duality and duality controls and the trap tests |
 | `output/dualside.json` | the artifact; `sha256` printed by `run.py` |
 
