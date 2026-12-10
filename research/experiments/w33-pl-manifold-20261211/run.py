@@ -62,6 +62,12 @@ def collect():
     levels, m_levels = P.M65.board_complexes(P.BOARD)
     if tuple(len(l) for l in m_levels) != P.EXPECTED_M_F:
         fail("M f-vector is not K2033's", [len(l) for l in m_levels])
+    # `morse.py` gates the maximum-cap enumeration with `assert info["exhausted"]`,
+    # which vanishes under `python -O`; a truncated enumeration would still give a
+    # closed complex, just a different one.  Count the caps and raise here.
+    recorded = P.M65.C.EXPECTED_MAXCAPS[P.BOARD]
+    if len(m_levels[6]) != recorded:
+        fail("maximum-cap census is not the recorded one", len(m_levels[6]), recorded)
     facets = [frozenset(P.bits(mask)) for mask in m_levels[6]]
     if len(set(facets)) != len(facets):
         fail("duplicate facet")

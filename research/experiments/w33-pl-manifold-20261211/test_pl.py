@@ -106,6 +106,31 @@ class CollapseEngine(unittest.TestCase):
         self.assertEqual(tried, 18)
         self.assertGreater(left, 1)
 
+    def test_cone_over_the_torus_is_rejected_by_the_vertex_link_clause(self):
+        """Two independent things, both worth pinning.
+
+        A cone over T^2 is collapsible in the mathematical sense, but the
+        greedy free-face search here does *not* find a collapse after deleting a
+        facet -- so the certificate is sound and incomplete, and "does not
+        collapse" is not a proof of anything.  That matters for reading the
+        round: the 37,084 passes are unaffected (a collapse sequence is a
+        certificate), but failures cannot be read as non-spheres.
+
+        Independently, the apex link of the cone is T^2, so the vertex-link
+        clause of run.py:114 rejects it whatever the collapse clause says.  This
+        is the only negative control of that clause.
+        """
+        torus = grid_torus()
+        apex = max(v for f in torus for v in f) + 1
+        cone = torus | {frozenset(f) | {apex} for f in torus}
+        ok, tried, _steps, _left = P.sphere_by_deletion(cone)
+        self.assertFalse(ok, "the engine is expected to miss this collapse")
+        self.assertEqual(tried, 18)
+        gens = [frozenset(f) - {apex} for f in cone if apex in f]
+        self.assertEqual(P.faces_of(gens), torus)
+        link_ok, _t, _s, _l = P.sphere_by_deletion(torus)
+        self.assertFalse(link_ok, "the apex link is T^2, so the vertex clause must fail")
+
 
 class LocalChecks(unittest.TestCase):
     def test_cycle_check(self):
