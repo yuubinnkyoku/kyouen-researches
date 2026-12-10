@@ -391,8 +391,8 @@ class TestSubdivision(unittest.TestCase):
 
     What it does **not** pin is the split rule, and an earlier version of this
     docstring claimed it did.  Two injections refute that claim: restoring the
-    old pattern-matrix `product_matrix` leaves this test green (the torus
-    calibration is what fails), and swapping the split to compute `b u a` also
+    old pattern-matrix `product_matrix` leaves this test green (the three torus
+    fixtures are what fail), and swapping the split to compute `b u a` also
     leaves it green.  The reason is structural: an n-face has exactly two splits
     of the required sizes, `(p, q)` and `(q, p)`, and swapping them swaps the
     two arguments, which over F_2 is the same product -- so no rank-level or

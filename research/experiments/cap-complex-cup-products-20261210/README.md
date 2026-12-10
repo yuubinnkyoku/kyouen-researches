@@ -94,8 +94,8 @@ Three identities do the load-bearing work:
   It is *not* a check on the split rule, and an earlier version of this file said
   it was (and said it had exposed the pattern-versus-map defect, which it had
   not). Two injections into a copy of the tree refute that. Restoring the old
-  pattern-matrix `product_matrix` leaves `TestSubdivision` green and fails only
-  the torus calibration. Swapping the split to compute `b u a` also leaves it
+  pattern-matrix `product_matrix` leaves `TestSubdivision` green and fails
+  exactly the three torus fixtures (`T^2`, `T^2 v S^3`, `T^2` disjoint `T^2`). Swapping the split to compute `b u a` also leaves it
   green, and fails only `TestAlexanderWhitneyFormula`. The reason is structural:
   an `n`-face has exactly two splits of the required sizes, `(p, q)` and
   `(q, p)`, and they differ only by swapping the two arguments, which over `F_2`
@@ -198,10 +198,15 @@ minimum positive degree `d0 >= 2` is at least `3 d0 - 1` and grows with `n`, so
 on seven of the eight complexes the same count covers every length. The eighth is
 `W(3,3)/M`, where `d0 = 2` and the `n = 3` target `H^5` is zero while an `n = 4`
 target can be `H^6`; there the conclusion needs a different argument, and has
-one: a Massey product is defined only if its consecutive pair products vanish,
-and in `M` a pair `(a^i, a^j)` has a vanishing product only when `i + j > 6`,
-so every defined product uses degrees at least 4 and lands in degree at least
-`3n + 2 >= 11 > 6`. Either way the Massey family is dead here, and a refinement of
+one. A Massey product is defined only if its consecutive pair products vanish,
+and in `M` the pair `(a^i, a^j)` vanishes exactly when `i + j > 6`, i.e. when
+`i + j >= 8` (the vanishing degrees 8, 10, 12 are the admissible sums). So in a
+defining system every consecutive pair sums to at least 8, and summing over the
+`n - 1` consecutive pairs gives `2 sum deg - d_1 - d_n >= 8(n-1)`; with every
+degree at least 2 that forces `sum deg >= 4n - 2`, hence a target degree of at
+least `3n >= 9 > 6 = dim M`. Note the trap: individual degrees *can* be 2 (the
+sequence `2, 6, 2, 6` is admissible), so the argument is about pairwise sums and
+not about the degrees themselves. Either way the Massey family is dead here, and a refinement of
 these verdicts has to come from something else — higher Steenrod operations, odd
 primary coefficients, or the group action.
 

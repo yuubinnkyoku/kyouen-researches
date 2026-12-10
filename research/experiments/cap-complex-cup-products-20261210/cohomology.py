@@ -454,11 +454,15 @@ def subdivide(K, name=None):
     """The barycentric subdivision of K.
 
     Subdivision is a homeomorphism, and the cohomology *ring* is a homotopy
-    invariant, so every product rank must be unchanged.  It is an oracle for
-    the Alexander-Whitney split rule that shares no index with the original
-    complex: the cells of the subdivision are chains in the face poset, so
-    their vertex counts have nothing to do with the vertex counts of the cells
-    they refine.  A wrong split position survives the fixtures but dies here.
+    invariant, so every product rank must be unchanged.  The cells of the
+    subdivision are chains in the face poset, so their vertex counts have
+    nothing to do with the vertex counts of the cells they refine, which makes
+    this a real check on face lookup, indexing and the coface machinery.
+
+    It is *not* a check on the Alexander-Whitney split rule: an n-face has
+    exactly two splits of the required sizes, (p, q) and (q, p), and they differ
+    only by swapping the two arguments, which over F_2 is the same product.  No
+    rank-level test can separate them; only a cochain-level test can.
 
     A chain, not a cell: two different chains have different cell sets, hence
     different vertex sets, so the result really is a simplicial complex.
