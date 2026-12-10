@@ -138,6 +138,23 @@ N₅·C(m−2,2)²·C(m−1,3)/C(m,4)³ = Θ(N₅/m⁵) から
 **δ(m) = O(log²m/m³)**(K1671 の O(1/m²) を log² を除き m 倍改善・無条件)。
 Selberg–Delange 適用で O(log m/m³) まで改善可能(Remark)。
 
+## 素数 s 族下界(K2047・紙証明つき・output/prime_family_verification.json で機械検証)
+
+**N₆c(m) = Ω(m²/log m)**(無条件・PNT-AP が唯一の解析的入力):
+偶数 Y 族(Y=2t・d=2s・s | t²+1)の s = 素数 p ≡ 1 (4) 側では
+t² ≡ −1 (mod p) の 2 剰余類が窓 [t₋(p), t*(p)](U ≤ m/2)に各 ≥ 1 個の
+t を持ち(p ≤ m/100 で t*−t₋ ≥ 2p)、各テンプレート ≥ m/2 円を寄与するので
+**各素数 ≥ m 円**。N₆c ≥ m·π(m/100;4,1) = Ω(m²/log m)。
+機械検証: 公式 800 点・単射・m=1000/5000 で全素数の各類 ≥ 2・
+族寄与は m=20000 で 0.283·m²/log m と単調増加。
+
+**挟撃の完成(K2044 と合わせ・すべて無条件)**:
+Ω(m²/log m) ≤ N₅ ≤ O(m² log²m) より **N₅ = m^{2±o(1)}**、
+Ω(1/(m³ log m)) ≤ δ₁ ≤ O(log²m/m³) より **δ₁ = m^{−3+o(1)}**、
+δ = O(log²m/m³)。N₅/m² 台地 1.28–1.33・供給/m ≈ 0.49 は
+すべてこの帯の内部。残課題は log 因子の除去(供給 Θ(m) 予想・
+Selberg–Delange が予想経路)。
+
 ## 構成的下界(紙証明つき・output/constructive_family_verification.json で機械検証)
 
 **多項式族**: 各整数 t ≥ 3 に対し
@@ -175,8 +192,10 @@ d·e(d ≤ e)ごとに X=(e−d)/2, V=(e+d)/2, U=X+Y, W=X−Y と完全に
 - 本キットは δ₁・δ₂ の厳密値と構造恒等式・有限 Bonferroni 検査が主張。
   δ(m) 自体の値は m=4..20 での Bonferroni 包含検査のみ(δ の閉形式ではない)。
 - δ(m) = O(log²m/m³) は無条件の定理(K2044・紙証明)。
+- N₅ = m^{2±o(1)}・δ₁ = m^{−3+o(1)} は無条件(K2047 下界と K2044 上界の挟撃)。
+  Θ(1/m³) 等の log なし版は引き続き予想。
 - N₅ = Θ(m²)・δ₁ = Θ(1/m³)・δ/δ₁ → 1 はいずれも経験的・条件付き予想
-  (確定したのは上界側のみ。下界は N₅ ≥ 4m^{3/2}−O(m))。
+  (log なしの確定は残課題。下界の最良構成値は素数 s 族 Ω(m²/log m))。
 - 単調性は m=4..60 の有限機械検査(全称証明ではない)。
 - m ≥ 12 では行フル個数 = 全極大安全配置総数(K0071)。
 - check.py / build.py は本サンドボックスでは未実行(repo checkout なし・慣例開示)。
@@ -194,6 +213,8 @@ python3 scripts/verify_circle_structure.py catalogs_q5_ext.json
 python3 scripts/verify_complete_parametrization.py
 # 解供給上界の構成要素検証(ρ 公式・(Y,d) 単射・5 点円二分法・N₅ 恒等式)
 python3 scripts/verify_supply_bound.py catalogs_q5_ext.json output/ie_summary_table.json
+# 素数 s 族下界の構成要素検証(公式・単射・成長 m≤20000・各素数補題)
+python3 scripts/verify_prime_family.py catalogs_q5_ext.json
 # IE 分解(2走・ftable は m=4..19 公表値 + m=20 新規値)
 node scripts/deficiency_q5.js catalogs_q5_ext.json 4,5,...,45 --ftable output/ftable_m4_19.json
 ```
