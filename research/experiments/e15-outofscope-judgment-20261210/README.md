@@ -437,8 +437,14 @@ data/out-of-scope-38-branches.jsonl).
 
 ## Amendment 3 publication record (post-push fetch-back)
 
-Amendment 3 pushed in three commits (scripts; outputs+docs; K2039+session
-log). Post-push fetch-back re-downloads all amended/published files and
-verifies them byte-exact against the local staging copies; the verified
-record (commit ids, file count, re-hashes) is completed by the post-push
-commit, which also re-pins the MANIFEST README line.
+Amendment 3 pushed in three commits (d1d9d57f scripts, ecaaceae
+run7/run8+census+README+MANIFEST, 8d2926a0 K2039 rev 3+session log).
+Post-push fetch-back re-downloaded all 10 amended/published files and
+verified them byte-exact against the local staging copies (10/10,
+string-exact through the same UTF-8 path; run7/run8 logs re-hash to
+5fcecbdf... 56,638 B each, census to b5ca1780..., scripts to
+626d24c6/38411625/ced3ac8c..., K2039 rev 3 to df6cbd70..., session
+log to 8419a387...). The commit chain showed no interleaved parallel
+pushes (d1d9d57fa9 -> ecaaceaee1 -> 8d2926a016 directly on top of
+5717e6a4c0). This note is itself the only post-push addition; the
+MANIFEST README line was re-pinned accordingly.
