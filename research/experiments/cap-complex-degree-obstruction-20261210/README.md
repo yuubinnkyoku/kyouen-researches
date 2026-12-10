@@ -43,8 +43,8 @@ and the value does not move when `z` is shifted by the coboundary `delta(1_E)`
 (the all-ones 1-cochain, whose coboundary is 1 on every triangle).
 
 **Reading it.** Write `z = k*a`. Then `z mod 2` is the constant 1-cochain, which
-is `delta(1_E)`, so `z` reduces to a coboundary mod 2 and `k` is even; also
-`k | |G| = 25,920`. With `k^3 | 1728` that leaves `k in {2, 4, 6, 12}` and
+is `delta(1_E)`, so `z` reduces to a coboundary mod 2 and `k` is even. With
+`k^3 | 1728` that leaves `k in {2, 4, 6, 12}` and
 
     |iota| in {216, 27, 8, 1},
 
@@ -54,6 +54,11 @@ and only `k = 12` gives `|iota| = 1`, i.e. a degree-1 map to `CP^3`.
 pinned, either by computing the index of the invariant cocycle lattice directly
 or by exhibiting a nontrivial 2-cycle `S` with `<z,S> = +-1`. This round does not
 claim `M ~ CP^3`.
+
+*Added in round 74 (K2066):* `k` is pinned, `k = 12` and `iota = -1`. The pin is
+a two-sided one -- a `p`-adic lifting of `[z]` gives `12 | k`, the cube relation
+above gives `k | 12` -- and the lift also produces the primitive generator
+`w = (z - delta(b))/12`, whose cube is `-1` computed directly.
 
 ## Calibration
 

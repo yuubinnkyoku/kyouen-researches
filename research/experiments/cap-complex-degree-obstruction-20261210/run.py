@@ -17,9 +17,9 @@ iota decides the homotopy type:
     deg f = k^3 * iota for some integer k.  So |iota| != 1 forbids a degree-1
     map, while |iota| = 1 exhibits one.
 
-The F_2 ring computation pins iota only mod 2 -- round 67 proved a^3 != 0 in
-H^6(M;F_2) -- so the interesting values are the odd integers, and mod 2 cannot
-tell +-1 from +-3, +-9.
+The F_2 ring computation proves only that iota is non-zero in F_2 -- round 67
+proved a^3 != 0 in H^6(M;F_2) -- which every non-zero iota satisfies.  The
+integer has to come from elsewhere.
 
 Getting iota without an integral cohomology solver:
 
@@ -28,15 +28,20 @@ Getting iota without an integral cohomology solver:
      2-cocycle is a solution of a tiny rational system: one unknown per triangle
      orbit (two orbits), one equation per 4-face orbit (two orbits).
   2. Clearing denominators and dividing by the content gives an integral
-     cocycle z with an odd value.  Then z mod 2 is a nonzero element of
-     H^2(M;F_2) = F_2, so [z] = k*a with k odd and <z^3,[M]> = k^3 * iota.
-  3. k^3 * iota = +-1 forces k = |iota| = 1, so that value is a proof; when the
-     value is not a perfect cube the cube is trivial and |iota| is read off.
+     cocycle z with an odd value.  Then z mod 2 is the constant 1-cochain,
+     which is delta(1_E) on the edges and therefore a *coboundary*: [z]
+     vanishes mod 2, so [z] = k*a has k even.  (This docstring claimed the
+     opposite until round 74; the artifact's D_mod_2 = 0 and the README's
+     parity argument were right.)
+  3. k^3 * iota = D gives k^3 | D, hence k | 12: the candidates are the
+     divisors of 12 and |iota| = |D| / k^3.  This round stops there, with
+     |iota| in {216, 27, 8, 1}.  Round 74 (K2066) pins k = 12 by a p-adic
+     lifting of [z] and so gets |iota| = 1.
 
 Nothing assumes the answer.  z is verified to be a cocycle on all 9,360 4-faces,
-[M] is verified to be a cycle on all 9,360 ridges, D must be odd (round 67),
-D must not move when z is shifted by a coboundary, and the whole pipeline is
-calibrated on the 3x3 torus, where <x y,[T^2]> must be +-1.
+[M] is verified to be a cycle on all 9,360 ridges, D must be non-zero and
+divisible by k^3, D must not move when z is shifted by a coboundary, and the
+whole pipeline is calibrated on the 3x3 torus, where <x y,[T^2]> must be +-1.
 
 Run: python run.py
 """
