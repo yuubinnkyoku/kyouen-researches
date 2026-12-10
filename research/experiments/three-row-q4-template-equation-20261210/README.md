@@ -33,6 +33,19 @@
     （F_odd(s) = ζ(s)L(s,χ₄)ζ(2s)^{−1}(1+2^{−s})^{−1}・厳密）。
     H(10⁷)/X = 0.247974 が c と 10⁻⁶ 一致。帰結:
     C(m) ~ c·m²・T(2,1,2) ~ 20c·m² = 4.95947m²。
+11. **f′ 族の解密度の解析的定数（K2074）**: Type M クラス密度
+    **α_M = 5·ln2/π ≈ 1.1031780**・Type O 解密度
+    **α_O = 25·ln2/(8π) ≈ 0.6894863**（比 5/8）・
+    **f′/m² → α_M/2 + α_O = 45·ln2/(8π) ≈ 1.2410753**。
+    鍵は span の厳密簡約: Type M は s_M = (x+y+u)/2
+    （max(K,W) = x+y ≥ u ⟺ xy ≥ 2・境界 xy=2 の 4 解も同式）・
+    Type O は span = max(4d, 2d+b)（g = 2d−b・±D 両枝が同一式に
+    統一）。窓積分 J_Modd = J_Meven = ln2・J_A = J_B = (5/8)ln2
+    （置換 μ = 2tan²θ・4∫sec³θ・√2 項厳密相殺）で Euler 積は
+    K2073 と同一（C_odd = 1/π・C_all = 3/(2π)）。N_M(10⁷)/X =
+    1.103100・N_O(10⁷)/X = 0.689568・f′(10⁶)/m² = 1.241046。
+    旧経験則 f′/m² → 1.2（m=800 の 1.182 は span 表打ち切りの
+    アーティファクト）は更新。IE 第 2 階層の f′ 項 = 1.24108。
 
 ## ファイル
 
@@ -64,6 +77,13 @@
 - `scripts/density_analysis.js` — D(X) の d-スワップ厳密計数
   （O(X log X)）と啓発和 H(X)・解析的定数 c の出力（K2073）。
   D(20000) = 4949 は出版ファイルと byte-exact。
+- `scripts/density_analysis2.js` — f′ 族（Type M + Type O）の
+  span 別厳密計数器（SPF 篩+Hensel+CRT 根列挙・O(X log X)・
+  XS ラダー/TABLE=N で span 表+整合性+f′ 収束系列）。出版
+  Type M/O span 表（≤99）と完全一致・f′(77..100) が K2071 §2
+  出版表と全点一致（独立第 3 実装）。
+- `output/density_analysis2.log` — N_M/N_O/H_M/H_O の X=10³..10⁷
+  ラダーと TABLE=10⁶ 収束系列の実行ログ（K2074）。
 - `scripts/verify_q4_delta3_fast.js` — repo 出版版（verbatim・重い
   δ₃ 検証器・m=31..35 実行用）。
 - `scripts/valdata.json` — m=4..30 出版 perProfile 抽出データ。
@@ -96,6 +116,8 @@ node scripts/growth_analysis.js            # N(X)・T122/m^2 成長則
 node scripts/fprime_surface.js            # f′ 族の型分解（130 クラス）
 node scripts/fprime_enumerate2.js       # f′(m) 予測と fp 全点照合
 XS=1000,20000,100000,1000000,10000000 node scripts/density_analysis.js # 密度定数（K2073）
+XS=1000,100000,10000000 node scripts/density_analysis2.js # f′ 族密度（K2074）
+TABLE=1000000 node scripts/density_analysis2.js          # span 表+f′ 収束系列
 MMIN=31 MMAX=35 node scripts/verify_q4_delta3_fast.js # 重い δ₃（数時間）
 ```
 
@@ -114,3 +136,11 @@ MMIN=31 MMAX=35 node scripts/verify_q4_delta3_fast.js # 重い δ₃（数時間
   T(2,1,2) ~ 4.95947m² はこの予想の帰結。旧経験則 0.2475・4.95
   は中間スケールの値。N(X) ~ 1.05X・T122/m² → 5.2 は引き続き
   経験則（未解決）。
+- f′ 族密度（K2074）: α_M = 5·ln2/π ≈ 1.1031780（Type M クラス
+  密度）・α_O = 25·ln2/(8π) ≈ 0.6894863（Type O 解密度）・
+  f′/m² → 45·ln2/(8π) ≈ 1.2410753 は予想+強い数値検証
+  （H_M(10⁷)/X = 1.103179・H_O(10⁷)/X = 0.689486 が解析定数と
+  10⁻⁶ 一致・N/X は ±10⁻⁴ 振動収束・f′(10⁶)/m² = 1.241046・
+  分岐比 A/B = 2/3 = C_odd/C_all）。span 簡約・窓導出・窓積分・
+  Euler 積留数は厳密。構造カウンター m=80..86 はライブ照合済み
+  （9 チェック全点 PASS・m=87..100 は実行中）。
