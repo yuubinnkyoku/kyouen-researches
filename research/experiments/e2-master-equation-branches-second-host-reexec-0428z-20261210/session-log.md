@@ -53,4 +53,6 @@
 
 ## Post-push record
 
-- [TO BE FILLED AFTER PUSH]
+- Push commit: 031d442e687c5480ec653a31c4d5d038a35daf3b (18 files: 17 kit + companion log research/log/2026-12-10-e2-master-equation-branches-second-host-reexec.md).
+- Fetch-back verification (batch M4): 18/18 byte-exact vs local staging AND 18/18 git blob sha1 MATCH vs fetch meta. No push-artifact newline loss this time (unlike the original kit).
+- This MANIFEST repin: session-log.md updated with this record, MANIFEST-sha256.txt session-log entry repinned in the same commit.
