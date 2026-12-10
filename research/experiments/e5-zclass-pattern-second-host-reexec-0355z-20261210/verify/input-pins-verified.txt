@@ -1,0 +1,27 @@
+# e5 second-host re-exec: staging pin verification (zero-transcription)
+# Host: sandbox host 2 (non-mount), 2026-12-10 ~03:47Z, fetched from main @ a1e37aea
+# Transport: github_app.get_file_contents -> file_system.write_file, then
+# git blob SHA-1 recomputed locally and compared with the GitHub API blob sha.
+
+== e5 kit files staged from research/experiments/e5-zclass-pattern-20261209 ==
+MANIFEST-sha256.txt           ea35b847816003da409297c6ca4534a97e3f37db  MATCH
+README.md                     3ea79339988308cde29e6088309334775d06fc22  MATCH
+scripts/e5_zclass_pattern.js  9095e269e26a7a6a478e3fcccbd7241052f5f27a  MATCH
+output/run1/e5.log            3ba97e8fa9f7297684a9bf25e9d9503b889482b7  MATCH
+output/run2/e5.log            3ba97e8fa9f7297684a9bf25e9d9503b889482b7  MATCH
+git-blob SHA-1: 5/5 MATCH
+
+== published kit MANIFEST cross-check (staged bytes) ==
+scripts/e5_zclass_pattern.js  sha256 cf6e7e5a02e103165062f8a00af8220aec9e158b6df40610f918880442f8c320  == MANIFEST pin
+README.md                     sha256 6a81d9637babe269293920d51659ccecda95d3518e44ade729a06ff936096820  == MANIFEST pin
+output/run1/e5.log            sha256 50462d03ba5de849a4f1a22577d7683715d2361bdaf132e80332f7aaaf74f02c  == MANIFEST pin
+output/run2/e5.log            sha256 50462d03ba5de849a4f1a22577d7683715d2361bdaf132e80332f7aaaf74f02c  == MANIFEST pin
+
+== dependency inputs (already staged and pinned for the e4 re-exec, same bytes) ==
+e3 kit: 7 files (branches_110.txt, analysis.log, search-1..5.log)
+  git-blob 7/7 MATCH, sha256 pins 7/7 MATCH (see the e4 re-exec kit's
+  verify/input-pins-verified.txt; the e5 S0 gate re-verified all 7 in-run)
+e4 kit: output/run1/e4.log sha256 ab8eb2bd46d27c09c4d797c7d12a9ae23a393abcb0cb9db08645d4a8dc2e2039
+  git-blob 71c9f1566c48a44535155c0adf180295fe8c267b MATCH, e5 S0 [PIN OK] in-run
+
+TOTAL: 5/5 kit git-blob MATCH + 8/8 in-run S0 pins OK (7 e3 + e4.log)
