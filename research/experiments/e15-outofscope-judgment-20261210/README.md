@@ -721,3 +721,165 @@ verdicts are NOT consumed; WIN/LOSS adjudication is chain-owner-only.
 pn/dn and solved counts are not distances or outcomes. check.py/build.py
 not run (no repo checkout in this environment; standing disclosure).
 Author computer unreachable this session.
+
+## Amendment 8 (e17 flat typed-array stride driver: judgeable per-cycle lambda ceiling ~1.5G -> ~7-10G)
+
+The wave-6 census triage left two judgeable-class branches whose per-cycle
+lambdas exceed the e16 stride-storage limits: pos(471745,99793) (wave-6f;
+cycles #1/#2 lam 2,837,600,688 / 2,837,594,306, classes 4284) and
+neg(1338397,1020548) (wave-6g; cycle#1 lam 1,107,293,354 with 72/3857
+groups on it, cycle#2 lam 1,107,303,702, classes 3888). The e16 driver's
+per-slot memory (~NU*96+80 B) caps the judgeable per-cycle lambda at ~1.5G
+under the 1.09 GB cgroup limit, so the stride storage itself had to shrink
+before these branches could be judged.
+
+- `scripts/make_e17_driver.py` (NEW, sha256
+  4b4beb33046a8ffa83bf88f15b6cb8605b48391e26eefaa3369ab19584c55367):
+  generates `scripts/e15_block_flat.js` (sha256
+  fc195572168582511094ab41226f4489c0601e155669eff65c7fb1362f83c7f2,
+  11,864 B) and `scripts/e17_main_resume.js` (sha256
+  ea7e94d180370cc6a1f8488077d842e61fd968d19a90dda47cee77ccaf627bcb,
+  21,228 B) from the sha256-pinned e15_block.js (8bb8b321) +
+  e16_main_resume.js (76c825ce) via three exact-match replacements
+  (R6a/R6b/R6c): strideCP[t] = Int32Array(cap*4) (matrix entries are
+  residues mod l, exact in Int32), snapP/snapQ = Float64Array(cap)
+  (reduced CF states satisfy |hp| <= s < 2^53 and 1 <= hq <= 2s+2 < 2^53,
+  so the Number()/Float64 round-trip is exact; max D = 9.46e23), cap
+  doubling from 16 slots. Per-slot memory NU*16+16 B vs e16's
+  ~(NU*96+80) (~1/6). The only consumer is e15CPat; the e16 checkpoint
+  format is unchanged (cyc is not serialized; resume re-walks
+  deterministically from the reduced entry state), so e16 checkpoints
+  remain loadable by the e17 driver.
+- Three-stage verification, all PASS:
+  - e17test (`make_e17test.py` + `my_sections_e17test.js` -> bundle
+    694074f3..., 90,598 B, not pushed): reproduces the published e16test
+    stdout (7b46ee47) and both checkpoints (37d4d0cd / 2f171672)
+    byte-identically, including the T4 kill+resume equivalence gates and
+    the full S0-S7 regression under the flat block (E11_TOTAL_BAD=0,
+    census 95/95).
+  - e17s1 (`make_e17s1.py` + `my_sections_s1only.js` -> bundle
+    9f65201c..., 88,281 B, not pushed): S1 57/57;
+    `output/e17s1/e17s1.log` (a44419f9) lines 1-135 are byte-identical to
+    the published wave-6a run9 (a1dbbadd) through maxlam 808,482 = 789
+    slots, exercising >= 6 snapCap doublings in production.
+  - e17w6b full-judgment cross-check (`make_e17w6b.py` -> bundle
+    c14f1ba3..., 91,836 B, not pushed):
+    `output/e17w6b-crosscheck/e17w6b-crosscheck.log` (910ce79f) is
+    byte-identical to the published wave-6b run11/run12 pair (all W
+    fields, six per-cycle census lines, S1 57/57, E15_TOTAL_BAD=0), and
+    the trimmed stderr diag is byte-identical to
+    data/wave6b-stream-diag.txt (fb17dfe7).
+- NU probe (`make_e17probe.py` + `my_sections_probe.js` -> bundle
+  7be73b0f..., not pushed): w6f NU=4 (80 B/slot), w6e NU=5, w6g NU=6,
+  w6b NU=4, w6c NU=5 (classes 4284/7344/3888/1782/14688). At cap 6G every
+  walk is <= ~656 MB + baseline ~250 MB < the 1.09 GB cgroup limit, so
+  the judgeable per-cycle lambda ceiling moves ~1.5G -> ~7-10G.
+- Planned use: the w6f/w6g judgments run under E15_WALK_CAP=6000000000
+  with the Amendment 6 inter-cycle checkpoint/resume protocol
+  (my_sections_w6f.js / my_sections_w6g.js + make_e17w6f.py /
+  make_e17w6g.py, published with those runs' amendments).
+
+11x11 empty-board outcome: UNKNOWN. This amendment changes no verdict;
+verdicts are NOT consumed; WIN/LOSS adjudication is chain-owner-only.
+pn/dn and solved counts are not distances or outcomes. check.py/build.py
+not run (no repo checkout in this environment; standing disclosure).
+Author computer unreachable this session.
+
+## Amendment 9 (wave-6f judgment: pos(471745,99793) exact neither 346; neither-orbit bound 10,326 -> 8,528)
+
+The first e16-class branch is judged. pos(471745,99793) (classes 4,284,
+boundD3 2,144) has exactly 4 cycles, all under the 6G e17 walk cap:
+lam 2,837,600,688 (1,442 groups / 1,458 classes, events 0),
+2,837,594,306 (1,280 / 1,296, events 1), 1,418,814,621 (786 / 810,
+events 0), 1,418,759,051 (696 / 720, events 0); Sigma-lam
+8,511,168,666 steps, 4,204 groups assigned, all 4,284 classes judged.
+
+- `scripts/make_e17w6f.py` (NEW, sha256
+  9f3a4cd9dfe9d9f76eb2c01218f143d8241a321f56ed8e337a331aa4134126d7) +
+  `scripts/my_sections_w6f.js` (NEW, sha256
+  480869d2b7941e01e4a2ff1132d41ce7713810b50f4593bbe723ae39a249d6bf):
+  single-branch S2 with the Amendment 6 checkpoint/resume opts (dir
+  e16-ckpt-w6f-run1, E16_RESUME, optional E16_BUDGET; S3 asserts the
+  published wave-6b baseline chain e15WBound===2144, remaining===6646)
+  -> `e17w6f_wave6f.js` (bundle sha256
+  2680d4b176ff6c21d5bbe3587ddc9f053d89646aaa84ed84651fe1d167ceadbe,
+  93,080 B, not pushed; regenerated byte-identically by the pinned
+  five-input splice).
+- `scripts/make_e17w6f_pair.py` (NEW, sha256
+  369962fca7aee10cd394d840fbd83482a8c1462796be8161f6af48d3ea83c1ad) +
+  `scripts/my_sections_w6f_pair.js` (NEW, sha256
+  f4816f09ccf879411bd046109df9d2258f44a4947089389eb38278e373e3824f):
+  identical sections with ckpt dir e16-ckpt-w6f-pair -> `e17w6f_pair.js`
+  (bundle sha256
+  89c7a053315f6bc5f15c7fa7c5c86ac6530b564cdb6883e5bc4b90b34af948f6,
+  93,080 B, not pushed), the byte-pair re-execution driver.
+- Run history (Amendment 6 protocol in production; 1 cycle = max loss
+  unit): run1 and run2 were killed by environment resets mid-cycle
+  (run2 completed cycles #1/#2 before dying; its log was lost to the
+  reset, the checkpoint survived). run3 (E16_RESUME=1 from
+  cyclesDone=2) re-walked cycle#3 from the reduced entry state
+  deterministically and completed the branch: cycles #3/#4 landed
+  lam 1,418,814,621 / 1,418,759,051, checkpoint complete=true,
+  cyclesDone=4, assigned=4,204, unresJudged=0. A concurrent sibling
+  execution of this same lane completed the branch independently
+  from the older cyclesDone=1 checkpoint (re-walking cycle#2 as
+  well); its stdout is byte-identical (the published e15.log sha
+  matches both generations) and its four cycle lambdas and judgment
+  fields are identical on every digit.
+- `output/w6f-run3/e15.log` (NEW, sha256 see MANIFEST): S1 57/57,
+  W pos(471745,99793) classes=4284 DEAD=918 live=3168 hardFpp=2242
+  D2=98 D3=0 boundD3=2144 | pl=504 census main=78 flip=78 both=2
+  neither=346 unreal=2664 | maxlam=2837600688 maxwin=5675201523
+  unres=0 constr=1 constrSkip=503 diffAlg=0/0, E15_TOTAL_BAD=0.
+  `output/w6f-run3/pos_471745_99793_.e16ckpt.json` (NEW): the
+  complete=true audit checkpoint (cyclesDone=4, assigned=4,204,
+  neitherConstr=0, counts prinLive=504 unreal=2664 catMain=78
+  catFlip=78 catBoth=2 catNeither=346 constr=1 constrSkip=503).
+  `output/w6f-run3/w6f-run3-stream-diag.txt` (NEW): the untrimmed
+  stderr stream diagnostics of the sibling-generation run3 (resumed
+  from cyclesDone=1; no UNDICI banner lines on this launch path) -
+  the `[e16 ...] resumed:` line plus the cycle #2/#3/#4 stream lines
+  (cycle#1 predates that generation's checkpoint; its lambda is in
+  the census jsonl and in the W line's maxlam). All values identical
+  to the primary generation, and byte-identical to the pair's diag
+  (both generations resumed from cyclesDone=1).
+- Byte-pair: `output/w6f-pair/e15.log` (NEW, re-execution in
+  e16-ckpt-w6f-pair: cycle#1 walked by the first pair attempt
+  20:33-21:03Z, cycles #2/#3/#4 re-walked after the environment
+  reset killed that attempt mid-cycle#2 - E16_RESUME=1 from
+  cyclesDone=1) is byte-identical to output/w6f-run3/e15.log
+  (sha256 70cb68f3...), its checkpoint
+  `output/w6f-pair/pos_471745_99793_.e16ckpt.json` is byte-identical
+  to the run3 checkpoint (same sha256 b46f5b96...: same assigned key
+  list in the same deterministic order, same counts, complete=true),
+  and its stderr diag is byte-identical to the published run3 diag
+  (both generations resumed from cyclesDone=1, sha256 33355d06...).
+  The resumed run and the re-executed pair therefore agree on every
+  output byte across different resume generations, closing the
+  resume-equivalence question for a multi-reset e16-class
+  production run.
+- Cross-implementation checks: cycles #1/#2 lam
+  2,837,600,688 / 2,837,594,306 reproduce the parallel lane's
+  independent lean census exactly (including events=1 on cycle#2 and
+  the 1,442/1,280 group counts); cycles #3/#4 (lam 1,418,814,621 /
+  1,418,759,051) are new facts beyond every published census. Every
+  cycle lambda has now been re-derived by at least two independent
+  processes (run2 + the sibling generation for #1/#2, run3 + the
+  sibling generation + the pair for #3/#4), and the two full
+  completions agree end-to-end (see run history above).
+- `data/w6f-cycle-census.jsonl` (NEW): the four-cycle census in
+  machine-readable form (key, cycle, lam, events, groups, classes).
+- Bound arithmetic (S3, asserted in-run): neither-orbit bound
+  12,764 (wave-4, published) -> 10,966 (wave-6a) -> 10,326 (wave-6b,
+  published) -> 8,528 (wave-6f) = 412 + 730 published exact neither +
+  346 (w6a) + 48 (w6b) + 346 (w6f) + kept boundD3 6,646 (=
+  pos(301729,60817) 896 + pos(2026009,53353) 3,216 +
+  neg(1338397,1020548) 1,770 + neg(2992580,1533781) 474 +
+  pos(639097,575521) 152 + neg(17305348,12046613) 114 +
+  pos(8875105,825266) 24). remaining===6646 asserted.
+
+11x11 empty-board outcome: UNKNOWN. This amendment changes no verdict;
+verdicts are NOT consumed; WIN/LOSS adjudication is chain-owner-only.
+pn/dn and solved counts are not distances or outcomes. check.py/build.py
+not run (no repo checkout in this environment; standing disclosure).
+Author computer unreachable this session.

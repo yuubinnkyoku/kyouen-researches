@@ -169,3 +169,73 @@ computer unreachable (scheduled task execution).
 4. e18 (two-pass mid-cycle checkpoint) stays deferred until a lambda>6G
    triage fact appears.
 
+
+## Session C (~2005Z-): w6f judgment completed (exact neither 346, bound 10,326 -> 8,528); byte-pair launched
+
+1. **Reset recovery.** The ~20:00Z environment reset killed w6f run2
+   mid-cycle#3 (its log was lost with runs/; the e16 checkpoint JSON in
+   the knowledge staging area survived, cyclesDone=2, assigned=2,722).
+   run3 was relaunched with E16_RESUME=1 under the delayed-start
+   protocol (sleep 5 inside setsid nohup) and the
+   `resumed: assigned=2722 cyclesDone=2` line verified; S1 57/57 PASS.
+2. **Cycles #3/#4 (new census territory).** cycle#3 landed 20:22Z:
+   lam 1,418,814,621, 786 groups / 810 classes, events=0; cycle#4
+   landed ~20:26Z: lam 1,418,759,051, 696 groups / 720 classes,
+   events=0. Both are beyond every published census (the parallel
+   lane's lean census covered only cycles #1/#2).
+3. **Completion.** Checkpoint complete=true (cyclesDone=4,
+   assigned=4,204, unresJudged=0, neitherConstr=0); W line:
+   classes=4284 DEAD=918 live=3168 hardFpp=2242 D2=98 D3=0
+   boundD3=2144 | pl=504 census 78/78/2 neither=346 unreal=2664 |
+   maxlam=2837600688 maxwin=5675201523 unres=0 constr=1 constrSkip=503
+   diffAlg=0/0; E15_TOTAL_BAD=0; S3 asserts PASS (e15WBound===2144,
+   remaining===6646). Operative neither-orbit bound 10,326 -> 8,528.
+4. **Sync ping-pong incident (new operational lesson).** A concurrent
+   sibling execution of this same lane resumed the same branch from an
+   older checkpoint state (cyclesDone=1) and independently completed
+   the whole branch: four cycle lambdas, judgment fields, neither=346,
+   bound 8,528, E15_TOTAL_BAD=0 all identical - two independent full
+   completions across different resume generations agree end-to-end.
+   But the persisted-folder sync also ping-pongs file presence: the
+   first byte-pair launch died instantly with MODULE_NOT_FOUND because
+   the sync momentarily removed e17w6f_pair.js, and
+   make_e17w6f_pair.py / my_sections_w6f_pair.js vanished from
+   kit/scripts. Both were reconstructed deterministically
+   (make_e17w6f.py with the pair filenames; my_sections_w6f.js with the
+   ckpt dir replaced) and verified: the reconstruction regenerates
+   e17w6f_pair.js (89c7a053...) byte-identically. The relaunched pair
+   runs from an unsynced scratch copy of the bundle and inputs (logs
+   outside the synced tree; checkpoint dir still in the knowledge
+   area), which removes the launch-time race entirely. A reset in the
+   sibling's sandbox (~20:53Z) killed its own pair attempt; this
+   sandbox's pair survived it.
+5. **Byte-pair.** The re-execution in e16-ckpt-w6f-pair (cycle#1 by
+   the first pair attempt 20:33-21:03Z, lam 2,837,600,688 matching
+   run3; cycles #2/#3/#4 re-walked from the cyclesDone=1 checkpoint
+   after reset #6 killed the attempt mid-cycle#2) is in flight;
+   publication of the wave-6f judgment as Amendment 9 waits for its
+   stdout to come out byte-identical to run3 and its checkpoint
+   field-identical. Reset #6 (~21:05Z) also took this sandbox: the
+   unsynced scratch logs of the first attempt were lost, but every
+   knowledge-staged artifact survived (run3 log sha unchanged
+   70cb68f3 - stdout is resume-generation-invariant, so the
+   sibling-generation merged copy is byte-identical; run3 ckpt
+   complete=true; pair ckpt cyclesDone=1; all staging). The
+   sibling-generation run3 diag replaced the primary-generation diag
+   in runs/ (values identical; the published diag is described as the
+   sibling-generation one).
+6. **Publication order.** Amendment 7 (wave-6c) has still not landed
+   (checked 20:29Z), so this push carries the staged Amendment 8
+   (e17 kit README/MANIFEST/K2039 sixth amendment) together with
+   Amendment 9 (wave-6f judgment), rebased onto the then-current
+   main; main was re-checked for a sibling Amendment 9 immediately
+   before pushing.
+
+## Epistemic state (Session C)
+
+11x11 empty-board outcome: UNKNOWN. The wave-6f judgment shrinks the
+neither-orbit bound only; it decides no game outcome. verdicts are NOT
+consumed; WIN/LOSS adjudication is chain-owner-only; pn/dn and solved
+counts are not distances or outcomes. check.py/build.py not run (no
+repo checkout in this environment; standing disclosure). Author
+computer unreachable (scheduled task execution).

@@ -223,3 +223,110 @@ WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行 (repo checko
 なし・慣例開示)・K2039 は仮番号・パソコン到達不可 (scheduled task 実行)。
 未判定は out-of-scope 8分岐 (kept boundD3 8,790・wave-6a/6b 後。並走
 wave-5r 会計とは独立: そちらは 2062141 を引かない remaining 10,934)。
+
+## amendment 6: e17 flat typed-array stride driver（周期stride格納のフラット化で
+判定可能λ上限 ~1.5G → ~7-10G・w6f/w6g 判定の実行基盤確立）
+
+- **動機（e16格納限界の定量確定）**: wave-6 census トリアージ残る2判定可能
+  分岐 pos(471745,99793)（w6f・周期#1/#2 λ 2,837,600,688/2,837,594,306・
+  4,284類）と neg(1338397,1020548)（w6g・周期#1 λ 1,107,293,354・72/3,857
+  group・周期#2 λ 1,107,303,702・3,888類）は、e16 driver のスロットあたり
+  メモリ（~NU*96+80 B）が 1.09GB cgroup 下で許す判定可能λ上限 ~1.5G を
+  w6f が超えるため、格納方式の縮小が判定の前提条件だった。
+- **e17実装（3置換・R6a/R6b/R6c）**: `make_e17_driver.py`（sha256
+  4b4beb33…）が pin済み e15_block.js (8bb8b321) + e16_main_resume.js
+  (76c825ce) から e15_block_flat.js（fc195572…・11,864B）と
+  e17_main_resume.js（ea7e94d1…・21,228B）を生成。strideCP[t]=
+  Int32Array(cap*4)（mod l 剰余でInt32厳密）・snapP/snapQ=Float64Array(cap)
+  （CF簡約状態は|hp|≤s<2^53・1≤hq≤2s+2<2^53 でFloat64往復厳密・最大
+  D=9.46e23）・cap 16から倍増。NU*16+16 B/slot（e16の~1/6）。消費者は
+  e15CPatのみ・checkpoint形式不変（cyc未serialize・resumeは周期先頭から
+  決定論再歩行）で e16 checkpoint との互換も保持。
+- **3段検証（全部PASS）**: ①e17test: 出版e16test成果物とbyte-identical
+  （stdout 7b46ee47・両checkpoint 37d4d0cd/2f171672・T4 kill+resume
+  ゲート含む・S0-S7全回帰がflat block下でE11_TOTAL_BAD=0・census 95/95）。
+  ②e17s1: S1 57/57・ログ行1-135が出版wave-6a run9 (a1dbbadd) と
+  byte-identical（maxlam 808,482=789 slot・snapCap倍増6回以上を実運転で
+  行使）。③w6b全判定クロスチェック: stdoutが出版run11/run12と
+  byte-identical（910ce79f）・W行全フィールド一致・6周期census行全一致・
+  S1 57/57・E15_TOTAL_BAD=0・trim済みdiagも出版diagとbyte-identical
+  （fb17dfe7・125,635B）。
+- **NU実測（メモリモデル定数）**: w6f NU=4（80B/slot）・w6e NU=5・w6g
+  NU=6・w6b NU=4・w6c NU=5（classes 4284/7344/3888/1782/14688）。cap 6G
+  で全分岐walk ≤656MB+baseline ~250MB < 1.09GB。
+- **出版（part 1・commits 835e0afa+173c5f96）**: scripts 10本 +
+  output/e17s1/e17s1.log (a44419f9) + output/e17w6b-crosscheck/
+  e17w6b-crosscheck.log (910ce79f)。README/MANIFEST は本amendmentと
+  ともに別コミット（Amendment 7（並走wave-6c）載稿後のrebase push）。
+  part 1 pushの末尾改行欠落（stdout capture起因）は @@F:@@END@@ 読み
+  戻しプロトコルで検出・fixup 12/12 git blob sha完全一致で解消済み。
+- **w6f/w6g判定の起動（amendment 6プロトコルの実運転）**: 両分岐を
+  E15_WALK_CAP=6000000000・周期境界checkpoint（ckpt dir
+  e16-ckpt-w6f-run1 / e16-ckpt-w6g-run1・知識領域 staging 内で reset
+  耐性）で実行。S1 57/57 PASS・周期#1 λ は並走census値（w6g
+  1,107,293,354・w6f 2,837,600,688）との一致で交差検証する。完了
+  （complete=true + E15_TOTAL_BAD=0 + S3行）後に byte-pair を別ckpt dir
+  で起動してから判定値をamendment 9/10として出版する。
+
+## amendment 7: wave-6f 判定（pos(471745,99793) exact neither 346・
+neither-orbit 上界 10,326 → 8,528・e16級分岐の最初の完全判定）
+
+- **判定結果（W行・4周期・全4,284類）**: pos(471745,99793) はちょうど4周期
+  λ = 2,837,600,688（1,442 grp / 1,458 cls・events=0）・
+  2,837,594,306（1,280 / 1,296・events=1）・1,418,814,621（786 / 810）・
+  1,418,759,051（696 / 720）。Σλ 8,511,168,666 歩・4,204 group 割当・
+  W行: classes=4,284 DEAD=918 live=3,168 hardFpp=2,242 D2=98 D3=0
+  boundD3=2,144 | pl=504 census 78/78/2/**neither=346** unreal=2,664 |
+  maxlam=2,837,600,688 maxwin=5,675,201,523 unres=0 constr=1
+  constrSkip=503 diffAlg=0/0（constr=1 は non-neither 類・346 は全て
+  厳密census計数・neitherConstr=0）。E15_TOTAL_BAD=0・S3 assert
+  （e15WBound===2144・remaining===6646）PASS。
+- **上界合成**: neither-orbit（クラスレベル）上界 10,326（wave-6b 出版）→
+  **8,528**（= 412 + 730 出版 exact neither + 346 (w6a) + 48 (w6b) +
+  wave-6f 346 + kept boundD3 6,646 = 301729 の 896 + 2026009 の 3,216 +
+  1338397 の 1,770 + 2992580 の 474 + 639097 の 152 + 17305348 の 114 +
+  8875105 の 24）。
+- **実行基盤（amendment 6 プロトコルの実運転・マルチリセット実証）**:
+  run1/run2 は環境リセットで周期途中で殺された（run2 は周期 #1/#2 を
+  完走後に cycle#3 途中で死亡・log はリセットで喪失も ckpt は生存）。
+  run3 は E16_RESUME=1（cyclesDone=2）から決定論再歩行で周期#3を
+  λ=1,418,814,621・周期#4を λ=1,418,759,051 で完走し complete=true
+  （cyclesDone=4・assigned=4,204・unresJudged=0）。**周期境界 checkpoint
+  が実際に2度のリセットを生き延いで7.6日換算8.5G歩の判定を完走した
+  初の e16 級実績**（失損は各リセット時の未完周期のみ・設計通り）。
+- **byte-pair（resume世代を超えた出力等価の実証）**: 別 ckpt dir
+  （e16-ckpt-w6f-pair）での再実行（周期#1 は 20:33-21:03Z の初回
+  attempt・リセット#6で周期#2途中で死亡後、E16_RESUME=1（cyclesDone=1）
+  から周期 #2/#3/#4 を再歩行して 21:52Z に完走）が stdout を run3 と
+  **byte-identical**（両方 sha256 70cb68f3…）で再現し、checkpoint も
+  **byte-identical**（両方 b46f5b96…・assigned key 列が決定論的同一
+  順序・counts・complete=true まで完全一致）・stderr diag も byte-identical
+  （33355d06…・両世代とも cyclesDone=1 resume）。異なる resume 世代を
+  経た実行結果が全出力バイトで一致し、e16級（λ>2G・4周期・4,284類）に
+  おける kill+resume プロトコルの等価性が実証された。
+- **交差検証**: 周期 #1/#2 の λ・events・group数は並走 lean census
+  （出版 7f8f1f00）と全桁一致。周期 #3/#4（1,418,814,621 /
+  1,418,759,051）は**既存の全 census の範囲を超える新規事実**。
+  さらに並走実行（同一レーンの毎時実行・別sandbox）が古い ckpt 状態
+  （cyclesDone=1）から**分岐全体を独立完走**し、4周期λ・判定値
+  （neither=346・上界8,528・E15_TOTAL_BAD=0）まで全桁一致
+  （resume世代が異なる2つの独立完走がend-to-endで一致）。
+- **出版物**: scripts 4本（make_e17w6f.py 9f3a4cd9…・my_sections_w6f.js
+  480869d2…・make_e17w6f_pair.py 369962fc…・my_sections_w6f_pair.js
+  f4816f09…）+ output/w6f-run3/（e15.log・ckpt・stream diag）+
+  output/w6f-pair/（同3点）+ data/w6f-cycle-census.jsonl（4周期の
+  機械可読census）。bundle は e17w6f_wave6f.js 2680d4b1…・
+  e17w6f_pair.js 89c7a053…（いずれも kit scripts から再生成
+  byte-identical・未push）。
+- **残り未判定（w6f 完了後）**: neg(1338397,1020548) 1,770（w6g・
+  実行中・cycle#1/#2 λ 1,107,293,354/1,107,303,702 は census一致済み・
+  残り~51周期）+ neg(2992580,1533781) 474 + pos(639097,575521) 152
+  （並走census済み・所有者確認要）+ neg(17305348,12046613) 114 +
+  pos(8875105,825266) 24 + wave-6c候補 pos(301729,60817) 896 +
+  pos(2026009,53353) 3,216（並走レーン判定取得中）。
+
+エピステミック状態: 11×11 空盤は UNKNOWN のまま。本amendmentは
+neither-orbit 上界の縮小のみで勝敗を意味しない。verdicts 不消費・
+WIN/LOSS 裁定は chain owner 専限・pn/dn や solved 数は距離でも勝敗でも
+ない・check.py/build.py 未実行（repo checkout なし・慣例開示）・
+パソコン到達不可（scheduled task 実行）。
