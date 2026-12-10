@@ -1,0 +1,19 @@
+Determinism check: h34-saturation second-host re-exec (0622z, 2026-12-10)
+
+Executed twice on a fresh host from a pin-verified staging (5/5 source git
+blob SHA-1 exact; see staging-pins.txt).
+
+1. h34.json (the artifact, written by run.py):
+   run1 == run2 == published BYTE-IDENTICAL, sha256
+   e46a45ed785dfb0b8e07c42bac4d39907f6d26cf66965df9fb8fcf4f6fdb0c2a
+   (8,170 bytes; README pin). Both runs' copies are shipped.
+
+2. run.py stdout (run.log): run1 == run2 RAW byte-identical (no timing tokens
+   in the output; the "wrote <path>" line embeds the staging path, identical
+   across runs; disclosed). ~0.6 s per run.
+
+3. herm.py geometry self-test (q = 2, 3): exit 0 both runs; herm.log
+   run1 == run2 RAW byte-identical.
+
+4. unittest: 15/15 OK in both runs (exit 0); logs differ only in the final
+   "Ran 15 tests in X.XXXs" wall-clock line (0.765s vs 0.746s).
