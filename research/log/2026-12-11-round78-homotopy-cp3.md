@@ -84,3 +84,48 @@ driver. This round's tests load `run.py` by path under a unique module name.
   four-dimensional PL Poincaré conjecture.
 * The other boards at `q = 5` and `q = 7` are untouched by this round; so is
   `W(3,4)` and `H(3,9)`.
+
+## Audit of round 76, and the corrections
+
+A time-boxed adversarial audit of K2079/K2080 (round 76) returned twelve
+findings. Six were major and all six are now fixed:
+
+* **K2080's title was false.** It said "all 37,084 links are spheres in
+  dimension at most 4"; 40 of them are dimension 5 and were a conditional
+  verdict. The title and claim 1 now say 37,044 links for `dim σ ≥ 1` and name
+  the 40 vertex links as the exception.
+* **The census sentence counted the wrong set.** It quoted the 37,084 breakdown
+  (including `smale_dim5: 40`) as evidence for a claim about 37,044 links, and
+  counted the 40 as "no failures" although their sphere status was then open.
+  Corrected.
+* **`certify_sphere` returned `sphere=True` for dimension 5.** Smale also needs
+  `H₂(L;Z) = 0`, which round 76 did not have. It now returns `sphere=None`,
+  `conditional=True`, and the artifact carries `link_census.conditional` with
+  the 40 faces. Proven verdicts are unchanged; the SHA pin moved from
+  `008d2199…` to `7ea6810c…` in both items and the test.
+* **K2079 called the 27-vertex link a sphere.** True now (K2090), unsupported
+  then. The text marks the conditionality and names K2090.
+* **`join_exact` is tautological at rank 1**, which is exactly where it was
+  quoted (both `M` and `Δ` have one factor). The text now says so and points at
+  the informative datum, the minimal-non-face counts 330 and 240. The misnamed
+  `test_join_check_rejects_a_false_split` is renamed and documents the
+  tautology instead.
+* **The five join-prime types rest on representatives.** The classes hold up to
+  8,640 and 6,480 members, and the `4/8` class shares its f-vector `(8,18,12)`
+  with `ΣC₆`, which has join rank 2 — so one suspension among the 6,480 would
+  break that table row. The title and aliases now say "representatives", and
+  the limitation is stated as being *inside* the claim, not outside it.
+
+Also fixed: the alias asserting an unproven "iff"; the missing supersession
+link from K2080 to K2090; the test count (27); the undefined type label; the
+`Δ` vs `M` face-count convention; and the "two spheres sharing one vertex"
+fixture, which was two triangles and failed purity rather than the vertex
+connectivity it was named for. Added controls that actually reach the
+`freedman_dim4` and `smale_dim5` verdicts (`∂Δ⁵` and `∂Δ⁶`), and the negative
+controls now assert *which* branch they reach.
+
+Left open, stated rather than papered over: the per-link join rank for all
+37,084 links (the link construction is `O(|faces|)` per call, so this needs an
+indexed link builder first), and controls for the `homology_fails`,
+`pi1_fails` and `link_fails` branches. The `not_orientable` branch is not
+reachable from small fixtures at all, and the test now records why.

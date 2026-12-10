@@ -330,7 +330,8 @@ def certify_sphere(faces, memo=None, depth=0):
     for v in vertices(fs):
         r = certify_sphere(link(fs, (v,)), memo, depth + 1)
         sub.append((v, r["kind"], r["sphere"]))
-    bad = [v for v, k, s in sub if not s]
+    bad = [v for v, k, s in sub if s is False]
+    out["link_conditional"] = [v for v, k, s in sub if s is None]
     out["link_kinds"] = sorted({(k, s) for _, k, s in sub})
     if bad:
         out.update(kind="link_fails", sphere=False,
@@ -353,9 +354,16 @@ def certify_sphere(faces, memo=None, depth=0):
         out.update(kind="freedman_dim4", sphere=True,
                    reason="closed 4-manifold, homology S^4, pi_1 = 1 (Freedman)")
     else:
-        out.update(kind="smale_dim%d" % dim, sphere=True, torsion_open=True,
-                   reason="closed %d-manifold, homology S^%d, pi_1 = 1 (Smale); "
-                          "torsion above p = 97 is not excluded" % (dim, dim))
+        # Conditional verdict, not a sphere proof: Smale needs H_2 = 0, and the
+        # integral homology here is only known modulo p <= 97.  `sphere` is
+        # None so that neither this function's callers nor the artifact can
+        # read a proven sphere out of it.
+        out.update(kind="smale_dim%d" % dim, sphere=None, conditional=True,
+                   torsion_open=True,
+                   reason="closed %d-manifold with pi_1 = 1 and homology S^%d "
+                          "modulo p <= 97; Smale also needs H_2(L;Z) = 0, which "
+                          "is not known integrally, so the verdict is "
+                          "conditional" % (dim, dim))
     memo[key] = out
     return out
 

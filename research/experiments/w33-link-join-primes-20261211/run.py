@@ -63,13 +63,16 @@ def certify_all_links(faces, facets, memo):
                 by_face.setdefault(sub, set()).add(tuple(x for x in qs if x not in rest))
     kinds = {}
     failures = []
+    conditionals = []
     for face, fac in by_face.items():
         rec = J.certify_sphere(J.faces_of(fac), memo)
         key = "%s:%s" % (rec["dim"], rec["kind"])
         kinds[key] = kinds.get(key, 0) + 1
-        if not rec["sphere"]:
+        if rec["sphere"] is False:
             failures.append({"face": list(face), "kind": rec["kind"]})
-    return len(by_face), kinds, failures
+        elif rec["sphere"] is None:
+            conditionals.append({"face": list(face), "kind": rec["kind"]})
+    return len(by_face), kinds, failures, conditionals
 
 
 def main():
@@ -109,9 +112,11 @@ def main():
     arts["checks"].append("link multiplicities sum to 37084")
 
     print("stage: certify every link", flush=True)
-    n_links, link_kinds, link_failures = certify_all_links(faces, facets, memo)
+    n_links, link_kinds, link_failures, link_conditions = certify_all_links(
+        faces, facets, memo)
     arts["link_census"] = {"links": n_links, "by_kind": link_kinds,
-                          "failures": link_failures}
+                          "failures": link_failures,
+                          "conditional": link_conditions}
     assert n_links == 37084, n_links
     assert not link_failures, link_failures[:3]
     arts["checks"].append("all %d links certified, 0 failures" % n_links)

@@ -1,6 +1,6 @@
 ---
 id: K2080
-title: "M(W(3,3)) の全リンク 37,084 個は dim ≤ 4 で球面（dim ≤ 2 は初等、dim 3 は Poincaré、dim 4 は位相圏の Freedman）なので、M は 40 頂点を除くすべての点で位相 6 多様体である。頂点リンク 1/27（27 頂点・504 facet）は単連結な 5 次元位相多様体で、Z/p（p ≤ 97）では S⁵ の homology を持ち、H₂(L;Z) = 0 ならば Smale により M 全体が位相 6 多様体になる"
+title: "M(W(3,3)) の dim ≥ 1 の面のリンク 37,044 個は dim ≤ 4 の球面（dim ≤ 2 初等・dim 3 Poincaré・dim 4 位相 Freedman）なので M は 40 頂点を除くすべての点で位相 6 多様体である。dim 5 の頂点リンク 40 個は当時 Z/p（p ≤ 97）で S⁵ の homology までで、Smale の H₂ = 0 が条件だった（K2090 が証明して解消）"
 kind: proposition
 status: proved
 topics: [geometry, verification]
@@ -8,7 +8,7 @@ aliases:
 - "M(W(3,3)) is a topological 6-manifold off its 40 vertices"
 - "every link of M(W(3,3)) of dimension at most 4 is a sphere"
 - "the vertex link of M(W(3,3)) is a simply connected 5-manifold whose homology is that of S^5 over every p <= 97"
-- "M(W(3,3)) is a topological 6-manifold iff H_2 of its vertex link vanishes"
+- "M(W(3,3)) is a topological 6-manifold if H_2 of its vertex link vanishes (now unconditional, K2090)"
 - "M(W(3,3)) は頂点以外では位相 6 多様体"
 - "頂点リンクの H₂ だけが位相多様体性の障害"
 relations:
@@ -24,6 +24,9 @@ relations:
 - type: related
   target: K2067
   note: "M の最上位自己交差 ι = −1 と単連結性。本項は M を位相多様体として扱える範囲を確定させ、p₁ 以外のデータが CP³ と一致することを背景にする"
+- type: related
+  target: K2090
+  note: "本項の唯一の穴（頂点リンクの H₂(L;Z)）を K2090 が全リンクの整数 SNF で閉じ、M を無条件の閉位相 6 多様体にした。本項の条件付き部分はそちらで置き換えて読む"
 artifacts:
 - path: research/experiments/w33-link-join-primes-20261211/joinprime.py
   role: solver
@@ -33,19 +36,19 @@ artifacts:
   note: "9 型の代表について dim・f-vector・homology・π₁・join 分解・証明器の判定・25 素数の torsion scan を artifact に書き、リンク鎖を列挙する"
 - path: research/experiments/w33-link-join-primes-20261211/output/joinprime.json
   role: data
-  note: "1/27 の証明器は kind smale_dim5・torsion_open true、2/18 は freedman_dim4、3/12 と 3/8 は poincare_dim3、4/8・4/6 は surface、5/4・5/5 は cycle、6/2 は S0。sha256 008d2199a11ddbdee66cfcbf0a750d6a13afe02c0b049d8438be75e1dbd990bf"
+  note: "1/27 の証明器は kind smale_dim5・sphere None（条件付き）・torsion_open true、2/18 は freedman_dim4、3/12 と 3/8 は poincare_dim3、4/8・4/6 は surface、5/4・5/5 は cycle、6/2 は S0。sha256 7ea6810c4b85da7f77598cf197c687483c5e2470d1c124517c606e927be5ed36"
 - path: research/experiments/w33-link-join-primes-20261211/test_joinprime.py
   role: verifier
-  note: "24 tests。球面証明器の正負 control（torus・RP²・単体・頂点共有 2 球面を拒否）と、artifact の証明器 kind・リンク鎖・多重度の pin"
+  note: "27 tests。球面証明器の正負 control（torus・RP²・単体・頂点共有 2 球面を拒否）と、artifact の証明器 kind・リンク鎖・多重度の pin"
 ---
 
 # 命題
 
 `M = M(W(3,3))` は 40 点に台を持ち、面は cap（pairwise non-collinear な点集合）で、2880 個の 7-cap が生成する 6 次元複体である。以下を主張する。
 
-1. `M` の**すべての face `σ` について、dim σ ≥ 1 ならば `lk(σ)` は球面**である。これは 37,084 個の link すべてを個別に証明器にかけて確かめた（種類ごとの代表ではない）：内訳は `S⁰` 10,080・cycle 13,824・surface 9,360・Poincaré 3,240・Freedman 540・Smale 40、失敗 0。
+1. `M` の face `σ` で **dim σ ≥ 1** のもの（37,044 個）について `lk(σ)` は球面である。37,084 個の link すべてを個別に証明器にかけた（種類ごとの代表ではない）うちのこの部分で、内訳は `S⁰` 10,080・cycle 13,824・surface 9,360・Poincaré 3,240・Freedman 540、失敗 0。残る 40 個は dim σ = 0（頂点）のリンクで、dim 5 だからこの主張の範囲外であり、当時は Smale の H₂ = 0 を条件とする判定だった（下の 3 と K2090 を見よ）。
 2. したがって **`M` は 40 頂点を除くすべての点で位相 6 多様体**である。
-3. 頂点リンク `L = 1/27`（27 頂点・504 facet）は閉・単連結・orientable な 5 次元位相多様体で、`H_*(L;Z/p) ≅ H_*(S⁵;Z/p)` が 25 素数 `p ≤ 97` で成り立つ。整係数で `H_*(L;Z) ≅ H_*(S⁵;Z)` は未決だが、`H₂(L;Z) = 0` ならば Smale により `L ≅ S⁵`、ゆえに `M` は位相 6 多様体である。
+3. 頂点リンク `L = 1/27`（27 頂点・504 facet）は閉・単連結・orientable な 5 次元位相多様体で、`H_*(L;Z/p) ≅ H_*(S⁵;Z/p)` が 25 素数 `p ≤ 97` で成り立つ。整係数で `H_*(L;Z) ≅ H_*(S⁵;Z)` は本項の時点では未決で、`H₂(L;Z) = 0` ならば Smale により `L ≅ S⁵`、ゆえに `M` は位相 6 多様体である。**K2090 がこの `H₂ = 0` を（実際には全リンクの整数球面性を）証明したので、条件は解消している。**
 
 # リンク次元の梯子
 

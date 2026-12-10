@@ -1,15 +1,15 @@
 ---
 id: K2079
-title: "M(W(3,3)) のリンク 9 型は join 分解で 3 つの非自明な S⁰-join（16-cell・八面体・C₄）と S⁰ 自身と 5 つの join-prime 型に分かれる。round 71 が懸垂で決められなかった 5 型はちょうど join-prime 型である。join 分解は最小非面から canonical に定まり、多重度の和は 37,084 で f-vector と層ごとに一致する"
+title: "M(W(3,3)) のリンク 9 型の代表は join 分解で 3 つの非自明な S⁰-join（16-cell・八面体・C₄）と S⁰ 自身と 5 つの join-prime 型に分かれる。round 71 が懸垂で決められなかった 5 型はちょうど join-prime 型である。join 分解は最小非面から canonical に定まり、多重度の和は 37,084 で f-vector と層ごとに一致する"
 kind: computation
 status: computed
 topics: [geometry, verification]
 aliases:
 - "the canonical join factorization of a simplicial complex is read off its minimal non-faces"
-- "the five non-suspension link types of M(W(3,3)) are exactly its five join-prime types"
-- "M(W(3,3)) has nine link types: three nontrivial joins, S^0, and five join-primes"
+- "the five non-suspension link types of M(W(3,3)) are exactly its five join-prime types (representatives; per-link join rank is open)"
+- "the nine f-vector classes of links of M(W(3,3)) split, for their representatives, into three nontrivial joins, S^0, and five join-primes"
 - "the join rank is an invariant of the triangulation, finer than the f-vector"
-- "Delta(W(3,3)) and M(W(3,3)) are themselves join-prime"
+- "Delta(W(3,3)) and M(W(3,3)) have one join factor each (the reconstruction check at rank one is the identity)"
 - "M(W(3,3)) のリンクは join 分解で 3 つの非自明 join と 5 つの prime に分かれる"
 - "join 分解は最小非面から定まる canonical な不変量"
 relations:
@@ -31,10 +31,10 @@ artifacts:
   note: "駆動。9 型の代表を f-vector で群別し、多重度・join 因子・join 再構成の完全一致・homology・π₁・証明器の判定を artifact に書く"
 - path: research/experiments/w33-link-join-primes-20261211/output/joinprime.json
   role: data
-  note: "9 型の全データとリンク鎖、Δ と M の join 分解。sha256 008d2199a11ddbdee66cfcbf0a750d6a13afe02c0b049d8438be75e1dbd990bf、2 回連続実行で byte 一致"
+  note: "9 型の全データとリンク鎖、Δ と M の join 分解。sha256 7ea6810c4b85da7f77598cf197c687483c5e2470d1c124517c606e927be5ed36、2 回連続実行で byte 一致"
 - path: research/experiments/w33-link-join-primes-20261211/test_joinprime.py
   role: verifier
-  note: "24 tests。16-cell・八面体・C₄・C₅・単体境界・C₆ の join 分解、最小非面の完全性の brute force 照合、torus/RP²/三角形/頂点共有 2 球面の拒否、RP² の非 orientability、artifact の数値の pin"
+  note: "27 tests。16-cell・八面体・C₄・C₅・単体境界・C₆ の join 分解、最小非面の完全性の brute force 照合、torus/RP²/三角形/頂点共有 2 球面（2 つの四面体境界が 1 頂点を共有）の拒否、RP² の非 orientability、dim 4 の freedman_dim4 と dim 5 の条件付き判定、artifact の数値の pin"
 ---
 
 本項は 2 部構成である。第 1 節の canonical join 分解定理は**証明**（quantification は全有限複体）で、`proposition`/`proved` に相当する。第 2 節以降の 9 型 census・リンク鎖・join-prime の同定は**有限計算**であり、front matter の `kind: computation` / `status: computed` はその計算部分に合わせてある。
@@ -60,7 +60,7 @@ artifacts:
 
 # 9 型
 
-`M` は 39,964 faces、facet は 7 点集合 2,880 個。`k`-face の link は `5−k` 次元なので、型の次元は face の次元を決める（逆は一対一ではない：次元 3・2・1 には型が 2 つずつある）。
+`M` は 39,964 faces、facet は 7 点集合 2,880 個。dim σ = k の面の link は `5−k` 次元なので、型の次元は face の次元を決める（逆は一対一ではない：次元 3・2・1 には型が 2 つずつある）。型ラベル `a/b` は `|face| / |V(link)|` で、表の `dim` 列は **link の次元**（`= 5 − (|face| − 1)`）である。
 
 | 型 | dim | 頂点 | facet | 多重度 | join 因子 | 読み |
 |:--|--:|--:|--:|--:|:--|:--|
@@ -82,7 +82,7 @@ f₁ = 540 = 540             f₂ = 3240 = 2880 + 360
 f₃ = 9360 = 6480 + 2880    f₄ = 13824 = 8640 + 5184
 ```
 
-**round 71 が懸垂で決められなかった 5 型（27・18・12 頂点の球面、8 頂点 `S²`、`C₅`）は、ちょうど 3 頂点以上の join-prime 型である。** `6/2` は `S⁰` 自身で、join 因子 1 個（`S⁰` は 2 因子の join ではない）。したがって「分解できない」のではなく「分解の軸が懸垂ではなかった」のであり、5 型は join に関して prime な局所模型である。
+**round 71 が懸垂で決められなかった 5 型（27・18・12 頂点、8 頂点 `S²`、`C₅`）は、ちょうど 3 頂点以上の join-prime 型である。** 18・12 頂点は当時すでに球面（dim 4 は Freedman、dim 3 は Poincaré）だったが、27 頂点は `H₂(L;Z) = 0` を条件とする判定で、球面性そのものは K2090 が閉じた。 `6/2` は `S⁰` 自身で、join 因子 1 個（`S⁰` は 2 因子の join ではない）。したがって「分解できない」のではなく「分解の軸が懸垂ではなかった」のであり、5 型は join に関して prime な局所模型である。
 
 # リンク鎖
 
@@ -101,10 +101,10 @@ f₃ = 9360 = 6480 + 2880    f₄ = 13824 = 8640 + 5184
 
 # cap complex 自身は join-prime
 
-`Δ(W(3,3))`（40,055 faces・2,970 facets）も `M`（39,964 faces・2,880 facets）も join rank 1、因子は 40 点全体 1 個で再構成は完全一致（最小非面はそれぞれ 240 個・330 個）。この幾何の join 構造はリンク側だけにある。
+`Δ(W(3,3))`（40,055 faces・2,970 facets。空面を含む数え方で、`M` の 39,964 は含まない）も `M`（39,964 faces・2,880 facets）も join rank 1、因子は 40 点全体 1 個である。ただし **rank 1 では `join_exact` の再構成検査は恒真**（factor が 1 個なら `product` は facet 集合そのもの）なので、ここで情報を持つのは最小非面の個数（それぞれ 240 個・330 個）の方である。この幾何の join 構造はリンク側だけにある。
 
 # 限界
 
 - join 分解は**三角形分割の不変量**であって空間の不変量ではない。`S⁵` の別の三角形分割は prime でありうる。よって本項は「この複体」についての主張で、空間についての主張ではない。
 - `W(3,4)`・`H(3,9)` など他の盤は対象外。`M(Q(4,3))` は多様体でないので同じリンク鎖を持たない。
-- f-vector による群別は代表 1 個の join 分解を全 member に拡張して確かめている（各群 3 個までを実際に再計算）。同じ f-vector で異なる join 型が混ざる可能性は排除していないが、r71 の 9 型と個数が一致する。
+- f-vector による群別は代表 1 個の join 分解を全 member に拡張して確かめている（各群 3 個までを実際に再計算）。同じ f-vector で異なる join 型が混ざる可能性は排除していないが、r71 の 9 型と個数が一致する。**この留保は本項の主張の外側ではなく内側にある**：最大の類は 8,640 個（`5/4`）と 6,480 個（`4/8`）で、とくに `4/8` は K2061 の `ΣC₆`（同じ f-vector `(8,18,12)` で join rank 2）と f-vector が一致するため、6,480 個の中に 1 つでも懸垂が混ざれば表の行が崩れる。全リンクの join rank を 1 個ずつ計算するのは本項ではやっていない（link の構築が 1 回 O(|faces|) で、37,084 回では予算外）。したがって本項の「5 型が join-prime」は**代表についての主張**として読み、全数化は未決である。

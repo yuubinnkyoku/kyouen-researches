@@ -149,6 +149,248 @@
    "4:freedman_dim4": 540,
    "5:smale_dim5": 40
   },
+  "conditional": [
+   {
+    "face": [
+     1
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     11
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     12
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     14
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     21
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     32
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     36
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     0
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     2
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     19
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     20
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     27
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     28
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     34
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     18
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     25
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     30
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     38
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     4
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     17
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     39
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     6
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     13
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     23
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     26
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     8
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     9
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     15
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     22
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     31
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     24
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     29
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     5
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     7
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     16
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     3
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     37
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     33
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     35
+    ],
+    "kind": "smale_dim5"
+   },
+   {
+    "face": [
+     10
+    ],
+    "kind": "smale_dim5"
+   }
+  ],
   "failures": [],
   "links": 37084
  },
@@ -184,6 +426,7 @@
  "types": {
   "1/27": {
    "certificate": {
+    "conditional": true,
     "dim": 5,
     "euler": 0,
     "f_vector": [
@@ -197,6 +440,7 @@
     "faces": 4951,
     "facets": 504,
     "kind": "smale_dim5",
+    "link_conditional": [],
     "link_kinds": [
      [
       "freedman_dim4",
@@ -206,8 +450,8 @@
     "orientable": true,
     "pi1_trivial": true,
     "pseudomanifold": true,
-    "reason": "closed 5-manifold, homology S^5, pi_1 = 1 (Smale); torsion above p = 97 is not excluded",
-    "sphere": true,
+    "reason": "closed 5-manifold with pi_1 = 1 and homology S^5 modulo p <= 97; Smale also needs H_2(L;Z) = 0, which is not known integrally, so the verdict is conditional",
+    "sphere": null,
     "torsion_open": true,
     "vertices": 27
    },
@@ -264,6 +508,7 @@
     "faces": 771,
     "facets": 112,
     "kind": "freedman_dim4",
+    "link_conditional": [],
     "link_kinds": [
      [
       "poincare_dim3",
@@ -328,6 +573,7 @@
     "faces": 157,
     "facets": 33,
     "kind": "poincare_dim3",
+    "link_conditional": [],
     "link_kinds": [
      [
       "surface",
@@ -391,6 +637,7 @@
     "faces": 81,
     "facets": 16,
     "kind": "poincare_dim3",
+    "link_conditional": [],
     "link_kinds": [
      [
       "surface",

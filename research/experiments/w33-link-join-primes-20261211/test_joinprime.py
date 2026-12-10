@@ -109,8 +109,11 @@ class TestMinimalNonFaces(unittest.TestCase):
         self.assertEqual(sorted(len(c) for c in J.join_factors(complex_of(cycle(4)))[0]), [2, 2])
         self.assertEqual(len(J.join_factors(complex_of(cycle(5)))[0]), 1)
 
-    def test_join_check_rejects_a_false_split(self):
-        # a 6-cycle is not a join of two 3-cycles, and the reconstruction says so
+    def test_join_check_at_rank_one_is_tautological(self):
+        # join_check derives its factors from the complex, so at rank one the
+        # reconstruction is the identity map on the facet set.  The check is
+        # recorded here as a tautology, not as evidence that a false split was
+        # rejected: no input can make it fail.
         faces = complex_of(cycle(6))
         factors, _, exact = J.join_check(faces)
         self.assertTrue(exact)
@@ -127,9 +130,15 @@ class TestPseudomanifold(unittest.TestCase):
         self.assertFalse(J.is_pseudomanifold(complex_of([[0, 1, 2]]))[0])
 
     def test_two_spheres_sharing_one_vertex_are_not_a_pseudomanifold(self):
-        # pure of dimension 2, but every edge lies in exactly one triangle
-        faces = complex_of([[0, 1, 2], [0, 3, 4]])
-        self.assertFalse(J.is_pseudomanifold(faces)[0])
+        # Two tetrahedron boundaries sharing the single vertex 0: pure of
+        # dimension 2, but the link of 0 is two disjoint circles, so the dual
+        # graph is disconnected there.  (The earlier fixture was two triangles,
+        # which fails purity instead, so it never reached this branch.)
+        faces = complex_of([[0, 1, 2], [0, 1, 3], [0, 2, 3], [1, 2, 3],
+                            [0, 4, 5], [0, 4, 6], [0, 5, 6], [4, 5, 6]])
+        ok, dim, _ = J.is_pseudomanifold(faces)
+        self.assertFalse(ok)
+        self.assertEqual(dim, 2)
 
 
 class TestOrientability(unittest.TestCase):
@@ -161,11 +170,19 @@ class TestSphereCertificate(unittest.TestCase):
             self.assertEqual(got["kind"], kind, (name, got))
 
     def test_negative_controls(self):
-        for name, faces in (("torus", complex_of(torus_3x3())),
-                            ("rp2", complex_of(rp2_6())),
-                            ("triangle", complex_of([[0, 1, 2]]))):
+        # The branch each control reaches is asserted, not just `sphere` false:
+        # a control that fails for the wrong reason certifies nothing.  The
+        # `not_orientable` branch is not reachable from these fixtures: a closed
+        # 2-pseudomanifold with chi != 2 stops at the surface check, and in
+        # dimension >= 3 a non-orientable closed pseudomanifold has no top
+        # F_2 class, so it stops at the homology check.
+        cases = (("torus", complex_of(torus_3x3()), "surface"),
+                 ("rp2", complex_of(rp2_6()), "surface"),
+                 ("triangle", complex_of([[0, 1, 2]]), "not_pseudomanifold"))
+        for name, faces, kind in cases:
             got = J.certify_sphere(faces, {})
             self.assertFalse(got["sphere"], (name, got))
+            self.assertEqual(got["kind"], kind, (name, got))
 
     def test_a_circle_and_a_sphere_are_not_a_sphere(self):
         faces = complex_of(cycle(3) + [[10, 11, 12], [11, 12, 13], [10, 12, 13], [10, 11, 13]])
@@ -183,7 +200,7 @@ class TestCensus(unittest.TestCase):
 
     def test_artifact_digest_and_M(self):
         self.assertEqual(hashlib.sha256(self.raw.encode()).hexdigest(),
-                         "008d2199a11ddbdee66cfcbf0a750d6a13afe02c0b049d8438be75e1dbd990bf")
+                         "7ea6810c4b85da7f77598cf197c687483c5e2470d1c124517c606e927be5ed36")
         self.assertEqual(self.art["M"]["faces"], 39964)
         self.assertEqual(self.art["M"]["facets"], 2880)
         self.assertEqual(self.art["M"]["trapped"], 90)
@@ -222,12 +239,30 @@ class TestCensus(unittest.TestCase):
 
     def test_sphere_certificates(self):
         types = self.art["types"]
-        for key in ("1/27", "2/18", "3/12", "3/8", "4/6", "4/8", "5/5", "6/2"):
-            self.assertTrue(types[key]["certificate"]["sphere"], key)
+        for key in ("2/18", "3/12", "3/8", "4/6", "4/8", "5/5", "6/2"):
+            self.assertIs(types[key]["certificate"]["sphere"], True, key)
+        # Dimension 5 is a conditional verdict, not a sphere proof: Smale also
+        # needs H_2(L;Z) = 0, which round 76 did not have.  K2090 supplies it.
         self.assertEqual(types["1/27"]["certificate"]["kind"], "smale_dim5")
+        self.assertIsNone(types["1/27"]["certificate"]["sphere"])
+        self.assertTrue(types["1/27"]["certificate"].get("conditional"))
         self.assertTrue(types["1/27"]["certificate"].get("torsion_open"))
         self.assertEqual(types["2/18"]["certificate"]["kind"], "freedman_dim4")
         self.assertEqual(types["3/12"]["certificate"]["kind"], "poincare_dim3")
+
+    def test_dimension_four_verdict_is_freedman(self):
+        # the boundary of the 5-simplex is a genuine 4-sphere
+        rec = J.certify_sphere(complex_of(simplex_boundary(6)), {})
+        self.assertEqual(rec["dim"], 4)
+        self.assertEqual(rec["kind"], "freedman_dim4")
+        self.assertIs(rec["sphere"], True)
+
+    def test_dimension_five_verdict_is_conditional(self):
+        # and the boundary of the 6-simplex is a genuine 5-sphere
+        rec = J.certify_sphere(complex_of(simplex_boundary(7)), {})
+        self.assertEqual(rec["dim"], 5)
+        self.assertIsNone(rec["sphere"])
+        self.assertTrue(rec["conditional"])
 
     def test_every_link_is_certified(self):
         census = self.art["link_census"]
@@ -237,7 +272,9 @@ class TestCensus(unittest.TestCase):
             "0:S0": 10080, "1:cycle": 13824, "2:surface": 9360,
             "3:poincare_dim3": 3240, "4:freedman_dim4": 540, "5:smale_dim5": 40})
 
-    def test_cap_complex_is_join_prime(self):
+    def test_cap_complex_has_one_join_factor(self):
+        # One factor means the reconstruction check is the identity; the
+        # informative datum here is the minimal-non-face count, not `join_exact`.
         for name in ("M", "Delta"):
             self.assertEqual(self.art["boards"][name]["join_factor_sizes"], [40])
             self.assertTrue(self.art["boards"][name]["join_exact"])
