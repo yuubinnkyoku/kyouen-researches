@@ -1,0 +1,50 @@
+# span100_check.js — m=100 dump (classes_100.json, 590 classes)
+# generated: MMIN=100 MMAX=100 DUMP=1 node profile_counter.js (137s, n211=31830)
+$ node span100_check.js output/classes_100.json 100
+surface tables UMAX=300 vs 130 stable <=99: PASS
+(1,2,2) surface <=99 vs published 41-span table: PASS
+k-table: k entries=22 total solutions=24 2*sum s(k)(100-k)=2220 (C(100)=2220 published: PASS)
+dump: classes_100.json entries=590
+n === 100 - span for every class: PASS (590)
+(1,2,2) span table 1..99: PASS (41 spans)
+(2,2,1) span table 1..99: PASS (41 spans)
+(2,1,2) span table 1..99: PASS (22 spans)
+template(2,2,2) span table 1..99: PASS (22 spans)
+Type M span table 1..99: PASS (27 spans)
+Type O span table 1..99: PASS (30 spans)
+explicit exceptions: 2 (PASS) -> 0,1|0,2|1,2 span=2 perU=1,0,0,0 ; 1,2|0,2|0,1 span=2 perU=1,0,0,0
+per-U structure violations: 0 PASS
+reconstruction from dump: T(1,2,2)=48720 (pub 48720 PASS) T(2,2,1)=48720 (=T122 PASS) T(2,1,2)=44400 (=20C=44400 PASS)
+f'=11416 (pub 11416 PASS) comp2(2,2,2)=79920 (=36C=79920 PASS) comp0(2,2,2)=435316 (=196C+2(M-2)=435316 PASS)
+OVERALL: ALL PASS
+
+# cross-check — m=76 dump (classes_76.json from the published kit, 432 classes)
+$ node span100_check.js output/classes_76.json 76
+surface tables UMAX=300 vs 130 stable <=99: PASS
+(1,2,2) surface <=99 vs published 41-span table: PASS
+k-table: k entries=22 total solutions=24 2*sum s(k)(100-k)=2220 (C(100)=2220 published: PASS)
+dump: classes_76.json entries=432
+n === 76 - span for every class: PASS (432)
+(1,2,2) span table 1..75: PASS (30 spans)
+(2,2,1) span table 1..75: PASS (30 spans)
+(2,1,2) span table 1..75: PASS (16 spans)
+template(2,2,2) span table 1..75: PASS (16 spans)
+Type M span table 1..75: PASS (21 spans)
+Type O span table 1..75: PASS (22 spans)
+explicit exceptions: 2 (PASS) -> 0,1|0,2|1,2 span=2 perU=1,0,0,0 ; 1,2|0,2|0,1 span=2 perU=1,0,0,0
+per-U structure violations: 0 PASS
+reconstruction from dump: T(1,2,2)=27900 (pub 27900 PASS) T(2,2,1)=27900 (=T122 PASS) T(2,1,2)=25320 (=20C=25320 PASS)
+f'=6476 (pub 6476 PASS) comp2(2,2,2)=45576 (=36C=45576 PASS) comp0(2,2,2)=248284 (=196C+2(M-2)=248284 PASS)
+OVERALL: ALL PASS
+
+# construct_check.js — class-key-level bijection (surface solution -> class coordinates)
+$ node construct_check.js output/classes_100.json 100
+constructed (1,2,2) span table <=99 vs published: PASS (387 classes total, 102 with span<=99)
+(1,2,2) class-key bijection spans<=99: constructed=102 dump=102 missing=0 extra=0 spanMismatch=0 -> PASS
+(2,2,1) mirror class-key bijection spans<=99: missing=0 extra=0 spanMismatch=0 -> PASS
+
+# cross-check on the published m=76 dump
+$ node construct_check.js output/classes_76.json 76
+constructed (1,2,2) span table <=99 vs published: PASS (387 classes total, 102 with span<=99)
+(1,2,2) class-key bijection spans<=75: constructed=76 dump=76 missing=0 extra=0 spanMismatch=0 -> PASS
+(2,2,1) mirror class-key bijection spans<=75: missing=0 extra=0 spanMismatch=0 -> PASS

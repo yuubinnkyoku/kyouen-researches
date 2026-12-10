@@ -75,6 +75,18 @@
     1562.975(100) → 1652.165(10³) → 1664.315(10⁴) → 1666.921(10⁶)・
     限界 1666.9614 との差 0.04 @10⁶。A/m² → β/2・C/m² → c で
     2160(β/2+c) = 1666.96 が密度ブッキングと一致。
+14. **m=100 クラスダンプによる全スパン表 ≤99 の直接検証
+    （K2070/K2071 アメンド・同日第 2 セッション）**:
+    classes_100.json（590 クラス・profile_counter.js DUMP=1）で
+    (1,2,2)/(2,2,1) 41 スパン・Type M 27・Type O 30・テンプレート
+    22・(2,1,2) 22 スパン（4 クラス/解・per-U (4,6)）が曲面予測と
+    全点一致（span 76..99 は初検証・0 不一致）。per-U 構造
+    590 クラス 0 違反（テンプレート (196,162,36,1)・Type M/O
+    (0,1)・例外 2 クラス span 2 (1,0)）。ダンプだけから
+    T(1,2,2) = 48720・f′ = 11416・20C・36C・196C+2(m−2) を再構成
+    ALL PASS。構成全単射（construct_check.js）: (1,2,2) クラス
+    キー 102 ↔ 102（K < u 解を含む）・鏡映 (2,2,1) 完全一致・
+    m=76 出版ダンプでも span ≤75 全点 PASS。
 
 ## ファイル
 
@@ -143,11 +155,22 @@
 - `output/counter_93_100.log` — 構造カウンター m=93..100（JSONL・
   同上・C(m) m=69..100・T(1,2,2) m=73..100・f′ m=77..100 の
   ライブ検証を完結）。
+- `scripts/span100_check.js` — m=100/m=76 クラスダンプと曲面クラス表の
+  span 別照合・per-U 構造検証・出版総量の再構成（K2070/K2071 アメンド）。
+- `scripts/construct_check.js` — 曲面解 (K,W,u) からの (1,2,2)/(2,2,1)
+  クラス座標の直接構成とクラスキー全単射検証（K < u 解を含む）。
+- `output/classes_100.json` — m=100 per-クラス計数ダンプ（590 クラス・
+  span 76..99 の曲面予測の直接検証に使用）。
+- `output/span100_check.log` — span100_check.js + construct_check.js の
+  実行ログ（m=100 と m=76 交叉検証・ALL PASS）。
+- `output/counter_100_dump.log` — m=100 DUMP 実行のカウンターログ
+  （identities は出版値と全一致）。
 - `output/density_analysis.log` — D(X)・H(X) の X=10³..10⁷ ラダー
   実行ログ（K2073・H/X → c = 0.2479734 の収束記録）。
 - `output/classes_30.json`, `classes_50.json`, `classes_54.json`,
-  `classes_76.json` — per-クラス計数ダンプ（γ 表・再構成の根拠。
-  classes_76.json は span 54..75 の曲面予測の直接検証に使用）。
+  `classes_76.json`, `classes_100.json` — per-クラス計数ダンプ
+  （γ 表・再構成の根拠。classes_76.json は span 54..75・
+  classes_100.json は span 76..99 の曲面予測の直接検証に使用）。
 - `output/heavy_31_35.log` — 重い δ₃ 検証器の実行ログ（出版時点で m=31 計算中・空のため同梱せず）。
 
 ## 再現手順
@@ -175,6 +198,9 @@ TABLE=1000000 node scripts/density_analysis3.js          # span 表+T 収束系�
 SMAX=4000 MMAX=2000 node scripts/tblock_trajectory.js   # contrib*m^3 軌跡（K2076 T6g）
 SMAX=11000 MMAX=10000 node scripts/tblock_trajectory.js  # 拡張軌跡 m=10^4
 SMAX=1000000 MMAX=1000000 node scripts/tblock_trajectory.js # 拡張軌跡 m=10^6
+MMIN=100 MMAX=100 DUMP=1 node scripts/profile_counter.js # m=100 クラスダンプ
+node scripts/span100_check.js output/classes_100.json 100  # 全スパン表 <=99 照合
+node scripts/construct_check.js output/classes_100.json 100 # 構成全単射
 python3 scripts/ie_tier_analysis.py            # IE 階層ブッキング検証（K2076）
 MMIN=31 MMAX=35 node scripts/verify_q4_delta3_fast.js # 重い δ₃（数時間）
 ```
@@ -248,3 +274,8 @@ MMIN=31 MMAX=35 node scripts/verify_q4_delta3_fast.js # 重い δ₃（数時間
   大きい。m ≤ 100 はスパン表 ≤99 経由の厳密値（スパン表は
   T(1,2,2)(77..100) のライブ一致で推移的に機械検証済み）・
   100 < m ≤ 10⁶ は曲面特徴付け条件付き。
+  クラスダンプ検証（同日第 2 セッション）: m=76（432）と m=100（590）
+  で全スパン表 ≤ m−1 が曲面予測と完全一致（span100_check.js・
+  0 不一致）・(1,2,2) クラスは構成全単射でクラスキー単位まで機械
+  検証済み（construct_check.js・102↔102・K < u 解を含む）。全 m での
+  全単射は紙証明レベル（per-U 補題の整備は次課題）。
