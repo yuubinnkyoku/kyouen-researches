@@ -1,0 +1,44 @@
+== S0 staged input pins
+PASS S0.pin.dup-partner-predictions-11426.txt
+PASS S0.pin.freeze-manifest-11426.csv
+PASS S0.pin.raw-done-9001.txt
+PASS S0.pin.results-gate-9001.csv
+PASS S0.pin.verify_closeout_ranks35.sh
+== S1 lane discovery
+PASS S1.lane-output-dir /home/user/knowledge/kyouen-research/_n11-187th-class11426-lane
+== S2 frozen-scope immutability (2150z freeze manifest, 311 files)
+PASS S2.manifest-entry-count
+PASS S2.manifest-file-count
+PASS S2.frozen-files-rehashed
+PASS S2.frozen-files-bad
+== S3 virtual frozen-rows log reconstruction
+PASS S3.frozenrows-size
+PASS S3.frozenrows-sha256
+== S4 stall markers (third observation point, this session)
+PASS S4.r7805-pp1-present
+PASS S4.r7805-pp2plus-absent
+PASS S4.r7806plus-absent
+PASS S4.done-marker-file-absent
+PASS S4.log-last-line
+PASS S4.log-lane11426-done-line-absent
+== S5 obligation spot checks (frozen rows vs pinned predictions)
+PASS S5.r7783.gate-done
+PASS S5.r7783.third-done
+PASS S5.r7784.gate-done
+PASS S5.r7784.third-done
+PASS S5.r7785.gate-done
+PASS S5.r7785.third-done
+PASS S5.r7786.gate-done
+PASS S5.r7786.third-done
+PASS S5.r7788.gate-done
+PASS S5.r7788.third-done
+PASS S5.r7819-pending (row 39 of 59, not yet reached)
+== S6 pair-B expectation vs published 9001 raws (r7721)
+PASS S6.r7721.gate
+PASS S6.r7721.third
+PASS S6.r7721.raw-done
+PASS S6.r7721.raw-third
+== S7 this host's pinned-verifier mid-lane baseline (if staged)
+PASS S7.verifier-midlane-run1
+PASS S7.verifier-midlane-run2
+SUMMARY CROSSREAD_PREREG11426_OK=35 BAD=0
