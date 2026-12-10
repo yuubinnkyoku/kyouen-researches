@@ -1,0 +1,673 @@
+{
+ "artifact": "cap-complex-link-census",
+ "boards": {
+  "GQ(2,4)": {
+   "M": {
+    "betti": [
+     1,
+     0,
+     0,
+     190,
+     0,
+     0
+    ],
+    "dimension": 5,
+    "f_vector": [
+     27,
+     216,
+     720,
+     1080,
+     432,
+     72
+    ],
+    "faces": 2547,
+    "facets": 72,
+    "pd_test": false
+   },
+   "delta": {
+    "betti": [
+     1,
+     0,
+     0,
+     0,
+     26,
+     0
+    ],
+    "dimension": 5,
+    "f_vector": [
+     27,
+     216,
+     720,
+     1080,
+     648,
+     72
+    ],
+    "faces": 2763,
+    "facets": 288,
+    "pd_test": false
+   }
+  },
+  "H(3,4)": {
+   "M": {
+    "betti": [
+     1,
+     0,
+     0,
+     1796,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "dimension": 8,
+    "f_vector": [
+     45,
+     720,
+     5280,
+     18000,
+     22320,
+     16320,
+     7200,
+     1800,
+     200
+    ],
+    "faces": 71885,
+    "facets": 200,
+    "pd_test": false
+   },
+   "delta": {
+    "betti": [
+     1,
+     0,
+     0,
+     0,
+     387,
+     24,
+     1,
+     0,
+     0
+    ],
+    "dimension": 8,
+    "f_vector": [
+     45,
+     720,
+     5280,
+     19080,
+     34200,
+     29280,
+     11520,
+     1800,
+     200
+    ],
+    "faces": 102125,
+    "facets": 4736,
+    "pd_test": false
+   }
+  },
+  "W(3,3)": {
+   "M": {
+    "betti": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1
+    ],
+    "dimension": 6,
+    "f_vector": [
+     40,
+     540,
+     3240,
+     9360,
+     13824,
+     10080,
+     2880
+    ],
+    "faces": 39964,
+    "facets": 2880,
+    "pd_test": true
+   },
+   "delta": {
+    "betti": [
+     1,
+     0,
+     0,
+     89,
+     1,
+     0,
+     1
+    ],
+    "dimension": 6,
+    "f_vector": [
+     40,
+     540,
+     3240,
+     9450,
+     13824,
+     10080,
+     2880
+    ],
+    "faces": 40054,
+    "facets": 2970,
+    "pd_test": false
+   }
+  },
+  "doily": {
+   "M": {
+    "betti": [
+     1,
+     10,
+     0,
+     0,
+     0
+    ],
+    "dimension": 4,
+    "f_vector": [
+     15,
+     60,
+     60,
+     30,
+     6
+    ],
+    "faces": 171,
+    "facets": 6,
+    "pd_test": false
+   },
+   "delta": {
+    "betti": [
+     1,
+     0,
+     10,
+     0,
+     0
+    ],
+    "dimension": 4,
+    "f_vector": [
+     15,
+     60,
+     80,
+     30,
+     6
+    ],
+    "faces": 191,
+    "facets": 26,
+    "pd_test": false
+   }
+  }
+ },
+ "criterion": "X is a mod 2 homology d-manifold iff every link is a mod 2 homology sphere of dimension d - |F|; for a facet that is S^{-1}, the empty complex",
+ "round": 68,
+ "verdict": {
+  "manifolds": [
+   "W(3,3)/M"
+  ],
+  "not_manifolds": [
+   "doily/delta",
+   "doily/M",
+   "GQ(2,4)/delta",
+   "GQ(2,4)/M",
+   "W(3,3)/delta",
+   "H(3,4)/delta",
+   "H(3,4)/M"
+  ],
+  "reason_not": "the Poincare duality test on the Betti vector fails, so the complex cannot be a closed manifold"
+ },
+ "w33": {
+  "M": {
+   "by_size": {
+    "1": {
+     "betti": [
+      {
+       "count": 40,
+       "pattern": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+       ]
+      }
+     ],
+     "f_vector": [
+      {
+       "count": 40,
+       "pattern": [
+        27,
+        243,
+        936,
+        1728,
+        1512,
+        504
+       ]
+      }
+     ],
+     "faces": 40
+    },
+    "2": {
+     "betti": [
+      {
+       "count": 540,
+       "pattern": [
+        1,
+        0,
+        0,
+        0,
+        1
+       ]
+      }
+     ],
+     "f_vector": [
+      {
+       "count": 540,
+       "pattern": [
+        18,
+        104,
+        256,
+        280,
+        112
+       ]
+      }
+     ],
+     "faces": 540
+    },
+    "3": {
+     "betti": [
+      {
+       "count": 3240,
+       "pattern": [
+        1,
+        0,
+        0,
+        1
+       ]
+      }
+     ],
+     "f_vector": [
+      {
+       "count": 360,
+       "pattern": [
+        8,
+        24,
+        32,
+        16
+       ]
+      },
+      {
+       "count": 2880,
+       "pattern": [
+        12,
+        45,
+        66,
+        33
+       ]
+      }
+     ],
+     "faces": 3240
+    },
+    "4": {
+     "betti": [
+      {
+       "count": 9360,
+       "pattern": [
+        1,
+        0,
+        1
+       ]
+      }
+     ],
+     "f_vector": [
+      {
+       "count": 2880,
+       "pattern": [
+        6,
+        12,
+        8
+       ]
+      },
+      {
+       "count": 6480,
+       "pattern": [
+        8,
+        18,
+        12
+       ]
+      }
+     ],
+     "faces": 9360
+    },
+    "5": {
+     "betti": [
+      {
+       "count": 13824,
+       "pattern": [
+        1,
+        1
+       ]
+      }
+     ],
+     "f_vector": [
+      {
+       "count": 8640,
+       "pattern": [
+        4,
+        4
+       ]
+      },
+      {
+       "count": 5184,
+       "pattern": [
+        5,
+        5
+       ]
+      }
+     ],
+     "faces": 13824
+    },
+    "6": {
+     "betti": [
+      {
+       "count": 10080,
+       "pattern": [
+        2
+       ]
+      }
+     ],
+     "f_vector": [
+      {
+       "count": 10080,
+       "pattern": [
+        2
+       ]
+      }
+     ],
+     "faces": 10080
+    },
+    "7": {
+     "betti": [
+      {
+       "count": 2880,
+       "pattern": []
+      }
+     ],
+     "f_vector": [
+      {
+       "count": 2880,
+       "pattern": []
+      }
+     ],
+     "faces": 2880
+    }
+   },
+   "failure_modes": [],
+   "failure_sizes": {},
+   "failures": 0,
+   "six_cap_multiplicity": {
+    "2": 10080
+   },
+   "trapped_four_caps": 90
+  },
+  "delta": {
+   "by_size": {
+    "1": {
+     "betti": [
+      {
+       "count": 40,
+       "pattern": [
+        1,
+        0,
+        9,
+        0,
+        0,
+        1
+       ]
+      }
+     ],
+     "f_vector": [
+      {
+       "count": 40,
+       "pattern": [
+        27,
+        243,
+        945,
+        1728,
+        1512,
+        504
+       ]
+      }
+     ],
+     "faces": 40
+    },
+    "2": {
+     "betti": [
+      {
+       "count": 540,
+       "pattern": [
+        1,
+        1,
+        0,
+        0,
+        1
+       ]
+      }
+     ],
+     "f_vector": [
+      {
+       "count": 540,
+       "pattern": [
+        18,
+        105,
+        256,
+        280,
+        112
+       ]
+      }
+     ],
+     "faces": 540
+    },
+    "3": {
+     "betti": [
+      {
+       "count": 2880,
+       "pattern": [
+        1,
+        0,
+        0,
+        1
+       ]
+      },
+      {
+       "count": 360,
+       "pattern": [
+        2,
+        0,
+        0,
+        1
+       ]
+      }
+     ],
+     "f_vector": [
+      {
+       "count": 360,
+       "pattern": [
+        9,
+        24,
+        32,
+        16
+       ]
+      },
+      {
+       "count": 2880,
+       "pattern": [
+        12,
+        45,
+        66,
+        33
+       ]
+      }
+     ],
+     "faces": 3240
+    },
+    "4": {
+     "betti": [
+      {
+       "count": 90,
+       "pattern": []
+      },
+      {
+       "count": 9360,
+       "pattern": [
+        1,
+        0,
+        1
+       ]
+      }
+     ],
+     "f_vector": [
+      {
+       "count": 90,
+       "pattern": []
+      },
+      {
+       "count": 2880,
+       "pattern": [
+        6,
+        12,
+        8
+       ]
+      },
+      {
+       "count": 6480,
+       "pattern": [
+        8,
+        18,
+        12
+       ]
+      }
+     ],
+     "faces": 9450
+    },
+    "5": {
+     "betti": [
+      {
+       "count": 13824,
+       "pattern": [
+        1,
+        1
+       ]
+      }
+     ],
+     "f_vector": [
+      {
+       "count": 8640,
+       "pattern": [
+        4,
+        4
+       ]
+      },
+      {
+       "count": 5184,
+       "pattern": [
+        5,
+        5
+       ]
+      }
+     ],
+     "faces": 13824
+    },
+    "6": {
+     "betti": [
+      {
+       "count": 10080,
+       "pattern": [
+        2
+       ]
+      }
+     ],
+     "f_vector": [
+      {
+       "count": 10080,
+       "pattern": [
+        2
+       ]
+      }
+     ],
+     "faces": 10080
+    },
+    "7": {
+     "betti": [
+      {
+       "count": 2880,
+       "pattern": []
+      }
+     ],
+     "f_vector": [
+      {
+       "count": 2880,
+       "pattern": []
+      }
+     ],
+     "faces": 2880
+    }
+   },
+   "failure_modes": [
+    {
+     "count": 40,
+     "link_betti": [
+      1,
+      0,
+      9,
+      0,
+      0,
+      1
+     ],
+     "required": 5,
+     "size": 1
+    },
+    {
+     "count": 540,
+     "link_betti": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "required": 4,
+     "size": 2
+    },
+    {
+     "count": 360,
+     "link_betti": [
+      2,
+      0,
+      0,
+      1
+     ],
+     "required": 3,
+     "size": 3
+    },
+    {
+     "count": 90,
+     "link_betti": [],
+     "required": 2,
+     "size": 4
+    }
+   ],
+   "failure_sizes": {
+    "1": 40,
+    "2": 540,
+    "3": 360,
+    "4": 90
+   },
+   "failures": 1030,
+   "failures_equal_trapped_closure": true,
+   "purity": "a facet of dimension below the top already violates purity, so the 90 trapped four-caps are failures as facets, not only through their sub-faces",
+   "trapped_four_caps": 90
+  },
+  "theta": "M = Delta minus the 90 trapped maximal four-caps; those caps are the 90 weight-1 cocycles of K2021 and the layer-4 trapping of K1890"
+ }
+}

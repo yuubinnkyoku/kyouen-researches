@@ -20,6 +20,9 @@ relations:
 - type: related
   target: K1990
   note: "「critical 数 = Betti 数」だけでは wedge を含意しないことを、抽象例（Hopf 写像）ではなく盤の上の実例で示す。K1990 の系自体は単一次数条件付きで正しく、反証ではない"
+- type: related
+  target: K2033
+  note: "本項の rank 1 の積 a·a² はこの複体の 6 次元ポアンカレ双対の pairing である。K2033 は全 39,964 リンクが球面であることを示して M が mod 2 ホモロジー多様体（CP³ 型）だと判定し、『環が CP³ のもの』を多様体の双対性として説明する"
 artifacts:
 - path: research/experiments/cap-complex-cup-products-20261210/output/cohomology-ring.json
   role: data
