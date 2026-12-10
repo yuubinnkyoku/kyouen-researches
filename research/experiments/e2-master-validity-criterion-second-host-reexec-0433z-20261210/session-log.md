@@ -32,4 +32,6 @@
 
 ## Post-push record
 
-- [TO BE FILLED AFTER PUSH]
+- Push commit: d095b233e2a136ea0e501f74208ee0d62810bf33 (8 files: 7 kit + companion log research/log/2026-12-10-e2-master-validity-criterion-second-host-reexec.md).
+- Fetch-back verification (batch M6): 8/8 byte-exact vs local staging AND 8/8 git blob sha1 MATCH vs fetch meta.
+- This MANIFEST repin: session-log.md updated with this record, MANIFEST-sha256.txt session-log entry repinned in the same commit.
