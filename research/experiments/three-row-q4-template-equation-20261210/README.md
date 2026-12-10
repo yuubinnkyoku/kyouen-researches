@@ -286,7 +286,18 @@
     **分岐密度細分化予想**: dp-odd 密度 → c_odd（0.0991818 vs
     0.0991894）・dp-even 密度 → c/5（0.0495934 vs 0.0495947）・
     偶数 n の平均 → c_odd（差 1.4·10⁻⁶）・奇数 n の平均 →
-    √2·asinh(1)/π ≈ 0.3967800（差 6.7·10⁻⁵）。
+    √2·asinh(1)/π = 0.3967575105（差 4.4·10⁻⁵・初版の
+    0.3967800 は数値誤記）。
+    **分岐密度定理（K2085 アメンド 1・紙証明）**: H_dpod/X → J′/π =
+    c_odd・H_dpeven/X → J′/(2π) = c/5（Wiener–Ikehara + 部分和分・
+    K2073 と同一枠組み・鍵は ρ(2m) = ρ₁(m) の奇リフト 1 対 1・
+    窓長は δ = d′/X の同一関数・閉包 δ* = (√2−1)/4 共通・
+    Σ_{m≤Y 奇} ρ₁(m) ~ Y/π・d′ = 2m 側は係数 1/2）。
+    c_even = c_odd + c/5 が啓発和レベルで確定。10⁷ 検証: 差
+    6.9·10⁻⁸・2.0·10⁻⁷・和は 1.3·10⁻⁷。均衡分布予想の下で解質量は
+    O : E-even : E-odd(z奇) : E-odd(z偶) = **2 : 1 : 1 : 1**
+    （10⁷ 実測 1.9998 : 1 : 0.9990 : 1.0000）・偶数 n の B 平均 →
+    c_odd・奇数 n の B 平均 → 8c/5 = √2·asinh(1)/π。
 
 22. **第 2 位パターン (3,−2|3,−2) の完全パラメトライゼーションと
     全称計数公式・センサスのスパン 38・39 延長（K2086・
@@ -509,6 +520,11 @@
   （4 分岐違反 0・密度表・mod 72 完全密度表）。
 - `output/osc_sweep_1e8.log` — XBIG=10⁸ 掃引ログ（GATE PASS・
   E(10⁸) = +149.6・H̃−cX = O(1)・D−H 主体の誤差表）。
+- `scripts/branch_density_split.js` — E 分枝啓発和の d′ 偶奇
+  分割（H_dpod/H_dpeven・XBIG で X ラダー）と極限 c_odd・c/5 の
+  検証（10⁷ で差 6.9·10⁻⁸・2.0·10⁻⁷）。
+- `output/branch_density_split_1e7.log` — XBIG=10⁷ 実行ログ
+  （X=10³..10⁷ ラダー・H_dpod/H_dpeven/和の収束表）。
 
 ## 再現手順
 
@@ -569,6 +585,7 @@ SMAX=20000 node scripts/boundary_analysis.js    # 境界関数 B(n) 小規模（
 SMAX=10000000 node scripts/boundary_analysis.js # 境界関数 10⁷（~1 分）
 SMAX=10000000 node scripts/branch_parity_analysis.js # 分岐パリティ + mod 72 密度（~1 分）
 XBIG=100000000 node --max-old-space-size=2560 scripts/oscillation_sweep.js # 10⁸ 誤差分解掃引（~10 分）
+XBIG=10000000 node scripts/branch_density_split.js # 分岐密度分割 H 和の極限検証（~1 分）
 ```
 
 ## エピステミック状態
@@ -736,6 +753,24 @@ XBIG=100000000 node --max-old-space-size=2560 scripts/oscillation_sweep.js # 10�
   一致・範囲外の解は線形性で排除）。A(38)/A(39)/T(39)/T(40)
   は新センサス点（単一ソース・内部恒等式検証込み・出版重い
   検証器との照合は次課題）。11×11 空盤は UNKNOWN・verdicts
+  不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py
+  未実行（repo checkout なし・慣例開示）・パソコン到達不可
+  （scheduled task 実行）。
+
+- アメンド 23（K2085 アメンド 1・branch_density_split.js）: 分岐
+  密度定理（H_dpod/X → c_odd・H_dpeven/X → c/5）は K2073 §2.4-2.5
+  と同一の Wiener–Ikehara 枠組みによる紙証明（鍵: ρ(2m) = ρ₁(m)
+  の奇リフト 1 対 1・窓長は δ = d′/X の同一関数・閉包
+  δ* = (√2−1)/4 は偶奇共通・Σ_{m≤Y, m奇} ρ₁(m) ~ Y/π・d′ = 2m 側
+  は格子密度半分で係数 1/2）。c 定数（K2073）と同じエピステミック
+  レベル: 全単射・Euler 積留数・窓積分は厳密・Tauberian 帰結は
+  標準的。数値は 10⁷ で差 6.9·10⁻⁸（dpod）・2.0·10⁻⁷（dpeven）。
+  D レベルの帰結（2:1:1:1 質量比・偶数 n 平均 → c_odd・奇数 n
+  平均 → 8c/5 = 0.3967575105）は K2073 の均衡分布予想
+  （D−H = o(X)）を分岐別に仮定した条件付き（10⁷ で相対ずれ
+  ≤ 0.4%・偶数 n 平均は差 1.4·10⁻⁶）。主張 21 初版の
+  「√2·asinh(1)/π ≈ 0.3967800・差 6.7·10⁻⁵」は数値誤記
+  （正: 0.3967575105・4.4·10⁻⁵）。11×11 空盤は UNKNOWN・verdicts
   不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py
   未実行（repo checkout なし・慣例開示）・パソコン到達不可
   （scheduled task 実行）。

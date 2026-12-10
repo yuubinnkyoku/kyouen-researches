@@ -5,11 +5,11 @@ kind: proposition
 date: 2026-12-10
 experiment: research/experiments/three-row-q4-template-equation-20261210/
 topics: [integer-theory, asymptotics, density, divisor-theory, q4, rectangles, verification, pell-equations, quadratic-fields]
-aliases: [boundary function B(n), branch parity theorem, mod 72 support, hD slice, D-H error decomposition, oscillation sweep 1e8, z-alternation lemma, dp-odd density c_odd conjecture]
+aliases: [boundary function B(n), branch parity theorem, mod 72 support, hD slice, D-H error decomposition, oscillation sweep 1e8, z-alternation lemma, dp-odd density c_odd conjecture, branch density theorem H_dpod c_odd / H_dpeven c/5 (amend 1)]
 relations:
 - type: extends
   target: K2073
-  note: "K2073 次課題 3（D−H = o(X) の厳密化）に 10⁸ データを供給: D−H は単調減衰ではなく符号反転する振動項（−230 @10⁷ → +147 @10⁸）で、|D−H|/X の減衰は継続するが絶対値は増大。また K2073 の c_odd（y 奇分岐）を d′-偶奇で細分化: c_even = c_odd + c/5 予想（dp-odd 密度 = c_odd・dp-even 密度 = c/5・10⁷ で 7.6e-6 / 1.3e-6 の一致）。H̃−cX = O(1) は K2073 §2.7 の D−H 観測の背後の構造（滑らか窓の √X 相殺）を分離したもの"
+  note: "K2073 次課題 3（D−H = o(X) の厳密化）に 10⁸ データを供給: D−H は単調減衰ではなく符号反転する振動項（−230 @10⁷ → +147 @10⁸）で、|D−H|/X の減衰は継続するが絶対値は増大。また K2073 の c_odd（y 奇分岐）を d′-偶奇で細分化: c_even = c_odd + c/5 予想（dp-odd 密度 = c_odd・dp-even 密度 = c/5・10⁷ で 7.6e-6 / 1.3e-6 の一致・アメンド 1 で H 和レベルは証明済み）。H̃−cX = O(1) は K2073 §2.7 の D−H 観測の背後の構造（滑らか窓の √X 相殺）を分離したもの"
 - type: extends
   target: K2070
   note: "テンプレート span k = x+y の per-k 計数 hD[k]（K2070 の C(m) 構成・K2076 アメンド 8 の s(k) = hD[k]）が本項目の B(n) と同一対象であることを恒等式 D(X) = Σ_{n≤X}B(n) で確定（3 点機械検証・4949/247880/2479507）"
@@ -23,6 +23,8 @@ artifacts:
 - {path: research/experiments/three-row-q4-template-equation-20261210/output/boundary_1e7.log, role: boundary-run-log}
 - {path: research/experiments/three-row-q4-template-equation-20261210/output/branch_parity_1e7.log, role: branch-parity-run-log}
 - {path: research/experiments/three-row-q4-template-equation-20261210/output/osc_sweep_1e8.log, role: sweep-run-log}
+- {path: research/experiments/three-row-q4-template-equation-20261210/scripts/branch_density_split.js, role: branch-density-split-verifier}
+- {path: research/experiments/three-row-q4-template-equation-20261210/output/branch_density_split_1e7.log, role: branch-density-run-log}
 ---
 
 ## 主結果
@@ -91,14 +93,14 @@ D(X)（K2073）の被積分項を n = x+y のスライスに分解する:
    ラグ 1,5,7,11,13,17,19,23 で負: mod 6 周期構造
    （n ≡ 3 mod 6 で B>0 密度 0.376・n ≡ 2,4 mod 6 で 0.025・
    n ≡ 0 mod 6 で 0.097 の剰余類偏りの帰結）。
-7. **分岐密度の細分化予想（10⁷ で強く支持）**:
+7. **分岐密度の細分化（アメンド 1 で H 和レベルは定理・D レベルは予想）**:
    - **dp-odd 密度 → c_odd**（0.0991818 vs c_odd = 0.0991894）
    - **dp-even 密度 → c/5**（0.0495934 vs c/5 = 0.0495947）
    - 帰結: c_even = c_odd + c/5（K2073 の c_even = 3J′/(2π) の
-     分解・代数的には c_odd = J′/π・c/5 = J′/(2π) で 3J′/(2π) ✓）。
+     分解・代数的には c_odd = J′/π・c/5 = J′/(2π) で 3J′/(2π) ✓・アメンド 1 で啓発和レベルは確定）。
    - **偶数 n の平均 → c_odd**（0.099188020 vs 0.099189378・
-     差 1.4·10⁻⁶）・**奇数 n の平均 → √2·asinh(1)/π ≈ 0.3967800**
-     （0.396713479・差 6.7·10⁻⁵）。
+     差 1.4·10⁻⁶）・**奇数 n の平均 → √2·asinh(1)/π = 0.3967575105**
+     （0.396713479・差 4.4·10⁻⁵・初版の 0.3967800 は誤記）。
    - y の 2 進分解: v₂(y) = 0 → c_odd・v₂(y) = 1 → c_odd・
      v₂(y) ≥ 2 → c_odd/2（z 交替補題より自動）。
    - 観察: 偶数 n の部分和誤差は 10⁷ で −6.9（奇数 n の
@@ -190,22 +192,76 @@ D−H は進行剰余の丸め（各 (d, 根) ペアで ±1 未満）の総和�
   本項目では再証明しない）。D−H ~ X^{0.4±0.1} は経験則で
   X^{1/4}（円問題型）と X^{1/2}/log（ランダムウォーク型）の
   区別には 10⁹+ または分散解析が必要。
-- **分岐密度予想（dp-odd = c_odd・dp-even = c/5）**: 予想
-  （10⁷ で 7.6e-6・1.3e-6 の一致・有限サイズ誤差のオーダー
-  内）。Wiener–Ikehara 型の議論で証明可能と見込むが未実施。
+- **分岐密度定理（H_dpod → c_odd・H_dpeven → c/5）**: 紙証明
+  （アメンド 1・K2073 と同一の Wiener–Ikehara 枠組み）+
+  10⁷ 機械検証（差 6.9·10⁻⁸・2.0·10⁻⁷）。D レベルの帰結
+  （dp-odd・dp-even・2:1:1:1 質量比・偶数/奇数 n 平均）は
+  K2073 の均衡分布予想を分岐別に仮定した条件付き。
 - **B(n) の 2 の冪ヒストグラム**: 観測（閉形式の予想は次課題）。
 - 11×11 空盤は UNKNOWN のまま・verdicts 不消費・WIN/LOSS 裁定は
   chain owner 専限・check.py/build.py 未実行（repo checkout なし・
   慣例開示）・パソコン到達不可（scheduled task 実行）。
+
+## アメンド 1（2026-12-10: 分岐密度定理・次の課題 2 解決）
+
+**定理（分岐密度定理・紙証明）**: y = 2z 分枝（E 分枝全体）の
+啓発和を d′ の偶奇で分けると、X → ∞ で
+
+- **H_dpod(X)/X → J′/π = c_odd = 0.0991893776…**（d′ 奇 = E-odd）
+- **H_dpeven(X)/X → J′/(2π) = c/5 = 0.0495946888…**
+  （d′ = 2m, m 奇 = E-even）
+
+がともに成り立つ（K2073 §2.4-2.5 と同一の Wiener–Ikehara 枠組み
++ 部分和分）。和は H(X)/X → c_even = c_odd + c/5 = 0.1487840664…
+（K2073 既知の再確認）で、**c_even = c_odd + c/5 が啓発和レベルで
+確定**する（c と同一エピステミックレベル）。
+
+**証明の鍵**（スケッチ・branch_density_split.js ヘッダに同一記述）:
+
+1. **ρ(2m) = ρ₁(m)**（m 奇）: x² ≡ −1 (mod 2m) ⟺ x² ≡ −1
+   (mod m) のリフトが 1 対 1（mod 2 成分 x² ≡ 1 は常に可解で
+   解数 1・根の個数は変わらない）。
+2. 窓長 len′(d′) = √(2d′²+d′X) − (2+√2)d′ は δ = d′/X の
+   同一関数で、閉包 δ* = (√2−1)/4 は偶奇両方で共通。
+3. Σ_{m ≤ Y, m 奇} ρ₁(m) ~ Y/π（Wiener–Ikehara・K2073 と同一
+   の Dirichlet 級数）。
+4. d′ 奇側: (1/π)∫₀^{δ*} [√(2+1/δ) − (2+√2)] dδ = J′/π。
+   d′ = 2m 側: d′ 格子の点密度が半分なので同一積分に係数 1/2
+   が付き J′/(2π) = c/5。
+
+**数値検証**（branch_density_split.js・XBIG=10⁷・H 型実窓）:
+
+- H_dpod(10⁷)/X = 0.099189447 vs c_odd = 0.099189378（差 6.9·10⁻⁸）
+- H_dpeven(10⁷)/X = 0.049594487 vs c/5 = 0.049594689（差 2.0·10⁻⁷）
+- 和/X = 0.148783934 vs c_even = 0.148784066（差 1.3·10⁻⁷・
+  K2073 の H(10⁷)/X と整合）
+
+**帰結（K2073 の均衡分布予想 D−H = o(X) を分岐別に仮定）**:
+精確計数でも dp-odd/X → c_odd・dp-even/X → c/5（旧予想の前半を
+啓発和レベルで解決）。z 交替補題（§3・誤差 O(X/√log X) は厳密）
+を組み合わせると、解の質量は 4 副分岐で **2 : 1 : 1 : 1** に
+分割される: O : E-even : E-odd(z奇) : E-odd(z偶) =
+c_odd : c/5 : c_odd/2 : c_odd/2（10⁷ 実測 991755 : 495934 :
+495878 : 495940 = 1.9998 : 1 : 0.9990 : 1.0000・相対ずれ
+≤ 0.4%）。よって偶数 n の解質量 ~ (c_odd/2)X（10⁷: 495940 vs
+495946.9・比 0.999986）・偶数 n の B 平均 → c_odd（観測
+0.0991880・差 1.4·10⁻⁶）・奇数 n の B 平均 → 2c_even − c_odd =
+8c/5 = √2·asinh(1)/π = 0.3967575105…（観測 0.3967134・差
+4.4·10⁻⁵）。
+
+**正誤**: 初版 §7 の「奇数 n の平均 → √2·asinh(1)/π ≈
+0.3967800（差 6.7·10⁻⁵）」は数値誤記。正しくは 0.3967575105
+（差 4.4·10⁻⁵）。
 
 ## 次の課題
 
 1. **B(n) の閉形式**: B(n) を n²+8 の Z[√2] における約数構造
    （2^ω 型・分岐 O は y²+4 の約数対）で書く。2 の冪ヒスト
    グラムの説明・偶数 n の精度の異常（−6.9 @10⁷）の解明。
-2. **dp-odd = c_odd・dp-even = c/5 の証明**: K2073 §2.4-2.5 の
-   Euler 積を d′ の偶奇に分けた Dirichlet 級数で実行。
-   c_even = c_odd + c/5 の厳密化。
+2. **解決済み（アメンド 1）**: H_dpod → c_odd・H_dpeven → c/5
+   を Wiener–Ikehara + 部分和分で証明・c_even = c_odd + c/5 が
+   啓発和レベルで確定。D レベルへの昇格は K2073 の均衡分布
+   予想（D−H = o(X)）と同値で、分散解析（次課題 3）が一部。
 3. **D−H の分散解析**: 各 (d, 根) ペアの丸め誤差の分散和で
    RMS ~ c·X^{1/2}/log^{1/4}X を見積り、X^{1/4} 仮説と対決。
 4. **10⁹ 掃引**（D−H の指数同定・メモリ分割で実行可能）。
