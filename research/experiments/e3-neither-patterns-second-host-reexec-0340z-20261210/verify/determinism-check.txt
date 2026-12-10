@@ -1,0 +1,33 @@
+# Determinism / reproduction check (e3 second-host re-exec, 0340z pass, 2026-12-10)
+#
+# Re-executed from the staged, pin-verified scripts:
+#   pass 1: node e3_neither_patterns.js analysis;  node e3_neither_patterns.js search 1..5
+#   pass 2: same, fresh process each
+# All invocations exit 0; stderr empty (no warnings from the script itself).
+# Wall times (sandbox host, single core, node v22.23.5):
+#   pass 1: analysis 0.34s, search-1 1.01s, search-2 2.11s, search-3 0.98s, search-4 2.04s, search-5 2.16s
+#   pass 2: analysis 0.37s, search-1 1.03s, search-2 2.57s, search-3 0.92s, search-4 2.07s, search-5 2.08s
+#
+# Byte comparison (cmp) of re-exec output vs the published e3 logs, and pass 1 vs pass 2:
+
+file                pass1-vs-published   pass2-vs-published   pass1-vs-pass2   bytes
+analysis.log        MATCH                MATCH                MATCH           14538
+search-1.log        MATCH                MATCH                MATCH           983
+search-2.log        MATCH                MATCH                MATCH           4787
+search-3.log        MATCH                MATCH                MATCH           2508
+search-4.log        MATCH                MATCH                MATCH           4104
+search-5.log        MATCH                MATCH                MATCH           24909
+
+# 12/12 byte-identical (run1 == run2 == published, per file).
+#
+# Determinism is structural: no Date, no randomness, fixed MR bases, fixed rho
+# c-ladder, fixed search order, BigInt arithmetic only (stated in the script
+# header and confirmed by inspection of the staged source). No seeding needed.
+#
+# sha256 of the re-executed logs (identical to the published MANIFEST pins):
+92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430  output/run1/analysis.log
+f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf  output/run1/search-1.log
+e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4  output/run1/search-2.log
+e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec  output/run1/search-3.log
+afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae  output/run1/search-4.log
+d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e  output/run1/search-5.log

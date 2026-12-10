@@ -1,0 +1,19 @@
+# Staging pin verification (e3 second-host re-exec, 0340z pass, 2026-12-10)
+#
+# The three script files of the e3 kit were fetched zero-transcription from
+# main (HEAD 09d61eff at fetch time) into a sibling staging layout and
+# verified before anything ran:
+#   - repo git blob SHA-1, recomputed locally as  printf "blob <len>\0" | cat - file | sha1sum
+#     and compared with the SHA reported by the fetch tool, and
+#   - sha256, compared with the pins in the published e3 MANIFEST-sha256.txt.
+# All 3/3 MATCH on both axes. No file was transcribed or edited by hand.
+
+file                            git-blob-sha1 (fetch)                                       git-blob-sha1 (local)                                        sha256 (MANIFEST pin)                                        sha256 (local)                                               verdict
+e3_neither_patterns.js          544ccc5497f315ae7b400486346cc795f77aa22f                     544ccc5497f315ae7b400486346cc795f77aa22f                     b19eb3be836a292882a91e305d25da809f056d4ad00f704d325616bc2b0cfdfa  b19eb3be836a292882a91e305d25da809f056d4ad00f704d325616bc2b0cfdfa  MATCH
+branches_110.txt                9c024e34a2ba729027758d54a706441a93a06101                     9c024e34a2ba729027758d54a706441a93a06101                     e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6  e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6  MATCH
+e2_w_census_span16m.log         59bc426f3f50b0234ad04665a1b506abe715388e                     59bc426f3f50b0234ad04665a1b506abe715388e                     ef6249ba1dbf8349ff06eaa9295cb0baab75e5ad1a9d6173df26c00702f84b57  ef6249ba1dbf8349ff06eaa9295cb0baab75e5ad1a9d6173df26c00702f84b57  MATCH
+
+# The 12 published output logs (run1/run2 x {analysis, search-1..5}) were also
+# fetched zero-transcription (two batches) and their sha256 verified against
+# the published e3 MANIFEST pins before the re-exec comparison; 12/12 MATCH,
+# and run1 == run2 at the fetch level (identical git blob SHAs per file).

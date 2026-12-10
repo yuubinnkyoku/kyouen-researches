@@ -1,0 +1,138 @@
+=== S0: input pins ===
+branches_110.txt sha256 = e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6 [PIN OK]
+e2_w_census_span16m.log sha256 = ef6249ba1dbf8349ff06eaa9295cb0baab75e5ad1a9d6173df26c00702f84b57 [PIN OK]
+branches=110 census_rows=668
+=== S1: census assignment + Lemma R + basic invariants ===
+census rows=668 -> distinct (w,r) keys=336: 332 keys x2 rows (twin +-s circles), 4 keys x1 row (self-twin s=0) :: -3,-1 -3,1 3,-1 3,1
+gcd(C,pq)=1: 110/110; max v2(pq)=2 (8|pq never); LemmaR on 336 census keys; main-valid 336/336; also-flip-valid 116
+=== S2: T4-prime effective-unit classification ===
+impossible (effUnits<=1): 15
+  pos(2,1) C=1= effUnits=0
+  neg(1,1) C=2=2 effUnits=0
+  neg(5,4) C=9=3^2 effUnits=1
+  neg(25,13) C=38=2*19 effUnits=1
+  neg(52,29) C=81=3^4 effUnits=1
+  neg(29,17) C=46=2*23 effUnits=1
+  pos(25,2) C=23=23 effUnits=1
+  neg(277,145) C=422=2*211 effUnits=1
+  pos(16690,593) C=16097=16097 effUnits=1
+  neg(53,41) C=94=2*47 effUnits=1
+  neg(65,41) C=106=2*53 effUnits=1
+  neg(1368457,710905) C=2079362=2*1039681 effUnits=1
+  neg(436,293) C=729=3^6 effUnits=1
+  neg(3977,2105) C=6082=2*3041 effUnits=1
+  pos(257,34) C=223=223 effUnits=1
+candidates (effUnits>=2): 95
+=== S3: pattern local-solvability census (candidates) ===
+  pos(37,1) C=36 units=[4,9] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  neg(260,181) C=441 units=[9,49] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  neg(100,89) C=189 units=[7,27] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  neg(101,52) C=153 units=[9,17] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  pos(53,17) C=36 units=[4,9] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  neg(181,116) C=297 units=[11,27] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  neg(1109,772) C=1881 units=[9,11,19] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(1405,37) C=1368 units=[8,9,19] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  neg(949,493) C=1442 units=[7,103] k=2 lifts=2 assigns=4 mixed=2 mixedLifts=4 locallySolvable=8 S3=4 S1=4 S2=4
+  pos(257,5) C=252 units=[4,7,9] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(229,13) C=216 units=[8,27] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  neg(1949,1061) C=3010 units=[5,7,43] k=3 lifts=2 assigns=8 mixed=6 mixedLifts=12 locallySolvable=16 S3=12 S1=12 S2=12
+  pos(941,221) C=720 units=[5,9,16] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(181,73) C=108 units=[4,27] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  pos(85,13) C=72 units=[8,9] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  pos(554,109) C=445 units=[5,89] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  neg(500,337) C=837 units=[27,31] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  neg(2809,1921) C=4730 units=[5,11,43] k=3 lifts=2 assigns=8 mixed=6 mixedLifts=12 locallySolvable=16 S3=12 S1=12 S2=12
+  pos(577,145) C=432 units=[16,27] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  pos(773,17) C=756 units=[4,7,27] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(41,5) C=36 units=[4,9] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  pos(365,149) C=216 units=[8,27] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  neg(257,148) C=405 units=[5,81] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  pos(11629,1369) C=10260 units=[4,5,19,27] k=4 lifts=1 assigns=16 mixed=14 mixedLifts=14 locallySolvable=16 S3=14 S1=14 S2=14
+  neg(377,197) C=574 units=[7,41] k=2 lifts=2 assigns=4 mixed=2 mixedLifts=4 locallySolvable=8 S3=4 S1=4 S2=4
+  neg(932,661) C=1593 units=[27,59] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  pos(53353,1405) C=51948 units=[4,13,27,37] k=4 lifts=1 assigns=16 mixed=14 mixedLifts=14 locallySolvable=16 S3=14 S1=14 S2=14
+  neg(661,500) C=1161 units=[27,43] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  neg(3809,3137) C=6946 units=[23,151] k=2 lifts=2 assigns=4 mixed=2 mixedLifts=4 locallySolvable=8 S3=4 S1=4 S2=4
+  neg(36037,18721) C=54758 units=[11,19,131] k=3 lifts=2 assigns=8 mixed=6 mixedLifts=12 locallySolvable=16 S3=12 S1=12 S2=12
+  pos(689,5) C=684 units=[4,9,19] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  neg(67076,46693) C=113769 units=[9,12641] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  pos(5473,1) C=5472 units=[9,19,32] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  neg(1972,1097) C=3069 units=[9,11,31] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(1109,857) C=252 units=[4,7,9] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(1601,17) C=1584 units=[9,11,16] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  neg(2333,1636) C=3969 units=[49,81] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  pos(65,29) C=36 units=[4,9] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  pos(1465,2) C=1463 units=[7,11,19] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(53954,5017) C=48937 units=[7,6991] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  neg(128644,98093) C=226737 units=[7,9,59,61] k=4 lifts=1 assigns=16 mixed=14 mixedLifts=14 locallySolvable=16 S3=14 S1=14 S2=14
+  pos(4373,3293) C=1080 units=[5,8,27] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(1525,337) C=1188 units=[4,11,27] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  neg(286117,199172) C=485289 units=[7,9,7703] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(409,13) C=396 units=[4,9,11] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  neg(8465,8356) C=16821 units=[7,27,89] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(28225,1261) C=26964 units=[4,7,9,107] k=4 lifts=1 assigns=16 mixed=14 mixedLifts=14 locallySolvable=16 S3=14 S1=14 S2=14
+  pos(1018,101) C=917 units=[7,131] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  neg(33973,17876) C=51849 units=[7,9,823] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(89,17) C=72 units=[8,9] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  pos(21865,3074) C=18791 units=[19,23,43] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(12385,109) C=12276 units=[4,9,11,31] k=4 lifts=1 assigns=16 mixed=14 mixedLifts=14 locallySolvable=16 S3=14 S1=14 S2=14
+  neg(2137,1220) C=3357 units=[9,373] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  pos(2957,10) C=2947 units=[7,421] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  neg(46804,28013) C=74817 units=[17,27,163] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(471745,99793) C=371952 units=[7,16,41,81] k=4 lifts=1 assigns=16 mixed=14 mixedLifts=14 locallySolvable=16 S3=14 S1=14 S2=14
+  pos(313921,113797) C=200124 units=[4,17,27,109] k=4 lifts=1 assigns=16 mixed=14 mixedLifts=14 locallySolvable=16 S3=14 S1=14 S2=14
+  neg(449,388) C=837 units=[27,31] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  neg(252601,127513) C=380114 units=[7,19,1429] k=3 lifts=2 assigns=8 mixed=6 mixedLifts=12 locallySolvable=16 S3=12 S1=12 S2=12
+  pos(2026009,53353) C=1972656 units=[7,9,16,19,103] k=5 lifts=1 assigns=32 mixed=30 mixedLifts=30 locallySolvable=32 S3=30 S1=30 S2=30
+  pos(4181,3137) C=1044 units=[4,9,29] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(949,157) C=792 units=[8,9,11] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  neg(1338397,1020548) C=2358945 units=[5,9,19,31,89] k=5 lifts=1 assigns=32 mixed=30 mixedLifts=30 locallySolvable=32 S3=30 S1=30 S2=30
+  pos(8149,949) C=7200 units=[9,25,32] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  neg(142297,72164) C=214461 units=[27,47,169] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  neg(24373,12356) C=36729 units=[7,9,11,53] k=4 lifts=1 assigns=16 mixed=14 mixedLifts=14 locallySolvable=16 S3=14 S1=14 S2=14
+  pos(9962,6997) C=2965 units=[5,593] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  pos(9685,73) C=9612 units=[4,27,89] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(10933,3265) C=7668 units=[4,27,71] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  neg(13108,9113) C=22221 units=[27,823] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  neg(10996,7877) C=18873 units=[81,233] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  pos(48281,11237) C=37044 units=[4,27,343] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  neg(697,356) C=1053 units=[13,81] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  neg(5317,2965) C=8282 units=[41,101] k=2 lifts=2 assigns=4 mixed=2 mixedLifts=4 locallySolvable=8 S3=4 S1=4 S2=4
+  neg(54793,38132) C=92925 units=[7,9,25,59] k=4 lifts=1 assigns=16 mixed=14 mixedLifts=14 locallySolvable=16 S3=14 S1=14 S2=14
+  pos(43165,397) C=42768 units=[11,16,243] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  neg(2992580,1533781) C=4526361 units=[7,729,887] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  neg(1097,593) C=1690 units=[5,169] k=2 lifts=2 assigns=4 mixed=2 mixedLifts=4 locallySolvable=8 S3=4 S1=4 S2=4
+  pos(5849,233) C=5616 units=[13,16,27] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(449,233) C=216 units=[8,27] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  pos(247253,18833) C=228420 units=[4,5,47,243] k=4 lifts=1 assigns=16 mixed=14 mixedLifts=14 locallySolvable=16 S3=14 S1=14 S2=14
+  neg(17305348,12046613) C=29351961 units=[9,769,4241] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(823021,1537) C=821484 units=[4,9,19,1201] k=4 lifts=1 assigns=16 mixed=14 mixedLifts=14 locallySolvable=16 S3=14 S1=14 S2=14
+  neg(244,197) C=441 units=[9,49] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  pos(301729,60817) C=240912 units=[7,9,16,239] k=4 lifts=1 assigns=16 mixed=14 mixedLifts=14 locallySolvable=16 S3=14 S1=14 S2=14
+  pos(2062141,205) C=2061936 units=[16,37,43,81] k=4 lifts=1 assigns=16 mixed=14 mixedLifts=14 locallySolvable=16 S3=14 S1=14 S2=14
+  pos(121138,35369) C=85769 units=[199,431] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  pos(8875105,825266) C=8049839 units=[7,23,49999] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(8753,850) C=7903 units=[7,1129] k=2 lifts=1 assigns=4 mixed=2 mixedLifts=2 locallySolvable=4 S3=2 S1=2 S2=2
+  pos(67405,17077) C=50328 units=[8,27,233] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(1313,521) C=792 units=[8,9,11] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(46705,24578) C=22127 units=[7,29,109] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(45901,40933) C=4968 units=[8,23,27] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(2197,1945) C=252 units=[4,7,9] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+  pos(639097,575521) C=63576 units=[8,9,883] k=3 lifts=1 assigns=8 mixed=6 mixedLifts=6 locallySolvable=8 S3=6 S1=6 S2=6
+S3 TOTAL: assignments=756 mixed=566 mixedLifts=600 locallySolvableLifts(all assigns)=808
+S3 structural lemma checks: S3=600/600 S1=600/600 S2=600/600
+=== S5: neither-point deep checks (pos(89,17)) ===
+  (55,219) beta=21 t=-13 X=-11278224 PellOK
+  (55,-219) beta=51 t=-42 X=36435744 PellOK
+  (-55,219) beta=51 t=42 X=-36435744 PellOK
+  (-55,-219) beta=21 t=13 X=11278224 PellOK
+  pos(89,17) census pts=4; neither pts not among census: true
+=== S6: search chunk plan (10x window) ===
+chunks=5 (cap 4000000 iters/chunk)
+chunk 1: n=1 estIters=5349940 :: pos(37,1)
+chunk 2: n=13 estIters=3798026 :: neg(260,181),neg(100,89),neg(101,52),pos(53,17),neg(181,116),neg(1109,772),pos(1405,37),neg(949,493),pos(257,5),pos(229,13),neg(1949,1061),pos(941,221),pos(181,73)
+chunk 3: n=6 estIters=1598170 :: pos(85,13),pos(554,109),neg(500,337),neg(2809,1921),pos(577,145),pos(773,17)
+chunk 4: n=10 estIters=3965870 :: pos(41,5),pos(365,149),neg(257,148),pos(11629,1369),neg(377,197),neg(932,661),pos(53353,1405),neg(661,500),neg(3809,3137),neg(36037,18721)
+chunk 5: n=65 estIters=2280202 :: pos(689,5),neg(67076,46693),pos(5473,1),neg(1972,1097),pos(1109,857),pos(1601,17),neg(2333,1636),pos(65,29),pos(1465,2),pos(53954,5017),neg(128644,98093),pos(4373,3293),pos(1525,337),neg(286117,199172),pos(409,13),neg(8465,8356),pos(28225,1261),pos(1018,101),neg(33973,17876),pos(89,17),pos(21865,3074),pos(12385,109),neg(2137,1220),pos(2957,10),neg(46804,28013),pos(471745,99793),pos(313921,113797),neg(449,388),neg(252601,127513),pos(2026009,53353),pos(4181,3137),pos(949,157),neg(1338397,1020548),pos(8149,949),neg(142297,72164),neg(24373,12356),pos(9962,6997),pos(9685,73),pos(10933,3265),neg(13108,9113),neg(10996,7877),pos(48281,11237),neg(697,356),neg(5317,2965),neg(54793,38132),pos(43165,397),neg(2992580,1533781),neg(1097,593),pos(5849,233),pos(449,233),pos(247253,18833),neg(17305348,12046613),pos(823021,1537),neg(244,197),pos(301729,60817),pos(2062141,205),pos(121138,35369),pos(8875105,825266),pos(8753,850),pos(67405,17077),pos(1313,521),pos(46705,24578),pos(45901,40933),pos(2197,1945),pos(639097,575521)
+total est iters=16992208
+=== TOTAL_OK=921 TOTAL_BAD=0 ===

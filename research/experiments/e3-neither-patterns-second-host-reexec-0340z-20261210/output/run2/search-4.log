@@ -1,0 +1,60 @@
+=== E3 neither-patterns search stage: chunk 4 ===
+inputs: branches_110.txt sha256=e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6 [PIN OK] / e2_w_census_span16m.log sha256=ef6249ba1dbf8349ff06eaa9295cb0baab75e5ad1a9d6173df26c00702f84b57 [PIN OK]
+window(10x): |w| <= 330736960, |r| <= 440000000; box(1x): |w| <= 33073696, |r| <= 44000000
+chunk 4: pos(41,5),pos(365,149),neg(257,148),pos(11629,1369),neg(377,197),neg(932,661),pos(53353,1405),neg(661,500),neg(3809,3137),neg(36037,18721)
+  pos(41,5) C=36 k=2 classes=4 wmax=94576860 iter=3690804/3690804 census=4 pts=8 main=4 flip=4 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (2738,12738) cls=main beyond=0 census=1
+    pt (2738,-12738) cls=flip beyond=0 census=0
+    pt (1595793,7424109) cls=main beyond=0 census=1
+    pt (1595793,-7424109) cls=flip beyond=0 census=0
+    pt (-1595793,7424109) cls=flip beyond=0 census=0
+    pt (-1595793,-7424109) cls=main beyond=0 census=1
+    pt (-2738,12738) cls=flip beyond=0 census=0
+    pt (-2738,-12738) cls=main beyond=0 census=1
+  pos(365,149) C=216 k=2 classes=8 wmax=134412927 iter=39544/39544 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (7108,23268) cls=flip beyond=0 census=0
+    pt (7108,-23268) cls=main beyond=0 census=1
+    pt (-7108,23268) cls=main beyond=0 census=1
+    pt (-7108,-23268) cls=flip beyond=0 census=0
+  neg(257,148) C=405 k=2 classes=4 wmax=330736960 iter=139124/139124 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (21861,13392) cls=main beyond=0 census=1
+    pt (21861,-13392) cls=flip beyond=0 census=0
+    pt (-21861,13392) cls=flip beyond=0 census=0
+    pt (-21861,-13392) cls=main beyond=0 census=1
+  pos(11629,1369) C=10260 k=4 classes=8 wmax=93333335 iter=92/92 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (3990,18810) cls=main beyond=0 census=1
+    pt (3990,-18810) cls=flip beyond=0 census=0
+    pt (-3990,18810) cls=flip beyond=0 census=0
+    pt (-3990,-18810) cls=main beyond=0 census=1
+  neg(377,197) C=574 k=2 classes=8 wmax=330736960 iter=71250/71250 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (-38007,13571) cls=main beyond=0 census=1
+    pt (-38007,-13571) cls=flip beyond=0 census=0
+    pt (38007,13571) cls=flip beyond=0 census=0
+    pt (38007,-13571) cls=main beyond=0 census=1
+  neg(932,661) C=1593 k=2 classes=4 wmax=330736960 iter=8588/8588 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (44181,38556) cls=flip beyond=0 census=0
+    pt (44181,-38556) cls=main beyond=0 census=1
+    pt (-44181,38556) cls=main beyond=0 census=1
+    pt (-44181,-38556) cls=flip beyond=0 census=0
+  pos(53353,1405) C=51948 k=4 classes=8 wmax=48888889 iter=10/10 census=4 pts=4 main=0 flip=0 both=4 neither=0 beyond=0 mm=0 rm=0
+    pt (8658,77922) cls=both beyond=0 census=1
+    pt (8658,-77922) cls=both beyond=0 census=1
+    pt (-8658,77922) cls=both beyond=0 census=1
+    pt (-8658,-77922) cls=both beyond=0 census=1
+  neg(661,500) C=1161 k=2 classes=4 wmax=330736960 iter=16008/16008 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (71943,66060) cls=flip beyond=0 census=0
+    pt (71943,-66060) cls=main beyond=0 census=1
+    pt (-71943,66060) cls=main beyond=0 census=1
+    pt (-71943,-66060) cls=flip beyond=0 census=0
+  neg(3809,3137) C=6946 k=2 classes=8 wmax=330736960 iter=442/442 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (78369,75349) cls=flip beyond=0 census=0
+    pt (78369,-75349) cls=main beyond=0 census=1
+    pt (-78369,75349) cls=main beyond=0 census=1
+    pt (-78369,-75349) cls=flip beyond=0 census=0
+  neg(36037,18721) C=54758 k=3 classes=8 wmax=330736960 iter=8/8 census=4 pts=4 main=0 flip=0 both=4 neither=0 beyond=0 mm=0 rm=0
+    pt (82137,27379) cls=both beyond=0 census=1
+    pt (82137,-27379) cls=both beyond=0 census=1
+    pt (-82137,27379) cls=both beyond=0 census=1
+    pt (-82137,-27379) cls=both beyond=0 census=1
+chunk 4 TOTAL: branches=10 iter=3965870 pts=44 main=18 flip=18 both=8 neither=0 beyond=0 mm=0 rm=0
+=== TOTAL_OK=172 TOTAL_BAD=0 ===

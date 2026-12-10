@@ -1,0 +1,71 @@
+=== E3 neither-patterns search stage: chunk 2 ===
+inputs: branches_110.txt sha256=e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6 [PIN OK] / e2_w_census_span16m.log sha256=ef6249ba1dbf8349ff06eaa9295cb0baab75e5ad1a9d6173df26c00702f84b57 [PIN OK]
+window(10x): |w| <= 330736960, |r| <= 440000000; box(1x): |w| <= 33073696, |r| <= 44000000
+chunk 2: neg(260,181),neg(100,89),neg(101,52),pos(53,17),neg(181,116),neg(1109,772),pos(1405,37),neg(949,493),pos(257,5),pos(229,13),neg(1949,1061),pos(941,221),pos(181,73)
+  neg(260,181) C=441 k=2 classes=8 wmax=330736960 iter=224894/224894 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (343,294) cls=main beyond=0 census=1
+    pt (343,-294) cls=flip beyond=0 census=0
+    pt (-343,294) cls=flip beyond=0 census=0
+    pt (-343,-294) cls=main beyond=0 census=1
+  neg(100,89) C=189 k=2 classes=4 wmax=330736960 iter=594584/594584 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (657,648) cls=flip beyond=0 census=0
+    pt (657,-648) cls=main beyond=0 census=1
+    pt (-657,648) cls=main beyond=0 census=1
+    pt (-657,-648) cls=flip beyond=0 census=0
+  neg(101,52) C=153 k=2 classes=4 wmax=330736960 iter=1007576/1007576 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (697,204) cls=main beyond=0 census=1
+    pt (697,-204) cls=flip beyond=0 census=0
+    pt (-697,204) cls=flip beyond=0 census=0
+    pt (-697,-204) cls=main beyond=0 census=1
+  pos(53,17) C=36 k=2 classes=4 wmax=127674124 iter=1133620/1133620 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (242,834) cls=flip beyond=0 census=0
+    pt (242,-834) cls=main beyond=0 census=1
+    pt (-242,834) cls=main beyond=0 census=1
+    pt (-242,-834) cls=flip beyond=0 census=0
+  neg(181,116) C=297 k=2 classes=4 wmax=330736960 iter=252038/252038 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (1467,1134) cls=flip beyond=0 census=0
+    pt (1467,-1134) cls=main beyond=0 census=1
+    pt (-1467,1134) cls=main beyond=0 census=1
+    pt (-1467,-1134) cls=flip beyond=0 census=0
+  neg(1109,772) C=1881 k=3 classes=4 wmax=330736960 iter=6182/6182 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (1463,1254) cls=main beyond=0 census=1
+    pt (1463,-1254) cls=flip beyond=0 census=0
+    pt (-1463,1254) cls=flip beyond=0 census=0
+    pt (-1463,-1254) cls=main beyond=0 census=1
+  pos(1405,37) C=1368 k=3 classes=8 wmax=48889306 iter=15048/15048 census=4 pts=4 main=0 flip=0 both=4 neither=0 beyond=0 mm=0 rm=0
+    pt (228,2052) cls=both beyond=0 census=1
+    pt (228,-2052) cls=both beyond=0 census=1
+    pt (-228,2052) cls=both beyond=0 census=1
+    pt (-228,-2052) cls=both beyond=0 census=1
+  neg(949,493) C=1442 k=2 classes=16 wmax=330736960 iter=22620/22620 census=4 pts=4 main=0 flip=0 both=4 neither=0 beyond=0 mm=0 rm=0
+    pt (2163,721) cls=both beyond=0 census=1
+    pt (2163,-721) cls=both beyond=0 census=1
+    pt (-2163,721) cls=both beyond=0 census=1
+    pt (-2163,-721) cls=both beyond=0 census=1
+  pos(257,5) C=252 k=3 classes=4 wmax=42370630 iter=263786/263786 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (273,2835) cls=flip beyond=0 census=0
+    pt (273,-2835) cls=main beyond=0 census=1
+    pt (-273,2835) cls=main beyond=0 census=1
+    pt (-273,-2835) cls=flip beyond=0 census=0
+  pos(229,13) C=216 k=2 classes=4 wmax=69272609 iter=186156/186156 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (580,3684) cls=flip beyond=0 census=0
+    pt (580,-3684) cls=main beyond=0 census=1
+    pt (-580,3684) cls=main beyond=0 census=1
+    pt (-580,-3684) cls=flip beyond=0 census=0
+  neg(1949,1061) C=3010 k=3 classes=4 wmax=330736960 iter=1278/1278 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (8385,4085) cls=flip beyond=0 census=0
+    pt (8385,-4085) cls=main beyond=0 census=1
+    pt (-8385,4085) cls=main beyond=0 census=1
+    pt (-8385,-4085) cls=flip beyond=0 census=0
+  pos(941,221) C=720 k=3 classes=8 wmax=117655680 iter=9052/9052 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (2920,10920) cls=flip beyond=0 census=0
+    pt (2920,-10920) cls=main beyond=0 census=1
+    pt (-2920,10920) cls=main beyond=0 census=1
+    pt (-2920,-10920) cls=flip beyond=0 census=0
+  pos(181,73) C=108 k=2 classes=4 wmax=134101887 iter=81192/81192 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (3458,11346) cls=flip beyond=0 census=0
+    pt (3458,-11346) cls=main beyond=0 census=1
+    pt (-3458,11346) cls=main beyond=0 census=1
+    pt (-3458,-11346) cls=flip beyond=0 census=0
+chunk 2 TOTAL: branches=13 iter=3798026 pts=52 main=22 flip=22 both=8 neither=0 beyond=0 mm=0 rm=0
+=== TOTAL_OK=208 TOTAL_BAD=0 ===

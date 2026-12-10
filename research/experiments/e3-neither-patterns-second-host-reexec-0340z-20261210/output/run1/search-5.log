@@ -1,0 +1,355 @@
+=== E3 neither-patterns search stage: chunk 5 ===
+inputs: branches_110.txt sha256=e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6 [PIN OK] / e2_w_census_span16m.log sha256=ef6249ba1dbf8349ff06eaa9295cb0baab75e5ad1a9d6173df26c00702f84b57 [PIN OK]
+window(10x): |w| <= 330736960, |r| <= 440000000; box(1x): |w| <= 33073696, |r| <= 44000000
+chunk 5: pos(689,5),neg(67076,46693),pos(5473,1),neg(1972,1097),pos(1109,857),pos(1601,17),neg(2333,1636),pos(65,29),pos(1465,2),pos(53954,5017),neg(128644,98093),pos(4373,3293),pos(1525,337),neg(286117,199172),pos(409,13),neg(8465,8356),pos(28225,1261),pos(1018,101),neg(33973,17876),pos(89,17),pos(21865,3074),pos(12385,109),neg(2137,1220),pos(2957,10),neg(46804,28013),pos(471745,99793),pos(313921,113797),neg(449,388),neg(252601,127513),pos(2026009,53353),pos(4181,3137),pos(949,157),neg(1338397,1020548),pos(8149,949),neg(142297,72164),neg(24373,12356),pos(9962,6997),pos(9685,73),pos(10933,3265),neg(13108,9113),neg(10996,7877),pos(48281,11237),neg(697,356),neg(5317,2965),neg(54793,38132),pos(43165,397),neg(2992580,1533781),neg(1097,593),pos(5849,233),pos(449,233),pos(247253,18833),neg(17305348,12046613),pos(823021,1537),neg(244,197),pos(301729,60817),pos(2062141,205),pos(121138,35369),pos(8875105,825266),pos(8753,850),pos(67405,17077),pos(1313,521),pos(46705,24578),pos(45901,40933),pos(2197,1945),pos(639097,575521)
+  pos(689,5) C=684 k=3 classes=8 wmax=26266222 iter=121992/121992 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (-6118,102486) cls=main beyond=0 census=1
+    pt (-6118,-102486) cls=flip beyond=0 census=0
+    pt (6118,102486) cls=flip beyond=0 census=0
+    pt (6118,-102486) cls=main beyond=0 census=1
+  neg(67076,46693) C=113769 k=2 classes=16 wmax=330736960 iter=6/6 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (88487,75846) cls=main beyond=0 census=1
+    pt (88487,-75846) cls=flip beyond=0 census=0
+    pt (-88487,75846) cls=flip beyond=0 census=0
+    pt (-88487,-75846) cls=main beyond=0 census=1
+  pos(5473,1) C=5472 k=3 classes=4 wmax=4204610 iter=6148/6148 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (1292,135204) cls=flip beyond=0 census=0
+    pt (1292,-135204) cls=main beyond=0 census=1
+    pt (-1292,135204) cls=main beyond=0 census=1
+    pt (-1292,-135204) cls=flip beyond=0 census=0
+  neg(1972,1097) C=3069 k=3 classes=8 wmax=330736960 iter=4892/4892 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (193413,104544) cls=flip beyond=0 census=0
+    pt (193413,-104544) cls=main beyond=0 census=1
+    pt (-193413,104544) cls=main beyond=0 census=1
+    pt (-193413,-104544) cls=flip beyond=0 census=0
+  pos(1109,857) C=252 k=3 classes=4 wmax=145589770 iter=1228/1228 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (79494,240246) cls=flip beyond=0 census=0
+    pt (79494,-240246) cls=main beyond=0 census=1
+    pt (-79494,240246) cls=main beyond=0 census=1
+    pt (-79494,-240246) cls=flip beyond=0 census=0
+  pos(1601,17) C=1584 k=3 classes=4 wmax=31641235 iter=9302/9302 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (-19172,266604) cls=main beyond=0 census=1
+    pt (-19172,-266604) cls=flip beyond=0 census=0
+    pt (19172,266604) cls=flip beyond=0 census=0
+    pt (19172,-266604) cls=main beyond=0 census=1
+  neg(2333,1636) C=3969 k=2 classes=4 wmax=330736960 iter=1388/1388 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (273069,235764) cls=flip beyond=0 census=0
+    pt (273069,-235764) cls=main beyond=0 census=1
+    pt (-273069,235764) cls=main beyond=0 census=1
+    pt (-273069,-235764) cls=flip beyond=0 census=0
+  pos(65,29) C=36 k=2 classes=8 wmax=136602055 iter=1159488/1159488 census=4 pts=4 main=0 flip=0 both=4 neither=0 beyond=0 mm=0 rm=0
+    pt (96582,311094) cls=both beyond=0 census=1
+    pt (96582,-311094) cls=both beyond=0 census=1
+    pt (-96582,311094) cls=both beyond=0 census=1
+    pt (-96582,-311094) cls=both beyond=0 census=1
+  pos(1465,2) C=1463 k=3 classes=4 wmax=11476081 iter=62668/62668 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (-8652,331723) cls=main beyond=0 census=1
+    pt (-8652,-331723) cls=flip beyond=0 census=0
+    pt (8652,331723) cls=flip beyond=0 census=0
+    pt (8652,-331723) cls=main beyond=0 census=1
+  pos(53954,5017) C=48937 k=2 classes=16 wmax=85161290 iter=20/20 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (41946,216721) cls=main beyond=0 census=1
+    pt (41946,-216721) cls=flip beyond=0 census=0
+    pt (-41946,216721) cls=flip beyond=0 census=0
+    pt (-41946,-216721) cls=main beyond=0 census=1
+  neg(128644,98093) C=226737 k=4 classes=16 wmax=330736960 iter=2/2 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (327509,302316) cls=flip beyond=0 census=0
+    pt (327509,-302316) cls=main beyond=0 census=1
+    pt (-327509,302316) cls=main beyond=0 census=1
+    pt (-327509,-302316) cls=flip beyond=0 census=0
+  pos(4373,3293) C=1080 k=3 classes=8 wmax=145364249 iter=164/164 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (120540,364860) cls=flip beyond=0 census=0
+    pt (120540,-364860) cls=main beyond=0 census=1
+    pt (-120540,364860) cls=main beyond=0 census=1
+    pt (-120540,-364860) cls=flip beyond=0 census=0
+  pos(1525,337) C=1188 k=3 classes=8 wmax=115579905 iter=3600/3600 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (106007,403557) cls=flip beyond=0 census=0
+    pt (106007,-403557) cls=main beyond=0 census=1
+    pt (-106007,403557) cls=main beyond=0 census=1
+    pt (-106007,-403557) cls=flip beyond=0 census=0
+  neg(286117,199172) C=485289 k=3 classes=32 wmax=330736960 iter=4/4 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (377447,323526) cls=main beyond=0 census=1
+    pt (377447,-323526) cls=flip beyond=0 census=0
+    pt (-377447,323526) cls=flip beyond=0 census=0
+    pt (-377447,-323526) cls=main beyond=0 census=1
+  pos(409,13) C=396 k=3 classes=4 wmax=53363077 iter=80292/80292 census=4 pts=8 main=4 flip=4 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (-99653,821679) cls=main beyond=0 census=1
+    pt (-99653,-821679) cls=flip beyond=0 census=0
+    pt (-46483,383271) cls=flip beyond=0 census=0
+    pt (-46483,-383271) cls=main beyond=0 census=1
+    pt (46483,383271) cls=main beyond=0 census=1
+    pt (46483,-383271) cls=flip beyond=0 census=0
+    pt (99653,821679) cls=flip beyond=0 census=0
+    pt (99653,-821679) cls=main beyond=0 census=1
+  neg(8465,8356) C=16821 k=3 classes=8 wmax=330736960 iter=150/150 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (529817,529728) cls=flip beyond=0 census=0
+    pt (529817,-529728) cls=main beyond=0 census=1
+    pt (-529817,529728) cls=main beyond=0 census=1
+    pt (-529817,-529728) cls=flip beyond=0 census=0
+  pos(28225,1261) C=26964 k=4 classes=16 wmax=62315562 iter=52/52 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (56282,397398) cls=main beyond=0 census=1
+    pt (56282,-397398) cls=flip beyond=0 census=0
+    pt (-56282,397398) cls=flip beyond=0 census=0
+    pt (-56282,-397398) cls=main beyond=0 census=1
+  pos(1018,101) C=917 k=2 classes=4 wmax=87378598 iter=13596/13596 census=4 pts=8 main=4 flip=4 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (104646,526951) cls=main beyond=0 census=1
+    pt (104646,-526951) cls=flip beyond=0 census=0
+    pt (413100,2080189) cls=flip beyond=0 census=0
+    pt (413100,-2080189) cls=main beyond=0 census=1
+    pt (-413100,2080189) cls=main beyond=0 census=1
+    pt (-413100,-2080189) cls=flip beyond=0 census=0
+    pt (-104646,526951) cls=flip beyond=0 census=0
+    pt (-104646,-526951) cls=main beyond=0 census=1
+  neg(33973,17876) C=51849 k=3 classes=16 wmax=330736960 iter=38/38 census=4 pts=4 main=0 flip=0 both=4 neither=0 beyond=0 mm=0 rm=0
+    pt (812301,311094) cls=both beyond=0 census=1
+    pt (812301,-311094) cls=both beyond=0 census=1
+    pt (-812301,311094) cls=both beyond=0 census=1
+    pt (-812301,-311094) cls=both beyond=0 census=1
+  pos(89,17) C=72 k=2 classes=4 wmax=110510178 iter=584324/584324 census=4 pts=8 main=0 flip=0 both=4 neither=4 beyond=0 mm=0 rm=0
+    pt (55,219) cls=neither beyond=0 census=0
+    pt (55,-219) cls=neither beyond=0 census=0
+    pt (225492,897804) cls=both beyond=0 census=1
+    pt (225492,-897804) cls=both beyond=0 census=1
+    pt (-225492,897804) cls=both beyond=0 census=1
+    pt (-225492,-897804) cls=both beyond=0 census=1
+    pt (-55,219) cls=neither beyond=0 census=0
+    pt (-55,-219) cls=neither beyond=0 census=0
+  pos(21865,3074) C=18791 k=3 classes=16 wmax=99622641 iter=88/88 census=4 pts=4 main=0 flip=0 both=4 neither=0 beyond=0 mm=0 rm=0
+    pt (225492,995923) cls=both beyond=0 census=1
+    pt (225492,-995923) cls=both beyond=0 census=1
+    pt (-225492,995923) cls=both beyond=0 census=1
+    pt (-225492,-995923) cls=both beyond=0 census=1
+  pos(12385,109) C=12276 k=4 classes=8 wmax=28870911 iter=342/342 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (88257,1345059) cls=flip beyond=0 census=0
+    pt (88257,-1345059) cls=main beyond=0 census=1
+    pt (-88257,1345059) cls=main beyond=0 census=1
+    pt (-88257,-1345059) cls=flip beyond=0 census=0
+  neg(2137,1220) C=3357 k=2 classes=8 wmax=330736960 iter=4060/4060 census=4 pts=8 main=4 flip=4 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (-1044697,622392) cls=flip beyond=0 census=0
+    pt (-1044697,-622392) cls=main beyond=0 census=1
+    pt (1562443,930846) cls=flip beyond=0 census=0
+    pt (1562443,-930846) cls=main beyond=0 census=1
+    pt (-1562443,930846) cls=main beyond=0 census=1
+    pt (-1562443,-930846) cls=flip beyond=0 census=0
+    pt (1044697,622392) cls=main beyond=0 census=1
+    pt (1044697,-622392) cls=flip beyond=0 census=0
+  pos(2957,10) C=2947 k=2 classes=4 wmax=18016955 iter=9748/9748 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (-57918,1414441) cls=main beyond=0 census=1
+    pt (-57918,-1414441) cls=flip beyond=0 census=0
+    pt (57918,1414441) cls=flip beyond=0 census=0
+    pt (57918,-1414441) cls=main beyond=0 census=1
+  neg(46804,28013) C=74817 k=3 classes=8 wmax=330736960 iter=8/8 census=4 pts=4 main=0 flip=0 both=4 neither=0 beyond=0 mm=0 rm=0
+    pt (1321767,897804) cls=both beyond=0 census=1
+    pt (1321767,-897804) cls=both beyond=0 census=1
+    pt (-1321767,897804) cls=both beyond=0 census=1
+    pt (-1321767,-897804) cls=both beyond=0 census=1
+  pos(471745,99793) C=371952 k=4 classes=8 wmax=114074074 iter=2/2 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (216972,836892) cls=main beyond=0 census=1
+    pt (216972,-836892) cls=flip beyond=0 census=0
+    pt (-216972,836892) cls=flip beyond=0 census=0
+    pt (-216972,-836892) cls=main beyond=0 census=1
+  pos(313921,113797) C=200124 k=4 classes=4 wmax=131228070 iter=2/2 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (189006,633726) cls=main beyond=0 census=1
+    pt (189006,-633726) cls=flip beyond=0 census=0
+    pt (-189006,633726) cls=flip beyond=0 census=0
+    pt (-189006,-633726) cls=main beyond=0 census=1
+  neg(449,388) C=837 k=2 classes=4 wmax=330736960 iter=30376/30376 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (2210943,2163204) cls=main beyond=0 census=1
+    pt (2210943,-2163204) cls=flip beyond=0 census=0
+    pt (-2210943,2163204) cls=flip beyond=0 census=0
+    pt (-2210943,-2163204) cls=main beyond=0 census=1
+  neg(252601,127513) C=380114 k=3 classes=32 wmax=330736960 iter=2/2 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (2550765,430129) cls=flip beyond=0 census=0
+    pt (2550765,-430129) cls=main beyond=0 census=1
+    pt (-2550765,430129) cls=main beyond=0 census=1
+    pt (-2550765,-430129) cls=flip beyond=0 census=0
+  pos(2026009,53353) C=1972656 k=5 classes=16 wmax=48888888 iter=2/2 census=4 pts=4 main=0 flip=0 both=4 neither=0 beyond=0 mm=0 rm=0
+    pt (328776,2958984) cls=both beyond=0 census=1
+    pt (328776,-2958984) cls=both beyond=0 census=1
+    pt (-328776,2958984) cls=both beyond=0 census=1
+    pt (-328776,-2958984) cls=both beyond=0 census=1
+  pos(4181,3137) C=1044 k=3 classes=8 wmax=145330900 iter=176/176 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (1098006,3324294) cls=flip beyond=0 census=0
+    pt (1098006,-3324294) cls=main beyond=0 census=1
+    pt (-1098006,3324294) cls=main beyond=0 census=1
+    pt (-1098006,-3324294) cls=flip beyond=0 census=0
+  pos(949,157) C=792 k=3 classes=8 wmax=105421215 iter=11320/11320 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (-860332,3590796) cls=main beyond=0 census=1
+    pt (-860332,-3590796) cls=flip beyond=0 census=0
+    pt (860332,3590796) cls=flip beyond=0 census=0
+    pt (860332,-3590796) cls=main beyond=0 census=1
+  neg(1338397,1020548) C=2358945 k=5 classes=4 wmax=330736960 iter=2/2 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (3407365,3145260) cls=flip beyond=0 census=0
+    pt (3407365,-3145260) cls=main beyond=0 census=1
+    pt (-3407365,3145260) cls=main beyond=0 census=1
+    pt (-3407365,-3145260) cls=flip beyond=0 census=0
+  pos(8149,949) C=7200 k=3 classes=16 wmax=92952903 iter=384/384 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (797425,3774675) cls=flip beyond=0 census=0
+    pt (797425,-3774675) cls=main beyond=0 census=1
+    pt (-797425,3774675) cls=main beyond=0 census=1
+    pt (-797425,-3774675) cls=flip beyond=0 census=0
+  neg(142297,72164) C=214461 k=3 classes=4 wmax=330736960 iter=2/2 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (3606291,739206) cls=flip beyond=0 census=0
+    pt (3606291,-739206) cls=main beyond=0 census=1
+    pt (-3606291,739206) cls=main beyond=0 census=1
+    pt (-3606291,-739206) cls=flip beyond=0 census=0
+  neg(24373,12356) C=36729 k=4 classes=4 wmax=330736960 iter=18/18 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (3750439,759066) cls=main beyond=0 census=1
+    pt (3750439,-759066) cls=flip beyond=0 census=0
+    pt (-3750439,759066) cls=flip beyond=0 census=0
+    pt (-3750439,-759066) cls=main beyond=0 census=1
+  pos(9962,6997) C=2965 k=2 classes=8 wmax=144653563 iter=66/66 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (1775442,5400451) cls=flip beyond=0 census=0
+    pt (1775442,-5400451) cls=main beyond=0 census=1
+    pt (-1775442,5400451) cls=main beyond=0 census=1
+    pt (-1775442,-5400451) cls=flip beyond=0 census=0
+  pos(9685,73) C=9612 k=3 classes=16 wmax=26759835 iter=1210/1210 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (-395998,6511218) cls=flip beyond=0 census=0
+    pt (-395998,-6511218) cls=main beyond=0 census=1
+    pt (395998,6511218) cls=main beyond=0 census=1
+    pt (395998,-6511218) cls=flip beyond=0 census=0
+  pos(10933,3265) C=7668 k=3 classes=16 wmax=125487258 iter=114/114 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (2150478,7540290) cls=flip beyond=0 census=0
+    pt (2150478,-7540290) cls=main beyond=0 census=1
+    pt (-2150478,7540290) cls=main beyond=0 census=1
+    pt (-2150478,-7540290) cls=flip beyond=0 census=0
+  neg(13108,9113) C=22221 k=2 classes=16 wmax=330736960 iter=178/178 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (8529903,7301826) cls=flip beyond=0 census=0
+    pt (8529903,-7301826) cls=main beyond=0 census=1
+    pt (-8529903,7301826) cls=main beyond=0 census=1
+    pt (-8529903,-7301826) cls=flip beyond=0 census=0
+  neg(10996,7877) C=18873 k=2 classes=4 wmax=330736960 iter=62/62 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (7601625,6693624) cls=main beyond=0 census=1
+    pt (7601625,-6693624) cls=flip beyond=0 census=0
+    pt (-7601625,6693624) cls=flip beyond=0 census=0
+    pt (-7601625,-6693624) cls=main beyond=0 census=1
+  pos(48281,11237) C=37044 k=3 classes=8 wmax=117349180 iter=4/4 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (1306242,4897746) cls=main beyond=0 census=1
+    pt (1306242,-4897746) cls=flip beyond=0 census=0
+    pt (-1306242,4897746) cls=flip beyond=0 census=0
+    pt (-1306242,-4897746) cls=main beyond=0 census=1
+  neg(697,356) C=1053 k=2 classes=8 wmax=330736960 iter=42652/42652 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (9353421,2343006) cls=main beyond=0 census=1
+    pt (9353421,-2343006) cls=flip beyond=0 census=0
+    pt (-9353421,2343006) cls=flip beyond=0 census=0
+    pt (-9353421,-2343006) cls=main beyond=0 census=1
+  neg(5317,2965) C=8282 k=2 classes=16 wmax=330736960 iter=672/672 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (-9885387,5398183) cls=main beyond=0 census=1
+    pt (-9885387,-5398183) cls=flip beyond=0 census=0
+    pt (9885387,5398183) cls=flip beyond=0 census=0
+    pt (9885387,-5398183) cls=main beyond=0 census=1
+  neg(54793,38132) C=92925 k=4 classes=8 wmax=330736960 iter=8/8 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (9950475,8526600) cls=main beyond=0 census=1
+    pt (9950475,-8526600) cls=flip beyond=0 census=0
+    pt (-9950475,8526600) cls=flip beyond=0 census=0
+    pt (-9950475,-8526600) cls=main beyond=0 census=1
+  pos(43165,397) C=42768 k=3 classes=16 wmax=29499369 iter=58/58 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (1066008,15900120) cls=flip beyond=0 census=0
+    pt (1066008,-15900120) cls=main beyond=0 census=1
+    pt (-1066008,15900120) cls=main beyond=0 census=1
+    pt (-1066008,-15900120) cls=flip beyond=0 census=0
+  neg(2992580,1533781) C=4526361 k=3 classes=16 wmax=330736960 iter=2/2 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (14920227,4023432) cls=flip beyond=0 census=0
+    pt (14920227,-4023432) cls=main beyond=0 census=1
+    pt (-14920227,4023432) cls=main beyond=0 census=1
+    pt (-14920227,-4023432) cls=flip beyond=0 census=0
+  neg(1097,593) C=1690 k=2 classes=4 wmax=330736960 iter=4068/4068 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (-14247495,6668045) cls=flip beyond=0 census=0
+    pt (-14247495,-6668045) cls=main beyond=0 census=1
+    pt (14247495,6668045) cls=main beyond=0 census=1
+    pt (14247495,-6668045) cls=flip beyond=0 census=0
+  pos(5849,233) C=5616 k=3 classes=4 wmax=59176101 iter=344/344 census=4 pts=8 main=4 flip=4 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (2014895,14981619) cls=main beyond=0 census=1
+    pt (2014895,-14981619) cls=flip beyond=0 census=0
+    pt (4740529,35247891) cls=flip beyond=0 census=0
+    pt (4740529,-35247891) cls=main beyond=0 census=1
+    pt (-4740529,35247891) cls=main beyond=0 census=1
+    pt (-4740529,-35247891) cls=flip beyond=0 census=0
+    pt (-2014895,14981619) cls=flip beyond=0 census=0
+    pt (-2014895,-14981619) cls=main beyond=0 census=1
+  pos(449,233) C=216 k=2 classes=4 wmax=139898145 iter=10698/10698 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (1807292,5684196) cls=main beyond=0 census=1
+    pt (1807292,-5684196) cls=flip beyond=0 census=0
+    pt (-1807292,5684196) cls=flip beyond=0 census=0
+    pt (-1807292,-5684196) cls=main beyond=0 census=1
+  pos(247253,18833) C=228420 k=4 classes=16 wmax=78509168 iter=4/4 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (4122090,23102010) cls=flip beyond=0 census=0
+    pt (4122090,-23102010) cls=main beyond=0 census=1
+    pt (-4122090,23102010) cls=main beyond=0 census=1
+    pt (-4122090,-23102010) cls=flip beyond=0 census=0
+  neg(17305348,12046613) C=29351961 k=3 classes=8 wmax=330736960 iter=2/2 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (22829303,19567974) cls=main beyond=0 census=1
+    pt (22829303,-19567974) cls=flip beyond=0 census=0
+    pt (-22829303,19567974) cls=flip beyond=0 census=0
+    pt (-22829303,-19567974) cls=main beyond=0 census=1
+  pos(823021,1537) C=821484 k=4 classes=16 wmax=13413958 iter=2/2 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (871926,28600614) cls=main beyond=0 census=1
+    pt (871926,-28600614) cls=flip beyond=0 census=0
+    pt (-871926,28600614) cls=flip beyond=0 census=0
+    pt (-871926,-28600614) cls=main beyond=0 census=1
+  neg(244,197) C=441 k=2 classes=4 wmax=330736960 iter=110088/110088 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (28512021,27170154) cls=flip beyond=0 census=0
+    pt (28512021,-27170154) cls=main beyond=0 census=1
+    pt (-28512021,27170154) cls=main beyond=0 census=1
+    pt (-28512021,-27170154) cls=flip beyond=0 census=0
+  pos(301729,60817) C=240912 k=4 classes=16 wmax=112394043 iter=2/2 census=4 pts=4 main=0 flip=0 both=4 neither=0 beyond=0 mm=0 rm=0
+    pt (8953896,35052696) cls=both beyond=0 census=1
+    pt (8953896,-35052696) cls=both beyond=0 census=1
+    pt (-8953896,35052696) cls=both beyond=0 census=1
+    pt (-8953896,-35052696) cls=both beyond=0 census=1
+  pos(2062141,205) C=2061936 k=4 classes=16 wmax=3101711 iter=2/2 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (267288,37916712) cls=flip beyond=0 census=0
+    pt (267288,-37916712) cls=main beyond=0 census=1
+    pt (-267288,37916712) cls=main beyond=0 census=1
+    pt (-267288,-37916712) cls=flip beyond=0 census=0
+  pos(121138,35369) C=85769 k=2 classes=16 wmax=124781157 iter=4/4 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (5664336,19973431) cls=main beyond=0 census=1
+    pt (5664336,-19973431) cls=flip beyond=0 census=0
+    pt (-5664336,19973431) cls=flip beyond=0 census=0
+    pt (-5664336,-19973431) cls=main beyond=0 census=1
+  pos(8875105,825266) C=8049839 k=3 classes=64 wmax=85161290 iter=2/2 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (6899862,35649287) cls=main beyond=0 census=1
+    pt (6899862,-35649287) cls=flip beyond=0 census=0
+    pt (-6899862,35649287) cls=flip beyond=0 census=0
+    pt (-6899862,-35649287) cls=main beyond=0 census=1
+  pos(8753,850) C=7903 k=2 classes=8 wmax=86642525 iter=372/372 census=2 pts=8 main=4 flip=4 both=0 neither=0 beyond=4 mm=0 rm=0
+    pt (7731468,39263005) cls=main beyond=0 census=1
+    pt (7731468,-39263005) cls=flip beyond=0 census=0
+    pt (30051618,152612263) cls=flip beyond=1 census=0
+    pt (30051618,-152612263) cls=main beyond=1 census=0
+    pt (-30051618,152612263) cls=main beyond=1 census=0
+    pt (-30051618,-152612263) cls=flip beyond=1 census=0
+    pt (-7731468,39263005) cls=flip beyond=0 census=0
+    pt (-7731468,-39263005) cls=main beyond=0 census=1
+  pos(67405,17077) C=50328 k=3 classes=32 wmax=120194615 iter=6/6 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (10517853,38503017) cls=main beyond=0 census=1
+    pt (10517853,-38503017) cls=flip beyond=0 census=0
+    pt (-10517853,38503017) cls=flip beyond=0 census=0
+    pt (-10517853,-38503017) cls=main beyond=0 census=1
+  pos(1313,521) C=792 k=3 classes=8 wmax=133678041 iter=3128/3128 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (13243534,43590966) cls=main beyond=0 census=1
+    pt (13243534,-43590966) cls=flip beyond=0 census=0
+    pt (-13243534,43590966) cls=flip beyond=0 census=0
+    pt (-13243534,-43590966) cls=main beyond=0 census=1
+  pos(46705,24578) C=22127 k=3 classes=8 wmax=140174087 iter=8/8 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (11393382,35763301) cls=main beyond=0 census=1
+    pt (11393382,-35763301) cls=flip beyond=0 census=0
+    pt (-11393382,35763301) cls=flip beyond=0 census=0
+    pt (-11393382,-35763301) cls=main beyond=0 census=1
+  pos(45901,40933) C=4968 k=3 classes=8 wmax=146453063 iter=8/8 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (3425422,10291254) cls=main beyond=0 census=1
+    pt (3425422,-10291254) cls=flip beyond=0 census=0
+    pt (-3425422,10291254) cls=flip beyond=0 census=0
+    pt (-3425422,-10291254) cls=main beyond=0 census=1
+  pos(2197,1945) C=252 k=3 classes=8 wmax=146425083 iter=550/550 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (6244113,18763245) cls=main beyond=0 census=1
+    pt (6244113,-18763245) cls=flip beyond=0 census=0
+    pt (-6244113,18763245) cls=flip beyond=0 census=0
+    pt (-6244113,-18763245) cls=main beyond=0 census=1
+  pos(639097,575521) C=63576 k=3 classes=16 wmax=146487913 iter=2/2 census=2 pts=4 main=2 flip=2 both=0 neither=0 beyond=0 mm=0 rm=0
+    pt (8683422,26082054) cls=main beyond=0 census=1
+    pt (8683422,-26082054) cls=flip beyond=0 census=0
+    pt (-8683422,26082054) cls=flip beyond=0 census=0
+    pt (-8683422,-26082054) cls=main beyond=0 census=1
+chunk 5 TOTAL: branches=65 iter=2280202 pts=284 main=126 flip=126 both=28 neither=4 beyond=4 mm=0 rm=0
+=== TOTAL_OK=1112 TOTAL_BAD=0 ===
