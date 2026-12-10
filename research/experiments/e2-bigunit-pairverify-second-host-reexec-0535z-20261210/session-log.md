@@ -33,4 +33,8 @@ Steps
    span111 kit).
 6. Push: kit 10 files + research/log entry.
 
-Post-push fetch-back verification: PENDING (filled after push).
+Post-push fetch-back verification (filled after push)
+----------------------------------------------------
+Commit 2b14673f fetched back (10 files: 9 kit files + research/log entry) and
+compared byte-exact against the local staged originals: 10/10 MATCH, no repair
+needed (all files are small; no chunked push required for this kit).
