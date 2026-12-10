@@ -1,0 +1,1692 @@
+{
+ "artifact": "cap layer extension spectra",
+ "boards": {
+  "GQ(2,4)": {
+   "alpha": 6,
+   "layers": [
+    {
+     "avg_n": 5.0,
+     "caps": 216,
+     "covered": 1080,
+     "fix0": {
+      "layer_times_j": 432,
+      "points": 27,
+      "through_point": 16
+     },
+     "identity_target": 1080,
+     "j": 2,
+     "max": 5,
+     "min_positive": 5,
+     "nodes": 243,
+     "spectrum": {
+      "5": 216
+     },
+     "sum_n": 1080,
+     "uncovered": 0,
+     "uncovered_maximal": 0,
+     "witnesses": []
+    },
+    {
+     "avg_n": 2.0,
+     "caps": 720,
+     "covered": 1440,
+     "fix0": {
+      "layer_times_j": 2160,
+      "points": 27,
+      "through_point": 80
+     },
+     "identity_target": 1440,
+     "j": 3,
+     "max": 2,
+     "min_positive": 2,
+     "nodes": 946,
+     "spectrum": {
+      "2": 720
+     },
+     "sum_n": 1440,
+     "uncovered": 0,
+     "uncovered_maximal": 0,
+     "witnesses": []
+    },
+    {
+     "avg_n": 1.0,
+     "caps": 1080,
+     "covered": 1080,
+     "fix0": {
+      "layer_times_j": 4320,
+      "points": 27,
+      "through_point": 160
+     },
+     "identity_target": 1080,
+     "j": 4,
+     "max": 1,
+     "min_positive": 1,
+     "nodes": 1929,
+     "spectrum": {
+      "1": 1080
+     },
+     "sum_n": 1080,
+     "uncovered": 0,
+     "uncovered_maximal": 0,
+     "witnesses": []
+    },
+    {
+     "avg_n": 0.666666667,
+     "caps": 648,
+     "covered": 432,
+     "fix0": {
+      "layer_times_j": 3240,
+      "points": 27,
+      "through_point": 120
+     },
+     "identity_target": 432,
+     "j": 5,
+     "max": 1,
+     "min_positive": 1,
+     "nodes": 2320,
+     "spectrum": {
+      "0": 216,
+      "1": 432
+     },
+     "sum_n": 432,
+     "uncovered": 216,
+     "uncovered_maximal": 216,
+     "witnesses": [
+      {
+       "points": [
+        0,
+        4,
+        8,
+        10,
+        12
+       ]
+      },
+      {
+       "points": [
+        0,
+        4,
+        8,
+        11,
+        15
+       ]
+      },
+      {
+       "points": [
+        0,
+        4,
+        8,
+        14,
+        16
+       ]
+      },
+      {
+       "points": [
+        0,
+        4,
+        10,
+        14,
+        24
+       ]
+      }
+     ]
+    }
+   ],
+   "max_caps": 72,
+   "max_caps_census": "K1827 (GQ(2,4) 6-caps: 72)",
+   "n": 27,
+   "not_computed": null,
+   "pairs": {
+    "closed_form": 5,
+    "identity_target": 1080,
+    "pairs_collinear": 135,
+    "pairs_hyperbolic": 216,
+    "pairs_total": 351,
+    "quotient": 5.0,
+    "quotient_integral": true,
+    "spectrum": {
+     "5": 216
+    },
+    "sum_n": 1080,
+    "uncovered": 0
+   },
+   "saturation": {
+    "5": 216,
+    "6": 72
+   },
+   "srg": {
+    "k": 10,
+    "lambda": 1,
+    "mu": 5,
+    "v": 27
+   },
+   "trapping": {
+    "by_layer": {
+     "2": 0,
+     "3": 0,
+     "4": 0,
+     "5": 216
+    },
+    "depth": 5,
+    "uncovered_that_are_maximal": {
+     "2": 0,
+     "3": 0,
+     "4": 0,
+     "5": 216
+    }
+   }
+  },
+  "H(3,4)": {
+   "alpha": 9,
+   "layers": [
+    {
+     "avg_n": 10.0,
+     "caps": 720,
+     "covered": 7200,
+     "fix0": {
+      "layer_times_j": 1440,
+      "points": 45,
+      "through_point": 32
+     },
+     "identity_target": 7200,
+     "j": 2,
+     "max": 10,
+     "min_positive": 10,
+     "nodes": 765,
+     "spectrum": {
+      "10": 720
+     },
+     "sum_n": 7200,
+     "uncovered": 0,
+     "uncovered_maximal": 0,
+     "witnesses": []
+    },
+    {
+     "avg_n": 3.181818182,
+     "caps": 5280,
+     "covered": 16800,
+     "fix0": {
+      "layer_times_j": 15840,
+      "points": 45,
+      "through_point": 352
+     },
+     "identity_target": 16800,
+     "j": 3,
+     "max": 4,
+     "min_positive": 2,
+     "nodes": 6012,
+     "spectrum": {
+      "2": 2160,
+      "4": 3120
+     },
+     "sum_n": 16800,
+     "uncovered": 0,
+     "uncovered_maximal": 0,
+     "witnesses": []
+    },
+    {
+     "avg_n": 1.320754717,
+     "caps": 19080,
+     "covered": 25200,
+     "fix0": {
+      "layer_times_j": 76320,
+      "points": 45,
+      "through_point": 1696
+     },
+     "identity_target": 25200,
+     "j": 4,
+     "max": 3,
+     "min_positive": 1,
+     "nodes": 24708,
+     "spectrum": {
+      "0": 1080,
+      "1": 12960,
+      "2": 2880,
+      "3": 2160
+     },
+     "sum_n": 25200,
+     "uncovered": 1080,
+     "uncovered_maximal": 0,
+     "witnesses": [
+      {
+       "coordinates": [
+        [
+         0,
+         0,
+         1,
+         1
+        ],
+        [
+         0,
+         0,
+         1,
+         2
+        ],
+        [
+         1,
+         1,
+         1,
+         3
+        ],
+        [
+         1,
+         2,
+         3,
+         2
+        ]
+       ],
+       "points": [
+        0,
+        1,
+        18,
+        33
+       ]
+      },
+      {
+       "coordinates": [
+        [
+         0,
+         0,
+         1,
+         1
+        ],
+        [
+         0,
+         0,
+         1,
+         2
+        ],
+        [
+         1,
+         1,
+         1,
+         3
+        ],
+        [
+         1,
+         3,
+         2,
+         1
+        ]
+       ],
+       "points": [
+        0,
+        1,
+        18,
+        39
+       ]
+      },
+      {
+       "coordinates": [
+        [
+         0,
+         0,
+         1,
+         1
+        ],
+        [
+         0,
+         0,
+         1,
+         2
+        ],
+        [
+         1,
+         1,
+         2,
+         1
+        ],
+        [
+         1,
+         2,
+         1,
+         3
+        ]
+       ],
+       "points": [
+        0,
+        1,
+        19,
+        28
+       ]
+      },
+      {
+       "coordinates": [
+        [
+         0,
+         0,
+         1,
+         1
+        ],
+        [
+         0,
+         0,
+         1,
+         2
+        ],
+        [
+         1,
+         1,
+         2,
+         1
+        ],
+        [
+         1,
+         3,
+         3,
+         2
+        ]
+       ],
+       "points": [
+        0,
+        1,
+        19,
+        43
+       ]
+      }
+     ]
+    },
+    {
+     "avg_n": 0.736842105,
+     "caps": 34200,
+     "covered": 25200,
+     "fix0": {
+      "layer_times_j": 171000,
+      "points": 45,
+      "through_point": 3800
+     },
+     "identity_target": 25200,
+     "j": 5,
+     "max": 2,
+     "min_positive": 1,
+     "nodes": 56851,
+     "spectrum": {
+      "0": 11880,
+      "1": 19440,
+      "2": 2880
+     },
+     "sum_n": 25200,
+     "uncovered": 11880,
+     "uncovered_maximal": 216,
+     "witnesses": [
+      {
+       "coordinates": [
+        [
+         0,
+         0,
+         1,
+         1
+        ],
+        [
+         0,
+         0,
+         1,
+         2
+        ],
+        [
+         0,
+         1,
+         0,
+         1
+        ],
+        [
+         1,
+         0,
+         0,
+         1
+        ],
+        [
+         1,
+         1,
+         1,
+         3
+        ]
+       ],
+       "points": [
+        0,
+        1,
+        3,
+        9,
+        18
+       ]
+      },
+      {
+       "coordinates": [
+        [
+         0,
+         0,
+         1,
+         1
+        ],
+        [
+         0,
+         0,
+         1,
+         2
+        ],
+        [
+         0,
+         1,
+         0,
+         1
+        ],
+        [
+         1,
+         0,
+         0,
+         1
+        ],
+        [
+         1,
+         1,
+         3,
+         2
+        ]
+       ],
+       "points": [
+        0,
+        1,
+        3,
+        9,
+        23
+       ]
+      },
+      {
+       "coordinates": [
+        [
+         0,
+         0,
+         1,
+         1
+        ],
+        [
+         0,
+         0,
+         1,
+         2
+        ],
+        [
+         0,
+         1,
+         0,
+         1
+        ],
+        [
+         1,
+         0,
+         0,
+         1
+        ],
+        [
+         1,
+         2,
+         1,
+         3
+        ]
+       ],
+       "points": [
+        0,
+        1,
+        3,
+        9,
+        28
+       ]
+      },
+      {
+       "coordinates": [
+        [
+         0,
+         0,
+         1,
+         1
+        ],
+        [
+         0,
+         0,
+         1,
+         2
+        ],
+        [
+         0,
+         1,
+         0,
+         1
+        ],
+        [
+         1,
+         0,
+         0,
+         1
+        ],
+        [
+         1,
+         3,
+         3,
+         2
+        ]
+       ],
+       "points": [
+        0,
+        1,
+        3,
+        9,
+        43
+       ]
+      }
+     ]
+    },
+    {
+     "avg_n": 0.573770492,
+     "caps": 29280,
+     "covered": 16800,
+     "fix0": {
+      "layer_times_j": 175680,
+      "points": 45,
+      "through_point": 3904
+     },
+     "identity_target": 16800,
+     "j": 6,
+     "max": 2,
+     "min_positive": 1,
+     "nodes": 80454,
+     "spectrum": {
+      "0": 12960,
+      "1": 15840,
+      "2": 480
+     },
+     "sum_n": 16800,
+     "uncovered": 12960,
+     "uncovered_maximal": 0,
+     "witnesses": [
+      {
+       "coordinates": [
+        [
+         0,
+         0,
+         1,
+         1
+        ],
+        [
+         0,
+         0,
+         1,
+         2
+        ],
+        [
+         0,
+         1,
+         0,
+         1
+        ],
+        [
+         0,
+         1,
+         0,
+         2
+        ],
+        [
+         1,
+         0,
+         0,
+         1
+        ],
+        [
+         1,
+         1,
+         1,
+         3
+        ]
+       ],
+       "points": [
+        0,
+        1,
+        3,
+        4,
+        9,
+        18
+       ]
+      },
+      {
+       "coordinates": [
+        [
+         0,
+         0,
+         1,
+         1
+        ],
+        [
+         0,
+         0,
+         1,
+         2
+        ],
+        [
+         0,
+         1,
+         0,
+         1
+        ],
+        [
+         0,
+         1,
+         0,
+         2
+        ],
+        [
+         1,
+         0,
+         0,
+         1
+        ],
+        [
+         1,
+         3,
+         3,
+         2
+        ]
+       ],
+       "points": [
+        0,
+        1,
+        3,
+        4,
+        9,
+        43
+       ]
+      },
+      {
+       "coordinates": [
+        [
+         0,
+         0,
+         1,
+         1
+        ],
+        [
+         0,
+         0,
+         1,
+         2
+        ],
+        [
+         0,
+         1,
+         0,
+         1
+        ],
+        [
+         0,
+         1,
+         0,
+         2
+        ],
+        [
+         1,
+         0,
+         0,
+         2
+        ],
+        [
+         1,
+         1,
+         1,
+         3
+        ]
+       ],
+       "points": [
+        0,
+        1,
+        3,
+        4,
+        10,
+        18
+       ]
+      },
+      {
+       "coordinates": [
+        [
+         0,
+         0,
+         1,
+         1
+        ],
+        [
+         0,
+         0,
+         1,
+         2
+        ],
+        [
+         0,
+         1,
+         0,
+         1
+        ],
+        [
+         0,
+         1,
+         0,
+         2
+        ],
+        [
+         1,
+         0,
+         0,
+         2
+        ],
+        [
+         1,
+         2,
+         2,
+         1
+        ]
+       ],
+       "points": [
+        0,
+        1,
+        3,
+        4,
+        10,
+        29
+       ]
+      }
+     ]
+    },
+    {
+     "avg_n": 0.625,
+     "caps": 11520,
+     "covered": 7200,
+     "fix0": {
+      "layer_times_j": 80640,
+      "points": 45,
+      "through_point": 1792
+     },
+     "identity_target": 7200,
+     "j": 7,
+     "max": 1,
+     "min_positive": 1,
+     "nodes": 83016,
+     "spectrum": {
+      "0": 4320,
+      "1": 7200
+     },
+     "sum_n": 7200,
+     "uncovered": 4320,
+     "uncovered_maximal": 4320,
+     "witnesses": [
+      {
+       "coordinates": [
+        [
+         0,
+         0,
+         1,
+         1
+        ],
+        [
+         0,
+         0,
+         1,
+         2
+        ],
+        [
+         0,
+         1,
+         0,
+         1
+        ],
+        [
+         0,
+         1,
+         0,
+         2
+        ],
+        [
+         1,
+         0,
+         0,
+         1
+        ],
+        [
+         1,
+         0,
+         0,
+         2
+        ],
+        [
+         1,
+         1,
+         1,
+         3
+        ]
+       ],
+       "points": [
+        0,
+        1,
+        3,
+        4,
+        9,
+        10,
+        18
+       ]
+      },
+      {
+       "coordinates": [
+        [
+         0,
+         0,
+         1,
+         1
+        ],
+        [
+         0,
+         0,
+         1,
+         2
+        ],
+        [
+         0,
+         1,
+         0,
+         1
+        ],
+        [
+         0,
+         1,
+         0,
+         2
+        ],
+        [
+         1,
+         0,
+         0,
+         1
+        ],
+        [
+         1,
+         0,
+         0,
+         3
+        ],
+        [
+         1,
+         3,
+         3,
+         2
+        ]
+       ],
+       "points": [
+        0,
+        1,
+        3,
+        4,
+        9,
+        11,
+        43
+       ]
+      },
+      {
+       "coordinates": [
+        [
+         0,
+         0,
+         1,
+         1
+        ],
+        [
+         0,
+         0,
+         1,
+         2
+        ],
+        [
+         0,
+         1,
+         0,
+         1
+        ],
+        [
+         0,
+         1,
+         0,
+         2
+        ],
+        [
+         1,
+         0,
+         0,
+         1
+        ],
+        [
+         1,
+         1,
+         1,
+         3
+        ],
+        [
+         1,
+         3,
+         3,
+         2
+        ]
+       ],
+       "points": [
+        0,
+        1,
+        3,
+        4,
+        9,
+        18,
+        43
+       ]
+      },
+      {
+       "coordinates": [
+        [
+         0,
+         0,
+         1,
+         1
+        ],
+        [
+         0,
+         0,
+         1,
+         2
+        ],
+        [
+         0,
+         1,
+         0,
+         1
+        ],
+        [
+         0,
+         1,
+         0,
+         2
+        ],
+        [
+         1,
+         0,
+         0,
+         2
+        ],
+        [
+         1,
+         0,
+         0,
+         3
+        ],
+        [
+         1,
+         2,
+         2,
+         1
+        ]
+       ],
+       "points": [
+        0,
+        1,
+        3,
+        4,
+        10,
+        11,
+        29
+       ]
+      }
+     ]
+    },
+    {
+     "avg_n": 1.0,
+     "caps": 1800,
+     "covered": 1800,
+     "fix0": {
+      "layer_times_j": 14400,
+      "points": 45,
+      "through_point": 320
+     },
+     "identity_target": 1800,
+     "j": 8,
+     "max": 1,
+     "min_positive": 1,
+     "nodes": 75123,
+     "spectrum": {
+      "1": 1800
+     },
+     "sum_n": 1800,
+     "uncovered": 0,
+     "uncovered_maximal": 0,
+     "witnesses": []
+    }
+   ],
+   "max_caps": 200,
+   "max_caps_census": "K1867 (H(3,4) 9-caps: 200)",
+   "n": 45,
+   "not_computed": null,
+   "pairs": {
+    "closed_form": 10,
+    "identity_target": 7200,
+    "pairs_collinear": 270,
+    "pairs_hyperbolic": 720,
+    "pairs_total": 990,
+    "quotient": 10.0,
+    "quotient_integral": true,
+    "spectrum": {
+     "10": 720
+    },
+    "sum_n": 7200,
+    "uncovered": 0
+   },
+   "saturation": {
+    "5": 216,
+    "7": 4320,
+    "9": 200
+   },
+   "srg": {
+    "k": 12,
+    "lambda": 3,
+    "mu": 3,
+    "v": 45
+   },
+   "trapping": {
+    "by_layer": {
+     "2": 0,
+     "3": 0,
+     "4": 1080,
+     "5": 11880,
+     "6": 12960,
+     "7": 4320,
+     "8": 0
+    },
+    "depth": 4,
+    "uncovered_that_are_maximal": {
+     "2": 0,
+     "3": 0,
+     "4": 0,
+     "5": 216,
+     "6": 0,
+     "7": 4320,
+     "8": 0
+    }
+   }
+  },
+  "W(3,3)": {
+   "alpha": 7,
+   "layers": [
+    {
+     "avg_n": 112.0,
+     "caps": 540,
+     "covered": 60480,
+     "fix0": {
+      "layer_times_j": 1080,
+      "points": 40,
+      "through_point": 27
+     },
+     "identity_target": 60480,
+     "j": 2,
+     "max": 112,
+     "min_positive": 112,
+     "nodes": 580,
+     "spectrum": {
+      "112": 540
+     },
+     "sum_n": 60480,
+     "uncovered": 0,
+     "uncovered_maximal": 0,
+     "witnesses": []
+    },
+    {
+     "avg_n": 31.111111111,
+     "caps": 3240,
+     "covered": 100800,
+     "fix0": {
+      "layer_times_j": 9720,
+      "points": 40,
+      "through_point": 243
+     },
+     "identity_target": 100800,
+     "j": 3,
+     "max": 33,
+     "min_positive": 16,
+     "nodes": 3792,
+     "spectrum": {
+      "16": 360,
+      "33": 2880
+     },
+     "sum_n": 100800,
+     "uncovered": 0,
+     "uncovered_maximal": 0,
+     "witnesses": []
+    },
+    {
+     "avg_n": 10.666666667,
+     "caps": 9450,
+     "covered": 100800,
+     "fix0": {
+      "layer_times_j": 37800,
+      "points": 40,
+      "through_point": 945
+     },
+     "identity_target": 100800,
+     "j": 4,
+     "max": 12,
+     "min_positive": 8,
+     "nodes": 12972,
+     "spectrum": {
+      "0": 90,
+      "12": 6480,
+      "8": 2880
+     },
+     "sum_n": 100800,
+     "uncovered": 90,
+     "uncovered_maximal": 90,
+     "witnesses": [
+      {
+       "points": [
+        0,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "points": [
+        0,
+        7,
+        8,
+        9
+       ]
+      },
+      {
+       "points": [
+        0,
+        10,
+        11,
+        12
+       ]
+      },
+      {
+       "points": [
+        0,
+        22,
+        23,
+        24
+       ]
+      }
+     ]
+    },
+    {
+     "avg_n": 4.375,
+     "caps": 13824,
+     "covered": 60480,
+     "fix0": {
+      "layer_times_j": 69120,
+      "points": 40,
+      "through_point": 1728
+     },
+     "identity_target": 60480,
+     "j": 5,
+     "max": 5,
+     "min_positive": 4,
+     "nodes": 25600,
+     "spectrum": {
+      "4": 8640,
+      "5": 5184
+     },
+     "sum_n": 60480,
+     "uncovered": 0,
+     "uncovered_maximal": 0,
+     "witnesses": []
+    },
+    {
+     "avg_n": 2.0,
+     "caps": 10080,
+     "covered": 20160,
+     "fix0": {
+      "layer_times_j": 60480,
+      "points": 40,
+      "through_point": 1512
+     },
+     "identity_target": 20160,
+     "j": 6,
+     "max": 2,
+     "min_positive": 2,
+     "nodes": 32878,
+     "spectrum": {
+      "2": 10080
+     },
+     "sum_n": 20160,
+     "uncovered": 0,
+     "uncovered_maximal": 0,
+     "witnesses": []
+    }
+   ],
+   "max_caps": 2880,
+   "max_caps_census": "K1827 (W(3,3) 7-caps: 2880)",
+   "n": 40,
+   "not_computed": null,
+   "pairs": {
+    "closed_form": 112,
+    "identity_target": 60480,
+    "pairs_collinear": 240,
+    "pairs_hyperbolic": 540,
+    "pairs_total": 780,
+    "quotient": 112.0,
+    "quotient_integral": true,
+    "spectrum": {
+     "112": 540
+    },
+    "sum_n": 60480,
+    "uncovered": 0
+   },
+   "saturation": {
+    "4": 90,
+    "7": 2880
+   },
+   "srg": {
+    "k": 12,
+    "lambda": 2,
+    "mu": 4,
+    "v": 40
+   },
+   "trapping": {
+    "by_layer": {
+     "2": 0,
+     "3": 0,
+     "4": 90,
+     "5": 0,
+     "6": 0
+    },
+    "depth": 4,
+    "uncovered_that_are_maximal": {
+     "2": 0,
+     "3": 0,
+     "4": 90,
+     "5": 0,
+     "6": 0
+    }
+   }
+  },
+  "W(3,4)": {
+   "alpha": 17,
+   "layers": [
+    {
+     "avg_n": 6.0,
+     "caps": 2720,
+     "covered": 16320,
+     "fix0": {
+      "layer_times_j": 5440,
+      "points": 85,
+      "through_point": 64
+     },
+     "identity_target": 16320,
+     "j": 2,
+     "max": 6,
+     "min_positive": 6,
+     "nodes": 2805,
+     "spectrum": {
+      "6": 2720
+     },
+     "sum_n": 16320,
+     "uncovered": 0,
+     "uncovered_maximal": 0,
+     "witnesses": []
+    },
+    {
+     "avg_n": 1.875,
+     "caps": 43520,
+     "covered": 81600,
+     "fix0": {
+      "layer_times_j": 130560,
+      "points": 85,
+      "through_point": 1536
+     },
+     "identity_target": 81600,
+     "j": 3,
+     "max": 2,
+     "min_positive": 2,
+     "nodes": 46260,
+     "spectrum": {
+      "0": 2720,
+      "2": 40800
+     },
+     "sum_n": 81600,
+     "uncovered": 2720,
+     "uncovered_maximal": 0,
+     "witnesses": [
+      {
+       "points": [
+        0,
+        5,
+        6
+       ]
+      },
+      {
+       "points": [
+        0,
+        5,
+        7
+       ]
+      },
+      {
+       "points": [
+        0,
+        5,
+        8
+       ]
+      },
+      {
+       "points": [
+        0,
+        6,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "avg_n": 0.734265734,
+     "caps": 388960,
+     "covered": 285600,
+     "fix0": {
+      "layer_times_j": 1555840,
+      "points": 85,
+      "through_point": 18304
+     },
+     "identity_target": 285600,
+     "j": 4,
+     "max": 2,
+     "min_positive": 1,
+     "nodes": 433620,
+     "spectrum": {
+      "0": 123760,
+      "1": 244800,
+      "2": 20400
+     },
+     "sum_n": 285600,
+     "uncovered": 123760,
+     "uncovered_maximal": 0,
+     "witnesses": [
+      {
+       "points": [
+        0,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "points": [
+        0,
+        5,
+        6,
+        8
+       ]
+      },
+      {
+       "points": [
+        0,
+        5,
+        6,
+        11
+       ]
+      },
+      {
+       "points": [
+        0,
+        5,
+        6,
+        12
+       ]
+      }
+     ]
+    }
+   ],
+   "max_caps": 120,
+   "max_caps_census": "K1863 (W(3,4) 17-caps: 120)",
+   "n": 85,
+   "not_computed": "layers 5..16: the layer-4 enumeration is already 388,960 caps and the trapping depth is 3, so no structural question is open there",
+   "pairs": {
+    "closed_form": 6,
+    "identity_target": 16320,
+    "pairs_collinear": 850,
+    "pairs_hyperbolic": 2720,
+    "pairs_total": 3570,
+    "quotient": 6.0,
+    "quotient_integral": true,
+    "spectrum": {
+     "6": 2720
+    },
+    "sum_n": 16320,
+    "uncovered": 0
+   },
+   "saturation": {
+    "17": 120,
+    "5": 272
+   },
+   "srg": {
+    "k": 20,
+    "lambda": 3,
+    "mu": 5,
+    "v": 85
+   },
+   "trapping": {
+    "by_layer": {
+     "2": 0,
+     "3": 2720,
+     "4": 123760
+    },
+    "depth": 3,
+    "uncovered_that_are_maximal": {
+     "2": 0,
+     "3": 0,
+     "4": 0
+    }
+   }
+  },
+  "doily": {
+   "alpha": 5,
+   "layers": [
+    {
+     "avg_n": 1.0,
+     "caps": 60,
+     "covered": 60,
+     "fix0": {
+      "layer_times_j": 120,
+      "points": 15,
+      "through_point": 8
+     },
+     "identity_target": 60,
+     "j": 2,
+     "max": 1,
+     "min_positive": 1,
+     "nodes": 75,
+     "spectrum": {
+      "1": 60
+     },
+     "sum_n": 60,
+     "uncovered": 0,
+     "uncovered_maximal": 0,
+     "witnesses": []
+    },
+    {
+     "avg_n": 0.75,
+     "caps": 80,
+     "covered": 60,
+     "fix0": {
+      "layer_times_j": 240,
+      "points": 15,
+      "through_point": 16
+     },
+     "identity_target": 60,
+     "j": 3,
+     "max": 1,
+     "min_positive": 1,
+     "nodes": 146,
+     "spectrum": {
+      "0": 20,
+      "1": 60
+     },
+     "sum_n": 60,
+     "uncovered": 20,
+     "uncovered_maximal": 20,
+     "witnesses": [
+      {
+       "coordinates": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       "points": [
+        0,
+        1,
+        5
+       ]
+      },
+      {
+       "coordinates": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         3
+        ],
+        [
+         1,
+         3
+        ]
+       ],
+       "points": [
+        0,
+        2,
+        6
+       ]
+      },
+      {
+       "coordinates": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         4
+        ],
+        [
+         1,
+         4
+        ]
+       ],
+       "points": [
+        0,
+        3,
+        7
+       ]
+      },
+      {
+       "coordinates": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         5
+        ],
+        [
+         1,
+         5
+        ]
+       ],
+       "points": [
+        0,
+        4,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "avg_n": 1.0,
+     "caps": 30,
+     "covered": 30,
+     "fix0": {
+      "layer_times_j": 120,
+      "points": 15,
+      "through_point": 8
+     },
+     "identity_target": 30,
+     "j": 4,
+     "max": 1,
+     "min_positive": 1,
+     "nodes": 152,
+     "spectrum": {
+      "1": 30
+     },
+     "sum_n": 30,
+     "uncovered": 0,
+     "uncovered_maximal": 0,
+     "witnesses": []
+    }
+   ],
+   "max_caps": 6,
+   "max_caps_census": "K1827 (doily 5-caps: 6)",
+   "n": 15,
+   "not_computed": null,
+   "pairs": {
+    "closed_form": 1,
+    "identity_target": 60,
+    "pairs_collinear": 45,
+    "pairs_hyperbolic": 60,
+    "pairs_total": 105,
+    "quotient": 1.0,
+    "quotient_integral": true,
+    "spectrum": {
+     "1": 60
+    },
+    "sum_n": 60,
+    "uncovered": 0
+   },
+   "saturation": {
+    "3": 20,
+    "5": 6
+   },
+   "srg": {
+    "k": 6,
+    "lambda": 1,
+    "mu": 3,
+    "v": 15
+   },
+   "trapping": {
+    "by_layer": {
+     "2": 0,
+     "3": 20,
+     "4": 0
+    },
+    "depth": 3,
+    "uncovered_that_are_maximal": {
+     "2": 0,
+     "3": 20,
+     "4": 0
+    }
+   }
+  }
+ },
+ "definition": {
+  "n_j(C)": "number of maximum caps containing the j-cap C",
+  "spectrum": "multiset of n_j over all j-caps",
+  "trapping_depth": "smallest j with a j-cap in no maximum cap"
+ },
+ "identity": "sum over j-caps of n_j = |MAX| * C(alpha, j)",
+ "round": 60
+}
