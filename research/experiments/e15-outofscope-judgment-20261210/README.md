@@ -316,3 +316,19 @@ amended/published files and verified them byte-exact against the local
 staging copies (11/11, cmp-clean; run3/run4 logs re-hash to 1015c7c0...).
 This note is itself the only post-push addition; the MANIFEST README line
 was re-pinned accordingly.
+
+## Amendment 2 publication record (post-push fetch-back)
+
+Amendment 2 pushed in four commits (ef81a0ed scripts, 3f5adc81
+run5/run6 outputs, b00e1731 README+MANIFEST, 9a047b5b K2039+session
+log). Post-push fetch-back re-downloaded all 10 amended/published
+files and verified them byte-exact against the local staging copies
+(10/10, cmp-clean; run5/run6 logs re-hash to 768d8369..., scripts
+re-hash to 8bb8b321/62f8a7f1/b0a9df9b/26a91c57..., K2039 to
+91c265d2..., session log to eca86638...). The streaming rewrite
+(wave-4 design) passed its regression gate after the pushes: its
+full-kit stdout is byte-identical to the published run5 (768d8369,
+~27 min on 1 core; first attempt environment-killed after 22/26 W
+lines already confirmed identical). This note is itself the only
+post-push addition; the MANIFEST README line was re-pinned
+accordingly.
