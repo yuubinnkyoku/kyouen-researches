@@ -1,6 +1,6 @@
 ---
 id: K2045
-title: "M(W(3,3)) は単連結 — edge-path 表示（生成元 501・関係式 3,240）の Tietze 消去で 501 個すべてが消え、残る関係式もすべて空語に潰れる。Δ も同じ 2 骨格なので π₁(Δ)=1。証明書 sha256 付きで、消去は表示依存（DFS 木では stall）なので stall は非自明の証拠にならない"
+title: "M(W(3,3)) は単連結 — edge-path 表示（生成元 501・関係式 3,240）の Tietze 消去で 501 個すべてが消え、残る関係式もすべて空語に潰れる。Δ も同じ 2 骨格なので π₁(Δ)=1。証明書 sha256 付き。消去は貪欲で語長上限に依存し、木を変えると既定上限 4,000 では stall するが、上限を 200,000 に上げれば同じ木でも通る（最長語 10,977）ので、stall は非自明の証拠にならない"
 kind: computation
 status: computed
 topics: [geometry, verification]
@@ -18,7 +18,7 @@ relations:
   note: "M の定義（Δ から捕捉 4-cap 90 個を除いた 39,964 面）と 2 骨格の面数 40/540/3,240。本項はその 2 骨格の π₁ を計算する"
 - type: depends_on
   target: K2034
-  note: "除いた 90 個は 4 次元なので 2 骨格は Δ と同一。したがって π₁(Δ)=π₁(M) が無条件で従う"
+  note: "除いた 90 個は 3 次元（4-cap は 4 点＝3-単体）なので 2 骨格は Δ と同一。したがって π₁(Δ)=π₁(M) が無条件で従う"
 - type: related
   target: K1990
   note: "「Betti 数と critical 数だけでは homotopy 型が決まらない」という警告の裏返し。本項は homology では見えない不変量（π₁）を実際に計算した最初の項"
@@ -28,16 +28,16 @@ relations:
 artifacts:
 - path: research/experiments/w33-fundamental-group-20261210/pi1.py
   role: solver
-  note: "presentation（極大木・生成元・三角形ごとの関係式）と tietze（生成元が 1 回だけ現れる関係式での消去、出現回数の索引、重複関係式の除去、語長上限）。trivial のとき「生成元 0 かつ関係式 0」でなければ assert で落ちる"
+  note: "presentation（極大木・生成元・三角形ごとの関係式）と tietze（生成元が 1 回だけ現れる関係式での消去、出現回数の索引、語長上限）。trivial のとき「生成元 0 かつ関係式 0」でなければ assert で落ちる"
 - path: research/experiments/w33-fundamental-group-20261210/run.py
   role: solver
   note: "W(3,3) を F_3^4 の symplectic 形式から再構成し、cap 40,054・捕捉 4-cap 90・M 39,964 を assert。π₁(M) と b₁ の 2 経路（境界行列 rank / 表示の可換化）を計算し output/fundamental.json を書く"
 - path: research/experiments/w33-fundamental-group-20261210/output/fundamental.json
   role: data
-  note: "pi1_M = {status: trivial, generators: 501, relations: 3240, tree_edges: 39, max_word_length: 733, substitutions: 501, certificate_sha256: 9f0c7540d1df1526b1111b3a60e2d61c4b2b69b1c08cb7ca6a4aa0624097a7d5, b1_from_boundary: 0, b1_from_presentation: 0}。canonical JSON、sha256 07c9707781074200ad7c04be3f5d93931089bba7e53aa2795181abf85cf38fff、2 回連続実行で byte 一致"
+  note: "pi1_M = {status: trivial, generators: 501, relations: 3240, tree_edges: 39, max_word_length: 733, substitutions: 501, certificate_sha256: 9f0c7540d1df1526b1111b3a60e2d61c4b2b69b1c08cb7ca6a4aa0624097a7d5, b1_from_boundary: 0, b1_from_presentation: 0}。canonical JSON、sha256 523cff8139d53cc86f6f6965a371a4231f0b5fddc8a3b22211fa04562bee3d62、2 回連続実行で byte 一致"
 - path: research/experiments/w33-fundamental-group-20261210/test_pi1.py
   role: verifier
-  note: "26 テスト。較正は両方向（S²/S³/八面体/RP² の懸垂は trivial、トーラス・6 頂点 RP²・円周・垂れ辺付き 3 角形は stalled、抽象表示 ⟨a|a³⟩=Z/3・⟨a,b|ab⟩=Z・⟨a,b|[a,b]⟩=Z² は stalled）。加えて M と頂点リンクの判定が BFS 木と DFS 木で変わること（[trivial, stalled]）を固定し、b₁ の 2 経路一致・artifact sha256・リンク表・360 三角形の同定も検査する"
+  note: "31 テスト。較正は両方向（S²/S³/八面体/RP² の懸垂は trivial、トーラス・6 頂点 RP²・円周・垂れ辺付き 3 角形は stalled、抽象表示 ⟨a|a³⟩=Z/3・⟨a,b|ab⟩=Z・⟨a,b|[a,b]⟩=Z² は stalled）。加えて M と頂点リンクの判定が BFS 木と DFS 木で変わること（[trivial, stalled]）を固定し、b₁ の 2 経路一致・artifact sha256・リンク表・360 三角形の同定も検査する"
 - path: research/experiments/w33-fundamental-group-20261210/README.md
   role: proof
   note: "方法（edge-path 表示と Tietze）、較正表、結果、交差検証、限界（表示依存・他の 7 複体は未計算・多様体性は未決）"
@@ -54,7 +54,8 @@ artifacts:
 
 安全弁を 2 つ入れてある。消去後に生成元が尽きたとき関係式が 1 本でも残れば assert で落ちる
 （表示の取り違えはここで露見する）。`b₁` は境界行列の rank と表示の可換化 rank の
-2 経路で計算し一致を要求する（関係式の語は木の道を含むので同じ行列ではない）。
+2 経路で計算し一致を要求する。ただし表示の可換化は `H₁` に等しいので**必ず一致する**；
+食い違えばコードのバグである。独立な不変量の検査ではなく実装の整合性検査と読むこと。
 
 ## 較正
 
@@ -80,16 +81,23 @@ artifacts:
   `9f0c7540d1df1526b1111b3a60e2d61c4b2b69b1c08cb7ca6a4aa0624097a7d5`、最長語 733。
 - `b₁ = 0`（境界行列経路）かつ `b₁ = 0`（表示の可換化経路）。
 
-よって `π₁(M(W(3,3))) = 1`。除いた 90 個は 4 次元なので 2 骨格は Δ と同一であり、
+よって `π₁(M(W(3,3))) = 1`。除いた 90 個は 3 次元（4-cap は 3-単体）なので 2 骨格は Δ と同一であり、
 `π₁(Δ(W(3,3))) = 1` も同時に従う。
 
-## 表示依存（この項の一番大事な但し書き）
+## guard 依存（この項の一番大事な但し書き）
 
-同じ群の別表示で消去が失敗する。`M` は BFS 木では `trivial`、DFS 木では `stalled` に
-なる（`test_M_verdict_depends_on_the_tree_and_that_is_pinned` が `[trivial, stalled]` を固定）。
-edge-path 表示は木に依らないので**両者は同じ群を表す**。したがって
+初版はここを「表示依存」と書いたが、それは誤りだった。`M` の edge-path 表示は、木を
+変えると既定の語長上限 `max_len=4000` の下では `stalled` になる。しかし上限を
+`max_len=200000` に上げると**同じ DFS 木でも `trivial` になる**（最長語 10,977）。
+つまり stall を生んでいたのは表示ではなく**上限**である。既定の木では最長語 733 で
+収まるので上限に触れない。
 
-- 「stall しない」ことは自明性の根拠にならない（消去は貪欲で完全な判定器ではない）。
-- 公開している主張は証明書だけに載っている。
+したがって正しい但し書きはこうなる：
 
-同じ理由で、他の盤や他の複体で stall した場合に「非自明」と読んではならない。
+- `tietze` は貪欲で、語長上限と手数上限で打ち切られる。**`stalled` はその回の実行に
+  ついての事実であって、群についての事実ではない。**上限を上げれば解ける stall がある。
+- 公開している `π₁(M)=1` は stall の不在ではなく、501 手の消去**証明書**に載っている。
+- 同じ理由で、他の盤や他の複体で stall した場合に「非自明」と読んではならない。
+
+`artifact` の `trees` は 2 つの木（スタック順の深さ優先木と、隣接をソートした深さ優先木）
+それぞれの判定と最長語を記録する：両方 `trivial`、最長語 733 と 10,977。

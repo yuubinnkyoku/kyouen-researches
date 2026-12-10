@@ -168,6 +168,18 @@ def main():
     n_g, rels, tree = pi1.presentation(40, E, T)
     status, live, nrel, longest, cert, nsub = pi1.tietze_certificate(n_g, rels)
     assert nsub == n_g, (nsub, n_g)
+    # The guards, not the presentation, decide whether the greedy search stalls: with the
+    # word-length guard raised, a second (sorted-adjacency depth-first) tree also
+    # certifies triviality, at the cost of much longer intermediate words.
+    alt = []
+    for tree_kind in ("default", "sorted_dfs"):
+        tree_use = None if tree_kind == "default" else _dfs_tree(40, E)
+        nn, rr, _t = pi1.presentation(40, E, T, tree=tree_use)
+        st, lv, nr, lw, _c, _ns = pi1.tietze_certificate(nn, rr, max_len=200000)
+        alt.append({"tree": tree_kind, "status": st, "generators": nn,
+                    "max_word_length": lw, "generators_left": lv})
+    assert all(a["status"] == "trivial" for a in alt), alt
+    arts["trees"] = alt
     b1_direct = len(E) - len(V) + 1 - f2_rank(
         [_row_bits(f, E) for f in T], len(E))
     b1_pres = n_g - abelianised_rank(n_g, rels)
@@ -223,7 +235,20 @@ def main():
                 "simply_connected": simple,
                 "homotopy_sphere": homotopy_sphere, "kind": kind,
             })
+    # The 2,880 facets are an eleventh orbit; their link is the empty complex, i.e. S^{-1}.
+    link_rows.append({
+        "face_size": 7, "dim": -1, "representative": list(min(Mfac)),
+        "multiplicity": len(Mfac), "vertices": 0, "f_vector": [], "betti_f2": [],
+        "two_skeleton": [0, 0, 0], "pi1_status": "not-needed",
+        "pi1_generators_left": 0, "pi1_relations_left": 0,
+        "pi1_max_word_length": 0, "simply_connected": None,
+        "homotopy_sphere": True, "kind": "S^-1",
+    })
     assert all(r["homotopy_sphere"] for r in link_rows), link_rows
+    covered = sum(r["multiplicity"] for r in link_rows)
+    assert covered == len(M) == 39964, (covered, len(M))
+    for s in range(1, 8):
+        assert sum(r["multiplicity"] for r in link_rows if r["face_size"] == s) == len(by[s]), s
     arts["links"] = link_rows
     arts["face_orbits_by_size"] = {
         str(s): [{"multiplicity": m} for _, m in orbits(list(link_two_skeleton(by, s).keys()), gens)]
@@ -238,6 +263,7 @@ def main():
         "all_links_homotopy_spheres": True,
         "link_orbits": len(link_rows),
         "distinct_f_vectors": len(set(fvecs)),
+        "covered_faces": covered,
     }
     arts["seconds"] = None  # deliberately excluded from the artifact below
 
@@ -254,6 +280,29 @@ def main():
               f"f={tuple(r['f_vector'])} beta={r['betti_f2']} pi1={r['pi1_status']} -> {r['kind']}")
     print("elapsed", round(time.time() - t0, 1), "s")
     return digest
+
+
+def _dfs_tree(n_vertices, edges):
+    """Depth-first spanning tree over sorted adjacency (a different tree from the
+    stack-order one computed inside `presentation`)."""
+    adj = {v: [] for v in range(n_vertices)}
+    for u, v in edges:
+        adj[u].append(v)
+        adj[v].append(u)
+    seen = {0}
+    tree = set()
+    stack = [(0, iter(sorted(adj[0])))]
+    while stack:
+        v, it = stack[-1]
+        for w in it:
+            if w not in seen:
+                seen.add(w)
+                tree.add((v, w) if v < w else (w, v))
+                stack.append((w, iter(sorted(adj[w]))))
+                break
+        else:
+            stack.pop()
+    return tree
 
 
 def _connected(V, E):

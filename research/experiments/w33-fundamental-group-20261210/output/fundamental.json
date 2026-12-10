@@ -1,8 +1,9 @@
 {
  "conclusion": {
   "all_links_homotopy_spheres": true,
-  "distinct_f_vectors": 9,
-  "link_orbits": 10,
+  "covered_faces": 39964,
+  "distinct_f_vectors": 10,
+  "link_orbits": 11,
   "pi1_M_trivial": true
  },
  "face_orbits_by_size": {
@@ -422,6 +423,35 @@
     0
    ],
    "vertices": 2
+  },
+  {
+   "betti_f2": [],
+   "dim": -1,
+   "f_vector": [],
+   "face_size": 7,
+   "homotopy_sphere": true,
+   "kind": "S^-1",
+   "multiplicity": 2880,
+   "pi1_generators_left": 0,
+   "pi1_max_word_length": 0,
+   "pi1_relations_left": 0,
+   "pi1_status": "not-needed",
+   "representative": [
+    0,
+    1,
+    2,
+    9,
+    18,
+    27,
+    36
+   ],
+   "simply_connected": null,
+   "two_skeleton": [
+    0,
+    0,
+    0
+   ],
+   "vertices": 0
   }
  ],
  "pi1_M": {
@@ -437,5 +467,21 @@
   "tree_edges": 39,
   "triangles": 3240,
   "vertices": 40
- }
+ },
+ "trees": [
+  {
+   "generators": 501,
+   "generators_left": 0,
+   "max_word_length": 733,
+   "status": "trivial",
+   "tree": "default"
+  },
+  {
+   "generators": 501,
+   "generators_left": 0,
+   "max_word_length": 10977,
+   "status": "trivial",
+   "tree": "sorted_dfs"
+  }
+ ]
 }

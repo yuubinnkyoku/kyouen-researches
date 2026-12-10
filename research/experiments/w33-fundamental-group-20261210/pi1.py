@@ -14,7 +14,8 @@ def presentation(n_vertices, edges, triangles, tree=None):
 
     edges: iterable of (u, v) with u < v.  triangles: iterable of (a, b, c) of pairwise
     distinct vertices.  tree: optional explicit spanning tree (set of (u, v)); otherwise
-    a BFS tree is computed.
+    a depth-first tree in stack order is computed.  The edge-path group does not depend
+    on the tree, but the greedy eliminator's success can.
     """
     edges = [tuple(e) for e in edges]
     edge_set = set(edges)
@@ -102,7 +103,10 @@ def tietze(n_gens, relations, max_len=4000, max_steps=200000, record=None):
     """Eliminate generators.  Returns (status, n_gens_left, n_rels_left, max_word_len).
 
     status is "trivial" only when every generator was eliminated through invertible
-    Tietze steps, which certifies that the presented group is trivial.
+    Tietze steps, which certifies that the presented group is trivial.  The search is
+    greedy and additionally bounded by `max_len` (longest intermediate word) and
+    `max_steps`, so "stalled" is a statement about this run, never about the group: a
+    stall can be lifted by raising the guards, and the guards are what produce it.
     """
     rels = {}
     once = {}
@@ -143,11 +147,6 @@ def tietze(n_gens, relations, max_len=4000, max_steps=200000, record=None):
             # head * g^-1 * tail = 1  =>  g = tail * head
             value = r[pos + 1:] + r[:pos]
         value = cyclic_reduce(value)
-        if g in value or -g in value:
-            # degenerate elimination; drop this relation's claim on g
-            once[rid] = once[rid] - {g}
-            steps += 1
-            continue
         live.discard(g)
         if record is not None:
             record.append((g, list(value)))
@@ -196,18 +195,26 @@ def skeleton_2(faces):
             verts.update(f)
         else:
             verts.update(f)
-    # a 2-cell of size > 3 contributes its edges and triangles as well
+    # a cell of size > 3 contributes all of its edges, triangles and vertices
     for f in faces:
         f = tuple(sorted(f))
         for i in range(len(f)):
             for j in range(i + 1, len(f)):
                 edges.add((f[i], f[j]))
+                for k in range(j + 1, len(f)):
+                    tris.add((f[i], f[j], f[k]))
     tris = {tuple(sorted(t)) for t in tris if len(set(t)) == 3}
     return verts, edges, tris
 
 
 def tietze_certificate(n_gens, relations, **kw):
-    """Run `tietze` and also return a replayable hash of the elimination sequence."""
+    """Run `tietze` and also return a hash of the elimination sequence.
+
+    The sequence records (generator, value) only: it does not record which relation
+    justified each step, so a third party can check that the steps are Tietze steps but
+    must redo the search to confirm the choice.  The hash pins the run, not a
+    self-contained proof.
+    """
     import hashlib
     import json
     seq = []
