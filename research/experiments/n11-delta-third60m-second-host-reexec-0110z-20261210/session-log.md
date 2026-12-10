@@ -8,7 +8,7 @@ root used read-only.
    (commit 5b7bab06, three instruments: stall evidence 11426, crossread
    battery, third60m battery; all byte-identical to published outputs).
    Observed at 0054Z: synced-root 11426 lane still stalled (frozen
-   311/331 unchanged, r7805 pp2+ absent, no DONE) - the mount driver has
+   311/311 unchanged, r7805 pp2+ absent, no DONE) - the mount driver has
    not resumed for >= 3h23m, consistent with the b3532c44 reclaim claim.
 2. 0056Z-0102Z: re-executed the 2110z delta census kit (8f4b487d) on this
    host: fetched delta_9001.py + 7 lane blobs zero-transcription, staged
