@@ -1,0 +1,48 @@
+# e14 cross-session re-exec: determinism and byte-comparison record
+# Host: sandbox (cross-session), node v22.23.5, 2026-12-10 ~05:47-05:52Z
+
+== runs ==
+node kit/scripts/e14_primitive_criterion.js > run1  (exit 0, ~2m20s, stderr = per-branch progress lines with wall-clock ms only)
+node kit/scripts/e14_primitive_criterion.js > run2  (exit 0, ~2m20s, stderr = same form)
+
+run1 == run2 byte-identical (cmp): IDENTICAL
+sha256(run1) = sha256(run2) = 99319df3a182b918d16d27a93764e92148745469803c84a3cacd5dd81c26097a  (9,766 B)
+
+== comparison with the published kit logs ==
+published output/run1/e14.log == published output/run2/e14.log (sha256 99319df3...)
+run1 == published run1: IDENTICAL (cmp, 0 bytes differ)
+run2 == published run2: IDENTICAL (cmp, 0 bytes differ)
+(stderr progress lines carry wall-clock ms and are not part of the
+deterministic log; stdout is fully deterministic.)
+
+== in-run gates (both runs) ==
+S0 input pins 9/9 PIN OK (re-checked in-run each time);
+S7pre: e12.log pin OK, 57 branch rows parsed;
+S14a: in-scope classes=36,920 live=12,972 unresolved=0;
+   machine columns (hit exists, primitivity ignored = e12/e13 semantics)
+   vs pinned e12.log: 57/57 branch rows ALL MATCH;
+   machine: principal-live=1060 census=301/301/46/412 DEAD-principal=580
+   nolock-principal=89 j2t-principal=0;
+   hits>0 total=1729 formPrincipal=1729 neverPrimitive=0 (live subset: 0);
+S14b: never-primitive hypothesis test: EMPTY (0 checks, 0 classes);
+S14c: far-source form-principal live classes: 35, all firstPrimHit<=400,000,
+   idx 205..281,659; 6 constructive full-point verifications
+   (EQ+GCD+CONG+E+GCDX+ZC+CLS), 35 independent mod-walk minimality
+   confirmations (all earlier firings imprimitive, the hit primitive);
+S14d: 56 target principal-live = 50 published hits unchanged + 0
+   non-minimal + 6 SKIP resolved (firstPrimHit 4,081/3,739/3,057/4,729/
+   5,415/5,065, all neg(377,197)); SKIP constructive points 6/6 fully
+   verified; sweep constructive count 570 (historical 570, skip 434->434);
+S14e: never-primitive corrections to the census: 0; realized 1,060 =
+   301/301/46/412; unrealized-live 11,912; hardness 154/288/412;
+   K2012 corollary violations 0; neither-orbit bound 412+20,020=20,432
+   unchanged;
+E11_TOTAL_BAD=0, E14_TOTAL_BAD=0 (both runs); no [BAD] lines.
+
+== reproduced headline numbers (K2038) ==
+e13CF event-matrix alignment fix confirmed on a second, independent
+session host: never-primitive 0 (machine-principal = form-principal on
+the whole in-scope corpus), e13 SKIP 6 resolved with the same six
+firstPrimHit values this session had derived independently before
+fetching the kit, all 56 target classes with explicit fully verified
+points. No claims changed; 11x11 UNKNOWN; verdicts not consumed.
