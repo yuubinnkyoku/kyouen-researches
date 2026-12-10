@@ -4,7 +4,7 @@ kind: proposition
 date: 2026-12-10
 experiment: research/experiments/three-row-q4-template-equation-20261210/
 topics: [rectangles, generalization, q4, asymptotics, inclusion-exclusion, verification, erratum, integer-theory]
-aliases: [IE tier rebooking, delta3 tier structure, t-block weight 108/m^5, second tier 1666.96, third tier 80572, turnaround m*=77-82, (0,3,3) exact 18/m^3, big-union classes 59200/m^4, profile classes |u|=5..9, erratum K2071 weight, erratum K2074/K2075 tier constant, (1,2,3) m^-4 tier ~90/m^4 amend, big-class m^-3 tightened 0..350 (m=32), count-side 2-term fits, m=32 extension C1x/C2x, t-block 1667 confirmed at m=32, t-block trajectory 2160(A+C)/(m-1)^2, upturn at m=34 span-33 inflow, A/m^2 -> beta/2, C-side slower convergence, trajectory to m=10^6 gap 0.04, k-table s(k)=hD[k], T6g, (1,2,3) comp1 exactness theorem, counter123 4-branch driver, per-U triple = 1, T(1,2,3) = sum n(s)(m-s), (1,2,3) span table m<=26, T6h]
+aliases: [IE tier rebooking, delta3 tier structure, t-block weight 108/m^5, second tier 1666.96, third tier 80572, turnaround m*=77-82, (0,3,3) exact 18/m^3, big-union classes 59200/m^4, profile classes |u|=5..9, erratum K2071 weight, erratum K2074/K2075 tier constant, (1,2,3) m^-4 tier ~90/m^4 amend, big-class m^-3 tightened 0..350 (m=32), count-side 2-term fits, m=32 extension C1x/C2x, t-block 1667 confirmed at m=32, t-block trajectory 2160(A+C)/(m-1)^2, upturn at m=34 span-33 inflow, A/m^2 -> beta/2, C-side slower convergence, trajectory to m=10^6 gap 0.04, k-table s(k)=hD[k], T6g, (1,2,3) comp1 exactness theorem, counter123 4-branch driver, per-U triple = 1, T(1,2,3) = sum n(s)(m-s), (1,2,3) span table m<=26, T6h, (1,2,3) 3-system Diophantine characterization, system III = template surface, span inflow 47/51/54, next inflow 102/123, T6i]
 relations:
 - type: extends
   target: K2066
@@ -335,6 +335,50 @@ K2066 の weight-assembly 恒等式と完全プロファイルデータ（m=4..2
      （クラス数 8/4/4/4/4/12/4）で流入 m = s+1 がスロープ階段
      12→16→20→24→36→40 と厳密対応。スパン > 21 の流入は m ≤ 26 に
      なし（m ≤ 100 拡張は実行中・次回回収）。
+10. **T6i（(1,2,3) 族の 3 系ディオファントス特徴付け・次課題 5 完結・
+     syscheck123.js）**:
+     - **導出（代数）**: type-X 原子（3 点行ペア (u,v)・2 点行単点 b・
+       共有点 c）の真円条件は c = 0 正規化で
+       (b−u)(b−v)/(h2−h3) + uv/(h3−h1) = h1−h2 となり、行高が
+       {0,1,2} の置換のとき 6 キーは 3 式に帰着する: 系 I
+       （キー 2,3,1/1,3,2）b²−b(u+v)+2uv = −2・系 II（3,1,2/2,1,3）
+       b²−b(u+v)−uv = −2・系 III（3,2,1/1,2,3）2b²−2b(u+v)+uv = 2。
+       **系 III は u²+v²+4 = w²（w = 2b−u−v）と同値で (1,2,2)
+       テンプレート曲面（K2070）と同一**。
+     - **クラス = 系の整数解**: クラスは (x,y,z,s,t)（3 点行
+       {x,y,z}・共有脚 ak = z・2 点行 {s,t}・c = 0）で原子 2 式
+       （(x,z) at s・(y,z) at t）+ Ω 弦和 x+y = s+t（有効 220 の
+       条件そのもの）を満たす。(x,z,s) が第 1 原子式を満たすと
+       t は決定的（系 I: t(x−s+z) = 2z(x−s)−2・系 II:
+       t(x−s−2z) = −(z(x−s)+2)・系 III: t(2(x−s)−z) = 2+z(x−s)・
+       零分母ケースは解なし）で、解集合は実効 1 次元（Pell 型・
+       稀疏: 判別式 x²−6xz+z²−8 / x²+6xz+z²−8 / 4(x²+z²+4) が
+       平方数の (x,z) のみが解を持つ）。
+     - **機械検証（両方向・syscheck123.js）**: forward — m ≤ 26
+       40 クラス + m = 61 56 クラス全てが v = 2（有効 211 が
+       ちょうど 2 個・両 type-X・ペア {x,z}/{y,z} で共有脚 z・b 別）・
+       有効 220 は Ω 対 {x,y} のちょうど 1 個・perU = (0,1,0,0)・
+       系方程式 + Ω 弦和 + t 決定式を c = 0 正規化で満たす
+       （ALL PASS）。converse — R = 130 整数解列挙がスパン ≤ 21 で
+       40/40・スパン ≤ 54 で 56/56 の EXACT MATCH。per-key
+       T(26) = 22/56/172/172/56/22・T(61) = 210/112/704/704/210/112
+       がクラス表から厳密再現（CROSS-CHECK PASS）。
+     - **スパン表 ≤ 99（予測）**: {6,7,9,15,17,18,21,47,51,54,87,99}
+       （クラス数 8/4/4/4/4/12/4/4/4/8/4/4・計 64・SIGNATURE 64/64）・
+       T(1,2,3)(100) = 4292。**スパン > 21 の流入は 47/51/54
+       （m = 48/52/55 で実証: クラス数 40→44→48→56・
+       counter123_jumps.log）と 87/99（予測・m = 88/100 流入）**。
+       さらに R = 130 内（スパン ≤ 130 で完備）にスパン 102
+       （8 クラス）・123（4 クラス）が存在し、次期流入は
+       m = 103/124（予測）。
+     - **系 III クラスの構造**: 系 III（キー 1,2,3/3,2,1）のクラスは
+       スパン {15, 51, 87} のみ（R = 130 内）で、各クラスは共通脚 z
+       を持つテンプレート解対 + Ω 弦和で構成される: スパン 15 =
+       ((3,6,7),(9,6,11))（脚 6）・スパン 51 = ((6,9,11),(42,9,43))
+       （脚 9）・スパン 87 = ((19,34,39),(53,34,63))（脚 34）。
+     - m = 100 直接検証は残務（counter123.js m = 7..100 実行は
+       2026-12-10 の環境リセットで m ≈ 72 まで進行後に消失・
+       同日再開・完了後にアメンド 11 で回収）。
 
 ## エピステミック状態
 
@@ -361,6 +405,12 @@ K2066 の weight-assembly 恒等式と完全プロファイルデータ（m=4..2
   シグネチャ）+ m ≤ 26 クラス perU = (0,1) 一貫の機械検証（全称主張
   しない・m ≤ 100 拡張実行中）。T(1,2,3)(m) = Σn(s)(m−s) はこの
   機械検証範囲で厳密。
+- T6i（アメンド 10）: 3 系特徴付けの導出は代数（type-X 円方程式の
+  c = 0 正規化）で、「系の解 ⟹ トリプル持ちクラス」は無条件。
+  「クラス ⟹ 系の解」は 2 原子アンザッツに依存し m ≤ 61 で両方向
+  機械検証（syscheck123.js・forward/converse EXACT MATCH・全称主張
+  しない）。スパン 87/99/102/123 と T(1,2,3)(100) = 4292 は予測
+  （R = 130 列挙・SIGNATURE 64/64・m = 100 実行完了後に直接検証）。
 - 階層分類（どのクラスがどの階層に寄与するか）とフィット値は
   **m ≤ 32 の経験則**（大クラスは m=32 まで拡張済み・アメンド 5）。
   (1,2,3) の m⁻⁴ 判定は contrib·m⁴ 平坦性からの強い経験則だが、
@@ -395,8 +445,12 @@ K2066 の weight-assembly 恒等式と完全プロファイルデータ（m=4..2
    アメンド 8 に供給済み））。
 4. m\* ≈ 77-82 予測の検証: δ₃·m³ の m 依存の転反点の実測
    （κ₄ の確定とセット・m=33..35 のデータ点が最初の検証チャンス）。
-5. ~~(1,2,3) のスパン表の完成~~（→ アメンド 9 で前半解決: comp1 厳密性
+5. ~~(1,2,3) のスパン表の完成~~（→ アメンド 9・10 で解決: comp1 厳密性
    定理（全称証明）・per-U トリプル数 = 1（機械検証）・T(1,2,3)(m) =
-   Σn(s)(m−s)・スパン表 m ≤ 26 = {6,7,9,15,17,18,21}（40 クラス・
-   スロープ階段と厳密一致）。残るはスパン > 21 の流入の m ≤ 100 拡張
-   （counter123.js DUMP 実行中・次回回収）と各スパン族の構造的正体）。
+   Σn(s)(m−s)・3 系ディオファントス特徴付け（系 III は (1,2,2)
+   テンプレート曲面と同一・m ≤ 61 両方向機械検証・系 III クラスは
+   テンプレート解対 + 弦和で構成）・スパン表 ≤ 99 予測 {6,7,9,15,
+   17,18,21,47,51,54,87,99}・スパン > 21 流入 = 47/51/54（実証）+
+   87/99（予測）・次期流入 102/123（予測）。残務は m = 100 実行完了
+   による 87/99 と T(100) = 4292 の直接検証・系 I/II 解構造（Pell 型）
+   の理論化・per-U = 1 と 2 原子アンザッツの全称化）。

@@ -100,6 +100,24 @@
     {6,7,9,15,17,18,21}（クラス数 8/4/4/4/4/12/4）でスロープ階段
     12→16→20→24→36→40 と厳密一致・スパン > 21 の流入は m ≤ 26 になし。
 
+16. **(1,2,3) 族の 3 系ディオファントス特徴付け（K2076 アメンド 10・
+    syscheck123.js）**: type-X 原子条件（c = 0 正規化）は行高順で
+    3 式に帰着: 系 I（キー 2,3,1/1,3,2）b²−b(u+v)+2uv = −2・
+    系 II（3,1,2/2,1,3）b²−b(u+v)−uv = −2・系 III（3,2,1/1,2,3）
+    2b²−2b(u+v)+uv = 2 ⟺ u²+v²+4 = w²（(1,2,2) テンプレート曲面・
+    K2070 と同一）。クラス = 系の整数解 (x,y,z,s,t)（原子 2 式 +
+    Ω 弦和 x+y = s+t・(x,z,s) から t が決定的で実効 1 次元の稀疏
+    解集合）。m ≤ 61 で両方向機械検証: forward 40+56 クラス
+    ALL PASS（v = 2・両 type-X・共有脚 z・b 別・perU = (0,1,0,0)）・
+    converse R = 130 列挙 EXACT MATCH（40/40・56/56）・per-key
+    T(26)/T(61) がクラス表から厳密再現（CROSS-CHECK PASS）。
+    予測スパン表 ≤ 99 = {6,7,9,15,17,18,21,47,51,54,87,99}
+    （64 クラス・SIGNATURE 64/64）・T(1,2,3)(100) = 4292。
+    スパン > 21 の流入は 47/51/54（m = 48/52/55 で実証・クラス数
+    40→44→48→56）と 87/99（予測）・次期流入 102/123（予測・
+    m = 103/124）。系 III クラスはスパン {15,51,87} のみで
+    テンプレート解対（脚 6/9/34）+ Ω 弦和で構成。
+
 ## ファイル
 
 - `scripts/profile_counter.js` — per-U 構造カウンター（VAL/DUMP 付）。
@@ -191,6 +209,18 @@
 - `output/atomdump123_20.log` — 原子ヒストグラムログ（単一
   シグネチャ "2,1,1,0100" × 1588）。
 - `output/comp0search_3000.log` — comp0 探索ログ（0 解）。
+- `scripts/syscheck123.js` — 3 系ディオファントス特徴付けの検証器
+  （forward: クラスダンプの 2 原子構造 + 系方程式 + Ω 弦和 + t 決定式・
+  converse: 系の整数解列挙との完全一致・PREDM=N でスパン表/T 予測・
+  CHECKM/CHECKT で counter ログと交差検証・K2076 アメンド 10）。
+- `output/classes123_26.json`・`output/classes123_61.json` —
+  (1,2,3) per-クラス計数ダンプ（40/56 クラス・syscheck123.js の
+  forward/converse 検証に使用）。
+- `output/syscheck123.log` — 検証ログ（両ダンプ forward ALL PASS・
+  converse EXACT MATCH・CROSS-CHECK PASS・m=100 予測・SIGNATURE
+  64/64・次期流入 102/123）。
+- `output/counter123_jumps.log` — スパン 47/51/54 流入の実証ログ
+  （m=47/48/52/55 単独実行・クラス数 40→44→48→56）。
 - `output/density_analysis.log` — D(X)・H(X) の X=10³..10⁷ ラダー
   実行ログ（K2073・H/X → c = 0.2479734 の収束記録）。
 - `output/classes_30.json`, `classes_50.json`, `classes_54.json`,
@@ -232,6 +262,11 @@ MMIN=31 MMAX=35 node scripts/verify_q4_delta3_fast.js # 重い δ₃（数時間
 MMIN=7 MMAX=26 node scripts/counter123.js        # (1,2,3) 検証（出版値・K2076 T6h）
 MMAX=20 node scripts/atomdump123.js              # (1,2,3) 原子ヒストグラム
 BMAX=3000 node scripts/comp0search.js             # comp0 Diophantine 探索
+MMIN=7 MMAX=26 DUMPCLASSES=output/classes123_26.json node scripts/counter123.js  # (1,2,3) クラスダンプ (m<=26)
+MMIN=61 MMAX=61 DUMPCLASSES=output/classes123_61.json node scripts/counter123.js  # m=61 クラスダンプ
+CHECKM=26 node scripts/syscheck123.js output/classes123_26.json  # 3 系特徴付け forward+converse（CHECKT は syscheck123.log）
+CHECKM=61 node scripts/syscheck123.js output/classes123_61.json  # 同上 (m=61)
+PREDM=100 node scripts/syscheck123.js              # スパン表 <=99・T(100) 予測・次期流入
 ```
 
 ## エピステミック状態
@@ -315,3 +350,11 @@ BMAX=3000 node scripts/comp0search.js             # comp0 Diophantine 探索
   機械確認。per-U トリプル数 = 1 は m ≤ 20 直接 + m ≤ 26 クラス一貫の
   機械検証（全称主張せず・m ≤ 100 拡張実行中）。T(1,2,3)(m) =
   Σn(s)(m−s) はこの機械検証範囲で厳密。
+- アメンド 10（T6i・syscheck123.js）: 3 系特徴付けの導出は代数
+  （type-X 円方程式の c = 0 正規化）で、「系の解 ⟹ トリプル持ち
+  クラス」は無条件。「クラス ⟹ 系の解」は 2 原子アンザッツに依存し
+  m ≤ 61 で両方向機械検証（forward ALL PASS・converse EXACT MATCH・
+  per-key T(26)/T(61) CROSS-CHECK PASS・全称主張しない）。
+  スパン 87/99/102/123 と T(1,2,3)(100) = 4292 は予測（R = 130 列挙・
+  SIGNATURE 64/64・m = 100 実行完了後に直接検証・2026-12-10 の
+  環境リセットで m ≈ 72 までの実行が消失し同日再開）。
