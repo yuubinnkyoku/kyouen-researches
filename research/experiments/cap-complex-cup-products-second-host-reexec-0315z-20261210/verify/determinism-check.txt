@@ -1,0 +1,40 @@
+# round-67 (cup products) second-host re-exec determinism check (host: sandbox 2, python 3.12.14)
+
+written output/cohomology-ring.json (run.py --write pass 1) vs published round-67 blob:
+  BYTE-IDENTICAL
+written pass 1 vs pass 2:
+  BYTE-IDENTICAL
+
+written output/bockstein.json (bockstein.py --write pass 1) vs published:
+  BYTE-IDENTICAL
+written pass 1 vs pass 2:
+  BYTE-IDENTICAL
+
+sha256 (both equal the pins in the round-67 README):
+fceafe1458be282a4d95fd7e3d2146eed3108db448acd2084d0bca7dd3494be9  written1-ring.json
+fceafe1458be282a4d95fd7e3d2146eed3108db448acd2084d0bca7dd3494be9  written2-ring.json
+fceafe1458be282a4d95fd7e3d2146eed3108db448acd2084d0bca7dd3494be9  published-cohomology-ring.json
+464a855a154fa5d2c71b6b8f7cb5a62eb8b28a8cea8ef20066cb0215dccfba6e  written1-bockstein.json
+464a855a154fa5d2c71b6b8f7cb5a62eb8b28a8cea8ef20066cb0215dccfba6e  written2-bockstein.json
+464a855a154fa5d2c71b6b8f7cb5a62eb8b28a8cea8ef20066cb0215dccfba6e  published-bockstein.json
+
+stdout diffs between passes (wall-clock figures only):
+13c13
+<   H(3,4)/delta     faces=102125 betti=[1, 0, 0, 0, 387, 24, 1, 0, 0] 1.2s
+---
+>   H(3,4)/delta     faces=102125 betti=[1, 0, 0, 0, 387, 24, 1, 0, 0] 1.3s
+4c4
+< H(3,4)    done in 6s
+---
+> H(3,4)    done in 5s
+3c3
+< Ran 36 tests in 1.997s
+---
+> Ran 36 tests in 2.001s
+6,9d5
+< 
+< real	0m2.106s
+< user	0m2.015s
+< sys	0m0.049s
+
+unittest: 36 tests OK in both runs (exit 0); verbose run 36/36 ok.
