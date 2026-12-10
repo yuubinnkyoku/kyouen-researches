@@ -42,4 +42,16 @@ turns; everything re-staged from the GitHub main).
 
 ## Post-push fetch-back (filled after push)
 
-- (to be filled)
+- Push commit 746b7551 (2026-12-10T06:33:39Z, 8 files: 7 kit files + the
+  research/log/ entry). Latest main taken immediately before the push;
+  the parallel session's commit f2a320de (06:32:54Z, K2039 K-item for the
+  published wave-1 kit) landed 45 s earlier under a distinct log filename,
+  no collision.
+- Fetch-back verification (this session, immediately after push): all 8
+  pushed files re-fetched from main and compared byte-exact against the
+  staging copies: 8/8 MATCH (README 3311, session-log 2257, MANIFEST 512,
+  input-pins 4059, determinism-check 1728, run1/e15.log 34242,
+  run2/e15.log 34242, log entry 1880 bytes).
+- This fill commit updates session-log.md only; the MANIFEST pin for
+  session-log.md is re-pinned accordingly (all other pins unchanged,
+  e15.log stays 9a014fd6...).
