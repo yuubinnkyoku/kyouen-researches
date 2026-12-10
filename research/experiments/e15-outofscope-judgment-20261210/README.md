@@ -598,3 +598,50 @@ min/run wave-6c candidate); 5 need the constructive e16 design
   outcomes.
 - check.py/build.py not run (no repo checkout in this environment;
   standing disclosure). Author computer unreachable this session.
+
+## Amendment 5 (wave-5r run pair: third-implementation cross-validation of pos(313921,113797))
+
+The parallel wave-5 lane's run pair, anticipated in the coordination
+section of Amendment 4, has landed. wave-5r = the published wave-4 28
+branches + pos(313921,113797), executed under the ORIGINAL published
+streaming driver (`e15_main_stream.js`, 626d24c6) with the wave-5r
+sections (`e15_sections_w5.js`, 8c47ce2c, published in the wave-5
+part-1 commit) - a third independent implementation for
+pos(313921,113797) after the lean census and the fast driver's
+wave-6b, and a full-kit re-validation of the 28 wave-4 branches.
+
+- output/run13/e15.log: sha256
+  0fe5bdde33e61c54f2492b3c394ba5e79cb8a0b3af2c9662585d832401cffe57,
+  56,907 B, E15_TOTAL_BAD=0, ~47 min wall (13:59-14:45Z, setsid
+  background on 1 core; E15_STREAM_DIAG=1 stderr diagnostics 206,644
+  B). The first 135 stdout lines are byte-identical to the published
+  run7 (S0-S4 + S1 57/57); all 28 wave-4 W lines are byte-identical
+  to run7/run8; the diff vs run7 is exactly 3 hunks (the S2 header,
+  the new W line, the two S3 lines).
+- The new W line: pos(313921,113797) classes 1782, DEAD 486, live
+  1152, hardFpp 756, D2 68, D3 0, boundD3 688, pl 72, census
+  12/12/0/**neither 48**, unreal 1080, maxlam 154,371,836, maxwin
+  308,743,817, unres=0, constr 1 / skip 71, diffAlg 0/0 - every value
+  identical to the wave-6b judgment (run11/run12), and the six
+  per-cycle stream diagnostics reproduce the wave-5 probe census
+  (data/wave5-probe-census.jsonl) and the lean census exactly. Three
+  independent implementations (probe census, fast driver, published
+  driver) now agree on every cycle and on the full judgment of this
+  branch.
+- The run's S3 asserts the wave-5r lane's independent accounting:
+  remaining == 10934 (the wave-4 baseline, pos(2062141,205) not yet
+  subtracted), bound 12764 -> 12124 = 412 + 778 + 10934 (29 branches,
+  25,833 classes, constructions 58 / skip 1356, unres=0, diffAlg=0
+  everywhere). The composed accounting after wave-6a/6b (30 branches
+  judged, kept boundD3 8790, operative bound 10326) is asserted by
+  Amendment 4 and is unchanged by this run pair; the wave-5r run
+  re-validates 29 of those 30 branches under the published driver
+  byte-identically.
+- run14 (the byte-pair re-execution, same command) follows in the
+  next commit.
+
+11x11 empty-board outcome: UNKNOWN. This amendment changes no verdict;
+verdicts are NOT consumed; WIN/LOSS adjudication is chain-owner-only.
+pn/dn and solved counts are not distances or outcomes. check.py/build.py
+not run (no repo checkout in this environment; standing disclosure).
+Author computer unreachable this session.
