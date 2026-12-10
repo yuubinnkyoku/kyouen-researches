@@ -1,0 +1,20 @@
+# MANIFEST-sha256: e2-span111-branch-orbits-second-host-reexec-0525z-20261210
+# scripts/*.js pins are identical to the original kit (e2-span111-branch-orbits-20261209) MANIFEST
+# scripts/e2_branch_table_1m.log and scripts/e2_w_census_1m.log pins are the K1944 kit output pins (author bytes, trailing LF restored per the +LF rule; the K1944 repo copies lack the final LF)
+# output/* are this host's re-exec outputs; each ends with this sandbox's node UNDICI-EHPA warning lines whose PID differs per run (published logs embed the author's PIDs 362/596/704/728); all data lines are byte-identical to the published logs
+17309f99c34ee2cf636ceae3c66b15c7049699eceb45344b226d5e50eb02105c  README.md
+47b6ddb7f7fc3700a4533d11a253c65c0529cf38fba09f6a71088b0b153b8fbf  session-log.md
+3a64309fbaf901cc03674c08971dcbc0dbf38eeac370b7968359ae984e53e65d  scripts/e2_branch_table_1m.log
+fb323141c4dc844cf4a136c529fa759b7cdd1562b40acdf2ab083b94550577ca  scripts/e2_span111_orbits.js
+70be1422802c933ebd6a5ce4d960f509b3d8a2be728f811c536cfb550ebe5314  scripts/e2_span111_t6.js
+8fca025b4b4f19d6e1280810dc419ef2104f24e1c62ce9a631854005a77e90b6  scripts/e2_span111_t7.js
+25ec8d0399085494e2331b551c6880edf74862fcf079d09ca2d591aa35372a27  scripts/e2_span111_verify.js
+6e0094933b62c644622d6d1f51408ca99d6eb5d564ffd982e79f9bb8aff6a688  scripts/e2_w_census_1m.log
+0e27103f8ad3625ad0a486bb7446546dedf70a1e5fb48b3797c5e6c0148944b9  output/e2_span111_orbits_run1.log
+2d30ed039bef2fa7df7d887ae2e15046e5fcbfdccbbf7c9c099a7f756604239c  output/e2_span111_orbits_run2.log
+9541688d0bd582147a7d2ba9ca393f1d9797205b03fff7e9b153ea67c5058dd0  output/e2_span111_t6_run1.log
+74084c45c5bce3f12a13cf29b051537c9cef3b53dbb616bb2824aa648b745880  output/e2_span111_t6_run2.log
+fc04a21faaabd114ede303b6645623084b8a6a435dff77fea529f89127244fdc  output/e2_span111_t7_run1.log
+ba3243f59c7c879ddea74d1a260599a6c57ed040508fe3b408505b7088500c11  output/e2_span111_t7_run2.log
+a06f7666ae5c9d0796895bede9cdc8888fc221edcf62a89f05d62ff5800d1e72  output/e2_span111_verify_run1.log
+5af134ee03a523cc2bf9dc6d4d68c1900d7be7709dc20632efbc791c68346dd5  output/e2_span111_verify_run2.log
