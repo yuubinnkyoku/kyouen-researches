@@ -1,0 +1,21 @@
+# git blob SHA-1 pins of every file staged zero-transcription from main
+# (source: yuubinnkyoku/kyouen-researches, HEAD at fetch time 7d28adef, 2026-12-10 ~03:29Z)
+# staged bytes verified: computed git blob SHA-1 == repo notification SHA, 11/11 MATCH
+# (the 6 dependency files were staged and pinned in the same sibling layout by the
+#  round-64 dual second-host re-exec session earlier this hour; their pins were
+#  re-verified from disk for this kit and are byte-identical to that record)
+cap-complex-morse-20261210/morse.py                38b33a43be7ef84363ee237d23fdecd233a5f1e1  MATCH
+cap-complex-morse-20261210/run.py                  118ce296bfdd54dc20b94fa94c82e5e6f539e7a5  MATCH
+cap-complex-morse-20261210/test_morse.py          b7f284aa1e10ade4a2fc1d1db1c01a62dc93e0cd  MATCH
+cap-complex-morse-20261210/README.md               9dfcd171accd27cfbac1670c526ab70ca512e6f3  MATCH
+cap-complex-morse-20261210/output/morse.json       d5d24e4b747aa605ab11367e60f9485c00db0b01  MATCH
+cap-complex-homology-20261209/capcomplex.py        f2f95ce810c864ea704542c982a53eb0d5722a38  MATCH
+cap-layer-extension-20261209/extension.py          03693f4a1c5b54910ccafc46f39c9ae436237c2e  MATCH
+cap-exchange-rigidity-20261209/exchange.py         6bdf149b6f0de66ef60615c4f392b333a043c434  MATCH
+h34-saturation-20261208/gfext.py                   91d2df0e8d56c42907697b010b064a2a5dffe85b  MATCH
+h34-saturation-20261208/herm.py                    5b1e844df5ee40627a86ffe9eb35febfbce7de01  MATCH
+h34-saturation-20261208/sat.py                     b3ee1cfe72d3a6dfe5fe9a89e3365857bc173fc5  MATCH
+# dependency closure (import-line inspection): morse -> capcomplex (round 62)
+#   -> extension -> exchange -> gfext/herm/sat
+# artifact pin (round-65 README): morse.json sha256
+# cb8d87870b482490c3aff72db5f7b73d1d01e371689811794b8e767b9738c59c  -- reproduced, see determinism-check.txt

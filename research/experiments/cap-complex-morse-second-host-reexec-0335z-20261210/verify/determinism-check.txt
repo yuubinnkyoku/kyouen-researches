@@ -1,0 +1,33 @@
+# determinism + published comparison, cap-complex-morse (round 65) second-host re-exec (0335z, 2026-12-10)
+# host: sandbox host (n11 long-term lane session), python 3.12.14, no repo checkout
+run.py --write pass 1: exit 0, wall ~16.5s, stderr empty
+run.py --write pass 2: exit 0, wall ~16.8s, stderr empty
+artifact sha256 (output/morse.json):
+  run1  cb8d87870b482490c3aff72db5f7b73d1d01e371689811794b8e767b9738c59c
+  run2  cb8d87870b482490c3aff72db5f7b73d1d01e371689811794b8e767b9738c59c
+  published (round-65 blob, staged pin d5d24e4b...)
+  cb8d87870b482490c3aff72db5f7b73d1d01e371689811794b8e767b9738c59c
+cmp run1 run2: identical
+cmp run1 published: identical
+cmp run2 published: identical
+stdout: run1 == run2 byte-identical (10 lines, incl. the sha256 line and the
+  "wrote .../output/morse.json" line; the published round-65 kit ships no
+  run.log, so the published comparison for stdout is run1-vs-run2 only)
+determinism source: morse.py seeds every random.Random explicitly
+  (certificate: rng_seed=7 and rng_seed+1; permutation_crosscheck: seed=0),
+  so byte-identity across hosts is expected and confirmed
+unittest test_morse pass 1: exit 0, Ran 31 tests, OK
+unittest test_morse pass 2: exit 0, Ran 31 tests, OK
+test transcripts differ only in the "Ran 31 tests in <s>" wall-clock line
+reproduced headline rows (identical to the published README table):
+  doily    delta f=[15,60,80,30,6]           crit=[1,0,10,0,0]                perfect=True   (Delta ~= v_10 S^2, K1990)
+  doily    M     f=[15,60,60,30,6]           crit=[1,10,0,0,0]                perfect=True   (M ~= v_10 S^1, K1990)
+  GQ(2,4)  delta crit=[1,2,12,12,28,0]       betti=[1,0,0,0,26,0]            perfect=False  (upper bound, K1991)
+  GQ(2,4)  M     crit=[1,1,7,196,0,0]        betti=[1,0,0,190,0,0]            perfect=False  (upper bound, K1991)
+  W(3,3)   delta crit=[1,0,43,297,405,354,116]  betti=[1,0,0,89,1,0,1]        perfect=False  (upper bound, K1991)
+  W(3,3)   M     crit=[1,0,48,205,396,359,123]  betti=[1,0,1,0,1,0,1]          perfect=False  (upper bound, K1991)
+  H(3,4)   delta crit=[1,31,422,2334,5310,4144,1141,0,0]  betti=[1,0,0,0,387,24,1,0,0]  perfect=False
+  H(3,4)   M     crit=[1,31,474,3281,1527,582,97,0,0]      betti=[1,0,0,1796,0,0,0,0,0]  perfect=False
+all in-run gates reproduce: validate (matching validity, no face matched twice),
+acyclic (no nontrivial closed V-path), weak+strong Morse inequalities against
+round-62 betti, Euler identity, wedge_condition on the two doily rows
