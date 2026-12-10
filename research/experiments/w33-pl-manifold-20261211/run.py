@@ -191,8 +191,12 @@ def main():
         "max_facets_tried": max(r["tried"] for _, r in rows),
         "theorem": THEOREM,
     }
-    blob = json.dumps(payload, sort_keys=True, separators=(",", ":"))
-    payload["sha256"] = hashlib.sha256(blob.encode()).hexdigest()
+    # The digest is taken over the exact bytes that are written, so
+    # `sha256sum output/pl.json` and the printed value agree.  Nothing about the
+    # digest is stored in the payload: a self-referential field cannot be checked
+    # by hashing the file.
+    text = json.dumps(payload, sort_keys=True, indent=1) + chr(10)
+    digest = hashlib.sha256(text.encode()).hexdigest()
 
     for row in table:
         effort = ("first %d/%d" % (row["first_choice_worked"], row["multiplicity"])
@@ -203,14 +207,13 @@ def main():
     print("links %d, facets %d, collapse steps %d, max facets tried %d"
           % (payload["links_classified"], payload["facets"],
              payload["total_collapse_steps"], payload["max_facets_tried"]))
-    print("sha256", payload["sha256"])
+    print("sha256", digest)
 
     if write:
         out = os.path.join(HERE, "output")
         os.makedirs(out, exist_ok=True)
-        with open(os.path.join(out, "pl.json"), "w", newline="\n") as fh:
-            json.dump(payload, fh, sort_keys=True, indent=1)
-            fh.write("\n")
+        with open(os.path.join(out, "pl.json"), "w", newline=chr(10)) as fh:
+            fh.write(text)
         print("wrote", os.path.join(out, "pl.json"))
 
 

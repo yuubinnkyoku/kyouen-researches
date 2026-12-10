@@ -32,7 +32,7 @@ import pl as P  # noqa: E402
 R = P._load("run79_for_tests", os.path.join(HERE, "run.py"))
 
 ARTIFACT = os.path.join(HERE, "output", "pl.json")
-ARTIFACT_SHA256 = "baf72ee50d375027477263a5c7ffb69ac30aba66152a5c3d6784916b3ae76a20"
+ARTIFACT_SHA256 = "6e5d37e3624143a01fc88ee87d104a63a6490e0e78156c6757dbbe06d63d0dcd"
 
 _CACHE = {}
 
@@ -135,12 +135,13 @@ class LocalChecks(unittest.TestCase):
 
 
 class Artifact(unittest.TestCase):
-    def test_payload_hash(self):
-        payload = artifact()
-        pinned = payload.pop("sha256")
-        blob = json.dumps(payload, sort_keys=True, separators=(",", ":"))
-        self.assertEqual(hashlib.sha256(blob.encode()).hexdigest(), pinned)
-        self.assertEqual(pinned, ARTIFACT_SHA256)
+    def test_file_hash(self):
+        # The pin is the hash of the file itself, so `sha256sum output/pl.json`
+        # reproduces it.  There is deliberately no digest field inside the
+        # payload: a self-referential one cannot be checked by hashing the file.
+        with open(ARTIFACT, "rb") as fh:
+            self.assertEqual(hashlib.sha256(fh.read()).hexdigest(), ARTIFACT_SHA256)
+        self.assertNotIn("sha256", artifact())
 
     def test_types_are_k2090s(self):
         payload = artifact()

@@ -46,7 +46,7 @@ Perelman も Freedman も次元 5 の Poincaré も使っていない。K2095 �
 - **負の制御**: grid torus に球面証明書を当てると失敗する（18 facet を試して残る）。
   これが無いと「全部通った」は「常に True を返す関数が通った」と区別できない。
 - 走り直し: 頂点リンク 1 個（4,950 面）を artifact と独立に組み直して再判定。
-- artifact `pl.json` は 2 回の独立実行で sha256 `baf72ee5…` が一致。
+- artifact `pl.json` は 2 回の独立実行で sha256 `6e5d37e3…` が一致。
 - 17 tests、`check.py` は本項のファイルを名指ししない。
 
 ## 残っていること

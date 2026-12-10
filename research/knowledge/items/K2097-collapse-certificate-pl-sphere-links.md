@@ -28,7 +28,7 @@ artifacts:
   note: "`--write` で output/pl.json。timings を入れない canonical JSON。多重度・χ・pure・連結・未判定のどれが崩れても raise する"
 - path: research/experiments/w33-pl-manifold-20261211/output/pl.json
   role: data
-  note: "sha256 baf72ee50d375027477263a5c7ffb69ac30aba66152a5c3d6784916b3ae76a20、2 回の独立実行で一致。型ごとの digest は『どの面を判定したか・何回目で成功したか・何 step か』を並べた sha256 で、判定の取り違えを検出する"
+  note: "sha256 6e5d37e3624143a01fc88ee87d104a63a6490e0e78156c6757dbbe06d63d0dcd、2 回の独立実行で一致。型ごとの digest は『どの面を判定したか・何回目で成功したか・何 step か』を並べた sha256 で、判定の取り違えを検出する"
 - path: research/experiments/w33-pl-manifold-20261211/test_pl.py
   role: verifier
   note: "17 tests。engine の較正 6 個、負の制御 1 個、頂点リンク 1 個の走り直し、artifact hash の pin、gate が raise することの確認"
@@ -85,9 +85,10 @@ collapse は free pair（1 枚の面にしか含まれない面と、その面�
 # 再現性
 
 `output/pl.json` は timings を含まない canonical JSON で、2 回の独立実行で
-sha256 が一致する（`baf72ee5…`）。型ごとの digest は面のラベル・候補数・step 数を
-並べたものなので、どの面をどの順で判定したかまで固定される。artifact の
-`sha256` フィールドは自身を除いた payload の hash で、test がそれを再計算する。
+sha256 が一致する（`6e5d37e3…`）。型ごとの digest は面のラベル・候補数・step 数を
+並べたものなので、どの面をどの順で判定したかまで固定される。artifact は digest を自分の中に持たない
+（自己参照のフィールドはファイルを hash して検査できない）。pin はファイル自身の
+sha256 で、test が `sha256sum output/pl.json` と同じ計算をする。
 
 # 限界
 
