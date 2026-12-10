@@ -46,4 +46,12 @@ its own e14 re-exec (the parallel same-conversation post-reset instance publishe
 
 Post-push fetch-back verification (filled after push)
 ----------------------------------------------------
-(to be filled after push)
+Commit 5e4d2eab fetched back (21 files: 20 kit files + research/log entry) and
+compared byte-exact against the local staged originals:
+
+- 21/21 MATCH, no repair needed. All output pins verified on the repo bytes:
+  run_boards.log 589728ad... (run1 == run2), complexes.json 253eb5cc... (run1 ==
+  run2 == target README pin), boards 4/4 byte-exact, unittest logs as
+  disclosed. README/MANIFEST/session-log/verify files and the log entry all
+  byte-exact. All files <10 KB; the fetch-back gate confirms the small-file
+  path landed complete.
