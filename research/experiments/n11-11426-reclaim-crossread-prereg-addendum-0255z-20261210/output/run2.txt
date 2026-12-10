@@ -1,0 +1,77 @@
+== S0 staged input pins
+PASS S0.pin.dup-partner-predictions-11426.txt
+PASS S0.pin.freeze-manifest-11426.csv
+PASS S0.pin.resume-point-inventory-11426-0255z.csv
+PASS S0.pin.verify_closeout_ranks35.sh
+PASS S0.verifier-midlane-run1
+PASS S0.verifier-midlane-run2
+== S1 lane discovery
+PASS S1.lane-output-dir /home/user/knowledge/kyouen-research/_n11-187th-class11426-lane
+== S2 frozen-scope immutability (2150z freeze manifest, 311 files, 5th observation)
+PASS S2.manifest-entry-count
+PASS S2.manifest-file-count
+PASS S2.frozen-files-rehashed
+PASS S2.frozen-files-bad
+== S3 virtual frozen-rows log reconstruction
+PASS S3.frozenrows-size
+PASS S3.frozenrows-sha256
+PASS S3.frozenrows-pin-constant
+PASS S3.frozenrows-size-constant
+== S4 stall markers (fifth observation point, this session)
+PASS S4.r7805-pp1-present
+PASS S4.r7805-pp2plus-absent
+PASS S4.r7806plus-absent
+PASS S4.done-marker-file-absent
+PASS S4.log-last-line
+PASS S4.log-lane11426-done-line-absent
+PASS S4.log-size
+== S5 resume-point inventory (315 files, new pin)
+PASS S5.inventory-entry-count
+PASS S5.inventory-covers-dir
+PASS S5.inventory-names-match-dir
+PASS S5.resume-point-files-rehashed
+PASS S5.resume-point-files-bad
+PASS S5.non-frozen-count
+PASS S5.non-frozen.dup-partner-predictions-11426.txt.size
+PASS S5.non-frozen.dup-partner-predictions-11426.txt.sha256
+PASS S5.non-frozen.lane11426.log.size
+PASS S5.non-frozen.lane11426.log.sha256
+PASS S5.non-frozen.r7805.15000000.pp1.err.size
+PASS S5.non-frozen.r7805.15000000.pp1.err.sha256
+PASS S5.non-frozen.r7805.15000000.pp1.out.size
+PASS S5.non-frozen.r7805.15000000.pp1.out.sha256
+PASS S5.lane-predictions-copy-equals-published-pin
+== S6 obligation state on the stalled lane (vs pinned predictions)
+PASS S6.r7783.gate-done
+PASS S6.r7783.third-done
+PASS S6.r7784.gate-done
+PASS S6.r7784.third-done
+PASS S6.r7785.gate-done
+PASS S6.r7785.third-done
+PASS S6.r7786.gate-done
+PASS S6.r7786.third-done
+PASS S6.r7788.gate-done
+PASS S6.r7788.third-done
+PASS S6.r7819-pinned-gate
+PASS S6.r7819-pinned-third
+PASS S6.r7819-pinned-partner
+PASS S6.r7819-pinned-partner-class
+PASS S6.r7819-pending (row 39 of 59, not yet reached)
+== S7 reclaim-provenance constants (repo-side observations, disclosed)
+NOTE S7.b3532c44-claim b3532c44c69035e8bd4a246bec48c892376b88a3 @ 2026-12-10T00:27:19Z (sandbox-side completion claim; kit never landed)
+NOTE S7.b735ab3f-reclaim b735ab3f00c740bdc44cd9e76dc1d014dc999609 @ 2026-12-10T02:42:49Z (BEFORE launch; own sandbox copy; synced root untouched)
+NOTE S7.fetch 2026-12-10T02:50Z (main HEAD b735ab3f; no completion kit on main)
+NOTE S7.protocol-base 0200z kit 498c051374d908965951b0d9e392930db5b982ea
+PASS S7.b3532c44-constant-form
+PASS S7.b735ab3f-constant-form
+== S8 protocol addendum presence (R1-R9)
+PASS S8.addendum-R1-present
+PASS S8.addendum-R2-present
+PASS S8.addendum-R3-present
+PASS S8.addendum-R4-present
+PASS S8.addendum-R5-present
+PASS S8.addendum-R6-present
+PASS S8.addendum-R7-present
+PASS S8.addendum-R8-present
+PASS S8.addendum-R9-present
+SUMMARY RECLAIM_PREREG11426_OK=63 BAD=0

@@ -1,0 +1,9 @@
+determinism check (0255z addendum kit)
+checker run1 vs run2:
+  7e7278df80623ef2a80ff24eec05a85082c6f87f7880a35243b181dba90eb512  output/run1.txt
+  7e7278df80623ef2a80ff24eec05a85082c6f87f7880a35243b181dba90eb512  output/run2.txt
+  IDENTICAL
+verifier run1 vs run2 vs published 2150z baseline (8ac79588...):
+  8ac79588764ce7d78bbefc414adfbcbf66bba91123a5c6669d57bebf4cbee9f0  output/verifier-midlane-run1.txt
+  8ac79588764ce7d78bbefc414adfbcbf66bba91123a5c6669d57bebf4cbee9f0  output/verifier-midlane-run2.txt
+  expected 8ac79588764ce7d78bbefc414adfbcbf66bba91123a5c6669d57bebf4cbee9f0
