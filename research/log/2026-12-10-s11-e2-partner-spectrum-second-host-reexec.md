@@ -9,3 +9,5 @@ K1954（`research/experiments/e2-partner-spectrum-20261209/`、quartet partner�
 - 本キットはLF込みで出版するため、原本ピンに直接ハッシュ一致するrepo正本がrun1/run2・scriptともにmain上に存在する（e2-collision-census再実行キットと同じ扱い）。
 - キット: `research/experiments/e2-partner-spectrum-second-host-reexec-0530z-20261210/`（README・MANIFEST・session-log・scripts/・output/run1,2）。
 - 位置づけ: 再現性確認のみで新規数学主張なし。11x11空盤はUNKNOWN。verdicts不消費。WIN/LOSS裁定はchain ownerのみ。check.py/build.py未実行（repo checkoutなし）。
+
+- 出版コミット: a45dcfa5（キット8ファイル・1コミット）。fetch-back 8/8 byte-exact。
