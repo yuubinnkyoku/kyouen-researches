@@ -288,6 +288,48 @@
     偶数 n の平均 → c_odd（差 1.4·10⁻⁶）・奇数 n の平均 →
     √2·asinh(1)/π ≈ 0.3967800（差 6.7·10⁻⁵）。
 
+22. **第 2 位パターン (3,−2|3,−2) の完全パラメトライゼーションと
+    全称計数公式・センサスのスパン 38・39 延長（K2086・
+    verify3014.js / verify3013.js）**: **定理 A′（同列一致強制・
+    全称紙証明）**: (0,6,4,0) で自己鏡映パターン (3,−2|3,−2)
+    を持つ (1,3,3) ユニオンは A = {q,q+3,a}・B = {q,q+3,b}・
+    c ∈ {q+1,q+2}・c 行は外側の行・b = a±3 に強制される。
+    証明: prod = −2 のペア (q,q+3) は c ∈ {q+1,q+2} を強制・
+    G1 幾何（c 行中央）では判別式 −15 < 0 で実ヒットが存在
+    せず → c 行は外側の行・G2 幾何では円の他行ヒットは
+    (x−q)(x−q−3) = 0 の根でちょうど列 {q,q+3} → 両 3 点行
+    は列 {q,q+3} を含む。B 側指定ペア (p′,p′+3) ⊆
+    {q,q+3,b} のシフト案例は c ∈ {p+1,p+2} ∩ {p′+1,p′+2}
+    = ∅ で全滅 → p′ = q（両行の指定ペアは同じ列）。k = 2
+    （perU[2] = C(k,2)·v = 4・v = 4）は共通ペア和をちょうど
+    1 個余分に強制 → b = a±3（a=b は k=3・それ以外は k=1）。
+    perU = (0,6,4,0) は紙計算（comp1 = 6: W2 補集合
+    {qA,(q+3)B,c} を α2・β1 が単独で覆い全 6 対・comp2 = 4・
+    comp0 = comp3 = 0）。**定理 B′（全称計数）**: 族サイズは
+    毎スパン 16（c 行 2 × 中央行割当 2 × c 2 × σx 配置 2）・
+    非指定ペアの追加 211 の Diophantus 解はちょうど 4 本:
+    (c=2, t=6)・(c=1, t=15)（B 行中央・ペア (q+3,b) の円が
+    列 a でヒット）と行交換鏡映 (c=1, t=−6)・(c=2, t=−15)
+    （A 行中央・ペア (q,a) → 列 b）。よって **N(s) = 0
+    (s=3,6)・12 (s=9,18)・16 (s=4,5,7,8 と s≥10, s≠18)**
+    が全称公式（例外族員は perU (6,13,5,0)・n211=5 へ移動・
+    スパン 9/18 に各 4 個・クラスは消えずバケット移動）。
+    **機械検証（verify3014.js・ALL CHECKS PASS）**: V1: スパン
+    3..39 全 37 スパンで族∩ターゲット = センサス（双方向
+    集合等式・m=39/40 ダンプでスパン 38・39 を含む）・V2:
+    例外 8 族員が予測と厳密一致・V4: Diophantus ブルート
+    フォース t ∈ [−120,120] で解集合 = 4 本・V5: N(s) 公式
+    全スパン一致・総計 552（スパン 3..39）・520（3..37）=
+    K2082 センサス。**センサス延長（verify3013.js・ALL
+    CHECKS PASS）**: K2083 パターン対の N(38) = N(39) = 64
+    （32/32 分割）が独立センサスで確認（単一 m 完備列挙の
+    m=39/40 ダンプ・2 実行間クロス整合 V0）・新センサス点
+    A(38) = 12340（4200 クラス）・A(39) = 13894（5958 クラス）・
+    T(39) = 3814454・T(40) = 4126930。**帰結**: 計数質量上位
+    2 パターンの A(s) 寄与はどちらもスパン定数（640・160/スパン）
+    で奇偶振動に非寄与・振動の本体は f ≥ 21 のスパイクパターン
+    集合という K2082 帰属が強化された。
+
 ## ファイル
 
 - `scripts/profile_counter.js` — per-U 構造カウンター（VAL/DUMP 付）。
@@ -438,6 +480,20 @@
   完備性・V4: N(s) 公式・K2083）。
 - `output/verify3012.log` — 検証ログ（ALL CHECKS PASS・
   例外 8 点の内訳と perU (6,13,5,0)・総計 2136 = 2×1068）。
+- `scripts/verify3013.js` — K2083 パターン対のセンサス延長検証器
+  （スパン 38・39: V0 m=39/40 ダンプ間クロス整合・V1 族 vs
+  センサス集合等式・V2 例外 0・V3 N=64 と 32/32 分割・V4 階段
+  復元 T(39)/T(40) と新センサス点 A(38)/A(39)・K2086）。
+- `output/verify3013.log` — 検証ログ（ALL CHECKS PASS・
+  N(38)=N(39)=64・A(38)=12340・A(39)=13894・T(39)=3814454・
+  T(40)=4126930）。
+- `scripts/verify3014.js` — 第 2 位パターン (3,−2|3,−2) の完全
+  パラメトライゼーション検証器（V1: 族 vs センサス全スパン
+  一致・V2: 例外 = 4 Diophantus 解×配置の厳密一致・V4: 8 非指定
+  ペア方程式の t ∈ [−120,120] ブルートフォース完備性・V5:
+  N(s) 公式・K2086）。
+- `output/verify3014.log` — 検証ログ（ALL CHECKS PASS・例外
+  8 族員の内訳と perU (6,13,5,0)・総計 552/520）。
 - `scripts/boundary_analysis.js` — 境界関数 B(n)（= hD[n]）の
   ヒストグラム構成と統計（平均/分散/自己相関 32 ラグ/ギャップ/
   部分和極値）+ Z[√2] ノルムフィルタ (c) の検証（n ≤ 10⁵ 完備
@@ -505,6 +561,10 @@ python3 scripts/analyze133.py                    # 階段恒等式・contrib·m�
 python3 scripts/analyze133.py output/classes133_38ext.json  # + (0,0,1) シグネチャ分類
 node scripts/verify133struct.js output/classes133_38ext.json  # perU 積構造・パターン分解（K2082）
 node scripts/verify3012.js output/classes133_38ext.json  # 交叉一致族の完全検証・N(s) 公式（K2083）
+MMIN=39 MMAX=39 DUMPCLASSES=output/classes133_39.json node scripts/counter133.js  # スパン表 s<=38（~1.5 分）
+MMIN=40 MMAX=40 DUMPCLASSES=output/classes133_40.json node scripts/counter133.js  # スパン表 s<=39（~2 分）
+node scripts/verify3013.js output/classes133_39.json output/classes133_40.json  # K2083 パターンのスパン 38・39 延長
+node scripts/verify3014.js output/classes133_39.json output/classes133_40.json  # (3,-2|3,-2) 完全検証・N(s) 公式（K2086）
 SMAX=20000 node scripts/boundary_analysis.js    # 境界関数 B(n) 小規模（恒等式 PASS）
 SMAX=10000000 node scripts/boundary_analysis.js # 境界関数 10⁷（~1 分）
 SMAX=10000000 node scripts/branch_parity_analysis.js # 分岐パリティ + mod 72 密度（~1 分）
@@ -662,3 +722,20 @@ XBIG=100000000 node --max-old-space-size=2560 scripts/oscillation_sweep.js # 10�
   UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
   check.py/build.py 未実行（repo checkout なし・慣例開示）・
   パソコン到達不可（scheduled task 実行）。
+- アメンド 22（K2086・verify3014.js / verify3013.js）: 定理 A′
+  （同列一致強制）は全称紙証明（prod=−2 の根解析・G1 幾何の
+  判別式 −15・シフト案例の c 交差空集合・k=2 の共通和解析）。
+  定理 B′ の計数は「族の外にパターンクラスなし」（定理 A′）+
+  「族内で perU (0,6,4,0) ⟺ 追加 211 なし」（8 非指定ペア ×
+  3 候補列 × 2 c の hit 方程式がすべて t について線形で完備
+  求解され整数解は 4 本のみ）で全称。機械検証のセンサス等式は
+  スパン ≤ 39（m=39/40 の単一 m 完備 DUMPCLASSES ダンプ・
+  counter133.js が全クラスでクラス数恒等式 n = m − span を
+  検証・m=26 階段復元 PASS・2 実行間クロス整合 PASS）。
+  Diophantus ブルートフォースは |t| ≤ 120（紙の線形求解と
+  一致・範囲外の解は線形性で排除）。A(38)/A(39)/T(39)/T(40)
+  は新センサス点（単一ソース・内部恒等式検証込み・出版重い
+  検証器との照合は次課題）。11×11 空盤は UNKNOWN・verdicts
+  不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py
+  未実行（repo checkout なし・慣例開示）・パソコン到達不可
+  （scheduled task 実行）。
