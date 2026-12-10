@@ -1,20 +1,23 @@
 ---
 id: K2039
-title: "e15 機械検証: out-of-scope 38分岐へのBigInt共有周期代数CF判定機 — wave-1 13分岐を完全判定 (7560類・unres=0)、neither-orbit 上界 20,432 → 18,060"
+title: "e15 機械検証: out-of-scope 38分岐へのBigInt共有周期代数CF判定機 — wave-2 24分岐を完全判定 (17,757類・unres=0)、neither-orbit 上界 20,432 → 14,788"
 kind: computation
 status: computed
 topics: [geometry, verification]
 aliases: [e15-outofscope-judgment]
 relations:
   - {type: extends, target: K2038, note: pinned e11_corelock.js (41291ee2…) + e13_block.js (118281a6…) のスプライス構成を再利用し、float64 安全範囲外 (4Δ′≥2^53) の out-of-scope 38分岐に初めて厳密判定機を拡張。e12 cycle 列 ≠ maxlam の erratum を S1 ログ行に明示化 (e12 cycle は sqrt(D) 周期系の別量、例 pos(12385,109) e12 cycle=1,273,422 vs 真の周期センサス {635,311, 636,773, 1,270,614, 1,273,422})}
-  - {type: supports, target: K2036, note: neither-orbit 上界 20,432 → 18,060 (judged-57 exact neither 412 + wave-1 exact neither 68 + 未判定25分岐の kept boundD3 17,580)。wave-1 13分岐は boundD3 2,440 → exact neither 68 に直接縮小、構成点33個 (skip 125 は firstPrimHit>25,000 cap で bound 保持)、うち9個の neither-point 証明書 (g,z,α,γ,fph) をログに明示出力}
+  - {type: supports, target: K2036, note: neither-orbit 上界 20,432 → 18,060 (wave-1) → **14,788 (wave-2)** = judged-57 exact neither 412 + wave-2 exact neither 386 + 未判定14分岐の kept boundD3 13,990。wave-2 24分岐は boundD3 6,030 → exact neither 386 に直接縮小、構成点50個 (skip 702 は firstPrimHit>25,000 cap で bound 保持)、うち12個の neither-point 証明書 (g,z,α,γ,fph) をログに明示出力}
+  - {type: cross-validates, target: K2040, note: 並走の直接 BigInt 歩行機 (18分岐・上界 16,968) と実装独立に交差検証 — その18分岐は本キットの24分岐の真部分集合であり、重複全18分岐で exact neither 計数が完全一致 (非自明な一致: pos(11629,1369)=110・pos(10933,3265)=22・neg(8465,8356)=18・neg(24373,12356)=14・pos(28225,1261)=6・neg(13108,9113)=4・pos(53353,1405)=4・pos(9962,6997)=2・pos(121138,35369)=2、他9分岐 0=0)。採用上界は本キットの 14,788 (上位集合判定)。K2040 の次回候補 5分岐は全て本 wave-2 で判定済み}
 artifacts:
-  - {path: research/experiments/e15-outofscope-judgment-20261210/scripts/e15_outofscope_judgment.js, role: verifier, note: 生成は make_e15.py (e11 pin 41291ee2… + e13_block pin 118281a6… を行 382 でスプライス・境界 assert)。2 実行 byte-identical (9a014fd6…), E15_TOTAL_BAD=0}
-  - {path: research/experiments/e15-outofscope-judgment-20261210/output/run1/e15.log, role: data, note: 完全ログ (S1 57/57 + S2 wave-1 13分岐 + S3 上界算術 + neither-point 9証明書)}
-  - {path: research/experiments/e15-outofscope-judgment-20261210/output/run2/e15.log, role: data, note: 再実行 (byte-identical)}
+  - {path: research/experiments/e15-outofscope-judgment-20261210/scripts/e15_outofscope_judgment.js, role: verifier, note: 生成は make_e15.py (e11 pin 41291ee2… + e13_block pin 118281a6… を行 382 でスプライス・境界 assert)。amendment 版 79,187 B (96bf5911…)。wave-2 2実行 byte-identical (1015c7c0…), E15_TOTAL_BAD=0}
+  - {path: research/experiments/e15-outofscope-judgment-20261210/output/run1/e15.log, role: data, note: wave-1 完全ログ (S1 57/57 + S2 wave-1 13分岐 + S3 + neither-point 9証明書)。wave-1 版スクリプト (7275e961…) が生成}
+  - {path: research/experiments/e15-outofscope-judgment-20261210/output/run2/e15.log, role: data, note: wave-1 再実行 (byte-identical 9a014fd6…)}
+  - {path: research/experiments/e15-outofscope-judgment-20261210/output/run3/e15.log, role: data, note: wave-2 完全ログ (S1 57/57 + S2 wave-2 24分岐 + S3 20,432→18,060→14,788 + neither-point 12証明書)}
+  - {path: research/experiments/e15-outofscope-judgment-20261210/output/run4/e15.log, role: data, note: wave-2 再実行 (byte-identical 1015c7c0…)}
   - {path: research/experiments/e15-outofscope-judgment-20261210/data/lambda-measurements.jsonl, role: data, note: セッション計測 (29分岐試行・28測定 λ=5..171,635,415・1 timeout)。代表類λであり run ログの per-branch maxlam とは別量}
   - {path: research/experiments/e15-outofscope-judgment-20261210/data/out-of-scope-38-branches.jsonl, role: data, note: out-of-scope 38分岐の D 昇順全表 (boundD3 総和 20,020 = e12.log 156行目と一致)}
-  - {path: research/experiments/e15-outofscope-judgment-20261210/MANIFEST-sha256.txt, role: manifest, note: 成果物・入力の sha256}
+  - {path: research/experiments/e15-outofscope-judgment-20261210/MANIFEST-sha256.txt, role: manifest, note: 成果物・入力の sha256 (amendment で e3_search-3.log pin の転写誤記を修正)}
 date: 2026-12-10
 ---
 
@@ -37,36 +40,49 @@ v = CP_j·T^(k+wrap)·CP_π^{-1}·v_r で行う。構成点は純 BigInt
   hardFpp/D2/D3/boundD3/pl/census/unreal/unres) と全列照合 — 57/57 MATCH、
   exact neither 412・boundD3 5,032 の内部和も一致。e12 cycle 列は比較対象外
   (erratum)。
-- **S2**: wave-1 = セッション実測 λ≤1.5M の 13分岐 (選定は測定に基づく)。
-  7,560類、unres=0、boundD3 2,440 → exact neither 68、構成点 33。
-- **S3**: neither-orbit 上界 20,432 → 18,060 = 412 + 68 + 17,580
-  (未判定25分岐の kept boundD3)。
+- **S2**: wave-1 = セッション実測 λ≤1.5M の 13分岐 (7,560類、unres=0、
+  boundD3 2,440 → exact neither 68、構成点 33)。**amendment (07:05Z):
+  wave-2 = 24分岐 (E15_MU_CAP 2M→20M、中λ 11分岐追加、17,757類、
+  unres=0、boundD3 6,030 → exact neither 386、構成点 50)**。S2 ループに
+  unres=0 の明示 check を追加。
+- **S3**: neither-orbit 上界 20,432 → 18,060 (wave-1) → **14,788 (wave-2)**
+  = 412 + 386 + 13,990 (未判定14分岐の kept boundD3)。
 
-## 主要な確定値 (wave-1)
+## 主要な確定値 (wave-2 の新規11分岐)
 
-neg(24373,12356) neither=14・pos(10933,3265) neither=22・neg(8465,8356)
-neither=18・pos(28225,1261) neither=6・neg(13108,9113) neither=4・
-pos(53353,1405) neither=4 (計68)。neg(33973,17876)・neg(46804,28013)・
-pos(21865,3074) は代表類 λ={5,5,9} の自明周期で pl=1 both=1。
+pos(43165,397) neither=118・pos(11629,1369) neither=110・pos(67405,17077)
+neither=44・neg(142297,72164) neither=22・neg(54793,38132) neither=12・
+neg(252601,127513) neither=8・pos(9962,6997)・pos(121138,35369) 各2・
+neg(128644,98093)・pos(46705,24578)・neg(286117,199172) 各0 (計318、
+wave-1 68 と合わせ 386)。旧 OOM 分岐 neg(252601,127513) は 6周期
+{15.6M×4, 7.8M×2}・maxlam 15,643,248 を完走判定。
 
-## 未出版の後続 (wave-2 設計確定・実行は env reset で喪失)
+## amendment: スナップショットメモリ再設計 (OOM の解消)
 
-- E15_MU_CAP=2M が wave-1 の λ≤1.5M 選定の実体。中λ 11分岐
-  (neg(128644,98093) 808k 〜 neg(252601,127513) 15.6M、boundD3 計 3,990)
-  は cap 20M で判定可能。
-- **メモリ障壁の特定**: 旧実装の aMod (Int32Array(λ)×np) を全周期保持すると
-  neg(252601,127513) (6周期 {15.6M×4, 7.8M×2}・np=5) で ~1.5GB → cgroup
-  1GB 超過で SIGKILL (exit 137 を実測)。
-- **スナップショット再設計**: aMod/aTmp を廃止し、状態スナップショット
-  (snapP/snapQ、strideCP と同じ 1024 刻み・index 0 は入口状態) から
+- **メモリ障壁の特定**: 旧実装の aMod (Int32Array(λ)×np) + aTmp を全周期
+  保持すると neg(252601,127513) (6周期・np=5) で ~1.5GB → cgroup 1GB
+  超過で SIGKILL (exit 137 を実測)。
+- **再設計**: aMod/aTmp を廃止 (dead code の e15WalkCycle も削除) し、
+  状態スナップショット snapP/snapQ[k] (位置 k·1024 の CF 状態・
+  strideCP[t][k]=CP_{k·1024} と整列・**index 0 は入口状態の初期 push
+  が必須**: これを忘れると λ<1024 分岐が e15CPat でクラッシュ) から
   e15CPat が末尾 ≤1023 歩を BigInt 再歩行で復元。メモリ O(λ/1024)。
-  **この再設計で S1 57/57 + wave-1 13分岐が出版 run1 と byte-identical
-  再現することを確認済み** (回帰検証合格) — ただし実行環境リセットで
-  編集済みファイル・実行中ランが喪失し、wave-2 結果は未取得。
-  再実装は出版キット + 本項の設計から約15分。
-- wave-2 実行時の注意: 単体トレースで neg(252601,127513) は周期歩行
-  67.7s (6 walk)・判定込みで ~3-5 分/走と実測。背景実行は setsid 必須
-  (プレーン nohup はツール呼び出し間でハーネスに kill される)。
+- **回帰検証**: 再設計版は出版 wave-1 run1 と byte-identical (9a014fd6…)
+  再現。wave-2 run の最初の 156 行は S2 ヘッダ行のみが wave-1 log と
+  異なり、S1 は 57/57 不変。
+- **wave-2 実行**: run3 == run4 byte-identical (1015c7c0…・55,456 B・
+  exit 0×2・stderr 空・E15_TOTAL_BAD=0)、~10.3 分/走
+  (06:43:54Z→06:54:15Z→07:04:36Z)。背景実行は setsid 必須 (プレーン
+  nohup はツール呼び出し間でハーネスに kill される)。
+- **算術 erratum (本 amendment で確定)**: 設計段階の覚書に「中λ 11分岐
+  boundD3 計 3,990・残り 13,590」とあったが、正しくは **3,590・残り
+  13,990** (jsonl からの独立総和と run 内 S3 check の双方で確定)。
+- **残り14分岐**: 測定済み大λ 4分岐 (pos(48281,11237) 26.9M・
+  pos(247253,18833) 68.0M・pos(823021,1537) 136.9M・pos(45901,40933)
+  171.6M、スナップショット設計なら歩行 cap 内で wave-3 候補)・
+  計測 timeout 1 (pos(2062141,205))・未測定 9 (最大は
+  pos(2026009,53353) bd3=3,216)。周期が cap を超える分岐は歩行ではなく
+  構成的 e16 設計が必要。
 
 エピステミック状態: 11×11 空盤は UNKNOWN のまま。verdicts 不消費・
 WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行 (repo checkout
