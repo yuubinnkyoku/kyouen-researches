@@ -1,0 +1,17 @@
+Input pins: cap-relation-algebra second-host re-exec (0620z, 2026-12-10)
+All fetched from repo main (HEAD 13b2c182 at staging time) and verified
+git blob SHA-1 exact (python hashlib `blob <len>\0`; no git binary on host).
+
+research/experiments/cap-relation-algebra-20261209/run.py 0f222c53335e89318c3a2e8d92b8ee6586791bf7 3299
+research/experiments/cap-relation-algebra-20261209/test_algebra.py c0e37d761aa45a450acb9c31a121e5a231366b98 13607
+research/experiments/cap-relation-algebra-20261209/algebra.py b9844437a572ac356a1d9c554bc82e8a1ae46a30 21513
+research/experiments/cap-relation-algebra-20261209/output/algebra.json d476310f9b9d37b02436ff90dfd1c9b071f4dbc4 58130
+research/experiments/cap-exchange-rigidity-20261209/exchange.py 6bdf149b6f0de66ef60615c4f392b333a043c434 16246
+research/experiments/h34-equality-class-20261208/unitary.py 81f93d94cb6d2d6958b6cb5f37dbdc5ecd2fa78e 3272
+
+Pin by reference (staged as input, NOT duplicated into this kit):
+research/experiments/cap-exchange-rigidity-20261209/output/exchange.json
+  533,156 bytes, sha256 4a3527c349d5fa4aafbc4c58a6f408df22195d0640a498fb2c8ed4c15ce9b81f
+  (round-58 artifact; required by test_algebra.CrossCheckTests.
+   test_min_separation_matches_round58; same pin as the cap-exchange-rigidity
+   re-exec kit 0555z and its amendment 63493ec3.)

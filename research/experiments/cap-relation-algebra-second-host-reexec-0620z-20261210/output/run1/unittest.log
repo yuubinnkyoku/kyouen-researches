@@ -1,0 +1,26 @@
+test_commutativity_verdict_matches_dense (test_algebra.AlgebraTests.test_commutativity_verdict_matches_dense) ... ok
+test_gq24_five_caps_do_not_commute (test_algebra.AlgebraTests.test_gq24_five_caps_do_not_commute)
+The non-commutative verdict must be a real one, with a witness. ... ok
+test_h34_floor_caps_commute (test_algebra.AlgebraTests.test_h34_floor_caps_commute) ... ok
+test_structure_constants_are_dense_products (test_algebra.AlgebraTests.test_structure_constants_are_dense_products) ... ok
+test_min_separation_matches_round58 (test_algebra.CrossCheckTests.test_min_separation_matches_round58) ... ok
+test_doily_generators_close_to_the_group (test_algebra.GroupTests.test_doily_generators_close_to_the_group) ... ok
+test_doily_group_is_s6 (test_algebra.GroupTests.test_doily_group_is_s6) ... ok
+test_doily_group_is_transitive_on_points (test_algebra.GroupTests.test_doily_group_is_transitive_on_points) ... ok
+test_unitary_orders (test_algebra.GroupTests.test_unitary_orders) ... ok
+test_doily_orbital_decomposition_of_disjointness (test_algebra.MeaningTests.test_doily_orbital_decomposition_of_disjointness) ... ok
+test_doily_triad_disjointness_decomposes (test_algebra.MeaningTests.test_doily_triad_disjointness_decomposes)
+Ten disjoint partners, one of which is the complementary triangle. ... ok
+test_gq24_six_cap_disjointness_decomposes (test_algebra.MeaningTests.test_gq24_six_cap_disjointness_decomposes) ... ok
+test_h34_nine_cap_orbits_reproduce_the_known_split (test_algebra.MeaningTests.test_h34_nine_cap_orbits_reproduce_the_known_split)
+40 + 160 with internal maximum intersections 3 and 4 (round 58). ... ok
+test_no_two_w34_ovoids_are_disjoint (test_algebra.MeaningTests.test_no_two_w34_ovoids_are_disjoint)
+Calibration against K1820: ovoids of Q(4,q) meet in 1 or q+1 points. ... ok
+test_doily_ovoids_match_naive (test_algebra.OrbitalTests.test_doily_ovoids_match_naive) ... ok
+test_doily_triads_match_naive (test_algebra.OrbitalTests.test_doily_triads_match_naive) ... ok
+test_orbital_components_match_naive (test_algebra.OrbitalTests.test_orbital_components_match_naive) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 20.862s
+
+OK
