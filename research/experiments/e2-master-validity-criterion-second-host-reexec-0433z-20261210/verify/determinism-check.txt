@@ -1,0 +1,25 @@
+# e2-master-validity-criterion-20261209 second-host re-exec determinism check
+# date: 2026-12-10T04:32:21Z  host: Vibe upgraded sandbox (fresh env, node v22.23.5)
+# script+inputs fetched from repo main (post-e81466d4), git blob verified 5/5 OK, sha256 pins 5/5 MATCH (direct, no +LF needed for this kit)
+#
+# master_validity_criterion.js: deterministic (no timestamps, fixed order, BigInt). Internal S0 re-verifies
+# input sha256 pins (census ef6249ba..., branches e9935149...) at runtime - both runs passed S0.
+#
+# RESULTS:
+# run1: 7767 bytes, sha256 91c7b1a802c36d3225284c4f7857d822d5823c7c060fc0754a66c8f9be27eca3
+# run2: 7767 bytes, sha256 91c7b1a802c36d3225284c4f7857d822d5823c7c060fc0754a66c8f9be27eca3
+# published run1.log/run2.log: sha256 91c7b1a8... (MANIFEST pin)
+# run1 == run2 == published: BYTE-IDENTICAL (cmp, no normalization needed)
+# total assertions: 9211, RESULT: ALL PASS (reproduced)
+#
+# Reproduced content: S0 pins+parse (668 rows, 110 branches), S1 110/110 branch equations +
+# a+c=9b + M:N recompute (pos(823021,1537) one-digit printed error documented), S2 unique-match
+# 668 rows + genuine circles D=0 + in-grid + span recompute (max span 515,376,118), S3 unified
+# criterion C|(r+3w) 668/668 + closed-form d2 + K1946 L1 two conditions, S4 pos(2,1) Pell(10)
+# k=0..5 in-grid exactly + 44-row set equality + independent |r|<=44M sweep 22 points + k=6..15
+# 80 circles D=0 (no master obstruction), S5 K1956 erratum core (eps^5=(12484830,39480499), printed
+# 12498330 fails r^2-10w^2=1), S6 neg(5,4) trichotomy |w|<=33M sweep 58 points + 76-row set equality
+# + flip 36/76 + chain span anchors, S7 110-branch criterion table + K1946 anchors.
+#
+# VERDICT: full cross-host byte-level reproduction of the unified master-validity criterion kit.
+# 11x11 empty-board verdict: UNKNOWN (unchanged; proof-infrastructure work only).
