@@ -1,6 +1,6 @@
 ---
 id: K2066
-title: "3×m・q=4 δ₃ の次数決定: **δ₃ = (27/2)/m² + O(m⁻³) は誤りで正しくは δ₃ = Θ(m⁻²)（無条件・両側）— K2057 の予想 δ₃ = O(m⁻³) を反証、κ₃ = lim δ₃·m³ = +∞**・T(2,2,2)|220³ = Σ_k N(k)³ の全閉形式（等列和 triple の全単射・紙証明+機械検証 m=4..26）・T(0,3,3)型 = C(m,3)（3長方形族・紙証明）・T(1,2,3)型 = 2(m−15)（m≥16・位相転移）・δ₃ 厳密値 m=19..26（m≤18 から拡張）・IE 階層の再組織化（深さ≥2 はすべて m⁻² に寄与・per-depth κ_k は k≥3 で非存在）"
+title: "3×m・q=4 δ₃ の次数決定: **δ₃ = (27/2)/m² + O(m⁻³) は誤りで正しくは δ₃ = Θ(m⁻²)（無条件・両側）— K2057 の予想 δ₃ = O(m⁻³) を反証、κ₃ = lim δ₃·m³ = +∞**・T(2,2,2)|220³ = Σ_k N(k)³ の全閉形式（等列和 triple の全単射・紙証明+機械検証 m=4..26）・T(0,3,3)型 = C(m,3)（3長方形族・紙証明）・T(1,2,3)型 = 2(m−15)（m≥16・位相転移）・δ₃ 厳密値 m=19..26（m≤18 から拡張）・IE 階層の再組織化（深さ≥2 はすべて m⁻² に寄与・per-depth κ_k は k≥3 で非存在）・δ₃ m=27..30（単調減少継続）"
 kind: theorem
 date: 2026-12-10
 experiment: research/experiments/three-row-q4-delta3-order-20261210/
@@ -9,7 +9,7 @@ aliases: [q4 delta3 order, kappa3 infinite, 222 triples equal column sum, delta3
 relations:
 - type: extends
   target: K2057
-  note: "K2057 の次課題 1『κ₃ の厳密値・δ₃ の m>18 拡張（per-point 索引で高速化）』を実行した結果、同 item の予想『δ₃ = Θ(m⁻³)（O 側は予想）』を反証し『κ₃ = lim δ₃·m³ > 0』を κ₃ = +∞ に確定した。δ₃ 厳密値を m=18 → m=26 に拡張（m=27, 28 は実行中）。K2057 の『κ₃ は未確定（Richardson ~1400-1800 不安定）』の不安定の原因は極限の非存在と判明"
+  note: "K2057 の次課題 1『κ₃ の厳密値・δ₃ の m>18 拡張（per-point 索引で高速化）』を実行した結果、同 item の予想『δ₃ = Θ(m⁻³)（O 側は予想）』を反証し『κ₃ = lim δ₃·m³ > 0』を κ₃ = +∞ に確定した。δ₃ 厳密値を m=18 → m=30 に拡張（m=27..30 はラウンド3 で再実行・K2068）。K2057 の『κ₃ は未確定（Richardson ~1400-1800 不安定）』の不安定の原因は極限の非存在と判明"
 - type: depends_on
   target: K1671
   note: "モデル規約（3×m 行フル・D=C(m,3)³・原子=共円4点）と厳密 δ 表（深さ3 Bonferroni 検証 m≤20）を継承"
@@ -22,6 +22,11 @@ artifacts:
 - {path: research/experiments/three-row-q4-delta3-order-20261210/scripts/extrapolate_test.js, role: out-of-sample-test}
 - {path: research/experiments/three-row-q4-delta3-order-20261210/output/q4_delta3_fast_consolidated.json, role: primary-output}
 - {path: research/experiments/three-row-q4-delta3-order-20261210/output/bijection_check.txt, role: identity-check-log}
+- {path: research/experiments/three-row-q4-delta3-order-20261210/scripts/round2_identity_check.js, role: identity-verifier-r2}
+- {path: research/experiments/three-row-q4-delta3-order-20261210/scripts/template_family_scan.js, role: structure-scanner}
+- {path: research/experiments/three-row-q4-delta3-order-20261210/output/fast_27_30.log, role: exact-d3-log}
+- {path: research/experiments/three-row-q4-delta3-order-20261210/output/round2_identity_check.txt, role: identity-check-log-r2}
+- {path: research/experiments/three-row-q4-delta3-order-20261210/output/template_family_scan.txt, role: structure-scan-log}
 ---
 
 ## 主結果
@@ -79,8 +84,10 @@ artifacts:
    （6042.41）・m=21: 1493772661/2352637000（5880.14）・m=22:
    39781603/73045280（5799.07）・m=23: 236346021/504967001（5694.67）・
    m=24: 837117411/2072867456（5582.75）・m=25: 4284699043/12167000000
-   （5502.46）・m=26: 541453381/1757600000（5414.53）。m=27, 28 は
-   計算中（次回セッションで追記）。
+   （5502.46）・m=26: 541453381/1757600000（5414.53）・m=27:
+   6763021813/25025203125（5319.300）・m=28: 160795975/676127088
+   （5220.606）・m=29: 162538079/774399528（5118.987）・m=30:
+   15868113/85361500（5019.113）。δ₃·m³ は m=30 まで単調減少。
 6. **予測（次回検証可能）**: δ₃·m³ は現在も単調減少（6189.72 → 5414.53）
    だが、発散成分の実測増分（(2,2,2)220³: +13.5/m・(1,2,2)型: +5..10/m）
    に対し残りの減衰が鈍化（−255 → −127/m）している。**δ₃·m³ は
@@ -90,6 +97,11 @@ artifacts:
    1.3621）、**T ~ c·m²·ln m
    の対数成長**が疑われる（正しければ δ₃·m³ に ~3·108c·ln m ≈
    440·ln m の成分; 211 の det4=0 完全平方条件に起因と推定）。
+   **ラウンド3 追記: 両予測とも更新**。対数成長は K2068 の厳密線形則
+   T(1,2,2) = 250(m−14)（m=24..30 の 7 点・両偶奇）で反証。
+   転反位置は m ≈ 45-55 に下方修正（comp3 は +13.5/step で増加・
+   (1,2,2) は 27000/m で −30/step・comp0/1/2 ブロックは ~10⁶/m² で
+   −80/step の釣り合いから）。
 7. **方法論的副産物（out-of-sample 検証の必須性）**: (1,3,2)/(2,1,3)/
    (3,1,2)/(2,3,1) 型の系列は in-sample（m=4..20・p=2 d=6・14
    パラメータ・3 点余裕）で厳密準多項式 fit が通るが、**m=21 で全滅**
@@ -137,6 +149,12 @@ artifacts:
 - 11×11 空盤は UNKNOWN のまま・verdicts 不消費・WIN/LOSS 裁定は
   chain owner 専限・check.py/build.py 未実行（repo checkout なし・
   慣例開示）・パソコン到達不可（scheduled task 実行）。
+- ラウンド3（2026-12-10）: m=27..30 を repo 出版版
+  verify_q4_delta3_fast.js で再実行（前セッションの生ログは実行環境
+  リセットで喪失・m=30 は喪失前記録 d3 = 15868113/85361500 と全桁一致・
+  m=27, 28, 29 も喪失前記録と一致）。comp 分割の閉形式化（構造定理 D・
+  テンプレート分解・T(1,2,2) = 250(m−14)・C = 12m−182・f′ = 58m−858）
+  と IE 階層への影響の修正は K2068 に分割。
 - K2066 は再掃番（2026-12-10 ラウンド2）: 旧 K2065 は GQ レーンの
   K2065-cap-complex-orientation-twist-integral-degree（11:57:59Z 出版）と
   衝突したため、後着（11:59:46Z）の本項目を AGENTS.md 規約により再掃番。
@@ -145,8 +163,10 @@ artifacts:
 
 ## 次の課題
 
-1. m=27, 28 の完了と δ₃·m³ の転反検証（予測: m ≈ 25-35 で最小値）。
-2. (1,2,2)型の対数成長の確定（T/(m² ln m) の m ≥ 26 での安定性）。
+1. m=27..30 は完了（ラウンド3・上記）。δ₃·m³ の転反検証は
+   m ≈ 45-55（K2068 の推定）の直接実行（m=31..40 以降）。
+2. (1,2,2)型の対数成長は K2068 で反証（T = 250(m−14)・m=24..30）。
+   全称化（すべての m ≥ 24）と機構は K2068 の次課題。
 3. δ₄ の m⁻² 係数（6 点 (2,2,2) 集合上の原子数分布と Euler
    characteristic）→ 修正版 β の組立。
 4. (2,2,2) の 211 成分（C0/C1/C2）の漸近次数（m⁻² への追加寄与の有無）。

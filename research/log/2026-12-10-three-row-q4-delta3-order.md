@@ -116,3 +116,51 @@ T(v) データ）から継続。前回は「κ₃ = 216·Σ_v λ_v/Π(3-v_r)! �
    check.py/build.py は今回も未実行（repo checkout なし・慣例開示）・
    11×11 空盤は UNKNOWN のまま・verdicts 不消費・WIN/LOSS 裁定は
    chain owner 専限・パソコン到達不可（scheduled task 実行）。
+
+## 追記（ラウンド3・2026-12-10 14:10Z）: 環境リセットからの再構築・comp 分割の閉形式化（K2068）
+
+1. **環境リセットとデータ喪失**: 前セッション（ラウンド2）の実行
+   環境がリセットされ、未出版のローカル作業（m=27..30 の実行ログ・
+   census220.js・all220_delta_slices.js・template_comp222.js・
+   verify_prism_family.js・assemble_deltas.js・census_s56.js・
+   census_full.js とその出力）が喪失。repo 出版版
+   verify_q4_delta3_fast.js（MANIFEST pin eb715fb7… と一致確認）で
+   m=27..30 を再実行し、喪失前の記録と照合: m=27
+   （6763021813/25025203125・5319.300）・m=29
+   （162538079/774399528・5118.987）・m=30
+   （15868113/85361500・5019.113）は全桁一致。
+   教訓: 重要データは早めに repo へ出版するか sha256 で照合可能な
+   形にする。
+2. **喪失データの記録保存**（再導出の照合用・item の主張には非使用）:
+   m=20 (2,3,3) comp 分割 = [0, 1759464, 520620, 22320, 0]・
+   (3,3,3) = [0, 13287120, 9266664, 4824660, 970164]。
+   D4_220·m² = 381(m=4) → 10.89(m=19)・D5 = 261 → 1.836・
+   D6 = 126 → 0.304（単調減少）。prism 族チェック m=4..18 allOK。
+3. **構造定理 D の再導出（紙証明）**: comp2[(2,2,2)] 三重項
+   （220×2+211）の構造（共通行・同一点対・等弦和・211 の点対被覆）
+   を被覆計数の場合分けで紙証明。template_family_scan.js --check で
+   m=8, 10, 12 の全 comp2 三重項 1800 個・構造違反 0 件。
+4. **テンプレート分解の再導出**: comp2 = 72·Σ_{k∈K}(m−k)・
+   K = {3, 9, 15, 19, 21, 24, 33, 35, 37}。C := comp2/36 =
+   2Σ(m−k)。k=3, 9 は直接列挙で 72 類 / (m−k) 配置を確認、
+   K の完全性は k ≤ 29 で機械検証。
+5. **comp0 = 196C+2(m−2)・comp1 = 162C+f′・f′ = 58m−858
+   （m=26..30）・T(1,2,2) = 250(m−14)（m=24..30）・C = 12m−182
+   （m=25..30）を確定**。round2_identity_check.js
+   （R2-1..R2-10・m=4..30・ALL IDENTITIES PASS）で検証。
+   K2066 予測 6 の対数成長予想は反証、転反位置は m ≈ 45-55 に
+   下方修正。
+6. **K2066 の番号混乱の解決**: CP³ レーンが 13:20:49Z に
+   K2066-cap-complex-index-primitive-generator.md を出版したが、
+   13:27:08Z に自ら K2067 に再掃番して解消（同レーンのコミット
+   メッセージは本レーンの item を「GQ lane's three-row item」と
+   誤記述しているが実害なし）。本レーンの item は K2066 のまま
+   確定。新 item は K2068（push 直前に空き再確認）。
+7. **出版**: K2068（comp 分割の閉形式化）を新規出版、K2066・K2057
+   を amend、キットに round2_identity_check.js・
+   template_family_scan.js・fast_27_30.log・
+   round2_identity_check.txt・template_family_scan.txt を追加し
+   README・MANIFEST-sha256 を更新。
+   check.py/build.py は今回も未実行（repo checkout なし・慣例開示）・
+   11×11 空盤は UNKNOWN のまま・verdicts 不消費・WIN/LOSS 裁定は
+   chain owner 専限・パソコン到達不可（scheduled task 実行）。
