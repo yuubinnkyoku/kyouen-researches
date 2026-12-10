@@ -1,0 +1,24 @@
+== determinism check (second host, sandbox host 2, 2026-12-10 ~0105Z) ==
+
+Part A: 9001 closeout delta census (source kit 2110z, commit 8f4b487d)
+  run1  sha256 7da5ea6c61238143f30f80fcfeb405ab199d84e975048a147d6b7cdf1af9797a  (output/delta-run1.log)
+  run2  sha256 7da5ea6c61238143f30f80fcfeb405ab199d84e975048a147d6b7cdf1af9797a  (output/delta-run2.log)
+  published verify/run1.log (2110z kit) sha256 7da5ea6c61238143f30f80fcfeb405ab199d84e975048a147d6b7cdf1af9797a
+  -> run1 == run2 == published run1.log  BYTE-IDENTICAL
+  constructed-post9001-planner.csv
+    run1 sha256 24aabe7beb142510a7a6c47114a9067d3ecec910f0d2d25ea828eb4c37685a70
+    run2 sha256 24aabe7beb142510a7a6c47114a9067d3ecec910f0d2d25ea828eb4c37685a70
+    published kit output/constructed-post9001-planner.csv sha256 24aabe7beb142510a7a6c47114a9067d3ecec910f0d2d25ea828eb4c37685a70
+  -> BYTE-IDENTICAL (single copy shipped as output/constructed-post9001-planner.csv)
+  summary both runs: DELTA9001_OK=102 DELTA9001_BAD=0
+
+Part B: r2182+r7695 third-60M battery third-party verify (source kit 2055z, commit 51ebcc4d)
+  run1  sha256 f5f61b11784b75a73c174bddfbee3cef4b4ea063bd4eea85861c0b5337986aa9  (output/t60m-run1.txt)
+  run2  sha256 f5f61b11784b75a73c174bddfbee3cef4b4ea063bd4eea85861c0b5337986aa9  (output/t60m-run2.txt)
+  published output/run1.txt (2055z kit) sha256 f5f61b11784b75a73c174bddfbee3cef4b4ea063bd4eea85861c0b5337986aa9
+  published output/run2.txt (2055z kit) sha256 f5f61b11784b75a73c174bddfbee3cef4b4ea063bd4eea85861c0b5337986aa9
+  -> run1 == run2 == published run1.txt == published run2.txt  BYTE-IDENTICAL
+  summary both runs: THIRD60M_VERIFY_OK=55 BAD=0
+
+Host: sandbox second host (same host as the 0055z second-host re-exec kit,
+commit 5b7bab06). Python 3.12.14, pure stdlib, no network, no mount.
