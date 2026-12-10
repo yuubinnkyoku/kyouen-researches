@@ -15,12 +15,17 @@ Two things are new relative to round 66 and round 77.
 The point of the second part is not the number.  H_*(M;Z) = H_*(CP^3;Z) is
 only interesting because a degree-one map M -> CP^3 already exists (K2067:
 the classifying map of the primitive generator w has degree <w^3,[M]> = -1).
-A degree-one map induces a *split surjection* on integral homology, so if the
-source and target homology are abstractly isomorphic the map is a homology
-isomorphism; and M and CP^3 are simply connected, so by Whitehead it is a
-homotopy equivalence.  The exact computation upgrades "split surjection" to
-"isomorphism", and nothing weaker would do: the mod-p Betti numbers of M have
-agreed with CP^3's since round 66, and they cannot see an odd torsion summand.
+A map of degree d has a transfer f^! with f_* f^! = d, so |deg| = 1 -- and only
+|deg| = 1, not deg != 0 -- makes f_* a *split surjection* in every degree (the
+degree-2 map of S^1 is the counterexample for d = 2).  If in addition the source
+homology is free of the same rank as the target, Z^r/ker = Z^r forces ker = 0, so
+f_* is an isomorphism; and M and CP^3 are simply connected, so by Whitehead it
+is a homotopy equivalence.  Freeness of the source is used here, not just
+abstract isomorphism: Z + Z/2 is not isomorphic to Z.
+
+The exact computation is what upgrades "split surjection" to "isomorphism", and
+nothing weaker would do: the mod-p Betti numbers of M have agreed with CP^3's
+since round 66, and they cannot see an odd torsion summand.
 """
 
 import hashlib
@@ -70,21 +75,25 @@ def sparse_columns(boundary, crit):
 
 
 def exact_model(counts, boundary):
-    """(homology rows, integral ranks) from the invariant factors.
+    """(homology rows, integral ranks, invariant factors) from the diagonal.
 
     ``H_p = Z^{c_p - r_p - r_{p+1}} + torsion(D_{p+1})``, because
     ``H_p = ker D_p / im D_{p+1}`` and the torsion of that quotient is the
-    torsion of ``coker D_{p+1}``.  One Smith normal form per differential.
+    torsion of ``coker D_{p+1}``.  One Smith normal form per differential.  The
+    factors are returned rather than only their count, so the artifact records
+    the diagonal that "no torsion" was read from.
     """
     ranks = [0] * (len(counts) + 1)
     tors = [[] for _ in range(len(counts) + 1)]
+    factors = {}
     for p in range(1, len(counts)):
         d = boundary[p]
         invs = E.invariant_factors(E._full(d, counts, p)) if d else []
+        factors[p] = invs
         ranks[p] = len(invs)
         tors[p - 1] = sorted(v for v in invs if v > 1)
     hom = [(p, counts[p] - ranks[p] - ranks[p + 1], tors[p]) for p in range(len(counts))]
-    return hom, ranks
+    return hom, ranks, factors
 
 
 def nonzero(hom):
@@ -140,10 +149,38 @@ def model_digest(boundary, crit):
     return h.hexdigest()
 
 
+def check_faces(name, side, levels):
+    """The face gates, restated with `raise` so they survive ``python -O``.
+
+    ``morse.py`` gates the f-vector, the exhaustiveness of the maximum-cap
+    enumeration and the Euler identity with ``assert``, which vanishes under
+    ``-O``.  If the enumeration ever returned a different complex, the artifact
+    would be a correct computation about the wrong object, so the two face
+    gates that identify the complex are repeated here.
+    """
+    want = M65.EXPECTED_F[name] if side == "delta" else M65.EXPECTED_M_F[name]
+    got = [len(level) for level in levels]
+    if got != list(want):
+        fail("f-vector is not the recorded one", (name, side), got, list(want))
+    if any(len(level) != len(set(level)) for level in levels):
+        fail("a level has a repeated face", (name, side))
+    facets = levels[len(levels) - 1]
+    # one level per dimension, so a 7-level complex has 7-vertex facets
+    sizes = {bin(mask).count("1") for mask in facets}
+    if sizes != {len(levels)}:
+        fail("facets are not (dim+1)-vertex simplices", (name, side), sizes)
+    if side == "M":
+        recorded = M65.C.EXPECTED_MAXCAPS[name]
+        if len(facets) != recorded:
+            fail("maximum-cap census is not the recorded one", name,
+                 len(facets), recorded)
+
+
 def analyse(name, side, augment_budget=None, rng_seed=7, gate_critical=True):
     """Compress one complex, diagonalise it, and apply every gate."""
     delta_levels, m_levels = M65.board_complexes(name)
     levels = delta_levels if side == "delta" else m_levels
+    check_faces(name, side, levels)
     betti = (M65.EXPECTED_BETTI if side == "delta" else M65.EXPECTED_M_BETTI)[name]
     if augment_budget is None:
         augment_budget = M65.budget_for(sum(len(level) for level in levels))["augment"]
@@ -161,10 +198,11 @@ def analyse(name, side, augment_budget=None, rng_seed=7, gate_critical=True):
     if counts != report["critical"]:
         fail("critical counts disagree with the certificate report", counts,
              report["critical"])
-    if X.check_d_squared_zero(boundary, crit) != 0:
+    d2 = X.check_d_squared_zero(boundary, crit)
+    if d2 != 0:
         fail("compressed differential does not square to zero", (name, side))
 
-    hom, ranks = exact_model(counts, boundary)
+    hom, ranks, factors = exact_model(counts, boundary)
     betti_snf = [row[1] for row in hom]
     if betti_snf != list(betti):
         fail("SNF ranks disagree with round 66's integral Betti vector",
@@ -189,6 +227,8 @@ def analyse(name, side, augment_budget=None, rng_seed=7, gate_critical=True):
         "pairs": report["pairs"],
         "critical": counts,
         "ranks": ranks[:len(counts)],
+        "invariant_factors": {str(p): list(factors[p]) for p in sorted(factors)},
+        "d2_residual": d2,
         "betti": betti_snf,
         "torsion": [[p, list(factors)] for p, _b, factors in hom if factors],
         "euler_faces": chi_faces,

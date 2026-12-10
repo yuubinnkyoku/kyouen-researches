@@ -35,7 +35,7 @@ import cp3 as C  # noqa: E402
 R = C._load("run78_for_tests", os.path.join(HERE, "run.py"))
 
 ARTIFACT = os.path.join(HERE, "output", "cp3.json")
-ARTIFACT_SHA256 = "63616345c9747d9033cac8415afa016e6d5632c5393e6a419d86a8396f8dfa7b"
+ARTIFACT_SHA256 = "b605915d475b53a43ee4745abbc80aaaeb2d32411463c2af3b4ff3866c1a8cc4"
 
 
 def load_artifact():
@@ -113,8 +113,17 @@ class TestRound77FixtureWasNotATorus(unittest.TestCase):
         self.assertEqual(len({tuple(sorted(t)) for t in self.FACETS}), 13)
 
     def test_its_homology_is_not_the_torus(self):
+        # The Euler characteristic is counted from the fixture itself, so b_1 = 2
+        # is derived rather than read off a run: the complex is connected
+        # (b_0 = 1), the two leaf triangles 2,5,4 and 5,4,3 hang off the single
+        # edge 5-4, so there is no 2-cycle (b_2 = 0), and b_1 = b_0 + b_2 - chi.
+        facets = {tuple(sorted(t)) for t in self.FACETS}
+        verts = {v for t in facets for v in t}
+        edges = {tuple(sorted((t[i], t[j])))
+                 for t in facets for i in range(len(t)) for j in range(i + 1, len(t))}
+        self.assertEqual(len(verts) - len(edges) + len(facets), -1)
         hom = C.nonzero(C.simplicial_homology(C.masks_from_facets(self.FACETS)))
-        self.assertEqual(hom, [(0, 1, []), (1, 2, [])])
+        self.assertEqual({p: b for p, b, _t in hom}, {0: 1, 1: 2})
         self.assertNotIn((2, 1, []), hom)
 
 
@@ -135,7 +144,16 @@ class TestArtifactPins(unittest.TestCase):
         self.assertEqual(row["torsion"], [])
         self.assertEqual(self.a["cp3"]["homology"], self.a["cp3"]["target"])
         self.assertTrue(self.a["cp3"]["isomorphism"])
-        self.assertEqual(self.a["cp3"]["degree_of_classifying_map"], -1)
+        # pi_1 and the degree are inputs, not outputs: they are quoted from
+        # K2059 and K2067 and the artifact says so.  What is derived here is
+        # that the compressed model has no 1-cells, which is a second route to
+        # pi_1 = 1 and does not depend on either quotation.
+        self.assertEqual(self.a["cp3"]["critical_1_cells"], 0)
+        self.assertTrue(self.a["cp3"]["simply_connected_from_model"])
+        self.assertFalse(self.a["inputs"]["simply_connected"]["recomputed_here"])
+        self.assertEqual(self.a["inputs"]["degree_of_classifying_map"]["value"], -1)
+        self.assertFalse(self.a["inputs"]["degree_of_classifying_map"]["recomputed_here"])
+        self.assertFalse(self.a["inputs"]["closed_topological_6_manifold"]["recomputed_here"])
 
     def test_cap_complex_itself_is_not_cp3(self):
         row = self.a["boards"]["W(3,3)/delta"]

@@ -71,10 +71,10 @@ CONTROLS = {
 
 # H(3,4) is out of budget for this method, and it is excluded without loss:
 # its free ranks already differ from CP^3's, and torsion cannot change a rank.
-SKIPPED = {"H(3,4)": "compressed blocks are 5310 x 2334 (round 66: 46 s for the "
-                     "rank alone); SNF is out of budget. Its integral Betti "
-                     "vector already differs from CP^3's, and torsion cannot "
-                     "change a free rank, so the exclusion is not affected."}
+SKIPPED = {"H(3,4)": "compressed blocks are 5310 x 2334, which puts the Smith "
+                     "normal form out of budget. Its mod 2 Betti vector already "
+                     "differs from CP^3's, and beta_Z <= beta_F2, so the "
+                     "exclusion is not affected."}
 
 THEOREM = {
     "statement": "M(W(3,3)) is homotopy equivalent to CP^3.",
@@ -93,9 +93,11 @@ THEOREM = {
         "into the 6-skeleton of CP^infinity, which is CP^3: f: M -> CP^3 with "
         "f^*iota = w.",
         "deg f = <f^*iota^3,[M]> = <w^3,[M]> = -1.",
-        "A degree-one map of closed oriented n-manifolds has a transfer (the "
-        "umkehr map f^! with f_* f^! = deg), so f_*: H_k(M;Z) -> H_k(CP^3;Z) is "
-        "split surjective in every degree.",
+        "A map of degree d of closed oriented n-manifolds has a transfer (the "
+        "umkehr map f^! with f_* f^! = d), so |deg| = 1 makes f_*: H_k(M;Z) -> "
+        "H_k(CP^3;Z) split surjective in every degree.  Only |deg| = 1 does: "
+        "for |d| > 1 the same identity gives split surjectivity after inverting "
+        "d, and the degree-2 map of S^1 is not split surjective on H_1.",
         "H_*(M;Z) = H_*(CP^3;Z) = (Z,0,Z,0,Z,0,Z) by the computation in this "
         "round.  A split surjection between isomorphic finitely generated free "
         "abelian groups is an isomorphism: Z^r/ker = Z^r forces ker = 0.",
@@ -103,7 +105,10 @@ THEOREM = {
         "homotopy equivalence (Whitehead).",
     ],
     "consequences": [
-        "H^*(M;Z) = Z[iota]/(iota^4), the integral lift of round 67's mod 2 ring.",
+        "H^*(M;Z) = Z[w]/(w^4): f is a homotopy equivalence, so f^* is a ring "
+        "isomorphism onto Z[iota]/(iota^4) with f^*iota = w.  The mod 2 ring "
+        "alone does not determine the integral ring (iota^2 could be 3 times a "
+        "generator); the ring isomorphism does.",
         "pi_i(M) = pi_i(CP^3): pi_2 = Z and pi_i = 0 for 3 <= i <= 6.",
         "All Stiefel-Whitney numbers vanish and the spin structure is unique "
         "(H^1(M;Z/2) = 0).",
@@ -112,9 +117,10 @@ THEOREM = {
         "Homeomorphism or diffeomorphism with CP^3.  A homotopy equivalence "
         "does not upgrade for free; in dimension 6 that is a surgery question "
         "about the structure set of CP^3, and this round does not settle it.",
-        "Any statement about the triangulation being PL.  Whether the links of "
-        "dimension 4 are PL standard is the four-dimensional PL Poincare "
-        "question, which is open.",
+        "Any statement about the triangulation being PL is out of scope of this "
+        "artifact.  Round 79 (K2096) settles it separately: every link is a PL "
+        "sphere, so M is a PL 6-manifold.  The homotopy argument above needs "
+        "only the topological statement of K2090 and is unaffected either way.",
     ],
 }
 
@@ -196,18 +202,43 @@ def main(argv):
                     if key != "W(3,3)/M" and row["betti"] == [1, 0, 1, 0, 1, 0, 1])
     if others:
         C.fail("another row has the CP^3 Betti vector; the comparison is not unique", others)
+    # Inputs are separated from outputs: the degree and pi_1 below are quoted
+    # from K2067 and K2059, not computed here, and the artifact says so.
+    artifact["inputs"] = {
+        "closed_topological_6_manifold": {
+            "source": "K2090",
+            "recomputed_here": False,
+            "role": "supplies [M], Poincare duality and H^6(M;Z) = Z",
+        },
+        "simply_connected": {
+            "source": "K2059 (Tietze certificate for the 2-skeleton)",
+            "recomputed_here": False,
+            "derived_here": "the compressed model has no 1-cells, so its "
+                            "2-skeleton is a wedge of 2-spheres and it is "
+                            "1-connected; this is a second, independent route",
+        },
+        "degree_of_classifying_map": {
+            "value": -1,
+            "source": "K2067: <w^3,[M]> = -1728/12^3",
+            "recomputed_here": False,
+            "role": "|deg| = 1 is what makes f_* split surjective",
+        },
+    }
     artifact["cp3"] = {
         "homology": m["homology"],
         "target": target,
         "isomorphism": m["homology"] == target,
         "torsion_free": not m["torsion"],
         "dimension": 6,
-        "simply_connected": True,
-        "degree_of_classifying_map": -1,
+        "critical_1_cells": m["critical"][1],
+        "simply_connected_from_model": m["critical"][1] == 0,
         "other_rows_with_cp3_betti": others,
     }
     if not artifact["cp3"]["isomorphism"]:
         C.fail("M and CP^3 differ integrally; the homotopy conclusion does not hold")
+    if m["critical"][1] != 0:
+        C.fail("the compressed model has 1-cells; pi_1 is not free here",
+               m["critical"])
 
     text = json.dumps(artifact, indent=1, sort_keys=True) + "\n"
     digest = hashlib.sha256(text.encode()).hexdigest()

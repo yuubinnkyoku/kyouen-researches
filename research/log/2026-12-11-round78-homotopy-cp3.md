@@ -129,3 +129,46 @@ Left open, stated rather than papered over: the per-link join rank for all
 indexed link builder first), and controls for the `homology_fails`,
 `pi1_fails` and `link_fails` branches. The `not_orientable` branch is not
 reachable from small fixtures at all, and the test now records why.
+
+# 監査 (round 79 中) — 12 findings, 全部直した
+
+独立監査を 1 回入れ、12 件出た。重大 3 件。
+
+1. **入力と出力が同じ節に混ざっていた (major).** artifact の `cp3` 節に
+   `"simply_connected": true` と `"degree_of_classifying_map": -1` が計算値の隣に
+   リテラルで置かれ、test はそのリテラルを自分自身と比較していた（絶対に落ちない）。
+   `inputs` 節を新設し、π₁・次数・位相多様体性を出所 (K2059/K2067/K2090) と
+   `recomputed_here: false` つきで分離。さらに `cp3.critical_1_cells = 0` を記録して
+   **π₁ = 1 をこの round のデータから導ける**ようにした（圧縮モデルに 1-cell が
+   無いので 2-skeleton は 2 球面の wedge）。gate も追加。
+2. **K2094 の gate 3 は独立でなかった (major).** 不変因子の個数は定義上 rank であり、
+   比較先 `EXPECTED_BETTI` は `EXPECTED_BETTI_F2` と全行で要素ごとに一致する。
+   gate 3 と gate 5 は同じ数の突き合わせだった。K2094 の Gates を「独立なのは手計算の
+   制御 5 個と第 2 matching の 2 つ」と書き直した。
+3. **継承した gate が `assert` だった (major).** `morse.py` の f-vector・maximum cap
+   census・Euler は `assert` なので `python -O` で消える。`cp3.py` に `check_faces` を
+   足し、f-vector・facet の頂点数・facet の重複・maximum cap census を `raise` で
+   言い直した。census が違えば**別の複体**を対角化したことになる。
+
+残り 9 件（すべて minor）も直した。
+
+- artifact に `invariant_factors`（W(3,3)/M は 564 個）と `d2_residual` を記録。
+  「torsion なし」が artifact だけで監査できる。
+- H(3,4) の 2 行を「自由 rank」と呼んでいたのを「mod 2 Betti（自由 rank の上界）」に
+  直し、除外を `β_Z ≤ β_F2` の不等式で正当化。
+- K2095 の Wu 類の議論が `Sq¹ι = 0` だけでは足りなかった（`v₂` を `Sq²(w²) = 2w³ = 0`
+  で潰す必要がある）。書き直した。
+- K2095 の「交点形式が rank 1 で ⟨−1⟩」は誤り。6 次元の交点形式は `H₃ = 0` 上の
+  反対称形式で階数 0。`−1` なのは `H²` 上の 3 重自己交差。
+- K2095 の「mod 2 環の整係数 lift が追加計算なしで確定」も誤り。環同型は `f` が
+  homotopy 同値だから出る。
+- 「5 本の differential」→ 6 本 D₁…D₆、非零は D₃…D₆ の 4 本 (47+158+237+122 = 564)。
+- `test_its_homology_is_not_the_torus` の期待値は実行から写していた。χ を fixture から
+  数えて `b₁ = b₀ + b₂ − χ` で導く形に直した。
+- `skipped` の文字列に「46 s」が埋まっていて「timings を含まない」が字面で偽だった。
+  秒を削除。K2094 の「51 秒」もマシン依存なので「1 分弱」に。
+- 定理文の transfer の段に「|deg| = 1 であって deg ≠ 0 ではない」を明記。
+
+artifact は作り直した（`invariant_factors` 等が入るため）。sha256 は
+`b605915d475b53a43ee4745abbc80aaaeb2d32411463c2af3b4ff3866c1a8cc4`、2 回の実行で一致。
+24 tests、`check.py` は本項のファイルを名指ししない。

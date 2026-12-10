@@ -70,9 +70,9 @@ back under that name.
 ## Reproducing
 
 ```
-python run.py --write     # ~51 s, writes output/cp3.json
+python run.py --write     # ~45 s on this machine, writes output/cp3.json
 python -m unittest test_cp3
 ```
 
 The artifact is canonical JSON with no timings and a seeded construction; two
-runs are byte-identical (`sha256 63616345c9747d9033cac8415afa016e6d5632c5393e6a419d86a8396f8dfa7b`).
+runs are byte-identical (`sha256 b605915d475b53a43ee4745abbc80aaaeb2d32411463c2af3b4ff3866c1a8cc4`).
