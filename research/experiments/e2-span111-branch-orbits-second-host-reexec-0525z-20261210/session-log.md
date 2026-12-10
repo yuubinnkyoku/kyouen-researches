@@ -65,10 +65,16 @@ node scripts/e2_span111_t7.js      # exit 0, 即時
 `file_system.read_file → github_app.push_files` のゼロ転写経路で 18 ファイルを 1 コミットで
 main に直接反映 (branch/PR なし・AGENTS.md 規約どおり)。
 
-## S5: fetch-back 検証 (出版後)
+## S5: fetch-back 検証 (出版後・2026-12-10T05:30Z)
 
-push コミットの全 18 ファイルを GitHub コネクタで再取得し byte-exact 照合
-(結果は本セッションログの追記と MANIFEST repin の fixup コミットで反映)。
+push コミット 15d98b5c (2026-12-10T05:25Z 頃) の全 18 ファイルを GitHub コネクタで
+再取得し byte-exact 照合:
+
+- **fetch-back 18/18 byte-exact MATCH** (cmp 全件一致・出版原盤と完全同一)。
+- git blob SHA-1 (fetch-back 通知): キット 18 ファイルすべて再計算と一致
+  (スクリプト 4 本は元キットの blob と同一 SHA=バイト完全同一を確認)。
+- 出版直前の main HEAD は b0f9b636 (04:58:49Z・並走の e2-quartet-partner-orbits
+  再実行・パス重複なし)。e2-span111-branch-orbits 再実行の並走出版なし。
 
 ## 開示
 
