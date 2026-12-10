@@ -19,7 +19,13 @@ K2069（A ≤ 1000 の完全二分・実現 64）を 2 つの方向に進めた�
 - 147 新規実現の全メンバーを独立 BigInt 再構成で検証（**147/147 ALL_OK**・Python/Node
   found 位置も完全一致）。最大メンバーは (1985,252)（case 3・弦 1,058,017 桁・積木法 14.3 秒）。
 - 未解決 6 件: (1768,315)・(1799,180)・(1864,315)・(1910,63)・(1925,414)・(1960,171)
-  （すべて case 3・8M ステップの cap に到達・周期 > 4×10⁶）。
+  （すべて case 3・初回走査は 8M ステップの cap に到達）。
+- **追記（同セッション）**: 高 cap（3×10⁸ ステップ）再走査で未解決 6 件は**全件が値不一致
+  排除**と確定（周期 4,294,596〜5,449,476・2周期完全走査・Node/Python 両実装で
+  verdict・周期・ステップ数が完全一致。resolve_unresolved.jsonl /
+  resolve_unresolved_py.jsonl）。**A ≤ 2000 は完全二分**: 適格 32012 = 実現 211 +
+  排除 31801・未解決 0。6 件のうち 2 件はクラス A・4 件はクラス C（いずれも
+  2 進付値定理の対象外のクラス・周期が cap をわずかに超えていただけ）。
 
 ### 2進付値構造定理系（紙証明・K2072）
 
@@ -86,12 +92,17 @@ BigInt ステップで直接構成し、逐次再構成（O(j)）の約 20 倍�
 - `scripts/band_stats.js` — バンド別の適格/局所障害/verdict 集計。
 - `scripts/extract_member.py` — (1161,95) のメンバー全文抽出。
 - `scripts/find_kind_t.js` — (1985,252) の (kind, ipos, t) 特定の補助。
+- `scripts/sig19_resolve_one.js` — 単一 slope の高 cap スキャナ（未解決 6 件の解決に使用。
+  `node sig19_resolve_one.js A B case [maxSteps]`）。
 - `output/sweep_ext_*.jsonl` — 5 バンドの一次記録（全 3905 非 localKilled slope）。
 - `output/verify_ext_out.jsonl` — 147 実現の検証結果（checks・桁数・ALL_OK・全 ALL_OK）。
 - `output/census2_output.json` — 修正版 census + D1 サブブランチ表。
 - `output/verify_2adic_theorems.log` — 定理系検証ログ（211 メンバー ALL PASS）。
 - `output/sweep_ext_bands.log` — バンド別集計。
 - `output/member_1161_95.txt` — (1161,95) の明示的メンバー（M・L・弦の全文）。
+- `output/resolve_unresolved.jsonl` — 未解決 6 件の高 cap 再走査結果（Node・全件 excluded）。
+- `output/resolve_unresolved_py.jsonl` — 同じく Python（sig19_slope_solver.scan_slope）による
+  独立再走査（verdict・周期・ステップ数が Node と完全一致）。
 
 ## 明示的メンバー（(1161,95)・case 2・(1000,2000] の最小新規実現・手計算で検証可能）
 
@@ -119,7 +130,8 @@ b ≡ c ≡ 0 (mod 9)・a ≡ 37・d ≡ 44 ≡ −37 (mod 81)（case 2 の a �
 - その他の排除（局所障害・値不一致・割り切れ性）: 無条件（K2069 と同じ根拠）。
   A ∈ (1000,2000] の走査本体は Node 実装（Python との全数一致は A ≤ 150 のみ。
   found 147 は Python 再走査で verdict・位置完全一致・excluded-div 15 は残差反復で厳密）。
-- 未解決 6: cap 超過のみで、実現・排除とも未確定（次の課題）。
+- 未解決 6（初回走査）: 高 cap 再走査で全件が値不一致排除（無条件・2周期完全走査。
+  Node/Python 完全一致）。A ≤ 2000 の適格 32012 は実現 211 + 排除 31801 に完全二分。
 - C1/C2: 予想（A ≤ 2000 では per-slope 厳密だが一般証明なし）。
 - 11×11 空盤は UNKNOWN のまま・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
   check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可
