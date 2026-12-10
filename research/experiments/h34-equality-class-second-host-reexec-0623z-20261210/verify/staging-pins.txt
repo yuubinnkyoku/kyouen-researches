@@ -1,0 +1,13 @@
+Input pins: h34-equality-class second-host re-exec (0623z, 2026-12-10)
+All fetched from repo main and verified git blob SHA-1 exact (python hashlib
+`blob <len>\0`; no git binary on host). herm.py / sat.py (and gfext.py, loaded
+by them) are staged from the h34-saturation kit, blob-verified in the same
+staging tree (see the 0622z h34-saturation re-exec kit).
+
+research/experiments/h34-equality-class-20261208/run.py 13b3e54c902287ad9b2e5cbb81d6679244605a43 14843
+research/experiments/h34-equality-class-20261208/test_equality_class.py c06f249fe6e75d4544d1ce16274de735d574679c 8793
+research/experiments/h34-equality-class-20261208/unitary.py 81f93d94cb6d2d6958b6cb5f37dbdc5ecd2fa78e 3272
+research/experiments/h34-saturation-20261208/gfext.py 91d2df0e8d56c42907697b010b064a2a5dffe85b 6227
+research/experiments/h34-saturation-20261208/herm.py 5b1e844df5ee40627a86ffe9eb35febfbce7de01 7462
+research/experiments/h34-saturation-20261208/sat.py b3ee1cfe72d3a6dfe5fe9a89e3365857bc173fc5 15038
+research/experiments/h34-equality-class-20261208/output/h34-orbit.json (published artifact, sha256 985b9710b129d9bed6bfb52b7d478f8784a0cd23e5411c56283cd4794f687dfe, 4512 bytes)

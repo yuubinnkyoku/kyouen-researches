@@ -1,0 +1,18 @@
+Determinism check: h34-equality-class second-host re-exec (0623z, 2026-12-10)
+
+Executed twice on a fresh host from a pin-verified staging (6/6 source git
+blob SHA-1 exact; see staging-pins.txt).
+
+1. h34-orbit.json (the artifact, written by run.py):
+   run1 == run2 == published BYTE-IDENTICAL, sha256
+   985b9710b129d9bed6bfb52b7d478f8784a0cd23e5411c56283cd4794f687dfe
+   (4,512 bytes). Both runs' copies are shipped.
+
+2. run.py stdout (run.log): run1 == run2 RAW byte-identical (~14.6 s per
+   run; no timing tokens in the output). Reproduced orbit sizes:
+   point 5 -> [216], 7 -> [4320], 9 -> [160, 40];
+   line 5 -> [216], 6 -> [72]. Stabilisers: point 5 -> [240], 7 -> [12],
+   9 -> [324, 1296]; line 5 -> [240], 6 -> [720].
+
+3. unittest: 15/15 OK in both runs (exit 0); logs differ only in the final
+   "Ran 15 tests in X.XXXs" wall-clock line (12.493s vs 12.527s).
