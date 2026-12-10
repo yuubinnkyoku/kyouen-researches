@@ -82,6 +82,18 @@ def fit2(pts):
     res = max(abs(y - (b + a / m)) for m, y in pts)
     return b, a, res
 
+def _fit2poly(pts, p1, p2):
+    # least squares y = a*m^p1 + b*m^p2; returns ((a, b), max_residual)
+    n = len(pts)
+    A = [(m ** p1, m ** p2) for m, _ in pts]
+    s11 = sum(a * a for a, _ in A); s12 = sum(a * b for a, b in A); s22 = sum(b * b for _, b in A)
+    t1 = sum(a * y for (a, _), (_, y) in zip(A, pts)); t2 = sum(b * y for (_, b), (_, y) in zip(A, pts))
+    det = s11 * s22 - s12 * s12
+    aa = (t1 * s22 - t2 * s12) / det
+    bb = (s11 * t2 - s12 * t1) / det
+    res = max(abs(y - (aa * a + bb * b)) for (a, b), (_, y) in zip(A, pts))
+    return (aa, bb), res
+
 def main():
     print("== ie_tier_analysis.py: 3xm q=4 delta3 per-profile tier analysis ==")
     print("model: 3xm q=4 row-full, D=C(m,3)^3, atoms = 220 chord-aligned + 211 det4=0")
@@ -188,9 +200,60 @@ def main():
     print("       exact 18 (Theorem B) and provisional big-class components; the m^-4 tier is")
     print("       dominated by classes absent from the published booking (~59200 vs 21372).")
     print()
+    print("[T4] count growth analysis (same-session amend): tier of class v is set by the")
+    print("     count order: T(v)=Theta(m^(|u|-3)) -> m^-3 tier, Theta(m^(|u|-4)) -> m^-4 tier")
+    print("     (weight ~ 216/(prod (3-u_r)!) * m^-|u|). Count-side 2-term fits")
+    print("     T = a*m^(|u|-3) + b*m^(|u|-4) are stable across windows, unlike contrib-side")
+    print("     extrapolations (exact weights carry O(1/m) corrections of ~30% at m=26).")
+    print()
+    print("[T4a] count-side 2-term fits (stability check across windows):")
+    for cls in ['2,3,3','2,2,3','1,3,3','3,3,3','1,2,3']:
+        u = profile_key(cls); k = sum(u)
+        ms = sorted(CLASS_COUNTS[cls])
+        line = f"  {cls} (|u|={k}):"
+        for lo in (13, 19):
+            sub = [m for m in ms if m >= lo]
+            pts = [(m, float(CLASS_COUNTS[cls][m])) for m in sub]
+            x, res = _fit2poly(pts, k - 3, k - 4)
+            line += f"  [{lo}-26] {x[0]:+.3f}*m^{k-3} {x[1]:+.2f}*m^{k-4} (res {res:.3g})"
+        print(line)
+    print()
+    print("[T4b] tier indicators with the CORRECT exponents (all m=13..26):")
+    print("class  |u|  T/m^(|u|-3)                    T/m^(|u|-4)                    contrib*m^4")
+    for cls in ['1,2,2','0,3,3','1,2,3','2,2,2','1,3,3','2,2,3','2,3,3','3,3,3']:
+        u = profile_key(cls); k = sum(u)
+        ms = sorted(CLASS_COUNTS[cls])
+        sub = [m for m in ms if m >= 13]
+        r3 = [CLASS_COUNTS[cls][m] / m ** (k - 3) for m in sub]
+        r4 = [CLASS_COUNTS[cls][m] / m ** (k - 4) for m in sub]
+        cm4 = [float(CLASS_COUNTS[cls][m] * weight(u, m) * m ** 4) for m in sub]
+        f = lambda xs, d: " ".join(f"{x:{d}.{d-6}f}" for x in xs)
+        print(f"{cls:6s} {k}  {f(r3,10)}  {f(r4,10)}  {f(cm4,9)}")
+    print()
+    print("  (1,2,3) increments dT(m) = T(m)-T(m-1) (span-family entry steps):")
+    ms = sorted(CLASS_COUNTS['1,2,3'])
+    incs = " ".join(f"m{ms[i]}:{CLASS_COUNTS['1,2,3'][ms[i]] - CLASS_COUNTS['1,2,3'][ms[i - 1]]}" for i in range(1, len(ms)))
+    print(f"    {incs}")
+    print()
+    print("[T4c] conclusions (amend of the first K2076 booking):")
+    print("  1. (1,2,3) CORRECTION: the first booking said 'count linear -> m^-5, negligible'.")
+    print("     WRONG: increments rise in steps (16 -> 20 -> 24 -> 36 -> 40) as span families")
+    print("     enter, count is consistent with Theta(m^2), and contrib*m^4 = 85,80,90,94 is")
+    print("     flat-rising => (1,2,3) is m^-4 tier, ~90/m^4 (not m^-5). kappa_4 += ~90.")
+    print("  2. Big-4 m^-3 components UNRESOLVED at m<=26: count-side fits are stable and")
+    print("     suggest genuine Theta(m^(|u|-3)) components (a: (2,3,3) 2.95, (2,2,3) 1.20,")
+    print("     (1,3,3) 1.01, (3,3,3) 0.48 => m^-3 coeffs ~216a/prod!: 637/260/109/104, total")
+    print("     ~1110), while contrib-side extrapolations give ~100-500; the exact-weight O(1/m)")
+    print("     corrections (~30% at m=26) make contrib-side fits unreliable. The published")
+    print("     provisional ~530 stays as a rough midpoint with range [~100, ~1100].")
+    print("  3. The m^-4 tier total is robust (contrib*m^4 flat for (2,2,3)/(1,3,3), rising")
+    print("     +8.5%/+4% for (2,3,3)/(3,3,3) over 13->26): kappa_4 >= ~80000, so the")
+    print("     turnaround m* = sqrt(kappa_4/13.5) >= 77 stands; with (1,2,3) and the")
+    print("     count-side m^-3 candidates, kappa_4 ~ 80660-81200, m* ~ 77.3.")
+    print()
     print("epistemic: C1/C2/C3 exact machine checks (m=4..26); tier classification and fits")
     print("are empirical (m<=26); density constants c/beta/45ln2(8pi) are published conjectures;")
-    print("big-class b-components are provisional (slow convergence); no universal claim.")
+    print("big-class m^-3 components are unresolved (method-dependent); no universal claim.")
 
 if __name__ == '__main__':
     main()
