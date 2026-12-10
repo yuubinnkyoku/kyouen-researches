@@ -1,0 +1,9 @@
+(F1) Pell M^2-10L^2=1 verified for members 0..7
+(F2) members 1..5 == f2,f3,f4,f7,f9: OK
+(F3) f10 = (2767633595, 4023563079, 4971752607, 5766072157)
+     member 6 Pell pair (M,L) = (1499219281, 474094764)
+     exact chord equations: PASS (valid template, universal)
+(F4) family equation W_r^2 = A + B*r - 4r^2: PASS
+(F5) max chord d = 5766072157 = 9L+M; first board m10 = 5766072158
+     C8(m) >= [17-type closed form] + 2*max(0, m - 5766072157) for m >= 5766072158
+     (f10 and its mirror each contribute m - 5766072157 placements)

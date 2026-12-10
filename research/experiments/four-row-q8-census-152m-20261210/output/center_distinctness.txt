@@ -1,0 +1,69 @@
+========================================================================
+THEOREM: the four center values AL, (3B/g)M, (A/g)M, BL are
+pairwise distinct for EVERY member of EVERY slope family.
+Method: a coincidence forces M/L into {Ag/(3B), g, g/3, Bg/A};
+membership forces Q p^2 - P q^2 in {2,8}; each candidate gives
+a negative value or a value == 1 (mod 3). Contradiction.
+========================================================================
+
+[A] Known slope families: candidate values Qp^2 - Pq^2
+  slope 9/1: g=3  P=80  Q=8
+    r1 = Ag/(3B)   =            9  ->  N =                    568  EXCLUDED (== 1 mod 3)
+    r2 = g         =            3  ->  N =                     -8  EXCLUDED (negative)
+    r3 = g/3       =            1  ->  N =                    -72  EXCLUDED (negative)
+    r4 = Bg/A      =          1/3  ->  N =                   -712  EXCLUDED (negative)
+  slope 47/6: g=1  P=2173  Q=1885
+    r1 = Ag/(3B)   =        47/18  ->  N =                3459913  EXCLUDED (== 1 mod 3)
+    r2 = g         =            1  ->  N =                   -288  EXCLUDED (negative)
+    r3 = g/3       =          1/3  ->  N =                 -17672  EXCLUDED (negative)
+    r4 = Bg/A      =         6/47  ->  N =               -4732297  EXCLUDED (negative)
+  slope 53/12: g=1  P=2665  Q=1513
+    r1 = Ag/(3B)   =        53/36  ->  N =                 796177  EXCLUDED (== 1 mod 3)
+    r2 = g         =            1  ->  N =                  -1152  EXCLUDED (negative)
+    r3 = g/3       =          1/3  ->  N =                 -22472  EXCLUDED (negative)
+    r4 = Bg/A      =        12/53  ->  N =               -7268113  EXCLUDED (negative)
+  slope 181273/40152: g=1  P=31247717425  Q=18350252593
+    r1 = Ag/(3B)   = 181273/120456  ->  N =  149594096247641836897  EXCLUDED (== 1 mod 3)
+    r2 = g         =            1  ->  N =           -12897464832  EXCLUDED (negative)
+    r3 = g/3       =          1/3  ->  N =          -262879204232  EXCLUDED (negative)
+    r4 = Bg/A      = 40152/181273  ->  N = -997212919159233229153  EXCLUDED (negative)
+
+[B] Identity check over ALL coprime (A,B), B <= 40, 3B < A <= 400
+  8295 coprime pairs: all four candidates excluded, all
+  step-(3) identities hold exactly.
+
+[C] Sanity: real members have Qp^2 - Pq^2 in {2, 8} (primitive ratio)
+  9/1: (M,L)=(19,6)  gcd=1  Qp^2-Pq^2=8  OK
+  9/1: (M,L)=(721,228)  gcd=1  Qp^2-Pq^2=8  OK
+  9/1: (M,L)=(27379,8658)  gcd=1  Qp^2-Pq^2=8  OK
+  9/1: (M,L)=(1039681,328776)  gcd=1  Qp^2-Pq^2=8  OK
+  9/1: (M,L)=(39480499,12484830)  gcd=1  Qp^2-Pq^2=8  OK
+  9/1: (M,L)=(1499219281,474094764)  gcd=1  Qp^2-Pq^2=8  OK
+  9/1: (M,L)=(56930852179,18003116202)  gcd=1  Qp^2-Pq^2=8  OK
+  47/6: (M,L)=(17283,16097)  gcd=1  Qp^2-Pq^2=8  OK
+  53/12: (M,L)=(24939,18791)  gcd=1  Qp^2-Pq^2=8  OK
+  181273/40152: (M,L)=(291,223)  gcd=1  Qp^2-Pq^2=8  OK
+
+[D] End-to-end: center values pairwise distinct + closed form
+  9/1 (M,L)=(19,6): centers distinct, |d2|/2 = [6, 19, 54, 57], thresholds = [79, 92, 127, 130]
+  9/1 (M,L)=(721,228): centers distinct, |d2|/2 = [228, 721, 2052, 2163], thresholds = [3001, 3494, 4825, 4936]
+  9/1 (M,L)=(27379,8658): centers distinct, |d2|/2 = [8658, 27379, 77922, 82137], thresholds = [113959, 132680, 183223, 187438]
+  9/1 (M,L)=(1039681,328776): centers distinct, |d2|/2 = [328776, 1039681, 2958984, 3119043], thresholds = [4327441, 5038346, 6957649, 7117708]
+  9/1 (M,L)=(39480499,12484830): centers distinct, |d2|/2 = [12484830, 39480499, 112363470, 118441497], thresholds = [164328799, 191324468, 264207439, 270285466]
+  9/1 (M,L)=(1499219281,474094764): centers distinct, |d2|/2 = [474094764, 1499219281, 4266852876, 4497657843], thresholds = [6240166921, 7265291438, 10032925033, 10263730000]
+  9/1 (M,L)=(56930852179,18003116202): centers distinct, |d2|/2 = [18003116202, 56930852179, 162028045818, 170792556537], thresholds = [236962014199, 275889750176, 380986943815, 389751454534]
+  47/6 (M,L)=(17283,16097): centers distinct, |d2|/2 = [96582, 311094, 756559, 812301], thresholds = [1164235, 1378747, 1824212, 1879954]
+  53/12 (M,L)=(24939,18791): centers distinct, |d2|/2 = [225492, 897804, 995923, 1321767], thresholds = [2119219, 2791531, 2889650, 3215494]
+  181273/40152 (M,L)=(291,223): centers distinct, |d2|/2 = [8953896, 35052696, 40423879, 52750443], thresholds = [84430471, 110529271, 115900454, 128227018]
+
+[E] S = d universally: (P+8)(A-3B)^2 < Q g^2 (A-B)^2 identity
+  identity holds and is positive for all 8295 coprime pairs;
+  so sqrt((P+8)/Q) < g(A-B)/(A-3B) and d > c for every member.
+  end-to-end: d == max chord for all 10 known members.
+
+========================================================================
+ALL CENTER-DISTINCTNESS CHECKS PASS
+The closed form of the K-terms is now UNCONDITIONAL:
+for every member of every slope family (coprime A > 3B),
+|d2| = {2AL, 2(3B/g)M, 2(A/g)M, 2BL} and the K-term
+thresholds are S + {AL, (3B/g)M, (A/g)M, BL} with S = d.

@@ -1,0 +1,29 @@
+========================================================================
+ELIGIBLE SLOPE SCAN: 27|A or 9|B, A <= 10000, L <= min(300000000, window)
+template-existence bound: A/B > phi^3 = 4.236068
+========================================================================
+
+[0] Cross-validation on the 4 known slopes (L <= 2e5)
+  9/1: 3 member(s) <= 2e5  OK
+  47/6: 1 member(s) <= 2e5  OK
+  53/12: 1 member(s) <= 2e5  OK
+  181273/40152: 1 member(s) <= 2e5  OK
+  cross-validation PASS
+
+[1] eligible slopes (27|A or 9|B, coprime, 3B < A, B < A/phi^3): 797219
+
+[2] local obstruction scan
+  677426 EMPTY (local obstruction), 119793 survivors
+
+  ... (per-slope lines for all 119,793 survivors omitted here; full log
+      is reproducible in ~4 min with: python3 eligible_slope_scan.py 10000 300000000)
+      breakdown: 92,082 congruence EMPTY, 27,711 scanned with no member.
+
+  slope 10000/2277: congruence EMPTY (no root of PL^2=-8 mod Q=53337439)
+
+[4] summary: 797219 eligible, 677426 locally empty, 119793 scanned, 0 member(s) found
+    no (19,0,0,19) member with L <= max(300000000, window) in A <= 10000
+    WINDOW-COMPLETE: since A >= 27 implies 5.77e9/A <= 2.14e8 <= L_MAX,
+    NO eligible slope with A <= 10000 has ANY member with max chord <= 5,766,072,156
+    realizability remains OPEN only for A > 10000 (or beyond the scan)
+ALL ELIGIBLE-SLOPE SCAN CHECKS PASS

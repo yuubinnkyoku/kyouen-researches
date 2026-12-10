@@ -1,0 +1,17 @@
+per-slope modular exclusion of (19,0,0,19):
+  9/1: g=3  (A/g)M=0 mod9 -> M=0 mod 3;  BL=0 mod9 -> L=0 mod 9  P=8 Q=8 mod 9  achievable (QM^2-PL^2=8 mod 9): False
+  47/6: g=1  (A/g)M=0 mod9 -> M=0 mod 9;  BL=0 mod9 -> L=0 mod 3  P=4 Q=4 mod 9  achievable (QM^2-PL^2=8 mod 9): False
+  53/12: g=1  (A/g)M=0 mod9 -> M=0 mod 9;  BL=0 mod9 -> L=0 mod 3  P=1 Q=1 mod 9  achievable (QM^2-PL^2=8 mod 9): False
+  181273/40152: g=1  (A/g)M=0 mod9 -> M=0 mod 9;  BL=0 mod9 -> L=0 mod 3  P=7 Q=7 mod 9  achievable (QM^2-PL^2=8 mod 9): False
+direct check: none of 9/1 members 1..8 has sig (19,0,0,19)
+direct check: member 1 of 47/6 has sig (10, 9, 0, 10)
+direct check: member 1 of 53/12 has sig (1, 9, 9, 1)
+direct check: member 1 of 181273/40152 has sig (10, 0, 9, 10)
+
+slope-level obstruction (9 | A/g or 9 | B required for (19,0,0,19)):
+  9/1: A/g = 3, B = 1 -> 9|A/g or 9|B: False (must be False)
+  47/6: A/g = 47, B = 6 -> 9|A/g or 9|B: False (must be False)
+  53/12: A/g = 53, B = 12 -> 9|A/g or 9|B: False (must be False)
+  181273/40152: A/g = 181273, B = 40152 -> 9|A/g or 9|B: False (must be False)
+SLOPE-LEVEL OBSTRUCTION: all four known slopes excluded
+ALL FAMILY EXCLUSIONS PASS
