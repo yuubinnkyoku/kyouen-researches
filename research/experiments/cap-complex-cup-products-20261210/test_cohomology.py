@@ -10,9 +10,12 @@ Oracles that are independent of the code under test:
     so that the split position is pinned rather than assumed;
   * *subdivision invariance*: the ring is a homotopy invariant, but the cells of
     a barycentric subdivision are chains, so their vertex counts have nothing to
-    do with the original ones.  This is what actually pins the split rule: the
-    Leibniz rule does not, because the swapped convention computes b u a, which
-    satisfies it too and agrees on cohomology over F_2;
+    do with the original ones.  This checks the plumbing -- face lookup, index
+    consistency, the coface machinery -- against a different cell structure.  It
+    does *not* pin the split rule and cannot: an n-face has exactly two splits of
+    the required sizes, and they differ only by swapping the arguments, which
+    over F_2 is the same product.  Only a cochain-level test can pin it, and
+    `TestAlexanderWhitneyFormula` is that test;
   * the Bockstein, which must be non-zero on RP^2 (H^1(;Z) = Z/2) and zero on
     four torsion-free fixtures -- a two-sided calibration;
   * five spaces whose rings are known: the torus (map rank 1, two non-zero
@@ -88,6 +91,23 @@ def wedge_circle_sphere():
                                     for a, b in itertools.combinations(t, 2)]})
     tris = sorted(sum(1 << v for v in t) for t in sphere_tris)
     return C.Complex([verts, edges, tris])
+
+
+def torus_squared():
+    """T^2 disjoint T^2: beta = (2, 4, 2), so a product target has dimension 2.
+
+    This is the only fixture here where the map rank and the non-vanishing
+    pattern rank differ in a way that is visible to a *rank*: the pattern of
+    H^1 x H^1 -> H^2 has rank 4, while the product map has rank 2.  Without such
+    a fixture the corrected `product_matrix` is untested at target dimension
+    above one, which is the only regime where the correction matters.
+    """
+    a, b = torus_3x3(), torus_3x3()
+    off = 9
+    verts = list(a.levels[0]) + [v << off for v in b.levels[0]]
+    edges = list(a.levels[1]) + [v << off for v in b.levels[1]]
+    tris = list(a.levels[2]) + [v << off for v in b.levels[2]]
+    return C.Complex([verts, sorted(edges), sorted(tris)], "torus squared")
 
 
 def torus_wedge_sphere3():
@@ -328,6 +348,28 @@ class TestAlexanderWhitneyFormula(unittest.TestCase):
         self.assertEqual(K.cup(2, 0, tri, v0), 0)
 
 
+class TestTargetDimension(unittest.TestCase):
+    """Where the map rank and the pattern rank actually differ."""
+
+    def test_two_tori(self):
+        K = torus_squared()
+        self.assertEqual(K.betti(), [2, 4, 2])
+        rows = K.product_matrix(1, 1)
+        self.assertEqual(len(rows), 16)               # 4 x 4 pairs
+        self.assertEqual(C.rank_of_rows(rows), 2)     # the map
+        pattern = C.nonzero_pairs(rows, 4)
+        self.assertEqual(C.rank_of_rows(pattern), 4)  # not the map
+        # 4 of the 16 products are non-zero: u_i u v_i and v_i u u_i for the two
+        # summands; u_i u u_i = 0 in the exterior algebra
+        self.assertEqual(sum(bin(r).count("1") for r in pattern), 4)
+
+    def test_two_tori_are_torsion_free(self):
+        K = torus_squared()
+        for p in range(1, len(K.levels) - 1):
+            for _cochain, zero in K.bocksteins(p):
+                self.assertTrue(zero, p)
+
+
 class TestAsymmetricPairs(unittest.TestCase):
     def test_torus_wedge_sphere3(self):
         K = torus_wedge_sphere3()
@@ -342,10 +384,20 @@ class TestAsymmetricPairs(unittest.TestCase):
 class TestSubdivision(unittest.TestCase):
     """The ring is a homeomorphism invariant, so subdivision must not move it.
 
-    This is the oracle for the split rule: the cells of the subdivision are
-    chains in the face poset, so their vertex counts have nothing to do with
-    the vertex counts of the cells they refine.  A wrong split position
-    survives a relabelling; it does not survive a change of cell structure.
+    What this pins is the *plumbing*: the cells of the subdivision are chains in
+    the face poset, so their vertex counts have nothing to do with the vertex
+    counts of the cells they refine, and any index or coface bug that survives a
+    relabelling has to survive this too.
+
+    What it does **not** pin is the split rule, and an earlier version of this
+    docstring claimed it did.  Two injections refute that claim: restoring the
+    old pattern-matrix `product_matrix` leaves this test green (the torus
+    calibration is what fails), and swapping the split to compute `b u a` also
+    leaves it green.  The reason is structural: an n-face has exactly two splits
+    of the required sizes, `(p, q)` and `(q, p)`, and swapping them swaps the
+    two arguments, which over F_2 is the same product -- so no rank-level or
+    verdict-level test can separate them.  `TestAlexanderWhitneyFormula` works
+    at the cochain level and does.
     """
 
     def test_every_product_rank_is_invariant(self):
@@ -516,11 +568,11 @@ class TestBocksteinArtifact(unittest.TestCase):
             for tag in ("delta", "M"):
                 row = a["boards"][name][tag]
                 betti = C.EXPECTED_BETTI[(name, tag)]
-                expect = sum(betti[p] for p in range(1, len(betti) - 1))
+                expect = sum(betti[p] for p in range(1, len(betti)))
                 self.assertEqual(row["classes"], expect, (name, tag))
                 self.assertEqual(sum(d["classes"] for d in row["degrees"]), expect)
                 total += expect
-        self.assertEqual(total, 2536)
+        self.assertEqual(total, 2538)
 
     def test_no_class_is_detected_as_two_torsion(self):
         a = self.load()

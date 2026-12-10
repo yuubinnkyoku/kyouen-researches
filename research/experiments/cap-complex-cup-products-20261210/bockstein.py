@@ -49,10 +49,18 @@ def analyse(levels, name, expected):
     if betti != list(expected):
         raise RuntimeError("%s: Betti numbers disagree with the ring artifact" % name)
     degrees = []
-    for p in range(len(betti)):
+    for p in range(1, len(betti)):
         # p = 0 is skipped: the unit class always lifts (its lift is 1), so its
         # Bockstein is zero by definition and would only pad the counts
-        if p == 0 or p + 1 >= len(betti) or not betti[p]:
+        if not betti[p]:
+            continue
+        if p + 1 >= len(betti):
+            # Sq^1 of a top-degree class lands in H^{top+1} = 0, so it vanishes
+            # without being computed.  Counted, not silently dropped: an earlier
+            # version of this driver dropped these and its totals then disagreed
+            # with the sum of the Betti numbers.
+            degrees.append({"p": p, "classes": betti[p], "vanishing": betti[p],
+                            "reason": "above the top degree"})
             continue
         flags = [zero for _cochain, zero in K.bocksteins(p)]
         degrees.append({"p": p, "classes": len(flags),

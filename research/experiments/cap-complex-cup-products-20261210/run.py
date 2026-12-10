@@ -99,17 +99,19 @@ def analyse(levels, name, expected):
 
 
 def stored_betti(name, tag):
-    """Round 62's Betti numbers, read from the round 66 artifact.
+    """Round 62's F_2 Betti numbers, read from the round 66 artifact.
 
-    This is the gate oracle: the transcription in `cohomology.EXPECTED_BETTI`
-    is kept in step with it by `test_cohomology`, but the driver reads the
-    published artifact rather than a copy.
+    The gate must compare F_2 with F_2.  This used to read the artifact's
+    `betti_z` -- the integral Betti numbers -- which happen to agree on all
+    eight complexes (there is no torsion, and the Bockstein computation in
+    `bockstein.py` is further evidence) but is not what the elimination here
+    computes, and would fail spuriously on a complex with 2-torsion.
     """
     path = os.path.join(os.path.dirname(HERE), "cap-complex-morse-compression-20261210",
                         "output", "morse-complex.json")
     with open(path, encoding="utf-8") as fh:
         old = json.load(fh)
-    return old["boards"][name][tag]["betti_z"]
+    return old["boards"][name][tag]["betti_mod"]["2"]
 
 
 def main(argv):

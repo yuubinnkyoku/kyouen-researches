@@ -29,7 +29,7 @@ artifacts:
   note: "全複体の β を F_2 で再計算し K1900 と照合、live な対ごとに積行列を計算して判定を書くドライバ"
 - path: research/experiments/cap-complex-cup-products-20261210/test_cohomology.py
   role: verifier
-  note: "34 テスト。W(3,3)/M の (2,2) と (2,4) の rank 1 を固定し、artifact の判定が rank と一致することも検査。重心細分不変性と単体 1 個での公式手展開を含む"
+  note: "36 テスト。W(3,3)/M の (2,2) と (2,4) の rank 1 を固定し、artifact の判定が rank と一致することも検査。重心細分不変性と単体 1 個での公式手展開を含む"
 - path: research/experiments/cap-complex-cup-products-20261210/README.md
   role: proof
   note: "判定定理・結果表・限界"
@@ -74,7 +74,8 @@ artifacts:
 - 較正は `K2020` の表（`T²` 写像の rank 1・非零の積 2 対、`RP²` rank 1、`S¹∨S²` live で 0、
   `S²` live な対なし、`T²∨S³` 非対称 live で 0）と Leibniz 則のランダム検査、単体 1 個での
   公式手展開、重心細分不変性。
-- `Sq¹`（Bockstein）は 8 複体の正次数 2,536 類すべてで 0。`M(W(3,3))` の 2 類も
+- `Sq¹`（Bockstein）は 8 複体の正次数 2,538 類すべてで 0（最次数の 2 類は行き先が
+  `H⁷ = 0` なので自明）。`M(W(3,3))` の 2 類も
   0 なので、上の mod 2 の環は 2-torsion に乗っていない（奇数 torsion は未検査）。
   較正は `RP²` で非零（`Sq¹a = a²` をコチェインとして確認）。
 - 積の rank は**写像** `H^p×H^q→H^{p+q}` の rank（対ごとに 1 行、標的の類ごとに 1 列）で

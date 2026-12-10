@@ -69,6 +69,7 @@ Validation is on spaces whose rings are known, plus three structural identities:
 | `S^1 v S^2` | (1,1,1) | `H^1 x H^1 -> H^2` | live pair, forced 0 | 0 |
 | `S^2` | (1,0,1) | — | no live pair | — |
 | `T^2 v S^3` | (1,2,1,1) | `H^1 x H^2 -> H^3` | asymmetric, forced 0 | 0 |
+| `T^2` disjoint `T^2` | (2,4,2) | `H^1 x H^1 -> H^2` | map rank 2 (pattern 4) | 2 |
 
 The third row is the important one: a *live* pair whose product must vanish, so
 the machinery can return zero as well as non-zero. The fifth row is the only
@@ -79,16 +80,27 @@ enumeration and the sizing, not a non-zero answer.
 Three identities do the load-bearing work:
 
 - `TestLeibniz` checks `delta(a u b) = delta a u b + a u delta b` on random
-  cochains of five complexes.
+  cochains of four complexes.
 - `TestAlexanderWhitneyFormula` expands the formula by hand on a single
   simplex, including its asymmetry: `(a u b)(012) = a(01) b(12)`, so the split
   is after the `p`-th vertex and the two arguments are not interchangeable.
-- **`TestSubdivision` is the oracle for the split rule.** Barycentric
-  subdivision is a homeomorphism and the ring is a homotopy invariant, so every
-  product rank must be unchanged; but the cells of the subdivision are chains in
-  the face poset, so their vertex counts have nothing to do with the vertex
-  counts of the cells they refine. A wrong split position survives a relabelling
-  and dies here. It is also what exposed the pattern-versus-map defect above.
+- **`TestSubdivision` checks the plumbing.** Barycentric subdivision is a
+  homeomorphism and the ring is a homotopy invariant, so every product rank must
+  be unchanged; but the cells of the subdivision are chains in the face poset, so
+  their vertex counts have nothing to do with the vertex counts of the cells they
+  refine. That makes it a real check on face lookup, indexing and the coface
+  machinery against a different cell structure.
+
+  It is *not* a check on the split rule, and an earlier version of this file said
+  it was (and said it had exposed the pattern-versus-map defect, which it had
+  not). Two injections into a copy of the tree refute that. Restoring the old
+  pattern-matrix `product_matrix` leaves `TestSubdivision` green and fails only
+  the torus calibration. Swapping the split to compute `b u a` also leaves it
+  green, and fails only `TestAlexanderWhitneyFormula`. The reason is structural:
+  an `n`-face has exactly two splits of the required sizes, `(p, q)` and
+  `(q, p)`, and they differ only by swapping the two arguments, which over `F_2`
+  is the same product — so no rank-level or verdict-level test can separate them.
+  Only the cochain-level test can, and that is why it exists.
 
 ## Where the criterion bites: three pairs out of eight complexes
 
@@ -149,10 +161,14 @@ is cheap: `(1/2) delta_Z(z~) mod 2` for the 0/1 lift `z~` of a mod 2 cocycle, so
 one integer coboundary per class and a halving — no integral linear algebra, and
 no Smith normal form.
 
-On all eight complexes, all **2,536** positive-degree classes have a vanishing
-Bockstein (`H^0` is excluded: its Bockstein is zero because the unit class
-lifts). So no class is detected as 2-torsion, and the mod 2 ring above is the
-reduction of integral classes wherever `Sq^1` can tell.
+On all eight complexes, all **2,538** positive-degree classes have a vanishing
+Bockstein. Two kinds are counted separately: 2,536 classes in degrees where
+`Sq^1` could conceivably be non-zero, computed one at a time, and the two
+top-degree classes (`H^6` of `W(3,3)/Delta` and of `W(3,3)/M`), whose `Sq^1`
+lands in `H^7 = 0` and vanishes without being computed. `H^0` is excluded
+throughout: its Bockstein is zero because the unit class lifts. So no class is
+detected as 2-torsion, and the mod 2 ring above is the reduction of integral
+classes wherever `Sq^1` can tell.
 
 The calibration is two-sided, which is the only reason a zero result means
 anything: `RP^2` has `H^1(;Z) = Z/2` and its Bockstein is non-zero — in fact
@@ -175,11 +191,19 @@ over the artifact's Betti vectors, for every one of the eight complexes and
 complexes, all triples, no exceptions.
 
 So no triple Massey product on these complexes can be non-zero, whether or not
-it is defined: if it is defined, its value lies in a group that is zero. That
-settles the obvious follow-up question in the negative, and it means a
-refinement of these verdicts has to come from something else — Steenrod
-operations, integral coefficients, or the group action — and not from the
-Massey family.
+it is defined: if it is defined, its value lies in a group that is zero.
+
+For lengths `n >= 4` a Massey product lives in `sum deg - (n - 2)`, which for a
+minimum positive degree `d0 >= 2` is at least `3 d0 - 1` and grows with `n`, so
+on seven of the eight complexes the same count covers every length. The eighth is
+`W(3,3)/M`, where `d0 = 2` and the `n = 3` target `H^5` is zero while an `n = 4`
+target can be `H^6`; there the conclusion needs a different argument, and has
+one: a Massey product is defined only if its consecutive pair products vanish,
+and in `M` a pair `(a^i, a^j)` has a vanishing product only when `i + j > 6`,
+so every defined product uses degrees at least 4 and lands in degree at least
+`3n + 2 >= 11 > 6`. Either way the Massey family is dead here, and a refinement of
+these verdicts has to come from something else — higher Steenrod operations, odd
+primary coefficients, or the group action.
 
 ## Honest limits
 
@@ -197,9 +221,9 @@ Massey family.
   primary structure is not computed; the Bockstein section rules out hidden
   2-torsion and says nothing about odd torsion.
 - The asymmetric calibration is a *zero*. There is no fixture in this round
-  whose asymmetric product is known to be non-zero by hand; the two non-zero
-  asymmetric rows in the artifact are 1x1 matrices, so they do not exercise a
-  rank computation, only a non-vanishing one.
+  whose asymmetric product is known to be non-zero by hand, and the artifact has
+  exactly one non-zero row with `p != q` (`W(3,3)/M`, `H^2 x H^4 -> H^6`); it is a
+  1x1 matrix, so it exercises a non-vanishing test and not a rank computation.
 - No compression is used: cup products are not natural under a homotopy
   equivalence without carrying a chain-level comparison, and the elimination
   turned out to be cheap (0.5 s for `beta` of a 40,054-face complex, 146 s for
@@ -212,7 +236,9 @@ Massey family.
     python -m unittest test_cohomology
 
 `run.py` gates every complex: the `F_2` Betti numbers computed here equal round
-62's; the number of classes found in each degree equals the Betti number, so
+62's, read from the round 66 artifact's `betti_mod["2"]` (it used to read
+`betti_z`, the integral numbers — equal on all eight complexes today, but not
+what the elimination computes); the number of classes found in each degree equals the Betti number, so
 every matrix shape is measured rather than transcribed; and no product may leave
 the target basis. `cohomology.py` raises `RuntimeError` on every one of its own
 gates — it holds no `assert` — but this is a statement about *this* module only:
@@ -224,10 +250,12 @@ so two consecutive runs are byte-identical: sha256
 `fceafe1458be282a4d95fd7e3d2146eed3108db448acd2084d0bca7dd3494be9`.
 
 The Bockstein artifact is canonical JSON as well, sha256
-`fcd54eacd766fefb5202370f4ee67ffb122502d929ae529a46f9279cf6df7889`.
+`464a855a154fa5d2c71b6b8f7cb5a62eb8b28a8cea8ef20066cb0215dccfba6e`.
 
-`test_cohomology.py` has 34 tests. Its oracles are a from-scratch dense
+`test_cohomology.py` has 36 tests. Its oracles are a from-scratch dense
 elimination on the transpose (for `dim ker = f_p - rank`), the Leibniz rule on
 random cochains, the hand-expanded formula, subdivision invariance, the
-Bockstein on a space with 2-torsion and on four without, and five fixtures with
-known rings including two live-but-zero controls.
+Bockstein on a space with 2-torsion and on five without, and six fixtures with
+known rings including two live-but-zero controls — one of them a disjoint union
+whose product target has dimension 2, the only regime where the
+map-versus-pattern correction changes the number.
