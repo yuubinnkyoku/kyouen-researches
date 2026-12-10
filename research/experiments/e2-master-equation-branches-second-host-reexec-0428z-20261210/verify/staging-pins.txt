@@ -1,0 +1,18 @@
+# staging pin verification for e2-master-equation-branches second-host re-exec 0428z
+# fetched from repo main @71bcc91b on 2026-12-10T04:1xZ (batch M2 scripts / M3c outputs)
+# git blob sha1 of fetched bytes vs fetch meta: 12/12 OK
+# original MANIFEST pin law check: pin == sha256(fetched bytes + LF): 12/12 OK
+# (see determinism-check.txt header for the law)
+#
+scripts/e2_master_verify.js   blob 7490bfabe92e0b0d6b6832104d0887c44a4f380e  pin+LF 351812ca... OK
+scripts/e2_branch_table.js     blob 92ade5c4d52e1640687fb2cac7fe94c9b996a4cb  pin+LF 8c5916e0... OK
+scripts/e2_w_census.js         blob 95a639e3e6fd5d485e1382947000757aafe07446  pin+LF 8706cde0... OK
+scripts/e2_sporadic_scan.js    blob 0f6f058f940c848e53380d60280745b6cb31d9ee  pin+LF 475fa03e... OK
+scripts/e2_sporadic_scan_y.js  blob d9ccdb72e59c6fa7b1e2c3b314a7180b50d67a74  pin+LF 0d585728... OK
+scripts/e2_census_big2.js      blob 85a0604868937250618b1fb99491ec2b44a3cd41  pin+LF 7a163463... OK
+output/e2_master_verify.log    blob 07a12420e11f63565c5a7f651f00b234f8b39938  pin+LF c3ee11cf... OK
+output/e2_census_60000.log     blob dd222f3bb213bb815fb0eab49b3d22b826fb1855  pin+LF b184d505... OK
+output/e2_w_census_1m.log      blob 0174255db7042a06ed30b7d9b243df297e87afbf  pin+LF 6e009493... OK
+output/e2_branch_table_1m.log  blob 8b6de32cf8b3d842354822eb91202ac8df4dda47  pin+LF 3a64309f... OK
+output/e2_sporadic_scan_x.log  blob fd7929523c23e3c265f72b40fa88b65edc9c5e76  pin+LF 18979816... OK
+output/e2_sporadic_scan_y.log  blob ad36e55260e3dbd2a20a36223f7b93f3b0975a1c  pin+LF 4dd7a9bb... OK
