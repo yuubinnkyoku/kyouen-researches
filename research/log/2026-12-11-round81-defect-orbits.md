@@ -84,11 +84,20 @@ K2098 の 3 つの数が再現でき、round 80 が「doily のみ」として�
 
 ## Gates
 
-- round 81 の suite: 13 tests（軌道表・regime・20 類の一致・符号・Burnside・抽象 2-cell・
-  artifact の pin と別プロセス再実行 byte 一致）。
-- round 80 の suite: 再実行して確認（下記）。
-- artifact `48af6dc9…` は 2 回の実行で byte 一致。
-- `check.py` / `build.py` / `generated` の差分は下記。
+- round 81 の suite: **12 tests OK**（`TestClassStructure` + `TestArtifact` 6 個で 175.9 秒、
+  `TestOrbitCensus` + `TestCharacter` 6 個で 179.2 秒）。軌道表・2 regime・20 類の一致・
+  符号付き固定数・Burnside・抽象 2-cell 制御・artifact の pin と**別プロセス・別パス**再実行の
+  byte 一致。
+- round 80 の suite: **16 tests OK**（47.6 秒、監査 7 件の修正後）。
+- artifact `48af6dc9…`（round 81）、`8205dd7d…`（round 80）とも、push 後の HEAD から
+  `git show | sha256sum` で pin と一致を確認。
+- `check.py`: 1,838 items、error 3,229、warning 66。**自分の項目・ディレクトリを名指しする
+  error は 0**（`grep -c "K2098\|K2099\|defect-augmentation"` が 0）。
+- `build.py` は `generated/` を書き換えない（既存 error が障害）。`git diff --exit-code --
+  README.md research/knowledge/generated` は空。
+- `tools/knowledge/tests` の discover は**回し切っていない**。20 分でまだ import 段階
+  （各 experiment の SyntaxWarning を出している）で、round 81 の変更とは独立の重い gate。
+  以前の記録どおり、この suite は既存の corpus error で green にならない。
 
 ## 次に残っていること
 
