@@ -25,4 +25,11 @@ main of yuubinnkyoku/kyouen-researches).
 
 ## Post-push fetch-back (filled after push)
 
-- (to be filled)
+- Push commit: 1a13f009 (12 files: kit 11 + log entry), on top of a23bcb69.
+- Fetch-back: all 12 files re-fetched from main and compared string-exact
+  against the local staging copies -> 12/12 byte-exact MATCH (README 2216,
+  session-log 1184, MANIFEST 882, staging-pins 1162, determinism-check 872,
+  run1 run.log 2467 / unittest.log 1963 / h34-orbit.json 4512, run2 same
+  three, log entry byte-exact).
+- No repair needed on first push.
+- This fill commit updates session-log.md and re-pins MANIFEST-sha256.txt.
