@@ -556,7 +556,7 @@
   1478.672/1483.636/1485.467。
 - 出版: K2076 アメンド 8 + K2070/K2071 アメンド（検証完了）+
   キット新ファイル 6 本（tblock_trajectory.js・軌跡ログ 3 本・
-  カウンターログ 2 本）+ README/MANIFEST 更新（MANIFEST の
+  カウンターログ 2 本・counter_77_79.log と counter_93_100.log）+ README/MANIFEST 更新（MANIFEST の
   README.md 行を現行内容の sha256 に更新・追記 12 で観察した
   旧ハッシュ慣例の解消）+ 本追記。
 - エピステミック: 軌跡の m ≤ 100 は出版スパン表経由の厳密値
