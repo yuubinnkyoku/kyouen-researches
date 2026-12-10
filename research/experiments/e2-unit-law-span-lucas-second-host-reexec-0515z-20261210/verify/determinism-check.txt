@@ -1,0 +1,64 @@
+determinism-check: e2-unit-law-span-lucas second-host re-exec (0515z, 2026-12-10)
+=============================================================================
+
+Protocol
+--------
+Two isolated staging directories (run1/, run2/), each with a fresh copy of the
+five pinned scripts (kit layout scripts/ + ../output/), each executed cold:
+
+  node scripts/unit_law.js            -> output/unit_law.log     (~0.2 s)
+  node scripts/span_lucas.js          -> output/span_lucas.log   (~0.4 s)
+  node scripts/mod3_scan.js 1000 3000 -> output/mod3_scan.log    (~0.35 s)
+
+A third cold directory (no fu_cache.json present at start) ran span_lucas.js
+once to confirm cache-independence on this host (the target kit's README
+already claims cold-run byte-identity; confirmed here again).
+
+All runs exit 0. stderr contains only the sandbox node startup warning
+(UNDICI-EHPA, PID varies by run; no script output on stderr).
+
+Byte-identity results (sha256)
+------------------------------
+output            run1 == run2 == cold == published (target kit MANIFEST pin)
+unit_law.log      ce55b8486a2bc7fc3a28cc308bd1e41b156886705c2a7a22a2893a6e656a9a7a
+span_lucas.log    0a411c9d116bb1c58c614e4f39ce27691895cbd8a7a3b73c90873dc32c79d096
+mod3_scan.log     77d1ab938689c00d16299e9071c7d72f4d88b6869d1ecdebbf854e5f26f64aae
+
+All three: BYTE-IDENTICAL across run1 / run2 / cold run / published repo bytes.
+No +LF restoration needed (pins match repo bytes directly).
+
+Reproduced content summary (from the re-executed logs)
+-----------------------------------------------------
+unit_law.log:
+  S1 110 branches parsed; a+c=9b and min-class on-branch FAIL=0; k=1:110.
+  S2/S3 14 same-field pairs: SHARED=12 DIFFER=0 (fundamental unit u identical,
+      v_lo = 3*v_hi exact BigInt, largest u 490 digits); 2 CF-cap pairs
+      (neg(36037,18721) x pos(53353,1405), neg(1368457,710905) x pos(2026009,53353))
+      DEFERRED with period-end probe 0 events / 200k iterations both sides.
+  S4 primitive D mod 3 census 110 branches: mod3=0:78, =1:32, =2:0.
+  S4b raw-level D mod 3 != 2 violations: 0.
+  S5 monomial map P(w,r)=(|tau(lo)| r, 3|tau(lo)| w) intertwining P o act_lo =
+      act_hi o P: INTERTWINED=12 (exact rational, s,t = +-1 combos).
+  TOTAL_BAD = 0, STATUS=COMPLETE.
+span_lucas.log:
+  110 branches, 108 min-class orbits (+-r seeds), 216 tracks:
+      UNIFORM=138, none=78, mixed=0; branch-unit-deferred=55.
+  Stabilization k0 found on 138/138 uniform tracks (k0=4:80, k0=3:58);
+      span 3-term recurrence span_{k+2}=2u span_{k+1}-span_k OK on all.
+  Pair aligned span runs: 7 pairs with common span runs (e.g. pos(2,1)/neg(5,4)
+      Lucas 68, 2582, 98048, 3723242, 141385148, 5368912382 with 2u=38),
+      5 pairs NONE (consistent with K1948 integer-image prediction),
+      2 CF-cap pairs no comparable tracks.
+  1310 walked member spans beyond the complete census box 16536848
+      (existence by construction; completeness not claimed).
+  TOTAL_BAD = 0, STATUS=COMPLETE.
+mod3_scan.log:
+  N=1000 (1,001,000 pos/neg branches): raw mod3=2 count 0 (778222/222778/0),
+      primitive mod3=2 count 0 (750326/250674/0). TOTAL_BAD = 0.
+
+Conclusion
+----------
+The K1949 kit is fully reproducible on a second host: every published output
+byte is regenerated exactly from the pinned scripts + pinned 110-branch input,
+with no timestamps, no randomness, no seed dependence (structural determinism:
+BigInt-only arithmetic, fixed CF iteration caps, fixed walk order).

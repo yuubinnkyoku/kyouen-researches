@@ -1,0 +1,32 @@
+staging-pins: e2-unit-law-span-lucas second-host re-exec input integrity (0515z, 2026-12-10)
+================================================================================
+
+Inputs fetched zero-transcription from repo main (GitHub API get_file_contents ->
+sandbox write -> hash gate). Two independent gates applied to every file:
+
+(1) git blob SHA-1 gate: locally computed sha1("blob <len>\0" + bytes) vs the
+    blob SHA reported by the GitHub API for the repo file.
+(2) sha256 pin gate: sha256(bytes) vs the target kit's MANIFEST-sha256.txt pin.
+
+Results: 8/8 git blob MATCH, 8/8 sha256 pin DIRECT MATCH.
+This kit's pins equal repo bytes exactly; the +LF law observed for the 79ba75b5
+author-session kits does NOT apply here (no trailing-LF restoration needed).
+
+file                        git blob SHA-1 (repo == local)      sha256 (local == MANIFEST pin)
+scripts/branches_110.txt    9c024e34a2ba729027758d54a706441a93a06101  e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6
+scripts/common.js           40a21bea3424fcee7e0af6d337472795915e3623  926350c43b3612e8fb85d8cedf7cba86428b4fd165325e639a69fe8f7c6da104
+scripts/mod3_scan.js       5fe3f4313ff7fedc79c9ca7fb00a3f8e6b4d2957  15147b6ecf5899885e794796e8ee1553a2bc63d3ba88fbef154cd0af216cd016
+scripts/span_lucas.js      ad1f0522c3c0eb5e075ff940e92b74db2df14535  a464d3de35e8962de7e8d5e7a492a322450afe5a525424830e154e44273a2a7c
+scripts/unit_law.js        69e39c01bf1f1e5d097eb99bd001859a3a14e3c3  161a8cf76fc78bad92dbf9234f16e4d9f79a4f9d813c52c790d14ad787160726
+output/mod3_scan.log       4ed02ae1c99b58cef84e418c6e3f3a04dc7f2f75  77d1ab938689c00d16299e9071c7d72f4d88b6869d1ecdebbf854e5f26f64aae
+output/span_lucas.log      634f57055edff61f8987abf391ca82fc840d8671  0a411c9d116bb1c58c614e4f39ce27691895cbd8a7a3b73c90873dc32c79d096
+output/unit_law.log        e26b9695d1a36606940a6315bab9aaecc11bd3d8  ce55b8486a2bc7fc3a28cc308bd1e41b156886705c2a7a22a2893a6e656a9a7a
+
+Notes
+- branches_110.txt is the same K1947 110-branch table original bytes
+  (sha256 e9935149...) already gate-verified in tonight's re-executions of the
+  e2 master / validity-criterion / wcensus-span16m / quartet-master kits.
+- The three published output logs double as the comparison reference for the
+  re-execution (see verify/determinism-check.txt).
+- Environment: node v22.23.5, Python 3.12.14, fresh sandbox host (no repo
+  checkout; GitHub API only).

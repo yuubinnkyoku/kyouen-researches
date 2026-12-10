@@ -1,0 +1,5 @@
+# mod3_scan: raw-level D mod 3 theorem check + primitive D mod 3 census over pos/neg(p,q), q<=p<=1000
+S1: raw-level D mod 3 over 1001000 raw branches: mod3=0: 778222, mod3=1: 222778, mod3=2: 0 (theorem: 0)
+S2: primitive-level D mod 3 over 1001000 branches: mod3=0: 750326, mod3=1: 250674, mod3=2: 0
+S3: branches with primitive D = 2 (mod 3): 0
+===== TOTAL_BAD = 0 =====
