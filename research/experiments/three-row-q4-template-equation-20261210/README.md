@@ -60,8 +60,9 @@
   タイムアウトで m=54 まで・identities 付き）。
 - `output/counter_55_100.log` — 構造カウンター m=55..100（JSONL・
   出版時点で実行中の部分を含む）。
-- `output/classes_30.json`, `classes_50.json`, `classes_54.json` —
-  per-クラス計数ダンプ（γ 表・再構成の根拠）。
+- `output/classes_30.json`, `classes_50.json`, `classes_54.json`,
+  `classes_76.json` — per-クラス計数ダンプ（γ 表・再構成の根拠。
+  classes_76.json は span 54..75 の曲面予測の直接検証に使用）。
 - `output/heavy_31_35.log` — 重い δ₃ 検証器の実行ログ（出版時点で m=31 計算中・空のため同梱せず）。
 
 ## 再現手順
@@ -87,7 +88,7 @@ MMIN=31 MMAX=35 node scripts/verify_q4_delta3_fast.js # 重い δ₃（数時間
 ## エピステミック状態
 
 - 構造カウンター: m=4..30 で出版 perProfile と全一致（ALL PASS）、
-  m=31..76 は方程式予測（C(m)・T(1,2,2)・f′(m)）と全点一致。
+  m=31..72 は方程式予測（C(m)・T(1,2,2)）と全点一致。
 - 方程式 ⟺ テンプレート: k≤53 ダンプ一致、k≤200 per-U 直接検証、
   C(m) 予測 m=55..68 一致。k>200 は予測。
 - 曲面統一: (1,2,2) クラス表 span≤53 ダンプ一致・T(1,2,2) は

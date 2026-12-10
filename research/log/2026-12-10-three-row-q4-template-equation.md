@@ -151,7 +151,7 @@
 1. カウンター m=77..100 の予測照合（C(m) は K2070 §4・
    T(1,2,2) は K2070 §11・f′(m) は K2071 §2: 6836, ..., 11416・
    k=99 重解と span 99 の Type M 4 + Type O 4 クラスを含む）。
-   完了後 span>53 の DUMP で γ 表・Type M/O span 表の直接照合。
+   完了後 span>75 の DUMP で γ 表・Type M/O span 表の直接照合。
 2. 重い δ₃ m=31..35 の perProfile と構造カウンターの交叉検証。
 3. Σ₃ の解密度（f′/m² → 1.2）と Σ₁ の密度 0.2475・N(X) ~ 1.05X
    の解析的評価（y²+4・d²+1 の約数構造・平均次数論）。
@@ -159,3 +159,13 @@
 5. バックグラウンド再実行コマンド:
    `cd scripts && setsid nohup env MMIN=55 MMAX=100 node profile_counter.js > ../output/counter_55_100.log 2>&1 &`
    （heavy は MMIN=31 MMAX=35 node verify_q4_delta3_fast.js）
+
+## 追記（m=76 直接 DUMP 検証・出版後）
+
+- **未観測 span 54..75 の直接検証が完了**: classes_76.json
+  （432 クラス）で Type M・Type O×2・(1,2,2) の全 span 表が
+  曲面予測と完全一致（0 不一致・span 2 特殊 2 クラスも確認）。
+  K2071 item は (ii′) としてアメンド済み。
+- m=76 の独立再実行は fp = 6476・T(1,2,2) = 27900・C = 1266・
+  T(2,1,2) = 25320 = 20C を背景カウンターと同一値で再現
+  （二重の独立確認）。
