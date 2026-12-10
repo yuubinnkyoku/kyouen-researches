@@ -1,7 +1,8 @@
 """Round 68: link homology of the cap complexes -- which of them are manifolds?
 
 Rounds 62-67 measured the cap complex as a *space*: Betti numbers, a homotopy
-type on two boards, the Morse differential, the cup product ring, the Bockstein.
+type for both complexes of the doily, the Morse differential, the cup product
+ring, the Bockstein.
 None of them looked at the *local* structure -- the link of a face -- and that is
 what decides whether a complex is a manifold.
 
@@ -15,16 +16,26 @@ which is the mod 2 cohomology ring of `CP^3`, with the Betti vector
 statement, and it is compatible with many non-manifolds.  The local question is
 whether `M` is a closed 6-manifold at all, and it has a cheap exact answer:
 
-    X is a mod 2 homology d-manifold  <=>  for every face F, the link lk(F)
-    has the mod 2 homology of S^{d - |F|},
+    X is a mod 2 homology d-manifold  <=>  for every nonempty face F, the link
+    lk(F) has the mod 2 homology of S^{d - |F|}.
 
-with `S^{-1}` (empty) for the facets.  Every link here has at most 4,950 faces,
-so all 39,964 of them are computed exactly.
+The convention for facets has to be stated carefully, because it is exactly
+where this board is interesting: a facet of *full* dimension (`|F| = d+1`) gets
+`S^{-1}`, the empty complex; a facet of dimension below `d` gets `S^{d-|F|}` with
+`d - |F| >= 0` and is a failure, since a manifold is pure.  Connectedness is not
+part of the criterion -- two disjoint copies of a manifold pass every link -- so
+`beta_0 = 1` is checked separately.
+
+Every link here is small: the largest is the link of a vertex, with 4,950 faces
+in `M` and 4,959 in `Delta`.  All 39,964 of them are computed exactly, and the
+check is a proof for this complex rather than evidence.
 
 The answer is yes for `M(W(3,3))` and no for the other seven complexes, and the
-`Delta` complex of the same board fails at exactly 940 faces -- the sub-faces of
-the 90 *trapped* maximal 4-caps.  So `M = Delta minus those 90 four-caps` is precisely
-the repair that turns the cap complex of `W(3,3)` into a mod 2 homology `CP^3`.
+`Delta` complex of the same board fails at exactly 1030 faces: the 940 proper
+sub-faces of the 90 *trapped* maximal 4-caps plus those 90 caps themselves,
+which are facets of dimension 4 in a 6-complex and so already break purity.
+`M = Delta minus those 90 four-caps` is precisely the repair that turns the cap
+complex of `W(3,3)` into a mod 2 homology `CP^3`.
 
 Nothing here is a proof of a general theorem: the manifold property is a finite
 check over 39,964 links, and the mechanisms behind it are open.
@@ -127,6 +138,9 @@ def link_census(facets, name=""):
     Returns ``(by_size, failures)``.  ``by_size[k]`` holds, for the faces with
     ``k`` vertices, the multiset of Betti vectors and of f-vectors; ``failures``
     lists the faces whose link is not the sphere of the required dimension.
+
+    The empty face is skipped: its link is the whole complex, so it is not a
+    sphere of any dimension, and connectivity is a separate check on `beta_0`.
     """
     dim = max(f.bit_count() for f in facets) - 1
     table = link_facets(facets)
@@ -162,7 +176,8 @@ def closure(faces):
 # --------------------------------------------------- Poincare duality test
 
 def pd_test(betti):
-    """``beta_i = beta_{d-i}`` and ``beta_d = 1``: necessary for a closed d-manifold.
+    """``beta_i = beta_{d-i}`` and ``beta_d = 1``: necessary for a closed
+    *connected* d-manifold (a closed manifold with k components has beta_d = k).
 
     Necessary only.  `CP^3` and `S^2 x S^4` share the Betti vector
     `(1,0,1,0,1,0,1)` and both pass; the ring separates them (K2020/K2021), and

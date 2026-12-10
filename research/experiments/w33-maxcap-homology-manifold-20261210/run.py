@@ -6,12 +6,16 @@ Gates, all asserted before anything is written:
 
   * every Betti vector equals round 66's `betti_mod["2"]` for the same board;
   * the maximum-cap complex of `W(3,3)` has no failing link at all;
-  * `Delta(W(3,3))` fails at exactly 940 faces, in sizes 1, 2 and 3 only;
-  * those failures are exactly the sub-faces of the 90 trapped four-caps;
+  * `Delta(W(3,3))` fails at exactly 1030 faces, in sizes 1, 2, 3 and 4 with
+    counts 40/540/360/90 -- the 940 proper sub-faces of the 90 trapped
+    four-caps plus those 90 caps themselves, which are facets of dimension 4
+    in a 6-complex and so already break purity;
+  * those failures are exactly the closure of the 90 trapped four-caps;
   * every 6-cap of `W(3,3)` lies in exactly two maximum caps (K1890's
     extension spectrum `{2: 10080}`), which is the pseudomanifold condition in
     dimension 6;
-  * the vertex link of `M(W(3,3))` is the one recorded in the tests;
+  * every link f-vector of `M(W(3,3))` is the one in LINK_F_VECTORS, so the
+    published table is pinned by the driver and not only by the tests;
   * the Poincare duality test passes for `M(W(3,3))` and fails for the other
     seven complexes.
 
@@ -47,6 +51,20 @@ EXPECTED_M_FAILURES = 0
 EXPECTED_DELTA_FAILURES = 1030
 EXPECTED_DELTA_FAILURE_SIZES = {1: 40, 2: 540, 3: 360, 4: 90}
 EXPECTED_VERTEX_LINK_F = (27, 243, 936, 1728, 1512, 504)
+
+# The link f-vectors of M(W(3,3)) by face size; two types from size 3 up.  This
+# table is what the README and K2033 publish, so the driver pins it: a defect
+# that reverses an f-vector preserves chi and every Betti number and would
+# otherwise pass.
+LINK_F_VECTORS = {
+    1: {(27, 243, 936, 1728, 1512, 504): 40},
+    2: {(18, 104, 256, 280, 112): 540},
+    3: {(8, 24, 32, 16): 360, (12, 45, 66, 33): 2880},
+    4: {(6, 12, 8): 2880, (8, 18, 12): 6480},
+    5: {(4, 4): 8640, (5, 5): 5184},
+    6: {(2,): 10080},
+    7: {(): 2880},
+}
 
 
 def fail(message, *args):
@@ -125,6 +143,18 @@ def main(argv):
     vertex_link = by_size_m[1]["f_vector"]
     if tuple(next(iter(vertex_link))) != EXPECTED_VERTEX_LINK_F:
         fail("vertex link f-vector", list(vertex_link))
+    for size, expected in LINK_F_VECTORS.items():
+        if by_size_m[size]["f_vector"] != expected:
+            fail("link f-vectors at size %d" % size,
+                 by_size_m[size]["f_vector"], expected)
+
+    # connectedness: the criterion cannot see it, beta_0 = 1 is separate
+    edges = m_levels[1]
+    seen = 0
+    for e in edges:
+        seen |= e
+    if seen != (1 << len(m_levels[0])) - 1:
+        fail("the one-skeleton does not span every point", bin(seen))
 
     # every 6-cap in exactly two maximum caps: K1890's {2: 10080}
     multi = Counter()
@@ -142,9 +172,13 @@ def main(argv):
     artifact = {
         "artifact": "cap-complex-link-census",
         "round": 68,
-        "criterion": ("X is a mod 2 homology d-manifold iff every link is a mod 2 "
-                      "homology sphere of dimension d - |F|; for a facet that is "
-                      "S^{-1}, the empty complex"),
+        "criterion": ("X is a mod 2 homology d-manifold iff the link of every "
+                      "nonempty face F is a mod 2 homology sphere of dimension "
+                      "d - |F|.  A facet of full dimension d gets S^{-1}, the empty "
+                      "complex, and passes; a facet of dimension below d gets "
+                      "S^{d-|F|} with d - |F| >= 0 and fails, since a manifold is "
+                      "pure.  Connectedness is not part of the criterion, so "
+                      "beta_0 = 1 is checked separately"),
         "boards": boards,
         "verdict": {
             "manifolds": ["W(3,3)/M"],

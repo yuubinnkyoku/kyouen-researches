@@ -198,7 +198,7 @@
    }
   }
  },
- "criterion": "X is a mod 2 homology d-manifold iff every link is a mod 2 homology sphere of dimension d - |F|; for a facet that is S^{-1}, the empty complex",
+ "criterion": "X is a mod 2 homology d-manifold iff the link of every nonempty face F is a mod 2 homology sphere of dimension d - |F|.  A facet of full dimension d gets S^{-1}, the empty complex, and passes; a facet of dimension below d gets S^{d-|F|} with d - |F| >= 0 and fails, since a manifold is pure.  Connectedness is not part of the criterion, so beta_0 = 1 is checked separately",
  "round": 68,
  "verdict": {
   "manifolds": [
