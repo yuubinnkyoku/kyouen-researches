@@ -1,0 +1,1800 @@
+{
+  "boards": {
+    "GQ(2,4)": {
+      "beta_delta": [
+        1,
+        0,
+        0,
+        0,
+        26,
+        0
+      ],
+      "beta_m": [
+        1,
+        0,
+        0,
+        190,
+        0,
+        0
+      ],
+      "board": "GQ(2,4)",
+      "class_function_samples": {
+        "checks": 18,
+        "elements": 6
+      },
+      "classes": [
+        {
+          "char_delta": 26,
+          "char_m": 190,
+          "lefschetz_delta": 27,
+          "lefschetz_m": -189,
+          "order": 1,
+          "signed_fix_m": [
+            27,
+            216,
+            720,
+            1080,
+            432,
+            72
+          ],
+          "size": 1,
+          "unsigned_fix_m": [
+            27,
+            216,
+            720,
+            1080,
+            432,
+            72
+          ]
+        },
+        {
+          "char_delta": -14,
+          "char_m": -40,
+          "lefschetz_delta": -13,
+          "lefschetz_m": 41,
+          "order": 2,
+          "signed_fix_m": [
+            15,
+            54,
+            20,
+            -150,
+            -120,
+            -30
+          ],
+          "size": 36,
+          "unsigned_fix_m": [
+            15,
+            66,
+            140,
+            210,
+            120,
+            30
+          ]
+        },
+        {
+          "char_delta": 8,
+          "char_m": 10,
+          "lefschetz_delta": 9,
+          "lefschetz_m": -9,
+          "order": 3,
+          "signed_fix_m": [
+            9,
+            18,
+            12,
+            36,
+            36,
+            12
+          ],
+          "size": 240,
+          "unsigned_fix_m": [
+            9,
+            18,
+            12,
+            36,
+            36,
+            12
+          ]
+        },
+        {
+          "char_delta": -4,
+          "char_m": 0,
+          "lefschetz_delta": -3,
+          "lefschetz_m": 1,
+          "order": 4,
+          "signed_fix_m": [
+            5,
+            4,
+            0,
+            -4,
+            -8,
+            -4
+          ],
+          "size": 1620,
+          "unsigned_fix_m": [
+            5,
+            4,
+            0,
+            4,
+            8,
+            4
+          ]
+        },
+        {
+          "char_delta": 6,
+          "char_m": -2,
+          "lefschetz_delta": 7,
+          "lefschetz_m": 3,
+          "order": 2,
+          "signed_fix_m": [
+            7,
+            4,
+            -24,
+            -12,
+            24,
+            12
+          ],
+          "size": 270,
+          "unsigned_fix_m": [
+            7,
+            20,
+            40,
+            36,
+            24,
+            12
+          ]
+        },
+        {
+          "char_delta": 2,
+          "char_m": -2,
+          "lefschetz_delta": 3,
+          "lefschetz_m": 3,
+          "order": 2,
+          "signed_fix_m": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 45,
+          "unsigned_fix_m": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "char_delta": -2,
+          "char_m": 8,
+          "lefschetz_delta": -1,
+          "lefschetz_m": -7,
+          "order": 2,
+          "signed_fix_m": [
+            3,
+            -6,
+            -12,
+            6,
+            0,
+            -2
+          ],
+          "size": 540,
+          "unsigned_fix_m": [
+            3,
+            6,
+            12,
+            6,
+            0,
+            2
+          ]
+        },
+        {
+          "char_delta": 2,
+          "char_m": -2,
+          "lefschetz_delta": 3,
+          "lefschetz_m": 3,
+          "order": 6,
+          "signed_fix_m": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 1440,
+          "unsigned_fix_m": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "char_delta": 2,
+          "char_m": -2,
+          "lefschetz_delta": 3,
+          "lefschetz_m": 3,
+          "order": 4,
+          "signed_fix_m": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 540,
+          "unsigned_fix_m": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "char_delta": 0,
+          "char_m": -2,
+          "lefschetz_delta": 1,
+          "lefschetz_m": 3,
+          "order": 6,
+          "signed_fix_m": [
+            1,
+            -2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 2160,
+          "unsigned_fix_m": [
+            1,
+            2,
+            4,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "char_delta": 0,
+          "char_m": 0,
+          "lefschetz_delta": 1,
+          "lefschetz_m": 1,
+          "order": 4,
+          "signed_fix_m": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 540,
+          "unsigned_fix_m": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "char_delta": 0,
+          "char_m": -2,
+          "lefschetz_delta": 1,
+          "lefschetz_m": 3,
+          "order": 4,
+          "signed_fix_m": [
+            1,
+            -2,
+            0,
+            -2,
+            0,
+            2
+          ],
+          "size": 3240,
+          "unsigned_fix_m": [
+            1,
+            2,
+            0,
+            2,
+            0,
+            2
+          ]
+        },
+        {
+          "char_delta": 0,
+          "char_m": 0,
+          "lefschetz_delta": 1,
+          "lefschetz_m": 1,
+          "order": 8,
+          "signed_fix_m": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 6480,
+          "unsigned_fix_m": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "char_delta": -2,
+          "char_m": 2,
+          "lefschetz_delta": -1,
+          "lefschetz_m": -1,
+          "order": 6,
+          "signed_fix_m": [
+            3,
+            0,
+            2,
+            6,
+            -6,
+            -6
+          ],
+          "size": 1440,
+          "unsigned_fix_m": [
+            3,
+            6,
+            8,
+            6,
+            6,
+            6
+          ]
+        },
+        {
+          "char_delta": 0,
+          "char_m": 0,
+          "lefschetz_delta": 1,
+          "lefschetz_m": 1,
+          "order": 12,
+          "signed_fix_m": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 4320,
+          "unsigned_fix_m": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "char_delta": 1,
+          "char_m": 0,
+          "lefschetz_delta": 2,
+          "lefschetz_m": 1,
+          "order": 5,
+          "signed_fix_m": [
+            2,
+            1,
+            0,
+            0,
+            2,
+            2
+          ],
+          "size": 5184,
+          "unsigned_fix_m": [
+            2,
+            1,
+            0,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "char_delta": -1,
+          "char_m": 1,
+          "lefschetz_delta": 0,
+          "lefschetz_m": 0,
+          "order": 3,
+          "signed_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 80,
+          "unsigned_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "char_delta": 1,
+          "char_m": -1,
+          "lefschetz_delta": 2,
+          "lefschetz_m": 2,
+          "order": 6,
+          "signed_fix_m": [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "size": 1440,
+          "unsigned_fix_m": [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "char_delta": -1,
+          "char_m": 1,
+          "lefschetz_delta": 0,
+          "lefschetz_m": 0,
+          "order": 3,
+          "signed_fix_m": [
+            0,
+            0,
+            6,
+            0,
+            0,
+            6
+          ],
+          "size": 480,
+          "unsigned_fix_m": [
+            0,
+            0,
+            6,
+            0,
+            0,
+            6
+          ]
+        },
+        {
+          "char_delta": -1,
+          "char_m": 1,
+          "lefschetz_delta": 0,
+          "lefschetz_m": 0,
+          "order": 12,
+          "signed_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 4320,
+          "unsigned_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "char_delta": 1,
+          "char_m": -1,
+          "lefschetz_delta": 2,
+          "lefschetz_m": 2,
+          "order": 6,
+          "signed_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2
+          ],
+          "size": 4320,
+          "unsigned_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "char_delta": -1,
+          "char_m": 1,
+          "lefschetz_delta": 0,
+          "lefschetz_m": 0,
+          "order": 6,
+          "signed_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 1440,
+          "unsigned_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "char_delta": -1,
+          "char_m": 1,
+          "lefschetz_delta": 0,
+          "lefschetz_m": 0,
+          "order": 6,
+          "signed_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 720,
+          "unsigned_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "char_delta": -1,
+          "char_m": 1,
+          "lefschetz_delta": 0,
+          "lefschetz_m": 0,
+          "order": 9,
+          "signed_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 5760,
+          "unsigned_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "char_delta": 1,
+          "char_m": 0,
+          "lefschetz_delta": 2,
+          "lefschetz_m": 1,
+          "order": 10,
+          "signed_fix_m": [
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 5184,
+          "unsigned_fix_m": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "congruences": {
+        "checks": 68
+      },
+      "defect": {
+        "cells": 216,
+        "dimension": 4,
+        "naive_reading_fails_on": [
+          36,
+          1620,
+          270,
+          2160,
+          3240,
+          1440
+        ],
+        "orbits_by_burnside": 1,
+        "signed": [
+          216,
+          -54,
+          18,
+          -4,
+          4,
+          0,
+          6,
+          0,
+          0,
+          -2,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "unsigned": [
+          216,
+          66,
+          18,
+          4,
+          20,
+          0,
+          6,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          6,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "degree_delta": 4,
+      "degree_m": 3,
+      "exact": {
+        "applied": false,
+        "reason": "rational elimination above the simplex budget, or no two-degree pair of characters",
+        "simplices": 5310
+      },
+      "f_delta": [
+        27,
+        216,
+        720,
+        1080,
+        648,
+        72
+      ],
+      "f_m": [
+        27,
+        216,
+        720,
+        1080,
+        432,
+        72
+      ],
+      "group": "PGammaU(4,2) on the 27 lines",
+      "norm_delta": 2,
+      "norm_m": 4,
+      "order": 51840,
+      "perfect": false,
+      "trivial_action": {
+        "applies": false,
+        "observed": [
+          -189,
+          -9,
+          -7,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          41
+        ],
+        "predicted": 191
+      }
+    },
+    "W(3,3)": {
+      "augmentation": {
+        "character": [
+          89,
+          17,
+          17,
+          11,
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          5,
+          -1,
+          -1,
+          -1
+        ],
+        "defect_orbits": 1,
+        "group_perfect": true,
+        "h_k_m_rank": 0,
+        "kernel_is_augmentation": true,
+        "killed_degree": 3,
+        "note": "tr(g | H_k(Delta)) = #fix(g) - 1; the identification of the kernel as the augmentation ideal needs the perfectness argument, not the class count",
+        "rank_h_k_minus_1_m": 1
+      },
+      "beta_delta": [
+        1,
+        0,
+        0,
+        89,
+        1,
+        0,
+        1
+      ],
+      "beta_m": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "board": "W(3,3)",
+      "class_function_samples": {
+        "checks": 6,
+        "elements": 6
+      },
+      "classes": [
+        {
+          "lefschetz_delta": -86,
+          "lefschetz_m": 4,
+          "order": 1,
+          "signed_fix_m": [
+            40,
+            540,
+            3240,
+            9360,
+            13824,
+            10080,
+            2880
+          ],
+          "size": 1,
+          "unsigned_fix_m": [
+            40,
+            540,
+            3240,
+            9360,
+            13824,
+            10080,
+            2880
+          ]
+        },
+        {
+          "lefschetz_delta": -14,
+          "lefschetz_m": 4,
+          "order": 3,
+          "signed_fix_m": [
+            13,
+            54,
+            117,
+            144,
+            216,
+            288,
+            144
+          ],
+          "size": 40,
+          "unsigned_fix_m": [
+            13,
+            54,
+            117,
+            144,
+            216,
+            288,
+            144
+          ]
+        },
+        {
+          "lefschetz_delta": -14,
+          "lefschetz_m": 4,
+          "order": 3,
+          "signed_fix_m": [
+            13,
+            54,
+            117,
+            144,
+            216,
+            288,
+            144
+          ],
+          "size": 40,
+          "unsigned_fix_m": [
+            13,
+            54,
+            117,
+            144,
+            216,
+            288,
+            144
+          ]
+        },
+        {
+          "lefschetz_delta": -8,
+          "lefschetz_m": 4,
+          "order": 3,
+          "signed_fix_m": [
+            4,
+            0,
+            12,
+            24,
+            0,
+            12,
+            24
+          ],
+          "size": 240,
+          "unsigned_fix_m": [
+            4,
+            0,
+            12,
+            24,
+            0,
+            12,
+            24
+          ]
+        },
+        {
+          "lefschetz_delta": -2,
+          "lefschetz_m": 4,
+          "order": 3,
+          "signed_fix_m": [
+            4,
+            0,
+            6,
+            12,
+            0,
+            6,
+            12
+          ],
+          "size": 480,
+          "unsigned_fix_m": [
+            4,
+            0,
+            6,
+            12,
+            0,
+            6,
+            12
+          ]
+        },
+        {
+          "lefschetz_delta": 2,
+          "lefschetz_m": 4,
+          "order": 2,
+          "signed_fix_m": [
+            8,
+            12,
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 45,
+          "unsigned_fix_m": [
+            8,
+            12,
+            8,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "lefschetz_delta": 2,
+          "lefschetz_m": 4,
+          "order": 6,
+          "signed_fix_m": [
+            5,
+            6,
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 360,
+          "unsigned_fix_m": [
+            5,
+            6,
+            5,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "lefschetz_delta": 2,
+          "lefschetz_m": 4,
+          "order": 6,
+          "signed_fix_m": [
+            5,
+            6,
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 360,
+          "unsigned_fix_m": [
+            5,
+            6,
+            5,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "lefschetz_delta": 2,
+          "lefschetz_m": 4,
+          "order": 6,
+          "signed_fix_m": [
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 720,
+          "unsigned_fix_m": [
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "lefschetz_delta": 2,
+          "lefschetz_m": 4,
+          "order": 6,
+          "signed_fix_m": [
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 1440,
+          "unsigned_fix_m": [
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "lefschetz_delta": 2,
+          "lefschetz_m": 4,
+          "order": 6,
+          "signed_fix_m": [
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 720,
+          "unsigned_fix_m": [
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "lefschetz_delta": 4,
+          "lefschetz_m": 4,
+          "order": 9,
+          "signed_fix_m": [
+            1,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 2880,
+          "unsigned_fix_m": [
+            1,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "lefschetz_delta": 4,
+          "lefschetz_m": 4,
+          "order": 9,
+          "signed_fix_m": [
+            1,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 2880,
+          "unsigned_fix_m": [
+            1,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "lefschetz_delta": 2,
+          "lefschetz_m": 4,
+          "order": 4,
+          "signed_fix_m": [
+            4,
+            4,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 540,
+          "unsigned_fix_m": [
+            4,
+            8,
+            4,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "lefschetz_delta": 2,
+          "lefschetz_m": 4,
+          "order": 12,
+          "signed_fix_m": [
+            1,
+            -2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 2160,
+          "unsigned_fix_m": [
+            1,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "lefschetz_delta": 2,
+          "lefschetz_m": 4,
+          "order": 12,
+          "signed_fix_m": [
+            1,
+            -2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 2160,
+          "unsigned_fix_m": [
+            1,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "lefschetz_delta": -2,
+          "lefschetz_m": 4,
+          "order": 2,
+          "signed_fix_m": [
+            0,
+            -12,
+            0,
+            24,
+            0,
+            -16,
+            0
+          ],
+          "size": 270,
+          "unsigned_fix_m": [
+            0,
+            12,
+            0,
+            24,
+            0,
+            16,
+            0
+          ]
+        },
+        {
+          "lefschetz_delta": 4,
+          "lefschetz_m": 4,
+          "order": 6,
+          "signed_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            -4,
+            0
+          ],
+          "size": 2160,
+          "unsigned_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0
+          ]
+        },
+        {
+          "lefschetz_delta": 4,
+          "lefschetz_m": 4,
+          "order": 4,
+          "signed_fix_m": [
+            0,
+            0,
+            0,
+            -4,
+            0,
+            0,
+            0
+          ],
+          "size": 3240,
+          "unsigned_fix_m": [
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "lefschetz_delta": 4,
+          "lefschetz_m": 4,
+          "order": 5,
+          "signed_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          "size": 5184,
+          "unsigned_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0
+          ]
+        }
+      ],
+      "congruences": {
+        "checks": 0
+      },
+      "defect": {
+        "cells": 90,
+        "dimension": 3,
+        "naive_reading_fails_on": [],
+        "orbits_by_burnside": 1,
+        "signed": [
+          90,
+          18,
+          18,
+          12,
+          6,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          6,
+          0,
+          0,
+          0
+        ],
+        "unsigned": [
+          90,
+          18,
+          18,
+          12,
+          6,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          6,
+          0,
+          0,
+          0
+        ]
+      },
+      "degree_delta": null,
+      "degree_m": null,
+      "exact": {
+        "applied": false,
+        "reason": "rational elimination above the simplex budget, or no two-degree pair of characters",
+        "simplices": 80018
+      },
+      "f_delta": [
+        40,
+        540,
+        3240,
+        9450,
+        13824,
+        10080,
+        2880
+      ],
+      "f_m": [
+        40,
+        540,
+        3240,
+        9360,
+        13824,
+        10080,
+        2880
+      ],
+      "group": "PSp(4,3) on the 40 points",
+      "order": 25920,
+      "perfect": true,
+      "trivial_action": {
+        "applies": true,
+        "observed": [
+          4
+        ],
+        "predicted": 4,
+        "proves": "trivial action on every positive-degree H_k(M), since each has rank one and contributes a sign to L"
+      }
+    },
+    "doily": {
+      "beta_delta": [
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "beta_m": [
+        1,
+        10,
+        0,
+        0,
+        0
+      ],
+      "board": "doily",
+      "class_function_samples": {
+        "checks": 18,
+        "elements": 6
+      },
+      "classes": [
+        {
+          "char_delta": 10,
+          "char_m": 10,
+          "lefschetz_delta": 11,
+          "lefschetz_m": -9,
+          "order": 1,
+          "signed_fix_m": [
+            15,
+            60,
+            60,
+            30,
+            6
+          ],
+          "size": 1,
+          "unsigned_fix_m": [
+            15,
+            60,
+            60,
+            30,
+            6
+          ]
+        },
+        {
+          "char_delta": -2,
+          "char_m": 2,
+          "lefschetz_delta": -1,
+          "lefschetz_m": -1,
+          "order": 2,
+          "signed_fix_m": [
+            7,
+            8,
+            -8,
+            -12,
+            -4
+          ],
+          "size": 15,
+          "unsigned_fix_m": [
+            7,
+            16,
+            16,
+            12,
+            4
+          ]
+        },
+        {
+          "char_delta": 1,
+          "char_m": 1,
+          "lefschetz_delta": 2,
+          "lefschetz_m": 0,
+          "order": 3,
+          "signed_fix_m": [
+            3,
+            3,
+            3,
+            6,
+            3
+          ],
+          "size": 40,
+          "unsigned_fix_m": [
+            3,
+            3,
+            3,
+            6,
+            3
+          ]
+        },
+        {
+          "char_delta": -2,
+          "char_m": -2,
+          "lefschetz_delta": -1,
+          "lefschetz_m": 3,
+          "order": 2,
+          "signed_fix_m": [
+            3,
+            -4,
+            -4,
+            2,
+            2
+          ],
+          "size": 45,
+          "unsigned_fix_m": [
+            3,
+            4,
+            4,
+            2,
+            2
+          ]
+        },
+        {
+          "char_delta": 0,
+          "char_m": 0,
+          "lefschetz_delta": 1,
+          "lefschetz_m": 1,
+          "order": 4,
+          "signed_fix_m": [
+            1,
+            0,
+            0,
+            -2,
+            -2
+          ],
+          "size": 90,
+          "unsigned_fix_m": [
+            1,
+            0,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "char_delta": 1,
+          "char_m": -1,
+          "lefschetz_delta": 2,
+          "lefschetz_m": 2,
+          "order": 6,
+          "signed_fix_m": [
+            1,
+            -1,
+            1,
+            0,
+            -1
+          ],
+          "size": 120,
+          "unsigned_fix_m": [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "char_delta": 2,
+          "char_m": -2,
+          "lefschetz_delta": 3,
+          "lefschetz_m": 3,
+          "order": 2,
+          "signed_fix_m": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 15,
+          "unsigned_fix_m": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "char_delta": 0,
+          "char_m": 0,
+          "lefschetz_delta": 1,
+          "lefschetz_m": 1,
+          "order": 4,
+          "signed_fix_m": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 90,
+          "unsigned_fix_m": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "char_delta": 0,
+          "char_m": 0,
+          "lefschetz_delta": 1,
+          "lefschetz_m": 1,
+          "order": 5,
+          "signed_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "size": 144,
+          "unsigned_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "char_delta": 1,
+          "char_m": 1,
+          "lefschetz_delta": 2,
+          "lefschetz_m": 0,
+          "order": 3,
+          "signed_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 40,
+          "unsigned_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "char_delta": -1,
+          "char_m": 1,
+          "lefschetz_delta": 0,
+          "lefschetz_m": 0,
+          "order": 6,
+          "signed_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 120,
+          "unsigned_fix_m": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "congruences": {
+        "checks": 24
+      },
+      "decomposition_delta": {
+        "3+1+1+1": 1
+      },
+      "decomposition_m": {
+        "4+1+1": 1
+      },
+      "defect": {
+        "cells": 20,
+        "dimension": 2,
+        "naive_reading_fails_on": [
+          15,
+          45,
+          120
+        ],
+        "orbits_by_burnside": 1,
+        "signed": [
+          20,
+          0,
+          2,
+          -4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        "unsigned": [
+          20,
+          8,
+          2,
+          4,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2,
+          0
+        ]
+      },
+      "degree_delta": 2,
+      "degree_m": 1,
+      "exact": {
+        "applied": true,
+        "rows": [
+          {
+            "char_delta_exact": 10,
+            "char_m_exact": 10,
+            "size": 1
+          },
+          {
+            "char_delta_exact": -2,
+            "char_m_exact": 2,
+            "size": 15
+          },
+          {
+            "char_delta_exact": 1,
+            "char_m_exact": 1,
+            "size": 40
+          },
+          {
+            "char_delta_exact": -2,
+            "char_m_exact": -2,
+            "size": 45
+          },
+          {
+            "char_delta_exact": 0,
+            "char_m_exact": 0,
+            "size": 90
+          },
+          {
+            "char_delta_exact": 1,
+            "char_m_exact": -1,
+            "size": 120
+          },
+          {
+            "char_delta_exact": 2,
+            "char_m_exact": -2,
+            "size": 15
+          },
+          {
+            "char_delta_exact": 0,
+            "char_m_exact": 0,
+            "size": 90
+          },
+          {
+            "char_delta_exact": 0,
+            "char_m_exact": 0,
+            "size": 144
+          },
+          {
+            "char_delta_exact": 1,
+            "char_m_exact": 1,
+            "size": 40
+          },
+          {
+            "char_delta_exact": -1,
+            "char_m_exact": 1,
+            "size": 120
+          }
+        ],
+        "simplices": 362
+      },
+      "f_delta": [
+        15,
+        60,
+        80,
+        30,
+        6
+      ],
+      "f_m": [
+        15,
+        60,
+        60,
+        30,
+        6
+      ],
+      "group": "S_6 on the 15 points",
+      "inner_delta": 1,
+      "inner_m": 1,
+      "norm_delta": 1,
+      "norm_m": 1,
+      "order": 720,
+      "perfect": false,
+      "trivial_action": {
+        "applies": false,
+        "observed": [
+          -9,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ],
+        "predicted": 11
+      }
+    }
+  },
+  "controls": {
+    "rp2_no_two_degrees": {
+      "beta": [
+        1,
+        0,
+        0
+      ],
+      "note": "over Q this complex is concentrated in degree 0; the formula must refuse, and the exact route must find no rational H_1 although H_1 is Z/2 -- the rank-facing statement cannot see that torsion",
+      "rational_h1_rank": 0,
+      "refused_with": "the Betti vector is not of two-degree type"
+    },
+    "sphere_reflection": {
+      "beta": [
+        1,
+        0,
+        1
+      ],
+      "degree": 2,
+      "exact_route": -1,
+      "fixed_point_route": -1,
+      "note": "a transposition of the tetrahedron reverses the orientation of S^2, so tr(g | H_2) = -1 by the standard fact and by both routes here"
+    }
+  },
+  "round": 82,
+  "theorem": "Let a finite group act simplicially on a finite complex K whose rational homology is concentrated in degrees 0 and d.  Then for every g in the group, tr(g | H_d(K)) = (-1)^d (L_K(g) - 1), where L_K(g) is the alternating sum of the signed numbers of fixed simplices.  No boundary matrix enters."
+}
