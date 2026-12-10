@@ -236,3 +236,12 @@ MANIFEST now carries the correct value; no run ever used the wrong pin.
   solved counts are not distances or outcomes.
 - check.py/build.py not run (no repo checkout in this environment; standing
   disclosure). Author computer unreachable this session.
+
+## Publication record (post-push fetch-back)
+
+Amendment pushed in three commits (27289b08 scripts, 9272700f outputs+docs,
+f8d4ddd9 K2039+session log). Post-push fetch-back re-downloaded all 11
+amended/published files and verified them byte-exact against the local
+staging copies (11/11, cmp-clean; run3/run4 logs re-hash to 1015c7c0...).
+This note is itself the only post-push addition; the MANIFEST README line
+was re-pinned accordingly.
