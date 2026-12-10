@@ -1,0 +1,27 @@
+4-way determinism check: verify_closeout_ranks35.sh 11426, post-restart host
+=============================================================================
+
+Fresh runs (this kit, 2026-12-10 ~04:42-04:44Z, second host post-restart):
+  output/verifier-run1.txt  sha256 8ac79588764ce7d78bbefc414adfbcbf66bba91123a5c6669d57bebf4cbee9f0  400 lines  13895 B
+  output/verifier-run2.txt  sha256 8ac79588764ce7d78bbefc414adfbcbf66bba91123a5c6669d57bebf4cbee9f0  400 lines  13895 B
+
+ADDENDUM kit pinned baselines (n11-11426-reclaim-crossread-prereg-addendum-0255z-20261210):
+  output/verifier-midlane-run1.txt  sha256 8ac79588764ce7d78bbefc414adfbcbf66bba91123a5c6669d57bebf4cbee9f0
+  output/verifier-midlane-run2.txt  sha256 8ac79588764ce7d78bbefc414adfbcbf66bba91123a5c6669d57bebf4cbee9f0
+
+cmp results:
+  run1 == run2                    BYTE-IDENTICAL
+  run1 == pinned midlane run1     BYTE-IDENTICAL
+  run2 == pinned midlane run2     BYTE-IDENTICAL
+
+exit codes: 0 and 0; stderr empty both runs; wall ~1m11s / ~1m10s.
+
+Summary lines (all four outputs):
+  SUMMARY CLOSEOUT11426V1_OK=270 BAD=0
+  STATE S6 ... PENDING=35 INFLIGHT=0 gate-done=24 third-done=24 recorded
+  (LANE11426_DONE line not found - correct mid-lane state at r7805 pp1)
+
+Conclusion: the cross-read verifier is deterministic on the post-restart
+host and reproduces the ADDENDUM kit's pinned mid-lane baseline
+byte-exactly; the frozen 11426 lane state is unchanged. Instruments are
+ready for R1-R9 execution when the reclaim completion kit lands.
