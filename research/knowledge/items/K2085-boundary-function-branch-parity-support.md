@@ -5,7 +5,7 @@ kind: proposition
 date: 2026-12-10
 experiment: research/experiments/three-row-q4-template-equation-20261210/
 topics: [integer-theory, asymptotics, density, divisor-theory, q4, rectangles, verification, pell-equations, quadratic-fields]
-aliases: [boundary function B(n), branch parity theorem, mod 72 support, hD slice, D-H error decomposition, oscillation sweep 1e8, z-alternation lemma, dp-odd density c_odd conjecture, branch density theorem H_dpod c_odd / H_dpeven c/5 (amend 1)]
+aliases: [boundary function B(n), branch parity theorem, mod 72 support, hD slice, D-H error decomposition, oscillation sweep 1e8, z-alternation lemma, dp-odd density c_odd conjecture, branch density theorem H_dpod c_odd / H_dpeven c/5 (amend 1), mod 72 infinitude families (amend 2)]
 relations:
 - type: extends
   target: K2073
@@ -25,6 +25,8 @@ artifacts:
 - {path: research/experiments/three-row-q4-template-equation-20261210/output/osc_sweep_1e8.log, role: sweep-run-log}
 - {path: research/experiments/three-row-q4-template-equation-20261210/scripts/branch_density_split.js, role: branch-density-split-verifier}
 - {path: research/experiments/three-row-q4-template-equation-20261210/output/branch_density_split_1e7.log, role: branch-density-run-log}
+- {path: research/experiments/three-row-q4-template-equation-20261210/scripts/mod72_infinite_families.js, role: mod72-infinitude-families-verifier}
+- {path: research/experiments/three-row-q4-template-equation-20261210/output/mod72_families.log, role: mod72-families-run-log}
 ---
 
 ## 主結果
@@ -183,9 +185,9 @@ D−H は進行剰余の丸め（各 (d, 根) ペアで ±1 未満）の総和�
 - **恒等式・分岐パリティ定理・(a)(b)(c) 必要条件・z 交替補題**:
   紙証明（本項目 §3・完全）+ 機械検証（10⁷ で違反 0・
   (c) は n ≤ 10⁵ 完備試行除算）。
-- **mod 72 支持集合 = 25 クラス**: ⊆ 方向は証明済み。
-  ⊇ 方向（25 クラスすべて無限に B>0 を持つ）は 10⁷ までの
-  有限観測（全 25 クラス正の密度）で全称主張はしない。
+- **mod 72 支持集合 = 25 クラス**: 両方向とも証明済み。
+  ⊆ は初版 §3・⊇（25 クラスすべて無限に B>0 を持つ・明示的
+  二次族）はアメンド 2。クラス内密度は観測値。
 - **H̃−cX = O(1)・D−H のスケーリング**: 観測
   （10⁸ まで・単一実装）。√X 相殺の理論的根拠は K2073 の
   Mellin 解析（紙レベル・Tauberian 厳密性は標準的だが
@@ -253,6 +255,55 @@ c_odd : c/5 : c_odd/2 : c_odd/2（10⁷ 実測 991755 : 495934 :
 0.3967800（差 6.7·10⁻⁵）」は数値誤記。正しくは 0.3967575105
 （差 4.4·10⁻⁵）。
 
+## アメンド 2（2026-12-10: mod 72 支持集合の ⊇ 方向・次の課題 5 解決）
+
+**定理（25 クラス無限性・紙証明 + 機械検証）**: mod 72 の 25 支持
+クラスのそれぞれが無限に多くの n で B(n) ≥ 1 を持つ。⊆ 方向
+（初版 §3）と合わせて **mod 72 支持集合定理は完全化**:
+{n mod 72: B(n) > 0} = ちょうど 25 クラス（各クラスの支持は
+無限・残り 47 クラスは全 n で B = 0）。
+
+**構成補題（紙証明）**: テンプレート方程式 x²+y²+4 = u²
+（n = x+y・1 ≤ y < x）の解を因数分解 (u−x)(u+x) から構成:
+- **O 分岐**（y 奇）: 奇 d と r² ≡ −4 (mod d) を選び
+  y = r+dt（奇）・e = (y²+4)/d・x = (e−d)/2・u = (e+d)/2。
+  x²+y²+4 = u² は ed = y²+4 の代数恒等式。
+- **E-odd 分岐**（y = 2z・z 偶）: 奇 d′ と r′² ≡ −1 (mod d′)
+  を選び z = r′+d′t（偶）・e′ = (z²+1)/d′・x = e′−d′・
+  u = e′+d′（d′e′ = z²+1）。
+
+**6 つの明示的二次族**（有効格子で n は s の二次式・Q は mod 72 周期）:
+
+| 族 | 定義域 | n(s) | Q | 専門クラス（重複除く） |
+|---|---|---|---|---|
+| O1 (d=1, y=2k−1) | k ≥ 1 | 2k²+1 | 72 | 1,3,9,19,27,33,51,57 |
+| O5 (d=5, y=10s+1) | s ≥ 2 | 10s²+12s−1 | 36 | 15,21,39,45,53,63,69,71 |
+| O13 (d=13, y=26s+3) | s ≥ 2 | 26s²+32s−3 | 36 | 37,55 |
+| O17 (d=17, y=34s+25) | s ≥ 1 | 34s²+84s+35 | 36 | 17,35 |
+| E1 (d′=1, z=2m) | m ≥ 2 | 4m(m+1) | 18 | 0,8,24,48 |
+| E5 (d′=5, z=10s+2) | s ≥ 2 | 4s(5s+7) | 18 | 64 |
+
+和集合はちょうど 25 クラス。単独で美しい系: **B(2k²+1) ≥ 1
+（∀k ≥ 1）**・**B(4m(m+1)) ≥ 1（∀m ≥ 2）**。
+
+**証明の構造**:
+1. 構成補題は紙証明（上記・代数恒等式）。x−y は各族で
+   正の先行係数の二次式で頂点が s₀ 未満（O1: 頂点 k=1・値 1・
+   他は頂点 < 1）ゆえ [s₀,∞) で単調増加 → 全 s ≥ s₀ で 1 ≤ y < x。
+2. 周期性: n(s+Q)−n(s) は s の一次式。3 連続 s で ≡ 0 (mod 72)
+   を機械確認すれば一次性から全 s で成立（完備）。
+3. 被覆: 各族の 1 周期 [s₀, s₀+Q) の n mod 72 を有限完備列挙。
+   和集合 = 25 クラス・余分 0・欠落 0（機械確認）。
+4. 恒等式 x²+y²+4 = u² は各族 200 サンプルで機械確認
+   （手計算 2 箇所の誤りを実際に捕捉）・最初の 3 メンバーで
+   独立実装の直接 B(n) 計数が B ≥ 1 を確認
+   （O1: n=3,9,19 → B=1・E5: n=136,264,432 → B=1,1,2）。
+
+**エピステミック**: 「各クラスが無限個の B>0 を持つ」は全称定理
+（構成補題=紙証明・周期性=一次性による有限確認・被覆=有限完備
+列挙）。クラス内の B>0 密度（0.29〜0.39）は引き続き観測値で
+本定理の対象外。
+
 ## 次の課題
 
 1. **B(n) の閉形式**: B(n) を n²+8 の Z[√2] における約数構造
@@ -265,5 +316,6 @@ c_odd : c/5 : c_odd/2 : c_odd/2（10⁷ 実測 991755 : 495934 :
 3. **D−H の分散解析**: 各 (d, 根) ペアの丸め誤差の分散和で
    RMS ~ c·X^{1/2}/log^{1/4}X を見積り、X^{1/4} 仮説と対決。
 4. **10⁹ 掃引**（D−H の指数同定・メモリ分割で実行可能）。
-5. **mod 72 の 25 クラスの無限性**: 各クラスに Pell 軌道で
-   無限族を構成（(c) の十分条件の部分的厳密化）。
+5. **解決済み（アメンド 2）**: 6 つの明示的二次族
+   （B(2k²+1) ≥ 1・B(4m(m+1)) ≥ 1 を含む）で全 25 クラスの
+   無限性を証明。Pell 軌道ではなく因数分解構成で完結。

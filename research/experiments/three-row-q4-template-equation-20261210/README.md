@@ -298,6 +298,12 @@
     O : E-even : E-odd(z奇) : E-odd(z偶) = **2 : 1 : 1 : 1**
     （10⁷ 実測 1.9998 : 1 : 0.9990 : 1.0000）・偶数 n の B 平均 →
     c_odd・奇数 n の B 平均 → 8c/5 = √2·asinh(1)/π。
+    **25 クラス無限性定理（K2085 アメンド 2・紙証明+機械検証）**:
+    mod 72 の 25 支持クラスのそれぞれが無限に多くの n で
+    B(n) ≥ 1 を持つ（6 つの明示的二次族 O1/O5/O13/O17/E1/E5・
+    因数分解構成 (u−x)(u+x)・周期は一次性で完備・被覆は有限
+    完備列挙）。⊆ と合わせ mod 72 支持集合定理は完全化。
+    系: **B(2k²+1) ≥ 1（∀k ≥ 1）**・**B(4m(m+1)) ≥ 1（∀m ≥ 2）**。
 
 22. **第 2 位パターン (3,−2|3,−2) の完全パラメトライゼーションと
     全称計数公式・センサスのスパン 38・39 延長（K2086・
@@ -525,6 +531,11 @@
   検証（10⁷ で差 6.9·10⁻⁸・2.0·10⁻⁷）。
 - `output/branch_density_split_1e7.log` — XBIG=10⁷ 実行ログ
   （X=10³..10⁷ ラダー・H_dpod/H_dpeven/和の収束表）。
+- `scripts/mod72_infinite_families.js` — 25 クラス無限性の
+  6 二次族検証（恒等式 200 サンプル・周期一次性・1 周期完備
+  被覆・独立 B(n) 計数・ALL CHECKS PASS）。
+- `output/mod72_families.log` — 実行ログ（族表・クラス別 witness
+  表・メンバー (n, B) 表）。
 
 ## 再現手順
 
@@ -586,6 +597,7 @@ SMAX=10000000 node scripts/boundary_analysis.js # 境界関数 10⁷（~1 分）
 SMAX=10000000 node scripts/branch_parity_analysis.js # 分岐パリティ + mod 72 密度（~1 分）
 XBIG=100000000 node --max-old-space-size=2560 scripts/oscillation_sweep.js # 10⁸ 誤差分解掃引（~10 分）
 XBIG=10000000 node scripts/branch_density_split.js # 分岐密度分割 H 和の極限検証（~1 分）
+node scripts/mod72_infinite_families.js            # 25 クラス無限性 6 二次族の検証（数秒）
 ```
 
 ## エピステミック状態
@@ -774,3 +786,19 @@ XBIG=10000000 node scripts/branch_density_split.js # 分岐密度分割 H 和の
   不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py
   未実行（repo checkout なし・慣例開示）・パソコン到達不可
   （scheduled task 実行）。
+
+- アメンド 24（K2085 アメンド 2・mod72_infinite_families.js）: 25
+  クラス無限性定理は全称定理。構成補題（O 分岐: 奇 d・r² ≡ −4
+  (mod d)・y = r+dt・e = (y²+4)/d・x = (e−d)/2・u = (e+d)/2・
+  ed = y²+4 の代数恒等式。E-odd 分岐: d′e′ = z²+1 で同型）は紙
+  証明。周期性 n(s+Q) ≡ n(s) (mod 72) は差が s の一次式ゆえ
+  3 点機械確認で完備（O1: Q=72・O5/O13/O17: Q=36・E1/E5: Q=18）。
+  被覆は各族 1 周期の有限完備列挙（和集合 25・余分 0・欠落 0）。
+  x > y は x−y の頂点が s₀ 未満 + s₀ での正性で全 s ≥ s₀。
+  恒等式は 200 サンプル/族で機械確認（手計算 2 誤りを捕捉）・
+  独立実装の直接 B(n) 計数で最初の 3 メンバーを確認。これにより
+  アメンド 21 の「⊇ 方向は有限観測で全称主張しない」の留保は
+  解除（クラス内密度 0.29〜0.39 は観測値のまま）。11×11 空盤は
+  UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
+  check.py/build.py 未実行（repo checkout なし・慣例開示）・
+  パソコン到達不可（scheduled task 実行）。
