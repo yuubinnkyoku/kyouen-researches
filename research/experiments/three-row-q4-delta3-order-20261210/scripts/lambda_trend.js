@@ -1,4 +1,4 @@
-// lambda_trend.js â per-profile growth diagnostics for T(v) series.
+// lambda_trend.js — per-profile growth diagnostics for T(v) series.
 // For each (profile, comp) series: empirical local degree estimate
 // d_loc = log(T(m2)/T(m1))/log(m2/m1) over the last available pair, and
 // lambda_hat = T(m)/m^(|v|-3) at the two largest m. Contribution to

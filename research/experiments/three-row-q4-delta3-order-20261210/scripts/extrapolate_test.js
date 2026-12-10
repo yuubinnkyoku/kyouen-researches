@@ -1,4 +1,4 @@
-// extrapolate_test.js â out-of-sample test of quasipolynomial fits.
+// extrapolate_test.js — out-of-sample test of quasipolynomial fits.
 // Fits each (profile,comp) series on m = 4..FITMAX, then predicts the next
 // available m values and compares exactly (BigInt fractions).
 // A fit that verified in-sample but fails out-of-sample is an overfit

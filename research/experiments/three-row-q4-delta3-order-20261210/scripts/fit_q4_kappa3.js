@@ -1,4 +1,4 @@
-// fit_q4_kappa3.js â quasipolynomial identification for T(v) (triple counts by
+// fit_q4_kappa3.js — quasipolynomial identification for T(v) (triple counts by
 // union profile) and per-composition splits, from exact enumeration records.
 //
 // Input: JSON lines (one per m) produced by verify_q4_delta3_fast.js, read

@@ -1,4 +1,4 @@
-// bijection_check.js â machine verification of the closed-form identities
+// bijection_check.js — machine verification of the closed-form identities
 // behind the order of delta3 (3xm q=4 row-full model, atoms = 220 chord-aligned
 // 2+2+0 with equal column sums + 211 det4=0 2+1+1; same convention as K2057):
 //

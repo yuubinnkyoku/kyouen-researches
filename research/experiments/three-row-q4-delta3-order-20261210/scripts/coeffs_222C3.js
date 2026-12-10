@@ -1,4 +1,4 @@
-// coeffs_222C3.js â exact full coefficient extraction for confirmed quasipoly
+// coeffs_222C3.js — exact full coefficient extraction for confirmed quasipoly
 // series, with out-of-sample check against the latest records.
 'use strict';
 const fs = require('fs');
