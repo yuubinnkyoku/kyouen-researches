@@ -1,0 +1,25 @@
+f2: slope A/B = 9/1  g=3  L=6 M=19  P=80 Q=8  D=640 non-square=True
+f3: slope A/B = 9/1  g=3  L=228 M=721  P=80 Q=8  D=640 non-square=True
+f4: slope A/B = 9/1  g=3  L=8658 M=27379  P=80 Q=8  D=640 non-square=True
+f5: slope A/B = 47/6  g=1  L=16097 M=17283  P=2173 Q=1885  D=4096105 non-square=True
+f6: slope A/B = 53/12  g=1  L=18791 M=24939  P=2665 Q=1513  D=4032145 non-square=True
+f7: slope A/B = 9/1  g=3  L=328776 M=1039681  P=80 Q=8  D=640 non-square=True
+f8: slope A/B = 181273/40152  g=1  L=223 M=291  P=31247717425 Q=18350252593  D=573403507703437533025 non-square=True
+f9: slope A/B = 9/1  g=3  L=12484830 M=39480499  P=80 Q=8  D=640 non-square=True
+9/1 member 1 == f2: OK
+9/1 member 2 == f3: OK
+9/1 member 3 == f4: OK
+9/1 member 4 == f7: OK
+9/1 member 5 == f9: OK
+47/6 member-2 max chord: 73 digits, > 1.52e8: True
+53/12 member-2 max chord: 127 digits, > 1.52e8: True
+f2 sig27 = (10, 9, 0, 10)
+f3 sig27 = (10, 0, 9, 10)
+f4 sig27 = (1, 9, 9, 1)
+f5 sig27 = (10, 9, 0, 10)
+f6 sig27 = (1, 9, 9, 1)
+f7 sig27 = (10, 9, 0, 10)
+f8 sig27 = (10, 0, 9, 10)
+f9 sig27 = (10, 0, 9, 10)
+(19,0,0,19) absent: True
+ALL NORMAL-FORM CHECKS PASS
