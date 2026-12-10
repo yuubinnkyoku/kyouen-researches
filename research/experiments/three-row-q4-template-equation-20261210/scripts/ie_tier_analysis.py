@@ -120,6 +120,21 @@ def _fit2poly(pts, p1, p2):
     res = max(abs(y - (aa * a + bb * b)) for (a, b), (_, y) in zip(A, pts))
     return (aa, bb), res
 
+def fitpoly(pts, deg):
+    # exact LSQ y = sum_i c_i m^i (Fraction arithmetic, no pivoting:
+    # the Gram matrix of powers is positive definite)
+    n = deg + 1
+    S = [[Fraction(sum(m ** (i + j) for m, _ in pts)) for j in range(n)] for i in range(n)]
+    t = [Fraction(sum(y * m ** i for m, y in pts)) for i in range(n)]
+    A = [row[:] + [t[i]] for i, row in enumerate(S)]
+    for c in range(n):
+        for r in range(n):
+            if r != c:
+                f = A[r][c] / A[c][c]
+                for k in range(c, n + 1):
+                    A[r][k] -= f * A[c][k]
+    return [A[i][n] / A[i][i] for i in range(n)]  # x[i] = coeff of m^i
+
 def main():
     print("== ie_tier_analysis.py: 3xm q=4 delta3 per-profile tier analysis ==")
     print("model: 3xm q=4 row-full, D=C(m,3)^3, atoms = 220 chord-aligned + 211 det4=0")
@@ -376,10 +391,64 @@ def main():
     print("     Honest current range: m* ~ 77-82 (K2068 published 45-55; m<=26 fits ~77).")
     print("     m=33..35 are still running in the heavy verifier; next data point expected.")
     print()
+    # ---- T6e: robustness corrigendum (same session) ----
+    print("[T6e] corrigendum to T6d.1 + identifiability limits (span-stepped counts):")
+    print("  a. t-block TIER vs CONSTANT: T(1,2,2)/(m-1)^2 = ", end="")
+    for m in (13, 16, 19, 22, 26, 32):
+        t = CLASS_COUNTS['1,2,2'][m] if m != 32 else CLASS_COUNTS_32['1,2,2']
+        print(f"{t/(m-1)**2:.2f}({m})", end=" ")
+    print()
+    print("     rising 12.4 -> 13.8 with plateaus at span-entry gaps; contrib*m^3 = 108*that.")
+    print("     The FLATNESS over 26->32 (1486 -> 1479) confirms the m^-3 TIER (an m^-4-tier")
+    print("     class falls ~19% over the same range, cf. (1,2,3) 93.6 -> 88.7), but the")
+    print("     CONSTANT is 1480-scale at m<=32, still 11% below the density-conjecture")
+    print("     1667 (=108*15.4348). Current count slope 760/m (27..32 plateau, no span")
+    print("     entry) vs asymptotic-trend slope ~2*15.43*31 ~ 957/m at m=32: convergence")
+    print("     to 1667 requires future span-entry acceleration. OPEN, not confirmed.")
+    print("  b. polynomial fits of span-stepped counts are WINDOW-UNSTABLE:")
+    print("     deg-2 fits of T(1,2,2) give A = ", end="")
+    for lo in (13, 16, 19, 22, 24):
+        sub = [m for m in sorted(CLASS_COUNTS['1,2,2']) if m >= lo]
+        pts = [(m, CLASS_COUNTS['1,2,2'][m]) for m in sub]
+        if 32 not in sub:
+            pts.append((32, CLASS_COUNTS_32['1,2,2']))
+        x = fitpoly(pts, 2)
+        print(f"{float(x[2]):.2f}[{lo}]", end=" ")
+    print()
+    print("     (2,2,2) class part: a2 = ", end="")
+    for lo in (13, 16, 19, 22, 24):
+        sub = [m for m in sorted(CLASS_COUNTS['2,2,2']) if m >= lo]
+        pts = [(m, CLASS_COUNTS['2,2,2'][m] - comp3_closed(m)) for m in sub]
+        if 32 not in sub:
+            pts.append((32, CLASS_COUNTS_32['2,2,2'] - comp3_closed(32)))
+        x = fitpoly(pts, 2)
+        print(f"{float(x[2]):.1f}[{lo}]", end=" ")
+    print()
+    print("     -> the widest-window agreement (15.40 vs 15.4348 / 106.8 vs 98.94) is NOT")
+    print("     robust evidence: coefficients drift wildly as the window shrinks. Only")
+    print("     tier-indicator scaling ratios are robust for span-stepped counts.")
+    print("  c. big-class m^-3 components are NOT IDENTIFIABLE from m<=32 data:")
+    pts233 = [(m, CLASS_COUNTS['2,3,3'][m]) for m in sorted(CLASS_COUNTS['2,3,3'])]
+    pts233.append((32, CLASS_COUNTS_32['2,3,3']))
+    for deg in (4, 5):
+        x = fitpoly(pts233, deg)
+        res = max(abs(y - sum(x[i] * m ** i for i in range(deg + 1))) for m, y in pts233)
+        print(f"     (2,3,3) [4-32] deg-{deg}: lead={float(x[deg]):+.3f}"
+              f" max_res={float(res):.4g} ({float(res) / 1.42e8:.4%})")
+    print("     -> allowing an m^5 term drives its lead to ~0 (-3.1) and halves the")
+    print("     residual vs the deg-4 fit (+215): WEAK evidence for a pure m^-4-tier")
+    print("     count for (2,3,3); but window instability ([19-32] windows swing the")
+    print("     lead to -45..+671) means m<=32 cannot settle it. The ~0..350 m^-3")
+    print("     range stands as a BOUND from the fit drift, not a point estimate;")
+    print("     m=33..35 + span tables are the way forward.")
+    print()
     print("epistemic: C1/C2/C3 exact machine checks (m=4..26); C1x/C2x exact at m=32;")
     print("tier classification and fits are empirical (m<=26, big classes extended to 32);")
-    print("density constants c/beta/45ln2(8pi) are published conjectures; big-class m^-3")
-    print("components remain unresolved (range ~0..350 after the m=32 tighten); no universal claim.")
+    print("T6e: for span-stepped counts only tier-indicator scaling ratios are robust -")
+    print("polynomial coefficients are window-unstable, the t-block m^-3 CONSTANT is")
+    print("1480-scale at m<=32 (1667 is the density conjecture, convergence OPEN), and")
+    print("big-class m^-3 components are at best weakly identified (range ~0..350 = bound);")
+    print("density constants c/beta/45ln2(8pi) are published conjectures; no universal claim.")
 
 if __name__ == '__main__':
     main()

@@ -179,7 +179,35 @@ class  |u|  T/m^(|u|-3)                    T/m^(|u|-4)                    contri
      Honest current range: m* ~ 77-82 (K2068 published 45-55; m<=26 fits ~77).
      m=33..35 are still running in the heavy verifier; next data point expected.
 
+[T6e] corrigendum to T6d.1 + identifiability limits (span-stepped counts):
+  a. t-block TIER vs CONSTANT: T(1,2,2)/(m-1)^2 = 12.64(13) 12.44(16) 12.53(19) 13.15(22) 13.76(26) 13.69(32) 
+     rising 12.4 -> 13.8 with plateaus at span-entry gaps; contrib*m^3 = 108*that.
+     The FLATNESS over 26->32 (1486 -> 1479) confirms the m^-3 TIER (an m^-4-tier
+     class falls ~19% over the same range, cf. (1,2,3) 93.6 -> 88.7), but the
+     CONSTANT is 1480-scale at m<=32, still 11% below the density-conjecture
+     1667 (=108*15.4348). Current count slope 760/m (27..32 plateau, no span
+     entry) vs asymptotic-trend slope ~2*15.43*31 ~ 957/m at m=32: convergence
+     to 1667 requires future span-entry acceleration. OPEN, not confirmed.
+  b. polynomial fits of span-stepped counts are WINDOW-UNSTABLE:
+     deg-2 fits of T(1,2,2) give A = 15.40[13] 13.38[16] 9.69[19] 6.61[22] 2.46[24] 
+     (2,2,2) class part: a2 = 106.8[13] 98.4[16] 73.4[19] 47.6[22] 1.0[24] 
+     -> the widest-window agreement (15.40 vs 15.4348 / 106.8 vs 98.94) is NOT
+     robust evidence: coefficients drift wildly as the window shrinks. Only
+     tier-indicator scaling ratios are robust for span-stepped counts.
+  c. big-class m^-3 components are NOT IDENTIFIABLE from m<=32 data:
+     (2,3,3) [4-32] deg-4: lead=+214.657 max_res=1.423e+05 (0.1002%)
+     (2,3,3) [4-32] deg-5: lead=-3.088 max_res=7.174e+04 (0.0505%)
+     -> allowing an m^5 term drives its lead to ~0 (-3.1) and halves the
+     residual vs the deg-4 fit (+215): WEAK evidence for a pure m^-4-tier
+     count for (2,3,3); but window instability ([19-32] windows swing the
+     lead to -45..+671) means m<=32 cannot settle it. The ~0..350 m^-3
+     range stands as a BOUND from the fit drift, not a point estimate;
+     m=33..35 + span tables are the way forward.
+
 epistemic: C1/C2/C3 exact machine checks (m=4..26); C1x/C2x exact at m=32;
 tier classification and fits are empirical (m<=26, big classes extended to 32);
-density constants c/beta/45ln2(8pi) are published conjectures; big-class m^-3
-components remain unresolved (range ~0..350 after the m=32 tighten); no universal claim.
+T6e: for span-stepped counts only tier-indicator scaling ratios are robust -
+polynomial coefficients are window-unstable, the t-block m^-3 CONSTANT is
+1480-scale at m<=32 (1667 is the density conjecture, convergence OPEN), and
+big-class m^-3 components are at best weakly identified (range ~0..350 = bound);
+density constants c/beta/45ln2(8pi) are published conjectures; no universal claim.
