@@ -34,7 +34,7 @@ artifacts:
   note: "W(3,3) を F_3^4 の symplectic 形式から再構成し、cap 40,054・捕捉 4-cap 90・M 39,964 を assert。π₁(M) と b₁ の 2 経路（境界行列 rank / 表示の可換化）を計算し output/fundamental.json を書く"
 - path: research/experiments/w33-fundamental-group-20261210/output/fundamental.json
   role: data
-  note: "pi1_M = {status: trivial, generators: 501, relations: 3240, tree_edges: 39, max_word_length: 733, substitutions: 501, certificate_sha256: 9f0c7540d1df1526b1111b3a60e2d61c4b2b69b1c08cb7ca6a4aa0624097a7d5, b1_from_boundary: 0, b1_from_presentation: 0}。canonical JSON、sha256 46c5fad03fd1b6dff81c0d86d2797b8d24788a6c77a2585a213ef2a8c5acf92e、2 回連続実行で byte 一致"
+  note: "pi1_M = {status: trivial, generators: 501, relations: 3240, tree_edges: 39, max_word_length: 733, substitutions: 501, certificate_sha256: 9f0c7540d1df1526b1111b3a60e2d61c4b2b69b1c08cb7ca6a4aa0624097a7d5, b1_from_boundary: 0, b1_from_presentation: 0}。canonical JSON、sha256 07c9707781074200ad7c04be3f5d93931089bba7e53aa2795181abf85cf38fff、2 回連続実行で byte 一致"
 - path: research/experiments/w33-fundamental-group-20261210/test_pi1.py
   role: verifier
   note: "26 テスト。較正は両方向（S²/S³/八面体/RP² の懸垂は trivial、トーラス・6 頂点 RP²・円周・垂れ辺付き 3 角形は stalled、抽象表示 ⟨a|a³⟩=Z/3・⟨a,b|ab⟩=Z・⟨a,b|[a,b]⟩=Z² は stalled）。加えて M と頂点リンクの判定が BFS 木と DFS 木で変わること（[trivial, stalled]）を固定し、b₁ の 2 経路一致・artifact sha256・リンク表・360 三角形の同定も検査する"

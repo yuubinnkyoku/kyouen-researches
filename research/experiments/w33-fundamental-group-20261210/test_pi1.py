@@ -205,13 +205,14 @@ class TestPublished(unittest.TestCase):
         self.assertEqual(self.text, json.dumps(self.art, sort_keys=True, indent=1,
                                                ensure_ascii=False) + "\n")
         self.assertEqual(hashlib.sha256(self.text.encode("utf-8")).hexdigest(),
-                         "46c5fad03fd1b6dff81c0d86d2797b8d24788a6c77a2585a213ef2a8c5acf92e")
+                         "07c9707781074200ad7c04be3f5d93931089bba7e53aa2795181abf85cf38fff")
 
     def test_conclusion_flags(self):
         c = self.art["conclusion"]
         self.assertTrue(c["pi1_M_trivial"])
         self.assertTrue(c["all_links_homotopy_spheres"])
-        self.assertEqual(c["link_types"], 10)
+        self.assertEqual(c["link_orbits"], 10)
+        self.assertEqual(c["distinct_f_vectors"], 9)
 
 
 def _dfs_tree(n_vertices, edges):

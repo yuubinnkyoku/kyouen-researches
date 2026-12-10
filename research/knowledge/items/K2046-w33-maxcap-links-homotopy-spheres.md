@@ -1,6 +1,6 @@
 ---
 id: K2046
-title: "M(W(3,3)) の全リンクは homotopy 球面 — PSp(4,3) 軌道で 10 型（S⁵×40, S⁴×540, S³×360/2,880, S²×2,880/6,480, C₄×8,640, C₅×5,184, S⁰×8,640/1,440）。次元 ≥2 の 5 型は π₁=0、次元 1 の 2 型は pure な cycle、次元 0 の 2 型は 2 点。K2033 のホモロジー球面を homotopy 球面に上げ、K2045 と合わせて M は単連結な 6 次元ホモロジー多様体で局所 homotopy 型が球面になる"
+title: "M(W(3,3)) の全リンクは homotopy 球面 — PSp(4,3) 軌道で 10 個（抽象型は 9：S⁰ の 2 軌道は同じ 2 点）（S⁵×40, S⁴×540, S³×360/2,880, S²×2,880/6,480, C₄×8,640, C₅×5,184, S⁰×8,640/1,440）。次元 ≥2 の 5 型は π₁=0、次元 1 の 2 型は pure な cycle、次元 0 の 2 型は 2 点。K2033 のホモロジー球面を homotopy 球面に上げ、K2045 と合わせて M は単連結な 6 次元ホモロジー多様体で局所 homotopy 型が球面になる"
 kind: computation
 status: computed
 topics: [geometry, verification]
@@ -32,7 +32,7 @@ relations:
 artifacts:
 - path: research/experiments/w33-fundamental-group-20261210/output/fundamental.json
   role: data
-  note: "links（10 行：face_size, dim, multiplicity, representative, vertices, f_vector, betti_f2（縮約）, two_skeleton, pi1_status, pi1_generators_left, pi1_max_word_length, homotopy_sphere）、gates（caps_by_size と M_faces_by_size）、pi1_M、conclusion。canonical JSON、sha256 46c5fad03fd1b6dff81c0d86d2797b8d24788a6c77a2585a213ef2a8c5acf92e、2 回連続実行で byte 一致"
+  note: "links（10 行：face_size, dim, multiplicity, representative, vertices, f_vector, betti_f2（縮約）, two_skeleton, pi1_status, pi1_generators_left, pi1_max_word_length, homotopy_sphere）、gates（caps_by_size と M_faces_by_size）、pi1_M、conclusion。canonical JSON、sha256 07c9707781074200ad7c04be3f5d93931089bba7e53aa2795181abf85cf38fff、2 回連続実行で byte 一致"
 - path: research/experiments/w33-fundamental-group-20261210/run.py
   role: solver
   note: "リンクを「M のファセット（2,880 個の 7-cap）から F を除いたもの」で構成し、リンクの完全な面集合・縮約 Betti（F_2 の境界行列 rank）・2 骨格の π₁ を計算。軌道は PSp(4,3)=25,920 の生成元 40 個による BFS で取り、重複度の和が各サイズの M の面数に一致することを assert する。全 10 型で homotopy_sphere が真でなければ落ちる"
@@ -58,11 +58,11 @@ artifacts:
 である（Hurewicz で `π_i = 0` (i<d), `π_d = Z`、Whitehead で `S^d → X` が homotopy 同値）。
 `d ≤ 1` はもっと易しく、`d=1` は「連結グラフで `b₁=1`」＝ cycle、`d=0` は 2 点。
 
-## 結果：10 型すべてが球面
+## 結果：10 軌道すべてが球面
 
 リンクは `PSp(4,3)`（位数 25,920、生成元 40 個の transvection）で写されるので、
-軌道ごとに 1 本計算すれば全 39,964 面を覆う（重複度の和が各サイズの面数に一致することを
-assert 済み）。
+軌道ごとに 1 本計算すれば全 39,964 面を覆う（重複度の和が各サイズの面数に一致し、10 軌道の f-vector は 9 種類（S⁰ の 2 軌道だけが
+同じ f-vector）であることを assert 済み）。
 
 | 面 | 次元 | 重複度 | `f` | 縮約 Betti | `π₁` | 型 |
 |--:|--:|--:|:--|:--|:--|:--|

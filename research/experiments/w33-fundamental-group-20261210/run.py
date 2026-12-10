@@ -230,10 +230,14 @@ def main():
         for s in range(1, 7)
     }
     arts["group"] = {"name": "PSp(4,3)", "order": 25920, "generators": len(gens)}
+    # The two S^0 orbits are abstractly the same complex (two points); every other pair
+    # is separated by its f-vector, so there are 9 isomorphism types among 10 orbits.
+    fvecs = [tuple(r["f_vector"]) for r in link_rows]
     arts["conclusion"] = {
         "pi1_M_trivial": True,
         "all_links_homotopy_spheres": True,
-        "link_types": len(link_rows),
+        "link_orbits": len(link_rows),
+        "distinct_f_vectors": len(set(fvecs)),
     }
     arts["seconds"] = None  # deliberately excluded from the artifact below
 
