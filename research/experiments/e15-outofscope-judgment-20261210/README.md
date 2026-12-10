@@ -645,3 +645,79 @@ verdicts are NOT consumed; WIN/LOSS adjudication is chain-owner-only.
 pn/dn and solved counts are not distances or outcomes. check.py/build.py
 not run (no repo checkout in this environment; standing disclosure).
 Author computer unreachable this session.
+
+## Amendment 6 (e16 checkpoint/resume driver: inter-cycle checkpoints for the five long-lambda branches)
+
+The five census-triaged e16-class branches (neg(1338397,1020548),
+neg(2992580,1533781), neg(17305348,12046613), pos(8875105,825266),
+pos(639097,575521)) have per-cycle lambdas at or above ~1G steps, so a
+single judgment walk can outlive the execution host (which resets
+several times per day; each reset kills running processes and their
+in-memory progress). The e16 driver makes the streaming judge
+restartable at cycle granularity:
+
+- `scripts/make_e16_driver.py` (NEW, sha256
+  015d2ef9714fbcb8c44409bf5429df03b4db8402382f2a8f24ae9d8c01823704):
+  generates `scripts/e16_main_resume.js` (sha256
+  76c825ce31d39843ec09a090662960f879b079ffec2095aab1418482b7aa2136,
+  20,178 B) from the pinned e15_main_stream_fast.js (c1216a87) by five
+  localized single-occurrence replacements (R1-R5): an fs handle
+  (null-safe), tmp+rename atomic checkpoint helpers, opts.e16 = { dir,
+  resume, killAfter, timeBudgetSec } on e15JudgeBranch, a checkpoint
+  written after every completed cycle (assigned group keys + aggregate
+  counters + unresJ + the neither-construction certificates, BigInts
+  stringified), and a complete=true audit checkpoint at the end.
+  killAfter / timeBudgetSec fire only at cycle boundaries (E16_KILLED /
+  E16_BUDGET). With opts.e16 absent the driver is functionally
+  identical to the pinned fast driver; the only code-path difference
+  is the unres accumulator split unres = unresWalk + unresJ, which
+  preserves the returned sum.
+- `scripts/make_e16test.py` (NEW, sha256
+  462ca562326caa413e6722dd111b8ca903899dfdb16deea7783fbd2793f57f20) +
+  `scripts/my_sections_e16test.js` (NEW, sha256
+  8300004b87e3da2473fe79ff0d8ff7a21d366499ec7f730adc2a7757673fcdf0):
+  generate e16test_bundle.js (80df38fc8b6408e84d3a2a6bf74700b5820acb78
+  36e8176c8f85c77568465848, 89,452 B, not pushed; e11 + e13(1..382) +
+  e15_block + e16_main_resume + the T sections; the four upstream pins
+  identical to make_e15w6c.py, the driver pinned at
+  76c825ce). The T sections judge two small in-scope branches
+  monolithically (T1), then with kill-after-cycle + resume (T2, T2b -
+  twice, to exercise multi-generation checkpoints), then resume to
+  completion (T3), and require the monolithic and killed+resumed
+  results to be field-identical (T4: 23 aggregate fields plus the full
+  neitherConstr certificate list), then audit the final checkpoint
+  (T5: complete=true).
+- `output/e16test/e16.log` (NEW, sha256
+  7b46ee477f1788cb96a587b8ae2ac1969dead3cbc444b79e4bbab2327f5cd316,
+  6,535 B): E16_TEST_PASS, E15_TOTAL_BAD=0.
+  - neg(2137,1220): 64 cycles; T4 monolithic == killed+resumed
+    IDENTICAL; T5 final checkpoint complete=true, assigned=114,
+    cyclesDone=64, neitherConstr=0.
+  - pos(2957,10): 4 cycles; T4 IDENTICAL including the 2
+    neither-construction certificates (preserved across two kills);
+    T5 complete=true, assigned=27, cyclesDone=4, neitherConstr=2.
+  The two final checkpoints are published for audit as
+  `output/e16test/neg_2137_1220_.e16ckpt.json` (sha256
+  37d4d0cd56488a9992ab898c1a239acec7bc9abd6d2df2a97633929e898fb015,
+  2,298 B) and `output/e16test/pos_2957_10_.e16ckpt.json` (sha256
+  2f171672d437bf5897fbf6f822c63f8ccc5a7893f68e8864772faf75d5e06f84,
+  17,686 B).
+- Resume determinism: the enum+reduce phase is re-executed on resume
+  (deterministic, same Map insertion order); the checkpoint stores
+  only the assigned group keys, aggregate counters, unresJ and the
+  certificate list; cycle data is rebuilt by re-walking from the
+  reduced entry states. A killed process loses at most the partially
+  walked cycle (checkpoints are written only on cycle completion).
+- Planned use: a real e16-class judgment runs with E15_WALK_CAP raised
+  above the branch's measured maxlam and a checkpoint directory;
+  sessions resume (E16_RESUME=1) until the checkpoint reads
+  complete=true. Candidate first targets, pending the running full
+  period census of pos(639097,575521): pos(639097,575521) (cycle#1
+  lambda 484,088,358, 38/624 groups) or neg(1338397,1020548)
+  (cycle#1 lambda 1,107,293,354, 72/3857 groups).
+
+11x11 empty-board outcome: UNKNOWN. This amendment changes no verdict;
+verdicts are NOT consumed; WIN/LOSS adjudication is chain-owner-only.
+pn/dn and solved counts are not distances or outcomes. check.py/build.py
+not run (no repo checkout in this environment; standing disclosure).
+Author computer unreachable this session.
