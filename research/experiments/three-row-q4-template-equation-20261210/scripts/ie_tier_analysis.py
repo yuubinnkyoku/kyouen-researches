@@ -49,6 +49,19 @@ CLASS_COUNTS = {
 }
 D3 = {4:"8239/16",5:"212927/1000",6:"187691/2000",7:"286481/6125",8:"2239957/87808",9:"9336647/592704",10:"74843/6912",11:"33711739/4492125",12:"7091873/1331000",13:"6921487/1799512",14:"34592237/12057136",15:"204988491/94196375",16:"150334637/87808000",17:"427729363/314432000",18:"37343771/33958656",19:"30410111/33698267",20:"559505771/740772000",21:"1493772661/2352637000",22:"39781603/73045280",23:"236346021/504967001",24:"837117411/2072867456",25:"4284699043/12167000000",26:"541453381/1757600000"}
 
+# Per-permutation triples of the (1,2,3) profile family, m=4..26
+# (machine-extracted from the published consolidated perProfile; the 6 keys
+#  sum to CLASS_COUNTS['1,2,3'] for every m, and the 3 mirror pairs
+#  (1,2,3)=(3,2,1), (2,1,3)=(3,1,2), (1,3,2)=(2,3,1) are identical for every m).
+PERM123 = {
+  '1,2,3': {16:2,17:4,18:6,19:8,20:10,21:12,22:14,23:16,24:18,25:20,26:22},
+  '3,2,1': {16:2,17:4,18:6,19:8,20:10,21:12,22:14,23:16,24:18,25:20,26:22},
+  '2,1,3': {7:2,8:4,9:6,10:8,11:10,12:12,13:14,14:16,15:18,16:20,17:22,18:24,19:28,20:32,21:36,22:40,23:44,24:48,25:52,26:56},
+  '3,1,2': {7:2,8:4,9:6,10:8,11:10,12:12,13:14,14:16,15:18,16:20,17:22,18:24,19:28,20:32,21:36,22:40,23:44,24:48,25:52,26:56},
+  '1,3,2': {7:2,8:6,9:10,10:16,11:22,12:28,13:34,14:40,15:46,16:52,17:58,18:66,19:78,20:90,21:102,22:116,23:130,24:144,25:158,26:172},
+  '2,3,1': {7:2,8:6,9:10,10:16,11:22,12:28,13:34,14:40,15:46,16:52,17:58,18:66,19:78,20:90,21:102,22:116,23:130,24:144,25:158,26:172},
+}
+
 MS = sorted(D3)
 
 def parse_frac(s):
@@ -250,6 +263,29 @@ def main():
     print("     +8.5%/+4% for (2,3,3)/(3,3,3) over 13->26): kappa_4 >= ~80000, so the")
     print("     turnaround m* = sqrt(kappa_4/13.5) >= 77 stands; with (1,2,3) and the")
     print("     count-side m^-3 candidates, kappa_4 ~ 80660-81200, m* ~ 77.3.")
+    print()
+    print("[T5] (1,2,3) family per-permutation decomposition (mirror pairs + slope steps):")
+    ok_mirror = all(PERM123['1,2,3'].get(m, 0) == PERM123['3,2,1'].get(m, 0)
+                    and PERM123['2,1,3'].get(m, 0) == PERM123['3,1,2'].get(m, 0)
+                    and PERM123['1,3,2'].get(m, 0) == PERM123['2,3,1'].get(m, 0)
+                    for m in range(4, 27))
+    ok_sum = all(sum(PERM123[k].get(m, 0) for k in PERM123) == CLASS_COUNTS['1,2,3'].get(m, 0)
+                 for m in range(4, 27))
+    print(f"  mirror-pair identity (all m): {'PASS' if ok_mirror else 'FAIL'}")
+    print(f"  6-key sum == consolidated count (all m=4..26): {'PASS' if ok_sum else 'FAIL'}")
+    for k in ['1,2,3', '2,1,3', '1,3,2']:
+        ms = sorted(PERM123[k])
+        incs = " ".join(f"m{ms[i]}:{PERM123[k][ms[i]] - PERM123[k][ms[i - 1]]}"
+                        for i in range(1, len(ms)))
+        print(f"  {k} (x2 mirror): T = {PERM123[k][ms[0]]}..{PERM123[k][ms[-1]]}, increments: {incs}")
+    print("  -> each sub-profile is PIECEWISE LINEAR in m; the slope jumps at span entries")
+    print("     ((1,2,3): slope 2 from m=17; (2,1,3): 2 -> 4 at m=19; (1,3,2):")
+    print("     4 (m=8,9) -> 6 (m=10..17) -> 8 (m=18) -> 12 (m=19..21) -> 14 (m=22..)).")
+    print("     The consolidated slope ladder 16 -> 20 -> 24 -> 36 -> 40 decomposes")
+    print("     EXACTLY as 2*(s122 + s213 + s132) over the mirror pairs. Asymptotic")
+    print("     order depends on whether span entry continues (as in the (1,2,2)")
+    print("     family's 41 spans <= 99); the flat contrib*m^4 (85 -> 94) supports")
+    print("     Theta(m^2) count => m^-4 tier ~90/m^4.")
     print()
     print("epistemic: C1/C2/C3 exact machine checks (m=4..26); tier classification and fits")
     print("are empirical (m<=26); density constants c/beta/45ln2(8pi) are published conjectures;")
