@@ -1,0 +1,20 @@
+# git blob SHA-1 pins of every file staged zero-transcription from main
+# (source: yuubinnkyoku/kyouen-researches, HEAD at fetch time 586a84e5, 2026-12-10 ~03:2xZ)
+# staged bytes verified: computed git blob SHA-1 == repo notification SHA, 15/15 MATCH
+cap-complex-dual-20261210/README.md              4c369e18830eb44179483208b6eb48ca9682a50a  MATCH
+cap-complex-dual-20261210/dual.py                a972e4301567c9b79f6f0118fc3884f330248f93  MATCH
+cap-complex-dual-20261210/dualrun.py             64729426fba63477a64e801b469d9cc39fd9ec53  MATCH
+cap-complex-dual-20261210/test_dual.py           f48a0d2232f78ea35c4ebea2f62cddac20ef2783  MATCH
+cap-complex-dual-20261210/run.log                629bd9343e3bdb4bfc0870149432fca9af2a369b  MATCH
+cap-complex-dual-20261210/output/duals.json      8f502ea6e43ba955b0472ed5fc8b14d12a912d4e  MATCH
+cap-complex-equivariant-20261209/capchar.py     2ddc50d851db0e3784705dbac782f95632383d89  MATCH
+cap-relation-algebra-20261209/algebra.py         b9844437a572ac356a1d9c554bc82e8a1ae46a30  MATCH
+cap-complex-homology-20261209/capcomplex.py     f2f95ce810c864ea704542c982a53eb0d5722a38  MATCH
+cap-layer-extension-20261209/extension.py       03693f4a1c5b54910ccafc46f39c9ae436237c2e  MATCH
+cap-exchange-rigidity-20261209/exchange.py     6bdf149b6f0de66ef60615c4f392b333a043c434  MATCH
+h34-equality-class-20261208/unitary.py         81f93d94cb6d2d6958b6cb5f37dbdc5ecd2fa78e  MATCH
+h34-saturation-20261208/gfext.py               91d2df0e8d56c42907697b010b064a2a5dffe85b  MATCH
+h34-saturation-20261208/herm.py                 5b1e844df5ee40627a86ffe9eb35febfbce7de01  MATCH
+h34-saturation-20261208/sat.py                  b3ee1cfe72d3a6dfe5fe9a89e3365857bc173fc5  MATCH
+# artifact pin (round-64 README): duals.json sha256
+# a84a5f39672a1e98e9285d02094a6446738edc39846c739dac7b55289682f7fd  -- reproduced, see determinism-check.txt

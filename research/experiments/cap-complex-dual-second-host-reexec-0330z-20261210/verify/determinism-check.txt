@@ -1,0 +1,21 @@
+# determinism + published comparison, cap-complex-dual second-host re-exec (0330z, 2026-12-10)
+# host: sandbox host (n11 long-term lane session), python 3.12.14, no repo checkout
+dualrun.py pass 1: exit 0, wall 43.5s, stderr empty
+dualrun.py pass 2: exit 0, wall 44.0s, stderr empty
+artifact sha256 (output/duals.json):
+  run1  a84a5f39672a1e98e9285d02094a6446738edc39846c739dac7b55289682f7fd
+  run2  a84a5f39672a1e98e9285d02094a6446738edc39846c739dac7b55289682f7fd
+  published (round-64 blob, staged pin 8f502ea6...)
+  a84a5f39672a1e98e9285d02094a6446738edc39846c739dac7b55289682f7fd
+cmp run1 run2: identical
+cmp run1 published: identical
+cmp run2 published: identical
+stdout: run1 == run2 == published run.log (byte-identical, incl. the sha256 line)
+unittest test_dual pass 1: exit 0, Ran 14 tests, OK
+unittest test_dual pass 2: exit 0, Ran 14 tests, OK
+test transcripts differ only in the "Ran 14 tests in <s>" wall-clock line
+reproduced headline rows (identical to published run.log):
+  doily   spectrum [15, 60, 80, 30, 6] alpha 5 betti [1,0,10,0,0] P [1,10,0,0,0]
+  H(3,4)  spectrum [27, 216, 720, 1080, 648, 72] alpha 6 betti [1,0,0,0,26,0] P [1,0,0,190,0,0]
+  GQ(2,4) spectrum [45, 720, 5280, 19080, 34200, 29280, 11520, 1800, 200] alpha 9 betti [1,0,0,0,387,24,1,0,0] P [1,0,0,1796,0,0,0,0,0]
+  W(3,3)  spectrum [40, 540, 3240, 9450, 13824, 10800, 5400, 1755, 360, 36] alpha 10 betti [1,0,0,0,282,0,0,0,0,0] P [1,0,30,45,0,0,0,0,0,0]
