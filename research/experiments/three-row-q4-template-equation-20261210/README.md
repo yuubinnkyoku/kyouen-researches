@@ -377,6 +377,39 @@
     chain owner 専限・check.py/build.py 未実行（repo checkout なし・
     慣例開示）・パソコン到達不可（scheduled task 実行）。
 
+24. **第 4 位パターン対 (3,10|9,−8) / (9,−8|3,10) の完全パラメトライゼーションと
+    全称計数公式・2 種のスパン減少機構の判別（K2088・verify3016.js）**:
+    **定理 A‴（構造強制・全称紙証明）**: (0,6,4,0) でパターン対
+    (3,10|9,−8)/(9,−8|3,10)（各 466 クラス・f=9）を持つ (1,3,3) ユニオンは
+    c 行が中央（G1 幾何）に強制される（G2 では prod=10 ペアのヒット方程式
+    (x−p)(x−p−3)=6（判別式 33）・=−12（判別式 −39）が整数解を持たず
+    指定 2 ヒット構造が不可能）。G1 ヒット方程式
+    (x−u)(x−v)=2(c−u)(c−v)−2 により prod=10 ペア (p,p+3) は
+    c ∈ {p+5,p−2}・ヒット列 {p−3,p+6} → B 行は {p−3,p+6} を含み、
+    指定ペア (p′,p′+9) と合わせて p′=p−3 が強制（b 案例は c 交差空集合で
+    全滅）。prod=−8 ペア (p−3,p+6) のヒット列は {p,p+3}（整合）。
+    よって構造は rows = {p,p+3,a} / {c}（中央）/ {p−3,p+6,b}（y 鏡映あり）・
+    c ∈ {p−2,p+5}・k=2 より a−b ∈ {±3,±6}。**定理 B‴（全称計数）**:
+    N(s) = 0 (s ≤ 8)・64 (s=9)・32 (s ≥ 10, s ≠ 12,15,21)・16 (s=12)・
+    24 (s=15)・28 (s=21)。**減少機構の判別（K2086/K2087 との相違）**:
+    スパン 12・15 の落ち込みは追加 211 ではなく族自体の縮小（退化位置
+    b ∈ {p−3,p+6} が窓端枝とちょうど重なる・s=12 で 4 枝・s=15 で 2 枝が
+    消滅し fam が 16・24 に縮小）。スパン 21 のみが追加 211 例外
+    （Diophantus 解ちょうど 2 本: (a,b,c) = (p−15,p−9,p−2)（ペア (p,a)
+    の円が列 b でヒット）と (p+18,p+12,p+5)（ペア (p+3,a) → 列 b）×
+    2 y 配置 = 4 クラス・perU (6,13,5,0)・n211=5）。**機械検証
+    （verify3016.js・ALL CHECKS PASS）**: V1/V2: 族 vs センサス全スパン
+    一致（3..39・総計 1000 = 996 + 4・3..37 は 932 = 2×466 = K2082
+    センサス）・V4: 追加 211 方程式（すべて a について線形・係数消失
+    案例は空）の a ∈ [−120,120] ブルートフォース完備性（解 = 2 本のみ）・
+    V5: N(s) 公式・V6: 族側公式延長スパン 40..80（全て 32・例外 0・
+    総計 1312）。A(s) 寄与は 320/スパン定常（s ≥ 22）で上位 4 パターン
+    すべてがスパン定数・奇偶振動に非寄与（K2082 の f ≥ 21 スパイク帰属を
+    継続強化）。s > 80 の定常性は翻訳閉なケース集合の構造に基づく観察
+    （機械検証範囲外）。11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS
+    裁定は chain owner 専限・check.py/build.py 未実行（repo checkout なし・
+    慣例開示）・パソコン到達不可（scheduled task 実行）。
+
 ## ファイル
 
 - `scripts/profile_counter.js` — per-U 構造カウンター（VAL/DUMP 付）。
@@ -547,6 +580,12 @@
   完備性・V5: N(s) 公式・V6: 族側公式延長スパン 40..80・K2087）。
 - `output/verify3015.log` — 検証ログ（ALL CHECKS PASS・例外 4 族員の
   内訳と perU (6,13,5,0)・総計 1032/1028）。
+- `scripts/verify3016.js` — 第 4 位パターン対 (3,10|9,−8)/(9,−8|3,10) の
+  完全パラメトライゼーション検証器（V1/V2: 族 vs センサス全スパン一致・
+  V4: 追加 211 Diophantus 解の a ∈ [−120,120] ブルートフォース完備性・
+  V5: N(s) 公式・V6: 族側公式延長スパン 40..80・K2088）。
+- `output/verify3016.log` — 検証ログ（ALL CHECKS PASS・例外 4 族員の
+  内訳と perU (6,13,5,0)・総計 1000/996）。
 - `scripts/boundary_analysis.js` — 境界関数 B(n)（= hD[n]）の
   ヒストグラム構成と統計（平均/分散/自己相関 32 ラグ/ギャップ/
   部分和極値）+ Z[√2] ノルムフィルタ (c) の検証（n ≤ 10⁵ 完備
@@ -629,6 +668,7 @@ MMIN=40 MMAX=40 DUMPCLASSES=output/classes133_40.json node scripts/counter133.js
 node scripts/verify3013.js output/classes133_39.json output/classes133_40.json  # K2083 パターンのスパン 38・39 延長
 node scripts/verify3014.js output/classes133_39.json output/classes133_40.json  # (3,-2|3,-2) 完全検証・N(s) 公式（K2086）
 node scripts/verify3015.js output/classes133_39.json output/classes133_40.json  # (3,18|7,8)/(7,8|3,18) 完全検証・N(s) 公式（K2087）
+node scripts/verify3016.js output/classes133_39.json output/classes133_40.json  # (3,10|9,-8)/(9,-8|3,10) 完全検証・N(s) 公式（K2088）
 SMAX=20000 node scripts/boundary_analysis.js    # 境界関数 B(n) 小規模（恒等式 PASS）
 SMAX=10000000 node scripts/boundary_analysis.js # 境界関数 10⁷（~1 分）
 SMAX=10000000 node scripts/branch_parity_analysis.js # 分岐パリティ + mod 72 密度（~1 分）
@@ -859,3 +899,23 @@ node scripts/mod72_infinite_families.js            # 25 クラス無限性 6 二
   verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/
   build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可
   （scheduled task 実行）。
+
+- アメンド 26（K2088・verify3016.js）: 主張 24 を追加。第 4 位パターン対
+  (3,10|9,−8)/(9,−8|3,10)（各 466 クラス・f=9）の完全パラメトライゼー
+  ション。定理 A‴（全称紙証明）: c 行中央（G1）強制（G2 は prod=10
+  ヒット方程式が判別式 33・−39 で不可能）・G1 ヒット方程式
+  (x−u)(x−v)=2(c−u)(c−v)−2・p′=p−3 強制 → rows
+  {p,p+3,a}/{c}/{p−3,p+6,b}・c ∈ {p−2,p+5}・a−b ∈ {±3,±6}。
+  定理 B‴: N(s) = 0 (s≤8)・64 (s=9)・32 (s≥10, s≠12,15,21)・16 (s=12)・
+  24 (s=15)・28 (s=21)。減少機構の判別: スパン 12・15 は族縮小（退化位置
+  b ∈ {p−3,p+6} が窓端枝と重複・fam が 16・24 に縮小）・スパン 21 のみ
+  追加 211（Diophantus 解 2 本 × 2 y 配置 = 4 クラス・perU (6,13,5,0)）。
+  機械検証 ALL CHECKS PASS（V1/V2 センサス一致 3..39・総計 1000 =
+  996 + 4・3..37 は 932 = 2×466 = K2082 センサス・V4 ブルートフォース
+  完備（全方程式が a 線形・係数消失案例は空）・V5 公式・V6 族側延長
+  40..80 全て 32・総計 1312）。上位 4 パターンの A(s) 寄与がすべて
+  スパン定数（640・160・320・320/スパン）で奇偶振動に非寄与・K2082 の
+  f ≥ 21 スパイク帰属を継続強化。11×11 空盤は UNKNOWN・verdicts
+  不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行
+  （repo checkout なし・慣例開示）・パソコン到達不可（scheduled task
+  実行）。
