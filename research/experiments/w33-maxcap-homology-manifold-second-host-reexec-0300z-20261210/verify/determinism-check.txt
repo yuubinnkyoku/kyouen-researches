@@ -1,0 +1,26 @@
+# w33 second-host re-exec determinism check (host: sandbox 2, python 3.12.14)
+# all comparisons byte-level (cmp), sha256 of the artifacts below
+
+run1/run.txt vs run2/run.txt:
+  BYTE-IDENTICAL
+
+written output/links.json (run.py --write, pass 1) vs published round-68 blob:
+  BYTE-IDENTICAL
+written pass 1 vs written pass 2:
+  BYTE-IDENTICAL
+
+sha256:
+e18c678f9039d5a5d0981f8ac687afde564a12b6f16dedca25b9d1332b0f0193  written1-links.json
+e18c678f9039d5a5d0981f8ac687afde564a12b6f16dedca25b9d1332b0f0193  written2-links.json
+e18c678f9039d5a5d0981f8ac687afde564a12b6f16dedca25b9d1332b0f0193  published-links.json
+
+unittest: 27 tests, both runs OK (exit 0); the ONLY line differing between
+test-run1 and test-run2 is the wall-clock 'Ran 27 tests in <s>' line:
+31c31
+< Ran 27 tests in 49.101s
+---
+> Ran 27 tests in 48.998s
+
+stdout sha256:
+5b6a98a09bb20625e55ceb4032259a52bf5d6c0b975a861d0d4b5706177129d5  output/run1/run.txt
+5b6a98a09bb20625e55ceb4032259a52bf5d6c0b975a861d0d4b5706177129d5  output/run2/run.txt
