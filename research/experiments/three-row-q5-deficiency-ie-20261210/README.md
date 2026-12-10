@@ -116,6 +116,28 @@ N₅ = Θ(m²) の経験的証拠が独立に強化され、漸近問題が
 「2V²−8 の二乗和分解の個数」という具体的な整数論問題に還元された
 (厳密な Θ(m) 証明は未解決のまま)。
 
+## 解供給上界と無条件 δ 上界(K2044・紙証明つき・output/supply_bound_verification.json で機械検証)
+
+**供給上界**: S(N) := #{(U,V,W) ∈ Z_{≥1}³ : 2V² = U²+W²+8, max ≤ N} は
+**O(N log²N)**(初等証明: (Y,d) パラメータ化で単射し、
+#{(Y,d)} ≤ Σ_{d≤M+1} ρ(d)(⌊M/d⌋+1)・ρ(d) = #{x² ≡ −4 mod d} は
+乗法的で ρ(2^a)=0 (a≥4)・奇 p≡3(4) で 0・p≡1(4) で 2、ゆえに
+ρ(d) ≤ 2τ(d) で Σρ(d) = O(D log D)・Σρ(d)/d = O(log²D))。
+機械検証: ρ 公式 d ≤ 2000 全一致・(Y,d) 単射・d|Y²+4・Y ≤ √2N を
+N ≤ 2000 の全解で確認。実測 S(N)/N ≈ 0.49 で安定。
+
+**帰結(円計数)**: N₆c ≤ m·S(m−1) = O(m² log²m)・接線型 O(m log m)
+(Pell 解は幾何級数的)・クリップ型 ≤ 6m·S(⌈√2m⌉) = O(m² log²m)
+(クリップ円は (テンプレート, cx, 行, 側) に単射・2 点行 span ≤ m−1・
+クリップ行 span ≤ √2m・cx 窓 ≤ m)。N₅ = N₅c+6N₆c = **O(m² log²m)**。
+機械検証: m=4..45 全 5 点円で接線/クリップ二分法・方程式・span 境界・
+クリップ数 ≤ 6m·S(⌈√2(m−1)⌉) を全点確認。
+
+**無条件 δ 上界**: δ ≤ δ₁(union bound)と δ₁ 閉形式
+N₅·C(m−2,2)²·C(m−1,3)/C(m,4)³ = Θ(N₅/m⁵) から
+**δ(m) = O(log²m/m³)**(K1671 の O(1/m²) を log² を除き m 倍改善・無条件)。
+Selberg–Delange 適用で O(log m/m³) まで改善可能(Remark)。
+
 ## 構成的下界(紙証明つき・output/constructive_family_verification.json で機械検証)
 
 **多項式族**: 各整数 t ≥ 3 に対し
@@ -152,7 +174,9 @@ d·e(d ≤ e)ごとに X=(e−d)/2, V=(e+d)/2, U=X+Y, W=X−Y と完全に
 
 - 本キットは δ₁・δ₂ の厳密値と構造恒等式・有限 Bonferroni 検査が主張。
   δ(m) 自体の値は m=4..20 での Bonferroni 包含検査のみ(δ の閉形式ではない)。
-- N₅ = Θ(m²)・δ₁ = Θ(1/m³)・δ/δ₁ → 1 はいずれも経験的・条件付き予想。
+- δ(m) = O(log²m/m³) は無条件の定理(K2044・紙証明)。
+- N₅ = Θ(m²)・δ₁ = Θ(1/m³)・δ/δ₁ → 1 はいずれも経験的・条件付き予想
+  (確定したのは上界側のみ。下界は N₅ ≥ 4m^{3/2}−O(m))。
 - 単調性は m=4..60 の有限機械検査(全称証明ではない)。
 - m ≥ 12 では行フル個数 = 全極大安全配置総数(K0071)。
 - check.py / build.py は本サンドボックスでは未実行(repo checkout なし・慣例開示)。
@@ -168,6 +192,8 @@ node scripts/verify_catalog_atoms_q5.js catalogs_q5_ext.json 4,5,...,45
 python3 scripts/verify_circle_structure.py catalogs_q5_ext.json
 # 完全パラメータ化検証(m=4..45 全点・鏡映込み set equality + シグネチャごと計数公式)
 python3 scripts/verify_complete_parametrization.py
+# 解供給上界の構成要素検証(ρ 公式・(Y,d) 単射・5 点円二分法・N₅ 恒等式)
+python3 scripts/verify_supply_bound.py catalogs_q5_ext.json output/ie_summary_table.json
 # IE 分解(2走・ftable は m=4..19 公表値 + m=20 新規値)
 node scripts/deficiency_q5.js catalogs_q5_ext.json 4,5,...,45 --ftable output/ftable_m4_19.json
 ```
