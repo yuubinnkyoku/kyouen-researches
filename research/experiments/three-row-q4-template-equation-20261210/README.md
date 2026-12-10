@@ -1311,3 +1311,16 @@ node scripts/euler_limit_theorem.js        # Euler積閉形式定理 P(∞)=(2/�
   不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行
   （repo checkout なし・慣例開示）・パソコン到達不可（scheduled
   task 実行）。
+
+- アメンド 34（K2085 アメンド 7・orbit_conjugation_antisymmetry.js）:
+  主張 21 にアメンド 7 セクションを挿入。kit に
+  orbit_conjugation_antisymmetry.js + orbit_antisymmetry_3000.log +
+  orbit_antisymmetry_1e4.log を追加。u 共役位相反転定理
+  canon(C)·canon(C̄) = ∓N·ε^{2m}（整数剰余類検証・n ≤ 10⁴ 全 9932 類
+  で違反 0）により B = A/4 は均衡分布不要の代数恒等式
+  （4B = A − f₀・f₀ = 2·[n²+8 = 2u²]）。例外は Pell 連鎖
+  {8, 48, 280, 1632, 9512} のみで (B,A) = (0,2) または (1,6)・
+  アメンド 3 の「A=12, B=2 ×2」は (1,6) の誤ラベルと判明
+  （エラッタム）。系: 適格 n ≥ 4 の Pell 外は A ≡ 0 (mod 4)。
+  KS 記述統計: D = 0.0124・p ≈ 0.43 @10⁴。全 15 チェック 0 違反・
+  11×11 空盤は UNKNOWN・verdicts 不消費。
