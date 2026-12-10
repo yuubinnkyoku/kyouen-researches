@@ -54,13 +54,22 @@ adversarial audit を 1 本走らせ、13 件の所見（うち重要 3 件）�
 当時の `augment.py` は一次資料として書き換えない（AGENTS の規約）。
 重要所見 1 は K2100 の完全群の議論で閉じた。
 
-## Gates
+## Gates（実行結果）
 
-- round 82 の suite: 18 tests、すべて通る（140 秒、別プロセスで driver を再実行し byte 一致）。
-- round 80 の suite: 16 tests（別途）。
-- `tools/knowledge/check.py`: 実行結果は下に追記。
-- `tools/knowledge/build.py`: 既存の corpus エラーで `generated/` を再生成しない（従来どおり、
-  手で編集しない）。
+- round 82 の suite: **18 tests / 132.6 秒で全部通る**。うち 1 本は別プロセスで driver を
+  再実行し、artifact の byte 一致と「pin した artifact を上書きしないこと」を検査する。
+  `ResourceWarning`（file を閉じていない）もテスト側で直した。
+- round 80 のコードは未変更（`augment.py` は一次資料として触っていない）。round 81 の suite も
+  コード未変更で、当時 12/12。
+- `tools/knowledge/check.py`: **1,840 items、3,233 errors、66 warnings**。既存の corpus エラー
+  （`unknown artifact role` 323、`artifact requires a useful note` 230、壊れた local link など）で、
+  **K2099 / K2100 / K2101 / 本 round の実験ディレクトリを名指すエラーは 0 件**。
+- `tools/knowledge/build.py`: 既存エラーがあるため `generated/` を再生成しない（従来どおり）。
+  `git diff --exit-code -- README.md research/knowledge/generated` は clean。
+- `uv sync --locked`: 通る。
+- `tools/knowledge/tests` の discovery: 既知の重量 gate で、本 round でも完走させていない
+  （全 experiment の module を import する）。緑にならない理由は既存 corpus エラーで、
+  これは round 81 と同じ。ごまかさず記録する。
 - artifact: `output/characters.json` sha256 `511c7e03…`、2 回の実行で byte 一致、32,930 bytes。
 
 ## 引き継ぎ（未解決）
