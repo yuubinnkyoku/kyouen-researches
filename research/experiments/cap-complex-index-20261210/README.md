@@ -27,23 +27,30 @@ produce each other's answer:
 The lifting reaches `4 | k` (values `2, 2, 0, 0` at `p = 2, 3, 5, 7`) and the
 cube relation caps `k` at 12. So **`k = 12` and `iota = -1`**.
 
-The answer is then recomputed without dividing anything. The lift produces
+The lift also produces
 
     w = (z - delta(b))/12,
 
 an integral 2-cocycle whose class is the primitive generator; `w` takes values
-in `{-2,-1,0,1}` on 1,487 of the 3,240 triangles and has content 1. Its cube,
-evaluated directly by Alexander-Whitney against `[M]`,
+in `{-2,-1,0,1}` on 1,487 of the 3,240 triangles and has content 1. Evaluated
+directly by Alexander-Whitney against `[M]`,
 
-    <w^3, [M]> = -1,
+    <w^3, [M]> = -1.
 
-agrees with `-1728/12^3`. A wrong index would put the two computations in
-different places.
+**That is a consistency check, not an independent test of `k`.** For any
+integral `b` and any `k` dividing `z - delta(b)` entrywise, every term of
+`(z - delta b)^3 - z^3` carries a coboundary factor, and a coboundary pairs to
+zero against a cycle because `<delta(phi), C> = <phi, dC> = 0`. So
+`<w^3,[M]> = <z^3,[M]>/k^3` holds for *every* admissible `k`: had the ladder
+stopped at `k = 6`, the same check would have reported `-8` and passed. What it
+does catch is a `b` that leaves `z - delta(b)` indivisible, or a `w` that is not
+a cocycle. `k = 12` rests on the two bounds alone.
 
-The independence is of the *division*, not of the Alexander-Whitney product:
-both evaluations share that implementation, which round 73 pinned by the 3x3
-torus calibration (primitive pair `-1`, tripled pair `-9`) and by a Leibniz
-gate on a cochain that is not a cocycle.
+The two bounds are independent of each other, not of everything: the upper one
+reuses round 73's Alexander-Whitney implementation (pinned there by the 3x3
+torus calibration -- primitive pair `-1`, tripled pair `-9` -- and by a Leibniz
+gate on a cochain that is not a cocycle), and the lower one uses this round's
+lattice code (pinned against dense elimination and the torus fixtures).
 
 ## What it says
 
@@ -68,14 +75,16 @@ duality and `pi_1 = 1`).
 ## A negative result about witnesses
 
 When a lift fails, the solver returns a cochain `y` with `y^T delta = 0 (mod p)`
-and `<y,w> != 0`. That is a certificate only at `e = 0`, where `b = 0` and
-`<y,z> = <y,w>` exactly, so `[z] != 0` in `H^2(M;F_p)` and `p` does not divide
-`k`. For `e >= 1` the same `y` is a cycle only mod `p`, so `<y,delta(b)>` is
-divisible by `p` but not by `p^e`, and the identity `<y,z> = p^e <y,w>` fails.
-The round uses the cube relation for the upper bound for exactly this reason and
-reports the mod-`p` witnesses without promoting them. Concretely, the `p = 5`
-and `p = 7` witnesses *are* valid (they sit at `e = 0`, pairings `1` and `-13`),
-and the `p = 2, p = 3` ones are not.
+and `<y,w> != 0`. It is a 2-cycle only *mod p*, so `<y,delta(b)>` is divisible
+by `p` but not by `p^e`, and the integral identity `<y,z> = p^e <y,w>` -- which
+this round's first draft asserted -- **fails for `e >= 1`**.
+
+What the witness does establish is the mod-`p` statement, which is enough:
+`w` is not a coboundary over `F_p`, so `[z] = p^e [w]` with `[w] != 0` and
+`v_p(k) = e` exactly. At `e = 0` the two readings coincide (`b = 0`), which is
+why the `p = 5` and `p = 7` witnesses (pairings `1` and `-13`) are genuine
+certificates while the `p = 2, 3` ones are not integral pairings. The upper
+bound nevertheless comes from the cube relation, which needs no witness.
 
 ## Gates
 
@@ -84,10 +93,10 @@ and the `p = 2, p = 3` ones are not.
 | `f`-vector of `M` | `40,540,3240,9360,13824,10080,2880` |
 | `<z^3,[M]>` re-derived | `-1728` |
 | lifting | `v_2 = 2`, `v_3 = 1`, `v_5 = v_7 = 0`, each step an exact identity |
-| bounds | below `12`, above `12`, so `k = 12` |
+| bounds | below `12`, above `12`, asserted equal |
 | combined lift `z - delta(b) = 12 w` | verified entry by entry |
 | `w` a cocycle | 9,360 of 9,360 4-faces |
-| `<w^3,[M]>` recomputed | `-1` |
+| `<w^3,[M]>` recomputed | `-1`, a consistency check only (any admissible `k` gives `D/k^3`) |
 | contents | `z` content 1, `w` content 1 |
 | `k(z + delta(1))` | `12` (a coboundary must not move it) |
 | `k(2z)`, `k(3z)` | `24`, `36` |
@@ -95,7 +104,7 @@ and the `p = 2, p = 3` ones are not.
 | `partial Delta^4` | an exact cocycle meets no witness (no index is reported) |
 | solver | matches dense elimination on 160 random systems, `p <= 7` |
 | Betti over `F_p` | CP^3 pattern for all 25 primes `<= 97` |
-| tests | 21 pass |
+| tests | 22 pass |
 | artifact | `output/index.json`, internal sha256 `9a32376b...`, byte identical over two runs |
 
 ## Files
@@ -105,7 +114,7 @@ and the `p = 2, p = 3` ones are not.
 - `run.py` — the round-73 pipeline re-run (so the two rounds can disagree), the
   two bounds, the combined lift, the primitive generator, and its cube.
 - `betti.py` — the Betti numbers of `M` over `F_p` for `p <= 97`.
-- `test_index.py` — 21 tests: the solver against dense elimination, the torus
+- `test_index.py` — 22 tests: the solver against dense elimination, the torus
   fixtures, the exact-cocycle refusal, the node numbers, and a narrow-bound test
   that shows the lifting under-reports if the bound is too small.
 - `output/index.json`, `output/index.sha256`, `output/betti.json` — the artifacts.

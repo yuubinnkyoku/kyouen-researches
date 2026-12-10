@@ -14,15 +14,20 @@ Both descriptions are used here.  ``index_valuation`` computes the largest
 ``e`` with ``p^e | k`` by p-adic lifting: if ``z - delta(b) = p^e w`` then
 ``p^{e+1} | k`` exactly when ``w`` is a coboundary mod p, which is one sparse
 solve of ``delta(b') = w (mod p)``.  When the solve fails, the solver returns a
-*witness*: a cochain ``y`` with ``y^T delta = 0`` and ``<y, w> != 0 (mod p)``.
-Such a ``y`` is a 2-cycle, and ``<y, z> = p^e <y, w>``, so
+*witness*: a cochain ``y`` with ``y^T delta = 0 (mod p)`` and
+``<y, w> != 0 (mod p)``.
 
-    <y, z> is not divisible by p^{e+1},
+``y`` is a 2-cycle only *mod p*, so it does **not** give the integral identity
+``<y, z> = p^e <y, w>`` for ``e >= 1``: ``<y, delta(b)>`` is divisible by ``p``
+but not by ``p^e``.  What the witness does establish is the mod-p statement,
+and that is exactly enough: ``w`` is not a coboundary over ``F_p``, so
+``[z] = p^e [w]`` with ``[w] != 0`` and ``v_p(k) = e`` exactly.  (At ``e = 0``,
+where ``b = 0``, the two readings coincide and the witness is an integral
+certificate as well.)
 
-which certifies the failure of the lift by one exact integer identity, with no
-appeal to the solver.  Every statement this module makes is therefore
-checkable in exact arithmetic; the solver is only used to *find* the
-certificates.
+The lift itself is checked by ``exact_check``: ``z - delta(b) = p^e residual``
+as an integer identity over every entry.  The witness is only used to *find*
+where the ladder stops.
 
 Calibration is mandatory and lives in the caller: ``Z/p`` elimination is
 checked against dense fraction-free elimination, the lift is checked against

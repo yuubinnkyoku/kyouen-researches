@@ -16,22 +16,35 @@ producing the other's answer:
   * UPPER bound, from the top class.  `[z^3] = k^3 [a^3]`, so
     `<z^3,[M]> = k^3 * iota` with `iota = <a^3,[M]>` an integer.  Hence
     `k^3 | 1728`, hence `k | 12`.  This is a statement about the *top*
-    self-intersection, computed by a completely different pipeline (the
-    Alexander-Whitney cube and the fundamental cycle).
+    self-intersection, computed by the Alexander-Whitney cube and the
+    fundamental cycle -- independent of the lattice and lifting code, but
+    reusing round 73's product implementation.
 
 The lifting reaches `4 | k` and `3 | k`; the cube relation caps `k` at 12; so
 `k = 12` and `iota = -1728/1728 = -1`.
 
-That answer is then checked a second time without dividing anything: the lift
-produces `w = (z - delta(b))/12`, an integral 2-cocycle whose class is
-primitive, and `w^3` evaluated directly by Alexander-Whitney must give the same
-`iota`.  A wrong index would make the two disagree.
+Two follow-up checks, both weaker than they look.
 
-A **negative** note that this round had to accept: the mod-p witness returned
-when a lift fails is a 2-cycle only *mod p*.  `<y, delta(b)>` is then divisible
-by `p` but not by `p^e`, so `<y,z> = p^e <y,w>` fails as an identity for
-`e >= 2`.  The witness therefore certifies only the `e = 0` failure and is
-reported, not used: the upper bound comes from the cube relation alone.
+First, the lift also produces `w = (z - delta(b))/12`, an integral 2-cocycle
+whose class is primitive, and `<w^3,[M]>` evaluated directly by
+Alexander-Whitney gives `-1`.  That is a **consistency check, not an
+independent test of the index**: for any integral `b` and any `k` dividing
+`z - delta(b)` entrywise,
+
+    (z - delta b)^3 = z^3 + (terms carrying a delta factor),
+
+and a term with a coboundary factor pairs to zero against a cycle, because
+`<delta(phi), C> = <phi, dC> = 0`.  So `<w^3,[M]> = <z^3,[M]>/k^3` holds for
+*every* admissible `k`: had the ladder stopped at `k = 6`, this check would
+have reported `-8` and passed.  What it does catch is a `b` that leaves
+`z - delta(b)` indivisible, or a `w` that is not a cocycle.
+
+Second, a **negative** note: the mod-p witness returned when a lift fails is a
+2-cycle only *mod p*, so `<y, delta(b)>` is divisible by `p` but not by `p^e`,
+and the integral identity `<y,z> = p^e <y,w>` fails for `e >= 1`.  What the
+witness does establish is the mod-p statement: `w` is not a coboundary over
+`F_p`, so `[z] = p^e [w]` with `[w] != 0`, and `v_p(k) = e` exactly.  The
+upper bound still comes from the cube relation, which needs no witness.
 
 Run: python run.py
 """
@@ -195,10 +208,12 @@ def main():
     assert cube_root ** 3 == abs(D), ("D is not a cube", D)
     k_high = cube_root
     report["index_upper_bound_from_cube"] = k_high
-    assert k_high % k_low == 0, ("the two bounds disagree", k_low, k_high)
+    assert k_low == k_high, ("the two bounds disagree", k_low, k_high)
     k = k_low
     report["index"] = k
-    iota = D // (k ** 3)
+    quotient, remainder = divmod(D, k ** 3)
+    assert remainder == 0, ("k^3 does not divide D", k, D, remainder)
+    iota = quotient
     report["iota"] = iota
     report["k_cubed"] = k ** 3
 
@@ -223,7 +238,10 @@ def main():
     bad = {f: v for f, v in dw.items() if v}
     assert not bad, ("w is not a cocycle", len(bad))
 
-    # ---- the independent second computation of iota
+    # ---- <w^3,[M]>: a consistency check, NOT an independent test of k.
+    # Any term of (z - delta b)^3 - z^3 carries a delta factor and pairs to
+    # zero against the cycle [M], so this identity holds for every k that
+    # divides z - delta(b) entrywise; a wrong k would not be caught here.
     D_w = PREV.evaluate(PREV.aw_cube_on(faces[6], wcoch), built["sign"])
     report["D_of_w"] = D_w
     assert D_w == iota, ("<w^3,[M]> disagrees with D/k^3", D_w, iota)
@@ -257,11 +275,9 @@ def main():
     text = json.dumps(report, sort_keys=True, indent=2)
     digest = hashlib.sha256(text.encode()).hexdigest()
     report["artifact_sha256"] = digest
-    with open(os.path.join(OUT, "index.json"), "w", encoding="utf-8", newline="
-") as fh:
+    with open(os.path.join(OUT, "index.json"), "w", encoding="utf-8", newline="\n") as fh:
         fh.write(json.dumps(report, sort_keys=True, indent=2) + "\n")
-    with open(os.path.join(OUT, "index.sha256"), "w", encoding="utf-8", newline="
-") as fh:
+    with open(os.path.join(OUT, "index.sha256"), "w", encoding="utf-8", newline="\n") as fh:
         fh.write(digest + "\n")
 
     for key in ("D", "index_lower_bound", "index_upper_bound_from_cube", "index",

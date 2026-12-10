@@ -36,16 +36,16 @@ relations:
 artifacts:
 - path: research/experiments/cap-complex-index-20261210/lattice.py
   role: solver
-  note: "F_p 疎消去・後退代入・witness 構成・p 進ラダー・厳密恒等式チェック。witness は mod p の閉鎖列にすぎず e ≥ 1 では証明にならないことを docstring に明記"
+  note: "F_p 疎消去・後退代入・witness 構成・p 進ラダー・厳密恒等式チェック（exact_check）。各段の持ち上げは 3,240 成分の整恒等式として検証し、12 での合成は成分ごとの % k 検査で確認する（別経路）。witness は mod p の閉鎖列にすぎないことを docstring に明記"
 - path: research/experiments/cap-complex-index-20261210/run.py
   role: solver
-  note: "K2065 のパイプラインを再実行して z と D = -1728 を再導出し、下界（持ち上げ）と上界（立方関係）を突き合わせ、原始生成元 w と ⟨w³,[M]⟩ を計算。output/index.json を書く"
+  note: "K2065 のパイプラインを再実行して z と D = -1728 を再導出し、下界（持ち上げ）と上界（立方関係）が一致することを assert し（片方が他方を割るだけでは通さない）、原始生成元 w と ⟨w³,[M]⟩ を計算。output/index.json を書く"
 - path: research/experiments/cap-complex-index-20261210/betti.py
   role: solver
   note: "M の δ_k 行列の F_p 階数を全次数で計算し β(M;F_p) を出す。output/betti.json"
 - path: research/experiments/cap-complex-index-20261210/test_index.py
   role: verifier
-  note: "21 テスト。密消去との一致（160 乱択系）、トーラス較正（指数 1, 3, 4, 6）、∂Δ⁴ の完全コサイクル拒否、狭い bound が指数を過小報告することの検出、本項の数値と sha256"
+  note: "22 テスト。密消去との一致（160 乱択系）、トーラス較正（指数 1, 3, 4, 6）、∂Δ⁴ の完全コサイクル拒否、狭い bound が指数を過小報告することの検出、本項の数値を artifact ではなくその場で再計算して照合し、⟨w³,[M]⟩ が k = 6 でも通る整合性検査にすぎないことを固定、最後に sha256"
 - path: research/experiments/cap-complex-index-20261210/output/index.json
   role: data
   note: "D、下界・上界・指数、p 進付値、合成持ち上げ、w の値と内容・台、⟨w³,[M]⟩、不変性とスケーリング、判定。内部ダイジェスト 9a32376b…、2 回連続実行で byte 一致"
@@ -65,11 +65,15 @@ artifacts:
    `k³·ι = -1728`、`ι` は整数だから `k³ | 1728`、すなわち `k | 12`。
    両者が一致して `k = 12`。上界は Alexander–Whitney 立方と基本類だけを使い、
    持ち上げには一切依存しない。
-3. **割り算を経由しない再計算。** 持ち上げが与える `w = (z - δb)/12` は
+3. **原始生成元の構成。** 持ち上げが与える `w = (z - δb)/12` は
    **整 2-コサイクル**（`δw = 0` を 9,360 個の 4-面で検証）で、その類は原始生成元 `a`。
    `w` は 3,240 個の三角形のうち 1,487 個で値 `{-2,-1,0,1}` をとり内容 1。
    `w³` を Alexander–Whitney で直接評価すると `⟨w³,[M]⟩ = -1`。
-   `-1728/12³` と独立に一致する。
+   ただしこれは**指数 `k` の独立検証ではない**：任意の整 `b` と、`z - δb` を成分ごとに
+   割る任意の `k` について `(z - δb)³ - z³` の各項は δ 因子を持ち、コバウンダリはサイクル
+   と 0 で交わる（`⟨δφ,C⟩ = ⟨φ,∂C⟩ = 0`）。よって `⟨w³,[M]⟩ = ⟨z³,[M]⟩/k³` は
+   **どの許容 `k` でも**成り立ち、`k = 6` で止まっていれば `-8` を返して通過していた。
+   この検査が捕まえるのは「`z - δb` が割り切れない `b`」と「コサイクルでない `w`」だけである。
 4. **帰結。** `⟨a³,[M]⟩ = -1` から
    - `a²` は `H^4(M;Z)` の生成元：`a² = m·b` なら `a³ = m·(a·b)` で
      `-1 = m·⟨a·b,[M]⟩`、よって `m = ±1`。偶数次数の整係数環は `Z[a]/(a⁴)`。
@@ -83,16 +87,20 @@ artifacts:
 
 ## 方法について
 
-この Round の要点は「両側から挟む」ことにある。下界（持ち上げ）と上界（立方関係）は
-別のコード・別の数学から出ていて、互いの答えを出力できない。片方だけでは
-`k` の候補集合しか得られない（K2065 はそこで止まった）。
+この Round の要点は「両側から挟む」ことにある。下界（格子の持ち上げ）と上界（最高次の
+自己交点数）は別のコード・別の数学から出ていて、互いの答えを出力できない。片方だけでは
+`k` の候補集合しか得られない（K2065 はそこで止まった）。上界は K2065 の
+Alexander–Whitney 実装を再利用するので、独立なのは格子側であって AW 側ではない。
 
 **否定的な副産物。** 持ち上げが失敗したとき solver が返す `y` は
 `y^T δ ≡ 0 (mod p)` を満たすだけで、**整 2-サイクルではない**。したがって
-`⟨y, δb⟩` は `p` で割れるが `p^e` では割れず、`⟨y,z⟩ = p^e⟨y,w⟩` は `e ≥ 2` で
-成り立たない。witness が証明になるのは `e = 0`（`b = 0` のとき）だけで、
-実際 `p = 5, 7` の witness（pairing `1`, `-13`）は有効、`p = 2, 3` のものは無効。
-本項の上界はこの理由で立方関係から取っている。
+`⟨y, δb⟩` は `p` で割れるが `p^e` では割れず、整係数の等式 `⟨y,z⟩ = p^e⟨y,w⟩` は
+`e ≥ 1` で成り立たない（当初この等式を主張していたが誤り）。
+ただし witness が `e ≥ 1` で示すのは mod `p` の命題で、それで十分である：
+`w` が `F_p` 上のコバウンダリでないことから `[z] = p^e[w]`、`[w] ≠ 0`、すなわち
+`v_p(k) = e` がちょうど従う。`e = 0`（`b = 0`）では両者は一致するので、
+`p = 5, 7` の witness（pairing `1`, `-13`）は整係数の証明にもなる。
+上界はどちらにせよ立方関係から取っており、witness を必要としない。
 
 ## 較正
 
@@ -120,7 +128,7 @@ artifacts:
 cd research/experiments/cap-complex-index-20261210
 python run.py                       # output/index.json, 2 回連続で byte 一致
 python betti.py 97                  # output/betti.json, 全 25 素数で CP³ 型
-python -m unittest test_index       # 21 tests
+python -m unittest test_index       # 22 tests
 ```
 
 artifact は `output/index.json`（内部ダイジェスト `9a32376b…`）と `output/betti.json`。

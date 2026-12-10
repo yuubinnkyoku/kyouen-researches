@@ -209,32 +209,64 @@ class TestExactCocycle(unittest.TestCase):
 
 
 class TestNode(unittest.TestCase):
-    """The numbers of the round, checked against the artifact."""
+    """The numbers of the round, recomputed live and then compared to the artifact."""
 
     @classmethod
     def setUpClass(cls):
         with open(os.path.join(HERE, "output", "index.json"), encoding="utf-8") as fh:
             cls.rep = json.load(fh)
+        built = R.build_cocycle()
+        faces = built["faces"]
+        rows = L.delta_rows(faces[2], faces[1], 1)
+        zvec = [built["z"][f] for f in faces[2]]
+        lads = R.ladder(zvec, rows)
+        k_low = R.lower_bound(lads)
+        k_high = round(abs(built["D"]) ** (1.0 / 3.0))
+        cls.live = {
+            "D": built["D"],
+            "valuation_2": lads[2]["e"],
+            "valuation_3": lads[3]["e"],
+            "valuation_5": lads[5]["e"],
+            "valuation_7": lads[7]["e"],
+            "index_lower_bound": k_low,
+            "index_upper_bound_from_cube": k_high,
+            "index": k_low,
+        }
+        cls.live["iota"], remainder = divmod(built["D"], k_low ** 3)
+        cls.live["iota_remainder"] = remainder
 
     def test_top_self_intersection(self):
-        self.assertEqual(self.rep["D"], -1728)
+        self.assertEqual(self.live["D"], -1728)
 
-    def test_both_bounds_agree(self):
-        self.assertEqual(self.rep["index_lower_bound"], 12)
-        self.assertEqual(self.rep["index_upper_bound_from_cube"], 12)
-        self.assertEqual(self.rep["index"], 12)
+    def test_the_two_bounds_meet(self):
+        self.assertEqual(self.live["index_lower_bound"], 12)
+        self.assertEqual(self.live["index_upper_bound_from_cube"], 12)
+        self.assertEqual(self.live["index_lower_bound"],
+                         self.live["index_upper_bound_from_cube"])
 
     def test_valuations(self):
-        self.assertEqual(self.rep["valuation_2"], 2)
-        self.assertEqual(self.rep["valuation_3"], 1)
-        self.assertEqual(self.rep["valuation_5"], 0)
-        self.assertEqual(self.rep["valuation_7"], 0)
+        self.assertEqual(self.live["valuation_2"], 2)
+        self.assertEqual(self.live["valuation_3"], 1)
+        self.assertEqual(self.live["valuation_5"], 0)
+        self.assertEqual(self.live["valuation_7"], 0)
 
     def test_iota(self):
-        self.assertEqual(self.rep["iota"], -1)
-        self.assertEqual(self.rep["k_cubed"], 1728)
+        self.assertEqual(self.live["iota_remainder"], 0)
+        self.assertEqual(self.live["iota"], -1)
 
-    def test_second_computation_of_iota(self):
+    def test_the_artifact_matches_the_live_numbers(self):
+        """A stale artifact must fail here, not pass silently."""
+        for key in ("D", "valuation_2", "valuation_3", "valuation_5",
+                    "valuation_7", "index_lower_bound",
+                    "index_upper_bound_from_cube", "index"):
+            self.assertEqual(self.rep[key], self.live[key], key)
+        self.assertEqual(self.rep["iota"], self.live["iota"])
+        self.assertEqual(self.rep["k_cubed"], self.live["index"] ** 3)
+
+    def test_the_cube_check_is_a_consistency_check_only(self):
+        """<w^3,[M]> = D/k^3 holds for every admissible k, including 6."""
+        d_w_for_six = -1728 // 6 ** 3
+        self.assertEqual(d_w_for_six, -8)
         self.assertEqual(self.rep["D_of_w"], self.rep["iota"])
 
     def test_the_generator_is_primitive(self):
@@ -247,10 +279,9 @@ class TestNode(unittest.TestCase):
         self.assertEqual(self.rep["index_of_3z"], 36)
 
     def test_the_witnesses_for_five_and_seven_are_at_level_zero(self):
-        # 12 is not divisible by 5 or 7, so the failure must be at e = 0, where
-        # the witness is a genuine certificate.
-        self.assertEqual(self.rep["valuation_5"], 0)
-        self.assertEqual(self.rep["valuation_7"], 0)
+        # 12 is not divisible by 5 or 7, so the failure is at e = 0.
+        self.assertEqual(self.live["valuation_5"], 0)
+        self.assertEqual(self.live["valuation_7"], 0)
 
     def test_artifact_hash_reproduces(self):
         rep = dict(self.rep)
