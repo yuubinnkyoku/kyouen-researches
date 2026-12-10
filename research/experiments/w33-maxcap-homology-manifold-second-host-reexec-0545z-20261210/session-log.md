@@ -49,4 +49,12 @@ bound 20,432 unchanged, E14_TOTAL_BAD=0).
 
 Post-push fetch-back verification (filled after push)
 ----------------------------------------------------
-(to be filled after push)
+Commit 42c259dc fetched back (12 files: 11 kit files + research/log entry) and
+compared byte-exact against the local staged originals:
+
+- 12/12 MATCH, no repair needed. All output pins verified on the repo bytes:
+  run_main.log ce9f0ea5... (run1 == run2), links.json 8ba562fa... (run1 == run2
+  == target-kit published artifact), unittest.log 2b96fe34.../c26f1696... as
+  disclosed. README/MANIFEST/session-log/verify files and the log entry all
+  byte-exact. All files <10 KB, so the chunked-push protocol was not required
+  here; the fetch-back gate confirms the small-file path landed complete.
