@@ -1,0 +1,7 @@
+determinism check: e11 second-host re-exec
+run1 sha256: c3e86188796b14e0cf49bf84a7c5b74b59e50053c68673fbcab2e9b8fe80fd10
+run2 sha256: c3e86188796b14e0cf49bf84a7c5b74b59e50053c68673fbcab2e9b8fe80fd10
+cmp run1 run2: identical
+published run1/run2 pin (e11 MANIFEST): c3e86188796b14e0cf49bf84a7c5b74b59e50053c68673fbcab2e9b8fe80fd10
+MATCH: run1==run2==published byte-identical
+node v22.23.5
