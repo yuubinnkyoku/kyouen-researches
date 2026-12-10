@@ -1,5 +1,5 @@
 ---
-id: K2063
+id: K2065
 title: "最大 cap 複体 M(W(3,3)) の整係数 2-コサイクルは向き twist 付きでしか不変でなく、その空間は 1 次元で値 ±1, ±3 をとり、⟨z³,[M]⟩ = -1728 = -12³ を与える。z = k·a の指数 k は偶数かつ |G| を割るので |ι| ∈ {216, 27, 8, 1} に絞られ、CP³ を与えるのは k = 12 のみ"
 kind: computation
 status: computed
@@ -28,9 +28,15 @@ relations:
   target: K2059
   note: "π₁(M) = 1 と H_2 = π_2 = Z。H^2(M;Z) = Hom(H_2,Z) = Z が a の存在と |ι| の一意性の根拠。"
 artifacts:
-- research/experiments/cap-complex-degree-obstruction-20261210/run.py
-- research/experiments/cap-complex-degree-obstruction-20261210/test_degree.py
-- research/experiments/cap-complex-degree-obstruction-20261210/output/degree.json
+- path: research/experiments/cap-complex-degree-obstruction-20261210/run.py
+  role: solver
+  note: "盤の構成、向き符号、twist 付き不変解、Alexander-Whitney 積、基本類、トーラス較正。output/degree.json を書く"
+- path: research/experiments/cap-complex-degree-obstruction-20261210/test_degree.py
+  role: verifier
+  note: "19 テスト。RP^2 の非向き付け拒否、∂Δ⁴ 上の δ²=0 と Leibniz 則、次数付き可換性、トーラス較正（原始対 ±1・3 倍対 ±9・比 9）、零空間、artifact の数値と sha256"
+- path: research/experiments/cap-complex-degree-obstruction-20261210/output/degree.json
+  role: data
+  note: "f-vector、面軌道、不変コサイクル空間の次元と値、D とコバウンダリずらし・符号反転、較正、k の候補と |ι| の候補。canonical JSON、内部ダイジェスト 6819cf29…、ファイル sha256 78cace9c…、2 回連続実行で byte 一致"
 ---
 
 ## 主張
