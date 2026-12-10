@@ -139,6 +139,8 @@ class TestCensusOnHandComplexes(unittest.TestCase):
                          [1, 0, 0, 0, 0, 0, 1])
         _, broken = L.link_census(facets[:-1])
         self.assertEqual({f["size"] for f in broken}, {1, 2, 3, 4, 5, 6})
+        # the 126 nonempty proper sub-faces of the deleted facet, one failure each
+        self.assertEqual(len(broken), 126)
 
     def test_lower_dimensional_facet_breaks_purity(self):
         # a triangle plus a free edge sharing vertex 0: both are facets, and the

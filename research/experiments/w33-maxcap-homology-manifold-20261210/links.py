@@ -27,8 +27,9 @@ part of the criterion -- two disjoint copies of a manifold pass every link -- so
 `beta_0 = 1` is checked separately.
 
 Every link here is small: the largest is the link of a vertex, with 4,950 faces
-in `M` and 4,959 in `Delta`.  All 39,964 of them are computed exactly, and the
-check is a proof for this complex rather than evidence.
+in `M` and 4,959 in `Delta`.  Every face of both complexes is
+computed -- 39,964 links for `M`, 40,054 for `Delta` -- and the check is a proof
+for this complex rather than evidence.
 
 The answer is yes for `M(W(3,3))` and no for the other seven complexes, and the
 `Delta` complex of the same board fails at exactly 1030 faces: the 940 proper
