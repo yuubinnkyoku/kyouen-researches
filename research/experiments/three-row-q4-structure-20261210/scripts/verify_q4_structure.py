@@ -194,6 +194,49 @@ def T211_template(m):
     return tot
 
 
+def template_parity_lemma(templates):
+    """Lemma: for 2V^2 = U^2+W^2+8, all three chords have the same parity
+    (mod 2: U^2+W^2 = 0 => U = W (mod 2); mod 4/8 then forces V too)."""
+    for (U, V, W) in templates:
+        if U % 2 != W % 2 or V % 2 != U % 2:
+            return False
+    return True
+
+
+def T211_small_templates(m, maxfrac=0.5):
+    """Contribution to T211 from templates with max chord <= maxfrac*m.
+    Lower-bound engine for the unconditional Omega(m^2): per template,
+    each doubled row r contributes n_c*n_d >= 4 on the u-range
+    [max chord, 2m-2-max chord] (both mirror points in range, parity
+    automatic by the parity lemma)."""
+    B = 2 * m - 2
+    M = int(maxfrac * m)
+    tot = 0
+    for (U, V, W) in enumerate_templates(m):
+        chords = (U, V, W)
+        if max(chords) > M:
+            continue
+        for r in range(3):
+            v = chords[r]
+            if v == 0 or v > m - 1:
+                continue
+            s, t = sorted([i for i in range(3) if i != r])
+            w, z = chords[s], chords[t]
+            hi = min(B - max(chords), B - v)
+            for u in range(v, hi + 1, 2):
+                nc = nd = 0
+                for sg in ((1,) if w == 0 else (1, -1)):
+                    e = u - sg * w
+                    if 0 <= e <= B and e % 2 == 0:
+                        nc += 1
+                for sg in ((1,) if z == 0 else (1, -1)):
+                    e = u - sg * z
+                    if 0 <= e <= B and e % 2 == 0:
+                        nd += 1
+                tot += nc * nd
+    return tot
+
+
 def main():
     out_path = sys.argv[1]
     checks = {}
@@ -288,16 +331,39 @@ def main():
     print(f"Q6 m={m}: max T22-circles through a point = {maxthr} <= {bound}: {q6_ok}; "
           f"blocking set >= {block_lb} = Omega(m)", flush=True)
 
+    # Q7: parity lemma + unconditional Omega(m^2) lower bound on T211
+    tmpls = enumerate_templates(400)
+    checks["Q7a_parity_lemma_m400"] = template_parity_lemma(tmpls)
+    q7_rows = []
+    q7_ok = True
+    for m in [200, 400, 800]:
+        small = T211_small_templates(m)
+        lb = 0.2 * m * m
+        ok7 = small >= lb
+        q7_ok = q7_ok and ok7
+        q7_rows.append(dict(m=m, T211_small=small, small_over_m2=small / m ** 2,
+                            lb=lb, ok=ok7))
+        print(f"Q7 m={m}: T211(small templates)={small} = {small/m**2:.3f}m^2 "
+              f">= {lb}: {ok7}", flush=True)
+    checks["Q7b_t211_omega_m2"] = q7_ok
+
     ok = all(checks.values())
     out = {
         "claim": ("3xm q=4: A4(m) = T22 + T211 (shape identity); T22 exact "
                   "quasi-polynomial m^3/2-3m^2/4+m-(3/4)(m mod 2); T211 reduces to "
                   "the q=5 template equation 2V^2=U^2+W^2+8 and is O(m^2) "
                   "unconditionally via K2051 supply bound; hence "
-                  "A4(m)/m^3 -> 1/2 UNCONDITIONALLY. Conjecture: T211/m^2 -> c211."),
+                  "A4(m)/m^3 -> 1/2 and A4 = m^3/2 + Theta(m^2) UNCONDITIONALLY "
+                  "(T211 = Theta(m^2): upper via K2051 supply bound, lower via "
+                  "K2051 lower bound S(N) >= 0.0936N transferred to templates "
+                  "with max chord <= m/2, each contributing >= 4 per u on a "
+                  "range of length ~m/2 per doubled row; parity lemma: all "
+                  "three chords of 2V^2=U^2+W^2+8 have the same parity). "
+                  "Conjecture: T211/m^2 -> c211 ~ 3.34."),
         "checks": checks,
         "q1_rows": q1_rows,
         "q2_rows": q2_rows,
+        "q7_rows": q7_rows,
         "series": series,
         "blocking": {"m": m, "max_through_point": maxthr,
                      "point_bound": bound, "blocking_lower_bound": block_lb},

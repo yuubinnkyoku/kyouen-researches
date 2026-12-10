@@ -1,12 +1,14 @@
 {
- "claim": "3xm q=4: A4(m) = T22 + T211 (shape identity); T22 exact quasi-polynomial m^3/2-3m^2/4+m-(3/4)(m mod 2); T211 reduces to the q=5 template equation 2V^2=U^2+W^2+8 and is O(m^2) unconditionally via K2051 supply bound; hence A4(m)/m^3 -> 1/2 UNCONDITIONALLY. Conjecture: T211/m^2 -> c211.",
+ "claim": "3xm q=4: A4(m) = T22 + T211 (shape identity); T22 exact quasi-polynomial m^3/2-3m^2/4+m-(3/4)(m mod 2); T211 reduces to the q=5 template equation 2V^2=U^2+W^2+8 and is O(m^2) unconditionally via K2051 supply bound; hence A4(m)/m^3 -> 1/2 and A4 = m^3/2 + Theta(m^2) UNCONDITIONALLY (T211 = Theta(m^2): upper via K2051 supply bound, lower via K2051 lower bound S(N) >= 0.0936N transferred to templates with max chord <= m/2, each contributing >= 4 per u on a range of length ~m/2 per doubled row; parity lemma: all three chords of 2V^2=U^2+W^2+8 have the same parity). Conjecture: T211/m^2 -> c211 ~ 3.34.",
  "checks": {
   "Q1_identity_vs_brute_m4_14": true,
   "Q2_crosslane_N5_N5c_N6c": true,
   "Q3_template_eq_direct_m4_40": true,
   "Q4_t22_quasi_m1_300": true,
   "Q5_A4_over_m3_to_half": true,
-  "Q6_blocking_point_max": true
+  "Q6_blocking_point_max": true,
+  "Q7a_parity_lemma_m400": true,
+  "Q7b_t211_omega_m2": true
  },
  "q1_rows": [
   {
@@ -190,6 +192,29 @@
    "ok": true
   }
  ],
+ "q7_rows": [
+  {
+   "m": 200,
+   "T211_small": 88804,
+   "small_over_m2": 2.2201,
+   "lb": 8000.0,
+   "ok": true
+  },
+  {
+   "m": 400,
+   "T211_small": 344346,
+   "small_over_m2": 2.1521625,
+   "lb": 32000.0,
+   "ok": true
+  },
+  {
+   "m": 800,
+   "T211_small": 1453596,
+   "small_over_m2": 2.27124375,
+   "lb": 128000.0,
+   "ok": true
+  }
+ ],
  "series": [
   {
    "m": 50,
@@ -256,7 +281,7 @@
   }
  ],
  "blocking": {
-  "m": 60,
+  "m": 800,
   "max_through_point": 2612,
   "point_bound": 3540,
   "blocking_lower_bound": 29
