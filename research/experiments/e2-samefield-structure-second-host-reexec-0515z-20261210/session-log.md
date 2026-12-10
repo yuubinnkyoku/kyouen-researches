@@ -70,10 +70,18 @@ node quartet_products.js                         # exit 0
 `file_system.read_file → github_app.push_files` のゼロ転写経路で 14 ファイルを 1 コミットで
 main に直接反映 (branch/PR なし・AGENTS.md 規約どおり)。
 
-## S5: fetch-back 検証 (出版後)
+## S5: fetch-back 検証 (出版後・2026-12-10T05:15Z)
 
-push コミットの全 14 ファイルを GitHub コネクタで再取得し byte-exact 照合
-(結果は本セッションログの追記と MANIFEST repin の fixup コミットで反映)。
+push コミット 0cb74ade (2026-12-10T05:12Z 頃) の全 14 ファイルを GitHub コネクタで
+再取得し byte-exact 照合:
+
+- **fetch-back 14/14 byte-exact MATCH** (cmp 全件一致・出版原盤と完全同一)。
+- 特記事項: `scripts/e2_branch_table_1m.log` は LF 復元版 (sha256 3a64309f… に直接一致)
+  を出版したため、本キットの repo コピーは K1944 元キットの repo コピー (末尾 LF 欠損・
+  +LF 則) と異なるバイト列で、**K1944 の MANIFEST ピンに直接一致する初の repo 正本**
+  となった (監査者は本キットのコピーを hash すれば +LF 操作なしでピン一致する)。
+- 出版直前の main HEAD は cdafd42b (04:52:52Z・本セッションの fixup) で不変・
+  e2-samefield-structure 再実行の並走出版なし。
 
 ## 開示
 
