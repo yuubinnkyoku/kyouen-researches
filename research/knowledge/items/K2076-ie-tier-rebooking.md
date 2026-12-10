@@ -4,7 +4,7 @@ kind: proposition
 date: 2026-12-10
 experiment: research/experiments/three-row-q4-template-equation-20261210/
 topics: [rectangles, generalization, q4, asymptotics, inclusion-exclusion, verification, erratum, integer-theory]
-aliases: [IE tier rebooking, delta3 tier structure, t-block weight 108/m^5, second tier 1666.96, third tier 80572, turnaround m*=77-82, (0,3,3) exact 18/m^3, big-union classes 59200/m^4, profile classes |u|=5..9, erratum K2071 weight, erratum K2074/K2075 tier constant, (1,2,3) m^-4 tier ~90/m^4 amend, big-class m^-3 tightened 0..350 (m=32), count-side 2-term fits, m=32 extension C1x/C2x, t-block 1667 confirmed at m=32, t-block trajectory 2160(A+C)/(m-1)^2, upturn at m=34 span-33 inflow, A/m^2 -> beta/2, C-side slower convergence, trajectory to m=10^6 gap 0.04, k-table s(k)=hD[k], T6g, (1,2,3) comp1 exactness theorem, counter123 4-branch driver, per-U triple = 1, T(1,2,3) = sum n(s)(m-s), (1,2,3) span table m<=26, T6h, (1,2,3) 3-system Diophantine characterization, system III = template surface, span inflow 47/51/54, next inflow 102/123, T6i]
+aliases: [IE tier rebooking, delta3 tier structure, t-block weight 108/m^5, second tier 1666.96, third tier 80572, turnaround m*=77-82, (0,3,3) exact 18/m^3, big-union classes 59200/m^4, profile classes |u|=5..9, erratum K2071 weight, erratum K2074/K2075 tier constant, (1,2,3) m^-4 tier ~90/m^4 amend, big-class m^-3 tightened 0..350 (m=32), count-side 2-term fits, m=32 extension C1x/C2x, t-block 1667 confirmed at m=32, t-block trajectory 2160(A+C)/(m-1)^2, upturn at m=34 span-33 inflow, A/m^2 -> beta/2, C-side slower convergence, trajectory to m=10^6 gap 0.04, k-table s(k)=hD[k], T6g, (1,2,3) comp1 exactness theorem, counter123 4-branch driver, per-U triple = 1, T(1,2,3) = sum n(s)(m-s), (1,2,3) span table m<=26, T6h, (1,2,3) 3-system Diophantine characterization, system III = template surface, span inflow 47/51/54, next inflow 102/123, T6i, divisor parametrization, 8 infinite families A-H, span table m<=30000, sys2 spans subset of sys1, T6j]
 relations:
 - type: extends
   target: K2066
@@ -379,6 +379,66 @@ K2066 の weight-assembly 恒等式と完全プロファイルデータ（m=4..2
      - m = 100 直接検証は残務（counter123.js m = 7..100 実行は
        2026-12-10 の環境リセットで m ≈ 72 まで進行後に消失・
        同日再開・完了後にアメンド 11 で回収）。
+11. **T6j（(1,2,3) 族の因数分解パラメトライゼーションと 8 族完全分解・
+     gen123.js / fam123.js）**:
+     - **因数分解パラメトライゼーション（代数・無条件）**: 原子 1 の
+       s-二次方程式の判別式条件は因数分解条件に厳密化される: 系 I は
+       A = x−3z として (A−w)(A+w) = 8(z²+1)、系 II は A = x+3z と
+       して同一の式、系 III は (w−x)(w+x) = z²+4。A と w は常に同奇偶
+       （A²−w² が偶・奇偶が逆なら奇）なので d = (A−w)/2・
+       e = (A+w)/2 とおくと de = 2(z²+1)（系 I/II）であり、各 z に
+       対する原子 1 解集合は有限・2(z²+1)（系 III は z²+4）の約数対
+       で完全にパラメトライズされる（系 I/II: 正の約数対 d ≤ e から
+       A ∈ {±(d+e)}・x = A ± 3z・s = (x+z±(e−d))/2、系 III:
+       x = ±(e−d)/2・w = (d+e)/2・d ≡ e (mod 2)）。スパン ≤ B の
+       クラスの全座標は [−B, B] に入る（c = 0 が列）ので
+       z ∈ [−B, B] ループで完備。
+     - **独立検証（gen123.js）**: 因数分解パスと判別式パス
+       （syscheck123.js enumerate と同じ内側ループ）の 2 つの独立
+       列挙が B = 54・130 でクラス・スパン・キー・raw 解数すべて
+       EXACT MATCH。出版済み両ダンプ（40/56 クラス）とも EXACT
+       MATCH。この際、判別式パスが w = 0（重根）で raw 解を二重
+       計上することを発見（クラス集合への影響なし・syscheck123.js
+       の nSol は情報表示のみ・gen123.js は重複排除済み）。
+     - **完備スパン表（アンザッツ条件下・gen123.js --table）**:
+       ≤ 10⁴: 30 スパン・152 クラス・T(1,2,3)(10001) = 1368052。
+       ≤ 3·10⁴: 36 スパン・184 クラス・T(30001) = 4794508。
+       T(1,2,3)(100) = 4292 を完備スパン表から再計算で確認。
+     - **8 族完全分解（fam123.js・fampredict123.js）**: スパン ≤ 3·10⁴
+       の全 184 クラスが 8 つの明示的無限族 + スポラディック 2 解
+       （スパン 6・z = 0・系 I かつ II を満たす）に過不足なく帰属
+       （EXHAUST EXACT MATCH・族解は符号反転対を含む）。族の解
+       (x,y,z,s,t) とスパン: 系 I は A_k: (−F(2k+4), F(2k),
+       L(2k+2), −L(2k+3), L(2k+1))・スパン L(2k+4)〔7, 18, 47, ...〕・
+       B_k: (−L(2k), L(2k+4), F(2k+2), L(2k+1), L(2k+3))・
+       3L(2k+2)〔9, 21, 54, ...〕・C_k: (−P(2k+4), P(2k), Q(2k+2),
+       −(P(2k+4)+P(2k+2)), P(2k+2)+P(2k))・Q(2k+4)〔17, 99, 577, ...〕・
+       D_k: (−Q(2k+2), Q(2k−2), −P(2k), −(P(2k+2)+P(2k)),
+       −(P(2k)+P(2k−2)))・Q(2k+2)+Q(2k−2)〔18, 102, 594, ...〕、
+       系 II は E_k: (−(P(2k+1)−P(2k−2)), P(2k+2)+P(2k−1), −P(2k),
+       Q(2k−1), Q(2k+1))・スパンは D_k と同一式〔18, 102, 594, ...〕・
+       F_k: (−L(6k+2), L(6k−2), F(6k)/2, −L(6k+3)/2, −L(6k−3)/2)・
+       3L(6k)〔54, 966, 17334, ...〕、系 III は G_k: (−(2Q(2k+1)−
+       P(2k+1)), 2P(2k)−P(2k−1), 2Q(2k), −Q(2k+1), Q(2k−1))・
+       3P(2k+1)〔15, 87, 507, ...〕・H_k: (−2F(6k+8), 2F(6k+4),
+       L(6k+6)/2, −L(6k+9)/2, L(6k+3)/2)・3F(6k+9)/2〔51, 915, ...〕。
+       F/L = フィボナッチ/ルーカス・P/Q = ペル/半同伴
+       （Q(n)² − 2P(n)² = (−1)ⁿ）。
+     - **機械支援証明（fam123.js verify・BigInt）**: 8 族とも k ≤ 100
+       （101 連続値）で両原子の系方程式・Ω 弦和・t 決定式（双方向）・
+       非退化・スパン公式がすべて成立（ALL PASS・D/E は k = 100 でも
+       スパンが恒等的に一致することを確認）。各恒等式は高々 3 基底
+       （φ^±2 または (3+2√2)^±1 と 1）の指数多項式 = 次数 ≤ 3 の
+       線形漸化式なので、4 連続 k での検証が全 k を含意する（標準
+       論法）。よって「8 族は (1,2,3) クラスの無限族である」は定理
+       （機械支援・有限検証可能）。系 II のスパン集合は系 I の
+       スパン集合の部分集合（E のスパン ≡ D のスパン・F ⊆ B・
+       スポラディック共有・≤ 3·10⁴ で確認）。
+     - **予測（疲労予想）**: 「8 族 + スポラディックがすべて」は
+       スパン ≤ 3·10⁴ の全列挙と一致するが予想として扱う。次の
+       流入予測: 39603 (A_9)・45381 (B_9)・100383 (G_6)・103682
+       (A_10)・114243 (C_5)・117606 (D_6=E_6)・118809 (B_10)・
+       271443 (A_11)・294627 (H_3)・311046 (B_11=F_4)…
 
 ## エピステミック状態
 
@@ -411,6 +471,14 @@ K2066 の weight-assembly 恒等式と完全プロファイルデータ（m=4..2
   機械検証（syscheck123.js・forward/converse EXACT MATCH・全称主張
   しない）。スパン 87/99/102/123 と T(1,2,3)(100) = 4292 は予測
   （R = 130 列挙・SIGNATURE 64/64・m = 100 実行完了後に直接検証）。
+- T6j（アメンド 11）: 因数分解パラメトライゼーションは無条件の代数。
+  8 族がクラスの無限族であることは機械支援証明（各恒等式は高々 3 基底
+  の指数多項式 = 次数 ≤ 3 の線形漸化式なので 4 連続 k の検証が全 k を
+  含意・k ≤ 100 を BigInt で検証・全称主張してよい）。ただし「8 族 +
+  スポラディックですべてが尽くされる」という疲労性と「クラス ⟹ 系の
+  解」アンザッツはスパン ≤ 3·10⁴（アンザッツ直接検証は m ≤ 61・
+  m = 100 実行中）の機械検証にとどまり、全称主張しない（予想）。
+  30000 超の流入は予測。
 - 階層分類（どのクラスがどの階層に寄与するか）とフィット値は
   **m ≤ 32 の経験則**（大クラスは m=32 まで拡張済み・アメンド 5）。
   (1,2,3) の m⁻⁴ 判定は contrib·m⁴ 平坦性からの強い経験則だが、
@@ -452,5 +520,7 @@ K2066 の weight-assembly 恒等式と完全プロファイルデータ（m=4..2
    テンプレート解対 + 弦和で構成）・スパン表 ≤ 99 予測 {6,7,9,15,
    17,18,21,47,51,54,87,99}・スパン > 21 流入 = 47/51/54（実証）+
    87/99（予測）・次期流入 102/123（予測）。残務は m = 100 実行完了
-   による 87/99 と T(100) = 4292 の直接検証・系 I/II 解構造（Pell 型）
-   の理論化・per-U = 1 と 2 原子アンザッツの全称化）。
+   による 87/99 と T(100) = 4292 の直接検証と per-U = 1・2 原子アンザッツ
+   の全称化（→ アメンド 11 で解構造は完結: 因数分解パラメトライゼー
+   ション + 8 つの明示的無限族（F/L/P/Q）への完全分解・スパン ≤ 3·10⁴
+   で疲労検証・8 族の成立は機械支援証明）。

@@ -118,6 +118,24 @@
     m = 103/124）。系 III クラスはスパン {15,51,87} のみで
     テンプレート解対（脚 6/9/34）+ Ω 弦和で構成。
 
+17. **(1,2,3) 族の因数分解パラメトライゼーションと 8 族完全分解
+    （K2076 アメンド 11・gen123.js / fam123.js）**: 3 系の原子 1 判別式
+    条件は因数分解条件に厳密化（系 I/II: A = x∓3z で (A−w)(A+w) =
+    8(z²+1) ⟺ de = 2(z²+1)・系 III: (w−x)(w+x) = z²+4）。独立
+    2 列挙パス（因数分解 vs 判別式）が B = 54/130 で完全一致・出版
+    済み両ダンプと EXACT MATCH。完備スパン表 ≤ 3·10⁴（36 スパン・
+    184 クラス・T(30001) = 4794508・T(100) = 4292 再確認）。全
+    184 クラスが 8 つの明示的無限族 + スポラディック（スパン 6・
+    z = 0）に帰属（EXHAUST EXACT MATCH）: 系 I = A_k (L(2k+4))・
+    B_k (3L(2k+2))・C_k (Q(2k+4))・D_k (Q(2k+2)+Q(2k−2))、系 II =
+    E_k（スパンは D_k と同一式）・F_k (3L(6k))、系 III = G_k
+    (3P(2k+1))・H_k (3F(6k+9)/2)（F/L = フィボナッチ/ルーカス・
+    P/Q = ペル/半同伴・解の座標式は K2076 item 11）。8 族は k ≤ 100
+    で全条件成立（機械支援証明・各恒等式は次数 ≤ 3 の線形漸化式
+    なので 4 連続 k の検証が全 k を含意）。系 II スパン ⊆ 系 I
+    スパン。次の流入予測: 39603・45381・100383・103682・114243・
+    117606・118809…（fampredict123.log）。
+
 ## ファイル
 
 - `scripts/profile_counter.js` — per-U 構造カウンター（VAL/DUMP 付）。
@@ -221,6 +239,19 @@
   64/64・次期流入 102/123）。
 - `output/counter123_jumps.log` — スパン 47/51/54 流入の実証ログ
   （m=47/48/52/55 単独実行・クラス数 40→44→48→56）。
+- `scripts/gen123.js` — 因数分解パラメトライゼーション列挙器
+  （--selfcheck: 判別式パスとの両方向一致検証・--cmp: ダンプとの
+  一致検証・--table B: 完備スパン表 ≤ B・K2076 アメンド 11）。
+- `scripts/fam123.js` — 8 族の定義と検証器（verify: k ≤ 100 で
+  両原子・弦和・t 決定式・非退化・スパン公式を BigInt で全検証・
+  exhaust B: 因数分解列挙との完全一致で疲労性を検証）。
+- `scripts/fampredict123.js` — 族帰属表と次期流入予測の生成。
+- `output/gen123_table_10000.log` — 完備スパン表 ≤ 10⁴（30 スパン・
+  152 クラス・T(10001) = 1368052・スパンごとの解）。
+- `output/gen123_table_30000.log` — 完備スパン表 ≤ 3·10⁴（36 スパン・
+  184 クラス・T(30001) = 4794508）。
+- `output/fampredict123.log` — 族帰属表（全 36 スパン）と
+  (30000, 10⁶] の予測流入。
 - `output/density_analysis.log` — D(X)・H(X) の X=10³..10⁷ ラダー
   実行ログ（K2073・H/X → c = 0.2479734 の収束記録）。
 - `output/classes_30.json`, `classes_50.json`, `classes_54.json`,
@@ -267,6 +298,12 @@ MMIN=61 MMAX=61 DUMPCLASSES=output/classes123_61.json node scripts/counter123.js
 CHECKM=26 node scripts/syscheck123.js output/classes123_26.json  # 3 系特徴付け forward+converse（CHECKT は syscheck123.log）
 CHECKM=61 node scripts/syscheck123.js output/classes123_61.json  # 同上 (m=61)
 PREDM=100 node scripts/syscheck123.js              # スパン表 <=99・T(100) 予測・次期流入
+node scripts/gen123.js --selfcheck 130           # 因数分解 vs 判別式パス一致
+node scripts/gen123.js --cmp output/classes123_61.json  # 因数分解パス vs ダンプ
+node scripts/gen123.js --table 30000             # 完備スパン表 <=30000
+node scripts/fam123.js verify                    # 8 族 k<=100 全検証
+node scripts/fam123.js exhaust 30000             # 疲労性: 8 族 vs 因数分解列挙
+node scripts/fampredict123.js                    # 族帰属表・次期流入予測
 ```
 
 ## エピステミック状態
@@ -358,3 +395,10 @@ PREDM=100 node scripts/syscheck123.js              # スパン表 <=99・T(100) 
   スパン 87/99/102/123 と T(1,2,3)(100) = 4292 は予測（R = 130 列挙・
   SIGNATURE 64/64・m = 100 実行完了後に直接検証・2026-12-10 の
   環境リセットで m ≈ 72 までの実行が消失し同日再開）。
+- アメンド 11（T6j・gen123.js / fam123.js）: 因数分解パラメトライゼー
+  ションは無条件の代数。8 族がクラスの無限族であることは機械支援
+  証明（各恒等式は高々 3 基底の指数多項式 = 次数 ≤ 3 の線形漸化式
+  なので 4 連続 k の検証が全 k を含意・k ≤ 100 を BigInt で検証）。
+  「8 族 + スポラディックですべて」の疲労性はスパン ≤ 3·10⁴ の
+  全列挙との一致のみ（2 列挙パスは独立だがアンザッツ条件下・
+  予想として扱う）。30000 超の流入は予測。

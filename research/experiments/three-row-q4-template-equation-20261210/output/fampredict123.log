@@ -1,0 +1,57 @@
+# family attribution of (1,2,3) spans (sporadic span 6 included)
+span 6  sporadic(z=0,sys1+2)
+span 7  A_0
+span 9  B_0
+span 15  G_1
+span 17  C_0
+span 18  A_1 D_1 E_1
+span 21  B_1
+span 47  A_2
+span 51  H_0
+span 54  B_2 F_1
+span 87  G_2
+span 99  C_1
+span 102  D_2 E_2
+span 123  A_3
+span 141  B_3
+span 322  A_4
+span 369  B_4
+span 507  G_3
+span 577  C_2
+span 594  D_3 E_3
+span 843  A_5
+span 915  H_1
+span 966  B_5 F_2
+span 2207  A_6
+span 2529  B_6
+span 2955  G_4
+span 3363  C_3
+span 3462  D_4 E_4
+span 5778  A_7
+span 6621  B_7
+span 15127  A_8
+span 16419  H_2
+span 17223  G_5
+span 17334  B_8 F_3
+span 19601  C_4
+span 20178  D_5 E_5
+PRED span 39603  A_9
+PRED span 45381  B_9
+PRED span 100383  G_6
+PRED span 103682  A_10
+PRED span 114243  C_5
+PRED span 117606  D_6 E_6
+PRED span 118809  B_10
+PRED span 271443  A_11
+PRED span 294627  H_3
+PRED span 311046  B_11 F_4
+PRED span 585075  G_7
+PRED span 665857  C_6
+PRED span 685458  D_7 E_7
+PRED span 710647  A_12
+PRED span 814329  B_12
+# sys1 spans <= 30000: 6,7,9,17,18,21,47,54,99,102,123,141,322,369,577,594,843,966,2207,2529,3363,3462,5778,6621,15127,17334,19601,20178
+# sys2 spans <= 30000: 6,18,54,102,594,966,3462,17334,20178
+# sys3 spans <= 30000: 15,51,87,507,915,2955,16419,17223
+# sys2 spans subset of sys1 spans: true
+# predicted inflows in (30000, 1000000]: 39603(m=39604) 45381(m=45382) 100383(m=100384) 103682(m=103683) 114243(m=114244) 117606(m=117607) 118809(m=118810) 271443(m=271444) 294627(m=294628) 311046(m=311047) 585075(m=585076) 665857(m=665858) 685458(m=685459) 710647(m=710648) 814329(m=814330)
