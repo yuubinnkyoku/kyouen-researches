@@ -1,6 +1,6 @@
 ---
 id: K2072
-title: "sig19 slope 族の2進付値構造定理系（K2069 の A ≤ 1000 完全二分を (1000,2000] に拡張・実現計 211・全メンバー BigInt 検証・未解決 6）: λ は常に 2 の冪で X が奇数のクラスでは λ=1、case 3 は 18|B で M′,L とも奇数、A,B とも奇数なら A²≡B² (mod 16) により P≡16 / P≡56 (mod 64) が、case 2 で A′,B とも奇数なら A′²≢B² (mod 16) により Q≡8 / P≡56 (mod 64) が必要（違反は無条件排除・A ≤ 2000 の 8008 slope が紙証明に昇格）。実現は case 3 では 18|B クラスのみ・case 2 では A′≡3 (mod 8) ∧ B≡±1 (mod 8) のみに集中（C1/C2 予想）"
+title: "sig19 slope 族の2進付値構造定理系（K2069 の A ≤ 1000 完全二分を A ≤ 2000 に拡張・実現計 211・全メンバー BigInt 検証・残り全適格 slope を排除して未解決 0 の完全二分）: λ は常に 2 の冪で X が奇数のクラスでは λ=1、case 3 は 18|B で M′,L とも奇数、A,B とも奇数なら A²≡B² (mod 16) により P≡16 / P≡56 (mod 64) が、case 2 で A′,B とも奇数なら A′²≢B² (mod 16) により Q≡8 / P≡56 (mod 64) が必要（違反は無条件排除・A ≤ 2000 の 8008 slope が紙証明に昇格）。実現は case 3 では 18|B クラスのみ・case 2 では A′≡3 (mod 8) ∧ B≡±1 (mod 8) のみに集中（C1/C2 予想）"
 kind: proposition
 status: proved
 date: 2026-12-10
@@ -24,6 +24,9 @@ artifacts:
 - {path: research/experiments/four-row-q8-sig19-a2000-structure-20261210/output/verify_ext_out.jsonl, role: verification-output}
 - {path: research/experiments/four-row-q8-sig19-a2000-structure-20261210/output/census2_output.json, role: census-output}
 - {path: research/experiments/four-row-q8-sig19-a2000-structure-20261210/output/member_1161_95.txt, role: explicit-member}
+- {path: research/experiments/four-row-q8-sig19-a2000-structure-20261210/scripts/sig19_resolve_one.js, role: high-cap-resolver}
+- {path: research/experiments/four-row-q8-sig19-a2000-structure-20261210/output/resolve_unresolved.jsonl, role: resolution-output}
+- {path: research/experiments/four-row-q8-sig19-a2000-structure-20261210/output/resolve_unresolved_py.jsonl, role: resolution-crosscheck}
 ---
 
 # sig19 族の2進付値構造定理系と A ≤ 2000 拡張完全分類
@@ -77,13 +80,16 @@ Q − P = −648A′² ≡ 0 (mod 4)）で矛盾、ゆえに両奇数。λ = 1 �
 
 **定理（拡張完全分類・A ≤ 2000）**: A ∈ (1000, 2000] の適格 slope 23987 個（うち局所障害
 20082・走査 3905）は、**実現 147**（case 3: 143・case 2: 4）・値不一致排除 3737・
-割り切れ性排除 15・**未解決（周期超過）6** に完全分類される。A ≤ 2000 合計では
-適格 32012（case 3: 23934・case 2: 8078）・**実現 211**（case 3: 202・case 2: 9）・
-未解決 6。147 新規実現はすべて独立 BigInt 再構成で族方程式・割り切れ・弦方程式・署名・
+割り切れ性排除 15・未解決（周期超過）6 に完全分類される。A ≤ 2000 合計では
+適格 32012（case 3: 23934・case 2: 8078）・**実現 211**（case 3: 202・case 2: 9）。
+147 新規実現はすべて独立 BigInt 再構成で族方程式・割り切れ・弦方程式・署名・
 mod 81 合同・正性を全検証（**147/147 ALL_OK**・Python/Node の found 位置も完全一致）。
 最大メンバーは (1985,252)（case 3・弦 1,058,017 桁・積木法で 14.3 秒再構成）。
-未解決 6 は (1768,315)・(1799,180)・(1864,315)・(1910,63)・(1925,414)・(1960,171)
-（すべて case 3・8M ステップ cap 到達・周期 > 4×10⁶）。
+初回走査で未解決だった 6 slope (1768,315)・(1799,180)・(1864,315)・(1910,63)・
+(1925,414)・(1960,171)（すべて case 3）は、高 cap（3×10⁸ ステップ）再走査により
+**全件が値不一致排除**と確定した（周期 4,294,596〜5,449,476・2周期完全走査・
+Node/Python 両実装で verdict・周期・ステップ数が完全一致）。よって **A ≤ 2000 は
+完全二分**: 適格 32012 = 実現 211 + 無条件排除 31801・未解決 0。
 
 **系（紙証明排除の被覆）**: 定理の mod 64 必要条件は A ≤ 2000 で **8008 slope** を
 無条件排除する（B1: 3011/4008・B2: 3008/4009・D1: 991/1335・D2: 998/1332・
@@ -91,7 +97,8 @@ census2_output.json）。これらは従来 scan（局所障害・値不一致�
 slope も含むが、計算に依存しない紙証明に昇格した。実現 211 はすべて定理の生存側に
 ある: case 3 実現 202 はすべてクラス A（M′, L 奇数・λ = 1・202/202 検証）、
 case 2 実現 9 はすべてクラス D1（M 奇数・L′ 偶数・Q ≡ 8 (mod 64)・9/9 検証）。
-**未解決 6 はすべて排除定理のないクラス A（2件）・C（4件）に属し、定理では解決できない。**
+未解決だった 6 slope はすべて排除定理のないクラス A（2件）・C（4件）に属し、
+2 進付値定理では落とせないが、高 cap 再走査（上記）により全件が値不一致排除された。
 
 ## 予想（機械検証済み・未証明）
 
@@ -123,7 +130,9 @@ case 2 実現 9 はすべてクラス D1（M 奇数・L′ 偶数・Q ≡ 8 (mod
 - 拡張スイープの排除（局所障害 20082・値不一致 3737・割り切れ性 15）: 無条件
   （K2069 と同じ根拠。走査本体は Node 実装で Python 全数一致は A ≤ 150 のみだが、
   found 147 は Python 再走査で verdict・位置完全一致）。
-- 未解決 6: 実現・排除とも未確定（cap 超過のみ）。
+- 未解決だった 6 slope（追記）: 高 cap 再走査で全件が値不一致排除（無条件・2周期
+  完全走査・Node/Python の verdict・周期・ステップ数完全一致）。A ≤ 2000 の適格
+  32012 は実現 211 + 排除 31801 に完全二分（未解決 0）。
 - C1/C2: 予想（A ≤ 2000 では per-slope 厳密・一般証明なし）。
 - 11×11 空盤は UNKNOWN のまま・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
   check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可
@@ -131,8 +140,9 @@ case 2 実現 9 はすべてクラス D1（M 奇数・L′ 偶数・Q ≡ 8 (mod
 
 ## 次の課題
 
-1. 未解決 6 slope の解決（cap を 10⁸ ステップ級に上げた再走査、または infrastructure
-   手法によるペル方程式の直接求解）。
+1. ~~未解決 6 slope の解決~~【完了（同セッション追記）: 高 cap 再走査で全件値不一致
+   排除（周期 4.29M〜5.45M・Node/Python 完全一致・キット resolve_unresolved*.jsonl）。
+   A ≤ 2000 は未解決 0。】A > 2000 の走査でも周期 > 10⁷ の slope が出れば同手法で解決。
 2. C1 の一般証明（case 3・B 奇数クラスの実現不可能性）または反例の探索（A > 2000）。
 3. C2 の説明（A′ ≡ 3 (mod 8) と A′ ≡ 5 (mod 8) の非対称性の起源。
    mod 128・mod 3^k・類群側の obstruction の吟味）。
