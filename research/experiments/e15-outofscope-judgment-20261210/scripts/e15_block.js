@@ -16,7 +16,7 @@
 const E15_NUMMAX = 9007199254740992n; // 2^53（スコープ判定は e12/e13 と同じ）
 const E15_CYCLES = 2;
 const E15_STRIDE = 1024;
-const E15_MU_CAP = 20000000;
+const E15_MU_CAP = 400000000;
 const E15_DIRECT_LAM = 256;          // λ≤この値は e13CF 準拠の直接歩行
 const E15_CONSTR_CAP = 25000;        // e13 の E13_SWEEP_CONSTR_CAP と同じ
 

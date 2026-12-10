@@ -39,8 +39,8 @@ judgment machine for out-of-scope branches):
                  and first-class direct cross-walk for lambda <= 500k,
                  constructive-point 4-check for wave-1)
   e15_sections.js: S1 (57 in-scope branches reproduced column-by-column vs
-                 pinned e12.log), S2 (wave-2: 24 out-of-scope branches with
-                 session-measured representative lambda <= 15.6M judged
+                 pinned e12.log), S2 (wave-3: 26 out-of-scope branches with
+                 session-measured representative lambda <= 68.1M judged
                  exactly, with explicit neither-point constructions),
                  S3 (neither-orbit bound arithmetic)
 
