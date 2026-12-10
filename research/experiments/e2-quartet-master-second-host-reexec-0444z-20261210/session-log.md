@@ -37,4 +37,6 @@
 
 ## Post-push record
 
-- [TO BE FILLED AFTER PUSH]
+- Push commit: b684062dda092c97f4b120038bf04f702fcaabcf (10 files: 9 kit + companion log research/log/2026-12-10-e2-quartet-master-second-host-reexec.md). Push landed on top of parallel-session commit 1f986166 (e13 re-exec kit, unrelated path).
+- Fetch-back verification (batch M8): 10/10 byte-exact vs local staging AND 10/10 git blob sha1 MATCH vs fetch meta.
+- This MANIFEST repin: session-log.md updated with this record, MANIFEST-sha256.txt session-log entry repinned in the same commit.
