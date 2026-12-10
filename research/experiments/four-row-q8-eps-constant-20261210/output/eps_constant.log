@@ -1,0 +1,44 @@
+V1: 181 rows, all_ok=True
+  m=73: eps*m^6=-24904.9 model=-23612.9 resid*m=3.99 K=136==136
+  m=74: eps*m^6=-24438.1 model=-22913.9 resid*m=4.92 K=138==138
+  m=100: eps*m^6=-22932.5 model=-18924.6 resid*m=21.18 K=248==248
+  m=150: eps*m^6=-26879.7 model=-23141.4 resid*m=24.23 K=634==634
+  m=200: eps*m^6=-30151.4 model=-26978.8 resid*m=23.52 K=1134==1134
+  m=250: eps*m^6=-31444.3 model=-28761.9 resid*m=23.32 K=1634==1634
+  m=300: eps*m^6=-32085.0 model=-29778.6 resid*m=23.24 K=2134==2134
+  m=400: eps*m^6=-32674.4 model=-30884.7 resid*m=23.18 K=3134==3134
+  m=500: eps*m^6=-32928.6 model=-31470.6 resid*m=23.16 K=4134==4134
+V2: regime-1 rows m=8..72 n=65 all_ok=True
+  m=67: eps*m^6=-25399 model*m^6=-23971 K=124==124 resid*m=3.99
+  m=68: eps*m^6=-25310 model*m^6=-23906 K=126==126 resid*m=3.99
+  m=69: eps*m^6=-25224 model*m^6=-23844 K=128==128 resid*m=3.99
+  m=70: eps*m^6=-25140 model*m^6=-23783 K=130==130 resid*m=3.99
+  m=71: eps*m^6=-25059 model*m^6=-23725 K=132==132 resid*m=3.99
+  m=72: eps*m^6=-24981 model*m^6=-23668 K=134==134 resid*m=3.99
+V3 m=74: N=73 K_direct=138 K_model=138 shared_hist={2: 138, 0: 2466, 1: 24} ok=True
+V3 m=75: N=76 K_direct=140 K_model=140 shared_hist={2: 140, 0: 2658, 1: 52} ok=True
+V3 m=76: N=79 K_direct=142 K_model=142 shared_hist={2: 142, 0: 2855, 1: 84} ok=True
+V3 m=77: N=82 K_direct=144 K_model=144 shared_hist={2: 144, 0: 3061, 1: 116} ok=True
+V3 m=78: N=85 K_direct=146 K_model=146 shared_hist={2: 146, 0: 3276, 1: 148} ok=True
+V3 m=79: N=88 K_direct=148 K_model=148 shared_hist={2: 148, 0: 3500, 1: 180} ok=True
+V3 m=80: N=91 K_direct=152 K_model=152 shared_hist={2: 152, 0: 3731, 1: 212} ok=True
+V3 m=100: N=151 K_direct=248 K_model=248 shared_hist={2: 248, 0: 10225, 1: 852} ok=True
+V3 m=150: N=301 K_direct=634 K_model=634 shared_hist={2: 634, 0: 41892, 1: 2624} ok=True
+V3 m=200: N=451 K_direct=1134 K_model=1134 shared_hist={2: 1134, 0: 95717, 1: 4624} ok=True
+V3 m=300: N=751 K_direct=2134 K_model=2134 shared_hist={2: 2134, 0: 270867, 1: 8624} ok=True
+V3 m=500: N=1351 K_direct=4134 K_model=4134 shared_hist={2: 4134, 0: 891167, 1: 16624} ok=True
+V5 family local (1, 3, 3, 1): 2-shared offsets [(-3, [1, 2]), (-1, [0, 3]), (1, [0, 3]), (3, [1, 2])]
+V5 family f2 (35, 51, 63, 73): 2-shared offsets [(-57, [1, 2]), (-54, [0, 3]), (-19, [0, 3]), (-6, [1, 2]), (6, [1, 2]), (19, [0, 3]), (54, [0, 3]), (57, [1, 2])]
+V5 family f3 (1331, 1935, 2391, 2773): 2-shared offsets [(-2163, [1, 2]), (-2052, [0, 3]), (-721, [0, 3]), (-228, [1, 2]), (228, [1, 2]), (721, [0, 3]), (2052, [0, 3]), (2163, [1, 2])]
+V5 family f4 (50543, 73479, 90795, 105301): 2-shared offsets [(-82137, [1, 2]), (-77922, [0, 3]), (-27379, [0, 3]), (-8658, [1, 2]), (8658, [1, 2]), (27379, [0, 3]), (77922, [0, 3]), (82137, [1, 2])]
+V5 family f5 (445465, 715719, 908883, 1067653): 2-shared offsets [(-812301, [1, 2]), (-756559, [0, 3]), (-311094, [0, 3]), (-96582, [1, 2]), (96582, [1, 2]), (311094, [0, 3]), (756559, [0, 3]), (812301, [1, 2])]
+V5 family f6 (98119, 1096275, 1547259, 1893727): 2-shared offsets [(-1321767, [1, 2]), (-995923, [0, 3]), (-897804, [0, 3]), (-225492, [1, 2]), (225492, [1, 2]), (897804, [0, 3]), (995923, [0, 3]), (1321767, [1, 2])]
+V5 local-local 2-shared offsets: [(-3, [1, 2]), (-1, [0, 3]), (1, [0, 3]), (3, [1, 2])]
+V5 cross-family 2-shared among 11 types: none=True
+V5 constants: {"regime_1": 20000.0, "regime_2": 33333.333333333336, "regime_3": 36000.0, "regime_4": 37142.857142857145, "regime_5": 37777.77777777778, "regime_6": 38181.818181818184}
+Depth bound: max j with possible nonzero IE term = 21
+V6: exact residual decomposition identity on 181 rows: all_ok=True
+  m=250: resid*m=23.316 (1sh*m=16.412 disj*m=6.903 d3*m=-0.0000 d4*m=0.00000)
+  m=300: resid*m=23.235 (1sh*m=16.328 disj*m=6.907 d3*m=-0.0000 d4*m=0.00000)
+  m=400: resid*m=23.179 (1sh*m=16.234 disj*m=6.945 d3*m=-0.0000 d4*m=0.00000)
+  m=500: resid*m=23.164 (1sh*m=16.182 disj*m=6.982 d3*m=-0.0000 d4*m=0.00000)
