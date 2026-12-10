@@ -1,0 +1,47 @@
+determinism-check: e2-bigunit-pairverify second-host re-exec (0535z, 2026-12-10)
+==============================================================================
+
+Protocol
+--------
+Two isolated staging directories (run1/, run2/), each with a fresh copy of the
+three pinned scripts, executed cold:
+
+  node scripts/necessity_scan.js 1000 > necessity_scan_n1000.log 2> progress.log
+  (~3.5-4.5 s per run on this host)
+
+Both runs exit 0. The script prints its report to stdout; stderr carries one
+progress line (branch enumeration counts + elapsed ms) plus the sandbox node
+startup warning (UNDICI-EHPA, PID varies).
+
+Comparison results
+------------------
+necessity_scan_n1000.log (stdout):
+  run1 == run2 == published with ONLY the final wall-clock line differing
+  ("# necessity_scan v3 N=1000 done in <X>ms": run1 4311ms, run2 3398ms,
+  published 4767ms). All 21 data lines RAW-IDENTICAL (sha256 of normalized
+  forms equal; token rule [0-9]+ms -> Tms).
+  Reproduced: S4 D mod 3 census 342283/114003/0 (D=2 count 0); S2 152,095
+  distinct neg branches all Phi-pairs, 101,429 with D_lo=0 (mod 3) all killed
+  by explicit mod 3/9/27 enumeration certificates, 0 certificate failures;
+  S3 g'=9 with D_lo=2: 0; S4 Phi parameter identity neg->pos 152,095 ok /
+  pos->neg 304,191 ok, 0 FAIL, in-box 114,006 / out 38,089; g' distribution
+  114,094/38,001; all 12 DEAD-CERT sample lines identical; S5 the 14 census
+  pairs Phi-form + D ratio 9 + D_lo=1: 14/14 OK 0 FAIL; S1 ratio-9 pairs
+  pos-neg 114,288 (pos-lo 38,142 / neg-lo 76,146), pos-pos 331, neg-neg 251;
+  S1b Phi always flips type (no same-type Phi pairs).
+
+necessity_scan_n1000.progress.log (stderr):
+  data line RAW-IDENTICAL ("branches: 456286 distinct (152095 neg), 292714
+  param-dupes, 2000 square-D, 250000 invalid(a<=0)"); the trailing ms value and
+  the node warning PID vary (environment noise, same as the published copy
+  which itself contains the author's PID 341 - same sandbox capture convention
+  as the span111 kit).
+
+Conclusion
+----------
+The re-executable subset of the K1950 kit (necessity_scan v3) is fully
+reproducible on a second host: every data line regenerates exactly; only
+wall-clock/PID noise differs (disclosed by the target kit README itself).
+The heavy pair1/pair2 scripts are not in the repo (lost in the author-side
+resets) and are therefore out of scope for any second-host re-exec until
+republished; see verify/staging-pins.txt.
