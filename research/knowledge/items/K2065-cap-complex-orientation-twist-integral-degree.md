@@ -5,15 +5,15 @@ kind: computation
 status: computed
 topics: [geometry, verification]
 aliases:
-- cochains on ascending tuples carry an orientation twist under a simplicial automorphism
-- 1620 of the 3240 triangles of M(W(3,3)) have orientation sign -1
-- the naive orbit-constant ansatz collapses the invariant 2-cocycle space to the constants
-- with the twist the invariant 2-cocycle space is one dimensional, with values +-1 and +-3
-- the invariant coboundary space is zero: a constant cochain is not invariant
-- <z^3,[M]> = -1728 = -12^3 for the primitive invariant cocycle
-- 向き twist
-- 不変 2-コサイクルは 1 次元
-- 指数 k は 2, 4, 6, 12 のいずれか
+- "cochains on ascending tuples carry an orientation twist under a simplicial automorphism"
+- "1620 of the 3240 triangles of M(W(3,3)) have orientation sign -1"
+- "the naive orbit-constant ansatz collapses the invariant 2-cocycle space to the constants"
+- "with the twist the invariant 2-cocycle space is one dimensional, with values +-1 and +-3"
+- "the invariant coboundary space is zero: a constant cochain is not invariant"
+- "the top self-intersection of the invariant cocycle is -1728 = -12^3"
+- "向き twist"
+- "不変 2-コサイクルは 1 次元"
+- "指数 k は 2, 4, 6, 12 のいずれか"
 relations:
 - type: depends_on
   target: K2033
