@@ -78,7 +78,8 @@ def main(max_prime=97):
     report["all_cp3"] = not bad
     report["mismatches"] = bad
     assert not bad, ("non-CP^3 Betti numbers", bad)
-    with open(os.path.join(OUT, "betti.json"), "w", encoding="utf-8") as fh:
+    with open(os.path.join(OUT, "betti.json"), "w", encoding="utf-8", newline="
+") as fh:
         fh.write(json.dumps(report, sort_keys=True, indent=2) + "\n")
     print("all %d primes give the CP^3 pattern" % len(report["results"]))
     return report

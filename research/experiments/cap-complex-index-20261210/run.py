@@ -257,9 +257,11 @@ def main():
     text = json.dumps(report, sort_keys=True, indent=2)
     digest = hashlib.sha256(text.encode()).hexdigest()
     report["artifact_sha256"] = digest
-    with open(os.path.join(OUT, "index.json"), "w", encoding="utf-8") as fh:
+    with open(os.path.join(OUT, "index.json"), "w", encoding="utf-8", newline="
+") as fh:
         fh.write(json.dumps(report, sort_keys=True, indent=2) + "\n")
-    with open(os.path.join(OUT, "index.sha256"), "w", encoding="utf-8") as fh:
+    with open(os.path.join(OUT, "index.sha256"), "w", encoding="utf-8", newline="
+") as fh:
         fh.write(digest + "\n")
 
     for key in ("D", "index_lower_bound", "index_upper_bound_from_cube", "index",
