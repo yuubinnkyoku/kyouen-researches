@@ -16,7 +16,7 @@ relations:
   note: "H^*(M;F_2)=F_2[a]/(a^4), |a|=2 と a·a²≠0 をそのまま使う。本項はその環が多様体のポアンカレ双対の pairing であることを示す（rank 1 の積が PD の完全性）"
 - type: depends_on
   target: K2011
-  note: "artifact の betti_z[6]=1 から H_6(M;Z) の rank が 1。閉・連結 6 次元多様体の H_6 は Z か 0 なので Z、よって向き付け可能。rank の一致だけでは torsion-free は出ない（K2011 の奇数 torsion 排除は p≤11 まで）"
+  note: "artifact の betti_z[6]=1 から H_6(M;Z) の rank が 1。閉・連結 6 次元多様体の H_6 は Z か 0 なので Z、よって向き付け可能。rank の一致だけでは torsion-free は出ない（K2011 の奇数 torsion 排除は p≤11 まで）。この留保は後に K2062 が向き付け可能性を構成して H_6(M;Z)=Z を厳密にした"
 - type: depends_on
   target: K1900
   note: "Δ と M の Betti 数（8 複体）。本項はそれをゲートとして再計算し、PD テストの入力にする"

@@ -7,7 +7,7 @@
    {a} u G and {b} u G for G running over the facets of Y = X[V - {a,b}].  A positive answer
    is a proof that X is a suspension; recursion then peels further S^0 factors.
 
-2. K2058 excluded torsion only for p <= 7.  The sparse modular rank makes a wider range
+2. K2060 excluded torsion only for p <= 7.  The sparse modular rank makes a wider range
    affordable, so every prime up to 97 is tested for the link types that are not joins.
 """
 
