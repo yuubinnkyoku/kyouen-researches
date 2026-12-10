@@ -21,7 +21,7 @@
       ],
       "board": "GQ(2,4)",
       "boundary_terms_checked": 1080,
-      "cokernel_rank": 190,
+      "cokernel_is_zero": true,
       "crit_delta": [
         1,
         2,
@@ -38,6 +38,7 @@
         0,
         0
       ],
+      "defect_image_rank": 190,
       "defect_incidence": {
         "cells": 216,
         "pairwise": {
@@ -150,6 +151,7 @@
       ],
       "tau": 5,
       "torsion_delta": [],
+      "torsion_inherited_from_k": [],
       "torsion_m": []
     },
     "H(3,4)": {
@@ -310,7 +312,7 @@
       ],
       "board": "W(3,3)",
       "boundary_terms_checked": 360,
-      "cokernel_rank": 1,
+      "cokernel_is_zero": true,
       "crit_delta": [
         1,
         0,
@@ -329,6 +331,7 @@
         359,
         123
       ],
+      "defect_image_rank": 1,
       "defect_incidence": {
         "cells": 90,
         "pairwise": {
@@ -459,6 +462,7 @@
       ],
       "tau": 4,
       "torsion_delta": [],
+      "torsion_inherited_from_k": [],
       "torsion_m": []
     },
     "doily": {
@@ -480,7 +484,7 @@
       ],
       "board": "doily",
       "boundary_terms_checked": 60,
-      "cokernel_rank": 10,
+      "cokernel_is_zero": true,
       "crit_delta": [
         1,
         0,
@@ -495,6 +499,7 @@
         0,
         0
       ],
+      "defect_image_rank": 10,
       "defect_incidence": {
         "cells": 20,
         "pairwise": {
@@ -589,6 +594,7 @@
       ],
       "tau": 3,
       "torsion_delta": [],
+      "torsion_inherited_from_k": [],
       "torsion_m": []
     }
   },
@@ -885,7 +891,7 @@
       "GQ(2,4)": {
         "b_delta": 0,
         "b_m": 190,
-        "cokernel_rank": 190,
+        "defect_image_rank": 190,
         "k": 4,
         "n": 216,
         "rank_delta_k": 26
@@ -893,7 +899,7 @@
       "W(3,3)": {
         "b_delta": 0,
         "b_m": 1,
-        "cokernel_rank": 1,
+        "defect_image_rank": 1,
         "k": 3,
         "n": 90,
         "rank_delta_k": 89
@@ -901,7 +907,7 @@
       "doily": {
         "b_delta": 0,
         "b_m": 10,
-        "cokernel_rank": 10,
+        "defect_image_rank": 10,
         "k": 2,
         "n": 20,
         "rank_delta_k": 10

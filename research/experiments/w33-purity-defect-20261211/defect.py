@@ -454,7 +454,7 @@ def analyse_board(name):
         "predicted_rank": predicted,
         "observed_rank": beta_delta[k],
         "agrees": predicted == beta_delta[k],
-        "cokernel_rank": beta_m[k - 1] - beta_delta[k - 1],
+        "defect_image_rank": beta_m[k - 1] - beta_delta[k - 1],
         "generation": generation,
         "torsion_delta": delta["torsion"],
         "torsion_m": m_side["torsion"],
@@ -466,13 +466,19 @@ def analyse_board(name):
     if predicted != beta_delta[k]:
         fail("the exact sequence and the Smith normal form disagree", name,
              predicted, beta_delta[k])
-    if delta["torsion"]:
-        fail("the defect side carries torsion, which the sequence forbids here",
+    # (1) is a conditional statement: torsion in the defect degree can only come
+    # from H_k(M), so the clause is applied only where H_k(M) = 0 as a group.
+    inherited = [t for t in m_side["torsion"] if t[0] == k]
+    out["torsion_inherited_from_k"] = inherited
+    if delta["torsion"] and not inherited and beta_m[k] == 0:
+        fail("torsion stands in the defect degree although H_k(M) = 0",
              name, delta["torsion"])
-    # When the cokernel has rank 0 the defect boundaries generate H_{k-1}(M);
-    # where the exact rank was affordable, check that rather than trust it.
-    if generation.get("attempted") and out["cokernel_rank"] == 0:
-        if generation["image_rank"] != beta_m[k - 1]:
-            fail("the defect boundaries do not generate H_{k-1}(M)", name,
-                 generation["image_rank"], beta_m[k - 1])
+    # The defect boundaries span a subgroup of H_{k-1}(M) of rank
+    # b_{k-1}(M) - b_{k-1}(Delta); where the exact rank was affordable, check it.
+    if generation.get("attempted"):
+        want = beta_m[k - 1] - beta_delta[k - 1]
+        if generation["image_rank"] != want:
+            fail("the defect boundary rank disagrees with the Betti numbers",
+                 name, generation["image_rank"], want)
+    out["cokernel_is_zero"] = beta_delta[k - 1] == 0
     return out

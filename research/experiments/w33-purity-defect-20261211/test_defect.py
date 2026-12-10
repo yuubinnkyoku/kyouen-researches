@@ -205,10 +205,18 @@ class TestArtifact(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             env = dict(os.environ)
             env["PYTHONHASHSEED"] = "0"
-            out = subprocess.run([sys.executable, script], capture_output=True, env=env, cwd=tmp)
+            # Write the rerun somewhere else: an earlier version of this test ran
+            # run.py with no argument, which replaced the artifact it was checking
+            # and made the comparison tautological.
+            fresh = os.path.join(tmp, "defect.json")
+            out = subprocess.run([sys.executable, script, fresh], capture_output=True,
+                                 env=env, cwd=tmp)
             self.assertEqual(out.returncode, 0, out.stderr.decode("utf-8", "replace")[-2000:])
+            with open(fresh, "rb") as fh:
+                rerun = fh.read()
         with open(os.path.join(HERE, "output", "defect.json"), "rb") as fh:
-            self.assertEqual(hashlib.sha256(fh.read()).hexdigest(),
+            self.assertEqual(fh.read(), rerun)
+            self.assertEqual(hashlib.sha256(rerun).hexdigest(),
                              hashlib.sha256(self.raw).hexdigest())
 
 

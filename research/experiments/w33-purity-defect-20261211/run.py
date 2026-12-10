@@ -140,7 +140,7 @@ def build():
             "row": {b: {"k": r["k"], "n": r["n"], "b_m": r["betti_m"][r["k"] - 1],
                         "b_delta": r["betti_delta"][r["k"] - 1],
                         "rank_delta_k": r["observed_rank"],
-                        "cokernel_rank": r["cokernel_rank"]}
+                        "defect_image_rank": r["defect_image_rank"]}
                     for b, r in applied.items()},
             "not_applied": {b: r["reason"] for b, r in boards.items() if not r.get("applied")},
         },
@@ -156,12 +156,12 @@ def serialise(payload):
     return json.dumps(payload, indent=2, sort_keys=True, ensure_ascii=False) + "\n"
 
 
-def main():
+def main(path=None):
     payload = build()
     text = serialise(payload)
-    outdir = os.path.join(HERE, "output")
-    os.makedirs(outdir, exist_ok=True)
-    path = os.path.join(outdir, "defect.json")
+    if path is None:
+        path = os.path.join(HERE, "output", "defect.json")
+    os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
     data = text.encode("utf-8")
     with open(path, "wb") as fh:
         fh.write(data)
@@ -177,4 +177,6 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+
+    main(sys.argv[1] if len(sys.argv) > 1 else None)

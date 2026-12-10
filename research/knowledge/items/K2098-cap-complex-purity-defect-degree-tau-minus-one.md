@@ -33,16 +33,16 @@ relations:
 artifacts:
 - path: research/experiments/w33-purity-defect-20261211/defect.py
   role: solver
-  note: "defect_profile（次元ごとの Δ−M と M ⊆ Δ の gate）、singular_degree（1 次数に集中しているかの判定）、defect_cells_are_maximal、relative_differential_is_zero（欠損セルの境界が M の中に落ちることの検査）、maximal_faces（極大 cap census）、boundary/defect_boundary_columns/columns_are_cycles（符号付き境界と閉性）、generation_rank（埋め込みの像の階数を、サイクル基底なしで境界行列の階数差として計算）。gate は assert ではなく raise"
+  note: "face_difference（次元ごとの Δ−M と M ⊆ Δ の gate）、singular_degree（1 次数に集中しているかの判定）、defect_cells_are_maximal、relative_differential_is_zero（欠損セルの境界が M の中に落ちることの検査）、maximal_faces（極大 cap census）、boundary/defect_boundary_columns/columns_are_cycles（符号付き境界と閉性）、generation_rank（埋め込みの像の階数を、サイクル基底なしで境界行列の階数差として計算）。gate は assert ではなく raise"
 - path: research/experiments/w33-purity-defect-20261211/run.py
   role: solver
   note: "4 盤の profile と、5 個の制御を同じコード経路で回して output/defect.json を書く。決定的（時刻・経過秒を含まない、key は sort）。digest はファイル自体の sha256"
 - path: research/experiments/w33-purity-defect-20261211/output/defect.json
   role: data
-  note: "4 盤の f-vector・欠損 profile・極大 cap census・欠損セルの点 incidence・定理の適用表・5 制御の全数値。sha256 b154cb53a1fb8aea04d2e369ec6698130f1bb4d92be3d56d64820571f25dce1f（このファイル自体の sha256、2 回の実行で byte 一致）"
+  note: "4 盤の f-vector・欠損 profile・極大 cap census・欠損セルの点 incidence・定理の適用表・5 制御の全数値。sha256 8205dd7d0880dc0efa4e4bddddce2fa4a5fc4c19fdfc25bfbaf1486d752a3a3e（このファイル自体の sha256、2 回の実行で byte 一致）"
 - path: research/experiments/w33-purity-defect-20261211/test_defect.py
   role: verifier
-  note: "16 tests。手計算できる 4 個の制御（disk/S^1、2 円の片方充填、ball/S^2、RP^2 対 K_6）と、仮説を破る 1 個（2 次数欠損で naive 式が 1、真値 0）、gate が実際に発火することの検査 4 個、盤 2 個の end-to-end、artifact の再実行 byte 一致"
+  note: "16 tests。手計算できる 4 個の制御（disk/S^1、2 円の片方充填、ball/S^2、RP^2 対 K_6）と、仮説を破る 1 個（2 次数欠損で naive 式が 1、真値 0）、gate が実際に発火することの検査 3 個、盤 2 個の end-to-end、artifact の再実行 byte 一致"
 ---
 
 # 設定
@@ -51,7 +51,8 @@ artifacts:
 K1899 の設定そのもので、本項はそこに 1 つだけ条件を足す。
 
 **単一サイズ trapping**（K1899 の仮説）: `M` に含まれない cap のサイズがすべて同じ `τ`。
-このとき `τ−1` 次以下の面は `Δ` と `M` で完全に一致する（K1899 定理 B の前半）。
+このとき `τ−2` 次以下の面は `Δ` と `M` で完全に一致する（K1899 定理 B の前半）。
+差が現れるのは次数 `k = τ−1` そのもので、そこにだけ `Z^n` が載る。
 
 本項が使うのは、その 1 つ上の事実である。`Δ` と `M` の面集合の差を次元ごとに数えると、
 単一サイズの 3 盤では**差が 1 次元 `k = τ−1` にだけ**現れ、しかも差は「極大だが最大でない
@@ -81,12 +82,16 @@ cap」の全体に一致する。いいかえると `Δ` は `M` に `n` 個の 
 
 が完全で、次が従う。
 
-1. `H_k(Δ) / im H_k(M)` は `Z^n` に埋め込むので **自由**。欠損次数に torsion は原理的に
-   立てない（盤によらない）。
+1. `H_k(Δ) / im H_k(M)` は `Z^n` に埋め込むので **自由**。したがって欠損次数の torsion は
+   `H_k(M)` からしか来ない（`H_k(M) = 0` なら torsion は無い、という**条件付き**の言明）。
+   監査は `M` = 細分した `RP^2` に 1-cell を 1 本足す例で、仮説を満たしたまま `H_1(Δ)` に
+   `Z/2` が立つ反例を作った。
 2. `H_k(M) = 0` なら `rank H_k(Δ) = n − b_{k−1}(M) + b_{k−1}(Δ)`。これが K1899 の限界に
    あった「どの次数に homology が立つか」の一般則で、立つ次数は `k` だけ、階数はこの式。
-3. `H_{k−1}(Δ) = coker(Z^n → H_{k−1}(M))`。定理 B の「商」は coker である。この coker の
-   階数が 0 のとき、`n` 個の欠損セルの境界は `H_{k−1}(M)` を **生成** する。
+3. `H_{k−1}(Δ) = coker(Z^n → H_{k−1}(M))`。定理 B の「商」は coker である。この coker が
+   **0** のとき、`n` 個の欠損セルの境界は `H_{k−1}(M)` を **生成** する。階数 0 だけでは
+   有理的な生成しか言えない（`rp2_vs_skeleton` 制御が、coker の階数は 0 でも
+   `H_1(Δ) = Z/2` で生成しない例になっている）。
 4. `j ≠ k−1, k` では `H_j(Δ) ≅ H_j(M)`（`j ≥ τ` を含む。定理 B は下側だけだった）。
 
 証明は上の 3 行（相対複体が 1 次数に集中し微分が 0、あとは長完全列の完全性）で、盤の
@@ -101,7 +106,9 @@ cap」の全体に一致する。いいかえると `Δ` は `M` に `n` 個の 
 | W(3,3) | 3 | 90 | 1 | 0 | 89 | 89 |
 
 「独立計算の値」は K2094 の Morse 圧縮 + 整数 Smith 標準形を本項の driver で**再実行**した
-もので、引用ではない。3 盤とも torsion は空（`torsion_delta = []`）で、上の (1) と整合する。
+もので、引用ではない。ただし `cp3.py` は Betti 数の初期値を `morse.py` の固定表から取り、
+SNF の結果がその表と一致しなければ落ちる。したがってこの一致が検出できるのは**ずれ**で
+あって、表そのものの再導出ではない。3 盤とも torsion は空（`torsion_delta = []`）で、上の (1) と整合する。
 
 したがって 89・26・10 という 3 つの数は互いに独立な計算結果ではなく、同じ 1 本の式の
 3 つの評価である。特に `W(3,3)` の 89 は「極大 4 点 cap が 90 個あり、その境界が
@@ -169,7 +176,11 @@ doily では (3) の「生成」を実際に確かめた：`∂_2(M)` の階数 
 4. 各欠損セルの符号付き境界の全項が `M` の `k−1` 面であること、および各列が閉じている
    こと（`columns_are_cycles`。符号の規約がずれれば support が合っていても閉性が壊れる）。
 5. 式の値と、K2094 の Smith 標準形から出した `β_k(Δ)` の一致。
-6. 欠損次数に torsion が無いこと（式の (1) と矛盾しないこと）。
-7. coker の階数が 0 の盤では、`generation_rank` が回った場合に限り像の階数 = `b_{k−1}(M)`
-   を要求する。回らない場合は理由を artifact に残す（黙って飛ばさない）。
+6. `H_k(M) = 0` の盤では欠損次数に torsion が無いこと（(1) が条件付きなので、
+   `H_k(M) ≠ 0` の盤では検査しない）。
+7. `generation_rank` が回った盤（doily のみ）では、境界の像の階数が
+   `b_{k−1}(M) − b_{k−1}(Δ)` に等しいことを要求する。回らない盤は理由を artifact に残す。
+   監査の指摘どおり、artifact の旧 `cokernel_rank` は実際には**像の階数**で（coker の階数は
+   `b_{k−1}(Δ)` = 0）、旧 gate はどの盤でも発火しなかった。driver 側で名前と条件を直した。
+   なお検査は階数レベルで、整係数の生成（Smith 形）までは見ていない。
 8. 制御は 5 個とも、式と一致するか（`two_degree_defect` は**一致しないこと**）を要求する。
