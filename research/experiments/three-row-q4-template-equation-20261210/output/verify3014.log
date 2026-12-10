@@ -1,0 +1,55 @@
+verify3014: K2084 pattern (3,-2|3,-2) complete parametrization
+  dumps: output/classes133_39.json (108212), output/classes133_40.json (114170)
+V1/V2/V3: family vs census, spans 3..39
+  s=3 fam=0 target=0 exc=0
+  s=4 fam=16 target=16 exc=0
+  s=5 fam=16 target=16 exc=0
+  s=6 fam=0 target=0 exc=0
+  s=7 fam=16 target=16 exc=0
+  s=8 fam=16 target=16 exc=0
+  s=9 fam=16 target=12 exc=4 [{"t":6,"c":2,"RC":0,"rA":2,"rB":1,"perU":[6,13,5,0],"n211":5},{"t":-3,"c":1,"RC":0,"rA":2,"rB":1,"perU":[6,13,5,0],"n211":5},{"t":6,"c":2,"RC":2,"rA":0,"rB":1,"perU":[6,13,5,0],"n211":5},{"t":-3,"c":1,"RC":2,"rA":0,"rB":1,"perU":[6,13,5,0],"n211":5}]
+  s=10 fam=16 target=16 exc=0
+  s=11 fam=16 target=16 exc=0
+  s=12 fam=16 target=16 exc=0
+  s=13 fam=16 target=16 exc=0
+  s=14 fam=16 target=16 exc=0
+  s=15 fam=16 target=16 exc=0
+  s=16 fam=16 target=16 exc=0
+  s=17 fam=16 target=16 exc=0
+  s=18 fam=16 target=12 exc=4 [{"t":15,"c":1,"RC":0,"rA":2,"rB":1,"perU":[6,13,5,0],"n211":5},{"t":-12,"c":2,"RC":0,"rA":2,"rB":1,"perU":[6,13,5,0],"n211":5},{"t":15,"c":1,"RC":2,"rA":0,"rB":1,"perU":[6,13,5,0],"n211":5},{"t":-12,"c":2,"RC":2,"rA":0,"rB":1,"perU":[6,13,5,0],"n211":5}]
+  s=19 fam=16 target=16 exc=0
+  s=20 fam=16 target=16 exc=0
+  s=21 fam=16 target=16 exc=0
+  s=22 fam=16 target=16 exc=0
+  s=23 fam=16 target=16 exc=0
+  s=24 fam=16 target=16 exc=0
+  s=25 fam=16 target=16 exc=0
+  s=26 fam=16 target=16 exc=0
+  s=27 fam=16 target=16 exc=0
+  s=28 fam=16 target=16 exc=0
+  s=29 fam=16 target=16 exc=0
+  s=30 fam=16 target=16 exc=0
+  s=31 fam=16 target=16 exc=0
+  s=32 fam=16 target=16 exc=0
+  s=33 fam=16 target=16 exc=0
+  s=34 fam=16 target=16 exc=0
+  s=35 fam=16 target=16 exc=0
+  s=36 fam=16 target=16 exc=0
+  s=37 fam=16 target=16 exc=0
+  s=38 fam=16 target=16 exc=0
+  s=39 fam=16 target=16 exc=0
+  totals: fam=560 target=552 exc=8
+V4: extra-211 Diophantine brute force, t in [-120,120], c in {1,2}
+  solutions: 4
+    {"t":-15,"c":2,"geo":"A-mid","pair":"0--15","x":-12,"eq":"G2A"}
+    {"t":-6,"c":1,"geo":"A-mid","pair":"0--6","x":-3,"eq":"G2A"}
+    {"t":6,"c":2,"geo":"B-mid","pair":"3-9","x":6,"eq":"G2A"}
+    {"t":15,"c":1,"geo":"B-mid","pair":"3-18","x":15,"eq":"G2A"}
+  V4 OK: solution set = exactly {(c=2,t=6),(c=1,t=15) B-mid pair (3,t+3) x=t} + row-swap mirrors {(c=1,t=-6),(c=2,t=-15) A-mid pair (0,t) x=t+3}
+V5: N(s) formula vs census
+  V5 OK: N(s)=0 (s=3,6), 12 (s=9,18), 16 (s=4,5,7,8 and s>=10, s<>18); total 552 over spans 3..39
+  census total spans 3..37: 520 (K2082 census: 520)
+  A(s) contribution: 160/span steady (perU sum 10 x 16), 120 at s=9,18; exceptions 4 x perU (6,13,5,0) at s=9,18
+ALL CHECKS PASS
+(node:1062) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
