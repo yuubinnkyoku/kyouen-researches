@@ -8,3 +8,5 @@ K1955/K1956（`research/experiments/e2-collision-census-20261209/`、668点censu
 - +LF則の裏付け: repo既存の出版ログはLF欠如（93a25b54…）で+LFがピン。本キットはLF込みで出版するため、原本ピンに直接ハッシュ一致するrepo正本となる（e2-samefield-structureキットの1m表と同じ扱い）。
 - キット: `research/experiments/e2-collision-census-second-host-reexec-0540z-20261210/`（README・MANIFEST・session-log・scripts/・output/run1,2）。
 - 位置づけ: 再現性確認のみで新規数学主張なし。11x11空盤はUNKNOWN。verdicts不消費。WIN/LOSS裁定はchain ownerのみ。check.py/build.py未実行（repo checkoutなし）。
+
+- 出版コミット: 4d764717（キット9ファイル・1コミット）。fetch-back 9/9 byte-exact。
