@@ -1324,3 +1324,16 @@ node scripts/euler_limit_theorem.js        # Euler積閉形式定理 P(∞)=(2/�
   （エラッタム）。系: 適格 n ≥ 4 の Pell 外は A ≡ 0 (mod 4)。
   KS 記述統計: D = 0.0124・p ≈ 0.43 @10⁴。全 15 チェック 0 違反・
   11×11 空盤は UNKNOWN・verdicts 不消費。
+
+- アメンド 35（K2085 アメンド 8・pell_chain_structure.js）: 主張 21 に
+  アメンド 8 セクションを挿入。kit に pell_chain_structure.js +
+  pell_chain_structure_30.log を追加。Pell 連鎖 n²+8 = 2u² の完全
+  特徴付け: 連鎖は全体が適格（b = u/2 = T_{j+1}(3) の奇素因数は
+  すべて ≡1,3(8)）で A = 2·Π_{q≡1(8),q^e‖b}(2e+1)・B = (A−2)/4・
+  swin = (A−2)/2。偶数指数定理: j 奇では b_j の素因数はすべて
+  ≡1(8)（A = 2τ(b²) ≥ 6・A=2 は j 偶のみ・ord/Frobenius 論法）。
+  rank/flavor 構造（q | T_n(3) ⟺ n ≡ r (mod 2r)・4r | q∓1）を
+  j ≤ 30 全素因数 106 個で検証。A=2 指数 J₂ ∩ [0,30] =
+  {0,2,4,12,24,30}（j=12 で「{0,2,4} のみ」予想の反例）。j ≤ 9 で
+  B の直接箱計数が (A−2)/4 と全一致（(13,54) @ n=63977712 を含む）。
+  全 11 チェック 0 違反・11×11 空盤は UNKNOWN・verdicts 不消費。
