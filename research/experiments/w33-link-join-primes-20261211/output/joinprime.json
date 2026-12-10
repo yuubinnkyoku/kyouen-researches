@@ -1,0 +1,691 @@
+{
+ "M": {
+  "f_vector": [
+   40,
+   540,
+   3240,
+   9360,
+   13824,
+   10080,
+   2880
+  ],
+  "faces": 39964,
+  "facets": 2880,
+  "trapped": 90
+ },
+ "boards": {
+  "Delta": {
+   "f_vector": [
+    40,
+    540,
+    3240,
+    9450,
+    13824,
+    10080,
+    2880
+   ],
+   "faces": 40055,
+   "facets": 2970,
+   "join_exact": true,
+   "join_factor_sizes": [
+    40
+   ],
+   "minimal_nonfaces": 240
+  },
+  "M": {
+   "f_vector": [
+    40,
+    540,
+    3240,
+    9360,
+    13824,
+    10080,
+    2880
+   ],
+   "faces": 39964,
+   "facets": 2880,
+   "join_exact": true,
+   "join_factor_sizes": [
+    40
+   ],
+   "minimal_nonfaces": 330
+  }
+ },
+ "chain": {
+  "1/27": [
+   {
+    "count": 27,
+    "dim": 4,
+    "facets": 112,
+    "vertices": 18
+   }
+  ],
+  "2/18": [
+   {
+    "count": 2,
+    "dim": 3,
+    "facets": 16,
+    "vertices": 8
+   },
+   {
+    "count": 16,
+    "dim": 3,
+    "facets": 33,
+    "vertices": 12
+   }
+  ],
+  "3/12": [
+   {
+    "count": 3,
+    "dim": 2,
+    "facets": 8,
+    "vertices": 6
+   },
+   {
+    "count": 9,
+    "dim": 2,
+    "facets": 12,
+    "vertices": 8
+   }
+  ],
+  "3/8": [
+   {
+    "count": 8,
+    "dim": 2,
+    "facets": 8,
+    "vertices": 6
+   }
+  ],
+  "4/6": [
+   {
+    "count": 6,
+    "dim": 1,
+    "facets": 4,
+    "vertices": 4
+   }
+  ],
+  "4/8": [
+   {
+    "count": 4,
+    "dim": 1,
+    "facets": 4,
+    "vertices": 4
+   },
+   {
+    "count": 4,
+    "dim": 1,
+    "facets": 5,
+    "vertices": 5
+   }
+  ],
+  "5/4": [
+   {
+    "count": 4,
+    "dim": 0,
+    "facets": 2,
+    "vertices": 2
+   }
+  ],
+  "5/5": [
+   {
+    "count": 5,
+    "dim": 0,
+    "facets": 2,
+    "vertices": 2
+   }
+  ]
+ },
+ "checks": [
+  "link multiplicities sum to 37084",
+  "link chain counts match the vertex counts"
+ ],
+ "link_total": 37084,
+ "primes": [
+  2,
+  3,
+  5,
+  7,
+  11,
+  13,
+  17,
+  19,
+  23,
+  29,
+  31,
+  37,
+  41,
+  43,
+  47,
+  53,
+  59,
+  61,
+  67,
+  71,
+  73,
+  79,
+  83,
+  89,
+  97
+ ],
+ "round": 76,
+ "types": {
+  "1/27": {
+   "certificate": {
+    "dim": 5,
+    "euler": 0,
+    "f_vector": [
+     27,
+     243,
+     936,
+     1728,
+     1512,
+     504
+    ],
+    "faces": 4951,
+    "facets": 504,
+    "kind": "smale_dim5",
+    "link_kinds": [
+     [
+      "freedman_dim4",
+      true
+     ]
+    ],
+    "orientable": true,
+    "pi1_trivial": true,
+    "pseudomanifold": true,
+    "reason": "closed 5-manifold, homology S^5, pi_1 = 1 (Smale); torsion above p = 97 is not excluded",
+    "sphere": true,
+    "torsion_open": true,
+    "vertices": 27
+   },
+   "dim": 5,
+   "f_vector": [
+    27,
+    243,
+    936,
+    1728,
+    1512,
+    504
+   ],
+   "face_size": 1,
+   "faces": 4951,
+   "facets": 504,
+   "join_exact": true,
+   "join_factor_sizes": [
+    27
+   ],
+   "join_rank": 1,
+   "minimal_nonface_sizes": [
+    2,
+    3
+   ],
+   "minimal_nonfaces": 117,
+   "multiplicity": 40,
+   "pi1_trivial": true,
+   "pseudomanifold": true,
+   "reduced_betti_f2": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "representative": [
+    0
+   ],
+   "torsion_scan": "round 71 already scanned all p <= 97 for this type",
+   "vertices": 27
+  },
+  "2/18": {
+   "certificate": {
+    "dim": 4,
+    "euler": 2,
+    "f_vector": [
+     18,
+     104,
+     256,
+     280,
+     112
+    ],
+    "faces": 771,
+    "facets": 112,
+    "kind": "freedman_dim4",
+    "link_kinds": [
+     [
+      "poincare_dim3",
+      true
+     ]
+    ],
+    "orientable": true,
+    "pi1_trivial": true,
+    "pseudomanifold": true,
+    "reason": "closed 4-manifold, homology S^4, pi_1 = 1 (Freedman)",
+    "sphere": true,
+    "vertices": 18
+   },
+   "dim": 4,
+   "f_vector": [
+    18,
+    104,
+    256,
+    280,
+    112
+   ],
+   "face_size": 2,
+   "faces": 771,
+   "facets": 112,
+   "join_exact": true,
+   "join_factor_sizes": [
+    18
+   ],
+   "join_rank": 1,
+   "minimal_nonface_sizes": [
+    2
+   ],
+   "minimal_nonfaces": 49,
+   "multiplicity": 540,
+   "pi1_trivial": true,
+   "pseudomanifold": true,
+   "reduced_betti_disagreements": [],
+   "reduced_betti_f2": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "representative": [
+    0,
+    1
+   ],
+   "torsion_scan_primes": 25,
+   "vertices": 18
+  },
+  "3/12": {
+   "certificate": {
+    "dim": 3,
+    "euler": 0,
+    "f_vector": [
+     12,
+     45,
+     66,
+     33
+    ],
+    "faces": 157,
+    "facets": 33,
+    "kind": "poincare_dim3",
+    "link_kinds": [
+     [
+      "surface",
+      true
+     ]
+    ],
+    "orientable": true,
+    "pi1_trivial": true,
+    "pseudomanifold": true,
+    "reason": "closed 3-manifold, homology S^3, pi_1 = 1 (Poincare)",
+    "sphere": true,
+    "vertices": 12
+   },
+   "dim": 3,
+   "f_vector": [
+    12,
+    45,
+    66,
+    33
+   ],
+   "face_size": 3,
+   "faces": 157,
+   "facets": 33,
+   "join_exact": true,
+   "join_factor_sizes": [
+    12
+   ],
+   "join_rank": 1,
+   "minimal_nonface_sizes": [
+    2
+   ],
+   "minimal_nonfaces": 21,
+   "multiplicity": 2880,
+   "pi1_trivial": true,
+   "pseudomanifold": true,
+   "reduced_betti_disagreements": [],
+   "reduced_betti_f2": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "representative": [
+    0,
+    1,
+    8
+   ],
+   "torsion_scan_primes": 25,
+   "vertices": 12
+  },
+  "3/8": {
+   "certificate": {
+    "dim": 3,
+    "euler": 0,
+    "f_vector": [
+     8,
+     24,
+     32,
+     16
+    ],
+    "faces": 81,
+    "facets": 16,
+    "kind": "poincare_dim3",
+    "link_kinds": [
+     [
+      "surface",
+      true
+     ]
+    ],
+    "orientable": true,
+    "pi1_trivial": true,
+    "pseudomanifold": true,
+    "reason": "closed 3-manifold, homology S^3, pi_1 = 1 (Poincare)",
+    "sphere": true,
+    "vertices": 8
+   },
+   "dim": 3,
+   "f_vector": [
+    8,
+    24,
+    32,
+    16
+   ],
+   "face_size": 3,
+   "faces": 81,
+   "facets": 16,
+   "join_exact": true,
+   "join_factor_sizes": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "join_rank": 4,
+   "minimal_nonface_sizes": [
+    2
+   ],
+   "minimal_nonfaces": 4,
+   "multiplicity": 360,
+   "pi1_trivial": true,
+   "pseudomanifold": true,
+   "reduced_betti_disagreements": [],
+   "reduced_betti_f2": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "representative": [
+    0,
+    1,
+    2
+   ],
+   "torsion_scan_primes": 25,
+   "vertices": 8
+  },
+  "4/6": {
+   "certificate": {
+    "dim": 2,
+    "euler": 2,
+    "f_vector": [
+     6,
+     12,
+     8
+    ],
+    "faces": 27,
+    "facets": 8,
+    "kind": "surface",
+    "pseudomanifold": true,
+    "reason": "elementary: chi = 2",
+    "sphere": true,
+    "vertices": 6
+   },
+   "dim": 2,
+   "f_vector": [
+    6,
+    12,
+    8
+   ],
+   "face_size": 4,
+   "faces": 27,
+   "facets": 8,
+   "join_exact": true,
+   "join_factor_sizes": [
+    2,
+    2,
+    2
+   ],
+   "join_rank": 3,
+   "minimal_nonface_sizes": [
+    2
+   ],
+   "minimal_nonfaces": 3,
+   "multiplicity": 2880,
+   "pi1_trivial": true,
+   "pseudomanifold": true,
+   "reduced_betti_disagreements": [],
+   "reduced_betti_f2": [
+    0,
+    0,
+    1
+   ],
+   "representative": [
+    0,
+    1,
+    2,
+    9
+   ],
+   "torsion_scan_primes": 25,
+   "vertices": 6
+  },
+  "4/8": {
+   "certificate": {
+    "dim": 2,
+    "euler": 2,
+    "f_vector": [
+     8,
+     18,
+     12
+    ],
+    "faces": 39,
+    "facets": 12,
+    "kind": "surface",
+    "pseudomanifold": true,
+    "reason": "elementary: chi = 2",
+    "sphere": true,
+    "vertices": 8
+   },
+   "dim": 2,
+   "f_vector": [
+    8,
+    18,
+    12
+   ],
+   "face_size": 4,
+   "faces": 39,
+   "facets": 12,
+   "join_exact": true,
+   "join_factor_sizes": [
+    8
+   ],
+   "join_rank": 1,
+   "minimal_nonface_sizes": [
+    2
+   ],
+   "minimal_nonfaces": 10,
+   "multiplicity": 6480,
+   "pi1_trivial": true,
+   "pseudomanifold": true,
+   "reduced_betti_disagreements": [],
+   "reduced_betti_f2": [
+    0,
+    0,
+    1
+   ],
+   "representative": [
+    0,
+    1,
+    8,
+    17
+   ],
+   "torsion_scan_primes": 25,
+   "vertices": 8
+  },
+  "5/4": {
+   "certificate": {
+    "dim": 1,
+    "euler": 0,
+    "f_vector": [
+     4,
+     4
+    ],
+    "faces": 9,
+    "facets": 4,
+    "kind": "cycle",
+    "pseudomanifold": true,
+    "reason": "elementary: chi = 0",
+    "sphere": true,
+    "vertices": 4
+   },
+   "dim": 1,
+   "f_vector": [
+    4,
+    4
+   ],
+   "face_size": 5,
+   "faces": 9,
+   "facets": 4,
+   "join_exact": true,
+   "join_factor_sizes": [
+    2,
+    2
+   ],
+   "join_rank": 2,
+   "minimal_nonface_sizes": [
+    2
+   ],
+   "minimal_nonfaces": 2,
+   "multiplicity": 8640,
+   "pi1_trivial": false,
+   "pseudomanifold": true,
+   "reduced_betti_disagreements": [],
+   "reduced_betti_f2": [
+    0,
+    1
+   ],
+   "representative": [
+    0,
+    1,
+    2,
+    9,
+    18
+   ],
+   "torsion_scan_primes": 25,
+   "vertices": 4
+  },
+  "5/5": {
+   "certificate": {
+    "dim": 1,
+    "euler": 0,
+    "f_vector": [
+     5,
+     5
+    ],
+    "faces": 11,
+    "facets": 5,
+    "kind": "cycle",
+    "pseudomanifold": true,
+    "reason": "elementary: chi = 0",
+    "sphere": true,
+    "vertices": 5
+   },
+   "dim": 1,
+   "f_vector": [
+    5,
+    5
+   ],
+   "face_size": 5,
+   "faces": 11,
+   "facets": 5,
+   "join_exact": true,
+   "join_factor_sizes": [
+    5
+   ],
+   "join_rank": 1,
+   "minimal_nonface_sizes": [
+    2
+   ],
+   "minimal_nonfaces": 5,
+   "multiplicity": 5184,
+   "pi1_trivial": false,
+   "pseudomanifold": true,
+   "reduced_betti_disagreements": [],
+   "reduced_betti_f2": [
+    0,
+    1
+   ],
+   "representative": [
+    0,
+    1,
+    8,
+    17,
+    26
+   ],
+   "torsion_scan_primes": 25,
+   "vertices": 5
+  },
+  "6/2": {
+   "certificate": {
+    "dim": 0,
+    "f_vector": [
+     2
+    ],
+    "faces": 3,
+    "facets": 2,
+    "kind": "S0",
+    "reason": "two isolated points",
+    "sphere": true,
+    "vertices": 2
+   },
+   "dim": 0,
+   "f_vector": [
+    2
+   ],
+   "face_size": 6,
+   "faces": 3,
+   "facets": 2,
+   "join_exact": true,
+   "join_factor_sizes": [
+    2
+   ],
+   "join_rank": 1,
+   "minimal_nonface_sizes": [
+    2
+   ],
+   "minimal_nonfaces": 1,
+   "multiplicity": 10080,
+   "pi1_trivial": null,
+   "pseudomanifold": true,
+   "reduced_betti_f2": [
+    1
+   ],
+   "representative": [
+    0,
+    1,
+    2,
+    9,
+    18,
+    27
+   ],
+   "vertices": 2
+  }
+ }
+}
