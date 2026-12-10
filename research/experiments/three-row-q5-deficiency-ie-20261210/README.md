@@ -135,10 +135,18 @@ N₅(m) ≥ 6·N₆c(m) ≥ 4m^{3/2} − O(m)、δ₁ 閉形式から
 機械検証: m=4..45 の全 42 点で族員がカタログ中に期待個数
 (= m − t²−2t) ちょうど存在(例 m=45: t=3→(15,11,3) 30 円・
 t=4→(24,18,8) 21 円・t=5→(35,27,15) 10 円)。
-一般化(参考): X=(U+W)/2, Y=(U−W)/2 とすると
-X²+Y² = V²−4、すなわち **(V−X)(V+X) = Y²+4** であり、
-Y²+4 の同パリティ因子分解 d·e(d ≤ e)ごとに X=(e−d)/2, V=(e+d)/2
-と完全パラメータ化される(t-族は d=2, Y=2t の特例)。
+完全パラメータ化(機械検証済み・2026-12-10 第2アメンド):
+X=(U+W)/2, Y=(U−W)/2 とすると X²+Y² = V²−4、すなわち
+**(V−X)(V+X) = Y²+4** であり、各 Y ≥ 1 と Y²+4 の各同パリティ因子分解
+d·e(d ≤ e)ごとに X=(e−d)/2, V=(e+d)/2, U=X+Y, W=X−Y と完全に
+パラメータ化される(t-族は d=2, Y=2t の特例)。Y ≥ 1 は U > W 側のみを
+生成するため、水平鏡映 (W,V,U)(盤面中央線に関する反射・行0↔行2)を
+合わせると解集合全体になる(方程式は U,W に対して対称)。
+機械検証(complete_parametrization_verification.json): m=4..45 全 42 点で
+カタログの 6 点円シグネチャ集合とパラメータ化集合(鏡映込み)が
+**missing=0・extra=0 で集合完全一致**、かつ
+**シグネチャごとの計数公式 count(sig) = m − max(U,V,W) も全 42 点で
+違反ゼロ**(集計公式 N₆c(m)=Σ(m−max span) の強化版)。
 
 ## 範囲と限界
 
@@ -158,6 +166,8 @@ python3 scripts/extend_catalog_q5.py 4 45 catalogs_q5_ext.json
 node scripts/verify_catalog_atoms_q5.js catalogs_q5_ext.json 4,5,...,45
 # # 円構造検証(m=4..45 全点 set equality)
 python3 scripts/verify_circle_structure.py catalogs_q5_ext.json
+# 完全パラメータ化検証(m=4..45 全点・鏡映込み set equality + シグネチャごと計数公式)
+python3 scripts/verify_complete_parametrization.py
 # IE 分解(2走・ftable は m=4..19 公表値 + m=20 新規値)
 node scripts/deficiency_q5.js catalogs_q5_ext.json 4,5,...,45 --ftable output/ftable_m4_19.json
 ```

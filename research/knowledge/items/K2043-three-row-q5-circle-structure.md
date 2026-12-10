@@ -21,6 +21,8 @@ artifacts:
 - {path: research/experiments/three-row-q5-deficiency-ie-20261210/output/circle_structure_verification.json, role: primary-output}
 - {path: research/experiments/three-row-q5-deficiency-ie-20261210/output/circle_structure_stats.json, role: stats-output}
 - {path: research/experiments/three-row-q5-deficiency-ie-20261210/output/constructive_family_verification.json, role: family-verification}
+- {path: research/experiments/three-row-q5-deficiency-ie-20261210/scripts/verify_complete_parametrization.py, role: parametrization-script}
+- {path: research/experiments/three-row-q5-deficiency-ie-20261210/output/complete_parametrization_verification.json, role: parametrization-verification}
 ---
 
 ## 定理（紙証明つき・機械検証 m=4..45）
@@ -63,6 +65,11 @@ Pell 方程式 x² − 2y² = −8 の解 (W,V) = (8,6), (48,34), (280,198), (16
   （(3,3,1)→42, (9,7,3)→36, (15,11,3)→30, (19,15,9)→26, (21,15,1)→24,
   (24,18,8)→21 個等・U/W 入れ替えの鏡像対は同数）。
 - 174 五点円 = 接線型 74 + クリップ型 100（いずれもテンプレートから再生）。
+- **完全パラメータ化検証（第2アメンド）**: 因子分解パラメータ化
+  （鏡映込み）とカタログの 6 点円シグネチャ集合が m=4..45 全 42 点で
+  集合完全一致（missing=0・extra=0）・シグネチャごとの計数公式
+  count(sig) = m − max(U,V,W) も全点違反ゼロ
+  （complete_parametrization_verification.json）。
 
 ## 帰結: N₅ 成長問題の還元
 
@@ -89,13 +96,22 @@ N₅(m) ≥ 4m^{3/2} − O(m)、δ₁ 閉形式（K2042）から
 機械検証: m=4..45 全 42 点で族員がカタログ中に期待個数ちょうど存在
 （constructive_family_verification.json。例 m=45: t=3→(15,11,3) 30 円・
 t=4→(24,18,8) 21 円・t=5→(35,27,15) 10 円）。
-一般化（参考）: X=(U+W)/2, Y=(U−W)/2 とすると X²+Y² = V²−4、すなわち
-**(V−X)(V+X) = Y²+4** であり、Y²+4 の同パリティ因子分解 d·e（d ≤ e）ごとに
-X=(e−d)/2, V=(e+d)/2 と完全パラメータ化される（t-族は d=2, Y=2t の特例）。
+完全パラメータ化（機械検証済み・2026-12-10 第2アメンド）:
+X=(U+W)/2, Y=(U−W)/2 とすると X²+Y² = V²−4、すなわち
+**(V−X)(V+X) = Y²+4** であり、各 Y ≥ 1 と Y²+4 の各同パリティ因子分解
+d·e（d ≤ e）ごとに X=(e−d)/2, V=(e+d)/2, U=X+Y, W=X−Y と完全に
+パラメータ化される（t-族は d=2, Y=2t の特例）。Y ≥ 1 は U > W 側のみを
+生成するため、水平鏡映 (W,V,U)（盤面中央線に関する反射・行0↔行2・
+方程式は U,W に対して対称）を合わせて解集合全体になる。
+機械検証（complete_parametrization_verification.json）: m=4..45 全 42 点で
+カタログの 6 点円シグネチャ集合とパラメータ化集合（鏡映込み）が
+**missing=0・extra=0 で集合完全一致**、かつ
+**シグネチャごとの計数公式 count(sig) = m − max(U,V,W) も全 42 点で
+違反ゼロ**（集計公式 N₆c(m)=Σ(m−max span) の強化版）。
 
 ## エピステミック状態
 
-- 構造定理・計数公式・構成的下界 δ₁=Ω(m^{−7/2}) は紙証明可能（上の証明概略）で、有限検証 m=4..45 が
+- 構造定理・計数公式（シグネチャごと版を含む）・完全パラメータ化・構成的下界 δ₁=Ω(m^{−7/2}) は紙証明可能（上の証明概略）で、有限検証 m=4..45 が
   機械照合済み（全称は証明本文による・検証は有限）。
 - 解供給 Θ(m) は m ≤ 2000 の実測による経験的主張（全称ではない）。
 - 11×11 空盤は UNKNOWN のまま・verdicts 不消費・check.py/build.py 未実行
