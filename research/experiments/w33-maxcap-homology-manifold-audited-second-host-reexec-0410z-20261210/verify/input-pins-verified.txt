@@ -1,0 +1,32 @@
+# w33 audited-state second-host re-exec: staging pin verification (zero-transcription)
+# Host: sandbox host 2 (non-mount), 2026-12-10 ~04:00-04:06Z, fetched from main @ 8d3e3144
+# (kit state = audited 6e418141: gate doc 940->1030, TestLinksArtifact added,
+#  size-resolved f-vector tables, recomputed artifact)
+# Transport: github_app.get_file_contents -> file_system.write_file, then
+# git blob SHA-1 recomputed locally and compared with the GitHub API blob sha.
+
+== w33 kit files staged from research/experiments/w33-maxcap-homology-manifold-20261210 ==
+README.md       09594aab6c63abdc2bcd19867adffbac25a1633f  MATCH
+links.py        ee30f3b66a87e23221442e25513f309daa451d56  MATCH
+run.py          6f8a5b4482a1d6c5281c5711fce63dd1effaad45  MATCH
+test_links.py   f7a8e7e3af763da93d89cfacdd204968092cc193  MATCH
+output/links.json 371a9baf0af20475aa497d8df158e068533c59d0  MATCH
+git-blob SHA-1: 5/5 MATCH
+published links.json sha256 = 8ba562fa13ed212ab15663cd40a472b69de4f123d599a9ffb6a1830a9c025f11
+(== the README's TestLinksArtifact digest pin, verified before execution)
+
+== import chain staged zero-transcription (9 modules, git-blob MATCH) ==
+cap-complex-cup-products-20261210/cohomology.py        b48ffb3669180603452544a12c1f6bc96b63c793  MATCH
+cap-complex-morse-compression-20261210/compression.py 2277ed11eb6cbc8105b541645c6445fedc82dd09  MATCH
+cap-complex-morse-20261210/morse.py                   38b33a43be7ef84363ee237d23fdecd233a5f1e1  MATCH
+cap-complex-homology-20261209/capcomplex.py           f2f95ce810c864ea704542c982a53eb0d5722a38  MATCH
+cap-layer-extension-20261209/extension.py              03693f4a1c5b54910ccafc46f39c9ae436237c2e  MATCH
+cap-exchange-rigidity-20261209/exchange.py           6bdf149b6f0de66ef60615c4f392b333a043c434  MATCH
+h34-saturation-20261208/gfext.py                      91d2df0e8d56c42907697b010b064a2a5dffe85b  MATCH
+h34-saturation-20261208/herm.py                       5b1e844df5ee40627a86ffe9eb35febfbce7de01  MATCH
+h34-saturation-20261208/sat.py                        b3ee1cfe72d3a6dfe5fe9a89e3365857bc173fc5  MATCH
+
+== round-66 artifact (Betti gate input, staged after first test run) ==
+cap-complex-morse-compression-20261210/output/morse-complex.json  0153f15e07daf6e467a770082e8b1ba5af1c230b  MATCH
+
+TOTAL: 15/15 staged files git-blob SHA-1 MATCH (5 kit + 9 chain + 1 artifact)

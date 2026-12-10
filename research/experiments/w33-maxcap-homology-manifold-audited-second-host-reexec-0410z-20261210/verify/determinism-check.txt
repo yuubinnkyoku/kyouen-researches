@@ -1,0 +1,53 @@
+# w33 audited-state second-host re-exec: determinism and byte-comparison record
+# Host: sandbox host 2 (non-mount), python 3.12.14, 2026-12-10 ~04:00-04:06Z
+
+== environment note (disclosed) ==
+The sandbox environment restarted mid-session (503 DNS failure on the remote
+runner) and wiped the earlier local staging of the pre-audit kit state; all
+staging for this re-exec was re-fetched fresh from main AFTER the restart.
+The earlier pre-audit re-exec kit (60339263) and its fetch-back verification
+were completed and published before the restart and are unaffected.
+
+== runs ==
+python3 run.py          (exit 0, ~20.9 s, stderr empty)
+python3 run.py --write  > wrun1 (exit 0, ~19.7 s, stderr empty)
+python3 run.py --write  > wrun2 (exit 0, ~19.6 s, stderr empty)
+
+stdout: plain run == --write run modulo the final "wrote ..." line;
+wrun1 == wrun2 byte-identical (cmp).
+written links.json run1 == run2 == published output/links.json, all
+byte-identical (sha256 8ba562fa13ed212ab15663cd40a472b69de4f123d599a9ffb6a1830a9c025f11,
+git blob 371a9baf...).
+
+== in-run gates (all runs) ==
+W(3,3): M 39,964 faces, 0 failing links (mod 2 homology 6-manifold);
+delta 40,054 faces, 1,030 failing links (the audited 940->1030 correction
+reproduced: the 940 was a true subset of faces plus 90 purity-violation
+facets, i.e. the full downward closure of the 90 trapped maximal 4-caps);
+pd(M)=True only for W(3,3) among the eight complexes;
+printed sha256 == published artifact digest.
+
+== tests ==
+python3 -m unittest test_links -v:
+  first run: 31/32 OK, 1 ERROR (FileNotFoundError: the round-66 artifact
+  cap-complex-morse-compression-20261210/output/morse-complex.json was not
+  staged initially). The artifact was then fetched zero-transcription
+  (git blob 0153f15e... MATCH) and the suite re-run; the checker/tests were
+  never modified.
+  run1: Ran 32 tests, OK (exit 0, ~60.8 s)
+  run2: Ran 32 tests, OK (exit 0, ~60.1 s)
+  test1 == test2 byte-identical except the wall-clock line
+  ("Ran 32 tests in 60.780s" vs "60.106s"), the only diff.
+Includes the new TestLinksArtifact (test_boards_block, test_digest,
+test_w33_block): re-derives the whole payload and fails if the file or
+digest drifts - all OK on this host.
+
+== reproduced headline numbers (K2033/K2034 audited state) ==
+M(W(3,3)): 39,964 links all spheres, closed orientable mod 2 homology
+6-manifold with the cohomology of CP^3 (F_2[a]/(a^4), K2021);
+delta failure exactly the downward closure of the 90 trapped maximal
+4-caps: 40 vertices (S^5 v 9 S^2) / 540 edges (S^4 v S^1) / 360 triangles
+(2 components) / 90 caps (impure facets, 4-dim in a 6-complex);
+M = delta minus those 90 caps, the largest 6-dim homology-manifold
+subcomplex; Betti gate vs round-66 artifact all eight complexes OK.
+No claims changed; 11x11 UNKNOWN; verdicts not consumed.
