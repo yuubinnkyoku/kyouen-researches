@@ -1,0 +1,77 @@
+== ie_tier_analysis.py: 3xm q=4 delta3 per-profile tier analysis ==
+model: 3xm q=4 row-full, D=C(m,3)^3, atoms = 220 chord-aligned + 211 det4=0
+data: m=4..26 (published consolidated perProfile, independent re-run m=4..12 exact match)
+
+[C1] weight-assembly identity: delta3 = sum_v T(v)*prod_r C(m-u_r,3-u_r)/C(m,3)^3
+  exact fraction match for all m=4..26: PASS
+
+[C2] Theorem B recheck: T(0,3,3) = 3*C(m,3), contribution = 3/C(m,3)
+  count identity all m: PASS; contribution m=26: 3/2600 = 1.153846e-03
+
+[C3] Theorem A recheck: comp3(m) = sum_k N(k)^3 (closed form), comp3 <= T(2,2,2)
+  comp3 <= T(2,2,2) all m: PASS (m=26: comp3=26533, T(2,2,2)=78451)
+
+[T1] per-class exact contribution to delta3 (sum over perms), m=13..26
+class    |u|   m=13   m=14   m=15   m=16   m=17   m=18   m=19   m=20   m=21   m=22   m=23   m=24   m=25   m=26
+1,2,2  |5| 0.62130 0.49373 0.39510 0.32812 0.27306 0.23068 0.19731 0.17202 0.14985 0.13340 0.11848 0.10515 0.09432 0.08455
+0,3,3  |6| 0.01049 0.00824 0.00659 0.00536 0.00441 0.00368 0.00310 0.00263 0.00226 0.00195 0.00169 0.00148 0.00130 0.00115
+1,2,3  |6| 0.00298 0.00217 0.00161 0.00124 0.00096 0.00077 0.00065 0.00055 0.00046 0.00039 0.00033 0.00028 0.00024 0.00020
+2,2,2  |6| 0.72383 0.53332 0.40068 0.31922 0.25604 0.20730 0.16936 0.14285 0.12095 0.10471 0.09079 0.07899 0.06974 0.06170
+1,3,3  |7| 0.29183 0.21455 0.16037 0.12332 0.09597 0.07610 0.06132 0.05023 0.04137 0.03472 0.02925 0.02476 0.02114 0.01812
+2,2,3  |7| 0.85704 0.62816 0.46768 0.35953 0.27913 0.22087 0.17786 0.14569 0.11992 0.10068 0.08464 0.07146 0.06090 0.05209
+2,3,3  |8| 1.13360 0.83765 0.63061 0.48793 0.38257 0.30588 0.24865 0.20500 0.17010 0.14350 0.12154 0.10361 0.08901 0.07688
+3,3,3  |9| 0.20524 0.15120 0.11353 0.08737 0.06819 0.05440 0.04418 0.03632 0.03002 0.02525 0.02132 0.01812 0.01551 0.01335
+
+[T1b] tier indicators: contribution*m^3 (m^-3 tier -> const) and *m^4 (m^-4 tier -> const), m=13..26
+class    |  contrib*m^3 (m=13,17,21,26)          |  contrib*m^4 (m=13,17,21,26)
+1,2,2  |   1365.0   1341.6   1387.8   1486.1 |     17745     22807     29144     38638
+0,3,3  |     23.0     21.7     20.9     20.3 |       300       368       439       527
+1,2,3  |      6.5      4.7      4.3      3.6 |        85        80        90        94
+2,2,2  |   1590.2   1257.9   1120.1   1084.5 |     20673     21385     23523     28197
+1,3,3  |    641.1    471.5    383.2    318.5 |      8335      8015      8046      8282
+2,2,3  |   1882.9   1371.3   1110.5    915.6 |     24478     23313     23322     23805
+2,3,3  |   2490.5   1879.6   1575.3   1351.3 |     32377     31953     33081     35135
+3,3,3  |    450.9    335.0    278.1    234.6 |      5862      5695      5839      6101
+
+[T2] sliding-window LSQ fits contrib*m^3 = b + a/m (b: apparent m^-3 comp, a: apparent m^-4 comp)
+1,2,2: [13-19] b= 1315.8 a=     511 r= 16.4  [16-22] b= 1593.5 a=   -4257 r= 20.4  [19-26] b= 1857.6 a=   -9653 r= 10.2  [22-26] b= 1846.8 a=   -9368 r=  2.8  
+0,3,3: [13-19] b=   17.3 a=      74 r=  0.0  [16-22] b=   17.5 a=      70 r=  0.0  [19-26] b=   17.7 a=      67 r=  0.0  [22-26] b=   17.7 a=      66 r=  0.0  
+1,2,3: [13-19] b=   -0.4 a=      89 r=  0.2  [16-22] b=    1.9 a=      48 r=  0.1  [19-26] b=    1.3 a=      61 r=  0.1  [22-26] b=    0.5 a=      81 r=  0.0  
+2,2,2: [13-19] b=  255.0 a=   17000 r= 36.1  [16-22] b=  559.9 a=   11795 r= 19.0  [19-26] b=  871.1 a=    5404 r=  8.3  [22-26] b=  913.8 a=    4384 r=  4.6  
+1,3,3: [13-19] b=  -62.6 a=    9112 r=  3.7  [16-22] b=    5.6 a=    7935 r=  3.6  [19-26] b=   44.1 a=    7151 r=  1.5  [22-26] b=   36.9 a=    7329 r=  0.4  
+2,2,3: [13-19] b= -233.5 a=   27381 r= 13.5  [16-22] b=   -6.1 a=   23465 r= 12.2  [19-26] b=   98.6 a=   21329 r=  4.0  [22-26] b=   55.0 a=   22396 r=  1.1  
+2,3,3: [13-19] b=  -20.4 a=   32457 r= 17.7  [16-22] b=  266.9 a=   27490 r= 13.5  [19-26] b=  395.6 a=   24872 r=  4.7  [22-26] b=  379.5 a=   25273 r=  0.4  
+3,3,3: [13-19] b=  -23.9 a=    6140 r=  3.7  [16-22] b=   31.9 a=    5173 r=  2.6  [19-26] b=   50.2 a=    4803 r=  0.9  [22-26] b=   46.2 a=    4902 r=  0.1  
+
+[T2b] (2,2,2) split: comp3 part (Theorem A closed form, m^-2 tier) + class-triple part (m^-4 tier)
+  m : comp3part*m^3 (=13.5m*(1+..)) : classpart*m^3 : classpart*m^4
+  20 :        286.6 :        856.3 :      17125
+  22 :        313.3 :        801.7 :      17638
+  24 :        340.0 :        751.9 :      18046
+  26 :        366.8 :        717.7 :      18661
+
+[T3] corrected asymptotic tier booking of delta3 (empirical, m<=26 data + published constants)
+  m^-2 tier: chord triples (2,2,2)|220^3 = 27/2 = 13.5 (Theorem A, unchanged)
+  m^-3 tier: t-blocks 108*(10*beta+20c) = 1667.0 (conjecture-based)
+             + (0,3,3) exactly 18 (Theorem B; exact form 3/C(m,3))
+             + provisional big-class m^-3 components (T2 fits, uncertain):
+               (2,3,3)~380, (2,2,3)~60, (3,3,3)~48, (1,3,3)~40  => ~530 total (provisional)
+  m^-4 tier: (2,2,2) class triples 216*(394c+45ln2/(8pi)) = 21371.6 (conjecture-based)
+             + big-union classes (T2 late-window a values, still converging):
+               (2,3,3)~25000, (2,2,3)~22000, (1,3,3)~7300, (3,3,3)~4900  => ~59200 (empirical)
+  kappa4 total ~ 80572  => delta3*m^3 turnaround m* = sqrt(kappa4/13.5) ~ 77
+  (published estimate K2068: m* ~ 45-55, based on the incomplete m^-4 booking 21372)
+
+[T3b] erratum targets (published bookings vs corrected):
+  K2071: 't-block contribution = 216*16.5*m^2/m^6 = Theta(m^-4)'
+    -> WRONG weight: (1,2,2)/(2,2,1)/(2,1,2) unions are 5-point, weight 108/(m^3(m-1)^2)
+       contribution = 108*(10*beta+20c)/m^3 = Theta(m^-3) (K2070 sec.10 itself says Theta(m^-3))
+  K2074/K2075 'IE 2nd tier constant -> 16.6759030 (t-blocks + f')'
+    -> not a tier constant: t-blocks are m^-3 tier (weight 108/m^5), f' is m^-4 tier
+       (2,2,2)-group (weight 216/m^6, with 394c); the m^-3 tier also contains the
+       exact 18 (Theorem B) and provisional big-class components; the m^-4 tier is
+       dominated by classes absent from the published booking (~59200 vs 21372).
+
+epistemic: C1/C2/C3 exact machine checks (m=4..26); tier classification and fits
+are empirical (m<=26); density constants c/beta/45ln2(8pi) are published conjectures;
+big-class b-components are provisional (slow convergence); no universal claim.

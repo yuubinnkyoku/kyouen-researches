@@ -145,6 +145,7 @@ XS=1000,100000,10000000 node scripts/density_analysis2.js # f′ 族密度（K20
 TABLE=1000000 node scripts/density_analysis2.js          # span 表+f′ 収束系列
 XS=1000,20000,100000,1000000,10000000 node scripts/density_analysis3.js # (1,2,2) 族密度（K2075）
 TABLE=1000000 node scripts/density_analysis3.js          # span 表+T 収束系列
+python3 scripts/ie_tier_analysis.py            # IE 階層ブッキング検証（K2076）
 MMIN=31 MMAX=35 node scripts/verify_q4_delta3_fast.js # 重い δ₃（数時間）
 ```
 
@@ -179,3 +180,13 @@ MMIN=31 MMAX=35 node scripts/verify_q4_delta3_fast.js # 重い δ₃（数時間
   窓積分・Euler 積留数は厳密。IE 第 2 階層 16.6759 は 3 予想
   （c・f′・β）の合成で経験則成分ゼロ。構造カウンターは
   m=80..92 までライブ照合（m=93..100 実行中）。
+- IE 階層ブッキング（K2076）: weight-assembly 恒等式・定理 A/B は
+  m=4..26 全点で厳密機械検証（Fraction 演算・出版 δ₃ の全桁再構成）。
+  出版チェーンの重み・階層の誤りを訂正: K2071 の t ブロック重み
+  216/m⁶ は 108/(m³(m−1)²)) の取り違え（寄与は Θ(m⁻³)）・
+  K2074/K2075 の「IE 第 2 階層定数 16.6759」は m⁻³（t ブロック
+  1666.96）と m⁻⁴（f′+394c = 21371.6）の混屬。訂正後
+  δ₃ = 13.5/m² + [1667+18(+暫定~530)]/m³ + [21372+~59200]/m⁴ +
+  O(m⁻⁵)・κ₄ ≈ 80572 → δ₃·m³ 転反点 m* ≈ 77（K2068 の 45-55 から
+  更新・予測）。階層分類・フィットは m≤26 の経験則・大クラスの
+  m⁻³ 暫定成分は収束中で未確定。
