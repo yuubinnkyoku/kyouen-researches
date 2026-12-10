@@ -1,0 +1,28 @@
+doily    v=15  alpha=5  maxcaps=6     saturation={'3': 20, '5': 6} trap=3 (0.0s)
+   j=2  caps=60      spectrum={'1': 60}                              uncovered=0      maximal=0
+   j=3  caps=80      spectrum={'0': 20, '1': 60}                     uncovered=20     maximal=20
+   j=4  caps=30      spectrum={'1': 30}                              uncovered=0      maximal=0
+GQ(2,4)  v=27  alpha=6  maxcaps=72    saturation={'5': 216, '6': 72} trap=5 (0.0s)
+   j=2  caps=216     spectrum={'5': 216}                             uncovered=0      maximal=0
+   j=3  caps=720     spectrum={'2': 720}                             uncovered=0      maximal=0
+   j=4  caps=1080    spectrum={'1': 1080}                            uncovered=0      maximal=0
+   j=5  caps=648     spectrum={'0': 216, '1': 432}                   uncovered=216    maximal=216
+W(3,3)   v=40  alpha=7  maxcaps=2880  saturation={'4': 90, '7': 2880} trap=4 (0.8s)
+   j=2  caps=540     spectrum={'112': 540}                           uncovered=0      maximal=0
+   j=3  caps=3240    spectrum={'16': 360, '33': 2880}                uncovered=0      maximal=0
+   j=4  caps=9450    spectrum={'0': 90, '8': 2880, '12': 6480}       uncovered=90     maximal=90
+   j=5  caps=13824   spectrum={'4': 8640, '5': 5184}                 uncovered=0      maximal=0
+   j=6  caps=10080   spectrum={'2': 10080}                           uncovered=0      maximal=0
+H(3,4)   v=45  alpha=9  maxcaps=200   saturation={'5': 216, '7': 4320, '9': 200} trap=4 (0.9s)
+   j=2  caps=720     spectrum={'10': 720}                            uncovered=0      maximal=0
+   j=3  caps=5280    spectrum={'2': 2160, '4': 3120}                 uncovered=0      maximal=0
+   j=4  caps=19080   spectrum={'0': 1080, '1': 12960, '2': 2880, '3': 2160} uncovered=1080   maximal=0
+   j=5  caps=34200   spectrum={'0': 11880, '1': 19440, '2': 2880}    uncovered=11880  maximal=216
+   j=6  caps=29280   spectrum={'0': 12960, '1': 15840, '2': 480}     uncovered=12960  maximal=0
+   j=7  caps=11520   spectrum={'0': 4320, '1': 7200}                 uncovered=4320   maximal=4320
+   j=8  caps=1800    spectrum={'1': 1800}                            uncovered=0      maximal=0
+W(3,4)   v=85  alpha=17 maxcaps=120   saturation={'5': 272, '17': 120} trap=3 (24.1s)
+   j=2  caps=2720    spectrum={'6': 2720}                            uncovered=0      maximal=0
+   j=3  caps=43520   spectrum={'0': 2720, '2': 40800}                uncovered=2720   maximal=0
+   j=4  caps=388960  spectrum={'0': 123760, '1': 244800, '2': 20400} uncovered=123760 maximal=0
+wrote extension.json sha256=674f237efd0d81e1

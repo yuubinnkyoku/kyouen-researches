@@ -1,0 +1,37 @@
+staging-pins: cap-layer-extension second-host re-exec input integrity (0610z, 2026-12-10)
+========================================================================================
+
+All files fetched zero-transcription from repo main (GitHub API get_file_contents
+-> sandbox write -> hash gate). Gate applied to every file:
+
+(1) git blob SHA-1 gate: locally computed sha1("blob <len>\0" + bytes) vs the
+    blob SHA reported by the GitHub API for the repo file.
+
+Results: 7/7 blob SHA-1 MATCH.
+
+target kit (research/experiments/cap-layer-extension-20261209)
+run.py              blob 57a0e5b573d70de21cff60e16e19b5306f490eb6  sha256 2f3ccaa31da6c831636fea6515fa1b2b11dcc772214e5b608608417db1fcb3da  5,496 B
+test_extension.py   blob 0d89595982907721eb7321e1a3854f130140a2e6  sha256 3b2665e7ac9bb7c4c88284672dee651b733d93e60df8ae2a60d5293ae0a0a530  11,000 B
+
+library input (staged as sibling per extension.py's EXP = dirname(HERE) layout;
+same bytes already blob-verified for the w33 / cap-complex-homology re-execs
+earlier this session)
+extension.py        blob 03693f4a1c5b54910ccafc46f39c9ae436237c2e  sha256 68b3e5ebcf88114622c4d7a92e0e13d6a33ca697841abeb02d491c3d5b8472de  13,935 B
+
+published artifact (comparison reference, byte-fetched)
+output/extension.json  24,533 bytes  blob 48e0a1b942585b021df3aa5c0aee2308bd1d5eff
+                        sha256 674f237efd0d81e14ad7fd8213ba276b6eff073c97fbca598c0f19347fd51d86
+
+dependency chain (h34 gfext/herm/sat + exchange) reused from the same session's
+verified staging tree; blob SHAs as recorded in the cap-exchange-rigidity kit's
+verify/staging-pins.txt (gfext 91d2df0e / herm 5b1e844d / sat b3ee1cfe) and the
+exchange kit pins (exchange.py 6bdf149b). All re-verified by blob gate at fetch
+time in this session.
+
+Notes
+- extension.py imports only stdlib + the staged sibling chain; no numpy is
+  exercised on this path. `uv run --locked` is replaced by plain python3.
+- The target kit has no MANIFEST-sha256.txt; the repo's published extension.json
+  serves as the byte reference.
+- Environment: Python 3.12.14, fresh sandbox host (no repo checkout; GitHub
+  API only).
