@@ -46,4 +46,14 @@ TOTAL_BAD=0, OK=1003; partner-spectrum: run1==run2==published(+LF) byte-identica
 with the parallel publications; per the non-duplication protocol this session did not
 publish its own copies of those two kits.
 
-Post-push fetch-back verification: PENDING (filled after push).
+Post-push fetch-back verification (filled after push)
+----------------------------------------------------
+Commit 843b4d71 fetched back (12 files: 11 kit files + research/log entry) and
+compared byte-exact against the local staged originals:
+
+- 12/12 MATCH, including both 257,557-byte branch_orbits.log files
+  (sha256 28790936... on repo == staged == target-kit MANIFEST pin) and both
+  sweep_branches.log files (264c5214... / ad904296... == staged, timing lines
+  as disclosed). README/MANIFEST/session-log/verify files and the log entry all
+  byte-exact. No repair needed: the chunk-verified push landed complete on the
+  first attempt (the unit-law kit lesson applied from the start).
