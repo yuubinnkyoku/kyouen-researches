@@ -41,7 +41,7 @@ artifacts:
   note: "8 複体の面数・Betti・PD・次元、W(3,3) の M と Δ の面サイズ別リンク f-vector と Betti の多重集合、失敗モード。canonical JSON、sha256 8ba562fa13ed212ab15663cd40a472b69de4f123d599a9ffb6a1830a9c025f11、2 回連続実行で byte 一致"
 - path: research/experiments/w33-maxcap-homology-manifold-20261210/test_links.py
   role: verifier
-  note: "32 テスト。円周・道・三角形 1 枚・四面体の境界・三角形+自由辺で球面判定を両方向に較正し、サイズ別のリンク f-vector 表を厳密に固定し（f-vector の反転は χ も Betti も保つのでこの表だけが検出できる）、artifact を再計算して sha256 まで照合する。M のリンク 0 失敗・サイズ別 Betti パターン・6-cap 重複度・PD が M だけ通ることも固定する"
+  note: "33 テスト。円周・道・三角形 1 枚・四面体の境界・三角形+自由辺に加え、6 次元の較正として S^2*S^3（=S^6、40 ファセット、頂点リンクは S^1*S^3=S^5）が 0 失敗・Betti が S^6、ファセットを 1 枚除くとサイズ 1〜6 の全サイズで失敗することを固定し、サイズ別のリンク f-vector 表を厳密に固定し（f-vector の反転は χ も Betti も保つのでこの表だけが検出できる）、artifact を再計算して sha256 まで照合する。M のリンク 0 失敗・サイズ別 Betti パターン・6-cap 重複度・PD が M だけ通ることも固定する"
 - path: research/experiments/w33-maxcap-homology-manifold-20261210/README.md
   role: proof
   note: "判定法・較正表・結果表・3 つの閉じ方（pure/向き付け可能性/PD pairing）・限界"

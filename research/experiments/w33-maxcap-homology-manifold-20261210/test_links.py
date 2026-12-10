@@ -22,6 +22,22 @@ C = L.C
 _CACHE = {}
 
 
+def _octahedron_facets():
+    """Boundary of the octahedron: three pairs, one vertex chosen from each."""
+    return [(1 << a) | (1 << (2 + b)) | (1 << (4 + c))
+            for a in range(2) for b in range(2) for c in range(2)]
+
+
+def _simplex_boundary(n):
+    """Facets of the boundary of the (n-1)-simplex on vertices 0..n-1."""
+    return [((1 << n) - 1) ^ (1 << drop) for drop in range(n)]
+
+
+def _join(facets_a, facets_b, shift):
+    """Facets of the join, with b's vertices shifted by ``shift``."""
+    return [a | (b << shift) for a in facets_a for b in facets_b]
+
+
 def census(name):
     """Census of a board, cached: the M pass alone takes about ten seconds."""
     if name not in _CACHE:
@@ -100,6 +116,29 @@ class TestCensusOnHandComplexes(unittest.TestCase):
         facets = [0b1110, 0b1101, 0b1011, 0b0111]
         _, failures = L.link_census(facets)
         self.assertEqual(failures, [])
+
+    def test_join_of_two_spheres_is_a_six_manifold(self):
+        """A 6-dimensional control, which the first version of this suite lacked.
+
+        ``S^2 * S^3`` is a simplicial ``S^6``: 40 facets, 11 vertices, and the
+        link of a vertex is ``S^1 * S^3 = S^5``, so the positive control has the
+        non-trivial link structure the cap complex has, not just simplices.
+        Dropping one facet gives a genuine negative control in the same
+        dimension, and it fails at every face size.
+        """
+        facets = _join(_octahedron_facets(), _simplex_boundary(5), 6)
+        self.assertEqual(len(facets), 40)
+        self.assertEqual(max(bin(f).count("1") for f in facets), 7)
+        _, failures = L.link_census(facets)
+        self.assertEqual(failures, [])
+        levels = []
+        for k in range(7):
+            levels.append(sorted({s for f in facets for s in L.subsets(f)
+                                  if s and s.bit_count() == k + 1}))
+        self.assertEqual(C.Complex(levels, "S2*S3").betti(),
+                         [1, 0, 0, 0, 0, 0, 1])
+        _, broken = L.link_census(facets[:-1])
+        self.assertEqual({f["size"] for f in broken}, {1, 2, 3, 4, 5, 6})
 
     def test_lower_dimensional_facet_breaks_purity(self):
         # a triangle plus a free edge sharing vertex 0: both are facets, and the

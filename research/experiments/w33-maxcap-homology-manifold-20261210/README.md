@@ -48,6 +48,14 @@ Hand complexes, whose answer is known before any code runs:
 | one triangle | no | 6 failures (3 vertices, 3 edges) |
 | tetrahedron boundary | yes, `S^2` | 0 failures |
 | a triangle plus a free edge | no | fails: a facet below the top dimension |
+| `S^2 * S^3` = `S^6` (40 facets, 11 vertices) | yes, `S^6` | 0 failures; vertex links are `S^1 * S^3 = S^5` |
+| the same with one facet removed | no | 126 failures, at every size 1-6 |
+
+The last two rows matter most: the earlier rows are controls in dimension 1
+and 2, and the verdicts of this round live in dimension 6. The join `S^2 * S^3`
+is a simplicial `S^6` whose vertex links are genuine 5-spheres, not simplices,
+so it exercises the same link structure the cap complex has; removing one facet
+breaks it at every face size.
 
 The sphere predicate is tested in both directions: `[2]` is `S^0` and `[1]` is
 not; `[1,1]` is `S^1` and `[1,0]` (a path) is not; `[1,0,1]` is `S^2` and
@@ -179,5 +187,5 @@ Not settled:
 sha256 `8ba562fa13ed212ab15663cd40a472b69de4f123d599a9ffb6a1830a9c025f11`;
 two consecutive runs are byte-identical, and `TestLinksArtifact` re-derives the
 whole payload and fails if the file, or the digest, drifts. `test_links.py`
-holds 32 tests; its Betti gate compares this round's `F_2` computation with
+holds 33 tests; its Betti gate compares this round's `F_2` computation with
 round 66's artifact for all eight complexes.
