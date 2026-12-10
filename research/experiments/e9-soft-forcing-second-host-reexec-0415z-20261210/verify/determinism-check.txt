@@ -1,0 +1,48 @@
+# e9 second-host re-exec: determinism and byte-comparison record
+# Host: sandbox host 2 (non-mount), node v22.23.5, 2026-12-10 ~04:11Z
+
+== runs ==
+node --no-warnings scripts/e9_soft_forcing.js > run1  (exit 0, ~8.9 s, stderr empty)
+node --no-warnings scripts/e9_soft_forcing.js > run2  (exit 0, ~8.9 s, stderr empty)
+
+run1 == run2 byte-identical (cmp): IDENTICAL
+sha256(run1) = sha256(run2) = 4c7c672239549de70f60435b20adf98ea4c9246994e37dc15703582bb21a81b7  (33,200 B)
+
+== comparison with the published kit logs ==
+published output/run1/e9.log == published output/run2/e9.log (git blob 4ebf75af...)
+run1 == published run1: IDENTICAL (cmp, 0 bytes differ)
+run2 == published run2: IDENTICAL (cmp, 0 bytes differ)
+No trailing-newline divergence: published e9 logs keep the raw stdout bytes.
+
+== in-run gates (both runs) ==
+S0 input pins 10/10 PIN OK (7 e3 files + e4.log + e7.log + e8.log),
+   e8.log parsed (S8 rows=95, hardFpp=39390/44254, allHardFpp=40,
+   cont rows=6), e7.log parsed (95/95, allHard=21, gList=21,
+   accidental=0);
+S1-S8 identical structure to e8 (branches 110, candidates 95, census
+   412, classes 117,170, bound match 95/95, dichotomy 0, brute 124,
+   walk 2,236/172 orbits, F/F'/F'' 16,646/26,422/39,390, all-hard
+   21/21/40, realized 2/2/2);
+S8c Lemma K: j=t-1 classes 24,216 (z odd 24,216, v2(M)=3 24,216,
+   decided 24,216, soft 24,216); points 704 with v2(w)=v2(r)=t-1 and
+   v2(s+-)>=t, 704/704;
+S9 Corollary I violations 0; S9b Corollary L/M soft MIXED forcing:
+   trichotomy hard-neither 39,390 / main-forced 2,432 / flip-forced
+   2,432 of MIXED 44,254; point cross-tab hard->neither 56,
+   softMain->main 164, softFlip->flip 164, violations 0;
+S9c Corollary N cap-open PURE: 692 PURE+1 / 692 PURE-1 (realized 9+9),
+   292 points exactly both, violations 0;
+S10 Proposition G under F' 21/21 failures 0; S10b Corollary M bounds:
+   tightening on 55 of 95 branches; hardFpp=0 branches with MIXED>0: 0;
+S11 summary. TOTAL_BAD=0 (both runs).
+
+== reproduced headline numbers (K2022/K2023) ==
+global #neither orbits <= 39,390 (sharpened from 44,254 by Corollary M);
+largest tightenings: pos(301729,60817) 6180->5604, pos(5473,1)
+1956->1716, pos(577,145) 1728->1296; pos(89,17) 36 -> 24 with the
+two-sided bound 2 <= #neither orbits <= 24 (the 12 soft classes are
+exactly main/flip, never neither); Lemma K soft 2-unit forcing
+(j=v2(g)=t-1 => v2(w)=v2(r)=t-1 exactly, v2(s+-)>=t) verified on
+24,216 classes / 704 points; Lemma J 2-unit point check 632 hard
+points, blocked-side violations 0.
+No claims changed; 11x11 UNKNOWN; verdicts not consumed.
