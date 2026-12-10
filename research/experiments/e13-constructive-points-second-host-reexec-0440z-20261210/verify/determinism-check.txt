@@ -1,0 +1,48 @@
+# e13 second-host re-exec: determinism and byte-comparison record
+# Host: sandbox host 2 (non-mount), node v22.23.5, 2026-12-10 ~04:30-04:35Z
+
+== runs ==
+node --no-warnings scripts/e13_constructive_points.js > run1  (exit 0, ~2m47s, stderr = per-branch progress lines with wall-clock ms only)
+node --no-warnings scripts/e13_constructive_points.js > run2  (exit 0, ~2m47s, stderr = same form)
+
+run1 == run2 byte-identical (cmp): IDENTICAL
+sha256(run1) = sha256(run2) = 5f4682cd63e26b205014746730aaf717e9551f077f55fa6652ebcd339a07b11a  (33,692 B)
+
+== comparison with the published kit logs ==
+published output/run1/e13.log == published output/run2/e13.log (git blob 6e776283...)
+run1 == published run1: IDENTICAL (cmp, 0 bytes differ)
+run2 == published run2: IDENTICAL (cmp, 0 bytes differ)
+No trailing-newline divergence: published e13 logs keep the raw stdout bytes.
+(stderr progress lines carry wall-clock ms and are not part of the
+deterministic log; stdout is fully deterministic.)
+
+== in-run gates (both runs) ==
+S0 input pins 9/9 PIN OK; e10.log parsed (S8 rows=95, S14 deltas=44,
+   bounds=44); E11 S0-S6 verbatim re-run: E11_TOTAL_BAD=0;
+   bound/DEAD/MIXED/hardF/hardFprime/hardFpp match vs e10 S8: 95/95 each;
+   realizedHardFpp match: 95/95;
+S7pre: e12.log pin OK, 57 branch rows parsed;
+S7a synthetic calibration: 6,480 pairs, CF-principal 1,901, brute-realized
+   1,889 (all CF-principal, 0 false negatives), constructive verification
+   of all 1,901 (0 false positives), beyond brute cap 12,
+   no-primitive-hit 0, max cycle 12;
+S7b/S7c: 57/95 branches judged (out-of-scope 38, unresolved classes 0);
+   sweep constructive verifications 570, skipped 434;
+   cross-check vs pinned e12.log: 57/57 branch rows all columns,
+   global 1060/412/301/301/46/11912/12972/36920: ALL MATCH;
+S8: constructive game points fully verified 50/56, skipped 6
+   (firstPrimHit=-1 or cap 400,000 exceeded; principal judgment itself
+   final on all 56), neither classes with explicit points: 7
+   (neg(377,197) 3 new coordinates up to 1,828 digits; pos(89,17) 4);
+   neg(3809,3137) all 8 classes with constructive points (max 64,069 digits);
+S9: realized x hardness cross-tab hardF=154 / hardFprime=288 / hardFpp=412
+   on principal-live (all MIXED), K2012 corollary violations 0;
+E13_TOTAL_BAD=0 (both runs).
+
+== reproduced headline numbers (K2037) ==
+independent CF principal machine reproduces e12's full 57-branch,
+36,920-class ledger column-for-column (ALL MATCH, unresolved 0);
+Theorem B (<=) realized constructively: 50/56 principal-live target
+classes with explicit integer points, 7 neither classes with explicit
+coordinates (class-level realization, orbit-level by K1975 T5).
+No claims changed; 11x11 UNKNOWN; verdicts not consumed.
