@@ -42,3 +42,10 @@ V6: exact residual decomposition identity on 181 rows: all_ok=True
   m=300: resid*m=23.235 (1sh*m=16.328 disj*m=6.907 d3*m=-0.0000 d4*m=0.00000)
   m=400: resid*m=23.179 (1sh*m=16.234 disj*m=6.945 d3*m=-0.0000 d4*m=0.00000)
   m=500: resid*m=23.164 (1sh*m=16.182 disj*m=6.982 d3*m=-0.0000 d4*m=0.00000)
+V7: c_k closed form all regimes, structural offset checks ok=True
+  regime 1: c_k = 0 + 4/1 = 4.0000
+  regime 2: c_k = 16 + 36/5 = 23.2000
+  regime 3: c_k = 32 + 100/9 = 43.1111
+  regime 4: c_k = 48 + 196/13 = 63.0769
+  regime 5: c_k = 64 + 324/17 = 83.0588
+  regime 6: c_k = 80 + 484/21 = 103.0476

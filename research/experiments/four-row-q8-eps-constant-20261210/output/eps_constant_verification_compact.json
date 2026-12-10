@@ -215,6 +215,15 @@
   },
   "T3_second_order": {
    "formula": "eps = -C_k m^-6 (1 + c_k/m + O(m^-2))",
+   "c_k_formula": "c_k = 16(k-1) + 4(2k-1)^2/(4k-3)",
+   "c_k": {
+    "regime_1": 4.0,
+    "regime_2": 23.2,
+    "regime_3": 43.111111111111114,
+    "regime_4": 63.07692307692308,
+    "regime_5": 83.05882352941177,
+    "regime_6": 103.04761904761905
+   },
    "c_regime1": 4.0,
    "c_regime2": 23.2,
    "c_regime2_parts": {

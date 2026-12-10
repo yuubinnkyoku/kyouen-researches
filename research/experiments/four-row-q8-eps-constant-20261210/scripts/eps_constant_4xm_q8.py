@@ -558,6 +558,112 @@ def main():
         log(f"  m={r['m']}: resid*m={r['resid_times_m']:.3f} (1sh*m={r['r1sh_times_m']:.3f} disj*m={r['rdisj_times_m']:.3f} d3*m={r['rd3_times_m']:.4f} d4*m={r['rd4_times_m']:.5f})")
     out["data"]["v6"] = v6
 
+    # =================== V7: c_k for all regimes (1-shared algebra) =========
+    # 1-shared pair count per family structure (asymptotic, offset algebra):
+    #   local x fam_i: 2 combos (tuple, mirror) x 16 signed offsets = 32m
+    #   fam_i internal: tuple x tuple 4 |d| (=W_r) + mirror x mirror 4 = 8m
+    #   fam_i x fam_j (i<j): 4 combos x 16 signed offsets = 64m
+    # 2-shared count: (2 + 8(k-1)) m = 2(4k-3) m.
+    # c_1sh = [40(k-1) + 32(k-1)(k-2)] / [2(4k-3)] * 4 = 16(k-1)
+    # c_disj = (2k-1)^2 m^2/2 / [2(4k-3)m] * 16/m^2 = 4(2k-1)^2/(4k-3)
+    # c_k = 16(k-1) + 4(2k-1)^2/(4k-3).  k=1: 4, k=2: 116/5=23.2 (measured).
+    v7 = {"combo_offset_counts": [], "c_k": {}}
+    v7_ok = True
+    # per template-pair: count distinct signed 1-shared offsets per combo
+    for i in range(len(all_templates)):
+        for j in range(i, len(all_templates)):
+            (fa, ta), (fb, tb) = all_templates[i], all_templates[j]
+            same = (fa == fb and ta == tb)
+            tso = two_shared_offsets(ta, tb)
+            # all offsets with their shared-row sets
+            rows = {r: offsets_sharing_row(ta, tb, r) for r in range(4)}
+            all_off = set().union(*rows.values())
+            n2 = 0   # signed offsets sharing >= 2 rows (2-shared)
+            n1 = 0   # signed offsets sharing exactly 1 row (1-shared)
+            for d in all_off:
+                if d == 0 and same:
+                    continue  # same circle
+                rr = [r for r in range(4) if d in rows[r]]
+                if len(rr) >= 2:
+                    n2 += 1
+                elif len(rr) == 1:
+                    n1 += 1
+                elif d == 0:
+                    n1 += 0  # offset 0 between distinct templates: same cx:
+                    # shares 2 points per row with same spans -> identical
+                    # point set only if same template; distinct templates
+                    # with same cx share row points -> counted via rows
+                    pass
+            v7["combo_offset_counts"].append({
+                "a": f"{fa}{list(ta)}", "b": f"{fb}{list(tb)}",
+                "n_2shared_offsets": n2, "n_1shared_offsets": n1,
+            })
+    # verify structural counts
+    def combos(famA, famB, same_fam):
+        out = []
+        for (fa, ta) in all_templates:
+            for (fb, tb) in all_templates:
+                if fa == famA and fb == famB:
+                    if same_fam and ta != tb:
+                        continue
+                    out.append((ta, tb))
+        return out
+    # local x f_i: each combo must have exactly 16 one-shared signed offsets
+    for fam in FAMILIES[1:]:
+        for (ta, tb) in combos("local", fam[0], False):
+            got = [c for c in v7["combo_offset_counts"]
+                   if c["a"] == f"local{list(ta)}" and c["b"] == f"{fam[0]}{list(tb)}"]
+            # find entry (order may be reversed)
+            ent = None
+            for c in v7["combo_offset_counts"]:
+                if (c["a"] == f"local{list(ta)}" and c["b"] == f"{fam[0]}{list(tb)}") or \
+                   (c["b"] == f"local{list(ta)}" and c["a"] == f"{fam[0]}{list(tb)}"):
+                    ent = c
+            ok = ent is not None and ent["n_1shared_offsets"] == 16 and ent["n_2shared_offsets"] == 0
+            v7_ok = v7_ok and ok
+            if not ok:
+                v7["combo_offset_counts"] = v7["combo_offset_counts"] + [{"ERROR": f"local x {fam[0]} combo {(ta, tb)}: {ent}"}]
+    # fam_i x fam_j (i<j): each of the 4 combos must have 16 one-shared offsets, 0 two-shared
+    for i2 in range(1, len(FAMILIES)):
+        for j2 in range(i2 + 1, len(FAMILIES)):
+            for (ta, tb) in combos(FAMILIES[i2][0], FAMILIES[j2][0], False):
+                ent = None
+                for c in v7["combo_offset_counts"]:
+                    if (c["a"] == f"{FAMILIES[i2][0]}{list(ta)}" and c["b"] == f"{FAMILIES[j2][0]}{list(tb)}") or \
+                       (c["b"] == f"{FAMILIES[i2][0]}{list(ta)}" and c["a"] == f"{FAMILIES[j2][0]}{list(tb)}"):
+                        ent = c
+                ok = ent is not None and ent["n_1shared_offsets"] == 16 and ent["n_2shared_offsets"] == 0
+                v7_ok = v7_ok and ok
+    # fam_i internal: tuple x tuple and mirror x mirror: 8 signed 1-shared (4 |d|)
+    for fam in FAMILIES[1:]:
+        for tpl in templates_of(fam):
+            ent = None
+            for c in v7["combo_offset_counts"]:
+                if c["a"] == f"{fam[0]}{list(tpl)}" and c["b"] == f"{fam[0]}{list(tpl)}":
+                    ent = c
+            ok = ent is not None and ent["n_1shared_offsets"] == 8 and ent["n_2shared_offsets"] == 0
+            v7_ok = v7_ok and ok
+    # c_k table
+    for k in range(1, 7):
+        c1sh = 16 * (k - 1)
+        cdisj = Fraction(4 * (2 * k - 1) ** 2, 4 * k - 3)
+        v7["c_k"][f"regime_{k}"] = {
+            "c_1shared": c1sh, "c_disjoint": float(cdisj),
+            "c_k": float(c1sh + cdisj),
+            "c_k_exact": f"{c1sh} + {cdisj.numerator}/{cdisj.denominator}",
+        }
+    out["checks"]["V7_ck_all_regimes"] = {
+        "all_ok": v7_ok,
+        "formula": "c_k = 16(k-1) + 4(2k-1)^2/(4k-3)",
+        "c_k": v7["c_k"],
+        "note": "regime-2 value 23.2 matches the V6 measured limit; regimes 3..6 "
+                "rely on the machine-checked offset lists of the 11 catalog types.",
+    }
+    log(f"V7: c_k closed form all regimes, structural offset checks ok={v7_ok}")
+    for k in range(1, 7):
+        log(f"  regime {k}: c_k = {v7['c_k'][f'regime_{k}']['c_k_exact']} = {v7['c_k'][f'regime_{k}']['c_k']:.4f}")
+    out["data"]["v7"] = {"combo_offset_counts": v7["combo_offset_counts"]}
+
     # ---- compact publication JSON (full data reproducible by rerun) ----
     def rnd(x, nd=6):
         return round(float(x), nd)
@@ -584,6 +690,8 @@ def main():
             },
             "T3_second_order": {
                 "formula": "eps = -C_k m^-6 (1 + c_k/m + O(m^-2))",
+                "c_k_formula": "c_k = 16(k-1) + 4(2k-1)^2/(4k-3)",
+                "c_k": {k2: v["c_k"] for k2, v in v7["c_k"].items()},
                 "c_regime1": 4.0, "c_regime2": 23.2,
                 "c_regime2_parts": {"one_shared": 16.0, "disjoint": 7.2, "depth3plus": 0.0},
             },
