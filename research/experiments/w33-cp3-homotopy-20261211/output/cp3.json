@@ -1,0 +1,801 @@
+{
+ "boards": {
+  "GQ(2,4)/M": {
+   "augment_budget": 1200,
+   "betti": [
+    1,
+    0,
+    0,
+    190,
+    0,
+    0
+   ],
+   "betti_mod2": [
+    1,
+    0,
+    0,
+    190,
+    0,
+    0
+   ],
+   "board": "GQ(2,4)",
+   "critical": [
+    1,
+    1,
+    7,
+    196,
+    0,
+    0
+   ],
+   "digest": "db9bc7a7b1cf771b0953f1790908ecceaf658fe459453107e02ef0b85d58d6c0",
+   "euler_betti": -189,
+   "euler_faces": -189,
+   "f_vector": [
+    27,
+    216,
+    720,
+    1080,
+    432,
+    72
+   ],
+   "faces": 2547,
+   "homology": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     1,
+     0,
+     []
+    ],
+    [
+     2,
+     0,
+     []
+    ],
+    [
+     3,
+     190,
+     []
+    ],
+    [
+     4,
+     0,
+     []
+    ],
+    [
+     5,
+     0,
+     []
+    ]
+   ],
+   "pairs": 1171,
+   "ranks": [
+    0,
+    0,
+    1,
+    6,
+    0,
+    0
+   ],
+   "rng_seed": 7,
+   "side": "M",
+   "torsion": []
+  },
+  "GQ(2,4)/delta": {
+   "augment_budget": 1200,
+   "betti": [
+    1,
+    0,
+    0,
+    0,
+    26,
+    0
+   ],
+   "betti_mod2": [
+    1,
+    0,
+    0,
+    0,
+    26,
+    0
+   ],
+   "board": "GQ(2,4)",
+   "critical": [
+    1,
+    2,
+    12,
+    12,
+    28,
+    0
+   ],
+   "digest": "f39d8c41086fc63fc568fd406e14b648c05e58c191725ba58bcc9536e7bbc08e",
+   "euler_betti": 27,
+   "euler_faces": 27,
+   "f_vector": [
+    27,
+    216,
+    720,
+    1080,
+    648,
+    72
+   ],
+   "faces": 2763,
+   "homology": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     1,
+     0,
+     []
+    ],
+    [
+     2,
+     0,
+     []
+    ],
+    [
+     3,
+     0,
+     []
+    ],
+    [
+     4,
+     26,
+     []
+    ],
+    [
+     5,
+     0,
+     []
+    ]
+   ],
+   "pairs": 1354,
+   "ranks": [
+    0,
+    0,
+    2,
+    10,
+    2,
+    0
+   ],
+   "rng_seed": 7,
+   "side": "delta",
+   "torsion": []
+  },
+  "W(3,3)/M": {
+   "augment_budget": 120,
+   "betti": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "betti_mod2": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "board": "W(3,3)",
+   "critical": [
+    1,
+    0,
+    48,
+    205,
+    396,
+    359,
+    123
+   ],
+   "digest": "c9900e8094ba2185725fd3b0be9eedc40c1c1758f07036799f88e12950e4c2b8",
+   "euler_betti": 4,
+   "euler_faces": 4,
+   "f_vector": [
+    40,
+    540,
+    3240,
+    9360,
+    13824,
+    10080,
+    2880
+   ],
+   "faces": 39964,
+   "homology": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     1,
+     0,
+     []
+    ],
+    [
+     2,
+     1,
+     []
+    ],
+    [
+     3,
+     0,
+     []
+    ],
+    [
+     4,
+     1,
+     []
+    ],
+    [
+     5,
+     0,
+     []
+    ],
+    [
+     6,
+     1,
+     []
+    ]
+   ],
+   "pairs": 19416,
+   "ranks": [
+    0,
+    0,
+    0,
+    47,
+    158,
+    237,
+    122
+   ],
+   "rng_seed": 7,
+   "side": "M",
+   "torsion": []
+  },
+  "W(3,3)/delta": {
+   "augment_budget": 120,
+   "betti": [
+    1,
+    0,
+    0,
+    89,
+    1,
+    0,
+    1
+   ],
+   "betti_mod2": [
+    1,
+    0,
+    0,
+    89,
+    1,
+    0,
+    1
+   ],
+   "board": "W(3,3)",
+   "critical": [
+    1,
+    0,
+    43,
+    297,
+    405,
+    354,
+    116
+   ],
+   "digest": "32b8d519533c8388e19a6452c8f1692a71b6d9752e4c2d7ebb82459a7102dbfd",
+   "euler_betti": -86,
+   "euler_faces": -86,
+   "f_vector": [
+    40,
+    540,
+    3240,
+    9450,
+    13824,
+    10080,
+    2880
+   ],
+   "faces": 40054,
+   "homology": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     1,
+     0,
+     []
+    ],
+    [
+     2,
+     0,
+     []
+    ],
+    [
+     3,
+     89,
+     []
+    ],
+    [
+     4,
+     1,
+     []
+    ],
+    [
+     5,
+     0,
+     []
+    ],
+    [
+     6,
+     1,
+     []
+    ]
+   ],
+   "pairs": 19419,
+   "ranks": [
+    0,
+    0,
+    0,
+    43,
+    165,
+    239,
+    115
+   ],
+   "rng_seed": 7,
+   "side": "delta",
+   "torsion": []
+  },
+  "doily/M": {
+   "augment_budget": 1200,
+   "betti": [
+    1,
+    10,
+    0,
+    0,
+    0
+   ],
+   "betti_mod2": [
+    1,
+    10,
+    0,
+    0,
+    0
+   ],
+   "board": "doily",
+   "critical": [
+    1,
+    10,
+    0,
+    0,
+    0
+   ],
+   "digest": "3c40976574ccde0c1e6e30abec3653dba706f667ada07090d7c05cd49107beec",
+   "euler_betti": -9,
+   "euler_faces": -9,
+   "f_vector": [
+    15,
+    60,
+    60,
+    30,
+    6
+   ],
+   "faces": 171,
+   "homology": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     1,
+     10,
+     []
+    ],
+    [
+     2,
+     0,
+     []
+    ],
+    [
+     3,
+     0,
+     []
+    ],
+    [
+     4,
+     0,
+     []
+    ]
+   ],
+   "pairs": 80,
+   "ranks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "rng_seed": 7,
+   "side": "M",
+   "torsion": []
+  },
+  "doily/delta": {
+   "augment_budget": 1200,
+   "betti": [
+    1,
+    0,
+    10,
+    0,
+    0
+   ],
+   "betti_mod2": [
+    1,
+    0,
+    10,
+    0,
+    0
+   ],
+   "board": "doily",
+   "critical": [
+    1,
+    0,
+    10,
+    0,
+    0
+   ],
+   "digest": "334978cb1ad463f7e4f51f7b0ab1075e7d606b006aca2d324d05dcf49b7813f5",
+   "euler_betti": 11,
+   "euler_faces": 11,
+   "f_vector": [
+    15,
+    60,
+    80,
+    30,
+    6
+   ],
+   "faces": 191,
+   "homology": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     1,
+     0,
+     []
+    ],
+    [
+     2,
+     10,
+     []
+    ],
+    [
+     3,
+     0,
+     []
+    ],
+    [
+     4,
+     0,
+     []
+    ]
+   ],
+   "pairs": 90,
+   "ranks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "rng_seed": 7,
+   "side": "delta",
+   "torsion": []
+  }
+ },
+ "controls": {
+  "circle": {
+   "edge_multiplicities": {
+    "1": 4
+   },
+   "f_vector": [
+    4,
+    4
+   ],
+   "facets": 4,
+   "homology": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     1,
+     1,
+     []
+    ]
+   ],
+   "torsion": false
+  },
+  "projective_plane": {
+   "edge_multiplicities": {
+    "2": 15
+   },
+   "f_vector": [
+    6,
+    15,
+    10
+   ],
+   "facets": 10,
+   "homology": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     1,
+     0,
+     [
+      2
+     ]
+    ]
+   ],
+   "torsion": true
+  },
+  "projective_plane_wedge_circle": {
+   "edge_multiplicities": {
+    "1": 3,
+    "2": 15
+   },
+   "f_vector": [
+    8,
+    18,
+    10
+   ],
+   "facets": 13,
+   "homology": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     1,
+     1,
+     [
+      2
+     ]
+    ]
+   ],
+   "torsion": true
+  },
+  "sphere2": {
+   "edge_multiplicities": {
+    "2": 6
+   },
+   "f_vector": [
+    4,
+    6,
+    4
+   ],
+   "facets": 4,
+   "homology": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     2,
+     1,
+     []
+    ]
+   ],
+   "torsion": false
+  },
+  "torus": {
+   "edge_multiplicities": {
+    "2": 27
+   },
+   "f_vector": [
+    9,
+    27,
+    18
+   ],
+   "facets": 18,
+   "homology": [
+    [
+     0,
+     1,
+     []
+    ],
+    [
+     1,
+     2,
+     []
+    ],
+    [
+     2,
+     1,
+     []
+    ]
+   ],
+   "torsion": false
+  }
+ },
+ "cp3": {
+  "degree_of_classifying_map": -1,
+  "dimension": 6,
+  "homology": [
+   [
+    0,
+    1,
+    []
+   ],
+   [
+    1,
+    0,
+    []
+   ],
+   [
+    2,
+    1,
+    []
+   ],
+   [
+    3,
+    0,
+    []
+   ],
+   [
+    4,
+    1,
+    []
+   ],
+   [
+    5,
+    0,
+    []
+   ],
+   [
+    6,
+    1,
+    []
+   ]
+  ],
+  "isomorphism": true,
+  "other_rows_with_cp3_betti": [],
+  "simply_connected": true,
+  "target": [
+   [
+    0,
+    1,
+    []
+   ],
+   [
+    1,
+    0,
+    []
+   ],
+   [
+    2,
+    1,
+    []
+   ],
+   [
+    3,
+    0,
+    []
+   ],
+   [
+    4,
+    1,
+    []
+   ],
+   [
+    5,
+    0,
+    []
+   ],
+   [
+    6,
+    1,
+    []
+   ]
+  ],
+  "torsion_free": true
+ },
+ "round": 78,
+ "second_matching": {
+  "augment_budget": 0,
+  "critical": [
+   1,
+   0,
+   50,
+   236,
+   467,
+   432,
+   154
+  ],
+  "digest": "efc98a76f1e453166be222b0d1550625e8b5a39ce194f52c04bd79775949bd39",
+  "homology": [
+   [
+    0,
+    1,
+    []
+   ],
+   [
+    1,
+    0,
+    []
+   ],
+   [
+    2,
+    1,
+    []
+   ],
+   [
+    3,
+    0,
+    []
+   ],
+   [
+    4,
+    1,
+    []
+   ],
+   [
+    5,
+    0,
+    []
+   ],
+   [
+    6,
+    1,
+    []
+   ]
+  ],
+  "rng_seed": 11
+ },
+ "skipped": {
+  "H(3,4)": "compressed blocks are 5310 x 2334 (round 66: 46 s for the rank alone); SNF is out of budget. Its integral Betti vector already differs from CP^3's, and torsion cannot change a free rank, so the exclusion is not affected."
+ },
+ "theorem": {
+  "argument": [
+   "H^2(M;Z) = [M, CP^infinity] because CP^infinity is a K(Z,2); take the classifying map f0 of w.",
+   "M is a 6-dimensional CW complex, so cellular approximation puts f0 into the 6-skeleton of CP^infinity, which is CP^3: f: M -> CP^3 with f^*iota = w.",
+   "deg f = <f^*iota^3,[M]> = <w^3,[M]> = -1.",
+   "A degree-one map of closed oriented n-manifolds has a transfer (the umkehr map f^! with f_* f^! = deg), so f_*: H_k(M;Z) -> H_k(CP^3;Z) is split surjective in every degree.",
+   "H_*(M;Z) = H_*(CP^3;Z) = (Z,0,Z,0,Z,0,Z) by the computation in this round.  A split surjection between isomorphic finitely generated free abelian groups is an isomorphism: Z^r/ker = Z^r forces ker = 0.",
+   "M and CP^3 are simply connected, so a homology isomorphism is a homotopy equivalence (Whitehead)."
+  ],
+  "consequences": [
+   "H^*(M;Z) = Z[iota]/(iota^4), the integral lift of round 67's mod 2 ring.",
+   "pi_i(M) = pi_i(CP^3): pi_2 = Z and pi_i = 0 for 3 <= i <= 6.",
+   "All Stiefel-Whitney numbers vanish and the spin structure is unique (H^1(M;Z/2) = 0)."
+  ],
+  "hypotheses": [
+   "M is a closed topological 6-manifold (K2090), hence carries [M] and Poincare duality, and H^6(M;Z) = Z.",
+   "H^2(M;Z) = Z: pi_1(M) = 1 (K2059) kills H_1, so H^2 = Hom(H_2,Z) = Z with H_2 = Z (computed here).",
+   "The primitive generator w has <w^3,[M]> = -1 (K2067), so the classifying map of w has degree -1."
+  ],
+  "not_claimed": [
+   "Homeomorphism or diffeomorphism with CP^3.  A homotopy equivalence does not upgrade for free; in dimension 6 that is a surgery question about the structure set of CP^3, and this round does not settle it.",
+   "Any statement about the triangulation being PL.  Whether the links of dimension 4 are PL standard is the four-dimensional PL Poincare question, which is open."
+  ],
+  "statement": "M(W(3,3)) is homotopy equivalent to CP^3."
+ }
+}

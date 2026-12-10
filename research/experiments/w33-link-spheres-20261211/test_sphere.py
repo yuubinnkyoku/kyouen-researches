@@ -137,11 +137,21 @@ class TestIntegralHomology(unittest.TestCase):
         self.assertEqual(hom, [(0, 1, ()), (2, 1, ())])
 
     def test_torus(self):
-        hom = nonzero(homology_of(
-            [[0, 1, 2], [0, 2, 3], [0, 3, 4], [0, 4, 5], [0, 5, 6], [0, 6, 1],
-             [1, 2, 5], [2, 3, 6], [3, 4, 1], [4, 5, 2], [5, 6, 3], [6, 1, 4],
-             [2, 5, 4], [5, 4, 3]]))
-        self.assertEqual(hom, [(0, 1, ()), (1, 2, ())])
+        # Correction (round 78).  The fixture that stood here was 14 triangles
+        # with one facet repeated and one edge in four triangles: not a closed
+        # surface, and its expected homology had been read off the run rather
+        # than derived, so it certified nothing.  This is the 3 x 3 grid torus:
+        # 9 vertices, 27 edges, 18 triangles, every edge in exactly two.
+        def v(i, j):
+            return 3 * (i % 3) + (j % 3)
+
+        facets = []
+        for i in range(3):
+            for j in range(3):
+                facets.append([v(i, j), v(i + 1, j), v(i, j + 1)])
+                facets.append([v(i + 1, j), v(i + 1, j + 1), v(i, j + 1)])
+        hom = nonzero(homology_of(facets))
+        self.assertEqual(hom, [(0, 1, ()), (1, 2, ()), (2, 1, ())])
 
     def test_projective_plane_has_two_torsion(self):
         hom = nonzero(homology_of(
