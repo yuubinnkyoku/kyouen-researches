@@ -1,0 +1,73 @@
+determinism-check: cap-complex-homology second-host re-exec (0550z, 2026-12-10)
+==============================================================================
+
+Protocol
+--------
+Two isolated staging trees (run1/, run2/), each reproducing the sibling-kit layout
+capcomplex.py requires (EXP = dirname(kit dir)): the Round 62 kit plus the
+library chain extension -> exchange -> h34 gfext/herm/sat. All 13 files
+pin-verified (see verify/staging-pins.txt). Executed cold in each tree:
+
+  python3 run.py doily "GQ(2,4)" "W(3,3)" "H(3,4)"   ~9.7 s (run1) / ~9.4 s (run2)
+      -> stdout + output/boards/{doily,GQ2_4,W(3,3),H(3,4)}.json
+  python3 run.py assemble
+      -> output/complexes.json + stdout (wrote/sha256 + 4-row table)
+  python3 -m unittest test_capcomplex -v   ~2.6 s -> 36 tests
+
+All commands exit 0 in both runs; no stderr output.
+
+Byte-identity results (sha256)
+------------------------------
+output                    run1 == run2 == published?
+run_boards.log            YES, run1 == run2 BYTE-IDENTICAL, sha256
+                          589728ad3447560ce7cff2eabef3d04546269ce3fe888bc79d7172bc69fc5d6e
+                          (533 bytes; no published stdout counterpart - the
+                          target kit records its results as artifacts + README
+                          tables, which the log reproduces).
+output/boards/*.json      YES, 4/4 run1 == run2 == published BYTE-IDENTICAL
+                          (doily 84eea33a..., GQ2_4 ed9d8c96..., W(3,3)
+                          dc992aed..., H(3,4) 3f57b57b...).
+run_assemble.log          run1 == run2 identical after staging-path token
+                          normalization (the single "wrote <path>" line embeds
+                          the run directory; the sha256 line and the Betti
+                          table are raw-identical). No published counterpart.
+complexes.json             YES, run1 == run2 == published BYTE-IDENTICAL, sha256
+                          253eb5cc360005e5f6d8c5ab94e58bbb1f0daa4e2dc8a8cd5d108fcd2d7c29db
+                          (6,981 bytes; == target README pin).
+unittest.log              run1 == run2 identical EXCEPT the final
+                          "Ran 36 tests in X.XXXs" wall-clock line (2.599s vs
+                          2.606s); all 36 test lines raw-identical.
+
+Reproduced content summary
+--------------------------
+run_boards.log (per-board gates):
+  doily   Delta f [15,60,80,30,6] betti [1,0,10,0,0] | M betti [1,10,0,0,0] |
+          tau 3 | nerve [1,10] | chi(N) -9   (the nerve = K6 with Betti [1,10])
+  GQ(2,4) Delta f [27,216,720,1080,648,72] betti [1,0,0,0,26,0] | M betti
+          [1,0,0,190,0,0] | tau 5 | chi(N) -189
+  W(3,3)  Delta f [40,540,3240,9450,13824,10080,2880] betti [1,0,0,89,1,0,1] |
+          M betti [1,0,1,0,1,0,1] | tau 4
+  H(3,4)  Delta f [45,720,5280,19080,34200,29280,11520,1800,200] betti
+          [1,0,0,0,387,24,1,0,0] | M betti [1,0,0,1796,0,0,0,0,0] | tau 4
+  All four Betti vectors match the Round 62 README tables and the Round 68
+  eight-board table (reproduced independently in the w33 re-exec this session).
+run_assemble.log: "sha256 253eb5cc..." (== README pin) + the 4-row Betti table.
+unittest (36/36 OK both runs), headline gates: faces-agree tests for
+  doily/GQ(2,4)/W(3,3) against the round-60 layer counts, the Delta spectrum
+  vs the round-60 spectrum, relative homology computed directly = the trapped
+  caps, relative homology vanishing below tau-1, the nerve Euler gate on hand
+  complexes, rank-mod-p vs dense cross-checks, the F_3 prime probe torsion-free,
+  and the K6 nerve.
+Count disclosure: the target README says "35 tests, under a second"; the current
+  test_capcomplex.py (blob df354ff8..., last touched by b4403fdd, the
+  K1899/K1900 audit fixes of 2026-12-08T20:25Z) holds 36 test methods and the
+  suite takes ~2.6 s on this host. All 36 pass; the README count is stale by
+  one and its "under a second" is stale on this hardware.
+
+Conclusion
+----------
+The Round 62 kit is fully reproducible on a second host: both deterministic
+artifacts (4 board JSONs + complexes.json) regenerate byte-exactly and match
+the published bytes and the README pin; the stdout logs regenerate with only
+disclosed staging-path and wall-clock noise; all 36 tests pass. Runtime ~12 s
+per full run on this host.

@@ -1,0 +1,41 @@
+test_accepts_a_complex (test_capcomplex.TestClosureGate.test_accepts_a_complex) ... ok
+test_rejects_a_face_of_the_wrong_size (test_capcomplex.TestClosureGate.test_rejects_a_face_of_the_wrong_size) ... ok
+test_rejects_a_triangle_missing_an_edge (test_capcomplex.TestClosureGate.test_rejects_a_triangle_missing_an_edge) ... ok
+test_delta_betti (test_capcomplex.TestDoily.test_delta_betti) ... ok
+test_delta_spectrum_is_the_round_60_spectrum (test_capcomplex.TestDoily.test_delta_spectrum_is_the_round_60_spectrum) ... ok
+test_homology_changes_degree_across_the_inclusion (test_capcomplex.TestDoily.test_homology_changes_degree_across_the_inclusion) ... ok
+test_maxcap_complex (test_capcomplex.TestDoily.test_maxcap_complex) ... ok
+test_nerve_is_k6 (test_capcomplex.TestDoily.test_nerve_is_k6) ... ok
+test_prime_probe_is_torsion_free (test_capcomplex.TestDoily.test_prime_probe_is_torsion_free) ... ok
+test_relative_homology_is_the_trapped_caps (test_capcomplex.TestDoily.test_relative_homology_is_the_trapped_caps) ... ok
+test_theorem_B_on_the_doily (test_capcomplex.TestDoily.test_theorem_B_on_the_doily) ... ok
+test_doily_faces_agree (test_capcomplex.TestEnumerationOracle.test_doily_faces_agree) ... ok
+test_gq24_faces_agree (test_capcomplex.TestEnumerationOracle.test_gq24_faces_agree) ... ok
+test_w33_faces_agree (test_capcomplex.TestEnumerationOracle.test_w33_faces_agree) ... ok
+test_nerve_euler_characteristic_matches_M (test_capcomplex.TestGQ24.test_nerve_euler_characteristic_matches_M) ... ok
+test_relative_homology_computed_directly (test_capcomplex.TestGQ24.test_relative_homology_computed_directly) ... ok
+test_relative_homology_vanishes_below_tau_minus_1 (test_capcomplex.TestGQ24.test_relative_homology_vanishes_below_tau_minus_1) ... ok
+test_relative_rank_is_the_trapping_mass (test_capcomplex.TestGQ24.test_relative_rank_is_the_trapping_mass) ... ok
+test_spectrum_and_betti (test_capcomplex.TestGQ24.test_spectrum_and_betti) ... ok
+test_theorem_B_bounds (test_capcomplex.TestGQ24.test_theorem_B_bounds) ... ok
+test_trapping_onset (test_capcomplex.TestGQ24.test_trapping_onset) ... ok
+test_disjoint_union (test_capcomplex.TestHandComplexes.test_disjoint_union) ... ok
+test_euler_gate_agrees_on_hand_complexes (test_capcomplex.TestHandComplexes.test_euler_gate_agrees_on_hand_complexes) ... ok
+test_euler_gate_catches_a_wrong_betti_vector (test_capcomplex.TestHandComplexes.test_euler_gate_catches_a_wrong_betti_vector) ... ok
+test_filled_triangle (test_capcomplex.TestHandComplexes.test_filled_triangle) ... ok
+test_hollow_tetrahedron (test_capcomplex.TestHandComplexes.test_hollow_tetrahedron) ... ok
+test_hollow_triangle (test_capcomplex.TestHandComplexes.test_hollow_triangle) ... ok
+test_k4_as_one_complex (test_capcomplex.TestHandComplexes.test_k4_as_one_complex) ... ok
+test_single_vertex (test_capcomplex.TestHandComplexes.test_single_vertex) ... ok
+test_two_isolated_vertices (test_capcomplex.TestHandComplexes.test_two_isolated_vertices) ... ok
+test_rank2_agrees_with_sparse_sets (test_capcomplex.TestRankOracles.test_rank2_agrees_with_sparse_sets) ... ok
+test_rank2_of_known_families (test_capcomplex.TestRankOracles.test_rank2_of_known_families) ... ok
+test_rank_mod_p_against_dense (test_capcomplex.TestRankOracles.test_rank_mod_p_against_dense) ... ok
+test_rank_mod_p_two_matches_rank2 (test_capcomplex.TestRankOracles.test_rank_mod_p_two_matches_rank2) ... ok
+test_counts_and_distinctness (test_capcomplex.TestSubmasks.test_counts_and_distinctness) ... ok
+test_irregular_mask (test_capcomplex.TestSubmasks.test_irregular_mask) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 2.599s
+
+OK

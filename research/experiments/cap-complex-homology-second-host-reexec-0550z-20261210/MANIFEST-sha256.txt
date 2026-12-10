@@ -1,0 +1,24 @@
+MANIFEST-sha256 (cap-complex-homology-second-host-reexec-0550z-20261210, sha256 of file bytes as pushed)
+26229a304b2aebd8fe74af9d7367cef9a4b8632db5fd2799410b5e4589da5698  README.md
+65fa8dd36a1d856f317cf0aea34293769c5bb30955cdb6d8ade382de8c6ccb99  session-log.md
+ed9d8c9620f1fdcf4f6d6f55c9b1615d0f380a13ce1ca18206a9afb9f42c4f2a  output/run1/board_GQ2_4.json
+3f57b57b59fbc6f976b98e583deb14a047ba1dc1ccad9b4832df506e45a1defc  output/run1/board_H(3,4).json
+dc992aed8ab55572e7f28b76ed7694711be6b4f3129747659e1b3b12737c2a2e  output/run1/board_W(3,3).json
+84eea33a01545015db7982685fa5262bbac7a5f30f9c77b3a4b15e28f3a4df21  output/run1/board_doily.json
+253eb5cc360005e5f6d8c5ab94e58bbb1f0daa4e2dc8a8cd5d108fcd2d7c29db  output/run1/complexes.json
+86ca47e65acb1ff69be1e68790677ac0916bb19d091748e16bd3686c8dc98ed0  output/run1/run_assemble.log
+589728ad3447560ce7cff2eabef3d04546269ce3fe888bc79d7172bc69fc5d6e  output/run1/run_boards.log
+1e7c16892a65b8514391f93ede5663f22efca44c33b84abefa9b84b11fbff302  output/run1/unittest.log
+ed9d8c9620f1fdcf4f6d6f55c9b1615d0f380a13ce1ca18206a9afb9f42c4f2a  output/run2/board_GQ2_4.json
+3f57b57b59fbc6f976b98e583deb14a047ba1dc1ccad9b4832df506e45a1defc  output/run2/board_H(3,4).json
+dc992aed8ab55572e7f28b76ed7694711be6b4f3129747659e1b3b12737c2a2e  output/run2/board_W(3,3).json
+84eea33a01545015db7982685fa5262bbac7a5f30f9c77b3a4b15e28f3a4df21  output/run2/board_doily.json
+253eb5cc360005e5f6d8c5ab94e58bbb1f0daa4e2dc8a8cd5d108fcd2d7c29db  output/run2/complexes.json
+79d5c15e924ead799d5215bad09a944864226111dc6e23577270d53b7d1c8ffe  output/run2/run_assemble.log
+589728ad3447560ce7cff2eabef3d04546269ce3fe888bc79d7172bc69fc5d6e  output/run2/run_boards.log
+26d2a02efe7405bdbb15f21ae2bff8f204da6b2ac29c99a0ebfa8a3de593bf8a  output/run2/unittest.log
+866c3aeaadd205c3c7f74b55531d4e74f2a0f736b1e46e34d4c3972ba9ac69f7  verify/determinism-check.txt
+fa6437e1d184756c618f2522113ffb97694958a1764c8641d094a436cc337923  verify/staging-pins.txt
+target: research/experiments/cap-complex-homology-20261209/ (Round 62, K1899/K1900)
+reproduced artifact pin: complexes.json sha256 253eb5cc360005e5f6d8c5ab94e58bbb1f0daa4e2dc8a8cd5d108fcd2d7c29db
+(== target README pin; run1 == run2 == published byte-identical, boards 4/4 likewise)
