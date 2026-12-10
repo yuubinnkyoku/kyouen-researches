@@ -1,0 +1,299 @@
+{
+ "hard_types": {
+  "1/27": {
+   "betti": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "dim": 5,
+   "primes_disagreeing": [],
+   "primes_tested": 25
+  },
+  "2/18": {
+   "betti": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "dim": 4,
+   "primes_disagreeing": [],
+   "primes_tested": 25
+  },
+  "3/12": {
+   "betti": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "dim": 3,
+   "primes_disagreeing": [],
+   "primes_tested": 25
+  },
+  "4/8": {
+   "betti": [
+    0,
+    0,
+    1
+   ],
+   "dim": 2,
+   "primes_disagreeing": [],
+   "primes_tested": 25
+  },
+  "5/5": {
+   "betti": [
+    0,
+    1
+   ],
+   "dim": 1,
+   "primes_disagreeing": [],
+   "primes_tested": 25
+  }
+ },
+ "links": {
+  "1/27": {
+   "dim": 5,
+   "face_size": 1,
+   "faces_with_this_vertex_count": 40,
+   "residue_dim": 5,
+   "residue_f_vector": [
+    27,
+    243,
+    936,
+    1728,
+    1512,
+    504,
+    0
+   ],
+   "residue_vertices": 27,
+   "steps": [],
+   "suspension_depth": 0,
+   "vertices": 27
+  },
+  "2/18": {
+   "dim": 4,
+   "face_size": 2,
+   "faces_with_this_vertex_count": 540,
+   "residue_dim": 4,
+   "residue_f_vector": [
+    18,
+    104,
+    256,
+    280,
+    112,
+    0
+   ],
+   "residue_vertices": 18,
+   "steps": [],
+   "suspension_depth": 0,
+   "vertices": 18
+  },
+  "3/12": {
+   "dim": 3,
+   "face_size": 3,
+   "faces_with_this_vertex_count": 2880,
+   "residue_dim": 3,
+   "residue_f_vector": [
+    12,
+    45,
+    66,
+    33,
+    0
+   ],
+   "residue_vertices": 12,
+   "steps": [],
+   "suspension_depth": 0,
+   "vertices": 12
+  },
+  "3/8": {
+   "dim": 3,
+   "face_size": 3,
+   "faces_with_this_vertex_count": 360,
+   "residue_dim": -1,
+   "residue_f_vector": [
+    0
+   ],
+   "residue_vertices": 0,
+   "steps": [
+    {
+     "apices": [
+      9,
+      11
+     ],
+     "equator_facets": 8
+    },
+    {
+     "apices": [
+      18,
+      20
+     ],
+     "equator_facets": 4
+    },
+    {
+     "apices": [
+      27,
+      29
+     ],
+     "equator_facets": 2
+    },
+    {
+     "apices": [
+      36,
+      38
+     ],
+     "equator_facets": 1
+    }
+   ],
+   "suspension_depth": 4,
+   "vertices": 8
+  },
+  "4/6": {
+   "dim": 2,
+   "face_size": 4,
+   "faces_with_this_vertex_count": 2880,
+   "residue_dim": -1,
+   "residue_f_vector": [
+    0
+   ],
+   "residue_vertices": 0,
+   "steps": [
+    {
+     "apices": [
+      18,
+      20
+     ],
+     "equator_facets": 4
+    },
+    {
+     "apices": [
+      27,
+      29
+     ],
+     "equator_facets": 2
+    },
+    {
+     "apices": [
+      36,
+      38
+     ],
+     "equator_facets": 1
+    }
+   ],
+   "suspension_depth": 3,
+   "vertices": 6
+  },
+  "4/8": {
+   "dim": 2,
+   "face_size": 4,
+   "faces_with_this_vertex_count": 6480,
+   "residue_dim": 2,
+   "residue_f_vector": [
+    8,
+    18,
+    12,
+    0
+   ],
+   "residue_vertices": 8,
+   "steps": [],
+   "suspension_depth": 0,
+   "vertices": 8
+  },
+  "5/4": {
+   "dim": 1,
+   "face_size": 5,
+   "faces_with_this_vertex_count": 8640,
+   "residue_dim": -1,
+   "residue_f_vector": [
+    0
+   ],
+   "residue_vertices": 0,
+   "steps": [
+    {
+     "apices": [
+      27,
+      29
+     ],
+     "equator_facets": 2
+    },
+    {
+     "apices": [
+      36,
+      38
+     ],
+     "equator_facets": 1
+    }
+   ],
+   "suspension_depth": 2,
+   "vertices": 4
+  },
+  "5/5": {
+   "dim": 1,
+   "face_size": 5,
+   "faces_with_this_vertex_count": 5184,
+   "residue_dim": 1,
+   "residue_f_vector": [
+    5,
+    5,
+    0
+   ],
+   "residue_vertices": 5,
+   "steps": [],
+   "suspension_depth": 0,
+   "vertices": 5
+  },
+  "6/2": {
+   "dim": 0,
+   "face_size": 6,
+   "faces_with_this_vertex_count": 10080,
+   "residue_dim": -1,
+   "residue_f_vector": [
+    0
+   ],
+   "residue_vertices": 0,
+   "steps": [
+    {
+     "apices": [
+      36,
+      38
+     ],
+     "equator_facets": 1
+    }
+   ],
+   "suspension_depth": 1,
+   "vertices": 2
+  }
+ },
+ "primes": [
+  2,
+  3,
+  5,
+  7,
+  11,
+  13,
+  17,
+  19,
+  23,
+  29,
+  31,
+  37,
+  41,
+  43,
+  47,
+  53,
+  59,
+  61,
+  67,
+  71,
+  73,
+  79,
+  83,
+  89,
+  97
+ ]
+}
