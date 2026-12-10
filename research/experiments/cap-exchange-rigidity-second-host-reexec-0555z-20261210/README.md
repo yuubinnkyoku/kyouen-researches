@@ -20,10 +20,13 @@ the chain was staged pin-verified from repo main (see verify/staging-pins.txt).
 
 - exchange.json: run1 == run2 == published BYTE-IDENTICAL, sha256
   4a3527c349d5fa4aafbc4c58a6f408df22195d0640a498fb2c8ed4c15ce9b81f
-  (533,156 bytes; == target-kit output/exchange.json). Size disclosure: only
-  run1's regenerated copy is shipped in this kit (533 KB each); run2's copy is
-  byte-identical (same sha256, verified locally against the published bytes) and
-  is pinned in verify/determinism-check.txt rather than duplicated.
+  (533,156 bytes; == target-kit output/exchange.json, repo blob 978bba0a).
+  Size disclosure: neither regenerated copy is shipped in this kit (533 KB
+  each, both byte-identical to the already-published target-kit file); both
+  are pinned by sha256 in verify/determinism-check.txt and MANIFEST instead
+  of duplicating 533 KB x2. The published bytes at
+  research/experiments/cap-exchange-rigidity-20261209/output/exchange.json
+  ARE the artifact this kit's runs reproduced.
 - run.log: data lines run1 == run2 raw-identical; the only difference is the
   final "wrote <path>" line, which embeds the staging directory (token noise).
   Reproduced: doily k=3 caps=20 / k=5 caps=6; H(3,4) k=5 216 / k=7 4,320
@@ -35,10 +38,9 @@ the chain was staged pin-verified from repo main (see verify/staging-pins.txt).
 
 ## Files
 
-- `output/run1/`: run.log, unittest.log, exchange.json (regenerated, byte-exact).
-- `output/run2/`: run.log, unittest.log (exchange.json byte-identical to run1's,
-  pinned in verify/determinism-check.txt; size-driven deviation from the
-  both-copies convention, disclosed here).
+- `output/run1/`: run.log, unittest.log (exchange.json not shipped: byte-identical
+  to the published target-kit file, pinned by sha256; see Results).
+- `output/run2/`: run.log, unittest.log (same pin-by-reference disclosure).
 - `verify/determinism-check.txt`, `verify/staging-pins.txt`.
 - `session-log.md`: session record incl. post-push fetch-back verification.
 

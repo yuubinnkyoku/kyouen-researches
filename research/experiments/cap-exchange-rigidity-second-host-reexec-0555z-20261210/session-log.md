@@ -32,11 +32,13 @@ Runs
 
 Publication
 -----------
-- Kit published to repo main (this commit) with run1 artifacts, run2 logs,
-  README, verify/staging-pins.txt, verify/determinism-check.txt, MANIFEST-sha256.txt
+- Kit published to repo main with run logs (both runs), README,
+  verify/staging-pins.txt, verify/determinism-check.txt, MANIFEST-sha256.txt
   (as-pushed sha256 of every file, MANIFEST itself excluded), and a research/log
-  entry. run2's exchange.json is omitted from the kit (byte-identical to run1's;
-  pinned by sha256 here and in determinism-check.txt) to keep the kit single-copy.
+  entry. Neither run's exchange.json is shipped: both are byte-identical to the
+  already-published target-kit artifact (blob 978bba0a), so the kit pins them by
+  sha256 (see determinism-check.txt) instead of duplicating 533 KB x2. The
+  published bytes at the target kit ARE the artifact these runs reproduced.
 - Fetch-back verification is appended to this file after the push commit
   lands (second commit fills this section and re-pins MANIFEST).
 

@@ -10,6 +10,10 @@ of the log data lines.
    run2 output/exchange.json  sha256 4a3527c349d5fa4aafbc4c58a6f408df22195d0640a498fb2c8ed4c15ce9b81f  533,156 bytes
    repo main (published)      sha256 4a3527c349d5fa4aafbc4c58a6f408df22195d0640a498fb2c8ed4c15ce9b81f  blob 978bba0a
    => run1 == run2 == published, byte-identical (3-way match).
+   Kit disclosure: neither regenerated copy is shipped in the kit; both are
+   pinned by this sha256 (the published target-kit file at
+   research/experiments/cap-exchange-rigidity-20261209/output/exchange.json
+   holds the identical bytes, blob 978bba0a).
 
 2. run.log
    Data lines (all lines except the final "wrote <path>" line) are identical

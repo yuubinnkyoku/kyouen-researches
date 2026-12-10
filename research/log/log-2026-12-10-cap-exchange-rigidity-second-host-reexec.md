@@ -6,9 +6,9 @@ exchange graphのvalency・minimal separation・fibre構造・layer分解、
 artifact output/exchange.json）。
 
 キット: `research/experiments/cap-exchange-rigidity-second-host-reexec-0555z-20261210/`
-（run1 3 outputs + run2 logs 2件 + verify 2本 + README + session-log +
-MANIFEST、9ファイル。run2のexchange.jsonはrun1とbyte-identicalのため
-size-driven省略・sha256ピンで開示）。
+（run1/run2 logs各2件 + verify 2本 + README + session-log + MANIFEST、
+8ファイル。exchange.jsonは両runとも出版target-kit artifactとbyte-identical
+のため同梱せずsha256ピン参照で開示・533KB×2の重複を回避）。
 
 ## 実施内容
 
