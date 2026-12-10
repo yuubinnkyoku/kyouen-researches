@@ -305,17 +305,35 @@ def main():
         "WK5_I1_closed_eq_num": abs(I1 - I1num) < 1e-10,
         "WK6_clip_dev_last5": all(abs(r["clip_over_m2"] - kappa) < 1e-3 for r in rows[-5:]),
         "WK7_n5_gap_last3": all(abs(r["n5_over_m2"] - n5lim) < 1e-3 for r in rows[-3:]),
+        # WK8: analytic identity J = I (proved) and closed-form simplifications.
+        # Proof (paper): substitute u = (y^2+2ty-t^2)/(2t); then (y+t)^2 = 2t(t+u),
+        # dy = t du/(y+t), the small window becomes u in [(2+2*sqrt2)t, 1],
+        # and (1-u)/t dy = (1-u) du/sqrt(2t(t+u)). Swapping order and setting
+        # t = u*s makes the inner integral u-independent:
+        #   J = [int_0^1 (1-u) du] * K0 = K0/2,
+        #   K0 = int_0^{t*} ds/sqrt(2s(1+s)) = asinh(1)/sqrt2  (s=(cosh(th)-1)/2).
+        # Meanwhile I = int [sqrt(2s(1+s))-(2+sqrt2)s]/(2s) ds
+        #   = 1/2[sqrt(2s(1+s))]_0^{t*} + K0/2 - (2+sqrt2)t*/2 = K0/2
+        # since sqrt(2t*(1+t*)) = 1/sqrt2 and (2+sqrt2)t* = sqrt2/2 cancel.
+        # Half-angle: asinh(sqrt((sqrt2-1)/2)) = asinh(1)/2, so the K2051 closed
+        # form for I simplifies to I = (sqrt2/4) asinh(1), hence I1 = I - 1/4.
+        "WK8a_I_simplified_closed_form": abs(I - (S2 / 4) * math.asinh(1)) < 1e-15,
+        "WK8b_J_proved_value": abs(J - math.asinh(1) / (2 * S2)) < 1e-12,
+        "WK8c_I1_equals_I_minus_quarter": abs(I1 - (I - 0.25)) < 1e-15,
     }
     ok = all(checks.values())
     out = {
         "claim": ("clip/m^2 -> kappa* = (5/(2pi))(I1+I2) (equidistribution conjecture, "
                   "same as K2051 c*); rigorous per-template clip lemma; "
                   "N5/m^2 -> 3c*+kappa*, delta1*m^3 -> 576(3c*+kappa*); "
-                  "identity J=I confirms K2051 sub-claim N6c/m^2 -> c*/2"),
+                  "identity J=I (now PROVED analytically, see WK8) confirms K2051 "
+                  "sub-claim N6c/m^2 -> c*/2; simplified closed forms "
+                  "I = (sqrt2/4)asinh(1), I1 = I - 1/4, c* = (5*sqrt2/(4pi))asinh(1)"),
         "integrals": {"I": I, "I1_closed": I1, "I1_numerical": I1num, "I2": I2, "J": J,
                       "J_minus_I": J - I,
                       "t_star": TSTAR, "t2": T2},
-        "constants": {"c_star": cstar, "kappa_star": kappa,
+        "constants": {"c_star": cstar, "c_star_simplified": (5 * S2 / (4 * math.pi)) * math.asinh(1),
+                       "I_simplified": (S2 / 4) * math.asinh(1), "kappa_star": kappa,
                        "n5_over_m2_limit": n5lim, "delta1_m3_limit": d1lim,
                        "n6c_over_m2_limit": cstar / 2},
         "series": rows,

@@ -1,5 +1,5 @@
 {
- "claim": "clip/m^2 -> kappa* = (5/(2pi))(I1+I2) (equidistribution conjecture, same as K2051 c*); rigorous per-template clip lemma; N5/m^2 -> 3c*+kappa*, delta1*m^3 -> 576(3c*+kappa*); identity J=I confirms K2051 sub-claim N6c/m^2 -> c*/2",
+ "claim": "clip/m^2 -> kappa* = (5/(2pi))(I1+I2) (equidistribution conjecture, same as K2051 c*); rigorous per-template clip lemma; N5/m^2 -> 3c*+kappa*, delta1*m^3 -> 576(3c*+kappa*); identity J=I (now PROVED analytically, see WK8) confirms K2051 sub-claim N6c/m^2 -> c*/2; simplified closed forms I = (sqrt2/4)asinh(1), I1 = I - 1/4, c* = (5*sqrt2/(4pi))asinh(1)",
  "integrals": {
   "I": 0.3116126200701153,
   "I1_closed": 0.06161262007011531,
@@ -12,6 +12,8 @@
  },
  "constants": {
   "c_star": 0.49594688813975607,
+  "c_star_simplified": 0.495946888139756,
+  "I_simplified": 0.3116126200701153,
   "kappa_star": 0.05564211218604572,
   "n5_over_m2_limit": 1.543482776605314,
   "delta1_m3_limit": 889.0460793246609,
@@ -225,7 +227,10 @@
   "WK4_J_equals_I_1e12": true,
   "WK5_I1_closed_eq_num": true,
   "WK6_clip_dev_last5": true,
-  "WK7_n5_gap_last3": true
+  "WK7_n5_gap_last3": true,
+  "WK8a_I_simplified_closed_form": true,
+  "WK8b_J_proved_value": true,
+  "WK8c_I1_equals_I_minus_quarter": true
  },
  "all_ok": true
 }
