@@ -1,0 +1,89 @@
+determinism-check: w33-maxcap-homology-manifold second-host re-exec (0545z, 2026-12-10)
+======================================================================================
+
+Protocol
+--------
+Two isolated staging trees (run1/, run2/), each reproducing the sibling-kit layout
+links.py requires (EXP = dirname(kit dir)):
+
+  experiments/
+    w33-maxcap-homology-manifold-20261210/{links.py, run.py, test_links.py, output/}
+    cap-complex-cup-products-20261210/cohomology.py
+    cap-complex-morse-compression-20261210/{compression.py, output/morse-complex.json}
+    cap-complex-morse-20261210/morse.py
+    cap-complex-homology-20261209/capcomplex.py
+    cap-layer-extension-20261209/extension.py
+    cap-exchange-rigidity-20261209/exchange.py
+    h34-saturation-20261208/{gfext.py, herm.py, sat.py}
+
+All 15 files pin-verified (see verify/staging-pins.txt). Executed cold in each
+tree:
+
+  python3 run.py                    (~19.1-19.3 s)  -> run_main.log (stdout)
+  python3 run.py --write            (same cost)     -> output/links.json
+  python3 -m unittest test_links -v (~59.3-60.3 s) -> unittest.log
+
+All commands exit 0 in both runs; no stderr output from run.py (the unittest run
+writes its ResourceWarning lines into the combined log, disclosed below).
+
+Byte-identity results (sha256)
+------------------------------
+output            run1 == run2 == published?
+run_main.log      YES, run1 == run2 BYTE-IDENTICAL, sha256
+                  ce9f0ea541f6a0663567b33f3c3fca548bacf730d2b88bfb5a33be8a9be58d79
+                  (1,924 bytes). No published counterpart (the target kit records
+                  its output as the artifact + README tables); the printed digest
+                  line inside the log matches the published artifact pin.
+links.json        YES, run1 == run2 == published BYTE-IDENTICAL,
+                  sha256 8ba562fa13ed212ab15663cd40a472b69de4f123d599a9ffb6a1830a9c025f11
+                  (9,086 bytes; == target-kit output/links.json).
+unittest.log      run1 == run2 identical EXCEPT two disclosed noise classes:
+                  (a) one ResourceWarning line per run embedding the staging
+                      directory path (test_links.py:321 leaves the artifact file
+                      handle unclosed; the warning text contains run1/... vs
+                      run2/... - environment noise, present in both runs);
+                  (b) the final "Ran 33 tests in X.XXXs" wall-clock line
+                      (60.332s vs 59.266s).
+                  All 33 test-name lines, all 33 "ok" verdicts, the OK summary
+                  and every other line are raw-identical.
+
+Reproduced content summary
+--------------------------
+run_main.log (gates, table, digest):
+  - M(W(3,3)): 39,964 faces, 0 failing links (the manifold verdict).
+  - Delta(W(3,3)): 40,054 faces, 1,030 failing links.
+  - Printed sha256 8ba562fa... (== published artifact pin).
+  - Eight-board table: doily delta/M faces 191/171, GQ(2,4) 2,763/2,547,
+    W(3,3) 40,054/39,964, H(3,4) 102,125/71,885; Betti vectors
+    [1,0,10,0,0]/[1,10,0,0,0], [1,0,0,0,26,0]/[1,0,0,190,0,0],
+    [1,0,0,89,1,0,1]/[1,0,1,0,1,0,1], [1,0,0,0,387,24,1,0,0]/
+    [1,0,0,1796,0,0,0,0,0]; pd test True for W(3,3)/M only.
+  - W(3,3)/M link table by face size 1..7: counts 40/540/3,240/9,360/13,824/
+    10,080/2,880; link f-vectors (27,243,936,1728,1512,504), (18,104,256,280,112),
+    (8,24,32,16)|(12,45,66,33), (6,12,8)|(8,18,12), (4,4)|(5,5), (2), ();
+    Betti (1,0,0,0,0,1)/(1,0,0,0,1)/(1,0,0,1)/(1,0,1)/(1,1)/(2)/() = spheres
+    S^5..S^{-1} (the two-orbit automorphism signature on sizes 3-5).
+  - W(3,3)/delta failure table: size 1: 40 links with Betti (1,0,9,0,0,1)
+    (S^5 v 9 S^2); size 2: 540 with (1,1,0,0,1) (S^4 v S^1); size 3: 3,240 with
+    (2,0,0,1) or (1,0,0,1); size 4: 9,450 with () or (1,0,1) - the 90 empty links
+    being the trapped 4-caps' sub-faces.
+unittest.log (33/33 OK both runs), headline gates:
+  - test_betti_matches_round_66: this round's F_2 Betti vs the pinned round-66
+    artifact (morse-complex.json) for all eight complexes.
+  - test_join_of_two_spheres_is_a_six_manifold (the K2033 6-dim calibration):
+    40 facets, Betti [1,0,0,0,0,0,1], 0 failures; one facet removed -> failures
+    at every face size {1,2,3,4,5,6}.
+  - test_digest / test_boards_block: the regenerated links.json matches the
+    pinned digest 8ba562fa... and re-derives the whole payload.
+  - test_every_link_is_a_sphere, test_failure_count_and_sizes (1,030 = 40/540/
+    360/90), test_m_is_delta_minus_exactly_the_ninety_caps,
+    test_every_six_cap_lies_in_two_maximum_caps, test_the_ring_supplies_the_pairing,
+    plus the 1- and 2-dimensional calibration controls.
+
+Conclusion
+----------
+The Round 68 kit (with the K2033 6-dimensional calibration) is fully reproducible
+on a second host: the gate output and the artifact regenerate byte-exactly in
+both runs, the artifact matches the published bytes, and all 33 tests pass with
+only disclosed wall-clock and staging-path noise. Runtime ~19 s (run.py) + ~60 s
+(unittest) per run on this host.

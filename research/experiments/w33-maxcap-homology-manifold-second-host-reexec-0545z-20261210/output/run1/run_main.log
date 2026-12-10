@@ -1,0 +1,35 @@
+doily    delta faces=191    M faces=171     pd(delta)=False pd(M)=False
+GQ(2,4)  delta faces=2763   M faces=2547    pd(delta)=False pd(M)=False
+W(3,3)   delta faces=40054  M faces=39964   pd(delta)=False pd(M)=True 
+H(3,4)   delta faces=102125 M faces=71885   pd(delta)=False pd(M)=False
+M: 39964 faces, 0 failing links
+delta: 40054 faces, 1030 failing links
+sha256 8ba562fa13ed212ab15663cd40a472b69de4f123d599a9ffb6a1830a9c025f11
+
+board   side  faces   betti
+doily   delta 191     [1, 0, 10, 0, 0]          
+doily   M     171     [1, 10, 0, 0, 0]          
+GQ(2,4) delta 2763    [1, 0, 0, 0, 26, 0]       
+GQ(2,4) M     2547    [1, 0, 0, 190, 0, 0]      
+W(3,3)  delta 40054   [1, 0, 0, 89, 1, 0, 1]    
+W(3,3)  M     39964   [1, 0, 1, 0, 1, 0, 1]     
+H(3,4)  delta 102125  [1, 0, 0, 0, 387, 24, 1, 0, 0]
+H(3,4)  M     71885   [1, 0, 0, 1796, 0, 0, 0, 0, 0]
+
+W(3,3)/M links:
+  40 faces of size 1: link f [[27, 243, 936, 1728, 1512, 504]]  betti [[1, 0, 0, 0, 0, 1]]
+  540 faces of size 2: link f [[18, 104, 256, 280, 112]]  betti [[1, 0, 0, 0, 1]]
+  3240 faces of size 3: link f [[8, 24, 32, 16], [12, 45, 66, 33]]  betti [[1, 0, 0, 1]]
+  9360 faces of size 4: link f [[6, 12, 8], [8, 18, 12]]  betti [[1, 0, 1]]
+  13824 faces of size 5: link f [[4, 4], [5, 5]]  betti [[1, 1]]
+  10080 faces of size 6: link f [[2]]  betti [[2]]
+  2880 faces of size 7: link f [[]]  betti [[]]
+
+W(3,3)/delta links:
+  40 faces of size 1: link f [[27, 243, 945, 1728, 1512, 504]]  betti [[1, 0, 9, 0, 0, 1]]
+  540 faces of size 2: link f [[18, 105, 256, 280, 112]]  betti [[1, 1, 0, 0, 1]]
+  3240 faces of size 3: link f [[9, 24, 32, 16], [12, 45, 66, 33]]  betti [[2, 0, 0, 1], [1, 0, 0, 1]]
+  9450 faces of size 4: link f [[], [6, 12, 8], [8, 18, 12]]  betti [[], [1, 0, 1]]
+  13824 faces of size 5: link f [[4, 4], [5, 5]]  betti [[1, 1]]
+  10080 faces of size 6: link f [[2]]  betti [[2]]
+  2880 faces of size 7: link f [[]]  betti [[]]

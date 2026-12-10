@@ -1,0 +1,14 @@
+MANIFEST-sha256 (w33-maxcap-homology-manifold-second-host-reexec-0545z-20261210, sha256 of file bytes as pushed)
+c11b21c012fd302e820f9281c539e8b5010504a553e8c50db873bb0bc98bff8a  README.md
+38dff6b4886c598e228e8f3a0a45993b5982f9b9b443a9a562f1d0686ad44930  session-log.md
+ce9f0ea541f6a0663567b33f3c3fca548bacf730d2b88bfb5a33be8a9be58d79  output/run1/run_main.log
+2b96fe3426cdf9d917411d584379bf2293b142917ab8e66d76e530e103ff02a8  output/run1/unittest.log
+8ba562fa13ed212ab15663cd40a472b69de4f123d599a9ffb6a1830a9c025f11  output/run1/links.json
+ce9f0ea541f6a0663567b33f3c3fca548bacf730d2b88bfb5a33be8a9be58d79  output/run2/run_main.log
+c26f169633df4f614b51e5660a2caf22fcea86f08a03559813f440b9514dcd3d  output/run2/unittest.log
+8ba562fa13ed212ab15663cd40a472b69de4f123d599a9ffb6a1830a9c025f11  output/run2/links.json
+820038b9e891e83c4f042695379c500ca97da25268cb65970e93be459263f9a9  verify/determinism-check.txt
+5cb882c81eb7ddc954ee762c41be3d788b33521310dd1759f12a8b0cf7b11e08  verify/staging-pins.txt
+target: research/experiments/w33-maxcap-homology-manifold-20261210/ (Round 68 + K2033 6-dim calibration)
+reproduced artifact pin: links.json sha256 8ba562fa13ed212ab15663cd40a472b69de4f123d599a9ffb6a1830a9c025f11
+(== target-kit output/links.json; run1 == run2 == published byte-identical)
