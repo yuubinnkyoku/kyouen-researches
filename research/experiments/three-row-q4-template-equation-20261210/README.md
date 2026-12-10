@@ -253,6 +253,41 @@
     欠落 4 は特異解 (15,17,3)/(−12,−14,0) の追加 211 による
     perU 移動（クラスは消えず (6,13,5,0) バケットへ移動）。
 
+21. **境界関数 B(n) の分岐パリティ定理・支持集合定理・誤差分解
+    （K2085・boundary_analysis.js / branch_parity_analysis.js /
+    oscillation_sweep.js）**: B(n) = #{(s,u): n²+s²+8 = 2u²,
+    0 < s ≤ n−2, s ≡ n mod 2}（s = x−y・hD[n] と同一）に対し
+    **定理（分岐パリティ・全称紙証明 + 10⁷ 機械検証・違反 0）**:
+    d-スワップ 3 分岐のうち分岐 O（y 奇・d 奇）と E-even
+    （y = 2z・d′ = 2·奇）は n = x+y が常に奇・E-odd（d′ 奇）は
+    n 偶 ⟺ z 偶。よって偶数 n の解は E-odd(z 偶) のみ。
+    **定理（支持集合・必要条件・紙証明）**: B(n) > 0 ⟹
+    (a) n 奇 ∨ n ≡ 0 (mod 8)（n ≡ 2,4,6 mod 8 では n²+8 の
+    奇部分 ≡ 3 mod 8 が惰性素数偶数乗と矛盾）・
+    (b) n mod 9 ∈ {0,±1,±3}（n ≡ ±2,±4 mod 9 では v₃(n²+8) = 1）・
+    (c) n²+8 の素因数 p ≡ 3,5 (mod 8) はすべて偶数乗
+    （Z[√2] ノルム N(s+u√2) = −(n²+8) の惰性素数論法・
+    n ≤ 10⁵ 完備試行除算で違反 0）。mod 72 支持集合は
+    (a)∧(b) でちょうど 25 クラス
+    {0,1,3,8,9,15,17,19,21,24,27,33,35,37,39,45,48,51,53,55,57,63,64,69,71}
+    （10⁷ で 25 クラスすべて正の密度 0.29..0.39・残り 47 クラスは
+    密度 0.0000）。**z 交替補題（紙証明）**: d′ 奇ゆえ E-odd の
+    等差数列で z の偶奇は交互・各ペアの丸め誤差 ≤ 1 から
+    #z偶/X と #z奇/X は同極限（10⁷: 495940 vs 495878）。
+    **誤差分解の 10⁸ 掃引**: D−cX = [H̃−cX] + [H−H̃] + [D−H]
+    で H̃−cX ∈ [−0.8,+3.5]（**√X 相殺の経験的確認**・√X 項が
+    あれば 10⁸ で O(10⁴)）・H−H̃ ∈ [−1.8,−0.2]・誤差の本体は
+    D−H（−93 @10⁶ → −231 @10⁷ → **+147 @10⁸** と符号反転しながら
+    増大・包絡 ~X^{0.4±0.1}）。E(10⁸) = +149.6。
+    **統計（10⁷）**: 分散/平均 = 2.87（約数型過分散）・B 値
+    ヒストグラムは 2 の冪が支配的（1:480553・2:503338・
+    4:176036・8:25360・16:1427・32:20 に対し 3:6359・5:23）・
+    自己相関は mod 6 周期（n ≡ 3 mod 6 で B>0 密度 0.376）。
+    **分岐密度細分化予想**: dp-odd 密度 → c_odd（0.0991818 vs
+    0.0991894）・dp-even 密度 → c/5（0.0495934 vs 0.0495947）・
+    偶数 n の平均 → c_odd（差 1.4·10⁻⁶）・奇数 n の平均 →
+    √2·asinh(1)/π ≈ 0.3967800（差 6.7·10⁻⁵）。
+
 ## ファイル
 
 - `scripts/profile_counter.js` — per-U 構造カウンター（VAL/DUMP 付）。
@@ -403,6 +438,21 @@
   完備性・V4: N(s) 公式・K2083）。
 - `output/verify3012.log` — 検証ログ（ALL CHECKS PASS・
   例外 8 点の内訳と perU (6,13,5,0)・総計 2136 = 2×1068）。
+- `scripts/boundary_analysis.js` — 境界関数 B(n)（= hD[n]）の
+  ヒストグラム構成と統計（平均/分散/自己相関 32 ラグ/ギャップ/
+  部分和極値）+ Z[√2] ノルムフィルタ (c) の検証（n ≤ 10⁵ 完備
+  試行除算・違反 0・恒等式 D(X) = ΣB を 3 点で照合）。
+- `scripts/branch_parity_analysis.js` — 4 分岐（O・E-odd(z偶)・
+  E-odd(z奇)・E-even）別ヒストグラムでパリティ定理を検証
+  （10⁷ 違反 0・総計 2479507）+ mod 18/72 の B>0 剰余類密度表。
+- `scripts/oscillation_sweep.js` — D/H/H̃ 三層誤差分解の掃引
+  （XBIG で範囲指定・GATE 5 項・幾何点列 + 連続点 3×16）。
+- `output/boundary_1e7.log` — SMAX=10⁷ 実行ログ（恒等式 3 点
+  PASS・B 値ヒストグラム・フィルタ違反 0・部分和極値）。
+- `output/branch_parity_1e7.log` — 分岐パリティ検証ログ
+  （4 分岐違反 0・密度表・mod 72 完全密度表）。
+- `output/osc_sweep_1e8.log` — XBIG=10⁸ 掃引ログ（GATE PASS・
+  E(10⁸) = +149.6・H̃−cX = O(1)・D−H 主体の誤差表）。
 
 ## 再現手順
 
@@ -455,6 +505,10 @@ python3 scripts/analyze133.py                    # 階段恒等式・contrib·m�
 python3 scripts/analyze133.py output/classes133_38ext.json  # + (0,0,1) シグネチャ分類
 node scripts/verify133struct.js output/classes133_38ext.json  # perU 積構造・パターン分解（K2082）
 node scripts/verify3012.js output/classes133_38ext.json  # 交叉一致族の完全検証・N(s) 公式（K2083）
+SMAX=20000 node scripts/boundary_analysis.js    # 境界関数 B(n) 小規模（恒等式 PASS）
+SMAX=10000000 node scripts/boundary_analysis.js # 境界関数 10⁷（~1 分）
+SMAX=10000000 node scripts/branch_parity_analysis.js # 分岐パリティ + mod 72 密度（~1 分）
+XBIG=100000000 node --max-old-space-size=2560 scripts/oscillation_sweep.js # 10⁸ 誤差分解掃引（~10 分）
 ```
 
 ## エピステミック状態
@@ -590,3 +644,21 @@ node scripts/verify3012.js output/classes133_38ext.json  # 交叉一致族の完
   未実施（族側は全称・センサス側の独立確認は m ≥ 39 ダンプ
   延長で可能）。追加 211 族員の perU (6,13,5,0) への
   移動はスパン ≤ 37 で機械確認。
+
+- アメンド 21（K2085・boundary_analysis.js / branch_parity_analysis.js /
+  oscillation_sweep.js）: 分岐パリティ定理と支持集合必要条件
+  (a)(b)(c) は全称紙証明（K2085 §3・mod 4 / v₂ / 惰性素数ノルム
+  論法）+ 10⁷ 機械検証（4 分岐違反 0・(c) は n ≤ 10⁵ で違反 0・
+  試行除算は 10⁵ で完備: n²+8 ≤ 10¹⁰+8 の残り余因子は 1 か素数）。
+  mod 72 支持集合の ⊆ 方向は証明済み・⊇ 方向（25 クラスすべてが
+  無限に B>0 を持つ）は 10⁷ までの有限観測で全称主張しない。
+  H̃−cX = O(1) は 10⁸ までの単一実装の観測で、√X 相殺の理論的
+  根拠は K2073 の Mellin 解析（紙レベル）。D−H ~ X^{0.4±0.1} は
+  経験則（X^{1/4} 円問題型と X^{1/2}/log ランダムウォーク型の
+  区別には 10⁹+ か分散解析が必要）。分岐密度 dp-odd = c_odd・
+  dp-even = c/5・偶数 n 平均 = c_odd は予想（10⁷ で 7.6e-6・
+  1.3e-6・1.4e-6 の一致・有限サイズ誤差のオーダー内）。B 値
+  ヒストグラムの 2 冪支配は観測（閉形式は次課題）。11×11 空盤は
+  UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
+  check.py/build.py 未実行（repo checkout なし・慣例開示）・
+  パソコン到達不可（scheduled task 実行）。
