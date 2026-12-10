@@ -28,6 +28,8 @@ artifacts:
 - {path: research/experiments/three-row-q5-supply-arithmetic-20261210/output/supply_arithmetic.log, role: run-log}
 - {path: research/experiments/three-row-q5-supply-arithmetic-20261210/scripts/theoremA_extended_verification.py, role: extended-verification-script}
 - {path: research/experiments/three-row-q5-supply-arithmetic-20261210/output/theoremA_extended_verification.json, role: extended-verification-output}
+- {path: research/experiments/three-row-q5-supply-arithmetic-20261210/scripts/filter_factor.py, role: filter-factor-script}
+- {path: research/experiments/three-row-q5-supply-arithmetic-20261210/output/filter_factor.txt, role: filter-factor-output}
 ---
 
 ## 定理 A（パリティ分割・紙証明つき・機械検証済み）
@@ -93,7 +95,12 @@ A(m) = O(m log m) ⟹ **N₅(m) = O(m² log m)**・
 
 ## 予想（経験的・全称主張ではない）
 
-- T₁(x) ~ x/2・T₂(x) ~ x/2・S_V(x) ~ 5x/8・A(m) ~ 0.49m。
+- T₁(x) ~ x/2・T₂(x) ~ x/2・S_V(x) ~ 5x/8・A(m) ~ 0.496m。
+  **A(m)/m の定数は (5/8)·G = 0.4959 と導出される**
+  （G = ∫₀¹g = 0.793515 は幾何 max-filter 因子・表現角 θ の
+  Kubota 型一様分布の仮定のもと。経験検証: A/S_V = 0.789–0.797
+  （V ≤ 20000 全解・m−1 = 1000..19999）で G と 0.5% 以内で一致。
+  K2043/K2044 観察の「供給/m ≈ 0.49 台地」の初等的説明）。
   したがって供給 Θ(m)・N₅ = Θ(m²)・δ = Θ(1/m³)（定数レベル）。
   K2047 の Ω(m²/log m) と本項の O(m² log m) の挟撃の log 除去が
   残る主要問題（T₂ の 2× 構造の解析的説明を含む）。
