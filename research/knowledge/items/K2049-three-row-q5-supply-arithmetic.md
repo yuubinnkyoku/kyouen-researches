@@ -1,0 +1,107 @@
+---
+id: K2049
+title: "3×m・q=5 解供給の乗法公式と相関和還元 — 2V²=U²+W²+8 の per-V 解数は偶数族 f(a)f(a+1)−𝕀[平方三角数]・奇数族 f(V−2)f(V+2) ちょうど（f = χ₄∗1 = r₂/4・パリティ分割 V≡0 mod 4 不可能・紙証明+V≤20000 全列挙 0 不一致）、供給 S_V(x) = T₁(⌊(x−2)/4⌋)+T₂(x−2)+O(log x)（gap-1/gap-4 相関和）で N₅=Θ(m²) ⟺ T₁+T₂=Θ(x)、測定 T₁/x→1/2・T₂/x→1/2・S_V/x→5/8（10⁷・4桁安定）、gap スキャン h=1..32 で完全経験的特異級数 c_h = κ(v₂(h))·σ₋₁(odd(h))（κ(v)=1−3/2^{v+1}・32/32 一致）、上界 N₅=O(m²log m)・δ=O(log m/m³)（K2044 の log² を 1つ改善）"
+kind: proposition
+date: 2026-12-10
+experiment: research/experiments/three-row-q5-supply-arithmetic-20261210/
+topics: [rectangles, number-theory, asymptotics, maximal-safe, verification]
+aliases: [q5 supply multiplicative formula, q5 parity split theorem, 供給算術, f-correlation singular series]
+relations:
+- type: depends_on
+  target: K2043
+  note: "円構造定理（≥5点円 = 2V²=U²+W²+8 テンプレート+平行移動）の解供給 S_V を計数対象とする。K2043 の「N₅=Θ(m²) ⟺ 供給 Θ(m)」還元を相関和レベルに精密化"
+- type: related
+  target: K2044
+  note: "K2044 の S(N)=O(N log²N)・δ=O(log²m/m³) を、f² のディリクレ級数の極次数 2（Selberg–Delange）+ Cauchy–Schwarz で O(N log N)・O(log m/m³) に改善（K2044 Lemma 2 備考が予見した改善の別経路による実行）。K2044 の実測 S(N)/N ≈ 0.49–0.50 安定観察の理論的裏付けを供給側から与える"
+- type: related
+  target: K2047
+  note: "K2047 の無条件下界 N₅=Ω(m²/log m)（prime-s 族）と本項の上界 O(m² log m) で log 2つ分の挟撃。本項の測定（S_V/x→5/8・A(m)/m→0.49）は残問題の定数レベル（K2048 が指摘）の予想値を与える"
+- type: related
+  target: K2048
+  note: "K2048 が「3×m・q=5 漸近プログラムは log 因子を除いて完成、残るは定数レベル Θ(1/m³)」と総括。本項はその定数レベル問題を表現関数相関和（Estermann 型加法的約数問題）に帰着させ、c_h 特異級数の完全な経験的決定を与える"
+- type: related
+  target: K1671
+  note: "δ_q = O(1/m^{q−3})（q=5 で O(1/m²)）からの改善系譜: K2044 が O(log²m/m³)、本項が O(log m/m³)、K2048 が両側 m^{−3±o(1)}"
+artifacts:
+- {path: research/experiments/three-row-q5-supply-arithmetic-20261210/scripts/supply_arithmetic.py, role: verification-script}
+- {path: research/experiments/three-row-q5-supply-arithmetic-20261210/output/supply_arithmetic.json, role: primary-output}
+- {path: research/experiments/three-row-q5-supply-arithmetic-20261210/output/supply_arithmetic.log, role: run-log}
+- {path: research/experiments/three-row-q5-supply-arithmetic-20261210/scripts/theoremA_extended_verification.py, role: extended-verification-script}
+- {path: research/experiments/three-row-q5-supply-arithmetic-20261210/output/theoremA_extended_verification.json, role: extended-verification-output}
+---
+
+## 定理 A（パリティ分割・紙証明つき・機械検証済み）
+
+2V² = U² + W² + 8（U, V, W ≥ 1）の解は **V ≡ 0 (mod 4) を満たさず**、
+次の 2 族に分割される（f(n) = Σ_{d|n} χ₄(d) = r₂(n)/4 とする）:
+
+1. **偶数族** V = 4a+2（a ≥ 1）: U = 4s, W = 4t で s²+t² = 2a(a+1)。
+   順序対の個数は **P(a) = f(a)·f(a+1) − 𝕀[a(a+1)/2 が平方数]**。
+   平方三角数 a = 1, 8, 49, 288, 1681, … がちょうど K2043 の接線型
+   Pell 族（(8k, 4a+2, 0) テンプレート）に対応。
+2. **奇数族** V 奇数（V ≥ 3）: U, W は奇数で U²+W² = 2(V−2)(V+2)
+   （3 因子は互いに素）。順序対の個数は **f(V−2)·f(V+2) ちょうど**
+   （補正項なし。零 rep 不可・U = W 不可は mod 4 と因数分解で排除）。
+
+**機械検証**: ブルートフォース全列挙（V ≤ 20000・12,424 解）と per-V
+公式が全 V で不一致 0・パリティ違反 0。K2043 公表値
+7 点（m=45..2000 → 18,48,92,198,392,738,984）と全部一致（独立実装）。
+
+## 還元定理（供給 = 2つの相関和）
+
+V-supply S_V(x) = #{解: V ≤ x} は
+**S_V(x) = T₁(⌊(x−2)/4⌋) + T₂(x−2) + O(log x)**
+（T₁(x) = Σ_{a≤x} f(a)f(a+1) 連続整数相関・
+T₂(y) = Σ_{n 奇≤y} f(n)f(n+4) 奇数上 gap-4 相関・平方三角数補正 O(log x)）。
+真の供給 A(m) = #{解: max ≤ m−1} は
+S_V(⌊(m−1)/√2⌋) ≤ A(m) ≤ S_V(m−1)。よって
+**N₅ = Θ(m²) ⟺ T₁ + T₂ = Θ(x)**（K2043 還元の精密化:
+「2V²−8 の二平方和分解の個数」という問題が、χ₄-twist 表現関数の
+加法的約数型相関和に帰着した）。
+
+## 測定（10⁷ まで・4桁安定・経験的）
+
+- **T₁(x)/x → 0.5000・T₂(x)/x → 0.5002・S_V(x)/x → 0.6252（≈5/8）**。
+- A(m)/m ≈ 0.49（m ≤ 5000・K2043 の 2000 を延長）。
+  較正 Σf/x → π/4 = 0.78540（10⁷ で完全一致）。
+- T₁ の定数 1/2 は CRT 主項 C₁ = Σ_{gcd(d,e)=1}χ(d)χ(e)/(de) = 1/2 と一致。
+  **T₂ の定数は素朴 CRT 予測のちょうど 2倍**（未解決構造）。
+
+## 完全経験的特異級数（gap スキャン h=1..32・x=10⁶）
+
+c_h = (1/x)Σ_{n≤x} f(n)f(n+h) は
+**c_h = κ(v₂(h))·σ₋₁(odd(h))**（σ₋₁^odd = 奇約数調和和）:
+
+- 奇数 h: κ(0) = 1/2、すなわち c_h = (1/2)σ₋₁(h)
+  （特異級数 Σ_{g|h}χ(g)²/(2g) と厳密に一致）。
+- 偶数 h: 厳密漸化式 c_{2h} = (1/2)c_h + (1/2)σ₋₁^odd(h)·𝟙[h 偶数]
+  （n 偶数項は f(2u)=f(u) で帰着〔証明つき〕、n 奇数項は h≡2 mod 4 で
+  恒等的 0〔証明つき〕、h≡0 mod 4 で (1/2)σ₋₁^odd(h)〔測定〕）。
+  閉形式 **κ(v) = 1 − 3/2^{v+1}**（v ≥ 1）。
+- **機械検証: 32/32 値が閉形式と worst |diff| = 0.00065 で一致**（奇数 n 制限版も 32/32・worst 0.00053）。
+- h ≡ 0 mod 4 の奇数 n 制限相関は素朴 CRT の 2倍（h=4,8,12,16 全て）。
+  2-adic 局所因子 L₂(v) = 2κ(v) = 2 − 3/2^v は加法的表現関数相関
+  （Estermann/Gaussian 整数型）の未解決構造。
+
+## 上界の改良（紙証明つき）
+
+f² のディリクレ級数は s=1 に極次数 2 を持ち
+**Σ_{n≤x} f(n)² = O(x log x)**（Selberg–Delange）。
+Cauchy–Schwarz で T₁, T₂ = O(x log x) ⟹ S_V = O(x log x) ⟹
+A(m) = O(m log m) ⟹ **N₅(m) = O(m² log m)**・
+**δ(m) ≤ O(log m/m³)**（K2044 の O(log²m/m³) から log 1つ分改善。
+
+## 予想（経験的・全称主張ではない）
+
+- T₁(x) ~ x/2・T₂(x) ~ x/2・S_V(x) ~ 5x/8・A(m) ~ 0.49m。
+  したがって供給 Θ(m)・N₅ = Θ(m²)・δ = Θ(1/m³)（定数レベル）。
+  K2047 の Ω(m²/log m) と本項の O(m² log m) の挟撃の log 除去が
+  残る主要問題（T₂ の 2× 構造の解析的説明を含む）。
+
+## 範囲と限界
+
+- 定理 A・還元・サンドイッチ・上界改良は紙証明つき（有限検証は
+  V ≤ 20000・m ≤ 5000）。c_h 特異級数と T₁/T₂/S_V 定数は
+  x ≤ 10⁷（相関和）・m ≤ 5000（A）の経験的測定。全称ではない。
+- 11×11 空盤は UNKNOWN のまま・verdicts 不消費・check.py/build.py
+  未実行（repo checkout なし・慣例開示）。

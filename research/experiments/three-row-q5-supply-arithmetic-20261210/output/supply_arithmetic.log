@@ -1,0 +1,70 @@
+# r2 sieve to N=10000000
+# sieve done t=2.1s
+# brute solution enumeration, max span <= 5000
+# brute done t=10.0s: 3112 solutions with max<=5000
+# Theorem A per-V formula check (all V <= 5000): mismatches=0 parity_violations=0
+# K2043 published supply cross-check: ALL MATCH {"45": {"expected": 18, "got": 18, "match": true}, "100": {"expected": 48, "got": 48, "match": true}, "200": {"expected": 92, "got": 92, "match": true}, "400": {"expected": 198, "got": 198, "match": true}, "800": {"expected": 392, "got": 392, "match": true}, "1500": {"expected": 738, "got": 738, "match": true}, "2000": {"expected": 984, "got": 984, "match": true}}
+# A(m) family split (m, A, A/m, even, odd):
+  m=   45  A=    18  A/m=0.4000  even=    2 odd=   16
+  m=  100  A=    48  A/m=0.4800  even=    8 odd=   40
+  m=  200  A=    92  A/m=0.4600  even=   16 odd=   76
+  m=  400  A=   198  A/m=0.4950  even=   36 odd=  162
+  m=  800  A=   392  A/m=0.4900  even=   78 odd=  314
+  m= 1500  A=   738  A/m=0.4920  even=  142 odd=  596
+  m= 2000  A=   984  A/m=0.4920  even=  192 odd=  792
+  m= 3000  A=  1470  A/m=0.4900  even=  290 odd= 1180
+  m= 4000  A=  1982  A/m=0.4955  even=  390 odd= 1592
+  m= 5000  A=  2456  A/m=0.4912  even=  500 odd= 1956
+  m= 5001  A=  2456  A/m=0.4911  even=  500 odd= 1956
+# correlation sums T1, T2, S_V up to 10000000
+# x, T1/x, T2/x, S_V/x, alpha_local(SV):
+  x=     1000  T1/x=0.5100  T2/x=0.5000  SV/x=0.6220  alpha=None
+  x=     2000  T1/x=0.4995  T2/x=0.5000  SV/x=0.6230  alpha=0.017
+  x=     5000  T1/x=0.4942  T2/x=0.4984  SV/x=0.6224  alpha=-0.008
+  x=    10000  T1/x=0.5032  T2/x=0.5024  SV/x=0.6274  alpha=0.102
+  x=    20000  T1/x=0.5004  T2/x=0.4978  SV/x=0.6212  alpha=-0.137
+  x=    50000  T1/x=0.5006  T2/x=0.5001  SV/x=0.6241  alpha=0.053
+  x=   100000  T1/x=0.5008  T2/x=0.5000  SV/x=0.6251  alpha=0.024
+  x=   200000  T1/x=0.4999  T2/x=0.4996  SV/x=0.6248  alpha=-0.008
+  x=   500000  T1/x=0.4999  T2/x=0.5002  SV/x=0.6252  alpha=0.009
+  x=  1000000  T1/x=0.5002  T2/x=0.5001  SV/x=0.6251  alpha=-0.003
+  x=  2000000  T1/x=0.4997  T2/x=0.4996  SV/x=0.6245  alpha=-0.017
+  x=  5000000  T1/x=0.5000  T2/x=0.5003  SV/x=0.6252  alpha=0.016
+  x= 10000000  T1/x=0.5000  T2/x=0.5002  SV/x=0.6252  alpha=0.001
+# calibration: sum_f/x at N = 0.78540 (pi/4 = 0.78540)
+# sum_f2/(x log x) at N = 0.2813
+# gap scan: c_h = (1/x) sum_{n<=x, n in class} f(n) f(n+h), x = 10^6
+  h=1: all/x=0.5002  odd/x=0.2503  per n=1mod4: 1.0011
+  h=2: all/x=0.2499  odd/x=0.0000  per n=1mod4: 0.0000
+  h=3: all/x=0.6660  odd/x=0.3333  per n=1mod4: 1.3333
+  h=4: all/x=0.6251  odd/x=0.5001  per n=1mod4: 2.0005
+  h=5: all/x=0.6000  odd/x=0.3000  per n=1mod4: 1.2000
+  h=6: all/x=0.3335  odd/x=0.0000  per n=1mod4: 0.0000
+  h=7: all/x=0.5716  odd/x=0.2857  per n=1mod4: 1.1429
+  h=8: all/x=0.8124  odd/x=0.4998  per n=1mod4: 1.9990
+  h=9: all/x=0.7225  odd/x=0.3613  per n=1mod4: 1.4452
+  h=10: all/x=0.3002  odd/x=0.0000  per n=1mod4: 0.0000
+  h=11: all/x=0.5453  odd/x=0.2725  per n=1mod4: 1.0902
+  h=12: all/x=0.8331  odd/x=0.6665  per n=1mod4: 2.6659
+  h=13: all/x=0.5383  odd/x=0.2694  per n=1mod4: 1.0774
+  h=14: all/x=0.2854  odd/x=0.0000  per n=1mod4: 0.0000
+  h=15: all/x=0.8003  odd/x=0.3999  per n=1mod4: 1.5994
+  h=16: all/x=0.9067  odd/x=0.5001  per n=1mod4: 2.0006
+  h=17: all/x=0.5295  odd/x=0.2646  per n=1mod4: 1.0585
+  h=18: all/x=0.3614  odd/x=0.0000  per n=1mod4: 0.0000
+  h=19: all/x=0.5261  odd/x=0.2626  per n=1mod4: 1.0505
+  h=20: all/x=0.7498  odd/x=0.5998  per n=1mod4: 2.3993
+  h=21: all/x=0.7618  odd/x=0.3811  per n=1mod4: 1.5244
+  h=22: all/x=0.2728  odd/x=0.0000  per n=1mod4: 0.0000
+  h=23: all/x=0.5218  odd/x=0.2612  per n=1mod4: 1.0449
+  h=24: all/x=1.0832  odd/x=0.6664  per n=1mod4: 2.6655
+  h=25: all/x=0.6201  odd/x=0.3097  per n=1mod4: 1.2388
+  h=26: all/x=0.2692  odd/x=0.0000  per n=1mod4: 0.0000
+  h=27: all/x=0.7410  odd/x=0.3704  per n=1mod4: 1.4817
+  h=28: all/x=0.7142  odd/x=0.5716  per n=1mod4: 2.2865
+  h=29: all/x=0.5170  odd/x=0.2584  per n=1mod4: 1.0336
+  h=30: all/x=0.4001  odd/x=0.0000  per n=1mod4: 0.0000
+  h=31: all/x=0.5164  odd/x=0.2583  per n=1mod4: 1.0334
+  h=32: all/x=0.9533  odd/x=0.5003  per n=1mod4: 2.0011
+# square-triangular a (tangent/Pell family) up to 5000 : [1, 8, 49, 288, 1681]
+# wrote supply_arithmetic.json  elapsed=50.2s
