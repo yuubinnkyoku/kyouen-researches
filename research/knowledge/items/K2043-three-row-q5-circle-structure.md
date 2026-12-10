@@ -20,6 +20,7 @@ artifacts:
 - {path: research/experiments/three-row-q5-deficiency-ie-20261210/scripts/verify_circle_structure.py, role: verification-script}
 - {path: research/experiments/three-row-q5-deficiency-ie-20261210/output/circle_structure_verification.json, role: primary-output}
 - {path: research/experiments/three-row-q5-deficiency-ie-20261210/output/circle_structure_stats.json, role: stats-output}
+- {path: research/experiments/three-row-q5-deficiency-ie-20261210/output/constructive_family_verification.json, role: family-verification}
 ---
 
 ## 定理（紙証明つき・機械検証 m=4..45）
@@ -74,9 +75,27 @@ N₅ = N₅c + 6·N₆c（K2042）。接線型は O(m log m) = o(m²)、クリ�
 δ₁ = Θ(1/m³)（K2042 の条件付き予想）は「2V²−8 の二平方和分解の個数」
 という具体的な整数論問題に帰着した。厳密な Θ(m) 証明は未解決。
 
+## 構成的下界（紙証明つき・2026-12-10 アメンドメント）
+
+**多項式族**: 各整数 t ≥ 3 に対し **(U, V, W) = (t²+2t, t²+2, t²−2t)** は
+恒等式 2(t²+2)² = (t²+2t)² + (t²−2t)² + 8 を満たし方程式の解
+（全座標は t と同パリティ）。構造定理により t²+2t ≤ m−1 なら
+ちょうど m − (t²+2t) 個の六点円を生成（異なる (sig, cx) は異なる円・
+重複計数なし・6 点とも盤内ならちょうど 6 点円）。ゆえに
+**N₆c(m) ≥ Σ_{t=3}^{⌊√m⌋−1} (m − t² − 2t) = (2/3)m^{3/2} − O(m)**、
+N₅(m) ≥ 4m^{3/2} − O(m)、δ₁ 閉形式（K2042）から
+**δ₁(m) = Ω(m^{−7/2})**（厳密な構成的下界。K1671 の δ_q = O(1/m^{q−3})
+上界と挟撃の下側として新規。δ 自体の下界は δ₂ の上界がないため未帰結）。
+機械検証: m=4..45 全 42 点で族員がカタログ中に期待個数ちょうど存在
+（constructive_family_verification.json。例 m=45: t=3→(15,11,3) 30 円・
+t=4→(24,18,8) 21 円・t=5→(35,27,15) 10 円）。
+一般化（参考）: X=(U+W)/2, Y=(U−W)/2 とすると X²+Y² = V²−4、すなわち
+**(V−X)(V+X) = Y²+4** であり、Y²+4 の同パリティ因子分解 d·e（d ≤ e）ごとに
+X=(e−d)/2, V=(e+d)/2 と完全パラメータ化される（t-族は d=2, Y=2t の特例）。
+
 ## エピステミック状態
 
-- 構造定理・計数公式は紙証明可能（上の証明概略）で、有限検証 m=4..45 が
+- 構造定理・計数公式・構成的下界 δ₁=Ω(m^{−7/2}) は紙証明可能（上の証明概略）で、有限検証 m=4..45 が
   機械照合済み（全称は証明本文による・検証は有限）。
 - 解供給 Θ(m) は m ≤ 2000 の実測による経験的主張（全称ではない）。
 - 11×11 空盤は UNKNOWN のまま・verdicts 不消費・check.py/build.py 未実行
