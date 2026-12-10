@@ -17,8 +17,14 @@
 8. **曲面統一**: (1,2,2)/(2,2,1) クラスも同一曲面
    K²+W² = 2u²−8 の解から生成（E-方程式
    x²+q²−S(x+q)+2p(S−p)+2 = 0 ⟺ 曲面・span = (M⁺+M⁻)/2・
-   per-U (4,6) 強制）。T(1,2,2) = 10·Σ_s n(s)(m−s)（m=31..72
+   per-U (4,6) 強制）。T(1,2,2) = 10·Σ_s n(s)(m−s)（m=31..76
    全点一致）。
+9. **f′ 族の完全特徴付け（K2071）**: 非テンプレート (2,2,2)
+   クラス = Type M（Σ₁・符号付き集合・行 0=行 2 同一対・
+   1 クラス/解）+ Type O（Σ₃: D²−u²−8d² = 8・g = (4d−D−u)/2
+   強制・2 鏡映/解）+ span 2 特殊 2 クラス。
+   f′(m) = Σ_M n(s)(m−s) + Σ_O 2n(s)(m−s)（m=31..76 全点一致・
+   f′/m² → 約 1.2）。全クラス族が Σ₁・Σ₃ で完全統一。
 
 ## ファイル
 
@@ -43,6 +49,10 @@
   T212=20C・T122 予測 m=72..100・span 表 ≤99）。
 - `scripts/growth_analysis.js` — N(X) ~ 1.05X と T(1,2,2)/m² → 5.2
   の成長則分析（X ≤ 5000・m ≤ 800）。
+- `scripts/fprime_surface.js` — f′ 族 130 クラスの型分解検証
+  （Type M/O の曲面方程式・per-U 計数）。
+- `scripts/fprime_enumerate2.js` — Type M/O の曲面列挙と
+  クラス表照合・f′(m) 予測の fp 全点照合。
 - `scripts/verify_q4_delta3_fast.js` — repo 出版版（verbatim・重い
   δ₃ 検証器・m=31..35 実行用）。
 - `scripts/valdata.json` — m=4..30 出版 perProfile 抽出データ。
@@ -69,13 +79,15 @@ node scripts/comp3_closed.js               # comp3 閉形式 m=4..30
 node scripts/reform_check.js               # x^2+y^2+4=u^2 全単射
 node scripts/surface_unify.js               # 曲面統一（クラス表+T122）
 node scripts/growth_analysis.js            # N(X)・T122/m^2 成長則
+node scripts/fprime_surface.js            # f′ 族の型分解（130 クラス）
+node scripts/fprime_enumerate2.js       # f′(m) 予測と fp 全点照合
 MMIN=31 MMAX=35 node scripts/verify_q4_delta3_fast.js # 重い δ₃（数時間）
 ```
 
 ## エピステミック状態
 
 - 構造カウンター: m=4..30 で出版 perProfile と全一致（ALL PASS）、
-  m=31..72 は方程式予測（C(m)・T(1,2,2)）と全点一致。
+  m=31..76 は方程式予測（C(m)・T(1,2,2)・f′(m)）と全点一致。
 - 方程式 ⟺ テンプレート: k≤53 ダンプ一致、k≤200 per-U 直接検証、
   C(m) 予測 m=55..68 一致。k>200 は予測。
 - 曲面統一: (1,2,2) クラス表 span≤53 ダンプ一致・T(1,2,2) は
