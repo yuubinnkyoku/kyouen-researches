@@ -1,0 +1,163 @@
+=== S0: input pins ===
+branches_110.txt sha256=e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6 [PIN OK]
+e10.log sha256=b464a9b955c6d8016d7ea5456252e8be9e9a3249c3f7da7aefab0e76cc2ea2f8 [PIN OK]
+e3_analysis.log sha256=92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430 [PIN OK]
+e3_search-1.log sha256=f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf [PIN OK]
+e3_search-2.log sha256=e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4 [PIN OK]
+e3_search-3.log sha256=e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec [PIN OK]
+e3_search-4.log sha256=afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae [PIN OK]
+e3_search-5.log sha256=d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e [PIN OK]
+=== S1: branch table (110) ===
+branches parsed: 110
+gcd(C,pq)=1: 110/110
+candidates: 95
+e10.log parsed: S8 rows=95 S14 deltas=44 S14 bounds=44
+points parsed: 412 (main=180 flip=180 both=48 neither=4 beyond=4)
+=== S2: prime classification + closed forms (bound product) ===
+=== S3: full class enumeration + type/hard classification (vs e10 S8) ===
+=== S4: core lock DEAD3 + bound sharpening ===
+bound match vs e10 S8: 95/95; DEAD 95/95; MIXED 95/95; hardF 95/95; hardFprime 95/95; hardFpp 95/95
+total classes enumerated: 117170 (e10: 117170); DEAD=37974 MIXED=44254 hardF=16646 hardFprime=26422 hardFpp=39390 (e10: 39390)
+DEAD2 (j2=t all types): 6054 (e10: 6054); DEAD2 in hardFpp: 1458 (e10: 1458)
+product structure check (lockOK = total*surv/heavy): 60/60
+--- DEAD3 (core lock) per heavy branch ---
+branches with heavy core: 20
+  pos(37,1) heavy=[5^2] hardFpp=72 D2=0 D3=60 bound 72 -> 12
+  neg(101,52) heavy=[5^2] hardFpp=108 D2=0 D3=90 bound 108 -> 18
+  pos(554,109) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(577,145) heavy=[17^2] hardFpp=1296 D2=0 D3=1224 bound 1296 -> 72
+  pos(5473,1) heavy=[5^2] hardFpp=1716 D2=36 D3=1430 bound 1680 -> 280
+  pos(1109,857) heavy=[5^2] hardFpp=564 D2=36 D3=470 bound 528 -> 88
+  pos(1465,2) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+  pos(53954,5017) heavy=[2^2(2),5^2] hardFpp=36 D2=0 D3=32 bound 36 -> 4
+  pos(1018,101) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(21865,3074) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+  pos(2957,10) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  neg(252601,127513) heavy=[5^2] hardFpp=360 D2=72 D3=300 bound 288 -> 48
+  pos(9962,6997) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  neg(17305348,12046613) heavy=[41^2] hardFpp=4788 D2=0 D3=4674 bound 4788 -> 114
+  neg(244,197) heavy=[5^2] hardFpp=216 D2=0 D3=180 bound 216 -> 36
+  pos(301729,60817) heavy=[5^2] hardFpp=5604 D2=228 D3=4670 bound 5376 -> 896
+  pos(121138,35369) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(8875105,825266) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+  pos(8753,850) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(46705,24578) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+Delta3 total (hardFpp & lock-violating): 13190
+global neither bound: 37932 -> 24742 (D2 bound minus D3; overlap with DEAD2 excluded in per-branch boundD3)
+global neither bound (exact, per-branch boundD3 sum): 25052
+live classes: 73142 -> 45692 (non-DEAD, j2!=t, lock-OK)
+=== S5: point-level verification (412 points) ===
+points: 412/412 processed; z^2==D mod M: 412; core-lock violations: 0 (expect 0)
+neither->MIXED: 4/4 (all neither pts must be MIXED)
+realizedHardFpp (hardFpp classes confirmed neither) match vs e10 S8: 95/95
+cross-tab cls x type (hardF/hardFprime/hardFpp = MIXED with all-E-hard / each-side-E-hard / each-side-cap-hard):
+  flip: PURE=132 MIXED=48 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+  main: PURE=132 MIXED=48 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+  both: PURE=48 MIXED=0 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+  neither: PURE=0 MIXED=4 DEAD=0 hardF=4 hardFprime=4 hardFpp=4
+=== S5b: representative census points (e2 census, all main-valid) ===
+rep points: 95/95; lock violations 0; j2=t 0 (expect 0)
+rep cross-tab: PURE=71 MIXED=24 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+hardFpp classes confirmed realized (main/flip/both window+rep pts): 0 on 0 branches
+realized MIXED points by cls: [["flip",48],["main",48]]
+note: realized MIXED pts (window main/flip) = 96; both-MIXED = 0; rep-MIXED = 24; all avoid hardF/hardFprime/hardFpp (soft-forcing connection: realized 2-unit pts sit at j2=t-1)
+=== S6: E11 summary ===
+inputs: 8 files, all sha256 PIN OK
+census reproduction: bound/DEAD/MIXED/hardF/hardFprime/hardFpp 95/95 each; classes 117170; hardFpp 39390; DEAD2 1458
+core lock (DEAD3): heavy-core branches 20; Delta3 = 13190 hardFpp classes unrealizable
+neither-orbit bound: 37932 -> 25052 (Delta 12880)
+neither-orbit bound (DEAD4: minus window-confirmed realized hardFpp): 25052 (confirmed realized 0 on 0 branches)
+live-class bound: 73142 -> 45692
+point-level: 412 points, core lock holds on all realized points (violations 0)
+E11_TOTAL_BAD=0
+=== S7 (E12): LMM/PQa realization judgment machine (Theorem B) ===
+=== S7a: synthetic calibration (machine vs brute force, both directions) ===
+calibration: nonsquare Delta' in [2,90]: 81, (Delta,N) pairs: 6480, z-classes: 5372, principal: 1901, brute-realized z (|gamma|<=6000): 1889, all brute-realized judged principal: PASS
+calibration: constructive verifications of principal judgments: 1901 (equation+gcd+congruence all PASS), M=1 pairs: 162 (N=-1: 81, of which brute-solvable negative Pell: 19/81), max cycle: 22
+=== S7b: 6 small-bound target branches: full judgment + exact census ===
+=== S7c: extended sweep, all in-scope (4*Delta' < 2^53) candidate branches ===
+--- S7b: target branch rows ---
+  neg(949,493) classes=45 DEAD=0 live=36 hardFpp=10 D2=2 D3=0 boundD3=8 | principal-live=6 census main=2 flip=2 both=2 neither=0 unrealized-live=30 | cycle=394 constr=6
+  neg(377,197) classes=45 DEAD=0 live=36 hardFpp=10 D2=2 D3=0 boundD3=8 | principal-live=18 census main=6 flip=6 both=2 neither=4 unrealized-live=18 | cycle=5418 constr=18
+  neg(3809,3137) classes=45 DEAD=0 live=36 hardFpp=10 D2=2 D3=0 boundD3=8 | principal-live=8 census main=4 flip=4 both=0 neither=0 unrealized-live=28 | cycle=125062 constr=1
+  pos(89,17) classes=208 DEAD=78 live=120 hardFpp=24 D2=0 D3=0 boundD3=24 | principal-live=18 census main=6 flip=6 both=2 neither=4 unrealized-live=102 | cycle=206 constr=18
+  neg(5317,2965) classes=45 DEAD=0 live=36 hardFpp=10 D2=2 D3=0 boundD3=8 | principal-live=2 census main=1 flip=1 both=0 neither=0 unrealized-live=34 | cycle=74760 constr=1
+  neg(1097,593) classes=75 DEAD=0 live=60 hardFpp=20 D2=4 D3=0 boundD3=16 | principal-live=4 census main=2 flip=2 both=0 neither=0 unrealized-live=56 | cycle=6980 constr=4
+--- S7b: known neither / rep class details ---
+  neg(949,493) rep(-2163,721) g=721 z=259925 cat=both
+  neg(377,197) rep(-38007,13571) g=41 z=1543447 cat=main
+  neg(3809,3137) rep(-78369,75349) g=151 z=19473507395 cat=main
+  pos(89,17) pt(55,219) g=3 z=10225605 cat=neither principal
+  pos(89,17) pt(55,-219) g=3 z=17405115 cat=neither principal
+  pos(89,17) pt(-55,219) g=3 z=17405115 cat=neither principal
+  pos(89,17) pt(-55,-219) g=3 z=10225605 cat=neither principal
+  pos(89,17) rep(225492,-897804) g=108 z=2665 cat=both
+  neg(5317,2965) rep(-9885387,5398183) g=41 z=159851401291 cat=main
+  neg(1097,593) rep(-14247495,-6668045) g=5 z=13565380267 cat=main
+--- S7c: sweep branch rows (51) ---
+  pos(37,1) classes=864 DEAD=324 live=80 hardFpp=72 D2=0 D3=60 boundD3=12 | principal-live=4 census main=1 flip=1 both=2 neither=0 unrealized-live=76 | cycle=14 constr=4
+  neg(260,181) classes=240 DEAD=90 live=150 hardFpp=36 D2=0 D3=0 boundD3=36 | principal-live=6 census main=2 flip=2 both=0 neither=2 unrealized-live=144 | cycle=110 constr=6
+  neg(100,89) classes=198 DEAD=54 live=144 hardFpp=36 D2=0 D3=0 boundD3=36 | principal-live=10 census main=3 flip=3 both=0 neither=4 unrealized-live=134 | cycle=126 constr=10
+  neg(101,52) classes=864 DEAD=324 live=90 hardFpp=108 D2=0 D3=90 boundD3=18 | principal-live=4 census main=2 flip=2 both=0 neither=0 unrealized-live=86 | cycle=38 constr=4
+  pos(53,17) classes=144 DEAD=54 live=80 hardFpp=12 D2=0 D3=0 boundD3=12 | principal-live=12 census main=4 flip=4 both=2 neither=2 unrealized-live=68 | cycle=382 constr=12
+  neg(181,116) classes=198 DEAD=54 live=144 hardFpp=36 D2=0 D3=0 boundD3=36 | principal-live=8 census main=3 flip=3 both=0 neither=2 unrealized-live=136 | cycle=138 constr=8
+  neg(1109,772) classes=432 DEAD=162 live=270 hardFpp=114 D2=0 D3=0 boundD3=114 | principal-live=4 census main=2 flip=2 both=0 neither=0 unrealized-live=266 | cycle=614 constr=4
+  pos(1405,37) classes=624 DEAD=234 live=360 hardFpp=158 D2=6 D3=0 boundD3=152 | principal-live=18 census main=6 flip=6 both=2 neither=4 unrealized-live=342 | cycle=370 constr=18
+  pos(257,5) classes=432 DEAD=162 live=240 hardFpp=94 D2=6 D3=0 boundD3=88 | principal-live=20 census main=4 flip=4 both=2 neither=10 unrealized-live=220 | cycle=766 constr=20
+  pos(229,13) classes=286 DEAD=78 live=192 hardFpp=48 D2=0 D3=0 boundD3=48 | principal-live=30 census main=10 flip=10 both=2 neither=8 unrealized-live=162 | cycle=422 constr=30
+  neg(1949,1061) classes=135 DEAD=0 live=108 hardFpp=60 D2=12 D3=0 boundD3=48 | principal-live=54 census main=14 flip=14 both=2 neither=24 unrealized-live=54 | cycle=281658 constr=2
+  pos(941,221) classes=816 DEAD=306 live=480 hardFpp=222 D2=6 D3=0 boundD3=216 | principal-live=32 census main=10 flip=10 both=0 neither=12 unrealized-live=448 | cycle=30006 constr=6
+  pos(181,73) classes=198 DEAD=54 live=128 hardFpp=24 D2=0 D3=0 boundD3=24 | principal-live=20 census main=7 flip=7 both=2 neither=4 unrealized-live=108 | cycle=634 constr=20
+  pos(85,13) classes=208 DEAD=78 live=120 hardFpp=24 D2=0 D3=0 boundD3=24 | principal-live=6 census main=3 flip=3 both=0 neither=0 unrealized-live=114 | cycle=102 constr=6
+  pos(554,109) classes=27 DEAD=0 live=18 hardFpp=6 D2=0 D3=2 boundD3=4 | principal-live=2 census main=1 flip=1 both=0 neither=0 unrealized-live=16 | cycle=5378 constr=2
+  neg(500,337) classes=198 DEAD=54 live=144 hardFpp=36 D2=0 D3=0 boundD3=36 | principal-live=6 census main=2 flip=2 both=0 neither=2 unrealized-live=138 | cycle=42 constr=6
+  neg(2809,1921) classes=135 DEAD=0 live=108 hardFpp=60 D2=12 D3=0 boundD3=48 | principal-live=2 census main=1 flip=1 both=0 neither=0 unrealized-live=106 | cycle=13946 constr=1
+  pos(577,145) classes=6732 DEAD=1836 live=256 hardFpp=1296 D2=0 D3=1224 boundD3=72 | principal-live=8 census main=3 flip=3 both=0 neither=2 unrealized-live=248 | cycle=906 constr=8
+  pos(773,17) classes=594 DEAD=162 live=384 hardFpp=172 D2=12 D3=0 boundD3=160 | principal-live=60 census main=16 flip=16 both=2 neither=26 unrealized-live=324 | cycle=13582 constr=34
+  pos(41,5) classes=144 DEAD=54 live=80 hardFpp=12 D2=0 D3=0 boundD3=12 | principal-live=12 census main=4 flip=4 both=2 neither=2 unrealized-live=68 | cycle=94 constr=12
+  pos(365,149) classes=286 DEAD=78 live=192 hardFpp=48 D2=0 D3=0 boundD3=48 | principal-live=30 census main=10 flip=10 both=2 neither=8 unrealized-live=162 | cycle=3458 constr=30
+  neg(257,148) classes=252 DEAD=54 live=198 hardFpp=54 D2=0 D3=0 boundD3=54 | principal-live=14 census main=4 flip=4 both=0 neither=6 unrealized-live=184 | cycle=310 constr=14
+  neg(932,661) classes=198 DEAD=54 live=144 hardFpp=36 D2=0 D3=0 boundD3=36 | principal-live=10 census main=3 flip=3 both=0 neither=4 unrealized-live=134 | cycle=1246 constr=10
+  neg(661,500) classes=198 DEAD=54 live=144 hardFpp=36 D2=0 D3=0 boundD3=36 | principal-live=10 census main=3 flip=3 both=0 neither=4 unrealized-live=134 | cycle=2042 constr=10
+  pos(689,5) classes=432 DEAD=162 live=240 hardFpp=94 D2=6 D3=0 boundD3=88 | principal-live=36 census main=10 flip=10 both=2 neither=14 unrealized-live=204 | cycle=2490 constr=36
+  pos(5473,1) classes=6048 DEAD=2268 live=600 hardFpp=1716 D2=36 D3=1400 boundD3=280 | principal-live=12 census main=3 flip=3 both=0 neither=6 unrealized-live=588 | cycle=406 constr=12
+  neg(1972,1097) classes=432 DEAD=162 live=270 hardFpp=114 D2=0 D3=0 boundD3=114 | principal-live=6 census main=2 flip=2 both=0 neither=2 unrealized-live=264 | cycle=3304 constr=6
+  pos(1109,857) classes=2592 DEAD=972 live=240 hardFpp=564 D2=36 D3=440 boundD3=88 | principal-live=16 census main=6 flip=6 both=0 neither=4 unrealized-live=224 | cycle=83860 constr=2
+  pos(1601,17) classes=816 DEAD=306 live=480 hardFpp=222 D2=6 D3=0 boundD3=216 | principal-live=8 census main=1 flip=1 both=0 neither=6 unrealized-live=472 | cycle=550 constr=8
+  neg(2333,1636) classes=420 DEAD=90 live=330 hardFpp=108 D2=0 D3=0 boundD3=108 | principal-live=4 census main=1 flip=1 both=0 neither=2 unrealized-live=326 | cycle=1558 constr=4
+  pos(65,29) classes=144 DEAD=54 live=80 hardFpp=12 D2=0 D3=0 boundD3=12 | principal-live=4 census main=1 flip=1 both=2 neither=0 unrealized-live=76 | cycle=110 constr=4
+  pos(1465,2) classes=81 DEAD=0 live=54 hardFpp=36 D2=0 D3=12 boundD3=24 | principal-live=6 census main=1 flip=1 both=0 neither=4 unrealized-live=48 | cycle=804 constr=6
+  pos(4373,3293) classes=858 DEAD=234 live=576 hardFpp=284 D2=12 D3=0 boundD3=272 | principal-live=30 census main=10 flip=10 both=2 neither=8 unrealized-live=546 | cycle=228372 constr=4
+  pos(1525,337) classes=594 DEAD=162 live=384 hardFpp=172 D2=12 D3=0 boundD3=160 | principal-live=28 census main=7 flip=7 both=2 neither=12 unrealized-live=356 | cycle=6960 constr=28
+  pos(409,13) classes=432 DEAD=162 live=240 hardFpp=94 D2=6 D3=0 boundD3=88 | principal-live=2 census main=1 flip=1 both=0 neither=0 unrealized-live=238 | cycle=6 constr=2
+  pos(1018,101) classes=27 DEAD=0 live=18 hardFpp=6 D2=0 D3=2 boundD3=4 | principal-live=2 census main=1 flip=1 both=0 neither=0 unrealized-live=16 | cycle=2 constr=2
+  pos(12385,109) classes=1296 DEAD=486 live=720 hardFpp=438 D2=38 D3=0 boundD3=400 | principal-live=108 census main=22 flip=22 both=2 neither=62 unrealized-live=612 | cycle=1273422 constr=1
+  neg(2137,1220) classes=144 DEAD=54 live=90 hardFpp=18 D2=0 D3=0 boundD3=18 | principal-live=2 census main=1 flip=1 both=0 neither=0 unrealized-live=88 | cycle=2 constr=2
+  pos(2957,10) classes=27 DEAD=0 live=18 hardFpp=6 D2=0 D3=2 boundD3=4 | principal-live=6 census main=2 flip=2 both=0 neither=2 unrealized-live=12 | cycle=15994 constr=1
+  neg(449,388) classes=198 DEAD=54 live=144 hardFpp=36 D2=0 D3=0 boundD3=36 | principal-live=10 census main=3 flip=3 both=0 neither=4 unrealized-live=134 | cycle=302 constr=10
+  pos(4181,3137) classes=432 DEAD=162 live=240 hardFpp=94 D2=6 D3=0 boundD3=88 | principal-live=16 census main=6 flip=6 both=0 neither=4 unrealized-live=224 | cycle=188754 constr=2
+  pos(949,157) classes=624 DEAD=234 live=360 hardFpp=158 D2=6 D3=0 boundD3=152 | principal-live=12 census main=4 flip=4 both=0 neither=4 unrealized-live=348 | cycle=2728 constr=12
+  pos(8149,949) classes=1680 DEAD=630 live=1000 hardFpp=524 D2=12 D3=0 boundD3=512 | principal-live=150 census main=34 flip=34 both=2 neither=80 unrealized-live=850 | cycle=403154 constr=2
+  pos(9685,73) classes=594 DEAD=162 live=384 hardFpp=172 D2=12 D3=0 boundD3=160 | principal-live=20 census main=4 flip=4 both=2 neither=10 unrealized-live=364 | cycle=58102 constr=3
+  neg(697,356) classes=252 DEAD=54 live=198 hardFpp=54 D2=0 D3=0 boundD3=54 | principal-live=14 census main=4 flip=4 both=0 neither=6 unrealized-live=184 | cycle=462 constr=14
+  pos(5849,233) classes=1122 DEAD=306 live=768 hardFpp=396 D2=12 D3=0 boundD3=384 | principal-live=2 census main=1 flip=1 both=0 neither=0 unrealized-live=766 | cycle=2 constr=2
+  pos(449,233) classes=286 DEAD=78 live=192 hardFpp=48 D2=0 D3=0 boundD3=48 | principal-live=30 census main=10 flip=10 both=2 neither=8 unrealized-live=162 | cycle=7098 constr=30
+  neg(244,197) classes=1440 DEAD=540 live=150 hardFpp=216 D2=0 D3=180 boundD3=36 | principal-live=6 census main=2 flip=2 both=0 neither=2 unrealized-live=144 | cycle=266 constr=6
+  pos(8753,850) classes=27 DEAD=0 live=18 hardFpp=6 D2=0 D3=2 boundD3=4 | principal-live=2 census main=1 flip=1 both=0 neither=0 unrealized-live=16 | cycle=2 constr=2
+  pos(1313,521) classes=624 DEAD=234 live=360 hardFpp=158 D2=6 D3=0 boundD3=152 | principal-live=54 census main=14 flip=14 both=2 neither=24 unrealized-live=306 | cycle=76834 constr=9
+  pos(2197,1945) classes=432 DEAD=162 live=240 hardFpp=94 D2=6 D3=0 boundD3=88 | principal-live=36 census main=10 flip=10 both=2 neither=14 unrealized-live=204 | cycle=808482 constr=1
+branches: judged 57/95 (targets 6), out-of-scope (4D'>=2^53) 38, cycle-cap-fail 0
+classes judged: 36920 (all 57 judged branches fully enumerated + judged)
+live classes on judged branches: 12972, principal (realized): 1060, unrealized-live: 11912
+exact class census on judged branches: main=301 flip=301 both=46 neither=412
+death lemmas through the form lens: DEAD-principal 580, nolock-principal 89 (Pell-solvable but game-blocked by lock/core-lock, not by the congruence), j2t-principal 0 (must be 0: D2 mod-4 theorem)
+aL|g*alpha congruence inequality (necessary for realization): live-class failures 0 (asserted, closes the converse), DEAD/nolock passes 63 (counted: gap is not a death certificate); constructive verifications: 536 on 57 branches
+point checks: window 260/412-branch-matched + rep 57 (all principal, all census-cat match)
+global neither-orbit (class-level) bound: 25052 -> 20432 (exact neither on 57 judged branches 412 + kept boundD3 on 38 branches 20020)
+=== S8 (E12): summary ===
+E12: inputs 8 files sha256 PIN OK (S0, inherited from e11 verbatim); e11 S0-S6 re-run verbatim (E11 checks all PASS above)
+E12: Theorem B machine calibrated on synthetic pairs (S7a): brute-realized z all judged principal, all principal judgments constructively verified
+E12: exact neither census on 57 branches: 412; global bound 25052 -> 20432
+E12: main/flip/both exact census (judged branches): 301/301/46; unrealized live classes: 11912
+E12: 11x11 UNKNOWN (not consumed); verdicts not consumed; WIN/LOSS rulings remain with the chain owner only
+E12_TOTAL_BAD=0
