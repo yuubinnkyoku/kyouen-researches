@@ -347,6 +347,36 @@
     で奇偶振動に非寄与・振動の本体は f ≥ 21 のスパイクパターン
     集合という K2082 帰属が強化された。
 
+23. **第 3 位パターン対 (3,18|7,8) / (7,8|3,18) の完全パラメトライゼーションと
+    全称計数公式（K2087・verify3015.js）**: **定理 A″（構造強制・全称紙証明）**:
+    (0,6,4,0) でパターン対 (3,18|7,8) / (7,8|3,18)（各 482 クラス・f=8）を
+    持つ (1,3,3) ユニオンは次に強制される。prod=18 の指定ペア (p,p+3) の
+    円が第 3 行 c ∈ {p+6, p−3} でヒットするのは G2-B のみ（判別式 49 →
+    列 {p−2, p+5}）なので A 行は外側。prod=8 の指定ペア (p′,p′+7) の円が
+    c ∈ {p′+8, p′−1} でヒットするのは G2-A のみ（判別式 9 → 列
+    {p′+2, p′+5}）なので B 行は中央。c 交差解析で p′ = p−2 が強制される。
+    よって構造は rows = {p, p+3, a}（外側）/ {p−2, p+5, b}（中央）/
+    {c}（外側）・c ∈ {p+6, p−3}・k=2 より |a−b| ∈ {2, 5}。y 鏡映で
+    (7,8|3,18) に移る（c 行が上か下かでキーが決まる）。**定理 B″
+    （全称計数）**: N(s) = 0 (s ≤ 7)・64 (s=8)・28 (s=9)・24 (s=10)・
+    28 (s=11,12,13)・32 (s ≥ 14, s ≠ 17)・28 (s=17)。追加 211 の
+    Diophantus 解はちょうど 2 本: (a,b,c) = (p+15, p+13, p+6)（ペア
+    (p,a) の円が列 b でヒット）と (p−12, p−10, p−3)（ペア (p+3,a) →
+    列 b）で、×2 y 配置 = 4 クラス @ スパン 17・perU (6,13,5,0)・
+    n211=5。**機械検証（verify3015.js・ALL CHECKS PASS）**: V1/V2:
+    族 vs センサス全スパン一致（3..39・総計 1032 = 1028 + 4・3..37 は
+    964 = 2×482 = K2082 センサス）・V4: 追加 211 方程式の a ∈
+    [−120,120] ブルートフォース完備性（解 = 2 本のみ）・V5: N(s) 公式・
+    V6: 族側公式延長スパン 40..80（全て 32・総計 1312・例外 0）。
+    A(s) 寄与は 320/スパン定常（s ≥ 14, s ≠ 17）・280 @ 17 でスパン
+    定数。上位 3 パターン（K2083・K2086・K2087）の A(s) 寄与がすべて
+    スパン定数（640・160・320/スパン）で奇偶振動に非寄与・振動の本体は
+    f ≥ 21 のスパイクパターン集合という K2082 帰属がさらに強化された。
+    s > 80 の定常性は翻訳閉なケース集合の構造に基づく観察（機械検証
+    範囲外）。11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は
+    chain owner 専限・check.py/build.py 未実行（repo checkout なし・
+    慣例開示）・パソコン到達不可（scheduled task 実行）。
+
 ## ファイル
 
 - `scripts/profile_counter.js` — per-U 構造カウンター（VAL/DUMP 付）。
@@ -511,6 +541,12 @@
   N(s) 公式・K2086）。
 - `output/verify3014.log` — 検証ログ（ALL CHECKS PASS・例外
   8 族員の内訳と perU (6,13,5,0)・総計 552/520）。
+- `scripts/verify3015.js` — 第 3 位パターン対 (3,18|7,8)/(7,8|3,18) の
+  完全パラメトライゼーション検証器（V1/V2: 族 vs センサス全スパン
+  一致・V4: 追加 211 Diophantus 解の a ∈ [−120,120] ブルートフォース
+  完備性・V5: N(s) 公式・V6: 族側公式延長スパン 40..80・K2087）。
+- `output/verify3015.log` — 検証ログ（ALL CHECKS PASS・例外 4 族員の
+  内訳と perU (6,13,5,0)・総計 1032/1028）。
 - `scripts/boundary_analysis.js` — 境界関数 B(n)（= hD[n]）の
   ヒストグラム構成と統計（平均/分散/自己相関 32 ラグ/ギャップ/
   部分和極値）+ Z[√2] ノルムフィルタ (c) の検証（n ≤ 10⁵ 完備
@@ -592,6 +628,7 @@ MMIN=39 MMAX=39 DUMPCLASSES=output/classes133_39.json node scripts/counter133.js
 MMIN=40 MMAX=40 DUMPCLASSES=output/classes133_40.json node scripts/counter133.js  # スパン表 s<=39（~2 分）
 node scripts/verify3013.js output/classes133_39.json output/classes133_40.json  # K2083 パターンのスパン 38・39 延長
 node scripts/verify3014.js output/classes133_39.json output/classes133_40.json  # (3,-2|3,-2) 完全検証・N(s) 公式（K2086）
+node scripts/verify3015.js output/classes133_39.json output/classes133_40.json  # (3,18|7,8)/(7,8|3,18) 完全検証・N(s) 公式（K2087）
 SMAX=20000 node scripts/boundary_analysis.js    # 境界関数 B(n) 小規模（恒等式 PASS）
 SMAX=10000000 node scripts/boundary_analysis.js # 境界関数 10⁷（~1 分）
 SMAX=10000000 node scripts/branch_parity_analysis.js # 分岐パリティ + mod 72 密度（~1 分）
@@ -802,3 +839,23 @@ node scripts/mod72_infinite_families.js            # 25 クラス無限性 6 二
   UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
   check.py/build.py 未実行（repo checkout なし・慣例開示）・
   パソコン到達不可（scheduled task 実行）。
+
+- アメンド 25（K2087・verify3015.js）: 主張 23 を追加。第 3 位パターン対
+  (3,18|7,8)/(7,8|3,18)（各 482 クラス・f=8）の完全パラメトライゼーション。
+  定理 A″（全称紙証明）: prod=18 ペア (p,p+3) は c ∈ {p+6,p−3}・ヒットは
+  G2-B のみ（判別式 49 → 列 {p−2,p+5}）→ A 行は外側。prod=8 ペア
+  (p′,p′+7) は c ∈ {p′+8,p′−1}・ヒットは G2-A のみ（判別式 9 → 列
+  {p′+2,p′+5}）→ B 行は中央。c 交差解析で p′ = p−2 強制 → rows =
+  {p,p+3,a}/{p−2,p+5,b}/{c}・c ∈ {p+6,p−3}・|a−b| ∈ {2,5}。定理 B″:
+  N(s) = 0 (s≤7)・64 (s=8)・28 (s=9)・24 (s=10)・28 (s=11,12,13)・
+  32 (s≥14, s≠17)・28 (s=17)。追加 211 Diophantus 解はちょうど 2 本
+  （(p+15,p+13,p+6) と (p−12,p−10,p−3)）× 2 y 配置 = 4 クラス @
+  スパン 17・perU (6,13,5,0)・n211=5。機械検証 ALL CHECKS PASS
+  （V1/V2 センサス一致 3..39・総計 1032 = 1028 + 4・3..37 は 964 =
+  2×482 = K2082 センサス・V4 ブルートフォース完備・V5 公式・V6 族側
+  延長 40..80 全て 32・総計 1312）。上位 3 パターンの A(s) 寄与が
+  すべてスパン定数（640・160・320/スパン）で奇偶振動に非寄与・
+  K2082 の f ≥ 21 スパイク帰属を強化。11×11 空盤は UNKNOWN・
+  verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/
+  build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可
+  （scheduled task 実行）。
