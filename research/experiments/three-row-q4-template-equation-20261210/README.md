@@ -1285,3 +1285,29 @@ node scripts/euler_limit_theorem.js        # Euler積閉形式定理 P(∞)=(2/�
   11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は
   chain owner 専限・check.py/build.py 未実行（repo checkout
   なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
+
+- アメンド 33（K2085 アメンド 6・gap2_analysis.js）: 主張 21 に
+  追記。**係数 5/2 ギャップの完全分解**: 素朴 per-prime モデルの
+  正しい基準は (5/4)P(∞)（アメンド 4・5 の「素朴 3/2」は 2 進密度
+  3/4 の誤り・支持集合定理の 5/8 が正しい）で真の定数 (5/2)P(∞)
+  との比はちょうど 2（R_total = 1.9937/2.0011/1.9988/1.9992 @
+  3·10⁴..10⁶）。R_total = R_dens(1.575→1.557・緩減少) ×
+  R_tau(1.266→1.284・緩増加)。R_tau の 3 分割（mid/upper は exact
+  積・cofactor 素朴値は √2）: mid(q≤10⁴) 1.0803 × upper((10⁴,X])
+  1.0885 × cofactor((X,X²]) 1.2940・積 1.5215 を負のクロス相関
+  （サイズ保存: E[log q3part|elig]=1.03 vs 周辺 13.32・E[log m|elig]
+  =24.08≈2logX−2−O(1)・E[ω₃|elig]=0.375 vs 1.96）が 1.2837 に圧縮。
+  **cofactor 定理**: 適格 n の cofactor 素数は ≡1(8) 強制（≡3(8)
+  なら指数 1 で不適格・機械確認 108119/108119）・P(cof|elig)=0.830
+  vs 周辺 0.643 → E[cofContrib|elig]=1.83 vs 素朴 √2（比 1.294・
+  R_tau の最大単一寄与）。per-prime: d(q) は (d−1)(q−1)≈3/2 が
+  q=11..10⁴（q=3 は例外 1.31・q=11 は X 増加で 1.478→1.500 に接近）・
+  c(q)−1≈K(q)/q は K が 0.175→0.444（q~30→3000）と上昇し upper 範囲
+  の実効 K は 0.96→0.84 と減少候補・固定 q の増幅は X とともに減衰
+  （q=17: 0.159→0.106）→ 小 q の条件付き増幅は有限 X 現象の候補。
+  周辺は素朴と高精度一致・条件付き独立性 66 ペア ratio
+  1.0000±0.0001。エピステミック: X ≤ 10⁶ の測定と経験則・全称主張
+  なし・係数 5/2 は引き続き予想。11×11 空盤は UNKNOWN・verdicts
+  不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行
+  （repo checkout なし・慣例開示）・パソコン到達不可（scheduled
+  task 実行）。
