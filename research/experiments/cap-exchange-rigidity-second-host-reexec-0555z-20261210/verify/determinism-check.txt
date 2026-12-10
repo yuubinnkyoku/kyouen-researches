@@ -1,0 +1,36 @@
+determinism-check: cap-exchange-rigidity second-host re-exec (0555z, 2026-12-10)
+===============================================================================
+
+Protocol: identical staged input tree, two independent full runs (run1, run2)
+in separate output directories, byte comparison of every emitted artifact and
+of the log data lines.
+
+1. exchange.json (primary artifact)
+   run1 output/exchange.json  sha256 4a3527c349d5fa4aafbc4c58a6f408df22195d0640a498fb2c8ed4c15ce9b81f  533,156 bytes
+   run2 output/exchange.json  sha256 4a3527c349d5fa4aafbc4c58a6f408df22195d0640a498fb2c8ed4c15ce9b81f  533,156 bytes
+   repo main (published)      sha256 4a3527c349d5fa4aafbc4c58a6f408df22195d0640a498fb2c8ed4c15ce9b81f  blob 978bba0a
+   => run1 == run2 == published, byte-identical (3-way match).
+
+2. run.log
+   Data lines (all lines except the final "wrote <path>" line) are identical
+   between run1 and run2. The only inter-run difference is the output path in
+   the trailing "wrote ..." line, which encodes the run's output directory:
+     run1: wrote .../output/run1/../exchange.json   (normalized)
+     run2: wrote .../output/run2/../exchange.json   (normalized)
+   No timing, counter, ordering, or floating-point token differs between runs.
+
+3. unittest
+   run1: 18/18 OK  (0.187s)
+   run2: 18/18 OK  (0.184s)
+   Same test set as the target kit's recorded suite (test_exchange.py);
+   durations differ only in wall-clock time.
+
+4. Wall-clock per run: ~21 s (single-threaded python3).
+
+Conclusion: the published cap-exchange-rigidity result is exactly reproducible
+on an independent host. No nondeterminism was observed in any artifact or log
+data line. The exchange.json bytes match the repo's published blob, so the
+re-execution confirms both determinism and publication integrity.
+
+Environment: Python 3.12.14 (no numpy; gfext.build avoided by construction),
+sandbox host, GitHub API only, no repo checkout. check.py / build.py not run.

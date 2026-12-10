@@ -1,0 +1,37 @@
+staging-pins: cap-exchange-rigidity second-host re-exec input integrity (0555z, 2026-12-10)
+==================================================================================
+
+All files fetched zero-transcription from repo main (GitHub API get_file_contents
+-> sandbox write -> hash gate). Gate applied to every file:
+
+(1) git blob SHA-1 gate: locally computed sha1("blob <len>\0" + bytes) vs the
+    blob SHA reported by the GitHub API for the repo file.
+
+Results: 7/7 blob SHA-1 MATCH.
+
+target kit (research/experiments/cap-exchange-rigidity-20261209)
+README.md           blob 3470a367012d57691421176205116b3a98ad8ee4
+exchange.py         blob 6bdf149b6f0de66ef60615c4f392b333a043c434  sha256 7ec16101daceafaaf6740d102d21a5d7d8d982bfdf5286157892563b9e436922
+run.py              blob 1ae039bb954e7359df509fc984cf16e060b622e3  sha256 5117a63791ec8fbdeb3174b65e4c71e832528aea56f71ccdaa0f663e4965220e
+test_exchange.py    blob b8e55d7e94100f2613b9903c53c7b2f26e8a2ef1  sha256 e63d87d4c068ec0fe9e964a400cb6799d4d98630bc60565e7f25354a109d0e70
+
+published artifact (comparison reference, byte-fetched)
+output/exchange.json  533,156 bytes  blob 978bba0a05dafd6fd4fc56ec75feefc56ba59b0f
+                      sha256 4a3527c349d5fa4aafbc4c58a6f408df22195d0640a498fb2c8ed4c15ce9b81f
+
+dependency chain staged as library inputs (sibling-kit layout, as exchange.py's
+EXP = dirname(HERE) requires)
+h34-saturation-20261208/gfext.py  blob 91d2df0e8d56c42907697b010b064a2a5dffe85b  sha256 baec43f84360654af424462bf6f2cf358a85138566e8b6a7d73bea58d2f5294d
+h34-saturation-20261208/herm.py   blob 5b1e844df5ee40627a86ffe9eb35febfbce7de01  sha256 284a3bcde324b74dc7e96b09851ef45174acea5a4c4b9652d0f738ecf40fff16
+h34-saturation-20261208/sat.py    blob b3ee1cfe72d3a6dfe5fe9a89e3365857bc173fc5  sha256 3776cf8c33fe2062149029a8718a1864704853aef0fb75f3af84df95451fd581
+
+Notes
+- exchange.py uses gfext.GF / herm.build / sat.enumerate_maximal_caps only; it
+  deliberately avoids gfext.build (which imports numpy - not available on this
+  host) by rebuilding the W(3,q) boards from gfext's field operation tables, as
+  the target README's construction note records. No third-party import is
+  exercised; `uv run --locked` is replaced by plain python3.
+- The target kit has no MANIFEST-sha256.txt; the repo's published exchange.json
+  serves as the byte reference.
+- Environment: Python 3.12.14, fresh sandbox host (no repo checkout; GitHub
+  API only).

@@ -1,0 +1,27 @@
+test_doily_is_the_kneser_board (test_exchange.BoardTests.test_doily_is_the_kneser_board) ... ok
+test_hermitian_board (test_exchange.BoardTests.test_hermitian_board) ... ok
+test_symplectic_board_q3 (test_exchange.BoardTests.test_symplectic_board_q3) ... ok
+test_symplectic_board_q4 (test_exchange.BoardTests.test_symplectic_board_q4) ... ok
+test_doily_maximal_spectrum (test_exchange.CensusTests.test_doily_maximal_spectrum) ... ok
+test_dual_gq24_strata (test_exchange.CensusTests.test_dual_gq24_strata) ... ok
+test_hermitian_strata (test_exchange.CensusTests.test_hermitian_strata) ... ok
+test_identity (test_exchange.CharPolyTests.test_identity) ... ok
+test_three_by_three_diagonal (test_exchange.CharPolyTests.test_three_by_three_diagonal) ... ok
+test_two_by_two (test_exchange.CharPolyTests.test_two_by_two) ... ok
+test_doily_ovoids_split_by_disjointness (test_exchange.ProfileTests.test_doily_ovoids_split_by_disjointness)
+The 20 ovoids give two kinds of disjoint pair, 180 vs 20 ordered. ... ok
+test_doily_size_five_is_one_intersecting (test_exchange.ProfileTests.test_doily_size_five_is_one_intersecting)
+The six 5-caps pairwise meet in exactly one point. ... ok
+test_hermitian_ovoid_parts (test_exchange.ProfileTests.test_hermitian_ovoid_parts)
+The 200 ovoids split by profile into 40 + 160, and the two parts ... ok
+test_profile_sums (test_exchange.ProfileTests.test_profile_sums) ... ok
+test_doily_ovoids_are_frozen (test_exchange.SwapTests.test_doily_ovoids_are_frozen) ... ok
+test_layer_d1_equals_exchange_graph (test_exchange.SwapTests.test_layer_d1_equals_exchange_graph)
+The d=1 layer graph must be the same graph as the swap graph. ... ok
+test_local_rule_against_bruteforce (test_exchange.SwapTests.test_local_rule_against_bruteforce) ... ok
+test_swap_identity (test_exchange.SwapTests.test_swap_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.187s
+
+OK
