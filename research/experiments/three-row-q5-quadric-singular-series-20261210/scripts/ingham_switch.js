@@ -65,4 +65,30 @@ for (const X of [100, 200, 400, 800, 1600]) {
 }
 out.worstRouteDiff = worst;
 out.closedFormCheck = Math.abs(out.points[out.points.length - 1].direct - 0.5);
+// --- kappa recursion check (amend 3b) ---
+// c_h via the parity recursion:
+//   h odd:        c_h = sigma_{-1}^odd(h)/2            (base: S(inf)=1/2)
+//   h = 2 mod 4:  c_h = c_{h/2}/2                      (termwise vanishing, K2049)
+//   h = 0 mod 4:  c_h = c_{h/2}/2 + sigma_{-1}^odd(h)/2 (2x class identity, Theorem B)
+// must equal the closed form kappa(v2(h))*sigma_{-1}^odd(h) for all h<=HMAX.
+function v2h(h) { let v = 0, x = h; while ((x & 1) === 0) { v++; x >>= 1; } return v; }
+function kappa(v) { return v === 0 ? 0.5 : 1 - 3 / Math.pow(2, v + 1); }
+function sig1odd(h) { let s = 0; for (let d = 1; d <= h; d += 2) if (h % d === 0) s += 1 / d; return s; }
+const HMAX = 256;
+const memo = new Map();
+function cRec(h) {
+  if (memo.has(h)) return memo.get(h);
+  let r;
+  if (h % 2 === 1) r = sig1odd(h) / 2;
+  else if (h % 4 === 2) r = cRec(h / 2) / 2;
+  else r = cRec(h / 2) / 2 + sig1odd(h) / 2;
+  memo.set(h, r);
+  return r;
+}
+let worstRec = 0, argmaxRec = 0;
+for (let h = 1; h <= HMAX; h++) {
+  const d = Math.abs(cRec(h) - kappa(v2h(h)) * sig1odd(h));
+  if (d > worstRec) { worstRec = d; argmaxRec = h; }
+}
+out.kappaRecursion = { hmax: HMAX, worstDiff: worstRec, argmax: argmaxRec };
 console.log(JSON.stringify(out));
