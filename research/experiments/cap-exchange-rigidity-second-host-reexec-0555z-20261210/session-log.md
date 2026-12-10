@@ -39,8 +39,19 @@ Publication
   already-published target-kit artifact (blob 978bba0a), so the kit pins them by
   sha256 (see determinism-check.txt) instead of duplicating 533 KB x2. The
   published bytes at the target kit ARE the artifact these runs reproduced.
-- Fetch-back verification is appended to this file after the push commit
-  lands (second commit fills this section and re-pins MANIFEST).
+Post-push fetch-back verification (filled after push)
+----------------------------------------------------
+Commits: bff9542a (kit docs+logs part 1), 7889aeb6 (run1/run.log typo repair:
+the part-1 push had a transcription typo in the W(3,4) k=5 layer token,
+'d1:27272/1' instead of 'd1:272/1'; repaired from the staged original, sha256
+a32d1ef6...), 63493ec3 (amendment: exchange.json pinned by reference instead
+of duplicating 533 KB; docs repinned).
+Fetch-back: 9/9 kit files + 1 research/log entry fetched back from main and
+compared against the staged originals: all lengths and spot markers MATCH,
+including the repaired run.log (1,286 B, correct 'd1:272/1' token present,
+'27272' absent). The research/log entry matches char-for-char (1,967 chars;
+its byte length 2,793 B reflects UTF-8 multibyte Japanese text).
+No repair needed beyond 7889aeb6.
 
 Standing disclosures
 --------------------

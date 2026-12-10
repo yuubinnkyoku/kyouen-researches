@@ -37,8 +37,15 @@ Publication
   extension.json each), README, verify/staging-pins.txt,
   verify/determinism-check.txt, MANIFEST-sha256.txt (as-pushed sha256 of every
   file, MANIFEST itself excluded), and a research/log entry.
-- Fetch-back verification is appended to this file after the push commit
-  lands (second commit fills this section and re-pins MANIFEST).
+Post-push fetch-back verification (filled after push)
+----------------------------------------------------
+Commits: 2cdacb84 (both runs' extension.json, byte-exact 674f237e),
+e083e118 (kit docs + logs).
+Fetch-back: 11/11 kit files + 1 research/log entry fetched back from main and
+compared against the staged originals: all lengths MATCH (extension.json
+24,533 B x2, run.logs 2,602 B x2, unittest.logs 118 B x2, docs as pinned).
+The research/log entry matches char-for-char (1,964 chars; byte length
+2,718 B reflects UTF-8 multibyte Japanese text). No repair needed.
 
 Standing disclosures
 --------------------
