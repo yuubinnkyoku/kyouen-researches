@@ -10,6 +10,10 @@ safe range, using exact BigInt period algebra instead of per-class cycle walks.
 (24 branches). See the "Amendment" section below. The neither-orbit
 (class-level) bound moves 20432 -> 18060 (wave-1) -> 14788 (wave-2).**
 
+**Amendment 2 (~08:00Z session, same day): wave-3 (26 branches). See the
+"Amendment 2" section below. The neither-orbit (class-level) bound moves
+14788 (wave-2) -> 13368 (wave-3).**
+
 ## What the machine is
 
 Per branch, every class is switched (phase A+B1) into its reduced CF state
@@ -201,6 +205,73 @@ every run), is
 e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec. The
 MANIFEST now carries the correct value; no run ever used the wrong pin.
 
+## Amendment 2 (wave-3, 2026-12-10 ~08:00Z)
+
+### Scope decision from the wave-3 probe
+
+A probe run first (same machine, E15_MU_CAP=400M, 4-branch instrumented
+variant with per-cycle timing/RSS logging) measured the four
+large-lambda candidates: pos(48281,11237) and pos(247253,18833) judge
+completely (unres=0) in 37.8 s / 129.8 s at <= 170 MB RSS, but
+pos(823021,1537) exhausted the V8 heap (~528 MB, "Ineffective
+mark-compacts") after 13 completed distinct cycles totaling 1,163M
+walked steps (census incomplete; np=4, cycle sizes 68.4M..136.9M). Root
+cause: the walk-then-judge design retains every cycle's stride-snapshot
+data (O(sum lambda/1024)) until the single judgment pass, and this
+branch has many more distinct cycles than the wave-2 OOM branch
+neg(252601,127513) (6 cycles, ~78M steps total, fixed by the snapshot
+redesign). Wave-3 therefore judges the two completed branches;
+pos(823021,1537) + pos(45901,40933) move to a wave-4 with per-cycle
+streaming judgment (design implemented and regression-verified, see the
+session log).
+
+### S2 wave-3: 26 branches (E15_MU_CAP raised 20M -> 400M)
+
+Two large-lambda branches added: pos(48281,11237) (representative
+lambda 26,869,039; 4 distinct cycles {26,869,038 / 26,870,372 /
+13,425,193 / 13,434,533}, np=3) and pos(247253,18833) (68,046,943; 4
+distinct cycles {34,011,715 / 34,023,671 / 68,040,280 / 68,046,942},
+np=4). The E15_MU_CAP raise is source-inert for the judged set (its
+three use sites are the reduced-walk mu cap with observed mu <= 2, and
+two direct-path step caps that only apply to lambda <= 256 classes whose
+windows are < 10^3 steps). Machine evidence: run5 differs from the
+published wave-2 run3 (1015c7c0) in exactly 8 diff lines - the S2
+header, the two new W lines, and the two S3 summary lines; all 156
+prefix lines (S0-S6, S7pre, S1 57/57) and all 24 wave-2 branch
+judgments with their certificate lines are byte-identical.
+
+Totals over the 26 branches: 21,897 classes judged, unres=0, diffAlg=0
+everywhere, boundD3 7726 -> exact neither 662 (wave-2 386 + 276 new),
+constructions 53 (1,163 skipped at the 25k firstPrimHit cap, kept as
+bound). New branches (pl = principal-live):
+
+| branch | classes | boundD3 | pl | neither | maxlam | constr |
+|---|---|---|---|---|---|---|
+| pos(48281,11237) | 1386 | 432 | 140 | 70 | 26870372 | 2 |
+| pos(247253,18833) | 2754 | 1264 | 324 | 206 | 68046942 | 1 |
+
+No neither class on the two new branches has a construction within the
+25k firstPrimHit cap (constrSkip 138 / 323), so no new neither-point
+certificate lines appear; the 70 / 206 are exact census counts
+(unrealized-live classes failing principal-ness on both parities), not
+constructions.
+
+### S3 (amendment 2): neither-orbit bound arithmetic
+
+neither-orbit (class-level) bound: 14788 -> **13368** = e12 judged-57
+exact neither 412 + wave-3 exact neither 662 + kept boundD3 12294 on
+the 12 remaining unjudged out-of-scope branches. S3 now asserts
+remaining == 12294; the arithmetic is 20020 - 2440 (wave-1) - 3590
+(wave-2) - 1696 (the two wave-3 branches' boundD3, independently summed
+from data/out-of-scope-38-branches.jsonl).
+
+Wave-3 runs: output/run5/e15.log == output/run6/e15.log byte-identical
+(sha256 768d8369..., 55,936 B each), exit 0 x2, stderr empty,
+E15_TOTAL_BAD=0, ~13 min per run (07:44:38Z -> ~07:57Z -> ~08:12Z,
+setsid background pair). The regenerated e15_outofscope_judgment.js is
+79,248 B (26a91c57...), reproduced by make_e15.py from the pinned
+e11/e13 blocks plus the amended e15_block/e15_sections.
+
 ## Data files (session measurements, not part of the run1/run2 artifact)
 
 - `data/out-of-scope-38-branches.jsonl`: all 38 out-of-scope branches
@@ -222,13 +293,13 @@ MANIFEST now carries the correct value; no run ever used the wrong pin.
 
 ## Scope and status
 
-- Wave-2 covers 24 of 38 out-of-scope branches; 14 remain unjudged (kept
-  boundD3 13990). Of these, 4 have measured representative lambda in
-  26.9M..171.6M (pos(48281,11237), pos(247253,18833), pos(823021,1537),
-  pos(45901,40933); with the snapshot design the walk cap admits them, a
-  future wave-3), 1 is a measurement timeout (pos(2062141,205)), and 9 are
-  unmeasured (largest boundD3: pos(2026009,53353) 3216,
-  pos(471745,99793) 2144, pos(2062141,205) 2144,
+- Wave-3 covers 26 of 38 out-of-scope branches; 12 remain unjudged (kept
+  boundD3 12294). Of these, 2 have measured representative lambda
+  136.9M / 171.6M (pos(823021,1537), pos(45901,40933); wave-4 candidates
+  under the per-cycle streaming judgment design, which is implemented and
+  regression-verified against run5), 1 is a measurement timeout
+  (pos(2062141,205)), and 9 are unmeasured (largest boundD3:
+  pos(2026009,53353) 3216, pos(471745,99793) 2144, pos(2062141,205) 2144,
   neg(1338397,1020548) 1770). Branches whose period exceeds the walk cap
   need a constructive e16 design rather than more walking.
 - 11x11 empty-board outcome: UNKNOWN. This kit changes no verdict; verdicts

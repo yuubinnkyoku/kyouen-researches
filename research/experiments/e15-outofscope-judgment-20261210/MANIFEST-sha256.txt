@@ -1,15 +1,17 @@
-f2ec9d40f5fa87e025fe042455a860cb177e6c5673ad1cde4a2ba94c2de88dea  README.md
-5e5a716df638d84bcf2fca206ee17489e03558573bac04a84f045f854b745208  scripts/make_e15.py
-c25a7bb98e7774c2083d3fce4f2f7b3a6513440bd7cfaab9ff4ad68fe613f80c  scripts/e15_block.js
+86a1d8fd7d6d47d0fa0a2c5d1794527c77706d3863cb25c4fe8c345a4ce9391e  README.md
+b0a9df9b002065583a73d388f03b14405e674447f0d5c1da35f900ba0a14f8a9  scripts/make_e15.py
+8bb8b321b434ed6da56d534aeb2790e5ad81f5effe83620543b9d6dd5ace4ef1  scripts/e15_block.js
 1362969f9e885901f92b924ddb974092713034c8904f7400ae3498ce64d10a37  scripts/e15_main.js
-2da8dc56eb4169e841175bd02a89e41997dd24cefee34cefdc8ba1e5c9e369e1  scripts/e15_sections.js
-96bf59117c7be88fb2963e6741930da728fbf02252768a8aed05f07de86ab309  scripts/e15_outofscope_judgment.js
+62f8a7f154b9af2a6fd4b0f2f681d7d518fd18aad44ac97729811010304e6d86  scripts/e15_sections.js
+26a91c577d9f29cea70d27522786a80c714726f90c8a2712532b8187206e6365  scripts/e15_outofscope_judgment.js
 41291ee2aea8cb81aeddaf4e016ad3d5770e5e92698fa336d6513085648093d8  scripts/e11_corelock.js
 118281a65afed647b6333e639979b5b67a6ec707a8d8575ac36b846a5d0b16e7  scripts/e13_block.js
 9a014fd6924a67611437f75beafc213b1efacc39fd1555b92b3771fcf93766e5  output/run1/e15.log
 9a014fd6924a67611437f75beafc213b1efacc39fd1555b92b3771fcf93766e5  output/run2/e15.log
 1015c7c0310952a1bb77dc2af261803d5f80f2eb36ec260c2b8c7bd232d102cd  output/run3/e15.log
 1015c7c0310952a1bb77dc2af261803d5f80f2eb36ec260c2b8c7bd232d102cd  output/run4/e15.log
+768d8369f6b08588450c577b7de42016dd7dedb4c82e4af87263f15ed140c56b  output/run5/e15.log
+768d8369f6b08588450c577b7de42016dd7dedb4c82e4af87263f15ed140c56b  output/run6/e15.log
 3508951e4f54f4bedd062a4ba8d0a10e4d4c8053394e964b25f1ca73153ddb99  data/out-of-scope-38-branches.jsonl
 e3aac36735becba575c5ddba4fea2075c64fcb0ceebb070cc794136844c0b200  data/lambda-measurements.jsonl
 inputs (pinned in the spliced e11 S0/S7pre, identical to e11 + e12 kits):
@@ -30,6 +32,12 @@ produced by the wave-1 script sha256 7275e961355ce9149875d89a03b22f3853b3
 output/run3+run4 (wave-2, 1015c7c0) are produced by the amended script
 (96bf5911, 79,187 B), which reproduces the wave-1 run byte-identically
 before the wave-2 parameter change (regression evidence in README).
+Provenance note (amendment 2, wave-3): output/run5+run6 (wave-3,
+768d8369) are produced by the wave-3 script (26a91c57, 79,248 B):
+E15_MU_CAP 20M -> 400M (source-inert for the judged set; machine
+evidence: run5 differs from run3 in exactly the S2 header, the two new
+W lines and the two S3 lines) plus the two added branches in
+e15_sections.js. e15_main.js is unchanged from the wave-2 amendment.
 e3_search-3.log pin erratum: the wave-1 MANIFEST note carried a corrupted
 tail on this line (identical to the e10.log pin's last 27 hex chars, a
 transcription slip). The value above is the correct runtime pin (enforced
