@@ -55,7 +55,7 @@ pinned, either by computing the index of the invariant cocycle lattice directly
 or by exhibiting a nontrivial 2-cycle `S` with `<z,S> = +-1`. This round does not
 claim `M ~ CP^3`.
 
-*Added in round 74 (K2066):* `k` is pinned, `k = 12` and `iota = -1`. The pin is
+*Added in round 74 (K2067):* `k` is pinned, `k = 12` and `iota = -1`. The pin is
 a two-sided one -- a `p`-adic lifting of `[z]` gives `12 | k`, the cube relation
 above gives `k | 12` -- and the lift also produces the primitive generator
 `w = (z - delta(b))/12`, whose cube is `-1` computed directly.

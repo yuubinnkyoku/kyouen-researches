@@ -35,7 +35,7 @@ Getting iota without an integral cohomology solver:
      parity argument were right.)
   3. k^3 * iota = D gives k^3 | D, hence k | 12: the candidates are the
      divisors of 12 and |iota| = |D| / k^3.  This round stops there, with
-     |iota| in {216, 27, 8, 1}.  Round 74 (K2066) pins k = 12 by a p-adic
+     |iota| in {216, 27, 8, 1}.  Round 74 (K2067) pins k = 12 by a p-adic
      lifting of [z] and so gets |iota| = 1.
 
 Nothing assumes the answer.  z is verified to be a cocycle on all 9,360 4-faces,

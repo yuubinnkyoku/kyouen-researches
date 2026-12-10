@@ -40,6 +40,11 @@ evaluated directly by Alexander-Whitney against `[M]`,
 agrees with `-1728/12^3`. A wrong index would put the two computations in
 different places.
 
+The independence is of the *division*, not of the Alexander-Whitney product:
+both evaluations share that implementation, which round 73 pinned by the 3x3
+torus calibration (primitive pair `-1`, tripled pair `-9`) and by a Leibniz
+gate on a cochain that is not a cocycle.
+
 ## What it says
 
 `H^2(M;Z) = Z*a` with `<a^3,[M]> = -1`. Then
