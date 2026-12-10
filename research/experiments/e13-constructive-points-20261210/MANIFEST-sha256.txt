@@ -1,0 +1,19 @@
+e13-constructive-points-20261210 MANIFEST (sha256)
+scripts/make_e13.py                  e52d632c0123a77c6ddddbd7dc72fc3976e8810ce9bf3e13cedf9e2f51a93f5d
+scripts/e13_block.js                 118281a65afed647b6333e639979b5b67a6ec707a8d8575ac36b846a5d0b16e7
+scripts/e11_corelock.js              41291ee2aea8cb81aeddaf4e016ad3d5770e5e92698fa336d6513085648093d8
+scripts/e13_constructive_points.js   470589f0a05874f4fac641e8e8ebc0e0b113f7f2f203392133a3d4e1d2a9da50
+scripts/test_diff2.js                07a0124f10a5981dcf4bdf8c8df2d3cc84e4689ce3b565ba81e503c013dfab17
+output/run1/e13.log                  5f4682cd63e26b205014746730aaf717e9551f077f55fa6652ebcd339a07b11a
+output/run2/e13.log                  5f4682cd63e26b205014746730aaf717e9551f077f55fa6652ebcd339a07b11a
+inputs (pinned in script S0/S7pre, identical to e11 + e12):
+  branches_110.txt   e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6
+  e10.log            b464a9b955c6d8016d7ea5456252e8be9e9a3249c3f7da7aefab0e76cc2ea2f8
+  e3_analysis.log    92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430
+  e3_search-1.log    f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf
+  e3_search-2.log    e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4
+  e3_search-3.log    e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec
+  e3_search-4.log    afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae
+  e3_search-5.log    d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e
+  e12.log            f13a903ad1a6680bfc3f244f585bcc673115e76cad4818ed27758975d955b37d
+e11_corelock.js itself is pin-verified by make_e13.py before concatenation (sha256 above).

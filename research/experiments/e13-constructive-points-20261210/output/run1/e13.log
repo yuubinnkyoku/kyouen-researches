@@ -1,0 +1,234 @@
+=== S0: input pins ===
+branches_110.txt sha256=e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6 [PIN OK]
+e10.log sha256=b464a9b955c6d8016d7ea5456252e8be9e9a3249c3f7da7aefab0e76cc2ea2f8 [PIN OK]
+e3_analysis.log sha256=92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430 [PIN OK]
+e3_search-1.log sha256=f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf [PIN OK]
+e3_search-2.log sha256=e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4 [PIN OK]
+e3_search-3.log sha256=e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec [PIN OK]
+e3_search-4.log sha256=afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae [PIN OK]
+e3_search-5.log sha256=d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e [PIN OK]
+=== S1: branch table (110) ===
+branches parsed: 110
+gcd(C,pq)=1: 110/110
+candidates: 95
+e10.log parsed: S8 rows=95 S14 deltas=44 S14 bounds=44
+points parsed: 412 (main=180 flip=180 both=48 neither=4 beyond=4)
+=== S2: prime classification + closed forms (bound product) ===
+=== S3: full class enumeration + type/hard classification (vs e10 S8) ===
+=== S4: core lock DEAD3 + bound sharpening ===
+bound match vs e10 S8: 95/95; DEAD 95/95; MIXED 95/95; hardF 95/95; hardFprime 95/95; hardFpp 95/95
+total classes enumerated: 117170 (e10: 117170); DEAD=37974 MIXED=44254 hardF=16646 hardFprime=26422 hardFpp=39390 (e10: 39390)
+DEAD2 (j2=t all types): 6054 (e10: 6054); DEAD2 in hardFpp: 1458 (e10: 1458)
+product structure check (lockOK = total*surv/heavy): 60/60
+--- DEAD3 (core lock) per heavy branch ---
+branches with heavy core: 20
+  pos(37,1) heavy=[5^2] hardFpp=72 D2=0 D3=60 bound 72 -> 12
+  neg(101,52) heavy=[5^2] hardFpp=108 D2=0 D3=90 bound 108 -> 18
+  pos(554,109) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(577,145) heavy=[17^2] hardFpp=1296 D2=0 D3=1224 bound 1296 -> 72
+  pos(5473,1) heavy=[5^2] hardFpp=1716 D2=36 D3=1430 bound 1680 -> 280
+  pos(1109,857) heavy=[5^2] hardFpp=564 D2=36 D3=470 bound 528 -> 88
+  pos(1465,2) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+  pos(53954,5017) heavy=[2^2(2),5^2] hardFpp=36 D2=0 D3=32 bound 36 -> 4
+  pos(1018,101) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(21865,3074) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+  pos(2957,10) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  neg(252601,127513) heavy=[5^2] hardFpp=360 D2=72 D3=300 bound 288 -> 48
+  pos(9962,6997) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  neg(17305348,12046613) heavy=[41^2] hardFpp=4788 D2=0 D3=4674 bound 4788 -> 114
+  neg(244,197) heavy=[5^2] hardFpp=216 D2=0 D3=180 bound 216 -> 36
+  pos(301729,60817) heavy=[5^2] hardFpp=5604 D2=228 D3=4670 bound 5376 -> 896
+  pos(121138,35369) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(8875105,825266) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+  pos(8753,850) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(46705,24578) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+Delta3 total (hardFpp & lock-violating): 13190
+global neither bound: 37932 -> 24742 (D2 bound minus D3; overlap with DEAD2 excluded in per-branch boundD3)
+global neither bound (exact, per-branch boundD3 sum): 25052
+live classes: 73142 -> 45692 (non-DEAD, j2!=t, lock-OK)
+=== S5: point-level verification (412 points) ===
+points: 412/412 processed; z^2==D mod M: 412; core-lock violations: 0 (expect 0)
+neither->MIXED: 4/4 (all neither pts must be MIXED)
+realizedHardFpp (hardFpp classes confirmed neither) match vs e10 S8: 95/95
+cross-tab cls x type (hardF/hardFprime/hardFpp = MIXED with all-E-hard / each-side-E-hard / each-side-cap-hard):
+  flip: PURE=132 MIXED=48 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+  main: PURE=132 MIXED=48 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+  both: PURE=48 MIXED=0 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+  neither: PURE=0 MIXED=4 DEAD=0 hardF=4 hardFprime=4 hardFpp=4
+=== S5b: representative census points (e2 census, all main-valid) ===
+rep points: 95/95; lock violations 0; j2=t 0 (expect 0)
+rep cross-tab: PURE=71 MIXED=24 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+hardFpp classes confirmed realized (main/flip/both window+rep pts): 0 on 0 branches
+realized MIXED points by cls: [["flip",48],["main",48]]
+note: realized MIXED pts (window main/flip) = 96; both-MIXED = 0; rep-MIXED = 24; all avoid hardF/hardFprime/hardFpp (soft-forcing connection: realized 2-unit pts sit at j2=t-1)
+=== S6: E11 summary ===
+inputs: 8 files, all sha256 PIN OK
+census reproduction: bound/DEAD/MIXED/hardF/hardFprime/hardFpp 95/95 each; classes 117170; hardFpp 39390; DEAD2 1458
+core lock (DEAD3): heavy-core branches 20; Delta3 = 13190 hardFpp classes unrealizable
+neither-orbit bound: 37932 -> 25052 (Delta 12880)
+neither-orbit bound (DEAD4: minus window-confirmed realized hardFpp): 25052 (confirmed realized 0 on 0 branches)
+live-class bound: 73142 -> 45692
+point-level: 412 points, core lock holds on all realized points (violations 0)
+E11_TOTAL_BAD=0
+=== S7 (E13): constructive points + independent CF principal machine ===
+e12.log sha256=f13a903ad1a6680bfc3f244f585bcc673115e76cad4818ed27758975d955b37d [PIN OK]
+e12.log parsed: branch rows=57, known-point details=10
+=== S7a: synthetic calibration (independent CF judge vs brute force, both directions) ===
+calibration: nonsquare Delta in [2,90]: 81, (Delta,N) pairs: 6480 (M=1: 162), z-classes: 5372
+calibration: CF-principal: 1901, brute-realized (|gamma|<=6000): 1889, all brute-realized judged principal: PASS (false negatives 0)
+calibration: constructive verifications of CF-principal (equation+gcd+congruence all PASS): 1901, beyond brute cap: 12, no-primitive-hit: 0, max cycle: 12
+=== S7b: 6 target branches: full CF judgment + constructive points + census ===
+=== S7c: extended sweep, all in-scope (4*Delta' < 2^53) candidate branches ===
+--- S7b/S7c branch rows (T=target, S=sweep; candidates order) ---
+  S pos(37,1) classes=864 DEAD=324 live=80 hardFpp=72 D2=0 D3=60 boundD3=12 | pl=4 census main=1 flip=1 both=2 neither=0 unreal=76 | maxlam=28 maxwin=193 unres=0 constr=4 constrSkip=0
+  S neg(260,181) classes=240 DEAD=90 live=150 hardFpp=36 D2=0 D3=0 boundD3=36 | pl=6 census main=2 flip=2 both=0 neither=2 unreal=144 | maxlam=150 maxwin=436 unres=0 constr=6 constrSkip=0
+  S neg(100,89) classes=198 DEAD=54 live=144 hardFpp=36 D2=0 D3=0 boundD3=36 | pl=10 census main=3 flip=3 both=0 neither=4 unreal=134 | maxlam=154 maxwin=442 unres=0 constr=10 constrSkip=0
+  S neg(101,52) classes=864 DEAD=324 live=90 hardFpp=108 D2=0 D3=90 boundD3=18 | pl=4 census main=2 flip=2 both=0 neither=0 unreal=86 | maxlam=60 maxwin=256 unres=0 constr=4 constrSkip=0
+  S pos(53,17) classes=144 DEAD=54 live=80 hardFpp=12 D2=0 D3=0 boundD3=12 | pl=12 census main=4 flip=4 both=2 neither=2 unreal=68 | maxlam=388 maxwin=912 unres=0 constr=12 constrSkip=0
+  S neg(181,116) classes=198 DEAD=54 live=144 hardFpp=36 D2=0 D3=0 boundD3=36 | pl=8 census main=3 flip=3 both=0 neither=2 unreal=136 | maxlam=142 maxwin=420 unres=0 constr=8 constrSkip=0
+  S neg(1109,772) classes=432 DEAD=162 live=270 hardFpp=114 D2=0 D3=0 boundD3=114 | pl=4 census main=2 flip=2 both=0 neither=0 unreal=266 | maxlam=652 maxwin=1440 unres=0 constr=4 constrSkip=0
+  S pos(1405,37) classes=624 DEAD=234 live=360 hardFpp=158 D2=6 D3=0 boundD3=152 | pl=18 census main=6 flip=6 both=2 neither=4 unreal=342 | maxlam=460 maxwin=1059 unres=0 constr=18 constrSkip=0
+  T neg(949,493) classes=45 DEAD=0 live=36 hardFpp=10 D2=2 D3=0 boundD3=8 | pl=6 census main=2 flip=2 both=2 neither=0 unreal=30 | maxlam=245 maxwin=624 unres=0 constr=0 constrSkip=0
+  S pos(257,5) classes=432 DEAD=162 live=240 hardFpp=94 D2=6 D3=0 boundD3=88 | pl=20 census main=4 flip=4 both=2 neither=10 unreal=220 | maxlam=822 maxwin=1783 unres=0 constr=20 constrSkip=0
+  S pos(229,13) classes=286 DEAD=78 live=192 hardFpp=48 D2=0 D3=0 boundD3=48 | pl=30 census main=10 flip=10 both=2 neither=8 unreal=162 | maxlam=422 maxwin=981 unres=0 constr=30 constrSkip=0
+  S neg(1949,1061) classes=135 DEAD=0 live=108 hardFpp=60 D2=12 D3=0 boundD3=48 | pl=54 census main=14 flip=14 both=2 neither=24 unreal=54 | maxlam=140829 maxwin=281797 unres=0 constr=3 constrSkip=51
+  S pos(941,221) classes=816 DEAD=306 live=480 hardFpp=222 D2=6 D3=0 boundD3=216 | pl=32 census main=10 flip=10 both=0 neither=12 unreal=448 | maxlam=30006 maxwin=60151 unres=0 constr=26 constrSkip=6
+  S pos(181,73) classes=198 DEAD=54 live=128 hardFpp=24 D2=0 D3=0 boundD3=24 | pl=20 census main=7 flip=7 both=2 neither=4 unreal=108 | maxlam=634 maxwin=1405 unres=0 constr=20 constrSkip=0
+  S pos(85,13) classes=208 DEAD=78 live=120 hardFpp=24 D2=0 D3=0 boundD3=24 | pl=6 census main=3 flip=3 both=0 neither=0 unreal=114 | maxlam=102 maxwin=339 unres=0 constr=6 constrSkip=0
+  S pos(554,109) classes=27 DEAD=0 live=18 hardFpp=6 D2=0 D3=2 boundD3=4 | pl=2 census main=1 flip=1 both=0 neither=0 unreal=16 | maxlam=5494 maxwin=11123 unres=0 constr=2 constrSkip=0
+  S neg(500,337) classes=198 DEAD=54 live=144 hardFpp=36 D2=0 D3=0 boundD3=36 | pl=6 census main=2 flip=2 both=0 neither=2 unreal=138 | maxlam=86 maxwin=306 unres=0 constr=6 constrSkip=0
+  S neg(2809,1921) classes=135 DEAD=0 live=108 hardFpp=60 D2=12 D3=0 boundD3=48 | pl=2 census main=1 flip=1 both=0 neither=0 unreal=106 | maxlam=14554 maxwin=29250 unres=0 constr=2 constrSkip=0
+  S pos(577,145) classes=6732 DEAD=1836 live=256 hardFpp=1296 D2=0 D3=1224 boundD3=72 | pl=8 census main=3 flip=3 both=0 neither=2 unreal=248 | maxlam=1008 maxwin=2156 unres=0 constr=8 constrSkip=0
+  S pos(773,17) classes=594 DEAD=162 live=384 hardFpp=172 D2=12 D3=0 boundD3=160 | pl=60 census main=16 flip=16 both=2 neither=26 unreal=324 | maxlam=13658 maxwin=27455 unres=0 constr=60 constrSkip=0
+  S pos(41,5) classes=144 DEAD=54 live=80 hardFpp=12 D2=0 D3=0 boundD3=12 | pl=12 census main=4 flip=4 both=2 neither=2 unreal=68 | maxlam=94 maxwin=325 unres=0 constr=12 constrSkip=0
+  S pos(365,149) classes=286 DEAD=78 live=192 hardFpp=48 D2=0 D3=0 boundD3=48 | pl=30 census main=10 flip=10 both=2 neither=8 unreal=162 | maxlam=3508 maxwin=7154 unres=0 constr=30 constrSkip=0
+  S neg(257,148) classes=252 DEAD=54 live=198 hardFpp=54 D2=0 D3=0 boundD3=54 | pl=14 census main=4 flip=4 both=0 neither=6 unreal=184 | maxlam=366 maxwin=866 unres=0 constr=14 constrSkip=0
+  T neg(377,197) classes=45 DEAD=0 live=36 hardFpp=10 D2=2 D3=0 boundD3=8 | pl=18 census main=6 flip=6 both=2 neither=4 unreal=18 | maxlam=2709 maxwin=5554 unres=0 constr=0 constrSkip=0
+  S neg(932,661) classes=198 DEAD=54 live=144 hardFpp=36 D2=0 D3=0 boundD3=36 | pl=10 census main=3 flip=3 both=0 neither=4 unreal=134 | maxlam=1322 maxwin=2778 unres=0 constr=10 constrSkip=0
+  S neg(661,500) classes=198 DEAD=54 live=144 hardFpp=36 D2=0 D3=0 boundD3=36 | pl=10 census main=3 flip=3 both=0 neither=4 unreal=134 | maxlam=2192 maxwin=4518 unres=0 constr=10 constrSkip=0
+  T neg(3809,3137) classes=45 DEAD=0 live=36 hardFpp=10 D2=2 D3=0 boundD3=8 | pl=8 census main=4 flip=4 both=0 neither=0 unreal=28 | maxlam=125062 maxwin=250263 unres=0 constr=0 constrSkip=0
+  S pos(689,5) classes=432 DEAD=162 live=240 hardFpp=94 D2=6 D3=0 boundD3=88 | pl=36 census main=10 flip=10 both=2 neither=14 unreal=204 | maxlam=2490 maxwin=5119 unres=0 constr=36 constrSkip=0
+  S pos(5473,1) classes=6048 DEAD=2268 live=600 hardFpp=1716 D2=36 D3=1400 boundD3=280 | pl=12 census main=3 flip=3 both=0 neither=6 unreal=588 | maxlam=512 maxwin=1167 unres=0 constr=12 constrSkip=0
+  S neg(1972,1097) classes=432 DEAD=162 live=270 hardFpp=114 D2=0 D3=0 boundD3=114 | pl=6 census main=2 flip=2 both=0 neither=2 unreal=264 | maxlam=3336 maxwin=6806 unres=0 constr=6 constrSkip=0
+  S pos(1109,857) classes=2592 DEAD=972 live=240 hardFpp=564 D2=36 D3=440 boundD3=88 | pl=16 census main=6 flip=6 both=0 neither=4 unreal=224 | maxlam=84282 maxwin=168703 unres=0 constr=4 constrSkip=12
+  S pos(1601,17) classes=816 DEAD=306 live=480 hardFpp=222 D2=6 D3=0 boundD3=216 | pl=8 census main=1 flip=1 both=0 neither=6 unreal=472 | maxlam=576 maxwin=1289 unres=0 constr=8 constrSkip=0
+  S neg(2333,1636) classes=420 DEAD=90 live=330 hardFpp=108 D2=0 D3=0 boundD3=108 | pl=4 census main=1 flip=1 both=0 neither=2 unreal=326 | maxlam=1586 maxwin=3309 unres=0 constr=4 constrSkip=0
+  S pos(65,29) classes=144 DEAD=54 live=80 hardFpp=12 D2=0 D3=0 boundD3=12 | pl=4 census main=1 flip=1 both=2 neither=0 unreal=76 | maxlam=140 maxwin=416 unres=0 constr=4 constrSkip=0
+  S pos(1465,2) classes=81 DEAD=0 live=54 hardFpp=36 D2=0 D3=12 boundD3=24 | pl=6 census main=1 flip=1 both=0 neither=4 unreal=48 | maxlam=908 maxwin=1955 unres=0 constr=6 constrSkip=0
+  S pos(4373,3293) classes=858 DEAD=234 live=576 hardFpp=284 D2=12 D3=0 boundD3=272 | pl=30 census main=10 flip=10 both=2 neither=8 unreal=546 | maxlam=228372 maxwin=456886 unres=0 constr=5 constrSkip=25
+  S pos(1525,337) classes=594 DEAD=162 live=384 hardFpp=172 D2=12 D3=0 boundD3=160 | pl=28 census main=7 flip=7 both=2 neither=12 unreal=356 | maxlam=6980 maxwin=14100 unres=0 constr=28 constrSkip=0
+  S pos(409,13) classes=432 DEAD=162 live=240 hardFpp=94 D2=6 D3=0 boundD3=88 | pl=2 census main=1 flip=1 both=0 neither=0 unreal=238 | maxlam=32 maxwin=202 unres=0 constr=2 constrSkip=0
+  S pos(1018,101) classes=27 DEAD=0 live=18 hardFpp=6 D2=0 D3=2 boundD3=4 | pl=2 census main=1 flip=1 both=0 neither=0 unreal=16 | maxlam=18 maxwin=174 unres=0 constr=2 constrSkip=0
+  T pos(89,17) classes=208 DEAD=78 live=120 hardFpp=24 D2=0 D3=0 boundD3=24 | pl=18 census main=6 flip=6 both=2 neither=4 unreal=102 | maxlam=208 maxwin=553 unres=0 constr=0 constrSkip=0
+  S pos(12385,109) classes=1296 DEAD=486 live=720 hardFpp=438 D2=38 D3=0 boundD3=400 | pl=108 census main=22 flip=22 both=2 neither=62 unreal=612 | maxlam=1273422 maxwin=2546987 unres=0 constr=2 constrSkip=106
+  S neg(2137,1220) classes=144 DEAD=54 live=90 hardFpp=18 D2=0 D3=0 boundD3=18 | pl=2 census main=1 flip=1 both=0 neither=0 unreal=88 | maxlam=30 maxwin=193 unres=0 constr=2 constrSkip=0
+  S pos(2957,10) classes=27 DEAD=0 live=18 hardFpp=6 D2=0 D3=2 boundD3=4 | pl=6 census main=2 flip=2 both=0 neither=2 unreal=12 | maxlam=16014 maxwin=32162 unres=0 constr=6 constrSkip=0
+  S neg(449,388) classes=198 DEAD=54 live=144 hardFpp=36 D2=0 D3=0 boundD3=36 | pl=10 census main=3 flip=3 both=0 neither=4 unreal=134 | maxlam=350 maxwin=835 unres=0 constr=10 constrSkip=0
+  S pos(4181,3137) classes=432 DEAD=162 live=240 hardFpp=94 D2=6 D3=0 boundD3=88 | pl=16 census main=6 flip=6 both=0 neither=4 unreal=224 | maxlam=189782 maxwin=379705 unres=0 constr=5 constrSkip=11
+  S pos(949,157) classes=624 DEAD=234 live=360 hardFpp=158 D2=6 D3=0 boundD3=152 | pl=12 census main=4 flip=4 both=0 neither=4 unreal=348 | maxlam=2738 maxwin=5613 unres=0 constr=12 constrSkip=0
+  S pos(8149,949) classes=1680 DEAD=630 live=1000 hardFpp=524 D2=12 D3=0 boundD3=512 | pl=150 census main=34 flip=34 both=2 neither=80 unreal=850 | maxlam=403316 maxwin=806775 unres=0 constr=9 constrSkip=141
+  S pos(9685,73) classes=594 DEAD=162 live=384 hardFpp=172 D2=12 D3=0 boundD3=160 | pl=20 census main=4 flip=4 both=2 neither=10 unreal=364 | maxlam=58102 maxwin=116341 unres=0 constr=8 constrSkip=12
+  S neg(697,356) classes=252 DEAD=54 live=198 hardFpp=54 D2=0 D3=0 boundD3=54 | pl=14 census main=4 flip=4 both=0 neither=6 unreal=184 | maxlam=494 maxwin=1122 unres=0 constr=14 constrSkip=0
+  T neg(5317,2965) classes=45 DEAD=0 live=36 hardFpp=10 D2=2 D3=0 boundD3=8 | pl=2 census main=1 flip=1 both=0 neither=0 unreal=34 | maxlam=75166 maxwin=150466 unres=0 constr=0 constrSkip=0
+  T neg(1097,593) classes=75 DEAD=0 live=60 hardFpp=20 D2=4 D3=0 boundD3=16 | pl=4 census main=2 flip=2 both=0 neither=0 unreal=56 | maxlam=7072 maxwin=14281 unres=0 constr=0 constrSkip=0
+  S pos(5849,233) classes=1122 DEAD=306 live=768 hardFpp=396 D2=12 D3=0 boundD3=384 | pl=2 census main=1 flip=1 both=0 neither=0 unreal=766 | maxlam=34 maxwin=206 unres=0 constr=2 constrSkip=0
+  S pos(449,233) classes=286 DEAD=78 live=192 hardFpp=48 D2=0 D3=0 boundD3=48 | pl=30 census main=10 flip=10 both=2 neither=8 unreal=162 | maxlam=7164 maxwin=14466 unres=0 constr=30 constrSkip=0
+  S neg(244,197) classes=1440 DEAD=540 live=150 hardFpp=216 D2=0 D3=180 boundD3=36 | pl=6 census main=2 flip=2 both=0 neither=2 unreal=144 | maxlam=330 maxwin=796 unres=0 constr=6 constrSkip=0
+  S pos(8753,850) classes=27 DEAD=0 live=18 hardFpp=6 D2=0 D3=2 boundD3=4 | pl=2 census main=1 flip=1 both=0 neither=0 unreal=16 | maxlam=34 maxwin=199 unres=0 constr=2 constrSkip=0
+  S pos(1313,521) classes=624 DEAD=234 live=360 hardFpp=158 D2=6 D3=0 boundD3=152 | pl=54 census main=14 flip=14 both=2 neither=24 unreal=306 | maxlam=76834 maxwin=153809 unres=0 constr=18 constrSkip=36
+  S pos(2197,1945) classes=432 DEAD=162 live=240 hardFpp=94 D2=6 D3=0 boundD3=88 | pl=36 census main=10 flip=10 both=2 neither=14 unreal=204 | maxlam=808482 maxwin=1617102 unres=0 constr=2 constrSkip=34
+branches: judged 57/95 (targets 6), out-of-scope (4D'>=2^53) 38, unresolved classes 0
+classes judged: 36920; live 12972, principal-live 1060, unrealized-live 11912
+census (CF machine, all 57): main=301 flip=301 both=46 neither=412
+DEAD-principal 580, nolock-principal 89, j2t-principal 0 (must be 0)
+sweep constructive verifications (firstPrimHit<=25000): 570, skipped 434
+cross-check vs pinned e12.log: 57/57 branch rows (all columns), global 1060/412/301/301/46/11912/12972/36920: ALL MATCH
+--- S8: constructive game points (6 targets, all principal-live classes) ---
+e3 window points: 412, max |w|=30051618, max |r|=152612263
+  neg(949,493) g=1 z=72063842355 cat=flip hit=199 w,r digits=118,118 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(949,493) g=1 z=126111711125 cat=flip hit=197 w,r digits=113,113 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(949,493) g=1 z=90079763955 cat=main hit=205 w,r digits=124,123 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(949,493) g=1 z=144127632725 cat=main hit=199 w,r digits=118,118 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(949,493) g=721 z=155955 cat=both hit=1 w,r digits=4,3 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(949,493) g=721 z=259925 cat=both hit=0 w,r digits=4,3 matches rep(-2163,721) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(377,197) g=1 z=3639779441 cat=flip hit=3407 w,r digits=1836,1835 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(377,197) g=1 z=2079875319 cat=flip hit=2711 w,r digits=1462,1462 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(377,197) g=1 z=3257762105 cat=neither constr SKIP (firstPrimHit=-1 > cap 400000)
+  neg(377,197) g=1 z=1697857983 cat=neither hit=3399 w,r digits=1828,1827 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+    w=2469433288077356807733005935864849829025267641719912700526560617360047690037814223167092081394864968172741404337743279651110271537541868925282333699432935042940768362540091616616131804316536015686369329505519118294133063107230042902565186859682556645306153308525643693104333563781265213271870218232884767456422280156566334803811332155420363283327429408775852516074855501610485397981268512181291130531801470494458518098362843745322433370159839077245321621823771443514846035969232235643033333316505367272084769870536966272733213894620488321671619677666984949231087846128326431209832506994587375858490970031743191635231397348289265510549575707012480871112069216074589618993164468407855978977146054087969262483989687078233905878382231005860475595622667304535335838026742944510030933682371944955846776851739314567976788896752277485833396613300983640073817451461609543701831792730712450701489510906518907016949706668498524942291209303100526507739654397276748846543169658988981352763238335740009917008264715569497932606723637846985624274131273888779840043367711853766847207166614648705424716375091125944798812348872005380181942132410338608853389713345790973925393921418330340163164312694724271699933324636377908352295271972785059526198135440729691978296678302496847840307676151113437514894069711216272227318554157068528321050151927234378631701663269370681741318389014880254476751329671910291088253449826899468232643901917439130163233697557435117719129910434569177992152565457736553700802676804168264481013333320474017086591482598926047950947257382424450888439843376860976764139467989617310523749760849683488399438344586207373061391774583031064157480755808085326932041063918868626338841831415293163195862643126402504985916050601536084489433851095506522869109566836852030145323981112313621001219632703974587748409016929182675291721820383
+    r=881750202850419869842270534781535333733509779675091368472083869488717716730043525214320804652944490696158082332101048185323205854673942000200279507926922980155665272200081977088477457646884365662415522620022968649807053207546845818717193326321700757109576209634745591807783542367333263214496975755630690410482186558602306691463411762291695928870030824677295034493593285468270368045273796455842460445597151448316342017400867111286685036319848487825595189532157448810918859612807885029498440110773770190683301689265784967809305796876501640332648818950028331590051968953638768967978580926961961419803719325526504219064582336576654710210214169621439595997637078090636506820081179751666834941416471803073374343302918854592199252162382897324055054876198622979531715183190016035391932064927617157486993687372997325717369320009150884569352480581711182944827297309525989941734161550887647386372353408409995567997217686579624863100418906336638502620705644691240702190126951581372377824815639818783906847039734528125966264941003908681167415844276049380151098309919298272507392692624474599186800760170467007454795817132665845461753330536533779840182587477198952437513575884317374453226319054067723107542165685706201085417863950046241222846513438008694752227727332096737204421106657494107427898542270709169037455795492057732326464555435367621725177460899682644248766792861021486955686207122314238093849197773759583955310114304264036441846362807700562128611373731398184277237451271789308508503631416169125689896760913480891271686541031383224068467303623056541319286491762854263963775783705093538379320889311502131063604832984345254685907642173757513301115969904803002894862667512214746737357516613743472286815206289129425493681241550339127429463664160792846970398083943509121443936661531854697846457269527974330429945668973532232873777862709
+  neg(377,197) g=7 z=74284305 cat=flip constr SKIP (firstPrimHit=-1 > cap 400000)
+  neg(377,197) g=7 z=42449527 cat=flip constr SKIP (firstPrimHit=-1 > cap 400000)
+  neg(377,197) g=1 z=4541758505 cat=neither hit=2029 w,r digits=1096,1096 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+    w=6419368935754323065459918341608765650476917888848630751532507338861792861430501263969421251247949172490984430645491266033857986194630567968204413627019732563580694921325601751184593272121857733056111985930145088379398168901341914974714782337247395607104561445440541287647140960209604901910040514599858186962620376417639180178765826797658295634596690144870167103479267670560041883280601461045254078001508114985021382718401576647378902947692591482054837926136465233188504108372995885598215790755596140246942675283667702586519594745537907493839094160884252679546846139174003941402434121682981640545024623880808942027136635117462821338631585052472644600531629766454275880451347392810429864790310006487553631743938311949642501613563616060469090594227461186942065522113657902857385635991563972295676936174180452365276850079994952772986311944991014787447490261992055549448765971960950322863192784679840379668802754888654990581544905028811487683634399890629755785688239028740802715157096613942358700985894508780281171820904119398820701272293237924656332151384258707193393245979974916340457372350984030727
+    r=2292137183296828492728361495226472364731826920477028719076900481262006060107718228167467140944581011167457375660015119976504341692722085802259072527911273196279200198822625685947987946545403219678972947838316042388190556996638430870066970125211436162786027058822761381801192130662976421313582375818540559939839501929668378745895144037046085223856171223465072174495039899271802286222897254985227115391791520356973059179903321303978566426979504973422877112955887239678780153185850908708816408563945872167575739143267917854327892228536606632771561704921495358257043831970488879058905758073127788944662478991155915091241083751093590310542760978766832216729530853414165266287547126999291511868326911410900224313951720192173751484375391408900861836339066662051495630820522380691539048147525491555005682802554700536869295299673323611261455929414937470312373800648699017841135336013388451818299698894847505922160302294086441093983078269323747422558448796013904564872314910984252189798127380541218941654653765268297868379398656385669773114104603791321040729134596952187161613816090693580736559467963219539
+  neg(377,197) g=1 z=2981854383 cat=neither hit=1347 w,r digits=723,722 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+    w=140487961189817536241340444679604360595068063652615768401095647717996589696494815138737626029539972640870902061430416848090211075534041381985840665386740101172685327849574585569536462618110561787866841806643839058122864067089405334492192824631102477946294333651150373009930317445780322184844084360412192076844801033606047945302186090379263314160445681657848421212956374200790309969763024108318411957445506876769962153935293753908889344627031432104284396700228463504406398648191663203888912344685949293242948148020797895142877670258809946834843937763184737819967301654022933926253107231797586535572890088669038718467646695066916968267937274225891596953711267854723606138966333573373178099338009691426472655980620958125130623
+    r=50163447976199404983916025618154815579707991740572748031143355525033493137820147523134229395854917395560687311584624945435974075352724687856142082393527551857764640371720791207022437959014751161582534101155104593573503590308060730702230899458702241828671129550162479666101170886326319861152897999187078217106540435468567044617539996765740044637469500305311503589118285722445257466758784129265761986254086175731052041500722068201950049892346244414511259668639657506428579253473348333008830298593407526608140944716581468528451624537489245926320973718344759444740671794571383736509333650787918477175233273808805649826997897310990836703752418464247641585416100278555344403749321189042245124458369737686545956093695305863123989
+  neg(377,197) g=1 z=4159741169 cat=main hit=2711 w,r digits=1462,1462 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(377,197) g=1 z=2599837047 cat=main hit=2019 w,r digits=1088,1088 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(377,197) g=7 z=84889585 cat=main hit=2365 w,r digits=1279,1279 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(377,197) g=7 z=53054807 cat=main hit=1687 w,r digits=906,905 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(377,197) g=41 z=2168401 cat=flip hit=7 w,r digits=5,5 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(377,197) g=41 z=1240439 cat=flip constr SKIP (firstPrimHit=-1 > cap 400000)
+  neg(377,197) g=41 z=2471409 cat=main hit=693 w,r digits=371,370 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(377,197) g=41 z=1543447 cat=main constr SKIP (firstPrimHit=-1 > cap 400000)
+  neg(377,197) g=287 z=47345 cat=both hit=353 w,r digits=188,188 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(377,197) g=287 z=28407 cat=both constr SKIP (firstPrimHit=-1 > cap 400000)
+  neg(3809,3137) g=23 z=671609568995 cat=flip hit=24885 w,r digits=12783,12783 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(3809,3137) g=23 z=1175313984325 cat=flip hit=74865 w,r digits=38358,38358 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(3809,3137) g=23 z=839503676995 cat=main hit=50205 w,r digits=25716,25716 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(3809,3137) g=23 z=1343208092325 cat=main hit=100181 w,r digits=51291,51291 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(3809,3137) g=151 z=15585433315 cat=flip hit=75159 w,r digits=38504,38504 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(3809,3137) g=151 z=27271746885 cat=flip hit=5 w,r digits=5,5 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(3809,3137) g=151 z=19473507395 cat=main hit=125065 w,r digits=64069,64069 same class as rep(-78369,75349), |r| digits 64069 vs 5 [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(3809,3137) g=151 z=31159820965 cat=main hit=49907 w,r digits=25571,25571 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  pos(89,17) g=3 z=18428475 cat=flip hit=105 w,r digits=61,61 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  pos(89,17) g=3 z=10225605 cat=neither hit=7 w,r digits=2,3 matches pt(55,219) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+    w=55
+    r=219
+  pos(89,17) g=6 z=1159275 cat=flip hit=83 w,r digits=49,50 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  pos(89,17) g=6 z=6771765 cat=neither hit=21 w,r digits=14,15 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+    w=25878863897774
+    r=103037569061334
+  pos(89,17) g=12 z=727545 cat=flip hit=43 w,r digits=26,26 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  pos(89,17) g=12 z=295815 cat=flip hit=59 w,r digits=37,38 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  pos(89,17) g=3 z=17405115 cat=neither hit=211 w,r digits=118,119 same class as pt(55,-219), |r| digits 119 vs 3 [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+    w=4111521950763690177209265454475546145042429128392004669158002708831129236686747403619048864765809349663028722995859881
+    r=16370163258420490401443245023236351308381728967227493824694440161291420554357332205955683488764906617141033952701920891
+  pos(89,17) g=3 z=9202245 cat=main hit=105 w,r digits=60,60 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  pos(89,17) g=6 z=135915 cat=neither hit=187 w,r digits=106,107 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+    w=8738474242139990524006730270877540668241353205961699578211409089314059020979153904057366100591603106444050
+    r=34792529794657474579748121928694913285986033194115646769648739845060989871775484016940977675147091349296406
+  pos(89,17) g=6 z=5748405 cat=main hit=129 w,r digits=71,72 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  pos(89,17) g=12 z=1431105 cat=main hit=153 w,r digits=83,84 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  pos(89,17) g=12 z=999375 cat=main hit=169 w,r digits=95,95 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  pos(89,17) g=27 z=7995 cat=flip hit=45 w,r digits=29,30 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  pos(89,17) g=27 z=333125 cat=main hit=161 w,r digits=91,92 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  pos(89,17) g=54 z=50635 cat=flip hit=27 w,r digits=18,18 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  pos(89,17) g=54 z=34645 cat=main hit=181 w,r digits=103,103 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  pos(89,17) g=108 z=2665 cat=both hit=199 w,r digits=115,115 same class as rep(225492,-897804), |r| digits 115 vs 6 [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  pos(89,17) g=108 z=18655 cat=both hit=9 w,r digits=6,6 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(5317,2965) g=41 z=223795722685 cat=flip hit=9 w,r digits=7,7 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(5317,2965) g=41 z=159851401291 cat=main hit=74759 w,r digits=38732,38732 same class as rep(-9885387,5398183), |r| digits 38732 vs 7 [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(1097,593) g=5 z=18991646365 cat=flip hit=6979 w,r digits=3669,3669 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(1097,593) g=5 z=13565380267 cat=main hit=9 w,r digits=8,7 matches rep(-14247495,-6668045) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(1097,593) g=13 z=2809455613 cat=flip hit=2961 w,r digits=1551,1551 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  neg(1097,593) g=13 z=2006672587 cat=main hit=4027 w,r digits=2126,2125 new-class (no known point) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+S8: constructive points fully verified: 50/56, skipped 6, neither classes with explicit points: 7
+--- S9: realized x hardness cross-tab (principal-live classes, all 57 branches) ---
+  PURE0: hardF=0 hardFprime=0 hardFpp=0
+  PURE+1: hardF=0 hardFprime=0 hardFpp=0
+  PURE-1: hardF=0 hardFprime=0 hardFpp=0
+  MIXED: hardF=154 hardFprime=288 hardFpp=412
+  totals: hardF=154 hardFprime=288 hardFpp=412
+K2012 corollary machine check (pl ∧ hardFprime ∧ ¬hardFpp): violations 0 (expect 0; via Cor F' ⊂ Cor F'', no new theorem needed)
+pl ∧ hardFprime ∧ hardFpp: 288 (⊆ neither 412); realized MIXED non-neither classes with hardFprime: 0
+=== S10 (E13): summary ===
+E13: inputs 9 files sha256 PIN OK (8 e11 pins in S0 + e12.log in S7 prelude); e11 S0-S6 re-run verbatim
+E13: independent CF principal machine: 57/57 branches, 36920 classes judged, reproduces pinned e12.log exactly (principal-live 1060, neither 412, census 301/301/46/412), unresolved 0
+E13: constructive game points: 50/56 target classes fully verified (equation, gcd, congruence, (E), gcd(X,r)=g, z-contract, point-cls=census)
+E13: neither classes with explicit constructive points (all beyond the e3 window unless matched to known pts): 7 (see S8 rows)
+E13: realized x hardness cross-tab: hardF=154 hardFprime=288 hardFpp=412 on principal-live; K2012 corollary violations 0
+E13: 11x11 UNKNOWN (not consumed); verdicts not consumed; WIN/LOSS rulings remain with the chain owner only
+E13_TOTAL_BAD=0
