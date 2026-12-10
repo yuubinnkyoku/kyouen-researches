@@ -1,0 +1,14 @@
+== determinism check (second host, sandbox host 2, 2026-12-10 ~0115-0120Z) ==
+
+source kit: research/experiments/e10-census-closedform-20261210 (commit af5d3289)
+instrument: scripts/e10_census_closedform.js (sha256 5b0999748212b73227edc86f586dd514c1037a098db21f2b49078fa38ce3477a, MATCH with source kit MANIFEST-sha256.txt)
+
+run1  sha256 b464a9b955c6d8016d7ea5456252e8be9e9a3249c3f7da7aefab0e76cc2ea2f8  (output/run1/e10.log)
+run2  sha256 b464a9b955c6d8016d7ea5456252e8be9e9a3249c3f7da7aefab0e76cc2ea2f8  (output/run2/e10.log)
+published output/run1/e10.log (source kit) sha256 b464a9b955c6d8016d7ea5456252e8be9e9a3249c3f7da7aefab0e76cc2ea2f8
+published output/run2/e10.log (source kit) sha256 b464a9b955c6d8016d7ea5456252e8be9e9a3249c3f7da7aefab0e76cc2ea2f8
+-> run1 == run2 == published run1 == published run2  BYTE-IDENTICAL
+
+both runs: exit 0, stderr empty, E10_TOTAL_BAD=0, wall ~11 s (node v22.23.5)
+the published log was fetched zero-transcription and hashed at staging time
+before the re-execution overwrote the local slot: b464a9b9... MATCH.
