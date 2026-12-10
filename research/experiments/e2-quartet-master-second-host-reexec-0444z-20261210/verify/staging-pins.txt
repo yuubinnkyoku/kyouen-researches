@@ -1,0 +1,12 @@
+# staging pin verification for e2-quartet-master second-host re-exec 0444z
+# fetched from repo main on 2026-12-10T04:34Z (batch M7)
+# git blob sha1 vs fetch meta: 6/6 OK
+# sha256 vs kit MANIFEST pins: 6/6 DIRECT MATCH (pins equal repo bytes; +LF law of the
+# 79ba75b5 kit does not apply to this kit)
+#
+README.md                  39c4af168c727619137c948a81c363505dc0e727f6369dbff8ae228004d78a8b  OK
+scripts/quartet_master.js  df71129c02a8552d3ca2e08b7dd27cde08184b97882679171808468441d4d170  OK
+scripts/seed_search.js     61564d18c9a999c02cacbc23d9b46b2bd590ad24a07315e0e054cb73f0c29620  OK
+scripts/branches_110.txt   e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6  OK (= K1947 branch table original)
+output/quartet_master.log  98e604105139670c4167a73776df8dd27ee15db7524236e372339d54b7e4a430  OK
+output/seed_search.log     dfdf1c6f7ab8c0fd8997487373544ef45808887c6f46aa218c39a4457bee4b23  OK
