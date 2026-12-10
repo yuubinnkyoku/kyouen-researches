@@ -1,0 +1,88 @@
+---
+id: K2057
+title: "3×m・q=4 欠損率定数プログラム: **lim δ₁·m = 18（無条件・K1671 の未解決問題『≈24-25?』を解決）**・220×220 原子対の完全分類（Case I/II/IIb・t≥3 不可能の定理）・順序付き対数は厳密準多項式（OrdI 周期6 次数4 首項 3/2・OrdII 周期4 次数5 首項 27/40・OrdIIb 周期2 次数4 首項 3/8・m=4..300 全点厳密一致）・**c₂[220×220] = 702/5 = 140.4（厳密有理数）** ⟹ δ₂[220×220] = (702/5)/m² + O(m⁻³)・交差項 O(m⁻³) 無条件 ⟹ δ₂ = (702/5)/m² + O(m⁻³)・δ₃ ≤ (124/3)δ₂ ⟹ **δ = 18/m + O(m⁻²)（両側・無条件）**・厳密表 m=4..32（K1671 の m≤23 を拡張）・K1671 との独立幾何交叉検証完全一致"
+kind: proposition
+date: 2026-12-10
+experiment: research/experiments/three-row-q4-deficiency-constants-20261210/
+topics: [rectangles, generalization, q4, asymptotics, inclusion-exclusion, verification]
+aliases: [q4 deficiency constants, lim delta1 m = 18, c2 = 702/5, 220x220 pair classification, IE second order q4]
+relations:
+- type: extends
+  target: K1671
+  note: "K1671 の未解決問題を解決: 『lim δ₁·m（≈24-25?）』→ 18（無条件）、『N211 の漸近定数（≈0.11m³?）』→ N211 = T₂₁₁ = Θ(m²)（K2054）なので δ₁·m の 211 寄与は → 0。厳密表を m=23 → m=32 に拡張。独立幾何（弦整列+det4=0 vs 円カタログ）で m=7..23 を二重計算し atoms 全一致・δ₂ maxdiff=0"
+- type: depends_on
+  target: K2054
+  note: "T₂₂ = m³/2 − 3m²/4 + m − ¾[m奇数]（δ₁[220] = 36T₂₂/(m²(m−1)²) の厳密評価）と T₂₁₁ = Θ(m²) 無条件（δ₁[211] = O(m⁻²)・交差項 O(m⁻³) のクラス別計数）の両方を使用"
+- type: related
+  target: K2051
+  note: "T₂₁₁ = O(m²) は K2051 の供給上界経由（K2054 が無条件化）"
+artifacts:
+- {path: research/experiments/three-row-q4-deficiency-constants-20261210/scripts/verify_q4_deficiency.js, role: verification-script}
+- {path: research/experiments/three-row-q4-deficiency-constants-20261210/output/q4_deficiency_constants.json, role: primary-output}
+- {path: research/experiments/three-row-q4-deficiency-constants-20261210/output/q4_deficiency_brute.json, role: exact-table}
+---
+
+## 主結果
+
+3×m・q=4 行フルモデル（D = C(m,3)³・原子 = 共円 4 点部分集合・
+K1671 と同一規約）の包含排除（IE）定数プログラム:
+
+1. **定理 T1（無条件）: lim δ₁·m = 18。**
+   厳密恒等式 δ₁[220] = T₂₂·(m−2)²/C(m,3)² = 36T₂₂/(m²(m−1)²) と
+   K2054 の T₂₂ 準多項式から δ₁[220] = 18/m + 9/m² + O(m⁻³)
+   （Laurent: 偶数 m は c_t = 27t−45 (t≥3)・奇数 m は c_t = 36）。
+   δ₁[211] = T₂₁₁·(m−2)·C(m−1,2)²/C(m,3)³ = O(m⁻²)（K2054 無条件）。
+   **K1671 の予想 ≈24-25 は誤り**（N211 ≈ 0.11m³ の古い外挿に基づく。
+   実際は N211 = Θ(m²) なので 211 寄与は消える）。
+2. **定理 T2（分類）**: 異なる 220 原子対で P(A∪B) > 0 ⟺
+   Case I（同行対・各行 1 点共有・union (3,3,0)・P = C(m,3)）・
+   Case II（1 行共有・1 点共有・(3,2,2)・P = (m−2)²）・
+   Case IIb（1 行共有・2 点共有・(2,2,2)・P = (m−2)³）。
+   t=0 は行 4 点で構造的 P=0・t≥3 は同一円強制で不可能。
+   順序付き対数は厳密準多項式: **OrdI = 周期 6・次数 4・首項 (3/2)m⁴**・
+   **OrdII = 周期 4・次数 5・首項 (27/40)m⁵**・
+   **OrdIIb = 周期 2・次数 4・首項 (3/8)m⁴**
+   （m=4..300 全点で BigInt 厳密一致・m=4..32 でブルートフォース完全一致）。
+3. **c₂[220×220] = 702/5 = 140.4（厳密有理数）**:
+   組立恒等式 δ₂[220×220] = [OrdI·C + OrdII·(m−2)² + OrdIIb·(m−2)³]/(2C³)
+   から c₂ = 18·(3/2) + 108·(27/40) + 108·(3/8) = 702/5。
+   収束実証: 161.6(m=10) → 141.8(100) → 140.86(300) ↓ 140.4。
+4. **定理 T3（無条件）: 交差項（220×211・211×211）= O(m⁻³)**
+   （5 クラス別計数・入力は T₂₁₁ = O(m²) と円∩行 ≤ 2 と P(σ) ≤ ⌈m/2⌉）。
+   よって **δ₂ = (702/5)/m² + O(m⁻³)**。経験値 cross·m³ ≈ 4800-5040
+   （K_cross の厳密値は未解決・c₂₁₁ 依存）。
+5. **定理 T4（無条件・両側）: δ = 18/m + O(m⁻²)。**
+   config レベルで δ₃ ≤ (124/3)δ₂（n ≤ C(9,4) = 126）+ Bonferroni。
+   K1671 の 13.5/m ≤ δ ≤ 486/m を大幅精密化。
+   予想: δ = 18/m + β/m² + O(m⁻³)、β = 9 + 54c₂₁₁ − 702/5 + κ₃
+   ≈ 49 + κ₃（c₂₁₁ ≈ 3.34・κ₃ = lim δ₃·m³ > 0 は予想）。
+6. **厳密表 m=4..32**（K1671 の m ≤ 23 を拡張・BigInt 全点）:
+   m=32: atoms 18698（220=15648・211=3050）・δ₁ = 0.734588・
+   δ₂ = 0.288654。T₂₁₁/m² = 2.94..2.99（m=24..32）は K2054 の
+   c₂₁₁ ≈ 3.34 予想と整合的軌道。
+
+## K1671 との交叉検証
+
+独立幾何（K1671: 円カタログ / 本レーン: 弦整列 + det4=0 直接列挙）で
+m=7..23 を二重計算: **atoms 全点一致・δ₂ maxdiff = 0・
+δ₁ maxdiff = 1e-10・t 分割 maxdiff = 4.3e-10・Bonferroni 全点 OK**。
+
+## エピステミック状態
+
+- 無条件定理: T1・T2 分類・組立恒等式・T3・δ₃ ≤ (124/3)δ₂・T4
+  （紙証明可能・有限部分全機械検証・解析的入力は K2054 のみ）。
+- 機械検証済み（全 m 成立は構造的予想）: OrdI/II/IIb 準多項式
+  （m=4..300）。c₂ = 702/5 はその首項から従う厳密値。
+- 予想: c₂₁₁ ≈ 3.34・β ≈ 49 + κ₃・K_cross ≈ 4800-4900・δ₃ = Θ(m⁻³)。
+- 11×11 空盤は UNKNOWN のまま・verdicts 不消費・WIN/LOSS 裁定は
+  chain owner 専限・check.py/build.py 未実行（repo checkout なし・
+  慣例開示）・パソコン到達不可（scheduled task 実行）。
+- K2057 は仮番号（main 反映時に空きを確認して付番）。
+
+## 次の課題
+
+1. δ₃ = Θ(m⁻³) の証明と κ₃ の経験値推定。
+2. K_cross と c₂₁₁ の厳密関係（等分布仮定の積分還元）。
+3. OrdI（周期 6）・OrdII（周期 4）準多項式の紙証明・a_I = 3/2 の
+   直接漸近評価。
+4. δ の第 2 項 β の数値的推定（δ₃ の m 依存が支配的で外挿は時期尚早）。
