@@ -2,15 +2,24 @@
 
 Oracles that are independent of the code under test:
 
-  * a dense from-scratch F_2 elimination for the rank and kernel routines;
+  * a dense from-scratch F_2 elimination on the transpose, used for the kernel
+    dimension (`dim ker delta_p = f_p - rank delta_p`) and for the rank itself;
   * the Leibniz rule, checked directly on random cochains -- this is the
-    property that makes the Alexander-Whitney product descend to cohomology, so
-    if the split convention were wrong (left/right swapped, wrong middle
-    vertex) this fails;
-  * four spaces whose rings are known: the torus (H^1 x H^1 -> H^2 of rank 2),
-    RP^2 (rank 1), a sphere (no live pair), and S^1 v S^2, which is the
-    important one: its H^1 x H^1 -> H^2 is a *live* pair whose product must
-    vanish, so it tests that the machinery can return zero as well as non-zero;
+    property that makes the Alexander-Whitney product descend to cohomology;
+  * the formula expanded by hand on a single simplex, including its asymmetry,
+    so that the split position is pinned rather than assumed;
+  * *subdivision invariance*: the ring is a homotopy invariant, but the cells of
+    a barycentric subdivision are chains, so their vertex counts have nothing to
+    do with the original ones.  This is what actually pins the split rule: the
+    Leibniz rule does not, because the swapped convention computes b u a, which
+    satisfies it too and agrees on cohomology over F_2;
+  * the Bockstein, which must be non-zero on RP^2 (H^1(;Z) = Z/2) and zero on
+    four torsion-free fixtures -- a two-sided calibration;
+  * five spaces whose rings are known: the torus (map rank 1, two non-zero
+    pairs out of four), RP^2 (rank 1), a sphere (no live pair), S^1 v S^2 and
+    T^2 v S^3, which are the important ones: both have a *live* pair whose
+    product must vanish, so they test that the machinery can return zero as well
+    as non-zero;
   * the artifact's recorded ranks, re-derived from the verdict fields.
 """
 
