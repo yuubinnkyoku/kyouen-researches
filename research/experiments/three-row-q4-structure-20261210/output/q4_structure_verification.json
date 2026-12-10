@@ -1,0 +1,265 @@
+{
+ "claim": "3xm q=4: A4(m) = T22 + T211 (shape identity); T22 exact quasi-polynomial m^3/2-3m^2/4+m-(3/4)(m mod 2); T211 reduces to the q=5 template equation 2V^2=U^2+W^2+8 and is O(m^2) unconditionally via K2051 supply bound; hence A4(m)/m^3 -> 1/2 UNCONDITIONALLY. Conjecture: T211/m^2 -> c211.",
+ "checks": {
+  "Q1_identity_vs_brute_m4_14": true,
+  "Q2_crosslane_N5_N5c_N6c": true,
+  "Q3_template_eq_direct_m4_40": true,
+  "Q4_t22_quasi_m1_300": true,
+  "Q5_A4_over_m3_to_half": true,
+  "Q6_blocking_point_max": true
+ },
+ "q1_rows": [
+  {
+   "m": 4,
+   "A4": 54,
+   "b220": 24,
+   "b211": 30,
+   "C": 0,
+   "D": 2,
+   "T22_direct": 24,
+   "T22_formula": 24,
+   "T211_direct": 30,
+   "ok_identity": true,
+   "ok_t22": true,
+   "ok_t211": true
+  },
+  {
+   "m": 5,
+   "A4": 103,
+   "b220": 48,
+   "b211": 55,
+   "C": 0,
+   "D": 4,
+   "T22_direct": 48,
+   "T22_formula": 48,
+   "T211_direct": 55,
+   "ok_identity": true,
+   "ok_t22": true,
+   "ok_t211": true
+  },
+  {
+   "m": 6,
+   "A4": 167,
+   "b220": 87,
+   "b211": 80,
+   "C": 0,
+   "D": 6,
+   "T22_direct": 87,
+   "T22_formula": 87,
+   "T211_direct": 80,
+   "ok_identity": true,
+   "ok_t22": true,
+   "ok_t211": true
+  },
+  {
+   "m": 7,
+   "A4": 250,
+   "b220": 141,
+   "b211": 109,
+   "C": 0,
+   "D": 8,
+   "T22_direct": 141,
+   "T22_formula": 141,
+   "T211_direct": 109,
+   "ok_identity": true,
+   "ok_t22": true,
+   "ok_t211": true
+  },
+  {
+   "m": 8,
+   "A4": 358,
+   "b220": 216,
+   "b211": 142,
+   "C": 0,
+   "D": 10,
+   "T22_direct": 216,
+   "T22_formula": 216,
+   "T211_direct": 142,
+   "ok_identity": true,
+   "ok_t22": true,
+   "ok_t211": true
+  },
+  {
+   "m": 9,
+   "A4": 503,
+   "b220": 312,
+   "b211": 191,
+   "C": 6,
+   "D": 12,
+   "T22_direct": 312,
+   "T22_formula": 312,
+   "T211_direct": 191,
+   "ok_identity": true,
+   "ok_t22": true,
+   "ok_t211": true
+  },
+  {
+   "m": 10,
+   "A4": 687,
+   "b220": 435,
+   "b211": 252,
+   "C": 8,
+   "D": 16,
+   "T22_direct": 435,
+   "T22_formula": 435,
+   "T211_direct": 252,
+   "ok_identity": true,
+   "ok_t22": true,
+   "ok_t211": true
+  },
+  {
+   "m": 11,
+   "A4": 898,
+   "b220": 585,
+   "b211": 313,
+   "C": 10,
+   "D": 20,
+   "T22_direct": 585,
+   "T22_formula": 585,
+   "T211_direct": 313,
+   "ok_identity": true,
+   "ok_t22": true,
+   "ok_t211": true
+  },
+  {
+   "m": 12,
+   "A4": 1146,
+   "b220": 768,
+   "b211": 378,
+   "C": 12,
+   "D": 24,
+   "T22_direct": 768,
+   "T22_formula": 768,
+   "T211_direct": 378,
+   "ok_identity": true,
+   "ok_t22": true,
+   "ok_t211": true
+  },
+  {
+   "m": 13,
+   "A4": 1427,
+   "b220": 984,
+   "b211": 443,
+   "C": 14,
+   "D": 28,
+   "T22_direct": 984,
+   "T22_formula": 984,
+   "T211_direct": 443,
+   "ok_identity": true,
+   "ok_t22": true,
+   "ok_t211": true
+  },
+  {
+   "m": 14,
+   "A4": 1759,
+   "b220": 1239,
+   "b211": 520,
+   "C": 20,
+   "D": 32,
+   "T22_direct": 1239,
+   "T22_formula": 1239,
+   "T211_direct": 520,
+   "ok_identity": true,
+   "ok_t22": true,
+   "ok_t211": true
+  }
+ ],
+ "q2_rows": [
+  {
+   "m": 4,
+   "C": 0,
+   "D": 2,
+   "N5": 12,
+   "pub_N5": 12,
+   "ok": true
+  },
+  {
+   "m": 20,
+   "C": 52,
+   "D": 68,
+   "N5": 460,
+   "pub_N5": 460,
+   "ok": true
+  },
+  {
+   "m": 45,
+   "C": 174,
+   "D": 418,
+   "N5": 2682,
+   "pub_N5": 2682,
+   "ok": true
+  }
+ ],
+ "series": [
+  {
+   "m": 50,
+   "T22": 60675,
+   "T211": 7612,
+   "A4": 68287,
+   "A4_over_m3": 0.546296,
+   "T211_over_m2": 3.0448,
+   "T22_err_over_m2": -0.73
+  },
+  {
+   "m": 100,
+   "T22": 492600,
+   "T211": 31830,
+   "A4": 524430,
+   "A4_over_m3": 0.52443,
+   "T211_over_m2": 3.183,
+   "T22_err_over_m2": -0.74
+  },
+  {
+   "m": 200,
+   "T22": 3970200,
+   "T211": 130494,
+   "A4": 4100694,
+   "A4_over_m3": 0.51258675,
+   "T211_over_m2": 3.26235,
+   "T22_err_over_m2": -0.745
+  },
+  {
+   "m": 400,
+   "T22": 31880400,
+   "T211": 529690,
+   "A4": 32410090,
+   "A4_over_m3": 0.50640765625,
+   "T211_over_m2": 3.3105625,
+   "T22_err_over_m2": -0.7475
+  },
+  {
+   "m": 800,
+   "T22": 255520800,
+   "T211": 2125370,
+   "A4": 257646170,
+   "A4_over_m3": 0.50321517578125,
+   "T211_over_m2": 3.320890625,
+   "T22_err_over_m2": -0.74875
+  },
+  {
+   "m": 1200,
+   "T22": 862921200,
+   "T211": 4797974,
+   "A4": 867719174,
+   "A4_over_m3": 0.5021522997685185,
+   "T211_over_m2": 3.331926388888889,
+   "T22_err_over_m2": -0.7491666666666666
+  },
+  {
+   "m": 2400,
+   "T22": 6907682400,
+   "T211": 19242990,
+   "A4": 6926925390,
+   "A4_over_m3": 0.5010796723090277,
+   "T211_over_m2": 3.340796875,
+   "T22_err_over_m2": -0.7495833333333334
+  }
+ ],
+ "blocking": {
+  "m": 60,
+  "max_through_point": 2612,
+  "point_bound": 3540,
+  "blocking_lower_bound": 29
+ },
+ "all_ok": true
+}
