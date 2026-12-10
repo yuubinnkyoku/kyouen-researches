@@ -88,3 +88,22 @@
 - 出版: K2057 アイテム更新 + キットに scripts/verify_q4_delta3.js・
   output/q4_delta3_exact.json 追加 + README T6 セクション + MANIFEST
   更新（1 コミット・fetch-back byte-exact 検証）。
+
+### 成果 10 アメンド2: δ₃ = Ω(m⁻³) の無条件証明（明示的族・機械検証）
+
+- **明示的 (3,3,3) 族**: A = 220 on rows(0,1)・B = 220 on rows(0,2)（A₀ と
+  ちょうど1点共有）・C = 220 on rows(1,2)（A₁ と1点・B₂ と1点共有）。
+  3 行とも union 3 点 ⟹ プロファイル (3,3,3)・N = 1。
+  族サイズ = Θ(m⁶)（#A = Θ(m³) × #B = Θ(m²) × #C = Θ(m)）⟹
+  **δ₃ ≥ 族/D = Ω(m⁻³)（無条件）**。
+- **verify_delta3_family.js（新規・m=4..18・~4秒）**: 族/m⁶ =
+  0.0234(m=4) → 0.1978(m=18) 単調増加（極限定数へ収束中）・
+  族寄与·m³ = 96 → 72.2（216·c_f ≈ 50 前後へ）。Θ(m⁶) スケーリングを
+  機械検証。W(3,3,3) = 29.6M @m=18（全 (3,3,3) triple）のうち族は
+  6.73M（23%）。
+- エピステミック: δ₃ = Ω(m⁻³) は無条件定理（族の構成は紙証明可能・
+  スケーリングは機械検証）。δ₃ = O(m⁻³) は予想（全 triple クラス計数が
+  残課題）。上界 δ₃ ≤ (124/3)δ₂ = O(m⁻²) は既に無条件。
+- 出版: キットに scripts/verify_delta3_family.js・output/delta3_family.json
+  追加 + README/K item/log 更新 + MANIFEST 更新（1 コミット・fetch-back
+  byte-exact 検証）。

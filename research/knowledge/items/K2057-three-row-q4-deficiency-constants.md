@@ -22,6 +22,8 @@ artifacts:
 - {path: research/experiments/three-row-q4-deficiency-constants-20261210/output/q4_deficiency_brute.json, role: exact-table}
 - {path: research/experiments/three-row-q4-deficiency-constants-20261210/scripts/verify_q4_delta3.js, role: verification-script-d3}
 - {path: research/experiments/three-row-q4-deficiency-constants-20261210/output/q4_delta3_exact.json, role: d3-exact-table}
+- {path: research/experiments/three-row-q4-deficiency-constants-20261210/scripts/verify_delta3_family.js, role: family-lower-bound-script}
+- {path: research/experiments/three-row-q4-deficiency-constants-20261210/output/delta3_family.json, role: family-lower-bound-output}
 ---
 
 ## 主結果
@@ -62,12 +64,16 @@ K1671 と同一規約）の包含排除（IE）定数プログラム:
    m=32: atoms 18698（220=15648・211=3050）・δ₁ = 0.734588・
    δ₂ = 0.288654。T₂₁₁/m² = 2.94..2.99（m=24..32）は K2054 の
    c₂₁₁ ≈ 3.34 予想と整合的軌道。
-7. **δ₃ の厳密値 m=4..18（初の第3次 IE 項・verify_q4_delta3.js）**:
+7. **δ₃ の厳密値 m=4..18（初の第3次 IE 項・verify_q4_delta3.js）・δ₃ = Ω(m⁻³) 無条件（明示的 (3,3,3) 族・verify_delta3_family.js）**:
    δ₃·m³ = 32956(m=4) → 6413(m=18) 単調減少（m ≤ 8 は素朴全 triple
    列挙と完全一致）。**深さ3 Bonferroni を K1671 の厳密 δ に対して
    m=7..18 全点検証**（S₃ = δ₁−δ₂+δ₃ ≥ δ・resid = δ₄−δ₅+⋯ > 0）。
    resid·m⁴ = 79.8k → 57.9k（δ₄ ≈ κ₄/m⁴・κ₄ ~ 5×10⁴ 経験値）。
    κ₃ は未確定（O(10³-10⁴)・1次 Richardson ~1400-1800 だが不安定）。
+   **δ₃ = Ω(m⁻³) は無条件定理**（明示的 (3,3,3) 族: A=rows(0,1)・B=rows(0,2)
+   1点共有・C=rows(1,2) 両隣接行で1点共有・族サイズ Θ(m⁶) を
+   verify_delta3_family.js が m=4..18 で機械検証・族/m⁶ = 0.198 @m=18
+   単調増加。O 側（δ₃ = O(m⁻³)）は予想）。
    組成分割（m=18）: 220×211² 40.1%・220²×211 25.3%・211³ 20.9%・
    220³ 13.6%。IE 級数は m=18 でも項の減衰が遅く（隣接比 ~1.15）、
    κ_k の階差（18, 140.4, ~10³, ~5×10⁴）と整合。
@@ -92,7 +98,7 @@ m=7..23 を二重計算: **atoms 全点一致・δ₂ maxdiff = 0・
 
 ## 次の課題
 
-1. κ₃ の厳密値（union プロファイル別計数の 3 項版・δ₃ = Θ(m⁻³) の証明を同時に）。δ₃ の m > 18 拡張（per-point 索引で高速化）。
+1. κ₃ の厳密値（union プロファイル別計数の 3 項版）。δ₃ = O(m⁻³) の証明（Ω 側は明示的族で無条件成立済み）。δ₃ の m > 18 拡張（per-point 索引で高速化）。
 2. K_cross と c₂₁₁ の厳密関係（等分布仮定の積分還元）。
 3. OrdI（周期 6）・OrdII（周期 4）準多項式の紙証明・a_I = 3/2 の
    直接漸近評価。
