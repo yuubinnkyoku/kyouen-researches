@@ -14,6 +14,10 @@ safe range, using exact BigInt period algebra instead of per-class cycle walks.
 "Amendment 2" section below. The neither-orbit (class-level) bound moves
 14788 (wave-2) -> 13368 (wave-3).**
 
+**Amendment 3 (~09:00Z session, same day): wave-4 (28 branches) under the
+streaming per-cycle judgment. See the "Amendment 3" section below. The
+neither-orbit (class-level) bound moves 13368 (wave-3) -> 12764 (wave-4).**
+
 ## What the machine is
 
 Per branch, every class is switched (phase A+B1) into its reduced CF state
@@ -293,15 +297,12 @@ e11/e13 blocks plus the amended e15_block/e15_sections.
 
 ## Scope and status
 
-- Wave-3 covers 26 of 38 out-of-scope branches; 12 remain unjudged (kept
-  boundD3 12294). Of these, 2 have measured representative lambda
-  136.9M / 171.6M (pos(823021,1537), pos(45901,40933); wave-4 candidates
-  under the per-cycle streaming judgment design, which is implemented and
-  regression-verified against run5), 1 is a measurement timeout
-  (pos(2062141,205)), and 9 are unmeasured (largest boundD3:
-  pos(2026009,53353) 3216, pos(471745,99793) 2144, pos(2062141,205) 2144,
-  neg(1338397,1020548) 1770). Branches whose period exceeds the walk cap
-  need a constructive e16 design rather than more walking.
+- Wave-4 covers 28 of 38 out-of-scope branches; 10 remain unjudged (kept
+  boundD3 11622): the measurement timeout pos(2062141,205) (boundD3 2144)
+  and 9 unmeasured branches (largest boundD3: pos(2026009,53353) 3216,
+  pos(471745,99793) 2144, neg(1338397,1020548) 1770). Branches whose
+  period exceeds the 400M walk cap need a constructive e16 design rather
+  than more walking.
 - 11x11 empty-board outcome: UNKNOWN. This kit changes no verdict; verdicts
   are NOT consumed; WIN/LOSS adjudication is chain-owner-only. pn/dn and
   solved counts are not distances or outcomes.
@@ -332,3 +333,112 @@ full-kit stdout is byte-identical to the published run5 (768d8369,
 lines already confirmed identical). This note is itself the only
 post-push addition; the MANIFEST README line was re-pinned
 accordingly.
+## Amendment 3 (wave-4): streaming per-cycle judgment of the two largest-lambda branches
+
+**Amendment 3 (~09:00Z session, same day): wave-4 (28 branches). See the
+"Amendment 3" section below. The neither-orbit (class-level) bound moves
+13368 (wave-3) -> 12764 (wave-4).**
+
+The wave-3 amendment left pos(823021,1537) and pos(45901,40933)
+(measured representative lambda 136.9M / 171.6M) unjudged because the
+walk-then-judge design retains every distinct cycle's stride-snapshot
+data (strideCP/snapP/snapQ/events/CPev/T, memory O(sum-lambda/1024))
+until one judgment pass after all walks; the wave-3 probe watched
+pos(823021,1537) exhaust the V8 heap (~528 MB) after 13 completed
+cycles (1,163M walked steps).
+
+### The streaming design (new scripts, published blocks unchanged)
+
+- `scripts/e15_main_stream.js` (NEW): the wave-4 driver. After each
+  cycle walk completes (identical deterministic group order; the cycle
+  walker `e15WalkCycleMatch` is the published implementation verbatim),
+  all classes of that cycle's groups are judged immediately
+  (`judgeOne`, per-class logic identical to the published judgment
+  loop) and the cycle object is released before the next walk. Peak
+  memory is O(max-lambda/1024): one cycle's snapshots (~65-80 MB for a
+  171.6M-step cycle) instead of the sum over all cycles.
+- Output equivalence: every W-line aggregate is an order-independent
+  sum or max; the neither-point certificate lines are sorted by the
+  total order (fph, class-index); each class's judgment depends only
+  on its own cycle's data and its entry state. So the judgment schedule
+  change cannot alter the output. This is machine-verified by the gate
+  below, not just argued.
+- `scripts/make_e15w4.py` (NEW): regenerates `e15w4_gate.js` (published
+  wave-3 sections: the 26-branch regression gate) and `e15w4_wave4.js`
+  (wave-4 sections: 28 branches) from the four sha256-pinned published
+  blocks (e11_corelock 41291ee2, e13_block 118281a6, e15_block 8bb8b321,
+  e15_sections 62f8a7f1; e13 splice boundary asserted at line 382,
+  exactly as make_e15.py). The published wave-3 script and its
+  make_e15.py provenance are untouched: run5/run6 remain reproducible
+  from the published files.
+- `scripts/e15_sections_w4.js` (NEW): S2 extended to 28 branches
+  (pos(823021,1537), pos(45901,40933) appended), S3 remaining assert
+  updated to 11622 (arithmetic: 20020 - 8398, independently summed from
+  data/out-of-scope-38-branches.jsonl).
+
+### Regression gate (streaming vs published run5)
+
+`e15w4_gate.js` re-executed the full kit (S0-S7pre + S1 57/57 + wave-3
+26 branches): stdout byte-identical to the published run5
+(768d8369..., 55,936 B), exit 0, stderr empty, E15_TOTAL_BAD=0, ~14.5 min wall (09:09-09:24Z, setsid background, 1 core; log re-hashes to 768d8369...).
+
+### Wave-4 results
+
+run7 == run8 byte-identical (sha256 5fcecbdfd12b5e7ef8fddfcad55947e2ee2e66a495156708015dfb20d2210a8f, 56,638 B each, exit 0 x2,
+E15_TOTAL_BAD=0; ~38 min per run, 09:24-10:02Z / 10:04-10:42Z, setsid
+background pair on 1 core; stderr diagnostics E15_STREAM_DIAG=1 also
+byte-identical, 206,164 B each). The wave-4 run differs from the
+published run5 in exactly 9 lines: the S2 header, the two new W lines,
+one new neither-point certificate line, and the two S3 summary lines;
+all 156 prefix lines (S0-S7pre, S1 57/57) and all 26 wave-3 branch
+judgments with their certificate lines are byte-identical.
+
+New branch rows (W lines):
+
+- pos(823021,1537): classes 1296, DEAD 486, live 720, hardFpp 438,
+  D2 38, boundD3 400, pl 36, census 6/6/0/**24**, unreal 684, maxlam
+  136,920,706, maxwin 273,841,554, unres=0, constr 1 / skip 35,
+  diffAlg 0/0. Cycle census (16 distinct cycles, 1,643M walked steps):
+  68,463,905 / 68,447,753 x2 / 68,455,683 / 136,901,240 x2 /
+  136,912,406 (events=1) / 136,888,438 / 68,471,761 x2 / 68,451,643 /
+  68,452,747 / 136,918,474 / 136,915,356 x2 / 136,920,706. The
+  walk-then-judge design OOMed at 13 cycles; the streaming design
+  judged all 16 with peak RSS ~48 MB.
+- pos(45901,40933): classes 858, DEAD 234, live 576, hardFpp 284,
+  D2 12, boundD3 272, pl 90, census 22/22/2/**44**, unreal 486, maxlam
+  171,635,414, maxwin 343,270,970, unres=0, constr 3 / skip 87,
+  diffAlg 0/0. Cycle census (4 distinct cycles, 515M walked steps):
+  85,790,663 / 85,811,263 / 171,635,414 (events=1) / 171,591,032.
+  One neither-class construction within the 25k firstPrimHit cap:
+  class#416, g=3, z=46992144606375075,
+  alpha=9481384180055859555143593870074221486666607148649905155,
+  gamma=1679661652191800918577617095395607598329852193 (fph=37, 55
+  digits; Pell/gcd/congruence/aL checks verified in-run).
+
+neither-orbit (class-level) bound: 13368 -> **12764** = 412 + 730
+exact neither (wave-3 662 + 68 new) + kept boundD3 11622 on the 10
+remaining unjudged out-of-scope branches. S3 asserts remaining == 11622
+(arithmetic: 20020 - 8398, independently summed from
+data/out-of-scope-38-branches.jsonl).
+
+### Scope and status after wave-4
+
+- Wave-4 covers 28 of 38 out-of-scope branches; 10 remain unjudged
+  (kept boundD3 11622): the measurement timeout pos(2062141,205)
+  (boundD3 2144) and 9 unmeasured branches (largest boundD3:
+  pos(2026009,53353) 3216, pos(471745,99793) 2144,
+  neg(1338397,1020548) 1770). Branches whose period exceeds the 400M
+  walk cap need a constructive e16 design rather than more walking.
+- 11x11 empty-board outcome: UNKNOWN. This kit changes no verdict;
+  verdicts are NOT consumed; WIN/LOSS adjudication is chain-owner-only.
+  pn/dn and solved counts are not distances or outcomes.
+- check.py/build.py not run (no repo checkout in this environment;
+  standing disclosure). Author computer unreachable this session.
+
+## Amendment 3 publication record (post-push fetch-back)
+
+Amendment 3 pushed in three commits (scripts; outputs+docs; K2039+session
+log). Post-push fetch-back re-downloads all amended/published files and
+verifies them byte-exact against the local staging copies; the verified
+record (commit ids, file count, re-hashes) is completed by the post-push
+commit, which also re-pins the MANIFEST README line.
