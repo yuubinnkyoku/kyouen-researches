@@ -1,0 +1,27 @@
+# e7 second-host re-exec: staging pin verification (zero-transcription)
+# Host: sandbox host 2 (non-mount), 2026-12-10 ~03:58Z, fetched from main @ c8777475
+# Transport: github_app.get_file_contents -> file_system.write_file, then
+# git blob SHA-1 recomputed locally and compared with the GitHub API blob sha.
+
+== e7 kit files staged from research/experiments/e7-hardneither-census-20261209 ==
+MANIFEST-sha256.txt              1e3f5f97ade612c9feea9dcbeb95975bec67566a  MATCH
+README.md                        ff0c9f86f3d8636076c64b4ed94a375cc124dd98  MATCH
+scripts/e7_hardneither_census.js 952e773e75c54d53f31842fa3cec396c77abb239  MATCH
+output/run1/e7.log               16a3a592b5b6571e26df1bbd57d8a31752f2b7a7  MATCH
+output/run2/e7.log               16a3a592b5b6571e26df1bbd57d8a31752f2b7a7  MATCH
+git-blob SHA-1: 5/5 MATCH
+
+== published kit MANIFEST cross-check (staged bytes) ==
+scripts/e7_hardneither_census.js  sha256 3192fa8025edfcad57a56e49120a441ad996947905f40616abab6e1037c73108  == MANIFEST pin
+README.md                         sha256 908c087ea402e922d3f0112869d64b144ea40cc5e09f32eaa6aafd04cc6fa177  == MANIFEST pin
+output/run1/e7.log                sha256 d633ef9d15359b43a77e62ae55fd5728266a605c1e5b1d1bca566ead944921d4  == MANIFEST pin
+output/run2/e7.log                sha256 d633ef9d15359b43a77e62ae55fd5728266a605c1e5b1d1bca566ead944921d4  == MANIFEST pin
+
+== dependency inputs (staged and pinned for the e4/e5/e6 re-execs, same bytes) ==
+e3 kit: 7 files git-blob 7/7 MATCH, sha256 pins 7/7 MATCH
+e4 kit: output/run1/e4.log sha256 ab8eb2bd... git-blob 71c9f156... MATCH
+e5 kit: output/run1/e5.log sha256 50462d03... git-blob 3ba97e8f... MATCH
+The e7 S0 gate re-verified all 9 pins in-run on each execution
+(7 e3 files + e4.log + e5.log; log shows 9x "[PIN OK]").
+
+TOTAL: 5/5 kit git-blob MATCH + 9/9 in-run S0 pins OK
