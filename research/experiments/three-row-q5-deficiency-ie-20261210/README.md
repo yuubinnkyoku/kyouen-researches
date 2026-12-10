@@ -155,6 +155,21 @@ t を持ち(p ≤ m/100 で t*−t₋ ≥ 2p)、各テンプレート ≥ m/2 �
 すべてこの帯の内部。残課題は log 因子の除去(供給 Θ(m) 予想・
 Selberg–Delange が予想経路)。
 
+## δ₂ 支配と δ/δ₁ → 1(K2048・紙証明つき・output/s2_asymptotics_verification.json で機械検証)
+
+**S2[t≤2] = o(S2[t=4])**(無条件): 原子対の点_incidence 上界
+(点/点対を通る円 ≤ 6·テンプレート数 = O(m log²m)・Σa_p = 5N₅・
+Σa_pq = 10N₅ より t≥1 共有点対 ≤ O(m³ log⁴m)・t=0 対 ≤ C(N₅,2))と
+分子上界 m^{2+t} から S2[t=0,1,2] ≤ O(m⁶,m⁶,m⁷)·log⁴m。
+一方 S2[t=4] = 15·N₆·C(m−2,2)³ ≥ Ω(m⁸/log m)(K2047)。
+ゆえに **δ₂ = 15·N₆·C(m−2,2)³/D·(1+o(1)) = m^{−4+o(1)}**・
+**δ₂/δ₁ ≤ (1+o(1))·2.5·C(m−2,2)/C(m−1,3) ~ 7.5/m → 0**・
+Bonferroni 下側から **δ/δ₁ → 1・δ = m^{−3+o(1)}(両側・無条件)**。
+機械検証: 原子対モデルが m=20/30/45 で出版 pairs/S2 と完全一致
+(独立実装)・incidence 恒等式・分子上界 3.6M 対違反 0・
+有限境界 δ₂/δ₁ ≤ 2.5·C(m−2,2)/C(m−1,3)+S2[t≤2]/(6N₆C²C₃) が
+m=4..45 全点成立(m=45: 0.1634 ≤ 0.1748)。
+
 ## 構成的下界(紙証明つき・output/constructive_family_verification.json で機械検証)
 
 **多項式族**: 各整数 t ≥ 3 に対し
@@ -192,8 +207,9 @@ d·e(d ≤ e)ごとに X=(e−d)/2, V=(e+d)/2, U=X+Y, W=X−Y と完全に
 - 本キットは δ₁・δ₂ の厳密値と構造恒等式・有限 Bonferroni 検査が主張。
   δ(m) 自体の値は m=4..20 での Bonferroni 包含検査のみ(δ の閉形式ではない)。
 - δ(m) = O(log²m/m³) は無条件の定理(K2044・紙証明)。
-- N₅ = m^{2±o(1)}・δ₁ = m^{−3+o(1)} は無条件(K2047 下界と K2044 上界の挟撃)。
-  Θ(1/m³) 等の log なし版は引き続き予想。
+- N₅ = m^{2±o(1)}・δ₁ = m^{−3+o(1)}・δ = m^{−3+o(1)}・δ₂ = m^{−4+o(1)}・
+  δ₂/δ₁ → 0・δ/δ₁ → 1 はすべて無条件(K2044 上界+K2047 下界+K2048 支配)。
+  定数付き Θ(1/m³) 等の log なし版は引き続き予想。
 - N₅ = Θ(m²)・δ₁ = Θ(1/m³)・δ/δ₁ → 1 はいずれも経験的・条件付き予想
   (log なしの確定は残課題。下界の最良構成値は素数 s 族 Ω(m²/log m))。
 - 単調性は m=4..60 の有限機械検査(全称証明ではない)。
@@ -215,6 +231,8 @@ python3 scripts/verify_complete_parametrization.py
 python3 scripts/verify_supply_bound.py catalogs_q5_ext.json output/ie_summary_table.json
 # 素数 s 族下界の構成要素検証(公式・単射・成長 m≤20000・各素数補題)
 python3 scripts/verify_prime_family.py catalogs_q5_ext.json
+# δ₂ 支配の構成要素検証(原子対モデル再現・incidence・分子上界・有限境界)
+python3 scripts/verify_s2_asymptotics.py catalogs_q5_ext.json output/ie_q5_m4_45_final_run1.json
 # IE 分解(2走・ftable は m=4..19 公表値 + m=20 新規値)
 node scripts/deficiency_q5.js catalogs_q5_ext.json 4,5,...,45 --ftable output/ftable_m4_19.json
 ```
