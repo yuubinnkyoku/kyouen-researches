@@ -1,6 +1,6 @@
 ---
 id: K2039
-title: "e15 機械検証: out-of-scope 38分岐へのBigInt共有周期代数CF判定機 — wave-3 26分岐を完全判定 (21,897類・unres=0)、neither-orbit 上界 20,432 → 13,368"
+title: "e15 機械検証: out-of-scope 38分岐へのBigInt共有周期代数CF判定機 — wave-4 28分岐を完全判定 (24,051類・unres=0・streaming 判定)、neither-orbit 上界 20,432 → 12,764"
 kind: computation
 status: computed
 topics: [geometry, verification]
@@ -114,7 +114,51 @@ wave-1 68 と合わせ 386)。旧 OOM 分岐 neg(252601,127513) は 6周期
   pos(2026009,53353) bd3=3,216)。周期が cap を超える分岐は歩行ではなく
   構成的 e16 設計が必要。
 
+## amendment 3: wave-4（streaming 判定で残る2つの測定済み大λ分岐を判定）
+
+- **streaming 設計の実装と回帰ゲート**: 出版 wave-3 script（walk-then-judge:
+  全周期のスナップショット O(Σλ/1024) を判定まで一括保持）は
+  pos(823021,1537) で 13 周期完走（1,163M 歩）後に V8 heap ~528MB で OOM
+  した。wave-4 は周期ウォーク完了ごとにその周期のグループの類を即時判定
+  （judgeOne・類ごとの判定ロジックは出版版と同一）して周期オブジェクトを
+  解放する `e15_main_stream.js` に差し替え、ピークメモリを
+  O(max λ/1024)（λ=171.6M で ~65-80MB）に限定した。出力等価性は
+  「W 行の集計量は類順非依存の和・max・(fph,i) 全順序ソート」から成り、
+  **回帰ゲートで機械検証**: e15w4_gate.js（出版 wave-3 sections・26分岐）
+  の stdout が出版 run5（768d8369・55,936B）と byte-identical。
+  make_e15w4.py は4つの sha256 pin（e11 41291ee2・e13 118281a6・
+  e15_block 8bb8b321・e15_sections 62f8a7f1・splice 境界 line 382 assert）
+  から e15w4_gate.js / e15w4_wave4.js を再生成する。出版ファイル
+  （e15_main.js・make_e15.py）は不変で run5/run6 の再現性は保持される。
+- **wave-4 新規2分岐の確定値**: pos(823021,1537) classes 1,296・boundD3 400・
+  pl 36・census 6/6/0/**neither 24**・unreal 684・maxlam 136,920,706・
+  unres=0・constr 1/skip 35・**16 周期**（68.4M×8 + 136.9M×8 = 1,643M 歩・
+  旧設計は13周期で OOM・streaming で全判定・RSS ~48MB・events は
+  136,912,406 の1周期のみ=1 で他は 0）。pos(45901,40933) classes 858・
+  boundD3 272・pl 90・census 22/22/2/**neither 44**・unreal 486・
+  maxlam 171,635,414・unres=0・constr 3/skip 87・**4 周期**
+  （85.8M×2 + 171.6M×2 = 515M 歩）。neither 構成点証明書 1 件:
+  class#416・g=3・z=46992144606375075・
+  alpha=9481384180055859555143593870074221486666607148649905155・
+  gamma=1679661652191800918577617095395607598329852193（fph=37・55 桁・
+  Pell/gcd/合同/aL の4機械内チェック PASS）。
+- **上界**: neither-orbit（クラスレベル）上界 13,368 → **12,764**
+  （= 412 + 730 exact neither（wave-3 662 + 新規 68）+ kept boundD3 11,622・
+  未判定10分岐）。S3 は remaining == 11,622（= 20,020 − 8,398）を assert。
+  run7 == run8 byte-identical（sha256 5fcecbdfd12b5e7ef8fddfcad55947e2ee2e66a495156708015dfb20d2210a8f・56,638B・exit 0×2・
+  E15_TOTAL_BAD=0・~38分/走）で run5 との差は設計どおり 9 行のみ
+  （S2 ヘッダ・新 W 行 2・証明書行 1・S3 要約 2）。
+- **残り未判定**: 10分岐（kept boundD3 11,622）= 計測 timeout 1
+  （pos(2062141,205)・bd3 2,144）+ 未測定 9（最大 pos(2026009,53353)
+  bd3 3,216・pos(471745,99793) 2,144・neg(1338397,1020548) 1,770）。
+  周期が walk cap 400M を超える分岐は歩行でなく構成的 e16 設計が必要。
+
 エピステミック状態: 11×11 空盤は UNKNOWN のまま。verdicts 不消費・
 WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行 (repo checkout
 なし・慣例開示)・K2039 は仮番号・パソコン到達不可 (scheduled task 実行)。
-未判定は out-of-scope 12分岐 (kept boundD3 12,294)。
+未判定は out-of-scope 10分岐 (kept boundD3 11,622)。
+
+エピステミック状態: 11×11 空盤は UNKNOWN のまま。verdicts 不消費・
+WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行 (repo checkout
+なし・慣例開示)・K2039 は仮番号・パソコン到達不可 (scheduled task 実行)。
+未判定は out-of-scope 10分岐 (kept boundD3 11,622)。
