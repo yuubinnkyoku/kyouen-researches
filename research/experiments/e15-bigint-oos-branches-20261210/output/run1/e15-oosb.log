@@ -1,0 +1,106 @@
+=== S0: input pins ===
+branches_110.txt sha256=e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6 [PIN OK]
+e10.log sha256=b464a9b955c6d8016d7ea5456252e8be9e9a3249c3f7da7aefab0e76cc2ea2f8 [PIN OK]
+e3_analysis.log sha256=92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430 [PIN OK]
+e3_search-1.log sha256=f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf [PIN OK]
+e3_search-2.log sha256=e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4 [PIN OK]
+e3_search-3.log sha256=e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec [PIN OK]
+e3_search-4.log sha256=afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae [PIN OK]
+e3_search-5.log sha256=d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e [PIN OK]
+=== S1: branch table (110) ===
+branches parsed: 110
+gcd(C,pq)=1: 110/110
+candidates: 95
+e10.log parsed: S8 rows=95 S14 deltas=44 S14 bounds=44
+points parsed: 412 (main=180 flip=180 both=48 neither=4 beyond=4)
+=== S2: prime classification + closed forms (bound product) ===
+=== S3: full class enumeration + type/hard classification (vs e10 S8) ===
+=== S4: core lock DEAD3 + bound sharpening ===
+bound match vs e10 S8: 95/95; DEAD 95/95; MIXED 95/95; hardF 95/95; hardFprime 95/95; hardFpp 95/95
+total classes enumerated: 117170 (e10: 117170); DEAD=37974 MIXED=44254 hardF=16646 hardFprime=26422 hardFpp=39390 (e10: 39390)
+DEAD2 (j2=t all types): 6054 (e10: 6054); DEAD2 in hardFpp: 1458 (e10: 1458)
+product structure check (lockOK = total*surv/heavy): 60/60
+--- DEAD3 (core lock) per heavy branch ---
+branches with heavy core: 20
+  pos(37,1) heavy=[5^2] hardFpp=72 D2=0 D3=60 bound 72 -> 12
+  neg(101,52) heavy=[5^2] hardFpp=108 D2=0 D3=90 bound 108 -> 18
+  pos(554,109) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(577,145) heavy=[17^2] hardFpp=1296 D2=0 D3=1224 bound 1296 -> 72
+  pos(5473,1) heavy=[5^2] hardFpp=1716 D2=36 D3=1430 bound 1680 -> 280
+  pos(1109,857) heavy=[5^2] hardFpp=564 D2=36 D3=470 bound 528 -> 88
+  pos(1465,2) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+  pos(53954,5017) heavy=[2^2(2),5^2] hardFpp=36 D2=0 D3=32 bound 36 -> 4
+  pos(1018,101) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(21865,3074) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+  pos(2957,10) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  neg(252601,127513) heavy=[5^2] hardFpp=360 D2=72 D3=300 bound 288 -> 48
+  pos(9962,6997) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  neg(17305348,12046613) heavy=[41^2] hardFpp=4788 D2=0 D3=4674 bound 4788 -> 114
+  neg(244,197) heavy=[5^2] hardFpp=216 D2=0 D3=180 bound 216 -> 36
+  pos(301729,60817) heavy=[5^2] hardFpp=5604 D2=228 D3=4670 bound 5376 -> 896
+  pos(121138,35369) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(8875105,825266) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+  pos(8753,850) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(46705,24578) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+Delta3 total (hardFpp & lock-violating): 13190
+global neither bound: 37932 -> 24742 (D2 bound minus D3; overlap with DEAD2 excluded in per-branch boundD3)
+global neither bound (exact, per-branch boundD3 sum): 25052
+live classes: 73142 -> 45692 (non-DEAD, j2!=t, lock-OK)
+=== S5: point-level verification (412 points) ===
+points: 412/412 processed; z^2==D mod M: 412; core-lock violations: 0 (expect 0)
+neither->MIXED: 4/4 (all neither pts must be MIXED)
+realizedHardFpp (hardFpp classes confirmed neither) match vs e10 S8: 95/95
+cross-tab cls x type (hardF/hardFprime/hardFpp = MIXED with all-E-hard / each-side-E-hard / each-side-cap-hard):
+  flip: PURE=132 MIXED=48 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+  main: PURE=132 MIXED=48 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+  both: PURE=48 MIXED=0 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+  neither: PURE=0 MIXED=4 DEAD=0 hardF=4 hardFprime=4 hardFpp=4
+=== S5b: representative census points (e2 census, all main-valid) ===
+rep points: 95/95; lock violations 0; j2=t 0 (expect 0)
+rep cross-tab: PURE=71 MIXED=24 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+hardFpp classes confirmed realized (main/flip/both window+rep pts): 0 on 0 branches
+realized MIXED points by cls: [["flip",48],["main",48]]
+note: realized MIXED pts (window main/flip) = 96; both-MIXED = 0; rep-MIXED = 24; all avoid hardF/hardFprime/hardFpp (soft-forcing connection: realized 2-unit pts sit at j2=t-1)
+=== S6: E11 summary ===
+inputs: 8 files, all sha256 PIN OK
+census reproduction: bound/DEAD/MIXED/hardF/hardFprime/hardFpp 95/95 each; classes 117170; hardFpp 39390; DEAD2 1458
+core lock (DEAD3): heavy-core branches 20; Delta3 = 13190 hardFpp classes unrealizable
+neither-orbit bound: 37932 -> 25052 (Delta 12880)
+neither-orbit bound (DEAD4: minus window-confirmed realized hardFpp): 25052 (confirmed realized 0 on 0 branches)
+live-class bound: 73142 -> 45692
+point-level: 412 points, core lock holds on all realized points (violations 0)
+E11_TOTAL_BAD=0
+=== S7 (E13): constructive points + independent CF principal machine ===
+e12.log sha256=f13a903ad1a6680bfc3f244f585bcc673115e76cad4818ed27758975d955b37d [PIN OK]
+e12.log parsed: branch rows=57, known-point details=10
+=== S15 (E15): BigInt CF machine — out-of-scope 38 branches, boundD3 sharpening ===
+=== S15c: out-of-scope (4*Delta-prime >= 2^53) 38 branches — BigInt CF judgment ===
+S15c judged set: fixed list, 18 branches (probe/lams-justified, see README)
+S15c mode oosb: bound-targeted — only live∧hardFpp classes are judged (census main/flip/both of out-of-scope branches NOT judged this run)
+  OUT pos(11629,1369) classes=1782 live=1152 liveHFpp=688 judged=688 | pl=110 neither=110 main=0 flip=0 both=0 unreal=578 | maxlam=3427390 maxwin=6854922 unres=0 (bound kept 0)
+  OUT pos(53353,1405) classes=1782 live=1152 liveHFpp=688 judged=688 | pl=4 neither=4 main=0 flip=0 both=0 unreal=684 | maxlam=1314868 maxwin=2629879 unres=0 (bound kept 0)
+  OUT neg(36037,18721) classes=135 live=108 liveHFpp=48 judged=48 | pl=0 neither=0 main=0 flip=0 both=0 unreal=48 | maxlam=1313790 maxwin=2627717 unres=0 (bound kept 0)
+  OUT neg(67076,46693) classes=144 live=90 liveHFpp=18 judged=18 | pl=0 neither=0 main=0 flip=0 both=0 unreal=18 | maxlam=827164 maxwin=1654460 unres=0 (bound kept 0)
+  OUT pos(53954,5017) classes=162 live=18 liveHFpp=4 judged=4 | pl=0 neither=0 main=0 flip=0 both=0 unreal=4 | maxlam=681414 maxwin=1362967 unres=0 (bound kept 0)
+  OUT neg(128644,98093) classes=1296 live=810 liveHFpp=486 judged=486 | pl=0 neither=0 main=0 flip=0 both=0 unreal=486 | maxlam=809376 maxwin=1618890 unres=0 (bound kept 0)
+  OUT neg(8465,8356) classes=594 live=432 liveHFpp=204 judged=204 | pl=18 neither=18 main=0 flip=0 both=0 unreal=186 | maxlam=439764 maxwin=879666 unres=0 (bound kept 0)
+  OUT pos(28225,1261) classes=1296 live=720 liveHFpp=400 judged=400 | pl=6 neither=6 main=0 flip=0 both=0 unreal=394 | maxlam=339820 maxwin=679780 unres=0 (bound kept 0)
+  OUT neg(33973,17876) classes=432 live=270 liveHFpp=114 judged=114 | pl=0 neither=0 main=0 flip=0 both=0 unreal=114 | maxlam=20 maxwin=180 unres=0 (bound kept 0)
+  OUT pos(21865,3074) classes=81 live=54 liveHFpp=24 judged=24 | pl=0 neither=0 main=0 flip=0 both=0 unreal=24 | maxlam=24 maxwin=191 unres=0 (bound kept 0)
+  OUT neg(46804,28013) classes=594 live=432 liveHFpp=204 judged=204 | pl=0 neither=0 main=0 flip=0 both=0 unreal=204 | maxlam=32 maxwin=204 unres=0 (bound kept 0)
+  OUT neg(24373,12356) classes=1296 live=810 liveHFpp=486 judged=486 | pl=14 neither=14 main=0 flip=0 both=0 unreal=472 | maxlam=240124 maxwin=480385 unres=0 (bound kept 0)
+  OUT pos(9962,6997) classes=27 live=18 liveHFpp=4 judged=4 | pl=2 neither=2 main=0 flip=0 both=0 unreal=2 | maxlam=2272414 maxwin=4544962 unres=0 (bound kept 0)
+  OUT pos(10933,3265) classes=594 live=384 liveHFpp=160 judged=160 | pl=22 neither=22 main=0 flip=0 both=0 unreal=138 | maxlam=1464192 maxwin=2928520 unres=0 (bound kept 0)
+  OUT neg(13108,9113) classes=198 live=144 liveHFpp=36 judged=36 | pl=4 neither=4 main=0 flip=0 both=0 unreal=32 | maxlam=3550 maxwin=7238 unres=0 (bound kept 0)
+  OUT neg(10996,7877) classes=252 live=198 liveHFpp=54 judged=54 | pl=0 neither=0 main=0 flip=0 both=0 unreal=54 | maxlam=51436 maxwin=103008 unres=0 (bound kept 0)
+  OUT pos(121138,35369) classes=27 live=18 liveHFpp=4 judged=4 | pl=2 neither=2 main=0 flip=0 both=0 unreal=2 | maxlam=9902822 maxwin=19805788 unres=0 (bound kept 0)
+  OUT pos(46705,24578) classes=81 live=54 liveHFpp=24 judged=24 | pl=0 neither=0 main=0 flip=0 both=0 unreal=24 | maxlam=4907624 maxwin=9815386 unres=0 (bound kept 0)
+S15c: out-of-scope branches 18, classes 10773, live 6864, live-hardFpp 3646, judged 3646
+S15c: principal-live(judged) 182, unrealized(judged) 3464, neither=182 main=0 flip=0 both=0, unresolved 0
+=== S15d: global bound aggregation ===
+in-scope exact neither (e12/e13, reproduced in S15b): 412
+judged out-of-scope exact neither (this run): 182
+out-of-scope unresolved classes (bound kept): 0
+out-of-scope unjudged branches (bound kept as boundD3): 16374
+neither-orbit bound: 20432 (e12: exact 412 + boundD3 20020) -> 16968 (exact 594 + kept 16374) [judged portion: exact 182 + kept 0 of 3646]
+E15_TOTAL_BAD=0

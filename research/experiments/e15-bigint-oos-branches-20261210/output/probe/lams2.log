@@ -1,0 +1,116 @@
+=== S0: input pins ===
+branches_110.txt sha256=e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6 [PIN OK]
+e10.log sha256=b464a9b955c6d8016d7ea5456252e8be9e9a3249c3f7da7aefab0e76cc2ea2f8 [PIN OK]
+e3_analysis.log sha256=92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430 [PIN OK]
+e3_search-1.log sha256=f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf [PIN OK]
+e3_search-2.log sha256=e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4 [PIN OK]
+e3_search-3.log sha256=e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec [PIN OK]
+e3_search-4.log sha256=afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae [PIN OK]
+e3_search-5.log sha256=d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e [PIN OK]
+=== S1: branch table (110) ===
+branches parsed: 110
+gcd(C,pq)=1: 110/110
+candidates: 95
+e10.log parsed: S8 rows=95 S14 deltas=44 S14 bounds=44
+points parsed: 412 (main=180 flip=180 both=48 neither=4 beyond=4)
+=== S2: prime classification + closed forms (bound product) ===
+=== S3: full class enumeration + type/hard classification (vs e10 S8) ===
+=== S4: core lock DEAD3 + bound sharpening ===
+bound match vs e10 S8: 95/95; DEAD 95/95; MIXED 95/95; hardF 95/95; hardFprime 95/95; hardFpp 95/95
+total classes enumerated: 117170 (e10: 117170); DEAD=37974 MIXED=44254 hardF=16646 hardFprime=26422 hardFpp=39390 (e10: 39390)
+DEAD2 (j2=t all types): 6054 (e10: 6054); DEAD2 in hardFpp: 1458 (e10: 1458)
+product structure check (lockOK = total*surv/heavy): 60/60
+--- DEAD3 (core lock) per heavy branch ---
+branches with heavy core: 20
+  pos(37,1) heavy=[5^2] hardFpp=72 D2=0 D3=60 bound 72 -> 12
+  neg(101,52) heavy=[5^2] hardFpp=108 D2=0 D3=90 bound 108 -> 18
+  pos(554,109) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(577,145) heavy=[17^2] hardFpp=1296 D2=0 D3=1224 bound 1296 -> 72
+  pos(5473,1) heavy=[5^2] hardFpp=1716 D2=36 D3=1430 bound 1680 -> 280
+  pos(1109,857) heavy=[5^2] hardFpp=564 D2=36 D3=470 bound 528 -> 88
+  pos(1465,2) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+  pos(53954,5017) heavy=[2^2(2),5^2] hardFpp=36 D2=0 D3=32 bound 36 -> 4
+  pos(1018,101) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(21865,3074) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+  pos(2957,10) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  neg(252601,127513) heavy=[5^2] hardFpp=360 D2=72 D3=300 bound 288 -> 48
+  pos(9962,6997) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  neg(17305348,12046613) heavy=[41^2] hardFpp=4788 D2=0 D3=4674 bound 4788 -> 114
+  neg(244,197) heavy=[5^2] hardFpp=216 D2=0 D3=180 bound 216 -> 36
+  pos(301729,60817) heavy=[5^2] hardFpp=5604 D2=228 D3=4670 bound 5376 -> 896
+  pos(121138,35369) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(8875105,825266) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+  pos(8753,850) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(46705,24578) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+Delta3 total (hardFpp & lock-violating): 13190
+global neither bound: 37932 -> 24742 (D2 bound minus D3; overlap with DEAD2 excluded in per-branch boundD3)
+global neither bound (exact, per-branch boundD3 sum): 25052
+live classes: 73142 -> 45692 (non-DEAD, j2!=t, lock-OK)
+=== S5: point-level verification (412 points) ===
+points: 412/412 processed; z^2==D mod M: 412; core-lock violations: 0 (expect 0)
+neither->MIXED: 4/4 (all neither pts must be MIXED)
+realizedHardFpp (hardFpp classes confirmed neither) match vs e10 S8: 95/95
+cross-tab cls x type (hardF/hardFprime/hardFpp = MIXED with all-E-hard / each-side-E-hard / each-side-cap-hard):
+  flip: PURE=132 MIXED=48 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+  main: PURE=132 MIXED=48 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+  both: PURE=48 MIXED=0 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+  neither: PURE=0 MIXED=4 DEAD=0 hardF=4 hardFprime=4 hardFpp=4
+=== S5b: representative census points (e2 census, all main-valid) ===
+rep points: 95/95; lock violations 0; j2=t 0 (expect 0)
+rep cross-tab: PURE=71 MIXED=24 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+hardFpp classes confirmed realized (main/flip/both window+rep pts): 0 on 0 branches
+realized MIXED points by cls: [["flip",48],["main",48]]
+note: realized MIXED pts (window main/flip) = 96; both-MIXED = 0; rep-MIXED = 24; all avoid hardF/hardFprime/hardFpp (soft-forcing connection: realized 2-unit pts sit at j2=t-1)
+=== S6: E11 summary ===
+inputs: 8 files, all sha256 PIN OK
+census reproduction: bound/DEAD/MIXED/hardF/hardFprime/hardFpp 95/95 each; classes 117170; hardFpp 39390; DEAD2 1458
+core lock (DEAD3): heavy-core branches 20; Delta3 = 13190 hardFpp classes unrealizable
+neither-orbit bound: 37932 -> 25052 (Delta 12880)
+neither-orbit bound (DEAD4: minus window-confirmed realized hardFpp): 25052 (confirmed realized 0 on 0 branches)
+live-class bound: 73142 -> 45692
+point-level: 412 points, core lock holds on all realized points (violations 0)
+E11_TOTAL_BAD=0
+=== S7 (E13): constructive points + independent CF principal machine ===
+e12.log sha256=f13a903ad1a6680bfc3f244f585bcc673115e76cad4818ed27758975d955b37d [PIN OK]
+e12.log parsed: branch rows=57, known-point details=10
+=== S15-lams: out-of-scope 38 branches first-live lambda sizing, cap 60,000,000 ===
+  pos(11629,1369) Dbits=53 firstLive g=3 z=1207026082986753 lam=1714053 mu=1 principal=false ms=321
+  pos(53353,1405) Dbits=59 firstLive g=3 z=2958480440594756769 lam=1310990 mu=1 principal=false ms=180
+  neg(36037,18721) Dbits=56 firstLive g=1 z=262226822984083625 lam=1313152 mu=1 principal=false ms=177
+  neg(67076,46693) Dbits=63 firstLive g=3 z=2328737648645278200 lam=826558 mu=1 principal=false ms=76
+  pos(53954,5017) Dbits=61 firstLive g=1 z=28841116532184961800 lam=681414 mu=1 principal=false ms=125
+  neg(128644,98093) Dbits=67 firstLive g=3 z=111464850639216728460 lam=809240 mu=1 principal=false ms=254
+  neg(286117,199172) Dbits=72 firstLive g=3 z=527492563293012501972 lam=11544490 mu=1 principal=false ms=2809
+  neg(8465,8356) Dbits=53 firstLive g=3 z=612927534736344 lam=439390 mu=1 principal=false ms=97
+  pos(28225,1261) Dbits=56 firstLive g=3 z=137373850442122185 lam=339654 mu=1 principal=false ms=80
+  neg(33973,17876) Dbits=56 firstLive g=3 z=6898045856130480 lam=14 mu=1 principal=false ms=0
+  pos(21865,3074) Dbits=57 firstLive g=1 z=771598059761506504 lam=12 mu=1 principal=false ms=0
+  neg(46804,28013) Dbits=60 firstLive g=3 z=512478493997027160 lam=16 mu=1 principal=false ms=0
+  pos(471745,99793) Dbits=75 firstLive g=3 z=10766390304769232512179 lam>60000000 UNRES(cycle) ms=13977
+  pos(313921,113797) Dbits=74 firstLive g=3 z=1116963311747168997345 lam>60000000 UNRES(cycle) ms=13860
+  neg(252601,127513) Dbits=65 firstLive g=1 z=22055787041515322225 lam=15615648 mu=1 principal=false ms=3991
+  pos(2026009,53353) Dbits=80 firstLive g=3 z=2918528770755 lam>60000000 UNRES(cycle) ms=15174
+  neg(1338397,1020548) Dbits=81 firstLive g=3 z=826200072153560992788768 lam>60000000 UNRES(cycle) ms=16469
+  neg(142297,72164) Dbits=62 firstLive g=3 z=3438846992918350920 lam=8177694 mu=1 principal=false ms=1919
+  neg(24373,12356) Dbits=52 firstLive g=3 z=68484724763340 lam=238952 mu=1 principal=false ms=56
+  pos(9962,6997) Dbits=56 firstLive g=1 z=9449387248969992 lam=2272414 mu=1 principal=true ms=488
+  pos(10933,3265) Dbits=54 firstLive g=3 z=5614834382803425 lam=1460274 mu=1 principal=true ms=332
+  neg(13108,9113) Dbits=54 firstLive g=3 z=5711482335636876 lam=3550 mu=1 principal=false ms=3
+  neg(10996,7877) Dbits=53 firstLive g=3 z=4471216481952480 lam=51354 mu=1 principal=false ms=11
+  pos(48281,11237) Dbits=62 firstLive g=3 z=726850557549303465 lam=26869038 mu=1 principal=false ms=5804
+  neg(54793,38132) Dbits=62 firstLive g=3 z=2671368272615720028 lam=3979950 mu=1 principal=false ms=1017
+  pos(43165,397) Dbits=56 firstLive g=3 z=1270810731 lam=4746006 mu=0 principal=false ms=1019
+  neg(2992580,1533781) Dbits=81 firstLive g=3 z=184241466231695720736456 lam>60000000 UNRES(cycle) ms=14496
+  pos(247253,18833) Dbits=70 firstLive g=3 z=529945774886581772097 lam>60000000 UNRES(cycle) ms=13991
+  neg(17305348,12046613) Dbits=95 firstLive g=3 z=23350067588406144549965456712 lam>60000000 UNRES(cycle) ms=14977
+  pos(823021,1537) Dbits=71 firstLive g=3 z=165838482653498781777705 lam>60000000 UNRES(cycle) ms=13835
+  pos(301729,60817) Dbits=73 firstLive g=3 z=1209049009801376445075 lam=14105069 mu=1 principal=false ms=3537
+  pos(2062141,205) Dbits=72 firstLive g=3 z=1339557108357833304943755 lam>60000000 UNRES(cycle) ms=14121
+  pos(121138,35369) Dbits=68 firstLive g=1 z=653160564711224736040 lam=9902822 mu=1 principal=true ms=2094
+  pos(8875105,825266) Dbits=91 firstLive g=1 z=21115991483970562726951714824 lam>60000000 UNRES(cycle) ms=14093
+  pos(67405,17077) Dbits=64 firstLive g=3 z=7235434310833638291 lam=5555295 mu=1 principal=false ms=1196
+  pos(46705,24578) Dbits=64 firstLive g=1 z=9229403135588851176 lam=4906172 mu=1 principal=false ms=1100
+  pos(45901,40933) Dbits=65 firstLive g=3 z=5653050915 lam>60000000 UNRES(cycle) ms=13758
+  pos(639097,575521) Dbits=81 firstLive g=3 z=496766562010335057675 lam>60000000 UNRES(cycle) ms=12772
+S15-lams: resolved 26, unresolved-at-60M 12
+E15_TOTAL_BAD=0
