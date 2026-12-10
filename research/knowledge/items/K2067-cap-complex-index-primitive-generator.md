@@ -33,6 +33,9 @@ relations:
 - type: related
   target: K2061
   note: "M のリンクが球面ホモトピー型であること。M が CP³ と同型でない可能性を残す撹乱要因は奇次数の torsion のみ。"
+- type: related
+  target: K2073
+  note: "双対盤 Δ(Q(4,3)) は同じ 40 点・同じ SRG パラメータ (40,12,2,4) をもちながら単一次数の wedge で、CP³ 型の環も次数 1 の写像ももたない。本項の次数 -1 の写像と CP³ 型の β は W(3,3) の点側に固有であり、双対性で保たれない。本項の主張はその限りで読む。"
 artifacts:
 - path: research/experiments/cap-complex-index-20261210/lattice.py
   role: solver
