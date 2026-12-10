@@ -15,7 +15,15 @@ M(t) = max(cos t, sin t). Hence
        = 0                        (u >= 1).
 
 Predicted A(m)/m -> (5/8)*G. The script (a) computes G numerically,
-(b) brute-force verifies A/S_V -> G on all solutions with V <= 20000.
+(b) brute-force verifies A/S_V -> G on all solutions with V <= 20000,
+(c) checks the closed form G = (2*sqrt(2)/pi)*asinh(1) (paper proof:
+substitute w = 1/(sqrt(2)u), integrate by parts with
+int arccos(w)/w^2 dw = -arccos(w)/w + arsech(w), giving
+J = int_{1/sqrt2}^1 arccos(1/(sqrt2 u)) du = pi/4 - asinh(1)/sqrt(2)
+and G = 1 - (4/pi)J), and (d) checks the identity
+(5/8)G = (5*sqrt(2)/(4*pi))*asinh(1) = c* (the equidistribution
+conjecture constant of K2051/K2052, where c* = (5/pi)I with
+I = (sqrt(2)/4)asinh(1)).
 """
 import math
 
@@ -27,8 +35,14 @@ def g(u):
 def main():
     N = 4000000
     G = sum(g((i + 0.5) / N) for i in range(N)) / N
-    print("G = int_0^1 g =", round(G, 6))
-    print("predicted A(m)/m = 5/8 * G =", round(0.625 * G, 6))
+    G_closed = (2 * math.sqrt(2) / math.pi) * math.asinh(1)
+    cstar = (5 * math.sqrt(2) / (4 * math.pi)) * math.asinh(1)
+    print("G = int_0^1 g =", round(G, 10))
+    print("G closed form (2*sqrt2/pi)*asinh(1) =", round(G_closed, 10),
+          "diff =", abs(G - G_closed))
+    print("predicted A(m)/m = 5/8 * G =", round(0.625 * G, 8))
+    print("c* = (5*sqrt2/(4pi))*asinh(1) =", round(cstar, 8),
+          "identity |5G/8 - c*| =", abs(0.625 * G - cstar))
     L = 20000
     sols = []
     for V in range(1, L + 1):

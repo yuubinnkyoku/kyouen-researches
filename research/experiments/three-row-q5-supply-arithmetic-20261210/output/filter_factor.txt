@@ -1,5 +1,7 @@
-G = int_0^1 g = 0.793515
-predicted A(m)/m = 5/8 * G = 0.495947
+G = int_0^1 g = 0.793515021
+G closed form (2*sqrt2/pi)*asinh(1) = 0.793515021 diff = 2.3667956483564012e-11
+predicted A(m)/m = 5/8 * G = 0.49594689
+c* = (5*sqrt2/(4pi))*asinh(1) = 0.49594689 identity |5G/8 - c*| = 1.4792500557803123e-11
 solutions with V <= 20000 : 12424
 m-1=1000: A=494 S_V=622 A/S_V=0.7942 A/m=0.4935
 m-1=2000: A=984 S_V=1246 A/S_V=0.7897 A/m=0.4918

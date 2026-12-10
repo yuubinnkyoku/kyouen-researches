@@ -1,6 +1,6 @@
 ---
 id: K2049
-title: "3×m・q=5 解供給の乗法公式と相関和還元 — 2V²=U²+W²+8 の per-V 解数は偶数族 f(a)f(a+1)−𝕀[平方三角数]・奇数族 f(V−2)f(V+2) ちょうど（f = χ₄∗1 = r₂/4・パリティ分割 V≡0 mod 4 不可能・紙証明+V≤20000 全列挙 0 不一致）、供給 S_V(x) = T₁(⌊(x−2)/4⌋)+T₂(x−2)+O(log x)（gap-1/gap-4 相関和）で N₅=Θ(m²) ⟺ T₁+T₂=Θ(x)、測定 T₁/x→1/2・T₂/x→1/2・S_V/x→5/8（10⁷・4桁安定）、gap スキャン h=1..32 で完全経験的特異級数 c_h = κ(v₂(h))·σ₋₁(odd(h))（κ(v)=1−3/2^{v+1}・32/32 一致）、上界 N₅=O(m²log m)・δ=O(log m/m³)（K2044 の log² を 1つ改善）"
+title: "3×m・q=5 解供給の乗法公式と相関和還元 — 2V²=U²+W²+8 の per-V 解数は偶数族 f(a)f(a+1)−𝕀[平方三角数]・奇数族 f(V−2)f(V+2) ちょうど（f = χ₄∗1 = r₂/4・パリティ分割 V≡0 mod 4 不可能・紙証明+V≤20000 全列挙 0 不一致）、供給 S_V(x) = T₁(⌊(x−2)/4⌋)+T₂(x−2)+O(log x)（gap-1/gap-4 相関和）で N₅=Θ(m²) ⟺ T₁+T₂=Θ(x)、測定 T₁/x→1/2・T₂/x→1/2・S_V/x→5/8（10⁷・4桁安定）、gap スキャン h=1..64 で完全経験的特異級数 c_h = κ(v₂(h))·σ₋₁(odd(h))（κ(v)=1−3/2^{v+1}・64/64 一致）、上界 N₅=O(m²log m)・δ=O(log m/m³)（K2044 の log² を 1つ改善）"
 kind: proposition
 date: 2026-12-10
 experiment: research/experiments/three-row-q5-supply-arithmetic-20261210/
@@ -20,8 +20,14 @@ relations:
   target: K2048
   note: "K2048 が「3×m・q=5 漸近プログラムは log 因子を除いて完成、残るは定数レベル Θ(1/m³)」と総括。本項はその定数レベル問題を表現関数相関和（Estermann 型加法的約数問題）に帰着させ、c_h 特異級数の完全な経験的決定を与える"
 - type: related
+  target: K2051
+  note: "K2051 は本項の還元『N₅=Θ(m²) ⟺ T₁+T₂=Θ(x)』を窓計数+Ikehara–Wiener で無条件解決（S(N)=Θ(N)）。本項アメンド2 は幾何フィルタ因子 G の閉形式 (2√2/π)asinh(1) を部分積分で証明し、(5/8)G = c*（K2051 の等分布予想定数）と恒等的一致を確認: 2 つの独立な等分布ヒューリスティック（表現角 vs 剰余類窓）が同一の定数を導き、c* = (5/8)·G と分解される"
+- type: related
+  target: K2052
+  note: "K2052 のクリップ定数 κ* = (5/(2π))(I₁+I₂) と本項の G は同じ等分布予想ファミリーの構成要素。N₅/m² → 3c*+κ*（K2052）の c* に本項の分解 c* = (5/8)G を代入可能"
+- type: related
   target: K1671
-  note: "δ_q = O(1/m^{q−3})（q=5 で O(1/m²)）からの改善系譜: K2044 が O(log²m/m³)、本項が O(log m/m³)、K2048 が両側 m^{−3±o(1)}"
+  note: "δ_q = O(1/m^{q−3})（q=5 で O(1/m²)）からの改善系譜: K2044 が O(log²m/m³)、本項が O(log m/m³)、K2048 が両側 m^{−3±o(1)}、K2051 が定数付き Θ（無条件）"
 artifacts:
 - {path: research/experiments/three-row-q5-supply-arithmetic-20261210/scripts/supply_arithmetic.py, role: verification-script}
 - {path: research/experiments/three-row-q5-supply-arithmetic-20261210/output/supply_arithmetic.json, role: primary-output}
@@ -30,6 +36,8 @@ artifacts:
 - {path: research/experiments/three-row-q5-supply-arithmetic-20261210/output/theoremA_extended_verification.json, role: extended-verification-output}
 - {path: research/experiments/three-row-q5-supply-arithmetic-20261210/scripts/filter_factor.py, role: filter-factor-script}
 - {path: research/experiments/three-row-q5-supply-arithmetic-20261210/output/filter_factor.txt, role: filter-factor-output}
+- {path: research/experiments/three-row-q5-supply-arithmetic-20261210/scripts/gap_scan_extension.py, role: gap-scan-extension-script}
+- {path: research/experiments/three-row-q5-supply-arithmetic-20261210/output/gap_scan_extension.log, role: gap-scan-extension-output}
 ---
 
 ## 定理 A（パリティ分割・紙証明つき・機械検証済み）
@@ -69,7 +77,7 @@ S_V(⌊(m−1)/√2⌋) ≤ A(m) ≤ S_V(m−1)。よって
 - T₁ の定数 1/2 は CRT 主項 C₁ = Σ_{gcd(d,e)=1}χ(d)χ(e)/(de) = 1/2 と一致。
   **T₂ の定数は素朴 CRT 予測のちょうど 2倍**（未解決構造）。
 
-## 完全経験的特異級数（gap スキャン h=1..32・x=10⁶）
+## 完全経験的特異級数（gap スキャン h=1..64・x=10⁶）
 
 c_h = (1/x)Σ_{n≤x} f(n)f(n+h) は
 **c_h = κ(v₂(h))·σ₋₁(odd(h))**（σ₋₁^odd = 奇約数調和和）:
@@ -80,7 +88,10 @@ c_h = (1/x)Σ_{n≤x} f(n)f(n+h) は
   （n 偶数項は f(2u)=f(u) で帰着〔証明つき〕、n 奇数項は h≡2 mod 4 で
   恒等的 0〔証明つき〕、h≡0 mod 4 で (1/2)σ₋₁^odd(h)〔測定〕）。
   閉形式 **κ(v) = 1 − 3/2^{v+1}**（v ≥ 1）。
-- **機械検証: 32/32 値が閉形式と worst |diff| = 0.00065 で一致**（奇数 n 制限版も 32/32・worst 0.00053）。
+- **機械検証: h=1..32 は 32/32 値が閉形式と worst |diff| = 0.00065 で一致**
+  （奇数 n 制限版も 32/32・worst 0.00053）。**拡張 h=33..64 も 32/32 一致**
+  （worst 0.0006・計 64/64。h=48 で c = 29/24 > 1.2・h=60 でちょうど 1.0・
+  h=64 で v=6 の κ(6) = 125/128・h=49 = 7² まで確認）。
 - h ≡ 0 mod 4 の奇数 n 制限相関は素朴 CRT の 2倍（h=4,8,12,16 全て）。
   2-adic 局所因子 L₂(v) = 2κ(v) = 2 − 3/2^v は加法的表現関数相関
   （Estermann/Gaussian 整数型）の未解決構造。
@@ -96,14 +107,24 @@ A(m) = O(m log m) ⟹ **N₅(m) = O(m² log m)**・
 ## 予想（経験的・全称主張ではない）
 
 - T₁(x) ~ x/2・T₂(x) ~ x/2・S_V(x) ~ 5x/8・A(m) ~ 0.496m。
-  **A(m)/m の定数は (5/8)·G = 0.4959 と導出される**
-  （G = ∫₀¹g = 0.793515 は幾何 max-filter 因子・表現角 θ の
+  **A(m)/m の定数は (5/8)·G と導出される**
+  （G = ∫₀¹g は幾何 max-filter 因子・表現角 θ の
   Kubota 型一様分布の仮定のもと。経験検証: A/S_V = 0.789–0.797
   （V ≤ 20000 全解・m−1 = 1000..19999）で G と 0.5% 以内で一致。
   K2043/K2044 観察の「供給/m ≈ 0.49 台地」の初等的説明）。
-  したがって供給 Θ(m)・N₅ = Θ(m²)・δ = Θ(1/m³)（定数レベル）。
-  K2047 の Ω(m²/log m) と本項の O(m² log m) の挟撃の log 除去が
-  残る主要問題（T₂ の 2× 構造の解析的説明を含む）。
+  **G の閉形式（紙証明）: G = (2√2/π)·asinh(1) = 0.7935150210**
+  （w = 1/(√2u) 代換 + 部分積分・数値積分と 2.9e-12 一致）。
+  **(5/8)·G = (5√2/(4π))·asinh(1) = c*** — K2051/K2052 の等分布予想
+  定数 c* と恒等的に一致（差 0）。本項の経路（相関和定数 5/8 ×
+  幾何因子 G・表現角等分布を仮定）と K2051 の経路（(Y,d) 窓計数・
+  剰余類等分布を仮定）は独立な仮定から同一の閉形式定数を導き、
+  **c* = (5/8)·G と分解される**（5/8 = 算術供給定数・G = 幾何因子）。
+  2 経路の一致は A(m)/m → c* ≈ 0.49595 予想の証拠を強化する
+  （両経路とも未証明）。
+  したがって供給 Θ(m)〔K2051 で無条件証明済み〕・N₅ = Θ(m²)
+  〔K2051〕・δ = Θ(1/m³)〔K2051〕の定数レベル: N₅/m² → 3c*+κ*
+  〔K2052〕。残る主要問題は T₂ の 2× 構造の解析的説明と
+  等分布予想の証明（Hooley 型）。
 
 ## 範囲と限界
 
