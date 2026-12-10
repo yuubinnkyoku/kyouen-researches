@@ -25,6 +25,14 @@
    強制・2 鏡映/解）+ span 2 特殊 2 クラス。
    f′(m) = Σ_M n(s)(m−s) + Σ_O 2n(s)(m−s)（m=31..76 全点一致・
    f′/m² → 約 1.2）。全クラス族が Σ₁・Σ₃ で完全統一。
+10. **解密度の解析的定数（K2073）**: D(X) = #{(x,y,u): 1≤y<x,
+    x+y≤X, x²+y²+4=u²} に対し予想 D(X)/X →
+    **c = 5·asinh(1)/(4√2π) ≈ 0.2479734**。導出: d-スワップ
+    全単射（厳密）+ 窓積分 J′ = asinh(1)/(2√2)（厳密）+
+    Euler 積留数 C_odd = 1/π・C_all = 3/(2π)
+    （F_odd(s) = ζ(s)L(s,χ₄)ζ(2s)^{−1}(1+2^{−s})^{−1}・厳密）。
+    H(10⁷)/X = 0.247974 が c と 10⁻⁶ 一致。帰結:
+    C(m) ~ c·m²・T(2,1,2) ~ 20c·m² = 4.95947m²。
 
 ## ファイル
 
@@ -53,6 +61,9 @@
   （Type M/O の曲面方程式・per-U 計数）。
 - `scripts/fprime_enumerate2.js` — Type M/O の曲面列挙と
   クラス表照合・f′(m) 予測の fp 全点照合。
+- `scripts/density_analysis.js` — D(X) の d-スワップ厳密計数
+  （O(X log X)）と啓発和 H(X)・解析的定数 c の出力（K2073）。
+  D(20000) = 4949 は出版ファイルと byte-exact。
 - `scripts/verify_q4_delta3_fast.js` — repo 出版版（verbatim・重い
   δ₃ 検証器・m=31..35 実行用）。
 - `scripts/valdata.json` — m=4..30 出版 perProfile 抽出データ。
@@ -60,6 +71,8 @@
   タイムアウトで m=54 まで・identities 付き）。
 - `output/counter_55_100.log` — 構造カウンター m=55..100（JSONL・
   出版時点で実行中の部分を含む）。
+- `output/density_analysis.log` — D(X)・H(X) の X=10³..10⁷ ラダー
+  実行ログ（K2073・H/X → c = 0.2479734 の収束記録）。
 - `output/classes_30.json`, `classes_50.json`, `classes_54.json`,
   `classes_76.json` — per-クラス計数ダンプ（γ 表・再構成の根拠。
   classes_76.json は span 54..75 の曲面予測の直接検証に使用）。
@@ -82,6 +95,7 @@ node scripts/surface_unify.js               # 曲面統一（クラス表+T122�
 node scripts/growth_analysis.js            # N(X)・T122/m^2 成長則
 node scripts/fprime_surface.js            # f′ 族の型分解（130 クラス）
 node scripts/fprime_enumerate2.js       # f′(m) 予測と fp 全点照合
+XS=1000,20000,100000,1000000,10000000 node scripts/density_analysis.js # 密度定数（K2073）
 MMIN=31 MMAX=35 node scripts/verify_q4_delta3_fast.js # 重い δ₃（数時間）
 ```
 
@@ -94,5 +108,9 @@ MMIN=31 MMAX=35 node scripts/verify_q4_delta3_fast.js # 重い δ₃（数時間
 - 曲面統一: (1,2,2) クラス表 span≤53 ダンプ一致・T(1,2,2) は
   m=31..72 全点一致。m=73..100 は予測。
 - γ 表: m=30/50/54 検証済み。span>53 は未観測。
-- 密度 0.2475 は経験則（k≤20000）。N(X) ~ 1.05X・T122/m² → 5.2 も
-  経験則。解析的評価は未解決。
+- 解密度（K2073）: D(X)/X → c = 5·asinh(1)/(4√2π) ≈ 0.2479734 は
+  予想+強い数値検証（H(10⁷)/X = 0.247974・D(10⁷)/X = 0.247951。
+  全単射・Euler 積留数・窓積分は厳密）。C(m) ~ cm²・
+  T(2,1,2) ~ 4.95947m² はこの予想の帰結。旧経験則 0.2475・4.95
+  は中間スケールの値。N(X) ~ 1.05X・T122/m² → 5.2 は引き続き
+  経験則（未解決）。
