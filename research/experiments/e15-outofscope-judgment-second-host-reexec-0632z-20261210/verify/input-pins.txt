@@ -1,0 +1,60 @@
+Input pins: e15 out-of-scope judgment second-host re-exec (0632z, 2026-12-10)
+Zero-transcription staging from repo main; sha256 gates computed
+programmatically (no hand-copied hashes in the verification path).
+
+== e15 kit files staged from research/experiments/e15-outofscope-judgment-20261210 ==
+sha256 vs published MANIFEST: 10/10 MATCH
+  README.md                       ea315d6e79fb50bc2442d2e761f3d6e66e25c392f85e598ebe07da034a003f3d
+  scripts/make_e15.py             7d8c81d3d77736ca087e82a4fcc397b46085f07a7dfbfc6bf03c909076fcf871
+  scripts/e15_block.js            2732d994438dfba9c9c976bff422d45821f894dac0ecf1b4fd4cc92541054fa0
+  scripts/e15_main.js             b0bd788a26951fdf69c31ab75f34e66d87977f1cf85c8436421c015f2cf86140
+  scripts/e15_sections.js         f808cb8cfe80f8a344bc782efe54b7f5d38f8d99d0dd71c7a919e104870c0d9c
+  scripts/e15_outofscope_judgment.js  7275e961355ce9149875d89a03b22f3853b36eb37141162cf76cb7863a94545f
+  scripts/e11_corelock.js         41291ee2aea8cb81aeddaf4e016ad3d5770e5e92698fa336d6513085648093d8
+  scripts/e13_block.js            118281a65afed647b6333e639979b5b67a6ec707a8d8575ac36b846a5d0b16e7
+  data/out-of-scope-38-branches.jsonl  3508951e4f54f4bedd062a4ba8d0a10e4d4c8053394e964b25f1ca73153ddb99
+  data/lambda-measurements.jsonl  e3aac36735becba575c5ddba4fea2075c64fcb0ceebb070cc794136844c0b200
+Published run logs: output/run1/e15.log == output/run2/e15.log,
+sha256 9a014fd6924a67611437f75beafc213b1efacc39fd1555b92b3771fcf93766e5
+(34,242 bytes each) MATCH on fetch.
+
+== provenance re-established before execution ==
+make_e15.py verified the e11_corelock.js pin (41291ee2...) and the
+e13_block.js pin (118281a6...), asserted the line-382 splice boundary
+(e13CensusCat closing brace / empty separator / S7a comment), and regenerated
+e15_outofscope_judgment.js: regenerated sha256 7275e961... == published,
+cmp byte-identical.
+
+== input files staged (9, from e3/e10/e12 kits) ==
+Verified against the CANONICAL pins of the e13 kit MANIFEST
+(e13-constructive-points-20261210; identical files to the e13/e14 kit
+inputs): 9/9 MATCH
+  branches_110.txt   e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6
+  e10.log            b464a9b955c6d8016d7ea5456252e8be9e9a3249c3f7da7aefab0e76cc2ea2f8
+  e3_analysis.log    92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430
+  e3_search-1.log    f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf
+  e3_search-2.log    e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4
+  e3_search-3.log    e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec
+  e3_search-4.log    afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae
+  e3_search-5.log    d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e
+  e12.log            f13a903ad1a6680bfc3f244f585bcc673115e76cad4818ed27758975d955b37d
+The script's S0 gate re-verified the first 8 in-run and S7pre re-verified
+e12.log + parsed its 57 rows on each execution (both runs passed).
+
+== ERRATUM in the published e15 kit (disclosed, not fixed here) ==
+The published MANIFEST-sha256.txt input-pin section has two malformed lines:
+  e3_search-3.log: 68-char "hash"
+  e92bbba886726a1242a1fa1936638442055b0a2a3249c3f7da7aefab0e76cc2ea2f8
+  (a garbled splice whose tail is e10.log's hash; the canonical 64-char pin
+  is e92bbba8...844205c2b719ca81e31d623645d24f2362ec, e13 kit MANIFEST)
+  e3_search-4.log: 65-char "hash"
+  afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae
+  (one character long; the canonical pin is the same 64-char prefix,
+  e13 kit MANIFEST)
+Also the published README says "34,216 B each" for the run logs; the actual
+published logs are 34,242 bytes (sha256 9a014fd6... is authoritative and
+correct). These are documentation errata only: every executable pin (the
+make_e15.py-verified script pins and the in-run S0/S7pre input gates) is
+correct, and the run artifact reproduces byte-identically (below). The e15
+owner session may fix the MANIFEST/README at its leisure; this re-exec kit
+does not touch the published kit's files.

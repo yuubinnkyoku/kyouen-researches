@@ -1,0 +1,33 @@
+Determinism check: e15 out-of-scope judgment second-host re-exec
+(0632z, 2026-12-10)
+
+Executed twice on a fresh host (node v22.23.5) from a pin-verified staging
+(kit 10/10 MANIFEST pins + provenance regeneration + 9/9 canonical input
+pins; see input-pins.txt).
+
+1. e15.log: run1 == run2 == published run1 == published run2
+   BYTE-IDENTICAL, sha256
+   9a014fd6924a67611437f75beafc213b1efacc39fd1555b92b3771fcf93766e5
+   (34,242 bytes). Both runs' logs are shipped. exit 0 x2.
+   Wall clock: ~65.0 s / ~63.4 s on this host (the publishing session
+   reported ~200 s per run; host speed differs, output identical).
+
+2. All gates reproduced in both runs:
+   - E11 prefix: S0 input pins 8/8, census reproduction, core-lock,
+     point-level checks, E11_TOTAL_BAD=0.
+   - S1: 57/57 in-scope branches reproduce the pinned e12.log machine
+     columns (exact neither 412, boundD3 5032).
+   - S2: wave-1 13 out-of-scope branches judged: 7560 classes, unres=0,
+     diffAlg=0 everywhere, boundD3 2440 -> exact neither 68, constructions
+     33 (125 skipped: firstPrimHit > 25000 cap). Per-branch table matches
+     the published README (e.g. neg(13108,9113) 198 classes pl=10 neither=4
+     maxlam=3650; pos(10933,3265) 594 classes pl=40 neither=22 maxlam=1464192).
+   - Nine explicit neither-point certificates printed with hundreds-to-
+     thousands of digits, each passing the four in-machine checks
+     (Pell equation, gcd, congruence, divisibility).
+   - S3: neither-orbit (class-level) bound 20432 -> 18060 = 412 + 68 +
+     kept boundD3 17580 on 25 unjudged out-of-scope branches.
+   - E15_TOTAL_BAD=0 in both runs.
+
+3. No timing tokens in the log body: the two runs' logs are raw
+   byte-identical (not just token-normalized).
