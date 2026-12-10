@@ -6,6 +6,10 @@ branches against the pinned e12.log. This is the first machine that judges
 principal-ness of classes on branches whose discriminant exceeds the float64
 safe range, using exact BigInt period algebra instead of per-class cycle walks.
 
+**Amendment (07:05Z session, same day): snapshot memory redesign + wave-2
+(24 branches). See the "Amendment" section below. The neither-orbit
+(class-level) bound moves 20432 -> 18060 (wave-1) -> 14788 (wave-2).**
+
 ## What the machine is
 
 Per branch, every class is switched (phase A+B1) into its reduced CF state
@@ -36,14 +40,18 @@ empty separator, line 383 starts S7a) ahead of `e15_block.js` +
 (all 8 input blob pins, census reproduction, core-lock, point-level checks;
 E11_TOTAL_BAD=0) and provides the e13 machinery and the pinned e12.log rows.
 
-Run protocol (this session, ~200 s per run):
+Run protocol (wave-1, original publication, ~200 s per run; wave-2 amendment
+~10.3 min per run):
 
 ```
 NODE_NO_WARNINGS=1 node scripts/e15_outofscope_judgment.js <input_dir_with_the_8_pinned_inputs>
 ```
 
-run1 == run2 byte-identical (sha256 9a014fd6..., 34,216 B each), exit 0 x2,
-E15_TOTAL_BAD=0.
+Wave-1: run1 == run2 byte-identical (sha256 9a014fd6..., 34,216 B each), exit
+0 x2, E15_TOTAL_BAD=0. Wave-2 (amendment): run3 == run4 byte-identical
+(sha256 1015c7c0..., 55,456 B each), exit 0 x2, E15_TOTAL_BAD=0. A parallel
+session also re-executed the wave-1 kit on a second host (746b7551, 8/8 files
+byte-exact).
 
 ## Results
 
@@ -93,12 +101,105 @@ firstPrimHit) are printed in the run logs with hundreds-to-thousands of
 digits; each satisfies the four in-machine checks and is independently
 re-checkable from the printed values alone.
 
-### S3: neither-orbit bound arithmetic
+### S3: neither-orbit bound arithmetic (wave-1)
 
 neither-orbit (class-level) bound: 20432 -> **18060** = e12 judged-57 exact
 neither 412 + wave-1 exact neither 68 + kept boundD3 17580 on the 25
 remaining unjudged out-of-scope branches. (The e12-era decomposition was 412
 + 20020 over 38 unjudged branches.)
+
+## Amendment (wave-2 + snapshot memory redesign, 2026-12-10 ~07:05Z)
+
+### Memory redesign: aMod -> stride-aligned state snapshots
+
+The wave-1 machine kept the full per-step a-sequence per prime per cycle
+(aTmp JS array + aMod = Int32Array(lambda) x np), i.e. O(lambda * np)
+memory. On neg(252601,127513) (6 distinct cycles {15.6M x4, 7.8M x2}, np=5)
+this reaches ~1.5 GB and the process was killed by the cgroup limit (exit
+137, observed directly in the wave-2 design session; cgroup oom_kill,
+not the harness). The amendment removes aMod/aTmp entirely (and the dead
+pre-match variant e15WalkCycle): the cycle walk now records
+snapP/snapQ[k] = the CF state at position k*1024, aligned with
+strideCP[t][k] = CP_{k*1024}, where **index 0 is the entry state pushed
+before the loop** (without this initial push, branches with lambda < 1024
+crash in e15CPat because base=0 has no snapshot). e15CPat reconstructs the
+final <=1023 steps of CP_pi by an exact BigInt re-walk from the snapshot
+state. Memory is O(lambda/1024); the former OOM branch now judges fully.
+
+Regression evidence: the redesigned machine (before and after the wave-2
+parameter change) reproduces the published wave-1 run1 byte-identically
+(sha256 9a014fd6...); in the wave-2 run logs the first 156 lines differ from
+the wave-1 log only in the S2 header line, and S1 stays 57/57.
+
+### S2 wave-2: 24 branches (E15_MU_CAP raised 2M -> 20M)
+
+11 mid-lambda branches added (lambda ascending by the session measurements):
+neg(128644,98093), pos(9962,6997), pos(11629,1369), neg(54793,38132),
+pos(43165,397), pos(46705,24578), neg(142297,72164), pos(121138,35369),
+pos(67405,17077), neg(286117,199172), neg(252601,127513). A new in-loop
+check requires unres=0 per judged branch. Totals over the 24 branches:
+17,757 classes judged, unres=0, diffAlg=0 everywhere, boundD3 6030 ->
+exact neither 386 (wave-1 68 + 318 new), constructions 50 (702 skipped:
+firstPrimHit > 25000 cap, kept as bound). New branches (pl = principal-live):
+
+| branch | classes | boundD3 | pl | neither | maxlam | constr |
+|---|---|---|---|---|---|---|
+| neg(128644,98093) | 1296 | 486 | 3 | 0 | 809376 | 1 |
+| pos(9962,6997) | 27 | 4 | 6 | 2 | 2272414 | 1 |
+| pos(11629,1369) | 1782 | 688 | 180 | 110 | 3427390 | 3 |
+| neg(54793,38132) | 2160 | 858 | 24 | 12 | 3982956 | 1 |
+| pos(43165,397) | 1734 | 720 | 216 | 118 | 4746006 | 4 |
+| pos(46705,24578) | 81 | 24 | 3 | 0 | 4912950 | 1 |
+| neg(142297,72164) | 990 | 372 | 40 | 22 | 8177694 | 1 |
+| pos(121138,35369) | 27 | 4 | 6 | 2 | 9904942 | 1 |
+| pos(67405,17077) | 858 | 272 | 90 | 44 | 11123314 | 1 |
+| neg(286117,199172) | 432 | 114 | 2 | 0 | 11548550 | 2 |
+| neg(252601,127513) | 810 | 48 | 24 | 8 | 15643248 | 1 |
+
+The former OOM branch neg(252601,127513) judges completely (810 classes, 6
+distinct cycles, maxlam 15,643,248, unres=0). Three further explicit
+neither-point certificates are printed in the wave-2 run logs (12
+neither-point lines total across the 24 branches; every construction is
+verified in-run by the four checks).
+
+### Cross-validation vs the parallel direct-walk kit (K2040)
+
+A parallel session published an independently designed direct BigInt
+walk machine (e15-bigint-oos-branches-20261210, K2040) judging 18
+out-of-scope branches (bound 20432 -> 16968). Its judged set is a strict
+subset of this kit's 24 branches, and all 18 overlapping branches agree
+exactly on neither counts (110/22/18/14/6/4/4/2/2 on the nine non-zero
+branches, 0 on the rest) - a fully independent two-machine agreement on
+every overlapping branch. The operative neither-orbit bound is therefore
+this kit's 14788 (the superset judgment). The K2040 README's listed
+next-step candidates (neg(286117,199172), pos(67405,17077),
+neg(142297,72164), pos(43165,397), neg(54793,38132)) are all already
+judged by this wave-2.
+
+Wave-2 runs: output/run3/e15.log == output/run4/e15.log byte-identical
+(sha256 1015c7c0..., 55,456 B each), exit 0 x2, stderr empty,
+E15_TOTAL_BAD=0, ~10.3 min per run (06:43:54Z -> 06:54:15Z -> 07:04:36Z).
+The regenerated e15_outofscope_judgment.js is 79,187 B (96bf5911...),
+reproduced by make_e15.py from the pinned e11/e13 blocks plus the amended
+e15_block/e15_main/e15_sections.
+
+### S3 (amendment): neither-orbit bound arithmetic
+
+neither-orbit (class-level) bound: 18060 -> **14788** = e12 judged-57 exact
+neither 412 + wave-2 exact neither 386 + kept boundD3 13990 on the 14
+remaining unjudged out-of-scope branches. S3 now asserts remaining == 13990;
+the arithmetic is 20020 - 2440 (wave-1) - 3590 (the 11 added branches'
+boundD3, independently summed from data/out-of-scope-38-branches.jsonl).
+The run log also states the full chain 20432 -> 18060 -> 14788.
+
+### MANIFEST input-pin erratum (fixed this amendment)
+
+The wave-1 MANIFEST note line for e3_search-3.log carried a corrupted tail
+(identical to the e10.log pin's last 27 hex chars, a transcription slip).
+The correct pin, enforced at runtime by the spliced e11 S0 (and verified by
+every run), is
+e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec. The
+MANIFEST now carries the correct value; no run ever used the wrong pin.
 
 ## Data files (session measurements, not part of the run1/run2 artifact)
 
@@ -121,9 +222,15 @@ remaining unjudged out-of-scope branches. (The e12-era decomposition was 412
 
 ## Scope and status
 
-- Wave-1 covers 13 of 38 out-of-scope branches; 25 remain unjudged (kept
-  boundD3 17580). The 9 deepest (D up to 3.2e28, e.g. neg(17305348,12046613))
-  have representative lambda unmeasured or > 1.5M and are future waves.
+- Wave-2 covers 24 of 38 out-of-scope branches; 14 remain unjudged (kept
+  boundD3 13990). Of these, 4 have measured representative lambda in
+  26.9M..171.6M (pos(48281,11237), pos(247253,18833), pos(823021,1537),
+  pos(45901,40933); with the snapshot design the walk cap admits them, a
+  future wave-3), 1 is a measurement timeout (pos(2062141,205)), and 9 are
+  unmeasured (largest boundD3: pos(2026009,53353) 3216,
+  pos(471745,99793) 2144, pos(2062141,205) 2144,
+  neg(1338397,1020548) 1770). Branches whose period exceeds the walk cap
+  need a constructive e16 design rather than more walking.
 - 11x11 empty-board outcome: UNKNOWN. This kit changes no verdict; verdicts
   are NOT consumed; WIN/LOSS adjudication is chain-owner-only. pn/dn and
   solved counts are not distances or outcomes.

@@ -1,13 +1,15 @@
-ea315d6e79fb50bc2442d2e761f3d6e66e25c392f85e598ebe07da034a003f3d  README.md
-7d8c81d3d77736ca087e82a4fcc397b46085f07a7dfbfc6bf03c909076fcf871  scripts/make_e15.py
-2732d994438dfba9c9c976bff422d45821f894dac0ecf1b4fd4cc92541054fa0  scripts/e15_block.js
-b0bd788a26951fdf69c31ab75f34e66d87977f1cf85c8436421c015f2cf86140  scripts/e15_main.js
-f808cb8cfe80f8a344bc782efe54b7f5d38f8d99d0dd71c7a919e104870c0d9c  scripts/e15_sections.js
-7275e961355ce9149875d89a03b22f3853b36eb37141162cf76cb7863a94545f  scripts/e15_outofscope_judgment.js
+93383689a0686c9a3bf2e01c73aa981bd24216beb8f9ddfd9350c31d88dbd628  README.md
+5e5a716df638d84bcf2fca206ee17489e03558573bac04a84f045f854b745208  scripts/make_e15.py
+c25a7bb98e7774c2083d3fce4f2f7b3a6513440bd7cfaab9ff4ad68fe613f80c  scripts/e15_block.js
+1362969f9e885901f92b924ddb974092713034c8904f7400ae3498ce64d10a37  scripts/e15_main.js
+2da8dc56eb4169e841175bd02a89e41997dd24cefee34cefdc8ba1e5c9e369e1  scripts/e15_sections.js
+96bf59117c7be88fb2963e6741930da728fbf02252768a8aed05f07de86ab309  scripts/e15_outofscope_judgment.js
 41291ee2aea8cb81aeddaf4e016ad3d5770e5e92698fa336d6513085648093d8  scripts/e11_corelock.js
 118281a65afed647b6333e639979b5b67a6ec707a8d8575ac36b846a5d0b16e7  scripts/e13_block.js
 9a014fd6924a67611437f75beafc213b1efacc39fd1555b92b3771fcf93766e5  output/run1/e15.log
 9a014fd6924a67611437f75beafc213b1efacc39fd1555b92b3771fcf93766e5  output/run2/e15.log
+1015c7c0310952a1bb77dc2af261803d5f80f2eb36ec260c2b8c7bd232d102cd  output/run3/e15.log
+1015c7c0310952a1bb77dc2af261803d5f80f2eb36ec260c2b8c7bd232d102cd  output/run4/e15.log
 3508951e4f54f4bedd062a4ba8d0a10e4d4c8053394e964b25f1ca73153ddb99  data/out-of-scope-38-branches.jsonl
 e3aac36735becba575c5ddba4fea2075c64fcb0ceebb070cc794136844c0b200  data/lambda-measurements.jsonl
 inputs (pinned in the spliced e11 S0/S7pre, identical to e11 + e12 kits):
@@ -16,9 +18,19 @@ inputs (pinned in the spliced e11 S0/S7pre, identical to e11 + e12 kits):
  92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430  e3_analysis.log
  f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf  e3_search-1.log
  e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4  e3_search-2.log
- e92bbba886726a1242a1fa1936638442055b0a2a3249c3f7da7aefab0e76cc2ea2f8  e3_search-3.log
+ e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec  e3_search-3.log
  afe250a64ea5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae  e3_search-4.log
  d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e  e3_search-5.log
  f13a903ad1a6680bfc3f244f585bcc673115e76cad4818ed27758975d955b37d  e12.log
 e11_corelock.js and e13_block.js are pin-verified by make_e15.py before
 concatenation (sha256 above; splice boundary asserted at line 382).
+Provenance note (amendment): output/run1+run2 (wave-1, 9a014fd6) were
+produced by the wave-1 script sha256 7275e961355ce9149875d89a03b22f3853b3
+6eb37141162cf76cb7863a94545f (79,633 B; git history commit 01e159c0).
+output/run3+run4 (wave-2, 1015c7c0) are produced by the amended script
+(96bf5911, 79,187 B), which reproduces the wave-1 run byte-identically
+before the wave-2 parameter change (regression evidence in README).
+e3_search-3.log pin erratum: the wave-1 MANIFEST note carried a corrupted
+tail on this line (identical to the e10.log pin's last 27 hex chars, a
+transcription slip). The value above is the correct runtime pin (enforced
+by the spliced e11 S0 in every run); no run ever used the wrong value.
