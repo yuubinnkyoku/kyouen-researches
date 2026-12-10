@@ -1,0 +1,38 @@
+# e4 second-host re-exec: determinism and byte-comparison record
+# Host: sandbox host 2 (non-mount), node v22.23.5, 2026-12-10 ~03:40Z
+
+== runs ==
+cd scripts && node e4_global_neither_threshold.js > run1  (exit 0, ~2.8 s, stderr: UNDICI experimental warning only, no script output)
+cd scripts && node e4_global_neither_threshold.js > run2  (exit 0, ~2.8 s, stderr: same warning only)
+
+run1 == run2 byte-identical (cmp): IDENTICAL
+sha256(output/run1/e4.log) = 04ed2c058ee76982698dfbd62078c8593561a44dc17a1112c09f332514594b4c  (11,710 B)
+sha256(output/run2/e4.log) = 04ed2c058ee76982698dfbd62078c8593561a44dc17a1112c09f332514594b4c  (11,710 B)
+
+== comparison with the published kit logs ==
+published output/run1/e4.log = published output/run2/e4.log = ab8eb2bd46d27c09c4d797c7d12a9ae23a393abcb0cb9db08645d4a8dc2e2039 (11,709 B, git blob 71c9f156...)
+
+head -c 11709 run1 | cmp - published_run1 : IDENTICAL
+head -c 11709 run2 | cmp - published_run2 : IDENTICAL
+
+DISCLOSED 1-byte difference: the raw stdout of the script ends with a final
+0x0A after the "TOTAL_BAD=0" line; the published kit blobs omit that final
+byte (11,709 B vs 11,710 B). All 11,709 published bytes are byte-identical
+to both re-execution runs; the re-exec logs in this kit keep the raw
+capture (with the trailing 0x0A) so the stream is preserved unmodified.
+
+== in-run gates (both runs) ==
+S0 input pins 7/7 PIN OK; S1 branches 110, gcd(C,pq)=1 110/110, max v2(pq)=2;
+S2 95+15=110 partition OK; S3 412 points, main=180 flip=180 both=48 neither=4 beyond=4;
+S4 PASS=9 OPEN=86; S5 window-representative + T5 spot checks OK;
+S6a mixed 566 patterns x2 reps, violations=0 undecided=0; S6b 95/95 known<=bound;
+S6c 1553 cross-checks 0 mismatches; S7 isogeny-pair identities 3 OK.
+TOTAL_BAD=0 (both runs).
+
+== reproduced headline numbers (K1992/K1993) ==
+PASS 9 branches (global neither-free by threshold):
+  pos(37,1) pos(409,13) pos(1018,101) neg(33973,17876) pos(21865,3074)
+  neg(2137,1220) neg(46804,28013) pos(5849,233) pos(8753,850)
+T4'-inverse counterexamples: 9; OPEN branches: 86;
+mixed patterns 566, S4 z-side obstruction possible: NO.
+No claims changed; 11x11 UNKNOWN; verdicts not consumed.

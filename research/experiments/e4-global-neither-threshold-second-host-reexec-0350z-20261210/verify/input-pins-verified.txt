@@ -1,0 +1,31 @@
+# e4 second-host re-exec: staging pin verification (zero-transcription)
+# Host: sandbox host 2 (non-mount), 2026-12-10 ~03:39Z, fetched from main @ ea785890
+# Transport: github_app.get_file_contents -> file_system.write_file, then
+# git blob SHA-1 recomputed locally and compared with the GitHub API blob sha.
+
+== e4 kit files staged from research/experiments/e4-global-neither-threshold-20261209 ==
+MANIFEST-sha256.txt                c503835fe795b9a2a2be44e02ad80f39697bce54  MATCH
+README.md                          acb0b2be5f5326538ec4a582af351b8d7079f177  MATCH
+scripts/e4_global_neither_threshold.js  e9a7a13c6a1ec4442b9a070e8d8b4bea6ced377a  MATCH
+output/run1/e4.log                 71c9f1566c48a44535155c0adf180295fe8c267b  MATCH
+output/run2/e4.log                 71c9f1566c48a44535155c0adf180295fe8c267b  MATCH
+git-blob SHA-1: 5/5 MATCH
+
+== e3 inputs staged from research/experiments/e3-neither-patterns-20261209 ==
+(pins are the sha256 values hard-coded in the published e4 script S0;
+git blob SHA-1 additionally compared with the GitHub API)
+scripts/branches_110.txt   sha256 e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6  PIN OK  gitblob 9c024e34a2ba729027758d54a706441a93a06101 MATCH
+output/run1/analysis.log   sha256 92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430  PIN OK  gitblob 69ae5b862b682df50027792c2230f1739d5ac7d5 MATCH
+output/run1/search-1.log   sha256 f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf  PIN OK  gitblob f176937793d455939c94bd8710f9f0a05279b5a6 MATCH
+output/run1/search-2.log   sha256 e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4  PIN OK  gitblob 0fe77379d463ccc0e1b4951a4f957aba73630b0a MATCH
+output/run1/search-3.log   sha256 e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec  PIN OK  gitblob dcf3f64a46fd4e8da1f211e8e36f5579fe5df508 MATCH
+output/run1/search-4.log   sha256 afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae  PIN OK  gitblob 26e1458cee83fe2173320917543d3f67c87d1e46 MATCH
+output/run1/search-5.log   sha256 d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e  PIN OK  gitblob 645fb92a62fba5607b47501e631ae3cd7ac5941f MATCH
+e3 inputs: 7/7 sha256 PIN OK, 7/7 git-blob MATCH
+
+== published kit MANIFEST cross-check (staged bytes) ==
+scripts/e4_global_neither_threshold.js  sha256 9866f440fa1ab29e35b5568ec893f80524e05c4c3ce2bcbae8999fbbccaf4266  == MANIFEST pin
+output/run1/e4.log                      sha256 ab8eb2bd46d27c09c4d797c7d12a9ae23a393abcb0cb9db08645d4a8dc2e2039  == MANIFEST pin
+output/run2/e4.log                      sha256 ab8eb2bd46d27c09c4d797c7d12a9ae23a393abcb0cb9db08645d4a8dc2e2039  == MANIFEST pin
+
+TOTAL: 12/12 pins MATCH (5 kit files git-blob + 7 e3 inputs sha256&git-blob)
