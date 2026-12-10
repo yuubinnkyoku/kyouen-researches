@@ -32,6 +32,9 @@
 #   T3. the corrected tier booking and the delta3*m^3 turnaround estimate
 #       m* = sqrt(kappa4/13.5), compared with the published bookings
 #       (K2070 sec.10, K2071, K2074, K2075).
+#   T6. m=32 extension: exact C1x/C2x checks on the heavy-verifier perProfile
+#       (verify_q4_delta3_fast.js, landed 2026-12-10), tier-indicator and fit
+#       drift 26 -> 32, (1,2,3) span stall, tightened big-class m^-3 range.
 #
 # Usage: python3 ie_tier_analysis.py
 from fractions import Fraction
@@ -61,6 +64,16 @@ PERM123 = {
   '1,3,2': {7:2,8:6,9:10,10:16,11:22,12:28,13:34,14:40,15:46,16:52,17:58,18:66,19:78,20:90,21:102,22:116,23:130,24:144,25:158,26:172},
   '2,3,1': {7:2,8:6,9:10,10:16,11:22,12:28,13:34,14:40,15:46,16:52,17:58,18:66,19:78,20:90,21:102,22:116,23:130,24:144,25:158,26:172},
 }
+
+# m=32 heavy-verifier perProfile (verify_q4_delta3_fast.js, landed 2026-12-10 16:36 UTC),
+# consolidated over permutation keys (raw-key assembly reproduces the verifier's
+# own d3 exactly - see T6/C1x). (3,2,3) != (2,3,3) at m=32: 47382606 vs 47545562.
+CLASS_COUNTS_32 = {
+  '1,2,2': 13160, '0,3,3': 14880, '1,2,3': 740, '2,2,2': 142354,
+  '1,3,3': 2041256, '2,2,3': 2967702, '2,3,3': 142473730, '3,3,3': 729926484,
+}
+D3_32 = "2257425003/15252992000"
+PERM123_32 = {'1,2,3': 34, '2,1,3': 80, '1,3,2': 256}  # each x2 mirror
 
 MS = sorted(D3)
 
@@ -287,9 +300,86 @@ def main():
     print("     family's 41 spans <= 99); the flat contrib*m^4 (85 -> 94) supports")
     print("     Theta(m^2) count => m^-4 tier ~90/m^4.")
     print()
-    print("epistemic: C1/C2/C3 exact machine checks (m=4..26); tier classification and fits")
-    print("are empirical (m<=26); density constants c/beta/45ln2(8pi) are published conjectures;")
-    print("big-class m^-3 components are unresolved (method-dependent); no universal claim.")
+    # ---- T6: m=32 extension (heavy verifier verify_q4_delta3_fast.js,
+    #      MMIN=32 MMAX=35; m=32 landed 2026-12-10 16:36 UTC) ----
+    print("[T6] m=32 extension (exact perProfile from the heavy verifier):")
+    asm32 = sum(Fraction(CLASS_COUNTS_32[k]) * weight(profile_key(k), 32)
+                for k in CLASS_COUNTS_32)
+    ok_c1x = (asm32 == parse_frac(D3_32))
+    print(f"  C1x weight-assembly == verifier d3 at m=32: {'PASS' if ok_c1x else 'FAIL'}")
+    print(f"      d3(32) = {D3_32} = {float(parse_frac(D3_32)):.9f}"
+          f"  (d3*m^3 = {float(parse_frac(D3_32)) * 32**3:.1f})")
+    ok_c2x = (CLASS_COUNTS_32['0,3,3'] == 3 * comb(32, 3))
+    print(f"  C2x Theorem B at m=32: T(0,3,3) = {CLASS_COUNTS_32['0,3,3']}"
+          f" == 3*C(32,3) = {3 * comb(32, 3)}: {'PASS' if ok_c2x else 'FAIL'}")
+    ok_span = all(PERM123_32[k] == PERM123[k][26] + s * 6
+                  for k, s in (('1,2,3', 2), ('2,1,3', 4), ('1,3,2', 14)))
+    print(f"  (1,2,3) sub-profiles keep slopes 2/4/14 through m=32 (no new span in (26,32]):"
+          f" {'PASS' if ok_span else 'FAIL'}")
+    print(f"      family count 500 (m=26) -> {2 * sum(PERM123_32.values())} (m=32); slope still 40")
+    print()
+    print("[T6a] tier indicators m=26 -> m=32 (exact contributions):")
+    print("  class    contrib*m^3 (26 -> 32)          contrib*m^4 (26 -> 32)")
+    c32s = {}
+    for k in ['1,2,2', '0,3,3', '1,2,3', '2,2,2', '1,3,3', '2,2,3', '2,3,3', '3,3,3']:
+        u = profile_key(k)
+        c26 = float(Fraction(CLASS_COUNTS[k][26]) * weight(u, 26))
+        c32 = float(Fraction(CLASS_COUNTS_32[k]) * weight(u, 32))
+        c32s[k] = c32
+        print(f"  {k:6s}  {c26 * 26**3:9.1f} -> {c32 * 32**3:9.1f}     {c26 * 26**4:10.1f} -> {c32 * 32**4:10.1f}")
+    print()
+    print("[T6b] contrib-side fits contrib*m^3 = b + a/m, [22-26] vs [22-32] and [26-32]:")
+    fits32 = {}
+    for k in ['1,2,2', '1,3,3', '2,2,3', '2,3,3', '3,3,3']:
+        u = profile_key(k)
+        base = [(m, float(Fraction(CLASS_COUNTS[k][m]) * weight(u, m)) * m**3) for m in range(22, 27)]
+        b26, a26, _ = fit2(base)
+        w32 = (32, c32s[k] * 32**3)
+        b32, a32, _ = fit2(base + [w32])
+        b2632, a2632, _ = fit2(base[-1:] + [w32])
+        fits32[k] = (b32, a32, b2632, a2632)
+        print(f"  {k}: b {b26:8.1f} -> {b32:8.1f} ({b2632:8.1f} on [26-32])"
+              f"   a {a26:9.0f} -> {a32:9.0f} ({a2632:9.0f})")
+    print()
+    print("[T6c] count-side 2-term fits T = a*m^(|u|-3) + b*m^(|u|-4), windows to 26 vs to 32:")
+    for cls in ['2,3,3', '2,2,3', '1,3,3', '3,3,3']:
+        u = profile_key(cls); kk = sum(u)
+        ms = sorted(CLASS_COUNTS[cls])
+        line = f"  {cls}: a"
+        for lo in (13, 19, 22):
+            sub = [m for m in ms if m >= lo]
+            pts = [(m, float(CLASS_COUNTS[cls][m])) for m in sub]
+            x, _ = _fit2poly(pts, kk - 3, kk - 4)
+            x2, _ = _fit2poly(pts + [(32, float(CLASS_COUNTS_32[cls]))], kk - 3, kk - 4)
+            line += f"  [{lo}-26] {x[0]:+.3f} -> [{lo}-32] {x2[0]:+.3f}"
+        print(line)
+    print()
+    a_sum = sum(fits32[k][1] for k in ['1,3,3', '2,2,3', '2,3,3', '3,3,3'])
+    a_sum2 = sum(fits32[k][3] for k in ['1,3,3', '2,2,3', '2,3,3', '3,3,3'])
+    kap = 216 * (394 * 0.2479734 + 1.2410753) + a_sum
+    kap2 = 216 * (394 * 0.2479734 + 1.2410753) + a_sum2
+    print("[T6d] conclusions (m=32 amend of the big-class m^-3 range and m*):")
+    print("  1. t-block (1,2,2) contrib*m^3 STABILIZES: 1486 (26) -> 1479 (32) (+0.5%/6m")
+    print("     vs +9%/13m over 13->26), consistent with 1667*(1-3.6/m): the density")
+    print("     booking 108*(10*beta+20*c) = 1666.96/m^3 is CONFIRMED at the m^-3 scale.")
+    print("  2. ALL big-class m^-3 estimates drift DOWN with the m=32 point (T6b/T6c):")
+    print("     (2,2,3) and (1,3,3) are consistent with ZERO m^-3 component (pure m^-4);")
+    print("     (2,3,3)/(3,3,3) stay positive but shrink. => big-class m^-3 range")
+    print("     TIGHTENS from the m<=26 estimate ~100..1100 to ~0..350.")
+    print("  3. (1,2,3): no new span in (26,32]; slope stalled at 40; contrib*m^4")
+    print(f"     93.6 -> {c32s['1,2,3'] * 32**4:.1f} now FALLING. Ultimate tier is span-entry-")
+    print("     dependent (Theta(m^2) count => m^-4, finite span set => m^-5); at m<=32")
+    print("     scales it contributes ~90/m^4, negligible for kappa_4 within precision.")
+    print(f"  4. kappa_4: contrib-side a-fit [22-32] big-4 sum = {a_sum:.0f}, + 21371.6 + ~90")
+    print(f"     => kappa_4 ~ {kap:.0f}, m* = sqrt(kappa_4/13.5) ~ {(kap / 13.5) ** 0.5:.1f};")
+    print(f"     [26-32] fits give kappa_4 ~ {kap2:.0f}, m* ~ {(kap2 / 13.5) ** 0.5:.1f}.")
+    print("     Honest current range: m* ~ 77-82 (K2068 published 45-55; m<=26 fits ~77).")
+    print("     m=33..35 are still running in the heavy verifier; next data point expected.")
+    print()
+    print("epistemic: C1/C2/C3 exact machine checks (m=4..26); C1x/C2x exact at m=32;")
+    print("tier classification and fits are empirical (m<=26, big classes extended to 32);")
+    print("density constants c/beta/45ln2(8pi) are published conjectures; big-class m^-3")
+    print("components remain unresolved (range ~0..350 after the m=32 tighten); no universal claim.")
 
 if __name__ == '__main__':
     main()
