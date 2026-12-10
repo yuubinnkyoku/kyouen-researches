@@ -1,6 +1,6 @@
 ---
 id: K2057
-title: "3×m・q=4 欠損率定数プログラム: **lim δ₁·m = 18（無条件・K1671 の未解決問題『≈24-25?』を解決）**・220×220 原子対の完全分類（Case I/II/IIb・t≥3 不可能の定理）・順序付き対数は厳密準多項式（OrdI 周期6 次数4 首項 3/2・OrdII 周期4 次数5 首項 27/40・OrdIIb 周期2 次数4 首項 3/8・m=4..300 全点厳密一致）・**c₂[220×220] = 702/5 = 140.4（厳密有理数）** ⟹ δ₂[220×220] = (702/5)/m² + O(m⁻³)・交差項 O(m⁻³) 無条件 ⟹ δ₂ = (702/5)/m² + O(m⁻³)・δ₃ ≤ (124/3)δ₂ ⟹ **δ = 18/m + O(m⁻²)（両側・無条件）**・厳密表 m=4..32（K1671 の m≤23 を拡張）・K1671 との独立幾何交叉検証完全一致"
+title: "3×m・q=4 欠損率定数プログラム: **lim δ₁·m = 18（無条件・K1671 の未解決問題『≈24-25?』を解決）**・220×220 原子対の完全分類（Case I/II/IIb・t≥3 不可能の定理）・順序付き対数は厳密準多項式（OrdI 周期6 次数4 首項 3/2・OrdII 周期4 次数5 首項 27/40・OrdIIb 周期2 次数4 首項 3/8・m=4..300 全点厳密一致）・**c₂[220×220] = 702/5 = 140.4（厳密有理数）** ⟹ δ₂[220×220] = (702/5)/m² + O(m⁻³)・交差項 O(m⁻³) 無条件 ⟹ δ₂ = (702/5)/m² + O(m⁻³)・δ₃ ≤ (124/3)δ₂ ⟹ **δ = 18/m + O(m⁻²)（両側・無条件）**・厳密表 m=4..32（K1671 の m≤23 を拡張）・δ₃ 厳密値 m=4..18（初）+ 深さ3 Bonferroni 全点検証（κ₄ ~ 5×10⁴ 経験値）・K1671 との独立幾何交叉検証完全一致"
 kind: proposition
 date: 2026-12-10
 experiment: research/experiments/three-row-q4-deficiency-constants-20261210/
@@ -20,6 +20,8 @@ artifacts:
 - {path: research/experiments/three-row-q4-deficiency-constants-20261210/scripts/verify_q4_deficiency.js, role: verification-script}
 - {path: research/experiments/three-row-q4-deficiency-constants-20261210/output/q4_deficiency_constants.json, role: primary-output}
 - {path: research/experiments/three-row-q4-deficiency-constants-20261210/output/q4_deficiency_brute.json, role: exact-table}
+- {path: research/experiments/three-row-q4-deficiency-constants-20261210/scripts/verify_q4_delta3.js, role: verification-script-d3}
+- {path: research/experiments/three-row-q4-deficiency-constants-20261210/output/q4_delta3_exact.json, role: d3-exact-table}
 ---
 
 ## 主結果
@@ -60,6 +62,15 @@ K1671 と同一規約）の包含排除（IE）定数プログラム:
    m=32: atoms 18698（220=15648・211=3050）・δ₁ = 0.734588・
    δ₂ = 0.288654。T₂₁₁/m² = 2.94..2.99（m=24..32）は K2054 の
    c₂₁₁ ≈ 3.34 予想と整合的軌道。
+7. **δ₃ の厳密値 m=4..18（初の第3次 IE 項・verify_q4_delta3.js）**:
+   δ₃·m³ = 32956(m=4) → 6413(m=18) 単調減少（m ≤ 8 は素朴全 triple
+   列挙と完全一致）。**深さ3 Bonferroni を K1671 の厳密 δ に対して
+   m=7..18 全点検証**（S₃ = δ₁−δ₂+δ₃ ≥ δ・resid = δ₄−δ₅+⋯ > 0）。
+   resid·m⁴ = 79.8k → 57.9k（δ₄ ≈ κ₄/m⁴・κ₄ ~ 5×10⁴ 経験値）。
+   κ₃ は未確定（O(10³-10⁴)・1次 Richardson ~1400-1800 だが不安定）。
+   組成分割（m=18）: 220×211² 40.1%・220²×211 25.3%・211³ 20.9%・
+   220³ 13.6%。IE 級数は m=18 でも項の減衰が遅く（隣接比 ~1.15）、
+   κ_k の階差（18, 140.4, ~10³, ~5×10⁴）と整合。
 
 ## K1671 との交叉検証
 
@@ -81,8 +92,8 @@ m=7..23 を二重計算: **atoms 全点一致・δ₂ maxdiff = 0・
 
 ## 次の課題
 
-1. δ₃ = Θ(m⁻³) の証明と κ₃ の経験値推定。
+1. κ₃ の厳密値（union プロファイル別計数の 3 項版・δ₃ = Θ(m⁻³) の証明を同時に）。δ₃ の m > 18 拡張（per-point 索引で高速化）。
 2. K_cross と c₂₁₁ の厳密関係（等分布仮定の積分還元）。
 3. OrdI（周期 6）・OrdII（周期 4）準多項式の紙証明・a_I = 3/2 の
    直接漸近評価。
-4. δ の第 2 項 β の数値的推定（δ₃ の m 依存が支配的で外挿は時期尚早）。
+4. δ の第 2 項 β の数値的推定（κ₃・κ₄ の確定が先行要件）。
