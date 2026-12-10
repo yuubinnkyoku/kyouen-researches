@@ -1,0 +1,440 @@
+{
+ "conclusion": {
+  "all_links_homotopy_spheres": true,
+  "link_types": 10,
+  "pi1_M_trivial": true
+ },
+ "face_orbits_by_size": {
+  "1": [
+   {
+    "multiplicity": 40
+   }
+  ],
+  "2": [
+   {
+    "multiplicity": 540
+   }
+  ],
+  "3": [
+   {
+    "multiplicity": 360
+   },
+   {
+    "multiplicity": 2880
+   }
+  ],
+  "4": [
+   {
+    "multiplicity": 2880
+   },
+   {
+    "multiplicity": 6480
+   }
+  ],
+  "5": [
+   {
+    "multiplicity": 8640
+   },
+   {
+    "multiplicity": 5184
+   }
+  ],
+  "6": [
+   {
+    "multiplicity": 8640
+   },
+   {
+    "multiplicity": 1440
+   }
+  ]
+ },
+ "gates": {
+  "M_faces": 39964,
+  "M_faces_by_size": {
+   "1": 40,
+   "2": 540,
+   "3": 3240,
+   "4": 9360,
+   "5": 13824,
+   "6": 10080,
+   "7": 2880
+  },
+  "M_facets": 2880,
+  "caps": 40054,
+  "caps_by_size": {
+   "1": 40,
+   "2": 540,
+   "3": 3240,
+   "4": 9450,
+   "5": 13824,
+   "6": 10080,
+   "7": 2880
+  },
+  "lines": 40,
+  "maximal_caps": 2970,
+  "points": 40,
+  "trapped_4caps": 90
+ },
+ "group": {
+  "generators": 40,
+  "name": "PSp(4,3)",
+  "order": 25920
+ },
+ "links": [
+  {
+   "betti_f2": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "dim": 5,
+   "f_vector": [
+    27,
+    243,
+    936,
+    1728,
+    1512,
+    504
+   ],
+   "face_size": 1,
+   "homotopy_sphere": true,
+   "kind": "sphere",
+   "multiplicity": 40,
+   "pi1_generators_left": 0,
+   "pi1_max_word_length": 20,
+   "pi1_relations_left": 0,
+   "pi1_status": "trivial",
+   "representative": [
+    0
+   ],
+   "simply_connected": true,
+   "two_skeleton": [
+    27,
+    243,
+    936
+   ],
+   "vertices": 27
+  },
+  {
+   "betti_f2": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "dim": 4,
+   "f_vector": [
+    18,
+    104,
+    256,
+    280,
+    112
+   ],
+   "face_size": 2,
+   "homotopy_sphere": true,
+   "kind": "sphere",
+   "multiplicity": 540,
+   "pi1_generators_left": 0,
+   "pi1_max_word_length": 14,
+   "pi1_relations_left": 0,
+   "pi1_status": "trivial",
+   "representative": [
+    0,
+    1
+   ],
+   "simply_connected": true,
+   "two_skeleton": [
+    18,
+    104,
+    256
+   ],
+   "vertices": 18
+  },
+  {
+   "betti_f2": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "dim": 3,
+   "f_vector": [
+    8,
+    24,
+    32,
+    16
+   ],
+   "face_size": 3,
+   "homotopy_sphere": true,
+   "kind": "sphere",
+   "multiplicity": 360,
+   "pi1_generators_left": 0,
+   "pi1_max_word_length": 4,
+   "pi1_relations_left": 0,
+   "pi1_status": "trivial",
+   "representative": [
+    0,
+    1,
+    2
+   ],
+   "simply_connected": true,
+   "two_skeleton": [
+    8,
+    24,
+    32
+   ],
+   "vertices": 8
+  },
+  {
+   "betti_f2": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "dim": 3,
+   "f_vector": [
+    12,
+    45,
+    66,
+    33
+   ],
+   "face_size": 3,
+   "homotopy_sphere": true,
+   "kind": "sphere",
+   "multiplicity": 2880,
+   "pi1_generators_left": 0,
+   "pi1_max_word_length": 4,
+   "pi1_relations_left": 0,
+   "pi1_status": "trivial",
+   "representative": [
+    0,
+    1,
+    8
+   ],
+   "simply_connected": true,
+   "two_skeleton": [
+    12,
+    45,
+    66
+   ],
+   "vertices": 12
+  },
+  {
+   "betti_f2": [
+    0,
+    0,
+    1
+   ],
+   "dim": 2,
+   "f_vector": [
+    6,
+    12,
+    8
+   ],
+   "face_size": 4,
+   "homotopy_sphere": true,
+   "kind": "sphere",
+   "multiplicity": 2880,
+   "pi1_generators_left": 0,
+   "pi1_max_word_length": 3,
+   "pi1_relations_left": 0,
+   "pi1_status": "trivial",
+   "representative": [
+    0,
+    1,
+    2,
+    9
+   ],
+   "simply_connected": true,
+   "two_skeleton": [
+    6,
+    12,
+    8
+   ],
+   "vertices": 6
+  },
+  {
+   "betti_f2": [
+    0,
+    0,
+    1
+   ],
+   "dim": 2,
+   "f_vector": [
+    8,
+    18,
+    12
+   ],
+   "face_size": 4,
+   "homotopy_sphere": true,
+   "kind": "sphere",
+   "multiplicity": 6480,
+   "pi1_generators_left": 0,
+   "pi1_max_word_length": 4,
+   "pi1_relations_left": 0,
+   "pi1_status": "trivial",
+   "representative": [
+    0,
+    1,
+    8,
+    17
+   ],
+   "simply_connected": true,
+   "two_skeleton": [
+    8,
+    18,
+    12
+   ],
+   "vertices": 8
+  },
+  {
+   "betti_f2": [
+    0,
+    1
+   ],
+   "dim": 1,
+   "f_vector": [
+    4,
+    4
+   ],
+   "face_size": 5,
+   "homotopy_sphere": true,
+   "kind": "cycle",
+   "multiplicity": 8640,
+   "pi1_generators_left": 0,
+   "pi1_max_word_length": 0,
+   "pi1_relations_left": 0,
+   "pi1_status": "not-needed",
+   "representative": [
+    0,
+    1,
+    2,
+    9,
+    18
+   ],
+   "simply_connected": null,
+   "two_skeleton": [
+    4,
+    4,
+    0
+   ],
+   "vertices": 4
+  },
+  {
+   "betti_f2": [
+    0,
+    1
+   ],
+   "dim": 1,
+   "f_vector": [
+    5,
+    5
+   ],
+   "face_size": 5,
+   "homotopy_sphere": true,
+   "kind": "cycle",
+   "multiplicity": 5184,
+   "pi1_generators_left": 0,
+   "pi1_max_word_length": 0,
+   "pi1_relations_left": 0,
+   "pi1_status": "not-needed",
+   "representative": [
+    0,
+    1,
+    8,
+    17,
+    26
+   ],
+   "simply_connected": null,
+   "two_skeleton": [
+    5,
+    5,
+    0
+   ],
+   "vertices": 5
+  },
+  {
+   "betti_f2": [
+    1
+   ],
+   "dim": 0,
+   "f_vector": [
+    2
+   ],
+   "face_size": 6,
+   "homotopy_sphere": true,
+   "kind": "S^0",
+   "multiplicity": 8640,
+   "pi1_generators_left": 0,
+   "pi1_max_word_length": 0,
+   "pi1_relations_left": 0,
+   "pi1_status": "not-needed",
+   "representative": [
+    0,
+    1,
+    2,
+    9,
+    18,
+    27
+   ],
+   "simply_connected": null,
+   "two_skeleton": [
+    2,
+    0,
+    0
+   ],
+   "vertices": 2
+  },
+  {
+   "betti_f2": [
+    1
+   ],
+   "dim": 0,
+   "f_vector": [
+    2
+   ],
+   "face_size": 6,
+   "homotopy_sphere": true,
+   "kind": "S^0",
+   "multiplicity": 1440,
+   "pi1_generators_left": 0,
+   "pi1_max_word_length": 0,
+   "pi1_relations_left": 0,
+   "pi1_status": "not-needed",
+   "representative": [
+    0,
+    1,
+    2,
+    9,
+    18,
+    29
+   ],
+   "simply_connected": null,
+   "two_skeleton": [
+    2,
+    0,
+    0
+   ],
+   "vertices": 2
+  }
+ ],
+ "pi1_M": {
+  "b1_from_boundary": 0,
+  "b1_from_presentation": 0,
+  "certificate_sha256": "9f0c7540d1df1526b1111b3a60e2d61c4b2b69b1c08cb7ca6a4aa0624097a7d5",
+  "edges": 540,
+  "generators": 501,
+  "max_word_length": 733,
+  "relations": 3240,
+  "status": "trivial",
+  "substitutions": 501,
+  "tree_edges": 39,
+  "triangles": 3240,
+  "vertices": 40
+ }
+}
