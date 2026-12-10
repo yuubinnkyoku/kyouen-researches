@@ -57,3 +57,16 @@ Perelman も Freedman も次元 5 の Poincaré も使っていない。K2095 �
 - `Δ(W(3,3))` 側は PL か。今回は `M` だけを見た。`Δ` は 1,216 critical cells の
   非多様体（K2094 で `H₃ = Z^89`）なので、同じ問いは立たない。
 - 一般の `q` では 1 つも計算していない。今回の結論は `W(3,3)` の 1 点である。
+
+## gate の状態（正直に記録する）
+
+- `check.py`: 1,836 items / 3,229 errors / 66 warnings。**K2096・K2097・本 log・
+  実験ディレクトリを名指しする error は 0 件**（grep で確認）。3,229 は他レーンが
+  積んだ既存のもので、`build.py` が `generated/` を再生成しない理由も同じ。
+- `tools/knowledge/tests`: `test_layout` は 7 tests で通る（0.5 s）。
+  `test_knowledge` は `common.checked()` を何度も呼ぶ作りで非常に遅く、15 分では
+  終わらなかった。`test_canonical_items_validate` は `checked()` の errors を
+  `[]` と比較するので、上の 3,229 件がある限り**現状の corpus では落ちる**。
+  今回の変更が原因ではない（自分のファイルを名指しする error が 0 件であることは
+  確認済み）。この gate を緑にするには他レーンの item を直す必要があり、本ラウンドの
+  範囲外なので触っていない。
