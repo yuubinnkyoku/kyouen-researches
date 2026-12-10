@@ -44,6 +44,11 @@ The sphere predicate is tested in both directions: `[2]` is `S^0` and `[1]` is
 not; `[1,1]` is `S^1` and `[1,0]` (a path) is not; `[1,0,1]` is `S^2` and
 `[1,0,0]` (a disc) is not; `[1,0,9,0,0,1]` (`S^5 v 9 S^2`) is not `S^5`.
 
+A second, independent check never touches the linear algebra: `chi(S^d) = 1 + (-1)^d`
+read off each link's `f`-vector. It holds for every link type in the table below,
+so a transcribed `f`-vector or a mis-assembled link fails there even if the Betti
+numbers happened to be right.
+
 One defect of this module was caught by that predicate: it demanded
 `beta_0 = 1` for every link, which marks every 6-face of a 6-manifold as a
 failure, because the link of a 6-face is `S^0` — two points, `beta_0 = 2`.
@@ -148,6 +153,6 @@ Not settled:
 
 `output/links.json` is canonical JSON (sorted keys, indent 1, no timings) with
 sha256 `e18c678f9039d5a5d0981f8ac687afde564a12b6f16dedca25b9d1332b0f0193`;
-two consecutive runs are byte-identical. `test_links.py` holds 26 tests, and its
+two consecutive runs are byte-identical. `test_links.py` holds 27 tests, and its
 Betti gate compares this round's `F_2` computation with round 66's artifact for
 all eight complexes.

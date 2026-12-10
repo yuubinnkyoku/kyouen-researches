@@ -125,6 +125,20 @@ class TestBoardBetti(unittest.TestCase):
 
 
 class TestMaximumCapComplex(unittest.TestCase):
+    def test_link_euler_characteristics_match_the_spheres(self):
+        """Independent arithmetic: chi(S^d) = 1 + (-1)^d, read off the f-vector.
+
+        This never touches the linear algebra, so a transcribed f-vector or a
+        mis-assembled link shows up here even if the Betti numbers were pasted
+        from elsewhere.
+        """
+        by_size, _ = census("W(3,3)")["m_census"]
+        for size, slot in by_size.items():
+            want = 1 + (-1) ** (6 - size)
+            for fv, count in slot["f_vector"].items():
+                chi = sum((-1) ** i * n for i, n in enumerate(fv))
+                self.assertEqual(chi, want, (size, fv, count))
+
     def test_every_link_is_a_sphere(self):
         by_size, failures = census("W(3,3)")["m_census"]
         self.assertEqual(failures, [])
