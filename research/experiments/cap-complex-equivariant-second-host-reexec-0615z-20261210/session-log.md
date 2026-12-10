@@ -45,4 +45,14 @@ host's local state).
 
 ## Post-push fetch-back (filled after push)
 
-- (to be filled)
+- Push commit: 386854d3 (14 files: kit 13 + log entry), on top of 13b2c182.
+- Fetch-back: all 14 files re-fetched from main via GitHub API and compared
+  string-exact against the local staging copies -> 14/14 byte-exact MATCH
+  (README 3453, session-log 2569, MANIFEST 1062, staging-pins 1651,
+  determinism-check 1586, run1 run.log 531 / verify.log 480 / unittest.log
+  2882 / characters.json 32238, run2 same four, log entry 2502 chars).
+- No repair needed on first push (unlike the cap-exchange-rigidity run.log
+  transcription typo caught earlier this session; log bodies here were
+  copied from the run outputs, not retyped).
+- This fill commit updates session-log.md and re-pins MANIFEST-sha256.txt
+  (session-log hash changes with this section; every other pin unchanged).
