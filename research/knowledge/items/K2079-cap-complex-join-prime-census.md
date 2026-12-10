@@ -31,19 +31,23 @@ artifacts:
   note: "駆動。9 型の代表を f-vector で群別し、多重度・join 因子・join 再構成の完全一致・homology・π₁・証明器の判定を artifact に書く"
 - path: research/experiments/w33-link-join-primes-20261211/output/joinprime.json
   role: data
-  note: "9 型の全データとリンク鎖、Δ と M の join 分解。sha256 87432c5dfb6df60beeb30dc0865c084b0f68957fa54bd69294b6ccd25575cfa2、2 回連続実行で byte 一致"
+  note: "9 型の全データとリンク鎖、Δ と M の join 分解。sha256 008d2199a11ddbdee66cfcbf0a750d6a13afe02c0b049d8438be75e1dbd990bf、2 回連続実行で byte 一致"
 - path: research/experiments/w33-link-join-primes-20261211/test_joinprime.py
   role: verifier
   note: "24 tests。16-cell・八面体・C₄・C₅・単体境界・C₆ の join 分解、最小非面の完全性の brute force 照合、torus/RP²/三角形/頂点共有 2 球面の拒否、RP² の非 orientability、artifact の数値の pin"
 ---
 
+本項は 2 部構成である。第 1 節の canonical join 分解定理は**証明**（quantification は全有限複体）で、`proposition`/`proved` に相当する。第 2 節以降の 9 型 census・リンク鎖・join-prime の同定は**有限計算**であり、front matter の `kind: computation` / `status: computed` はその計算部分に合わせてある。
+
 # 命題（canonical join 分解）
 
 有限 simplicial complex `X` が join `A * B` であるとは、facet 集合が `{f_A ∪ f_B}`（`f_A`, `f_B` はそれぞれ `A`, `B` の facet）に一致することとする。face でない集合 `S` で、その真部分集合がすべて face であるものを**最小非面**という。
 
-**定理.** 2 頂点 `u, v` が共通の最小非面に含まれるとき `u ~ v` と結ぶ。この graph の連結成分 `C₁, …, Cᵣ` が誘導する部分複体を `X_i` とすると `X = X_1 * … * X_r` であり、分解は順序を除いて一意である。
+**定理.** 2 頂点 `u, v` が共通の最小非面に含まれるとき `u ~ v` と結ぶ。この graph の連結成分 `C₁, …, Cᵣ` が誘導する部分複体を `X_i` とすると `X = X_1 * … * X_r` であり、これは**最細**の join 分解である：他の任意の分解はこの分解の coarsening である。
 
-*証明.* 各成分から 1 つずつ face を取った合併は face である：そうでなければ最小非面を含むが、構成から最小非面は 1 つの成分に閉じている。逆に任意の face は最小非面を含まないので成分ごとに分かれる。よって facet はちょうど合併全体であり、`X` はその join である。最小非面は `X` に内在するので成分も内在し、因子の多重集合は不変量である。∎
+*証明.* 各成分から 1 つずつ face を取った合併は face である：そうでなければ最小非面を含むが、構成から最小非面は 1 つの成分に閉じている。逆に任意の face は最小非面を含まないので成分ごとに分かれる。よって facet はちょうど合併全体であり、`X` はその join である。最小非面は `X` に内在するので成分も内在し、最細分解の因子の多重集合は不変量である。∎
+
+「一意」と言えるのは**最細分解についてだけ**である。単体 `Δ²` は `Δ¹ * Δ⁰` とも書けるし 3 点の join とも書ける（facet 集合がどちらも `{{0,1,2}}` になる）ので、join rank は最細分解の因子数としてのみ well-defined である。本項が以下で「join rank」と呼ぶのは常にこの最細分解の因子数である。
 
 系として、**join rank（因子数）は複体の不変量**で f-vector より細かい。球面の join は球面なので、正の分解は計算なしの球面の証明になる。
 
@@ -56,7 +60,7 @@ artifacts:
 
 # 9 型
 
-`M` は 39,964 faces、facet は 7 点集合 2,880 個。`k`-face の link は `5−k` 次元なので、型は face の次元と完全に対応する。
+`M` は 39,964 faces、facet は 7 点集合 2,880 個。`k`-face の link は `5−k` 次元なので、型の次元は face の次元を決める（逆は一対一ではない：次元 3・2・1 には型が 2 つずつある）。
 
 | 型 | dim | 頂点 | facet | 多重度 | join 因子 | 読み |
 |:--|--:|--:|--:|--:|:--|:--|

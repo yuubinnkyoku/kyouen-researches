@@ -17,21 +17,26 @@ proper subset is.
 
 > **Theorem.** Join the two vertices `u, v` when they lie in a common minimal
 > non-face. Then `X` is the join of the subcomplexes induced on the connected
-> components `C₁, …, Cᵣ` of that graph, and the decomposition is unique up to
-> reordering.
+> components `C₁, …, Cᵣ` of that graph, and this is the **finest** join
+> decomposition: every other decomposition coarsens it.
 
 *Proof.* A union of faces, one from each `Cᵢ`, is a face: if it were not, it
 would contain a minimal non-face, which lies inside one component by
 construction. Conversely every face splits along the components because it
 contains no minimal non-face. So the facets are exactly the unions, i.e. `X` is
 that join; and since the minimal non-faces are intrinsic, the components are too,
-so the factor multiset is an invariant of `X`. ∎
+so the factor multiset of the finest decomposition is an invariant of `X`. ∎
 
-Two consequences matter here. First, the **join rank** (the number of factors) is
-an invariant of the complex, finer than the f-vector: round 71's 8-vertex `S²` and
-`ΣC₆` have the same f-vector `(8,18,12)` and different join structure. Second, a
-join of spheres is a sphere, so every positive factorization is a proof of
-sphere-ness with no computation.
+Uniqueness holds for the *finest* decomposition only: `Δ²` is both `Δ¹ * Δ⁰` and
+the join of three points, since in both readings the facet set is `{012}`. So the
+join rank is well defined only as the number of factors of the finest
+decomposition, which is what the census below reports.
+
+Two consequences matter here. First, that **join rank** is an invariant of the
+complex finer than the f-vector: round 71's 8-vertex `S²` and `ΣC₆` have the same
+f-vector `(8,18,12)` and different join structure. Second, a join of spheres is a
+sphere, so every positive factorization is a proof of sphere-ness with no
+computation.
 
 The search for minimal non-faces is finite: every minimal non-face `S` has `S − v`
 a face for each `v ∈ S`, hence `S ⊆ F ∪ {v}` for some facet `F` and some `v ∈ S`
@@ -118,6 +123,17 @@ The vertex links of each type, by dimension and vertex count:
 Every entry is a homology sphere over `F_p` for all 25 primes `p ≤ 97`, and every
 entry of dimension ≥ 2 has trivial `π₁` (edge-path Tietze elimination).
 
+The census is not representative-based. Every one of the 37 084 nonempty links is
+put through the certifier individually — grouping by f-vector would not be enough,
+because round 71 has an explicit pair of complexes with the same f-vector that are
+not isomorphic. The result, with zero failures:
+
+```
+dim 5  smale_dim5      40        dim 2  surface      9360
+dim 4  freedman_dim4  540        dim 1  cycle       13824
+dim 3  poincare_dim3 3240        dim 0  S0          10080
+```
+
 ## Sphere certificates
 
 The chain is certified from the bottom up. Each step is a named theorem applied
@@ -169,7 +185,7 @@ geometry lives entirely in the links, not in the complex.
 
 ```
 cd research/experiments/w33-link-join-primes-20261211
-uv run --locked python run.py            # 51 s, writes output/joinprime.json
+uv run --locked python run.py            # 83 s, writes output/joinprime.json
 uv run --locked python -m unittest test_joinprime -v
 ```
 

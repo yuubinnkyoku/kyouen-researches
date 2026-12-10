@@ -167,7 +167,7 @@ class TestSphereCertificate(unittest.TestCase):
             got = J.certify_sphere(faces, {})
             self.assertFalse(got["sphere"], (name, got))
 
-    def test_two_disjoint_circles_are_not_a_sphere(self):
+    def test_a_circle_and_a_sphere_are_not_a_sphere(self):
         faces = complex_of(cycle(3) + [[10, 11, 12], [11, 12, 13], [10, 12, 13], [10, 11, 13]])
         self.assertFalse(J.certify_sphere(faces, {})["sphere"])
 
@@ -181,8 +181,9 @@ class TestCensus(unittest.TestCase):
         cls.raw = io.open(path, encoding="utf-8", newline="").read()
         cls.art = json.loads(cls.raw)
 
-    def test_artifact_and_M(self):
-        self.assertEqual(len(hashlib.sha256(self.raw.encode()).hexdigest()), 64)
+    def test_artifact_digest_and_M(self):
+        self.assertEqual(hashlib.sha256(self.raw.encode()).hexdigest(),
+                         "008d2199a11ddbdee66cfcbf0a750d6a13afe02c0b049d8438be75e1dbd990bf")
         self.assertEqual(self.art["M"]["faces"], 39964)
         self.assertEqual(self.art["M"]["facets"], 2880)
         self.assertEqual(self.art["M"]["trapped"], 90)
@@ -191,9 +192,9 @@ class TestCensus(unittest.TestCase):
         types = self.art["types"]
         self.assertEqual(len(types), 9)
         self.assertEqual(self.art["link_total"], 37084)
-        self.assertEqual(types["1/27"]["multiplicity"], 40)
-        self.assertEqual(types["2/18"]["multiplicity"], 540)
-        self.assertEqual(types["6/2"]["multiplicity"], 10080)
+        want = {"1/27": 40, "2/18": 540, "3/12": 2880, "3/8": 360,
+                "4/8": 6480, "4/6": 2880, "5/4": 8640, "5/5": 5184, "6/2": 10080}
+        self.assertEqual({k: v["multiplicity"] for k, v in types.items()}, want)
 
     def test_three_nontrivial_joins_five_primes_and_s0(self):
         types = self.art["types"]
@@ -227,6 +228,14 @@ class TestCensus(unittest.TestCase):
         self.assertTrue(types["1/27"]["certificate"].get("torsion_open"))
         self.assertEqual(types["2/18"]["certificate"]["kind"], "freedman_dim4")
         self.assertEqual(types["3/12"]["certificate"]["kind"], "poincare_dim3")
+
+    def test_every_link_is_certified(self):
+        census = self.art["link_census"]
+        self.assertEqual(census["links"], 37084)
+        self.assertEqual(census["failures"], [])
+        self.assertEqual(census["by_kind"], {
+            "0:S0": 10080, "1:cycle": 13824, "2:surface": 9360,
+            "3:poincare_dim3": 3240, "4:freedman_dim4": 540, "5:smale_dim5": 40})
 
     def test_cap_complex_is_join_prime(self):
         for name in ("M", "Delta"):

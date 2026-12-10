@@ -45,6 +45,33 @@ def type_record(faces, memo):
     return rec, factors
 
 
+def certify_all_links(faces, facets, memo):
+    """Certify the link of *every* face, not just a representative per f-vector.
+
+    Grouping by f-vector would leave open that two members of a group are
+    non-isomorphic (round 71 has an explicit f-vector match that is not an
+    isomorphism), so the universal statement "every link of dimension <= 4 is a
+    sphere" needs every face, not one per type.  The links are built from the
+    facets through each face in one pass over the facets.
+    """
+    by_face = {}
+    for q in facets:
+        qs = tuple(sorted(q))
+        for k in range(1, len(qs)):
+            for sub in J.W._subsets(qs, k):
+                rest = set(sub)
+                by_face.setdefault(sub, set()).add(tuple(x for x in qs if x not in rest))
+    kinds = {}
+    failures = []
+    for face, fac in by_face.items():
+        rec = J.certify_sphere(J.faces_of(fac), memo)
+        key = "%s:%s" % (rec["dim"], rec["kind"])
+        kinds[key] = kinds.get(key, 0) + 1
+        if not rec["sphere"]:
+            failures.append({"face": list(face), "kind": rec["kind"]})
+    return len(by_face), kinds, failures
+
+
 def main():
     arts = {"round": 76, "primes": J.PRIMES, "types": {}, "chain": {},
             "boards": {}, "checks": []}
@@ -80,6 +107,14 @@ def main():
     arts["link_total"] = sum(r["multiplicity"] for r in arts["types"].values())
     assert arts["link_total"] == 37084, arts["link_total"]
     arts["checks"].append("link multiplicities sum to 37084")
+
+    print("stage: certify every link", flush=True)
+    n_links, link_kinds, link_failures = certify_all_links(faces, facets, memo)
+    arts["link_census"] = {"links": n_links, "by_kind": link_kinds,
+                          "failures": link_failures}
+    assert n_links == 37084, n_links
+    assert not link_failures, link_failures[:3]
+    arts["checks"].append("all %d links certified, 0 failures" % n_links)
 
     print("stage: chain", flush=True)
     # ---- the link chain

@@ -137,8 +137,21 @@
  },
  "checks": [
   "link multiplicities sum to 37084",
+  "all 37084 links certified, 0 failures",
   "link chain counts match the vertex counts"
  ],
+ "link_census": {
+  "by_kind": {
+   "0:S0": 10080,
+   "1:cycle": 13824,
+   "2:surface": 9360,
+   "3:poincare_dim3": 3240,
+   "4:freedman_dim4": 540,
+   "5:smale_dim5": 40
+  },
+  "failures": [],
+  "links": 37084
+ },
  "link_total": 37084,
  "primes": [
   2,

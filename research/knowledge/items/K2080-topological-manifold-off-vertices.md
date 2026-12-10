@@ -1,13 +1,13 @@
 ---
 id: K2080
-title: "M(W(3,3)) の全リンクは dim ≤ 4 で球面（dim ≤ 2 は初等、dim 3 は Poincaré、dim 4 は Freedman）なので、M は 40 頂点を除くすべての点で位相 6 多様体である。頂点リンク 1/27（27 頂点・504 facet）は単連結な homology 5-sphere で、H₂(L;Z) = 0 ならば Smale により M 全体が位相 6 多様体になる"
+title: "M(W(3,3)) の全リンク 37,084 個は dim ≤ 4 で球面（dim ≤ 2 は初等、dim 3 は Poincaré、dim 4 は位相圏の Freedman）なので、M は 40 頂点を除くすべての点で位相 6 多様体である。頂点リンク 1/27（27 頂点・504 facet）は単連結な 5 次元位相多様体で、Z/p（p ≤ 97）では S⁵ の homology を持ち、H₂(L;Z) = 0 ならば Smale により M 全体が位相 6 多様体になる"
 kind: proposition
 status: proved
 topics: [geometry, verification]
 aliases:
 - "M(W(3,3)) is a topological 6-manifold off its 40 vertices"
 - "every link of M(W(3,3)) of dimension at most 4 is a sphere"
-- "the vertex link of M(W(3,3)) is a simply connected homology 5-sphere"
+- "the vertex link of M(W(3,3)) is a simply connected 5-manifold whose homology is that of S^5 over every p <= 97"
 - "M(W(3,3)) is a topological 6-manifold iff H_2 of its vertex link vanishes"
 - "M(W(3,3)) は頂点以外では位相 6 多様体"
 - "頂点リンクの H₂ だけが位相多様体性の障害"
@@ -33,7 +33,7 @@ artifacts:
   note: "9 型の代表について dim・f-vector・homology・π₁・join 分解・証明器の判定・25 素数の torsion scan を artifact に書き、リンク鎖を列挙する"
 - path: research/experiments/w33-link-join-primes-20261211/output/joinprime.json
   role: data
-  note: "1/27 の証明器は kind smale_dim5・torsion_open true、2/18 は freedman_dim4、3/12 と 3/8 は poincare_dim3、4/8・4/6 は surface、5/4・5/5 は cycle、6/2 は S0。sha256 87432c5dfb6df60beeb30dc0865c084b0f68957fa54bd69294b6ccd25575cfa2"
+  note: "1/27 の証明器は kind smale_dim5・torsion_open true、2/18 は freedman_dim4、3/12 と 3/8 は poincare_dim3、4/8・4/6 は surface、5/4・5/5 は cycle、6/2 は S0。sha256 008d2199a11ddbdee66cfcbf0a750d6a13afe02c0b049d8438be75e1dbd990bf"
 - path: research/experiments/w33-link-join-primes-20261211/test_joinprime.py
   role: verifier
   note: "24 tests。球面証明器の正負 control（torus・RP²・単体・頂点共有 2 球面を拒否）と、artifact の証明器 kind・リンク鎖・多重度の pin"
@@ -43,9 +43,9 @@ artifacts:
 
 `M = M(W(3,3))` は 40 点に台を持ち、面は cap（pairwise non-collinear な点集合）で、2880 個の 7-cap が生成する 6 次元複体である。以下を主張する。
 
-1. `M` の**すべての face `σ` について、dim σ ≥ 1 ならば `lk(σ)` は球面**である。
+1. `M` の**すべての face `σ` について、dim σ ≥ 1 ならば `lk(σ)` は球面**である。これは 37,084 個の link すべてを個別に証明器にかけて確かめた（種類ごとの代表ではない）：内訳は `S⁰` 10,080・cycle 13,824・surface 9,360・Poincaré 3,240・Freedman 540・Smale 40、失敗 0。
 2. したがって **`M` は 40 頂点を除くすべての点で位相 6 多様体**である。
-3. 頂点リンク `L = 1/27`（27 頂点・504 facet）は閉・単連結・orientable な homology 5-sphere で、`H₂(L;Z) = 0` ならば Smale により `L ≅ S⁵`、ゆえに `M` は位相 6 多様体である。
+3. 頂点リンク `L = 1/27`（27 頂点・504 facet）は閉・単連結・orientable な 5 次元位相多様体で、`H_*(L;Z/p) ≅ H_*(S⁵;Z/p)` が 25 素数 `p ≤ 97` で成り立つ。整係数で `H_*(L;Z) ≅ H_*(S⁵;Z)` は未決だが、`H₂(L;Z) = 0` ならば Smale により `L ≅ S⁵`、ゆえに `M` は位相 6 多様体である。
 
 # リンク次元の梯子
 
@@ -68,7 +68,7 @@ k=6    : 2880     (facet, link は空)
 
 - **dim ≤ 2 — 初等。** 2 点（`S⁰`）、cycle（`S¹`）、連結な閉曲面で `χ = 2` のもの（球面の分類で `S²`）。`4/8`・`4/6` は `χ = 2`、`5/4`・`5/5` は `χ = 0`、`6/2` は 2 点。
 - **dim 3 — Poincaré。** 閉・orientable な 3 次元多様体で reduced homology が `S³` のものは `π₁ = 1` ならば `S³`。`3/12`・`3/8` が該当する（`3/8` は 16-cell で、より強く `S⁰*S⁰*S⁰*S⁰`）。
-- **dim 4 — Freedman。** 閉 4 次元多様体で `S⁴` と homotopy 同値なものは `S⁴` に同相。`2/18` が該当する。
+- **dim 4 — Freedman。** **位相** 4 次元多様体で `S⁴` と homotopy 同値なものは `S⁴` に同相（滑らかな圏では 4 次元 Poincaré 予想で未解決なので、圏の指定は必須である）。`2/18` が該当する。
 
 dim 3・4 では**整係数 homology の追加計算が要らない**。Poincaré 双対性が `H_i` を `H^{n−i}` に置き換え、`π₁ = 1` が torsion を落とす：
 
