@@ -1,0 +1,20 @@
+(1) 4-to-1 check: A_k(h) vs N/4
+k=3 h=1: A=512 (2^{3k}=512) N=2048 N/4=512 match=true
+k=3 h=3: A=512 (2^{3k}=512) N=2048 N/4=512 match=true
+k=3 h=5: A=512 (2^{3k}=512) N=2048 N/4=512 match=true
+k=4 h=1: A=4096 (2^{3k}=4096) N=16384 N/4=4096 match=true
+k=4 h=3: A=4096 (2^{3k}=4096) N=16384 N/4=4096 match=true
+k=4 h=5: A=4096 (2^{3k}=4096) N=16384 N/4=4096 match=true
+(2) M'_j(t) = 2^{3j} check:
+j=3 t=1: M'=512 (2^{3j}=512) match=true
+j=3 t=2: M'=512 (2^{3j}=512) match=true
+j=3 t=3: M'=512 (2^{3j}=512) match=true
+j=3 t=4: M'=512 (2^{3j}=512) match=true
+j=3 t=6: M'=512 (2^{3j}=512) match=true
+j=3 t=8: M'=512 (2^{3j}=512) match=true
+j=4 t=1: M'=4096 (2^{3j}=4096) match=true
+j=4 t=2: M'=4096 (2^{3j}=4096) match=true
+j=4 t=3: M'=4096 (2^{3j}=4096) match=true
+j=4 t=4: M'=4096 (2^{3j}=4096) match=true
+j=4 t=6: M'=4096 (2^{3j}=4096) match=true
+j=4 t=8: M'=4096 (2^{3j}=4096) match=true
