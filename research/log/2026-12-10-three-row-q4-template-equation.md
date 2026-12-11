@@ -3273,3 +3273,34 @@ m=37 最終区間二重計算一致の記録・開示修正と K2076 frontmatter
    空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
    check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン
    到達不可（scheduled task 実行）。
+
+## 追記 68（2026-12-11 09:00-09:15Z・高速レーン: 補題 MINDEP と対角 comp_c 閉形式の出版）
+
+1. **補題 MINDEP（B_c(s) の m 独立性）を紙証明化**: counter333_perspan.js
+   の正規化（並進のみ・全行最小列 0）と完全列挙（各行 C(m,3)）を精査し、
+   ①並進不変性（τ_d は円を円に写す）②カノニカルクラス集合の m 非依存
+   （幅 m の完全列挙は各 K をちょうど m−s 配置で実現）③活動性/comp_c
+   の軌道不変性 の 3 点から B_c(s) = Σ_{K∈𝒜(s)} comp_c(K) が m 独立
+   （全称）であることを確認。主張 49 の「m 独立性は機械検証・全称は
+   予想」フラグを解消し、出版 B_c(s) 表 s=2..13 を普遍定数に昇格・
+   階段・補題 DELTA も全称化（K2106 アメンド 11 の次課題 1 を完了）。
+2. **例外的対角 3 クラスの個別 per-U を計算**（diag333_exceptions.js・
+   counter 系とコード非共有）: (1,2) = (0,8,20,6)〔n211=5・n220=9〕・
+   (1,3) = (2,3) = (0,20,32,6)〔各 n211=8・n220=9・x→s−x 鏡映で同型〕。
+   s=3 和が出版 dB 行 (0,40,64,12) と厳密一致・comp3=6 は全クラスで
+   成立。**対角 comp_c の 4 チャンネル閉形式（全称・D211+MINDEP の系）**:
+   comp0^diag = 0・comp1^diag = 48m−136・comp2^diag = 84m−232・
+   comp3^diag = 6C(m,3)（m=5..13 で 6C(m,3) 恒等を機械検証）。
+   初回実装でマスク構築バグ（ポイント索引を 1≪idx にすべき所を素の
+   値で OR・comps 全 0 で即座に検知）→ 修正後 DIAG333-EXC ALL PASS。
+3. **出版**: kit 主張 51・アメンド 69・K2106 アメンド 13・追記 68・
+   MANIFEST 2 pin（diag333_exceptions.js/.log）。
+4. **背景プロセス**: m=38 walk 健全（09:01Z nextI=5,888・ckpt 更新
+   継続・ETA ~10:30Z・完走後 verify_m38.sh 25 予測照合）・stream
+   m=15/16 実行中（09:01Z 時点でログ未出力・STREAM333/SPANB 行は各 m
+   完了時のみ出力・B(14)/B(15) 回収は次回以降）。
+5. エピステミック: MINDEP・例外 per-U・対角閉形式は紙証明（全称）・
+   B_c(s) 表の値自体は有限計算（s=2..13・s≥14 は未測定）・11×11 空盤は
+   UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
+   check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン
+   到達不可（scheduled task 実行）。
