@@ -1,0 +1,1 @@
+{"path":"/home/user/knowledge/kyouen-research/_delta3-m33-v64-lane/scripts/band_profile.js","content":"// band_profile.js -- decisive diagnostic for the size-conditioned model:\n// empirical P(eligibl
