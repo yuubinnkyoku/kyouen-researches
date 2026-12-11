@@ -1,0 +1,2514 @@
+{
+ "aggregate": {
+  "dead_matches": 108,
+  "dead_tests": 108,
+  "degrees_censused": 90,
+  "f2_matches": 100,
+  "f2_tests": 100,
+  "not_split_rows": 6,
+  "over_budget_rows": 2,
+  "rows": 16,
+  "split_direct_sum_matches": 50,
+  "split_direct_sum_tests": 50,
+  "split_rows": 8
+ },
+ "boards": {
+  "GQ(2,4)": {
+   "board": "GQ(2,4)",
+   "sides": {
+    "M": {
+     "rows": [
+      {
+       "board": "GQ(2,4)",
+       "build_seconds": 0.1,
+       "chain_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "dead_counts": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "dead_degrees": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "dead_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       "extension_created_degrees": [],
+       "inherited_degrees": [],
+       "live_counts": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "name": "GQ(2,4)/M/G",
+       "order": 51840,
+       "side": "M",
+       "split_forbidden": false,
+       "split_verdict": "split",
+       "subgroup": "G"
+      },
+      {
+       "board": "GQ(2,4)",
+       "build_seconds": 0.0,
+       "chain_counts": [
+        4,
+        9,
+        18,
+        23,
+        13,
+        5
+       ],
+       "dead_counts": [
+        0,
+        5,
+        17,
+        22,
+        11,
+        4
+       ],
+       "dead_degrees": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "dead_dimensions": [
+        0,
+        0,
+        2,
+        4,
+        0,
+        1
+       ],
+       "extension_created_degrees": [],
+       "inherited_degrees": [],
+       "live_counts": [
+        4,
+        4,
+        1,
+        1,
+        2,
+        1
+       ],
+       "name": "GQ(2,4)/M/Sylow2",
+       "order": 128,
+       "side": "M",
+       "split_forbidden": false,
+       "split_verdict": "not_split",
+       "subgroup": "Sylow2"
+      }
+     ]
+    },
+    "delta": {
+     "rows": [
+      {
+       "board": "GQ(2,4)",
+       "build_seconds": 0.1,
+       "chain_counts": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1
+       ],
+       "dead_counts": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        1
+       ],
+       "dead_degrees": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "dead_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+       ],
+       "extension_created_degrees": [],
+       "inherited_degrees": [],
+       "live_counts": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "name": "GQ(2,4)/delta/G",
+       "order": 51840,
+       "side": "delta",
+       "split_forbidden": false,
+       "split_verdict": "split",
+       "subgroup": "G"
+      },
+      {
+       "board": "GQ(2,4)",
+       "build_seconds": 0.0,
+       "chain_counts": [
+        4,
+        9,
+        18,
+        23,
+        22,
+        5
+       ],
+       "dead_counts": [
+        0,
+        5,
+        17,
+        22,
+        20,
+        4
+       ],
+       "dead_degrees": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "dead_dimensions": [
+        0,
+        0,
+        2,
+        0,
+        5,
+        1
+       ],
+       "extension_created_degrees": [],
+       "inherited_degrees": [],
+       "live_counts": [
+        4,
+        4,
+        1,
+        1,
+        2,
+        1
+       ],
+       "name": "GQ(2,4)/delta/Sylow2",
+       "order": 128,
+       "side": "delta",
+       "split_forbidden": false,
+       "split_verdict": "not_split",
+       "subgroup": "Sylow2"
+      }
+     ]
+    }
+   }
+  },
+  "H(3,4)": {
+   "board": "H(3,4)",
+   "sides": {
+    "M": {
+     "rows": [
+      {
+       "board": "H(3,4)",
+       "build_seconds": 4.8,
+       "chain_counts": [
+        1,
+        1,
+        3,
+        3,
+        4,
+        4,
+        3,
+        2,
+        2
+       ],
+       "dead_counts": [
+        0,
+        1,
+        3,
+        3,
+        2,
+        2,
+        3,
+        2,
+        2
+       ],
+       "dead_degrees": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "dead_dimensions": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "extension_created_degrees": [],
+       "inherited_degrees": [],
+       "live_counts": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0
+       ],
+       "name": "H(3,4)/M/G",
+       "order": 51840,
+       "side": "M",
+       "split_forbidden": false,
+       "split_verdict": "split",
+       "subgroup": "G"
+      },
+      {
+       "board": "H(3,4)",
+       "build_seconds": 3.1,
+       "chain_counts": [
+        4,
+        14,
+        67,
+        168,
+        210,
+        155,
+        77,
+        24,
+        6
+       ],
+       "dead_counts": [
+        0,
+        7,
+        40,
+        42,
+        18,
+        10,
+        25,
+        17,
+        6
+       ],
+       "dead_degrees": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "dead_dimensions": [
+        0,
+        0,
+        10,
+        1,
+        0,
+        0,
+        4,
+        0,
+        0
+       ],
+       "extension_created_degrees": [],
+       "inherited_degrees": [],
+       "live_counts": [
+        4,
+        7,
+        27,
+        126,
+        192,
+        145,
+        52,
+        7,
+        0
+       ],
+       "name": "H(3,4)/M/Sylow2",
+       "order": 128,
+       "side": "M",
+       "split_forbidden": false,
+       "split_verdict": "over",
+       "subgroup": "Sylow2"
+      }
+     ]
+    },
+    "delta": {
+     "rows": [
+      {
+       "board": "H(3,4)",
+       "build_seconds": 7.6,
+       "chain_counts": [
+        1,
+        1,
+        3,
+        4,
+        7,
+        5,
+        4,
+        2,
+        2
+       ],
+       "dead_counts": [
+        0,
+        1,
+        3,
+        4,
+        4,
+        2,
+        4,
+        2,
+        2
+       ],
+       "dead_degrees": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "dead_dimensions": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0
+       ],
+       "extension_created_degrees": [],
+       "inherited_degrees": [],
+       "live_counts": [
+        1,
+        0,
+        0,
+        0,
+        3,
+        3,
+        0,
+        0,
+        0
+       ],
+       "name": "H(3,4)/delta/G",
+       "order": 51840,
+       "side": "delta",
+       "split_forbidden": false,
+       "split_verdict": "split",
+       "subgroup": "G"
+      },
+      {
+       "board": "H(3,4)",
+       "build_seconds": 5.4,
+       "chain_counts": [
+        4,
+        14,
+        67,
+        188,
+        333,
+        272,
+        125,
+        24,
+        6
+       ],
+       "dead_counts": [
+        0,
+        7,
+        40,
+        58,
+        51,
+        10,
+        31,
+        17,
+        6
+       ],
+       "dead_degrees": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "dead_dimensions": [
+        0,
+        0,
+        10,
+        0,
+        16,
+        0,
+        10,
+        0,
+        0
+       ],
+       "extension_created_degrees": [],
+       "inherited_degrees": [],
+       "live_counts": [
+        4,
+        7,
+        27,
+        130,
+        282,
+        262,
+        94,
+        7,
+        0
+       ],
+       "name": "H(3,4)/delta/Sylow2",
+       "order": 128,
+       "side": "delta",
+       "split_forbidden": false,
+       "split_verdict": "over",
+       "subgroup": "Sylow2"
+      }
+     ]
+    }
+   }
+  },
+  "W(3,3)": {
+   "board": "W(3,3)",
+   "sides": {
+    "M": {
+     "rows": [
+      {
+       "board": "W(3,3)",
+       "build_seconds": 4.5,
+       "chain_counts": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1
+       ],
+       "dead_counts": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+       ],
+       "dead_degrees": [
+        1,
+        3,
+        5
+       ],
+       "dead_dimensions": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+       ],
+       "extension_created_degrees": [],
+       "inherited_degrees": [],
+       "live_counts": [
+        1,
+        0,
+        2,
+        1,
+        2,
+        1,
+        1
+       ],
+       "name": "W(3,3)/M/G",
+       "order": 25920,
+       "side": "M",
+       "split_forbidden": false,
+       "split_verdict": "not_split",
+       "subgroup": "G"
+      },
+      {
+       "board": "W(3,3)",
+       "build_seconds": 2.1,
+       "chain_counts": [
+        2,
+        15,
+        52,
+        156,
+        216,
+        163,
+        45
+       ],
+       "dead_counts": [
+        0,
+        9,
+        0,
+        3,
+        0,
+        11,
+        0
+       ],
+       "dead_degrees": [
+        1,
+        3,
+        5
+       ],
+       "dead_dimensions": [
+        0,
+        9,
+        0,
+        3,
+        0,
+        11,
+        0
+       ],
+       "extension_created_degrees": [
+        3
+       ],
+       "inherited_degrees": [],
+       "live_counts": [
+        2,
+        6,
+        52,
+        153,
+        216,
+        152,
+        45
+       ],
+       "name": "W(3,3)/M/Sylow2",
+       "order": 64,
+       "side": "M",
+       "split_forbidden": true,
+       "split_verdict": "not_split",
+       "subgroup": "Sylow2"
+      }
+     ]
+    },
+    "delta": {
+     "rows": [
+      {
+       "board": "W(3,3)",
+       "build_seconds": 3.8,
+       "chain_counts": [
+        1,
+        1,
+        2,
+        3,
+        2,
+        2,
+        1
+       ],
+       "dead_counts": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+       ],
+       "dead_degrees": [
+        1,
+        3,
+        5
+       ],
+       "dead_dimensions": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+       ],
+       "extension_created_degrees": [],
+       "inherited_degrees": [],
+       "live_counts": [
+        1,
+        0,
+        2,
+        2,
+        2,
+        1,
+        1
+       ],
+       "name": "W(3,3)/delta/G",
+       "order": 25920,
+       "side": "delta",
+       "split_forbidden": false,
+       "split_verdict": "not_split",
+       "subgroup": "G"
+      },
+      {
+       "board": "W(3,3)",
+       "build_seconds": 2.0,
+       "chain_counts": [
+        2,
+        15,
+        52,
+        160,
+        216,
+        163,
+        45
+       ],
+       "dead_counts": [
+        0,
+        9,
+        0,
+        3,
+        0,
+        11,
+        0
+       ],
+       "dead_degrees": [
+        1,
+        3,
+        5
+       ],
+       "dead_dimensions": [
+        0,
+        9,
+        0,
+        3,
+        0,
+        11,
+        0
+       ],
+       "extension_created_degrees": [
+        3
+       ],
+       "inherited_degrees": [],
+       "live_counts": [
+        2,
+        6,
+        52,
+        157,
+        216,
+        152,
+        45
+       ],
+       "name": "W(3,3)/delta/Sylow2",
+       "order": 64,
+       "side": "delta",
+       "split_forbidden": true,
+       "split_verdict": "not_split",
+       "subgroup": "Sylow2"
+      }
+     ]
+    }
+   }
+  },
+  "doily": {
+   "board": "doily",
+   "sides": {
+    "M": {
+     "rows": [
+      {
+       "board": "doily",
+       "build_seconds": 0.0,
+       "chain_counts": [
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "dead_counts": [
+        0,
+        1,
+        1,
+        1,
+        1
+       ],
+       "dead_degrees": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "dead_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "extension_created_degrees": [],
+       "inherited_degrees": [],
+       "live_counts": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
+       "name": "doily/M/G",
+       "order": 720,
+       "side": "M",
+       "split_forbidden": false,
+       "split_verdict": "split",
+       "subgroup": "G"
+      },
+      {
+       "board": "doily",
+       "build_seconds": 0.0,
+       "chain_counts": [
+        4,
+        8,
+        8,
+        5,
+        2
+       ],
+       "dead_counts": [
+        0,
+        4,
+        7,
+        5,
+        2
+       ],
+       "dead_degrees": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "dead_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "extension_created_degrees": [],
+       "inherited_degrees": [],
+       "live_counts": [
+        4,
+        4,
+        1,
+        0,
+        0
+       ],
+       "name": "doily/M/Sylow2",
+       "order": 16,
+       "side": "M",
+       "split_forbidden": false,
+       "split_verdict": "split",
+       "subgroup": "Sylow2"
+      }
+     ]
+    },
+    "delta": {
+     "rows": [
+      {
+       "board": "doily",
+       "build_seconds": 0.0,
+       "chain_counts": [
+        1,
+        1,
+        2,
+        1,
+        1
+       ],
+       "dead_counts": [
+        0,
+        1,
+        2,
+        1,
+        1
+       ],
+       "dead_degrees": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "dead_dimensions": [
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "extension_created_degrees": [],
+       "inherited_degrees": [],
+       "live_counts": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
+       "name": "doily/delta/G",
+       "order": 720,
+       "side": "delta",
+       "split_forbidden": false,
+       "split_verdict": "split",
+       "subgroup": "G"
+      },
+      {
+       "board": "doily",
+       "build_seconds": 0.0,
+       "chain_counts": [
+        4,
+        8,
+        12,
+        5,
+        2
+       ],
+       "dead_counts": [
+        0,
+        4,
+        11,
+        5,
+        2
+       ],
+       "dead_degrees": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "dead_dimensions": [
+        0,
+        0,
+        4,
+        0,
+        0
+       ],
+       "extension_created_degrees": [],
+       "inherited_degrees": [],
+       "live_counts": [
+        4,
+        4,
+        1,
+        0,
+        0
+       ],
+       "name": "doily/delta/Sylow2",
+       "order": 16,
+       "side": "delta",
+       "split_forbidden": false,
+       "split_verdict": "split",
+       "subgroup": "Sylow2"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "census": [
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 0,
+   "dead_chains_here": 0,
+   "degree": 0,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "doily/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 0,
+   "dead_chains_here": 1,
+   "degree": 1,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "doily/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 1,
+   "dead_chains_here": 2,
+   "degree": 2,
+   "deviation": 0,
+   "factors": [
+    2
+   ],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 0,
+   "row": "doily/delta/G",
+   "summands": 1
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 2,
+   "dead_chains_here": 1,
+   "degree": 3,
+   "deviation": -1,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 0,
+   "row": "doily/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 1,
+   "dead_chains_here": 1,
+   "degree": 4,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "doily/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 0,
+   "dead_chains_here": 0,
+   "degree": 0,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "doily/delta/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 0,
+   "dead_chains_here": 4,
+   "degree": 1,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "doily/delta/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 4,
+   "dead_chains_below": 4,
+   "dead_chains_here": 11,
+   "degree": 2,
+   "deviation": 0,
+   "factors": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 4,
+   "rank": 0,
+   "row": "doily/delta/Sylow2",
+   "summands": 4
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 11,
+   "dead_chains_here": 5,
+   "degree": 3,
+   "deviation": -4,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 4,
+   "rank": 0,
+   "row": "doily/delta/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 5,
+   "dead_chains_here": 2,
+   "degree": 4,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "doily/delta/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 0,
+   "dead_chains_here": 0,
+   "degree": 0,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "doily/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 0,
+   "dead_chains_here": 1,
+   "degree": 1,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "doily/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 1,
+   "dead_chains_here": 1,
+   "degree": 2,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "doily/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 1,
+   "dead_chains_here": 1,
+   "degree": 3,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "doily/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 1,
+   "dead_chains_here": 1,
+   "degree": 4,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "doily/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 0,
+   "dead_chains_here": 0,
+   "degree": 0,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "doily/M/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 0,
+   "dead_chains_here": 4,
+   "degree": 1,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "doily/M/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 4,
+   "dead_chains_here": 7,
+   "degree": 2,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "doily/M/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 7,
+   "dead_chains_here": 5,
+   "degree": 3,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "doily/M/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 5,
+   "dead_chains_here": 2,
+   "degree": 4,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "doily/M/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 0,
+   "dead_chains_here": 0,
+   "degree": 0,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "GQ(2,4)/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 0,
+   "dead_chains_here": 1,
+   "degree": 1,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "GQ(2,4)/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 1,
+   "dead_chains_here": 1,
+   "degree": 2,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "GQ(2,4)/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 1,
+   "dead_chains_here": 1,
+   "degree": 3,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "GQ(2,4)/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 1,
+   "dead_chains_here": 2,
+   "degree": 4,
+   "deviation": 0,
+   "factors": [
+    2
+   ],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 0,
+   "row": "GQ(2,4)/delta/G",
+   "summands": 1
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 2,
+   "dead_chains_here": 1,
+   "degree": 5,
+   "deviation": -1,
+   "factors": [
+    2
+   ],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 2,
+   "rank": 0,
+   "row": "GQ(2,4)/delta/G",
+   "summands": 1
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 0,
+   "dead_chains_here": 0,
+   "degree": 0,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "GQ(2,4)/delta/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 0,
+   "dead_chains_here": 5,
+   "degree": 1,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "GQ(2,4)/delta/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 5,
+   "dead_chains_here": 17,
+   "degree": 2,
+   "deviation": 0,
+   "factors": [
+    2
+   ],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 0,
+   "row": "GQ(2,4)/delta/Sylow2",
+   "summands": 1
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 17,
+   "dead_chains_here": 22,
+   "degree": 3,
+   "deviation": -1,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [
+    2
+   ],
+   "predicted_f2": 1,
+   "rank": 0,
+   "row": "GQ(2,4)/delta/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 7,
+   "dead_chains_below": 22,
+   "dead_chains_here": 20,
+   "degree": 4,
+   "deviation": 1,
+   "factors": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "four_count": 0,
+   "live_factors": [
+    2
+   ],
+   "predicted_f2": 6,
+   "rank": 0,
+   "row": "GQ(2,4)/delta/Sylow2",
+   "summands": 6
+  },
+  {
+   "actual_f2": 2,
+   "dead_chains_below": 20,
+   "dead_chains_here": 4,
+   "degree": 5,
+   "deviation": -5,
+   "factors": [
+    2
+   ],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 7,
+   "rank": 0,
+   "row": "GQ(2,4)/delta/Sylow2",
+   "summands": 1
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 0,
+   "dead_chains_here": 0,
+   "degree": 0,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "GQ(2,4)/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 0,
+   "dead_chains_here": 1,
+   "degree": 1,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "GQ(2,4)/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 1,
+   "dead_chains_here": 1,
+   "degree": 2,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "GQ(2,4)/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 1,
+   "dead_chains_here": 1,
+   "degree": 3,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "GQ(2,4)/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 1,
+   "dead_chains_here": 1,
+   "degree": 4,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "GQ(2,4)/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 1,
+   "dead_chains_here": 1,
+   "degree": 5,
+   "deviation": 0,
+   "factors": [
+    2
+   ],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 0,
+   "row": "GQ(2,4)/M/G",
+   "summands": 1
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 0,
+   "dead_chains_here": 0,
+   "degree": 0,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "GQ(2,4)/M/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 0,
+   "dead_chains_here": 5,
+   "degree": 1,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "GQ(2,4)/M/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 5,
+   "dead_chains_here": 17,
+   "degree": 2,
+   "deviation": 0,
+   "factors": [
+    2
+   ],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 0,
+   "row": "GQ(2,4)/M/Sylow2",
+   "summands": 1
+  },
+  {
+   "actual_f2": 2,
+   "dead_chains_below": 17,
+   "dead_chains_here": 22,
+   "degree": 3,
+   "deviation": -2,
+   "factors": [
+    2,
+    2,
+    2
+   ],
+   "four_count": 0,
+   "live_factors": [
+    2
+   ],
+   "predicted_f2": 4,
+   "rank": 0,
+   "row": "GQ(2,4)/M/Sylow2",
+   "summands": 3
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 22,
+   "dead_chains_here": 11,
+   "degree": 4,
+   "deviation": -3,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [
+    2
+   ],
+   "predicted_f2": 3,
+   "rank": 0,
+   "row": "GQ(2,4)/M/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 2,
+   "dead_chains_below": 11,
+   "dead_chains_here": 4,
+   "degree": 5,
+   "deviation": 1,
+   "factors": [
+    2
+   ],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 0,
+   "row": "GQ(2,4)/M/Sylow2",
+   "summands": 1
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 0,
+   "dead_chains_here": 0,
+   "degree": 0,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "W(3,3)/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 0,
+   "dead_chains_here": 1,
+   "degree": 1,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "W(3,3)/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 1,
+   "dead_chains_here": 0,
+   "degree": 2,
+   "deviation": 0,
+   "factors": [
+    6
+   ],
+   "four_count": 0,
+   "live_factors": [
+    12
+   ],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "W(3,3)/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 0,
+   "dead_chains_here": 1,
+   "degree": 3,
+   "deviation": 1,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "W(3,3)/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 1,
+   "dead_chains_here": 0,
+   "degree": 4,
+   "deviation": -1,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "W(3,3)/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 0,
+   "dead_chains_here": 1,
+   "degree": 5,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "W(3,3)/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 1,
+   "dead_chains_here": 0,
+   "degree": 6,
+   "deviation": -1,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "W(3,3)/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 0,
+   "dead_chains_here": 0,
+   "degree": 0,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "W(3,3)/delta/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 0,
+   "dead_chains_here": 9,
+   "degree": 1,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "W(3,3)/delta/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 9,
+   "dead_chains_here": 0,
+   "degree": 2,
+   "deviation": -1,
+   "factors": [
+    2
+   ],
+   "four_count": 0,
+   "live_factors": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "predicted_f2": 1,
+   "rank": 0,
+   "row": "W(3,3)/delta/Sylow2",
+   "summands": 1
+  },
+  {
+   "actual_f2": 15,
+   "dead_chains_below": 0,
+   "dead_chains_here": 3,
+   "degree": 3,
+   "deviation": 8,
+   "factors": [
+    2,
+    4,
+    4
+   ],
+   "four_count": 2,
+   "live_factors": [
+    2,
+    2,
+    2
+   ],
+   "predicted_f2": 7,
+   "rank": 3,
+   "row": "W(3,3)/delta/Sylow2",
+   "summands": 3
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 3,
+   "dead_chains_here": 0,
+   "degree": 4,
+   "deviation": -3,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 4,
+   "rank": 1,
+   "row": "W(3,3)/delta/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 10,
+   "dead_chains_below": 0,
+   "dead_chains_here": 11,
+   "degree": 5,
+   "deviation": 0,
+   "factors": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 10,
+   "rank": 0,
+   "row": "W(3,3)/delta/Sylow2",
+   "summands": 10
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 11,
+   "dead_chains_here": 0,
+   "degree": 6,
+   "deviation": -11,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 11,
+   "rank": 1,
+   "row": "W(3,3)/delta/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 0,
+   "dead_chains_here": 0,
+   "degree": 0,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "W(3,3)/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 0,
+   "dead_chains_here": 1,
+   "degree": 1,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "W(3,3)/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 1,
+   "dead_chains_here": 0,
+   "degree": 2,
+   "deviation": -1,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "W(3,3)/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 0,
+   "dead_chains_here": 1,
+   "degree": 3,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "W(3,3)/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 1,
+   "dead_chains_here": 0,
+   "degree": 4,
+   "deviation": -1,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "W(3,3)/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 0,
+   "dead_chains_here": 1,
+   "degree": 5,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "W(3,3)/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 1,
+   "dead_chains_here": 0,
+   "degree": 6,
+   "deviation": -1,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "W(3,3)/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 0,
+   "dead_chains_here": 0,
+   "degree": 0,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "W(3,3)/M/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 0,
+   "dead_chains_here": 9,
+   "degree": 1,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "W(3,3)/M/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 9,
+   "dead_chains_here": 0,
+   "degree": 2,
+   "deviation": -1,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "W(3,3)/M/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 11,
+   "dead_chains_below": 0,
+   "dead_chains_here": 3,
+   "degree": 3,
+   "deviation": 8,
+   "factors": [
+    2,
+    4,
+    4
+   ],
+   "four_count": 2,
+   "live_factors": [
+    2,
+    2,
+    2
+   ],
+   "predicted_f2": 3,
+   "rank": 0,
+   "row": "W(3,3)/M/Sylow2",
+   "summands": 3
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 3,
+   "dead_chains_here": 0,
+   "degree": 4,
+   "deviation": -3,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 4,
+   "rank": 1,
+   "row": "W(3,3)/M/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 10,
+   "dead_chains_below": 0,
+   "dead_chains_here": 11,
+   "degree": 5,
+   "deviation": 0,
+   "factors": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 10,
+   "rank": 0,
+   "row": "W(3,3)/M/Sylow2",
+   "summands": 10
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 11,
+   "dead_chains_here": 0,
+   "degree": 6,
+   "deviation": -11,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 11,
+   "rank": 1,
+   "row": "W(3,3)/M/Sylow2",
+   "summands": 0
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 0,
+   "dead_chains_here": 0,
+   "degree": 0,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "H(3,4)/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 0,
+   "dead_chains_here": 1,
+   "degree": 1,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "H(3,4)/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 1,
+   "dead_chains_here": 3,
+   "degree": 2,
+   "deviation": 0,
+   "factors": [
+    2
+   ],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 0,
+   "row": "H(3,4)/delta/G",
+   "summands": 1
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 3,
+   "dead_chains_here": 4,
+   "degree": 3,
+   "deviation": -1,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 0,
+   "row": "H(3,4)/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 2,
+   "dead_chains_below": 4,
+   "dead_chains_here": 4,
+   "degree": 4,
+   "deviation": 1,
+   "factors": [
+    2,
+    18
+   ],
+   "four_count": 0,
+   "live_factors": [
+    18
+   ],
+   "predicted_f2": 1,
+   "rank": 0,
+   "row": "H(3,4)/delta/G",
+   "summands": 1
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 4,
+   "dead_chains_here": 2,
+   "degree": 5,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 0,
+   "row": "H(3,4)/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 2,
+   "dead_chains_below": 2,
+   "dead_chains_here": 4,
+   "degree": 6,
+   "deviation": 0,
+   "factors": [
+    2,
+    2
+   ],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 2,
+   "rank": 0,
+   "row": "H(3,4)/delta/G",
+   "summands": 2
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 4,
+   "dead_chains_here": 2,
+   "degree": 7,
+   "deviation": -2,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 2,
+   "rank": 0,
+   "row": "H(3,4)/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 2,
+   "dead_chains_here": 2,
+   "degree": 8,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "H(3,4)/delta/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 0,
+   "dead_chains_here": 0,
+   "degree": 0,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 1,
+   "row": "H(3,4)/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 0,
+   "dead_chains_here": 1,
+   "degree": 1,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "H(3,4)/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 1,
+   "dead_chains_here": 3,
+   "degree": 2,
+   "deviation": 0,
+   "factors": [
+    2
+   ],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 0,
+   "row": "H(3,4)/M/G",
+   "summands": 1
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 3,
+   "dead_chains_here": 3,
+   "degree": 3,
+   "deviation": -1,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 0,
+   "row": "H(3,4)/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 3,
+   "dead_chains_here": 2,
+   "degree": 4,
+   "deviation": 0,
+   "factors": [
+    9
+   ],
+   "four_count": 0,
+   "live_factors": [
+    9
+   ],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "H(3,4)/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 2,
+   "dead_chains_here": 2,
+   "degree": 5,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "H(3,4)/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 1,
+   "dead_chains_below": 2,
+   "dead_chains_here": 3,
+   "degree": 6,
+   "deviation": 0,
+   "factors": [
+    2
+   ],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 0,
+   "row": "H(3,4)/M/G",
+   "summands": 1
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 3,
+   "dead_chains_here": 2,
+   "degree": 7,
+   "deviation": -1,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 1,
+   "rank": 0,
+   "row": "H(3,4)/M/G",
+   "summands": 0
+  },
+  {
+   "actual_f2": 0,
+   "dead_chains_below": 2,
+   "dead_chains_here": 2,
+   "degree": 8,
+   "deviation": 0,
+   "factors": [],
+   "four_count": 0,
+   "live_factors": [],
+   "predicted_f2": 0,
+   "rank": 0,
+   "row": "H(3,4)/M/G",
+   "summands": 0
+  }
+ ],
+ "digest": "3be1fde37f5809d3658eba209679a1d9a17df9db50840a7371abc9dbf86e1811",
+ "elapsed_seconds": 121.4,
+ "round": 94,
+ "split": [
+  {
+   "consistent": true,
+   "equations": 0,
+   "name": "doily/delta/G",
+   "rank": 0,
+   "unknowns": 0,
+   "verdict": "split"
+  },
+  {
+   "consistent": true,
+   "equations": 4,
+   "name": "doily/delta/Sylow2",
+   "rank": 4,
+   "unknowns": 27,
+   "verdict": "split"
+  },
+  {
+   "consistent": true,
+   "equations": 0,
+   "name": "doily/M/G",
+   "rank": 0,
+   "unknowns": 0,
+   "verdict": "split"
+  },
+  {
+   "consistent": true,
+   "equations": 4,
+   "name": "doily/M/Sylow2",
+   "rank": 4,
+   "unknowns": 23,
+   "verdict": "split"
+  },
+  {
+   "consistent": true,
+   "equations": 0,
+   "name": "GQ(2,4)/delta/G",
+   "rank": 0,
+   "unknowns": 0,
+   "verdict": "split"
+  },
+  {
+   "consistent": false,
+   "equations": 63,
+   "name": "GQ(2,4)/delta/Sylow2",
+   "rank": 36,
+   "unknowns": 103,
+   "verdict": "not_split"
+  },
+  {
+   "consistent": true,
+   "equations": 0,
+   "name": "GQ(2,4)/M/G",
+   "rank": 0,
+   "unknowns": 0,
+   "verdict": "split"
+  },
+  {
+   "consistent": false,
+   "equations": 57,
+   "name": "GQ(2,4)/M/Sylow2",
+   "rank": 4,
+   "unknowns": 85,
+   "verdict": "not_split"
+  },
+  {
+   "consistent": false,
+   "equations": 5,
+   "name": "W(3,3)/delta/G",
+   "rank": 0,
+   "unknowns": 3,
+   "verdict": "not_split"
+  },
+  {
+   "consistent": false,
+   "equations": 1569,
+   "name": "W(3,3)/delta/Sylow2",
+   "rank": 24,
+   "unknowns": 2197,
+   "verdict": "not_split"
+  },
+  {
+   "consistent": false,
+   "equations": 5,
+   "name": "W(3,3)/M/G",
+   "rank": 0,
+   "unknowns": 2,
+   "verdict": "not_split"
+  },
+  {
+   "consistent": false,
+   "equations": 1569,
+   "name": "W(3,3)/M/Sylow2",
+   "rank": 24,
+   "unknowns": 2185,
+   "verdict": "not_split"
+  },
+  {
+   "consistent": true,
+   "equations": 17,
+   "name": "H(3,4)/delta/G",
+   "rank": 10,
+   "unknowns": 18,
+   "verdict": "split"
+  },
+  {
+   "equations": 35954,
+   "name": "H(3,4)/delta/Sylow2",
+   "unknowns": 28704,
+   "verdict": "over"
+  },
+  {
+   "consistent": true,
+   "equations": 8,
+   "name": "H(3,4)/M/G",
+   "rank": 4,
+   "unknowns": 8,
+   "verdict": "split"
+  },
+  {
+   "equations": 16443,
+   "name": "H(3,4)/M/Sylow2",
+   "unknowns": 12746,
+   "verdict": "over"
+  }
+ ],
+ "theorem_a": {
+  "degrees_where_uct_fails": 28,
+  "degrees_with_integral_answer": 90,
+  "deviation_max": 8,
+  "deviation_min": -11,
+  "negative_deviation_degrees": 22,
+  "positive_deviation_degrees": 6,
+  "scope": {
+   "free_rows": [],
+   "with_chain_torsion": [
+    "doily/delta/G",
+    "doily/delta/Sylow2",
+    "doily/M/G",
+    "doily/M/Sylow2",
+    "GQ(2,4)/delta/G",
+    "GQ(2,4)/delta/Sylow2",
+    "GQ(2,4)/M/G",
+    "GQ(2,4)/M/Sylow2",
+    "W(3,3)/delta/G",
+    "W(3,3)/delta/Sylow2",
+    "W(3,3)/M/G",
+    "W(3,3)/M/Sylow2",
+    "H(3,4)/delta/G",
+    "H(3,4)/delta/Sylow2",
+    "H(3,4)/M/G",
+    "H(3,4)/M/Sylow2"
+   ]
+  },
+  "statement": "C_H is not a complex of free groups; Tor_1(C_k, F_2) = C_k[2] is nonzero exactly on the degrees with dead chains, so the coefficient sequence is not exact and no Bockstein, Tor or universal-coefficient formula applies"
+ },
+ "theorem_b": {
+  "extension_created": [
+   {
+    "degree": 3,
+    "factors": [
+     2,
+     4,
+     4
+    ],
+    "live": [
+     2,
+     2,
+     2
+    ],
+    "row": "W(3,3)/delta/Sylow2"
+   },
+   {
+    "degree": 3,
+    "factors": [
+     2,
+     4,
+     4
+    ],
+    "live": [
+     2,
+     2,
+     2
+    ],
+    "row": "W(3,3)/M/Sylow2"
+   }
+  ],
+  "inherited": [],
+  "statement": "if H_k(L)'s 2-primary part is elementary then H_k(C_H) is elementary exactly when the snake sequence splits, so every element of order 4 in such a degree is created by the extension"
+ },
+ "what": "the cone sequence's limits, measured: no coefficient route, and the chain level splitting decided as a linear system over F_2"
+}
