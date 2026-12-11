@@ -1,0 +1,88 @@
+== F1 local (m-family) |s|=(1,3,3,1) ==
+  (1) 2nd-diff system: eq1=0 eq2=0 OK
+  (2) not strictly increasing (local/palindrome type)
+  (3) k=3 alpha=3 beta=-2
+    8 pts on circle: true  in [0,k]: true  distinct: true  chords: true
+  (5) 70 quads: concyclic=70 collinear3=0 non-concyclic=0 -> OK (all 70 det=0)
+
+== F2 Pell 9/1 n=1 (exotic) |s|=(35,51,63,73) ==
+  (1) 2nd-diff system: eq1=0 eq2=0 OK
+  (2) s,t,u,v = 54,19,57,6  st-3uv=0
+    (A,B)=(9,1) g=3 (L,M)=(6,19)
+    P=80 Q=8 D=PQ=640  QM²−PL²=8 OK
+  (3) k=73 alpha=345 beta=-1026
+    8 pts on circle: true  in [0,k]: true  distinct: true  chords: true
+  (4) foliation circle form C=-345 E=1026 all-zero: true
+  (5) 70 quads: concyclic=70 collinear3=0 non-concyclic=0 -> OK (all 70 det=0)
+
+== F3 Pell 9/1 n=2 |s|=(1331,1935,2391,2773) ==
+  (1) 2nd-diff system: eq1=0 eq2=0 OK
+  (2) s,t,u,v = 2052,721,2163,228  st-3uv=0
+    (A,B)=(9,1) g=3 (L,M)=(228,721)
+    P=80 Q=8 D=PQ=640  QM²−PL²=8 OK
+  (3) k=2773 alpha=493167 beta=-1479492
+    8 pts on circle: true  in [0,k]: true  distinct: true  chords: true
+  (4) foliation circle form C=-493167 E=1479492 all-zero: true
+  (5) 70 quads: concyclic=70 collinear3=0 non-concyclic=0 -> OK (all 70 det=0)
+
+== F4 Pell 9/1 n=3 |s|=(50543,73479,90795,105301) ==
+  (1) 2nd-diff system: eq1=0 eq2=0 OK
+  (2) s,t,u,v = 77922,27379,82137,8658  st-3uv=0
+    (A,B)=(9,1) g=3 (L,M)=(8658,27379)
+    P=80 Q=8 D=PQ=640  QM²−PL²=8 OK
+  (3) k=105301 alpha=711142149 beta=-2133426438
+    8 pts on circle: true  in [0,k]: true  distinct: true  chords: true
+  (4) foliation circle form C=-711142149 E=2133426438 all-zero: true
+  (5) 70 quads: concyclic=70 collinear3=0 non-concyclic=0 -> OK (all 70 det=0)
+
+== F5 slope 47/6 seed |s|=(445465,715719,908883,1067653) ==
+  (1) 2nd-diff system: eq1=0 eq2=0 OK
+  (2) s,t,u,v = 756559,311094,812301,96582  st-3uv=0
+    (A,B)=(47,6) g=1 (L,M)=(16097,17283)
+    P=2173 Q=1885 D=PQ=4096105  QM²−PL²=8 OK
+  (3) k=1067653 alpha=78453655185 beta=-235360965546
+    8 pts on circle: true  in [0,k]: true  distinct: true  chords: true
+  (4) foliation circle form C=-78453655185 E=235360965546 all-zero: true
+  (5) 70 quads: concyclic=70 collinear3=0 non-concyclic=0 -> OK (all 70 det=0)
+
+== F6 slope 53/12 seed |s|=(98119,1096275,1547259,1893727) ==
+  (1) 2nd-diff system: eq1=0 eq2=0 OK
+  (2) s,t,u,v = 995923,897804,1321767,225492  st-3uv=0
+    (A,B)=(53,12) g=1 (L,M)=(18791,24939)
+    P=2665 Q=1513 D=PQ=4032145  QM²−PL²=8 OK
+  (3) k=1893727 alpha=298047884367 beta=-894143653092
+    8 pts on circle: true  in [0,k]: true  distinct: true  chords: true
+  (4) foliation circle form C=-298047884367 E=894143653092 all-zero: true
+  (5) 70 quads: concyclic=70 collinear3=0 non-concyclic=0 -> OK (all 70 det=0)
+
+== F7 Pell 9/1 n=4 |s|=(1919303,2790267,3447819,3998665) ==
+  (1) 2nd-diff system: eq1=0 eq2=0 OK
+  (2) s,t,u,v = 2958984,1039681,3119043,328776  st-3uv=0
+    (A,B)=(9,1) g=3 (L,M)=(328776,1039681)
+    P=80 Q=8 D=PQ=640  QM²−PL²=8 OK
+  (3) k=3998665 alpha=1025466481371 beta=-3076399444104
+    8 pts on circle: true  in [0,k]: true  distinct: true  chords: true
+  (4) foliation circle form C=-1025466481371 E=3076399444104 all-zero: true
+  (5) 70 quads: concyclic=70 collinear3=0 non-concyclic=0 -> OK (all 70 det=0)
+
+== F8 NEW SEED? |s|=(5371183,43796547,61704339,75476575) ==
+  (1) 2nd-diff system: eq1=0 eq2=0 OK
+  (2) s,t,u,v = 40423879,35052696,52750443,8953896  st-3uv=0
+    (A,B)=(181273,40152) g=1 (L,M)=(223,291)
+    P=31247717425 Q=18350252593 D=PQ=573403507703437533025  QM²−PL²=8 OK
+  (3) k=75476575 alpha=472321980575931 beta=-1416965941727784
+    8 pts on circle: true  in [0,k]: true  distinct: true  chords: true
+  (4) foliation circle form C=-472321980575931 E=1416965941727784 all-zero: true
+  (5) 70 quads: concyclic=70 collinear3=0 non-concyclic=0 -> OK (all 70 det=0)
+
+== F9 Pell 9/1 n=5 |s|=(72882971,105956667,130926327,151843969) ==
+  (1) 2nd-diff system: eq1=0 eq2=0 OK
+  (2) s,t,u,v = 112363470,39480499,118441497,12484830  st-3uv=0
+    (A,B)=(9,1) g=3 (L,M)=(12484830,39480499)
+    P=80 Q=8 D=PQ=640  QM²−PL²=8 OK
+  (3) k=151843969 alpha=1478721954990513 beta=-4436165864971530
+    8 pts on circle: true  in [0,k]: true  distinct: true  chords: true
+  (4) foliation circle form C=-1478721954990513 E=4436165864971530 all-zero: true
+  (5) 70 quads: concyclic=70 collinear3=0 non-concyclic=0 -> OK (all 70 det=0)
+
+== ALL PASS ==
