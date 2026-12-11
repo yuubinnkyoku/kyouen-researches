@@ -1,4 +1,57 @@
----\nid: K2148\ntitle: 自己増殖傾きの可解性の完全特徴付け（CRT 半位相判定定理）と u,v ≤ 2000 完全掃引——可解ちょうど1,412族・骨格不変\nkind: proposition\nstatus: proved\ntopics: [geometry, rectangles, variants]\naliases: [CRT half-order criterion, self-seeding solvability, half-phase congruence]\nrelations:\n- type: extends\n  target: K2146\n  note: 開放問題①（u,v>100 掃引拡張）と②（可解性の特徴付け）の解決\n- type: supports\n  target: K0317\n  note: 骨格定理 T3 の窓への新族寄与が u,v≤2000 全自己増殖族で厳密に 0\nartifacts:\n- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/README.md\n  role: proof\n  note: 判定定理・補題A/B・掃引結果・T3整合・検証・実装教訓\n- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/scripts/sweep_ext.js\n  role: verifier\n  note: 掃引本体（CRT 判定・RESUME 対応）\n- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/scripts/criterion_verify.js\n  role: verifier\n  note: V1..V7 全検証（補題A/B・全族再検証・証人 sha256）\n- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/scripts/compare_100.js\n  role: verifier\n  note: K2146 出版掃引との完全一致（EXACT MATCH）\n- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/output/sweep_summary.json\n  role: data\n  note: 区間別統計・障害分解・kmin 統計・Fibonacci 下界\n- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/output/solvable_2000_slim.json\n  role: data\n  note: 可解 1,412 族の素数冪データ・kmin・T・seed sha256\n- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/output/unsolvable_2000_compact_p1.jsonl\n  role: data\n  note: 不可解決定表（u ≤ 999・14,867 行・p2 と併せて全 26,654）\n- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/output/unsolvable_2000_compact_p2.jsonl\n  role: data\n  note: 不可解決定表（u ≥ 1000・11,787 行）\n- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/output/localok_300_decisions.json\n  role: data\n  note: u,v ≤ 300 の完全判定表（809 localOK・39 材料化証人つき）\n---\n\n# 自己増殖傾きの可解性の完全特徴付け（CRT 半位相判定）と u,v ≤ 2000 完全掃引
+---
+id: K2148
+title: 自己増殖傾きの可解性の完全特徴付け（CRT 半位相判定定理）と u,v ≤ 2000 完全掃引——可解ちょうど1,412族・骨格不変
+kind: proposition
+status: proved
+topics: [geometry, rectangles, variants]
+aliases: [CRT half-order criterion, self-seeding solvability, half-phase congruence]
+relations:
+- type: extends
+  target: K2146
+  note: 開放問題①（u,v>100 掃引拡張）と②（可解性の特徴付け）の解決
+- type: supports
+  target: K0317
+  note: 骨格定理 T3 の窓への新族寄与が u,v≤2000 全自己増殖族で厳密に 0
+artifacts:
+- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/README.md
+  role: proof
+  note: 判定定理・補題A/B・掃引結果・T3整合・検証・実装教訓
+- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/scripts/sweep_ext.js
+  role: verifier
+  note: 掃引本体（CRT 判定・RESUME 対応）
+- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/scripts/criterion_verify.js
+  role: verifier
+  note: V1..V7 全検証（補題A/B・全族再検証・証人 sha256）
+- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/scripts/compare_100.js
+  role: verifier
+  note: K2146 出版掃引との完全一致（EXACT MATCH）
+- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/output/sweep_summary.json
+  role: data
+  note: 区間別統計・障害分解・kmin 統計・Fibonacci 下界
+- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/output/solvable_2000_slim.json
+  role: data
+  note: 可解 1,412 族の素数冪データ・kmin・T・seed sha256
+- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/output/unsolvable_2000_compact_q1.jsonl
+  role: data
+  note: 不可解決定表 1/5（5,331 行・q1..q5 併せて全 26,654・サイズ制約の連続分割）
+- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/output/unsolvable_2000_compact_q2.jsonl
+  role: data
+  note: 不可解決定表 2/5（5,331 行）
+- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/output/unsolvable_2000_compact_q3.jsonl
+  role: data
+  note: 不可解決定表 3/5（5,331 行）
+- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/output/unsolvable_2000_compact_q4.jsonl
+  role: data
+  note: 不可解決定表 4/5（5,331 行）
+- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/output/unsolvable_2000_compact_q5.jsonl
+  role: data
+  note: 不可解決定表 5/5（5,330 行）
+- path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/output/localok_300_decisions.json
+  role: data
+  note: u,v ≤ 300 の完全判定表（809 localOK・39 材料化証人つき）
+---
+
+# 自己増殖傾きの可解性の完全特徴付け（CRT 半位相判定）と u,v ≤ 2000 完全掃引
 
 K2146 は自己増殖（Pell-integral）傾きを (u,v,case) で完全パラメータ化し
 （T4・シード方程式 `(uvM)²−D''L²=1` に簡約）、u,v ≤ 100 の軌道探索で
