@@ -1,5 +1,5 @@
 ---
-id: K2140
+id: K2142
 title: "捻れの型は 3 次数の窓で厳密に決まる — 次数ごとの直接計算で 108 次数すべて、H(3,4)/delta/Sylow2 次数 4 の 2^17 は (Z/2)^15 ⊕ Z/4 であって初等アーベル群ではない。分解公式 tor_2 = ker δ ⊕ (Z/2)^c は 3 次数で偽"
 kind: proposition
 status: proved
