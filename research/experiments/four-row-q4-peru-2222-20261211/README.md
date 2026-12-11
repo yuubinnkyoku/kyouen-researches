@@ -291,6 +291,66 @@ W=9: 9 クラス）のテンプレートクラスがすべて定理値と一致�
   minK ≤ 4」予想（deep = 0 予想）の有限支持も 15.75M 構成に拡大。
   span-3 族ではこれが全称決定済みで、さらに強く minK ≤ 3（3a・T3）。
 
+## アメンド 4（2026-12-11・等弦和族の構造定理——最大対称クラス (6,48,16) の完全説明）
+
+**定理（全称・ℝ 上・紙証明）**: 4 行すべてが弦和 k（行 h は
+{c_h, k−c_h}・c_h ≠ k/2・8 点相異なる——等弦和族・eqpairs=6）の
+構成に対し、P_h = c_h(k−c_h)・D_h = h² − P_h・𝒟 = {(h, D_h)} と置くと:
+
+- **(E1)** 220 原子はちょうど 6 個（全行対）。
+- **(E2)** 2111 原子（複行 R・単点行 S,T）が存在 ⟺ 3 点
+  (R,D_R),(S,D_S),(T,D_T) が共線。成立なら単点の選び方
+  x ∈ 行 S・y ∈ 行 T の** 4 通りすべて**が原子（条件が x,y に依存
+  しない）。よって **2111 計数 = 12 × 𝒟 の共線 3 点組数**。
+  導出: (x−p)(x−q) = x²−kx+P_R（p+q=k）で、行 S の点は両方
+  x²−kx = −P_S を満たすので (x−p)(x−q) = P_R−P_S。一般正規形は
+  (T−R)(D_S−D_R) = (S−R)(D_T−D_R) となり、これは 3 点の共線条件
+  そのもの。
+- **(E3)** **全 8 点が 1 円上 ⟺ 𝒟 が共線（4 点）**。円は
+  X²+Y² = kX+αY+β（直線 D_h = αh+β から読み取る）。このとき
+  16 列すべてがこの円上にあり、共線でない列がちょうど 1111 原子
+  （1111 計数 = 16 − 共線列数）。
+
+**帰結 1（最大対称クラスの完全説明）**: rows {1,2},{0,3},{0,3},{1,2}
+は k=3・c=(1,0,0,1) で 𝒟 = (0,−2),(1,1),(2,4),(3,7) は直線 D=3h−2 上
+→ 全 8 点は円 X²+Y² = 3X+3Y−2（中心 (1.5,1.5)・r²=4.5）上・
+共線 3 点組は C(4,3)=4 → 2111 = 48・共線列 0 → 1111 = 16。
+**atypes (6,48,16) は全 8 点共円構成の帰結として完全に決定**。
+一般に m ≥ 1・k=2m+1 に対し rows {(m,m+1),(m−1,m+2),(m−1,m+2),
+(m,m+1)} は同じ構造（𝒟 は常に D=3h−m(m+1)・atypes (6,48,16)・
+m=1 が最大対称クラス）。
+
+**帰結 2（整数全 8 点共円構成の整数論・一部分類）**: c_h ∈ ℤ・
+0 ≤ c_h ≤ k で s_h = k−2c_h と置くと、(E3) は
+s_h² = −4h²+4αh+C ⟺ **格子点 (s_h, 2h−α) が円 x²+y² = C+α² 上で
+y 座標が公差 2 の等差数列**という整数論問題に帰着する。
+
+- (a) **k 偶数は不可能**（mod 8/16 論法・紙証明）: s_h = 2t_h とすると
+  t_0²+t_2² = 2t_1²−2 かつ t_1²+t_3² = 2t_2²−2 が必要。t_1 偶なら
+  t_0²+t_2² ≡ 6 (mod 8) だが平方和の和は {0,1,2,4,5} (mod 8)。
+  t_1 奇なら t_0,t_2 は偶で t_3² ≡ {5,7,13,15} (mod 16) が必要になるが
+  平方数は {0,1,4,9} (mod 16)。矛盾。
+- (b) **|s| ≤ 301 の解はちょうど 2 族**: |s| = (1,3,3,1)（すべての
+  奇数 k ≥ 3 で実現・行は帰結 1 の m 族）と |s| = (35,51,63,73)・
+  その逆順（**k ≥ 73 で初めて実現**・k=73 で行
+  {(19,54),(11,62),(5,68),(0,73)}・円 X²+Y² = 73X+345Y−1026）。
+  両族とも共線列 0（AP 条件 ε_1s_1−ε_0s_0 = ε_2s_2−ε_1s_1 =
+  ε_3s_3−ε_2s_2 が k 非依存に不成立）なので **atypes は (6,48,16)**。
+  エキゾチック族は k ≤ 71 の窓には現れない。
+- (c) 第 3 族の有無（|s| > 301）は開放問題。
+
+**検証**（verify_equal_sum_family.py・output/verify_equal_sum_family.log
+・ALL MATCH）: (V1) k=1..9 の全等弦和整数構成 21,312 個で (E1)(E2)(E3)
+を独立 det4 全列挙と照合（0 不一致）。(V2) m 族 m=1..6 の atypes
+(6,48,16) と出版 dump W=8/9/10 の最大対称クラス照合。(V3) エキゾチック
+族 k=73 の全 8 点共円・atypes 検証。(V4) s-組全枚挙 |s| ≤ 301 で
+48 個（2 族のみ）・偶数 k ≤ 24 で 0 個。(V5) テンプレート族は
+𝒟 が放物線上で共線 3 点組なし → 2111 なし（アメンド 2 (P1) の回収）。
+
+エピステミック状態: (E1)(E2)(E3) と (a) は全称紙証明（ℝ 上・ℤ 上）。
+(b) は有限範囲の完全列挙（|s| ≤ 301・k ≤ 24 の偶数は (a) で全称）。
+(c) は開放問題として明示。
+
 ## 再現手順
 
 ```sh
@@ -305,6 +365,7 @@ python3 scripts/verify_pair_types.py                 # アメンド 1 の検証�
 python3 scripts/verify_template_universal.py        # アメンド 2（約 3 秒）
 python3 scripts/verify_span3_eq0.py                # アメンド 3（約 5 秒）
 python3 scripts/four_row_peru_scan2.py 10          # アメンド 3（約 220 秒）
+python3 scripts/verify_equal_sum_family.py        # アメンド 4（約 60 秒）
 ```
 scan は要約を stdout へ出力（出版 log は `> output/scan_v2_wN.log` で作成）。
 全クラス dump（classes_v2_wN.json）も毎回再生成される。
@@ -317,6 +378,7 @@ scan は要約を stdout へ出力（出版 log は `> output/scan_v2_wN.log` �
 - scripts/verify_pair_types.py — アメンド 1 の検証器（ペア 3 分類・純 1111 ペア/三重項の独立 det4 検証）
 - scripts/verify_template_universal.py — アメンド 2 の検証器（V1 因数分解・V2 6 分割全枚挙・V3 k=1..14 独立 det4・V4 出版 dump 照合）
 - scripts/verify_span3_eq0.py — アメンド 3 の検証器（216 構成→108 クラスの構造枚挙・独立 det4 活性計算・出版 dump 照合・裸点二分法・minK=2 ペア型）
+- scripts/verify_equal_sum_family.py — アメンド 4 の検証器（等弦和族の (E1)(E2)(E3) 整数掃引・m 族と dump 照合・エキゾチック族 k=73・s-組全枚挙・テンプレート回収）
 - output/verify_nf.log — 主張 1 の実行ログ
 - output/scan_v2_w6.log, scan_v2_w7.log, scan_v2_w8.log, scan_v2_w9.log — 完全列挙の実行ログ
 - output/analysis_v2_w6.log, analysis_v2_w7.log, analysis_v2_w8.log, analysis_v2_w9.log — 構造解析
@@ -324,6 +386,7 @@ scan は要約を stdout へ出力（出版 log は `> output/scan_v2_wN.log` �
 - output/verify_template_universal.log — アメンド 2 の検証ログ（ALL MATCH・0 failures）
 - output/verify_span3_eq0.log — アメンド 3 の検証ログ（ALL MATCH・0 failures）
 - output/scan_v2_w10.log — W=10 完全列挙の実行ログ（アメンド 3）
+- output/verify_equal_sum_family.log — アメンド 4 の検証ログ（ALL MATCH・0 failures）
 - output/notable_classes_w8.json — 注目クラス抽出（0-eqpair span3 全 66・最大対称・純テンプレート・quad-only 全 110・eq6 先頭 40・pair-only 先頭 20）
 
 ## エピステミック状態

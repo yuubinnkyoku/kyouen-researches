@@ -1,0 +1,31 @@
+== verify_equal_sum_family (K2140 amend-4 equal-chord-sum structure) ==
+
+[V1] integer sweep k=1..9 (independent det4 cross-check):
+   tested 21312 configs, mismatches: 0 (expect 0) -> PASS
+
+[V2] max-symmetric family m=1..6 + published dump cross-check:
+   m=1 rows=[(1, 2), (0, 3), (0, 3), (1, 2)] atypes=(6, 48, 16)
+   m=2 rows=[(2, 3), (1, 4), (1, 4), (2, 3)] atypes=(6, 48, 16)
+   m=3 rows=[(3, 4), (2, 5), (2, 5), (3, 4)] atypes=(6, 48, 16)
+   m=4 rows=[(4, 5), (3, 6), (3, 6), (4, 5)] atypes=(6, 48, 16)
+   m=5 rows=[(5, 6), (4, 7), (4, 7), (5, 6)] atypes=(6, 48, 16)
+   m=6 rows=[(6, 7), (5, 8), (5, 8), (6, 7)] atypes=(6, 48, 16)
+   dump W=8: max-symmetric class present, atypes/minK ok: PASS
+   dump W=9: max-symmetric class present, atypes/minK ok: PASS
+   dump W=10: max-symmetric class present, atypes/minK ok: PASS
+   -> PASS
+
+[V3] exotic family k=73 (s=(35,51,63,73)):
+   rows=[[19, 54], [11, 62], [5, 68], [0, 73]]
+   all 8 on circle X^2+Y^2 = 73X+345Y-1026: True
+   atypes=(6, 48, 16) (expect (6,48,16)), collinear columns=0 -> PASS
+
+[V4] s-tuple classification (|s| <= 301) and even-k check:
+   total s-tuples: 48 (expect 48): fam(1,3,3,1)=16 (expect 16), fam(35,51,63,73)=32 (expect 32), other=0 (expect 0)
+   -> PASS
+   even k<=24 all-8-circle configs: 0 (expect 0) -> PASS
+
+[V5] template family (c constant) recovers amend-2 (P1):
+   k=1..14 (c=0/1): collinear triples and 2111 atoms all zero: PASS
+
+== RESULT: ALL MATCH (0 failures expected) ==

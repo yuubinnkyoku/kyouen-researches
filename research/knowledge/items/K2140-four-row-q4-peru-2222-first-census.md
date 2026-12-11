@@ -20,6 +20,7 @@ artifacts:
 - {path: research/experiments/four-row-q4-peru-2222-20261211/scripts/verify_pair_types.py, role: amend1-erratum-verifier}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/scripts/verify_template_universal.py, role: amend2-universal-verifier}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/scripts/verify_span3_eq0.py, role: amend3-classification-verifier}
+- {path: research/experiments/four-row-q4-peru-2222-20261211/scripts/verify_equal_sum_family.py, role: amend4-equal-sum-verifier}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/output/scan_v2_w8.log, role: w8-scan-log}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/output/analysis_v2_w8.log, role: w8-structure-analysis}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/output/notable_classes_w8.json, role: notable-class-extract}
@@ -265,3 +266,41 @@ minK ≤ 4 予想と「裸点なし ⟹ minK ≤ 4」（deep = 0）の有限支�
 で全称外挿なし・minK ≤ 4 と deep = 0 は予想・11×11 空盤は UNKNOWN・
 verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py
 未実行・パソコン到達不可）。
+
+## アメンド 4（2026-12-11・等弦和族の構造定理——最大対称クラスの完全説明）
+
+**定理（全称・ℝ 上・紙証明）**: 4 行すべて弦和 k（行 h = {c_h, k−c_h}・
+c_h ≠ k/2・8 点相異なる・eqpairs=6）の等弦和族で P_h = c_h(k−c_h)・
+D_h = h²−P_h・𝒟 = {(h,D_h)} と置くと: (E1) 220 はちょうど 6 個。
+(E2) 2111 原子（複行 R・単点行 S,T）⟺ 3 点 (R,D_R),(S,D_S),(T,D_T)
+が共線——成立なら単点の 4 通りすべてが原子で **2111 計数
+= 12 × 𝒟 の共線 3 点組数**（導出: (x−p)(x−q) = P_R−P_S が行 S の
+両点で成立し、一般正規形が (T−R)(D_S−D_R) = (S−R)(D_T−D_R) の
+共線条件に帰着）。(E3) **全 8 点共円 ⟺ 𝒟 共線**（円
+X²+Y² = kX+αY+β を直線 D_h = αh+β から読み取る）・このとき
+1111 計数 = 16 − 共線列数。
+
+1. **帰結 1**: 最大対称クラス rows {1,2},{0,3},{0,3},{1,2} は
+   𝒟 = (0,−2),(1,1),(2,4),(3,7) が直線 D=3h−2 上 → 全 8 点は円
+   X²+Y² = 3X+3Y−2 上 → **atypes (6,48,16) は全 8 点共円の帰結と
+   して完全決定**。一般に k=2m+1・rows
+   {(m,m+1),(m−1,m+2),(m−1,m+2),(m,m+1)} が同型（𝒟 は常に
+   D=3h−m(m+1)・m=1 が最大対称クラス）。
+2. **帰結 2（円の整数論）**: 整数全 8 点共円構成は s_h = k−2c_h と
+   置くと「円 x²+y² = C+α² 上の 4 格子点で y 座標が公差 2 の等差数列」
+   という整数論問題に帰着。(a) **k 偶数は不可能**（mod 8/16 論法の
+   紙証明）。(b) |s| ≤ 301 の解は 2 族のみ: |s|=(1,3,3,1)（全奇数
+   k ≥ 3・帰結 1 の m 族）と |s|=(35,51,63,73)/逆順（**k ≥ 73 で
+   初出**・k=73: rows {(19,54),(11,62),(5,68),(0,73)}・円
+   X²+Y² = 73X+345Y−1026・atypes (6,48,16)）。(c) 第 3 族の有無は
+   開放問題。
+
+検証: verify_equal_sum_family.py ALL MATCH（V1: k=1..9 全等弦和整数
+構成 21,312 個の独立 det4 照合・V2: m 族 m=1..6 と dump W=8/9/10
+照合・V3: エキゾチック k=73・V4: s-組全枚挙 48 個・偶数 k ≤ 24 で
+0・V5: テンプレート族で 2111 なし（アメンド 2 (P1) の回収））。
+
+エピステミック状態は不変（(E1)(E2)(E3) と偶数 k 不可能は全称紙証明・
+(b) は |s| ≤ 301 の有限完全列挙・(c) は開放問題・11×11 空盤は
+UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
+check.py/build.py 未実行・パソコン到達不可）。
