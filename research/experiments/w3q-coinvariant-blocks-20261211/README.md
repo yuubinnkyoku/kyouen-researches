@@ -4,9 +4,9 @@ Round 87 built `C_H = C ⊗_{ZH} Z` and could not make its differential square t
 It blamed the *dead* orbits and left `H_*(C_H)` unclaimed. This round finds the actual
 mechanism, and it is not a bug to be patched but a decomposition to be stated.
 
-Run `uv run --locked python run.py` (about 180 s), then
+Run `uv run --locked python run.py` (about 170 s), then
 `uv run --locked python verify.py --check` for the artifact-level checks, and
-`uv run --locked python -m unittest test_blocks` for the 32 controls.
+`uv run --locked python -m unittest test_blocks` for the 33 controls.
 
 ## What was wrong in round 87
 
@@ -20,23 +20,28 @@ representative removes the factor, and then the differential squares to zero.
 ## The decomposition
 
 Write `C_H,k = L_k ⊕ D_k`, with `L` the live summands (`Z` each) and `D` the dead ones
-(`Z/2` each). Then `d_k` has four blocks and the *dead → live* block `C` vanishes
-identically, because a homomorphism `Z/2 → Z` is zero. So:
+(`Z/2` each). Order rows as `L_(k-1)`, `D_(k-1)` and columns as `L_k`, `D_k`:
 
-- `d(D_k) ⊆ D_{k-1}`: the dead summands form a **subcomplex** `D` of 2-torsion;
+    d_k = [[ A_k , C_k ]]
+           [[ B_k , E_k ]]
+
+with `A_k: L_k → L_(k-1)`, `B_k: L_k → D_(k-1)`, `C_k: D_k → L_(k-1)`,
+`E_k: D_k → D_(k-1)`. The *dead → live* block `C` vanishes identically, because a
+homomorphism `Z/2 → Z` is zero. So:
+
+- `d(D_k) ⊆ D_(k-1)`: the dead summands form a **subcomplex** `D` of 2-torsion;
 - `L = C_H / D` is the **free quotient** complex, with differential `A`;
 - `0 → D → C_H → L → 0` is exact, giving a long exact sequence in homology;
-- over `Q` the complex `D` dies, so `rank H_k(C_H) = rank H_k(L)` and any torsion
-  `C_H` has that `L` lacks is 2-primary.
+- `D ⊗ Q = 0` and `D ⊗ Z[1/2] = 0`, so `rank H_k(C_H) = rank H_k(L)` and the odd-primary
+  parts of `H_*(C_H)` and `H_*(L)` agree exactly.
 
-That makes round 87's rank-symmetry prediction a statement about an honest *free*
-complex, which is what `run.py` tests. `E` is the dead → dead block and `B` the
-live → dead one; `d² = 0` reads
+`d² = 0` reads
 
     A_(k-1) A_k = 0,    E_(k-1) E_k = 0,    E_(k-1) B_k + B_(k-1) A_k = 0,
 
 the first over `Z` and the other two over `F_2`, the last saying `B: L → D[-1]` is a
-chain map. Together `L`, `D` and `B` determine `C_H`.
+chain map. Note that with the blocks printed as `[[A, B], [C, E]]` — the transposition
+this round made once — block multiplication yields the *wrong* third identity.
 
 ## Results
 
@@ -45,51 +50,65 @@ chain map. Together `L`, `D` and `B` determine `C_H`.
 | check | result |
 |---|---|
 | dead → live block is zero | 32 / 32 rows |
-| rank symmetry `rank H_*(C_H) = rank H_*(C^H)` | 32 / 32 rows |
-| the three block identities | 32 / 32 rows |
+| `rank H_*(L) = rank H_*(C^H)` | 32 / 32 rows, recomputed by `verify.py` from stored vectors |
 | odd-order rows with a dead orbit | 0 / 16 |
 | dead orbits re-decided by scanning the whole group | 26 rows, 0 disagreements |
 | universal coefficients on `L` and on `C^H` | 32 / 32 rows each |
 | mod-2 Betti vectors of the two halves agree | 17 / 32, including all 16 dead-free rows |
+| two-route homology agreement | 28 / 32 rows (4 above the naive Smith limit) |
 
-The 16 dead-free rows are exactly the 16 odd-order rows, and on all of them the two
-halves agree over `F_2` — the averaging map divides by `|H|`, which is odd there. On the
-other 15 rows they disagree, sometimes violently: `W(3,3)/M` under Sylow 2 has
-`dim_F2 H_*(L) = [1,0,1,0,1,0,1]` against `dim_F2 H_*(C^H) = [2,1,2,8,8,0,1]`.
+`rank H_*(C_H) = rank H_*(L)` and `rank H_*(L) = rank H_*(C^H)` are two different
+statements: the first is a theorem from `D ⊗ Q = 0`, and only the second is measured.
 
-The ranks agree but the *torsion* does not, and that is the sharpest new fact here:
+How much of the block structure is actually populated matters, because a vacuous zero
+is not a check: `E` is nonzero on 12 of the 32 rows and `B` on 10, so `E² = 0` carries
+content on 12 rows and `E B + B A = 0` on at most 10.
 
-| board / side / `H` | `H_*(L)` torsion | round 85/86 `H_*(C^H)` torsion |
-|---|---|---|
-| `W(3,3)/Δ/G` | `Z/12` | `Z/3` |
-| `H(3,4)/Δ/G` | `Z/18` | `Z/30` |
-| `H(3,4)/M/G` | `Z/9` | `Z/6` |
+## The torsion of the two halves differs — and not because of dead orbits
 
-So round 85's headline `Z/3` in the fixed complex of `W(3,3)/Δ` is accompanied by
-`Z/4` on the mirror side, invisible to any character of the fixed complex. Nothing
-forces the two torsion subgroups to agree: they are different complexes, and only their
-ranks and — at primes not dividing `|H|` — their localisations are the same.
+The ranks agree everywhere; the *torsion* agrees nowhere in particular. `doily/M` under
+Sylow 3 has **no dead orbit at all**, so `D = 0` and `C_H = L` exactly, and yet
+`H_*(C_H)` is torsion-free while `H_*(C^H)` carries a `Z/3`. `W(3,3)/M` under Sylow 3 is
+likewise dead-free with `7 × Z/3` on the coinvariant side against `Z/9 ⊕ 7 × Z/3` on the
+invariant side.
+
+So the invariant and coinvariant complexes have genuinely different integral torsion and
+the dead orbits are **not** the explanation. What the dead orbits do explain is the
+`Z/2` summands, the mod-2 discrepancy, and the failure of universal coefficients below.
+
+| board / side / `H` | dead? | `H_*(L)` torsion | `H_*(C^H)` torsion |
+|---|---|---|---|
+| `doily/M/Sylow3` | no | none | `Z/3` |
+| `W(3,3)/M/Sylow3` | no | `7 × Z/3` | `Z/9 ⊕ 7 × Z/3` |
+| `W(3,3)/Δ/G` | yes | `Z/12` | `Z/3` |
+| `H(3,4)/Δ/G` | yes | `Z/18` | `Z/30` |
+
+Round 85's headline `Z/3` in the fixed complex of `W(3,3)/Δ` is accompanied by `Z/12` on
+the mirror side. Nothing forces the two torsion subgroups to agree: they are different
+complexes, and only their ranks, and their localisations at primes not dividing `|H|`,
+are the same. That last point is the averaging argument, and it is untested here — every
+group order in the grid is divisible by 2, 3 and 5.
 
 ## Where the free-complex machinery stops
 
-The universal coefficient formula
-`dim_F2 H_k(C;F_2) = rank H_k(C) + t_k + t_{k-1}` holds on `L` and on `C^H`, both free,
-on every row. It **cannot** hold on `C_H`, which is not degreewise free: on
-`doily/Δ/G` it forces `t_3 = -1`. `verify.py` reports the recurrence on `C_H` and never
-gates on it, and goes negative on 12 of the 32 rows (minimum −36). This is the price of
-the `Z/2` summands, and it is why `L` rather than `C_H` is the object to compute with.
+The universal coefficient formula `dim_F2 H_k(C;F_2) = rank H_k(C) + t_k + t_(k-1)` holds
+on `L` and on `C^H`, both free, on every row. It **cannot** hold on `C_H`, which is not
+degreewise free: on `doily/Δ/G` it forces `t_3 = -1`. `verify.py` reports the recurrence
+on `C_H` and never gates on it, and it goes negative on 12 of the 32 rows (minimum −36).
 
 ## Files
 
 - `blocks.py` — orbit partition, liveness by coefficient propagation, coefficients, the
   four blocks, the three relations, the invariant half, and the mod-2 complexes.
 - `run.py` — the driver and its gates.
-- `verify.py` — artifact-level checks: the vanishing of `C`, rank symmetry, and universal
-  coefficients on the two free complexes.
-- `test_blocks.py` — 32 controls on hand-checkable complexes, including a regression test
-  for the column-ordering bug found while building this round.
+- `verify.py` — artifact-level checks: the vanishing of `C`, rank symmetry recomputed from
+  the stored vectors, universal coefficients on the two free complexes, and disclosure
+  counts for the blocks.
+- `test_blocks.py` — 33 controls on hand-checkable complexes, including a regression test
+  for the column-ordering bug found while building this round and a fixture where the
+  `B → A` term fires on its own.
 - `output/blocks.json` — the grid, digest
-  `d5e264563bc04eb5af660421fce0fd4cb25dcd88a635bf81285cd5575ea49ba3`, timing-free.
+  `d0d81181b944b74529b72528127d8dbccbf65b3d28a893fc324cc45ce92362ed`, timing-free.
 
 ## Honest limits
 
@@ -98,6 +117,5 @@ the `Z/2` summands, and it is why `L` rather than `C_H` is the object to compute
 - `H_*(C_H)` itself was never computed integrally. Ranks come from `L` by theorem, and
   the mod-2 Betti numbers from `C_H ⊗ F_2` directly; the integral torsion of `C_H` is
   not claimed.
+- Four rows are single-route for the free-complex homology (above the naive Smith limit).
 - Boards `W(3,4)`, `H(3,9)` and `q ≥ 8` are untouched, as before.
-- The `Z/12`, `Z/18`, `Z/9` torsion above is an observation on one grid, not a rule
-  predicting which board produces which torsion prime.

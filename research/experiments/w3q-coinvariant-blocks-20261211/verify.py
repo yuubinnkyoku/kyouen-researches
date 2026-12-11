@@ -81,7 +81,17 @@ def report(payload):
     if aggregate["witness_disagreements"] != 0:
         problems.append("the representative witness disagrees somewhere")
     for board, side, row in grid:
-        if row["relations"]["C_nonzero"]:
+        # rank symmetry, recomputed here from the two stored homology vectors
+        if row["live_betas"] != row["invariant_betas"]:
+            problems.append("%s/%s/%s: rank H_*(L) != rank H_*(C^H)"
+                            % (board, side, row["subgroup"]))
+        if [entry[1] for entry in row["live_homology"]] != row["live_betas"]:
+            problems.append("%s/%s/%s: the stored betas are not the homology's"
+                            % (board, side, row["subgroup"]))
+        if row["rank_symmetry"] != (row["live_betas"] == row["invariant_betas"]):
+            problems.append("%s/%s/%s: the rank_symmetry flag contradicts the data"
+                            % (board, side, row["subgroup"]))
+        if row["relations"]["C_entries"]:
             problems.append("%s/%s/%s has a live boundary in a dead orbit"
                             % (board, side, row["subgroup"]))
         if row["order"] % 2 and any(row["dead_counts"]):
@@ -98,6 +108,7 @@ def report(payload):
         ranks = [entry[1] for entry in row["live_homology"]]
         row["uct_recurrence_on_C_H"] = two_torsion_dims(row["betti_f2_combined"], ranks)
     dead_free = [row for _b, _s, row in grid if not any(row["dead_counts"])]
+    populated = [row for _b, _s, row in grid if row["dead_block_entries"]]
     return {
         "rows": len(grid),
         "dead_to_live_total": aggregate["dead_to_live_total"],
@@ -110,6 +121,11 @@ def report(payload):
             (min(row["uct_recurrence_on_C_H"]) for _b, _s, row in grid), default=0),
         "rows_where_the_recurrence_goes_negative": sum(
             1 for _b, _s, row in grid if min(row["uct_recurrence_on_C_H"]) < 0),
+        "rows_whose_dead_block_is_nonzero": len(populated),
+        "rows_whose_live_to_dead_block_is_nonzero": sum(
+            1 for _b, _s, row in grid if row["live_to_dead_entries"]),
+        "rows_with_single_route_homology": sum(
+            1 for _b, _s, row in grid if not row["live_naive_smith"]),
         "uct_checked_on_L": len(grid),
         "uct_checked_on_invariant": len(grid),
         "digest": payload["digest"],

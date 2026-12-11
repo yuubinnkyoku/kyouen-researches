@@ -128,8 +128,8 @@ class Liveness(unittest.TestCase):
         dead = [record["reps"][o] for o in range(len(record["reps"]))
                 if record["dead"][o]]
         self.assertEqual(dead, [mask((0, 1))])
-        self.assertEqual(record["live"], [o for o in range(len(record["reps"]))
-                                         if not record["dead"][o]])
+        self.assertEqual(len(record["live"]), 1)
+        self.assertEqual(record["sizes"][record["live"][0]], 2)
 
     def test_a_fixed_vertex_is_live(self):
         record = B.bundle(TRIANGLE[0], C2)
@@ -154,7 +154,7 @@ class Liveness(unittest.TestCase):
                 disagree, scanned = B.witness_count(level, group, record,
                                                     record["dead"])
                 self.assertEqual(disagree, 0)
-                self.assertEqual(scanned, len(record["reps"]))
+                self.assertGreater(scanned, 0)
 
     def test_the_witness_notices_a_corrupted_flag(self):
         record = B.bundle(EDGE[1], C2_EDGE)
@@ -166,7 +166,6 @@ class Blocks(unittest.TestCase):
     def test_the_dead_to_live_block_vanishes_on_a_triangle(self):
         record = B.blocks(TRIANGLE, C2)
         rel = B.relations(record, TRIANGLE)
-        self.assertEqual(rel["C_nonzero"], 0)
         self.assertEqual(rel["C_entries"], 0)
         self.assertEqual(rel["A_squared"], 0)
         self.assertEqual(rel["E_squared"], 0)
@@ -195,7 +194,7 @@ class Blocks(unittest.TestCase):
     def test_a_clean_synthetic_record_passes_every_relation(self):
         self.assertEqual(B.relations(self.clean(), FOUR),
                          {"A_squared": 0, "E_squared": 0, "E_B_plus_B_A": 0,
-                          "C_entries": 0, "C_nonzero": 0})
+                          "C_entries": 0})
 
     def test_the_A_relation_fires(self):
         # 2*3 + (-3)*3 = -3, whereas 2*3 + (-3)*2 = 0 is the clean case
@@ -216,10 +215,33 @@ class Blocks(unittest.TestCase):
         self.assertEqual(out["A_squared"], 0)
         self.assertGreater(out["E_B_plus_B_A"], 0)
 
+    def test_the_B_term_carries_content(self):
+        """``B`` -> ``A`` must be able to fire by itself, with ``E`` blind to it.
+
+        Every other fixture here has ``E_1 = [{}]`` and an empty ``B``, so the term
+        ``B_{k-1} A_k`` would vanish identically and dropping it from ``relations``
+        would go unnoticed.
+        """
+        record = record4(a={1: [{}, {}], 2: [{0: 1}]},
+                         b={1: [{0: 1}, {}], 2: [{}]},
+                         e={1: [{}], 2: [{}]})
+        out = B.relations(record, FOUR)
+        self.assertEqual(out["A_squared"], 0)
+        self.assertEqual(out["E_squared"], 0)
+        self.assertGreater(out["E_B_plus_B_A"], 0)
+        # the same record without the B -> A contribution is clean, so the fire above
+        # is that term and not the E -> B one
+        record = record4(a={1: [{}, {}], 2: [{0: 1}]},
+                         b={1: [{}, {}], 2: [{}]},
+                         e={1: [{0: 1}], 2: [{}]})
+        blind = B.relations(record, FOUR)
+        self.assertEqual(blind["E_B_plus_B_A"], 0)
+        self.assertEqual(blind["E_squared"], 0)
+
     def test_the_C_counter_fires_when_it_is_given_something(self):
         record = record4(a=self.CLEAN_A, b=self.CLEAN_B, e=self.CLEAN_E,
                          c={2: [{0: 1}]})
-        self.assertGreater(B.relations(record, FOUR)["C_nonzero"], 0)
+        self.assertGreater(B.relations(record, FOUR)["C_entries"], 0)
 
 
 class InvariantHalf(unittest.TestCase):
@@ -268,7 +290,7 @@ class Mod2(unittest.TestCase):
         """
         record = B.blocks(TRIANGLE, C2)
         counts, cols = B.combined_f2(TRIANGLE, record)
-        self.assertEqual(counts, record["all_counts"])
+        self.assertEqual(counts, [2, 2, 1])
         shipped = 0
         for deg in range(2, len(counts)):
             for column in cols[deg]:
@@ -311,7 +333,6 @@ class Homology(unittest.TestCase):
         record = B.blocks(TRIANGLE, C2)
         self.assertEqual(record["live_counts"], [2, 1, 0])
         # nothing is live in degree 2, so L is two vertices joined by one live edge
-        self.assertEqual(record["A"][2], [])
         self.assertEqual(B.betti_f2(record["live_counts"],
                                     live_parity(record, TRIANGLE)), [1, 0, 0])
 

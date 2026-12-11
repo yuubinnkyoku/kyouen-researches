@@ -165,7 +165,7 @@ def analyse(board, side, levels, label, gens, subset, order, stored, n_points):
     rel = B.relations(record, levels)
     if rel["A_squared"] or rel["E_squared"] or rel["E_B_plus_B_A"]:
         fail("the block complex does not square to zero", name, rel)
-    if rel["C_nonzero"]:
+    if rel["C_entries"]:
         fail("the dead -> live block is not zero, so D is not a subcomplex",
              name, rel, list(record["dead_to_live"].items())[:3])
     if order % 2 and any(record["dead_counts"]):
@@ -189,9 +189,11 @@ def analyse(board, side, levels, label, gens, subset, order, stored, n_points):
                  total)
     counts, cols = live_columns(record, levels)
     live_rows, live_naive = both_rows(counts, cols, name)
-    if [row[1] for row in live_rows] != [row[1] for row in stored["homology"]]:
-        fail("rank symmetry fails on L", name, [row[1] for row in live_rows],
-             [row[1] for row in stored["homology"]])
+    live_betas = [row[1] for row in live_rows]
+    invariant_betas = [row[1] for row in stored["homology"]]
+    symmetric = live_betas == invariant_betas
+    if not symmetric:
+        fail("rank symmetry fails on L", name, live_betas, invariant_betas)
     counts_all, cols_all = B.combined_f2(levels, record)
     combined = d2_defect(counts_all, cols_all)
     if combined:
@@ -221,7 +223,16 @@ def analyse(board, side, levels, label, gens, subset, order, stored, n_points):
         "live_homology": live_rows,
         "live_naive_smith": live_naive,
         "invariant_homology": stored["homology"],
-        "rank_symmetry": True,
+        # computed from the two homology vectors above, never a literal
+        "live_betas": live_betas,
+        "invariant_betas": invariant_betas,
+        "rank_symmetry": symmetric,
+        # how much of the block structure is actually populated, so that a vacuous
+        # zero on this row can be told apart from a real one
+        "dead_block_entries": sum(len(column) for deg in record["E"]
+                                  for column in record["E"][deg]),
+        "live_to_dead_entries": sum(len(column) for deg in record["B"]
+                                    for column in record["B"][deg]),
         "witness": witness,
         "betti_f2_live": B.betti_f2(counts, cols),
         "betti_f2_combined": betti_combined,
@@ -299,7 +310,15 @@ def main():
             "odd_order_rows_with_dead": sum(
                 1 for row in rows if row["order"] % 2 and any(row["dead_counts"])),
             "rank_symmetry_holds": sum(1 for row in rows if row["rank_symmetry"]),
-            "dead_to_live_total": sum(row["relations"]["C_nonzero"] for row in rows),
+            "dead_to_live_total": sum(row["relations"]["C_entries"] for row in rows),
+            "rows_with_nonzero_dead_block": sum(
+                1 for row in rows if row["dead_block_entries"]),
+            "rows_with_nonzero_live_to_dead_block": sum(
+                1 for row in rows if row["live_to_dead_entries"]),
+            "rows_with_no_dead_orbits": sum(
+                1 for row in rows if not any(row["dead_counts"])),
+            "rows_single_route_homology": sum(
+                1 for row in rows if not row["live_naive_smith"]),
             "witness_rows": sum(1 for row in rows if row["witness"]["checked"]),
             "witness_disagreements": sum(row["witness"]["disagreements"]
                                          for row in rows),

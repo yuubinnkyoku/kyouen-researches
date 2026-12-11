@@ -9,8 +9,12 @@
   "odd_order_rows_with_dead": 0,
   "rank_symmetry_holds": 32,
   "rows": 32,
+  "rows_single_route_homology": 4,
   "rows_where_dead_homology_nonzero": 14,
   "rows_with_dead_orbits": 16,
+  "rows_with_no_dead_orbits": 16,
+  "rows_with_nonzero_dead_block": 12,
+  "rows_with_nonzero_live_to_dead_block": 10,
   "widest_live_column": 9,
   "witness_disagreements": 0,
   "witness_rows": 26
@@ -118,6 +122,7 @@
         0,
         0
        ],
+       "dead_block_entries": 2,
        "dead_counts": [
         0,
         1,
@@ -126,9 +131,17 @@
         1,
         1
        ],
-       "elapsed_seconds": 0.06,
+       "elapsed_seconds": 0.04,
        "f2_full_agrees": false,
        "f2_halves_agree": false,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -162,6 +175,14 @@
         ]
        ],
        "largest_live_entry": 0,
+       "live_betas": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "live_counts": [
         1,
         0,
@@ -203,12 +224,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 0,
        "order": 51840,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -261,6 +282,7 @@
         2,
         1
        ],
+       "dead_block_entries": 68,
        "dead_counts": [
         0,
         5,
@@ -272,6 +294,14 @@
        "elapsed_seconds": 0.05,
        "f2_full_agrees": false,
        "f2_halves_agree": false,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -308,6 +338,14 @@
         ]
        ],
        "largest_live_entry": 4,
+       "live_betas": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "live_counts": [
         4,
         4,
@@ -353,12 +391,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 6,
        "order": 128,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -411,6 +449,7 @@
         0,
         0
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         0,
@@ -419,9 +458,17 @@
         0,
         0
        ],
-       "elapsed_seconds": 0.08,
+       "elapsed_seconds": 0.11,
        "f2_full_agrees": true,
        "f2_halves_agree": true,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        4,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -457,6 +504,14 @@
         ]
        ],
        "largest_live_entry": 3,
+       "live_betas": [
+        1,
+        0,
+        0,
+        4,
+        0,
+        0
+       ],
        "live_counts": [
         1,
         4,
@@ -508,12 +563,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 0,
        "order": 81,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -566,6 +621,7 @@
         0,
         0
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         0,
@@ -574,9 +630,17 @@
         0,
         0
        ],
-       "elapsed_seconds": 0.46,
+       "elapsed_seconds": 0.29,
        "f2_full_agrees": true,
        "f2_halves_agree": true,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        38,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -610,6 +674,14 @@
         ]
        ],
        "largest_live_entry": 5,
+       "live_betas": [
+        1,
+        0,
+        0,
+        38,
+        0,
+        0
+       ],
        "live_counts": [
         7,
         44,
@@ -651,12 +723,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 0,
        "order": 5,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -764,6 +836,7 @@
         0,
         0
        ],
+       "dead_block_entries": 3,
        "dead_counts": [
         0,
         1,
@@ -772,9 +845,17 @@
         2,
         1
        ],
-       "elapsed_seconds": 0.07,
+       "elapsed_seconds": 0.04,
        "f2_full_agrees": false,
        "f2_halves_agree": false,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -808,6 +889,14 @@
         ]
        ],
        "largest_live_entry": 0,
+       "live_betas": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "live_counts": [
         1,
         0,
@@ -849,12 +938,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 0,
        "order": 51840,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -907,6 +996,7 @@
         2,
         1
        ],
+       "dead_block_entries": 79,
        "dead_counts": [
         0,
         5,
@@ -918,6 +1008,14 @@
        "elapsed_seconds": 0.03,
        "f2_full_agrees": false,
        "f2_halves_agree": false,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -954,6 +1052,14 @@
         ]
        ],
        "largest_live_entry": 4,
+       "live_betas": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "live_counts": [
         4,
         4,
@@ -999,12 +1105,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 6,
        "order": 128,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -1057,6 +1163,7 @@
         0,
         0
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         0,
@@ -1065,9 +1172,17 @@
         0,
         0
        ],
-       "elapsed_seconds": 0.11,
+       "elapsed_seconds": 0.08,
        "f2_full_agrees": true,
        "f2_halves_agree": true,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -1103,6 +1218,14 @@
         ]
        ],
        "largest_live_entry": 3,
+       "live_betas": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "live_counts": [
         1,
         4,
@@ -1154,12 +1277,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 0,
        "order": 81,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -1212,6 +1335,7 @@
         6,
         0
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         0,
@@ -1220,9 +1344,17 @@
         0,
         0
        ],
-       "elapsed_seconds": 0.5,
+       "elapsed_seconds": 0.39,
        "f2_full_agrees": true,
        "f2_halves_agree": true,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        0,
+        6,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -1256,6 +1388,14 @@
         ]
        ],
        "largest_live_entry": 5,
+       "live_betas": [
+        1,
+        0,
+        0,
+        0,
+        6,
+        0
+       ],
        "live_counts": [
         7,
         44,
@@ -1297,12 +1437,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 0,
        "order": 5,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -1456,6 +1596,7 @@
         0,
         0
        ],
+       "dead_block_entries": 12,
        "dead_counts": [
         0,
         1,
@@ -1467,9 +1608,20 @@
         2,
         2
        ],
-       "elapsed_seconds": 5.23,
+       "elapsed_seconds": 4.49,
        "f2_full_agrees": false,
        "f2_halves_agree": false,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -1520,6 +1672,17 @@
         ]
        ],
        "largest_live_entry": 3,
+       "live_betas": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "live_counts": [
         1,
         0,
@@ -1581,12 +1744,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 3,
        "order": 51840,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -1654,6 +1817,7 @@
         0,
         0
        ],
+       "dead_block_entries": 211,
        "dead_counts": [
         0,
         7,
@@ -1665,9 +1829,20 @@
         17,
         6
        ],
-       "elapsed_seconds": 4.13,
+       "elapsed_seconds": 3.77,
        "f2_full_agrees": false,
        "f2_halves_agree": false,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -1726,6 +1901,17 @@
         ]
        ],
        "largest_live_entry": 4,
+       "live_betas": [
+        1,
+        0,
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "live_counts": [
         4,
         7,
@@ -1794,12 +1980,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 309,
        "order": 128,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -1867,6 +2053,7 @@
         0,
         0
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         0,
@@ -1878,9 +2065,20 @@
         0,
         0
        ],
-       "elapsed_seconds": 7.71,
+       "elapsed_seconds": 6.18,
        "f2_full_agrees": true,
        "f2_halves_agree": true,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        22,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -1961,6 +2159,17 @@
         ]
        ],
        "largest_live_entry": 9,
+       "live_betas": [
+        1,
+        0,
+        0,
+        22,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "live_counts": [
         3,
         14,
@@ -2061,12 +2270,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 0,
        "order": 81,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -2134,6 +2343,7 @@
         0,
         0
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         0,
@@ -2145,9 +2355,20 @@
         0,
         0
        ],
-       "elapsed_seconds": 8.42,
+       "elapsed_seconds": 7.06,
        "f2_full_agrees": true,
        "f2_halves_agree": true,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        360,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -2198,6 +2419,17 @@
         ]
        ],
        "largest_live_entry": 2,
+       "live_betas": [
+        1,
+        0,
+        0,
+        360,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "live_counts": [
         9,
         144,
@@ -2259,12 +2491,12 @@
         ]
        ],
        "live_naive_smith": false,
+       "live_to_dead_entries": 0,
        "order": 5,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -2408,6 +2640,7 @@
         0,
         0
        ],
+       "dead_block_entries": 15,
        "dead_counts": [
         0,
         1,
@@ -2419,9 +2652,20 @@
         2,
         2
        ],
-       "elapsed_seconds": 7.68,
+       "elapsed_seconds": 7.39,
        "f2_full_agrees": false,
        "f2_halves_agree": false,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -2472,6 +2716,17 @@
         ]
        ],
        "largest_live_entry": 3,
+       "live_betas": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "live_counts": [
         1,
         0,
@@ -2533,12 +2788,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 4,
        "order": 51840,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -2606,6 +2861,7 @@
         0,
         0
        ],
+       "dead_block_entries": 298,
        "dead_counts": [
         0,
         7,
@@ -2617,9 +2873,20 @@
         17,
         6
        ],
-       "elapsed_seconds": 7.48,
+       "elapsed_seconds": 5.67,
        "f2_full_agrees": false,
        "f2_halves_agree": false,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -2685,6 +2952,17 @@
         ]
        ],
        "largest_live_entry": 4,
+       "live_betas": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+       ],
        "live_counts": [
         4,
         7,
@@ -2762,12 +3040,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 405,
        "order": 128,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -2835,6 +3113,7 @@
         0,
         0
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         0,
@@ -2846,9 +3125,20 @@
         0,
         0
        ],
-       "elapsed_seconds": 14.98,
+       "elapsed_seconds": 12.78,
        "f2_full_agrees": true,
        "f2_halves_agree": true,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        0,
+        9,
+        2,
+        1,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -2921,6 +3211,17 @@
         ]
        ],
        "largest_live_entry": 9,
+       "live_betas": [
+        1,
+        0,
+        0,
+        0,
+        9,
+        2,
+        1,
+        0,
+        0
+       ],
        "live_counts": [
         3,
         14,
@@ -3017,12 +3318,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 0,
        "order": 81,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -3090,6 +3391,7 @@
         0,
         0
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         0,
@@ -3101,9 +3403,20 @@
         0,
         0
        ],
-       "elapsed_seconds": 16.14,
+       "elapsed_seconds": 15.03,
        "f2_full_agrees": true,
        "f2_halves_agree": true,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        0,
+        79,
+        4,
+        1,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -3157,6 +3470,17 @@
         ]
        ],
        "largest_live_entry": 5,
+       "live_betas": [
+        1,
+        0,
+        0,
+        0,
+        79,
+        4,
+        1,
+        0,
+        0
+       ],
        "live_counts": [
         9,
         144,
@@ -3220,12 +3544,12 @@
         ]
        ],
        "live_naive_smith": false,
+       "live_to_dead_entries": 0,
        "order": 5,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -3355,6 +3679,7 @@
         0,
         1
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         1,
@@ -3364,9 +3689,18 @@
         1,
         0
        ],
-       "elapsed_seconds": 4.45,
+       "elapsed_seconds": 4.06,
        "f2_full_agrees": false,
        "f2_halves_agree": false,
+       "invariant_betas": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+       ],
        "invariant_homology": [
         [
          0,
@@ -3405,6 +3739,15 @@
         ]
        ],
        "largest_live_entry": 3,
+       "live_betas": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+       ],
        "live_counts": [
         1,
         0,
@@ -3452,12 +3795,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 5,
        "order": 25920,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -3515,6 +3858,7 @@
         0,
         1
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         9,
@@ -3524,9 +3868,18 @@
         11,
         0
        ],
-       "elapsed_seconds": 2.76,
+       "elapsed_seconds": 2.49,
        "f2_full_agrees": false,
        "f2_halves_agree": false,
+       "invariant_betas": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+       ],
        "invariant_homology": [
         [
          0,
@@ -3577,6 +3930,15 @@
         ]
        ],
        "largest_live_entry": 2,
+       "live_betas": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+       ],
        "live_counts": [
         2,
         6,
@@ -3637,12 +3999,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 65,
        "order": 64,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -3700,6 +4062,7 @@
         0,
         1
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         0,
@@ -3709,9 +4072,18 @@
         0,
         0
        ],
-       "elapsed_seconds": 2.58,
+       "elapsed_seconds": 2.02,
        "f2_full_agrees": true,
        "f2_halves_agree": true,
+       "invariant_betas": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+       ],
        "invariant_homology": [
         [
          0,
@@ -3762,6 +4134,15 @@
         ]
        ],
        "largest_live_entry": 3,
+       "live_betas": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+       ],
        "live_counts": [
         4,
         12,
@@ -3820,12 +4201,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 0,
        "order": 81,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -3883,6 +4264,7 @@
         0,
         1
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         0,
@@ -3892,9 +4274,18 @@
         0,
         0
        ],
-       "elapsed_seconds": 3.36,
+       "elapsed_seconds": 2.77,
        "f2_full_agrees": true,
        "f2_halves_agree": true,
+       "invariant_betas": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+       ],
        "invariant_homology": [
         [
          0,
@@ -3937,6 +4328,15 @@
         ]
        ],
        "largest_live_entry": 5,
+       "live_betas": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+       ],
        "live_counts": [
         8,
         108,
@@ -3989,12 +4389,12 @@
         ]
        ],
        "live_naive_smith": false,
+       "live_to_dead_entries": 0,
        "order": 5,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -4114,6 +4514,7 @@
         0,
         1
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         1,
@@ -4123,9 +4524,18 @@
         1,
         0
        ],
-       "elapsed_seconds": 4.37,
+       "elapsed_seconds": 3.71,
        "f2_full_agrees": false,
        "f2_halves_agree": false,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+       ],
        "invariant_homology": [
         [
          0,
@@ -4166,6 +4576,15 @@
         ]
        ],
        "largest_live_entry": 4,
+       "live_betas": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+       ],
        "live_counts": [
         1,
         0,
@@ -4215,12 +4634,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 5,
        "order": 25920,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -4278,6 +4697,7 @@
         0,
         1
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         9,
@@ -4287,9 +4707,18 @@
         11,
         0
        ],
-       "elapsed_seconds": 2.74,
+       "elapsed_seconds": 2.28,
        "f2_full_agrees": false,
        "f2_halves_agree": false,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        3,
+        1,
+        0,
+        1
+       ],
        "invariant_homology": [
         [
          0,
@@ -4338,6 +4767,15 @@
         ]
        ],
        "largest_live_entry": 4,
+       "live_betas": [
+        1,
+        0,
+        0,
+        3,
+        1,
+        0,
+        1
+       ],
        "live_counts": [
         2,
         6,
@@ -4399,12 +4837,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 65,
        "order": 64,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -4462,6 +4900,7 @@
         0,
         1
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         0,
@@ -4471,9 +4910,18 @@
         0,
         0
        ],
-       "elapsed_seconds": 2.71,
+       "elapsed_seconds": 2.49,
        "f2_full_agrees": true,
        "f2_halves_agree": true,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        5,
+        1,
+        0,
+        1
+       ],
        "invariant_homology": [
         [
          0,
@@ -4524,6 +4972,15 @@
         ]
        ],
        "largest_live_entry": 3,
+       "live_betas": [
+        1,
+        0,
+        0,
+        5,
+        1,
+        0,
+        1
+       ],
        "live_counts": [
         4,
         12,
@@ -4583,12 +5040,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 0,
        "order": 81,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -4646,6 +5103,7 @@
         0,
         1
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         0,
@@ -4655,9 +5113,18 @@
         0,
         0
        ],
-       "elapsed_seconds": 3.46,
+       "elapsed_seconds": 3.13,
        "f2_full_agrees": true,
        "f2_halves_agree": true,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        17,
+        1,
+        0,
+        1
+       ],
        "invariant_homology": [
         [
          0,
@@ -4700,6 +5167,15 @@
         ]
        ],
        "largest_live_entry": 5,
+       "live_betas": [
+        1,
+        0,
+        0,
+        17,
+        1,
+        0,
+        1
+       ],
        "live_counts": [
         8,
         108,
@@ -4752,12 +5228,12 @@
         ]
        ],
        "live_naive_smith": false,
+       "live_to_dead_entries": 0,
        "order": 5,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -4863,6 +5339,7 @@
         0,
         0
        ],
+       "dead_block_entries": 2,
        "dead_counts": [
         0,
         1,
@@ -4873,6 +5350,13 @@
        "elapsed_seconds": 0.0,
        "f2_full_agrees": true,
        "f2_halves_agree": true,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -4901,6 +5385,13 @@
         ]
        ],
        "largest_live_entry": 0,
+       "live_betas": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
        "live_counts": [
         1,
         0,
@@ -4936,12 +5427,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 0,
        "order": 720,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -4989,6 +5480,7 @@
         0,
         0
        ],
+       "dead_block_entries": 15,
        "dead_counts": [
         0,
         4,
@@ -4999,6 +5491,13 @@
        "elapsed_seconds": 0.0,
        "f2_full_agrees": true,
        "f2_halves_agree": false,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -5030,6 +5529,13 @@
         ]
        ],
        "largest_live_entry": 1,
+       "live_betas": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
        "live_counts": [
         4,
         4,
@@ -5065,12 +5571,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 0,
        "order": 16,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -5118,6 +5624,7 @@
         0,
         0
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         0,
@@ -5128,6 +5635,13 @@
        "elapsed_seconds": 0.0,
        "f2_full_agrees": true,
        "f2_halves_agree": true,
+       "invariant_betas": [
+        1,
+        2,
+        0,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -5158,6 +5672,13 @@
         ]
        ],
        "largest_live_entry": 3,
+       "live_betas": [
+        1,
+        2,
+        0,
+        0,
+        0
+       ],
        "live_counts": [
         3,
         8,
@@ -5193,12 +5714,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 0,
        "order": 9,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -5246,6 +5767,7 @@
         0,
         0
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         0,
@@ -5256,6 +5778,13 @@
        "elapsed_seconds": 0.0,
        "f2_full_agrees": true,
        "f2_halves_agree": true,
+       "invariant_betas": [
+        1,
+        2,
+        0,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -5286,6 +5815,13 @@
         ]
        ],
        "largest_live_entry": 5,
+       "live_betas": [
+        1,
+        2,
+        0,
+        0,
+        0
+       ],
        "live_counts": [
         3,
         12,
@@ -5325,12 +5861,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 0,
        "order": 5,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -5426,6 +5962,7 @@
         0,
         0
        ],
+       "dead_block_entries": 3,
        "dead_counts": [
         0,
         1,
@@ -5436,6 +5973,13 @@
        "elapsed_seconds": 0.0,
        "f2_full_agrees": false,
        "f2_halves_agree": false,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -5464,6 +6008,13 @@
         ]
        ],
        "largest_live_entry": 0,
+       "live_betas": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
        "live_counts": [
         1,
         0,
@@ -5499,12 +6050,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 0,
        "order": 720,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -5552,6 +6103,7 @@
         0,
         0
        ],
+       "dead_block_entries": 19,
        "dead_counts": [
         0,
         4,
@@ -5562,6 +6114,13 @@
        "elapsed_seconds": 0.0,
        "f2_full_agrees": false,
        "f2_halves_agree": false,
+       "invariant_betas": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -5593,6 +6152,13 @@
         ]
        ],
        "largest_live_entry": 1,
+       "live_betas": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
        "live_counts": [
         4,
         4,
@@ -5628,12 +6194,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 0,
        "order": 16,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -5681,6 +6247,7 @@
         0,
         0
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         0,
@@ -5691,6 +6258,13 @@
        "elapsed_seconds": 0.0,
        "f2_full_agrees": true,
        "f2_halves_agree": true,
+       "invariant_betas": [
+        1,
+        0,
+        2,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -5721,6 +6295,13 @@
         ]
        ],
        "largest_live_entry": 3,
+       "live_betas": [
+        1,
+        0,
+        2,
+        0,
+        0
+       ],
        "live_counts": [
         3,
         8,
@@ -5756,12 +6337,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 0,
        "order": 9,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -5809,6 +6390,7 @@
         0,
         0
        ],
+       "dead_block_entries": 0,
        "dead_counts": [
         0,
         0,
@@ -5819,6 +6401,13 @@
        "elapsed_seconds": 0.0,
        "f2_full_agrees": true,
        "f2_halves_agree": true,
+       "invariant_betas": [
+        1,
+        0,
+        2,
+        0,
+        0
+       ],
        "invariant_homology": [
         [
          0,
@@ -5849,6 +6438,13 @@
         ]
        ],
        "largest_live_entry": 5,
+       "live_betas": [
+        1,
+        0,
+        2,
+        0,
+        0
+       ],
        "live_counts": [
         3,
         12,
@@ -5888,12 +6484,12 @@
         ]
        ],
        "live_naive_smith": true,
+       "live_to_dead_entries": 0,
        "order": 5,
        "rank_symmetry": true,
        "relations": {
         "A_squared": 0,
         "C_entries": 0,
-        "C_nonzero": 0,
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
@@ -5910,8 +6506,8 @@
    }
   }
  },
- "digest": "d5e264563bc04eb5af660421fce0fd4cb25dcd88a635bf81285cd5575ea49ba3",
- "elapsed_seconds": 179.87,
+ "digest": "d0d81181b944b74529b72528127d8dbccbf65b3d28a893fc324cc45ce92362ed",
+ "elapsed_seconds": 156.19,
  "round": 88,
  "what": "the coinvariant complex is a two-step extension of a free complex L by a 2-torsion complex D; the dead -> live block vanishes, so D is a subcomplex and L is the quotient; rank symmetry holds on L, which is what round 87 could not test"
 }

@@ -9,10 +9,15 @@ for a dead one (an orbit whose stabiliser contains an element acting on its cell
 an odd permutation).  Splitting ``C_H,k = L_k + D_k`` with ``L`` the live summands
 and ``D`` the dead ones, the differential has four blocks
 
-    d_k = [[ A_k , . ],
-           [ C_k , E_k ]]
+    d_k = [[ A_k , C_k ],        rows  = L_(k-1) + D_(k-1)
+           [ B_k , E_k ]]        cols  = L_k + D_k
 
-and four statements hold.
+with ``A_k: L_k -> L_(k-1)``, ``B_k: L_k -> D_(k-1)``, ``C_k: D_k -> L_(k-1)`` and
+``E_k: D_k -> D_(k-1)``.  The off-diagonal blocks sit in the rows their *target*
+belongs to; putting ``B`` in the top-right slot makes block multiplication produce
+the wrong identity, which is exactly the mistake this round made once already.
+
+Four statements hold.
 
 A  (``C = 0``.)  A homomorphism ``Z/2 -> Z`` is zero, so the dead -> live block
    vanishes identically.  Consequences: ``d(D_k) subset D_{k-1}``, so ``D`` is a
@@ -280,8 +285,7 @@ def relations(record, levels):
     the last saying ``B: L -> D[-1]`` is a chain map.  The two blocks that would
     involve ``C`` vanish with it.
     """
-    out = {"A_squared": 0, "E_squared": 0, "E_B_plus_B_A": 0, "C_entries": 0,
-           "C_nonzero": 0}
+    out = {"A_squared": 0, "E_squared": 0, "E_B_plus_B_A": 0, "C_entries": 0}
     for deg in range(2, len(levels)):
         out["A_squared"] += product_defect(record["A"][deg - 1], record["A"][deg])
         out["E_squared"] += product_defect(record["E"][deg - 1], record["E"][deg],
@@ -298,7 +302,6 @@ def relations(record, levels):
     for deg in range(1, len(levels)):
         for column in record["C"][deg]:
             out["C_entries"] += len(column)
-    out["C_nonzero"] = out["C_entries"]
     return out
 
 
