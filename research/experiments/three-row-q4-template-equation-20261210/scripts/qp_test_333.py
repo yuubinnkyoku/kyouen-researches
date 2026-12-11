@@ -5,23 +5,29 @@
 #  - comp3(3,3,3)(m) counter values m=4..13 (published counter333_calculus runs)
 #  - B3(s) per-span table s=2..13 (counter333_perspan m=12/13 + counter333_stream
 #    m=13/14 runs, mIndepViol=0; B3(13) also = delta identity from comps)
-#  - comp3(14) = 1295592 (counter333_stream m=14, famTot = PUB)
+#  - comp3(14..16) = 1295592/2042454/3123552 (counter333_stream m=14/15/16,
+#    famTot = PUB all)
+#  - B3(14) = 241086, B3(15) = 334236 (counter333_stream m=15/16 SPANB;
+#    staircase cross-check in clsall_closed.js STAIR15/16)
 #  - walk comp3(3,3,3)(m) m=33..37 (published q4_delta3_fast64 logs)
 #  - walk-pinned B3(34..36) via Lemma DELTA
 import sys
 from fractions import Fraction
 
 CTR = {4: 96, 5: 744, 6: 3216, 7: 10302, 8: 27504, 9: 63468, 10: 132864,
-       11: 255306, 12: 461916, 13: 789816, 14: 1295592}
+       11: 255306, 12: 461916, 13: 789816, 14: 1295592, 15: 2042454,
+       16: 3123552}
 WALK = {33: 317380956, 34: 382554864, 35: 458443014, 36: 546568476, 37: 648288360}
 B3 = {2: 6, 3: 84, 4: 558, 5: 1824, 6: 4614, 7: 10116, 8: 18762, 9: 33432,
-      10: 53046, 11: 84168, 12: 121290, 13: 177876}
+      10: 53046, 11: 84168, 12: 121290, 13: 177876, 14: 241086, 15: 334236}
 # Lemma DELTA walk-pinned
 D = [WALK[m + 1] - WALK[m] for m in (33, 34, 35, 36)]
 B3[34] = D[1] - D[0]; B3[35] = D[2] - D[1]; B3[36] = D[3] - D[2]
-# optional extra point from stream run (B3(13), comp3(14)) passed on argv
-if len(sys.argv) >= 3:
-    B3[13] = int(sys.argv[1]); CTR[14] = int(sys.argv[2])
+# optional extra points from stream runs passed on argv: "B3:s=v" / "CTR:m=v"
+for a in sys.argv[1:]:
+    kind, rest = a.split(':', 1)
+    k, v = rest.split('=')
+    (B3 if kind == 'B3' else CTR)[int(k)] = int(v)
 
 def lagrange_eval(pts, x):
     # pts: list of (x, Fraction(y)); returns Fraction p(x) for deg len-1 poly

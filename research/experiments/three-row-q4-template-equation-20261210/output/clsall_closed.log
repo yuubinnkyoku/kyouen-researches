@@ -1,0 +1,31 @@
+== CLSALL-CLOSED: clsAll(s) = C(s+1,3)^3 - 2C(s,3)^3 + C(s-1,3)^3
+  s=2: closed=1 measured=1 OK
+  s=3: closed=62 measured=62 OK
+  s=4: closed=873 measured=873 OK
+  s=5: closed=6064 measured=6064 OK
+  s=6: closed=27875 measured=27875 OK
+  s=7: closed=97866 measured=97866 OK
+  s=8: closed=284347 measured=284347 OK
+  s=9: closed=718208 measured=718208 OK
+  s=10: closed=1628829 measured=1628829 OK
+  s=11: closed=3391750 measured=3391750 OK
+  s=12: closed=6589781 measured=6589781 OK
+  s=13: closed=12089232 measured=12089232 OK
+  s=14: closed=21132943 measured=21132943 OK
+  s=15: closed=35451794 measured=35451794 OK
+  predictions: s=15 -> 35451794, s=16 -> 57396375, s=20 -> 299402209
+CLSALL-CLOSED ALL PASS
+
+== STAIR15: comps(15) = sum_{s=2..14} (15-s) * B_c(s)
+  comp0(15): stair=761588 stream=761588 OK
+  comp1(15): stair=2481094 stream=2481094 OK
+  comp2(15): stair=5409216 stream=5409216 OK
+  comp3(15): stair=2042454 stream=2042454 OK
+STAIR15 ALL PASS
+
+== STAIR16: comps(16) = sum_{s=2..15} (16-s) * B_c(s)
+  comp0(16): stair=1009268 stream=1009268 OK
+  comp1(16): stair=3403800 stream=3403800 OK
+  comp2(16): stair=7806550 stream=7806550 OK
+  comp3(16): stair=3123552 stream=3123552 OK
+STAIR16 ALL PASS

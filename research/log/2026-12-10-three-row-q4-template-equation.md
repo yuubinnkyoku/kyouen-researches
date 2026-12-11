@@ -3304,3 +3304,46 @@ m=37 最終区間二重計算一致の記録・開示修正と K2076 frontmatter
    UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
    check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン
    到達不可（scheduled task 実行）。
+
+## 追記 69（2026-12-11 09:05-09:45Z・高速レーン: B 表拡張 s=14,15 と clsAll 閉形式の出版）
+
+1. **stream m=15 完走**（09:01Z・612 秒）: famTot = 10,694,352 = PUB ✓・
+   comps(15) = (761,588・2,481,094・5,409,216・2,042,454)・B(14) =
+   (35,388・158,300・476,322・241,086)・clsAct(14) = 639,115・
+   clsAll(14) = 21,132,943。B(2..13) は m=15 でも出版表と同一
+   （mIndepViol=0）。
+2. **clsAll(s) 閉形式を発見**: SPANB の clsAll 列から
+   clsAll(s) = C(s+1,3)³ − 2C(s,3)³ + C(s−1,3)³ と気づく——
+   包含排除（min≥1・max≤s−1 の除去と両立の加戻し）で全称紙証明。
+   clsall_closed.js で s=2..14 の 13 点全一致を確認。
+3. **環境クラッシュ**（~09:15Z）: bash 実行中に Koyeb リモートコマンド
+   失敗→環境リセット。stream m=16（実行中）と m=38 walk（開始から
+   ~95 分進行）が死亡・stream_15_16.log が 08:51 作成時点（0 バイト）
+   に戻った・walk の ckpt は I/O error で読取不能。**m=15 の 2 行は
+   会話ログに読み込んであったので復元**（逐語コピー・バイト数 751
+   一致）。walk は ckpt を削除して最初から再起動（~2 時間 45 分・
+   次回実行に引き継ぎ・CKPT_EVERY=256 で途中損失は 256 反復まで）。
+   stream m=16 も再起動。
+4. **m=16 完走**（09:37Z・1,101 秒）: famTot = 15,343,170 = PUB ✓・
+   comps(16) = (1,009,268・3,403,800・7,806,550・3,123,552)・B(15) =
+   (54,408・217,868・640,278・334,236)・**clsAll(15) = 35,451,794 は
+   閉形式の事前予測と厳密一致**（真の out-of-sample 命中）・
+   clsAct(15) = 857,038。
+5. **STAIR15/16**: comps(15)/comps(16) の 4 チャンネルすべてが B 表
+   からの Σ(m−s)·B_c(s) 再構成と厳密一致（counter 内部 stairOk と
+   独立の外部コード・clsall_closed.js に組み込み・ALL PASS）。
+   qp_test_333.py を B3 s=2..15・comp3 m=4..16 に拡張——新規棄却点
+   x=15/16（B3 奇数列 deg4・comp3 偶数列 deg4/deg5・純多項式
+   deg4/5/6）で QP・純多項式仮説の棄却を再確認。
+6. エピステミック: clsAll 閉形式は紙証明（全称）・B(14)/B(15)・
+   comps(15)/comps(16)・clsAct は有限計算・clsAct(s) は構造未解明・
+   11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain
+   owner 専限・check.py/build.py 未実行（repo checkout なし・慣例
+   開示）・パソコン到達不可（scheduled task 実行）。
+7. 教訓: 環境リセットはバックグラウンドプロセスだけでなく**未同期の
+   ファイル書き込みも失う**——重要な結果は出力直後に読み込む（会話
+   ログがバックアップになる）・貴重な計算結果は失う前に出版する・
+   長時間 walk の ckpt は CKPT_EVERY を短く・再起動用の launch
+   コマンドはファイル化しておく（シェルの direct 実行は
+   "bad interpreter" で失敗することがある——環境リセット後は
+   setsid nohup をインラインで実行）。

@@ -1423,6 +1423,8 @@
     エピステミック: 補題 MINDEP・例外 per-U・対角閉形式は紙証明（全称）・diag333_exceptions.js は counter 系とコード非共有で perU・n211/n220 census・s=3 和の出版 dB 照合・comp3=6・6C(m,3) 恒等を検証（DIAG333-EXC ALL PASS・初回実装のマスク構築バグ〔ポイント索引を 1≪idx にすべき所を素の値で OR〕は comps 全 0 で即座検知・修正済み）・B_c(s) 表の値自体（s=2..13）は有限計算で確定・s≥14 は未測定（stream m=15/16 で B(14)/B(15) を追加予定）・11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
 
 
+52. **per-span 表拡張 s=14,15・clsAll(s) 閉形式（全称紙証明）・階段独立検証 STAIR15/16（K2106 アメンド 14・アメンド 70・2026-12-11）**: stream m=15/16 完走（famTot = 10,694,352/15,343,170 とも PUB 値と厳密一致・taxonomy/int/stair/div/mIndep/t3 全 PASS・612/1,101 秒）により **B_c(s) 表を s=15 まで拡張**: **B(14) = (35,388・158,300・476,322・241,086)・B(15) = (54,408・217,868・640,278・334,236)**・comps(15) = (761,588・2,481,094・5,409,216・2,042,454)・comps(16) = (1,009,268・3,403,800・7,806,550・3,123,552)・clsAct(14) = 639,115・clsAct(15) = 857,038。B(2..13) は m=15/16 でも出版表と同一（mIndepViol=0——補題 MINDEP の再確認）。**B0 の非単調性がさらに 2 点**: B0(13) = 40,236 > B0(14) = 35,388 < B0(15) = 54,408（減少→増加）。**B3_off 拡張**: B3_off(14) = 241,008・B3_off(15) = 334,152（B3(s)/s⁴ は 6.23(13) → 6.28(14) → 6.60(15) と緩やかに上昇・walk pinned 8.02(34) への途中）。**clsAll(s) 閉形式（全称・紙証明・包含排除）**: カノニカル span-s クラス（3 行の列 3 部分集合の順序付き三重組 (A,B,C)・A∪B∪C の min = 0 ∧ max = s）の総数は **clsAll(s) = C(s+1,3)³ − 2C(s,3)³ + C(s−1,3)³**——|∪⊆[0,s]| = C(s+1,3)³ から min≥1（∪⊆[1,s]）の C(s,3)³ と max≤s−1（∪⊆[0,s−1]）の C(s,3)³ を引き、両立（∪⊆[1,s−1]）の C(s−1,3)³ を足す。**機械検証（clsall_closed.js・counter とコード非共有）**: s=2..15 全 14 点で閉形式 = 実測（ALL PASS）——**s=15 の値 35,451,794 は測定前に閉形式から予測した数値と厳密一致（真の out-of-sample 命中）**。**階段独立検証 STAIR15/16**: comps(15)/comps(16) の 4 チャンネルすべてが B 表からの Σ(m−s)·B_c(s) 再構成と厳密一致（counter 内部 stairOk とは独立の外部コード・ALL PASS）。**QP 検定拡張（qp_test_333.py・B3 s=2..15・comp3 m=4..16）**: 新規棄却点——B3 奇数列 deg4 x=15: pred 337,104 vs actual 334,236 MISS・comp3 偶数列 deg4 x=16: pred 2,775,156 vs actual 3,123,552 MISS・deg5 x=16: pred 3,108,732 vs 3,123,552 MISS・純多項式 deg4/5/6 の x=15/16 残差 MISS——周期 2 QP（次数 ≤5）・純多項式（次数 ≤6）の棄却が新点で再確認。comp3/m⁶ は 0.1721(14) → 0.1793(15) → 0.1862(16) と緩やかに上昇（~0.25 への収束と整合）。
+    エピステミック: clsAll 閉形式は包含排除の紙証明（全称・clsAll は m 非依存の類計数なので B 表と同様に普遍）・B(14)/B(15)・comps(15)/comps(16)・clsAct(14)/clsAct(15) は有限計算（stream 完走・famTot は PUB 値と照合・m=15 行は環境クラッシュ後に会話ログから復元——内容は実行出力の逐語コピー・バイト数照合済み）・STAIR15/16 は出版数値からの独立再構成・clsAct(s) は構造未解明（活性率 100% (s≤3) → 3.02% (s=14) → 2.42% (s=15) と単調減少・clsAll ~ s⁷/3〔9 次多項式の 2 階差〕に対し clsAct の局所指数 ~s⁵）・QP 棄却は有限反例による特定仮説の棄却（全称否定ではない）・11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
 ## ファイル
 
 - `scripts/profile_counter.js` — per-U 構造カウンター（VAL/DUMP 付）。
@@ -2011,7 +2013,7 @@
   （counter 内部 m=4..12・(2,3,3) クロスエンジン m=33..36）と
   walk pinned B_c(34..36) 抽出・部分再構成・B3_off 表（主張 49）。
 - `scripts/qp_test_333.py` — QP/多項式仮説の厳密有理検定
-  （B3 表 s=2..13 + walk・有限反例列挙・全仮説棄却・主張 49）。
+  （B3 表 s=2..15 + walk・有限反例列挙・全仮説棄却・主張 49・52）。
 - `output/counter333_perspan_m12.log` — m=12 per-span 完走ログ
   （SPAN333 表 s=2..11・famTot = 3,093,974 = PUB ✓・
   VALIDATION ALL PASS・主張 49）。
@@ -2023,8 +2025,15 @@
   clsAll/clsAct 表・主張 49）。
 - `output/analyze_333_delta.log` — 補題 DELTA 検証・walk pinned
   B(34..36)・部分再構成 frac 表・B3_off 表（主張 49）。
-- `output/qp_test_333.log` — QP 検定ログ（全仮説棄却・B3(13) と
-  comp3(14) の新点を含む・主張 49）。
+- `output/qp_test_333.log` — QP 検定ログ（全仮説棄却・B3(13)/(14)/(15) と
+  comp3(14)/(15)/(16) の新点を含む・主張 49・52）。
+- `scripts/clsall_closed.js` — clsAll(s) 閉形式（包含排除・全称）
+  の検証器と階段独立検証 STAIR15/16（s=2..15 全一致・s=15 は事前
+  予測と厳密一致・主張 52）。
+- `output/clsall_closed.log` — 実行ログ（CLSALL-CLOSED 14 点
+  ALL PASS・STAIR15/16 ALL PASS・主張 52）。
+- `output/counter333_stream_15_16.log` — m=15/16 streaming 完走
+  ログ（famTot = PUB ✓・B 表 s=2..15・clsAll/clsAct・主張 52）。
 - `scripts/diag211_symbolic.js` — 定理 D211 の記号解析器（81 ケース→
   17 係数ベクトルの厳密 2 変数多項式展開・c2=0/c2≠0 完全求解・Pell 型
   なしの判定・XCHECK-A 記号⟺det4zero・XMATCH-B census 一致・主張 50）。
@@ -2122,6 +2131,8 @@ MMIN=12 MMAX=13 node scripts/counter333_perspan.js      # (3,3,3) per-span 表�
 MMIN=13 MMAX=14 node scripts/counter333_stream.js       # streaming 版・m=14 まで（~8 分）
 node scripts/analyze_333_delta.js               # 補題 DELTA 検証・walk pinned B(34..36)
 python3 scripts/qp_test_333.py                   # QP 有限反例（厳密有理・数秒）
+MMIN=15 MMAX=16 node scripts/counter333_stream.js       # streaming 版・m=16 まで（~30 分）
+node scripts/clsall_closed.js                    # clsAll 閉形式 + STAIR15/16（数秒）
 ```
 
 ## エピステミック状態
@@ -3131,3 +3142,16 @@ python3 scripts/qp_test_333.py                   # QP 有限反例（厳密有�
   ファイル欄に `scripts/diag333_exceptions.js`・
   `output/diag333_exceptions.log` を追加・MANIFEST に 2 pin 追加・
   K2106 アメンド 13・セッションログ追記 68。
+
+- **アメンド 70（2026-12-11）**: 主張 52 を追加（stream m=15/16 完走:
+  famTot = PUB ✓・**B(14) = (35,388・158,300・476,322・241,086)・
+  B(15) = (54,408・217,868・640,278・334,236)**・comps(15)/comps(16)・
+  clsAct(14) = 639,115・clsAct(15) = 857,038・B(2..13) は m=15/16 でも
+  同一〔MINDEP 再確認〕。**clsAll(s) = C(s+1,3)³ − 2C(s,3)³ +
+  C(s−1,3)³（全称・包含排除紙証明）**——s=2..15 の 14 点全一致・
+  s=15 = 35,451,794 は事前予測の厳密命中・STAIR15/16 階段独立検証
+  PASS・QP 検定拡張〔B3 s=2..15・comp3 m=4..16〕で棄却再確認）。
+  ファイル欄に `scripts/clsall_closed.js`・`output/clsall_closed.log`・
+  `output/counter333_stream_15_16.log` を追加・qp_test_333.py の記述を
+  更新・MANIFEST に 3 pin 追加 + 2 pin 更新・K2106 アメンド 14・
+  セッションログ追記 69。
