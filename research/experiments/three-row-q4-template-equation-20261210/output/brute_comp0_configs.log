@@ -1,0 +1,9 @@
+window coords: -4..4, rows/height: 36, unions: 46656
+(A) 0等対 comp0 三重項: 14, パターン分布: {(0, 1, 2): 14}
+    -> (1,1,1) 以外のパターン: なし ✓
+    host 数: 14
+(B) span-2 型でない (1,1,1) host: なし ✓
+(C) 1等対 comp0 三重項: 0（EQ1 により 0 期待）
+(D) 3等対 comp0 host 数: 0（参考記録）
+
+=== RESULT: ALL CONSISTENT ✓ (定理 EQ4・補題B・EQ2・EQ1・EQ3+P-G と整合) ===

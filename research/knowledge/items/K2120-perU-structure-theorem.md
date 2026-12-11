@@ -346,3 +346,33 @@ WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行（repo check
 有限的裏付け・P-G 自体は予想・11×11 空盤は UNKNOWN・verdicts 不消費・
 WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行（repo
 checkout なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
+
+comp0 完備性 III の独立検証: EQ5(ii) の SOS 別証明（2026-12-11・kit アメンド 78）
+
+主張 57（定理 EQ4/EQ5）を別経路で独立検証（elim_comp0_configs.py・
+brute_comp0_configs.py・kit README アメンド 78）。
+
+- **記号恒等式検証（31/31 ALL PASS）**: S0=0 正規化（dy,dz,v,w）で全還元
+  ステップを Fraction 多項式恒等式として検証。det4 ⟺ 補題 1 の E0/E1/E2
+  数値交叉 8,482 点不一致 0。{0,0,2}: y_d=y0 は 2S2²[(y0−z0)²+1]=0
+  （短絡）・y_d=y1 は 2dy²S1²·quadB=0（quadB = (dz−2dy)²S1²+
+  2dz(dz−dy)(dz−2dy)S1+dz²[(dz−dy)²+4]・判別式 −16dz²(dz−2dy)² ≤ 0・
+  退化 dz=2dy は 4dy²(dy²+4)>0）——主張 57 の Q_η/32m² と独立導出で一致。
+- **EQ5(ii) の別証明（SOS 因子分解・全称・ℝ 上）**: S1x0 = W と
+  (i') dz(S2−S1) = 2S1x0 から [F]: dz(S2−S1) = 2W・展開して
+  [F'3]: S2(dz−S1)+2S1(S1+dy) = 0（[F'4] は dy→−dy）。S2 を制約
+  W² = S1²(2y_c²−z_d²−2) に代入すると
+  **R = S1²·[½(S1²±dyS1+dz(dz±dy))²+2(S1−dz)²] = 0**（記号恒等式）。
+  平方和より S1=dz が強制 → 非退化（S1≠dz）と即矛盾。退化 S1=dz では
+  S1=∓dy が強制され x0² = −z1²−2 < 0（constraint|退化 = 2S1²(z1²+1)）。
+  主張 57 の判別式 −64s²(w−2s)² < 0 と異なる最終矛盾。z_d=z0 の
+  両ケースは 2S1²[(y_c−z0)²+1]=0（主張 57 の (z0−x0)²+4=0 と等価）。
+- **幾何独立全列挙**: 窓 [−4,4]（負座標込み）46,656 union・det4 直接検出
+  で 0 等対 comp0 三重項 14 はすべて (1,1,1)・host はすべて span-2 型・
+  1 等対 0——M=16 ブルート（非負）の並進不変補完。
+
+エピステミック: 本節は既刊定理の独立検証（新定理なし）・SOS 因子分解は
+ℝ 上の全称紙証明（記号恒等式検証付き）・全列挙は窓付き有限実験・
+11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
+check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可
+（scheduled task 実行）。
