@@ -69,3 +69,20 @@ K2145（σ(P,Q)=(P,(D−P²)/Q) は τ を τ⁻¹ に共役、τστσ=id）の
 実装教訓: mod-P 行列累算の Number（倍精度）使用は積 ~1e18 > 2^53 で静かに壊れる
 （v2 の 6 T-NONE はこのバグ、BigInt 化で 0、domain scan は領域違反 0 で整合）。
 check.py/build.py は checkout なしで未実行（慣例開示）。
+
+## Amendment 1（2026-12-11 夜）: 事前登録の裁定 — (6,14) は偶然一致
+
+principal orbit 定理（K2149）により (s,1) を含む軌道は常に自己共役である。
+w6g cycle#6 が principal orbit と三方向一致で同定された
+（period 1,107,244,314 = lam(#6)、events=1、pool hits 71 = #6 の groups 71
+ちょうど、#14 の 75 状態は 0 hits）ため、**#6 と共役な軌道は #6 自身のみ**で
+あって、本 item の事前登録の前提「(6,14) が σ-共役」は偽と確定した。
+
+**(6,14) は equal-λ 非共役型（20,200/20,976 型）の production 第一例と
+裁定する。** 帰結: pair 歩行が #14 を再導出した際の events は共役性からは
+制約されない（events=1 なら #6 とは別の第二 eventful 軌道という新事実、
+events=0 なら偶然一致と整合。いずれも観測として記録される）。
+
+- 参照: K2149（定理・同定の全文と機械検証）、
+  e15-principal-orbit-20261211 kit（周期歩行・pool 検定の生ログ）。
+- 11×11 空盤は UNKNOWN のまま。verdict 不消費・WIN/LOSS 裁定は chain owner 専限。

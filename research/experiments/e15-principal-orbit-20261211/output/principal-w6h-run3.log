@@ -1,0 +1,11 @@
+w6h set size=73
+w6h D digits=28
+  w6h pos=1073741824 elapsed=263s events=1 hits=5
+  w6h pos=2147483648 elapsed=522s events=1 hits=5
+  w6h pos=3221225472 elapsed=778s events=1 hits=7
+  w6h pos=4294967296 elapsed=1039s events=1 hits=11
+  w6h pos=5368709120 elapsed=1301s events=1 hits=13
+  w6h pos=6442450944 elapsed=1568s events=1 hits=15
+RESULT w6h: period=6750659430 events=1 evPos=[[0,1]] hits=16 elapsed=1644s
+(node:396) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
