@@ -302,10 +302,19 @@ class Chain:
                 cs = self.occ[p].get(r)
                 if not cs:
                     continue
-                c = min(cs)
-                if abs(self.cols[p][c][r]) != 1:
+                # Try *every* column of the row, not just the lowest-numbered
+                # one: a row can carry a unit in one column and a non-unit in
+                # another, and skipping it then would leave a unit pivot
+                # behind, which is what makes the stopping point meaningful.
+                best = None
+                for c in cs:
+                    if abs(self.cols[p][c].get(r, 0)) != 1:
+                        continue
+                    if best is None or len(self.cols[p][c]) < len(self.cols[p][best]):
+                        best = c
+                if best is None:
                     continue
-                self._cancel(p, r, c)
+                self._cancel(p, r, best)
                 moved += 1
             progress += moved
             if not moved:
@@ -502,22 +511,14 @@ def homology(counts, cols, budget=2_000_000):
             continue
         rows = counts[p - 1]
         if rows * max(len(col), 1) > budget:
-            factors[p] = None
-            continue
+            raise RuntimeError("differential of degree %d is over the budget "
+                               "(%d x %d)" % (p, rows, len(col)))
         factors[p] = [v for v in invariant_factors(dense(col, rows)) if v != 0]
     ranks = [0] * (len(counts) + 1)
-    fresh = True
     for p in range(1, len(counts)):
-        f = factors.get(p)
-        if f is None:
-            fresh = False
-        else:
-            ranks[p] = len(f)
+        ranks[p] = len(factors[p])
     rows = []
     for p in range(len(counts)):
-        if not fresh:
-            rows.append({"degree": p, "beta": None, "torsion": None})
-            continue
         beta = counts[p] - ranks[p] - ranks[p + 1]
         if beta < 0:
             raise RuntimeError("negative Betti number at degree %d: %r" % (p, beta))

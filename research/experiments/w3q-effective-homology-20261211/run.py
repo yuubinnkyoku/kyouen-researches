@@ -115,6 +115,12 @@ def _run(counts, cols, **kwargs):
     elapsed = round(time.time() - started, 2)
     return elapsed, {
         "cancelled": moved,
+        # The surviving differentials themselves, not just their invariants:
+        # "the residual is recorded" has to mean the matrix, or a reader cannot
+        # check the step that the torsion claim rests on.
+        "residual": {str(p): [[list(pair) for pair in sorted(col.items())]
+                              for col in residual[p]]
+                     for p in range(1, len(residual)) if any(residual[p])},
         "survivor": survivor,
         "homology": _rows(rows),
         "d2": cx.check_d2(),
@@ -160,8 +166,11 @@ def analyse_board(name, published_betti):
     out = {}
     for side, lv in (("M", m_levels), ("delta", levels)):
         counts = [len(level) for level in lv]
-        expected = M65.EXPECTED_F[name] if side == "delta" else M65.EXPECTED_M_F[name]
-        if counts != list(expected):
+        # M65.board_complexes gates this with `assert`, which vanishes under
+        # `python -O`; this copy raises, so the identification of the complex
+        # survives -O.  It is not a check of the collapse.
+        want = M65.EXPECTED_F[name] if side == "delta" else M65.EXPECTED_M_F[name]
+        if counts != list(want):
             fail("f-vector is not the recorded one", name, side, counts)
         cols = E.boundary_columns(lv)
         runs = {}
@@ -273,6 +282,31 @@ def main(argv):
                 fail("round 66 rank disagreement", key, stripped, want)
             calibration[key] = "round 66 exact rational ranks agree; torsion is new"
 
+    # Measured, not declared: every number below is read back off the runs, and
+    # a failing one stops the artifact from being written at all.
+    measured = {
+        "d2_max": max(run["d2"] for v in board_data.values()
+                      for run in v["runs"].values()),
+        "euler_mismatch_max": max(abs(run["euler"][0] - run["euler"][1])
+                                  for v in board_data.values()
+                                  for run in v["runs"].values()),
+        "min_beta": min(min(v["betti"]) for v in board_data.values()),
+        "torsion_count": sum(1 for v in board_data.values() for r in v["torsion"]),
+        "minimal_against_published": sum(1 for v in board_data.values()
+                                        if v["minimal"]),
+        "boards_with_zero_differential": sum(
+            1 for v in board_data.values()
+            if any(not any(run["nnz"].values()) for run in v["runs"].values())),
+    }
+    gates = dict(measured)
+    gates["all_pass"] = (
+        measured["d2_max"] == 0
+        and measured["euler_mismatch_max"] == 0
+        and measured["min_beta"] >= 0
+        and measured["torsion_count"] == 0
+        and measured["minimal_against_published"] == len(board_data)
+        and measured["boards_with_zero_differential"] == len(board_data))
+
     artifact = {
         "round": 84,
         "theorem": ("a unit-pivot elementary collapse of the simplicial chain complex "
@@ -284,19 +318,10 @@ def main(argv):
         "controls": controls,
         "calibration": calibration,
         "pins": {"round78_cp3_sha256": digest78, "round66_morse_sha256": digest66},
-        "gates": {
-            "schedules_agree": True,
-            "d_squared_zero": True,
-            "euler_conserved": True,
-            "no_negative_betti": True,
-            "no_torsion": True,
-            "minimal_against_published": sum(1 for v in board_data.values()
-                                            if v["minimal"]),
-            "no_smith_form_needed": all(
-                any(run["nnz"] == {str(p): 0 for p in run["nnz"]}
-                    for run in v["runs"].values()) for v in board_data.values()),
-        },
+        "gates": gates,
     }
+    if not gates["all_pass"]:
+        fail("a measured gate failed; not writing an artifact", gates)
     artifact["digest"] = _digest({k: v for k, v in artifact.items()
                                   if k not in ("digest", "gates")})
     os.makedirs(os.path.dirname(out_path), exist_ok=True)

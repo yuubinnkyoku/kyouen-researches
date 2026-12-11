@@ -255,9 +255,6 @@ class TestBoards(unittest.TestCase):
                          [1, 0, 0, 1796, 0, 0, 0, 0, 0])
 
     def test_h34_delta(self):
-        # The one survivor that is not minimal: three 3-cells survive next to
-        # the 390 in degree 4, and the Smith normal form of that small block is
-        # what settles the torsion question here.
         levels = board("H(3,4)", "delta")
         counts = [len(level) for level in levels]
         cx = E.Chain(counts, E.boundary_columns(levels))
@@ -268,12 +265,8 @@ class TestBoards(unittest.TestCase):
         self.assertEqual(E.euler(counts), E.euler(survivor))
         self.assertEqual([r["beta"] for r in rows], [1, 0, 0, 0, 387, 24, 1, 0, 0])
         self.assertFalse(any(r["torsion"] for r in rows))
-        # One schedule leaves three 3-cells and the Smith normal form settles
-        # them; another absorbs them, which is the sharper statement.
-        self.assertLessEqual(max(detail[p]["columns"] for p in detail), 530)
-        cx2 = E.Chain(counts, E.boundary_columns(levels))
-        cx2.collapse(upward=True)
-        self.assertEqual(cx2.residual()[0], [r["beta"] for r in rows])
+        self.assertEqual(survivor, [r["beta"] for r in rows])
+        self.assertEqual(max(detail[p]["nnz"] for p in detail), 0)
 
 
 class TestArtifact(unittest.TestCase):
@@ -282,7 +275,7 @@ class TestArtifact(unittest.TestCase):
     def test_artifact_rows_match_a_live_run(self):
         path = os.path.join(HERE, "output", "effective.json")
         data = json.load(open(path, encoding="utf-8"))
-        for key in ("doily/M", "doily/delta", "GQ(2,4)/M"):
+        for key in sorted(data["boards"]):
             name, side = key.split("/")
             levels = board(name, side)
             counts = [len(level) for level in levels]
@@ -297,15 +290,21 @@ class TestArtifact(unittest.TestCase):
     def test_artifact_gates_are_all_true(self):
         path = os.path.join(HERE, "output", "effective.json")
         data = json.load(open(path, encoding="utf-8"))
+        # The gates are measured numbers now, not `True` literals: the boolean
+        # is derived from them and a failing one stops the artifact existing.
         gates = data["gates"]
-        for name in ("schedules_agree", "d_squared_zero", "euler_conserved",
-                     "no_negative_betti", "no_torsion"):
-            self.assertTrue(gates[name], name)
+        self.assertTrue(gates["all_pass"])
+        self.assertEqual(gates["d2_max"], 0)
+        self.assertEqual(gates["euler_mismatch_max"], 0)
+        self.assertGreaterEqual(gates["min_beta"], 0)
+        self.assertEqual(gates["torsion_count"], 0)
         self.assertEqual(gates["minimal_against_published"], 8)
-        self.assertTrue(gates["no_smith_form_needed"])
+        self.assertEqual(gates["boards_with_zero_differential"], 8)
         for key, value in data["boards"].items():
             self.assertEqual(value["betti"], value["published_betti"], key)
-            self.assertTrue(value["zero_differential_schedules"], key)
+            for tag, run in value["runs"].items():
+                self.assertEqual(max(run["nnz"].values()), 0, (key, tag))
+                self.assertEqual(run["residual"], {}, (key, tag))
         for name, value in data["controls"].items():
             self.assertTrue(value["ok"], name)
 
