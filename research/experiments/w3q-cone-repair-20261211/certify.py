@@ -237,10 +237,19 @@ def smith_checked(rows, n_cols=None, check_limit=60):
     Four checks run, and each raises :class:`ArithmeticError` on failure:
 
     1. ``A V = Uinv S`` exactly, computed sparsely through ``A``;
-    2. ``Uinv U = 1`` exactly when the matrix is at most ``check_limit`` wide, and on three
+    2. ``A = Uinv S Vinv``, exactly at every nonzero entry of ``A`` and on three random
+       projections.  This is check 1 read the other way and costs ``O(nnz(A) * n)``, so it
+       runs at every width;
+    3. ``Uinv U = 1`` exactly when the matrix is at most ``check_limit`` wide, and on three
        random vectors otherwise (a dense product at 282 columns is too slow to want);
-    3. ``Vinv V = 1`` under the same rule;
-    4. ``S`` is diagonal with non-negative entries and a divisibility chain.
+    4. ``Vinv V = 1`` under the same rule;
+    5. ``S`` is diagonal with non-negative entries and a divisibility chain.
+
+    **What is exact and what is not.**  Checks 1, 2 and 5 are exact at every width.  Checks 3
+    and 4 are exact up to ``check_limit`` columns and randomized beyond it, so for the widest
+    rows (192 and 282) the *inverse bookkeeping* is probabilistic while the two identities
+    that relate ``A`` to ``S`` are exact.  A bookkeeping bug would have to satisfy both
+    identities and then survive the random probes.
 
     Check 1 is the one round 92 lacked.  It is what makes the returned rank trustworthy:
     ``U`` and ``V`` are built from recorded elementary operations and are unimodular by
@@ -261,6 +270,29 @@ def smith_checked(rows, n_cols=None, check_limit=60):
             target = [diag[j] * uinv[row][j] for row in range(m)]
         if _apply_sparse(sparse, [v[r][j] for r in range(n)], m) != target:
             raise ArithmeticError("certificate failed: A V != Uinv S in column %d" % j)
+
+    # 1b.  A = Uinv S Vinv as well, which is the same statement read the other way but is
+    # cheap through A's sparsity: check it exactly where A is nonzero, and on projections.
+    # Uinv S has n columns: column k is diag[k] * column k of Uinv when k < total, else zero
+    scaled = [[(uinv[i][k] * diag[k]) if k < total else 0 for k in range(n)]
+              for i in range(m)]
+    if m and n:
+        for j, column in enumerate(sparse):
+            if not column:
+                continue
+            row_vector = [vinv[k][j] for k in range(n)]
+            for i in range(m):
+                if i in column:
+                    value = sum(scaled[i][k] * row_vector[k] for k in range(n))
+                    if value != dense_rows[i][j]:
+                        raise ArithmeticError(
+                            "certificate failed: A != Uinv S Vinv at (%d, %d)" % (i, j))
+        for vector in _random_vectors(n, 3, 99 + n):
+            image = [sum(vinv[k][j] * vector[j] for j in range(n)) for k in range(n)]
+            left = [sum(scaled[i][k] * image[k] for k in range(n)) for i in range(m)]
+            right = _apply_sparse(sparse, vector, m)
+            if left != right:
+                raise ArithmeticError("certificate failed: A != Uinv S Vinv on a projection")
 
     # 2. and 3.  the two inverses.
     for name, left, right in (("Uinv", uinv, u), ("Vinv", vinv, v)):

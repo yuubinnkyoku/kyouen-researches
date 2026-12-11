@@ -7,20 +7,21 @@
    GQ(2,4)/delta/Sylow2 widest=4 build=0.0s
    GQ(2,4)/M/G widest=1 build=0.0s
    GQ(2,4)/M/Sylow2 widest=4 build=0.0s
--- GQ(2,4) 29.6s
-   W(3,3)/delta/G widest=2 build=3.3s
-   W(3,3)/delta/Sylow2 widest=216 build=1.9s
-   W(3,3)/M/G widest=2 build=4.1s
-   W(3,3)/M/Sylow2 widest=216 build=1.6s
--- W(3,3) 62.4s
-   H(3,4)/delta/G widest=3 build=7.0s
-   H(3,4)/delta/Sylow2 widest=282 build=3.9s
-   H(3,4)/M/G widest=2 build=4.0s
-   H(3,4)/M/Sylow2 widest=192 build=2.8s
--- H(3,4) 144.0s
+-- GQ(2,4) 27.8s
+   W(3,3)/delta/G widest=2 build=4.6s
+   W(3,3)/delta/Sylow2 widest=216 build=1.8s
+   W(3,3)/M/G widest=2 build=4.8s
+   W(3,3)/M/Sylow2 widest=216 build=1.8s
+-- W(3,3) 66.9s
+   H(3,4)/delta/G widest=3 build=8.8s
+   H(3,4)/delta/Sylow2 widest=282 build=5.3s
+   H(3,4)/M/G widest=2 build=4.9s
+   H(3,4)/M/Sylow2 widest=192 build=3.3s
+-- H(3,4) 163.7s
 {
  "bound_matches": 90,
  "bound_tests": 90,
+ "chain_rank_violations": 0,
  "dead_matches": 108,
  "dead_tests": 108,
  "degrees": 108,
@@ -43,9 +44,7 @@
  "rows_integral_known": 14,
  "rows_skipped": 0,
  "rows_vacuous": 16,
- "rows_with_dead_orbits": 16,
- "split_matches": 80,
- "split_tests": 80
+ "rows_with_dead_orbits": 16
 }
 census rows 2
-digest 63aa50e09b6202129d6e2d974875bdff997c1b226916421a8695c91bdf84e489 144.0s
+digest 96cd1b84ce7c3f2f4481335a25a538884201bce7ea242dabd6ad51cfdfa7f3c8 163.7s

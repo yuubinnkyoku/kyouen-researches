@@ -33,7 +33,9 @@ an elementary abelian group can lose 2-torsion.  Since ``ker(delta_k)`` has inde
 Two consequences are new here and sharper than P4.
 
     P5  no 4-torsion without 2-torsion in the kernel
-        If ``H_k(L)`` has no 2-torsion then ``H_k(C_H)`` has none either.
+        If ``H_k(L)`` has no 2-torsion then ``H_k(C_H)`` has no element of order 4.  It can
+        still have 2-torsion: the coker summand is elementary abelian, so it contributes
+        ``Z/2``s freely.
 
     P6  splitting
         If ``H_k(L)`` has no 2-torsion then ``H_k(C_H) = coker(delta_(k+1)) (+) ker(delta_k)``

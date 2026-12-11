@@ -138,6 +138,30 @@ class TestResiduesAreNotIntegers(unittest.TestCase):
         self.assertEqual(C.rank_mod(block, 2), 10)
         self.assertEqual(C.rank_mod(block, 3), 12)
 
+    def test_round_92_transforms_satisfy_the_identity(self):
+        """Reproduce the claim the README opens with: ``U A V = S`` for round 92's own ``U``, ``V``.
+
+        Round 92 stored its fixture but not its transforms, so the identity has to be re-run
+        through its own module.  Without this test the README's table row is an unverifiable
+        assertion about code that lives in another directory.
+        """
+        import importlib.util
+        path = os.path.join(R92, "bridge.py")
+        spec = importlib.util.spec_from_file_location("round92_bridge_for_test", path)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        block = self.fixture()["E3"]
+        diagonal, u, _uinv, v = module.smith_full(block, len(block[0]))
+        rows, cols = len(block), len(block[0])
+        product = [[sum(u[i][k] * block[k][j] for k in range(rows)) for j in range(cols)]
+                   for i in range(rows)]
+        product = [[sum(product[i][k] * v[k][j] for k in range(cols)) for j in range(cols)]
+                   for i in range(rows)]
+        expected = [[diagonal[i] if i == j and i < len(diagonal) else 0 for j in range(cols)]
+                    for i in range(rows)]
+        self.assertEqual(product, expected)
+        self.assertEqual(sum(1 for value in diagonal if value), 12)
+
     def test_the_two_kernels_differ(self):
         block = self.fixture()["E3"]
         integer = C.kernel(block, len(block[0]))

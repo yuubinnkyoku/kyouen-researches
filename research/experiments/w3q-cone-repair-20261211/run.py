@@ -52,6 +52,30 @@ def digest_of(value):
     return hashlib.sha256(payload).hexdigest()
 
 
+def chain_rank_gate(record):
+    """``rank d_k + rank d_(k+1) <= dim C_k`` over ``F_2``, degree by degree.
+
+    The cheap exact invariant of any claimed complex.  Round 92's audit recommended it, but
+    nothing implemented it until now: a gate that is only described is not a gate.
+    """
+    live, dead = record["live_counts"], record["dead_counts"]
+    degrees = len(live)
+    ranks = [0] * degrees
+    for degree in range(1, degrees):
+        columns = []
+        for column in record["A"][degree]:
+            columns.append(sum(1 << row for row, value in column.items() if value % 2))
+        for column in (record["C"].get(degree) or []):
+            columns.append(sum(1 << row for row, value in column.items() if value % 2))
+        ranks[degree] = C.span_rank(columns)
+    bad = 0
+    for degree in range(degrees):
+        above = ranks[degree + 1] if degree + 1 < degrees else 0
+        if ranks[degree] + above > live[degree] + dead[degree]:
+            bad += 1
+    return bad
+
+
 def torsion_order(values):
     product = 1
     for value in values:
@@ -72,7 +96,7 @@ def odd_part(values):
 def compare(label, prediction, exact, live_stored, dead_stored, f2_stored):
     """Per-row comparison: the gates first, then the four consequences and the criterion."""
     tests = {"live": [], "dead": [], "f2": [], "rank": [], "order": [], "odd": [],
-             "bound": [], "no_four": [], "split": []}
+             "bound": [], "no_four": []}
     degrees = []
     for row in prediction:
         degree = row["degree"]
@@ -122,10 +146,9 @@ def compare(label, prediction, exact, live_stored, dead_stored, f2_stored):
             tests["odd"].append(odd_part(torsion) == odd_part(row["live_torsion"]))
             tests["bound"].append(exponent <= row["exponent_bound"])
             if row["four_torsion_forbidden"]:
+                # P5's testable shadow.  P6 itself is not separately testable from order and
+                # invariant-factor data, so no separate key is reported for it.
                 tests["no_four"].append(item["actual_four_count"] == 0)
-            if row["live_splits"]:
-                tests["split"].append(row["torsion_order"] == item["actual_order"] and
-                                      item["actual_four_count"] == 0)
         degrees.append(item)
     return {"subgroup": label, "degrees": degrees,
             **{key + "_matches": sum(values) for key, values in tests.items()},
@@ -186,6 +209,7 @@ def main():
                                cone_row.get("dead_homology"),
                                cone_row.get("stored_f2"))
                 item["order"] = sub_order
+                item["chain_rank_violations"] = chain_rank_gate(record)
                 item["widest_live_degree"] = widest
                 item["dead_orbits"] = sum(record["dead_counts"])
                 item["elapsed_seconds"] = round(time.time() - clock, 1)
@@ -209,7 +233,7 @@ def main():
         "degrees": sum(len(row["degrees"]) for row in known),
         "degrees_with_integral": sum(len(row["degrees"]) for row in with_integral),
     }
-    for key in ("live", "dead", "f2", "rank", "order", "odd", "bound", "no_four", "split"):
+    for key in ("live", "dead", "f2", "rank", "order", "odd", "bound", "no_four"):
         aggregate[key + "_matches"] = sum(row[key + "_matches"] for row in known)
         aggregate[key + "_tests"] = sum(row[key + "_tests"] for row in known)
     census = []
@@ -228,6 +252,7 @@ def main():
                                        "live_torsion": item["live_torsion"],
                                        "live_splits": item["live_splits"]})
     aggregate["degrees_with_four_torsion"] = len(census)
+    aggregate["chain_rank_violations"] = sum(row.get("chain_rank_violations", 0) for row in known)
     aggregate["degrees_where_live_splits"] = sum(
         1 for row in with_integral for item in row["degrees"] if item["live_splits"])
     payload = {"round": 93,

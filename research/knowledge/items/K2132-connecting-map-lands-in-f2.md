@@ -54,12 +54,14 @@ artifacts:
 - 位数は `2^dim coker(delta_(k+1)) · abs(Tor ker(delta_k))`。
 
 3 点目で `abs(Tor ker(delta_k))` は `abs(Tor H_k(L))` では**ない**。初等アーベル群への
-全射の核は 2-torsion を落としうるからで、`ker(delta_k)` の `H_k(L)` における指数は
-`2^hit`（`hit` は `H_k(L)` の捻れ部分群の像の次元）なので
+全射の核は 2-torsion を落としうる。`ker(delta_k)` の `H_k(L)` における指数は
+`2^rank(delta_k)` だが、捻れの位数が減る分は `T = Tor H_k(L)` の像だけで決まる：
+`T/(T ∩ ker(delta_k)) ≅ im(T → coker(delta_k))` なので、`hit` を `T` の像の次元とすると
 
     abs(Tor ker(delta_k)) = abs(Tor H_k(L)) / 2^hit.
 
-これは「捻れがどの次数に入りうるか」の機構である。round 90 は 58 個の torsion 次数の
+指数 `2^rank(delta_k)` のうち自由部分が吸収する分は捻れを減らさない（`Z --2--> Z` の核は
+`2Z ≅ Z` で捻れを持たない）。これは「捻れがどの次数に入りうるか」の機構である。round 90 は 58 個の torsion 次数の
 うち 39 個が台の非輪体次数にあると数えただけで、理由を持たなかった。
 
 ## 撤回の訂正

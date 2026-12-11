@@ -1,6 +1,6 @@
 ---
 id: K2134
-title: "錐の長完全列を死軌道をもつ 16 行すべてで実行：4 つの帰結が積分の答えがある 90 次元で 90/90 成立し、位数 4 の元は 108 次元中 2 次元（W(3,3)/Sylow2 の 3 次）にだけ現れる。H(3,4) の Sylow-2 の 2 行 18 次元に初めて数値を与える"
+title: "錐の長完全列を死軌道をもつ 16 行すべてで実行：4 つの帰結が積分の答えがある 90 次元で 90/90 成立し、位数 4 の元は積分の答えがある 90 次元中 2 次元（W(3,3)/Sylow2 の 3 次）にだけ現れる。H(3,4) の Sylow-2 の 2 行 18 次元に初めて数値を与える"
 kind: computation
 status: computed
 topics: [geometry, verification]
@@ -8,9 +8,9 @@ aliases:
 - "16 dead-orbit rows, 108 degrees: H_*(L) 108/108 against round 89, dim H_*(D;F_2) 108/108 against round 91, dim H_*(C_H;F_2) 108/108 against round 88's from-scratch computation, zero violations of the four block relations"
 - "the four consequences of the cone sequence hold on every degree with an integral answer: rank 90/90, torsion order 90/90, odd part 90/90, exponent bound 90/90"
 - "K2133's splitting criterion holds on the 80 degrees where H_k(L) is 2-torsion-free, and no element of order 4 appears on any of them"
-- "the census: Tor H_k(C_H) has a summand of order 4 in exactly two degrees, W(3,3)/M/Sylow2 and W(3,3)/delta/Sylow2 in degree 3, with [2,4,4] where H_3(L) is Z^3 + (Z/2)^3"
+- "the census, over the 90 degrees with an integral answer: Tor H_k(C_H) has a summand of order 4 in exactly two of them, W(3,3)/M/Sylow2 and W(3,3)/delta/Sylow2 in degree 3, with [2,4,4] where H_3(L) is Z^3 + (Z/2)^3; the 18 predicted degrees have no invariant factors and are outside the census"
 - "H(3,4)/M/Sylow2 and H(3,4)/delta/Sylow2 are computed for the first time (18 degrees): the sequence needs only H_*(L) and the mod-2 bridge, not the full coinvariant Smith form that round 89 could not afford"
-- "the largest predicted order is 2^17 in degree 4 of H(3,4)/delta/Sylow2, where H_4(D) is 51-dimensional and the map out of it has rank 3; it is the least supported number in the artifact"
+- "the largest predicted order is 2^17 in degree 4 of H(3,4)/delta/Sylow2, where C_4(D) has 51 chains but H_4(D) is 16-dimensional and the map out of it has rank 3, so coker contributes 13 and the kernel 2^4; it is the least supported number in the artifact"
 - 錐の 4 つの帰結
 - 位数 4 の census
 - H(3,4) の Sylow-2 の初めての数値
@@ -34,7 +34,7 @@ artifacts:
   note: "台の複体から全数を再計算。mod 2 Betti を生のブロックから、次元等式を mod 2 の連結写像で、全集計キーと digest を再計算する。破れ 0"
 - path: research/experiments/w3q-cone-repair-20261211/output/repair.json
   role: data
-  note: "32 行 108 次元の予測・ゲート・census。digest 63aa50e09b6202129d6e2d974875bdff997c1b226916421a8695c91bdf84e489（elapsed_seconds を除く内容の sha256）"
+  note: "32 行 108 次元の予測・ゲート・census。digest 96cd1b84ce7c3f2f4481335a25a538884201bce7ea242dabd6ad51cfdfa7f3c8（elapsed_seconds を除く内容の sha256）"
 - path: research/experiments/w3q-cone-repair-20261211/output/verify.log
   role: data
   note: "検証器の出力。digest 一致・集計の再計算一致・次元等式の破れ 0・ブロック関係の破れ 0"
@@ -54,7 +54,7 @@ artifacts:
 | `dim H_*(D;F_2)` 対 round 91 の保存値 | 108 / 108 |
 | `dim H_*(C_H;F_2)` 対 round 88 の台からの直接計算 | 108 / 108 |
 | 4 つのブロック関係（法 2） | 破れ 0 |
-| `rank d_k + rank d_(k+1) <= dim C_k` | 全次数で成立 |
+| `rank d_k + rank d_(k+1) <= dim C_k`（108 次数） | 破れ 0 |
 
 | 帰結 | 結果 |
 | --- | --- |
@@ -62,14 +62,17 @@ artifacts:
 | 位数 `2^dim coker(delta_(k+1)) · abs(Tor ker(delta_k))` | 90 / 90 |
 | 奇数部分 = `H_k(L)` のそれ | 90 / 90 |
 | 指数 `exponent_2 H_k(C_H) <= 1 + exponent_2 H_k(L)` | 90 / 90 |
-| `K2133` の分裂判定（`H_k(L)` が 2-torsion なし） | 80 / 80 |
+
+`K2133` の分裂の等式そのものは位数と不変因子からは検査できない（同じ位数の非分裂拡大と
+区別が付かない）ので、独立な鍵としては報告しない。測っているのは P2 と P5 である。
+| 位数 4 の不在（`H_k(L)` が 2-torsion なし、`K2133` の P5） | 80 / 80 |
 
 3 番目のゲートが最重要である。列から組み立てた次元勘定を、mod 2 の複体全体の独立計算と
 突き合わせており、`K2133` の「Tor 項」の欠落を見つけたのはこれである。
 
 ## census：位数 4 はどこに現れるか
 
-108 次数のうち位数 4 の元をもつのは 2 次数だけ。
+積分の答えがある 90 次数のうち位数 4 の元をもつのは 2 次数だけ。
 
 | 行 | 次数 | `Tor H_k(C_H)` | `Tor H_k(L)` |
 | --- | --- | --- | --- |
@@ -102,9 +105,13 @@ artifacts:
 
 - 2 行 18 次数の数値は**予測**である。`H_*(L)`・`H_*(D)`・`dim H_*(C_H;F_2)` は他の
   エンジンと一致するが、積分の答え自体に第二の計算はない。
-- `2^17`（`H(3,4)/delta/Sylow2` の 4 次）は最も支持の弱い数値である。`H_4(D)` が 51 次元で
-  そこからの写像の階数が小さいためで、桁は定理の形から出るが、独立な確認はない。
-- 桁の小さい行でも、モデルそのもの（round 88 のブロック記録）は所与として扱う。ブロック
+- `2^17`（`H(3,4)/delta/Sylow2` の 4 次）は最も支持の弱い数値である。`C_4(D)` は 51 鎖だが
+  `H_4(D)` は 16 次元で、そこからの写像の階数が 3 なので coker が 13、核が `2^4` を寄与する。
+  桁は定理の形から出るが、独立な確認はない。
+- P1–P5 と census は round 89 の保存値との比較である（独立エンジンだが再計算ではない）。
+- 60 列を超える幅では、certify.py の逆行列の検証はランダムベクトル上の検査になる。`A V = Uinv S`
+  と `A = Uinv S Vinv` の二つの恒等式は全幅で厳密なので、欠陥はその両方を通り抜ける必要がある。
+- モデルそのもの（round 88 のブロック記録）は所与として扱う。ブロック
   関係・mod 2 Betti・round 89 の別モデルとの一致が、共有された誤りの可能性に対する
   検査である。
 - `H(3,4)` の Sylow-5 の 2 行は死軌道をもたないので本計算の対象外（`D = 0` で自明）。

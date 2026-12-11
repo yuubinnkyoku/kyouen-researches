@@ -2,6 +2,7 @@
  "aggregate": {
   "bound_matches": 90,
   "bound_tests": 90,
+  "chain_rank_violations": 0,
   "dead_matches": 108,
   "dead_tests": 108,
   "degrees": 108,
@@ -24,9 +25,7 @@
   "rows_integral_known": 14,
   "rows_skipped": 0,
   "rows_vacuous": 16,
-  "rows_with_dead_orbits": 16,
-  "split_matches": 80,
-  "split_tests": 80
+  "rows_with_dead_orbits": 16
  },
  "boards": {
   "GQ(2,4)": {
@@ -38,6 +37,7 @@
        "bound_matches": 6,
        "bound_tests": 6,
        "build_seconds": 0.0,
+       "chain_rank_violations": 0,
        "dead_matches": 6,
        "dead_orbits": 5,
        "dead_tests": 6,
@@ -204,8 +204,6 @@
        "order_tests": 6,
        "rank_matches": 6,
        "rank_tests": 6,
-       "split_matches": 6,
-       "split_tests": 6,
        "subgroup": "G",
        "widest_live_degree": 1
       },
@@ -213,6 +211,7 @@
        "bound_matches": 6,
        "bound_tests": 6,
        "build_seconds": 0.0,
+       "chain_rank_violations": 0,
        "dead_matches": 6,
        "dead_orbits": 59,
        "dead_tests": 6,
@@ -389,8 +388,6 @@
        "order_tests": 6,
        "rank_matches": 6,
        "rank_tests": 6,
-       "split_matches": 4,
-       "split_tests": 4,
        "subgroup": "Sylow2",
        "widest_live_degree": 4
       },
@@ -412,6 +409,7 @@
        "bound_matches": 6,
        "bound_tests": 6,
        "build_seconds": 0.0,
+       "chain_rank_violations": 0,
        "dead_matches": 6,
        "dead_orbits": 6,
        "dead_tests": 6,
@@ -580,8 +578,6 @@
        "order_tests": 6,
        "rank_matches": 6,
        "rank_tests": 6,
-       "split_matches": 6,
-       "split_tests": 6,
        "subgroup": "G",
        "widest_live_degree": 1
       },
@@ -589,6 +585,7 @@
        "bound_matches": 6,
        "bound_tests": 6,
        "build_seconds": 0.0,
+       "chain_rank_violations": 0,
        "dead_matches": 6,
        "dead_orbits": 68,
        "dead_tests": 6,
@@ -768,8 +765,6 @@
        "order_tests": 6,
        "rank_matches": 6,
        "rank_tests": 6,
-       "split_matches": 4,
-       "split_tests": 4,
        "subgroup": "Sylow2",
        "widest_live_degree": 4
       },
@@ -795,7 +790,8 @@
       {
        "bound_matches": 9,
        "bound_tests": 9,
-       "build_seconds": 4.0,
+       "build_seconds": 4.9,
+       "chain_rank_violations": 0,
        "dead_matches": 9,
        "dead_orbits": 18,
        "dead_tests": 9,
@@ -1040,15 +1036,14 @@
        "order_tests": 9,
        "rank_matches": 9,
        "rank_tests": 9,
-       "split_matches": 9,
-       "split_tests": 9,
        "subgroup": "G",
        "widest_live_degree": 2
       },
       {
        "bound_matches": 0,
        "bound_tests": 0,
-       "build_seconds": 2.8,
+       "build_seconds": 3.3,
+       "chain_rank_violations": 0,
        "dead_matches": 9,
        "dead_orbits": 165,
        "dead_tests": 9,
@@ -1234,7 +1229,7 @@
          "stored_f2": 0
         }
        ],
-       "elapsed_seconds": 2.6,
+       "elapsed_seconds": 3.1,
        "f2_matches": 9,
        "f2_tests": 9,
        "integral_known": false,
@@ -1249,8 +1244,6 @@
        "order_tests": 0,
        "rank_matches": 0,
        "rank_tests": 0,
-       "split_matches": 0,
-       "split_tests": 0,
        "subgroup": "Sylow2",
        "widest_live_degree": 192
       },
@@ -1271,7 +1264,8 @@
       {
        "bound_matches": 9,
        "bound_tests": 9,
-       "build_seconds": 7.0,
+       "build_seconds": 8.8,
+       "chain_rank_violations": 0,
        "dead_matches": 9,
        "dead_orbits": 22,
        "dead_tests": 9,
@@ -1518,15 +1512,14 @@
        "order_tests": 9,
        "rank_matches": 9,
        "rank_tests": 9,
-       "split_matches": 8,
-       "split_tests": 8,
        "subgroup": "G",
        "widest_live_degree": 3
       },
       {
        "bound_matches": 0,
        "bound_tests": 0,
-       "build_seconds": 3.9,
+       "build_seconds": 5.3,
+       "chain_rank_violations": 0,
        "dead_matches": 9,
        "dead_orbits": 220,
        "dead_tests": 9,
@@ -1721,7 +1714,7 @@
          "stored_f2": 0
         }
        ],
-       "elapsed_seconds": 9.0,
+       "elapsed_seconds": 9.7,
        "f2_matches": 9,
        "f2_tests": 9,
        "integral_known": false,
@@ -1736,8 +1729,6 @@
        "order_tests": 0,
        "rank_matches": 0,
        "rank_tests": 0,
-       "split_matches": 0,
-       "split_tests": 0,
        "subgroup": "Sylow2",
        "widest_live_degree": 282
       },
@@ -1763,7 +1754,8 @@
       {
        "bound_matches": 7,
        "bound_tests": 7,
-       "build_seconds": 4.1,
+       "build_seconds": 4.8,
+       "chain_rank_violations": 0,
        "dead_matches": 7,
        "dead_orbits": 3,
        "dead_tests": 7,
@@ -1952,15 +1944,14 @@
        "order_tests": 7,
        "rank_matches": 7,
        "rank_tests": 7,
-       "split_matches": 7,
-       "split_tests": 7,
        "subgroup": "G",
        "widest_live_degree": 2
       },
       {
        "bound_matches": 7,
        "bound_tests": 7,
-       "build_seconds": 1.6,
+       "build_seconds": 1.8,
+       "chain_rank_violations": 0,
        "dead_matches": 7,
        "dead_orbits": 23,
        "dead_tests": 7,
@@ -2162,7 +2153,7 @@
          "stored_f2": 0
         }
        ],
-       "elapsed_seconds": 3.6,
+       "elapsed_seconds": 4.6,
        "f2_matches": 7,
        "f2_tests": 7,
        "integral_known": true,
@@ -2177,8 +2168,6 @@
        "order_tests": 7,
        "rank_matches": 7,
        "rank_tests": 7,
-       "split_matches": 5,
-       "split_tests": 5,
        "subgroup": "Sylow2",
        "widest_live_degree": 216
       },
@@ -2199,7 +2188,8 @@
       {
        "bound_matches": 7,
        "bound_tests": 7,
-       "build_seconds": 3.3,
+       "build_seconds": 4.6,
+       "chain_rank_violations": 0,
        "dead_matches": 7,
        "dead_orbits": 3,
        "dead_tests": 7,
@@ -2392,15 +2382,14 @@
        "order_tests": 7,
        "rank_matches": 7,
        "rank_tests": 7,
-       "split_matches": 6,
-       "split_tests": 6,
        "subgroup": "G",
        "widest_live_degree": 2
       },
       {
        "bound_matches": 7,
        "bound_tests": 7,
-       "build_seconds": 1.9,
+       "build_seconds": 1.8,
+       "chain_rank_violations": 0,
        "dead_matches": 7,
        "dead_orbits": 23,
        "dead_tests": 7,
@@ -2605,7 +2594,7 @@
          "stored_f2": 0
         }
        ],
-       "elapsed_seconds": 4.0,
+       "elapsed_seconds": 4.4,
        "f2_matches": 7,
        "f2_tests": 7,
        "integral_known": true,
@@ -2620,8 +2609,6 @@
        "order_tests": 7,
        "rank_matches": 7,
        "rank_tests": 7,
-       "split_matches": 5,
-       "split_tests": 5,
        "subgroup": "Sylow2",
        "widest_live_degree": 216
       },
@@ -2648,6 +2635,7 @@
        "bound_matches": 5,
        "bound_tests": 5,
        "build_seconds": 0.0,
+       "chain_rank_violations": 0,
        "dead_matches": 5,
        "dead_orbits": 4,
        "dead_tests": 5,
@@ -2788,8 +2776,6 @@
        "order_tests": 5,
        "rank_matches": 5,
        "rank_tests": 5,
-       "split_matches": 5,
-       "split_tests": 5,
        "subgroup": "G",
        "widest_live_degree": 1
       },
@@ -2797,6 +2783,7 @@
        "bound_matches": 5,
        "bound_tests": 5,
        "build_seconds": 0.0,
+       "chain_rank_violations": 0,
        "dead_matches": 5,
        "dead_orbits": 18,
        "dead_tests": 5,
@@ -2937,8 +2924,6 @@
        "order_tests": 5,
        "rank_matches": 5,
        "rank_tests": 5,
-       "split_matches": 5,
-       "split_tests": 5,
        "subgroup": "Sylow2",
        "widest_live_degree": 4
       },
@@ -2960,6 +2945,7 @@
        "bound_matches": 5,
        "bound_tests": 5,
        "build_seconds": 0.0,
+       "chain_rank_violations": 0,
        "dead_matches": 5,
        "dead_orbits": 5,
        "dead_tests": 5,
@@ -3102,8 +3088,6 @@
        "order_tests": 5,
        "rank_matches": 5,
        "rank_tests": 5,
-       "split_matches": 5,
-       "split_tests": 5,
        "subgroup": "G",
        "widest_live_degree": 1
       },
@@ -3111,6 +3095,7 @@
        "bound_matches": 5,
        "bound_tests": 5,
        "build_seconds": 0.0,
+       "chain_rank_violations": 0,
        "dead_matches": 5,
        "dead_orbits": 22,
        "dead_tests": 5,
@@ -3256,8 +3241,6 @@
        "order_tests": 5,
        "rank_matches": 5,
        "rank_tests": 5,
-       "split_matches": 5,
-       "split_tests": 5,
        "subgroup": "Sylow2",
        "widest_live_degree": 4
       },
@@ -3314,8 +3297,8 @@
    ]
   }
  ],
- "digest": "63aa50e09b6202129d6e2d974875bdff997c1b226916421a8695c91bdf84e489",
- "elapsed_seconds": 144.0,
+ "digest": "96cd1b84ce7c3f2f4481335a25a538884201bce7ea242dabd6ad51cfdfa7f3c8",
+ "elapsed_seconds": 163.7,
  "round": 93,
  "what": "cone sequence with certified integer algebra and F_2 dead blocks"
 }
