@@ -440,3 +440,68 @@ WIN/LOSS 裁定は chain owner 専限・pn/dn や solved 数は距離でも勝�
   verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・pn/dn や solved
   数は距離でも勝敗でもない・check.py/build.py 未実行（repo checkout
   なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
+
+## amendment 10: wave-6c 判定確定（pos(301729,60817) exact neither 6・neither-orbit 上界 8,380 → 7,490）+ 3レーン完走の byte-pair
+
+- **wave-6c 判定（README Amendment 7 として予約済みだった分岐）**:
+  pos(301729,60817)（14,688 類・boundD3 896・DEAD 5,508・live 1,440）は
+  **180 周期で完全判定**（全周期 λ ∈ [14,091,095, 28,216,948] で 900M cap
+  より遥かに小さい・Σλ = 3,807,232,302 歩・14,688/14,688 group 割当・
+  constr=4 skip=20・E15_TOTAL_BAD=0）。
+- **判定行（W 行・両 run で byte-identical）**: classes=14688 DEAD=5508
+  live=1440 hardFpp=5604 D2=228 D3=4480 boundD3=896 | pl=24 census main=8
+  flip=8 both=2 **neither=6** unreal=1416 | maxlam=28216948 maxwin=56434039
+  unres=0 constr=4 constrSkip=20 diffAlg=0/0。
+- **3レーン完走の経緯**: 元 wave-6c レーンが run1/run2 両方（別々の ckpt
+  dir）の周期 #1-#78 を複数 resume 世代で歩行し、Dec 10 ~17:00Z の
+  リセットで死亡。この時点で両 checkpoint が byte-identical（sha256
+  5afb2478...・cyclesDone=78・assigned 6154/14688・complete=false）だった
+  - 周期 #1-#78 の意図せざる強い中間相互検証。takeover 実行（00:57Z
+  claim）が run1 を同 ckpt から resume して完走（00:55:58-01:19:13Z・
+  rc=0・単一世代・complete=true・180/180 周期・14,688/14,688 割当）した
+  後、sandbox 終了で run2 未起動。本レーン（w6k 測定レーン）が run2 を
+  引き継ぎ（w6k 測定 walker を e18 mid-cycle ckpt で一時停止・損失
+  ≤500M 歩）、同一の pinned supervisor・bundle で完走（01:54:26-02:17:33Z・
+  rc=0・単一世代・complete=true）、その後 w6k 測定を E18_RESUME=1 で
+  resume（pos 5.0G から正確に再開確認）。
+- **byte-pair（異なる sandbox での独立完走）**: run1 と run2 の stdout が
+  byte-identical（両 sha256
+  9fb80578b4326e4a228fd5432ded554772122dd1b0cdf531ae707e64971b999b・
+  12,147B・cmp clean）、完走 checkpoint も byte-identical（両 sha256
+  dd2eb8f9352b9e11cf4e362abdde7d6e47c477125b6defb15eb326b5cb5f0360・
+  383,679B・assigned key list（決定論的順序）・counts（prinLive=24
+  unreal=1416 catMain=8 catFlip=8 catBoth=2 catNeither=6 constr=4
+  constrSkip=20 maxLam=28216948）・complete=true・cyclesDone=180・
+  assigned=14688・unresJudged=0 まで完全一致）。
+- **census 交叉検証（scripts/w6c-crossval.sh・出版・出力
+  data/w6c-crossval.log）**: run1 周期 #79-#180 が lean census
+  （data/census-mid2.log・出版済み）と全 102 (lam,groups) 一致、run2 の
+  #79-#180 も全 102 一致、元レーン run2 のアーカイブ断片（takeover 時
+  保存）の #1-#53 が全 53 一致、run1 vs run2 は #79-#180 全 102 同一。
+  **開示**: 周期 #54-#78（25 周期）は diag 行が残存しない（元レーンの
+  中間世代が takeover 前に上書きされたため）ため、run2 の per-cycle
+  census coverage は 155/180 - byte-identical-at-78 ckpt による代替規則
+  （周期 #1-#78 の累積割当状態を両 run が一致して保持）+ census 表で
+  補完し、README Amendment 7 に診断証拠の限界として明記した。
+- **上界算術（更新後）**: neither-orbit class-level 上界 12,764 (wave-4)
+  → 10,966 (wave-6a) → 10,326 (wave-6b) → 8,528 (wave-6f・amendment 7)
+  → 8,380 (wave-6i・amendment 9) → **7,490 (wave-6c・本 amendment)** =
+  412 + 730 出版済み exact neither + 346 (w6a) + 48 (w6b) + 346 (w6f) +
+  4 (w6i) + 6 (w6c) + 残 boundD3 5,598（= pos(2026009,53353) 3,216 +
+  neg(1338397,1020548) 1,770 + neg(2992580,1533781) 474 +
+  pos(8875105,825266) 24 + neg(17305348,12046613) 114）。
+- **キット S3 開示**: 実行中の S3 表記は pre-w6f baseline（chain → 9,436・
+  kept boundD3 7,894）で両 run 同一に出力。これは pinned sections の静的
+  性質（w6f/w6i 着地前に書かれた）であり現行会計ではない。
+- **出版物**: scripts 5本（make_e15w6c.py・my_sections_w6c.js・
+  e15w6c_wave6c.js（bundle も出版・両完走 run の直接駆動物）・
+  w6c-supervisor.sh・w6c-crossval.sh）+ output/w6c-run1/（stdout・diag・
+  完走 ckpt）+ output/w6c-run2/（stdout・diag・元レーンのアーカイブ断片
+  2点・run2 ckpt は byte-identical のため複製せず）+ data/w6c-crossval.log
+  + README Amendment 7 + MANIFEST pin 更新（README pin 含む）+ 本 amendment。
+- **エピステミック状態**: 11×11 空盤は **UNKNOWN のまま**（w6c 判定は
+  neither-orbit 上界の縮小のみで勝敗を意味しない・neither=6 は
+  pos(301729,60817) の exact neither 類数で WIN/LOSS ではない）。
+  verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・pn/dn や solved
+  数は距離でも勝敗でもない・check.py/build.py 未実行（repo checkout
+  なし・慣例開示）・パソコン到達不可（scheduled task 実行）。

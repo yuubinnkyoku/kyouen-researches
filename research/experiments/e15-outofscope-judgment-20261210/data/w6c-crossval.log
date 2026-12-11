@@ -1,0 +1,7 @@
+census cycles: 180 | run1 gen1 diag: 102 (cycles 79-180) | run2 gen1 diag: 102 (cycles 79-180) | run2 orig diag: 53 (cycles 1-53)
+run1 vs census (cycles 79-180): ALL 102 (lam,groups) MATCH
+run2 vs census (cycles 79-180): ALL 102 (lam,groups) MATCH
+run2-orig vs census (cycles 1-53): ALL 53 (lam,groups) MATCH
+run1 vs run2 (cycles 79-180): ALL 102 (lam,groups) IDENTICAL
+run2 census coverage: 155/180 (lam,groups) pairs MATCH (cycles 1-53 + 79-180); cycles 54-78 (25 cycles) covered by the byte-identical-at-78 checkpoint substitution rule (see header)
+census sumLam: 3807232302

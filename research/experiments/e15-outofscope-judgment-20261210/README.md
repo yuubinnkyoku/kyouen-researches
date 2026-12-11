@@ -722,6 +722,108 @@ pn/dn and solved counts are not distances or outcomes. check.py/build.py
 not run (no repo checkout in this environment; standing disclosure).
 Author computer unreachable this session.
 
+## Amendment 7 (wave-6c judgment: pos(301729,60817) exact neither 6; neither-orbit bound 8,380 -> 7,490)
+
+The reserved wave-6c branch is judged. pos(301729,60817) (classes 14,688,
+boundD3 896, DEAD 5,508, live 1,440) has 180 cycles, all far under the
+900M e15 walk cap (maxLam 28,216,948); sum-lambda 3,807,232,302 steps,
+14,688 groups assigned, all 14,688 classes judged, constructions 4
+(skip 20), E15_TOTAL_BAD=0.
+
+- `scripts/make_e15w6c.py` (NEW, sha256
+  b68a42f385ad8dc1dce0e16e8eab057d4d895177704e38d5a404b9c93520c4c9) +
+  `scripts/my_sections_w6c.js` (NEW, sha256
+  6c57d2794e91911e1fe5b3495ae2f68719fae6c800607eaa81cd5a7560622972):
+  the wave-6c sections (S1 verbatim from the restored wave-5 draft plus
+  wave-6c S2/S3) under the published e16 checkpoint/resume driver
+  (Amendment 6), spliced from five pinned inputs (e11 + e13(1..382) +
+  e15_block + e16_main_resume + my_sections_w6c.js) ->
+  `scripts/e15w6c_wave6c.js` (NEW, bundle sha256
+  088f7bd08a781ef8627bf6fdfe407f49696e0c411fce280bc596091cbafba0a0,
+  92,018 B; unlike the wave-6f/w6i bundles the wave-6c bundle itself is
+  published, because both completing runs were driven by it directly).
+  `scripts/w6c-supervisor.sh` (NEW, sha256
+  62f1554138af970950a6ac0bb64dda2c4d8cbe08346e461cd295c9e76f1a46db):
+  the generation loop both completing runs used (E15_WALK_CAP=900000000,
+  E16_TIME_BUDGET_SEC=2400 soft budget at cycle boundaries,
+  per-generation stdout/stderr closed on exit, atomic tmp+rename
+  checkpoint).
+- Run history (Amendment 6 protocol in production, three successive
+  lanes): the original wave-6c lane walked cycles #1-#78 of BOTH run1 and
+  run2 (separate checkpoint dirs e16-ckpt-w6c-run1/-run2) across several
+  resume generations; its walkers died at the Dec 10 ~17:00Z reset with
+  the two checkpoints byte-identical (sha256
+  5afb2478fc92d55f1dfeab1a11129d35f2cdc1257a98b02c0bcf953dc8c03f7f,
+  cyclesDone=78, assigned 6154/14688, complete=false) - an unplanned but
+  strong mid-branch cross-check of cycles #1-#78. The takeover execution
+  (00:57Z claim) resumed run1 from that checkpoint and completed it
+  (00:55:58-01:19:13Z, rc=0, single generation, complete=true, 180/180
+  cycles, 14,688/14,688 assigned); its sandbox ended before run2. This
+  execution claimed run2 (the byte-pair), paused its own w6k e18 measure
+  walker (mid-cycle checkpoint, loss <= 500M steps), completed run2 with
+  the same pinned supervisor (01:54:26-02:17:33Z, rc=0, single
+  generation, complete=true), then resumed the w6k measure.
+- Byte-pair: run1 and run2 stdout are byte-identical (both sha256
+  9fb80578b4326e4a228fd5432ded554772122dd1b0cdf531ae707e64971b999b,
+  12,147 B) and the two complete checkpoints are byte-identical (both
+  sha256
+  dd2eb8f9352b9e11cf4e362abdde7d6e47c477125b6defb15eb326b5cb5f0360,
+  383,679 B: same assigned key list in the same deterministic order,
+  complete=true, cyclesDone=180, assigned=14688, unresJudged=0,
+  neitherConstr=[], counts prinLive=24 unreal=1416 catMain=8 catFlip=8
+  catBoth=2 catNeither=6 constr=4 constrSkip=20 maxLam=28216948
+  maxWin=56434039). Two processes in two different sandboxes, resuming
+  from the byte-identical-at-78 checkpoints, produced byte-identical
+  complete judgment states.
+- `output/w6c-run1/` (NEW): the completing run1 generation -
+  wave6c-run1-gen1.out (stdout with the W line), wave6c-run1-gen1.diag
+  (stderr stream diagnostics: cycles #79-#180), and the complete
+  checkpoint pos_301729_60817_.e16ckpt.json.
+- `output/w6c-run2/` (NEW): the byte-pair generation -
+  wave6c-run2-gen1.out (byte-identical to run1's), wave6c-run2-gen1.diag
+  (cycles #79-#180), plus the original lane's archived partial run2
+  generation wave6c-run2-gen1-orig.out / -orig.diag (cycles #1-#53
+  stream lines, preserved at takeover). The run2 checkpoint is
+  byte-identical to run1's and is not duplicated.
+- Census cross-check: `scripts/w6c-crossval.sh` (NEW, sha256
+  a57e0bf36738c449d34879b8fc826fdd4aa09dabb0823fd07398678d988bb020,
+  run output published as `data/w6c-crossval.log`, sha256
+  979c54e9b9354d9348a98037754d27abfe37dc2f50d1b6b88b4a961f5925fb15):
+  run1 cycles #79-#180 vs the published lean census (data/census-mid2.log)
+  ALL 102 (lam,groups) MATCH; run2 cycles #79-#180 ALL 102 MATCH; the
+  archived run2 cycles #1-#53 ALL 53 MATCH; run1 vs run2 on #79-#180 ALL
+  102 IDENTICAL. DISCLOSURE: cycles #54-#78 (25 cycles) have no surviving
+  diag lines (the original lane's intermediate generations were
+  overwritten before the takeover), so run2's per-cycle census coverage
+  is 155/180 pairs; the gap is covered by the substitution rule - the
+  byte-identical-at-78 checkpoints encode the accumulated assigned state
+  of cycles #1-#78, and the census table supplies the lambda values - and
+  the W line is byte-identical between the two runs. The coverage gap is
+  disclosed as a diag-evidence limitation, not hidden.
+- W line (both runs, byte-identical): W pos(301729,60817) classes=14688
+  DEAD=5508 live=1440 hardFpp=5604 D2=228 D3=4480 boundD3=896 | pl=24
+  census main=8 flip=8 both=2 neither=6 unreal=1416 | maxlam=28216948
+  maxwin=56434039 unres=0 constr=4 constrSkip=20 diffAlg=0/0.
+- Kit S3 disclosure: the in-run S3 assertion carries the pre-wave-6f
+  baseline (chain 12764 -> 10966 -> 10326 -> 9436, kept boundD3 7894),
+  printed identically by both runs; it is a static property of the pinned
+  sections file (written before the wave-6f/w6i landings), not a live
+  accounting.
+- Bound arithmetic (refreshed, this amendment): neither-orbit bound
+  12,764 (wave-4, published) -> 10,966 (wave-6a) -> 10,326 (wave-6b,
+  published) -> 8,528 (wave-6f, published, Amendment 9) -> 8,380
+  (wave-6i, published, Amendment 11) -> 7,490 (wave-6c) = 412 + 730
+  published exact neither + 346 (w6a) + 48 (w6b) + 346 (w6f) + 4 (w6i) +
+  6 (w6c) + kept boundD3 5,598 (= pos(2026009,53353) 3,216 +
+  neg(1338397,1020548) 1,770 + neg(2992580,1533781) 474 +
+  pos(8875105,825266) 24 + neg(17305348,12046613) 114).
+
+11x11 empty-board outcome: UNKNOWN. This amendment changes no verdict;
+verdicts are NOT consumed; WIN/LOSS adjudication is chain-owner-only.
+pn/dn and solved counts are not distances or outcomes. check.py/build.py
+not run (no repo checkout in this environment; standing disclosure).
+Author computer unreachable this session.
+
 ## Amendment 8 (e17 flat typed-array stride driver: judgeable per-cycle lambda ceiling ~1.5G -> ~7-10G)
 
 The wave-6 census triage left two judgeable-class branches whose per-cycle

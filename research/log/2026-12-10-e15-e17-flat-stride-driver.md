@@ -374,3 +374,64 @@ chain-owner-only; pn/dn and solved counts are not distances or
 outcomes. check.py/build.py not run (no repo checkout in this
 environment; standing disclosure). Author computer unreachable
 (scheduled task execution).
+
+## Session F (2026-12-11 ~01:35-02:3xZ: w6k pass-1 measure + pass-2 kit; w6c run2 byte-pair completion + Amendment 7 publication)
+
+1. **w6k pass-1 measure started** (neg(17305348,12046613), boundD3
+   114, the last unowned undecided branch): the published e18 pass-1
+   bundle (Amendment 10 pin 6f7ea900...) with E18_MID_K=500M. The
+   bigd4 census cross-check passed 6/6 EXACT so far (0.5G=7, 0.6G=11,
+   0.9G=13, 1.1G=16, 1.4G=22, 1.9G=27 group counts, entry-group
+   convention), passing the census's own 2G cutoff into new territory;
+   rate ~3.5-4.5M steps/s. The mid-cycle checkpoint makes the walker
+   pausable at any time (loss <= 500M steps): demonstrated by the
+   SIGTERM pause at pos 5.0G and the exact E18_RESUME=1 resume
+   (`resumed: assigned=63 cyclesDone=0 midCycle=yes pos=5000000000`).
+2. **w6k pass-2 judgment kit prepared + smoke PASS** (CPU-light while
+   the measure walks): my_sections_w6k.js + make_e17w6k.py ->
+   e17w6k_wave6k.js (bundle sha256 6790a64e..., 95,203 B, node --check
+   OK, regenerates byte-identically from the pinned five-input
+   splice). Smoke: S1 57/57, W line classes=18144 DEAD=6804 live=270
+   hardFpp=4788 D2=0 D3=4674 boundD3=114 (exact match with the bigd4
+   census facts), EXCEEDED carries the gave-up signature
+   (complete=true cyclesDone=0, not resumable per the w6h lesson). The
+   kit's S3 baseline is the w6f-landed state (remaining===6532) with
+   a REFRESH NOTE for w6c/w6e/w6g/w6h/w6i/w6j landings; after this
+   session's w6c and the sibling w6i landings the refreshed remaining
+   is 5,598. Pass 2 runs only after the measure checkpoint reads
+   complete=true, with E15_WALK_CAP=measured maxLam; stride storage at
+   NU=5 (~96 B/slot) keeps memory feasible for maxLam <= ~11G. The kit
+   is not published yet (it goes to main with the measure+judgment
+   results, per the w6f/w6i protocol).
+3. **w6c run2 (byte-pair) completed.** The 00:57Z takeover execution
+   completed run1 (01:19:13Z) but its sandbox ended before run2; this
+   lane claimed run2, paused the w6k measure walker, and completed
+   run2 with the wave-6c lane's pinned supervisor (bundle 088f7bd0...)
+   at 02:17:33Z (rc=0, single generation, resumed from the
+   byte-identical-at-78 checkpoints 5afb2478...). Verification stack:
+   stdout byte-identical to run1's (both 9fb80578...), complete
+   checkpoints byte-identical (both dd2eb8f9...), W line neither=6
+   boundD3=896, census crossval 102/102 (run1 #79-#180), 102/102 (run2
+   #79-#180), 53/53 (archived #1-#53), run1-vs-run2 102/102 identical,
+   with the cycles #54-#78 diag gap disclosed and covered by the at-78
+   substitution rule. The w6k measure was resumed cleanly after run2.
+4. **Publication.** Amendment 7 (the README section between Amendments
+   6 and 8) publishes the wave-6c judgment: the 5 kit scripts
+   (including the bundle itself and the supervisor/crossval actually
+   used), output/w6c-run1/, output/w6c-run2/ (with the original lane's
+   archived partial generation), and data/w6c-crossval.log. K2039
+   amendment 10 records the judgment. Between the run2 completion and
+   this publication the sibling w6i lane published Amendment 11
+   (pos(639097,575521) exact neither 4, bound 8,528 -> 8,380), so the
+   operative chain refreshed here reads 8,380 -> 7,490 (wave-6c), kept
+   boundD3 5,598. w6g (cyclesDone=11) and the w6j pass-1 measure
+   continue with their owning lanes; the w6k measure continues with
+   this lane.
+
+Epistemic state (Session F): 11x11 empty-board outcome UNKNOWN. The
+wave-6c judgment is a neither-orbit bound shrinkage only (8,380 ->
+7,490); no verdict is consumed; WIN/LOSS adjudication is
+chain-owner-only; pn/dn and solved counts are not distances or
+outcomes. check.py/build.py not run (no repo checkout in this
+environment; standing disclosure). Author computer unreachable
+(scheduled task execution).
