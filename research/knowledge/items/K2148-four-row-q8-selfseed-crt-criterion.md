@@ -4,7 +4,7 @@ title: 自己増殖傾きの可解性の完全特徴付け（CRT 半位相判定
 kind: proposition
 status: proved
 topics: [geometry, rectangles, variants]
-aliases: [CRT half-order criterion, self-seeding solvability, half-phase congruence]
+aliases: [CRT half-order criterion, self-seeding solvability, half-phase congruence, 2-adic valuation criterion]
 relations:
 - type: extends
   target: K2146
@@ -49,6 +49,15 @@ artifacts:
 - path: research/experiments/four-row-q8-selfseed-crt-criterion-20261211/output/localok_300_decisions.json
   role: data
   note: u,v ≤ 300 の完全判定表（809 localOK・39 材料化証人つき）
+- path: research/experiments/four-row-q8-selfseed-2adic-kmin-20261211/README.md
+  role: proof
+  note: アメンド 1（T1 2進付値判定・T2 kmin=lcm/2 閉形式・C1 整除）の証明・検証・統計
+- path: research/experiments/four-row-q8-selfseed-2adic-kmin-20261211/scripts/verify_2adic.js
+  role: verifier
+  note: 出版掃引データ全 28,066 localOK 族への T1/T2 機械検証（exit 0・bad=0）
+- path: research/experiments/four-row-q8-selfseed-2adic-kmin-20261211/scripts/independent_pipeline.js
+  role: verifier
+  note: 独立再構成パイプライン（D'' 連分数→η→m_p→軌道歩行・118 サンプル・exit 0）
 ---
 
 # 自己増殖傾きの可解性の完全特徴付け（CRT 半位相判定）と u,v ≤ 2000 完全掃引
@@ -79,7 +88,7 @@ p^a ‖ w の各素数冪で ρ_p := η² の分裂環
   機械検証 74,674 件。
 - **補題B**（2行証明）: x_k ≡ 0 (mod p^a) ⟺ r^k + r^{−k} ≡ 0
   ⟺ ρ_p^k ≡ −1 (mod p^a)。機械検証 33,200 件。
-- **系**: K2146 T4' の局所障害（uv 奇数・全素因子 ≡ 1 mod 4）は
+- **系**: K2146 T4′ の局所障害（uv 奇数・全素因子 ≡ 1 mod 4）は
   「m_p が偶数」の失敗（odd-order 障害）として位置的に説明される。
 
 これは可解性の**必要十分条件**であり、軌道歩行を排除する
@@ -107,13 +116,55 @@ K2146 T3 の骨格は不変。
 K2146 出版掃引（u,v ≤ 100）と完全一致（fieldDiffs=0・EXACT MATCH）。
 軌道法 vs CRT 法の相互検証 mismatch=0（全可解 + w ≤ 10^5）。
 criterion_verify.js V1..V7 ALL PASS（BAD=0）。
-実装教訓: 3因子積の Number オーバーフロー（w³ > 2^53・w > 2.1×10⁵）
+実装教訓: 3因子積の Number オーバーフロー（w³ > 2^53・w > 2.1×10^5）
 を相互検証が捕捉（`(Dw·y1 % w)` 縮約で修正）。
+
+## アメンド 1: 2進付値判定と kmin 閉形式（2026-12-11・高速レーン）
+
+条件 (ii) は **2進付値の一致条件**と同値で、kmin は閉形式で決まる
+（キット four-row-q8-selfseed-2adic-kmin-20261211・全称・紙証明+機械検証）:
+
+- **T1（2進付値判定）**: (i) を仮定すると (ii) ⟺ **v_2(m_p) がすべての
+  p^a ‖ w で等しい**。対条件は一般 CRT の gcd 条件
+  gcd(m_p, m_q) | (m_p − m_q)/2 で、m_p = 2^α u・m_q = 2^β v（u,v 奇数）
+  のとき α = β なら成立（u′−v′ 偶数）・α < β なら不成立
+  （v_2((m_p−m_q)/2) = α−1 < α）。よって
+  **可解 ⟺ 全 m_p 偶数 ∧ v_2(m_p) 一定**。
+  CRT 障害 2,387 族の正体は「v_2 の不一致」というただ一つの不変量。
+- **T2（kmin 閉形式）**: 可解（w > 1）なら **kmin = lcm(m_p)/2** で
+  解集合は {k ≥ 1: x_k ≡ 0 (mod w)} = {kmin·(2j+1): j ≥ 0}
+  （共通 v_2 から L/m_p は常に奇数なので L/2 が半位相系の解・
+  解集合は法 L の剰余類・最小正解はその代表元）。
+  w = 1（(1,1,2) = 9/1 傾き）は例外で全 k が解・kmin = 1。
+- **C1（整除・T4′ の位置的再導出）**: η の像 (r, r⁻¹) の位数
+  n_p は φ(p^a) を割る（Lagrange）ので m_p | φ(p^a) かつ
+  v_2(m_p) ≤ v_2(p−1)。可解 ⟹ 各 p で v_2(p−1) ≥ 2 ⟺ p ≡ 1 (mod 4)。
+  n_p 表示: 可解 ⟺ 4 | n_p ∧ v_2(n_p) 一定、kmin = lcm(n_p)/4。
+
+検証: 掃引データ全 28,066 localOK 族で機械検証（可解 w>1 の 1,411 族:
+全偶数・v_2 一定・kmin = lcm/2・kmin ≡ m_p/2・m_p | φ が 100%・bad=0。
+不可解 26,654: odd-order 24,267 は全て奇数 m_p をもち、crt 2,387 は全て
+「全偶数 ∧ v_2 非一定」——T1 予測と完全一致・1,412 + 2,387 = 3,799 は
+出版「全偶数位数」計数と整合・パリティ接尾辞不整合 0）。
+さらに独立パイプライン（(u,v,case) → D'' 連分数 → η mod w → m_p 独立
+再計算 → 軌道歩行・BigInt・出版 m_p/kmin 不使用）で可解 67 サンプル
+（T・norm・m_p 一致・初到達 = kmin・解集合 kmin(2j+1) が 100%）と
+不可解 50 サンプル（全周期歩行 k ≤ 2·lcm(m_p) で hit なし・厳密否定）
+を検証。統計（観測）: 可解の共通 v_2 は α=1 が 91.1%
+（α=2: 87・α=3: 29・α=4: 8・α=5: 2）・最大 kmin 235,221 は
+(1933,1949,2) で m = {966, 974} = {(p−1)/2}（η が原始根）・
+L = 470,442。実装教訓の再発生: 独立パイプライン初版の 3因子積
+D''·b·e が w > 2.1×10^5 で w³ > 2^53 の静かなオーバーフロー
+（本項目実装教訓の2回目の独立発生・軌道歩行 vs 高速べき乗の
+k = kmin での不一致が捕捉・BigInt 化で解消）。
 
 ## エピステミック状態
 
-判定定理・補題A/B は全称命題（紙証明+機械検証）。掃引は u,v ≤ 2000 の
-計算機有限全称（両側の決定とも厳密・不可解側は全称定理の適用）。
+判定定理・補題A/B は全称命題（紙証明+機械検証）。アメンド 1 の
+T1/T2/C1 も全称命題（紙証明+機械検証・掃引データ全数と独立パイプライン
+118 サンプルで確認）。掃引は u,v ≤ 2000 の計算機有限全称
+（両側の決定とも厳密・不可解側は全称定理の否定側適用）。
 可解 1,412 族の存在は厳密（うち 39 族は材料化証人）。
-11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
+T3 整合は無条件（Fibonacci 下界は全称）。統計（α 分布・CRT パターン）は
+観測。11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
 check.py/build.py 未実行（repo checkout なし）・パソコン到達不可（scheduled task）。
