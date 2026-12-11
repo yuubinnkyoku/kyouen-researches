@@ -17,6 +17,7 @@ artifacts:
 - {path: research/experiments/four-row-q4-peru-2222-20261211/scripts/verify_4row_normalform.py, role: normal-form-verifier}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/scripts/four_row_peru_scan2.py, role: complete-enumerator-with-crosscheck}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/scripts/analyze_v2.py, role: dump-analyzer}
+- {path: research/experiments/four-row-q4-peru-2222-20261211/scripts/verify_pair_types.py, role: amend1-erratum-verifier}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/output/scan_v2_w8.log, role: w8-scan-log}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/output/analysis_v2_w8.log, role: w8-structure-analysis}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/output/notable_classes_w8.json, role: notable-class-extract}
@@ -119,3 +120,45 @@ artifacts:
    per-U (196,162,36,1) の導出と同様の原子構造解析）。
 5. 4×m q=8 ゲームへの per-U 枠の本格移植（8 点円原子 = 全行同一弦和
    + 高さ方程式・U = 10 点）——K2071 課題 5 の直接回答。
+
+## アメンド 1（2026-12-11・エラッタム + W=9 完全列挙）
+
+**主結果 7・8 のエラッタム**: 初版の主結果 7「ペアのみ活性クラスは
+すべて 2 chord による 8 点分割」と主結果 8「純 1111 被覆は W ≤ 7 で 0・
+W=8 で 6 クラス」は解析レポートのフィルタ過剰絞り込み（1111 原子数
+≥ 3 のクラスのみ表示）による取り違えであり、訂正する。
+
+1. **ペアのみ活性クラスは 3 種類**（W=8・計 4,234）: 2 chord 2,974
+   （atypes (2,0,0)・perU2 (0,0,1)）・2×2111 1,085（(0,2,0)・perU2
+   (1,0,0)）・2×1111 175（(0,0,2)・perU2 (1,0,0)）。span 別計数は
+   窓非依存: 2chord {4:13, 5:75, 6:303, 7:792, 8:1791, 9:3307}・
+   2111x2 {4:6, 5:33, 6:121, 7:352, 8:573, 9:1080}・1111x2
+   {4:4, 5:15, 6:24, 7:42, 8:90, 9:104}。「交わらない 2 円への分割は
+   4 行で初めて現れる」は 3 種類すべてに共通に成り立つ。
+2. **純 1111 被覆は 2 種類**: (a) 被覆ペア（原子 1111 ちょうど 2 個・
+   minK 2）は **span 4 から存在**（span 4..9 で 4/15/24/42/90/104
+   クラス）。最小例 rows {0,1},{3,4},{0,4},{0,2}: 2 円
+   {(0,0),(0,3),(4,1),(4,2)} と {(0,2),(1,0),(2,3),(3,1)} が 8 点を
+   分割。(b) 被覆三重項（原子 3 個）は span 8 で 6 クラス（初版主張
+   の実体）・span 9 で 2 クラス追加（被覆ペアも持ち minK 2）。
+   1111 のみで被覆が閉じる例は span 4（ペア）から存在する。
+3. **W=9 完全列挙（新規）**: 構成 4,100,625・活性 373,367（=
+   coverable）・deep 0・クラス 83,222・交叉検証 4,112/4,112・
+   入れ子性 W=8 ⊆ W=9 完全成立。minK 2/3/4 = 25,782/57,280/160
+   （minK=4 は span 別 {3:2, 4:6, 5:6, 6:28, 7:30, 8:38, 9:50}）。
+   主結果 6 の予想の有限支持は **6,599,378 構成**に拡大。eqpairs=0
+   活性 26,211（31.5%・span 9 層 10,302）で 0-等対活性の一般性は
+   W=9 でも不変。perU3 ベクトル 178 種。最大対称クラス (6,48,16) は
+   同一 per-U で再出現（窓非依存性の再確認）。
+4. **方法論的教訓（v1 に次ぐ第 2 の過ち）**: センサス dump には正しく
+   perU2 = (1,0,0) の (0,0,2) クラスが入っていたが、解析ビューの
+   暗黙フィルタ（≥ 3）がこれを隠し、初版は「分布の顕著な族」だけを
+   見て全称的文言（「すべて」「初出現」）を書いた。有限全列挙でも
+   集計ビューのフィルタが過小計数を生み得る。訂正数値はすべて
+   verify_pair_types.py（独立 det4 全列挙実装）で検証済み
+   （output/verify_pair_types.log・ALL MATCH）。
+
+エピステミック状態は不変（主結果 1/2/3 は全称紙証明・センサス数値は
+有限完全列挙で全称外挿なし・minK ≤ 4 は予想・11×11 空盤は UNKNOWN・
+verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py
+未実行・パソコン到達不可）。
