@@ -1,0 +1,45 @@
+== Part S: 記号恒等式 ==
+PASS  S1 det4(two=1) 正規形 G_a = T(x+y)-2pq-x^2-y^2-2
+PASS  S1b G_a == -(1/4)[(2x-T)^2+(2y-T)^2-2u^2+8]
+PASS  S2 det4(two=0) 正規形 G_b = 2Sx-Sy-P-2x^2+y^2-2
+PASS  S2b 4*G_b == -[2(2x-S)^2-(2y-S)^2-(p-q)^2-8]
+PASS  S3 det4(two=2) 正規形 G_c = 2Sx-Sy-P-2x^2+y^2-2 (鏡映)
+PASS  S4 Case2 鎖: E_a+E_b==2Δ(2Δ+ε0δ0+ε2δ2+2σu) / CS恒等式
+PASS  S5 Case3/4: 2[(2x1-S)^2-(2x2-S)^2] == 8(x1-x2)(x1+x2-S)
+PASS  S6a TypeM same-x: E(r,v)-E(r,w) == 4(v-w)(v+w-T)
+PASS  S6b TypeM same-y: E(r,v)-E(s,v) == 4(r-s)(r+s-T)
+PASS  S6c TypeM diag1: E(r,v)-E(s,w) == 4(r+s-T)(r-s)+4(v+w-T)(v-w)
+PASS  S6d TypeM diag2: E(r,w)-E(s,v) == 4(r+s-T)(r-s)+4(w+v-T)(w-v)
+PASS  S7 Σ1 還元: (2a-T)^2+(2b-T)^2-2u^2+8 == K^2+W^2-2u^2+8
+PASS  S8a TypeO same-X: E(X,Y1)-E(X,Y2) == -(Y1-Y2)(Y1+Y2)
+PASS  S8b TypeO same-Y: E(X1,Y)-E(X2,Y) == 2(X1-X2)(X1+X2)
+PASS  S8c TypeO diag: E(X1,Y1)-E(X2,Y2) == 2(X1-X2)(X1+X2)-(Y1-Y2)(Y1+Y2)
+PASS  S8d TypeO f=2n のとき diag 差 == 0 (恒等)
+PASS  S8e TypeO Σ3 還元: E(Δ+n,Δ+2n) == Δ^2-2n^2-o^2-8
+PASS  S9a CaseO-a 鎖: E2-E0==2Δ(...), 代入後 -2(n-ε0εnA)^2-8
+PASS  S9b CaseO-b 鎖: E2+E1==2Δ(...), 代入後 2(B-ε1εn n)^2+8
+PASS  S10 CaseO-c/d/e: (o-εΔ)^2-(o+εΔ)^2 == -4εoΔ
+PASS  S11 TypeM (b)除外の因数分解形: X^2-δ^2 == (X-δ)(X+δ)
+
+== Part N: 1-等対構成の完全列挙 (列 0..24) ==
+PASS  N0 正規形原子検出 == 直接 det4 (216 構成サンプル)  サンプル 216
+列挙構成数(1-等対): 2142576, 活性: 596, 活性クラス(正規化): 50
+PASS  N1 全活性の per-U == (0,1,0,0)  違反 0 件
+PASS  N2 全活性が Type M / Type O 構造  違反 0 件
+PASS  N3 全活性が Σ1 / Σ3 を満たす  違反 0 件
+PASS  N4 Case2 排除の数値確認: (a)∧(b) 共存 = 0  共存 0
+PASS  N4b (a)∧(c) 共存 = 0  共存 0
+PASS  N5 (b)∧(c) 異ミドル共存 = 0  0
+PASS  N6 隣接等対: (two=odd)∧(two=等対行) 共存 = 0  0
+PASS  N7 隣接等対: 等対行原子が odd を異点で覆う共存 = 0  0
+PASS  N8 (b) のみ非活性構成の存在 (非空虚性)  5428 構成
+
+== Part X: 曲面解との全単射照合 ==
+PASS  X1 Σ1 解構成集合 == 列挙 Type M 活性集合  Σ1構成 26 / 列挙 26 / 対称差 []
+PASS  X2 Σ3 解構成集合 == 列挙 Type O 活性集合  Σ3構成 24 / 列挙 24 / 対称差 []
+PASS  X3 Σ1 解数/span == PUB_M (span<=24)  得た {3: 4, 7: 2, 8: 4, 13: 4, 17: 4, 18: 4, 21: 4}
+PASS  X4 Σ3 解数/span×2(鏡映クラス) == PUB_O (span<=24)  得た {6: 4, 9: 4, 12: 4, 14: 4, 16: 4, 23: 4}
+
+============================================================
+PASS: 35 / FAIL: 0
+ALL PASS
