@@ -1,13 +1,13 @@
 ---
 id: K2138
 title: "錐の連結写像は微分の非対角ブロック B_k そのものである：δ_k = H_k(B_k)。よって |tor H_k(C_H)| = |coker δ_(k+1)| · |tor ker δ_k| が格子計算なしで出て、H(3,4)/delta/Sylow2 次数 4 の 2^17 が第二の独立計算で確認される"
-kind: theorem
+kind: proposition
 status: proved
 topics: [geometry, verification]
 aliases:
 - "C_H の鎖加群は Z^live ⊕ (Z/2)^dead、微分は [[A,0],[B,E]]。死んだ生成元 e（2e=0）は位数 2 の元にしか写れず、C_(k-1)[2] = 0 ⊕ (Z/2)^dead に live 成分は無いので左下ブロックは 0"
 - "live 輪体 x（A_k x = 0）の持ち上げは (x,0) でよく、d_k(x,0) = (0, B_k x) は既に D_(k-1) に入る。補正項が要らないのは左下ブロックが 0 だから"
-- "系：短完全列は位数を掛けるので v_2|tor H_k| = (t_k - rank δ_k) + c_k、c_k = dim H_k(D;F_2) - rank δ_(k+1)。t_k は自由複体 L の係数完全列 dim H_k(L;F_2) = β_k + t_k + t_(k-1) から上向きに解ける"
+- "系：短完全列は位数を掛けるので |tor H_k| = |coker δ_(k+1)| · |tor ker δ_k|。2-part は v_2|tor H_k| = (Ω_k - r_k) + c_k（round 96 で訂正、K2139）。c_k = dim H_k(D;F_2) - rank δ_(k+1)"
 - "H(3,4)/delta/Sylow2 次数 4：β=1, t=4, rank δ_4=0, dim H_4(D;F_2)=16, rank δ_5=3, c_4=13 なので v_2 = 4-0+13 = 17。rank δ_4=0 なので自由部分に当たらず下限ではなく等式"
 - "同じ次数で round 94 は solve が 20 分を超えて終わらなかった。ここでは構築 3.8 秒・解析 25.6 秒"
 - "round 92 と 93 は δ を ker/coker の商基底から作った。round 93 の構成は転置の誤りで作り直しを要した。微分のブロックを読むだけでよかった"
@@ -18,10 +18,10 @@ relations:
 - type: depends_on
   target: K2133
   note: "錐の短完全列と蛇の補題、D が初等アーベル 2 群であることを前提にする"
-- type: refines
+- type: extends
   target: K2132
   note: "型（Z/4 か (Z/2)^2 か）は拡大類の中に残るが、位数は蛇から出る。両者を分けた"
-- type: contradicts
+- type: refutes
   target: K2136
   note: "round 94 の「係数の道は原理的に閉じた」は C_H 自身については正しいが、位数については閉じていない"
 artifacts:
@@ -32,14 +32,14 @@ artifacts:
   role: verifier
   note: "16 行 108 次数で rank δ_k を round 93 の delta_rank と、c_k を round 89 の 2-part と突き合わせる"
 - path: research/experiments/w3q-connecting-block-20261211/output/connecting.json
-  role: output
+  role: data
   note: "digest 525832ac。rank 108/108、coker 90/90、containment 16/16、block 16/16、等式 78/90"
 ---
 
 ## 主張
 
 `C_H,k = Z^live ⊕ (Z/2)^dead` で、live-then-dead 基底で `d_k = [[A_k, 0],[B_k, E_k]]` と書く。
-左下ブロックは 0 でなければならない：`2e = 0` なる生成元 `e` に対し `2 d(e) = 0` なので
+右上（dead → live）ブロックは 0 でなければならない（左下は `B_k` で、それこそ δ の中身）：`2e = 0` なる生成元 `e` に対し `2 d(e) = 0` なので
 `d(e)` は 2-torsion、`C_(k-1)[2] = 0 ⊕ (Z/2)^dead` に live 成分は無い。したがって
 `D_k = 0 ⊕ (Z/2)^dead` は部分複体で `L_k = C_H,k/D_k` は自由、`0 → D → C_H → L → 0` は完全。
 蛇の補題の連結写像は、live 輪体 `x` の持ち上げ `(x,0)` が
@@ -55,8 +55,12 @@ artifacts:
 短完全列は位数を掛けるので、すべての `k` について
 
     |tor H_k(C_H)| = |coker δ_(k+1)| · |tor ker δ_k|,
-    v_2 |tor H_k| = (t_k - rank δ_k) + c_k,
+    v_2 |tor H_k| = (Ω_k - r_k) + c_k,
     c_k = dim H_k(D; F_2) - rank δ_(k+1).
+
+上の 2 行目は round 96 で訂正した（K2139）。`t_k` は偶数不変因子の**個数**で `v_2|T_k|` では
+なく、`rank δ_k` は自由加群 `Z^(β_k)` の像を含む。指数和 `Ω_k = v_2|tor H_k(L)|` と
+捻れ部分加群での像 `r_k = dim δ_k(T_k)` に置き換えると 108 次数すべてで厳密になる。
 
 `t_k` は自由複体 `L` の係数完全列 `dim H_k(L;F_2) = β_k + t_k + t_(k-1)` を `t_(-1)=0`
 から上向きに解いて得る。入力は `d` のブロックと mod 2 階数だけで、格子の座標変換は
@@ -72,8 +76,19 @@ artifacts:
 ## 限界
 
 型（`Z/4` か `(Z/2)^2` か）は拡大類に残り、本項はそれを決めない。`H_k(C_H)` は
-`coker δ_(k+1)` を含むので `2^(c_k)` は 2-part を割る。等式 `v_2 = (t_k - rank δ_k) + c_k` は
-保存次数 90 のうち 78 で成立し、外れる 12 次数はいずれも `rank δ_k > t_k`、すなわち `δ` が
-`H_k(L)` の自由部分に当たっている次数である。そこでは自由部分と捻れ部分の寄与を分ける
-必要があり、それは本項が避けた格子座標変換そのものである。`t_k - rank δ_k` はそこで
-過小評価になる。ゲートは `coker` の向き（割り切る側）で 90/90 を通している。
+`coker δ_(k+1)` を含むので `2^(c_k)` は 2-part を割る。この向きの下界は 90/90 で成り立つ。
+
+**round 96 の訂正（K2139）**：当初ここに「等式 `v_2 = (t_k - rank δ_k) + c_k` は 78/90 で
+成立し、外れる 12 次数はいずれも `rank δ_k > t_k` である」と書いたが、二点とも誤りだった。
+
+- 外れる次数は 12 ではなく、`rank δ_k = t_k` の 3 次数も含む。`W(3,3)/delta/G` 次数 2
+  （`t=1, rank=1, c=0`、真値 1）、`W(3,3)/delta/Sylow2` 次数 2（`t=9, rank=9`、真値 1）、
+  `H(3,4)/delta/Sylow2` 次数 3（`t=8, rank=8`、真値 1）で、いずれも `β_k = 0` なので
+  自由部分は存在せず、原因は不変因子 4 以上による指数超過 `Ω_k - t_k = 1`。
+- 「自由部分と捻れ部分を分けるには避けた格子座標変換が要る」も誤り。round 93 は
+  `hit`（捻れ生成元での rank）、`live_torsion`、`kernel_order` を保存しており、
+  `v_2(kernel_order) + coker_dimension` は 90/90 で真値に一致していた。78/90 は
+  位数を個数に置き換えたことによる退行である。
+
+さらに `H(3,4)/M/Sylow2` 次数 3 は `t=8, Ω=8, rank δ=8, hit=5, c=1` で、自由部分が
+`rank δ` に 3 次元寄与するため round 95 の式は 1 を与えるが真値は 4 である。
