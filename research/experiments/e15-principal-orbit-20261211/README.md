@@ -39,7 +39,7 @@ principal orbit が過不足なく σ-invariant（bad=0）、τ(s,1)==σ(s,1) �
 | w6g | 1,107,244,314 = lam(#6) | 1 | [[0,1]] | 71/2615 = #6 の groups 71 ちょうど | **三方向一致 → cycle#6 = principal orbit** |
 | w6h | 6,750,659,430 = lam(#1) | 1 | [[0,1]] | 16/73 = #1 の groups 16 ちょうど | **三方向一致 → cycle#1 = principal orbit** |
 | w6j | 2,128,387,404 = lam(#6) | 1 | [[0,1]] | 62/1050 = #6 の groups 62 ちょうど（Amendment 2・resumable 再実行・1031s） | **三方向一致 → cycle#6 = principal orbit**（+ 位置レベル回転整合・第4 leg） |
-| w6k | （周期 ~18.3G、eventful cycle 未着地） | — | — | — | 予測 (c) 未検証 |
+| w6k | 18,277,453,592（直接歩行・Amendment 3） | 1 | [[0,1]] | —（pool なし） | 予測 (c) の**数値事前登録 pinned**（判定歩行 run1l の最初の eventful cycle 着地で検証予定） |
 
 - w6g の pool: `e15-cf-step-conjugacy-20261211/data/w6g-pool-assigned.txt`
   （cyclesDone=35 時点の割当済み 2615 状態、出版済み）。
@@ -85,6 +85,39 @@ elapsed 1031s・ckpt は保険として機能したまま未使用）。
   これは予測 (c)「w6k の最初の eventful λ = principal period」の**数値の事前計算
   装置**であり、周期が閉じるまでは結果ではない（本 amendment は数値を主張しない）。
 
+## Amendment 3（2026-12-11T23:27Z）: w6k principal-period 歩行閉鎖 — 予測 (c) の数値事前登録
+
+Amendment 2 で開始した w6k principal-period 歩行（`scripts/w6k_principal_period.js`・
+22:39:27Z 起動・単一プロセス・リセットなし）が 23:25Z に閉鎖した（elapsed 2784s）。
+
+- **RESULT: period = 18,277,453,592・events=1・evPos=[[0,1]]。**
+  w6k の principal orbit（(s,1) の τ-軌道・branch neg(17305348,12046613)・D 29 桁）は
+  18,277,453,592 ステップで閉じ、(s,1) は軌道内で唯一の |Q|=1 状態
+  （w6g/w6h/w6j と同型・古典的な「周期中ちょうど 1 回の 2a₀ 部分商」構造）。
+- **予測 (c) の数値事前登録**: これにより予測 (c)「w6k の最初の eventful cycle の
+  λ = principal period」の数値が **18,277,453,592 に pinned** された。本数値は
+  判定歩行（w6k run1l・21:49Z レーン所有・本レーン未触・着地前）に一切アクセスせず
+  独立に計算された。run1l の census が最初の eventful cycle を着地させたとき、
+  その λ がこの数値と一致すれば (c) が検証される（着地まで (c) は予測のまま）。
+- **整合性**: 本 kit の結果表が当初から載せていた w6k の周期推定 ~18.3G と
+  測定値 18.28G は整合。最初の 30M ステップの整除性・正値不変量は起動時に
+  独立実装で検証済み（bad=0）。
+- **独立検証（古典的連分数による再実装）**: 終了条件の異なる独立実装
+  `scripts/classical_cf_period.js`（古典 m/d/a 連分数漸化式・終了は状態回帰でなく
+  部分商 a_n = 2a₀、同値性は 0 < m_n ≤ a₀・d_n ≥ 1 より a_n = 2a₀ ⟺ (m_n,d_n)=(a₀,1)
+  として証明済み・21 個の小 D で両実装の周期が完全一致で妥当性確認
+  〔`output/classical-cf-validation.log`・ALL-OK・exit 0〕）による
+  w6k 再歩行を 23:27:58Z に起動した（ckpt 500M ごと・multi-session）。
+  23:36Z のコンテナリセットで一度死亡したが ckpt n=0 で損失なし、23:39:34Z に
+  再起動（resume protocol は共有ツリー work/w6k-principal-period/verify-classical/
+  RESUME-NOTE.md）。結果は閉鎖時に記録する。
+- 成果物: `output/principal-w6k.log`（`principal_orbit.js` 出力形式の確定値行）・
+  `output/principal-w6k-raw.log`（生ログ: launch/500M ごとの進捗/RESULT/DONE）・
+  `output/w6k-principal-period-result.json`（機械可読）・
+  `scripts/w6k_principal_period.js`（instrument・ckpt/resume つき）・
+  `scripts/classical_cf_period.js`（独立検証器）+
+  `output/classical-cf-validation.log`（21 小 D 検証）。
+
 ## 脚注（provenance）
 
 - `output/principal-w6h-run3.log` は 2026-12-11T20:12Z レーン（並走 long-term lane、
@@ -110,15 +143,17 @@ node scripts/principal_orbit.js w6j  data/w6j-states.txt   # w6j: RESULT period=
 node scripts/w6j_principal_hits_resumable.js            # ckpt/resume 版（意味は同一・RESULT hits=62）
 node scripts/w6j_hits_rotation_check.js output/w6j-principal-hits-result.json   # V0..V4 ALL-OK, exit 0
 node scripts/principal_orbit.js w6h  data/w6h-states.txt   # w6h: RESULT period=6750659430 events=1 hits=16
-node scripts/principal_orbit.js w6k                 # ~18.3G 歩行・eventful cycle 未着定
+node scripts/w6k_principal_period.js             # w6k: RESULT period=18277453592 events=1（Amendment 3・ckpt/resume 版）
 ```
 
-計算量: w6g 431s/1546s、w6j 898s、w6h 1644s（full CPU 換算; 実行時の共有率で延びる）。
+計算量: w6g 431s/1546s、w6j 898s、w6h 1644s、w6k 2784s（full CPU 換算; 実行時の共有率で延びる）。
 
 ## エピステミック状態
 
 - 定理（principal orbit の自己共役性）は機械検証つきの代数的事実。
 - 「各 family の唯一の eventful cycle = principal orbit」は w6g/w6h/w6j で三方向一致
-  （w6j は Amendment 2 で hits=62 的中・さらに位置レベル回転整合）、w6k は
-  eventful cycle 未着地で未検証の **予測** であり、一般命題としては未証明。
+  （w6j は Amendment 2 で hits=62 的中・さらに位置レベル回転整合）。w6k は
+  principal period の数値が確定しただけ（Amendment 3・18,277,453,592）で、
+  eventful cycle との一致（予測 (c)）は判定歩行の着地待ちであり、一般命題としては
+  未証明の **予測** のまま。
 - repo の check.py/build.py は checkout なしで未実行（慣例開示）。

@@ -29,6 +29,13 @@ artifacts:
   - {path: research/experiments/e15-principal-orbit-20261211/scripts/w6j_principal_hits_resumable.js, role: verifier, note: "Amendment 2: mid-walk ckpt + auto-resume つき pool 検定（歩行・hit 语义は principal_orbit.js と同一・pool 予備判定は純粋な高速化）"}
   - {path: research/experiments/e15-principal-orbit-20261211/scripts/w6j_hits_rotation_check.js, role: verifier, note: "Amendment 2: published w6j-assigned-steps との位置レベル回転整合の独立検証（V0..V4・exit 0 で ALL-OK）"}
   - {path: research/experiments/e15-principal-orbit-20261211/MANIFEST.md, role: manifest, note: 全成果物の sha256 ピン（Amendment 2 で再生成）}
+  - {path: research/experiments/e15-principal-orbit-20261211/output/principal-w6k.log, role: data, note: "Amendment 3: w6k principal-period 歩行の確定値行（RESULT period=18277453592 events=1 evPos=[[0,1]] elapsed=2784s）"}
+  - {path: research/experiments/e15-principal-orbit-20261211/output/principal-w6k-raw.log, role: data, note: "Amendment 3: 生ログ（launch/500M ごと進捗 37 行/RESULT/DONE・単一プロセス・リセットなし）"}
+  - {path: research/experiments/e15-principal-orbit-20261211/output/w6k-principal-period-result.json, role: data, note: "Amendment 3: 機械可読結果（period/events/evPos）"}
+  - {path: research/experiments/e15-principal-orbit-20261211/scripts/w6k_principal_period.js, role: data-generator, note: "Amendment 3: w6k principal-period 歩行 instrument（ckpt 500M ごと・atomic tmp+rename・auto-resume・予測 (c) の数値事前登録装置）"}
+  - {path: research/experiments/e15-principal-orbit-20261211/scripts/classical_cf_period.js, role: verifier, note: "Amendment 3: 古典 m/d/a 連分数による独立再実装（終了は a_n = 2a₀・同値性証明つき・21 小 D で両実装一致）"}
+  - {path: research/experiments/e15-principal-orbit-20261211/output/classical-cf-validation.log, role: data, note: "Amendment 3: 21 小 D の両実装周期一致検証（ALL-OK・exit 0）"}
+  - {path: research/experiments/e15-principal-orbit-20261211/MANIFEST.md, role: manifest, note: 全成果物の sha256 ピン（Amendment 3 で再生成）}
 date: 2026-12-11
 ---
 
@@ -110,5 +117,46 @@ multi-session 設計・共有ツリー work/w6k-principal-period/ に resume pro
 エピステミック更新: 「各 family の唯一の eventful cycle = principal orbit」は
 w6g/w6h/w6j で三方向一致（w6j はさらに位置レベル整合）となったが、w6k 未検証
 のため一般命題としては依然 **予測**。status: proved は定理+3 family 同定に限る。
+11×11 空盤は **UNKNOWN**。verdicts 不消費・WIN/LOSS 裁定は chain owner 専限。
+check.py/build.py は checkout なしで未実行（慣例開示）。
+
+## Amendment 3（2026-12-11T23:27Z）: w6k principal-period 歩行閉鎖 — 予測 (c) の数値事前登録
+
+Amendment 2 で開始した w6k principal-period 歩行
+（`scripts/w6k_principal_period.js`・22:39:27Z 起動・単一プロセス・リセットなし・
+ckpt 500M ごとの multi-session 設計は保険として機能したまま未使用）が
+23:25Z に閉鎖した（elapsed 2784s）。
+
+**RESULT: period = 18,277,453,592・events=1・evPos=[[0,1]]。**
+w6k の principal orbit（branch neg(17305348,12046613)・D 29 桁・s 15 桁）は
+18,277,453,592 ステップで閉じ、(s,1) は軌道内で唯一の |Q|=1 状態
+（w6g/w6h/w6j と同型・「周期中ちょうど 1 回の 2a₀ 部分商」構造）。
+
+- **予測 (c) の数値事前登録**: 予測 (c)「w6k の最初の eventful cycle の
+  λ = principal period」の数値が **18,277,453,592 に pinned** された。
+  本数値は判定歩行（w6k run1l・21:49Z レーン所有・本レーン未触・着地前）に
+  一切アクセスせず独立に計算された。run1l の census が最初の eventful cycle を
+  着地させたとき、その λ がこの数値と一致すれば (c) が検証される。
+  **着地まで (c) は予測のまま**（本 amendment は (c) の検証を主張しない）。
+- **整合性**: 本 item の結果表が当初から載せていた w6k の周期推定 ~18.3G と
+  測定値 18.28G は整合。最初の 30M ステップの整除性・正値不変量は起動時に
+  独立実装で検証済み（bad=0）。
+- **独立検証（古典的連分数による再実装・in flight）**: 終了条件の異なる独立実装
+  `scripts/classical_cf_period.js`（古典 m/d/a 連分数漸化式・終了は状態回帰でなく
+  部分商 a_n = 2a₀。同値性: 0 < m_n ≤ a₀・d_n ≥ 1 より a_n = 2a₀ ⟺
+  (m_n,d_n)=(a₀,1) が証明され、21 個の小 D で両実装の周期が完全一致
+  〔`output/classical-cf-validation.log`・ALL-OK・exit 0〕）による
+  w6k 再歩行を 23:27:58Z に起動（ckpt 500M ごと・multi-session）。
+  23:36Z のコンテナリセットで一度死亡（ckpt n=0 で損失なし）・23:39:34Z 再起動。
+  閉鎖時に結果を記録する。
+- 成果物: `output/principal-w6k.log`（確定値行）・`output/principal-w6k-raw.log`
+  （生ログ）・`output/w6k-principal-period-result.json`（機械可読）・
+  `scripts/w6k_principal_period.js`・`scripts/classical_cf_period.js`+
+  `output/classical-cf-validation.log`。
+
+エピステミック更新: w6k は principal period の数値が確定した段階であり、
+eventful cycle との一致（予測 (c)）は判定歩行の着地待ち。「各 family の唯一の
+eventful cycle = principal orbit」は一般命題として依然 **予測**。
+status: proved は定理+3 family 同定に限る。
 11×11 空盤は **UNKNOWN**。verdicts 不消費・WIN/LOSS 裁定は chain owner 専限。
 check.py/build.py は checkout なしで未実行（慣例開示）。
