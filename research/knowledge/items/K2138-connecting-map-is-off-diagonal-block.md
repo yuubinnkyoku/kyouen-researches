@@ -1,0 +1,79 @@
+---
+id: K2138
+title: "錐の連結写像は微分の非対角ブロック B_k そのものである：δ_k = H_k(B_k)。よって |tor H_k(C_H)| = |coker δ_(k+1)| · |tor ker δ_k| が格子計算なしで出て、H(3,4)/delta/Sylow2 次数 4 の 2^17 が第二の独立計算で確認される"
+kind: theorem
+status: proved
+topics: [geometry, verification]
+aliases:
+- "C_H の鎖加群は Z^live ⊕ (Z/2)^dead、微分は [[A,0],[B,E]]。死んだ生成元 e（2e=0）は位数 2 の元にしか写れず、C_(k-1)[2] = 0 ⊕ (Z/2)^dead に live 成分は無いので左下ブロックは 0"
+- "live 輪体 x（A_k x = 0）の持ち上げは (x,0) でよく、d_k(x,0) = (0, B_k x) は既に D_(k-1) に入る。補正項が要らないのは左下ブロックが 0 だから"
+- "系：短完全列は位数を掛けるので v_2|tor H_k| = (t_k - rank δ_k) + c_k、c_k = dim H_k(D;F_2) - rank δ_(k+1)。t_k は自由複体 L の係数完全列 dim H_k(L;F_2) = β_k + t_k + t_(k-1) から上向きに解ける"
+- "H(3,4)/delta/Sylow2 次数 4：β=1, t=4, rank δ_4=0, dim H_4(D;F_2)=16, rank δ_5=3, c_4=13 なので v_2 = 4-0+13 = 17。rank δ_4=0 なので自由部分に当たらず下限ではなく等式"
+- "同じ次数で round 94 は solve が 20 分を超えて終わらなかった。ここでは構築 3.8 秒・解析 25.6 秒"
+- "round 92 と 93 は δ を ker/coker の商基底から作った。round 93 の構成は転置の誤りで作り直しを要した。微分のブロックを読むだけでよかった"
+- "連結写像は微分のブロック"
+- "位数は拡大の問題ではない"
+- "2^17 の第二計算"
+relations:
+- type: depends_on
+  target: K2133
+  note: "錐の短完全列と蛇の補題、D が初等アーベル 2 群であることを前提にする"
+- type: refines
+  target: K2132
+  note: "型（Z/4 か (Z/2)^2 か）は拡大類の中に残るが、位数は蛇から出る。両者を分けた"
+- type: contradicts
+  target: K2136
+  note: "round 94 の「係数の道は原理的に閉じた」は C_H 自身については正しいが、位数については閉じていない"
+artifacts:
+- path: research/experiments/w3q-connecting-block-20261211/connecting.py
+  role: solver
+  note: "analyse() が次数ごとに rank δ_k, t_k, c_k を返す。blocks() が (A,B,E) を切り出す"
+- path: research/experiments/w3q-connecting-block-20261211/run.py
+  role: verifier
+  note: "16 行 108 次数で rank δ_k を round 93 の delta_rank と、c_k を round 89 の 2-part と突き合わせる"
+- path: research/experiments/w3q-connecting-block-20261211/output/connecting.json
+  role: output
+  note: "digest 525832ac。rank 108/108、coker 90/90、containment 16/16、block 16/16、等式 78/90"
+---
+
+## 主張
+
+`C_H,k = Z^live ⊕ (Z/2)^dead` で、live-then-dead 基底で `d_k = [[A_k, 0],[B_k, E_k]]` と書く。
+左下ブロックは 0 でなければならない：`2e = 0` なる生成元 `e` に対し `2 d(e) = 0` なので
+`d(e)` は 2-torsion、`C_(k-1)[2] = 0 ⊕ (Z/2)^dead` に live 成分は無い。したがって
+`D_k = 0 ⊕ (Z/2)^dead` は部分複体で `L_k = C_H,k/D_k` は自由、`0 → D → C_H → L → 0` は完全。
+蛇の補題の連結写像は、live 輪体 `x` の持ち上げ `(x,0)` が
+`d_k(x,0) = (0, B_k x) ∈ D_(k-1)` を満たすことから
+
+    δ_k = H_k(B_k).
+
+証明は一行である。持ち上げに補正が要らないのは左下ブロックが 0 だからで、これは
+`coinvariant_complex`（round 87）が非零のとき例外を投げている条件と同じものである。
+
+## 系
+
+短完全列は位数を掛けるので、すべての `k` について
+
+    |tor H_k(C_H)| = |coker δ_(k+1)| · |tor ker δ_k|,
+    v_2 |tor H_k| = (t_k - rank δ_k) + c_k,
+    c_k = dim H_k(D; F_2) - rank δ_(k+1).
+
+`t_k` は自由複体 `L` の係数完全列 `dim H_k(L;F_2) = β_k + t_k + t_(k-1)` を `t_(-1)=0`
+から上向きに解いて得る。入力は `d` のブロックと mod 2 階数だけで、格子の座標変換は
+一切要らない。整数計算は `A_k`（0/1 成分）の核基底のみ。
+
+## 2^17
+
+`H(3,4)/delta/Sylow2` 次数 4 で `β=1, t_4=4, rank δ_4=0, dim H_4(D;F_2)=16, rank δ_5=3`、
+よって `c_4=13`、`v_2 = 4-0+13 = 17`。`rank δ_4 = 0` なので自由部分に当たらず、下限ではなく
+等式である。round 93 は自身の連結写像と指数評価から `2^17` を予言した。本項は別の構成
+（ブロック行列と mod 2 階数）で同じ数を得る。これが round 93 の求めた第二計算である。
+
+## 限界
+
+型（`Z/4` か `(Z/2)^2` か）は拡大類に残り、本項はそれを決めない。`H_k(C_H)` は
+`coker δ_(k+1)` を含むので `2^(c_k)` は 2-part を割る。等式 `v_2 = (t_k - rank δ_k) + c_k` は
+保存次数 90 のうち 78 で成立し、外れる 12 次数はいずれも `rank δ_k > t_k`、すなわち `δ` が
+`H_k(L)` の自由部分に当たっている次数である。そこでは自由部分と捻れ部分の寄与を分ける
+必要があり、それは本項が避けた格子座標変換そのものである。`t_k - rank δ_k` はそこで
+過小評価になる。ゲートは `coker` の向き（割り切る側）で 90/90 を通している。
