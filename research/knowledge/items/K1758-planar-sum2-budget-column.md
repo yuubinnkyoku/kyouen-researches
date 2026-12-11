@@ -1,4 +1,4 @@
-successfully downloaded text file (SHA: 833a1aeafcb0cd71e34842dfd3e0bde21927f82e)---
+---
 id: K1758
 title: 平面格子の行間対和補題（K1744の2×m特性付けの一般化）と2D予算定理 K_2D(a,m) ≤ min(3a, m+2a−3)、K_2D(4,m)列の完結（(4,6)=9・(4,7)=10・(4,8)=11・(4,9)=12、m≥9で12=3aに安定する全称閉包）、K_2D(5,9)=13、飽和則 m_stab(a)=2a+1 の予想と3a決定手続き hunt_2d_3a.js（予想はK1783/K1790により修正）
 kind: proposition

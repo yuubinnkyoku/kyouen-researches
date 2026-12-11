@@ -1,4 +1,4 @@
-successfully downloaded text file (SHA: f3bf9378be12574fff2785cbc4a4811d75c3f9cc)---
+---
 id: K1833
 title: 一般点集合では count m−1 は count m−3 を含意しない（正方形窓）— 5点十字形が最小反例（証明付き）・矩形窓版は m≥10 で反例（K1834 が予想3を否定）・K1830 拡張E の一般点集合への拡張を限定
 kind: proposition

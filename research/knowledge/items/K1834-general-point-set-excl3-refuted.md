@@ -1,4 +1,4 @@
-successfully downloaded text file (SHA: c187b25248da136fe8759535edbbe3e9c471e5dd)---
+---
 id: K1834
 title: 矩形窓では count m−1 は count m−3 を含意しない（一般有限点集合）— 最小反例は m=10（3非同型witness・無限族は m−2 も落とす）・定理3（全類≤3十分条件）はK1836で反証
 kind: proposition

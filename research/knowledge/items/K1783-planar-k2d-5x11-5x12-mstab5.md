@@ -1,4 +1,4 @@
-successfully downloaded text file (SHA: 7c7b0e57564d6960507bdcb8da4581967666dac2)---
+---
 id: K1783
 title: 平面 K_2D(5,11)=14・K_2D(5,12)=15・m_stab(5)=12 の確定。飽和則 m_stab(a)=2a+1 の反例（a=5）と成長則 m+4 の初の下側例外 (5,11)。対和非交空間（K1758/K1759 の平面 c=1 インスタンス）の列優先完全列挙による 3a 決定手続き pack_enum
 kind: proposition
