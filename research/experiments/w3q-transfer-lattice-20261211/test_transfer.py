@@ -156,9 +156,12 @@ class TestSylow(unittest.TestCase):
     def test_odd_order_has_no_dead_orbit(self):
         """Statement B: a group of odd order has no orientation-reversing element."""
 
-        for levels, gens in ((triangle_levels(), [rotate012(3)]),
-                             (edge_levels(), [rotate012(3)])):
-            for record in T.orbit_records(levels, gens, I):
+        # Both fixtures must be stable under the 3-cycle.  The edge level is not
+        # (the rotation sends vertex 2 to 0, so it leaves the level) and
+        # ``orbit_structure`` then invents a size-3 orbit outside it.
+        for levels in (triangle_levels(), [[mask(0), mask(1), mask(2)]]):
+            for record in T.orbit_records(levels, [rotate012(3)], I):
+                self.assertTrue(record["reps"])
                 for orbit in range(len(record["reps"])):
                     self.assertIsNotNone(record["coeffs"][orbit])
 
@@ -206,31 +209,37 @@ class TestPPrimary(unittest.TestCase):
 
 
 # ------------------------------------------------------------------- inclusion
-def _expand_cell_by_cell(records_global, records_local, degree, orbit):
-    """``x_O`` expanded in the local basis by summing over every cell of ``O``.
+def _reconstruct(records_local, degree, column):
+    """Expand an inclusion column back into a chain, using the local basis.
 
-    Deliberately *not* the reference-cell formula: this is the independent
-    derivation the inclusion matrix is checked against.
+    The column gives coefficients of local invariant chains; this walks each of
+    those chains over all its cells.  Nothing here reads a reference cell of the
+    *global* orbit, so a coefficient off by a factor of the orbit size -- the
+    inner-product reading ``sum_c coeff_G(c) coeff_H(c)``, which equals
+    ``|O'| coeff_G(ref)`` -- shows up as a mismatch.
     """
-    relabel = T.live_relabel(records_local[degree])
     out = {}
-    chain = records_global[degree]["coeffs"][orbit]
-    for cell, value in chain.items():
-        inner = records_local[degree]["index"][cell]
-        coefficient = records_local[degree]["coeffs"][inner][cell]
-        row = relabel[inner]
-        out[row] = out.get(row, 0) + value * coefficient
-    return {row: value for row, value in out.items() if value}
+    for row, value in column.items():
+        for cell, sign in records_local[degree]["coeffs"][row].items():
+            out[cell] = out.get(cell, 0) + value * sign
+    return {cell: value for cell, value in out.items() if value}
 
 
 class TestInclusion(unittest.TestCase):
-    def test_inclusion_expands_invariant_chains(self):
-        """Statement C, checked against the cell-by-cell expansion."""
+    def test_inclusion_reconstructs_invariant_chains(self):
+        """Statement C: the column, expanded in the local basis, is ``x_O``.
+
+        The fixtures include ``H`` both trivial and nontrivial (``A_3`` inside
+        ``S_3``, and ``H = G``).  With ``H`` trivial every local orbit is a
+        single cell and both readings coincide, so a test that only used trivial
+        ``H`` could not tell the two normalisations apart.
+        """
 
         cases = (
             (triangle_levels(), [swap01(3)], []),
             (triangle_levels(), [rotate012(3)], []),
-            (triangle_levels(), [swap01(3), rotate012(3)], []),
+            (triangle_levels(), [rotate012(3)], [rotate012(3)]),
+            (triangle_levels(), [swap01(3), rotate012(3)], [rotate012(3)]),
             (edge_levels(), [swap01(2)], []),
         )
         for levels, gens_global, gens_local in cases:
@@ -239,10 +248,27 @@ class TestInclusion(unittest.TestCase):
             inclusion = T.inclusion_columns(records_global, records_local)
             for degree in range(len(levels)):
                 for column, orbit in enumerate(records_global[degree]["live"]):
-                    want = _expand_cell_by_cell(records_global, records_local,
-                                                degree, orbit)
-                    self.assertEqual(inclusion[degree]["cols"][column], want,
+                    rebuilt = _reconstruct(records_local, degree,
+                                           inclusion[degree]["cols"][column])
+                    self.assertEqual(rebuilt,
+                                     records_global[degree]["coeffs"][orbit],
                                      (len(levels), degree, column))
+
+    def test_the_other_reading_is_actually_different(self):
+        """The inner-product reading is |O'| times the right coefficient.
+
+        If the two agreed on every fixture, the reconstruction test could not
+        separate them.  On an edge with ``H = G`` the orbit has size 2, the inner
+        product is 2 and the coefficient is 1.
+        """
+
+        levels = edge_levels()
+        records = T.orbit_records(levels, [swap01(2)], I)
+        orbit = records[0]["live"][0]
+        self.assertEqual(records[0]["sizes"][orbit], 2)
+        inner = sum(value * records[0]["coeffs"][orbit][cell]
+                    for cell, value in records[0]["coeffs"][orbit].items())
+        self.assertEqual(inner, 2)
 
     def test_inclusion_is_a_chain_map(self):
         """``d_H i = i d_G`` on the small controls, computed twice."""
@@ -295,16 +321,50 @@ class TestInclusion(unittest.TestCase):
         self.assertEqual(inclusion[0]["cols"], [{0: 1, 1: 1}])
 
     def test_liveness_inheritance_check(self):
+        """Every ``H``-orbit inside a live ``G``-orbit is live, counted exactly.
+
+        The expected numbers are worked out from the triangle, not from the
+        function: with ``H`` trivial every cell is its own orbit, so the count is
+        the number of cells covered by live ``G``-orbits; with ``H`` nontrivial it
+        is the number of ``H``-orbits there.
+        """
+
         levels = triangle_levels()
-        # Each pair has H <= G; the check is only a theorem for subgroups.
-        for gens_global, gens_local in (([swap01(3)], []),
-                                        ([swap01(3), rotate012(3)], [rotate012(3)]),
-                                        ([rotate012(3)], [])):
+        cases = (
+            # The vertex swap: both vertex orbits live (3 cells), the edge orbit
+            # live (2 cells), the triangle dead (the swap reverses it).
+            ([swap01(3)], [], 5),
+            # The 3-cycle acts freely on vertices and edges, so all 7 cells.
+            ([rotate012(3)], [], 7),
+            # H = G: one orbit per degree, all live.
+            ([rotate012(3)], [rotate012(3)], 3),
+            # S_3 over A_3: every edge orbit of S_3 is dead (the transposition of
+            # the edge's own endpoints reverses it), so only the vertex A_3-orbit
+            # sits in a live G-orbit.
+            ([swap01(3), rotate012(3)], [rotate012(3)], 1),
+        )
+        for gens_global, gens_local, want in cases:
             records_global = T.orbit_records(levels, gens_global, I)
             records_local = T.orbit_records(levels, gens_local, I)
-            self.assertGreaterEqual(
+            self.assertEqual(
                 T.check_inclusion_injective_on_orbit_cells(records_global,
-                                                           records_local), 0)
+                                                           records_local), want,
+                (gens_global, gens_local))
+
+    def test_inheritance_is_one_directional(self):
+        """A live ``H``-orbit may sit inside a dead ``G``-orbit, and that is fine.
+
+        With ``H`` trivial every cell is a live one-cell orbit while the
+        ``G``-orbits can be dead, so the lemma must not be read as an equivalence
+        and the check must not raise.
+        """
+
+        levels = edge_levels()
+        records_global = T.orbit_records(levels, [swap01(2)], I)
+        records_local = T.orbit_records(levels, [], I)
+        self.assertEqual(records_global[1]["live"], [])
+        self.assertEqual(len(records_local[1]["live"]), 1)
+        T.check_inclusion_injective_on_orbit_cells(records_global, records_local)
 
 
 def _permutations(n):
