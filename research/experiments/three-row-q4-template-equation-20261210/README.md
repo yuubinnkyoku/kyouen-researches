@@ -593,6 +593,29 @@
     2 点線形求解（全称）・V4b: a ∈ [−120,120] ブルートフォース
     交叉検査・V5: N(s) 公式・V6: 族側公式延長スパン 40..80
     （族 32・enrichment なし・総計 1312）。
+28. **m=33 重い δ₃ 完走・アメンド 8/9・K2081 予測すべて EXACT
+    （fast64・アメンド 40・2026-12-11）**: m=33 の完全計算
+    （N(33) = 20439 = 17184 (220) + 3255 (211)・pairsP =
+    39,540,249・2 独立 walk で W2/W3/uHisto/counter/pairsP
+    すべてバイト一致）: **d1 = 15069/21296**（アメンド 39 の
+    エイリアス真値と全桁一致）・d2 = 1398524229/5239156736・
+    **d3 = 21594714815/162413858816**・uHisto[5..8] =
+    [14020, 1507812, 18591345, 19427072]・perProfile 23 セル
+    完全。**アメンド 8（K2076 T6g）の m=33 予測がすべて EXACT
+    PASS**: T(1,2,2) = 4870（鏡映 T(2,2,1) = 4870）・
+    T(2,1,2) = 4280・C(33) = 214・contrib·m³ = 108·14020/1024
+    = **1478.671875**（予測 1478.672・T6g 軌跡 [26,10⁶] の
+    全区間最小値点が実測で確定）。**アメンド 9（K2076 T6h）の
+    スパン表公式 T(1,2,3)(m) = Σn(s)(m−s) の m > 26 初の重い
+    検証器交叉も EXACT PASS**: n(s) = {6:8, 7:4, 9:4, 15:4,
+    17:4, 18:12, 21:4} から T(1,2,3)(33) = 780 が 6 perm 軌道和
+    実測 36+84+270+270+84+36 = 780 と完全一致。**K2081 の
+    (1,3,3) 軌道和予測 2248414 も EXACT**（779077+690260+779077）。
+    定理 B の (0,3,3) 軌道 = 3·C(33,3) = 16368 ✓。大クラス実測
+    （(2,3,3) = 54621436・(3,2,3) = 54454610・(3,3,3) =
+    865454054・(2,2,3) = 1068798・(2,2,2) = 155350）は
+    K2076 アメンド 5 の m=32 拡張に 2 点目を提供。次の検証点は
+    m=34（スパン 33 流入・上昇転換予測 contrib·m³ = 1483.636）。
 
 ## ファイル
 
@@ -852,6 +875,13 @@
   チェックポイント CKPT/CKPT_EVERY/RESUME・進捗 PROGRESS 出力）。
 - `output/fast64_regression.log` — fast64 回帰ログ
   （m=4..12 は原本とバイト同一・m=13..18 は refd3 6 桁較正一致）。
+- `output/q4_delta3_fast64_33.log` — m=33 完走ログ
+  （fast64・2 独立 walk バイト一致・d1/d2/d3 厳密分数・
+  perProfile 23 セル・アメンド 8/9・K2081 予測照合 ALL EXACT・
+  主張 28・K2076 アメンド 13）。
+- `output/q4_delta3_fast64_33_ckpt.json` — m=33 final
+  checkpoint（W2[64]/W3[256]/uHisto[10]/counter/pairsP・
+  RESUME=1 後処理と独立検証の入力状態）。
 
 ## 再現手順
 
@@ -884,6 +914,7 @@ node scripts/construct_check.js output/classes_100.json 100 # 構成全単射
 python3 scripts/ie_tier_analysis.py            # IE 階層ブッキング検証（K2076）
 MMIN=31 MMAX=32 node scripts/verify_q4_delta3_fast.js # 重い δ₃（m=31..32 のみ有効・m ≥ 33 はアメンド 39 で無効）
 MMIN=33 MMAX=35 node scripts/verify_q4_delta3_fast64.js # 重い δ₃ 64 ビット版（m ≥ 33 は必ずこちら・CKPT 付き）
+MMIN=33 MMAX=33 CKPT=ckpt33 CKPT_EVERY=27 node scripts/verify_q4_delta3_fast64.js # m=33 完走例（CKPT=dir・中断時 RESUME=1 で再開・主張 28）
 MMIN=7 MMAX=26 node scripts/counter123.js        # (1,2,3) 検証（出版値・K2076 T6h）
 MMAX=20 node scripts/atomdump123.js              # (1,2,3) 原子ヒストグラム
 BMAX=3000 node scripts/comp0search.js             # comp0 Diophantine 探索
@@ -1436,3 +1467,29 @@ MMIN=4 MMAX=12 node scripts/verify_q4_delta3_fast64.js # fast64 回帰（原本�
   6 桁較正で全一致・m ≤ 64 で有効。K2076 item に T6k として
   エピステミック状態を追記。再現手順の m ≥ 33 は fast64 に
   切り替え。
+
+- アメンド 40（K2076 アメンド 13・verify_q4_delta3_fast64.js）:
+  **m=33 完走・全予測 EXACT PASS**。主張 28 を追加。fast64
+  （sha 994a2588）で m=33 の重い δ₃ を完全計算: N(33) = 20439・
+  pairsP = 39,540,249・d1 = 15069/21296・d2 = 1398524229/5239156736・
+  d3 = 21594714815/162413858816・uHisto[5..8] = [14020, 1507812,
+  18591345, 19427072]・perProfile 23 セル。fresh run は walk 完了
+  後の最終行印字前に環境リセットで死亡したが final checkpoint
+  （nextI = N）が残存し、RESUME=1 後処理で完全結果を取得。
+  並走レーン ckpt（nextI = 10880）継承の第 2 walk が完走し
+  **W2/W3/uHisto/counter/pairsP すべてバイト一致で二重機械
+  検証**。照合（すべて EXACT）: アメンド 8 予測 T(1,2,2) = 4870・
+  T(2,1,2) = 4280・C = 214・contrib·m³ = 1478.671875（予測
+  1478.672・T6g 軌跡の全区間最小値点確定）・アメンド 9 スパン表
+  T(1,2,3)(33) = 780（6 perm 軌道和 36+84+270+270+84+36）・
+  K2081 (1,3,3) 軌道和 2248414（779077+690260+779077）・
+  定理 B (0,3,3) = 3·C(33,3) = 16368。output/q4_delta3_fast64_33.log
+  + output/q4_delta3_fast64_33_ckpt.json を追加・再現手順に
+  m=33 CKPT 例を追記。K2076 item アメンド 13（T6l）・K2081 item
+  交叉検証 EXACT を反映。m=34（スパン 33 流入・上昇転換予測
+  contrib·m³ = 1483.636・T(1,2,2) = 5200・T(2,1,2) = 4560・
+  C = 228・T(1,2,3)(34) = 820・K2081 (1,3,3) = 2472848）が
+  次の検証点。11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS
+  裁定は chain owner 専限・check.py/build.py 未実行（repo
+  checkout なし・慣例開示）・パソコン到達不可（scheduled
+  task 実行）。

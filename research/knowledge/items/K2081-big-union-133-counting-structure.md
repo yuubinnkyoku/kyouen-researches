@@ -4,7 +4,7 @@ kind: proposition
 date: 2026-12-10
 experiment: research/experiments/three-row-q4-template-equation-20261210/
 topics: [rectangles, generalization, q4, asymptotics, counting-structure, verification, integer-theory]
-aliases: [big-union 133 counting structure, counter133, staircase decomposition T=sum (m-s)A(s), A(s)=Delta^2 T, dense span support vs sparse geometric families, translation classes n=m-span, perU 7 values, rigid comp2 single-triple classes, 220-match signature 9 types, 3-system circle equations constant -2, not a quasi-polynomial, contrib*m^4 trajectory to m=38, big-class m^-3 component consistent with zero, 108*kappa3 ~ 8130, K2076 next-task 2 first target]
+aliases: [big-union 133 counting structure, counter133, staircase decomposition T=sum (m-s)A(s), A(s)=Delta^2 T, dense span support vs sparse geometric families, translation classes n=m-span, perU 7 values, rigid comp2 single-triple classes, 220-match signature 9 types, 3-system circle equations constant -2, not a quasi-polynomial, contrib*m^4 trajectory to m=38, big-class m^-3 component consistent with zero, 108*kappa3 ~ 8130, K2076 next-task 2 first target, m=33 cross-check exact 2248414 double-sourced]
 relations:
 - type: extends
   target: K2076
@@ -109,9 +109,11 @@ artifacts:
 - ドライバー完備性と comp3 不可能性は紙証明レベルの全称
   議論（counter123.js スキーマと同一）+ 全 m 機械確認。
   全称定理としての主張は紙証明レベルと明示的に区別。
-- m=27..31・33..38 の T 値は単一ソース（内部整合のみ）。
-  重い δ₃ 検証器 m=33..35 の perProfile との交叉検証は
-  次課題（予測値を供給済み: 2248414・2472848・2708776）。
+- m=27..31・34..38 の T 値は単一ソース（内部整合のみ）。
+  **m=33 は重い δ₃ 検証器（fast64）perProfile との交叉検証
+  EXACT PASS で二重ソース化**（軌道和 779077+690260+779077 =
+  2248414・2 独立 walk バイト一致・2026-12-11・K2076 アメンド 13）。
+  残る交叉検証は m=34..35（予測値を供給済み: 2472848・2708776）。
 - 準多項式否定は m=4..26 の有限厳密結果（高次数・長周期
   への外挿は構造的証拠どまり・全称主張しない）。
 - A(s) = Θ(s)・contrib·m⁴ ~8130 収束・κ₄((1,3,3)) ≈ 0・
@@ -129,8 +131,9 @@ artifacts:
    {0,1,s}|{u,u+1,s−u}|{t} の (u,t) 整数条件の完全決定と
    毎スパン計数公式。A(s) の線形係数 a の解析的評価
    （K2073-K2075 密度定数手法の第 4 適用）につながる。
-2. 重い δ₃ 検証器 m=33..35 の perProfile が取れ次第、
-   T(33..35) = 2248414/2472848/2708776 を交叉検証。
+2. 重い δ₃ 検証器（fast64）の perProfile が取れ次第、
+   T(34..35) = 2472848/2708776 を交叉検証
+   （m=33 = 2248414 は完了・EXACT PASS・二重ソース化）。
 3. (2,2,3)（|u| = 7・もう一方の 7 点クラス）への同一
    スキーマの適用: 211 ペアは 3 点行または 2 点行
    （ドライバー 4 分岐）・220 は 3 行ペアすべて。

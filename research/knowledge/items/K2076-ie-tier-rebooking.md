@@ -4,7 +4,7 @@ kind: proposition
 date: 2026-12-10
 experiment: research/experiments/three-row-q4-template-equation-20261210/
 topics: [rectangles, generalization, q4, asymptotics, inclusion-exclusion, verification, erratum, integer-theory]
-aliases: [IE tier rebooking, delta3 tier structure, t-block weight 108/m^5, second tier 1666.96, third tier 80572, turnaround m*=77-82, (0,3,3) exact 18/m^3, big-union classes 59200/m^4, profile classes |u|=5..9, erratum K2071 weight, erratum K2074/K2075 tier constant, (1,2,3) m^-4 tier ~90/m^4 amend, big-class m^-3 tightened 0..350 (m=32), count-side 2-term fits, m=32 extension C1x/C2x, t-block 1667 confirmed at m=32, t-block trajectory 2160(A+C)/(m-1)^2, upturn at m=34 span-33 inflow, A/m^2 -> beta/2, C-side slower convergence, trajectory to m=10^6 gap 0.04, k-table s(k)=hD[k], T6g, (1,2,3) comp1 exactness theorem, counter123 4-branch driver, per-U triple = 1, T(1,2,3) = sum n(s)(m-s), (1,2,3) span table m<=26, T6h, (1,2,3) 3-system Diophantine characterization, system III = template surface, span inflow 47/51/54, next inflow 102/123, T6i, divisor parametrization, 8 infinite families A-H, span table m<=30000, sys2 spans subset of sys1, T6j]
+aliases: [IE tier rebooking, delta3 tier structure, t-block weight 108/m^5, second tier 1666.96, third tier 80572, turnaround m*=77-82, (0,3,3) exact 18/m^3, big-union classes 59200/m^4, profile classes |u|=5..9, erratum K2071 weight, erratum K2074/K2075 tier constant, (1,2,3) m^-4 tier ~90/m^4 amend, big-class m^-3 tightened 0..350 (m=32), count-side 2-term fits, m=32 extension C1x/C2x, t-block 1667 confirmed at m=32, t-block trajectory 2160(A+C)/(m-1)^2, upturn at m=34 span-33 inflow, A/m^2 -> beta/2, C-side slower convergence, trajectory to m=10^6 gap 0.04, k-table s(k)=hD[k], T6g, (1,2,3) comp1 exactness theorem, counter123 4-branch driver, per-U triple = 1, T(1,2,3) = sum n(s)(m-s), (1,2,3) span table m<=26, T6h, (1,2,3) 3-system Diophantine characterization, system III = template surface, span inflow 47/51/54, next inflow 102/123, T6i, divisor parametrization, 8 infinite families A-H, span table m<=30000, sys2 spans subset of sys1, T6j, m=33 fast64 completion (amend 13/T6l), amend 8 m=33 predictions exact, (1,2,3) span-table cross at m=33 T=780, amend 39 alias erratum, m>=33 fast64 only, contrib*m^3 trajectory minimum 1478.671875 at m=33]
 relations:
 - type: extends
   target: K2066
@@ -459,6 +459,37 @@ K2066 の weight-assembly 恒等式と完全プロファイルデータ（m=4..2
     **セッションログ追記 12 の「MMIN=33 MMAX=35 で再開」という
     運用指示は fast64 を使わない限り誤り**（並走レーンへの注意）。
 
+13. **T6l（m=33 完走・アメンド 8/9 予測全 EXACT・fast64・
+    2026-12-11 未明）**: fast64 による m=33 の完全計算
+    （N(33) = 20439 = 17184 (220) + 3255 (211)・
+    pairsP = 39,540,249・2 独立 walk で W2[64]/W3[256]/
+    uHisto[10]/counter/pairsP すべてバイト一致・二重機械検証）:
+    **d1 = 15069/21296**（アメンド 12 のエイリアス真値と全桁一致）・
+    d2 = 1398524229/5239156736・**d3 = 21594714815/162413858816**・
+    uHisto[5..8] = [14020, 1507812, 18591345, 19427072]・
+    perProfile 23 セル完全（kit output/q4_delta3_fast64_33.log・
+    final checkpoint 同梱）。**アメンド 8 の m=33 予測がすべて
+    EXACT PASS**: T(1,2,2) = 4870（鏡映 T(2,2,1) = 4870）・
+    T(2,1,2) = 4280・C(33) = 4280/20 = 214・contrib·m³ =
+    108·uHisto[5]/(m−1)² = 108·14020/1024 = **1478.671875**
+    （予測 1478.672・T6g 軌跡 [26,10⁶] の全区間最小値点が
+    実測で確定・1486.080(26) → 1478.959(32) → 1478.672(33) の
+    下降継続を確認）。**アメンド 9 のスパン表公式
+    T(1,2,3)(m) = Σn(s)(m−s) の m > 26 初の重い検証器交叉も
+    EXACT PASS**: n(s) = {6:8, 7:4, 9:4, 15:4, 17:4, 18:12, 21:4}
+    （counter123 m=7..26 実測から再抽出・出版スパン表
+    {6,7,9,15,17,18,21} と一致）から T(1,2,3)(33) =
+    Σn(s)(33−s) = 780 が 6 perm 軌道和実測 36+84+270+270+84+36
+    = 780 と完全一致。**K2081 の (1,3,3) 軌道和予測 2248414 も
+    EXACT**（779077+690260+779077・K2081 側は m=33 が二重
+    ソース化）。定理 B の (0,3,3) 軌道 = 3·C(33,3) = 16368 ✓。
+    大クラス実測 ((2,3,3) = 54621436・(3,2,3) = 54454610・
+    (3,3,3) = 865454054・(2,2,3) = 1068798・(2,2,2) = 155350) は
+    アメンド 5 の m=32 拡張に 2 点目を提供。次の検証点は m=34
+    （スパン 33 流入: 予測 T(1,2,2) = 5200・T(2,1,2) = 4560・
+    C = 228・T(1,2,3)(34) = 820・contrib·m³ = 1483.636 への
+    +4.96 上昇転換・K2081 予測 2472848）。
+
 ## エピステミック状態
 
 - C1/C2/C3 は厳密機械検証（K2066 の既出版恒等式・定理の再確認）。
@@ -509,7 +540,8 @@ K2066 の weight-assembly 恒等式と完全プロファイルデータ（m=4..2
 - 密度定数 c・β・45ln2/(8π) は K2073/K2074/K2075 の出版予想
   （強い数値検証付き・全称定理ではない）。
 - m⁻³/m⁻⁴ 係数の確定値・m\* ≈ 77-82 は予測であり全称主張しない。
-  重い δ₃ 検証器 m=33..35（実行中）でフィットの拡張検証が可能。
+  重い δ₃ 検証器は m=33 完走（T6l）・m=34..35 でフィットの
+  拡張検証が可能。
 - 11×11 空盤は UNKNOWN のまま・verdicts 不消費・WIN/LOSS 裁定は
   chain owner 専限・check.py/build.py 未実行（repo checkout なし・
   慣例開示）・パソコン到達不可（scheduled task 実行）。
@@ -517,23 +549,35 @@ K2066 の weight-assembly 恒等式と完全プロファイルデータ（m=4..2
 - T6k（アメンド 12）: 検証器エラッタムは機械実証済み（m=33 の
   d1 厳密分数の背反・m=32 対照一致・m ≤ 32 出版値は無影響）。
   m ≥ 33 の δ₃ 検証は fast64（64 ビットマスク）でのみ有効。
+- T6l（アメンド 13）: m=33 の重い δ₃ は 2 独立 walk のバイト一致で
+  完全機械検証（有限確定値）。アメンド 8 の m=33 予測
+  （T(1,2,2)/T(2,1,2)/C/contrib·m³）・アメンド 9 スパン表公式
+  （T(1,2,3) 軌道和）・K2081 (1,3,3) 軌道和はすべて EXACT PASS
+  （出版済み表・構造カウンターとの交叉検証・表自体の全称部分は
+  旧来のエピステミック状態を継承）。大クラスの m⁻³ 成分と κ₄ の
+  絞りは m=32..33 の 2 点では未確定（m=34..35 で拡張）。
 
 ## 次の課題
 
-1. 重い δ₃ 検証器 m=33..35（実行中・並走レーンとの交叉検証は
-   K2070 次課題 4/K2075 由来）の perProfile が取れ次第、
-   計数側・寄与側フィットをさらに拡張して大クラスの m⁻³ 成分
+1. 重い δ₃ 検証器 m=34..35（m=33 は完走・アメンド 13 で
+   アメンド 8/9・K2081 予測すべて EXACT・m=34 はスパン 33 流入に
+   よる contrib·m³ 上昇転換予測 1483.636 の検証点・予測
+   T(1,2,2) = 5200・T(2,1,2) = 4560・C = 228・T(1,2,3)(34) = 820・
+   K2081 (1,3,3) = 2472848）の perProfile が取れ次第、計数側・
+   寄与側フィットをさらに拡張して大クラスの m⁻³ 成分
    （現状 ~0..350）と κ₄（現状 80000-91000）を絞る。
-   m=32 分は完了（アメンド 5・階層フィットへの利用は本項の新規用途）。
+   m=32 分は完了（アメンド 5）・m=33 分は完了（アメンド 13・
+   2 独立 walk バイト一致・kit に完走ログと ckpt を出版）。
 2. 大ユニオン 4 クラスの計数構造の特徴付け: T(v) の
    Θ(m^{|u|−3}) 成分（計数側フィットの a）の構造的起源・
    テンプレート方程式族・曲面族への帰属。m⁻⁴ 係数 ~59200 の
    解析的評価の可能性（K2073-K2075 の密度定数手法の第 4 適用）。
 3. ~~(1,2,2) contrib·m³ の収束監視~~（→ アメンド 8 で解決: m=34
    （スパン 33 流入）で上昇転換・m ≤ 10⁶ で 1666.921 @10⁶ まで
-   収束し限界 1666.9614 との差 0.04。残る監視は m > 10⁶ の軌跡と
-   重い検証器 m=33..35 の perProfile による直接照合（予測は
-   アメンド 8 に供給済み））。
+   収束し限界 1666.9614 との差 0.04。m=33 の重い検証器直接照合は
+   EXACT（アメンド 13・1478.671875 = 予測 1478.672）。残る監視は
+   m=34..35 の直接照合（スパン 33 流入の +4.96 上昇予測）と
+   m > 10⁶ の軌跡）。
 4. m\* ≈ 77-82 予測の検証: δ₃·m³ の m 依存の転反点の実測
    （κ₄ の確定とセット・m=33..35 のデータ点が最初の検証チャンス）。
 5. ~~(1,2,3) のスパン表の完成~~（→ アメンド 9・10 で解決: comp1 厳密性
