@@ -1,0 +1,51 @@
+   doily/delta/G widest=1 build=0.0s
+   doily/delta/Sylow2 widest=4 build=0.0s
+   doily/M/G widest=1 build=0.0s
+   doily/M/Sylow2 widest=4 build=0.0s
+-- doily 0.1s
+   GQ(2,4)/delta/G widest=1 build=0.0s
+   GQ(2,4)/delta/Sylow2 widest=4 build=0.0s
+   GQ(2,4)/M/G widest=1 build=0.0s
+   GQ(2,4)/M/Sylow2 widest=4 build=0.0s
+-- GQ(2,4) 29.6s
+   W(3,3)/delta/G widest=2 build=3.3s
+   W(3,3)/delta/Sylow2 widest=216 build=1.9s
+   W(3,3)/M/G widest=2 build=4.1s
+   W(3,3)/M/Sylow2 widest=216 build=1.6s
+-- W(3,3) 62.4s
+   H(3,4)/delta/G widest=3 build=7.0s
+   H(3,4)/delta/Sylow2 widest=282 build=3.9s
+   H(3,4)/M/G widest=2 build=4.0s
+   H(3,4)/M/Sylow2 widest=192 build=2.8s
+-- H(3,4) 144.0s
+{
+ "bound_matches": 90,
+ "bound_tests": 90,
+ "dead_matches": 108,
+ "dead_tests": 108,
+ "degrees": 108,
+ "degrees_where_live_splits": 80,
+ "degrees_with_four_torsion": 2,
+ "degrees_with_integral": 90,
+ "f2_matches": 108,
+ "f2_tests": 108,
+ "live_matches": 108,
+ "live_tests": 108,
+ "no_four_matches": 80,
+ "no_four_tests": 80,
+ "odd_matches": 90,
+ "odd_tests": 90,
+ "order_matches": 90,
+ "order_tests": 90,
+ "rank_matches": 90,
+ "rank_tests": 90,
+ "rows": 32,
+ "rows_integral_known": 14,
+ "rows_skipped": 0,
+ "rows_vacuous": 16,
+ "rows_with_dead_orbits": 16,
+ "split_matches": 80,
+ "split_tests": 80
+}
+census rows 2
+digest 63aa50e09b6202129d6e2d974875bdff997c1b226916421a8695c91bdf84e489 144.0s
