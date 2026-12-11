@@ -69,8 +69,11 @@ content on 12 rows and `E B + B A = 0` on at most 10.
 The ranks agree everywhere; the *torsion* agrees nowhere in particular. `doily/M` under
 Sylow 3 has **no dead orbit at all**, so `D = 0` and `C_H = L` exactly, and yet
 `H_*(C_H)` is torsion-free while `H_*(C^H)` carries a `Z/3`. `W(3,3)/M` under Sylow 3 is
-likewise dead-free with `7 × Z/3` on the coinvariant side against `Z/9 ⊕ 7 × Z/3` on the
-invariant side.
+likewise dead-free, and there both halves carry `Z/9 ⊕ 7 × Z/3` — in degrees 2, 4, 5 on
+the coinvariant side against 0, 1, 2, 3 on the invariant side. This paragraph originally
+claimed the invariant side had an extra `Z/9`; round 89 recomputed `H_*(C_H)` integrally
+and found the two multisets equal, so that row differs only in placement and is the one
+row of the grid where that happens. Use the doily row above for the point being made.
 
 So the invariant and coinvariant complexes have genuinely different integral torsion and
 the dead orbits are **not** the explanation. What the dead orbits do explain is the
