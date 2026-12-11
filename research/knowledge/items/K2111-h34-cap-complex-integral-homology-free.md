@@ -1,5 +1,5 @@
 ---
-id: K2105
+id: K2111
 title: "H(3,4) の最大 cap 複体 M の整数ホモロジーは H_3 = Z^1796 のみ、cap 複体 Δ は H_4 = Z^387・H_5 = Z^24・H_6 = Z で、どちらも torsion は無い。8 複体すべてが 2 つのスケジュールのどちらでも最小複体まで崩壊し、Smith 標準形を一度も使わない"
 kind: computation
 status: computed
@@ -16,7 +16,7 @@ relations:
   target: K2094
   note: "K2094 は 6 複体（doily・GQ(2,4)・W(3,3) の Δ と M）を Morse 圧縮 + SNF で整数係数に対角化し torsion 無しとした。本項は同じ 6 行を別方式で再現したうえで、SNF の予算で落としていた H(3,4) の 2 行を埋める。6 行の一致は実行時に K2094 の artifact と照合している"
 - type: depends_on
-  target: K2104
+  target: K2110
   note: "単位ピボット崩壊と『零微分 survivor は torsion なし』の系。本項の主張はその系の適用結果で、数値自体は有限計算"
 - type: depends_on
   target: K1900
@@ -45,7 +45,7 @@ artifacts:
 ## 設定
 
 `M` を最大 cap 複体、`Δ` を cap 複体とする（K1899）。盤は doily・GQ(2,4)・W(3,3)・H(3,4)。
-本項は K2104 の単位ピボット崩壊を 8 複体に適用し、残った微分が零になることを確かめる。
+本項は K2110 の単位ピボット崩壊を 8 複体に適用し、残った微分が零になることを確かめる。
 
 ## 結果
 

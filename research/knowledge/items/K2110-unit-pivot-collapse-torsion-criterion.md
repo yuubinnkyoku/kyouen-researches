@@ -1,5 +1,5 @@
 ---
-id: K2104
+id: K2110
 title: "鎖複体の単位ピボット崩壊 — 境界行列の ±1 成分はいつでも消せて、全セルを吸収した残りが零微分なら H_p = Z^{c_p} で torsion は無い。証明書の探索も経路重みも Smith 標準形も要らない"
 kind: method
 status: active
