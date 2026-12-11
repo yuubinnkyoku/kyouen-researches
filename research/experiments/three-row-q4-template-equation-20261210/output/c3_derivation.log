@@ -1,0 +1,37 @@
+# c3_derivation.js  (K2085: derivation of the C3 n-first Mertens law)
+# law: P(elig|cof at v) ~ C3 * ((2-v) ln X)^(-1/2),  w = X^(2-v)
+# --- per-bin P(elig|cof at v): prediction S_N(w)/S_D(w) vs measured (X=1e6):
+  v=1.32 w=12022 P_pred=0.2053 P_meas=0.1984 ratio=1.0348
+  v=1.34 w=9120 P_pred=0.2087 P_meas=0.2046 ratio=1.0200
+  v=1.36 w=6918 P_pred=0.2146 P_meas=0.2131 ratio=1.0072
+  v=1.38 w=5248 P_pred=0.2199 P_meas=0.2069 ratio=1.0627
+  v=1.40 w=3981 P_pred=0.2230 P_meas=0.2145 ratio=1.0396
+  v=1.42 w=3019 P_pred=0.2309 P_meas=0.2185 ratio=1.0567
+  v=1.44 w=2290 P_pred=0.2342 P_meas=0.2169 ratio=1.0798
+  v=1.46 w=1737 P_pred=0.2427 P_meas=0.2372 ratio=1.0232
+  v=1.48 w=1318 P_pred=0.2524 P_meas=0.2429 ratio=1.0391
+  v=1.50 w=999 P_pred=0.2541 P_meas=0.2417 ratio=1.0511
+  v=1.52 w=758 P_pred=0.2689 P_meas=0.2445 ratio=1.0997
+  v=1.54 w=575 P_pred=0.2671 P_meas=0.2558 ratio=1.0442
+  v=1.56 w=436 P_pred=0.2835 P_meas=0.2674 ratio=1.0602
+  v=1.58 w=331 P_pred=0.3058 P_meas=0.2792 ratio=1.0954
+  v=1.60 w=251 P_pred=0.2965 P_meas=0.3045 ratio=0.9738
+  v=1.62 w=190 P_pred=0.3279 P_meas=0.3345 ratio=0.9802
+  v=1.64 w=144 P_pred=0.3185 P_meas=0.3257 ratio=0.9779
+  v=1.66 w=109 P_pred=0.3323 P_meas=0.3441 ratio=0.9657
+  v=1.68 w=83 P_pred=0.3716 P_meas=0.2992 ratio=1.2419
+  v=1.70 w=63 P_pred=0.3519 P_meas=0.2997 ratio=1.1743
+  v=1.72 w=47 P_pred=0.4155 P_meas=0.3316 ratio=1.2531
+  v=1.74 w=36 P_pred=0.4360 P_meas=0.3575 ratio=1.2197
+# mean ratio pred/meas: all bins = 1.0682, smooth regime v<=1.66 = 1.0340
+# --- C3(LS) of the finite-w prediction vs measured (branch_audit.log):
+  X=30000 C3_pred=0.7218  C3_meas=0.6750  ratio=1.0694
+  X=100000 C3_pred=0.7314  C3_meas=0.6679  ratio=1.0950
+  X=300000 C3_pred=0.7068  C3_meas=0.6685  ratio=1.0573
+  X=1000000 C3_pred=0.7027  C3_meas=0.6726  ratio=1.0448
+# --- asymptotic C3 = C_N/C_F via Euler products:
+  M_18 = 0.752664  M_QR = 0.957858  (sieve 1e7, 1/ln extrap)
+  C_F = 1.248247  C_N = 0.878181
+  C3_theory = C_N/C_F = 0.703531
+  measured C3 (X=1e6) = 0.6726 -> ratio theory/measured = 1.0460
+# epistemic: finite sums exact for m<=1e6; asymptotics heuristic (Selberg-Delange level, not a theorem); measured values are exact complete enumerations.

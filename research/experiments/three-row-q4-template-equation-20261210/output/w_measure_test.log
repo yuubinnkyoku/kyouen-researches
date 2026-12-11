@@ -1,0 +1,173 @@
+# w_measure_test.js X=100000  (cofactor branch, empirical W(m') per v-bin)
+# candidates: A=m^(-1/2)  B=2^w m^(-1/2)  C=2^w m^(-1/2) prod(l-1)/(l-2)  D=2^w/m
+  bin 8 (v~1.17, pairs=1101, P(elig|v)_emp=0.2107)
+    m'=3 emp=16 emp/W(1)=1.600  predA=0.577 predB=1.155 predC=2.309 predD=0.667
+    m'=51 emp=15 emp/W(1)=1.500  predA=0.140 predB=0.560 predC=1.195 predD=0.078
+    m'=9 emp=13 emp/W(1)=1.300  predA=0.333 predB=0.667 predC=1.333 predD=0.222
+    m'=33 emp=13 emp/W(1)=1.300  predA=0.174 predB=0.696 predC=1.547 predD=0.121
+    m'=1 emp=10 emp/W(1)=1.000  predA=1.000 predB=1.000 predC=1.000 predD=1.000
+    m'=129 emp=9 emp/W(1)=0.900  predA=0.088 predB=0.352 predC=0.722 predD=0.031
+    m'=627 emp=9 emp/W(1)=0.900  predA=0.040 predB=0.319 predC=0.752 predD=0.013
+    m'=57 emp=8 emp/W(1)=0.800  predA=0.132 predB=0.530 predC=1.122 predD=0.070
+    m'=123 emp=8 emp/W(1)=0.800  predA=0.090 predB=0.361 predC=0.740 predD=0.033
+    m'=969 emp=8 emp/W(1)=0.800  predA=0.032 predB=0.257 predC=0.581 predD=0.008
+    L1/total m'<=200: A=1.590 B=1.749 C=1.727 D=1.616
+  bin 12 (v~1.25, pairs=1019, P(elig|v)_emp=0.2287)
+    m'=3 emp=27 emp/W(1)=2.077  predA=0.577 predB=1.155 predC=2.309 predD=0.667
+    m'=33 emp=20 emp/W(1)=1.538  predA=0.174 predB=0.696 predC=1.547 predD=0.121
+    m'=9 emp=17 emp/W(1)=1.308  predA=0.333 predB=0.667 predC=1.333 predD=0.222
+    m'=51 emp=17 emp/W(1)=1.308  predA=0.140 predB=0.560 predC=1.195 predD=0.078
+    m'=99 emp=14 emp/W(1)=1.077  predA=0.101 predB=0.402 predC=0.893 predD=0.040
+    m'=1 emp=13 emp/W(1)=1.000  predA=1.000 predB=1.000 predC=1.000 predD=1.000
+    m'=57 emp=12 emp/W(1)=0.923  predA=0.132 predB=0.530 predC=1.122 predD=0.070
+    m'=129 emp=10 emp/W(1)=0.769  predA=0.088 predB=0.352 predC=0.722 predD=0.031
+    m'=339 emp=10 emp/W(1)=0.769  predA=0.054 predB=0.217 predC=0.438 predD=0.012
+    m'=123 emp=9 emp/W(1)=0.692  predA=0.090 predB=0.361 predC=0.740 predD=0.033
+    L1/total m'<=200: A=1.570 B=1.738 C=1.719 D=1.624
+  bin 16 (v~1.33, pairs=933, P(elig|v)_emp=0.2058)
+    m'=3 emp=49 emp/W(1)=2.722  predA=0.577 predB=1.155 predC=2.309 predD=0.667
+    m'=9 emp=28 emp/W(1)=1.556  predA=0.333 predB=0.667 predC=1.333 predD=0.222
+    m'=33 emp=26 emp/W(1)=1.444  predA=0.174 predB=0.696 predC=1.547 predD=0.121
+    m'=57 emp=24 emp/W(1)=1.333  predA=0.132 predB=0.530 predC=1.122 predD=0.070
+    m'=51 emp=23 emp/W(1)=1.278  predA=0.140 predB=0.560 predC=1.195 predD=0.078
+    m'=1 emp=18 emp/W(1)=1.000  predA=1.000 predB=1.000 predC=1.000 predD=1.000
+    m'=11 emp=17 emp/W(1)=0.944  predA=0.302 predB=0.603 predC=0.670 predD=0.182
+    m'=99 emp=16 emp/W(1)=0.889  predA=0.101 predB=0.402 predC=0.893 predD=0.040
+    m'=129 emp=16 emp/W(1)=0.889  predA=0.088 predB=0.352 predC=0.722 predD=0.031
+    m'=201 emp=15 emp/W(1)=0.833  predA=0.071 predB=0.282 predC=0.573 predD=0.020
+    L1/total m'<=200: A=1.576 B=1.741 C=1.721 D=1.629
+  bin 20 (v~1.41, pairs=887, P(elig|v)_emp=0.2537)
+    m'=3 emp=62 emp/W(1)=2.214  predA=0.577 predB=1.155 predC=2.309 predD=0.667
+    m'=33 emp=49 emp/W(1)=1.750  predA=0.174 predB=0.696 predC=1.547 predD=0.121
+    m'=57 emp=40 emp/W(1)=1.429  predA=0.132 predB=0.530 predC=1.122 predD=0.070
+    m'=9 emp=38 emp/W(1)=1.357  predA=0.333 predB=0.667 predC=1.333 predD=0.222
+    m'=51 emp=29 emp/W(1)=1.036  predA=0.140 predB=0.560 predC=1.195 predD=0.078
+    m'=1 emp=28 emp/W(1)=1.000  predA=1.000 predB=1.000 predC=1.000 predD=1.000
+    m'=99 emp=23 emp/W(1)=0.821  predA=0.101 predB=0.402 predC=0.893 predD=0.040
+    m'=11 emp=22 emp/W(1)=0.786  predA=0.302 predB=0.603 predC=0.670 predD=0.182
+    m'=27 emp=18 emp/W(1)=0.643  predA=0.192 predB=0.385 predC=0.770 predD=0.074
+    m'=81 emp=17 emp/W(1)=0.607  predA=0.111 predB=0.222 predC=0.444 predD=0.025
+    L1/total m'<=200: A=1.574 B=1.738 C=1.719 D=1.613
+  bin 24 (v~1.49, pairs=807, P(elig|v)_emp=0.2652)
+    m'=3 emp=98 emp/W(1)=2.450  predA=0.577 predB=1.155 predC=2.309 predD=0.667
+    m'=33 emp=74 emp/W(1)=1.850  predA=0.174 predB=0.696 predC=1.547 predD=0.121
+    m'=9 emp=56 emp/W(1)=1.400  predA=0.333 predB=0.667 predC=1.333 predD=0.222
+    m'=1 emp=40 emp/W(1)=1.000  predA=1.000 predB=1.000 predC=1.000 predD=1.000
+    m'=57 emp=29 emp/W(1)=0.725  predA=0.132 predB=0.530 predC=1.122 predD=0.070
+    m'=19 emp=27 emp/W(1)=0.675  predA=0.229 predB=0.459 predC=0.486 predD=0.105
+    m'=11 emp=26 emp/W(1)=0.650  predA=0.302 predB=0.603 predC=0.670 predD=0.182
+    m'=51 emp=26 emp/W(1)=0.650  predA=0.140 predB=0.560 predC=1.195 predD=0.078
+    m'=27 emp=25 emp/W(1)=0.625  predA=0.192 predB=0.385 predC=0.770 predD=0.074
+    m'=17 emp=22 emp/W(1)=0.550  predA=0.243 predB=0.485 predC=0.517 predD=0.118
+    L1/total m'<=200: A=1.572 B=1.738 C=1.719 D=1.603
+  bin 28 (v~1.57, pairs=790, P(elig|v)_emp=0.3241)
+    m'=3 emp=155 emp/W(1)=2.385  predA=0.577 predB=1.155 predC=2.309 predD=0.667
+    m'=9 emp=86 emp/W(1)=1.323  predA=0.333 predB=0.667 predC=1.333 predD=0.222
+    m'=1 emp=65 emp/W(1)=1.000  predA=1.000 predB=1.000 predC=1.000 predD=1.000
+    m'=33 emp=63 emp/W(1)=0.969  predA=0.174 predB=0.696 predC=1.547 predD=0.121
+    m'=11 emp=48 emp/W(1)=0.738  predA=0.302 predB=0.603 predC=0.670 predD=0.182
+    m'=51 emp=45 emp/W(1)=0.692  predA=0.140 predB=0.560 predC=1.195 predD=0.078
+    m'=57 emp=35 emp/W(1)=0.538  predA=0.132 predB=0.530 predC=1.122 predD=0.070
+    m'=99 emp=35 emp/W(1)=0.538  predA=0.101 predB=0.402 predC=0.893 predD=0.040
+    m'=27 emp=33 emp/W(1)=0.508  predA=0.192 predB=0.385 predC=0.770 predD=0.074
+    m'=17 emp=24 emp/W(1)=0.369  predA=0.243 predB=0.485 predC=0.517 predD=0.118
+    L1/total m'<=200: A=1.603 B=1.766 C=1.748 D=1.615
+  bin 32 (v~1.65, pairs=815, P(elig|v)_emp=0.2871)
+    m'=3 emp=232 emp/W(1)=2.275  predA=0.577 predB=1.155 predC=2.309 predD=0.667
+    m'=1 emp=102 emp/W(1)=1.000  predA=1.000 predB=1.000 predC=1.000 predD=1.000
+    m'=33 emp=94 emp/W(1)=0.922  predA=0.174 predB=0.696 predC=1.547 predD=0.121
+    m'=9 emp=83 emp/W(1)=0.814  predA=0.333 predB=0.667 predC=1.333 predD=0.222
+    m'=51 emp=76 emp/W(1)=0.745  predA=0.140 predB=0.560 predC=1.195 predD=0.078
+    m'=27 emp=48 emp/W(1)=0.471  predA=0.192 predB=0.385 predC=0.770 predD=0.074
+    m'=11 emp=45 emp/W(1)=0.441  predA=0.302 predB=0.603 predC=0.670 predD=0.182
+    m'=57 emp=35 emp/W(1)=0.343  predA=0.132 predB=0.530 predC=1.122 predD=0.070
+    m'=17 emp=32 emp/W(1)=0.314  predA=0.243 predB=0.485 predC=0.517 predD=0.118
+    m'=19 emp=25 emp/W(1)=0.245  predA=0.229 predB=0.459 predC=0.486 predD=0.105
+    L1/total m'<=200: A=1.720 B=1.846 C=1.830 D=1.661
+
+# w_measure_test.js X=300000  (cofactor branch, empirical W(m') per v-bin)
+# candidates: A=m^(-1/2)  B=2^w m^(-1/2)  C=2^w m^(-1/2) prod(l-1)/(l-2)  D=2^w/m
+  bin 8 (v~1.17, pairs=2523, P(elig|v)_emp=0.1919)
+    m'=3 emp=52 emp/W(1)=2.737  predA=0.577 predB=1.155 predC=2.309 predD=0.667
+    m'=9 emp=24 emp/W(1)=1.263  predA=0.333 predB=0.667 predC=1.333 predD=0.222
+    m'=33 emp=24 emp/W(1)=1.263  predA=0.174 predB=0.696 predC=1.547 predD=0.121
+    m'=51 emp=23 emp/W(1)=1.211  predA=0.140 predB=0.560 predC=1.195 predD=0.078
+    m'=57 emp=23 emp/W(1)=1.211  predA=0.132 predB=0.530 predC=1.122 predD=0.070
+    m'=1 emp=19 emp/W(1)=1.000  predA=1.000 predB=1.000 predC=1.000 predD=1.000
+    m'=11 emp=18 emp/W(1)=0.947  predA=0.302 predB=0.603 predC=0.670 predD=0.182
+    m'=153 emp=16 emp/W(1)=0.842  predA=0.081 predB=0.323 predC=0.690 predD=0.026
+    m'=171 emp=14 emp/W(1)=0.737  predA=0.076 predB=0.306 predC=0.648 predD=0.023
+    m'=177 emp=14 emp/W(1)=0.737  predA=0.075 predB=0.301 predC=0.612 predD=0.023
+    L1/total m'<=200: A=1.570 B=1.738 C=1.719 D=1.622
+  bin 12 (v~1.25, pairs=2990, P(elig|v)_emp=0.1977)
+    m'=3 emp=60 emp/W(1)=2.222  predA=0.577 predB=1.155 predC=2.309 predD=0.667
+    m'=33 emp=48 emp/W(1)=1.778  predA=0.174 predB=0.696 predC=1.547 predD=0.121
+    m'=9 emp=34 emp/W(1)=1.259  predA=0.333 predB=0.667 predC=1.333 predD=0.222
+    m'=51 emp=31 emp/W(1)=1.148  predA=0.140 predB=0.560 predC=1.195 predD=0.078
+    m'=1 emp=27 emp/W(1)=1.000  predA=1.000 predB=1.000 predC=1.000 predD=1.000
+    m'=561 emp=27 emp/W(1)=1.000  predA=0.042 predB=0.338 predC=0.801 predD=0.014
+    m'=123 emp=26 emp/W(1)=0.963  predA=0.090 predB=0.361 predC=0.740 predD=0.033
+    m'=11 emp=23 emp/W(1)=0.852  predA=0.302 predB=0.603 predC=0.670 predD=0.182
+    m'=57 emp=23 emp/W(1)=0.852  predA=0.132 predB=0.530 predC=1.122 predD=0.070
+    m'=153 emp=22 emp/W(1)=0.815  predA=0.081 predB=0.323 predC=0.690 predD=0.026
+    L1/total m'<=200: A=1.570 B=1.738 C=1.719 D=1.623
+  bin 16 (v~1.33, pairs=2877, P(elig|v)_emp=0.2065)
+    m'=3 emp=95 emp/W(1)=2.065  predA=0.577 predB=1.155 predC=2.309 predD=0.667
+    m'=33 emp=62 emp/W(1)=1.348  predA=0.174 predB=0.696 predC=1.547 predD=0.121
+    m'=51 emp=53 emp/W(1)=1.152  predA=0.140 predB=0.560 predC=1.195 predD=0.078
+    m'=9 emp=47 emp/W(1)=1.022  predA=0.333 predB=0.667 predC=1.333 predD=0.222
+    m'=1 emp=46 emp/W(1)=1.000  predA=1.000 predB=1.000 predC=1.000 predD=1.000
+    m'=57 emp=43 emp/W(1)=0.935  predA=0.132 predB=0.530 predC=1.122 predD=0.070
+    m'=99 emp=39 emp/W(1)=0.848  predA=0.101 predB=0.402 predC=0.893 predD=0.040
+    m'=561 emp=34 emp/W(1)=0.739  predA=0.042 predB=0.338 predC=0.801 predD=0.014
+    m'=11 emp=31 emp/W(1)=0.674  predA=0.302 predB=0.603 predC=0.670 predD=0.182
+    m'=27 emp=29 emp/W(1)=0.630  predA=0.192 predB=0.385 predC=0.770 predD=0.074
+    L1/total m'<=200: A=1.570 B=1.738 C=1.719 D=1.610
+  bin 20 (v~1.41, pairs=2659, P(elig|v)_emp=0.2388)
+    m'=3 emp=136 emp/W(1)=2.345  predA=0.577 predB=1.155 predC=2.309 predD=0.667
+    m'=33 emp=94 emp/W(1)=1.621  predA=0.174 predB=0.696 predC=1.547 predD=0.121
+    m'=51 emp=81 emp/W(1)=1.397  predA=0.140 predB=0.560 predC=1.195 predD=0.078
+    m'=9 emp=75 emp/W(1)=1.293  predA=0.333 predB=0.667 predC=1.333 predD=0.222
+    m'=57 emp=71 emp/W(1)=1.224  predA=0.132 predB=0.530 predC=1.122 predD=0.070
+    m'=99 emp=64 emp/W(1)=1.103  predA=0.101 predB=0.402 predC=0.893 predD=0.040
+    m'=1 emp=58 emp/W(1)=1.000  predA=1.000 predB=1.000 predC=1.000 predD=1.000
+    m'=129 emp=55 emp/W(1)=0.948  predA=0.088 predB=0.352 predC=0.722 predD=0.031
+    m'=153 emp=54 emp/W(1)=0.931  predA=0.081 predB=0.323 predC=0.690 predD=0.026
+    m'=27 emp=49 emp/W(1)=0.845  predA=0.192 predB=0.385 predC=0.770 predD=0.074
+    L1/total m'<=200: A=1.570 B=1.738 C=1.719 D=1.631
+  bin 24 (v~1.49, pairs=2532, P(elig|v)_emp=0.2543)
+    m'=3 emp=226 emp/W(1)=2.216  predA=0.577 predB=1.155 predC=2.309 predD=0.667
+    m'=33 emp=149 emp/W(1)=1.461  predA=0.174 predB=0.696 predC=1.547 predD=0.121
+    m'=9 emp=136 emp/W(1)=1.333  predA=0.333 predB=0.667 predC=1.333 predD=0.222
+    m'=51 emp=131 emp/W(1)=1.284  predA=0.140 predB=0.560 predC=1.195 predD=0.078
+    m'=57 emp=120 emp/W(1)=1.176  predA=0.132 predB=0.530 predC=1.122 predD=0.070
+    m'=1 emp=102 emp/W(1)=1.000  predA=1.000 predB=1.000 predC=1.000 predD=1.000
+    m'=27 emp=77 emp/W(1)=0.755  predA=0.192 predB=0.385 predC=0.770 predD=0.074
+    m'=11 emp=66 emp/W(1)=0.647  predA=0.302 predB=0.603 predC=0.670 predD=0.182
+    m'=17 emp=59 emp/W(1)=0.578  predA=0.243 predB=0.485 predC=0.517 predD=0.118
+    m'=99 emp=58 emp/W(1)=0.569  predA=0.101 predB=0.402 predC=0.893 predD=0.040
+    L1/total m'<=200: A=1.570 B=1.738 C=1.719 D=1.604
+  bin 28 (v~1.57, pairs=2396, P(elig|v)_emp=0.2846)
+    m'=3 emp=350 emp/W(1)=2.381  predA=0.577 predB=1.155 predC=2.309 predD=0.667
+    m'=9 emp=210 emp/W(1)=1.429  predA=0.333 predB=0.667 predC=1.333 predD=0.222
+    m'=1 emp=147 emp/W(1)=1.000  predA=1.000 predB=1.000 predC=1.000 predD=1.000
+    m'=33 emp=143 emp/W(1)=0.973  predA=0.174 predB=0.696 predC=1.547 predD=0.121
+    m'=51 emp=122 emp/W(1)=0.830  predA=0.140 predB=0.560 predC=1.195 predD=0.078
+    m'=57 emp=109 emp/W(1)=0.741  predA=0.132 predB=0.530 predC=1.122 predD=0.070
+    m'=27 emp=108 emp/W(1)=0.735  predA=0.192 predB=0.385 predC=0.770 predD=0.074
+    m'=11 emp=103 emp/W(1)=0.701  predA=0.302 predB=0.603 predC=0.670 predD=0.182
+    m'=19 emp=88 emp/W(1)=0.599  predA=0.229 predB=0.459 predC=0.486 predD=0.105
+    m'=17 emp=85 emp/W(1)=0.578  predA=0.243 predB=0.485 predC=0.517 predD=0.118
+    L1/total m'<=200: A=1.570 B=1.738 C=1.719 D=1.603
+  bin 32 (v~1.65, pairs=2292, P(elig|v)_emp=0.3211)
+    m'=3 emp=558 emp/W(1)=2.426  predA=0.577 predB=1.155 predC=2.309 predD=0.667
+    m'=9 emp=319 emp/W(1)=1.387  predA=0.333 predB=0.667 predC=1.333 predD=0.222
+    m'=33 emp=234 emp/W(1)=1.017  predA=0.174 predB=0.696 predC=1.547 predD=0.121
+    m'=1 emp=230 emp/W(1)=1.000  predA=1.000 predB=1.000 predC=1.000 predD=1.000
+    m'=51 emp=178 emp/W(1)=0.774  predA=0.140 predB=0.560 predC=1.195 predD=0.078
+    m'=57 emp=172 emp/W(1)=0.748  predA=0.132 predB=0.530 predC=1.122 predD=0.070
+    m'=11 emp=116 emp/W(1)=0.504  predA=0.302 predB=0.603 predC=0.670 predD=0.182
+    m'=27 emp=108 emp/W(1)=0.470  predA=0.192 predB=0.385 predC=0.770 predD=0.074
+    m'=17 emp=76 emp/W(1)=0.330  predA=0.243 predB=0.485 predC=0.517 predD=0.118
+    m'=19 emp=73 emp/W(1)=0.317  predA=0.229 predB=0.459 predC=0.486 predD=0.105
+    L1/total m'<=200: A=1.683 B=1.824 C=1.811 D=1.646
