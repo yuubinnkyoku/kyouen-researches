@@ -1,0 +1,530 @@
+"""Round 84: effective homology by unit-pivot elementary collapse.
+
+Every integral homology statement in this lane before this round came from one
+of two places: a *perfect* discrete Morse certificate (rounds 65, 83) or a
+Smith normal form of a compressed Morse differential (round 78).  Both are
+fine, but they share a design flaw for the remaining board: the first needs a
+combinatorial object nobody has found, and the second needs a matrix that does
+not fit.  Round 66 got the *ranks* of the two H(3,4) complexes exactly (the
+largest block is 5,310 x 2,334) and could only probe torsion at five primes.
+
+The observation this module is built on is that the two jobs -- "compress" and
+"diagonalise" -- are the same job.
+
+The move.  Let C be a chain complex of free abelian groups with d^2 = 0, and let
+D_p have an entry a at (row r, column c) with a = +-1.
+
+  (1) for every other p-cell c2 whose boundary contains r with coefficient b,
+      replace cell_{c2} by cell_{c2} - (b/a) * cell_c.  That is a change of
+      basis of C_p, so nothing about the homology moves, and afterwards no
+      p-cell other than c meets r.
+  (2) delete the generators r and c.
+
+H_*(C) is unchanged by (1)+(2).  Step (2) is the part that looks wrong: it
+discards whatever coefficient the deleted cell c carried in a higher
+differential, and D_{p+1} is never rewritten.  The coefficient is forced to be
+zero.  For a (p+1)-cell w with d(w) = sum_j x_j cell_j, the r-coefficient of
+d(d(w)) is a*x_c plus the terms b*x_{c2}, and those are all zero after (1); so
+x_c = 0.  "Row c of D_{p+1} is empty" is therefore a consequence of d^2 = 0,
+not an extra hypothesis, and deleting the row loses nothing.
+
+The condition that does real work is "a is a unit".  This is why the method is
+not just a collapse: over Z a pivot of 2 cannot be inverted, and that is exactly
+where torsion lives.  Repeating the move until no unit entry survives leaves a
+complex whose differentials have no unit entries at all.
+
+Two consequences are the point of the round.
+
+  * If the collapse absorbs every cell, every surviving differential is zero,
+    so H_p = Z^{c_p} for the surviving counts and there is *no torsion*.  That
+    is a decision procedure where rounds 65-83 had a search: no matching, no
+    acyclicity check, no path weights, no Smith normal form of anything large.
+  * Whatever survives is small enough that a Smith normal form finishes it, so
+    a survivor is not a failure.  For the two H(3,4) complexes the survivor is
+    empty (M) and nearly empty (Delta).
+
+Honest limits, repeated in the artifact:
+
+  * the collapse is order-dependent.  Different schedules can stop at different
+    survivors; the survivor is always reported and "the greedy order stopped" is
+    never reported as "no reduction exists".
+  * a zero survivor proves torsion-freeness but not a homotopy type; a nonzero
+    survivor does not prove that torsion exists, only that no unit pivot was
+    left that this schedule took.
+  * the pivot rule is a heuristic.  Rows with fewer columns are cleared first
+    because clearing is the expensive step, which is an efficiency choice and
+    not a mathematical one.
+
+A note on how this round went, because it is the kind of thing a reader should
+distrust and a future round should not repeat.  The first draft of the move
+carried an extra hypothesis -- every column sharing row r had to be maximal --
+which is sufficient but not necessary.  A harness bug then made two runs share
+and mutate one boundary table, so the restricted rule and the unrestricted one
+appeared to disagree, and the restriction looked necessary.  The disagreement
+was the aliasing.  Both the copy in ``Chain.__init__`` and the "the input is not
+mutated" test exist because of it.
+"""
+
+
+# ------------------------------------------------------------------ matrices
+
+def gcd(a, b):
+    a, b = abs(a), abs(b)
+    while b:
+        a, b = b, a % b
+    return a
+
+
+def boundary_columns(levels, index=None):
+    """The simplicial boundary as columns: ``cols[p][c][r]`` for p-cells.
+
+    Orientation is the standard one: for a face with vertices v_0 < ... < v_p
+    the facet that omits v_i carries the sign (-1)^i.  ``levels`` holds bitmask
+    faces by dimension.  ``cols[0]`` and ``cols[len(levels)]`` are empty, so a
+    caller may index one degree past the top without a special case.
+    """
+    if index is None:
+        index = [{mask: i for i, mask in enumerate(level)} for level in levels]
+    cols = [[] for _ in range(len(levels) + 1)]
+    for p in range(1, len(levels)):
+        out = []
+        below = index[p - 1]
+        for mask in levels[p]:
+            col = {}
+            rest = mask
+            sign = 1
+            while rest:
+                bit = rest & -rest
+                rest ^= bit
+                col[below[mask ^ bit]] = sign
+                sign = -sign
+            out.append(col)
+        cols[p] = out
+    return cols
+
+
+def from_facets(facets):
+    """``(counts, cols)`` of the complex generated by a list of vertex tuples.
+
+    Downward closure is taken here rather than trusted: a caller that hands in
+    facets with a missing face would otherwise build a chain complex whose
+    ``d^2`` is nonzero for an uninteresting reason.  Vertices are relabelled to
+    0..n-1 in order of appearance.
+    """
+    verts = {}
+    for f in facets:
+        for v in f:
+            verts.setdefault(v, len(verts))
+    faces = set()
+    for f in facets:
+        ids = tuple(sorted(verts[v] for v in f))
+        for r in range(1, len(ids) + 1):
+            for combo in _combinations(ids, r):
+                faces.add(combo)
+    by_dim = {}
+    for face in faces:
+        by_dim.setdefault(len(face) - 1, set()).add(face)
+    levels = [sorted(by_dim.get(d, ()), key=lambda t: (len(t), t))
+              for d in range(max(by_dim) + 1)] if by_dim else []
+    index = [{face: i for i, face in enumerate(level)} for level in levels]
+    cols = [[] for _ in range(len(levels) + 1)]
+    for p in range(1, len(levels)):
+        out = []
+        for face in levels[p]:
+            col = {}
+            for i in range(len(face)):
+                col[index[p - 1][face[:i] + face[i + 1:]]] = (-1) ** i
+            out.append(col)
+        cols[p] = out
+    return [len(level) for level in levels], cols
+
+
+def _combinations(items, r):
+    if r == 0:
+        yield ()
+        return
+    for i in range(len(items) - r + 1):
+        for rest in _combinations(items[i + 1:], r - 1):
+            yield (items[i],) + rest
+
+
+# ------------------------------------------------------------------- complex
+
+class Chain:
+    """A chain complex of free abelian groups, stored sparsely, plus a collapse.
+
+    ``counts[p]`` cells in degree p.  ``cols[p][c]`` is the boundary of the p-cell
+    c as a dict ``{row: coefficient}``.  ``occ[p][r]`` is the set of columns of
+    D_p with a nonzero entry at row r.  ``alive[p]`` tracks uncollapsed p-cells;
+    dead cells are removed from ``cols`` and ``occ`` eagerly, so the two always
+    describe the same complex.
+    """
+
+    def __init__(self, counts, cols):
+        n = len(counts)
+        self.counts = list(counts)
+        # Deep copy: the collapse mutates every column dict in place, so sharing
+        # them with the caller (or with a second run over the same data) would
+        # silently corrupt the second run.  That aliasing bug cost an afternoon
+        # and is now a test.
+        self.cols = [[dict(col) for col in (c or [])] for c in cols]
+        while len(self.cols) <= n:
+            self.cols.append([])
+        self.alive = [[True] * k for k in self.counts]
+        self.occ = [dict() for _ in range(n + 1)]
+        self.cancelled = [0] * (n + 1)
+        for p in range(1, n + 1):
+            for c, col in enumerate(self.cols[p]):
+                for r in col:
+                    self.occ[p].setdefault(r, set()).add(c)
+
+    # -- bookkeeping ------------------------------------------------------
+
+    def cells(self):
+        return [sum(row) for row in self.alive]
+
+    def _add_entry(self, q, j, r, val):
+        col = self.cols[q][j]
+        old = col.get(r, 0)
+        new = old + val
+        if new == old:
+            return
+        occ = self.occ[q]
+        if new == 0:
+            del col[r]
+            s = occ[r]
+            s.discard(j)
+            if not s:
+                del occ[r]
+        else:
+            if old == 0:
+                occ.setdefault(r, set()).add(j)
+            col[r] = new
+
+    def _drop_row(self, q, r):
+        """Remove r as a row of D_q: no higher cell any more refers to it."""
+        if q >= len(self.occ):
+            return
+        s = self.occ[q].get(r)
+        if s is None:
+            return
+        for j in list(s):
+            self.cols[q][j].pop(r, None)
+        del self.occ[q][r]
+
+    def _drop_column(self, q, c):
+        """Remove c as a column of D_q: the generator c is gone."""
+        if c >= len(self.cols[q]):
+            return
+        for r in list(self.cols[q][c]):
+            s = self.occ[q][r]
+            s.discard(c)
+            if not s:
+                del self.occ[q][r]
+        self.cols[q][c] = {}
+
+    # -- the collapse -----------------------------------------------------
+
+    def _clear(self, p, r, c):
+        """Make row r of D_p supported only at column c; return the replacements.
+
+        The returned list is ``(c2, factor)`` with the new cell c2 equal to the
+        old one plus ``factor`` times the old c.  ``_cancel`` needs it: the
+        coefficients it would discard from D_{p+1} have to be checkable, and
+        without the factors there is nothing to check them against.
+        """
+        a = self.cols[p][c][r]
+        applied = []
+        for c2 in sorted(self.occ[p][r]):
+            if c2 == c:
+                continue
+            b = self.cols[p][c2][r]
+            if not b:
+                continue
+            factor = -b * a
+            for rr, v in list(self.cols[p][c].items()):
+                self._add_entry(p, c2, rr, factor * v)
+            applied.append((c2, factor))
+        return applied
+
+    def _cancel(self, p, r, c):
+        """Collapse the pair (row r, column c) of D_p.
+
+        The only hypothesis is that the pivot is a unit.  Soundness is not
+        obvious -- deleting the generator c looks like it may throw away the
+        coefficient c carries in a higher differential -- so the argument is
+        worth stating, and it is checked here rather than trusted:
+
+        after ``_clear``, no p-cell other than c has r in its boundary, so for
+        any (p+1)-cell w the r-coefficient of d(dw), which is a*x_c plus terms
+        that are now all zero, forces x_c = 0.  The deleted c is therefore
+        absent from im d_p already, and its row in D_{p+1} is empty.
+        """
+        if self.cols[p][c].get(r) not in (1, -1):
+            raise RuntimeError("pivot is not a unit")
+        applied = self._clear(p, r, c)
+        if set(self.occ[p][r]) != {c}:
+            raise RuntimeError("row was not cleared: %r" % (sorted(self.occ[p][r]),))
+        # The theorem, checked move by move: deleting c is allowed exactly
+        # because the new coefficient of c in every d(w) is zero.  If d^2 = 0
+        # held in exact arithmetic it always is, so a nonzero value here means
+        # the input was not a chain complex or the bookkeeping is wrong.
+        for j in sorted(self.occ[p + 1].get(c, ())):
+            col = self.cols[p + 1][j]
+            left = col.get(c, 0)
+            for c2, factor in applied:
+                left -= factor * col.get(c2, 0)
+            if left:
+                raise RuntimeError("d^2 != 0: deleting the pivot loses %r" % (left,))
+        self.cols[p][c].pop(r)
+        self.occ[p][r].discard(c)
+        del self.occ[p][r]
+        self._drop_column(p, c)
+        self.alive[p][c] = False
+        self._drop_row(p + 1, c)
+        self.alive[p - 1][r] = False
+        self._drop_column(p - 1, r)
+        self.cancelled[p] += 1
+
+    def _reduce_degree(self, p, max_passes=10000, reverse=False):
+        """Cancel sound pivots of D_p in passes until a pass does nothing.
+
+        Rows are visited cheapest-first (fewest columns, so the least clearing)
+        and the sort is recomputed once per pass rather than once per pivot: the
+        per-pivot version is quadratic in the number of rows of the complex and
+        dominated everything on H(3,4).
+        """
+        progress = 0
+        for _pass in range(max_passes):
+            moved = 0
+            rows = sorted((len(cs), r) for r, cs in self.occ[p].items())
+            for _k, r in (reversed(rows) if reverse else rows):
+                cs = self.occ[p].get(r)
+                if not cs:
+                    continue
+                c = min(cs)
+                if abs(self.cols[p][c][r]) != 1:
+                    continue
+                self._cancel(p, r, c)
+                moved += 1
+            progress += moved
+            if not moved:
+                break
+        return progress
+
+    def collapse(self, max_rounds=64, max_passes=10000, reverse=False,
+                 upward=False):
+        """Eliminate from every degree until a whole round makes no progress.
+
+        Degrees are visited top-down and the whole sweep is repeated: a move in
+        degree p rewrites columns of D_p, which can expose a pivot rows below
+        that were not sound before.
+        """
+        total = 0
+        top = len(self.counts) - 1
+        for _round in range(max_rounds):
+            moved = 0
+            for p in (range(1, top + 1) if upward else range(top, 0, -1)):
+                moved += self._reduce_degree(p, max_passes=max_passes, reverse=reverse)
+            total += moved
+            if not moved:
+                break
+        return total
+
+    # -- readout ----------------------------------------------------------
+
+    def residual(self):
+        """The surviving differentials, relabelled 0..c_p-1, with their counts."""
+        counts = self.cells()
+        keep = [[c for c in range(self.counts[p]) if self.alive[p][c]]
+                for p in range(len(counts))]
+        index = [{c: i for i, c in enumerate(keep[p])} for p in range(len(counts))]
+        cols = [None] * (len(counts) + 1)
+        for p in range(1, len(counts)):
+            cols[p] = [{index[p - 1][r]: v for r, v in self.cols[p][c].items()}
+                       for c in keep[p]]
+        cols[0] = []
+        cols[len(counts)] = []
+        return counts, cols
+
+    def check_d2(self):
+        """d^2 = 0 on the survivor.  A failure means the collapse is wrong."""
+        counts, cols = self.residual()
+        worst = 0
+        for p in range(2, len(counts)):
+            for col in cols[p]:
+                acc = {}
+                for r, v in col.items():
+                    for rr, vv in cols[p - 1][r].items():
+                        acc[rr] = acc.get(rr, 0) + v * vv
+                bad = [v for v in acc.values() if v]
+                if bad:
+                    worst = max(worst, max(abs(v) for v in bad))
+        return worst
+
+
+# ------------------------------------------------------------------ homology
+
+def rank(matrix):
+    """Rank over Q, exact: fraction-free elimination on integers."""
+    if not matrix:
+        return 0
+    a = [list(row) for row in matrix]
+    m, n = len(a), len(a[0])
+    r = 0
+    for c in range(n):
+        piv = None
+        for i in range(r, m):
+            if a[i][c]:
+                piv = i
+                break
+        if piv is None:
+            continue
+        a[r], a[piv] = a[piv], a[r]
+        for i in range(r + 1, m):
+            if a[i][c]:
+                p, q = a[r][c], a[i][c]
+                for k in range(c, n):
+                    a[i][k] = a[i][k] * p - a[r][k] * q
+                g = 0
+                for k in range(c, n):
+                    g = gcd(g, a[i][k])
+                if g > 1:
+                    for k in range(c, n):
+                        a[i][k] //= g
+        r += 1
+        if r == m:
+            break
+    return r
+
+
+def dense(cols, n_rows):
+    """A column list as a dense integer matrix (rows x columns)."""
+    if not cols:
+        return []
+    out = [[0] * len(cols) for _ in range(n_rows)]
+    for j, col in enumerate(cols):
+        for r, v in col.items():
+            out[r][j] = v
+    return out
+
+
+def invariant_factors(matrix):
+    """Smith normal form diagonal, ones included, exact.
+
+    Textbook pivot loop: bring the smallest nonzero entry of the remaining
+    block to the pivot, clear its row and column by division with remainder
+    (swapping when a remainder survives, so the pivot strictly decreases), then
+    verify the pivot divides the whole block; if not, add the offending row to
+    the pivot row and repeat.
+    """
+    if not matrix:
+        return []
+    a = [list(row) for row in matrix]
+    m, n = len(a), len(a[0])
+    out = []
+    t = 0
+    while t < m and t < n:
+        pos = None
+        best = None
+        for i in range(t, m):
+            for j in range(t, n):
+                v = abs(a[i][j])
+                if v and (best is None or v < best):
+                    best = v
+                    pos = (i, j)
+        if pos is None:
+            break
+        i, j = pos
+        a[t], a[i] = a[i], a[t]
+        for row in a:
+            row[t], row[j] = row[j], row[t]
+        for _step in range(100000):
+            moved = False
+            for i in range(t + 1, m):
+                if a[i][t]:
+                    q = a[i][t] // a[t][t]
+                    for k in range(t, n):
+                        a[i][k] -= q * a[t][k]
+                    if a[i][t]:
+                        a[t], a[i] = a[i], a[t]
+                        moved = True
+                        break
+            if moved:
+                continue
+            for j in range(t + 1, n):
+                if a[t][j]:
+                    q = a[t][j] // a[t][t]
+                    for k in range(t, m):
+                        a[k][j] -= q * a[k][t]
+                    if a[t][j]:
+                        for row in a:
+                            row[t], row[j] = row[j], row[t]
+                        moved = True
+                        break
+            if moved:
+                continue
+            bad = None
+            for i in range(t + 1, m):
+                for j in range(t + 1, n):
+                    if a[i][j] % a[t][t]:
+                        bad = i
+                        break
+                if bad is not None:
+                    break
+            if bad is None:
+                break
+            for k in range(t, n):
+                a[t][k] += a[bad][k]
+        out.append(abs(a[t][t]))
+        t += 1
+    return out
+
+
+def homology(counts, cols, budget=2_000_000):
+    """``H_p = Z^{beta_p} + torsion`` from the surviving differentials.
+
+    ``beta_p = c_p - rank D_p - rank D_{p+1}`` and the torsion of ``H_p`` is the
+    torsion of ``coker D_{p+1}``, i.e. the invariant factors of ``D_{p+1}`` above
+    one.  If every surviving matrix is zero the answer is ``Z^{c_p}`` with no
+    Smith normal form at all -- the case the collapse is designed to reach.
+    """
+    factors = {}
+    detail = {}
+    for p in range(1, len(counts)):
+        col = cols[p] or []
+        nnz = sum(len(c) for c in col)
+        detail[p] = {"columns": len(col), "nnz": nnz,
+                     "unit_entries": sum(1 for c in col for v in c.values()
+                                         if abs(v) == 1)}
+        if nnz == 0:
+            factors[p] = []
+            continue
+        rows = counts[p - 1]
+        if rows * max(len(col), 1) > budget:
+            factors[p] = None
+            continue
+        factors[p] = [v for v in invariant_factors(dense(col, rows)) if v != 0]
+    ranks = [0] * (len(counts) + 1)
+    fresh = True
+    for p in range(1, len(counts)):
+        f = factors.get(p)
+        if f is None:
+            fresh = False
+        else:
+            ranks[p] = len(f)
+    rows = []
+    for p in range(len(counts)):
+        if not fresh:
+            rows.append({"degree": p, "beta": None, "torsion": None})
+            continue
+        beta = counts[p] - ranks[p] - ranks[p + 1]
+        if beta < 0:
+            raise RuntimeError("negative Betti number at degree %d: %r" % (p, beta))
+        tors = sorted(v for v in factors.get(p + 1, []) if v > 1) if p + 1 < len(counts) else []
+        rows.append({"degree": p, "beta": beta, "torsion": tors})
+    return rows, detail, factors
+
+
+def euler(counts):
+    return sum((-1) ** i * c for i, c in enumerate(counts))
