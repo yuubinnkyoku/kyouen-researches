@@ -31,6 +31,15 @@ artifacts:
 - path: research/experiments/four-row-q8-eps2-regime36-20261211/output/eps2_regime36.log
   role: data
   note: 全実行ログ
+- path: research/experiments/four-row-q8-bucket-verify-20261211/README.md
+  role: experiment-doc
+  note: バケット衝突法（オフセット代数非依存）による第三独立検証・行対分割閉形式
+- path: research/experiments/four-row-q8-bucket-verify-20261211/scripts/bucket_verify.js
+  role: verifier
+  note: 点バケット衝突計数の全実装（17 m 値の完全計数・非フィルタ全列挙自己検証込み）
+- path: research/experiments/four-row-q8-bucket-verify-20261211/output/bucket_verify_summary.json
+  role: data
+  note: 全測定値（N・c14・c15・c16・X・T・S_total）と期待値一致フラグ
 ---
 
 # 4×m・q=8 の ε₂ の全 regime 閉形式と K2053 T2/T3 の独立検証
@@ -158,3 +167,28 @@ eps2_allregime_offset_check.js（キット scripts/）が各 regime の代表 m
 「オフセット候補列挙の完全性（初等恒等式・K2053 T1 の 11 型全対機械検証・
 負制御・regime 3 全ペア列挙で多重的に支持）と型定数の census 依存」に
 縮小した。E1 の計数と E2..E4 の数値は不変（追試は検証の追加）。
+
+## アメンド（2026-12-11 第三検証）: バケット衝突法による全 regime 計数の独立再現
+
+four-row-q8-bucket-verify-20261211（キット）が、ペアオフセット代数を一切使わない
+点バケット衝突計数で E1 の計数を完全再現した:
+
+- 全 6 regime の代表 17 m 値（境界 73/2773/105301/1067653/1893727・部分活性
+  2774/3002/3495/200000/1950000 を含む）で N・c₁₄・c₁₅・c₁₆ が aggWithin
+  （Σ coeff·[m−a]₊）・線形形と完全一致（17/17・線形形 12/12）。
+  m=2,000,000: N=15,860,943・c₁₄=54,237,726・c₁₅=840,716,164（V7 出版値と同一）。
+- 小 4 m（60/150/500/2774）ではフィルタなし全ペア素朴列挙とも完全一致。
+  m=2774 は V1 と三重一致。3002/3495/4937/5547 の出版直接列挙値も全桁再現。
+- 2共有の行構造 {0,3}/{1,2}・同行 2共有なし・3+共有なしが代数と独立に確認
+  （c₁₅ = S_total − 2c₁₄ 恒等式の一致が検証）。11 型 44 個の w 値の行内重複もなし。
+- 新規: 行対分割の閉形式。各 regime（census 内活性項）で 2共有項の係数和は
+  行対 {0,3} と {1,2} でちょうど半々（α₁₄/2 ずつ）、全活性範囲（m ≥ maxA₁₄）で
+  非対称は定数 δ_k = X_{1,2}−X_{0,3} = (−2, 18, 782, 29794, 347334, 347334)
+  （k=1..6・census 内）。したがって X_{0,3} = (c₁₄−δ_k)/2・X_{1,2} = (c₁₄+δ_k)/2。
+  代数側の項ラベル再構成とバケット測定が 17 m 値・全 regime で一致
+  （k=6 の δ が k=5 と同一は F-F2 2共有項の census 内不活性と整合）。
+
+これにより「regime 4..6 は代数単独」という限界は解消された。残る仮定は
+(a) 型定数の census CSV 依存、(b) ε₂ フレームワーク自体の regime 2 限定検証
+（K1689 の 181 行）、(c) m ≤ 2,000,001 の census 範囲。本検証は有限 m の
+完全計数であり全称定理ではない。
