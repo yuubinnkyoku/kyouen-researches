@@ -754,6 +754,19 @@
     実測 P(elig|odd) は s≈9 で 0.31 → s≈20 で 0.2306 と緩やかに
     減少・モデル R(s) は形状を再現するがレベルは約半分・ロック済み
     2R は一様に ~13% 超過。
+    (f) **c3 cond 列の条件付け確定（K2085 アメンド 13・機械検証）**:
+    gap2_analysis.js の twoOk は n ≢ 2 (mod 4) で t=3 類
+    n ≡ 4 (mod 8)（odd(n²+8) ≡ 3 (mod 8)・密度 1/8）を含む。
+    **per-class 決定論**: 他の q≡3(8) 指数が全て偶数 ∧ コファクター
+    ≡1(8)/不在 のもとで t=1 類は落とした素数 q の偶数指数を強制
+    （パリティロック）・t=3 類は奇数指数を強制（anti-lock）。
+    ゆえに出版 c3 cond 列は t=1 類シェアを読む: cond(3) =
+    4575/(4575+965) = 0.825812・14372/(14372+3034) = 0.825692
+    （≈5/6・類レート補正込み）・cond(11) = 4575/(4575+208) =
+    0.956513・14372/(14372+645) = 0.957049（oddOnly(11) は t3 類の
+    (v₃ 偶, v₁₁ 奇) コンビのみ）。c3cond_meaning.js が X=3·10⁴/10⁵
+    で出版列と小数 6 桁 EXACT 再現・detA/B/C/D 例外 0。パリティ
+    ロックの違反ではなく per-class 決定論の直接実演。
     エピステミック: (a)(b) は全称紙証明（(b) の等式は 2 X 値で有限
     完全列挙検証）・(c) は独立+ロックモデルの下で厳密（独立性は
     モデル仮定・ロックは定理）・(d)(e) は X ≤ 10⁶ の測定（DP 計算は
@@ -848,88 +861,3 @@
   s(k) = hD[k] の O(1) 構成 + X1 で独立 O(K²) 解法と照合。
   V1/V2/V3 検証 + m=26..MMAX 軌跡 + ジャンプ点 + A/C 分解。
   SMAX/MMAX 環境変数・O(X log X)・K2076 アメンド 8）。
-- `output/tblock_trajectory.log` — 軌跡ログ m=26..2000（SMAX=4000）。
-- `output/tblock_trajectory_10k.log` — 軌跡ログ m=26..10000
-  （SMAX=11000・A/m²・C/m² 分解付き）。
-- `output/tblock_trajectory_1m.log` — 軌跡ログ m=26..1000000
-  （SMAX=10⁶・m=10⁶ で限界との差 0.04）。
-- `scripts/verify_q4_delta3_fast.js` — repo 出版版（verbatim・重い
-  δ₃ 検証器・m=31..35 実行用）。
-- `scripts/valdata.json` — m=4..30 出版 perProfile 抽出データ。
-- `output/counter_31_60.log` — 構造カウンター m=31..54（JSONL・
-  タイムアウトで m=54 まで・identities 付き）。
-- `output/counter_55_100.log` — 構造カウンター m=55..100（JSONL・
-  出版時点で実行中の部分を含む）。
-- `output/counter_77_79.log` — 構造カウンター m=77..79（JSONL・
-  C/f′/T(1,2,2)/T(2,1,2) 予測と全点一致・2026-12-10）。
-- `output/counter_93_100.log` — 構造カウンター m=93..100（JSONL・
-  同上・C(m) m=69..100・T(1,2,2) m=73..100・f′ m=77..100 の
-  ライブ検証を完結）。
-- `scripts/span100_check.js` — m=100/m=76 クラスダンプと曲面クラス表の
-  span 別照合・per-U 構造検証・出版総量の再構成（K2070/K2071 アメンド）。
-- `scripts/construct_check.js` — 曲面解 (K,W,u) からの (1,2,2)/(2,2,1)
-  クラス座標の直接構成とクラスキー全単射検証（K < u 解を含む）。
-- `output/classes_100.json` — m=100 per-クラス計数ダンプ（590 クラス・
-  span 76..99 の曲面予測の直接検証に使用）。
-- `output/span100_check.log` — span100_check.js + construct_check.js の
-  実行ログ（m=100 と m=76 交叉検証・ALL PASS）。
-- `output/counter_100_dump.log` — m=100 DUMP 実行のカウンターログ
-  （identities は出版値と全一致）。
-- `scripts/counter123.js` — (1,2,3) 構造カウンター（4 分岐完備
-  ドライバー・出版 perProfile m=7..26 全点一致・スパン表印刷・
-  DUMPCLASSES で per-クラス計数ダンプ・K2076 アメンド 9）。
-- `scripts/atomdump123.js` — (1,2,3) ユニオンの原子レベル検査
-  （有効 211・220・トリプルのヒストグラム・m ≤ 20 全 1588 ユニオン
-  で単一シグネチャ (2,1,1)）。
-- `scripts/comp0search.js` — comp0 の Diophantine 直接探索（(TX)
-  因数分解 (u−2b)(v−2b) = 2(b²+1)・x=1/x=2 とも |b| ≤ 3000 で
-  0 解・det4zero と 168 ケース一致）。
-- `output/counter123_val_26.log` — counter123.js m=7..26 検証ログ
-  （統合 20 点 + 6 perm キー 120 点・ALL PASS・スパン表印刷）。
-- `output/atomdump123_20.log` — 原子ヒストグラムログ（単一
-  シグネチャ "2,1,1,0100" × 1588）。
-- `output/comp0search_3000.log` — comp0 探索ログ（0 解）。
-- `scripts/syscheck123.js` — 3 系ディオファントス特徴付けの検証器
-  （forward: クラスダンプの 2 原子構造 + 系方程式 + Ω 弦和 + t 決定式・
-  converse: 系の整数解列挙との完全一致・PREDM=N でスパン表/T 予測・
-  CHECKM/CHECKT で counter ログと交差検証・K2076 アメンド 10）。
-- `output/classes123_26.json`・`output/classes123_61.json` —
-  (1,2,3) per-クラス計数ダンプ（40/56 クラス・syscheck123.js の
-  forward/converse 検証に使用）。
-- `output/syscheck123.log` — 検証ログ（両ダンプ forward ALL PASS・
-  converse EXACT MATCH・CROSS-CHECK PASS・m=100 予測・SIGNATURE
-  64/64・次期流入 102/123）。
-- `output/counter123_jumps.log` — スパン 47/51/54 流入の実証ログ
-  （m=47/48/52/55 単独実行・クラス数 40→44→48→56）。
-- `scripts/gen123.js` — 因数分解パラメトライゼーション列挙器
-  （--selfcheck: 判別式パスとの両方向一致検証・--cmp: ダンプとの
-  一致検証・--table B: 完備スパン表 ≤ B・K2076 アメンド 11）。
-
-- `scripts/analyze_223_calculus.js` — m=33 クラスダンプ（70,867
-  活動類）の幾何直接再計算・定理 A/K・補題 R・(k,v) センサス・
-  16 シグネチャ・comp0 集中・(0,3,6,0)/(0,2,6,0) AP 構造の全数
-  検証器（CLASSES 環境変数でダンプ切替可・K2105）。ダンプは
-  `MMIN=33 MMAX=33 DUMPCLASSES=../output/classes223_33.json node
-  counter223.js` で再生成。
-- `scripts/b33_trajectory.js` — B 表からの厳密軌跡 m=4..33
-  （contrib·m⁴・補正系列 216·T/m³・極値・単調性・comp0 スパン
-  質量・B(s)/s 奇偶統計・出版値全点照合）。
-- `scripts/binv_chain.js` — 6 点包含チェーン（m = 6⊂9⊂12⊂18⊂24⊂
-  33・per-instance comps c/(m−span) の一致・類集合固定・
-  n = m − span 全数）と鏡映類全単射（comp/n/span 保全）の
-  検証器（クラスダンプ 6 点は DUMPCLASSES で再生成）。
-- `scripts/b33_from_m34.js` — fast64 m=34 perProfile からの
-  B(33) per-comp 分解（階段差分）と増分恒等式
-  T(34) = T(33) + ΣB_key(s≤32) + B_key(33) の検証
-  （引数に fast64 m=34 結果ログを渡す）。
-- `output/analyze_223_calculus.log` — 全数検証ログ（70,867/70,867
-  EXACT・定理 A/K・補題 R 13,945/13,945・センサス・シグネチャ
-  質量・comp0 集中・非活動形状実例）。
-- `output/b33_trajectory.log` — 軌跡ログ（B(s) 表・m=4..33 軌跡
-  ・comp0 スパン質量・奇偶統計）。
-- `output/counter223_Binv_log.txt` — チェーン+鏡映ログ
-  （72,027 類比較 0 不一致・鏡映 OK 6 ダンプ）。
-- `output/b33_from_m34.log` — B(33) per-comp 分解ログ（ALL EXACT・
-  m=34 二重ソース化）。
-- `output/q4_delta3_fast64_34.log` — fast64 m=34 完走結果
-  （perProfile・uHisto・CHECKS 全 true・elapsed 3,711 秒）。

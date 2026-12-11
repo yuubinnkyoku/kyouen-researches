@@ -1,0 +1,25 @@
+X=30000
+pop: t1=18750 (0.625000)  t3=3750 (0.125000)  twoOk=22500
+elig=4575 (t1 4575 / t3 0)  pub=4575  P(v3 even|all)=0.499933
+restOk: t1=4575  t3=965  (t3&restOk must equal oddOnly3)
+per-class determinism: detA(t1&restOk&v3odd)=0  detB(t3&restOk&v3even)=0  [both must be 0]
+oddOnly3=965  cond(3)=0.825812  pub=0.825812
+oddOnly11=208  cond(11)=0.956513  pub=0.956513
+q=11 determinism: detC(t1&v11odd&v3even&restOkNo11)=0  detD(t3&v11even&v3even&restOkNo11)=0  [both must be 0]
+t1-share reading: cond(3) = restOkT1/(restOkT1+restOkT3) = 0.825812  [must equal cond(3)]
+ALL CHECKS PASS
+(node:2510) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+=== X=100000 ===
+X=100000
+pop: t1=62500 (0.625000)  t3=12500 (0.125000)  twoOk=75000
+elig=14372 (t1 14372 / t3 0)  pub=14372  P(v3 even|all)=0.500000
+restOk: t1=14372  t3=3034  (t3&restOk must equal oddOnly3)
+per-class determinism: detA(t1&restOk&v3odd)=0  detB(t3&restOk&v3even)=0  [both must be 0]
+oddOnly3=3034  cond(3)=0.825692  pub=0.825692
+oddOnly11=645  cond(11)=0.957049  pub=0.957049
+q=11 determinism: detC(t1&v11odd&v3even&restOkNo11)=0  detD(t3&v11even&v3even&restOkNo11)=0  [both must be 0]
+t1-share reading: cond(3) = restOkT1/(restOkT1+restOkT3) = 0.825692  [must equal cond(3)]
+ALL CHECKS PASS
+(node:2518) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

@@ -5,7 +5,7 @@ kind: proposition
 date: 2026-12-10
 experiment: research/experiments/three-row-q4-template-equation-20261210/
 topics: [integer-theory, asymptotics, density, divisor-theory, q4, rectangles, verification, pell-equations, quadratic-fields]
-aliases: [boundary function B(n), branch parity theorem, mod 72 support, hD slice, D-H error decomposition, oscillation sweep 1e8, z-alternation lemma, dp-odd density c_odd conjecture, branch density theorem H_dpod c_odd / H_dpeven c/5 (amend 1), mod 72 infinitude families (amend 2), orbit class formula A(n) = 2*prod(f+1), window theorem, s-window identity B = swin/2 (amend 3), pell characterization of A=2, eligible decomposition A(n) = 2*tau(m), per-prime reciprocal distribution, euler product P(inf), kappa = 5/4, c = (5/8)P(inf) conjecture (amend 4), euler product closed-form theorem P(inf) = (2/pi)L(1,chi_8) (amend 5)]
+aliases: [boundary function B(n), branch parity theorem, mod 72 support, hD slice, D-H error decomposition, oscillation sweep 1e8, z-alternation lemma, dp-odd density c_odd conjecture, branch density theorem H_dpod c_odd / H_dpeven c/5 (amend 1), mod 72 infinitude families (amend 2), orbit class formula A(n) = 2*prod(f+1), window theorem, s-window identity B = swin/2 (amend 3), pell characterization of A=2, eligible decomposition A(n) = 2*tau(m), per-prime reciprocal distribution, euler product P(inf), kappa = 5/4, c = (5/8)P(inf) conjecture (amend 4), euler product closed-form theorem P(inf) = (2/pi)L(1,chi_8) (amend 5), exponent parity lock v3 forced even (amend 12), eligibility redundancy restEl=elig (amend 12), R_dens mechanism decomposition 2 x sizeFactor x 0.86 x 0.924 (amend 12), per-class determinism t1-even t3-odd anti-lock (amend 12), c3 cond column t1-share reading (amend 12)]
 relations:
 - type: extends
   target: K2073
@@ -744,6 +744,18 @@ WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行
 
 **エピステミック**: 全計数は有限完全計算（厳密整数演算・出版アンカー 8 点 + 4 分岐で較正）。errE/errO 軌跡・RMS 比・imb ランダムウォーク・0.068√X 整合は有限測定の経験則（全称主張しない）。errE = errEodd/2 + imb/2 は代数恒等式。11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
 
+## アメンド 12（2026-12-11: 指数パリティロック定理・適格条件の冗長性・R_dens 機構分解・c3 cond 列の条件付け確定）
+
+**キット**: three-row-q4-template-equation-20261210（kit アメンド 45・47・主張 32・scripts/model5half.js・band_profile.js・d3_meaning.js・c3cond_meaning.js・output/ 対応ログ・README K2085 アメンド 12・13・cofactor パリティロック恒等式は並走レーン kit アメンド 43）。
+
+1. **指数パリティロック定理（紙証明・全称）**: n 奇 ∨ 8|n なら odd(n²+8) ≡ 1 (mod 8)。−8 は p ≡ 1,3 (mod 8) でのみ QR なので odd(n²+8) に ≡5,7(8) の素因数は存在せず、q≡3(8)・q≥11 の指数が全て偶数なら 3^v₃ ≡ 1 (mod 8)、すなわち v₃(n²+8) は偶数が強制。
+2. **系・適格条件の冗長性（全称）**: 適格 ⟺ [n 奇 ∨ 8|n] ∧ [∀q≡3(8), q≥11: v_q 偶数]。q=3 成分・mod-9 条件・m 構造条件は全て従属（restEl = elig・集合として等しい）。機械検証: X=3·10⁴ で 4575=4575・X=10⁵ で 14372=14372（d3_meaning.js・有限完全列挙）。
+3. **因子 2 の厳密性（モデル定理）**: adicOK 条件付け独立 per-prime モデルで P_ind(Σ偶数) = 1/2 が厳密（バイアス項 Π(1−2P(v_q奇)) が q=3 で消滅: P(v₃奇) = 2/(3+1) = 1/2）→ ロック付き適格密度は独立モデルのちょうど 2 倍。アメンド 6 の R_dens の本体。
+4. **R_dens 機構分解（測定・X = 3·10⁴/10⁵/3·10⁵/10⁶・model5half.js・bin-wise 完全畳み込み DP・サドルなし）**: R_dens = (measured/LOCKED) × (2·sizeFactor) × (uncond/naive) = [0.8654/0.8608/0.8586/0.8621] × [1.9691/1.9720/1.9680/1.9548] × [0.9242/0.9241/0.9245/0.9241]（代数恒等式・各因子 4 点安定）。アメンド 6 で未解決だった R_dens ≈ 1.56 の機構: 主因はパリティロック（厳密に 2）・サイズ条件付けはほぼ中立（0.977-0.986・「サイズ条件付けが主因」仮説は否定）・残る相関はコファクター分岐（0.86・モデル P(cof|elig) 0.921-0.937 vs 実測 0.8077-0.8300 で独立コファクター核 du/(2u) がトップ budget の条件付きコファクター率を +13% 過大評価）と素朴構造比 0.924。
+5. **c3 cond 列の条件付け確定（機械検証・c3cond_meaning.js・X=3·10⁴/10⁵）**: 出版 gap2_analysis.log の c3 cond 列（q=3: 0.825812/0.825692・q=11: 0.956513/0.957049）は twoOk = (n % 4 !== 2) が t=3 類 n ≡ 4 (mod 8)（odd(n²+8) ≡ 3 (mod 8)・密度 1/8）を含むため、cond(q) = P(v_q 偶 | twoOk ∧ 他全条件) は t=1 類シェアを読む。**per-class 決定論（全称・mod-8 恒等式の帰結）**: t=1 類は落とした素数の偶数指数を強制（パリティロック）・t=3 類は奇数指数を強制（anti-lock）・detA/B/C/D 例外 0（X=3·10⁴/10⁵）・t=3 類は適格不可（eligT3 = 0・restOkT1 = elig）。c3cond_meaning.js は elig・cond(3)・cond(11) を出版値と小数 6 桁 EXACT 再現（ALL CHECKS PASS・2 X 値）。ロックの違反ではなく per-class 決定論の直接実演。
+
+**エピステミック**: 1・2・5 の決定論は全称紙証明（等式は有限列挙検証）・3 は独立+ロックモデルの下で厳密（独立性はモデル仮定）・4 は X ≤ 10⁶ の測定（DP 計算は bin-wise 厳密・モデル自体はヒューリスティック）・R_total → 2 と係数 5/2 は引き続き予想。11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
+
 ## 次の課題
 
 1. **構造部分は解決済み（アメンド 3・4）**: 解集合の ⟨ε²⟩ 分解
@@ -778,3 +790,11 @@ WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行
 5. **解決済み（アメンド 2）**: 6 つの明示的二次族
    （B(2k²+1) ≥ 1・B(4m(m+1)) ≥ 1 を含む）で全 25 クラスの
    無限性を証明。Pell 軌道ではなく因数分解構成で完結。
+6. **R_dens の機構分解はアメンド 12 で完了**（主因 = 指数パリティ
+   ロックの厳密な 2・サイズ条件付けはほぼ中立 0.98・コファクター
+   分岐相関 0.86・素朴構造比 0.924・4 点 X=3·10⁴..10⁶ で安定）。
+   残課題: (i) コファクター分岐相関 0.86 のモデル化（独立核
+   du/(2u) の代替・小部分サイズとの相関の組み込み）・(ii)
+   uncond/naive = 0.924 の解析的説明（モデル uncond の Euler 積
+   閉形式と素朴積の比として閉じるか）・(iii) R_total → 2 と
+   係数 5/2 は引き続き予想。
