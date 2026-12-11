@@ -3383,3 +3383,39 @@ m=37 最終区間二重計算一致の記録・開示修正と K2076 frontmatter
    P-G と {0,0,2}/{2,2,0}/{1,1,0}/{1,1,2} は予想（有限検証）・11×11 空盤は
    UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py
    未実行（repo checkout なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
+
+## 追記 71（2026-12-11 09:50-10:2xZ・高速レーン: m=17 完走と鏡映補題 MIRROR の出版）
+
+1. **鏡映補題 MIRROR を発見・紙証明**: clsAct の parity を調べていて
+   奇数 s がすべて偶数に気づく——鏡映 x→s−x はカノニカル span-s
+   クラスの活動性保存 involution で、s 奇数は不動 3 集合が存在しない
+   （2c = s の解なし→鏡映閉集合は偶数個）→ clsAll・clsAct とも偶数。
+   s=2n 偶数は鏡映閉 3 集合 {n, x, 2n−x}（x∈[0,n−1]）で不動クラス数
+   = n³−(n−1)³ = 3n²−3n+1（常に奇数）→ clsAll は全偶数 s で奇数。
+   clsall_closed.js に MIRROR セクションを追加——s=2..16 の 15 点で
+   parity・不動クラス計数を照合して ALL PASS。
+2. **stream m=17 完走**（10:04Z・1,118 秒）: famTot = 21,439,918 =
+   PUB ✓・comps(17) = (1,302,630・4,548,846・10,950,442・4,638,000)・
+   **B(16) = (45,682・222,340・746,558・433,350)**・**clsAll(16) =
+   57,396,375 は閉形式の第 2 事前予測厳密命中**・clsAct(16) =
+   1,066,503（活性率 1.86%）。B0(15) > B0(16) で非単調がさらに 1 点。
+3. **STAIR17**: comps(17) の 4 チャンネルが B 表からの再構成と厳密
+   一致（clsall_closed.js に STAIR17 セクションを追加・ALL PASS）。
+   qp_test_333.py を B3 s=2..16・comp3 m=4..17 に拡張——新規棄却点
+   x=16/17 で QP・純多項式仮説の棄却を再確認。
+4. **並走との番号競合処理**: 第3出版（6c258188）の直後に並走が同じ
+   kit で主張 53・アメンド 71・追記 70（comp0 完備性 I・EQ1/EQ2/EQ3・
+   予想 P-G・K2120 エラッタム）を出版（df0f6d68・10:05Z）。私の第4
+   出版は主張 54・アメンド 72・追記 71 に繰り下げ・ベースを最新
+   main から再取得（README/MANIFEST/sessionlog の差分を確認——
+   comp0 系 19 pin・主張 53・追記 70 の挿入のみで自分の領域と無衝突）。
+   K2106.md は自分の版のまま（並走は K2120 を更新）。
+5. エピステミック: MIRROR・clsAll 閉形式は紙証明（全称）・B(16)・
+   comps(17)・clsAct(16) は有限計算・clsAct の一般構造は未解明・
+   11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain
+   owner 専限・check.py/build.py 未実行（repo checkout なし・慣例
+   開示）・パソコン到達不可（scheduled task 実行）。
+6. 次回: m=38 walk は相手コンテナで稼働中（ckpt nextI 15,360 @ 09:54Z・
+   ETA ~11:06Z）——完走なら verify_m38.sh 33 項目→出版（番号は
+   最新 main で再確認・counter123_7_39.log・crosscheck ログ同時出版）。
+   stream m=18 起動可（B(17)・famTot(18) = 29,555,712〔PUB 内蔵値〕）。

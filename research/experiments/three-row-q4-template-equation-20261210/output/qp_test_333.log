@@ -1,16 +1,18 @@
-B3 table: {2: 6, 3: 84, 4: 558, 5: 1824, 6: 4614, 7: 10116, 8: 18762, 9: 33432, 10: 53046, 11: 84168, 12: 121290, 13: 177876, 14: 241086, 15: 334236, 34: 10714242, 35: 12237312, 36: 13594422}
+B3 table: {2: 6, 3: 84, 4: 558, 5: 1824, 6: 4614, 7: 10116, 8: 18762, 9: 33432, 10: 53046, 11: 84168, 12: 121290, 13: 177876, 14: 241086, 15: 334236, 16: 433350, 34: 10714242, 35: 12237312, 36: 13594422}
 B3 walk-pinned: 34=10714242 35=12237312 36=13594422
 
 --- B3(s) period-2 QP ---
 == B3 even subseq deg4: fit deg 4 on 5 pts
    residual at x=12: pred=120966 actual=121290 MISS
    residual at x=14: pred=239478 actual=241086 MISS
+   residual at x=16: pred=428994 actual=433350 MISS
    residual at x=34: pred=10408518 actual=10714242 MISS
    residual at x=36: pred=13191054 actual=13594422 MISS
    predict x=34: 10408518 (float 10408518.000)
    predict x=36: 13191054 (float 13191054.000)
 == B3 even subseq deg5: fit deg 5 on 6 pts
    residual at x=14: pred=241422 actual=241086 MISS
+   residual at x=16: pred=435798 actual=433350 MISS
    residual at x=34: pred=11823750 actual=10714242 MISS
    residual at x=36: pred=15195966 actual=13594422 MISS
    predict x=34: 11823750 (float 11823750.000)
@@ -29,6 +31,7 @@ B3 walk-pinned: 34=10714242 35=12237312 36=13594422
    predict x=36: 186679536 (float 186679536.000)
 == comp3 odd deg4 (m=5..13 -> 35): fit deg 4 on 5 pts
    residual at x=15: pred=1979934 actual=2042454 MISS
+   residual at x=17: pred=4247532 actual=4638000 MISS
    predict x=35: 196674714 (float 196674714.000)
 == comp3 even deg5 (m=4..14 -> 34,36): fit deg 5 on 6 pts
    residual at x=16: pred=3108732 actual=3123552 MISS
@@ -45,6 +48,7 @@ B3 walk-pinned: 34=10714242 35=12237312 36=13594422
    residual at x=14: pred=992976 actual=1295592 MISS
    residual at x=15: pred=1462854 actual=2042454 MISS
    residual at x=16: pred=2084496 actual=3123552 MISS
+   residual at x=17: pred=2887812 actual=4638000 MISS
    predict x=33: 75366804 (float 75366804.000)
    predict x=34: 86462736 (float 86462736.000)
    predict x=35: 98742474 (float 98742474.000)
@@ -58,6 +62,7 @@ B3 walk-pinned: 34=10714242 35=12237312 36=13594422
    residual at x=14: pred=1101840 actual=1295592 MISS
    residual at x=15: pred=1662438 actual=2042454 MISS
    residual at x=16: pred=2426640 actual=3123552 MISS
+   residual at x=17: pred=3443796 actual=4638000 MISS
    predict x=33: 126668964 (float 126668964.000)
    predict x=34: 148025328 (float 148025328.000)
    predict x=35: 172144026 (float 172144026.000)
@@ -70,6 +75,7 @@ B3 walk-pinned: 34=10714242 35=12237312 36=13594422
    residual at x=14: pred=1615920 actual=1295592 MISS
    residual at x=15: pred=2793414 actual=2042454 MISS
    residual at x=16: pred=4688592 actual=3123552 MISS
+   residual at x=17: pred=7644564 actual=4638000 MISS
    predict x=33: 1289517924 (float 1289517924.000)
    predict x=34: 1601586528 (float 1601586528.000)
    predict x=35: 1974559914 (float 1974559914.000)

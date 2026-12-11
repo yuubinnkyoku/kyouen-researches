@@ -13,6 +13,7 @@
   s=13: closed=12089232 measured=12089232 OK
   s=14: closed=21132943 measured=21132943 OK
   s=15: closed=35451794 measured=35451794 OK
+  s=16: closed=57396375 measured=57396375 OK
   predictions: s=15 -> 35451794, s=16 -> 57396375, s=20 -> 299402209
 CLSALL-CLOSED ALL PASS
 
@@ -29,3 +30,28 @@ STAIR15 ALL PASS
   comp2(16): stair=7806550 stream=7806550 OK
   comp3(16): stair=3123552 stream=3123552 OK
 STAIR16 ALL PASS
+
+== STAIR17: comps(17) = sum_{s=2..16} (17-s) * B_c(s)
+  comp0(17): stair=1302630 stream=1302630 OK
+  comp1(17): stair=4548846 stream=4548846 OK
+  comp2(17): stair=10950442 stream=10950442 OK
+  comp3(17): stair=4638000 stream=4638000 OK
+STAIR17 ALL PASS
+
+== MIRROR: parity of clsAll(s)/clsAct(s) under x -> s-x
+  s=2: clsAll=1 (odd) clsAct=1 (odd) fixedClasses=1 OK
+  s=3: clsAll=62 (even) clsAct=62 (even) fixedClasses=0 OK
+  s=4: clsAll=873 (odd) clsAct=778 (even) fixedClasses=7 OK
+  s=5: clsAll=6064 (even) clsAct=3832 (even) fixedClasses=0 OK
+  s=6: clsAll=27875 (odd) clsAct=11643 (odd) fixedClasses=19 OK
+  s=7: clsAll=97866 (even) clsAct=27488 (even) fixedClasses=0 OK
+  s=8: clsAll=284347 (odd) clsAct=62119 (odd) fixedClasses=37 OK
+  s=9: clsAll=718208 (even) clsAct=111516 (even) fixedClasses=0 OK
+  s=10: clsAll=1628829 (odd) clsAct=157775 (odd) fixedClasses=61 OK
+  s=11: clsAll=3391750 (even) clsAct=248562 (even) fixedClasses=0 OK
+  s=12: clsAll=6589781 (odd) clsAct=317043 (odd) fixedClasses=91 OK
+  s=13: clsAll=12089232 (even) clsAct=515816 (even) fixedClasses=0 OK
+  s=14: clsAll=21132943 (odd) clsAct=639115 (odd) fixedClasses=127 OK
+  s=15: clsAll=35451794 (even) clsAct=857038 (even) fixedClasses=0 OK
+  s=16: clsAll=57396375 (odd) clsAct=1066503 (odd) fixedClasses=169 OK
+MIRROR ALL PASS
