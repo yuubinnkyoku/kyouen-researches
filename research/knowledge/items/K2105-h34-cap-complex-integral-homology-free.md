@@ -33,7 +33,7 @@ relations:
 artifacts:
 - path: research/experiments/w3q-effective-homology-20261211/output/effective.json
   role: data
-  note: "8 複体の f-vector・survivor・Betti・torsion・d²・Euler・2 スケジュールの一致。sha256 a32cf8a404b99b1c9e94c075769d4541c40ca2f935fd4914dc42a0d0d0a44f8e（2 回の実行で byte 一致）。round 66 と round 78 の artifact の sha256 も pin している"
+  note: "8 複体の f-vector・survivor・Betti・torsion・d²・Euler・2 スケジュールの一致。sha256 5796fa87c1447f21d0da131125db73089a02808e263b3a3300a7350a8563206d（2 回の実行で byte 一致）。round 66 と round 78 の artifact の sha256 も pin している"
 - path: research/experiments/w3q-effective-homology-20261211/run.py
   role: solver
   note: "4 盤 8 複体を top-down と bottom-up の 2 スケジュールで崩壊させ、ホモロジー一致・d² = 0・Euler 保存・負の Betti 無し・torsion 無し・最小複体到達をゲートし、公開 artifact と照合する"

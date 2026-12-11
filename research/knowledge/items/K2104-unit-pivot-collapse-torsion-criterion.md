@@ -30,7 +30,7 @@ artifacts:
   note: "疎な鎖複体（列 dict、行→列の occurrence 集合）、単位ピボットの掃き出しと削除、掃き出しごとに『捨てる係数が 0 である』ことを計算して検査するゲート、残った微分の rank と不変因子。入力の境界表は深いコピーで受け取る"
 - path: research/experiments/w3q-effective-homology-20261211/output/effective.json
   role: data
-  note: "8 複体 × 2 スケジュールの survivor・critical 数・不変因子・rank・Euler・d² ゲート。sha256 a32cf8a404b99b1c9e94c075769d4541c40ca2f935fd4914dc42a0d0d0a44f8e（2 回の実行で byte 一致）"
+  note: "8 複体 × 2 スケジュールの survivor・critical 数・不変因子・rank・Euler・d² ゲート。sha256 5796fa87c1447f21d0da131125db73089a02808e263b3a3300a7350a8563206d（2 回の実行で byte 一致）"
 - path: research/experiments/w3q-effective-homology-20261211/test_effective.py
   role: verifier
   note: "28 テスト。RP² が Z/2 を保つこと、錐が [1,0,0,0] に落ちること、3×3 格子トーラスが [1,2,1] になること、抽象鎖複体の Z/3 と Klein 模型、非単位ピボットの拒否、coface を持つセルをピボットにしてよいこと、入力が書き換わらないこと、不変因子の既知行列、8 盤の値と artifact の一致"

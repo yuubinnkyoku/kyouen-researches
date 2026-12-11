@@ -47,7 +47,7 @@ round 78 から落ちていたが、崩壊後は `M` が最小複体、`Δ` も 
 ## 数字の出どころ
 
 `output/effective.json` の sha256 は
-`a32cf8a404b99b1c9e94c075769d4541c40ca2f935fd4914dc42a0d0d0a44f8e`
+`5796fa87c1447f21d0da131125db73089a02808e263b3a3300a7350a8563206d`
 （2 回の実行で byte 一致）。digest は artifact 自身（`digest` と `gates` を除く）の
 sha256 で、時刻は artifact に入れず stderr に出す。テストは 28 件 40 秒。
 

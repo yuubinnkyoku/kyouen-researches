@@ -155,7 +155,7 @@ def _round66_expectations():
 
 # ------------------------------------------------------------------ analysis
 
-def analyse_board(name):
+def analyse_board(name, published_betti):
     levels, m_levels = M65.board_complexes(name)
     out = {}
     for side, lv in (("M", m_levels), ("delta", levels)):
@@ -195,9 +195,18 @@ def analyse_board(name):
             "runs": runs,
             "survivor": runs["top_down"]["survivor"],
             "betti": betti,
-            "minimal": any(run["survivor"] == betti for run in runs.values()),
+            # "minimal" is measured against the *published* Betti vector, not
+            # against the one this run computed: with zero differentials those
+            # two agree by construction, so the self-referential version could
+            # not fail.  The published vector comes from round 78 (six boards)
+            # or round 66 (the two H(3,4) boards).
+            "published_betti": published_betti[side],
+            "minimal": any(run["survivor"] == published_betti[side] for run in runs.values()),
             "minimal_schedules": sorted(tag for tag, run in runs.items()
-                                        if run["survivor"] == betti),
+                                        if run["survivor"] == published_betti[side]),
+            "zero_differential_schedules": sorted(
+                tag for tag, run in runs.items()
+                if not any(run["nnz"].values())),
             "elapsed_seconds": elapsed,
             "torsion": [],
         }
@@ -232,16 +241,23 @@ def analyse_controls():
 
 def main(argv):
     out_path = argv[1] if len(argv) > 1 else os.path.join(HERE, "output", "effective.json")
+    want78, digest78 = _round78_expectations()
+    want66, digest66 = _round66_expectations()
+
+    def published(board, side):
+        if (board, side) in want78:
+            return [row[1] for row in want78[(board, side)]]
+        return [row[1] for row in want66[(board, side)]]
+
     board_data = {}
     timings = {}
     for name in BOARDS:
-        for side, value in analyse_board(name).items():
+        expected = {side: published(name, side) for side in SIDES}
+        for side, value in analyse_board(name, expected).items():
             timings["%s/%s" % (name, side)] = value.pop("elapsed_seconds")
             board_data["%s/%s" % (name, side)] = value
     controls = analyse_controls()
 
-    want78, digest78 = _round78_expectations()
-    want66, digest66 = _round66_expectations()
     calibration = {}
     for key, value in board_data.items():
         board, side = key.split("/")
@@ -274,7 +290,8 @@ def main(argv):
             "euler_conserved": True,
             "no_negative_betti": True,
             "no_torsion": True,
-            "minimal_boards": sum(1 for v in board_data.values() if v["minimal"]),
+            "minimal_against_published": sum(1 for v in board_data.values()
+                                            if v["minimal"]),
             "no_smith_form_needed": all(
                 any(run["nnz"] == {str(p): 0 for p in run["nnz"]}
                     for run in v["runs"].values()) for v in board_data.values()),

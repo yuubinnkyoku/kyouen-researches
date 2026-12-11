@@ -301,8 +301,11 @@ class TestArtifact(unittest.TestCase):
         for name in ("schedules_agree", "d_squared_zero", "euler_conserved",
                      "no_negative_betti", "no_torsion"):
             self.assertTrue(gates[name], name)
-        self.assertEqual(gates["minimal_boards"], 8)
+        self.assertEqual(gates["minimal_against_published"], 8)
         self.assertTrue(gates["no_smith_form_needed"])
+        for key, value in data["boards"].items():
+            self.assertEqual(value["betti"], value["published_betti"], key)
+            self.assertTrue(value["zero_differential_schedules"], key)
         for name, value in data["controls"].items():
             self.assertTrue(value["ok"], name)
 

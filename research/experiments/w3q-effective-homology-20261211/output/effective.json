@@ -25,6 +25,14 @@
     "bottom_up",
     "top_down"
    ],
+   "published_betti": [
+    1,
+    0,
+    0,
+    190,
+    0,
+    0
+   ],
    "runs": {
     "bottom_up": {
      "cancelled": 1178,
@@ -160,7 +168,11 @@
     0,
     0
    ],
-   "torsion": []
+   "torsion": [],
+   "zero_differential_schedules": [
+    "bottom_up",
+    "top_down"
+   ]
   },
   "GQ(2,4)/delta": {
    "betti": [
@@ -186,6 +198,14 @@
    "minimal_schedules": [
     "bottom_up",
     "top_down"
+   ],
+   "published_betti": [
+    1,
+    0,
+    0,
+    0,
+    26,
+    0
    ],
    "runs": {
     "bottom_up": {
@@ -322,7 +342,11 @@
     26,
     0
    ],
-   "torsion": []
+   "torsion": [],
+   "zero_differential_schedules": [
+    "bottom_up",
+    "top_down"
+   ]
   },
   "H(3,4)/M": {
    "betti": [
@@ -354,6 +378,17 @@
    "minimal_schedules": [
     "bottom_up",
     "top_down"
+   ],
+   "published_betti": [
+    1,
+    0,
+    0,
+    1796,
+    0,
+    0,
+    0,
+    0,
+    0
    ],
    "runs": {
     "bottom_up": {
@@ -541,7 +576,11 @@
     0,
     0
    ],
-   "torsion": []
+   "torsion": [],
+   "zero_differential_schedules": [
+    "bottom_up",
+    "top_down"
+   ]
   },
   "H(3,4)/delta": {
    "betti": [
@@ -572,6 +611,17 @@
    "minimal": true,
    "minimal_schedules": [
     "bottom_up"
+   ],
+   "published_betti": [
+    1,
+    0,
+    0,
+    0,
+    387,
+    24,
+    1,
+    0,
+    0
    ],
    "runs": {
     "bottom_up": {
@@ -763,7 +813,10 @@
     0,
     0
    ],
-   "torsion": []
+   "torsion": [],
+   "zero_differential_schedules": [
+    "bottom_up"
+   ]
   },
   "W(3,3)/M": {
    "betti": [
@@ -792,6 +845,15 @@
     "bottom_up",
     "top_down"
    ],
+   "published_betti": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
    "runs": {
     "bottom_up": {
      "cancelled": 19980,
@@ -944,7 +1006,11 @@
     0,
     1
    ],
-   "torsion": []
+   "torsion": [],
+   "zero_differential_schedules": [
+    "bottom_up",
+    "top_down"
+   ]
   },
   "W(3,3)/delta": {
    "betti": [
@@ -973,6 +1039,15 @@
     "bottom_up",
     "top_down"
    ],
+   "published_betti": [
+    1,
+    0,
+    0,
+    89,
+    1,
+    0,
+    1
+   ],
    "runs": {
     "bottom_up": {
      "cancelled": 19981,
@@ -1125,7 +1200,11 @@
     0,
     1
    ],
-   "torsion": []
+   "torsion": [],
+   "zero_differential_schedules": [
+    "bottom_up",
+    "top_down"
+   ]
   },
   "doily/M": {
    "betti": [
@@ -1149,6 +1228,13 @@
    "minimal_schedules": [
     "bottom_up",
     "top_down"
+   ],
+   "published_betti": [
+    1,
+    10,
+    0,
+    0,
+    0
    ],
    "runs": {
     "bottom_up": {
@@ -1268,7 +1354,11 @@
     0,
     0
    ],
-   "torsion": []
+   "torsion": [],
+   "zero_differential_schedules": [
+    "bottom_up",
+    "top_down"
+   ]
   },
   "doily/delta": {
    "betti": [
@@ -1292,6 +1382,13 @@
    "minimal_schedules": [
     "bottom_up",
     "top_down"
+   ],
+   "published_betti": [
+    1,
+    0,
+    10,
+    0,
+    0
    ],
    "runs": {
     "bottom_up": {
@@ -1411,7 +1508,11 @@
     0,
     0
    ],
-   "torsion": []
+   "torsion": [],
+   "zero_differential_schedules": [
+    "bottom_up",
+    "top_down"
+   ]
   }
  },
  "calibration": {
@@ -1844,11 +1945,11 @@
    }
   }
  },
- "digest": "a32cf8a404b99b1c9e94c075769d4541c40ca2f935fd4914dc42a0d0d0a44f8e",
+ "digest": "5796fa87c1447f21d0da131125db73089a02808e263b3a3300a7350a8563206d",
  "gates": {
   "d_squared_zero": true,
   "euler_conserved": true,
-  "minimal_boards": 8,
+  "minimal_against_published": 8,
   "no_negative_betti": true,
   "no_smith_form_needed": true,
   "no_torsion": true,
