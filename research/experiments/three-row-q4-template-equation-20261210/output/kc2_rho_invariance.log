@@ -1,0 +1,44 @@
+# kc2_rho_invariance — SMAX=150 — 2026-12-11T04:16:59.296Z
+# claim 42 (amend 60): rho-mirror piece invariance — 61 labels -> 31 orbits
+[1] W(2s-u) = W(u) for all s<=200, u in [1,2s-1]: ALL MATCH
+[2] indicator case mapping (sum -> 2s-sum): ALL MATCH
+[3] exact enumeration s=2..150 (piece-level)
+    s=50 (1186ms)
+    s=100 (17294ms)
+    s=150 (85660ms)
+    labels: 61 (of 81 a-priori)
+[3] piece rho-equality, 61 labels x s=2..150 (v102+v112, 9089 pair-tests): ALL MATCH
+[4] rho-orbits: 31 (1 fixed + 30 pairs)
+    12;12,Z1,S1  ==  23;23,Z1,S1
+    12;12,Z1,nS  ==  23;23,nZ,S1
+    12;12,Z2,S2  ==  23;23,Z2,S2
+    12;12,Z2,nS  ==  23;23,nZ,S2
+    12;12,nZ,S1  ==  23;23,Z1,nS
+    12;12,nZ,S2  ==  23;23,Z2,nS
+    12;12,nZ,nS  ==  23;23,nZ,nS
+    12;13,Z1,S1  ==  23;13,Z1,S1
+    12;13,Z1,nS  ==  23;13,nZ,S1
+    12;13,Z2,S1  ==  23;13,Z1,S2
+    12;13,Z2,nS  ==  23;13,nZ,S2
+    12;13,nZ,S1  ==  23;13,Z1,nS
+    12;13,nZ,nS  ==  23;13,nZ,nS
+    12;23,Z1,S1  ==  23;12,Z1,S1
+    12;23,Z1,nS  ==  23;12,nZ,S1
+    12;23,Z2,S1  ==  23;12,Z1,S2
+    12;23,Z2,S2  ==  23;12,Z2,S2
+    12;23,Z2,nS  ==  23;12,nZ,S2
+    12;23,nZ,S1  ==  23;12,Z1,nS
+    12;23,nZ,S2  ==  23;12,Z2,nS
+    12;23,nZ,nS  ==  23;12,nZ,nS
+    13;12,Z1,S2  ==  13;23,Z2,S1
+    13;12,Z1,nS  ==  13;23,nZ,S1
+    13;12,Z2,S2  ==  13;23,Z2,S2
+    13;12,Z2,nS  ==  13;23,nZ,S2
+    13;12,nZ,S2  ==  13;23,Z2,nS
+    13;12,nZ,nS  ==  13;23,nZ,nS
+    13;13,Z1,S2  ==  13;13,Z2,S1
+    13;13,Z1,nS  ==  13;13,nZ,S1
+    13;13,Z2,nS  ==  13;13,nZ,S2
+    13;13,nZ,nS
+[5] sigma pair-tests: 9089, mismatches: 7016 (sigma NOT piece-invariant: profile (1,0,2) asymmetry; only unweighted pair counts of the 4-class collapse are sigma-invariant)
+# done
