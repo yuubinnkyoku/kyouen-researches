@@ -3519,3 +3519,26 @@ m=37 最終区間二重計算一致の記録・開示修正と K2076 frontmatter
    不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行
    （repo checkout なし・慣例開示）・パソコン到達不可（scheduled task
    実行）。
+
+
+## 追記 75（2026-12-11 11:3x-11:5xZ・高速レーン: comp0 完備性 IV の出版——P-G 必要条件理論）
+
+1. **comp0 完備性 IV の出版（主張 58・アメンド 76・K2120 セクション追記・
+   MANIFEST 2 pin・scripts 1 件 + output 1 件）**: comp0 = 196C+2(m−2) の
+   残る唯一の依存・予想 P-G に必要条件理論で攻撃。手計算で見つけた
+   mod 8/16/3 の合同条件を機械検証で確定: **定理 P-G2a（a+b 奇数 →
+   G ≡ 7 or 3 (mod 8) → 非平方・Z² の 1/2 を一撃排除）**・P-G2b（奇数対
+   a ≢ b mod 4 → G ≡ 12 mod 16）・P-G2c（G QR 互換 mod 3 ⟹ a ≡ b
+   mod 3）→ **系: G 平方 ⟹ a ≡ b (mod 6)（奇数対は mod 12）・生存率
+   ≈ 1/8**。さらに **P-G2d（対角閉包: G(a,a) = 4a⁴(a²+3)・平方 ⟺
+   a = ±1）**・**P-G2e（|a+b| ≤ 2 閉包 → ±(1,1) のみ）**・**補題 P-G3
+   （Pell 帰着: X² − (s²−4)G = s⁴(s²+12) の恒等式で G = v² ⟺
+   一般化 Pell 方程式・同符号成分は各 s の有限窓 |a−b| < √(s²−4p₊) で
+   O(s) 完全決定・異符号無限分支が Pell 的本体）**。機械検証 ALL PASS
+   （comp0_pg_necessary.py・mod 24/48 全域・Pell 恒等式 20,000 点・
+   正値窓 s < 300・|a|,|b| ≤ 3000 交叉で G 平方は ±(1,1) のみ〔G(0,0) = 0
+   は定義域 ab ≠ 0 外〕）。comp0 の残る依存は引き続き P-G のみ。
+2. エピステミック: P-G2a-e・P-G3 は ℝ/Z 上の全称紙証明・P-G 自体は予想の
+   まま・11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain
+   owner 専限・check.py/build.py 未実行（repo checkout なし・慣例開示）・
+   パソコン到達不可（scheduled task 実行）。
