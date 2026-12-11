@@ -38,7 +38,7 @@ principal orbit が過不足なく σ-invariant（bad=0）、τ(s,1)==σ(s,1) �
 |---|---|---|---|---|---|
 | w6g | 1,107,244,314 = lam(#6) | 1 | [[0,1]] | 71/2615 = #6 の groups 71 ちょうど | **三方向一致 → cycle#6 = principal orbit** |
 | w6h | 6,750,659,430 = lam(#1) | 1 | [[0,1]] | 16/73 = #1 の groups 16 ちょうど | **三方向一致 → cycle#1 = principal orbit** |
-| w6j | 2,128,387,404 = lam(#6) | 1 | [[0,1]] | 未結果（2 回の起動がいずれも環境リセットで死亡。`output/principal-w6j-hits.log` は header のみ） | 予測 (a) period・events 的中。hits=62（=#6 groups 予測）は未検証・Amendment 2 で記録 |
+| w6j | 2,128,387,404 = lam(#6) | 1 | [[0,1]] | 62/1050 = #6 の groups 62 ちょうど（Amendment 2・resumable 再実行・1031s） | **三方向一致 → cycle#6 = principal orbit**（+ 位置レベル回転整合・第4 leg） |
 | w6k | （周期 ~18.3G、eventful cycle 未着地） | — | — | — | 予測 (c) 未検証 |
 
 - w6g の pool: `e15-cf-step-conjugacy-20261211/data/w6g-pool-assigned.txt`
@@ -49,6 +49,41 @@ principal orbit が過不足なく σ-invariant（bad=0）、τ(s,1)==σ(s,1) �
   `e15-cf-step-conjugacy-20261211/data/w6h-assigned-steps.json` の鍵と集合一致を確認済み）。
 - w6j の state set（1050 状態）: `data/w6j-states.txt`（同 `w6j-assigned-steps.json`
   の鍵と集合一致を確認済み）。
+
+## Amendment 2（2026-12-11T22:57Z）: w6j pool 検定完走・位置レベル整合
+
+20:24Z・20:46Z の 2 回の起動が環境リセットで未結果死亡した w6j 1050-state pool
+検定を、mid-walk ckpt（200M ステップごと・atomic tmp+rename）と正確な auto-resume
+つきの再実行で完走した（`scripts/w6j_principal_hits_resumable.js`。歩行と hit 判定の
+意味は published `principal_orbit.js` と同一・P 部集合による pool 予備判定は純粋な
+高速化）。実行: 2026-12-11T22:39:34Z 起動・単一プロセスで完走（リセットなし・
+elapsed 1031s・ckpt は保険として機能したまま未使用）。
+
+- **RESULT: period=2,128,387,404（= lam(#6)・EXPECTED と一致）・events=1・
+  evPos=[[0,1]]・hits=62/1050 = measure census cycle#6 の groups 62 ちょうど。**
+  予測 hits=62 的中。→ w6j の三方向一致が確定（**cycle#6 = principal orbit**、
+  w6g/w6h と同型）。
+- **位置レベル整合（第4 leg・新規）**: published
+  `e15-cf-step-conjugacy-20261211/data/w6j-assigned-steps.json` の各状態の
+  measure 内位置 pi に対し、全 62 hit で
+  `pi == (principal 歩行 pos + 532,094,478) (mod 2,128,387,404)` が成立
+  （δ=532,094,478 は (s,1)=1237742654826/1 の published pi から導出。(s,1) は
+  pos=0 で hit）。measure の cycle#6 と principal orbit が同一 cyclic 列の
+  回転差のみであることを位置レベルで機械確認した
+  （`scripts/w6j_hits_rotation_check.js`・exit 0・V0..V4 ALL-OK・
+  `output/w6j-hits-rotation-check.log`）。hit した 62 状態が measure cycle#6 の
+  割当済み 62 状態と一致することは τ-軌道の互いに素性から従う（pool 状態は
+  それぞれちょうど 1 つの軌道に属し、principal orbit 上の状態は measure では
+  cycle#6 の歩行でしか割当されない）。
+- `output/principal-w6j-hits.log` を header-only（34 バイト・sha256 b46344ca…）
+  から完走結果に差し替えた（旧版は git 履歴に保存）。同ファイルは
+  `principal_orbit.js` の出力形式に組み立てたものであり、生ログ（launch/HIT 62
+  行/ckpt/RESULT）は `output/principal-w6j-hits-resumed-raw.log`、機械可読の
+  hit 表（検証器入力）は `output/w6j-principal-hits-result.json`。
+- **w6k principal-period 歩行を開始**（2026-12-11T22:39:27Z・in flight・
+  500M ステップごと ckpt の multi-session 設計・共有ツリーに resume protocol）。
+  これは予測 (c)「w6k の最初の eventful λ = principal period」の**数値の事前計算
+  装置**であり、周期が閉じるまでは結果ではない（本 amendment は数値を主張しない）。
 
 ## 脚注（provenance）
 
@@ -61,19 +96,19 @@ principal orbit が過不足なく σ-invariant（bad=0）、τ(s,1)==σ(s,1) �
   （hits=0 は set 未使用の表示上の値）、`principal-w6g-hits.log` が pool 検定。
 - いずれの歩行も ckpt/resume 非対応（環境リセットで最初からやり直し）。
   中断された試行（w6h run1/run2、w6k pos=2.1G）は黒板に記録済みで kit には含めない。
-- `output/principal-w6j-hits.log` は **header のみ**（34 バイト）: w6j 1050-state pool
-  検定は 2 回起動されたが（20:24Z・20:46Z）、いずれも実行コンテナのリセットで
-  未結果のまま死亡した。予測 hits=62（= measure census cycle#6 の groups）は
-  **未検証のまま**であり、空き CPU レーンでの再実行結果は K2149 Amendment 2 に
-  記録される。header-only ファイルは検定の開始事実と set サイズ（1050）の
-  証拠としてそのまま収録した。
+- `output/principal-w6j-hits.log` の初版（header のみ 34 バイト）は、20:24Z・20:46Z の
+  2 回の起動がいずれも実行コンテナのリセットで未結果死亡した時のものである。
+  Amendment 2（22:39Z 再実行・完走）で完走結果に差し替えた。初版は検定の開始事実と
+  set サイズ（1050）の証拠として git 履歴に保存される（sha256 b46344ca…）。
 
 ## 再現
 
 ```sh
 node scripts/principal_selfconj_verify.js          # 9 Ds checked, BAD=0
 node scripts/principal_orbit.js w6g  <pool-file>    # w6g: RESULT period=1107244314 events=1 hits=71
-node scripts/principal_orbit.js w6j  data/w6j-states.txt   # w6j: RESULT period=2128387404 events=1 hits=<#6 groups 予測 62>
+node scripts/principal_orbit.js w6j  data/w6j-states.txt   # w6j: RESULT period=2128387404 events=1 hits=62（Amendment 2 で確定）
+node scripts/w6j_principal_hits_resumable.js            # ckpt/resume 版（意味は同一・RESULT hits=62）
+node scripts/w6j_hits_rotation_check.js output/w6j-principal-hits-result.json   # V0..V4 ALL-OK, exit 0
 node scripts/principal_orbit.js w6h  data/w6h-states.txt   # w6h: RESULT period=6750659430 events=1 hits=16
 node scripts/principal_orbit.js w6k                 # ~18.3G 歩行・eventful cycle 未着定
 ```
@@ -83,7 +118,7 @@ node scripts/principal_orbit.js w6k                 # ~18.3G 歩行・eventful c
 ## エピステミック状態
 
 - 定理（principal orbit の自己共役性）は機械検証つきの代数的事実。
-- 「各 family の唯一の eventful cycle = principal orbit」は w6g/w6h で三方向一致、
-  w6j で period/events 的中（hits 検定は未結果・予測 hits=62 は未検証、Amendment 2 で
-  確定値を記録）、w6k 未検証の **予測** であり、一般命題としては未証明。
+- 「各 family の唯一の eventful cycle = principal orbit」は w6g/w6h/w6j で三方向一致
+  （w6j は Amendment 2 で hits=62 的中・さらに位置レベル回転整合）、w6k は
+  eventful cycle 未着地で未検証の **予測** であり、一般命題としては未証明。
 - repo の check.py/build.py は checkout なしで未実行（慣例開示）。

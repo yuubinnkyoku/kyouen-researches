@@ -22,7 +22,13 @@ artifacts:
   - {path: research/experiments/e15-principal-orbit-20261211/output/principal-w6h-run3.log, role: data, note: w6h period=6,750,659,430 events=1 hits=16/73 = #1 groups 16 ちょうど（予測 (b) 的中・三方向一致。20:12Z 並走レーン実行の byte-exact 転写）}
   - {path: research/experiments/e15-principal-orbit-20261211/data/w6j-states.txt, role: data, note: w6j measure pool 1050 状態（published w6j-assigned-steps.json 鍵と集合一致検証済み）}
   - {path: research/experiments/e15-principal-orbit-20261211/data/w6h-states.txt, role: data, note: w6h measure pool 73 状態（published w6h-assigned-steps.json 鍵と集合一致検証済み）}
-  - {path: research/experiments/e15-principal-orbit-20261211/MANIFEST.md, role: manifest, note: 全成果物の sha256 ピン}
+  - {path: research/experiments/e15-principal-orbit-20261211/output/principal-w6j-hits.log, role: data, note: "Amendment 2: w6j pool 検定完走ログ（header-only 初版 sha256 b46344ca… から差し替え・旧版は git 履歴）: RESULT period=2128387404 events=1 evPos=[[0,1]] hits=62 elapsed=1031s"}
+  - {path: research/experiments/e15-principal-orbit-20261211/output/w6j-principal-hits-result.json, role: data, note: "Amendment 2: hit 62 鍵+位置の機械可読表（rotation 検証器の入力）"}
+  - {path: research/experiments/e15-principal-orbit-20261211/output/w6j-hits-rotation-check.log, role: data, note: "Amendment 2: 位置レベル回転整合 V0..V4 ALL-OK・exit 0"}
+  - {path: research/experiments/e15-principal-orbit-20261211/output/principal-w6j-hits-resumed-raw.log, role: data, note: "Amendment 2: resumable 実行の生ログ（launch/HIT 62 行/ckpt 10 行/RESULT/DONE）"}
+  - {path: research/experiments/e15-principal-orbit-20261211/scripts/w6j_principal_hits_resumable.js, role: verifier, note: "Amendment 2: mid-walk ckpt + auto-resume つき pool 検定（歩行・hit 语义は principal_orbit.js と同一・pool 予備判定は純粋な高速化）"}
+  - {path: research/experiments/e15-principal-orbit-20261211/scripts/w6j_hits_rotation_check.js, role: verifier, note: "Amendment 2: published w6j-assigned-steps との位置レベル回転整合の独立検証（V0..V4・exit 0 で ALL-OK）"}
+  - {path: research/experiments/e15-principal-orbit-20261211/MANIFEST.md, role: manifest, note: 全成果物の sha256 ピン（Amendment 2 で再生成）}
 date: 2026-12-11
 ---
 
@@ -74,3 +80,35 @@ pair 歩行が #14 を再導出する際、events は共役性からは制約さ
   未確定要素）であり、本 item の status: proved は定理+同定に限る。
 - 11×11 空盤は **UNKNOWN**。verdict 不消費・WIN/LOSS 裁定は chain owner 専限。
 - check.py/build.py は checkout なしで未実行（慣例開示）。
+
+## Amendment 2（2026-12-11T22:57Z）: w6j pool 検定完走 — 三方向一致の確定と位置レベル整合
+
+20:24Z・20:46Z の両起動が環境リセットで未結果死亡していた w6j 1050-state pool
+検定を、mid-walk ckpt（200M ステップごと）+ 正確な auto-resume 設計の再実行
+（`scripts/w6j_principal_hits_resumable.js`・歩行/hit 语义は published
+`principal_orbit.js` と同一）で完走した（22:39:34Z 起動・単一プロセス・リセット
+なし・elapsed 1031s）。
+
+**RESULT: period=2,128,387,404 = lam(#6)（EXPECTED と一致）・events=1・
+evPos=[[0,1]]・hits=62/1050 = measure census cycle#6 の groups 62 ちょうど。**
+予測 (a) の未検証残項（hits=62）が的中し、**w6j cycle#6 = principal orbit の
+三方向一致が確定**（period・events・pool hits、w6g/w6h と同型）。
+
+**第4 leg（位置レベル回転整合・新規）**: published
+`e15-cf-step-conjugacy-20261211/data/w6j-assigned-steps.json` に対し、全 62 hit で
+`pi == (principal 歩行 pos + 532,094,478) (mod 2,128,387,404)` が成立
+（δ は (s,1)=1237742654826/1 の published pi から導出・(s,1) は pos=0 で hit）。
+measure の cycle#6 と principal orbit が同一 cyclic 列の回転差のみであることを
+位置レベルで機械確認（`scripts/w6j_hits_rotation_check.js`・V0..V4 ALL-OK・exit 0）。
+hit 62 状態 = measure cycle#6 割当済み 62 状態は τ-軌道の互いに素性から従う。
+
+**w6k**: principal-period 歩行を 22:39:27Z に開始（in flight・ckpt 500M ごとの
+multi-session 設計・共有ツリー work/w6k-principal-period/ に resume protocol）。
+予測 (c) の数値を判定歩行の着地に先立って計算する装置であり、周期閉鎖までは
+結果ではない。w6k の eventful cycle は依然未着地で、予測 (c) は未検証のまま。
+
+エピステミック更新: 「各 family の唯一の eventful cycle = principal orbit」は
+w6g/w6h/w6j で三方向一致（w6j はさらに位置レベル整合）となったが、w6k 未検証
+のため一般命題としては依然 **予測**。status: proved は定理+3 family 同定に限る。
+11×11 空盤は **UNKNOWN**。verdicts 不消費・WIN/LOSS 裁定は chain owner 専限。
+check.py/build.py は checkout なしで未実行（慣例開示）。
