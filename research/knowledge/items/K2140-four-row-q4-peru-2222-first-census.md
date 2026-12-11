@@ -19,6 +19,7 @@ artifacts:
 - {path: research/experiments/four-row-q4-peru-2222-20261211/scripts/analyze_v2.py, role: dump-analyzer}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/scripts/verify_pair_types.py, role: amend1-erratum-verifier}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/scripts/verify_template_universal.py, role: amend2-universal-verifier}
+- {path: research/experiments/four-row-q4-peru-2222-20261211/scripts/verify_span3_eq0.py, role: amend3-classification-verifier}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/output/scan_v2_w8.log, role: w8-scan-log}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/output/analysis_v2_w8.log, role: w8-structure-analysis}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/output/notable_classes_w8.json, role: notable-class-extract}
@@ -214,3 +215,53 @@ verify_template_universal.log・ALL MATCH・0 failures）: (V1) 因数分解
 
 エピステミック状態は不変。本アメンドの定理は全称紙証明であり有限
 観察からの外挿ではない。
+
+## アメンド 3（2026-12-11・0-等対 span-3 完全分類 + W=10 完全列挙）
+
+### 3a. 0-等対 span-3 構成の完全分類（全称・ℤ 上）
+
+**定理**: 4 行 (2,2,2,2) の整数構成で span 3・eqpairs 0（全行弦和
+相異なる）のものは、平行移動 + 列鏡映 x → 3−x のもとで**ちょうど
+108 クラス**に分類され、次がすべて成り立つ:
+
+1. **(T1) 分類構造（全称証明）**: 行タイプは {0,1},{0,2},{0,3},
+   {1,2},{1,3},{2,3} の 6 種（弦和 1,2,3,3,4,5）。eqpairs 0 ⟺
+   4 行の弦和相異なる ⟺ 弦和集合は {1,2,3,4,5} から 4 値。構成 216
+   （= 24 + 4×48）・クラス 108（鏡映不動点なし）。span は常に
+   ちょうど 3（値 3 を使わない行タイプは 3 種しかなく 4 行取れない）。
+   よって任意の整数 4×2 構成で span 3・eqpairs 0 のものは 108 クラス
+   のいずれかと恰好に同値で、分類は完備する。
+2. **(T2) 活性計数**: 活性 66（minK=2 が 12・minK=3 が 54・
+   **minK=4 は存在しない**）・非活性 42。弦和の鏡映対で
+   α {1,2,3,4}/{2,3,4,5} 48（活性 28）・β {1,2,3,5}/{1,3,4,5} 48
+   （活性 28）・γ {1,2,4,5} 12（活性 10）。
+3. **(T3) 完全二分法**: **活性 ⟺ 裸点なし**（裸点 = どの原子にも
+   乗らない点）。活性 66 は全点が少なくとも 1 原子に乗り、非活性 42 は
+   すべて裸点を持つ（38 は裸点 1・4 は裸点 4 で原子ちょうど 1 個
+   ——単一 1111 が 2・単一 2111 が 2）。非活性の原因は被覆の複雑性
+   ではなく原子の不在であり、裸点がなければ常に minK ≤ 3。
+4. **(T4) minK=2 の 12 クラスの被覆ペア型**: 8 は 2×2111 のみ・
+   4 は 2×2111 と 2×1111 の両方（2×1111 ペアは span 3 に既に現れる
+   が純 1111 クラスではないのでアメンド 1 の span-4 初出主張とは
+   矛盾しない）。
+
+検証: verify_span3_eq0.py（V1 構造枚挙・V2 独立 det4 活性・V3 出版
+dump 66 クラス完全照合・V4 裸点二分法・V5 ペア型）ALL MATCH
+（output/verify_span3_eq0.log）。主結果 6 の 66 クラス（span 3 で
+鳩の巣下界を達成する全クラス）の実体がここで完全に決定された。
+
+### 3b. W=10 完全列挙（新規・有限）
+
+構成 9,150,625（= C(11,2)⁴）・活性 605,855（= coverable）・
+deep 0・クラス 116,869・交叉検証 9,178/9,178・入れ子性 W=9 ⊆ W=10
+完全成立（span ≤ 9 層がちょうど 83,222 = W=9 クラス数・per-class
+データ 0 不整合）。minK 2/3/4 = 39,685/76,967/217（minK=4 は
+span-10 層で 57）・eqpairs=0 活性 35,152（span-10 層 8,941）。
+minK ≤ 4 予想と「裸点なし ⟹ minK ≤ 4」（deep = 0）の有限支持は
+**15,750,003 構成**（W=4..10 累計）に拡大。span-3 族では後者が
+全称決定済みでさらに強く minK ≤ 3（3a・T3）。
+
+エピステミック状態は不変（3a は ℤ 上の全称決定・3b は有限完全列挙
+で全称外挿なし・minK ≤ 4 と deep = 0 は予想・11×11 空盤は UNKNOWN・
+verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py
+未実行・パソコン到達不可）。

@@ -237,6 +237,60 @@ analyze_v2.py のセクション [3] は 1111 原子数 ≥ 3 のクラスだけ
 perU2/3/4・minK がすべて定理値と一致・(V4) 出版 dump（W=8: 8 クラス・
 W=9: 9 クラス）のテンプレートクラスがすべて定理値と一致。
 
+## アメンド 3（2026-12-11・0-等対 span-3 完全分類 + W=10 完全列挙）
+
+### 3a. 0-等対 span-3 構成の完全分類（全称・ℤ 上）
+
+**定理（完全分類）**: 4 行 (2,2,2,2) の整数構成で span 3・eqpairs 0
+（全行弦和相異なる）のものは、平行移動 + 列鏡映 x → 3−x のもとで
+**ちょうど 108 クラス**に分類され、次がすべて成り立つ:
+
+- **(T1) 分類構造**: 行タイプは {0,1},{0,2},{0,3},{1,2},{1,3},{2,3}
+  の 6 種（弦和 1,2,3,3,4,5）。eqpairs 0 ⟺ 4 行の弦和相異なる ⟺
+  弦和集合は {1,2,3,4,5} から 4 値。構成 216（= 24 + 4×48）・
+  クラス 108（鏡映不動点なし: 不動には全行弦和 3 が必要だが弦和は
+  相異なる）。span は常にちょうど 3（値 3 を使わない行タイプは
+  {0,1},{0,2},{1,2} の 3 種しかなく 4 行取れない——値 0 も同様）。
+  よって**任意の整数 4×2 構成で span 3・eqpairs 0 のものは 108 クラス
+  のいずれかと恰好に同値**であり、分類は完備する。
+- **(T2) 活性計数**: 活性 66 クラス（minK=2 が 12・minK=3 が 54・
+  **minK=4 は存在しない**）・非活性 42。弦和の鏡映対での内訳は
+  α {1,2,3,4}/{2,3,4,5} が 48 クラス（活性 28）・β {1,2,3,5}/{1,3,4,5}
+  が 48（活性 28）・γ {1,2,4,5}（弦和 3 なし・行タイプ一意）が 12
+  （活性 10）。
+- **(T3) 完全二分法**: **活性 ⟺ 裸点なし**（裸点 = どの原子にも
+  乗らない点）。活性 66 は全点が少なくとも 1 原子に乗り、非活性 42 は
+  すべて裸点を持つ（38 は裸点ちょうど 1・4 は裸点 4 で原子は
+  ちょうど 1 個——単一 1111 が 2 クラス・単一 2111 が 2 クラス）。
+  すなわちこの族では非活性の原因は被覆の複雑性ではなく**原子の不在**
+  であり、裸点がなければ常に minK ≤ 3 で被覆できる。
+- **(T4) minK=2 の 12 クラスの被覆ペア型**: 8 クラスは 2×2111 のみ・
+  4 クラスは 2×2111 と 2×1111 の両方。2×1111 の被覆ペアは span 3 に
+  既に現れる（ただし当該クラスの原子構成は純 1111 ではないので
+  アメンド 1 の「純 1111 クラスの被覆ペアは span 4 初出」とは矛盾しない）。
+
+**エピステミック状態**: (T1) は全称証明（上記の構造論証・ℤ 上）。
+(T2)〜(T4) は 108 クラスの有限完全列挙による全称決定（分類が完備する
+ので「任意の span-3・eq0 整数構成」への全称文言が正当化される）。
+原子判定は独立 det4 全列挙（共線除外）で計算し、出版 dump の
+66 クラスとクラス集合・atypes・perU2/3/4・minK が完全一致
+（verify_span3_eq0.py・ALL MATCH）。
+
+### 3b. W=10 完全列挙（新規）
+
+- 構成 9,150,625（= C(11,2)⁴）・活性 605,855（= coverable）・
+  **deep 0**・クラス 116,869・交叉検証 9,178/9,178・218.3 秒。
+- **入れ子性 W=9 ⊆ W=10 完全成立**: W=10 の span ≤ 9 クラスは
+  ちょうど 83,222（= W=9 クラス数）で、W=9 の全クラスが per-class
+  データ込みで完全一致（0 不整合）。
+- minK 2/3/4 = 39,685/76,967/217（minK=4 は span 別に span-10 層で
+  57・eqpairs=0 活性は 35,152 クラス・span-10 層 8,941）。
+  minK ≤ 4 予想の有限支持は **15,750,003 構成**（W=4..10 累計）に拡大。
+- **二分法の W=10 での再確認**: 活性 = coverable（裸点なし ⟹
+  minK ≤ 4）が W=10 でも成立（deep = 0）。これにより「裸点なし ⟹
+  minK ≤ 4」予想（deep = 0 予想）の有限支持も 15.75M 構成に拡大。
+  span-3 族ではこれが全称決定済みで、さらに強く minK ≤ 3（3a・T3）。
+
 ## 再現手順
 
 ```sh
@@ -249,6 +303,8 @@ python3 scripts/four_row_peru_scan2.py 9            # アメンド 1（約 105 �
 python3 scripts/analyze_v2.py 8                     # analysis_v2_w8.log 再生成
 python3 scripts/verify_pair_types.py                 # アメンド 1 の検証器（約 2 秒）
 python3 scripts/verify_template_universal.py        # アメンド 2（約 3 秒）
+python3 scripts/verify_span3_eq0.py                # アメンド 3（約 5 秒）
+python3 scripts/four_row_peru_scan2.py 10          # アメンド 3（約 220 秒）
 ```
 scan は要約を stdout へ出力（出版 log は `> output/scan_v2_wN.log` で作成）。
 全クラス dump（classes_v2_wN.json）も毎回再生成される。
@@ -260,11 +316,14 @@ scan は要約を stdout へ出力（出版 log は `> output/scan_v2_wN.log` �
 - scripts/analyze_v2.py — dump の構造解析（analysis log 生成）
 - scripts/verify_pair_types.py — アメンド 1 の検証器（ペア 3 分類・純 1111 ペア/三重項の独立 det4 検証）
 - scripts/verify_template_universal.py — アメンド 2 の検証器（V1 因数分解・V2 6 分割全枚挙・V3 k=1..14 独立 det4・V4 出版 dump 照合）
+- scripts/verify_span3_eq0.py — アメンド 3 の検証器（216 構成→108 クラスの構造枚挙・独立 det4 活性計算・出版 dump 照合・裸点二分法・minK=2 ペア型）
 - output/verify_nf.log — 主張 1 の実行ログ
 - output/scan_v2_w6.log, scan_v2_w7.log, scan_v2_w8.log, scan_v2_w9.log — 完全列挙の実行ログ
 - output/analysis_v2_w6.log, analysis_v2_w7.log, analysis_v2_w8.log, analysis_v2_w9.log — 構造解析
 - output/verify_pair_types.log — アメンド 1 の検証ログ（ALL MATCH）
 - output/verify_template_universal.log — アメンド 2 の検証ログ（ALL MATCH・0 failures）
+- output/verify_span3_eq0.log — アメンド 3 の検証ログ（ALL MATCH・0 failures）
+- output/scan_v2_w10.log — W=10 完全列挙の実行ログ（アメンド 3）
 - output/notable_classes_w8.json — 注目クラス抽出（0-eqpair span3 全 66・最大対称・純テンプレート・quad-only 全 110・eq6 先頭 40・pair-only 先頭 20）
 
 ## エピステミック状態

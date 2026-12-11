@@ -1,0 +1,26 @@
+== verify_span3_eq0 (K2140 amend-3 complete classification) ==
+
+[V1] structural enumeration:
+     configs: 216 (expect 216)  classes: 108 (expect 108) -> PASS
+     mirror fixed points: 0 (expect 0) -> PASS
+
+[V2] independent det4 activity:
+     active: 66 (expect 66)  inactive: 42 (expect 42)
+     minK dist: {2: 12, 3: 54} (expect {2:12, 3:54}) -> PASS
+     alpha(48): act 28 inact 20  beta(48): act 28 inact 20  gamma(12): act 10 inact 2
+     (expect alpha 28/20, beta 28/20, gamma 10/2) -> PASS
+
+[V3] cross-check with published dump classes_v2_w4.json:
+     dump span3 eq0: 66 (expect 66)  set equal: True -> PASS
+     per-class mismatches: 0 (expect 0) -> PASS
+
+[V4] naked-point dichotomy:
+     active with union<8: 0 (expect 0)
+     inactive naked points: 1-pt 38 (expect 38)  4-pt 4 (expect 4)  other 0 (expect 0)
+     -> active ⟺ no naked point; active ⟹ minK<=3: PASS
+     4-naked classes: single 1111 2 (expect 2)  single 2111 2 (expect 2) -> PASS
+
+[V5] covering-pair types of the 12 minK=2 classes:
+     2x2111 only: 8 (expect 8)  2x2111+2x1111: 4 (expect 4) -> PASS
+
+== RESULT: ALL MATCH (0 failures expected) ==
