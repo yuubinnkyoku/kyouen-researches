@@ -1,0 +1,63 @@
+{
+ "eventful": 57,
+ "zeroSample": 40,
+ "conjOK": 97,
+ "conjFail": 0,
+ "spotFailTotal": 0,
+ "lamEq": 97,
+ "lamNe": 0,
+ "evMapCount": {
+  "lam-j kept": 0,
+  "lam-j negated": 0,
+  "j kept": 0,
+  "j negated": 0,
+  "NONE": 0,
+  "lam-1-j kept": 57
+ },
+ "tRel": {
+  "T_B=T_A^-1": 0,
+  "T_B=T_A": 0,
+  "T_B=T_A^T": 97,
+  "T_B=(T_A^-1)^T": 0,
+  "NONE": 0
+ },
+ "tRelZ": {
+  "T_B=T_A^-1": 0,
+  "T_B=T_A": 0,
+  "T_B=T_A^T": 39,
+  "T_B=(T_A^-1)^T": 0,
+  "NONE": 0
+ },
+ "evSameExamples": [
+  {
+   "br": "neg(949,493)",
+   "idx": 1,
+   "lam": 197,
+   "map": "lam-1-j kept",
+   "nev": 1
+  },
+  {
+   "br": "neg(377,197)",
+   "idx": 0,
+   "lam": 2709,
+   "map": "lam-1-j kept",
+   "nev": 1
+  },
+  {
+   "br": "neg(3809,3137)",
+   "idx": 1,
+   "lam": 125062,
+   "map": "lam-1-j kept",
+   "nev": 1
+  },
+  {
+   "br": "pos(89,17)",
+   "idx": 0,
+   "lam": 206,
+   "map": "lam-1-j kept",
+   "nev": 1
+  }
+ ],
+ "evDiffExamples": [],
+ "tNoneExamples": []
+}
