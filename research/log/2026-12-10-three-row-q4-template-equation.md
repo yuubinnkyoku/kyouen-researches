@@ -3626,3 +3626,25 @@ m=37 最終区間二重計算一致の記録・開示修正と K2076 frontmatter
    11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain
    owner 専限・check.py/build.py 未実行（repo checkout なし・慣例開示）・
    パソコン到達不可（scheduled task 実行）。
+
+
+## 追記 79（2026-12-11 12:4x-12:5xZ・高速レーン: comp0 完備性 VII の出版——P-G の mod 8 二重消去）
+
+1. **comp0 完備性 VII の出版（主張 61・アメンド 80・K2120 セクション追記・
+   MANIFEST 2 pin・scripts 1 件 + output 1 件）**: open lines の四次式の
+   mod 8 構造を解明し 2 つの全称定理を確立。**定理 P-G12**: 奇奇四次式の
+   最初の 2 係数は v₂ ≥ 5・= 3 で mod 8 で消え w² ≡ (t²+3)/4 (mod 8) →
+   t² ≡ 1 (mod 32) が必須——open 18 行中 10 行の奇奇分支が一撃死亡
+   （VI の走査 0 ヒットの理論的説明）。**定理 P-G13**: 両偶数対は
+   G(2a',2b') = 16G̃・t' 奇で G̃ ≡ 7 (mod 8) → universally 非平方——
+   VI の補題 P-G11 の even-even 走査ギャップを理論的に完全閉鎖。
+   **最終生存行 (2 ≤ s ≤ 400)**: [34, 62, 98, 190, 194, 254, 286, 322]
+   の 8 行の奇奇・異符号分支のみ。2/3-adic では全類 QR 互換で局所消去
+   不可。d-ジャンプ (12m) 深走査 8,000,000 点（|d| ≤ 1.93×10⁹）で
+   ヒットなし。手計算ミス 2 件（Jacobi 符号・t = 41 の mod 32 判定）を
+   機械検証が捕捉——各回の機機検証の価値を再実証。
+2. エピステミック: P-G12/P-G13 は全称紙証明（mod 8 合同計算）・生存類
+   は有限確認・走査は有限的裏付け・P-G 自体は予想のまま・11×11 空盤は
+   UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
+   check.py/build.py 未実行（repo checkout なし・慣例開示）・
+   パソコン到達不可（scheduled task 実行）。
