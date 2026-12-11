@@ -1,0 +1,12 @@
+C8(2774) = 8175  expect 8175  OK
+C8(1000001) = 6783710  expect 6783710  OK
+C8(2000001) = 15860954  expect 15860954  OK
+step at m=315585972: C8(m)−C8(m−1) = 19  expect 19  OK
+step at m=2153664774: C8(m)−C8(m−1) = 21  expect 21  OK
+step at m=5766072158: C8(m)−C8(m−1) = 23  expect 23  OK
+pre-boundary step at m=315585971: 17 = 1+2·8  OK
+pre-boundary step at m=2153664773: 19 = 1+2·9  OK
+pre-boundary step at m=5766072157: 21 = 1+2·10  OK
+== c8_check2: ALL OK ==
+(node:2282) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

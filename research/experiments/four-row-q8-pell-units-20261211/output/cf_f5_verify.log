@@ -1,0 +1,21 @@
+(0) seed chords = (445465,715719,908883,1067653)  census-SOL match=true  2ndDiff=(-8,-8)  QM²−PL²=8
+D=4096105  a0=2023  P=2173 Q=1885
+(3) D mod 8 = 1  → 半整数単元なし → ε が場の基本単元
+(1) T=112 (even=true)  a_j saved: 112 (0.0s)
+(2) state at 2T: a=4046 (m,d)=(2023,1) expect (2023,1) MATCH — 周期確認 OK
+(4) materializing epsilon via product tree...
+  materialized in 0.0s
+(5) U²−D·V² = 1
+  == +1  EXACT OK（T 偶 → p_{T−1} が norm+1 基本単元・ε₊ = ε）
+  toString 0.0s
+  digits(U)=67  digits(V)=64
+  sha256(U) = a124c347ad5da46d9bcb2fafa993fcbbb095afd1826f3be5eb999ab3d04bf99f
+  sha256(V) = 570f37e0ccaa3f9e5ce98921e5bf38b9f07a6377995d292d63ff3ccdebd4cfdc
+  U head=2623690785907841834392601869396094258501...  tail=...9396094258501902861264863636874872064001
+  V head=1296364440273750313833394026099398390407...  tail=...4026099398390407297776771462878763466560
+(6) next-gen (L',M'): QM'²−PL'² = 8  == 8  OK
+  chords 2ndDiff: e1=-8 e2=-8  OK
+  increasing=true allOdd=true
+  digits(d3_next)=73  sha256(d3_next)=51bc14efa11a33b80c3c10921ae9f5e6690bffc7102ad25b11c035787d55f662
+  d3_next head=5602382677302033146168920570425612324389...  tail=...2324389860118507591412004915436143345733
+total 0.0s

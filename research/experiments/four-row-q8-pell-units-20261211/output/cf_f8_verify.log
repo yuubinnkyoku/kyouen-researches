@@ -1,0 +1,32 @@
+D=573403507703437533025  a0=23945845311  P=31247717425 Q=18350252593
+(3) D mod 8 = 1  → 半整数単元なし → ε が場の基本単元
+(1) T=14097669 (even=false)  a_j saved: 14097669 (1.7s)
+(2) state at 2T: a=47891690622 (m,d)=(23945845311,1) expect (23945845311,1) MATCH — 周期確認 OK
+(4) materializing epsilon via product tree...
+  blocks: 3442 (10.2s)
+  tree level -> 27 (13.4s)
+  tree level -> 14 (14.1s)
+  tree level -> 7 (14.9s)
+  tree level -> 4 (15.7s)
+  tree level -> 2 (16.7s)
+  tree level -> 1 (17.8s)
+  materialized in 17.8s
+(5) U²−D·V² = -1
+  == −1  EXACT OK（T 奇 → p_{T−1} は負 Pell の基本解・場の基本単元）
+  ε₊ = ε₋²: U₊²−D·V₊² = 1  == +1  EXACT OK
+  toString 5.6s
+  digits(U)=7267182  digits(V)=7267171
+  sha256(U) = 89e7e81a929dc1a764295fbcbb468b17b4061874105246af3a2fcf050758dd60
+  sha256(V) = 0d0e7fb3fa3ca72f402edaf02e03df5f68931a0390a9ece7391f63cfa5f10ade
+  U head=1059574902323195927320985816844679521864...  tail=...2770385994676635142953466333408901541968
+  V head=4424879926017030562316864617439541059489...  tail=...8943881595013532778599209667092134957649
+  digits(U₊)=14534363  sha256(U₊)=f66abb7da222ecc3a138789c94b3b8603269982e13675259da8d94ed3a72e968
+  U₊ head=2245397947266420380280641892580108907126...  tail=...4203438310575751271499195423616130626049
+(6) next-gen (L',M'): QM'²−PL'² = 8  == 8  OK
+  chords 2ndDiff: e1=-8 e2=-8  OK
+  increasing=true allOdd=true
+  digits(d3_next)=14534371  sha256(d3_next)=3a3a27cef96c264744a05a3f1711371dcf7ecb209440eeb03d46d3056b218c02
+  d3_next head=3389498931434000766728161949693252373404...  tail=...0931577001959751663968867929533741890111
+total 46.3s
+(node:2506) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
