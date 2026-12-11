@@ -1,0 +1,70 @@
+=== Part A: 型対×オフセット代数（項リスト） ===
+k=1: terms=2 (c14=2, c15=0)
+  within-regime (a<=73): alpha14=2 beta14=-10 alpha15=0 beta15=0 inactive=0 maxA=6
+  full (all terms): alpha14=2 beta14=-10 alpha15=0 beta15=0
+k=2: terms=50 (c14=10, c15=40)
+  within-regime (a<=2773): alpha14=10 beta14=-866 alpha15=40 beta15=-3376 inactive=0 maxA=146
+  full (all terms): alpha14=10 beta14=-866 alpha15=40 beta15=-3376
+k=3: terms=162 (c14=18, c15=144)
+  within-regime (a<=105301): alpha14=18 beta14=-33378 alpha15=144 beta15=-309224 inactive=0 maxA=5546
+  full (all terms): alpha14=18 beta14=-33378 alpha15=144 beta15=-309224
+k=4: terms=338 (c14=26, c15=312)
+  within-regime (a<=1067653): alpha14=26 beta14=-1267978 alpha15=312 beta15=-18662808 inactive=0 maxA=210602
+  full (all terms): alpha14=26 beta14=-1267978 alpha15=312 beta15=-18662808
+k=5: terms=578 (c14=34, c15=544)
+  within-regime (a<=1893727): alpha14=34 beta14=-13762274 alpha15=540 beta15=-265389920 inactive=4 maxA=1879954
+  full (all terms): alpha14=34 beta14=-13762274 alpha15=544 beta15=-273613604
+k=6: terms=882 (c14=42, c15=840)
+  within-regime (a<=2000001): alpha14=34 beta14=-13762274 alpha15=800 beta15=-759283836 inactive=48 maxA=1999028
+  full (all terms): alpha14=42 beta14=-35794062 alpha15=840 beta15=-864275168
+
+=== Part B: regime 3 直接全ペア列挙（交差検証） ===
+m=2774: N=8175 pairs=33411225 cand=134534 0.4s
+  direct: c14=26874 c15=107660 c16=33276691 bad3=0 badRows=0
+  algebra: c14=26874 c15=107660 c16=33276691  MATCH
+m=3002: N=9315 pairs=43379955 cand=167248 0.6s
+  direct: c14=29156 c15=138092 c16=43212707 bad3=0 badRows=0
+  algebra: c14=29156 c15=138092 c16=43212707  MATCH
+m=3495: N=11780 pairs=69378310 cand=240214 0.7s
+  direct: c14=35074 c15=205140 c16=69138096 bad3=0 badRows=0
+  algebra: c14=35074 c15=205140 c16=69138096  MATCH
+m=4937: N=18990 pairs=180300555 cand=458864 2.3s
+  direct: c14=55488 c15=403376 c16=179841691 bad3=0 badRows=0
+  algebra: c14=55488 c15=403376 c16=179841691  MATCH
+m=5547: N=22040 pairs=242869780 cand=556012 3.1s
+  direct: c14=66468 c15=489544 c16=242313768 bad3=0 badRows=0
+  algebra: c14=66468 c15=489544 c16=242313768  MATCH
+unfiltered m=2774: c14=26874 c15=107660 bad3=0 badRows=0 — filter validation PASS
+
+=== Part C/D: Laurent 係数と K2053 T2/T3 整合 ===
+k=1: C_k=20000.0000 (T2 claim 20000.0000 MATCH)
+  a_k=16.00000000 b_k=129.00000000 e_k=688.00000000
+  i_k=12.00000000  c_k=a−i=4.00000000 (T3 claim 4.00000000 MATCH)
+k=2: C_k=33333.3333 (T2 claim 33333.3333 MATCH)
+  a_k=0.26666666 b_k=-2816.15555555 e_k=-159062.45925925
+  i_k=-22.93333333  c_k=a−i=23.20000000 (T3 claim 23.20000000 MATCH)
+k=3: C_k=36000.0000 (T2 claim 36000.0000 MATCH)
+  a_k=-658.22222222 b_k=-868968.33333333 e_k=-976915215.11111111
+  i_k=-701.33333333  c_k=a−i=43.11111111 (T3 claim 43.11111111 MATCH)
+k=4: C_k=37142.8571 (T2 claim 37142.8571 MATCH)
+  a_k=-17791.73626373 b_k=-554241702.67346938 e_k=-17111496596904.45391343
+  i_k=-17854.81318681  c_k=a−i=63.07692307 (T3 claim 63.07692307 MATCH)
+k=5: C_k=37777.7777 (T2 claim 37777.7777 MATCH)
+  a_k=-143386.95424836 b_k=-37512313341.01597676 e_k=-9800262636125749.18292584
+  i_k=-143469.54248366  c_k=a−i=82.58823529 (T3 claim 83.05882352 DIFFERS)
+k=6: C_k=30909.0909 (T2 claim 38181.8181 DIFFERS)
+  a_k=153459.91443850 b_k=85518607271.90131259 e_k=47736466352605735.32257921
+  i_k=153337.32620320  c_k=a−i=122.58823529 (T3 claim 103.04761904 DIFFERS)
+
+=== 厳密評価と残差チェック（O(m⁻⁴)） ===
+k=1 m=60: exact=-26117.72858130 pred=-26113.70370370 diff·m⁴=-52162413.701689
+k=2 m=2500: exact=-33321.52323721 pred=-33321.53005934 diff·m⁴=266489321692.828299
+k=3 m=100000: exact=-35759.87613996 pred=-35759.87654505 diff·m⁴=40508890737103955.039618
+k=4 m=1000000: exact=-36460.77926922 pred=-36460.79953423 diff·m⁴=20265006032509270325893.820603
+k=5 m=1890000: exact=-34451.36573807 pred=-34460.16337897 diff·m⁴=112257004105952791374576146.024322
+k=6 m=2000000: exact=-34197.39308861 pred=-34126.00608114 diff·m⁴=-1142192119404875462522684965.731960
+
+k=6 beyond-census (hypothetical, all 882 terms active): alpha14=42 alpha15=840
+  → T2 の −10⁴·42/11 と T3 の 2164/21 は m ≥ 3787455 でしか実現しない（census 外）
+
+written: output/eps2_regime36_summary.json
