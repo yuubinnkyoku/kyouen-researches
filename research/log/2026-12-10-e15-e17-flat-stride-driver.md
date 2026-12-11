@@ -435,3 +435,115 @@ chain-owner-only; pn/dn and solved counts are not distances or
 outcomes. check.py/build.py not run (no repo checkout in this
 environment; standing disclosure). Author computer unreachable
 (scheduled task execution).
+
+## Session G (2026-12-11 ~03:40-06:5xZ: reset-storm recovery; w6e pass-1 measure re-run; pass-2 judgment (2 generations) + fresh byte-pair generations; Amendment 12 publication)
+
+1. **Reset storm and G1 closure.** Four sandbox resets (~03:40-04:10Z)
+   destroyed the G1 checkpoint backing data (EIO) and tore the w6e
+   pass-1 checkpoint (torn -> EIO, not resumable). The sibling G1
+   lane completed and published the G1 gate instead (commit 3d87bdd3,
+   04:18:45Z: w6i byte-reproduction PASS, stdout byte-identical,
+   24/24 cycle census match), so the G1 retry is CLOSED. Failure
+   lessons recorded on the shared blackboard (cycle-observations.md):
+   multiple walkers on one ckpt dir (tmp-rename ENOENT collisions),
+   the sync layer tearing ckpts, multiple containers writing one log
+   path. Countermeasure: all subsequent walks run in isolated CWDs
+   (work-w6e-fresh/, work-w6e-pass2/, work-w6e-pair/,
+   work-w6e-pair2/), and the published pair generation writes its
+   logs inside the shared tree.
+2. **w6e pass-1 measure re-run (fresh deterministic, single
+   generation, ~17 min).** pos(2026009,53353): 8 cycles, sumLam
+   5,151,268,186, maxLam 858,595,550, groups 7,191/7,191, classes
+   7,344, unresWalk=0, DEAD=2754 live=4320 hardFpp=3378 D2=162
+   D3=0 boundD3=3216, E15_TOTAL_BAD=0, ckpt complete=true. Full
+   census (lam/events/groups/classes): #1 858,519,286/1/1178/1200;
+   #2 858,546,724/0/1312/1350; #3 429,266,101/0/705/720; #4
+   429,230,829/0/792/810; #5 858,595,550/0/944/960; #6
+   858,563,786/0/1056/1080; #7 429,279,165/0/568/576; #8
+   429,266,745/0/636/648. Cycles #1-#4 reproduce the recovered
+   torn-ckpt facts EXACTLY (deterministic walk confirmed end to
+   end); #5-#8 are new census facts. Regime: 858M x2, 429M x2, 858M
+   x2, 429M x2 (w6i-like pairing); only cycle#1 is eventful. Pass-2
+   feasibility: maxLam 858,595,550 << ~10G so the standard
+   stride-1024 kit covers it.
+3. **w6e pass-2 judgment run1 (two generations).** Launched
+   04:39:39Z in the isolated CWD work-w6e-pass2/ with
+   E15_WALK_CAP=858595550, E15_STREAM_DIAG=1, ckpt dir
+   e16-ckpt-w6e-run1 (the dir existed EMPTY since 04:27Z, judged a
+   dead launch of the pre-compaction session and reused as-is;
+   claimed on the blackboard 04:33Z). S1 57/57 PASS; generation 1
+   walked cycles #1-#5 (each lambda matching the pass-1 census
+   exactly) and was killed by the ~05:10Z sandbox reset
+   mid-cycle#6; its logs were lost to the reset open-file sync gap
+   but its five cycle facts were recorded on the blackboard before
+   the loss and its inter-cycle checkpoint (cyclesDone=5,
+   assigned=4931) survived healthy. Generation 2 (E16_RESUME=1,
+   05:12:13Z) re-walked cycles #6-#8 deterministically and
+   completed at 05:21Z: W pos(2026009,53353) classes=7344
+   DEAD=2754 live=4320 hardFpp=3378 D2=162 D3=0 boundD3=3216 |
+   pl=360 census main=38 flip=38 both=2 neither=282 unreal=3960 |
+   maxlam=858595550 maxwin=1717191246 unres=0 constr=5
+   constrSkip=355 diffAlg=0/0, E15_TOTAL_BAD=0; S3
+   remaining===2382 asserted; new operative bound 7,490 -> 4,556
+   (wave-6e exact neither 282). The resume banner is stderr-only
+   (verified: 0 'resumed' lines in the stdout), so the published
+   stdout is exactly the single-generation format.
+4. **w6e byte-pair (three fresh generations, one with full logs -
+   operational disclosure).** The first pair attempt
+   (e17w6e_pair.js, sha256 a260f8b7..., ckpt dir
+   e16-ckpt-w6e-pair, launched 05:22Z in the isolated CWD
+   work-w6e-pair/) re-walked the branch from scratch and completed
+   all 8 cycles in its own container, but its stdout/stderr had
+   been redirected to a container-local path OUTSIDE the shared
+   staging tree and are not recoverable; its complete checkpoint
+   IS in the shared tree and is byte-identical to the run1
+   checkpoint (sha256
+   3893bb2ebee0a9f43428d055e71f097d7291405b0f5c1337c32aa0bd812fd856).
+   A second launch of the same bundle (05:31:12Z, ckpt dir
+   work/e16-ckpt-w6e-pair) landed cycle#1 (lam 858,519,286,
+   events=1, 1,178 groups / 1,200 classes, matching the census
+   digit-for-digit) and then stalled with the end of its
+   container. The PUBLISHED pair evidence is therefore a third
+   fresh generation with logs written inside the shared tree: the
+   pair2 kit (make_e17w6e_pair2.py + my_sections_w6e_pair2.js ->
+   e17w6e_pair2.js, sha256 d43c5e43..., 95,455 B, verified to
+   differ from e17w6e_pair.js ONLY in the checkpoint-directory
+   string), launched 05:49:10Z in the isolated CWD
+   work-w6e-pair2/ (ckpt dir e16-ckpt-w6e-pair2, no kill, no
+   resume, completed 06:07Z): stdout byte-identical to the
+   run1 completing generation's (sha256
+   b436a47b9058e2bd2feec12ada7e48271302355ca8bbfb112cbb8005255778f9),
+   complete checkpoint byte-identical (sha256
+   3893bb2ebee0a9f43428d055e71f097d7291405b0f5c1337c32aa0bd812fd856),
+   all 8 cycle stream lines matching the judgment facts
+   digit-for-digit (including events=1 on cycle#1 and the
+   858M/429M pairing). A resumed generation (run1 gen2, cycles
+   #6-#8) and TWO fresh generations (the first pair attempt,
+   ckpt-only; pair2, full logs) agree on every output byte.
+5. **Publication (Amendment 12).** The wave-6e judgment is
+   published as README Amendment 12: the 9 kit scripts
+   (make_e17w6e.py, my_sections_w6e.js, e17w6e_wave6e.js,
+   make_e17w6e_pair.py, my_sections_w6e_pair.js, e17w6e_pair.js,
+   make_e17w6e_pair2.py, my_sections_w6e_pair2.js,
+   e17w6e_pair2.js; all three bundles pushed, w6c protocol: every
+   completing run is driven by its bundle directly),
+   output/w6e-run1/, output/w6e-pair/ (the pair2 generation's
+   evidence), data/w6e-cycle-census.jsonl (8 lines), MANIFEST pin
+   update (README pin included), K2039 amendment 11, and this
+   session entry. The operative chain after this amendment reads
+   7,490 -> 4,556 (wave-6e), kept boundD3 2,382 (w6g 1,770 +
+   w6h 24 + w6j 474 + w6k 114). w6g/w6h/w6j/w6k remain in flight
+   with their owning lanes. w6k note: this lane resumed the w6k
+   e19 production walker at 05:39Z (E19_RESUME=1, run1c: cycle#2
+   walked from pos 7.5G to 10G, matched=119), then SIGTERM-paused
+   it at 05:49Z to give the pair2 generation the container's CPU
+   (mid-cycle ckpt loss <= 500M steps, the designed unit); it is
+   resumed with E19_RESUME=1 after this publication. The w6k
+   byte-pair run2 remains an open item.
+
+Epistemic state (Session G): 11x11 empty-board outcome UNKNOWN. The
+wave-6e judgment is a neither-orbit bound shrinkage only (7,490 -> 4,556);
+no verdict is consumed; WIN/LOSS adjudication is chain-owner-only;
+pn/dn and solved counts are not distances or outcomes. check.py/build.py
+not run (no repo checkout in this environment; standing disclosure).
+Author computer unreachable (scheduled task execution).

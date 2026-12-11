@@ -505,3 +505,96 @@ WIN/LOSS 裁定は chain owner 専限・pn/dn や solved 数は距離でも勝�
   verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・pn/dn や solved
   数は距離でも勝敗でもない・check.py/build.py 未実行（repo checkout
   なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
+
+## amendment 11: wave-6e 判定確定（pos(2026009,53353) exact neither 282・neither-orbit 上界 7,490 → 4,556）+ e18 two-pass 初の完全走破 + resume世代×fresh世代2本の byte-pair
+
+- **wave-6e 判定（kept boundD3 の 57% を占める最大未判定分岐）**:
+  pos(2026009,53353)（classes 7,344・boundD3 3,216・bigd4 census にも
+  census-mid2 にも先行周期センサスなし）を、e18 two-pass 設計
+  （amendment 10）で初めて最後まで走破した。pass-1 計測は出版済み
+  amendment 10 kit（e18pass1_bundle.js・pin 6f7ea900…）の純CF歩行で
+  孤立CWD・単一世代・kill/resume なしの新規実行: **8周期・sumLam
+  5,151,268,186・maxLam 858,595,550・groups 7,191/7,191・classes
+  7,344・unresWalk=0・ckpt complete=true**。計測の周期 #1-#4 は
+  reset-storm で失われた旧 walker から回収した torn-ckpt 事実と
+  EXACT 一致（決定論的歩行の全経路確認）、#5-#8 は新事実。周期構造は
+  w6i 型のペアリング（858M×2・429M×2・858M×2・429M×2）で
+  eventful は cycle#1 のみ（events=1・lam 858,519,286・1,178 groups /
+  1,200 classes）、他7周期は全て events=0（e19 での再判定時の
+  short-circuit 候補）。
+- **pass-2 判定（E15_WALK_CAP=858595550）**: S1 57/57 の後、
+  W pos(2026009,53353) classes=7344 DEAD=2754 live=4320 hardFpp=3378
+  D2=162 D3=0 boundD3=3216 | pl=360 census main=38 flip=38 both=2
+  neither=282 unreal=3960 | maxlam=858595550 maxwin=1717191246
+  unres=0 constr=5 constrSkip=355 diffAlg=0/0、E15_TOTAL_BAD=0。
+  run1 は2世代構成: gen1（04:39:39Z 起動・孤立CWD work-w6e-pass2/）
+  は周期 #1-#5 を歩行（各λは pass-1 センサスと EXACT 一致）後、
+  ~05:10Z の sandbox reset で周期#6 途中で死亡（stdout/stderr は
+  reset の open-file sync gap で消失、5周期の事実は事前に黒板へ
+  記録済み、周期境界 ckpt cyclesDone=5 assigned=4931 は健全生存）。
+  gen2 は E16_RESUME=1 で 05:12:13Z に再開（stderr に resume banner
+  `[e16 pos(2026009,53353)] resumed: assigned=4931 cyclesDone=5
+  unresJudged=0 neitherConstr=0`）、周期 #6-#8 を reduced entry state
+  から決定論的に再歩行し 05:21Z に完走（ckpt complete=true・
+  cyclesDone=8・assigned=7191・unresJudged=0）。出版 stdout は gen2 の
+  もの（resume banner は stderr 専用のため stdout は単一世代形式
+  そのもの）。
+- **byte-pair（fresh 世代2本 + resume 世代・運用開示つき）**:
+  第1 pair 試行（e17w6e_pair.js・sha256 a260f8b7…・ckpt dir
+  e16-ckpt-w6e-pair・孤立CWD work-w6e-pair/・05:22Z 起動）は自コンテナで
+  全8周期を新規単一世代として完走したが、stdout/stderr が共有
+  staging tree の外（コンテナローカルパス）へリダイレクトされていた
+  ため本環境から回収不能（開示）・完走 ckpt は共有 tree に存在し
+  run1 完走 ckpt と byte-identical（sha256
+  3893bb2ebee0a9f43428d055e71f097d7291405b0f5c1337c32aa0bd812fd856・
+  cyclesDone=8・assigned=7191・catNeither=282）。同一 bundle の第2
+  起動（05:31:12Z・ckpt dir work/e16-ckpt-w6e-pair）は cycle#1
+  （lam 858,519,286・events=1・1,178 groups / 1,200 classes・
+  センサスと桁まで一致）を着地後コンテナ終了で停滞。**出版した
+  pair エビデンスは第3の新規世代（pair2）**: pair2 kit
+  （make_e17w6e_pair2.py + my_sections_w6e_pair2.js →
+  e17w6e_pair2.js・sha256 d43c5e43…・95,455B・出版済み pair bundle
+  a260f8b7 と ckpt dir 文字列のみ相違する事を diff 正規化で機械
+  検証済み）を孤立CWD work-w6e-pair2/ から 05:49:10Z に新規単一
+  世代で起動し、**ログを共有 tree 内に書いて** 06:07Z に完走
+  （kill・resume なし・8周期全部を一続きで歩行）。stdout は run1
+  完走世代と byte-identical（sha256
+  b436a47b9058e2bd2feec12ada7e48271302355ca8bbfb112cbb8005255778f9・
+  両 run 同一）、完走 ckpt も byte-identical（sha256
+  3893bb2ebee0a9f43428d055e71f097d7291405b0f5c1337c32aa0bd812fd856）。
+  pair2 の新規世代は全8周期を最初から再歩行し、全8本の cycle stream
+  line が判定 run の事実と桁まで一致（cycle#1 の events=1 と
+  ペアリング構造を含む）。resume 世代（run1 gen2・周期 #6-#8）と
+  fresh 世代2本（第1 pair 試行・周期 #1-#8・ckpt のみ、pair2・
+  周期 #1-#8・全ログ）が全出力 byte で一致したことで、w6i の3世代
+  一致を上回る独立検証となった。
+- **クロス実装検証**: 判定 run の8周期 λ（gen1 #1-#5 + gen2 #6-#8、
+  全て pair の fresh 世代で再導出）は pass-1 計測（独立 bundle
+  e18pass1_bundle.js）のセンサスと全タプル (lam, events, groups,
+  classes) で完全一致。8周期の λ マルチセットは2レジームで閉じる
+  （858M 群: 858,519,286 / 858,546,724 / 858,595,550 / 858,563,786、
+  429M 群: 429,266,101 / 429,230,829 / 429,279,165 / 429,266,745）。
+- **上界算術（S3・run 内 assert）**: 20,432 → 18,060 (wave-1) →
+  14,788 (wave-2) → 13,368 (wave-3) → 12,764 (wave-4) → 10,966
+  (wave-6a) → 10,326 (wave-6b) → 8,528 (wave-6f・amendment 7) →
+  8,380 (wave-6i・amendment 9) → 7,490 (wave-6c・amendment 10) →
+  **4,556 (wave-6e・本 amendment)** = 412 + 730 + 346 (w6a) +
+  48 (w6b) + 346 (w6f) + 4 (w6i) + 6 (w6c) + 282 (w6e) + kept
+  boundD3 2,382（neg(1338397,1020548) 1,770 + pos(8875105,825266)
+  24 + neg(2992580,1533781) 474 + neg(17305348,12046613) 114）。
+  remaining===2382 asserted。
+- **出版物**: scripts 9本（make_e17w6e.py・my_sections_w6e.js・
+  e17w6e_wave6e.js（bundle も出版・両完走 run の直接駆動物・w6c
+  プロトコル）・make_e17w6e_pair.py・my_sections_w6e_pair.js・
+  e17w6e_pair.js（第1 pair kit）・make_e17w6e_pair2.py・
+  my_sections_w6e_pair2.js・e17w6e_pair2.js（出版 pair 世代の駆動
+  物））+ output/w6e-run1/（stdout・stream diag・完走 ckpt）+
+  output/w6e-pair/（pair2 世代の stdout・stream diag・完走 ckpt）+
+  data/w6e-cycle-census.jsonl（8行）+ README Amendment 12 +
+  MANIFEST pin 更新（README pin 含む）+ 本 amendment。
+- **エピステミック状態**: 11×11 空盤は **UNKNOWN のまま**（w6e 判定は
+  neither-orbit 上界の縮小のみで勝敗を意味しない・neither=282 は
+  pos(2026009,53353) の exact neither 類数で WIN/LOSS ではない）。
+  verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・pn/dn や solved
+  数は距離でも勝敗でもない・check.py/build.py 未実行（repo checkout
+  なし・慣例開示）・パソコン到達不可（scheduled task 実行）。

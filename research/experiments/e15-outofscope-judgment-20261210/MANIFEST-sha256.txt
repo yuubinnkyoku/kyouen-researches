@@ -1,4 +1,4 @@
-1a02a0bae8028b0113fdf568d75dd3c895fa35235cfd4fe495afccb4160ac295  README.md
+50d48e02ec68fe6f189d9f49e5a22b3117d53a9c4261dc57c922da7da344fd8e  README.md
 b0a9df9b002065583a73d388f03b14405e674447f0d5c1da35f900ba0a14f8a9  scripts/make_e15.py
 8bb8b321b434ed6da56d534aeb2790e5ad81f5effe83620543b9d6dd5ace4ef1  scripts/e15_block.js
 1362969f9e885901f92b924ddb974092713034c8904f7400ae3498ce64d10a37  scripts/e15_main.js
@@ -316,4 +316,77 @@ generations overwritten before the takeover) and are covered by the
 byte-identical-at-78 checkpoint substitution rule (5afb2478...,
 cyclesDone=78 assigned 6154, both runs) plus the census table, as
 disclosed in README Amendment 7. Files from earlier amendments are
+unchanged.
+d373cd6b114379a21f7e70992f01daf7aec165309da1db0c176c71e54a1269f6  scripts/make_e17w6e.py
+9afb5fd7e38a5ddc44b81b7254165a45d479c28061135ebcd38118c6cb3135d0  scripts/my_sections_w6e.js
+c9b7707c78ad6078a217aff2d0ebeed2c65a005c429af6e8b521b8defa7e0f5c  scripts/e17w6e_wave6e.js
+ba300cb9dd5f50062009bc736dc8c566351d54d963be1b984cc3685f45e32659  scripts/make_e17w6e_pair.py
+26b7f17c496c18c9510cacfc21a8abe52b9162a26d7c22532221c0e025f0020a  scripts/my_sections_w6e_pair.js
+a260f8b786ad0e6f6708dd1a0928cef6308cf18065f8d8bf5a0e7f31a5e8ef98  scripts/e17w6e_pair.js
+8fd856b4a9e22071dfb705ece3efa8bcd2983c56faeadb1f0934752cedb28b11  scripts/make_e17w6e_pair2.py
+3aac4213a1b65a1451181e57b71c2ed6f5a8710932f8c7a4038cf7adf8936f98  scripts/my_sections_w6e_pair2.js
+d43c5e43f9196fcb913a20818d15aae64dddae3a7d0d79de7794984c55c7234e  scripts/e17w6e_pair2.js
+b436a47b9058e2bd2feec12ada7e48271302355ca8bbfb112cbb8005255778f9  output/w6e-run1/e15.log
+709ae6b83aa7ed33ca5537133cf6fa82aef9f5163ed066469d3a8d8f426a685e  output/w6e-run1/w6e-run1-stream-diag.txt
+3893bb2ebee0a9f43428d055e71f097d7291405b0f5c1337c32aa0bd812fd856  output/w6e-run1/pos_2026009_53353_.e16ckpt.json
+b436a47b9058e2bd2feec12ada7e48271302355ca8bbfb112cbb8005255778f9  output/w6e-pair/e15.log
+26c674de21e3be6a6a293e96c7de2df586976eefacf6cfa1fae4f99b6488ac4f  output/w6e-pair/w6e-pair-stream-diag.txt
+3893bb2ebee0a9f43428d055e71f097d7291405b0f5c1337c32aa0bd812fd856  output/w6e-pair/pos_2026009_53353_.e16ckpt.json
+002d8e3819a624608c2297dbcf0db252a909bd7e79fb75a5cc1713c0b1523569  data/w6e-cycle-census.jsonl
+
+note (amendment 12, wave-6e judgment): scripts/make_e17w6e.py +
+scripts/my_sections_w6e.js splice the wave-6e bundle
+scripts/e17w6e_wave6e.js (c9b7707c78ad6078a217aff2d0ebeed2c65a005c429af6e8b521b8defa7e0f5c,
+95,454 B) from the pinned e11 / e13_block / e15_block_flat /
+e17_main_resume blocks plus the S1 head, with the single-branch S2
+for pos(2026009,53353) (ckpt dir e16-ckpt-w6e-run1; S3 asserts the
+published wave-6f+w6i+w6c-landed baseline e15WBound===3216,
+remaining===2382); the bundle is pushed because the completing
+judgment run is driven by its bundle directly (wave-6c protocol).
+scripts/make_e17w6e_pair.py + scripts/my_sections_w6e_pair.js are
+the identical sections with ckpt dir e16-ckpt-w6e-pair ->
+scripts/e17w6e_pair.js (a260f8b786ad0e6f6708dd1a0928cef6308cf18065f8d8bf5a0e7f31a5e8ef98,
+95,454 B, pushed), the byte-pair re-execution driver.
+scripts/make_e17w6e_pair2.py + scripts/my_sections_w6e_pair2.js are
+again the identical sections with ckpt dir e16-ckpt-w6e-pair2 ->
+scripts/e17w6e_pair2.js (d43c5e43f9196fcb913a20818d15aae64dddae3a7d0d79de7794984c55c7234e,
+95,455 B, pushed; verified to differ from e17w6e_pair.js ONLY in the
+checkpoint-directory string), the driver of the PUBLISHED pair
+generation. This is the first branch carried through the full e18
+two-pass design (Amendment 10): the pass-1 measure (the published
+e18pass1_bundle.js kit, pin 6f7ea900...) measured the branch fresh
+(8 cycles, sumLam 5,151,268,186, maxLam 858,595,550, groups
+7,191/7,191, classes 7,344, ckpt complete=true; cycles #1-#4
+reproducing the recovered torn-checkpoint facts exactly, #5-#8 new),
+and the judgment run used E15_WALK_CAP=858595550. The judgment run1
+spans two generations: generation 1 (04:39:39Z) walked cycles #1-#5
+and was killed by the ~05:10Z sandbox reset mid-cycle#6 (its logs
+lost to the reset open-file sync gap, its five cycle facts recorded
+on the lane blackboard, its cyclesDone=5 checkpoint surviving
+healthy); generation 2 (E16_RESUME=1, 05:12:13Z) re-walked cycles
+#6-#8 and completed at 05:21Z. output/w6e-run1/ holds the
+completing generation's evidence (e15.log b436a47b..., the untrimmed
+stream diag with the resumed banner and the cycle #6-#8 lines, and
+the complete=true checkpoint 3893bb2e...: cyclesDone=8, assigned=7191,
+catNeither=282, unresJudged=0). The byte-pair has three fresh
+generations (operational disclosure): the first pair attempt
+(e17w6e_pair.js, launched 05:22Z) completed all 8 cycles in its own
+container, but its stdout/stderr were redirected to a
+container-local path outside the shared tree and are not
+recoverable; its complete checkpoint IS in the shared tree and is
+byte-identical to the run1 checkpoint (3893bb2e...). A second launch
+of the same bundle (05:31:12Z) landed cycle#1 and stalled with its
+container. The PUBLISHED pair evidence is therefore the third fresh
+generation, driven by e17w6e_pair2.js (launched 05:49:10Z, isolated
+CWD, no kill, no resume, logs written inside the shared tree):
+output/w6e-pair/ holds its evidence (e15.log b436a47b...,
+byte-identical to the run1 stdout; the pair stream diag carrying all
+8 cycle lines of the fresh generation; and the complete=true
+checkpoint 3893bb2e..., byte-identical to the run1 checkpoint). All
+8 re-walked cycle lambdas match the judgment run's facts
+digit-for-digit, which also reproduce the pass-1 measure's census
+exactly (all 8 (lam, events, groups, classes) tuples).
+data/w6e-cycle-census.jsonl is the 8-cycle census (key, cycle, lam,
+events, groups, classes; Sigma-lam 5,151,268,186, 7,191/7,191 groups;
+only cycle#1 eventful, events=1). Files from earlier amendments are
 unchanged.
