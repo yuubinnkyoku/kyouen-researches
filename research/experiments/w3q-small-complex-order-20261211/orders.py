@@ -159,7 +159,11 @@ def lattice_data(record, k):
     if not kernel_rank:
         return {"beta": 0, "omega": 0, "factors": [], "diag": [],
                 "generators": [], "delta_vectors": [], "rank": rank_a}
-    tail = [row[rank_a:] for row in vinv]
+    # Coordinates of a vector in the basis {V[:, j]}_{j >= rank_a} are the last
+    # kernel_rank *rows* of Vinv, not its last columns.  Round 96 shipped the transposed
+    # slice; it was masked because in every rebuilt degree either rank_a = 0, the kernel
+    # was zero, or A_(k+1) was zero (round 97 audit, defect 1).
+    tail = vinv[rank_a:]
     coords = [[0] * columns for _ in range(kernel_rank)] if not columns else \
         [row[:columns] for row in matmul(tail, a_next)]
     if columns:
@@ -232,8 +236,11 @@ def analyse(record):
             "dead": dead[k],
             "beta": data[k]["beta"],
             "omega": data[k]["omega"],
-            "even_factors": len(data[k]["factors"]),
-            "exponent_excess": data[k]["omega"] - len(data[k]["factors"]),
+            # Count *even* factors, not all of them: t_k = dim T_k/2T_k is defined by the
+            # 2-part, and a Z/9 factor has no 2-part (round 97 audit, defect 6).
+            "even_factors": sum(1 for value in data[k]["factors"] if value % 2 == 0),
+            "exponent_excess": data[k]["omega"] - sum(
+                1 for value in data[k]["factors"] if value % 2 == 0),
             "factors": data[k]["factors"],
             "rank_delta": rank_delta[k],
             "r": torsion_hit[k],
