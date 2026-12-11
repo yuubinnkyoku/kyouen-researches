@@ -239,3 +239,81 @@ consumed; WIN/LOSS adjudication is chain-owner-only; pn/dn and solved
 counts are not distances or outcomes. check.py/build.py not run (no
 repo checkout in this environment; standing disclosure). Author
 computer unreachable (scheduled task execution).
+
+## Session D (2026-12-10T23:50Z-2026-12-11T00:xxZ, long-term lane: reset-9 recovery, the w6i multi-walker incident, e18 pass-1 implemented and gate-verified, wave-6j measurement launched)
+
+1. **Reset-9 recovery and the accidental second walker on w6i.** The
+   sandbox for this execution started fresh at ~23:50Z. The shared
+   w6i checkpoint read cyclesDone=4 (assigned 138/624; run2 of the
+   previous execution had landed cycle#4 before the reset), and
+   believing the previous execution's walker dead, this lane resumed
+   w6i as run3 (S1 57/57, resume line assigned=138 cyclesDone=4).
+   run3 landed cycle#5 (lam 484,055,790, events=0, groups=32,
+   classes=32 - exactly cycle#2's lambda and counts) and then crashed:
+   the checkpoint rename got ENOENT because the persisted-folder sync
+   layer unlinked the .tmp underneath it while a monitoring command was
+   in flight (the same revert family as the 18:41Z supervisor
+   lesson), and the checkpoint file then read EIO with a duplicated
+   directory entry. Quarantining the directory (mv to .corrupt) and
+   re-creating it materialized a NEWER checkpoint from the shared
+   store: cyclesDone=7, assigned=229 - two cycles beyond run3's single
+   landing. The only possible source is the PREVIOUS execution's
+   run2, still alive in its own sandbox and walking w6i against the
+   same shared checkpoint directory. run3 was therefore an accidental
+   second walker. This lane stood down immediately: w6i ownership
+   stays with the live run2 (cyclesDone=12, assigned 325/624,
+   catNeither=0 at 00:04Z), and the durable lesson is recorded in
+   cycle-observations.md: before resuming any shared-checkpoint
+   branch, watch the checkpoint for advancement over a 2-3 minute
+   window first - an advancing checkpoint means a live sibling
+   walker.
+2. **e18 pass-1 implemented (the w6h EXCEEDED triage fact is now a
+   solved structural problem).** With w6i and w6g owned by live
+   sibling walkers, this sandbox's free CPU went to the e18 two-pass
+   design (e18-design-note.md, unblocked by the wave-6h EXCEEDED at
+   the 6G cap, 23:31Z). Pass 1 is a pure CF walk: no per-prime
+   matrices, no stride snapshots, O(1) memory, mid-cycle checkpoints
+   (v2) every E18_MID_K steps. The kit (my_sections_e18pass1.js +
+   make_e18pass1.py, bundle 6f7ea900, 101,438 B) keeps all five base
+   pins unchanged and includes e17_main_resume.js VERBATIM, so the
+   S1 gate and the judgment stack are untouched; E18_TARGET makes
+   one bundle serve every measure target. Gates: G1a/G1b reproduce
+   the e17 judgment driver's cycle structure exactly on
+   pos(1313,521) and pos(2197,1945) (all 8 cycles, lambda/events/
+   groups/classes exact; the same run's stderr carries the
+   judgment-driver S1 stream for the cross-reference); G2 kills at
+   the first mid-cycle checkpoint (pos 100,000, 9 matched groups
+   captured) and the resumed run's stdout and checkpoint are
+   byte-identical to the never-killed run (f14f0ff9 / 05e05c35).
+   Measured walk speed ~7.4M steps/s (~3.3x the judgment walk).
+3. **wave-6j measurement launched; cycle#1 lambda measured.**
+   neg(2992580,1533781) (boundD3 474, 1,050 groups / 1,080 classes,
+   census cycle#1 EXCEEDED at 2G with 54 groups assigned) is the
+   first e18-class production target: pass-1 runs with
+   E18_MID_K=500M in the reset-survivable staging tree and MEASURED
+   cycle#1 lam = 2,128,517,724 (62 groups / 65 classes, events=0) -
+   the exact lambda of the very cycle the published census had to
+   truncate. The mid-cycle checkpoint trajectory reproduces the
+   census exactly at every comparable point (matched 6/21/37 plus
+   the entry group at 0.5G/1G/1.5G = the census's assigned
+   7/22/38; 53 matched at 2G + 8 in the final 128.5M steps = 62 at
+   the close), so the census cross-validation passes on the
+   production branch. The branch is e17-judgeable per cycle
+   (2.13G < 6G cap, ~166MB stride storage at NU=4); the walker
+   continues from the cycle#1 boundary checkpoint (988 groups
+   unassigned at publication time).
+4. **Publication.** Amendment 10 (this README section) publishes the
+   e18 pass-1 kit + gate evidence + the wave-6h EXCEEDED evidence
+   (output/w6h-exceeded/: the run2 stdout, stream diag, and the
+   gave-up checkpoint). K2039 amendment 8 records the triage fact
+   and the driver. w6i remains in flight with the live sibling
+   walker and is NOT published here; w6g (689/3,857 groups,
+   catNeither=14 at 00:04Z) stays with the sibling lane.
+
+Epistemic state (Session D): 11x11 empty-board outcome UNKNOWN.
+The wave-6h EXCEEDED is a triage fact, not a judgment; the branch is
+UNDECIDED. Pass 1 measures cycle structure only and judges no class.
+verdicts are NOT consumed; WIN/LOSS adjudication is chain-owner-only;
+pn/dn and solved counts are not distances or outcomes. check.py/
+build.py not run (no repo checkout in this environment; standing
+disclosure). Author computer unreachable (scheduled task execution).

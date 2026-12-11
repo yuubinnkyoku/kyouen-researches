@@ -883,3 +883,120 @@ verdicts are NOT consumed; WIN/LOSS adjudication is chain-owner-only.
 pn/dn and solved counts are not distances or outcomes. check.py/build.py
 not run (no repo checkout in this environment; standing disclosure).
 Author computer unreachable this session.
+
+## Amendment 10 (e18 pass-1 measure driver: mid-cycle checkpoints make any cycle lambda walkable; wave-6h EXCEEDED triage fact published; wave-6j measurement launched)
+
+The 6G e17 walk cap is no longer a feasibility ceiling. The e16/e17
+checkpoint design writes checkpoints only at cycle boundaries, so a cycle
+whose lambda exceeds E15_WALK_CAP can never close within a run and the
+branch truncates. wave-6h (pos(8875105,825266), 81 classes, boundD3 24,
+73 groups) hit exactly that: run2 consumed the full 6,000,000,001-step
+cap at ~2.25M steps/s (2,669s CPU) without closing cycle#1, so its
+lambda is bounded below by 6G with no upper bound. The EXCEEDED
+diagnostics match the smoke spec exactly ([BAD] cycle walk exceeded
+E15_WALK_CAP / unassigned groups 73 / 81 unresolved classes; W line
+unres=81 neither=0 maxlam=0 is a truncation artifact, NOT a judgment;
+E15_TOTAL_BAD=3), and the checkpoint carries the gave-up signature
+(complete=true cyclesDone=0 assigned=0 unresJudged=81) which is NOT
+resumable and NOT a judgment. pos(8875105,825266) remains UNDECIDED and
+moves to the e18 class alongside neg(17305348,12046613) (census
+EXCEEDED at 2G) and neg(2992580,1533781) (census EXCEEDED at 2G with
+54/1050 groups assigned by 2G).
+
+The e18 two-pass design closes the structural gap:
+
+- Pass 1 (measure) walks the same CF step sequence as the judgment
+  driver but keeps NO per-prime running matrices and NO stride
+  snapshots: the pure walk needs only the (hp, hq) BigInt state, so it
+  is O(1) memory and ~3.3x faster than the judgment walk (measured
+  ~7.4M steps/s vs ~2.25M). A mid-cycle checkpoint (v2, atomic
+  tmp+rename) is written every E18_MID_K steps (default 500M): it
+  carries {entryKey, hp, hq, pos, events, matched} plus the
+  branch-level {assigned, cyclesDone, cycles}, so a cycle of ANY
+  lambda survives environment resets mid-cycle for the first time.
+  capExceeded checkpoints are recorded as triage facts and are not
+  resumable.
+- Pass 2 (judge) is the published e17 bundle unchanged, run with
+  E15_WALK_CAP set to the measured maxLam; the stride-storage memory
+  bound (~NU*16+16 B per 1024 steps) keeps pass 2 feasible for
+  maxLam up to ~13G at NU=4 under the 1.09GB cgroup.
+
+Kit (all five base pins unchanged; e17_main_resume.js is included
+VERBATIM so the S1 gate and the judgment stack are untouched; the e18
+code lives entirely in the new sections file):
+
+- `scripts/my_sections_e18pass1.js` (NEW, sha256
+  272552a5d5f5ce506861abe409321e6f135459c7afe4667ecdd7f02b173bdef9) +
+  `scripts/make_e18pass1.py` (NEW, sha256
+  be1b6f840b11928fd7a48d28b03587ed7f8d42aec2194b09ccbc9610f28c24b3):
+  splice e11 + e13(1..382) + e15_block_flat + e17_main_resume + S1 +
+  the new sections -> `e18pass1_bundle.js` (101,438 B, sha256
+  6f7ea90058d7e8a548ee9c2cba048cc42c7ee54f3c88dbb6609400433678a4ef,
+  not pushed; regenerates byte-identically). The target branch comes
+  from the E18_TARGET env, so ONE bundle serves every measure target:
+  pass 1 asserts no bound baseline (it performs no class judgment),
+  so no per-branch sections file is needed. E18_ALLOW_INSCOPE=1
+  unlocks in-scope targets for gate testing only.
+
+Gates (all PASS; evidence published under output/e18pass1-gates/):
+
+- G1a (cycle-structure reproduction vs the judgment driver):
+  pass-1 on pos(1313,521) measures 4 cycles lam 37,981 (126 groups),
+  38,381 (108), 76,288 (210), 76,834 (180, events=1); the same run's
+  stderr carries the e17 judgment driver's S1 stream for the same
+  branch with identical lambda/events/groups/classes on every cycle
+  (g1a.log 72abc8bb..., g1a.err 8f2439f1...).
+- G1b: pass-1 on pos(2197,1945) measures 807,820 (150), 808,482 (120,
+  events=1), 404,231 (90), 402,783 (72); sumLam 2,423,316, maxLam
+  808,482 (the e12 row's maxlam), all four cycles exact vs the S1
+  stream (g2c.log f14f0ff9...).
+- G2 (mid-cycle kill + resume byte-identity): a run killed at the
+  FIRST mid-cycle checkpoint (E18_MID_K=100000, E18_KILL_MID=1; the
+  checkpoint captured pos=100,000 of cycle#1 with 9 matched groups
+  mid-walk) and resumed with E18_RESUME=1 completes with stdout
+  BYTE-IDENTICAL to the never-killed run (g2c.log and g2r.log share
+  sha256 f14f0ff9...) and a byte-identical complete checkpoint
+  (g2-final-ckpt.e18m.json 05e05c35...: complete=true, cyclesDone=4,
+  the four-cycle census embedded, midCycle=null). E15_TOTAL_BAD=0 in
+  all gate runs.
+
+wave-6h EXCEEDED evidence (published under output/w6h-exceeded/):
+`e15.log` (12,677 B, c51d9ccc...) is the run2 stdout (S1 57/57, the
+EXCEEDED [BAD] lines, W line with the truncation artifacts, S3 skipped
+per the partial protocol), `stream-diag.txt` (125,155 B, 2329e206...)
+the stderr diagnostics, `pos_8875105_825266_.e16ckpt.json` (318 B,
+df0053b4...) the gave-up checkpoint. The run was executed by this lane
+at 22:47-23:31Z (bundle 6df52013, S1 57/57 at launch).
+
+wave-6j measurement (neg(2992580,1533781), boundD3 474, 1,050 groups /
+1,080 classes): pass-1 production launched with E18_MID_K=500M in the
+reset-survivable staging tree, and the FIRST MEASURED CYCLE is a new
+fact beyond the published census: **cycle#1 lam = 2,128,517,724**
+(62 groups / 65 classes, events=0), closed at ~7.4M steps/s. The
+published bigd4 census had truncated this very cycle at its 2G cap
+(EXCEEDED at pos 2,000,000,001, 54 groups assigned); the measure
+walker's mid-cycle checkpoints reproduce the census trajectory
+exactly at every comparable point (matched 6/21/37 plus the entry
+group at 0.5G/1G/1G = the census's 7/22/38 assigned; 53 matched at
+2G + 8 more in the final 128.5M steps = 61 matched + entry = 62),
+so the census cross-validation PASSES on the production branch. The
+branch is thereby e17-judgeable per cycle (lam 2.13G is inside both
+the 6G walk cap and the stride-storage memory bound, ~166MB at
+NU=4): pass 2 is the existing w6j judgment kit (bundle b9f76b57)
+with E15_WALK_CAP set to the measured maxLam, once the remaining
+cycles are measured (988 groups unassigned at publication time, the
+walker continues from the cycle#1 boundary checkpoint). The
+per-cycle census will be published with its own amendment when the
+measurement completes.
+
+Scope and status after this amendment: judged and published waves 1-4
++ 6a + 6b + 6f (operative neither-orbit bound 8,528); in flight w6c
+(896), w6e (3,216), w6g (1,770, 689/3,857 groups assigned), w6i (152,
+325/624 groups assigned by the live walker at publication time); e18
+class w6h (24), neg(17305348,12046613) (114), and w6j (474) now with a
+reset-survivable measurement path. 11x11 empty-board outcome: UNKNOWN.
+This amendment changes no verdict; verdicts are NOT consumed;
+WIN/LOSS adjudication is chain-owner-only. pn/dn and solved counts are
+not distances or outcomes. check.py/build.py not run (no repo checkout
+in this environment; standing disclosure). Author computer unreachable
+this session.

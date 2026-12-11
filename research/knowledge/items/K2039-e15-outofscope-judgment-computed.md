@@ -330,3 +330,57 @@ neither-orbit 上界の縮小のみで勝敗を意味しない。verdicts 不消
 WIN/LOSS 裁定は chain owner 専限・pn/dn や solved 数は距離でも勝敗でも
 ない・check.py/build.py 未実行（repo checkout なし・慣例開示）・
 パソコン到達不可（scheduled task 実行）。
+
+## amendment 8: e18 pass-1 測定ドライバ（mid-cycle checkpoint で任意の周期 λ を歩行可能化）+ wave-6h EXCEEDED triage 事実の出版
+
+- **wave-6h EXCEEDED（triage 事実・判定ではない）**: pos(8875105,825266)
+  （81 類・boundD3 24・73 group・primUnion 4）の cycle#1 λ は 6G の e17
+  walk cap を超過した（run2 は cap 6,000,000,001 歩を ~2.25M steps/s・
+  2,669s CPU で消費しても周期が閉じず、λ > 6G・上限未知。bigd4 census は
+  2G で EXCEEDED・2G 歩までに 5/73 group 照合済み）。ckpt は gave-up
+  signature（complete=true・cyclesDone=0・assigned=0・unresJudged=81）で
+  resume 禁止・W 行の unres=81 neither=0 maxlam=0 は打ち切りアーティファ
+  クトで判定ではない。**pos(8875105,825266) は UNDECIDED のまま** e18 級
+  （neg(17305348,12046613)・neg(2992580,1533781) と同格）に移行。
+  エビデンス（output/w6h-exceeded/: e15.log c51d9ccc・stream-diag.txt
+  2329e206・gave-up ckpt df0053b4）を出版済み。
+- **e18 two-pass 設計の実装（amendment 7 の実行基盤を任意 λ に拡張）**:
+  pass 1（測定）は判定ドライバと同一の CF 歩行順で per-prime 行列も
+  stride snapshot も持たない純粋歩行（O(1) メモリ・実測 ~7.4M steps/s
+  = 判定歩行の ~3.3 倍）。E18_MID_K 歩（既定 500M）ごとに mid-cycle
+  checkpoint v2（atomic tmp+rename・{entryKey,hp,hq,pos,events,matched}
+  + 分岐レベル {assigned,cyclesDone,cycles}）を書き、**周期の途中でも
+  環境リセットを生き延ぶ**。capExceeded ckpt は triage 事実として記録
+  し resume 不可。pass 2（判定）は出版済み e17 バンドルを
+  E15_WALK_CAP=測定 maxLam で実行するだけ（stride 格納のメモリ上限から
+  maxLam ~13G まで実行可能）。kit は my_sections_e18pass1.js +
+  make_e18pass1.py（5 ピン不変・e17_main_resume.js は VERBATIM で S1
+  ゲート不変・E18_TARGET env で単一バンドルが全測定対象をカバー・
+  pass 1 は上界 baseline を主張しないので分岐別 sections 不要）。
+- **ゲート（全部 PASS・output/e18pass1-gates/ にエビデンス出版）**:
+  G1a pos(1313,521) 4 周期 37,981/126・38,381/108・76,288/210・
+  76,834/180(events=1) が同一 run の e17 判定 S1 stream と全周期完全一致。
+  G1b pos(2197,1945) 807,820/150・808,482/120(events=1)・404,231/90・
+  402,783/72（Σλ 2,423,316・maxLam 808,482 = e12 行の maxlam）全一致。
+  G2 最初の mid-cycle ckpt（pos=100,000・matched 9 group を捕捉）で kill
+  → E18_RESUME=1 で resume が完走し stdout が未 kill 完走と byte-identical
+  （g2c.log = g2r.log = f14f0ff9）・完走 ckpt も byte-identical
+  （05e05c35・4 周期 census 埋込み・midCycle=null）。
+- **w6j（neg(2992580,1533781)・boundD3 474・1,050 group/1,080 類）測定
+  開始・cycle#1 λ 新事実**: E18_MID_K=500M で pass-1 production を開始し、
+  **cycle#1 λ = 2,128,517,724（62 group / 65 類・events=0・~7.4M steps/s）
+  を測定**（出版済み bigd4 census が 2G cap で打ち切ったまさにその周期。
+  census 軌跡と mid-cycle ckpt が全比較点で完全一致: 0.5G/1G/1.5G で
+  matched 6/21/37 + entry = census の assigned 7/22/38・2G で 53 matched
+  + 残り 128.5M 歩で 8 追加 = 61 matched + entry = 62。census 交差検証
+  PASS）。これで当分岐は e17 判定可能と確定（λ 2.13G は 6G walk cap と
+  stride 格納のメモリ上限 ~166MB@NU=4 の双方の内側）。残り 988 group の
+  測定を継続中（cycle#1 境界 ckpt から）。完了時に周期 census を次
+  amendment で出版し、pass 2 は既存 w6j 判定 kit（bundle b9f76b57）を
+  E15_WALK_CAP=測定 maxLam で実行する。
+- **エピステミック状態**: 11×11 空盤は **UNKNOWN のまま**。pass 1 は
+  周期構造（λ・events・group 割当）の測定のみで類判定を行わない
+  （catMain/Flip/Both/Neither・W 行は pass 2 の出力）。verdicts 不消費・
+  WIN/LOSS 裁定は chain owner 専限・pn/dn や solved 数は距離でも勝敗で
+  もない・check.py/build.py 未実行（repo checkout なし・慣例開示）・
+  パソコン到達不可（scheduled task 実行）。
