@@ -33,7 +33,7 @@ artifacts:
   note: "各盤の critical ベクトル・対の sha256・試行表・制御。sha256 80c489d153bc1dbe16940784bafa5286e0091a209eb1e4cf609c24f307ec7113（2 回の実行で byte 一致）。証明書そのもの（対の列）は再生成可能で、artifact には digest と個数だけを置く"
 - path: research/experiments/w33-perfect-morse-20261211/test_perfect.py
   role: verifier
-  note: "17 テスト。GQ(2,4)/M の完全性、doily の K1990 との一致（較正）、Δ が完全でないこと、RP² と誤った目標の拒否、flip が critical 数を変えないこと、回転が被覆面を保つこと"
+  note: "20 テスト。GQ(2,4)/M の完全性、doily の K1990 との一致（較正）、Δ が完全でないこと、RP² と誤った目標の拒否、flip が critical 数を変えないこと、回転が被覆面を保つこと"
 ---
 
 ## 設定

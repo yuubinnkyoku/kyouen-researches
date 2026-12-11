@@ -745,7 +745,12 @@
           3,
           41
         ],
-        "predicted": 191
+        "predicted": 191,
+        "ranks": [
+          1,
+          190
+        ],
+        "ranks_one": false
       }
     },
     "W(3,3)": {
@@ -1396,7 +1401,14 @@
           4
         ],
         "predicted": 4,
-        "proves": "trivial action on every positive-degree H_k(M), since each has rank one and contributes a sign to L"
+        "proves": "trivial action on every positive-degree H_k(M): each has rank one, so a nontrivial action would contribute -1 to L and break the constant value",
+        "ranks": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "ranks_one": true
       }
     },
     "doily": {
@@ -1821,7 +1833,12 @@
           2,
           3
         ],
-        "predicted": 11
+        "predicted": 11,
+        "ranks": [
+          1,
+          10
+        ],
+        "ranks_one": false
       }
     }
   },

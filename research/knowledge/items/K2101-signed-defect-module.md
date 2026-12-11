@@ -28,7 +28,7 @@ artifacts:
   note: "defect_character(cells, g, signed) が符号なし／符号付きの固定欠損セル数を返し、analyse が符号付き等式を gate して符号なしで破れる類を naive_reading_fails_on に残す。Burnside で欠損族の軌道数も出す"
 - path: research/experiments/w33-homology-characters-20261211/output/characters.json
   role: data
-  note: "各盤の defect ブロック（unsigned / signed / unsigned_identity_fails_on / readings_differ_on / identity_unchecked_on / decomposition_signed / decomposition_unsigned / orbits_by_burnside）。doily は類の**添字** [1,3,5] で符号なしが破れる（サイズは 15 と 120 が 2 回ずつ現れるので添字でしか特定できない）。sha256 3eae3ca8d14c348c2a2a04425fc14e9ce375a297c7617aa1cf7c53f15131fae7"
+  note: "各盤の defect ブロック（unsigned / signed / unsigned_identity_fails_on / readings_differ_on / identity_unchecked_on / decomposition_signed / decomposition_unsigned / orbits_by_burnside）。doily は類の**添字** [1,3,5] で符号なしが破れる（サイズは 15 と 120 が 2 回ずつ現れるので添字でしか特定できない）。sha256 133b1f0a9fd8dcf948601fd5d54de29c72325dda6d89b406df91383628ed0fcb"
 - path: research/experiments/w33-homology-characters-20261211/test_characters.py
   role: verifier
   note: "符号付き等式が全類で成り立ち、符号なしでは空でない失敗集合が出ることを検査する"

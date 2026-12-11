@@ -43,7 +43,7 @@ python -m unittest test_characters
 ## 数字の出どころ
 
 `output/characters.json` の sha256 は
-`3eae3ca8d14c348c2a2a04425fc14e9ce375a297c7617aa1cf7c53f15131fae7`
+`133b1f0a9fd8dcf948601fd5d54de29c72325dda6d89b406df91383628ed0fcb`
 （2 回の実行で byte 一致、32,930 bytes）。キーは sort 済み、時刻は入れない。
 
 ## 制御

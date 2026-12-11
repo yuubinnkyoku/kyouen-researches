@@ -36,8 +36,8 @@
 | 10 | minor | `run.py` の「pin は run.py の sha256」が誤り | コメントと項目を修正（pin は artifact） |
 | 11 | minor | `test_character_at_the_identity_is_the_rank` が名指しの gate に到達しない | 当該テストは gate 削除に伴い意味を失う。`TestCensus` が同じ前提を別の形で検査する |
 | 12 | minor | 上流モジュール（`capchar.py` 27 個、`morse.py` 17 個）の `assert` は `-O` で消える | 本 round のディレクトリは 0 個。上流は変更せず、`-O` では上流の前提検査が消えることを限界に明記 |
-| 13 | nit | Burnside の割り切れ検査は恒真 | 削除（コメントで恒真と明記） |
-| 14 | nit | `trivial["proves"]` の「各階数 1」が未検査 | 文言を修正（階数 1 は Betti ベクトルから読む） |
+| 13 | nit | Burnside の割り切れ検査は恒真 | gate としては残すが、コメントで恒真と明記（商は出力なので残す） |
+| 14 | nit | `trivial["proves"]` の「各階数 1」が未検査 | `trivial["ranks"]` と `ranks_one` を artifact に追加し、階数 1 でなければ raise |
 | 15 | nit | RP² の `H_1 = Z/2` は主張であって測定ではない | 文言を修正（測定は有理階数 0 のみ） |
 
 ## 数値
@@ -49,7 +49,7 @@
 - `M(H(3,4))`: 既定 `[1,31,474,3281,1527,582,97,0,0]`、回転 200 回で
   `[1,31,474,3281,1424,382,0,0,0]`。予算外。
 - artifacts: `perfect.json` sha256 `80c489d153bc1dbe16940784bafa5286e0091a209eb1e4cf609c24f307ec7113`、
-  `characters.json` sha256 `3eae3ca8d14c348c2a2a04425fc14e9ce375a297c7617aa1cf7c53f15131fae7`
+  `characters.json` sha256 `133b1f0a9fd8dcf948601fd5d54de29c72325dda6d89b406df91383628ed0fcb`
   （どちらも 2 回の実行で byte 一致）。
 
 ## 失敗と修正（この round の作業中）

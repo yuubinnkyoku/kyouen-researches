@@ -34,10 +34,10 @@ artifacts:
   note: "3 盤の類ごとの値と制御（∂Δ³ の鏡映、6 頂点 RP²）。出力先は引数で受ける。決定的（時刻なし、key は sort）"
 - path: research/experiments/w33-homology-characters-20261211/output/characters.json
   role: data
-  note: "類表（サイズ・位数・固定数・Lefschetz 数・指標）、ノルム、指標分解、合同式の検査数、正確な消去の行。sha256 3eae3ca8d14c348c2a2a04425fc14e9ce375a297c7617aa1cf7c53f15131fae7（artifact `output/characters.json`、2 回の実行で byte 一致）"
+  note: "類表（サイズ・位数・固定数・Lefschetz 数・指標）、ノルム、指標分解、合同式の検査数、正確な消去の行。sha256 133b1f0a9fd8dcf948601fd5d54de29c72325dda6d89b406df91383628ed0fcb（artifact `output/characters.json`、2 回の実行で byte 一致）"
 - path: research/experiments/w33-homology-characters-20261211/test_characters.py
   role: verifier
-  note: "18 tests。制御 2 種、2 次数の判定、doily の分解 [4,1,1]/[3,1,1,1] とノルム 1、GQ(2,4) の 190/26 とノルム 4/2、W(3,3) の L ≡ 4 と完全群・augmentation、欠損の符号付き等式と符号なしの失敗、正確な消去が doily のみ、artifact の pin と別パス再実行の byte 一致、予算 gate の発火、ディレクトリに assert が無いこと"
+  note: "28 tests（round 83 の監査修復で 10 本追加）。制御 2 種、2 次数の判定、doily の分解 [4,1,1]/[3,1,1,1] とノルム 1、GQ(2,4) の 190/26 とノルム 4/2、W(3,3) の L ≡ 4 と完全群・augmentation、欠損の符号付き等式と符号なしの失敗、正確な消去が doily のみ、artifact の pin と別パス再実行の byte 一致、予算 gate の発火、ディレクトリに assert が無いこと"
 ---
 
 # 定理

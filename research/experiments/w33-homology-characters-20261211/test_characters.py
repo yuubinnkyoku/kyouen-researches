@@ -18,7 +18,7 @@ import characters as C  # noqa: E402
 ARTIFACT = os.path.join(HERE, "output", "characters.json")
 # round 82 artifact after the round-83 audit repair (signed defect character,
 # class indices instead of sizes, the shape census, and the H(3,4) refusal reason)
-DIGEST = "3eae3ca8d14c348c2a2a04425fc14e9ce375a297c7617aa1cf7c53f15131fae7"
+DIGEST = "133b1f0a9fd8dcf948601fd5d54de29c72325dda6d89b406df91383628ed0fcb"
 
 
 def load_run():

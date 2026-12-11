@@ -462,15 +462,24 @@ def analyse(name):
     # trivial has L(g) = sum of the Betti numbers for every g.  The measurement
     # forces the triviality, it does not assume it.
     positive = positive_degrees(beta_m)
+    # The triviality inference needs one thing more than "all degrees even": each
+    # positive degree must have rank one, so that a nontrivial action would show as
+    # -1 in L and break the constant prediction.  Both premises are recorded.
     trivial = {"applies": bool(positive) and all(k % 2 == 0 for k in positive),
+               "ranks": [beta_m[k] for k in positive],
+               "ranks_one": all(beta_m[k] == 1 for k in positive),
                "predicted": sum(beta_m)}
     if trivial["applies"]:
         values = [row["lefschetz_m"] for row in rows]
         trivial["observed"] = sorted(set(values))
         if set(values) != {sum(beta_m)}:
             fail("the constant-Lefschetz prediction failed", name, trivial["observed"])
-        trivial["proves"] = ("trivial action on every positive-degree H_k(M), since each "
-                             "has rank one and contributes a sign to L")
+        if not trivial["ranks_one"]:
+            fail("a positive-degree H_k(M) has rank above one, so the constant "
+                 "prediction does not force triviality", name, trivial["ranks"])
+        trivial["proves"] = ("trivial action on every positive-degree H_k(M): each has "
+                             "rank one, so a nontrivial action would contribute -1 to L "
+                             "and break the constant value")
     else:
         trivial["observed"] = sorted({row["lefschetz_m"] for row in rows})
     out["trivial_action"] = trivial
@@ -520,6 +529,9 @@ def analyse(name):
                     failures.append(ci)
             else:
                 unchecked.append(ci)
+        # Burnside's lemma: sum_g #fix(g) is |G| times the number of orbits, so the
+        # division below is an identity, not a check.  It is kept because the
+        # quotient is an output (the orbit count), not because the remainder gates.
         burnside = sum(row["size"] * u for row, u in zip(rows, unsigned))
         out["defect"] = {"dimension": k, "cells": len(fam), "unsigned": unsigned,
                          "signed": signed,
