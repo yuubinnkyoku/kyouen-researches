@@ -18,6 +18,7 @@ artifacts:
 - {path: research/experiments/four-row-q4-peru-2222-20261211/scripts/four_row_peru_scan2.py, role: complete-enumerator-with-crosscheck}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/scripts/analyze_v2.py, role: dump-analyzer}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/scripts/verify_pair_types.py, role: amend1-erratum-verifier}
+- {path: research/experiments/four-row-q4-peru-2222-20261211/scripts/verify_template_universal.py, role: amend2-universal-verifier}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/output/scan_v2_w8.log, role: w8-scan-log}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/output/analysis_v2_w8.log, role: w8-structure-analysis}
 - {path: research/experiments/four-row-q4-peru-2222-20261211/output/notable_classes_w8.json, role: notable-class-extract}
@@ -162,3 +163,54 @@ W=8 で 6 クラス」は解析レポートのフィルタ過剰絞り込み（1
 有限完全列挙で全称外挿なし・minK ≤ 4 は予想・11×11 空盤は UNKNOWN・
 verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py
 未実行・パソコン到達不可）。
+
+## アメンド 2（2026-12-11・テンプレート族 per-U の全称決定）
+
+**定理（全称・ℝ 上・紙証明）**: k ≠ 0 に対し、4 行すべてが同一対 {0,k}
+（平行移動で {a,a+k} と同値）の構成 U = {(0,h),(k,h) : h = 0..3} は
+
+  **原子 = 6 chord + 2 1111（列 (0,k,k,0) と (k,0,0,k)）+ 0 2111・
+  perU2 = (1,0,3)・perU3 = (0,6,6,16)・perU4 = (0,0,15,32,15)・
+  minK = 2**
+
+これにより主結果 10 の「perU3/perU4 が span 非依存で固定」は有限観察
+（k ≤ 8・W ≤ 9）から**すべての k ≠ 0（全 span）へ昇格**する。
+perU2 = (1,0,3) は本アメンドで新規確定。
+
+**証明**（3 行テンプレート per-U (196,162,36,1)（K2071）の導出と同種
+の原子構造解析・いずれの部分も k の具体的値を使わない）:
+
+- (P1) **2111 排除**: 2 点行 (0,R),(k,R)・1 点行 (x,S),(y,T)
+  （x,y ∈ {0,k}）。x ∈ {0,k} で (x−0)(x−k) = 0 なので一般正規形
+  （主結果 1）は B(S−R) = S²−R² かつ B(T−R) = T²−R²。B を消去すると
+  (T−R)(S²−R²) = (S−R)(T²−R²) ⟺ (S−R)(T−R)(S−T) = 0
+  （因数分解）。S≠R・T≠R・S≠T より矛盾し 2111 は存在しない。
+- (P2) **1111 特徴付け**: 円 X²+Y² = AX+BY+C と単位 2 次式
+  f(h) = h²−Bh−C を置く。点 (c_h,h) が円上 ⟺ f(h) = c_h(A−c_h)。
+  c_h ∈ {0,k} より f(h) ∈ {0, D}（D = k(A−k) は行に依存しない）。
+  D = 0 なら f が 4 根を持つことになり不可能。D ≠ 0 なら f = 0 と
+  f = D はそれぞれ高々 2 根なので 4 行はちょうど 2+2 に分かれ、
+  f = 0 の行 {h1,h2} と f = D の行 {h3,h4} について
+  (h3−h1)(h3−h2) = (h4−h1)(h4−h2)。{0,1,2,3} の 2+2 分割
+  C(4,2) = 6 通りのうちこの等式を満たすのは {0,3}/{1,2} のみで、
+  列は (0,k,k,0) か (k,0,0,k)。いずれも非等差なので共線でなく、
+  A = (D+k²)/k から円が実在する。ちょうど 2 個。
+- (P3) **被覆計数**: A = 列 (0,k,k,0) の原子・B = 列 (k,0,0,k) の原子
+  は相補（A∪B = U・各行で A の点の相方が B）。chord(a,b) は行 a,b
+  の 4 点をちょうど覆う。ペア = {A,B}（comp 0）+ 行分割 chord ペア
+  01|23, 02|13, 03|12 の 3 通り（comp 2）→ perU2 (1,0,3)。三重項 =
+  3 chord 全行被覆 C(6,3)−4 = 16（comp 3）+ {A か B} + 行分割 2 chord
+  3×2 = 6（comp 2）+ A+B+chord 6 個（comp 1）→ (0,6,6,16)。四重項 =
+  4 chord C(6,4) = 15（comp 4）+ {A か B} + 全行被覆 3 chord 16×2
+  = 32（comp 3）+ A+B+2 chord C(6,2) = 15（comp 2）→ (0,0,15,32,15)。
+  minK = 2（{A,B}）。
+
+**検証**（verify_template_universal.py・output/
+verify_template_universal.log・ALL MATCH・0 failures）: (V1) 因数分解
+恒等式の記号確認・(V2) 6 分割の全枚挙で {0,3}/{1,2} のみが解・
+(V3) k = 1..14 の独立 det4 全列挙で原子・1111 列・perU2/3/4・minK
+がすべて定理値と一致・(V4) 出版 dump（W=8: 8 クラス・W=9: 9 クラス）
+のテンプレートクラスがすべて定理値と一致。
+
+エピステミック状態は不変。本アメンドの定理は全称紙証明であり有限
+観察からの外挿ではない。

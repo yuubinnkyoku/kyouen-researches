@@ -116,6 +116,9 @@
     は原子 (6,0,2)（6 chord + 交差 1111 (0,k,k,0)/(k,0,0,k) 型 2 個）・
     **perU3 (0,6,6,16)・perU4 (0,0,15,32,15) が span 非依存で固定**。
     3 行テンプレート per-U (196,162,36,1) の剛性の類似体。
+    **アメンド 2 で全称化**: この固定は有限観察（k ≤ 8）ではなく
+    すべての k ≠ 0（ℝ 上・全 span）で成立する紙証明が得られた
+    （アメンド 2 を参照・perU2 = (1,0,3) も確定）。
     一方、全クラスを見ると perU3 ベクトルは W=8 で **175 種**（首位
     (0,1,0,0) 12,920 クラス・(1,0,0,0) 10,077・(0,0,0,0) 4,344）で
     **3 行の剛性（族ごとに per-U が固定）は 4 行では不成立**。
@@ -183,6 +186,57 @@ analyze_v2.py のセクション [3] は 1111 原子数 ≥ 3 のクラスだけ
   全く同一の per-U（主張 9 の窓非依存性を再確認）。
 - 窓内 1111 原子（等差除外後）186（除外等差 34）・2111 辞書 2,376。
 
+## アメンド 2（2026-12-11・テンプレート族 per-U の全称決定）
+
+**定理（全称・ℝ 上・紙証明）**: k ≠ 0 に対し、4 行すべてが同一対 {0,k}
+（平行移動で {a,a+k} と同値）の構成 U = {(0,h),(k,h) : h = 0..3} は
+
+  **原子 = 6 chord + 2 1111（列 (0,k,k,0) と (k,0,0,k)）+ 0 2111・
+  perU2 = (1,0,3)・perU3 = (0,6,6,16)・perU4 = (0,0,15,32,15)・minK = 2**
+
+主張 10 の「span 非依存で固定」を有限観察（k ≤ 8・W ≤ 9）から全 span
+（全 k ≠ 0）へ昇格する。perU2 = (1,0,3) は本アメンドで新規確定
+（初版は perU2 を明示していなかった）。
+
+**証明**（3 行テンプレート per-U (196,162,36,1) の導出と同種の原子構造
+解析・いずれも k の値を使わない）:
+
+- (P1) **2111 排除**: 2 点行 (0,R),(k,R)・1 点行 (x,S),(y,T)（x,y ∈
+  {0,k}）。x ∈ {0,k} で (x−0)(x−k) = 0 なので一般正規形（主張 1）は
+  B(S−R) = S²−R² かつ B(T−R) = T²−R²。B を消去すると
+  (T−R)(S²−R²) = (S−R)(T²−R²) ⟺ **(S−R)(T−R)(S−T) = 0**（因数分解
+  ・verify_template_universal.py V1 で確認）。S≠R・T≠R・S≠T より矛盾。
+- (P2) **1111 特徴付け**: 円 X²+Y² = AX+BY+C と単位 2 次式
+  f(h) = h²−Bh−C を置く。点 (c_h,h) が円上 ⟺ f(h) = c_h(A−c_h)。
+  c_h ∈ {0,k} より f(h) ∈ {0, D}（D = k(A−k) は行に依存しない）。
+  D = 0 なら f(0)=f(1)=f(2)=f(3)=0 で単位 2 次式が 4 根を持つことになり
+  不可能。D ≠ 0 なら f = 0 と f = D はそれぞれ高々 2 根（2 次式）なので
+  4 行はちょうど 2+2 に分かれる。f = 0 の行を {h1,h2}・f = D の行を
+  {h3,h4} とすると f(h) = (h−h1)(h−h2)（単位）より
+  **(h3−h1)(h3−h2) = (h4−h1)(h4−h2)**。{0,1,2,3} の 2+2 分割は
+  C(4,2) = 6 通りで、この等式を満たすのは {h1,h2} = {0,3}/{1,2} の
+  2 通りのみ（V2 で全分割を枚挙確認）。よって列は (0,k,k,0)（f=0 が
+  行 0,3）か (k,0,0,k)（f=0 が行 1,2）。いずれも k ≠ 0 で非等差なので
+  共線でなく、A = (D+k²)/k（k ≠ 0 で可）から円が実在する。ちょうど
+  2 個。
+- (P3) **被覆計数**: A = 列 (0,k,k,0) の原子・B = 列 (k,0,0,k) の原子は
+  **相補**（A∪B = U・各行で A の点の相方が B）。chord(a,b) は行 a,b
+  の 4 点をちょうど覆う。よって:
+  ペア = {A,B}（comp 0）+ 行分割 chord ペア 01|23, 02|13, 03|12 の
+  3 通り（comp 2）→ perU2 (1,0,3)。
+  三重項 = 3 chord 全行被覆 C(6,3)−4 = 16（comp 3）+ {A か B} + 行分割
+  2 chord（3×2 = 6・comp 2）+ A+B+chord 6 個（comp 1）→ (0,6,6,16)。
+  四重項 = 4 chord C(6,4) = 15（comp 4・3 行内に 4 対は不可なので全て
+  全行被覆）+ {A か B} + 全行被覆 3 chord（16×2 = 32・comp 3）+
+  A+B+2 chord C(6,2) = 15（comp 2）→ (0,0,15,32,15)。
+  minK = 2（{A,B}）。
+
+**検証**（verify_template_universal.py・output/verify_template_universal.log
+・ALL MATCH）: (V1) 因数分解恒等式の確認・(V2) 6 分割の全枚挙で
+{0,3}/{1,2} のみが解・(V3) k = 1..14 の独立 det4 全列挙で原子・1111 列・
+perU2/3/4・minK がすべて定理値と一致・(V4) 出版 dump（W=8: 8 クラス・
+W=9: 9 クラス）のテンプレートクラスがすべて定理値と一致。
+
 ## 再現手順
 
 ```sh
@@ -194,6 +248,7 @@ python3 scripts/four_row_peru_scan2.py 8            # （約 50 秒）
 python3 scripts/four_row_peru_scan2.py 9            # アメンド 1（約 105 秒）
 python3 scripts/analyze_v2.py 8                     # analysis_v2_w8.log 再生成
 python3 scripts/verify_pair_types.py                 # アメンド 1 の検証器（約 2 秒）
+python3 scripts/verify_template_universal.py        # アメンド 2（約 3 秒）
 ```
 scan は要約を stdout へ出力（出版 log は `> output/scan_v2_wN.log` で作成）。
 全クラス dump（classes_v2_wN.json）も毎回再生成される。
@@ -204,10 +259,12 @@ scan は要約を stdout へ出力（出版 log は `> output/scan_v2_wN.log` �
 - scripts/four_row_peru_scan2.py — 修正版完全列挙器（主張 2/3/4-13・交叉検証内蔵）
 - scripts/analyze_v2.py — dump の構造解析（analysis log 生成）
 - scripts/verify_pair_types.py — アメンド 1 の検証器（ペア 3 分類・純 1111 ペア/三重項の独立 det4 検証）
+- scripts/verify_template_universal.py — アメンド 2 の検証器（V1 因数分解・V2 6 分割全枚挙・V3 k=1..14 独立 det4・V4 出版 dump 照合）
 - output/verify_nf.log — 主張 1 の実行ログ
 - output/scan_v2_w6.log, scan_v2_w7.log, scan_v2_w8.log, scan_v2_w9.log — 完全列挙の実行ログ
 - output/analysis_v2_w6.log, analysis_v2_w7.log, analysis_v2_w8.log, analysis_v2_w9.log — 構造解析
 - output/verify_pair_types.log — アメンド 1 の検証ログ（ALL MATCH）
+- output/verify_template_universal.log — アメンド 2 の検証ログ（ALL MATCH・0 failures）
 - output/notable_classes_w8.json — 注目クラス抽出（0-eqpair span3 全 66・最大対称・純テンプレート・quad-only 全 110・eq6 先頭 40・pair-only 先頭 20）
 
 ## エピステミック状態
