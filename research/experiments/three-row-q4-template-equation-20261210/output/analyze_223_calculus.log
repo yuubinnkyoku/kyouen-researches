@@ -1,0 +1,87 @@
+=== analyze_223_calculus: (2,2,3) per-class comp calculus from the m=33 class dump (K2105) ===
+dump: /home/user/knowledge/kyouen-research/_K2105-kit-20261211/scripts/../output/classes223_33.json
+
+--- 0. non-active k=3 shape sanity (activity restriction of counter223.js processU) ---
+shape {1,2}|{0,1,3}|{0,3}: k=3 (eq2=true, hit=2), v=12, comps=[0,0,0,0], active=false
+circle center (1.5,1.5) r^2=2.5 points on the shape board: (1,0) (2,0) (0,1) (3,1) (0,2) (3,2) (6 points)
+isolated point (1,1) = c'' is contained in some atom: false (expected false => comps=0, class not recorded)
+
+--- 1. structural checks ---
+classes: 70867
+semantics: dump e.c = sum over the n = m - span translation instances of
+the translation-invariant per-instance comps (c = n * comps(shape)).
+n = m - span violations: 0 | malformed cls: 0
+per-(span,key) class counts vs published B33 table: IDENTICAL (all spans/keys)
+per-(span,key,comp) sums e.c == (m-s)*B(s)[key][c]: ALL EXACT
+sum e.c [2,2,3] = [127362,491944,449492,0] vs fast64 m=33 published comp: EXACT
+sum e.c [2,3,2] = [132866,514947,468888,0] vs fast64 m=33 published comp: EXACT
+sum e.c [3,2,2] = [127362,491944,449492,0] vs fast64 m=33 published comp: EXACT
+
+--- 2. Theorem A / Theorem K / Lemma R (independent geometric recomputation, ALL classes) ---
+dump activity consistency: inactive classes in dump = 0 (expected 0)
+per-class identity dump c == n * recomputed per-instance comps: 70867/70867 EXACT
+Theorem A (comp2 = C(k,2)*v, per-instance): failures = 0 / 70867 classes
+comp3 = 0 (structural): failures = 0 / 70867
+Theorem K: k = eq2+hit failures = 0 | eq2&hit>=1=>hit=2 failures = 0 | k=3<=>eq2&hit=2 failures = 0 | k=2<=>!eq2&hit=2 failures = 0 | k>3 cases = 0
+k=3 unique common-sum 3-row pair: failures = 0/13945 | k=2 distinct sA/sB pairs: failures = 0
+Lemma R (active k=3: every 211 contains c''): 13945/13945 (failures = 0)
+
+--- 3. (k,v) census (per-class per-instance comp signature; ALL spans) ---
+(k,v)=(0,3): (1,0,0,0)x1560
+(k,v)=(0,4): (4,0,0,0)x4
+(k,v)=(1,2): (0,1,0,0)x17140
+(k,v)=(1,3): (1,2,0,0)x50  (1,3,0,0)x76
+(k,v)=(1,5): (6,4,0,0)x4164
+(k,v)=(1,6): (15,9,0,0)x8
+(k,v)=(2,1): (0,0,1,0)x20808
+(k,v)=(2,2): (0,2,2,0)x194
+(k,v)=(2,3): (0,6,3,0)x6
+(k,v)=(2,4): (0,6,4,0)x12596
+(k,v)=(2,5): (6,13,5,0)x316
+(k,v)=(3,1): (0,0,3,0)x12386
+(k,v)=(3,2): (0,2,6,0)x158  (0,3,6,0)x109
+(k,v)=(3,4): (0,12,12,0)x1292
+k histogram (classes): k=0:1564  k=1:21438  k=2:33920  k=3:13945
+multi-signature buckets: 1,3, 3,2
+k=1 geometry split: eq2,v=2:1340  eq2,v=3:14  eq2,v=5:516  hit,v=2:15800  hit,v=3:112  hit,v=5:3648  hit,v=6:8
+
+--- 4. k=3, v=2 signature pair: 3-row AP structure (ALL spans) ---
+signature (0,3,6,0): 109 classes | 3-row AP: 109/109 | common pair = outer AP pair: 109/109 (of AP ones) | even span: 109/109 | span = 2d: 57/109 (of AP ones)
+  span histogram: 2:2 4:7 6:10 10:2 12:8 14:8 16:10 18:14 20:4 22:8 24:2 26:6 28:6 30:18 32:4
+  (span,d) of AP ones: 2d1 2d1 4d1 4d1 4d1 4d1 4d1 4d2 4d1 6d3 6d3 6d3 6d3 6d3 6d3 6d3 6d3 6d3 6d3 10d3 10d3 12d3 12d3 12d3 12d3 12d3 12d3 12d6 12d6 14d6 14d3 14d7 14d6 14d3 14d7 14d7 14d7 16d7 16d7 16d8 16d8 16d8 16d8 16d7 16d8 16d8 16d7 18d3 18d3 18d9 18d9 18d9 18d9 18d9 18d9 18d9 18d9 18d9 18d9 18d3 18d3 20d1 20d1 20d1 20d1 22d1 22d1 22d1 22d1 22d11 22d11 22d11 22d11 24d9 24d9 26d11 26d11 26d8 26d8 26d11 26d11 28d9 28d9 28d9 28d9 28d9 28d9 30d15 30d15 30d15 30d15 30d15 30d15 30d15 30d15 30d15 30d15 30d15 30d15 30d15 30d15 30d15 30d15 30d15 30d15 32d8 32d8 32d8 32d8
+signature (0,2,6,0): 158 classes | 3-row AP: 4/158 | common pair = outer AP pair: 0/4 (of AP ones) | even span: 94/158 | span = 2d: 0/4 (of AP ones)
+  span histogram: 3:4 4:2 5:2 6:4 7:6 8:8 9:8 10:8 12:8 13:6 14:4 15:4 16:4 17:10 18:16 20:12 21:8 23:4 25:6 26:12 29:2 30:4 31:4 32:12
+  (span,d) of AP ones: 7d3 7d3 7d3 7d3
+
+--- 5. per-instance signature vectors (class counts, per-instance mass, m=33 mass) ---
+(0,6,4,0) classes=12596 perInstMass=125960 m33Mass=1335720 share=41.04%
+(6,4,0,0) classes=4164 perInstMass=41640 m33Mass=545800 share=16.77%
+(0,0,3,0) classes=12386 perInstMass=37158 m33Mass=388548 share=11.94%
+(0,12,12,0) classes=1292 perInstMass=31008 m33Mass=345408 share=10.61%
+(0,0,1,0) classes=20808 perInstMass=20808 m33Mass=216124 share=6.64%
+(0,1,0,0) classes=17140 perInstMass=17140 m33Mass=215456 share=6.62%  <-- top-6 cumulative 93.6%
+top-6 cumulative m=33 share = 93.6%
+(6,13,5,0) classes=316 perInstMass=7584 m33Mass=119904 share=3.68%
+(1,0,0,0) classes=1560 perInstMass=1560 m33Mass=23748 share=0.73%
+(0,2,6,0) classes=158 perInstMass=1264 m33Mass=19536 share=0.60%
+(0,3,6,0) classes=109 perInstMass=981 m33Mass=14121 share=0.43%
+(0,2,2,0) classes=194 perInstMass=776 m33Mass=13208 share=0.41%
+(15,9,0,0) classes=8 perInstMass=192 m33Mass=5760 share=0.18%
+(1,3,0,0) classes=76 perInstMass=304 m33Mass=5648 share=0.17%
+(1,2,0,0) classes=50 perInstMass=150 m33Mass=3402 share=0.10%
+(0,6,3,0) classes=6 perInstMass=54 m33Mass=1674 share=0.05%
+(4,0,0,0) classes=4 perInstMass=16 m33Mass=240 share=0.01%
+distinct signatures = 16 | total per-instance mass = 286595 | total m=33 mass = 3254297
+
+--- 6. comp0 concentration ---
+comp0-carrying classes (per-instance comps[0] > 0): 6178 / 70867 (8.72%)
+per-instance comp0 mass by span: s=2:0  s=3:376  s=4:356  s=5:336  s=6:512  s=7:164  s=8:1066  s=9:1032  s=10:560  s=11:760  s=12:488  s=13:876  s=14:648  s=15:1356  s=16:848  s=17:1272  s=18:2228  s=19:1540  s=20:1236  s=21:2924  s=22:524  s=23:588  s=24:1892  s=25:764  s=26:504  s=27:100  s=28:468  s=29:576  s=30:1304  s=31:1208  s=32:2196
+total per-instance comp0 = 28702 (B table sum_s B(s)[0] family = 28702: EXACT)
+m=33 comp0 mass (n-fold) = 387590 (staircase comp0 T(33) family = 387590: EXACT)
+top-8 spans by per-instance comp0: s=21:2924  s=18:2228  s=32:2196  s=24:1892  s=19:1540  s=15:1356  s=30:1304  s=17:1272  (hold 51.3%)
+
+NOTE: universes are the ACTIVE (recorded) classes of the m=33 dump;
+Theorem A/K/Lemma R are stated over active unions. Paper proofs: Theorem A
+for k<=2 and Theorem K are proved on paper (K2105); Lemma R and the
+(0,3,6,0) structure facts are machine-verified over all active classes here.
+No universal claim over non-active shapes.

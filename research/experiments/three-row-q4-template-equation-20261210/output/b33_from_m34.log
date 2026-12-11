@@ -1,0 +1,13 @@
+=== b33_from_m34: B(33) per-comp breakdown from fast64 m=34 perProfile (K2104 amend 2) ===
+source: /home/user/knowledge/kyouen-research/_delta3-m33-v64-lane/runs/delta3fix64_m34.log  m=34
+key 2,2,3: T(34)=1171632 comp=[137594,538816,495222,0]  staircase(s<=32) sum=[136738,534740,491370,0]  => B(33) per-comp = [856,4076,3852,0]
+key 2,3,2: T(34)=1223760 comp=[143360,563838,516562,0]  staircase(s<=32) sum=[142816,559806,512574,0]  => B(33) per-comp = [544,4032,3988,0]
+key 3,2,2: T(34)=1171632 comp=[137594,538816,495222,0]  staircase(s<=32) sum=[136738,534740,491370,0]  => B(33) per-comp = [856,4076,3852,0]
+family B(33) per-comp = [2256,12184,11692,0]  total = 26132
+key 2,2,3: derived B(33) total = 8784 vs counter223_indep measured = 8784 -> EXACT
+  identity T(34) = T(33)+94050+B(33): EXACT
+key 2,3,2: derived B(33) total = 8564 vs counter223_indep measured = 8564 -> EXACT
+  identity T(34) = T(33)+98495+B(33): EXACT
+key 3,2,2: derived B(33) total = 8784 vs counter223_indep measured = 8784 -> EXACT
+  identity T(34) = T(33)+94050+B(33): EXACT
+ALL EXACT: B(33) per-comp breakdown derived; m=34 (2,2,3) family now DUAL-SOURCE (fast64 + counter223_indep)

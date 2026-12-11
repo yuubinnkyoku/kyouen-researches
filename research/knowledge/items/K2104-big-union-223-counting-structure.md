@@ -20,6 +20,11 @@ artifacts:
 - {path: research/experiments/three-row-q4-template-equation-20261210/output/counter223_val_4_12.log, role: validation-log-m4-m12-comp-arrays}
 - {path: research/experiments/three-row-q4-template-equation-20261210/output/counter223_33.log, role: m33-run-log-cross-check-and-A-by-span}
 - {path: research/experiments/three-row-q4-template-equation-20261210/output/counter223_B33.json, role: per-key-per-comp-B-table-s2-s32-with-class-counts}
+- {path: research/experiments/three-row-q4-template-equation-20261210/scripts/binv_chain.js, role: 6-point-inclusion-chain-and-mirror-bijection-verifier}
+- {path: research/experiments/three-row-q4-template-equation-20261210/scripts/b33_from_m34.js, role: B33-per-comp-staircase-difference-from-fast64-m34}
+- {path: research/experiments/three-row-q4-template-equation-20261210/output/counter223_Binv_log.txt, role: chain-and-mirror-verification-log}
+- {path: research/experiments/three-row-q4-template-equation-20261210/output/b33_from_m34.log, role: B33-per-comp-and-increment-identity-log}
+- {path: research/experiments/three-row-q4-template-equation-20261210/output/q4_delta3_fast64_34.log, role: fast64-m34-complete-run-result}
 ---
 
 ## 主結果
@@ -146,8 +151,9 @@ counter223.js で確定した。
    完了**・2026-12-11: 独立第 2 実装 counter223_indep.js の m=34
    run で両キー射影 EXACT・B(33) = 26132 直接測定・
    T(34) = T(33) + 286595 + 26132 恒等式 EXACT。§7 の中間値
-   表示 2 件は誤記と確定（アメンド 1 エラッタム）。残るのは
-   fast64 m=34 perProfile との交叉（2 レーンで実行中）。）
+   表示 2 件は誤記と確定（アメンド 1 エラッタム）。fast64 m=34 perProfile との交叉も
+   **アメンド 3 で完了**（2 レーン競走の先行 walk・13 項目
+   チェック PASS・3 キー EXACT）。）
 2. (2,3,3)（|u| = 8・8 点クラス）への同一スキーマ適用
    （K2081 次課題 3 の継続・211 候補・220 候補の構造導出が必要）。
    その後 (3,3,3)（9 点・comp3 が今度は構造的に可能かの判定含め）。
@@ -292,3 +298,56 @@ counter223_indep.js の m=35 run（elapsed 397.6 秒・classes
    chain owner 専限・check.py/build.py 未実行（repo
    checkout なし・慣例開示）・パソコン到達不可（scheduled
    task 実行）。
+
+## アメンド 3（2026-12-11: fast64 m=34 完走・(2,2,3) 族 m=34 二重ソース化・B(33) per-comp 分解・6 点包含チェーンと鏡映類全単射）
+
+並走高速レーンの fast64 m=34 walk が 2 レーン競走で先に完走
+した（本アメンド出版時点でもう一方の walk は継続中・完走時は
+二重 walk 検証として記録される）。
+
+1. **m=34 fast64 完走**（elapsed 3,711 秒・atoms 22,287・
+   pairs 45,804,151・内部 CHECKS 全 true・check_m34.py 13 項目
+   PASS）: T(1,2,2) = 5,200・T(2,1,2) = 4,560 = 20C・
+   comp2(2,2,2) = 36C = 8,208・comp0(2,2,2) = 196C + 2(m−2) =
+   44,752（旧類 44,360 + k=33 テンプレート流入 392 = 196·2）・
+   orbit(1,2,3) = 820・orbit(1,3,3) = 2,472,848・uHisto[5] =
+   14,960・contrib·m³ = 1,483.636…。
+2. **(2,2,3) 族 m=34 二重ソース化**: T = 1,171,632/1,223,760/
+   1,171,632・comp = [137594,538816,495222,0]/[143360,563838,
+   516562,0]/鏡映同一 —— すべて counter223_indep 出版値
+   （アメンド 1）と EXACT → アメンド 2 §6 の「m=34 単一
+   ソース」制約を解除（m=33 に続き m=34 も二重検証）。
+3. **B(33) per-comp 分解（第 3 ソース）**: 階段差分
+   B(33)[c] = comp_c(34) − Σ_{s≤32}(34−s)·B(s)[c] が
+   '2,2,3'/'3,2,2' = [856, 4076, 3852, 0]（計 8,784）・
+   '2,3,2' = [544, 4032, 3988, 0]（計 8,564）・族 = [2256,
+   12184, 11692, 0]（計 26,132）—— counter223_indep の直接
+   測定（アメンド 1・2 の per-key 総和）と EXACT（comp3 = 0
+   も B(33) で維持）。**増分恒等式 T_key(34) = T_key(33) +
+   ΣB_key(s≤32) + B_key(33) = T_key(33) + 94,050/98,495/94,050
+   + 8,784/8,564/8,784 が 3 キーとも EXACT**（ΣB_key(s≤32)
+   は m=33 ダンプの per-instance comp 質量・K2105 §7）。
+4. **6 点包含チェーン（類レベルの m 非依存性・第 4 の方法）**:
+   クラスダンプ m = 6 ⊂ 9 ⊂ 12 ⊂ 18 ⊂ 24 ⊂ 33 の隣接対で
+   （i）span ≤ a−1 の類集合が完全一致（missing 0・extra 0）・
+   （ii）per-instance comp ベクトル c/(m−span) が全成分で一致
+   （非整除 0・ダンプ c は n = m−span 訪問の累積）・（iii）
+   n = m − span が 6 ダンプ合計 142,894 類すべてで違反 0。
+   チェーン合計 72,027 類比較 0 不一致 → **B(s) の m 非依存性
+   は s ≤ 23 で類レベル・per-comp で厳密検証**（アメンド 2 の
+   スパン表三重化 s ≤ 32 とは独立の方法）。
+5. **鏡映類全単射**: 行反転 y → 2−y が類レベル全単射で comp・
+   n・span を保全（6 ダンプすべて違反 0）。m=33 で (2,2,3) ↔
+   (3,2,2) 23,074 対・(2,3,2) は 24,719 類が自己閉鎖（鏡映
+   不動点 191 類）→ **鏡映対称 T(2,2,3) = T(3,2,2) は計数の
+   一致ではなく類の全単射として構造的に確定**。
+6. **エピステミック**: m=34 fast64 値は重い検証器単独 walk の
+   完走値（counter223_indep との EXACT 交叉・内部 CHECKS・
+   check_m34.py 13 項目で支持。もう一方の walk 完走時にバイト
+   一致の二重 walk 検証が追加される）。B(33) per-comp は
+   fast64 階段差分と counter223_indep 直接測定の 2 ソース一致。
+   アメンド 1-3 を通じた軌跡・κ₃・a₄ は m ≤ 35 の経験則で
+   全称主張しない。11×11 空盤は UNKNOWN・verdicts 不消費・
+   WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行
+   （repo checkout なし・慣例開示）・パソコン到達不可
+   （scheduled task 実行）。

@@ -1,0 +1,29 @@
+=== binv_chain: (2,2,3) B(s) m-independence chain + mirror bijection (K2104 amend 2) ===
+--- per-dump structural check (n = m - span; span <= m-1) ---
+m=6: 1207 classes, n-span violations = 0
+m=9: 3821 classes, n-span violations = 0
+m=12: 8173 classes, n-span violations = 0
+m=18: 19951 classes, n-span violations = 0
+m=24: 38875 classes, n-span violations = 0
+m=33: 70867 classes, n-span violations = 0
+
+--- chain (adjacent dump pairs; PER-INSTANCE comp identity c/(m-span) on common spans) ---
+m=6 in m=9: common-span classes compared = 1207, PER-INSTANCE comp mismatches = 0, non-integral c/(m-span) = 0, span mismatches = 0, n mismatches = 0, missing = 0, extra (in b, span<=a-1, not in a) = 0
+m=9 in m=12: common-span classes compared = 3821, PER-INSTANCE comp mismatches = 0, non-integral c/(m-span) = 0, span mismatches = 0, n mismatches = 0, missing = 0, extra (in b, span<=a-1, not in a) = 0
+m=12 in m=18: common-span classes compared = 8173, PER-INSTANCE comp mismatches = 0, non-integral c/(m-span) = 0, span mismatches = 0, n mismatches = 0, missing = 0, extra (in b, span<=a-1, not in a) = 0
+m=18 in m=24: common-span classes compared = 19951, PER-INSTANCE comp mismatches = 0, non-integral c/(m-span) = 0, span mismatches = 0, n mismatches = 0, missing = 0, extra (in b, span<=a-1, not in a) = 0
+m=24 in m=33: common-span classes compared = 38875, PER-INSTANCE comp mismatches = 0, non-integral c/(m-span) = 0, span mismatches = 0, n mismatches = 0, missing = 0, extra (in b, span<=a-1, not in a) = 0
+total class comparisons across the chain = 72027
+=> per-instance comps (hence B(s) rows) are m-independent for spans s <= 23 (largest cross-check m=24 vs m=33)
+
+--- mirror bijection (row reflection y -> 2-y) ---
+m=6: mirror bijection OK | (2,2,3)=378 <-> (3,2,2)=378 (378 pairs) | (2,3,2)=451 self-closed (fixed points 23)
+m=9: mirror bijection OK | (2,2,3)=1217 <-> (3,2,2)=1217 (1217 pairs) | (2,3,2)=1387 self-closed (fixed points 43)
+m=12: mirror bijection OK | (2,2,3)=2657 <-> (3,2,2)=2657 (2657 pairs) | (2,3,2)=2859 self-closed (fixed points 63)
+m=18: mirror bijection OK | (2,2,3)=6497 <-> (3,2,2)=6497 (6497 pairs) | (2,3,2)=6957 self-closed (fixed points 99)
+m=24: mirror bijection OK | (2,2,3)=12637 <-> (3,2,2)=12637 (12637 pairs) | (2,3,2)=13601 self-closed (fixed points 135)
+m=33: mirror bijection OK | (2,2,3)=23074 <-> (3,2,2)=23074 (23074 pairs) | (2,3,2)=24719 self-closed (fixed points 191)
+
+NOTE: chain common-span comparison plus mirror comp identity imply the
+published B(s) rows are m-independent for s <= 23 (m=24 vs 33) and the
+mirror symmetry T(2,2,3)=T(3,2,2) holds at class level for all listed m.
