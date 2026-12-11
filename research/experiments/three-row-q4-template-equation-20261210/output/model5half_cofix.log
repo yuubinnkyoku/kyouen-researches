@@ -1,0 +1,121 @@
+# model5half_cofix.js -- K2085 6(i): eligible-class cofactor kernel correction experiment
+# KMODE=orig: published model5half (independent kernel du/(2u), implicit P(elig|cof)=1/2)
+# KMODE=fix: eligible-class kernel x pbar(v)=min(1,PC*((2-v)logX)^(-PEXP)) (measured P(elig|cof at v), cof_branch_diag.js)
+# all-class kernel stays Dickman du/u in both modes (verified vs measured all-class marginal)
+
+=== KMODE=orig ===
+X=30000 elapsed=0.1s NB=1083 primes1=796 primes3=816
+  KMODE=orig PEXP=0.25 PC=0.32  mass checks: K1=0.346089 (orig exp 0.346574)  P_el=0.120227 (orig exp 0.653426)  P_all=0.603466 (exp 1)
+  R(top=20.618)=0.094334  R(2logX-2)=0.137974
+  R(s) profile: s=19.925:0.1310  s=18.538:0.1385  s=17.152:0.1466  s=15.766:0.1568  s=14.380:0.1649  s=12.993:0.1834  s=11.607:0.1678  s=10.221:0.2185  s=8.834:0.2690  s=7.448:0.2280  s=6.062:0.0907
+  Pcof(s=2logX-1)=0.1270  Pcof(top)=0.0937
+  DIAG: P(cof|all)=0.845746 (pub 0.6253)  E[log q3part|elig]=0.9365 (pub 1.0413)  d3cond=0.5006 (pub 0.8258)
+  BASE: uncond=0.089485  sizeFactor=0.9846  LOCKED elig/X=0.176221  measured/locked=0.8654
+  MODEL:  elig/X=0.088110  sumA/X=0.517614  E[tau|elig]=2.9373  P(cof|elig)=0.920856
+X=100000 elapsed=0.2s NB=1204 primes1=2384 primes3=2409
+  KMODE=orig PEXP=0.25 PC=0.32  mass checks: K1=0.346574 (orig exp 0.346574)  P_el=0.113140 (orig exp 0.653426)  P_all=0.593052 (exp 1)
+  R(top=23.026)=0.121618  R(2logX-2)=0.130368
+  R(s) profile: s=22.333:0.1245  s=20.946:0.1307  s=19.560:0.1378  s=18.174:0.1453  s=16.788:0.1565  s=15.401:0.1687  s=14.015:0.1801  s=12.629:0.1646  s=11.242:0.1439  s=9.856:0.1949  s=8.470:0.1730
+  Pcof(s=2logX-1)=0.1205  Pcof(top)=0.1088
+  DIAG: P(cof|all)=0.851829 (pub 0.6253)  E[log q3part|elig]=0.9465 (pub 1.0413)  d3cond=0.5005 (pub 0.8258)
+  BASE: uncond=0.084666  sizeFactor=0.9860  LOCKED elig/X=0.166964  measured/locked=0.8608
+  MODEL:  elig/X=0.083482  sumA/X=0.517762  E[tau|elig]=3.1010  P(cof|elig)=0.928453
+X=300000 elapsed=0.3s NB=1314 primes1=6457 primes3=6494
+  KMODE=orig PEXP=0.25 PC=0.32  mass checks: K1=0.346574 (orig exp 0.346574)  P_el=0.107617 (orig exp 0.653426)  P_all=0.584884 (exp 1)
+  R(top=25.223)=0.116749  R(2logX-2)=0.124457
+  R(s) profile: s=24.530:0.1193  s=23.144:0.1248  s=21.757:0.1309  s=20.371:0.1378  s=18.985:0.1449  s=17.598:0.1545  s=16.212:0.1641  s=14.826:0.1820  s=13.440:0.2018  s=12.053:0.1482  s=10.667:0.1644
+  Pcof(s=2logX-1)=0.1154  Pcof(top)=0.1087
+  DIAG: P(cof|all)=0.855865 (pub 0.6253)  E[log q3part|elig]=0.9528 (pub 1.0413)  d3cond=0.5004 (pub 0.8258)
+  BASE: uncond=0.080910  sizeFactor=0.9840  LOCKED elig/X=0.159238  measured/locked=0.8586
+  MODEL:  elig/X=0.079619  sumA/X=0.516345  E[tau|elig]=3.2426  P(cof|elig)=0.933435
+X=1000000 elapsed=0.8s NB=1434 primes1=19552 primes3=19653
+  KMODE=orig PEXP=0.25 PC=0.32  mass checks: K1=0.346574 (orig exp 0.346574)  P_el=0.102331 (orig exp 0.653426)  P_all=0.577021 (exp 1)
+  R(top=27.631)=0.086140  R(2logX-2)=0.118711
+  R(s) profile: s=26.938:0.1142  s=25.552:0.1190  s=24.165:0.1244  s=22.779:0.1303  s=21.393:0.1368  s=20.006:0.1445  s=18.620:0.1544  s=17.234:0.1665  s=15.848:0.1550  s=14.461:0.1992  s=13.075:0.1444
+  Pcof(s=2logX-1)=0.1105  Pcof(top)=0.0940
+  DIAG: P(cof|all)=0.858856 (pub 0.6253)  E[log q3part|elig]=0.9581 (pub 1.0413)  d3cond=0.5003 (pub 0.8258)
+  BASE: uncond=0.077291  sizeFactor=0.9774  LOCKED elig/X=0.151095  measured/locked=0.8621
+  MODEL:  elig/X=0.075547  sumA/X=0.512413  E[tau|elig]=3.3913  P(cof|elig)=0.937192
+# published targets: elig/X=0.152500/0.143720/0.136723/0.130266
+#                  sumA/X=0.988800/0.992460/0.991340/0.991536
+#                  E[tau|elig]=3.2420/3.4528/3.6254/3.8058
+#                  P(cof|elig)=0.807650/0.816101/0.823585/0.829986
+
+=== KMODE=fix PEXP=0.5 PC=0.60 (primary: tracks measured P(elig|cof at v) rise) ===
+X=30000 elapsed=0.1s NB=1083 primes1=796 primes3=816
+  KMODE=fix PEXP=0.5 PC=0.6  mass checks: K1=0.106075 (orig exp 0.346574)  P_el=0.081426 (orig exp 0.653426)  P_all=0.603466 (exp 1)
+  R(top=20.618)=0.029928  R(2logX-2)=0.048211
+  R(s) profile: s=19.925:0.0588  s=18.538:0.0482  s=17.152:0.0476  s=15.766:0.0506  s=14.380:0.0576  s=12.993:0.0630  s=11.607:0.0741  s=10.221:0.2185  s=8.834:0.2690  s=7.448:0.2280  s=6.062:0.0907
+  Pcof(s=2logX-1)=0.0485  Pcof(top)=0.0292
+  DIAG: P(cof|all)=0.845746 (pub 0.6253)  E[log q3part|elig]=1.2696 (pub 1.0413)  d3cond=0.5006 (pub 0.8258)
+  BASE: uncond=0.089485  sizeFactor=0.3817  LOCKED elig/X=0.068317  measured/locked=2.2322
+  MODEL:  elig/X=0.034158  sumA/X=0.203060  E[tau|elig]=2.9723  P(cof|elig)=0.795850
+X=100000 elapsed=0.2s NB=1204 primes1=2384 primes3=2409
+  KMODE=fix PEXP=0.5 PC=0.6  mass checks: K1=0.101165 (orig exp 0.346574)  P_el=0.076120 (orig exp 0.653426)  P_all=0.593052 (exp 1)
+  R(top=23.026)=0.057492  R(2logX-2)=0.044414
+  R(s) profile: s=22.333:0.0540  s=20.946:0.0442  s=19.560:0.0435  s=18.174:0.0453  s=16.788:0.0489  s=15.401:0.0572  s=14.015:0.0633  s=12.629:0.0731  s=11.242:0.1439  s=9.856:0.1949  s=8.470:0.1730
+  Pcof(s=2logX-1)=0.0445  Pcof(top)=0.0450
+  DIAG: P(cof|all)=0.851829 (pub 0.6253)  E[log q3part|elig]=1.3038 (pub 1.0413)  d3cond=0.5005 (pub 0.8258)
+  BASE: uncond=0.084666  sizeFactor=0.3679  LOCKED elig/X=0.062293  measured/locked=2.3072
+  MODEL:  elig/X=0.031147  sumA/X=0.195825  E[tau|elig]=3.1436  P(cof|elig)=0.808232
+X=300000 elapsed=0.3s NB=1314 primes1=6457 primes3=6494
+  KMODE=fix PEXP=0.5 PC=0.6  mass checks: K1=0.097086 (orig exp 0.346574)  P_el=0.072046 (orig exp 0.653426)  P_all=0.584884 (exp 1)
+  R(top=25.223)=0.053707  R(2logX-2)=0.041362
+  R(s) profile: s=24.530:0.0504  s=23.144:0.0412  s=21.757:0.0401  s=20.371:0.0415  s=18.985:0.0447  s=17.598:0.0493  s=16.212:0.0566  s=14.826:0.0632  s=13.440:0.0884  s=12.053:0.1482  s=10.667:0.1644
+  Pcof(s=2logX-1)=0.0414  Pcof(top)=0.0458
+  DIAG: P(cof|all)=0.855865 (pub 0.6253)  E[log q3part|elig]=1.3294 (pub 1.0413)  d3cond=0.5004 (pub 0.8258)
+  BASE: uncond=0.080910  sizeFactor=0.3560  LOCKED elig/X=0.057609  measured/locked=2.3733
+  MODEL:  elig/X=0.028804  sumA/X=0.189546  E[tau|elig]=3.2902  P(cof|elig)=0.816006
+X=1000000 elapsed=0.9s NB=1434 primes1=19552 primes3=19653
+  KMODE=fix PEXP=0.5 PC=0.6  mass checks: K1=0.093015 (orig exp 0.346574)  P_el=0.068180 (orig exp 0.653426)  P_all=0.577021 (exp 1)
+  R(top=27.631)=0.025234  R(2logX-2)=0.038552
+  R(s) profile: s=26.938:0.0469  s=25.552:0.0384  s=24.165:0.0372  s=22.779:0.0381  s=21.393:0.0404  s=20.006:0.0441  s=18.620:0.0494  s=17.234:0.0571  s=15.848:0.0742  s=14.461:0.0902  s=13.075:0.1444
+  Pcof(s=2logX-1)=0.0385  Pcof(top)=0.0326
+  DIAG: P(cof|all)=0.858856 (pub 0.6253)  E[log q3part|elig]=1.3536 (pub 1.0413)  d3cond=0.5003 (pub 0.8258)
+  BASE: uncond=0.077291  sizeFactor=0.3430  LOCKED elig/X=0.053022  measured/locked=2.4568
+  MODEL:  elig/X=0.026511  sumA/X=0.182666  E[tau|elig]=3.4451  P(cof|elig)=0.821019
+# published targets: elig/X=0.152500/0.143720/0.136723/0.130266
+#                  sumA/X=0.988800/0.992460/0.991340/0.991536
+#                  E[tau|elig]=3.2420/3.4528/3.6254/3.8058
+#                  P(cof|elig)=0.807650/0.816101/0.823585/0.829986
+
+=== KMODE=fix PEXP=0.25 PC=0.32 (Mertens asymptotic exponent) ===
+X=30000 elapsed=0.2s NB=1083 primes1=796 primes3=816
+  KMODE=fix PEXP=0.25 PC=0.32  mass checks: K1=0.077224 (orig exp 0.346574)  P_el=0.078110 (orig exp 0.653426)  P_all=0.603466 (exp 1)
+  R(top=20.618)=0.023895  R(2logX-2)=0.037207
+  R(s) profile: s=19.925:0.0379  s=18.538:0.0374  s=17.152:0.0402  s=15.766:0.0452  s=14.380:0.0536  s=12.993:0.0599  s=11.607:0.0724  s=10.221:0.2185  s=8.834:0.2690  s=7.448:0.2280  s=6.062:0.0907
+  Pcof(s=2logX-1)=0.0316  Pcof(top)=0.0212
+  DIAG: P(cof|all)=0.845746 (pub 0.6253)  E[log q3part|elig]=1.4025 (pub 1.0413)  d3cond=0.5006 (pub 0.8258)
+  BASE: uncond=0.089485  sizeFactor=0.2889  LOCKED elig/X=0.051712  measured/locked=2.9490
+  MODEL:  elig/X=0.025856  sumA/X=0.166240  E[tau|elig]=3.2147  P(cof|elig)=0.730300
+X=100000 elapsed=0.2s NB=1204 primes1=2384 primes3=2409
+  KMODE=fix PEXP=0.25 PC=0.32  mass checks: K1=0.075379 (orig exp 0.346574)  P_el=0.073458 (orig exp 0.653426)  P_all=0.593052 (exp 1)
+  R(top=23.026)=0.035216  R(2logX-2)=0.034731
+  R(s) profile: s=22.333:0.0353  s=20.946:0.0348  s=19.560:0.0370  s=18.174:0.0406  s=16.788:0.0454  s=15.401:0.0546  s=14.015:0.0617  s=12.629:0.0722  s=11.242:0.1439  s=9.856:0.1949  s=8.470:0.1730
+  Pcof(s=2logX-1)=0.0295  Pcof(top)=0.0277
+  DIAG: P(cof|all)=0.851829 (pub 0.6253)  E[log q3part|elig]=1.4425 (pub 1.0413)  d3cond=0.5005 (pub 0.8258)
+  BASE: uncond=0.084666  sizeFactor=0.2800  LOCKED elig/X=0.047405  measured/locked=3.0317
+  MODEL:  elig/X=0.023703  sumA/X=0.162738  E[tau|elig]=3.4329  P(cof|elig)=0.748006
+X=300000 elapsed=0.4s NB=1314 primes1=6457 primes3=6494
+  KMODE=fix PEXP=0.25 PC=0.32  mass checks: K1=0.073779 (orig exp 0.346574)  P_el=0.069855 (orig exp 0.653426)  P_all=0.584884 (exp 1)
+  R(top=25.223)=0.033332  R(2logX-2)=0.032632
+  R(s) profile: s=24.530:0.0334  s=23.144:0.0327  s=21.757:0.0344  s=20.371:0.0373  s=18.985:0.0417  s=17.598:0.0471  s=16.212:0.0551  s=14.826:0.0625  s=13.440:0.0881  s=12.053:0.1482  s=10.667:0.1644
+  Pcof(s=2logX-1)=0.0278  Pcof(top)=0.0278
+  DIAG: P(cof|all)=0.855865 (pub 0.6253)  E[log q3part|elig]=1.4712 (pub 1.0413)  d3cond=0.5004 (pub 0.8258)
+  BASE: uncond=0.080910  sizeFactor=0.2726  LOCKED elig/X=0.044105  measured/locked=3.1000
+  MODEL:  elig/X=0.022052  sumA/X=0.159582  E[tau|elig]=3.6182  P(cof|elig)=0.759670
+X=1000000 elapsed=0.9s NB=1434 primes1=19552 primes3=19653
+  KMODE=fix PEXP=0.25 PC=0.32  mass checks: K1=0.072164 (orig exp 0.346574)  P_el=0.066406 (orig exp 0.653426)  P_all=0.577021 (exp 1)
+  R(top=27.631)=0.020961  R(2logX-2)=0.030681
+  R(s) profile: s=26.938:0.0315  s=25.552:0.0307  s=24.165:0.0321  s=22.779:0.0345  s=21.393:0.0378  s=20.006:0.0423  s=18.620:0.0483  s=17.234:0.0565  s=15.848:0.0740  s=14.461:0.0905  s=13.075:0.1444
+  Pcof(s=2logX-1)=0.0261  Pcof(top)=0.0219
+  DIAG: P(cof|all)=0.858856 (pub 0.6253)  E[log q3part|elig]=1.4965 (pub 1.0413)  d3cond=0.5003 (pub 0.8258)
+  BASE: uncond=0.077291  sizeFactor=0.2647  LOCKED elig/X=0.040919  measured/locked=3.1835
+  MODEL:  elig/X=0.020460  sumA/X=0.155953  E[tau|elig]=3.8112  P(cof|elig)=0.768080
+# published targets: elig/X=0.152500/0.143720/0.136723/0.130266
+#                  sumA/X=0.988800/0.992460/0.991340/0.991536
+#                  E[tau|elig]=3.2420/3.4528/3.6254/3.8058
+#                  P(cof|elig)=0.807650/0.816101/0.823585/0.829986
+
+# measured targets: elig/X=0.152500/0.143720/0.136723/0.130266  P(cof|elig)=0.807650/0.816101/0.823585/0.829986
+# measured P(elig|cof) overall (cof_branch_diag.js X=3e4/1e5/3e5): 0.3044/0.2873/0.2743 (model implicit 1/2)

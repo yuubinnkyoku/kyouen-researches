@@ -786,10 +786,73 @@
     で、残る非解析因子はコファクター分岐相関 ~0.86 のみ（エピステミック:
     恒等式はモデル定義から厳密・極限は PNT in AP 仮定の下で厳密・
     seg_p3 検証は有限 X の厳密計算）。
+    (h) **コファクター分岐相関 6(i) の測定的解決（cof_branch_diag.js・
+    独立ブルートフォース・X=3·10⁴/10⁵/3·10⁵・K2085 アメンド 14）**:
+    elig/cof/P(cof|elig) は 3 点とも出版値と完全一致（4575/3695/
+    0.807650・14372/11729/0.816101・41017/33781/0.823585）。6(i) の
+    核心である **P(elig|cofactor at v) を bin 毎に直接測定**: v≈1.1
+    で ~0.19 から [1.5,1.7] で ~0.31-0.39・[1.7,1.8] で ~0.44-0.57
+    へ上昇し、dip（下記）を経て v > 2−ln3/logX でちょうど 1。モデル
+    の暗黙仮定 P(elig|cof) = 1/2（v 非依存）は偽（全体実測 0.3044/
+    0.2873/0.2743・X 増加で低下）。全クラス（適格フィルタなし）
+    コファクター分布は Dickman 1/v を確認（P(cof|base) = 0.6474/
+    0.6532/0.6569 → ln2 = 0.6931・all-class kernel は正しい）。
+    **コファクター剰余定理（QR・全称）**: 3 点ともコファクターの
+    mod 8 剰余は全件 ≡1(8)（3695/3695・11729/11729・33781/33781）:
+    (−8/p) = −1 (p≡5,7(8)) なので 5,7(8) 素数は n²+8 を割れない
+    （小部分でも出現 0 件・ログサイズシェア 0.00%）→ モデルの
+    q1⊗q3 family 構成を正当化。**高 v 微細構造（全称・3 点 X で
+    bin 検証）**: 適格小部分 m は m=1 の次が m=9（m=3 は v₃ 奇で
+    不適格・m=5,7 は QR 不可能 → 適格 m の gap (1,9)）。m=9 族は
+    v ≤ 2−ln9/logX で消え、不適格最小族 m=3（n²+8 = 2^a·3·p・
+    p ≡ 3(8) 指数奇）は v ≤ 2−ln3/logX まで残存。ゆえに
+    P(elig|cof at v) は v ∈ (2−ln9/logX, 2−ln3/logX) で dip（適格は
+    m=1 族のみ・実測 ~0.27-0.36）し、**v > 2−ln3/logX でちょうど
+    1**（w=1 族 = odd(n²+8) が素数 ≡1(8)・全適格）: 実測 bin
+    1.90/1.92/1.92 から 1.0000（threshold 1.8934/1.9046/1.9129・
+    X=3·10⁴/10⁵/3·10⁵）。適格クラス kernel の形状: du/(2u)（∝1/v）
+    は棄却（χ² = 410.7/1350.7/4424.2・df=49）・uniform-in-u が最良
+    （155.4/403.9/1323.8）・Mertens 補正 (1/v)(2−v)^{−1/4} は中間
+    （223.2/551.2/1663.1）・E[u|cof] = 1.5165/1.5249/1.5320 logX。
+    p(w) = P(全 q≡3(8) 指数偶 | {1,3}-型小部分 ≤ w) は (ln w)^{−1/4}
+    縮小（p(10³)→p(10⁶) = 0.295→0.255・理論比 2^{1/4} と整合）。
+    **真の R(s) = P(elig|size s) を実測（10⁵）**: bulk bin 0.219-0.304
+    （budget 全域で緩やかに減少）に対しモデル R(s) は 0.122-0.195
+    で **budget 全域で ~1.5-1.8x 低い**（コファクター領域に限らない）。
+    (i) **kernel 修正実験と 0.86 残差の再局所化（model5half_cofix.js）
+    + uncond 閉形式検証（uncond_closed_form.js）+ Walk B 三重一致**:
+    KMODE=fix（適格クラス kernel × p̄(v) = min(1, PC·((2−v)logX)^{−PEXP})・
+    PEXP=0.5・PC=0.60・all-class は Dickman のまま）でモデル P(cof|elig)
+    は 0.921-0.937 → 0.796/0.808/0.816/0.821 に閉じる（実測 0.808/
+    0.816/0.824/0.830 と 0.01 以内・4 点安定）が、elig/X は 0.088→
+    0.034 に崩壊（measured/locked 0.86→2.23-2.46・PEXP=0.25 はさらに
+    悪化）→ **0.86 残差はコファクター kernel 単独では閉じない**。
+    P(cof|elig) の +13% 過大評価は、モデル暗黙の P(elig|cof) = 1/2 が
+    実測 0.2873 の 1.74 倍（kernel 質量の過大評価）であることで
+    説明され、主因は ELSMALL 側の全 budget ほぼ一様な ~1.5-1.8x
+    スケール誤差（真の R(s)/モデル R(s)）で両者が逆符号に補償して
+    いる → アメンド 12 の「残る相関はコファクター分岐」の局所化は
+    修正（K2085 次の課題 6(iv)）。uncond 閉形式 (5/8)·Π_{q≤X,q≡3(8)}
+    ((q−1)/(q+1))·(1−ln2/2) は出版 model5half.log の 4 点と
+    |diff| ≤ 4.1·10⁻⁷ で一致し、高精度比 uncond/naive_exact =
+    0.9241728/0.9240545 は予測 0.9241760/0.9240568 の 6dp 丸め帯内
+    → seg_p3 X=10⁵ の CHECK FAIL は丸めアーティファクトと確定（追記
+    46 残課題 (c) 解決）・出版 R_dens(10⁵) = 1.5687 は exact 1.568577
+    と 1.2·10⁻⁴ ズレ（4dp 帯の 2.4 倍・エラッタム級・X=3·10⁴ は
+    1.574972 で帯内）。Walk B（m=34・resume）完走（elapsed_ms
+    4903266・CHECKS 全 true）後の正規化（elapsed_ms→0・末尾改行保証）
+    で A === B === resume の 3 walk がバイト一致（正規化 sha256 先頭
+    16 桁 = de80f940ad8da318）→ m=34 全 atom 区間が二重計算で覆わ
+    れた（1-8397: original vs B・8398-22287: A vs B・A=resume は既
+    成立）。
     エピステミック: (a)(b) は全称紙証明（(b) の等式は 2 X 値で有限
     完全列挙検証）・(c) は独立+ロックモデルの下で厳密（独立性は
     モデル仮定・ロックは定理）・(d)(e) は X ≤ 10⁶ の測定（DP 計算は
-    bin-wise 厳密・モデル自体はヒューリスティック）・R_total → 2 と
+    bin-wise 厳密・モデル自体はヒューリスティック）・(h) の計数は
+    有限 X の厳密完全列挙（剰余定理と高 v threshold 2−ln3/logX は QR
+    と適格小部分スペクトルから全称・bin 検証は 3 点 X）・p(w) 指数と
+    kernel χ² は記述統計・(i) の kernel 修正はヒューリスティック実験・
+    閉形式一致は有限 X 検証（恒等式自体は厳密）・R_total → 2 と
     係数 5/2 は引き続き予想。
 
 33. **(2,2,3) comp 計算構造（per-class calculus）・定理 A/K・補題 R・
@@ -1307,6 +1370,25 @@
 - `output/counter333_calculus_4_12.log` — m=4..12 全検証ログ
   （PUB 9 点 EXACT・定理 T3 623,776 活動類違反 0・census 1,730 fv・
   非活動 census m=4..10・主張 35）。
+
+- `scripts/cof_branch_diag.js` — コファクター分岐診断（独立ブルート
+  フォース・elig/cof 再計算・P(elig|cof at v) bin 測定・all-class
+  Dickman 確認・mod-8 剰余・kernel χ²・真の R(s) プロファイル・
+  主張 32(h)・K2085 アメンド 14）。
+- `output/cof_branch_diag.log` — X=3·10⁴/10⁵/3·10⁵ 診断ログ
+  （3 点出版値完全一致・P(elig|cof) = 0.3044/0.2873/0.2743・剰余
+  全件 ≡1(8)・高 v threshold 2−ln3/logX・χ² 3 kernel・主張 32(h)）。
+- `scripts/model5half_cofix.js` — model5half の kernel 修正実験
+  （KMODE=orig/fix・p̄(v) = min(1,PC·((2−v)logX)^{−PEXP})・PEXP/PC
+  設定・主張 32(i)・K2085 アメンド 14）。
+- `output/model5half_cofix.log` — 3 モード × 4 X 点ログ（fix で
+  P(cof|elig) が実測と 0.01 以内・elig/X 崩壊 0.088→0.034・
+  measured/locked 0.86→2.23-2.46・主張 32(i)）。
+- `scripts/uncond_closed_form.js` — uncond 閉形式の直接検証
+  （4 点 |diff| ≤ 4.1·10⁻⁷・高精度 uncond/naive_exact 比・主張
+  32(i)）。
+- `output/uncond_closed_form.log` — 検証ログ（CHECK PASS・
+  R_dens_exact = 1.574972/1.568577・主張 32(i)）。
 
 ## 再現手順
 
@@ -2161,3 +2243,15 @@ MMIN=4 MMAX=12 node scripts/verify_q4_delta3_fast64.js # fast64 回帰（原本�
   不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行
   （repo checkout なし・慣例開示）・パソコン到達不可
   （scheduled task 実行）。
+
+- アメンド 50（K2085 アメンド 14・cof_branch_diag/model5half_cofix/
+  uncond_closed_form・2026-12-11）: 主張 32 に (h)（コファクター分岐
+  相関 6(i) の測定的解決: P(elig|cof at v) bin 実測でモデル暗黙の
+  1/2 仮定を否定・all-class Dickman 確認・剰余全件 ≡1(8)・高 v
+  threshold 2−ln3/logX で P=1・kernel χ² で uniform-in-u が最良・
+  真の R(s) はモデルの全 budget ~1.5-1.8x）と (i)（kernel 修正実験:
+  P(cof|elig) は閉じるが elig/X 崩壊 → 0.86 残差は ELSMALL 側
+  ほぼ一様スケール誤差に再局所化・uncond 閉形式 4 点検証・seg_p3
+  X=10⁵ CHECK FAIL は丸めと確定・R_dens(10⁵) エラッタム級ズレ・
+  Walk B 三重バイト一致 de80f940ad8da318）を追加・ファイル欄
+  6 エントリ・MANIFEST pin 6 件。
