@@ -28,7 +28,7 @@ import obstruct as O  # noqa: E402
 
 OUTPUT = os.path.join(HERE, "output", "obstruction.json")
 R93 = os.path.join(O.EXP, "w3q-cone-repair-20261211")
-UNKNOWN_BUDGET = 12000
+UNKNOWN_BUDGET = O.UNKNOWN_BUDGET
 BOARD_FILTER = [name for name in os.environ.get("ROUND94_BOARDS", "").split(",") if name]
 
 
@@ -72,7 +72,8 @@ def main():
     census_all = []
     split_all = {}
     gates = {"f2_matches": 0, "f2_tests": 0, "dead_matches": 0, "dead_tests": 0,
-             "split_direct_sum_matches": 0, "split_direct_sum_tests": 0}
+             "split_direct_sum_matches": 0, "split_direct_sum_tests": 0,
+             "theorem_b_matches": 0, "theorem_b_tests": 0}
     for name in O.M91.BOARDS:
         if BOARD_FILTER and name not in BOARD_FILTER:
             continue
@@ -137,6 +138,9 @@ def main():
                         gates["split_direct_sum_tests"] += 1
                         gates["split_direct_sum_matches"] += int(actual == predicted)
                 labels = classify(census, verdict)
+                gates["theorem_b_tests"] += 1
+                gates["theorem_b_matches"] += int(
+                    not (labels["split_forbidden"] and verdict == "split"))
                 for item in census:
                     item["live_factors"] = live_torsion.get(item["degree"], [])
                     item["row"] = "%s/%s/%s" % (name, side, label)

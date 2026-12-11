@@ -10,7 +10,9 @@
   "rows": 16,
   "split_direct_sum_matches": 50,
   "split_direct_sum_tests": 50,
-  "split_rows": 8
+  "split_rows": 8,
+  "theorem_b_matches": 16,
+  "theorem_b_tests": 16
  },
  "boards": {
   "GQ(2,4)": {
@@ -20,7 +22,7 @@
      "rows": [
       {
        "board": "GQ(2,4)",
-       "build_seconds": 0.1,
+       "build_seconds": 0.0,
        "chain_counts": [
         1,
         1,
@@ -237,7 +239,7 @@
      "rows": [
       {
        "board": "H(3,4)",
-       "build_seconds": 4.8,
+       "build_seconds": 4.3,
        "chain_counts": [
         1,
         1,
@@ -303,7 +305,7 @@
       },
       {
        "board": "H(3,4)",
-       "build_seconds": 3.1,
+       "build_seconds": 3.2,
        "chain_counts": [
         4,
         14,
@@ -373,7 +375,7 @@
      "rows": [
       {
        "board": "H(3,4)",
-       "build_seconds": 7.6,
+       "build_seconds": 6.7,
        "chain_counts": [
         1,
         1,
@@ -439,7 +441,7 @@
       },
       {
        "board": "H(3,4)",
-       "build_seconds": 5.4,
+       "build_seconds": 3.5,
        "chain_counts": [
         4,
         14,
@@ -514,7 +516,7 @@
      "rows": [
       {
        "board": "W(3,3)",
-       "build_seconds": 4.5,
+       "build_seconds": 4.4,
        "chain_counts": [
         1,
         1,
@@ -567,7 +569,7 @@
       },
       {
        "board": "W(3,3)",
-       "build_seconds": 2.1,
+       "build_seconds": 1.7,
        "chain_counts": [
         2,
         15,
@@ -626,7 +628,7 @@
      "rows": [
       {
        "board": "W(3,3)",
-       "build_seconds": 3.8,
+       "build_seconds": 3.2,
        "chain_counts": [
         1,
         1,
@@ -679,7 +681,7 @@
       },
       {
        "board": "W(3,3)",
-       "build_seconds": 2.0,
+       "build_seconds": 1.9,
        "chain_counts": [
         2,
         15,
@@ -1624,7 +1626,7 @@
    "dead_chains_below": 1,
    "dead_chains_here": 0,
    "degree": 2,
-   "deviation": 0,
+   "deviation": -1,
    "factors": [
     6
    ],
@@ -1632,21 +1634,21 @@
    "live_factors": [
     12
    ],
-   "predicted_f2": 0,
+   "predicted_f2": 1,
    "rank": 0,
    "row": "W(3,3)/delta/G",
-   "summands": 0
+   "summands": 1
   },
   {
    "actual_f2": 1,
    "dead_chains_below": 0,
    "dead_chains_here": 1,
    "degree": 3,
-   "deviation": 1,
+   "deviation": 0,
    "factors": [],
    "four_count": 0,
    "live_factors": [],
-   "predicted_f2": 0,
+   "predicted_f2": 1,
    "rank": 0,
    "row": "W(3,3)/delta/G",
    "summands": 0
@@ -2109,7 +2111,7 @@
    "dead_chains_below": 4,
    "dead_chains_here": 4,
    "degree": 4,
-   "deviation": 1,
+   "deviation": 0,
    "factors": [
     2,
     18
@@ -2118,21 +2120,21 @@
    "live_factors": [
     18
    ],
-   "predicted_f2": 1,
+   "predicted_f2": 2,
    "rank": 0,
    "row": "H(3,4)/delta/G",
-   "summands": 1
+   "summands": 2
   },
   {
    "actual_f2": 1,
    "dead_chains_below": 4,
    "dead_chains_here": 2,
    "degree": 5,
-   "deviation": 0,
+   "deviation": -1,
    "factors": [],
    "four_count": 0,
    "live_factors": [],
-   "predicted_f2": 1,
+   "predicted_f2": 2,
    "rank": 0,
    "row": "H(3,4)/delta/G",
    "summands": 0
@@ -2317,8 +2319,8 @@
    "summands": 0
   }
  ],
- "digest": "3be1fde37f5809d3658eba209679a1d9a17df9db50840a7371abc9dbf86e1811",
- "elapsed_seconds": 121.4,
+ "digest": "fa104bb242c8d5917d0a8344044132c1c898c872c5b5b9000be53374225ddef9",
+ "elapsed_seconds": 104.0,
  "round": 94,
  "split": [
   {
@@ -2365,7 +2367,7 @@
    "consistent": false,
    "equations": 63,
    "name": "GQ(2,4)/delta/Sylow2",
-   "rank": 36,
+   "rank": 42,
    "unknowns": 103,
    "verdict": "not_split"
   },
@@ -2381,7 +2383,7 @@
    "consistent": false,
    "equations": 57,
    "name": "GQ(2,4)/M/Sylow2",
-   "rank": 4,
+   "rank": 34,
    "unknowns": 85,
    "verdict": "not_split"
   },
@@ -2397,7 +2399,7 @@
    "consistent": false,
    "equations": 1569,
    "name": "W(3,3)/delta/Sylow2",
-   "rank": 24,
+   "rank": 841,
    "unknowns": 2197,
    "verdict": "not_split"
   },
@@ -2413,7 +2415,7 @@
    "consistent": false,
    "equations": 1569,
    "name": "W(3,3)/M/Sylow2",
-   "rank": 24,
+   "rank": 841,
    "unknowns": 2185,
    "verdict": "not_split"
   },
@@ -2421,12 +2423,12 @@
    "consistent": true,
    "equations": 17,
    "name": "H(3,4)/delta/G",
-   "rank": 10,
+   "rank": 11,
    "unknowns": 18,
    "verdict": "split"
   },
   {
-   "equations": 35954,
+   "equations": null,
    "name": "H(3,4)/delta/Sylow2",
    "unknowns": 28704,
    "verdict": "over"
@@ -2440,7 +2442,7 @@
    "verdict": "split"
   },
   {
-   "equations": 16443,
+   "equations": null,
    "name": "H(3,4)/M/Sylow2",
    "unknowns": 12746,
    "verdict": "over"
@@ -2451,10 +2453,28 @@
   "degrees_with_integral_answer": 90,
   "deviation_max": 8,
   "deviation_min": -11,
-  "negative_deviation_degrees": 22,
-  "positive_deviation_degrees": 6,
+  "negative_deviation_degrees": 24,
+  "positive_deviation_degrees": 4,
   "scope": {
-   "free_rows": [],
+   "censused": [
+    "doily/delta/G",
+    "doily/delta/Sylow2",
+    "doily/M/G",
+    "doily/M/Sylow2",
+    "GQ(2,4)/delta/G",
+    "GQ(2,4)/delta/Sylow2",
+    "GQ(2,4)/M/G",
+    "GQ(2,4)/M/Sylow2",
+    "W(3,3)/delta/G",
+    "W(3,3)/delta/Sylow2",
+    "W(3,3)/M/G",
+    "W(3,3)/M/Sylow2",
+    "H(3,4)/delta/G",
+    "H(3,4)/delta/Sylow2",
+    "H(3,4)/M/G",
+    "H(3,4)/M/Sylow2"
+   ],
+   "note": "the other sixteen rows have D = 0 and no census entry; they are decided by the splitting theorem of K2130, not tested here",
    "with_chain_torsion": [
     "doily/delta/G",
     "doily/delta/Sylow2",

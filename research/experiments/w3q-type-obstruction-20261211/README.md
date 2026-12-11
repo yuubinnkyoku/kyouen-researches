@@ -5,7 +5,7 @@ computation, so that the least supported number in its artifact — the predicte
 in degree 4 of `H(3,4)/delta/Sylow2` — would acquire a second, independent route. This round
 tried to carry that out and found it impossible, for a reason that also retires round 92's
 plan and explains round 90's retraction. It then found, in the same place, a question that
-*can* be decided cheaply, and decided it on sixteen rows.
+*can* be decided cheaply, and decided it on fourteen of the sixteen rows.
 
 ## The obstruction, in one line
 
@@ -39,15 +39,15 @@ Over the sixteen rows and the ninety degrees where round 89 has an integral answ
 | degrees where the formula fails | 28 of 90 |
 | largest positive deviation | +8 |
 | largest negative deviation | -11 |
-| degrees failing upward | 6 |
-| degrees failing downward | 22 |
+| degrees failing upward | 4 |
+| degrees failing downward | 24 |
 
 The two signs are the point. A formula that failed one way could be repaired by a correction
-term of a known shape; this one fails both ways, and six of the sixteen rows contain
-deviations of both signs. Two
+term of a known shape; this one fails both ways, and four of the fourteen rows that
+contribute a census entry contain deviations of both signs. Two
 candidate repairs were tested and both were refuted rather than assumed:
 
-- `dev = -dim H_(k-1)(D;F_2)`, which is what splitting as a complex would give, holds on 78
+- `dev = -dim H_(k-1)(D;F_2)`, which is what splitting as a complex would give, holds on 82
   of 90 degrees — a coincidence, not an identity;
 - "the formula holds exactly on the degrees where `H_k(C_H) = H_k(L) (+) H_k(D)`" holds on 58
   of 90.
@@ -61,11 +61,15 @@ The snake sequence
 
     0 -> coker(delta_(k+1)) -> H_k(C_H) -> ker(delta_k) -> 0
 
-has **both ends elementary abelian**: the cokernel is a quotient of the elementary group
-`H_k(D)`, and the kernel is a subgroup of `H_k(L)`. When `H_k(L)`'s 2-primary part is itself
-elementary — no element of order 4 — the middle term is elementary exactly when the sequence
-splits, because an elementary abelian group is an `F_2`-vector space and a short exact
-sequence of vector spaces splits.
+has the **2-primary parts of both ends elementary**: the cokernel is a quotient of the
+elementary group `H_k(D)`, and the 2-part of the kernel is a subgroup of that of `H_k(L)`.
+The kernel as a whole is *not* elementary — `delta_k` maps into a 2-group, so the free part
+and the odd torsion of `H_k(L)` survive in it — but `Ext^1(Z, F_2) = 0` and `Ext^1(Z/n, F_2) = 0`
+for odd `n`, so the extension class lives in `Ext^1((Z/2)^b, (Z/2)^c)` and those summands
+contribute nothing. When `H_k(L)`'s 2-primary part is itself elementary — no element of order
+4 — the middle term is elementary exactly when the sequence splits: an elementary middle term
+is an `F_2`-vector space, and conversely a middle term with no element of order 4 is
+elementary because both ends are finite 2-groups.
 
 That makes the following an equivalence, not a bound:
 
@@ -88,7 +92,7 @@ degree whose `H_k(L)` is elementary. Concretely, exactly two degrees in ninety:
 
 **Round 93's attribution was the wrong story.** It recorded the two degrees as "sitting where
 `H_3(L)` already has three `Z/2`s", which suggests inheritance. `(Z/2)^3` has no element of
-order 4, so nothing of order 4 can be inherited from it; the `Z/4` is manufactured by the
+order 4, so nothing in that degree can be inherited; the `Z/4` is manufactured by the
 extension, and its existence is a proof that the cone does not split in that degree.
 
 ## The question that can be decided: does the cone split as a complex?
@@ -108,13 +112,15 @@ with no extension class anywhere. That is an integral answer obtained with no Sm
 
 | verdict | rows |
 | --- | --- |
-| splits | `doily` x4, `GQ(2,4)/G` x2, `H(3,4)/G` x2 — 8 rows |
+| splits | `doily` x4, `GQ(2,4)/G` x2, `H(3,4)/G` x2 — 8 rows, of which 4 are trivial (`L` in degree 0, no bridge, zero unknowns) and 4 are genuine (10, 17, 4 and 4 unknowns) |
 | does not split | `GQ(2,4)/Sylow2` x2, `W(3,3)` x4 — 6 rows |
 | not attempted | `H(3,4)/Sylow2` x2, at 12,746 and 28,704 unknowns |
 
 The gate that makes this credible: on the eight splitting rows, the predicted direct sum
 `H_k(L) (+) (Z/2)^(dim H_k(D))` matches round 89's independent exact computation on **50 of
-50** degrees. The verifier recomputes the verdicts with a second elimination that pivots on
+50** degrees. It is a necessary check and not a sufficient one: only 10 of those 50 degrees
+have `dim H_k(D) != 0`, so the other 40 reduce to `H_k(L) = H_k(L)`. It also cannot see a
+spurious `not_split`, which is the direction the elimination could fail in. The verifier recomputes the verdicts with a second elimination that pivots on
 the lowest free variable instead of the highest.
 
 Two things this buys beyond the answers:
@@ -134,11 +140,13 @@ The two `H(3,4)` Sylow-2 rows are still open, and the round can say exactly why 
 away they are.
 
 - The splitting system has 12,746 and 28,704 unknowns. The largest row this round decided had
-  2,197, and the elimination is dense in the bitset sense, so its cost grows quadratically.
+  2,197, and the elimination is dense in the bitset sense, so it costs `rows * pivots *
+  unknowns / 64` word operations -- cubic in the unknowns.
 - The exact lattice computation of round 89 gets further and then stops, and the stop is not
   where round 93 assumed. On `H(3,4)/delta/Sylow2` it reproduces degrees 0, 1 and 2 (free rank
   1 in degree 0, `[2,2]` in degree 2) and then spends more than twenty minutes in `solve`, the
-  lattice coordinate change, on a `130 x 333` relation matrix. The Smith form it then calls
+  lattice coordinate change, at degree 3 (`188` chains matched against the `333` boundary
+columns of degree 4). The Smith form it then calls
   takes 0.2 seconds at the neighbouring degree. So the missing piece is a faster lattice
   solve, not a faster Smith form.
 
@@ -155,7 +163,7 @@ coordinate change is what costs.
 | `verify.py` | rebuilds every number from the boards with a second elimination order |
 | `test_obstruct.py` | 22 controls, including the two-term witness to Theorem A and a synthetic record that cannot split |
 | `probe.py` | the cost measurement on `H(3,4)/delta/Sylow2` that produced the frontier above |
-| `output/repair` | not produced here; the integral answers come from `w3q-cone-repair-20261211/output/repair.json` |
+| *(input)* | the integral answers come from `../w3q-cone-repair-20261211/output/repair.json`, not produced here |
 
 ## Reproduction
 
@@ -165,6 +173,6 @@ python run.py
 python verify.py
 ```
 
-`run.py` takes about two and a half minutes, most of it rebuilding the `H(3,4)` records.
+`run.py` takes about two minutes (104 s), most of it rebuilding the `H(3,4)` records.
 `probe.py "H(3,4)" delta 2` is the unbounded version and does not terminate in this session's
 budget.

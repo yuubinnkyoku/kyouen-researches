@@ -25,12 +25,16 @@ Theorem B is what survives on the other side.  The snake sequence
 
     0 -> coker(delta_(k+1)) -> H_k(C_H) -> ker(delta_k) -> 0
 
-has both ends elementary abelian, because ``im(delta)`` lands in the elementary group
-``H_(k-1)(D)`` and ``ker(delta_k)`` is a subgroup of ``H_k(L)``.  When ``H_k(L)``'s
-2-primary part is itself elementary -- which happens at the two degrees where order 4
-appears -- the middle term is elementary exactly when the sequence splits.  So an element
-of order 4 is never inherited there: it is created by the extension, and its existence is
-a proof that the cone does not split.
+has *2-primary parts* of both ends elementary: the cokernel is a quotient of the elementary
+group ``H_k(D)``, and the 2-part of ``ker(delta_k)`` is a subgroup of that of ``H_k(L)``.
+The other summands of ``ker(delta_k)`` -- the free part and the odd torsion -- are irrelevant
+because ``Ext^1(Z, F_2) = 0`` and ``Ext^1(Z/n, F_2) = 0`` for odd ``n``, so the extension class
+lives in ``Ext^1((Z/2)^b, (Z/2)^c)``.  When ``H_k(L)``'s 2-primary part is itself elementary --
+which happens at the two degrees where order 4 appears -- the middle term is elementary
+exactly when that class vanishes: an elementary middle term is a vector space and the
+sequence splits, and conversely a middle term with no element of order 4 is elementary
+because both ends are finite 2-groups.  So an element of order 4 is never inherited there:
+it is created by the extension, and its existence is a proof that the cone does not split.
 """
 
 import importlib.util
@@ -52,6 +56,10 @@ def load(name, path):
 
 
 R93 = os.path.join(EXP, "w3q-cone-repair-20261211")
+
+# the largest section system this round will build and solve; above it the elimination is
+# cubic in the unknowns and the row is reported as over budget instead
+UNKNOWN_BUDGET = 12000
 # cone2.py imports its own sibling module by bare name, so its directory has to be on the
 # path before it is executed; round 93's driver does the same for the same reason
 if R93 not in sys.path:
@@ -64,24 +72,32 @@ CONE = load("round93_cone", os.path.join(R93, "cone2.py"))
 
 # --------------------------------------------------------------- 2-primary bookkeeping
 
-def is_power_of_two(value):
-    """True for 2, 4, 8, ... and False for 1, which is not a summand."""
-    value = int(value)
-    return value > 1 and value & (value - 1) == 0
+def two_valuation(value):
+    """``v_2(value)``; integer arithmetic, no floating point.
 
-
-def two_exponent(value):
-    """``e`` for ``value == 2**e``; integer arithmetic, no floating point."""
-    return int(value).bit_length() - 1
+    Smith factors are *invariant factors*, not prime powers: ``diag(2, 6)`` is already in
+    Smith form and the artifact contains ``Z/6``, ``Z/12`` and ``Z/18``.  Testing whether a
+    factor is a power of two therefore drops every composite even factor, and ``Z/18`` has a
+    perfectly good 2-primary part.  The valuation is the only correct handle.
+    """
+    value = abs(int(value))
+    if value == 0:
+        return 0
+    exponent = 0
+    while value % 2 == 0:
+        value //= 2
+        exponent += 1
+    return exponent
 
 
 def two_part(factors):
     """Exponents of the 2-primary cyclic summands, in the order they were given."""
-    return [two_exponent(value) for value in factors if is_power_of_two(value)]
+    exponents = [two_valuation(value) for value in factors]
+    return [exponent for exponent in exponents if exponent > 0]
 
 
 def summand_count(factors):
-    """``dim H[2]``: the number of 2-primary cyclic summands."""
+    """``dim H[2]``: the number of cyclic summands with a nontrivial 2-part."""
     return len(two_part(factors))
 
 
@@ -174,15 +190,20 @@ def chain_torsion_present(record):
 
 
 def obstruction_scope(rows):
-    """Split the sixteen rows into those with chain torsion and those without.
+    """Which rows the census actually covers, stated so it cannot be misread.
 
-    A row with no dead orbit has ``D = 0``, so ``C_H = L`` is a complex of free groups and
-    the formula is a theorem there.  The scope of Theorem A is therefore exactly the
-    complement, and saying so keeps the negative result from being overclaimed.
+    The artifact holds only the sixteen rows with dead orbits, because those are the rows
+    where ``C_H`` is not a complex of free groups; the other sixteen have ``D = 0`` and are
+    decided by ``K2130``'s splitting theorem, so they carry no census entry at all.  An
+    earlier version of this function returned ``free_rows`` from the same list, which was
+    always empty and read as if the free rows had been tested here.
     """
-    with_torsion = [row["name"] for row in rows if row["dead_degrees"]]
-    without = [row["name"] for row in rows if not row["dead_degrees"]]
-    return {"with_chain_torsion": with_torsion, "free_rows": without}
+    return {
+        "censused": [row["name"] for row in rows],
+        "with_chain_torsion": [row["name"] for row in rows if row["dead_degrees"]],
+        "note": "the other sixteen rows have D = 0 and no census entry; they are decided "
+                "by the splitting theorem of K2130, not tested here",
+    }
 
 
 def extension_created(entry):
@@ -190,9 +211,11 @@ def extension_created(entry):
 
     ``ker(delta_k)`` is a subgroup of ``H_k(L)`` and ``coker(delta_(k+1))`` is a quotient
     of the elementary group ``H_k(D)``.  If ``H_k(L)``'s 2-primary part is elementary then
-    both ends are elementary, so every element of order 4 in ``H_k(C_H)`` comes from the
-    extension: a middle term with no element of order 4 would be a vector space and the
-    sequence would split.
+    both *2-primary parts* are elementary; the free and odd summands of ``ker(delta_k)``
+    do not matter, because ``Ext^1(Z, F_2) = 0`` and ``Ext^1(Z/n, F_2) = 0`` for odd ``n``,
+    so the extension class lies in ``Ext^1((Z/2)^b, (Z/2)^c)``.  A middle term with no
+    element of order 4 is then elementary -- both ends are finite 2-groups -- hence a vector
+    space, hence split.
     """
     return entry["four_count"] > 0 and elementary(entry["live_factors"])
 
@@ -258,14 +281,19 @@ def section_system(record):
                 for target, value in record["A"][degree][column_index].items():
                     for row in range(dead[degree - 1]):
                         if value % 2:
+                            # the variable is tau_(k-1)[row][target]; using column_index
+                            # here transposes the term and collapses two targets onto one
+                            # variable, which cancels odd pairs
                             flip(("E", degree, row, column_index),
-                                 index(degree - 1, row, column_index))
+                                 index(degree - 1, row, target))
         bridge = (record.get("B") or {}).get(degree) or [{}] * live[degree]
         for column_index, column in enumerate(bridge):
             for row, value in column.items():
                 if value % 2:
                     constant(("E", degree, row, column_index))
-    keys = set(coefficients) | set(right)
+    # sorted, because a set of tuples containing strings iterates in hash order, and the
+    # artifact's digest then stops being reproducible across processes
+    keys = sorted(set(coefficients) | set(right))
     return total, [coefficients.get(key, 0) | right.get(key, 0) for key in keys]
 
 
@@ -276,14 +304,19 @@ def solve_f2(rows, unknowns):
     contradiction is always a variable, and the only way a row can reduce to ``1`` on its
     own is ``0 = 1``.  Storing the right-hand side as the *lowest* bit rather than the
     highest is what makes that true; with the right-hand side on top, a row such as
-    ``x = 1`` looks like a contradiction until the variable bits are cleared first, which
-    is the bug this layout removes.
+    ``x = 1`` looks like a contradiction until the variable bits are cleared first.
+
+    Every row is reduced, even after a contradiction has been found.  Returning early makes
+    ``rank`` depend on the order of the rows, and the rows come out of a dict, so the rank
+    in the artifact would vary between processes for the four inconsistent systems.
     """
     pivots = {}
+    inconsistent = False
     for row in rows:
         while row:
             if row == 1:
-                return {"consistent": False, "rank": len(pivots), "unknowns": unknowns}
+                inconsistent = True
+                break
             high = row.bit_length() - 1
             if high - 1 >= unknowns:
                 raise ValueError("row has a bit beyond the last variable")
@@ -292,36 +325,33 @@ def solve_f2(rows, unknowns):
                 continue
             pivots[high] = row
             break
-    return {"consistent": True, "rank": len(pivots), "unknowns": unknowns}
+    return {"consistent": not inconsistent, "rank": len(pivots), "unknowns": unknowns}
+
+
+def section_size(record):
+    """Number of unknowns in the section system, without building it."""
+    return sum(dead * live for dead, live in zip(record["dead_counts"], record["live_counts"]))
 
 
 def splits_as_complex(record, unknown_budget):
     """``(verdict, data)`` for the chain-level splitting question, or ``("over", data)``.
 
-    The budget is on the number of unknowns, which is ``sum of dead_k * live_k``; the
-    elimination is dense in the bitset sense, so its cost is quadratic in that number and
-    a row above the budget is reported rather than attempted.
+    The budget is on the number of unknowns, which is ``sum of dead_k * live_k``.  The
+    elimination is dense in the bitset sense, so it costs ``rows * pivots * unknowns / 64``
+    word operations -- cubic in the unknowns -- and a row above the budget is skipped
+    *before* the system is built, because building it is itself expensive (35,954 rows for
+    ``H(3,4)/delta/Sylow2``).
     """
+    size = section_size(record)
+    if size > unknown_budget:
+        return "over", {"unknowns": size, "equations": None}
     unknowns, rows = section_system(record)
     data = {"unknowns": unknowns, "equations": len(rows)}
-    if unknowns > unknown_budget:
-        return "over", data
+    if unknowns != size:
+        raise ArithmeticError("section size %d disagrees with the built system %d"
+                              % (size, unknowns))
     answer = solve_f2(rows, unknowns)
     data.update(answer)
     return ("split" if answer["consistent"] else "not_split"), data
 
 
-def snake_ends(entry):
-    """The two ends of the snake sequence, as far as the stored data fixes them.
-
-    ``coker(delta_(k+1))`` is elementary, so its order is ``2`` to the number of its
-    summands, and that number is ``coker_dimension``.  ``ker(delta_k)`` has order
-    ``|Tor H_k(L)| / 2**hit``.  Both are elementary here, so the middle term is pinned to
-    within the extension class and nothing else.
-    """
-    return {
-        "coker_elementary": True,
-        "coker_order_exponent": entry.get("coker_dimension"),
-        "kernel_elementary": elementary(entry["live_factors"]),
-        "mid_elementary": entry["four_count"] == 0,
-    }

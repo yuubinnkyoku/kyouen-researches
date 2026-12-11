@@ -66,15 +66,18 @@ def main():
                 "dead_tests": 0, "split_matches": 0, "split_tests": 0,
                 "direct_sum_matches": 0, "direct_sum_tests": 0}
     verdicts = {}
-    for name in sorted(artifact["boards"]):
-        if name not in O.M91.BOARDS:
-            problems.append("artifact reports an unknown board %r" % name)
-            continue
+    covered = []
+    for name in O.M91.BOARDS:
         group = O.M91.C82.board_group(name)
         elements, n = group["elements"], group["n"]
         levels, point_levels = O.M91.M65.board_complexes(name)
-        seen = {row["subgroup"] for row in artifact["boards"][name]["sides"]["delta"]["rows"]}
-        seen |= {row["subgroup"] for row in artifact["boards"][name]["sides"]["M"]["rows"]}
+        if name not in artifact["boards"]:
+            problems.append("artifact is missing the board %r" % name)
+            continue
+        seen = set()
+        for side in ("delta", "M"):
+            for row in artifact["boards"][name]["sides"].get(side, {}).get("rows", []):
+                seen.add(row["subgroup"])
         for label in sorted(seen):
             if label == "G":
                 gens, sub_order = O.M91.C82.generators_for(elements, n), len(elements)
@@ -83,6 +86,9 @@ def main():
                 found = O.M91.T.sylow_subgroup(elements, n, prime)
                 gens, sub_order = O.M91.T.generators_for(found["elements"], n), found["order"]
             for side, level_list in (("delta", levels), ("M", point_levels)):
+                # inside the side loop: appending before it used a stale ``side`` and
+                # covered half the rows, which is how a 8-of-16 gate looked like 8 of 8
+                covered.append((name, side, label))
                 record = O.M91.B.blocks(level_list, gens)
                 live, dead = record["live_counts"], record["dead_counts"]
                 f2 = O.INTEGRAL.betti_f2(record)
@@ -93,9 +99,16 @@ def main():
                     if degree < len(stored):
                         counters["dead_tests"] += 1
                         counters["dead_matches"] += int(value == stored[degree])
-                unknowns, rows = O.section_system(record)
-                if unknowns <= 12000:
+                size = O.section_size(record)
+                over = size > O.UNKNOWN_BUDGET
+                if not over:
+                    unknowns, rows = O.section_system(record)
+                    if unknowns != size:
+                        problems.append("%s/%s/%s: section size %d, built %d"
+                                        % (name, side, label, size, unknowns))
                     verdicts[(name, side, label)] = solvable_lowest(rows, unknowns)
+                else:
+                    verdicts[(name, side, label)] = "over"
                 published = {row["subgroup"]: row
                              for row in source["boards"][name]["sides"][side]["rows"]}
                 degrees = {item["degree"]: item
@@ -116,7 +129,7 @@ def main():
                     item["row"] = "%s/%s/%s" % (name, side, label)
                 census_all.extend(census)
                 key = (name, side, label)
-                if key in verdicts and verdicts[key]:
+                if key in verdicts and verdicts[key] is True:
                     for degree, item in degrees.items():
                         if item.get("actual_rank") is None:
                             continue
@@ -125,26 +138,32 @@ def main():
                         actual = sorted(int(value) for value in item.get("actual_torsion") or [])
                         counters["direct_sum_tests"] += 1
                         counters["direct_sum_matches"] += int(actual == predicted)
-    for entry in artifact["split"]:
+    # every covered row must appear in the artifact, and its verdict must survive a second
+    # elimination order; an earlier version printed the counter without ever failing on it
+    published = {entry["name"]: entry["verdict"] for entry in artifact["split"]}
+    for key in covered:
+        name = "/".join(key)
+        if name not in published:
+            problems.append("artifact is missing the split verdict for %s" % name)
+            continue
         counters["split_tests"] += 1
-        verdict = entry["verdict"]
-        if verdict == "over":
-            counters["split_matches"] += 1
+        expected = verdicts.get(key)
+        claimed = published[name]
+        if expected == "over":
+            counters["split_matches"] += int(claimed == "over")
             continue
-        parts = entry["name"].split("/")
-        expected = verdicts.get((parts[0], parts[1], parts[2]))
         if expected is None:
-            problems.append("verifier could not rebuild the verdict for %s" % entry["name"])
+            problems.append("verifier could not rebuild the verdict for %s" % name)
             continue
-        counters["split_matches"] += int(expected == (verdict == "split"))
+        counters["split_matches"] += int(expected == (claimed == "split"))
 
     deviations = O.deviations(census_all)
     recomputed = {
         "rows": len(artifact["split"]),
         "degrees_censused": len(census_all),
-        "split_rows": sum(1 for data in verdicts.values() if data),
-        "not_split_rows": sum(1 for data in verdicts.values() if not data),
-        "over_budget_rows": sum(1 for entry in artifact["split"] if entry["verdict"] == "over"),
+        "split_rows": sum(1 for data in verdicts.values() if data is True),
+        "not_split_rows": sum(1 for data in verdicts.values() if data is False),
+        "over_budget_rows": sum(1 for value in verdicts.values() if value == "over"),
         "f2_matches": counters["f2_matches"], "f2_tests": counters["f2_tests"],
         "dead_matches": counters["dead_matches"], "dead_tests": counters["dead_tests"],
         "split_direct_sum_matches": counters["direct_sum_matches"],
@@ -183,6 +202,9 @@ def main():
           % (counters["dead_matches"], counters["dead_tests"]))
     print("split verdicts            %d / %d"
           % (counters["split_matches"], counters["split_tests"]))
+    if counters["split_matches"] != counters["split_tests"]:
+        problems.append("split verdicts: %d of %d agree"
+                        % (counters["split_matches"], counters["split_tests"]))
     print("split direct sum          %d / %d"
           % (counters["direct_sum_matches"], counters["direct_sum_tests"]))
     print("digest                    %s" % digest)
