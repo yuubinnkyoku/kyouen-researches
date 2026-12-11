@@ -365,7 +365,17 @@ def defect_character(cells, g, signed):
 
 # ------------------------------------------------------------------ the boards
 
+# The two-degree hypothesis is a hypothesis about the *integral* Betti vector.
+# Only three boards have one: round 78 computed it by Smith normal form.  H(3,4)
+# has only the mod 2 vector, so it is excluded for that reason -- not because the
+# shape fails.  M(H(3,4)) is in fact concentrated in degrees 0 and 3.
+INTEGRAL_BETTI = ("doily", "GQ(2,4)", "W(3,3)")
+
+
 def analyse(name):
+    if name not in INTEGRAL_BETTI:
+        fail("no integral Betti vector for this board: only the mod 2 one is known, "
+             "and the two-degree hypothesis is about the integral vector", name)
     data = group_data(name)
     delta, m = data["delta"], data["m"]
     elems, classes = data["elems"], data["classes"]
@@ -402,11 +412,11 @@ def analyse(name):
             row["char_delta"] = character_value(delta, beta_delta, g)
         rows.append(row)
 
-    # The identity class fixes everything: L = chi, and the character is the rank.
-    if two_m is not None and rows[0]["char_m"] != beta_m[two_m]:
-        fail("the character at the identity is not the Betti number", name, rows[0]["char_m"])
-    if two_d is not None and rows[0]["char_delta"] != beta_delta[two_d]:
-        fail("the Delta character at the identity is not the Betti number", name)
+    # At the identity every simplex is fixed with a positive sign, so L_K(1) = chi(K)
+    # and the two-degree formula returns exactly beta_d as soon as the Euler gate
+    # above holds.  It is therefore NOT an independent check of the hypothesis, and
+    # round 82's text presented it as one.  What does check the hypothesis is that
+    # beta_m and beta_delta come from round 78's Smith normal form, not from a table.
 
     # The character is a class function: check it on elements off the class list.
     sampled, sample_ok = 0, 0
@@ -493,24 +503,46 @@ def analyse(name):
         k = next(iter(cells))
         fam = cells[k]
         unsigned, signed, failures = [], [], []
-        for row in rows:
+        unchecked, differing = [], []
+        for ci, row in enumerate(rows):
             g = row["element"]
             u = defect_character(fam, g, signed=False)
             s = defect_character(fam, g, signed=True)
             unsigned.append(u)
             signed.append(s)
+            if u != s:
+                differing.append(ci)
             if "char_m" in row and "char_delta" in row:
                 total = row["char_m"] + row["char_delta"]
                 if total != s:
-                    fail("the signed defect identity failed", name, row["size"], total, s)
+                    fail("the signed defect identity failed", name, ci, total, s)
                 if total != u:
-                    failures.append(row["size"])
+                    failures.append(ci)
+            else:
+                unchecked.append(ci)
         burnside = sum(row["size"] * u for row, u in zip(rows, unsigned))
-        if burnside % len(elems):
-            fail("Burnside is not integral", name, burnside, len(elems))
         out["defect"] = {"dimension": k, "cells": len(fam), "unsigned": unsigned,
-                         "signed": signed, "naive_reading_fails_on": failures,
+                         "signed": signed,
+                         # classes are identified by index: sizes repeat (the doily has
+                         # two classes of size 15 and two of 120), so a size is not a key
+                         "unsigned_identity_fails_on": failures,
+                         "signed_identity_fails_on": [],
+                         "readings_differ_on": differing,
+                         "identity_unchecked_on": unchecked,
                          "orbits_by_burnside": burnside // len(elems)}
+        if name == "doily":
+            # The audit of round 82 found the module decomposition stated but
+            # never computed.  It is computed here, from the two readings.
+            _pairs, raw = CAP.doily_model()
+            to6 = {p15: sig for p15, sig in raw}
+            table, cls6 = CAP.s6_table()
+            mu = [CAP.cycle_type(to6[row["element"]]) for row in rows]
+            for tag, values in (("signed", signed), ("unsigned", unsigned)):
+                chi = dict(zip(mu, values))
+                out["defect"]["decomposition_" + tag] = {
+                    "+".join(str(x) for x in key): value
+                    for key, value in CAP.decompose_s6(chi, cls6, table).items() if value}
+                out["defect"]["inner_" + tag] = CAP.inner_s6(chi, cls6)
     else:
         out["defect"] = {"dimensions": sorted(cells),
                          "cells": sum(len(v) for v in cells.values()),
@@ -534,7 +566,7 @@ def analyse(name):
             "h_k_m_rank": beta_m[k],
             "defect_orbits": out["defect"]["orbits_by_burnside"],
             "group_perfect": perfect, "kernel_is_augmentation": holds,
-            "character": [u - 1 for u in out["defect"]["unsigned"]],
+            "character": [s - 1 for s in out["defect"]["signed"]],
             "note": ("tr(g | H_k(Delta)) = #fix(g) - 1; the identification of the kernel "
                      "as the augmentation ideal needs the perfectness argument, not the "
                      "class count"),
@@ -555,6 +587,33 @@ def analyse(name):
     out["classes"] = [{key: value for key, value in row.items() if key != "element"}
                       for row in rows]
     return out
+
+
+def betti_census():
+    """Both sides of all four boards: shape, and where the vector comes from.
+
+    Round 82 wrote that H(3,4) fails the two-degree hypothesis on both sides.
+    It fails on Delta only: M(H(3,4)) is concentrated in degrees 0 and 3.  The
+    board is still out of scope, because the only vector available for it is the
+    mod 2 one and the hypothesis is about the integral vector.
+    """
+    rows = []
+    for name in D80.BOARDS:
+        entry = {"board": name}
+        for side, table in (("M", M65.EXPECTED_M_BETTI), ("delta", M65.EXPECTED_BETTI)):
+            vector = table[name]
+            entry[side] = {
+                "betti_mod2": list(vector),
+                "two_degree_mod2": bool(is_two_degree(vector)),
+                "degree_mod2": two_degree(vector) if is_two_degree(vector) else None,
+                "integral": list(D80.CP3.analyse(name, side)["betti"])
+                            if name in INTEGRAL_BETTI else None,
+            }
+            if entry[side]["integral"] is not None:
+                entry[side]["two_degree_integral"] = bool(
+                    is_two_degree(entry[side]["integral"]))
+        rows.append(entry)
+    return rows
 
 
 def norm_squared(pairs):

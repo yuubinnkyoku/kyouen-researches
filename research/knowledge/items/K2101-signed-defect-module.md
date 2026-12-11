@@ -9,6 +9,7 @@ aliases:
 - "[d(g.sigma)] = sign(g, sigma) g[d.sigma], so the defect class map is equivariant only up to sign"
 - "doily: the unsigned defect count violates the long exact sequence on 3 of 11 classes"
 - "the signed 20-point module on the doily is [4,1,1] + [3,1,1,1], not 1+5+9+5"
+- "the doily defect module decomposes as 4+1+1 and 3+1+1+1 when signed, and 3+3, 4+2, 5+1, 6 when not"
 - "one class is not the same as a trivial action on the target"
 - 欠損加群の符号
 relations:
@@ -27,7 +28,7 @@ artifacts:
   note: "defect_character(cells, g, signed) が符号なし／符号付きの固定欠損セル数を返し、analyse が符号付き等式を gate して符号なしで破れる類を naive_reading_fails_on に残す。Burnside で欠損族の軌道数も出す"
 - path: research/experiments/w33-homology-characters-20261211/output/characters.json
   role: data
-  note: "各盤の defect ブロック（unsigned / signed / naive_reading_fails_on / orbits_by_burnside）。doily は [15,45,120] で符号なしが破れる。sha256 511c7e03606d29c16d2d6ffc0055f32356f0ddd663ab5e5ed11b21e4b65db3b8"
+  note: "各盤の defect ブロック（unsigned / signed / unsigned_identity_fails_on / readings_differ_on / identity_unchecked_on / decomposition_signed / decomposition_unsigned / orbits_by_burnside）。doily は類の**添字** [1,3,5] で符号なしが破れる（サイズは 15 と 120 が 2 回ずつ現れるので添字でしか特定できない）。sha256 3eae3ca8d14c348c2a2a04425fc14e9ce375a297c7617aa1cf7c53f15131fae7"
 - path: research/experiments/w33-homology-characters-20261211/test_characters.py
   role: verifier
   note: "符号付き等式が全類で成り立ち、符号なしでは空でない失敗集合が出ることを検査する"
@@ -60,7 +61,7 @@ artifacts:
     χ_{Z^20}(g) = χ_{H_2(Δ)}(g) + χ_{H_1(M)}(g)
 
 がすべての `g` で成り立たなければならない。符号なしの数え上げを入れると 11 類のうち
-**3 類（サイズ 15, 45, 120）で破れる**。位数 2 の元（互換）では 20 個の欠損三角形のうち 8 個が固定され、
+**3 類（添字 1, 3, 5。サイズは 15, 45, 120 だが、15 と 120 は別の類にも現れる）で破れる**。位数 2 の元（互換）では 20 個の欠損三角形のうち 8 個が固定され、
 そのうち 4 個が符号 −1 なので符号付きは 0、右辺は `−2 + 2 = 0` で一致する。
 符号付きの読みでは 11 類すべてで成立する。
 

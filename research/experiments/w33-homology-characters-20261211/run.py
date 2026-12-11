@@ -2,7 +2,8 @@
 
 The artifact is deterministic -- no timings, no timestamps, sorted keys -- so a
 second run can be compared byte for byte, which is what the reproducibility test
-does.  The sha256 pinned in the knowledge item is the sha256 of this file.
+does.  The sha256 pinned in the knowledge item is the sha256 of
+`output/characters.json`, not of this file.
 
 Controls are not decoration.  Two of them break something on purpose:
 
@@ -98,6 +99,7 @@ def main(argv):
                     "the alternating sum of the signed numbers of fixed simplices.  No "
                     "boundary matrix enters."),
         "boards": out,
+        "census": C.betti_census(),
         "controls": controls(),
     }
     path = os.path.join(HERE, "output", "characters.json")

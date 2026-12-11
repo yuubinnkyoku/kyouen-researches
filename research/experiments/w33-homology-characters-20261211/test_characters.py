@@ -16,7 +16,9 @@ sys.path.insert(0, HERE)
 import characters as C  # noqa: E402
 
 ARTIFACT = os.path.join(HERE, "output", "characters.json")
-DIGEST = "511c7e03606d29c16d2d6ffc0055f32356f0ddd663ab5e5ed11b21e4b65db3b8"
+# round 82 artifact after the round-83 audit repair (signed defect character,
+# class indices instead of sizes, the shape census, and the H(3,4) refusal reason)
+DIGEST = "3eae3ca8d14c348c2a2a04425fc14e9ce375a297c7617aa1cf7c53f15131fae7"
 
 
 def load_run():
@@ -126,9 +128,14 @@ class TestBoards(unittest.TestCase):
             board = self.data["boards"][name]
             for row, signed in zip(board["classes"], board["defect"]["signed"]):
                 self.assertEqual(row["char_m"] + row["char_delta"], signed)
-            self.assertTrue(board["defect"]["naive_reading_fails_on"])
-        self.assertEqual(self.data["boards"]["doily"]["defect"]["naive_reading_fails_on"],
-                         [15, 45, 120])
+            self.assertTrue(board["defect"]["unsigned_identity_fails_on"])
+        # classes are identified by index: the doily has two classes of size 15
+        # and two of size 120, so a size list would name five classes, not three
+        self.assertEqual(self.data["boards"]["doily"]["defect"]["unsigned_identity_fails_on"],
+                         [1, 3, 5])
+        self.assertEqual(self.data["boards"]["W(3,3)"]["defect"]["identity_unchecked_on"],
+                         list(range(20)))
+        self.assertEqual(self.data["boards"]["W(3,3)"]["defect"]["readings_differ_on"], [])
 
     def test_exact_route_ran_on_the_doily_only(self):
         doily = self.data["boards"]["doily"]
@@ -191,3 +198,99 @@ class TestHygiene(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestCensus(unittest.TestCase):
+    """Finding 1 of the round-82 audit: H(3,4) is not a two-sided counterexample."""
+
+    def setUp(self):
+        self.census = {row["board"]: row for row in C.betti_census()}
+
+    def test_h34_maximum_cap_complex_is_two_degree(self):
+        entry = self.census["H(3,4)"]["M"]
+        self.assertTrue(entry["two_degree_mod2"])
+        self.assertEqual(entry["degree_mod2"], 3)
+        self.assertEqual(entry["betti_mod2"][3], 1796)
+        self.assertIsNone(entry["integral"])
+
+    def test_h34_cap_complex_is_not_two_degree(self):
+        entry = self.census["H(3,4)"]["delta"]
+        self.assertFalse(entry["two_degree_mod2"])
+        self.assertEqual(entry["betti_mod2"], [1, 0, 0, 0, 387, 24, 1, 0, 0])
+
+    def test_the_three_boards_have_integral_vectors(self):
+        for name in ("doily", "GQ(2,4)", "W(3,3)"):
+            for side in ("M", "delta"):
+                self.assertIsNotNone(self.census[name][side]["integral"])
+                self.assertEqual(self.census[name][side]["integral"],
+                                 self.census[name][side]["betti_mod2"])
+
+    def test_h34_is_refused_for_the_integral_reason(self):
+        with self.assertRaises(RuntimeError) as caught:
+            C.analyse("H(3,4)")
+        self.assertIn("no integral Betti vector", str(caught.exception))
+
+
+class TestElimination(unittest.TestCase):
+    """Finding 7 of the audit: `_rref` had no rank-deficient test."""
+
+    def test_rank_of_deliberately_deficient_matrices(self):
+        cases = [
+            ([[1, 2, 3], [2, 4, 6]], 1),                    # second row is twice the first
+            ([[0, 0, 0], [0, 0, 0]], 0),                    # zero matrix
+            ([[2, 4], [1, 2]], 1),                          # rows proportional
+            ([[1, 0, 0], [0, 1, 0], [0, 0, 1]], 3),         # identity
+            ([[2, 0], [0, 3]], 2),                          # pivots 2 and 3, not +-1
+            ([[1, 1, 1, 1], [1, 1, 1, 1], [0, 1, 0, 1]], 2),
+        ]
+        for matrix, expected in cases:
+            self.assertEqual(C._rank([row[:] for row in matrix]), expected, matrix)
+
+    def test_nullspace_vectors_are_in_the_kernel(self):
+        matrix = [[2, 4, 1], [1, 2, 3], [3, 6, 4]]          # rank 2, kernel dimension 1
+        vectors = C._nullspace([row[:] for row in matrix], 3)
+        self.assertEqual(len(vectors), 1)
+        for vector in vectors:
+            image = [sum(a * b for a, b in zip(row, vector)) for row in matrix]
+            self.assertEqual(image, [0, 0, 0])
+
+    def test_rref_does_not_loop_on_a_wide_zero_column_panel(self):
+        matrix = [[0, 0, 0], [1, 1, 0], [0, 0, 0], [2, 2, 0]]
+        reduced, pivots = C._rref([row[:] for row in matrix])
+        self.assertEqual(len(pivots), 1)
+        self.assertEqual(len(reduced), 4)
+        self.assertEqual(C._rank([row[:] for row in matrix]), 1)
+
+
+class TestDefectModule(unittest.TestCase):
+    """Finding 8 of the audit: the module decomposition was stated, not computed."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(ARTIFACT, encoding="utf-8") as handle:
+            cls.data = json.load(handle)
+
+    def test_signed_defect_module_is_the_two_ten_dimensional_irreducibles(self):
+        defect = self.data["boards"]["doily"]["defect"]
+        self.assertEqual(defect["decomposition_signed"], {"4+1+1": 1, "3+1+1+1": 1})
+        self.assertEqual(defect["inner_signed"], 2)
+
+    def test_unsigned_reading_is_a_four_term_sum(self):
+        defect = self.data["boards"]["doily"]["defect"]
+        self.assertEqual(defect["decomposition_unsigned"],
+                         {"3+3": 1, "4+2": 1, "5+1": 1, "6": 1})
+        self.assertEqual(defect["inner_unsigned"], 4)
+
+
+class TestSignedAugmentation(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        with open(ARTIFACT, encoding="utf-8") as handle:
+            cls.data = json.load(handle)
+
+    def test_the_published_character_is_the_signed_one(self):
+        board = self.data["boards"]["W(3,3)"]
+        augment = board["augmentation"]
+        self.assertEqual(augment["character"],
+                         [value - 1 for value in board["defect"]["signed"]])
+        self.assertEqual(augment["kernel_is_augmentation"], True)

@@ -630,15 +630,16 @@
       "defect": {
         "cells": 216,
         "dimension": 4,
-        "naive_reading_fails_on": [
-          36,
-          1620,
-          270,
-          2160,
-          3240,
-          1440
-        ],
+        "identity_unchecked_on": [],
         "orbits_by_burnside": 1,
+        "readings_differ_on": [
+          1,
+          3,
+          4,
+          9,
+          11,
+          13
+        ],
         "signed": [
           216,
           -54,
@@ -666,6 +667,7 @@
           0,
           1
         ],
+        "signed_identity_fails_on": [],
         "unsigned": [
           216,
           66,
@@ -692,6 +694,14 @@
           0,
           0,
           1
+        ],
+        "unsigned_identity_fails_on": [
+          1,
+          3,
+          4,
+          9,
+          11,
+          13
         ]
       },
       "degree_delta": 4,
@@ -1281,8 +1291,30 @@
       "defect": {
         "cells": 90,
         "dimension": 3,
-        "naive_reading_fails_on": [],
+        "identity_unchecked_on": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
         "orbits_by_burnside": 1,
+        "readings_differ_on": [],
         "signed": [
           90,
           18,
@@ -1305,6 +1337,7 @@
           0,
           0
         ],
+        "signed_identity_fails_on": [],
         "unsigned": [
           90,
           18,
@@ -1326,7 +1359,8 @@
           0,
           0,
           0
-        ]
+        ],
+        "unsigned_identity_fails_on": []
       },
       "degree_delta": null,
       "degree_m": null,
@@ -1640,13 +1674,26 @@
       },
       "defect": {
         "cells": 20,
+        "decomposition_signed": {
+          "3+1+1+1": 1,
+          "4+1+1": 1
+        },
+        "decomposition_unsigned": {
+          "3+3": 1,
+          "4+2": 1,
+          "5+1": 1,
+          "6": 1
+        },
         "dimension": 2,
-        "naive_reading_fails_on": [
-          15,
-          45,
-          120
-        ],
+        "identity_unchecked_on": [],
+        "inner_signed": 2,
+        "inner_unsigned": 4,
         "orbits_by_burnside": 1,
+        "readings_differ_on": [
+          1,
+          3,
+          5
+        ],
         "signed": [
           20,
           0,
@@ -1660,6 +1707,7 @@
           2,
           0
         ],
+        "signed_identity_fails_on": [],
         "unsigned": [
           20,
           8,
@@ -1672,6 +1720,11 @@
           0,
           2,
           0
+        ],
+        "unsigned_identity_fails_on": [
+          1,
+          3,
+          5
         ]
       },
       "degree_delta": 2,
@@ -1772,6 +1825,178 @@
       }
     }
   },
+  "census": [
+    {
+      "M": {
+        "betti_mod2": [
+          1,
+          10,
+          0,
+          0,
+          0
+        ],
+        "degree_mod2": 1,
+        "integral": [
+          1,
+          10,
+          0,
+          0,
+          0
+        ],
+        "two_degree_integral": true,
+        "two_degree_mod2": true
+      },
+      "board": "doily",
+      "delta": {
+        "betti_mod2": [
+          1,
+          0,
+          10,
+          0,
+          0
+        ],
+        "degree_mod2": 2,
+        "integral": [
+          1,
+          0,
+          10,
+          0,
+          0
+        ],
+        "two_degree_integral": true,
+        "two_degree_mod2": true
+      }
+    },
+    {
+      "M": {
+        "betti_mod2": [
+          1,
+          0,
+          0,
+          190,
+          0,
+          0
+        ],
+        "degree_mod2": 3,
+        "integral": [
+          1,
+          0,
+          0,
+          190,
+          0,
+          0
+        ],
+        "two_degree_integral": true,
+        "two_degree_mod2": true
+      },
+      "board": "GQ(2,4)",
+      "delta": {
+        "betti_mod2": [
+          1,
+          0,
+          0,
+          0,
+          26,
+          0
+        ],
+        "degree_mod2": 4,
+        "integral": [
+          1,
+          0,
+          0,
+          0,
+          26,
+          0
+        ],
+        "two_degree_integral": true,
+        "two_degree_mod2": true
+      }
+    },
+    {
+      "M": {
+        "betti_mod2": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "degree_mod2": null,
+        "integral": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "two_degree_integral": false,
+        "two_degree_mod2": false
+      },
+      "board": "W(3,3)",
+      "delta": {
+        "betti_mod2": [
+          1,
+          0,
+          0,
+          89,
+          1,
+          0,
+          1
+        ],
+        "degree_mod2": null,
+        "integral": [
+          1,
+          0,
+          0,
+          89,
+          1,
+          0,
+          1
+        ],
+        "two_degree_integral": false,
+        "two_degree_mod2": false
+      }
+    },
+    {
+      "M": {
+        "betti_mod2": [
+          1,
+          0,
+          0,
+          1796,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "degree_mod2": 3,
+        "integral": null,
+        "two_degree_mod2": true
+      },
+      "board": "H(3,4)",
+      "delta": {
+        "betti_mod2": [
+          1,
+          0,
+          0,
+          0,
+          387,
+          24,
+          1,
+          0,
+          0
+        ],
+        "degree_mod2": null,
+        "integral": null,
+        "two_degree_mod2": false
+      }
+    }
+  ],
   "controls": {
     "rp2_no_two_degrees": {
       "beta": [
