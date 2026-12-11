@@ -1,3 +1,4 @@
+# 2026-12-10 3×m q=4 テンプレート方程式セッション（高速レーン）
 
 14:22Z 開始。前回（K2068 出版済み）からの継続。経緯・判断・失敗も含む記録。
 
@@ -3040,5 +3041,46 @@ output/verify_perU_structure.log（MANIFEST 2 pin）・K2106 アメンド
 機械検証は補強）・系 3 は K2071 分類完備性に条件付き・s 表・密度は
 k ≤ 20000 の機械計算（s(k) の全称表示ではない）・51 点照合は有限
 検証・11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は
+chain owner 専限・check.py/build.py 未実行（repo checkout なし・
+慣例開示）・パソコン到達不可（scheduled task 実行）。
+
+## 追記 63（2026-12-11・get_file_contents パースバグの発見と先頭行復元・C3 m=17）
+
+1. **バグの特定**: GitHub ツール get_file_contents の戻り値は
+   content: [{text: "successfully downloaded text file (SHA: <40hex>)"}
+   （末尾改行なし）, {resource: {text: 本文}}] の 2 要素。プレフィックスを
+   本文に連結してから「最初の改行までを剥がす」パースを使うと、
+   プレフィックスに改行がないため本文の第 1 行が毎回欠落する。
+   本セッションの出版（コミット 7e0e5741）でこのパースを使い、
+   kit README（先頭空行）・MANIFEST（第 1 pin 行 bf14f0af...
+   atomdump123_20.log）・K2106（id 行）・本ログ（先頭空行）の
+   第 1 行を欠落させた。fetch-back 検証で発見し、コミット 69d61ec2
+   で復元（検証器スクリプト・ログの末尾改行も復元し MANIFEST pin
+   2 件の一致を回復）。
+2. **過去セッション由来の同種損傷を復元**: 作成コミットとの照合で、
+   kit README はタイトル行「# three-row-q4-template-equation-
+   20261210」を・本ログはタイトル行「# 2026-12-10 3×m q=4
+   テンプレート方程式セッション（高速レーン）」を・K2070/K2071/
+   K2106 は frontmatter 開始フェンス「---」を、それぞれ過去の
+   編集で失っていたことを確認。本コミットで復元した。
+3. **今後の運用（重要・次回以降の実行は必須）**: get_file_contents
+   でファイルを取得するときは content 配列から resource.text を持つ
+   要素だけを取り出して連結する（プレフィックスの text 要素は
+   連結しない・「最初の改行まで strip」は使わない）。ローカル
+   ファイルを bash cat で読んで push すると末尾改行が 1 文字落ちる
+   ので、sha256 pin を付けるファイルは push 後に fetch-back して
+   sha を照合する。
+4. **残務**: items の「---」欠落は K2070/K2071/K2106 のみ確認
+   （K2057/K2066/K2068/K2073/K2104/K2105/K2119/K1671 は無点検査で
+   無事）。K1022 以降の全 item の網羅スイープは未実施・次回以降。
+5. **C3 検証 m=17 完了**: counter233 MMIN=17 MMAX=17
+   （--max-old-space-size=1536・前回 OOM の再実行）: famTot 8019476・
+   comps [516202, 2284054, 2983260, 2235960]・mirrorOk/stairOk/
+   perIntOk/nOk・taxonomyViol 0・VALIDATION ALL PASS。C3 検証は
+   m ≤ 17 に拡張（K2106 アメンド 10 に反映）。333 の m=14 は
+   実行中・回収は次回。
+
+エピステミック: 本追記はインフラ修復と検証拡張の記録（新たな数学的
+主張なし・11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は
 chain owner 専限・check.py/build.py 未実行（repo checkout なし・
 慣例開示）・パソコン到達不可（scheduled task 実行）。
