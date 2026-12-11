@@ -1,0 +1,20 @@
+m=1500: N=4351 (pairs 9463425) 1.6s
+  c14: enum=14134 cf=14134 OK
+  c15: enum=56624 cf=56624 OK
+  c16: enum=9392667 cf=9392667 OK
+  shared>=3: 0 OK
+  ε₂(閉形式) = -2.923098082175e-15  ε₂·m⁶ = -33295.914
+m=2772: N=8167 (pairs 33345861) 5.1s
+  c14: enum=26854 cf=26854 OK
+  c15: enum=107504 cf=107504 OK
+  c16: enum=33211503 cf=33211503 OK
+  shared>=3: 0 OK
+  ε₂(閉形式) = -7.345116401064e-17  ε₂·m⁶ = -33324.070
+m=2773: N=8170 (pairs 33370365) 5.4s
+  c14: enum=26864 cf=26864 OK
+  c15: enum=107544 cf=107544 OK
+  c16: enum=33235957 cf=33235957 OK
+  shared>=3: 0 OK
+  ε₂(閉形式) = -7.329239679162e-17  ε₂·m⁶ = -33324.078
+
+All boundary checks passed: closed-form counts exact at m=1500, 2772, 2773 (regime 2 full range).
