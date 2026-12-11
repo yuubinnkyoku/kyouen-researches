@@ -1414,6 +1414,9 @@
     **934/m³ 解消（代数恒等式・全称）**: comp3QP(m) = [(m−1)³(m+1) + 4(m−1)² + ε(m)]/16（ε = 6m−3（m 偶）/0（m 奇））→ **216·comp3QP/(m−1)³ = 13.5(m+1) + 54/(m−1) + [偶] 13.5(6m−3)/(m−1)³**（m=4..2000 で Fraction 機械検証・両パリティ）。よって (2,2,2) 行の δ₃ 階層寄与は **13.5/m² + 13.5/m³ + (54+21372)/m⁴ + O(m⁻⁵)** と確定（13.5/m² は既知の m⁻² 主項 = 216/16・新規の +13.5/m³ と +54/m⁴ は QP の副次構造でフィットなしの厳密値・偶パリティの ε 項は m⁻⁵ 階層）。アメンド 57 の 934/m³（216·S/m³ の窓値 933.7/934.0/933.9 at m=33..35）は **13.5(m+1) 成長の有限窓影であり m⁻³ 定数ではない**（m=36 で 937.5・m=37 で 940.5 と早くも崩壊・comp3 部の差分は m=33..36 で +13.5/+13.4/+13.5 と 13.5(m+1) を直接観測）。**m⁻³ 再ブッキング: δ₃ = 13.5/m² + [1667+18+13.5 (+大クラス 0..350)]/m³ + [21426 + ~59200..65100 + ~90]/m⁴ + O(m⁻⁵)**（m⁻³ 中心値 1698.5・m⁻⁴ の (2,2,2) 分は 21372 → 21426〔+54〕・m* = sqrt(κ₄/13.5) ≈ 77-82 は主項不変で維持・d3·m³ は m=33..37 で 4778.221 → 4724.781 → 4669.602 → 4628.891 → 4585.857 と単調減少で m* > 37 と整合・K2076 課題 6 残務完了）。per-family contrib·m³ 表に m=36/37 を追加（m3_rebooking.js・weight-assembly 厳密・列和 = d3·m³ 全桁 EXACT）・(2,2,2) 行は comp3 部（+13.5/m 厳密成長）と R 部（216·(394C+2(m−2)+f′)/(m−1)³・減衰）の和で m=35 極小 → m=36 上昇転換。
     エピステミック: 934 解消恒等式は代数（全称・QP は主張 44 定理 G2）・階段/3 恒等式は有限検証（counter233 側 m=4..15 + walk 側 m=33..37・全称は K2106 計算構造定理が既に担う）・m=37 値は有限確定値（最終区間 15,360→28,475 は 2 独立 walk で計算状態完全一致・区間 0→15,360 は単一計算と開示）・EXACT は出版閉形式・構造カウンター・QP・スパン表との照合による有限検証・大クラス m⁻³ 0..350 と κ₄ ~59200..65100 は未確定のまま（κ₄ のペア推定は 68k..82k で O(m⁻²) 汚染により確定不可）・11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
 
+49. **(3,3,3) per-span 構造の測定——B_c(s) 表 s=2..13・補題 DELTA・対角分割・QP 有限反例・walk pinned B(34..36)・m=14 sandbox 完走（K2106 アメンド 11・アメンド 67・2026-12-11）**: (3,3,3) 族の comp_c(m) を span 別に完全分解。**定義**: N_c(s) = span s の活性具象クラスの comp_c 総和・**B_c(s) := N_c(s)/(m−s)**（並進不変性で整数・割り切り機械検証 intOk/divOk）。**階段恒等式（チャンネル別・機械）**: comp_c(m) = Σ_{s<m}(m−s)·B_c(s)（stairChOk・m=12/13/14）。**補題 DELTA（紙補題・全称）**: comp_c(m+1)−comp_c(m) = Σ_{s≤m}B_c(s)（最大座標分解＋並進不変性）——機械検証 3 層: counter 内部 m=4..12 ALL PASS・(2,3,3) クロスエンジン m=33..36 ALL PASS（kc2 B_comp3 閉形式 vs walk 差分）・stream m=13/14 で B3(13) = Δcomp3(13)−Δcomp3(12) = 177,876 が comps から独立一致。**B_c(s) 表（s=2..13・m=12/13/14 で同一・mIndepViol=0）**: B0 = 0,400,2444,2676,5210,5090,15270,24952,17180,23894,20532,40236・B1 = 8,736,3658,6512,12108,17760,43076,66876,64832,90876,86804,153292・B2 = 20,782,3558,8866,18262,34750,68414,113938,146034,214178,259822,412110・B3 = 6,84,558,1824,4614,10116,18762,33432,53046,84168,121290,177876（B0 は非単調: B0(6)=5210 > B0(7)=5090・B3 は単調）。**対角分割（機械確認 s=2..12）**: 3 行同一の対角クラスは span s にちょうど s−1 個（dcls = s−1）・s≥4 では per-U ちょうど (0,0,0,6)（comp0/1/2 の対角寄与ゼロ）・s=2 は 1 類 (0,8,20,6)・s=3 は 2 類合計 (0,40,64,12)→**B3 対角階段 = 6(s−1)/span・Σ(m−s)·6(s−1) = 6·C(m,3) は定理 N333 と整合・B3_off(s) = B3(s)−6(s−1): 0,72,540,1800,4584,10080,18720,33384,52992,84108,121224,177804**。**m=14 sandbox 完走（K2106 アメンド 10 の訂正）**: streaming 版（クラス Map 除去——OOM 源は OrderedHashMap の ~73 万レコード再ハッシュ）で m=14 famTot = 7,292,324 = PUB ✓・comps [568316, 1776256, 3652160, 1295592]・T3 集約（Σ[k01k02k12−c(k01+k02+k12−2)] = comp3 総数）が m=13・m=14 で PASS——「m=14 は本環境で不可能」は Map 実装の問題と確定（アメンド 11 で訂正）。**QP 有限反例（厳密有理演算・仮説棄却）**: B3(s) は周期 2・次数 ≤5 の QP でない（偶数列 deg4: x=12 残差 MISS・x=34/36 out-of-sample MISS・deg5: x=34/36 MISS・奇数列 deg4: x=13 in-sample 残差 MISS〔pred 178,644 vs actual 177,876〕・x=35 MISS）・comp3(m) は周期 2・次数 ≤4 の QP でない（x=14: pred 1,239,996 vs actual 1,295,592）・純多項式次数 ≤6 でもない——comp3 = Θ(m⁶) で m⁶ 係数は 0.1721(14) → 0.2458(33) → 0.2527(37) と緩やかに上昇（C(m) と同型の非 QP 構造・B3(s)/s⁴ は 5.85(12) → 6.23(13) → 8.02(34) → 8.15(35) → 8.09(36)）。**walk pinned B_c(34..36)**（出版 walk 値 m=33..37 の正確性に条件付き・補題 DELTA で差分から抽出）: B3 = 10,714,242/12,237,312/13,594,422・B2 = 9,378,042/10,939,006/11,214,782・B1 = 1,483,484/1,816,772/1,640,296・B0 = 216,802/327,948/233,454（B0/B1 は s=35→36 で減少・非単調）。**部分再構成**: span ≤13 の寄与は walk comp3(33..37) の 3.44/2.98/2.60/2.27/1.99%。**cls(s)**: 活性類数 clsAct(s) = 1,62,778,3832,11643,27488,62119,111516,157775,248562,317043,515816・全類数 clsAll(13) = 12,089,232（活性率 4.27%）。
+    エピステミック: 補題 DELTA と対角階段 6(s−1) は紙補題（全称・機械は補強）・dcls = s−1 と s≥4 の per-U (0,0,0,6) は s≤13 の機械確認（全称は予想）・B_c(s) の m 独立性は s≤13・m≤14 の機械検証（クラスリスト入れ子性〔主張 5〕と同じ機構・全称は予想）・QP 棄却は有限反例による特定仮説の棄却（全称否定ではない）・B_c(34..36) は walk 値に条件付き・11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
+
 ## ファイル
 
 - `scripts/profile_counter.js` — per-U 構造カウンター（VAL/DUMP 付）。
@@ -1990,6 +1993,32 @@
   （出版 precedent 形式・T(2,2,3) = 1,519,095・T(2,3,2) = 1,581,337・
   comp3 = 0 は CL2 の m=37 点・スパン表 s≤35 は m=36 run と行同一・
   span 36 ncls 4272・VALIDATION ALL PASS・主張 48）。
+- `scripts/counter333_perspan.js` — (3,3,3) per-span 分解カウンター
+  （counter333_calculus.js に span 別 B_c(s)・対角分割抽出を追加・
+  SPAN333 行に cls/dcls/B/dB 表・m=12/13 で VALIDATION ALL PASS・
+  主張 49）。
+- `scripts/counter333_stream.js` — メモリ削減 streaming 版
+  （クラス Map 除去で m=14 が sandbox で実行可能に・B_c(s) =
+  N_c(s)/(m−s) 直接蓄積・T3 集約チェック・m=13/14 完走
+  famTot = PUB ✓・mIndepViol=0・主張 49）。
+- `scripts/analyze_333_delta.js` — 補題 DELTA の機械検証
+  （counter 内部 m=4..12・(2,3,3) クロスエンジン m=33..36）と
+  walk pinned B_c(34..36) 抽出・部分再構成・B3_off 表（主張 49）。
+- `scripts/qp_test_333.py` — QP/多項式仮説の厳密有理検定
+  （B3 表 s=2..13 + walk・有限反例列挙・全仮説棄却・主張 49）。
+- `output/counter333_perspan_m12.log` — m=12 per-span 完走ログ
+  （SPAN333 表 s=2..11・famTot = 3,093,974 = PUB ✓・
+  VALIDATION ALL PASS・主張 49）。
+- `output/counter333_perspan_m13.log` — m=13 per-span 完走ログ
+  （SPAN333 表 s=2..12・T3 per-class 検査 940,819 類 viol 0・
+  famTot = 4,801,392 = PUB ✓・VALIDATION ALL PASS・主張 49）。
+- `output/counter333_stream_13_14.log` — m=13/14 streaming 完走ログ
+  （B 表 s=2..13・STREAM333 famTot = PUB ✓・t3Ok ✓・mIndepViol=0・
+  clsAll/clsAct 表・主張 49）。
+- `output/analyze_333_delta.log` — 補題 DELTA 検証・walk pinned
+  B(34..36)・部分再構成 frac 表・B3_off 表（主張 49）。
+- `output/qp_test_333.log` — QP 検定ログ（全仮説棄却・B3(13) と
+  comp3(14) の新点を含む・主張 49）。
 
 ## 再現手順
 
@@ -2066,6 +2095,10 @@ node scripts/euler_limit_theorem.js        # Euler積閉形式定理 P(∞)=(2/�
 JMAX=44 node scripts/pell_j2_scan.js             # J₂ [0,44] 完全決定（~40 秒）
 node scripts/mask_alias_demo.js                  # m=33 エイリアス実証（~1 分）
 MMIN=4 MMAX=12 node scripts/verify_q4_delta3_fast64.js # fast64 回帰（原本とバイト同一）
+MMIN=12 MMAX=13 node scripts/counter333_perspan.js      # (3,3,3) per-span 表（~5 分）
+MMIN=13 MMAX=14 node scripts/counter333_stream.js       # streaming 版・m=14 まで（~8 分）
+node scripts/analyze_333_delta.js               # 補題 DELTA 検証・walk pinned B(34..36)
+python3 scripts/qp_test_333.py                   # QP 有限反例（厳密有理・数秒）
 ```
 
 ## エピステミック状態
