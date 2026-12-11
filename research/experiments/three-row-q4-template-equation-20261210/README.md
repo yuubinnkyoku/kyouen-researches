@@ -1461,6 +1461,13 @@
     **定理 P-G8（楕円曲線帰着）**: 異符号（p < 0）では **16G = (s²−4)d⁴ − 2s²(s²+12)d² + s⁴(s²+12)**（d = a−b・quartic 恒等式・直接検証済み）で v² = quartic(d) は**種数 1 の曲線**——各行の P-G は楕円曲線の整数点問題に帰着（Siegel により整数点は有限・実効的に決定可能）・d ≡ 0 (mod 4) 必要（s ≡ 2 mod 4 行で a,b 奇数・P-G2a/b の言い換え）。open lines（s ≠ 2 の 18 行）の異符号分支を |d| ≤ 10⁶（各 250,001 点・d ≡ 0 mod 4・計 4,500,018 点）まで走査: **ヒットなし**（有限的裏付け・全称ではない）。
     **帰結 2**: P-G の探索域は「s ≡ 2 (mod 4) ∧ 3 ∤ s ∧ 惰性素数なし」の生存行の異符号分支のみ（2 ≤ |s| ≤ 400 で 19 行・うち s = 2 は閉包済み）。comp0 = 196C+2(m−2) の残る依存は引き続き P-G のみで、**P-G は行ごとに有限個の種数 1 曲線の整数点計算に機械的に帰着**。エピステミック: P-G4/P-G5 は全称紙証明（降下各段の合同式は機械 instantiation）・P-G6 はノルム論法+Kronecker（Euler 判別法・既知値で独立検証）+有限交叉確認・P-G7 は 2 ≤ s ≤ 1000 の有限完全列挙（範囲内で厳密）・P-G8 の走査は有限的裏付け・P-G 自体は予想のまま（4×10¹⁰ 点・主張 55）・11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
 
+60. **comp0 完備性 VI: P-G open lines の構造理論——d ≡ 0 mod 12・q-降下チェーン・even-even 部分族の四次曲線族・局所可解性（アメンド 79・2026-12-11）**: comp0 完備性 V で特定した生存行（open lines: s ≡ 2 mod 4・3 ∤ s・惰性素数なし）の内部構造を解明。
+    **定理 P-G9（d ≡ 0 mod 12・全称・紙証明）**: open 行の奇奇対では P-G2b（a ≡ b mod 4）+ P-G2c（a ≡ b mod 3）→ **a ≡ b (mod 12)** → d = a−b ≡ 0 (mod 12)。奇奇四次式は w² = 324(t²−1)e⁴ − 18t²(t²+3)e² + t⁴(t²+3)/4（e = d/12・t = s/2・w = v/4）に簡約。
+    **定理 P-G10（q-降下チェーン・全称・紙証明）**: 素数 q ≡ 3 (mod 4)・q^u || t に対し mod q では B・C 項が消えて w² ≡ −324e⁴ → e ≢ 0 なら (w/(18e²))² ≡ t²−1 ≡ −1 (mod q) で矛盾 → q | e。さらに e = qf・w = q²w₁ の代入で曲線は w₁² = A f⁴ + (B/q²)f² + C/q⁴ に降下し（v_q(B/q²) = 2u−2 ≥ 2・v_q(C/q⁴) = 4u−4 ≥ 4）、同じ強制がレベル u−1 まで続き **q^u | e・すなわち 12q^u | d**。制約: s = 14 → 84 | d・62 → 372・98 → 588・110 → 132・142 → 852・190 → 228・238 → 84・254 → 1524・286 → 132・302 → 1812・322 → 1932・398 → 2388（open 行 18 行中 12 行に追加制約・t の 3 mod 4 素因数の冪そのまま）。
+    **補題 P-G11（even-even 部分族・全称恒等式）**: open 行の偶偶対（a = 2a'・b = 2b'・a'+b' = t 奇 → d = 2d'・d' 奇）は独立な四次曲線族 **G(2a',2b') = 16G̃・G̃ = 4(t²−1)p'²+8t²p'−t⁴・Pell 恒等式 X̃² − (t²−1)G̃ = t⁴(t²+3)（X̃ = 2(t²−1)p'+2t²）**に帰着。d' ≡ 0 (mod 3) 必要（a ≡ b mod 6 の言い換え）。同符号成分は P-G7 で既に閉包済み。異符号分支を |d'| ≤ 10⁶（d' 奇・≡ 0 mod 3・3,000,024 点）走査: ヒットなし。
+    **局所可解性（機械検証）**: 両四次式（奇奇・even-even）とも全 open 行で q ≤ 200 の全素数について生存類が非空——**modular kill は不可能（q ≤ 200 の範囲で厳密）で、open 行の残る問題は本質的に種数 1 曲線の整数点計算**（Siegel 有限・実効的手法あり・長期レーンへ接続）。奇奇拡張走査: d ≡ 0 (mod 12) で |d| ≤ 1.2×10⁶（1,800,000 点）ヒットなし。
+    **帰結**: open 行の探索域は「奇奇: 12∏q^{u_q} | d（q ≡ 3 mod 4 は t の素因数）・even-even: d' 奇・3 | d' の各異符号分支」に縮小し候補密度は大幅に低下。comp0 = 196C+2(m−2) の残る依存は引き続き P-G のみ。エピステミック: P-G9/P-G10/P-G11 は全称紙証明（合同計算・q-降下・恒等式は平方完成）・局所可解性は q ≤ 200 の有限確認・走査は有限的裏付け・P-G 自体は予想のまま（4×10¹⁰ 点・主張 55）・11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
+
 ## ファイル
 
 - `scripts/profile_counter.js` — per-U 構造カウンター（VAL/DUMP 付）。
@@ -2147,6 +2154,8 @@
 - `output/comp0_pg_necessary.log` — 必要条件検証 ALL PASS（violations 0・生存率 1/8 の定理スタック・主張 58）。
 - `scripts/comp0_pg_lines.py` — 予想 P-G の行消去理論の機械検証（定理 P-G4/P-G5 の降下 instantiation・補題 P-G6 の惰性素数 sieve・定理 P-G7 同符号窓完全列挙・定理 P-G8 open lines 走査・主張 59）。
 - `output/comp0_pg_lines.log` — 行消去検証 ALL PASS（violations 0・open lines 19 行・同符号 125,250 点完全列挙・異符号 4.5M 点走査・主張 59）。
+- `scripts/comp0_pg_openlines.py` — P-G open lines の構造理論の機械検証（定理 P-G9/P-G10 の合同式 instantiation・q-降下チェーン確認・補題 P-G11 の Pell 恒等式・per-prime 生存類・拡張走査・主張 60）。
+- `output/comp0_pg_openlines.log` — open lines 構造検証 ALL PASS（violations 0・12q^u | d 制約 12 行・even-even 3M 点・局所可解性確認・主張 60）。
 
 - `scripts/elim_comp0_configs.py` — {0,0,2}/{1,1,0} 0 等対排除の記号消去
   恒等式検証器（Fraction 多項式エンジン・det4⟺補題 1 交叉・{0,0,2} Case
@@ -2259,6 +2268,7 @@ python3 scripts/elim_p002_p110.py                # {0,0,2}/{1,1,0} 消去エン�
 python3 scripts/elim_p002_p110_validate.py       # EQ4/EQ5 数値検証（円判定 240,000・ペア構成）
 python3 scripts/comp0_pg_necessary.py           # P-G 必要条件理論の機械検証（定理 P-G2/P-G3）
 python3 scripts/comp0_pg_lines.py               # P-G 行消去理論の機械検証（定理 P-G4〜P-G8）
+python3 scripts/comp0_pg_openlines.py          # P-G open lines 構造理論の機械検証（定理 P-G9〜P-G11）
 ```
 
 ## エピステミック状態
@@ -3297,3 +3307,5 @@ python3 scripts/comp0_pg_lines.py               # P-G 行消去理論の機械�
 - **アメンド 77（2026-12-11）**: 主張 59 を追加（**comp0 完備性 V: 予想 P-G の行消去理論**——定理 P-G4〔3 | a+b 全消去: v₃(N) = 5+4v₃(k) 奇 + D ≡ 2 mod 3 の 3-降下〕・定理 P-G5〔4 | a+b 全消去: X = 4Y 強制 + D₁ ≡ 3 mod 4 の 2-進降下で奇数部 ≡ 3 mod 4 に到達〕・帰結 1〔G 平方 ⟹ a+b ≡ 2 (mod 4)〕・補題 P-G6〔惰性素数 sieve: (d_K/q) = −1 かつ v_q(t²+3) 奇 → 行死亡・2 ≤ s ≤ 400 で open lines 19 行・死亡行 45 行の惰性素数リスト〕・定理 P-G7〔同符号窓閉包: 2 ≤ s ≤ 1000 の 125,250 点完全列挙で ±(1,1) のみ・G = 0 なし〕・定理 P-G8〔楕円曲線帰着: 16G の d-四次式は種数 1・各行 Siegel 有限・d ≡ 0 mod 4・open lines 18 行の異符号 4.5M 点走査でヒットなし〕）。ノルム方程式の直接ブルートフォースで open/dead 判定を交叉確認・Jacobi は Euler 判別法と既知値で独立検証。ファイル欄に scripts 1 件・output 1 件を追加・再現手順 1 行を追加・MANIFEST に 2 pin 追加・K2120 に comp0 完備性 V セクション追記・セッションログ追記 76。
 
 - **アメンド 78（2026-12-11）**: 主張 57（定理 EQ4/EQ5）の独立検証と EQ5(ii) の別証明を追加（comp0 完備性 III の第 2 経路——SOS 因子分解・記号恒等式の完全機械検証・負座標込み幾何独立全列挙）。(1) **記号消去の完全恒等式検証（elim_comp0_configs.py・31/31 ALL PASS）**: S0=0 正規化（dy=y0−y1・dz=z0−z1・v=y0y1・w=z0z1）で {0,0,2}/{1,1,0} の全還元ステップを Fraction 精度の多項式恒等式として検証——det4（4 点共円行列式）⟺ 補題 1 の E0/E1/E2 数値交叉 8,482 点不一致 0・{0,0,2} Case y_d=y0 は和二乗 2S2²[(y0−z0)²+1] = 0（M1 不使用の短絡・主張 57 にない単純化）・Case y_d=y1 は M1（dzS2=2dyS1）代入で 2dy²S1²·quadB = 0・quadB = (dz−2dy)²S1²+2dz(dz−dy)(dz−2dy)S1+dz²[(dz−dy)²+4]・判別式 −16dz²(dz−2dy)² ≤ 0・A ≥ 0・C > 0（退化 dz=2dy は 4dy²(dy²+4) > 0）——**最終二次式は主張 57 の Q_η/32m² と独立導出で一致**（dz→n・dy→m）。{1,1,0} の (y_c,z_d)=(y0,z0)/(y1,z0) は 2S1²[(y_c−z0)²+1] = 0（主張 57 の (z0−x0)²+4 = 0 と等価——x0 = 2y_c−z0 で 4 倍）。(2) **EQ5(ii) の別証明（SOS 因子分解・全称・ℝ 上・紙証明）**: (y_c,z_d)=(y0,z1)/(y1,z1) では S1x0 = W（W = z0²−S1z0+2y_c²−z_d²+2v）と (i') dz(S2−S1) = 2S1x0 の結合 [F]: dz(S2−S1) = 2W の展開形 **[F'3]: S2(dz−S1)+2S1(S1+dy) = 0**（[F'4] は dy→−dy）から S2 = 2S1(S1±dy)/(S1−dz) を制約 W² = S1²(2y_c²−z_d²−2) に代入すると **R = S1²·[½(S1²±dyS1+dz(dz±dy))²+2(S1−dz)²] = 0 と因数分解**（記号恒等式検証済み）——**平方和証明**: S1 ≠ 0 より括弧内 = 0 が強制され 2(S1−dz)² = 0 → S1 = dz で非退化仮定と即矛盾。退化 S1 = dz では [F'3] より S1 = ∓dy が強制され、第 3 原子の E0 条件 x0² = 2y_c²−z_d²−2 = −z1²−2 < 0 で実解なし（constraint|退化 = 2S1²(z1²+1) = 0 と等価・記号検証済み）——主張 57 の判別式 −64s²(w−2s)² < 0 とは異なる最終矛盾により EQ5 を独立に完結。(3) **幾何独立全列挙（brute_comp0_configs.py・窓 [−4,4]・負座標込み・46,656 union 完全列挙）**: 211 原子を det4 で直接検出し被覆三重項を分類——0 等対 comp0 三重項 14 はすべてダブル行パターン (1,1,1)・host はすべて span-2 型（3 点 p,p+1,p+2 の 3 組）・1 等対 comp0 は 0（EQ1 の独立確認）——主張 53 の M=16 ブルート（非負 m グリッド）を負座標窓で補完し並進不変性も実証。エピステミック: 本アメンドは既刊定理の独立検証（新定理なし）・(2) は ℝ 上の全称紙証明（記号恒等式検証付き）・(3) は窓付き有限完全列挙・11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可（scheduled task 実行）。ファイル欄に scripts 2 件・output 2 件を追加・MANIFEST に 4 pin 追加・K2120 に独立検証セクション追記・セッションログ追記 77。
+
+- **アメンド 79（2026-12-11）**: 主張 60 を追加（**comp0 完備性 VI: P-G open lines の構造理論**——定理 P-G9〔奇奇対で d ≡ 0 (mod 12): P-G2b+P-G2c の系〕・定理 P-G10〔q-降下チェーン: q ≡ 3 (mod 4)・q^u || t → 12q^u | d・mod q で B・C 項が消えて (w/(18e²))² ≡ −1 の矛盾・代入降下でレベル u−1 まで反復〕・補題 P-G11〔even-even 部分族: G(2a',2b') = 16G̃ の独立四次曲線族・Pell 恒等式 X̃² − (t²−1)G̃ = t⁴(t²+3)・d' 奇・d' ≡ 0 (mod 3)〕・局所可解性〔両四次式が全 open 行で q ≤ 200 の生存類非空 → modular kill 不可・種数 1 曲線の整数点計算が必要〕・走査〔奇奇 1.8M 点・even-even 3M 点・ヒットなし〕）。12q^u | d 制約を 12 行の open line に特定（14→84・98→588・322→1932 等）。ファイル欄に scripts 1 件・output 1 件を追加・再現手順 1 行を追加・MANIFEST に 2 pin 追加・K2120 に comp0 完備性 VI セクション追記・セッションログ追記 78。

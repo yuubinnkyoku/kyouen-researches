@@ -3601,3 +3601,28 @@ m=37 最終区間二重計算一致の記録・開示修正と K2076 frontmatter
    検証付き）・全列挙は有限・11×11 空盤は UNKNOWN・verdicts 不消費・
    WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行（repo
    checkout なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
+
+
+## 追記 78（2026-12-11 12:2x-12:4xZ・高速レーン: comp0 完備性 VI の出版——P-G open lines の構造理論）
+
+1. **comp0 完備性 VI の出版（主張 60・アメンド 78・K2120 セクション追記・
+   MANIFEST 2 pin・scripts 1 件 + output 1 件）**: 完備性 V で特定した
+   P-G open lines（19 行）の内部構造を解明。**定理 P-G9**: 奇奇対で
+   a ≡ b (mod 12)（P-G2b+P-G2c の系）→ d ≡ 0 (mod 12)・四次式は
+   w² = 324(t²−1)e⁴ − 18t²(t²+3)e² + t⁴(t²+3)/4 に簡約（e = d/12）。
+   **定理 P-G10（q-降下チェーン）**: q ≡ 3 (mod 4)・q^u || t なら
+   mod q で (w/(18e²))² ≡ −1 の矛盾から q | e・e = qf・w = q²w₁ の
+   代入降下で強制がレベル u−1 まで反復し **12q^u | d**（s = 14 → 84 |
+   d・98 → 588・322 → 1932 等 12 行に制約）。**補題 P-G11**: even-even
+   部分族が d ≡ 2 (mod 4) で独立の四次曲線族 G̃（Pell 恒等式 X̃² −
+   (t²−1)G̃ = t⁴(t²+3)）であることを特定——完備性 V の走査が d ≡ 0
+   (mod 4) の奇奇対のみをカバーしていた gap を発見・even-even 異符号
+   3,000,024 点を追加走査して 0 ヒット。**局所可解性**: 両四次式が全
+   open 行で q ≤ 200 の生存類非空 → modular kill 不可 → open 行は
+   種数 1 曲線の整数点計算が必要（長期レーン素材）。奇奇拡張走査
+   1.8M 点も 0 ヒット。
+2. エピステミック: P-G9/P-G10/P-G11 は全称紙証明・局所可解性は
+   q ≤ 200 の有限確認・走査は有限的裏付け・P-G 自体は予想のまま・
+   11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain
+   owner 専限・check.py/build.py 未実行（repo checkout なし・慣例開示）・
+   パソコン到達不可（scheduled task 実行）。

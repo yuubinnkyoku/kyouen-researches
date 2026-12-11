@@ -376,3 +376,34 @@ brute_comp0_configs.py・kit README アメンド 78）。
 11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
 check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可
 （scheduled task 実行）。
+
+
+## comp0 完備性 VI: P-G open lines の構造理論（2026-12-11・kit アメンド 79）
+
+完備性 V で特定した生存行（open lines）の内部構造（kit README 主張 60・
+comp0_pg_openlines.py）。
+
+- **定理 P-G9（全称）**: open 行の奇奇対は a ≡ b (mod 12)（P-G2b + P-G2c）
+  → d ≡ 0 (mod 12)。奇奇四次式: w² = 324(t²−1)e⁴ − 18t²(t²+3)e² +
+  t⁴(t²+3)/4（e = d/12・t = s/2・w = v/4）。
+- **定理 P-G10（q-降下チェーン・全称）**: q ≡ 3 (mod 4)・q^u || t のとき
+  mod q で w² ≡ −324e⁴ → e ≢ 0 なら (w/(18e²))² ≡ −1 (mod q) で矛盾 →
+  q | e。e = qf・w = q²w₁ の代入で w₁² = Af⁴ + (B/q²)f² + C/q⁴ に降下
+  （v_q(B/q²) = 2u−2 ≥ 2・v_q(C/q⁴) = 4u−4 ≥ 4）し、強制がレベル
+  u−1 まで反復 → **12q^u | d**。12 行の open line に制約（14→84・
+  98→588・322→1932・398→2388 等）。
+- **補題 P-G11（even-even 部分族）**: 偶偶対は G(2a',2b') = 16G̃・
+  G̃ = 4(t²−1)p'²+8t²p'−t⁴ の独立四次曲線族（d = 2d'・d' 奇・
+  d' ≡ 0 mod 3）・Pell 恒等式 X̃² − (t²−1)G̃ = t⁴(t²+3)。同符号は
+  P-G7 で閉包済み・異符号 3,000,024 点走査でヒットなし。
+- **局所可解性**: 両四次式とも全 open 行で q ≤ 200 の生存類が非空 →
+  modular kill 不可能（q ≤ 200 で厳密）→ open 行は種数 1 曲線の
+  整数点計算が必要（長期レーン素材）。
+- **拡張走査**: 奇奇 d ≡ 0 (mod 12) で 1,800,000 点・ヒットなし。
+
+comp0 = 196C+2(m−2) の残る依存は引き続き P-G のみ。エピステミック:
+P-G9/P-G10/P-G11 は全称紙証明・局所可解性は q ≤ 200 の有限確認・
+走査は有限的裏付け・P-G 自体は予想のまま・11×11 空盤は UNKNOWN・
+verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py
+未実行（repo checkout なし・慣例開示）・パソコン到達不可
+（scheduled task 実行）。
