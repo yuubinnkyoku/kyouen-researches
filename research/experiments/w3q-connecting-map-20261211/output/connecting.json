@@ -1,0 +1,1408 @@
+{
+ "aggregate": {
+  "bound_holds": 73,
+  "bound_tests": 76,
+  "live_matches": 76,
+  "live_tests": 76,
+  "odd_matches": 76,
+  "odd_tests": 76,
+  "order_matches": 75,
+  "order_tests": 76,
+  "rank_matches": 76,
+  "rank_tests": 76,
+  "rows": 32,
+  "rows_known": 12,
+  "rows_skipped": 4,
+  "rows_unknown_integrally": 0,
+  "rows_vacuous": 16,
+  "rows_with_nonzero_coker": 8
+ },
+ "boards": {
+  "GQ(2,4)": {
+   "board": "GQ(2,4)",
+   "sides": {
+    "M": {
+     "rows": [
+      {
+       "bound_holds": 6,
+       "bound_tests": 6,
+       "degrees": [
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 1,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 0,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 1
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 1,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 2,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 3,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 4,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 2,
+         "actual_order": 2,
+         "actual_rank": 0,
+         "actual_torsion": [
+          2
+         ],
+         "coker_dimension": 1,
+         "degree": 5,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 2,
+         "predicted_order": 2,
+         "predicted_rank": 0
+        }
+       ],
+       "live_matches": 6,
+       "live_tests": 6,
+       "odd_matches": 6,
+       "odd_tests": 6,
+       "order_matches": 6,
+       "order_tests": 6,
+       "rank_matches": 6,
+       "rank_tests": 6,
+       "subgroup": "G"
+      },
+      {
+       "bound_holds": 6,
+       "bound_tests": 6,
+       "degrees": [
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 1,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 0,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 1
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 1,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 2,
+         "actual_order": 2,
+         "actual_rank": 0,
+         "actual_torsion": [
+          2
+         ],
+         "coker_dimension": 1,
+         "degree": 2,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 2,
+         "predicted_order": 2,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 2,
+         "actual_order": 8,
+         "actual_rank": 0,
+         "actual_torsion": [
+          2,
+          2,
+          2
+         ],
+         "coker_dimension": 3,
+         "degree": 3,
+         "kernel_order": 1,
+         "live_torsion": [
+          2
+         ],
+         "predicted_bound": 2,
+         "predicted_order": 8,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 4,
+         "kernel_order": 1,
+         "live_torsion": [
+          2
+         ],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 2,
+         "actual_order": 2,
+         "actual_rank": 0,
+         "actual_torsion": [
+          2
+         ],
+         "coker_dimension": 1,
+         "degree": 5,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 2,
+         "predicted_order": 2,
+         "predicted_rank": 0
+        }
+       ],
+       "live_matches": 6,
+       "live_tests": 6,
+       "odd_matches": 6,
+       "odd_tests": 6,
+       "order_matches": 6,
+       "order_tests": 6,
+       "rank_matches": 6,
+       "rank_tests": 6,
+       "subgroup": "Sylow2"
+      },
+      {
+       "order": 81,
+       "subgroup": "Sylow3",
+       "vacuous": "no dead orbits: D = 0 and the cone is a sum"
+      },
+      {
+       "order": 5,
+       "subgroup": "Sylow5",
+       "vacuous": "no dead orbits: D = 0 and the cone is a sum"
+      }
+     ]
+    },
+    "delta": {
+     "rows": [
+      {
+       "bound_holds": 6,
+       "bound_tests": 6,
+       "degrees": [
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 1,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 0,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 1
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 1,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 2,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 3,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 2,
+         "actual_order": 2,
+         "actual_rank": 0,
+         "actual_torsion": [
+          2
+         ],
+         "coker_dimension": 1,
+         "degree": 4,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 2,
+         "predicted_order": 2,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 2,
+         "actual_order": 2,
+         "actual_rank": 0,
+         "actual_torsion": [
+          2
+         ],
+         "coker_dimension": 1,
+         "degree": 5,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 2,
+         "predicted_order": 2,
+         "predicted_rank": 0
+        }
+       ],
+       "live_matches": 6,
+       "live_tests": 6,
+       "odd_matches": 6,
+       "odd_tests": 6,
+       "order_matches": 6,
+       "order_tests": 6,
+       "rank_matches": 6,
+       "rank_tests": 6,
+       "subgroup": "G"
+      },
+      {
+       "bound_holds": 6,
+       "bound_tests": 6,
+       "degrees": [
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 1,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 0,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 1
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 1,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 2,
+         "actual_order": 2,
+         "actual_rank": 0,
+         "actual_torsion": [
+          2
+         ],
+         "coker_dimension": 1,
+         "degree": 2,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 2,
+         "predicted_order": 2,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 1,
+         "degree": 3,
+         "kernel_order": 1,
+         "live_torsion": [
+          2
+         ],
+         "predicted_bound": 2,
+         "predicted_order": 2,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 2,
+         "actual_order": 64,
+         "actual_rank": 0,
+         "actual_torsion": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+         ],
+         "coker_dimension": 5,
+         "degree": 4,
+         "kernel_order": 2,
+         "live_torsion": [
+          2
+         ],
+         "predicted_bound": 2,
+         "predicted_order": 64,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 2,
+         "actual_order": 2,
+         "actual_rank": 0,
+         "actual_torsion": [
+          2
+         ],
+         "coker_dimension": 1,
+         "degree": 5,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 2,
+         "predicted_order": 2,
+         "predicted_rank": 0
+        }
+       ],
+       "live_matches": 6,
+       "live_tests": 6,
+       "odd_matches": 6,
+       "odd_tests": 6,
+       "order_matches": 5,
+       "order_tests": 6,
+       "rank_matches": 6,
+       "rank_tests": 6,
+       "subgroup": "Sylow2"
+      },
+      {
+       "order": 81,
+       "subgroup": "Sylow3",
+       "vacuous": "no dead orbits: D = 0 and the cone is a sum"
+      },
+      {
+       "order": 5,
+       "subgroup": "Sylow5",
+       "vacuous": "no dead orbits: D = 0 and the cone is a sum"
+      }
+     ]
+    }
+   }
+  },
+  "H(3,4)": {
+   "board": "H(3,4)",
+   "sides": {
+    "M": {
+     "rows": [
+      {
+       "bound_holds": 8,
+       "bound_tests": 9,
+       "degrees": [
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 1,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 0,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 1
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 1,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 2,
+         "actual_order": 2,
+         "actual_rank": 0,
+         "actual_torsion": [
+          2
+         ],
+         "coker_dimension": 1,
+         "degree": 2,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 2,
+         "predicted_order": 2,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 3,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 9,
+         "actual_order": 9,
+         "actual_rank": 0,
+         "actual_torsion": [
+          9
+         ],
+         "coker_dimension": 0,
+         "degree": 4,
+         "kernel_order": 9,
+         "live_torsion": [
+          9
+         ],
+         "predicted_bound": 1,
+         "predicted_order": 9,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 5,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 2,
+         "actual_order": 2,
+         "actual_rank": 0,
+         "actual_torsion": [
+          2
+         ],
+         "coker_dimension": 1,
+         "degree": 6,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 2,
+         "predicted_order": 2,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 7,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 8,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        }
+       ],
+       "live_matches": 9,
+       "live_tests": 9,
+       "odd_matches": 9,
+       "odd_tests": 9,
+       "order_matches": 9,
+       "order_tests": 9,
+       "rank_matches": 9,
+       "rank_tests": 9,
+       "subgroup": "G"
+      },
+      {
+       "order": 128,
+       "skipped": "live cells 560 > 260",
+       "subgroup": "Sylow2"
+      },
+      {
+       "order": 81,
+       "subgroup": "Sylow3",
+       "vacuous": "no dead orbits: D = 0 and the cone is a sum"
+      },
+      {
+       "order": 5,
+       "subgroup": "Sylow5",
+       "vacuous": "no dead orbits: D = 0 and the cone is a sum"
+      }
+     ]
+    },
+    "delta": {
+     "rows": [
+      {
+       "bound_holds": 8,
+       "bound_tests": 9,
+       "degrees": [
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 1,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 0,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 1
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 1,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 2,
+         "actual_order": 2,
+         "actual_rank": 0,
+         "actual_torsion": [
+          2
+         ],
+         "coker_dimension": 1,
+         "degree": 2,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 2,
+         "predicted_order": 2,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 3,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 18,
+         "actual_order": 36,
+         "actual_rank": 0,
+         "actual_torsion": [
+          2,
+          18
+         ],
+         "coker_dimension": 1,
+         "degree": 4,
+         "kernel_order": 18,
+         "live_torsion": [
+          18
+         ],
+         "predicted_bound": 2,
+         "predicted_order": 36,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 5,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 2,
+         "actual_order": 4,
+         "actual_rank": 0,
+         "actual_torsion": [
+          2,
+          2
+         ],
+         "coker_dimension": 2,
+         "degree": 6,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 2,
+         "predicted_order": 4,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 7,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 8,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        }
+       ],
+       "live_matches": 9,
+       "live_tests": 9,
+       "odd_matches": 9,
+       "odd_tests": 9,
+       "order_matches": 9,
+       "order_tests": 9,
+       "rank_matches": 9,
+       "rank_tests": 9,
+       "subgroup": "G"
+      },
+      {
+       "order": 128,
+       "skipped": "live cells 813 > 260",
+       "subgroup": "Sylow2"
+      },
+      {
+       "order": 81,
+       "subgroup": "Sylow3",
+       "vacuous": "no dead orbits: D = 0 and the cone is a sum"
+      },
+      {
+       "order": 5,
+       "subgroup": "Sylow5",
+       "vacuous": "no dead orbits: D = 0 and the cone is a sum"
+      }
+     ]
+    }
+   }
+  },
+  "W(3,3)": {
+   "board": "W(3,3)",
+   "sides": {
+    "M": {
+     "rows": [
+      {
+       "bound_holds": 7,
+       "bound_tests": 7,
+       "degrees": [
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 1,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 0,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 1
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 1,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 1,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 2,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 1
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 3,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 1,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 4,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 1
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 5,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 1,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 6,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 1
+        }
+       ],
+       "live_matches": 7,
+       "live_tests": 7,
+       "odd_matches": 7,
+       "odd_tests": 7,
+       "order_matches": 7,
+       "order_tests": 7,
+       "rank_matches": 7,
+       "rank_tests": 7,
+       "subgroup": "G"
+      },
+      {
+       "order": 64,
+       "skipped": "live cells 626 > 260",
+       "subgroup": "Sylow2"
+      },
+      {
+       "order": 81,
+       "subgroup": "Sylow3",
+       "vacuous": "no dead orbits: D = 0 and the cone is a sum"
+      },
+      {
+       "order": 5,
+       "subgroup": "Sylow5",
+       "vacuous": "no dead orbits: D = 0 and the cone is a sum"
+      }
+     ]
+    },
+    "delta": {
+     "rows": [
+      {
+       "bound_holds": 6,
+       "bound_tests": 7,
+       "degrees": [
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 1,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 0,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 1
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 1,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 6,
+         "actual_order": 6,
+         "actual_rank": 0,
+         "actual_torsion": [
+          6
+         ],
+         "coker_dimension": 0,
+         "degree": 2,
+         "kernel_order": 6,
+         "live_torsion": [
+          12
+         ],
+         "predicted_bound": 1,
+         "predicted_order": 6,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 3,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 1,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 4,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 1
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 5,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 1,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 6,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 1
+        }
+       ],
+       "live_matches": 7,
+       "live_tests": 7,
+       "odd_matches": 7,
+       "odd_tests": 7,
+       "order_matches": 7,
+       "order_tests": 7,
+       "rank_matches": 7,
+       "rank_tests": 7,
+       "subgroup": "G"
+      },
+      {
+       "order": 64,
+       "skipped": "live cells 630 > 260",
+       "subgroup": "Sylow2"
+      },
+      {
+       "order": 81,
+       "subgroup": "Sylow3",
+       "vacuous": "no dead orbits: D = 0 and the cone is a sum"
+      },
+      {
+       "order": 5,
+       "subgroup": "Sylow5",
+       "vacuous": "no dead orbits: D = 0 and the cone is a sum"
+      }
+     ]
+    }
+   }
+  },
+  "doily": {
+   "board": "doily",
+   "sides": {
+    "M": {
+     "rows": [
+      {
+       "bound_holds": 5,
+       "bound_tests": 5,
+       "degrees": [
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 1,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 0,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 1
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 1,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 2,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 3,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 4,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        }
+       ],
+       "live_matches": 5,
+       "live_tests": 5,
+       "odd_matches": 5,
+       "odd_tests": 5,
+       "order_matches": 5,
+       "order_tests": 5,
+       "rank_matches": 5,
+       "rank_tests": 5,
+       "subgroup": "G"
+      },
+      {
+       "bound_holds": 5,
+       "bound_tests": 5,
+       "degrees": [
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 1,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 0,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 1
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 1,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 2,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 3,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 4,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        }
+       ],
+       "live_matches": 5,
+       "live_tests": 5,
+       "odd_matches": 5,
+       "odd_tests": 5,
+       "order_matches": 5,
+       "order_tests": 5,
+       "rank_matches": 5,
+       "rank_tests": 5,
+       "subgroup": "Sylow2"
+      },
+      {
+       "order": 9,
+       "subgroup": "Sylow3",
+       "vacuous": "no dead orbits: D = 0 and the cone is a sum"
+      },
+      {
+       "order": 5,
+       "subgroup": "Sylow5",
+       "vacuous": "no dead orbits: D = 0 and the cone is a sum"
+      }
+     ]
+    },
+    "delta": {
+     "rows": [
+      {
+       "bound_holds": 5,
+       "bound_tests": 5,
+       "degrees": [
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 1,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 0,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 1
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 1,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 2,
+         "actual_order": 2,
+         "actual_rank": 0,
+         "actual_torsion": [
+          2
+         ],
+         "coker_dimension": 1,
+         "degree": 2,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 2,
+         "predicted_order": 2,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 3,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 4,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        }
+       ],
+       "live_matches": 5,
+       "live_tests": 5,
+       "odd_matches": 5,
+       "odd_tests": 5,
+       "order_matches": 5,
+       "order_tests": 5,
+       "rank_matches": 5,
+       "rank_tests": 5,
+       "subgroup": "G"
+      },
+      {
+       "bound_holds": 5,
+       "bound_tests": 5,
+       "degrees": [
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 1,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 0,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 1
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 1,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 2,
+         "actual_order": 16,
+         "actual_rank": 0,
+         "actual_torsion": [
+          2,
+          2,
+          2,
+          2
+         ],
+         "coker_dimension": 4,
+         "degree": 2,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 2,
+         "predicted_order": 16,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 3,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        },
+        {
+         "actual_exponent": 1,
+         "actual_order": 1,
+         "actual_rank": 0,
+         "actual_torsion": [],
+         "coker_dimension": 0,
+         "degree": 4,
+         "kernel_order": 1,
+         "live_torsion": [],
+         "predicted_bound": 1,
+         "predicted_order": 1,
+         "predicted_rank": 0
+        }
+       ],
+       "live_matches": 5,
+       "live_tests": 5,
+       "odd_matches": 5,
+       "odd_tests": 5,
+       "order_matches": 5,
+       "order_tests": 5,
+       "rank_matches": 5,
+       "rank_tests": 5,
+       "subgroup": "Sylow2"
+      },
+      {
+       "order": 9,
+       "subgroup": "Sylow3",
+       "vacuous": "no dead orbits: D = 0 and the cone is a sum"
+      },
+      {
+       "order": 5,
+       "subgroup": "Sylow5",
+       "vacuous": "no dead orbits: D = 0 and the cone is a sum"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "digest": "961dd26dcb7391c7262db5a619b5354bc0c1dce43fb89bc701b3696f3bf8511d",
+ "elapsed_seconds": 107.7,
+ "round": 92,
+ "what": "connecting map of the cone sequence"
+}
