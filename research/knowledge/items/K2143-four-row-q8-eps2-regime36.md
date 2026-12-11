@@ -40,6 +40,12 @@ artifacts:
 - path: research/experiments/four-row-q8-bucket-verify-20261211/output/bucket_verify_summary.json
   role: data
   note: 全測定値（N・c14・c15・c16・X・T・S_total）と期待値一致フラグ
+- path: research/experiments/four-row-q8-bucket-verify-20261211/scripts/trow_check.js
+  role: verifier
+  note: T_r・1共有行分割の代数側交叉確認（鏡映対称性・4 行均等分割・線形形）
+- path: research/experiments/four-row-q8-bucket-verify-20261211/output/trow_summary.json
+  role: data
+  note: T_r 測定値と regime 別線形係数 (A_r, B_r)
 ---
 
 # 4×m・q=8 の ε₂ の全 regime 閉形式と K2053 T2/T3 の独立検証
@@ -192,3 +198,23 @@ four-row-q8-bucket-verify-20261211（キット）が、ペアオフセット代�
 (a) 型定数の census CSV 依存、(b) ε₂ フレームワーク自体の regime 2 限定検証
 （K1689 の 181 行）、(c) m ≤ 2,000,001 の census 範囲。本検証は有限 m の
 完全計数であり全称定理ではない。
+
+## アメンド（2026-12-11 第三検証・追補）: T_r と 1共有の行分割の閉形式
+
+行別共有点計数 T_r（バケット法の測定値）を出版代数の項ラベルから再構成して
+全 17 m 値で完全一致（キット trow_check.js）。確定した構造:
+
+- **鏡映対称性（全称補題）**: T_0 = T_3・T_1 = T_2。型集合が行反転で閉じる
+  （L 自己鏡像・増加型と鏡像型の S 範囲同一）ため、行反転が円集合を全単射で
+  保ち点共有を保存する帰結。測定・代数の両経路で確認。
+- **1共有項の係数は 4 行でちょうど均等**（α₁₅/4 = 0, 10, 36, 78, 135, 200）。
+  2共有の行対均等（α₁₄/2）と合わせて T_r の線形係数は行非依存:
+  A_r = α₁₄/2 + α₁₅/4 = 1, 15, 45, 91, 152, 217。
+- **全活性範囲の線形形** T_r = A_r·m − B_r（B_0=B_3・B_1=B_2）。
+  τ_k = T_1−T_0 = (−2, 18, 858, 32830, 455374, 1041272)。
+  1共有の行分割 L_r = T_r − X_{行対} は L_0=L_3・L_1=L_2 で
+  λ_k = L_1−L_0 = (0, 0, 76, 3036, 108040, 693938)・τ_k = δ_k + λ_k が全 regime で成立。
+  c₁₅ = 2(L_0+L_1) も全 m 値で一致（m=2,000,000: L_0=209,832,072・L_1=210,526,010）。
+
+行対均等・4 行均等・λ_k は census 型表の観測された正則性（代数項計数と測定の
+二重確認）であって、鏡映対称性以外は全称主張ではない。
