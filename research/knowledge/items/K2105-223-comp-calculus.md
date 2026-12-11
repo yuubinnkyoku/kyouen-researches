@@ -148,3 +148,16 @@ c″ = k=3 のときの共通和 rC ペア外の rC の 1 点。「活動」= U 
 ## アメンド 1（2026-12-11 ~02:1xZ: front matter の SCHEMA v1 準拠化・本文無変更）
 
 - K2104 アメンド 5 と同一の front matter 修復: 開幕 `---` 追加（check.py の missing front matter 解消）・`status: computed` 追加・`experiment` フィールド削除・topics を語彙内 [rectangles, verification, statistics] に変更・aliases 引用符化・artifacts role（verifier/log）と note の正規化。本文の数学的内容に変更はない。relation target の K2082/K2076 が front matter 欠落でロード不能な間、check.py は本項に unknown relation target エラーを出す（ターゲット側の修復待ち・詳細はセッションログ追記 45）。
+
+## アメンド 2（2026-12-11 ~02:50Z: 次課題 4 の解決マーカー・本文無変更）
+
+- 次課題 4「(2,3,3) への同一スキーマ適用」は K2106 で実行・出版された
+  （定理 K233 行ペア型タクソノミー・定理 C3 comp3 閉形式・活動性定理・
+  comp2 下界・定理 A 不成立 57,825/553,437・決定論/非活動 census）。
+  (2,2,3) との決定的差異: 定理 A（comp2 = C(k,2)·v）は (2,3,3) で
+  不成立で、comp2 以下の閉形式は点分解 211 計数に依存する。
+  (3,3,3) への拡張（定理 T3・被覆 220 トリプルは三角形型のみ・
+  comp3 = k01·k02·k12 − c·(k01+k02+k12−2)）も同時に確定。
+  次課題 1（補題 R の紙証明）・2（comp0/comp1 閉形式）・3（非活動の
+  全体像）は継続（3 の (2,3,3) 版回答は K2106 にあり）。詳細は K2106
+  item を参照。
