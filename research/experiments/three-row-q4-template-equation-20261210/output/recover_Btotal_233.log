@@ -1,0 +1,50 @@
+# direct B_total(s) from counter233 span table, s=2..14
+B_total(2) = [8,34,70,72]  sum=184  n(s)=9
+B_total(3) = [1224,2736,1556,504]  sum=6020  n(s)=252
+B_total(4) = [2276,5858,3748,1164]  sum=13046  n(s)=1623
+B_total(5) = [1668,7016,6530,3060]  sum=18274  n(s)=4340
+B_total(6) = [3536,11074,10286,5160]  sum=30056  n(s)=9235
+B_total(7) = [1898,12072,16468,9984]  sum=40422  n(s)=16300
+B_total(8) = [7644,26540,27776,13932]  sum=75892  n(s)=30519
+B_total(9) = [11710,40184,41810,23196]  sum=116900  n(s)=45178
+B_total(10) = [5652,31826,43146,29760]  sum=110384  n(s)=50785
+B_total(11) = [8376,39404,56404,44604]  sum=148788  n(s)=71294
+B_total(12) = [4938,36280,60324,54744]  sum=156286  n(s)=76587
+B_total(13) = [11332,60000,91670,76452]  sum=239454  n(s)=118318
+B_total(14) = [8164,54604,93862,90468]  sum=247098  n(s)=128997
+staircase T(4) = 6388 vs PUB 6388 EXACT
+staircase T(5) = 25638 vs PUB 25638 EXACT
+staircase T(6) = 63162 vs PUB 63162 EXACT
+staircase T(7) = 130742 vs PUB 130742 EXACT
+staircase T(8) = 238744 vs PUB 238744 EXACT
+staircase T(9) = 422638 vs PUB 422638 EXACT
+staircase T(10) = 723432 vs PUB 723432 EXACT
+staircase T(11) = 1134610 vs PUB 1134610 EXACT
+staircase T(12) = 1694576 vs PUB 1694576 EXACT
+staircase T(13) = 2410828 vs PUB 2410828 EXACT
+staircase T(14) = 3366534 vs PUB 3366534 EXACT
+staircase T(15) = 4569338 vs PUB 4569338 EXACT
+recovered B_total(15) [scalar] = 348396
+round-trip T(16) = 6120538 vs PUB 6120538 EXACT
+recovered B_total(16) [scalar] = 347738
+round-trip T(17) = 8019476 vs PUB 8019476 EXACT
+recovered B_total(17) [scalar] = 468958
+round-trip T(18) = 10387372 vs PUB 10387372 EXACT
+recovered B_total(18) [scalar] = 552678
+round-trip T(19) = 13307946 vs PUB 13307946 EXACT
+recovered B_total(19) [scalar] = 644932
+round-trip T(20) = 16873452 vs PUB 16873452 EXACT
+recovered B_total(20) [scalar] = 623344
+round-trip T(21) = 21062302 vs PUB 21062302 EXACT
+recovered B_total(21) [scalar] = 954470
+round-trip T(22) = 26205622 vs PUB 26205622 EXACT
+recovered B_total(22) [scalar] = 798906
+round-trip T(23) = 32147848 vs PUB 32147848 EXACT
+recovered B_total(23) [scalar] = 957324
+round-trip T(24) = 39047398 vs PUB 39047398 EXACT
+recovered B_total(24) [scalar] = 1137560
+round-trip T(25) = 47084508 vs PUB 47084508 EXACT
+recovered B_total(25) [scalar] = 1183726
+round-trip T(26) = 56305344 vs PUB 56305344 EXACT
+predicted T(27) (needs B(26), unknown yet): partial s<=25 = 57508148 + 1*B_total(26)
+RECOVERY ALL CONSISTENT

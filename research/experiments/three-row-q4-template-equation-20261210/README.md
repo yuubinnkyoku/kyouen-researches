@@ -754,19 +754,6 @@
     実測 P(elig|odd) は s≈9 で 0.31 → s≈20 で 0.2306 と緩やかに
     減少・モデル R(s) は形状を再現するがレベルは約半分・ロック済み
     2R は一様に ~13% 超過。
-    (f) **c3 cond 列の条件付け確定（K2085 アメンド 13・機械検証）**:
-    gap2_analysis.js の twoOk は n ≢ 2 (mod 4) で t=3 類
-    n ≡ 4 (mod 8)（odd(n²+8) ≡ 3 (mod 8)・密度 1/8）を含む。
-    **per-class 決定論**: 他の q≡3(8) 指数が全て偶数 ∧ コファクター
-    ≡1(8)/不在 のもとで t=1 類は落とした素数 q の偶数指数を強制
-    （パリティロック）・t=3 類は奇数指数を強制（anti-lock）。
-    ゆえに出版 c3 cond 列は t=1 類シェアを読む: cond(3) =
-    4575/(4575+965) = 0.825812・14372/(14372+3034) = 0.825692
-    （≈5/6・類レート補正込み）・cond(11) = 4575/(4575+208) =
-    0.956513・14372/(14372+645) = 0.957049（oddOnly(11) は t3 類の
-    (v₃ 偶, v₁₁ 奇) コンビのみ）。c3cond_meaning.js が X=3·10⁴/10⁵
-    で出版列と小数 6 桁 EXACT 再現・detA/B/C/D 例外 0。パリティ
-    ロックの違反ではなく per-class 決定論の直接実演。
     エピステミック: (a)(b) は全称紙証明（(b) の等式は 2 X 値で有限
     完全列挙検証）・(c) は独立+ロックモデルの下で厳密（独立性は
     モデル仮定・ロックは定理）・(d)(e) は X ≤ 10⁶ の測定（DP 計算は
@@ -811,6 +798,37 @@
     保全・全 6 ダンプ違反 0 → 鏡映対称が類の全単射として構造的
     に確定）。
 
+34. **(2,3,3)/(3,3,3) 計数構造解明・B_total(s) s≤25 代数復元・
+    (2,2,3) span 2 完全列挙・m=36 拡張（K2104 アメンド 4・アメンド
+    47・2026-12-11）**: (a) **counter233.js**（構成上完備な直接全列挙・
+    ドライバー分岐なし）で (2,3,3) 族を計数: 出版 CLASS_COUNTS
+    （m=4..15）と 12 点完全一致・鏡映 T(2,3,3)=T(3,3,2) 全点成立・
+    perU = e.c/e.n は全クラスで整数（並進不変性の機械検証）・
+    クラス枚数 = m−span 全一致・階段再構成 12 点 EXACT。
+    **comp3 は m=4 から存在**（(2,2,3) の不可能性証明は 3 点行
+    1 つの前提に依存）し 211-free ユニオンは m=9 で 42.1% →
+    211 ドライバースキーマは (2,3,3) に根本的に不完全。
+    **B(s) 表 s≤14（per-key・per-comp・comp3 列を含む初の B 表）**
+    は m=4..15 全域で m 非依存・n(s) は s≤14 で単調増加。
+    (b) **B_total(s) 代数復元 s≤25**（増分恒等式・recover_
+    Btotal_233.js）: ラウンドトリップ T(16..26) 11 点 EXACT・
+    **T(27) 部分予測 = 57,508,148 + B_total(26)**。
+    (c) **counter333.js** で (3,3,3) を同型解析: 出版値（m=4..11）
+    8 点完全一致・**span 2 は唯一クラス（{0,1,2}³・B(2)=0,8,20,6）**
+    ・B(s) s≤10 直接 + 復元 s≤25（ラウンドトリップ T(12..26)
+    15 点 EXACT）・T(27) 部分予測 = 235,453,360 + B_total(26)。
+    m=33 実測（K2076）との残差は外挿とオーダー整合（緩い検証）。
+    (d) **span2_enum.js**: (2,2,3) 正規化 span 2 の 27 割り当ての
+    うち covering なしは **{0,2}/{0,1,2}/{0,2} のただ 1 つ**
+    （220 は列和 2 の {0,2}×{0,2} 3 本のみ・211 ゼロ・中央行の
+    列 1 を必ず漏らす）→ n(2)=26（9+8+9）と B(2) 族和 102 の
+    完全説明（m=3 実測一致）。
+    (e) **counter223_indep m=36**: T(36) = 4,248,998（comp3=0・
+    鏡映一致）・**B(35) = 28,096**（類 5,656）直接測定・増分恒等式
+    T(36)−T(35) = 355,035 = ΣB(2..35) EXACT・スパン表 s≤33 は
+    m=35 run と行バイト同一 → m 非依存性 s≤32 四重・s=33 三重・
+    contrib·m⁴ = 22,665.2（全域最小更新）・216·T/m³ = 19,671.3
+    （上昇加速）。
 ## ファイル
 
 - `scripts/profile_counter.js` — per-U 構造カウンター（VAL/DUMP 付）。
@@ -861,3 +879,1151 @@
   s(k) = hD[k] の O(1) 構成 + X1 で独立 O(K²) 解法と照合。
   V1/V2/V3 検証 + m=26..MMAX 軌跡 + ジャンプ点 + A/C 分解。
   SMAX/MMAX 環境変数・O(X log X)・K2076 アメンド 8）。
+- `output/tblock_trajectory.log` — 軌跡ログ m=26..2000（SMAX=4000）。
+- `output/tblock_trajectory_10k.log` — 軌跡ログ m=26..10000
+  （SMAX=11000・A/m²・C/m² 分解付き）。
+- `output/tblock_trajectory_1m.log` — 軌跡ログ m=26..1000000
+  （SMAX=10⁶・m=10⁶ で限界との差 0.04）。
+- `scripts/verify_q4_delta3_fast.js` — repo 出版版（verbatim・重い
+  δ₃ 検証器・m=31..35 実行用）。
+- `scripts/valdata.json` — m=4..30 出版 perProfile 抽出データ。
+- `output/counter_31_60.log` — 構造カウンター m=31..54（JSONL・
+  タイムアウトで m=54 まで・identities 付き）。
+- `output/counter_55_100.log` — 構造カウンター m=55..100（JSONL・
+  出版時点で実行中の部分を含む）。
+- `output/counter_77_79.log` — 構造カウンター m=77..79（JSONL・
+  C/f′/T(1,2,2)/T(2,1,2) 予測と全点一致・2026-12-10）。
+- `output/counter_93_100.log` — 構造カウンター m=93..100（JSONL・
+  同上・C(m) m=69..100・T(1,2,2) m=73..100・f′ m=77..100 の
+  ライブ検証を完結）。
+- `scripts/span100_check.js` — m=100/m=76 クラスダンプと曲面クラス表の
+  span 別照合・per-U 構造検証・出版総量の再構成（K2070/K2071 アメンド）。
+- `scripts/construct_check.js` — 曲面解 (K,W,u) からの (1,2,2)/(2,2,1)
+  クラス座標の直接構成とクラスキー全単射検証（K < u 解を含む）。
+- `output/classes_100.json` — m=100 per-クラス計数ダンプ（590 クラス・
+  span 76..99 の曲面予測の直接検証に使用）。
+- `output/span100_check.log` — span100_check.js + construct_check.js の
+  実行ログ（m=100 と m=76 交叉検証・ALL PASS）。
+- `output/counter_100_dump.log` — m=100 DUMP 実行のカウンターログ
+  （identities は出版値と全一致）。
+- `scripts/counter123.js` — (1,2,3) 構造カウンター（4 分岐完備
+  ドライバー・出版 perProfile m=7..26 全点一致・スパン表印刷・
+  DUMPCLASSES で per-クラス計数ダンプ・K2076 アメンド 9）。
+- `scripts/atomdump123.js` — (1,2,3) ユニオンの原子レベル検査
+  （有効 211・220・トリプルのヒストグラム・m ≤ 20 全 1588 ユニオン
+  で単一シグネチャ (2,1,1)）。
+- `scripts/comp0search.js` — comp0 の Diophantine 直接探索（(TX)
+  因数分解 (u−2b)(v−2b) = 2(b²+1)・x=1/x=2 とも |b| ≤ 3000 で
+  0 解・det4zero と 168 ケース一致）。
+- `output/counter123_val_26.log` — counter123.js m=7..26 検証ログ
+  （統合 20 点 + 6 perm キー 120 点・ALL PASS・スパン表印刷）。
+- `output/atomdump123_20.log` — 原子ヒストグラムログ（単一
+  シグネチャ "2,1,1,0100" × 1588）。
+- `output/comp0search_3000.log` — comp0 探索ログ（0 解）。
+- `scripts/syscheck123.js` — 3 系ディオファントス特徴付けの検証器
+  （forward: クラスダンプの 2 原子構造 + 系方程式 + Ω 弦和 + t 決定式・
+  converse: 系の整数解列挙との完全一致・PREDM=N でスパン表/T 予測・
+  CHECKM/CHECKT で counter ログと交差検証・K2076 アメンド 10）。
+- `output/classes123_26.json`・`output/classes123_61.json` —
+  (1,2,3) per-クラス計数ダンプ（40/56 クラス・syscheck123.js の
+  forward/converse 検証に使用）。
+- `output/syscheck123.log` — 検証ログ（両ダンプ forward ALL PASS・
+  converse EXACT MATCH・CROSS-CHECK PASS・m=100 予測・SIGNATURE
+  64/64・次期流入 102/123）。
+- `output/counter123_jumps.log` — スパン 47/51/54 流入の実証ログ
+  （m=47/48/52/55 単独実行・クラス数 40→44→48→56）。
+- `scripts/gen123.js` — 因数分解パラメトライゼーション列挙器
+  （--selfcheck: 判別式パスとの両方向一致検証・--cmp: ダンプとの
+  一致検証・--table B: 完備スパン表 ≤ B・K2076 アメンド 11）。
+
+- `scripts/analyze_223_calculus.js` — m=33 クラスダンプ（70,867
+  活動類）の幾何直接再計算・定理 A/K・補題 R・(k,v) センサス・
+  16 シグネチャ・comp0 集中・(0,3,6,0)/(0,2,6,0) AP 構造の全数
+  検証器（CLASSES 環境変数でダンプ切替可・K2105）。ダンプは
+  `MMIN=33 MMAX=33 DUMPCLASSES=../output/classes223_33.json node
+  counter223.js` で再生成。
+- `scripts/b33_trajectory.js` — B 表からの厳密軌跡 m=4..33
+  （contrib·m⁴・補正系列 216·T/m³・極値・単調性・comp0 スパン
+  質量・B(s)/s 奇偶統計・出版値全点照合）。
+- `scripts/binv_chain.js` — 6 点包含チェーン（m = 6⊂9⊂12⊂18⊂24⊂
+  33・per-instance comps c/(m−span) の一致・類集合固定・
+  n = m − span 全数）と鏡映類全単射（comp/n/span 保全）の
+  検証器（クラスダンプ 6 点は DUMPCLASSES で再生成）。
+- `scripts/b33_from_m34.js` — fast64 m=34 perProfile からの
+  B(33) per-comp 分解（階段差分）と増分恒等式
+  T(34) = T(33) + ΣB_key(s≤32) + B_key(33) の検証
+  （引数に fast64 m=34 結果ログを渡す）。
+- `output/analyze_223_calculus.log` — 全数検証ログ（70,867/70,867
+  EXACT・定理 A/K・補題 R 13,945/13,945・センサス・シグネチャ
+  質量・comp0 集中・非活動形状実例）。
+- `output/b33_trajectory.log` — 軌跡ログ（B(s) 表・m=4..33 軌跡
+  ・comp0 スパン質量・奇偶統計）。
+- `output/counter223_Binv_log.txt` — チェーン+鏡映ログ
+  （72,027 類比較 0 不一致・鏡映 OK 6 ダンプ）。
+- `output/b33_from_m34.log` — B(33) per-comp 分解ログ（ALL EXACT・
+  m=34 二重ソース化）。
+- `output/q4_delta3_fast64_34.log` — fast64 m=34 完走結果
+  （perProfile・uHisto・CHECKS 全 true・elapsed 3,711 秒）。
+
+- `scripts/counter233.js` — (2,3,3) 族の直接全列挙カウンター
+  （211 は VSET・220 は列和一致・被覆三つ組全列挙・comps[k] =
+  220 を k 個含む被覆三つ組数・perU 整数性・n = m−span・
+  階段・鏡映・m 非依存の全セルフチェック内蔵・K2104 アメンド 4）。
+- `scripts/counter333.js` — (3,3,3) の同型カウンター（K2104
+  アメンド 4）。
+- `scripts/comp3_check.js` — (2,3,3) における comp3 存在の直接
+  検証（m=4..9・例付き・(2,2,3) は m=4..7 でゼロのコントロール）。
+- `scripts/comp3_211free.js` — 211-free (2,3,3) ユニオンの割合
+  測定（m=4..9・m=9 で 42.1%）。
+- `scripts/span2_enum.js` — (2,2,3) 正規化 span 2 の 27 割り当て
+  完全列挙（唯一の covering なし = {0,2}/{0,1,2}/{0,2}・
+  B(2) 族和 102 の完全説明）。
+- `scripts/recover_Btotal_233.js` / `scripts/recover_Btotal_333.js` —
+  増分恒等式による B_total(s) の代数復元（s≤25・ラウンドトリップ
+  全点 EXACT・T(27) 部分予測）。
+- `output/counter233_m4_15.log` — (2,3,3) m=4..15 完走ログ
+  （PUB 12 点一致・B(s) 表 s≤14・階段再構成 12 点 PASS・
+  VALIDATION ALL PASS）。
+- `output/counter333_m4_11.log` — (3,3,3) m=4..11 完走ログ
+  （PUB 8 点一致・span 2 唯一クラス・VALIDATION ALL PASS）。
+- `output/comp3_check.log` / `output/comp3_211free.log` —
+  comp3 存在・211-free 割合の実行ログ。
+- `output/span2_enum.log` — 27 割り当ての covering 計数ログ
+  （総計 102 = B(2) 族和）。
+- `output/recover_Btotal_233.log` / `output/recover_Btotal_333.log` —
+  復元ログ（直接 B_total s≤14/s≤10・復元 s≤25・ラウンドトリップ
+  EXACT・T(27) 部分予測）。
+- `output/counter223_indep_m36.log` — (2,2,3) m=36 完走ログ
+  （T = 4,248,998・B(35) = 28,096・スパン表 s≤35・
+  VALIDATION ALL PASS）。
+
+- `scripts/fam123.js` — 8 族の定義と検証器（verify: k ≤ 100 で
+  両原子・弦和・t 決定式・非退化・スパン公式を BigInt で全検証・
+  exhaust B: 因数分解列挙との完全一致で疲労性を検証）。
+- `scripts/fampredict123.js` — 族帰属表と次期流入予測の生成。
+- `output/gen123_table_10000.log` — 完備スパン表 ≤ 10⁴（30 スパン・
+  152 クラス・T(10001) = 1368052・スパンごとの解）。
+- `output/gen123_table_30000.log` — 完備スパン表 ≤ 3·10⁴（36 スパン・
+  184 クラス・T(30001) = 4794508）。
+- `output/fampredict123.log` — 族帰属表（全 36 スパン）と
+  (30000, 10⁶] の予測流入。
+- `output/density_analysis.log` — D(X)・H(X) の X=10³..10⁷ ラダー
+  実行ログ（K2073・H/X → c = 0.2479734 の収束記録）。
+- `output/classes_30.json`, `classes_50.json`, `classes_54.json`,
+  `classes_76.json`, `classes_100.json` — per-クラス計数ダンプ
+  （γ 表・再構成の根拠。classes_76.json は span 54..75・
+  classes_100.json は span 76..99 の曲面予測の直接検証に使用）。
+- `output/heavy_31_35.log` — 重い δ₃ 検証器の実行ログ（出版時点で m=31 計算中・空のため同梱せず）。
+- `scripts/counter133.js` — (1,3,3) 構造カウンター（2 分岐完備
+  ドライバー・出版 perProfile m=4..26 + m=32 全点一致・スパン表
+  印刷・DUMPCLASSES で per-クラス計数ダンプ・K2081）。
+- `scripts/analyze133.py` — 階段恒等式（Δ²T = A(s)・
+  T(m) = Σ(m−s)A(s)）・contrib·m⁴ 厳密軌跡・(0,0,1)
+  シグネチャ分類の検証器（スパン表内蔵・ダンプ任意）。
+- `output/counter133_val.log` — (1,3,3) 検証ログ（m=4..38・
+  出版一致 24 点 + 内部整合・完備スパン表 s=2..37・perU
+  ヒストグラム付き）。
+- `output/span133_table.json` — 完備スパン表（s=2..37・
+  ncls/A(s)/perU ヒストグラム・K2081）。
+- `scripts/verify133struct.js` — perU 積構造の検証器
+  （T1: perU[2] = C(k,2)·v・T2: 剛性 ⟺ k=2,v=1 を全
+  104012 クラスで k・v を独立再計算して検証・(perU|k,v)
+  センサス・剛性 9 型×スパン表と 4 軌道一致性・
+  (0,6,4,0) 56 パターン分解（活性化表・鏡映対検証）・
+  (0,12,12,0) 定数性・K2082）。
+- `output/verify133struct.log` — 検証ログ（T1/T2 ALL
+  PASS・13 タプル (k,v) センサス・A_rigid 系列・56 パターン
+  活性化表・(0,12,12,0) 8 クラス/スパン）。
+- `scripts/verify3012.js` — 最大パターン (3,0|1,2)/(1,2|3,0)
+  の交叉一致族パラメトライゼーション検証器（V1: 族 vs
+  センサス全スパン一致・V2: 例外 = 8 Diophantus 解厳密一致・
+  V3: 24 候補方程式の a,b ∈ [−120,120] ブルートフォース
+  完備性・V4: N(s) 公式・K2083）。
+- `output/verify3012.log` — 検証ログ（ALL CHECKS PASS・
+  例外 8 点の内訳と perU (6,13,5,0)・総計 2136 = 2×1068）。
+- `scripts/verify3013.js` — K2083 パターン対のセンサス延長検証器
+  （スパン 38・39: V0 m=39/40 ダンプ間クロス整合・V1 族 vs
+  センサス集合等式・V2 例外 0・V3 N=64 と 32/32 分割・V4 階段
+  復元 T(39)/T(40) と新センサス点 A(38)/A(39)・K2086）。
+- `output/verify3013.log` — 検証ログ（ALL CHECKS PASS・
+  N(38)=N(39)=64・A(38)=12340・A(39)=13894・T(39)=3814454・
+  T(40)=4126930）。
+- `scripts/verify3014.js` — 第 2 位パターン (3,−2|3,−2) の完全
+  パラメトライゼーション検証器（V1: 族 vs センサス全スパン
+  一致・V2: 例外 = 4 Diophantus 解×配置の厳密一致・V4: 8 非指定
+  ペア方程式の t ∈ [−120,120] ブルートフォース完備性・V5:
+  N(s) 公式・K2086）。
+- `output/verify3014.log` — 検証ログ（ALL CHECKS PASS・例外
+  8 族員の内訳と perU (6,13,5,0)・総計 552/520）。
+- `scripts/verify3015.js` — 第 3 位パターン対 (3,18|7,8)/(7,8|3,18) の
+  完全パラメトライゼーション検証器（V1/V2: 族 vs センサス全スパン
+  一致・V4: 追加 211 Diophantus 解の a ∈ [−120,120] ブルートフォース
+  完備性・V5: N(s) 公式・V6: 族側公式延長スパン 40..80・K2087）。
+- `output/verify3015.log` — 検証ログ（ALL CHECKS PASS・例外 4 族員の
+  内訳と perU (6,13,5,0)・総計 1032/1028）。
+- `scripts/verify3016.js` — 第 4 位パターン対 (3,10|9,−8)/(9,−8|3,10) の
+  完全パラメトライゼーション検証器（V1/V2: 族 vs センサス全スパン一致・
+  V4: 追加 211 Diophantus 解の a ∈ [−120,120] ブルートフォース完備性・
+  V5: N(s) 公式・V6: 族側公式延長スパン 40..80・K2088）。
+- `output/verify3016.log` — 検証ログ（ALL CHECKS PASS・例外 4 族員の
+  内訳と perU (6,13,5,0)・総計 1000/996）。
+- `scripts/verify3017.js` — 最大未解決パターン対 (7,−10|9,−18)/
+  (9,−18|7,−10) の完全パラメトライゼーション検証器（V1/V2: 族 vs
+  センサス全スパン一致・V4: 追加 211 Diophantus 解の a ∈ [−120,120]
+  ブルートフォース完備性（解ゼロ）・V5: N(s) 公式・V6: 族側公式延長
+  スパン 40..80・K2089）。
+- `output/verify3017.log` — 検証ログ（ALL CHECKS PASS・例外 0・
+  総計 1000/1000）。
+- `scripts/verify3018.js` — 第 5 位パターン対 (11,26|3,54)/
+  (3,54|11,26) の完全パラメトライゼーション検証器（V1/V2: 族 vs
+  センサス全スパン一致・V4: 追加 211 の 96 方程式族の厳密線形
+  求解（全称・非除外解は a=55 と鏡像 a=−44 のみ）・V4b:
+  a ∈ [−120,120] ブルートフォース交叉検証・V5: N(s) 公式・
+  V6: 族側公式延長スパン 40..80・s=55 スポラディック
+  enrichment 4 クラス・K2092）。
+- `output/verify3018.log` — 検証ログ（ALL CHECKS PASS・例外 0
+  （スパン ≤ 39）・s=55 に 28 純粋 + 4 enriched・総計
+  920/920）。
+- `scripts/verify3019.js` — 第 6 位パターン対 (11,−28|15,−54)/
+  (15,−54|11,−28) の完全パラメトライゼーション検証器（V1/V2: 族 vs
+  センサス全スパン一致・V4: 追加 211 の 96 方程式族の一般 2 点線形
+  求解（全称・非除外解は a=1 と鏡像 a=10 のみ・スパン 15）・V4b:
+  a ∈ [−120,120] ブルートフォース交叉検査・V5: N(s) 公式・
+  V6: 族側公式延長スパン 40..80・K2093）。
+- `output/verify3019.log` — 検証ログ（ALL CHECKS PASS・s=15 は
+  108 純粋 + 4 enriched (perU (6,13,5,0))・総計 856/852）。
+
+- `scripts/boundary_analysis.js` — 境界関数 B(n)（= hD[n]）の
+  ヒストグラム構成と統計（平均/分散/自己相関 32 ラグ/ギャップ/
+  部分和極値）+ Z[√2] ノルムフィルタ (c) の検証（n ≤ 10⁵ 完備
+  試行除算・違反 0・恒等式 D(X) = ΣB を 3 点で照合）。
+- `scripts/branch_parity_analysis.js` — 4 分岐（O・E-odd(z偶)・
+  E-odd(z奇)・E-even）別ヒストグラムでパリティ定理を検証
+  （10⁷ 違反 0・総計 2479507）+ mod 18/72 の B>0 剰余類密度表。
+- `scripts/oscillation_sweep.js` — D/H/H̃ 三層誤差分解の掃引
+  （XBIG で範囲指定・GATE 5 項・幾何点列 + 連続点 3×16）。
+- `output/boundary_1e7.log` — SMAX=10⁷ 実行ログ（恒等式 3 点
+  PASS・B 値ヒストグラム・フィルタ違反 0・部分和極値）。
+- `output/branch_parity_1e7.log` — 分岐パリティ検証ログ
+  （4 分岐違反 0・密度表・mod 72 完全密度表）。
+- `output/osc_sweep_1e8.log` — XBIG=10⁸ 掃引ログ（GATE PASS・
+  E(10⁸) = +149.6・H̃−cX = O(1)・D−H 主体の誤差表）。
+- `scripts/branch_density_split.js` — E 分枝啓発和の d′ 偶奇
+  分割（H_dpod/H_dpeven・XBIG で X ラダー）と極限 c_odd・c/5 の
+  検証（10⁷ で差 6.9·10⁻⁸・2.0·10⁻⁷）。
+- `output/branch_density_split_1e7.log` — XBIG=10⁷ 実行ログ
+  （X=10³..10⁷ ラダー・H_dpod/H_dpeven/和の収束表）。
+- `scripts/mod72_infinite_families.js` — 25 クラス無限性の
+  6 二次族検証（恒等式 200 サンプル・周期一次性・1 周期完備
+  被覆・独立 B(n) 計数・ALL CHECKS PASS）。
+- `output/mod72_families.log` — 実行ログ（族表・クラス別 witness
+  表・メンバー (n, B) 表）。
+- `scripts/orbit_structure.js` — 解集合の ⟨ε²⟩ 類分解検証
+  （正準化縮約 1 ≤ |α| < ε²・類数 = A(n) = 2·Π(f+1) 公式・
+  窓定理 twoInBox = 0・swin = 2B 恒等式・B ≤ A・NMAX で X 設定）。
+- `scripts/orbit_density.js` — A(n) の篩因数分解計数
+  （Tonelli–Shanks・q ≡ 1,3(8) のみマーク・10⁶ まで O(X log log X)）
+  と ΣA ~ 4cX ラダー検証。
+- `scripts/box_sum_ladder.js` — B(n) の直接計数和ラダー
+  （ΣB ~ cX 検証・出版 D(20000) = 4949 と全一致）。
+- `output/orbit_structure_3000.log` — NMAX=3000 実行ログ
+  （formulaMismatch = 0・twoInBox = 0・swin = 2·box+2）。
+- `output/orbit_density_1e6.log` — XMAX=10⁶ ラダー
+  （ΣA/X = 0.991536 vs 4c = 0.9918938・比 0.99964）。
+- `output/box_sum_ladder_2e4.log` — XMAX=20000 ラダー
+  （ΣB/X = 0.247450 vs c = 0.2479734）。
+
+- `scripts/pell_j2_scan.js` — J₂（A=2 指数集合）の [0,JMAX] 完全
+  決定（Chebyshev-cyclotomic 分解 + Pollard-rho + 決定論的 MR・
+  LTE 冪恒等式検証・rank/flavor 全検査・K2085 アメンド 10）。
+- `output/pell_j2_scan_44.log` — J₂ [0,44] 実行ログ
+  （J₂ ∩ [0,44] = {0,2,4,12,24,30}・CHECKS 全 9 項目 0 違反）。
+- `scripts/gap2_parity_lock.js` — cofactor パリティロック検証器
+  （gap2_analysis.js と同一篩規約・t8/π(s) 追跡・s·q ≡ t8 (mod 8)
+  乗法チェック・(t, cof) 6 セル共同表決定論・Poisson パリティモデル
+  比較・K2085 アメンド 11）。
+- `output/gap2_parity_lock.log` — 実行ログ（X = 3·10⁴..10⁶・LOCK
+  違反 0・共同表決定論違反 0・クラス分割 50:50・joint
+  P(cof∧1(8))/X = 0.3129..0.3215・Poisson 過小評価の実測）。
+- `scripts/mask_alias_demo.js` — verify_q4_delta3_fast.js の
+  32 ビットシフト折り返しエイリアスの実証（m=32 対照 vs m=33
+  背反・d1 厳密分数比較・K2076 アメンド 12）。
+- `output/mask_alias_demo.log` — エイリアス実証ログ
+  （m=33: d1 = 264369/340736 vs 真値 15069/21296・1741 原子が
+  col 32 を含む・m=32 対照一致）。
+- `scripts/verify_q4_delta3_fast64.js` — verify_q4_delta3_fast.js
+  の 64 ビットマスクポート（lo/hi 2 語・m ≤ 64 で有効・
+  チェックポイント CKPT/CKPT_EVERY/RESUME・進捗 PROGRESS 出力）。
+- `output/fast64_regression.log` — fast64 回帰ログ
+  （m=4..12 は原本とバイト同一・m=13..18 は refd3 6 桁較正一致）。
+- `output/q4_delta3_fast64_33.log` — m=33 完走ログ
+  （fast64・2 独立 walk バイト一致・d1/d2/d3 厳密分数・
+  perProfile 23 セル・アメンド 8/9・K2081 予測照合 ALL EXACT・
+  主張 28・K2076 アメンド 13）。
+- `output/q4_delta3_fast64_33_ckpt.json` — m=33 final
+  checkpoint（W2[64]/W3[256]/uHisto[10]/counter/pairsP・
+  RESUME=1 後処理と独立検証の入力状態）。
+- `output/profile_counter_33.log` — 構造カウンター m=33 単独行
+  （(2,2,2)/(2,1,2)/(2,2,1)/(1,2,2) の t・comp が fast64 完走値
+  と EXACT → m=33 の (2,2,2)+(1,2,2) 族が三重検証・fp(33) =
+  1084・comp2_tpl/comp0_law/C = 214/T212_law/mirror すべて
+  成立・fp_law と T122_law は窓不安定で既知の不成立）。
+- `output/classes_33.json` — m=33 per-クラス計数ダンプ
+  （174 クラス・(2,2,2)+(1,2,2) 族）。
+- `scripts/counter223.js` — (2,2,3) 構造カウンター（3 分岐完備
+  ドライバー・comp3 ≡ 0 紙証明ヘッダ・出版値バリデーション
+  m=4..12 + 33・DUMPCLASSES で per-クラス計数ダンプ・
+  A_by_span 出力・K2104）。
+- `output/counter223_val_4_12.log` — m=4..12 検証ログ
+  （27 点・comp 4 成分まで出版重い検証器と全点 EXACT・
+  VALIDATION ALL PASS）。
+- `output/counter223_33.log` — m=33 run ログ（val.ok = true・
+  70,867 クラス・comp3_nonzero = 0・A_by_span s=2..32・
+  elapsed 430.8 秒・K2104）。
+- `output/counter223_B33.json` — m=33 B 表（s=2..32 の
+  per-key per-comp per-visit B(s) + span 別類数・恒等式
+  T_key(33) = Σ(33−s)·B_key(s) の 3 キー EXACT 再現に使用）。
+- `scripts/counter223_indep.js` — (2,2,3) 独立第 2 実装構造
+  カウンター（comp3 ≡ 0 の別証明 = sumA = sumB 場合分け・
+  3 分岐 A/B/C ドライバー・counter223.js とは別コード）。
+  m=4..26 出版値 23 点・m=4..18 fast64 回帰 comp 成分・
+  m=32 出版値・m=33 fast64 完走値とすべて EXACT → m=33 の
+  (2,2,3) 族が四重検証（主張 30・K2104 アメンド 1）。
+- `output/counter223_indep_val_26.log` — m=4..26 検証ログ
+  （23 点 EXACT・comp 4 成分まで・VALIDATION ALL PASS）。
+- `output/counter223_indep_m27_32.log` — m=27..32 拡張ログ
+  （T(2,2,3) = 1788823/1999086/2219371/2451544/2700543/
+  2967702・単一ソース値の独立再検証）。
+- `output/counter223_indep_m33.log` — m=33 run ログ
+  （T = 1068798/1116701/1068798・70,867 類・スパン表が
+  B33.json と全 s 一致・恒等式 3 キー EXACT）。
+- `output/counter223_indep_m34.log` — m=34 run ログ
+  （T = 1171632/1223760/1171632・族 3567024・B(33) = 26132
+  直接測定・スパン表 s ≤ 32 が m=33 とバイト同一・
+  階段再構成 T(27..34) 8 点 EXACT・主張 30）。
+- `output/counter223_indep_m35.log` — m=35 run ログ
+  （T = 1279290/1335383/1279290・族 3893963・B(34) = 14212
+  直接測定・スパン表 s ≤ 32 が m=33/34 と三重バイト同一・
+  階段再構成 T(27..35) 9 点 EXACT・主張 31・K2104 アメンド
+  2）。
+
+- `scripts/model5half.js` — サイズ条件付き DP モデル（指数パリティ
+  ロック込み・bin-wise 完全畳み込み・LOCKED/uncond/sizeFactor 出力）。
+- `scripts/band_profile.js` — 2-進条件付きバンド列挙（P(elig|odd)・
+  P(elig|8|n) を s = log odd(n²+8) バンド別に測定）。
+- `scripts/d3_meaning.js` — 適格条件の冗長性検証器（restEl = elig・
+  v₃ 分布・E[log q3part|elig] 再測定）。
+- `output/model5half.log` — 4 点 X=3·10⁴/10⁵/3·10⁵/10⁶ モデルログ
+  （LOCKED elig/X = 0.176221/0.166964/0.159238/0.151095・
+  measured/locked = 0.8654/0.8608/0.8586/0.8621・主張 32）。
+- `output/band_profile.log` — X=3·10⁴ バンドプロファイル（elig/X =
+  0.152500 は出版値と完全一致・主張 32）。
+- `output/d3_meaning.log` — X=3·10⁴・10⁵ 冗長性検証ログ
+  （restEl = elig: 4575=4575・14372=14372・主張 32）。
+
+## 再現手順
+
+```sh
+node scripts/profile_counter.js            # MMIN=4 MMAX=30 VAL=1 で出版値検証
+MMIN=31 MMAX=54 node scripts/profile_counter.js       # 拡張
+MMIN=55 MMAX=100 node scripts/profile_counter.js      # 予測照合
+MMIN=54 MMAX=54 DUMP=1 node scripts/profile_counter.js # クラスダンプ
+node scripts/coef_extract.js               # γ 表の m 独立性
+node scripts/gamma_reconstruct.js          # m=31..54 再構成 ALL PASS
+node scripts/template_equation2.js         # 方程式・密度・C(m) 予測
+node scripts/atom_arithmetic.js            # 211 閉形式 81846 ケース
+node scripts/comp3_closed.js               # comp3 閉形式 m=4..30
+node scripts/reform_check.js               # x^2+y^2+4=u^2 全単射
+node scripts/surface_unify.js               # 曲面統一（クラス表+T122）
+node scripts/growth_analysis.js            # N(X)・T122/m^2 成長則
+node scripts/fprime_surface.js            # f′ 族の型分解（130 クラス）
+node scripts/fprime_enumerate2.js       # f′(m) 予測と fp 全点照合
+XS=1000,20000,100000,1000000,10000000 node scripts/density_analysis.js # 密度定数（K2073）
+XS=1000,100000,10000000 node scripts/density_analysis2.js # f′ 族密度（K2074）
+TABLE=1000000 node scripts/density_analysis2.js          # span 表+f′ 収束系列
+XS=1000,20000,100000,1000000,10000000 node scripts/density_analysis3.js # (1,2,2) 族密度（K2075）
+TABLE=1000000 node scripts/density_analysis3.js          # span 表+T 収束系列
+SMAX=4000 MMAX=2000 node scripts/tblock_trajectory.js   # contrib*m^3 軌跡（K2076 T6g）
+SMAX=11000 MMAX=10000 node scripts/tblock_trajectory.js  # 拡張軌跡 m=10^4
+SMAX=1000000 MMAX=1000000 node scripts/tblock_trajectory.js # 拡張軌跡 m=10^6
+MMIN=100 MMAX=100 DUMP=1 node scripts/profile_counter.js # m=100 クラスダンプ
+node scripts/span100_check.js output/classes_100.json 100  # 全スパン表 <=99 照合
+node scripts/construct_check.js output/classes_100.json 100 # 構成全単射
+python3 scripts/ie_tier_analysis.py            # IE 階層ブッキング検証（K2076）
+MMIN=31 MMAX=32 node scripts/verify_q4_delta3_fast.js # 重い δ₃（m=31..32 のみ有効・m ≥ 33 はアメンド 39 で無効）
+MMIN=33 MMAX=35 node scripts/verify_q4_delta3_fast64.js # 重い δ₃ 64 ビット版（m ≥ 33 は必ずこちら・CKPT 付き）
+MMIN=33 MMAX=33 CKPT=ckpt33 CKPT_EVERY=27 node scripts/verify_q4_delta3_fast64.js # m=33 完走例（CKPT=dir・中断時 RESUME=1 で再開・主張 28）
+MMIN=7 MMAX=26 node scripts/counter123.js        # (1,2,3) 検証（出版値・K2076 T6h）
+MMAX=20 node scripts/atomdump123.js              # (1,2,3) 原子ヒストグラム
+BMAX=3000 node scripts/comp0search.js             # comp0 Diophantine 探索
+MMIN=7 MMAX=26 DUMPCLASSES=output/classes123_26.json node scripts/counter123.js  # (1,2,3) クラスダンプ (m<=26)
+MMIN=61 MMAX=61 DUMPCLASSES=output/classes123_61.json node scripts/counter123.js  # m=61 クラスダンプ
+CHECKM=26 node scripts/syscheck123.js output/classes123_26.json  # 3 系特徴付け forward+converse（CHECKT は syscheck123.log）
+CHECKM=61 node scripts/syscheck123.js output/classes123_61.json  # 同上 (m=61)
+PREDM=100 node scripts/syscheck123.js              # スパン表 <=99・T(100) 予測・次期流入
+node scripts/gen123.js --selfcheck 130           # 因数分解 vs 判別式パス一致
+node scripts/gen123.js --cmp output/classes123_61.json  # 因数分解パス vs ダンプ
+node scripts/gen123.js --table 30000             # 完備スパン表 <=30000
+node scripts/fam123.js verify                    # 8 族 k<=100 全検証
+node scripts/fam123.js exhaust 30000             # 疲労性: 8 族 vs 因数分解列挙
+node scripts/fampredict123.js                    # 族帰属表・次期流入予測
+MMIN=4 MMAX=26 node scripts/counter133.js        # (1,3,3) 検証（出版値・K2081）
+MMIN=4 MMAX=32 DUMPCLASSES=output/classes133_32.json node scripts/counter133.js  # (1,3,3) m<=32 クラスダンプ（~4 分）
+MMIN=36 MMAX=38 DUMPCLASSES=output/classes133_38ext.json node scripts/counter133.js  # スパン表 s<=37（~4.5 分）
+python3 scripts/analyze133.py                    # 階段恒等式・contrib·m⁴ 軌跡
+python3 scripts/analyze133.py output/classes133_38ext.json  # + (0,0,1) シグネチャ分類
+node scripts/verify133struct.js output/classes133_38ext.json  # perU 積構造・パターン分解（K2082）
+node scripts/verify3012.js output/classes133_38ext.json  # 交叉一致族の完全検証・N(s) 公式（K2083）
+MMIN=39 MMAX=39 DUMPCLASSES=output/classes133_39.json node scripts/counter133.js  # スパン表 s<=38（~1.5 分）
+MMIN=40 MMAX=40 DUMPCLASSES=output/classes133_40.json node scripts/counter133.js  # スパン表 s<=39（~2 分）
+node scripts/verify3013.js output/classes133_39.json output/classes133_40.json  # K2083 パターンのスパン 38・39 延長
+node scripts/verify3014.js output/classes133_39.json output/classes133_40.json  # (3,-2|3,-2) 完全検証・N(s) 公式（K2086）
+node scripts/verify3015.js output/classes133_39.json output/classes133_40.json  # (3,18|7,8)/(7,8|3,18) 完全検証・N(s) 公式（K2087）
+node scripts/verify3016.js output/classes133_39.json output/classes133_40.json  # (3,10|9,-8)/(9,-8|3,10) 完全検証・N(s) 公式（K2088）
+node scripts/verify3017.js output/classes133_39.json output/classes133_40.json  # (7,-10|9,-18)/(9,-18|7,-10) 完全検証・N(s) 公式（K2089）
+SMAX=20000 node scripts/boundary_analysis.js    # 境界関数 B(n) 小規模（恒等式 PASS）
+SMAX=10000000 node scripts/boundary_analysis.js # 境界関数 10⁷（~1 分）
+SMAX=10000000 node scripts/branch_parity_analysis.js # 分岐パリティ + mod 72 密度（~1 分）
+XBIG=100000000 node --max-old-space-size=2560 scripts/oscillation_sweep.js # 10⁸ 誤差分解掃引（~10 分）
+node scripts/gap2_parity_lock.js               # cofactor パリティロック（~3 秒）
+XBIG=10000000 node scripts/branch_density_split.js # 分岐密度分割 H 和の極限検証（~1 分）
+node scripts/mod72_infinite_families.js            # 25 クラス無限性 6 二次族の検証（数秒）
+NMAX=3000 node scripts/orbit_structure.js          # 軌道類分解・窓定理・swin=2B（~2 分）
+XMAX=1000000 node scripts/orbit_density.js         # A(n) 篩計数 ΣA~4cX ラダー（~1 分）
+XMAX=20000 node scripts/box_sum_ladder.js          # ΣB~cX 直接ラダー（~1 分）
+NMAX=20000 XMAX=1000000 QMAX=500 YMAX=1000000000 node scripts/pell_structure.js # Pell構造・適格分解 A=2τ(m)・Euler積 P（~2 分）
+node scripts/euler_limit_theorem.js        # Euler積閉形式定理 P(∞)=(2/π)L(1,χ₈) の機械検証（~30 秒）
+JMAX=44 node scripts/pell_j2_scan.js             # J₂ [0,44] 完全決定（~40 秒）
+node scripts/mask_alias_demo.js                  # m=33 エイリアス実証（~1 分）
+MMIN=4 MMAX=12 node scripts/verify_q4_delta3_fast64.js # fast64 回帰（原本とバイト同一）
+```
+
+## エピステミック状態
+
+- 構造カウンター: m=4..30 で出版 perProfile と全一致（ALL PASS）、
+  m=31..100 は方程式予測（C(m)・T(1,2,2)・f′）と全点一致
+  （m=77..79・93..100 は 2026-12-10 の counter_77_79.log・
+  counter_93_100.log で完結・80..92 はセッションログ追記 6）。
+- 方程式 ⟺ テンプレート: k≤53 ダンプ一致、k≤200 per-U 直接検証、
+  C(m) 予測 m=55..68 一致。k>200 は予測。
+- 曲面統一: (1,2,2) クラス表 span≤53 ダンプ一致・T(1,2,2) は
+  m=31..100 全点一致（2026-12-10 にライブ照合完了・予測は解消）。
+- γ 表: m=30/50/54 検証済み。span>53 は未観測。
+- 解密度（K2073）: D(X)/X → c = 5·asinh(1)/(4√2π) ≈ 0.2479734 は
+  予想+強い数値検証（H(10⁷)/X = 0.247974・D(10⁷)/X = 0.247951。
+  全単射・Euler 積留数・窓積分は厳密）。C(m) ~ cm²・
+  T(2,1,2) ~ 4.95947m² はこの予想の帰結。旧経験則 0.2475・4.95
+  は中間スケールの値。~~N(X) ~ 1.05X・T122/m² → 5.2 は引き続き
+  経験則（未解決）~~（→ K2075 で解決: β ≈ 1.0475・5β ≈ 5.2377）。
+- f′ 族密度（K2074）: α_M = 5·ln2/π ≈ 1.1031780（Type M クラス
+  密度）・α_O = 25·ln2/(8π) ≈ 0.6894863（Type O 解密度）・
+  f′/m² → 45·ln2/(8π) ≈ 1.2410753 は予想+強い数値検証
+  （H_M(10⁷)/X = 1.103179・H_O(10⁷)/X = 0.689486 が解析定数と
+  10⁻⁶ 一致・N/X は ±10⁻⁴ 振動収束・f′(10⁶)/m² = 1.241046・
+  分岐比 A/B = 2/3 = C_odd/C_all）。span 簡約・窓導出・窓積分・
+  Euler 積留数は厳密。構造カウンター m=80..86 はライブ照合済み
+  （9 チェック全点 PASS・m=87..100 は実行中）。
+- (1,2,2) 族密度（K2075）: β = (5/(2π))(asinh(1)/√2+ln2) ≈
+  1.0475359・T(1,2,2)/m² → 5β ≈ 5.2376794 は予想+強い数値検証
+  （H_N(10⁷)/X = 1.047535 が解析定数と 10⁻⁶ 一致・N/X は
+  ±10⁻⁴ 振動収束・窓積分 ln2/2 は θ 形数値積分で 9 桁一致・
+  T(10⁶)/m² = 5.237522）。span 分解 N = 2B′+2D+P・窓導出・
+  窓積分・Euler 積留数は厳密。IE 第 2 階層 16.6759 は 3 予想
+  （c・f′・β）の合成で経験則成分ゼロ。構造カウンターは
+  m=80..92 までライブ照合（m=93..100 実行中）。
+- IE 階層ブッキング（K2076・同セッションアメンド済み）:
+  weight-assembly 恒等式・定理 A/B は m=4..26 全点で厳密機械検証
+  （Fraction 演算・出版 δ₃ の全桁再構成）。出版チェーンの重み・
+  階層の誤りを訂正: K2071 の t ブロック重み 216/m⁶ は
+  108/(m³(m−1)²)) の取り違え（寄与は Θ(m⁻³)）・K2074/K2075 の
+  「IE 第 2 階層定数 16.6759」は m⁻³（t ブロック 1666.96）と
+  m⁻⁴（f′+394c = 21371.6）の混屬。訂正後
+  δ₃ = 13.5/m² + [1667+18(+未解決 ~0..350)]/m³ +
+  [21372+~59200..65100+~90]/m⁴ + O(m⁻⁵) → δ₃·m³ 転反点
+  m* ≈ 77-82（K2068 の 45-55 から更新・予測）。アメンド:
+  (1,2,3) は m⁻⁵ でなく m⁻⁴ スケール ~90/m⁴（増分のスパン階段
+  16→20→24→36→40・ただし m=32 で contrib·m⁴ が下降に転換し
+  究極階層はスパン流入依存で未確定）。アメンド 5（m=32 拡張・
+  重い検証器 perProfile・C1x/C2x 厳密 PASS）: t ブロック (1,2,2)
+  の contrib·m³ は 1479 に安定化 → m⁻³ 階層を確認。アメンド 6
+  （T6e コリジェンダム + T6f 精密化）: 確認されたのは階層のみで
+  定数は 1480 スケール（T/(m−1)² = 13.7・密度予想 15.43 の 11% 下）。
+  1667 への収束自体は K2075 のスパン公式検証（T/m² が 10⁶ で
+  限界と 1.6·10⁻⁴）で確立済みで、m=32 の 1480 は有限サイズ効果・
+  1666.96 のブッキングは K2075 と同強度で維持。スパン階段計数の多項式
+  フィットは窓不安定（主係数が窓縮小で 15.40→2.46 に漂流）・
+  頑健なのは階層指標のみ。大クラスの m⁻³ 成分は m ≤ 32 では
+  識別不能（~0..350 は上界・(2,3,3) の deg-5 フィットは lead≈0
+  を好み純 m⁻⁴ への弱い証拠）。大クラスの m⁻³ 推定は全て下へ
+  ドリフト（計数側 a も 20-60% 下落）。κ₄ は 80000-91000（窓依存）。
+  階層分類・フィットは m≤32 の経験則。アメンド 8（T6g・
+  tblock_trajectory.js）: contrib·m³ = 2160(A+C)/(m−1)² の厳密軌跡
+  （V1/V2/V3 ALL PASS・m=26/32 は出版値 1486/1479 と一致）:
+  m=26..10⁶ で 1486.080(26) → 1478.672(33) → 1483.636(34・
+  スパン 33 流入で上昇転換・次課題 3 は YES) → 1562.975(100) →
+  1664.315(10⁴) → 1666.921(10⁶)・限界 1666.9614 との差 0.04 @10⁶。
+  A/m² → β/2・C/m² → c で密度ブッキング 2160(β/2+c) = 1666.96 と
+  一致・m ≤ 10⁴ では C 側（テンプレート族）の相対ギャップが一貫して
+  大きい。m ≤ 100 はスパン表 ≤99 経由の厳密値（スパン表は
+  T(1,2,2)(77..100) のライブ一致で推移的に機械検証済み）・
+  100 < m ≤ 10⁶ は曲面特徴付け条件付き。
+  クラスダンプ検証（同日第 2 セッション）: m=76（432）と m=100（590）
+  で全スパン表 ≤ m−1 が曲面予測と完全一致（span100_check.js・
+  0 不一致）・(1,2,2) クラスは構成全単射でクラスキー単位まで機械
+  検証済み（construct_check.js・102↔102・K < u 解を含む）。全 m での
+  全単射は紙証明レベル（per-U 補題の整備は次課題）。
+- アメンド 9（T6h・counter123.js）: (1,2,3) の comp1 厳密性は紙証明
+  レベルの全称証明（行割当・行高さ・実数列非依存・K2076 アメンド 9 に
+  スキーマ）で、結論は m=7..26 全列挙（出版 perProfile 全点一致・
+  comp2/comp3 ≡ 0）と comp0 Diophantine 探索（|b| ≤ 3000・0 解）で
+  機械確認。per-U トリプル数 = 1 は m ≤ 20 直接 + m ≤ 26 クラス一貫の
+  機械検証（全称主張せず・m ≤ 100 拡張実行中）。T(1,2,3)(m) =
+  Σn(s)(m−s) はこの機械検証範囲で厳密。
+- アメンド 10（T6i・syscheck123.js）: 3 系特徴付けの導出は代数
+  （type-X 円方程式の c = 0 正規化）で、「系の解 ⟹ トリプル持ち
+  クラス」は無条件。「クラス ⟹ 系の解」は 2 原子アンザッツに依存し
+  m ≤ 61 で両方向機械検証（forward ALL PASS・converse EXACT MATCH・
+  per-key T(26)/T(61) CROSS-CHECK PASS・全称主張しない）。
+  スパン 87/99/102/123 と T(1,2,3)(100) = 4292 は予測（R = 130 列挙・
+  SIGNATURE 64/64・m = 100 実行完了後に直接検証・2026-12-10 の
+  環境リセットで m ≈ 72 までの実行が消失し同日再開）。
+- アメンド 11（T6j・gen123.js / fam123.js）: 因数分解パラメトライゼー
+  ションは無条件の代数。8 族がクラスの無限族であることは機械支援
+  証明（各恒等式は高々 3 基底の指数多項式 = 次数 ≤ 3 の線形漸化式
+  なので 4 連続 k の検証が全 k を含意・k ≤ 100 を BigInt で検証）。
+  「8 族 + スポラディックですべて」の疲労性はスパン ≤ 3·10⁴ の
+  全列挙との一致のみ（2 列挙パスは独立だがアンザッツ条件下・
+  予想として扱う）。30000 超の流入は予測。
+- アメンド 18（K2081・counter133.js / analyze133.py）: (1,3,3)
+  ドライバー完備性（有効 211 を含む全ユニオンの訪問・min-key
+  正準訪問でちょうど 1 回計上）は counter123.js と同一スキーマの
+  紙証明レベル議論 + 出版値一致（m=4..26 + 32 の 24 点）・
+  類数恒等（m − span・全 104012 クラス）・階段再構成（全 m）に
+  よる機械確認。comp3 不可能性は全称証明（紙・220 の行構造）+
+  全 m 機械検証。準多項式否定は m=4..26 の有限厳密結果
+  （高次数・長周期への外挿は構造的証拠どまり）。m=27..31・
+  33..38 の T 値は単一ソース（内部整合のみ・重い検証器
+  m=33..35 との交叉検証は次課題）。A(s) = Θ(s)・contrib·m⁴
+  収束 ~8130・κ₄((1,3,3)) ≈ 0 は m ≤ 38 の経験則で全称主張
+  しない。(0,0,1) シグネチャ分類は記述的（スパン 37 のみ
+  機械集計・族パラメータ化は次課題）。
+- アメンド 19（K2082・verify133struct.js）: T1（perU[2] =
+  C(k,2)·v・perU[3] = 0）と T2（剛性 ⟺ k=2,v=1）は全称定理
+  （紙証明スキーマは claim 19・機械検証は全 104012 クラス
+  0 失敗・k,v はダンプから独立再計算）。センサス・56 パターン
+  分解・活性化表はスパン ≤ 37 の有限事実で、「パターンあたり
+  スパン定数個」は観察則（全称主張しない・欠落 12/14/8 の
+  原因と定数性の証明は次課題）。(0,12,12,0) の陽な族は
+  s=3..37 で機械検証・全 s では予想。奇偶振動の ~86%
+  帰属は s ≤ 37 の分解に基づく記述。クラスダンプ（12.9MB）
+  は同梱せず DUMPCLASSES で再生成可能。
+- アメンド 20（K2083・verify3012.js）: 定理 A（交叉一致強制）
+  は全称紙証明（円方程式の根の和・積の直接計算・6 配置の
+  完全場合分け・2 配置は整数ヒットなし）。定理 B の計数は
+  「族の外にパターンクラスなし」（定理 A）+「族内で
+  perU (0,6,4,0) ⟺ 追加 211 なし」（24 候補方程式の完備な
+  整数求解・線形候補 0 解は直接計算・x=b/x=a 候補は
+  |a−b| ∈ {1,2} による因数分解で全整数解が 8 点と確定）
+  で全称。機械検証はスパン ≤ 37 のセンサス等式（センサス
+  完備性は m=38 DUMPCLASSES に依存・K2081 アメンド 18 と
+  同一条件）と Diophantus ブルートフォース |a|,|b| ≤ 120
+  （紙の因数分解求解と一致）。s > 37 のセンサス照合は
+  未実施（族側は全称・センサス側の独立確認は m ≥ 39 ダンプ
+  延長で可能）。追加 211 族員の perU (6,13,5,0) への
+  移動はスパン ≤ 37 で機械確認。
+
+- アメンド 21（K2085・boundary_analysis.js / branch_parity_analysis.js /
+  oscillation_sweep.js）: 分岐パリティ定理と支持集合必要条件
+  (a)(b)(c) は全称紙証明（K2085 §3・mod 4 / v₂ / 惰性素数ノルム
+  論法）+ 10⁷ 機械検証（4 分岐違反 0・(c) は n ≤ 10⁵ で違反 0・
+  試行除算は 10⁵ で完備: n²+8 ≤ 10¹⁰+8 の残り余因子は 1 か素数）。
+  mod 72 支持集合の ⊆ 方向は証明済み・⊇ 方向（25 クラスすべてが
+  無限に B>0 を持つ）は 10⁷ までの有限観測で全称主張しない。
+  H̃−cX = O(1) は 10⁸ までの単一実装の観測で、√X 相殺の理論的
+  根拠は K2073 の Mellin 解析（紙レベル）。D−H ~ X^{0.4±0.1} は
+  経験則（X^{1/4} 円問題型と X^{1/2}/log ランダムウォーク型の
+  区別には 10⁹+ か分散解析が必要）。分岐密度 dp-odd = c_odd・
+  dp-even = c/5・偶数 n 平均 = c_odd は予想（10⁷ で 7.6e-6・
+  1.3e-6・1.4e-6 の一致・有限サイズ誤差のオーダー内）。B 値
+  ヒストグラムの 2 冪支配は観測（閉形式は次課題）。11×11 空盤は
+  UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
+  check.py/build.py 未実行（repo checkout なし・慣例開示）・
+  パソコン到達不可（scheduled task 実行）。
+- アメンド 22（K2086・verify3014.js / verify3013.js）: 定理 A′
+  （同列一致強制）は全称紙証明（prod=−2 の根解析・G1 幾何の
+  判別式 −15・シフト案例の c 交差空集合・k=2 の共通和解析）。
+  定理 B′ の計数は「族の外にパターンクラスなし」（定理 A′）+
+  「族内で perU (0,6,4,0) ⟺ 追加 211 なし」（8 非指定ペア ×
+  3 候補列 × 2 c の hit 方程式がすべて t について線形で完備
+  求解され整数解は 4 本のみ）で全称。機械検証のセンサス等式は
+  スパン ≤ 39（m=39/40 の単一 m 完備 DUMPCLASSES ダンプ・
+  counter133.js が全クラスでクラス数恒等式 n = m − span を
+  検証・m=26 階段復元 PASS・2 実行間クロス整合 PASS）。
+  Diophantus ブルートフォースは |t| ≤ 120（紙の線形求解と
+  一致・範囲外の解は線形性で排除）。A(38)/A(39)/T(39)/T(40)
+  は新センサス点（単一ソース・内部恒等式検証込み・出版重い
+  検証器との照合は次課題）。11×11 空盤は UNKNOWN・verdicts
+  不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py
+  未実行（repo checkout なし・慣例開示）・パソコン到達不可
+  （scheduled task 実行）。
+
+- アメンド 23（K2085 アメンド 1・branch_density_split.js）: 分岐
+  密度定理（H_dpod/X → c_odd・H_dpeven/X → c/5）は K2073 §2.4-2.5
+  と同一の Wiener–Ikehara 枠組みによる紙証明（鍵: ρ(2m) = ρ₁(m)
+  の奇リフト 1 対 1・窓長は δ = d′/X の同一関数・閉包
+  δ* = (√2−1)/4 は偶奇共通・Σ_{m≤Y, m奇} ρ₁(m) ~ Y/π・d′ = 2m 側
+  は格子密度半分で係数 1/2）。c 定数（K2073）と同じエピステミック
+  レベル: 全単射・Euler 積留数・窓積分は厳密・Tauberian 帰結は
+  標準的。数値は 10⁷ で差 6.9·10⁻⁸（dpod）・2.0·10⁻⁷（dpeven）。
+  D レベルの帰結（2:1:1:1 質量比・偶数 n 平均 → c_odd・奇数 n
+  平均 → 8c/5 = 0.3967575105）は K2073 の均衡分布予想
+  （D−H = o(X)）を分岐別に仮定した条件付き（10⁷ で相対ずれ
+  ≤ 0.4%・偶数 n 平均は差 1.4·10⁻⁶）。主張 21 初版の
+  「√2·asinh(1)/π ≈ 0.3967800・差 6.7·10⁻⁵」は数値誤記
+  （正: 0.3967575105・4.4·10⁻⁵）。11×11 空盤は UNKNOWN・verdicts
+  不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py
+  未実行（repo checkout なし・慣例開示）・パソコン到達不可
+  （scheduled task 実行）。
+
+- アメンド 24（K2085 アメンド 2・mod72_infinite_families.js）: 25
+  クラス無限性定理は全称定理。構成補題（O 分岐: 奇 d・r² ≡ −4
+  (mod d)・y = r+dt・e = (y²+4)/d・x = (e−d)/2・u = (e+d)/2・
+  ed = y²+4 の代数恒等式。E-odd 分岐: d′e′ = z²+1 で同型）は紙
+  証明。周期性 n(s+Q) ≡ n(s) (mod 72) は差が s の一次式ゆえ
+  3 点機械確認で完備（O1: Q=72・O5/O13/O17: Q=36・E1/E5: Q=18）。
+  被覆は各族 1 周期の有限完備列挙（和集合 25・余分 0・欠落 0）。
+  x > y は x−y の頂点が s₀ 未満 + s₀ での正性で全 s ≥ s₀。
+  恒等式は 200 サンプル/族で機械確認（手計算 2 誤りを捕捉）・
+  独立実装の直接 B(n) 計数で最初の 3 メンバーを確認。これにより
+  アメンド 21 の「⊇ 方向は有限観測で全称主張しない」の留保は
+  解除（クラス内密度 0.29〜0.39 は観測値のまま）。11×11 空盤は
+  UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
+  check.py/build.py 未実行（repo checkout なし・慣例開示）・
+  パソコン到達不可（scheduled task 実行）。
+
+- アメンド 25（K2087・verify3015.js）: 主張 23 を追加。第 3 位パターン対
+  (3,18|7,8)/(7,8|3,18)（各 482 クラス・f=8）の完全パラメトライゼーション。
+  定理 A″（全称紙証明）: prod=18 ペア (p,p+3) は c ∈ {p+6,p−3}・ヒットは
+  G2-B のみ（判別式 49 → 列 {p−2,p+5}）→ A 行は外側。prod=8 ペア
+  (p′,p′+7) は c ∈ {p′+8,p′−1}・ヒットは G2-A のみ（判別式 9 → 列
+  {p′+2,p′+5}）→ B 行は中央。c 交差解析で p′ = p−2 強制 → rows =
+  {p,p+3,a}/{p−2,p+5,b}/{c}・c ∈ {p+6,p−3}・|a−b| ∈ {2,5}。定理 B″:
+  N(s) = 0 (s≤7)・64 (s=8)・28 (s=9)・24 (s=10)・28 (s=11,12,13)・
+  32 (s≥14, s≠17)・28 (s=17)。追加 211 Diophantus 解はちょうど 2 本
+  （(p+15,p+13,p+6) と (p−12,p−10,p−3)）× 2 y 配置 = 4 クラス @
+  スパン 17・perU (6,13,5,0)・n211=5。機械検証 ALL CHECKS PASS
+  （V1/V2 センサス一致 3..39・総計 1032 = 1028 + 4・3..37 は 964 =
+  2×482 = K2082 センサス・V4 ブルートフォース完備・V5 公式・V6 族側
+  延長 40..80 全て 32・総計 1312）。上位 3 パターンの A(s) 寄与が
+  すべてスパン定数（640・160・320/スパン）で奇偶振動に非寄与・
+  K2082 の f ≥ 21 スパイク帰属を強化。11×11 空盤は UNKNOWN・
+  verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/
+  build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可
+  （scheduled task 実行）。
+
+- アメンド 26（K2088・verify3016.js）: 主張 24 を追加。第 4 位パターン対
+  (3,10|9,−8)/(9,−8|3,10)（各 466 クラス・f=9）の完全パラメトライゼー
+  ション。定理 A‴（全称紙証明）: c 行中央（G1）強制（G2 は prod=10
+  ヒット方程式が判別式 33・−39 で不可能）・G1 ヒット方程式
+  (x−u)(x−v)=2(c−u)(c−v)−2・p′=p−3 強制 → rows
+  {p,p+3,a}/{c}/{p−3,p+6,b}・c ∈ {p−2,p+5}・a−b ∈ {±3,±6}。
+  定理 B‴: N(s) = 0 (s≤8)・64 (s=9)・32 (s≥10, s≠12,15,21)・16 (s=12)・
+  24 (s=15)・28 (s=21)。減少機構の判別: スパン 12・15 は族縮小（退化位置
+  b ∈ {p−3,p+6} が窓端枝と重複・fam が 16・24 に縮小）・スパン 21 のみ
+  追加 211（Diophantus 解 2 本 × 2 y 配置 = 4 クラス・perU (6,13,5,0)）。
+  機械検証 ALL CHECKS PASS（V1/V2 センサス一致 3..39・総計 1000 =
+  996 + 4・3..37 は 932 = 2×466 = K2082 センサス・V4 ブルートフォース
+  完備（全方程式が a 線形・係数消失案例は空）・V5 公式・V6 族側延長
+  40..80 全て 32・総計 1312）。上位 4 パターンの A(s) 寄与がすべて
+  スパン定数（640・160・320・320/スパン）で奇偶振動に非寄与・K2082 の
+  f ≥ 21 スパイク帰属を継続強化。11×11 空盤は UNKNOWN・verdicts
+  不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行
+  （repo checkout なし・慣例開示）・パソコン到達不可（scheduled task
+  実行）。
+
+- アメンド 27（K2089・verify3017.js）: 主張 25 を追加。最大未解決
+  パターン対 (7,−10|9,−18)/(9,−18|7,−10)（各 468 クラス・f=9・
+  tot 936）の完全パラメトライゼーション。定理 A⁗（全称紙証明）:
+  混合幾何（prod=−10 ペアは中央行 G2-A・prod=−18 ペアは外側行
+  G2-B・c 行は外側）がペアごとの判別式（−39/33・−71/145）で
+  強制され p′=p−1 で相互ヒット一致。rows
+  {p−1,p+8,a}/{p,p+7,m}/{c}・c ∈ {p+2,p+5}・a−m ∈ {±1,±8}。
+  定理 B⁗: N(s) = 0 (s≤8)・64 (s=9)・24 (s=10,16,17)・
+  32（その他）。例外クラスゼロ（全ディップが族縮小・Diophantus
+  解ゼロ）で減少機構 3 様式（追加211のみ/混合/族縮小のみ）が
+  コンプリート。機械検証 ALL CHECKS PASS（V1/V2 センサス一致
+  3..39・総計 1000 = 1000 + 0・3..37 は 936 = 2×468 = K2082
+  センサス・V4 ブルートフォース完備・解ゼロ・V5 公式・V6 族側
+  延長 40..80 全て 32・総計 1312）。上位 5 パターンの A(s) 寄与が
+  すべてスパン定数（640・160・320・320・320/スパン）で奇偶振動に
+  非寄与・K2082 の f ≥ 21 スパイク帰属を継続強化。11×11 空盤は
+  UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
+  check.py/build.py 未実行（repo checkout なし・慣例開示）・
+  パソコン到達不可（scheduled task 実行）。
+
+- アメンド 28（K2085 アメンド 3・orbit_structure.js / orbit_density.js /
+  box_sum_ladder.js）: 軌道構造定理は全称（紙証明+機械検証）:
+  (i) n²+8 の奇素因数は q ≡ 1,3 (8) のみ（(−8/q) = −1 の紙証明・
+  10⁶ 篩違反 0）・(ii) v₂ ∈ {0,2,3} で 2 進部分は類数に非寄与・
+  (iii) 類数公式 A(n) = 2·Π_{q≡1(8)}(f+1)（q ≡ 3(8) 偶乗必要・
+  違反で解なし）は Z[√2] の単数軌道の標準論法で紙証明・
+  n ≤ 3000 の適格 520 個で類数一致 formulaMismatch = 0
+  （正準化は 1 ≤ |α| < ε² の符号込み厳密縮約・比較関数の
+  e < 0 場の e² > 2f² 判定に注意）・(iv) 窓定理（箱要素は
+  α ∈ (√N, (1+√2)√N]・比率 1+√2 < ε² で各類高々 1）は紙証明・
+  twoInBox = 0・(v) B = (1/2)·s窓ヒット類（n ≥ 3・swin = 2B・
+  n=1 は +2）は紙証明（s ≡ n (2) 自動・s = n, n−1 否決）・
+  実測 496 = 2·247+2・1474 = 2·736+2・(vi) B ≤ A/2。予想
+  （全称主張しない）: ヒット率 1/2 = log(1+√2)/log(ε²)
+  （ちょうど 1/2）・ΣA ~ 4cX = 10·c_odd·X（10⁶ で 0.99964・
+  適格密度は LR 型減衰 0.191 → 0.130）・ΣB ~ cX（2·10⁴ で
+  0.9979・出版 D(20000) = 4949 と全一致）。11×11 空盤は
+  UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
+  check.py/build.py 未実行（repo checkout なし・慣例開示）・
+  パソコン到達不可（scheduled task 実行）。
+
+- アメンド 29（K2092・verify3018.js）: 主張 26 を追加。第 5 位
+  パターン対 (11,26|3,54)/(3,54|11,26)（各 428 クラス・f=13・
+  tot 856）の完全パラメトライゼーション。定理 A5（全称紙証明）:
+  混合幾何（prod=26 ペアは中央行 G2-A・prod=54 ペアは外側行
+  G2-B・c 行は外側）がペアごとの判別式（321/177・433/−215）で
+  強制され p′=p+4 で相互ヒット一致。rows
+  {p+4,p+7,a}/{p,p+11,m}/{c}・c ∈ {p+13,p−2}・a−m ∈ {±4,±7}。
+  定理 B5: N(s) = 0 (s≤12)・112 (s=13)・28 (s=14..18,20)・
+  32 (s=19, s≥21)。全ディップが族縮小。定理 C5（新現象・
+  全称）: 追加 211 の 96 方程式族はすべて線形で、厳密求解の
+  非除外整数解は a=55（c=13,d=4・ペア {4,55}→ヒット x=m=51）
+  と x 鏡映 a=−44 の 2 つのみ → スパン 55 ただ一つで族の
+  正規構成員 4 クラスが enriched（perU (6,13,5,0)）になる
+  スポラディック enrichment（N(s) 不変・A(s) = 320/スパン）。
+  enrichment 様式が 4 つにコンプリート（K2087 追加 211 のみ・
+  K2088 混合・K2089 族縮小のみ・K2092 族縮小+スポラディック）。
+  機械検証 verify3018.js ALL CHECKS PASS（V1/V2 センサス等式
+  fam 920=target+0・3..37 は 856 = 2×428・V4 厳密全称求解・
+  V4b 交叉検査・V5 公式・V6 族側延長 40..80 全 32・s=55 は
+  28+4・総計 1312）。上位 6 パターンの A(s) 寄与がすべて
+  スパン定数（640・160・320・320・320・320/スパン）で奇偶振動に
+  非寄与・K2082 の f ≥ 21 スパイク帰属を継続強化。11×11 空盤は
+  UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
+  check.py/build.py 未実行（repo checkout なし・慣例開示）・
+  パソコン到達不可（scheduled task 実行）。
+
+- アメンド 30（K2093・verify3019.js）: 主張 27 を追加。第 6 位
+  パターン対 (11,−28|15,−54)/(15,−54|11,−28)（各 394 クラス・
+  f=15・tot 788）の完全パラメトライゼーション。定理 A6（全称
+  紙証明）: 混合幾何（prod=−28 ペアは中央行 G2-A・prod=−54 ペア
+  は外側行 G2-B・c 行は外側）がペアごとの判別式（−111/69・
+  −215/433）で強制され p′=p−2 で相互ヒット一致。rows
+  {p−2,p+13,a}/{p,p+11,m}/{c}・c ∈ {p+4,p+7}・a−m ∈ {±2,±13}。
+  定理 B6: N(s) = 0 (s≤14)・108 (s=15)・24 (s=17,26,28)・
+  32（その他）。全ディップが族縮小。定理 C6（新現象・全称）:
+  V4 を 2 点線形性評価（F(0),F(1) → 根 −q/p・手導出なし）に
+  一般化すると、追加 211 の非除外整数解は a=1（c=4,d=−2,m=3・
+  ペア {−2,1}→ヒット x=m=3）と x 鏡映 a=10 の 2 つのみ →
+  **活性化スパン 15 自体**で族の正規構成員 4 クラスが enriched
+  （perU (6,13,5,0)）になる（family(15) = 112 = 108 + 4・
+  N(s) の計数は不変）。K2092（活性化 13・enrichment 55）との
+  対照例で enrichment 位置の両極端が出揃い。機械検証
+  verify3019.js ALL CHECKS PASS（V1/V2 センサス等式 fam 856 =
+  純粋 852 + 4・3..37 は 788 = 2×394・V4 一般 2 点線形求解・
+  V4b 交叉検査・V5 公式・V6 族側延長 40..80 全 32・総計 1312）。
+  上位 7 パターンの A(s) 寄与がすべてスパン定数（640・160・
+  320×5/スパン）で奇偶振動に非寄与・K2082 の f ≥ 21 スパイク
+  帰属を継続強化。11×11 空盤は UNKNOWN・verdicts 不消費・
+  WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行
+  （repo checkout なし・慣例開示）・パソコン到達不可
+  （scheduled task 実行）。
+
+- アメンド 31（K2085 アメンド 4・pell_structure.js）: 主張 21 に
+  追記。A(n) の値構造の完全決定: (i) **A=2 特徴付け定理**（A=2
+  ⟺ n = 1 or n = 4k・b²−2k² = 1・b の素因数 ≡ 3(8)）は全称
+  （紙証明+機械検証・A=2 類は Pell 薄 1+O(log X)・10⁶ の A=2 値
+  {1,8,280,9512} が出版ヒストグラム "2":4 と完全一致・A=6 は
+  {48,1632}・A=18 は {55440,323128}・いずれも Pell ラダー上）。
+  (ii) **適格分解定理** n²+8 = 2^a·m·b²（a ∈ {0,3}）で
+  A(n) = 2τ(m) は全称（紙証明+機械検証・適格 3130 個
+  n ≤ 20000 で 0 不一致・A ヒストグラム {2:4, 4:1741, 6:2,
+  8:1161, 12:29, 16:183, 20:1, 24:6, 32:3} は 2τ(m) 構造）。
+  (iii) per-prime 分布 P(v 奇) = 2/(q+1)・E[v+1] = (q+1)/(q−1)
+  は機械検証（q ≤ 500・誤差 ≤ 2·10⁻⁶・極限値は一様分布+Hensel
+  リフトで紙証明可能）で適格条件と因数増幅が正確に逆数 →
+  ΣA/X 収束の構造的理由。予想（全称主張しない）: Euler 積
+  P(∞) = (2/π)L(1,χ₈) = 2log(1+√2)/(√2π) = 0.39675751 ⟺
+  Κ_∞ = 5/4 ⟺ c = (5/8)P(∞)（数値検証: (5/8)P(10⁹) =
+  0.2479745 vs c = 0.2479734・相対 4.2·10⁻⁶・10⁸ の 1.05·10⁻⁵
+  から改善・2P ラダーは Y^{-1/2} 型で候補極限 0.7935150 に接近
+  継続・打ち切り誤差が支配）。A=2 の Pell 薄性が独立
+  per-prime モデルの破綻（Κ > 1）の説明候補。11×11 空盤は
+  UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
+  check.py/build.py 未実行（repo checkout なし・慣例開示）・
+  パソコン到達不可（scheduled task 実行）。
+
+- アメンド 32（K2085 アメンド 5・euler_limit_theorem.js）: 主張 21 に
+  追記。**Euler 積閉形式定理（全称・紙証明+機械検証）**: P(∞) =
+  (2/π)L(1,χ₈) = 2log(1+√2)/(√2π) = 0.3967575105。証明の骨子:
+  a(q) = 1_{q≡1(8)}−1_{q≡3(8)} = (χ₋₄(q)+χ₈(q))/2（(Z/8)* 文字
+  直交性）・log P = Σ_{k odd}(1/k)[T_k(χ₋₄)+T_k(χ₈)]・T_1(χ) =
+  log L(1,χ)−E_χ と展開すると奇数 m ≥ 3 項が完全キャンセルし
+  残る偶数部分が −log Π_{q 奇}(1−q^{−2}) = −log(8/π²)（ζ(2)）・
+  L(1,χ₋₄) = π/4（Leibniz）・L(1,χ₈) = 2log(1+√2)/√8（Q(√2)
+  類数公式）で閉じる。機械検証 ALL PASS（V1 直交性 78497 素数
+  違反 0・V4 キャンセル恒等式 5.2·10⁻¹⁰・V5 偶数部分 5.3·10⁻¹⁰・
+  V2 L(1,χ₈) 1.8·10⁻¹²・V3 Leibniz 6·10⁻¹⁴・V6 出版ラダーとの
+  整合: P(10⁹)−P(∞) = 1.65·10⁻⁶・ギャップ比 3.9・2.5 で
+  Y^{−1/2} 型減衰）。**アメンド 4 の予想は定理に昇格**・
+  c = (5/8)P(∞) は代数恒等式・ΣA ~ 4cX ⟺ ΣA/X → (5/2)P(∞)
+  （係数 5/2 は引き続き予想・素朴 per-prime モデルは 3/2）。
+  11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は
+  chain owner 専限・check.py/build.py 未実行（repo checkout
+  なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
+
+- アメンド 33（K2085 アメンド 6・gap2_analysis.js）: 主張 21 に
+  追記。**係数 5/2 ギャップの完全分解**: 素朴 per-prime モデルの
+  正しい基準は (5/4)P(∞)（アメンド 4・5 の「素朴 3/2」は 2 進密度
+  3/4 の誤り・支持集合定理の 5/8 が正しい）で真の定数 (5/2)P(∞)
+  との比はちょうど 2（R_total = 1.9937/2.0011/1.9988/1.9992 @
+  3·10⁴..10⁶）。R_total = R_dens(1.575→1.557・緩減少) ×
+  R_tau(1.266→1.284・緩増加)。R_tau の 3 分割（mid/upper は exact
+  積・cofactor 素朴値は √2）: mid(q≤10⁴) 1.0803 × upper((10⁴,X])
+  1.0885 × cofactor((X,X²]) 1.2940・積 1.5215 を負のクロス相関
+  （サイズ保存: E[log q3part|elig]=1.03 vs 周辺 13.32・E[log m|elig]
+  =24.08≈2logX−2−O(1)・E[ω₃|elig]=0.375 vs 1.96）が 1.2837 に圧縮。
+  **cofactor 定理**: 適格 n の cofactor 素数は ≡1(8) 強制（≡3(8)
+  なら指数 1 で不適格・機械確認 108119/108119）・P(cof|elig)=0.830
+  vs 周辺 0.643 → E[cofContrib|elig]=1.83 vs 素朴 √2（比 1.294・
+  R_tau の最大単一寄与）。per-prime: d(q) は (d−1)(q−1)≈3/2 が
+  q=11..10⁴（q=3 は例外 1.31・q=11 は X 増加で 1.478→1.500 に接近）・
+  c(q)−1≈K(q)/q は K が 0.175→0.444（q~30→3000）と上昇し upper 範囲
+  の実効 K は 0.96→0.84 と減少候補・固定 q の増幅は X とともに減衰
+  （q=17: 0.159→0.106）→ 小 q の条件付き増幅は有限 X 現象の候補。
+  周辺は素朴と高精度一致・条件付き独立性 66 ペア ratio
+  1.0000±0.0001。エピステミック: X ≤ 10⁶ の測定と経験則・全称主張
+  なし・係数 5/2 は引き続き予想。11×11 空盤は UNKNOWN・verdicts
+  不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行
+  （repo checkout なし・慣例開示）・パソコン到達不可（scheduled
+  task 実行）。
+
+- アメンド 34（K2085 アメンド 7・orbit_conjugation_antisymmetry.js）:
+  主張 21 にアメンド 7 セクションを挿入。kit に
+  orbit_conjugation_antisymmetry.js + orbit_antisymmetry_3000.log +
+  orbit_antisymmetry_1e4.log を追加。u 共役位相反転定理
+  canon(C)·canon(C̄) = ∓N·ε^{2m}（整数剰余類検証・n ≤ 10⁴ 全 9932 類
+  で違反 0）により B = A/4 は均衡分布不要の代数恒等式
+  （4B = A − f₀・f₀ = 2·[n²+8 = 2u²]）。例外は Pell 連鎖
+  {8, 48, 280, 1632, 9512} のみで (B,A) = (0,2) または (1,6)・
+  アメンド 3 の「A=12, B=2 ×2」は (1,6) の誤ラベルと判明
+  （エラッタム）。系: 適格 n ≥ 4 の Pell 外は A ≡ 0 (mod 4)。
+  KS 記述統計: D = 0.0124・p ≈ 0.43 @10⁴。全 15 チェック 0 違反・
+  11×11 空盤は UNKNOWN・verdicts 不消費。
+
+- アメンド 35（K2085 アメンド 8・pell_chain_structure.js）: 主張 21 に
+  アメンド 8 セクションを挿入。kit に pell_chain_structure.js +
+  pell_chain_structure_30.log を追加。Pell 連鎖 n²+8 = 2u² の完全
+  特徴付け: 連鎖は全体が適格（b = u/2 = T_{j+1}(3) の奇素因数は
+  すべて ≡1,3(8)）で A = 2·Π_{q≡1(8),q^e‖b}(2e+1)・B = (A−2)/4・
+  swin = (A−2)/2。偶数指数定理: j 奇では b_j の素因数はすべて
+  ≡1(8)（A = 2τ(b²) ≥ 6・A=2 は j 偶のみ・ord/Frobenius 論法）。
+  rank/flavor 構造（q | T_n(3) ⟺ n ≡ r (mod 2r)・4r | q∓1）を
+  j ≤ 30 全素因数 106 個で検証。A=2 指数 J₂ ∩ [0,30] =
+  {0,2,4,12,24,30}（j=12 で「{0,2,4} のみ」予想の反例）。j ≤ 9 で
+  B の直接箱計数が (A−2)/4 と全一致（(13,54) @ n=63977712 を含む）。
+  全 11 チェック 0 違反・11×11 空盤は UNKNOWN・verdicts 不消費。
+
+- アメンド 36（K2085 アメンド 9・b_closed_form.js）: 主張 21 に
+  アメンド 9 セクションを挿入。kit に b_closed_form.js +
+  b_closed_form_100000.log を追加。B(n) の一様閉形式
+  B = (τ(m) − [m は平方])/2（適格・m = n²+8 の ≡1(8) 部分・
+  不適格は 0）を n ≤ 10⁵ の全 100000 個で純ブルートフォース箱計数
+  (s ∈ [1,n−2] で (s²+N)/2 = u² の全列挙・軌道機構不使用) により
+  独立検証（全一致・boxVsClosedFail = 0）。適格 3130 @2·10⁴・
+  ΣB = 736 @3000・ΣB = 4949 @2·10⁴ = K2073 出版 D(20000) が
+  3 独立ルートで一致。ΣA − 4ΣB = 14 = 2·6 + 2 で 4B = A − f₀ が
+  集計でも正確。11×11 空盤は UNKNOWN・verdicts 不消費。
+
+- アメンド 37（K2073 アメンド 1・dispersion_analysis.js）: K2073
+  （3 行 q=4 テンプレート解密度）の次課題 3「D−H 分散解析」を
+  完了。kit に独立実装 dispersion_analysis.js +
+  dispersion_analysis.log を追加（(d, 根類) ごとの floor 計数 +
+  厳密整数 sqrt・出版 point-loop 内蔵照合・決定論確認済み）。
+  全出版アンカー（D(20000)=4949・D(10⁷)=2479507・パリティ分割）
+  を再現し、**新規厳密値 D(2·10⁷)=4,959,465・D(3·10⁷)=7,439,578・
+  D(5·10⁷)=12,398,961・D(10⁸)=24,797,494**（o=9,918,738・
+  e=14,878,756・D/X=0.24797494・c と 1.5·10⁻⁶）を 2 独立実装の
+  完全一致で確定。項レベル誤差 ε = frac(α)−frac(α+f)（|ε|<1・
+  Var(ε)=f(1−f) は一様位相下の厳密恒等式・S2/V=0.986..1.037
+  で実測確認）。W = Σ_d E_d² ~ 0.0187X（10⁴..10⁸ の 4 桁で
+  平坦・log 因子なし）→ rmsW ≈ 0.1366√X。D−H はラダー 23 点で
+  符号反転するゼロ平均ノイズ（|D−H|/rmsW 平均 0.40 → 周辺
+  RMS ≈ 0.068√X）・4 スケールのファイングリッド sd
+  25.5→72.2→84.8→132.6 は √X 型で **X^{1/4} 予測を棄却**。
+  D/X の ±10⁻⁴ 振動はこの丸めノイズ（~X^{−1/2}）で完全説明
+  （振動は第二項ではない）。10⁸ は float 厳密 isqrt 限界
+  （X ≤ 1.47·10⁸）内・ピーク RSS 478MB・10⁹ は ~4.8GB で
+  セグメント篩が必要（長期レーン）。エピステミック: 新規値は
+  有限完全計算（二重実装検証）・W ~ 0.0187X と RMS ≈ 0.068√X は
+  X ≤ 10⁸ の経験則（全称主張せず・D−H = O(X^{1/2}) の証明は
+  今後課題）・11×11 空盤は UNKNOWN・verdicts 不消費。
+
+- アメンド 38（K2085 アメンド 10・pell_j2_scan.js）: 主張 21 に
+  アメンド 10 セクションを挿入。kit に pell_j2_scan.js +
+  pell_j2_scan_44.log を追加。**J₂ ∩ [0,44] = {0, 2, 4, 12, 24, 30}
+  （完全決定・新規メンバーなし）**: j = 31..44 の全 b_j が決定論的
+  MR 境界 3.317·10²⁴ 内で完全因数分解（PRP ゼロ・最大証明素数
+  3145168096064063804528641 (25 桁) @ j=39）。Chebyshev-cyclotomic
+  分解 T_n = Π_{d|n} Ψ_d（Ψ_d = Π_{e|d 無平方} T_{d/e}^{μ(e)}・
+  n 奇数）→ Pollard-rho（Floyd・バッチ gcd）。**Lucas LTE 冪恒等式
+  v_q(b_j) = v_q(T_r) + v_q(n/r) が全 45 項の全素因数で違反 0**
+  （r = rank）→ アメンド 8 §5 の観測「≡1(8) 素因数はすべて e=1」は
+  **e ≥ 2 ⟺ rank-r 素数 q が n/r を割る**ときに破れることが確定
+  （v_q(T_r) = 1 の限り）。初例は j=33（n=34）: b_34 =
+  17²·25841·7153349567063158273 で rank(17)=2・n/r=17 →
+  v = 1+v_17(17) = 2。**A = 90 = 2·3²·5・B = 22 は (3^t−1)/2 族
+  {0,1,4,13,40,121,364} の外の新値**・swin = 44。j=35（n=36）では
+  b_36 = 97·577·13729·63073·1255393·29827009（6 個の ≡1(8) 素因数）
+  → **A = 1458 = 2·3^6・B = 364 = (3^6−1)/2（t=6 の新値）・
+  swin = 728**。新規 primitive: n=37: Ψ_37 = 443·1481·52252289·
+  102845515571963（flavor b 2 + a 2 混合）・n=43: Ψ_43 =
+  1033·14449·469764750691·19712383976963・n=45: Ψ_45 =
+  2699·24121·57601·629819（A=486 = 2·3^5・B=121・≡1(8) は
+  73・601・2281・24121・57601 の 5 個）。回帰: J₂ ∩ [0,30]・
+  n_j 出版値・b_24 因数分解・T2（j 奇は全素因数 ≡1(8)）すべて再現。
+  全 9 チェック 0 違反（rankFail・evenFail・psiProdFail・abFail・
+  lteFail すべて 0・prpCount=0）。
+- アメンド 39（K2076 アメンド 12・mask_alias_demo.js /
+  verify_q4_delta3_fast64.js）: **エラッタム -- published
+  verify_q4_delta3_fast.js は m ≥ 33 で無効**。行マスク
+  `mk |= 1 << (p % 4096)` は JS の 32 ビットシフト折り返しで
+  m=33 の最終列 col 32 が `1 << 32 === 1` によりビット 0（col 0）
+  にエイリアスする。mask_alias_demo.js で実証: m=33 は
+  1741 原子が col 32 を含みうち 93 原子で col 0 とビット融合
+  （profile popcount 低下 96 箇所）し **d1 = 264369/340736
+  （エイリアス版）vs 15069/21296（真値）が厳密分数で背反**。
+  m=32 対照は一致（d1 = 5783049/7872512）。**m ≤ 32 の出版値は
+  すべて無影響**。修正版 verify_q4_delta3_fast64.js（64 ビット
+  lo/hi マスク・チェックポイント CKPT/CKPT_EVERY/RESUME・
+  進捗 PROGRESS）を出版: m=4..12 で原本とバイト同一
+  （正規化 diff・fast64_regression.log）・m=13..18 は内蔵 refd3
+  6 桁較正で全一致・m ≤ 64 で有効。K2076 item に T6k として
+  エピステミック状態を追記。再現手順の m ≥ 33 は fast64 に
+  切り替え。
+
+- アメンド 40（K2076 アメンド 13・verify_q4_delta3_fast64.js）:
+  **m=33 完走・全予測 EXACT PASS**。主張 28 を追加。fast64
+  （sha 994a2588）で m=33 の重い δ₃ を完全計算: N(33) = 20439・
+  pairsP = 39,540,249・d1 = 15069/21296・d2 = 1398524229/5239156736・
+  d3 = 21594714815/162413858816・uHisto[5..8] = [14020, 1507812,
+  18591345, 19427072]・perProfile 23 セル。fresh run は walk 完了
+  後の最終行印字前に環境リセットで死亡したが final checkpoint
+  （nextI = N）が残存し、RESUME=1 後処理で完全結果を取得。
+  並走レーン ckpt（nextI = 10880）継承の第 2 walk が完走し
+  **W2/W3/uHisto/counter/pairsP すべてバイト一致で二重機械
+  検証**。照合（すべて EXACT）: アメンド 8 予測 T(1,2,2) = 4870・
+  T(2,1,2) = 4280・C = 214・contrib·m³ = 1478.671875（予測
+  1478.672・T6g 軌跡の全区間最小値点確定）・アメンド 9 スパン表
+  T(1,2,3)(33) = 780（6 perm 軌道和 36+84+270+270+84+36）・
+  K2081 (1,3,3) 軌道和 2248414（779077+690260+779077）・
+  定理 B (0,3,3) = 3·C(33,3) = 16368。output/q4_delta3_fast64_33.log
+  + output/q4_delta3_fast64_33_ckpt.json を追加・再現手順に
+  m=33 CKPT 例を追記。K2076 item アメンド 13（T6l）・K2081 item
+  交叉検証 EXACT を反映。m=34（スパン 33 流入・上昇転換予測
+  contrib·m³ = 1483.636・T(1,2,2) = 5200・T(2,1,2) = 4560・
+  C = 228・T(1,2,3)(34) = 820・K2081 (1,3,3) = 2472848）が
+  次の検証点。11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS
+  裁定は chain owner 専限・check.py/build.py 未実行（repo
+  checkout なし・慣例開示）・パソコン到達不可（scheduled
+  task 実行）。
+- アメンド 41（K2104・counter223.js）: **(2,2,3) 族の計数構造を
+  確定・主張 29 を追加**。counter133.js の 2 分岐ドライバーを
+  3 分岐完備に拡張した構造カウンター counter223.js で
+  (2,2,3)/(2,3,2)/(3,2,2) を直接全列挙: (a) m=4..12 で出版
+  重い検証器 perProfile と 27 点・comp 4 成分まで全点 EXACT、
+  (b) m=33 で fast64 完走値と EXACT（(2,2,3) = 1068798・
+  (2,3,2) = 1116701・鏡映一致）→ **m=33 の (2,2,3) 族が
+  三重検証**。comp3 ≡ 0 は紙証明（全 row 多重集合ケース背反）+
+  実行時 m=4..33 全 m で comp3_nonzero = 0。**階段分解
+  T_key(m) = Σ_s (m−s)·B_key(s) と B(s) の m 非依存性を
+  発見**: n = m − span が m=6/9/33 の 75,895 類で違反 0・
+  類集合固定性（m=6 ⊆ m=9 ⊆ m=33・差分は新 span のみ）・
+  per-visit comp の 3 点一致（共通キー 5,028）。恒等式は
+  m=33 で 3 キー × comp 4 成分 EXACT（B 表 =
+  counter223_B33.json）。旧類分 m=34 射影 1,162,848 /
+  1,215,196 + span-33 流入（次回 m=34 run で検証）。
+  profile_counter.js m=33 run（profile_counter_33.log・
+  classes_33.json）で (2,2,2)+(1,2,2) 族の m=33 値も三重検証
+  （fp = 1084・T212_law 成立）。K2081 次課題 3 の前半完了・
+  K2076 アメンド 5 大クラス表に (2,2,3) m=33 第 2 点。
+  11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は
+  chain owner 専限・check.py/build.py 未実行（repo checkout
+  なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
+- アメンド 42（K2104 アメンド 1・counter223_indep.js）:
+  **(2,2,3) 独立第 2 実装・m=34 拡張・B(33) 直接測定・
+  contrib·m⁴ 軌跡と階層帰属を確定・主張 30 を追加**。
+  並走レーンで独立開発の counter223_indep.js（comp3 ≡ 0 の
+  別証明 = sumA = sumB 場合分け・3 分岐 A/B/C ドライバー）が
+  m=4..26 出版値 23 点・m=4..18 fast64 回帰 comp 成分・m=32
+  出版値・m=33 fast64 完走値とすべて EXACT → m=33 の (2,2,3)
+  族が四重検証（重い 2 walk + 2 独立構造カウンター・m=33 類
+  構造 70,867 類も B33.json と全 s 一致）。m=34 で T =
+  1171632/1223760/1171632（族 3567024）・K2104 §7 旧類分
+  射影が両キー EXACT → **B(33) = 26132**（スパン 33 類
+  5,296・per-key 8784/8564/8784）を直接測定・恒等式
+  T(34) = T(33) + 286595 + 26132 EXACT。ΣB_key(s≤32) =
+  94050/98495/94050 が T(33)−T(32) = 286595 と厳密一致 →
+  §7 中間値表示「1,117,701」「97,495」は「1,116,701」
+  「98,495」の誤記と確定（B33.json と射影総計は正しい）。
+  B(s) の m 非依存性は m=33/34 スパン表が s ≤ 32 全行
+  バイト同一で全スパン 2 点化・階段再構成 T(27..34) が 8 点
+  EXACT（単一ソースの m=27..31 値 1788823/1999086/2219371/
+  2451544/2700543 が構造的に再検証）。**contrib·m⁴ 軌跡
+  m=4..34**: 30048(4) → 23178(19 極小) → 23805(26 極大) →
+  22779.6(34・全域最小)・減少は幾何因子 m⁴/((m−1)³(m−2)) の
+  縮小で完全説明・補正系列 216·T/m³ は m ≥ 26 で [19560,
+  19670] の減衰振動（極大 19670(28)・極小 19560(33)・19603(34)
+  上昇転換）→ **216κ₃ ≈ 19.6-20.1×10³**（κ₃ ≈ 90.7-93・
+  直接 T/m³ = 90.75(34) と B(s)/s 窓平均 557.7 からの
+  κ₃ = b/6 ≈ 92.95 で挟む・未確定）。**(2,2,3) の m⁻³ 成分
+  ≲ 25 でゼロ向き**（T/m³ 線形ドリフト 8 点で +0.31・窓内
+  振幅 ±0.3 程度 → |a₄| ≲ 0.1）。7 点クラス 2 つ
+  ((1,3,3)/(2,2,3)) がともに m⁻³ ゼロ向き → K2076 アメンド
+  15（T6n）で大クラス m⁻³ 問題（~0..350）を更新。κ₄ 会計:
+  (1,3,3) 8100-8160 + (2,2,3) 19600-20100 → 残る
+  (2,3,3)+(3,3,3) の m⁻⁴ 分 ≈ 31000-33000。11×11 空盤は
+  UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner
+  専限・check.py/build.py 未実行（repo checkout なし・慣例
+  開示）・パソコン到達不可（scheduled task 実行）。
+
+- アメンド 43（K2085 アメンド 11・gap2_parity_lock.js）: 主張 21 に
+  追記。kit に scripts/gap2_parity_lock.js + output/
+  gap2_parity_lock.log を追加。**cofactor パリティロック恒等式**
+  （初等代数の紙証明 + 機械確認違反 0）: odd(n²+8) = s·q・t :=
+  odd(n²+8) mod 8 ∈ {1,3}・π(s) := s 内奇数指数 q≡3(8) 素数個数
+  とすると q ≡ t·s (mod 8) より **q ≡ 1 (8) ⟺ π(s) ≡ [t=3]
+  (mod 2)**。t = 1 ⟺ n 奇 ∨ 8|n（密度正確に 5/8 = 0.625000）で
+  (t, cof) 6 セル共同表は決定論的（s·q ≡ t (mod 8) 乗法チェック
+  込み・3·10⁴..10⁶ 全 n で例外 0）・適格 n の cofactor ≡1(8) 強制
+  （K2085 アメンド 6）は直接の系。**エラッタム**: 出版
+  gap2_analysis.log の欄「P(cof=1(8)|all)」= 0.500347/0.501447/
+  0.500037/0.499695 は joint でなく条件付き P(cof≡1(8)|cof)
+  （gap2_analysis.js L280 が cof1All/cofAll を出力）・正しい
+  joint は P(cof∧1(8))/X = 0.312867/0.317030/0.319237/0.321490
+  （数値は正しくラベルのみ誤記・cofAll/X = 0.625300/0.632230/
+  0.638427/0.643372 は出版値と再現一致）。**クラス分割は正確に
+  50:50**（P(q≡1(8)|cof) = 0.5003/0.5014/0.5000/0.4997・
+  uniform-root per-class Σ2/q = (1/2)log2 = 0.3466X/類の類対称
+  と整合）→ cofactor 分岐はクラス非対称補正不要・R_tau の
+  cofactor 超過（1.278→1.294）はサイズ条件付け由来と局所化。
+  **条件付きパリティの正確な公平性**（P(π奇|cof) = 0.4997/0.4986/
+  0.5000/0.5003・無条件 P(π偶|all) = 0.5297→0.5330 偶数バイアス・
+  素朴 Poisson λ(s) は 0.343→0.378 と過小評価でサイズ条件付けの
+  再平衡化を示す）・**q3 分岐スキュー**（E[log s|cof,q3] −
+  E[log s|cof,q1] = +0.060→+0.028・E[π|cof,q3] − E[π|cof,q1] =
+  +0.066→+0.048・π ≥ 1 要求による小部分増大）・B3 = 0.1623
+  （4 点安定）。エピステミック: 恒等式と t=1 ⟺ 5/8 は全称
+  （初等代数）・50:50・公平性・スキューは X ≤ 10⁶ の測定・
+  Poisson 比較はヒューリスティック・係数 5/2 は引き続き予想。
+  11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain
+  owner 専限・check.py/build.py 未実行（repo checkout なし・慣例
+  開示）・パソコン到達不可（scheduled task 実行）。
+- アメンド 44（K2104 アメンド 2・counter223_indep m=35）:
+  **(2,2,3) m=35 拡張・B(34) 直接測定・スパン表三重点化・
+  B(s) 揺らぎの算術性を確定・主張 31 を追加**。m=35 run
+  （elapsed 397.6 秒・classes 80,161）で T = 1279290/
+  1335383/1279290（族 3893963）・comp3 = 0・鏡映一致維持。
+  **B(34) = 14212**（スパン 34 類 3,998・per-key
+  4824/4564/4824 は per-key 階段差分から導出・族和検算
+  一致）。増分恒等式 T(35)−T(34) = 326939 = ΣB(2..32) +
+  B(33) + B(34) EXACT。スパン表は s ≤ 32 の全 31 行が
+  m=33/34/35 で三重バイト同一・s=33 は二重（26,132）→
+  B(s) の m 非依存性が s ≤ 32 三重・s=33 二重の機械検証・
+  階段再構成 T(27..35) 9 点 EXACT。contrib·m⁴ = 22696.7
+  （全域最小更新）・補正系列 216·T/m³ = 19617.4 で
+  m=33 極小（19560.0）後の上昇転換が継続・加速。m⁻³ ゼロ
+  向き不変（9 点ドリフト +0.38 → |a₄| ≲ 0.1）。**新規の
+  構造観察**: (a) スパン 34 類数 3,998 < スパン 33 類数
+  5,296 で n(s) は非単調、(b) B(s)/s を s mod k（k=2..10）
+  で分割しても R² ≤ 0.46 で卓越する準多項式周期なし、
+  (c) per-visit per-class ≈ 4.0 安定（3.25-4.82）→ 揺らぎの
+  本体は類数 n(s) の算術（約数型）で、κ₃ 厳密値は n(s)
+  の数論から決まると判定（216κ₃ ∈ [19.6, 20.1]×10³ の
+  挟み込み維持）。11×11 空盤は UNKNOWN・verdicts 不消費・
+  WIN/LOSS 裁定は chain owner 専限・check.py/build.py
+  未実行（repo checkout なし・慣例開示）・パソコン到達不可
+  （scheduled task 実行）。
+- アメンド 45（K2085 アメンド 12・model5half.js / band_profile.js /
+  d3_meaning.js）: 主張 32 を追加。**指数パリティロック定理**（n 奇
+  ∨ 8|n ⟹ odd(n²+8) ≡ 1 (mod 8)・q≡3(8) q≥11 全偶数指数 ⟹ v₃
+  偶数強制・紙証明）と**適格条件の冗長性**（q=3 成分・mod-9 条件・
+  m 構造は全て従属・restEl = elig・X=3·10⁴: 4575=4575・X=10⁵:
+  14372=14372 有限完全列挙検証）を確立。adicOK 条件付け独立モデル
+  でロックは適格密度を**ちょうど 2 倍**（P_ind(Σ偶数) = 1/2 が
+  厳密・バイアス項 Π(1−2P(v_q奇)) の q=3 消滅）。サイズ条件付き
+  DP モデル（per-prime 倍増幾何 + コファクター核 du/(2u) + 2-進
+  分割・budget s = log odd(n²+8)・bin-wise 完全畳み込み・サドル
+  なし）を 4 点で実行し **R_dens の機構分解を確定**: R_dens =
+  (measured/LOCKED) × (2·sizeFactor) × (uncond/naive) = [0.8654/
+  0.8608/0.8586/0.8621] × [1.9691/1.9720/1.9680/1.9548] ×
+  [0.9242/0.9241/0.9245/0.9241]（代数恒等式・各因子は 4 点で
+  安定）。**前回仮説「R_dens の主因はサイズ条件付け」は否定**
+  （サイズ因子 0.9774-0.9860 でほぼ中立・主因はロックの 2・次が
+  コファクター分岐相関 0.86）。残差 0.86 はコファクター分岐に
+  局所化（モデル P(cof|elig) 0.921-0.937 vs 実測 0.8077-0.8300・
+  P(cof|all) モデル 0.8589 vs 実測 0.6253・独立コファクター核が
+  トップ budget での条件付きコファクター率を過大評価）。
+  E[τ|elig] モデル 2.94/3.10/3.24/3.39 vs 実測 3.2420/3.4528/
+  3.6254/3.8058・E[log q3part|elig] モデル 0.94-0.96 vs 実測
+  1.0413・d3cond: 独立モデル 0.500 vs 真値 1.000（ロックの直接
+  実演）。バンドプロファイル（X=3·10⁴）: P(elig|odd) は s≈9 で
+  0.31 → s≈20 で 0.2306 と緩やかに減少・モデル R(s) は形状を
+  再現するがレベル約半分・ロック済み 2R は一様 ~13% 超過。
+  エピステミック: ロック定理・冗長性系は全称紙証明（等式は 2 X 値
+  で有限完全列挙検証）・因子 2 は独立+ロックモデルの下で厳密・
+  DP モデルはヒューリスティック（計算は bin-wise 厳密）・
+  R_total → 2・係数 5/2 は引き続き予想。11×11 空盤は UNKNOWN・
+  verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/
+  build.py 未実行（repo checkout なし・慣例開示）・パソコン到達
+  不可（scheduled task 実行）。
+- アメンド 47（K2104 アメンド 4・counter233/counter333/span2_enum/
+  counter223_indep m=36）: **(2,3,3)/(3,3,3) 計数構造解明・
+  B_total(s) s≤25 代数復元・(2,2,3) span 2 完全列挙・m=36 拡張・
+  主張 34 を追加**。(a) counter233.js（直接全列挙・構成上完備）で
+  (2,3,3) 族が出版 CLASS_COUNTS（m=4..15）と 12 点完全一致
+  （6388/25638/63162/130742/238744/422638/723432/1134610/
+  1694576/2410828/3366534/4569338）・鏡映全点成立・perU 整数性
+  （e.c/e.n・全クラス）・n = m−span 全一致・階段再構成 12 点
+  EXACT。comp3 は m=4 から存在（m=15 族 1,148,220・25.1%）で
+  (2,2,3) の comp3 不可能性証明が「3 点行 1 つ」前提に依存すると
+  確定・211-free は m=9 で 42.1% で 211 ドライバーの不完全性を
+  実証。B(s) 表 s≤14（per-key・per-comp・comp3 列つき初の B 表）
+  は m=4..15 全域 m 非依存・n(s) は s≤14 で単調増加（(2,2,3) の
+  非単調性と対照）。(b) 増分恒等式で B_total(15..25) を代数復元
+  （348396/347738/468958/552678/644932/623344/954470/798906/
+  957324/1137560/1183726）・ラウンドトリップ T(16..26) 11 点
+  EXACT・T(27) 部分予測 = 57,508,148 + B_total(26)。(c)
+  counter333.js で (3,3,3) が出版値 m=4..11 と 8 点一致・
+  span 2 は唯一クラス（{0,1,2}³・B(2) = 0,8,20,6・n(2)=1）・
+  B(s) s≤10 直接 + 復元 s≤25・ラウンドトリップ T(12..26) 15 点
+  EXACT・T(27) 部分予測 = 235,453,360 + B_total(26)・m=33 実測
+  （族 163,697,482・865,454,054）との残差 42,846,286・
+  309,057,428 は B(25) 外挿とオーダー整合（緩い検証・非決定的）。
+  (d) span2_enum.js で (2,2,3) 正規化 span 2 の 27 割り当てを
+  完全列挙: covering なしは {0,2}/{0,1,2}/{0,2} のただ 1 つ
+  （220 は列和 2 の {0,2}×{0,2} 3 本のみ・211 ゼロ・3 本の
+  ユニオンは中央行の列 1 を必ず漏らす）→ n(2)=26（9+8+9）・
+  B(2) 族和 102（27 割り当ての covering 総数）の完全説明
+  （m=3 実測 102 一致）。(e) counter223_indep m=36（622.4 秒・
+  classes 85,817）: T(36) = 4,248,998（1,396,508/1,455,982/
+  1,396,508・comp3=0・鏡映一致）・B(35) = 28,096（類 5,656）直接
+  測定・n(s) は 33: 5,296 → 34: 3,998 → 35: 5,656 で非単調維持・
+  増分恒等式 T(36)−T(35) = 355,035 = ΣB(2..35) EXACT・スパン表
+  s≤33 は m=35 run と行バイト同一（33 行）→ B(s) の m 非依存性
+  は s≤32 四重・s=33 三重・contrib·m⁴ = 22,665.2（全域最小更新）・
+  216·T/m³ = 19,671.3（上昇加速）。エピステミック: 全列挙は
+  構成上完備・出版重い検証器との一致は全点（12+8 点）・復元
+  B_total は恒等式からの代数的帰結（ラウンドトリップ EXACT）・
+  m=33 残差整合はオーダー整合で非決定的・(2,3,3)/(3,3,3) の comp
+  構造の理論化（K2105 定理 A/K 拡張）は次課題・軌跡・κ₃ は経験則
+  で全称主張しない・11×11 空盤は UNKNOWN・verdicts 不消費・
+  WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行
+  （repo checkout なし・慣例開示）・パソコン到達不可
+  （scheduled task 実行）。
+

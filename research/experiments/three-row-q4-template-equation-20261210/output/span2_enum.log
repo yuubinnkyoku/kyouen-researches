@@ -1,0 +1,33 @@
+27 assignments enumerated; covering-triple counts:
+pos3=0 rows={0,1,2}/{0,1}/{0,1} atoms=4 cov=3 cov3=0
+pos3=0 rows={0,1,2}/{0,1}/{0,2} atoms=3 cov=1 cov3=0
+pos3=0 rows={0,1,2}/{0,1}/{1,2} atoms=3 cov=1 cov3=0
+pos3=0 rows={0,1,2}/{0,2}/{0,1} atoms=5 cov=9 cov3=0
+pos3=0 rows={0,1,2}/{0,2}/{0,2} atoms=5 cov=9 cov3=0
+pos3=0 rows={0,1,2}/{0,2}/{1,2} atoms=5 cov=9 cov3=0
+pos3=0 rows={0,1,2}/{1,2}/{0,1} atoms=3 cov=1 cov3=0
+pos3=0 rows={0,1,2}/{1,2}/{0,2} atoms=3 cov=1 cov3=0
+pos3=0 rows={0,1,2}/{1,2}/{1,2} atoms=4 cov=3 cov3=0
+pos3=1 rows={0,1}/{0,1,2}/{0,1} atoms=4 cov=3 cov3=0
+pos3=1 rows={0,1}/{0,1,2}/{0,2} atoms=3 cov=1 cov3=0
+pos3=1 rows={0,1}/{0,1,2}/{1,2} atoms=5 cov=9 cov3=0
+pos3=1 rows={0,2}/{0,1,2}/{0,1} atoms=3 cov=1 cov3=0
+pos3=1 rows={0,2}/{0,1,2}/{0,2} atoms=3 cov=0 cov3=0
+pos3=1 rows={0,2}/{0,1,2}/{1,2} atoms=3 cov=1 cov3=0
+pos3=1 rows={1,2}/{0,1,2}/{0,1} atoms=5 cov=9 cov3=0
+pos3=1 rows={1,2}/{0,1,2}/{0,2} atoms=3 cov=1 cov3=0
+pos3=1 rows={1,2}/{0,1,2}/{1,2} atoms=4 cov=3 cov3=0
+pos3=2 rows={0,1}/{0,1}/{0,1,2} atoms=4 cov=3 cov3=0
+pos3=2 rows={0,1}/{0,2}/{0,1,2} atoms=5 cov=9 cov3=0
+pos3=2 rows={0,1}/{1,2}/{0,1,2} atoms=3 cov=1 cov3=0
+pos3=2 rows={0,2}/{0,1}/{0,1,2} atoms=3 cov=1 cov3=0
+pos3=2 rows={0,2}/{0,2}/{0,1,2} atoms=5 cov=9 cov3=0
+pos3=2 rows={0,2}/{1,2}/{0,1,2} atoms=3 cov=1 cov3=0
+pos3=2 rows={1,2}/{0,1}/{0,1,2} atoms=3 cov=1 cov3=0
+pos3=2 rows={1,2}/{0,2}/{0,1,2} atoms=5 cov=9 cov3=0
+pos3=2 rows={1,2}/{1,2}/{0,1,2} atoms=4 cov=3 cov3=0
+assignments with NO covering triple (1):
+  pos3=1 rows={0,2}/{0,1,2}/{0,2}
+total covering triples over all 27 = 102
+(node:6688) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
