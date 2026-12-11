@@ -3077,8 +3077,10 @@ chain owner 専限・check.py/build.py 未実行（repo checkout なし・
    （--max-old-space-size=1536・前回 OOM の再実行）: famTot 8019476・
    comps [516202, 2284054, 2983260, 2235960]・mirrorOk/stairOk/
    perIntOk/nOk・taxonomyViol 0・VALIDATION ALL PASS。C3 検証は
-   m ≤ 17 に拡張（K2106 アメンド 10 に反映）。333 の m=14 は
-   実行中・回収は次回。
+   m ≤ 17 に拡張（K2106 アメンド 10 に反映）。333 の m=14 は 3 回のサイレント死（cgroup memory.max ≈ 1.04GB・
+   memory.events oom_kill=4 で kernel OOM kill と機械確認）により本 sandbox
+   では不可能と確定——T3 機械検証は m ≤ 13 が本環境上限・m=14 は実機
+   での実行を推奨。
 
 エピステミック: 本追記はインフラ修復と検証拡張の記録（新たな数学的
 主張なし・11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は

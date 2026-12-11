@@ -640,5 +640,6 @@ check.py/build.py 未実行（repo checkout なし・慣例開示）・
   2371426, 789816]・ok）に拡張済み（taxonomyViol 0・famTot の pub 値は
   m ≤ 15/m ≤ 12 までなので ok: null は正常）。m=17 は完了: famTot 8019476・comps [516202, 2284054, 2983260,
   2235960]・taxonomyViol 0・VALIDATION ALL PASS（C3 検証は m ≤ 17 に
-  拡張）。333 の m=14 は --max-old-space-size=1536 付きで実行中・
-  回収は次回。
+  拡張）。333 の m=14 は sandbox の cgroup メモリ上限（≈1.04GB・oom_kill 4 回・
+  ヒープ 1536/2048 でもサイレント死）で不可能と確定——T3 機械検証は
+  m ≤ 13 が本環境上限・m=14 は実機（RAM 大）での実行を推奨。
