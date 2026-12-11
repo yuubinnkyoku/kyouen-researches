@@ -1430,6 +1430,10 @@
     エピステミック: 鏡映補題 MIRROR は紙証明（全称・鏡映が円を円に写すことと 3 集合の偶奇論法のみを使用）・clsAll 閉形式は包含排除の紙証明（全称・s=16 は事前予測の厳密命中）・B(16)・comps(17)・clsAct(16) は有限計算（stream 完走・famTot は PUB 値と照合）・STAIR17 は出版数値からの独立再構成・clsAct(s) の一般構造は未解明（偶数 s の clsAct parity は不動活性クラス計数に依存し未決定・奇数 s の偶数性のみ全称）・QP 棄却は有限反例による特定仮説の棄却（全称否定ではない）・11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
 55. **comp0 完備性 II: 予想 P-G の 400 倍検証拡張と補題 P-G1（和二平方必要条件）・elim (1,1,1) 完走（アメンド 73・2026-12-11）**: 主張 53 の予想 P-G（G(a,b) が平方 ⟺ (a,b) = ±(1,1)）への支援を 2 方向に拡張。(1) **CRT バケットスキャナ（comp0_gsquare_scan_bucket.js）**: 素数を 2 群に分割し、P1 = [3,5,7,11,13]（M1 = 15,015・生存 b1 クラス 5,289,771 = 2.346e-2 of Z²）を CRT 直接列挙でバケット化、P2 = [17,19,23,29,31,37,41] は表引き早期枝刈り、最終候補のみ G の BigInt 厳密検査（G mod q ∈ QR∪{0} は必要条件なので偽陰性なし）——**B=5000 で出版 Python 版（comp0_gsquare_scan.py・アメンド 71）と tested = 99,990,000 / hits = 2 が完全一致（クロスエンジン検証）**。**B=10⁵ 完走（約 2 分）: tested = 39,999,800,000（4×10¹⁰ 点 = 出版 10⁸ 点の 400 倍）・visited 938,527,438・sieve-pass 8,199,912・exact 8,199,556・hits = 2（G(±1,±1) = 16 = 4² のみ）**——予想 P-G の有限検証域を 400 倍に拡張。初回 B=10⁵ 実行は b 開始点の floor 符号バグで約 1/13 しか走査せず hits = 0（(1,1) 未訪問・INVALID ログとして保存・修正後に全走査で hits 2）。(2) **補題 P-G1（全称・紙証明つき多項式恒等式）**: すべての a,b ∈ Z に対し **4·G(a,b) + (p² − 2d²)² = p²(p+4)(p+12)**（s = a+b・p = ab・d = a−b）。導出: G の平方完成 4v² + (2s²−p²−8p)² = p²(p+4)(p+12) に s² = 4p+d²（(a+b)²−4ab 恒等式）を代入すると 2s²−p²−8p = 2d²−p² となり右辺の s 依存が消滅。機械検証: comp0_pg_identity.js・|a|,|b| ≤ 200 の 160,801 点 BigInt 全称チェック ALL PASS。**系（G 平方の必要条件・和二乗定理）**: G = v² なら (2v)² + (p²−2d²)² = p²(p+4)(p+12) は和二平方 → **素数 q ≡ 3 (mod 4) は p+4 と p+12 のそれぞれに偶数冪でしか現れない**（gcd(p+4,p+12) | 8・奇 q は一方のみに現れる）——p に対する強い疎条件（密度 ~C/√log x）。G(1,1) = 16 では 65 = 1²+8² = 5·13（ともに 1 mod 4）。P-G 攻撃の 3 経路: ①p+4・p+12 の 3mod4 素因数冪の偶数性 ②Z[i] での (2v+i(p²−2d²)) の分解と p²(p+4)(p+12) の素因数との整合 ③s² = 4p+d² の Pell 型制約との組み合わせ。(3) **elim_comp0_p111.py 完走**: Δ(1,1,1) = 16,384 = 128²（定理 EQ3 の Δ = 1024a⁴G と G(1,1) = 16 で整合）・記号消去エンジンの (1,1,1) 0 等対の整数解 240 件が **unique union 1 にすべて帰着**（rows [[59,60],[59,61],[60,61]]・sums (119,1,1)・span-2 類）——P-G が真なら 0 等対 (1,1,1) comp0 は (a,b) = (1,1) のこの族のみという主張 53 の還元の直接傍証。
     エピステミック: 補題 P-G1 は紙証明つき多項式恒等式（全称・160,801 点機械検証は補強）・系は和二平方定理からの帰結（全称）・P-G は予想のまま（4×10¹⁰ 点・有限検証）・elim p111 はエンジンによる有限整数解列挙（240 解→unique union 1）・11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
+56. **δ₃ fast64 m=38 完走・予測全 EXACT・T(2,2,2) 完全分解 8 点目・(2,3,3) 階段 out-of-sample 6 点目（K2076 アメンド 19・アメンド 74・2026-12-11）**: m=38 単一 walk（環境リセットで 4 度死亡・ckpt から RESUME〔nextI = 1,792 → 5,888 → 16,896 → 23,552 → 30,767 完走・m=35/37 と同一パターン〕・CHECKS 全 true・atoms 30,767・n220 26,391・pairsP 79,063,459・elapsed 8,139,321ms・weight-assembly 全桁厳密）。**d3 = 12457415057/150089296464**（d3·m³ = 4554.377・d3·m³ は m=33..38 で 4778.221 → 4724.781 → 4669.602 → 4628.891 → 4585.857 → 4554.377 と単調減少で m* > 38 と整合）。**m=38 予測 32 項目すべて EXACT**（verify_m38.sh・閉形式 15 + counter133/counter223_indep m=38 交叉 9 + counter123 m=38 交叉 8）: C(38) = 292（T(2,1,2) = 5840 = 20·292・新テンプレート span は k = 37 の 1 解・テンプレート span 表 k = 31..37 で 33/35/37 に各 1）・T(1,2,2) = 6600・f′(38) = 1478（差分 +82・span-37 流入 Type M 0 + Type O 0・(1,2,2) span-37 類 2）・comp3 = 123,823 = QP(38)〔テンプレート三角形 292 = C(38) + 純三角形 123,531 = QP−C・主張 47 系 2 の m=38 点〕・comp0 = 196·292+72・comp2 = 36·292〔主張 47 系 1 の m=38 点〕・comp1 = 162·292+1478・**T(2,2,2) = 240,421 = 394·292+72+1478+123,823（完全分解 8 点目）**・(0,3,3) = 8,436 = C(38,3)（G3）・(1,2,3) 軌道和 = 980〔counter123 m=38: (1,2,3) = 46・(2,1,3) = 104・(1,3,2) = 340・全キー comp0 = 0・comp1 = t は comp1 exactness の m=38 点〕・(1,3,3) 軌道和 = 3,515,872〔counter133 m=38・A(37) 流入 19,600〔ncls 6,264〕・per-key 1215834/1084204/1215834・c3 = 0 は CL1 の m=38 点〕・(2,2,3) 族 = 1,651,548/1,715,928/1,651,548〔counter223_indep m=38・族計 5,019,024・c3 = 0 は CL2 の m=38 点〕・uHisto[5] = 19,040 = 2·6600+5840・contrib·m³ = 108·19040/37² = **1502.060**（トラジェクトリ 1495.000(37) → 1502.060(38)・上昇 5 点継続・限界 1666.9614）。
+    **(2,3,3) comp3 階段予測 EXACT（out-of-sample 6 点目）**: K2106 の B_comp3 表（周期 12・次数 3 QP・s ≤ 150 全点検証済み・B_comp3(37) = 2,016,324 は新点）から事前予測 Σ_{s=2}^{37}(38−s)·B_comp3(s)/3 = **49,232,952** が walk の 3 順序すべて（(2,3,3)/(3,2,3)/(3,3,2)）で EXACT・階段/3 恒等式の walk 側 out-of-sample は m=33..37 の 5 点に続き 6 点目・counter233 計算構造チェーン（主張 34..43）と fast64 walk の 2 独立エンジンが m=38 で交叉一致。**(3,3,3) comp3 = 765,419,964 は閉形式なしの新点**（対角成分 6·C(38,3) = 50,616 は全称確定〔定理 N333 の階段和〕・非対角 765,369,348 が s ≤ 11 測定外の新データ・K2106 次課題）・216·T(2,2,2)/m³ = 946.40（(2,2,2) 行 R 部は m=35 極小後減衰継続）。
+    **事前登録の強化（walk 完走前の独立確定）**: counter133 m=38（229,207ms）と counter223_indep m=38（533,370ms）は独立直接列挙で (1,3,3)/(2,2,3) 族の全 per-key T・comp を完走前に確定・counter123 m=7..39（内蔵 validation ALL PASS・スパン {6,7,9,15,17,18,21} は出版 n123 表と完全一致）は (1,2,3) 軌道和 980 を事前確定。**crosscheck_counter_logs.js** は閉形式チェーン（C・f′・T(1,2,2)・T(2,1,2)・comp0/1/2）と出版 counter 直接列挙（m=31..54・77..79）を全点照合し **189 項目・27 m 値・違反 0・ALL PASS**（m=77..79 は較正範囲 m ≤ 54 の 2 倍超の遠方 out-of-sample・counter 側 comp2_tpl:false は k 有界テンプレート表の artifact で完全閉形式 C(m) に対する comp2 = 36C は全 27 点 EXACT〔deficit = 36×新テンプレート数と整合〕）。m=39 の counter 値も事前測定・登録（(1,3,3) 軌道和 3,814,454〔per-key 1317771/1178912/1317771〕・(2,2,3) 族 5,432,841 = 1788831/1855179/1788831・(1,2,3) 軌道和 1,020 = 48+108+354・m=39 walk 出版時の照合対象）。
+    エピステミック: m=38 の値はすべて有限確定値（単一 walk + 独立 counter 交叉 + 事前登録済み閉形式予測）・QP・comp0/comp2 恒等式・G3・CL1/CL2・comp1 exactness の全称主張は出版済み紙定理（本主張はその m=38 検証点の追加）・(2,3,3) 階段は B_comp3 表の全称検証（s ≤ 150）に依存・m* 予測は κ₄ 未確定のまま・11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
 ## ファイル
 
 - `scripts/profile_counter.js` — per-U 構造カウンター（VAL/DUMP 付）。
@@ -2006,6 +2010,31 @@
   （出版 precedent 形式・T(2,2,3) = 1,519,095・T(2,3,2) = 1,581,337・
   comp3 = 0 は CL2 の m=37 点・スパン表 s≤35 は m=36 run と行同一・
   span 36 ncls 4272・VALIDATION ALL PASS・主張 48）。
+- `output/q4_delta3_fast64_38.log` — m=38 完走ログ（fast64・環境リセットで 4 度
+  死亡し ckpt から RESUME〔1,792 → 5,888 → 16,896 → 23,552 → 30,767〕・
+  CHECKS 全 true・perProfile 23 セル・(2,3,3) comp3 = 49,232,952 =
+  階段予測 EXACT・主張 56）。
+- `output/q4_delta3_fast64_38_ckpt.json` — m=38 最終 ckpt
+  （nextI = 30,767・完走状態・主張 56）。
+- `output/counter133_m38.log` — (1,3,3) m=38 完走ログ（軌道和
+  3,515,872・A(37) 流入 19,600〔ncls 6,264〕・per-key comps ともに
+  c3 = 0 は CL1 の m=38 点・span 表 s ≤ 37・主張 56）。
+- `output/counter223_indep_m38.log` — (2,2,3) m=38 完走ログ
+  （T(2,2,3) = 1,651,548・T(2,3,2) = 1,715,928・族計 5,019,024・
+  comp3 = 0 は CL2 の m=38 点・主張 56）。
+- `output/counter133_m39.log` — (1,3,3) m=39 事前測定ログ（軌道和
+  3,814,454・per-key 1317771/1178912/1317771・c3 = 0・m=39 walk
+  出版時の照合対象・主張 56）。
+- `output/counter223_indep_m39.log` — (2,2,3) m=39 事前測定ログ
+  （族計 5,432,841 = 1788831/1855179/1788831・c3 = 0・主張 56）。
+- `output/counter123_7_39.log` — (1,2,3) m=7..39 完走ログ
+  （m=38 軌道和 980〔46/104/340〕・m=39 1,020〔48/108/354〕・内蔵
+  validation ALL PASS・全キー comp0 = 0・comp1 = t・主張 56）。
+- `output/crosscheck_counter_31_54_77_79.log` — 閉形式チェーン × 出版
+  counter 全点照合（m=31..54・77..79・189 項目・違反 0・ALL PASS・主張 56）。
+- `scripts/crosscheck_counter_logs.js` — 照合スクリプト（閉形式チェーン
+  C・f′・T(1,2,2)・T(2,1,2)・comp0/1/2 を出版 counter ログとフィールド
+  単位で独立照合・主張 56）。
 - `scripts/counter333_perspan.js` — (3,3,3) per-span 分解カウンター
   （counter333_calculus.js に span 別 B_c(s)・対角分割抽出を追加・
   SPAN333 行に cls/dcls/B/dB 表・m=12/13 で VALIDATION ALL PASS・
@@ -2116,6 +2145,7 @@ python3 scripts/ie_tier_analysis.py            # IE 階層ブッキング検証�
 MMIN=31 MMAX=32 node scripts/verify_q4_delta3_fast.js # 重い δ₃（m=31..32 のみ有効・m ≥ 33 はアメンド 39 で無効）
 MMIN=33 MMAX=35 node scripts/verify_q4_delta3_fast64.js # 重い δ₃ 64 ビット版（m ≥ 33 は必ずこちら・CKPT 付き）
 MMIN=33 MMAX=33 CKPT=ckpt33 CKPT_EVERY=27 node scripts/verify_q4_delta3_fast64.js # m=33 完走例（CKPT=dir・中断時 RESUME=1 で再開・主張 28）
+MMIN=38 MMAX=38 CKPT=ckpt38 CKPT_EVERY=256 RESUME=1 PROGRESS=1 node scripts/verify_q4_delta3_fast64.js # m=38 完走例（RESUME 鎖 1,792→5,888→16,896→23,552→30,767・verify_m38.sh 32 予測 ALL EXACT・主張 56）
 MMIN=7 MMAX=26 node scripts/counter123.js        # (1,2,3) 検証（出版値・K2076 T6h）
 MMAX=20 node scripts/atomdump123.js              # (1,2,3) 原子ヒストグラム
 BMAX=3000 node scripts/comp0search.js             # comp0 Diophantine 探索
@@ -3206,3 +3236,5 @@ node scripts/comp0_pg_identity.js 200            # 補題 P-G1 恒等式の全�
 - **アメンド 72（2026-12-11）**: 主張 54 を追加（stream m=17 完走: famTot = 21,439,918 = PUB ✓・**B(16) = (45,682・222,340・746,558・433,350)**・comps(17) = (1,302,630・4,548,846・10,950,442・4,638,000)・clsAct(16) = 1,066,503・B(2..15) は m=17 でも同一。**clsAll(16) = 57,396,375 は閉形式の第 2 事前予測厳密命中**（s=2..16 の 15 点 ALL PASS）。**鏡映補題 MIRROR（全称・紙証明）**: x→s−x の involution——s 奇数は不動クラスゼロ → clsAll・clsAct とも偶数・s = 2n 偶数は不動クラス n³−(n−1)³ = 3n²−3n+1（奇数）→ clsAll 奇数・s=2..16 の 15 点機械照合 ALL PASS。STAIR17 階段独立検証 PASS・QP 検定拡張〔B3 s=2..16・comp3 m=4..17〕で棄却再確認）。ファイル欄に `output/counter333_stream_17.log` を追加・clsall_closed.js（MIRROR・STAIR17 セクション追加）と qp_test_333.py の記述を更新・MANIFEST に 1 pin 追加 + 4 pin 更新・K2106 アメンド 15・セッションログ追記 71。
 
 - **アメンド 73（2026-12-11）**: 主張 55 を追加（**comp0 完備性 II: P-G 400 倍検証拡張と補題 P-G1**——CRT バケットスキャナ comp0_gsquare_scan_bucket.js〔P1=[3,5,7,11,13] 生存類 CRT 列挙・B=5000 で出版 Python 版と tested/hits 完全一致・B=10⁵ で tested 39,999,800,000 = 4×10¹⁰ 点・hits 2 = ±(1,1) のみ〕・**補題 P-G1〔4G + (p²−2d²)² = p²(p+4)(p+12)・全称・160,801 点 BigInt 検証 ALL PASS〕**・**系〔G 平方 ⟹ p²(p+4)(p+12) は和二平方・q ≡ 3 (mod 4) は p+4/p+12 のそれぞれに偶数冪〕**・elim_comp0_p111.py 完走〔Δ(1,1,1) = 128²・整数解 240 → unique union 1 = span-2 (1,1) 族〕・初回 B=10⁵ バグは INVALID ログで開示）。ファイル欄に scripts 2 件・output 4 件を追加・MANIFEST に 6 pin 追加・K2120 に P-G 検証拡張セクション追記・セッションログ追記 72。
+
+- **アメンド 74（2026-12-11）**: 主張 56 を追加（**δ₃ fast64 m=38 完走・予測全 EXACT**——32 項目〔閉形式 15 + counter 交叉 17〕・C(38) = 292〔新テンプレート span k=37 が 1 解〕・f′(38) = 1,478〔差分 +82・span-37 流入 0〕・**T(2,2,2) = 240,421 完全分解 8 点目**〔394C+2(m−2)+f′+QP〕・(2,3,3) comp3 = 49,232,952 階段 out-of-sample 6 点目〔B_comp3(37) = 2,016,324 新点を含む〕・(3,3,3) comp3 = 765,419,964 閉形式なし新点〔非対角 765,369,348〕・contrib·m³ = 1502.060 上昇 5 点継続・d3 = 12457415057/150089296464・d3·m³ = 4554.377 単調減少で m* > 38）。counter133/counter223_indep/counter123 m=38 は walk 完走前の独立直接列挙で事前確定・crosscheck_counter_logs.js で閉形式チェーンを m=31..54・77..79 で照合（189 項目・違反 0・ALL PASS）・m=39 counter 値を事前登録。ファイル欄に output 8 件・scripts 1 件を追加・MANIFEST に 9 pin 追加・K2076 アメンド 19（T6r）・セッションログ追記 73。

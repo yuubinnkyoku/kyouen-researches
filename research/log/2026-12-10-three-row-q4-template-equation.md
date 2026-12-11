@@ -3456,3 +3456,42 @@ m=37 最終区間二重計算一致の記録・開示修正と K2076 frontmatter
    無関係・11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain
    owner 専限・check.py/build.py 未実行（repo checkout なし・慣例開示）・
    パソコン到達不可（scheduled task 実行）。
+
+
+## 追記 73（2026-12-11 10:44-11:3xZ・高速レーン: m=38 walk 完走・出版 + comp0 完備性 III の記号消去）
+
+1. **m=38 walk 完走・出版（主成果 1・主張 56・アメンド 74）**: 前セッション
+   walker 死亡（10:35Z・nextI=23,552）を受け 10:44Z に RESUME=1 で再開
+   （RESUME 鎖: 1,792 → 5,888 → 16,896 → 23,552 → 30,767 完走・後半
+   ~0.164 s/atom）・11:00:12Z 完走（atoms 30,767・CHECKS 全 true・
+   elapsed 8,139,321ms）。verify_m38.sh **32 予測 ALL EXACT**（閉形式 15 +
+   counter133/counter223_indep m=38 交叉 9 + counter123 m=38 交叉 8）。
+   出版: kit 主張 56・アメンド 74・K2076 アメンド 19（T6r）・本追記・
+   MANIFEST 9 pin・output 8 件〔q4_delta3_fast64_38.log・同 ckpt・
+   counter133_m38.log・counter223_indep_m38.log・counter133_m39.log・
+   counter223_indep_m39.log・counter123_7_39.log・
+   crosscheck_counter_31_54_77_79.log〕+ scripts 1 件
+   〔crosscheck_counter_logs.js〕。T(2,2,2) = 240,421 完全分解 8 点目・
+   (2,3,3) comp3 = 49,232,952 階段 out-of-sample 6 点目・(3,3,3) comp3 =
+   765,419,964 は閉形式なし新点・contrib·m³ = 1502.060（上昇 5 点継続）・
+   d3·m³ = 4554.377（単調減少・m* > 38）。
+2. **comp0 完備性 III: 残る {2,1,0} 4 配置を ℝ 上の紙証明で閉鎖（主成果 2・
+   主張 57 として別コミットで出版予定）**: {0,0,2}/{2,2,0} と {1,1,0}/{1,1,2}
+   の 0 等対 comp0 排除。E0 2 原子の完全マッチング（補題 A）から
+   {0,0,2} は E2 第 3 原子の連立を消去すると主張 53 の EQ2 最終二次式と
+   同一の (dz−2dy)²S1²±2εdz(dz−2dy)(dz−dy)S1+dz²[(dz−dy)²+4] = 0
+   （判別式 −16dz²(dz−2dy)² < 0）に帰着・{1,1,0} は z_d=z0 で
+   (z0−x0)²+4 = 0・z_d=z1 で (w−2s)²n²+2sw(w−2s)n+s²(w²+16) = 0
+   （判別式 −64s²(w−2s)² < 0）。機械確認: 補題 1 式 vs 直接円判定
+   240,000 チェック不一致 0・E0/E1 ペア構成クラス 42,623/433,410 個で
+   第 3 原子出現 0・P = s²Q 因数分解 1,408 点・EqZ1 因数分解 891 点。
+   これにより **comp0 = 196C+2(m−2) の無条件化は予想 P-G のみに依存**
+   （主張 53 の {2,1,0} 4 配置は予想から全称定理へ昇格）。
+3. **m=39 walk 再開（11:04Z・本セッション）**: 10:00:37 ckpt
+   （nextI=3,840）から RESUME=1 で再開（RESUME 鎖: 0 → 3,840 → 継続中・
+   claim 11:04Z 補記）。PROG 4,096/33,170 @11:05Z・ETA は次回セッション。
+4. エピステミック: m=38 の値は有限確定値・EQ4/EQ5（{0,0,2}/{1,1,0} 排除）
+   は ℝ 上の全称紙証明（記号消去+機械検証）・P-G は予想のまま・11×11 空盤は
+   UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
+   check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可
+   （scheduled task 実行）。
