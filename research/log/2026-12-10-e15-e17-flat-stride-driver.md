@@ -317,3 +317,60 @@ verdicts are NOT consumed; WIN/LOSS adjudication is chain-owner-only;
 pn/dn and solved counts are not distances or outcomes. check.py/
 build.py not run (no repo checkout in this environment; standing
 disclosure). Author computer unreachable (scheduled task execution).
+
+## Session E (2026-12-11 ~01:10-02:2xZ: wave-6i byte-pair completion + Amendment 11 publication; w6g run6 cycle#11; w6i pair death discovery)
+
+1. **Recovery and claims.** A fresh hourly execution of this lane
+   found three live sibling lanes (w6j pass-1 measure walking with
+   cumAssigned 576/1050 at 01:09Z, the w6c takeover resuming run1 from
+   cyclesDone=78, and the previous execution's w6i byte-pair launched
+   00:35Z). The w6g branch (neg(1338397,1020548), boundD3 1,770) had
+   been stood down at 00:56Z with its checkpoint stale at cyclesDone=10
+   (00:51Z); this lane claimed it, resumed run6 with E16_RESUME=1
+   (pinned bundle 04869e4f), and landed cycle#11 at 01:21:58Z (lam
+   1,107,261,778, events 0, 75 groups / 75 classes - new fact beyond
+   cycle#10), advancing the checkpoint to cyclesDone=11 (839/3,857
+   groups, 21.8%).
+2. **w6i pair death discovered.** The previous execution's w6i
+   byte-pair (fresh re-execution in e16-ckpt-w6i-pair, launched
+   00:35Z) was found stale at cyclesDone=2 (mtime 00:41Z, 33+ min) -
+   the ~00:50Z environment reset that killed the w6j walker also
+   killed it. The w6i judgment itself was complete (00:35Z: exact
+   neither 4, bound 8,528 -> 8,380), but the byte-pair verification
+   and the Amendment 11 publication were blocked on it. This lane
+   paused the w6g walker AT the cycle#11 boundary (zero walk loss;
+   the checkpoint was already written) and switched the CPU to the
+   pair resume (E16_RESUME=1 from cyclesDone=2, bundle 9970a83b,
+   launched 01:24:47Z). The pair resumed cleanly and landed cycles
+   #3-#23 over 01:26-02:10Z (every lambda, event count, and
+   group/class count EXACT vs the judgment run's facts - 21/21,
+   including events=1 on cycle#20 and the period-repetition
+   pattern), then the ~02:11Z reset killed it mid-cycle#24 (its
+   log/err lost to the open-file sync gap; the checkpoint survived
+   at cyclesDone=23, all 21 cycle facts recorded in the lane log
+   before the loss). Pair run3 (E16_RESUME=1 from cyclesDone=23,
+   02:12Z) walked the final cycle (lam 484,094,384, 30 groups /
+   30 classes - 22/22 EXACT) and completed at 02:15:54Z: the pair's
+   stdout is byte-identical to the judgment run's (sha256
+   8c5140f3...) and its complete checkpoint is byte-identical to
+   run2's (sha256 768e3815...), closing the resume-equivalence
+   question across three resume generations (from cyclesDone=3, 2,
+   and 23).
+3. **Publication.** Amendment 11 (this README section) publishes the
+   wave-6i judgment: the 4 kit scripts, output/w6i-run2/ (the
+   completing run's stdout, stream diag, and complete checkpoint),
+   output/w6i-pair/ (the byte-pair's stdout, stream diag, and
+   complete checkpoint), and data/w6i-cycle-census.jsonl (the
+   24-cycle census, Sigma-lam 8,713,353,078, 624/624 groups).
+   K2039 amendment 9 records the judgment. w6g stays in flight at
+   cyclesDone=11 with this lane (run7 resumes after the pair
+   completes); w6c run1 is owned by the takeover lane; the w6j
+   pass-1 measurement continues with its owning lane.
+
+Epistemic state (Session E): 11x11 empty-board outcome UNKNOWN. The
+wave-6i judgment is a neither-orbit bound shrinkage only (8,528 ->
+8,380); no verdict is consumed; WIN/LOSS adjudication is
+chain-owner-only; pn/dn and solved counts are not distances or
+outcomes. check.py/build.py not run (no repo checkout in this
+environment; standing disclosure). Author computer unreachable
+(scheduled task execution).

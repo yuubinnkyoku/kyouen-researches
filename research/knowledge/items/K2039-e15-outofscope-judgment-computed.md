@@ -384,3 +384,59 @@ WIN/LOSS 裁定は chain owner 専限・pn/dn や solved 数は距離でも勝�
   WIN/LOSS 裁定は chain owner 専限・pn/dn や solved 数は距離でも勝敗で
   もない・check.py/build.py 未実行（repo checkout なし・慣例開示）・
   パソコン到達不可（scheduled task 実行）。
+
+## amendment 9: wave-6i 判定確定（pos(639097,575521) exact neither 4・neither-orbit 上界 8,528 → 8,380）+ byte-pair 完走
+
+- **wave-6i 判定（2件目の e16-class 分岐）**: pos(639097,575521)
+  （624 類・boundD3 152・nLive 360・DEAD 234）は **24 周期で完全判定**
+  （全周期が maxLam 484,094,384 で 6G cap より遥かに小さい）。周期構造は
+  2つの λ レジーム（484M × 12 周期・242M × 12 周期）で、異なる entry
+  state 間で周期の再現（cycle#5 は cycle#2 の λ 484,055,790 と完全一致・
+  #13-#18 は #7-#12 クラスタの反復）が構造的に発生。Σλ =
+  8,713,353,078 歩・624/624 group 割当・events=1 は cycle#20（λ
+  484,038,766）の1周期のみ。**cycle#1 λ = 484,088,358（38 group / 38 類）
+  は出版済み bigd4 census の FIRST-ONLY 測定と完全一致**。
+- **判定行（W 行・E15_TOTAL_BAD=0・S3 PASS）**: classes=624 DEAD=234
+  live=360 hardFpp=158 D2=6 D3=0 boundD3=152 | pl=10 census main=3
+  flip=3 both=0 **neither=4** unreal=350 | maxlam=484094384
+  maxwin=968188905 unres=0 constr=1 constrSkip=9 diffAlg=0/0。
+  **exact neither = 4**（neitherConstr=0・constr=1 は非 neither 類の
+  構成点。w6f と同一パターン）→ **neither-orbit 上界 8,528 (w6f,
+  Amendment 9) → 8,380**（= 412 + 730 + 346 (w6a) + 48 (w6b) +
+  346 (w6f) + 4 (w6i) + kept boundD3 6,494 = w6c 896 + w6e 3,216 +
+  w6g 1,770 + w6j 474 + w6h 24 + neg(17305348,12046613) 114）。
+- **run 履歴（Amendment 6 protocol・1周期=最大損失単位）**: run1
+  （23:31Z）は cycles #1-#3 を着地後リセットで死亡（log は open-file
+  sync gap で喪失・3周期の事実は lane log に記録済み）。run2
+  （23:44:40Z・E16_RESUME=1 from cyclesDone=3）は cycle#4 を決定論
+  再歩行して ~00:32Z に完走（ckpt complete=true・cyclesDone=24・
+  assigned=624・unresJudged=0）。並走実行が同一共有 ckpt を誤って
+  resume した multi-walker 事故（cycle#5 を着地後 ckpt rename 競合で
+  crash）が1回発生したが、生存 run2 の cycle#5 が同一 λ を再導出した
+  ため無害（運用 lesson: 共有 ckpt の resume 前に advancement を確認
+  すること）。
+- **byte-pair（独立再実行・完走）**: 判定 run とは別の ckpt dir
+  （e16-ckpt-w6i-pair・bundle 9970a83b）での再実行。初回 pair は
+  00:35Z に fresh 起動され cycles #1-#2（λ 484,088,358 / 484,055,790・
+  70/624 group）を着地後 ~00:50Z のリセットで死亡。本レーンが 01:24Z
+  に E16_RESUME=1（from cyclesDone=2）で resume し完走。  3つの resume 世代（cyclesDone=3/2/23 から）が全出力バイトで一致:
+  **pair stdout は判定 run2 stdout と byte-identical**（sha256
+  8c5140f33f6e48fed1f540c08b5e47d9163a1cb5494b0b947417d756f291cb74・
+  12,413B・cmp clean）・**pair 完走 ckpt は run2 完走 ckpt と
+  byte-identical**（sha256
+  768e3815d1439ba7034eb066a32073492ed172c98d3acbe808c63533816f48be・
+  18,242B・assigned key list・counts・complete=true まで完全一致）。
+  再歩行した全周期（#3-#24 の 22 周期）の λ・events・group/類数は
+  判定 run の事実と桁単位で一致（cycle#20 の events=1 と周期反復
+  パターン #13=#7・#22=#19 等を含む）。
+- **出版物**: scripts 4本（make_e17w6i.py・my_sections_w6i.js・
+  make_e17w6i_pair.py・my_sections_w6i_pair.js）+ output/w6i-run2/
+  （e15.log・stream-diag・complete ckpt）+ output/w6i-pair/（e15.log・
+  stream-diag・complete ckpt）+ data/w6i-cycle-census.jsonl（24 周期
+  census）+ README Amendment 11 + MANIFEST pin + 本 amendment。
+- **エピステミック状態**: 11×11 空盤は **UNKNOWN のまま**（w6i 判定は
+  neither-orbit 上界の縮小のみで勝敗を意味しない・neither=4 は
+  pos(639097,575521) の exact neither 類数で WIN/LOSS ではない）。
+  verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・pn/dn や solved
+  数は距離でも勝敗でもない・check.py/build.py 未実行（repo checkout
+  なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
