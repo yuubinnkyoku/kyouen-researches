@@ -10,8 +10,11 @@ What is new, and what is only re-gated.
 New.
   ``D``            the *dead complex*: the subcomplex carried by the orbits whose
                    stabiliser contains an odd permutation.  It is a complex of
-                   ``F_2``-vector spaces, round 88 never computed its homology, and it has
-                   no counterpart in the untwisted complex at all.
+                   ``F_2``-vector spaces and it has no counterpart in the untwisted
+                   complex at all.  Its homology *dimensions* were already computed and
+                   stored by round 88 as ``betti_f2_dead``; this round compares the two
+                   computations on all 32 rows, adds the dead differential's ranks and the
+                   bridge, and uses ``D`` as a summand rather than as an isolated object.
   ``cone``         ``C_H = Cone(B)`` for the degree-``(-1)`` chain map ``B: L -> D``.  On a
                    row where ``B_* = 0`` the cone splits and ``H_*(C_H) = H_*(L) (+)
                    H_*(D)``, which is an exact prediction of every summand.
@@ -65,11 +68,12 @@ C82 = _load("capchar91", os.path.join(R82, "capchar.py"))
 M65 = _load("morse91", os.path.join(R65, "morse.py"))
 import transfer as T  # noqa: E402
 import blocks as B  # noqa: E402
+import integral as I  # noqa: E402
 import cone as K  # noqa: E402
 
 BOARDS = ("doily", "GQ(2,4)", "W(3,3)", "H(3,4)")
 PRIMES = (2, 3, 5, 7)
-CALIBRATION_BOARDS = ("doily", "GQ(2,4)")
+CALIBRATION_BOARDS = ("doily",)
 CALIBRATION_LIMIT = 200
 
 
@@ -115,40 +119,57 @@ def _weight(mask):
 
 
 def _apply(columns, mask):
-    """Apply a matrix given as columns (bitsets over rows) to a chain bitset."""
+    """Apply a matrix given as columns (bitsets over rows) to a chain bitset.
+
+    An index past the end raises: swallowing it would shorten the product and turn a
+    nonzero defect into a silent zero, which is exactly what a relation gate must not do.
+    """
     out = 0
     rest = mask
     while rest:
         bit = rest & -rest
         index = bit.bit_length() - 1
-        if index < len(columns):
-            out ^= columns[index]
+        if index >= len(columns):
+            raise IndexError("chain index %r outside %d columns" % (index, len(columns)))
+        out ^= columns[index]
         rest ^= bit
     return out
 
 
-def calibration(published, name, side, levels, n_points):
-    """The trivial subgroup: no stabiliser is nontrivial, so ``D = 0`` and ``C_H = C``."""
+def calibration(name, side, levels, n_points, roster, exact_rows):
+    """Recompute a small board's rows with round 89's engine, from the block model.
+
+    Two things, and only the first is a check that can fail.
+
+    The exact engine is round 89's: ``integral.chain_matrices`` reads the same block record
+    this round reads, gives each chain group its modulus and runs the Smith form.  Its
+    answer is compared with round 89's stored vector, so this establishes that the record
+    is the same object and that the round-89 numbers are reproducible -- it is *not*
+    evidence for the cone, because the cone plays no part in it.
+
+    The second is structural: the trivial subgroup makes every orbit live, so ``D = 0`` and
+    the bridge vanishes.  That cannot fail and is recorded as a structural statement, not
+    as a gate.
+    """
     counts = [len(level) for level in levels]
     if max(counts) > CALIBRATION_LIMIT:
         return {"skipped": "too large", "counts": counts}
-    record = B.blocks(levels, [tuple(range(n_points))])
-    dead_dim, _ = K.dead_homology(record)
-    if any(record["dead_counts"]) or any(dead_dim):
-        fail("the trivial subgroup produced a dead orbit", name, side)
-    bridge = K.bridge_on_homology(record)
-    if not all(item["vanishes"] for item in bridge):
-        fail("the trivial subgroup has a nonzero bridge", name, side)
-    entry = published["boards"]["%s/%s" % (name, side)]
-    published_rows = [[k, entry["betti"][k],
-                       [value for value in (entry["torsion"] or []) if value > 1]]
-                      for k in range(len(entry["betti"]))]
-    predicted = K.split_prediction(
-        [[row[0], row[1], []] for row in published_rows], dead_dim)
-    if [canonical_row(row) for row in predicted] != published_rows:
-        fail("the trivial subgroup does not reduce to round 84", name, side)
-    return {"counts": counts, "published_betti": entry["betti"],
-            "matches_round84": True, "dead_counts": record["dead_counts"]}
+    rows = []
+    for label, gens, _order in roster:
+        record = B.blocks(levels, gens)
+        count, diffs = I.chain_matrices(record)
+        fresh = I.homology_from(count, diffs, record["live_counts"], record["dead_counts"])
+        stored = exact_rows[label]["integral_homology"]
+        matches = (stored is not None
+                   and [canonical_row(row) for row in fresh]
+                   == [canonical_row(row) for row in stored])
+        rows.append({"subgroup": label, "recomputed": fresh, "matches": matches})
+        if stored is not None and not matches:
+            fail("the exact engine does not reproduce round 89", name, side, label)
+    trivial = B.blocks(levels, [tuple(range(n_points))])
+    return {"counts": counts, "rows": rows,
+            "matches_round89": all(row["matches"] for row in rows),
+            "trivial_subgroup_dead_free": not any(trivial["dead_counts"])}
 
 
 def analyse(name, side, levels, label, gens, order, stored, exact, base_betti):
@@ -178,9 +199,10 @@ def analyse(name, side, levels, label, gens, order, stored, exact, base_betti):
         "chain_ranks": record["all_counts"],
         "relations": relations,
         "dead_homology": dead_dim,
+        "dead_homology_round88": stored["betti_f2_dead"],
         "dead_differential_ranks": [detail["rank_d_degree"] for detail in dead_details],
-        "dead_complex_is_formal": all(detail["rank_d_degree"] == 0
-                                      for detail in dead_details),
+        "dead_differential_is_zero": all(detail["rank_d_degree"] == 0
+                                         for detail in dead_details),
         "bridge": bridge,
         "split": split,
         "split_prediction": split_prediction,
@@ -190,6 +212,8 @@ def analyse(name, side, levels, label, gens, order, stored, exact, base_betti):
         "f2_matches": f2_matches,
         "integral_homology": actual,
         "integral_unknown": actual is None,
+        "round89_route": exact["route"],
+        "forced_free_ranks": [row[1] for row in stored["live_homology"]],
         "split_matches": (split_prediction == [canonical_row(r) for r in actual]
                           if actual is not None else None),
         "live_homology": stored["live_homology"],
@@ -278,7 +302,7 @@ def main():
                 "rows": [analyse(name, side, level_list, label, gens, sub_order,
                                  stored_rows[label], exact_rows[label], base_betti)
                          for label, gens, sub_order in roster],
-                "calibration": (calibration(published, name, side, level_list, n)
+                "calibration": (calibration(name, side, level_list, n, roster, exact_rows)
                                 if name in CALIBRATION_BOARDS else {"skipped": "board"}),
             }
         boards[name] = entry
@@ -295,11 +319,26 @@ def main():
         "rows_nonsplit": sum(1 for row in rows if not row["split"]),
         "rows_known_integrally": len(known),
         "rows_unknown_integrally": len(rows) - len(known),
-        "split_rows_matching_exactly": sum(1 for row in known if row["split_matches"]),
+        "split_rows_matching_exactly": sum(1 for row in known
+                                           if row["split"] and row["split_matches"]),
         "split_rows_mismatching": sum(1 for row in known
                                       if row["split"] and not row["split_matches"]),
-        "nonsplit_rows_where_split_still_matches": sum(
-            1 for row in known if not row["split"] and row["split_matches"]),
+        # ten of the split rows are round 89's dead-free identity route, where the
+        # comparison is against H_*(L) by construction and therefore not evidence
+        # ten of the split rows are round 89's dead-free identity route, where the
+        # comparison is against H_*(L) by construction and therefore not evidence; and of
+        # the remaining 14, six are dead-free too, so the (+) H_*(D) clause is only
+        # exercised where H_*(D) is nonzero
+        "split_rows_on_the_identity_route": sum(
+            1 for row in known if row["split"] and row["round89_route"] != "computed"),
+        "split_rows_computed_by_round89": sum(
+            1 for row in known if row["split"] and row["round89_route"] == "computed"),
+        "split_rows_with_dead_orbits": sum(
+            1 for row in known if row["split"] and any(row["dead_counts"])),
+        "split_rows_exercising_a_nonzero_dead_homology": sum(
+            1 for row in known if row["split"] and any(row["dead_homology"])),
+        "dead_homology_agrees_with_round88": sum(
+            1 for row in rows if row["dead_homology"] == row["dead_homology_round88"]),
         "f2_rows_matching": sum(1 for row in rows if row["f2_matches"]),
         "rank_matches": sum(1 for row in known if row["rank_matches"]),
         "odd_matches": sum(1 for row in known if row["odd_matches"]),
@@ -308,8 +347,9 @@ def main():
                                   if not item["embeds"]),
         "dead_chains_total": sum(sum(row["dead_counts"]) for row in rows),
         "dead_homology_total": sum(sum(row["dead_homology"]) for row in rows),
-        "rows_with_formal_dead_complex": sum(1 for row in rows
-                                             if row["dead_complex_is_formal"]),
+        "dead_orbit_rows_with_zero_dead_differential": sum(
+            1 for row in rows if any(row["dead_counts"])
+            and row["dead_differential_is_zero"]),
         "torsion_degrees_total": len(torsion),
         "torsion_degrees_with_base_acyclic": len(base_acyclic),
         "torsion_degrees_from_dead_complex": sum(1 for item in torsion
@@ -320,17 +360,18 @@ def main():
                                                        if item["dead_dim"]),
         "base_acyclic_degrees_with_live_torsion": sum(1 for item in base_acyclic
                                                       if item["live_torsion"]),
-        "dead_orbit_rows_with_formal_dead_complex": sum(
-            1 for row in rows if any(row["dead_counts"]) and row["dead_complex_is_formal"]),
         "two_torsion_supported_where_dead_homology_is_zero": sum(
             1 for item in torsion if not item["dead_dim"]
             and any(value % 2 == 0 for value in item["torsion"])),
         "nonsplit_rows_with_an_interaction": sum(
             1 for row in known if not row["split"]
             and any(item["differs"] for item in row["interaction"])),
-        "calibrations": sum(1 for entry in boards.values()
-                            for side in entry["sides"].values()
-                            if side["calibration"].get("matches_round84")),
+        "calibration_rows_recomputed": sum(
+            len(side["calibration"].get("rows", []))
+            for entry in boards.values() for side in entry["sides"].values()),
+        "calibration_rows_matching_round89": sum(
+            1 for entry in boards.values() for side in entry["sides"].values()
+            for row in side["calibration"].get("rows", []) if row["matches"]),
     }
     payload = {
         "round": 91,

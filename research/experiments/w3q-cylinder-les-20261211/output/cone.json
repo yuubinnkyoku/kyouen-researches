@@ -2,14 +2,15 @@
  "aggregate": {
   "base_acyclic_degrees_with_dead_homology": 12,
   "base_acyclic_degrees_with_live_torsion": 28,
-  "calibrations": 2,
+  "calibration_rows_matching_round89": 8,
+  "calibration_rows_recomputed": 8,
   "dead_chains_total": 664,
+  "dead_homology_agrees_with_round88": 32,
   "dead_homology_total": 132,
-  "dead_orbit_rows_with_formal_dead_complex": 4,
+  "dead_orbit_rows_with_zero_dead_differential": 4,
   "embedding_checks": 170,
   "embedding_failures": 0,
   "f2_rows_matching": 32,
-  "nonsplit_rows_where_split_still_matches": 0,
   "nonsplit_rows_with_an_interaction": 6,
   "odd_matches": 30,
   "rank_matches": 30,
@@ -19,9 +20,12 @@
   "rows_split": 24,
   "rows_unknown_integrally": 2,
   "rows_with_dead_orbits": 16,
-  "rows_with_formal_dead_complex": 20,
+  "split_rows_computed_by_round89": 14,
+  "split_rows_exercising_a_nonzero_dead_homology": 6,
   "split_rows_matching_exactly": 24,
   "split_rows_mismatching": 0,
+  "split_rows_on_the_identity_route": 10,
+  "split_rows_with_dead_orbits": 8,
   "torsion_degrees_from_dead_complex": 20,
   "torsion_degrees_total": 58,
   "torsion_degrees_with_base_acyclic": 39,
@@ -43,15 +47,7 @@
       0
      ],
      "calibration": {
-      "counts": [
-       27,
-       216,
-       720,
-       1080,
-       432,
-       72
-      ],
-      "skipped": "too large"
+      "skipped": "board"
      },
      "f_vector": [
       27,
@@ -108,7 +104,6 @@
         1,
         1
        ],
-       "dead_complex_is_formal": false,
        "dead_counts": [
         0,
         1,
@@ -117,6 +112,7 @@
         1,
         1
        ],
+       "dead_differential_is_zero": false,
        "dead_differential_ranks": [
         0,
         0,
@@ -126,6 +122,14 @@
         0
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -167,6 +171,14 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -315,6 +327,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -418,7 +431,6 @@
         13,
         5
        ],
-       "dead_complex_is_formal": false,
        "dead_counts": [
         0,
         5,
@@ -427,6 +439,7 @@
         11,
         4
        ],
+       "dead_differential_is_zero": false,
        "dead_differential_ranks": [
         0,
         0,
@@ -436,6 +449,14 @@
         3
        ],
        "dead_homology": [
+        0,
+        0,
+        2,
+        4,
+        0,
+        1
+       ],
+       "dead_homology_round88": [
         0,
         0,
         2,
@@ -467,6 +488,14 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -642,6 +671,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": false,
        "split_matches": false,
        "split_prediction": [
@@ -778,7 +808,6 @@
         8,
         4
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         0,
@@ -787,6 +816,7 @@
         0,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -796,6 +826,14 @@
         0
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -863,6 +901,14 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        4,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -1045,6 +1091,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -1188,7 +1235,6 @@
         88,
         16
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         0,
@@ -1197,6 +1243,7 @@
         0,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -1206,6 +1253,14 @@
         0
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -1253,6 +1308,14 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        38,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -1395,6 +1458,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "identity dead-free",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -1452,15 +1516,7 @@
       0
      ],
      "calibration": {
-      "counts": [
-       27,
-       216,
-       720,
-       1080,
-       648,
-       72
-      ],
-      "skipped": "too large"
+      "skipped": "board"
      },
      "f_vector": [
       27,
@@ -1517,7 +1573,6 @@
         2,
         1
        ],
-       "dead_complex_is_formal": false,
        "dead_counts": [
         0,
         1,
@@ -1526,6 +1581,7 @@
         2,
         1
        ],
+       "dead_differential_is_zero": false,
        "dead_differential_ranks": [
         0,
         0,
@@ -1535,6 +1591,14 @@
         0
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -1570,6 +1634,14 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -1724,6 +1796,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -1838,7 +1911,6 @@
         22,
         5
        ],
-       "dead_complex_is_formal": false,
        "dead_counts": [
         0,
         5,
@@ -1847,6 +1919,7 @@
         20,
         4
        ],
+       "dead_differential_is_zero": false,
        "dead_differential_ranks": [
         0,
         0,
@@ -1856,6 +1929,14 @@
         3
        ],
        "dead_homology": [
+        0,
+        0,
+        2,
+        0,
+        5,
+        1
+       ],
+       "dead_homology_round88": [
         0,
         0,
         2,
@@ -1887,6 +1968,14 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -2069,6 +2158,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": false,
        "split_matches": false,
        "split_prediction": [
@@ -2209,7 +2299,6 @@
         12,
         4
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         0,
@@ -2218,6 +2307,7 @@
         0,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -2227,6 +2317,14 @@
         0
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -2294,6 +2392,14 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -2476,6 +2582,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -2619,7 +2726,6 @@
         132,
         16
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         0,
@@ -2628,6 +2734,7 @@
         0,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -2637,6 +2744,14 @@
         0
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -2684,6 +2799,14 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        0,
+        6,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -2826,6 +2949,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "identity dead-free",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -2976,7 +3100,6 @@
         2,
         2
        ],
-       "dead_complex_is_formal": false,
        "dead_counts": [
         0,
         1,
@@ -2988,6 +3111,7 @@
         2,
         2
        ],
+       "dead_differential_is_zero": false,
        "dead_differential_ranks": [
         0,
         0,
@@ -3000,6 +3124,17 @@
         2
        ],
        "dead_homology": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         1,
@@ -3060,6 +3195,17 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -3282,6 +3428,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -3451,7 +3598,6 @@
         24,
         6
        ],
-       "dead_complex_is_formal": false,
        "dead_counts": [
         0,
         7,
@@ -3463,6 +3609,7 @@
         17,
         6
        ],
+       "dead_differential_is_zero": false,
        "dead_differential_ranks": [
         0,
         0,
@@ -3485,9 +3632,31 @@
         0,
         0
        ],
+       "dead_homology_round88": [
+        0,
+        0,
+        10,
+        1,
+        0,
+        0,
+        4,
+        0,
+        0
+       ],
        "embedding": null,
        "embedding_holds": null,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "integral_homology": null,
        "integral_unknown": true,
        "interaction": null,
@@ -3589,6 +3758,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "skipped too large",
        "split": false,
        "split_matches": null,
        "split_prediction": [
@@ -3748,7 +3918,6 @@
         40,
         12
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         0,
@@ -3760,6 +3929,7 @@
         0,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -3772,6 +3942,17 @@
         0
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -3922,6 +4103,17 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        22,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -4288,6 +4480,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "identity dead-free",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -4587,7 +4780,6 @@
         360,
         40
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         0,
@@ -4599,6 +4791,7 @@
         0,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -4611,6 +4804,17 @@
         0
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -4683,6 +4887,17 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        360,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -4893,6 +5108,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "identity dead-free",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -5069,7 +5285,6 @@
         2,
         2
        ],
-       "dead_complex_is_formal": false,
        "dead_counts": [
         0,
         1,
@@ -5081,6 +5296,7 @@
         2,
         2
        ],
+       "dead_differential_is_zero": false,
        "dead_differential_ranks": [
         0,
         0,
@@ -5093,6 +5309,17 @@
         2
        ],
        "dead_homology": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         1,
@@ -5143,6 +5370,17 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -5371,6 +5609,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -5544,7 +5783,6 @@
         24,
         6
        ],
-       "dead_complex_is_formal": false,
        "dead_counts": [
         0,
         7,
@@ -5556,6 +5794,7 @@
         17,
         6
        ],
+       "dead_differential_is_zero": false,
        "dead_differential_ranks": [
         0,
         0,
@@ -5578,9 +5817,31 @@
         0,
         0
        ],
+       "dead_homology_round88": [
+        0,
+        0,
+        10,
+        0,
+        16,
+        0,
+        10,
+        0,
+        0
+       ],
        "embedding": null,
        "embedding_holds": null,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+       ],
        "integral_homology": null,
        "integral_unknown": true,
        "interaction": null,
@@ -5691,6 +5952,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "skipped too large",
        "split": false,
        "split_matches": null,
        "split_prediction": [
@@ -5880,7 +6142,6 @@
         40,
         12
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         0,
@@ -5892,6 +6153,7 @@
         0,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -5904,6 +6166,17 @@
         0
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -6046,6 +6319,17 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        0,
+        9,
+        2,
+        1,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -6396,6 +6680,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "identity dead-free",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -6683,7 +6968,6 @@
         360,
         40
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         0,
@@ -6695,6 +6979,7 @@
         0,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -6707,6 +6992,17 @@
         0
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -6783,6 +7079,17 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        0,
+        79,
+        4,
+        1,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -7001,6 +7308,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "identity dead-free",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -7176,7 +7484,6 @@
         2,
         1
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         1,
@@ -7186,6 +7493,7 @@
         1,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -7196,6 +7504,15 @@
         0
        ],
        "dead_homology": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         1,
         0,
@@ -7232,6 +7549,15 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+       ],
        "integral_homology": [
         [
          0,
@@ -7400,6 +7726,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": false,
        "split_matches": false,
        "split_prediction": [
@@ -7511,7 +7838,6 @@
         163,
         45
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         9,
@@ -7521,6 +7847,7 @@
         11,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -7531,6 +7858,15 @@
         0
        ],
        "dead_homology": [
+        0,
+        9,
+        0,
+        3,
+        0,
+        11,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         9,
         0,
@@ -7576,6 +7912,15 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+       ],
        "integral_homology": [
         [
          0,
@@ -7819,6 +8164,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": false,
        "split_matches": false,
        "split_prediction": [
@@ -7996,7 +8342,6 @@
         156,
         56
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         0,
@@ -8006,6 +8351,7 @@
         0,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -8016,6 +8362,15 @@
         0
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -8092,6 +8447,15 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+       ],
        "integral_homology": [
         [
          0,
@@ -8298,6 +8662,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "identity dead-free",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -8458,7 +8823,6 @@
         2016,
         576
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         0,
@@ -8468,6 +8832,7 @@
         0,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -8478,6 +8843,15 @@
         0
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -8542,6 +8916,15 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+       ],
        "integral_homology": [
         [
          0,
@@ -8724,6 +9107,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "identity dead-free",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -8884,7 +9268,6 @@
         2,
         1
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         1,
@@ -8894,6 +9277,7 @@
         1,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -8904,6 +9288,15 @@
         0
        ],
        "dead_homology": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         1,
         0,
@@ -8944,6 +9337,15 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+       ],
        "integral_homology": [
         [
          0,
@@ -9120,6 +9522,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": false,
        "split_matches": false,
        "split_prediction": [
@@ -9245,7 +9648,6 @@
         163,
         45
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         9,
@@ -9255,6 +9657,7 @@
         11,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -9265,6 +9668,15 @@
         0
        ],
        "dead_homology": [
+        0,
+        9,
+        0,
+        3,
+        0,
+        11,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         9,
         0,
@@ -9313,6 +9725,15 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        3,
+        1,
+        0,
+        1
+       ],
        "integral_homology": [
         [
          0,
@@ -9562,6 +9983,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": false,
        "split_matches": false,
        "split_prediction": [
@@ -9759,7 +10181,6 @@
         156,
         56
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         0,
@@ -9769,6 +10190,7 @@
         0,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -9779,6 +10201,15 @@
         0
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -9857,6 +10288,15 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        5,
+        1,
+        0,
+        1
+       ],
        "integral_homology": [
         [
          0,
@@ -10067,6 +10507,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "identity dead-free",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -10230,7 +10671,6 @@
         2016,
         576
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         0,
@@ -10240,6 +10680,7 @@
         0,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -10250,6 +10691,15 @@
         0
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -10314,6 +10764,15 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        17,
+        1,
+        0,
+        1
+       ],
        "integral_homology": [
         [
          0,
@@ -10496,6 +10955,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "identity dead-free",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -10601,21 +11061,138 @@
        30,
        6
       ],
-      "dead_counts": [
-       0,
-       0,
-       0,
-       0,
-       0
+      "matches_round89": true,
+      "rows": [
+       {
+        "matches": true,
+        "recomputed": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ],
+        "subgroup": "G"
+       },
+       {
+        "matches": true,
+        "recomputed": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ],
+        "subgroup": "Sylow2"
+       },
+       {
+        "matches": true,
+        "recomputed": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          2,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ],
+        "subgroup": "Sylow3"
+       },
+       {
+        "matches": true,
+        "recomputed": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          2,
+          [
+           5
+          ]
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          [
+           5
+          ]
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ],
+        "subgroup": "Sylow5"
+       }
       ],
-      "matches_round84": true,
-      "published_betti": [
-       1,
-       10,
-       0,
-       0,
-       0
-      ]
+      "trivial_subgroup_dead_free": true
      },
      "f_vector": [
       15,
@@ -10663,7 +11240,6 @@
         1,
         1
        ],
-       "dead_complex_is_formal": false,
        "dead_counts": [
         0,
         1,
@@ -10671,6 +11247,7 @@
         1,
         1
        ],
+       "dead_differential_is_zero": false,
        "dead_differential_ranks": [
         0,
         0,
@@ -10679,6 +11256,13 @@
         1
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -10719,6 +11303,13 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -10841,6 +11432,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -10918,7 +11510,6 @@
         5,
         2
        ],
-       "dead_complex_is_formal": false,
        "dead_counts": [
         0,
         4,
@@ -10926,6 +11517,7 @@
         5,
         2
        ],
+       "dead_differential_is_zero": false,
        "dead_differential_ranks": [
         0,
         0,
@@ -10934,6 +11526,13 @@
         2
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -10974,6 +11573,13 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -11096,6 +11702,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -11173,7 +11780,6 @@
         6,
         2
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         0,
@@ -11181,6 +11787,7 @@
         0,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -11189,6 +11796,13 @@
         0
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -11229,6 +11843,13 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        2,
+        0,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -11351,6 +11972,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -11428,7 +12050,6 @@
         6,
         2
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         0,
@@ -11436,6 +12057,7 @@
         0,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -11444,6 +12066,13 @@
         0
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -11492,6 +12121,13 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        2,
+        0,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -11630,6 +12266,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -11714,21 +12351,145 @@
        30,
        6
       ],
-      "dead_counts": [
-       0,
-       0,
-       0,
-       0,
-       0
+      "matches_round89": true,
+      "rows": [
+       {
+        "matches": true,
+        "recomputed": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          [
+           2
+          ]
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ],
+        "subgroup": "G"
+       },
+       {
+        "matches": true,
+        "recomputed": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          [
+           2,
+           2,
+           2,
+           2
+          ]
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ],
+        "subgroup": "Sylow2"
+       },
+       {
+        "matches": true,
+        "recomputed": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          2,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ],
+        "subgroup": "Sylow3"
+       },
+       {
+        "matches": true,
+        "recomputed": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          [
+           5
+          ]
+         ],
+         [
+          2,
+          2,
+          []
+         ],
+         [
+          3,
+          0,
+          [
+           5
+          ]
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ],
+        "subgroup": "Sylow5"
+       }
       ],
-      "matches_round84": true,
-      "published_betti": [
-       1,
-       0,
-       10,
-       0,
-       0
-      ]
+      "trivial_subgroup_dead_free": true
      },
      "f_vector": [
       15,
@@ -11776,7 +12537,6 @@
         1,
         1
        ],
-       "dead_complex_is_formal": false,
        "dead_counts": [
         0,
         1,
@@ -11784,6 +12544,7 @@
         1,
         1
        ],
+       "dead_differential_is_zero": false,
        "dead_differential_ranks": [
         0,
         0,
@@ -11792,6 +12553,13 @@
         1
        ],
        "dead_homology": [
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         1,
@@ -11826,6 +12594,13 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -11954,6 +12729,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -12043,7 +12819,6 @@
         5,
         2
        ],
-       "dead_complex_is_formal": false,
        "dead_counts": [
         0,
         4,
@@ -12051,6 +12826,7 @@
         5,
         2
        ],
+       "dead_differential_is_zero": false,
        "dead_differential_ranks": [
         0,
         0,
@@ -12059,6 +12835,13 @@
         2
        ],
        "dead_homology": [
+        0,
+        0,
+        4,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         4,
@@ -12093,6 +12876,13 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -12230,6 +13020,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -12325,7 +13116,6 @@
         6,
         2
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         0,
@@ -12333,6 +13123,7 @@
         0,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -12341,6 +13132,13 @@
         0
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -12381,6 +13179,13 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        2,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -12503,6 +13308,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -12580,7 +13386,6 @@
         6,
         2
        ],
-       "dead_complex_is_formal": true,
        "dead_counts": [
         0,
         0,
@@ -12588,6 +13393,7 @@
         0,
         0
        ],
+       "dead_differential_is_zero": true,
        "dead_differential_ranks": [
         0,
         0,
@@ -12596,6 +13402,13 @@
         0
        ],
        "dead_homology": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "dead_homology_round88": [
         0,
         0,
         0,
@@ -12644,6 +13457,13 @@
        ],
        "embedding_holds": true,
        "f2_matches": true,
+       "forced_free_ranks": [
+        1,
+        0,
+        2,
+        0,
+        0
+       ],
        "integral_homology": [
         [
          0,
@@ -12782,6 +13602,7 @@
         "E_B_plus_B_A": 0,
         "E_squared": 0
        },
+       "round89_route": "computed",
        "split": true,
        "split_matches": true,
        "split_prediction": [
@@ -12853,8 +13674,8 @@
    }
   }
  },
- "digest": "75a94a0e5f3f64edc90c0117bf24d993bb436d2c6c4cc49c8635a01e892f3e54",
- "elapsed_seconds": 118.21,
+ "digest": "8e717cb7b45f690cd57d1042f6c41085043afaa22c996f06b996b771012f8900",
+ "elapsed_seconds": 113.42,
  "round": 91,
  "what": "C_H is the mapping cone of the live->dead chain map; the dead complex D is computed for the first time; on the rows where the cone splits H_*(C_H) = H_*(L) (+) H_*(D) exactly, and the mod-2 layer holds on every row"
 }

@@ -219,11 +219,12 @@ class TestConeSplit(unittest.TestCase):
         self.assertNotEqual(actual, predicted)
 
     def test_rank_is_unchanged_by_the_cone(self):
-        """A finite summand does not move a rank; subtracting ``r_k`` gave ``-1``.
+        """A finite summand does not move a rank, and ``free - r_k`` is refuted by the data.
 
         The chain ``1`` in ``C_H,1 = Z`` has ``d_1(1) = (0, 0, 1)`` in ``Z^2 (+) Z/2``,
         which is *not* zero but *is* killed by 2, so the kernel is ``2Z``, of rank one:
-        ``rank H_1(C_H) = rank H_1(L) = 1``.
+        ``rank H_1(C_H) = rank H_1(L) = 1`` even though ``r_1 = 1``.  The wrong formula
+        would say ``1 - 1 = 0``, and the exact engine says ``1``.
         """
         rec = record([2, 1], [1, 0], live_diff={1: [{}]}, bridge={1: [{0: 1}]})
         ranks = {item["degree"]: item["rank_of_image"]
@@ -233,7 +234,7 @@ class TestConeSplit(unittest.TestCase):
         self.assertEqual([row[1] for row in actual], [2, 1])
         predicted = K.cone_prediction([[0, 2, []], [1, 1, []]], [1, 0], ranks, [0, 0, 0])
         self.assertEqual([item["rank"] for item in predicted], [2, 1])
-        self.assertEqual(predicted[1]["rank"] - ranks[1], 0)
+        self.assertNotEqual(predicted[1]["rank"] - ranks[1], actual[1][1])
 
     def test_dead_complex_homology_hand(self):
         """``E: Z/2 -> Z/2`` an isomorphism kills ``H_*(D)``; the zero map does not."""
@@ -244,24 +245,54 @@ class TestConeSplit(unittest.TestCase):
                         dead_diff={1: [{}, {}]})
         self.assertEqual(K.dead_homology(formal)[0], [1, 2])
 
-    def test_mod2_layer_on_a_hand_cone(self):
-        """The mod-2 formula, against dense elimination on the assembled matrix."""
-        rec = record([1, 1], [1, 1], live_diff={1: [{0: 3}]}, bridge={1: [{0: 1}]},
-                     dead_diff={1: [{0: 1}]})
+    def mod2_matches(self, rec, live_homology):
         dead_dim, _ = K.dead_homology(rec)
         bridge = K.bridge_on_homology(rec)
         ranks = {item["degree"]: item["rank_of_image"] for item in bridge}
-        live_f2 = K.live_f2_dimensions(rec)
-        prediction = K.cone_prediction([[0, 0, []], [1, 0, []]], dead_dim, ranks, live_f2)
+        prediction = K.cone_prediction(live_homology, dead_dim, ranks,
+                                       K.live_f2_dimensions(rec))
         self.assertEqual([item["predicted_f2"] for item in prediction],
                          dense_betti_f2(rec))
+        return ranks
 
-    def test_embeddings_hold_on_a_hand_cone(self):
-        rec = record([2, 1], [0, 0], live_diff={1: [{}]}, bridge={1: [{}]})
-        actual = exact_homology(rec)
-        checks = K.embedding_check(K.dead_homology(rec)[0], actual, actual)
-        self.assertTrue(all(item["embeds"] for item in checks))
-        self.assertTrue(checks)
+    def test_mod2_layer_zero_bridge(self):
+        """The mod-2 formula with ``r_k = 0`` throughout."""
+        rec = record([1, 1], [1, 1], live_diff={1: [{0: 3}]}, bridge={1: [{0: 1}]},
+                     dead_diff={1: [{0: 1}]})
+        ranks = self.mod2_matches(rec, [[0, 0, []], [1, 0, []]])
+        self.assertEqual(set(ranks.values()), {0})
+
+    def test_mod2_layer_nonzero_bridge(self):
+        """The mod-2 formula with a nonzero bridge rank, which is the load-bearing case.
+
+        ``H_1(L; F_2)`` is one-dimensional, the bridge sends its generator to the nonzero
+        class of ``H_0(D) = Z/2``, so ``r_1 = 1`` and the two correction terms cancel the
+        two summands.  A test suite with only ``r_k = 0`` would never exercise them.
+        """
+        rec = record([2, 1], [1, 0], live_diff={1: [{}]}, bridge={1: [{0: 1}]})
+        ranks = self.mod2_matches(rec, [[0, 2, []], [1, 1, []]])
+        self.assertEqual(ranks[1], 1)
+
+    def test_embedding_check_has_teeth(self):
+        """The necessary conditions on fabricated types, in both directions.
+
+        ``embedding_check`` is only ever called with a real ``H_*(C_H)``, so the teeth are
+        tested on types directly: ``Z/2`` sits inside ``Z/4`` and inside ``(Z/2)^2``, and
+        ``Z/4`` does not sit inside ``Z/2``.  Comparing a vector with itself would pass
+        without exercising anything.
+        """
+        self.assertTrue(K.divides_torsion([2], [4]))
+        self.assertTrue(K.divides_torsion([2], [2, 2]))
+        self.assertFalse(K.divides_torsion([4], [2]))
+        self.assertFalse(K.divides_torsion([2, 2, 2], [4]))
+        live = [[0, 1, [2]], [1, 0, []]]
+        smaller = [[0, 1, [2]], [1, 0, []]]
+        larger = [[0, 1, [4]], [1, 0, []]]
+        self.assertTrue(all(item["embeds"] for item in
+                            K.embedding_check([0, 0], live, smaller)))
+        live_big = [[0, 1, [2]], [1, 0, []]]
+        self.assertFalse(all(item["embeds"] for item in
+                             K.embedding_check([0, 0], live_big, larger)))
 
 
 class TestBoards(unittest.TestCase):

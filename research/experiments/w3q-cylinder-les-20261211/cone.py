@@ -35,14 +35,29 @@ Three consequences, none of which needs a Smith form.
       is why torsion can sit in degrees where the untwisted complex is acyclic: the object
       whose homology it is was never a subquotient of ``C``'s.
 
-``B`` is a residue matrix (round 88 stores its entries in ``{0,1}``), and the target
-``D`` has exponent 2, so ``B_*`` factors through ``H_k(L) (x) F_2``: ``B_* = 0`` iff
-``B(Z_k(L; F_2)) subset im(E_k)``.  Everything in this module is therefore ``F_2``
-arithmetic on bitsets, with no integer Smith form anywhere.
+      丁寧に書いておくと、``D`` のホモロジーの**次元**は round 88 が既に
+      ``betti_f2_dead`` として計算して保存している。本モジュールが新しく足すのは
+      死んだ微分の階数、橋 ``B`` のホモロジーへの像、そして ``D`` を ``C_H`` の
+      直和因子として使うことである。``run.py`` は round 88 の
+      ``betti_f2_dead`` と自分の ``dead_homology`` を 32 行すべてで突き合わせる。
 
-The one direction that needs care is that ``H_*(D)`` is *a priori* only ``F_2``-linear
-information about ``C_H``, so a split row is predicted exactly and a non-split row only
-up to a filtration.  ``run.py`` keeps the two apart.
+``B`` is a residue matrix (round 88 stores its entries in ``{0,1}``), and the target
+``D`` has exponent 2.  So ``B_*`` on the *integral* ``H_k(L)`` factors through
+``H_k(L) (x) F_2``, and
+
+    B_* = 0  <=  B(Z_k(L; F_2)) subset im(E_k).
+
+The implication is one way.  ``Z_k(L; F_2)`` is ``H_k(L; F_2)``, which carries the
+Bockstein partner ``Tor(H_(k-1)(L))`` on top of ``H_k(L) (x) F_2``, and the partner can
+map nontrivially into ``H_(k-1)(D)``.  So the test used here is *stronger* than
+``B_* = 0``: a "split" verdict is conservative, never optimistic.  An earlier draft said
+"iff", which is wrong for the same reason.
+
+Everything in this module is ``F_2`` arithmetic on bitsets, with no integer Smith form
+anywhere.
+
+``H_*(D)`` is only ``F_2``-linear information, so a split row is predicted exactly and a
+non-split row only up to a filtration.  ``run.py`` keeps the two apart.
 """
 
 
@@ -57,9 +72,15 @@ def pivot_of(mask):
 
 
 def mask_of(column, n_rows):
-    """Sparse ``{row: coefficient}`` column to a bitset, reducing modulo 2."""
+    """Sparse ``{row: coefficient}`` column to a bitset, reducing modulo 2.
+
+    ``n_rows`` is checked rather than ignored: a row index past the end would otherwise
+    be silently representable in a bitset and would make a product look like zero.
+    """
     out = 0
     for row, value in column.items():
+        if not 0 <= row < n_rows:
+            raise IndexError("row %r outside a column of height %r" % (row, n_rows))
         if value % 2:
             out |= 1 << row
     return out
@@ -209,9 +230,10 @@ def live_f2_dimensions(record):
 def bridge_on_homology(record):
     """The map ``b_k: H_k(L) -> H_(k-1)(D)``, tested for vanishing.
 
-    ``B_*`` lands in a module of exponent 2, so it factors through ``H_k(L) (x) F_2``
-    and ``B_* = 0`` iff every cycle of ``L (x) F_2`` maps into the boundaries of ``D``.
-    Returns per degree ``{"cycles", "hit", "vanishes", "nonzero_images"}``.
+    ``B_*`` lands in a module of exponent 2, so it factors through ``H_k(L) (x) F_2``.
+    ``B_* = 0`` **if** every cycle of ``L (x) F_2`` maps into the boundaries of ``D`` --
+    one way only, see the module docstring.  Returns per degree
+    ``{"cycles", "images_nonzero_in_homology", "vanishes", "rank_of_image"}``.
     """
     degrees = len(record["live_counts"])
     out = []
@@ -294,24 +316,6 @@ def split_prediction(live_homology, dead_dimensions):
         merged = canonical_factors(list(factors) + [2] * extra)
         rows.append([degree, free, merged])
     return rows
-
-
-def torsion_of(row):
-    """The cyclic factors of one homology row, with ``1``s dropped."""
-    return [value for value in row[2] if value > 1]
-
-
-def primary_split(factors, prime):
-    """Cyclic ``prime``-power summands of a list of invariant factors."""
-    out = []
-    for value in factors:
-        rest = value
-        while rest % prime == 0:
-            rest //= prime
-        power = value // rest if rest else value
-        if power > 1:
-            out.append(power)
-    return sorted(out)
 
 
 def highest_two_power(factors):
@@ -444,11 +448,16 @@ def embedding_check(dead_dimensions, live_homology, actual_rows):
 def divides_torsion(smaller, larger):
     """Whether a finite abelian group of type ``smaller`` can embed in ``larger``.
 
-    Necessary conditions, all of which an embedding satisfies: the order divides, the
-    largest invariant factor divides the largest of the target, and a subgroup of a group
-    needing ``r`` generators needs at most ``r``.
+    Necessary conditions, all of which an embedding satisfies: the *2-primary* order
+    divides, the largest 2-power does not grow, and the number of invariant factors does
+    not grow (a subgroup of a group needing ``r`` generators needs at most ``r``).
+
+    This is a one-sided test and deliberately so: an embedding can never fail it, so a
+    failure is decisive, but passing is weak.  Only the 2-primary order is compared --
+    the odd parts are equal on the rows where this is used, and the count of factors is
+    the only odd-side constraint that is checked.
     """
-    if two_part_order(smaller) == 0 or two_part_order(larger) % two_part_order(smaller):
+    if two_part_order(larger) % two_part_order(smaller):
         return False
     if not smaller:
         return True
