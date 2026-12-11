@@ -353,6 +353,38 @@
     5.3·10⁻¹⁰・V2/V3 L 値 1.8·10⁻¹²・6·10⁻¹⁴・V6 ラダー整合
     Y^{−1/2}）。系: c = (5/8)P(∞) は代数恒等式・ΣA ~ 4cX ⟺
     ΣA/X → (5/2)P(∞)（係数 5/2 は引き続き予想）。
+    **cofactor パリティロック恒等式（K2085 アメンド 11・紙証明 +
+    機械確認違反 0）**: odd(n²+8) = s·q（s = X-smooth 小部分・
+    q ∈ {1} ∪ {X 超素数}・高々 1 個）・t := odd(n²+8) mod 8 ∈
+    {1,3}・π(s) := s 内の奇数指数 q≡3(8) 素数の個数とすると、
+    s ≡ 3^π(s) (mod 8) と奇数 s の s² ≡ 1 (mod 8) から
+    **q ≡ t·s (mod 8)・すなわち q ≡ 1 (8) ⟺ π(s) ≡ [t=3]
+    (mod 2)**。t = 1 ⟺ n 奇 ∨ 8|n（密度正確に 5/8 = 0.625000・
+    支持集合定理 (a) の mod 8 恒等式に対応）で (t, cof) 6 セル
+    共同表は決定論的（t=1: cof3 のみ π 奇数・t=3: cof3 のみ π
+    偶数・s·q ≡ t (mod 8) 乗法チェック込み・3·10⁴..10⁶ 全 n で
+    例外 0）。適格 n の cofactor ≡1(8) 強制（K2085 アメンド 6）は
+    直接の系。**エラッタム**: 出版 gap2_analysis.log の欄
+    「P(cof=1(8)|all)」= 0.500347/0.501447/0.500037/0.499695 は
+    joint でなく条件付き P(cof≡1(8)|cof)（gap2_analysis.js L280 が
+    cof1All/cofAll を出力）で、正しい joint は P(cof∧1(8))/X =
+    0.312867/0.317030/0.319237/0.321490（数値自体は正しくラベルの
+    み誤記・本アメンドで直接再測定）。**クラス分割は正確に 50:50**
+    （P(q≡1(8)|cof) = 0.5003/0.5014/0.5000/0.4997・uniform-root
+    per-class 密度 Σ2/q = (1/2)log2 = 0.3466X/類の類対称と整合）→
+    cofactor 分岐はクラス非対称補正不要・R_tau の cofactor 超過
+    （1.278→1.294）はサイズ条件付け由来と局所化。**条件付きパリティ
+    の正確な公平性**: P(π奇|cof) = 0.4997/0.4986/0.5000/0.5003
+    （ロック経由で 50:50 と同値）に対し無条件は偶数バイアス
+    P(π偶|all) = 0.5297/0.5322/0.5325/0.5330（緩増加）・素朴
+    Poisson（λ(s) = Σ_{q≡3(8),q≤s} 2/(q+1)・E[λ|cof] = 0.73/
+    0.79/0.84/0.89）は条件付き奇数率を 0.343/0.358/0.368/0.378 と
+    過小評価 → サイズ条件付けが π 分布を再平衡化（正しい条件付き
+    モデルへの新規制約）。**q3 分岐スキュー**: q≡3(8) cofactor は
+    π ≥ 1 を要求し E[log s|cof,q3] − E[log s|cof,q1] = +0.060/
+    +0.036/+0.028/+0.028・E[π|cof,q3] − E[π|cof,q1] = +0.066→
+    +0.048（小部分増大 = cofactor 縮小方向）。B3 診断:
+    Σ_{q≡3(8)≤X}1/q − (1/4)loglogX = 0.1623（4 点安定）。
 
 22. **第 2 位パターン (3,−2|3,−2) の完全パラメトライゼーションと
     全称計数公式・センサスのスパン 38・39 延長（K2086・
@@ -916,6 +948,13 @@
   LTE 冪恒等式検証・rank/flavor 全検査・K2085 アメンド 10）。
 - `output/pell_j2_scan_44.log` — J₂ [0,44] 実行ログ
   （J₂ ∩ [0,44] = {0,2,4,12,24,30}・CHECKS 全 9 項目 0 違反）。
+- `scripts/gap2_parity_lock.js` — cofactor パリティロック検証器
+  （gap2_analysis.js と同一篩規約・t8/π(s) 追跡・s·q ≡ t8 (mod 8)
+  乗法チェック・(t, cof) 6 セル共同表決定論・Poisson パリティモデル
+  比較・K2085 アメンド 11）。
+- `output/gap2_parity_lock.log` — 実行ログ（X = 3·10⁴..10⁶・LOCK
+  違反 0・共同表決定論違反 0・クラス分割 50:50・joint
+  P(cof∧1(8))/X = 0.3129..0.3215・Poisson 過小評価の実測）。
 - `scripts/mask_alias_demo.js` — verify_q4_delta3_fast.js の
   32 ビットシフト折り返しエイリアスの実証（m=32 対照 vs m=33
   背反・d1 厳密分数比較・K2076 アメンド 12）。
@@ -1037,6 +1076,7 @@ SMAX=20000 node scripts/boundary_analysis.js    # 境界関数 B(n) 小規模（
 SMAX=10000000 node scripts/boundary_analysis.js # 境界関数 10⁷（~1 分）
 SMAX=10000000 node scripts/branch_parity_analysis.js # 分岐パリティ + mod 72 密度（~1 分）
 XBIG=100000000 node --max-old-space-size=2560 scripts/oscillation_sweep.js # 10⁸ 誤差分解掃引（~10 分）
+node scripts/gap2_parity_lock.js               # cofactor パリティロック（~3 秒）
 XBIG=10000000 node scripts/branch_density_split.js # 分岐密度分割 H 和の極限検証（~1 分）
 node scripts/mod72_infinite_families.js            # 25 クラス無限性 6 二次族の検証（数秒）
 NMAX=3000 node scripts/orbit_structure.js          # 軌道類分解・窓定理・swin=2B（~2 分）
@@ -1641,4 +1681,37 @@ MMIN=4 MMAX=12 node scripts/verify_q4_delta3_fast64.js # fast64 回帰（原本�
   (2,3,3)+(3,3,3) の m⁻⁴ 分 ≈ 31000-33000。11×11 空盤は
   UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner
   専限・check.py/build.py 未実行（repo checkout なし・慣例
+  開示）・パソコン到達不可（scheduled task 実行）。
+
+- アメンド 43（K2085 アメンド 11・gap2_parity_lock.js）: 主張 21 に
+  追記。kit に scripts/gap2_parity_lock.js + output/
+  gap2_parity_lock.log を追加。**cofactor パリティロック恒等式**
+  （初等代数の紙証明 + 機械確認違反 0）: odd(n²+8) = s·q・t :=
+  odd(n²+8) mod 8 ∈ {1,3}・π(s) := s 内奇数指数 q≡3(8) 素数個数
+  とすると q ≡ t·s (mod 8) より **q ≡ 1 (8) ⟺ π(s) ≡ [t=3]
+  (mod 2)**。t = 1 ⟺ n 奇 ∨ 8|n（密度正確に 5/8 = 0.625000）で
+  (t, cof) 6 セル共同表は決定論的（s·q ≡ t (mod 8) 乗法チェック
+  込み・3·10⁴..10⁶ 全 n で例外 0）・適格 n の cofactor ≡1(8) 強制
+  （K2085 アメンド 6）は直接の系。**エラッタム**: 出版
+  gap2_analysis.log の欄「P(cof=1(8)|all)」= 0.500347/0.501447/
+  0.500037/0.499695 は joint でなく条件付き P(cof≡1(8)|cof)
+  （gap2_analysis.js L280 が cof1All/cofAll を出力）・正しい
+  joint は P(cof∧1(8))/X = 0.312867/0.317030/0.319237/0.321490
+  （数値は正しくラベルのみ誤記・cofAll/X = 0.625300/0.632230/
+  0.638427/0.643372 は出版値と再現一致）。**クラス分割は正確に
+  50:50**（P(q≡1(8)|cof) = 0.5003/0.5014/0.5000/0.4997・
+  uniform-root per-class Σ2/q = (1/2)log2 = 0.3466X/類の類対称
+  と整合）→ cofactor 分岐はクラス非対称補正不要・R_tau の
+  cofactor 超過（1.278→1.294）はサイズ条件付け由来と局所化。
+  **条件付きパリティの正確な公平性**（P(π奇|cof) = 0.4997/0.4986/
+  0.5000/0.5003・無条件 P(π偶|all) = 0.5297→0.5330 偶数バイアス・
+  素朴 Poisson λ(s) は 0.343→0.378 と過小評価でサイズ条件付けの
+  再平衡化を示す）・**q3 分岐スキュー**（E[log s|cof,q3] −
+  E[log s|cof,q1] = +0.060→+0.028・E[π|cof,q3] − E[π|cof,q1] =
+  +0.066→+0.048・π ≥ 1 要求による小部分増大）・B3 = 0.1623
+  （4 点安定）。エピステミック: 恒等式と t=1 ⟺ 5/8 は全称
+  （初等代数）・50:50・公平性・スキューは X ≤ 10⁶ の測定・
+  Poisson 比較はヒューリスティック・係数 5/2 は引き続き予想。
+  11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain
+  owner 専限・check.py/build.py 未実行（repo checkout なし・慣例
   開示）・パソコン到達不可（scheduled task 実行）。
