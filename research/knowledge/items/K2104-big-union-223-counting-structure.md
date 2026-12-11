@@ -1,10 +1,11 @@
+---
 id: K2104
 title: "大ユニオン (2,2,3) 族の計数構造: 構造カウンター counter223.js（3 分岐完備ドライバー・**comp3 ≡ 0 の構造証明**（220 は 2 行しか覆わないことと行内ペア和の単射性から全 row 多重集合ケースが背反）・出版重い検証器 perProfile と m=4..12 全点・**comp 配列 4 成分まで厳密一致**・fast64 m=33 完走値（2,2,3)/(2,3,2)/(3,2,2) の t・comp すべて EXACT・K2076 アメンド 13 の二重 walk と合わせ三重検証）・鏡映対 (2,2,3)=(3,2,2) 全 m 厳密・**階段分解 T_key(m) = Σ_s (m−s)·B_key(s)（B(s) = span-s 平行移動類の per-visit comp 和・m 非依存）を発見・恒等式が m=33 で 3 キー × comp 4 成分すべて EXACT・B(s) の m 非依存性は m=6/9/33 の 3 点で類別（1,207 + 3,821 キー）に厳密検証・n = m − span は 75,895 クラス全数で違反 0・類集合は span s ≤ m−1 でちょうど固定（包含関係が新 span のみで厳密成立）**・稠密スパン支持 → T = Θ(m³) が (1,3,3) と同型（疎な (1,2,3) との 3 点対比完成）・m=33 で 70,867 クラス"
 kind: proposition
+status: computed
 date: 2026-12-11
-experiment: research/experiments/three-row-q4-template-equation-20261210/
-topics: [rectangles, generalization, q4, counting-structure, asymptotics, verification, integer-theory]
-aliases: [big-union 223 counting structure, counter223, comp3 identically zero (2,2,3), 3-branch complete driver, staircase B(s) for (2,2,3), B(s) m-independence, translation class n = m - span, dense span support second 7-point class, T(2,2,3) = Theta(m^3), mirror pair (2,2,3)=(3,2,2), K2081 next-task 3 first target, m=33 triple cross-check, counter223_B33, classes223_33 70867 classes]
+topics: [rectangles, verification]
+aliases: ["big-union 223 counting structure", "counter223", "comp3 identically zero (2,2,3)", "3-branch complete driver", "staircase B(s) for (2,2,3)", "B(s) m-independence", "translation class n = m - span", "dense span support second 7-point class", "T(2,2,3) = Theta(m^3)", "mirror pair (2,2,3)=(3,2,2)", "K2081 next-task 3 first target", "m=33 triple cross-check", "counter223_B33", "classes223_33 70867 classes"]
 relations:
 - type: extends
   target: K2081
@@ -16,15 +17,15 @@ relations:
   target: K2066
   note: "重い検証器 perProfile（m=4..12 出版値・m=33 fast64 完走値）が検証基準として使用する出版データチェーン"
 artifacts:
-- {path: research/experiments/three-row-q4-template-equation-20261210/scripts/counter223.js, role: exact-structural-counter-with-validation-and-class-dump}
-- {path: research/experiments/three-row-q4-template-equation-20261210/output/counter223_val_4_12.log, role: validation-log-m4-m12-comp-arrays}
-- {path: research/experiments/three-row-q4-template-equation-20261210/output/counter223_33.log, role: m33-run-log-cross-check-and-A-by-span}
-- {path: research/experiments/three-row-q4-template-equation-20261210/output/counter223_B33.json, role: per-key-per-comp-B-table-s2-s32-with-class-counts}
-- {path: research/experiments/three-row-q4-template-equation-20261210/scripts/binv_chain.js, role: 6-point-inclusion-chain-and-mirror-bijection-verifier}
-- {path: research/experiments/three-row-q4-template-equation-20261210/scripts/b33_from_m34.js, role: B33-per-comp-staircase-difference-from-fast64-m34}
-- {path: research/experiments/three-row-q4-template-equation-20261210/output/counter223_Binv_log.txt, role: chain-and-mirror-verification-log}
-- {path: research/experiments/three-row-q4-template-equation-20261210/output/b33_from_m34.log, role: B33-per-comp-and-increment-identity-log}
-- {path: research/experiments/three-row-q4-template-equation-20261210/output/q4_delta3_fast64_34.log, role: fast64-m34-complete-run-result}
+{path: research/experiments/three-row-q4-template-equation-20261210/scripts/counter223.js, role: verifier, note: "(2,2,3) 構造カウンター（3 分岐完備ドライバー）・m=4..12 重い検証器一致・m=33 クラスダンプ"}
+{path: research/experiments/three-row-q4-template-equation-20261210/output/counter223_val_4_12.log, role: log, note: "m=4..12 検証ログ（comp 配列 4 成分まで重い検証器と厳密一致）"}
+{path: research/experiments/three-row-q4-template-equation-20261210/output/counter223_33.log, role: log, note: "m=33 完走ログ・A by span 交叉"}
+{path: research/experiments/three-row-q4-template-equation-20261210/output/counter223_B33.json, role: data, note: "B 表 per-(key,comp) s=2..32・クラス計数込み"}
+{path: research/experiments/three-row-q4-template-equation-20261210/scripts/binv_chain.js, role: verifier, note: "6 点包含チェーン m=6⊂9⊂12⊂18⊂24⊂33 と鏡映類全単射の検証器"}
+{path: research/experiments/three-row-q4-template-equation-20261210/scripts/b33_from_m34.js, role: verifier, note: "fast64 m=34 からの B(33) per-comp 階段差分・増分恒等式導出器"}
+{path: research/experiments/three-row-q4-template-equation-20261210/output/counter223_Binv_log.txt, role: log, note: "チェーン・鏡映検証ログ（72,027 類比較 0 不一致）"}
+{path: research/experiments/three-row-q4-template-equation-20261210/output/b33_from_m34.log, role: log, note: "B(33) per-comp と増分恒等式 3 キー EXACT のログ"}
+{path: research/experiments/three-row-q4-template-equation-20261210/output/q4_delta3_fast64_34.log, role: log, note: "fast64 m=34 完走結果（T(2,2,3)=1,171,632・T(2,3,2)=1,223,760・counter223_indep 出版値と EXACT）"}
 ---
 
 ## 主結果
@@ -426,3 +427,8 @@ counter223_indep.js の m=35 run（elapsed 397.6 秒・classes
    11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は
    chain owner 専限・check.py/build.py 未実行（repo checkout
    なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
+
+## アメンド 5（2026-12-11 ~02:1xZ: front matter の SCHEMA v1 準拠化・本文無変更）
+
+- check.py が本項に「missing front matter」エラーを出していた（開幕 `---` 欠落。common.py の re.fullmatch(r"---\r?\n(.*?)\r?\n---\r?\n(.*)") で不通過）。SCHEMA v1 準拠化: 開幕 `---` 追加・`status: computed` 追加（有限計算と紙証明の区別は本文記述のまま）・`experiment` フィールド削除（SCHEMA 許容フィールド外）・topics を語彙内 [rectangles, verification] に変更・aliases を引用符付き YAML flow に修正（カンマ内包エイリアスの分割防止）・artifacts の role を語彙内 verifier/log/data に変更し note を追加。本文の数学的内容に変更はない。
+- K 番号衝突の記録: 本項 K2104 は 2026-12-11 01:00:40Z に作成（f5b0bd36）。round-84 レーンの K2104-unit-pivot-collapse-torsion-criterion が 01:29:10Z（d9b86b4e）に同番号で作成されたが、AGENTS.md 規約（main に既存の K 番号は変更しない・後続項目が再採番）に従い、同レーンが 01:57:41Z（14d21601）に自項目を K2110/K2111 へ再採番して解消済み。本項の番号は不変。

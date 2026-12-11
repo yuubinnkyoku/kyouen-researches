@@ -1,10 +1,11 @@
+---
 id: K2105
 title: "大ユニオン (2,2,3) 族の comp 計算構造（per-class calculus）: **定理 A comp2 = C(k,2)·v**（k = 220 原子数・v = 211 原子数・m=33 全 70,867 活動類で 0 失敗・k ≤ 2 は紙証明）・**定理 K**（k = [s(r2a)=s(r2b)] + hit・eq2 なら hit ∈ {0,2}・k=3 ⟺ eq2∧hit=2・k=2 ⟺ ¬eq2∧hit=2・k ≤ 3 全称・紙証明）・**補題 R**（活動 k=3 ユニオンの全 211 は c″ を含む剛性・13,945/13,945 機械検証・紙証明は次課題）・幾何直接再計算が c = n·(再計算 per-instance comps) として全 70,867 類一致（第 3 検証）+ B 表 per-(span,key,comp) 交叉 EXACT・(k,v) センサス 14 バケット（多重シグネチャは (1,3)/(3,2) のみ）・k=1 は eq2 型/hit 型の 2 幾何・(0,3,6,0) シグネチャ = 3 項 AP 行 + 偶数スパン（機械検証 109/109・証明概略）・perU 16 シグネチャの質量分解（m=33 質量上位 6 で 93.6%・主成分 (0,6,4,0) 41.0% = (1,3,3) と同一・per-instance 質量総計 286,595）・comp0 質量 387,590 は 6,178 類 (8.72%) が全保有・B(s)/s 奇偶振動（奇数 589.7 vs 偶数 489.2）・非活動形状の実在（定理 A の活動性規定）"
 kind: proposition
+status: computed
 date: 2026-12-11
-experiment: research/experiments/three-row-q4-template-equation-20261210/
-topics: [rectangles, generalization, q4, counting-structure, asymptotics, verification, integer-theory]
-aliases: [big-union 223 comp calculus, theorem A comp2 = C(k,2) v, theorem K k-taxonomy, lemma R rigidity c-double-prime, (k,v) census 14 buckets, k=1 two geometries eq2 hit, signature 0,3,6,0 three-term AP even span, perU 16 signature vectors, comp0 concentration 6178 classes, B(s)/s parity oscillation, activity restriction non-active shape, analyze_223_calculus, b33_trajectory]
+topics: [rectangles, verification, statistics]
+aliases: ["big-union 223 comp calculus", "theorem A comp2 = C(k,2) v", "theorem K k-taxonomy", "lemma R rigidity c-double-prime", "(k,v) census 14 buckets", "k=1 two geometries eq2 hit", "signature 0,3,6,0 three-term AP even span", "perU 16 signature vectors", "comp0 concentration 6178 classes", "B(s)/s parity oscillation", "activity restriction non-active shape", "analyze_223_calculus", "b33_trajectory"]
 relations:
 - type: extends
   target: K2104
@@ -16,10 +17,10 @@ relations:
   target: K2076
   note: "B(s)/s 奇偶振動は contrib·m⁴ 軌跡・κ₃ 推定（アメンド 15/T6n）の下層データ。comp0 のスパン集中は大クラス計数の構造的起源の一部"
 artifacts:
-- {path: research/experiments/three-row-q4-template-equation-20261210/scripts/analyze_223_calculus.js, role: geometric-recomputation-and-theorem-checker}
-- {path: research/experiments/three-row-q4-template-equation-20261210/output/analyze_223_calculus.log, role: full-verification-log-census-and-mass}
-- {path: research/experiments/three-row-q4-template-equation-20261210/scripts/b33_trajectory.js, role: B-table-trajectory-and-parity-statistics}
-- {path: research/experiments/three-row-q4-template-equation-20261210/output/b33_trajectory.log, role: trajectory-validation-and-B-by-span-parity-log}
+{path: research/experiments/three-row-q4-template-equation-20261210/scripts/analyze_223_calculus.js, role: verifier, note: "幾何直接再計算・定理 A/K・補題 R の全 70,867 類検証器（c = n × 再計算 per-instance comps の 3 重検証込み）"}
+{path: research/experiments/three-row-q4-template-equation-20261210/output/analyze_223_calculus.log, role: log, note: "全類検証ログ・(k,v) センサス 14 バケット・16 シグネチャ質量分解・per-instance 質量総計 286,595"}
+{path: research/experiments/three-row-q4-template-equation-20261210/scripts/b33_trajectory.js, role: verifier, note: "B 表軌跡とスパン別奇偶統計の生成・検証スクリプト"}
+{path: research/experiments/three-row-q4-template-equation-20261210/output/b33_trajectory.log, role: log, note: "B(s) 軌跡検証と奇偶統計ログ（奇数 589.7 vs 偶数 489.2）"}
 ---
 
 ## 主結果
@@ -143,3 +144,7 @@ c″ = k=3 のときの共通和 rC ペア外の rC の 1 点。「活動」= U 
 3. 非活動形状の全数測定（counter223.js の `if (!any) return`
    を外したダンプで非活動類を数え、活動性の特徴付け）。
 4. (2,3,3) への同一スキーマ適用（K2104 次課題 2 と共通）。
+
+## アメンド 1（2026-12-11 ~02:1xZ: front matter の SCHEMA v1 準拠化・本文無変更）
+
+- K2104 アメンド 5 と同一の front matter 修復: 開幕 `---` 追加（check.py の missing front matter 解消）・`status: computed` 追加・`experiment` フィールド削除・topics を語彙内 [rectangles, verification, statistics] に変更・aliases 引用符化・artifacts role（verifier/log）と note の正規化。本文の数学的内容に変更はない。relation target の K2082/K2076 が front matter 欠落でロード不能な間、check.py は本項に unknown relation target エラーを出す（ターゲット側の修復待ち・詳細はセッションログ追記 45）。
