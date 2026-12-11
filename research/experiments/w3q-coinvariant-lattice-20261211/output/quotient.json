@@ -1,0 +1,3736 @@
+{
+ "aggregate": {
+  "all_live_implies_complex": true,
+  "all_live_implies_complex_tested_on": 0,
+  "all_orbits_live": 0,
+  "complex_and_rank_symmetry_holds": 4,
+  "complex_but_rank_symmetry_fails": 5,
+  "degree0_defect_rows": 24,
+  "largest_entry_max": 32,
+  "quotient_is_a_complex": 9,
+  "rows": 32,
+  "widest_column_max": 2
+ },
+ "boards": {
+  "GQ(2,4)": {
+   "board": "GQ(2,4)",
+   "group": {
+    "label": "PGammaU(4,2) on the 27 lines",
+    "n_points": 27,
+    "order": 51840
+   },
+   "sides": {
+    "M": {
+     "calibration": {
+      "counts": [
+       27,
+       216,
+       720,
+       1080,
+       432,
+       72
+      ],
+      "naive_smith": false,
+      "rows": [
+       [
+        0,
+        1,
+        []
+       ],
+       [
+        1,
+        0,
+        []
+       ],
+       [
+        2,
+        0,
+        []
+       ],
+       [
+        3,
+        190,
+        []
+       ],
+       [
+        4,
+        0,
+        []
+       ],
+       [
+        5,
+        0,
+        []
+       ]
+      ]
+     },
+     "f_vector": [
+      27,
+      216,
+      720,
+      1080,
+      432,
+      72
+     ],
+     "rows": [
+      {
+       "all_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "dead_counts": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "elapsed_seconds": 0.13,
+       "invariant": {
+        "h0_torsion": [],
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ],
+         [
+          5,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "order": 51840,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 0,
+        "naive_smith": true,
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ],
+         [
+          5,
+          1,
+          []
+         ]
+        ]
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "G"
+      },
+      {
+       "all_counts": [
+        4,
+        9,
+        18,
+        23,
+        13,
+        5
+       ],
+       "dead_counts": [
+        0,
+        5,
+        17,
+        22,
+        11,
+        4
+       ],
+       "degree0_defect": {
+        "entries_checked": 8,
+        "h0_torsion": [
+         2,
+         8
+        ],
+        "largest_entry": 16,
+        "live_edges": 4,
+        "live_vertices": 4,
+        "rank": 3,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 0.03,
+       "invariant": {
+        "h0_torsion": [
+         2,
+         8
+        ],
+        "rows": [
+         [
+          0,
+          1,
+          [
+           2,
+           8
+          ]
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ],
+         [
+          5,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        4,
+        4,
+        1,
+        1,
+        2,
+        1
+       ],
+       "order": 128,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 42,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow2"
+      },
+      {
+       "all_counts": [
+        1,
+        4,
+        12,
+        16,
+        8,
+        4
+       ],
+       "dead_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "degree0_defect": {
+        "entries_checked": 0,
+        "h0_torsion": [],
+        "largest_entry": 0,
+        "live_edges": 4,
+        "live_vertices": 1,
+        "rank": 0,
+        "widest_column": 0
+       },
+       "elapsed_seconds": 0.04,
+       "invariant": {
+        "h0_torsion": [],
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          [
+           3
+          ]
+         ],
+         [
+          3,
+          4,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ],
+         [
+          5,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        1,
+        4,
+        12,
+        16,
+        8,
+        4
+       ],
+       "order": 81,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 52,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow3"
+      },
+      {
+       "all_counts": [
+        7,
+        44,
+        144,
+        216,
+        88,
+        16
+       ],
+       "dead_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "degree0_defect": {
+        "entries_checked": 72,
+        "h0_torsion": [],
+        "largest_entry": 5,
+        "live_edges": 44,
+        "live_vertices": 7,
+        "rank": 6,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 0.02,
+       "invariant": {
+        "h0_torsion": [],
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          38,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ],
+         [
+          5,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        7,
+        44,
+        144,
+        216,
+        88,
+        16
+       ],
+       "order": 5,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 462,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow5"
+      }
+     ]
+    },
+    "delta": {
+     "calibration": {
+      "counts": [
+       27,
+       216,
+       720,
+       1080,
+       648,
+       72
+      ],
+      "naive_smith": false,
+      "rows": [
+       [
+        0,
+        1,
+        []
+       ],
+       [
+        1,
+        0,
+        []
+       ],
+       [
+        2,
+        0,
+        []
+       ],
+       [
+        3,
+        0,
+        []
+       ],
+       [
+        4,
+        26,
+        []
+       ],
+       [
+        5,
+        0,
+        []
+       ]
+      ]
+     },
+     "f_vector": [
+      27,
+      216,
+      720,
+      1080,
+      648,
+      72
+     ],
+     "rows": [
+      {
+       "all_counts": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1
+       ],
+       "dead_counts": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        1
+       ],
+       "elapsed_seconds": 0.09,
+       "invariant": {
+        "h0_torsion": [],
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ],
+         [
+          5,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "order": 51840,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 0,
+        "naive_smith": true,
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          1,
+          []
+         ],
+         [
+          5,
+          1,
+          []
+         ]
+        ]
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "G"
+      },
+      {
+       "all_counts": [
+        4,
+        9,
+        18,
+        23,
+        22,
+        5
+       ],
+       "dead_counts": [
+        0,
+        5,
+        17,
+        22,
+        20,
+        4
+       ],
+       "degree0_defect": {
+        "entries_checked": 8,
+        "h0_torsion": [
+         2,
+         8
+        ],
+        "largest_entry": 16,
+        "live_edges": 4,
+        "live_vertices": 4,
+        "rank": 3,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 0.03,
+       "invariant": {
+        "h0_torsion": [
+         2,
+         8
+        ],
+        "rows": [
+         [
+          0,
+          1,
+          [
+           2,
+           8
+          ]
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ],
+         [
+          5,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        4,
+        4,
+        1,
+        1,
+        2,
+        1
+       ],
+       "order": 128,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 49,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow2"
+      },
+      {
+       "all_counts": [
+        1,
+        4,
+        12,
+        16,
+        12,
+        4
+       ],
+       "dead_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "degree0_defect": {
+        "entries_checked": 0,
+        "h0_torsion": [],
+        "largest_entry": 0,
+        "live_edges": 4,
+        "live_vertices": 1,
+        "rank": 0,
+        "widest_column": 0
+       },
+       "elapsed_seconds": 0.02,
+       "invariant": {
+        "h0_torsion": [],
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          [
+           3
+          ]
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ],
+         [
+          5,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        1,
+        4,
+        12,
+        16,
+        12,
+        4
+       ],
+       "order": 81,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 62,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow3"
+      },
+      {
+       "all_counts": [
+        7,
+        44,
+        144,
+        216,
+        132,
+        16
+       ],
+       "dead_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "degree0_defect": {
+        "entries_checked": 72,
+        "h0_torsion": [],
+        "largest_entry": 5,
+        "live_edges": 44,
+        "live_vertices": 7,
+        "rank": 6,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 0.03,
+       "invariant": {
+        "h0_torsion": [],
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          6,
+          []
+         ],
+         [
+          5,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        7,
+        44,
+        144,
+        216,
+        132,
+        16
+       ],
+       "order": 5,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 544,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow5"
+      }
+     ]
+    }
+   }
+  },
+  "H(3,4)": {
+   "board": "H(3,4)",
+   "group": {
+    "label": "PGammaU(4,2) on the 45 points",
+    "n_points": 45,
+    "order": 51840
+   },
+   "sides": {
+    "M": {
+     "calibration": {
+      "counts": [
+       45,
+       720,
+       5280,
+       18000,
+       22320,
+       16320,
+       7200,
+       1800,
+       200
+      ],
+      "naive_smith": false,
+      "rows": [
+       [
+        0,
+        1,
+        []
+       ],
+       [
+        1,
+        0,
+        []
+       ],
+       [
+        2,
+        0,
+        []
+       ],
+       [
+        3,
+        1796,
+        []
+       ],
+       [
+        4,
+        0,
+        []
+       ],
+       [
+        5,
+        0,
+        []
+       ],
+       [
+        6,
+        0,
+        []
+       ],
+       [
+        7,
+        0,
+        []
+       ],
+       [
+        8,
+        0,
+        []
+       ]
+      ]
+     },
+     "f_vector": [
+      45,
+      720,
+      5280,
+      18000,
+      22320,
+      16320,
+      7200,
+      1800,
+      200
+     ],
+     "rows": [
+      {
+       "all_counts": [
+        1,
+        1,
+        3,
+        3,
+        4,
+        4,
+        3,
+        2,
+        2
+       ],
+       "dead_counts": [
+        0,
+        1,
+        3,
+        3,
+        2,
+        2,
+        3,
+        2,
+        2
+       ],
+       "elapsed_seconds": 4.12,
+       "invariant": {
+        "h0_torsion": [],
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          [
+           6
+          ]
+         ],
+         [
+          5,
+          0,
+          []
+         ],
+         [
+          6,
+          0,
+          []
+         ],
+         [
+          7,
+          0,
+          []
+         ],
+         [
+          8,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0
+       ],
+       "order": 51840,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 11,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "G"
+      },
+      {
+       "all_counts": [
+        4,
+        14,
+        67,
+        168,
+        210,
+        155,
+        77,
+        24,
+        6
+       ],
+       "dead_counts": [
+        0,
+        7,
+        40,
+        42,
+        18,
+        10,
+        25,
+        17,
+        6
+       ],
+       "degree0_defect": {
+        "entries_checked": 12,
+        "h0_torsion": [
+         4,
+         8
+        ],
+        "largest_entry": 32,
+        "live_edges": 7,
+        "live_vertices": 4,
+        "rank": 3,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 2.28,
+       "invariant": {
+        "h0_torsion": [
+         4,
+         8
+        ],
+        "rows": [
+         [
+          0,
+          1,
+          [
+           4,
+           8
+          ]
+         ],
+         [
+          1,
+          0,
+          [
+           2
+          ]
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          11,
+          []
+         ],
+         [
+          4,
+          0,
+          [
+           2,
+           2,
+           2,
+           2
+          ]
+         ],
+         [
+          5,
+          0,
+          []
+         ],
+         [
+          6,
+          0,
+          []
+         ],
+         [
+          7,
+          0,
+          []
+         ],
+         [
+          8,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        4,
+        7,
+        27,
+        126,
+        192,
+        145,
+        52,
+        7,
+        0
+       ],
+       "order": 128,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 2386,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow2"
+      },
+      {
+       "all_counts": [
+        3,
+        14,
+        82,
+        248,
+        312,
+        248,
+        120,
+        40,
+        12
+       ],
+       "dead_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "degree0_defect": {
+        "entries_checked": 12,
+        "h0_torsion": [
+         3,
+         3
+        ],
+        "largest_entry": 9,
+        "live_edges": 14,
+        "live_vertices": 3,
+        "rank": 2,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 1.89,
+       "invariant": {
+        "h0_torsion": [
+         3,
+         3
+        ],
+        "rows": [
+         [
+          0,
+          1,
+          [
+           3,
+           3
+          ]
+         ],
+         [
+          1,
+          0,
+          [
+           3
+          ]
+         ],
+         [
+          2,
+          0,
+          [
+           3,
+           3,
+           3,
+           3,
+           3,
+           3,
+           3
+          ]
+         ],
+         [
+          3,
+          22,
+          [
+           3,
+           3,
+           3,
+           3,
+           3
+          ]
+         ],
+         [
+          4,
+          0,
+          [
+           3,
+           3,
+           3,
+           3,
+           3
+          ]
+         ],
+         [
+          5,
+          0,
+          [
+           3,
+           3,
+           3,
+           3,
+           3,
+           3
+          ]
+         ],
+         [
+          6,
+          0,
+          []
+         ],
+         [
+          7,
+          0,
+          []
+         ],
+         [
+          8,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        3,
+        14,
+        82,
+        248,
+        312,
+        248,
+        120,
+        40,
+        12
+       ],
+       "order": 81,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 3232,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow3"
+      },
+      {
+       "all_counts": [
+        9,
+        144,
+        1056,
+        3600,
+        4464,
+        3264,
+        1440,
+        360,
+        40
+       ],
+       "dead_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "degree0_defect": {
+        "entries_checked": 264,
+        "h0_torsion": [],
+        "largest_entry": 1,
+        "live_edges": 144,
+        "live_vertices": 9,
+        "rank": 8,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 0.76,
+       "invariant": {
+        "h0_torsion": [],
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          [
+           5
+          ]
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          360,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ],
+         [
+          5,
+          0,
+          []
+         ],
+         [
+          6,
+          0,
+          []
+         ],
+         [
+          7,
+          0,
+          []
+         ],
+         [
+          8,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        9,
+        144,
+        1056,
+        3600,
+        4464,
+        3264,
+        1440,
+        360,
+        40
+       ],
+       "order": 5,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 24483,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow5"
+      }
+     ]
+    },
+    "delta": {
+     "calibration": {
+      "counts": [
+       45,
+       720,
+       5280,
+       19080,
+       34200,
+       29280,
+       11520,
+       1800,
+       200
+      ],
+      "naive_smith": false,
+      "rows": [
+       [
+        0,
+        1,
+        []
+       ],
+       [
+        1,
+        0,
+        []
+       ],
+       [
+        2,
+        0,
+        []
+       ],
+       [
+        3,
+        0,
+        []
+       ],
+       [
+        4,
+        387,
+        []
+       ],
+       [
+        5,
+        24,
+        []
+       ],
+       [
+        6,
+        1,
+        []
+       ],
+       [
+        7,
+        0,
+        []
+       ],
+       [
+        8,
+        0,
+        []
+       ]
+      ]
+     },
+     "f_vector": [
+      45,
+      720,
+      5280,
+      19080,
+      34200,
+      29280,
+      11520,
+      1800,
+      200
+     ],
+     "rows": [
+      {
+       "all_counts": [
+        1,
+        1,
+        3,
+        4,
+        7,
+        5,
+        4,
+        2,
+        2
+       ],
+       "dead_counts": [
+        0,
+        1,
+        3,
+        4,
+        4,
+        2,
+        4,
+        2,
+        2
+       ],
+       "elapsed_seconds": 5.34,
+       "invariant": {
+        "h0_torsion": [],
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          [
+           30
+          ]
+         ],
+         [
+          5,
+          0,
+          []
+         ],
+         [
+          6,
+          0,
+          []
+         ],
+         [
+          7,
+          0,
+          []
+         ],
+         [
+          8,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        1,
+        0,
+        0,
+        0,
+        3,
+        3,
+        0,
+        0,
+        0
+       ],
+       "order": 51840,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 13,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "G"
+      },
+      {
+       "all_counts": [
+        4,
+        14,
+        67,
+        188,
+        333,
+        272,
+        125,
+        24,
+        6
+       ],
+       "dead_counts": [
+        0,
+        7,
+        40,
+        58,
+        51,
+        10,
+        31,
+        17,
+        6
+       ],
+       "degree0_defect": {
+        "entries_checked": 12,
+        "h0_torsion": [
+         4,
+         8
+        ],
+        "largest_entry": 32,
+        "live_edges": 7,
+        "live_vertices": 4,
+        "rank": 3,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 3.07,
+       "invariant": {
+        "h0_torsion": [
+         4,
+         8
+        ],
+        "rows": [
+         [
+          0,
+          1,
+          [
+           4,
+           8
+          ]
+         ],
+         [
+          1,
+          0,
+          [
+           2
+          ]
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          [
+           2
+          ]
+         ],
+         [
+          4,
+          1,
+          [
+           2,
+           2,
+           2,
+           2,
+           2,
+           2,
+           2,
+           2,
+           2
+          ]
+         ],
+         [
+          5,
+          1,
+          []
+         ],
+         [
+          6,
+          0,
+          []
+         ],
+         [
+          7,
+          0,
+          []
+         ],
+         [
+          8,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        4,
+        7,
+        27,
+        130,
+        282,
+        262,
+        94,
+        7,
+        0
+       ],
+       "order": 128,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 3585,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow2"
+      },
+      {
+       "all_counts": [
+        3,
+        14,
+        82,
+        268,
+        462,
+        408,
+        180,
+        40,
+        12
+       ],
+       "dead_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "degree0_defect": {
+        "entries_checked": 12,
+        "h0_torsion": [
+         3,
+         3
+        ],
+        "largest_entry": 9,
+        "live_edges": 14,
+        "live_vertices": 3,
+        "rank": 2,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 2.91,
+       "invariant": {
+        "h0_torsion": [
+         3,
+         3
+        ],
+        "rows": [
+         [
+          0,
+          1,
+          [
+           3,
+           3
+          ]
+         ],
+         [
+          1,
+          0,
+          [
+           3
+          ]
+         ],
+         [
+          2,
+          0,
+          [
+           3,
+           3
+          ]
+         ],
+         [
+          3,
+          0,
+          [
+           3,
+           3,
+           3,
+           3,
+           3
+          ]
+         ],
+         [
+          4,
+          9,
+          [
+           3,
+           3,
+           3
+          ]
+         ],
+         [
+          5,
+          2,
+          [
+           3,
+           3,
+           3,
+           3,
+           3
+          ]
+         ],
+         [
+          6,
+          1,
+          []
+         ],
+         [
+          7,
+          0,
+          []
+         ],
+         [
+          8,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        3,
+        14,
+        82,
+        268,
+        462,
+        408,
+        180,
+        40,
+        12
+       ],
+       "order": 81,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 4847,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow3"
+      },
+      {
+       "all_counts": [
+        9,
+        144,
+        1056,
+        3816,
+        6844,
+        5856,
+        2304,
+        360,
+        40
+       ],
+       "dead_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "degree0_defect": {
+        "entries_checked": 264,
+        "h0_torsion": [],
+        "largest_entry": 1,
+        "live_edges": 144,
+        "live_vertices": 9,
+        "rank": 8,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 1.66,
+       "invariant": {
+        "h0_torsion": [],
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          [
+           5
+          ]
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          79,
+          [
+           5,
+           5
+          ]
+         ],
+         [
+          5,
+          4,
+          []
+         ],
+         [
+          6,
+          1,
+          []
+         ],
+         [
+          7,
+          0,
+          []
+         ],
+         [
+          8,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        9,
+        144,
+        1056,
+        3816,
+        6844,
+        5856,
+        2304,
+        360,
+        40
+       ],
+       "order": 5,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 36564,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow5"
+      }
+     ]
+    }
+   }
+  },
+  "W(3,3)": {
+   "board": "W(3,3)",
+   "group": {
+    "label": "PSp(4,3)",
+    "n_points": 40,
+    "order": 25920
+   },
+   "sides": {
+    "M": {
+     "calibration": {
+      "counts": [
+       40,
+       540,
+       3240,
+       9360,
+       13824,
+       10080,
+       2880
+      ],
+      "naive_smith": false,
+      "rows": [
+       [
+        0,
+        1,
+        []
+       ],
+       [
+        1,
+        0,
+        []
+       ],
+       [
+        2,
+        1,
+        []
+       ],
+       [
+        3,
+        0,
+        []
+       ],
+       [
+        4,
+        1,
+        []
+       ],
+       [
+        5,
+        0,
+        []
+       ],
+       [
+        6,
+        1,
+        []
+       ]
+      ]
+     },
+     "f_vector": [
+      40,
+      540,
+      3240,
+      9360,
+      13824,
+      10080,
+      2880
+     ],
+     "rows": [
+      {
+       "all_counts": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1
+       ],
+       "dead_counts": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+       ],
+       "elapsed_seconds": 1.83,
+       "invariant": {
+        "h0_torsion": [],
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          1,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          1,
+          []
+         ],
+         [
+          5,
+          0,
+          []
+         ],
+         [
+          6,
+          1,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        1,
+        0,
+        2,
+        1,
+        2,
+        1,
+        1
+       ],
+       "order": 25920,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 0,
+        "naive_smith": true,
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ],
+         [
+          5,
+          0,
+          []
+         ],
+         [
+          6,
+          0,
+          []
+         ]
+        ]
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "G"
+      },
+      {
+       "all_counts": [
+        2,
+        15,
+        52,
+        156,
+        216,
+        163,
+        45
+       ],
+       "dead_counts": [
+        0,
+        9,
+        0,
+        3,
+        0,
+        11,
+        0
+       ],
+       "degree0_defect": {
+        "entries_checked": 6,
+        "h0_torsion": [
+         2
+        ],
+        "largest_entry": 8,
+        "live_edges": 6,
+        "live_vertices": 2,
+        "rank": 1,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 0.7,
+       "invariant": {
+        "h0_torsion": [
+         2
+        ],
+        "rows": [
+         [
+          0,
+          1,
+          [
+           2
+          ]
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          1,
+          [
+           2
+          ]
+         ],
+         [
+          3,
+          0,
+          [
+           2,
+           2,
+           2,
+           2,
+           4,
+           4,
+           4
+          ]
+         ],
+         [
+          4,
+          1,
+          []
+         ],
+         [
+          5,
+          0,
+          []
+         ],
+         [
+          6,
+          1,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        2,
+        6,
+        52,
+        153,
+        216,
+        152,
+        45
+       ],
+       "order": 64,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 1848,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow2"
+      },
+      {
+       "all_counts": [
+        4,
+        12,
+        56,
+        136,
+        192,
+        156,
+        56
+       ],
+       "dead_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "degree0_defect": {
+        "entries_checked": 12,
+        "h0_torsion": [
+         3,
+         9
+        ],
+        "largest_entry": 27,
+        "live_edges": 12,
+        "live_vertices": 4,
+        "rank": 3,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 0.7,
+       "invariant": {
+        "h0_torsion": [
+         3,
+         9
+        ],
+        "rows": [
+         [
+          0,
+          1,
+          [
+           3,
+           9
+          ]
+         ],
+         [
+          1,
+          0,
+          [
+           3
+          ]
+         ],
+         [
+          2,
+          1,
+          [
+           3,
+           3
+          ]
+         ],
+         [
+          3,
+          0,
+          [
+           3,
+           3,
+           3
+          ]
+         ],
+         [
+          4,
+          1,
+          []
+         ],
+         [
+          5,
+          0,
+          []
+         ],
+         [
+          6,
+          1,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        4,
+        12,
+        56,
+        136,
+        192,
+        156,
+        56
+       ],
+       "order": 81,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 751,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow3"
+      },
+      {
+       "all_counts": [
+        8,
+        108,
+        648,
+        1872,
+        2768,
+        2016,
+        576
+       ],
+       "dead_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "degree0_defect": {
+        "entries_checked": 192,
+        "h0_torsion": [],
+        "largest_entry": 1,
+        "live_edges": 108,
+        "live_vertices": 8,
+        "rank": 7,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 0.45,
+       "invariant": {
+        "h0_torsion": [],
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          [
+           5
+          ]
+         ],
+         [
+          2,
+          1,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          1,
+          [
+           5
+          ]
+         ],
+         [
+          5,
+          0,
+          []
+         ],
+         [
+          6,
+          1,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        8,
+        108,
+        648,
+        1872,
+        2768,
+        2016,
+        576
+       ],
+       "order": 5,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 13068,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow5"
+      }
+     ]
+    },
+    "delta": {
+     "calibration": {
+      "counts": [
+       40,
+       540,
+       3240,
+       9450,
+       13824,
+       10080,
+       2880
+      ],
+      "naive_smith": false,
+      "rows": [
+       [
+        0,
+        1,
+        []
+       ],
+       [
+        1,
+        0,
+        []
+       ],
+       [
+        2,
+        0,
+        []
+       ],
+       [
+        3,
+        89,
+        []
+       ],
+       [
+        4,
+        1,
+        []
+       ],
+       [
+        5,
+        0,
+        []
+       ],
+       [
+        6,
+        1,
+        []
+       ]
+      ]
+     },
+     "f_vector": [
+      40,
+      540,
+      3240,
+      9450,
+      13824,
+      10080,
+      2880
+     ],
+     "rows": [
+      {
+       "all_counts": [
+        1,
+        1,
+        2,
+        3,
+        2,
+        2,
+        1
+       ],
+       "dead_counts": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+       ],
+       "elapsed_seconds": 1.63,
+       "invariant": {
+        "h0_torsion": [],
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          [
+           3
+          ]
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          1,
+          []
+         ],
+         [
+          5,
+          0,
+          []
+         ],
+         [
+          6,
+          1,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        1,
+        0,
+        2,
+        2,
+        2,
+        1,
+        1
+       ],
+       "order": 25920,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 0,
+        "naive_smith": true,
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          1,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ],
+         [
+          5,
+          0,
+          []
+         ],
+         [
+          6,
+          0,
+          []
+         ]
+        ]
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "G"
+      },
+      {
+       "all_counts": [
+        2,
+        15,
+        52,
+        160,
+        216,
+        163,
+        45
+       ],
+       "dead_counts": [
+        0,
+        9,
+        0,
+        3,
+        0,
+        11,
+        0
+       ],
+       "degree0_defect": {
+        "entries_checked": 6,
+        "h0_torsion": [
+         2
+        ],
+        "largest_entry": 8,
+        "live_edges": 6,
+        "live_vertices": 2,
+        "rank": 1,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 0.93,
+       "invariant": {
+        "h0_torsion": [
+         2
+        ],
+        "rows": [
+         [
+          0,
+          1,
+          [
+           2
+          ]
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          3,
+          [
+           2,
+           2,
+           2,
+           2,
+           4,
+           4,
+           4
+          ]
+         ],
+         [
+          4,
+          1,
+          []
+         ],
+         [
+          5,
+          0,
+          []
+         ],
+         [
+          6,
+          1,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        2,
+        6,
+        52,
+        157,
+        216,
+        152,
+        45
+       ],
+       "order": 64,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 1854,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow2"
+      },
+      {
+       "all_counts": [
+        4,
+        12,
+        56,
+        142,
+        192,
+        156,
+        56
+       ],
+       "dead_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "degree0_defect": {
+        "entries_checked": 12,
+        "h0_torsion": [
+         3,
+         9
+        ],
+        "largest_entry": 27,
+        "live_edges": 12,
+        "live_vertices": 4,
+        "rank": 3,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 0.56,
+       "invariant": {
+        "h0_torsion": [
+         3,
+         9
+        ],
+        "rows": [
+         [
+          0,
+          1,
+          [
+           3,
+           9
+          ]
+         ],
+         [
+          1,
+          0,
+          [
+           3
+          ]
+         ],
+         [
+          2,
+          0,
+          [
+           3,
+           3
+          ]
+         ],
+         [
+          3,
+          5,
+          [
+           3,
+           3,
+           3
+          ]
+         ],
+         [
+          4,
+          1,
+          []
+         ],
+         [
+          5,
+          0,
+          []
+         ],
+         [
+          6,
+          1,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        4,
+        12,
+        56,
+        142,
+        192,
+        156,
+        56
+       ],
+       "order": 81,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 751,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow3"
+      },
+      {
+       "all_counts": [
+        8,
+        108,
+        648,
+        1890,
+        2768,
+        2016,
+        576
+       ],
+       "dead_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "degree0_defect": {
+        "entries_checked": 192,
+        "h0_torsion": [],
+        "largest_entry": 1,
+        "live_edges": 108,
+        "live_vertices": 8,
+        "rank": 7,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 0.33,
+       "invariant": {
+        "h0_torsion": [],
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          [
+           5
+          ]
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          17,
+          []
+         ],
+         [
+          4,
+          1,
+          [
+           5
+          ]
+         ],
+         [
+          5,
+          0,
+          []
+         ],
+         [
+          6,
+          1,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        8,
+        108,
+        648,
+        1890,
+        2768,
+        2016,
+        576
+       ],
+       "order": 5,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 13088,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow5"
+      }
+     ]
+    }
+   }
+  },
+  "doily": {
+   "board": "doily",
+   "group": {
+    "label": "S_6 = Sp(4,2)",
+    "n_points": 15,
+    "order": 720
+   },
+   "sides": {
+    "M": {
+     "calibration": {
+      "counts": [
+       15,
+       60,
+       60,
+       30,
+       6
+      ],
+      "naive_smith": true,
+      "rows": [
+       [
+        0,
+        1,
+        []
+       ],
+       [
+        1,
+        10,
+        []
+       ],
+       [
+        2,
+        0,
+        []
+       ],
+       [
+        3,
+        0,
+        []
+       ],
+       [
+        4,
+        0,
+        []
+       ]
+      ]
+     },
+     "f_vector": [
+      15,
+      60,
+      60,
+      30,
+      6
+     ],
+     "rows": [
+      {
+       "all_counts": [
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "dead_counts": [
+        0,
+        1,
+        1,
+        1,
+        1
+       ],
+       "elapsed_seconds": 0.0,
+       "invariant": {
+        "h0_torsion": [],
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
+       "order": 720,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 0,
+        "naive_smith": true,
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ]
+       },
+       "rank_symmetry_holds_for_quotient": true,
+       "subgroup": "G"
+      },
+      {
+       "all_counts": [
+        4,
+        8,
+        8,
+        5,
+        2
+       ],
+       "dead_counts": [
+        0,
+        4,
+        7,
+        5,
+        2
+       ],
+       "degree0_defect": {
+        "entries_checked": 8,
+        "h0_torsion": [
+         2,
+         4
+        ],
+        "largest_entry": 8,
+        "live_edges": 4,
+        "live_vertices": 4,
+        "rank": 3,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 0.0,
+       "invariant": {
+        "h0_torsion": [
+         2,
+         4
+        ],
+        "rows": [
+         [
+          0,
+          1,
+          [
+           2,
+           4
+          ]
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        4,
+        4,
+        1,
+        0,
+        0
+       ],
+       "order": 16,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 0,
+        "naive_smith": true,
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ]
+       },
+       "rank_symmetry_holds_for_quotient": true,
+       "subgroup": "Sylow2"
+      },
+      {
+       "all_counts": [
+        3,
+        8,
+        8,
+        6,
+        2
+       ],
+       "dead_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "degree0_defect": {
+        "entries_checked": 8,
+        "h0_torsion": [
+         3
+        ],
+        "largest_entry": 3,
+        "live_edges": 8,
+        "live_vertices": 3,
+        "rank": 2,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 0.0,
+       "invariant": {
+        "h0_torsion": [
+         3
+        ],
+        "rows": [
+         [
+          0,
+          1,
+          [
+           3
+          ]
+         ],
+         [
+          1,
+          2,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        3,
+        8,
+        8,
+        6,
+        2
+       ],
+       "order": 9,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 0,
+        "naive_smith": true,
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          2,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ]
+       },
+       "rank_symmetry_holds_for_quotient": true,
+       "subgroup": "Sylow3"
+      },
+      {
+       "all_counts": [
+        3,
+        12,
+        12,
+        6,
+        2
+       ],
+       "dead_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "degree0_defect": {
+        "entries_checked": 16,
+        "h0_torsion": [],
+        "largest_entry": 1,
+        "live_edges": 12,
+        "live_vertices": 3,
+        "rank": 2,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 0.0,
+       "invariant": {
+        "h0_torsion": [],
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          2,
+          [
+           5
+          ]
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        3,
+        12,
+        12,
+        6,
+        2
+       ],
+       "order": 5,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 8,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow5"
+      }
+     ]
+    },
+    "delta": {
+     "calibration": {
+      "counts": [
+       15,
+       60,
+       80,
+       30,
+       6
+      ],
+      "naive_smith": true,
+      "rows": [
+       [
+        0,
+        1,
+        []
+       ],
+       [
+        1,
+        0,
+        []
+       ],
+       [
+        2,
+        10,
+        []
+       ],
+       [
+        3,
+        0,
+        []
+       ],
+       [
+        4,
+        0,
+        []
+       ]
+      ]
+     },
+     "f_vector": [
+      15,
+      60,
+      80,
+      30,
+      6
+     ],
+     "rows": [
+      {
+       "all_counts": [
+        1,
+        1,
+        2,
+        1,
+        1
+       ],
+       "dead_counts": [
+        0,
+        1,
+        2,
+        1,
+        1
+       ],
+       "elapsed_seconds": 0.0,
+       "invariant": {
+        "h0_torsion": [],
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
+       "order": 720,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 0,
+        "naive_smith": true,
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          1,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ]
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "G"
+      },
+      {
+       "all_counts": [
+        4,
+        8,
+        12,
+        5,
+        2
+       ],
+       "dead_counts": [
+        0,
+        4,
+        11,
+        5,
+        2
+       ],
+       "degree0_defect": {
+        "entries_checked": 8,
+        "h0_torsion": [
+         2,
+         4
+        ],
+        "largest_entry": 8,
+        "live_edges": 4,
+        "live_vertices": 4,
+        "rank": 3,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 0.0,
+       "invariant": {
+        "h0_torsion": [
+         2,
+         4
+        ],
+        "rows": [
+         [
+          0,
+          1,
+          [
+           2,
+           4
+          ]
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          0,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        4,
+        4,
+        1,
+        0,
+        0
+       ],
+       "order": 16,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 2,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow2"
+      },
+      {
+       "all_counts": [
+        3,
+        8,
+        12,
+        6,
+        2
+       ],
+       "dead_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "degree0_defect": {
+        "entries_checked": 8,
+        "h0_torsion": [
+         3
+        ],
+        "largest_entry": 3,
+        "live_edges": 8,
+        "live_vertices": 3,
+        "rank": 2,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 0.0,
+       "invariant": {
+        "h0_torsion": [
+         3
+        ],
+        "rows": [
+         [
+          0,
+          1,
+          [
+           3
+          ]
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          2,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        3,
+        8,
+        12,
+        6,
+        2
+       ],
+       "order": 9,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 0,
+        "naive_smith": true,
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          []
+         ],
+         [
+          2,
+          2,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ]
+       },
+       "rank_symmetry_holds_for_quotient": true,
+       "subgroup": "Sylow3"
+      },
+      {
+       "all_counts": [
+        3,
+        12,
+        16,
+        6,
+        2
+       ],
+       "dead_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "degree0_defect": {
+        "entries_checked": 16,
+        "h0_torsion": [],
+        "largest_entry": 1,
+        "live_edges": 12,
+        "live_vertices": 3,
+        "rank": 2,
+        "widest_column": 2
+       },
+       "elapsed_seconds": 0.0,
+       "invariant": {
+        "h0_torsion": [],
+        "rows": [
+         [
+          0,
+          1,
+          []
+         ],
+         [
+          1,
+          0,
+          [
+           5
+          ]
+         ],
+         [
+          2,
+          2,
+          []
+         ],
+         [
+          3,
+          0,
+          []
+         ],
+         [
+          4,
+          0,
+          []
+         ]
+        ]
+       },
+       "live_counts": [
+        3,
+        12,
+        16,
+        6,
+        2
+       ],
+       "order": 5,
+       "quotient": {
+        "all_orbits_live": false,
+        "d2": 10,
+        "naive_smith": false,
+        "rows": null
+       },
+       "rank_symmetry_holds_for_quotient": false,
+       "subgroup": "Sylow5"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "digest": "098a9a7283a8cd2065469d97e9c00d20b1e50368e4acc206c3590809e87a0dc4",
+ "elapsed_seconds": 99.59,
+ "round": 87,
+ "what": "the geometric quotient C/H is not the coinvariant complex; rank symmetry fails for it and holds for C_H; the degree-0 torsion of C^H is a weighted incidence cokernel"
+}
