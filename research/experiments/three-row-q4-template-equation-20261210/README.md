@@ -1378,6 +1378,9 @@
 - `output/cof_branch_diag.log` — X=3·10⁴/10⁵/3·10⁵ 診断ログ
   （3 点出版値完全一致・P(elig|cof) = 0.3044/0.2873/0.2743・剰余
   全件 ≡1(8)・高 v threshold 2−ln3/logX・χ² 3 kernel・主張 32(h)）。
+- `output/cof_branch_diag_1e6.log` — X=10⁶ 追加診断ログ（第 4 点
+  完全一致・threshold 2−ln3/logX = 1.9205・4 点検証・6(iv) 候補棄却
+  の ratio ladder・主張 32(h)・K2085 アメンド 15）。
 - `scripts/model5half_cofix.js` — model5half の kernel 修正実験
   （KMODE=orig/fix・p̄(v) = min(1,PC·((2−v)logX)^{−PEXP})・PEXP/PC
   設定・主張 32(i)・K2085 アメンド 14）。
@@ -2255,3 +2258,20 @@ MMIN=4 MMAX=12 node scripts/verify_q4_delta3_fast64.js # fast64 回帰（原本�
   X=10⁵ CHECK FAIL は丸めと確定・R_dens(10⁵) エラッタム級ズレ・
   Walk B 三重バイト一致 de80f940ad8da318）を追加・ファイル欄
   6 エントリ・MANIFEST pin 6 件。
+
+- アメンド 51（K2085 アメンド 15・cof_branch_diag X=10⁶・2026-12-11）:
+  output/cof_branch_diag_1e6.log を追加（66.6 秒・elig/X = 0.130266・
+  P(cof|elig) = 0.829986 は出版第 4 点と完全一致・剰余全件 ≡1(8)
+  （108119/108119）・P(cof|base) = 0.6606・高 v threshold
+  2−ln3/logX = 1.9205 で bin 1.94 から P(elig|cof)=1（bin 1.92 =
+  0.9506・threshold が bin 内）→ threshold 定理が 4 点 X で検証）。
+  **6(iv) 候補の判定（棄却）**: ロック済みモデル R(s)（= 2×出版 R・
+  パリティロック定理分）対 真の R(s) の top-bin 比 true/(2R) =
+  0.8752/0.8787/0.8789/0.8778（X=3·10⁴/10⁵/3·10⁵/10⁶・散布 0.4%）
+  に対し Π_{q≡3(8)≤X} q/(q−1) ≈ C(ln X)^{1/4} 候補は 0.8752/0.8997/
+  0.9204/0.9417（+7.6% 成長）を予測 → 決定的に棄却。ELSMALL 側残差
+  は X 不変の定数 ~0.877（ロック済み比較で ~12.3% 不足）でラダー
+  0.8654→0.8621 の平坦性を直接説明。(h) の「モデル R(s) は真の
+  1.5-1.8x 低い」はアンロック版モデル R との比較で factor 2 は既知
+  のパリティロック。次方向: 定数 ~0.877 の正体（2-進分割質量・
+  適格クラス kernel 絶対質量・s_small 条件付け）。
