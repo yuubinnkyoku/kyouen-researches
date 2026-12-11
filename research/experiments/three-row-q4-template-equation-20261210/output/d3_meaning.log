@@ -1,1 +1,31 @@
-{"path":"/home/user/knowledge/kyouen-research/_delta3-m33-v64-lane/out_pub/d3_meaning.log","content":"X=30000\nall=30000 adicOK=18750 restEl=4575 elig=4575\nP(v3 even | all)=0.499933\nP(v3 even | adic
+X=30000
+all=30000 adicOK=18750 restEl=4575 elig=4575
+P(v3 even | all)=0.499933
+P(v3 even | adicOK)=0.499893
+P(v3 even | restEl)=1.000000   <-- CRT says = P(v3 even)
+P(v3 even | elig)=1.000000   <-- must be 1.0
+v3 distribution among eligible:
+  v3=0: 2982  (0.6518)
+  v3=2: 1401  (0.3062)
+  v3=4: 173  (0.0378)
+  v3=6: 17  (0.0037)
+  v3=8: 2  (0.0004)
+E[log q3part|elig] (incl. q3 cofactor>if any)=1.0413 (published 1.0413)
+(node:1836) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+=== XMAX=100000 ===
+X=30000
+all=30000 adicOK=18750 restEl=4575 elig=4575
+P(v3 even | all)=0.499933
+P(v3 even | adicOK)=0.499893
+P(v3 even | restEl)=1.000000   <-- CRT says = P(v3 even)
+P(v3 even | elig)=1.000000   <-- must be 1.0
+v3 distribution among eligible:
+  v3=0: 2982  (0.6518)
+  v3=2: 1401  (0.3062)
+  v3=4: 173  (0.0378)
+  v3=6: 17  (0.0037)
+  v3=8: 2  (0.0004)
+E[log q3part|elig] (incl. q3 cofactor>if any)=1.0413 (published 1.0413)
+(node:1844) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
