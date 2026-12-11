@@ -3419,3 +3419,40 @@ m=37 最終区間二重計算一致の記録・開示修正と K2076 frontmatter
    ETA ~11:06Z）——完走なら verify_m38.sh 33 項目→出版（番号は
    最新 main で再確認・counter123_7_39.log・crosscheck ログ同時出版）。
    stream m=18 起動可（B(17)・famTot(18) = 29,555,712〔PUB 内蔵値〕）。
+
+## 追記 72（2026-12-11 10:43-11:0xZ・高速レーン: comp0 完備性 II の出版 + m=38 walk 回収・再開）
+
+1. **出版（本セッションの主成果・単一コミット）**: comp0 完備性 II
+   （kit 主張 55・アメンド 73・K2120 P-G セクション追記・セッション
+   ログ追記 72・MANIFEST 6 pin・scripts 2 件〔comp0_gsquare_scan_bucket.js・
+   comp0_pg_identity.js〕・output 4 件〔comp0_gsquare_scan_100000.log・
+   同 INVALID・comp0_pg_identity.log・elim_comp0_p111.log〕）。
+   内容: ①CRT バケットスキャナによる予想 P-G の有限検証を出版 10⁸ 点から
+   4×10¹⁰ 点（|a|,|b| ≤ 10⁵）へ 400 倍拡張（tested 39,999,800,000・
+   visited 938,527,438・hits 2 = ±(1,1) のみ・B=5000 で出版 Python 版と
+   tested/hits 完全一致のクロスエンジン検証・初回 floor 符号バグは
+   INVALID ログで開示）。②補題 P-G1（4G+(p²−2d²)² = p²(p+4)(p+12)・
+   全称・紙証明 + 160,801 点 BigInt 検証 ALL PASS）と系（G 平方 ⟹
+   p²(p+4)(p+12) は和二平方・q ≡ 3 (mod 4) は p+4/p+12 に偶数冪——
+   G(1,1) = 16 では 65 = 1²+8² = 5·13）。③elim_comp0_p111.py 完走
+   （Δ(1,1,1) = 16,384 = 128²・整数解 240 件 → unique union 1 =
+   span-2 (1,1) 族）。本セッションでの独立再検証: node --check ×2・
+   バケット B=1000/B=5000 再実行で出版 Python 版ログ（3,998,000 /
+   99,990,000 点・hits 2）と完全一致・恒等式 14,641 点再実行 ALL PASS。
+2. **m=38 walk の回収・再開**: 前セッションの walker（pid 1658・10:10Z
+   再開）は ~10:35Z に死亡（最終 ckpt 10:35:10・nextI=23,552・約 96 秒
+   ケイデンスに対し 9 分停滞）。保護コピー keep23552 を作成の上、
+   10:44Z に RESUME=1 で再開（RESUME 鎖: 1,792 → 5,888 → 16,896 →
+   23,552・claim ファイル 10:44Z 補記に記録・後半は ~0.17 s/atom で
+   ETA ~11:05-11:10Z）。完走時は verify_m38.sh 全項目 EXACT → m=38 出版
+   （主張 56・アメンド 74・K2076 アメンド 19・追記 73・番号は push 時に
+   最新 main で再確認・counter123_7_39.log・crosscheck_counter_31_54_77_79.log・
+   counter133_m38/m39.log・counter223_indep_m38/m39.log を同時出版候補）。
+3. m=39 walk は 10:00:37 nextI=3,840 のまま死亡継続（m39 claim 10:13Z
+   補記のとおり次のインスタンスが RESUME=1 で再開する。m=38 完走後に
+   CPU が空けば本レーンが再開候補）。
+4. エピステミック: 補題 P-G1・系は全称・P-G は予想（4×10¹⁰ 点・有限
+   検証）・elim p111 は整数解列挙・m=38 の進行中の値は有限確定値で勝敗
+   無関係・11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain
+   owner 専限・check.py/build.py 未実行（repo checkout なし・慣例開示）・
+   パソコン到達不可（scheduled task 実行）。

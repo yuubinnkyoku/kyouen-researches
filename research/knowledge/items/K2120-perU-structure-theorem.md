@@ -194,3 +194,43 @@ E = Px−x²−1−pq → 第 4 点で y²+4−Py+2Px−2x²−2−pq = 0）。(
 {0,k}（pq = 0）のみで結論は不変。verify_perU_structure.js は det4 直接計算で
 独立。kit README 主張 47 も同時訂正済み。発見経路: comp0 解析（E0/E1/E2 原子の
 直接導出・kit アメンド 71 主張 53）との突き合わせ。
+
+## 予想 P-G の検証拡張と補題 P-G1（2026-12-11・kit アメンド 73）
+
+kit README 主張 53 が残した予想 P-G（G(a,b) が平方 ⟺ (a,b) = ±(1,1)）への
+支援を拡張した（kit README 主張 55・comp0_gsquare_scan_bucket.js・
+comp0_pg_identity.js・elim_comp0_p111.py の完走ログ）。
+
+- **補題 P-G1（全称・紙証明つき多項式恒等式）**: すべての a,b ∈ Z に対し
+  4·G(a,b) + (p² − 2d²)² = p²(p+4)(p+12)（s = a+b・p = ab・d = a−b）。
+  導出は G の平方完成 4v² + (2s²−p²−8p)² = p²(p+4)(p+12) に
+  s² = 4p+d²（(a+b)² − 4ab）を代入して 2s²−p²−8p = 2d²−p²（s 依存の
+  消滅）。|a|,|b| ≤ 200 の 160,801 点で BigInt 全称チェック ALL PASS
+  （comp0_pg_identity.js・output/comp0_pg_identity.log）。
+- **系（G 平方の必要条件・和二平方定理）**: G = v² なら
+  (2v)² + (p²−2d²)² = p²(p+4)(p+12) は和二平方 → q ≡ 3 (mod 4) の素数は
+  p+4 と p+12 のそれぞれに偶数冪でしか現れない（gcd(p+4,p+12) | 8・
+  奇素数は一方のみ）。G(1,1) = 16 では 65 = 1²+8² = 5·13。P-G 攻撃の
+  3 経路（3mod4 素因数冪の偶数性・Z[i] での分解整合・s² = 4p+d² の
+  Pell 型制約）は kit README 主張 55 参照。
+- **検証 400 倍拡張**: CRT バケットスキャナ（P1 = [3,5,7,11,13] の生存
+  b1 クラス 5,289,771 = 2.346e-2 を CRT 直接列挙・P2 = [17..41] は表引き
+  枝刈り・候補のみ BigInt 厳密検査）で |a|,|b| ≤ 10⁵ を走査——
+  tested 39,999,800,000（4×10¹⁰ 点）・visited 938,527,438・hits 2 =
+  ±(1,1) のみ（output/comp0_gsquare_scan_100000.log）。B=5000 は出版
+  Python 版（アメンド 71・output/comp0_gsquare_scan_5000.log）と
+  tested/hits 完全一致でクロスエンジン検証済み。初回実行の floor 符号
+  バグ（約 1/13 走査・hits=0 は (1,1) 未訪問）は INVALID ログとして開示
+  （output/comp0_gsquare_scan_100000.INVALID.log）。
+- **elim (1,1,1) 完走**: elim_comp0_p111.py の整数解 240 件が unique
+  union 1（rows [[59,60],[59,61],[60,61]]・sums (119,1,1)・span-2 類）に
+  帰着（output/elim_comp0_p111.log）。Δ(1,1,1) = 16,384 = 128² は定理
+  EQ3（Δ = 1024a⁴G）と G(1,1) = 16 で整合。P-G が真なら 0 等対 (1,1,1)
+  comp0 はこの (a,b) = (1,1) 族のみ（主張 53 の還元の直接傍証）。
+
+エピステミック: P-G1 と系は全称（恒等式は紙証明 + 160,801 点機械検証・
+系は和二平方定理の帰結）・P-G は予想のまま（有限検証 4×10¹⁰ 点）・
+elim p111 はエンジンによる整数解列挙（240 解 → unique union 1）・
+11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner
+専限・check.py/build.py 未実行（repo checkout なし・慣例開示）・
+パソコン到達不可（scheduled task 実行）。
