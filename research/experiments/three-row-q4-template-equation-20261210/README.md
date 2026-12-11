@@ -616,6 +616,33 @@
     865454054・(2,2,3) = 1068798・(2,2,2) = 155350）は
     K2076 アメンド 5 の m=32 拡張に 2 点目を提供。次の検証点は
     m=34（スパン 33 流入・上昇転換予測 contrib·m³ = 1483.636）。
+29. **(2,2,3) 族の構造カウンター counter223.js・階段分解 B(s) の
+    m 非依存性・m=33 三重検証（K2104・アメンド 41・2026-12-11）**:
+    counter133.js スキーマを 3 分岐完備ドライバーに拡張した
+    構造カウンターで第 2 の 7 点大ユニオン (2,2,3)
+    （(2,2,3)/(2,3,2)/(3,2,2) の 3 配置）を直接全列挙。
+    **comp3 ≡ 0 は紙証明**（220 は 2 行しか覆わない + 行内ペア和
+    単射性で全 row 多重集合ケースが背反）・実行時 m=4..33 すべて
+    で comp3_nonzero = 0。**(a) m=4..12: 出版重い検証器 perProfile
+    と 3 キー × 9 m = 27 点・comp 配列 4 成分まで全点 EXACT**。
+    **(b) m=33: fast64 完走値と t・comp すべて EXACT**:
+    (2,2,3) = 1068798 [127362, 491944, 449492, 0]・(2,3,2) =
+    1116701 [132866, 514947, 468888, 0]・鏡映 (3,2,2) = 1068798。
+    重い検証器 2 独立 walk + 構造カウンターで **m=33 の (2,2,3) 族
+    が三重に機械検証**。**階段分解 T_key(m) = Σ_s (m−s)·B_key(s)
+    （B_key(s) = span-s 平行移動類の per-visit comp 和）を確定**:
+    n = m − span が m=6/9/33 の 75,895 類すべてで違反 0・
+    類集合は span s ≤ m−1 でちょうど固定（m=6 ⊆ m=9 ⊆ m=33・
+    差分は新 span のみ）・per-visit comp は共通キー 5,028 個で
+    3 点厳密一致 → **B(s) は m 非依存**（B(2) = [0,42,60,0]・
+    B(3) = [376,848,450,0] が m=6/9/33 で同一）。恒等式が
+    m=33 で 3 キー × comp 4 成分すべて EXACT 再現
+    （B 表 = output/counter223_B33.json・s=2..32・m=33 で
+    70,867 類・スパン 2..32 稠密支持）。旧類分の m=34 射影:
+    T(2,2,3) = 1,162,848・T(2,3,2) = 1,215,196（+ span-33 流入
+    B(33) ≥ 0・次回 m=34 run で検証）。疎 (1,2,3) vs 稠密
+    (1,3,3)/(2,2,3) の 3 点対比が完成（7 点クラスは両方 Θ(m³)
+    型・T/m³ = 24.3 (12) → 29.74 (33)）。
 
 ## ファイル
 
@@ -882,6 +909,26 @@
 - `output/q4_delta3_fast64_33_ckpt.json` — m=33 final
   checkpoint（W2[64]/W3[256]/uHisto[10]/counter/pairsP・
   RESUME=1 後処理と独立検証の入力状態）。
+- `output/profile_counter_33.log` — 構造カウンター m=33 単独行
+  （(2,2,2)/(2,1,2)/(2,2,1)/(1,2,2) の t・comp が fast64 完走値
+  と EXACT → m=33 の (2,2,2)+(1,2,2) 族が三重検証・fp(33) =
+  1084・comp2_tpl/comp0_law/C = 214/T212_law/mirror すべて
+  成立・fp_law と T122_law は窓不安定で既知の不成立）。
+- `output/classes_33.json` — m=33 per-クラス計数ダンプ
+  （174 クラス・(2,2,2)+(1,2,2) 族）。
+- `scripts/counter223.js` — (2,2,3) 構造カウンター（3 分岐完備
+  ドライバー・comp3 ≡ 0 紙証明ヘッダ・出版値バリデーション
+  m=4..12 + 33・DUMPCLASSES で per-クラス計数ダンプ・
+  A_by_span 出力・K2104）。
+- `output/counter223_val_4_12.log` — m=4..12 検証ログ
+  （27 点・comp 4 成分まで出版重い検証器と全点 EXACT・
+  VALIDATION ALL PASS）。
+- `output/counter223_33.log` — m=33 run ログ（val.ok = true・
+  70,867 クラス・comp3_nonzero = 0・A_by_span s=2..32・
+  elapsed 430.8 秒・K2104）。
+- `output/counter223_B33.json` — m=33 B 表（s=2..32 の
+  per-key per-comp per-visit B(s) + span 別類数・恒等式
+  T_key(33) = Σ(33−s)·B_key(s) の 3 キー EXACT 再現に使用）。
 
 ## 再現手順
 
@@ -1493,3 +1540,26 @@ MMIN=4 MMAX=12 node scripts/verify_q4_delta3_fast64.js # fast64 回帰（原本�
   裁定は chain owner 専限・check.py/build.py 未実行（repo
   checkout なし・慣例開示）・パソコン到達不可（scheduled
   task 実行）。
+- アメンド 41（K2104・counter223.js）: **(2,2,3) 族の計数構造を
+  確定・主張 29 を追加**。counter133.js の 2 分岐ドライバーを
+  3 分岐完備に拡張した構造カウンター counter223.js で
+  (2,2,3)/(2,3,2)/(3,2,2) を直接全列挙: (a) m=4..12 で出版
+  重い検証器 perProfile と 27 点・comp 4 成分まで全点 EXACT、
+  (b) m=33 で fast64 完走値と EXACT（(2,2,3) = 1068798・
+  (2,3,2) = 1116701・鏡映一致）→ **m=33 の (2,2,3) 族が
+  三重検証**。comp3 ≡ 0 は紙証明（全 row 多重集合ケース背反）+
+  実行時 m=4..33 全 m で comp3_nonzero = 0。**階段分解
+  T_key(m) = Σ_s (m−s)·B_key(s) と B(s) の m 非依存性を
+  発見**: n = m − span が m=6/9/33 の 75,895 類で違反 0・
+  類集合固定性（m=6 ⊆ m=9 ⊆ m=33・差分は新 span のみ）・
+  per-visit comp の 3 点一致（共通キー 5,028）。恒等式は
+  m=33 で 3 キー × comp 4 成分 EXACT（B 表 =
+  counter223_B33.json）。旧類分 m=34 射影 1,162,848 /
+  1,215,196 + span-33 流入（次回 m=34 run で検証）。
+  profile_counter.js m=33 run（profile_counter_33.log・
+  classes_33.json）で (2,2,2)+(1,2,2) 族の m=33 値も三重検証
+  （fp = 1084・T212_law 成立）。K2081 次課題 3 の前半完了・
+  K2076 アメンド 5 大クラス表に (2,2,3) m=33 第 2 点。
+  11×11 空盤は UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は
+  chain owner 専限・check.py/build.py 未実行（repo checkout
+  なし・慣例開示）・パソコン到達不可（scheduled task 実行）。
