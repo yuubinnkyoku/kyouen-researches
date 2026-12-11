@@ -108,11 +108,9 @@ def analyse(name, side, levels, label, gens, order, stored):
     if computed:
         rows = I.homology_from(count, diffs, live, dead)
         if max(count) <= PERMUTE_LIMIT:
-            permuted_count, permuted, _maps = I.permuted_differentials(
+            _permuted_count, permuted, _maps = I.permuted_differentials(
                 diffs, live, dead, reverse=True)
-            if permuted_count != count:
-                fail("the permutation changed the dimensions", name, label)
-            if I.homology_from(permuted_count, permuted, live, dead) != rows:
+            if I.homology_from(count, permuted, live, dead) != rows:
                 fail("the homology depends on the order of the basis", name, label)
             permutation_checked = True
         route = "computed"
@@ -148,6 +146,10 @@ def analyse(name, side, levels, label, gens, order, stored):
         "chain_ranks": count,
         "relations": relations,
         "route": route,
+        # on the dead-free identity route rows is round 88's own H_*(L), so the rank and
+        # odd-part comparisons below compare a vector with itself; they are recorded but
+        # they are not evidence, and the aggregate counts them separately
+        "gates_meaningful": route == "computed",
         "permutation_checked": permutation_checked,
         "integral_homology": rows,
         "integral_betas": [r[1] for r in rows] if rows else None,
@@ -197,7 +199,7 @@ def _timing_free(value):
 def main():
     started = time.time()
     with open(os.path.join(R86, "output", "transfer.json")) as handle:
-        dims = json.load(handle)
+        json.load(handle)  # round 86 must be present; its rows are read by round 88
     with open(os.path.join(R88, "output", "blocks.json")) as handle:
         blocks_artifact = json.load(handle)
     with open(os.path.join(R84, "output", "effective.json")) as handle:
@@ -256,9 +258,25 @@ def main():
             1 for row in known if any(r[2] for r in row["integral_homology"])),
         "odd_parts_agree": sum(
             1 for row in known if row["odd_torsion"] == odd_part(row["live_homology"])),
+        "odd_parts_agree_computed": sum(
+            1 for row in known if row["gates_meaningful"]
+            and row["odd_torsion"] == odd_part(row["live_homology"])),
+        "odd_parts_agree_by_identity": sum(
+            1 for row in known if not row["gates_meaningful"]),
         "ranks_agree": sum(
             1 for row in known if row["integral_betas"]
             == [r[1] for r in row["live_homology"]]),
+        "ranks_agree_computed": sum(
+            1 for row in known if row["gates_meaningful"]
+            and row["integral_betas"] == [r[1] for r in row["live_homology"]]),
+        "rows_with_meaningful_gates": sum(
+            1 for row in known if row["gates_meaningful"]),
+        "odd_parts_agree_with_dead_orbits": sum(
+            1 for row in known if row["gates_meaningful"]
+            and any(row["dead_counts"])
+            and row["odd_torsion"] == odd_part(row["live_homology"])),
+        "rows_computed_with_dead_orbits": sum(
+            1 for row in known if row["gates_meaningful"] and any(row["dead_counts"])),
         "mod2_agree": sum(1 for row in rows
                           if row["betti_f2_integral"] == row["betti_f2_stored"]),
         "uct_nonzero_rows": sum(1 for row in known if any(row["uct_defect"])),
@@ -278,7 +296,6 @@ def main():
                 "parts of H_*(C_H) and H_*(L) really do agree, which round 88 could only "
                 "assert",
         "boards": boards,
-        "dimensions_source": dims.get("aggregate", {}),
     }
     digest = hashlib.sha256(json.dumps(_timing_free(payload), sort_keys=True,
                                        default=str).encode()).hexdigest()

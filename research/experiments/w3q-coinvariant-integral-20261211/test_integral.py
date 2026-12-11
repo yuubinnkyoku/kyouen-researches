@@ -184,8 +184,6 @@ class HomologyTest(unittest.TestCase):
         self.assertEqual(I.shape(I.cycle_lattice(diffs[2], 1, 1)), (1, 0))
 
 
-if __name__ == "__main__":
-    unittest.main()
 
 
 class SparseModTwoTest(unittest.TestCase):
@@ -208,10 +206,10 @@ class SparseModTwoTest(unittest.TestCase):
                              "dense and sparse mod-2 differ on %r/%r" % (live, dead))
 
     def test_sparse_rank_of_a_zero_matrix(self):
-        self.assertEqual(I.f2_rank_sparse([set(), set(), set()], 3), 0)
+        self.assertEqual(I.f2_rank_sparse([set(), set(), set()]), 0)
 
     def test_sparse_rank_counts_pivots(self):
-        self.assertEqual(I.f2_rank_sparse([{0, 1}, {1, 2}, {0, 2}], 3), 2)
+        self.assertEqual(I.f2_rank_sparse([{0, 1}, {1, 2}, {0, 2}]), 2)
 
 
 class EvenEntryTest(unittest.TestCase):
@@ -229,3 +227,20 @@ class EvenEntryTest(unittest.TestCase):
         self.assertEqual(I.betti_f2_sparse(record), [1, 1])
         record = record_from([1, 1], [0, 0], [None, [[1]]])
         self.assertEqual(I.betti_f2_sparse(record), [0, 0])
+
+
+
+
+class EmptyDegreeTest(unittest.TestCase):
+    """An empty chain group must not crash and must contribute nothing."""
+
+    def test_zero_dimensional_degree(self):
+        rows = I.homology_rows(record_from([1], [0], [None]))
+        self.assertEqual(rows, [[0, 1, []]])
+
+    def test_empty_record(self):
+        self.assertEqual(I.homology_rows(record_from([], [], [])), [])
+
+
+if __name__ == "__main__":
+    unittest.main()

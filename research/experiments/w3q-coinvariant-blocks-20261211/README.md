@@ -78,11 +78,15 @@ row of the grid where that happens. Use the doily row above for the point being 
 So the invariant and coinvariant complexes have genuinely different integral torsion and
 the dead orbits are **not** the explanation. What the dead orbits do explain is the
 `Z/2` summands, the mod-2 discrepancy, and the failure of universal coefficients below.
+Round 89 later computed `H_*(C_H)` integrally and found the sharpest case: `doily/Δ` under
+the full group has `H_*(C_H) = Z (+) Z/2` in degree 2 while both `H_*(L)` and `H_*(C^H)`
+are torsion-free, and on 11 of 30 rows the coinvariant complex has a homology type
+different from both.
 
 | board / side / `H` | dead? | `H_*(L)` torsion | `H_*(C^H)` torsion |
 |---|---|---|---|
 | `doily/M/Sylow3` | no | none | `Z/3` |
-| `W(3,3)/M/Sylow3` | no | `7 × Z/3` | `Z/9 ⊕ 7 × Z/3` |
+| `W(3,3)/M/Sylow3` | no | `Z/9 ⊕ 7 × Z/3` | `Z/9 ⊕ 7 × Z/3` |
 | `W(3,3)/Δ/G` | yes | `Z/12` | `Z/3` |
 | `H(3,4)/Δ/G` | yes | `Z/18` | `Z/30` |
 

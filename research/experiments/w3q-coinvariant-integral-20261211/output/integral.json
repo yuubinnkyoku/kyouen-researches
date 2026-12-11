@@ -6,15 +6,21 @@
   "live_orbits_total": 58600,
   "mod2_agree": 32,
   "odd_parts_agree": 30,
+  "odd_parts_agree_by_identity": 10,
+  "odd_parts_agree_computed": 20,
+  "odd_parts_agree_with_dead_orbits": 14,
   "ranks_agree": 30,
+  "ranks_agree_computed": 20,
   "rows": 32,
   "rows_by_dead_free_identity": 10,
   "rows_computed_exactly": 20,
+  "rows_computed_with_dead_orbits": 14,
   "rows_permutation_checked": 18,
   "rows_skipped": 2,
   "rows_where_integral_equals_invariant": 5,
   "rows_where_integral_equals_live": 19,
   "rows_with_dead_orbits": 16,
+  "rows_with_meaningful_gates": 20,
   "rows_with_odd_torsion_in_C_H": 15,
   "rows_with_torsion_in_C_H": 23,
   "rows_with_two_torsion_in_C_H": 11,
@@ -79,7 +85,8 @@
         1,
         1
        ],
-       "elapsed_seconds": 0.044,
+       "elapsed_seconds": 0.07,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         0,
@@ -259,7 +266,8 @@
         11,
         4
        ],
-       "elapsed_seconds": 0.068,
+       "elapsed_seconds": 0.052,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         0,
@@ -458,7 +466,8 @@
         0,
         0
        ],
-       "elapsed_seconds": 0.098,
+       "elapsed_seconds": 0.059,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         0,
@@ -682,7 +691,8 @@
         0,
         0
        ],
-       "elapsed_seconds": 0.069,
+       "elapsed_seconds": 0.037,
+       "gates_meaningful": false,
        "integral_betas": [
         1,
         0,
@@ -881,7 +891,8 @@
         2,
         1
        ],
-       "elapsed_seconds": 0.071,
+       "elapsed_seconds": 0.035,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         0,
@@ -1065,7 +1076,8 @@
         20,
         4
        ],
-       "elapsed_seconds": 0.073,
+       "elapsed_seconds": 0.061,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         0,
@@ -1270,7 +1282,8 @@
         0,
         0
        ],
-       "elapsed_seconds": 0.103,
+       "elapsed_seconds": 0.097,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         0,
@@ -1494,7 +1507,8 @@
         0,
         0
        ],
-       "elapsed_seconds": 0.035,
+       "elapsed_seconds": 0.073,
+       "gates_meaningful": false,
        "integral_betas": [
         1,
         0,
@@ -1706,7 +1720,8 @@
         2,
         2
        ],
-       "elapsed_seconds": 4.318,
+       "elapsed_seconds": 4.847,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         0,
@@ -1973,7 +1988,8 @@
         17,
         6
        ],
-       "elapsed_seconds": 2.386,
+       "elapsed_seconds": 2.723,
+       "gates_meaningful": false,
        "integral_betas": null,
        "integral_equals_invariant": null,
        "integral_equals_live": false,
@@ -2161,7 +2177,8 @@
         0,
         0
        ],
-       "elapsed_seconds": 4.518,
+       "elapsed_seconds": 4.209,
+       "gates_meaningful": false,
        "integral_betas": [
         1,
         0,
@@ -2594,7 +2611,8 @@
         0,
         0
        ],
-       "elapsed_seconds": 3.041,
+       "elapsed_seconds": 2.379,
+       "gates_meaningful": false,
        "integral_betas": [
         1,
         0,
@@ -2871,7 +2889,8 @@
         2,
         2
        ],
-       "elapsed_seconds": 7.925,
+       "elapsed_seconds": 6.746,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         0,
@@ -3143,7 +3162,8 @@
         17,
         6
        ],
-       "elapsed_seconds": 4.418,
+       "elapsed_seconds": 4.869,
+       "gates_meaningful": false,
        "integral_betas": null,
        "integral_equals_invariant": null,
        "integral_equals_live": false,
@@ -3347,7 +3367,8 @@
         0,
         0
        ],
-       "elapsed_seconds": 7.102,
+       "elapsed_seconds": 6.165,
+       "gates_meaningful": false,
        "integral_betas": [
         1,
         0,
@@ -3760,7 +3781,8 @@
         0,
         0
        ],
-       "elapsed_seconds": 6.362,
+       "elapsed_seconds": 5.341,
+       "gates_meaningful": false,
        "integral_betas": [
         1,
         0,
@@ -4047,7 +4069,8 @@
         1,
         0
        ],
-       "elapsed_seconds": 3.949,
+       "elapsed_seconds": 3.753,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         0,
@@ -4246,7 +4269,8 @@
         11,
         0
        ],
-       "elapsed_seconds": 3.481,
+       "elapsed_seconds": 4.073,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         0,
@@ -4500,7 +4524,8 @@
         0,
         0
        ],
-       "elapsed_seconds": 1.893,
+       "elapsed_seconds": 1.556,
+       "gates_meaningful": false,
        "integral_betas": [
         1,
         0,
@@ -4761,7 +4786,8 @@
         0,
         0
        ],
-       "elapsed_seconds": 1.628,
+       "elapsed_seconds": 1.323,
+       "gates_meaningful": false,
        "integral_betas": [
         1,
         0,
@@ -5006,7 +5032,8 @@
         1,
         0
        ],
-       "elapsed_seconds": 4.463,
+       "elapsed_seconds": 4.326,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         0,
@@ -5220,7 +5247,8 @@
         11,
         0
        ],
-       "elapsed_seconds": 3.709,
+       "elapsed_seconds": 3.919,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         0,
@@ -5477,7 +5505,8 @@
         0,
         0
        ],
-       "elapsed_seconds": 1.815,
+       "elapsed_seconds": 1.551,
+       "gates_meaningful": false,
        "integral_betas": [
         1,
         0,
@@ -5741,7 +5770,8 @@
         0,
         0
        ],
-       "elapsed_seconds": 1.674,
+       "elapsed_seconds": 1.197,
+       "gates_meaningful": false,
        "integral_betas": [
         1,
         0,
@@ -6016,7 +6046,8 @@
         1,
         1
        ],
-       "elapsed_seconds": 0.002,
+       "elapsed_seconds": 0.001,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         0,
@@ -6169,7 +6200,8 @@
         5,
         2
        ],
-       "elapsed_seconds": 0.003,
+       "elapsed_seconds": 0.004,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         0,
@@ -6325,7 +6357,8 @@
         0,
         0
        ],
-       "elapsed_seconds": 0.004,
+       "elapsed_seconds": 0.003,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         2,
@@ -6481,6 +6514,7 @@
         0
        ],
        "elapsed_seconds": 0.005,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         2,
@@ -6706,7 +6740,8 @@
         1,
         1
        ],
-       "elapsed_seconds": 0.002,
+       "elapsed_seconds": 0.003,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         0,
@@ -6863,7 +6898,8 @@
         5,
         2
        ],
-       "elapsed_seconds": 0.004,
+       "elapsed_seconds": 0.005,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         0,
@@ -7029,7 +7065,8 @@
         0,
         0
        ],
-       "elapsed_seconds": 0.005,
+       "elapsed_seconds": 0.004,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         0,
@@ -7184,7 +7221,8 @@
         0,
         0
        ],
-       "elapsed_seconds": 0.006,
+       "elapsed_seconds": 0.005,
+       "gates_meaningful": true,
        "integral_betas": [
         1,
         0,
@@ -7338,9 +7376,8 @@
    }
   }
  },
- "digest": "b915d48a18c2f25948b2076d6033f31e9ce8d00fcb107acbd3f1820134d4e134",
- "dimensions_source": {},
- "elapsed_seconds": 139.44,
+ "digest": "2afa262380c7858a3e497b1b3b6049a405402b8360a22bc5a31cb676024c8c0a",
+ "elapsed_seconds": 136.57,
  "round": 89,
  "what": "H_*(C_H) computed integrally for the first time, by giving every chain group its modulus 0 on live orbits and 2 on dead ones; the odd-primary parts of H_*(C_H) and H_*(L) really do agree, which round 88 could only assert"
 }

@@ -1,5 +1,5 @@
 ---
-id: K2120
+id: K2122
 title: "余不変複体の整ホモロジーの算法 — 各次数の鎖群に modulus（生存軌道 0・死んだ軌道 2）を与えると H_k は格子の商 A/(K_k + im d) になり、A の基底はスミス標準形の列変換から直接出る"
 kind: method
 status: active
@@ -13,8 +13,8 @@ aliases:
 - "the modulus is the whole problem: 0 on live orbits and 2 on dead ones, and both halves of the cycle condition matter"
 relations:
 - type: supports
-  target: K2121
-  note: "本項の算法で round 89 の 32 行の整表を計算した"
+  target: K2123
+  note: "本項の算法で round 89 の整表（30 行既知、2 行は予算外）を計算した"
 - type: depends_on
   target: K2118
   note: "死→生ブロックの消滅（C = 0）が modulus 模型の well-definedness そのもの。K2118 の A が無いとこの模型は整合しない"
@@ -24,7 +24,10 @@ artifacts:
   note: "変換付きスミス標準形・核基底・整数ソルバ・modulus 模型の H_*(C_H)・疎な F_2 階数。スミス標準形は U M V を、ソルバは G X を再計算して照合し、食い違えば例外にする"
 - path: research/experiments/w3q-coinvariant-integral-20261211/test_integral.py
   role: verifier
-  note: "25 テスト。Z/2 を 4 個持つ複体、奇数 torsion と 2-torsion が同居する複体、死んだセルが死んだセルに写る複体、誤った modulus の回帰テスト、疎・密の F_2 経路の一致"
+  note: "27 テスト。Z/2 を 4 個持つ複体、奇数 torsion と 2-torsion が同居する複体、死んだセルが死んだセルに写る複体、誤った modulus の回帰テスト、疎・密の F_2 経路の一致、空の鎖群"
+- path: research/experiments/w3q-coinvariant-integral-20261211/test_property.py
+  role: verifier
+  note: "種を固定した性質テスト。スミス標準形は minor の gcd という定義と比較し、核基底は消滅性と飽和性で、整数解は既知解からの復元で確かめる"
 - path: research/experiments/w3q-coinvariant-integral-20261211/verify.py
   role: verifier
   note: "成果物の再検査。奇数部分・階数・mod-2 Betti を保存された 2 本のベクトルから再計算し、dead-free 恒等を使った行に死んだ軌道が無いことを確認し、digest を再計算する"
@@ -66,17 +69,21 @@ artifacts:
 
 ## A の基底はスミス標準形から出る
 
-`B_k` を `d_k` の死んだ行のブロックとすると
+`A` は**核と合同条件の両方**であって、順序が重要である：
 
-    A = { f ∈ Z^(n_k) : B_k f ≡ 0 (mod 2) },
+    A = { f ∈ Z^(n_k) : d_k の生存ブロックが f を 0 に写し、
+                        かつ d_k の死んだブロックが f を偶数ベクトルに写す }.
 
-すなわち `B_k` による `2 Z^D` の引き戻しであって、核ではない。`U B_k V = S` を
-とれば条件は `S (V^(-1) f)` の各成分が偶数であることで、したがって `A` の基底は
+合同条件だけを取ると `Z --3--> Z` に余分な自由類が残り `H_2 = Z` になる（正しくは 0）。
+したがって先に生存ブロックの核を取り、その中で死んだブロックの合同条件を課す。
+`A` の階数は `n_k - rank(生存ブロック)` であって `n_k` ではない。
+生存ブロックの核の中では条件は `B_k` による `2 Z^D` の引き戻しになり、`U B_k V = S` を
+とれば `S (V^(-1) f)` の各成分が偶数であることと同値になる。ゆえに基底は
 
     i 番目 = V e_i   (S_ii が偶数、または i ≥ rank)
              2 V e_i (S_ii が奇数)
 
-で与えられる。`A` は階数 `n_k` の格子だから `G_A` は正方で可逆。あとは
+で与えられる。あとは
 
     H_k(C_H) = A / ( K_k + im d_(k+1) ),
 
@@ -89,9 +96,10 @@ artifacts:
 
 * すべてのスミス標準形は `U M V` を再計算して照合し、すべての整数解は `G X` を
   再計算して照合する。記帳を間違えれば例外になる。
-* 25 の手計算可能なテスト（`Z/2` を 4 個持つ複体、`Z/6` と `Z/2 ⊕ Z/3` の一致、
-  死んだセルから死んだセルへの写像、誤った modulus の回帰、疎・密の `F_2`）。
-* ランダム掃引 300（ブルートフォースの不変因子と比較）・200（核）・200（整数解）。
+* 27 の手計算可能なテスト（`Z/2` を 4 個持つ複体、`Z/6` と `Z/2 ⊕ Z/3` の一致、
+  死んだセルから死んだセルへの写像、誤った modulus の回帰、疎・密の `F_2`、空の鎖群）。
+* `test_property.py` のランダム掃引：300（minor の gcd から定義通りに計算した不変因子と
+  比較）・200（核の消滅と飽和）・200（既知解からの整数解の復元）。種は固定。
 * 自明部分群で `C_H = C` となり、doily の完全複体で round 84 の `[1,10]` と
   `[1,0,10]` を再現する。
 

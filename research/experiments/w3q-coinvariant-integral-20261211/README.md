@@ -14,7 +14,8 @@ implication.
 
 Run `uv run --locked python run.py` (about 140 s), then
 `uv run --locked python verify.py --check` for the artifact-level checks and
-`uv run --locked python -m unittest test_integral` for the 25 controls.
+`uv run --locked python -m unittest test_integral` for the 27 controls and
+`uv run --locked python -m unittest test_property` for the sweeps.
 
 ## The modulus is the whole problem
 
@@ -32,11 +33,16 @@ Two models look equivalent and are not.
   Keeping only the evenness was this round's own bug: it turns `Z --3--> Z` into a complex
   with a spurious `H_2 = Z`, and `test_chain_map_gate_fires` is the regression fixture.
 
-Then `H_k = A / (K_k + im d_(k+1))` with `A = {f : B_k f = 0 mod 2}`, where `B_k` is the
-block of `d_k` in the dead rows. `A` is a congruence lattice, not a kernel, and its basis
-falls out of the Smith form `U B_k V = S` for free: the condition is `S (V^-1 f)` even,
-so the `i`-th basis vector is `V e_i` when `S_ii` is even and `2 V e_i` when it is odd.
-That removes the need for a hyperhomology resolution, which is where this round started.
+Then `H_k = A / (K_k + im d_(k+1))` with
+
+    A = { f : the live block of d_k kills f, and the dead block sends f to an even vector },
+
+and that is a kernel *and* a congruence, in that order. `A` has rank `n_k - rank(live
+block)`. Inside the kernel of the live block the congruence is the preimage of `2Z^D` under
+`B_k`, and a basis falls out of the Smith form `U B_k V = S` for free: the condition is
+`S (V^-1 f)` even, so the `i`-th basis vector is `V e_i` when `S_ii` is even and `2 V e_i`
+when it is odd. That removes the need for a hyperhomology resolution, which is where this
+round started.
 
 ## Results
 
@@ -45,16 +51,22 @@ That removes the need for a hyperhomology resolution, which is where this round 
 | check | result |
 |---|---|
 | block relations and `C = 0` | 32 / 32 rows |
-| free ranks equal `H_*(L)` | 30 / 30 known rows |
-| odd-primary parts equal `H_*(L)` | 30 / 30 known rows |
+| free ranks equal `H_*(L)` | 20 / 20 computed rows |
+| odd-primary parts equal `H_*(L)` | 20 / 20 computed rows, 14 of them with a dead orbit |
 | mod-2 Betti numbers equal round 88's independent build | 32 / 32 rows |
 | trivial subgroup reproduces round 84 on the full doily complex | 2 / 2 sides |
 | basis-order invariance (reverse inside each block) | 18 / 18 rows within budget |
 
 20 rows are computed exactly, 10 by the dead-free identity `C_H = L`, and 2 are above the
-cell budget (`H(3,4)/Δ/Sylow2` with 1125 cells and `H(3,4)/M/Sylow2` with 725). The
+cell budget (`H(3,4)/Δ/Sylow2` with 1033 cells and `H(3,4)/M/Sylow2` with 725). The
 identity is exact, not an approximation, and `verify.py` refuses it on any row that has a
 dead orbit.
+
+The two comparisons in the table are counted over the *computed* rows only, and that
+matters. On an identity row the vector being tested is round 88's own `H_*(L)`, so
+comparing it with `H_*(L)` is a tautology; the driver marks those rows
+`gates_meaningful: false` and the artifact reports `odd_parts_agree_computed = 20` next to
+`odd_parts_agree_by_identity = 10` rather than a single `30 / 30` that hides the split.
 
 ## Three complexes, three different groups
 
@@ -94,14 +106,16 @@ torsion-free, `C^H` with a `Z/3`) is correct and is the better illustration.
 
 On the free complexes `L` and `C^H` the formula
 `dim H_k(;F_2) = rank + t_k + t_(k-1)` holds on every row (round 88). On `C_H` it fails
-on 11 rows, with a defect as large as 11. Round 88 recorded the same phenomenon as a
-negative `t_k` (minimum −36); this is the statement in its correct form. The signed defect
+on 11 rows, with a defect as large as 11. Round 88 recorded a related failure as a negative
+recursively-defined `t_k` (minimum −36); the two statistics are not comparable, but this is
+the right formula for the thing round 88 was trying to express. The signed defect
 is stored per row as `uct_defect` and never gated.
 
 ## What the grid does not test
 
-Every torsion prime of every one of the 90 homology vectors divides the order of the group
-acting. That is an observation over 32 rows, not a theorem, and it has no mechanism in this
+Every torsion prime of the 94 homology vectors stored in the artifact — the 90 that belong
+to the 30 known rows plus the two skipped rows' `L` and `C^H` — divides the order of the
+group acting. That is an observation over 32 rows, not a theorem, and it has no mechanism in this
 round. It also means the localisation statement `H_*(C_H) (x) Z[1/|H|] ≅ H_*(C^H) (x) Z[1/|H|]`
 still has no content here: no Sylow-2 row (6 known) shows odd torsion on either side, and no
 Sylow-3 row (8) shows 2- or 5-torsion on either side. Round 88 called the localisation
@@ -116,20 +130,25 @@ statement is that the Sylow rows do make it applicable and the torsion is still 
 - `run.py` — the driver, its gates and the cell budget.
 - `verify.py` — artifact-level checks that recompute the comparisons from the stored
   vectors instead of trusting a boolean the driver wrote.
-- `test_integral.py` — 25 controls on hand-checkable complexes, including four genuine
+- `test_property.py` — the three random sweeps with fixed seeds: 300 Smith forms against
+  invariant factors computed from gcds of minors, 200 kernel bases checked for annihilation
+  and saturation, 200 integer solves recovered from a known solution.
+- `test_integral.py` — 27 controls on hand-checkable complexes, including four genuine
   `Z/2` summands, a mixed odd/2-torsion complex, the wrong-modulus regression, and a
   comparison of the sparse and dense mod-2 routes.
 - `output/integral.json` — the grid, digest
-  `b915d48a18c2f25948b2076d6033f31e9ce8d00fcb107acbd3f1820134d4e134`, timing-free.
+  `2afa262380c7858a3e497b1b3b6049a405402b8360a22bc5a31cb676024c8c0a`, timing-free.
 
 ## Honest limits
 
 - 2 of 32 rows are above the cell budget and are recorded as skipped, not estimated.
 - The 2-primary *exponents* rest on the engine alone. Free ranks and mod-2 dimensions do
   not pin them, and no second exact algorithm for them was written this round. The engine
-  is supported by 25 fixtures, by three random sweeps (300 Smith forms against brute-force
-  invariant factors, 200 kernels, 200 solves) and by reproducing round 84 on the full
-  doily complex, but that is testing, not a proof.
+  is supported by 27 fixtures, by the sweeps in `test_property.py`, and by an independent
+  reviewer's separate implementation, which agreed on 18 of the 20 computed rows (the two
+  `W(3,3)/Sylow2` rows were too large for it) and on 150 random complexes — but that is
+  testing, not a proof. The round 84 calibration does not help here: its row is dead-free
+  by construction, so `congruence_basis` is never reached on it.
 - Basis-order invariance was checked on 18 of the 20 computed rows (those within the
   permutation budget); the two largest were not re-run in a permuted basis.
 - Boards `W(3,4)`, `H(3,9)` and `q ≥ 8` remain untouched.

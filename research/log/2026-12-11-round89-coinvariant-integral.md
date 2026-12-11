@@ -21,8 +21,8 @@ the `q = 1` row must be chosen so that its own square vanishes. That is more mac
 the computation needs, and it was abandoned rather than patched.
 
 The route that works is the modulus. `C_H,k = Z^(n_k) / K_k` with `K_k = 0^(l_k) ⊕ 2Z^(d_k)`,
-free on *all* the orbits. Then `H_k = A / (K_k + im d_(k+1))` with `A` the congruence
-lattice `{f : B_k f ≡ 0 mod 2}`, and `A`'s basis falls out of the Smith form `U B_k V = S`
+free on *all* the orbits. Then `H_k = A / (K_k + im d_(k+1))` with `A` the kernel of the live block
+intersected with the congruence `{f : B_k f ≡ 0 mod 2}` on the dead block, and `A`'s basis falls out of the Smith form `U B_k V = S`
 without any extra work: `V e_i` when `S_ii` is even, `2 V e_i` when it is odd.
 
 ## Three mistakes of my own, and the fixtures that now hold them
@@ -39,9 +39,11 @@ without any extra work: `V e_i` when `S_ii` is even, `2 V e_i` when it is odd.
    round 88's independent build, which is exactly the cross-round check the gate exists
    for.
 
-Two of the three were caught by a comparison against data from an earlier round, not by
-reasoning. That is the argument for keeping the round 84 and round 88 comparisons as
-gates rather than as decoration.
+One of the three was caught by a comparison against data from an earlier round, not by
+reasoning: the sparse mod-2 rank disagreed with round 88's build on the doily under Sylow
+5. The modulus and the missing coordinate condition were caught by a docstring and a unit
+test. That mix is the argument for keeping the cross-round comparisons as gates rather
+than as decoration.
 
 ## The result
 
@@ -51,8 +53,8 @@ numbers with round 88 on 32/32, and the trivial subgroup reproduces round 84 on 
 doily complex on both sides.
 
 `H_*(C_H)` turns out to be a genuinely third object. On 11 of the 30 known rows it differs
-from both `H_*(L)` and `H_*(C^H)`. `W(3,3)/Δ/G` is the one-line version: `Z ⊕ Z/12`,
-`Z ⊕ Z/6`, `Z ⊕ Z/3`, so the odd class survives and the 2-part runs `Z/4`, `Z/2`, `0`.
+from both `H_*(L)` and `H_*(C^H)`. `W(3,3)/Δ/G` is the one-line version: `Z^3 ⊕ Z/12`,
+`Z^3 ⊕ Z/6`, `Z^3 ⊕ Z/3`, so the odd class survives and the 2-part runs `Z/4`, `Z/2`, `0`.
 
 ## A correction to round 88
 
@@ -62,6 +64,13 @@ coinvariant side against `Z/9 ⊕ 7 × Z/3` on the invariant side". Both sides c
 which does show the phenomenon (torsion-free `L`, `Z/3` on the invariant side). The
 correction is recorded in this round's knowledge item and in round 88's README rather than
 silently.
+
+## Renumbering
+
+This round's items were provisionally K2120 and K2121 and are now K2122 and K2123. The
+other lane had landed its own K2120 in `7e0e5741a`, which is an ancestor of the commit this
+round was built on, so the collision was mine: I did not check the number space before
+committing. The method item is K2122 and the computation item is K2123.
 
 ## Process note
 
@@ -75,7 +84,7 @@ the standing instructions warn about. The fix was to list the command lines with
 
 ## Handoff
 
-- `H(3,4)/Δ/Sylow2` (1125 cells) and `H(3,4)/M/Sylow2` (725) are the only gaps. They need a
+- `H(3,4)/Δ/Sylow2` (1033 cells) and `H(3,4)/M/Sylow2` (725) are the only gaps. They need a
   faster exact Smith form, not new mathematics.
 - The 2-primary *exponents* of `H_*(C_H)` rest on one engine. A second exact algorithm, for
   instance a mod-`4` model with modulus `4` on the live slot and `2` on the dead one, would

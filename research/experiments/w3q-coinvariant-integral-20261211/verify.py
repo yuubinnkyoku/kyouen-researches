@@ -106,6 +106,22 @@ def check(artifact):
                            == [e[1] for e in row["live_homology"]]),
         "mod2_agree": sum(1 for row in rows
                           if row["betti_f2_integral"] == row["betti_f2_stored"]),
+        "odd_parts_agree_computed": sum(
+            1 for row in rows if row["integral_homology"] is not None
+            and row["route"] == "computed"
+            and stringy(odd_part(row["integral_homology"]))
+            == stringy(odd_part(row["live_homology"]))),
+        "odd_parts_agree_by_identity": sum(
+            1 for row in rows if row["integral_homology"] is not None
+            and row["route"] != "computed"),
+        "ranks_agree_computed": sum(
+            1 for row in rows if row["integral_homology"] is not None
+            and row["route"] == "computed"
+            and [e[1] for e in row["integral_homology"]]
+            == [e[1] for e in row["live_homology"]]),
+        "rows_with_meaningful_gates": sum(
+            1 for row in rows if row["integral_homology"] is not None
+            and row["route"] == "computed"),
         "rows_with_odd_torsion_in_C_H": sum(
             1 for row in rows if row["integral_homology"] is not None
             and odd_part(row["integral_homology"])),
@@ -113,9 +129,50 @@ def check(artifact):
         "rows_by_dead_free_identity": sum(
             1 for row in routes if row == "identity dead-free"),
         "rows_skipped": sum(1 for row in routes if row == "skipped too large"),
+        "rows_with_dead_orbits": sum(1 for row in rows if any(row["dead_counts"])),
+        "dead_orbits_total": sum(sum(row["dead_counts"]) for row in rows),
+        "live_orbits_total": sum(sum(row["live_counts"]) for row in rows),
+        "rows_with_torsion_in_C_H": sum(
+            1 for row in rows if row["integral_homology"] is not None
+            and any(entry[2] for entry in row["integral_homology"])),
+        "rows_with_two_torsion_in_C_H": sum(
+            1 for row in rows if row["integral_homology"] is not None
+            and any(value % 2 == 0 for entry in row["integral_homology"]
+                    for value in entry[2])),
+        "rows_where_integral_equals_live": sum(
+            1 for row in rows if row["integral_homology"] is not None
+            and row["integral_homology"] == row["live_homology"]),
+        "rows_where_integral_equals_invariant": sum(
+            1 for row in rows if row["integral_homology"] is not None
+            and row["integral_homology"] == row["invariant_homology"]),
+        "uct_nonzero_rows": sum(
+            1 for row in rows if row["integral_homology"] is not None
+            and any(value for value in row["uct_defect"])),
+        "largest_uct_defect": max([abs(value) for row in rows
+                                   if row["integral_homology"] is not None
+                                   for value in row["uct_defect"]] or [0]),
+        "rows_permutation_checked": sum(
+            1 for row in rows if row["permutation_checked"]),
+        "calibrations": sum(
+            1 for board in artifact["boards"].values()
+            for side in board["sides"].values()
+            if side["calibration"].get("matches_round84")),
+        "odd_parts_agree_with_dead_orbits": sum(
+            1 for row in rows if row["integral_homology"] is not None
+            and row["route"] == "computed" and any(row["dead_counts"])
+            and stringy(odd_part(row["integral_homology"]))
+            == stringy(odd_part(row["live_homology"]))),
+        "rows_computed_with_dead_orbits": sum(
+            1 for row in rows if row["integral_homology"] is not None
+            and row["route"] == "computed" and any(row["dead_counts"])),
     }
+    missing = set(aggregate) - set(recomputed)
+    if missing:
+        problems.append("aggregate keys never recomputed: %r" % (sorted(missing),))
     for key, value in recomputed.items():
-        if aggregate[key] != value:
+        if key not in aggregate:
+            problems.append("recomputed key %r is absent from the artifact" % (key,))
+        elif aggregate[key] != value:
             problems.append("aggregate %r is %r, recomputed %r"
                             % (key, aggregate[key], value))
     digest = hashlib.sha256(json.dumps(timing_free(artifact), sort_keys=True,

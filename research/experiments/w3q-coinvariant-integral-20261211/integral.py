@@ -24,13 +24,18 @@ proved, so the model is consistent with it.
 A cycle is then an ``f`` in the free module with ``d_k f`` in the image of ``K_{k-1}``,
 that is, with every *dead* coordinate of ``d_k f`` even.  Hence
 
-    H_k(C_H) = A / ( K_k + im d_{k+1} ),      A = { f : B_k f = 0 mod 2 },
+    H_k(C_H) = A / ( K_k + im d_{k+1} ),
+    A = { f : (live block of d_k) f = 0  and  (dead block of d_k) f = 0 mod 2 }.
 
-where ``B_k`` is the block of ``d_k`` in the dead rows.  ``A`` is the preimage of
-``2 Z^D`` under ``B_k`` -- a congruence lattice, not a kernel -- and its basis falls
-straight out of a Smith form ``U B_k V = S``: the condition is
-``S (V^-1 f) = 0 mod 2``, so the ``i``-th basis vector of ``A`` is ``V e_i`` when
-``S_ii`` is even and ``2 V e_i`` when ``S_ii`` is odd.
+Both conditions are needed and only the second is a congruence.  Taking ``A`` to be the
+congruence alone leaves a spurious free class -- on ``Z --3--> Z`` it returns
+``H_2 = Z`` instead of 0 -- so the kernel of the live block is taken first and the
+congruence then applies inside it.  ``A`` has rank ``n_k - rank(live block)``.
+
+Inside the kernel of the live block the congruence is the preimage of ``2 Z^D`` under
+``B_k``, and a basis falls straight out of a Smith form ``U B_k V = S``: the condition is
+``S (V^-1 f) = 0 mod 2``, so the ``i``-th basis vector is ``V e_i`` when ``S_ii`` is even
+and ``2 V e_i`` when ``S_ii`` is odd.
 
 Everything below is integer arithmetic.  Each Smith form is verified by recomputing
 ``U M V`` and comparing with ``S``, and each integer solve by recomputing ``GA X`` and
@@ -288,7 +293,7 @@ def chain_matrices(record):
     dead = record["dead_counts"]
     degrees = len(live)
     count = [live[k] + dead[k] for k in range(degrees)]
-    diffs = [zero(0, count[0])]
+    diffs = [zero(0, count[0])] if count else []
     for k in range(1, degrees):
         matrix = zero(count[k - 1], count[k])
         for i in range(live[k]):
@@ -389,7 +394,8 @@ def homology_from(count, diffs, live, dead):
         x = solve(ga, gb)
         s, _u, _v = smith(x)
         factors = [value for value in diagonal(s) if value > 1]
-        free = len(ga[0]) - rank_from_smith(s)
+        columns_of_a = len(ga[0]) if ga else 0
+        free = columns_of_a - rank_from_smith(s)
         rows.append([k, free, factors])
     return rows
 
@@ -483,8 +489,8 @@ def differential_columns(record, degree):
     return columns
 
 
-def f2_rank_sparse(columns, rows):
-    """Rank over ``F_2`` of a 0/1 matrix given as row sets, by column elimination."""
+def f2_rank_sparse(columns):
+    """Rank over ``F_2`` of a 0/1 matrix given as column row-sets, by elimination."""
     pivot_of = {}
     for column in columns:
         current = set(column)
@@ -502,8 +508,7 @@ def betti_f2_sparse(record):
     degrees = len(record["live_counts"])
     ranks = [0] * degrees
     for k in range(1, degrees):
-        ranks[k] = f2_rank_sparse(differential_columns(record, k),
-                                  record["live_counts"][k - 1] + record["dead_counts"][k - 1])
+        ranks[k] = f2_rank_sparse(differential_columns(record, k))
     out = []
     for k in range(degrees):
         total = record["live_counts"][k] + record["dead_counts"][k]

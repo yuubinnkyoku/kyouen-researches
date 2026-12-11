@@ -1,5 +1,5 @@
 ---
-id: K2121
+id: K2123
 title: "余不変複体・自由商・不変複体の整ホモロジーは三つとも異なる — 自由階数と奇数部分は一致するが 2 進部分は動き、30 行中 11 行で C_H は両方と違う群になる"
 kind: computation
 status: computed
@@ -13,7 +13,7 @@ aliases:
 - "余不変複体と自由商と不変複体の整ホモロジーは三つとも違う。階数と奇数部分だけが一致する"
 relations:
 - type: depends_on
-  target: K2120
+  target: K2122
   note: "整ホモロジーの算法。本項はその出力"
 - type: verifies
   target: K2118
@@ -24,7 +24,7 @@ relations:
 artifacts:
 - path: research/experiments/w3q-coinvariant-integral-20261211/output/integral.json
   role: data
-  note: "32 行の整ホモロジー、経路（computed / dead-free 恒等 / skipped）、5 つのゲートの結果、digest b915d48a18c2f25948b2076d6033f31e9ce8d00fcb107acbd3f1820134d4e134"
+  note: "30 行の整ホモロジー（2 行は null）、経路（computed / dead-free 恒等 / skipped）、6 つのゲートの結果、digest 2afa262380c7858a3e497b1b3b6049a405402b8360a22bc5a31cb676024c8c0a"
 - path: research/experiments/w3q-coinvariant-integral-20261211/run.py
   role: source
   note: "駆動部。ブロック関係、基底順序不変性、階数、奇数部分、mod-2 Betti をゲートにし、セル数の予算で計算経路を決める"
@@ -32,17 +32,20 @@ artifacts:
 
 # 計算
 
-K2120 の算法で、round 88 と同じ 32 行（4 盤 × 2 側 × `{G, Sylow2, Sylow3, Sylow5}`）の
+K2122 の算法で、round 88 と同じ 32 行（4 盤 × 2 側 × `{G, Sylow2, Sylow3, Sylow5}`）の
 `H_*(C_H)` を整係数で計算した。20 行は厳密に計算し、10 行は死んだ軌道が無いので
-`C_H = L` の恒等で与え、2 行（`H(3,4)/Δ/Sylow2` の 1125 セルと `H(3,4)/M/Sylow2` の
+`C_H = L` の恒等で与え、2 行（`H(3,4)/Δ/Sylow2` の 1033 セルと `H(3,4)/M/Sylow2` の
 725 セル）は予算外として skipped と記録した。恒等は近似ではなく、
-`verify.py` は死んだ軌道を持つ行でこの経路を拒否する。
+`verify.py` は死んだ軌道を持つ行でこの経路を拒否する。ただし恒等経路の行では検査する
+ベクトルが round 88 の `H_*(L)` そのものなので `H_*(L)` との比較は恒真である。駆動部は
+その行を `gates_meaningful: false` と記録し、成果物は `30 / 30` ではなく
+`odd_parts_agree_computed = 20` と `odd_parts_agree_by_identity = 10` を別々に出す。
 
 | ゲート | 結果 |
 |---|---|
 | ブロック関係式と `C = 0` | 32 / 32 行 |
-| 自由階数が `H_*(L)` と一致 | 30 / 30 既知行 |
-| 奇数部分が `H_*(L)` と一致 | 30 / 30 既知行 |
+| 自由階数が `H_*(L)` と一致 | 計算 20 / 20 行 |
+| 奇数部分が `H_*(L)` と一致 | 計算 20 / 20 行、うち死んだ軌道を持つ 14 行 |
 | mod-2 Betti が round 88 の独立計算と一致 | 32 / 32 行 |
 | 自明部分群が round 84 を再現 | 2 / 2 側 |
 | 基底順序の反転で不変 | 予算内 18 / 18 行 |
@@ -57,7 +60,7 @@ K2120 の算法で、round 88 と同じ 32 行（4 盤 × 2 側 × `{G, Sylow2, 
 |---|---|---|---|
 | `doily/Δ/G` | `Z` | `Z ⊕ Z/2`（2 次） | `Z` |
 | `doily/Δ/Sylow2` | `Z` | `Z ⊕ (Z/2)^4`（2 次） | `Z ⊕ Z/2 ⊕ Z/4`（0 次） |
-| `W(3,3)/Δ/G` | `Z ⊕ Z/12` | `Z ⊕ Z/6` | `Z ⊕ Z/3` |
+| `W(3,3)/Δ/G` | `Z^3 ⊕ Z/12` | `Z^3 ⊕ Z/6` | `Z^3 ⊕ Z/3` |
 | `H(3,4)/Δ/G` | `Z ⊕ Z/18` | `Z ⊕ (Z/2)^4 ⊕ Z/18`（2/4/6 次） | `Z ⊕ Z/30` |
 | `H(3,4)/M/G` | `Z ⊕ Z/9` | `Z ⊕ Z/9 ⊕ (Z/2)^2` | `Z ⊕ Z/6` |
 | `GQ(2,4)/M/Sylow2` | `Z ⊕ Z/2 ⊕ Z/2` | `Z ⊕ (Z/2)^5`（2/3/5 次） | `Z ⊕ Z/2 ⊕ Z/8`（0 次） |
@@ -90,6 +93,6 @@ grid の 90 本のホモロジーベクトルすべてで、torsion の素因子
 
 ## 限界
 
-2 進部分の指数は K2120 の算法自身しか与えない。自由階数と mod-2 次元では決まらず、
+2 進部分の指数は K2122 の算法自身しか与えない。自由階数と mod-2 次元では決まらず、
 独立な第二算法を本ラウンドは書いていない。基底順序の反転は 20 計算行のうち 18 行で
 確かめ、残る 2 行は順列予算外である。
