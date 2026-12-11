@@ -1,0 +1,384 @@
+{
+  "boards": [
+    {
+      "betti": [
+        1,
+        10,
+        0,
+        0,
+        0
+      ],
+      "board": "doily",
+      "claim": "K is homotopy equivalent to a wedge of 10 spheres of dimension 1",
+      "critical": [
+        1,
+        10,
+        0,
+        0,
+        0
+      ],
+      "digest": "cbfabe60840475df05a4a04ed7cd6dc5f12017b649a6ae090dbaf41b1c563c25",
+      "euler_faces": -9,
+      "f_vector": [
+        15,
+        60,
+        60,
+        30,
+        6
+      ],
+      "pairs": 80,
+      "perfect": true,
+      "searched_seeds": [
+        7
+      ],
+      "side": "M",
+      "trials": [
+        {
+          "cancellations": 0,
+          "critical": [
+            1,
+            10,
+            0,
+            0,
+            0
+          ],
+          "critical_round65": [
+            1,
+            10,
+            0,
+            0,
+            0
+          ],
+          "digest": "cbfabe60840475df05a4a04ed7cd6dc5f12017b649a6ae090dbaf41b1c563c25",
+          "euler": -9,
+          "seed": 7
+        }
+      ],
+      "wedge": true
+    },
+    {
+      "betti": [
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "board": "doily",
+      "claim": "K is homotopy equivalent to a wedge of 10 spheres of dimension 2",
+      "critical": [
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "digest": "b06ca3d3cf2cf93cc381d60206a65bd4c4aa194e6edc969e6bfc17fcc6d0f8cc",
+      "euler_faces": 11,
+      "f_vector": [
+        15,
+        60,
+        80,
+        30,
+        6
+      ],
+      "pairs": 90,
+      "perfect": true,
+      "searched_seeds": [
+        7
+      ],
+      "side": "delta",
+      "trials": [
+        {
+          "cancellations": 0,
+          "critical": [
+            1,
+            0,
+            10,
+            0,
+            0
+          ],
+          "critical_round65": [
+            1,
+            0,
+            10,
+            0,
+            0
+          ],
+          "digest": "b06ca3d3cf2cf93cc381d60206a65bd4c4aa194e6edc969e6bfc17fcc6d0f8cc",
+          "euler": 11,
+          "seed": 7
+        }
+      ],
+      "wedge": true
+    },
+    {
+      "betti": [
+        1,
+        0,
+        0,
+        190,
+        0,
+        0
+      ],
+      "board": "GQ(2,4)",
+      "claim": "K is homotopy equivalent to a wedge of 190 spheres of dimension 3",
+      "critical": [
+        1,
+        0,
+        0,
+        190,
+        0,
+        0
+      ],
+      "digest": "db8f61d73732cf6f498eccac5e1298e70a69f53346c06ab167669b76730fcae7",
+      "euler_faces": -189,
+      "f_vector": [
+        27,
+        216,
+        720,
+        1080,
+        432,
+        72
+      ],
+      "pairs": 1178,
+      "perfect": true,
+      "searched_seeds": [
+        7
+      ],
+      "side": "M",
+      "trials": [
+        {
+          "cancellations": 5,
+          "critical": [
+            1,
+            0,
+            0,
+            190,
+            0,
+            0
+          ],
+          "critical_round65": [
+            1,
+            1,
+            5,
+            194,
+            0,
+            0
+          ],
+          "digest": "db8f61d73732cf6f498eccac5e1298e70a69f53346c06ab167669b76730fcae7",
+          "euler": -189,
+          "seed": 7
+        }
+      ],
+      "wedge": true
+    },
+    {
+      "betti": [
+        1,
+        0,
+        0,
+        0,
+        26,
+        0
+      ],
+      "board": "GQ(2,4)",
+      "claim": "no homotopy type is claimed: residual critical cells [1, 0, 1, 1, 26, 0]",
+      "critical": [
+        1,
+        0,
+        1,
+        1,
+        26,
+        0
+      ],
+      "digest": "49ecc5610b2c2a49a4c7db677c8ce0846365019038f41fb335a2acca7a4b15bf",
+      "euler_faces": 27,
+      "f_vector": [
+        27,
+        216,
+        720,
+        1080,
+        648,
+        72
+      ],
+      "pairs": 1367,
+      "perfect": false,
+      "searched_seeds": [
+        7,
+        3,
+        5,
+        11,
+        20261211
+      ],
+      "side": "delta",
+      "trials": [
+        {
+          "cancellations": 12,
+          "critical": [
+            1,
+            1,
+            2,
+            1,
+            26,
+            0
+          ],
+          "critical_round65": [
+            1,
+            2,
+            12,
+            12,
+            28,
+            0
+          ],
+          "digest": "08bee82a392278b2b9524c48757d7789e662412dfad73ba1b004e1811eb06676",
+          "euler": 27,
+          "seed": 7
+        },
+        {
+          "cancellations": 20,
+          "critical": [
+            1,
+            0,
+            3,
+            3,
+            26,
+            0
+          ],
+          "critical_round65": [
+            1,
+            2,
+            15,
+            21,
+            34,
+            0
+          ],
+          "digest": "41754a07b67d833a2f68bd8be08a05719de3caa6289cb216aaa453c94dfaf6b8",
+          "euler": 27,
+          "seed": 3
+        },
+        {
+          "cancellations": 20,
+          "critical": [
+            1,
+            0,
+            1,
+            1,
+            26,
+            0
+          ],
+          "critical_round65": [
+            1,
+            2,
+            16,
+            19,
+            31,
+            0
+          ],
+          "digest": "49ecc5610b2c2a49a4c7db677c8ce0846365019038f41fb335a2acca7a4b15bf",
+          "euler": 27,
+          "seed": 5
+        },
+        {
+          "cancellations": 20,
+          "critical": [
+            1,
+            0,
+            1,
+            2,
+            27,
+            0
+          ],
+          "critical_round65": [
+            1,
+            1,
+            16,
+            21,
+            32,
+            0
+          ],
+          "digest": "e57b7b264e6c9f1fdcab8bf778c3f8604e065dd56b56df88822df9860b8151a0",
+          "euler": 27,
+          "seed": 11
+        },
+        {
+          "cancellations": 16,
+          "critical": [
+            1,
+            0,
+            0,
+            1,
+            27,
+            0
+          ],
+          "critical_round65": [
+            1,
+            1,
+            9,
+            16,
+            34,
+            0
+          ],
+          "digest": "4448fefa669b51d8261f709b2d60792b31799c05bcbf1eaa5dcb53053b7eab0b",
+          "euler": 27,
+          "seed": 20261211
+        }
+      ],
+      "wedge": false
+    }
+  ],
+  "controls": {
+    "rp2_integral_betti": {
+      "betti": [
+        1,
+        0,
+        1
+      ],
+      "f_vector": [
+        6,
+        15,
+        10
+      ],
+      "note": "H_1(RP^2) = Z/2, so no perfect certificate exists; the Euler characteristic gate is what refuses it",
+      "outcome": "rejected: ('Morse inequality failed', [1, 1, 1], [1, 0, 1])"
+    },
+    "torus_two_positive_degrees": {
+      "betti": [
+        1,
+        2,
+        1
+      ],
+      "critical": [
+        1,
+        2,
+        1
+      ],
+      "f_vector": [
+        9,
+        27,
+        18
+      ],
+      "note": "perfect and still not a wedge claim: wedge_condition refuses two positive degrees, and the Euler gate alone would not catch this",
+      "perfect": true,
+      "wedge": false
+    },
+    "wrong_target_gq24": {
+      "betti": [
+        1,
+        0,
+        0,
+        189,
+        0,
+        0
+      ],
+      "note": "the true vector has 190; asking for 189 must fail, and round 65's own Morse-inequality gate is what catches it",
+      "outcome": {
+        "detail": "('Morse inequality failed', [1, 22, 111, 279, 0, 0], [1, 0, 0, 189, 0, 0])",
+        "perfect": false,
+        "stage": "morse inequality"
+      }
+    }
+  },
+  "round": 83,
+  "theorem": "Let K be a finite simplicial complex with an acyclic matching whose critical cells occupy degrees 0 and a single positive degree d.  Then K is homotopy equivalent to a wedge of (#critical d-cells) d-spheres (round 65's Morse certificate, K1990's corollary).  The pair set is a matching in the bipartite graph of even- against odd-dimensional faces, so a perfect certificate is a matching with prescribed unmatched counts; V-cycles can be re-paired and critical pairs cancelled by rotating the pairing along a descent path, both of which keep every critical count."
+}
