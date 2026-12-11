@@ -1,0 +1,27 @@
+=== eta=1: R4 terms=5 K4 terms=8 P terms=10 ===
+deg_s(P) = 4
+  s^4: 3 terms in (m,n), maxdeg_mn=4
+  s^3: 3 terms in (m,n), maxdeg_mn=5
+  s^2: 4 terms in (m,n), maxdeg_mn=6
+=== eta=-1: R4 terms=5 K4 terms=8 P terms=10 ===
+deg_s(P) = 4
+  s^4: 3 terms in (m,n), maxdeg_mn=4
+  s^3: 3 terms in (m,n), maxdeg_mn=5
+  s^2: 4 terms in (m,n), maxdeg_mn=6
+=== eta=1: Q(s) = a s^2 + b s + c ===
+  a: [((2, 2), Fraction(32, 1)), ((3, 1), Fraction(-128, 1)), ((4, 0), Fraction(128, 1))]
+  b: [((2, 3), Fraction(-64, 1)), ((3, 2), Fraction(192, 1)), ((4, 1), Fraction(-128, 1))]
+  c: [((2, 2), Fraction(128, 1)), ((2, 4), Fraction(32, 1)), ((3, 3), Fraction(-64, 1)), ((4, 2), Fraction(32, 1))]
+  disc: [((4, 4), Fraction(-16384, 1)), ((5, 3), Fraction(65536, 1)), ((6, 2), Fraction(-65536, 1))]
+  disc samples: [(-4, -4, Fraction(-1073741824, 1)), (-4, -3, Fraction(-943718400, 1)), (-4, -2, Fraction(-603979776, 1)), (-4, -1, Fraction(-205520896, 1)), (-4, 1, Fraction(-339738624, 1)), (-4, 2, Fraction(-1677721600, 1)), (-4, 3, Fraction(-4567597056, 1)), (-4, 4, Fraction(-9663676416, 1)), (-3, -4, Fraction(-84934656, 1)), (-3, -3, Fraction(-107495424, 1)), (-3, -2, Fraction(-84934656, 1)), (-3, -1, Fraction(-33177600, 1)), (-3, 1, Fraction(-65028096, 1)), (-3, 2, Fraction(-339738624, 1)), (-3, 3, Fraction(-967458816, 1)), (-3, 4, Fraction(-2123366400, 1))]
+=== eta=-1: Q(s) = a s^2 + b s + c ===
+  a: [((2, 2), Fraction(32, 1)), ((3, 1), Fraction(-128, 1)), ((4, 0), Fraction(128, 1))]
+  b: [((2, 3), Fraction(64, 1)), ((3, 2), Fraction(-192, 1)), ((4, 1), Fraction(128, 1))]
+  c: [((2, 2), Fraction(128, 1)), ((2, 4), Fraction(32, 1)), ((3, 3), Fraction(-64, 1)), ((4, 2), Fraction(32, 1))]
+  disc: [((4, 4), Fraction(-16384, 1)), ((5, 3), Fraction(65536, 1)), ((6, 2), Fraction(-65536, 1))]
+  disc samples: [(-4, -4, Fraction(-1073741824, 1)), (-4, -3, Fraction(-943718400, 1)), (-4, -2, Fraction(-603979776, 1)), (-4, -1, Fraction(-205520896, 1)), (-4, 1, Fraction(-339738624, 1)), (-4, 2, Fraction(-1677721600, 1)), (-4, 3, Fraction(-4567597056, 1)), (-4, 4, Fraction(-9663676416, 1)), (-3, -4, Fraction(-84934656, 1)), (-3, -3, Fraction(-107495424, 1)), (-3, -2, Fraction(-84934656, 1)), (-3, -1, Fraction(-33177600, 1)), (-3, 1, Fraction(-65028096, 1)), (-3, 2, Fraction(-339738624, 1)), (-3, 3, Fraction(-967458816, 1)), (-3, 4, Fraction(-2123366400, 1))]
+[check] P=s^2*Q and Q!=0: 1408 points x 2 eta, violations=0
+[check] EqZ1 factorization: 891 points, violations=0
+[check] (A) 2s*y_c = w(s-n)/2: 1573 pts, violations=0
+[check] (B) EqZ1 two forms: 1573 pts, violations=0
+[check] (C) R4/K4 definitions: 20000 random pts x 2 eta, violations=0

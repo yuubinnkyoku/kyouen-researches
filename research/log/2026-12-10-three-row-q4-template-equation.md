@@ -3495,3 +3495,27 @@ m=37 最終区間二重計算一致の記録・開示修正と K2076 frontmatter
    UNKNOWN・verdicts 不消費・WIN/LOSS 裁定は chain owner 専限・
    check.py/build.py 未実行（repo checkout なし・慣例開示）・パソコン到達不可
    （scheduled task 実行）。
+
+
+## 追記 74（2026-12-11 11:06-11:2xZ・高速レーン: comp0 完備性 III の出版 + m=39 walk 進捗）
+
+1. **comp0 完備性 III の出版（主張 57・アメンド 75・K2120 セクション追記・
+   MANIFEST 4 pin・scripts 2 件 + output 2 件・追記 73 の定理 EQ4/EQ5 を
+   出版）**: 出版前に消去エンジンに中間ステップの記号検証 3 件を追加して
+   output/elim_p002_p110.log を再生成: (A) 2sy_c = w(s−n)/2 の線形化の
+   恒等 1,573 点・(B) EqZ1 両形式の恒等 1,573 点・(C) R4/K4 定義 vs 直接式
+   20,000 ランダム点×2η——すべて violations = 0（log 再生成で sha256 更新）。
+   紙証明の全段階（E0/E1/E2 条件→差分線形化→平方消去→因数分解→判別式）が
+   機械確認で裏付けられ、**comp0 = 196C+2(m−2) の無条件化の残る依存は
+   予想 P-G のみに縮小**（主張 53 の {2,1,0} 4 配置は全称定理へ昇格）。
+   {0,0,1} と {0,0,2} が同一の最終二次式に帰着する構造的事実（EQ2 = EQ4・
+   dz→n・dy→m・スケール 32m²・E0 ペア + 他行ダブル第 3 原子の普遍障害物）
+   も主張 57 に記録。
+2. **m=39 walk 進捗**: 11:04Z 再開（RESUME 鎖 0 → 3,840・claim 11:04Z 補記）
+   の walker は 11:14Z 時点で PROG 6,144/33,170・ckpt 更新継続（稼働中）。
+   完走時は verify_m39.sh（33 項目・主張 56 事前登録の counter 値と照合）。
+3. エピステミック: EQ4/EQ5 は ℝ 上の全称紙証明・P-G は予想のまま・m=39 の
+   進行中の値は有限確定値で勝敗無関係・11×11 空盤は UNKNOWN・verdicts
+   不消費・WIN/LOSS 裁定は chain owner 専限・check.py/build.py 未実行
+   （repo checkout なし・慣例開示）・パソコン到達不可（scheduled task
+   実行）。
