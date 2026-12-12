@@ -31,6 +31,15 @@ artifacts:
 - path: research/experiments/three-row-q4-delta-limit-1540z-20261212/output/q4_delta_limit.json
   role: data
   note: 全検証結果（partA 三系統一致 m=4..14・partB δ₁ vs K1671 m=7..23・partC Bonferroni m=5..23・partD 拡張系列 m≤2000）
+- path: research/experiments/three-row-q4-delta-limit-1540z-thirdparty-xcheck-1548z-20261212/README.md
+  role: verification
+  note: 第三者検証（長期レーン 1548z）— X1 pin 3/3・X2 byte-exact 逐語再現・X3 独立第3実装 267チェック（外接円Cramer述語・Fraction厳密算術・テンプレート方程式の第一原理再導出・初等極限の定数付き厳密恒等式）・X4 K1671原典表照合 8/8
+- path: research/experiments/three-row-q4-delta-limit-1540z-thirdparty-xcheck-1548z-20261212/scripts/indep_q4.py
+  role: verifier
+  note: 独立検証スクリプト（出版JSとコード共有ゼロ・~18秒・決定的）
+- path: research/experiments/three-row-q4-delta-limit-1540z-thirdparty-xcheck-1548z-20261212/output/indep_q4_output.txt
+  role: data
+  note: 独立検証の実行ログ（267チェック中266 PASS・残り1件はREADME表現の所見）
 scope: >-
   3×m・q=4（3行×m列・共円4点禁止）の行フル9石配置の欠損率
   δ(m) = 1 − F(m)/C(m,3)³ の m→∞ 漸近。主定理は無条件の全称命題
@@ -83,6 +92,30 @@ K2054（2026-12-10）が N211 = Θ(m²) を無条件証明したことで 211 �
    1/m 補正は予測式 (9+54·N211/m²)/m と m=2000 で 0.0946 vs 0.0945 の
    4 桁一致。N211/m² = 2.94(24)→3.3353(2000) は K2054 の c₂₁₁
    （m=2400 で 3.3408）と独立実装で交差一致。
+
+## 第三者検証（キット three-row-q4-delta-limit-1540z-thirdparty-xcheck-1548z-20261212・長期レーン・~18 秒）
+
+X1–X4 all PASS（267 チェック・定理への影響なし）:
+
+- **X1** pin 3/3、**X2** 出版スクリプト再実行が出版 JSON と byte-exact。
+- **X3** 独立第3実装（Python/Fraction・出版 JS とコード共有ゼロ）:
+  幾何述語は外接円 Cramer 整数算術（4×4 行列式と別経路）。
+  テンプレート方程式 2g₁²=g₀²+g₂²+8 をランダム円 159,577 個で第一原理再導出、
+  列挙テンプレートの均一パリティ（m≤2000）、p220/p211 を組合せ恒等式から
+  独立導出、N220 準多項式（m=4..2000）、独立幾何 brute force m=4..14 全点一致、
+  δ₁ 厳密分数 m=7..23 全点一致、Bonferroni サンドイッチ 8/8、
+  拡張系列 m=24..2000 全フィールド再現。
+- **X3-lim（強化）**: 初等極限が定数付き厳密恒等式として確定 —
+  偶数 m: 36·N220/(m(m−1)²) = 18 + 9/m + 9(4m−1)/(m(m−1)²)、
+  奇数 m: = 18 + 9/m + 36/(m(m−1))（m=4..399 全件・exact）。
+- **X4** K1671 原典（92b9e589）の厳密 IE 表（原子数・δ₁・δ₂ 8点）が
+  キット転写表と完全一致。K1671 の「lim δ₁·m 未確定（≈24-25?）」記載を
+  原典で確認 — 本項がこの未解決を閉じていることが原典レベルで確定。
+  副次: 「211寄与 m=23 で 7.17」も独立再計算一致（N220(23)=5709・N211(23)=1545）。
+- **所見（影響なし）**: (1) README「m=2000 で4桁一致」はやや甘い表現
+  （0.0945528 vs 0.0946069・差 5.41e-5 は O(1/m²) 残差と正確に一致。
+  厳密には小数第3位までの一致）。(2) 出版 JS partD に死にコード
+  （d1m が d1m_correct で上書き・cosmetic）。
 
 ## エピステミック状態
 
