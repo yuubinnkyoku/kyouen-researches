@@ -9,9 +9,10 @@ Two gates, on data that neither this round nor round 96 produced:
                 is computed from the small complex ``L`` plus mod-2 ranks.  A different
                 object by a different route; agreement is evidence both are right.
 
-What is new is the four rows round 89 skipped on a cell budget -- the two ``W(3,3)``
-Sylow-2 rows and the two ``H(3,4)`` Sylow-2 rows, the widest in the programme.  Their
-types have never been computed; only their orders, in round 96.
+What is new is the two rows round 89 skipped on a cell budget -- the two ``H(3,4)``
+Sylow-2 rows, the widest in the programme.  Their types have never been computed; only their
+orders, in round 96.  Round 98 audit: the two ``W(3,3)`` Sylow-2 rows were computed by round
+89 and belong to the 90/90 gate.
 """
 
 import hashlib

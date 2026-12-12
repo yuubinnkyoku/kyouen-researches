@@ -2,15 +2,17 @@
 
 Round 97.  Round 96 made the 2-primary **order** of `H_*(C_H)` computable on the small
 complex `L`.  This round does the **type**: every invariant factor, odd parts included, in
-every degree of every row -- including the four widest rows that round 89 skipped on a cell
-budget and whose type was never computed.
+every degree of every row -- including the two widest rows that round 89 skipped on a cell
+budget and whose type was never computed.  (Round 98 audit: round 89's own output marks
+exactly two rows ``skipped too large``, both ``H(3,4)`` Sylow-2; the two ``W(3,3)`` Sylow-2
+rows were computed there and are part of the 90/90 gate, not new.)
 
 ## The two ideas
 
 **Locality.**  `H_k = ker d_k / im d_(k+1)`, and `ker d_k` is `d_k^-1(M_(k-1)) / M_k` with
 `M` the modulus lattice `0^live (+) 2 Z^dead`.  So the type in degree `k` is a function of
 `d_k`, `d_(k+1)` and the block split in degrees `k-1`, `k` -- never of the whole complex.
-Round 89 diagonalised whole complexes and hit a cell budget on the four widest rows.  A
+Round 89 diagonalised whole complexes and hit a cell budget on the two widest rows.  A
 three-degree window costs one Smith form of the widest single differential: 2.8 s for the
 `188 x 333` matrix at `H(3,4)/delta/Sylow2` degree 4, whose order is `2^17`.
 
@@ -28,7 +30,7 @@ have the same number of factors *and* the same order.
 | file | what |
 | --- | --- |
 | `pairwise.py` | the window, the per-degree Smith computation, the type helpers |
-| `test_pairwise.py` | 19 controls, all hand-known; `test_dead_alone` fails on the wrong model |
+| `test_pairwise.py` | 21 controls, all hand-known; `test_dead_alone` fails on the wrong model |
 | `run.py` | driver over the 16 board/side/subgroup rows; two gates |
 | `output/types.json` | the result |
 | `run.log` | the transcript |

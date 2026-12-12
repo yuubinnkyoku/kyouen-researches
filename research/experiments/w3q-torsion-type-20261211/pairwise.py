@@ -40,6 +40,7 @@ computation is.
    ``- (x) F_2`` can settle the type.
 """
 
+import contextlib
 import os
 import sys
 
@@ -69,7 +70,13 @@ def _fast_smith(matrix, n_cols=None):
     rows = [list(row) for row in matrix]
     n = len(rows[0]) if rows and rows[0] else (n_cols or 0)
     if not rows or not n:
-        return [[0] * n for _ in rows], [], []
+        # Identities, not empty lists: the caller expects ``u`` of height ``len(rows)`` and
+        # ``v`` of width ``n``.  Empty lists happen to work in the one place this is reached,
+        # but they are the wrong shape (round 98 audit, defect 6).
+        return ([[0] * n for _ in rows],
+                [[1 if i == j else 0 for j in range(len(rows))]
+                 for i in range(len(rows))],
+                [[1 if i == j else 0 for j in range(n)] for i in range(n)])
     diag, u, _uinv, v, _vinv = R.CERTIFY.smith(rows, n)
     s = [[0] * n for _ in rows]
     for i, value in enumerate(diag):
@@ -78,7 +85,21 @@ def _fast_smith(matrix, n_cols=None):
     return s, u, v
 
 
-I.smith = _fast_smith
+@contextlib.contextmanager
+def fast_smith():
+    """Round 84's certified Smith form, for the duration of one degree only.
+
+    Patching the imported ``integral`` module globally at import time would replace round
+    89's Smith form for *every* user in the same process -- including round 89's own
+    ``U M V = S`` reconstruction tests (round 98 audit, defect 5).  A context manager keeps
+    the substitution local.
+    """
+    original = I.smith
+    I.smith = _fast_smith
+    try:
+        yield
+    finally:
+        I.smith = original
 
 
 def window(record, k):
@@ -112,21 +133,22 @@ def homology_degree(count, diffs, live, dead, k):
     lattice is then zero, so ``H_k = 0``.  That case never arose on round 89's rows.
     """
     above = live[k - 1] if k else 0
-    ga = I.cycle_lattice(diffs[k], above, count[k])
-    width = len(ga[0]) if ga and ga[0] is not None else 0
-    if not ga or width == 0:
-        return [], 0
-    generators = []
-    for j in range(dead[k]):
-        column = [0] * count[k]
-        column[live[k] + j] = 2
-        generators.append(column)
-    if k + 1 < len(count):
-        for column in I.columns(diffs[k + 1]):
-            generators.append(list(column))
-    gb = I.transpose(generators) if generators else I.zero(count[k], 0)
-    x = I.solve(ga, gb)
-    s, _u, _v = I.smith(x)
+    with fast_smith():
+        ga = I.cycle_lattice(diffs[k], above, count[k])
+        width = len(ga[0]) if ga and ga[0] is not None else 0
+        if not ga or width == 0:
+            return [], 0
+        generators = []
+        for j in range(dead[k]):
+            column = [0] * count[k]
+            column[live[k] + j] = 2
+            generators.append(column)
+        if k + 1 < len(count):
+            for column in I.columns(diffs[k + 1]):
+                generators.append(list(column))
+        gb = I.transpose(generators) if generators else I.zero(count[k], 0)
+        x = I.solve(ga, gb)
+        s, _u, _v = I.smith(x)
     factors = [value for value in I.diagonal(s) if value > 1]
     return factors, width - I.rank_from_smith(s)
 

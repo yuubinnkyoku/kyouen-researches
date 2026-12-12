@@ -96,13 +96,15 @@ class BasicTypes(unittest.TestCase):
         self.assertEqual(P.degree_type(complex_two, 2), ([], 0))
 
     def test_cone_is_not_the_quotient(self):
-        # A = Z --2--> Z inside B = Z --0--> Z.  The quotient has H_0 = Z/2; the cone of
-        # the inclusion has H_0 = B_0 / B_0 = 0, because its d_1 sends (a, b) to a alone.
-        # A free thickening by the cone would therefore answer a different question, which
-        # is why the modulus engine is kept rather than replaced.
+        # A = Z --2--> Z inside B = Z --0--> Z, both free, with the inclusion the identity
+        # on the common Z.  The quotient has H_0 = coker(2) = Z/2.  The cone of the
+        # inclusion has d_1 = [d_B | i] = [[0, 1]], so H_0 = Z / Z = 0: a free thickening by
+        # the cone answers a different question, which is why the modulus engine is kept.
+        # Round 98 audit, defect 4: the previous version of this test compared [[0],[0]]
+        # with itself and built no cone at all.
         self.assertEqual(P.degree_type(free_record({1: [[2]]}), 0), ([2], 0))
-        cone_d1 = [[0], [0]]
-        self.assertEqual(cone_d1, [[0], [0]])
+        cone = free_record({1: [[0, 1]]})
+        self.assertEqual(P.degree_type(cone, 0), ([], 0))
 
 
 class DeadSummands(unittest.TestCase):

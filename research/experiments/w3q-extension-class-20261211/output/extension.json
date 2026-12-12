@@ -1,0 +1,2192 @@
+{
+ "round": 98,
+ "elapsed_seconds": 190.0,
+ "digest": "fb3c8cb1",
+ "gates": {
+  "degrees": 108,
+  "decided": 108,
+  "agree": 108,
+  "disagree": [],
+  "excess_checked": 108,
+  "excess_ok": 108,
+  "beyond": 0,
+  "trivial": 99,
+  "nonzero_degrees": 3,
+  "rows": 16
+ },
+ "rows": [
+  {
+   "board": "doily",
+   "side": "delta",
+   "subgroup": "G",
+   "order": 720,
+   "degrees": [
+    {
+     "degree": 0,
+     "live": 1,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 1,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 2,
+     "live": 0,
+     "dead": 2,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 1,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 3,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 4,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "board": "doily",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "order": 16,
+   "degrees": [
+    {
+     "degree": 0,
+     "live": 4,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 1,
+     "live": 4,
+     "dead": 4,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 2,
+     "live": 1,
+     "dead": 11,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 4,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 3,
+     "live": 0,
+     "dead": 5,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 4,
+     "live": 0,
+     "dead": 2,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "board": "doily",
+   "side": "M",
+   "subgroup": "G",
+   "order": 720,
+   "degrees": [
+    {
+     "degree": 0,
+     "live": 1,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 1,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 2,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 3,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 4,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "board": "doily",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "order": 16,
+   "degrees": [
+    {
+     "degree": 0,
+     "live": 4,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 1,
+     "live": 4,
+     "dead": 4,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 2,
+     "live": 1,
+     "dead": 7,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 3,
+     "live": 0,
+     "dead": 5,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 4,
+     "live": 0,
+     "dead": 2,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "delta",
+   "subgroup": "G",
+   "order": 51840,
+   "degrees": [
+    {
+     "degree": 0,
+     "live": 1,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 1,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 2,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 3,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 4,
+     "live": 0,
+     "dead": 2,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 1,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 5,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 1,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2
+     ],
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "order": 128,
+   "degrees": [
+    {
+     "degree": 0,
+     "live": 4,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 1,
+     "live": 4,
+     "dead": 5,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 2,
+     "live": 1,
+     "dead": 17,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 1,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 3,
+     "live": 1,
+     "dead": 22,
+     "live_torsion": [
+      2
+     ],
+     "live_two_part": [
+      2
+     ],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 4,
+     "live": 2,
+     "dead": 20,
+     "live_torsion": [
+      2
+     ],
+     "live_two_part": [
+      2
+     ],
+     "kappa_rank": 0,
+     "kernel_dim": 1,
+     "coker_dim": 5,
+     "nonzero": [
+      false
+     ],
+     "status": "ok",
+     "reason": "",
+     "kappa_rows": [
+      0
+     ],
+     "reference_elementary": true,
+     "reference_two_part": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 5,
+     "live": 1,
+     "dead": 4,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 1,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2
+     ],
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "M",
+   "subgroup": "G",
+   "order": 51840,
+   "degrees": [
+    {
+     "degree": 0,
+     "live": 1,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 1,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 2,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 3,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 4,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 5,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 1,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2
+     ],
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "order": 128,
+   "degrees": [
+    {
+     "degree": 0,
+     "live": 4,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 1,
+     "live": 4,
+     "dead": 5,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 2,
+     "live": 1,
+     "dead": 17,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 1,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 3,
+     "live": 1,
+     "dead": 22,
+     "live_torsion": [
+      2
+     ],
+     "live_two_part": [
+      2
+     ],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 3,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2,
+      2,
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 4,
+     "live": 2,
+     "dead": 11,
+     "live_torsion": [
+      2
+     ],
+     "live_two_part": [
+      2
+     ],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 5,
+     "live": 1,
+     "dead": 4,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 1,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2
+     ],
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "board": "W(3,3)",
+   "side": "delta",
+   "subgroup": "G",
+   "order": 25920,
+   "degrees": [
+    {
+     "degree": 0,
+     "live": 1,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 1,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 2,
+     "live": 2,
+     "dead": 0,
+     "live_torsion": [
+      12
+     ],
+     "live_two_part": [
+      4
+     ],
+     "kappa_rank": 0,
+     "kernel_dim": 1,
+     "coker_dim": 0,
+     "nonzero": [
+      false
+     ],
+     "status": "ok",
+     "reason": "",
+     "kappa_rows": [
+      0
+     ],
+     "reference_elementary": true,
+     "reference_two_part": [
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 3,
+     "live": 2,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 4,
+     "live": 2,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 5,
+     "live": 1,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 6,
+     "live": 1,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "board": "W(3,3)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "order": 64,
+   "degrees": [
+    {
+     "degree": 0,
+     "live": 2,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 1,
+     "live": 6,
+     "dead": 9,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 2,
+     "live": 52,
+     "dead": 0,
+     "live_torsion": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+     ],
+     "live_two_part": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+     ],
+     "kappa_rank": 0,
+     "kernel_dim": 1,
+     "coker_dim": 0,
+     "nonzero": [
+      false
+     ],
+     "status": "ok",
+     "reason": "",
+     "kappa_rows": [
+      0
+     ],
+     "reference_elementary": true,
+     "reference_two_part": [
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 3,
+     "live": 157,
+     "dead": 3,
+     "live_torsion": [
+      2,
+      2,
+      2
+     ],
+     "live_two_part": [
+      2,
+      2,
+      2
+     ],
+     "kappa_rank": 2,
+     "kernel_dim": 3,
+     "coker_dim": 2,
+     "nonzero": [
+      false,
+      true,
+      true
+     ],
+     "status": "ok",
+     "reason": "",
+     "kappa_rows": [
+      0,
+      2,
+      3
+     ],
+     "reference_elementary": false,
+     "reference_two_part": [
+      2,
+      4,
+      4
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 4,
+     "live": 216,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 5,
+     "live": 152,
+     "dead": 11,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 10,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 6,
+     "live": 45,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "board": "W(3,3)",
+   "side": "M",
+   "subgroup": "G",
+   "order": 25920,
+   "degrees": [
+    {
+     "degree": 0,
+     "live": 1,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 1,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 2,
+     "live": 2,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 3,
+     "live": 1,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 4,
+     "live": 2,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 5,
+     "live": 1,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 6,
+     "live": 1,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "board": "W(3,3)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "order": 64,
+   "degrees": [
+    {
+     "degree": 0,
+     "live": 2,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 1,
+     "live": 6,
+     "dead": 9,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 2,
+     "live": 52,
+     "dead": 0,
+     "live_torsion": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "live_two_part": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 3,
+     "live": 153,
+     "dead": 3,
+     "live_torsion": [
+      2,
+      2,
+      2
+     ],
+     "live_two_part": [
+      2,
+      2,
+      2
+     ],
+     "kappa_rank": 2,
+     "kernel_dim": 3,
+     "coker_dim": 2,
+     "nonzero": [
+      false,
+      true,
+      true
+     ],
+     "status": "ok",
+     "reason": "",
+     "kappa_rows": [
+      0,
+      2,
+      3
+     ],
+     "reference_elementary": false,
+     "reference_two_part": [
+      2,
+      4,
+      4
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 4,
+     "live": 216,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 5,
+     "live": 152,
+     "dead": 11,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 10,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 6,
+     "live": 45,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "G",
+   "order": 51840,
+   "degrees": [
+    {
+     "degree": 0,
+     "live": 1,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 1,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 2,
+     "live": 0,
+     "dead": 3,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 1,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 3,
+     "live": 0,
+     "dead": 4,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 4,
+     "live": 3,
+     "dead": 4,
+     "live_torsion": [
+      18
+     ],
+     "live_two_part": [
+      2
+     ],
+     "kappa_rank": 0,
+     "kernel_dim": 1,
+     "coker_dim": 1,
+     "nonzero": [
+      false
+     ],
+     "status": "ok",
+     "reason": "",
+     "kappa_rows": [
+      0
+     ],
+     "reference_elementary": true,
+     "reference_two_part": [
+      2,
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 5,
+     "live": 3,
+     "dead": 2,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 6,
+     "live": 0,
+     "dead": 4,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 2,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2,
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 7,
+     "live": 0,
+     "dead": 2,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 8,
+     "live": 0,
+     "dead": 2,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "order": 128,
+   "degrees": [
+    {
+     "degree": 0,
+     "live": 4,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 1,
+     "live": 7,
+     "dead": 7,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 2,
+     "live": 27,
+     "dead": 40,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 2,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2,
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 3,
+     "live": 130,
+     "dead": 58,
+     "live_torsion": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+     ],
+     "live_two_part": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+     ],
+     "kappa_rank": 0,
+     "kernel_dim": 1,
+     "coker_dim": 0,
+     "nonzero": [
+      false
+     ],
+     "status": "ok",
+     "reason": "",
+     "kappa_rows": [
+      0
+     ],
+     "reference_elementary": true,
+     "reference_two_part": [
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 4,
+     "live": 282,
+     "dead": 51,
+     "live_torsion": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "live_two_part": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "kappa_rank": 1,
+     "kernel_dim": 4,
+     "coker_dim": 13,
+     "nonzero": [
+      false,
+      false,
+      true,
+      false
+     ],
+     "status": "ok",
+     "reason": "",
+     "kappa_rows": [
+      0,
+      0,
+      587202560,
+      0
+     ],
+     "reference_elementary": false,
+     "reference_two_part": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 5,
+     "live": 262,
+     "dead": 10,
+     "live_torsion": [
+      2,
+      2,
+      2
+     ],
+     "live_two_part": [
+      2,
+      2,
+      2
+     ],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 6,
+     "live": 94,
+     "dead": 31,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 10,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 7,
+     "live": 7,
+     "dead": 17,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 8,
+     "live": 0,
+     "dead": 6,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "G",
+   "order": 51840,
+   "degrees": [
+    {
+     "degree": 0,
+     "live": 1,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 1,
+     "live": 0,
+     "dead": 1,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 2,
+     "live": 0,
+     "dead": 3,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 1,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 3,
+     "live": 0,
+     "dead": 3,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 4,
+     "live": 2,
+     "dead": 2,
+     "live_torsion": [
+      9
+     ],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 5,
+     "live": 2,
+     "dead": 2,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 6,
+     "live": 0,
+     "dead": 3,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 1,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 7,
+     "live": 0,
+     "dead": 2,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 8,
+     "live": 0,
+     "dead": 2,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "order": 128,
+   "degrees": [
+    {
+     "degree": 0,
+     "live": 4,
+     "dead": 0,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 1,
+     "live": 7,
+     "dead": 7,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 2,
+     "live": 27,
+     "dead": 40,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 2,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2,
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 3,
+     "live": 126,
+     "dead": 42,
+     "live_torsion": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "live_two_part": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "kappa_rank": 0,
+     "kernel_dim": 1,
+     "coker_dim": 1,
+     "nonzero": [
+      false
+     ],
+     "status": "ok",
+     "reason": "",
+     "kappa_rows": [
+      0
+     ],
+     "reference_elementary": true,
+     "reference_two_part": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 4,
+     "live": 192,
+     "dead": 18,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 5,
+     "live": 145,
+     "dead": 10,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 6,
+     "live": 52,
+     "dead": 25,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 4,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "agrees": true
+    },
+    {
+     "degree": 7,
+     "live": 7,
+     "dead": 17,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    },
+    {
+     "degree": 8,
+     "live": 0,
+     "dead": 6,
+     "live_torsion": [],
+     "live_two_part": [],
+     "kappa_rank": 0,
+     "kernel_dim": 0,
+     "coker_dim": 0,
+     "nonzero": [],
+     "status": "trivial",
+     "reason": "no 2-torsion class of H_k(L) lies in ker delta_k",
+     "reference_elementary": true,
+     "reference_two_part": [],
+     "agrees": true
+    }
+   ]
+  }
+ ]
+}

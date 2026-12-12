@@ -178,7 +178,16 @@ def lattice_data(record, k):
     generators = []
     for i in range(kernel_rank):
         coordinate = [uinv[r][i] for r in range(kernel_rank)]
-        generators.append(matvec(basis, coordinate))
+        # The basis vectors are the *rows* of ``basis``, so the combination is
+        # sum_t coordinate[t] * basis[t], a length-``width`` vector.  ``matvec(basis,
+        # coordinate)`` is the transpose of that and returns length ``kernel_rank``; it was
+        # wrong whenever kernel_rank != width, and ``matvec`` then truncated silently when
+        # the bad vector was fed to ``B_k``.  Round 98 audit, defect 1.
+        generator = [sum(coordinate[t] * basis[t][r] for t in range(kernel_rank))
+                     for r in range(width)]
+        if matvec(a, generator) != [0] * rows:
+            raise ArithmeticError("degree %d: generator %d is not a cycle" % (k, i))
+        generators.append(generator)
     delta_vectors = [[value & 1 for value in matvec(b, generator)]
                      for generator in generators]
     torsion = [value for value in diag if value > 1]
