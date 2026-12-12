@@ -36,6 +36,9 @@ artifacts:
 - path: research/experiments/three-row-q6-delta-theta-1600z-20261212/output/output_q6_delta_theta.json
   role: data
   note: 全検証結果（partA 96/96・partB 96/96・partC 96/96 整数サンドイッチ・partD 8/8 集合一致・partE 96/96）
+- path: research/experiments/three-row-q6-delta-theta-1600z-thirdparty-xcheck-1615z-20261212/README.md
+  role: verification
+  note: 第三者検証キット（X1..X5）— scripts 2本・transcript 2本（RERUN-OK / INDEP-OK）・MANIFEST-sha256 5ファイルpin・全ファイル fetch-back byte-exact
 scope: >-
   3×m・q=6（3行×m列・共円6点禁止）の行フル15石配置の欠損率
   δ(m) = 1 − F/C(m,5)³ の m→∞ 漸近。主定理は無条件の全称命題
@@ -117,8 +120,14 @@ m ≥ 9（K0070・証明済）では 3×m・q=6 の全極大安全配置総数�
 - **1615zレーン包括xcheck**（`three-row-q6-delta-theta-1600z-thirdparty-xcheck-1615z-20261212`）:
   X1 輸送pin 4/4・X2 出版script全part再実行・X3 Part D 幾何総当たり m≤12・
   X4 独立 Diophantine 列挙（全96点）・X5 テンプレート式再導出+Lemma P 検査。
-  **XCHECK_Q6 OK=5 BAD=0**。指摘だった q 列表見出し「依据」（中国語）は
-  「根拠」に修正済み（2026-12-12 1605z amend・数学的内容への影響なし）。
+  **XCHECK_Q6 OK=5 BAD=0**。transcript 出版済み（1615zレーン・2026-12-12）:
+  output/xcheck_rerun.json = RERUN-OK（nDiffs 0）・output/xcheck_indep.json =
+  INDEP-OK（I1 setDiffs 0・nDiffs 0・supply 一致・I2 m=5..12 で 4x4 行列式と
+  BigInt 有理数の両述語が全 4,157,574 組合せで不一致 0・I3 恒等式違反 0）。
+  MANIFEST-sha256 がキット 5 ファイルを pin（fetch-back byte-exact 検証済み）。
+  所見2件（影響なし）: ①出版 script partC の u_r>5 枝刈り continue は死にコード
+  ②q 列表見出し「依据」（中国語）は「根拠」に修正済み
+  （2026-12-12 1605z amend・数学的内容への影響なし）。
 - **1605zレーン補遺xcheck**（`three-row-q6-delta-theta-1600z-xcheck-addendum-1605z-20261212`）:
   新規軸 A1 反射法幾何原子列挙（N(m) を m=5..100 全96点で幾何系として初めて
   全範囲確認・テンプレート集合と m=5..12 で完全一致・計数公式全点一致）・
