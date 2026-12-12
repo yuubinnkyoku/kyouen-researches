@@ -304,3 +304,106 @@ Go バイナリは `%TEMP%\mb_solver2.exe` のみ、リポジトリ内にバイ�
 * `k=10` 以上は `K_5 = 9` の証明（safe-set census）で自明な Breaker 勝。
 * 上の「Results」表の `n=5` 行は retrograde 試行の記録であり、本節が
   DFS 試行の現状（`k*(5,1) ∈ [7,8]`）を上書きする。
+
+## n=5 試行3（D4正規化）: `W(5,8,1)` 解決 — `k*(5,1) = 7`
+
+試行2で未解決だった `k=8` を、**D4（二面体群）正規化トランスポーション
+テーブル**の solver3（`solver3/`、`run_n5_canonical.py`）で攻めた。
+結果: **`W(5,8,1) = breaker`**。したがって **`k*(5,1) = 7` が厳密に確定**
+（`k=1..7` は Maker 勝、`k=8,9` は Breaker 勝、`k>=10` は `K_5=9` の証明で
+自明）— **`n=5, b=1` の列全体が閉じた**。
+
+### 方法（`solver3/` = solver2 + D4 canonical key）
+
+* solver2 の DFS minimax をそのまま踏襲（ルール・終端判定・Bareiss 4点組
+  生成・move ordering `flex|quaddeg|center` 同一、コードは新規に
+  書き直し、`solver/`・`solver2/` は不変）。
+* **D4 群の構成と検証（起動時に assert）**: `rot90 ((x,y)→(n-1-y,x))` と
+  `flip ((x,y)→(x,n-1-y))` を合成で閉じ、**8 個の相違する順列**であること
+  （n=1 は 1 個）・単射性・**すべての順列が禁止4点族を写して4点族に
+  保つ**（permuted quads が quads）を検証。4点族が不変なら合法手判定・
+  終端判定（`|maker|>=k` は popcount、合法手なし/盤満は4点族から）・
+  ゲームグラフ全体が D4 不変 = 正規化は exact。
+* **canonical key**: ペア `(makerMask, breakerMask)` を
+  `maker<<n² | breaker` に packし、8 個の軌道像の**最小値**（= `(maker,
+  breaker)` での lexicographic 最小）をとる。`sideToMove`・`claimsLeft` は
+  群不変なのでそのまま通す。TT は canonical key のみで lookup/store、
+  展開は canonical 代表元から行い、後続は自分の `eval` が canonical 化。
+* `first_moves_winning` は**元の座標**で報告（先手 p=0..24 の後続を
+  canonicalize して評価；対称な先手は TT で一致するがリストは元の点名）。
+* 予算フラグは solver2 と同じ `--maxnodes/--maxtt/--maxsec`、超過時は
+  即 `outcome=limit`（部分結果は決してキャッシュしない）。
+
+### 検証（`python run_n5_canonical.py`、0 mismatch）
+
+* **36 セル完全一致**: `results.json` の完成済み全セル（n=3 全15 +
+  n=4 全21）で `outcome` と `first_moves_winning` が逐語一致
+  （`outcome_mismatches=0, first_moves_mismatches=0`）。canonical 化の
+  バグはここで必ず露見するはずの設計。
+* **4点組 digest**: n=3,4,5 の SHA-256 が pinned 値と一致、
+  `d4_perms=8` を全 n で確認（`quad_digest_mismatches=0,
+  d4_perm_mismatches=0`）。
+* **solver2 との cross-check（n=5）**: k=5,6,7,9 の outcome と
+  first-moves リストが `n5_results.json` と一致（`crosscheck
+  mismatches=0`）。ノード数は正規化により減少（例: k=7 が
+  1,643,260 → 840,183 ノード、k=9 が 2,183,359 → 593,208）。
+* **order 不変性（追加確認）**: `k=8` を `quaddeg`/`center`/`flex` の
+  3 種の maker order で独立実行 → すべて `breaker`（ノード数は異なる）。
+* `output/n5_canonical.json` は timing なし・**2 連続実行で同一 digest**:
+  `b1bbf8f136a2bbde06be56a527a93eef3fccb5acdfa5b6be474025386623159c`
+
+### k=8 の結果（`n=5, b=1, maxsec=1700`、driver 計画は 80M → 160M →
+ordering 2種、非 limit で停止）
+
+| order (maker) | maxtt | outcome | nodes | tt_entries | seconds |
+|---|---:|---|---:|---:|---:|
+| quaddeg（driver 実行） | 80M | **breaker** | 54,188,636 | 28,438,613 | 58.9 |
+| center（追加確認） | 80M | **breaker** | 48,785,233 | 25,249,773 | 52.9 |
+| flex（追加確認） | 80M | **breaker** | 18,923,301 | 10,251,289 | 35.5 |
+
+最初の 1 本（quaddeg@80M）で証明が完了したため、160M・他 ordering の
+driver 予定は順次スキップ（`k8_attempts` は 1 件）。試行2の
+「30M/50M/80M plain key で limit」は、正規化で同一証明が **28.4M canonical
+entries**（実質 8 倍圧縮）に収まったことを意味する。
+
+### メモリ
+
+* TT スロット = `uint64 key + uint8 val` = **9 bytes**、容量は
+  `entries*10/7` 超の最小 2 冪（load 0.7 で grow）。
+* 80M entries → 134,217,728 slots → **1.12 GiB steady / 1.69 GiB
+  （rehash peak）**。実測の使用はこの範囲。
+* 160M 予定分は capacity 268,435,456 slots → 2.25 GiB steady / 3.37 GiB
+  peak で、本機（RAM 39.4 GiB、実行時 free ~15 GiB）なら安全な範囲。
+  driver は `total>=8GiB && free>=4GiB` ガード付きで設計したが、
+  80M で証明が完了したため **160M 実行は発生していない**。
+* OOM リスクのある実行はしていない（最大は 80M の 1.69 GiB peak）。
+
+### Reproduce
+
+```sh
+python run_n5_canonical.py   # solver3 を %TEMP% に build → 検証36セル → cross-check → k=8 → output/n5_canonical.json
+```
+
+所要 ~71 s。バイナリは `%TEMP%\mb_solver3.exe` のみ、リポジトリ内に
+バイナリなし。
+
+### 新規ファイルの hash（sha256、先頭 16 hex）
+
+| file | sha256 (first 16) |
+|---|---|
+| `solver3/main.go` | `e13c31ef5a758314` |
+| `solver3/go.mod` | `0eb2dc9e9a2eaac1` |
+| `run_n5_canonical.py` | `d548c605fc1b6289` |
+| `output/n5_canonical.json` | `b1bbf8f136a2bbde` |
+
+`sha256(output/n5_canonical.json)` =
+`b1bbf8f136a2bbde06be56a527a93eef3fccb5acdfa5b6be474025386623159c`
+
+### 残っている問題（試行3時点）
+
+* **`n=5, b=1` は完全解決**: `k*(5,1) = 7`（本節）。試行2の
+  「`W(5,8,1)` 未解決」は本節で解消。
+* `n=5` の `b=2,3` は未着手（retrograde でも DFS でも）。
+  `b=3` では充填論法 `k + 3(k-1) > 25`（= `k >= 8`）が自明な Breaker
+  （`K_5 = 9` による `k >= 10` も含む）だが、`k <= 7` の列は未計算。
+* `n>=6` は未着手（`K_6` の census すら未実施）。
