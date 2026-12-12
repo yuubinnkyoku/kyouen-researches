@@ -30,7 +30,7 @@ def _load():
 
 G = _load()
 SEED = 20261212
-NS_TRIALS = {4: 3000, 5: 3000, 6: 2000, 7: 1500, 8: 1200}
+NS_TRIALS = {4: 3000, 5: 3000, 6: 2000, 7: 1500, 8: 1200, 9: 1000, 10: 800}
 # anchors from K2181 (rhombus): K_n (max safe), s_n (min maximal)
 ANCHORS = {4: (7, 5), 5: (10, 5), 6: (12, 6)}
 
