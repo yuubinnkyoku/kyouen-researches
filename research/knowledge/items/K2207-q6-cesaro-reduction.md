@@ -42,6 +42,9 @@ artifacts:
 - path: research/experiments/three-row-q6-supply-extend-1615z-20261212/output/output_q6_supply_xcheck.json
   role: data
   note: 交叉検証出力（allOk = true・11 点）
+- path: research/experiments/three-row-q6-supply-extend-1615z-thirdparty-xcheck-1710z-20261212/README.md
+  role: verifier
+  note: 第三者検証（1710zレーン・amend 2）: pin 5/5・100k/xcheck再実行 byte-exact・第2独立r₂実装で供給表14点+S(2e5)/S(3e5)再現・XCHECK_Q6SUP OK
 scope: >-
   補題 C（S(x)/x → c ⟹ N₆(m)/m² → c/2・初等）と系（K2051 予想 ⟹
   C₆ = c*/2・δ·m⁴ → 4000c*）は無条件の数学的定理（証明はキット README に全文）。
@@ -134,11 +137,44 @@ N₆(m) を m ≤ 300001 まで厳密計算（出版表 m ≤ 100 の 3000 倍�
    一致。c* フィット 0.4958〜0.4963 も閉形式予想 0.4959469 を挟む。
    K2051/K2052 定数プログラムの強い経験的支持。
 
+## 第三者検証（amend 2・2026-12-12 1710z verification lane）
+
+1710z長期レーンが本キットを第三者検証し
+`research/experiments/three-row-q6-supply-extend-1615z-thirdparty-xcheck-1710z-20261212/`
+として出版（commit aed107f5・fetch-back 8/8 byte-exact）。
+**XCHECK_Q6SUP verdict: OK（X1〜X5 全軸 PASS・欠陥ゼロ）**:
+
+1. **X1 pin**: scripts 2件・input・output 2件が出版 MANIFEST と 5/5 一致。
+   MANIFEST の README pin は amend 1（adfafd78）で stale化していたため
+   検証レーンが修正出版（commit 8a547eec・出版時 README は旧 pin と
+   byte-exact 確認済み）。
+2. **X2**: 主計算 X=100000 再実行が出版出力と **diff 0**（sha256 一致・
+   N₆(100000) = 2,479,546,322・sanity 96/96 含む全フィールド）。
+3. **X3**: 出版交叉検証器 X=30000 再実行が出版出力と **diff 0**（11/11）。
+4. **X4**: 100k/300k 出力間整合（供給14点・trend 重複すべて一致）・
+   README 主張（S(300000) = 148,694・N₆(300001) = 22,312,833,456）・
+   amend 1 算術（C₆fit 0.2479704 vs c*/2 = 0.2479734・差 3.0e-6）確認。
+5. **X5（主成果）**: **第2独立 r₂ 実装**（indep_r2_supply.js・キット内
+   q6_supply_xcheck.js とコード共有ゼロ・境界帯を U ∈ [√(n−x²), x] に
+   締めた独自実装）で**出版供給表14点すべて + S(200000) = 99,212 +
+   S(300000) = 148,694 を再現**（R2-INDEP-OK・bad=0）。r₂ 交叉検証範囲を
+   x ≤ 30000 から 3×10⁵ へ **10倍拡張**。S(300000) は方法Aのみに依存して
+   いた headline 値で初の独立算法確認。S(200000) は K2208 窓計数値でも
+   あり方法A・窓計数・r₂ の3算法一致。S(5×10⁵)/S(10⁶)（K2208 値）の
+   r₂ 検証は復旧チェインで実行中（defer）。
+
+検証中の ~16:56Z に実行環境がリセットされたが、全証拠は repo から
+再取得したファイルでリセット後の新コンテナで最初から再生されており、
+「出版キットの repo 状態 → 別コンテナでの完全再実行」という単一の
+再現経路を成す（数値はリセット前の実行と一致）。
+
 ## エピステミック状態
 
 - 補題 C・系は無条件定理（初等証明・README に全文）。
 - 数表は決定的有限計算（単回実行）。フィット値は有限範囲の外挿で
   振動成分を含む誤差 ±0.0001〜0.0002 を伴う。
+- 供給表・交叉検証・100k/300k 出力は第三者検証済み（1710z xcheck・
+  第2独立 r₂ 実装・XCHECK_Q6SUP OK・amend 2）。
 - C₆・c* の存在と値は未解決（Hooley 型等分布）。K2204 の Θ 定理の
   内容は変わらない。
 - 11×11 空盤は UNKNOWN のまま。verdicts 不消費。
