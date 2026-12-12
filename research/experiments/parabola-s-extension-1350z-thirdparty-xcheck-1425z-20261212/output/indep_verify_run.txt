@@ -1,0 +1,58 @@
+OK   V1.quads n=15 mine=715 published=715
+OK   V1.quads n=19 mine=1467 published=1467
+OK   V1.quads n=20 mine=1714 published=1714
+OK   V1.quads n=21 mine=1988 published=1988
+OK   V1.quads n=22 mine=2289 published=2289
+OK   V1.equivalence n=15 full board mismatches=0 subsets=31465
+OK   V1.equivalence n=23 full board mismatches=0 subsets=178365
+V1 extension-board quad counts: {23: 2619, 24: 2980, 25: 3372, 26: 3797, 27: 4257, 28: 4752}
+OK   V2.witness n=15 k=7 range/dup=True safe=True saturated=True
+OK   V2.witness n=19 k=8 range/dup=True safe=True saturated=True
+OK   V2.witness n=20 k=8 range/dup=True safe=True saturated=True
+OK   V2.witness n=21 k=8 range/dup=True safe=True saturated=True
+OK   V2.witness n=22 k=8 range/dup=True safe=True saturated=True
+OK   V2.witness n=23 k=8 range/dup=True safe=True saturated=True
+OK   V2.witness n=24 k=8 range/dup=True safe=True saturated=True
+OK   V2.witness n=25 k=9 range/dup=True safe=True saturated=True
+OK   V2.witness n=26 k=9 range/dup=True safe=True saturated=True
+OK   V2.witness n=27 k=9 range/dup=True safe=True saturated=True
+OK   V2.witness n=28 k=9 range/dup=True safe=True saturated=True
+OK   V2.witness n=29 k=9 range/dup=True safe=True saturated=True
+OK   V3.pigeonhole n=23 k<=7 all impossible=True
+     n=23: k=8 feasible=True (m-k=39 <= 56), k=9 feasible=True (m-k=38 <= 84)
+OK   V3.pigeonhole n=24 k<=7 all impossible=True
+     n=24: k=8 feasible=True (m-k=41 <= 56), k=9 feasible=True (m-k=40 <= 84)
+OK   V3.pigeonhole n=25 k<=7 all impossible=True
+     n=25: k=8 feasible=True (m-k=43 <= 56), k=9 feasible=True (m-k=42 <= 84)
+OK   V3.pigeonhole n=26 k<=7 all impossible=True
+     n=26: k=8 feasible=True (m-k=45 <= 56), k=9 feasible=True (m-k=44 <= 84)
+OK   V3.pigeonhole n=27 k<=7 all impossible=True
+     n=27: k=8 feasible=True (m-k=47 <= 56), k=9 feasible=True (m-k=46 <= 84)
+OK   V3.pigeonhole n=28 k<=7 all impossible=True
+     n=28: k=8 feasible=True (m-k=49 <= 56), k=9 feasible=True (m-k=48 <= 84)
+OK   V3.pigeonhole n=29 k<=7 all impossible=True
+     n=29: k=8 feasible=True (m-k=51 <= 56), k=9 feasible=True (m-k=50 <= 84)
+OK   V4.claim n=23 kit s=8 expected 8
+OK   V4.minfound n=23 found ks=[8]
+OK   V4.small-k coverage n=23 
+OK   V4.claim n=24 kit s=8 expected 8
+OK   V4.minfound n=24 found ks=[8]
+OK   V4.small-k coverage n=24 
+OK   V4.claim n=25 kit s=9 expected 9
+OK   V4.minfound n=25 found ks=[9]
+OK   V4.small-k coverage n=25 
+OK   V4.claim n=26 kit s=9 expected 9
+OK   V4.minfound n=26 found ks=[9]
+OK   V4.small-k coverage n=26 
+OK   V4.claim n=27 kit s=9 expected 9
+OK   V4.minfound n=27 found ks=[9]
+OK   V4.small-k coverage n=27 
+OK   V4.claim n=28 kit s=9 expected 9
+OK   V4.minfound n=28 found ks=[9]
+OK   V4.small-k coverage n=28 
+OK   V4.claim n=29 kit s=9 expected 9
+OK   V4.minfound n=29 found ks=[9]
+OK   V4.small-k coverage n=29 
+
+INDEP_VERIFY OK=47 BAD=0
+exit=0
