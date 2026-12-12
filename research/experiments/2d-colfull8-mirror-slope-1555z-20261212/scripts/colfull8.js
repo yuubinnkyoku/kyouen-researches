@@ -147,7 +147,7 @@ function colFull8(a, b, deadlineMs, mode, seed) {
   const F = new Int32Array(a);              // per-column forbidden-height masks (b <= 31)
   const Fsave = new Int32Array(a * a);      // F snapshot per dfs level (indexed by x*a)
   const colPairs = Array.from({ length: a }, () => new Int32Array(3)); // pids of each completed column
-  const placedPts = [];                    // points of completed columns, in order
+  const placedPts = [];                     // points of completed columns, in order
   const slopeSeen = new Map();
   function okPoint(p, m) {
     const tl = trig[p];
