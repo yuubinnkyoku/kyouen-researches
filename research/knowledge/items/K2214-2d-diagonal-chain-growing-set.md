@@ -94,6 +94,21 @@ artifacts:
 - path: research/experiments/2d-diagonal-chain-ext-2121z-20261212/README.md
   role: proof
   note: 2121z拡張キット（高速レーン）。対角連鎖 a=70..73（4ステップ全部 phase1・出版独立述語 WITNESS-OK 4/4・入れ子69→73 4/4・幅の階梯 36→37→38 連続+1・ボックス面 cap(37,69)≥77・cap(38,69)≥78・cap(38,72)≥79・cap(38,73)≥80）
+- path: research/experiments/2d-window-tables-secondsystem-xcheck-2130z-20261212/README.md
+  role: verification
+  note: 2130z。窓表 sw64..sw69 第三者完全再計算（13,475エントリ 0ミスマッチ・sw67/sw68は初の第三者全件再計算）+ 第二系統（Python完全整数）完走 sw64 334/334・sw67 312/312・sw68 3/3・sw69 3/3 WITNESS-OK
+- path: research/experiments/2d-window-tables-secondsystem-xcheck-2130z-20261212/output/out_tables_2130z.json
+  role: verification
+  note: 全6表再計算結果（X-TAB 0ミスマッチ・X-ARG 全エントリ達成・W1/W2/W5/W6/W7 の機械判定同梱）
+- path: research/experiments/2d-window-tables-secondsystem-xcheck-2130z-20261212/output/provenance_2130z.json
+  role: verification
+  note: X-PROV: 514窓証人ファイルが出版表 argmax 窓による S_a 切り出しの独立再実装と byte-identical 514/514（X1 git blob SHA 輸送検証 514/514 同梱）
+- path: research/experiments/2d-window-tables-secondsystem-xcheck-2130z-20261212/output/verify_swfaces64_completed.txt
+  role: verifier
+  note: 第二系統完走トランスクリプト sw64 334/334 WITNESS-OK（出版138行+本レーン196行・INVALID 0）
+- path: research/experiments/2d-window-tables-secondsystem-xcheck-2130z-20261212/scripts/indep_sw_tables_2130z.js
+  role: verifier
+  note: 独立窓表実装（出版レーンとコード共有ゼロ・クランプなし・orientationごとbbox掃引 = 2020z xcheck 修正機械方式）
 scope: >-
   曲線4点ゲーム（q=4）の2D格子容量。すべて構成的証人（存在主張）・
   UNSAT なし。入れ子構造は有限範囲 a=29..73 の機械検証（全称化
@@ -102,6 +117,9 @@ scope: >-
   298/298（S₅₈）+ 334/334（S₆₄・1830z 新規独立JS検証器）+ 81/81
   （完全baseline再監査・1915z・float64+BigInt 二系統）+ 21/21
   （S₆₅/S₆₆・2015z・float64+Python完全整数 二系統）機械確認。
+  窓表 sw64..sw69 全6表（13,475エントリ）は 2130z 第三者完全再計算で
+  0ミスマッチ・第二系統（Python完全整数）は sw64 334/334・sw67 312/312・
+  sw68 3/3・sw69 3/3 すべて WITNESS-OK。
   baseline は出版値全体（1915z 再監査では5,043源: face 表 7種 +
   box 源 118 + K2160row6 + K2177 行1..6 完結表・ストリップ定理 +
   a7-row 証人 + sw58 + sw64 の box-fit 最大値）。w≤18 の面は
@@ -370,6 +388,39 @@ S₆₅/S₆₆ のスライディングウィンドウ制限（sw65_table 2145�
 
 判定: **XCHECK_1915Z OK**（全軸 PASS・addendum 5面で補完）。
 
+## 第三者検証: 窓表 sw64..sw69 完全再計算 + 第二系統完走（2130z 長期レーン）
+
+- **X-TAB 全表再計算**: 新規独立実装（出版レーンとコード共有ゼロ・クランプなし・
+  orientation ごとの bbox 掃引 = 2020z xcheck の修正機械方式）で
+  sw64..sw69 全6表 **13,475 エントリ（2080+2145+2211+2278+2346+2415）を
+  再計算、出版表と 0 ミスマッチ**。
+- **sw67（2278）と sw68（2346）は本検証が初の第三者全件再計算**
+  （2020z xcheck X8 は S₆₅/S₆₆/S₆₉ の3表のみカバー・1958z レーンの
+  次回候補⑤を閉鎖）。
+- **W7 クランプ探査**: 修正機械が出版値を上回る面は 6表全体で 0件
+  （A1 クランプ問題は S₆₄..S₆₉ 縦長証人族に影響しないことを独立確認）。
+- **W1 6連鎖証人**（T=71..76）: BigInt Bareiss + float64 で禁止4点組0・
+  quadsScanned = C(T,4) 一致・タイトボックス一致
+  （34×64/34×65/34×66/36×66/36×68/36×69）。
+- **W2 入れ子**: witness(64) ⊂ … ⊂ witness(69) 座標単位で確認
+  （追加点 (24,64),(21,65),(35,52),(32,67),(32,68) は method 記録と一致）。
+- **X-ARG**: 出版 (d,x0,y0) が全 13,475 エントリで出版値を達成
+  （1830z 規約: 盤面全面 d&1/d&2/d&4・2015z 規約: タイト bbox trs 配列）。
+  W5 単調性 0違反。W6 主張（312+3+3面の newLower）全件一致。
+- **X1 輸送**: GitHub connector で取得した 514ファイル
+  （swfaces64 残り196 + swfaces67 312 + swfaces68 3 + swfaces69 3）の
+  **git blob SHA 514/514 byte-exact**。
+- **X-PROV provenance**: 514ファイルすべてが「出版表 argmax 窓による
+  S_a 切り出し」の独立再実装と **byte-identical 514/514**。
+  出版138ファイル（未取得）は verdict レベル一致（138/138）。
+- **X-PY2 第二系統完走**（Python 完全整数・出版 verify_witness.py
+  sha256 9c1346e3… 出版ピン）: **sw64 334/334**（出版138行 + 本レーン
+  196行・INVALID 0）・**sw67 312/312**・**sw68 3/3**・**sw69 3/3**、
+  すべて WITNESS-OK。2015z README が「チェイン実行中・完了結果は次回
+  レーンが追記」と宣言しリセットで喪失した軸を完走。
+- キット `research/experiments/2d-window-tables-secondsystem-xcheck-2130z-20261212/`
+  （13ファイル・fetch-back 13/13 byte-exact確認済み）。
+
 ## エピステミック状態
 
 - 298件の下限はすべて構成的証人（存在主張）・UNSAT なし。
@@ -386,7 +437,8 @@ S₆₅/S₆₆ のスライディングウィンドウ制限（sw65_table 2145�
   repo 上で truncate されている（erratum候補・上記）。
 - 11×11 空盤は UNKNOWN のまま。verdicts 不消費。
 - S₆₄ 窓制限334面は構成的証人（新規独立JS検証器 334/334 WITNESS-OK・
-  出版 verify_witness.py との二系統一致は出版時点49件・継続中）。
+  出版 verify_witness.py との二系統一致は **334/334 に完走**
+  （2130z・出版138 + 第二系統196行・INVALID 0））。
 - 1915z 81面は構成的証人（float64 厳密 + BigInt 二系統・81/81）。
   baseline「完全」は 3eba5a37（2026-12-12T19:12:43Z）時点の main の意味。
 - S₆₅/S₆₆ 21面は構成的証人（float64 厳密 JS + Python 完全整数の
@@ -394,7 +446,7 @@ S₆₅/S₆₆ のスライディングウィンドウ制限（sw65_table 2145�
   boxes 59..66（+ sw65 埋め込み）。
 - **S₆₇ 312面 + S₆₈ 3面 + S₆₉ 3面（2015z addendum）は構成的証人**
   （float64 厳密 JS 312/312 + 3/3 + 3/3 WITNESS-OK・Python 完全整数の
-  第二系統はチェイン実行中で完了結果は次回レーンが追記）。
+  第二系統も **完走済み**（2130z・312/312 + 3/3 + 3/3 WITNESS-OK））。
   S₆₇ の改善は w≥36・b≥53 の全帯
   （新バンド b≥59 189面 + 旧バンド b≤58 123面・旧バンド改善は初観測）・
   対角13面更新のうち **6面 (a=53,54,56,57,58,59) は cap(a,a) ≥ a+10 に
@@ -465,6 +517,8 @@ S₆₅/S₆₆ のスライディングウィンドウ制限（sw65_table 2145�
    K2160 item に検証セクション反映）。1915z 完全baselineキットの第三者
    検証は次回候補（sw58/sw64 再現・81証人・過剰主張チェック軸）~~ →
    **2020z 長期レーンで完了**（XCHECK_1915Z OK・全軸 PASS・A1 5面addendum・
-   erratum 5件・上記セクション）。
+   erratum 5件・上記セクション）。窓表 sw64..sw69 全6表の第三者完全再計算と
+   第二系統完走は **2130z 長期レーンで完了**（上記セクション・1958z レーンの
+   次回候補⑤を閉鎖）。
 6. extras41.. 証人族の延長と、その窓制限による w=38..40 バンドの
    新規下限（extras39/38 が w=35..37 バンドを与えたのと同型）。
