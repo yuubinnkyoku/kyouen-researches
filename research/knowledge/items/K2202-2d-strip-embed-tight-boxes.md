@@ -40,6 +40,9 @@ artifacts:
 - path: research/experiments/2d-strip-embed-1520z-thirdparty-xcheck-1545z-20261212/README.md
   role: proof
   note: 第三者検証キット（1545z 長期レーン）。X1-X6 all PASS・83面閉包の独立実装による完全再現・embed_gen.py 再現性ギャップの記録
+- path: research/experiments/2d-strip-embed-1520z-xcheck-addendum-1530z-20261212/README.md
+  role: proof
+  note: 第三者検証補遺キット（1530z 長期レーン・fetch-back 7/7 blob-exact）。A1 extras2 a=32 erratum・A2 83面リストの完全性（基準証人のタイトボックスはソース盤面サイズ）・A3 入力再構成40/40ピン・A4 出版bbox_analyze.py再実行byte-identical・Bareiss第4述語族で36証人+フロンティア8面再検証
 scope: >-
   曲線4点ゲーム（q=4）の2D格子容量 cap(a,b) の構成的下限。すべての
   下限は明示証人による存在証明（独立行列式述語 det[[x²+y²,x,y,1]] の
@@ -52,7 +55,7 @@ scope: >-
 出版対角証人の dihedral 最小 bounding box:
 
 - チェーン a=10..17 → **9×10, 9×11, 9×12, 11×13, 11×14, 11×15, 11×16, 13×16**
-- extras a=16 → **15×16**（他の extras a=15..40 とチェーン a=8,9 は正方形）
+- extras a=16 → **15×16**・extras2 a=32 → **31×32**（いずれも新下限なし: a=31 の 31×31 T=49 が既に被覆・1530z 第三者検証がerratum修正）・他の extras a=15..40 とチェーン a=8,9 は正方形
 
 ## 主結果 2: 長方形面の下限（フロンティア・いずれも独立述語 WITNESS-OK）
 
@@ -101,6 +104,32 @@ scope: >-
     制限されているため出力されない。83面リスト自体は独立実装で
     数学的に正しいと確認済み（xcheckキットの
     indep_closure_check.py が全量導出コードを補完）。
+
+## 第三者検証補遺（1530z 長期レーン追記）
+
+- 別の独立セッション（長期レーン 1530z）が1545zキットと並行して独立検証を
+  実施（相互無調整・1545z出版をpre-pushで検出し新規軸のみを補遺キット
+  `2d-strip-embed-1520z-xcheck-addendum-1530z-20261212` として出版・
+  fetch-back 7/7 blob-exact・commits ac36a258+e5bbc7e9）:
+  - **A1 erratum（本項も修正済み）**: 主結果1の「他の extras a=15..40 は
+    正方形」は誤りで、キット自身の bbox_report.txt 通り **extras2 a=32
+    T=49 のタイトボックスは 31×32**。新下限への影響なし（cap(31,32) ≥ 49 は
+    extras a=31 の 31×31 T=49 ソース盤面埋め込みで既に被覆・監査範囲外）。
+  - **A2 完全性**: 6基準証人（(7,7)@14・(7,9)@16・(7,12)@18・(8,8)@15・
+    (8,9)@17・(9,9)@16）のタイトボックスは全てソース盤面サイズ
+    （(7,9)→7×9・(7,12)→7×12 等・縮小なし）→ box閉包に加えても改善面は
+    増えず、**83面リストは点集合付き出版証人すべてに対して完全**
+    （undercountでない）。a=7行2証人は 2d-a7-row-precision キットから
+    取得して検証。
+  - **A3**: キット入力 witnesses.json は出版キット群から完全再構成可能
+    （40/40 sha256ピン一致・input_pins.txt）。
+  - **A4**: 出版 bbox_analyze.py の再実行が bbox_report.txt と
+    byte-identical（cmp一致）。出版 embed_gen.py は21面のみ出力する
+    （1545z所見2の独立確認）。
+  - ** corroborating**: Bareiss分数フリー消去（第4述語族）で36証人違反0・
+    タイトボックス36/36一致・83面閉包の独立全伝播実装が全フィールド完全一致
+    （1545z X6と同じ結論）・フロンティア8面をソース証人から再生成して
+    8/8 WITNESS-OK。XCHECK_SE_OK=20 BAD=0。
 
 ## 未解決（次回候補）
 
