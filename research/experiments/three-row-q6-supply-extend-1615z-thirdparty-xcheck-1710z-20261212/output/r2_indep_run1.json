@@ -1,0 +1,103 @@
+{
+ "verdict": "R2-INDEP-OK",
+ "rows": [
+  {
+   "x": 10,
+   "S": 4,
+   "expected": 4,
+   "ok": true,
+   "ms": 0
+  },
+  {
+   "x": 50,
+   "S": 20,
+   "expected": 20,
+   "ok": true,
+   "ms": 1
+  },
+  {
+   "x": 100,
+   "S": 48,
+   "expected": 48,
+   "ok": true,
+   "ms": 0
+  },
+  {
+   "x": 200,
+   "S": 92,
+   "expected": 92,
+   "ok": true,
+   "ms": 0
+  },
+  {
+   "x": 500,
+   "S": 232,
+   "expected": 232,
+   "ok": true,
+   "ms": 9
+  },
+  {
+   "x": 1000,
+   "S": 494,
+   "expected": 494,
+   "ok": true,
+   "ms": 13
+  },
+  {
+   "x": 2000,
+   "S": 984,
+   "expected": 984,
+   "ok": true,
+   "ms": 13
+  },
+  {
+   "x": 5000,
+   "S": 2456,
+   "expected": 2456,
+   "ok": true,
+   "ms": 12
+  },
+  {
+   "x": 10000,
+   "S": 4960,
+   "expected": 4960,
+   "ok": true,
+   "ms": 64
+  },
+  {
+   "x": 20000,
+   "S": 9898,
+   "expected": 9898,
+   "ok": true,
+   "ms": 165
+  },
+  {
+   "x": 30000,
+   "S": 14826,
+   "expected": 14826,
+   "ok": true,
+   "ms": 369
+  },
+  {
+   "x": 50000,
+   "S": 24776,
+   "expected": 24776,
+   "ok": true,
+   "ms": 2506
+  },
+  {
+   "x": 70000,
+   "S": 34656,
+   "expected": 34656,
+   "ok": true,
+   "ms": 4659
+  },
+  {
+   "x": 100000,
+   "S": 49616,
+   "expected": 49616,
+   "ok": true,
+   "ms": 9579
+  }
+ ]
+}
