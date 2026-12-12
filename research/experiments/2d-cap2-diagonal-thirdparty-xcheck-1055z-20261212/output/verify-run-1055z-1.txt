@@ -1,0 +1,242 @@
+OK   X1 kit MANIFEST rehash 34/34 (expect 34)
+OK   X2 k2_1x1_1.json engine tag matches filename prefix (colprof4k2)
+OK   X2 k2_1x1_1.json status SAT == published SAT
+OK   X2 k2_1x1_1.json nodes 1 == published 1
+OK   X2 k2_1x1_1.json sumPruned == published 0
+OK   X2 k2_1x1_1.json checks == published 0
+OK   X2 k2_1x1_1.json nCol/nCirc == published
+OK   X2 k2_1x1_1.json witness byte-exact == published
+OK   X2 k2_1x1_1.json witnessVerified true both sides
+OK   X3 k2_1x1_1.json independent Python witness check PASS (det test, cols<=2, bounds)
+OK   X2 k2_1x1_2.json engine tag matches filename prefix (colprof4k2)
+OK   X2 k2_1x1_2.json status UNSAT == published UNSAT
+OK   X2 k2_1x1_2.json nodes 1 == published 1
+OK   X2 k2_1x1_2.json sumPruned == published 0
+OK   X2 k2_1x1_2.json checks == published 0
+OK   X2 k2_1x1_2.json nCol/nCirc == published
+OK   X2 k2_1x1_2.json UNSAT: witness null both sides
+OK   X2 k2_2x2_3.json engine tag matches filename prefix (colprof4k2)
+OK   X2 k2_2x2_3.json status SAT == published SAT
+OK   X2 k2_2x2_3.json nodes 2 == published 2
+OK   X2 k2_2x2_3.json sumPruned == published 0
+OK   X2 k2_2x2_3.json checks == published 3
+OK   X2 k2_2x2_3.json nCol/nCirc == published
+OK   X2 k2_2x2_3.json witness byte-exact == published
+OK   X2 k2_2x2_3.json witnessVerified true both sides
+OK   X3 k2_2x2_3.json independent Python witness check PASS (det test, cols<=2, bounds)
+OK   X2 k2_2x2_4.json engine tag matches filename prefix (colprof4k2)
+OK   X2 k2_2x2_4.json status UNSAT == published UNSAT
+OK   X2 k2_2x2_4.json nodes 1 == published 1
+OK   X2 k2_2x2_4.json sumPruned == published 1
+OK   X2 k2_2x2_4.json checks == published 0
+OK   X2 k2_2x2_4.json nCol/nCirc == published
+OK   X2 k2_2x2_4.json UNSAT: witness null both sides
+OK   X2 k2_3x3_5.json engine tag matches filename prefix (colprof4k2)
+OK   X2 k2_3x3_5.json status SAT == published SAT
+OK   X2 k2_3x3_5.json nodes 3 == published 3
+OK   X2 k2_3x3_5.json sumPruned == published 1
+OK   X2 k2_3x3_5.json checks == published 33
+OK   X2 k2_3x3_5.json nCol/nCirc == published
+OK   X2 k2_3x3_5.json witness byte-exact == published
+OK   X2 k2_3x3_5.json witnessVerified true both sides
+OK   X3 k2_3x3_5.json independent Python witness check PASS (det test, cols<=2, bounds)
+OK   X2 k2_3x3_6.json engine tag matches filename prefix (colprof4k2)
+OK   X2 k2_3x3_6.json status UNSAT == published UNSAT
+OK   X2 k2_3x3_6.json nodes 10 == published 10
+OK   X2 k2_3x3_6.json sumPruned == published 15
+OK   X2 k2_3x3_6.json checks == published 148
+OK   X2 k2_3x3_6.json nCol/nCirc == published
+OK   X2 k2_3x3_6.json UNSAT: witness null both sides
+OK   X2 k2_4x4_7.json engine tag matches filename prefix (colprof4k2)
+OK   X2 k2_4x4_7.json status SAT == published SAT
+OK   X2 k2_4x4_7.json nodes 42 == published 42
+OK   X2 k2_4x4_7.json sumPruned == published 73
+OK   X2 k2_4x4_7.json checks == published 5834
+OK   X2 k2_4x4_7.json nCol/nCirc == published
+OK   X2 k2_4x4_7.json witness byte-exact == published
+OK   X2 k2_4x4_7.json witnessVerified true both sides
+OK   X3 k2_4x4_7.json independent Python witness check PASS (det test, cols<=2, bounds)
+OK   X2 k2_4x4_8.json engine tag matches filename prefix (colprof4k2)
+OK   X2 k2_4x4_8.json status UNSAT == published UNSAT
+OK   X2 k2_4x4_8.json nodes 53 == published 53
+OK   X2 k2_4x4_8.json sumPruned == published 140
+OK   X2 k2_4x4_8.json checks == published 9071
+OK   X2 k2_4x4_8.json nCol/nCirc == published
+OK   X2 k2_4x4_8.json UNSAT: witness null both sides
+OK   X2 k2_5x5_10.json engine tag matches filename prefix (colprof4k2)
+OK   X2 k2_5x5_10.json status UNSAT == published UNSAT
+OK   X2 k2_5x5_10.json nodes 339 == published 339
+OK   X2 k2_5x5_10.json sumPruned == published 1388
+OK   X2 k2_5x5_10.json checks == published 205040
+OK   X2 k2_5x5_10.json nCol/nCirc == published
+OK   X2 k2_5x5_10.json UNSAT: witness null both sides
+OK   X2 k2_5x5_9.json engine tag matches filename prefix (colprof4k2)
+OK   X2 k2_5x5_9.json status SAT == published SAT
+OK   X2 k2_5x5_9.json nodes 171 == published 171
+OK   X2 k2_5x5_9.json sumPruned == published 538
+OK   X2 k2_5x5_9.json checks == published 86766
+OK   X2 k2_5x5_9.json nCol/nCirc == published
+OK   X2 k2_5x5_9.json witness byte-exact == published
+OK   X2 k2_5x5_9.json witnessVerified true both sides
+OK   X3 k2_5x5_9.json independent Python witness check PASS (det test, cols<=2, bounds)
+OK   X2 k2_6x6_11.json engine tag matches filename prefix (colprof4k2)
+OK   X2 k2_6x6_11.json status SAT == published SAT
+OK   X2 k2_6x6_11.json nodes 350 == published 350
+OK   X2 k2_6x6_11.json sumPruned == published 1722
+OK   X2 k2_6x6_11.json checks == published 482413
+OK   X2 k2_6x6_11.json nCol/nCirc == published
+OK   X2 k2_6x6_11.json witness byte-exact == published
+OK   X2 k2_6x6_11.json witnessVerified true both sides
+OK   X3 k2_6x6_11.json independent Python witness check PASS (det test, cols<=2, bounds)
+OK   X2 k2_6x6_12.json engine tag matches filename prefix (colprof4k2)
+OK   X2 k2_6x6_12.json status UNSAT == published UNSAT
+OK   X2 k2_6x6_12.json nodes 2320 == published 2320
+OK   X2 k2_6x6_12.json sumPruned == published 13495
+OK   X2 k2_6x6_12.json checks == published 3917766
+OK   X2 k2_6x6_12.json nCol/nCirc == published
+OK   X2 k2_6x6_12.json UNSAT: witness null both sides
+OK   X2 k2_7x7_13.json engine tag matches filename prefix (colprof4k2)
+OK   X2 k2_7x7_13.json status SAT == published SAT
+OK   X2 k2_7x7_13.json nodes 936 == published 936
+OK   X2 k2_7x7_13.json sumPruned == published 6201
+OK   X2 k2_7x7_13.json checks == published 2540219
+OK   X2 k2_7x7_13.json nCol/nCirc == published
+OK   X2 k2_7x7_13.json witness byte-exact == published
+OK   X2 k2_7x7_13.json witnessVerified true both sides
+OK   X3 k2_7x7_13.json independent Python witness check PASS (det test, cols<=2, bounds)
+OK   X2 k2_7x7_14.json engine tag matches filename prefix (colprof4k2)
+OK   X2 k2_7x7_14.json status UNSAT == published UNSAT
+OK   X2 k2_7x7_14.json nodes 15452 == published 15452
+OK   X2 k2_7x7_14.json sumPruned == published 119187
+OK   X2 k2_7x7_14.json checks == published 62178738
+OK   X2 k2_7x7_14.json nCol/nCirc == published
+OK   X2 k2_7x7_14.json UNSAT: witness null both sides
+OK   X2 k2_8x8_15.json engine tag matches filename prefix (colprof4k2)
+OK   X2 k2_8x8_15.json status SAT == published SAT
+OK   X2 k2_8x8_15.json nodes 12060 == published 12060
+OK   X2 k2_8x8_15.json sumPruned == published 106162
+OK   X2 k2_8x8_15.json checks == published 82281873
+OK   X2 k2_8x8_15.json nCol/nCirc == published
+OK   X2 k2_8x8_15.json witness byte-exact == published
+OK   X2 k2_8x8_15.json witnessVerified true both sides
+OK   X3 k2_8x8_15.json independent Python witness check PASS (det test, cols<=2, bounds)
+OK   X2 k2_8x8_16.json engine tag matches filename prefix (colprof4k2)
+OK   X2 k2_8x8_16.json status UNSAT == published UNSAT
+OK   X2 k2_8x8_16.json nodes 102907 == published 102907
+OK   X2 k2_8x8_16.json sumPruned == published 1020680
+OK   X2 k2_8x8_16.json checks == published 911070073
+OK   X2 k2_8x8_16.json nCol/nCirc == published
+OK   X2 k2_8x8_16.json UNSAT: witness null both sides
+OK   X2 k5_2x3_4.json engine tag matches filename prefix (colprof5k2)
+OK   X2 k5_2x3_4.json status SAT == published SAT
+OK   X2 k5_2x3_4.json nodes 2 == published 2
+OK   X2 k5_2x3_4.json sumPruned == published 1
+OK   X2 k5_2x3_4.json checks == published 8
+OK   X2 k5_2x3_4.json nCol/nCirc == published
+OK   X2 k5_2x3_4.json witness byte-exact == published
+OK   X2 k5_2x3_4.json witnessVerified true both sides
+OK   X3 k5_2x3_4.json independent Python witness check PASS (det test, cols<=2, bounds)
+OK   X2 k5_2x4_4.json engine tag matches filename prefix (colprof5k2)
+OK   X2 k5_2x4_4.json status SAT == published SAT
+OK   X2 k5_2x4_4.json nodes 2 == published 2
+OK   X2 k5_2x4_4.json sumPruned == published 1
+OK   X2 k5_2x4_4.json checks == published 20
+OK   X2 k5_2x4_4.json nCol/nCirc == published
+OK   X2 k5_2x4_4.json witness byte-exact == published
+OK   X2 k5_2x4_4.json witnessVerified true both sides
+OK   X3 k5_2x4_4.json independent Python witness check PASS (det test, cols<=2, bounds)
+OK   X2 k5_3x4_6.json engine tag matches filename prefix (colprof5k2)
+OK   X2 k5_3x4_6.json status SAT == published SAT
+OK   X2 k5_3x4_6.json nodes 5 == published 5
+OK   X2 k5_3x4_6.json sumPruned == published 9
+OK   X2 k5_3x4_6.json checks == published 273
+OK   X2 k5_3x4_6.json nCol/nCirc == published
+OK   X2 k5_3x4_6.json witness byte-exact == published
+OK   X2 k5_3x4_6.json witnessVerified true both sides
+OK   X3 k5_3x4_6.json independent Python witness check PASS (det test, cols<=2, bounds)
+OK   X2 k5_3x5_6.json engine tag matches filename prefix (colprof5k2)
+OK   X2 k5_3x5_6.json status SAT == published SAT
+OK   X2 k5_3x5_6.json nodes 3 == published 3
+OK   X2 k5_3x5_6.json sumPruned == published 3
+OK   X2 k5_3x5_6.json checks == published 202
+OK   X2 k5_3x5_6.json nCol/nCirc == published
+OK   X2 k5_3x5_6.json witness byte-exact == published
+OK   X2 k5_3x5_6.json witnessVerified true both sides
+OK   X3 k5_3x5_6.json independent Python witness check PASS (det test, cols<=2, bounds)
+OK   X2 k5_4x5_8.json engine tag matches filename prefix (colprof5k2)
+OK   X2 k5_4x5_8.json status SAT == published SAT
+OK   X2 k5_4x5_8.json nodes 13 == published 13
+OK   X2 k5_4x5_8.json sumPruned == published 40
+OK   X2 k5_4x5_8.json checks == published 3341
+OK   X2 k5_4x5_8.json nCol/nCirc == published
+OK   X2 k5_4x5_8.json witness byte-exact == published
+OK   X2 k5_4x5_8.json witnessVerified true both sides
+OK   X3 k5_4x5_8.json independent Python witness check PASS (det test, cols<=2, bounds)
+OK   X2 k5_4x6_8.json engine tag matches filename prefix (colprof5k2)
+OK   X2 k5_4x6_8.json status SAT == published SAT
+OK   X2 k5_4x6_8.json nodes 4 == published 4
+OK   X2 k5_4x6_8.json sumPruned == published 7
+OK   X2 k5_4x6_8.json checks == published 1018
+OK   X2 k5_4x6_8.json nCol/nCirc == published
+OK   X2 k5_4x6_8.json witness byte-exact == published
+OK   X2 k5_4x6_8.json witnessVerified true both sides
+OK   X3 k5_4x6_8.json independent Python witness check PASS (det test, cols<=2, bounds)
+OK   X2 k5_5x6_10.json engine tag matches filename prefix (colprof5k2)
+OK   X2 k5_5x6_10.json status SAT == published SAT
+OK   X2 k5_5x6_10.json nodes 220 == published 220
+OK   X2 k5_5x6_10.json sumPruned == published 1143
+OK   X2 k5_5x6_10.json checks == published 188321
+OK   X2 k5_5x6_10.json nCol/nCirc == published
+OK   X2 k5_5x6_10.json witness byte-exact == published
+OK   X2 k5_5x6_10.json witnessVerified true both sides
+OK   X3 k5_5x6_10.json independent Python witness check PASS (det test, cols<=2, bounds)
+OK   X2 k5_5x7_10.json engine tag matches filename prefix (colprof5k2)
+OK   X2 k5_5x7_10.json status SAT == published SAT
+OK   X2 k5_5x7_10.json nodes 20 == published 20
+OK   X2 k5_5x7_10.json sumPruned == published 100
+OK   X2 k5_5x7_10.json checks == published 20870
+OK   X2 k5_5x7_10.json nCol/nCirc == published
+OK   X2 k5_5x7_10.json witness byte-exact == published
+OK   X2 k5_5x7_10.json witnessVerified true both sides
+OK   X3 k5_5x7_10.json independent Python witness check PASS (det test, cols<=2, bounds)
+OK   X2 k5_6x7_12.json engine tag matches filename prefix (colprof5k2)
+OK   X2 k5_6x7_12.json status SAT == published SAT
+OK   X2 k5_6x7_12.json nodes 407 == published 407
+OK   X2 k5_6x7_12.json sumPruned == published 2862
+OK   X2 k5_6x7_12.json checks == published 916480
+OK   X2 k5_6x7_12.json nCol/nCirc == published
+OK   X2 k5_6x7_12.json witness byte-exact == published
+OK   X2 k5_6x7_12.json witnessVerified true both sides
+OK   X3 k5_6x7_12.json independent Python witness check PASS (det test, cols<=2, bounds)
+OK   X2 k5_7x7_14.json engine tag matches filename prefix (colprof5k2)
+OK   X2 k5_7x7_14.json status UNSAT == published UNSAT
+OK   X2 k5_7x7_14.json nodes 15452 == published 15452
+OK   X2 k5_7x7_14.json sumPruned == published 119187
+OK   X2 k5_7x7_14.json checks == published 62178738
+OK   X2 k5_7x7_14.json nCol/nCirc == published
+OK   X2 k5_7x7_14.json UNSAT: witness null both sides
+OK   X2 k5_8x8_16.json engine tag matches filename prefix (colprof5k2)
+OK   X2 k5_8x8_16.json status UNSAT == published UNSAT
+OK   X2 k5_8x8_16.json nodes 102907 == published 102907
+OK   X2 k5_8x8_16.json sumPruned == published 1020680
+OK   X2 k5_8x8_16.json checks == published 911070073
+OK   X2 k5_8x8_16.json nCol/nCirc == published
+OK   X2 k5_8x8_16.json UNSAT: witness null both sides
+OK   X2 k5_9x9_17.json engine tag matches filename prefix (colprof5k2)
+OK   X2 k5_9x9_17.json status SAT == published SAT
+OK   X2 k5_9x9_17.json nodes 79518 == published 79518
+OK   X2 k5_9x9_17.json sumPruned == published 872404
+OK   X2 k5_9x9_17.json checks == published 1081836211
+OK   X2 k5_9x9_17.json nCol/nCirc == published
+OK   X2 k5_9x9_17.json witness byte-exact == published
+OK   X2 k5_9x9_17.json witnessVerified true both sides
+OK   X3 k5_9x9_17.json independent Python witness check PASS (det test, cols<=2, bounds)
+OK   X2 k5_9x9_18.json engine tag matches filename prefix (colprof5k2)
+OK   X2 k5_9x9_18.json status UNSAT == published UNSAT
+OK   X2 k5_9x9_18.json nodes 748423 == published 748423
+OK   X2 k5_9x9_18.json sumPruned == published 9365648
+OK   X2 k5_9x9_18.json checks == published 12590010320
+OK   X2 k5_9x9_18.json nCol/nCirc == published
+OK   X2 k5_9x9_18.json UNSAT: witness null both sides
+OK   X4 git blob SHA transport 35/35 (expect 35)
+XCHECKCAP2_1055Z_OK=241 BAD=0

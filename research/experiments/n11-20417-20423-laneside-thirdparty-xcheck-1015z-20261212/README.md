@@ -147,6 +147,33 @@ read-only, by this session within minutes:
 OB-d r6876==r6838 DISCHARGED, third-party verified live.
 output/livecheck-r6876.txt (LIVEXCHECK_OK=3 BAD=0).
 
+### X9 (addendum, ~10:45Z): live discharge verification of OB-e r6884==r912 (LANDED, OK)
+
+The 20417 lane's next pinned obligation, OB-e r6884==r912 (class
+19749, registry row r912), landed at 10:39:09Z and was verified live
+read-only:
+
+- gate 4/4 node-exact @cap=15000000: legal=84, result=2, nodes=
+  2,448,637 == the pin (gate 2 @2,448,637);
+- key echo 1152922741557428224/66048 == the pin key, identical across
+  pp1..pp4;
+- third A/B pair-identical clean @cap=15000000: result=2, nodes=
+  2,748,333 == the pin (third 2 @2,748,333);
+- .done == "2 2448637 15000000", .third.done == "2 2748333 15000000
+  pair-identical";
+- registry cross-check: lane tuple (2,2448637,15000000,2,2748333) ==
+  block pin registry r912 row exactly.
+
+OB-e r6884==r912 DISCHARGED, third-party verified live.
+output/livecheck-r6884.txt (LIVEXCHECK_OK=3 BAD=0).
+
+With X8 and X9, all five 20417-side obligations that have landed are
+third-party verified (r6849, r6851, r6869, r6876, r6884); remaining
+20417 PENDING: record-only r6894 (class 20418, unmeasured partner)
+and the mutual pair r6896==r6951 (activates when both lanes land).
+20423-side: r6907, r6909 verified via the 0900z kit (X4); r6927,
+r6936, r6942 not yet landed at this addendum.
+
 ## Epistemic status
 
 Verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
