@@ -1,6 +1,6 @@
 ---
 id: K1822
-title: "Singer 不変 m-ovoid の 2 つの閉形式: 点側 W(3,q) は偶数 m のみで個数 C((q+1)/2, m/2)、直線側 Q(4,q) は m ∈ {0,1,(q+1)/2,q,q+1} のみで個数 1,1,2(q−1),1,1。q=3,5,7 は全 m を完全列挙、q=11,13 は目標セル。系として点側の (q+1)/2 個の Singer 不変 2-ovoid は互いに素で点集合を分割し（K1750 の q=7 4 分割の一般化）、偶数の不変 m-ovoid はちょうどその m/2 個の合併である。これで既知 2 族が分離される: Bamberg–Law–Penttila の偶数 m 族は Singer 可視、Cossidente–Culbert–Ebert–Marino の奇数 (q+1)/2 族と Feng–Momihara–Xiang の (q−1)/2 族は Singer 不可視（q=5 の点側 m=3 と q=7 の直線側 m=3 が反例）"
+title: "Singer 不変 m-ovoid の 2 つの閉形式: 点側 W(3,q) は偶数 m のみで個数 C((q+1)/2, m/2)、直線側 Q(4,q) は m ∈ {0,1,(q+1)/2,q,q+1} のみで個数 1,1,2(q−1),1,1。q=3,5,7 は全 m を完全列挙、q=11,13 は目標セル。系として点側の (q+1)/2 個の Singer 不変 2-ovoid は互いに素で点集合を分割し（この分割の**存在**は Bamberg–Law–Penttila, Combinatorica 29 (2009) 1–17 が一般の奇数 q で証明済み。本項の増分は Singer 不変解がその合併に尽きるという完全性）、偶数の不変 m-ovoid はちょうどその m/2 個の合併である。これで既知 2 族が分離される: Bamberg–Law–Penttila の偶数 m 族は Singer 可視、Cossidente–Culbert–Ebert–Marino の奇数 (q+1)/2 族と Feng–Momihara–Xiang の (q−1)/2 族は Singer 不可視（q=5 の点側 m=3 と q=7 の直線側 m=3 が反例）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -107,15 +107,24 @@ q=13: m=1→1, m=2→0, m=3→0。
 > 偶数の Singer 不変 `m`-ovoid はちょうど「その `m/2` 個のブロックの合併」であり、
 > ブロックは `(q+1)/2` 個の互いに素な Singer 不変 2-ovoid で `W(3,q)` の点を分割する。
 
-q=7 の「4 個の 2-ovoid が 400 点を分割する」は K1750 の結果で、本項はその一般化にあたる。
+**帰属の訂正（2026-12-08）**: 分割の存在そのものは本項の系ではなく、Bamberg–Law–Penttila
+（Combinatorica **29** (2009) 1–17）が q 奇数のすべての q について証明している。Feng–Wang–Xiang,
+JCTA **175** (2020) 105279, §1 は「p 奇数では `W(3,p^e)` に ovoid は無いが 2-ovoid への分割があり、
+よって偶数 `m` の `m`-ovoid が存在する」と述べ、これを BLP 2009 に帰している（同文献は二次情報経由で
+全文は未読）。したがって「q=7 の 4 分割を一般化した」は誤りで、K1750 の q=7 の分割も BLP の特別な場合にあたる。
+本項の増分は一般 q の存在ではなく、Singer 不変な解がちょうどそのブロック合併に尽きるという**完全性**
+（個数 `C((q+1)/2, m/2)`、奇数 `m` は 0）と、q=3,5,11,13 の明示検証である。
+なお K1649 は「分割が存在する場合」を仮定してパターン座標を論じており、BLP 2009 によりその仮定は
+q 奇数のすべての q で満たされる。
 q=13 は `m=4` を走査していないので、確認済みなのは q=3,5,7,11。
 
 ## 4. 既知 2 族の分離（文献との接続）
 
 `W(3,q)`（q 奇数）で知られている `m` は、Bamberg–Law–Penttila（Combinatorica 29 (2009) 1–17）による
 **すべての偶数 m** と、Cossidente–Culbert–Ebert–Marino（Finite Fields Appl. 14 (2008) 76–84）による
-**`(q+1)/2`** である。`Q(4,q)` 側では Feng–Momihara–Xiang（JCTA 140 (2016) 97–111）と
-Feng–Tao（Finite Fields Appl. 63 (2020) 101644）が **`(q−1)/2`** を与える。
+**`(q+1)/2`** である。`Q(4,q)` 側では Feng–Momihara–Xiang（JCTA 140 (2016) 97–111、`q ≡ 3 (mod 4)`）と
+Feng（単著、Finite Fields Appl. 63 (2020) 101644、`q ≡ 1 (mod 4)`、`q > 5`）が **`(q−1)/2`** を与える。
+2020 年の文献は二著ではなく Feng 単著（2026-12-08 訂正）。
 
 本項の表はこの 3 族を Singer 対称性で分離する。
 

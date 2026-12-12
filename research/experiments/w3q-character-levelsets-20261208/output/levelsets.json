@@ -1,0 +1,1619 @@
+[
+ {
+  "blocks": null,
+  "character_hypothesis": {
+   "any_character_of_this_order_works": true,
+   "count_of_level_sets": 1,
+   "n": 1,
+   "orbits_per_level": 3,
+   "points_per_level": 6,
+   "refuted": false
+  },
+  "character_sweep": [
+   {
+    "all_level_sets_are_m_ovoids": true,
+    "c": 0,
+    "level_values": [
+     3
+    ],
+    "m_if_uniform": 3,
+    "n": 1,
+    "orbits_per_level": 3
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 1,
+    "level_values": [
+     null,
+     1,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 3,
+    "orbits_per_level": 1
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 2,
+    "level_values": [
+     null,
+     null,
+     1
+    ],
+    "m_if_uniform": 1,
+    "n": 3,
+    "orbits_per_level": 1
+   }
+  ],
+  "charpoly_coeffs_low_to_high": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "even_q_note": "q even: |H| = q^2+1 and d = q+1, a Singer orbit has q^2+1 points and is an elliptic ovoid (Sastry-Shukla 2020; Abdukhalikov-Ball-Ho-Popatia 2025)",
+  "fibres": null,
+  "h_order_x_times_Fqstar": 2,
+  "independent_recheck": null,
+  "index_d": 3,
+  "norm_identification": null,
+  "num_lines": 15,
+  "num_points": 15,
+  "num_points_expected": 15,
+  "orbit_size": 5,
+  "orbit_size_expected": 2,
+  "orbit_to_coset": [
+   2,
+   0,
+   1
+  ],
+  "point_orbits": 3,
+  "q": 2,
+  "ring_units": 15,
+  "singer_order_T": 5
+ },
+ {
+  "blocks": {
+   "exhaustive_four_orbit_census": {
+    "every_2_ovoid_is_two_fibres": true,
+    "matches_fibre_pair_search": true,
+    "num_2_ovoids": 2,
+    "num_2_ovoids_expected_from_K1822": 2,
+    "num_unions_tested": 70
+   },
+   "exhaustive_skipped_because": null,
+   "fibre_pair_search": {
+    "expected_num_pairs": 2,
+    "fibre_pairs": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "is_perfect_matching": true,
+    "num_pairs": 2,
+    "reflection_constant": 3,
+    "reflection_constants": [
+     3
+    ],
+    "reflection_fixed_point_free": true,
+    "reflection_is_single_constant": true
+   }
+  },
+  "character_hypothesis": {
+   "any_character_of_this_order_works": false,
+   "count_of_level_sets": 2,
+   "n": 2,
+   "orbits_per_level": 4,
+   "points_per_level": 20,
+   "refuted": true
+  },
+  "character_sweep": [
+   {
+    "all_level_sets_are_m_ovoids": true,
+    "c": 0,
+    "level_values": [
+     4
+    ],
+    "m_if_uniform": 4,
+    "n": 1,
+    "orbits_per_level": 8
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 1,
+    "level_values": [
+     null,
+     null
+    ],
+    "m_if_uniform": 2,
+    "n": 2,
+    "orbits_per_level": 4
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 1,
+    "level_values": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 4,
+    "orbits_per_level": 2
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 3,
+    "level_values": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 4,
+    "orbits_per_level": 2
+   }
+  ],
+  "charpoly_coeffs_low_to_high": [
+   1,
+   2,
+   1,
+   2,
+   1
+  ],
+  "fibres": {
+   "any_fibre_is_ovoid": false,
+   "count": 4,
+   "line_profile": {
+    "0": {
+     "0": 15,
+     "1": 10,
+     "2": 15
+    },
+    "1": {
+     "0": 15,
+     "1": 10,
+     "2": 15
+    },
+    "2": {
+     "0": 15,
+     "1": 10,
+     "2": 15
+    },
+    "3": {
+     "0": 15,
+     "1": 10,
+     "2": 15
+    }
+   },
+   "modulus": 4,
+   "points_per_fibre": 10,
+   "sizes": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "h_order_x_times_Fqstar": 10,
+  "independent_recheck": {
+   "all_are_2_ovoids": true,
+   "values": [
+    2,
+    2
+   ],
+   "what": "constant line-intersection count of each union of two paired fibres, recomputed with set intersection"
+  },
+  "index_d": 8,
+  "norm_identification": {
+   "all_fibres_are_caps": true,
+   "all_fibres_have_ovoid_size": true,
+   "claim": "fibres are the cosets of K = {p : Nm_{F_q^4/F_q^2}(p) in F_q^*}",
+   "different_fibres_never_norm_ratio_in_F_q": true,
+   "expected_q_plus_1": 4,
+   "fibre_count": 4,
+   "index_of_K": 4,
+   "max_line_intersection_per_fibre": 2,
+   "same_fibre_iff_norm_ratio_in_F_q": true
+  },
+  "num_lines": 40,
+  "num_points": 40,
+  "num_points_expected": 40,
+  "orbit_size": 5,
+  "orbit_size_expected": 5,
+  "orbit_to_coset": [
+   2,
+   4,
+   3,
+   7,
+   6,
+   1,
+   5,
+   0
+  ],
+  "point_orbits": 8,
+  "q": 3,
+  "ring_units": 80,
+  "singer_order_T": 10
+ },
+ {
+  "blocks": {
+   "exhaustive_four_orbit_census": {
+    "every_2_ovoid_is_two_fibres": true,
+    "matches_fibre_pair_search": true,
+    "num_2_ovoids": 3,
+    "num_2_ovoids_expected_from_K1822": 3,
+    "num_unions_tested": 495
+   },
+   "exhaustive_skipped_because": null,
+   "fibre_pair_search": {
+    "expected_num_pairs": 3,
+    "fibre_pairs": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "is_perfect_matching": true,
+    "num_pairs": 3,
+    "reflection_constant": 3,
+    "reflection_constants": [
+     3
+    ],
+    "reflection_fixed_point_free": true,
+    "reflection_is_single_constant": true
+   }
+  },
+  "character_hypothesis": {
+   "any_character_of_this_order_works": false,
+   "count_of_level_sets": 3,
+   "n": 3,
+   "orbits_per_level": 4,
+   "points_per_level": 52,
+   "refuted": true
+  },
+  "character_sweep": [
+   {
+    "all_level_sets_are_m_ovoids": true,
+    "c": 0,
+    "level_values": [
+     6
+    ],
+    "m_if_uniform": 6,
+    "n": 1,
+    "orbits_per_level": 12
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 1,
+    "level_values": [
+     null,
+     null
+    ],
+    "m_if_uniform": 3,
+    "n": 2,
+    "orbits_per_level": 6
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 1,
+    "level_values": [
+     2,
+     null,
+     null
+    ],
+    "m_if_uniform": 2,
+    "n": 3,
+    "orbits_per_level": 4
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 2,
+    "level_values": [
+     2,
+     null,
+     null
+    ],
+    "m_if_uniform": 2,
+    "n": 3,
+    "orbits_per_level": 4
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 1,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 6,
+    "orbits_per_level": 2
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 5,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 6,
+    "orbits_per_level": 2
+   }
+  ],
+  "charpoly_coeffs_low_to_high": [
+   1,
+   3,
+   1,
+   3,
+   1
+  ],
+  "fibres": {
+   "any_fibre_is_ovoid": false,
+   "count": 6,
+   "line_profile": {
+    "0": {
+     "0": 65,
+     "1": 26,
+     "2": 65
+    },
+    "1": {
+     "0": 65,
+     "1": 26,
+     "2": 65
+    },
+    "2": {
+     "0": 65,
+     "1": 26,
+     "2": 65
+    },
+    "3": {
+     "0": 65,
+     "1": 26,
+     "2": 65
+    },
+    "4": {
+     "0": 65,
+     "1": 26,
+     "2": 65
+    },
+    "5": {
+     "0": 65,
+     "1": 26,
+     "2": 65
+    }
+   },
+   "modulus": 6,
+   "points_per_fibre": 26,
+   "sizes": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "h_order_x_times_Fqstar": 52,
+  "independent_recheck": {
+   "all_are_2_ovoids": true,
+   "values": [
+    2,
+    2,
+    2
+   ],
+   "what": "constant line-intersection count of each union of two paired fibres, recomputed with set intersection"
+  },
+  "index_d": 12,
+  "norm_identification": {
+   "all_fibres_are_caps": true,
+   "all_fibres_have_ovoid_size": true,
+   "claim": "fibres are the cosets of K = {p : Nm_{F_q^4/F_q^2}(p) in F_q^*}",
+   "different_fibres_never_norm_ratio_in_F_q": true,
+   "expected_q_plus_1": 6,
+   "fibre_count": 6,
+   "index_of_K": 6,
+   "max_line_intersection_per_fibre": 2,
+   "same_fibre_iff_norm_ratio_in_F_q": true
+  },
+  "num_lines": 156,
+  "num_points": 156,
+  "num_points_expected": 156,
+  "orbit_size": 13,
+  "orbit_size_expected": 13,
+  "orbit_to_coset": [
+   8,
+   9,
+   4,
+   6,
+   10,
+   1,
+   7,
+   11,
+   3,
+   0,
+   2,
+   5
+  ],
+  "point_orbits": 12,
+  "q": 5,
+  "ring_units": 624,
+  "singer_order_T": 26
+ },
+ {
+  "blocks": {
+   "exhaustive_four_orbit_census": {
+    "every_2_ovoid_is_two_fibres": true,
+    "matches_fibre_pair_search": true,
+    "num_2_ovoids": 4,
+    "num_2_ovoids_expected_from_K1822": 4,
+    "num_unions_tested": 1820
+   },
+   "exhaustive_skipped_because": null,
+   "fibre_pair_search": {
+    "expected_num_pairs": 4,
+    "fibre_pairs": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "is_perfect_matching": true,
+    "num_pairs": 4,
+    "reflection_constant": 1,
+    "reflection_constants": [
+     1
+    ],
+    "reflection_fixed_point_free": true,
+    "reflection_is_single_constant": true
+   }
+  },
+  "character_hypothesis": {
+   "any_character_of_this_order_works": false,
+   "count_of_level_sets": 4,
+   "n": 4,
+   "orbits_per_level": 4,
+   "points_per_level": 100,
+   "refuted": true
+  },
+  "character_sweep": [
+   {
+    "all_level_sets_are_m_ovoids": true,
+    "c": 0,
+    "level_values": [
+     8
+    ],
+    "m_if_uniform": 8,
+    "n": 1,
+    "orbits_per_level": 16
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 1,
+    "level_values": [
+     null,
+     null
+    ],
+    "m_if_uniform": 4,
+    "n": 2,
+    "orbits_per_level": 8
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 1,
+    "level_values": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 2,
+    "n": 4,
+    "orbits_per_level": 4
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 3,
+    "level_values": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 2,
+    "n": 4,
+    "orbits_per_level": 4
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 1,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 8,
+    "orbits_per_level": 2
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 3,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 8,
+    "orbits_per_level": 2
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 5,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 8,
+    "orbits_per_level": 2
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 7,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 8,
+    "orbits_per_level": 2
+   }
+  ],
+  "charpoly_coeffs_low_to_high": [
+   1,
+   1,
+   5,
+   1,
+   1
+  ],
+  "fibres": {
+   "any_fibre_is_ovoid": false,
+   "count": 8,
+   "line_profile": {
+    "0": {
+     "0": 175,
+     "1": 50,
+     "2": 175
+    },
+    "1": {
+     "0": 175,
+     "1": 50,
+     "2": 175
+    },
+    "2": {
+     "0": 175,
+     "1": 50,
+     "2": 175
+    },
+    "3": {
+     "0": 175,
+     "1": 50,
+     "2": 175
+    },
+    "4": {
+     "0": 175,
+     "1": 50,
+     "2": 175
+    },
+    "5": {
+     "0": 175,
+     "1": 50,
+     "2": 175
+    },
+    "6": {
+     "0": 175,
+     "1": 50,
+     "2": 175
+    },
+    "7": {
+     "0": 175,
+     "1": 50,
+     "2": 175
+    }
+   },
+   "modulus": 8,
+   "points_per_fibre": 50,
+   "sizes": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "h_order_x_times_Fqstar": 150,
+  "independent_recheck": {
+   "all_are_2_ovoids": true,
+   "values": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "what": "constant line-intersection count of each union of two paired fibres, recomputed with set intersection"
+  },
+  "index_d": 16,
+  "norm_identification": {
+   "all_fibres_are_caps": true,
+   "all_fibres_have_ovoid_size": true,
+   "claim": "fibres are the cosets of K = {p : Nm_{F_q^4/F_q^2}(p) in F_q^*}",
+   "different_fibres_never_norm_ratio_in_F_q": true,
+   "expected_q_plus_1": 8,
+   "fibre_count": 8,
+   "index_of_K": 8,
+   "max_line_intersection_per_fibre": 2,
+   "same_fibre_iff_norm_ratio_in_F_q": true
+  },
+  "num_lines": 400,
+  "num_points": 400,
+  "num_points_expected": 400,
+  "orbit_size": 25,
+  "orbit_size_expected": 25,
+  "orbit_to_coset": [
+   10,
+   3,
+   15,
+   13,
+   6,
+   5,
+   14,
+   8,
+   1,
+   2,
+   7,
+   11,
+   9,
+   0,
+   4,
+   12
+  ],
+  "point_orbits": 16,
+  "q": 7,
+  "ring_units": 2400,
+  "singer_order_T": 50
+ },
+ {
+  "blocks": {
+   "exhaustive_four_orbit_census": {
+    "every_2_ovoid_is_two_fibres": true,
+    "matches_fibre_pair_search": true,
+    "num_2_ovoids": 6,
+    "num_2_ovoids_expected_from_K1822": 6,
+    "num_unions_tested": 10626
+   },
+   "exhaustive_skipped_because": null,
+   "fibre_pair_search": {
+    "expected_num_pairs": 6,
+    "fibre_pairs": [
+     [
+      0,
+      7
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      8,
+      11
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "is_perfect_matching": true,
+    "num_pairs": 6,
+    "reflection_constant": 7,
+    "reflection_constants": [
+     7
+    ],
+    "reflection_fixed_point_free": true,
+    "reflection_is_single_constant": true
+   }
+  },
+  "character_hypothesis": {
+   "any_character_of_this_order_works": false,
+   "count_of_level_sets": 6,
+   "n": 6,
+   "orbits_per_level": 4,
+   "points_per_level": 244,
+   "refuted": true
+  },
+  "character_sweep": [
+   {
+    "all_level_sets_are_m_ovoids": true,
+    "c": 0,
+    "level_values": [
+     12
+    ],
+    "m_if_uniform": 12,
+    "n": 1,
+    "orbits_per_level": 24
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 1,
+    "level_values": [
+     null,
+     null
+    ],
+    "m_if_uniform": 6,
+    "n": 2,
+    "orbits_per_level": 12
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 1,
+    "level_values": [
+     null,
+     null,
+     4
+    ],
+    "m_if_uniform": 4,
+    "n": 3,
+    "orbits_per_level": 8
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 2,
+    "level_values": [
+     null,
+     4,
+     null
+    ],
+    "m_if_uniform": 4,
+    "n": 3,
+    "orbits_per_level": 8
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 1,
+    "level_values": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 3,
+    "n": 4,
+    "orbits_per_level": 6
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 3,
+    "level_values": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 3,
+    "n": 4,
+    "orbits_per_level": 6
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 1,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 2,
+    "n": 6,
+    "orbits_per_level": 4
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 5,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 2,
+    "n": 6,
+    "orbits_per_level": 4
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 1,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 12,
+    "orbits_per_level": 2
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 5,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 12,
+    "orbits_per_level": 2
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 7,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 12,
+    "orbits_per_level": 2
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 11,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 12,
+    "orbits_per_level": 2
+   }
+  ],
+  "charpoly_coeffs_low_to_high": [
+   1,
+   1,
+   8,
+   1,
+   1
+  ],
+  "fibres": {
+   "any_fibre_is_ovoid": false,
+   "count": 12,
+   "line_profile": {
+    "0": {
+     "0": 671,
+     "1": 122,
+     "2": 671
+    },
+    "1": {
+     "0": 671,
+     "1": 122,
+     "2": 671
+    },
+    "10": {
+     "0": 671,
+     "1": 122,
+     "2": 671
+    },
+    "11": {
+     "0": 671,
+     "1": 122,
+     "2": 671
+    },
+    "2": {
+     "0": 671,
+     "1": 122,
+     "2": 671
+    },
+    "3": {
+     "0": 671,
+     "1": 122,
+     "2": 671
+    },
+    "4": {
+     "0": 671,
+     "1": 122,
+     "2": 671
+    },
+    "5": {
+     "0": 671,
+     "1": 122,
+     "2": 671
+    },
+    "6": {
+     "0": 671,
+     "1": 122,
+     "2": 671
+    },
+    "7": {
+     "0": 671,
+     "1": 122,
+     "2": 671
+    },
+    "8": {
+     "0": 671,
+     "1": 122,
+     "2": 671
+    },
+    "9": {
+     "0": 671,
+     "1": 122,
+     "2": 671
+    }
+   },
+   "modulus": 12,
+   "points_per_fibre": 122,
+   "sizes": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "h_order_x_times_Fqstar": 610,
+  "independent_recheck": {
+   "all_are_2_ovoids": true,
+   "values": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "what": "constant line-intersection count of each union of two paired fibres, recomputed with set intersection"
+  },
+  "index_d": 24,
+  "norm_identification": {
+   "all_fibres_are_caps": true,
+   "all_fibres_have_ovoid_size": true,
+   "claim": "fibres are the cosets of K = {p : Nm_{F_q^4/F_q^2}(p) in F_q^*}",
+   "different_fibres_never_norm_ratio_in_F_q": true,
+   "expected_q_plus_1": 12,
+   "fibre_count": 12,
+   "index_of_K": 12,
+   "max_line_intersection_per_fibre": 2,
+   "same_fibre_iff_norm_ratio_in_F_q": true
+  },
+  "num_lines": 1464,
+  "num_points": 1464,
+  "num_points_expected": 1464,
+  "orbit_size": 61,
+  "orbit_size_expected": 61,
+  "orbit_to_coset": [
+   19,
+   14,
+   17,
+   4,
+   8,
+   0,
+   6,
+   9,
+   2,
+   21,
+   3,
+   15,
+   20,
+   7,
+   18,
+   16,
+   23,
+   12,
+   5,
+   11,
+   22,
+   10,
+   13,
+   1
+  ],
+  "point_orbits": 24,
+  "q": 11,
+  "ring_units": 14640,
+  "singer_order_T": 122
+ },
+ {
+  "blocks": {
+   "exhaustive_four_orbit_census": null,
+   "exhaustive_skipped_because": "would need 48730500 line tests",
+   "fibre_pair_search": {
+    "expected_num_pairs": 7,
+    "fibre_pairs": [
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      12
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      3,
+      10
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      6,
+      7
+     ]
+    ],
+    "is_perfect_matching": true,
+    "num_pairs": 7,
+    "reflection_constant": 13,
+    "reflection_constants": [
+     13
+    ],
+    "reflection_fixed_point_free": true,
+    "reflection_is_single_constant": true
+   }
+  },
+  "character_hypothesis": {
+   "any_character_of_this_order_works": false,
+   "count_of_level_sets": 7,
+   "n": 7,
+   "orbits_per_level": 4,
+   "points_per_level": 340,
+   "refuted": true
+  },
+  "character_sweep": [
+   {
+    "all_level_sets_are_m_ovoids": true,
+    "c": 0,
+    "level_values": [
+     14
+    ],
+    "m_if_uniform": 14,
+    "n": 1,
+    "orbits_per_level": 28
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 1,
+    "level_values": [
+     null,
+     null
+    ],
+    "m_if_uniform": 7,
+    "n": 2,
+    "orbits_per_level": 14
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 1,
+    "level_values": [
+     null,
+     null,
+     null,
+     2,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 2,
+    "n": 7,
+    "orbits_per_level": 4
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 2,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     2
+    ],
+    "m_if_uniform": 2,
+    "n": 7,
+    "orbits_per_level": 4
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 3,
+    "level_values": [
+     null,
+     null,
+     2,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 2,
+    "n": 7,
+    "orbits_per_level": 4
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 4,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     2,
+     null
+    ],
+    "m_if_uniform": 2,
+    "n": 7,
+    "orbits_per_level": 4
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 5,
+    "level_values": [
+     null,
+     2,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 2,
+    "n": 7,
+    "orbits_per_level": 4
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 6,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     2,
+     null,
+     null
+    ],
+    "m_if_uniform": 2,
+    "n": 7,
+    "orbits_per_level": 4
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 1,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 14,
+    "orbits_per_level": 2
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 3,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 14,
+    "orbits_per_level": 2
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 5,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 14,
+    "orbits_per_level": 2
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 9,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 14,
+    "orbits_per_level": 2
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 11,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 14,
+    "orbits_per_level": 2
+   },
+   {
+    "all_level_sets_are_m_ovoids": false,
+    "c": 13,
+    "level_values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "m_if_uniform": 1,
+    "n": 14,
+    "orbits_per_level": 2
+   }
+  ],
+  "charpoly_coeffs_low_to_high": [
+   1,
+   10,
+   3,
+   10,
+   1
+  ],
+  "fibres": {
+   "any_fibre_is_ovoid": false,
+   "count": 14,
+   "line_profile": {
+    "0": {
+     "0": 1105,
+     "1": 170,
+     "2": 1105
+    },
+    "1": {
+     "0": 1105,
+     "1": 170,
+     "2": 1105
+    },
+    "10": {
+     "0": 1105,
+     "1": 170,
+     "2": 1105
+    },
+    "11": {
+     "0": 1105,
+     "1": 170,
+     "2": 1105
+    },
+    "12": {
+     "0": 1105,
+     "1": 170,
+     "2": 1105
+    },
+    "13": {
+     "0": 1105,
+     "1": 170,
+     "2": 1105
+    },
+    "2": {
+     "0": 1105,
+     "1": 170,
+     "2": 1105
+    },
+    "3": {
+     "0": 1105,
+     "1": 170,
+     "2": 1105
+    },
+    "4": {
+     "0": 1105,
+     "1": 170,
+     "2": 1105
+    },
+    "5": {
+     "0": 1105,
+     "1": 170,
+     "2": 1105
+    },
+    "6": {
+     "0": 1105,
+     "1": 170,
+     "2": 1105
+    },
+    "7": {
+     "0": 1105,
+     "1": 170,
+     "2": 1105
+    },
+    "8": {
+     "0": 1105,
+     "1": 170,
+     "2": 1105
+    },
+    "9": {
+     "0": 1105,
+     "1": 170,
+     "2": 1105
+    }
+   },
+   "modulus": 14,
+   "points_per_fibre": 170,
+   "sizes": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "h_order_x_times_Fqstar": 1020,
+  "independent_recheck": {
+   "all_are_2_ovoids": true,
+   "values": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "what": "constant line-intersection count of each union of two paired fibres, recomputed with set intersection"
+  },
+  "index_d": 28,
+  "norm_identification": {
+   "all_fibres_are_caps": true,
+   "all_fibres_have_ovoid_size": true,
+   "claim": "fibres are the cosets of K = {p : Nm_{F_q^4/F_q^2}(p) in F_q^*}",
+   "different_fibres_never_norm_ratio_in_F_q": true,
+   "expected_q_plus_1": 14,
+   "fibre_count": 14,
+   "index_of_K": 14,
+   "max_line_intersection_per_fibre": 2,
+   "same_fibre_iff_norm_ratio_in_F_q": true
+  },
+  "num_lines": 2380,
+  "num_points": 2380,
+  "num_points_expected": 2380,
+  "orbit_size": 85,
+  "orbit_size_expected": 85,
+  "orbit_to_coset": [
+   21,
+   27,
+   20,
+   5,
+   12,
+   3,
+   24,
+   22,
+   2,
+   18,
+   8,
+   13,
+   10,
+   17,
+   25,
+   19,
+   1,
+   14,
+   16,
+   23,
+   26,
+   0,
+   4,
+   15,
+   7,
+   6,
+   9,
+   11
+  ],
+  "point_orbits": 28,
+  "q": 13,
+  "ring_units": 28560,
+  "singer_order_T": 170
+ }
+]
