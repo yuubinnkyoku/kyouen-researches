@@ -22,28 +22,25 @@
 {"status":"SAT","witness":[6,2,20,1,8,24,16,5,3,8,16,12],"profile":[2,1,2,1,1,2,1,2,2,1,1,2],"nodes":3037,"profiles":426344,"a":2,"b":6,"m":5,"N":18,"type":"level","elapsed":13138,"verified":true,"verifyChecked":3060}
 {"type":"m_summary","a":2,"b":6,"m":5,"N_budget":19,"capacity":18,"lowerBound":18,"capacityProven":true,"gaps":[],"budgetTight":false,"saturated":false}
 {"status":"UNSAT","nodes":431419,"profiles":320320,"a":2,"b":6,"m":6,"N":21,"type":"level","elapsed":1404}
-{"status":"TIMEOUT","nodes":18432,"profiles":375801,"a":2,"b":6,"m":6,"N":20,"type":"level","elapsed":90006}
+{"status":"SAT","witness":[33,17,40,34,4,6,2,8,32,5,3,24],"profile":[2,2,2,2,1,2,1,1,1,2,2,2],"nodes":689,"profiles":375801,"a":2,"b":6,"m":6,"N":20,"type":"level","elapsed":14856,"verified":true,"verifyChecked":4845,"method":"rr seed 2000"}
 {"status":"SAT","witness":[1,34,5,48,10,16,4,16,24,3,41,0],"profile":[1,2,2,2,2,1,1,1,2,2,3,0],"nodes":3315,"profiles":412698,"a":2,"b":6,"m":6,"N":19,"type":"level","elapsed":1004,"verified":true,"verifyChecked":3876}
-{"type":"m_summary","a":2,"b":6,"m":6,"N_budget":21,"capacity":null,"lowerBound":19,"capacityProven":false,"gaps":[20],"budgetTight":false,"saturated":false}
+{"type":"m_summary","a":2,"b":6,"m":6,"N_budget":21,"capacity":20,"lowerBound":20,"capacityProven":true,"gaps":[],"budgetTight":false,"saturated":false}
 {"status":"UNSAT","nodes":220170,"profiles":191568,"a":2,"b":6,"m":7,"N":23,"type":"level","elapsed":750}
-{"status":"TIMEOUT","nodes":220160,"profiles":256458,"a":2,"b":6,"m":7,"N":22,"type":"level","elapsed":90001}
+{"status":"SAT","witness":[11,66,5,32,96,80,65,48,2,68,1,12],"profile":[3,2,2,1,2,2,2,2,1,2,1,2],"nodes":1853,"profiles":256458,"a":2,"b":6,"m":7,"N":22,"type":"level","elapsed":98659,"verified":true,"verifyChecked":7315,"method":"rr seed 5003"}
 {"status":"SAT","witness":[1,98,5,48,10,16,4,16,80,3,41,32],"profile":[1,3,2,2,2,1,1,1,2,2,3,1],"nodes":9280,"profiles":320320,"a":2,"b":6,"m":7,"N":21,"type":"level","elapsed":13028,"verified":true,"verifyChecked":5985}
-{"type":"m_summary","a":2,"b":6,"m":7,"N_budget":23,"capacity":null,"lowerBound":21,"capacityProven":false,"gaps":[22],"budgetTight":false,"saturated":false}
+{"type":"m_summary","a":2,"b":6,"m":7,"N_budget":23,"capacity":22,"lowerBound":22,"capacityProven":true,"gaps":[],"budgetTight":false,"saturated":false}
 {"status":"UNSAT","nodes":2572131,"profiles":133993,"a":2,"b":6,"m":8,"N":24,"type":"level","elapsed":31354}
-{"status":"TIMEOUT","nodes":7116800,"profiles":191568,"a":2,"b":6,"m":8,"N":23,"type":"level","elapsed":90006}
+{"status":"SAT","witness":[67,1,10,144,5,132,18,32,160,68,192,9],"profile":[3,1,2,2,2,2,2,1,2,2,2,2],"nodes":26144,"profiles":191568,"a":2,"b":6,"m":8,"N":23,"type":"level","elapsed":30801,"verified":true,"verifyChecked":8855,"method":"rr seed 2001"}
 {"status":"SAT","witness":[1,17,194,160,12,4,8,132,144,7,65,32],"profile":[1,2,3,2,2,1,1,2,2,3,2,1],"nodes":97124,"profiles":256458,"a":2,"b":6,"m":8,"N":22,"type":"level","elapsed":1478,"verified":true,"verifyChecked":7315}
-{"type":"m_summary","a":2,"b":6,"m":8,"N_budget":24,"capacity":null,"lowerBound":22,"capacityProven":false,"gaps":[23],"budgetTight":false,"saturated":false}
+{"type":"m_summary","a":2,"b":6,"m":8,"N_budget":24,"capacity":23,"lowerBound":23,"capacityProven":true,"gaps":[],"budgetTight":false,"saturated":false}
 {"status":"SAT","witness":[17,72,131,320,6,288,260,384,160,18,65,5],"profile":[2,2,3,2,2,2,2,2,2,2,2,2],"nodes":270806,"profiles":86892,"a":2,"b":6,"m":9,"N":25,"type":"level","elapsed":55972,"verified":true,"verifyChecked":12650}
 {"type":"m_summary","a":2,"b":6,"m":9,"N_budget":25,"capacity":25,"lowerBound":25,"capacityProven":true,"gaps":[],"budgetTight":true,"saturated":false}
-{"status":"TIMEOUT","nodes":3955712,"profiles":52500,"a":2,"b":6,"m":10,"N":26,"type":"level","elapsed":90040}
-{"status":"TIMEOUT","nodes":5369856,"profiles":52500,"a":2,"b":6,"m":10,"N":26,"type":"level","elapsed":120018}
-{"status":"TIMEOUT","nodes":5015552,"profiles":86892,"a":2,"b":6,"m":10,"N":25,"type":"level","elapsed":120004}
 {"status":"SAT","witness":[1,6,321,112,520,16,64,129,19,896,288,4],"profile":[1,2,3,3,2,1,1,2,3,3,2,1],"nodes":96401,"profiles":133993,"a":2,"b":6,"m":10,"N":24,"type":"level","elapsed":2216,"verified":true,"verifyChecked":10626}
-{"type":"m_summary","a":2,"b":6,"m":10,"N_budget":26,"capacity":null,"lowerBound":24,"capacityProven":false,"gaps":[26,25],"budgetTight":false,"saturated":false}
-{"status":"TIMEOUT","nodes":4118528,"profiles":29084,"a":2,"b":6,"m":11,"N":27,"type":"level","elapsed":90016}
-{"status":"TIMEOUT","nodes":3231744,"profiles":52500,"a":2,"b":6,"m":11,"N":26,"type":"level","elapsed":90002}
+{"type":"m_summary","a":2,"b":6,"m":10,"N_budget":26,"capacity":26,"lowerBound":26,"capacityProven":true,"gaps":[],"budgetTight":true,"saturated":false}
+{"status":"SAT","witness":[65,515,130,896,36,516,528,160,512,5,14,320],"profile":[2,3,2,3,2,2,2,2,1,2,3,2],"nodes":84766,"profiles":52500,"a":2,"b":6,"m":10,"N":26,"type":"level","elapsed":31424,"verified":true,"verifyChecked":14950,"method":"rr seed 3001"}
 {"status":"SAT","witness":[1,22,448,10,1664,8,4,1280,1028,112,131,512],"profile":[1,3,3,2,3,1,1,2,2,3,3,1],"nodes":283394,"profiles":86892,"a":2,"b":6,"m":11,"N":25,"type":"level","elapsed":6148,"verified":true,"verifyChecked":12650}
-{"type":"m_summary","a":2,"b":6,"m":11,"N_budget":27,"capacity":null,"lowerBound":25,"capacityProven":false,"gaps":[27,26],"budgetTight":false,"saturated":false}
+{"type":"m_summary","a":2,"b":6,"m":11,"N_budget":27,"capacity":27,"lowerBound":27,"capacityProven":true,"gaps":[],"budgetTight":true,"saturated":false}
+{"status":"SAT","witness":[133,84,9,1536,288,10,1026,896,12,32,3,1296],"profile":[3,3,2,2,2,2,2,3,2,1,2,3],"nodes":783102,"profiles":29084,"a":2,"b":6,"m":11,"N":27,"type":"level","elapsed":44285,"verified":true,"verifyChecked":17550,"method":"rr seed 3001"}
 {"status":"SAT","witness":[3,6,1089,3584,40,1028,2052,320,1408,26,2049,513],"profile":[2,2,3,3,2,2,2,2,3,3,2,2],"nodes":578874,"profiles":14907,"a":2,"b":6,"m":12,"N":28,"type":"level","elapsed":17050,"verified":true,"verifyChecked":20475}
 {"type":"m_summary","a":2,"b":6,"m":12,"N_budget":28,"capacity":28,"lowerBound":28,"capacityProven":true,"gaps":[],"budgetTight":true,"saturated":false}
 {"status":"SAT","witness":[3,26,5121,384,6208,132,8,4736,2560,69,4102,1026],"profile":[2,3,3,2,3,2,1,3,2,3,3,2],"nodes":972302,"profiles":6864,"a":2,"b":6,"m":13,"N":29,"type":"level","elapsed":28896,"verified":true,"verifyChecked":23751}
