@@ -427,6 +427,123 @@
      ]
     }
    }
+  },
+  "n31": {
+   "forbidden": 6465,
+   "n": 31,
+   "points": 63,
+   "s": 9,
+   "s_exact": true,
+   "searches": {
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 26024
+    },
+    "4": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 349267
+    },
+    "5": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 3755429
+    },
+    "6": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 32212694
+    },
+    "7": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 213076913
+    },
+    "8": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 1048567599
+    },
+    "9": {
+     "exhausted": true,
+     "found": true,
+     "nodes": 440682651,
+     "witness_t": [
+      -31,
+      -27,
+      -1,
+      1,
+      2,
+      3,
+      5,
+      9,
+      18
+     ]
+    }
+   }
+  },
+  "n32": {
+   "forbidden": 7116,
+   "n": 32,
+   "points": 65,
+   "s": 10,
+   "s_exact": true,
+   "searches": {
+    "10": {
+     "exhausted": false,
+     "found": true,
+     "nodes": null,
+     "source": "randomized greedy (minmax_parabola.py), verified",
+     "witness_t": [
+      -27,
+      -12,
+      -8,
+      -7,
+      -6,
+      -4,
+      0,
+      6,
+      30,
+      32
+     ]
+    },
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 28215
+    },
+    "4": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 377485
+    },
+    "5": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 3908314
+    },
+    "6": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 30868942
+    },
+    "7": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 178273620
+    },
+    "8": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 722632851
+    },
+    "9": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 2005598649
+    }
+   }
   }
  }
 }
