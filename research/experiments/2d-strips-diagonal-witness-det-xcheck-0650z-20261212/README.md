@@ -42,10 +42,10 @@ the verifier reads the JSON records directly.
    10626 quads scanned, ZERO forbidden quads. FINALDIAGDET_OK=10
    BAD=0 (output/run1.log == output/run2.log).
 3. Positive controls for the predicate itself (K2161 lesson: no
-   negative claim without an explicit positive control on the same
-   predicate): 2 concyclic families + 2 collinear families detected,
-   2 generic quads and a 3-collinear-plus-1-off quad rejected.
-   CONTROLS_OK=8 BAD=0 (output/controls.log).
+   negative claim without an explicit positive control on the same predicate):
+   2 concyclic families + 2 collinear families detected, 2 generic
+   quads and a 3-collinear-plus-1-off quad rejected. CONTROLS_OK=8
+   BAD=0 (output/controls.log).
 
 ## Result
 
