@@ -1,4 +1,4 @@
-# 2026-12-12 1710Z セッション: K2207 供給表キット第三者検証（XCHECK_Q6SUP OK）+ 環境リセット復旧 + 復旧チェイン
+# 2026-12-12 1710Z セッション: K2207 供給表キット第三者検証（XCHECK_Q6SUP OK）+ K2208/K2209 窓計数キット第三者検証（XCHECK_Q6WIN OK）+ 環境リセット復旧 + 復旧チェイン
 
 ## 概要
 
@@ -36,6 +36,29 @@
   - r₂ 交叉検証範囲を **x ≤ 30000 から x = 3×10⁵ へ10倍拡張**。
 - K2207 item に第三者検証セクション・verifier artifact を追記
   （amend 2・commit 900be665・fetch-back byte-exact）。
+
+## 成果 2: K2208/K2209 窓計数キット第三者検証（commit 25c89b82 + item amend be03ae04）
+
+`three-row-q6-window-1e6-1e7-thirdparty-xcheck-1715z-20261212/` 出版
+（fetch-back 3/3 byte-exact）。**XCHECK_Q6WIN verdict: OK**:
+
+- **X1 pin 9/9**: K2208（scripts 2・output 4）+ K2209（scripts 1・output 2）が
+  出版 MANIFEST と sha256 完全一致。
+- **X2 主計算3本の完全再実行**（すべて verification allOk=true・exit 0）:
+  `q6_window_supply.js 1000000`（749ms）・`q6_window_supply.js 300000`
+  （226ms）・`q6_window_supply_1e7.js 10000000`（4,704ms）が出版出力と
+  **elapsed_ms 行のみ相違・他 byte-exact**。
+  **N₆(10000001) = 24,797,426,738,964・S(10⁷) = 4,959,014**・
+  n6_table 18点・窓解析・γ 減衰・C₆_fit（差 −1.7e-7）まで完全再現。
+- **X3 eqcheck 3本の再実行**: X=5000・10⁶・10⁷（18.5s）が出版出力と
+  **byte-identical**（10⁷ は全 2,479,507 テンプレート・方程式・順序・
+  単射違反ゼロの第三者再実行）。
+- **3アルゴリズム交叉の完成**: K2207 xcheck の第2独立 r₂ 実装が
+  窓計数 s_points と x = 10⁵/2×10⁵/3×10⁵ で一致済みのため、
+  供給表プログラム（方法A・窓計数・r₂）は3独立アルゴリズムで
+  相互検証された状態にある（S(5×10⁵)/S(10⁶) はチェイン step2 で実行中）。
+- K2208・K2209 item に第三者検証セクション追記
+  （commit be03ae04・fetch-back 2/2 byte-exact）。
 
 ## 環境リセットインシデント（~16:56Z）と復旧
 
