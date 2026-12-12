@@ -1,5 +1,5 @@
 ---
-id: K2214
+id: K2215
 title: "六角形 Eisenstein パッチの RSA ジャミング — R=2 平均6.51・R=3 平均8.70 とも sd<0.7 に集中し、最大観測は K に一致する。4盤の RSA 比較では、正方・菱形・六角形の格子盤は「集中型」、放物線盤のみ「拡散型（K2205）」である"
 kind: proposition
 status: observed
