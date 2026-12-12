@@ -1,0 +1,91 @@
+---
+id: K2201
+title: "cap(8,8)=15 の完全確定（(8,8)@16 colprof5 UNSAT 完走 25,943,951n）——対角線列 a=1..8 は 1,3,5,7,9,11,14,15 となり K2160 連鎖下限 a+7 は a=8 でちょうど飽和"
+kind: theorem
+status: proved
+topics: [circle-4, collinear-4, 2d-grid, capacity, complete-enumeration, diagonal-law, explicit-witness, engine]
+aliases: [cap 8x8 15, cap 8 8 equals 15, a8 row, colprof5, profile search, diagonal series a8]
+relations:
+- type: extends
+  target: K2160
+  note: K2160 未解決①「cap(8,8) の上限: UNSAT@16 完走（=15 の確定）または SAT@16」を閉鎖（UNSAT@16 完走で =15）。対角線列の確定値は a=1..8 → 1,3,5,7,9,11,14,15。
+- type: uses
+  target: K2159
+  note: 補題S（列内ペア和の全局独立性・二等辺台形円衝突）のビットセット枝刈りが完走を可能にした。紙上界 cap(8,8) ≤ 18（実測15との差3）も K2159。
+- type: related
+  target: K2164
+  note: 完走に使った colprof5 は多ワードビットマスク健全エンジン（n=64 は maskWords=2・エイリアス領域なし）。(8,8)@16 は n=64 ちょうどで、旧 colprof4 の bitOf シフトエイリアス領域の境界でもある（v5 は n≤64 で v4 と mask 同一）。
+- type: related
+  target: K2199
+  note: a=8 行の他の盤面の上限は locus kill で cap(8,9) ≤ 19・cap(9,9) ≤ 20 等（第三者検証済み）。本項は対角 (8,8) の下限側の完全確定。
+artifacts:
+- path: research/experiments/2d-a8-row-1415z-20261212/README.md
+  role: proof
+  note: 主張・較正・実行記録・プロファイル8種全排除（出版時点の一次記録）
+- path: research/experiments/2d-a8-row-1415z-20261212/output/cp5_8x8_16.json
+  role: data
+  note: (8,8)@16 UNSAT 完走の生記録（nodes 25,943,951・ms 2,584,461・timeout なし）
+- path: research/experiments/2d-a8-row-1415z-20261212/scripts/verify_witness.py
+  role: code
+  note: 独立述語 witness 検証器（det[[x²+y²,x,y,1]]・Ptolemy と無関係）。(7,7)@14・(8,8)@15 両証人を再検証
+scope: >-
+  曲線4点ゲーム（q=4）の2D格子容量。cap(8,8)=15 は完全列挙
+  （UNSAT 完走 + 既存 SAT 証人 + 下方遺伝）。11×11 空盤の
+  game-theoretic 値とは無関係。
+---
+
+## 主結果: cap(8,8) = 15（完全確定）
+
+- 下限: 構成的証人 2通り（いずれも既出版・本キットの独立述語
+  verify_witness.py で再検証済み・WITNESS-OK）:
+  - ext88 証人 [0,1,5,9,10,21,22,23,27,29,32,43,44,48,60]
+    （K2160 §3・2d-strips-sumbound-a6 キット）
+  - k2_8x8_15 証人 [0,1,9,13,17,23,29,38,39,40,42,52,55,56,59]
+    （2d-cap2-diagonal キット・kmax=2 検索で発見）
+- 上限: **(8,8)@16 UNSAT 完走（colprof5・25,943,951 nodes・
+  sumPruned 1,272,889,750・checks 301,823,626,631・
+  2,584,461 ms・timeout なし・単回実行・2026-12-12 14:17:33Z–15:00:42Z）**。
+  下方遺伝（valid T点集合の部分集合も valid）で T≥16 を全部排除。
+- 補題S許容プロファイルは (3,3,3,3,1,1,1,1)・(3,3,3,3,2,1,1,0)・
+  (3,3,3,2,2,1,1,1)・(3,3,3,2,2,2,1,0)・(3,3,2,2,2,2,1,1)・
+  (3,3,2,2,2,2,2,0)・(3,2,2,2,2,2,2,1)・(2,2,2,2,2,2,2,2) の8種で、
+  すべて完全に排除された。
+
+## 対角線列の意味
+
+確定値 a=1..8: **1, 3, 5, 7, 9, 11, 14, 15**。
+
+- K2160 の構成連鎖下限 cap(a,a) ≥ a+7（a=8..17）は a=8 で
+  ちょうど飽和（cap(8,8) = 15 = 8+7）。連鎖の a=8 ステップは
+  タイト。
+- 対角増分: a=6→7 は +3（11→14）、a=7→8 は +1（14→15）。
+  a+7 連鎖の全称化（∀a≥8）は引き続き未証明（各 a の構成は
+  個別検証済み）。
+- cap(9,9) ∈ [16,20]（下限は (9,9)@16 構成証人・上限は K2199）。
+  a+7 予想なら 16（タイト）。
+
+## 較正と健全性
+
+- colprof5 は出版キット 2d-a7-cap79-16-1205z-20261212 と byte-exact
+  （sha256 894cb0ff…）。(7,7)@14 SAT 28,074n・(7,7)@15 UNSAT 686,004n
+  が出版値と nodes/sumPruned/checks 完全一致（本キット output/cal_*）。
+- n=64 は colprof5 の maskWords=2 健全領域（v4 の shift-count-mod-32
+  エイリアスは i≥64 で発火・i<64 は無影響）。
+- UNSAT は単回実行開示。再実行による決定性二重確認は次回候補。
+
+## エピステミック状態
+
+- cap(8,8)=15: 完全列挙（UNSAT 完走 + SAT 証人 + 下方遺伝）。
+- 11×11 空盤は UNKNOWN のまま。verdicts 不消費。WIN/LOSS 裁定は
+  chain owner 専限。check.py/build.py 未実行（repo checkout なし・
+  慣例開示）。
+- 有限計算の支持を無界命題の証明に昇格させない。
+
+## 未解決（次回候補）
+
+1. cap(8,9) ∈ [16,19]: (8,9)@17 colprof5 実行中（1415z セッション・
+   14400s 予算）。UNSAT 完走なら =16。下限16は (7,9)@16 埋め込み。
+2. cap(9,9) ∈ [16,20]: (9,9)@17 colprof5 が次の一歩（UNSAT なら
+   a+7 予想の a=9 が =16 でタイト確認）。
+3. (8,8)@16 の再実行（決定性二重確認）。
+4. 対角線連鎖 cap(a,a) ≥ a+7 の帰納構成の紙証明（K2160 未解決③）。

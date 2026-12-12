@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K2166
   note: 修正後の position 系列 3,5,7,9,12,13 に対し補題S紙下界 ⌈(3a+3)/2⌉ は 3,5,6,8,9,11（差 0,0,1,1,3,2）。パリティ境界定理（K2166）の a ≡ 3 mod 4 族は a=3,7 で 7,13 を下界として与え、position(3)=7 と一致。
+- type: related
+  target: K2201
+  note: 未解決① cap(8,8) の上限は K2201 で閉鎖（(8,8)@16 colprof5 UNSAT 完走 25,943,951n で cap(8,8)=15・2026-12-12 1415z セッション）。対角線列の確定値は a=1..8 → 1,3,5,7,9,11,14,15。
 artifacts:
 - path: research/experiments/2d-strips-sumbound-a6-20261212/README.md
   role: proof
@@ -172,7 +175,9 @@ colprof4（プロファイル+和刈り・bitOf修正）で:
 
 ## 未解決（次回候補・修正後）
 
-1. cap(8,8) の上限: UNSAT@16 完走（=15 の確定）または SAT@16。
+1. **解決（2026-12-12 1415z・K2201）**: (8,8)@16 colprof5 UNSAT 完走
+   25,943,951n（timeout なし）で **cap(8,8)=15**。下限は本項 §3 の構成証人
+   （2通り・独立述語で再検証済み）。
 2. a=7 行: cap(7,12) ∈ [18,20]（K2180 の SAT@18 証人で下限18・
    (7,12)@21 colfull5 UNSAT 964,973n 完走で上限20・@19/@20 完走待ち）・
    **position(7) ≥ 14（解決・2026-12-12 1215z amend）**: (7,13)@21 colfull6
