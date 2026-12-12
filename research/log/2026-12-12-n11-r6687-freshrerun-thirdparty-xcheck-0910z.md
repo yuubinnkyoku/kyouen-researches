@@ -97,8 +97,14 @@ byte-identical, only line-ending representation differed in transport):
 - **Class 20418 (the FW2 partner class, r6715==r8225 forward pin and
   r6832 OB-d target from the 19299 lane) sits at rank 12**: 59 rows,
   2 measured, 56 remaining keys. When its lane is staged, the pinned
-  values r6715 (`1 5041501 15000000` / third `1 5829819 15000000`) and
+  values r6715 (gate `2 9845678 15000000` / third `2 11644822 15000000
+  pair-identical`, raw-grounded in the 0700z value-pin kit) and
   r6832 (from the 0835z forward value-pin kit) must reproduce node-exactly.
+  Erratum (0925z): this line originally misstated the r6715 pin as
+  `1 5041501 15000000` / third `1 5829819 15000000` -- those are the
+  r6677==r860 OB2 WIN values, not r6715's. Caught by the 0920z block-pin
+  registry cross-check kit (C3 prose-vs-raw axis). No other r6715/r6832
+  statement in this log is affected.
 - Class-size distribution of the remaining 730: 56-66 rows for the 214
   smallest classes, up to 111 rows; 62-63-row classes are the most common
   (77 + 96).
