@@ -25,6 +25,12 @@ artifacts:
 - path: research/experiments/2d-pairsum-relaxation-20261212/output/mirror_verify_run1.txt
   role: data
   note: 検査記録 1 回目（run2 と byte-identical・300,923 検査 0 不一致）
+- path: research/experiments/2d-colfull8-mirror-slope-1555z-20261212/README.md
+  role: proof
+  note: 本補題の列満杯エンジン実装（colfull8）の設計・健全性・検証バッテリー14/14の全体記録
+- path: research/experiments/2d-colfull8-mirror-slope-1555z-20261212/scripts/colfull8.js
+  role: code
+  note: colfull8 エンジン（F-mask + slope collision・tree-preserving）
 scope: >-
   曲線4点ゲーム（q=4）の2D格子（一般に格子点 (x,z) 平面）における
   4点の共円性の特徴付け。全称命題（すべての相異なる列座標と z 値に
@@ -66,5 +72,10 @@ c₁, c₂, c₃ を相異なる実数（列座標）、y ≠ y′ とする。
 - 列満杯探索（colfull系）で 2+1+1 円の判定が列ごとのスカラー値
   u(c, z; s) = z(s−z) − c² の3点共線検査になる: ペア和 s ごとに
   「ミラー値」を引くと O(a) per チェックの枝刈りに組み込める。
+  **→ 2026-12-12 1555z に colfull8 として実装・検証済み（K2208・kit
+  `2d-colfull8-mirror-slope-1555z-20261212`）**: F-mask（Case A）と
+  slope collision（Case B）で [2,1,1] トリガーを完全置換、発火位置が
+  colfull6 と同一のため tree-preserving（バッテリー14/14 全フィールド
+  一致）、トリガー走査 3.72x 減・同一コンテナ速度 1.45〜2.39x。
 - K2171 の全配置分類が示すように、(5,9)@15 のような境界盤では
   2+1+1 円が支配的な幾何障害であり、本補題はその構造解析の代数基盤。
