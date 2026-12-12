@@ -108,3 +108,57 @@ The failed drafts were not published.
 3. 11th census edition (owner gathering) -> third-party verification.
 4. 20418 lane staging (rank 12) -> r6715/r6832 pin reproduction (values
    in the registry CSV) + the unmeasured r8248/r8252.
+
+## Addendum (post-publication, ~10:0xZ): [3/4] transcription defect + fix, independent verification, ecosystem developments
+
+1. **[3/4] transcription defect, caught and fixed (commit 8a4ab125,
+   09:40Z).** The fetch-back blob-SHA check of the [3/4] sources push
+   found one mismatch: the kit's copy of claim-0850z-20423.md carried a
+   63-hex third_impl.js sha256 (one "9" dropped from
+   `08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998`)
+   -- a transcription defect of this session's own inline push, not a
+   repo-side change. Fixed by re-pushing the byte-exact local copy
+   (blob b12d106c086e73efd9e63921346e7e10f8e59b05, == the repo log
+   file); all 13 spot-checked files (3 outputs, 1 log, 9 sources) then
+   matched. Lesson: inline-typed payloads are a defect class;
+   machine-generated payloads (payload2b/3a/3b pattern) are the
+   standard.
+
+2. **Kit independently verified (0950z session, commits 9a5f805e /
+   9e13902a / 63464a39).** A repo-only third-party session transported
+   the whole 52-file kit, rehashed all 51 MANIFEST entries (OK),
+   re-ran the published verifier byte-identically, and re-derived
+   every value with an independently authored segment/window parser:
+   **XCHECK0950Z_OK=156 BAD=0, two runs byte-identical**, including
+   re-confirmation of the r6715 erratum axis and of the 8a4ab125 fix.
+   The registry is now verified by two independent implementations.
+
+3. **Laneside follow-on dropped as redundant (disclosed).** This
+   session had started a third-party laneside xcheck (0920z kit
+   integrity axes + live discharge verification; r6869==r6723 was
+   independently verified live from the lane raws at ~09:47Z, OK).
+   Before publication, main moved: the 0900z third-party session
+   published `n11-20417-20423-laneside-xcheck-0900z-20261212`
+   (4a57a2aa/fa966ff4/18189874), a superset covering five discharges
+   (r6849, r6851, r6869, r6907, r6909), the claim-log obligation
+   omissions (r6851/r6869 absent from the 0840z claim, r6909 absent
+   from the 0850z claim -- confirmed factual from this session's own
+   transported copies), and the ~09:46Z driver-2 stall. The draft kit
+   was NOT published to avoid duplication; its r6869 result agrees
+   with the 0900z kit's.
+
+4. **Lane mortality observed (third-party, read-only).** Both lane
+   logs stalled simultaneously at ~09:46Z (20417 last progress
+   r6870 pp4 09:46:21Z; 20423 last progress r6912 pp4 09:46:20Z; no
+   progress for >13 min at 09:59Z), consistent with a container reset
+   of the owner session's container (same class as ~09:09Z, Addenda 1
+   b56f171b). Relaunch 3 is the owner's duty; this session did NOT
+   relaunch (duplicate-driver risk, 19299 incident precedent) and did
+   NOT touch the lanes read-write.
+
+5. **Registry prose-tier upgrades observed (not yet re-published).**
+   With the 0900z kit's r6851==r1995 and r6909==r1994 discharges, four
+   of the nine prose-tier registry rows (r842, r835, r1994, r1995) are
+   now raw-confirmed on the lane side. A registry edition 2 should
+   wait for lane completion (r912/r914, mutual r6896==r6951 still
+   pending the relaunched lanes).
