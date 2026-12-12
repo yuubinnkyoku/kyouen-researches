@@ -1,0 +1,280 @@
+== X3-geo2: template equation from first principles (random circles) ==
+PASS X3-geo2 template equation 2g1^2=g0^2+g2^2+8 (random circles) :: 159577/159577 circles
+PASS X3-geo2 parity u=g_c mod 2 (integer cases) :: 46 integer cases
+== X3-par: template parity uniformity (enumerated templates) ==
+PASS X3-par uniform parity of all enumerated templates (m<=2000)
+== X3-prob: atom probability constants from combinatorics ==
+PASS X3-prob p220=36/(m^2(m-1)^2), p211=54/(m^3(m-1)) via C(n,k)
+== X3-lim: elementary limit, exact rational identities ==
+PASS X3-lim 36N220/(m(m-1)^2) = 18 + 9/m + O(1/m^2) exact (m=4..399)
+== X3-qp: quasipolynomial == closed form (m=4..2000) ==
+PASS X3-qp N220 quasipolynomial == 3*sum f(sigma)^2 (m=4..2000)
+== X3-A: brute force (independent predicate) m=4..14 vs published partA ==
+PASS A m=4 bruteN220 :: 24 vs 24
+PASS A m=4 bruteN211 :: 30 vs 30
+PASS A m=4 bruteOther==0 both
+PASS A m=4 templateN211 :: 30 vs 30
+PASS A m=4 closedN220 :: 24 vs 24
+PASS A m=4 quasi==closed
+PASS A m=4 n220Match/n211Match flags
+PASS A m=5 bruteN220 :: 48 vs 48
+PASS A m=5 bruteN211 :: 55 vs 55
+PASS A m=5 bruteOther==0 both
+PASS A m=5 templateN211 :: 55 vs 55
+PASS A m=5 closedN220 :: 48 vs 48
+PASS A m=5 quasi==closed
+PASS A m=5 n220Match/n211Match flags
+PASS A m=6 bruteN220 :: 87 vs 87
+PASS A m=6 bruteN211 :: 80 vs 80
+PASS A m=6 bruteOther==0 both
+PASS A m=6 templateN211 :: 80 vs 80
+PASS A m=6 closedN220 :: 87 vs 87
+PASS A m=6 quasi==closed
+PASS A m=6 n220Match/n211Match flags
+PASS A m=7 bruteN220 :: 141 vs 141
+PASS A m=7 bruteN211 :: 109 vs 109
+PASS A m=7 bruteOther==0 both
+PASS A m=7 templateN211 :: 109 vs 109
+PASS A m=7 closedN220 :: 141 vs 141
+PASS A m=7 quasi==closed
+PASS A m=7 n220Match/n211Match flags
+PASS A m=7 atomsMatchK1671 flag
+PASS A m=8 bruteN220 :: 216 vs 216
+PASS A m=8 bruteN211 :: 142 vs 142
+PASS A m=8 bruteOther==0 both
+PASS A m=8 templateN211 :: 142 vs 142
+PASS A m=8 closedN220 :: 216 vs 216
+PASS A m=8 quasi==closed
+PASS A m=8 n220Match/n211Match flags
+PASS A m=9 bruteN220 :: 312 vs 312
+PASS A m=9 bruteN211 :: 191 vs 191
+PASS A m=9 bruteOther==0 both
+PASS A m=9 templateN211 :: 191 vs 191
+PASS A m=9 closedN220 :: 312 vs 312
+PASS A m=9 quasi==closed
+PASS A m=9 n220Match/n211Match flags
+PASS A m=10 bruteN220 :: 435 vs 435
+PASS A m=10 bruteN211 :: 252 vs 252
+PASS A m=10 bruteOther==0 both
+PASS A m=10 templateN211 :: 252 vs 252
+PASS A m=10 closedN220 :: 435 vs 435
+PASS A m=10 quasi==closed
+PASS A m=10 n220Match/n211Match flags
+PASS A m=10 atomsMatchK1671 flag
+PASS A m=11 bruteN220 :: 585 vs 585
+PASS A m=11 bruteN211 :: 313 vs 313
+PASS A m=11 bruteOther==0 both
+PASS A m=11 templateN211 :: 313 vs 313
+PASS A m=11 closedN220 :: 585 vs 585
+PASS A m=11 quasi==closed
+PASS A m=11 n220Match/n211Match flags
+PASS A m=12 bruteN220 :: 768 vs 768
+PASS A m=12 bruteN211 :: 378 vs 378
+PASS A m=12 bruteOther==0 both
+PASS A m=12 templateN211 :: 378 vs 378
+PASS A m=12 closedN220 :: 768 vs 768
+PASS A m=12 quasi==closed
+PASS A m=12 n220Match/n211Match flags
+PASS A m=13 bruteN220 :: 984 vs 984
+PASS A m=13 bruteN211 :: 443 vs 443
+PASS A m=13 bruteOther==0 both
+PASS A m=13 templateN211 :: 443 vs 443
+PASS A m=13 closedN220 :: 984 vs 984
+PASS A m=13 quasi==closed
+PASS A m=13 n220Match/n211Match flags
+PASS A m=13 atomsMatchK1671 flag
+PASS A m=14 bruteN220 :: 1239 vs 1239
+PASS A m=14 bruteN211 :: 520 vs 520
+PASS A m=14 bruteOther==0 both
+PASS A m=14 templateN211 :: 520 vs 520
+PASS A m=14 closedN220 :: 1239 vs 1239
+PASS A m=14 quasi==closed
+PASS A m=14 n220Match/n211Match flags
+== X3-B: exact delta1 m=7..23 vs published partB ==
+PASS B m=7 n220/n211
+PASS B m=7 delta1Num string :: 1968/343 vs 1968/343
+PASS B m=7 delta1 float
+PASS B m=7 delta1m
+PASS B m=7 d220/d211
+PASS B m=7 delta1MatchK1671 flag
+PASS B m=8 n220/n211
+PASS B m=8 delta1Num string :: 28971/6272 vs 28971/6272
+PASS B m=8 delta1 float
+PASS B m=8 delta1m
+PASS B m=8 d220/d211
+PASS B m=9 n220/n211
+PASS B m=9 delta1Num string :: 425/108 vs 425/108
+PASS B m=9 delta1 float
+PASS B m=9 delta1m
+PASS B m=9 d220/d211
+PASS B m=10 n220/n211
+PASS B m=10 delta1Num string :: 1292/375 vs 1292/375
+PASS B m=10 delta1 float
+PASS B m=10 delta1m
+PASS B m=10 d220/d211
+PASS B m=10 delta1MatchK1671 flag
+PASS B m=11 n220/n211
+PASS B m=11 delta1Num string :: 20034/6655 vs 20034/6655
+PASS B m=11 delta1 float
+PASS B m=11 delta1m
+PASS B m=11 d220/d211
+PASS B m=12 n220/n211
+PASS B m=12 delta1Num string :: 5151/1936 vs 5151/1936
+PASS B m=12 delta1 float
+PASS B m=12 delta1m
+PASS B m=12 d220/d211
+PASS B m=13 n220/n211
+PASS B m=13 delta1Num string :: 10383/4394 vs 10383/4394
+PASS B m=13 delta1 float
+PASS B m=13 delta1m
+PASS B m=13 d220/d211
+PASS B m=13 delta1MatchK1671 flag
+PASS B m=14 n220/n211
+PASS B m=14 delta1Num string :: 123687/57967 vs 123687/57967
+PASS B m=14 delta1 float
+PASS B m=14 delta1m
+PASS B m=14 d220/d211
+PASS B m=15 n220/n211
+PASS B m=15 delta1Num string :: 1696/875 vs 1696/875
+PASS B m=15 delta1 float
+PASS B m=15 delta1m
+PASS B m=15 d220/d211
+PASS B m=16 n220/n211
+PASS B m=16 delta1Num string :: 45477/25600 vs 45477/25600
+PASS B m=16 delta1 float
+PASS B m=16 delta1m
+PASS B m=16 d220/d211
+PASS B m=16 delta1MatchK1671 flag
+PASS B m=17 n220/n211
+PASS B m=17 delta1Num string :: 64287/39304 vs 64287/39304
+PASS B m=17 delta1 float
+PASS B m=17 delta1m
+PASS B m=17 d220/d211
+PASS B m=18 n220/n211
+PASS B m=18 delta1Num string :: 3949/2601 vs 3949/2601
+PASS B m=18 delta1 float
+PASS B m=18 delta1m
+PASS B m=18 d220/d211
+PASS B m=18 delta1MatchK1671 flag
+PASS B m=19 n220/n211
+PASS B m=19 delta1Num string :: 9722/6859 vs 9722/6859
+PASS B m=19 delta1 float
+PASS B m=19 delta1m
+PASS B m=19 d220/d211
+PASS B m=20 n220/n211
+PASS B m=20 delta1Num string :: 191889/144400 vs 191889/144400
+PASS B m=20 delta1 float
+PASS B m=20 delta1m
+PASS B m=20 d220/d211
+PASS B m=20 delta1MatchK1671 flag
+PASS B m=21 n220/n211
+PASS B m=21 delta1Num string :: 4279/3430 vs 4279/3430
+PASS B m=21 delta1 float
+PASS B m=21 delta1m
+PASS B m=21 d220/d211
+PASS B m=21 delta1MatchK1671 flag
+PASS B m=22 n220/n211
+PASS B m=22 delta1Num string :: 76863/65219 vs 76863/65219
+PASS B m=22 delta1 float
+PASS B m=22 delta1m
+PASS B m=22 d220/d211
+PASS B m=23 n220/n211
+PASS B m=23 delta1Num string :: 149148/133837 vs 149148/133837
+PASS B m=23 delta1 float
+PASS B m=23 delta1m
+PASS B m=23 d220/d211
+PASS B m=23 delta1MatchK1671 flag
+== X3-C: Bonferroni sandwich from published F ==
+PASS C m=5 delta recompute
+PASS C m=5 deltam recompute
+PASS C m=6 delta recompute
+PASS C m=6 deltam recompute
+PASS C m=7 delta recompute
+PASS C m=7 deltam recompute
+PASS C m=7 sandwich
+PASS C m=8 delta recompute
+PASS C m=8 deltam recompute
+PASS C m=9 delta recompute
+PASS C m=9 deltam recompute
+PASS C m=10 delta recompute
+PASS C m=10 deltam recompute
+PASS C m=10 sandwich
+PASS C m=11 delta recompute
+PASS C m=11 deltam recompute
+PASS C m=12 delta recompute
+PASS C m=12 deltam recompute
+PASS C m=13 delta recompute
+PASS C m=13 deltam recompute
+PASS C m=13 sandwich
+PASS C m=14 delta recompute
+PASS C m=14 deltam recompute
+PASS C m=15 delta recompute
+PASS C m=15 deltam recompute
+PASS C m=16 delta recompute
+PASS C m=16 deltam recompute
+PASS C m=16 sandwich
+PASS C m=17 delta recompute
+PASS C m=17 deltam recompute
+PASS C m=18 delta recompute
+PASS C m=18 deltam recompute
+PASS C m=18 sandwich
+PASS C m=19 delta recompute
+PASS C m=19 deltam recompute
+PASS C m=20 delta recompute
+PASS C m=20 deltam recompute
+PASS C m=20 sandwich
+PASS C m=21 delta recompute
+PASS C m=21 deltam recompute
+PASS C m=21 sandwich
+PASS C m=22 delta recompute
+PASS C m=22 deltam recompute
+PASS C m=23 delta recompute
+PASS C m=23 deltam recompute
+PASS C m=23 sandwich
+PASS C delta*m monotone increasing m=5..23
+PASS C increments non-increasing (README claim)
+PASS C README endpoints 6.99/15.80 :: 6.9896/15.7979
+== X3-D: extended series m=24..2000 ==
+PASS D m=24 n220/n211/nTemplates
+PASS D m=24 delta1m :: 25.347235349716446 vs 25.34723534971645
+PASS D m=24 minus18
+PASS D m=24 n211_over_m2
+PASS D m=30 n220/n211/nTemplates
+PASS D m=30 delta1m :: 23.87900118906064 vs 23.879001189060645
+PASS D m=30 minus18
+PASS D m=30 n211_over_m2
+PASS D m=40 n220/n211/nTemplates
+PASS D m=40 delta1m :: 22.449097633136095 vs 22.449097633136095
+PASS D m=40 minus18
+PASS D m=40 n211_over_m2
+PASS D m=60 n220/n211/nTemplates
+PASS D m=60 delta1m :: 21.02351910370583 vs 21.023519103705834
+PASS D m=60 minus18
+PASS D m=60 n211_over_m2
+PASS D m=100 n220/n211/nTemplates
+PASS D m=100 delta1m :: 19.829845730027547 vs 19.82984573002755
+PASS D m=100 minus18
+PASS D m=100 n211_over_m2
+PASS D m=200 n220/n211/nTemplates
+PASS D m=200 delta1m :: 18.93116873563799 vs 18.93116873563799
+PASS D m=200 minus18
+PASS D m=200 n211_over_m2
+PASS D m=500 n220/n211/nTemplates
+PASS D m=500 delta1m :: 18.375708048529926 vs 18.375708048529926
+PASS D m=500 minus18
+PASS D m=500 n211_over_m2
+PASS D m=1000 n220/n211/nTemplates
+PASS D m=1000 delta1m :: 18.188894333360388 vs 18.188894333360388
+PASS D m=1000 minus18
+PASS D m=1000 n211_over_m2
+PASS D m=2000 n220/n211/nTemplates
+PASS D m=2000 delta1m :: 18.094606900326852 vs 18.094606900326852
+PASS D m=2000 minus18
+PASS D m=2000 n211_over_m2
+PASS D README endpoints 25.35/18.0946 :: 25.3472/18.0946
+FAIL D README prophecy (9+54*N211/m^2)/m vs minus18 at m=2000 (4 digits) :: 0.0946 vs 0.0946
+PASS D README N211/m^2 endpoints 2.94/3.3353
+PASS D delta1m strictly decreasing toward 18
+
+TOTAL FAILURES: 1
+  FAILED: D README prophecy (9+54*N211/m^2)/m vs minus18 at m=2000 (4 digits)

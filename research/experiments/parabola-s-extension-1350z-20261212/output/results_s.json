@@ -249,8 +249,8 @@
   "n29": {
    "n": 29,
    "points": 59,
-   "s": null,
-   "s_lower_bound": 7,
+   "s": 9,
+   "s_exact": true,
    "searches": {
     "6": {
      "complete_nonexistence": true,
@@ -258,6 +258,62 @@
      "found": false,
      "nodes": 21385473,
      "pigeonhole_redundant": true
+    },
+    "8": {
+     "complete_nonexistence": true,
+     "exhausted": true,
+     "found": false,
+     "nodes": 582361180,
+     "pigeonhole_feasible": true
+    },
+    "9": {
+     "exhausted": true,
+     "found": true,
+     "nodes": 79667371,
+     "witness_t": [
+      -29,
+      -28,
+      -9,
+      0,
+      2,
+      4,
+      8,
+      9,
+      14
+     ],
+     "witness_verified": true
+    }
+   }
+  },
+  "n30": {
+   "n": 30,
+   "points": 61,
+   "s": 9,
+   "s_exact": true,
+   "searches": {
+    "8": {
+     "complete_nonexistence": true,
+     "exhausted": true,
+     "found": false,
+     "nodes": 785597537,
+     "pigeonhole_feasible": true
+    },
+    "9": {
+     "exhausted": true,
+     "found": true,
+     "nodes": 106302264,
+     "witness_t": [
+      -30,
+      -29,
+      -3,
+      0,
+      2,
+      3,
+      4,
+      11,
+      20
+     ],
+     "witness_verified": true
     }
    }
   }

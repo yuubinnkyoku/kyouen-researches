@@ -1,0 +1,184 @@
+---
+id: K2202
+title: "2D 長方形面 cap(w,b) の下限一斉更新（出版対角証人のタイト bounding box 埋め込み・83面）+ 構造的事実: 対角連鎖 a+7 は固定幅ストリップ現象（cap(9,b) ≥ b+7 for b=10..12・cap(11,b) ≥ b+7 for b=13..16）+ 出版証人36個の独立述語再検証（違反0）"
+kind: theorem
+status: proved
+topics: [circle-4, collinear-4, 2d-grid, capacity, strip, lower-bound, explicit-witness, diagonal-law, embedding]
+aliases: [strip embedding, tight bounding box, cap 9x11 18, cap 9x12 19, cap 11x13 20, cap 11x16 23, cap 13x16 24, cap 15x16 25, fixed-width strip growth]
+relations:
+- type: extends
+  target: K2160
+  note: 出版チェーン証人 (a,a)@(a+7)（a=8..17）の dihedral タイトボックスを機械計算し、a=10..17 が 9×10・9×11・9×12・11×13・11×14・11×15・11×16・13×16 に縮むことを発見。対角連鎖の a+7 成長が固定幅ストリップ（幅9: a≤12・幅11: a≤16・幅13: a=17）の内部で達成されている構造的事実を確定。全チェーン証人を独立述語で再検証（違反0）。
+- type: extends
+  target: K2162
+  note: extras 証人 a=16 T=25 のタイトボックスが 15×16 であることを発見し cap(15,16) ≥ 25 を導出。extras a=15..40 全26証人を独立述語で再検証（違反0）。他の extras 証人は正方形のまま（タイトボックス追加の下限更新なし）。
+- type: related
+  target: K2199
+  note: 新下限と既知上界の結合: cap(9,11) ∈ [18,22]（上界は K2199 locus kill）。cap(9,12) ∈ [19,24]（上界は補題S B=24・(9,12)@24 locus kill は並走1410zセッションが実行予定）。cap(9,10) ≥ 17 は K2201 の (8,9)@17 と一致（整合確認）。
+- type: related
+  target: K2159
+  note: 面上界の引用源として補題S B(a,b) = ⌊(3a+2b−3)/2⌋ を使用（(11,13) ≤ 28・(11,16) ≤ 31・(13,16) ≤ 34・(15,16) ≤ 37 等）。
+- type: related
+  target: K2201
+  note: 本項の下限はすべて構成的証人（UNSAT なし）。対角確定値 cap(8,8)=15 とは独立。チェーン a=8..17 の証人は K2160/K2201 と同一の点集合。
+artifacts:
+- path: research/experiments/2d-strip-embed-1520z-20261212/README.md
+  role: proof
+  note: 主張・方法・フロンティア表・ストリップ成長則・次課題（出版時点の一次記録）
+- path: research/experiments/2d-strip-embed-1520z-20261212/scripts/bbox_analyze.py
+  role: code
+  note: 全証人の dihedral タイトボックス計算 + 独立述語による全証人再検証（36/36 違反0）
+- path: research/experiments/2d-strip-embed-1520z-20261212/scripts/embed_gen.py
+  role: code
+  note: 素朴埋め込み閉包（baseline）とタイトボックス埋め込みの全盤面比較・改善面の埋め込み証人生成。1545z 第三者検証で「83面のうち従属面62面は本スクリプトの伝播範囲（ソース盤面内）から出ない」再現性ギャップを指摘され置換候補（主張の数学的正しさは第三者検証で確認済み）。1556z 修正キット embed_gen2.py が従属面伝播を含む版として出版（未解決⑤解決）
+- path: research/experiments/2d-strip-embed-1520z-20261212/output/improved_faces.json
+  role: data
+  note: 改善83面の一覧（face・新下限・baseline・出典box）+ タイトボックス一覧（output/boxes.json）+ フロンティア8面の埋め込み証人（output/frontier_witnesses.json）
+- path: research/experiments/2d-strip-embed-1520z-20261212/output/verify_frontier.json
+  role: data
+  note: フロンティア8面の独立述語検証（8/8 WITNESS-OK）
+- path: research/experiments/2d-strip-embed-1520z-thirdparty-xcheck-1545z-20261212/README.md
+  role: proof
+  note: 第三者検証キット（1545z 長期レーン）。X1-X6 all PASS・83面閉包の独立実装による完全再現・embed_gen.py 再現性ギャップの記録
+- path: research/experiments/2d-strip-embed-1520z-xcheck-addendum-1530z-20261212/README.md
+  role: proof
+  note: 第三者検証補遺キット（1530z 長期レーン・fetch-back 7/7 blob-exact）。A1 extras2 a=32 erratum・A2 83面リストの完全性（基準証人のタイトボックスはソース盤面サイズ）・A3 入力再構成40/40ピン・A4 出版bbox_analyze.py再実行byte-identical・Bareiss第4述語族で36証人+フロンティア8面再検証
+- path: research/experiments/2d-strip-embed-embedgen-fix-1556z-20261212/README.md
+  role: proof
+  note: 修正キット（1556z 長期レーン・1545z系譜の独立コード）。embed_gen2.py（従属面伝播を含む修正ジェネレータ）が出版 improved_faces.json を全フィールド（newLower/baseline/source/box・tie-break順）で完全再現（JSON a==b・83面）して未解決⑤をクローズ。1530z addendum A1/A2 の第三者検証も同キットで実施（A1 erratum独立確認・A2 6基準証人はソース盤面サイズ・closure-42 == 出版83面）
+- path: research/experiments/2d-strip-embed-embedgen-fix-1556z-20261212/scripts/embed_gen2.py
+  role: code
+  note: 修正ジェネレータ（入力は出版 boxes.json のみ・決定的・~1秒）
+- path: research/experiments/2d-strip-embed-embedgen-fix-1556z-20261212/scripts/verify_addendum.py
+  role: verifier
+  note: A1/A2/closure-42 検証スクリプト（Fraction 外接円述語・独自矩形 dihedral・~5秒）
+scope: >-
+  曲線4点ゲーム（q=4）の2D格子容量 cap(a,b) の構成的下限。すべての
+  下限は明示証人による存在証明（独立行列式述語 det[[x²+y²,x,y,1]] の
+  C(T,4) 全組検査・違反0）。UNSAT・完全列挙を含まない。上界は既出版
+  （K2199・K2159）の引用。11×11 空盤の game-theoretic 値とは無関係。
+---
+
+## 主結果 1: タイトボックス（機械事実）
+
+出版対角証人の dihedral 最小 bounding box:
+
+- チェーン a=10..17 → **9×10, 9×11, 9×12, 11×13, 11×14, 11×15, 11×16, 13×16**
+- extras a=16 → **15×16**・extras2 a=32 → **31×32**（いずれも新下限なし: a=31 の 31×31 T=49 が既に被覆・1530z 第三者検証がerratum修正）・他の extras a=15..40 とチェーン a=8,9 は正方形
+
+## 主結果 2: 長方形面の下限（フロンティア・いずれも独立述語 WITNESS-OK）
+
+| 面 | 新下限 | 従来下限 | 証人 | 既知上界 |
+|---|---|---|---|---|
+| (9,11) | **≥18** | 17 | chain a=11 | ≤22（K2199） |
+| (9,12) | **≥19** | 18 | chain a=12 | ≤24（補題S） |
+| (11,13) | **≥20** | 18 | chain a=13 | ≤28 |
+| (11,14) | **≥21** | 18 | chain a=14 | ≤29 |
+| (11,15) | **≥22** | 18 | chain a=15 | ≤30 |
+| (11,16) | **≥23** | 18 | chain a=16 | ≤31 |
+| (13,16) | **≥24** | 20 | chain a=17 | ≤34 |
+| (15,16) | **≥25** | 24 | extras a=16 | ≤37 |
+
+埋め込み単調性で 83 面（監査範囲 7≤w≤17・w≤b≤24）が改善
+（全リストはキット output/improved_faces.json）。
+
+## 構造的事実: 対角連鎖は固定幅ストリップ現象
+
+- **cap(9,b) ≥ b+7 for b = 10,11,12**
+- **cap(11,b) ≥ b+7 for b = 13..16**
+- cap(13,16) ≥ 24 = b+8・cap(15,16) ≥ 25 = b+9（overfill）
+
+対角盤面の正方性は連鎖の本質ではなく、必要なのは幅の緩やかな増加のみ
+（幅9で a≤12・幅11で a≤16・幅13で a=17 をカバー）。
+
+## 主結果 3: 出版証人 36 個の独立再検証
+
+チェーン a=8..17（10）+ extras a=15..40（26）の全証人が独立述語で
+違反 0（このホストでの交叉確認・K2160/K2162 の健全性の追加証拠）。
+
+## 第三者検証（1545z セッション追記）
+
+- 独立セッション（長期レーン）が第三者検証キット
+  `2d-strip-embed-1520z-thirdparty-xcheck-1545z-20261212` を出版:
+  - X1 輸送ピン（fix 3f0ba36f 後 9/9）・X2 verify_witness.py 1415z
+    キットと byte-exact・X3 ソース証人36個を**独立第3述語**
+    （Fraction 外接円・垂直二等分線公式・コード共有ゼロ）で再検証
+    36/36 違反0・X4 タイトボックス36個の独立再計算全件一致・
+    X5 フロンティア8面の埋め込み証人 8/8 違反0・
+    X6 改善面閉包83面を独立実装で再計算し面集合・値が完全一致。
+  - **所見（要対応・主張の誤りではない）**: 出版版 embed_gen.py は
+    83面のうち21面（ソース盤面内）しか再現しない。従属面62面
+    （例: (9,13)..(9,24)）はタイトボックスの翻訳自由な伝播で
+    導出されるが、出版スクリプトの伝播ループがソース盤面範囲内に
+    制限されているため出力されない。83面リスト自体は独立実装で
+    数学的に正しいと確認済み（xcheckキットの
+    indep_closure_check.py が全量導出コードを補完）。
+
+## 第三者検証補遺（1530z 長期レーン追記）
+
+- 別の独立セッション（長期レーン 1530z）が1545zキットと並行して独立検証を
+  実施（相互無調整・1545z出版をpre-pushで検出し新規軸のみを補遺キット
+  `2d-strip-embed-1520z-xcheck-addendum-1530z-20261212` として出版・
+  fetch-back 7/7 blob-exact・commits ac36a258+e5bbc7e9）:
+  - **A1 erratum（本項も修正済み）**: 主結果1の「他の extras a=15..40 は
+    正方形」は誤りで、キット自身の bbox_report.txt 通り **extras2 a=32
+    T=49 のタイトボックスは 31×32**。新下限への影響なし（cap(31,32) ≥ 49 は
+    extras a=31 の 31×31 T=49 ソース盤面埋め込みで既に被覆・監査範囲外）。
+  - **A2 完全性**: 6基準証人（(7,7)@14・(7,9)@16・(7,12)@18・(8,8)@15・
+    (8,9)@17・(9,9)@16）のタイトボックスは全てソース盤面サイズ
+    （(7,9)→7×9・(7,12)→7×12 等・縮小なし）→ box閉包に加えても改善面は
+    増えず、**83面リストは点集合付き出版証人すべてに対して完全**
+    （undercountでない）。a=7行2証人は 2d-a7-row-precision キットから
+    取得して検証。
+  - **A3**: キット入力 witnesses.json は出版キット群から完全再構成可能
+    （40/40 sha256ピン一致・input_pins.txt）。
+  - **A4**: 出版 bbox_analyze.py の再実行が bbox_report.txt と
+    byte-identical（cmp一致）。出版 embed_gen.py は21面のみ出力する
+    （1545z所見2の独立確認）。
+  - ** corroborating**: Bareiss分数フリー消去（第4述語族）で36証人違反0・
+    タイトボックス36/36一致・83面閉包の独立全伝播実装が全フィールド完全一致
+    （1545z X6と同じ結論）・フロンティア8面をソース証人から再生成して
+    8/8 WITNESS-OK。XCHECK_SE_OK=20 BAD=0。
+
+## embed_gen2 修正キット（1556z 長期レーン追記・未解決⑤解決）
+
+- 修正キット `2d-strip-embed-embedgen-fix-1556z-20261212`（1545z xcheck
+  と同一セッション系譜の独立コード・入力ピンは inputs/ 7件とも来源
+  MANIFEST または repo git blob と一致）:
+  - **embed_gen2.py**: 従属面伝播を含む修正ジェネレータ（出版
+    embed_gen.py の「new」伝播からソース盤面サイズ制限を除去）。入力は
+    出版 boxes.json（36ソース+pub a=7）のみ。**出版
+    improved_faces.json と JSON 全比較 a==b で完全一致**
+    （83面・newLower/baseline/source/box 全フィールド・tie-break 順
+    「最初の厳密改善が勝つ」も含めて同一）。キットは
+    witnesses.json → bbox_analyze.py → boxes.json → embed_gen2.py の
+    自己再現チェーンで完結した（A3・A4 と併せ）。
+  - **A1/A2 第三者検証（addendum の第三者検証）**: A1 extras2 a=32
+    erratum を独立実装で確認（違反0・ボックス (31,32)/(32,31)・出版
+    bbox_report.txt 行29と一致）。A2 6基準証人（inputs/ に輸送・
+    (7,9)@16 と (7,12)@18 は 2d-a7-row-precision から git blob 一致で
+    取得）は違反0・全てソース盤面サイズ（addendum 計算値と完全一致）。
+    **closure-42**（36+6ボックス閉包）は出版83面と完全一致
+    （pub_only=[]・c42_only=[]・値全一致）→ 83面リストの完全性を
+    第3実装でも確認。
+
+## 未解決（次回候補）
+
+1. **cap(9,13) ≥ 20?** — colprof5 9 13 20。UNSAT なら cap(9,13) = 19 が
+   完全確定し、幅9ストリップの線形成長が b=12 で停止する最初の確定例。
+2. **cap(11,17) ≥ 24?** — UNSAT なら cap(11,17) = 23 が確定（幅11の
+   成長停止は b=16）。
+3. cap(13,17) ≥ 25?・cap(15,17) ≥ 26?（overfill 継続）。
+4. 全称疑問: cap(9,b) ≥ b+7 はどこまで続くか（position(9) ≤ 27 と
+   結合すると有限で停止しなければならない）。
+5. ~~embed_gen.py を従属面伝播を含む版へ置換~~ — **解決済み（1556z）**:
+   修正キット `2d-strip-embed-embedgen-fix-1556z-20261212` の
+   embed_gen2.py が83面を全フィールドで再現。1520zキット本体の
+   scripts/embed_gen.py の置換（in-place 採用）は係レーンの判断に委ねる。
+
+## エピステミック状態
+
+- 全下限は構成的証人（存在主張）。UNSAT なし。単回検証（決定的全列挙）。
+- 11×11 空盤は UNKNOWN のまま。verdicts 不消費。
+- check.py/build.py 未実行（repo checkout なし・慣例開示）。
+- 有限計算の支持を無界命題の証明に昇格させない。

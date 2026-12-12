@@ -34,8 +34,11 @@ artifacts:
 - path: research/experiments/maker-breaker-20261212/output/results.json
   role: data
   note: "n=3,4 の全セルと n=5,b=1 の上限セルを含む全結果（時間情報なしで byte 安定）。sha256 は experiment README に記載"
+- path: research/experiments/maker-breaker-20261212-thirdparty-xcheck-1500z-20261212/README.md
+  role: verifier
+  note: "1500z 第三者検証キット（別セッション・Go ツールチェーンなし）。出版5ファイルの git blob SHA がすべて byte-exact、出版 brute.py の再実行で n<=4 の36セル中33セルが勝敗・状態数・辺数まで一致、残り3セルは fill bound（k+b(k-1)>n^2）の証明で breaker、独立第三実装（Bareiss+frozenset・brute.py と無共有）で21セル一致、quads のソート済みリストは SHA-256 まで一致、K_3=5/K_4=7 の安全集合 census 再現、(5,4,1) は D4 6軌道の初手固定 subgame が全て maker で first_moves_winning=全25点も確認、README vs results.json 57項目一致（XCHECK1500Z OK=10 BAD=0）"
 scope: "正方盤 n=3（全 k=1..5、b=1..3）と n=4（全 k=1..7、b=1..3）の完全な勝敗表、および n=5,b=1 の k=4（Maker勝ち、19,882,646状態で完走）と k=5..9（40,000,001状態の上限で未決着、status=limit）。臨界目標値 k*(n,b) は Maker勝ちとなる最大の k であり、k についての単調性（0違反を確認）により表は一意に決まる。n=5 の k≥5 は上限未満の状態数では判定できなかったため未決着として残す。"
-evidence: "結果（k*）: n=3 は b=1→5、b=2→3、b=3→3。n=4 は b=1→6、b=2→5、b=3→4。n=5,b=1 は k=4 が Maker勝ち（19,882,646状態）、k=5..9 は全て40M状態上限で limit。検証：Go（retrograde）と Python（独立 minimax）が27セル（n=3全セル＋n=4 の k≤4 全b）で勝敗・状態数・辺数まで一致。禁止四点数は n=3,4,5 で 14,194,826 と両実装（Bareiss と Laplace/Sarrus）の SHA-256 ハッシュで一致。安全集合 census から導いた状態数の閉形式が36セル全てでソルバーと一致。親セッションの独立 minimax（第三実装）で n=3 全セルと n=4 のスポットセルが再確認された。n=3,k=5,b=1 は中心（index 4）からの初手のみが Maker の勝ち手である。"
+evidence: "結果（k*）: n=3 は b=1→5、b=2→3、b=3→3。n=4 は b=1→6、b=2→5、b=3→4。n=5,b=1 は k=4 が Maker勝ち（19,882,646状態）、k=5..9 は全て40M状態上限で limit。検証：Go（retrograde）と Python（独立 minimax）が27セル（n=3全セル＋n=4 の k≤4 全b）で勝敗・状態数・辺数まで一致。禁止四点数は n=3,4,5 で 14,194,826 と両実装（Bareiss と Laplace/Sarrus）の SHA-256 ハッシュで一致。安全集合 census から導いた状態数の閉形式が36セル全てでソルバーと一致。親セッションの独立 minimax（第三実装）で n=3 全セルと n=4 のスポットセルが再確認された。n=3,k=5,b=1 は中心（index 4）からの初手のみが Maker の勝ち手である。2026-12-12 1500z 第三者検証キットが上記の検証を Go なし環境で再現した（BAD=0。Go ソルバー自体は未再実行、n=5 の limit セルは誰も未決着のまま）。"
 ---
 
 # Maker–Breaker ゲームの臨界目標値
@@ -74,6 +77,9 @@ evidence: "結果（k*）: n=3 は b=1→5、b=2→3、b=3→3。n=4 は b=1→6
 - Go retrograde と独立 Python minimax の二重実装が 27 セルで
   勝敗・状態数・辺数まで完全一致し、親セッションの第三実装でも
   n=3 全セルと n=4 スポットセルが一致した。
+- 1500z 第三者検証（verifier キット、Go なし）は 33セルの直接再実行、
+  3セルの fill bound 証明、独立第三実装、quads の SHA-256、K_n census、
+  (5,4,1) の D4 6軌道 subgame まで再現し、すべて BAD=0 だった。
 - 禁止四点集合は両実装の行列式（Bareiss / Laplace+Sarrus）で
   SHA-256 ハッシュ一致（n=3,4,5 で 14, 194, 826 個）。
 - 安全集合 census から導いた状態数の閉形式が 36 セル全てで一致し、
