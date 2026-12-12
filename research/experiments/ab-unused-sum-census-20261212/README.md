@@ -146,6 +146,8 @@ K2151 アメンド（m_sat(2,7)=23）として別途出版。タイムアウト�
 - `scripts/analyze_m8.js` — m=8 証人の構造不変量分析（単色列・奇数高さ計数）
 - `scripts/rigidity_lemma.js` — 剛性の3段階分解（L1・L2）: ペア和単射のみの
   完全空間 2,256 構成の Σz×(C1,C2) 交叉分類・Σz 偶数 ⟹ ¬(C1∧C2) の検証
+- `scripts/prefix_isolation.sh` — 出版 (2,6)@20 証人（u=21）の prefix 孤立実験
+  （k=8 で妥当全 u≠21 が完走 UNSAT・最初の8列を共有する証人はすべて u=21）
 - `scripts/slack_structure.js` — m=9,10 の達成/パリティ妥当集合の定量比較
 - `scripts/nmax_check.js` — 予算天井の一般閉形式と出版曲線の交差検査
 - `scripts/census_summary.js` — センサス状態の機械可読サマリ
@@ -157,6 +159,9 @@ K2151 アメンド（m_sat(2,7)=23）として別途出版。タイムアウト�
   {0,1,2,2}（単色列=EEE）または {1,1,2,3}（OOO）—— Σz 奇数の機械的事実）
 - `output/rigidity_lemma.json` — L2 の完全検証（空間 2,256・交叉表・
   z0×(C1=1,C2=1)=0・u別単色列タイプ計数・witnessTotal=128 の整合確認）
+- `output/prefix_isolation.json` + `output/prefix_isolation/` — 出版 (2,6)@20
+  証人の u 孤立（k=8: 全妥当 u≠21 完走 UNSAT・k=5: u=33 も完走 UNSAT・
+  u=21 は 82,846 nodes で同一証人を再発見・k=5 の u=13,25,29 は timeout 非証拠）
 - `output/slack_structure.json` — m=9,10 のパリティ妥当 vs 達成の定量
 - `output/census/` — found 証人 42 個（出版時点スナップショット・(2,2)@8 4個・
   (2,3)@11 9個・(2,4)@14 13個・(2,5)@17 15個・(3,4)@20 1個）

@@ -200,3 +200,21 @@ output/rigidity_lemma.json）:
    ——mod 4 剛性は slack=1 かつ (2,2) 幾何（C1/C2 の正方形構造）に特有。
    (2,3)@11 等の他の slack-1 箱は全 u 達成で剛性なし（R3）——L2 の対応
    物は非自明な幾何（正方形の対角構造）に依存する。
+
+## 追記2（2026-12-12 04:1xZ・prefix-isolation）: 出版 (2,6)@20 証人は半径4で u 孤立
+
+出版済み K2151 証人 pub_w_ab2x6_m20（u=21）の最初の k 列を ABSEARCH_PREFIX で
+固定し、残り列を FORCE-U 探索で完走させた（scripts/prefix_isolation.sh・
+output/prefix_isolation.json・output/prefix_isolation/）:
+
+- **k=8（残り4列自由）: 妥当な全 u ≠ 21 で完走 UNSAT**（非自明ターゲット
+  u=13,25,29,33 は 10〜12 nodes の完全掃引・他の u は prefix 自身のペア和
+  との自明衝突）。すなわち**最初の8列をこの証人と共有する列満杯証人は
+  すべて u=21**（完全有限検証・timeout なし）。
+- k=5（残り7列）: u=33 も完走 UNSAT（139,108 nodes）・u=21 は同一証人を
+  82,846 nodes で再発見。u=13,25,29 は 55s timeout（非証拠・公開済み結果の
+  区分に従い主張しない）。
+- full replay（k=12）は 12 nodes で u=21 を再現（prefix 機構の健全性確認）。
+- 含意: (2,6)@20 の証人空間は (2,5)@17（15値全部が自然順で数分以内に発見）
+  と比べて**著しく疎**——census の u=1,3,5,7 の timeout（非証拠）と整合的。
+  (2,6)@20 の u スペクトラムの全域判定は未解決のまま（u=21 達成のみ確定）。
