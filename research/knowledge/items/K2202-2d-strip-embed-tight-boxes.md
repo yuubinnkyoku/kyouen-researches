@@ -52,6 +52,9 @@ artifacts:
 - path: research/experiments/2d-strip-embed-embedgen-fix-1556z-20261212/scripts/verify_addendum.py
   role: verifier
   note: A1/A2/closure-42 検証スクリプト（Fraction 外接円述語・独自矩形 dihedral・~5秒）
+- path: research/experiments/2d-strip-embed-embedgen-fix-1556z-thirdparty-xcheck-1620z-20261212/README.md
+  role: verification
+  note: 1556z修正キットの第三者検証（1620z 長期レーン・fetch-back 5/5 byte-exact・commit c195e782）。X1 git blob 15/15+MANIFEST pin 11/11+cross-kit pin 4/4・X2 embed_gen2.py再実行83面 byte-exact・X3 verify_addendum.py再実行 PASS（ts除外で出版と完全一致）・X4 独立Node.jsジェネレータ（宣言型全盤面走査）full JSON equality・X5 独立幾何（BigInt 4x4行列式+明示8変換dihedral）7証人 forbidden=0（223,322組合せ）。XCHECK_EGF OK=5 BAD=0
 - path: research/experiments/2d-diagonal-chain-ext-1555z-20261212/README.md
   role: proof
   note: 1555z 拡張キット（高速レーン）。対角連鎖 a=18..28 のタイトボックス（13×18..19×28）と44面の下限更新（埋め込み証人明示・独立述語 44/44 WITNESS-OK・baseline は出版83面表または extras 素朴埋め込みで機械照合）
@@ -170,6 +173,28 @@ scope: >-
     **closure-42**（36+6ボックス閉包）は出版83面と完全一致
     （pub_only=[]・c42_only=[]・値全一致）→ 83面リストの完全性を
     第3実装でも確認。
+
+## 第三者検証（1620z 長期レーン追記 — 1556z修正キットのxcheck）
+
+- 独立セッション（長期レーン 1620z）が1556z修正キットの第三者検証キット
+  `2d-strip-embed-embedgen-fix-1556z-thirdparty-xcheck-1620z-20261212` を出版
+  （fetch-back 5/5 byte-exact・commit c195e782）:
+  - **X1** 輸送pin: キット全15ファイルの git blob SHA1 が GitHub 実体と
+    15/15一致・出版MANIFEST pin 11/11一致・README主張のcross-kit pin 4件
+    （cal_77_14・cp5_8x9_17・cp5_7x12_18・cp5_7x9_16）すべて確認。
+  - **X2** embed_gen2.py 再実行（0.05秒）が出版 improved_faces.json と
+    JSON 全比較 a==b（83面・tie-break順含む）。
+  - **X3** verify_addendum.py 完全再実行（4.1秒・exit 0）が出版出力と
+    ts除外で完全一致・RESULT PASS（A1 erratum・A2 6証人違反0・
+    closure-42 83=83）。
+  - **X4** 独立Node.jsジェネレータ（宣言型 (w,b) 全盤面走査・出版コードと
+    共有ゼロ）が83面表を full JSON equality で再現。
+  - **X5** 独立幾何（BigInt 4×4行列式述語+明示的8変換dihedral・キットの
+    Fraction外接円/rect_dihedral_boxesと無共有）で7証人すべて forbidden=0
+    （223,322組合せ）・タイトボックス一致。**XCHECK_EGF OK=5 BAD=0**。
+  - 所見2件（影響なし）: verify_addendum.py は1520zキットの bbox_report.txt・
+    improved_faces.json も必要（README再現セクションの文書化ギャップ）・
+    tsフィールドは設計上ランごとに相違。
 
 ## 1555z 拡張（対角連鎖 a=18..28 のタイトボックス・44面更新）
 
