@@ -1,6 +1,6 @@
 ---
 id: K2193
-title: "Maker–Breaker ゲームの臨界目標値 — Maker に1手・Breaker に b 手の主張ゲーム（Maker の石は共円4点を含んではならない）で、3×3 は k* = 5,3,3（b=1,2,3)、4×4 は k* = 6,5,4、5×5 は b=1 で k≥5 が未決（4000万状態上限）。3×3・b=1 では Maker が容量いっぱい（K₃=5）まで到達し、勝ち初手は中心のみ"
+title: "Maker–Breaker ゲームの臨界目標値 — Maker に1手・Breaker に b 手の主張ゲーム（Maker の石は共円4点を含んではならない）で、3×3 は k* = 5,3,3（b=1,2,3)、4×4 は k* = 6,5,4、5×5 は b=1 で k=5,6,7 Maker勝ち・k=9 Breaker勝ち・k=8 のみ未決（k*∈[7,8]）。3×3・b=1 では Maker が容量いっぱい（K₃=5）まで到達し、勝ち初手は中心のみ"
 kind: computation
 status: computed
 topics: [geometry, maximal-safe, strategy-length, verification, search-methods]
@@ -34,11 +34,17 @@ artifacts:
 - path: research/experiments/maker-breaker-20261212/output/results.json
   role: data
   note: "n=3,4 の全セルと n=5,b=1 の上限セルを含む全結果（時間情報なしで byte 安定）。sha256 は experiment README に記載"
+- path: research/experiments/maker-breaker-20261212/solver2/main.go
+  role: solver
+  note: "DFS minimax ソルバー（転置表＋手順ヒューリスティクス）。36セル完全表で retrograde と一致して検証済み"
+- path: research/experiments/maker-breaker-20261212/output/n5_results.json
+  role: data
+  note: "n=5 試行2の結果（k=5,6,7 Maker勝ち・k=9 Breaker勝ち・k=8 未決着）。sha256 は experiment README に記載"
 - path: research/experiments/maker-breaker-20261212-thirdparty-xcheck-1500z-20261212/README.md
   role: verifier
   note: "1500z 第三者検証キット（別セッション・Go ツールチェーンなし）。出版5ファイルの git blob SHA がすべて byte-exact、出版 brute.py の再実行で n<=4 の36セル中33セルが勝敗・状態数・辺数まで一致、残り3セルは fill bound（k+b(k-1)>n^2）の証明で breaker、独立第三実装（Bareiss+frozenset・brute.py と無共有）で21セル一致、quads のソート済みリストは SHA-256 まで一致、K_3=5/K_4=7 の安全集合 census 再現、(5,4,1) は D4 6軌道の初手固定 subgame が全て maker で first_moves_winning=全25点も確認、README vs results.json 57項目一致（XCHECK1500Z OK=10 BAD=0）"
-scope: "正方盤 n=3（全 k=1..5、b=1..3）と n=4（全 k=1..7、b=1..3）の完全な勝敗表、および n=5,b=1 の k=4（Maker勝ち、19,882,646状態で完走）と k=5..9（40,000,001状態の上限で未決着、status=limit）。臨界目標値 k*(n,b) は Maker勝ちとなる最大の k であり、k についての単調性（0違反を確認）により表は一意に決まる。n=5 の k≥5 は上限未満の状態数では判定できなかったため未決着として残す。"
-evidence: "結果（k*）: n=3 は b=1→5、b=2→3、b=3→3。n=4 は b=1→6、b=2→5、b=3→4。n=5,b=1 は k=4 が Maker勝ち（19,882,646状態）、k=5..9 は全て40M状態上限で limit。検証：Go（retrograde）と Python（独立 minimax）が27セル（n=3全セル＋n=4 の k≤4 全b）で勝敗・状態数・辺数まで一致。禁止四点数は n=3,4,5 で 14,194,826 と両実装（Bareiss と Laplace/Sarrus）の SHA-256 ハッシュで一致。安全集合 census から導いた状態数の閉形式が36セル全てでソルバーと一致。親セッションの独立 minimax（第三実装）で n=3 全セルと n=4 のスポットセルが再確認された。n=3,k=5,b=1 は中心（index 4）からの初手のみが Maker の勝ち手である。2026-12-12 1500z 第三者検証キットが上記の検証を Go なし環境で再現した（BAD=0。Go ソルバー自体は未再実行、n=5 の limit セルは誰も未決着のまま）。"
+scope: "正方盤 n=3（全 k=1..5、b=1..3）と n=4（全 k=1..7、b=1..3）の完全な勝敗表、および n=5,b=1 の k=4（Maker勝ち、19,882,646状態で完走）。追補として n=5,b=1 の k=5,6,7 は Maker勝ち、k=9 は Breaker勝ちを DFS minimax（solver2）で解決し、k=8 のみが 30M 転置表上限で未決着（k*(5,1) ∈ [7,8]）。臨界目標値 k*(n,b) は Maker勝ちとなる最大の k であり、k についての単調性（0違反を確認）により表は一意に決まる。"
+evidence: "結果（k*）: n=3 は b=1→5、b=2→3、b=3→3。n=4 は b=1→6、b=2→5、b=3→4。n=5,b=1 は k=4 が Maker勝ち（19,882,646状態）、k=5,6,7 も Maker勝ち（DFS minimax・solver2、54,703／261,155／1,643,260 ノード）、k=9 は Breaker勝ち（2,183,359 ノード）、k=8 のみ転置表30M上限で未決着（50M・80M上限と3種の手順でも limit）。検証：Go（retrograde）と Python（独立 minimax）が27セルで一致し、solver2 は36セル全て（n=3,4 の全表）で勝敗と勝ち初手リストまで一致。禁止四点数は n=3,4,5 で 14,194,826 と SHA-256 ハッシュで一致。親セッションの独立 Python DFS minimax で n=5 の k=5（Maker）と k=9（Breaker）を再証明した。n=3,k=5,b=1 は中心（index 4）からの初手のみが Maker の勝ち手である。"
 ---
 
 # Maker–Breaker ゲームの臨界目標値
@@ -63,12 +69,12 @@ evidence: "結果（k*）: n=3 は b=1→5、b=2→3、b=3→3。n=4 は b=1→6
 |---|---:|---:|---:|
 | n=3 | **5** | 3 | 3 |
 | n=4 | **6** | 5 | 4 |
-| n=5 | ≥4 | — | — |
+| n=5 | 7..8 | — | — |
 
 - **n=3, b=1 では k*(3,1) = 5 = K₃**：Maker は1手ずつの交換でも最大安全サイズちょうどまで到達できる。ただし k=5 の勝ち手は中心からの初手のみである。
 - **n=4, b=1 では k*(4,1) = 6 < K₄=7**：容量いっぱいには到達できない。
 - バイアスが上がると k* は速やかに下がる（n=3: 5→3、n=4: 6→5→4）。
-- n=5, b=1: k=4 は Maker勝ち（19,882,646 状態）。k=5..9 は 40,000,001 状態で上限に達し未決着。
+- n=5, b=1: k=4,5,6,7 は Maker勝ち（k=5 は54,703ノード・0.8秒で解決）、k=9 は Breaker勝ち（2,183,359ノード）。k=8 のみが転置表上限（30M〜80M）で未決着であり、k*(5,1) ∈ [7,8]。フルグラフは k=5 で約271M状態、k=9 で約5.1B状態と census され、retrograde では判定不能である。
 
 勝敗表の単調性（k が増えれば Maker勝ちは保たれない）と状態数閉形式の照合で、全セルが相互に整合している。
 
@@ -90,8 +96,11 @@ evidence: "結果（k*）: n=3 は b=1→5、b=2→3、b=3→3。n=4 は b=1→6
 
 ## 4. 限界と次の一手
 
-- n=5, b=1 の k≥5 は 40M 状態の上限で未決着。D4 対称性の商や
-  盤の回転対称性による状態圧縮が次の手段候補である。
+- n=5, b=1 の k=8 のみが未決着（k*(5,1) ∈ [7,8]）。DFS minimax は
+  k=5,6,7,9 を解決したが k=8 は転置表上限（最大80Mエントリ）で止まった。
+  D4 対称性の商による retrograde は約627M状態でも16GB級のメモリを要し
+  見送られたため、k=8 の決着には更なる工夫（対称圧縮＋DFS の併用、
+  より良い手順の探索）が必要である。
 - Maker の安全制約を「完成させた側が負ける」形に変える亜種
   （Breaker の石も禁止判定に参加する版）は未調査であり、
   ブロッカーの二重の役割が臨界値をどう変えるかが次の比較点になる。

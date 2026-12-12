@@ -199,3 +199,108 @@ byte-stable.  Two consecutive full runs produced the same digest.
 * Build hygiene: the binary is written to `%TEMP%\mb_solver.exe`;
   `run_all.py` fails if any `.exe` exists inside the experiment directory.
   `__pycache__/` is gitignored.
+
+## n=5 試行 2: DFS + 置換表 (`solver2/`, `run_n5.py`)
+
+retrograde（上記）が 40,000,001 状態の予算で止まった `n=5, b=1` を、
+**深さ優先 minimax + 置換表（transposition table, TT）** で再攻めした。
+結果: **`k=5,6,7` は Maker 勝、`k=9` は Breaker 勝を厳密に解決**、
+`k=8` は TT 予算到達で誠実に `limit`。よって **`k*(5,1) ∈ [7, 8]`**。
+
+### 方法（`solver2/main.go`、新規モジュール `solver2/`）
+
+* ルール・終端判定・合法手判定（4点組 through-point mask）・Bareiss 4x4
+  行列式は `solver/main.go` と**同一の意味**で再実装（コード共有なし）。
+* 状態キーは retrograde と同じ `uint64` パッキング
+  （`makerMask | breakerMask<<n² | side<<2n² | claimsLeft<<2n²+1`、
+  `n=5` で 55 bit）。
+* DFS minimax。ゲームは有限・非巡回なので、**完全に評価済みノードの値のみ**
+  TT に保存（部分的な結果は決してキャッシュしない）。限界に達したら即停止し
+  `outcome=limit` を報告。
+* move ordering（速度のみに影響し、値は常に exact）:
+  Maker = `quaddeg`（その点を通る禁止四角形の数の降順）、
+  Breaker = `quaddeg`（Maker に取られると都合の良い点を先に潰す）。
+  他に `flex`（取得後の合法手数）・`center` も実装し、`k=5..9` で比較。
+* 予算フラグ: `--maxnodes` / `--maxtt`（既定 30M エントリ ≒ 576 MB の
+  open-addressing テーブル）/ `--maxsec`。出力は 1 行 JSON
+  （`outcome, nodes, tt_hits, tt_entries, seconds`）、exit 0/2。
+* 構造上 retrograde が不可能なことの根拠（安全集合 census からの閉形式、
+  `run_n5.py` が計算し `k=4` の retrograde 実測と一致を assert）:
+
+  | `k` | 到達グラフ全体の状態数（formula） |
+  |---:|---:|
+  | 4 | 19,882,646（= retrograde 実測、一致確認済み） |
+  | 5 | 271,232,126 |
+  | 6 | 1,537,381,790 |
+  | 7 | 3,796,980,446 |
+  | 8 | 5,018,024,894 |
+  | 9 | 5,145,043,214 |
+
+  `n=5` の安全集合: 最大サイズ **9**（100 個）、8点組 5,172、7点組 35,208。
+  DFS は根からの証明に必要な部分グラフだけを訪れるので、`k=5` は
+  54,703 ノード（全体の 0.02%）で証明できた。
+
+### 結果（`n=5, b=1`、order `quaddeg`/`quaddeg`、`maxtt=30M`, `maxsec=1150`）
+
+| `k` | outcome | nodes | tt_entries | first moves winning | seconds |
+|---:|---|---:|---:|---|---:|
+| 5 | **maker** | 54,703 | 25,300 | 全 25 点 | 0.8 |
+| 6 | **maker** | 261,155 | 106,909 | 全 25 点 | 2.2 |
+| 7 | **maker** | 1,643,260 | 782,874 | 全 25 点 | 22.4 |
+| 8 | `limit` | 54,877,569 | 30,000,000 | –（未計算） | 37.0 |
+| 9 | **breaker** | 2,183,359 | 1,657,241 | `[]` | 2.0 |
+
+`k=8` の追加 probe（driver 外の補足）: Maker order `flex`/`center`/`quaddeg` ×
+Breaker order `flex`/`quaddeg`/`center` すべて 30M TT で limit、さらに
+`--maxtt 50M`（92,076,650 / 94,843,758 nodes）・`--maxtt 80M`
+（148,548,143 nodes / 80M entries / 99 s）でも limit。
+**`W(5,8,1)` は未解決のまま**（`k*(5,1)` は 7 か 8 のどちらか）。
+
+### 検証（`run_n5.py` が全項目を assert、0 mismatch）
+
+* **36 セル完全一致**: `results.json` の完成済み全セル
+  （`n=3`: k=1..5 × b=1..3 の 15、`n=4`: k=1..7 × b=1..3 の 21）で
+  solver2 の `outcome` と `first_moves_winning`（先手勝ち手の完全なリスト）が
+  retrograde の記録と**逐語一致**。特に `n=3,k=5,b=1` は中心点 4 のみ、
+  `n=4,k=7,b=1` は Breaker 勝という既知の鋭い結果を再現。
+* **禁止4点組 digest**: solver2（Bareiss）の `n=3,4,5` の SHA-256 が
+  `results.json` の pinned 値と一致（14 / 194 / 826 点組）。
+* **閉形式クロスチェック**: `n=5` 安全集合 census → `expected_states(5,4,1)`
+  = 19,882,646 が retrograde 実測と一致。
+* **単調性**: `k=5..7` maker の上に breaker がないこと（`k=9` breaker）を
+  driver が assert。
+* `output/n5_results.json` は timing フィールドを一切含まず（秒は stdout のみ）、
+  **2 連続実行で同一 digest**: `6a118ca9daa203cb175de2890c8aa6ab8bce33b4a799a6369b4abbdf4091d831`
+
+### Reproduce
+
+```sh
+python run_n5.py    # solver2 を %TEMP% に build → 36セル検証 → n=5 実行 → output/n5_results.json
+```
+
+所要 ~85 s（検証 36 セル + census ~13 s + n=5 5 セル）。
+Go バイナリは `%TEMP%\mb_solver2.exe` のみ、リポジトリ内にバイナリなし。
+
+### 新規ファイルの hash（sha256、先頭 16 hex）
+
+| file | sha256 (first 16) |
+|---|---|
+| `solver2/main.go` | `879bd1e845cbe3ec` |
+| `solver2/go.mod` | `cafee8a8d08d73b4` |
+| `run_n5.py` | `eab273122b7011c3` |
+| `output/n5_results.json` | `6a118ca9daa203cb` |
+
+`sha256(output/n5_results.json)` =
+`6a118ca9daa203cb175de2890c8aa6ab8bce33b4a799a6369b4abbdf4091d831`
+
+### 残っている問題
+
+* **`W(5,8,1)`（`n=5, b=1, k=8`）は未解決**: 30M（driver 予算）〜80M
+  （probe）TT エントリでは証明に至らず `limit`。よって `k*(5,1)` は
+  **`[7, 8]`**（従来の `[4, null]` から大幅に tighten）。
+* retrograde による独立再検証は到達グラフが 271M〜5.1B 状態のため
+  不可能（40M 予算の 7〜128 倍）。D4 項空間商も ~627M 状態と
+  メモリ上限を超え、今回は不採用。
+* `k=10` 以上は `K_5 = 9` の証明（safe-set census）で自明な Breaker 勝。
+* 上の「Results」表の `n=5` 行は retrograde 試行の記録であり、本節が
+  DFS 試行の現状（`k*(5,1) ∈ [7,8]`）を上書きする。
