@@ -29,6 +29,7 @@ python rsa_eis.py
 sha256  5ce40f0d07bbc5c33e92f2fe808a3890b56584ac781de4d00227de012980ee48  output/rsa.json
 sha256  9511d59ca8f7b88272340f05410747b094bfa123079727f5b8566206f2841bf3  output/bnb_record.json
 sha256  269d013b525b71365a6a9bc24442f0c5183f525d083f92f90b86f00060b5ae8d  output/sat_record.json
+sha256  a30bfe972ff3a11d39d5353380e0149e2c94fe317ee14161e6f6a17f0aaf054c  output/ils_record.json
 
 ## 分枝限定による容量確定（追補）
 
