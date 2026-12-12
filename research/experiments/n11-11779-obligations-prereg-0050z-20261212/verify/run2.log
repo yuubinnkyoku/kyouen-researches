@@ -1,0 +1,31 @@
+# verify_11779_obligations.py -- pre-launch partner-side verification
+OK   obligations table 6/6 rows loaded
+OK   obligation kinds 4 backward + 2 cross-pair
+OK   S1 gather blob sha256 74f49774b75c77db
+OK   S1 gather has 48 files
+OK   S1 gather file-name set exact (6 rows x 8 files)
+OK   S1 all 48 per-file sha256 match pins (byte-exact vs staged primary raws)
+OK   OB1(7901 backward) gate done 2 6015947 15000000 == expectation
+OK   OB1(7901 backward) gate battery 4/4 node-exact, budget 15000000, key 1153484454560333824:544
+OK   OB1(7901 backward) third A/B pair-identical nodes 7117839 == third.done, expectation 2 7117839 15000000 pair-identical
+OK   OB2(7903 backward) gate done 2 3089328 15000000 == expectation
+OK   OB2(7903 backward) gate battery 4/4 node-exact, budget 15000000, key 1152921504606912512:672
+OK   OB2(7903 backward) third A/B pair-identical nodes 3550888 == third.done, expectation 2 3550888 15000000 pair-identical
+OK   OB3(7906 backward) gate done 2 4004771 15000000 == expectation
+OK   OB3(7906 backward) gate battery 4/4 node-exact, budget 15000000, key 1441152018197512192:131073
+OK   OB3(7906 backward) third A/B pair-identical nodes 4650316 == third.done, expectation 2 4650316 15000000 pair-identical
+OK   OB4(7911 backward) gate done 2 2922363 15000000 == expectation
+OK   OB4(7911 backward) gate battery 4/4 node-exact, budget 15000000, key 1152921504606912544:544
+OK   OB4(7911 backward) third A/B pair-identical nodes 3323757 == third.done, expectation 2 3323757 15000000 pair-identical
+OK   OB5(7904 crosspair) gate done 2 4317721 15000000 == expectation
+OK   OB5(7904 crosspair) gate battery 4/4 node-exact, budget 15000000, key 1152921779484819456:544
+OK   OB5(7904 crosspair) third A/B pair-identical nodes 4997170 == third.done, expectation 2 4997170 15000000 pair-identical
+OK   OB6(7931 crosspair) gate done 2 5089195 15000000 == expectation
+OK   OB6(7931 crosspair) gate battery 4/4 node-exact, budget 15000000, key 1224979236083728384:131073
+OK   OB6(7931 crosspair) third A/B pair-identical nodes 5940971 == third.done, expectation 2 5940971 15000000 pair-identical
+OK   S3 ranks3-5 pins 11779 rows == obligations OB1-OB4 (4/4, values and keys)
+OK   S4 dup-partner-predictions-11779.txt == obligations (4 backward values + 2 cross-pair pairings, no premature values)
+OK   S5 stage arithmetic: ledger-only 674 constant, +59 chains, stage-3 keys 59-5, stage-4 keys 59-6 == 6 obligations, closed 49->49->53->58->64 (stage-4 = +4 backward +2 cross-pairs), secured +1/+1
+OK   S6 pair A (r7679) values == published raw-done-9001.txt entries (registration grounded in published 9001 bytes)
+NOTE S6 optional input lane-output-gather-11426.txt (external pin 8bcee315...) not present; pair-C published-bytes cross-check skipped (values already registered in commit 2ef51a4a and the 0030z final-census kit)
+FINAL11779OBLIG_OK=28 BAD=0 NOTES=1

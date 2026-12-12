@@ -1,0 +1,30 @@
+# published files
+a602d5a5c8cb08f60a2b41d4f8c3d9f05cc9ccc572f3ff6af5ec107c2f4ac197  README.md
+5db97d69be3d9c22d0c85bf5c08d20ca36d3789708d6aff9b40983d20f8d1de2  session-log.md
+8de704e97cd9bd012812b208226b44b550d04b7406f8155b0f0fc89e7bb54512  scripts/build_partners_gather.py
+cae5aae8f78512414f417efaad61e62758934efa8a878cc4eab144e3825d7af0  scripts/verify_11779_obligations.py
+3970e60d91aacb91ea987ee4518313893aa22ed8fc7b64ee74af9d52d6088dd9  input/dup-partner-predictions-11779.txt
+9ecbedf6faaa720f0ad4c50a6f6f7fb2d1a659775383cf91bdb2e383ae505626  input/obligations-11779.csv
+74f49774b75c77db1557d9b16e595da3316c9bd7bb00beb76561644f780fac55  input/partners-gather-11779.txt
+f528e8142ed83ed761fa0b9d7b486c0f429f1f59fcb962e98bd9974bd3f28074  input/partners-sha256-pins.txt
+ff447325b7e0f1e7e6e281156b75cbf01fa7f02e5e28f7a348fdd74e138d5628  input/queue-drain-expectations.corrected.csv
+a61123b2b3a8c57ccb0b3e1e04a1a170ec30c4230acc95e12c20225248ae7b99  input/ranks3-5-backward-dup-pins.txt
+021edbebf32e80ec4060727037e3a62326139de97b1feedf84916e548681069d  input/raw-done-9001.txt
+376822970877d94340c932356314ae64960a5b0de5b3c88258ef99314d6ec1a3  output/stage4-11779-census-expectations.txt
+15d90f6434abd045bfe651a9cee0ab7cd26090b936962242edd206b5b1550e8e  verify/run1.log
+15d90f6434abd045bfe651a9cee0ab7cd26090b936962242edd206b5b1550e8e  verify/run2.log
+1f5e92b6df0b1e5c20937d829b326f5bd46a7f81c26f73888f5ab39abc94459c  verify/determinism-check.txt
+6d440a7ca68d4697cd36260a9947420f66d05744d7f001964694b0fad9b92f05  verify/optional-crosscheck.log
+
+# external input pins (NOT republished here; place in input/ to enable the optional S6 pair-C byte cross-check;
+# published in the 11426 final-census kit n11-11426-final-census-0030z-20261212, commit 1d6ca6df)
+8bcee31558d56fcbd1a437635ef9e9f89f171d1c6fe90b96ab77e9c88446b08a  input/lane-output-gather-11426.txt
+
+# primary sources (knowledge root lane output dirs, read-only; NOT republished;
+# byte-exactness of the staged copies is pinned by input/partners-sha256-pins.txt)
+# _n11-173rd-class6040-lane/output/r1738.*   (OB1 partner)
+# _n11-172nd-class5535-lane/output/r1697.*   (OB2 partner)
+# _n11-179th-class8583-lane/output/r6416.*    (OB3 partner)
+# _n11-205th-class14338-lane/output/r1899.*   (OB4 partner)
+# _n11-186th-class9001-lane/output/r7679.*    (OB5 partner)
+# _n11-187th-class11426-lane/output/r7822.*   (OB6 partner)
