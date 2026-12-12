@@ -27,6 +27,8 @@ artifacts:
 - {path: research/experiments/three-row-q4-deficiency-constants-20261210/output/q4_delta3_exact.json, role: d3-exact-table}
 - {path: research/experiments/three-row-q4-deficiency-constants-20261210/scripts/verify_delta3_family.js, role: family-lower-bound-script}
 - {path: research/experiments/three-row-q4-deficiency-constants-20261210/output/delta3_family.json, role: family-lower-bound-output}
+- {path: research/experiments/three-row-q4-deficiency-constants-20261210-thirdparty-xcheck-1617z-20261212/scripts/x3_indep.py, role: third-party-xcheck-script}
+- {path: research/experiments/three-row-q4-deficiency-constants-20261210-thirdparty-xcheck-1617z-20261212/README.md, role: third-party-xcheck-report}
 ---
 
 ## 主結果
@@ -90,6 +92,29 @@ K1671 と同一規約）の包含排除（IE）定数プログラム:
 独立幾何（K1671: 円カタログ / 本レーン: 弦整列 + det4=0 直接列挙）で
 m=7..23 を二重計算: **atoms 全点一致・δ₂ maxdiff = 0・
 δ₁ maxdiff = 1e-10・t 分割 maxdiff = 4.3e-10・Bonferroni 全点 OK**。
+
+## 第三者検証（2026-12-12 1617z xcheck・全 PASS）
+
+キット `three-row-q4-deficiency-constants-20261210-thirdparty-xcheck-1617z-20261212/`。
+出版 2 日後にして初の第三者検証（K2203 xcheck 1548z が本項を優先権参照
+したため、優先権保持キット本体の独立確認として実施）。
+
+- **X1**: MANIFEST sha256 7/7。**X2**: 出版 3 スクリプト再実行で
+  output 4 ファイルが elapsed_ms 以外完全一致（delta3_family.json は
+  完全一致・q4_delta3_exact.json は MMAX=18 が必要）。
+- **X3（独立 Python 実装・出版 JS とコード共有ゼロ・77 checks 0 fails）**:
+  独立幾何は外接円 Cramer 整数算術。N220 は円の行交点根和整列
+  （a+b = c+d = −u）から、N211 は行 gap 恒等式 g₀²−2g₁²+g₂² = −8 による
+  テンプレート全列挙から、それぞれ再導出して m=4..32 全 58 点一致。
+  δ₁ m=4..14・δ₂+分割 m=4..12・T2 分類（その他 P>0 ゼロ・t≥3 ゼロ・
+  t=0 P>0 ゼロ・Case 別 P 値厳密）m=4..12・組立恒等式+準多項式 fits
+  （= 2×独立 unordered 計数）m=4..12・δ₃ m=4..8（素朴列挙と方法一致）・
+  perProfile_m8 21 プロファイル・(3,3,3) 族 m=4..10・Laurent 形式的冪級数
+  （偶 c_t = 27t−45・奇 c_t = 36・t=3..15）・c₂ = 702/5 Fraction 算術・
+  深さ3 Bonferroni m=7,8・収束トレンド単調性、すべて一致。
+- 所見（cosmetic・影響なし）: (1) q4_delta3_exact.json の mmax=18 は
+  環境変数 MMAX=18 によるものでデフォルト 12。(2) 再実行は output の
+  elapsed_ms を書き換えるため出版コピーのバックアップが必要。
 
 ## エピステミック状態
 
