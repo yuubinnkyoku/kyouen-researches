@@ -1,0 +1,14 @@
+# verify_18683_forward_battery.py -- lane-side battery + value-pin extraction
+OK   FW1(r6701->r6810@19299) gate battery 4/4 node-exact result=2 nodes=4223674, key 1152922054379442176:32, legal 100
+OK   FW1(r6701->r6810@19299) third A/B pair-identical result=2 nodes=4901213 == third.done
+PIN  FW1(r6701->r6810@19299): r6701 measured gate [2 4223674 15000000] third [2 4901213 15000000 pair-identical] -- r6810 (class 19299) must reproduce node-exactly when its lane runs
+OK   FW2(r6715->r8225@20418) gate battery 4/4 node-exact result=2 nodes=9845678, key 1153062242095203328:68720001024, legal 100
+OK   FW2(r6715->r8225@20418) third A/B pair-identical result=2 nodes=11644822 == third.done
+PIN  FW2(r6715->r8225@20418): r6715 measured gate [2 9845678 15000000] third [2 11644822 15000000 pair-identical] -- r8225 (class 20418) must reproduce node-exactly when its lane runs
+OK   FW3(r6717->r6927@20423) gate battery 4/4 node-exact result=2 nodes=12132825, key 1152921642046849024:67109376, legal 100
+OK   FW3(r6717->r6927@20423) third A/B pair-identical result=2 nodes=14301147 == third.done
+PIN  FW3(r6717->r6927@20423): r6717 measured gate [2 12132825 15000000] third [2 14301147 15000000 pair-identical] -- r6927 (class 20423) must reproduce node-exactly when its lane runs
+OK   FW4(r6723->r6869@20417) gate battery 4/4 node-exact result=2 nodes=4719242, key 1152921642046849024:66048, legal 98
+OK   FW4(r6723->r6869@20417) third A/B pair-identical result=2 nodes=5449443 == third.done
+PIN  FW4(r6723->r6869@20417): r6723 measured gate [2 4719242 15000000] third [2 5449443 15000000 pair-identical] -- r6869 (class 20417) must reproduce node-exactly when its lane runs
+FINAL18683FWBATTERY_OK=8 BAD=0 PENDING=0
