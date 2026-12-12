@@ -1,0 +1,36 @@
+# Stage-4 (post-11779) census expectations for the final 11779 census
+# Extracted 2026-12-12 ~00:5xZ from input/queue-drain-expectations.corrected.csv
+# (sha256 ff447325..., 1810z pre-registration + 2100z ERRATUM, published in
+# the 1810z pins kit and the 11426 final-census kit). The 11779 lane is NOT
+# STARTED; these are PRE-REGISTERED values. When the lane completes, its
+# census must match ALL of them (the same 12/12 convention the 11426 final
+# census matched at stage 3).
+#
+# Provenance chain: 1810z pre-registration commit b1818757 (BEFORE any drain
+# lane ran) -> 2100z census commit b3666a6a ERRATUM (measured_keys_after
+# 2882 not 2885; cross-pair second sides add no new key) -> stage-3 values
+# machine-confirmed 12/12 by the 11426 final census (commit 1d6ca6df).
+class=11779
+rows_total=59
+rows_measured_before=0
+new_raw_rows=59
+new_measured_keys=53
+raw_gate_after=2418
+raw_third_after=2285
+ledger_only_after=674
+measured_rows_after=3092
+measured_keys_after=2882
+row_secured_after=55
+key_secured_after=55
+closed_groups_after=64
+# Derivations re-verified by scripts/verify_11779_obligations.py S5:
+#   raw_gate_after    2418 == stage-3 2359 + 59
+#   raw_third_after   2285 == stage-3 2226 + 59
+#   measured_rows    3092 == stage-3 3033 + 59 == 2418 + 674 (census
+#                        semantics: measured_rows = raw_gate + ledger-only)
+#   new_measured_keys  53 == 59 rows - 6 dup rows (OB1-OB6 add no new key)
+#   measured_keys    2882 == stage-3 2829 + 53
+#   closed_groups      64 == stage-3 58 + 4 backward-dup groups
+#                        + cross-pair A (r7904) + cross-pair C (r7931)
+#   row/key_secured     55 == stage-3 54 + 1
+# No verdict is consumed here; 11x11 empty board UNKNOWN.
