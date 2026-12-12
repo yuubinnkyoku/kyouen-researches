@@ -171,4 +171,6 @@ a=54 は chain a=55 ボックス 32×54 T=62 の box-fit と同値のため
    K2202 未解決④）との関係整理。
 5. ~~本キットの第三者検証~~ → 1805z 長期レーンが完了（XCHECK_SW OK・
    E1 erratum は反映済み・上記第三者検証セクション）。1710z キットの
-   第三者検証は未実施（次回候補）。
+   第三者検証も同セッションで完了（XCHECK_1710 OK・全軸 PASS・
+   `research/experiments/2d-diagonal-chain-ext-1710z-thirdparty-xcheck-1805z-20261212/`・
+   K2160 item に検証セクション反映）。

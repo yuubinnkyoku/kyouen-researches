@@ -58,6 +58,12 @@ artifacts:
 - path: research/experiments/2d-diagonal-chain-ext-1710z-20261212/README.md
   role: proof
   note: 1710z アドエンダムキット（高速レーン）。対角連鎖 a=52..58（7ステップ全部 phase1・独立述語 WITNESS-OK 7/7・a=52..58 は出版時点既知最良対角下限・決定性再実行一致）+ 28面下限更新（cap(29..31,52..58)≥59・cap(32,52..58)≥60..65・fetch-back 42/42 byte-exact）
+- path: research/experiments/2d-diagonal-chain-ext-1710z-thirdparty-xcheck-1805z-20261212/README.md
+  role: verification
+  note: 1710zアドエンダムキットの第三者検証（長期レーン・XCHECK_1710 OK・X1-X6全軸・fetch-back byte-exact）
+- path: research/experiments/2d-diagonal-chain-ext-1710z-thirdparty-xcheck-1805z-20261212/scripts/indep_1710_xcheck.js
+  role: verifier
+  note: 独立検証器（出版レーン・verify_witness.py・エンジンと無共有・float64厳密行列式）
 - path: research/experiments/2d-diagonal-chain-ext-1645z-thirdparty-xcheck-1735z-20261212/README.md
   role: proof
   note: 1645zキットの第三者検証（長期レーン・XCHECK_D2951 OK・34証人4,953,256quad違反0・218面frontier完全再現・埋め込み218件再生成検証・X-O観測補正: 追加点は61%最上段）
@@ -216,7 +222,7 @@ a=36..41: 22×36..22×41・a=42,43: 24×41・24×43・a=44: 25×43・a=45..47:
 
 **1710z 拡張（高速レーン）**: 同一の出版 extdiag_fast.js（改変ゼロ・出発点は出版 a=51 証人）で連鎖を **a=58 まで延長**（7ステップすべて phase1 (+1点)・各77〜127秒・決定的・a=51→52 ステップの再実行で証人配列・method・quadsScanned 完全一致）。**cap(a,a) ≥ a+7 は a=8..58 の51連続値**（対角線列 a=1..58・a=18..58 は T=a+7・最大 T=65）。**a=52..58 は K2162 extras（a≤40）・1645zキット（a≤51）のいずれの範囲外で出版時点既知最良対角下限**。タイトボックスは a=52: 29×52・a=53..58: 32×52..32×58（**幅の階梯 29→32 が新出**・overfill は a=53,55 ボックスが b+8 相当）。28面の下限監査（w=29..32・b=49..58）は K2202 1710z追記。キット `2d-diagonal-chain-ext-1710z-20261212`（7証人とも両述語 C(T,4) 全組検査違反0 + 出版独立述語 verify_witness.py で WITNESS-OK 7/7・fetch-back 42/42 byte-exact）。追加点は7ステップ中5つが最上段 y=a−1（a=53,55 は内部行・観測）。全称化は引き続き未証明。
 
-**1735z 拡張（高速レーン・成長集合の入れ子構造・K2214）**: 出版連鎖証人 a=29..58 の機械検証で **witness(a) ⊂ witness(a+1) が全29ステップで成立**（差は method 記録の追加点1点のみ）し、**S₅₈ := witness(58) は |S₅₈ ∩ [0,a)²| = a+7 を a=29..58 全てで満たす単一の成長集合**と確定（28→29 は出版 1645z xcheck X5 で既検証・キット `2d-chain-window-restriction-1735z-20261212`・K2214 §1）。S₅₈ のスライディングウィンドウ制限（dihedral 8×全配置の w×b 部分矩形・box-fit 埋め込みの一般化）で **cap(52,52) ≥ 61（a+9）・cap(53,53) ≥ 61（a+8）** を追加（298件の下限一斉更新は K2202 1735z追記・298/298 WITNESS-OK）。**【1645z記述の訂正】**下記1645z拡張の「a=41..51 は出版時点既知最良の対角下限」は過大: K2162 extras(40)（60点・タイトボックス 40×40）は a≥40 の対角に box-fit し cap(a,a) ≥ 60 を与える（K2214 §4）。全称化は引き続き未証明（無限成長集合の構成が残課題・追加点は29ステップ中18が最上段）。
+**1735z 拡張（高速レーン・成長集合の入れ子構造・K2214）**: 出版連鎖証人 a=29..58 の機械検証で **witness(a) ⊂ witness(a+1) が全29ステップで成立**（差は method 記録の追加点1点のみ）し、S₅₈ := witness(58) は各 witness(a) を部分集合として含む（28→29 は出版 1645z xcheck X5 で既検証・キット `2d-chain-window-restriction-1735z-20261212`・K2214 §1）。**【1805z erratum】**旧文の「|S₅₈ ∩ [0,a)²| = a+7 を a=29..58 全てで満たす」は誤り（a=55..58 のみ成立・a=29..54 では witness(a) ⊊ S₅₈ ∩ [0,a)²・高段階の追加点が低段階の正方形内に落ちるため・K2214 §1 erratum 参照・入れ子自体は 29/29 検証済みで影響なし）。S₅₈ のスライディングウィンドウ制限（dihedral 8×全配置の w×b 部分矩形・box-fit 埋め込みの一般化）で **cap(52,52) ≥ 61（a+9）・cap(53,53) ≥ 61（a+8）** を追加（298件の下限一斉更新は K2202 1735z追記・298/298 WITNESS-OK）。**【1645z記述の訂正】**下記1645z拡張の「a=41..51 は出版時点既知最良の対角下限」は過大: K2162 extras(40)（60点・タイトボックス 40×40）は a≥40 の対角に box-fit し cap(a,a) ≥ 60 を与える（K2214 §4）。全称化は引き続き未証明（無限成長集合の構成が残課題・追加点は29ステップ中18が最上段）。
 
 上限は補題Sで cap(8,8) ≤ 18。(11,11)@18 証人は容量（safe-set）の事実であり
 11×11 空盤の game-theoretic 値とは無関係。verdicts 不消費。
@@ -243,6 +249,23 @@ cap(29,49)=58=b+9 overfill・cap(22,b) b+7級ストリップ）・X-F extras対�
 整合（a=29..40 は extras が上回り a=41..51 は連鎖が既知最良）。X-O 観測
 補正は上記のとおり（数学的主張への影響なし・1710zキット主張4の「約8割」
 引用にも及ぶ）。
+
+**第三者検証（1805z・2026-12-12・長期レーン）**: xcheckキット
+`2d-diagonal-chain-ext-1710z-thirdparty-xcheck-1805z-20261212` が1710z
+アドエンダムキット（連鎖 a=52..58・28面下限更新）の全主張を検証 —
+**XCHECK_1710 OK・0 BAD・fetch-back byte-exact**。X1 pin 40/40。
+X2 連鎖証人 a=52..58 が独立述語（det[[x²+y²,x,y,1]]=0・float64厳密・
+出版コードと無共有）で 7/7 妥当・seed 入れ子 51→52（追加点 (14,51) =
+method 記録）・README 追加点観測 7/7 一致。X3 決定性記録
+（det52_rerun.json）の witness・method・quadsScanned が extdiag_52 と
+完全一致。X4 タイトボックス独立再計算 7/7 一致（a=52: 29×52・
+a=53..58: 32×52..32×58・a=55 は 32×54）。X5 28面: baseline が出版
+ソース（1645z 218面表+chain boxes 29..51+extras・1555z/1520z表は
+被支配）から 28/28 一意再現・改善算術 28/28・fw3 埋め込み証人 28/28
+が独立述語で妥定かつ連鎖証人の窓制限と点集合厳密一致・完全性
+（監査範囲 w=29..32, b=max(w,49)..58 の40面で改善集合が出版28面と
+厳密一致・取りこぼし0・過剰主張0）・overfill 算術（(32,52)=60・
+(32,54)=62）確認。X6 verify_witness_52to58.txt 7/7 整合。
 
 ### 4. cap(7,7)=14 の三重独立確認
 

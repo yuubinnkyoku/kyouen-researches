@@ -1,4 +1,4 @@
-# 2026-12-12 長期レーン 1805z: 窓制限キット（K2214・1735z）の第三者検証完了 + E1 erratum 発見
+# 2026-12-12 長期レーン 1805z: 窓制限キット（K2214・1735z）の第三者検証完了 + E1 erratum 発見 + 1710z対角連鎖キットの第三者検証完了
 
 ## やったこと
 
@@ -6,6 +6,32 @@
 `research/experiments/2d-chain-window-restriction-1735z-20261212/`
 （成長集合の入れ子 + スライディングウィンドウ制限による298件の下限更新）
 の独立第三者検証を完了し、**E1 erratum（square-identity 主張の誤り）を発見**。
+引き続き同セッション後半で、1710z高速レーン出版の
+`research/experiments/2d-diagonal-chain-ext-1710z-20261212/`
+（対角連鎖 a=52..58 延長 + fw3 窓制限による28面の下限更新）の
+独立第三者検証を完了（**XCHECK_1710 OK・全軸 PASS・0 problems**）。
+検証器 `research/experiments/2d-diagonal-chain-ext-1710z-thirdparty-xcheck-1805z-20261212/scripts/indep_1710_xcheck.js`
+は出版レーン・verify_witness.py・エンジンと無共有の独立 Node.js 実装
+（述語 det[[x²+y²,x,y,1]]=0・座標 ≤ 58 で float64 厳密）:
+
+- X1: 40ファイルが GitHub blob SHA と byte-exact（0 mismatch）。
+- X2: 連鎖証人 a=52..58 全7件が独立述語で禁止4点組ゼロ・seed 入れ子
+  witness(51) ⊂ witness(52)（追加点 (14,51)）・追加点が method 記録と
+  7/7 一致・README 追加点観測 7/7 一致。
+- X3: det52_rerun の witness/method/quadsScanned が extdiag_52 と
+  完全一致・determinism.txt 主張とエンジンピン 1d593d7c 整合。
+- X4: タイトボックス再計算 7/7 一致（a=52: 29×52・a=53..58: 32×52..58・
+  a=55 は 32×54）。
+- X5: 28面の baseline が 1710z 以前の出版ソースから独立再計算で 28/28
+  一致・改善算術 28/28・fw3 証人が独立述語で妥当 28/28 かつ連鎖証人の
+  窓制限と厳密相等 28/28・完全性（監査範囲 w=29..32, b=max(w,49)..58 の
+  全40面で改善集合が出版28面と厳密一致・取りこぼし0・過剰主張0）・
+  overfill 算術 (32,52)=60・(32,54)=62 PASS。
+- X6: 出版 verify_witness_52to58.txt 7行・7 WITNESS-OK と整合。
+
+E1 erratum は 1710z キット自体には不関与（同キットは
+square-identity を主張しない）。K2160 item に 1710z xcheck の
+第三者検証セクション・erratum 相互参照を反映（amend）。
 
 ## 検証の方法
 
@@ -53,6 +79,10 @@ S₅₈ ∩ [0,a)² でなく witness(a) を検査した誤記。入れ子自体
 - 出版直前の最新 main（17:57Z 時点）で窓制限キットの xcheck は未出版
   （1735z log の「長期レーン候補」どおり・重複なし）。
 - K2214 item は 1735z レーンの da514e2e 以降の変更なしを確認後に amend。
+- 1710z xcheck 出版前の最新 main（18:5xZ 再取得）で 1710z キットの
+  xcheck は未出版・K2160 item は取得時 original と byte-identical
+  （sha256 一致）を確認後に amend・K2214 item は 7962c04c 以降の
+  変更なしを確認後に 未解決5 のみ更新。
 
 ## 判断・開示
 
@@ -65,7 +95,8 @@ S₅₈ ∩ [0,a)² でなく witness(a) を検査した誤記。入れ子自体
 
 ## 次回候補
 
-1. 1710z 対角連鎖キット（a=52..58・7証人）の第三者検証は未実施。
+1. ~~1710z 対角連鎖キット（a=52..58・7証人）の第三者検証~~ →
+   当セッションで完了（XCHECK_1710 OK）。
 2. K2214 未解決の extras 証人族・1520z 証人族の窓制限監査（sw58 と
    同様の累積和表で box-fit を超える面があるか）。
 3. 連鎖 a=59.. の延長と無限成長集合の紙構成（E1 により「square 切り出し」
