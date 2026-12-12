@@ -30,13 +30,16 @@ artifacts:
   note: 全証人の dihedral タイトボックス計算 + 独立述語による全証人再検証（36/36 違反0）
 - path: research/experiments/2d-strip-embed-1520z-20261212/scripts/embed_gen.py
   role: code
-  note: 素朴埋め込み閉包（baseline）とタイトボックス埋め込みの全盤面比較・改善面の埋め込み証人生成
+  note: 素朴埋め込み閉包（baseline）とタイトボックス埋め込みの全盤面比較・改善面の埋め込み証人生成。1545z 第三者検証で「83面のうち従属面62面は本スクリプトの伝播範囲（ソース盤面内）から出ない」再現性ギャップを指摘され置換候補（主張の数学的正しさは第三者検証で確認済み）
 - path: research/experiments/2d-strip-embed-1520z-20261212/output/improved_faces.json
   role: data
   note: 改善83面の一覧（face・新下限・baseline・出典box）+ タイトボックス一覧（output/boxes.json）+ フロンティア8面の埋め込み証人（output/frontier_witnesses.json）
 - path: research/experiments/2d-strip-embed-1520z-20261212/output/verify_frontier.json
   role: data
   note: フロンティア8面の独立述語検証（8/8 WITNESS-OK）
+- path: research/experiments/2d-strip-embed-1520z-thirdparty-xcheck-1545z-20261212/README.md
+  role: proof
+  note: 第三者検証キット（1545z 長期レーン）。X1-X6 all PASS・83面閉包の独立実装による完全再現・embed_gen.py 再現性ギャップの記録
 scope: >-
   曲線4点ゲーム（q=4）の2D格子容量 cap(a,b) の構成的下限。すべての
   下限は明示証人による存在証明（独立行列式述語 det[[x²+y²,x,y,1]] の
@@ -81,6 +84,24 @@ scope: >-
 チェーン a=8..17（10）+ extras a=15..40（26）の全証人が独立述語で
 違反 0（このホストでの交叉確認・K2160/K2162 の健全性の追加証拠）。
 
+## 第三者検証（1545z セッション追記）
+
+- 独立セッション（長期レーン）が第三者検証キット
+  `2d-strip-embed-1520z-thirdparty-xcheck-1545z-20261212` を出版:
+  - X1 輸送ピン（fix 3f0ba36f 後 9/9）・X2 verify_witness.py 1415z
+    キットと byte-exact・X3 ソース証人36個を**独立第3述語**
+    （Fraction 外接円・垂直二等分線公式・コード共有ゼロ）で再検証
+    36/36 違反0・X4 タイトボックス36個の独立再計算全件一致・
+    X5 フロンティア8面の埋め込み証人 8/8 違反0・
+    X6 改善面閉包83面を独立実装で再計算し面集合・値が完全一致。
+  - **所見（要対応・主張の誤りではない）**: 出版版 embed_gen.py は
+    83面のうち21面（ソース盤面内）しか再現しない。従属面62面
+    （例: (9,13)..(9,24)）はタイトボックスの翻訳自由な伝播で
+    導出されるが、出版スクリプトの伝播ループがソース盤面範囲内に
+    制限されているため出力されない。83面リスト自体は独立実装で
+    数学的に正しいと確認済み（xcheckキットの
+    indep_closure_check.py が全量導出コードを補完）。
+
 ## 未解決（次回候補）
 
 1. **cap(9,13) ≥ 20?** — colprof5 9 13 20。UNSAT なら cap(9,13) = 19 が
@@ -90,6 +111,8 @@ scope: >-
 3. cap(13,17) ≥ 25?・cap(15,17) ≥ 26?（overfill 継続）。
 4. 全称疑問: cap(9,b) ≥ b+7 はどこまで続くか（position(9) ≤ 27 と
    結合すると有限で停止しなければならない）。
+5. embed_gen.py を従属面伝播を含む版へ置換（1545z 第三者検証の
+   再現性ギャップ所見・主張の誤りではない）。
 
 ## エピステミック状態
 
