@@ -1,0 +1,43 @@
+# class-11779 lane (rows r7899-r7957, 59 rows, FULL CLASS) dup obligations,
+# consolidated 6/6 and value-registered 2026-12-12 ~00:4xZ, BEFORE launch
+# (lane staged unlaunched; launch strictly AFTER this registration is
+# published on main). Third party (repo-side long-term lane session),
+# authored from primary lane output dirs (knowledge root, read-only)
+# with every expectation cross-checked against the partner-side raws in
+# input/partners-gather-11779.txt (byte-exact gather, 48 files).
+#
+# Kinds:
+#   backward  = partner row (lower row id, earlier lane) already measured
+#               with a published raw; the 11779 lane's fresh measurement of
+#               <row> must reproduce the partner's verdict AND node count
+#               exactly (gate done AND third done).
+#   crosspair = both sides of the pair measured in closeout-queue order
+#               9001 -> 11426 -> 11779; the FIRST side is now measured and
+#               value-registered here, so the 11779 side (second) carries the
+#               same node-exact reproduction obligation.
+#
+# Expectation sources:
+#   ranks3-5  = preanalysis kit ranks3-5-backward-dup-pins.txt
+#               (sha256 a61123b2..., authored 2026-12-09 from repo data
+#               only) for OB1-OB4 -- re-verified here from primary raws.
+#   9001raw   = 9001 lane primary raws + published raw-done-9001.txt
+#               (sha256 021edbeb...) for OB5 -- NEW value registration in
+#               this kit (the pairing alone was pinned in the 9001 closeout
+#               kit n11-9001-closeout-delta-census-2110z-20261209; the
+#               measured values were not previously registered as r7904's
+#               expectation).
+#   11426raw  = 11426 lane primary raws + mid-flight third-party dup audit
+#               (commit 2ef51a4a, 2026-12-12) + final-census kit
+#               n11-11426-final-census-0030z-20261212 (commit 1d6ca6df)
+#               for OB6.
+#
+# Columns: id,row,kind,ledger_group_key,partner_row,partner_class,partner_lane,gate_expect,third_expect,source
+OB1,7901,backward,1153484454560333824:544,1738,6040,_n11-173rd-class6040-lane,2 6015947 15000000,2 7117839 15000000 pair-identical,ranks3-5
+OB2,7903,backward,1152921504606912512:672,1697,5535,_n11-172nd-class5535-lane,2 3089328 15000000,2 3550888 15000000 pair-identical,ranks3-5
+OB3,7906,backward,1441152018197512192:131073,6416,8583,_n11-179th-class8583-lane,2 4004771 15000000,2 4650316 15000000 pair-identical,ranks3-5
+OB4,7911,backward,1152921504606912544:544,1899,14338,_n11-205th-class14338-lane,2 2922363 15000000,2 3323757 15000000 pair-identical,ranks3-5
+OB5,7904,crosspair,1152921779484819456:544,7679,9001,_n11-186th-class9001-lane,2 4317721 15000000,2 4997170 15000000 pair-identical,9001raw
+OB6,7931,crosspair,1224979236083728384:131073,7822,11426,_n11-187th-class11426-lane,2 5089195 15000000,2 5940971 15000000 pair-identical,11426raw
+# Verdict mix on the partner side: LOSS(2) x6 (no WIN rows among the six).
+# No verdict is consumed here; all rows remain adoption-pending scratch;
+# WIN/LOSS adjudication is chain-owner only. 11x11 empty board: UNKNOWN.

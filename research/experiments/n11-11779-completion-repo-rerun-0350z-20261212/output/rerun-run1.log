@@ -1,0 +1,25 @@
+OK   R0.pin input/obligations-prereg-11779.csv | MATCH
+OK   R0.pin input/queue-drain-expectations.corrected.csv | MATCH
+OK   R0.pin input/results-gate-11779.published.csv | MATCH
+OK   R0.pin input/stage4-11779-census-expectations.txt | MATCH
+OK   R0.pin scripts/published/final_11779_census_owner.py | MATCH
+OK   R0.pin scripts/published/obligations_lane_side.py | MATCH
+OK   R0.pin verify-published/census-run1.log | MATCH
+OK   R0.pin verify-published/census-run2.log | MATCH
+OK   R0.pin verify-published/obligations-run1.log | MATCH
+OK   R0.pin verify-published/obligations-run2.log | MATCH
+OK   R0.gather sha256 pin | ce769fc67aef7e05
+OK   R1.gather unpacks 721 files | got 721
+OK   R1.gather round-trip byte-exact | 223995 bytes rebuilt vs 223995
+OK   R2.published results CSV covers rows 7899-7957 | got 59 rows
+OK   R2.facts reconstructed from published results CSV | 59 lines
+OK   R3.results CSV re-derived 59/59 from raws, all fields match | bad=0 derived=59
+OK   R4.adapt single LANE constant in final_11779_census_owner.py | count=1
+OK   R4.adapt single LANE constant in obligations_lane_side.py | count=1
+OK   R4.obligations rerun exit 0 (x2) | rc=0,0
+OK   R4.obligations rerun deterministic (run1==run2) | 
+OK   R4.obligations rerun == published obligations-run1.log (byte-exact) | 3178 vs 3178 chars
+OK   R4.census rerun exit 0 (x2) | rc=0,0
+OK   R4.census rerun deterministic (run1==run2) | 
+OK   R4.census rerun == published census-run1.log (byte-exact) | 2113 vs 2113 chars
+REPO_RERUN_11779_OK=24 BAD=0
