@@ -1,0 +1,13 @@
+# their-verifier-rerun.txt -- record of re-running the PUBLISHED verifier
+# (verify_xcheck60m_r6687.py of the 0900z kit) from this session's fetched copy
+# of the 0900z kit, twice, and comparing with the published transcripts.
+# Executed: 2026-12-12 09:13:22Z (recorded in the kit at authoring time)
+
+rerun1 exit=0  rerun2 exit=0
+rerun1 == rerun2 : byte-identical
+rerun1 == published verify-run1.txt : byte-identical
+published verify-run1 == verify-run2 : byte-identical
+sha256 rerun1: 83e77bd2be225ea335b750fa4e7ec43f675b41e7a0577962f4c9f5a6df4173b9
+sha256 published verify-run1.txt: 83e77bd2be225ea335b750fa4e7ec43f675b41e7a0577962f4c9f5a6df4173b9
+tail of rerun1:
+VERIFY_OK=31 VERIFY_BAD=0
