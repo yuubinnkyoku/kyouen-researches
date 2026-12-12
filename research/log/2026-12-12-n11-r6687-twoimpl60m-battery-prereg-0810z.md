@@ -46,7 +46,7 @@ escalation step for r6687: a two-implementation 60M battery.
      (the same k18cal every lane launch runs; k18.input.csv sha256
      `40a6aa78aa4eb7696b06347057d89e6baea2181a60cc0391759234b88ffb2629`
      == fleet pin), plus the k18 third prefix
-     `third,k18cal,5,88,88,2,3206199,1825655`;
+     `third,k18cal,5,88,88,2,3206199,1825665`;
   2. r6687 gate 1 pass @30M reproduces the lane-recorded INDET form
      exactly: replay fields 4-8 == `103,0,30000000,0,30000000`
      (a replica-vs-fleet pin on the very target row, possible because
@@ -81,3 +81,17 @@ escalation step for r6687: a two-implementation 60M battery.
 - nodes are df-pn ledger counts, not distances; no verdict for the 11x11
   empty board is implied by any row outcome. 11x11 empty board: UNKNOWN.
 - check.py / build.py not run (no repo checkout; customary disclosure).
+
+## Erratum (before any battery row was run)
+
+The first push of this pre-registration (commit 3c9cc2d3) contained a
+transcription typo in the k18 third prefix expectation: `1825655`
+instead of the correct `1825665` (the value recorded in the published
+primary records: r3005 battery kit output/k18cal.third.txt, r5961
+battery kit, and the 11779 lane completion kit raw-k18cal.txt, all
+`third,k18cal,5,88,88,2,3206199,1825665,...,ttOverwrites=66792`).
+The battery script's calibration gate ABORTED on the typo at 08:06:01Z
+exactly as designed, before any r6687 row was attempted. This erratum
+corrects the expectation. The k18 gate 2/2 expectation
+(`88,0,15000000,2,2794769`) was unaffected. Relaunch follows this
+correction; no battery result predates it.
