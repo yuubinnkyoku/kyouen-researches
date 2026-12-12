@@ -13,7 +13,10 @@ colfull4  (6,12)@18 (T=18)            UNSAT        691930      691930  OK
 colprof4  (6,9)@15  (T=15)            UNSAT       1610596     1610596  OK
 colprof4  (7,7)@14  (T=14)            SAT            28074        28074  OK
 colprof4  (7,7)@15  (T=15)            UNSAT        686004      686004  OK
+colprof4  (6,10)@16 (T=16)            UNSAT       2167008     2167008  OK
 
 # sumPruned・checks も全 run で完全一致（JSON 記録を参照）。
 # 追記: (6,10)@15 colprof4 SAT も2回起動で同一結果（8,687n・witness同一）。
-# 結論: 7/7 完全一致・決定性確認。
+# 追記2: (6,10)@16 colprof4 UNSAT も2回実行で nodes/sumPruned/checks 完全一致
+# （2,167,008n・ms のみ相違 287,999/277,195）。
+# 結論: 8/8 完全一致・決定性確認。
