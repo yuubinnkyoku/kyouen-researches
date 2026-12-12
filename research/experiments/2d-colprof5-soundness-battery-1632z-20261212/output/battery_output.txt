@@ -1,0 +1,22 @@
+# colprof5 soundness battery (2026-12-12 1632Z)
+# calibration: (7,7)@14 colprof5 SAT nodes=28074 (matches 1555z lane published value)
+(4,5)@9: indep=SAT(3136n) colprof5=SAT(506n) AGREE witOK [0s]
+(4,5)@10: indep=UNSAT(14113n) colprof5=UNSAT(1n) AGREE [0s]
+(4,5)@11: indep=UNSAT(8296n) colprof5=UNSAT(1n) AGREE [1s]
+(5,5)@10: indep=UNSAT(124520n) colprof5=UNSAT(6305n) AGREE [2s]
+(5,5)@11: indep=UNSAT(81399n) colprof5=UNSAT(1214n) AGREE [2s]
+(5,5)@12: indep=UNSAT(53348n) colprof5=UNSAT(1n) AGREE [3s]
+(4,6)@11: indep=UNSAT(72944n) colprof5=UNSAT(1n) AGREE [3s]
+(4,6)@12: indep=UNSAT(44548n) colprof5=UNSAT(1n) AGREE [4s]
+(4,6)@13: indep=UNSAT(26626n) colprof5=UNSAT(1n) AGREE [4s]
+(5,6)@12: indep=UNSAT(535914n) colprof5=UNSAT(5266n) AGREE [7s]
+(5,6)@13: indep=UNSAT(359655n) colprof5=UNSAT(1n) AGREE [10s]
+(3,8)@9: indep=SAT(23n) colprof5=SAT(3n) AGREE witOK [10s]
+(3,8)@10: indep=UNSAT(126674n) colprof5=UNSAT(1n) AGREE [11s]
+(6,6)@13: indep=UNSAT(3134288n) colprof5=UNSAT(39652n) AGREE [45s]
+(6,6)@14: indep=UNSAT(2200060n) colprof5=UNSAT(1n) AGREE [66s]
+==== BATTERY: 15 points, 0 fails ====
+
+# witness cross-verification with published independent checker (det4 family):
+{"a": 4, "b": 5, "T": 9, "nPoints": 9, "forbiddenQuads": 0, "verdict": "WITNESS-OK"}
+{"a": 3, "b": 8, "T": 9, "nPoints": 9, "forbiddenQuads": 0, "verdict": "WITNESS-OK"}
