@@ -1,0 +1,52 @@
+#!/bin/sh
+# x1_pin_check.sh — X1: verify every input/ file in this xcheck kit against
+# the sha256 pins of the SOURCE kits (byte-exact copies), GENERATED from the
+# two source MANIFEST-sha256 files (no hand transcription):
+#   1555z kit MANIFEST (output/extdiag_18..28; no ./ prefix in that file)
+#   1645z kit MANIFEST (input/*, output/extdiag_29..51, boxes, frontier)
+# scripts/verify_witness.py is pinned identically in both source kits.
+cd "$(dirname "$0")/.."
+fail=0; n=0
+check() { n=$((n+1)); got=$(sha256sum "$1" | cut -d" " -f1); if [ "$got" = "$2" ]; then echo "PASS $1"; else fail=$((fail+1)); echo "FAIL $1 want=$2 got=$got"; fi; }
+check input/chain1555z_extdiag_18x18_25.json 6c8a6179dbe5f64a8a8ade210874b2c038120916940ce13829f239f3d3e26803
+check input/chain1555z_extdiag_19x19_26.json b0a8c0aa97f6c6d72abd396afe12ae28b1c01119689dfe3aefc31620d50c0541
+check input/chain1555z_extdiag_20x20_27.json 3874dfb9145bdcb2243f385c7e084095f5fd020d9b357e6bc564265b2605191d
+check input/chain1555z_extdiag_21x21_28.json eadde5c3697bbe919c13d09c3c0989bc2d398dc7f3a77baf03d9f43cc1376352
+check input/chain1555z_extdiag_22x22_29.json e1468fe304540fe40a71dd165833f9ba3d31770e36cac374f216044ae0bc90f3
+check input/chain1555z_extdiag_23x23_30.json b7eef131dc61a5e5a4d5e34fdea4d5bf05c61eef9446913427d727dbdc8c5a3d
+check input/chain1555z_extdiag_24x24_31.json 6c3febbcbb8fcb782ec8d510ff5a382ecc5f9c863615cec2a39f90a70ac865dc
+check input/chain1555z_extdiag_25x25_32.json d89b613e9a4fa1d9082b3812c655e0c6567ffe681efb2118aa7a63eee9a7d6b9
+check input/chain1555z_extdiag_26x26_33.json ee8cd8af6f33d8863331263689b52520a4fbb63f840bc7410e20276f90cfc757
+check input/chain1555z_extdiag_27x27_34.json 389d4e9e005ca60e38e95fc746ef489b5fbac5b51f6551816c7603441dedc1b7
+check input/seed_extdiag_28x28_35.json a257b2431509c5a36ae37dfa62b47f3a1227ebe0e0b69297de6301d579196008
+check input/chain1645z_extdiag_29x29_36.json be484c12bf0fc327af3506fcaf4e77d257af2ed89b20ced938a81c9f9aa30422
+check input/chain1645z_extdiag_30x30_37.json 544a4984d892f6d76fd5896515903108324d98c03a703d84b895f94eeccb010b
+check input/chain1645z_extdiag_31x31_38.json 6a2b411475594d854bc0ca34c02d80c882ecc2ab300365ddd4936147ed784201
+check input/chain1645z_extdiag_32x32_39.json 2fcd5398ba0079958fc0d07783859b6b4c12dbc044c5f339cfc921d303578fd5
+check input/chain1645z_extdiag_33x33_40.json 147c55bf16b10e3f2247b26c105a80e0cbc09c0584713d043df0c11c64c38321
+check input/chain1645z_extdiag_34x34_41.json db5b6520d920dc996f4c2763d8bc3582bddaa4860e0237a4b0d704000882a832
+check input/chain1645z_extdiag_35x35_42.json 46af75e868495900268be660615ce44b3e94fac6d9c3ec16db341bc8ae7f2605
+check input/chain1645z_extdiag_36x36_43.json 0a65aa1eb3286d3eee0df061ef722d42645ddaa598fb6a932ce78bc8ea457e33
+check input/chain1645z_extdiag_37x37_44.json 3dbd5d7852e1f9b1f1d14f2942c0cf82fb786f8ddb5f5797a6ce45ec47cd0925
+check input/chain1645z_extdiag_38x38_45.json 59c238ba25675b9d4b66aa6abd0f528ed57c620ceffb40221ee26b634f83265b
+check input/chain1645z_extdiag_39x39_46.json fe0bc2374ae650e1b11ca85b8902cc2636104165a557faa62681ea85b72ac61b
+check input/chain1645z_extdiag_40x40_47.json d0c47e067a81f3e33f62fd611913c37c4877c821dd1847e2ec92ec48319d0d98
+check input/chain1645z_extdiag_41x41_48.json f6bd2f7f5587c866dcc8a204ac9778d01d1acac22128aaea9702849d31256155
+check input/chain1645z_extdiag_42x42_49.json 1a7787983006e7fa04415ac81e396dcd9f9bbeda8bead6009a2184fedea793b5
+check input/chain1645z_extdiag_43x43_50.json 7fea41b323f7c4841b7d999a893972d46a7c81cb3a9297b95c7e50b10d97926c
+check input/chain1645z_extdiag_44x44_51.json 76111c6d14130f990f7efc765af28c686aba3b466e2f9cf46aefd1d2ed45e852
+check input/chain1645z_extdiag_45x45_52.json 545c02d09878e22a93b29101ecca2d0bc18b6d47d2317b2fd6ec8bfa3092159b
+check input/chain1645z_extdiag_46x46_53.json 99f673bc89b4b45c69fbbd5c07a60b3727f2f66a7d1b2448637ee9f1c6a95a9d
+check input/chain1645z_extdiag_47x47_54.json 616cc1b81eb8db47d971c796dc92e2c2692fa1d8c5be39706f048e068eafb11a
+check input/chain1645z_extdiag_48x48_55.json 1fc59d1abe2ceaaaed771ffc562827de60afbd14428b829a38f2ba0e53eb9a65
+check input/chain1645z_extdiag_49x49_56.json ccb96eff3d02b7ff8c613f24484368fc7b26ab0d534bddbb80cba2c03f41c0b5
+check input/chain1645z_extdiag_50x50_57.json b1f74dac39a5d4d56b2de819eee679c4476dbde6be4ca01782b9a43c94face94
+check input/chain1645z_extdiag_51x51_58.json 7fa85243063aad2a40880ce9b6a237bf7ec483c2a63b22d48741ddf8d51ec7cc
+check input/extras_boxes.json 20756dfa1dca5a9f745c2f633009a64c9396e05890da1f8439fd036b276448f1
+check input/faces_improved_1555z.json 84d75bcb74ab5d39ea1e190140f980471b9c17e43adfaf20a11c6cbb8ab21924
+check input/published_improved_faces.json 3130302d8f3b907efcb220ec04bdff03466781cd48c16d017d58cd6fcdec2445
+check input/boxes_29to51.json aab0bf3b6121454e8a4e3f773df65f0bef59f07eac729c904a4e72a8a6ff01fe
+check input/verify_frontier2.json 09f3ad69b8cc6ec24042032363cf2485d96077f0d37cd098aa5758bb11af29aa
+check scripts/verify_witness.py 9c1346e3ee4eaf04b0d90f16d56500dcaadebdf88c5d009a4ce8822c4498e753
+echo "X1 pin check: $n files, $fail failures"
+[ $fail -eq 0 ] && echo "X1-PIN-OK" || echo "X1-PIN-FAIL"
