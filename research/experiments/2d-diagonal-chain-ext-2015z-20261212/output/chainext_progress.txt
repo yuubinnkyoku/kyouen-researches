@@ -1,4 +1,12 @@
 2026-12-12T20:16:30Z START a=65 (seed extdiag_64x64_71.json, published 1830z kit witness, direct extdiag_fast.js invocation)
 2026-12-12T20:18:51Z DONE a=65 T=72 (phase1 (+1, add 1624)) [step_65.log; witness re-verified verify_witness.py WITNESS-OK 20:19:25Z]
 2026-12-12T20:21:00Z START a=66 (seed extdiag_65x65_72.json, run_66.sh)
-2026-12-12T20:22:51Z DONE a=66 T=73 (phase1 (+1, add 1451)) [step_66.log; witness re-verified verify_witness.py WITNESS-OK 20:47Z; run_66.sh died after step (a=67 not started; recovery = rerun extdiag_fast.js with seed extdiag_66x66_73.json)]
+2026-12-12T20:22:51Z DONE a=66 T=73 (phase1 (+1, add 1451)) [step_66.log; witness re-verified verify_witness.py WITNESS-OK 20:47Z; run_66.sh died after step]
+2026-12-12T20:28:05Z run_67.sh v1 bug: ${prev_a+7} is bash parameter expansion (not arithmetic) -> seed path wrong -> garbage T=2 outputs for a=67..69 in 1s; all garbage deleted; no valid file overwritten
+2026-12-12T20:28:36Z START a=67
+2026-12-12T20:30:57Z DONE a=67 T=74
+2026-12-12T20:30:57Z START a=68
+2026-12-12T20:35:18Z DONE a=68 T=75
+2026-12-12T20:35:18Z START a=69
+2026-12-12T20:40:06Z DONE a=69 T=76
+2026-12-12T20:40:06Z RUN67_DONE

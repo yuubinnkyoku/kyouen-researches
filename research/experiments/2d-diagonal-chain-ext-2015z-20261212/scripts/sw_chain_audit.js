@@ -74,10 +74,14 @@ function addSrc(w, b, T, src) { if (!(T > 0)) return; srcs.push({ w, b, T, src }
   for (const [k, v] of Object.entries(sw58)) { const [w, b] = k.split(',').map(Number); addSrc(w, b, v[0], 'sw58'); }
   const sw64 = J(PUB + '/sw64_table.json');
   for (const [k, v] of Object.entries(sw64)) { const [w, b] = k.split(',').map(Number); addSrc(w, b, v[0], 'sw64'); }
-  // S_65 window table (published in the 2015z kit) as baseline when auditing a>=66
-  if (A >= 66 && fs.existsSync(OUT.replace(/out\d+$/, 'out65') + '/sw65_table.json')) {
-    const sw65 = J(OUT.replace(/out\d+$/, 'out65') + '/sw65_table.json');
-    for (const [k, v] of Object.entries(sw65)) { const [w, b] = k.split(',').map(Number); addSrc(w, b, v[0], 'sw65'); }
+  // S_65..S_{a-1} window tables (published in the 2015z kit) as baseline when auditing larger a
+  for (let p = 65; p < A; p++) {
+    const dir = OUT.replace(new RegExp('out\\d+$'), 'out' + p);
+    const tp = dir + '/sw' + p + '_table.json';
+    if (fs.existsSync(tp)) {
+      const swp = J(tp);
+      for (const [k, v] of Object.entries(swp)) { const [w, b] = k.split(',').map(Number); addSrc(w, b, v[0], 'sw' + p); }
+    }
   }
 }
 function tightBoxesOf(pts) {
