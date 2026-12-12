@@ -62,7 +62,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parents[1]
 OUT = HERE / 'output'
-CERTS = OUT / 'cost72b-certs'
+CERTS = OUT / 'class2-lane-cost72b-certificates'  # consolidated 2026-12-12: byte-identical twins of cost72b-certs/* (sha256 verified); cost72b-certs copies removed
 
 def git_blob_sha(path):
     data = Path(path).read_bytes()
