@@ -1,0 +1,53 @@
+{
+ "boxFaces": [
+  {
+   "a": 70,
+   "tightBox": [
+    37,
+    69
+   ],
+   "T": 77,
+   "face": "cap(37,69) >= 77",
+   "s69tableValue": 76,
+   "deltaVsS69": 1,
+   "diagonalFace": "cap(70,70) >= 77 (monotone from box)"
+  },
+  {
+   "a": 71,
+   "tightBox": [
+    38,
+    69
+   ],
+   "T": 78,
+   "face": "cap(38,69) >= 78",
+   "s69tableValue": 76,
+   "deltaVsS69": 2,
+   "diagonalFace": "cap(71,71) >= 78 (monotone from box)"
+  },
+  {
+   "a": 72,
+   "tightBox": [
+    38,
+    72
+   ],
+   "T": 79,
+   "face": "cap(38,72) >= 79",
+   "s69tableValue": null,
+   "deltaVsS69": "b>69 (no S69 entry; monotone baseline via (38,69)>=76)",
+   "diagonalFace": "cap(72,72) >= 79 (monotone from box)"
+  },
+  {
+   "a": 73,
+   "tightBox": [
+    38,
+    73
+   ],
+   "T": 80,
+   "face": "cap(38,73) >= 80",
+   "s69tableValue": null,
+   "deltaVsS69": "b>69 (no S69 entry; monotone baseline via (38,69)>=76)",
+   "diagonalFace": "cap(73,73) >= 80 (monotone from box)"
+  }
+ ],
+ "note": "baseline for b>69 faces = monotone coverage of published cap(38,69)>=76 (S69 table); full complete-baseline audit deferred to the S73 window-table session"
+}
