@@ -1,9 +1,14 @@
 # MANIFEST-sha256 — parabola-s-extension-1830z-20261212
-# キットファイルの sha256（kit 相対パス・s(31)=9 出版時点のスナップショット）。
-# output/ の2ファイルは掃引ドライバが追記する生ログ（n=32..42 k=9 の結果は順次追記・
-# 追記コミットで本MANIFESTは更新される）。
+# キットファイルの sha256（エラータ出版 2026-12-12T20:2xZ 時点のスナップショット）。
+# 20:1xZ に satsearch.mjs の m≥65 マスクエイリアシングを発見（K2219）。
+# 掃引は全停止され、search_log は n=31（k=8 完全不在）+ n=32（エイリアシング由来の
+# 10点証人・s(32) ≤ 10 の根拠）の2行で確定。chainB_progress.txt は掃引停止までの
+# 生記録（kill による空 raw の DONE 行を含む・n=33..36 は結果なし）。
 # scripts は出版 1550z キットを pin 参照（同梱なし）:
 #   satsearch.mjs e8c02278…・geom.py e73cba0f…・gen_instances.py ae072f6b…・verify_new_witnesses.py 850489a1…
-README.md a0d99ecffac3850a04dc0df6dd366300e6f62e5d81efd5e6e4cc2571f883806a
-output/search_log_reset7.jsonl 031848925a3e98af841f41be0f4dafc69cec6ddfe92e2ee79656de1beb21d410
-output/chainB_progress.txt da2abbec56a5a5fec26f57b1d5fe581b129f3f38a5c7fcd935b966d5ba9a129d
+#   ※ satsearch.mjs は n≥32（m≥65）で不健全（K2219）・n≥32 の探索には
+#     independent_satcheck.mjs（1350z・BigInt・39633e72…）を使用すること。
+README.md c813e27f5c87b0bd996c4c78ecb917e45f76482ab04d69406823a916223a62a2
+output/search_log_reset7.jsonl 2ac901d572a0f7d3120b15b13e065cc5e5dcff8483a9c418e8724cc2abce2c2a
+output/chainB_progress.txt 821d11bb33b547b666da8f0b6ab946640516d18c15f4526cb3195205430b2d0a
+output/erratum_n32_aliasing.md 6dc3a9381082e1bd4d6b9d939c637f1b089e9f1a92f3eea2fa5555dff40676e6
