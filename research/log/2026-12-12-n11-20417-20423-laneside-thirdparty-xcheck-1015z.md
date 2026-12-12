@@ -62,3 +62,14 @@ the lane owner and the 0900z session.
 adoption-pending scratch; WIN/LOSS adjudication chain-owner only;
 nodes are df-pn ledger counts, not distances. No lane file written,
 no driver launched by this session.
+
+## Addendum (~10:45Z): OB-e r6884==r912 discharged live (third-party)
+
+r6884 landed at 10:39:09Z and was verified live read-only within
+minutes: gate 4/4 node-exact @15M result=2 nodes=2,448,637 (pin
+match), key echo 1152922741557428224/66048 (pin key), third A/B
+pair-identical clean result=2 nodes=2,748,333 (pin match), done
+files consistent, registry r912 tuple exact match. OB-e DISCHARGED.
+All five landed 20417-side obligations are now third-party verified
+(r6849, r6851, r6869, r6876, r6884). Kit README X9 + output/
+livecheck-r6884.txt added; MANIFEST regenerated (16 entries).
