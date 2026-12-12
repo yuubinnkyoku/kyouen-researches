@@ -1,0 +1,111 @@
+{
+ "a": 2,
+ "b": 7,
+ "m": 23,
+ "fixedSumsCount": 33,
+ "avail": [
+  8,
+  14,
+  25,
+  33,
+  35,
+  38,
+  39,
+  41,
+  42,
+  43
+ ],
+ "triplesInAvail": 10,
+ "completionsCount": 1,
+ "completions": [
+  {
+   "triples": [
+    "3/11/22",
+    "17/18/21",
+    "20/21/22"
+   ],
+   "u": 8
+  }
+ ],
+ "trials": [
+  {
+   "assignment": [
+    "3/11/22",
+    "17/18/21",
+    "20/21/22"
+   ],
+   "u": 8,
+   "checked": 111930,
+   "badPtolemy": 9,
+   "badRational": 9,
+   "disagree": 0,
+   "valid": false
+  },
+  {
+   "assignment": [
+    "3/11/22",
+    "20/21/22",
+    "17/18/21"
+   ],
+   "u": 8,
+   "checked": 111930,
+   "badPtolemy": 11,
+   "badRational": 11,
+   "disagree": 0,
+   "valid": false
+  },
+  {
+   "assignment": [
+    "17/18/21",
+    "3/11/22",
+    "20/21/22"
+   ],
+   "u": 8,
+   "checked": 111930,
+   "badPtolemy": 17,
+   "badRational": 17,
+   "disagree": 0,
+   "valid": false
+  },
+  {
+   "assignment": [
+    "17/18/21",
+    "20/21/22",
+    "3/11/22"
+   ],
+   "u": 8,
+   "checked": 111930,
+   "badPtolemy": 10,
+   "badRational": 10,
+   "disagree": 0,
+   "valid": false
+  },
+  {
+   "assignment": [
+    "20/21/22",
+    "3/11/22",
+    "17/18/21"
+   ],
+   "u": 8,
+   "checked": 111930,
+   "badPtolemy": 20,
+   "badRational": 20,
+   "disagree": 0,
+   "valid": false
+  },
+  {
+   "assignment": [
+    "20/21/22",
+    "17/18/21",
+    "3/11/22"
+   ],
+   "u": 8,
+   "checked": 111930,
+   "badPtolemy": 14,
+   "badRational": 14,
+   "disagree": 0,
+   "valid": false
+  }
+ ],
+ "allInvalid": true
+}

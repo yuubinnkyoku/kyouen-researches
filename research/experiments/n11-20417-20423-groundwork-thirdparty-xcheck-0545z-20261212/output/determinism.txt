@@ -1,0 +1,3 @@
+verify_20417_20423_pins.py: run1 vs run2 (RAW_DIR=self-contained mode): byte-identical (diff empty), both exit 0
+run-mount.log (default mount mode) vs run1.log: identical except line 1 (mode header), all 18 OK lines byte-identical
+FINAL20417XCHECK_OK=18 BAD=0 in all three runs

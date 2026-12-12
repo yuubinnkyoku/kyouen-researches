@@ -1,0 +1,6 @@
+# verify_hostbin60m.py -- mode RAW_DIR=/home/user/knowledge/kyouen-research/_n11-r6687-gate60m-hostbin-20261212/output
+OK   k18 calibration == fleet expectation 88,0,15000000,2,2794769, key 1152921504606848033:268435456
+OK   r6687 30M calibration == lane-recorded INDET form 103,0,30000000,0,30000000, key 1152922054363713536:32
+OK   r6687 60M battery 4/4 node-exact 103,0,60000000,1,30861702, key 1152922054363713536:32
+OK   r6687.hostbin60m.done == '1 30861702 60000000'
+FINALHOSTBIN60M_OK=4 BAD=0

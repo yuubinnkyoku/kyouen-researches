@@ -1,0 +1,1444 @@
+OK  D0.planner_classes=789 (expect 789)
+OK  D0.expectation_stages=4 (expect 4)
+OK  D1.class_1016_rows=55 (expect 55)
+OK  D1.class_1016_DRAIN_STAGE_COMPLETE (55/55 measured, remaining_keys 0, secured)
+OK  D2.class_9001_rows=59 (expect 59)
+OK  D2.class_9001_DRAIN_STAGE_COMPLETE (59/59 measured, remaining_keys 0, secured)
+OK  D3.class_11426_rows=59 (expect 59)
+OK  D3.class_11426_DRAIN_STAGE_COMPLETE (59/59 measured, remaining_keys 0, secured)
+OK  D4.class_11779_rows=59 (expect 59)
+OK  D4.class_11779_DRAIN_STAGE_COMPLETE (59/59 measured, remaining_keys 0, secured)
+OK  D5.baseline_row_present
+OK  D5.stage_1_raw_deltas==new_raw_rows (39/39)
+OK  D5.stage_1_keys_delta==new_measured_keys (39)
+OK  D5.stage_1_union_delta==gate_delta (39)
+OK  D5.stage_2_raw_deltas==new_raw_rows (59/59)
+OK  D5.stage_2_keys_delta==new_measured_keys (55)
+OK  D5.stage_2_union_delta==gate_delta (59)
+OK  D5.stage_3_raw_deltas==new_raw_rows (59/59)
+OK  D5.stage_3_keys_delta==new_measured_keys (54)
+OK  D5.stage_3_union_delta==gate_delta (59)
+OK  D5.stage_4_raw_deltas==new_raw_rows (59/59)
+OK  D5.stage_4_keys_delta==new_measured_keys (53)
+OK  D5.stage_4_union_delta==gate_delta (59)
+== TOTAL OK=23 BAD=0 PARTIAL=0
+== S0 pins ==
+OK   S0.pin census1445z/class-planner.csv | MATCH
+OK   S0.pin census1445z/closed-groups.csv | MATCH
+OK   S0.pin census1445z/key-secured-gain.txt | MATCH
+OK   S0.pin census1445z/ledger-v2-report.txt | MATCH
+OK   S0.pin census1445z/raw-done-snapshot.txt.part1of5 | MATCH
+OK   S0.pin census1445z/raw-done-snapshot.txt.part2of5 | MATCH
+OK   S0.pin census1445z/raw-done-snapshot.txt.part3of5 | MATCH
+OK   S0.pin census1445z/raw-done-snapshot.txt.part4of5 | MATCH
+OK   S0.pin census1445z/raw-done-snapshot.txt.part5of5 | MATCH
+OK   S0.pin drain_check.py | MATCH
+OK   S0.pin dup-partner-predictions-11779.txt | MATCH
+OK   S0.pin ledger-measured-rows.csv.part1of2 | MATCH
+OK   S0.pin ledger-measured-rows.csv.part2of2 | MATCH
+OK   S0.pin obligations-11779.csv | MATCH
+OK   S0.pin probe-worklist.csv | MATCH
+OK   S0.pin queue-drain-expectations.corrected.csv | MATCH
+OK   S0.pin ranks3-5-backward-dup-pins.txt | MATCH
+OK   S0.pin raw-done-9001.txt | MATCH
+OK   S0.pin stage4-11779-census-expectations.txt | MATCH
+OK   S0.engine host_bin pin | 36542394eb3f7ab0
+OK   S0.engine third_impl pin | 08ea958ff59c3234
+== S1 lane final state ==
+OK   S1.file r7899.done
+OK   S1.file r7899.third.done
+OK   S1.file r7899.15000000.pp1.out
+OK   S1.file r7899.15000000.pp2.out
+OK   S1.file r7899.15000000.pp3.out
+OK   S1.file r7899.15000000.pp4.out
+OK   S1.file r7899.third.A.15000000
+OK   S1.file r7899.third.B.15000000
+OK   S1.file r7900.done
+OK   S1.file r7900.third.done
+OK   S1.file r7900.15000000.pp1.out
+OK   S1.file r7900.15000000.pp2.out
+OK   S1.file r7900.15000000.pp3.out
+OK   S1.file r7900.15000000.pp4.out
+OK   S1.file r7900.third.A.15000000
+OK   S1.file r7900.third.B.15000000
+OK   S1.file r7901.done
+OK   S1.file r7901.third.done
+OK   S1.file r7901.15000000.pp1.out
+OK   S1.file r7901.15000000.pp2.out
+OK   S1.file r7901.15000000.pp3.out
+OK   S1.file r7901.15000000.pp4.out
+OK   S1.file r7901.third.A.15000000
+OK   S1.file r7901.third.B.15000000
+OK   S1.file r7902.done
+OK   S1.file r7902.third.done
+OK   S1.file r7902.15000000.pp1.out
+OK   S1.file r7902.15000000.pp2.out
+OK   S1.file r7902.15000000.pp3.out
+OK   S1.file r7902.15000000.pp4.out
+OK   S1.file r7902.third.A.15000000
+OK   S1.file r7902.third.B.15000000
+OK   S1.file r7903.done
+OK   S1.file r7903.third.done
+OK   S1.file r7903.15000000.pp1.out
+OK   S1.file r7903.15000000.pp2.out
+OK   S1.file r7903.15000000.pp3.out
+OK   S1.file r7903.15000000.pp4.out
+OK   S1.file r7903.third.A.15000000
+OK   S1.file r7903.third.B.15000000
+OK   S1.file r7904.done
+OK   S1.file r7904.third.done
+OK   S1.file r7904.15000000.pp1.out
+OK   S1.file r7904.15000000.pp2.out
+OK   S1.file r7904.15000000.pp3.out
+OK   S1.file r7904.15000000.pp4.out
+OK   S1.file r7904.third.A.15000000
+OK   S1.file r7904.third.B.15000000
+OK   S1.file r7905.done
+OK   S1.file r7905.third.done
+OK   S1.file r7905.15000000.pp1.out
+OK   S1.file r7905.15000000.pp2.out
+OK   S1.file r7905.15000000.pp3.out
+OK   S1.file r7905.15000000.pp4.out
+OK   S1.file r7905.third.A.15000000
+OK   S1.file r7905.third.B.15000000
+OK   S1.file r7906.done
+OK   S1.file r7906.third.done
+OK   S1.file r7906.15000000.pp1.out
+OK   S1.file r7906.15000000.pp2.out
+OK   S1.file r7906.15000000.pp3.out
+OK   S1.file r7906.15000000.pp4.out
+OK   S1.file r7906.third.A.15000000
+OK   S1.file r7906.third.B.15000000
+OK   S1.file r7907.done
+OK   S1.file r7907.third.done
+OK   S1.file r7907.15000000.pp1.out
+OK   S1.file r7907.15000000.pp2.out
+OK   S1.file r7907.15000000.pp3.out
+OK   S1.file r7907.15000000.pp4.out
+OK   S1.file r7907.third.A.15000000
+OK   S1.file r7907.third.B.15000000
+OK   S1.file r7908.done
+OK   S1.file r7908.third.done
+OK   S1.file r7908.15000000.pp1.out
+OK   S1.file r7908.15000000.pp2.out
+OK   S1.file r7908.15000000.pp3.out
+OK   S1.file r7908.15000000.pp4.out
+OK   S1.file r7908.third.A.15000000
+OK   S1.file r7908.third.B.15000000
+OK   S1.file r7909.done
+OK   S1.file r7909.third.done
+OK   S1.file r7909.15000000.pp1.out
+OK   S1.file r7909.15000000.pp2.out
+OK   S1.file r7909.15000000.pp3.out
+OK   S1.file r7909.15000000.pp4.out
+OK   S1.file r7909.third.A.15000000
+OK   S1.file r7909.third.B.15000000
+OK   S1.file r7910.done
+OK   S1.file r7910.third.done
+OK   S1.file r7910.15000000.pp1.out
+OK   S1.file r7910.15000000.pp2.out
+OK   S1.file r7910.15000000.pp3.out
+OK   S1.file r7910.15000000.pp4.out
+OK   S1.file r7910.third.A.15000000
+OK   S1.file r7910.third.B.15000000
+OK   S1.file r7911.done
+OK   S1.file r7911.third.done
+OK   S1.file r7911.15000000.pp1.out
+OK   S1.file r7911.15000000.pp2.out
+OK   S1.file r7911.15000000.pp3.out
+OK   S1.file r7911.15000000.pp4.out
+OK   S1.file r7911.third.A.15000000
+OK   S1.file r7911.third.B.15000000
+OK   S1.file r7912.done
+OK   S1.file r7912.third.done
+OK   S1.file r7912.15000000.pp1.out
+OK   S1.file r7912.15000000.pp2.out
+OK   S1.file r7912.15000000.pp3.out
+OK   S1.file r7912.15000000.pp4.out
+OK   S1.file r7912.third.A.15000000
+OK   S1.file r7912.third.B.15000000
+OK   S1.file r7913.done
+OK   S1.file r7913.third.done
+OK   S1.file r7913.15000000.pp1.out
+OK   S1.file r7913.15000000.pp2.out
+OK   S1.file r7913.15000000.pp3.out
+OK   S1.file r7913.15000000.pp4.out
+OK   S1.file r7913.third.A.15000000
+OK   S1.file r7913.third.B.15000000
+OK   S1.file r7914.done
+OK   S1.file r7914.third.done
+OK   S1.file r7914.15000000.pp1.out
+OK   S1.file r7914.15000000.pp2.out
+OK   S1.file r7914.15000000.pp3.out
+OK   S1.file r7914.15000000.pp4.out
+OK   S1.file r7914.third.A.15000000
+OK   S1.file r7914.third.B.15000000
+OK   S1.file r7915.done
+OK   S1.file r7915.third.done
+OK   S1.file r7915.15000000.pp1.out
+OK   S1.file r7915.15000000.pp2.out
+OK   S1.file r7915.15000000.pp3.out
+OK   S1.file r7915.15000000.pp4.out
+OK   S1.file r7915.third.A.15000000
+OK   S1.file r7915.third.B.15000000
+OK   S1.file r7916.done
+OK   S1.file r7916.third.done
+OK   S1.file r7916.15000000.pp1.out
+OK   S1.file r7916.15000000.pp2.out
+OK   S1.file r7916.15000000.pp3.out
+OK   S1.file r7916.15000000.pp4.out
+OK   S1.file r7916.third.A.15000000
+OK   S1.file r7916.third.B.15000000
+OK   S1.file r7917.done
+OK   S1.file r7917.third.done
+OK   S1.file r7917.15000000.pp1.out
+OK   S1.file r7917.15000000.pp2.out
+OK   S1.file r7917.15000000.pp3.out
+OK   S1.file r7917.15000000.pp4.out
+OK   S1.file r7917.third.A.15000000
+OK   S1.file r7917.third.B.15000000
+OK   S1.file r7918.done
+OK   S1.file r7918.third.done
+OK   S1.file r7918.15000000.pp1.out
+OK   S1.file r7918.15000000.pp2.out
+OK   S1.file r7918.15000000.pp3.out
+OK   S1.file r7918.15000000.pp4.out
+OK   S1.file r7918.third.A.15000000
+OK   S1.file r7918.third.B.15000000
+OK   S1.file r7919.done
+OK   S1.file r7919.third.done
+OK   S1.file r7919.15000000.pp1.out
+OK   S1.file r7919.15000000.pp2.out
+OK   S1.file r7919.15000000.pp3.out
+OK   S1.file r7919.15000000.pp4.out
+OK   S1.file r7919.third.A.15000000
+OK   S1.file r7919.third.B.15000000
+OK   S1.file r7920.done
+OK   S1.file r7920.third.done
+OK   S1.file r7920.15000000.pp1.out
+OK   S1.file r7920.15000000.pp2.out
+OK   S1.file r7920.15000000.pp3.out
+OK   S1.file r7920.15000000.pp4.out
+OK   S1.file r7920.third.A.15000000
+OK   S1.file r7920.third.B.15000000
+OK   S1.file r7921.done
+OK   S1.file r7921.third.done
+OK   S1.file r7921.15000000.pp1.out
+OK   S1.file r7921.15000000.pp2.out
+OK   S1.file r7921.15000000.pp3.out
+OK   S1.file r7921.15000000.pp4.out
+OK   S1.file r7921.third.A.15000000
+OK   S1.file r7921.third.B.15000000
+OK   S1.file r7922.done
+OK   S1.file r7922.third.done
+OK   S1.file r7922.15000000.pp1.out
+OK   S1.file r7922.15000000.pp2.out
+OK   S1.file r7922.15000000.pp3.out
+OK   S1.file r7922.15000000.pp4.out
+OK   S1.file r7922.third.A.15000000
+OK   S1.file r7922.third.B.15000000
+OK   S1.file r7923.done
+OK   S1.file r7923.third.done
+OK   S1.file r7923.15000000.pp1.out
+OK   S1.file r7923.15000000.pp2.out
+OK   S1.file r7923.15000000.pp3.out
+OK   S1.file r7923.15000000.pp4.out
+OK   S1.file r7923.third.A.15000000
+OK   S1.file r7923.third.B.15000000
+OK   S1.file r7924.done
+OK   S1.file r7924.third.done
+OK   S1.file r7924.15000000.pp1.out
+OK   S1.file r7924.15000000.pp2.out
+OK   S1.file r7924.15000000.pp3.out
+OK   S1.file r7924.15000000.pp4.out
+OK   S1.file r7924.third.A.15000000
+OK   S1.file r7924.third.B.15000000
+OK   S1.file r7925.done
+OK   S1.file r7925.third.done
+OK   S1.file r7925.15000000.pp1.out
+OK   S1.file r7925.15000000.pp2.out
+OK   S1.file r7925.15000000.pp3.out
+OK   S1.file r7925.15000000.pp4.out
+OK   S1.file r7925.third.A.15000000
+OK   S1.file r7925.third.B.15000000
+OK   S1.file r7926.done
+OK   S1.file r7926.third.done
+OK   S1.file r7926.15000000.pp1.out
+OK   S1.file r7926.15000000.pp2.out
+OK   S1.file r7926.15000000.pp3.out
+OK   S1.file r7926.15000000.pp4.out
+OK   S1.file r7926.third.A.15000000
+OK   S1.file r7926.third.B.15000000
+OK   S1.file r7927.done
+OK   S1.file r7927.third.done
+OK   S1.file r7927.15000000.pp1.out
+OK   S1.file r7927.15000000.pp2.out
+OK   S1.file r7927.15000000.pp3.out
+OK   S1.file r7927.15000000.pp4.out
+OK   S1.file r7927.third.A.15000000
+OK   S1.file r7927.third.B.15000000
+OK   S1.file r7928.done
+OK   S1.file r7928.third.done
+OK   S1.file r7928.15000000.pp1.out
+OK   S1.file r7928.15000000.pp2.out
+OK   S1.file r7928.15000000.pp3.out
+OK   S1.file r7928.15000000.pp4.out
+OK   S1.file r7928.third.A.15000000
+OK   S1.file r7928.third.B.15000000
+OK   S1.file r7929.done
+OK   S1.file r7929.third.done
+OK   S1.file r7929.15000000.pp1.out
+OK   S1.file r7929.15000000.pp2.out
+OK   S1.file r7929.15000000.pp3.out
+OK   S1.file r7929.15000000.pp4.out
+OK   S1.file r7929.third.A.15000000
+OK   S1.file r7929.third.B.15000000
+OK   S1.file r7930.done
+OK   S1.file r7930.third.done
+OK   S1.file r7930.15000000.pp1.out
+OK   S1.file r7930.15000000.pp2.out
+OK   S1.file r7930.15000000.pp3.out
+OK   S1.file r7930.15000000.pp4.out
+OK   S1.file r7930.third.A.15000000
+OK   S1.file r7930.third.B.15000000
+OK   S1.file r7931.done
+OK   S1.file r7931.third.done
+OK   S1.file r7931.15000000.pp1.out
+OK   S1.file r7931.15000000.pp2.out
+OK   S1.file r7931.15000000.pp3.out
+OK   S1.file r7931.15000000.pp4.out
+OK   S1.file r7931.third.A.15000000
+OK   S1.file r7931.third.B.15000000
+OK   S1.file r7932.done
+OK   S1.file r7932.third.done
+OK   S1.file r7932.15000000.pp1.out
+OK   S1.file r7932.15000000.pp2.out
+OK   S1.file r7932.15000000.pp3.out
+OK   S1.file r7932.15000000.pp4.out
+OK   S1.file r7932.third.A.15000000
+OK   S1.file r7932.third.B.15000000
+OK   S1.file r7933.done
+OK   S1.file r7933.third.done
+OK   S1.file r7933.15000000.pp1.out
+OK   S1.file r7933.15000000.pp2.out
+OK   S1.file r7933.15000000.pp3.out
+OK   S1.file r7933.15000000.pp4.out
+OK   S1.file r7933.third.A.15000000
+OK   S1.file r7933.third.B.15000000
+OK   S1.file r7934.done
+OK   S1.file r7934.third.done
+OK   S1.file r7934.15000000.pp1.out
+OK   S1.file r7934.15000000.pp2.out
+OK   S1.file r7934.15000000.pp3.out
+OK   S1.file r7934.15000000.pp4.out
+OK   S1.file r7934.third.A.15000000
+OK   S1.file r7934.third.B.15000000
+OK   S1.file r7935.done
+OK   S1.file r7935.third.done
+OK   S1.file r7935.15000000.pp1.out
+OK   S1.file r7935.15000000.pp2.out
+OK   S1.file r7935.15000000.pp3.out
+OK   S1.file r7935.15000000.pp4.out
+OK   S1.file r7935.third.A.15000000
+OK   S1.file r7935.third.B.15000000
+OK   S1.file r7936.done
+OK   S1.file r7936.third.done
+OK   S1.file r7936.15000000.pp1.out
+OK   S1.file r7936.15000000.pp2.out
+OK   S1.file r7936.15000000.pp3.out
+OK   S1.file r7936.15000000.pp4.out
+OK   S1.file r7936.third.A.15000000
+OK   S1.file r7936.third.B.15000000
+OK   S1.file r7937.done
+OK   S1.file r7937.third.done
+OK   S1.file r7937.15000000.pp1.out
+OK   S1.file r7937.15000000.pp2.out
+OK   S1.file r7937.15000000.pp3.out
+OK   S1.file r7937.15000000.pp4.out
+OK   S1.file r7937.third.A.15000000
+OK   S1.file r7937.third.B.15000000
+OK   S1.file r7938.done
+OK   S1.file r7938.third.done
+OK   S1.file r7938.15000000.pp1.out
+OK   S1.file r7938.15000000.pp2.out
+OK   S1.file r7938.15000000.pp3.out
+OK   S1.file r7938.15000000.pp4.out
+OK   S1.file r7938.third.A.15000000
+OK   S1.file r7938.third.B.15000000
+OK   S1.file r7939.done
+OK   S1.file r7939.third.done
+OK   S1.file r7939.15000000.pp1.out
+OK   S1.file r7939.15000000.pp2.out
+OK   S1.file r7939.15000000.pp3.out
+OK   S1.file r7939.15000000.pp4.out
+OK   S1.file r7939.third.A.15000000
+OK   S1.file r7939.third.B.15000000
+OK   S1.file r7940.done
+OK   S1.file r7940.third.done
+OK   S1.file r7940.15000000.pp1.out
+OK   S1.file r7940.15000000.pp2.out
+OK   S1.file r7940.15000000.pp3.out
+OK   S1.file r7940.15000000.pp4.out
+OK   S1.file r7940.third.A.15000000
+OK   S1.file r7940.third.B.15000000
+OK   S1.file r7941.done
+OK   S1.file r7941.third.done
+OK   S1.file r7941.15000000.pp1.out
+OK   S1.file r7941.15000000.pp2.out
+OK   S1.file r7941.15000000.pp3.out
+OK   S1.file r7941.15000000.pp4.out
+OK   S1.file r7941.third.A.15000000
+OK   S1.file r7941.third.B.15000000
+OK   S1.file r7942.done
+OK   S1.file r7942.third.done
+OK   S1.file r7942.15000000.pp1.out
+OK   S1.file r7942.15000000.pp2.out
+OK   S1.file r7942.15000000.pp3.out
+OK   S1.file r7942.15000000.pp4.out
+OK   S1.file r7942.third.A.15000000
+OK   S1.file r7942.third.B.15000000
+OK   S1.file r7943.done
+OK   S1.file r7943.third.done
+OK   S1.file r7943.15000000.pp1.out
+OK   S1.file r7943.15000000.pp2.out
+OK   S1.file r7943.15000000.pp3.out
+OK   S1.file r7943.15000000.pp4.out
+OK   S1.file r7943.third.A.15000000
+OK   S1.file r7943.third.B.15000000
+OK   S1.file r7944.done
+OK   S1.file r7944.third.done
+OK   S1.file r7944.15000000.pp1.out
+OK   S1.file r7944.15000000.pp2.out
+OK   S1.file r7944.15000000.pp3.out
+OK   S1.file r7944.15000000.pp4.out
+OK   S1.file r7944.third.A.15000000
+OK   S1.file r7944.third.B.15000000
+OK   S1.file r7945.done
+OK   S1.file r7945.third.done
+OK   S1.file r7945.15000000.pp1.out
+OK   S1.file r7945.15000000.pp2.out
+OK   S1.file r7945.15000000.pp3.out
+OK   S1.file r7945.15000000.pp4.out
+OK   S1.file r7945.third.A.15000000
+OK   S1.file r7945.third.B.15000000
+OK   S1.file r7946.done
+OK   S1.file r7946.third.done
+OK   S1.file r7946.15000000.pp1.out
+OK   S1.file r7946.15000000.pp2.out
+OK   S1.file r7946.15000000.pp3.out
+OK   S1.file r7946.15000000.pp4.out
+OK   S1.file r7946.third.A.15000000
+OK   S1.file r7946.third.B.15000000
+OK   S1.file r7947.done
+OK   S1.file r7947.third.done
+OK   S1.file r7947.15000000.pp1.out
+OK   S1.file r7947.15000000.pp2.out
+OK   S1.file r7947.15000000.pp3.out
+OK   S1.file r7947.15000000.pp4.out
+OK   S1.file r7947.third.A.15000000
+OK   S1.file r7947.third.B.15000000
+OK   S1.file r7948.done
+OK   S1.file r7948.third.done
+OK   S1.file r7948.15000000.pp1.out
+OK   S1.file r7948.15000000.pp2.out
+OK   S1.file r7948.15000000.pp3.out
+OK   S1.file r7948.15000000.pp4.out
+OK   S1.file r7948.third.A.15000000
+OK   S1.file r7948.third.B.15000000
+OK   S1.file r7949.done
+OK   S1.file r7949.third.done
+OK   S1.file r7949.15000000.pp1.out
+OK   S1.file r7949.15000000.pp2.out
+OK   S1.file r7949.15000000.pp3.out
+OK   S1.file r7949.15000000.pp4.out
+OK   S1.file r7949.third.A.15000000
+OK   S1.file r7949.third.B.15000000
+OK   S1.file r7950.done
+OK   S1.file r7950.third.done
+OK   S1.file r7950.15000000.pp1.out
+OK   S1.file r7950.15000000.pp2.out
+OK   S1.file r7950.15000000.pp3.out
+OK   S1.file r7950.15000000.pp4.out
+OK   S1.file r7950.third.A.15000000
+OK   S1.file r7950.third.B.15000000
+OK   S1.file r7951.done
+OK   S1.file r7951.third.done
+OK   S1.file r7951.15000000.pp1.out
+OK   S1.file r7951.15000000.pp2.out
+OK   S1.file r7951.15000000.pp3.out
+OK   S1.file r7951.15000000.pp4.out
+OK   S1.file r7951.third.A.15000000
+OK   S1.file r7951.third.B.15000000
+OK   S1.file r7952.done
+OK   S1.file r7952.third.done
+OK   S1.file r7952.15000000.pp1.out
+OK   S1.file r7952.15000000.pp2.out
+OK   S1.file r7952.15000000.pp3.out
+OK   S1.file r7952.15000000.pp4.out
+OK   S1.file r7952.third.A.15000000
+OK   S1.file r7952.third.B.15000000
+OK   S1.file r7953.done
+OK   S1.file r7953.third.done
+OK   S1.file r7953.15000000.pp1.out
+OK   S1.file r7953.15000000.pp2.out
+OK   S1.file r7953.15000000.pp3.out
+OK   S1.file r7953.15000000.pp4.out
+OK   S1.file r7953.third.A.15000000
+OK   S1.file r7953.third.B.15000000
+OK   S1.file r7954.done
+OK   S1.file r7954.third.done
+OK   S1.file r7954.15000000.pp1.out
+OK   S1.file r7954.15000000.pp2.out
+OK   S1.file r7954.15000000.pp3.out
+OK   S1.file r7954.15000000.pp4.out
+OK   S1.file r7954.third.A.15000000
+OK   S1.file r7954.third.B.15000000
+OK   S1.file r7955.done
+OK   S1.file r7955.third.done
+OK   S1.file r7955.15000000.pp1.out
+OK   S1.file r7955.15000000.pp2.out
+OK   S1.file r7955.15000000.pp3.out
+OK   S1.file r7955.15000000.pp4.out
+OK   S1.file r7955.third.A.15000000
+OK   S1.file r7955.third.B.15000000
+OK   S1.file r7956.done
+OK   S1.file r7956.third.done
+OK   S1.file r7956.15000000.pp1.out
+OK   S1.file r7956.15000000.pp2.out
+OK   S1.file r7956.15000000.pp3.out
+OK   S1.file r7956.15000000.pp4.out
+OK   S1.file r7956.third.A.15000000
+OK   S1.file r7956.third.B.15000000
+OK   S1.file r7957.done
+OK   S1.file r7957.third.done
+OK   S1.file r7957.15000000.pp1.out
+OK   S1.file r7957.15000000.pp2.out
+OK   S1.file r7957.15000000.pp3.out
+OK   S1.file r7957.15000000.pp4.out
+OK   S1.file r7957.third.A.15000000
+OK   S1.file r7957.third.B.15000000
+OK   S1.rows=59 | got 59
+OK   S1.LANE11779_DONE terminal log line | 03:23:57 LANE11779_DONE (queue complete)
+OK   S1.DONE line unique
+OK   S1.zero anomaly lines | got 0
+OK   S1.LANE11779_START line(s) present | count=2
+OK   S1.ALL START lines pin host_bin prefix
+OK   S1.ALL START lines pin third prefix
+OK   S1.k18cal gate ok marker present
+== S2 row battery (59 rows) ==
+OK   S2.r7899 pp1 one replay line
+OK   S2.r7899 pp2 one replay line
+OK   S2.r7899 pp3 one replay line
+OK   S2.r7899 pp4 one replay line
+OK   S2.r7899 single cap across pp1-4 | [15000000]
+OK   S2.r7899 gate 4/4 node-exact == .done | done=2 2676377 @15000000
+OK   S2.r7899 ledger key in every replay
+OK   S2.r7899 third A/B parse
+OK   S2.r7899 third A/B pair-identity
+OK   S2.r7899 third A/B == third.done values
+OK   S2.r7899 ledger key in third raws
+OK   S2.r7899 gate done 3-field form (no marker)
+OK   S2.r7899 third.done marker form
+OK   S2.r7899 log line carries gate nodes
+OK   S2.r7900 pp1 one replay line
+OK   S2.r7900 pp2 one replay line
+OK   S2.r7900 pp3 one replay line
+OK   S2.r7900 pp4 one replay line
+OK   S2.r7900 single cap across pp1-4 | [15000000]
+OK   S2.r7900 gate 4/4 node-exact == .done | done=2 5464812 @15000000
+OK   S2.r7900 ledger key in every replay
+OK   S2.r7900 third A/B parse
+OK   S2.r7900 third A/B pair-identity
+OK   S2.r7900 third A/B == third.done values
+OK   S2.r7900 ledger key in third raws
+OK   S2.r7900 gate done 3-field form (no marker)
+OK   S2.r7900 third.done marker form
+OK   S2.r7900 log line carries gate nodes
+OK   S2.r7901 pp1 one replay line
+OK   S2.r7901 pp2 one replay line
+OK   S2.r7901 pp3 one replay line
+OK   S2.r7901 pp4 one replay line
+OK   S2.r7901 single cap across pp1-4 | [15000000]
+OK   S2.r7901 gate 4/4 node-exact == .done | done=2 6015947 @15000000
+OK   S2.r7901 ledger key in every replay
+OK   S2.r7901 third A/B parse
+OK   S2.r7901 third A/B pair-identity
+OK   S2.r7901 third A/B == third.done values
+OK   S2.r7901 ledger key in third raws
+OK   S2.r7901 gate done 3-field form (no marker)
+OK   S2.r7901 third.done marker form
+OK   S2.r7901 log line carries gate nodes
+OK   S2.r7902 pp1 one replay line
+OK   S2.r7902 pp2 one replay line
+OK   S2.r7902 pp3 one replay line
+OK   S2.r7902 pp4 one replay line
+OK   S2.r7902 single cap across pp1-4 | [15000000]
+OK   S2.r7902 gate 4/4 node-exact == .done | done=2 3122872 @15000000
+OK   S2.r7902 ledger key in every replay
+OK   S2.r7902 third A/B parse
+OK   S2.r7902 third A/B pair-identity
+OK   S2.r7902 third A/B == third.done values
+OK   S2.r7902 ledger key in third raws
+OK   S2.r7902 gate done 3-field form (no marker)
+OK   S2.r7902 third.done marker form
+OK   S2.r7902 log line carries gate nodes
+OK   S2.r7903 pp1 one replay line
+OK   S2.r7903 pp2 one replay line
+OK   S2.r7903 pp3 one replay line
+OK   S2.r7903 pp4 one replay line
+OK   S2.r7903 single cap across pp1-4 | [15000000]
+OK   S2.r7903 gate 4/4 node-exact == .done | done=2 3089328 @15000000
+OK   S2.r7903 ledger key in every replay
+OK   S2.r7903 third A/B parse
+OK   S2.r7903 third A/B pair-identity
+OK   S2.r7903 third A/B == third.done values
+OK   S2.r7903 ledger key in third raws
+OK   S2.r7903 gate done 3-field form (no marker)
+OK   S2.r7903 third.done marker form
+OK   S2.r7903 log line carries gate nodes
+OK   S2.r7904 pp1 one replay line
+OK   S2.r7904 pp2 one replay line
+OK   S2.r7904 pp3 one replay line
+OK   S2.r7904 pp4 one replay line
+OK   S2.r7904 single cap across pp1-4 | [15000000]
+OK   S2.r7904 gate 4/4 node-exact == .done | done=2 4317721 @15000000
+OK   S2.r7904 ledger key in every replay
+OK   S2.r7904 third A/B parse
+OK   S2.r7904 third A/B pair-identity
+OK   S2.r7904 third A/B == third.done values
+OK   S2.r7904 ledger key in third raws
+OK   S2.r7904 gate done 3-field form (no marker)
+OK   S2.r7904 third.done marker form
+OK   S2.r7904 log line carries gate nodes
+OK   S2.r7905 pp1 one replay line
+OK   S2.r7905 pp2 one replay line
+OK   S2.r7905 pp3 one replay line
+OK   S2.r7905 pp4 one replay line
+OK   S2.r7905 single cap across pp1-4 | [15000000]
+OK   S2.r7905 gate 4/4 node-exact == .done | done=2 6224386 @15000000
+OK   S2.r7905 ledger key in every replay
+OK   S2.r7905 third A/B parse
+OK   S2.r7905 third A/B pair-identity
+OK   S2.r7905 third A/B == third.done values
+OK   S2.r7905 ledger key in third raws
+OK   S2.r7905 gate done 3-field form (no marker)
+OK   S2.r7905 third.done marker form
+OK   S2.r7905 log line carries gate nodes
+OK   S2.r7906 pp1 one replay line
+OK   S2.r7906 pp2 one replay line
+OK   S2.r7906 pp3 one replay line
+OK   S2.r7906 pp4 one replay line
+OK   S2.r7906 single cap across pp1-4 | [15000000]
+OK   S2.r7906 gate 4/4 node-exact == .done | done=2 4004771 @15000000
+OK   S2.r7906 ledger key in every replay
+OK   S2.r7906 third A/B parse
+OK   S2.r7906 third A/B pair-identity
+OK   S2.r7906 third A/B == third.done values
+OK   S2.r7906 ledger key in third raws
+OK   S2.r7906 gate done 3-field form (no marker)
+OK   S2.r7906 third.done marker form
+OK   S2.r7906 log line carries gate nodes
+OK   S2.r7907 pp1 one replay line
+OK   S2.r7907 pp2 one replay line
+OK   S2.r7907 pp3 one replay line
+OK   S2.r7907 pp4 one replay line
+OK   S2.r7907 single cap across pp1-4 | [15000000]
+OK   S2.r7907 gate 4/4 node-exact == .done | done=2 5228467 @15000000
+OK   S2.r7907 ledger key in every replay
+OK   S2.r7907 third A/B parse
+OK   S2.r7907 third A/B pair-identity
+OK   S2.r7907 third A/B == third.done values
+OK   S2.r7907 ledger key in third raws
+OK   S2.r7907 gate done 3-field form (no marker)
+OK   S2.r7907 third.done marker form
+OK   S2.r7907 log line carries gate nodes
+OK   S2.r7908 pp1 one replay line
+OK   S2.r7908 pp2 one replay line
+OK   S2.r7908 pp3 one replay line
+OK   S2.r7908 pp4 one replay line
+OK   S2.r7908 single cap across pp1-4 | [15000000]
+OK   S2.r7908 gate 4/4 node-exact == .done | done=2 6000232 @15000000
+OK   S2.r7908 ledger key in every replay
+OK   S2.r7908 third A/B parse
+OK   S2.r7908 third A/B pair-identity
+OK   S2.r7908 third A/B == third.done values
+OK   S2.r7908 ledger key in third raws
+OK   S2.r7908 gate done 3-field form (no marker)
+OK   S2.r7908 third.done marker form
+OK   S2.r7908 log line carries gate nodes
+OK   S2.r7909 pp1 one replay line
+OK   S2.r7909 pp2 one replay line
+OK   S2.r7909 pp3 one replay line
+OK   S2.r7909 pp4 one replay line
+OK   S2.r7909 single cap across pp1-4 | [15000000]
+OK   S2.r7909 gate 4/4 node-exact == .done | done=2 5887665 @15000000
+OK   S2.r7909 ledger key in every replay
+OK   S2.r7909 third A/B parse
+OK   S2.r7909 third A/B pair-identity
+OK   S2.r7909 third A/B == third.done values
+OK   S2.r7909 ledger key in third raws
+OK   S2.r7909 gate done 3-field form (no marker)
+OK   S2.r7909 third.done marker form
+OK   S2.r7909 log line carries gate nodes
+OK   S2.r7910 pp1 one replay line
+OK   S2.r7910 pp2 one replay line
+OK   S2.r7910 pp3 one replay line
+OK   S2.r7910 pp4 one replay line
+OK   S2.r7910 single cap across pp1-4 | [15000000]
+OK   S2.r7910 gate 4/4 node-exact == .done | done=2 4097767 @15000000
+OK   S2.r7910 ledger key in every replay
+OK   S2.r7910 third A/B parse
+OK   S2.r7910 third A/B pair-identity
+OK   S2.r7910 third A/B == third.done values
+OK   S2.r7910 ledger key in third raws
+OK   S2.r7910 gate done 3-field form (no marker)
+OK   S2.r7910 third.done marker form
+OK   S2.r7910 log line carries gate nodes
+OK   S2.r7911 pp1 one replay line
+OK   S2.r7911 pp2 one replay line
+OK   S2.r7911 pp3 one replay line
+OK   S2.r7911 pp4 one replay line
+OK   S2.r7911 single cap across pp1-4 | [15000000]
+OK   S2.r7911 gate 4/4 node-exact == .done | done=2 2922363 @15000000
+OK   S2.r7911 ledger key in every replay
+OK   S2.r7911 third A/B parse
+OK   S2.r7911 third A/B pair-identity
+OK   S2.r7911 third A/B == third.done values
+OK   S2.r7911 ledger key in third raws
+OK   S2.r7911 gate done 3-field form (no marker)
+OK   S2.r7911 third.done marker form
+OK   S2.r7911 log line carries gate nodes
+OK   S2.r7912 pp1 one replay line
+OK   S2.r7912 pp2 one replay line
+OK   S2.r7912 pp3 one replay line
+OK   S2.r7912 pp4 one replay line
+OK   S2.r7912 single cap across pp1-4 | [15000000]
+OK   S2.r7912 gate 4/4 node-exact == .done | done=2 6090966 @15000000
+OK   S2.r7912 ledger key in every replay
+OK   S2.r7912 third A/B parse
+OK   S2.r7912 third A/B pair-identity
+OK   S2.r7912 third A/B == third.done values
+OK   S2.r7912 ledger key in third raws
+OK   S2.r7912 gate done 3-field form (no marker)
+OK   S2.r7912 third.done marker form
+OK   S2.r7912 log line carries gate nodes
+OK   S2.r7913 pp1 one replay line
+OK   S2.r7913 pp2 one replay line
+OK   S2.r7913 pp3 one replay line
+OK   S2.r7913 pp4 one replay line
+OK   S2.r7913 single cap across pp1-4 | [15000000]
+OK   S2.r7913 gate 4/4 node-exact == .done | done=2 4647413 @15000000
+OK   S2.r7913 ledger key in every replay
+OK   S2.r7913 third A/B parse
+OK   S2.r7913 third A/B pair-identity
+OK   S2.r7913 third A/B == third.done values
+OK   S2.r7913 ledger key in third raws
+OK   S2.r7913 gate done 3-field form (no marker)
+OK   S2.r7913 third.done marker form
+OK   S2.r7913 log line carries gate nodes
+OK   S2.r7914 pp1 one replay line
+OK   S2.r7914 pp2 one replay line
+OK   S2.r7914 pp3 one replay line
+OK   S2.r7914 pp4 one replay line
+OK   S2.r7914 single cap across pp1-4 | [15000000]
+OK   S2.r7914 gate 4/4 node-exact == .done | done=2 4964208 @15000000
+OK   S2.r7914 ledger key in every replay
+OK   S2.r7914 third A/B parse
+OK   S2.r7914 third A/B pair-identity
+OK   S2.r7914 third A/B == third.done values
+OK   S2.r7914 ledger key in third raws
+OK   S2.r7914 gate done 3-field form (no marker)
+OK   S2.r7914 third.done marker form
+OK   S2.r7914 log line carries gate nodes
+OK   S2.r7915 pp1 one replay line
+OK   S2.r7915 pp2 one replay line
+OK   S2.r7915 pp3 one replay line
+OK   S2.r7915 pp4 one replay line
+OK   S2.r7915 single cap across pp1-4 | [15000000]
+OK   S2.r7915 gate 4/4 node-exact == .done | done=2 6206002 @15000000
+OK   S2.r7915 ledger key in every replay
+OK   S2.r7915 third A/B parse
+OK   S2.r7915 third A/B pair-identity
+OK   S2.r7915 third A/B == third.done values
+OK   S2.r7915 ledger key in third raws
+OK   S2.r7915 gate done 3-field form (no marker)
+OK   S2.r7915 third.done marker form
+OK   S2.r7915 log line carries gate nodes
+OK   S2.r7916 pp1 one replay line
+OK   S2.r7916 pp2 one replay line
+OK   S2.r7916 pp3 one replay line
+OK   S2.r7916 pp4 one replay line
+OK   S2.r7916 single cap across pp1-4 | [15000000]
+OK   S2.r7916 gate 4/4 node-exact == .done | done=2 4149742 @15000000
+OK   S2.r7916 ledger key in every replay
+OK   S2.r7916 third A/B parse
+OK   S2.r7916 third A/B pair-identity
+OK   S2.r7916 third A/B == third.done values
+OK   S2.r7916 ledger key in third raws
+OK   S2.r7916 gate done 3-field form (no marker)
+OK   S2.r7916 third.done marker form
+OK   S2.r7916 log line carries gate nodes
+OK   S2.r7917 pp1 one replay line
+OK   S2.r7917 pp2 one replay line
+OK   S2.r7917 pp3 one replay line
+OK   S2.r7917 pp4 one replay line
+OK   S2.r7917 single cap across pp1-4 | [15000000]
+OK   S2.r7917 gate 4/4 node-exact == .done | done=2 9454356 @15000000
+OK   S2.r7917 ledger key in every replay
+OK   S2.r7917 third A/B parse
+OK   S2.r7917 third A/B pair-identity
+OK   S2.r7917 third A/B == third.done values
+OK   S2.r7917 ledger key in third raws
+OK   S2.r7917 gate done 3-field form (no marker)
+OK   S2.r7917 third.done marker form
+OK   S2.r7917 log line carries gate nodes
+OK   S2.r7918 pp1 one replay line
+OK   S2.r7918 pp2 one replay line
+OK   S2.r7918 pp3 one replay line
+OK   S2.r7918 pp4 one replay line
+OK   S2.r7918 single cap across pp1-4 | [15000000]
+OK   S2.r7918 gate 4/4 node-exact == .done | done=2 3627531 @15000000
+OK   S2.r7918 ledger key in every replay
+OK   S2.r7918 third A/B parse
+OK   S2.r7918 third A/B pair-identity
+OK   S2.r7918 third A/B == third.done values
+OK   S2.r7918 ledger key in third raws
+OK   S2.r7918 gate done 3-field form (no marker)
+OK   S2.r7918 third.done marker form
+OK   S2.r7918 log line carries gate nodes
+OK   S2.r7919 pp1 one replay line
+OK   S2.r7919 pp2 one replay line
+OK   S2.r7919 pp3 one replay line
+OK   S2.r7919 pp4 one replay line
+OK   S2.r7919 single cap across pp1-4 | [15000000]
+OK   S2.r7919 gate 4/4 node-exact == .done | done=2 5346423 @15000000
+OK   S2.r7919 ledger key in every replay
+OK   S2.r7919 third A/B parse
+OK   S2.r7919 third A/B pair-identity
+OK   S2.r7919 third A/B == third.done values
+OK   S2.r7919 ledger key in third raws
+OK   S2.r7919 gate done 3-field form (no marker)
+OK   S2.r7919 third.done marker form
+OK   S2.r7919 log line carries gate nodes
+OK   S2.r7920 pp1 one replay line
+OK   S2.r7920 pp2 one replay line
+OK   S2.r7920 pp3 one replay line
+OK   S2.r7920 pp4 one replay line
+OK   S2.r7920 single cap across pp1-4 | [15000000]
+OK   S2.r7920 gate 4/4 node-exact == .done | done=2 3130957 @15000000
+OK   S2.r7920 ledger key in every replay
+OK   S2.r7920 third A/B parse
+OK   S2.r7920 third A/B pair-identity
+OK   S2.r7920 third A/B == third.done values
+OK   S2.r7920 ledger key in third raws
+OK   S2.r7920 gate done 3-field form (no marker)
+OK   S2.r7920 third.done marker form
+OK   S2.r7920 log line carries gate nodes
+OK   S2.r7921 pp1 one replay line
+OK   S2.r7921 pp2 one replay line
+OK   S2.r7921 pp3 one replay line
+OK   S2.r7921 pp4 one replay line
+OK   S2.r7921 single cap across pp1-4 | [15000000]
+OK   S2.r7921 gate 4/4 node-exact == .done | done=2 3700759 @15000000
+OK   S2.r7921 ledger key in every replay
+OK   S2.r7921 third A/B parse
+OK   S2.r7921 third A/B pair-identity
+OK   S2.r7921 third A/B == third.done values
+OK   S2.r7921 ledger key in third raws
+OK   S2.r7921 gate done 3-field form (no marker)
+OK   S2.r7921 third.done marker form
+OK   S2.r7921 log line carries gate nodes
+OK   S2.r7922 pp1 one replay line
+OK   S2.r7922 pp2 one replay line
+OK   S2.r7922 pp3 one replay line
+OK   S2.r7922 pp4 one replay line
+OK   S2.r7922 single cap across pp1-4 | [15000000]
+OK   S2.r7922 gate 4/4 node-exact == .done | done=2 3433335 @15000000
+OK   S2.r7922 ledger key in every replay
+OK   S2.r7922 third A/B parse
+OK   S2.r7922 third A/B pair-identity
+OK   S2.r7922 third A/B == third.done values
+OK   S2.r7922 ledger key in third raws
+OK   S2.r7922 gate done 3-field form (no marker)
+OK   S2.r7922 third.done marker form
+OK   S2.r7922 log line carries gate nodes
+OK   S2.r7923 pp1 one replay line
+OK   S2.r7923 pp2 one replay line
+OK   S2.r7923 pp3 one replay line
+OK   S2.r7923 pp4 one replay line
+OK   S2.r7923 single cap across pp1-4 | [15000000]
+OK   S2.r7923 gate 4/4 node-exact == .done | done=2 5918852 @15000000
+OK   S2.r7923 ledger key in every replay
+OK   S2.r7923 third A/B parse
+OK   S2.r7923 third A/B pair-identity
+OK   S2.r7923 third A/B == third.done values
+OK   S2.r7923 ledger key in third raws
+OK   S2.r7923 gate done 3-field form (no marker)
+OK   S2.r7923 third.done marker form
+OK   S2.r7923 log line carries gate nodes
+OK   S2.r7924 pp1 one replay line
+OK   S2.r7924 pp2 one replay line
+OK   S2.r7924 pp3 one replay line
+OK   S2.r7924 pp4 one replay line
+OK   S2.r7924 single cap across pp1-4 | [15000000]
+OK   S2.r7924 gate 4/4 node-exact == .done | done=2 4733923 @15000000
+OK   S2.r7924 ledger key in every replay
+OK   S2.r7924 third A/B parse
+OK   S2.r7924 third A/B pair-identity
+OK   S2.r7924 third A/B == third.done values
+OK   S2.r7924 ledger key in third raws
+OK   S2.r7924 gate done 3-field form (no marker)
+OK   S2.r7924 third.done marker form
+OK   S2.r7924 log line carries gate nodes
+OK   S2.r7925 pp1 one replay line
+OK   S2.r7925 pp2 one replay line
+OK   S2.r7925 pp3 one replay line
+OK   S2.r7925 pp4 one replay line
+OK   S2.r7925 single cap across pp1-4 | [15000000]
+OK   S2.r7925 gate 4/4 node-exact == .done | done=2 2453298 @15000000
+OK   S2.r7925 ledger key in every replay
+OK   S2.r7925 third A/B parse
+OK   S2.r7925 third A/B pair-identity
+OK   S2.r7925 third A/B == third.done values
+OK   S2.r7925 ledger key in third raws
+OK   S2.r7925 gate done 3-field form (no marker)
+OK   S2.r7925 third.done marker form
+OK   S2.r7925 log line carries gate nodes
+OK   S2.r7926 pp1 one replay line
+OK   S2.r7926 pp2 one replay line
+OK   S2.r7926 pp3 one replay line
+OK   S2.r7926 pp4 one replay line
+OK   S2.r7926 single cap across pp1-4 | [15000000]
+OK   S2.r7926 gate 4/4 node-exact == .done | done=2 5163744 @15000000
+OK   S2.r7926 ledger key in every replay
+OK   S2.r7926 third A/B parse
+OK   S2.r7926 third A/B pair-identity
+OK   S2.r7926 third A/B == third.done values
+OK   S2.r7926 ledger key in third raws
+OK   S2.r7926 gate done 3-field form (no marker)
+OK   S2.r7926 third.done marker form
+OK   S2.r7926 log line carries gate nodes
+OK   S2.r7927 pp1 one replay line
+OK   S2.r7927 pp2 one replay line
+OK   S2.r7927 pp3 one replay line
+OK   S2.r7927 pp4 one replay line
+OK   S2.r7927 single cap across pp1-4 | [15000000]
+OK   S2.r7927 gate 4/4 node-exact == .done | done=2 4698920 @15000000
+OK   S2.r7927 ledger key in every replay
+OK   S2.r7927 third A/B parse
+OK   S2.r7927 third A/B pair-identity
+OK   S2.r7927 third A/B == third.done values
+OK   S2.r7927 ledger key in third raws
+OK   S2.r7927 gate done 3-field form (no marker)
+OK   S2.r7927 third.done marker form
+OK   S2.r7927 log line carries gate nodes
+OK   S2.r7928 pp1 one replay line
+OK   S2.r7928 pp2 one replay line
+OK   S2.r7928 pp3 one replay line
+OK   S2.r7928 pp4 one replay line
+OK   S2.r7928 single cap across pp1-4 | [15000000]
+OK   S2.r7928 gate 4/4 node-exact == .done | done=2 8883581 @15000000
+OK   S2.r7928 ledger key in every replay
+OK   S2.r7928 third A/B parse
+OK   S2.r7928 third A/B pair-identity
+OK   S2.r7928 third A/B == third.done values
+OK   S2.r7928 ledger key in third raws
+OK   S2.r7928 gate done 3-field form (no marker)
+OK   S2.r7928 third.done marker form
+OK   S2.r7928 log line carries gate nodes
+OK   S2.r7929 pp1 one replay line
+OK   S2.r7929 pp2 one replay line
+OK   S2.r7929 pp3 one replay line
+OK   S2.r7929 pp4 one replay line
+OK   S2.r7929 single cap across pp1-4 | [15000000]
+OK   S2.r7929 gate 4/4 node-exact == .done | done=2 3916314 @15000000
+OK   S2.r7929 ledger key in every replay
+OK   S2.r7929 third A/B parse
+OK   S2.r7929 third A/B pair-identity
+OK   S2.r7929 third A/B == third.done values
+OK   S2.r7929 ledger key in third raws
+OK   S2.r7929 gate done 3-field form (no marker)
+OK   S2.r7929 third.done marker form
+OK   S2.r7929 log line carries gate nodes
+OK   S2.r7930 pp1 one replay line
+OK   S2.r7930 pp2 one replay line
+OK   S2.r7930 pp3 one replay line
+OK   S2.r7930 pp4 one replay line
+OK   S2.r7930 single cap across pp1-4 | [15000000]
+OK   S2.r7930 gate 4/4 node-exact == .done | done=2 6126599 @15000000
+OK   S2.r7930 ledger key in every replay
+OK   S2.r7930 third A/B parse
+OK   S2.r7930 third A/B pair-identity
+OK   S2.r7930 third A/B == third.done values
+OK   S2.r7930 ledger key in third raws
+OK   S2.r7930 gate done 3-field form (no marker)
+OK   S2.r7930 third.done marker form
+OK   S2.r7930 log line carries gate nodes
+OK   S2.r7931 pp1 one replay line
+OK   S2.r7931 pp2 one replay line
+OK   S2.r7931 pp3 one replay line
+OK   S2.r7931 pp4 one replay line
+OK   S2.r7931 single cap across pp1-4 | [15000000]
+OK   S2.r7931 gate 4/4 node-exact == .done | done=2 5089195 @15000000
+OK   S2.r7931 ledger key in every replay
+OK   S2.r7931 third A/B parse
+OK   S2.r7931 third A/B pair-identity
+OK   S2.r7931 third A/B == third.done values
+OK   S2.r7931 ledger key in third raws
+OK   S2.r7931 gate done 3-field form (no marker)
+OK   S2.r7931 third.done marker form
+OK   S2.r7931 log line carries gate nodes
+OK   S2.r7932 pp1 one replay line
+OK   S2.r7932 pp2 one replay line
+OK   S2.r7932 pp3 one replay line
+OK   S2.r7932 pp4 one replay line
+OK   S2.r7932 single cap across pp1-4 | [15000000]
+OK   S2.r7932 gate 4/4 node-exact == .done | done=2 7339302 @15000000
+OK   S2.r7932 ledger key in every replay
+OK   S2.r7932 third A/B parse
+OK   S2.r7932 third A/B pair-identity
+OK   S2.r7932 third A/B == third.done values
+OK   S2.r7932 ledger key in third raws
+OK   S2.r7932 gate done 3-field form (no marker)
+OK   S2.r7932 third.done marker form
+OK   S2.r7932 log line carries gate nodes
+OK   S2.r7933 pp1 one replay line
+OK   S2.r7933 pp2 one replay line
+OK   S2.r7933 pp3 one replay line
+OK   S2.r7933 pp4 one replay line
+OK   S2.r7933 single cap across pp1-4 | [15000000]
+OK   S2.r7933 gate 4/4 node-exact == .done | done=2 4597106 @15000000
+OK   S2.r7933 ledger key in every replay
+OK   S2.r7933 third A/B parse
+OK   S2.r7933 third A/B pair-identity
+OK   S2.r7933 third A/B == third.done values
+OK   S2.r7933 ledger key in third raws
+OK   S2.r7933 gate done 3-field form (no marker)
+OK   S2.r7933 third.done marker form
+OK   S2.r7933 log line carries gate nodes
+OK   S2.r7934 pp1 one replay line
+OK   S2.r7934 pp2 one replay line
+OK   S2.r7934 pp3 one replay line
+OK   S2.r7934 pp4 one replay line
+OK   S2.r7934 single cap across pp1-4 | [15000000]
+OK   S2.r7934 gate 4/4 node-exact == .done | done=2 7030157 @15000000
+OK   S2.r7934 ledger key in every replay
+OK   S2.r7934 third A/B parse
+OK   S2.r7934 third A/B pair-identity
+OK   S2.r7934 third A/B == third.done values
+OK   S2.r7934 ledger key in third raws
+OK   S2.r7934 gate done 3-field form (no marker)
+OK   S2.r7934 third.done marker form
+OK   S2.r7934 log line carries gate nodes
+OK   S2.r7935 pp1 one replay line
+OK   S2.r7935 pp2 one replay line
+OK   S2.r7935 pp3 one replay line
+OK   S2.r7935 pp4 one replay line
+OK   S2.r7935 single cap across pp1-4 | [15000000]
+OK   S2.r7935 gate 4/4 node-exact == .done | done=2 2870010 @15000000
+OK   S2.r7935 ledger key in every replay
+OK   S2.r7935 third A/B parse
+OK   S2.r7935 third A/B pair-identity
+OK   S2.r7935 third A/B == third.done values
+OK   S2.r7935 ledger key in third raws
+OK   S2.r7935 gate done 3-field form (no marker)
+OK   S2.r7935 third.done marker form
+OK   S2.r7935 log line carries gate nodes
+OK   S2.r7936 pp1 one replay line
+OK   S2.r7936 pp2 one replay line
+OK   S2.r7936 pp3 one replay line
+OK   S2.r7936 pp4 one replay line
+OK   S2.r7936 single cap across pp1-4 | [15000000]
+OK   S2.r7936 gate 4/4 node-exact == .done | done=2 2463072 @15000000
+OK   S2.r7936 ledger key in every replay
+OK   S2.r7936 third A/B parse
+OK   S2.r7936 third A/B pair-identity
+OK   S2.r7936 third A/B == third.done values
+OK   S2.r7936 ledger key in third raws
+OK   S2.r7936 gate done 3-field form (no marker)
+OK   S2.r7936 third.done marker form
+OK   S2.r7936 log line carries gate nodes
+OK   S2.r7937 pp1 one replay line
+OK   S2.r7937 pp2 one replay line
+OK   S2.r7937 pp3 one replay line
+OK   S2.r7937 pp4 one replay line
+OK   S2.r7937 single cap across pp1-4 | [15000000]
+OK   S2.r7937 gate 4/4 node-exact == .done | done=2 7767519 @15000000
+OK   S2.r7937 ledger key in every replay
+OK   S2.r7937 third A/B parse
+OK   S2.r7937 third A/B pair-identity
+OK   S2.r7937 third A/B == third.done values
+OK   S2.r7937 ledger key in third raws
+OK   S2.r7937 gate done 3-field form (no marker)
+OK   S2.r7937 third.done marker form
+OK   S2.r7937 log line carries gate nodes
+OK   S2.r7938 pp1 one replay line
+OK   S2.r7938 pp2 one replay line
+OK   S2.r7938 pp3 one replay line
+OK   S2.r7938 pp4 one replay line
+OK   S2.r7938 single cap across pp1-4 | [15000000]
+OK   S2.r7938 gate 4/4 node-exact == .done | done=2 3771342 @15000000
+OK   S2.r7938 ledger key in every replay
+OK   S2.r7938 third A/B parse
+OK   S2.r7938 third A/B pair-identity
+OK   S2.r7938 third A/B == third.done values
+OK   S2.r7938 ledger key in third raws
+OK   S2.r7938 gate done 3-field form (no marker)
+OK   S2.r7938 third.done marker form
+OK   S2.r7938 log line carries gate nodes
+OK   S2.r7939 pp1 one replay line
+OK   S2.r7939 pp2 one replay line
+OK   S2.r7939 pp3 one replay line
+OK   S2.r7939 pp4 one replay line
+OK   S2.r7939 single cap across pp1-4 | [15000000]
+OK   S2.r7939 gate 4/4 node-exact == .done | done=2 7224691 @15000000
+OK   S2.r7939 ledger key in every replay
+OK   S2.r7939 third A/B parse
+OK   S2.r7939 third A/B pair-identity
+OK   S2.r7939 third A/B == third.done values
+OK   S2.r7939 ledger key in third raws
+OK   S2.r7939 gate done 3-field form (no marker)
+OK   S2.r7939 third.done marker form
+OK   S2.r7939 log line carries gate nodes
+OK   S2.r7940 pp1 one replay line
+OK   S2.r7940 pp2 one replay line
+OK   S2.r7940 pp3 one replay line
+OK   S2.r7940 pp4 one replay line
+OK   S2.r7940 single cap across pp1-4 | [15000000]
+OK   S2.r7940 gate 4/4 node-exact == .done | done=2 8327518 @15000000
+OK   S2.r7940 ledger key in every replay
+OK   S2.r7940 third A/B parse
+OK   S2.r7940 third A/B pair-identity
+OK   S2.r7940 third A/B == third.done values
+OK   S2.r7940 ledger key in third raws
+OK   S2.r7940 gate done 3-field form (no marker)
+OK   S2.r7940 third.done marker form
+OK   S2.r7940 log line carries gate nodes
+OK   S2.r7941 pp1 one replay line
+OK   S2.r7941 pp2 one replay line
+OK   S2.r7941 pp3 one replay line
+OK   S2.r7941 pp4 one replay line
+OK   S2.r7941 single cap across pp1-4 | [15000000]
+OK   S2.r7941 gate 4/4 node-exact == .done | done=2 9454076 @15000000
+OK   S2.r7941 ledger key in every replay
+OK   S2.r7941 third A/B parse
+OK   S2.r7941 third A/B pair-identity
+OK   S2.r7941 third A/B == third.done values
+OK   S2.r7941 ledger key in third raws
+OK   S2.r7941 gate done 3-field form (no marker)
+OK   S2.r7941 third.done marker form
+OK   S2.r7941 log line carries gate nodes
+OK   S2.r7942 pp1 one replay line
+OK   S2.r7942 pp2 one replay line
+OK   S2.r7942 pp3 one replay line
+OK   S2.r7942 pp4 one replay line
+OK   S2.r7942 single cap across pp1-4 | [15000000]
+OK   S2.r7942 gate 4/4 node-exact == .done | done=2 4893540 @15000000
+OK   S2.r7942 ledger key in every replay
+OK   S2.r7942 third A/B parse
+OK   S2.r7942 third A/B pair-identity
+OK   S2.r7942 third A/B == third.done values
+OK   S2.r7942 ledger key in third raws
+OK   S2.r7942 gate done 3-field form (no marker)
+OK   S2.r7942 third.done marker form
+OK   S2.r7942 log line carries gate nodes
+OK   S2.r7943 pp1 one replay line
+OK   S2.r7943 pp2 one replay line
+OK   S2.r7943 pp3 one replay line
+OK   S2.r7943 pp4 one replay line
+OK   S2.r7943 single cap across pp1-4 | [15000000]
+OK   S2.r7943 gate 4/4 node-exact == .done | done=2 2426273 @15000000
+OK   S2.r7943 ledger key in every replay
+OK   S2.r7943 third A/B parse
+OK   S2.r7943 third A/B pair-identity
+OK   S2.r7943 third A/B == third.done values
+OK   S2.r7943 ledger key in third raws
+OK   S2.r7943 gate done 3-field form (no marker)
+OK   S2.r7943 third.done marker form
+OK   S2.r7943 log line carries gate nodes
+OK   S2.r7944 pp1 one replay line
+OK   S2.r7944 pp2 one replay line
+OK   S2.r7944 pp3 one replay line
+OK   S2.r7944 pp4 one replay line
+OK   S2.r7944 single cap across pp1-4 | [15000000]
+OK   S2.r7944 gate 4/4 node-exact == .done | done=2 11754514 @15000000
+OK   S2.r7944 ledger key in every replay
+OK   S2.r7944 third A/B parse
+OK   S2.r7944 third A/B pair-identity
+OK   S2.r7944 third A/B == third.done values
+OK   S2.r7944 ledger key in third raws
+OK   S2.r7944 gate done 3-field form (no marker)
+OK   S2.r7944 third.done marker form
+OK   S2.r7944 log line carries gate nodes
+OK   S2.r7945 pp1 one replay line
+OK   S2.r7945 pp2 one replay line
+OK   S2.r7945 pp3 one replay line
+OK   S2.r7945 pp4 one replay line
+OK   S2.r7945 single cap across pp1-4 | [15000000]
+OK   S2.r7945 gate 4/4 node-exact == .done | done=2 5270663 @15000000
+OK   S2.r7945 ledger key in every replay
+OK   S2.r7945 third A/B parse
+OK   S2.r7945 third A/B pair-identity
+OK   S2.r7945 third A/B == third.done values
+OK   S2.r7945 ledger key in third raws
+OK   S2.r7945 gate done 3-field form (no marker)
+OK   S2.r7945 third.done marker form
+OK   S2.r7945 log line carries gate nodes
+OK   S2.r7946 pp1 one replay line
+OK   S2.r7946 pp2 one replay line
+OK   S2.r7946 pp3 one replay line
+OK   S2.r7946 pp4 one replay line
+OK   S2.r7946 single cap across pp1-4 | [15000000]
+OK   S2.r7946 gate 4/4 node-exact == .done | done=2 3060559 @15000000
+OK   S2.r7946 ledger key in every replay
+OK   S2.r7946 third A/B parse
+OK   S2.r7946 third A/B pair-identity
+OK   S2.r7946 third A/B == third.done values
+OK   S2.r7946 ledger key in third raws
+OK   S2.r7946 gate done 3-field form (no marker)
+OK   S2.r7946 third.done marker form
+OK   S2.r7946 log line carries gate nodes
+OK   S2.r7947 pp1 one replay line
+OK   S2.r7947 pp2 one replay line
+OK   S2.r7947 pp3 one replay line
+OK   S2.r7947 pp4 one replay line
+OK   S2.r7947 single cap across pp1-4 | [15000000]
+OK   S2.r7947 gate 4/4 node-exact == .done | done=2 2844026 @15000000
+OK   S2.r7947 ledger key in every replay
+OK   S2.r7947 third A/B parse
+OK   S2.r7947 third A/B pair-identity
+OK   S2.r7947 third A/B == third.done values
+OK   S2.r7947 ledger key in third raws
+OK   S2.r7947 gate done 3-field form (no marker)
+OK   S2.r7947 third.done marker form
+OK   S2.r7947 log line carries gate nodes
+OK   S2.r7948 pp1 one replay line
+OK   S2.r7948 pp2 one replay line
+OK   S2.r7948 pp3 one replay line
+OK   S2.r7948 pp4 one replay line
+OK   S2.r7948 single cap across pp1-4 | [15000000]
+OK   S2.r7948 gate 4/4 node-exact == .done | done=2 5333662 @15000000
+OK   S2.r7948 ledger key in every replay
+OK   S2.r7948 third A/B parse
+OK   S2.r7948 third A/B pair-identity
+OK   S2.r7948 third A/B == third.done values
+OK   S2.r7948 ledger key in third raws
+OK   S2.r7948 gate done 3-field form (no marker)
+OK   S2.r7948 third.done marker form
+OK   S2.r7948 log line carries gate nodes
+OK   S2.r7949 pp1 one replay line
+OK   S2.r7949 pp2 one replay line
+OK   S2.r7949 pp3 one replay line
+OK   S2.r7949 pp4 one replay line
+OK   S2.r7949 single cap across pp1-4 | [15000000]
+OK   S2.r7949 gate 4/4 node-exact == .done | done=2 6632057 @15000000
+OK   S2.r7949 ledger key in every replay
+OK   S2.r7949 third A/B parse
+OK   S2.r7949 third A/B pair-identity
+OK   S2.r7949 third A/B == third.done values
+OK   S2.r7949 ledger key in third raws
+OK   S2.r7949 gate done 3-field form (no marker)
+OK   S2.r7949 third.done marker form
+OK   S2.r7949 log line carries gate nodes
+OK   S2.r7950 pp1 one replay line
+OK   S2.r7950 pp2 one replay line
+OK   S2.r7950 pp3 one replay line
+OK   S2.r7950 pp4 one replay line
+OK   S2.r7950 single cap across pp1-4 | [15000000]
+OK   S2.r7950 gate 4/4 node-exact == .done | done=2 2033298 @15000000
+OK   S2.r7950 ledger key in every replay
+OK   S2.r7950 third A/B parse
+OK   S2.r7950 third A/B pair-identity
+OK   S2.r7950 third A/B == third.done values
+OK   S2.r7950 ledger key in third raws
+OK   S2.r7950 gate done 3-field form (no marker)
+OK   S2.r7950 third.done marker form
+OK   S2.r7950 log line carries gate nodes
+OK   S2.r7951 pp1 one replay line
+OK   S2.r7951 pp2 one replay line
+OK   S2.r7951 pp3 one replay line
+OK   S2.r7951 pp4 one replay line
+OK   S2.r7951 single cap across pp1-4 | [15000000]
+OK   S2.r7951 gate 4/4 node-exact == .done | done=2 4034159 @15000000
+OK   S2.r7951 ledger key in every replay
+OK   S2.r7951 third A/B parse
+OK   S2.r7951 third A/B pair-identity
+OK   S2.r7951 third A/B == third.done values
+OK   S2.r7951 ledger key in third raws
+OK   S2.r7951 gate done 3-field form (no marker)
+OK   S2.r7951 third.done marker form
+OK   S2.r7951 log line carries gate nodes
+OK   S2.r7952 pp1 one replay line
+OK   S2.r7952 pp2 one replay line
+OK   S2.r7952 pp3 one replay line
+OK   S2.r7952 pp4 one replay line
+OK   S2.r7952 single cap across pp1-4 | [15000000]
+OK   S2.r7952 gate 4/4 node-exact == .done | done=2 4606555 @15000000
+OK   S2.r7952 ledger key in every replay
+OK   S2.r7952 third A/B parse
+OK   S2.r7952 third A/B pair-identity
+OK   S2.r7952 third A/B == third.done values
+OK   S2.r7952 ledger key in third raws
+OK   S2.r7952 gate done 3-field form (no marker)
+OK   S2.r7952 third.done marker form
+OK   S2.r7952 log line carries gate nodes
+OK   S2.r7953 pp1 one replay line
+OK   S2.r7953 pp2 one replay line
+OK   S2.r7953 pp3 one replay line
+OK   S2.r7953 pp4 one replay line
+OK   S2.r7953 single cap across pp1-4 | [15000000]
+OK   S2.r7953 gate 4/4 node-exact == .done | done=2 6912671 @15000000
+OK   S2.r7953 ledger key in every replay
+OK   S2.r7953 third A/B parse
+OK   S2.r7953 third A/B pair-identity
+OK   S2.r7953 third A/B == third.done values
+OK   S2.r7953 ledger key in third raws
+OK   S2.r7953 gate done 3-field form (no marker)
+OK   S2.r7953 third.done marker form
+OK   S2.r7953 log line carries gate nodes
+OK   S2.r7954 pp1 one replay line
+OK   S2.r7954 pp2 one replay line
+OK   S2.r7954 pp3 one replay line
+OK   S2.r7954 pp4 one replay line
+OK   S2.r7954 single cap across pp1-4 | [15000000]
+OK   S2.r7954 gate 4/4 node-exact == .done | done=2 3228966 @15000000
+OK   S2.r7954 ledger key in every replay
+OK   S2.r7954 third A/B parse
+OK   S2.r7954 third A/B pair-identity
+OK   S2.r7954 third A/B == third.done values
+OK   S2.r7954 ledger key in third raws
+OK   S2.r7954 gate done 3-field form (no marker)
+OK   S2.r7954 third.done marker form
+OK   S2.r7954 log line carries gate nodes
+OK   S2.r7955 pp1 one replay line
+OK   S2.r7955 pp2 one replay line
+OK   S2.r7955 pp3 one replay line
+OK   S2.r7955 pp4 one replay line
+OK   S2.r7955 single cap across pp1-4 | [15000000]
+OK   S2.r7955 gate 4/4 node-exact == .done | done=2 3807191 @15000000
+OK   S2.r7955 ledger key in every replay
+OK   S2.r7955 third A/B parse
+OK   S2.r7955 third A/B pair-identity
+OK   S2.r7955 third A/B == third.done values
+OK   S2.r7955 ledger key in third raws
+OK   S2.r7955 gate done 3-field form (no marker)
+OK   S2.r7955 third.done marker form
+OK   S2.r7955 log line carries gate nodes
+OK   S2.r7956 pp1 one replay line
+OK   S2.r7956 pp2 one replay line
+OK   S2.r7956 pp3 one replay line
+OK   S2.r7956 pp4 one replay line
+OK   S2.r7956 single cap across pp1-4 | [15000000]
+OK   S2.r7956 gate 4/4 node-exact == .done | done=2 4462989 @15000000
+OK   S2.r7956 ledger key in every replay
+OK   S2.r7956 third A/B parse
+OK   S2.r7956 third A/B pair-identity
+OK   S2.r7956 third A/B == third.done values
+OK   S2.r7956 ledger key in third raws
+OK   S2.r7956 gate done 3-field form (no marker)
+OK   S2.r7956 third.done marker form
+OK   S2.r7956 log line carries gate nodes
+OK   S2.r7957 pp1 one replay line
+OK   S2.r7957 pp2 one replay line
+OK   S2.r7957 pp3 one replay line
+OK   S2.r7957 pp4 one replay line
+OK   S2.r7957 single cap across pp1-4 | [15000000]
+OK   S2.r7957 gate 4/4 node-exact == .done | done=2 8593575 @15000000
+OK   S2.r7957 ledger key in every replay
+OK   S2.r7957 third A/B parse
+OK   S2.r7957 third A/B pair-identity
+OK   S2.r7957 third A/B == third.done values
+OK   S2.r7957 ledger key in third raws
+OK   S2.r7957 gate done 3-field form (no marker)
+OK   S2.r7957 third.done marker form
+OK   S2.r7957 log line carries gate nodes
+OK   S2.verdicts collected 59
+== S3 obligations (6) ==
+OK   S3.obligation count == 6
+OK   S3.OB1 gate .done == pin
+OK   S3.OB1 third .done == pin (pair-identical)
+OK   S3.OB1 pin key == worklist key
+OK   S3.OB1 lane verdict == partner verdict (no conflict)
+OK   S3.OB2 gate .done == pin
+OK   S3.OB2 third .done == pin (pair-identical)
+OK   S3.OB2 pin key == worklist key
+OK   S3.OB2 lane verdict == partner verdict (no conflict)
+OK   S3.OB3 gate .done == pin
+OK   S3.OB3 third .done == pin (pair-identical)
+OK   S3.OB3 pin key == worklist key
+OK   S3.OB3 lane verdict == partner verdict (no conflict)
+OK   S3.OB4 gate .done == pin
+OK   S3.OB4 third .done == pin (pair-identical)
+OK   S3.OB4 pin key == worklist key
+OK   S3.OB4 lane verdict == partner verdict (no conflict)
+OK   S3.OB5 gate .done == pin
+OK   S3.OB5 third .done == pin (pair-identical)
+OK   S3.OB5 pin key == worklist key
+OK   S3.OB5 lane verdict == partner verdict (no conflict)
+OK   S3.OB6 gate .done == pin
+OK   S3.OB6 third .done == pin (pair-identical)
+OK   S3.OB6 pin key == worklist key
+OK   S3.OB6 lane verdict == partner verdict (no conflict)
+== S4 census arithmetic (stage-2 re-derived; stage-4 = +11779) ==
+OK   S4.snapshot_gate_rows=2163 | got 2163
+OK   S4.snapshot_third_rows=2028 | got 2028
+OK   S4.snapshot third subset of gate
+OK   S4.9001 blob 59/59
+OK   S4.5746 lane 58/58 | got 58/58
+OK   S4.1016 lane 55/55 | got 55/55
+OK   S4.9001 lane 59/59 (matches blob)
+OK   S4.9001 lane row set == published blob set
+OK   S4.5746 new gate/third 33/34 | got 33/34
+OK   S4.1016 new gate/third 45/46 | got 45/46
+OK   S4.stage2_baseline=gate 2300 third 2167 (re-derived from raws) | got 2300/2167
+OK   S4.ledger_rows=1259 | got 1259
+OK   S4.ledger_distinct_keys=1089 | got 1089
+OK   S4.stage2_measured_keys=2775 (re-derived) | got 2775
+OK   S4.11426 lane 59/59 | got 59/59
+OK   S4.11426 lane row set == class range
+OK   S4.stage3=gate 2359 third 2226 | got 2359/2226
+OK   S4.11426 distinct keys=59
+OK   S4.11426 dup keys=5
+OK   S4.11426 5 dup keys all in stage-2 measured keys
+OK   S4.11426 new keys=54 | got 54
+OK   S4.11426 new keys disjoint from stage-2
+OK   S4.stage3_measured_keys=2829 | got 2829
+OK   S4.baseline closed groups=49 (98 rows)
+OK   S4.stage2_closed=53 (49+4) | got 53
+OK   S4.11426 dup keys not already closed at stage-2
+OK   S4.stage3_closed=58 (53+5) | got 58
+OK   S4.11779 distinct keys=59 (intra-class dup 0)
+OK   S4.11779 lane done rows == class range 59
+OK   S4.11779 lane third rows == class range
+OK   S4.11779 rows disjoint from all pre-stage-4 raw rows
+OK   S4.stage4=gate 2418 third 2285 | got 2418/2285
+OK   S4.11779 dup keys=6
+OK   S4.11779 6 dup keys all in stage-3 measured keys (4 pre-drain partners + pair A @stage-2 + pair C @stage-3)
+OK   S4.11779 new keys=53 | got 53
+OK   S4.11779 new keys disjoint from stage-3
+OK   S4.stage4_measured_keys=2882 | got 2882
+OK   S4.11779 keys disjoint from ledger keys -> ledger-only stays 674
+OK   S4.11779 dup keys not already closed at stage-3
+OK   S4.stage4_closed=64 (58+4+2) | got 64
+OK   S4.stage4_union=3092 (2418+674) | got 3092
+OK   S4.stage4 secured 54+1=55 (drain-lane convention, pre-registered)
+OK   S4.prereg_stage4_row_12of12 | pre-registered 1810Z commit b1818757 + 2100Z erratum (2882), BEFORE any drain lane ran
+OK   S4.corrected-CSV stage-4 row agrees (independent pin)
+== S5 verdict distribution ==
+NOTE S5 verdict distribution (NOT consumed): result=2 x59
+OK   S5.verdict codes subset of {1,2}
+OK   S5.escalation rows unique
+NOTE S5 30M escalations: none
+== S6 drain stage judgment (published drain_check.py) ==
+OK   S6.planner_classes=789 | got 789
+OK   S6.1445z planner 11779 row pre-drain (59 rows, 0 measured)
+NOTE S6 constructed planner = pinned 1445Z planner + all four completed drain stages (1016 / 9001 / 11426 / 11779, each fully measured and secured)
+OK   S6.drain_check_exit_0 (BAD=0)
+OK   S6.drain_1016_COMPLETE
+OK   S6.drain_9001_COMPLETE
+OK   S6.drain_11426_COMPLETE
+OK   S6.drain_11779_COMPLETE
+OK   S6.drain_check_TOTAL_BAD=0
+== S7 summary ==
+FINAL11779CENSUS_OK=1407 BAD=0 NOTES=3
+epistemic: 11x11 empty board UNKNOWN; verdicts not consumed; WIN/LOSS adjudication chain-owner only; nodes are df-pn bookkeeping not distances; this is a third-party final-state audit, NOT the closeout (completion kit belongs to the owning 0200z session); check.py/build.py not run (no repo checkout)

@@ -1,0 +1,176 @@
+---
+id: K2160
+title: "a=6 行の確定 cap(6,9)=14（UNSAT@15 完走）と安定化位置 position(6)=13（2026-12-12 0930Z 監査で 14→13 に修正: (6,13)@18 は健全エンジン colfull5 で SAT・出版 colfull4 の UNSAT 2,085,062n は n=78 の word1 エイリアス過剰刈りによる偽UNSAT）+ a=6 行 b=6..14 の完全確定 11,13,13,14,15,16,17,18,18 + cap(6,10)=15 + 対角線連鎖 cap(a,a) ≥ a+7（a=8..17）+ cap(7,7)=14 の三重独立確認"
+kind: theorem
+status: proved
+topics: [circle-4, collinear-4, 2d-grid, capacity, strip-theorem, complete-enumeration, stabilization-length, diagonal-law, explicit-witness, engine, erratum]
+aliases: [cap 6x9 14, position 6 is 13, cap 6x13 18, a6 row complete, colfull4, colprof4, profile search, false UNSAT erratum]
+relations:
+- type: extends
+  target: K2156
+  note: K2156 未解決① cap(6,9) ∈ [14,18] を閉鎖（=14・UNSAT@15 完走 1,610,596n）。未解決② position(6) ∈ [10,1123] を解決（**=13・2026-12-12 0930Z 監査で 14 から修正**。(6,11),(6,12)@18 列満杯 UNSAT（健全再実行で真と確定）+ (6,13)@18 SAT（健全再実行で発覚・出版 UNSAT は偽）+ cap(6,13)=18=3a）。未解決③ 対角線 a≥8 に下限 cap(8,8) ≥ 15 と連鎖 cap(a,a) ≥ a+7（a=8..17）。a=6 行は b=6..14 で 11,13,13,14,15,16,17,18,18（**全確定**）。
+- type: depends_on
+  target: K2164
+  note: "position(6)=13 への修正と a=6 行の健全確定は 0930Z 健全性監査（K2164）による: colfull4 の (6,11)@18・(6,12)@18 UNSAT は colfull5 再実行で真と確認（218,022n・964,973n）、(6,13)@18 は colfull5 で SAT 781,873n・witness 両述語検証済み（出版 UNSAT は偽）。cap(6,11)=16 は colprof5 (6,11)@17 UNSAT 2,072,751n 完走で上限側も健全化。"
+- type: uses
+  target: K2159
+  note: 補題Sの和刈り込み（colfull4/colprof4/colfull5 の O(1) ビットセット枝刈り）が (6,13)@18 の完走を可能にした。cap(6,9) ≤ 16・cap(6,10) ≤ 17 の紙上界も K2159。
+- type: related
+  target: K2161
+  note: 本項の探索はすべて bitOf 修正後（n≤64 健全）の実行。エイリアス bitOf の初回実行が偽 UNSAT を返した経緯と再実行は K2161。n>64 の第2の偽UNSAAT（(6,13)@18）は K2164。
+- type: related
+  target: K2166
+  note: 修正後の position 系列 3,5,7,9,12,13 に対し補題S紙下界 ⌈(3a+3)/2⌉ は 3,5,6,8,9,11（差 0,0,1,1,3,2）。パリティ境界定理（K2166）の a ≡ 3 mod 4 族は a=3,7 で 7,13 を下界として与え、position(3)=7 と一致。
+artifacts:
+- path: research/experiments/2d-strips-sumbound-a6-20261212/README.md
+  role: proof
+  note: 主張・較正・決定性・実行記録一覧（出版時点の一次記録・position(6)=14 記述は 0930Z 監査で修正済み）
+- path: research/experiments/2d-mask-aliasing-audit-20261212/README.md
+  role: proof
+  note: 健全性監査と a=6 行の健全再実行（(6,11)@18・(6,12)@18 UNSAT・(6,13)@18 SAT・(6,11)@17 UNSAT）
+- path: research/experiments/2d-mask-aliasing-audit-20261212/output/cf5_6x13_18.json
+  role: data
+  note: (6,13)@18 SAT 781,873n・witness 18点（両述語検証）——出版 UNSAT の反証
+- path: research/experiments/2d-mask-aliasing-audit-20261212/output/cp5_6x11_17.json
+  role: data
+  note: (6,11)@17 UNSAT 2,072,751n 完走——cap(6,11)=16 の健全な上限
+- path: research/experiments/2d-strips-sumbound-a6-20261212/scripts/colfull4.js
+  role: code
+  note: 列満杯完全探索（出版版・n≤64 のみ健全——K2164 の監査で n>64 は不健全と確定）
+- path: research/experiments/2d-strips-sumbound-a6-20261212/scripts/colprof4.js
+  role: code
+  note: プロファイル完全探索（任意T・空列対応）。(6,9)@15 UNSAT・(7,7)@15 UNSAT・(7,7)@14 SAT（いずれも n≤64 健全領域）
+- path: research/experiments/2d-strips-sumbound-a6-20261212/scripts/ext88.js
+  role: code
+  note: (8,8)@15 構成的探索（32基底×{+1,−1+2}）。証人 [0,1,5,9,10,21,22,23,27,29,32,43,44,48,60]
+- path: research/experiments/2d-strips-sumbound-a6-20261212/scripts/extdiag.js
+  role: code
+  note: ext88 の一般化（+1/−1+2/−1+3）。対角線連鎖 (9,9)@16..(17,17)@24 の構成
+scope: >-
+  曲線4点ゲーム（q=4）の2D格子容量。cap(6,9)=14 は完全列挙（UNSAT@15
+  完走・下方遺伝で T≥15 全部排除）。position(6)=13 は完全列挙の組
+  （(6,12)@18 UNSAT + (6,13)@18 SAT・cap(6,13)=18=3a・2026-12-12
+  0930Z 監査で修正）。cap(6,10)=15 は SAT@15 証人 + UNSAT@16 完走。
+  cap(6,11)=16・cap(6,12)=17 は健全エンジン再実行で確定。
+  cap(8,8) ≥ 15 と対角線連鎖は構成的証人（両述語検証）。
+---
+
+## Erratum（2026-12-12 09:41Z・健全性監査 K2164 による）
+
+**本項の出版時の主張 position(6)=14 は誤りで、position(6)=13 が正しい。**
+出版の根拠 (6,13)@18 colfull4 UNSAT 完走 2,085,062n は n=78 > 64 で
+word1 ラップアラウンド・エイリアシング（K2164・第4マスキングバグ）に
+より**実在する証人を含む枝を刈った偽UNSAT**だった。健全エンジン
+colfull5 は **781,873 nodes で SAT を発見**（witness 18点・両述語全文
+検査・output/cf5_6x13_18.json）。よって cap(6,13) = 18 = 3a（出版の
+「cap(6,13) ≤ 17」も誤り）。position(6) = min{b : cap(6,b)=18} = 13
+（cap(6,12)=17 < 18 ≤ cap(6,13)=18）。**マスキングバグ系譜で初の
+「偽」UNSATの実証**（K2161 の word0 事例は真の結論を偶然保っていた）。
+他方 (6,11)@18・(6,12)@18 の colfull4 UNSAT は colfull5 再実行で
+真と確認（218,022n・964,973n・いずれも完走）。(6,11)@17 も colprof5
+で UNSAT 完走（2,072,751n）し cap(6,11)=16 が健全確定。
+
+## 主結果（修正後）
+
+### 1. cap(6,9) = 14（完全確定・出版どおり・n=54 健全領域）
+
+- 下限: SAT@14 証人 [0,1,7,14,15,16,19,21,27,29,36,42,51,53]
+  （プロファイル (3,3,2,2,2,2)・両述語全文検査）。出版 c_6x9_s14 と一致。
+- 上限: **UNSAT@15 完走（colprof4・1,610,596 nodes・116s・timeoutなし）**。
+  valid T点集合の任意の部分集合も valid（下方遺伝）なので、UNSAT@15 は
+  T≥15 をすべて排除する。**K2156 未解決①（∈ [14,18]）閉鎖**。
+
+### 2. position(6) = 13（確定・2026-12-12 0930Z 監査で修正）
+
+T=18=3a では列満杯が強制（鳩の巣）。健全エンジンでの確定状況:
+
+| 盤面 | 結果 | nodes | 根拠 |
+|---|---|---|---|
+| (6,11)@18 | **UNSAT 完走**（colfull5・真） | 218,022 | (5,11)@15 から K2165 でも紙従属 |
+| (6,12)@18 | **UNSAT 完走**（colfull5・真） | 964,973 | cap(6,12) ≤ 17 |
+| (6,13)@18 | **SAT 完走**（colfull5） | 781,873 | **witness [0,3,9,23,24,25,26,28,31,46,47,49,56,58,62,66,72,77]・両述語検証・cap(6,13)=18** |
+| (6,14)@18 | **SAT 完走**（colfull4・n=84 だが SAT は無影響） | 611,716 | cap(6,14)=18（証人両述語検証） |
+
+**position(6) = 13**（cap(6,12)=17 < 18 = cap(6,13)）。
+**position 系列 a=1..6: 3, 5, 7, 9, 12, 13**（差分 2,2,2,3,1）。
+補題Sの紙下界 ⌈(3a+3)/2⌉（a=6: 11）との差は 2（出版時は 3 と報告）。
+
+### 2b. a=6 行の完全確定（b=6..14）
+
+| b | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+|---|---|---|---|---|---|---|---|---|---|
+| cap(6,b) | 11 | 13 | 13 | 14 | 15 | **16** | **17** | **18** | 18 |
+
+- cap(6,10)=15: SAT@15 証人（colprof4・8,687n・両述語検証）+
+  UNSAT@16 完走（2,167,008n・再実行一致）。
+- cap(6,11)=16: SAT@16（colprof5 19,843n・witness 検証）+
+  **UNSAT@17 完走（colprof5 2,072,751n・09:39Z・timeoutなし）**。
+- cap(6,12)=17: SAT@17（colprof5 134,091n・witness 検証）+
+  **UNSAT@18 完走（colfull5 964,973n・09:29Z）**。
+- cap(6,13)=18: **SAT@18 完走（colfull5 781,873n・09:41Z・witness 検証）**
+  + 補題Rで ≤ 3a=18。列満杯飽和の初到達。
+- cap(6,14)=18: SAT@18（colfull4 611,716n・出版どおり・n=84 は SAT に
+  影響せず）+ 補題R。
+
+### 3. cap(8,8) ≥ 15（対角線 a=8）と対角線連鎖 cap(a,a) ≥ a+7（a=8..17）
+
+出版 (7,7)@14 証人 [0,1,5,8,9,19,20,24,26,28,38,39,41,42] を8×8に埋め込む
+32基底（8面 dihedral × 4平行移動）から:
+- +1点拡張（32×50）: 不成立。
+- **−1+2点交換で (8,8)@15 証人を発見（両述語全文検査 ok）**:
+  **[0,1,5,9,10,21,22,23,27,29,32,43,44,48,60]**
+  （基底0・点42=(6,0) を除去し 32=(4,0), 60=(7,4) を追加）。
+
+extdiag.js（ext88 の一般化）でこの証人から連鎖構成すると
+**対角線列 a=1..17 は 1, 3, 5, 7, 9, 11, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24**
+（a=8..17 の10連続値で **cap(a,a) ≥ a+7**・各証人は両述語で C(n,4) 全組検査・
+違反0・キット output/extdiag_*.json の9件）。a=7 の+3ジャンプの後は +1 ずつ。
+「∀a≥8 で a+7」の全称は未証明（連鎖の各ステップは個別検証済み・帰納構成の
+紙証明が残課題）。補題S上界 ⌊(5a−3)/2⌋ との差は a=17 で 24 vs 40。
+
+上限は補題Sで cap(8,8) ≤ 18。(11,11)@18 証人は容量（safe-set）の事実であり
+11×11 空盤の game-theoretic 値とは無関係。verdicts 不消費。
+
+### 4. cap(7,7)=14 の三重独立確認
+
+colprof4（プロファイル+和刈り・bitOf修正）で:
+- UNSAT@15: **686,004 nodes・23s 完走**（出版 v3 一般DFS 両順序
+  167,864,781n / 140,677,084n の 1/200 以下の構造化完走）。
+- SAT@14: **28,074 nodes で出版証人を逐語再発見**（陽性対照）。
+3実装系（v2一般/v3一般/colprof4）で cap(7,7)=14 が確定。
+
+## 較正
+
+修正版 colfull4: (4,9)@12 SAT 1,266n（出版12と一致）, (5,11)@15 UNSAT
+218,022n（出版14と一致・K2161 の健全化）, (5,12)@15 SAT 3,501n（出版15と一致）。
+修正版 colprof4: (6,6)@12 UNSAT 90,852n（出版11と一致）, (6,9)@14 SAT
+1,909n, (7,7)@14 SAT（出版証人逐語一致）, (7,7)@15 UNSAT（出版と一致）。
+決定的: 主要実行の2回実行で node 数完全一致（キット output/determinism.txt）。
+（上記はすべて n≤64。n>64 の colfull4/colprof4 実行は K2164 のとおり
+不健全で、(6,13)@18 は偽UNSATだった。）
+
+## エピステミック状態
+
+- cap(6,9)=14: 完全列挙（UNSAT@15 完走 + SAT 証人両述語検証 + 下方遺伝）。
+- position(6)=13: 完全列挙（(6,12)@18 UNSAT 完走（colfull5）+
+  (6,13)@18 SAT 完走（colfull5・witness 両述語検証）・cap(6,13)=18=3a）。
+  **出版時の position(6)=14 は erratum で修正**（根拠の (6,13)@18
+  colfull4 UNSAT は偽——K2164）。
+- cap(6,10)=15: 完全列挙（SAT@15 証人 + UNSAT@16 完走・再実行一致）。
+- cap(6,11)=16・cap(6,12)=17: 完全列挙（SAT witness + colfull5/colprof5
+  UNSAT 完走・健全エンジン）。
+- cap(8,8) ≥ 15: 構成的証人（有限全検査）。上限 ≤18 は K2159（紙）。
+- 対角線連鎖 cap(a,a) ≥ a+7（a=8..17）: 構成的証人。全称化は未証明。
+- cap(7,7)=14: 三重独立確認。
+- 11×11 空盤は UNKNOWN のまま。verdicts 不消費。WIN/LOSS 裁定は
+  chain owner 専限。check.py/build.py 未実行（repo checkout なし・慣例開示）。
+
+## 未解決（次回候補・修正後）
+
+1. cap(8,8) の上限: UNSAT@16 完走（=15 の確定）または SAT@16。
+2. a=7 行: cap(7,12) ∈ [16,20]（colprof5 (7,12)@20 完走待ち）・
+   position(7) ∈ {13, ≥14}（colfull5 (7,13)@21 完走待ち——UNSAT なら
+   position(7) ≥ 14・leftmost(13)=7、SAT なら position(7)=13）。
+3. 対角線連鎖の帰納構成の紙証明（∀a≥8 で cap(a,a) ≥ a+7?）と a=18 以降の延長。
+4. position 系列 3,5,7,9,12,13 の一般則: 補題S下界との差 0,0,1,1,3,2 の
+   構造説明。a=5 の +3 と a=6 の +1 の非単調なずれ。

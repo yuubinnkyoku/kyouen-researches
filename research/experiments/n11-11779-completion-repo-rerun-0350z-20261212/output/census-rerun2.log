@@ -1,0 +1,34 @@
+OK   C1.pin queue-drain-expectations.corrected.csv | MATCH
+OK   C1.pin stage4-11779-census-expectations.txt | MATCH
+OK   C1.pin obligations-prereg-11779.csv | MATCH
+OK   C2 gate done 59/59 | got 59
+OK   C2 third done 59/59 | got 59
+OK   C2 LANE11779_DONE terminal line present | 
+OK   C3 intra-segment 59 distinct keys | distinct=59
+OK   C4 obligation rows | [7901, 7903, 7904, 7906, 7911, 7931]
+OK   C4 obligation keys == lane facts keys | 
+OK   C4 new keys = 59 rows - 6 dup rows = 53 | got 53
+OK   C4 six distinct obligation keys | 
+OK   C5 arithmetic raw_gate_after | got 2418 want 2418
+OK   C5 arithmetic raw_third_after | got 2285 want 2285
+OK   C5 arithmetic ledger_only_after | got 674 want 674
+OK   C5 arithmetic measured_rows_after | got 3092 want 3092
+OK   C5 arithmetic measured_keys_after | got 2882 want 2882
+OK   C5 arithmetic row_secured_after | got 55 want 55
+OK   C5 arithmetic key_secured_after | got 55 want 55
+OK   C5 arithmetic closed_groups_after | got 64 want 64
+OK   C5 census semantics measured_rows == raw_gate + ledger_only | 
+OK   C5 prereg expectation raw_gate_after == corrected-CSV stage-4 | 2418 vs 2418
+OK   C5 prereg expectation raw_third_after == corrected-CSV stage-4 | 2285 vs 2285
+OK   C5 prereg expectation ledger_only_after == corrected-CSV stage-4 | 674 vs 674
+OK   C5 prereg expectation measured_rows_after == corrected-CSV stage-4 | 3092 vs 3092
+OK   C5 prereg expectation measured_keys_after == corrected-CSV stage-4 | 2882 vs 2882
+OK   C5 prereg expectation row_secured_after == corrected-CSV stage-4 | 55 vs 55
+OK   C5 prereg expectation key_secured_after == corrected-CSV stage-4 | 55 vs 55
+OK   C5 prereg expectation closed_groups_after == corrected-CSV stage-4 | 64 vs 64
+OK   C5 prereg expectation new_raw_rows == corrected-CSV stage-4 | 59 vs 59
+OK   C5 prereg expectation new_measured_keys == corrected-CSV stage-4 | 53 vs 53
+OK   C5 prereg expectation rows_total == corrected-CSV stage-4 | 59 vs 59
+OK   C5 prereg expectation rows_measured_before == corrected-CSV stage-4 | 0 vs 0
+OK   C5 prereg rows_total/measured_before | 59/0
+FINAL11779CENSUS_OK=33 BAD=0

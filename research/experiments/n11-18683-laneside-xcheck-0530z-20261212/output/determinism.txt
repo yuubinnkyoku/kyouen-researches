@@ -1,0 +1,6 @@
+determinism check: run1 vs run2 (cmp byte-exact), self-contained input
+byte-identical: YES
+exit codes: run1=0 run2=0
+self-contained rerun (LANE_OUTPUT_DIR=kit input/) == live-mount run: byte-identical
+summary:
+FINAL18683LANESIDE_OK=6 BAD=0 PENDING=1

@@ -1,0 +1,7 @@
+board (7,12) n=84; 1<<38 === 64 === 1<<6 = 64
+FALSE FIRE: point p=0 trigger requires {1,14,36} — with A=36 replaced by B=68 (bit alias), trigger fires; without A it does not.
+FALSE FIRE: point p=0 trigger requires {1,14,37} — with A=37 replaced by B=69 (bit alias), trigger fires; without A it does not.
+FALSE FIRE: point p=0 trigger requires {1,15,40} — with A=40 replaced by B=72 (bit alias), trigger fires; without A it does not.
+FALSE FIRE: point p=0 trigger requires {1,16,42} — with A=42 replaced by B=74 (bit alias), trigger fires; without A it does not.
+FALSE FIRE: point p=0 trigger requires {1,20,35} — with A=35 replaced by B=67 (bit alias), trigger fires; without A it does not.
+=> aliasing produces false trigger fires on (7,12)

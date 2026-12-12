@@ -1,0 +1,51 @@
+OK   obligations CSV parses 6 rows | got 6
+OK   obligations CSV sha256 pin (prereg abe53e12) | 9ecbedf6faaa720f
+OK   OB1 r7901==r1738 gate node-exact | want 2 6015947 @15000000 got 2 6015947 @15000000
+OK   OB1 r7901 key-exact | want 1153484454560333824:544 got 1153484454560333824:544
+OK   OB1 r7901 .done == gate expectation | 
+OK   OB1 r7901==r1738 third node-exact | want 2 7117839 got 2 7117839
+OK   OB1 r7901 third key-exact | 
+OK   OB1 r7901 third B node-exact | 
+OK   OB1 r7901 third A/B pair-identical (fields 1-8,10-) | 
+OK   OB1 r7901 .third.done == third expectation | 2 7117839 15000000 pair-identical
+OK   OB2 r7903==r1697 gate node-exact | want 2 3089328 @15000000 got 2 3089328 @15000000
+OK   OB2 r7903 key-exact | want 1152921504606912512:672 got 1152921504606912512:672
+OK   OB2 r7903 .done == gate expectation | 
+OK   OB2 r7903==r1697 third node-exact | want 2 3550888 got 2 3550888
+OK   OB2 r7903 third key-exact | 
+OK   OB2 r7903 third B node-exact | 
+OK   OB2 r7903 third A/B pair-identical (fields 1-8,10-) | 
+OK   OB2 r7903 .third.done == third expectation | 2 3550888 15000000 pair-identical
+OK   OB3 r7906==r6416 gate node-exact | want 2 4004771 @15000000 got 2 4004771 @15000000
+OK   OB3 r7906 key-exact | want 1441152018197512192:131073 got 1441152018197512192:131073
+OK   OB3 r7906 .done == gate expectation | 
+OK   OB3 r7906==r6416 third node-exact | want 2 4650316 got 2 4650316
+OK   OB3 r7906 third key-exact | 
+OK   OB3 r7906 third B node-exact | 
+OK   OB3 r7906 third A/B pair-identical (fields 1-8,10-) | 
+OK   OB3 r7906 .third.done == third expectation | 2 4650316 15000000 pair-identical
+OK   OB4 r7911==r1899 gate node-exact | want 2 2922363 @15000000 got 2 2922363 @15000000
+OK   OB4 r7911 key-exact | want 1152921504606912544:544 got 1152921504606912544:544
+OK   OB4 r7911 .done == gate expectation | 
+OK   OB4 r7911==r1899 third node-exact | want 2 3323757 got 2 3323757
+OK   OB4 r7911 third key-exact | 
+OK   OB4 r7911 third B node-exact | 
+OK   OB4 r7911 third A/B pair-identical (fields 1-8,10-) | 
+OK   OB4 r7911 .third.done == third expectation | 2 3323757 15000000 pair-identical
+OK   OB5 r7904==r7679 gate node-exact | want 2 4317721 @15000000 got 2 4317721 @15000000
+OK   OB5 r7904 key-exact | want 1152921779484819456:544 got 1152921779484819456:544
+OK   OB5 r7904 .done == gate expectation | 
+OK   OB5 r7904==r7679 third node-exact | want 2 4997170 got 2 4997170
+OK   OB5 r7904 third key-exact | 
+OK   OB5 r7904 third B node-exact | 
+OK   OB5 r7904 third A/B pair-identical (fields 1-8,10-) | 
+OK   OB5 r7904 .third.done == third expectation | 2 4997170 15000000 pair-identical
+OK   OB6 r7931==r7822 gate node-exact | want 2 5089195 @15000000 got 2 5089195 @15000000
+OK   OB6 r7931 key-exact | want 1224979236083728384:131073 got 1224979236083728384:131073
+OK   OB6 r7931 .done == gate expectation | 
+OK   OB6 r7931==r7822 third node-exact | want 2 5940971 got 2 5940971
+OK   OB6 r7931 third key-exact | 
+OK   OB6 r7931 third B node-exact | 
+OK   OB6 r7931 third A/B pair-identical (fields 1-8,10-) | 
+OK   OB6 r7931 .third.done == third expectation | 2 5940971 15000000 pair-identical
+FINAL11779OBLIGLANE_OK=50 BAD=0 PENDING=0

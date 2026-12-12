@@ -1,0 +1,9 @@
+OK   positive-control: square corners (concyclic): det-predicate=True expected=True
+OK   positive-control: circle r=5 points: det-predicate=True expected=True
+OK   positive-control: 4 collinear: det-predicate=True expected=True
+OK   positive-control: diagonal collinear: det-predicate=True expected=True
+OK   positive-control: generic non-forbidden: det-predicate=False expected=False
+OK   positive-control: 3 collinear + 1 off: det-predicate=False expected=False
+OK   positive-control: rectangle: det-predicate=True expected=True
+OK   positive-control: generic 2: det-predicate=False expected=False
+CONTROLS_OK=8 BAD=0

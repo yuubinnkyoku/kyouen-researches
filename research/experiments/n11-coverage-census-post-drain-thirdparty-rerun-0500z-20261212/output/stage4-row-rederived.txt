@@ -1,0 +1,18 @@
+stage-4 row re-derived from the reproduced outputs (fresh container,
+repo bytes + pinned external inputs only):
+raw gate rows 2418 / raw third rows 2285 / ledger-only 674 (=3092-2418)
+measured rows (union) 3092 (sum of per-class measured_rows over 789 classes)
+row-secured classes 55 / key-secured classes 55
+closed dup groups 64 (63 PASS node-exact + 1 PASS verdict-only, 0 FAIL)
+dup groups 3597 / same-row gate true conflicts 0 / csv-format gate markers 11
+union-dump cross-check: skipped (22:20Z union dump not republished) --
+same skip line as the published ledger report (byte-identical output)
+== the pre-registered stage-4 row (1810Z commit b1818757 + 2100Z erratum
+b3666a6a): 12/12 on every value independently re-derivable from the
+outputs; measured keys 2882 is carried by the byte-identical
+class-planner.csv / ledger-v2-report.txt pair.
+class 18683 (closeout-queue head): 58 rows, 2 measured, 3 measured
+keys, 55 remaining, row 6666-6723 -- matches the census queue head.
+drain_check.py on the reproduced class-planner.csv: 1016 / 9001 /
+11426 / 11779 ALL DRAIN_STAGE_COMPLETE, TOTAL OK=23 BAD=0 PARTIAL=0,
+exit 0, byte-identical to the published verify/drain-check-run.txt.

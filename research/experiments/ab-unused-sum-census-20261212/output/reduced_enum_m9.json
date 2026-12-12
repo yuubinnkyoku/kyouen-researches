@@ -1,0 +1,3453 @@
+{
+ "m": 9,
+ "W": 15,
+ "slack": 3,
+ "options": 84,
+ "totalWitnesses": 9968,
+ "distinctUnusedSets": 191,
+ "allSlackParityOK": true,
+ "zsumParity": {
+  "allOdd": false,
+  "allEven": false
+ },
+ "sets": [
+  {
+   "unused": [
+    2,
+    13,
+    15
+   ],
+   "count": 192,
+   "zsumOdd": 192,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    82,
+    176,
+    321
+   ]
+  },
+  {
+   "unused": [
+    1,
+    3,
+    14
+   ],
+   "count": 192,
+   "zsumOdd": 192,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    21,
+    146,
+    416,
+    88
+   ]
+  },
+  {
+   "unused": [
+    2,
+    5,
+    15
+   ],
+   "count": 160,
+   "zsumOdd": 160,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    193,
+    324,
+    176
+   ]
+  },
+  {
+   "unused": [
+    1,
+    14,
+    15
+   ],
+   "count": 160,
+   "zsumOdd": 160,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    273,
+    290,
+    152
+   ]
+  },
+  {
+   "unused": [
+    1,
+    11,
+    14
+   ],
+   "count": 160,
+   "zsumOdd": 160,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    42,
+    416,
+    88
+   ]
+  },
+  {
+   "unused": [
+    1,
+    2,
+    15
+   ],
+   "count": 160,
+   "zsumOdd": 160,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    25,
+    162,
+    352,
+    140
+   ]
+  },
+  {
+   "unused": [
+    5,
+    14,
+    15
+   ],
+   "count": 144,
+   "zsumOdd": 144,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    81,
+    280,
+    196
+   ]
+  },
+  {
+   "unused": [
+    2,
+    10,
+    14
+   ],
+   "count": 144,
+   "zsumOdd": 144,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    193,
+    400,
+    76
+   ]
+  },
+  {
+   "unused": [
+    2,
+    6,
+    14
+   ],
+   "count": 144,
+   "zsumOdd": 144,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    146,
+    416,
+    88
+   ]
+  },
+  {
+   "unused": [
+    1,
+    2,
+    11
+   ],
+   "count": 144,
+   "zsumOdd": 144,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    25,
+    162,
+    448,
+    140
+   ]
+  },
+  {
+   "unused": [
+    4,
+    13,
+    15
+   ],
+   "count": 136,
+   "zsumOdd": 0,
+   "zsumEven": 136,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    97,
+    168,
+    322
+   ]
+  },
+  {
+   "unused": [
+    9,
+    11,
+    14
+   ],
+   "count": 136,
+   "zsumOdd": 136,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    26,
+    84,
+    416
+   ]
+  },
+  {
+   "unused": [
+    2,
+    5,
+    7
+   ],
+   "count": 136,
+   "zsumOdd": 136,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    84,
+    328,
+    416
+   ]
+  },
+  {
+   "unused": [
+    1,
+    4,
+    15
+   ],
+   "count": 136,
+   "zsumOdd": 0,
+   "zsumEven": 136,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    193,
+    176,
+    324
+   ]
+  },
+  {
+   "unused": [
+    1,
+    12,
+    15
+   ],
+   "count": 136,
+   "zsumOdd": 0,
+   "zsumEven": 136,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    290,
+    324,
+    145
+   ]
+  },
+  {
+   "unused": [
+    1,
+    3,
+    12
+   ],
+   "count": 136,
+   "zsumOdd": 0,
+   "zsumEven": 136,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    21,
+    385,
+    352,
+    140
+   ]
+  },
+  {
+   "unused": [
+    13,
+    14,
+    15
+   ],
+   "count": 128,
+   "zsumOdd": 128,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    273,
+    98,
+    140
+   ]
+  },
+  {
+   "unused": [
+    2,
+    8,
+    14
+   ],
+   "count": 128,
+   "zsumOdd": 0,
+   "zsumEven": 128,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    97,
+    416,
+    88
+   ]
+  },
+  {
+   "unused": [
+    1,
+    2,
+    3
+   ],
+   "count": 128,
+   "zsumOdd": 128,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    81,
+    44,
+    176,
+    448
+   ]
+  },
+  {
+   "unused": [
+    5,
+    11,
+    14
+   ],
+   "count": 112,
+   "zsumOdd": 112,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    42,
+    88,
+    416
+   ]
+  },
+  {
+   "unused": [
+    2,
+    5,
+    11
+   ],
+   "count": 112,
+   "zsumOdd": 112,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    321,
+    416,
+    88
+   ]
+  },
+  {
+   "unused": [
+    11,
+    14,
+    15
+   ],
+   "count": 104,
+   "zsumOdd": 0,
+   "zsumEven": 104,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    49,
+    276,
+    194
+   ]
+  },
+  {
+   "unused": [
+    4,
+    6,
+    14
+   ],
+   "count": 104,
+   "zsumOdd": 0,
+   "zsumEven": 104,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    146,
+    88,
+    416
+   ]
+  },
+  {
+   "unused": [
+    2,
+    10,
+    12
+   ],
+   "count": 104,
+   "zsumOdd": 0,
+   "zsumEven": 104,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    97,
+    448,
+    56
+   ]
+  },
+  {
+   "unused": [
+    2,
+    3,
+    15
+   ],
+   "count": 104,
+   "zsumOdd": 0,
+   "zsumEven": 104,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    193,
+    324,
+    176
+   ]
+  },
+  {
+   "unused": [
+    1,
+    13,
+    14
+   ],
+   "count": 104,
+   "zsumOdd": 0,
+   "zsumEven": 104,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    273,
+    98,
+    388
+   ]
+  },
+  {
+   "unused": [
+    1,
+    2,
+    5
+   ],
+   "count": 104,
+   "zsumOdd": 0,
+   "zsumEven": 104,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    25,
+    162,
+    388,
+    352
+   ]
+  },
+  {
+   "unused": [
+    4,
+    8,
+    14
+   ],
+   "count": 96,
+   "zsumOdd": 96,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    97,
+    88,
+    416
+   ]
+  },
+  {
+   "unused": [
+    9,
+    14,
+    15
+   ],
+   "count": 96,
+   "zsumOdd": 96,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    161,
+    296,
+    81
+   ]
+  },
+  {
+   "unused": [
+    4,
+    5,
+    15
+   ],
+   "count": 96,
+   "zsumOdd": 0,
+   "zsumEven": 96,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    193,
+    176,
+    324
+   ]
+  },
+  {
+   "unused": [
+    6,
+    13,
+    15
+   ],
+   "count": 96,
+   "zsumOdd": 96,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    26,
+    176,
+    324
+   ]
+  },
+  {
+   "unused": [
+    2,
+    8,
+    12
+   ],
+   "count": 96,
+   "zsumOdd": 96,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    268,
+    52,
+    448
+   ]
+  },
+  {
+   "unused": [
+    1,
+    11,
+    12
+   ],
+   "count": 96,
+   "zsumOdd": 0,
+   "zsumEven": 96,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    81,
+    448,
+    56
+   ]
+  },
+  {
+   "unused": [
+    1,
+    3,
+    10
+   ],
+   "count": 96,
+   "zsumOdd": 96,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    21,
+    322,
+    416,
+    146
+   ]
+  },
+  {
+   "unused": [
+    1,
+    2,
+    7
+   ],
+   "count": 96,
+   "zsumOdd": 96,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    41,
+    276,
+    448,
+    266
+   ]
+  },
+  {
+   "unused": [
+    4,
+    10,
+    14
+   ],
+   "count": 88,
+   "zsumOdd": 0,
+   "zsumEven": 88,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    193,
+    400,
+    76
+   ]
+  },
+  {
+   "unused": [
+    2,
+    6,
+    12
+   ],
+   "count": 88,
+   "zsumOdd": 0,
+   "zsumEven": 88,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    385,
+    352,
+    140
+   ]
+  },
+  {
+   "unused": [
+    2,
+    7,
+    15
+   ],
+   "count": 88,
+   "zsumOdd": 0,
+   "zsumEven": 88,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    162,
+    352,
+    140
+   ]
+  },
+  {
+   "unused": [
+    1,
+    9,
+    14
+   ],
+   "count": 88,
+   "zsumOdd": 0,
+   "zsumEven": 88,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    145,
+    416,
+    84
+   ]
+  },
+  {
+   "unused": [
+    4,
+    10,
+    12
+   ],
+   "count": 80,
+   "zsumOdd": 80,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    97,
+    56,
+    448
+   ]
+  },
+  {
+   "unused": [
+    4,
+    6,
+    12
+   ],
+   "count": 80,
+   "zsumOdd": 80,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    385,
+    352,
+    140
+   ]
+  },
+  {
+   "unused": [
+    9,
+    12,
+    15
+   ],
+   "count": 80,
+   "zsumOdd": 0,
+   "zsumEven": 80,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    138,
+    28,
+    352
+   ]
+  },
+  {
+   "unused": [
+    6,
+    8,
+    14
+   ],
+   "count": 80,
+   "zsumOdd": 0,
+   "zsumEven": 80,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    266,
+    416,
+    82
+   ]
+  },
+  {
+   "unused": [
+    5,
+    7,
+    14
+   ],
+   "count": 80,
+   "zsumOdd": 80,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    266,
+    416,
+    84
+   ]
+  },
+  {
+   "unused": [
+    5,
+    12,
+    15
+   ],
+   "count": 80,
+   "zsumOdd": 0,
+   "zsumEven": 80,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    290,
+    324,
+    145
+   ]
+  },
+  {
+   "unused": [
+    2,
+    9,
+    11
+   ],
+   "count": 80,
+   "zsumOdd": 80,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    321,
+    416,
+    82
+   ]
+  },
+  {
+   "unused": [
+    2,
+    11,
+    15
+   ],
+   "count": 80,
+   "zsumOdd": 0,
+   "zsumEven": 80,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    290,
+    324,
+    161
+   ]
+  },
+  {
+   "unused": [
+    2,
+    8,
+    10
+   ],
+   "count": 80,
+   "zsumOdd": 0,
+   "zsumEven": 80,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    148,
+    448,
+    161
+   ]
+  },
+  {
+   "unused": [
+    1,
+    4,
+    11
+   ],
+   "count": 80,
+   "zsumOdd": 0,
+   "zsumEven": 80,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    321,
+    416,
+    88
+   ]
+  },
+  {
+   "unused": [
+    1,
+    4,
+    7
+   ],
+   "count": 80,
+   "zsumOdd": 0,
+   "zsumEven": 80,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    162,
+    112,
+    448
+   ]
+  },
+  {
+   "unused": [
+    1,
+    5,
+    14
+   ],
+   "count": 80,
+   "zsumOdd": 0,
+   "zsumEven": 80,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    21,
+    265,
+    416,
+    88
+   ]
+  },
+  {
+   "unused": [
+    5,
+    11,
+    12
+   ],
+   "count": 72,
+   "zsumOdd": 0,
+   "zsumEven": 72,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    81,
+    56,
+    448
+   ]
+  },
+  {
+   "unused": [
+    7,
+    14,
+    15
+   ],
+   "count": 72,
+   "zsumOdd": 0,
+   "zsumEven": 72,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    97,
+    200,
+    273
+   ]
+  },
+  {
+   "unused": [
+    4,
+    5,
+    11
+   ],
+   "count": 72,
+   "zsumOdd": 0,
+   "zsumEven": 72,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    321,
+    88,
+    416
+   ]
+  },
+  {
+   "unused": [
+    5,
+    6,
+    15
+   ],
+   "count": 72,
+   "zsumOdd": 72,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    164,
+    352,
+    138
+   ]
+  },
+  {
+   "unused": [
+    2,
+    12,
+    14
+   ],
+   "count": 72,
+   "zsumOdd": 0,
+   "zsumEven": 72,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    289,
+    52,
+    392
+   ]
+  },
+  {
+   "unused": [
+    2,
+    9,
+    15
+   ],
+   "count": 72,
+   "zsumOdd": 72,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    84,
+    352,
+    161
+   ]
+  },
+  {
+   "unused": [
+    2,
+    4,
+    14
+   ],
+   "count": 72,
+   "zsumOdd": 0,
+   "zsumEven": 72,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    35,
+    265,
+    88,
+    416
+   ]
+  },
+  {
+   "unused": [
+    1,
+    10,
+    11
+   ],
+   "count": 72,
+   "zsumOdd": 72,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    273,
+    448,
+    52
+   ]
+  },
+  {
+   "unused": [
+    1,
+    7,
+    14
+   ],
+   "count": 72,
+   "zsumOdd": 72,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    266,
+    416,
+    84
+   ]
+  },
+  {
+   "unused": [
+    1,
+    2,
+    9
+   ],
+   "count": 72,
+   "zsumOdd": 0,
+   "zsumEven": 72,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    25,
+    162,
+    448,
+    268
+   ]
+  },
+  {
+   "unused": [
+    7,
+    11,
+    14
+   ],
+   "count": 64,
+   "zsumOdd": 0,
+   "zsumEven": 64,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    49,
+    416,
+    84
+   ]
+  },
+  {
+   "unused": [
+    9,
+    11,
+    12
+   ],
+   "count": 64,
+   "zsumOdd": 0,
+   "zsumEven": 64,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    81,
+    448,
+    44
+   ]
+  },
+  {
+   "unused": [
+    5,
+    13,
+    14
+   ],
+   "count": 64,
+   "zsumOdd": 0,
+   "zsumEven": 64,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    273,
+    388,
+    98
+   ]
+  },
+  {
+   "unused": [
+    4,
+    5,
+    7
+   ],
+   "count": 64,
+   "zsumOdd": 0,
+   "zsumEven": 64,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    104,
+    448,
+    276
+   ]
+  },
+  {
+   "unused": [
+    2,
+    5,
+    9
+   ],
+   "count": 64,
+   "zsumOdd": 0,
+   "zsumEven": 64,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    84,
+    448,
+    280
+   ]
+  },
+  {
+   "unused": [
+    2,
+    3,
+    11
+   ],
+   "count": 64,
+   "zsumOdd": 0,
+   "zsumEven": 64,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    321,
+    416,
+    88
+   ]
+  },
+  {
+   "unused": [
+    1,
+    10,
+    15
+   ],
+   "count": 56,
+   "zsumOdd": 56,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    162,
+    352,
+    74
+   ]
+  },
+  {
+   "unused": [
+    1,
+    6,
+    15
+   ],
+   "count": 56,
+   "zsumOdd": 56,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    194,
+    336,
+    266
+   ]
+  },
+  {
+   "unused": [
+    9,
+    13,
+    14
+   ],
+   "count": 48,
+   "zsumOdd": 0,
+   "zsumEven": 48,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    81,
+    400,
+    44
+   ]
+  },
+  {
+   "unused": [
+    7,
+    13,
+    14
+   ],
+   "count": 48,
+   "zsumOdd": 48,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    81,
+    400,
+    76
+   ]
+  },
+  {
+   "unused": [
+    6,
+    10,
+    14
+   ],
+   "count": 48,
+   "zsumOdd": 48,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    145,
+    416,
+    76
+   ]
+  },
+  {
+   "unused": [
+    5,
+    9,
+    14
+   ],
+   "count": 48,
+   "zsumOdd": 0,
+   "zsumEven": 48,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    145,
+    416,
+    84
+   ]
+  },
+  {
+   "unused": [
+    8,
+    10,
+    14
+   ],
+   "count": 48,
+   "zsumOdd": 0,
+   "zsumEven": 48,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    97,
+    416,
+    74
+   ]
+  },
+  {
+   "unused": [
+    6,
+    9,
+    15
+   ],
+   "count": 48,
+   "zsumOdd": 48,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    161,
+    352,
+    138
+   ]
+  },
+  {
+   "unused": [
+    4,
+    8,
+    12
+   ],
+   "count": 48,
+   "zsumOdd": 0,
+   "zsumEven": 48,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    268,
+    448,
+    52
+   ]
+  },
+  {
+   "unused": [
+    2,
+    5,
+    13
+   ],
+   "count": 48,
+   "zsumOdd": 0,
+   "zsumEven": 48,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    52,
+    324,
+    400
+   ]
+  },
+  {
+   "unused": [
+    2,
+    7,
+    11
+   ],
+   "count": 48,
+   "zsumOdd": 0,
+   "zsumEven": 48,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    84,
+    448,
+    274
+   ]
+  },
+  {
+   "unused": [
+    2,
+    6,
+    10
+   ],
+   "count": 48,
+   "zsumOdd": 48,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    100,
+    448,
+    274
+   ]
+  },
+  {
+   "unused": [
+    2,
+    6,
+    8
+   ],
+   "count": 48,
+   "zsumOdd": 0,
+   "zsumEven": 48,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    164,
+    448,
+    268
+   ]
+  },
+  {
+   "unused": [
+    3,
+    11,
+    14
+   ],
+   "count": 48,
+   "zsumOdd": 0,
+   "zsumEven": 48,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    69,
+    88,
+    416
+   ]
+  },
+  {
+   "unused": [
+    3,
+    14,
+    15
+   ],
+   "count": 48,
+   "zsumOdd": 0,
+   "zsumEven": 48,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    52,
+    224,
+    261
+   ]
+  },
+  {
+   "unused": [
+    3,
+    12,
+    15
+   ],
+   "count": 48,
+   "zsumOdd": 48,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    84,
+    352,
+    133
+   ]
+  },
+  {
+   "unused": [
+    2,
+    3,
+    9
+   ],
+   "count": 48,
+   "zsumOdd": 48,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    100,
+    448,
+    276
+   ]
+  },
+  {
+   "unused": [
+    2,
+    3,
+    7
+   ],
+   "count": 48,
+   "zsumOdd": 0,
+   "zsumEven": 48,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    324,
+    416,
+    148
+   ]
+  },
+  {
+   "unused": [
+    1,
+    4,
+    13
+   ],
+   "count": 48,
+   "zsumOdd": 48,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    98,
+    386,
+    336
+   ]
+  },
+  {
+   "unused": [
+    1,
+    7,
+    10
+   ],
+   "count": 48,
+   "zsumOdd": 48,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    162,
+    448,
+    266
+   ]
+  },
+  {
+   "unused": [
+    1,
+    2,
+    13
+   ],
+   "count": 48,
+   "zsumOdd": 0,
+   "zsumEven": 48,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    25,
+    386,
+    336,
+    97
+   ]
+  },
+  {
+   "unused": [
+    8,
+    10,
+    12
+   ],
+   "count": 40,
+   "zsumOdd": 40,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    145,
+    448,
+    50
+   ]
+  },
+  {
+   "unused": [
+    9,
+    10,
+    11
+   ],
+   "count": 40,
+   "zsumOdd": 40,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    273,
+    448,
+    28
+   ]
+  },
+  {
+   "unused": [
+    5,
+    10,
+    11
+   ],
+   "count": 40,
+   "zsumOdd": 40,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    273,
+    448,
+    52
+   ]
+  },
+  {
+   "unused": [
+    4,
+    9,
+    11
+   ],
+   "count": 40,
+   "zsumOdd": 0,
+   "zsumEven": 40,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    321,
+    416,
+    82
+   ]
+  },
+  {
+   "unused": [
+    10,
+    13,
+    15
+   ],
+   "count": 40,
+   "zsumOdd": 40,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    26,
+    328,
+    162
+   ]
+  },
+  {
+   "unused": [
+    6,
+    10,
+    12
+   ],
+   "count": 40,
+   "zsumOdd": 0,
+   "zsumEven": 40,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    266,
+    448,
+    44
+   ]
+  },
+  {
+   "unused": [
+    5,
+    6,
+    11
+   ],
+   "count": 40,
+   "zsumOdd": 40,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    324,
+    416,
+    74
+   ]
+  },
+  {
+   "unused": [
+    6,
+    8,
+    12
+   ],
+   "count": 40,
+   "zsumOdd": 40,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    388,
+    352,
+    26
+   ]
+  },
+  {
+   "unused": [
+    4,
+    6,
+    8
+   ],
+   "count": 40,
+   "zsumOdd": 40,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    152,
+    448,
+    274
+   ]
+  },
+  {
+   "unused": [
+    4,
+    8,
+    10
+   ],
+   "count": 40,
+   "zsumOdd": 40,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    280,
+    448,
+    50
+   ]
+  },
+  {
+   "unused": [
+    4,
+    6,
+    10
+   ],
+   "count": 40,
+   "zsumOdd": 0,
+   "zsumEven": 40,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    280,
+    448,
+    76
+   ]
+  },
+  {
+   "unused": [
+    5,
+    7,
+    12
+   ],
+   "count": 40,
+   "zsumOdd": 0,
+   "zsumEven": 40,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    104,
+    448,
+    81
+   ]
+  },
+  {
+   "unused": [
+    5,
+    6,
+    7
+   ],
+   "count": 40,
+   "zsumOdd": 40,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    168,
+    448,
+    266
+   ]
+  },
+  {
+   "unused": [
+    3,
+    6,
+    15
+   ],
+   "count": 40,
+   "zsumOdd": 0,
+   "zsumEven": 40,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    322,
+    224,
+    261
+   ]
+  },
+  {
+   "unused": [
+    1,
+    10,
+    13
+   ],
+   "count": 40,
+   "zsumOdd": 0,
+   "zsumEven": 40,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    321,
+    400,
+    74
+   ]
+  },
+  {
+   "unused": [
+    1,
+    3,
+    6
+   ],
+   "count": 40,
+   "zsumOdd": 40,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    37,
+    138,
+    328,
+    416
+   ]
+  },
+  {
+   "unused": [
+    12,
+    13,
+    15
+   ],
+   "count": 32,
+   "zsumOdd": 0,
+   "zsumEven": 32,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    49,
+    152,
+    321
+   ]
+  },
+  {
+   "unused": [
+    6,
+    7,
+    15
+   ],
+   "count": 32,
+   "zsumOdd": 0,
+   "zsumEven": 32,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    273,
+    352,
+    140
+   ]
+  },
+  {
+   "unused": [
+    4,
+    12,
+    14
+   ],
+   "count": 32,
+   "zsumOdd": 32,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    289,
+    392,
+    52
+   ]
+  },
+  {
+   "unused": [
+    7,
+    11,
+    12
+   ],
+   "count": 32,
+   "zsumOdd": 32,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    138,
+    448,
+    50
+   ]
+  },
+  {
+   "unused": [
+    4,
+    9,
+    15
+   ],
+   "count": 32,
+   "zsumOdd": 0,
+   "zsumEven": 32,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    324,
+    224,
+    28
+   ]
+  },
+  {
+   "unused": [
+    6,
+    9,
+    11
+   ],
+   "count": 32,
+   "zsumOdd": 32,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    324,
+    416,
+    26
+   ]
+  },
+  {
+   "unused": [
+    4,
+    5,
+    9
+   ],
+   "count": 32,
+   "zsumOdd": 32,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    152,
+    416,
+    321
+   ]
+  },
+  {
+   "unused": [
+    6,
+    8,
+    10
+   ],
+   "count": 32,
+   "zsumOdd": 0,
+   "zsumEven": 32,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    280,
+    448,
+    49
+   ]
+  },
+  {
+   "unused": [
+    5,
+    7,
+    10
+   ],
+   "count": 32,
+   "zsumOdd": 32,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    328,
+    416,
+    42
+   ]
+  },
+  {
+   "unused": [
+    2,
+    4,
+    12
+   ],
+   "count": 32,
+   "zsumOdd": 32,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    35,
+    88,
+    448,
+    265
+   ]
+  },
+  {
+   "unused": [
+    1,
+    9,
+    10
+   ],
+   "count": 32,
+   "zsumOdd": 0,
+   "zsumEven": 32,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    98,
+    448,
+    273
+   ]
+  },
+  {
+   "unused": [
+    1,
+    8,
+    15
+   ],
+   "count": 32,
+   "zsumOdd": 0,
+   "zsumEven": 32,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    290,
+    336,
+    145
+   ]
+  },
+  {
+   "unused": [
+    1,
+    7,
+    12
+   ],
+   "count": 32,
+   "zsumOdd": 0,
+   "zsumEven": 32,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    386,
+    352,
+    81
+   ]
+  },
+  {
+   "unused": [
+    1,
+    3,
+    4
+   ],
+   "count": 32,
+   "zsumOdd": 0,
+   "zsumEven": 32,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    37,
+    200,
+    400,
+    321
+   ]
+  },
+  {
+   "unused": [
+    8,
+    13,
+    15
+   ],
+   "count": 24,
+   "zsumOdd": 0,
+   "zsumEven": 24,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    81,
+    328,
+    161
+   ]
+  },
+  {
+   "unused": [
+    9,
+    10,
+    15
+   ],
+   "count": 24,
+   "zsumOdd": 24,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    273,
+    352,
+    28
+   ]
+  },
+  {
+   "unused": [
+    7,
+    10,
+    11
+   ],
+   "count": 24,
+   "zsumOdd": 0,
+   "zsumEven": 24,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    273,
+    448,
+    50
+   ]
+  },
+  {
+   "unused": [
+    5,
+    10,
+    13
+   ],
+   "count": 24,
+   "zsumOdd": 0,
+   "zsumEven": 24,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    321,
+    400,
+    74
+   ]
+  },
+  {
+   "unused": [
+    7,
+    12,
+    15
+   ],
+   "count": 24,
+   "zsumOdd": 24,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    42,
+    352,
+    140
+   ]
+  },
+  {
+   "unused": [
+    4,
+    7,
+    15
+   ],
+   "count": 24,
+   "zsumOdd": 24,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    162,
+    352,
+    140
+   ]
+  },
+  {
+   "unused": [
+    4,
+    11,
+    15
+   ],
+   "count": 24,
+   "zsumOdd": 24,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    290,
+    336,
+    44
+   ]
+  },
+  {
+   "unused": [
+    5,
+    6,
+    9
+   ],
+   "count": 24,
+   "zsumOdd": 0,
+   "zsumEven": 24,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    152,
+    448,
+    273
+   ]
+  },
+  {
+   "unused": [
+    6,
+    11,
+    15
+   ],
+   "count": 24,
+   "zsumOdd": 0,
+   "zsumEven": 24,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    289,
+    336,
+    133
+   ]
+  },
+  {
+   "unused": [
+    2,
+    9,
+    13
+   ],
+   "count": 24,
+   "zsumOdd": 0,
+   "zsumEven": 24,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    324,
+    400,
+    28
+   ]
+  },
+  {
+   "unused": [
+    3,
+    10,
+    15
+   ],
+   "count": 24,
+   "zsumOdd": 0,
+   "zsumEven": 24,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    162,
+    352,
+    133
+   ]
+  },
+  {
+   "unused": [
+    3,
+    6,
+    11
+   ],
+   "count": 24,
+   "zsumOdd": 0,
+   "zsumEven": 24,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    164,
+    448,
+    261
+   ]
+  },
+  {
+   "unused": [
+    3,
+    7,
+    14
+   ],
+   "count": 24,
+   "zsumOdd": 0,
+   "zsumEven": 24,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    388,
+    224,
+    69
+   ]
+  },
+  {
+   "unused": [
+    1,
+    4,
+    9
+   ],
+   "count": 24,
+   "zsumOdd": 24,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    98,
+    416,
+    324
+   ]
+  },
+  {
+   "unused": [
+    1,
+    9,
+    12
+   ],
+   "count": 24,
+   "zsumOdd": 24,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    98,
+    448,
+    138
+   ]
+  },
+  {
+   "unused": [
+    1,
+    6,
+    13
+   ],
+   "count": 24,
+   "zsumOdd": 0,
+   "zsumEven": 24,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    322,
+    400,
+    138
+   ]
+  },
+  {
+   "unused": [
+    1,
+    6,
+    7
+   ],
+   "count": 24,
+   "zsumOdd": 24,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    112,
+    448,
+    273
+   ]
+  },
+  {
+   "unused": [
+    1,
+    5,
+    10
+   ],
+   "count": 24,
+   "zsumOdd": 0,
+   "zsumEven": 24,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    21,
+    322,
+    416,
+    265
+   ]
+  },
+  {
+   "unused": [
+    1,
+    3,
+    8
+   ],
+   "count": 24,
+   "zsumOdd": 0,
+   "zsumEven": 24,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    21,
+    322,
+    416,
+    268
+   ]
+  },
+  {
+   "unused": [
+    1,
+    5,
+    12
+   ],
+   "count": 24,
+   "zsumOdd": 24,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    21,
+    386,
+    352,
+    137
+   ]
+  },
+  {
+   "unused": [
+    7,
+    9,
+    14
+   ],
+   "count": 16,
+   "zsumOdd": 16,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    146,
+    416,
+    81
+   ]
+  },
+  {
+   "unused": [
+    6,
+    12,
+    14
+   ],
+   "count": 16,
+   "zsumOdd": 0,
+   "zsumEven": 16,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    194,
+    392,
+    49
+   ]
+  },
+  {
+   "unused": [
+    5,
+    8,
+    11
+   ],
+   "count": 16,
+   "zsumOdd": 0,
+   "zsumEven": 16,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    322,
+    416,
+    81
+   ]
+  },
+  {
+   "unused": [
+    8,
+    9,
+    15
+   ],
+   "count": 16,
+   "zsumOdd": 0,
+   "zsumEven": 16,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    276,
+    352,
+    26
+   ]
+  },
+  {
+   "unused": [
+    8,
+    9,
+    11
+   ],
+   "count": 16,
+   "zsumOdd": 0,
+   "zsumEven": 16,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    276,
+    448,
+    26
+   ]
+  },
+  {
+   "unused": [
+    5,
+    6,
+    13
+   ],
+   "count": 16,
+   "zsumOdd": 0,
+   "zsumEven": 16,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    324,
+    400,
+    74
+   ]
+  },
+  {
+   "unused": [
+    5,
+    7,
+    8
+   ],
+   "count": 16,
+   "zsumOdd": 0,
+   "zsumEven": 16,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    328,
+    416,
+    81
+   ]
+  },
+  {
+   "unused": [
+    5,
+    10,
+    15
+   ],
+   "count": 16,
+   "zsumOdd": 16,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    162,
+    352,
+    133
+   ]
+  },
+  {
+   "unused": [
+    2,
+    7,
+    9
+   ],
+   "count": 16,
+   "zsumOdd": 16,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    276,
+    448,
+    146
+   ]
+  },
+  {
+   "unused": [
+    3,
+    10,
+    11
+   ],
+   "count": 16,
+   "zsumOdd": 0,
+   "zsumEven": 16,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    322,
+    416,
+    69
+   ]
+  },
+  {
+   "unused": [
+    3,
+    13,
+    14
+   ],
+   "count": 16,
+   "zsumOdd": 16,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    164,
+    392,
+    69
+   ]
+  },
+  {
+   "unused": [
+    2,
+    3,
+    13
+   ],
+   "count": 16,
+   "zsumOdd": 16,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    164,
+    392,
+    321
+   ]
+  },
+  {
+   "unused": [
+    2,
+    4,
+    10
+   ],
+   "count": 16,
+   "zsumOdd": 0,
+   "zsumEven": 16,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    35,
+    280,
+    448,
+    134
+   ]
+  },
+  {
+   "unused": [
+    1,
+    6,
+    11
+   ],
+   "count": 16,
+   "zsumOdd": 16,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    322,
+    416,
+    138
+   ]
+  },
+  {
+   "unused": [
+    1,
+    7,
+    8
+   ],
+   "count": 16,
+   "zsumOdd": 0,
+   "zsumEven": 16,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    328,
+    416,
+    81
+   ]
+  },
+  {
+   "unused": [
+    8,
+    12,
+    14
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    193,
+    392,
+    49
+   ]
+  },
+  {
+   "unused": [
+    11,
+    12,
+    13
+   ],
+   "count": 8,
+   "zsumOdd": 0,
+   "zsumEven": 8,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    321,
+    388,
+    26
+   ]
+  },
+  {
+   "unused": [
+    7,
+    12,
+    13
+   ],
+   "count": 8,
+   "zsumOdd": 0,
+   "zsumEven": 8,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    321,
+    392,
+    49
+   ]
+  },
+  {
+   "unused": [
+    7,
+    9,
+    12
+   ],
+   "count": 8,
+   "zsumOdd": 0,
+   "zsumEven": 8,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    268,
+    448,
+    42
+   ]
+  },
+  {
+   "unused": [
+    7,
+    8,
+    11
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    276,
+    448,
+    49
+   ]
+  },
+  {
+   "unused": [
+    4,
+    5,
+    13
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    88,
+    400,
+    321
+   ]
+  },
+  {
+   "unused": [
+    5,
+    9,
+    12
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    152,
+    448,
+    42
+   ]
+  },
+  {
+   "unused": [
+    5,
+    8,
+    9
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    280,
+    448,
+    81
+   ]
+  },
+  {
+   "unused": [
+    5,
+    9,
+    10
+   ],
+   "count": 8,
+   "zsumOdd": 0,
+   "zsumEven": 8,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    280,
+    448,
+    42
+   ]
+  },
+  {
+   "unused": [
+    6,
+    7,
+    11
+   ],
+   "count": 8,
+   "zsumOdd": 0,
+   "zsumEven": 8,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    168,
+    448,
+    49
+   ]
+  },
+  {
+   "unused": [
+    4,
+    7,
+    9
+   ],
+   "count": 8,
+   "zsumOdd": 0,
+   "zsumEven": 8,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    168,
+    448,
+    97
+   ]
+  },
+  {
+   "unused": [
+    4,
+    7,
+    11
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    168,
+    448,
+    50
+   ]
+  },
+  {
+   "unused": [
+    9,
+    10,
+    13
+   ],
+   "count": 8,
+   "zsumOdd": 0,
+   "zsumEven": 8,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    321,
+    400,
+    37
+   ]
+  },
+  {
+   "unused": [
+    8,
+    11,
+    15
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    290,
+    336,
+    37
+   ]
+  },
+  {
+   "unused": [
+    6,
+    11,
+    13
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    386,
+    336,
+    37
+   ]
+  },
+  {
+   "unused": [
+    5,
+    8,
+    15
+   ],
+   "count": 8,
+   "zsumOdd": 0,
+   "zsumEven": 8,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    276,
+    352,
+    133
+   ]
+  },
+  {
+   "unused": [
+    6,
+    9,
+    13
+   ],
+   "count": 8,
+   "zsumOdd": 0,
+   "zsumEven": 8,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    324,
+    400,
+    37
+   ]
+  },
+  {
+   "unused": [
+    2,
+    7,
+    13
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    324,
+    400,
+    50
+   ]
+  },
+  {
+   "unused": [
+    3,
+    11,
+    12
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    261,
+    448,
+    52
+   ]
+  },
+  {
+   "unused": [
+    3,
+    12,
+    13
+   ],
+   "count": 8,
+   "zsumOdd": 0,
+   "zsumEven": 8,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    322,
+    392,
+    69
+   ]
+  },
+  {
+   "unused": [
+    3,
+    8,
+    15
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    276,
+    352,
+    133
+   ]
+  },
+  {
+   "unused": [
+    3,
+    7,
+    12
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    388,
+    352,
+    69
+   ]
+  },
+  {
+   "unused": [
+    3,
+    9,
+    14
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    152,
+    416,
+    69
+   ]
+  },
+  {
+   "unused": [
+    3,
+    7,
+    10
+   ],
+   "count": 8,
+   "zsumOdd": 0,
+   "zsumEven": 8,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    328,
+    416,
+    69
+   ]
+  },
+  {
+   "unused": [
+    3,
+    6,
+    7
+   ],
+   "count": 8,
+   "zsumOdd": 0,
+   "zsumEven": 8,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    19,
+    328,
+    416,
+    261
+   ]
+  },
+  {
+   "unused": [
+    3,
+    4,
+    13
+   ],
+   "count": 8,
+   "zsumOdd": 0,
+   "zsumEven": 8,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    35,
+    324,
+    400,
+    133
+   ]
+  },
+  {
+   "unused": [
+    3,
+    4,
+    9
+   ],
+   "count": 8,
+   "zsumOdd": 0,
+   "zsumEven": 8,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    35,
+    280,
+    448,
+    261
+   ]
+  },
+  {
+   "unused": [
+    2,
+    4,
+    8
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    35,
+    280,
+    448,
+    262
+   ]
+  },
+  {
+   "unused": [
+    3,
+    4,
+    15
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    35,
+    296,
+    336,
+    133
+   ]
+  },
+  {
+   "unused": [
+    4,
+    11,
+    13
+   ],
+   "count": 8,
+   "zsumOdd": 0,
+   "zsumEven": 8,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    67,
+    386,
+    336,
+    13
+   ]
+  },
+  {
+   "unused": [
+    4,
+    9,
+    13
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    67,
+    324,
+    400,
+    13
+   ]
+  },
+  {
+   "unused": [
+    3,
+    4,
+    5
+   ],
+   "count": 8,
+   "zsumOdd": 0,
+   "zsumEven": 8,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    67,
+    176,
+    448,
+    261
+   ]
+  },
+  {
+   "unused": [
+    3,
+    5,
+    12
+   ],
+   "count": 8,
+   "zsumOdd": 0,
+   "zsumEven": 8,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    131,
+    388,
+    352,
+    21
+   ]
+  },
+  {
+   "unused": [
+    3,
+    5,
+    10
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    131,
+    328,
+    416,
+    21
+   ]
+  },
+  {
+   "unused": [
+    1,
+    8,
+    13
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    322,
+    400,
+    81
+   ]
+  },
+  {
+   "unused": [
+    1,
+    8,
+    11
+   ],
+   "count": 8,
+   "zsumOdd": 0,
+   "zsumEven": 8,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    322,
+    416,
+    81
+   ]
+  },
+  {
+   "unused": [
+    1,
+    12,
+    13
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    21,
+    322,
+    392,
+    41
+   ]
+  },
+  {
+   "unused": [
+    1,
+    5,
+    8
+   ],
+   "count": 8,
+   "zsumOdd": 8,
+   "zsumEven": 0,
+   "unusedSumMod2": 0,
+   "slackParityOK": true,
+   "exampleCols": [
+    21,
+    328,
+    416,
+    137
+   ]
+  }
+ ]
+}
