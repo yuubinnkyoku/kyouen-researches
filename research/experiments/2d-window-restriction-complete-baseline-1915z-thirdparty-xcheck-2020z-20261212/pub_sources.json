@@ -1,0 +1,437 @@
+{
+ "note": "pub inputs for the 2020z third-party xcheck of the 1915z complete-baseline kit. repoPath = location in yuubinnkyoku/kyouen-researches (main). pubPath = layout under <kit>/pub expected by scripts/. gitBlobSha = git blob SHA-1 (sha1 of b\"blob <len>\\x00\" + bytes), pinning byte-exact content. 71 files are consumed by scripts; tables/audit_out_1805z.json is transport-pinned only (NOT read by any script; the repo file itself is truncated at 63982 bytes = invalid JSON, see README erratum E4).",
+ "entries": [
+  {
+   "repoPath": "research/experiments/2d-strip-embed-1520z-20261212/output/improved_faces.json",
+   "pubPath": "faces/faces_1520z_83.json",
+   "gitBlobSha": "2d644d5b7942d513c7cceb43f3e54d42955946eb",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1555z-20261212/output/faces_improved.json",
+   "pubPath": "faces/faces_1555z_44.json",
+   "gitBlobSha": "5631987dde083fba02b952d5a6622d0932f6f3da",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1645z-20261212/output/verify_frontier2.json",
+   "pubPath": "faces/faces_1645z_218.json",
+   "gitBlobSha": "a59e52dd94e0097e208457ee24bc7427b329ce0d",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1710z-20261212/output/faces_improved3.json",
+   "pubPath": "faces/faces_1710z_28.json",
+   "gitBlobSha": "32ebfa6a9fd5049b3e91c253c0ba1f7d91fe6079",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-chain-window-restriction-1735z-20261212/output/faces_improved4.json",
+   "pubPath": "faces/faces_1735z_298.json",
+   "gitBlobSha": "27f5836ee212575fd8f2c2d07a38b0802a1c2565",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-extras-window-restriction-1805z-20261212/output/wx_results.json",
+   "pubPath": "faces/faces_1805z_30.json",
+   "gitBlobSha": "cc78cde78f9a9e37bb791e06e17ec4fcb65e5444",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1830z-20261212/output/sw64_newfaces.json",
+   "pubPath": "faces/faces_1830z_334.json",
+   "gitBlobSha": "c5daa36a9962dab6df8a517c416ce0bc3a90ea6d",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-strip-embed-1520z-20261212/output/boxes.json",
+   "pubPath": "boxes/boxes_1520z_36.json",
+   "gitBlobSha": "53c8200ba7ada865599e03b18fe32bced740a52b",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1645z-20261212/output/boxes_29to51.json",
+   "pubPath": "boxes/boxes_29to51.json",
+   "gitBlobSha": "bef84b4ce0d8bbc57786b92ebd3244790170f22b",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1710z-20261212/output/boxes_52to58.json",
+   "pubPath": "boxes/boxes_52to58.json",
+   "gitBlobSha": "59609057d2729bce1ffa9798086080ce9fdc7a72",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-chain-window-restriction-1735z-20261212/output/sw58_table.json",
+   "pubPath": "tables/sw58_table.json",
+   "gitBlobSha": "efcb340e4d78973557ed54f46a8cc598fd0e16a5",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1830z-20261212/output/sw64_table.json",
+   "pubPath": "tables/sw64_table.json",
+   "gitBlobSha": "97ae219b0033671013d25d27d8e198d0b9d2358c",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-strip-embed-embedgen-fix-1556z-20261212/inputs/cal_77_14.json",
+   "pubPath": "witnesses/base_cal_77_14.json",
+   "gitBlobSha": "0aeea9a6d1842e5f2cc9af97c82c4cec42300957",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-strip-embed-embedgen-fix-1556z-20261212/inputs/cp5_7x12_18.json",
+   "pubPath": "witnesses/base_cp5_7x12_18.json",
+   "gitBlobSha": "67f17a49e10a2fe75c21be23cabb64a8cec961f8",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-strip-embed-embedgen-fix-1556z-20261212/inputs/cp5_7x9_16.json",
+   "pubPath": "witnesses/base_cp5_7x9_16.json",
+   "gitBlobSha": "eb1aa80eb928fba342d514fcdf9a161166fec0f8",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-strip-embed-embedgen-fix-1556z-20261212/inputs/cp5_8x9_17.json",
+   "pubPath": "witnesses/base_cp5_8x9_17.json",
+   "gitBlobSha": "aded925d36526b53f06c3611e69602b983e62722",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-strip-embed-embedgen-fix-1556z-20261212/inputs/ext88_8x8_15.json",
+   "pubPath": "witnesses/base_ext88_8x8_15.json",
+   "gitBlobSha": "9230c519201a769fb5727ed0e57d085bfe5bd480",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-strip-embed-embedgen-fix-1556z-20261212/inputs/extdiag_9x9_16.json",
+   "pubPath": "witnesses/base_extdiag_9x9_16.json",
+   "gitBlobSha": "a6924708ffab8e678198b85ba92abc7dbfaa2e2a",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-strips-sumbound-a6-20261212/output/extdiag_10x10_17.json",
+   "pubPath": "witnesses/extdiag_10x10_17.json",
+   "gitBlobSha": "43626be11ba88a88871d17966daad3a072dacf61",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-strips-sumbound-a6-20261212/output/extdiag_11x11_18.json",
+   "pubPath": "witnesses/extdiag_11x11_18.json",
+   "gitBlobSha": "da06582114bc183c704541df1bb8988b43256955",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-strips-sumbound-a6-20261212/output/extdiag_12x12_19.json",
+   "pubPath": "witnesses/extdiag_12x12_19.json",
+   "gitBlobSha": "2985b29d083ab71cdeaa8fc657be9dc8e4a2d3ab",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-strips-sumbound-a6-20261212/output/extdiag_13x13_20.json",
+   "pubPath": "witnesses/extdiag_13x13_20.json",
+   "gitBlobSha": "fa22ab8b8a3e5293e444386a62be5a3245dfd62e",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-strips-sumbound-a6-20261212/output/extdiag_14x14_21.json",
+   "pubPath": "witnesses/extdiag_14x14_21.json",
+   "gitBlobSha": "8e576f22d198ab1abf05ee3f92904a9b709e3b1d",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-strips-sumbound-a6-20261212/output/extdiag_15x15_22.json",
+   "pubPath": "witnesses/extdiag_15x15_22.json",
+   "gitBlobSha": "aabdd5f68c2a524848f90f51478820287dc95f7c",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-strips-sumbound-a6-20261212/output/extdiag_16x16_23.json",
+   "pubPath": "witnesses/extdiag_16x16_23.json",
+   "gitBlobSha": "3527a8f1565fb17824e1f193576cb99476473fbd",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-strips-sumbound-a6-20261212/output/extdiag_17x17_24.json",
+   "pubPath": "witnesses/extdiag_17x17_24.json",
+   "gitBlobSha": "2e60c15d822d40142ef471417c4169a2f9f4f5e2",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1555z-20261212/output/extdiag_18x18_25.json",
+   "pubPath": "witnesses/extdiag_18x18_25.json",
+   "gitBlobSha": "b1803fdc50d2d25ca4fa97495d7bba6efd1358cc",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1555z-20261212/output/extdiag_19x19_26.json",
+   "pubPath": "witnesses/extdiag_19x19_26.json",
+   "gitBlobSha": "bd0ee6c3b41cf47f55df9c636b448109aa66d440",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1555z-20261212/output/extdiag_20x20_27.json",
+   "pubPath": "witnesses/extdiag_20x20_27.json",
+   "gitBlobSha": "2d6b0f42980edc937a4dab512c24f3d75eccf563",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1555z-20261212/output/extdiag_21x21_28.json",
+   "pubPath": "witnesses/extdiag_21x21_28.json",
+   "gitBlobSha": "fb7290fe6671d7b40e78bd2c90aed70f8d0eaf63",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1555z-20261212/output/extdiag_22x22_29.json",
+   "pubPath": "witnesses/extdiag_22x22_29.json",
+   "gitBlobSha": "19edad44121e65255234d6fcefa808d363979345",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1555z-20261212/output/extdiag_23x23_30.json",
+   "pubPath": "witnesses/extdiag_23x23_30.json",
+   "gitBlobSha": "ece5161345dbe31dd8f3a3619af1c7df2eb58e4d",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1555z-20261212/output/extdiag_24x24_31.json",
+   "pubPath": "witnesses/extdiag_24x24_31.json",
+   "gitBlobSha": "600abf0e83f7525667350371ea301c6ff34abd44",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1555z-20261212/output/extdiag_25x25_32.json",
+   "pubPath": "witnesses/extdiag_25x25_32.json",
+   "gitBlobSha": "d1ab34764c553c34149988d0192583e6ff1b38cb",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1555z-20261212/output/extdiag_26x26_33.json",
+   "pubPath": "witnesses/extdiag_26x26_33.json",
+   "gitBlobSha": "464828d4495f5936ab0bb262ef6bf1e3047937f0",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1555z-20261212/output/extdiag_27x27_34.json",
+   "pubPath": "witnesses/extdiag_27x27_34.json",
+   "gitBlobSha": "a370bf48d087b8b5fcc3330ffef4d5b83e088a5b",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1555z-20261212/output/extdiag_28x28_35.json",
+   "pubPath": "witnesses/extdiag_28x28_35.json",
+   "gitBlobSha": "bda316aa2821a67544b97dac5b66508af8aed040",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1710z-20261212/output/extdiag_58x58_65.json",
+   "pubPath": "witnesses/extdiag_58x58_65.json",
+   "gitBlobSha": "9042295ca565e233aa658332d8c3fb94fbd7049b",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1830z-20261212/output/extdiag_59x59_66.json",
+   "pubPath": "witnesses/extdiag_59x59_66.json",
+   "gitBlobSha": "90d16d6057a77b5d730faf21f16545afb283ee69",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1830z-20261212/output/extdiag_60x60_67.json",
+   "pubPath": "witnesses/extdiag_60x60_67.json",
+   "gitBlobSha": "7e67b494c2452c16ae766a2f11b11c22a341ef28",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1830z-20261212/output/extdiag_61x61_68.json",
+   "pubPath": "witnesses/extdiag_61x61_68.json",
+   "gitBlobSha": "5d0b262a4bc4a06a0f2bf3844c4f6e725dec0bf2",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1830z-20261212/output/extdiag_62x62_69.json",
+   "pubPath": "witnesses/extdiag_62x62_69.json",
+   "gitBlobSha": "30a41af23d6cd939b3bc114f4ee04f34837f3ed7",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1830z-20261212/output/extdiag_63x63_70.json",
+   "pubPath": "witnesses/extdiag_63x63_70.json",
+   "gitBlobSha": "ea7d4ae959839c97e96698678732721f086072bf",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-chain-ext-1830z-20261212/output/extdiag_64x64_71.json",
+   "pubPath": "witnesses/extdiag_64x64_71.json",
+   "gitBlobSha": "171082e22a29ce9ed05f5c34d303e7ce775dcc83",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_15x15.json",
+   "pubPath": "witnesses/extras_15x15.json",
+   "gitBlobSha": "14f5b35b1341d0e64b318c37869bff95826e41ac",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_16x16.json",
+   "pubPath": "witnesses/extras_16x16.json",
+   "gitBlobSha": "de1fc02cea0c790c33386335823b5b144d5a704a",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_17x17.json",
+   "pubPath": "witnesses/extras_17x17.json",
+   "gitBlobSha": "f79c285163474e9d2e9e99f29422937d52901e41",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_18x18.json",
+   "pubPath": "witnesses/extras_18x18.json",
+   "gitBlobSha": "c6bd4416fe566f155ff8aac5fa22f73903e6557d",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_19x19.json",
+   "pubPath": "witnesses/extras_19x19.json",
+   "gitBlobSha": "79099612a098e71c956cb913f7f99f182a8b3f76",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_20x20.json",
+   "pubPath": "witnesses/extras_20x20.json",
+   "gitBlobSha": "69dcd354beaedf42ab6879003eba40929ba9da57",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_21x21.json",
+   "pubPath": "witnesses/extras_21x21.json",
+   "gitBlobSha": "2a8997bcb308e42dda6be231442b161df6414f2d",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_22x22.json",
+   "pubPath": "witnesses/extras_22x22.json",
+   "gitBlobSha": "b8a3a9fc1a5bcdd14108d371a16bd25212d26219",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_23x23.json",
+   "pubPath": "witnesses/extras_23x23.json",
+   "gitBlobSha": "8e789058c14e75dd5435a714f861a37c85544c31",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_24x24.json",
+   "pubPath": "witnesses/extras_24x24.json",
+   "gitBlobSha": "5dbc97d960a4fee5354946046c66288b12368aed",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_25x25.json",
+   "pubPath": "witnesses/extras_25x25.json",
+   "gitBlobSha": "9abc21e216cc97926d6411012e99092232563a62",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_26x26.json",
+   "pubPath": "witnesses/extras_26x26.json",
+   "gitBlobSha": "038c5378ca682f5909aa34ec0583d5b975891c65",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_27x27.json",
+   "pubPath": "witnesses/extras_27x27.json",
+   "gitBlobSha": "7fced16a7e3d5730db748b470290b6a9ecfb463e",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_28x28.json",
+   "pubPath": "witnesses/extras_28x28.json",
+   "gitBlobSha": "7d2d035e598c81853f29f3b2cc2c4b706cc0bd76",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_29x29.json",
+   "pubPath": "witnesses/extras_29x29.json",
+   "gitBlobSha": "4b495fd93e75694ffe3d3b6a25cc3f3a6f78468d",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_30x30.json",
+   "pubPath": "witnesses/extras_30x30.json",
+   "gitBlobSha": "f02baba111cee10321f503e53acf723373ed077b",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_31x31.json",
+   "pubPath": "witnesses/extras_31x31.json",
+   "gitBlobSha": "220de1bff606af910b17d38597bd4e98fecce91f",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_32x32.json",
+   "pubPath": "witnesses/extras_32x32.json",
+   "gitBlobSha": "1a20c95ffdc26ae9cd55b9fd6a8364255505aff6",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_33x33.json",
+   "pubPath": "witnesses/extras_33x33.json",
+   "gitBlobSha": "a7f32b6ef884f9c254b2bc6d338fc8d072784715",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_34x34.json",
+   "pubPath": "witnesses/extras_34x34.json",
+   "gitBlobSha": "b01c3ea7d6f72278f8ad22bff04ea0b1a5723508",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_35x35.json",
+   "pubPath": "witnesses/extras_35x35.json",
+   "gitBlobSha": "f23ff605ef56a6123a6bcab00c65403e50ada09b",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_36x36.json",
+   "pubPath": "witnesses/extras_36x36.json",
+   "gitBlobSha": "eb6c3a2d2ed005098a2ecfc0ff07bf4e953d20df",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_37x37.json",
+   "pubPath": "witnesses/extras_37x37.json",
+   "gitBlobSha": "5c7301adeb34909b2af17401fd13ae95219d4795",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_38x38.json",
+   "pubPath": "witnesses/extras_38x38.json",
+   "gitBlobSha": "aab230ef5f462efb1870ec937643bb6fa26888fc",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_39x39.json",
+   "pubPath": "witnesses/extras_39x39.json",
+   "gitBlobSha": "01d1d3c90373822ee1a94d9cd506d6f91a05537d",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-diagonal-extras-20261212/output/extras_40x40.json",
+   "pubPath": "witnesses/extras_40x40.json",
+   "gitBlobSha": "381633fe75f294eec618bf95e038c7f759465555",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-strip-embed-1520z-20261212/output/frontier_witnesses.json",
+   "pubPath": "witnesses/frontier_witnesses_1520z.json",
+   "gitBlobSha": "70b8ca28151ee52926ac5584731ee6219715da79",
+   "consumed": true
+  },
+  {
+   "repoPath": "research/experiments/2d-extras-window-restriction-1805z-20261212/output/audit_out.json",
+   "pubPath": "tables/audit_out_1805z.json",
+   "gitBlobSha": "a7c324272e6a10776b7eaa9e10a040528c7e76c6",
+   "consumed": false
+  }
+ ]
+}
