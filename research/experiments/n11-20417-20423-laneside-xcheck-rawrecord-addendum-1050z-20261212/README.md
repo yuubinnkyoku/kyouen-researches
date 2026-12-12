@@ -82,6 +82,21 @@ re-measured fresh — data unaffected, 4/4 node-exact.
 
 ## Relationship to the other kits
 
+- **1015z Kit B addendum (d5dbca04, 10:45:40Z — PRIORITY for the r6884
+  pin-level discharge)**: while this kit was being assembled, the 1045z
+  session extended the 1015z Kit B with `output/livecheck-r6884.txt`
+  (r6884 gate 4/4 node-exact `2 2448637`, key echo, third pair-identical
+  `2 2748333`, LIVEXCHECK_OK=3 BAD=0) plus mount reruns of the 0900z
+  verifier transcripts. That addendum observed the r6884 pin-level
+  discharge FIRST (10:45:40Z vs this kit's 10:54:40Z). The two
+  publications are complementary independent confirmations of the same
+  landing: this kit adds the axes the d5dbca04 addendum does not cover —
+  (a) full raw-record identity of the r6884 gate pp1 replay and third.A
+  records against the PARTNER r912's primary raws (cross-lane,
+  cross-container), (b) the 18-row livecheck (r6877-r6886, r6913-r6920;
+  the d5dbca04 addendum covers r6870-r6876, r6910-r6912, r6884), and
+  (c) self-contained inputs (r6884 raws byte-copied into input/) with
+  mount==self-contained agreement. Zero conflicts between the two.
 - 1015z raw-record addendum (Kit A): this kit is its direct successor on
   the same axis (raw-record identity vs partner primary raws), with the
   same verifier, extended inputs (r6884), and the fresh live state.
