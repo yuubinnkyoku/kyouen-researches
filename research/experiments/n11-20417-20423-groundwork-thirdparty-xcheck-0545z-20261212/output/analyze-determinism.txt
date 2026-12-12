@@ -1,0 +1,4 @@
+analyze_block_dups.py (repo copy, sha256 8fa57d2892bff382ac347c97c99e7477073e6b8f9b68eee4f4d60db7eec7e5ed == published MANIFEST pin)
+rerun1 vs rerun2: byte-identical (diff empty, both exit 0)
+rerun vs published output/block-dup-analysis.txt (sha256 b5beb9324a52f582ac347c97c99e7477073e6b8f9b68eee4f4d60db7eec7e5ed): byte-identical (diff empty)
+note: rerun performed 2026-12-12 ~05:5xZ while the 18683 lane was still below r6701, so the PENDING lines for r6723/r6717 match the published snapshot
