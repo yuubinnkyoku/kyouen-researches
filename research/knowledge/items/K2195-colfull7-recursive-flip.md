@@ -1,6 +1,6 @@
 ---
 id: K2195
-title: "colfull7 再帰的flip正準化: Lemma C（φ不変prefixの次列でも軌道代表制限が健全）+ Lemma D（valid配置の自己対称列は高々1つ——和 b−1 の一意性）により再帰は深さ2で退化し、b奇数の節点削減は (5,9) −3.2%・(5,11) −2.1% と小さい。b偶数で sym7 木 ≡ sym 木（機械的完全一致）。次回候補④（flip²複合）の閉鎖・低収益確定"
+title: "colfull7 再帰的flip正準化: Lemma C（φ不変prefixの次列でも軌道代表制限が健全）+ Lemma D（valid配置の自己対称列は高々1つ——和 b−1 の一意性）により再帰は深さ2で退化し、b奇数の節点削減は (5,9) −3.2%・(5,11) −2.1% と小さい。b偶数で sym7 木 ≡ sym 木（機械的完全一致）。次回候補④（flip²複合）の閉鎖・低収益確定・SPD=840 予言は (7,13)@21 sym7 完走で機械確認（2,321,795n・−1.40%）"
 kind: proposition
 status: proved
 topics: [circle-4, collinear-4, 2d-grid, engine, symmetry, complete-enumeration, stabilization-length, strip-theorem]
@@ -17,7 +17,7 @@ relations:
   note: "Lemma D の証明は補題S機構（異なる列の2点組のペア和一致 ⟺ 2+2 共円で禁止・2+2 共線は不可能）による。自己対称トリプル {i,m,b−1−i} は常に和 b−1 を含むため、2つ目の自己対称列は必ず和衝突する。"
 - type: related
   target: K2163
-  note: "a=7 行の列満杯完走 ((7,12)・(7,13)@21) は colfull6 sym で実行済み。将来の奇数 b run（例: (7,15)@21）には sym7 が使えるが、Lemma D の退化により収益は ~2% 以下と予想される。b=13 では SPD=840（=6×140）という falsifiable な予言を残す。"
+  note: "a=7 行の列満杯完走 ((7,12)・(7,13)@21) は colfull6 sym で実行済み。将来の奇数 b run（例: (7,15)@21）には sym7 が使えるが、Lemma D の退化により収益は ~2% 以下（(7,13) では −1.40% を機械確認）。b=13 の SPD=840（=6×140）予言は 1555z の (7,13)@21 sym7 完走（2,321,795n・UNSAT）で厳密一致を確認済み。"
 artifacts:
 - path: research/experiments/2d-colfull7-recursive-flip-1250z-20261212/README.md
   role: proof
@@ -37,6 +37,12 @@ artifacts:
 - path: research/experiments/2d-colfull7-recursive-flip-1250z-20261212/output/determinism.txt
   role: data
   note: battery 2回実行の JSON 全フィールド比較（ms除外）DETERMINISM_OK=19 BAD=0
+- path: research/experiments/2d-colfull7-7x13-sym7-spd840-1555z-20261212/README.md
+  role: proof
+  note: (7,13)@21 sym7 UNSAT 完走 2,321,795n・SPD=840 予言機械確認の実行記録（単回実行・timeoutなし）
+- path: research/experiments/2d-colfull7-7x13-sym7-spd840-1555z-20261212/output/cf7_7x13_21_sym7.json
+  role: data
+  note: (7,13)@21 sym7 UNSAT 2,321,795n・symPrunedDeep=840（Lemma D 予測 6×140 と厳密一致）・colfull6 sym 2,354,704n から −1.40%
 scope: >-
   曲線4点ゲーム（q=4）2D格子の列満杯完全探索エンジンの対称性刈り込み。
   Lemma C（再帰的flip正準化の健全性）と Lemma D（自己対称列は高々1つ）は
@@ -75,8 +81,7 @@ b−1 を含む（対 {i, b−1−i}）。補題S機構により valid 配置の
   SPD=160=4×40）・(5,11)@15 111,396→109,014（−2.14%・SPD=400=5×80）。
   **SPD は Lemma D の厳密予測
   ((b−1)/2)×(C(b,3)−(b−1)/2)/2 と完全一致**し、列2以降の発火が
-  ないことの機械的確認になっている。b=13 では SPD=840（=6×140）を
-  falsifiable な予言として残す。
+  ないことの機械的確認になっている。b=13 では SPD=840（=6×140）と予言した（1555z run で機械確認済み・下記 Amend）。
 - SAT 保存: b奇数 SAT 面 (3,7)/(3,9)/(3,11)@9 は全モード SAT・
   証人 verify3d（両 ablib 述語）verified=true。
 - 決定性: battery 2回実行で JSON 全フィールド（ms除外）完全一致
@@ -90,19 +95,37 @@ b−1 を含む（対 {i, b−1−i}）。補題S機構により valid 配置の
 **flip 軌道の再帰利用では colfull6 の第1列制限を超える収穫はない**。
 奇数 b への追加対称性投資は低収益と確定し、候補④を閉鎖する。
 
+## Amend（2026-12-12 1555z・(7,13)@21 sym7 完走・SPD=840 予言の機械確認）
+
+kit `2d-colfull7-7x13-sym7-spd840-1555z-20261212`（単回実行・timeoutなし・1コアを
+(7,10)@17 colprof5 ジョブと CPU 分割）:
+
+- **UNSAT nodes=2,321,795**（ms=1,038,792）。
+- **symPrunedDeep=840 = Lemma D の厳密予言 6×140 と厳密一致**。
+  b=9:160・b=11:400・b=13:840 の3点すべてで予測式
+  ((b−1)/2)×(C(b,3)−(b−1)/2)/2 が完全支持。symPruned=140 は
+  colfull6 sym 出版 run と同一（第1列制限は sym7 でも不変）。
+- 節点削減: colfull6 sym 2,354,704n → 2,321,795n = **−1.40%**
+  （a=7 スケールで ≤2% 帯・低収益確定の補強）。
+- verdict 保持: UNSAT（cap(7,13)≤20 の異エンジン世代による交叉確認。
+  第1証拠は colfull6 sym 出版 run のまま）。
+- 補助カウンタ: checks=48,068,451,371・sumPruned=594,328,878・
+  quadsPat31=0。
+- 較正再現: (3,6)@9 sym7 43n・(5,11)@15 sym7 109,014n・SPD=400
+  （出版値と完全一致）。
+
 ## エピステミック状態
 
 - Lemma C・Lemma D・verdict 保存: 全称・紙証明。
 - 削減率（−2.14%/−3.24%）: 有限実験の観測（全称主張しない）。
   「高々列1まで発火」は Lemma D から全称。
-- SPD=840（b=13）は未検証の予言（将来の (7,13)@21 sym7 run で検証可）。
+- SPD=840（b=13）は 1555z run で機械確認済み（b=9:160・b=11:400・b=13:840 の
+  3点で予測式完全支持）。a=7 削減率 −1.40% は有限実験の観測。
 - 11×11 空盤は UNKNOWN のまま。verdicts 不消費。
 - check.py/build.py 未実行（repo checkout なし・慣例開示）。
   パソコン到達不可（scheduled task 実行）。
 
 ## 未解決（次回候補）
 
-1. (7,13)@21 sym7 run で SPD=840 予言を検証し、a=7 スケールでの
-   削減率（予想 ≤2%）を確定する（優先度低・~500s CPU）。
-2. 対称性以外の軸: K2170 ミラー積共線補題の列満杯エンジンへの
+1. 対称性以外の軸: K2170 ミラー積共線補題の列満杯エンジンへの
    枝刈り実装（2+1+1 円の1変数変換前判定）が残る主要な加速候補。
