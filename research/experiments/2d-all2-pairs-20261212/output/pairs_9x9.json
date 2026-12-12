@@ -1,0 +1,98 @@
+{
+ "a": 9,
+ "b": 9,
+ "T": 14,
+ "filledColumns": 7,
+ "targetT": 18,
+ "status": "PARTIAL",
+ "method": "all-2-profile random-restart first-fit (300 restarts, exact line/circle incremental check, asc pair-scan, seed 12345",
+ "witnessXY": [
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   7,
+   6
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   5
+  ]
+ ],
+ "profile": [
+  2,
+  0,
+  2,
+  2,
+  2,
+  0,
+  2,
+  2,
+  2
+ ],
+ "pairSums": [
+  7,
+  12,
+  3,
+  6,
+  1,
+  14,
+  2
+ ],
+ "pairSumsDistinct": true,
+ "ablibFullScan": {
+  "bad": 0,
+  "quads": 1001
+ },
+ "hashVerify": {
+  "badLines": 0,
+  "badCircles": 0
+ },
+ "verified": true,
+ "ms": 313
+}
