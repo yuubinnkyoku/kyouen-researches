@@ -1,6 +1,6 @@
 ---
 id: K2166
-title: "2D 列満杯パリティ境界定理: 3a = 2b−3 かつ b 偶数（⟺ a ≡ 3 (mod 4)）なら UNSAT(a,b)@3a（紙証明・K2157 定理Aの slack パリティの2D slack-0 境界への適用）+ 系: a ≡ 3 (mod 4) に対し position(a) ≥ (3a+5)/2（position(3) ≥ 7・position(7) ≥ 13 は既知値と一致・後者は (7,12)@21 の12分間の完全列挙を紙で代替）+ 開放側: a ≡ 1 (mod 4) の境界 (9,15)@27・(13,21)@39 はパリティ不活性で未解決"
+title: "2D 列満杯パリティ境界定理: 3a = 2b−3 かつ b 偶数（⟺ a ≡ 3 (mod 4)）なら UNSAT(a,b)@3a（紙証明・K2157 定理Aの slack パリティの2D slack-0 境界への適用）+ 系: a ≡ 3 (mod 4) に対し position(a) ≥ (3a+5)/2（position(3) ≥ 7・position(7) ≥ 13 は既知値と一致・後者は (7,12)@21 の12分間の完全列挙を紙で代替）+ 開放側: a ≡ 1 (mod 4) の境界 (9,15)@27・(13,21)@39 はパリティ不活性で未解決 + amend: 開放側の和システム緩和は高々SAT（b=9:126解・b=15,21:>20万解）で幾何必須が確定"
 kind: theorem
 status: proved
 topics: [circle-4, collinear-4, 2d-grid, capacity, column-full, pair-sum, parity, stabilization-length, strip-theorem, paper-proof]
@@ -22,6 +22,12 @@ relations:
   target: K2165
   note: "本定理の無限族（a ≡ 3 mod 4）と K2165 の position 単調性を合わせると position(a) ≥ max((3a' +5)/2 : a' ≤ a, a' ≡ 3 (mod 4))（例: position(8..11) ≥ 13・position(11) ≥ 19・position(12..15) ≥ 19・position(15) ≥ 25）。"
 artifacts:
+- path: research/experiments/2d-all2-pairs-20261212/scripts/sumsys.js
+  role: code
+  note: 列満杯境界の和システム緩和の完全計数（b=6,9,12,15,21）
+- path: research/experiments/2d-all2-pairs-20261212/output/sumsys_b15.json
+  role: data
+  note: (9,15) 境界の緩和 >200,000解（開放側は幾何必須の主要証拠）
 - path: research/experiments/2d-mask-aliasing-audit-20261212/README.md
   role: proof
   note: アドエンダム節（パリティ定理・機械確認 (3,6)@9 85n・(7,12)@21 964,973n・(1,3)@3 否定対照）
@@ -104,6 +110,24 @@ a ≡ 1 (mod 4) の境界 b = 3(a+1)/2 は奇数でパリティ不活性:
 長期レーン向き。境界ケースの二分構造（a mod 4 で UNSAT/開放が分かれる）
 は position 列 3,5,7,9,12,14 の既知の縞模様（+2,+2,+2,+3,+2）の
 一部説明の候補になる。
+
+### 追記（10:xxZ・amend: 開放側の和システム緩和は高々 SAT・幾何必須）
+
+列満杯のペア和系のみを取り出した緩和問題（境界 3a=2b−3 で
+[1,2b−3] の全値を列実現可能な3つ組 {u<v<w}（u+v ≥ w・u+v+w 偶・
+y₃=(v+w−u)/2 ≤ b−1）に分割する組合せ）の解数を完全計数した
+（2d-all2-pairs-20261212/scripts/sumsys.js・output/sumsys_b*.json）:
+
+- b=6・b=12（a ≡ 3 mod 4・パリティ定理側）: **ちょうど0解**
+  （パリティ定理の緩和レベルでの数値確認）。
+- b=9（a=5）: **126解**。b=15（a=9）: **>200,000解**。
+  b=21（a=13・新規）: **>200,000解**。
+
+**a ≡ 1 (mod 4) の境界はペア和の任何の引数では UNSAT に到達
+しない**——(9,15)@27・(13,21)@39 の決着には幾何（2+1+1 円・
+1+1+1+1 円）が必須。なお (5,9)@15 は緩和が126解なのに
+position(5)=12 により UNSAT——緩和の SAT 性と本体の SAT 性の
+差の実例（幾何障害の存在証明）。
 
 ## エピステミック状態
 
