@@ -1,0 +1,43 @@
+{
+ "m": 8,
+ "W": 13,
+ "slack": 1,
+ "spaceSize": 2256,
+ "crossTab": {
+  "z0 C1=0 C2=0": 208,
+  "z1 C1=0 C2=0": 576,
+  "z1 C1=0 C2=1": 560,
+  "z0 C1=0 C2=1": 112,
+  "z1 C1=1 C2=0": 560,
+  "z1 C1=1 C2=1": 128,
+  "z0 C1=1 C2=0": 112
+ },
+ "lemmaL2": {
+  "statement": "zsum even => NOT(C1 AND C2) over the complete distinct-sums space",
+  "evenAndC1C2": 0,
+  "verified": true
+ },
+ "witnessesByU": {
+  "1": {
+   "111": 16,
+   "000": 8,
+   "other": 0
+  },
+  "5": {
+   "111": 16,
+   "000": 24,
+   "other": 0
+  },
+  "9": {
+   "111": 24,
+   "000": 16,
+   "other": 0
+  },
+  "13": {
+   "111": 8,
+   "000": 16,
+   "other": 0
+  }
+ },
+ "witnessTotal": 128
+}
