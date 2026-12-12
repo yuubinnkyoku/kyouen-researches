@@ -28,7 +28,7 @@
 ## エンジン・較正
 
 - colfull7.js sha256 db80badd…・ablib.js 04d82a10…・twod_capacity3.js
-  86fc5e20… —— いずれも出版キット 2d-colfull7-recursive-flip-1250z-20261212
+  86fc5e20… —— いずれも出版キット `2d-colfull7-recursive-flip-1250z-20261212`
   と sha256 完全一致（fetch→ローカル→sha256 照合）。
 - 較正（本コンテナ・(7,10)@17 と CPU 分割の状態で実行）:
   - (3,6)@9 sym7: **43 nodes**（出版値と完全一致・b 偶数で sym7==sym）。
