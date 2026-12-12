@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K2159
   note: "補題S上界 B(3,5)=8・B(3,6)=9・B(4,7)=11 に対し実測 7,8,10——(3,5) と (4,7) は1落ち、(3,6) は position(3)=7 由来の cap(3,6) ≤ 8 と一致。行法則 min(b+a−1,3a) は補題Sの a+2b−3 型上界とは独立な素朴則の正確な成立範囲の特定。"
+- type: related
+  target: K2188
+  note: "a=3 行の上界（b=3,4,5 は本項の完全列挙・b=6 は K2166 パリティに依存）が K2188 で全 b 紙証明化され、行法則 a≤3 の全称化の根拠が「有限列挙+ストリップ定理」から「全紙」に昇格。"
 artifacts:
 - path: research/experiments/2d-smallrows-cap2-offdiag-20261212/README.md
   role: proof
