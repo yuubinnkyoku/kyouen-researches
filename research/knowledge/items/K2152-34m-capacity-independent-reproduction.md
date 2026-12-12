@@ -1,6 +1,6 @@
 ---
 id: K2152
-title: "capacity(3,4,m) 曲線の独立第3実装による再現（全20値が並走 K2151 キットと完全一致・UNSAT 上位レベルも独立完走で交差確認・3実装×2証人集合の三重確定）+ 新規観察: 全20容量証人が極大（飽和）配置（8ベース全空き位置走査・曲線上の全点 m=1..20 で極大容量証人が存在）+ m=16..20 証人のファミリー接頭辞（列0..3={0,1,2},{0,4,5},{1,5,6},{9,10,11}）+ m=17 budget-perfect [1,31] 証人 + prefix-seeded 探索（手法）"
+title: "capacity(3,4,m) 曲線の独立第3実装による再現（全20値が並走 K2151 キットと完全一致・UNSAT 上位レベルも独立完走で交差確認・3実装×2証人集合の三重確定）+ 新規観察: 全20容量証人が極大（飽和）配置（8ベース全空き位置走査・曲線上の全点 m=1..20 で極大容量証人が存在）+ 予算使用の完全分析（全20証人で未使用ペア和 ≤ 1・m=2,3,4 も budget-perfect・m=20 の u=17 は K2151 定理2と値まで一致）+ m=16..20 証人のファミリー接頭辞（列0..3={0,1,2},{0,4,5},{1,5,6},{9,10,11}）+ m=17 budget-perfect [1,31] 証人 + prefix-seeded 探索（手法）"
 kind: theorem
 status: proved
 topics: [circle-4, collinear-4, 3d-box, maximal-safety, capacity, pair-sum-budget, explicit-witness, complete-enumeration, cross-verification, saturation, maximal-configuration, prefix-search, 34m]
@@ -55,6 +55,9 @@ artifacts:
 - path: research/experiments/34m-capacity-curve-20261211/scripts/truncation_analysis.js
   role: code
   note: 高さ切り詰め格子の生成
+- path: research/experiments/34m-capacity-curve-20261211/scripts/unused_sums.js
+  role: code
+  note: 予算使用分析（全20証人の未使用ペア和・slack-1 パリティ検査・all-k3 証人の u 奇証明の機械確認）
 - path: research/experiments/34m-capacity-curve-20261211/output/capacity_curve.json
   role: data
   note: 機械可読な全結果（各値の上限/下限の出所・閉形式・緊性・エピステミック状態）
@@ -70,6 +73,9 @@ artifacts:
 - path: research/experiments/34m-capacity-curve-20261211/output/truncation_lattice.json
   role: data
   note: 切り詰め格子（下界の副産物）
+- path: research/experiments/34m-capacity-curve-20261211/output/unused_sums.json
+  role: data
+  note: 予算使用分析（20証人の使用和・未使用和・u の奇偶・all-k3 パリティ検査）
 - path: research/experiments/34m-capacity-curve-20261211/README.md
   role: doc
   note: 主結果表・上限構造・探索手法（skip-ckpt多様化・prefix-seeded）・較正・再現手順・証明と有限計算の区別
@@ -149,7 +155,26 @@ w17_33（k=[3×10,1,2]・cols=[7,49,98,3584,448,67586,50176,86016,98432,8232,1,2
 予算タイト+perfect の構成的実例として K2150 未解決②（budget-perfect 構造の
 一般則）に (3,4,m=17) データ点を追加。
 
-## 上限（K2150 定理A の適用・紙証明・全称）
+## 主結果5（amend 追加・新規）: 予算使用の完全分析——全20証人で未使用和 ≤ 1
+
+scripts/unused_sums.js による全20証人のペア和使用分析
+（output/unused_sums.json・各証人の使用和集合と [1, 2m−3] の差分）:
+
+- **budget-perfect（予算を使い切り）**: m=2,3,4,9,11,13,14,16,17
+  （m=1 は budget=0 で自明に perfect）。
+- **slack-1（ちょうど1個の未使用和）**: m=5(u=1), 6(u=8), 7(u=4),
+  8(u=4), 10(u=17), 12(u=6), 15(u=24), 18(u=32), 19(u=16), 20(u=17)。
+- **全20証人で未使用和は高々1個**。予算不足帯 m=2..7 でも容量証人は
+  ペア和予算を使い切る（m=2,3,4）か1個残す（m=5,6,7）——容量の
+  不足はペア和の不足ではなく列分割の ΣC(kᵢ,2) 上限で生じる。
+- **m=20 w20_36 の u=17（奇）は K2151-ab-box-saturation-parity 定理2
+  （slack-1 パリティ・(3,4) では u 奇）と整合し、値まで K2151 キットの
+  m=20 証人と同じ u=17**。奇偶は定理2が強制する（全列 k=3 なら
+  使用和総和 = 2Σz が偶数で、[1,37] の総和 703 が奇 ⟹ u 奇）。
+  値の一致は両証人の高さ和がともに Σz=343 であることを反映
+  （2つの独立証人で同じ値——偶然か構造かは未解決）。
+
+
 
 任意の安全集合 S ⊆ B(a,b,m) で同一列ペアの高さ和は単射で [1, 2m−3] に
 収まる（K2150 定理A）。列数 12・列容量 3 より
@@ -179,6 +204,9 @@ capacity(3,4,m) ≤ max{N : minPairs₁₂(N) ≤ 2m−3}:
   1+1+1+1 は線形共面）。
 - ファミリー接頭辞 {0,1,2},{0,4,5},{1,5,6},{9,10,11} の起源の説明。
 - budget-perfect 証人の組合せ構造の分類（K2150 未解決②・K2151 未解決②）。
+- m=20 の2つの独立証人（本キット w20_36 と K2151 キット）が同じ u=17
+  （⟹ 同じ高さ和 Σz=343）を持つことの説明——定理2が強制するのは奇偶のみ。
+  列満杯 slack-1 証人で u が取れる値の集合の特徴付けは未解決。
 - K2151 未解決①（(2,7) の m_sat∈{23,24}）への prefix-seeded 手法の適用。
 
 ## 証明と有限計算の区別
