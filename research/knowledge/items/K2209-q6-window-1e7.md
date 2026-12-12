@@ -86,6 +86,25 @@ N₆(10⁷+1) ≈ 2.48×10¹³ < 2^53 で double 厳密。
   h = 32 が多数出現するが最大値は更新されず・h ≥ 16 は 1502 点）。
 - N₆/m² の [10⁵, 10⁷] 極値は不変: [0.2478864@130317, 0.2479799@251666]。
 
+## 第三者検証（amend・2026-12-12 1715z verification lane）
+
+1715z長期レーンが本キットと K2208（10⁶）を第三者検証し
+`research/experiments/three-row-q6-window-1e6-1e7-thirdparty-xcheck-1715z-20261212/`
+として出版（commit 25c89b82・fetch-back 3/3 byte-exact）。
+**XCHECK_Q6WIN verdict: OK**:
+
+- **X1 pin 9/9**（両キット scripts・output 全件が出版 MANIFEST と一致）。
+- **X2**: `q6_window_supply_1e7.js 10000000` 再実行（4,704ms・別コンテナ・
+  1コア）が出版 `q6_window_1e7.json` と **elapsed_ms 行のみ相違・他
+  byte-exact**。**N₆(10000001) = 24,797,426,738,964・S(10⁷) = 4,959,014**・
+  n6_table 18点・γ = 0.4549 減衰・std γ = 0.5242・
+  C₆_fit = 0.24797327169380817（差 −1.7e-7）まで完全再現。
+- **X3**: eqcheck X=10⁷ 再実行（18.5s）が出版 `eqcheck_1e7.json` と
+  **byte-identical**（全 2,479,507 テンプレート違反ゼロの第三者再実行）。
+- K2207 xcheck（同レーン・commit aed107f5）の第2独立 r₂ 実装との
+  交叉は x ≤ 3×10⁵ で成立済み（10⁷ は r₂ 法の実用範囲外のため
+  窓計数機の再実行が本体検証）。
+
 ## エピステミック状態
 
 決定的有限計算・全検証 PASS。C₆・c* は未解決（Hooley 型等分布）。

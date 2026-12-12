@@ -55,6 +55,12 @@ artifacts:
 - path: research/experiments/2d-diagonal-chain-ext-1645z-20261212/README.md
   role: proof
   note: 1645z 拡張キット（高速レーン）。対角連鎖 a=29..51（23ステップ全部 phase1・a=29..35 は1605zレーンと証人一致・独立述語 WITNESS-OK 23/23・a=41..51 は出版時点既知最良対角下限）+ 218面下限更新（cap(19,29)≥36・cap(29,49..51)≥58・埋め込み証人218件独立検証OK・fetch-back 38/38 byte-exact）
+- path: research/experiments/2d-diagonal-chain-ext-1710z-20261212/README.md
+  role: proof
+  note: 1710z アドエンダムキット（高速レーン）。対角連鎖 a=52..58（7ステップ全部 phase1・独立述語 WITNESS-OK 7/7・a=52..58 は出版時点既知最良対角下限・決定性再実行一致）+ 28面下限更新（cap(29..31,52..58)≥59・cap(32,52..58)≥60..65・fetch-back 42/42 byte-exact）
+- path: research/experiments/2d-diagonal-chain-ext-1645z-thirdparty-xcheck-1735z-20261212/README.md
+  role: proof
+  note: 1645zキットの第三者検証（長期レーン・XCHECK_D2951 OK・34証人4,953,256quad違反0・218面frontier完全再現・埋め込み218件再生成検証・X-O観測補正: 追加点は61%最上段）
 scope: >-
   曲線4点ゲーム（q=4）の2D格子容量。cap(6,9)=14 は完全列挙（UNSAT@15
   完走・下方遺伝で T≥15 全部排除）。position(6)=13 は完全列挙の組
@@ -200,11 +206,38 @@ a=36..41: 22×36..22×41・a=42,43: 24×41・24×43・a=44: 25×43・a=45..47:
 218面の下限監査（w=19..29・b=28..51）は K2202 1645z追記。キット
 `2d-diagonal-chain-ext-1645z-20261212`（23証人とも両述語 C(T,4) 全組検査
 違反0 + 出版独立述語 verify_witness.py で WITNESS-OK 23/23・fetch-back
-38/38 byte-exact）。追加点は34ステップ中約8割が拡大盤面の最上段 y=a−1
-（観測・定理ではない・閉形式の帰納則は未発見）。全称化は引き続き未証明。
+38/38 byte-exact）。追加点の位置は**1735z第三者検証で実測 20/33（61%）が
+最上段 y=a−1・13/33（39%）が内部行と補正**（出版時の「約8割」は検証可能な
+33ステップ a=18→19..50→51 では支持されず・観測・定理ではない・閉形式の
+帰納則は未発見）。全称化は引き続き未証明。
+
+**1710z 拡張（高速レーン）**: 同一の出版 extdiag_fast.js（改変ゼロ・出発点は出版 a=51 証人）で連鎖を **a=58 まで延長**（7ステップすべて phase1 (+1点)・各77〜127秒・決定的・a=51→52 ステップの再実行で証人配列・method・quadsScanned 完全一致）。**cap(a,a) ≥ a+7 は a=8..58 の51連続値**（対角線列 a=1..58・a=18..58 は T=a+7・最大 T=65）。**a=52..58 は K2162 extras（a≤40）・1645zキット（a≤51）のいずれの範囲外で出版時点既知最良対角下限**。タイトボックスは a=52: 29×52・a=53..58: 32×52..32×58（**幅の階梯 29→32 が新出**・overfill は a=53,55 ボックスが b+8 相当）。28面の下限監査（w=29..32・b=49..58）は K2202 1710z追記。キット `2d-diagonal-chain-ext-1710z-20261212`（7証人とも両述語 C(T,4) 全組検査違反0 + 出版独立述語 verify_witness.py で WITNESS-OK 7/7・fetch-back 42/42 byte-exact）。追加点は7ステップ中5つが最上段 y=a−1（a=53,55 は内部行・観測）。全称化は引き続き未証明。
 
 上限は補題Sで cap(8,8) ≤ 18。(11,11)@18 証人は容量（safe-set）の事実であり
 11×11 空盤の game-theoretic 値とは無関係。verdicts 不消費。
+
+**第三者検証（1735z・2026-12-12・長期レーン）**: xcheckキット
+`2d-diagonal-chain-ext-1645z-thirdparty-xcheck-1735z-20261212` が1645zキット
+（連鎖 a=29..51・218面下限更新）の全主張を検証 — **XCHECK_D2951 OK・
+fetch-back byte-exact**。X1 pin 40/40（1555z証人 a=18..28 11件・1645z証人
+a=29..51 23件+表5種・交叉pin: extdiag_fast.js 1d593d7c…/verify_witness.py
+9c1346e3…/faces_improved 84d75bcb… は両キット同一）。X2 出版
+verify_witness.py 再実行 24/24 WITNESS-OK・forbiddenQuads=0。X3 エンジン
+決定性: a=28→29（4.8s）と a=50→51（68.9s）の両端ステップが出版証人と
+byte-identical。X5 独立検証器 indep_verify_2951.js（det は 2×2小行列式
+Laplace展開・float64厳密・BigInt cofactor展開と乱数3000+構成的ゼロ4件で
+自己交叉試験・dihedral は原点中心・出版キットとコード共有ゼロ）:
+**INDEP-VERIFY-OK** — 34証人（a=18..51・seed含む）C(T,4) 全走査
+**4,953,256 quad 違反0**・タイトボックス23件一致・連鎖連続性33ステップ
+すべて「純平行移動+1点」分解（method文字列の base/add 主張と整合）・
+**218面frontierを witness族から全再計算して出版 verify_frontier2.json と
+集合・T 完全一致 + 埋め込み証人218件を自前算術で再生成し det 全走査
+違反0**（faces_improved2.json に依存しない構成的検証）・READMEハイライト
+全確認（cap(19,28)≥36・cap(19,29)≥36=K2202未解決⑥肯定・cap(19,b≥30)≥37・
+cap(29,49)=58=b+9 overfill・cap(22,b) b+7級ストリップ）・X-F extras対比
+整合（a=29..40 は extras が上回り a=41..51 は連鎖が既知最良）。X-O 観測
+補正は上記のとおり（数学的主張への影響なし・1710zキット主張4の「約8割」
+引用にも及ぶ）。
 
 ### 4. cap(7,7)=14 の三重独立確認
 
@@ -235,7 +268,7 @@ colprof4（プロファイル+和刈り・bitOf修正）で:
 - cap(6,11)=16・cap(6,12)=17: 完全列挙（SAT witness + colfull5/colprof5
   UNSAT 完走・健全エンジン）。
 - cap(8,8) ≥ 15: 構成的証人（有限全検査）。上限 ≤18 は K2159（紙）。
-- 対角線連鎖 cap(a,a) ≥ a+7（a=8..17）: 構成的証人。全称化は未証明。
+- 対角線連鎖 cap(a,a) ≥ a+7（a=8..58・51連続値）: 構成的証人。全称化は未証明。
 - cap(7,7)=14: 三重独立確認。
 - 11×11 空盤は UNKNOWN のまま。verdicts 不消費。WIN/LOSS 裁定は
   chain owner 専限。check.py/build.py 未実行（repo checkout なし・慣例開示）。
@@ -255,7 +288,9 @@ colprof4（プロファイル+和刈り・bitOf修正）で:
    **解決（2026-12-12 1555z/1605z/1645z）**: a=18..28（1555z）・a=29..35
    （1605z・1645z高速レーンが証人一致を機械照合）・a=36..51（1645z高速
    レーン）を extdiag_fast で構成（全ステップ phase1 (+1点)・計44連続値・
-   キット 2d-diagonal-chain-ext-{1555z,a29-35-1605z,1645z}-20261212・§3）。
+   キット 2d-diagonal-chain-ext-{1555z,a29-35-1605z,1645z}-20261212・§3）・
+   a=52..58（1710z高速レーン・計51連続値・キット
+   2d-diagonal-chain-ext-1710z-20261212・§3）。
    紙証明（全称化）は未解決のまま。
 4. position 系列 3,5,7,9,12,13 の一般則: 補題S下界との差 0,0,1,1,3,2 の
    構造説明。a=5 の +3 と a=6 の +1 の非単調なずれ。

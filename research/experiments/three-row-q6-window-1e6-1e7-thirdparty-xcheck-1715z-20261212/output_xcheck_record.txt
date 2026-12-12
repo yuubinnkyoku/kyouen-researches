@@ -1,0 +1,44 @@
+# window machine xcheck pin/rerun record — K2208 (1e6) + K2209 (1e7) xcheck 1715z
+# host: Vibe sandbox (post-reset container, Node.js v22.23.5, 1-core cgroup,
+#        shared with recovery chain step1: colfull7 (7,13)@21 sym7 rerun)
+# date: 2026-12-12T17:15:01Z
+
+## X1: transport pins (GitHub API fetch, sha256 vs published MANIFESTs)
+accd6119e85b499aee0359cb623de60d02729acc258443da80973dc1d32b707d  scripts/q6_window_supply.js
+87a5507afc68a0cd0d95c593dc99a30c9fd2789543af83c3c0946d364fb91e84  scripts/q6_window_eqcheck.js
+eaae1530b4558989ce67d250859ceb97b3c1d4da34c6db4347b20bcff0e75f78  scripts/q6_window_supply_1e7.js
+47b6c72aa204eccdb63be76a07c146fd3341d61b0f3cfe98df99af6774607c38  pub_q6_window_1e6.json
+3f589883705f0e9e704c5aefac53a6867f835843a12fbb4553097342d4a9d8bd  pub_verify_300k.json
+1bff4054fc9c1897462e496395163ba17d667892ae8d30004f5a5e401fba009e  pub_eqcheck_1e6.json
+ca52d992c68461184016df3532e676835687f2faae07a23d8e9ebdb6a0ce55eb  pub_eqcheck_5k.json
+2cc03d48dba4df6fe4c8126395e382d31dbb4e8f0b0a72db883713be5c7fa096  pub_q6_window_1e7.json
+1371eabddad3786b843d58ef6aeb9e512e6b8e07f0ff49c19d777767740b5707  pub_eqcheck_1e7.json
+# K2208 MANIFEST pins: q6_window_supply.js accd6119… / q6_window_eqcheck.js 87a5507a…
+#   q6_window_1e6.json 47b6c72a… / verify_300k.json 3f589883… / eqcheck_1e6.json 1bff4054… / eqcheck_5k.json ca52d992… -> ALL MATCH
+# K2209 MANIFEST pins: q6_window_supply_1e7.js eaae1530… / q6_window_1e7.json 2cc03d48… / eqcheck_1e7.json 1371eabd… -> ALL MATCH
+
+## X2: full reruns vs published outputs (diff output, elapsed_ms is wall time)
+--- q6_window_supply.js 1000000 (749ms) vs pub_q6_window_1e6.json ---
+3c3
+<  "elapsed_ms": 454,
+---
+>  "elapsed_ms": 749,
+--- q6_window_supply.js 300000 (226ms) vs pub_verify_300k.json ---
+3c3
+<  "elapsed_ms": 289,
+---
+>  "elapsed_ms": 226,
+--- q6_window_supply_1e7.js 10000000 (4704ms) vs pub_q6_window_1e7.json ---
+3c3
+<  "elapsed_ms": 3996,
+---
+>  "elapsed_ms": 4704,
+
+## X3: eqcheck reruns (no timing field -> byte-identical required)
+--- q6_window_eqcheck.js 1000000 ---
+IDENTICAL
+--- q6_window_eqcheck.js 5000 ---
+IDENTICAL
+
+--- q6_window_eqcheck.js 10000000 (18.5s wall, shared core) ---
+IDENTICAL

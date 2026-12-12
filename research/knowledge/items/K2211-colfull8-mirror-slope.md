@@ -28,6 +28,9 @@ artifacts:
 - path: research/experiments/2d-colfull8-mirror-slope-1555z-20261212/output/v8s_7x13_21.json
   role: data
   note: (7,13)@21 sym UNSAT 2,354,704n・sumPruned=602,807,064・symPruned=140（colfull6 出版値と全フィールド一致・速度比較の基準run）
+- path: research/experiments/2d-colfull8-mirror-slope-1555z-thirdparty-xcheck-1730z-20261212/README.md
+  role: verification
+  note: 第三者検証（1730z・1400z長期レーン）: battery 13/13（2コンテナ）・出版出力12面一致・K2170 独立数学検証 3,041,460 quad 0 不一致・(7,13) 事前計算 212,940 エントリ直接照合・(7,13)@21 sym 全再実行 27 フィールド一致
 scope: >-
   曲線4点ゲーム（q=4）2D格子の列満杯完全探索エンジンの枝刈り。
   tree-preserving（木一致）は14 run の機械的観測＋発火位置同一性の紙議論。
@@ -90,6 +93,43 @@ colfull6 のトリガーマスクは (7,13) で [2,1,1] 円 17,317/25,798 kept q
    列制限2次式の根ペア何らかの不変量があるか理論的検討。
 3. colfull8 による (8,14)@24 列満杯 run（position(8) 下界）——本項の
    速度改善を実際の未確定エントリに投入。
+
+## 第三者検証（2026-12-12 1730z・1400z長期レーン）
+
+kit `2d-colfull8-mirror-slope-1555z-thirdparty-xcheck-1730z-20261212`
+（**XCHECK_C8_OK・全軸 PASS・0 BAD**）:
+
+- **X1 輸送**: 親キット22ファイルの sha256 が MANIFEST と全一致
+  （~17:12Z コンテナリセットを挟む2コンテナで確認）。
+- **X2 battery 再実行**: 出版 battery.sh をそのまま再実行し
+  **BATTERY_OK 13/13**（2コンテナとも）。当方 colfull8 出力12面は
+  出版 d_*.json と ms 以外全フィールド完全一致。
+- **X3 コードレビュー（colfull6 vs colfull8 全差分）**: 発火位置同一性
+  （Case A/B とも最終点配置時に発火 = colfull6 トリガー位置）・F の
+  スナップショット/復元の三つ組単位完全性・Case A/B の網羅
+  （addSingleF=pair→single / activatePairs=single→pair 両順）・
+  同列 slope スキップ=[2,2]→補題S。**seed モードは非バグと実証**
+  （三つ組シャッフルは内部昇順 i<j<k を保存 → pairIdx 常に定義・
+  seed=777 で fRej=303,952/pRej=43,705 が seed=0 出版値と完全一致）。
+- **X4 K2170 独立数学検証（第3実装・エンジンコード非共有）**: 生の
+  4×4行列式（x²+y²,x,y,1・第4行3×3小行列式展開・整数厳密）による共円
+  判定と README 変換式の共線判定の同値性を (3,6)/(5,10)/(7,13) の
+  **全 [2,1,1] 四点組 3,041,460 個**で検査 → **不一致 0**。
+- **X4b 事前計算の直接照合**: colfull8.js に1行（precompute 直後の
+  stash・precompute コード不改変）を挿入した probe で抽出した (7,13) の
+  **forbid 212,940 エントリ・既約 slope 212,940 分数**が独立計算
+  （Python Fraction）と全一致（bad_mask=0・bad_slope=0）。
+- **X5 (7,13)@21 sym 本番再実行**（フルCPU・137,025ms）: 出版
+  v8s_7x13_21.json と **ms 以外全27フィールド完全一致**（nodes
+  2,354,704・checks 13,147,567,051・fRej 48,402,375・pRej 5,409,145・
+  slopeChecks 158,478,085・forbidOrs 1,001,821,548 等）。
+- **所見（非阻害）**: slope 衝突キー slopeN*64+slopeD の単射性は
+  slopeD ≤ a−1 ≤ 63 すなわち **a ≤ 64** で保証。出版使用範囲（a ≤ 7）は
+  無影響。将来 a > 64 の盤面で使う場合はキー幅拡張が必要
+  （b ≤ 31 は README 既述）。
+
+tree-preserving は同一コンテナ battery 13/13（2コンテナ）＋出版出力
+12面一致＋(7,13) 全再実行＋コードレビューの4重確認となった。
 
 ## 再掃番注記（2026-12-12 1705z・高速レーン）
 
