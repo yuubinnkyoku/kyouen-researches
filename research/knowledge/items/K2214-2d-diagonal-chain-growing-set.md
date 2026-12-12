@@ -109,6 +109,18 @@ artifacts:
 - path: research/experiments/2d-window-tables-secondsystem-xcheck-2130z-20261212/scripts/indep_sw_tables_2130z.js
   role: verifier
   note: 独立窓表実装（出版レーンとコード共有ゼロ・クランプなし・orientationごとbbox掃引 = 2020z xcheck 修正機械方式）
+- path: research/experiments/2d-diagonal-chain-ext-2121z-thirdparty-xcheck-2130z-20261212/README.md
+  role: verification
+  note: 2130z後半。2121zキットa=70..73の第三者検証（X1 9/9・W1 5証人禁止4点組0両系統・コントロール6/6・W2入れ子4/4・X-BOX タイトボックス全一致・X-BF ボックス面確認）
+- path: research/experiments/2d-diagonal-chain-ext-2121z-thirdparty-xcheck-2130z-20261212/output/out_verify_2121z.json
+  role: verification
+  note: 統合レポート（W2 4ステップ入れ子・X-BOX 5/5・X-BF・出版値との全件一致の機械判定）
+- path: research/experiments/2d-diagonal-chain-ext-2121z-thirdparty-xcheck-2130z-20261212/output/w1_full_S69.json
+  role: verifier
+  note: S69(seed)〜S73 各証人のW1全走査トランスクリプト（quads=C(T,4)・禁止4点組0・BigInt+float64両系統・5ファイル）
+- path: research/experiments/2d-diagonal-chain-ext-2121z-thirdparty-xcheck-2130z-20261212/scripts/indep_verify_2121z.js
+  role: verifier
+  note: 独立検証機械（出版レーンとコード共有ゼロ・BigInt Bareiss+float64・dihedral 8 span規約タイトボックス）
 scope: >-
   曲線4点ゲーム（q=4）の2D格子容量。すべて構成的証人（存在主張）・
   UNSAT なし。入れ子構造は有限範囲 a=29..73 の機械検証（全称化
@@ -425,6 +437,28 @@ S₆₅/S₆₆ のスライディングウィンドウ制限（sw65_table 2145�
 - キット `research/experiments/2d-window-tables-secondsystem-xcheck-2130z-20261212/`
   （13ファイル・fetch-back 13/13 byte-exact確認済み）。
 
+## 第三者検証: 2121zキット a=70..73（2130z 長期レーン後半）
+
+- **X1 輸送**: 2121zキットの検証対象9ファイル（証人4+seed+nesting_boxes+
+  boxfaces+verifyトランスクリプト+progress）の **git blob SHA 9/9
+  byte-exact**・出版 MANIFEST-sha256 ピン 8/8 一致（seed 5c35697c…・
+  verify_witness.py 9c1346e3… は1830zキット版と同一ファイル）。
+- **W1（第3系統）**: S₆₉(seed)・S₇₀..S₇₃ の5証人（T=76..80）を BigInt
+  Bareiss + float64 で全 C(T,4) 組検査: **禁止4点組 0（両系統）**・
+  quadsScanned=C(T,4) 全件一致（計7,146,756組）・colProfile 総和=T。
+  述語ネガティブコントロール 6/6 PASS（同円・直線検出・一般4点非ゼロ）。
+- **W2（第3系統）**: seed69 ⊂ w70 ⊂ w71 ⊂ w72 ⊂ w73 の4ステップ入れ子
+  成立・追加点 (36,23)/(37,49)/(37,71)/(34,72) は method 記録と一致。
+- **X-BOX（第3系統）**: dihedral 8 span規約でタイトボックス
+  36×69/37×69/38×69/38×72/38×73 が出版値と全一致（allDihedral 一致）。
+  幅の階梯 36→37→38・a=72 高さ回帰 69→72 を第三者確認。
+- **X-BF**: 出版 sw69 表 (37,69)=76・(38,69)=76 が boxfaces 主張と一致・
+  タイトボックス埋め込みで cap(37,69)≥77・cap(38,69)≥78・cap(38,72)≥79・
+  cap(38,73)≥80・対角面 cap(70,70)≥77..cap(73,73)≥80 の構成を確認。
+  b>69 面の全ソース監査は S₇₃ 窓表セッションに先送り（出版宣言どおり）。
+- キット `research/experiments/2d-diagonal-chain-ext-2121z-thirdparty-xcheck-2130z-20261212/`
+  （10ファイル・fetch-back byte-exact確認済み）。
+
 ## エピステミック状態
 
 - 298件の下限はすべて構成的証人（存在主張）・UNSAT なし。
@@ -523,6 +557,7 @@ S₆₅/S₆₆ のスライディングウィンドウ制限（sw65_table 2145�
    **2020z 長期レーンで完了**（XCHECK_1915Z OK・全軸 PASS・A1 5面addendum・
    erratum 5件・上記セクション）。窓表 sw64..sw69 全6表の第三者完全再計算と
    第二系統完走は **2130z 長期レーンで完了**（上記セクション・1958z レーンの
-   次回候補⑤を閉鎖）。
+   次回候補⑤を閉鎖）。2121zキット（a=70..73）の第三者検証も
+   **2130z 長期レーン後半で完了**（W1/W2/X-BOX/X-BF 全軸PASS・上記セクション）。
 6. extras41.. 証人族の延長と、その窓制限による w=38..40 バンドの
    新規下限（extras39/38 が w=35..37 バンドを与えたのと同型）。
