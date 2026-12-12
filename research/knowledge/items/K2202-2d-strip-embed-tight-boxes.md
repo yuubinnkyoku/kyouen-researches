@@ -64,6 +64,9 @@ artifacts:
 - path: research/experiments/2d-diagonal-chain-ext-a29-35-1605z-20261212/README.md
   role: proof
   note: 1605z 拡張キット（長期レーン）。対角連鎖 a=29..35（phase1のみ・独立Fraction述語で7証人WITNESS-OK・連鎖連続性7/7）・cap(19,b)≥b+7 をb=24..30に拡張・幅22ストリップ cap(22,b)≥b+7 for b=30..35 が新出（overfill b=30,34）
+- path: research/experiments/2d-diagonal-chain-ext-a29-35-1605z-thirdparty-xcheck-1645z-20261212/README.md
+  role: verification
+  note: a29-35キットの第三者検証（1645z 長期レーン・fetch-back byte-exact）。X1 git blob 11/11+MANIFEST pin 10/10・X2 出版indep_verify_ext.py再実行 7 WITNESS-OK・forbiddenTotal=0・X3 第4述語族（BigInt 4×4行列式）で8証人（a=28含む）637,966組合せ違反0・X4 明示dihedralタイトボックス表一致・X5 連鎖連続性7/7（28→29を含む・すべて純平行移動という主張より強い機械事実）・X6 面下限9件の埋め込み証人再構成9/9・X7 ストリップ算術。XCHECK_A2935 OK=7 BAD=0
 scope: >-
   曲線4点ゲーム（q=4）の2D格子容量 cap(a,b) の構成的下限。すべての
   下限は明示証人による存在証明（独立行列式述語 det[[x²+y²,x,y,1]] の
@@ -249,6 +252,13 @@ scope: >-
     (22,34) —→**42**・(22,35) —→**42**。幅22は出版監査範囲（83面表 w=7..17・
     1555z監査 w=13..19）の外側で (22,30..35) は初の下限。
 - cap(a,a) ≥ a+7 は **a=8..35 の28連続値**に（K2160 1605z追記）。
+- **第三者検証（1645z 長期レーン追記）**: xcheckキット
+  `2d-diagonal-chain-ext-a29-35-1605z-thirdparty-xcheck-1645z-20261212`
+  （XCHECK_A2935 OK=7 BAD=0・fetch-back byte-exact）。出版検証器再実行に加え
+  **第4述語族（BigInt 4×4行列式）**で8証人（1555zのa=28出発点を含む）を
+  再検証（637,966組合せ・違反0）・連鎖連続性は28→29を含む7/7で
+  **すべて純平行移動**（dihedral自由度不要・追加点 (8,27)=(出版index 259)等
+  を独立再構成）・面下限9件はタイト枠配置の埋め込み証人を生成して9/9確認。
 
 ## 未解決（次回候補）
 

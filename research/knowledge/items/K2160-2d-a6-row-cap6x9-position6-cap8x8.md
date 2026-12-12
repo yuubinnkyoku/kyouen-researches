@@ -171,6 +171,18 @@ overfill b+8）。**cap(19,b) ≥ b+7 は b=24..30 に拡張**・**幅22スト�
 cap(22,b) ≥ b+7 for b=30..35 が新出**（K2202 1605z追記）。全称化は引き続き
 未証明（帰納構成の紙証明が残課題・overfill 4箇所 a=26,29,31,35 の間隔 3,2,4）。
 
+**第三者検証（1645z・2026-12-12）**: xcheckキット
+`2d-diagonal-chain-ext-a29-35-1605z-thirdparty-xcheck-1645z-20261212` が
+a29-35キットを検証（**XCHECK_A2935 OK=7 BAD=0**・fetch-back byte-exact）。
+X1 輸送pin 11/11+10/10・X2 出版indep_verify_ext.py再実行が7証人
+WITNESS-OK・forbiddenTotal=0を完全再現・X3 **第4述語族（BigInt 4×4行列式・
+出版2述語・Fraction外接円・verify_witness.py行列式と無共有）**でa=28出発点を
+含む8証人637,966組合せ違反0・X4 明示dihedralタイトボックス表一致・
+X5 連鎖連続性7/7（28→29を含む・**すべて純平行移動**でdihedral自由度は
+不要という主張より強い機械事実・追加点を独立再構成）・X6 面下限9件の
+埋め込み証人再構成9/9・X7 ストリップ算術（cap(19,b) b=28..30・cap(22,b)
+b=30..35）。a=8..35 の28連続値は第3系統の独立実装でも確認済み。
+
 上限は補題Sで cap(8,8) ≤ 18。(11,11)@18 証人は容量（safe-set）の事実であり
 11×11 空盤の game-theoretic 値とは無関係。verdicts 不消費。
 
