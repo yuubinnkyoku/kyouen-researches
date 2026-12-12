@@ -120,8 +120,10 @@ scope: >-
 
 - 補題A・B は全称命題として紙証明済み（本項本文）。機械検証は有限
   確認。両者を混同しない。
-- colfull6 sym は以後の列満杯 UNSAT 完走の標準エンジン候補
-  （(7,13)@21 実行中——結果は K2163 に反映）。
+- colfull6 sym は以後の列満杯 UNSAT 完走の標準エンジン候補。
+  (7,13)@21 UNSAT 完走 2,354,704n で position(7) ≥ 14
+  （K2163 amend・kit 2d-a7-position7-13-1215z-20261212）。
+  (7,14)@21 は実行中（結果は K2163 に反映）。
 - 11×11 空盤は UNKNOWN のまま。verdicts 不消費。check.py/build.py
   未実行（repo checkout なし・慣例開示）。
 
