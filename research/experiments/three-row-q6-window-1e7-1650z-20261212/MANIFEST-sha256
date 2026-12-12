@@ -1,0 +1,9 @@
+51764a4b6bd2120f23487b7eefb1539765ee52a7c2f5c92670ce6ea434f50d80  README.md
+eaae1530b4558989ce67d250859ceb97b3c1d4da34c6db4347b20bcff0e75f78  scripts/q6_window_supply_1e7.js
+2cc03d48dba4df6fe4c8126395e382d31dbb4e8f0b0a72db883713be5c7fa096  output/q6_window_1e7.json
+1371eabddad3786b843d58ef6aeb9e512e6b8e07f0ff49c19d777767740b5707  output/eqcheck_1e7.json
+
+注意: output/q6_window_1e7.json の "elapsed_ms" フィールドは実行ごとに
+変動する（決定性検証では elapsed_ms 行を除き byte-identical であることを
+確認: 2cc03d48…（本出版・elapsed_ms=3996）vs fe9b7d25…（再実行・2624））。
+上記 pin は elapsed_ms=3996 の本出版版。数論機械・検証値は両実行で完全一致。
