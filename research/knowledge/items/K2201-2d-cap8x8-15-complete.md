@@ -31,6 +31,9 @@ artifacts:
 - path: research/experiments/2d-a8-row-1415z-20261212/scripts/verify_witness.py
   role: code
   note: 独立述語 witness 検証器（det[[x²+y²,x,y,1]]・Ptolemy と無関係）。(7,7)@14・(8,8)@15 両証人を再検証
+- path: research/experiments/2d-a8-row-1415z-thirdparty-xcheck-1528z-20261212/README.md
+  role: proof
+  note: 第三者検証キット（1528z 長期レーン）。X1-X4・X6-X8 all PASS・X5（(8,8)@16 再実行）は次回候補
 scope: >-
   曲線4点ゲーム（q=4）の2D格子容量。cap(8,8)=15 は完全列挙
   （UNSAT 完走 + 既存 SAT 証人 + 下方遺伝）。11×11 空盤の
@@ -85,6 +88,22 @@ scope: >-
   エイリアスは i≥64 で発火・i<64 は無影響）。
 - UNSAT は単回実行開示。再実行による決定性二重確認は次回候補。
 
+## 第三者検証（1528z セッション追記）
+
+- 独立セッション（長期レーン）が第三者検証キット
+  `2d-a8-row-1415z-thirdparty-xcheck-1528z-20261212` を出版:
+  - X1 輸送ピン 11/11 一致・X2 出版 verify_witness.py 再実行
+    （証人4件 WITNESS-OK・対照2件は正しく INVALID）・
+    X3 独立第3実装（Fraction 外接円・垂直二等分線公式・
+    コード共有ゼロ）で証人4件 ALL-OK・述語健全性 5/5・
+    X4 較正再実行 node-exact（witness 逐語一致）・
+    X6 (8,9)@17 SAT 再実行 nodes 3,036,866・sumPruned・checks・
+    witness すべて出版値と逐語一致・
+    X7 独立実装で禁止 quad 計数 nCol/nCirc 完全一致・
+    X8 補題S許容プロファイル8種の独立列挙が多重集合正規化で
+    ちょうど一致（全て ΣC(k,2) ≤ 13）。
+  - X5（(8,8)@16 UNSAT 25.9M nodes の再実行）は未実施・次回候補。
+
 ## エピステミック状態
 
 - cap(8,8)=15: 完全列挙（UNSAT 完走 + SAT 証人 + 下方遺伝）。
@@ -99,5 +118,6 @@ scope: >-
    (8,9)@18 実行中——UNSAT 完走なら **cap(8,9)=17 完全確定**。
 2. cap(9,9) ∈ [16,20]: (9,9)@17 colprof5 が次の一歩（UNSAT なら
    a+7 予想の a=9 が =16 でタイト確認）。
-3. (8,8)@16 の再実行（決定性二重確認）。
+3. (8,8)@16 の再実行（決定性二重確認）——第三者検証 X5 として
+   未実施・次回候補。
 4. 対角線連鎖 cap(a,a) ≥ a+7 の帰納構成の紙証明（K2160 未解決③）。
