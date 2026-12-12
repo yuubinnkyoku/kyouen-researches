@@ -407,3 +407,105 @@ python run_n5_canonical.py   # solver3 を %TEMP% に build → 検証36セル �
   `b=3` では充填論法 `k + 3(k-1) > 25`（= `k >= 8`）が自明な Breaker
   （`K_5 = 9` による `k >= 10` も含む）だが、`k <= 7` の列は未計算。
 * `n>=6` は未着手（`K_6` の census すら未実施）。
+
+## n=5 試行4（b=2,3列）: `k*(5,2) = 6`・`k*(5,3) ∈ [5,6]`
+
+試行3の D4 正規化 solver3 を**そのまま再利用**（`--b` は 15 まで対応済みのため
+solver4 は不要）して、`n=5` の `b=2`・`b=3` 列を攻めた。新規は driver
+`run_n5_b23.py` と `output/n5_b23_results.json` のみ。`solver/`・`solver2/`・
+`solver3/`・既存 results は一切変更していない。
+
+### 結果の要約
+
+* **`k*(5,2) = 6`（厳密に確定）**: k=5,6 が Maker、k=7,8 が Breaker。
+  単調性（Maker 勝は k について下方閉、Breaker 勝は上方閉）で列全体が閉じる
+  （k=1..6 Maker / k>=7 Breaker）。
+* **`k*(5,3) ∈ [5,6]`**: k=4,5 が Maker、k=7 が Breaker、**k=6 は 4 本の
+  予算全部で `limit`**（未解決）。列の残りはこの 1 セルのみ
+  （k<=5 Maker・k>=7 Breaker は単調性で確定）。
+* 試行3 で確定済みの `k*(5,1) = 7` と合わせ、`n=5` の `b=1,2` 列は完全解決、
+  `b=3` 列は k=6 のみ未決。
+
+### 充填論法の検証（driver 内でコード計算、`trivial_breaker_bounds`）
+
+ラウンドは「Maker 1 点 + Breaker `min(b, free)` 点」を消費する（solver3 の
+Breaker 再帰は claimsLeft を 0 まで 1 点ずつ詰め、盤が埋まれば
+`terminal()` が Breaker 与）。消費が強制されるので 25 点上の最も長い生存を
+貪欲にsimulateした上限が全手順に効く:
+
+* `b=2` → Maker 最大 **9** 石 → `k >= 10` は自明 Breaker。
+* `b=3` → Maker 最大 **7** 石 → **`k >= 8` は自明 Breaker**（指示の
+  理由づけと一致。`k = 7` は「完全埋め」到達時のみ成立するため自明ではない
+  が、実際 k=7 は 0.14 s で Breaker 証明された）。
+
+### 検証（`python run_n5_b23.py`、全項目 0 mismatch、exit 0）
+
+* **36 セル完全一致**: `results.json` の全完成セル（n=3 全15 + n=4 全21）で
+  `outcome` と `first_moves_winning` が逐語一致
+  （`outcome_mismatches=0, first_moves_mismatches=0`）。
+* **4点組 digest + D4 群**: n=3,4,5 の SHA-256 が pinned 値と一致、
+  `d4_perms=8`（`quad_digest_mismatches=0, d4_perm_mismatches=0`）。
+* **b=1 の回帰 cross-check**: n=5 k=5,6,7,9 が `n5_results.json` と
+  outcome・first-moves とも一致（mismatch 0）。
+* **solver2（plain DFS）による独立 cross-check**: 解決済み 7 セル中 6 セルが
+  一致（b=2 k=5,6,8 / b=3 k=4,5,7）。残る b=2 k=7 は solver2 側が 80M TT で
+  `limit` のため **skip（`matches=null`、一致扱いにしていない）**。
+  disagreement = 0。
+* **決定性**: driver を 2 回連続で全実行 → `output/n5_b23_results.json` は
+  バイト単位で同一（timing フィールドは JSON に存在せず、秒数は stdout のみ）。
+
+### セル別結果（seconds は driver 測定の subprocess wall、`--first-moves` 含む）
+
+| b | k | outcome | 予算の試行（order@maxtt → outcome） | nodes | tt_entries | seconds |
+|---|---:|---|---|---:|---:|---:|
+| 2 | 5 | maker | quaddeg@80M → maker | 3,698,647 | 978,301 | 24.1 |
+| 2 | 6 | maker | quaddeg@80M → maker | 21,374,548 | 5,128,828 | 121.0 |
+| 2 | 7 | **breaker** | quaddeg@80M → limit → **quaddeg@160M → breaker** | 253,647,461 / **465,879,886** | 80,000,000 / **141,239,659** | 234.2 / **424.6** |
+| 2 | 8 | breaker | quaddeg@80M → breaker | 281,286 | 239,737 | 0.3 |
+| 3 | 4 | maker | quaddeg@80M → maker | 6,724,473 | 1,405,880 | 46.0 |
+| 3 | 5 | maker | quaddeg@80M → maker | 34,064,550 | 5,641,786 | 182.2 |
+| 3 | 6 | **limit** | quaddeg@80M → limit / quaddeg@160M → limit / flex@80M → limit / center@80M → limit | 352,592,308 / 715,277,889 / 418,036,042 / 391,629,863 | 80M / 160M / 80M / 80M | 304.3 / 618.4 / 491.3 / 334.5 |
+| 3 | 7 | breaker | quaddeg@80M → breaker | 90,793 | 77,769 | 0.1 |
+
+* 計画は試行3と同じ（quaddeg@80M → limit なら quaddeg@160M（RAM ガード付き）
+  → limit なら flex@80M → center@80M、非 limit で停止、`maxsec=1700`）。
+  160M は b=2 k=7 と b=3 k=6 の 2 セルで実際に実行（ガード通過）。
+* b=3 k=6 のみ全予算で limit。160M でも 715M ノードまで進んだが TT が
+  160M で満杯。次の手当ては 320M TT（steady 4.5 GiB / peak 6.8 GiB、
+  本機 39.4 GiB なら可能）または D4 以上の対称性・別の手法。
+
+### メモリ
+
+* TT スロット 9 bytes、80M entries → 1.12 GiB steady / 1.69 GiB peak、
+  160M entries → 2.25 GiB steady / **3.38 GiB peak**（実測はこの範囲）。
+* RAM ガード（`total>=8GiB && free>=4GiB`）は 2 回とも通過。OOM リスク
+  実行はなし（最大 3.38 GiB）。
+
+### Reproduce
+
+```sh
+python run_n5_b23.py   # solver3/solver2 を %TEMP% に build → 検証36セル → b=1回帰 → 充填論法 → 8セル → solver2 cross-check → output/n5_b23_results.json
+```
+
+所要 ~48 分（検証 ~3 s + 8 セル ~27 min + solver2 cross-check ~2.5 min、
+残りは k=7/k=6 の 160M 実行）。バイナリは
+`%TEMP%\mb_solver3.exe`・`%TEMP%\mb_solver2.exe` のみ、リポジトリ内にバイナリなし。
+
+### 新規ファイルの hash（sha256、先頭 16 hex）
+
+| file | sha256 (first 16) |
+|---|---|
+| `run_n5_b23.py` | `e8def19df9e94313` |
+| `output/n5_b23_results.json` | `30cae9799b113c9e` |
+
+`sha256(output/n5_b23_results.json)` =
+`30cae9799b113c9ea7fa8cd20546dc57636d52f28c05fed204356268132fc7f0`
+（2 連続全実行で同一）
+
+### 残っている問題（試行4時点）
+
+* **`n=5, b=3, k=6` が唯一の未解決セル**: `k*(5,3) ∈ [5,6]`。4 予算
+  （最大 160M TT / 715M ノード）で limit。
+* `n=5` の `b=1,2` 列は完全解決（`k*(5,1)=7`, `k*(5,2)=6`）。
+  試行3 の「b=2,3 未着手」は本節で解消（b=3 は k=6 のみ残存）。
+* `n>=6` は未着手（`K_6` の census すら未実施）。
