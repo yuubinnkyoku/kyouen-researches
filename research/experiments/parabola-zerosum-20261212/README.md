@@ -28,5 +28,13 @@ python run_all.py
 
 ```
 sha256  783214d5ac7a2ad2e4f5775d2c8bf9a0dbb569848037129f2b2cec62a5ee4a08  output/results.json
-sha256  260c1961c376fd5adfaf783050683eab0adaba00f5e2cb029d54f42b8ff88dbcoutput/extension.json
+sha256  260c1961c376fd5adfaf783050683eab0adaba00f5e2cb029d54f42b8ff88dbc  output/extension.json
+sha256  1370617982cf336002eb1c7f6e1e3e1038a62a05b4f015070b1a242ac19e675a  output/go_search.json
 ```
+
+## Go 完全探索（s の確定）
+
+- `solver/satsearch.go` — 飽和集合探索の Go 実装（Python と同じ剪定規則）
+- `go_search.py` — インスタンス生成＋Go 実行＋証人の独立検証を行い
+  `output/go_search.json` を生成するドライバ（Go ツールチェインが必要）
+- 結果：s(15)=7、s(19)=s(20)=s(21)=s(22)=8（いずれも完全探索で確定）
