@@ -43,6 +43,9 @@ artifacts:
 - path: research/experiments/2d-colfull7-7x13-sym7-spd840-1555z-20261212/output/cf7_7x13_21_sym7.json
   role: data
   note: (7,13)@21 sym7 UNSAT 2,321,795n・symPrunedDeep=840（Lemma D 予測 6×140 と厳密一致）・colfull6 sym 2,354,704n から −1.40%
+- path: research/experiments/2d-colfull7-7x13-sym7-spd840-1555z-thirdparty-xcheck-1740z-20261212/README.md
+  role: proof
+  note: spd840キットの第三者検証（長期レーン・XCHECK_SPD840 OK・X3独立完走19/19フィールド一致・SPD 160/400/840三点再現・盤面カウンタクロスエンジン完全一致）
 scope: >-
   曲線4点ゲーム（q=4）2D格子の列満杯完全探索エンジンの対称性刈り込み。
   Lemma C（再帰的flip正準化の健全性）と Lemma D（自己対称列は高々1つ）は
