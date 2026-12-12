@@ -1,0 +1,15 @@
+R2 solutions: 122
+unique set-partitions: 122
+assignments checked: 14640, killed (>=1 violation): 14640
+total quads checked: 19983600, violations: 288202
+first-violation histogram: {
+ "circle 2+1+1": 13776,
+ "line 1+1+1+1 (slanted)": 91,
+ "circle 1+1+1+1": 773
+}
+any-violation histogram: {
+ "circle 2+1+1": 14640,
+ "circle 1+1+1+1": 14634,
+ "line 1+1+1+1 (slanted)": 6554
+}
+solutions where ALL assignments are killed: 122/122
