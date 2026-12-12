@@ -1,0 +1,9 @@
+# mode: csv input (18683)
+OK   B1 rows extracted: 58 (expect 58)
+OK   B1 resolved=57 saturated(INDET)=1 (expect 57/1)
+OK   B2 18683 ratio n=57 mean 1.1661 sd 0.0118 min 1.1420 med 1.1655 max 1.2038 all within [1.10, 1.21]
+OK   B4 lane-level center shift: 18683 mean 1.1661 is decisively above the 1115z pooled mean 1.1490 (sd 0.0118, n=57)
+OK   B3 saturated r6687 result=0 gate=30000000 third=30000001 ratio=1.00000003 ~= 1.0 (cap exhaustion signature; excluded from band screening, not an anomaly)
+OK   B2 WIN rows (adoption-pending scratch, chain-owner adjudication): [('r6677', 5041501, 5829819, 1.1564), ('r6689', 18065772, 21034306, 1.1643)]
+# A3-style escalations (cap != 15M): [(6668, '2', 30000000, 17017692), (6676, '2', 30000000, 17329783), (6687, '0', 30000000, 30000000), (6689, '1', 30000000, 18065772)]
+NODERATIO18683_OK=6 BAD=0
