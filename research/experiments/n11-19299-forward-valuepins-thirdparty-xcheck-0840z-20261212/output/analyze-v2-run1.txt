@@ -1,0 +1,35 @@
+OK   worklist sha256 202992f5434aeeaa... == pin
+
+=== class 20417 (rows 6840..6897, lane _n11-182nd-class20417-lane) ===
+OK   20417: segment rows 6840..6897 all serving_class 20417
+OK   20417: 58 rows / 58 distinct keys (intra 0)
+   boundary: r6839 class 19299, r6898 class 20423
+   backward 5: [(6849, 842, '16901'), (6851, 1995, '16686'), (6869, 6723, '18683'), (6876, 6838, '19299'), (6884, 912, '19749')]
+   forward 2: [(6894, 8248, '20418'), (6896, 6951, '20423')]
+   -- backward obligations (primary raws) --
+   r6849==r842 (class 16901): PIN gate [2 6115460 15000000] third [2 7010880 15000000 pair-identical]
+   r6851==r1995 (class 16686): PIN gate [2 4159179 15000000] third [2 4778031 15000000 pair-identical]
+   r6869==r6723 (class 18683): PIN gate [2 4719242 15000000] third [2 5449443 15000000 pair-identical]
+   r6876==r6838 (class 19299): PIN gate [2 5873953 15000000] third [2 6805505 15000000 pair-identical]
+   r6884==r912 (class 19749): PIN gate [2 2448637 15000000] third [2 2748333 15000000 pair-identical]
+   -- forward pairings --
+   r6894==r8248 (class 20418): unmeasured
+   r6896==r6951 (class 20423): unmeasured
+
+=== class 20423 (rows 6898..6955, lane _n11-183rd-class20423-lane) ===
+OK   20423: segment rows 6898..6955 all serving_class 20423
+OK   20423: 58 rows / 58 distinct keys (intra 0)
+   boundary: r6897 class 20417, r6956 class 22150
+   backward 6: [(6907, 835, '16901'), (6909, 1994, '16686'), (6927, 6717, '18683'), (6936, 6837, '19299'), (6942, 914, '19749'), (6951, 6896, '20417')]
+   forward 1: [(6952, 8252, '20418')]
+   -- backward obligations (primary raws) --
+   r6907==r835 (class 16901): PIN gate [2 5755092 15000000] third [2 6623275 15000000 pair-identical]
+   r6909==r1994 (class 16686): PIN gate [2 5181462 15000000] third [2 5984537 15000000 pair-identical]
+   r6927==r6717 (class 18683): PIN gate [2 12132825 15000000] third [2 14301147 15000000 pair-identical]
+   r6936==r6837 (class 19299): PIN gate [2 5494263 15000000] third [2 6297139 15000000 pair-identical]
+   r6942==r914 (class 19749): PIN gate [2 2731189 15000000] third [2 3078646 15000000 pair-identical]
+   r6951==r6896 (class 20417): partner lane not in map (unmeasured or unknown)
+   -- forward pairings --
+   r6952==r8252 (class 20418): unmeasured
+
+FINALBLOCKGROUNDWORK_OK=5 BAD=0
