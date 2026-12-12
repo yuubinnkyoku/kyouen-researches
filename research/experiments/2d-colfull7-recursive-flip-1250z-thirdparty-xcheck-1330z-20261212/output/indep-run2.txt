@@ -1,0 +1,48 @@
+OK   A: SPD(9) formula computed=160 expected=160 (roots=4 nonCanon=40)
+OK   A: SPD(9) equals README machine claim formula match
+OK   A: SPD(11) formula computed=400 expected=400 (roots=5 nonCanon=80)
+OK   A: SPD(11) equals README machine claim formula match
+OK   A: SPD(13) formula computed=840 expected=840 (roots=6 nonCanon=140)
+OK   A: SPD(13) equals README machine claim formula match
+OK   B: b=9 all 4 self-sym triples contain pair sum b-1
+OK   B: b=9 self-sym count == (b-1)/2 n=4
+OK   B: b=11 all 5 self-sym triples contain pair sum b-1
+OK   B: b=11 self-sym count == (b-1)/2 n=5
+OK   B: b=13 all 6 self-sym triples contain pair sum b-1
+OK   B: b=13 self-sym count == (b-1)/2 n=6
+OK   B: b=15 all 7 self-sym triples contain pair sum b-1
+OK   B: b=15 self-sym count == (b-1)/2 n=7
+OK   C: o_3x7_sym.json status SAT
+OK   C: o_3x7_sym.json witness ablib 0 violations quads=126 viol=0 colFull=true inBoard=true n=9
+OK   C: o_3x9_sym.json status SAT
+OK   C: o_3x9_sym.json witness ablib 0 violations quads=126 viol=0 colFull=true inBoard=true n=9
+OK   C: o_3x11_sym.json status SAT
+OK   C: o_3x11_sym.json witness ablib 0 violations quads=126 viol=0 colFull=true inBoard=true n=9
+OK   C: o_3x7_sym7.json status SAT
+OK   C: o_3x7_sym7.json witness ablib 0 violations quads=126 viol=0 colFull=true inBoard=true n=9
+OK   C: o_3x9_sym7.json status SAT
+OK   C: o_3x9_sym7.json witness ablib 0 violations quads=126 viol=0 colFull=true inBoard=true n=9
+OK   C: o_3x11_sym7.json status SAT
+OK   C: o_3x11_sym7.json witness ablib 0 violations quads=126 viol=0 colFull=true inBoard=true n=9
+OK   D: (3x6) same verdict UNSAT/UNSAT
+OK   D: (3x6) sym7 <= sym nodes 43 <= 43
+OK   D: (3x6) even b: sym7 == sym 43==43
+OK   D: (5x10) same verdict UNSAT/UNSAT
+OK   D: (5x10) sym7 <= sym nodes 24111 <= 24111
+OK   D: (5x10) even b: sym7 == sym 24111==24111
+OK   D: (5x11) same verdict UNSAT/UNSAT
+OK   D: (5x11) sym7 <= sym nodes 109014 <= 111396
+OK   D: (5x11) odd b: symPrunedDeep == SPD prediction deep=400 pred=400
+OK   D: (5x9) same verdict UNSAT/UNSAT
+OK   D: (5x9) sym7 <= sym nodes 5317 <= 5495
+OK   D: (5x9) odd b: symPrunedDeep == SPD prediction deep=160 pred=160
+OK   E: 3x6_noflip nodes == 85 got=85
+OK   E: 3x6_sym nodes == 43 got=43
+OK   E: 3x6_sym7 nodes == 43 got=43
+OK   E: 5x11_noflip nodes == 218022 got=218022
+OK   E: 5x11_sym nodes == 111396 got=111396
+OK   E: 5x11_sym7 nodes == 109014 got=109014
+OK   E: 5x10_noflip nodes == 48221 got=48221
+OK   E: 5x10_sym nodes == 24111 got=24111
+OK   E: 5x10_sym7 nodes == 24111 got=24111
+ALL PASS

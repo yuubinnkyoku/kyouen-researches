@@ -1,0 +1,125 @@
+---
+id: K2200
+title: "放物線盤の最小極大サイズ s(23)=8・s(24)=8・s(25)=s(26)=s(27)=s(28)=9（完全探索で確定）— K2191 予想 s(n)=4+⌊√(n−3)⌋ は n=25 で反例（予想値8に対し s(25)=9）により refuted。鳩の巣必要条件 m−k ≤ C(k,3)（1420z xcheckキットP3と同時独立導出・s(n)決定への適用）"
+kind: computation
+status: computed
+date: 2026-12-12
+experiment: research/experiments/parabola-s-extension-1350z-20261212/
+topics: [geometry, maximal-safe, strategy-length, verification, search-methods]
+aliases:
+- s(23)=8, s(24)=8, s(25..28)=9 on the parabola zero-sum board
+- parabola sqrt conjecture counterexample at n=25
+- pigeonhole necessary condition for saturated zero-sum-free sets
+relations:
+- type: refutes
+  target: K2191
+  note: "K2191 予想 s(n)=4+⌊√(n−3)⌋（全 n≥3）は n=25 で反例。予想値は 8、完全探索による実際値は 9（k≤8 完全不在・k=9 証人）。n=3..24 では予想と一致し続けた"
+- type: extends
+  target: K2189
+  note: "K2189/K2191 の s(n) 確定値（n≤22）を n=23..28 に拡張。n=23,24 は予想どおり 8、n=25..28 は 9"
+- type: related
+  target: K2190
+  note: "最大側 K(n)=n+2（全称証明）と対照的に、最小極大側 s(n) は √n 型予想が反例を受けた。s=8 ブロックは n=19..24、s=9 ブロックは n=25 から開始"
+artifacts:
+- path: research/experiments/parabola-s-extension-1350z-20261212/README.md
+  role: proof
+  note: "主結果・実装・較正・独立検証・鳩の巣補題・限界の説明"
+- path: research/experiments/parabola-s-extension-1350z-20261212/solver/satsearch.mjs
+  role: solver
+  note: "出版 Go ソルバー（parabola-zerosum-20261212/solver/satsearch.go）の Node.js 移植。DFS順序・剪定・ノード計数の意味論を完全保存（ビットマスクは lo/hi 2語分割）"
+- path: research/experiments/parabola-s-extension-1350z-20261212/solver/independent_satcheck.mjs
+  role: verifier
+  note: "独立第3実装（BigInt 単語マスク・逆順序DFS・構造的に異なるコード）。n=25 k=8 の完全不在をノード数まで一致で独立確認"
+- path: research/experiments/parabola-s-extension-1350z-20261212/output/results_s.json
+  role: data
+  note: "n=23..28（n=29,30 は追記予定）の全探索結果と証人（Python 独立述語で検証済み）・鳩の巣フラグ"
+- path: research/experiments/parabola-s-extension-1350z-20261212/output/calibration.jsonl
+  role: data
+  note: "較正15探索（n=15,19,20,21,22 × k=6,7,8）。出版 go_search.json とノード数・found・exhausted・証人まで完全一致（CALIBRATION OK=15 BAD=0）"
+- path: research/experiments/parabola-s-extension-1350z-20261212/output/search_log.jsonl
+  role: data
+  note: "本番ドライバの全探索ログ（n=25 k9 以降・wall時間付き）"
+- path: research/experiments/parabola-s-extension-1350z-20261212/output/indep_n25_k8.jsonl
+  role: data
+  note: "n=25 k=8 独立実装の結果（nodes=155,782,435 が前方実装と完全一致）"
+scope: "放物線盤（整数窓 [−n,n]、零和4部分集合ゲーム）の s(23)..s(28)（n=29,30 は結果ファイルのとおり）。s(n) は飽和（極大）安全集合の最小サイズ。各値は k 昇順の完全探索（ノード上限 2×10⁹ に未到達・exhausted=true）で確定。証人は Python の零和述語 + 一般化円行列式 + 飽和性の独立検証済み。並走1420zセッションが独立実装で s(23)/s(24) の k=8 証人探索を実行中（本項出版時点で未着地）であり、着地すれば s(23)/s(24) の交叉確認になる"
+evidence: "s(23)=8: k=6 (5,131,485n)・k=7 (23,104,431n) 完全不在、k=8 証人 t={−23,−2,−1,2,4,6,9,14}。s(24)=8: k=6 (6,674,579n)・k=7 (31,782,426n) 完全不在、k=8 証人 t={−24,−14,0,1,2,4,7,14}。s(25)=9: k=6 (8,582,932n)・k=7 (43,115,919n)・**k=8 (155,782,435n) 完全不在**、k=9 証人 t={−25,−24,−20,−7,−5,9,11,17,25}（13,953,590n）。s(26)=9: k=7 (57,759,656n)・k=8 (221,004,500n) 完全不在、k=9 証人 t={−26,−25,−20,−9,−1,9,19,21,23}（21,564,590n）。s(27)=9: k=7 (76,508,802n)・k=8 (309,200,347n) 完全不在、k=9 証人 t={−27,−26,−16,−7,−2,10,12,14,27}（39,983,575n）。s(28)=9: k=8 (426,920,014n) 完全不在、k=9 証人 t={−28,−27,−7,−2,3,5,7,13,14}（59,984,227n）。k≤5 の不在は鳩の巣補題で先験的（n=25: 46>10）。較正: 実装は出版 Go 結果（n=15..22 の15探索）とノード数・証人まで完全一致。n=25 k=8 の反例決定的探索は独立実装（逆順序・BigInt）でノード数一致（155,782,435）で二重確認"
+solution:
+  board: 放物線盤 [−n,n]（零和4部分集合ゲーム）
+  level: strong
+  outcome: conditional
+  classification: [minimal-maximal-size]
+  coverage: "n=23..28 の s(n) 完全確定（n=29,30 はキット出力参照）"
+  conditions: "零和4点 = 共円4点の同値（放物線盤）・飽和 = 極大安全"
+  verification: [exact-search, independent-implementation, calibrated-against-published-go]
+  certificate: "k 昇順完全探索（全て exhausted=true）+ 証人の独立述語検証"
+  independent_check: "逆順序 BigInt 独立実装（n=25 k=8 ノード数一致）+ 出版 Go 実装との15探索較正"
+  note: "K2191 予想の n=25 反例が主新しい知識。s=8 ブロック n=19..24・s=9 は n=25..28 で確認"
+---
+
+# 放物線盤 s(n) の n=23..28 確定と K2191 予想の反例
+
+## 1. 結果
+
+完全探索（k 昇順・ノード上限に未到達）により:
+
+| n | 23 | 24 | 25 | 26 | 27 | 28 |
+|---|---:|---:|---:|---:|---:|---:|
+| s(n) | **8** | **8** | **9** | **9** | **9** | **9** |
+
+- s(23)=8・s(24)=8 は K2191 予想（4+⌊√(n−3)⌋）と一致。
+- **s(25)=9 は予想値 8 に対する反例**。s=8 ブロックは n=19..24 で終わり、
+  s=9 への移行は予想の n=28 ではなく **n=25**。
+- s(26)=s(27)=s(28)=9（移行後も 9 が継続。元予想の移行点 n=28 は s=9 ブロックの内部）。
+
+証人（いずれも Python 独立述語で安全・飽和を検証済み）:
+
+- n=23, size 8: t = {−23, −2, −1, 2, 4, 6, 9, 14}
+- n=24, size 8: t = {−24, −14, 0, 1, 2, 4, 7, 14}
+- n=25, size 9: t = {−25, −24, −20, −7, −5, 9, 11, 17, 25}
+- n=26, size 9: t = {−26, −25, −20, −9, −1, 9, 19, 21, 23}
+- n=27, size 9: t = {−27, −26, −16, −7, −2, 10, 12, 14, 27}
+- n=28, size 9: t = {−28, −27, −7, −2, 3, 5, 7, 13, 14}
+
+## 2. 鳩の巣必要条件（paper remark・証明付き）
+
+帰属: この必要条件は parabola-zerosum-thirdparty-xcheck-1420z-20261212 の P3
+（2026-12-12 13:52Z 出版・k=6 は n=15..22 全点で・k=7 は n=21,22 で探索なしに
+不可能とする独立証明）が repo 内で先に出版しており、本項は同年同日の別セッション
+（1350z）での同時独立導出である。本項の追加内容は、この補題を s(n) の完全決定の
+整理軸に使い、n=25..31 で k=8 が計数上可能（n≤31）であることを指摘して「どの探索が
+本質的か」を特定した点と、n=3..28 全点でのタイト性の機械確認である。
+
+サイズ k の飽和集合 S（|盤| = m = 2n+1）は **m − k ≤ C(k,3)** を満たす必要がある。
+証明: 外点 t がブロックされる ⟺ S のある3点組が和 −t を持つ。3点組は
+高々 C(k,3) 個で各々和が1値 → 高々 C(k,3) 個の外点しかブロックできない。∎
+
+系: n=25 では k≤7 は先験的に不可能（51−7=44 > C(7,3)=35）。k=8 は計数上可能
+（43 ≤ 56）だが完全探索で不在 — **s(25)=9 の決定は計数だけでは決まらず、
+k=8 の全数探索が本質的**（n=26..31 も同型: k=8 は n≤31 まで計数上可能）。
+check_pigeonhole.py が n=3..28 全点で k_min(n) ≤ s(n) を機械確認し、タイトなのは
+n=3..6, 8..11, 13..18, 21..24、slack は n=7,12,19,20,25..28
+（slack 領域は各ブロック開始点から k_min が追いつく点まで）。
+
+## 3. 実装・較正・独立検証
+
+- 主実装 `satsearch.mjs` は出版 Go ソルバーの Node.js 移植（同一アルゴリズム・
+  同一DFS順序・同一ノード計数）。**較正: n=15,19,20,21,22 × k=6,7,8 の15探索が
+  出版 go_search.json とノード数・found・exhausted・証人 t 値まで完全一致**
+  （CALIBRATION OK=15 BAD=0）。本環境に Go ツールチェーンが無かったため、
+  Go 実装の全既存結果はこの第2実装による木同一性で再確認された。
+- **独立第3実装** `independent_satcheck.mjs`（BigInt 単語マスク・逆順序DFS・
+  構造的に異なるコード）。盤の t→−t 対称性により逆順序木は前方木と同型で、
+  n=22 k=6 でノード数一致（3,901,429）を確認後、**n=25 k=8（反例決定的な
+  探索）を独立実行し found=false/exhausted=true/nodes=155,782,435 が
+  前方実装と完全一致**。
+- 証人は Python で独立検証（零和述語 + 一般化円行列式（Laplace）+ 飽和性）。
+
+## 4. 限界・次の一手
+
+- s(29), s(30) は本キットの結果ファイルのとおり（s=9 ブロックの終端 n=29..31 の
+  確定には k=8 探索がさらに大きくなる。鳩の巣補題により n≥32 では s≥9 が先験的で、
+  k=9 は n≤46 まで計数上可能）。
+- K2191 の修正予想は未提出。移行点の実測列 4, 7, 12, 19, 25 は
+  (s−4)²+3 型（4, 7, 12, 19, 28）から n=25 で外れる。
+- 11×11 空盤には影響しない（放物線盤の局所結果）。
