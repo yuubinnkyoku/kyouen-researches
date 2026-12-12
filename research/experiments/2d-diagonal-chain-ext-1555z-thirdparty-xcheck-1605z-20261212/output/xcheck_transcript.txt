@@ -1,0 +1,29 @@
+=== X1: sha256 transport pins (24 files vs published MANIFEST-sha256) ===
+X1 pins: OK=24 BAD=0 (total 24)
+
+=== X2: chain replay with published extdiag_fast.js (calibration + 11 steps) ===
+--- calibration a=16->17 vs published cal_extdiag_fast_17x17.json ---
+cal fields equal (witness/method/quadsScanned/colProfile/T/a/b): True
+X2 chain replay: OK=11 BAD=0 (11 steps, all fields incl. witness/method/quadsScanned/colProfile)
+
+=== X3+X5: independent Fraction-predicate witness check + chain continuity ===
+extdiag_18x18_25: forbiddenQuads=0 verdict=WITNESS-OK
+extdiag_19x19_26: forbiddenQuads=0 verdict=WITNESS-OK chainContinuity=True
+extdiag_20x20_27: forbiddenQuads=0 verdict=WITNESS-OK chainContinuity=True
+extdiag_21x21_28: forbiddenQuads=0 verdict=WITNESS-OK chainContinuity=True
+extdiag_22x22_29: forbiddenQuads=0 verdict=WITNESS-OK chainContinuity=True
+extdiag_23x23_30: forbiddenQuads=0 verdict=WITNESS-OK chainContinuity=True
+extdiag_24x24_31: forbiddenQuads=0 verdict=WITNESS-OK chainContinuity=True
+extdiag_25x25_32: forbiddenQuads=0 verdict=WITNESS-OK chainContinuity=True
+extdiag_26x26_33: forbiddenQuads=0 verdict=WITNESS-OK chainContinuity=True
+extdiag_27x27_34: forbiddenQuads=0 verdict=WITNESS-OK chainContinuity=True
+extdiag_28x28_35: forbiddenQuads=0 verdict=WITNESS-OK chainContinuity=True
+INDEP_CHAIN_XCHECK: witnesses=11 forbiddenTotal=0 chainContinuityOK=10/10
+
+=== X4a: tight dihedral bbox vs README 主張2 table ===
+X4a tight bbox (min-area dihedral): OK=11/11 BAD=[]
+X4b 44 faces: entries=44 readmeTableMatch=True problems=0
+published_improved_faces type: dict keys: ['range', 'count', 'faces']
+
+=== X4c: baseline cross-check vs published 83-face table ===
+X4c baselines: published-note faces=21 mismatches=0 (out-of-table naive-embedding baselines: 23, documented)
