@@ -28,9 +28,9 @@ def _load():
 G = _load()
 
 CASES = {
-    7: {"size": 14, "exhausted": True, "nodes": 105946620,
+    7: {"size": 14, "exhausted": True, "nodes": 105946620, "solver": "v1",
         "witness_idx": [0, 2, 5, 7, 10, 18, 21, 27, 30, 38, 41, 43, 46, 48]},
-    8: {"size": 16, "exhausted": False, "nodes": 3000000001,
+    8: {"size": 16, "exhausted": True, "nodes": 466956216, "solver": "v2-propagation-bound",
         "witness_idx": [0, 3, 8, 14, 16, 18, 22, 29, 34, 41, 47, 49, 52, 55, 60, 63]},
 }
 

@@ -25,12 +25,14 @@ python rsa_eis.py
 
 ```
 sha256  1c9c89ae6714bdc7d48577a365fe52a90834799d8d09e791ce96a24fa46fe31c  output/rsa.json
-sha256  df05549814de63aef6bf7be3aae667dec7d8238041e6adad71ee4053a52efb27  output/bnb_record.json
+sha256  9511d59ca8f7b88272340f05410747b094bfa123079727f5b8566206f2841bf3  output/bnb_record.json
 
 ## 分枝限定による容量確定（追補）
 
 Go 分枝限定（`../eisenstein-hexpatch-20261212/solver/bnb.go`、インスタンスは
 本ディレクトリの `instance_rhombus_n{7,8}.json`）により K₇=14 を完全証明
-（105,946,620 ノード exhausted）。K₈ は 3,000,000,001 ノードの上限で未完
-（下界16）。証人は `verify_bnb.py` が両判定で検証する。
+（105,946,620 ノード exhausted）。K₈ は v1 では 3,000,000,001 ノードの上限で
+未完だったが、ブロック伝播bound付き v2（`solver/bnb2.go`）により
+466,956,216 ノードで完走し **K₈=16 を完全証明**した（対照: v2 は六角形 R3 で
+K=11、菱形 n=7 で K=14 を同一証人で再現）。証人は `verify_bnb.py` が両判定で検証する。
 ```
