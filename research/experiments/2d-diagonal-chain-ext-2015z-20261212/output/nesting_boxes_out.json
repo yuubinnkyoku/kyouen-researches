@@ -1,0 +1,88 @@
+{
+ "nesting": [
+  {
+   "a": 64,
+   "subset": true
+  },
+  {
+   "a": 65,
+   "subset": true
+  }
+ ],
+ "added": [
+  {
+   "a": 65,
+   "diff": [
+    [
+     24,
+     64
+    ]
+   ],
+   "matchesMethod": true
+  },
+  {
+   "a": 66,
+   "diff": [
+    [
+     21,
+     65
+    ]
+   ],
+   "matchesMethod": true
+  }
+ ],
+ "boxes": {
+  "64": {
+   "tightBox": [
+    34,
+    64
+   ],
+   "allDihedral": [
+    [
+     34,
+     64
+    ],
+    [
+     64,
+     34
+    ]
+   ],
+   "T": 71
+  },
+  "65": {
+   "tightBox": [
+    34,
+    65
+   ],
+   "allDihedral": [
+    [
+     34,
+     65
+    ],
+    [
+     65,
+     34
+    ]
+   ],
+   "T": 72
+  },
+  "66": {
+   "tightBox": [
+    34,
+    66
+   ],
+   "allDihedral": [
+    [
+     34,
+     66
+    ],
+    [
+     66,
+     34
+    ]
+   ],
+   "T": 73
+  }
+ },
+ "missing": []
+}

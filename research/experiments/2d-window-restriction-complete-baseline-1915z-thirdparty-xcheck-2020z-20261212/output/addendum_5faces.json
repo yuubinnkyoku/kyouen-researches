@@ -1,0 +1,62 @@
+{
+ "note": "5 faces missed by the 1915z scan: window machinery clamps window dims to the ORIGINAL orientation spans (W0,B0) for all 8 dihedral orientations; extras32 is a WIDE witness (tight box 32x31, W0=32 > B0=31), so the transposed orientation's taller y-span (32) was clipped to 31, undercounting faces (30,b>=32). Corrected per-transform-extent machine finds 48 > baseline 47.",
+ "faces": [
+  {
+   "face": [
+    30,
+    32
+   ],
+   "newLower": 48,
+   "baseline_incl_1915z": 47,
+   "baselineSrc": "box:extras2 a=30",
+   "verified": true
+  },
+  {
+   "face": [
+    30,
+    33
+   ],
+   "newLower": 48,
+   "baseline_incl_1915z": 47,
+   "baselineSrc": "box:extras2 a=30",
+   "verified": true
+  },
+  {
+   "face": [
+    30,
+    34
+   ],
+   "newLower": 48,
+   "baseline_incl_1915z": 47,
+   "baselineSrc": "box:extras2 a=30",
+   "verified": true
+  },
+  {
+   "face": [
+    30,
+    35
+   ],
+   "newLower": 48,
+   "baseline_incl_1915z": 47,
+   "baselineSrc": "box:extras2 a=30",
+   "verified": true
+  },
+  {
+   "face": [
+    30,
+    36
+   ],
+   "newLower": 48,
+   "baseline_incl_1915z": 47,
+   "baselineSrc": "box:extras2 a=30",
+   "verified": true
+  }
+ ],
+ "extras32FamilyCheck": {
+  "T": 49,
+  "quads": 211876,
+  "violBigInt": 0,
+  "violFloat": 0
+ },
+ "allVerified": true
+}
