@@ -25,4 +25,12 @@ python rsa_eis.py
 
 ```
 sha256  1c9c89ae6714bdc7d48577a365fe52a90834799d8d09e791ce96a24fa46fe31c  output/rsa.json
+sha256  df05549814de63aef6bf7be3aae667dec7d8238041e6adad71ee4053a52efb27  output/bnb_record.json
+
+## 分枝限定による容量確定（追補）
+
+Go 分枝限定（`../eisenstein-hexpatch-20261212/solver/bnb.go`、インスタンスは
+本ディレクトリの `instance_rhombus_n{7,8}.json`）により K₇=14 を完全証明
+（105,946,620 ノード exhausted）。K₈ は 3,000,000,001 ノードの上限で未完
+（下界16）。証人は `verify_bnb.py` が両判定で検証する。
 ```
