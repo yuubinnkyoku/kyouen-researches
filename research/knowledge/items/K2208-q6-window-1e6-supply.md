@@ -103,6 +103,27 @@ X = 3×10⁵ の全点 S・N₆ 生成が 0.29 秒（K2207 の O(x²) 直接列�
   揺れ ~ √(Σρ(2d)) ~ √(x log x) → γ = 1/2。実測 [0.55, 0.64] は整合的
   （やや上・窓定義依存・有意性は主張しない）。
 
+## 第三者検証（amend・2026-12-12 1715z verification lane）
+
+1715z長期レーンが本キットと K2209（10⁷ 延長）を第三者検証し
+`research/experiments/three-row-q6-window-1e6-1e7-thirdparty-xcheck-1715z-20261212/`
+として出版（commit 25c89b82・fetch-back 3/3 byte-exact）。
+**XCHECK_Q6WIN verdict: OK**:
+
+1. **X1 pin 9/9**: 両キットの scripts 3件・output 6件が出版 MANIFEST と
+   sha256 完全一致。
+2. **X2 主計算再実行**: `q6_window_supply.js 1000000`（749ms）・
+   `q6_window_supply.js 300000`（226ms）・`q6_window_supply_1e7.js 10000000`
+   （4,704ms）が出版出力と **elapsed_ms 行のみ相違・他 byte-exact**。
+   N₆(1000001) = 247,969,292,706・S(10⁶) = 495,760・全窓解析・
+   フィット・Cesàro・top_jumps まで完全再現。
+3. **X3 eqcheck 再実行**: X=5000・10⁶・10⁷ の3本が出版出力と
+   **byte-identical**（10⁷ は全 2,479,507 テンプレート・方程式・順序・
+   単射違反ゼロの第三者再実行）。
+4. **交叉**: 同レーンの第2独立 r₂ 因子分解実装（K2207 xcheck 1710z キット）
+   が s_points と x = 10⁵/2×10⁵/3×10⁵ で一致（S(5×10⁵)/S(10⁶) は実行中）。
+   方法A・窓計数・r₂ の3独立アルゴリズムで供給表プログラムが相互検証済み。
+
 ## エピステミック状態
 
 - 数表は決定的有限計算。アルゴリズム正当性は三重検証で確保。
