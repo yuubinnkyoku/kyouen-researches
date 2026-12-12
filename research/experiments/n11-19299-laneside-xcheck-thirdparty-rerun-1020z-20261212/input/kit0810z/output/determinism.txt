@@ -1,0 +1,13 @@
+determinism record (19299 laneside xcheck, 0810z session)
+run1: live-mount  (LANE_OUTPUT_DIR default /home/user/knowledge/kyouen-research/_n11-181st-class19299-lane/output), exit 0
+run2: live-mount rerun, exit 0
+run-sc1: self-contained (LANE_OUTPUT_DIR=input, copied 32 primary raws), exit 0
+run-sc2: self-contained rerun, exit 0
+run1 == run2: byte-identical
+run-sc1 == run-sc2: byte-identical
+run1 == run-sc1 modulo the '# mode:' line (mount path vs input/): byte-identical otherwise
+FINAL19299LANESIDE_OK=12 BAD=0 PENDING=0 in all four runs
+b83621604d32b3676c854ab6916b845d951964946d7ed7f8f192f2653b2ba48a  output/run1.log
+b83621604d32b3676c854ab6916b845d951964946d7ed7f8f192f2653b2ba48a  output/run2.log
+bdcaeb1850d6d46c0bb9cff3168664b3c75b6baa5576973b0f661029a77fdaf8  output/run-sc1.log
+bdcaeb1850d6d46c0bb9cff3168664b3c75b6baa5576973b0f661029a77fdaf8  output/run-sc2.log
