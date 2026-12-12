@@ -72,7 +72,7 @@ c₁, c₂, c₃ を相異なる実数（列座標）、y ≠ y′ とする。
 - 列満杯探索（colfull系）で 2+1+1 円の判定が列ごとのスカラー値
   u(c, z; s) = z(s−z) − c² の3点共線検査になる: ペア和 s ごとに
   「ミラー値」を引くと O(a) per チェックの枝刈りに組み込める。
-  **→ 2026-12-12 1555z に colfull8 として実装・検証済み（K2208・kit
+  **→ 2026-12-12 1555z に colfull8 として実装・検証済み（K2211・kit
   `2d-colfull8-mirror-slope-1555z-20261212`）**: F-mask（Case A）と
   slope collision（Case B）で [2,1,1] トリガーを完全置換、発火位置が
   colfull6 と同一のため tree-preserving（バッテリー14/14 全フィールド
