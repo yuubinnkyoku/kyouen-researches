@@ -90,7 +90,7 @@ for key in sorted(new):
     bT = baseline.get(key, (0,))[0]
     if nT > bT:
         improved.append((w, b, nT, bT, new[key]))
-        print(f"cap({w},{b}) >= {nT}  (baseline {bT})  from {new[key][1]} a={new[key][2]} box=({new[key][3]},{new[key][4]})")
+        print(f"cap({w},{b}) >= {nT}  (baseline {bT})  from {new[key][1]} a={new[key][2]} box=({new[key][3]},{new[key][4]}) d={new[key][5]}")
 
 # emit embedded witness JSON for the improved faces (best witness each)
 print()
