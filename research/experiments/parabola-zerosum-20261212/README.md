@@ -28,4 +28,5 @@ python run_all.py
 
 ```
 sha256  783214d5ac7a2ad2e4f5775d2c8bf9a0dbb569848037129f2b2cec62a5ee4a08  output/results.json
+sha256  260c1961c376fd5adfaf783050683eab0adaba00f5e2cb029d54f42b8ff88dbcoutput/extension.json
 ```
