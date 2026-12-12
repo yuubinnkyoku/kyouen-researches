@@ -1,0 +1,99 @@
+---
+id: K2202
+title: "2D 長方形面 cap(w,b) の下限一斉更新（出版対角証人のタイト bounding box 埋め込み・83面）+ 構造的事実: 対角連鎖 a+7 は固定幅ストリップ現象（cap(9,b) ≥ b+7 for b=10..12・cap(11,b) ≥ b+7 for b=13..16）+ 出版証人36個の独立述語再検証（違反0）"
+kind: theorem
+status: proved
+topics: [circle-4, collinear-4, 2d-grid, capacity, strip, lower-bound, explicit-witness, diagonal-law, embedding]
+aliases: [strip embedding, tight bounding box, cap 9x11 18, cap 9x12 19, cap 11x13 20, cap 11x16 23, cap 13x16 24, cap 15x16 25, fixed-width strip growth]
+relations:
+- type: extends
+  target: K2160
+  note: 出版チェーン証人 (a,a)@(a+7)（a=8..17）の dihedral タイトボックスを機械計算し、a=10..17 が 9×10・9×11・9×12・11×13・11×14・11×15・11×16・13×16 に縮むことを発見。対角連鎖の a+7 成長が固定幅ストリップ（幅9: a≤12・幅11: a≤16・幅13: a=17）の内部で達成されている構造的事実を確定。全チェーン証人を独立述語で再検証（違反0）。
+- type: extends
+  target: K2162
+  note: extras 証人 a=16 T=25 のタイトボックスが 15×16 であることを発見し cap(15,16) ≥ 25 を導出。extras a=15..40 全26証人を独立述語で再検証（違反0）。他の extras 証人は正方形のまま（タイトボックス追加の下限更新なし）。
+- type: related
+  target: K2199
+  note: 新下限と既知上界の結合: cap(9,11) ∈ [18,22]（上界は K2199 locus kill）。cap(9,12) ∈ [19,24]（上界は補題S B=24・(9,12)@24 locus kill は並走1410zセッションが実行予定）。cap(9,10) ≥ 17 は K2201 の (8,9)@17 と一致（整合確認）。
+- type: related
+  target: K2159
+  note: 面上界の引用源として補題S B(a,b) = ⌊(3a+2b−3)/2⌋ を使用（(11,13) ≤ 28・(11,16) ≤ 31・(13,16) ≤ 34・(15,16) ≤ 37 等）。
+- type: related
+  target: K2201
+  note: 本項の下限はすべて構成的証人（UNSAT なし）。対角確定値 cap(8,8)=15 とは独立。チェーン a=8..17 の証人は K2160/K2201 と同一の点集合。
+artifacts:
+- path: research/experiments/2d-strip-embed-1520z-20261212/README.md
+  role: proof
+  note: 主張・方法・フロンティア表・ストリップ成長則・次課題（出版時点の一次記録）
+- path: research/experiments/2d-strip-embed-1520z-20261212/scripts/bbox_analyze.py
+  role: code
+  note: 全証人の dihedral タイトボックス計算 + 独立述語による全証人再検証（36/36 違反0）
+- path: research/experiments/2d-strip-embed-1520z-20261212/scripts/embed_gen.py
+  role: code
+  note: 素朴埋め込み閉包（baseline）とタイトボックス埋め込みの全盤面比較・改善面の埋め込み証人生成
+- path: research/experiments/2d-strip-embed-1520z-20261212/output/improved_faces.json
+  role: data
+  note: 改善83面の一覧（face・新下限・baseline・出典box）+ タイトボックス一覧（output/boxes.json）+ フロンティア8面の埋め込み証人（output/frontier_witnesses.json）
+- path: research/experiments/2d-strip-embed-1520z-20261212/output/verify_frontier.json
+  role: data
+  note: フロンティア8面の独立述語検証（8/8 WITNESS-OK）
+scope: >-
+  曲線4点ゲーム（q=4）の2D格子容量 cap(a,b) の構成的下限。すべての
+  下限は明示証人による存在証明（独立行列式述語 det[[x²+y²,x,y,1]] の
+  C(T,4) 全組検査・違反0）。UNSAT・完全列挙を含まない。上界は既出版
+  （K2199・K2159）の引用。11×11 空盤の game-theoretic 値とは無関係。
+---
+
+## 主結果 1: タイトボックス（機械事実）
+
+出版対角証人の dihedral 最小 bounding box:
+
+- チェーン a=10..17 → **9×10, 9×11, 9×12, 11×13, 11×14, 11×15, 11×16, 13×16**
+- extras a=16 → **15×16**（他の extras a=15..40 とチェーン a=8,9 は正方形）
+
+## 主結果 2: 長方形面の下限（フロンティア・いずれも独立述語 WITNESS-OK）
+
+| 面 | 新下限 | 従来下限 | 証人 | 既知上界 |
+|---|---|---|---|---|
+| (9,11) | **≥18** | 17 | chain a=11 | ≤22（K2199） |
+| (9,12) | **≥19** | 18 | chain a=12 | ≤24（補題S） |
+| (11,13) | **≥20** | 18 | chain a=13 | ≤28 |
+| (11,14) | **≥21** | 18 | chain a=14 | ≤29 |
+| (11,15) | **≥22** | 18 | chain a=15 | ≤30 |
+| (11,16) | **≥23** | 18 | chain a=16 | ≤31 |
+| (13,16) | **≥24** | 20 | chain a=17 | ≤34 |
+| (15,16) | **≥25** | 24 | extras a=16 | ≤37 |
+
+埋め込み単調性で 83 面（監査範囲 7≤w≤17・w≤b≤24）が改善
+（全リストはキット output/improved_faces.json）。
+
+## 構造的事実: 対角連鎖は固定幅ストリップ現象
+
+- **cap(9,b) ≥ b+7 for b = 10,11,12**
+- **cap(11,b) ≥ b+7 for b = 13..16**
+- cap(13,16) ≥ 24 = b+8・cap(15,16) ≥ 25 = b+9（overfill）
+
+対角盤面の正方性は連鎖の本質ではなく、必要なのは幅の緩やかな増加のみ
+（幅9で a≤12・幅11で a≤16・幅13で a=17 をカバー）。
+
+## 主結果 3: 出版証人 36 個の独立再検証
+
+チェーン a=8..17（10）+ extras a=15..40（26）の全証人が独立述語で
+違反 0（このホストでの交叉確認・K2160/K2162 の健全性の追加証拠）。
+
+## 未解決（次回候補）
+
+1. **cap(9,13) ≥ 20?** — colprof5 9 13 20。UNSAT なら cap(9,13) = 19 が
+   完全確定し、幅9ストリップの線形成長が b=12 で停止する最初の確定例。
+2. **cap(11,17) ≥ 24?** — UNSAT なら cap(11,17) = 23 が確定（幅11の
+   成長停止は b=16）。
+3. cap(13,17) ≥ 25?・cap(15,17) ≥ 26?（overfill 継続）。
+4. 全称疑問: cap(9,b) ≥ b+7 はどこまで続くか（position(9) ≤ 27 と
+   結合すると有限で停止しなければならない）。
+
+## エピステミック状態
+
+- 全下限は構成的証人（存在主張）。UNSAT なし。単回検証（決定的全列挙）。
+- 11×11 空盤は UNKNOWN のまま。verdicts 不消費。
+- check.py/build.py 未実行（repo checkout なし・慣例開示）。
+- 有限計算の支持を無界命題の証明に昇格させない。
