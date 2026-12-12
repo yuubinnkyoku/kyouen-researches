@@ -1,5 +1,13 @@
 # sha256 manifest - 2d-cap2-diagonal-20261212
 # all paths relative to this kit directory
+# correction 2026-12-12: scripts/colprof5k2.js entry was e263215a... (hash of the
+# pre-publication local build). The actually published bytes hash to 6cc4cd73...
+# (git blob 8b725ac6). The two builds differ only in a CLI log typo
+# (res.cumPruned vs res.sumPruned in console.log; prints "undefined", does not
+# affect the engine, return object, or JSON outputs). Post-correction
+# calibration with the published bytes reproduced all recorded results exactly:
+# (5,5)@10 UNSAT 339n, (7,7)@14 UNSAT 15452n, (8,8)@16 UNSAT 102907n,
+# (9,9)@17 SAT 79518n witnessVerified=true.
 b35aebc7cbe3be4fa3b656844936852b8c4c75f67f147f928ffdd60bee20b329  README.md
 f743ed0bad94da75cc5d690a6555c85327a4ec5a5de06c2d4c76d0694ead2996  output/k2_1x1_1.json
 a41055578b13402df5a57e7a214dad727e649f229f13d1a19d66a49f202bc4f9  output/k2_1x1_2.json
@@ -32,5 +40,5 @@ da977eb1892ba88989c09c0bc83a467ccd98007c9df6ce535d7faecbf8fe02a0  output/k5_5x6_
 5fac98946a1d7116a3b05c37e18b90c126c63825fda36549187abba62ae4bfd5  output/k5_9x9_18.json
 04d82a1072a802d0083cb362cf4c31209836dd88b5a647e4df0a0a06dfc5e866  scripts/ablib.js
 c4464a8e02f266400604ab8ea1f32d87c19ff18a36c47c5bf00558747f4b4e34  scripts/colprof4k2.js
-e263215a043dc927411d49519b8922ca798d07c8e9127cbeabaf029dcbf193cd  scripts/colprof5k2.js
+6cc4cd73553447e361f1094b18d98063ed263ce876a1ebed10740acc18a8974c  scripts/colprof5k2.js
 86fc5e2017dbfb1d0444bd9a8016dbd3bf00c155486217cd2b8e859696a13d16  scripts/twod_capacity3.js
