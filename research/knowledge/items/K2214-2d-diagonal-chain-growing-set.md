@@ -43,13 +43,27 @@ artifacts:
 - path: research/experiments/2d-chain-window-restriction-1735z-thirdparty-xcheck-1805z-20261212/output/xcheck_out.json
   role: verification
   note: 全軸の機械判定（E1 の a=29..54 不成立データ・余分点同梱）
+- path: research/experiments/2d-diagonal-chain-ext-1830z-20261212/README.md
+  role: proof
+  note: S₆₄ 成長（入れ子6/6・K2160 1830z拡張）と窓制限334面下限更新（対角 cap(59,59)≥68=a+9 等・出版時点の一次記録）
+- path: research/experiments/2d-diagonal-chain-ext-1830z-20261212/output/sw64_table.json
+  role: data
+  note: S₆₄ の窓最大値+argmax 全表（2080エントリ・dihedral 8 × 全配置・2D累積和・決定的）
+- path: research/experiments/2d-diagonal-chain-ext-1830z-20261212/output/sw64_newfaces.json
+  role: data
+  note: 334面（新バンド139+旧バンド195+対角11）の face/newLower/baseline/window/witnessVerified
+- path: research/experiments/2d-diagonal-chain-ext-1830z-20261212/output/indep_sw64_verify.json
+  role: verification
+  note: 新規独立JS検証器（出版レーンと無共有・float64厳密）による334/334 WITNESS-OK（19秒）
 scope: >-
   曲線4点ゲーム（q=4）の2D格子容量。すべて構成的証人（存在主張）・
-  UNSAT なし。入れ子構造は有限範囲 a=29..58 の機械検証（全称化
+  UNSAT なし。入れ子構造は有限範囲 a=29..64 の機械検証（全称化
   ∀a≥8 は未証明・無限成長集合の構成が残課題）。窓制限の妥当性は
   「有効集合の部分集合は有効」による構成的自明性に加えて独立述語で
-  298/298 機械確認。baseline は出版値全体（face 表 4種 + 出版証人族
-  111 box 源の box-fit 最大値）。w≤18 の面は出版 strip 法則との
+  298/298（S₅₈）+ 334/334（S₆₄・1830z 新規独立JS検証器）機械確認。
+  baseline は出版値全体（face 表 4種 + 出版証人族 111 box 源の
+  box-fit 最大値・S₆₄ 監査では faces_improved4 + extras 窓監査30面 +
+  sw58 表 + chain boxes 29..64 も含む）。w≤18 の面は出版 strip 法則との
   baseline 比較が未整備のため未主張。
 ---
 
@@ -163,6 +177,34 @@ cap(32,33..37) ≥ 50 など（全30面・証人は extras28/29/30/31/33 の窓�
 未検証のため未主張（audit_out.json に全件記録・w≤18 の baseline に
 strip 法則値を組み込む再評価が残課題）。
 
+## S₆₄ への成長と窓制限の更新（1830z 高速レーン）
+
+対角連鎖を出版 extdiag_fast.js で **a=64 まで延長**（6ステップすべて
+phase1 (+1点)・K2160 §3 1830z拡張）。**入れ子 witness(a) ⊂ witness(a+1)
+は 58→64 の6ステップすべて成立**（追加点 (32,55),(33,16),(20,60),(4,61),
+(33,58),(22,63) は method 記録と一致・S₆₄ := witness(64)（71点）は
+出版 S₅₈ を部分集合として含む）。成長集合 S は a=28（35点）から
+a=64（71点）まで連続的に延長され、**36ステップすべてで入れ子が機械検証
+済み**（28→29 は 1645z xcheck X5・29→58 は 1735z・58→64 は 1830z）。
+
+S₆₄ のスライディングウィンドウ制限（dihedral 8 × 全配置・2D累積和・
+sw64_table.json 2080エントリ）で **334面の下限を一斉更新**
+（キット `research/experiments/2d-diagonal-chain-ext-1830z-20261212/`）:
+
+- baseline は出版ソース全体（face 表4種 + faces_improved4 + extras 窓監査
+  30面 + sw58 表1711 + chain boxes 29..58 + 新 boxes 59..64 + extras boxes）。
+- 内訳: 新バンド b=59..64 が139面・旧バンド b≤58 が195面・対角11面。
+- **対角**: cap(50,50) ≥ 61・cap(52,52) ≥ 62・cap(54,54) ≥ 63・
+  cap(56,56) ≥ 65・cap(57,57) ≥ 66・**cap(59,59) ≥ 68（a+9）**・
+  cap(60,60) ≥ 68・cap(61,61) ≥ 69（a=58 は 65・a=62..64 は連鎖値
+  69..71 と同値のため非改善）。
+- 最大改善 delta +3: (23,64) 56→59・(28,64) 61→64。
+- sw58 表（S₅₈）との重複1711エントリで単調性違反 0（1383一致・328超え・
+  S₅₈ ⊂ S₆₄ の入れ子と整合）。
+- 検証: 新規独立JS検証器（float64 厳密・出版レーンと無共有・座標 ≤64 で
+  中間値 < 2^53）で **334/334 WITNESS-OK**・出版 verify_witness.py との
+  二系統一致は出版時点 49/49（検証継続・完了後に追記）。
+
 ## エピステミック状態
 
 - 298件の下限はすべて構成的証人（存在主張）・UNSAT なし。
@@ -175,12 +217,16 @@ strip 法則値を組み込む再評価が残課題）。
   範囲のみ・キット `2d-extras-window-restriction-1805z-20261212` の
   audit_out.json に全件記録）。
 - 11×11 空盤は UNKNOWN のまま。verdicts 不消費。
+- S₆₄ 窓制限334面は構成的証人（新規独立JS検証器 334/334 WITNESS-OK・
+  出版 verify_witness.py との二系統一致は出版時点49件・継続中）。
 - check.py/build.py 未実行（repo checkout なし・慣例開示）。
 
 ## 未解決（次回候補）
 
-1. 連鎖 a=59.. の延長（S の成長継続・次の幅階梯 32→? の観測）。
-   各ステップ ~2分。S が成長する限り全窓制限値が単調に更新される。
+1. 連鎖 a=65.. の延長（S の成長継続・次の幅階梯 34→? の観測）。
+   ~~a=59.. の延長~~ → 1830z 高速レーンで a=64 まで完了（57連続値・
+   S₆₄・幅の階梯 32→33→34・334面更新・上記セクション）。
+   各ステップ ~2-3分。S が成長する限り全窓制限値が単調に更新される。
 2. **無限成長集合の紙構成**（∀a≥8 の全称証明）: 追加点則の特定。
    現在の追加点は最上段偏好（18/29）だが内部行も出現（閉形式未発見）。
 3. ~~extras 証人族（a=19..40）の窓制限監査~~ → 1805z 長期レーン後半で
