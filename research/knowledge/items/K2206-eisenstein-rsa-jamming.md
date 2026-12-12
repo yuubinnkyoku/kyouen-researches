@@ -24,6 +24,9 @@ artifacts:
 - path: research/experiments/eisenstein-rsa-20261212/output/rsa.json
   role: data
   note: "n=4..8 のジャミングサイズ分布。sha256 は experiment README に記載"
+- path: research/experiments/rsa-observed-k2205-k2206-thirdparty-xcheck-1650z-20261212/README.md
+  role: verification
+  note: "第三者検証キット（1400zレーン・出版セッションと独立）。X1入力pin 5/5 byte-exact・X2再実行が出版outputとsha256一致・X3独立禁止四点カウンタ5/5一致・XCHECK_RSA OK=5 BAD=0"
 scope: "標本に基づく観測（status: observed）。菱形パッチ n=4..8、試行数 1200〜3000。n=7,8 の最大観測値（13, 16）は RSA 実行で得られた安全集合の大きさであり、K₇・K₈ の下界としてのみ主張する（K2181 の確定範囲は n≤6）。平均の標準誤差は約0.02程度。"
 evidence: "平均 J：n=4→6.60 (sd 0.52, K=7, s=5)、n=5→8.05 (0.66, K=10, s=5)、n=6→9.38 (0.76, K=12, s=6)、n=7→10.72 (0.81)、n=8→12.38 (0.91)。平均/n は 1.65, 1.61, 1.56, 1.53, 1.55 と横ばい。最小観測値は s_n と一致する盤がある（n=4 で5=s₄、n=6 で7>s₆=6）。最大観測値は n=4,5,6 で K_n に漸近し（7,10,12）、n=7 で13、n=8 で16に達したため K₇≥13、K₈≥16 の下界が得られる。各盤2試行について禁止四点リストによる安全・極大を直接検証済み。"
 ---
@@ -54,3 +57,20 @@ K2181 の菱形パッチ `[0,n)²`（三角格子）にランダム逐次吸着�
   n=7,8 の K の確定は分枝限定による今後の課題であり、RSA の最大観測値は
   その下界として有用である。
 - 最小観測値は s_n に近い（n=4 で s₄=5 に一致）が、平均は s_n より十分大きい。
+
+## 3. 第三者検証（2026-12-12 1650z xcheck）
+
+1400z長期レーン（出版セッションと独立）による第三者検証キット
+`research/experiments/rsa-observed-k2205-k2206-thirdparty-xcheck-1650z-20261212/`（K2205と合同）:
+
+- **X1**: 入力5ファイル（rsa_eis.py・eisenstein-lattice/geom.py + K2205側3ファイル）が
+  出版版と git blob SHA1 で byte-exact（5/5）。
+- **X2**: `rsa_eis.py` 再実行（固定シード20261212）で `output/rsa.json` が
+  出版 pin sha256 `1c9c89ae…` と byte-exact 一致。5盤面の統計値も全て一致。
+- **X3**: 独立実装（全整数Bareiss 4×4行列式・geom.py 非依存）による禁止四点数の再計算が
+  n=4..8 で 142/642/2250/6317/14066 と完全一致（内訳 共線 10/64/234/660/1524・
+  真円 132/578/2016/5657/12542）。
+- 判定: **XCHECK_RSA OK=5 BAD=0**。
+
+status は observed のまま（本検証は決定性・byte-exact再現性・基盤述語の独立確認であり、
+定理化ではない）。

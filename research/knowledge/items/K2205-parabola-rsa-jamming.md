@@ -24,6 +24,9 @@ artifacts:
 - path: research/experiments/parabola-zerosum-20261212/output/rsa.json
   role: data
   note: "n=8..40 のジャミングサイズ分布（平均・sd・分位点）。sha256 は experiment README に記載"
+- path: research/experiments/rsa-observed-k2205-k2206-thirdparty-xcheck-1650z-20261212/README.md
+  role: verification
+  note: "第三者検証キット（1400zレーン・出版セッションと独立）。X1入力pin 5/5 byte-exact・X2再実行が出版outputとsha256一致・X3 test_geom 2 tests PASS・XCHECK_RSA OK=5 BAD=0"
 scope: "標本に基づく観測（status: observed）。n=8,12 は各3000試行、16,20 は2000、30,40 は1500試行。平均の標準誤差は約 sd/√N ≈ 0.02〜0.12。指数約0.55 は両対数回帰の目安であり、漸近形 J ~ c·n^α の主張ではない（α の値は有限範囲のフィット）。各盤2試行について直接判定による極大性を検証済み。"
 evidence: "平均 J：n=8→7.70 (sd 0.96)、12→9.56 (1.54)、16→11.14 (2.03)、20→12.76 (2.66)、30→15.76 (3.69)、40→18.54 (4.80)。J/√n は 2.72, 2.76, 2.79, 2.85, 2.88, 2.93 と緩やかに上昇し、両対数傾きは約0.55。最小観測値は s(n) と同水準（n=40 で12、s(40) は未確定だが9以上）まで下がり、最大観測値は K=n+2 に漸近する（n=40 で41、K=42）。正方盤（K2179、sd≈1 一定）とは異なり、ばらつきが平均とともに広がる。"
 ---
@@ -65,3 +68,19 @@ evidence: "平均 J：n=8→7.70 (sd 0.96)、12→9.56 (1.54)、16→11.14 (2.03
   より大きい n での減衰・飽和は未検証である。
 - s(n) の漸近形（K2191/K2200）との関係——RSA 平均が s(n) の何倍で伸びるか——は、
   s(n) の理論的理解と合わせて今後の課題である。
+
+## 4. 第三者検証（2026-12-12 1650z xcheck）
+
+1400z長期レーン（出版セッションと独立）による第三者検証キット
+`research/experiments/rsa-observed-k2205-k2206-thirdparty-xcheck-1650z-20261212/`（K2206と合同）:
+
+- **X1**: 入力5ファイル（本キット geom.py・rsa_parabola.py・test_geom.py + K2206側2ファイル）が
+  出版版と git blob SHA1 で byte-exact（5/5）。
+- **X2**: `rsa_parabola.py` 再実行（固定シード20261212）で `output/rsa.json` が
+  出版 pin sha256 `a6e2c66d…` と byte-exact 一致。6盤面の統計値も全て一致。
+- **X3**: `test_geom.py` PASS（零和述語と独立円行列式述語が n=3..6 の全四点組で一致、
+  手計算4例含む）。
+- 判定: **XCHECK_RSA OK=5 BAD=0**。
+
+status は observed のまま（本検証は決定性・byte-exact再現性・基盤述語の独立確認であり、
+定理化ではない）。
