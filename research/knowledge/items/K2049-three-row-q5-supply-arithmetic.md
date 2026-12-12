@@ -28,6 +28,9 @@ relations:
 - type: related
   target: K1671
   note: "δ_q = O(1/m^{q−3})（q=5 で O(1/m²)）からの改善系譜: K2044 が O(log²m/m³)、本項が O(log m/m³)、K2048 が両側 m^{−3±o(1)}、K2051 が定数付き Θ（無条件）"
+- type: related
+  target: K2217
+  note: "本項の経験的特異級数 c_h = κ(v₂)σ₋₁^odd が Estermann 1932 の定理と同定され、未解決構造2件（T₂ の 2×・L₂(v)）が解決。S_V(x) ~ (5/8)x が無条件定理に昇格"
 artifacts:
 - {path: research/experiments/three-row-q5-supply-arithmetic-20261210/scripts/supply_arithmetic.py, role: verification-script}
 - {path: research/experiments/three-row-q5-supply-arithmetic-20261210/output/supply_arithmetic.json, role: primary-output}
@@ -76,6 +79,9 @@ S_V(⌊(m−1)/√2⌋) ≤ A(m) ≤ S_V(m−1)。よって
   較正 Σf/x → π/4 = 0.78540（10⁷ で完全一致）。
 - T₁ の定数 1/2 は CRT 主項 C₁ = Σ_{gcd(d,e)=1}χ(d)χ(e)/(de) = 1/2 と一致。
   **T₂ の定数は素朴 CRT 予測のちょうど 2倍**（未解決構造）。
+  **（2026-12-12 amend・K2217 で解決）**: 2× の正体は 2-adic 局所因子。Estermann 1932 の
+  2 部分係数 (2^{k+1}−3)/2^k と厳密パリティ漸化式（f(2u)=f(u)）から T₂(y) ~ y/2 が
+  無条件で従う。
 
 ## 完全経験的特異級数（gap スキャン h=1..64・x=10⁶）
 
@@ -95,6 +101,11 @@ c_h = (1/x)Σ_{n≤x} f(n)f(n+h) は
 - h ≡ 0 mod 4 の奇数 n 制限相関は素朴 CRT の 2倍（h=4,8,12,16 全て）。
   2-adic 局所因子 L₂(v) = 2κ(v) = 2 − 3/2^v は加法的表現関数相関
   （Estermann/Gaussian 整数型）の未解決構造。
+  **（2026-12-12 amend・K2217 で解決）**: L₂(v) = 2−3/2^v は Estermann 1932 の
+  2 部分係数そのもの。R_k(s) の明示公式から導かれる 2-adic 整数恒等式
+  A_k(h)/2^{3k} = 2−3/2^v（k ≤ 12・全 h・違反ゼロ）として独立検証された。
+  また c_h = κ(v₂)σ₋₁^odd 閉形式自体が Estermann 1932 の定理の正確な再発見と
+  同定された（f = r₂/4 で割ると全 v₂ で一致）。
 
 ## 上界の改良（紙証明つき）
 
@@ -107,6 +118,10 @@ A(m) = O(m log m) ⟹ **N₅(m) = O(m² log m)**・
 ## 予想（経験的・全称主張ではない）
 
 - T₁(x) ~ x/2・T₂(x) ~ x/2・S_V(x) ~ 5x/8・A(m) ~ 0.496m。
+  **（2026-12-12 amend・K2217）**: T₁・T₂・S_V の 3 定数は Estermann 1932 により
+  **無条件の定理**に昇格（本項の還元式 S_V = T₁+T₂+O(log x) + Estermann (m=1,4) +
+  パリティ漸化式。引用形は Chamizo arXiv:2009.01667 経由）。A(m) の定数 (5/8)G は
+  幾何フィルタ G に依存し予想のまま。
   **A(m)/m の定数は (5/8)·G と導出される**
   （G = ∫₀¹g は幾何 max-filter 因子・表現角 θ の
   Kubota 型一様分布の仮定のもと。経験検証: A/S_V = 0.789–0.797
@@ -130,6 +145,8 @@ A(m) = O(m log m) ⟹ **N₅(m) = O(m² log m)**・
 
 - 定理 A・還元・サンドイッチ・上界改良は紙証明つき（有限検証は
   V ≤ 20000・m ≤ 5000）。c_h 特異級数と T₁/T₂/S_V 定数は
-  x ≤ 10⁷（相関和）・m ≤ 5000（A）の経験的測定。全称ではない。
+  x ≤ 10⁷（相関和）・m ≤ 5000（A）の経験的測定だったが、**2026-12-12 に c_h 閉形式と T₁/T₂/S_V
+  定数は Estermann 1932 の定理と同定され無条件に昇格（K2217）**。A(m) の定数
+  （幾何因子 G）は引き続き経験的。
 - 11×11 空盤は UNKNOWN のまま・verdicts 不消費・check.py/build.py
   未実行（repo checkout なし・慣例開示）。
