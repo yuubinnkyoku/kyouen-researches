@@ -1,0 +1,9 @@
+{
+ "check": "X3_indep_witness_thirdimpl",
+ "ts": "2026-12-12T15:20:04Z",
+ "verifier": "indep_witness_check.py (this kit, zero shared code)",
+ "runs": {},
+ "stdout": "cal_(7,7)@14: WITNESS-OK points=14 quads_checked=1001 forbidden=0 profile=[3, 3, 2, 2, 2, 1, 1] \next88_(8,8)@15: WITNESS-OK points=15 quads_checked=1365 forbidden=0 profile=[3, 3, 2, 2, 2, 1, 1, 1] \nk2_8x8_15_(8,8)@15: WITNESS-OK points=15 quads_checked=1365 forbidden=0 profile=[2, 2, 2, 2, 2, 2, 2, 1] \ncp5_(8,9)@17: WITNESS-OK points=17 quads_checked=2380 forbidden=0 profile=[3, 3, 2, 2, 2, 2, 2, 1] \nPREDICATE-SANITY: 5/5 OK (unit-square/2x3-rect/vertical-line detected; generic/parallelogram not)\nINDEP-WITNESS-RESULT: ALL-OK\n",
+ "rc": 0,
+ "result": "PASS"
+}

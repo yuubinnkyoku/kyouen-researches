@@ -1,0 +1,94 @@
+{
+ "check": "X6_cp5_8x9_17_rerun_determinism",
+ "ts": "2026-12-12T15:28:36Z",
+ "command": "node scripts/colprof5.js 8 9 17 14400 output/cp5_8x9_17_rerun1.json (started 2026-12-12T15:13:54Z)",
+ "fields": {
+  "status": {
+   "published": "SAT",
+   "rerun": "SAT",
+   "match": true
+  },
+  "nodes": {
+   "published": 3036866,
+   "rerun": 3036866,
+   "match": true
+  },
+  "sumPruned": {
+   "published": 231770054,
+   "rerun": 231770054,
+   "match": true
+  },
+  "checks": {
+   "published": 35096081793,
+   "rerun": 35096081793,
+   "match": true
+  },
+  "witness": {
+   "published": [
+    0,
+    2,
+    3,
+    15,
+    17,
+    20,
+    26,
+    33,
+    37,
+    43,
+    45,
+    46,
+    58,
+    61,
+    62,
+    64,
+    68
+   ],
+   "rerun": [
+    0,
+    2,
+    3,
+    15,
+    17,
+    20,
+    26,
+    33,
+    37,
+    43,
+    45,
+    46,
+    58,
+    61,
+    62,
+    64,
+    68
+   ],
+   "match": true
+  },
+  "witnessVerified": {
+   "published": true,
+   "rerun": true,
+   "match": true
+  },
+  "nCol": {
+   "published": 2220,
+   "rerun": 2220,
+   "match": true
+  },
+  "nCirc": {
+   "published": 18292,
+   "rerun": 18292,
+   "match": true
+  },
+  "maskWords": {
+   "published": 3,
+   "rerun": 3,
+   "match": true
+  }
+ },
+ "wall_ms": {
+  "published": 313034,
+  "rerun": 828219,
+  "note": "wall time differs: shared 1-core cgroup with concurrent colfull6 job"
+ },
+ "result": "PASS"
+}
