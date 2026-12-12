@@ -1,6 +1,6 @@
 ---
 id: K2160
-title: "a=6 行の確定 cap(6,9)=14（UNSAT@15 完走）と安定化位置 position(6) ≥ 14（(6,11),(6,12),(6,13)@18 列満杯完走 UNSAT）+ cap(6,10) ≥ 15（SAT@15 証人）+ cap(8,8) ≥ 15（対角線 a=8 の構成的証人）+ cap(7,7)=14 の三重独立確認"
+title: "a=6 行の確定 cap(6,9)=14（UNSAT@15 完走）と安定化位置 position(6) ≥ 14（(6,11),(6,12),(6,13)@18 列満杯完走 UNSAT）+ cap(6,10) ≥ 15（SAT@15 証人）+ 対角線連鎖 cap(a,a) ≥ a+7（a=8..17・cap(8,8) ≥ 15 から (17,17) ≥ 24 まで構成的証人連鎖）+ cap(7,7)=14 の三重独立確認"
 kind: theorem
 status: proved
 topics: [circle-4, collinear-4, 2d-grid, capacity, strip-theorem, complete-enumeration, stabilization-length, diagonal-law, explicit-witness, engine]
@@ -28,6 +28,12 @@ artifacts:
 - path: research/experiments/2d-strips-sumbound-a6-20261212/scripts/ext88.js
   role: code
   note: (8,8)@15 構成的探索（32基底×{+1,−1+2}）。証人 [0,1,5,9,10,21,22,23,27,29,32,43,44,48,60]
+- path: research/experiments/2d-strips-sumbound-a6-20261212/scripts/extdiag.js
+  role: code
+  note: ext88 の一般化（+1/−1+2/−1+3）。対角線連鎖 (9,9)@16..(17,17)@24 の構成
+- path: research/experiments/2d-strips-sumbound-a6-20261212/output/extdiag_9x9_16.json
+  role: data
+  note: (9,9)@16..(17,17)@24 の9証人記録（check_diag_witnesses.js で両述語再検証・bad=0）
 scope: >-
   曲線4点ゲーム（q=4）の2D格子容量。cap(6,9)=14 は完全列挙（UNSAT@15
   完走・下方遺伝で T≥15 全部排除）。position(6) ≥ 14 は列満杯完走 UNSAT
@@ -70,7 +76,7 @@ position 系列 3,5,7,9,12,≥14（差分 2,2,2,3,≥2）。
 **11, 13, 13, 14, ∈[15,17]**。単調性で cap(6,11), cap(6,12), cap(6,13)
 ≥ 15。（(6,10)@16 の UNSAT 完走が次の確定候補。）
 
-### 3. cap(8,8) ≥ 15（対角線 a=8）
+### 3. cap(8,8) ≥ 15（対角線 a=8）と対角線連鎖 cap(a,a) ≥ a+7（a=8..17）
 
 出版 (7,7)@14 証人 [0,1,5,8,9,19,20,24,26,28,38,39,41,42] を8×8に埋め込む
 32基底（8面 dihedral × 4平行移動）から:
@@ -79,10 +85,17 @@ position 系列 3,5,7,9,12,≥14（差分 2,2,2,3,≥2）。
   **[0,1,5,9,10,21,22,23,27,29,32,43,44,48,60]**
   （基底0・点42=(6,0) を除去し 32=(4,0), 60=(7,4) を追加）。
 
-対角線列は **1,3,5,7,9,11,14,≥15**。上限は補題Sで 18。
-K2156 未解決③「cap(8,8) = 15 か 16 かそれ以上」への下限回答。
-UNSAT@16（colprof4・長時間実行）の結果は追って本項または実験READMEに
-記録する。
+extdiag.js（ext88 の一般化）でこの証人から連鎖構成すると
+**対角線列 a=1..17 は 1, 3, 5, 7, 9, 11, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24**
+（a=8..17 の10連続値で **cap(a,a) ≥ a+7**・各証人は両述語で C(n,4) 全組検査・
+違反0・キット output/extdiag_*.json の9件）。a=7 の+3ジャンプの後は +1 ずつ。
+「∀a≥8 で a+7」の全称は未証明（連鎖の各ステップは個別検証済み・帰納構成の
+紙証明が残課題）。補題S上界 ⌊(5a−3)/2⌋ との差は a=17 で 24 vs 40。
+
+上限は補題Sで cap(8,8) ≤ 18。K2156 未解決③「cap(8,8) = 15 か 16 かそれ以上」
+への下限回答。UNSAT@16（colprof4・長時間実行）の結果は追って本項または
+実験READMEに記録する。(11,11)@18 証人は容量（safe-set）の事実であり
+11×11 空盤の game-theoretic 値とは無関係。verdicts 不消費。
 
 ### 4. cap(7,7)=14 の三重独立確認
 
@@ -106,6 +119,8 @@ colprof4（プロファイル+和刈り・bitOf修正）で:
 - position(6) ≥ 14: 完全列挙（T=3a 列満杯強制の完走 UNSAT・3盤面）。
 - cap(6,10) ≥ 15: 構成的証人（両述語検証）。上限 ≤17 は K2159（紙）。
 - cap(8,8) ≥ 15: 構成的証人（有限全検査）。上限 ≤18 は K2159（紙）。
+- 対角線連鎖 cap(a,a) ≥ a+7（a=8..17）: 構成的証人（各ステップ両述語全組検査）。
+  全称化は未証明（観察）。
 - cap(7,7)=14: 三重独立確認（本項は3系統目）。
 - 11×11 空盤は UNKNOWN のまま。verdicts 不消費。WIN/LOSS 裁定は
   chain owner 専限。check.py/build.py 未実行（repo checkout なし・慣例開示）。
