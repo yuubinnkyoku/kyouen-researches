@@ -1,0 +1,14 @@
+# mode: csv input
+OK   A1 rows extracted: 132 (expect >= 130)
+# lane 19299: 58 rows
+# lane 20417: 51 rows
+# lane 20423: 23 rows
+OK   A2 third/gate ratio n=131 mean 1.1490 sd 0.0151 min 1.1176 p25 1.1371 med 1.1493 max 1.2060 p97.5 1.1760
+OK   A2 all ratios within anomaly band [1.10, 1.21]: 0 outside
+# A3 escalations (cap != 15M): [('20423', 6908, 30000000, 15066255), ('20423', 6912, 30000000, 16861962)]
+OK   A3 all 132 rows result=2 (adoption-pending scratch; no verdict consumed)
+OK   A4 nodes~legal pooled r2 0.015 (n=132): node cost NOT predictable from legal count
+# A5 projection (from kit-build-time lane logs, ~10:50Z snapshot):
+#   20417: 50 rows START->third-pair median 122s, last-20 median 128s; 8 rows remaining -> ~17 min
+#   20423: 23 rows median 144s, last-20 median 160s; 35 rows remaining -> ~93 min (2 escalations so far)
+NODERATIO1115Z_OK=5 BAD=0
