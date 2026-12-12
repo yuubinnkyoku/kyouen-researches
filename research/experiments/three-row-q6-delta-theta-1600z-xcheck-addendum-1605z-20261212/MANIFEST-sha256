@@ -1,0 +1,19 @@
+# MANIFEST-sha256 — three-row-q6-delta-theta-1600z-xcheck-addendum-1605z-20261212
+# 2026-12-12 1605Z 長期レーン（1600zキットの第三者検証・新規軸のみの補遺）
+# 参照する出版キット: research/experiments/three-row-q6-delta-theta-1600z-20261212/
+# 包括第三者検証（重複軸）: research/experiments/three-row-q6-delta-theta-1600z-thirdparty-xcheck-1615z-20261212/
+
+18f2392ab738c1055e2f2e984f94aadba94745ffc3ab4df33307cda19c5a1180  input/f3xm_q6_m5_100_published.json
+5e264e54213dd4663557ec90d17b7322c1bcd17b71949317d8413ce68396dd87  README.md
+7f0733948b8d0eea031e3adf35d0cb442ad0fe149c1fd819d34c661c15fe9d01  scripts/indep_q6_geom.js
+18f215b54d4fb75e8dd17fb4ff660b7c018ddecf40d4bd5a3e99d7802331cad3  scripts/spot_check_atoms.py
+8f9977358b60663a4eaa233364fc7e079d4ce2bb689a1dd2e0ce776217746d27  output/indep_q6_geom.json
+37fb5ba6cedd5af9b9be4ae33ac2388fdb4fbc1e3b2f6b420878cf82d83376d2  output/x2_published_script_rerun.txt
+19db9d8bf24c05298cd33ed32eaf05fc2f572f67ec0c8a80093e18fcf8c63e4e  output/spot_check_atoms.txt
+
+# input/f3xm_q6_m5_100_published.json は出版キット1600zのinput/と同一実体
+# （さらにK1667出版実体 three-row-q6-f-table-20261204/output/f3xm_q6_m5_100.json
+#  と byte-exact・sha256 18f2392a…で一致）。
+# 再現: node scripts/indep_q6_geom.js（~6秒）→ output/indep_q6_geom.json
+#       python3 scripts/spot_check_atoms.py（~2秒）→ output/spot_check_atoms.txt
+# 判定: INDEP_Q6_GEOM OK=407 BAD=0・SPOT_CHECK ok=56 bad=0（2回実行で同一）。
