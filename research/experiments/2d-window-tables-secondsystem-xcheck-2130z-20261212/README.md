@@ -37,11 +37,16 @@
    （swfaces64 残り196 + swfaces67 312 + swfaces68 3 + swfaces69 3）を
    GitHub connector で取得し、**git blob SHA 514/514 byte-exact**
    （repo dir listing の SHA との全件一致・0 mismatch）。
+   **Addendum（同セッション後半）**: 出版swfaces64 138ファイルも取得し
+   **swfaces64 全334ファイルの blob SHA が 334/334 byte-exact**
+   （X1 合計 652/652）。
 6. **X-PROV（provenance・第3系統）**: 514ファイルすべてが
    「出版表 argmax の窓による S_a の切り出し」（出版生成論理の独立再実装
    `scripts/regen_provenance_2130z.js`）と **byte-identical（514/514）**。
-   出版138ファイル（swfaces64 の既検証分・未取得）は verdict レベルで
-   再生成主張と一致（a,b,T・forbiddenQuads=0・138/138）。
+   **Addendum（同セッション後半）**: 出版swfaces64 138ファイルも取得して
+   byte 比較を完走 → **652/652 byte-identical（sw64 334/334・sw67 312/312・
+   sw68 3/3・sw69 3/3・mismatch 0・下記「Addendum」）**。
+   verdict レベル一致（138/138）は byte 完走で置き換え済み。
 7. **X-PY2（第二系統・Python完全整数の完走）**: 出版独立述語
    `verify_witness.py`（1830zキット版・sha256 9c1346e3…・ピン一致）で
    窓証人の第二系統検証を完走:
@@ -75,8 +80,24 @@
   新しい下限・新しい面・UNSAT は一切ない。11×11 空盤は UNKNOWN のまま。
 - 「両系統完走」は検証系統の冗長性の話であり、証人の数学的内容
   （構成的存在主張）は出版時点から不変。
-- swfaces64 の出版138ファイルは blob 取得をしていない（既に出版検証済み）。
-  本キットの byte 比較は取得した514ファイルについて全件・
-  138ファイルは verdict レベル（上記6）。
+- swfaces64 の出版138ファイルは当初 blob 取得をしていなかったが、
+  同セッション後半の Addendum で取得し blob SHA・provenance byte 比較を
+  完走（334/334・下記「Addendum」）。
 - check.py/build.py は未実行（repo checkout なし・慣例開示）。
   パソコン到達不可（scheduled task 実行）。
+
+## Addendum（同セッション後半・X1/X-PROV の完走化）
+
+- 次回候補③（1830zキット出版138ファイルのblob取得で provenance byte比較を
+  完走化）を実施。出版 swfaces64 138ファイル（本キット出版時点で未取得・
+  verdict レベル一致のみ）を GitHub connector で取得。
+- **X1 拡張**: swfaces64 全334ファイル（既検証196 + 出版138）の git blob SHA
+  が repo dir listing と **334/334 byte-exact**（X1 全体では 652/652）。
+- **X-PROV 完走**: `scripts/regen_provenance_2130z.js` 再実行で
+  **sw64 334/334 byte-identical**（mismatch 0・notFetched 0）。
+  X-PROV 全体は **652/652 byte-identical**（sw64 334 + sw67 312 + sw68 3 +
+  sw69 3）となり、verdict レベルの例外消滅。
+- 取得の際の環境事実: run_typescript の60秒予算超過で kill された
+  プログラムの書き込みは一部喪失する（48件中12件のみ残存を観測）→
+  18-40件/プログラムの小チャンクで再取得し全件回収・blob SHA で欠落なしを
+  機械確認。

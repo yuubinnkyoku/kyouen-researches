@@ -48,7 +48,18 @@
 - **X-PROV（provenance・第3系統）**: 514ファイルすべてが「出版表 argmax窓に
   よる S_a 切り出し」の独立再実装（`scripts/regen_provenance_2130z.js`）と
   **byte-identical 514/514**。出版138ファイル（未取得）は verdict レベル
-  一致（138/138）。
+  一致（138/138）→ 後半のAddendumでbyte完走化（下記）。
+
+### Addendum（同セッション後半・次回候補③を閉鎖）
+
+- 出版 swfaces64 138ファイル（1830zキット・当初 verdict レベル一致のみ）
+  を GitHub connector で取得し、**X1 拡張: swfaces64 全334ファイルの
+  git blob SHA 334/334 byte-exact**（X1 合計 652/652）。
+- **X-PROV 完走**: `regen_provenance_2130z.js` 再実行で **sw64 334/334
+  byte-identical**（mismatch 0・notFetched 0）。X-PROV 全体は
+  **652/652 byte-identical**（sw64 334 + sw67 312 + sw68 3 + sw69 3）で
+  verdict レベルの例外消滅。キット README・provenance_2130z.json・
+  MANIFEST-sha256 を更新して出版。
 
 これにより S₆₄ 334面・S₆₇ 312面・S₆₈ 3面・S₆₉ 3面の窓証人が両系統
 （float64 JS・出版済み + Python完全整数・本セッション）完走となった。
@@ -62,6 +73,9 @@ S₆₅/S₆₆ 21面は出版時に両系統済み（変更なし）。
 - GitHub connector get_file_contents は直列で~2.6秒/件 → **並列度4の
   Promise.allSettledチャンクで36件/27秒・失敗0**（並列度40はレート制限で
   失敗・実測）。514ファイル取得は並列4で完走。
+- **run_typescript の60秒予算超過で kill されたプログラムの書き込みは
+  一部喪失する**（48件書き込みのうち12件のみ残存を観測・実測）→
+  18-40件/プログラムの小チャンク+取得後の blob SHA 全件照合で対処。
 - git blob SHA は sha1("blob <len>\0"+content) を node crypto で計算
   （`scripts/transport_check.js`）。
 
@@ -82,5 +96,6 @@ S₆₅/S₆₆ 21面は出版時に両系統済み（変更なし）。
 2. 2121z boxfaces_70to73（cap(37,69)≥77 等）の全ソース監査は
    「S₇₃窓表セッションで実施予定」とK2214未解決①に記載 → **S₇₃窓表の
    独立再計算+監査**が価値高い。
-3. 1830zキットの出版138ファイル分もblob取得すれば provenance byte比較を
-   完走化できる（現状はverdictレベル）。
+3. ~~1830zキットの出版138ファイル分もblob取得すれば provenance byte比較を
+   完走化できる（現状はverdictレベル）~~ → **同セッション後半のAddendumで
+   完了**（652/652 byte-identical・上記）。

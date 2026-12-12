@@ -102,7 +102,7 @@ artifacts:
   note: 全6表再計算結果（X-TAB 0ミスマッチ・X-ARG 全エントリ達成・W1/W2/W5/W6/W7 の機械判定同梱）
 - path: research/experiments/2d-window-tables-secondsystem-xcheck-2130z-20261212/output/provenance_2130z.json
   role: verification
-  note: X-PROV: 514窓証人ファイルが出版表 argmax 窓による S_a 切り出しの独立再実装と byte-identical 514/514（X1 git blob SHA 輸送検証 514/514 同梱）
+  note: X-PROV: 全652窓証人ファイル（sw64 334・sw67 312・sw68 3・sw69 3）が出版表 argmax 窓による S_a 切り出しの独立再実装と byte-identical 652/652（X1 git blob SHA 輸送検証 652/652 同梱・同セッション後半のAddendumで完走化）
 - path: research/experiments/2d-window-tables-secondsystem-xcheck-2130z-20261212/output/verify_swfaces64_completed.txt
   role: verifier
   note: 第二系統完走トランスクリプト sw64 334/334 WITNESS-OK（出版138行+本レーン196行・INVALID 0）
@@ -409,10 +409,14 @@ S₆₅/S₆₆ のスライディングウィンドウ制限（sw65_table 2145�
   W5 単調性 0違反。W6 主張（312+3+3面の newLower）全件一致。
 - **X1 輸送**: GitHub connector で取得した 514ファイル
   （swfaces64 残り196 + swfaces67 312 + swfaces68 3 + swfaces69 3）の
-  **git blob SHA 514/514 byte-exact**。
+  **git blob SHA 514/514 byte-exact**。同セッション後半に出版 swfaces64
+  138ファイルも取得し **swfaces64 全334ファイル 334/334 byte-exact**
+  （X1 合計 652/652）。
 - **X-PROV provenance**: 514ファイルすべてが「出版表 argmax 窓による
   S_a 切り出し」の独立再実装と **byte-identical 514/514**。
-  出版138ファイル（未取得）は verdict レベル一致（138/138）。
+  同セッション後半に出版138ファイルも取得して byte 比較を完走 →
+  **652/652 byte-identical**（sw64 334/334・sw67 312/312・sw68 3/3・
+  sw69 3/3・mismatch 0・verdict レベルの例外消滅）。
 - **X-PY2 第二系統完走**（Python 完全整数・出版 verify_witness.py
   sha256 9c1346e3… 出版ピン）: **sw64 334/334**（出版138行 + 本レーン
   196行・INVALID 0）・**sw67 312/312**・**sw68 3/3**・**sw69 3/3**、
