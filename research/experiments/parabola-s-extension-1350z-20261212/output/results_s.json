@@ -284,6 +284,38 @@
      "witness_verified": true
     }
    }
+  },
+  "n30": {
+   "n": 30,
+   "points": 61,
+   "s": 9,
+   "s_exact": true,
+   "searches": {
+    "8": {
+     "complete_nonexistence": true,
+     "exhausted": true,
+     "found": false,
+     "nodes": 785597537,
+     "pigeonhole_feasible": true
+    },
+    "9": {
+     "exhausted": true,
+     "found": true,
+     "nodes": 106302264,
+     "witness_t": [
+      -30,
+      -29,
+      -3,
+      0,
+      2,
+      3,
+      4,
+      11,
+      20
+     ],
+     "witness_verified": true
+    }
+   }
   }
  },
  "pigeonhole_lemma": {
