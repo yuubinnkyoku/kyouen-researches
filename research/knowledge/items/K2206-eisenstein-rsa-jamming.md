@@ -27,6 +27,9 @@ artifacts:
 - path: research/experiments/rsa-observed-k2205-k2206-thirdparty-xcheck-1650z-20261212/README.md
   role: verification
   note: "第三者検証キット（1400zレーン・出版セッションと独立）。X1入力pin 5/5 byte-exact・X2再実行が出版outputとsha256一致・X3独立禁止四点カウンタ5/5一致・XCHECK_RSA OK=5 BAD=0"
+- path: research/experiments/rsa-observed-k2205-k2206-crossratio-xcheck-1700z-20261212/README.md
+  role: verification
+  note: "第二第三者検証キット（1650zレーン・1400zレーンとも独立）。Q(√3)交叉比幾何（第5実装）で禁止quad集合がn=4..8で完全一致・RSA全10,700試行がfrom-scratch独立過程と要素完全一致・全軸PASS"
 scope: "標本に基づく観測（status: observed）。菱形パッチ n=4..8、試行数 1200〜3000。n=7,8 の最大観測値（13, 16）は RSA 実行で得られた安全集合の大きさであり、K₇・K₈ の下界としてのみ主張する（K2181 の確定範囲は n≤6）。平均の標準誤差は約0.02程度。"
 evidence: "平均 J：n=4→6.60 (sd 0.52, K=7, s=5)、n=5→8.05 (0.66, K=10, s=5)、n=6→9.38 (0.76, K=12, s=6)、n=7→10.72 (0.81)、n=8→12.38 (0.91)。平均/n は 1.65, 1.61, 1.56, 1.53, 1.55 と横ばい。最小観測値は s_n と一致する盤がある（n=4 で5=s₄、n=6 で7>s₆=6）。最大観測値は n=4,5,6 で K_n に漸近し（7,10,12）、n=7 で13、n=8 で16に達したため K₇≥13、K₈≥16 の下界が得られる。各盤2試行について禁止四点リストによる安全・極大を直接検証済み。"
 ---
@@ -74,3 +77,18 @@ K2181 の菱形パッチ `[0,n)²`（三角格子）にランダム逐次吸着�
 
 status は observed のまま（本検証は決定性・byte-exact再現性・基盤述語の独立確認であり、
 定理化ではない）。
+
+### 3b. 第二第三者検証（2026-12-12 1700z xcheck・交叉比・軌跡検証）
+
+1650z長期レーン（1400zレーン・出版セッションとも独立）による第二キット
+`research/experiments/rsa-observed-k2205-k2206-crossratio-xcheck-1700z-20261212/`:
+
+- **幾何（第5実装）**: Q(√3) 正確交叉比による共円・共線判定で、禁止 quad
+  **集合**が published primary（整数行列式）と n=4..8 で完全一致
+  （142/642/2250/6317/14066）。n≤6 は kit independent（外心法）とも完全一致。
+- **軌跡検証**: 独立 quad リストによる from-scratch 過程（ビットマスク非依存）
+  と同一 rng チェーンで全5盤 10,700 試行が**要素完全一致**
+  （first_divergence=None）。published 要約統計も全盤完全再現。
+  初回10試行/盤は独立述語で安全性・極大性も直接検証（published は2試行/盤）。
+- **決定性**: 再実行（seed 20261212）が出版 `rsa.json` と sha256 byte-exact。
+- 判定: **全軸 PASS・0 fails**。status は observed のまま。

@@ -27,6 +27,9 @@ artifacts:
 - path: research/experiments/rsa-observed-k2205-k2206-thirdparty-xcheck-1650z-20261212/README.md
   role: verification
   note: "第三者検証キット（1400zレーン・出版セッションと独立）。X1入力pin 5/5 byte-exact・X2再実行が出版outputとsha256一致・X3 test_geom 2 tests PASS・XCHECK_RSA OK=5 BAD=0"
+- path: research/experiments/rsa-observed-k2205-k2206-crossratio-xcheck-1700z-20261212/README.md
+  role: verification
+  note: "第二第三者検証キット（1650zレーン・1400zレーンとも独立）。Q(√3)交叉比幾何（第5実装）でsum==0⇔共円をn=8..20全列挙・RSA全13,000試行がfrom-scratch独立過程と要素完全一致・全軸PASS"
 scope: "標本に基づく観測（status: observed）。n=8,12 は各3000試行、16,20 は2000、30,40 は1500試行。平均の標準誤差は約 sd/√N ≈ 0.02〜0.12。指数約0.55 は両対数回帰の目安であり、漸近形 J ~ c·n^α の主張ではない（α の値は有限範囲のフィット）。各盤2試行について直接判定による極大性を検証済み。"
 evidence: "平均 J：n=8→7.70 (sd 0.96)、12→9.56 (1.54)、16→11.14 (2.03)、20→12.76 (2.66)、30→15.76 (3.69)、40→18.54 (4.80)。J/√n は 2.72, 2.76, 2.79, 2.85, 2.88, 2.93 と緩やかに上昇し、両対数傾きは約0.55。最小観測値は s(n) と同水準（n=40 で12、s(40) は未確定だが9以上）まで下がり、最大観測値は K=n+2 に漸近する（n=40 で41、K=42）。正方盤（K2179、sd≈1 一定）とは異なり、ばらつきが平均とともに広がる。"
 ---
@@ -84,3 +87,20 @@ evidence: "平均 J：n=8→7.70 (sd 0.96)、12→9.56 (1.54)、16→11.14 (2.03
 
 status は observed のまま（本検証は決定性・byte-exact再現性・基盤述語の独立確認であり、
 定理化ではない）。
+
+### 4b. 第二第三者検証（2026-12-12 1700z xcheck・交叉比・軌跡検証）
+
+1650z長期レーン（1400zレーン・出版セッションとも独立）による第二キット
+`research/experiments/rsa-observed-k2205-k2206-crossratio-xcheck-1700z-20261212/`:
+
+- **幾何（第5実装）**: Q(√3) 正確交叉比（4点が一般円上 ⇔ CR が実数 ⇔
+  Im(P·conj(Q))=0）による共円判定。sum==0 ⇔ 共円 が n=8,12,16,20 は
+  **全列挙**（104/362/870/1714 quads）、n=30,40 は各20000サンプルで 0 mismatch。
+- **軌跡検証**: RSA 過程そのもの（増分 blocked 集合ロジック）を、各ステップ
+  全三重組を再列挙する from-scratch 独立過程と、同一 rng チェーンで
+  **試行単位の要素比較**。全6盤 13,000 試行が要素完全一致
+  （first_divergence=None）。published 要約統計（float 含む）も全盤完全再現。
+- **決定性**: 再実行（seed 20261212）が出版 `rsa.json` と sha256 byte-exact。
+- 判定: **全軸 PASS・0 fails**。所見: J/√n の n=16 は正確な平均 11.137 からは
+  2.78（本文表記 2.79 は表示値からの丸め、cosmetic）。
+- status は observed のまま。
