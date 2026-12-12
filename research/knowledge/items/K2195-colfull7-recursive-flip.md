@@ -114,6 +114,33 @@ kit `2d-colfull7-7x13-sym7-spd840-1555z-20261212`（単回実行・timeoutなし
 - 較正再現: (3,6)@9 sym7 43n・(5,11)@15 sym7 109,014n・SPD=400
   （出版値と完全一致）。
 
+## Amend 2（2026-12-12 1740z・長期レーン第三者検証・XCHECK_SPD840 OK）
+
+xcheckキット `2d-colfull7-7x13-sym7-spd840-1555z-thirdparty-xcheck-1740z-20261212`
+（fetch-back byte-exact）が上記1555z Amendの全主張を検証:
+
+- **X1 pin 13/13**: エンジン3本はspd840キットMANIFESTと一致し
+  **1250z recursive-flipキットとも同一pin（クロスキット3/3）**。
+  K2163 colfull6 (7,13)@21 sym出版run・colfull6エンジン・1250z battery
+  (5,9)@15 sym7 runも取得・pin検証済み。
+- **X3 主計算再実行**: (7,13)@21 sym7を独立に完走（603,260 ms・出版の
+  1,038,792 msと別コンテナ負荷状態）し**全19フィールドが出版値と一致
+  （X3-RERUN-OK）**——出版が単回実行開示だった決定性の第三者確認。
+- **X4-LEMMA-OK**: SPD予測式の3点が第三者runで厳密再現——
+  b=9: 4×(84−4)/2=**160**（(5,9)@15 sym7 probe 5,317n・1250z battery1
+  出版runともms以外完全一致）・b=11: **400**（較正rerun）・
+  b=13: **840**（X3 rerun）。削減率 −1.3976%（主張 −1.40%）・
+  symPruned=140不変・quadsPat31=0。
+- **クロスエンジン整合（新規観測）**: colfull6 sym（K2163出版run）と
+  colfull7 sym7（X3 rerun）で**盤面レベルカウンタ（nCol・nCirc・
+  quadsKept・drop4・drop22・quadsPat31・maskWords）が完全一致**。
+  差異は探索順依存カウンタ（nodes/checks/sumPruned/symPrunedDeep/ms）
+  のみ。加えてcolfull6 (5,11)@15 sym再実行が出版較正と完全一致。
+- **X5 sym回帰**: (3,6)@9 sym==sym7完全一致・(5,11)@15 sym=111,396n
+  （colfull7・colfull6両方）。(3,6)@9 rerun（sym7・sym）は
+  **1250z battery2出版runとsha256完全一致（ms含む）**——異コンテナ
+  での全バイト決定性。
+
 ## エピステミック状態
 
 - Lemma C・Lemma D・verdict 保存: 全称・紙証明。
