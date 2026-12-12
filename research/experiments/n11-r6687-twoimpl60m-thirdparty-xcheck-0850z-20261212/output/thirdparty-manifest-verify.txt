@@ -1,0 +1,41 @@
+=== thirdparty MANIFEST-sha256 verification of n11-r6687-twoimpl60m-battery-0830z-20261212 ===
+=== kit reconstructed from repo (get_file_contents) + mount originals (engines/claim) ===
+OK   README.md
+OK   claim/_claim-r6687-twoimpl60m-20261212.md
+OK   input/k18.input.csv
+OK   input/r6687.input.csv
+OK   output/battery60m_r6687.log
+OK   output/k18cal.gate.ok
+OK   output/k18cal.pp1.err
+OK   output/k18cal.pp1.out
+OK   output/k18cal.pp2.err
+OK   output/k18cal.pp2.out
+OK   output/k18cal.third.err
+OK   output/k18cal.third.txt
+OK   output/r6687.30000000.repro.err
+OK   output/r6687.30000000.repro.out
+OK   output/r6687.30m-repro.ok
+OK   output/r6687.60000000.pp1.err
+OK   output/r6687.60000000.pp1.out
+OK   output/r6687.60000000.pp2.err
+OK   output/r6687.60000000.pp2.out
+OK   output/r6687.60000000.pp3.err
+OK   output/r6687.60000000.pp3.out
+OK   output/r6687.60000000.pp4.err
+OK   output/r6687.60000000.pp4.out
+OK   output/r6687.60m.done
+OK   output/r6687.third.A.60000000
+OK   output/r6687.third.A.60000000.err
+OK   output/r6687.third.B.60000000
+OK   output/r6687.third.B.60000000.err
+OK   output/r6687.third.done
+OK   output/verify-run1.txt
+OK   output/verify-run2.txt
+OK   scripts/battery60m_r6687.sh
+OK   scripts/jsreplay.js
+OK   scripts/verify_battery_0810z.py
+OK   third/third_impl.js
+THIRDPARTY_MANIFEST_OK=35 THIRDPARTY_MANIFEST_BAD=0
+note: scripts/battery60m_r6687.sh sourced from the knowledge-mount original
+  (byte-exact, sha256 c3665a92...); one transcription variant was detected and
+  discarded during reconstruction (line 119 spacing), then re-verified.
