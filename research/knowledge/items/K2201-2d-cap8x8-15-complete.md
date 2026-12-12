@@ -34,6 +34,9 @@ artifacts:
 - path: research/experiments/2d-a8-row-1415z-thirdparty-xcheck-1528z-20261212/README.md
   role: proof
   note: 第三者検証キット（1528z 長期レーン）。X1-X4・X6-X8 all PASS・X5（(8,8)@16 再実行）は次回候補
+- path: research/experiments/2d-a8-row-1415z-20261212-thirdparty-xcheck-1530z-20261212/README.md
+  role: proof
+  note: 第二第三者検証キット（1530z 長期レーン・fetch-back 18/18 blob-exact）。Bareiss 第4述語族で証人4件・較正2回再実行で cap(7,7)=14 独立再導出・XCHECK_A8_OK=11 BAD=0
 scope: >-
   曲線4点ゲーム（q=4）の2D格子容量。cap(8,8)=15 は完全列挙
   （UNSAT 完走 + 既存 SAT 証人 + 下方遺伝）。11×11 空盤の
@@ -104,6 +107,32 @@ scope: >-
     ちょうど一致（全て ΣC(k,2) ≤ 13）。
   - X5（(8,8)@16 UNSAT 25.9M nodes の再実行）は未実施・次回候補。
 
+## 第三者検証第二キット（1530z 長期レーン追記）
+
+- 別の独立セッション（長期レーン 1530z）が第二キット
+  `2d-a8-row-1415z-20261212-thirdparty-xcheck-1530z-20261212` を出版
+  （fetch-back 18/18 git blob SHA byte-exact・コミット 9f5ab1c8+4011ad34）:
+  - X1 輸送ピン 11/11（依存ファイル全件を main から取得し出版
+    MANIFEST-sha256 と一致・pub_* として byte-exact 同梱）。
+  - X2 較正再実行2回: (7,7)@14 SAT 28,074n・(7,7)@15 UNSAT 686,004n が
+    いずれも nodes/sumPruned/checks・witness まで完全一致（壁時間のみ相違）。
+    **cap(7,7)=14 を出版セッションと独立に再導出**・コンテナをまたぐ
+    エンジン決定性を二重確認。
+  - X3 証人4件（(7,7)@14 較正・ext88・k2_8x8_15・(8,9)@17）を
+    **Bareiss 分数フリー消去（第4述語族**・Ptolemy・余因子展開 det・
+    1528z の Fraction 外接円のいずれともコード共有ゼロ）で WITNESS-OK・
+    キット自身の verify_witness.py 再実行でも OK。
+  - X4 補題Sプロファイル8種の独立列挙が README 記載とちょうど一致
+    （ソート済み多重集合比較・1528z X8 と同じ正規化）。
+  - X6 README vs 出力 JSON 4行 + 対角線列 1,3,5,7,9,11,14,15 整合。
+  - 判定: XCHECK_A8_OK=11 BAD=0。
+  - 重い2探索（(8,8)@16 UNSAT 25.9M nodes・(8,9)@17 SAT）は
+    並走 colfull6 長時間ジョブ保護のため再実行せず開示。
+    ((8,9)@17 SAT 側は 1528z X6 が再実行済み。)
+- これで cap(8,8)=15 は「証人2件（≥15・計4述語族で検証）+ 出版単回
+  UNSAT@16（<16）」の構成。UNSAT 側の独立再実行（X5）が両キット共通の
+  最重要未実施検証軸。
+
 ## エピステミック状態
 
 - cap(8,8)=15: 完全列挙（UNSAT 完走 + SAT 証人 + 下方遺伝）。
@@ -119,5 +148,5 @@ scope: >-
 2. cap(9,9) ∈ [16,20]: (9,9)@17 colprof5 が次の一歩（UNSAT なら
    a+7 予想の a=9 が =16 でタイト確認）。
 3. (8,8)@16 の再実行（決定性二重確認）——第三者検証 X5 として
-   未実施・次回候補。
+   未実施・次回候補（1528z・1530z 両キットが明示的に先送り）。
 4. 対角線連鎖 cap(a,a) ≥ a+7 の帰納構成の紙証明（K2160 未解決③）。
