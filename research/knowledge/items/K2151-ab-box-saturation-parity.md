@@ -130,3 +130,26 @@ m_sat(a,b) = ceil((3ab+3)/2)（ab ≢ 3 mod 4）/ (3ab+5)/2（ab ≡ 3 mod 4）�
 - 探索の失敗・タイムアウトは主張に使わない（search_log.json で非証拠と明示）。
 - **11×11 空盤は UNKNOWN のまま**。verdicts 不消費。WIN/LOSS 裁定は chain owner 専限。
 - check.py/build.py 未実行（repo checkout なし・scheduled task 実行でパソコン到達不可）。
+
+## エンジン増補（2026-12-12・ab-search-engine-fix-20261212 キット）
+
+本項目の探索器 `absearch.js` に健全性バグ2件が発見され、修正版
+`absearch2.js`/`absearch3.js`（R-enum 高速化）として出版された
+（`research/experiments/ab-search-engine-fix-20261212/`）。
+
+1. **pairs 配列の再帰跨ぎ破壊**: hot-quad ペアマスク配列がモジュールレベル変数で、
+   子再帰後に親のオプションループが別深さのリストで検査を続ける。
+   腐敗計装で (3,3)@15 の 12.4% trials が stale 検査と実測。偽受理・偽拒絶の
+   両方向の危険。修正は dfs ローカル変数化。
+2. **tripleToOpt のシャッフル前構築**: seed>0 モードで lastColumnOptions が
+   無効索引を返し LAST 列候補が壊れる（seed モードの完全性欠落）。
+   修正はシャッフル後に索引を構築。
+
+**本項目の出版済み結論はすべて不変**（下限=紙証明、上限=証人の独立全文検査、
+探索器の挙動に依存しない）。影響は本キット README の較正数値のみ:
+(2,2)@7 raw 完走 UNSAT 463 nodes（原典と同値・このインスタンスでは腐敗は
+ノード数中立）、(3,3)@15 修正版 376,869 nodes。
+新規の前方刈り: budget exit（K2150 定理A1・0ノード）・column-parity 構造検査
+（本項目定理1機構の前方化・(3,5)@24 が 0ノード UNSAT）・sum-coverage 完成刈り
+（葉+LAST−1 lookahead）。(2,7)@23 の 23 側の hunt は修正済みエンジンで
+継続中（未発見・タイムアウトは証拠として使わない）。
