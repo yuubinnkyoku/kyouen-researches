@@ -1,0 +1,23 @@
+X0 transport integrity (git blob SHA, local vs GitHub main):
+  parabola-zerosum-20261212/geom.py       54fb503ab86c45311e461308f9dea1827d698291  MATCH
+  parabola-zerosum-20261212/rsa_parabola.py 112f38fec6506527cbaa18b49002624f4cbc1284  MATCH
+  eisenstein-rsa-20261212/rsa_eis.py      f6f9c55aac1d6462494ce6f8ab0ae30ce8f7154b  MATCH
+  eisenstein-lattice-20261212/geom.py     fa0530a4fc0f35d7ac0bb44be9439a5b994c713b  MATCH
+
+X0b deterministic re-run byte-compare (seed 20261212):
+  parabola rsa_parabola.py re-run -> output/rsa.json
+    sha256 a6e2c66d72851315d8c13c4447cb1a1dc99fd301a7e5f2f7520f958ae5dd3088
+    == published pin (README of parabola-zerosum-20261212)  BYTE-IDENTICAL
+  eisenstein rsa_eis.py re-run -> output/rsa.json
+    sha256 1c9c89ae6714bdc7d48577a365fe52a90834799d8d09e791ce96a24fa46fe31c
+    == published pin (README of eisenstein-rsa-20261212)  BYTE-IDENTICAL
+
+X0c published JSON vs item/README claims (machine-checked):
+  K2205 parabola: mean 7.70/9.56/11.14/12.76/15.76/18.54, sd 0.96/1.54/2.03/2.66/3.69/4.80,
+    min n=40 = 12, max n=40 = 41 (K=n+2=42), trials 3000/3000/2000/2000/1500/1500: ALL MATCH
+    log-log slope of mean vs n = 0.547 (~0.55 claim OK); stderr 0.0175..0.1238 (~0.02-0.12 claim OK)
+    J/sqrt(n) exact: 2.7213 2.7586 2.7843 2.8528 2.8775 2.9319
+    (item table lists 2.79 for n=16; exact value is 2.7843 -> 2.78; cosmetic rounding-from-display artifact)
+  K2206 eisenstein: mean/n 1.65/1.61/1.56/1.53/1.55, sd<1 all boards, max 13 (n=7) / 16 (n=8)
+    -> K7>=13, K8>=16 lower bounds: ALL MATCH; forbidden counts 142/642/2250/6317/14066: ALL MATCH
+    min n=4 = 5 = s4, min n=6 = 7 > s6 = 6: MATCH; anchors K=7,10,12 / s=5,5,6 (n<=6) match K2181 title
