@@ -55,6 +55,9 @@ artifacts:
 - path: research/experiments/2d-diagonal-chain-ext-1555z-20261212/README.md
   role: proof
   note: 1555z 拡張キット（高速レーン）。対角連鎖 a=18..28 のタイトボックス（13×18..19×28）と44面の下限更新（埋め込み証人明示・独立述語 44/44 WITNESS-OK・baseline は出版83面表または extras 素朴埋め込みで機械照合）
+- path: research/experiments/2d-diagonal-chain-ext-1555z-thirdparty-xcheck-1605z-20261212/README.md
+  role: proof
+  note: 1555z拡張キットの第三者検証（1605z 長期レーン）。X1 pin 24/24・X2 較正+11ステップ再実行全フィールド一致（決定性確認）・X3 独立Fraction述語で11証人WITNESS-OK・X4 bbox 11/11+44面problems=0（出典検証含む）+baseline 21/21・X5 連鎖連続性10/10。XCHECK_CHAIN_EXT OK=5 BAD=0
 scope: >-
   曲線4点ゲーム（q=4）の2D格子容量 cap(a,b) の構成的下限。すべての
   下限は明示証人による存在証明（独立行列式述語 det[[x²+y²,x,y,1]] の
@@ -184,6 +187,23 @@ scope: >-
 - ストリップ則の拡張: **cap(15,b) ≥ b+7 for b=18..22**・**cap(19,b) ≥ b+7
   for b=24..28**（b=25 は 33 = b+8 overfill）。幅の増加階梯は 9→11→13→15→19
   （a=19..22 が幅15・a=23..28 が幅19 をカバー）。
+
+## 第三者検証（1605z 長期レーン追記 — 1555z拡張キットのxcheck）
+
+- 独立セッション（長期レーン 1605z）が1555z拡張キットの第三者検証キット
+  `2d-diagonal-chain-ext-1555z-thirdparty-xcheck-1605z-20261212` を出版
+  （fetch-back 5/5 blob-exact・commit 843ddca0）:
+  - **X1** 輸送pin 24/24・**X2** 較正（a=16→17）+連鎖11ステップの再実行が
+    出版出力と全フィールドで完全一致（決定性の第三者確認）。
+  - **X3** 独立第3述語（Fraction外接円・出版Ptolemy/行列式両述語とコード
+    共有ゼロ）で連鎖証人11個すべて WITNESS-OK。
+  - **X4** タイトボックス表 11/11 再計算一致（a=26 の 19×25 overfill 含む）・
+    44面すべて: 埋め込み証人有効（X3と同じFraction述語）・len==newLower・
+    厳密改善・**出典がclaimed連鎖証人のdihedral×平行移動像と点単位一致**・
+    baseline は出版83面表と 21/21 一致（表外23面は文書化済み素朴埋め込み）。
+  - **X5** 連鎖連続性: 各証人−1点が直前証人のdihedral×平行移動像と一致
+    （10/10・全ステップがphase1 "+1点"構造）。
+  - **XCHECK_CHAIN_EXT OK=5 BAD=0・欠陥ゼロ**。全称化（∀a）は引き続き未証明。
 
 ## 未解決（次回候補）
 
