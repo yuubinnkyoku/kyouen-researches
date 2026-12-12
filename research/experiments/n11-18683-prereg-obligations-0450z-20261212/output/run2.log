@@ -1,0 +1,27 @@
+# verify_18683_obligations.py -- pre-launch partner-side verification
+OK   obligations table 7/7 rows loaded
+OK   obligation kinds 3 backward + 4 forward
+OK   S1 gather blob sha256 5fb3225543abcbea
+OK   S1 gather has 24 files
+OK   S1 gather file-name set exact (3 rows x 8 files)
+OK   S1 all 24 per-file sha256 match pins (byte-exact vs staged primary raws)
+OK   OB1(r6675==r1964) gate done 2 4808485 15000000 == expectation
+OK   OB1(r6675==r1964) gate battery 4/4 node-exact, budget 15000000, key 1153203529339375616:32, legal 94 == both worklist rows
+OK   OB1(r6675==r1964) third A/B pair-identical nodes 5578960 == third.done, expectation 2 5578960 15000000 pair-identical
+OK   OB2(r6677==r860) gate done 1 5041501 15000000 == expectation
+OK   OB2(r6677==r860) gate battery 4/4 node-exact, budget 15000000, key 1152922054362664960:288, legal 88 == both worklist rows
+OK   OB2(r6677==r860) third A/B pair-identical nodes 5829819 == third.done, expectation 1 5829819 15000000 pair-identical
+OK   OB3(r6706==r888) gate done 2 4569398 15000000 == expectation
+OK   OB3(r6706==r888) gate battery 4/4 node-exact, budget 15000000, key 1152922123082141696:32, legal 90 == both worklist rows
+OK   OB3(r6706==r888) third A/B pair-identical nodes 5261541 == third.done, expectation 2 5261541 15000000 pair-identical
+OK   S3 worklist extract sha256 fd1eacc60e2b6ed0
+OK   S3 58/58 class rows serving_class 18683, rows 6666..6723 contiguous
+OK   S3 all 7 obligations: row key == partner key, partner class and legal consistent (58+7 rows)
+OK   S3 58 class rows carry 58 distinct keys (0 intra-class dups)
+OK   S4 4 forward obligations carry NO values (partners unmeasured at prereg; 19299/20418/20423/20417 block)
+OK   S5 census expectations: baseline == 0415z stage-4; full58 +58 raws/ledger-2/keys+55/closed 64+3(==3 backward obs); reduced56 +56/ledger 674/keys+55/closed 64+1; secured +1/+1
+OK   S6 OB2/OB3 values == staged 180th lane README pins (carried there since 2026-12-08, before this kit)
+OK   S6 staged lane probe-worklist.csv sha256 == pin 202992f5...
+OK   S6 staged lane facts file 58/58 == worklist extract keys+legals
+OK   S6 staged lane output/ is EMPTY (pre-launch state confirmed)
+FINAL18683OBLIG_OK=25 BAD=0 NOTES=0
