@@ -1,0 +1,277 @@
+{
+ "w1": [
+  {
+   "label": "w64",
+   "T": 71,
+   "dup": false,
+   "oob": 0,
+   "quads": 971635,
+   "badBigInt": 0,
+   "badF64": 0,
+   "tight": [
+    34,
+    64
+   ],
+   "C74": 971635,
+   "quadsScannedField": 971635,
+   "quadsScannedMatch": true,
+   "witnessVerifiedField": true
+  },
+  {
+   "label": "w65",
+   "T": 72,
+   "dup": false,
+   "oob": 0,
+   "quads": 1028790,
+   "badBigInt": 0,
+   "badF64": 0,
+   "tight": [
+    34,
+    65
+   ],
+   "C74": 1028790,
+   "quadsScannedField": 1028790,
+   "quadsScannedMatch": true,
+   "witnessVerifiedField": true
+  },
+  {
+   "label": "w66",
+   "T": 73,
+   "dup": false,
+   "oob": 0,
+   "quads": 1088430,
+   "badBigInt": 0,
+   "badF64": 0,
+   "tight": [
+    34,
+    66
+   ],
+   "C74": 1088430,
+   "quadsScannedField": 1088430,
+   "quadsScannedMatch": true,
+   "witnessVerifiedField": true
+  },
+  {
+   "label": "w67",
+   "T": 74,
+   "dup": false,
+   "oob": 0,
+   "quads": 1150626,
+   "badBigInt": 0,
+   "badF64": 0,
+   "tight": [
+    36,
+    66
+   ],
+   "C74": 1150626,
+   "quadsScannedField": 1150626,
+   "quadsScannedMatch": true,
+   "witnessVerifiedField": true
+  },
+  {
+   "label": "w68",
+   "T": 75,
+   "dup": false,
+   "oob": 0,
+   "quads": 1215450,
+   "badBigInt": 0,
+   "badF64": 0,
+   "tight": [
+    36,
+    68
+   ],
+   "C74": 1215450,
+   "quadsScannedField": 1215450,
+   "quadsScannedMatch": true,
+   "witnessVerifiedField": true
+  },
+  {
+   "label": "w69",
+   "T": 76,
+   "dup": false,
+   "oob": 0,
+   "quads": 1282975,
+   "badBigInt": 0,
+   "badF64": 0,
+   "tight": [
+    36,
+    69
+   ],
+   "C74": 1282975,
+   "quadsScannedField": 1282975,
+   "quadsScannedMatch": true,
+   "witnessVerifiedField": true
+  }
+ ],
+ "w2": {
+  "64->65": {
+   "subset": false,
+   "missing": 1,
+   "diff": 1
+  },
+  "65->66": {
+   "subset": false,
+   "missing": 1,
+   "diff": 1
+  },
+  "66->67": {
+   "subset": false,
+   "missing": 1,
+   "diff": 1
+  },
+  "67->68": {
+   "subset": false,
+   "missing": 1,
+   "diff": 1
+  },
+  "68->69": {
+   "subset": false,
+   "missing": 1,
+   "diff": 1
+  }
+ },
+ "w3": {
+  "64": {
+   "n": 2080,
+   "mism": 0,
+   "greater": 0,
+   "less": 0,
+   "diffs": []
+  },
+  "65": {
+   "n": 2145,
+   "mism": 0,
+   "greater": 0,
+   "less": 0,
+   "diffs": []
+  },
+  "66": {
+   "n": 2211,
+   "mism": 0,
+   "greater": 0,
+   "less": 0,
+   "diffs": []
+  },
+  "67": {
+   "n": 2278,
+   "mism": 0,
+   "greater": 0,
+   "less": 0,
+   "diffs": []
+  },
+  "68": {
+   "n": 2346,
+   "mism": 0,
+   "greater": 0,
+   "less": 0,
+   "diffs": []
+  },
+  "69": {
+   "n": 2415,
+   "mism": 0,
+   "greater": 0,
+   "less": 0,
+   "diffs": []
+  }
+ },
+ "w4": {
+  "64": {
+   "n": 2080,
+   "fail": 0,
+   "fails": []
+  },
+  "65": {
+   "n": 2145,
+   "fail": 0,
+   "fails": []
+  },
+  "66": {
+   "n": 2211,
+   "fail": 0,
+   "fails": []
+  },
+  "67": {
+   "n": 2278,
+   "fail": 0,
+   "fails": []
+  },
+  "68": {
+   "n": 2346,
+   "fail": 0,
+   "fails": []
+  },
+  "69": {
+   "n": 2415,
+   "fail": 0,
+   "fails": []
+  }
+ },
+ "w5": {
+  "my65>=my64": {
+   "n": 2080,
+   "viol": 0
+  },
+  "my66>=my65": {
+   "n": 2145,
+   "viol": 0
+  },
+  "my67>=my66": {
+   "n": 2211,
+   "viol": 0
+  },
+  "my68>=my67": {
+   "n": 2278,
+   "viol": 0
+  },
+  "my69>=my68": {
+   "n": 2346,
+   "viol": 0
+  }
+ },
+ "w6": {
+  "67": {
+   "n": 312,
+   "valMismatch": 0,
+   "notGreater": 0,
+   "bad": []
+  },
+  "68": {
+   "n": 3,
+   "valMismatch": 0,
+   "notGreater": 0,
+   "bad": []
+  },
+  "69": {
+   "n": 3,
+   "valMismatch": 0,
+   "notGreater": 0,
+   "bad": []
+  }
+ },
+ "w7": {
+  "64": {
+   "greater": 0,
+   "diffs": []
+  },
+  "65": {
+   "greater": 0,
+   "diffs": []
+  },
+  "66": {
+   "greater": 0,
+   "diffs": []
+  },
+  "67": {
+   "greater": 0,
+   "diffs": []
+  },
+  "68": {
+   "greater": 0,
+   "diffs": []
+  },
+  "69": {
+   "greater": 0,
+   "diffs": []
+  }
+ }
+}
