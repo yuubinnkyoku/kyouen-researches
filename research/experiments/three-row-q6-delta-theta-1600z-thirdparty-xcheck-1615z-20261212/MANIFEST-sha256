@@ -1,0 +1,18 @@
+# MANIFEST-sha256 — three-row-q6-delta-theta-1600z-thirdparty-xcheck-1615z-20261212
+# Third-party verification kit for K2204 (three-row q=6 deficiency theorem delta(m)=Theta(m^-4)).
+# sha256 of every file in this kit (this manifest excluded).
+# All pins verified 2026-12-12: local artifacts are byte-exact with the published files
+# (git blob SHA1 match for the parent experiment input/output; fetch-back diff for kit files).
+
+c7964a66fa6755924d84af9f9e6bd5161aa9b4dddc43c03c8df2a57d2765518d  README.md
+ecd434c9fb0650ab7152d59c6b09d955681c72ef40a192999313be2a127b691e  scripts/xcheck_q6_rerun.js
+9538994c5300eb72e414a1a0d6899f122b1aaf1b372f8abbb8615b67fabe6cfe  scripts/xcheck_q6_indep.js
+4dcb50b563e10d40498f06371235f5aa6617e3d32fa25968f057b64083df3eee  output/xcheck_rerun.json
+079bf9545f881bcfc6a562229a61f4865e0942134c10f1bcd2c42d6e761b4ff0  output/xcheck_indep.json
+
+# Parent experiment pins (verified by X1, git blob SHA1):
+#   input/f3xm_q6_m5_100_published.json  blob aebf2beb68c4df8a3ac22d17391003c22a2e374f
+#   output/output_q6_delta_theta.json     blob 936023d05f94f0a14792123dfaec9caf698c5d21
+# Transcript verdicts: output/xcheck_rerun.json = RERUN-OK (nDiffs 0),
+#                      output/xcheck_indep.json = INDEP-OK (setDiffs 0, nDiffs 0, idViolations 0,
+#                      partD diffs 0, ratDetDisagreements 0 for all m=5..12, 4157574 combos).
