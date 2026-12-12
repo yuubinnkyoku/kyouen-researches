@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K2188
   note: "a=3 行の上界（b=3,4,5 は本項の完全列挙・b=6 は K2166 パリティに依存）が K2188 で全 b 紙証明化され、行法則 a≤3 の全称化の根拠が「有限列挙+ストリップ定理」から「全紙」に昇格。"
+- type: related
+  target: K2214
+  note: "1915z 長期レーンの完全baseline再監査（K2214・2026-12-12）が本項の完結表（精確値+ストリップ定理）を baseline に組み込み、全出版証人族59族の窓制限を w<7 の全面で再評価した結果、改善0（行値がすべての窓を支配）——完結表の w<7 完全性の独立機械裏付け。"
 artifacts:
 - path: research/experiments/2d-smallrows-cap2-offdiag-20261212/README.md
   role: proof
@@ -37,6 +40,9 @@ artifacts:
 - path: research/experiments/2d-smallrows-cap2-offdiag-20261212/scripts/det_verify.py
   role: code
   note: 独立 Python 4×4 行列式検証器（全新規 witness の違反 0）
+- path: research/experiments/2d-window-restriction-complete-baseline-1915z-20261212/report_only.json
+  role: verification
+  note: 1915z 完全baseline再監査の w<7 再評価（改善0・本項完結表の機械裏付け）
 scope: >-
   曲線4点ゲーム（q=4）2D格子 a×b 盤の容量 cap(a,b)。新規3面
   (3,5),(3,6),(4,7) は完全列挙（SAT witness + UNSAT 完走・2回実行
@@ -89,6 +95,20 @@ a=6:    3  6  8  9 10 11 13 13 14 15 16 17 18 18
 v3 キット（K2156 前身）が反証した一般則 cap(a,b)=min(a+b−1,3a) の
 正確な成立範囲が min(a,b) ≤ 3 と確定した（(4,5)=9 上側・(6,7)=13 上側
 ・(5,11)=14 下側の3反例はいずれも min(a,b) ≥ 4 の盤面）。
+
+## 第三者機械裏付け（1915z 長期レーン追記・2026-12-12）
+
+完全baseline再監査（K2214・キット
+`research/experiments/2d-window-restriction-complete-baseline-1915z-20261212/`）
+が本項の完結表（有限精確値 b=1..14 + ストリップ定理
+(a,position(a),3a) の6源）を baseline に組み込み、全出版証人族
+59族（base 6・chain 10..28・extras 15..40・fw1520）の
+w<7 全面（w=1..6, b=w..64）で窓最大値と比較した結果、**改善0**
+——行1..6 の出版値がすべての証人族の窓を厳密に支配した
+（`report_only.json`）。行値を組み込む前の同一スキャンでは61面の
+偽改善（例: (3,7) 6→7〔実測9〕・(4,5) 6→7〔実測9〕・(5,7) 9→10
+〔実測11〕）が出ていた。w<7 に対する本項の完結表の完全性の
+独立機械確認である（w≥7 の面は本項の範囲外）。
 
 ## エピステミック状態
 
