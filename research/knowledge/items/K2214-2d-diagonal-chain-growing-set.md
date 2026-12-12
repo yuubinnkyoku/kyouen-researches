@@ -1,6 +1,6 @@
 ---
 id: K2214
-title: "対角連鎖 a=29..58 は単一の成長集合（入れ子構造の機械検証: witness(a) ⊂ witness(a+1)・|S₅₈ ∩ [0,a)²| = a+7）+ スライディングウィンドウ制限による 298件の下限一斉更新（cap(52,52) ≥ 61・cap(19,58) ≥ 48・cap(28,58) ≥ 61・cap(32,49) ≥ 59 など）+ 訂正: extras(40) の box-fit は a≥40 の対角で 60 を与え K2160 1645z の「a=41..51 既知最良」は過大"
+title: "対角連鎖 a=29..58 は単一の成長集合（入れ子構造の機械検証: witness(a) ⊂ witness(a+1)・|S₅₈ ∩ [0,a)²| = a+7 は a=55..58 のみ成立・1805z erratum）+ スライディングウィンドウ制限による 298件の下限一斉更新（cap(52,52) ≥ 61・cap(19,58) ≥ 48・cap(28,58) ≥ 61・cap(32,49) ≥ 59 など）+ 訂正: extras(40) の box-fit は a≥40 の対角で 60 を与え K2160 1645z の「a=41..51 既知最良」は過大"
 kind: theorem
 status: proved
 topics: [circle-4, collinear-4, 2d-grid, capacity, diagonal-law, lower-bound, explicit-witness, embedding, growing-set, machine-checked]
@@ -34,6 +34,15 @@ artifacts:
 - path: research/experiments/2d-chain-window-restriction-1735z-20261212/output/verify_swfaces.txt
   role: verifier
   note: 298/298 WITNESS-OK（出版独立述語 verify_witness.py）
+- path: research/experiments/2d-chain-window-restriction-1735z-thirdparty-xcheck-1805z-20261212/README.md
+  role: verification
+  note: 第三者検証レポート（XCHECK_SW OK・X1-X7 全軸・E1 erratum の記録）
+- path: research/experiments/2d-chain-window-restriction-1735z-thirdparty-xcheck-1805z-20261212/scripts/indep_sw_xcheck.js
+  role: verifier
+  note: 独立検証器（出版レーン・verify_witness.py・エンジンと無共有・float64 厳密行列式）
+- path: research/experiments/2d-chain-window-restriction-1735z-thirdparty-xcheck-1805z-20261212/output/xcheck_out.json
+  role: verification
+  note: 全軸の機械判定（E1 の a=29..54 不成立データ・余分点同梱）
 scope: >-
   曲線4点ゲーム（q=4）の2D格子容量。すべて構成的証人（存在主張）・
   UNSAT なし。入れ子構造は有限範囲 a=29..58 の機械検証（全称化
@@ -52,9 +61,22 @@ scope: >-
 が a=29..57 の全29ステップで成立し、witness(a+1) \ witness(a) は
 各証人 JSON の method フィールドに記録された追加点1点と一致する。
 したがって S₅₈ := witness(58)（65点・すべて x<32・y<58）は
-**|S₅₈ ∩ [0,a)²| = a+7 を a=29..58 の全てで満たす**。
+各 witness(a) を部分集合として含む。
 28→29 の入れ子は出版 1645z 第三者検証 X5（純平行移動）で既検証
 （成長集合は a=28・35点まで遡る）。
+
+**Erratum（1805z 第三者検証で発見・amend）**: 当項目の旧記述・
+nesting_check.txt 結論部・キット README 主張1の
+「|S₅₈ ∩ [0,a)²| = a+7 を a=29..58 の全てで満たす」は**誤り**。
+正しくは **a=55..58 のみ成立**し、a=29..54 では
+witness(a) ⊊ S₅₈ ∩ [0,a)² となる（a=29: 39≠36・a=50: 60≠57・
+a=54: 62≠61）。原因: 高段階の追加点が低段階の正方形内に落ちる
+（(21,10) は 41→42 段・(23,7) は 42→43 段・(24,14) は 49→50 段・
+(31,49) は 54→55 段の追加点で、いずれも早期の [0,a)² に含まれる）。
+部分集合関係（入れ子）自体は 29/29 で検証済み・298件の下限更新にも
+影響なし（いずれも S₅₈ からの直接切り出し）。おそらく出版時の
+検証スクリプトが S₅₈ ∩ [0,a)² ではなく witness(a)（a×a 盤面・a+7点）
+を検査したことによる誤記。
 
 含意: 対角連鎖は「各 a で独立に証人を探す」のではなく、**1つの
 成長する点集合の a×a 切り出し**として実現している。全称予想
@@ -103,14 +125,55 @@ a=54 は chain a=55 ボックス 32×54 T=62 の box-fit と同値のため
 非改善。同様に 1710z の「a=52..58 は出版時点既知最良」も a=52..53 に
 対しては窓制限（61）で更新される。
 
+## 第三者検証（1805z 長期レーン・xcheck）
+
+キット `research/experiments/2d-chain-window-restriction-1735z-thirdparty-xcheck-1805z-20261212/`
+（XCHECK_SW OK・検証器は出版レーン・verify_witness.py・エンジンと無共有の
+独立 Node.js 実装・述語 det[[x²+y²,x,y,1]]=0 は座標 ≤ 58 で float64 厳密）:
+
+- X1: 339ファイル取得が GitHub blob SHA と byte-exact（0 mismatch）。
+- X2: 連鎖証人 a=29..58 全30件が独立述語で禁止4点組ゼロ。
+- X3: 入れ子 witness(a) ⊂ witness(a+1) 29/29・追加点が method 記録と全件一致。
+- **E1（erratum）**: 上記 §1 の |S₅₈ ∩ [0,a)²| = a+7 は a=55..58 のみ成立
+  （a=29..54 は不成立・余分点の特定済み）。
+- X4: sw58_table.json 全1711エントリの窓最大値が S₅₈ からの独立再計算
+  （dihedral 8 × 全原点・2D累積和）で完全一致・出版 argmax が全件で
+  最大値を達成（ラベル規約 {0:恒等, 1:転置, 2:x軸反射} と特定）。
+- X4b/X5: 298証人全てが出版 window [d,x0,y0] における S₅₈ の窓制限と
+  点集合として厳密に等しく・独立述語で 298/298 WITNESS-OK
+  （盤面内・重複なし・T 一致・method 一致）。
+- X6: baseline が出版ソース456件（face 表4種 + extras boxes + chain boxes
+  29..58・chain boxes a=8..28 は T≤35<36 で被支配を機械確認）からの
+  独立再計算で 298/298 一致。改善算術・newLower=窓最大値・完全性
+  （監査範囲424面で改善集合が出版296面と厳密一致・取りこぼし0・
+  過剰主張0・対角 a=54..58 に未出版改善なし）も全件 PASS。
+
+## extras 証人族の窓制限（1805z 長期レーン後半・30面の新規下限更新）
+
+extras 証人 a=19..40（`2d-diagonal-extras-20261212`・22証人）に
+スライディングウィンドウ制限を初適用した結果、**baseline 完全性検証済み
+範囲（w=19..32, b=28..58）で30面の新規下限**を発見
+（キット `research/experiments/2d-extras-window-restriction-1805z-20261212/`・
+commit ec9a9e90）: cap(23,31) ≥ 39・cap(25,29) ≥ 41・cap(26,29..31) ≥ 42・
+cap(27,31..32) ≥ 44・cap(28,31..35) ≥ 45・cap(29,30..35) ≥ 46・
+cap(32,33..37) ≥ 50 など（全30面・証人は extras28/29/30/31/33 の窓制限・
+30/30 WITNESS-OK・独立述語検証済み）。S₅₈ の窓制限は 1735z 出版で
+この範囲の改善を出し切っているため、これらは S₅₈ の窓では到達できない
+下限である。1520z frontier 証人・S₅₈ 全範囲の候補は baseline 完全性が
+未検証のため未主張（audit_out.json に全件記録・w≤18 の baseline に
+strip 法則値を組み込む再評価が残課題）。
+
 ## エピステミック状態
 
 - 298件の下限はすべて構成的証人（存在主張）・UNSAT なし。
 - 入れ子構造は有限範囲（a=29..58）の機械検証。全称化は未証明。
 - 最適窓の角制限一致は観測（w=19..32, b=28..58 の範囲）。
 - w≤18 の面は未主張（出版 strip 法則との baseline 比較が未整備）。
-- extras 証人族・1520z 証人族の窓制限は未監査（将来課題・
-  追加の改善を与える可能性）。
+- extras 証人族の窓制限監査は 1805z 長期レーン後半で完了（下記
+  「extras 証人族の窓制限」セクション・30面の新規下限更新）。
+  1520z 証人族の窓制限は計算済み・未主張（baseline 完全性未検証の
+  範囲のみ・キット `2d-extras-window-restriction-1805z-20261212` の
+  audit_out.json に全件記録）。
 - 11×11 空盤は UNKNOWN のまま。verdicts 不消費。
 - check.py/build.py 未実行（repo checkout なし・慣例開示）。
 
@@ -120,8 +183,14 @@ a=54 は chain a=55 ボックス 32×54 T=62 の box-fit と同値のため
    各ステップ ~2分。S が成長する限り全窓制限値が単調に更新される。
 2. **無限成長集合の紙構成**（∀a≥8 の全称証明）: 追加点則の特定。
    現在の追加点は最上段偏好（18/29）だが内部行も出現（閉形式未発見）。
-3. extras 証人族（a=19..40）・1520z 証人族の窓制限監査
-   （sw58 と同様の累積和表で box-fit を超える面があるか）。
+3. ~~extras 証人族（a=19..40）の窓制限監査~~ → 1805z 長期レーン後半で
+   完了（30面の新規下限更新・下記セクション）。1520z 証人族の監査は
+   計算済み・baseline 完全化（w≤18 への strip 法則値の組み込み）後に
+   再評価（audit_out.json 記録済み）。
 4. w≤18 の窓制限と出版 strip 法則（cap(9,b) ≥ b+7 系・
    K2202 未解決④）との関係整理。
-5. 1710z キット・本キットの第三者検証（xcheck は長期レーン候補）。
+5. ~~本キットの第三者検証~~ → 1805z 長期レーンが完了（XCHECK_SW OK・
+   E1 erratum は反映済み・上記第三者検証セクション）。1710z キットの
+   第三者検証も同セッションで完了（XCHECK_1710 OK・全軸 PASS・
+   `research/experiments/2d-diagonal-chain-ext-1710z-thirdparty-xcheck-1805z-20261212/`・
+   K2160 item に検証セクション反映）。

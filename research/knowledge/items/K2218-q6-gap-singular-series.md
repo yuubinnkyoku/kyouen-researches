@@ -1,0 +1,105 @@
+---
+id: K2218
+title: "3×m・q=6 hist[U] ギャップ相関 c'_h の定量閉形式（特異級数）: 𝔖(h) = c'_h/mean² = λ₂^{(8)}(h)·∏_{odd p} λ_p(h) — ①新規紙補題「U ≡ 4 (mod 8) → hist = 0」（o = (U²+8)/8 ≡ 3 (8) が p≡3(8) 奇指数を強制・適格類 U ≡ 0,1,3,5,7 (8)・K2216 篩の mod 8 精緻化）②λ₂^{(8)}(h) は mod 8 剰余類の閉形式 {奇: 16/25, 2,6(8): 32/25, 4(8): 32/25, 0(8): 8/5}で旧 mod 4 版との比が測定偏差 D = {0.717,1.436,0.957,1.198} と正確に一致（解決の決め手）③λ_p(h) は CRT・Hensel 枝機械で厳密（p^e‖h は自動相関・p∤h は 4 符号枝対の整合性・例外素数 p | h²+32 で λ>1・それ以外 λ_p(0) = 1−4/p²+O(p⁻³)）④共通素因数の完全特徴付け p | gcd(U²+8,(U+h)²+8) ⟺ p|h or p|h²+32 ⑤測定: hist を K2216 閉形式から U ≤ 10⁷ 構築し Spred/S は median 1.0006・rms 0.0033（10⁶→10⁷ で半減・全 h ≤ 64 で 1% 以内）・K2213 出版アンカー c'_6 = 0.10164・c'_12 = 0.10760 再現 ⑥副次: 条件付き平均 E[C·𝟙|適格] は naive Euler 積の正確に 2 倍（対角項・0.7934 vs 0.3968）⑦積の組み立ては Euler ヒューリスティック（q5 側 Estermann 1932 が定理化している部分に対応・定理化は次課題）"
+kind: proposition
+status: verified-experiment
+date: 2026-12-12
+experiment: research/experiments/three-row-q6-gap-singular-series-1735z-20261212/
+topics: [rectangles, number-theory, asymptotics, verification, q6, singular-series, correlations, integer-theory]
+aliases: [q6 gap singular series, c'_h closed form, lambda2 mod 8, U ≡ 4 mod 8 lemma, common prime factor characterization, conditional mean diagonal factor 2, 供給相関の特異級数]
+relations:
+- type: extends
+  target: K2213
+  note: "次課題③「c'_h 自身の定量閉形式（A(h) の mod 9 × mod 4 × 高次篩積）は残課題」に回答。正規化相関 𝔖(h) = c'_h/mean² が λ₂^{(8)}(h)·∏λ_p(h) で再現される（rms 0.0033 @ 10⁷・出版アンカー c'_6/c'_12 再現）。h ≡ 0 (mod 6) の高さの素因数は h の 2 部と 3 部の λ に分解される。"
+- type: extends
+  target: K2216
+  note: "篩の mod 8 精緻化: v₂(m) ∈ {0,3} に加え U ≡ 4 (mod 8)（o ≡ 3 (8)）が p≡3(8) 奇指数を強制して不活性であることを補題として追加。適格類は U ≡ 0,1,3,5,7 (mod 8)（P = 5/8）。K2216 の hist 閉形式を素数側マーキングで U ≤ 10⁷ に拡張構築し、K2070 分布表・窓列挙・mod 9・パリティの全検証を再通過。"
+- type: related
+  target: K2217
+  note: "q5 側の相関和 c_h = κ(v₂(h))σ₋₁^odd(h)（Estermann 1932 の再発見）に対する q6 側の対応物。λ₂^{(8)} が κ(v₂(h)) に、∏λ_p が σ₋₁^odd(h) に対応。q5 では Euler 積の組み立てが定理化済み（Estermann）なのに対し、q6 ではヒューリスティックのまま（次課題）。"
+- type: related
+  target: K2049
+  note: "K2049/K2213 が測定のみだった q6 ギャップ相関 c'_h の定量理論。h ≡ 0 (mod 6) で 1.7 倍高い構造は λ₂^{(8)}(6) = 1.28・λ₃(6)（3 | h の自動相関）・λ₂^{(8)}(12) 等の積で説明。"
+- type: related
+  target: K2073
+  note: "mean = c*/2 ≈ 0.24797（K2073 の密度定数 5·asinh(1)/(4√2π) と一致・10⁷ 実測 0.24795）。"
+artifacts:
+- path: research/experiments/three-row-q6-gap-singular-series-1735z-20261212/README.md
+  role: proof
+  note: 補題の証明・λ₂^{(8)} の導出と旧版との比の照合・λ_p 局所機械・主結果表・検証スタック V1-V7・エピステミック状態
+- path: research/experiments/three-row-q6-gap-singular-series-1735z-20261212/scripts/q6_gap.js
+  role: code
+  note: hist を K2216 閉形式から構築（素数側マーキング O(X log log X)）し c'_h・𝔖(h)・λ_p・λ₂^{(8)}・予測比を全 h ≤ H で計算・V1-V7 検証内蔵
+- path: research/experiments/three-row-q6-gap-singular-series-1735z-20261212/scripts/q6_diag.js
+  role: code
+  note: 条件付き診断（mod 4 クラス別 μ・ρ・c'_h 分解）・U ≡ 4 (8) 補題の発見経路
+- path: research/experiments/three-row-q6-gap-singular-series-1735z-20261212/output/q6_gap_1e6.json
+  role: data
+  note: X=10⁶（h ≤ 64・median ratio 1.0009・rms 0.0075・K2213 アンカー再現）
+- path: research/experiments/three-row-q6-gap-singular-series-1735z-20261212/output/q6_gap_1e7.json
+  role: data
+  note: X=10⁷ 主データ（h ≤ 64・median ratio 1.0006・rms 0.0033・V7 mod 8 プロファイル [246561,237992,0,238088,0,238123,0,238291]）
+- path: research/experiments/three-row-q6-gap-singular-series-1735z-20261212/output/q6_diag_1e6.json
+  role: data
+  note: 条件付き診断出力（μ_o = 0.39655・μ_e = 0.19842 = μ_o/2・ρ_e/ρ_o ≈ 0.52）
+scope: >-
+  U ≡ 4 (mod 8) 補題は無条件の数学的定理（mod 8 算術のみ・機械検証は補強）。
+  λ_p の局所因子は CRT/Hensel 枝機械として厳密（V5 総当たり検証）。
+  λ₂^{(8)} は mod 8 総当たりで厳密。積への組み立て（無限素数の独立性）は
+  Euler ヒューリスティックであり未証明（q5 側では Estermann 1932 が定理化・
+  q6 版の定理化は次課題）。ratio → 1 の収束（rms 0.0075 → 0.0033）と
+  条件付き平均の対角 2 倍（比 1.9987 → 1.9996）は X ≤ 10⁷ の有限測定に
+  基づく経験的主張。11×11 空盤の game-theoretic 値は UNKNOWN のまま。
+  verdicts 不消費・check.py/build.py 未実行（repo checkout なし・慣例開示）。
+---
+
+## 何をやったか
+
+K2213 次課題③の残課題「c'_h 自身の定量閉形式」に回答した。
+hist[U] を K2216 の閉形式 (C(U)−δ_U)/2 から直接構築し（素数側マーキング・
+O(X log log X)・U ≤ 10⁷）、ギャップ相関
+
+  c'_h = (1/N) Σ_U hist[U]·hist[U+h],  𝔖(h) := c'_h/mean²
+
+を測定、特異級数モデル 𝔖(h) = λ₂^{(8)}(h)·∏_{odd p} λ_p(h) と照合した。
+
+## 主結果
+
+1. **新規補題（紙証明可能）**: U ≡ 4 (mod 8) → hist[U] = 0。
+   o = (U²+8)/8 = 2k²+1（k 奇）≡ 3 (mod 8) が p ≡ 3 (mod 8) の奇指数を
+   強制（p ≡ 5,7 (8) は不出現・p ≡ 3 (8) の偶数乗 ≡ 1 (8)）。
+   K2216 篩の mod 8 精緻化。適格類 U ≡ 0,1,3,5,7 (mod 8)（P = 5/8）。
+   V7: 10⁷ 全数でアクティブ U のクラス 2,4,6 は正確に 0。
+2. **λ₂^{(8)}(h)**（2 進局所因子・mod 8 閉形式）:
+   h 奇 → 16/25・h ≡ 2,6 (8) → 32/25・h ≡ 4 (8) → 32/25・h ≡ 0 (8) → 8/5。
+   旧 mod 4 版 λ₂ との比 {0.72, 1.44, 0.96, 1.20} が、mod 8 修正前に
+   測定されていた全系統の偏差 D = {0.717, 1.436, 0.957, 1.198} と一致。
+   条件付き診断 μ_e/μ_o = 0.5003（U ≡ 4 (8) が非活動で U ≡ 0 (4) クラスの
+   条件付き平均が半減）がこの補題の発見経路。
+3. **λ_p(h)**（奇素数・厳密局所因子・CRT/Hensel 枝機械）:
+   p^e ‖ h なら v' = v（v < e）+ 枝上の剰余類交わり。p ∤ h なら 4 符号枝対の
+   整合性判定。例外素数 p | h²+32 で λ_p > 1（両方程式の根の衝突）、
+   それ以外 λ_p(0) = 1 − 4/p² + O(p⁻³)。V5 で小素数総当たり検証（全一致）。
+4. **共通素因数の完全特徴付け**:
+   p | gcd(U²+8, (U+h)²+8) ⟺ p | h（自動）または p | h²+32。
+5. **測定**: Spred/S は median 1.0006・worst 0.9899・rms 0.0033（X = 10⁷・
+   h ≤ 64・10⁶ では rms 0.0075 で X を 10 倍すると半減）。
+   K2213 出版アンカー再現（c'_6 = 0.10164・c'_12 = 0.10760 @ 10⁶）。
+   mean = 0.24795 ≈ c*/2。
+6. **副次発見**: 条件付き平均 E[C·𝟙 | U 適格] は naive Euler 積の正確に
+   2 倍（0.7934 vs 0.3968・比 1.9987 (10⁶) → 1.9996 (10⁷)）。
+   p ≤ X² レンジの対角項（divisor-switch・m ≤ X² の大きさ制約）。
+   𝔖(h) では分子分母で打ち消される（ratio ≈ 1 で確認）。
+
+## エピステミック状態
+
+補題・局所因子は厳密。積の組み立ては Euler ヒューリスティック（未証明・
+q5 側の Estermann 1932 が定理化している部分に対応・定理化は次課題）。
+収束の確認は X ≤ 10⁷ の有限測定。11×11 は UNKNOWN・verdicts 不消費。
+
+## 次課題
+
+1. 𝔖(h) の Euler 積の定理化（q6 版 Estermann/Hooley）。
+2. 条件付き平均の対角 2 倍の厳密化（divisor-switch 対角）。
+3. 10⁸ 延長（hist 構築は線形に延長可能）。
+4. K2212（q5 成分間打ち消し）と K2213（q6 d 間負相関）の機構比較。
