@@ -39,6 +39,15 @@ artifacts:
 - path: research/experiments/three-row-q6-gap-singular-series-1735z-20261212/output/q6_gap_1e7.json
   role: data
   note: X=10⁷ 主データ（h ≤ 64・median ratio 1.0006・rms 0.0033・V7 mod 8 プロファイル [246561,237992,0,238088,0,238123,0,238291]）
+- path: research/experiments/three-row-q6-gap-singular-series-1735z-20261212/output/q6_gap_5e7.json
+  role: data
+  note: X=5×10⁷ 延長（median ratio 1.0005・rms 0.0017・R = 2.0000・V7 mod 8 プロファイル [1169233,1133106,0,1133749,0,1132930,0,1133667]）
+- path: research/experiments/three-row-q6-gap-singular-series-1735z-20261212/output/q6_gap_1e4.json
+  role: data
+  note: X=10⁴（factor-2 トレンド最小端点・R = 1.9980）
+- path: research/experiments/three-row-q6-gap-singular-series-1735z-20261212/output/q6_gap_1e5.json
+  role: data
+  note: X=10⁵（R = 1.9995）
 - path: research/experiments/three-row-q6-gap-singular-series-1735z-20261212/output/q6_diag_1e6.json
   role: data
   note: 条件付き診断出力（μ_o = 0.39655・μ_e = 0.19842 = μ_o/2・ρ_e/ρ_o ≈ 0.52）
@@ -47,8 +56,10 @@ scope: >-
   λ_p の局所因子は CRT/Hensel 枝機械として厳密（V5 総当たり検証）。
   λ₂^{(8)} は mod 8 総当たりで厳密。積への組み立て（無限素数の独立性）は
   Euler ヒューリスティックであり未証明（q5 側では Estermann 1932 が定理化・
-  q6 版の定理化は次課題）。ratio → 1 の収束（rms 0.0075 → 0.0033）と
-  条件付き平均の対角 2 倍（比 1.9987 → 1.9996）は X ≤ 10⁷ の有限測定に
+  q6 版の定理化は次課題）。ratio → 1 の収束（rms 0.0075 → 0.0033 → 0.0017）と
+  条件付き平均の 2 倍（mod 8 パリティ制約・パリティ補題は無条件の定理・
+  2 倍への数値化は Euler 独立ヒューリスティック・比は X = 10⁴〜5×10⁷ で
+  2.00 ± 0.1%）は
   基づく経験的主張。11×11 空盤の game-theoretic 値は UNKNOWN のまま。
   verdicts 不消費・check.py/build.py 未実行（repo checkout なし・慣例開示）。
 ---
@@ -82,14 +93,19 @@ O(X log log X)・U ≤ 10⁷）、ギャップ相関
    それ以外 λ_p(0) = 1 − 4/p² + O(p⁻³)。V5 で小素数総当たり検証（全一致）。
 4. **共通素因数の完全特徴付け**:
    p | gcd(U²+8, (U+h)²+8) ⟺ p | h（自動）または p | h²+32。
-5. **測定**: Spred/S は median 1.0006・worst 0.9899・rms 0.0033（X = 10⁷・
-   h ≤ 64・10⁶ では rms 0.0075 で X を 10 倍すると半減）。
+5. **測定**: Spred/S は median 1.0005・worst 0.9950・rms 0.0017（X = 5×10⁷・
+   h ≤ 64・rms は 0.0075 (10⁶) → 0.0033 (10⁷) → 0.0017 (5×10⁷) と 1/√X 収束）。
    K2213 出版アンカー再現（c'_6 = 0.10164・c'_12 = 0.10760 @ 10⁶）。
    mean = 0.24795 ≈ c*/2。
-6. **副次発見**: 条件付き平均 E[C·𝟙 | U 適格] は naive Euler 積の正確に
-   2 倍（0.7934 vs 0.3968・比 1.9987 (10⁶) → 1.9996 (10⁷)）。
-   p ≤ X² レンジの対角項（divisor-switch・m ≤ X² の大きさ制約）。
-   𝔖(h) では分子分母で打ち消される（ratio ≈ 1 で確認）。
+6. **副次発見（機構特定・後半セッション）**: 条件付き平均 E[C·𝟙 | U 適格] は
+   naive Euler 積の正確に 2 倍（0.7934 vs 0.3968・比は X = 10⁴ から
+   5×10⁷ まで一貫して 2.00 ± 0.1%: 1.9980 → 1.9995 → 1.9990 → 1.9996 → 2.0000）。
+   **機構 = mod 8 パリティ制約**: U 適格では p ≡ 3 (8) の奇指数の個数が
+   常に偶数（m ≡ 3^{#奇} (8) ≡ 1・全 U で厳密な定理）。独立モデルでは
+   E[(−1)^{#奇}] = ∏(1−2q_p)（q_p = 2/(p+1)）で、p = 3 の q₃ = 1/2 により
+   積は厳密に 0 ⟹ P(偶数) = 1/2 ⟹ all-even（篩通過）の条件付き確率は
+   正確に 2 倍。U ≡ 4 (8) 補題（奇数パリティ強制で不活性）の裏面。
+   𝔖(h) では分子（2²）と分母（mean²）で打ち消される（ratio ≈ 1 で確認）。
 
 ## エピステミック状態
 
@@ -100,6 +116,9 @@ q5 側の Estermann 1932 が定理化している部分に対応・定理化は�
 ## 次課題
 
 1. 𝔖(h) の Euler 積の定理化（q6 版 Estermann/Hooley）。
-2. 条件付き平均の対角 2 倍の厳密化（divisor-switch 対角）。
+2. ~~条件付き平均の対角 2 倍の厳密化（divisor-switch 対角）~~ **機構特定（後半セッション）**:
+   mod 8 パリティ制約（#奇指数偶数・p = 3 の q₃ = 1/2 で独立モデルの補正因子は
+   厳密に 2・10⁴〜5×10⁷ で比 2.00 ± 0.1%）。残るのは独立ヒューリスティックの
+   定理化（次課題1と同一）。
 3. 10⁸ 延長（hist 構築は線形に延長可能）。
 4. K2212（q5 成分間打ち消し）と K2213（q6 d 間負相関）の機構比較。
