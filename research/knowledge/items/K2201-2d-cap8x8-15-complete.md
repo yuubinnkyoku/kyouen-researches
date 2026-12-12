@@ -1,6 +1,6 @@
 ---
 id: K2201
-title: "cap(8,8)=15 の完全確定（(8,8)@16 colprof5 UNSAT 完走 25,943,951n）——対角線列 a=1..8 は 1,3,5,7,9,11,14,15 となり K2160 連鎖下限 a+7 は a=8 でちょうど飽和"
+title: "cap(8,8)=15 の完全確定（(8,8)@16 colprof5 UNSAT 完走 25,943,951n）+ cap(8,9) ≥ 17（(8,9)@17 SAT・ネイティブ証人）——対角線列 a=1..8 は 1,3,5,7,9,11,14,15 となり K2160 連鎖下限 a+7 は a=8 でちょうど飽和"
 kind: theorem
 status: proved
 topics: [circle-4, collinear-4, 2d-grid, capacity, complete-enumeration, diagonal-law, explicit-witness, engine]
@@ -25,6 +25,9 @@ artifacts:
 - path: research/experiments/2d-a8-row-1415z-20261212/output/cp5_8x8_16.json
   role: data
   note: (8,8)@16 UNSAT 完走の生記録（nodes 25,943,951・ms 2,584,461・timeout なし）
+- path: research/experiments/2d-a8-row-1415z-20261212/output/cp5_8x9_17.json
+  role: data
+  note: (8,9)@17 SAT の生記録（nodes 3,036,866・witness 17点・maskWords=3）
 - path: research/experiments/2d-a8-row-1415z-20261212/scripts/verify_witness.py
   role: code
   note: 独立述語 witness 検証器（det[[x²+y²,x,y,1]]・Ptolemy と無関係）。(7,7)@14・(8,8)@15 両証人を再検証
@@ -64,6 +67,15 @@ scope: >-
 - cap(9,9) ∈ [16,20]（下限は (9,9)@16 構成証人・上限は K2199）。
   a+7 予想なら 16（タイト）。
 
+## 系: cap(8,9) ∈ [17,19]（下限更新・2026-12-12 1415z セッション追記）
+
+- **(8,9)@17 SAT（colprof5・3,036,866 nodes・313,034 ms・maskWords=3）**:
+  witness 17点 [0,2,3,15,17,20,26,33,37,43,45,46,58,61,62,64,68]。
+  エンジン内 verify3d と本キット独立述語 verify_witness.py
+  （det[[x²+y²,x,y,1]]）の両方で検証済み（WITNESS-OK）。
+  → **cap(8,9) ≥ 17**（従来の下限16=(7,9)@16 埋め込みから更新）。
+- 上限は補題S/K2199 で ≤19。(8,9)@18 は実行中（UNSAT なら =17 確定）。
+
 ## 較正と健全性
 
 - colprof5 は出版キット 2d-a7-cap79-16-1205z-20261212 と byte-exact
@@ -83,8 +95,8 @@ scope: >-
 
 ## 未解決（次回候補）
 
-1. cap(8,9) ∈ [16,19]: (8,9)@17 colprof5 実行中（1415z セッション・
-   14400s 予算）。UNSAT 完走なら =16。下限16は (7,9)@16 埋め込み。
+1. cap(8,9) ∈ [17,19]: (8,9)@17 SAT で下限17（本項系節・1415z 追記）。
+   (8,9)@18 実行中——UNSAT 完走なら **cap(8,9)=17 完全確定**。
 2. cap(9,9) ∈ [16,20]: (9,9)@17 colprof5 が次の一歩（UNSAT なら
    a+7 予想の a=9 が =16 でタイト確認）。
 3. (8,8)@16 の再実行（決定性二重確認）。
