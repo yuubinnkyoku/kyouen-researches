@@ -1,0 +1,9 @@
+69b0ad5ef510ec3c080614ac33b00eaa3ff434811386c6686ed4ba99b0e852fc  README.md
+1904dbcea5b789e8bf656bb00cf4fec50f8777e458056e697dee3c61741dbf2f  scripts/q5_window_supply.js
+d31ce68025b0f7daf315c2387146bd044ebfe7fb50eb2dadd2ded09b83d3ed63  output/q5_window_1e6.json
+32c4ac6c2baf2d17d44a040f6abcd057ac944950e2ff9170e6c211411837bab5  output/q5_window_1e7.json
+
+注意: 各 JSON の "elapsed_ms" は実行ごとに変動（決定性検証では elapsed_ms 行を
+除き byte-identical を確認済み: 10⁶ は 1085ms/再実行一致・10⁷ は 5917ms/再実行一致）。
+上記 pin はそれぞれの本出版版（10⁶: elapsed_ms=1085・10⁷: elapsed_ms=5917）。
+検証値・系列・解析は両実行で完全一致。
