@@ -1,0 +1,15 @@
+byte-exact comparison: reproduced outputs vs published 0415Z census outputs
+class-planner.csv     MATCH (36512 bytes, 790 CRLF lines)
+closeout-queue.csv    MATCH (18900 bytes, 735 CRLF lines)
+closed-groups.csv     MATCH (12520 bytes)
+key-secured-gain.txt  MATCH (201 bytes)
+ledger-v2-report.txt  MATCH (43697 bytes)
+ledger-run.log        MATCH (== published verify/parser-run1.ledger.log)
+planner-run.log       MATCH (== published verify/parser-run1.planner.log)
+drain-check-run.txt   MATCH (== published verify/drain-check-run.txt)
+comparison method: the two CRLF csv outputs were compared as strings
+after fetching the published bytes via the GitHub connector
+(file_system.write_file normalizes CRLF->LF on write, so on-disk
+copies of the published CSVs are LF-normalized and unsuitable for
+byte comparison; the in-string comparison is byte-exact). All other
+files compared with cmp on disk.
