@@ -5,7 +5,7 @@ kind: computation
 status: computed
 topics: [geometry, maximal-safe, strategy-length, verification, search-methods]
 aliases:
-- two-color Sim on the square board: draw at 2x2 and 3x3, second-player win at 4x4
+- "two-color Sim on the square board: draw at 2x2 and 3x3, second-player win at 4x4"
 - exact retrograde solution of the partizan cocircular game up to 4x4
 relations:
 - type: depends_on

@@ -1,5 +1,5 @@
 ---
-id: K2188
+id: K2198
 title: "六角形 Eisenstein パッチの勝敗と容量 — R=1 は後手勝ち、R=2 は先手勝ちで勝ち初手は中心 (0,0) のみ・空盤 Grundy は 3、R=3 は K=11・s=6 を確定。菱形パッチ（K2181）との違いは切り取り方だけであり、勝敗列が変わる"
 kind: computation
 status: computed
