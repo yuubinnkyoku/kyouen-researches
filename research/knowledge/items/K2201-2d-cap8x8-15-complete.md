@@ -37,6 +37,9 @@ artifacts:
 - path: research/experiments/2d-a8-row-1415z-20261212-thirdparty-xcheck-1530z-20261212/README.md
   role: proof
   note: 第二第三者検証キット（1530z 長期レーン・fetch-back 18/18 blob-exact）。Bareiss 第4述語族で証人4件・較正2回再実行で cap(7,7)=14 独立再導出・XCHECK_A8_OK=11 BAD=0
+- path: research/experiments/2d-a8-row-1415z-20261212-thirdparty-xcheck-1530z-20261212/x5_rerun_8x8_16.json
+  role: data
+  note: "(8,8)@16 UNSAT独立再実行の生記録（1650z長期レーン・nodes 25,943,951・出版値と全フィールド一致・msのみ相違）"
 scope: >-
   曲線4点ゲーム（q=4）の2D格子容量。cap(8,8)=15 は完全列挙
   （UNSAT 完走 + 既存 SAT 証人 + 下方遺伝）。11×11 空盤の
@@ -89,7 +92,7 @@ scope: >-
   が出版値と nodes/sumPruned/checks 完全一致（本キット output/cal_*）。
 - n=64 は colprof5 の maskWords=2 健全領域（v4 の shift-count-mod-32
   エイリアスは i≥64 で発火・i<64 は無影響）。
-- UNSAT は単回実行開示。再実行による決定性二重確認は次回候補。
+- UNSAT は当初単回実行開示だったが、1650z 長期レーン X5 再実行（16:13–16:56Z・2,606,201 ms・timeoutなし）で nodes/sumPruned/checks/nCol/nCirc/maskWords/status 全フィールド一致、決定性二重確認完了。
 
 ## 第三者検証（1528z セッション追記）
 
@@ -133,6 +136,22 @@ scope: >-
   UNSAT@16（<16）」の構成。UNSAT 側の独立再実行（X5）が両キット共通の
   最重要未実施検証軸。
 
+## 第三者検証 X5 完了（1650z 長期レーン追記）
+
+- 1528z・1530z 両キットが明示的に先送りした最重要未実施軸 X5
+  （(8,8)@16 UNSAT 25.9M nodes の独立再実行）を 1650z 長期レーンが完走:
+  - 実行: 2026-12-12 16:13:19Z–16:56Z（2,606,201 ms・予算14,400s・timeoutなし・単一コア）。
+    エンジン colprof5.js は 1530z キット MANIFEST pin と byte-exact、
+    事前較正 (7,7)@14 SAT 28,074n・(7,7)@15 UNSAT 686,004n 再現済み。
+  - 結果: **UNSAT・nodes 25,943,951・sumPruned 1,272,889,750・
+    checks 301,823,626,631・nCol 1524・nCirc 13040・maskWords 2** ——
+    出版単回実行と全フィールド一致（相違は壁時間 ms のみ:
+    2,606,201 vs 2,584,461）。
+  - transcript は 1530z キットに同梱（x5_rerun_8x8_16.json・x5_rerun_compare.txt・
+    README X5 addendum・MANIFEST 更新）。
+- これで cap(8,8)=15 の上限側（<16）は独立再実行で二重確認され、
+  両第三者キットの全ての先送り軸が閉じた。
+
 ## エピステミック状態
 
 - cap(8,8)=15: 完全列挙（UNSAT 完走 + SAT 証人 + 下方遺伝）。
@@ -147,6 +166,6 @@ scope: >-
    (8,9)@18 実行中——UNSAT 完走なら **cap(8,9)=17 完全確定**。
 2. cap(9,9) ∈ [16,20]: (9,9)@17 colprof5 が次の一歩（UNSAT なら
    a+7 予想の a=9 が =16 でタイト確認）。
-3. (8,8)@16 の再実行（決定性二重確認）——第三者検証 X5 として
-   未実施・次回候補（1528z・1530z 両キットが明示的に先送り）。
+3. (8,8)@16 の再実行（決定性二重確認）——**完了**（1650z 長期レーン X5・
+   全フィールド一致・1530z キットに transcript 同梱）。
 4. 対角線連鎖 cap(a,a) ≥ a+7 の帰納構成の紙証明（K2160 未解決③）。

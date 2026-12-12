@@ -106,3 +106,30 @@ node colprof5.js 7 7 14 600 x.json   # SAT 28,074n
 node colprof5.js 7 7 15 600 x.json   # UNSAT 686,004n
 python3 xcheck_a8.py                # XCHECK_A8_OK=11 BAD=0
 ```
+
+## X5 addendum (1650z long-term lane, 2026-12-12 16:56Z): (8,8)@16 UNSAT independent rerun — COMPLETE
+
+The scope note above (written at 1530Z) deferred the two heavy reruns. The
+(8,9)@17 SAT side was already reproduced by the 1528z kit (X6, node-exact).
+The remaining axis — the (8,8)@16 UNSAT complete run, explicitly deferred by
+both third-party kits — was re-executed by the same long-term lane
+(1400z session continuation) on 2026-12-12 16:13:19Z–16:56Z:
+
+- Engine: `colprof5.js` byte-exact vs this kit's MANIFEST pin
+  (`894cb0ff…`); calibrations re-confirmed before the run
+  ((7,7)@14 SAT 28,074n / (7,7)@15 UNSAT 686,004n, published values).
+- Rerun: **UNSAT, nodes 25,943,951 / sumPruned 1,272,889,750 /
+  checks 301,823,626,631 / nCol 1524 / nCirc 13040 / maskWords 2**,
+  2,606,201 ms wall (published run 2,584,461 ms — wall time is the only
+  difference), budget 14,400 s, no timeout.
+- **Every field matches the published single run** — see
+  `x5_rerun_compare.txt`; raw rerun output in `x5_rerun_8x8_16.json`.
+
+With this addendum the UNSAT side of cap(8,8) = 15 is no longer a
+single-run disclosure: the search is determinism-double-confirmed across
+containers and sessions (1415z publishing run + this 1650z rerun, plus the
+1530z calibration double-run).  cap(8,8) = 15 now stands on: two witness
+constructions (≥ 15, four predicate families) + published UNSAT@16 (< 16)
++ an independent node-exact rerun of that UNSAT run.  All axes deferred by
+the 1528z and 1530z third-party kits are now closed
+(XCHECK_A8_OK=11 BAD=0 + X5).
