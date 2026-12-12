@@ -1,0 +1,7 @@
+determinism check: run1 vs run2
+e477cf054b457fc1ff8a9068147d647c2281bf34b4870ee7ce9b3c98699b96aa  verify/run1.log
+e477cf054b457fc1ff8a9068147d647c2281bf34b4870ee7ce9b3c98699b96aa  verify/run2.log
+MATCH: run1 == run2 byte-identical
+exit codes: run1=0 run2=0
+stderr: run1 0 bytes, run2 0 bytes (both empty)
+summary line: FINAL11426CENSUS_OK=89 BAD=0 NOTES=3
