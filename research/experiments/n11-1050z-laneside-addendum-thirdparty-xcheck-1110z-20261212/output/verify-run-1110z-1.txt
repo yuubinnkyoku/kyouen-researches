@@ -1,0 +1,14 @@
+# KIT1050Z_DIR=/home/user/work/x1050z/kit
+# KIT1015Z_DIR=/home/user/work/x1015z/kitA
+OK   X1 1050z kit MANIFEST rehash 145/145 (expect 145)
+OK   X2 git blob SHA transport 146/146 (expect 146)
+OK   X3 verifier sha256 == 2d94819e... (byte-identical to the 1015z kit verifier)
+OK   X3 verifier run1 exit 0 (got 0)
+OK   X3 verifier run2 exit 0 (got 0)
+OK   X3 verifier run1 == run2 (path echo normalized)
+OK   X3 rerun == published selfcontained-1 (path echo normalized)
+OK   X3 rerun == published selfcontained-2 (path echo normalized)
+OK   X3 FINAL == 35/0/4 (got FINAL2041723LANESIDE_OK=35 BAD=0 PENDING=4)
+OK   X3 OB-e r6884 discharged: 5 OK lines (gate pin, battery, pp1 raw id, third pair, third.A raw id)
+OK   X4 cross-kit 1015z<->1050z shared input identity 128/128 (expect 128)
+XCHECK1110Z_OK=11 BAD=0 SKIP=0
