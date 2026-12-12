@@ -1,6 +1,6 @@
 'use strict';
 // witness_row3.js — lower-bound witnesses for the a=3 row, ablib-verified.
-const { forbidden4, forbidden4_rat } = require('../ablib.js');
+const { forbidden4, forbidden4_rat } = require('./ablib.js');
 function valid(S) {
   const n = S.length;
   for (let i = 0; i < n; i++) for (let j = i+1; j < n; j++) for (let k = j+1; k < n; k++) for (let l = k+1; l < n; l++) {
@@ -32,4 +32,4 @@ for (const [a, b, T] of [[3,3,5],[3,4,6],[3,5,7],[3,6,8],[3,7,9]]) {
   out[`${a}x${b}`] = { T, witness: w, valid: w ? valid(w.map(s => s.split(',').map(Number))) : false };
   console.log(`(${a},${b})@${T}: ${w ? 'witness ' + JSON.stringify(w) : 'NONE'} valid=${out[`${a}x${b}`].valid}`);
 }
-require('fs').writeFileSync(__dirname + '/output_witnesses.json', JSON.stringify(out, null, 1));
+require('fs').writeFileSync(__dirname + '/../output/output_witnesses.json', JSON.stringify(out, null, 1));

@@ -9,7 +9,7 @@
 //   (iv) enumerate the partitions (tiny), exhibit a killing 2+1+1 circle
 //        for every concrete configuration (ablib = authority).
 // Output: JSON case list + verification summary.
-const { forbidden4, forbidden4_rat } = require('../ablib.js');
+const { forbidden4, forbidden4_rat } = require('./ablib.js');
 
 function quadsBad(S) {
   const n = S.length, out = [];
@@ -82,7 +82,7 @@ function analyze(a, b, T) {
 
 const results = [analyze(3, 3, 6), analyze(3, 4, 7), analyze(3, 5, 8)];
 const fs = require('fs');
-fs.writeFileSync(__dirname + '/output_row3.json', JSON.stringify(results, null, 1));
+fs.writeFileSync(__dirname + '/../output/output_row3.json', JSON.stringify(results, null, 1));
 for (const r of results) {
   console.log(`(${r.a},${r.b})@${r.T}: total=${r.total} profile-ok=${r.profOk} forced-partition-candidates=${r.forced} all-invalid=${r.allInvalid} killed-by-2+1+1=${r.killedBy211} other-kill=${r.otherKill} valid=${r.validFound ? JSON.stringify(r.validFound) : 'NONE'} distinct-cases=${r.cases.length}`);
 }
@@ -108,5 +108,5 @@ for (const r of results) {
   }
   const parityNote = 'each column pair-sum total = 2*(y1+y2+y3) is even; partition of {1..9} would total 45 (odd)';
   console.log(`(3,6) partition check: ${triples} triples of 3-subsets, disjoint-cover triples: ${disjointTriples} (${parityNote})`);
-  require('fs').writeFileSync(__dirname + '/output_36_partition.json', JSON.stringify({ triples, disjointTriples, parityNote }, null, 1));
+  require('fs').writeFileSync(__dirname + '/../output/output_36_partition.json', JSON.stringify({ triples, disjointTriples, parityNote }, null, 1));
 })();
