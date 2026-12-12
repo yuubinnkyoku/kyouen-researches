@@ -108,3 +108,24 @@ parse defects surface as BADs, fix them, never suppress them.
    expectation match.
 3. 20418 lane staging (rank 12) -> r6715/r6832 pin reproduction from
    the registry + the unmeasured r8248/r8252.
+
+## Addendum (fetch-back verification completed, 0950z session)
+
+The fetch-back check reported in the [3/3] transcript as 58/59 is now
+resolved: the correct result is 59/59 OK.
+
+- The single reported mismatch (kit README.md, "published blob
+  bec7d0f2" vs local 1d4ad136) was a SHA misextraction in my own
+  check script, not a real content difference.
+- Direct re-fetch of the published README.md from main (HEAD
+  cb196be1) gives content byte-identical to the local kit file
+  (cmp: IDENTICAL, 5758 bytes, LF), git blob SHA
+  1d4ad136e32757086fd8221d76c5550bc01b863c.
+- Control for line-ending preservation in get_file_contents: the
+  known-CRLF file 0920z kit output/registry.csv fetches with \r\n
+  intact, so the byte-identity claim above is not masked by any
+  fetch-side normalization.
+- Conclusion: all 59 published files of the 0950z third-party xcheck
+  kit match their local counterparts byte-for-byte. No correction to
+  the kit itself is needed; only this log addendum records the
+  corrected fetch-back tally.
