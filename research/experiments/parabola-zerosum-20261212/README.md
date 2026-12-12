@@ -30,6 +30,7 @@ python run_all.py
 sha256  783214d5ac7a2ad2e4f5775d2c8bf9a0dbb569848037129f2b2cec62a5ee4a08  output/results.json
 sha256  260c1961c376fd5adfaf783050683eab0adaba00f5e2cb029d54f42b8ff88dbc  output/extension.json
 sha256  1370617982cf336002eb1c7f6e1e3e1038a62a05b4f015070b1a242ac19e675a  output/go_search.json
+sha256  8cdb34725a24953f6616f5a20fd94c46a0cfce08d0d324c32d88f4f15074a7cc  output/go_search2.json
 ```
 
 ## Go 完全探索（s の確定）
