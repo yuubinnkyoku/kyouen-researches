@@ -1,5 +1,5 @@
 ---
-id: K2208
+id: K2211
 title: "colfull8 mirror-slope pruning: K2170 ミラー積共線補題による [2,1,1] 円のトリガー除去（F-mask + slope collision）——発火位置が colfull6 と同一のため tree-preserving、検証バッテリー14/14 完全一致（差分6面×2モード + (7,12)@21 sym 482,487n + (7,13)@21 sym 2,354,704n・全フィールド一致）・トリガー走査 3.72x 減・同一コンテナ速度 1.45〜2.39x"
 kind: computation
 status: computed
@@ -90,3 +90,15 @@ colfull6 のトリガーマスクは (7,13) で [2,1,1] 円 17,317/25,798 kept q
    列制限2次式の根ペア何らかの不変量があるか理論的検討。
 3. colfull8 による (8,14)@24 列満杯 run（position(8) 下界）——本項の
    速度改善を実際の未確定エントリに投入。
+
+## 再掃番注記（2026-12-12 1705z・高速レーン）
+
+本項目は K2208 として出版された（commit b13a8ba1・2026-12-12T16:51Z）が、
+同番号が main 先着の `K2208-q6-window-1e6-supply.md`（commit ecc8f342・
+16:44Z・three-row q6 window・高速レーン）に使用済みだったため、AGENTS.md
+のK番号規則（main 先着は変更しない・後着を再掃番）に従い **K2211 に
+再掃番**した（旧ファイル `K2208-colfull8-mirror-slope.md` は削除・
+K2170/K2195 の参照と 1555z log を更新）。内容は id とこの注記以外は
+無変更。キット `2d-colfull8-mirror-slope-1555z-20261212` はK番号を本文に
+含まないため無影響（grep 確認済み）。コミットメッセージ内の旧表記は
+歴史的一次資料としてそのまま。
