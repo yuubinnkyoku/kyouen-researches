@@ -43,6 +43,11 @@ dihedral 8変換ごとに変換後の bbox で配置域を正確に掃引する�
   （minNewLower 37/39/49・output/x6_overclaim.json）。
 - **X7 1805z交差検証**: 1805z 30面の窓最大値を独立機械で再計算し
   30/30 一致（0ミスマッチ・output/x7_crosscheck_1805z.json）。
+- **X8 並走レーン新出版表との交差検証（出版後追加）**: 2015z/1958zレーンが
+  当検証中に出版した S₆₅/S₆₆/S₆₉ 窓表（sw65 2145・sw66 2211・sw69 2415の
+  計6,771エントリ・全face三角形）を修正機械で再計算し **全件一致**
+  （0ミスマッチ・output/x8_crosscheck_s65_s66_s69.json）。A1 のクランプ問題は
+  1915z再監査機械特有であり、並走レーンの出版表には影響しないことを確認。
 
 ## A1（新規発見）: 出版窓機械のクランプによる5面の見逃し
 
@@ -107,7 +112,7 @@ node indep_xcheck_1915z.js                        # X2..X7（出力は ../output
 node extract_addendum_2020z.js                    # A1 5面 addendum
 ```
 
-本キット出版時点で、パラメータ化後のスクリプトによる再実行の出力12ファイルが
+本キット出版時点で、パラメータ化後のスクリプトによる再実行の出力12ファイル（x8 を除く）が
 すべて本キット output/ と byte-exact であることを確認済み（独立機械2回 +
 repo レイアウトでの E2E シミュレーション1回）。
 
@@ -118,5 +123,5 @@ repo レイアウトでの E2E シミュレーション1回）。
 - `scripts/indep_xcheck_1915z.js` — 独立検証本体（X2..X7）
 - `scripts/indep_lib.js` — 共有ライブラリ（窓機械・述語・baseline構成）
 - `scripts/extract_addendum_2020z.js` — A1 5面証人の抽出・検証
-- `output/` — rerun_check, x2..x7, addendum_5faces, addendum_claim_30x3{2..6}（12ファイル）
+- `output/` — rerun_check, x2..x7, addendum_5faces, addendum_claim_30x3{2..6}, x8_crosscheck_s65_s66_s69（13ファイル）
 - `MANIFEST-sha256` — 当キット全ファイルの sha256

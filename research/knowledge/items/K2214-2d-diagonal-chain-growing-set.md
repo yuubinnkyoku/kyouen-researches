@@ -1,6 +1,6 @@
 ---
 id: K2214
-title: "対角連鎖 a=29..58 は単一の成長集合（入れ子構造の機械検証: witness(a) ⊂ witness(a+1)・|S₅₈ ∩ [0,a)²| = a+7 は a=55..58 のみ成立・1805z erratum）+ スライディングウィンドウ制限による 298件の下限一斉更新（cap(52,52) ≥ 61・cap(19,58) ≥ 48・cap(28,58) ≥ 61・cap(32,49) ≥ 59 など）+ 訂正: extras(40) の box-fit は a≥40 の対角で 60 を与え K2160 1645z の「a=41..51 既知最良」は過大"
+title: "対角連鎖 a=29..58 は単一の成長集合（入れ子構造の機械検証: witness(a) ⊂ witness(a+1)・|S₅₈ ∩ [0,a)²| = a+7 は a=55..58 のみ成立・1805z erratum）+ スライディングウィンドウ制限による 298件の下限一斉更新（cap(52,52) ≥ 61・cap(19,58) ≥ 48・cap(28,58) ≥ 61・cap(32,49) ≥ 59 など）+ 訂正: extras(40) の box-fit は a≥40 の対角で 60 を与え K2160 1645z の「a=41..51 既知最良」は過大 + 2020z第三者検証: 全軸PASS・出版窓機械のW0/B0クランプが横長証人族で5面 (30,32..36) ≥ 48 を見逃し（addendum補完・erratum 5件）"
 kind: theorem
 status: proved
 topics: [circle-4, collinear-4, 2d-grid, capacity, diagonal-law, lower-bound, explicit-witness, embedding, growing-set, machine-checked]
@@ -79,6 +79,15 @@ artifacts:
 - path: research/experiments/2d-diagonal-chain-ext-2015z-20261212/output/indep_sw66_verify.json
   role: verification
   note: 独立JS検証器（float64厳密・座標≤66）による12/12 WITNESS-OK（sw65 側は indep_sw65_verify.json 9/9）
+- path: research/experiments/2d-window-restriction-complete-baseline-1915z-thirdparty-xcheck-2020z-20261212/README.md
+  role: verification
+  note: 1915z完全baselineキットの第三者検証（XCHECK_1915Z OK・全軸PASS・RERUN byte-exact・A1 5面addendum・erratum 5件・repo checkoutのみで全再現可能なpub_sources.json+assemble_pub.js）
+- path: research/experiments/2d-window-restriction-complete-baseline-1915z-thirdparty-xcheck-2020z-20261212/pub_sources.json
+  role: data
+  note: 入力72ファイル（71消費+audit_out_1805z）のrepo パス・git blob SHA-1 ピン（輸送検証 X1・72/72一致）
+- path: research/experiments/2d-window-restriction-complete-baseline-1915z-thirdparty-xcheck-2020z-20261212/output/addendum_5faces.json
+  role: verification
+  note: A1: 出版窓機械クランプ見逃し5面 (30,32)..(30,36) ≥ 48（baseline 47・box:extras2 a=30）の抽出・両系統述語違反0（各C(48,4)=194,580組・extras32族再検査211,876組違反0）
 scope: >-
   曲線4点ゲーム（q=4）の2D格子容量。すべて構成的証人（存在主張）・
   UNSAT なし。入れ子構造は有限範囲 a=29..66 の機械検証（全称化
@@ -308,6 +317,53 @@ S₆₅/S₆₆ のスライディングウィンドウ制限（sw65_table 2145�
   出版 verify_witness.py（Python 完全整数）で **21/21 WITNESS-OK**
   （両系統完走・1830z の第二系統喪失 285件とは別物）。
 
+## 1915z完全baselineキットの第三者検証（2020z 長期レーン・xcheck）
+
+キット `research/experiments/2d-window-restriction-complete-baseline-1915z-thirdparty-xcheck-2020z-20261212/`。
+検証器は出版キットscriptsとコード共有ゼロの独立実装（窓機械はクランプなし・
+変換ごとのbboxで正確掃引・機械自体は負の配置込みブルートフォースと全比較
+セルフテスト済み・述語はBigInt Bareiss主系統+float64余因子展開副系統）:
+
+- **X1 輸送**: 入力72ファイル（face表7・box源3・窓表2・証人族59・
+  audit_out_1805z）の git blob SHA が repo listing と全件一致。
+- **RERUN**: 出版 reaudit.js・reaudit2.js を独立機械で再実行し、出力5
+  ファイル+証人81ファイルが出版 MANIFEST-sha256 と全件 byte-exact。
+- **X2**: sw58表 1711/1711・sw64表 2080/2080 完全再現（0ミスマッチ）。
+- **X4**: 出版81主張（windowMax・baseline・family attribution）81/81
+  完全一致・w<7 改善0（report_only.json と整合）。
+- **X5**: 出版81証人を9,086,953組の禁止4点組まで全検査し違反0・
+  provenance（family×窓の部分集合再生）・盤内・重複なし・補題S 81/81 PASS。
+- **X6/X7**: 過剰主張0（1735z 298・1805z 30・1830z 334）・1805z 30面
+  交差検証 0ミスマッチ。
+- **X8（並走レーン交差）**: 当検証中に並走2015z/1958zレーンが出版した
+  S₆₅/S₆₆/S₆₉窓表（2145+2211+2415=6,771エントリ・全face三角形）を
+  修正機械で再計算し全件一致。A1のクランプ問題は1915z再監査機械特有で
+  並走レーンの出版表は影響受けず。
+- **A1（新規発見）**: 出版窓機械は全8 orientationに WW=min(w,W0),
+  BB=min(b,B0)（元orientationのスパン）のクランプを適用するため、
+  横長証人族の転置orientationでy方向スパンが切り詰められる。extras32
+  （タイトボックス32×31）では (30,b≥32) 面が過小評価され、**5面
+  cap(30,32)=cap(30,33)=cap(30,34)=cap(30,35)=cap(30,36) ≥ 48**
+  （baseline 47・box:extras2 a=30）が見逃されていた。独立修正機械の
+  走査レベル差分はこの5面のみ（sw58/sw64表・81主張・1805z 30面は
+  すべて0差分＝他の出版値は不変）。5証人は出版 extras32 証人の窓部分
+  集合で、両系統述語で各194,580組違反0・補題S(30,32)=75 も確認。
+  2015z/1958zレーンの新出版ソース（S₆₅/S₆₆/S₆₉表・chain 65..69 box・
+  S₆₇ 312面）を加えても改善のまま（sw69(30,32..36)=41/43/44/44/46 < 48・
+  box-fit不可・312面はw≥36）。S₆₅/S₆₆/S₆₉表自体は修正機械と6,771/6,771
+  全件一致（X8・並走レーンの表はクリーン）。
+- **Errata 5件**: E1 newfaces_1915z.json の generated 日付誤記
+  （2026-12-19→正しく2026-12-12）・E2 report_only.json の生成スクリプト
+  不在・E3 reaudit2.js コメント「82」が実際81（2箇所）・E4
+  audit_out_1805z.json が repo 上で63982B truncate の不正 JSON
+  （いずれのスクリプトからも未読・計算への影響なし・blob SHAはそのまま
+  pin）・E5 出版scriptsがsandbox絶対パス参照かつ入力71ファイル非同梱
+  （repo だけから再実行不能）→ 当キットが pub_sources.json +
+  assemble_pub.js（SHA検証付き組み立て）で解消し repo checkout のみで
+  全再現可能（出力12ファイルbyte-exactをE2E検証済み）。
+
+判定: **XCHECK_1915Z OK**（全軸 PASS・addendum 5面で補完）。
+
 ## エピステミック状態
 
 - 298件の下限はすべて構成的証人（存在主張）・UNSAT なし。
@@ -346,6 +402,12 @@ S₆₅/S₆₆ のスライディングウィンドウ制限（sw65_table 2145�
   1958z の318面は S₆₉ ⊇ S₆₇ により本項 312+3+3面を値で単調被覆すると
   みられる（全件照合・witness(68)/(69) の byte-exact 照合・主張一本化は
   次回レーンの課題・2015z ログ Addendum 1 追記に記録）。
+- 1915z 81面は 2020z 第三者検証で全軸再検証済み（XCHECK_1915Z OK・
+  RERUN byte-exact・9,086,953組違反0）。**A1 addendum 5面 (30,32..36) ≥ 48
+  は構成的証人**（出版 extras32 証人の窓部分集合・両系統違反0・走査差分は
+  この5面のみ）。出版窓機械のクランプは横長証人族（W0>B0）でのみ過小評価
+  しうるため、今後の横長族監査では変換ごとのbbox掃引が必須（当キット
+  scriptsが参照実装）。
 - check.py/build.py 未実行（repo checkout なし・慣例開示）。
 
 ## 未解決（次回候補）
@@ -382,6 +444,8 @@ S₆₅/S₆₆ のスライディングウィンドウ制限（sw65_table 2145�
    第三者検証も同セッションで完了（XCHECK_1710 OK・全軸 PASS・
    `research/experiments/2d-diagonal-chain-ext-1710z-thirdparty-xcheck-1805z-20261212/`・
    K2160 item に検証セクション反映）。1915z 完全baselineキットの第三者
-   検証は次回候補（sw58/sw64 再現・81証人・過剰主張チェック軸）。
+   検証は次回候補（sw58/sw64 再現・81証人・過剰主張チェック軸）~~ →
+   **2020z 長期レーンで完了**（XCHECK_1915Z OK・全軸 PASS・A1 5面addendum・
+   erratum 5件・上記セクション）。
 6. extras41.. 証人族の延長と、その窓制限による w=38..40 バンドの
    新規下限（extras39/38 が w=35..37 バンドを与えたのと同型）。
