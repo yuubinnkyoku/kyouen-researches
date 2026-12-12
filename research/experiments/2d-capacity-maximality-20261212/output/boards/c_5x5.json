@@ -1,0 +1,76 @@
+{
+ "a": 5,
+ "b": 5,
+ "n": 25,
+ "nCol": 64,
+ "nCirc": 762,
+ "levels": [
+  {
+   "T": 15,
+   "status": "UNSAT",
+   "nodes": 19930,
+   "ms": 11
+  },
+  {
+   "T": 14,
+   "status": "UNSAT",
+   "nodes": 31709,
+   "ms": 7
+  },
+  {
+   "T": 13,
+   "status": "UNSAT",
+   "nodes": 47867,
+   "ms": 3
+  },
+  {
+   "T": 12,
+   "status": "UNSAT",
+   "nodes": 71307,
+   "ms": 8
+  },
+  {
+   "T": 11,
+   "status": "UNSAT",
+   "nodes": 109450,
+   "ms": 7
+  },
+  {
+   "T": 10,
+   "status": "UNSAT",
+   "nodes": 167585,
+   "ms": 11
+  },
+  {
+   "T": 9,
+   "status": "SAT",
+   "nodes": 1584,
+   "ms": 0,
+   "witness": [
+    0,
+    1,
+    2,
+    9,
+    11,
+    13,
+    15,
+    22,
+    24
+   ],
+   "witnessOrig": [
+    0,
+    1,
+    2,
+    9,
+    11,
+    13,
+    15,
+    22,
+    24
+   ],
+   "verified3d": true
+  }
+ ],
+ "reordered": false,
+ "capacity": 9
+}
