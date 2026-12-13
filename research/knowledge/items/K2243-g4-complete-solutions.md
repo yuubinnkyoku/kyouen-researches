@@ -1,6 +1,6 @@
 ---
 id: K2243
-title: "G₄(0,c) の完全解（c ≤ 150 偶数全走査）+ 最小ノルム公式: (1) d=4 固定ノルムゲーム（禁止 = 8点組で Σt=0 ∧ Σt²=c・盤面 B_n={−n..n}）を偶数 c ∈ {2,…,150} で完全走査し、非剛性34ゲーム・剛性41ゲームを確定。最小非剛性は c=60（a=−(c+2)/4 系の球面ゲームでは非剛性最小・禁止 {−4,−3,−2,−1,1,2,3,4} 唯一・D∞=1・s(n)=2n for n≥4）。剛性は c<60 の偶数全部 + {62,64,66,70,74,80,82,86,90,94,104,110}。D∞ は c=132/148 で 8 まで増加。交差検証 34ゲーム×n∈{n₀,n₀+1} の68点で census が骨格予測と全一致・定理B（2n+1 ≤ k + 2C(k,6)/7）全点 OK・naive 全数列挙交叉も一致（G₄(0,60) n=4・G₄(0,68) n=5）。(2) 最小ノルム公式: 2d 個の相異なる零和整数の Σt² 最小値は d(d+1)(2d+1)/3、等号 witness は {±1,…,±d} のみ。d=3,4,5 で機械確定（28/60/110・witness 唯一・d=5 は [−11,11] の10点組一括完全走査 27,718組）。一般 d は交換引数 (s,t)→(s+1,t−1) の証明概略つき予想と明記。帰結: 各次元 d の最初の非自明ゲームは G_d(0, d(d+1)(2d+1)/3)（禁止={±1,…,±d} のみ・D∞=1・s(n)=2n for n≥d）"
+title: "G₄(0,c) の完全解（c ≤ 150 偶数全走査）+ 最小ノルム公式: (1) d=4 固定ノルムゲーム（禁止 = 8点組で Σt=0 ∧ Σt²=c・盤面 B_n={−n..n}）を偶数 c ∈ {2,…,150} で完全走査し、非剛性34ゲーム・剛性41ゲームを確定。最小非剛性は c=60（a=−(c+2)/4 系の球面ゲームでは非剛性最小・禁止 {−4,−3,−2,−1,1,2,3,4} 唯一・D∞=1・s(n)=2n for n≥4）。剛性は c<60 の偶数全部 + {62,64,66,70,74,80,82,86,90,94,104,110}。D∞ は c=132/148 で 8 まで増加。交差検証 34ゲーム×n∈{n₀,n₀+1} の68点で census が骨格予測と全一致・定理B（2n+1 ≤ k + 2C(k,6)/7）全点 OK・naive 全数列挙交叉も一致（G₄(0,60) n=4・G₄(0,68) n=5）。(2) 最小ノルム公式: 2d 個の相異なる零和整数の Σt² 最小値は d(d+1)(2d+1)/3、等号 witness は {±1,…,±d} のみ。d=3,4,5 で機械確定（28/60/110・witness 唯一・d=5 は [−11,11] の10点組一括完全走査 27,718組）。一般 d は第3pushで完全証明に昇格（K2244・ブロック分解+両端交換+2ブロックgap-1の整数性強制）。帰結: 各次元 d の最初の非自明ゲームは G_d(0, d(d+1)(2d+1)/3)（禁止={±1,…,±d} のみ・D∞=1・s(n)=2n for n≥d）"
 kind: computation
 status: computed
 date: 2026-12-13
@@ -10,7 +10,7 @@ aliases:
 - complete solution of fixed-norm games G4(0,c) for even c up to 150: 34 non-rigid games (minimum c=60 with unique forbidden set {-4,-3,-2,-1,1,2,3,4}, D_inf=1, s(n)=2n for n>=4) and 41 rigid games (all even c<60 plus 62,64,66,70,74,80,82,86,90,94,104,110)
 - D_inf for d=4 grows to 8 at c=132/148 within the scanned range; skeleton-census crosscheck at 68 points ALL PASS, theorem B (2n+1 <= k + 2C(k,6)/7) holds at every point
 - minimal-norm formula: the minimum of sum t^2 over 2d distinct zero-sum integers is d(d+1)(2d+1)/3, attained only by {+-1,...,+-d}; machine-established for d=3,4,5 (28/60/110, unique witness, d=5 by exhaustive scan of all 27,718 ten-point sets in [-11,11])
-- for general d the formula is a conjecture with a proof sketch (exchange argument (s,t)->(s+1,t-1) reduces sum t^2 by 2(t-s-1)>0), not claimed as a theorem
+- the general-d formula was a conjecture with a proof sketch at the time of this item; it is now fully proved in K2244 (block decomposition + end-block exchange + gap-1 integrality)
 - consequence: the first non-trivial game in each dimension d is G_d(0, d(d+1)(2d+1)/3) with forbidden set {+-1,...,+-d} only, D_inf=1, s(n)=2n for n>=d
 relations:
 - type: supports
@@ -22,6 +22,9 @@ relations:
 - type: related
   target: K2242
   note: "d=4 では 2モーメント族 G₄(0,c) は球面ゲームの envelope（e₃ 不変量を無視した過大な禁止集合）。本走査は envelope 族の骨格定理適用の実例"
+- type: related
+  target: K2244
+  note: "最小ノルム公式の一般 d 完全証明（第3push）。本項の d=3,4,5 機械確定を全 d に昇格・d=6,7 の完全列挙も追加"
 artifacts:
 - path: research/experiments/parabola-ddim-moment-curve-0735z-20261213/output/skeleton_d4_results.json
   role: data
@@ -88,7 +91,7 @@ c=60:1 / 68:2 / 72:2 / 76:2 / 78:1 / 84:3 / 88:2 / 92:2 / 96:3 / 98:2 / 100:2 /
 
 - c ≤ 150（d=4）の有限走査であり外挿ではない（骨格定理により各 c は
   有限計算で延長可能）。
-- 最小ノルム公式は一般 d では予想（証明概略つき）。d ≥ 6 の機械確定は未実施。
+- 最小ノルム公式は第3pushで一般 d の完全証明に昇格（K2244・d=6,7 の枝刈り完全列挙も追加済み）。
 - d=4 の 2モーメント族は球面ゲームの envelope（K2242）であり、幾何的な
   球面ゲーム解釈の過不足は不変量階梯の e₃ で決まる別課題。
 - 11×11 空盤・標準盤には無関係。verdicts 不消費。
