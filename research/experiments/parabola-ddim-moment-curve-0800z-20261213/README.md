@@ -1,12 +1,16 @@
 # parabola-ddim-moment-curve-0800z-20261213
 
 0735z レーン「d次元モーメント曲線の球面ゲーム」（K2240–K2246）の続きとして、
-0800z セッションが完了した 2 成果のキット。
+0800z セッションが完了した 3 成果のキット。
 
 1. **G_d(0, min+2d) の完全解**（K2247・proposition/proved・全 d≥2）:
    第2最小ノルムゲームの s(n)・K(n)・真の安定化長の全称決定。
 2. **K(n) 同伴表**（K2248・computation/computed・69ゲーム）:
    既出版の s(n) 完全解（K2241/K2243）の最大側（K(n)=2n+1−d∞）を全ゲームで確定。
+3. **第3最小ノルム定理の一般 d 証明**（K2246 amend・proposition/proved・全 d≥2）:
+   pred(A) の完全特徴づけ（4対 P1–P4）+ チェーン論法で第5push の機械確定
+   （d=2..7）を全称証明に昇格。エラッタ（pred(A) 第4ノルム min+6d+2→min+6d+4）
+   を訂正。
 
 用語は 0735z キットと同じ: s(n) = 飽和 safe 集合の最小サイズ、
 K(n) = safe 集合の最大サイズ（最大 safe は自動的に飽和するので max 飽和 safe に一致）、
@@ -64,14 +68,56 @@ d=3（偶数 c=2..118・非剛性35ゲーム・K2241）と d=4（偶数 c=2..150
   69 ゲーム×2点で検証。
 - C4: 盤サイズ ≤15 のゲームは bitmask 全数列挙ヒストグラムでも交叉（第三系統）。
 
+## 成果3: 第3最小ノルム定理の一般 d 証明（K2246 amend）
+
+第5push（0735z）で d=2..7 完全列挙 + d=2..9 pred 解析により機械確定していた
+第3最小ノルム μ₃ を、**pred(A) の完全特徴づけ（補題 L1）+ チェーン論法
+（補題 L2）により全 d≥2 で完全証明**した（K2246 を computation/computed から
+proposition/proved に amend）。
+
+**補題 L1（pred(A) の完全特徴づけ・全 d≥2）**: CE(T)=A となる
+T = A∖{x,y}∪{x−1,y+1} について、相異性（x−1,y+1∉A）から
+x∈{−(d+1),−(d−1),0}・y∈{−(d+1),−2,d}。ブロック構造から x=0 は常に
+不成立（first block が {−(d+1)} 単独になり top が x−1=−1 と不整合）・
+y=−(d+1) は y>x で不可能。有効対はちょうど:
+
+| 対 | 条件 | norm |
+|----|------|------|
+| P1=(−(d+1),−2) | d≥3 | min+4d |
+| P2=(−(d−1),−2) | d≥4 | min+4d−4 |
+| P3=(−(d−1),d) | d≥3 | min+6d |
+| P4=(−(d+1),d) | 全 d≥2 | min+6d+4 |
+
+各1 witness・pred(B)=鏡像。**エラッタ**: 旧 K2246 本文の第4ノルム
+「min+6d+2」は転写誤記で正しくは **min+6d+4**（出版ログは最初から正しい）。
+
+**補題 L2（チェーン論法）**: K2244 の終端分析（CE 不能な零和 2d 集合は
+minset のみ）+ K2245 の pred(minset)={A,B,C} により、min+2d < norm < μ₃ の
+集合は存在せず（チェーン最終前が {A,B} に固定され、その前は pred(A)∪pred(B)
+の最小ノルム ≥ μ₃ で矛盾）、norm=μ₃ の集合はチェーン長 ≤ 2 で
+pred(A)∪pred(B)∪{C} に帰着して witness 数が確定する:
+**μ₃ = d=2: min+4d+2（C のみ）・d=3: min+4d・d≥4: min+4d−4（鏡像2組）**。
+
+機械検証（`scripts/thirdnorm_theorem_check.py`・`output/thirdnorm_theorem_check.log`・ALL PASS・~0.4s）:
+- **W1**（d=2..12）: pred(A)/pred(B) のブルートフォース列挙が L1 の予言と
+  厳密一致（4対の構造・ノルム公式・各1 witness・鏡像）。
+- **W2**（d=2..7）: 独立枝刈り全数列挙でスペクトル [min,μ₃] がちょうど
+  {min, min+2d, μ₃}・witness 数 {1,2,w₃}・witness 同一性を確認
+  （列挙総数は各 d ちょうど5組・d=2 は4組 = [min,μ₃] の完全リスト）。
+- **W2x**（d=2..5）: 枝刈り DFS が naive 全数列挙と完全一致。
+- **W3**（d=2..8・各40 random）: 正準交換チェーンの minset 到達・厳密減少。
+- **W4**（d=2..12）: pred(minset)={A,B,C}・μ₃ 公式・witness 数・同一性。
+
 ## ファイル
 
 - `scripts/min2d_complete_theorem.py` — 成果1の検証器（V1–V5）
 - `scripts/dmin_companion.py` — 成果2の計算・検証器（C1–C4）
 - `scripts/naive_xcheck.py` — 枝刈り列挙の naive 交叉
+- `scripts/thirdnorm_theorem_check.py` — 成果3の検証器（W1–W4+W2x）
 - `output/min2d_theorem_check.log` / `.json` — 成果1の検証ログ・結果
 - `output/dmin_companion.log` / `dmin_companion_results.json` — 成果2の検証ログ・全ゲームデータ
 - `output/naive_xcheck.log` — 交叉ログ
+- `output/thirdnorm_theorem_check.log` / `.json` — 成果3の検証ログ・結果
 - `MANIFEST-sha256` — 各ファイルの SHA-256
 
 ## 再現
@@ -79,6 +125,7 @@ d=3（偶数 c=2..118・非剛性35ゲーム・K2241）と d=4（偶数 c=2..150
 ```sh
 python3 scripts/min2d_complete_theorem.py   # ~0.5s
 python3 scripts/naive_xcheck.py             # ~1s
+python3 scripts/thirdnorm_theorem_check.py  # ~0.4s
 # dmin_companion は 0735z キットの出版骨格JSON 2本を実行場所に置く:
 #   research/experiments/parabola-ddim-moment-curve-0735z-20261213/output/skeleton_d3_evenfull_results.json
 #   research/experiments/parabola-ddim-moment-curve-0735z-20261213/output/skeleton_d4_results.json
@@ -88,5 +135,7 @@ python3 scripts/dmin_companion.py           # ~20s
 ## エピステミック状態
 
 - K2247 は全称（紙証明+機械検証 d=2..7）。K2248 は有限完全計算（c≤118/150・外挿でない）。
+- K2246 は 0800z amend で全称証明に昇格（紙証明 L1+L2・機械検証 W1–W4 は
+  d=2..12・W2 独立全数列挙は d=2..7）。第4最小以降は未解析。
 - 11×11 空盤・標準盤には無関係。verdicts 不消費。
 - check.py/build.py は repo checkout 無いため未実行（慣例開示）。

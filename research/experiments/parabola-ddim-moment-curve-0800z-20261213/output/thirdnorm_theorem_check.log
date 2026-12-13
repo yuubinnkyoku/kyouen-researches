@@ -1,0 +1,46 @@
+=== 第3最小ノルム定理（一般 d ≥ 2）の機械検証 — 0800z 第2push ===
+--- W1: pred(A)/pred(B) 完全特徴づけ (d=2..12) ---
+W1 d=2: pred(A) norms [26] exact=True unique=True formula=True mirrorB=True PASS
+W1 d=3: pred(A) norms [40, 46, 50] exact=True unique=True formula=True mirrorB=True PASS
+W1 d=4: pred(A) norms [72, 76, 84, 88] exact=True unique=True formula=True mirrorB=True PASS
+W1 d=5: pred(A) norms [126, 130, 140, 144] exact=True unique=True formula=True mirrorB=True PASS
+W1 d=6: pred(A) norms [202, 206, 218, 222] exact=True unique=True formula=True mirrorB=True PASS
+W1 d=7: pred(A) norms [304, 308, 322, 326] exact=True unique=True formula=True mirrorB=True PASS
+W1 d=8: pred(A) norms [436, 440, 456, 460] exact=True unique=True formula=True mirrorB=True PASS
+W1 d=9: pred(A) norms [602, 606, 624, 628] exact=True unique=True formula=True mirrorB=True PASS
+W1 d=10: pred(A) norms [806, 810, 830, 834] exact=True unique=True formula=True mirrorB=True PASS
+W1 d=11: pred(A) norms [1052, 1056, 1078, 1082] exact=True unique=True formula=True mirrorB=True PASS
+W1 d=12: pred(A) norms [1344, 1348, 1372, 1376] exact=True unique=True formula=True mirrorB=True PASS
+--- W2: スペクトル独立全数列挙 (d=2..7) ---
+W2 d=2: spectrum[min..mu3]=[10, 14, 20] counts=[1, 2, 1] (enum 4 sets) PASS
+W2 d=3: spectrum[min..mu3]=[28, 34, 40] counts=[1, 2, 2] (enum 5 sets) PASS
+W2 d=4: spectrum[min..mu3]=[60, 68, 72] counts=[1, 2, 2] (enum 5 sets) PASS
+W2 d=5: spectrum[min..mu3]=[110, 120, 126] counts=[1, 2, 2] (enum 5 sets) PASS
+W2 d=6: spectrum[min..mu3]=[182, 194, 202] counts=[1, 2, 2] (enum 5 sets) PASS
+W2 d=7: spectrum[min..mu3]=[280, 294, 304] counts=[1, 2, 2] (enum 5 sets) PASS
+--- W2x: 枝刈り列挙の naive 交叉 (d=2..5) ---
+W2x d=2: pruned=4 naive=4 PASS
+W2x d=3: pruned=5 naive=5 PASS
+W2x d=4: pruned=5 naive=5 PASS
+W2x d=5: pruned=5 naive=5 PASS
+--- W3: 正準交換チェーン (d=2..8・各40) ---
+W3 d=2: chain->minset 40/40 strict-decrease 40/40 PASS
+W3 d=3: chain->minset 40/40 strict-decrease 40/40 PASS
+W3 d=4: chain->minset 40/40 strict-decrease 40/40 PASS
+W3 d=5: chain->minset 40/40 strict-decrease 40/40 PASS
+W3 d=6: chain->minset 40/40 strict-decrease 40/40 PASS
+W3 d=7: chain->minset 40/40 strict-decrease 40/40 PASS
+W3 d=8: chain->minset 40/40 strict-decrease 40/40 PASS
+--- W4: μ₃ 公式の pred 経由確認 (d=2..12) ---
+W4 d=2: pred(minset)=ABC:True mu3=20 (exp 20) witnesses=1 (exp 1) identity=True PASS
+W4 d=3: pred(minset)=ABC:True mu3=40 (exp 40) witnesses=2 (exp 2) identity=True PASS
+W4 d=4: pred(minset)=ABC:True mu3=72 (exp 72) witnesses=2 (exp 2) identity=True PASS
+W4 d=5: pred(minset)=ABC:True mu3=126 (exp 126) witnesses=2 (exp 2) identity=True PASS
+W4 d=6: pred(minset)=ABC:True mu3=202 (exp 202) witnesses=2 (exp 2) identity=True PASS
+W4 d=7: pred(minset)=ABC:True mu3=304 (exp 304) witnesses=2 (exp 2) identity=True PASS
+W4 d=8: pred(minset)=ABC:True mu3=436 (exp 436) witnesses=2 (exp 2) identity=True PASS
+W4 d=9: pred(minset)=ABC:True mu3=602 (exp 602) witnesses=2 (exp 2) identity=True PASS
+W4 d=10: pred(minset)=ABC:True mu3=806 (exp 806) witnesses=2 (exp 2) identity=True PASS
+W4 d=11: pred(minset)=ABC:True mu3=1052 (exp 1052) witnesses=2 (exp 2) identity=True PASS
+W4 d=12: pred(minset)=ABC:True mu3=1344 (exp 1344) witnesses=2 (exp 2) identity=True PASS
+ALL PASS
