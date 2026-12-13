@@ -17,8 +17,15 @@ At this kit's publication time the owner-side 20423 completion record
 (gather + CSV) had NOT yet been published on main (HEAD `840bbf19`,
 09:53:33Z). This kit is therefore the third-party verification of
 the completed lane's raws; the CSV byte-identity cross-check against
-the owner's completion CSV (the 20417-pattern final step) remains
-OPEN and is left to the next session once the owner record lands.
+the owner's completion CSV (the 20417-pattern final step) remained
+OPEN at this kit's publication time and was CLOSED at ~10:30Z the
+same day by the owner session: the owner-side completion kit
+(`research/experiments/n11-20423-lane-completion-1000z-20261213/`,
+commits 97f7fa19..f06ace54) published `output/results-gate-20423.csv`
+GIT-BLOB-IDENTICAL to this kit's copy (git blob sha1
+a87beea5a97a2bc96fcd1c8280e3a6f154e4ba1b, 4960 bytes, header + 58
+rows, verified on both sides against the repo tree). Closure record:
+`n11-20423-lane-completion-1000z-20261213/output/crosscheck-0800z-xcheck-closure.md`.
 
 ## Results (all deterministic, stdlib only, run twice byte-identical)
 
