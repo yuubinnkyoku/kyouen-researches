@@ -1,11 +1,14 @@
 # MANIFEST-sha256 (kit parabola-ddim-moment-curve-s0-fm-multi-1415z-20261213)
 # addendum: Theorem W' (F(p,q) constructive chains, both branches) — scripts 3 + outputs 2 added, README amended
 # addendum 2: Lemma N' (F(p,q) T(m)-absorption) — script 1 + output 1 added, README amended
-c4db0865878f752abd84aa4c103d735df77a930cf8eb3746514fa045a3cd46ce  README.md
+# addendum 3: Proposition O (F-spectrum ordering) — script 1 + output 1 added, README amended
+1f877cefe7c598115172045e6cfe284ddc3ba55d2cb5dc773e1c435dac0dffbf  README.md
 6dde1488023df371b48600ebab6b03525cfc81613aad4f59088f9afc985dada5  scripts/d2m_mu14_check.py
 a7040f60864b20a6f4f83586c473ebffd698dea9750f0cf5db1ffda9b26f4639  scripts/fm_family_check.py
+97888605631dc95b69a073b727c9b32bc0a4b386df41e669a9bc880721bf1a35  scripts/fpq_absorption_check.py
 6fb6afe0e59cd100eb2f422e278d53cd990f186346259d9d067e6319dab55492  scripts/fpq_chain_check.py
 c4f427b6504bc9c29a344a5b8e3d2d690915be4b1808713afa7488a5d5246001  scripts/fpq_chain_probe.py
+3bad008a111ca3cc670e8e7114be2c2dadd36b149fb75c6f344c6cdb81cfa59a  scripts/fpq_ordering_check.py
 a394f003e8919f24d9b8cab89db30a403ec74649d1a115c47cc3324feb87effb  scripts/fpq_right_probe.py
 92e13af0011684adba5a7a0eac6d3a8116f69947b25204613e443f5e60b56d48  scripts/intrusion_map.py
 ee49bfed18de2e8c231ace7ed5e8808e525018badcf07dbbd40a8059d9e3c2c8  scripts/s0_minnorm_theorem.py
@@ -13,5 +16,6 @@ ee49bfed18de2e8c231ace7ed5e8808e525018badcf07dbbd40a8059d9e3c2c8  scripts/s0_min
 762e6dcd3140acd601345674250166e30a58ad1134291ebfc1c37e7fcd3e7deb  output/fm_family_check_output.txt
 764513f7ed5f166c7fb8a69156846dbb32aceaa098bf04132ad39eb3c553f6c7  output/fpq_absorption_output.txt
 9c6e0bd86d0d6c9447e2ad67ef2dad57943929ac769071ba6bcd0d2cb922490c  output/fpq_chain_output.txt
+5228867e947bd24bb7480b0d7a054f30baf1b6c89820b37bc27eba35c2557717  output/fpq_ordering_output.txt
 d2d1ca8efa0a81ae9c3b65d0711552d0dfcc65247d3283f50c1afe9b2a3aeeea  output/fpq_probe_output.txt
 d6ff5e2a17b14ab0ddd182ec802f7f7affe6944967642ea11f0459bb98c1d92f  output/intrusion_map_output.txt
