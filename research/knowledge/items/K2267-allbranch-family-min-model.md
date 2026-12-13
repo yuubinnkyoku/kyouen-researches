@@ -1,0 +1,48 @@
+id: K2267
+title: "全レジッド family-min モデル（Ê∪F・機械確定 d=2..70 全5037レジッド完全一致）: μ₂..μ₇ = 6最小 distinct of Ê（K2266 taxonomy の3型単一交換閉形式）∪ F（新 multi-exchange 族 F_U1:8d−2/F_U2:8d+2 (m=1)・F_V1:4d+8 (m=2)・F_V2:4d+6/F_V3:4d+10 (m=3) + K2264 の F_m4/F_m6 + sporadic6）。K2265 の一般分支モデルを m≤3・k=0・k=d 分支へ拡張し全レジッドで同一モデル。μ表は d=51..70 に拡張（既出版 d≤50 と2597/2597バイト一致・P₇境界監査2440レジッド violations=0）。分支別 piecewise 閉形式（k0/m1/m2/m3/kd）も機械抽出。amendment 1: F 族の値がスペクトル値であることは記号検証（S1–S4b 多項式恒等式）で全称化"
+kind: computation
+status: computed
+date: 2026-12-13
+experiment: research/experiments/parabola-ddim-moment-curve-s0-allbranch-1045z-20261213/
+topics: [geometry, parabola, d-dimensional, number-theory, spectrum, exchange-graph]
+aliases:
+- whole-register family-min model (machine-verified d=2..70, 5037 registers = every k=0..2d for every d=2..70, NO branch restriction): mu2..mu7 = the 6 smallest distinct values of Ê(d,k) ∪ F(d,k). Ê = parametric values of the K2266 taxonomy (types A/B/C, CAP=13d+40). F = explicit window-minus-holes multi-exchange constructions with closed-form inc: F_U1 window[−d−1,d+1]∖{−d,−d+2,d−1} inc 8d−2 and F_U2 window[−d−1,d+2]∖{−d,−d+2,d,d+1} inc 8d+2 (both fire on m=1 registers, i.e. k=1 and k=2d−1), F_V1 window[−d−2,d+1]∖{−d−1,−d,−d+1,d} inc 4d+8 (m=2), F_V2 window[−d−1,d+1]∖{−d+1,−d+2,d} inc 4d+6 and F_V3 window[−d−2,d+1]∖{−d−1,−d,−d+2,d} inc 4d+10 (m=3), plus K2264's F_m4 (4d+8, m=4) and F_m6 (40, m=6) and six small-d sporadic sets (explicit in model_check.py SPORADICS). Each F construction is machine-verified on every register where it fires (sum==s0, 2d distinct, inc==closed form; 484 value-adds over d=2..70, F-errs=0). Verification T3: EXACT on ALL 5037 registers, fail=0 — this closes K2265's data-only gap (small-m branches m<=3 and k=0/k=d branches) and subsumes the K2265 amendment-2 general-branch model (2162 residues) under one uniform model, extended from d<=50 to d<=70
+- mu-table extension (exact): the layered-BFS depth-6 table (exact through mu7 by K2258) extended from d=2..50 (published mu67_spectrum.tsv) to d=2..70. d<=50 part: byte-identical to the published table on the projection (d,k,mu2..mu7), 2597/2597 registers, independent fresh-process recomputation. d=51..70 part (2440 registers): single-run layered BFS + containment-boundary audit: with depth 7, layer P_7 contains no value below mu7 that is absent from P_1..P_6 (violations=0 on all 2440 extension registers) — a direct machine check of the K2258 depth-6 exactness boundary on the extension range. Max mu7 over all 5037 registers = 834 < CAP
+- branch-wise piecewise closed forms (machine-extracted from the exact d=2..70 table; OBSERVED except where noted, NOT claimed universal): k0: mu2..mu5 = 4d, 8d−4, 8d, 8d+4 (all d>=2), mu6 = 12d−12 (d>=5), mu7 = 12d−6 (d>=4); m1: 4d−2, 4d+2 (all d), 8d−8, 8d−4, 8d−2 (d>=3), 8d+2 (d>=4); m2: 4 (all d), 4d−4 (d>=3), 4d+2 (d>=4), 4d+8 (d>=5), 8d−12 (d>=6), 8d−8 (d>=6); m3: 6, 12 (d>=5), 4d−6, 4d+2 (d>=5), 4d+6 (d>=6), 4d+10 (d>=7); kd: 2d (all d), 4d−4, 4d, 4d+2 (d>=4), 6d−12 (d>=8), 6d−6 (d>=9). The k0 row's 6-value stable form is universal on the single-exchange side (K2266 corollary). An earlier observation that kd mu6 had a mod-3 periodic pattern is corrected: the extracted form is 6d−12 for d>=8 with small-d transition pieces. Full piecewise tables (including small-d transition pieces) in branch_formulas.tsv; witness diffs (removed/added points per mu value at d=12,15 for every branch) in branch_formulas.txt, showing which values are realized by type A/B/C single exchanges and which by F multi-exchanges (e.g. m1 d=12: mu6=94 is F_U1, mu7=98 is F_U2; m2 d=12: mu6=84, mu7=88 are type A)
+- verification runs: T1 taxonomy cross-check d=2..12 (165 registers) ALL PASS; T2 F constructions 484 value-adds valid+closed-form errs=0; T3 5037 registers exact=5037 fail=0; T5 mirror invariance table[(d,k)]==table[(d,2d−k)] ALL PASS; T4 max mu7=834<CAP. Runtimes: mu-table generation ~18 min (d=2..70), model_check ~10 s, P7 boundary audit ~11 min
+- F-family universality (symbolic verification, amendment 1): every F construction has all elements affine in d, so count/sum/norm are polynomials (degree <=3) verified as EXACT identities with Fraction arithmetic (f_family_symbolic.py, S1–S4b ALL PASS): S1 |X(d)|=2d, S2 sum(X(d))=d−k (target register k of the family), S3 norm(X(d))−norm(W_1(d))=claimed closed form, S4 no hole collisions for d>=2, S4b holes within the window for all d>=2. Hence each F value is a spectrum value of register (d,k) (k<=d) and of the mirror register (d,2d−k) (via −X, sum k−d) FOR ALL d>=2 — universal. This resolves promotion gap (a)
+- promotion gap (to universal): (a) RESOLVED (amendment 1, symbolic verification S1–S4b — F values are spectrum values universally), (b) the 6-smallest agreement (covering side) is machine-verified d<=70 only — beyond d>70 an unlisted multi-exchange family could in principle enter below the 6th value, (c) branch stable forms other than k0's single-exchange side are observations on d<=70; the taxonomy makes a universal derivation tractable (finite p0/t slices) but it is not carried out yet
+relations:
+- type: extends
+  target: K2265
+  note: "K2265 の family-min モデルを一般分支から全レジッド（m≤3・k=0・k=d を含む）へ拡張し、d≤50 から d≤70 へ延長。K2265 の残課題『small-m 分支・k=0/k=d 分支はモデルの範囲外（データのみ）』を解決"
+- type: depends-on
+  target: K2258
+  note: "μ表の層別BFS depth6 が μ₇ まで厳密な根拠（包含階層定理・全称）。拡張レンジ d=51..70 では P₇ 境界監査で直接機械検証"
+- type: depends-on
+  target: K2266
+  note: "Ê の値集合は K2266 taxonomy の3型閉形式（全称）から parametric 全列挙"
+- type: related
+  target: K2264
+  note: "F_m4/F_m6 は K2264 の明示構成の再掲。J/H/I/R/b/4d+2 の値は Ê に包含（K2266）"
+artifacts:
+- path: research/experiments/parabola-ddim-moment-curve-s0-allbranch-1045z-20261213/scripts/model_check.py
+  description: "主検証器（T1 taxonomy交叉・T2 F構成・T3 全レジッドモデル一致・T5 鏡映・T4 CAP）"
+- path: research/experiments/parabola-ddim-moment-curve-s0-allbranch-1045z-20261213/output/model_check.log
+  description: "T1–T5 ALL PASS・5037レジッド完全一致 fail=0"
+- path: research/experiments/parabola-ddim-moment-curve-s0-allbranch-1045z-20261213/output/mu_allbranch_d70_ext51_70.tsv
+  description: "μ₂..μ₇ 表拡張 d=51..70（2440行・列 d,k,m,s0,mu2..mu7）"
+- path: research/experiments/parabola-ddim-moment-curve-s0-allbranch-1045z-20261213/output/p7_boundary_all.log
+  description: "K2258 境界監査 d=51..70 全2440レジッド violations=0"
+- path: research/experiments/parabola-ddim-moment-curve-s0-allbranch-1045z-20261213/output/projection_match.log
+  description: "既出版 d≤50 表との 2597/2597 バイト一致の記録"
+- path: research/experiments/parabola-ddim-moment-curve-s0-allbranch-1045z-20261213/output/branch_formulas.tsv
+  description: "分支別 piecewise 閉形式の全形（k0/m1/m2/m3/kd・μ₂..μ₇）"
+- path: research/experiments/parabola-ddim-moment-curve-s0-allbranch-1045z-20261213/scripts/branch_formulas.py
+  description: "閉形式抽出器（witness 差分出力つき）"
+- path: research/experiments/parabola-ddim-moment-curve-s0-allbranch-1045z-20261213/scripts/p7_boundary_check.py
+  description: "包含境界監査スクリプト"
+- path: research/experiments/parabola-ddim-moment-curve-s0-allbranch-1045z-20261213/scripts/f_family_symbolic.py
+  description: "F 族の全称記号検証（S1–S4b・Fraction 厳密多項式恒等式・amendment 1）"
+- path: research/experiments/parabola-ddim-moment-curve-s0-allbranch-1045z-20261213/output/f_family_symbolic.log
+  description: "S1–S4b SYMBOLIC ALL PASS"

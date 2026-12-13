@@ -1,0 +1,113 @@
+# 2026-12-13 ddim-moment-curve-s0 allbranch 1045z（高速レーン）
+
+0845z レーン（K2264/K2265 出版・amendment 2 まで）の継続セッション。
+0915z レーン（mu4-xcheck / mu5-xcheck / mu6-determination / mu7-shallow の各キット）
+が並走している時期に開始。開始時点の main は 2e2bceeb（11:05Z・六角形レーン）、
+出版直前 HEAD は 041269ae（11:07:45Z・n11/六角形/放物線 n=34 の各レーンと並走・
+race merge を含む）。branch/PR なし・main 直接反映。
+
+## 目的の選定
+
+0845z セッションログの残課題と K2265 promotion gap (a) から
+「m≤3 分支・k=0/k=d 分支はモデルの範囲外（データのみ）」が最も情報価値が高いと判断:
+- 一般分支（4 ≤ m ≤ d−1）は K2265 amendment 2 で被覆済み。
+- m≤3・k=0・k=d は表はあるが予測構造がなく、全レジッド統一モデルの壁だった。
+- 有限実験で止めず taxonomy（全称）まで持ち上げられそうな題材だった。
+
+## 進行順
+
+1. **依存の再取得**: 0845z 公開キットから s0_minnorm_theorem.py
+   （candidate/norm_of/all_sets_norm_le/blocks_of）と mu4_hierarchy_check.py
+   （exchanges_of/layers/mus_from_layers）を再取得・動作確認。
+2. **μ表の独立再計算**: compute_mu_table.py で d=2..50 を新プロセスで再計算
+   （part1..4 に分割・約18分）。既出版 mu67_spectrum.tsv との投影比較で
+   2597/2597 レジッドバイト一致（output/projection_match.log）。
+   これは K2265 の表の再現性確認（アルゴリズム同一だがセッション・プロセス独立）。
+3. **単一交換の分類（定理T・taxonomy）**: window-minus-hole witness 上の
+   単一 2-exchange を (A) 両側ギャップ型 inc=2p(2d−a−b+p)、(B) hole+右ギャップ型、
+   (C) hole+左ギャップ型に完全分類（同側 2 点追加は和保存で不可能・穴は最大1点）。
+   紙証明 + T1 機械交叉（d=2..12 全165レジッドで parametric Ê == brute-force
+   full_E・ALL PASS）。K2264 の J/H/I/R 族と b-family・4d+2 は全て Ê に包含。
+4. **m≤3 分支の隙間発見**: m1 分支の μ₆/μ₇（8d−2, 8d+2）、m2 の μ₅（4d+8）、
+   m3 の μ₆/μ₇（4d+6, 4d+10）が単一交換で実現できないことを taxonomy で確認し、
+   明示的 window-minus-holes 構成（multi-exchange・和保存で分支を強制）で
+   F_U1/F_U2/F_V1/F_V2/F_V3 の 5 新族を発見。閉形式 inc は
+   T2 で d=2..70 全レジッド機械検証（484 value-adds・errs=0）。
+   小 d の sporadic 6 構成も明示列挙。
+5. **全レジッドモデル T3**: μ₂..μ₇ = 6最小 distinct of Ê∪F が
+   d=2..70 全 5037 レジッドで完全一致（fail=0・by-branch 辞書は空）。
+   T5 鏡映不変性・T4 CAP 正当化（max μ₇ = 834 < 13d+40）も ALL PASS。
+   μ表を d=70 まで拡張（part3/part4 で計算・mu_ext.tsv と d70 表の整合確認済み）。
+6. **包含境界監査（新規の健全性検査）**: 拡張レンジ d=51..70 全 2440 レジッドで
+   depth7 の層 P₇ に P₁..P₆ に現れない μ₇ 未満の値がないことを確認
+   （violations=0・計約11分・チャンク分割実行）。
+   K2258 depth6 厳密性の境界を拡張レンジで直接機械検証したもの。
+   ※ chunk 65..70 は 290s タイムアウトで d=68 まで到達後 d=69..70 を再実行
+   （インフラエラーで1 chunk 消滅した再実行もあり・全て冪等なので影響なし）。
+7. **分支別閉形式抽出**: branch_formulas.py で k0/m1/m2/m3/kd 各分支の
+   μ₂..μ₇ piecewise 線形閉形式を抽出（witness 差分つき・branch_formulas.tsv/.txt）。
+   kd 分支 μ₆ の「mod 3 周期」に見えた観察は抽出の結果 6d−12 (d≥8) 安定形で解消。
+   抽出器の piecewise() に末端重複バグ（最終 d が孤立片として二重計上）が
+   あり修正後に全分支の閉形式を確定。
+8. **系T-k0 の証明**: k=0 分支は (B)/(C) が空で単一交換 = (A) のみ。
+   p₀ = max(a, b+1) スライス解析で、d ≥ 5 かつ inc ≤ 12d−6 の値がちょうど
+   {4d, 8d−4, 8d, 8d+4, 12d−12, 12d−6} となることを証明
+   （p₀ ≥ 4 の下界は p₀ ≤ d では端点評価 16d−24、p₀ ≥ d+1 では y−x=1 強制で
+   2(d+1)(d+2)。中間の 2p₀(2d+1−p₀) ≥ 8(2d−3) という不小的な不等式は
+   大 p₀ で偽になるため、このケース分割が必要）。
+   これで k=0 分支の安定形は値側・被覆側（単一交換に限る）とも全称。
+
+## 出版
+
+- キット: research/experiments/parabola-ddim-moment-curve-s0-allbranch-1045z-20261213/
+  （scripts 6 本・output 6 本・README・MANIFEST-sha256）。
+  μ表の d≤50 部分は既出版とバイト一致のため再掲せず d=51..70 拡張のみ出版。
+- K2266（proposition・proved）: taxonomy + 系T-k0。
+- K2267（computation・computed）: 全レジッドモデル・拡張表・分支別閉形式。
+- K2265 amend（amendment 3）: promotion gap (d) RESOLVED・amendment history 更新。
+  本体主張・検証履歴は無変更。
+- K番号は出版前に search_code + list_commits（path 指定）で空き確認
+  （K2266/K2267 とも 0 件・knowledge 系コミットは六角形レーンの K2196 追記のみ）。
+
+## 第2push（同セッション継続）: F 族の全称記号検証
+
+- F 族の構成要素はすべて d のアフィン式なので count/sum/norm は d の多項式。
+  Fraction 厳密係数演算で S1（|X|=2d）・S2（sum=d−k・族の目標レジスタ）・
+  S3（norm(X)−norm(W₁)=宣言 inc）が**恒等式**として、S4（holes 相互衝突解は
+  d<2 のみ）・S4b（holes は window 内・全 d≥2 のアフィン不等式）が
+  構造条件として検証でき、**F 族の値が全 d≥2 でスペクトル値であることが全称的**に従う
+  （目標レジスタ k≤d と鏡映 2d−k で発火）。sporadic 6 は固定小 d 集合で自明に厳密。
+- これで K2267 の昇格課題 (a)（F 構成の値側の全称化）が解決。被覆側は d≤70 機械検証のまま。
+- 実装メモ: sympy 不在のため純 Python 多項式演算を実装。
+  Faulhaber 下端項で (L−1)L(2L+1)/6 と書くバグ（正しくは (L−1)L(2L−1)/6）を
+  数値交差で発見・修正（F_U1 d=12 の inc が 4732/3 という非整数値を吐いたことで検出）。
+- 出版: scripts/f_family_symbolic.py + output/f_family_symbolic.log をキットに追加、
+  README（エピステミック表を全称に更新）・MANIFEST 再生成・
+  K2267 amendment 1・本ログ追記。
+
+## 失敗・教訓
+
+- get_file_contents の戻りは result.content 内 type:"resource" 要素の
+  .resource.text に本文がある（要素直下の .text ではない）。
+  大 file（README.md 1.1MB）は「too large to display」+ download URL になる。
+  items/ ディレクトリ列挙は 1000 件で打ち切られるため、
+  番号空き確認には search_code を使う。
+- branch_formulas.py の piecewise() 末端重複バグ: 最終区間が端点に達したとき
+ 孤立片として再計上。修正は j == n−1 で break の 1 行。
+- p7 チャンク実行中に1件「Koyeb remote command」インフラエラーで
+  ファイル同期ごと消滅した chunk があった。timeout の rc=124 と区別して
+  再実行（冪等・重複チェックは violations の冪等性で担保）。
+- push 前に od/grep で CR 有無を確認（本セッションは全ファイル LF・問題なし）。
+  MANIFEST-sha256 はパスに ./ 接頭辞をつけない。
+
+## 次回候補（優先順）
+
+1. **m=1,2,3, kd 分支の安定形の全称化**: taxonomy は全称なので、
+   k0 と同じ p₀/t スライス解析を反復すれば各分支の安定 6 値集合が
+   全称決定できる見込み（候補パラメータが d によらず有限になることの証明が鍵）。
+   系T-k0 が雛形。これが最有力。
+2. **μ₈+ への拡張**: depth 8 の表と K2263 (j=8) データとの接続・
+   F 族の μ₈ 版（multi-exchange が増えるか）。
+3. **被覆の全称化（d > 70）**: multi-exchange の体系的一般下界
+   （T3 の一致が d>70 でも成り立つことの証明）。
+4. 優先リスト残り: D∞ 漸近則・d=4 レジッド走査・r 人対戦版・円・直線の整数論。
