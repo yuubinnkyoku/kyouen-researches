@@ -1,0 +1,109 @@
+n11 plan-alignment measurement (2026-12-13 0830Z census edition)
+================================================================
+
+Frozen update8 joint plan (repaired-joint-plan-update8.json, schema
+n11-night-repaired-joint-plan-update8-v1): union_size 31859, roots 19,
+third-move groups 2261, distinct selected S4 classes
+352, required_new_s5 31859.
+
+INDEX SPACE (settled): worklist s5_index and plan required_new_s5 are
+both indices into the dependency graph s5_masks table (962,525).
+All 63,758 worklist rows verified consistent (s5_index -> s5_masks ->
+"lo:hi" == row key); all plan indices have s4_cost parents (0 orphans).
+
+ADDRESSABILITY (the headline finding):
+  plan-required S5s with a worklist row : 5102 (16.0%)
+  plan-required S5s with NO worklist row : 26757 (84.0%)
+  plan-selected classes served by the worklist : 62 of 352
+  plan-selected classes NOT served : 290
+The probe worklist (789 serving classes, closure-candidate scoped) does
+not serve 290 of the 352 plan-selected S4 classes; their
+required children are unreachable by the current census lane program.
+Top requiring classes for the unaddressed subset (class: plan-required
+children with no worklist row): 18390:115; 24454:115; 10957:114; 11076:114; 14213:114; 14393:114; 15921:114; 18833:114; 20168:114; 21042:114; 21775:114; 23574:114; 23989:114; 24233:114; 24966:114
+
+PROGRESS on the addressable subset (5102 keys in the worklist key space):
+  measured LOSS : 516
+  measured WIN  : 288 (selection-breaking for the plan's chosen selections)
+  measured INDET: 2 (no resolved verdict at any cap yet)
+  unmeasured    : 4296
+Measured set = fresh 0830Z census (raw gate rows + published 100M kit
+results + ledger coverage; cross-class duplicate keys count; verdicts
+NOT consumed; raw rows adoption-pending). Measured rows 3296,
+measured keys 3078 of 59962, key-verdict conflicts 0.
+
+PER-ROOT (exact attribution: union of per-root requirements == R):
+root_first,requirement,keys,addressable,measured,loss,win,indet,unmeasured
+0,3199,3199,456,3,2,1,0,3196
+1,6146,6146,708,13,13,0,0,6133
+2,5976,5976,727,57,38,19,0,5919
+3,6022,6022,490,0,0,0,0,6022
+4,6145,6145,531,53,44,9,0,6092
+5,3371,3371,851,228,199,29,0,3143
+12,3313,3313,572,167,90,75,2,3146
+13,5958,5958,556,58,52,6,0,5900
+14,5955,5955,544,111,91,20,0,5844
+15,6089,6089,699,54,11,41,2,6035
+16,3143,3143,394,62,56,6,0,3081
+24,3252,3252,709,60,13,47,0,3192
+25,6032,6032,557,59,11,48,0,5973
+26,5850,5850,1116,19,18,1,0,5831
+36,3343,3343,439,113,25,88,0,3230
+37,5836,5836,671,65,57,8,0,5771
+38,3024,3024,480,59,49,10,0,2965
+48,3168,3168,777,278,169,109,0,2890
+49,3221,3221,424,116,66,50,0,3105
+
+CLASSES: 789 total, 747 with plan-required rows,
+32 plan-secured (every plan-required key measured LOSS, zero WIN),
+74 with at least one plan-required WIN-measured key.
+Plan-aligned queue (classes with plan-unmeasured rows): 679
+(see plan-align-queue.csv; ranked by plan_unmeasured desc).
+
+census closeout queue (rank by remaining_keys) vs plan-required rows:
+rank,class,rows,remaining_keys,plan_rows,plan_unmeasured,plan_fraction,plan_selected
+1,20423,58,23,1,0,0.0172,0
+2,4137,56,50,56,50,1.0000,1
+3,20418,59,53,1,1,0.0169,0
+4,4725,56,55,1,1,0.0179,0
+5,6239,56,55,2,1,0.0357,0
+6,8247,56,55,1,0,0.0179,0
+7,8816,56,55,56,55,1.0000,1
+8,10237,56,55,2,1,0.0357,0
+9,14102,56,55,2,2,0.0357,0
+10,11566,58,56,3,3,0.0517,0
+11,8522,58,56,1,1,0.0172,0
+12,3392,57,56,1,1,0.0175,0
+13,6547,57,56,1,1,0.0175,0
+14,9211,57,56,1,0,0.0175,0
+15,11602,57,56,2,1,0.0351,0
+16,7948,57,56,57,56,1.0000,1
+17,10814,57,56,1,1,0.0175,0
+18,5596,56,56,2,2,0.0357,0
+19,7791,56,56,56,56,1.0000,1
+20,13938,56,56,2,2,0.0357,0
+
+CAVEATS:
+- "measured" here is battery/ledger coverage, NOT canonical chain
+  adoption: raw lane rows are adoption-pending scratch, so these
+  numbers are an optimistic upper bound of plan progress until the
+  chain owner adopts. The 2026-11-29 k16 reaudit refresh (canonical)
+  stood at remaining_now 31321 of 31859 (resolved 310); the
+  canonical-vs-raw gap is the adoption backlog, not a contradiction.
+- A WIN on a plan-required key breaks the S4 selection that required
+  it; the plan can be re-selected around it (free thirds / changed
+  choices machinery), so WINs are not plan-fatal, but they do not
+  advance the frozen plan as-is.
+- Per-root requirement attribution is exact at the s5-index level
+  (union == R); per-root measured/unmeasured counts use the key space,
+  so a key shared by several roots' requirements counts once per root
+  (inherent to the shared-children structure).
+- The 0830Z census closeout queue and this plan-aligned queue rank
+  DIFFERENT objectives: the census queue banks secured/free classes
+  (re-selection currency; the 2026-11-29 joint greedy re-selection
+  needed 43163 > 31859, so re-selection is not currently cheaper),
+  while the plan-aligned queue measures the frozen plan's own
+  requirement. Both are valid; they are not the same number.
+
+The standard 11x11 empty board and all 19 central-reply roots remain
+UNKNOWN. No verdict is consumed by this measurement.
