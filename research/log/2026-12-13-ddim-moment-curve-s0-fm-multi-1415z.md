@@ -44,3 +44,13 @@
   - 発見経路: F(2,3) の手構成 6 ステップチェーン（528 レジッド box PASS）→ path-BFS で F(3,4)/F(2,5)/(3,5)/(2,4)/(1,3) と右分支パターンを抽出 → 一般形の box 検証。F(2,3) は増分列 [2k,2k,2k−6,2k−6,2k−4,2k−8] と [2k×3, (2k−8)×3] の2独立チェーンを持つ。
 - キットへ scripts 3（fpq_chain_check.py・fpq_chain_probe.py・fpq_right_probe.py）+ output 2（fpq_chain_output.txt・fpq_probe_output.txt）を追加、README と MANIFEST-sha256 を更新、K2277 を amend（定理W′・エピステミック状態・artifacts）。
 - F(p,q) の左右増分閉形式は (p−1)(q−1)=0 のときのみ一致（窓反射は witness を写すがノルム不変でない）。
+
+## アドエンダム2（同日・補題N′: F(p,q) の T(m) 吸収）
+
+- **補題N′（K2280・proved）**: 定理W′の F(p,q) に対し補題Nを一般化。P = p+q+1、c = (p+1)(q+1) = pq+P。
+  - (i) **吸収**: P | pq ならば全 m ≥ P+c/P+1 で F(p,q) ∈ T(m)（明示分解 s=P、r=m−c/P）。吸収 F 値はプール値であって multi 侵入ではない。
+  - (ii) **有限界**: P ∤ pq ならば F(p,q) ∈ T(m) ⟹ m ≤ U(P+1)+c（U = P+P²−c−1）。3場合解析（s<P: m≤c / s=P: P|c 必要 / s>P: s|uP−c・u≤U）。
+  - (iii) **特徴づけ**: 吸収対 = {(p,q): (p+q+1) | p(p+1)}。(p,p²−1) は常に解、(p,p+1) は p 偶数のとき解。**F(u) 族（q=1）は吸収不可** — 補題N「m≥19/28で非所属」の説明。
+  - 機械検証 fpq_absorption_check.py: V1 66対の正確な所属集合（吸収対7対は閾値以上全m所属+sporadic prefix、非吸収対は有限リスト）、V2 特徴づけ一致（74対≤60）、V3 **補題N機械範囲を500→2000に拡張**（F(2)/F(3) の所属集合がちょうど既知の7元集合）、V4 紙の界 M(p,q) 交叉（AP構造が s+r>m 境界でちょうど終端する様子も確認）。ALL PASS。
+  - 副産物: 非吸収対の sporadic 所属リストの完全計算（例: (2,4) は {3,5,9,15,17,21,24,25,33,41} で m≥42 は一切なし）。
+- 出版: キットへ scripts/fpq_absorption_check.py + output/fpq_absorption_output.txt を追加、README・MANIFEST 更新、K2280 を新規作成、本ログに本節を追記。
