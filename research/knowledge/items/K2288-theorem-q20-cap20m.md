@@ -31,7 +31,7 @@ relations:
 artifacts:
   - path: research/experiments/parabola-ddim-moment-curve-s0-theorem-q20-2035z-20261213
     role: experiment-kit
-    note: "実験キット（アドエンダム1〜5込みの現在構成はキットREADMEとMANIFEST-sha256参照）: スクリプト16本（q20系8本: 抽出・定理・境界・検証・smallm・偶数性・ラベリング・beyond census + verbatim依存8本）+ ログ18本（全2回実行byte-identical）+ JSON 5本（207パターン・127境界族・419族・426族・206ラベル）+ README + MANIFEST-sha256"
+    note: "実験キット（アドエンダム1〜6込みの現在構成はキットREADMEとMANIFEST-sha256参照）: スクリプト17本（q20系9本: 抽出・定理・境界・検証・smallm・偶数性・ラベリング・beyond census・全クラスcensus + verbatim依存8本）+ ログ20本（全2回実行byte-identical）+ JSON 6本（207パターン・127境界族・419族・426族・206ラベル・クラスcensus）+ README + MANIFEST-sha256"
   - path: research/experiments/parabola-ddim-moment-curve-s0-theorem-q20-2035z-20261213/scripts/q20_theorem.py
     role: verifier
     note: "crossing計算（56形式・508交点・M_forms=26）→記号閉包（3,723辺=1,854 stay/1,079 exit/790 invalid・0 fail）→tight閾値走査（111でPASS・110でFAIL）→記号チェーン207/207→具体BFS==S20（m∈{111,112,113,10⁴}）→μ表"
@@ -217,6 +217,26 @@ beyond-J/N 状態は存在するか）を閉鎖:
   1つも持たない。
 - 2回実行 byte-identical。
 
+### 3e. 全7クラスの箱完全census（同日 22:00Z アドエンダム6・computed）
+
+`q20_census.py` がアドエンダム5の単ークラスcensusを全7クラスへ
+拡張。各クラスで、値形式が cap 以下になり得る（c ∈ [2,20]）
+有効証人の完全箱を列挙（箱の完全性は各クラスの和保存関係+c≤20
+から導出・妥当性は m ≥ 26 で m非依存・inc の m² 項は傾き多重
+集合保存で消えることを証人ごとにassert）。
+
+- **結果（CENSUS OK・bad=0・全7クラス）**: 有効証人総数206 =
+  H+L 55・H+R 6・L+R 5・H+L+R 40・H+L+L 80・H+L+L+R 17・
+  H+L+L+L 3。**全206個がアドエンダム4のラベルとパラメータ
+  完全一致（206/206）・不一致安定証人0・非安定形式0**。
+- **構造定理（computed・箱完全）**: 値形式が cap = 20m 以下に
+  なり得る3列証人の全体は**ちょうどS20の206パターン**——
+  余剰証人0・欠落0・全証人が安定（到達可能）値形式を持つ。
+  アドエンダム4（S20 ⊆ 証人空間）と合わせて
+  **S20 = {inc形式 ≤ 20m の有効3列証人の全体}**——安定集合
+  はK2287 Ω代数の小パラメータ証人空間そのもの。
+- 3回実行 byte-identical・JSON 同一 sha256。
+
 ## 4. 値系帰結（m ≥ 111 で proved）
 
 到達可能値スペクトルは159個のアフィン形式そのもの（μ₂..μ₁₆₀）。
@@ -246,6 +266,9 @@ Omega 6・未帰属 0 → 状態レベル定理が K2287 VO5 の値レベル被�
 - **4石 H+L+L+R 完全census（3d アドエンダム5）: computed**
   （箱完全: 有効証人17個全てが安定パターン・beyond-J/N は
   P041/P106 の2つちょうどで他に存在しない）。
+- **全7クラスcensus（3e アドエンダム6）: computed**
+  （箱完全・206証人全てS20と完全一致・余剰0・非安定形式0。
+  S20 = inc形式≤20m の有効3列証人の全体）。
 - **値系帰結（159形式・μ表）: m ≥ 111 で proved**。
 - m < 13 の域は未走査（8族が m_lo < 13 を持つため、さらに下に
   境界構造が続く可能性があるが本項の範囲外）。
