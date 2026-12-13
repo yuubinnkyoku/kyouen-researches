@@ -35,4 +35,5 @@ python run_all.py        # Go ツールチェインが必要（PATH 上の go）
 sha256  4e781b59ee5f73abf6b0cc88555caeeba849cae38b488385c957dd94a8e84a72  output/results.json
 sha256  fa1d7a4ec940a07591b999e3237d411bdc29d56911b866d8e28b664f3e1155cb  output/hex.json
 sha256  a3f91dc6a087873fa2175ebc4f982484b22e1e51cd836bdee5d5b9caa301c284  output/hex_r2.json
+sha256  387073956068d68473b6957e60351f0ca6b6cc2b8909913ce4b6125cacb18d07  output/hex_r2_identity.json
 ```
