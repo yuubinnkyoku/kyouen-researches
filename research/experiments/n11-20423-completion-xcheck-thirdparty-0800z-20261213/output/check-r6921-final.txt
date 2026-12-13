@@ -1,0 +1,12 @@
+OK r6921 facts key/legal == 1155173306584793088:131072 legal=90
+OK r6921 15M battery 4/4 node-exact INDET form result=0 nodes=15000000 legal=90
+OK r6921 15M key echo identical == facts (1155173306584793088/131072)
+OK r6921 30M battery 4/4 node-exact WIN form result=1 nodes=23876171 legal=90
+OK r6921 30M key echo identical == facts (1155173306584793088/131072)
+OK r6921 30M legal/is_or fields identical to 15M battery (90/0)
+OK r6921 gate .done == 1 23876171 30000000 (WIN form at 30M)
+OK r6921 third.A@15M INDET form (result=0 budget.n=15000001 runlimit:cap, key/legal echo ok)
+OK r6921 third A/B@30M pair-identical clean result=1 budget.n=28293332
+OK r6921 third.done == 1 28293332 30000000 pair-identical
+INFO r6921 node-ratio third/gate@30M = 28293332/23876171 = 1.1850
+R6921WINCHECK_OK=10 BAD=0

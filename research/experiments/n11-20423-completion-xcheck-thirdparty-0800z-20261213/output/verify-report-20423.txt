@@ -1,0 +1,8 @@
+rows_total=58 measured=58 pending=0
+win=1 loss=57 indef=0
+win_rows=[6921]
+indef_rows=[]
+pending_rows=[]
+two_impl_measured=58 agree=58
+dupkey cross-check (lane README, prep 2026-12-08): intra 0; backward 6: r6907=r835 (class 16901 PIN 153rd lane, gate 15M 2 @5755092, third 2 @6623275 pair-identical), r6909=r1994 (class 16686, r1717: THIS lane measured first, pin created gate 2 @5181462, third 2 @5984537), r6927=r6717 (class 18683, r1717: THIS lane measured first, pin created gate 2 @12132825, third 2 @14301147), r6936=r6837 (class 19299, r1717: partner 19299 lane completed 2026-12-13 07:59Z first, pin gate 2 @5494263, third 2 @6297139, DISCHARGED 2026-12-13 09:13Z node-exact), r6942=r914 (class 19749 PIN 153rd lane, gate 15M 2 @2731189, third 2 @3078646), r6951=r6896 (class 20417 MUTUAL pair, r1717: 20417 side landed first 2026-12-13, pin gate 2 @5905403, third 2 @6862801, DISCHARGED 2026-12-13 09:40Z node-exact); forward 1: r6952=r8252 (class 20418, unmeasured, no lane, r1717); machine-checked at prep by awk and python independent derivations (2026-12-08 staging session)
+BAD=0

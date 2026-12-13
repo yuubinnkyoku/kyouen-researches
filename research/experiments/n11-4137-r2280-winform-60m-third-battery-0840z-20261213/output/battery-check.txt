@@ -1,0 +1,21 @@
+r2280 (key 1729945206863696384:0, legal 94, stones 5) WIN-form corroboration battery, 2026-12-13 ~08:35-08:44Z:
+
+Lane-protocol record (this lane, 08:29-08:35Z):
+  gate 15M 4/4 INDET -> 30M escalation
+  gate 30M 4/4 node-exact result=1 nodes=25791918   (host_bin, C++)
+  third A 15M: result=0 nodes=15000001 runlimit:cap (7850100 leaf, wall 47.46)
+  third A 30M: result=0 nodes=30000001 runlimit:cap (15614102 leaf, wall 91.80)
+  -> lane .third.done = "0 30000001 30000000 indef"  (third cap insufficient)
+
+Side battery at 60M cap (this session, pinned third_impl.js 08ea958ff59c3234..., nice 19):
+  third A 60M: third,2280,5,94,94,1,30786090,16018681,204.53,...,clean  (wall 204.53s)
+  third B 60M: third,2280,5,94,94,1,30786090,16018681,202.08,...,clean  (wall 202.08s)
+  pair node-identical on fields 1-8,10- (wallS excluded): PASS
+  two-implementation agreement: gate result=1 vs third result=1: AGREE
+
+Node-ratio note: third/gate = 30786090/25791918 = 1.1937, inside the published
+noderatio band [1.1176, 1.2060] (131-pair analysis, kit n11-lane-noderatio-analysis-1115z).
+The lane 30M cap was ~2.6% short of the third impl's requirement (30.79M vs 30M cap).
+
+R2280_60M_BATTERY: WIN-form corroborated (adoption-pending scratch; verdicts NOT consumed;
+WIN/LOSS adjudication chain-owner only; nodes are df-pn ledger counts, not distances).
