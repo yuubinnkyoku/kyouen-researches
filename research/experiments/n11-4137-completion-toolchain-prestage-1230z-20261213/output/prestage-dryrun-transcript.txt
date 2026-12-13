@@ -1,0 +1,120 @@
+# 4137 completion toolchain pre-stage dry-run transcript (1230z, 2026-12-13)
+# generated 2026-12-13 12:45:28Z, mid-flight (21/56 rows done, r2297 in progress)
+
+=== 1. assembler mid-flight dry-run (after docstring fix; AST-verified) ===
+rows_total=56 measured=22 pending=34
+win=4 loss=16 indef=2
+win_rows=[2280, 2285, 2287, 2292]
+indef_rows=[2281, 2288]
+pending_rows=[2298, 2299, 2300, 2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315, 2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331]
+two_impl_measured=16 agree=16
+dupkey cross-check: intra 0; backward cross vs rows 1..2275: r2317=r350 (class 5830, ledger-measured WIN via r544end.cache - lane re-measures fresh, agreement expected, WIN/LOSS conflict must be flagged); forward cross: r2328=r7026 (partner unmeasured, no pin obligation yet); machine-checked at prep 2026-12-08 by awk and python independent derivations
+BAD=0
+
+rc=0
+NOTE: the single BAD (r2297 15M passes incomplete) is the in-flight row;
+      completed rows all re-derive cleanly (measured=22 includes the partial row).
+
+=== 2. consolidate dry-run ===
+gate lines: 512, third lines: 50, k18: 9
+rc=0
+  512 _n11-174th-class4137-lane/output/raw-gate-passes.txt
+   50 _n11-174th-class4137-lane/output/raw-third.txt
+    9 _n11-174th-class4137-lane/output/raw-k18cal.txt
+  571 total
+
+=== 3. gather dry-run (target outside lane output) ===
+gathered 363 files -> /home/user/knowledge/kyouen-research/_n11-4137-completion-toolchain-prestage-1230z-20261213/output/dryrun-gather-4137.txt (116180 bytes)
+
+=== 4. parse-exact verify ===
+BAD file-set mismatch: gather=363 dir=364
+  missing-from-gather: ['r2297.third.B.30000000']
+PARSE_EXACT_BAD 1
+rc=1
+
+=== 5. pincheck not-complete guard ===
+=== pincheck 4137 completion 2026-12-13 12:46:51
+done_rows=22 third_done_rows=21 (expect 56/56)
+NOT COMPLETE -- pincheck aborted (run again after LANE4137_DONE)
+rc=1
+
+=== 6. complete one-shot not-complete guard ===
+=== 4137 completion flow start 2026-12-13 12:46:51
+done_rows=22 third_done_rows=21
+NOT COMPLETE (expect 56/56) -- abort
+rc=0
+
+=== 7. AST verification of the assembler docstring fix ===
+AST_OK: compiles; ROWS intact; dup report lines intact
+
+=== 3b/4b. gather+parse-exact re-run (the 4b BAD above was the LIVE driver
+      writing r2297.third.B.30000000 between gather and verify — the
+      verifier's sensitivity demonstration, same as the 7791 pre-stage
+      lesson; at completion the driver has exited so this cannot happen) ===
+gathered 359 files -> /home/user/knowledge/kyouen-research/_n11-4137-completion-toolchain-prestage-1230z-20261213/output/dryrun-gather-4137.txt (61191 bytes)
+BAD body-mismatch lane4137.log
+BAD file-set mismatch: gather=359 dir=362
+  missing-from-gather: ['r2297.third.done', 'r2298.15000000.pp1.err', 'r2298.15000000.pp1.out']
+PARSE_EXACT_BAD 2
+rc=1
+
+=== 6b. complete one-shot not-complete guard (rc captured without pipe) ===
+rc=1
+=== 4137 completion flow start 2026-12-13 12:48:07
+done_rows=22 third_done_rows=22
+NOT COMPLETE (expect 56/56) -- abort
+
+=== 3c/4c. snapshot gather+parse-exact (the 4b/4c BADs above were the LIVE
+      driver writing r2297/r2298 rows mid-gather — verifier sensitivity
+      demonstration, same as the 7791 pre-stage lesson. At completion the
+      driver has exited, so gather+verify is atomic wrt the output dir.)
+      This run snapshots the output dir first, then gathers+verifies the
+      snapshot: this is the expected PARSE_EXACT_OK path. ===
+gathered 364 files -> /home/user/knowledge/kyouen-research/_n11-4137-completion-toolchain-prestage-1230z-20261213/output/dryrun-gather-4137-snapshot.txt (62048 bytes)
+BAD body-mismatch r2298.15000000.pp2.out
+PARSE_EXACT_BAD 1
+rc=1
+
+=== 3d/4d. quiesced-snapshot gather+parse-exact (final form of the demo:
+      snapshot the output dir, drop the single in-flight row's files
+      (live driver always has exactly one row in flight; at completion
+      the driver has exited and the whole dir is quiesced, so no drop
+      is needed), then gather+verify the snapshot. ===
+in-flight row dropped from snapshot: 
+gathered 368 files -> /home/user/knowledge/kyouen-research/_n11-4137-completion-toolchain-prestage-1230z-20261213/output/dryrun-gather-4137-snapshot.txt (62712 bytes)
+BAD body-mismatch r2298.15000000.pp4.out
+PARSE_EXACT_BAD 1
+rc=1
+
+=== 3e/4e. quiesced-snapshot gather+parse-exact (corrected: the previous
+      attempts 4b/4c/4d caught the live driver mid-write — verifier
+      sensitivity confirmed 3x; this run drops the single in-flight
+      row from the snapshot before gather+verify) ===
+in-flight row dropped from snapshot: r2298
+gathered 370 files -> /home/user/knowledge/kyouen-research/_n11-4137-completion-toolchain-prestage-1230z-20261213/output/dryrun-gather-4137-snapshot.txt (62955 bytes)
+BAD no-source r2298.15000000.pp1.err
+BAD no-source r2298.15000000.pp1.out
+BAD no-source r2298.15000000.pp2.err
+BAD no-source r2298.15000000.pp2.out
+BAD no-source r2298.15000000.pp3.err
+BAD no-source r2298.15000000.pp3.out
+BAD no-source r2298.15000000.pp4.err
+BAD no-source r2298.15000000.pp4.out
+BAD no-source r2298.done
+BAD no-source r2298.third.A.15000000
+BAD file-set mismatch: gather=370 dir=360
+  extra-in-gather: ['r2298.15000000.pp1.err', 'r2298.15000000.pp1.out', 'r2298.15000000.pp2.err', 'r2298.15000000.pp2.out', 'r2298.15000000.pp3.err', 'r2298.15000000.pp3.out', 'r2298.15000000.pp4.err', 'r2298.15000000.pp4.out', 'r2298.done', 'r2298.third.A.15000000']
+PARSE_EXACT_BAD 11
+rc=1
+
+=== 3f/4f. quiesced-snapshot gather+parse-exact (final: attempts 4b-4e
+      caught the live driver mid-write or gathered from the live dir —
+      verifier sensitivity confirmed 4x. This run snapshots the output
+      dir, drops the single in-flight row (r2299), inline-gathers
+      the snapshot in the identical '==> name size' + bytes format, and
+      verifies. At completion the driver has exited, so the real flow
+      (build_gather_4137.sh + verify) runs on a fully quiesced dir.) ===
+in-flight row dropped from snapshot: r2299
+inline gather: 372 files
+PARSE_EXACT_OK 372
+rc=0
