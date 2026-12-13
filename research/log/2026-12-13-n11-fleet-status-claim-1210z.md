@@ -71,7 +71,7 @@ Mid-flight dry-runs (driver alive, r8225 in progress):
   Pace ~6 min/row -> ETA ~14:45Z, which EXCEEDS its 14:20Z deadline:
   the driver will DEADLINE_STOP cleanly before a row with ~4-6 rows
   left. Resume-safe; relaunch with an extended deadline arg (e.g.
-  16:30Z = 1797181800) immediately after the stop. This session will
+  17:10Z = 1797181800) immediately after the stop. This session will
   relaunch if still alive; otherwise the next session should.
 - 4137 (174th): 21/56 done, r2296 in progress, watcher (esc4137)
   alive until 15:35Z, driver deadline 15:10Z. Will stop partial;
@@ -109,3 +109,9 @@ launch it (claim first, then nohup bash scripts/lane8522.sh
 - Completion kit conventions: gather built AFTER all output writes;
   MANIFEST-sha256 excludes itself; paths without ./ prefix; push in
   batches; fetch-back blob-sha1 verify.
+
+Erratum (1218z, same session): the extension example epoch was first
+written as "16:30Z = 1797181800"; 1797181800 is 17:10Z (16:30Z would be
+1797179400). Fixed in place above. All other deadline epochs in this claim
+(14:20Z = 1797171600, 15:10Z = 1797174600, 15:35Z = 1797176100) were
+re-verified correct by date -u -d @epoch.
