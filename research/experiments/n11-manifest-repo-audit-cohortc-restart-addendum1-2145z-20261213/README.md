@@ -69,3 +69,31 @@ All fetches were made against repo HEAD as it moved during the session
 audit-rows JSONL contains the per-row verdicts with pins and got-hashes
 for every row; state file records done/deferred/partial for exact
 resume.
+
+## Addendum (same session, ~2225Z): idx 14-25
+
+Continued with runner v4 after the first push. Nine more scopes
+finalized, all rows OK, 0 MISMATCH:
+
+| idx | kit | rows | result |
+|-----|-----|------|--------|
+| 14 | n11-eighteenth-ladder-top-k03-win-cppgate-20261128 | 19 | 19 OK |
+| 15 | n11-fifteenth-ladder-top-escalation-20261128 | 15 | 15 OK |
+| 16 | n11-fifteenth-ladder-top-k01-adoption-20261128 | - | DEFERRED-HEAVY |
+| 17 | n11-fifteenth-ladder-top-k01-thirdimpl-20261128 | 4 | 4 OK |
+| 18 | n11-fifteenth-ladder-top-k01-win-cppgate-20261128 | 19 | 19 OK |
+| 19 | n11-fifteenth-ladder-top-k02-adoption-20261128 | - | DEFERRED-HEAVY |
+| 20 | n11-fifteenth-ladder-top-k02-l50m-escalation-20261128 | 8 | 8 OK |
+| 21 | n11-fifteenth-ladder-top-k02-thirdimpl-20261128 | 4 | 4 OK |
+| 22 | n11-fifteenth-ladder-top-k02-win-cppgate-20261128 | 19 | 19 OK |
+| 23 | n11-fifteenth-ladder-top-k02k03-reescalation-20261128 | 11 | 11 OK |
+| 24 | n11-fifteenth-ladder-top-k03-adoption-20261128 | - | DEFERRED-HEAVY |
+| 25 | n11-fifteenth-ladder-top-k03-thirdimpl-20261128 | 4 | 4 OK |
+
+Session totals (both pushes): **17 scopes finalized, 188 pin rows:
+165 OK + 23 MISSING + 0 MISMATCH**; 5 adoption kits deferred heavy
+(.cache rows); idx 26 next (0/19, manifest not yet cached). New files:
+output/audit-rows-idx14-25.jsonl (per-row verdicts), output/state-
+cohortc-v2.txt (done/deferred/partial at session end). The Nov-28
+class/ladder kits audited so far are transport-clean: every published
+file hashes to its manifest pin.
