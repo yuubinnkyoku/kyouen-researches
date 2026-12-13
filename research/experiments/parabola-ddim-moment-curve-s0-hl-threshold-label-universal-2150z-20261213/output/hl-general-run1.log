@@ -1,0 +1,62 @@
+== Theorem HL(K): H+L boundary threshold K^2+K+1 for cap 2Km
+== K in [2,16] (BFS reachability K in [2,16])
+== P0: hand-proof arithmetic identities
+P0 identity checks: bad=0
+== P1: exhaustive (p,q) enumeration
+  K= 2: last boundary m=6 (predicted 6), extremal=[(2, 3, 1, 24)], above-threshold count=0
+  K= 3: last boundary m=12 (predicted 12), extremal=[(3, 8, 1, 72)], above-threshold count=0
+  K= 4: last boundary m=20 (predicted 20), extremal=[(4, 15, 1, 160)], above-threshold count=0
+  K= 5: last boundary m=30 (predicted 30), extremal=[(5, 24, 1, 300)], above-threshold count=0
+  K= 6: last boundary m=42 (predicted 42), extremal=[(6, 35, 1, 504)], above-threshold count=0
+  K= 7: last boundary m=56 (predicted 56), extremal=[(7, 48, 1, 784)], above-threshold count=0
+  K= 8: last boundary m=72 (predicted 72), extremal=[(8, 63, 1, 1152)], above-threshold count=0
+  K= 9: last boundary m=90 (predicted 90), extremal=[(9, 80, 1, 1620)], above-threshold count=0
+  K=10: last boundary m=110 (predicted 110), extremal=[(10, 99, 1, 2200)], above-threshold count=0
+  K=11: last boundary m=132 (predicted 132), extremal=[(11, 120, 1, 2904)], above-threshold count=0
+  K=12: last boundary m=156 (predicted 156), extremal=[(12, 143, 1, 3744)], above-threshold count=0
+  K=13: last boundary m=182 (predicted 182), extremal=[(13, 168, 1, 4732)], above-threshold count=0
+  K=14: last boundary m=210 (predicted 210), extremal=[(14, 195, 1, 5880)], above-threshold count=0
+  K=15: last boundary m=240 (predicted 240), extremal=[(15, 224, 1, 7200)], above-threshold count=0
+  K=16: last boundary m=272 (predicted 272), extremal=[(16, 255, 1, 8704)], above-threshold count=0
+P1 enumeration: bad=0
+== P2: extremal witness (K,1,K+1) form/canonicity
+  K= 2: witness (a,f,b)=(2,1,3) form 6m-12, canonical+admissible on [m>= 6, 6]
+  K= 3: witness (a,f,b)=(3,1,4) form 8m-24, canonical+admissible on [m>= 8, 12]
+  K= 4: witness (a,f,b)=(4,1,5) form 10m-40, canonical+admissible on [m>= 10, 20]
+  K= 5: witness (a,f,b)=(5,1,6) form 12m-60, canonical+admissible on [m>= 12, 30]
+  K= 6: witness (a,f,b)=(6,1,7) form 14m-84, canonical+admissible on [m>= 14, 42]
+  K= 7: witness (a,f,b)=(7,1,8) form 16m-112, canonical+admissible on [m>= 16, 56]
+  K= 8: witness (a,f,b)=(8,1,9) form 18m-144, canonical+admissible on [m>= 18, 72]
+  K= 9: witness (a,f,b)=(9,1,10) form 20m-180, canonical+admissible on [m>= 20, 90]
+  K=10: witness (a,f,b)=(10,1,11) form 22m-220, canonical+admissible on [m>= 22, 110]
+  K=11: witness (a,f,b)=(11,1,12) form 24m-264, canonical+admissible on [m>= 24, 132]
+  K=12: witness (a,f,b)=(12,1,13) form 26m-312, canonical+admissible on [m>= 26, 156]
+  K=13: witness (a,f,b)=(13,1,14) form 28m-364, canonical+admissible on [m>= 28, 182]
+  K=14: witness (a,f,b)=(14,1,15) form 30m-420, canonical+admissible on [m>= 30, 210]
+  K=15: witness (a,f,b)=(15,1,16) form 32m-480, canonical+admissible on [m>= 32, 240]
+  K=16: witness (a,f,b)=(16,1,17) form 34m-544, canonical+admissible on [m>= 34, 272]
+P2 witness form: bad=0
+== P3: capped-BFS reachability of the extremal state at m=K^2+K
+  K= 2: m*=6 cap=24 states=5 extremal reachable=True inc==cap=True
+  K= 3: m*=12 cap=72 states=9 extremal reachable=True inc==cap=True
+  K= 4: m*=20 cap=160 states=14 extremal reachable=True inc==cap=True
+  K= 5: m*=30 cap=300 states=23 extremal reachable=True inc==cap=True
+  K= 6: m*=42 cap=504 states=39 extremal reachable=True inc==cap=True
+  K= 7: m*=56 cap=784 states=60 extremal reachable=True inc==cap=True
+  K= 8: m*=72 cap=1152 states=91 extremal reachable=True inc==cap=True
+  K= 9: m*=90 cap=1620 states=140 extremal reachable=True inc==cap=True
+  K=10: m*=110 cap=2200 states=208 extremal reachable=True inc==cap=True
+  K=11: m*=132 cap=2904 states=303 extremal reachable=True inc==cap=True
+  K=12: m*=156 cap=3744 states=444 extremal reachable=True inc==cap=True
+  K=13: m*=182 cap=4732 states=632 extremal reachable=True inc==cap=True
+  K=14: m*=210 cap=5880 states=892 extremal reachable=True inc==cap=True
+  K=15: m*=240 cap=7200 states=1253 extremal reachable=True inc==cap=True
+  K=16: m*=272 cap=8704 states=1736 extremal reachable=True inc==cap=True
+P3 BFS reachability: bad=0
+== P4: cross-check vs published q20-boundary.json (K=10, B119)
+  B119: inc=[22, -220] interval=[23, 110] schema-diff at m=110: removed=[10, 99] added=[-1, 110] (witness (a,f,b)=(10,1,11))
+P4 published cross-check: bad=0
+== Corollary predictions (value level, proved by P1/P2):
+  cap 16m (K=8): H+L threshold 73, top family 18m-144 admissible on [18, 72]
+  cap 28m (K=14): H+L threshold 211, top family 30m-420 admissible on [30, 210]
+HL_GENERAL_OK
