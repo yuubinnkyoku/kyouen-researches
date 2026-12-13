@@ -61,15 +61,44 @@ copies are added to this kit per row on escalation completion.
   A 15M and 30M both runlimit:cap (`third,2341,5,102,102,0,30000001,...`).
   Lane line 13:11:54Z. Queued behind r2340 (sequential).
 
-Per-row result sections and raws (`r2340/`, `r2341/`, and any later
-INDET rows) are added in follow-up commits as escalations complete.
+## r2340 (key 1729945206860469000:0, legal 101) - WIN-form, RESOLVED side-60M
+
+Lane protocol evidence (in `r2340/lane30m/`): 15M 4/4 INDET; 30M 4/4
+node-exact INDET, all four passes `101,0,30000000,0,30000000`
+(gate-indef-30m); third A 15M and 30M both `runlimit:cap`
+(`third,2340,5,101,101,0,30000001,...`). Lane line 12:54:14Z.
+
+Watcher full escalation (`r2340/esc/`, dispatched 13:24:50Z, finished
+13:50:57Z rc=0):
+- gate 60M 4/4 node-exact, all four passes identical:
+  `101,0,60000000,1,46548012` -> **result=1 (WIN-form) @ 46,548,012
+  nodes** (passes at 13:28:36 / 13:31:58 / 13:35:38 / 13:39:27).
+- third A/B 60M pair node-identical (fields 1-8,10-, wallS excluded):
+  `third,2340,5,101,101,1,56176276,28324899,...` -> **result=1 @
+  56,176,276 nodes** (wallS 333.02 / 354.87).
+- two-impl agreement (gate=1, third=1); node ratio 56,176,276/46,548,012
+  = 1.2069, at the upper edge of the historical band (~1.185, prior
+  upper bound 1.206 from the 4137 r2288 kit); recorded as observed, no
+  band adjudication here.
+
+## r2341 (key 1729945206860469120:0, legal 102) - PENDING (in progress)
+
+Lane protocol evidence (in `r2341/lane30m/`): 15M 4/4 INDET; 30M 4/4
+node-exact INDET, all four passes `102,0,30000000,0,30000000`; third
+A 15M and 30M both `runlimit:cap` (`third,2341,5,102,102,0,30000001,...`).
+Lane line 13:11:54Z. Dispatched mode=full 13:50:57Z (sequential after
+r2340); raws to be added in a follow-up commit on completion.
 
 ## Files
 
 - `scripts/watcher4725.sh`, `scripts/esc_one4725.sh` - the exact
   scripts as run.
 - `watcher.log` - dispatch/finish log as of this commit (13:24:50Z
-  start, r2340 dispatch); updated in follow-up commits.
+  start, r2340 full 13:24:50->13:50:57 rc=0, r2341 full dispatched
+  13:50:57); updated in follow-up commits.
+- `r2340/` - per-row: `input/` (lane input csv, sha-pinned worklist
+  derivative), `lane30m/` (the lane's own 15M/30M raws proving the INDET
+  state), `esc/` (60M escalation raws + esc.log + markers).
 
 ## Pins
 

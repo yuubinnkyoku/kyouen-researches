@@ -1,0 +1,15 @@
+13:24:51 R2340ESC_START mode=full bin=36542394eb3f7ab0 key=1729945206880469000:0 legal=101
+13:28:36 pass1 done: 101,0,60000000,1,46548012
+13:31:58 pass2 done: 101,0,60000000,1,46548012
+13:35:38 pass3 done: 101,0,60000000,1,46548012
+13:39:27 pass4 done: 101,0,60000000,1,46548012
+13:39:27 sigs [101,0,60000000,1,46548012][101,0,60000000,1,46548012][101,0,60000000,1,46548012][101,0,60000000,1,46548012]
+13:39:27 R2340ESC gate result=1 nodes=46548012
+(node:4893) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+13:45:01 third A@60000000: third,2340,5,101,101,1,56176276,28324899,333.02,1729945206880469000,0,clean,quads=95670,ttOverwrites=51981972,memoPower=22
+(node:4944) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+13:50:56 third B@60000000: third,2340,5,101,101,1,56176276,28324899,354.87,1729945206880469000,0,clean,quads=95670,ttOverwrites=51981972,memoPower=22
+13:50:57 R2340ESC third@60000000 pair node-identical result=1
+13:50:57 R2340ESC_DONE result=1 agrees with gate 1
