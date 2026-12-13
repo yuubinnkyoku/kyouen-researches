@@ -67,6 +67,41 @@ FULL decomposition at every m:
 - Consistency with the published VO5 census (K2287): nstates at m = 34 is
   334 = 207 stable + 127 extras; at m = 100 it is 208 = 207 + 1 (B119).
 
+## Addendum (same session, 20:51Z): complete boundary decomposition on [13, 111)
+
+`q20_smallm.py` extends the boundary inventory down to m = 13, closing the
+last unexplained VO5b observation (K2287: value 422 at m = 22).
+
+- **Family fitting over pairs (m, m+1) for m in [13, 110]** (same
+  lockstep + canon machinery): **419 affine boundary families**. All 127
+  families of the [33, 111) inventory are among them, with identical
+  presence intervals; 292 additional families appear once fitting sees
+  the small-m pairs. No family has c <= 20 (0 suspects), consistent with
+  the theorem.
+- **Full decomposition verified for EVERY m in [13, 111)**: observed
+  extras == family evaluations present at m + listed one-offs,
+  **0 phantoms everywhere**. One-off residuals: 671 states over 25 m
+  values (m = 13..36 and 38), all listed explicitly with inc and blocks
+  in output/q20-smallm-run1.log and q20-boundary-small.json.
+  On [33, 111) the finer fit absorbs 13 of the former 20 one-offs
+  (m = 33: 14 -> 1), leaving 7 (m = 33: 1, 34: 2, 35: 1, 36: 2, 38: 1).
+- **Theorem consistency**: every one of the 419 presence intervals has
+  m_hi <= 110 (exactly one family reaches 110), i.e. no boundary family
+  survives into the proved region m >= 111. 8 families have m_lo < 13.
+- **VO5b value 422 at m = 22 explained**: it is produced by family
+  B183 (inc = 30m-238, present on [22,23]) and family B256 (inc =
+  26m-150, present on [18,25]) of the new enumeration (tags in
+  q20-boundary-small.json are independent of q20-boundary.json tags).
+  The accompanying value 438 at m = 22 comes from B017/B295 (24m-90),
+  B043 (26m-134), B087 (28m-178). Neither 422 nor 438 exists at m = 21
+  (no family form evaluates there, no one-off carries them).
+- **Value attribution on [13, 33)**: for every m, all reachable values
+  outside the 159 stable forms are covered by family inc values or by
+  one-off state values (still = [] for all 21 m values). Two values are
+  one-off-only (no family produces them): 258 at m = 13, 358 at m = 18.
+- Run twice, byte-identical (cmp); JSON output q20-boundary-small.json
+  identical across runs (sha256 43591ee5...).
+
 ## Value corollary (proved for m >= 111)
 
 The reachable value spectrum at cap 20m is exactly the 159 affine forms
@@ -92,6 +127,7 @@ m in {60, 100} (cap monotonicity), consistent with K2284.
 - scripts/q20_theorem.py    - crossings, closure, tight threshold, chains,
                               concrete checks, mu table
 - scripts/q20_boundary.py   - boundary family fitting + full verification
+- scripts/q20_smallm.py     - addendum: [13, 111) decomposition, VO5b 422
 - scripts/q20_verify.py     - V1 re-extraction independence, V2 residual
                               listing, V3 attribution
 - scripts/{s0_minnorm_theorem,d2m_deep_census,d2m_deep_model,
@@ -99,15 +135,19 @@ m in {60, 100} (cap monotonicity), consistent with K2284.
   lpq_family_check}.py - verbatim dependencies (sha256 == published pins
   of the 1915z / 1950z kits, see MANIFEST-sha256)
 - output/q20-extract-run{1,2}.log, q20-theorem-run{1,2}.log,
-  q20-boundary-run{1,2}.log, q20-verify-run{1,2}.log - all four scripts
-  run twice, byte-identical (cmp)
+  q20-boundary-run{1,2}.log, q20-verify-run{1,2}.log,
+  q20-smallm-run{1,2}.log - all five scripts run twice,
+  byte-identical (cmp)
 - output/q20-patterns.json  - the 207 patterns (tag, schema, inc, canon)
 - output/q20-boundary.json  - the 127 boundary families + intervals
+- output/q20-boundary-small.json - addendum: the 419 families
+  (tag, inc, schema, interval, obs_pairs) + 671 one-offs on [13, 111)
 
 Run order: q20_extract.py 5000 && q20_theorem.py && q20_boundary.py &&
-q20_verify.py (from the scripts directory; q20_patterns.json /
-q20_boundary.json are written to the CWD and published here renamed with
-dashes as output/q20-patterns.json / output/q20-boundary.json).
+q20_verify.py && q20_smallm.py (from the scripts directory; q20_patterns.json /
+q20_boundary.json / q20_boundary_small.json are written to the CWD and
+published here renamed with dashes as output/q20-patterns.json /
+output/q20-boundary.json / output/q20-boundary-small.json).
 
 ## Epistemic status
 
@@ -117,6 +157,10 @@ dashes as output/q20-patterns.json / output/q20-boundary.json).
 - Boundary inventory [33, 111): **computed** (finite complete
   enumeration; 127 closed-form families machine-verified per m;
   20 one-off states listed).
+- Boundary decomposition [13, 111) (addendum): **computed** (finite
+  complete enumeration; 419 families incl. all 127 above, machine-
+  verified per m with 0 phantoms; 671 one-off states listed; VO5b
+  unexplained value 422 at m=22 attributed to two families).
 - Value corollary (159 forms, mu table): **proved for m >= 111**.
 - 11x11 empty board remains UNKNOWN; this kit does not touch verdicts,
   the n11 lane, or generated regions; check.py/build.py not run
