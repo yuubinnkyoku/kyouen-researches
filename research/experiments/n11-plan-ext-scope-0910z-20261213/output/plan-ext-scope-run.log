@@ -19,6 +19,7 @@ extension attribution: 26742 keys from 258 unserved classes + 15 keys from 10 SE
     class 14338: +1 rows (required 56, worklist rows 55, roots 5;37)
     class 16903: +1 rows (required 97, worklist rows 96, roots 15;26;48)
     class 22925: +1 rows (required 98, worklist rows 97, roots 24;25;26)
+  concrete gap rows written: 15 (output/plan-ext-served-gaps.csv; s5_index + key identify the exact worklist rows to add)
 per-class extension costs: sum 26770, unique 26757 (duplication factor 1.000x over 268 classes)
   per-class rows: min 1, median 107, max 115
   top classes by extension rows:

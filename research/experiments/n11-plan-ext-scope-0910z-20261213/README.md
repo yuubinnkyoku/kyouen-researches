@@ -82,6 +82,9 @@ the 0830Z plan-alignment run:
 - The 10 served-class gaps (15 rows) are the smallest immediately
   actionable piece: adding them makes the "fully plan-aligned" queue
   classes (8816, 7948, 7791) genuinely closable through the worklist.
+  The concrete rows are enumerated in output/plan-ext-served-gaps.csv
+  (s5_index + key identify the exact worklist rows to add; the
+  worklist itself remains the worklist owner's to extend).
 
 ## Reproduce
 

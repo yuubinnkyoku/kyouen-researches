@@ -223,9 +223,22 @@ print(f'extension attribution: {len(u_unserved)} keys from {len(unserved_ext)} u
 print(f'  ({len(unserved) - len(unserved_ext)} of the 290 unserved classes need 0 new rows: '
       f'their plan-required children are all addressed via other serving classes\' rows)')
 print(f'  served classes needing extension rows:')
+gap_rows = []
 for d in served_ext:
     print(f"    class {d['s4_class_index']}: +{d['extension_rows']} rows "
           f"(required {d['required_children']}, worklist rows {d['worklist_rows']}, roots {d['roots']})")
+    ci = d['s4_class_index']
+    for s in sorted(s for s in s4_cost[ci] if s in R and s not in s5_rows):
+        gap_rows.append(dict(s4_class_index=ci, s5_index=s, key=key_of(s), roots=d['roots'],
+                             worklist_rows=d['worklist_rows'], required_children=d['required_children']))
+gap_rows.sort(key=lambda r: (r['s4_class_index'], r['s5_index']))
+with open(f'{OUT}/plan-ext-served-gaps.csv', 'w', newline='') as f:
+    w = csv.DictWriter(f, fieldnames=list(gap_rows[0].keys()))
+    w.writeheader()
+    for r in gap_rows:
+        w.writerow(r)
+print(f'  concrete gap rows written: {len(gap_rows)} (output/plan-ext-served-gaps.csv; '
+      f's5_index + key identify the exact worklist rows to add)')
 costs = sorted(d['extension_rows'] for d in per_class)
 print(f'per-class extension costs: sum {sum(costs)}, unique {min_ext} '
       f'(duplication factor {sum(costs) / min_ext:.3f}x over {len(per_class)} classes)')
