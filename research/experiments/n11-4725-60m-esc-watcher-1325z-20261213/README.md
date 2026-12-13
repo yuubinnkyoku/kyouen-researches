@@ -1,0 +1,95 @@
+# class-4725 lane: automated 60M side-escalation watcher, 2026-12-13 ~13:25Z
+
+Side-escalation watcher for the 175th-lane class-4725 segment (probe
+worklist rows 2332-2387; lane claim 6a4d3cc6, takeover+resume history in
+the 1200z session log `research/log/2026-12-13-n11-7791-completion-1200z.md`
+and the takeover-resume xcheck kit
+`n11-takeover-resume-xcheck3-1200z-20261213`). Adapted byte-for-byte in
+logic from the published class-4137 watcher
+(`n11-4137-r2288-r2289-60m-esc-watcher-1002z-20261213`); only paths, the
+row range (2332-2387) and the facts file differ.
+
+## What the watcher does
+
+A detached watcher (`scripts/watcher4725.sh` + `scripts/esc_one4725.sh`,
+started 13:24:50Z, pid 3532, deadline ~15:54Z) polls the lane log with
+full `cat` reads (stale-cache lesson) and dispatches 60M side
+escalations for exactly the two row shapes the lane protocol leaves
+open at its 30M cap:
+
+- `gate-indef-30m` rows -> full escalation (gate 60M 4-pass battery,
+  then third A/B pair at 60M if the gate resolves; auto-extends to 90M
+  if 60M is still INDET);
+- gate-resolved rows with "third INDET at 30M" -> third-only A/B pair
+  at 60M (same 90M auto-extension).
+
+The watcher never writes into the lane directory and is resume-safe
+(per-row `.esc.done` / `.esc.indef60` / `.esc.CONFLICT` / `.esc.busy`
+markers; per-pass `.out` content validation). It processes one row at a
+time (sequential, 1 core on top of the lane driver; total 2 processes
+on the 2-core container). Escalation raws are published to this kit as
+each row completes (kwork-is-mortal lesson from the 1100z container
+loss).
+
+## Lane driver death #5 of the day (partial, files survived)
+
+At ~13:16Z the 4725 lane driver (pid 380, launched 12:18:35Z) died
+mid-third of r2342: `r2342.third.A.15000000` was written 13:16 but
+third.B never appeared, the log stalled at 13:15:08, and a /proc scan
+at 13:24Z showed no lane processes. Unlike the earlier full-container
+wipes, this killed only the processes: the knowledge-mounted lane
+directory (all raws r2332-r2342-partial) survived intact.
+
+Recovery (13:24:24Z, zero progress loss, resume-safe by design):
+LANE4725_START pid=3375, deadline 1797179062 (16:24:22Z), pins
+re-verified before relaunch (bin 36542394eb3f..., third
+08ea958ff59c...); r2340/r2341 SKIP (done), r2342 resumed at the third
+stage (third.A cached by content validation, third.B fresh).
+
+## Rows escalated by this watcher (lane 30M evidence)
+
+Both rows below are the first gate-indef-30m rows of the class-4725
+segment. Lane raws live in the lane output dir (knowledge mount);
+copies are added to this kit per row on escalation completion.
+
+- r2340 (key 1729945206860469000:0, legal 101): 15M 4/4 INDET; 30M 4/4
+  node-exact INDET, all four passes `101,0,30000000,0,30000000`; third
+  A 15M and 30M both runlimit:cap (`third,2340,5,101,101,0,30000001,...`).
+  Lane line 12:54:14Z. Dispatched mode=full 13:24:50Z.
+- r2341 (key 1729945206860469120:0, legal 102): 15M 4/4 INDET; 30M 4/4
+  node-exact INDET, all four passes `102,0,30000000,0,30000000`; third
+  A 15M and 30M both runlimit:cap (`third,2341,5,102,102,0,30000001,...`).
+  Lane line 13:11:54Z. Queued behind r2340 (sequential).
+
+Per-row result sections and raws (`r2340/`, `r2341/`, and any later
+INDET rows) are added in follow-up commits as escalations complete.
+
+## Files
+
+- `scripts/watcher4725.sh`, `scripts/esc_one4725.sh` - the exact
+  scripts as run.
+- `watcher.log` - dispatch/finish log as of this commit (13:24:50Z
+  start, r2340 dispatch); updated in follow-up commits.
+
+## Pins
+
+- gate engine `bin/host_bin` sha256
+  36542394eb3f7ab0134d063626afde375f31f9569fb9254f6e28ffed4702b7fb
+  (same as all prior lanes and escalation kits; cmp-verified copy in the
+  lane dir, re-verified after the driver death).
+- third impl `third/third_impl.js` sha256
+  08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998
+  (k07 kit pin).
+- per-row input csvs (pinned probe worklist derivatives):
+  r2340 0e39f7f47537149c015d205e59877cd9ad98d1210c41cc098f70b2fb48f05c22,
+  r2341 0a818aa5f092c0b82308ea75136011530f4b4179bca9bf00909bc00153a9e4d7.
+
+## Epistemic state
+
+Standard 11x11 empty board UNKNOWN. All rows adoption-pending scratch;
+verdicts NOT consumed; WIN/LOSS adjudication is chain-owner only. Nodes
+are df-pn ledger counts, not wall time. check.py/build.py not run (no
+repo checkout in sandbox; n11-lane convention). The lane itself
+continues (r2343+ in progress at publication time; deadline 16:24:22Z,
+resume-safe by design; the watcher keeps servicing escalation triggers
+until ~15:54Z).
