@@ -24,6 +24,9 @@ artifacts:
 - path: research/experiments/parabola-s40-witness-chain-0100z-20261213/output/monotonic_check.txt
   role: data
   note: "検証出力（fitting OK=63/63・制限破壊 20/20・はみ出し 4/20（0100z 証人 W40/W41/W42 含む））"
+- path: research/experiments/parabola-s40-witness-chain-0100z-thirdparty-xcheck-0150z-20261213/scripts/indep_xcheck_0150z.py
+  role: verifier
+  note: "0150z 長期レーンの独立検証器（純 Python・整数 Bareiss・出版キットとコード共有なし）: M軸で (a) 63/63 (b) 20/20（各証人の未被覆点数が出版 monotonic_check.txt と全件一致）(c) 4/20 を独立再現"
 scope: "放物線零和盤 board(n) = [−n,n] ∩ ℤ 上の飽和（極大）安全集合の入れ子盤間挙動。フィッティング補題は全称命題（証明付き・機械検証は補助）。制限非保存とはみ出し証人の実在は機械実証（有限）。ギャップ分析は K2200 §4 の論証の妥当性解析であり、s(34..39) の値そのものの主張ではない"
 evidence: "命題1（フィッティング補題）の証明: exterior_n = board(n) \\ T は exterior_N = board(N) \\ T の部分集合（T ⊆ board(n) ⊆ board(N)）。p ∈ exterior_n のとき盤 N での飽和性から sum(τ) = −p なる 3 点組 τ ⊆ T が存在し、τ ⊆ T ⊆ board(n) なので盤 n でも同じ 3 点組が p をブロックする。安全性は T のみに依存。∎ 命題2（制限非保存）: 端の要素 x（|x| = maxAbs(T)）を含むブロック三つ組は T ∩ board(maxAbs−1) には存在しない。既知証人 20 件（2254z 出版 15 + 貪欲 2 + 0100z W40/W41/W42）のすべてで T ∩ board(maxAbs−1) が飽和でなくなる（3〜22 点未被覆・monotonic_check.txt）。はみ出し証人: maxAbs(T) = maxSat(T) となる証人は s1d（34 を使用）・s1j（34 を使用）・貪欲 2 件（±32 を使用）の 4/20 で実在（10 点サイズ）。ギャップ: 盤 n+1 の 9 点証人が ±(n+1) を含む場合、それは盤 n の証人ではなく（board(n) に収まらない）、s(n) のいかなる結果もそれを排除しない。s(33)=10 は盤 33 に収まる 9 点証人の不在のみを意味する"
 solution:
@@ -35,7 +38,7 @@ solution:
   conditions: 標準の飽和・安全定義（K2200 と同一）
   verification: [mathematical-proof, machine-check]
   certificate: 補題の初等証明（本文）+ monotonic_check.mjs による既知証人全件の有限検証
-  independent_check: 検証は Node 実装（core.mjs・K2200 出版 Python 検証器と意味論一致・cross-check 済み）
+  independent_check: 検証は Node 実装（core.mjs・K2200 出版 Python 検証器と意味論一致・cross-check 済み）。0150z 長期レーンの独立 Python 検証器（indep_xcheck_0150z.py・コード共有なし）で (a)(b)(c) 全軸を独立再現（未被覆点数は 20 証人全件で出版値と一致）
   note: "上界（証人の存在）への影響はない: K2200 の 10 点証人連鎖の主張はすべて無条件の構成的主張のままである"
 ---
 
@@ -98,3 +101,19 @@ s(34)..s(39) ≤ 10・0100z の s(40)..s(42) ≤ 10 はすべて無条件の構�
   排除していない）。
 - 9 点のはみ出し証人が盤 34..39 に存在するかは未解決（k=9 完全探索の
   領域・0050z/2312z/2254z レーン運用中）。
+
+## 6. 第三者検証（0150z 長期レーン・2026-12-13）
+
+0150z 長期レーンが本項の機械検証を独立実装（純 Python・整数 Bareiss・
+出版キットとコード共有なし・キット
+`parabola-s40-witness-chain-0100z-thirdparty-xcheck-0150z-20261213/`）で
+再現した:
+
+- (a) フィッティング下方飽和: **63/63 事例・0 違反**（出版カウントと一致）。
+- (b) 制限破壊: **20/20**・各証人の未被覆点数（3〜22）が出版
+  monotonic_check.txt と**全件一致**。
+- (c) はみ出し証人: **4/20 = s1d, s1j, greedy32_17f0, greedy32_alias**
+  （出版と一致）。
+- 併せて maxSat 再導出（出版 15 証人 pub 値全件一致・貪欲 2 件は 32）と
+  monotonic_check.mjs 再実行（内容 byte-identical）も確認。
+
