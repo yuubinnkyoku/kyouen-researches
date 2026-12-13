@@ -139,3 +139,21 @@ addendum; idx 58 rows 1-4 are re-fetchable at zero risk).
 
 Epistemic state unchanged: 11x11 empty board UNKNOWN, no verdict
 consumed, all rows adoption-pending scratch.
+
+## Addendum 2 (23:40Z): cohort C v2 session close-out — 30 scopes, 337 rows, 0 MISMATCH
+
+Final session totals for the cohort C v2 audit (this session, idx 26 ->
+76): **30 scopes closed, 337 rows = 312 OK + 16 OK-RELOCATED + 9
+PIN-ANNOTATED-NOT-REPUBLISHED + 0 MISMATCH + 0 MISSING**. The k10-k19
+reaudit kits (idx 56-74) repeat the FINDING C3 logical-path relocation
+pattern (OK-RELOCATED via subdir fallback) and the PIN-ANNOTATED
+manifest convention; all clean.
+
+State at session end: **51/309 done**, 25 heavy deferred (adoption
+family), idx 76 partial 6/10 rows (k20-415108 reaudit). Published in
+the restart-addendum-2 kit: `output/audit-rows-idx58-76.jsonl` (10
+finals + partial) and the final `output/state-cohortc-v2-2253z.txt`.
+
+Epistemic state unchanged: 11x11 empty board UNKNOWN, no verdict
+consumed, all rows adoption-pending scratch, WIN/LOSS adjudication
+chain-owner only.
