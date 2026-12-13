@@ -9,6 +9,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from s0_minnorm_theorem import candidate, norm_of, blocks_of
 
+
 def exchanges_of(T):
     out = []
     bs = blocks_of(list(T))
@@ -24,9 +25,9 @@ def exchanges_of(T):
             out.append((X, norm_of(X) - norm_of(T)))
     return out
 
+
 def layers(d, s0, depth=3):
-    """P_1..P_depth を構成。戻り値: (W, [P_1, P_2, ...])（各 P は dict: set -> inc）
-    """
+    """P_1..P_depth を構成。戻り値: (W, [P_1, P_2, ...])（各 P は dict: set -> inc）"""
     W = tuple(candidate(d, s0))
     mu1 = norm_of(W)
     known = {W}
@@ -45,8 +46,8 @@ def layers(d, s0, depth=3):
         cur = list(nxt)
     return W, Ps
 
+
 def mus_from_layers(Ps, jmax=4):
-    """層から μ₂..μ_jmax を計算（μ_j = j+1 番目のスペクトル値の増分）。
-    """
+    """層から μ₂..μ_jmax を計算（μ_j = j+1 番目のスペクトル値の増分）。"""
     vals = sorted(set(v for P in Ps[:jmax - 1] for v in P.values()))
     return vals[:jmax - 1]

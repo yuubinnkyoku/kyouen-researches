@@ -6,6 +6,7 @@ research/experiments/parabola-ddim-moment-curve-s0-mu8-1235z-20261213/scripts/s0
 """
 from math import isqrt
 
+
 def candidate(d, s0):
     """定理の witness T_d(s0) を返す（公式から直接構成・整合性は assert）。"""
     r = s0 % (2 * d)
@@ -25,12 +26,13 @@ def candidate(d, s0):
     assert sum(T) == s0, (d, s0, T, sum(T))
     return tuple(sorted(T))
 
+
 def norm_of(T):
     return sum(t * t for t in T)
 
+
 def all_sets_norm_le(d, s0, cap):
-    """sum=s0 かつ norm<=cap の 2d 相異整数集合を網羅窓で完全列挙。
-    """
+    """sum=s0 かつ norm<=cap の 2d 相異整数集合を網羅窓で完全列挙。"""
     B = isqrt(cap) + 1
     vals = list(range(-B, B + 1))
     n = len(vals)
@@ -76,9 +78,9 @@ def all_sets_norm_le(d, s0, cap):
     out.sort()
     return out
 
+
 def blocks_of(T):
-    """ソート済み集合を極大連続ブロックに分解 [(a,b), ...]。
-    """
+    """ソート済み集合を極大連続ブロックに分解 [(a,b), ...]。"""
     bs = []
     a = T[0]
     prev = T[0]

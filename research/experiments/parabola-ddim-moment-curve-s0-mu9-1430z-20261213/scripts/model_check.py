@@ -44,8 +44,10 @@ from mu4_hierarchy_check import layers, mus_from_layers
 CAP_MULT = 13
 CAP_ADD = 40
 
+
 def cap(d):
     return CAP_MULT * d + CAP_ADD
+
 
 def occupied_pred(d, k):
     """x が占有か（window [-d,d] から hole を除く）。k=0: [-d+1, d]。"""
@@ -53,6 +55,7 @@ def occupied_pred(d, k):
         return lambda x: -d + 1 <= x <= d
     h = k - d
     return lambda x: -d <= x <= d and x != h
+
 
 def type_A_values(d, k, CAP):
     """両側ギャップ型: inc = 2p(2d-a-b+p)。占有制約つき全列挙（値 <= CAP）。"""
@@ -77,6 +80,7 @@ def type_A_values(d, k, CAP):
                     vals.add(inc)
                 p += 1
     return vals
+
 
 def type_BC_values(d, k, CAP):
     """hole+ギャップ型 (k>=1)。t は和保存から自動的に有界（B: t<=2d-k, C: t<=k-1）。"""
@@ -111,8 +115,10 @@ def type_BC_values(d, k, CAP):
                 vals.add(inc)
     return vals
 
+
 def window_minus(L, R, holes):
     return tuple(t for t in range(L, R + 1) if t not in set(holes))
+
 
 def fam_sets(d):
     """F 族の明示構成（左アンカー版）: (tag, X, claimed_inc_formula)。"""
@@ -126,6 +132,7 @@ def fam_sets(d):
     Xs.append(("F_V3", window_minus(-d - 2, d + 1, [-d - 1, -d, -d + 2, d]), 4 * d + 10))
     return Xs
 
+
 SPORADICS = [
     # (d, tag, X, claimed_inc)
     (2, "S_kd2_mu7", (-5, 0, 2, 3), 28),
@@ -135,6 +142,7 @@ SPORADICS = [
     (3, "S_m2d3_mu7", (-5, -1, 0, 1, 2, 4), 20),
     (4, "S_m2d4_mu7", (-5, -3, -2, 0, 1, 2, 4, 5), 28),
 ]
+
 
 def F_values(d, k, errs, collect_examples=False):
     """有効な F 構成の inc 値を返す。[X, -X] の両方向を試す（鏡映レジッド対応）。"""
@@ -171,6 +179,7 @@ def F_values(d, k, errs, collect_examples=False):
             examples.setdefault(tag, Xs)
     return vals, examples
 
+
 def brute_E_values(d, s0, CAP):
     """全単一交換の brute-force 列挙（full_E・広窓）。値 <= CAP のみ。"""
     W1 = tuple(candidate(d, s0))
@@ -194,6 +203,7 @@ def brute_E_values(d, s0, CAP):
                 if 0 < inc <= CAP:
                     vals.add(inc)
     return vals
+
 
 def main():
     dmax = int(sys.argv[1]) if len(sys.argv) > 1 else 50
@@ -282,6 +292,7 @@ def main():
         for e in errs[:40]:
             print(" ", e)
     print(f"model_check: {'ALL PASS' if not errs else 'FAIL'} ({len(errs)} errors)")
+
 
 if __name__ == "__main__":
     main()

@@ -42,6 +42,7 @@ from mu4_hierarchy_check import exchanges_of
 from model_check import (type_A_values, type_BC_values, F_values,
                          cap as model_cap, window_minus)
 
+
 def f_w2_w3_vals(d, k):
     """F_W2 / F_W3（μ₈で発見の m=2/m=3 固有族・mu8_final_check.py と同一構成）。"""
     s0 = (d - k) % (2 * d)
@@ -65,11 +66,13 @@ def f_w2_w3_vals(d, k):
             vals.add(inc)
     return vals
 
+
 MU8_SPORADICS = [
     # (d, k, X, claimed_inc)  X = window-minus-holes（mu8_final_check.py と同一）
     (5, 5, (-7, -4, -3, -2, 0, 1, 2, 3, 4, 6), 34),
     (2, 0, (-3, -2, 3, 4), 32),
 ]
+
 
 def mu8_sporadic_vals(d, k):
     s0 = (d - k) % (2 * d)
@@ -86,6 +89,7 @@ def mu8_sporadic_vals(d, k):
             assert inc == claimed, (d, k, inc, claimed)
             vals.add(inc)
     return vals
+
 
 def value_model(d, k, CAP):
     """V = Ê ∪ F_pub ∪ F_W2 ∪ F_W3 ∪ μ₈sporadics（全て実在集合の増分値）。
@@ -104,6 +108,7 @@ def value_model(d, k, CAP):
     if errs:
         raise AssertionError(f"value_model errs d={d} k={k}: {errs[:3]}")
     return ehat, fpub | fw | sp
+
 
 def bfs_seen(d, s0, cap, maxdepth):
     """BFS to maxdepth with norm cap. Return {set: depth}（W1 含む depth 0）。"""
@@ -125,12 +130,14 @@ def bfs_seen(d, s0, cap, maxdepth):
         frontier = nxt
     return seen
 
+
 def spectrum_gaps(d, s0, cap, maxdepth, top=12):
     """BFS閉包の distinct 増分を昇順に top 個まで（cap 未満のみ完全）。"""
     seen = bfs_seen(d, s0, cap, maxdepth)
     mu1 = norm_of(tuple(candidate(d, s0)))
     norms = sorted(set(norm_of(X) for X in seen))
     return [n - mu1 for n in norms[:top]]
+
 
 def scan(dmin, dmax, fallback=16, rows=None, fails=0, shallow_fail=0,
           new_cnt=0, jsonl=None):
@@ -211,6 +218,7 @@ def scan(dmin, dmax, fallback=16, rows=None, fails=0, shallow_fail=0,
               f"new={new_cnt}", flush=True)
     return rows, fails, shallow_fail, new_cnt
 
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     fallback = 16
@@ -247,6 +255,7 @@ def main():
                     f"\t{r['cls']}\t{r['cls8']}\t{r['cap0']}\t{r['capsrc']}\n")
     print(f"rows={len(rows)} self-fails={fails} shallow-fails={shallow_fail} "
           f"new={new_cnt} wall {time.time()-t0:.0f}s")
+
 
 if __name__ == "__main__":
     main()
