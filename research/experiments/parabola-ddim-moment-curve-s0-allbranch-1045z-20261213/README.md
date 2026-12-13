@@ -121,6 +121,25 @@ sporadic（小 d・明示集合・`model_check.py` SPORADICS に同一覧）:
 - (d,k)=(3,2): X={−5,−1,0,1,2,4} → 20（μ₇）
 - (d,k)=(4,2): X={−5,−3,−2,0,1,2,4,5} → 28（μ₇）
 
+### F 族の全称性（記号検証・`scripts/f_family_symbolic.py`）
+
+各 F 族の構成要素は d のアフィン式なので、count・sum・norm は d の多項式
+（次数 ≤ 3）であり、厳密な係数演算（Fraction）で以下が**恒等式として**
+検証できる（`output/f_family_symbolic.log`・SYMBOLIC ALL PASS）:
+
+- **S1**: |X(d)| = 2d（恒等式）
+- **S2**: sum(X(d)) = d − k（族の目標レジスタ k: U1/U2→1, V1→2, V2/V3→3, m4→4, m6→6）
+- **S3**: norm(X(d)) − norm(W₁(d)) = 宣言された inc 閉形式（恒等式）
+- **S4**: holes 相互の衝突解は d < 2 にのみ存在（d ≥ 2 で相異）
+- **S4b**: holes は window [L,R] 内（全 d ≥ 2 のアフィン不等式）
+
+したがって **各 F 族は全 d ≥ 2 で有効な 2d 相異整数集合**であり、
+sum(X) = d−k なので目標レジスタ (d,k)（k ≤ d）と鏡映レジスタ (d, 2d−k)
+（−X・sum = k−d）で値 inc がスペクトル値であることが**全称的**に従う
+（sporadic 6 は固定小 d 集合で最初から自明に厳密）。これにより
+K2267 の昇格課題 (a)（F 構成の値側の全称化）は解決した。
+被覆側（6最小一致）は引き続き d ≤ 70 の機械検証。
+
 ## 全レジッド family-min モデル
 
 **モデル**: μ₂..μ₇ = 6最小の distinct 値 of Ê(d,k) ∪ F(d,k)。
@@ -143,7 +162,7 @@ sporadic（小 d・明示集合・`model_check.py` SPORADICS に同一覧）:
 |---|---|---|
 | 定理T（3型分類） | 紙証明 + T1 機械交叉 | **全称** |
 | 系T-k0（6値集合・値側・被覆・単一交換側） | 上の証明 | **全称（d ≥ 5）** |
-| F 族の値はスペクトル値 | T2 構成検証（閉形式は多項式等式） | 機械 d=2..70（構成自体は d によらない明示式）|
+| F 族の値はスペクトル値 | T2 構成検証 + 記号検証 S1–S4b（多項式恒等式） | **全称（全 d ≥ 2）** |
 | 6最小一致（被覆含む） | T3 | 機械 d=2..70 のみ。d > 70 は未知 |
 | μ₂..μ₇ 表の値そのもの | K2258 包含（全称定理）+ 実装 | 厳密。d≤50 は既出版表とバイト一致、d=51..70 は P₇ 境界監査つき |
 
@@ -193,6 +212,7 @@ scripts/
   model_check.py           主検証器 T1/T2/T3/T5/T4（usage: model_check.py DMAX MU_TSV）
   branch_formulas.py       分支別 piecewise 閉形式抽出 + witness 差分
   p7_boundary_check.py     K2258 境界監査（usage: p7_boundary_check.py D_FROM D_TO）
+  f_family_symbolic.py     F 族の全称記号検証（S1–S4b・Fraction 厳密係数）
 output/
   model_check.log          T1–T5 ALL PASS（d=2..70・5037 レジッド）
   mu_allbranch_d70_ext51_70.tsv  μ表拡張 d=51..70（2440 行・列 d,k,m,s0,mu2..mu7）
@@ -200,6 +220,7 @@ output/
   projection_match.log    既出版表との 2597/2597 バイト一致の記録
   p7_boundary_all.log     d=51..70 全 2440 レジッド・violations=0
   branch_formulas.tsv/.txt  分支別閉形式（全 piecewise）・witness 差分
+  f_family_symbolic.log   F 族 S1–S4b SYMBOLIC ALL PASS
 ```
 
 ## 再現手順
@@ -209,6 +230,7 @@ python3 compute_mu_table.py 70 mu_all_d70.tsv        # 約18分（分割実行�
 python3 model_check.py 70 mu_all_d70.tsv             # 約10秒 → T1–T5 ALL PASS
 python3 branch_formulas.py 70 mu_all_d70.tsv         # 1秒未満
 python3 p7_boundary_check.py 51 70                   # 約11分（chunk 推奨）
+python3 f_family_symbolic.py                          # 1秒未満 → S1–S4b SYMBOLIC ALL PASS
 ```
 
 d ≤ 50 の μ表は 0845z キットの mu67_spectrum.tsv（列 d,k,mu2..mu7）と
@@ -219,8 +241,12 @@ d ≤ 50 の μ表は 0845z キットの mu67_spectrum.tsv（列 d,k,mu2..mu7）
 1. **m=1,2,3, kd 分支の安定形の全称化**: 定理T の 3 型閉形式から
    「線形閉形式の候補集合が d によらず有限（p, t, a, b 小）」ことを
    証明し、k0 と同じ形で各分支の安定 6 値集合を全称決定する。
-   （系T-k0 が雛形。Taxonomy は既に全称なので残りは p₀ スライス解析の反復。）
+   （系T-k0 が雛形。Taxonomy は既に全称なので残りは p₀ スライス解析の反復。
+   F 族の値側は本セッションで全称化済みなので、残る被覆側のうち
+   single-exchange 側は taxonomy から直ちに全称化できる。）
 2. **μ₈ 以降への拡張**: depth を 8 以上にした表と K2263 (j=8) データとの接続。
-3. **被覆の全称化（d > 70）**: multi-exchange の体系的一般下界。
+3. **被覆の全称化（d > 70）**: multi-exchange の体系的一般下界
+   （値側は F 族記号検証で全称化済み。残るは「他の multi-exchange が
+   第6最小未満を作らない」ことの一般証明）。
 4. kd 分支 μ₆/μ₇ の遷移帯（mod 周期に見えた抽出は 6d−12/6d−6 安定形で解消済み）
    の構造説明、D∞ 漸近則、d=4 レジッド走査、r 人対戦版・円・直線整数論。

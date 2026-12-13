@@ -1,0 +1,24 @@
+F-family symbolic verification (exact polynomial identities in d):
+target registers: F_U1/U2->k=1(m=1), F_V1->k=2, F_V2/V3->k=3, F_m4->k=4, F_m6->k=6 (+mirrors 2d-k)
+F_U1: S1(count=2d)=True S2(sum==s0)=True S3(inc==claimed)=True
+  inc(d) = 8*d + -2  | bad hole-collision d: none d>=2
+  S4b window-containment all d>=2: True
+F_U2: S1(count=2d)=True S2(sum==s0)=True S3(inc==claimed)=True
+  inc(d) = 8*d + 2  | bad hole-collision d: none d>=2
+  S4b window-containment all d>=2: True
+F_V1: S1(count=2d)=True S2(sum==s0)=True S3(inc==claimed)=True
+  inc(d) = 4*d + 8  | bad hole-collision d: none d>=2
+  S4b window-containment all d>=2: True
+F_V2: S1(count=2d)=True S2(sum==s0)=True S3(inc==claimed)=True
+  inc(d) = 4*d + 6  | bad hole-collision d: none d>=2
+  S4b window-containment all d>=2: True
+F_V3: S1(count=2d)=True S2(sum==s0)=True S3(inc==claimed)=True
+  inc(d) = 4*d + 10  | bad hole-collision d: none d>=2
+  S4b window-containment all d>=2: True
+F_m4: S1(count=2d)=True S2(sum==s0)=True S3(inc==claimed)=True
+  inc(d) = 4*d + 8  | bad hole-collision d: none d>=2
+  S4b window-containment all d>=2: True
+F_m6: S1(count=2d)=True S2(sum==s0)=True S3(inc==claimed)=True
+  inc(d) = 40  | bad hole-collision d: none d>=2
+  S4b window-containment all d>=2: True
+SYMBOLIC ALL PASS

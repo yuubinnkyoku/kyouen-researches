@@ -69,6 +69,22 @@ race merge を含む）。branch/PR なし・main 直接反映。
 - K番号は出版前に search_code + list_commits（path 指定）で空き確認
   （K2266/K2267 とも 0 件・knowledge 系コミットは六角形レーンの K2196 追記のみ）。
 
+## 第2push（同セッション継続）: F 族の全称記号検証
+
+- F 族の構成要素はすべて d のアフィン式なので count/sum/norm は d の多項式。
+  Fraction 厳密係数演算で S1（|X|=2d）・S2（sum=d−k・族の目標レジスタ）・
+  S3（norm(X)−norm(W₁)=宣言 inc）が**恒等式**として、S4（holes 相互衝突解は
+  d<2 のみ）・S4b（holes は window 内・全 d≥2 のアフィン不等式）が
+  構造条件として検証でき、**F 族の値が全 d≥2 でスペクトル値であることが全称的**に従う
+  （目標レジスタ k≤d と鏡映 2d−k で発火）。sporadic 6 は固定小 d 集合で自明に厳密。
+- これで K2267 の昇格課題 (a)（F 構成の値側の全称化）が解決。被覆側は d≤70 機械検証のまま。
+- 実装メモ: sympy 不在のため純 Python 多項式演算を実装。
+  Faulhaber 下端項で (L−1)L(2L+1)/6 と書くバグ（正しくは (L−1)L(2L−1)/6）を
+  数値交差で発見・修正（F_U1 d=12 の inc が 4732/3 という非整数値を吐いたことで検出）。
+- 出版: scripts/f_family_symbolic.py + output/f_family_symbolic.log をキットに追加、
+  README（エピステミック表を全称に更新）・MANIFEST 再生成・
+  K2267 amendment 1・本ログ追記。
+
 ## 失敗・教訓
 
 - get_file_contents の戻りは result.content 内 type:"resource" 要素の
