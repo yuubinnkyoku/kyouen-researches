@@ -1,0 +1,250 @@
+== merged-spectrum exactness checks (X1 extras in family, X2 no phantoms, X3 witness reachability)
+  m=13 cap=156 states=60 extras=8: X1=PASS X2=PASS X3=PASS
+  m=15 cap=192 states=77 extras=8: X1=PASS X2=PASS X3=PASS
+  m=19 cap=220 states=45 extras=5: X1=PASS X2=PASS X3=PASS
+  m=21 cap=252 states=52 extras=5: X1=PASS X2=PASS X3=PASS
+  m=25 cap=304 states=46 extras=5: X1=PASS X2=PASS X3=PASS
+  m=30 cap=368 states=45 extras=5: X1=PASS X2=PASS X3=PASS
+  m=33 cap=406 states=43 extras=5: X1=PASS X2=PASS X3=PASS
+  m=40 cap=504 states=43 extras=6: X1=PASS X2=PASS X3=PASS
+  m=50 cap=630 states=41 extras=5: X1=PASS X2=PASS X3=PASS
+  m=58 cap=742 states=41 extras=5: X1=PASS X2=PASS X3=PASS
+  m=64 cap=826 states=41 extras=5: X1=PASS X2=PASS X3=PASS
+ALL PASS
+== G(1,2,2) witness-state reachability at pool-dup m=13,15
+  m=13: canonical G(1,2,2) witness reachable = True
+  m=15: canonical G(1,2,2) witness reachable = True
+
+== m=58 cap=742: true window (mu14=540, cap]: 21 values
+== m=64 cap=826: true window (mu14=600, cap]: 21 values
+== m=100 cap=1330: true window (mu14=960, cap]: 21 values
+== m=150 cap=2030: true window (mu14=1460, cap]: 21 values
+== m=200 cap=2730: true window (mu14=1960, cap]: 21 values
+== m=250 cap=3430: true window (mu14=2460, cap]: 21 values
+== m=300 cap=4130: true window (mu14=2960, cap]: 21 values
+
+== ordered true window with stable closed forms:
+-- m=58
+   mu_15 = 550  [10m-30]  ['pool', 'bfs']
+   mu_16 = 556  [10m-24]  ['G(1,2,2)', 'bfs']
+   mu_17 = 560  [10m-20]  ['pool', 'bfs']
+   mu_18 = 564  [10m-16]  ['G(1,3,1)', "model:['F(1,3)']", 'bfs']
+   mu_19 = 570  [10m-10]  ['pool', 'bfs']
+   mu_20 = 580  [10m+0]  ['H(1;1)', "model:['GA_m']", 'pool', 'bfs']
+   mu_21 = 584  [10m+4]  ['H(2;0)', "model:['GC_m']", 'bfs']
+   mu_22 = 636  [12m-60]  ['pool', 'bfs']
+   mu_23 = 648  [12m-48]  ['pool', 'bfs']
+   mu_24 = 656  [12m-40]  ['G(1,2,3)', 'bfs']
+   mu_25 = 660  [12m-36]  ['G2(1,2;1,2)', 'pool', 'bfs']
+   mu_26 = 666  [12m-30]  ['G(1,3,2)', 'bfs']
+   mu_27 = 672  [12m-24]  ['G(2,3,1)', "model:['F(2,3)']", 'pool', 'bfs']
+   mu_28 = 676  [12m-20]  ['G(1,4,1)', "model:['F(1,4)']", 'bfs']
+   mu_29 = 684  [12m-12]  ['pool', 'bfs']
+   mu_30 = 690  [12m-6]  ['H(1;2)', 'bfs']
+   mu_31 = 692  [12m-4]  ['pool', 'bfs']
+   mu_32 = 696  [12m+0]  ['H(2;1)', 'pool', 'bfs']
+   mu_33 = 702  [12m+6]  ['H(3;0)', 'bfs']
+   mu_34 = 728  [14m-84]  ['pool', 'bfs']
+   mu_35 = 742  [14m-70]  ['pool', 'bfs']
+-- m=64
+   mu_15 = 610  [10m-30]  ['pool', 'bfs']
+   mu_16 = 616  [10m-24]  ['G(1,2,2)', 'bfs']
+   mu_17 = 620  [10m-20]  ['pool', 'bfs']
+   mu_18 = 624  [10m-16]  ['G(1,3,1)', "model:['F(1,3)']", 'bfs']
+   mu_19 = 630  [10m-10]  ['pool', 'bfs']
+   mu_20 = 640  [10m+0]  ['H(1;1)', "model:['GA_m']", 'pool', 'bfs']
+   mu_21 = 644  [10m+4]  ['H(2;0)', "model:['GC_m']", 'bfs']
+   mu_22 = 708  [12m-60]  ['pool', 'bfs']
+   mu_23 = 720  [12m-48]  ['pool', 'bfs']
+   mu_24 = 728  [12m-40]  ['G(1,2,3)', 'bfs']
+   mu_25 = 732  [12m-36]  ['G2(1,2;1,2)', 'pool', 'bfs']
+   mu_26 = 738  [12m-30]  ['G(1,3,2)', 'bfs']
+   mu_27 = 744  [12m-24]  ['G(2,3,1)', "model:['F(2,3)']", 'pool', 'bfs']
+   mu_28 = 748  [12m-20]  ['G(1,4,1)', "model:['F(1,4)']", 'bfs']
+   mu_29 = 756  [12m-12]  ['pool', 'bfs']
+   mu_30 = 762  [12m-6]  ['H(1;2)', 'bfs']
+   mu_31 = 764  [12m-4]  ['pool', 'bfs']
+   mu_32 = 768  [12m+0]  ['H(2;1)', 'pool', 'bfs']
+   mu_33 = 774  [12m+6]  ['H(3;0)', 'bfs']
+   mu_34 = 812  [14m-84]  ['pool', 'bfs']
+   mu_35 = 826  [14m-70]  ['pool', 'bfs']
+-- m=100
+   mu_15 = 970  [10m-30]  ['pool', 'bfs']
+   mu_16 = 976  [10m-24]  ['G(1,2,2)', 'bfs']
+   mu_17 = 980  [10m-20]  ['pool', 'bfs']
+   mu_18 = 984  [10m-16]  ['G(1,3,1)', "model:['F(1,3)']", 'bfs']
+   mu_19 = 990  [10m-10]  ['pool', 'bfs']
+   mu_20 = 1000  [10m+0]  ['H(1;1)', "model:['GA_m']", 'pool', 'bfs']
+   mu_21 = 1004  [10m+4]  ['H(2;0)', "model:['GC_m']", 'bfs']
+   mu_22 = 1140  [12m-60]  ['pool', 'bfs']
+   mu_23 = 1152  [12m-48]  ['pool', 'bfs']
+   mu_24 = 1160  [12m-40]  ['G(1,2,3)', 'bfs']
+   mu_25 = 1164  [12m-36]  ['G2(1,2;1,2)', 'pool', 'bfs']
+   mu_26 = 1170  [12m-30]  ['G(1,3,2)', 'bfs']
+   mu_27 = 1176  [12m-24]  ['G(2,3,1)', "model:['F(2,3)']", 'pool', 'bfs']
+   mu_28 = 1180  [12m-20]  ['G(1,4,1)', "model:['F(1,4)']", 'bfs']
+   mu_29 = 1188  [12m-12]  ['pool', 'bfs']
+   mu_30 = 1194  [12m-6]  ['H(1;2)', 'bfs']
+   mu_31 = 1196  [12m-4]  ['pool', 'bfs']
+   mu_32 = 1200  [12m+0]  ['H(2;1)', 'pool', 'bfs']
+   mu_33 = 1206  [12m+6]  ['H(3;0)', 'bfs']
+   mu_34 = 1316  [14m-84]  ['pool', 'bfs']
+   mu_35 = 1330  [14m-70]  ['pool', 'bfs']
+-- m=150
+   mu_15 = 1470  [10m-30]  ['pool', 'bfs']
+   mu_16 = 1476  [10m-24]  ['G(1,2,2)', 'bfs']
+   mu_17 = 1480  [10m-20]  ['pool', 'bfs']
+   mu_18 = 1484  [10m-16]  ['G(1,3,1)', "model:['F(1,3)']", 'bfs']
+   mu_19 = 1490  [10m-10]  ['pool', 'bfs']
+   mu_20 = 1500  [10m+0]  ['H(1;1)', "model:['GA_m']", 'pool', 'bfs']
+   mu_21 = 1504  [10m+4]  ['H(2;0)', "model:['GC_m']", 'bfs']
+   mu_22 = 1740  [12m-60]  ['pool', 'bfs']
+   mu_23 = 1752  [12m-48]  ['pool', 'bfs']
+   mu_24 = 1760  [12m-40]  ['G(1,2,3)', 'bfs']
+   mu_25 = 1764  [12m-36]  ['G2(1,2;1,2)', 'pool', 'bfs']
+   mu_26 = 1770  [12m-30]  ['G(1,3,2)', 'bfs']
+   mu_27 = 1776  [12m-24]  ['G(2,3,1)', "model:['F(2,3)']", 'pool', 'bfs']
+   mu_28 = 1780  [12m-20]  ['G(1,4,1)', "model:['F(1,4)']", 'bfs']
+   mu_29 = 1788  [12m-12]  ['pool', 'bfs']
+   mu_30 = 1794  [12m-6]  ['H(1;2)', 'bfs']
+   mu_31 = 1796  [12m-4]  ['pool', 'bfs']
+   mu_32 = 1800  [12m+0]  ['H(2;1)', 'pool', 'bfs']
+   mu_33 = 1806  [12m+6]  ['H(3;0)', 'bfs']
+   mu_34 = 2016  [14m-84]  ['pool', 'bfs']
+   mu_35 = 2030  [14m-70]  ['pool', 'bfs']
+-- m=200
+   mu_15 = 1970  [10m-30]  ['pool', 'bfs']
+   mu_16 = 1976  [10m-24]  ['G(1,2,2)', 'bfs']
+   mu_17 = 1980  [10m-20]  ['pool', 'bfs']
+   mu_18 = 1984  [10m-16]  ['G(1,3,1)', "model:['F(1,3)']", 'bfs']
+   mu_19 = 1990  [10m-10]  ['pool', 'bfs']
+   mu_20 = 2000  [10m+0]  ['H(1;1)', "model:['GA_m']", 'pool', 'bfs']
+   mu_21 = 2004  [10m+4]  ['H(2;0)', "model:['GC_m']", 'bfs']
+   mu_22 = 2340  [12m-60]  ['pool', 'bfs']
+   mu_23 = 2352  [12m-48]  ['pool', 'bfs']
+   mu_24 = 2360  [12m-40]  ['G(1,2,3)', 'bfs']
+   mu_25 = 2364  [12m-36]  ['G2(1,2;1,2)', 'pool', 'bfs']
+   mu_26 = 2370  [12m-30]  ['G(1,3,2)', 'bfs']
+   mu_27 = 2376  [12m-24]  ['G(2,3,1)', "model:['F(2,3)']", 'pool', 'bfs']
+   mu_28 = 2380  [12m-20]  ['G(1,4,1)', "model:['F(1,4)']", 'bfs']
+   mu_29 = 2388  [12m-12]  ['pool', 'bfs']
+   mu_30 = 2394  [12m-6]  ['H(1;2)', 'bfs']
+   mu_31 = 2396  [12m-4]  ['pool', 'bfs']
+   mu_32 = 2400  [12m+0]  ['H(2;1)', 'pool', 'bfs']
+   mu_33 = 2406  [12m+6]  ['H(3;0)', 'bfs']
+   mu_34 = 2716  [14m-84]  ['pool', 'bfs']
+   mu_35 = 2730  [14m-70]  ['pool', 'bfs']
+-- m=250
+   mu_15 = 2470  [10m-30]  ['pool', 'bfs']
+   mu_16 = 2476  [10m-24]  ['G(1,2,2)', 'bfs']
+   mu_17 = 2480  [10m-20]  ['pool', 'bfs']
+   mu_18 = 2484  [10m-16]  ['G(1,3,1)', "model:['F(1,3)']", 'bfs']
+   mu_19 = 2490  [10m-10]  ['pool', 'bfs']
+   mu_20 = 2500  [10m+0]  ['H(1;1)', "model:['GA_m']", 'pool', 'bfs']
+   mu_21 = 2504  [10m+4]  ['H(2;0)', "model:['GC_m']", 'bfs']
+   mu_22 = 2940  [12m-60]  ['pool', 'bfs']
+   mu_23 = 2952  [12m-48]  ['pool', 'bfs']
+   mu_24 = 2960  [12m-40]  ['G(1,2,3)', 'bfs']
+   mu_25 = 2964  [12m-36]  ['G2(1,2;1,2)', 'pool', 'bfs']
+   mu_26 = 2970  [12m-30]  ['G(1,3,2)', 'bfs']
+   mu_27 = 2976  [12m-24]  ['G(2,3,1)', "model:['F(2,3)']", 'pool', 'bfs']
+   mu_28 = 2980  [12m-20]  ['G(1,4,1)', "model:['F(1,4)']", 'bfs']
+   mu_29 = 2988  [12m-12]  ['pool', 'bfs']
+   mu_30 = 2994  [12m-6]  ['H(1;2)', 'bfs']
+   mu_31 = 2996  [12m-4]  ['pool', 'bfs']
+   mu_32 = 3000  [12m+0]  ['H(2;1)', 'pool', 'bfs']
+   mu_33 = 3006  [12m+6]  ['H(3;0)', 'bfs']
+   mu_34 = 3416  [14m-84]  ['pool', 'bfs']
+   mu_35 = 3430  [14m-70]  ['pool', 'bfs']
+-- m=300
+   mu_15 = 2970  [10m-30]  ['pool', 'bfs']
+   mu_16 = 2976  [10m-24]  ['G(1,2,2)', 'bfs']
+   mu_17 = 2980  [10m-20]  ['pool', 'bfs']
+   mu_18 = 2984  [10m-16]  ['G(1,3,1)', "model:['F(1,3)']", 'bfs']
+   mu_19 = 2990  [10m-10]  ['pool', 'bfs']
+   mu_20 = 3000  [10m+0]  ['H(1;1)', "model:['GA_m']", 'pool', 'bfs']
+   mu_21 = 3004  [10m+4]  ['H(2;0)', "model:['GC_m']", 'bfs']
+   mu_22 = 3540  [12m-60]  ['pool', 'bfs']
+   mu_23 = 3552  [12m-48]  ['pool', 'bfs']
+   mu_24 = 3560  [12m-40]  ['G(1,2,3)', 'bfs']
+   mu_25 = 3564  [12m-36]  ['G2(1,2;1,2)', 'pool', 'bfs']
+   mu_26 = 3570  [12m-30]  ['G(1,3,2)', 'bfs']
+   mu_27 = 3576  [12m-24]  ['G(2,3,1)', "model:['F(2,3)']", 'pool', 'bfs']
+   mu_28 = 3580  [12m-20]  ['G(1,4,1)', "model:['F(1,4)']", 'bfs']
+   mu_29 = 3588  [12m-12]  ['pool', 'bfs']
+   mu_30 = 3594  [12m-6]  ['H(1;2)', 'bfs']
+   mu_31 = 3596  [12m-4]  ['pool', 'bfs']
+   mu_32 = 3600  [12m+0]  ['H(2;1)', 'pool', 'bfs']
+   mu_33 = 3606  [12m+6]  ['H(3;0)', 'bfs']
+   mu_34 = 4116  [14m-84]  ['pool', 'bfs']
+   mu_35 = 4130  [14m-70]  ['pool', 'bfs']
+
+G(1,2,2): chain length 5, uniform across m=58,64,100: False
+   m=58: len 5
+   m=64: len 5
+   m=100: len 5
+   steps (relative to A): [([0, 57], [-1, 58]), ([-1, 56], [-2, 57]), ([1, 55], [0, 56]), ([0, 54], [-1, 55]), ([2, 53], [1, 54])]
+G(1,2,3): chain length 6, uniform across m=58,64,100: False
+   m=58: len 6
+   m=64: len 6
+   m=100: len 6
+   steps (relative to A): [([0, 57], [-1, 58]), ([-1, 56], [-2, 57]), ([1, 55], [0, 56]), ([0, 54], [-1, 55]), ([2, 53], [1, 54]), ([3, 52], [2, 53])]
+G2(1,2;1,2): chain length 6, uniform across m=58,64,100: False
+   m=58: len 6
+   m=64: len 6
+   m=100: len 6
+   steps (relative to A): [([0, 57], [-1, 58]), ([-1, 56], [-2, 57]), ([1, 55], [0, 56]), ([0, 54], [-1, 55]), ([2, 53], [1, 54]), ([1, 52], [0, 53])]
+G(1,3,2): chain length 6, uniform across m=58,64,100: False
+   m=58: len 6
+   m=64: len 6
+   m=100: len 6
+   steps (relative to A): [([0, 57], [-1, 58]), ([-1, 56], [-2, 57]), ([-2, 55], [-3, 56]), ([1, 54], [0, 55]), ([0, 53], [-1, 54]), ([2, 52], [1, 53])]
+H(1;2): chain length 3, uniform across m=58,64,100: False
+   m=58: len 3
+   m=64: len 3
+   m=100: len 3
+   steps (relative to A): [([0, 57], [-1, 58]), ([1, 56], [0, 57]), ([2, 232], [1, 233])]
+H(2;1): chain length 3, uniform across m=58,64,100: False
+   m=58: len 3
+   m=64: len 3
+   m=100: len 3
+   steps (relative to A): [([0, 57], [-1, 58]), ([-1, 56], [-2, 57]), ([1, 232], [0, 233])]
+H(3;0): chain length 3, uniform across m=58,64,100: False
+   m=58: len 3
+   m=64: len 3
+   m=100: len 3
+   steps (relative to A): [([0, 57], [-1, 58]), ([-1, 56], [-2, 57]), ([-2, 232], [-3, 233])]
+G(2,3,2): chain length 7, uniform across m=58,64,100: False
+   m=58: len 7
+   m=64: len 7
+   m=100: len 7
+   steps (relative to A): [([0, 57], [-1, 58]), ([-1, 56], [-2, 57]), ([-2, 55], [-3, 56]), ([1, 54], [0, 55]), ([0, 53], [-1, 54]), ([-1, 52], [-2, 53]), ([2, 51], [1, 52])]
+
+== A1: algebraic inc identities (A-free, Fraction)
+  A1 PASS: G/G2/H inc formulas exact and A-free (sample params x A-values)
+== A2: witness validity across m in {13,15,19,21,25,30,34}
+  A2 PASS: all valid params give |X|=2d distinct sum=s0
+== A3: coverage — census extras are G/G2/H values
+  m=13: extras covered: 8/8  {116: 'G(1,2,3)', 122: 'G(1,2,4)', 128: 'G2(1,2;1,3)', 138: 'G(1,3,4)', 142: 'G(2,3,2)', 146: 'G(1,4,2)', 148: 'G(2,3,3)', 150: 'G2(1,3;2,3)'}
+  m=15: extras covered: 8/8  {162: 'G(1,3,3)', 164: 'G2(1,2;1,4)', 166: 'G2(1,3;1,2)', 170: 'G(2,3,2)', 174: 'G(1,4,2)', 184: 'G(1,4,3)', 188: 'G2(1,4;1,2)', 190: 'G(1,4,4)'}
+  m=19: extras covered: 5/5  {166: 'G(1,2,2)', 188: 'G(1,2,3)', 206: 'G(1,2,4)', 212: 'G2(1,2;1,3)', 218: 'G(1,3,3)'}
+  m=21: extras covered: 5/5  {186: 'G(1,2,2)', 212: 'G(1,2,3)', 222: 'G(1,3,2)', 246: 'G(1,3,3)', 250: 'G2(1,3;1,2)'}
+  m=25: extras covered: 5/5  {226: 'G(1,2,2)', 260: 'G(1,2,3)', 270: 'G(1,3,2)', 290: 'G(1,2,4)', 302: 'G(1,3,3)'}
+  m=30: extras covered: 5/5  {276: 'G(1,2,2)', 320: 'G(1,2,3)', 330: 'G(1,3,2)', 354: 'H(1;2)', 366: 'G2(1,2;1,3)'}
+  A3 PASS: every census extra is a G/G2/H value
+== A4: non-interference of NEW values (G with x>=2, G2, H minus GA/GC)
+  A4 PASS: for all m in [9,120], min G(x>=2)=10m-24 > 10m-40, min G2=12m-36 > 10m-40, min H-new=12m-6 > 10m-40  =>  mu_1..mu_14 unaffected
+== A6: witness-state reachability via BFS seen set (corrected; the earlier
+    'X in wit' test compared against the F-discharge list and was a bug)
+  G(1,2,2)@m=13: canonical witness-state reachable = True
+  G(1,2,2)@m=14: canonical witness-state reachable = True
+  G(1,2,2)@m=15: canonical witness-state reachable = True
+  G(1,2,2)@m=16: canonical witness-state reachable = True
+  G(1,2,2)@m=17: canonical witness-state reachable = True
+  G(1,2,2)@m=19: canonical witness-state reachable = True
+== A5: G(1,2,2)=10m-24 reachability threshold (m=16,17 pool-dup free)
+  m=16: 10m-24=136: pool=False true_spectrum=True REACHABLE
+    extras at m=16: [136, 152, 162, 170, 184, 186]
+  m=17: 10m-24=146: pool=False true_spectrum=True REACHABLE
+    extras at m=17: [146, 164, 178, 188, 190, 194]
+COVERAGE CHECKS DONE
