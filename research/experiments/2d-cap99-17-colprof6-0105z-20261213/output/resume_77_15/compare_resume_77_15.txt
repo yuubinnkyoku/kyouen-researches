@@ -1,0 +1,7 @@
+# resume-exactness compare: (7,7)@15 UNSAT (colprof6 vs published colprof5 values)
+# published colprof5 (1415z kit, byte-exact pin): UNSAT nodes=686004 sumPruned=21663467 checks=3115332176
+# fresh colprof6:
+fresh : UNSAT 686004 21663467 3115332176
+# after 3 TIMEOUT interruptions + resumes (t_r1..t_r4, ckpt t_ck_77_15.json):
+r4    : UNSAT 686004 21663467 3115332176 resumed=true
+RESUME-EXACT-77-15: PASS (all fields identical)
