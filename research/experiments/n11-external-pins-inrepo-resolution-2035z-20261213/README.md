@@ -116,6 +116,20 @@ S4 (probe-worklist absence at the three candidate paths) all pass. If a
 future owner publication adds probe-worklist.csv at one of those paths,
 S4 fails by design and the resolution table should be updated.
 
+## Addendum (same session): OB1-OB6 partner pins mount-grounded
+
+The 11779-obligations prereg kit documents six partner lane output dirs as
+primary sources (NOT republished; byte-exactness of the staged copies
+pinned by its in-repo `input/partners-sha256-pins.txt`). This addendum
+verifies all 48 pins (8 per partner: gate pp1-4, .done, third.A/third.B,
+third.done) against the knowledge-mount lane outputs:
+OB1 r1697 (172nd/class5535), OB2 r1738 (173rd/class6040),
+OB3 r6416 (179th/class8583), OB4 r1899 (205th/class14338),
+OB5 r7679 (186th/class9001), OB6 r7822 (187th/class11426).
+Result: 48/48 OK, 0 failed (`output/ob-partners-mount-verification.txt`,
+`OB_PARTNERS_OK=48 BAD=0`). The obligations evidence chain is now
+mount-grounded end to end.
+
 ## Epistemic state
 
 11x11 empty board **UNKNOWN**. This kit is transport-integrity verification
