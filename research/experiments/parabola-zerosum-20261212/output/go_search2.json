@@ -702,7 +702,7 @@
   "n36": {
    "forbidden": 10158,
    "n": 36,
-   "note": "k<=5 exhausted-none (sound 128-bit solver); k=6..10 pending; greedy min size 11 gives s(36)<=11 (minimal36.json, verified)",
+   "note": "k<=6 exhausted-none (sound 128-bit solver); k=7..10 pending; greedy min size 11 gives s(36)<=11 (minimal36.json, verified)",
    "points": 73,
    "s": null,
    "s_exact": false,
@@ -721,6 +721,11 @@
      "exhausted": true,
      "found": false,
      "nodes": 7934864
+    },
+    "6": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 80543937
     }
    },
    "witness_t_upper_bound": [
