@@ -1,0 +1,292 @@
+== S0 transport pins (git blob SHA-1 vs GitHub listing) ==
+ok: S0 blob n11-16513-lane-completion-1050z-20261213/MANIFEST-sha256 -- got 38f7891f3d41 want 38f7891f3d41
+ok: S0 blob n11-16513-lane-completion-1050z-20261213/README.md -- got b187a48058d7 want b187a48058d7
+ok: S0 blob n11-16513-lane-completion-1050z-20261213/input/rows651-703-facts.txt -- got 2838e2936da2 want 2838e2936da2
+ok: S0 blob n11-16513-lane-completion-1050z-20261213/input/third-pins-131st-premeasure.csv -- got 8d329c374ca1 want 8d329c374ca1
+ok: S0 blob n11-16513-lane-completion-1050z-20261213/output/pincheck-16513.txt -- got f887925c2c3e want f887925c2c3e
+ok: S0 blob n11-16513-lane-completion-1050z-20261213/output/raw-gate-passes.txt -- got c18cc3c27447 want c18cc3c27447
+ok: S0 blob n11-16513-lane-completion-1050z-20261213/output/raw-third.txt -- got e0ecab2b0731 want e0ecab2b0731
+ok: S0 blob n11-16513-lane-completion-1050z-20261213/output/results-gate-16513.csv -- got c3eaba305c1e want c3eaba305c1e
+ok: S0 blob n11-16513-lane-completion-1050z-20261213/scripts/pincheck_16513.py -- got dcaa2b6c5e4a want dcaa2b6c5e4a
+ok: S0 blob n11-16513-lane-completion-1050z-20261213/session-log.md -- got 2eb200f7597f want 2eb200f7597f
+ok: S0 blob n11-34197-closeout-kit-reparse-0650z-20261209/MANIFEST-sha256.txt -- got 72fd321a53e0 want 72fd321a53e0
+ok: S0 blob n11-34197-closeout-kit-reparse-0650z-20261209/README.md -- got 21eabd40a7dc want 21eabd40a7dc
+ok: S0 blob n11-34197-closeout-kit-reparse-0650z-20261209/output/reparse-output.txt -- got 7bf78a775d28 want 7bf78a775d28
+ok: S0 blob n11-34197-closeout-preverify-0625z-20261209/README.md -- got 15477088db09 want 15477088db09
+ok: S0 blob n11-34197-closeout-preverify-0625z-20261209/output/preverify-output.txt -- got 859122e8f179 want 859122e8f179
+ok: S0 blob n11-34197-closeout-preverify-0625z-20261209/output/snapshot.txt -- got 4abe636ac1d5 want 4abe636ac1d5
+ok: S0 blob n11-34197-inflight-preverify-0220z-20261209/dupkey-scan-0220z.txt -- got 18d944f5bbbb want 18d944f5bbbb
+ok: S0 blob n11-class34263-segment-1128-1180-battery-one-hundred-seventy-third-host/README.md -- got c4c3c31529dc want c4c3c31529dc
+ok: S0 blob n11-class34263-segment-1128-1180-battery-one-hundred-seventy-third-host/input/r1136.input.csv -- got 32eb34db4331 want 32eb34db4331
+ok: S0 blob n11-class34263-segment-1128-1180-battery-one-hundred-seventy-third-host/input/r1137.input.csv -- got 64623b19696c want 64623b19696c
+ok: S0 blob n11-class34263-segment-1128-1180-battery-one-hundred-seventy-third-host/input/rows1128-1180-facts.txt -- got dfd615169a86 want dfd615169a86
+ok: S0 blob n11-class34263-segment-1128-1180-battery-one-hundred-seventy-third-host/output/raw-gate-passes.txt -- got 6dcd6eabeb30 want 6dcd6eabeb30
+ok: S0 blob n11-class34263-segment-1128-1180-battery-one-hundred-seventy-third-host/output/raw-third.txt -- got a7ac33ba2a30 want a7ac33ba2a30
+ok: S0 blob n11-class34263-segment-1128-1180-battery-one-hundred-seventy-third-host/output/results-gate-34263.csv -- got 3b38cfd90d6e want 3b38cfd90d6e
+== S1 16513 kit side: r659, r668, r696, r703 ==
+ok: S1 r659 CSV present
+ok: S1 r659 CSV key -- 1153202980657299457:67108864
+ok: S1 r659 CSV legal
+ok: S1 r659 CSV gate verdict/nodes -- v=1 n=6674221
+ok: S1 r659 CSV third verdict/nodes -- v=1 n=7828962
+ok: S1 r659 CSV caps 15M/15M
+ok: S1 r659 CSV third_pair identical
+ok: S1 r659 CSV two-impl agreement (gate==third verdict)
+ok: S1 r659 facts key/legal
+ok: S1 r659 gate 4 passes present -- pps=pp1,pp2,pp3,pp4
+ok: S1 r659 gate 4/4 node-exact (fields id..key, wall excluded) -- distinct=1
+ok: S1 r659 gate verdict/nodes -- result=1 nodes=6674221
+ok: S1 r659 gate key -- 1153202980657299457:67108864
+ok: S1 r659 gate legal -- 82
+ok: S1 r659 third A/B present -- sides=A,B
+ok: S1 r659 third A/B node-identical (wall_s excluded)
+ok: S1 r659 third verdict/nodes -- v=1 nodes=7828962
+ok: S1 r659 third key
+ok: S1 r659 third legal -- 82
+ok: S1 r659 third clean -- clean
+ok: S1 r659 131st premeasure row present
+ok: S1 r659 131st premeasure key/legal
+ok: S1 r659 131st premeasure third verdict/nodes
+ok: S1 r659 131st premeasure pair identical
+ok: S1 r659 131st premeasure ttOverwrites == lane third ttOverwrites -- pre=3634902 lane=3634902
+ok: S1 r659 131st premeasure ttHits == lane third ttHits
+ok: S1 r659 pincheck transcript 131st-third PASS line
+ok: S1 r659 pincheck 131st-third v/nodes/cap
+ok: S1 r659 pincheck_16513.py PINS constant present
+ok: S1 r659 PINS gate verdict/nodes
+ok: S1 r659 PINS fwd-anchor third fields None
+ok: S1 r668 CSV present
+ok: S1 r668 CSV key -- 1153202980657303552:67108864
+ok: S1 r668 CSV legal
+ok: S1 r668 CSV gate verdict/nodes -- v=1 n=5638052
+ok: S1 r668 CSV third verdict/nodes -- v=1 n=6602327
+ok: S1 r668 CSV caps 15M/15M
+ok: S1 r668 CSV third_pair identical
+ok: S1 r668 CSV two-impl agreement (gate==third verdict)
+ok: S1 r668 facts key/legal
+ok: S1 r668 gate 4 passes present -- pps=pp1,pp2,pp3,pp4
+ok: S1 r668 gate 4/4 node-exact (fields id..key, wall excluded) -- distinct=1
+ok: S1 r668 gate verdict/nodes -- result=1 nodes=5638052
+ok: S1 r668 gate key -- 1153202980657303552:67108864
+ok: S1 r668 gate legal -- 80
+ok: S1 r668 third A/B present -- sides=A,B
+ok: S1 r668 third A/B node-identical (wall_s excluded)
+ok: S1 r668 third verdict/nodes -- v=1 nodes=6602327
+ok: S1 r668 third key
+ok: S1 r668 third legal -- 80
+ok: S1 r668 third clean -- clean
+ok: S1 r668 131st premeasure row present
+ok: S1 r668 131st premeasure key/legal
+ok: S1 r668 131st premeasure third verdict/nodes
+ok: S1 r668 131st premeasure pair identical
+ok: S1 r668 131st premeasure ttOverwrites == lane third ttOverwrites -- pre=2413231 lane=2413231
+ok: S1 r668 131st premeasure ttHits == lane third ttHits
+ok: S1 r668 pincheck transcript 131st-third PASS line
+ok: S1 r668 pincheck 131st-third v/nodes/cap
+ok: S1 r668 pincheck gate PASS line
+ok: S1 r668 pincheck third PASS line
+ok: S1 r668 pincheck gate v/nodes/cap
+ok: S1 r668 pincheck third v/nodes/cap
+ok: S1 r668 pincheck_16513.py PINS constant present
+ok: S1 r668 PINS gate verdict/nodes
+ok: S1 r668 PINS third verdict/nodes
+ok: S1 r696 CSV present
+ok: S1 r696 CSV key -- 1152921505680588801:67109120
+ok: S1 r696 CSV legal
+ok: S1 r696 CSV gate verdict/nodes -- v=1 n=10959714
+ok: S1 r696 CSV third verdict/nodes -- v=1 n=13066851
+ok: S1 r696 CSV caps 15M/15M
+ok: S1 r696 CSV third_pair identical
+ok: S1 r696 CSV two-impl agreement (gate==third verdict)
+ok: S1 r696 facts key/legal
+ok: S1 r696 gate 4 passes present -- pps=pp1,pp2,pp3,pp4
+ok: S1 r696 gate 4/4 node-exact (fields id..key, wall excluded) -- distinct=1
+ok: S1 r696 gate verdict/nodes -- result=1 nodes=10959714
+ok: S1 r696 gate key -- 1152921505680588801:67109120
+ok: S1 r696 gate legal -- 86
+ok: S1 r696 third A/B present -- sides=A,B
+ok: S1 r696 third A/B node-identical (wall_s excluded)
+ok: S1 r696 third verdict/nodes -- v=1 nodes=13066851
+ok: S1 r696 third key
+ok: S1 r696 third legal -- 86
+ok: S1 r696 third clean -- clean
+ok: S1 r696 131st premeasure row present
+ok: S1 r696 131st premeasure key/legal
+ok: S1 r696 131st premeasure third verdict/nodes
+ok: S1 r696 131st premeasure pair identical
+ok: S1 r696 131st premeasure ttOverwrites == lane third ttOverwrites -- pre=8872547 lane=8872547
+ok: S1 r696 131st premeasure ttHits == lane third ttHits
+ok: S1 r696 pincheck transcript 131st-third PASS line
+ok: S1 r696 pincheck 131st-third v/nodes/cap
+ok: S1 r696 pincheck_16513.py PINS constant present
+ok: S1 r696 PINS gate verdict/nodes
+ok: S1 r696 PINS fwd-anchor third fields None
+ok: S1 r703 CSV present
+ok: S1 r703 CSV key -- 1152921505680592896:67109120
+ok: S1 r703 CSV legal
+ok: S1 r703 CSV gate verdict/nodes -- v=1 n=3306094
+ok: S1 r703 CSV third verdict/nodes -- v=1 n=3804765
+ok: S1 r703 CSV caps 15M/15M
+ok: S1 r703 CSV third_pair identical
+ok: S1 r703 CSV two-impl agreement (gate==third verdict)
+ok: S1 r703 facts key/legal
+ok: S1 r703 gate 4 passes present -- pps=pp1,pp2,pp3,pp4
+ok: S1 r703 gate 4/4 node-exact (fields id..key, wall excluded) -- distinct=1
+ok: S1 r703 gate verdict/nodes -- result=1 nodes=3306094
+ok: S1 r703 gate key -- 1152921505680592896:67109120
+ok: S1 r703 gate legal -- 78
+ok: S1 r703 third A/B present -- sides=A,B
+ok: S1 r703 third A/B node-identical (wall_s excluded)
+ok: S1 r703 third verdict/nodes -- v=1 nodes=3804765
+ok: S1 r703 third key
+ok: S1 r703 third legal -- 78
+ok: S1 r703 third clean -- clean
+ok: S1 r703 131st premeasure row present
+ok: S1 r703 131st premeasure key/legal
+ok: S1 r703 131st premeasure third verdict/nodes
+ok: S1 r703 131st premeasure pair identical
+ok: S1 r703 131st premeasure ttOverwrites == lane third ttOverwrites -- pre=211137 lane=211137
+ok: S1 r703 131st premeasure ttHits == lane third ttHits
+ok: S1 r703 pincheck transcript 131st-third PASS line
+ok: S1 r703 pincheck 131st-third v/nodes/cap
+ok: S1 r703 pincheck gate PASS line
+ok: S1 r703 pincheck third PASS line
+ok: S1 r703 pincheck gate v/nodes/cap
+ok: S1 r703 pincheck third v/nodes/cap
+ok: S1 r703 pincheck_16513.py PINS constant present
+ok: S1 r703 PINS gate verdict/nodes
+ok: S1 r703 PINS third verdict/nodes
+== S2 34263 kit side: r1136, r1137 ==
+ok: S2 r1136 CSV present
+ok: S2 r1136 CSV key -- 1153202980657303552:67108864
+ok: S2 r1136 CSV legal
+ok: S2 r1136 CSV gate verdict/nodes
+ok: S2 r1136 CSV third verdict/nodes
+ok: S2 r1136 CSV caps 15M/15M
+ok: S2 r1136 CSV third_pair identical
+ok: S2 r1136 facts key/legal
+ok: S2 r1136 input csv key/legal
+ok: S2 r1136 gate 4 passes present -- pps=pp1,pp2,pp3,pp4
+ok: S2 r1136 gate 4/4 node-exact (fields id..key, wall excluded) -- distinct=1
+ok: S2 r1136 gate verdict/nodes -- result=1 nodes=5638052
+ok: S2 r1136 gate key -- 1153202980657303552:67108864
+ok: S2 r1136 gate legal -- 80
+ok: S2 r1136 third A/B present -- sides=A,B
+ok: S2 r1136 third A/B node-identical (wall_s excluded)
+ok: S2 r1136 third verdict/nodes -- v=1 nodes=6602327
+ok: S2 r1136 third key
+ok: S2 r1136 third legal -- 80
+ok: S2 r1136 third clean -- clean
+ok: S2 r1137 CSV present
+ok: S2 r1137 CSV key -- 1152921505680592896:67109120
+ok: S2 r1137 CSV legal
+ok: S2 r1137 CSV gate verdict/nodes
+ok: S2 r1137 CSV third verdict/nodes
+ok: S2 r1137 CSV caps 15M/15M
+ok: S2 r1137 CSV third_pair identical
+ok: S2 r1137 facts key/legal
+ok: S2 r1137 input csv key/legal
+ok: S2 r1137 gate 4 passes present -- pps=pp1,pp2,pp3,pp4
+ok: S2 r1137 gate 4/4 node-exact (fields id..key, wall excluded) -- distinct=1
+ok: S2 r1137 gate verdict/nodes -- result=1 nodes=3306094
+ok: S2 r1137 gate key -- 1152921505680592896:67109120
+ok: S2 r1137 gate legal -- 78
+ok: S2 r1137 third A/B present -- sides=A,B
+ok: S2 r1137 third A/B node-identical (wall_s excluded)
+ok: S2 r1137 third verdict/nodes -- v=1 nodes=3804765
+ok: S2 r1137 third key
+ok: S2 r1137 third legal -- 78
+ok: S2 r1137 third clean -- clean
+== S3 34197 side: r3013, r3014 (closeout + reparse + dupkey-scan) ==
+ok: S3 r3013 closeout S3 gate line
+ok: S3 r3013 closeout S3 gate verdict/nodes/cap
+ok: S3 r3013 closeout S4 third line
+ok: S3 r3013 closeout S4 third verdict/nodes/cap
+ok: S3 r3013 closeout S5 two-impl line
+ok: S3 r3013 closeout S5 values
+ok: S3 r3013 reparse Q3 gate line
+ok: S3 r3013 reparse Q3 gate verdict/nodes/cap
+ok: S3 r3013 reparse Q4 third line
+ok: S3 r3013 reparse Q4 third verdict/nodes/cap
+ok: S3 r3013 reparse Q8 key line
+ok: S3 r3013 reparse Q8 partner row -- r659
+ok: S3 r3013 reparse Q8 key
+ok: S3 r3013 dupkey-scan PASS line
+ok: S3 r3013 dupkey-scan partner row
+ok: S3 r3013 snapshot lists lane file r3013.done -- size=19
+ok: S3 r3013 snapshot lists lane file r3013.third.done -- size=34
+ok: S3 r3013 snapshot lists lane file r3013.15000000.pp1.out -- size=279
+ok: S3 r3013 snapshot lists lane file r3013.third.A.15000000 -- size=124
+ok: S3 r3014 closeout S3 gate line
+ok: S3 r3014 closeout S3 gate verdict/nodes/cap
+ok: S3 r3014 closeout S4 third line
+ok: S3 r3014 closeout S4 third verdict/nodes/cap
+ok: S3 r3014 closeout S5 two-impl line
+ok: S3 r3014 closeout S5 values
+ok: S3 r3014 reparse Q3 gate line
+ok: S3 r3014 reparse Q3 gate verdict/nodes/cap
+ok: S3 r3014 reparse Q4 third line
+ok: S3 r3014 reparse Q4 third verdict/nodes/cap
+ok: S3 r3014 reparse Q8 key line
+ok: S3 r3014 reparse Q8 partner row -- r696
+ok: S3 r3014 reparse Q8 key
+ok: S3 r3014 dupkey-scan PASS line
+ok: S3 r3014 dupkey-scan partner row
+ok: S3 r3014 snapshot lists lane file r3014.done -- size=20
+ok: S3 r3014 snapshot lists lane file r3014.third.done -- size=35
+ok: S3 r3014 snapshot lists lane file r3014.15000000.pp1.out -- size=280
+ok: S3 r3014 snapshot lists lane file r3014.third.A.15000000 -- size=125
+== S4 dup-pair closures ==
+ok: S4 r668==r1136 (34263, 205th SHV pin) key equality -- 1153202980657303552:67108864 vs 1153202980657303552:67108864
+ok: S4 r668==r1136 (34263, 205th SHV pin) legal equality
+ok: S4 r668==r1136 (34263, 205th SHV pin) gate verdict equality
+ok: S4 r668==r1136 (34263, 205th SHV pin) gate nodes equality -- 5638052 vs 5638052
+ok: S4 r668==r1136 (34263, 205th SHV pin) third verdict equality
+ok: S4 r668==r1136 (34263, 205th SHV pin) third nodes equality -- 6602327 vs 6602327
+ok: S4 r668==r1136 (34263, 205th SHV pin) third ttOverwrites equality (same 15M cap) -- 2413231 vs 2413231
+ok: S4 r668==r1136 (34263, 205th SHV pin) third ttHits equality
+ok: S4 r668==r1136 (34263, 205th SHV pin) third quads equality
+ok: S4 r703==r1137 (34263, 205th SHV pin) key equality -- 1152921505680592896:67109120 vs 1152921505680592896:67109120
+ok: S4 r703==r1137 (34263, 205th SHV pin) legal equality
+ok: S4 r703==r1137 (34263, 205th SHV pin) gate verdict equality
+ok: S4 r703==r1137 (34263, 205th SHV pin) gate nodes equality -- 3306094 vs 3306094
+ok: S4 r703==r1137 (34263, 205th SHV pin) third verdict equality
+ok: S4 r703==r1137 (34263, 205th SHV pin) third nodes equality -- 3804765 vs 3804765
+ok: S4 r703==r1137 (34263, 205th SHV pin) third ttOverwrites equality (same 15M cap) -- 211137 vs 211137
+ok: S4 r703==r1137 (34263, 205th SHV pin) third ttHits equality
+ok: S4 r703==r1137 (34263, 205th SHV pin) third quads equality
+ok: S4 r659==r3013 (34197, fwd anchor) key equality -- 1153202980657299457:67108864 vs 1153202980657299457:67108864
+ok: S4 r659==r3013 (34197, fwd anchor) legal equality
+ok: S4 r659==r3013 (34197, fwd anchor) gate verdict/nodes equality
+ok: S4 r659==r3013 (34197, fwd anchor) third verdict/nodes equality
+note: S4 r659==r3013 (34197, fwd anchor) closed at record level; 34197 per-row raws are not in repo (grounding: closeout S3/S4/S5 + reparse Q3/Q4/Q8 + dupkey-scan, three independent in-repo records)
+ok: S4 r696==r3014 (34197, fwd anchor) key equality -- 1152921505680588801:67109120 vs 1152921505680588801:67109120
+ok: S4 r696==r3014 (34197, fwd anchor) legal equality
+ok: S4 r696==r3014 (34197, fwd anchor) gate verdict/nodes equality
+ok: S4 r696==r3014 (34197, fwd anchor) third verdict/nodes equality
+note: S4 r696==r3014 (34197, fwd anchor) closed at record level; 34197 per-row raws are not in repo (grounding: closeout S3/S4/S5 + reparse Q3/Q4/Q8 + dupkey-scan, three independent in-repo records)
+== S5 erratum group (machine-determined) ==
+ok: E1 README contains typo 5,638,072
+ok: E1 README does NOT contain 5,638,052
+ok: E1 typo 5638072 absent from all 16513 raws/CSV/transcript
+ok: E1 true value 5638052 in both kits' gate raws
+ok: E2 README r659 anchor contains 9,842,426
+ok: E2 9842426 absent from all 16513-side records
+ok: E2 README r659 anchor first number 7,828,962 is the THIRD value (gate is 6,674,221; anchor format elsewhere is gate/third)
+ok: E2 true r659 gate/third 6674221/7828962 machine-grounded (CSV+raws+pincheck+premeasure all agree)
+ok: E3 pincheck docstring contains 6,674,215
+ok: E3 PINS constant is 6674221 (docstring-only typo)
+ok: E3 6674215 absent from all raws/CSV/transcript
+ok: F3 MANIFEST README.md entry stale -- manifest=931fb74504d4 actual=60afb7587ed1
+ok: F3 actual README sha256 is 60afb758...
+ok: F3 MANIFEST entry ok: input/rows651-703-facts.txt
+ok: F3 MANIFEST entry ok: input/third-pins-131st-premeasure.csv
+ok: F3 MANIFEST entry ok: output/pincheck-16513.txt
+ok: F3 MANIFEST entry ok: output/raw-gate-passes.txt
+ok: F3 MANIFEST entry ok: output/raw-third.txt
+ok: F3 MANIFEST entry ok: output/results-gate-16513.csv
+ok: F3 MANIFEST entry ok: scripts/pincheck_16513.py
+ok: F3 MANIFEST entry ok: session-log.md
+ok: OBS README fwd-anchor phrasing says 'future class-34197 lane' (34197 lane had already closed Dec-9; anchors now discharged)
+
+CLOSURE_OK=282 CLOSURE_BAD=0
