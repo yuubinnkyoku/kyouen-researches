@@ -31,6 +31,12 @@ artifacts:
 - path: research/experiments/2d-cap99-18-hunt-0235z-20261213/scripts/hunt18.js
   role: code
   note: 発見エンジン（min-conflicts walk・LCG決定的・seed 12345で再現）
+- path: research/experiments/2d-cap99-18-hunt-0235z-thirdparty-xcheck-0434z-20261213/README.md
+  role: verification
+  note: "0434z第三者検証（XCHECK-0434Z OK・独立3軸: Bareiss行列式・有理円あてはめ・Ptolemy整数判定・出版実装とコード共有なし・3060全組禁止quad 0・5x5 grounding 12,650組3軸一致）"
+- path: research/experiments/2d-cap99-18-hunt-0235z-thirdparty-xcheck-0434z-20261213/scripts/xcheck_cap99_18.py
+  role: verifier
+  note: "独立3軸検証器（X1..X6・自己完結・外部ファイル非依存）"
 scope: >-
   曲線4点ゲーム（q=4）の2D格子容量 cap(9,9) の構成的下限。
   明示18点証人の存在は機械検証済みの有限事実であり、11×11空盤の
@@ -74,6 +80,14 @@ scope: >-
 | Ptolemy+有理外接円 | ablib.js（engine verify3d と同一・BigInt） | viol=0 |
 | 整数行列式 det[[x²+y²,x,y,1]] | verify_witness.py（出版pin 9c1346e3・Python整数） | WITNESS-OK |
 | float64 行列式 | verify_f64.js（独立実装・座標≤8で中間値<2^53） | WITNESS-OK |
+
+第三者検証（0434z長期レーン・**XCHECK-0434Z OK**・キット
+`2d-cap99-18-hunt-0235z-thirdparty-xcheck-0434z-20261213/`）: 出版実装と
+コード共有なしの独立3軸（Bareiss小数なし整数行列式・有理円/直線あてはめ
+（Fraction Cramer）・Ptolemy整数判定 (pq−rs−tu)²=4·rs·tu）で
+C(18,4)=3060 全組の禁止quad 0 を再現。grounding: 5×5盤 C(25,4)=12,650
+全組で3軸完全一致（禁止quad 826件の正の対照つき）・負の対照（正方形の
+4隅・同一直線上4点）は全軸で検出・idx/座標/colProfile 整合。
 
 ## ネガティブ結果（UNSATの証拠として主張しない）
 
