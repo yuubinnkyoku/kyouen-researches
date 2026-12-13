@@ -142,3 +142,57 @@ research/experiments/parabola-ddim-moment-curve-s0-oneoff-ladder-
   before any claim about the 797.
 - Published: K2297 + kit + this addendum.  check.py/build.py not
   run (no repo checkout, fast-lane convention, disclosed).
+
+## Addendum 2 (same session, later): Theorem R + Theorem T (K2298)
+
+The session then closed K2297 residual task 1 (ladder reachability,
+universal proof) and found a bonus theorem.  Results, all
+machine-verified (ladder_reachability.py, 2 runs byte-identical,
+kit research/experiments/parabola-ddim-moment-curve-s0-ladder-
+reachability-2259z3-20261213/):
+
+- Theorem R (PROVED, universal): the explicit chain
+  C_k(m) = (0,0),(0,1) x k,(1,1),(j,j) x (h-2), j = 1 if k = 0
+  else 2, h = (m-k)/2, is a legal unit-exchange path W(m) ->
+  L_k(m) for ALL k >= 0, m = k mod 2, m >= k+2; every step inc >= 4
+  (symbolic sign checks), cumulative inc telescopes to
+  (m+k)(m+k+2)/2 (polynomial identities per h-case).  Hence
+  r(L_k(m)) = inc(L_k(m)) for all (k, m), and for EVERY cap C:
+  L_k(m) in reachable(m, C) <=> C >= (m+k)(m+k+2)/2.
+  Method: Poly3 symbolic machinery (affine-in-(h,k,u) states,
+  uniform merge/emptiness decisions asserted as polynomial
+  identities + domain-corner sign checks, 14 lemma instances
+  stitched by induction); 1908 concrete chains replayed with the
+  byte-exact published sym_apply (k = 0..12, m <= 300, spots at
+  411/500/1000/1001).
+- Corollary R1 (PROVED): cap c*m presence region
+  k <= kmax(c) = floor((c-1)^2/(2c)), k+2 <= m <= mmax_c(k).
+  c = 20 reproduces K2297's intervals exactly -- the K2297
+  presence side upgrades from computed to PROVED.  c = 24: kmax
+  = 11, 12 rows [2,46]..[13,13].  Corollary R2: U4 holds for
+  ladder states at every m (not just m < 111).
+- Theorem T (PROVED, universal, bonus): Part E found B415's
+  canonical chain is (0,0),(1,1) x 10 (constant length) at every
+  probed m.  Generalized: T_t(m) = [-1,t-1] u [t+1,m-2-t] u
+  [m-t,4m] reachable via (0,0),(1,1) x t with inc = 2(t+1)(m-t),
+  r = inc, for all t >= 0, m >= 2t+3.  B415 = T_10 exactly
+  (asserted on [23,110]): K2296's rho-achiever side is now
+  PROVED, and T_10's cap-20m presence interval is [23,110] from
+  both ends.  T-family cap-20m region: t <= 9 unbounded, t =
+  10..17 finite ([23,110],[25,66],[27,52],[29,45],[31,42],
+  [33,40],[35,38],[37,38]), t >= 18 empty (all asserted).
+- Unified picture: the single descent chain (0,0),(1,1),(1,1),...
+  passes through the affine truncation states T_t (the integer-
+  slope regime of the 426-family pair-fit) and ends in the
+  quadratic collapse states L_0 (even m) / L_1 (odd m; the pure
+  descent stalls at a singleton middle block for odd m, which is
+  exactly why the ladder needs the (0,1) k-shift prefix).  The
+  426 affine families and the 833 one-offs both emanate from
+  this one object.
+- Part C k >= 2 canon agreement (9/9) and Part E B415 canon
+  lengths: computed observations.  11x11 UNKNOWN, verdicts not
+  consumed, n11 lane untouched, check.py/build.py not run (no
+  repo checkout, fast-lane convention, disclosed); user's
+  computer unreachable (scheduled task).
+- Published: K2298 + kit + this addendum.  Main at push: ca42dbbb
+  (n11 lane addendum) + this session's pushes.
