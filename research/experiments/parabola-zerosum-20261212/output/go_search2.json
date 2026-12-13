@@ -544,6 +544,7 @@
    "erratum": "Go k<=9 exhaustions invalid (uint64 mask bug, m=67); only the greedy size-10 witness (upper bound s(33)<=10) is sound. Exact s(33) pending fixed-mask solver.",
    "forbidden": 7810,
    "n": 33,
+   "note": "k<=8 exhausted-none (sound 128-bit solver; k=8: 1,815,149,600 nodes); k=9 pending; greedy size-10 witness gives s(33)<=10 (minimal33.json, verified)",
    "points": 67,
    "s": null,
    "s_exact": false,
@@ -597,10 +598,9 @@
      "note": "invalidated by uint64 mask bug (m=67); redo with fixed solver"
     },
     "8": {
-     "exhausted": false,
+     "exhausted": true,
      "found": false,
-     "nodes": null,
-     "note": "invalidated by uint64 mask bug (m=67); redo with fixed solver"
+     "nodes": 1815149600
     },
     "9": {
      "exhausted": false,
