@@ -134,6 +134,40 @@ are side-resolved (r2340 WIN-form @60M, r2341 LOSS-form @60M gate /
 two-impl rows of the 175th lane. All rows remain adoption-pending
 scratch; no verdict is consumed.
 
+## r2347 addendum (23:05Z, 2026-12-13): third-host full battery - RESOLVED
+
+The 4725 lane froze at 14:17Z mid-gate on r2347 (only pp1 of the 15M
+gate battery completed: `96,0,15000000,0,15000000`, INDET runlimit) and
+the lane deadline (16:24:22Z) passed unpublished; the 2135z frozen-state
+audit documented the partial. This addendum closes the row with a
+complete side battery on a third host, using `scripts/esc_one4725.sh`
+byte-exact (mode=full: gate 60M 4-pass + third A/B 60M pair):
+
+- gate 60M 4/4 node-exact `96,0,60000000,1,24922518` -> result=1
+  (WIN-form) @ 24,922,518 nodes;
+- third 60M A/B pair node-identical (wallS excluded) result=1
+  @ 29,721,211 nodes, clean; two-impl agreement gate=1 / third=1;
+- `.esc.done` = `1 29721211 60000000 esc (gate 1/24922518)`;
+- node ratio third/gate 1.1925 (inside the historical band).
+
+Protocol note: the esc ladder measures the gate directly at 60M, so
+the lane's 15M/30M intermediate rungs were skipped; a 60M-resolving
+4/4 battery is a complete, strictly-more-informative measurement than
+the partial 15M state. Assets re-verified before the run: host_bin
+36542394..., third_impl.js 08ea958f..., r2347.input.csv
+f815a7f6... == lane-mount pin, key/legal == the pinned worklist facts
+(row 2347: 1729945206880485376:0, legal 96). A first execution of this
+battery (22:4xZ) was lost to a sandbox environment reset before
+publication; the re-run reproduced every node count exactly
+(deterministic engine) and the published raws are from the re-run.
+Machine verification of the published raws: gate 4/4 node-exactness,
+esc.gate/esc.done marker consistency, third pair identity, two-impl
+agreement, esc.log conflict-marker absence, lane-side partial raw
+INDET form - 13 checks, 0 BAD.
+
+r2347 is two-impl row-closed (gate-decided, third-agreeing), the same
+FINAL profile as r2340/r2341. All rows remain adoption-pending scratch.
+
 ## Files
 
 - `scripts/watcher4725.sh`, `scripts/esc_one4725.sh` - the exact
@@ -147,6 +181,10 @@ scratch; no verdict is consumed.
 - `r2341/` - same structure; `esc/` holds the third-host re-execution
   raws of the 21:20Z addendum (gate 60M 4-pass, third 60M + 90M pairs,
   esc.log, `.esc.gate` / `.esc.done` markers).
+- `r2347/` - same structure; `lane15m/` holds the lane's partial 15M
+  pp1 raw (INDET runlimit, the frozen state); `esc/` holds the
+  third-host full-battery raws of the 23:05Z addendum (gate 60M
+  4-pass, third 60M pair, esc.log, `.esc.gate` / `.esc.done`).
 
 ## Pins
 
@@ -159,7 +197,8 @@ scratch; no verdict is consumed.
   (k07 kit pin).
 - per-row input csvs (pinned probe worklist derivatives):
   r2340 0e39f7f47537149c015d205e59877cd9ad98d1210c41cc098f70b2fb48f05c22,
-  r2341 0a818aa5f092c0b82308ea75136011530f4b4179bca9bf00909bc00153a9e4d7.
+  r2341 0a818aa5f092c0b82308ea75136011530f4b4179bca9bf00909bc00153a9e4d7,
+  r2347 f815a7f621a6c023cd42c4459d37d5534a0b7852fa9595b2a66a78af2f98c6d9.
 
 ## Epistemic state
 
