@@ -275,6 +275,44 @@ with reachable values.
 
 - Run twice, byte-identical (cmp).
 
+## Addendum 6 (same session, 22:00Z): box-complete census of ALL 7 classes - the column-witness space IS S20
+
+`q20_census.py` extends the addendum-5 census from the single
+4-stone class to all 7 classes of the addendum-4 labeling. For each
+class the COMPLETE box of valid witnesses with c in [2, 20] (value
+form possibly <= cap at large m) is enumerated; box completeness
+follows from the class's forced sum-preservation relation plus
+c <= 20 (per-class bounds in the script docstring; validity is
+m-independent for m >= 26, checked at m = 1000; the m^2 term of inc
+vanishes by slope-multiset preservation, asserted per witness).
+
+**Result (CENSUS OK, bad=0, all 7 classes)**:
+
+| class | valid witnesses (c<=20) | stable | matched labels | unstable forms |
+|---|---|---|---|---|
+| H+L | 55 | 55 | 55/55 | 0 |
+| H+R | 6 | 6 | 6/6 | 0 |
+| L+R | 5 | 5 | 5/5 | 0 |
+| H+L+R (Omega) | 40 | 40 | 40/40 | 0 |
+| H+L+L (G/G2) | 80 | 80 | 80/80 | 0 |
+| H+L+L+R (J/N/new) | 17 | 17 | 17/17 | 0 |
+| H+L+L+L | 3 | 3 | 3/3 | 0 |
+| **total** | **206** | **206** | **206/206** | **0** |
+
+**Structural theorem (computed, box-complete)**: the complete set of
+valid 3-column witnesses whose value form can be <= cap = 20m at
+large m is EXACTLY the 206 stable patterns of S20 - no more, no
+less. Every such witness carries a stable (reachable) value form
+(zero unstable forms anywhere), and every labeled S20 pattern is a
+witness (addendum 4). Combined with the addendum-4 labeling:
+
+  S20(m) = { valid 3-column witnesses with inc form <= 20m }
+
+- the stable set is precisely the small-parameter column-witness
+  space of the K2287 Omega algebra, with zero surplus witnesses and
+  zero missing ones.
+- Run three times, byte-identical (cmp); JSON identical across runs.
+
 ## Value corollary (proved for m >= 111)
 
 The reachable value spectrum at cap 20m is exactly the 159 affine forms
@@ -308,6 +346,8 @@ m in {60, 100} (cap monotonicity), consistent with K2284.
 - scripts/q20_beyond.py   - addendum 5: complete census of the
                               4-stone H+L+L+R class (box-complete;
                               beyond-J/N = exactly P041 + P106)
+- scripts/q20_census.py   - addendum 6: box-complete census of all
+                              7 classes (witness space == S20)
 - scripts/q20_verify.py     - V1 re-extraction independence, V2 residual
                               listing, V3 attribution
 - scripts/{s0_minnorm_theorem,d2m_deep_census,d2m_deep_model,
@@ -318,7 +358,8 @@ m in {60, 100} (cap monotonicity), consistent with K2284.
   q20-boundary-run{1,2}.log, q20-verify-run{1,2}.log,
   q20-smallm-run{1,2}.log, q20-parity-run{1,2}.log,
   q20-smallm2-run{1,2}.log, q20-label-run{1,2}.log,
-  q20-beyond-run{1,2}.log - all runs twice, byte-identical (cmp)
+  q20-beyond-run{1,2}.log, q20-census-run{1,2}.log - all runs
+  twice, byte-identical (cmp)
   (q20-smallm2 = `q20_smallm.py 1`, the full [1, 111) range)
 - output/q20-patterns.json  - the 207 patterns (tag, schema, inc, canon)
 - output/q20-boundary.json  - the 127 boundary families + intervals
@@ -328,10 +369,12 @@ m in {60, 100} (cap monotonicity), consistent with K2284.
   833 one-offs on the full [1, 111) range (canonical inventory)
 - output/q20-labels.json - addendum 4: census + per-pattern column
   labels (tag, label, params, inc) for all 206 moved patterns
+- output/q20-census.json - addendum 6: per-class census counts
+  (witnesses / stable / matched / unstable)
 
 Run order: q20_extract.py 5000 && q20_theorem.py && q20_boundary.py &&
 q20_verify.py && q20_smallm.py && q20_smallm.py 1 && q20_parity.py &&
-q20_label.py && q20_beyond.py
+q20_label.py && q20_beyond.py && q20_census.py
 (from the scripts directory; q20_patterns.json / q20_boundary.json /
 q20_boundary_small.json / q20_labels.json are written to the CWD and
 published here renamed with dashes as output/q20-patterns.json /
@@ -369,6 +412,11 @@ output/q20-boundary-small2.json).
   (box-complete finite census: every valid witness with a reachable
   value form is one of the 17 stable patterns; beyond-J/N states are
   exactly P041 and P106, no others possible).
+- All-7-class census (addendum 6): **computed** (box-complete per
+  class: the valid column-witness space with value form <= cap is
+  EXACTLY the 206 stable patterns - zero surplus witnesses, zero
+  unstable forms; S20 = the complete small-parameter column-witness
+  space of the Omega algebra).
 - Value corollary (159 forms, mu table): **proved for m >= 111**.
 - 11x11 empty board remains UNKNOWN; this kit does not touch verdicts,
   the n11 lane, or generated regions; check.py/build.py not run
