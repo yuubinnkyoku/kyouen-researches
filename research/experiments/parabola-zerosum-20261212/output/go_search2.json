@@ -609,6 +609,48 @@
      "note": "invalidated by uint64 mask bug (m=67); redo with fixed solver"
     }
    }
+  },
+  "n34": {
+   "forbidden": 8547,
+   "n": 34,
+   "note": "k<=6 exhausted-none (sound 128-bit solver); k=7..9 pending; greedy size-10 witness gives s(34)<=10 (minimal34.json, verified)",
+   "points": 69,
+   "s": null,
+   "s_exact": false,
+   "searches": {
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 34126
+    },
+    "4": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 502965
+    },
+    "5": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 5961239
+    },
+    "6": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 56755447
+    }
+   },
+   "witness_t_upper_bound": [
+    -27,
+    -20,
+    -10,
+    -5,
+    -2,
+    0,
+    1,
+    2,
+    16,
+    33
+   ]
   }
  }
 }
