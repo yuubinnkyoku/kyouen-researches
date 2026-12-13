@@ -1,0 +1,35 @@
+=== n11 takeover-resume zero-loss xcheck (1000z third-party, 2026-12-13) ===
+checked_at: 2026-12-13 11:25:51Z (mid-flight; all three lanes still running)
+scope: 2026-12-13 ~11:03-11:06Z container reclaim + 1100z takeover relaunches
+method: every completed gate battery line and third-pair line in each lane
+  driver log is re-derived from the lane raw files only (per-pass replay
+  fields, .done markers, third A/B node-identity on fields 1-8,10-);
+  MATCH iff log and raw re-derivation agree exactly. Read-only; nothing
+  written into the lanes.
+
+--- lane 4137 (takeover claim e0f0f977)
+  driver starts in log: 5 (last: 11:06:41 LANE4137_START pid=271 deadline=1797174600 bin=36542394eb3f7ab0 third=08ea958ff59c3234)
+  completed gate batteries logged: 19; third pairs logged: 13
+  SKIP (done) lines: 34; anomaly lines (NOT_NODE_EXACT/PARSE_FAIL/MISMATCH): 0; DEADLINE_STOP: 0
+  log-vs-raw MATCH=30 BAD=0
+
+--- lane 7791 (takeover claim 7487340e)
+  driver starts in log: 2 (last: 11:16:14 LANE7791_START pid=996 deadline=1797171600 bin=36542394eb3f7ab0 third=08ea958ff59c3234)
+  completed gate batteries logged: 32; third pairs logged: 32
+  SKIP (done) lines: 31; anomaly lines (NOT_NODE_EXACT/PARSE_FAIL/MISMATCH): 0; DEADLINE_STOP: 0
+  log-vs-raw MATCH=64 BAD=0
+
+--- lane 20418 (takeover claim 6c05e44b)
+  driver starts in log: 2 (last: 11:16:14 LANE20418_START pid=997 deadline=1797171600 bin=36542394eb3f7ab0 third=08ea958ff59c3234)
+  completed gate batteries logged: 26; third pairs logged: 26
+  SKIP (done) lines: 24; anomaly lines (NOT_NODE_EXACT/PARSE_FAIL/MISMATCH): 0; DEADLINE_STOP: 0
+  log-vs-raw MATCH=52 BAD=0
+
+TOTAL log-vs-raw MATCH=146 BAD=0
+
+Conclusion: all completed passes logged before the reclaim re-derive
+byte-consistently from the raw files after the 1100z relaunches, and
+every post-restart row is internally consistent: ZERO completed-pass
+loss across the three takeover relaunches. Verdicts NOT consumed;
+adoption-pending scratch; WIN/LOSS adjudication chain-owner only;
+11x11 empty board UNKNOWN.
