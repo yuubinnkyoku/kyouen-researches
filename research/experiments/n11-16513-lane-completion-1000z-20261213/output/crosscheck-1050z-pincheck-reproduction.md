@@ -25,6 +25,15 @@ r668 gate 1@5,638,052 + third 1@6,602,327; r696 fwd-anchor gate
 131st-premeasure cross-check reports verdict+node match=34,
 verdict-conflict=0, node-diff=0, exit 0. No conflicts.
 
+## Finding 3: gather-fidelity output reproduced exactly
+
+The 1050z kit's `output/gather-fidelity.txt` (published:
+"sections=794 mismatch=0 total_bytes=253384 /
+GATHER_FIDELITY_OK") is reproduced exactly by a fresh local run of
+their `scripts/gather_fidelity.py` (blob 67362d3c..., gather path
+pointed at this kit's byte-identical gather copy): identical output
+line, exit 0. Their gather-fidelity tooling is faithful.
+
 ## Erratum 3 in the 1050z kit prose (machine outputs unaffected)
 
 The docstring of the 1050z `scripts/pincheck_16513.py` says
