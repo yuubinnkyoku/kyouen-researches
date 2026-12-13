@@ -85,3 +85,21 @@ K2246 が「①第3最小ノルムの機械確定」を出版済みだったた�
   W2x naive 交叉 d=2..5・W3 チェーン d=2..8・W4 μ₃ 公式 d=2..12。
 - 出版: K2246 amend（computed→proved・エラッタ訂正・証明追加）・
   0735z README §9/§10.7/§11 のエラッタ訂正・本キットへ scripts/output 3本追加。
+
+## 成果4: 第4最小ノルム定理（K2249・proposition/proved・全 d≥2）
+
+- pred の多段化（μ₃ witness の pred 完全特徴づけ）で第4値を全 d≥2 で完全証明。
+- **μ₄ = d=2: min+6d+4（witness 3組）・d=3: min+4d+2（1組: C）・d≥4: min+4d（2組）**
+  で μ₃ と μ₄ の間に値なし。
+- **d=6 sporadic 例外の発見**: d=6 のみ witness 4組（P1w・鏡像・P2c・鏡像）。
+  機構: pred(P2w) の中間ブロック対 (−(d−2),−3) のノルム min+6d−12 が
+  μ₄ = min+4d と一致するのは 6d−12=4d ⟺ d=6 のときのみ。d=2 の3組も
+  sporadic（C が μ₃ witness のためチェーンが C 経由で分岐）。
+- 補題: L3 pred(P2w)（d=4 {min+8d} / d=5 3対 / d≥6 4対）・L4 pred(P1w)
+  （d=3 {58} / d≥4 {min+6d, min+8d+6}）・L5 d=2,3 の pred(C)/pred(P4w)/
+  pred(自明鏡像)・L6 チェーン論法拡張（d≥4 は X_{k−2}∈{P2w,P1w}・
+  X_{k−3}∈pred(P2w) のみ分岐）。
+- 機械検証 U1–U6 ALL PASS（~0.2s）: pred 特徴づけ d=2..12・独立全数列挙
+  d=2..7（d=6 の counts [1,2,2,4] を直接確認）・naive 交叉 d=2..5・
+  μ₄ 公式 d=2..12（d=8..12 の第4値 440/606/810/1056/1348 を pred 解析で確認）。
+- 出版: K2249・キットへ scripts/output 3本追加・README 成果4。

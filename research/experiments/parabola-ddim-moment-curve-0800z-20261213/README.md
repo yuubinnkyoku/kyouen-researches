@@ -1,7 +1,7 @@
 # parabola-ddim-moment-curve-0800z-20261213
 
 0735z レーン「d次元モーメント曲線の球面ゲーム」（K2240–K2246）の続きとして、
-0800z セッションが完了した 3 成果のキット。
+0800z セッションが完了した 4 成果のキット。
 
 1. **G_d(0, min+2d) の完全解**（K2247・proposition/proved・全 d≥2）:
    第2最小ノルムゲームの s(n)・K(n)・真の安定化長の全称決定。
@@ -11,6 +11,9 @@
    pred(A) の完全特徴づけ（4対 P1–P4）+ チェーン論法で第5push の機械確定
    （d=2..7）を全称証明に昇格。エラッタ（pred(A) 第4ノルム min+6d+2→min+6d+4）
    を訂正。
+4. **第4最小ノルム定理**（K2249・proposition/proved・全 d≥2）:
+   pred の多段化（pred(P2w)/pred(P1w)/pred(C) の完全特徴づけ）で第4値を確定。
+   **d=6 のみ witness 4組という sporadic 例外**を発見・証明。
 
 用語は 0735z キットと同じ: s(n) = 飽和 safe 集合の最小サイズ、
 K(n) = safe 集合の最大サイズ（最大 safe は自動的に飽和するので max 飽和 safe に一致）、
@@ -108,16 +111,47 @@ pred(A)∪pred(B)∪{C} に帰着して witness 数が確定する:
 - **W3**（d=2..8・各40 random）: 正準交換チェーンの minset 到達・厳密減少。
 - **W4**（d=2..12）: pred(minset)={A,B,C}・μ₃ 公式・witness 数・同一性。
 
+## 成果4: 第4最小ノルム定理（K2249）
+
+第3最小（K2246 amend）に続き、**pred の多段化**（μ₃ witness の pred を
+完全特徴づけ）で第4値を全 d≥2 で完全証明した。
+
+**μ₄ と witness**: d=2: min+6d+4（**3組**: P4w・鏡像・自明鏡像
+{−3,−2,2,3}）・d=3: min+4d+2（**1組**: C）・d≥4: min+4d（2組: P1w・鏡像）。
+μ₃ と μ₄ の間に値なし。**d=6 のみ witness 4組**: P1w・鏡像に加え
+P2c = P2w∖{−(d−2),−3}∪{−(d−1),−2} と鏡像（P2c の norm min+6d−12 が
+μ₄ = min+4d と一致するのは 6d−12=4d ⟺ d=6 のときのみ）。
+
+**補題の構成**:
+- L3: pred(P2w)（d=4 {min+8d} / d=5 {min+6d−6, min+8d−6, min+8d} /
+  d≥6 {min+6d−12, min+6d−6, min+8d−6, min+8d}）— P2w の3ブロック構造
+  [−(d+1),−d]∪[−(d−2),−3]∪[−1,d] の bottom×top 9対の場合分け。
+- L4: pred(P1w)（d=3 {58} / d≥4 {min+6d, min+8d+6}）。
+- L5: d=2,3 の pred(C)・pred(P4w)・pred(自明鏡像)。
+- L6: チェーン論法の拡張 — d≥4 は C がチェーンに現れず
+  X_{k−2}∈{P2w,P1w}・X_{k−3}∈pred(P2w) のみ分岐（d=6 で P2c が μ₄ 到達）。
+
+機械検証（`scripts/fourthnorm_theorem_check.py`・`output/fourthnorm_theorem_check.log`・ALL PASS・~0.2s）:
+- **U1/U2/U3**（d=2..12）: pred(P2w)/pred(P1w)/pred(C)/pred(P4w) の
+  ブルートフォース列挙が L3–L5 の予言と厳密一致。
+- **U4**（d=2..7）: 独立全数列挙（norm ≤ μ₄）でスペクトル [min, μ₄] が
+  ちょうど4値・witness 数 {1,2,w₃,w₄}・witness 同一性を確認
+  （**d=6 は counts [1,2,2,4] を直接確認**・d=2 は [1,2,1,3]）。
+- **U5**（d=2..12）: pred 多段プール経由で μ₄ 公式・witness 数・同一性。
+- **U6**（d=2..5）: naive 交叉。
+
 ## ファイル
 
 - `scripts/min2d_complete_theorem.py` — 成果1の検証器（V1–V5）
 - `scripts/dmin_companion.py` — 成果2の計算・検証器（C1–C4）
 - `scripts/naive_xcheck.py` — 枝刈り列挙の naive 交叉
 - `scripts/thirdnorm_theorem_check.py` — 成果3の検証器（W1–W4+W2x）
+- `scripts/fourthnorm_theorem_check.py` — 成果4の検証器（U1–U6）
 - `output/min2d_theorem_check.log` / `.json` — 成果1の検証ログ・結果
 - `output/dmin_companion.log` / `dmin_companion_results.json` — 成果2の検証ログ・全ゲームデータ
 - `output/naive_xcheck.log` — 交叉ログ
 - `output/thirdnorm_theorem_check.log` / `.json` — 成果3の検証ログ・結果
+- `output/fourthnorm_theorem_check.log` / `.json` — 成果4の検証ログ・結果
 - `MANIFEST-sha256` — 各ファイルの SHA-256
 
 ## 再現
@@ -126,6 +160,7 @@ pred(A)∪pred(B)∪{C} に帰着して witness 数が確定する:
 python3 scripts/min2d_complete_theorem.py   # ~0.5s
 python3 scripts/naive_xcheck.py             # ~1s
 python3 scripts/thirdnorm_theorem_check.py  # ~0.4s
+python3 scripts/fourthnorm_theorem_check.py # ~0.2s
 # dmin_companion は 0735z キットの出版骨格JSON 2本を実行場所に置く:
 #   research/experiments/parabola-ddim-moment-curve-0735z-20261213/output/skeleton_d3_evenfull_results.json
 #   research/experiments/parabola-ddim-moment-curve-0735z-20261213/output/skeleton_d4_results.json
@@ -136,6 +171,9 @@ python3 scripts/dmin_companion.py           # ~20s
 
 - K2247 は全称（紙証明+機械検証 d=2..7）。K2248 は有限完全計算（c≤118/150・外挿でない）。
 - K2246 は 0800z amend で全称証明に昇格（紙証明 L1+L2・機械検証 W1–W4 は
-  d=2..12・W2 独立全数列挙は d=2..7）。第4最小以降は未解析。
+  d=2..12・W2 独立全数列挙は d=2..7）。
+- K2249（第4最小ノルム定理）は全称（紙証明 L3–L6・機械検証 U1–U5 は
+  d=2..12・U4 独立全数列挙は d=2..7）。第5値以降は未解析
+  （d=7 で C と pred(P2w) 中間ブロック対のノルム衝突の見込み）。
 - 11×11 空盤・標準盤には無関係。verdicts 不消費。
 - check.py/build.py は repo checkout 無いため未実行（慣例開示）。
