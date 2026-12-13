@@ -196,6 +196,38 @@ reproduced end to end from published inputs alone (the gather blobs make
 the kit mount-free; the mount only supplied optional live engine
 re-hashes, which also matched).
 
+## Addendum 4 (same session): 9001 closeout delta census re-run, all three verify logs reproduced
+
+The 9001 closeout delta census kit (drain stage 2) publishes its
+constructed planner and three verify logs (run1 == run2 mount-strong,
+plus a public-only run). This addendum re-runs it from independently
+staged inputs:
+
+- 16 public inputs assembled from their publishing kits (census1445z 9 +
+  ledger parts 2 from the byte-verified mirrors; results-gate-5746.csv
+  from the 5746 closeout-preverify kit; results-gate-1016.csv from the
+  1850z closeout kit; queue-drain-expectations.csv + partner-recheck.txt
+  from the 1810z kit; stage1_rederive.py from the 1955z kit): 16/16
+  sha256 == pin. 7 lane blobs re-fetched from the 9001 kit, all == pin.
+- Mount-strong run (with the mount probe-worklist.csv): exit 0,
+  `DELTA9001_OK=102 DELTA9001_BAD=0`, and the log is BYTE-IDENTICAL to
+  the published verify/run1.log AND run2.log twin pin (7da5ea6c...) on
+  the first run; run 2 byte-identical
+  (`output/final9001-rerun-run1.log`, `output/final9001-rerun-run2.log`).
+- Public-only run (no worklist): exit 0, `DELTA9001_OK=86 BAD=0`, log
+  byte-identical to the published verify/public-only-run.log pin
+  (07de4631...) (`output/final9001-rerun-public-only.log`).
+- The generated planner hashes to `24aabe7b...` == the kit's published
+  output/constructed-post9001-planner.csv pin, identical across runs
+  (`output/final9001-rerun-verification.txt`).
+
+Drain-chain reproduction status after this session: stage 2 (9001, this
+addendum), stage 3 (11426, addendum 3), stage 4 (11779, addendum 2) all
+independently re-run with every published verify log and planner
+reproduced byte-exact; stage 1 (1016) kit carries the known FINDING C1
+publish-time pin errors (owner repair pending), while its blobs consumed
+here hash to the 1955z pin table values.
+
 ## Epistemic state
 
 11x11 empty board **UNKNOWN**. This kit is transport-integrity verification
