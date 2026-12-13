@@ -163,6 +163,83 @@ addendum run above; the addendum logs reproduce with no argument).
 - Run twice, byte-identical (cmp); JSON identical across runs
   (sha256 3d7c328d...).
 
+## Addendum 4 (same session, 21:30Z): state-level column labeling of all 206 moved patterns
+
+`q20_label.py` classifies every stable pattern state (all 207 except
+P000, the identity with inc 0 and empty canon) against the 3-column
+move framework - K2287's Omega algebra made explicit at the state
+level:
+
+- column L: remove a (slope 0) -> add -f (slope 0)
+- column H: remove m-b (slope 1) -> add m (slope 1)
+- column R: remove 4m-e (slope 4) -> add 4m+g (slope 4)
+
+Column membership is assigned WINDOW-FREE: each moved stone's column
+is read off the slope (0, 1, or 4) of its position as a function of
+m, computed from the pattern schema at m and m+1. All slope
+assignments are enumerated; the correct one is forced by exact state
+reconstruction (uniqueness-enforced).
+
+Census over the 206 moved patterns (2-4 stones moved each):
+- 2 stones: 66 = H+L 55, H+R 6, L+R 5
+- 3 stones: 120 = H+L+L 80, H+L+R 40
+- 4 stones: 20 = H+L+L+R 17, H+L+L+L 3
+
+All parameters are small constants: a in [0, 9], f in [1, 10],
+b in [-3, 10], e in [0, 2], g in [1, 3].
+
+Verification per pattern (V1-V4, all 206 pass, bad=0):
+- V1: the (columns, params) label is the UNIQUE viable label at BOTH
+  consecutive pairs (200, 201) and (111, 112);
+- V2: sum preservation per m;
+- V3: reconstruction from labeled params equals the schema evaluation
+  at m in {111, 112, 200, 201, 500};
+- V4: the column-algebra inc prediction matches the pattern's affine
+  form c*m+d at all five m values.
+
+V5 (class-level algebra, all 206 pass, bad=0): each class satisfies
+its forced sum-preservation relation and closed-form inc, giving
+exact family correspondences (parametrization + inc identity, both
+machine-checked):
+- H+L (55) = Theorem Q Type I exchanges I(a, s=b): b == a+f forced,
+  inc == 2bm + f^2-a^2-b^2 == 2b(m-a) exactly (d == -2ab);
+- H+R (6): g == -b-e forced, inc == -6bm + 2be == 2c(3m-e) with
+  c = -b in {1,2,3}, e in {0,1,2};
+- L+R (5): g == a+f-e forced, inc == 8(a+f)m + f^2+g^2-a^2-e^2;
+- H+L+R (40) = the Omega master family (K2287): g == a+f-b-e (the
+  Omega g-relation) and the Omega inc identity
+  2(4g+4e+b)m + f^2+g^2-a^2-b^2-e^2 hold for all 40; e.g.
+  P005 = Omega(0,1,0,2), inc 10m+4;
+- H+L+L (80) = G U G2 (K2281): b == a1+a2+f1+f2 forced, inc ==
+  2bm + f1^2+f2^2-a1^2-a2^2-b^2; 50 G-form (one a == 0, e.g.
+  P037 = G(1,2,1) = F(1,2), inc 8m-12) + 30 G2-form (both a >= 1,
+  e.g. P076 = G2(1,2;1,2), inc 12m-36);
+- H+L+L+R (17): b == a1+a2+f1+f2-e-g forced, inc ==
+  (2b+8(e+g))m + f1^2+f2^2+g^2-a1^2-a2^2-b^2-e^2; 13 J_c-form
+  (a == (0,c), e == 0, g == 1, e.g. P038 = J_1(2,1), inc 14m-4) +
+  2 N-form (a == (1,2), e == 0, g == 1, e.g. P077 = N(2,1),
+  inc 18m-24) + **2 beyond-J/N forms: P041 (a=(0,1), b=2, e=1,
+  f=(1,2), g=1, inc 20m = mu_160) and P106 (a=(1,3), b=6, e=0,
+  f=(1,2), g=1, inc 20m-40 = mu_145)** - neither state is a J_c or
+  N witness (J fixes e=0, g=1 and a=(0,c); N fixes e=0, g=1 and
+  a=(1,2)), and their affine values are NOT J or N values
+  (exhaustive over params <= 60: no (p,q,c) gives (20,0) or
+  (20,-40); the coefficient forces t = p+q+c-1 = 6, leaving only
+  the enumerated small cases) - the first stable states outside
+  every published named 4-stone family;
+- H+L+L+L (3): b == a1+a2+a3+f1+f2+f3 forced, inc ==
+  2bm + sum(f^2) - sum(a^2) - b^2.
+
+So the 206 stable moved patterns decompose exactly as:
+Type I (55) + H/R primitives (6) + L/R primitives (5) + Omega (40) +
+G/G2 (80) + J/N/new (17) + triple-L (3), with every class carrying a
+forced sum-preservation relation and a closed-form inc - the entire
+stable set is now parametrized by 5 column constants per pattern.
+
+- Run twice, byte-identical (cmp); JSON identical across runs
+  (sha256 4b4c92b2...) and unchanged from the pre-V5 run (V5 added
+  checks only, no label changed).
+
 ## Value corollary (proved for m >= 111)
 
 The reachable value spectrum at cap 20m is exactly the 159 affine forms
@@ -191,6 +268,8 @@ m in {60, 100} (cap monotonicity), consistent with K2284.
 - scripts/q20_smallm.py     - addendum: [13, 111) decomposition, VO5b 422;
                               addendum 3: MLO argv, full [1, 111) range
 - scripts/q20_parity.py     - addendum 2: parity lemma verification
+- scripts/q20_label.py     - addendum 4: state-level column labeling
+                              (V1-V4 per pattern + V5 class algebra)
 - scripts/q20_verify.py     - V1 re-extraction independence, V2 residual
                               listing, V3 attribution
 - scripts/{s0_minnorm_theorem,d2m_deep_census,d2m_deep_model,
@@ -200,7 +279,8 @@ m in {60, 100} (cap monotonicity), consistent with K2284.
 - output/q20-extract-run{1,2}.log, q20-theorem-run{1,2}.log,
   q20-boundary-run{1,2}.log, q20-verify-run{1,2}.log,
   q20-smallm-run{1,2}.log, q20-parity-run{1,2}.log,
-  q20-smallm2-run{1,2}.log - all runs twice, byte-identical (cmp)
+  q20-smallm2-run{1,2}.log, q20-label-run{1,2}.log - all runs twice,
+  byte-identical (cmp)
   (q20-smallm2 = `q20_smallm.py 1`, the full [1, 111) range)
 - output/q20-patterns.json  - the 207 patterns (tag, schema, inc, canon)
 - output/q20-boundary.json  - the 127 boundary families + intervals
@@ -208,13 +288,17 @@ m in {60, 100} (cap monotonicity), consistent with K2284.
   (tag, inc, schema, interval, obs_pairs) + 671 one-offs on [13, 111)
 - output/q20-boundary-small2.json - addendum 3: the 426 families +
   833 one-offs on the full [1, 111) range (canonical inventory)
+- output/q20-labels.json - addendum 4: census + per-pattern column
+  labels (tag, label, params, inc) for all 206 moved patterns
 
 Run order: q20_extract.py 5000 && q20_theorem.py && q20_boundary.py &&
-q20_verify.py && q20_smallm.py && q20_smallm.py 1 && q20_parity.py
+q20_verify.py && q20_smallm.py && q20_smallm.py 1 && q20_parity.py &&
+q20_label.py
 (from the scripts directory; q20_patterns.json / q20_boundary.json /
-q20_boundary_small.json are written to the CWD and published here
-renamed with dashes as output/q20-patterns.json /
-output/q20-boundary.json / output/q20-boundary-small.json; the
+q20_boundary_small.json / q20_labels.json are written to the CWD and
+published here renamed with dashes as output/q20-patterns.json /
+output/q20-boundary.json / output/q20-boundary-small.json /
+output/q20-labels.json; the
 `q20_smallm.py 1` run's JSON is published as
 output/q20-boundary-small2.json).
 
@@ -236,6 +320,13 @@ output/q20-boundary-small2.json).
   complete enumeration over the FULL range; 426 families + 833
   one-offs, 0 phantoms everywhere; S20(m) subset of reachable(m)
   verified per m on [1, 111), so S20 <= reachable holds for ALL m >= 1).
+- State-level column labeling (addendum 4): **computed** (finite,
+  machine-verified per pattern over the 206 moved patterns; V1 label
+  uniqueness at two independent consecutive pairs, V2-V4
+  reconstruction/inc, V5 class algebra with forced sum-preservation
+  relations; family correspondences Type I / Omega / G-G2 / J-N are
+  verified parametrization identities, and P041/P106 are the first
+  stable states beyond every published named 4-stone family).
 - Value corollary (159 forms, mu table): **proved for m >= 111**.
 - 11x11 empty board remains UNKNOWN; this kit does not touch verdicts,
   the n11 lane, or generated regions; check.py/build.py not run
