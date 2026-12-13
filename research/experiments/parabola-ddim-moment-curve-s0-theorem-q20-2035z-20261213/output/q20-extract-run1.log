@@ -1,0 +1,13 @@
+== X1: cross-check vs published census (m=58, 100)
+  X1 m=58: FULL state sets identical (233 states)
+  X1 m=58: value sets identical (153 values)
+  X1 m=100: FULL state sets identical (208 states)
+  X1 m=100: value sets identical (159 values)
+== extraction at m0=5000
+  lockstep at m0=5000: 207 states, canon bijection OK
+  schemas fitted: 207 (all distinct)
+  X3: schema evaluations at m0+2=5002 reproduce the reachable set exactly (207 states)
+== patterns: 207, distinct inc forms: 160
+   forms with c>20 or (c=20,d>0): []
+   inc form range: c in [0,20]
+EXTRACT DONE
