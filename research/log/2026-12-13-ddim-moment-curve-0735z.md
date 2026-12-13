@@ -70,4 +70,178 @@
 - 11×11 空盤は UNKNOWN のまま・verdicts 不消費・check.py/build.py 未実行
   （repo checkout なし・慣例開示）。
 
+
+## アドendum（第2push・同日継続）: エラッタ訂正・不変量階梯・d=4 完全解・最小ノルム公式
+
+### 実施内容
+
+1. **エラッタ（d=3 走査範囲の訂正と完全化）**: 第1push の走査は
+   c ≡ 2 (mod 4) + c ∈ {28,30,34,38} に限られており、第1push の
+   「c=2..118 全走査」記述は不正確だった。偶数 c 全域走査を完了
+   （fixednorm_skeleton_general.py・skeleton_d3_evenfull_results.json）:
+   非剽性 **35 ゲーム**（旧19 + 新規16・新規はすべて c≡0 mod 4:
+   40,52,56,60,64,76,80,84,88,92,96,100,104,108,112,116）。
+   剛性 **24 ゲーム**（旧リスト12は c≡2 mod 4 部分のみだった）。
+   新規最小 c=40（a=−21/2・D∞=2・s=2n−1 for n≥5）・最大 D∞ は c=112 の 8。
+   旧19ゲームの値は不変（一般d版スクリプトで一致確認）。
+   交差検証 35ゲーム×n∈{n₀,n₀+1} の **70 点** ALL PASS
+   （crosscheck_d3_evenfull.log・定理B全点 OK）。
+2. **不変量階梯（K2242・proposition/proved）**: 摂動曲線
+   γ_{d,q}(t)=(t,…,t^{d−1},t^d+q(t)) の球面ゲームの禁止 2d 点組は
+   d−1 個のモーメント不変量 (e₁,…,e_{d−1}) で特徴づけられる
+   （係数公式 (−1)^k e_k = [k偶→+1] + 2q_{d−k} + Σqᵢqⱼ）。
+   2モーメント族が球面ゲームとちょうど一致するのは d=3 のみ・
+   d≥4 は envelope。定理A崩壊の機構（q=0 で e₂=1 強制 vs e₁=0）を一般化。
+   機械検証 d=2..5 ALL PASS（ddim_invariant_ladder.py・invariant_ladder.log）。
+3. **G₄(0,c) 完全解（K2243・computation/computed）**: c ≤ 150 偶数全走査。
+   非剽性 **34 ゲーム**（最小 c=60・禁止 {±1,…,±4} 唯一・D∞=1・s=2n for n≥4）。
+   剛性 41 ゲーム（c<60 全部 + 62,64,66,70,74,80,82,86,90,94,104,110）。
+   D∞ は c=132/148 で 8 まで。交差検証 **68 点** ALL PASS
+   （crosscheck_d4.log・定理B d=4 形 2n+1 ≤ k + 2C(k,6)/7 全点 OK・
+   naive 交叉 G₄(0,60) n=4・G₄(0,68) n=5 一致）。
+4. **最小ノルム公式**: 2d 個の相異なる零和整数の Σt² 最小値は
+   d(d+1)(2d+1)/3・等号は {±1,…,±d} のみ。d=3,4,5 で機械確定
+   （28/60/110・witness 唯一・d=5 は [−11,11] 10点組一括完全走査 27,718組・
+   d5_minc_check.log）。一般 d は交換引数の証明概略つき予想と明記。
+   帰結（確定部分）: 各次元の最初の非自明ゲームは G_d(0, d(d+1)(2d+1)/3)。
+
+### 出版物（第2push）
+
+- K2241 amend（走査範囲記述の訂正 + 新規16ゲーム + 剛性24ゲーム + 70点交差）。
+- K2242（proposition/proved・不変量階梯）・K2243（computation/computed・G₄+最小ノルム）。
+- キット追記: scripts/ に ddim_invariant_ladder.py・fixednorm_skeleton_general.py・
+  crosscheck_skeleton_census.py（一般d化）を追加、output/ に10ファイル追加、
+  README §10-12（エラッタ・階梯・d=4・最小ノルム・エピステミクス・再現）、
+  MANIFEST-sha256 更新（24ファイル）。
+
+### 限界・次課題（第2push時点）
+
+- d=4 は c ≤ 150・d=3 は c ≤ 118 の有限走査。D∞ の漸近増大則は未確定。
+- 最小ノルム公式の一般 d 証明（ブロック分解の帰納を厳密化）が次の作業。
+- s₀≠0 の族・d≥5 の全走査・r人対戦版は未実施。
+- 11×11 空盤は UNKNOWN のまま・verdicts 不消費・check.py/build.py 未実行
+  （repo checkout なし・慣例開示）。
+
+
+## アドendum（第3push・同日継続）: 最小ノルム定理の一般d完全証明（予想→定理昇格）
+
+### 実施内容
+
+1. **最小ノルム定理の一般 d 完全証明（K2244・proposition/proved）**:
+   第2pushでは d=3,4,5 の機械確定+一般 d は交換引数の概略つき予想扱いだった
+   「2d 個の相異なる零和整数の Σt² 最小値は d(d+1)(2d+1)/3・等号は
+   {±1,…,±d} のみ」を**完全証明**した。証明: 最小化集合 T を極大連続
+   ブロック分解（r 個）すると、
+   (i) r=1（2d 連続整数）は和 ≡ −d (mod 2d) ≠ 0 で零和不可能、
+   (ii) r≥3 は最初のブロック top u と最後のブロック bottom v の交換
+   (u,v)→(u+1,v−1)（u+1,v−1∉T・零和保存・Σt² を 2(u−v+1)<0 だけ
+   厳密減少）で矛盾、
+   (iii) r=2 は同じ交換で v−u≥3 が排除され v−u=2（ギャップ1）のみ。
+   T={g−ℓ₁,…,g−1}∪{g+1,…,g+ℓ₂}・ℓ₁+ℓ₂=2d の零和条件から
+   g=−k(2d+1)/(2d)（k=|ℓ₁−d|≤d−1）で、g∈ℤ と gcd(2d,2d+1)=1 より
+   2d|k、k<2d より k=0 → ℓ₁=ℓ₂=d・g=0 → T={±1,…,±d}。∎
+2. **機械検証（minnorm_general_proof.py・ALL PASS）**:
+   V1: d=3..7 で Σt²≤d(d+1)(2d+1)/3 かつ零和の 2d 点集合を
+   |t|≤⌊√target⌋ 全域で枝刈り完全列挙 → **各 d ちょうど1組・witness のみ**
+   （d=6: 182・d=7: 280・d=7 は10,427ノード走査）。
+   V2: 単一ブロック和 ≡ −d (mod 2d) を d=1..20。
+   V3: 2ブロックgap-1 の零和解 g の整数性 ⟺ ℓ₁=ℓ₂=d（g=0）を
+   d=1..20 の全 (ℓ₁,ℓ₂) 組。V4: 交換の厳密減少量・零和・相異保存を
+   d=2..8 ランダム配置。
+3. **帰結（全 d で確定）**: 各次元 d の最初の非自明ゲームは
+   G_d(0, d(d+1)(2d+1)/3)（禁止={±1,…,±d} のみ・D∞=1・s(n)=2n for n≥d）。
+   d=3 の c=28・d=4 の c=60 は全走査結果（K2241/K2243）と整合。
+4. **K2243 amend**: 予想→定理昇格の反映（title/alias/relations/限界の
+   4箇所・一意置換で機械検証）。
+
+### 出版物（第3push）
+
+- K2244（proposition/proved）・K2243 amend・キット追記
+  （scripts/minnorm_general_proof.py・output/minnorm_proof_check.log・
+  README §9/§10.4/§11/§12・MANIFEST 26ファイル）・本ログ。
+
+### 限界・次課題（第3push時点）
+
+- V1 の完全列挙は d≤7（証明自体は全 d をカバー）。
+- 2番目に小さい c の一般公式（d=3: 34・d=4: 68）は未着手。
+- s₀≠0 の族・r人対戦版・円・直線の整数論は未実施。
+- 11×11 空盤は UNKNOWN のまま・verdicts 不消費・check.py/build.py 未実行
+  （repo checkout なし・慣例開示）。
+
+
+## アドendum（第4push・同日継続）: 第2最小ノルム定理（min と min+2d のギャップ・一般 d ≥ 2）
+
+### 実施内容
+
+1. **予想の発見**: d=3..7 の枝刈り完全列挙で第2最小ノルムは常に
+   min+2d・witness は常に鏡像対のちょうど2組
+   A={−(d+1),−(d−1),…,−2,0,1,…,d}・B={−d,…,−1,0,2,…,d−1,d+1}
+   （secondnorm_scan.log）。
+2. **完全証明（K2245・proposition/proved）**: 正準交換チェーンは任意の
+   零和集合から minset で終わる（K2244 の終端分析を再利用）。
+   minset へ1手で入る集合の完全逆列挙は x∈{−d,1}・y∈{−1,d}
+   （x−1,y+1∉minset）・衝突 (1,−1) を除きちょうど {A,B,C}
+   （C=minset∖{±d}∪{±(d+1)}・ノルム min+4d+2・減少量は A/B が 2d・C が 4d+2）。
+   ノルム ≤ min+2d の非 minset 集合は、チェーン長 ≥ 2 なら最終前配置の
+   ノルム ≥ min+2d と単調性（各ステップ ≥4 減）で矛盾 → チェーン長 1 →
+   T ∈ {A,B,C} → ノルム制限で T ∈ {A,B}。min < Σt² < min+2d の零和集合は
+   存在しない。d=1 は退化（第2最小 8={±2}・x=y=−1 衝突）で定理は d ≥ 2。
+3. **機械検証（secondnorm_theorem.py・ALL PASS）**: V5a 逆列挙={A,B,C}
+   の完全性 d=2..9・V5b ギャップ内 0 組・min+2d はちょうど {A,B} を
+   d=2..7 完全列挙・V5c チェーンの minset 到達 d=2..8 ランダム100例・
+   V5d d=1 退化確認。
+4. **ゲームデータとの witness 単位交叉**: G₃(0,34) の禁止2組
+   （K2241 全走査）と G₄(0,68) の禁止2組（K2243 全走査）が定理の
+   A・B と完全一致。min<c<min+2d の剛性（d=3: 30,32・d=4: 62,64,66）は
+   全走査と定理の双方から確定。
+
+### 出版物（第4push）
+
+- K2245（proposition/proved）・キット追記（scripts/secondnorm_theorem.py・
+  output/secondnorm_theorem_check.log・secondnorm_scan.log・README §10.6・
+  MANIFEST 29ファイル）・本ログ。
+
+### 限界・次課題（第4push時点）
+
+- 第3最小以降の一般構造（d=3: 38・40…・d=4: 72…）は未着手
+  （逆列挙の多段化で拡張可能な見込み・C のノルム min+4d+2 との関係含む）。
+- 11×11 空盤は UNKNOWN のまま・verdicts 不消費・check.py/build.py 未実行
+  （repo checkout なし・慣例開示）。
+
+
+## アドendum（第5push・同日継続）: 第3最小ノルムとスペクトルの最初の3値
+
+### 実施内容
+
+1. **第3最小ノルムの機械確定（K2246・computation/computed）**:
+   d=2..7 の枝刈り完全列挙でスペクトルの最初の3値と witness 数を確定:
+   1番目 min（1組）→ 2番目 min+2d（2組・K2245）→ 3番目は
+   **d=2: min+4d+2（witness C のみ）・d=3: min+4d（2組）・d≥4: min+4d−4（2組）**。
+   min+2d と第3最小の間にも値なし。d≥4 の witness は
+   A∖{−(d−1),−2}∪{−d,−1} と鏡像 B∖{2,d−1}∪{1,d}。
+2. **正準先行者解析（thirdnorm_analysis.py・V6a・d=2..9 ALL PASS）**:
+   pred(minset)={A,B,C}（K2245 と一致）・pred(A)=pred(B) は d≥4 で
+   ちょうど4ノルム {min+4d−4, min+4d, min+6d, min+6d+2}（d=3 は3組・
+   d=2 は1組）・μ₃=min(pred(A)∪pred(B)∪{C} の min+2d 超過) が全 d で
+   表の値と一致。手列挙との一致も確認（singleton ブロックが bottom 兼 top
+   になるペアの見落なしが手作業では2度発生→機械列挙で確定）。
+3. **ゲームデータ整合**: d=3 の G₃(0,40)（K2241・D∞=2）と d=4 の
+   G₄(0,72)（K2243・D∞=2・禁止2組）の禁止集合が第3最小 witness と一致。
+4. 一般 d の証明概略（第3最小集合の正準交換は {minset,A,B} に着地し
+   pred 列挙に帰着）は K2246 に記載したが、定理としては主張しない
+   （d=2..9 の機械確定止まり・過大主張回避）。
+
+### 出版物（第5push）
+
+- K2246（computation/computed）・キット追記（scripts/thirdnorm_analysis.py・
+  output/thirdnorm_check.log・thirdnorm_scan.log・README §10.7・
+  MANIFEST 32ファイル）・本ログ。
+
+### 限界・次課題（第5push時点）
+
+- 一般 d の第3最小定理化（pred(A) の手列挙の場合分け d=2/3/≥4 を厳密化）。
+- 第4最小以降（d=4: 76, 78, 80…）と pred の多段化。
+- 11×11 空盤は UNKNOWN のまま・verdicts 不消費・check.py/build.py 未実行
+  （repo checkout なし・慣例開示）。
+
 Generated by Mistral Vibe.

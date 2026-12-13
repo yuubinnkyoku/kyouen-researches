@@ -155,6 +155,179 @@ Python 3 標準ライブラリのみ（外部依存なし）。各スクリプ�
 ## 9. 成果の item 化
 
 - K2240 (proposition/proved): 定理A + 定理B + 骨格定理。
-- K2241 (computation/computed): 19ゲーム完全解表 + census/交差検証 + d=2較正。
+- K2241 (computation/computed): G₃ 完全解表（第2push で偶数c全走査35ゲームに拡張・amend）+ census/交差検証 + d=2較正。
+- K2242 (proposition/proved): 不変量階梯（第2push 追記）。
+- K2243 (computation/computed): G₄ 完全解34ゲーム + 最小ノルム公式 d=3,4,5（第2push 追記）。
+- K2244 (proposition/proved): 最小ノルム定理の一般d完全証明（第3push・ブロック分解+両端交換+2ブロックgap-1の整数性強制・機械検証 V1-V4 ALL PASS）。
+- K2245 (proposition/proved): 第2最小ノルム定理（第4push・min と min+2d の間のギャップ・witness は鏡像対 A/B の2組・正準交換チェーン+逆列挙 {A,B,C}・機械検証 V5a-d ALL PASS）。
+- K2246 (computation/computed): 第3最小ノルムとスペクトル最初の3値（第5push・d=2..7 完全列挙 + d=2..9 正準先行者解析・d=2: min+4d+2・d=3: min+4d・d≥4: min+4d−4）。
+
+## 10. 追記（第2push・同日 0735z継続）: 不変量階梯・d=4 完全解・d=3 偶数c全走査完了（エラッタ訂正つき）
+
+### 10.1 エラッタ: d=3 走査範囲の訂正と完全化
+
+第1push の走査targetsは c ≡ 2 (mod 4)（a 整数）+ c ∈ {28,30,34,38} に限られており、
+§5 冒頭の「c = 2..118 を全走査」という記述は不正確だった（c ≡ 0 mod 4 の大部分が未走査）。
+本追記で**偶数 c 全域（2..118・奇数 c は Σt² ≡ Σt = 0 mod 2 で原理的に不可能）の走査を完了**した
+（scripts/fixednorm_skeleton_general.py・output/skeleton_d3_evenfull_results.json）:
+
+- 非剽性は **35 ゲーム**（第1push の19 + 新規16。新規はすべて c ≡ 0 mod 4・a 半整数:
+  c = 40, 52, 56, 60, 64, 76, 80, 84, 88, 92, 96, 100, 104, 108, 112, 116）。
+  新規の最小は c=40（a=−21/2・D∞=2・s=2n−1 for n≥5）。最大 D∞ は c=112 の 8。
+- 剛性は **24 ゲーム**: c ∈ {2,4,6,8,10,12,14,16,18,20,22,24,26,30,32,36,38,44,48,54,62,68,72,78}。
+  （第1push の剛性リスト12ゲームは c≡2 mod 4 部分のみだった。）
+- 既出版19ゲームの値は不変（一般d版スクリプトとの一致で確認: 禁止集合・D∞・n₀ 全一致）。
+- 交差検証: 35ゲーム × n ∈ {n₀, n₀+1} の **70 点** で census が骨格予測と全一致・
+  定理B全点 OK（output/crosscheck_d3_evenfull.log・fails=0 ALL PASS）。
+- K2241 を amend（走査範囲の記述訂正 + 16ゲーム追加）。
+
+### 10.2 不変量階梯（invariant ladder・K2242・全称証明+機械検証）
+
+曲線 γ_{d,q}(t) = (t, t², …, t^{d−1}, t^d + q(t))（deg q ≤ d−2）上の球面ゲームでは、
+球面多項式 p(t) = Σ_{j=1}^{d−1} t^{2j} + (t^d+q(t))² + Σuᵢxᵢ + w の**次数 > d の係数は
+球面パラメータ (u₁,…,u_d,w) に依存しない**（uᵢxᵢ は次数 ≤ d、(t^d+q)² の q² 部は次数 ≤ 2d−4）。
+2d 相異点が共球 ⟺ p = Π(t−tᵢ)（leading 1 一致）なので、係数比較で t^{2d−k}（k=1..d−1）が
+
+  (−1)^k e_k = [k 偶なら +1] + 2·q_{d−k} + Σ_{i+j=2d−k} qᵢqⱼ
+
+に一致することが必要十分（t^{2d} は leading・制約なし）。すなわち**次元 d の球面ゲームの
+禁止 2d 点組はちょうど d−1 個のモーメント不変量 (e₁,…,e_{d−1}) で特徴づけられる**:
+
+- d=2: e₁ = 0 のみ（放物線盤）
+- d=3: e₁ = 0, e₂ = 1+2a（固定ノルム族 G₃(s₀,c) とちょうど一致）
+- d=4: e₁ = 0, e₂ = 1+2q₂, e₃ = −2q₁（3不変量）
+- 純モーメント曲線（q=0）: e₂ = 1 が強制され e₁=0 と矛盾（定理A 崩壊の機構）
+
+帰結: 2モーメント族 G_d(s₀,c) が球面ゲームとちょうど一致するのは d=3 のみ。
+d≥4 の球面ゲームは追加の e₃（以上）不変量を持つ部分族で、2モーメント族は
+その envelope（幾何的には過大な禁止集合）としてなお骨格定理の適用対象。
+機械検証（scripts/ddim_invariant_ladder.py・output/invariant_ladder.log・ALL PASS）:
+d=2（t³ 係数 0）、d=3（a=0,1,−5,11,7/3 で e₂=1+2a）、d=4,5（ランダム q で全係数が
+上の一般式と一致・d=5 では q² の高次寄与 q₃² も含めて検証）。
+
+### 10.3 G₄(0,c) の完全解（K2243・c ≤ 150 偶数全走査）
+
+一般d版骨格スクリプトで d=4（禁止 = 8点組で Σt=0 ∧ Σt²=c）を走査:
+**非剛性34ゲーム**（output/skeleton_d4_results.json・全データ）。最小は c=60
+（禁止 {−4,−3,−2,−1,1,2,3,4} 唯一・D∞=1・s=2n for n≥4）。剛性41ゲーム
+（偶数 2..150 のうち c < 60 全部 + 62,64,66,70,74,80,82,86,90,94,104,110）。
+D∞ は c=132/148 で 8 まで増加。交差検証: 34ゲーム × n ∈ {n₀,n₀+1} の **68 点** で
+census が骨格予測と全一致・定理B（2n+1 ≤ k + 2C(k,6)/7）全点 OK
+（output/crosscheck_d4.log・fails=0 ALL PASS）。naive 全数列挙との交叉も一致
+（G₄(0,60) n=4・G₄(0,68) n=5）。
+
+### 10.4 最小ノルム定理（一般 d・全称証明+機械検証）
+
+2d 個の相異なる整数で Σt = 0 となるものの Σt² の最小値は **d(d+1)(2d+1)/3**
+（= 2Σ_{j=1}^d j²）、等号は {±1,…,±d} のみ:
+
+| d | 最小 c | witness | 機械検証 |
+|---|--------|---------|----------|
+| 3 | 28 | {−3,−2,−1,1,2,3} 唯一 | 偶数 c<28 全剛性（全走査） |
+| 4 | 60 | {−4,−3,−2,−1,1,2,3,4} 唯一 | 偶数 c<60 全剛性（全走査） |
+| 5 | 110 | {−5,…,−1,1,…,5} 唯一 | [−11,11] の10点組一括完全走査（27,718組中・output/d5_minc_check.log） |
+| 6 | 182 | {±1,…,±6} 唯一 | 枝刈り完全列挙（output/minnorm_proof_check.log V1） |
+| 7 | 280 | {±1,…,±7} 唯一 | 枝刈り完全列挙（同上） |
+
+**一般 d の証明（第3push・完全証明）**: 最小化集合 T（存在: Σt² ≤ 2Σ_d の候補は
+有限）をソートして極大連続ブロック分解（r 個）する。
+
+(i) **r = 1**（2d 連続整数）: 和 = 2da + d(2d−1) ≡ −d (mod 2d) ≠ 0。零和不可。
+
+(ii) **r ≥ 3**: 最初のブロックの top u・最後のブロックの bottom v は
+v−u ≥ 3（間のブロックが (u,v) に入るため）で u+1 ∉ T・v−1 ∉ T
+（ブロック端の定義）。交換 (u,v) → (u+1,v−1) は相異性・零和を保ち
+Σt² を 2(u−v+1) < 0 だけ厳密に減らす → T は最小でない。矛盾。
+
+(iii) **r = 2**: 同じ交換で v−u ≥ 3 は排除 → v−u = 2（ブロック間ギャップ
+ちょうど1）。T = {g−ℓ₁,…,g−1} ∪ {g+1,…,g+ℓ₂}（ℓ₁+ℓ₂ = 2d・g = v−1）。
+零和から 4dg = ℓ₁(ℓ₁+1) − ℓ₂(ℓ₂+1)。ℓ₁ = d−k, ℓ₂ = d+k
+（WLOG k ≥ 0・k ≤ d−1）とおくと g = −k(2d+1)/(2d)。g ∈ ℤ と
+gcd(2d, 2d+1) = 1 より 2d | k だが 0 ≤ k ≤ d−1 < 2d なので k = 0。
+すなわち ℓ₁ = ℓ₂ = d・g = 0・T = {±1,…,±d}。∎
+
+機械検証（scripts/minnorm_general_proof.py・output/minnorm_proof_check.log・ALL PASS）:
+V1 は d=3..7 で「Σt² ≤ d(d+1)(2d+1)/3 かつ零和」の 2d 点集合を
+|t| ≤ ⌊√target⌋ 全域で枝刈り完全列挙し、**存在するのは {±1,…,±d} のみ**
+（各 d ちょうど1組・和の下限枝刈りは健全）。
+V2 は単一ブロックの和 ≡ −d (mod 2d) を d=1..20 で確認。
+V3 は 2ブロック gap-1 の零和解 g の整数性が ℓ₁=ℓ₂=d（g=0）と同値であることを
+d=1..20 の全 (ℓ₁,ℓ₂) 組で確認。V4 は交換の厳密減少量 2(u−v+1)<0・零和・
+相異の保存を d=2..8 のランダム配置で確認。
+
+帰結（全 d で確定）: 各次元 d の最初の非自明ゲームは G_d(0, d(d+1)(2d+1)/3)
+（禁止 = {±1,…,±d} のみ・D∞=1・s(n) = 2n for n ≥ d）。
+
+### 10.5 スクリプト更新
+
+- scripts/crosscheck_skeleton_census.py: 一般 d 化（第2引数 d・既定 3）。d=3 出力は
+  第1push 版と同一（70点交差で再確認）。未使用 import を削除。
+- scripts/fixednorm_skeleton_general.py（新規）: 一般 d 版骨格。d=3 で第1push の
+  fixednorm_skeleton.py と全ゲーム一致（較正済み）。
+- 第1push の scripts/・output/ はすべてそのまま（crosscheck_skeleton_census.py のみ更新）。
+
+### 10.6 第2最小ノルム定理（第4push・一般 d ≥ 2・全称証明+機械検証）
+
+2d 個の相異なる零和整数の Σt² は min = d(d+1)(2d+1)/3（K2244）の次に
+**min + 2d** が来て、その間の値は取れない。witness は鏡像対のちょうど2組:
+A = {−(d+1), −(d−1),…,−2, 0, 1,…,d}・B = {−d,…,−1, 0, 2,…,d−1, d+1}。
+
+証明: 正準交換（最初のブロック top u・最後のブロック bottom v・
+(u,v)→(u+1,v−1)・v−u≥3 で Σt² を 2(v−u−1)≥4 だけ厳密減少）のチェーンは
+K2244 の終端分析により任意の零和集合から minset で終わる。
+minset へ1手で入る集合の完全逆列挙は x∈{−d,1}・y∈{−1,d}（x−1,y+1∉minset）
+・衝突 (1,−1) を除きちょうど {A, B, C}（C = minset∖{±d}∪{±(d+1)}・
+ノルム min+4d+2）。ノルム ≤ min+2d の非 minset 集合は、チェーン長 ≥ 2 なら
+最終前配置のノルム ≥ min+2d と単調性で矛盾、チェーン長 1 なら {A,B,C} で
+ノルム制限により {A,B}。d=1 は退化（第2最小は 8 = {±2} ≠ 4・x=y=−1 衝突）。
+
+機械検証（scripts/secondnorm_theorem.py・output/secondnorm_theorem_check.log・
+ALL PASS）: V5a 逆列挙={A,B,C} の完全性 d=2..9・V5b ギャップ内 0 組・
+min+2d はちょうど {A,B} を d=2..7 枝刈り完全列挙・V5c チェーンの minset
+到達 d=2..8 ランダム・V5d d=1 退化確認。
+
+ゲームへの帰結: **G_d(0, min+2d) の禁止集合はちょうど A・B の2組**。
+d=3 の G₃(0,34)（K2241・禁止2組 [-4,-2,0,1,2,3]/[-3,-2,-1,0,2,4]）と
+d=4 の G₄(0,68)（K2243・禁止2組 [-5,-3,-2,0,1,2,3,4]/[-4,-3,-2,-1,0,2,3,5]）
+が witness 単位で完全一致。min < c < min+2d の剛性（d=3: c=30,32・
+d=4: c=62,64,66）は全走査と定理の双方から確定。
+
+### 10.7 第3最小ノルム（第5push・d=2..7 機械確定 + d=2..9 正準先行者解析）
+
+スペクトルの第3値: d=2 は min+4d+2（witness C のみ）・d=3 は min+4d・
+d≥4 は min+4d−4（witness は鏡像2組 A∖{−(d−1),−2}∪{−d,−1} と
+B∖{2,d−1}∪{1,d}）。min+2d と第3最小の間にも値なし（d=2..7 全走査）。
+正準先行者解析（scripts/thirdnorm_analysis.py・output/thirdnorm_check.log・
+ALL PASS）: pred(minset)={A,B,C}・pred(A)=pred(B) は d≥4 でちょうど
+4ノルム {min+4d−4, min+4d, min+6d, min+6d+2}・μ₃ は全 d=2..9 で表の値と
+一致。一般 d は証明概略（第3最小集合の正準交換は {minset,A,B} に着地し
+pred 列挙に帰着）つき機械確定止まり。ゲームデータ整合: G₃(0,40)（K2241）
+と G₄(0,72)（K2243・禁止2組）が第3最小 witness と一致。
+
+## 11. エピステミクス（追記分）
+
+- 不変量階梯は全称命題（紙証明=上の係数計算+機械検証 d=2..5）。
+- d=3 偶数c全走査・d=4 走査は有限完全列挙（|t| ≤ √c で過不足なし）。
+  c > 118（d=3）・c > 150（d=4）への外挿ではない。
+- 最小ノルム定理は一般 d で完全証明（第3push・K2244）。d=3..7 は枝刈り完全列挙でも機械確定。
+  証明の各ステップ（単一ブロック不可能・両端交換・2ブロックgap-1の整数性）は V2-V4 で機械検証。
+- 第2最小ノルム定理は一般 d ≥ 2 で完全証明（第4push・K2245）。d=2..7 は枝刈り完全列挙でも機械確定。
+- 第3最小ノルムは d=2..7 完全列挙 + d=2..9 pred 解析で機械確定（第5push・K2246）。一般 d は予想扱い（証明概略つき・過大主張しない）。
+- 11×11 空盤は UNKNOWN のまま・verdicts 不消費・check.py/build.py 未実行（慣例開示）。
+
+## 12. 再現（追記分）
+
+```sh
+python3 scripts/ddim_invariant_ladder.py                      # 不変量階梯 (ALL PASS)
+python3 scripts/fixednorm_skeleton_general.py 3 118          # d=3 偶数c全走査 -> 35ゲーム
+python3 scripts/fixednorm_skeleton_general.py 4 150          # d=4 全走査 -> 34ゲーム
+python3 scripts/crosscheck_skeleton_census.py output/skeleton_d3_evenfull_results.json 3  # 70点交差
+python3 scripts/crosscheck_skeleton_census.py output/skeleton_d4_results.json 4         # 68点交差
+python3 scripts/minnorm_general_proof.py                     # 最小ノルム定理の機械検証 (ALL PASS)
+python3 scripts/secondnorm_theorem.py                  # 第2最小ノルム定理の機械検証 (ALL PASS)
+python3 scripts/thirdnorm_analysis.py                  # 第3最小ノルムの正準先行者解析 (ALL PASS)
+```
+
+（crosscheck は scripts/ に skeleton 結果 JSON を指定、またはパスを調整。fixednorm_census.py と同一ディレクトリで実行。）
 
 Generated by Mistral Vibe.
