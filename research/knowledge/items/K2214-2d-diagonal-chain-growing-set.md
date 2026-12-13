@@ -97,6 +97,9 @@ artifacts:
 - path: research/experiments/2d-diagonal-chain-ext-2254z-20261212/README.md
   role: proof
   note: 2254z拡張キット（高速レーン）。対角連鎖 a=74..77（4ステップ全部 phase1・出版独立述語 WITNESS-OK 4/4・入れ子73→77 4/4・幅の階梯 38→39→41（+2ジャンプ回帰）・ボックス面 cap(38,74)≥81・cap(39,74)≥82・cap(39,76)≥83・cap(41,76)≥84）
+- path: research/experiments/2d-diagonal-chain-ext-2312z-20261212/README.md
+  role: proof
+  note: 2312z拡張キット（高速レーン）。対角連鎖 a=78 新規延長（phase1 (+1点)・WITNESS-OK・入れ子77→78・幅の階梯 41→42・cap(42,76)≥85）+ クロスレーン決定性 a=74..77（2254z出版証人との sha256/JSON 一致の機械記録）
 - path: research/experiments/2d-window-tables-secondsystem-xcheck-2130z-20261212/README.md
   role: verification
   note: 2130z。窓表 sw64..sw69 第三者完全再計算（13,475エントリ 0ミスマッチ・sw67/sw68は初の第三者全件再計算）+ 第二系統（Python完全整数）完走 sw64 334/334・sw67 312/312・sw68 3/3・sw69 3/3 WITNESS-OK
@@ -558,7 +561,12 @@ S₆₅/S₆₆ のスライディングウィンドウ制限（sw65_table 2145�
    cap(39,76) ≥ 83・cap(41,76) ≥ 84・入れ子機械検証は a=28..77 の
    50ステップに拡大・キット `2d-diagonal-chain-ext-2254z-20261212`・
    上記セクション）。
-   次は a=78..（seed は出版 a=77 証人 kit/output/extdiag_77x77_84.json・
+   a=78 完了（2312z高速レーン・キット 2d-diagonal-chain-ext-2312z-20261212）。
+   追加点 (41,36) は phase1 (+1)・内部行新列 x=41 の初出で**幅の階梯 41→42**。
+   タイトボックス 42×76・対角線列最大 T=85・入れ子 witness(77) ⊂ witness(78)。
+   cap(42,76) ≥ 85（baseline cap(41,76) ≥ 84 + 1・w=42 バンド初出）。
+   **cap(a,a) ≥ a+7 は a=8..78 の71連続値**。
+   次は a=79..（seed は出版 a=78 証人 kit/output/extdiag_78x78_85.json・
    回収手順はキット README・chainext_progress.txt に記録）。
    各ステップ ~2-5分。S が成長する限り全窓制限値が単調に更新される。
 2. **無限成長集合の紙構成**（∀a≥8 の全称証明）: 追加点則の特定。
