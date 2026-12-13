@@ -224,3 +224,17 @@ j=2,3 は上限どおり（μ₃ は深さ2=j−1 が必要なレジッドが実
 11×11空盤はUNKNOWN・verdicts不消費・check.py/build.py未実行・
 パソコン到達不可。μ₇値はd≤20の完全計算・shallow階層はj=4..7の有限
 機械検証（全称は予想）・構造観察は経験的記述。
+
+---
+
+# 第5成果（同セッション続報）: j=8 shallow 検証 + μ₈ 完全決定（K2263 amend）
+
+- 第8Distinct値が深さ6と深さ7で完全一致（d=2..15・238レジッド・
+  shallow-fails=0・自己検証fails=0）。**shallow階層は j=4..8 で機械検証済み**
+  （j=4: d≤100・j=5,6: d≤30・j=7: d≤20・j=8: d≤15）。
+- μ₈ 完全決定（d=2..15・238レジッド・深さ7 capつきBFS+自己検証・閉形式なし）。
+  構造観察: m=0: 12d (d≥6)・m=1: 8d+4 (d≥6)・m=2: 8d−4 (d≥6)・他はmu8_table.tsv参照。
+- 出版: K2263 amend（j=8 alias追記）+ キットv2（mu8_scan.py・mu8_scan.log・
+  mu8_data.json・mu8_table.tsv追加・MANIFEST v2・README追記）+ 本ログ節。
+- エピステミック状態は前節と同一（11×11空盤UNKNOWN・verdicts不消費・
+  check.py/build.py未実行・パソコン到達不可・μ₈値はd≤15の完全計算）。

@@ -64,3 +64,13 @@ python3 scripts/mu7_xcheck_parallel.py     # 0845z実装との交叉 d=2..12
 ```
 
 依存: Python 3 標準ライブラリのみ。scripts/ 内で完結。
+
+## 追記（v2・同セッション）: j=8 の shallow 検証 + μ₈ 完全決定
+
+- **j=8**: 第8Distinct値が深さ6と深さ7で完全一致（d=2..15・238レジッド・
+  shallow-fails=0・自己検証fails=0）。shallow階層は j=4..8 で機械検証済み。
+- **μ₈ 完全決定**（d=2..15・238レジッド・深さ7 capつきBFS+自己検証・
+  閉形式なし）: 構造観察: m=0: 12d+... (d=15: 180=12d) / m=1: 8d+4 /
+  m=2: 8d−4 (d≥6) / m=3: 4d+18? (要精査) — 詳細は mu8_table.tsv。
+- ファイル追加: scripts/mu8_scan.py, output/mu8_scan.log, mu8_data.json,
+  mu8_table.tsv。MANIFEST-sha256 は v2 として更新。
