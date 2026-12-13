@@ -97,3 +97,14 @@ python3 verify_witness.py 9 9 17 --file ../output/cp6_9x9_17.json
   environment; customary disclosure). No generated files touched.
 - Engines ablib.js / twod_capacity3.js / verify_witness.py are byte-exact
   published pins (see MANIFEST-sha256); colprof6.js is new in this kit.
+
+## Addendum (0105z, same session): published-pin colprof5 reproduction
+
+The (9,9)@17 SAT result was re-derived with the PUBLISHED pinned engine
+colprof5 (byte-exact kit 2d-a8-row-1415z-20261212 pin, sha256 894cb0ff...)
+independently of colprof6: `output/cp5_9x9_17_recheck.json` —
+SAT, nodes=431, sumPruned=34799, checks=4912521, witnessVerified=true,
+witness array IDENTICAL to the colprof6 run. The cap(9,9) >= 17 claim
+therefore does not depend on the new engine: two engines (colprof5 pin,
+colprof6) + two predicate families (ablib Ptolemy/rational in-engine,
+determinant verify_witness.py) all agree.

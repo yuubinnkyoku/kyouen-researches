@@ -50,6 +50,12 @@ relations:
 
 - 431 nodes・96 ms・witnessVerified=true（engine内verify3d・C(17,4)全組）。
 - 出版pin verify_witness.py（行列式族）で WITNESS-OK。
+- **出版pin colprof5単体での再現（0105zアドエンダム）**: colprof5
+  （1415zキットpin・sha256 894cb0ff...）で (9,9)@17 を再実行し
+  SAT nodes=431・sumPruned=34799・checks=4912521・証人配列がcolprof6実行と
+  完全一致（キット `output/cp5_9x9_17_recheck.json`）。cap(9,9) ≥ 17 は
+  新エンジンに依存しない: 2エンジン（colprof5 pin・colprof6）×
+  2述語族（Ptolemy/有理・行列式）がすべて一致。
 - 帰属する数学的主張（cap(9,9) ≥ 17・対角線列 a=1..9 の更新・a+7タイト性
   のa=9での不成立）は K2201 の該当セクションに記載。
 
