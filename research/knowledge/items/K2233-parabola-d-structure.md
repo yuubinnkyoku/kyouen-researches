@@ -35,6 +35,9 @@ artifacts:
 - path: research/experiments/parabola-d-structure-0410z-20261213/output/
   role: data
   note: "identities.log（ALL PASS）・qr_theorem.log（18盤 PASS・QR-pass リスト）・MANIFEST-sha256"
+- path: research/experiments/parabola-b1-bigint-d-structure-thirdparty-xcheck-0434z-20261213/
+  role: verifier
+  note: "0434z 第三者検証キット（出版キットコード不使用・45 check PASS・Theorem A/B/C と QR kill 力の独立再現・検証側バグ2件の開示含む）"
 scope: "放物線零和盤 board(n)=[−n,n] の budget-1 モーメント法（K2226/K2231）に現れる整数 D=k²−5k+8・A=[k(k−3)/2]²−(k−2)・N=2n(n+1)(2n+1)/3 の数論的構造の全称定理（全 k≥4）。Theorem C は生存盤への必要条件"
 evidence: "Theorem A: 4D=(2k−5)²+7 は恒等式で D=N((2k−5+√−7)/2)。p|D・p≠2,7 なら (2k−5)²≡−7 (mod p) なので (−7|p)=1。x=2k−5=7m なら 4D=7(7m²+1)・7m²+1≡1 (mod 7) なので v₇(D)=1・7|D⟺k≡6 (mod 7)。Theorem B: k²≡5k−8 (mod D) のもとで k³≡17k−40・k⁴≡45k−136 なので (k²−3k)²=k⁴−6k³+9k² ≡ (45k−136)−6(17k−40)+9(5k−8) = −12k+32 (mod D)。4A=(k²−3k)²−4(k−2) ≡ −12k+32−4k+8 = −16k+40 = −8(2k−5) (mod D)（I3 で k=4..299,999 を機械検証）。系: p|gcd(2A,D) 奇素数なら p|(2k−5)（Theorem B）かつ p|4D−(2k−5)²=7 なので p=7。Theorem C: 生存 ⟺ ∃S: D|N+2AS²。p|D・p∤N・p∤2A なら mod p で 2AS²≡−N は可解でなければならず、Theorem B より 2A≡−4(2k−5) (mod p) なので (−N·2A|p)=(N(2k−5)|p)=1 が必要。p|2A は p=7（Theorem B）か p=2 のみで、p=7 は v₇(D)=1（Theorem A）より S について線形条件になり Legendre 条件を生まない。機械検証: I3/I4（ALL PASS）・18生存盤の Theorem C 全 PASS（偽陰性なしの健全性確認）・QR 単独では k≤10⁴ で 7498盤中 5106盤をkill（68%）・QR-pass 2392盤中の実際のkill 2380盤より QR は強いが独立でない第一段フィルタ"
 solution:
@@ -46,7 +49,7 @@ solution:
   conditions: 標準の飽和・安全定義（K2200 と同一）・K2226/K2231 のモーメント補題の前提
   verification: [paper-proof, machine-check]
   certificate: 記号証明（mod p / mod D の多項式合同）+ I3/I4 の有限交叉確認 + 18生存盤での Theorem C 全 PASS
-  independent_check: "I3 は k=4..299,999・I4 は k=4..19,999（D~4×10¹⁰ まで試除）の独立機械検証。qr_theorem.py は18生存盤（K2231 出版リスト・ハードコード非依存で再導出）で PASS を確認。QR-pass リストの既知生存12盤包含も機械確認"
+  independent_check: "I3 は k=4..299,999・I4 は k=4..19,999（D~4×10¹⁰ まで試除）の独立機械検証。qr_theorem.py は18生存盤（K2231 出版リスト・ハードコード非依存で再導出）で PASS を確認。QR-pass リストの既知生存12盤包含も機械確認。0434z 第三者検証（research/experiments/parabola-b1-bigint-d-structure-thirdparty-xcheck-0434z-20261213/・出版キットコード不使用）で Theorem B を k=4..299,999・Theorem A 帰結を k=4..2,000・QR 単独 kill 5106/QR-pass 2392（k≤10⁴）・生存12盤の QR-pass 包含を独立実装で再現（Part1 21 + Part2 16 check PASS・検証側バグ2件はキット README に開示）"
   note: "Theorem C は必要条件のみ（PASS しても生存しない・QR-pass は存在主張ではない）。QR 条件は掃引の前段フィルタとして実装価値があるが、本項の主寄与は構造の全称定理化。K番号は仮番号（統合時に再採番されうる）。11×11 空盤には影響しない"
 ---
 
@@ -93,3 +96,12 @@ D の奇素因数 p ≠ 7 はすべて (−7|p) = 1。7 | D ⟺ k ≡ 6 (mod 7)�
   有限検証を全称主張の根拠にはしていない。
 - Theorem C は必要条件。QR-pass は存在主張ではない。
 - 11×11 空盤には影響しない。K番号は仮番号。
+
+## 5. 第三者検証（0434z・2026-12-13）
+
+0434z 長期レーンが出版キットコード不使用の独立実装で再現
+（`research/experiments/parabola-b1-bigint-d-structure-thirdparty-xcheck-0434z-20261213/`・45 check PASS）:
+Theorem B を k=4..299,999・Theorem A 帰結を k=4..2,000・
+QR 単独 kill 5106/2392（k≤10⁴）・生存12盤の QR-pass 包含。
+検証側バグ2件（Tonelli-Shanks 更新漏れ・pin-rule parity 見落としに
+よる k=232 偽アラーム）はキット README に開示済み。

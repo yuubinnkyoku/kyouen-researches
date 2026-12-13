@@ -40,6 +40,9 @@ artifacts:
 - path: research/experiments/parabola-b1-bigint-1e8-0410z-20261213/output/
   role: data
   note: "cal.log（較正窓・生存18盤一致）・new.log（新窓・3,820,300 kill・生存0）・chain_assembly_1e8.log（fails=0・アンカー表60行）・survivor_115965452.log・w1e9_progress_snapshot.log（(10⁸,10⁹] の in-progress スナップショット）・MANIFEST-sha256"
+- path: research/experiments/parabola-b1-bigint-d-structure-thirdparty-xcheck-0434z-20261213/
+  role: verifier
+  note: "0434z 第三者検証キット（出版キットコード不使用・45 check PASS・両窓の独立全再現・survivor 115,965,452 の2系統再現・pin-rule parity 機械確認）"
 scope: "放物線零和盤 board(n)=[−n,n] の budget-1 境界盤（k≢1 mod 4・n_b(k)=(C(k,3)+k−2)/2）における飽和 k 点集合の不可能性（K2226/K2227 紙証明補題 + 合同式求解・有限完全列挙・無条件）+ 4≤k≤10⁸ の境界盤閉鎖と先験的連鎖 s=13..100,000,001 の組み立て + (10⁸,10⁹] 窓の途中観測（survivor 発見・in-progress）"
 evidence: "掃引: b1sweep.py（独立 Python・ネイティブ多倍長・K2231 の JS 実装とコード無共有）で較正窓 (4,10⁷] の 7,499,980 盤を走査し kill 7,499,980・生存は出版の18盤（k=4,8,11,12,16,19,28,56,143,1362,2679,7887,22576,25723,25884,34095,2837612,4616155）と S 候補・Σt² 全桁で完全一致。新窓 (94,906,268,10⁸] の 3,820,300 盤（KMAX 再kill 1 含む）をすべて kill・生存 0。よって b1 境界盤は 4≤k≤10⁸ で k=4（実在6件の正の対照）を除き完全閉鎖（3系統: 出版 JS・0330z 一般根-篩い・本 BigInt Python）。連鎖: chain_assembly_1e8.py が kill 台帳（K2223 紙証明/K2226/K2230/K2231 hybrid/K2234 b2 60 kill/本掃引）から ledger 完全性・n_b 単調性・τ(k)=n_b(k)−[b2killed] の k=5..1000 単調性・s=13..100,000,001 無段差を機械検証（fails=0 ALL PASS）。最終アンカー n≥83,333,330,833,333,399,999,999 ⟹ s≥100,000,001（n_b(10⁸)=83,333,330,833,333,399,999,999・旧アンカー n_b(94,906,268)=71,236,640,181,327,615,922,291 から更新）。sub-boundary アンカー60行のうち57行 NEW・3行 CONFIRM（(9,45)(13,148)(29,1840) は residue 系統の既知killで K2234 が独立確認・k=237 の行抜けは修正済み）。(10⁸,10⁹] 窓: 掃引実行中（in-progress・w1e9_progress_snapshot.log は k=4.1×10⁸ 時点のスナップショット）に k=115,965,452・n_b=129,958,478,442,598,773,954,675 で19番目の moment-survivor を発見。D=13,447,985,477,737,052=2²×11×7001×43,656,053,933 は奇素因数3個で18生存盤の「≤2分裂素数」パターンを破る最初の生存盤。Theorem C（K2233）の QR 条件は3素因数すべて PASS・S 候補は ±10,614,118 の2本（Smax=57,982,726）・Q=2.18×10⁵³。hybrid kill は open（D~1.3×10¹⁶ で BigInt 必要・中間 survivor は最終アンカーに影響しない）"
 solution:
@@ -51,7 +54,7 @@ solution:
   conditions: 標準の飽和・安全定義（K2200 と同一）・budget-1（外点数 = C(k,3)−1）
   verification: [paper-proof, machine-check, independent-implementation]
   certificate: K2226/K2227 の紙証明補題 + 独立 BigInt 実装（出版 JS・0330z 系統と合わせ3系統）+ 連鎖組み立て機械検証（fails=0）
-  independent_check: "較正窓 (4,10⁷] で出版18生存盤と S 候補・Σt² 全桁一致（K2231 の JS 実装・0330z 一般根-篩い実装に続き3系統目の一致）。連鎖は chain_assembly_1e8.py が独立に機械検証（K2231 の chain_assembly_large・0330z の chain_assembly_1e7 の後継・k≤10⁷ 部分は先行2系統と一致する台帳から出発）。survivor 115,965,452 の S 候補は全走査（1.16×10⁸）でなく合同式直接求解で導出した点は理論的に同値（D/4 > Smax で根類は区間内に高々少数）"
+  independent_check: "較正窓 (4,10⁷] で出版18生存盤と S 候補・Σt² 全桁一致（K2231 の JS 実装・0330z 一般根-篩い実装に続き3系統目の一致）。連鎖は chain_assembly_1e8.py が独立に機械検証（K2231 の chain_assembly_large・0330z の chain_assembly_1e7 の後継・k≤10⁷ 部分は先行2系統と一致する台帳から出発）。survivor 115,965,452 の S 候補は全走査（1.16×10⁸）でなく合同式直接求解で導出した点は理論的に同値（D/4 > Smax で根類は区間内に高々少数）。0434z 第三者検証（research/experiments/parabola-b1-bigint-d-structure-thirdparty-xcheck-0434z-20261213/・出版キットコード不使用の独立 j-scan 実装）: 較正窓 (4,10⁷] 全走査で18 SURVIVE 行（S 候補・Σt² 全桁）・100 progress 行・FINAL（kill 7,499,980・生存18）完全一致・新窓 [94906268,10⁸] 全走査で51 progress 行・FINAL（kill 3,820,300・生存0）完全一致（第4系統）・survivor 115,965,452 の S=±10,614,118・Q 全桁は CRT 根列挙と j-scan の2系統で一致・出版 cands 全てが pin-rule parity Q≡S (mod 2) を満たすことを機械確認（k=232 は parity で正しく kill される実例）"
   note: "(10⁸,10⁹] 窓は in-progress（完了主張しない・survivor リストは暫定）。survivor 115,965,452 は moment 必要条件の生存で存在主張ではなく未kill（hybrid open）。b2 (1001,10⁴] 拡張も実行中・未完。11×11 空盤の勝敗には影響しない（放物線盤の計数下界）。K番号は仮番号"
 ---
 
@@ -95,3 +98,13 @@ s ≥ 990 at n ≥ 80,369,600。
 - (10⁸,10⁹] 窓は in-progress・survivor リストは暫定。
   115,965,452 は必要条件の生存で存在主張ではない・未kill。
 - 11×11 空盤は UNKNOWN のまま。K番号は仮番号。
+
+## 5. 第三者検証（0434z・2026-12-13）
+
+0434z 長期レーンが独立 j-scan 実装（出版キットコード不使用）で両窓を
+全走査し完全再現（`research/experiments/parabola-b1-bigint-d-structure-thirdparty-xcheck-0434z-20261213/`）:
+較正窓は18 SURVIVE 行（S 候補・Σt² 全桁）・100 progress 行・FINAL、
+新窓は51 progress 行・FINAL（kill 3,820,300・生存0）。
+survivor 115,965,452 は CRT 根列挙と j-scan の2系統で S=±10,614,118・
+Q 全53桁一致。pin-rule parity（Q≡S mod 2）の機械確認も含む
+（k=232 の合同式解 S=40 は parity 不成立で正しく kill）。
