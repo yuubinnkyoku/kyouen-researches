@@ -1,0 +1,33 @@
+# control (corrected args from published q2kill_4616155.log): q2exact.py k=4616155
+# q2exact: k=4616155 n=8197088439093158419 S=772406 B=[8197088439093158419, 8197088439093158420] Smod=0 sqMod=0 su=0
+RESULT: k=4616155 q=2 exact-accounting feasible distributions = 0 -> KILLED at q=2
+
+# MAIN KILL: q3crt.py k=115965452 (S=+10614118)
+# mod-3 pinned (c1,c2)=(0,2) su=2 (moment classes only)
+# p=101: 0 solutions mod p
+# p=103: 0 solutions mod p
+# p=107: 0 solutions mod p
+# p=109: 3 solutions mod p
+# p=113: 1 solutions mod p
+# CRT modulus M=41130934071 combos=0
+RESULT: k=115965452 q=3 exact-accounting feasible distributions = 0 -> KILLED at q=3
+
+# MAIN KILL: q3crt2.py k=115965452 (S=+10614118)
+# q3crt2: k=115965452 n=129958478442598773954675 S=10614118 su=2 pinned (c1,c2)=(0,2) mod 3
+# p=7: 0 (E0,E1) solutions mod p
+RESULT: k=115965452: KILLED at q=3 (E0,E1 system empty mod 7)
+
+# MAIN KILL sign-check: q3crt.py k=115965452 (S=-10614118)
+# mod-3 pinned (c1,c2)=(2,0) su=1 (moment classes only)
+# p=101: 0 solutions mod p
+# p=103: 0 solutions mod p
+# p=107: 0 solutions mod p
+# p=109: 3 solutions mod p
+# p=113: 1 solutions mod p
+# CRT modulus M=41130934071 combos=0
+RESULT: k=115965452 q=3 exact-accounting feasible distributions = 0 -> KILLED at q=3
+
+# MAIN KILL sign-check: q3crt2.py k=115965452 (S=-10614118)
+# q3crt2: k=115965452 n=129958478442598773954675 S=-10614118 su=1 pinned (c1,c2)=(2,0) mod 3
+# p=7: 0 (E0,E1) solutions mod p
+RESULT: k=115965452: KILLED at q=3 (E0,E1 system empty mod 7)

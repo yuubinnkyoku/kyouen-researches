@@ -62,6 +62,12 @@ artifacts:
 - path: research/experiments/parabola-b1ext-1e9-0400z-20261213/output/
   role: data
   note: "JS 掃引サマリ・生存レコード・Python chunk 台帳（91行+DONE）・生存レコード（全フィールド一致）・ledger_check ALL PASS・境界窓比較ログ・3新領域窓比較ログ・q=2/q=3 kill ログ・回帰ログ・連鎖組み立てログ・MANIFEST-sha256"
+- path: research/experiments/parabola-b1ext-1e9-0400z-thirdparty-xcheck-0350z-20261213/README.md
+  role: verifier
+  note: "第三者交叉確認キット（0350z・別セッション）: 別系統掃引（出版ピン b1sweep.py + 自作 JS ミラー b1big_scan.mjs）・q=3 kill 独立2実装（出版ピン q3crt.py/q3crt2.py・S 両符号）・独立連鎖検証 chain_assembly fails=0（§6）"
+- path: research/experiments/parabola-b1ext-1e9-0400z-thirdparty-xcheck-0350z-20261213/output/
+  role: data
+  note: "9チャンク掃引ログ（SURVIVE 1行・FINAL行）・kill/q2/制御盤ログ・回帰・窓比較・独立 chain_assembly ログ・MANIFEST-sha256"
 scope: "放物線零和盤 board(n)=[−n,n] の budget-1 境界盤（k≢1 mod 4・n_b(k)=(C(k,3)+k−2)/2）における飽和 k 点集合の不可能性（K2226/K2227 紙証明補題 + BigInt/ネイティブ多倍長による合同式求解・有限完全列挙・無条件）+ 94,906,269≤k≤10⁹ の境界盤閉鎖（生存1盤の hybrid kill を含む）と先験的連鎖 s=13..10⁹+1 の組み立て"
 evidence: "掃引: 678,820,299 budget-1 盤（94,906,269≤k≤10⁹）を JS BigInt 版（b1fast_scan_bigint.mjs・1069.4秒）と出版 Python pin（b1fast_scan.py・0315z キット・未改変・91 chunk 走査・ledger_check ALL PASS）で走査し、生存は k=115,965,452 のみ。K2235 が (10⁸,10⁹] 窓の in-progress 観測で発見した19番目の survivor と n・S 候補が一致し、本項は D・Smax・g・D′・c・Σt² も含む全フィールドを3系統目の実装で確認（D=13,447,985,477,737,052・Smax=57,982,726・g=4・D′=3,361,996,369,434,263・c=112,659,500,917,924・S=±10,614,118・Σt²=217618272811422009401577228183261292196169365559805574）。JS kill 理由: no_inrange_root 581,845,969・g_not_div_N 96,974,329。hybrid kill（K2235 で open だった課題）: q=2 は平衡分布 c=[57,982,726,57,982,726] が唯一の可行分布で生存（k=56・22576・25884・2837612 と同型）、q=3 を 2実装（hybrid_q3_big.mjs・q3_check.py）で実行し可行分布 0 → KILL。検証: 高速 skip と出版 C3 判定の等価を k=4..10⁷ で機械検証（不一致 0）・mode=all で出版 Number 版と k=4..10⁴（7,498 盤）および境界窓 k=94,000,000..94,906,268（679,702 盤・kill 理由ヒストグラム一致）で verdict 完全一致・新領域3窓（94,906,269..94,906,400・5·10⁸近傍・9.9·10⁸近傍・計 281 盤）で JS BigInt と Python pin の verdict 不一致 0。連鎖: kill 台帳から 4≤k≤10⁹ の未 kill 空・n_b 全範囲単調増加・s=13..10⁹+1 無段差を chain_assembly_1e9.py が機械検証（失敗 0）"
 solution:
@@ -73,8 +79,8 @@ solution:
   conditions: 標準の飽和・安全定義（K2200 と同一）・budget-1（外点数 = C(k,3)−1）
   verification: [paper-proof, machine-check, independent-implementation]
   certificate: K2226/K2227 の紙証明補題 + BigInt/ネイティブ多倍長の2実装交叉 + 出版 Number 版との境界窓一致 + K2235 の独立実装との survivor 全フィールド一致（3系統） + q=3 kill 2実装 + 連鎖組み立て機械検証
-  independent_check: "出版 Python pin（0315z キットの b1fast_scan.py・未改変・sha256 を MANIFEST で照合）が全範囲 91 chunk で同一の生存1盤を全フィールド再現（ledger_check.py が kill 総計 678,820,298・chunk 連続性・生存 chunk 一意性を検証・ALL PASS）。K2235 の b1sweep.py（独立 Python 実装）が同一 survivor を発見済みで3系統目。q=3 kill は hybrid_q3_big.mjs（出版の BigInt 移植）と q3_check.py（新規独立実装）の2実装で一致。mode=all 逐次比較は出版 Number 版（k≤94,906,268）と Python pin（新領域3窓）の双方と実施"
-  note: "(10⁸,10⁹] 窓の survivor 発見の優先は K2235（04:50Z 出版・in-progress 観測）。本項は独立発見+全窓完走+open だった hybrid kill の実行が独自価値。k>10⁹ は未掃引（10⁹ は打ち切り点で精度上限ではない）。出版 modpigeon_b1.mjs の Number 精度エラータ（0330z・K2227 §8）は本項の実装には影響しない（BigInt／ネイティブ多倍長）。バグ2件（hybrid_q2_cubic 中間セグメントの単調性破綻→18盤クロスチェックで発見修正・出版 hybrid_q3 の b2 Number 精度超過→BigInt 移植で対処）は実験 README §6 に開示。counting-feasible は存在主張ではない。11×11 空盤の勝敗には影響しない（放物線盤の計数下界）"
+  independent_check: "出版 Python pin（0315z キットの b1fast_scan.py・未改変・sha256 を MANIFEST で照合）が全範囲 91 chunk で同一の生存1盤を全フィールド再現（ledger_check.py が kill 総計 678,820,298・chunk 連続性・生存 chunk 一意性を検証・ALL PASS）。K2235 の b1sweep.py（独立 Python 実装）が同一 survivor を発見済みで3系統目。q=3 kill は hybrid_q3_big.mjs（出版の BigInt 移植）と q3_check.py（新規独立実装）の2実装で一致。mode=all 逐次比較は出版 Number 版（k≤94,906,268）と Python pin（新領域3窓）の双方と実施。第三者交叉確認（0350z・別セッション・2026-12-13）: 出版ピン b1sweep.py（K2235 キット・本項の2実装とは別系統）で全窓を独立掃引し kill 678,820,298・生存 k=115,965,452 のみが再現（全フィールド一致）・q=3 kill に独立2実装（出版ピン q3crt.py・q3crt2.py・CRT 根列挙系・S 両符号）を追加・連鎖組み立ても独立実装で fails=0（§6）"
+  note: "(10⁸,10⁹] 窓の survivor 発見の優先は K2235（04:50Z 出版・in-progress 観測）。本項は独立発見+全窓完走+open だった hybrid kill の実行が独自価値。k>10⁹ は未掃引（10⁹ は打ち切り点で精度上限ではない）。出版 modpigeon_b1.mjs の Number 精度エラータ（0330z・K2227 §8）は本項の実装には影響しない（BigInt／ネイティブ多倍長）。バグ2件（hybrid_q2_cubic 中間セグメントの単調性破綻→18盤クロスチェックで発見修正・出版 hybrid_q3 の b2 Number 精度超過→BigInt 移植で対処）は実験 README §6 に開示。counting-feasible は存在主張ではない。11×11 空盤の勝敗には影響しない（放物線盤の計数下界）。0350z レーン（別セッション）による第三者交叉確認済み（§6・全数値一致）"
 ---
 
 # K2236: (10⁸,10⁹] 窓の完走と survivor 115,965,452 の hybrid kill
@@ -164,3 +170,36 @@ sub-boundary アンカー）とは別の（粗い）アンカー族で矛盾し�
   （統合時に再掃番されうる）。
 - バグ2件（q2 三次ソルバの中間セグメント・出版 q3 の Number 精度超過）
   は発見・修正・回帰確認済み（実験 README §6 に開示）。
+
+## 6. 第三者交叉確認（0350z・2026-12-13）
+
+0350z 長期レーン（別セッション）が本項の出版（05:20:04Z）と並走して
+同一窓 (10⁸,10⁹] を独立に掃引した（掃引開始 05:07:19Z・本項の出版を
+事前に認識せず）。全数値が本項と一致する:
+
+- **掃引（別系統）**: 出版ピン b1sweep.py（K2235 キット・本項の JS BigInt
+  版・出版ピン b1fast_scan.py とは別コード）で9チャンク走査。
+  走査 678,820,299 盤・kill 678,820,298・SURVIVE は k=115,965,452 の
+  1行のみ（n・S 候補・Smax・Σt² 全桁一致）。chunk1 の k=1e8 進捗行
+  kills=3,820,299 は K2235 出版 3,820,300 − KMAX 再kill 1 と一致。
+  この系統で (10⁸,10⁹] 全窓を完走したのは本交叉が初めて
+  （K2235 の同系統実行は k=4.1×10⁸ 時点のスナップショット）。
+- **JS ミラー**: 自作 b1big_scan.mjs（本項の b1fast_scan_bigint.mjs と
+  コード無共有）が回帰 k=4..10⁶（生存16盤 = K2231 出版集合）と
+  3窓（各10⁴行）で出版 Python と byte-identical。
+- **q=2**: 独立2実装（出版ピン q2exact.py・q2exact.mjs・0330z キット）で
+  平衡分布 (57,982,726, 57,982,726) が唯一の可行分布で生存と確認。
+- **q=3 kill**: 独立2実装（出版ピン q3crt.py・q3crt2.py・0330z キット・
+  CRT 根列挙系）× S=±10,614,118 両符号で可行分布 0 → kill を再確認。
+  本項の2実装と合わせ直接実装4系統（K2237 の resultant 系とは別手法）。
+- **連鎖**: 独立実装 chain_assembly_1e9.py（本項キットの同名スクリプトと
+  は別コード・kill を subprocess 再実行で確認・K2235 窓との交叉を含む）
+  で fails=0・s=13..10⁹+1 無段差・最終アンカー
+  n_b(10⁹)=83,333,333,083,333,333,999,999,999 一致。
+- **開示**: 0350z セッションは 04:59Z のコンテナリセットで初回走査の
+  生ログを喪失しており、本交叉確認の証拠は出版ピン再実行による再構築。
+  制御盤5件（q3crt/q3crt2 × k=22576/2837612・q2exact × k=4616155）は
+  出版 kill ログと行単位で一致。
+
+キット: research/experiments/parabola-b1ext-1e9-0400z-thirdparty-xcheck-0350z-20261213/。
+11×11 空盤は UNKNOWN のまま（本交叉確認は放物線盤の計数下界の確証のみ）。
