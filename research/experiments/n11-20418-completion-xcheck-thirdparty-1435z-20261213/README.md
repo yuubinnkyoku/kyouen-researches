@@ -69,6 +69,29 @@ python3 research/experiments/n11-20418-completion-xcheck-thirdparty-1435z-202612
 # expect: TOTAL: 27/27 PASS
 ```
 
+## Addendum (same session): partner-CSV cross-check, 3/7 pins upgraded to fully in-repo
+
+`scripts/partner_csv_crosscheck.py` re-derives 3 of the 7 pin pairs from
+the in-repo partner lane completion CSVs (themselves dual-assembler
+byte-identity-verified artifacts) instead of the 1100z kit constants:
+
+- r8252=r6952 vs `n11-20423-lane-completion-1000z` CSV: ALL MATCH
+  (key 1155173304437309441:131072, legal 102, LOSS(2) gate @6,857,128,
+  third 2 @8,107,003) -- the 20423 forward anchor is now closed from
+  in-repo data on BOTH sides.
+- r8248=r6894 vs `n11-20417-lane-completion-0815z` CSV: ALL MATCH
+  (LOSS(2) gate @7,381,639, third 2 @8,632,350).
+- r8232=r6832 vs `n11-19299-lane-completion-0758z` CSV: ALL MATCH
+  (LOSS(2) gate @5,752,841, third 2 @6,767,729).
+
+In all three the duplicate keys are identical on both sides, and the only
+field that differs is third_cap (fresh pair at 2x the gate-resolving cap
+per noderatio-v3; result/nodes identical either way). The remaining 4
+pins (r817/r1997/r6715/r907, classes 16901/16686/18683/19749) have no
+in-repo partner CSVs (pre-raw-publication lanes) and stay covered by the
+1100z kit's partner-raws verification record. Transcript:
+`output/partner-csv-crosscheck-1435z.txt` (3/3 ALL MATCH).
+
 ## Epistemic state
 
 Standard 11x11 empty board remains **UNKNOWN**. No verdicts consumed; all 59
