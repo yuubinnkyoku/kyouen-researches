@@ -544,6 +544,68 @@
      "nodes": 2005598649
     }
    }
+  },
+  "n33": {
+   "forbidden": 7810,
+   "n": 33,
+   "points": 67,
+   "s": 10,
+   "s_exact": true,
+   "searches": {
+    "10": {
+     "exhausted": false,
+     "found": true,
+     "nodes": null,
+     "source": "randomized greedy (minmax_parabola.py), verified",
+     "witness_t": [
+      -26,
+      -24,
+      -7,
+      -3,
+      -2,
+      -1,
+      8,
+      13,
+      22,
+      24
+     ]
+    },
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 29894
+    },
+    "4": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 381877
+    },
+    "5": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 3527033
+    },
+    "6": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 23009900
+    },
+    "7": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 102134860
+    },
+    "8": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 304073914
+    },
+    "9": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 621494203
+    }
+   }
   }
  }
 }
