@@ -1,0 +1,8 @@
+# mu2_2k_check.py — μ₂=2m 表チェック + min(Ê)=2k + 型C一般閉形式検証
+# 主張: 2<=k<=d で μ₂(d,k)=2k（値側・単一交換被覆側は全称・multi側はd<=70機械）
+$ python3 mu2_2k_check.py
+table check mu2==2m (2<=m<=d, d=2..70 all registers): violations=0 []
+Ehat min==2k (2<=k<=d): violations=0 []
+typeC closed-form inc=2kt+2j(k-t-j) subset-of-Ehat check d=2..25: ALL PASS
+typeC corner witness inc==2k direct check d=3..25: ALL PASS
+exit=0

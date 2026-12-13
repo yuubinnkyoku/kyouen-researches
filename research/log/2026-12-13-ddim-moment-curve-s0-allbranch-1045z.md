@@ -144,6 +144,35 @@ race merge を含む）。branch/PR なし・main 直接反映。
   残課題更新（中間分支を新 item 1 に）、K2266 amend（title・aliases 2件・
   artifacts 2件）、MANIFEST 再生成。
 
+## 第5成果: μ₂の統一則（K2268）+ F必要性マップ（K2267 amendment 2）
+
+- **環境リセット発生**（ehat_only_check 実行中の「Koyeb remote command」失敗で
+  コンテナ初期化・work dir 消滅）。出版済み成果は無影響。model_check.py と
+  μ表を repo から再取得（mu67_spectrum.tsv (d≤50) + mu_allbranch_d70_ext51_70.tsv
+  (d=51..70) から mu_all_d70.tsv 5037レジッドを再構築）して冪等再実行。
+- **F必要性マップ（ehat_only_check.py・d=2..70 全5037レジッド）**:
+  Ê のみの 6最小と正確な μ 表を比較。F 必需は 409 レジッドのみ:
+  m=1: 138/138（欠値は常に 8d−2, 8d+2）、m=2: 135/137（4d+8・例外 (5,2)/(5,8)）、
+  m=3: 133/135（4d+6, 4d+10・例外 (4,3)/(4,5)）、m=4: 3/133 のみ
+  （(4,4) sporadic 28・(8,4)/(8,12) F_m4 40）。
+  **m=0 と m≥5 の全レジッドは純単一交換**（6最小が全て Ê 値・不一致 0）。
+  → **multi-exchange 被覆問題は m=1,2,3 分支+m=4 の3レジッドに狭窄**。
+- **μ₂の統一則（K2268・proposition/proved）**:
+  μ₂(d,k) = 4d (m=0) / 4d−2 (m=1) / **2m (m≥2)**。
+  2≤k≤d で (i) 値側: 型C角交換（remove {−d, k−d−1}, add {h, −d−1}）が
+  inc=2k を単一 witness で全称供給、(ii) 単一交換被覆側: 型A/B/C 全列挙で
+  2k 未満は存在しない（全称）、(iii) multi側: 表で μ₂==2m が全レジッド
+  violations=0（d≤70）。**型C一般閉形式 inc=2kt+2j(k−t−j)**（角値 2kt・
+  d-自由・K2266 の k²+t²−a²−a'² 還元の直接展開）が小分支の定数値
+  （4, 6, 12, 2d, 4d）と中間分支の d-自由族 2(j+1)(k−j) を統一。
+  機械検証 mu2_2k_check.py: μ₂==2m violations=0・min(Ê)==2k violations=0・
+  閉形式⊆Ê (d=2..25) ALL PASS・角witness直接検証 ALL PASS。
+- 出版: scripts/ehat_only_check.py + mu2_2k_check.py + 両ログをキットに追加、
+  README に μ₂統一則とF必要性マップの節+エピステミック表2行+残課題更新、
+  K2268 新規作成（K2268はsearch_codeで空き確認）、K2267 amendment 2
+  （title・alias bullet・promotion gap (b) NARROWED/(c) RESOLVED・artifacts 2件）、
+  MANIFEST 更新（19→23エントリ）。
+
 ## 失敗・教訓
 
 - get_file_contents の戻りは result.content 内 type:"resource" 要素の
@@ -161,12 +190,10 @@ race merge を含む）。branch/PR なし・main 直接反映。
 
 ## 次回候補（優先順）
 
-1. **中間分支（4≤m≤d−1）の安定形の全称化**: m=1,2,3, kd は系T-m1〜kd で
-   全称化済み（第3・4成果）。T3 が全レジッド Ê∪F exact なので、F 非発火の
-   中間分支（m=5,7,8,...）は単一交換のみで 6 最小が賄われている可能性が高い
-   （Ê のみで表と再現するか要確認）。一般 k の型B閉形式
-   inc=t(4d−2k)+2c(2d−k−t−c) と kd の型B/C 値一致（h=0 対称）の一般化で
-   全称化できる見込み。
+1. **中間分支（5≤m≤d−1）の μ₃..μ₇ の全称決定**: F必要性マップで中間分支が
+   純単一交換と機械確定済み（第5成果）。μ₂=2m は全称化済み（K2268）。
+   型C d-自由族 2(j+1)(k−j)・型B t(4d−2k)+2c(2d−k−t−c)・型Aスライスの
+   min の (m,d) 平面場合分けで全称決定できる見込み。
 2. **μ₈+ への拡張**: depth 8 の表と K2263 (j=8) データとの接続・
    F 族の μ₈ 版（multi-exchange が増えるか）。
 3. **被覆の全称化（d > 70）**: multi-exchange の体系的一般下界

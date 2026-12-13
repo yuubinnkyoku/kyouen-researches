@@ -220,6 +220,57 @@ d ≥ 9 で単一交換のみで全称決定**。
 （他の multi-exchange が第 6 最小値未満を作らないこと）のみで、
 これは T3 により d ≤ 70 で機械検証済み。
 
+## μ₂ の統一則と F 必要性マップ（K2268・K2267 amendment 2）
+
+**μ₂ の統一則**（値側・単一交換被覆側は全称・multi-exchange 側は d ≤ 70 機械）。
+全レジッド（m = min(k, 2d−k)）で:
+
+| 分支 | μ₂ | witness |
+|---|---|---|
+| m = 0 | 4d | 型A (a,b,p)=(1,0,1)（系T-k0）|
+| m = 1 | 4d−2 | 型B t=1 角（系T-m1）|
+| m ≥ 2 | **2m** | 型C 角交換（下記）|
+
+2 ≤ k ≤ d の場合の証明（`scripts/mu2_2k_check.py`・`output/mu2_2k_check.log`）:
+
+- **値側（全称）**: 型C角交換（t=1, j=0）は {−d, k−d−1} を除き
+  {h, −d−1} を加える。和保存（k−2d−1）・両除点は占有
+  （−d ≠ h、k−d−1 = h−1 ≠ h）・両加点は非占有（hole と窓外）。
+  inc = h²+(d+1)²−d²−(k−d−1)² = **2k**。単一 witness で全 d ≥ 2 で有効。
+- **単一交換被覆側（全称）**: 2k 未満の単一交換値は存在しない。
+  型Cは inc = 2kt+2j(k−t−j) ≥ 2k（有効域 2j ≤ k−t−1 で j 項非負）、
+  型Bは t(4d−2k)+2c(2d−k−t−c) ≥ 4d−2k ≥ 2k（k ≤ d）、
+  型Aは ≥ 4d+2 > 2k（p=1 は (a,b)=(0,0)、p ≥ 2 は ≥ 8d−4）。
+- **multi-exchange 側（d ≤ 70 機械）**: 正確な表で μ₂ == 2m が
+  2 ≤ m ≤ d の全レジッドで violations=0。
+- **型C一般閉形式（全称）**: K2266 の d-自由還元
+  （inc = k²+t²−a²−a'²・a+a' = k−t）を a = j で展開すると
+  ```
+  inc(t,j) = 2kt + 2j(k−t−j)      (1 ≤ t ≤ k−1, 2j ≤ k−t−1)
+  ```
+  角値 2kt は **d に依存しない**。小分支の定数 μ 値
+  （m=2→4・m=3→6,12・kd→2d,4d）と中間分支の d-自由型C角族
+  2(j+1)(k−j) = 2k, 4k−4, 6k−12, 8k−24, ... を統一する。
+  機械検証: 閉形式値 ⊆ Ê（d=2..25・ALL PASS）・
+  角 witness inc==2k の直接数値検証（d=3..25・ALL PASS）。
+
+**F 必要性マップ**（`scripts/ehat_only_check.py`・`output/ehat_only_check.log`・
+d=2..70 全 5037 レジッド）。Ê のみの 6 最小と正確な μ 表を比較すると、
+F が必要なのは 409 レジッドのみ:
+
+- **m = 0 と m ≥ 5 の全レジッドは純単一交換**（不一致 0）:
+  正確な 6 最小がすべて単一交換値。いかなる multi-exchange も
+  第 6 最小に入らない（d = 2..70 の全レジッドで機械確定）。
+- **m=1: 138/138**（欠値は常に 8d−2, 8d+2 = F_U1/F_U2）、
+  **m=2: 135/137**（4d+8 = F_V1・例外 (5,2)/(5,8)）、
+  **m=3: 133/135**（4d+6, 4d+10 = F_V2/F_V3・例外 (4,3)/(4,5)）、
+  **m=4: 3/133** のみ（(4,4) sporadic 28・(8,4)/(8,12) F_m4 40）。
+
+**結論**: multi-exchange 被覆問題（最後の非全称部分）は m=1,2,3 分支と
+m=4 の 3 レジッドに狭窄された。m ≥ 5 と m = 0 では 6 最小が全て
+単一交換値であることが d ≤ 70 で機械確定（中間分支の全称化は次課題:
+一般 k の型B/C スライス解析・μ₂ 統一則がその第一歩）。
+
 ## 新規 multi-exchange 族（明示的 window-minus-holes 構成）
 
 各族は window 区間から holes を除いた 2d 相異整数集合 X（と鏡映 −X）で、
@@ -288,6 +339,8 @@ K2267 の昇格課題 (a)（F 構成の値側の全称化）は解決した。
 | 系T-k0（6値集合・値側・被覆・単一交換側） | 上の証明 | **全称（d ≥ 5）** |
 | 系T-m1・系T-m2（m=1,2 分支の6値集合・値側・被覆・単一交換側。μ₂(m=2)=4 は全 d≥2） | 上の証明 + corollary_m12_check.py 交叉 | **全称（d ≥ 6）** |
 | 系T-m3・系T-kd（m=3・kd 分支の6値集合・kd はF族不要。μ₂(m=3)=6, μ₃(m=3)=12 は全 d≥3・μ₂(kd)=2d は全 d≥2） | 上の証明 + corollary_m3kd_check.py 交叉 | **全称（d ≥ 7 / d ≥ 9）** |
+| μ₂ 統一則（値側・単一交換被覆側・型C閉形式） | 上の証明 + mu2_2k_check.py | **全称** |
+| μ₂ = 2m の multi-exchange 側・F必要性マップ（m≥5とm=0は純単一交換） | ehat_only_check.py + 表チェック | 機械 d=2..70 のみ |
 | F 族の値はスペクトル値 | T2 構成検証 + 記号検証 S1–S4b（多項式恒等式） | **全称（全 d ≥ 2）** |
 | 6最小一致（被覆含む） | T3 | 機械 d=2..70 のみ。d > 70 は未知 |
 | μ₂..μ₇ 表の値そのもの | K2258 包含（全称定理）+ 実装 | 厳密。d≤50 は既出版表とバイト一致、d=51..70 は P₇ 境界監査つき |
@@ -341,6 +394,8 @@ scripts/
   f_family_symbolic.py     F 族の全称記号検証（S1–S4b・Fraction 厳密係数）
   corollary_m12_check.py   系T-m1/系T-m2 の機械交叉（usage: corollary_m12_check.py DMAX）
   corollary_m3kd_check.py  系T-m3/系T-kd の機械交叉（usage: corollary_m3kd_check.py DMAX）
+  ehat_only_check.py     F必要性マップ（Ê のみ vs 正確な μ 表・全5037レジッド）
+  mu2_2k_check.py        μ₂=2m 表チェック + min(Ê)=2k + 型C閉形式検証
 output/
   model_check.log          T1–T5 ALL PASS（d=2..70・5037 レジッド）
   mu_allbranch_d70_ext51_70.tsv  μ表拡張 d=51..70（2440 行・列 d,k,m,s0,mu2..mu7）
@@ -351,6 +406,8 @@ output/
   f_family_symbolic.log   F 族 S1–S4b SYMBOLIC ALL PASS
   corollary_m12_check.log 系T-m1/系T-m2 d=6..70 violations=0
   corollary_m3kd_check.log 系T-m3/系T-kd d=2..70 violations=0
+  ehat_only_check.log    F必要性 409レジッド（m=1,2,3,4）・m=0とm≥5は純単一交換
+  mu2_2k_check.log       μ₂==2m violations=0・閉形式 ALL PASS
 ```
 
 ## 再現手順
@@ -363,6 +420,8 @@ python3 p7_boundary_check.py 51 70                   # 約11分（chunk 推奨�
 python3 f_family_symbolic.py                          # 1秒未満 → S1–S4b SYMBOLIC ALL PASS
 python3 corollary_m12_check.py 70                     # 1秒未満 → violations=0
 python3 corollary_m3kd_check.py 70                    # 1秒未満 → violations=0
+python3 ehat_only_check.py mu_all_d70.tsv         # 約40秒（入力は出版2表から再構築）
+python3 mu2_2k_check.py                            # 約30秒 → ALL PASS
 ```
 
 d ≤ 50 の μ表は 0845z キットの mu67_spectrum.tsv（列 d,k,mu2..mu7）と
@@ -370,12 +429,12 @@ d ≤ 50 の μ表は 0845z キットの mu67_spectrum.tsv（列 d,k,mu2..mu7）
 
 ## 残課題（次回候補）
 
-1. **中間分支（4 ≤ m ≤ d−1）の安定形の全称化**: T3 が全レジッドで
-   Ê∪F exact なので、F 族が発火しない中間分支（m=5,7,8,...）の
-   μ₂..μ₇ は単一交換のみで賄われている可能性が高い
-   （要確認: Ê のみで 6 最小が表と再現するか）。一般 k の型B/C スライス解析
-   inc(t,c)=t(4d−2k)+2c(2d−k−t−c)（型Cは inc=2(t+j)(d−j) 型）で
-   全称化できる見込み。kd（h=0）で型B/C が値一致した対称性の一般化。
+1. **中間分支（5 ≤ m ≤ d−1）の 6 値集合の全称化**: F必要性マップで
+   中間分支が純単一交換（6 最小が全て Ê 値・d ≤ 70）と機械確定済み。
+   μ₂ = 2m は全称化済み（K2268）。残りは μ₃..μ₇ の全称決定:
+   型Cは d-自由族 2(j+1)(k−j)、型Bは t(4d−2k)+2c(2d−k−t−c)、
+   型Aは既知スライス。min の取り方で (m,d) 平面の場合分けになる
+   （kd の型B/C 値一致（h=0 対称）はその特別な対角線）。
 2. **μ₈ 以降への拡張**: depth を 8 以上にした表と K2263 (j=8) データとの接続。
 3. **被覆の全称化（d > 70）**: multi-exchange の体系的一般下界
    （値側・単一交換被覆側は全 5 分支族で全称化済み。残る唯一の非全称部分は

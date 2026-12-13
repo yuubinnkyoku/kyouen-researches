@@ -72,3 +72,16 @@ The 11x11 empty board remains UNKNOWN; nothing here consumes a
 verdict or adjudicates WIN/LOSS at class or board level. The 46
 WIN-form rows are per-row df-pn measurements on the 5-stone probe
 worklist, not board-level claims.
+
+## Dual-kit byte-identity closure (2026-12-13 ~11:55Z)
+
+A parallel 1050z takeover session published its own completion kit
+(`research/experiments/n11-16513-lane-completion-1050z-20261213/`)
+for the same LANE16513_DONE. Cross-kit comparison (20417-pattern
+final step): all 12 shared files are git-blob-identical, including
+the full 794-section lane output gather, the results CSV, all raw
+transcripts, the verify report, and the 6 pinned scripts. See
+`output/crosscheck-1050z-dualkit-byte-identity-closure.md` for the
+blob sha1 table, the complementary-coverage inventory, and two
+errata found in the 1050z README prose (its machine outputs are
+correct).
