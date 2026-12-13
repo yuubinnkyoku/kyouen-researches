@@ -65,6 +65,30 @@ completion flow を、lane 完走前にすべて dry-run 検証して pre-stage 
 - lane 完走で class 4137 が閉じるが、これは 11x11 全体から見れば
   1 class 分の前進にすぎない。
 
+## 修正 (13:10Z, 本kit出版後のamendment)
+
+本kit出版後にtoolchainへ重要修正3件を施した（詳細は
+`research/log/2026-12-13-n11-completion-toolchain-rcfix-1310z.md`）:
+
+1. **complete_4137.sh の rc マスキング修正**: 本体フローが
+   `{...} | tee` パイプライン内のため、assembler 等の `exit 1` が
+   tee の rc=0 でマスクされ、検証失敗でもスクリプトが rc=0 で
+   終了していた。`set -o pipefail` + rc 明示伝播で解消。
+2. **pincheck_4137_completion.sh の WIN/LOSS conflict 修正**:
+   r2317==r350 で lane が LOSS(2) を測定した場合に `exit 2` する
+   よう変更（complete_4137.sh も `|| exit 1` 追加）。kit staging
+   前に必ず止まる。
+3. **residue 列挙の dynamic scan 化**: ハードコード4行
+   (r2281/2288/2289/2292) から全行 indef-marker 走査に変更。
+   pre-stage 以降に新規 INDET 化した行（r2301 が該当する可能性）
+   を取りこぼさない。standalone テストで5行検出を確認
+   (r2280/r2281/r2288/r2289/r2292)。
+
+本kitの scripts/ は修正版で上書き済み。dry-run transcript
+(output/prestage-dryrun-transcript.txt) は修正前バージョンの
+記録であり、assembler/consolidate/guard の挙動は不変
+（修正は失敗時の rc 伝播と完走後の pincheck 内部のみ）。
+
 ## ファイル
 
 - `scripts/build_gather_4137.sh`, `scripts/verify_gather_parse_exact.py`,
