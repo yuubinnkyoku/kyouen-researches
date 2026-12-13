@@ -33,7 +33,7 @@ artifacts:
   note: "§8（hybrid）: 正確勘定補題の証明・kill表・k≤40 境界盤全滅の主張・先験的連鎖・エピステミクス"
 - path: research/experiments/parabola-budget0-moment-0200z-20261213/scripts/modpigeon_b1.mjs
   role: verifier
-  note: "主実装: moment候補計算＋分布の合同条件（joint DPで~1/q²枝刈り）＋正確勘定等式の全数検査。正の対照 (4,3) は全 q で生存"
+  note: "主実装: moment候補計算＋分布の合同条件（joint DPで~1/q²枝刈り）＋正確勘定等式の全数検査。正の対照 (4,3) は全 q で生存（0330zエラータ: momentCandidates の Number 精度は k≥13,779 で破損し auto モードは無効 → §8）"
 - path: research/experiments/parabola-budget0-moment-0200z-20261213/scripts/verify_modpigeon_b1.py
   role: verifier
   note: "独立Python実装（要素展開+itertools.combinationsの3点組計数・構造的に異なる列挙）: kill 6盤全件一致・(16,287) q=10 は1件生存の一致・実在飽和4点集合3件の整数レベル検証（全割付けで unused-sum = S·k(k−3)/2・正確勘定が全 q=2..12 で成り立つことを直接確認）・失敗 0"
@@ -173,3 +173,23 @@ K2223 budget-0 kill。※初出の「k = s−4」は誤記で、0250z第三者�
 - **誤記修正**: §4注記「k = s−4」→「k = s−1」（表の値は全列正しい）。
   実在飽和4点集合「3件」の記述を0150zエラータ（6件）に合わせて修正。
 - 11×11 空盤は UNKNOWN のまま（本項は放物線盤の計数下界）。
+
+## 8. エラータ（0330z・2026-12-13）: modpigeon_b1.mjs momentCandidates の Number 精度
+
+0330z 第三者確認（キット `parabola-b1cong-1e7-0330z-20261213` §5・
+再現スクリプト `scripts/pin_errata_check.mjs`）で発見・実証:
+
+- `momentCandidates` が `A = k²(k−3)²/4 − (k−2)` を Number 精度で計算
+  する。**最初の破損は k=13,779**（A = 9,007,861,024,687,727 > 2⁵³−1）。
+  [4,40000] で破損 A を持つ k は 25,570 個。
+- **k=22576 で発火実証**: 出版関数は S 候補なし（偽の integrality
+  kill）を返すが、真は S=±10694・
+  Σt²=2,305,934,877,611,682,169,995,410,286 の生存盤
+  （K2231 §2・§3 と一致。q=2 平衡分布1件生存 → q=3 kill）。
+- **出版結果への影響はない**: 本項の出版 kill・検証はすべて k≤7887
+  < 13,779。K2231 の処女地 pin 比較窓 k=10001..12000 も閾値未満。
+  `b1moment.mjs`（K2226 スキャナ）も同構造だが出版範囲は k≤10⁴ で
+  無影響。K2231 の `b1fast_scan` は BigInt ベースで無影響。
+- **auto モードは k≥13,779 で無効**。手動モード（S/sumsq を外部から
+  渡す）が必須。さらに Smax = ⌊6n/(k(k−3))⌋ の 6n も n > 約1.5·10¹⁵
+  （k ≳ 24,000）で Number を溢れるため同様に手動指定が必要。
