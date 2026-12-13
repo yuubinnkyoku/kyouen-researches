@@ -1,0 +1,24 @@
+== VP1: inc identities A-free (Fraction, box)
+  VP1 PASS []
+== VP2: witness validity (box)
+  VP2 PASS []
+== VP3: chain simulation box (p,c<=8, m in 13..120)
+  VP3 chains: 1728  errors so far: 0
+== VP5: L'(1)==GA witness; Q(1)=14m in T(m)
+  L'(1)==GA: PASS (m=13..100)
+  Q(1)=14m in T(m) for m in 8..200: PASS
+== VP4: coverage scan cap 20m, ALL m in [33,100]
+    m=58: nstates=233 nondupLPQ=[1046, 1154] unexplained=[] missing=[]
+  VP4: m with non-dup L'/Q values: 1 / 68; errors: 0
+== VP6: BFS parent chains at m=58 (informational)
+  L'(2): inc=1046 bfs_chain_len=3
+  Q(2): inc=1154 bfs_chain_len=3
+== VP7: cap-monotonicity (informational + error on mismatch)
+    m=50 C=16m: |values<=C|=80 identical=True
+    m=50 C=20m: |values<=C|=155 identical=True
+    m=58 C=16m: |values<=C|=75 identical=True
+    m=58 C=20m: |values<=C|=153 identical=True
+    m=64 C=16m: |values<=C|=76 identical=True
+    m=64 C=20m: |values<=C|=157 identical=True
+
+LPQ FAMILY CHECK: ALL PASS
