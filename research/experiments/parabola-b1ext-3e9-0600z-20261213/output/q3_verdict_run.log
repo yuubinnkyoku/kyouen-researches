@@ -1,0 +1,46 @@
+[     0.0s] == C1: fast qmin/qmax calibration vs published O(k) loop ==
+[     0.0s] C1 qmin/qmax fast-vs-loop: OK (119 cases)
+[     0.0s] == C2: calibration board k=115965452 (published xcheck kit) ==
+[     0.0s] [calib-115965452] D=13447985477737052 gcd(2A,D)=4 Smax=57982726 qmin..qmax ok=True
+[     0.0s] [calib-115965452] filter f=11: |S mod f sols|=2 [2, 9]
+[     0.0s] [calib-115965452] filter f=7001: |S mod f sols|=2 [602, 6399]
+[     0.0s] [calib-115965452] CRT modulus M=77011, 4 residue classes, range 2*Smax=115965452
+[     0.0s] [calib-115965452] complete moment scan: 2 candidates: [(-10614118, '21761827281142200940...'), (10614118, '21761827281142200940...')]
+[     0.1s] C2 CRT scan match published candidates: True
+[     0.1s] [calib-115965452] n=129958478442598773954675 B=[86638985628399182636451, 86638985628399182636450, 86638985628399182636450] k mod 3=2 degenerate a0=38655150
+[     9.1s] [calib-115965452] S=-10614118 su=1 e0=0 e1=1 RB deg=9 roots/prime [0, 0] agree=True roots=[]
+[     9.1s] [calib-115965452] S=-10614118: q3-feasible distributions = 0 []
+[    17.3s] [calib-115965452] S=10614118 su=2 e0=0 e1=0 RB deg=9 roots/prime [0, 0] agree=True roots=[]
+[    17.3s] [calib-115965452] S=10614118: q3-feasible distributions = 0 []
+[    17.3s] [calib-115965452] VERDICT at q=3: KILLED (total feasible = 0)
+[    17.3s] C2 pipeline repro: feas=0 verdict=KILLED a0_handled=True
+[    17.3s] == board chunk1-k1663807492 ==
+[    17.3s] [chunk1-k1663807492] D=2768255362116292612 gcd(2A,D)=4 Smax=831903746 qmin..qmax ok=True
+[    17.3s] [chunk1-k1663807492] filter f=43: |S mod f sols|=2 [3, 40]
+[    17.3s] [chunk1-k1663807492] filter f=977: |S mod f sols|=2 [215, 762]
+[    17.9s] [chunk1-k1663807492] filter f=788621: |S mod f sols|=2 [362748, 425873]
+[    17.9s] [chunk1-k1663807492] CRT modulus M=33130756831, 8 residue classes, range 2*Smax=1663807492
+[    17.9s] [chunk1-k1663807492] complete moment scan: 2 candidates: [(-167550400, '27234319390826109946...'), (167550400, '27234319390826109946...')]
+[    17.9s] [chunk1-k1663807492] recorded-field checks: {'n_match': True, 'Smax_match': True, 'D_match': True, 'g_match': True, 'recorded_cands_are_candidates': True, 'moment_conditions_exact': True}
+[    17.9s] [chunk1-k1663807492] n=383820334732897613665042435 B=[255880223155265075776694957, 255880223155265075776694957, 255880223155265075776694957] k mod 3=1 degenerate a0=None
+[    25.8s] [chunk1-k1663807492] S=-167550400 su=1 e0=0 e1=1 RB deg=9 roots/prime [0, 0] agree=True roots=[]
+[    25.8s] [chunk1-k1663807492] S=-167550400: q3-feasible distributions = 0 []
+[    36.2s] [chunk1-k1663807492] S=167550400 su=2 e0=0 e1=0 RB deg=9 roots/prime [0, 0] agree=True roots=[]
+[    36.2s] [chunk1-k1663807492] S=167550400: q3-feasible distributions = 0 []
+[    36.2s] [chunk1-k1663807492] VERDICT at q=3: KILLED (total feasible = 0)
+[    36.2s] [chunk1-k1663807492] DONE: q2=SURVIVES -> q3=KILLED (feas=0)
+[    36.2s] == board chunk2-k2389840764 ==
+[    36.2s] [chunk2-k2389840764] D=5711338865326899884 gcd(2A,D)=4 Smax=1194920382 qmin..qmax ok=True
+[    36.2s] [chunk2-k2389840764] filter f=193: |S mod f sols|=2 [8, 185]
+[    36.2s] [chunk2-k2389840764] CRT modulus M=193, 2 residue classes, range 2*Smax=2389840764
+[    65.3s] [chunk2-k2389840764] complete moment scan: 2 candidates: [(-437476003, '34354034754723206252...'), (437476003, '34354034754723206252...')]
+[    65.3s] [chunk2-k2389840764] recorded-field checks: {'n_match': True, 'Smax_match': True, 'D_match': True, 'g_match': True, 'recorded_cands_are_candidates': True, 'moment_conditions_exact': True}
+[    65.3s] [chunk2-k2389840764] n=1137432537399867440256856563 B=[758288358266578293504571043, 758288358266578293504571042, 758288358266578293504571042] k mod 3=0 degenerate a0=None
+[    70.8s] [chunk2-k2389840764] S=-437476003 su=0 e0=1 e1=0 RB deg=9 roots/prime [0, 0] agree=True roots=[]
+[    70.8s] [chunk2-k2389840764] S=-437476003: q3-feasible distributions = 0 []
+[    78.0s] [chunk2-k2389840764] S=437476003 su=0 e0=1 e1=0 RB deg=9 roots/prime [0, 0] agree=True roots=[]
+[    78.0s] [chunk2-k2389840764] S=437476003: q3-feasible distributions = 0 []
+[    78.0s] [chunk2-k2389840764] VERDICT at q=3: KILLED (total feasible = 0)
+[    78.0s] [chunk2-k2389840764] DONE: q2=KILLED -> q3=KILLED (feas=0)
+[    78.0s] ==== DRIVER COMPLETE wall=78.0s calib_ok=True ====
+[    78.0s] EPISTEMICS: q3 kill = counting-feasible kill, NOT an existence claim. 11x11 empty board: UNKNOWN.
