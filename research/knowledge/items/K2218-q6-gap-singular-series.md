@@ -1,12 +1,12 @@
 ---
 id: K2218
-title: "3×m・q=6 hist[U] ギャップ相関 c'_h の定量閉形式（特異級数）: 𝔖(h) = c'_h/mean² = λ₂^{(8)}(h)·∏_{odd p} λ_p(h) — ①新規紙補題「U ≡ 4 (mod 8) → hist = 0」（o = (U²+8)/8 ≡ 3 (8) が p≡3(8) 奇指数を強制・適格類 U ≡ 0,1,3,5,7 (8)・K2216 篩の mod 8 精緻化）②λ₂^{(8)}(h) は mod 8 剰余類の閉形式 {奇: 16/25, 2,6(8): 32/25, 4(8): 32/25, 0(8): 8/5}で旧 mod 4 版との比が測定偏差 D = {0.717,1.436,0.957,1.198} と正確に一致（解決の決め手）③λ_p(h) は CRT・Hensel 枝機械で厳密（p^e‖h は自動相関・p∤h は 4 符号枝対の整合性・例外素数 p | h²+32 で λ>1・それ以外 λ_p(0) = 1−4/p²+O(p⁻³)）④共通素因数の完全特徴付け p | gcd(U²+8,(U+h)²+8) ⟺ p|h or p|h²+32 ⑤測定: hist を K2216 閉形式から U ≤ 10⁷ 構築し Spred/S は median 1.0006・rms 0.0033（10⁶→10⁷ で半減・全 h ≤ 64 で 1% 以内）・K2213 出版アンカー c'_6 = 0.10164・c'_12 = 0.10760 再現 ⑥副次: 条件付き平均 E[C·𝟙|適格] は naive Euler 積の正確に 2 倍（対角項・0.7934 vs 0.3968）⑦積の組み立ては Euler ヒューリスティック（q5 側 Estermann 1932 が定理化している部分に対応・定理化は次課題）"
+title: "3×m・q=6 hist[U] ギャップ相関 c'_h の定量閉形式（特異級数）: 𝔖(h) = c'_h/mean² = λ₂^{(8)}(h)·∏_{odd p} λ_p(h) — ①新規紙補題「U ≡ 4 (mod 8) → hist = 0」（o = (U²+8)/8 ≡ 3 (8) が p≡3(8) 奇指数を強制・適格類 U ≡ 0,1,3,5,7 (8)・K2216 篩の mod 8 精緻化）②λ₂^{(8)}(h) は mod 8 剰余類の閉形式 {奇: 16/25, 2,6(8): 32/25, 4(8): 32/25, 0(8): 8/5}で旧 mod 4 版との比が測定偏差 D = {0.717,1.436,0.957,1.198} と正確に一致（解決の決め手）③λ_p(h) は CRT・Hensel 枝機械で厳密（p^e‖h は自動相関・p∤h は 4 符号枝対の整合性・例外素数 p | h²+32 で λ>1・それ以外 λ_p(0) = 1−4/p²+O(p⁻³)）④共通素因数の完全特徴付け p | gcd(U²+8,(U+h)²+8) ⟺ p|h or p|h²+32 ⑤測定: hist を K2216 閉形式から U ≤ 10⁷ 構築し Spred/S は median 1.0006・rms 0.0033（10⁶→10⁷ で半減・全 h ≤ 64 で 1% 以内）・K2213 出版アンカー c'_6 = 0.10164・c'_12 = 0.10760 再現 ⑥副次: 条件付き平均 E[C·𝟙|適格] は naive Euler 積の正確に 2 倍（対角項・0.7934 vs 0.3968）⑦積の組み立ては Euler ヒューリスティック（q5 側 Estermann 1932 が定理化している部分に対応・定理化は次課題）⑧後続0110z解決: Ar活動相関の系統偏差（未解決観測）は2因子分解 Arpred/Ar = (λ2act/Φ(h))/(κ₃(h)·κ_rest) で機構解決（2進クラス0密度+3.5%サイズ効果集約Φ(h)・p=3サイズ効果κ₃(h)・rms 0.19% @10⁷・パリティ対交叉相Πは±0.24%で主因ではない）"
 kind: proposition
 status: verified-experiment
 date: 2026-12-12
 experiment: research/experiments/three-row-q6-gap-singular-series-1735z-20261212/
 topics: [rectangles, number-theory, asymptotics, verification, q6, singular-series, correlations, integer-theory]
-aliases: [q6 gap singular series, c'_h closed form, lambda2 mod 8, U ≡ 4 mod 8 lemma, common prime factor characterization, conditional mean diagonal factor 2, 供給相関の特異級数]
+aliases: [q6 gap singular series, c'_h closed form, lambda2 mod 8, U ≡ 4 mod 8 lemma, common prime factor characterization, conditional mean diagonal factor 2, 供給相関の特異級数, Ar activity correlation systematic bias mechanism, 2-factor decomposition Phi(h) kappa3(h), size effect profile r_p(w), 活動相関の系統偏差]
 relations:
 - type: extends
   target: K2213
@@ -51,6 +51,24 @@ artifacts:
 - path: research/experiments/three-row-q6-gap-singular-series-1735z-20261212/output/q6_diag_1e6.json
   role: data
   note: 条件付き診断出力（μ_o = 0.39655・μ_e = 0.19842 = μ_o/2・ρ_e/ρ_o ≈ 0.52）
+- path: research/experiments/q6-ar-bias-mechanism-0110z-20261213/README.md
+  role: proof
+  note: Ar 系統偏差の2因子分解の導出・κ₃ の3体制（類構造は無条件の定理）・r プロファイル実測・主結果表（RMS 0.196% @10⁷）・S 不偏の補償機構
+- path: research/experiments/q6-ar-bias-mechanism-0110z-20261213/scripts/ar_v3.js
+  role: code
+  note: 主検証（r₃ 実測・κ₃ = p=3 厳密同時分布×r・κ_rest・2因子予測の全 h 照合・(v,v2) クラス表）
+- path: research/experiments/q6-ar-bias-mechanism-0110z-20261213/scripts/ar_parity.js
+  role: code
+  note: Π(h) 厳密計算と generic φ_p = (p−7)/(p+1) の総当たり検証（パリティ対交叉相は主因でないことを確定）
+- path: research/experiments/q6-ar-bias-mechanism-0110z-20261213/scripts/ar_diag.js
+  role: code
+  note: mod 8/16 クラス分解診断（Φ の発見・クラス対均一性の実証・クラス0密度超過のサイズ効果特定）
+- path: research/experiments/q6-ar-bias-mechanism-0110z-20261213/output/v3_1e7.json
+  role: data
+  note: X=10⁷ 主データ（h ≤ 32・予測誤差 RMS 0.196%・r₃ プロファイル・(v,v2) クラス表・muC 減少）
+- path: research/experiments/q6-ar-bias-mechanism-0110z-20261213/output/v3_1e6.json
+  role: data
+  note: X=10⁶ 再検証（RMS 0.512%・r プロファイルの 1/log X 減衰の追跡）
 scope: >-
   U ≡ 4 (mod 8) 補題は無条件の数学的定理（mod 8 算術のみ・機械検証は補強）。
   λ_p の局所因子は CRT/Hensel 枝機械として厳密（V5 総当たり検証）。
@@ -60,7 +78,7 @@ scope: >-
   条件付き平均の 2 倍（mod 8 パリティ制約・パリティ補題は無条件の定理・
   2 倍への数値化は Euler 独立ヒューリスティック・比は X = 10⁴〜5×10⁷ で
   2.00 ± 0.1%）は
-  基づく経験的主張。11×11 空盤の game-theoretic 値は UNKNOWN のまま。
+  基づく経験的主張。Ar 系統偏差の2因子分解（後続0110z）は有限 X の機構特定（p=3 評価対の類の不活性構造は無条件の定理・r_p プロファイルと2因子の積み立ては有限測定と Euler 型ヒューリスティック）。11×11 空盤の game-theoretic 値は UNKNOWN のまま。
   verdicts 不消費・check.py/build.py 未実行（repo checkout なし・慣例開示）。
 ---
 
@@ -106,6 +124,32 @@ O(X log log X)・U ≤ 10⁷）、ギャップ相関
    積は厳密に 0 ⟹ P(偶数) = 1/2 ⟹ all-even（篩通過）の条件付き確率は
    正確に 2 倍。U ≡ 4 (8) 補題（奇数パリティ強制で不活性）の裏面。
    𝔖(h) では分子（2²）と分母（mean²）で打ち消される（ratio ≈ 1 で確認）。
+7. **後続解決（2026-12-13 0110z・別キット q6-ar-bias-mechanism-0110z-20261213）**:
+   Ar（活動相関・C 重みなし）の系統偏差 Arpred/Ar（h 奇 ≈ 0.96・h ≡ 0 (mod 6)
+   ≈ 1.04・X = 10⁴〜5×10⁷ で非収束・1735z ログ末尾の未解決観測）を機構特定・
+   定量検証した。**2因子分解: Arpred/Ar = (λ2act/Φ(h)) / (κ₃(h)·κ_rest(h))**
+   （自由パラメータなし・r プロファイルは各 X で実測）。
+   - Φ(h): 適格 mod 8 クラス密度の真の集約。U ≡ 0 (8) クラスは o = m/8 ≤ X²/8 の
+     サイズ効果で +3.54% 活動密度超過（√(log X²/log(X²/8)) = 1.0339 と一致）。
+     h mod 8 によりクラス0を含む適格クラス対の過不足が変わり ±2% の h 構造。
+     クラス対ごとの rel は全適格対で均一（2進クラス対構造は clean）。
+   - κ₃(h): p = 3 サイズ効果。(v₃(U²+8), v₃((U+h)²+8)) の h 依存同時構造 ×
+     実測 r₃(w) ≈ √(log X²/log(X²/3^w))（r(2) = 1.0384・r(4) = 1.0784 @10⁷）。
+     auto・v₃(h)=1: 活動質量が (0,0) のみ（(≥1,≥1) 類は (2⁺,1),(1,1),(1,2⁺)
+     で全不活性・mod 9 展開で厳密）→ κ₃ ≈ 0.972。auto・v₃(h)≥2: (2,2) 型出現
+     → 0.994。collision・v₃(h²+32)=1: 衝突類全不活性・活動は (0,w)/(w,0) →
+     1.014。collision・j≥2: 衝突類上に (2,2) 型 → 1.026。
+   - κ_rest ≈ 1.000±0.002（generic/special p > 3 のサイズ効果）。
+     パリティ対交叉相 Π(h) は max 0.0024 で第3位（generic φ_p(1,1) = (p−7)/(p+1)
+     を紙証明・p = 11..131 で総当たり検証・P(v≥1∧v2≥1)=0 ⟺ p ∤ h(h²+32)）。
+   - 検証: h ≤ 32 全 h で予測誤差 RMS 0.196%（X = 10⁷）・0.512%（10⁶）。
+     ナイーブの系統偏差 RMS 2.86% から。h = 3 で (0,0) 以外の act = 0・h = 1 で
+     (1,1),(2,1),(1,2) の act = 0 を 10⁷ 全数で機械検証。
+   - S 不偏の説明: サイズ効果で増強された活動は C が小さい（muC(w) = E[C|act,v₃=w]
+     は 2.0974 → 1.7936 と w=0→8 で単調減少）→ C 加重相関では活動率のクラス偏差
+     ±6% が ±1.3% に圧縮・質量加重で打ち消し（正味 ~0.2%）。活動相関はこの
+     補償を受けないため系統偏差が残る。サイズ効果は 1/log X でしか減衰しないため
+     実用 X で安定な非収束偏差として観測されていた。
 
 ## エピステミック状態
 
@@ -122,3 +166,8 @@ q5 側の Estermann 1932 が定理化している部分に対応・定理化は�
    定理化（次課題1と同一）。
 3. 10⁸ 延長（hist 構築は線形に延長可能）。
 4. K2212（q5 成分間打ち消し）と K2213（q6 d 間負相関）の機構比較。
+5. **Ar 系統偏差（1735z ログ末尾の未解決観測）は解決済み**（上記7・キット
+   q6-ar-bias-mechanism-0110z-20261213）。残る厳密化: サイズ効果プロファイル
+   r_p(w) = √(log X²/log(X²/p^w)) の理論的誤差評価（all-even 密度の c/√log Z 則
+   の二次項）・κ_rest の実測プロファイル化（p = 11, 19 で v_p 配列を構築すれば
+   h ≤ 64・X = 5×10⁷ でも予測精度 0.1% 台の見込み）。
