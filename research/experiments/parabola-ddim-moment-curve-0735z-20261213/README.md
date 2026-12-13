@@ -160,6 +160,7 @@ Python 3 標準ライブラリのみ（外部依存なし）。各スクリプ�
 - K2243 (computation/computed): G₄ 完全解34ゲーム + 最小ノルム公式 d=3,4,5（第2push 追記）。
 - K2244 (proposition/proved): 最小ノルム定理の一般d完全証明（第3push・ブロック分解+両端交換+2ブロックgap-1の整数性強制・機械検証 V1-V4 ALL PASS）。
 - K2245 (proposition/proved): 第2最小ノルム定理（第4push・min と min+2d の間のギャップ・witness は鏡像対 A/B の2組・正準交換チェーン+逆列挙 {A,B,C}・機械検証 V5a-d ALL PASS）。
+- K2246 (computation/computed): 第3最小ノルムとスペクトル最初の3値（第5push・d=2..7 完全列挙 + d=2..9 正準先行者解析・d=2: min+4d+2・d=3: min+4d・d≥4: min+4d−4）。
 
 ## 10. 追記（第2push・同日 0735z継続）: 不変量階梯・d=4 完全解・d=3 偶数c全走査完了（エラッタ訂正つき）
 
@@ -291,6 +292,18 @@ d=4 の G₄(0,68)（K2243・禁止2組 [-5,-3,-2,0,1,2,3,4]/[-4,-3,-2,-1,0,2,3,
 が witness 単位で完全一致。min < c < min+2d の剛性（d=3: c=30,32・
 d=4: c=62,64,66）は全走査と定理の双方から確定。
 
+### 10.7 第3最小ノルム（第5push・d=2..7 機械確定 + d=2..9 正準先行者解析）
+
+スペクトルの第3値: d=2 は min+4d+2（witness C のみ）・d=3 は min+4d・
+d≥4 は min+4d−4（witness は鏡像2組 A∖{−(d−1),−2}∪{−d,−1} と
+B∖{2,d−1}∪{1,d}）。min+2d と第3最小の間にも値なし（d=2..7 全走査）。
+正準先行者解析（scripts/thirdnorm_analysis.py・output/thirdnorm_check.log・
+ALL PASS）: pred(minset)={A,B,C}・pred(A)=pred(B) は d≥4 でちょうど
+4ノルム {min+4d−4, min+4d, min+6d, min+6d+2}・μ₃ は全 d=2..9 で表の値と
+一致。一般 d は証明概略（第3最小集合の正準交換は {minset,A,B} に着地し
+pred 列挙に帰着）つき機械確定止まり。ゲームデータ整合: G₃(0,40)（K2241）
+と G₄(0,72)（K2243・禁止2組）が第3最小 witness と一致。
+
 ## 11. エピステミクス（追記分）
 
 - 不変量階梯は全称命題（紙証明=上の係数計算+機械検証 d=2..5）。
@@ -299,6 +312,7 @@ d=4: c=62,64,66）は全走査と定理の双方から確定。
 - 最小ノルム定理は一般 d で完全証明（第3push・K2244）。d=3..7 は枝刈り完全列挙でも機械確定。
   証明の各ステップ（単一ブロック不可能・両端交換・2ブロックgap-1の整数性）は V2-V4 で機械検証。
 - 第2最小ノルム定理は一般 d ≥ 2 で完全証明（第4push・K2245）。d=2..7 は枝刈り完全列挙でも機械確定。
+- 第3最小ノルムは d=2..7 完全列挙 + d=2..9 pred 解析で機械確定（第5push・K2246）。一般 d は予想扱い（証明概略つき・過大主張しない）。
 - 11×11 空盤は UNKNOWN のまま・verdicts 不消費・check.py/build.py 未実行（慣例開示）。
 
 ## 12. 再現（追記分）
@@ -311,6 +325,7 @@ python3 scripts/crosscheck_skeleton_census.py output/skeleton_d3_evenfull_result
 python3 scripts/crosscheck_skeleton_census.py output/skeleton_d4_results.json 4         # 68点交差
 python3 scripts/minnorm_general_proof.py                     # 最小ノルム定理の機械検証 (ALL PASS)
 python3 scripts/secondnorm_theorem.py                  # 第2最小ノルム定理の機械検証 (ALL PASS)
+python3 scripts/thirdnorm_analysis.py                  # 第3最小ノルムの正準先行者解析 (ALL PASS)
 ```
 
 （crosscheck は scripts/ に skeleton 結果 JSON を指定、またはパスを調整。fixednorm_census.py と同一ディレクトリで実行。）
