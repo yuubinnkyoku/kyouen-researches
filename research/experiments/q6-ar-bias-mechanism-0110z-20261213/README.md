@@ -132,6 +132,15 @@ k4pred = κ₃·κ_rest・err = 予測誤差。
 RMS 0.196%・max 0.50%。X = 10⁶（output/v3_1e6.json）: RMS 0.512%・max 1.83%
 （h = 25 は j = 2 の深衝突クラスの統計ノイズ・10⁷ では 0.33%）。
 
+### h ≤ 64 拡張検証（アウトオブサンプル）
+
+モデルを変更せず h = 33..64 に適用（output/v3_1e7_h64.json）。新規構造を含む:
+j = v₃(h²+32) = 3（h = 47, 61）・v₃(h) = 2 の追加ケース（h = 36, 45, 54, 63）・
+新規特殊素数 p = 83, 139, 467, 571, 811, 947, 1171。結果: 32 個すべて ±0.48%
+以内・RMS 0.24%（h ≤ 32 の 0.196% と整合）。最大偏差は特殊素数 2 つを持つ
+h = 43（+0.46%・p = 11, 19 の brute 同時分布 × 公式 r）で、κ_rest の公式 r
+近似の限界と整合。モデルは初見の構造深度で修正なく generalize。
+
 ## クラス対均一性（因子分解の前提・ar_diag.js）
 
 mod 8 クラス対 (a, b) ごとの相対活動 rel_ab = A_ab/(ρ_a ρ_b) は各 h で全適格対
@@ -164,6 +173,7 @@ mod 16 構造なし（v₂ = 3 固定と整合）。
     node scripts/ar_parity.js  10000000 32 output/parity_1e7.json   # Π(h)・generic φ_p 検証
     node scripts/ar_v3.js      10000000 32 output/v3_1e7.json       # 主検証（2因子予測）
     node scripts/ar_v3.js      1000000 32 output/v3_1e6.json       # X=10⁶ 再検証
+    node scripts/ar_v3.js      10000000 64 output/v3_1e7_h64.json  # h ≤ 64 拡張検証（アウトオブサンプル）
 
 所要: 10⁷ 系 ~22 秒/本（Node 22・cgroup 1.04GB・配列 ~150MB）。
 
@@ -181,3 +191,4 @@ mod 16 構造なし（v₂ = 3 固定と整合）。
 - `output/parity_1e7.json` — Π・φ 検証（X = 10⁷）。
 - `output/v3_1e7.json` — 主データ（X = 10⁷・h ≤ 32・r プロファイル・クラス表）。
 - `output/v3_1e6.json` — X = 10⁶ 再検証。
+- `output/v3_1e7_h64.json` — h ≤ 64 拡張検証（X = 10⁷・モデル不変・RMS 0.24%）。

@@ -69,6 +69,9 @@ artifacts:
 - path: research/experiments/q6-ar-bias-mechanism-0110z-20261213/output/v3_1e6.json
   role: data
   note: X=10⁶ 再検証（RMS 0.512%・r プロファイルの 1/log X 減衰の追跡）
+- path: research/experiments/q6-ar-bias-mechanism-0110z-20261213/output/v3_1e7_h64.json
+  role: data
+  note: h ≤ 64 拡張検証（アウトオブサンプル・RMS 0.24%・j=3 と新規特殊素数を含む）
 scope: >-
   U ≡ 4 (mod 8) 補題は無条件の数学的定理（mod 8 算術のみ・機械検証は補強）。
   λ_p の局所因子は CRT/Hensel 枝機械として厳密（V5 総当たり検証）。
@@ -143,6 +146,8 @@ O(X log log X)・U ≤ 10⁷）、ギャップ相関
      パリティ対交叉相 Π(h) は max 0.0024 で第3位（generic φ_p(1,1) = (p−7)/(p+1)
      を紙証明・p = 11..131 で総当たり検証・P(v≥1∧v2≥1)=0 ⟺ p ∤ h(h²+32)）。
    - 検証: h ≤ 32 全 h で予測誤差 RMS 0.196%（X = 10⁷）・0.512%（10⁶）。
+     h ≤ 64 拡張（モデル不変・アウトオブサンプル）も RMS 0.24% で通過
+     （j = 3 の h = 47, 61・新規特殊素数 83, 139, 467, 571, 811, 947, 1171）。
      ナイーブの系統偏差 RMS 2.86% から。h = 3 で (0,0) 以外の act = 0・h = 1 で
      (1,1),(2,1),(1,2) の act = 0 を 10⁷ 全数で機械検証。
    - S 不偏の説明: サイズ効果で増強された活動は C が小さい（muC(w) = E[C|act,v₃=w]
