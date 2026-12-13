@@ -31,7 +31,7 @@ relations:
 artifacts:
   - path: research/experiments/parabola-ddim-moment-curve-s0-theorem-q20-2035z-20261213
     role: experiment-kit
-    note: "実験キット（アドエンダム1〜4込みの現在構成はキットREADMEとMANIFEST-sha256参照）: スクリプト15本（q20系7本: 抽出・定理・境界・検証・smallm・偶数性・ラベリング + verbatim依存8本）+ ログ16本（全2回実行byte-identical）+ JSON 5本（207パターン・127境界族・419族・426族・206ラベル）+ README + MANIFEST-sha256"
+    note: "実験キット（アドエンダム1〜5込みの現在構成はキットREADMEとMANIFEST-sha256参照）: スクリプト16本（q20系8本: 抽出・定理・境界・検証・smallm・偶数性・ラベリング・beyond census + verbatim依存8本）+ ログ18本（全2回実行byte-identical）+ JSON 5本（207パターン・127境界族・419族・426族・206ラベル）+ README + MANIFEST-sha256"
   - path: research/experiments/parabola-ddim-moment-curve-s0-theorem-q20-2035z-20261213/scripts/q20_theorem.py
     role: verifier
     note: "crossing計算（56形式・508交点・M_forms=26）→記号閉包（3,723辺=1,854 stay/1,079 exit/790 invalid・0 fail）→tight閾値走査（111でPASS・110でFAIL）→記号チェーン207/207→具体BFS==S20（m∈{111,112,113,10⁴}）→μ表"
@@ -190,6 +190,33 @@ canon 空を除く全て）を3列ムーブフレームワーク——K2287 の�
 - 2回実行 byte-identical・JSON 同一 sha256（4b4c92b2...・
   V5追加によるラベル変更なし）。
 
+### 3d. 4石 H+L+L+R クラスの完全census（同日 21:45Z アドエンダム5・computed）
+
+`q20_beyond.py` がアドエンダム4の残課題（P041/P106 以外の
+beyond-J/N 状態は存在するか）を閉鎖:
+
+- **箱の完全性（B1）**: 4石 H+L+L+R 証人のパラメータは和保存で
+  b = a₁+a₂+f₁+f₂−e−g が強制され、inc 形式は c = 2b+8(e+g)。
+  クラスは c ≥ 10 を強制（c = 2(a₁+a₂+f₁+f₂)+6(e+g) ≥ 10）し、
+  inc ≤ cap = 20m（大m）は c ≤ 20 を強制 → b ≤ 6・
+  a₁+a₂+f₁+f₂ ≤ 13。列挙箱（a ≤ 11・f ≤ 11・e ≤ 3・g ≤ 4）は
+  値が cap 以下になり得る全有効証人を含む（妥当性は m ≥ 26 で
+  m非依存・観測最大 a₁+a₂+f₁+f₂ = 7）。
+- **census結果（全チェック PASS）**: 箱内の有効証人は
+  **ちょうど17個** = J形式13 + N形式2 + beyond 2（B2）。
+  **全17個がアドエンダム4の17個のラベル付き安定パターンと
+  パラメータ完全一致**（B3）。beyond証人は P106（20m−40）と
+  P041（20m）のみ・両方とも S20 内（B4）。**beyond形式で159
+  安定形式の外にあるものは0個**（B5）。J/N形式証人は全て
+  安定形式（13/13・2/2）（B6）。
+- **結論**: cap 20m における4石 H+L+L+R クラスは完全に会計
+  済み——到達可能値形式を持つ有効証人は全て17個の安定
+  パターンのいずれかであり、**beyond-J/N 状態は P041 と
+  P106 の2つちょうどで、他には存在しない**（観測ではなく
+  完全census）。このクラスは到達可能値を持つ非S20証人状態を
+  1つも持たない。
+- 2回実行 byte-identical。
+
 ## 4. 値系帰結（m ≥ 111 で proved）
 
 到達可能値スペクトルは159個のアフィン形式そのもの（μ₂..μ₁₆₀）。
@@ -216,6 +243,9 @@ Omega 6・未帰属 0 → 状態レベル定理が K2287 VO5 の値レベル被�
 - **状態レベル列ラベリング（3c アドエンダム4）: computed**（206
   パターン全て・V1〜V5機械検証・族対応はパラメータ化+inc恒等式・
   P041/P106 は公開済み全4石族の外側にある最初の安定状態）。
+- **4石 H+L+L+R 完全census（3d アドエンダム5）: computed**
+  （箱完全: 有効証人17個全てが安定パターン・beyond-J/N は
+  P041/P106 の2つちょうどで他に存在しない）。
 - **値系帰結（159形式・μ表）: m ≥ 111 で proved**。
 - m < 13 の域は未走査（8族が m_lo < 13 を持つため、さらに下に
   境界構造が続く可能性があるが本項の範囲外）。
