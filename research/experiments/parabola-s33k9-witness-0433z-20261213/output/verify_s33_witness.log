@@ -1,0 +1,11 @@
+V0 ckpt-bitmask==log-witness-idx: PASS ([13, 20, 24, 30, 33, 35, 36, 57, 61])
+V1 instance quads complete & exact: PASS (instance=7810, brute=7810, equal=True)
+witness T (t-values) = [-20, -13, -9, -3, 0, 2, 3, 24, 28]
+V2 safety (126 4-subsets, both predicates): PASS (zerosum-violations=0, det-violations=0)
+V3 saturation (all 58 outside points blocked, both predicates): PASS (unblocked=[])
+V4 blocking quads are real instance quads: PASS
+V5 pigeonhole k=8 impossible (m-k = 59 > C(8,3)=56): PASS
+C1 negative control: T[:8]+(-29) IS flagged unsafe (expected)
+info: maxSat(witness) = 33 (saturated on board [-33,33])
+
+OVERALL: ALL PASS
