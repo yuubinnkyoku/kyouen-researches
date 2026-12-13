@@ -1,0 +1,8 @@
+owner kit: research/experiments/n11-20417-lane-completion-0815z-20261213 (commit 3451e4d4, 08:17:44Z)
+third-party kit: this kit, independent assembler assemble_lane20417_0800z.py (adapted from the 19299 completion kit assembler, + third-key echo check)
+comparison: byte-identical (diff empty, md5 equal)
+816a9d1c9c02a05e04128adbc859811f  input/owner-20417/results-gate-20417.csv
+816a9d1c9c02a05e04128adbc859811f  output/results-gate-20417.csv
+2cd3dd1231112966783d0e6c57dcba00324a1c67e57a31a868cfed518cc13e3c  input/owner-20417/results-gate-20417.csv
+2cd3dd1231112966783d0e6c57dcba00324a1c67e57a31a868cfed518cc13e3c  output/results-gate-20417.csv
+rows: 58 (r6840..r6897), fields: row,key,legal,cap,verdict,nodes,third_verdict,third_nodes,third_cap,third_pair
