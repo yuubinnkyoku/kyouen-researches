@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Q20 addendum: complete boundary decomposition for ALL m in [13, 111).
+"""Q20 addendum: complete boundary decomposition for ALL m in [MLO, 111).
 
-Extends the K2288 boundary inventory (fitted on [33, 111)) down to m = 13:
-- family fitting over pairs (m, m+1) for m in [13, 110],
+Extends the K2288 boundary inventory (fitted on [33, 111)) downwards:
+- family fitting over pairs (m, m+1) for m in [MLO, 110],
 - full per-m verification: extras(m) == fitted families present at m
   (+ listed one-off residuals), 0 phantoms,
 - explicit attribution of the K2287 VO5b unexplained value 422 at m=22
   (and of every other small-m value outside the 159 stable forms).
+MLO is sys.argv[1] (default 13, the published addendum run); MLO=1 gives
+the full range [1, 111) (addendum 3).
 Epistemic status: computed (finite complete enumeration, machine-verified
 per m). The m >= 111 theorem (K2288) is unaffected.
 """
@@ -21,7 +23,7 @@ import q20_theorem
 from q20_extract import bfs, schema_eval, canon_of
 from q20_boundary import presence_interval
 
-MLO = 13
+MLO = int(sys.argv[1]) if len(sys.argv) > 1 else 13
 M20 = 111
 CAP_C = 20
 
