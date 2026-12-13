@@ -37,13 +37,19 @@ det=0 ⟺ 4点共円または共線）。
   明示的に行う。
 - **X5 出版検証器再実行 4/4**: kit-pin の verify_witness.py で
   a=77..80 すべて WITNESS-OK（forbiddenQuads=0）。
-- **X6 エンジン決定性再実行 2/2**: 出版 pin 済み extdiag_fast.js
+- **X6 エンジン決定性再実行 3/3**: 出版 pin 済み extdiag_fast.js
   （1d593d7c…・改変ゼロ）+ 出版 seed（byte-exact 再取得）で
-  a=78 と a=79 のステップを別コンテナで再実行し、
-  **JSON 行・抽出 JSON・ヘッダ/validity 行がすべて出版と byte-identical**
-  （抽出 JSON sha256 f9f5310a… / 731a4779… が出版 pin と一致）。
-  a=80 のエンジン再実行は本キットでは未実施（独立幾何・入れ子・ボックス
-  は X2-X4 で確認済み・開示）。再実行コマンドは scripts/rerun_steps.sh。
+  a=78・a=79・a=80 の全ステップを別コンテナで再実行し、
+  **JSON 行・抽出 JSON・ヘッダ/validity 行がすべて出版と一致**
+  （a=78/79: 抽出 JSON sha256 f9f5310a… / 731a4779… が出版 pin と
+  byte 一致。a=80: キット出版後の同一セッション追跡再実行
+  （`output/rerun80/`・01:31-01:42Z）で確認。log 実質行
+  （ヘッダ/validity/JSON）は出版と byte-identical・抽出 JSON 本体
+  821B も byte-identical。出版 pin c7900d61… は出版側抽出器の末尾LF
+  付き 822B であり、再実行抽出（LFなし・sha256 d97b0432…）との差は
+  その LF 1バイトのみ。全比較記録は
+  `output/rerun80/verify_rerun80.txt`）。
+  再実行コマンドは scripts/rerun_steps.sh。
 - 決定性: xcheck driver 2連続実行が byte-identical（exit 0）。
 
 ## 主張への含意
