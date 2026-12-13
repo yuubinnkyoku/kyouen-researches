@@ -1,0 +1,78 @@
+== T1: boundary decomposition regeneration (verbatim)
+  families 426 + one-offs 833, 0 phantoms (asserted)
+== C0: control -- rediscover Q/Q~ with structure-based chains
+  Q: len 19 even m 2..38, delta (0, 1, 1, 8)
+  Q~: len 16 odd m 5..35 (m=3 degenerate 2-block head is a singleton), delta (0, 0, 0, 1, 1, 8)
+  CONTROL PASS (method valid on the known families)
+  Q/Q~ removed: 36; remaining one-offs: 797
+== T2: same-parity chains over the remaining 797
+  chains: 10014; size distribution: [(2, 9568), (3, 309), (4, 71), (5, 27), (6, 10), (7, 9), (8, 5), (9, 5), (10, 2), (11, 3), (12, 2), (13, 1), (14, 2)]
+  distinct states on a chain len>=2: 785 / 797
+  distinct states on a chain len>=3: 655 / 797
+  per-state max chain length distribution: [(2, 130), (3, 125), (4, 102), (5, 102), (6, 60), (7, 63), (8, 40), (9, 45), (10, 20), (11, 33), (12, 24), (13, 13), (14, 28)]
+== T3: exact fits per chain (len >= 3)
+  chains len>=3: 446; inc fits: affine=59 quadratic=0 cubic=131 unfitted=256
+== T4: report
+  chains len>=3 (candidate single-parity families): 446
+    len= 14 even m=6..32 blocks=3 delta=[0, 0, 0, 1, 1, 8] inc=(4) + (3)m + (1/2)m^2
+    len= 14 even m=8..34 blocks=3 delta=[0, 0, 0, 1, 1, 8] inc=(0) + (3)m + (1/2)m^2
+    len= 13 odd  m=7..31 blocks=3 delta=[0, 0, 0, 1, 1, 8] inc=(15/2) + (4)m + (1/2)m^2
+    len= 12 odd  m=1..23 blocks=3 delta=[0, 1, 1, 8, 8, 8] inc=(3/2) + (8)m + (1/2)m^2
+    len= 12 odd  m=9..31 blocks=4 delta=[0, 0, 0, 0, 0, 1, 1, 8] inc=(3/2) + (4)m + (1/2)m^2
+    len= 11 even m=8..28 blocks=3 delta=[0, 0, 0, 1, 1, 8] inc=(12) + (5)m + (1/2)m^2
+    len= 11 even m=10..30 blocks=3 delta=[0, 0, 0, 1, 1, 8] inc=(0) + (5)m + (1/2)m^2
+    len= 11 odd  m=11..31 blocks=3 delta=[0, 0, 0, 1, 1, 8] inc=(-9/2) + (4)m + (1/2)m^2
+    len= 10 even m=10..28 blocks=4 delta=[0, 0, 0, 0, 0, 1, 1, 8] inc=(4) + (5)m + (1/2)m^2
+    len= 10 even m=12..30 blocks=4 delta=[0, 0, 0, 0, 0, 1, 1, 8] inc=(-4) + (5)m + (1/2)m^2
+    len=  9 even m=4..20 blocks=4 delta=[0, 0, 0, 1, 1, 8, 8, 8] inc=(4) + (9)m + (1/2)m^2
+    len=  9 odd  m=9..25 blocks=3 delta=[0, 0, 0, 1, 1, 8] inc=(35/2) + (6)m + (1/2)m^2
+    len=  9 odd  m=11..27 blocks=4 delta=[0, 0, 0, 0, 0, 1, 1, 8] inc=(3/2) + (6)m + (1/2)m^2
+    len=  9 odd  m=11..27 blocks=4 delta=[0, 0, 0, 0, 0, 1, 1, 8] inc=(15/2) + (6)m + (1/2)m^2
+    len=  9 even m=14..30 blocks=3 delta=[0, 0, 0, 1, 1, 8] inc=(-12) + (5)m + (1/2)m^2
+    len=  8 odd  m=5..19 blocks=4 delta=[0, 0, 0, 1, 1, 8, 8, 8] inc=(15/2) + (10)m + (1/2)m^2
+    len=  8 even m=10..24 blocks=3 delta=[0, 0, 0, 1, 1, 8] inc=(24) + (7)m + (1/2)m^2
+    len=  8 even m=12..26 blocks=3 delta=[0, 0, 0, 1, 1, 8] inc=(0) + (7)m + (1/2)m^2
+    len=  8 odd  m=13..27 blocks=4 delta=[0, 0, 0, 0, 0, 1, 1, 8] inc=(-13/2) + (6)m + (1/2)m^2
+    len=  8 odd  m=13..27 blocks=4 delta=[0, 0, 0, 0, 0, 1, 1, 8] inc=(-5/2) + (6)m + (1/2)m^2
+    len=  7 odd  m=7..19 blocks=4 delta=[0, 0, 0, 1, 1, 8, 8, 8] inc=(7/2) + (10)m + (1/2)m^2
+    len=  7 even m=12..24 blocks=4 delta=[0, 0, 0, 0, 0, 1, 1, 8] inc=(12) + (7)m + (1/2)m^2
+    len=  7 even m=12..24 blocks=4 delta=[0, 0, 0, 0, 0, 1, 1, 8] inc=(4) + (7)m + (1/2)m^2
+    len=  7 odd  m=13..25 blocks=3 delta=[1, 1, 0, 1, 1, 8] inc=(297/2) + (1)m + (1/2)m^2
+    len=  7 even m=14..26 blocks=4 delta=[0, 0, 0, 0, 0, 1, 1, 8] inc=(0) + (7)m + (1/2)m^2
+    len=  7 even m=14..26 blocks=5 delta=[0, 0, 0, 0, 0, 0, 0, 1, 1, 8] inc=(-6) + (7)m + (1/2)m^2
+    len=  7 even m=14..26 blocks=3 delta=[0, 0, 0, 1, 1, 8] inc=(-12) + (7)m + (1/2)m^2
+    len=  7 odd  m=15..27 blocks=4 delta=[0, 0, 0, 0, 0, 1, 1, 8] inc=(-25/2) + (6)m + (1/2)m^2
+    len=  7 odd  m=17..29 blocks=3 delta=[0, 0, 0, 1, 1, 8] inc=(-45/2) + (6)m + (1/2)m^2
+    len=  6 even m=6..16 blocks=4 delta=[0, 0, 0, 1, 1, 8, 8, 8] inc=(12) + (11)m + (1/2)m^2
+== S5: quadratic ladder L_k (generalizes Q(k=0)/Q~(k=1))
+  L_k(m) = {-k-1} u [0,(m-k)/2-2] u [(m-k)/2+1,4m],
+           m = k (mod 2), canonical merge at k=0
+  claimed inc = (m+k)(m+k+2)/2  [k=0: Q, k=1: Q~]
+    k= 0: inc identity verified on 55 m-values; one-off presence at 19 m: [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38]
+    k= 1: inc identity verified on 54 m-values; one-off presence at 17 m: [3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35]
+    k= 2: inc identity verified on 54 m-values; one-off presence at 15 m: [4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32]
+    k= 3: inc identity verified on 53 m-values; one-off presence at 14 m: [5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31]
+    k= 4: inc identity verified on 53 m-values; one-off presence at 12 m: [6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28]
+    k= 5: inc identity verified on 52 m-values; one-off presence at 10 m: [7, 9, 11, 13, 15, 17, 19, 21, 23, 25]
+    k= 6: inc identity verified on 52 m-values; one-off presence at 9 m: [8, 10, 12, 14, 16, 18, 20, 22, 24]
+    k= 7: inc identity verified on 51 m-values; one-off presence at 7 m: [9, 11, 13, 15, 17, 19, 21]
+    k= 8: inc identity verified on 51 m-values; one-off presence at 4 m: [10, 12, 14, 16]
+    k= 9: inc identity verified on 50 m-values; one-off presence at 1 m: [11]
+    k=10: inc identity verified on 50 m-values; one-off presence at 0 m: []
+    k=11: inc identity verified on 49 m-values; one-off presence at 0 m: []
+    k=12: inc identity verified on 49 m-values; one-off presence at 0 m: []
+  cap-root closure check:
+    k= 0: presence == all m=0 mod 2 in [2, 38] (19 values); absence outside PROVED (inc > cap)
+    k= 1: presence == all m=1 mod 2 in [3, 35] (17 values); absence outside PROVED (inc > cap)
+    k= 2: presence == all m=2 mod 2 in [4, 33] (15 values); absence outside PROVED (inc > cap)
+    k= 3: presence == all m=3 mod 2 in [5, 31] (14 values); absence outside PROVED (inc > cap)
+    k= 4: presence == all m=4 mod 2 in [6, 29] (12 values); absence outside PROVED (inc > cap)
+    k= 5: presence == all m=5 mod 2 in [7, 26] (10 values); absence outside PROVED (inc > cap)
+    k= 6: presence == all m=6 mod 2 in [8, 24] (9 values); absence outside PROVED (inc > cap)
+    k= 7: presence == all m=7 mod 2 in [9, 21] (7 values); absence outside PROVED (inc > cap)
+    k= 8: presence == all m=8 mod 2 in [10, 17] (4 values); absence outside PROVED (inc > cap)
+    k= 9: presence == all m=9 mod 2 in [11, 11] (1 values); absence outside PROVED (inc > cap)
+    k=10: disc < 0, inc > cap for all m: absence PROVED, presence 0
+    k=11: disc < 0, inc > cap for all m: absence PROVED, presence 0
+    k=12: disc < 0, inc > cap for all m: absence PROVED, presence 0
+ONEOFF_STRUCTURE_OK
