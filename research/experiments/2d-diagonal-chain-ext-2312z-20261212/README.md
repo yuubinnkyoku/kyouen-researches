@@ -1,4 +1,4 @@
-# 2d diagonal chain ext 2312z — 対角連鎖 a=78 addendum（幅階梯 41→42）+ クロスレーン決定性記録
+# 2d diagonal chain ext 2312z — 対角連鎖 a=78..79 addendum（幅階梯 41→42・高さ階梯 76→79）+ クロスレーン決定性記録
 
 高速レーン（2026-12-12 2312z セッション・コンテナリセット復旧後半）。
 前キット `2d-diagonal-chain-ext-2254z-20261212`（連鎖 a=74..77・幅階梯
@@ -12,26 +12,30 @@ main から byte-exact 取得・sha256 c1dc59f4…）。
 
 ## 主張（すべて構成的証人による存在主張・UNSAT なし）
 
-1. **対角連鎖 a=78（新規）**: a=77→78 で phase1 (+1点) 拡張に成功
-   （決定的・add 3234 = (41,36)・quadsScanned 2,024,785・両述語全組検査
-   違反 0・witnessVerified=true）。対角線列は T=85。
-   **cap(a,a) ≥ a+7 は a=8..78 の71連続値**に拡大。
+1. **対角連鎖 a=78..79（新規）**: a=77→78→79 で phase1 (+1点) 拡張に成功
+   （決定的・a=78: add 3234 = (41,36)・quadsScanned 2,024,785・
+   a=79: add 3317 = (41,78)・quadsScanned 2,123,555・両述語全組検査
+   違反 0・witnessVerified=true）。対角線列は T=85..86。
+   **cap(a,a) ≥ a+7 は a=8..79 の72連続値**に拡大。
 2. **タイトボックス**（dihedral 8変換の最小矩形・出版規約 幅優先→高さ・
-   output/nesting_boxes_out.json）: a=78→**42×76**。
+   output/nesting_boxes_out.json）: a=78→**42×76**・a=79→**42×79**。
    **幅の階梯 41→42**（追加点 (41,36) は内部行新列 x=41 の初出・
-   既知の階梯 …→34→36→37→38→39→41 の延長）。
+   既知の階梯 …→34→36→37→38→39→41 の延長）+ **高さの階梯 76→79**
+   （追加点 (41,78) は新最上段 y=78 の初出・3行ジャンプ）。
 3. **ボックス面の下限更新**（output/boxfaces_74to78.json・機械記録・
    baseline は出版ボックス面 (37,69)≥77..(41,76)≥84 の単調被覆・
    b>69 の窓表は出版されていないため S₆₉ 表は本範囲に適用外）:
    - **cap(42,76) ≥ 85**（baseline 84 → +1・**w=42 バンド初出**）
-   - 対角面: cap(78,78) ≥ 85（ボックス面の単調被覆）。
-   - a=74..77 の面は 2254z キット出版値と同一（delta=0・再確認）。
+   - **cap(42,79) ≥ 86**（baseline 85 → +1・**h=79 バンド初出**・
+     output/boxfaces_74to79.json）
+   - 対角面: cap(78,78) ≥ 85・cap(79,79) ≥ 86（ボックス面の単調被覆）。
+   - a=74..78 の面は出版キット値と同一（delta=0・再確認）。
 4. **入れ子構造の継続**（K2214 の成長集合）: witness(a) ⊂ witness(a+1) が
-   73→74..77→78 の5ステップすべてで成立（差は method 記録の追加点1点のみ・
-   5/5 matchesMethod・nesting_boxes78.py で機械検証）。成長集合 S は
-   a=28..78 の51ステップすべてで入れ子機械検証済み（28→29 は 1645z・
+   73→74..78→79 の6ステップすべてで成立（差は method 記録の追加点1点のみ・
+   6/6 matchesMethod・nesting_boxes79.py で機械検証）。成長集合 S は
+   a=28..79 の52ステップすべてで入れ子機械検証済み（28→29 は 1645z・
    29→58 は 1735z・58→64 は 1830z・64→69 は 1958z・69→73 は 2121z・
-   73→77 は 2254z・77→78 は本キット）。
+   73→77 は 2254z・77→79 は本キット）。
 
 ## クロスレーン決定性記録（a=74..77）
 
@@ -68,7 +72,7 @@ research/log/2026-12-12-2d-fastlane-2312z.md 成果2）。
 - a=78 証人: エンジン内蔵の両述語 C(85,4) 全組検査違反 0
   （quadsScanned 2,024,785・witnessVerified=true）+ 出版独立述語
   `scripts/verify_witness.py`（Python 完全整数・行列式述語族）で
-  **5/5 WITNESS-OK**（output/verify_witness_74to78.txt・a=74..78 全件。
+  **6/6 WITNESS-OK**（output/verify_witness_74to79.txt・a=74..79 全件。
   a=74..77 は出版証人の再検証を兼ねる）。
 - 入れ子・ボックス: `scripts/nesting_boxes78.py`（出版 nesting_boxes74.py
   と同一論理・範囲を a=78 まで適合・diff は範囲と docstring のみ）。
@@ -108,11 +112,12 @@ n=33 k=9 探索は知識トピック `_s33-n33k9-2312z/` のチェックポイ�
 
 - scripts/: extdiag_fast.js (1d593d7c)・ablib.js (04d82a10)・
   verify_witness.py (9c1346e3)・run_chainext78.sh・nesting_boxes78.py・
-  boxfaces_74to78.js
-- output/: extdiag_78x78_85.json（新規・本キット生成）・
+  nesting_boxes79.py（a=79 追加版）・boxfaces_74to78.js・
+  boxfaces_74to79.js（a=79 追加版・baseline に (42,76,85) を追加）
+- output/: extdiag_78x78_85.json・extdiag_79x79_86.json（新規・本キット生成）・
   extdiag_{74..77} 証人4件 + seed_extdiag_73x73_80.json (7fef3d35)
   （出版 2254z キットからの byte-copy・sha256 は MANIFEST 参照）・
-  step_78.log・verify_witness_74to78.txt（5/5 OK）・
-  nesting_boxes_out.json（入れ子5/5・boxes 73..78）・
-  boxfaces_74to78.json（baseline比較つきボックス面）
+  step_78.log・step_79.log・verify_witness_74to79.txt（6/6 OK）・
+  nesting_boxes_out.json（入れ子6/6・boxes 73..79）・
+  boxfaces_74to78.json・boxfaces_74to79.json（baseline比較つきボックス面）
 - MANIFEST-sha256: 全ファイルの sha256。
