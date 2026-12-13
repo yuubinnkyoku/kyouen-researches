@@ -240,6 +240,41 @@ stable set is now parametrized by 5 column constants per pattern.
   (sha256 4b4c92b2...) and unchanged from the pre-V5 run (V5 added
   checks only, no label changed).
 
+## Addendum 5 (same session, 21:45Z): complete census of the 4-stone H+L+L+R class - beyond-J/N states are exactly P041 and P106
+
+`q20_beyond.py` closes the question left open by addendum 4: are
+there other beyond-J/N 4-stone states besides P041/P106?
+
+**Box completeness (B1)**: a 4-stone H+L+L+R witness has params
+(a1, a2, f1, f2, e, g) with b = a1+a2+f1+f2-e-g forced (sum
+preservation) and inc form c*m+d, c = 2b+8(e+g). The class forces
+c >= 10 (a_i >= 0, f_i >= 1 give c = 2(a1+a2+f1+f2)+6(e+g) >= 10),
+and inc <= cap = 20m at large m forces c <= 20, hence
+b <= 10-4(e+g) <= 6 and a1+a2+f1+f2 = b+e+g <= 13. The enumerated
+box (a in [0..11], f in [1..11], e in [0..3], g in [1..4]) contains
+EVERY valid witness whose value can be <= cap at large m (validity
+is m-independent for m >= 26; observed max a1+a2+f1+f2 = 7).
+
+**Census results (all checks pass, BEYOND OK)**:
+- B2: exactly **17 valid witnesses** with value form <= cap in the
+  complete box = J-form 13 + N-form 2 + beyond 2.
+- B3: all 17 are param-identical to the 17 labeled H+L+L+R stable
+  patterns (13 J + 2 N + 2 beyond, exact match with addendum 4).
+- B4: the only beyond-J/N witnesses are P106 (a=(1,3), f=(1,2),
+  e=0, g=1, b=6, inc 20m-40) and P041 (a=(0,1), f=(1,2), e=1, g=1,
+  b=2, inc 20m) - both IN S20.
+- B5: ZERO beyond forms outside the 159 stable forms.
+- B6: all J/N-form witnesses have stable forms (13/13, 2/2).
+
+So at cap 20m the 4-stone H+L+L+R class is FULLY ACCOUNTED FOR:
+every valid witness with a reachable value form is one of the 17
+stable patterns, and **beyond-J/N states exist and are exactly
+P041 and P106 - no others are possible** (complete census, not an
+observation). The class contributes no unreachable witness states
+with reachable values.
+
+- Run twice, byte-identical (cmp).
+
 ## Value corollary (proved for m >= 111)
 
 The reachable value spectrum at cap 20m is exactly the 159 affine forms
@@ -270,6 +305,9 @@ m in {60, 100} (cap monotonicity), consistent with K2284.
 - scripts/q20_parity.py     - addendum 2: parity lemma verification
 - scripts/q20_label.py     - addendum 4: state-level column labeling
                               (V1-V4 per pattern + V5 class algebra)
+- scripts/q20_beyond.py   - addendum 5: complete census of the
+                              4-stone H+L+L+R class (box-complete;
+                              beyond-J/N = exactly P041 + P106)
 - scripts/q20_verify.py     - V1 re-extraction independence, V2 residual
                               listing, V3 attribution
 - scripts/{s0_minnorm_theorem,d2m_deep_census,d2m_deep_model,
@@ -279,8 +317,8 @@ m in {60, 100} (cap monotonicity), consistent with K2284.
 - output/q20-extract-run{1,2}.log, q20-theorem-run{1,2}.log,
   q20-boundary-run{1,2}.log, q20-verify-run{1,2}.log,
   q20-smallm-run{1,2}.log, q20-parity-run{1,2}.log,
-  q20-smallm2-run{1,2}.log, q20-label-run{1,2}.log - all runs twice,
-  byte-identical (cmp)
+  q20-smallm2-run{1,2}.log, q20-label-run{1,2}.log,
+  q20-beyond-run{1,2}.log - all runs twice, byte-identical (cmp)
   (q20-smallm2 = `q20_smallm.py 1`, the full [1, 111) range)
 - output/q20-patterns.json  - the 207 patterns (tag, schema, inc, canon)
 - output/q20-boundary.json  - the 127 boundary families + intervals
@@ -293,7 +331,7 @@ m in {60, 100} (cap monotonicity), consistent with K2284.
 
 Run order: q20_extract.py 5000 && q20_theorem.py && q20_boundary.py &&
 q20_verify.py && q20_smallm.py && q20_smallm.py 1 && q20_parity.py &&
-q20_label.py
+q20_label.py && q20_beyond.py
 (from the scripts directory; q20_patterns.json / q20_boundary.json /
 q20_boundary_small.json / q20_labels.json are written to the CWD and
 published here renamed with dashes as output/q20-patterns.json /
@@ -327,6 +365,10 @@ output/q20-boundary-small2.json).
   relations; family correspondences Type I / Omega / G-G2 / J-N are
   verified parametrization identities, and P041/P106 are the first
   stable states beyond every published named 4-stone family).
+- 4-stone H+L+L+R complete census (addendum 5): **computed**
+  (box-complete finite census: every valid witness with a reachable
+  value form is one of the 17 stable patterns; beyond-J/N states are
+  exactly P041 and P106, no others possible).
 - Value corollary (159 forms, mu table): **proved for m >= 111**.
 - 11x11 empty board remains UNKNOWN; this kit does not touch verdicts,
   the n11 lane, or generated regions; check.py/build.py not run
