@@ -59,6 +59,23 @@ relations:
 - 帰属する数学的主張（cap(9,9) ≥ 17・対角線列 a=1..9 の更新・a+7タイト性
   のa=9での不成立）は K2201 の該当セクションに記載。
 
+## 第三者検証（0150z 長期レーン・XCHECK-0150Z OK）
+
+- 独立検証キット
+  `research/experiments/2d-cap99-17-colprof6-0105z-thirdparty-xcheck-0150z-20261213/`。
+- 輸送pin: 22/23 byte-exact（READMEのみ差異: マニフェスト生成後に付録が
+  追記・付録を除く先頭99行の再構成がmanifest pinとbyte-exactで説明済み）。
+- エンジン再実行（全てms以外全フィールド一致）: (9,9)@17 SAT 431n・
+  (7,7)@14 SAT 28074n・(7,7)@15 UNSAT 686004n fresh・**再開完全性 (7,7)@15:
+  TIMEOUT(4s)中断×3＋再開で完走し全フィールドが非中断実行・出版値と
+  完全一致**（出版スイートの独立再現）・(8,9)@17 fresh SAT 3036866n
+  （証人配列も出版較正と一致）・出版pin colprof5（sha256 894cb0ff照合）
+  による(9,9)@17再現・出版pin verify_witness.py再実行byte-exact。
+- 独立幾何検証（新規実装・純Python整数Bareiss+外積共線・エンジン族・
+  出版verify_witness.pyとコード無共有）: (9,9)@17・(8,9)@17 両証人が
+  C(17,4)=2380全クアッド安全（WITNESS-OK）。
+- node-exact性・再開完全性・新エンジン非依存性の主張は第三者再現で確認。
+
 ## キット
 
 `research/experiments/2d-cap99-17-colprof6-0105z-20261213/`
