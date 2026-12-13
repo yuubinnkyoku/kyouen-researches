@@ -110,3 +110,35 @@ unreachable (scheduled task).
 4. Value-spectrum insertion of the quadratic values m(m+2)/2 /
    (m+1)(m+3)/2 at small m (connection to the K2286 §6 block-sporadic
    model).
+
+## Addendum 1 (same session, ~23:59Z): one-off ladder L_k (K2297)
+
+After publication, the session continued with resume candidate (1):
+structuring the remaining 797 one-offs.  Results, all machine-
+verified (oneoff_structure.py, 2 runs byte-identical, kit
+research/experiments/parabola-ddim-moment-curve-s0-oneoff-ladder-
+2259z2-20261213/):
+
+- Q/Q~ are the first two rungs of a quadratic ladder
+  L_k(m) = {-k-1} u [0,(m-k)/2-2] u [(m-k)/2+1,4m], m = k mod 2,
+  with inc = (m+k)(m+k+2)/2 (algebraic identity
+  inc = (k+1)^2 + m^2 - (h-1)^2 - h^2, h = (m-k)/2; machine-verified
+  for k = 0..12 at every well-formed m with h >= 1).
+- Presence (computed, [1,111)): one-off at EVERY m = k mod 2 in
+  [k+2, m_max(k)] (cap root of m^2-(38-2k)m+k(k+2) = 0); k = 0..9
+  give 108 states (36 Q/Q~ + 72 of the 797).  Absence outside
+  PROVED (inc > cap; k >= 10: discriminant 1444-160k < 0, never).
+  The k=0/k=1 rows reproduce K2296's Q/Q~ domains exactly.
+- Chain census of the remaining 797 (structure-based same-parity
+  chains with constant per-block-side shift delta): 785/797 on
+  len>=2 chains, 655/797 on len>=3, 28 states reach len 14.  All 66
+  chains of len>=5 have EXACT quadratic inc; 57 with leading 1/2.
+  Dominant shift (0,..,0,1,1,8) = the Q~ shift type.  Off-ladder
+  m^2/2-class families exist (e.g. inc = m^2/2+3m, even [8,34]).
+- Negative method lesson (control-verified): canon-path matching
+  links NOTHING even for Q itself (its canonical chain length
+  grows with m); structure-based clustering rediscovers Q (19) and
+  Q~ (16, m=5..35, degenerate m=3 head separate) as the C0 control
+  before any claim about the 797.
+- Published: K2297 + kit + this addendum.  check.py/build.py not
+  run (no repo checkout, fast-lane convention, disclosed).
