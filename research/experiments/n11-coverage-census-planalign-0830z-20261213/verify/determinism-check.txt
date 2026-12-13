@@ -1,0 +1,19 @@
+determinism check (2026-12-13 0830Z plan-align census edition)
+method: pinned parsers run twice (run1 via run_parsers_0830z.sh, run2 direct);
+all output files and stdout logs compared byte-exactly.
+
+19ac3134957f0ad4ea5a03bfcc460304616dbe5ef7940ad6cb3770283b8fc525  output/class-planner.csv
+b05ecb558bf1f4f76fde7f45a834762c5c8431da81f82d83cd092471529ef139  output/closed-groups.csv
+88e47b5f4839913a04bba5a9c78f59b738cf9a7b37fc590bb8a6231179d77bba  output/closeout-queue.csv
+309e73950acfb6fa6a0193747fa42bfbf21ca5cc02c1a1f56e468697562bf1c9  output/key-secured-gain.txt
+fa74472cf844c283b03c6d0c9cb02bea1dbfeb452df9abc80b056477bfa74039  output/ledger-v2-report.txt
+165d81f0ff2ded74029bbc5d91c6d0360f351b6717dc3b761c0c7525aadae909  output/plan-align-summary.txt
+9bdb603ea2ea56932a67aef2993a12a83e38a711e691e8fdeebe09c66b74807b  output/plan-align-classes.csv
+a36c479867f6204423f00df981f76d4eeb6ad2168381957185b4d8c52907c1b5  output/plan-align-queue.csv
+e5fdad302db804403e0d8b85cb6eb8667bd15a64aa5cdcb3e9af0d89026c0130  output/plan-align-per-root.csv
+fe1fd68fe467e4603d62933822b3627726c145b6b9e24a5c6b3dc212fce339e2  verify/parser-run1.ledger.log
+4ee2ad79495eced53a5deb54a9b1dd8b9c86a09f5e0ad76e8032f73df3697331  verify/parser-run1.planner.log
+19bd73333d9650615f1e6810287e23cd2849f14001cac8ad5ffd5af6dc64c981  verify/plan-align-run.log
+
+run1-vs-run2 byte comparison: 9/9 output files identical, ledger/planner
+stdout logs identical, plan_align stdout log identical (cmp). RESULT: PASS
