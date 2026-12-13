@@ -59,17 +59,40 @@
   （README・scripts/xcheck_k2237.py・output 3種・MANIFEST-sha256）。
   K2237 は 7実装系統化として amend。
 
-## 3. エピステミクス
+## 3. 生存盤 D 構造の機械 tabulation → Theorem B+/D の発見（第2成果）
+
+複数セッションで繰り越されていた「生存盤 D 構造の機械 tabulation」
+（0350z 候補③）を実行したところ、表化を超えた新規定理級の結果を得た。
+
+1. **19 moment-survivor の統合表**（18盤 [4,10⁷] + k=115,965,452）:
+   D 因数分解（独立 Pollard rho+試除）が出版と係数単位一致・
+   全奇素因数が Q(√−7) 分裂素数・Theorem B/C 全 PASS・
+   moment 合同式 D|N+2A·S² を出版候補全てで再検証・パリティ OK。
+   k=115,965,452 の Theorem C PASS は初出。ALL_OK・wall 29.0s。
+2. **Theorem B+（g の完全決定・新規）**: すべての budget-1 境界盤で
+   g = gcd(2A,D) = (4 if 4|k else 2)·(7 if k≡6 mod 7 else 1) ∈
+   {2,4,14,28}。k=4..299,999（224,997盤）で不一致 0。
+   K2233 Theorem B の精密化。
+3. **Theorem D（g_not_div_N kill の類決定・新規）**: k≡6 mod 7 の
+   境界盤は n_b≡5 mod 7 ⟹ 7∤N ⟹ 全数無条件 kill。k≢6 mod 7 では
+   v₂(N)≥2 よりこの kill は発動不能。**K2236 出版の g_not_div_N
+   kill 96,974,329 が窓 [94,906,269,10⁹] 内の類の個数と厳密一致**
+   （kill ヒストグラムの完全説明）。将来の掃引は境界盤の 1/7
+   （≈14.3%）をスキップ可能。
+4. 出版: キット `parabola-survivor-d-table-0600z-20261213/`（5ファイル）+
+   K2238（proposition/proved）。
+
+## 4. エピステミクス
 
 - **11×11 空盤は UNKNOWN のまま**（本セッションの全成果は放物線盤の
   計数下界とその検証基盤にのみ影響）。
 - counting-feasible は存在主張ではない。K 番号は仮番号。
 - n34/n35 の k=9 探索は 0547z レーン所有（進行中・未決着）。
 
-## 4. 次回への繰り越し
+## 5. 次回への繰り越し
 
-- 生存盤 D 構造の機械 tabulation（19 moment-survivor の D 因数分解・
-  (−7|p)=1 確認・g=gcd(2A,D) 表化）: 複数セッション未着手の繰り越し。
 - b1 (10⁹,10¹⁰] 延伸判断: 掃引 ~4h・survivor 密度 1/6.8×10⁸ から
   判断文書化（b2 は 0535z fastlane が k≤3×10⁴ 拡張済み）。
+  **K2238 Theorem D により k≡6 mod 7 類（境界盤の 1/7）は
+  スキップ可能で約 14.3% 高速化**。掃引実装に反映のこと。
 - n34/n35 の ckpt・状態回収は 0547z レーン主導で実施。
