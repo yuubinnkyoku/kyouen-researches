@@ -1,0 +1,16 @@
+# validation q3_feasible_fast vs q3_feasible_count:
+#  k=4 S=0: fast=True count=True expect=True OK
+#  k=4 S=1: fast=True count=True expect=True OK
+#  k=4 S=2: fast=True count=True expect=True OK
+#  k=4 S=3: fast=True count=True expect=True OK
+#  k=4 S=4: fast=True count=True expect=True OK
+#  k=8 S=0: fast=True count=True expect=True OK
+#  k=8 S=4: fast=True count=True expect=True OK
+#  k=11 S=3: fast=True count=True expect=True OK
+#  k=12 S=0: fast=False count=False expect=False OK
+#  k=16 S=0: fast=True count=True expect=True OK
+#  k=19 S=3: fast=True count=True expect=True OK
+#  k=28 S=1: fast=False count=False expect=False OK
+#  k=56 S=16: fast=False count=False expect=False OK
+ALL OK
+fuzz fast-vs-count on random boards (all moment candidates): mismatches=0
