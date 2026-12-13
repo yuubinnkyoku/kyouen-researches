@@ -1,0 +1,5 @@
+# budget-0 integrality scan: k ≡ 1 (mod 4), 5 <= k <= 1000000
+# boards checked: 249999
+# integer (paper argument does NOT kill): 1
+  k=5 n=7 sumsq=70 (feasible-by-this-argument-only)
+# non-integer (killed by paper proof): 249998 (first at k=9)

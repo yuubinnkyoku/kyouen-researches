@@ -1,0 +1,35 @@
+# multi-modulus pigeonhole scan: k=9, n=43..46, q=2..13
+n=43 k=9: counting-feasible for all q=2..13 (min feasible distributions 6)
+n=44 k=9: counting-feasible for all q=2..13 (min feasible distributions 4)
+n=45 k=9: IMPOSSIBLE (infeasible at q=11)
+n=46 k=9: IMPOSSIBLE (infeasible at q=2)
+# sanity: published n=32 9-point witness residue distributions:
+   q=2 c=[4,5] feasible-for-witness=true
+   q=3 c=[1,3,5] feasible-for-witness=true
+   q=4 c=[3,3,1,2] feasible-for-witness=true
+   q=5 c=[2,2,2,1,2] feasible-for-witness=true
+   q=6 c=[0,2,3,1,1,2] feasible-for-witness=true
+   q=7 c=[1,2,0,1,3,1,1] feasible-for-witness=true
+   q=8 c=[1,2,0,1,2,1,1,1] feasible-for-witness=true
+   q=9 c=[0,2,1,0,0,2,1,1,2] feasible-for-witness=true
+   q=10 c=[2,1,1,1,0,0,1,1,0,2] feasible-for-witness=true
+   q=11 c=[0,2,1,0,1,0,0,1,2,0,2] feasible-for-witness=true
+   q=12 c=[0,1,1,0,1,1,0,1,2,1,0,1] feasible-for-witness=true
+   q=13 c=[0,1,0,1,0,0,4,0,0,1,1,0,1] feasible-for-witness=true
+# multi-modulus pigeonhole scan: k=10, n=62..64, q=2..13
+n=62 k=10: counting-feasible for all q=2..13 (min feasible distributions 4)
+n=63 k=10: counting-feasible for all q=2..13 (min feasible distributions 2)
+n=64 k=10: IMPOSSIBLE (infeasible at q=9)
+# sanity: published n=32 9-point witness residue distributions:
+   q=2 c=[4,5] feasible-for-witness=true
+   q=3 c=[1,3,5] feasible-for-witness=true
+   q=4 c=[3,3,1,2] feasible-for-witness=true
+   q=5 c=[2,2,2,1,2] feasible-for-witness=true
+   q=6 c=[0,2,3,1,1,2] feasible-for-witness=true
+   q=7 c=[1,2,0,1,3,1,1] feasible-for-witness=true
+   q=8 c=[1,2,0,1,2,1,1,1] feasible-for-witness=true
+   q=9 c=[0,2,1,0,0,2,1,1,2] feasible-for-witness=true
+   q=10 c=[2,1,1,1,0,0,1,1,0,2] feasible-for-witness=true
+   q=11 c=[0,2,1,0,1,0,0,1,2,0,2] feasible-for-witness=true
+   q=12 c=[0,1,1,0,1,1,0,1,2,1,0,1] feasible-for-witness=true
+   q=13 c=[0,1,0,1,0,0,4,0,0,1,1,0,1] feasible-for-witness=true
