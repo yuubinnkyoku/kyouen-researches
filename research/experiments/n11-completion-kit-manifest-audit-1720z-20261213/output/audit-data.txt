@@ -1,0 +1,353 @@
+##### KIT n11-16513-lane-completion-1000z-20261213
+----- MANIFEST-sha256
+030c533b31d61e9a4fbaa6ae7dbaa2afc29cfd2d79303fbef65f4dacc16af1b1  README.md
+bd9cd1331400015f15ce3ca18f9965699082ca69715c94aceab5c5d236ad9148  session-log-addendum.md
+d2f64b3e07bcc47f80cc25c99c724bd8722be7cfaa96519e9bfe471210441e5e  session-log.md
+9bcad35cd5dad3d76c66b326e4828bfb6d6e5ec380eced4391624d5f5678a2ac  input/lane-output-gather-16513.txt
+d0b72c76191a80fdc8cc3d8ed699d2b0ed3068d4a244f3b122be30020bbfbceb  output/build.log
+49a646b87f149dec38272c7878103417c7fe1a234ac753c216d559d56fba3651  output/crosscheck-1050z-dualkit-byte-identity-closure.md
+55e962d3ddc846dc54e379b23a80bc080ec6f84deed4224799a852d338210049  output/crosscheck-1050z-pincheck-reproduction.md
+30b2038ca348edda0b07d0be87d06678cd46fd045f2887f238588e50b6413b4c  output/raw-gate-passes.txt
+4b89a015de4b6545c43e8b5e1a28fa4feb90a6c0b3407dbe4fb4d88d17f46977  output/raw-k18cal.txt
+6647e5b248ca3a85f40ec1f77ad2ecf3dab5306549dde74924c4c311c21865bd  output/raw-third.txt
+a56c439c1ca6f81f1aa26fd84917d2227fe6791136c6a4f7eaaf69373376ac2c  output/results-gate-16513.csv
+d5e40cd18a1ccbec55dc3f278f6ed9e30ea32b9b3f91b85850e228ca9b483736  output/verify-report-16513.txt
+a61554bf944932d804a88c553cbe181c70f1537f70fdf859b283c850e0a2df9c  scripts/assemble_lane16513.py
+12268bb4433694acda61eb55bad355c840c3ff31559e94a0d145a2b3035df1cb  scripts/build_gather.sh
+9c5964b98342b83f63c600b9478912d1195ed551a7df3f8f09c5618b486f95ae  scripts/consolidate_lane16513.py
+0b321235479462aca55f7b8c37783ce72e337c725830e3b29074274b24d3dfb6  scripts/gen_manifest.py
+653a1010b578870de100c8dc51e167e0357a1ba7eacb7d90af32a34cc80f1b0f  scripts/lane16513.sh
+4b7319cc3b5f61474617abbb98414ced72c2b6b93ab68cbcae391805bfbf337c  scripts/pincheck_lane16513.py
+----- TREE FILES
+MANIFEST-sha256
+README.md
+input/lane-output-gather-16513.txt
+output/build.log
+output/crosscheck-1050z-dualkit-byte-identity-closure.md
+output/crosscheck-1050z-pincheck-reproduction.md
+output/raw-gate-passes.txt
+output/raw-k18cal.txt
+output/raw-third.txt
+output/results-gate-16513.csv
+output/verify-report-16513.txt
+scripts/assemble_lane16513.py
+scripts/build_gather.sh
+scripts/consolidate_lane16513.py
+scripts/gen_manifest.py
+scripts/lane16513.sh
+scripts/pincheck_lane16513.py
+session-log.md
+
+##### KIT n11-16513-lane-completion-1050z-20261213
+----- MANIFEST-sha256
+931fb74504d4ae7dc4afc4a85ecae8ef4ff7d12e4731d9e1fa05a81d671f41b0  README.md
+1673e827e634c1c7811e33192785177061af4acffbf831a01a4fc53251a95c4b  session-log.md
+9bcad35cd5dad3d76c66b326e4828bfb6d6e5ec380eced4391624d5f5678a2ac  input/lane-output-gather-16513.txt
+f7e896b8c6dacdfdb005e8b00256ad99d36db87e8e25b2e9ebbfd5d33bf413fe  input/rows651-703-facts.txt
+6586312ed8fe193c71d06333ce039ebe7a103fd3553ea71e94e86b14152cbfbc  input/third-pins-131st-premeasure.csv
+ac095e02a74fc406796cf09cf6d298f31a59a5274e18774a9d2d964e7ced0c1e  output/gather-fidelity.txt
+7ff9a0448fe4a5473d787f24e79c9205fb7ef9595b76e7f4a3e99a92bac81495  output/pincheck-16513.txt
+30b2038ca348edda0b07d0be87d06678cd46fd045f2887f238588e50b6413b4c  output/raw-gate-passes.txt
+4b89a015de4b6545c43e8b5e1a28fa4feb90a6c0b3407dbe4fb4d88d17f46977  output/raw-k18cal.txt
+6647e5b248ca3a85f40ec1f77ad2ecf3dab5306549dde74924c4c311c21865bd  output/raw-third.txt
+a56c439c1ca6f81f1aa26fd84917d2227fe6791136c6a4f7eaaf69373376ac2c  output/results-gate-16513.csv
+d5e40cd18a1ccbec55dc3f278f6ed9e30ea32b9b3f91b85850e228ca9b483736  output/verify-report-16513.txt
+a61554bf944932d804a88c553cbe181c70f1537f70fdf859b283c850e0a2df9c  scripts/assemble_lane16513.py
+12268bb4433694acda61eb55bad355c840c3ff31559e94a0d145a2b3035df1cb  scripts/build_gather.sh
+9c5964b98342b83f63c600b9478912d1195ed551a7df3f8f09c5618b486f95ae  scripts/consolidate_lane16513.py
+a7baf632b626a97b0479c150db89f3a6b717a5b3b7391f8c0d1bec9ac7c87524  scripts/gather_fidelity.py
+0b321235479462aca55f7b8c37783ce72e337c725830e3b29074274b24d3dfb6  scripts/gen_manifest.py
+653a1010b578870de100c8dc51e167e0357a1ba7eacb7d90af32a34cc80f1b0f  scripts/lane16513.sh
+2e7a5fc690ce69986f69203647192d5c561c68d34d1ce6f18fd7bd6942f72288  scripts/pincheck_16513.py
+4b7319cc3b5f61474617abbb98414ced72c2b6b93ab68cbcae391805bfbf337c  scripts/pincheck_lane16513.py
+----- TREE FILES
+MANIFEST-sha256
+README.md
+input/lane-output-gather-16513.txt
+input/rows651-703-facts.txt
+input/third-pins-131st-premeasure.csv
+output/gather-fidelity.txt
+output/pincheck-16513.txt
+output/raw-gate-passes.txt
+output/raw-k18cal.txt
+output/raw-third.txt
+output/results-gate-16513.csv
+output/verify-report-16513.txt
+scripts/assemble_lane16513.py
+scripts/build_gather.sh
+scripts/consolidate_lane16513.py
+scripts/gather_fidelity.py
+scripts/gen_manifest.py
+scripts/lane16513.sh
+scripts/pincheck_16513.py
+scripts/pincheck_lane16513.py
+session-log.md
+
+##### KIT n11-20418-lane-completion-1410z-20261213
+----- MANIFEST-sha256
+6541cd54724a26bb28dbd099b8e7ce14cc2281545f11f696a78c94c0dee4aeb9  ./README.md
+584e1628ffc069ea57065e7783285b2ab9bcf2fff52b828c91941a21a8c105f5  ./input/lane-output-gather-20418.txt
+c787052e7daca281cf375931ca6106528ed5767f36eba62539f897e6d4e9a7d4  ./output/build.log
+58cb369ce75b97fd15de791d1e3b6146086f243c05252efaa2f6e89a672b133c  ./output/lane20418.log
+258a2af5e806a114525c96fb9cf94cfc5712b20b9f482c07cf3bbcc59acf70c5  ./output/raw-gate-passes.txt
+abc193042c2a4ca9faaa40fb2c7ed0a3e6a84578719cec25e01f54d00b7b6de7  ./output/raw-k18cal.txt
+755aca74c1e82f4c61f53c7374f698c3050e59eb2d27f1ff37ba2d9a8feea939  ./output/raw-third.txt
+503847b7d144c4d8aaa727fc7acb375afcb2c28011efe1f82f7d3b6489898e47  ./output/results-gate-20418.csv
+1da6ef2bebf170237f991dc3d84b90354c637d01bfb2bc840c0972a4be3bf564  ./output/verify-report-20418.txt
+80ff32bba0b32d9025e955b308843a7f714b95df62aa73bb897417d7529237a8  ./scripts/assemble_lane20418.py
+b7b11aefa761eee82b88f0eedd25da3dd47beaff975ac6c38491f02db9c89115  ./scripts/build_gather_20418.sh
+a4ea00c03a0c94cb3f22223fa0e6674021aad2ee8235a9ce281c830981fe134c  ./scripts/consolidate_lane20418.py
+0b321235479462aca55f7b8c37783ce72e337c725830e3b29074274b24d3dfb6  ./scripts/gen_manifest.py
+47e8e526acfeb59a0aeb004e133226ef5bba83a685a3bd6e246e034af26b3282  ./scripts/lane20418.sh
+091c440236528f36034a7128bb0240d875f12fd176b21d2395ce1a1775f0b871  ./scripts/pincheck_20418.py
+21a66c50fb424eab939bddc9dcf31b9bbf43d59b32a7e60eed9b1dc5737b1d75  ./scripts/verify_gather_parse_exact.py
+----- TREE FILES
+MANIFEST-sha256
+README.md
+input/lane-output-gather-20418.txt
+output/build.log
+output/lane20418.log
+output/raw-gate-passes.txt
+output/raw-k18cal.txt
+output/raw-third.txt
+output/results-gate-20418.csv
+output/verify-report-20418.txt
+scripts/assemble_lane20418.py
+scripts/build_gather_20418.sh
+scripts/consolidate_lane20418.py
+scripts/gen_manifest.py
+scripts/lane20418.sh
+scripts/pincheck_20418.py
+scripts/verify_gather_parse_exact.py
+##### KIT n11-7791-lane-completion-1200z-20261213
+----- MANIFEST-sha256
+ea44b2925b13ec83d5d061c379f0874cb6476af35a196ed4ff229fd84d959c06  README.md
+d205ff407396b65e5e0c589d7da13d62520289ac146316e054a40b35ce21373a  input/lane-output-gather-7791.txt
+387e2d122b0b4a2af22a0aba9e1819bc298c70b09d3c89ef0860423dbc5af90b  output/build.log
+c1c5cb156b5ead9be4120a742d32f6ebe72ea1bc964bf3e32a8b556fbf53532e  output/lane7791.log
+50c50d800618164c4cfcdcdbab12244348efb573cb29566123cabc6a201398e9  output/raw-gate-passes.txt
+2c322018b1f4fd9ba7b3e979cbc336540f60213d6876b6896b7f1db15bd1b135  output/raw-k18cal.txt
+aec7cab375e6434d6e49c27e9b0a8f2ce142b033c5ae05e5a8dbb98d9cd9b5e9  output/raw-third.txt
+e7788b30668e8bfc67e9bdf4bcd266167cac0699efb731ac86eec2b8d31309b1  output/results-gate-7791.csv
+89921d9456573d9fc7077ba55e124165e3d02db75278ea9d3d5847cafd100c18  output/verify-report-7791.txt
+7381b49db751239351f6e3c4c9e8befac003559a251ee7e2a8db2719cfa9c8c3  scripts/assemble_lane7791.py
+5a42acee2ffc2e1f055b79fd221e4453d1714e2721fa4e842e5b836bdd25e4e0  scripts/build_gather_7791.sh
+b10b0af8dd360ded9c7b9f617a86cd4d102f38656a012040d537f12fb68d39f9  scripts/consolidate_lane7791.py
+0b321235479462aca55f7b8c37783ce72e337c725830e3b29074274b24d3dfb6  scripts/gen_manifest.py
+4f967dbe64adae676b7b208b45ac59448f6b7c621b9aef8e9f57ecf9a948f50e  scripts/lane7791.sh
+3c7849aa96c29a171cb66499ef419e29fb60a632c54627f7d33e6fcc984f2f6c  scripts/pincheck_7791_completion.sh
+21a66c50fb424eab939bddc9dcf31b9bbf43d59b32a7e60eed9b1dc5737b1d75  scripts/verify_gather_parse_exact.py
+----- TREE FILES
+MANIFEST-sha256
+README.md
+input/lane-output-gather-7791.txt
+output/build.log
+output/lane7791.log
+output/raw-gate-passes.txt
+output/raw-k18cal.txt
+output/raw-third.txt
+output/results-gate-7791.csv
+output/verify-report-7791.txt
+scripts/assemble_lane7791.py
+scripts/build_gather_7791.sh
+scripts/consolidate_lane7791.py
+scripts/gen_manifest.py
+scripts/lane7791.sh
+scripts/pincheck_7791_completion.sh
+scripts/verify_gather_parse_exact.py
+
+##### KIT n11-19299-lane-completion-0758z-20261213
+----- MANIFEST-sha256
+e92899f041e5e5e27e128e1563cf52c15afa7103984a06c5707355b126e3d47d  README.md
+563951b996778fe75511571b8f6bb75cd432a641c2a7b3ff5e93a5528bd3e439  input/lane-output-gather-19299.txt
+cb6ca4267f3612863e771a5517f2d3bc40122b08b280f25380b19c1148de44a0  output/raw-gate-passes.txt
+fae0d4883aa01be4b01d40eb17212d3af107e1e51a6e2a0d878f2034b4e42428  output/raw-k18cal.txt
+63ad93caf8407b2c66cf0eaa9e94879aeddc36acecb2b6b64b7265bed108e23c  output/raw-third.txt
+17c5cd6f97ca69007ec45081ea0914a434960aec7260e30d18461d265596ae7f  output/results-gate-19299.csv
+752bf0a93b798a947c0a80923fc5b41ba4ced69c98264a6987a3ae073c9a653c  output/verify-report-19299.txt
+df298ce498b528c33d728e67c9fb7a17406382174b5087974f6ef123926b58ba  scripts/assemble_lane19299.py
+41b84a2728cd85621ac8b874d0b0ac92eb2db2f008ce796350eaf37c7e9e30cb  scripts/consolidate_lane19299.py
+0b321235479462aca55f7b8c37783ce72e337c725830e3b29074274b24d3dfb6  scripts/gen_manifest.py
+9cf0d99c644ca865169716780967cb96ebe10fde4edfcaa399e81e31511c2d17  scripts/lane19299.sh
+3d775277ed0ff6211fa1ee768520814436da29bf213029ca29926d546d2aeb5a  session-log.md
+----- TREE FILES
+MANIFEST-sha256
+README.md
+input/lane-output-gather-19299.txt
+output/raw-gate-passes.txt
+output/raw-k18cal.txt
+output/raw-third.txt
+output/results-gate-19299.csv
+output/verify-report-19299.txt
+scripts/assemble_lane19299.py
+scripts/consolidate_lane19299.py
+scripts/gen_manifest.py
+scripts/lane19299.sh
+session-log.md
+
+##### KIT n11-20417-lane-completion-0815z-20261213
+----- MANIFEST-sha256
+b76b8a42788e307ae15158c41931d8150068d2c0fbe314c8c4ff22e8dc58b037  README.md
+c0f6f9b1f464019c13992cd7e649d43fc32bf441167991fdcf444c3c8398b52e  input/lane-output-gather-20417.txt
+f8f2e83f017997530818d276b5a8ef6b0dd9b0604e93e603fd75fc4fc1d41ca8  output/raw-gate-passes.txt
+02502b1ef98e5906bbaf759966513b23f59d726d12461251a242230f25b0dcef  output/raw-k18cal.txt
+5b4174a913415b89c43603a6c32fbdbed0968541930319fbfa50ee9675f90c66  output/raw-third.txt
+2cd3dd1231112966783d0e6c57dcba00324a1c67e57a31a868cfed518cc13e3c  output/results-gate-20417.csv
+5674471024331cbc8e2556903e8a1d3032077b285ee29c72b2e02e40f5bad619  output/verify-report-20417.txt
+ae18d22969ef6213d3c2bff6d8d710e5da13efebd6a7f403d4441570cc0e1d50  scripts/assemble_lane20417.py
+b514f6ff69468ce71dcc576cf059cc6104eed1572b0e4903037e28b9bedf709f  scripts/consolidate_lane20417.py
+0b321235479462aca55f7b8c37783ce72e337c725830e3b29074274b24d3dfb6  scripts/gen_manifest.py
+62fa9fe5d1065ef2980d2af1ae0bad5f0ac2ede44fa4ff75d00307939bc81790  scripts/lane20417.sh
+da036ed70e6dedc3d94d451e3901c8a4348ce0c4c51f00e85438ba5ca6038ac2  session-log.md
+----- TREE FILES
+MANIFEST-sha256
+README.md
+input/lane-output-gather-20417.txt
+output/raw-gate-passes.txt
+output/raw-k18cal.txt
+output/raw-third.txt
+output/results-gate-20417.csv
+output/verify-report-20417.txt
+scripts/assemble_lane20417.py
+scripts/consolidate_lane20417.py
+scripts/gen_manifest.py
+scripts/lane20417.sh
+session-log.md
+##### KIT n11-11779-lane-completion-0330z-20261212
+----- MANIFEST-sha256
+9f4d5e581242a81ffaec4b869a63ae4f25ebe8edffe512a18b5d8e51c9e75e30  README.md
+11f2b58fbf7d015d84fde96a21803085a28f63239c74d34a9098a42185b20a23  session-log.md
+ce769fc67aef7e053b1dedcb163e4ada9a3e5321f481bcfe7b99e7788e16b9be  input/lane-output-gather-11779.txt
+9ecbedf6faaa720f0ad4c50a6f6f7fb2d1a659775383cf91bdb2e383ae505626  input/obligations-prereg-11779.csv
+ff447325b7e0f1e7e6e281156b75cbf01fa7f02e5e28f7a348fdd74e138d5628  input/queue-drain-expectations.corrected.csv
+376822970877d94340c932356314ae64960a5b0de5b3c88258ef99314d6ec1a3  input/stage4-11779-census-expectations.txt
+e024580fe79861493d9ad767a2426707be176c37255239f7295f24027e260f38  output/raw-gate-passes.txt
+97f54ace693ab220446a560dc98efc1c3c3b20aad79a9c59d49d3556e68af0f8  output/raw-k18cal.txt
+db2c60814997ebc40ae7de7436e4b26957f00ff95058a335aa0eb48e229c121e  output/raw-third.txt
+962e58c9e1a883fcb9d8ea21cb1e409f87e0ea32a97ca0d22eb07205f074a240  output/results-gate-11779.csv
+926186c3d009b099a6e66896d5136ed5c26c37326e13eecf5a82353ed3f4d926  output/verify-report-11779.txt
+f2c86bae78a4ac57e9eedda0002e52283a69cd5e59cb8ce1e4be276832812acc  scripts/build_gathers_11779.py
+728228c549e2b2cad732d5df18a6cc92e9e54f6d145acaf2abb5f491c33d5653  scripts/final_11779_census_owner.py
+d306befc557fcf6f7e3b2ab329cb7acd89287cf45c69299d89aa13d262df128a  scripts/obligations_lane_side.py
+98e4fb2f6d6a8ae27a8fe662219709b2ccf8afd9ec93dd43cb1b8c26268aacff  verify/census-run1.log
+98e4fb2f6d6a8ae27a8fe662219709b2ccf8afd9ec93dd43cb1b8c26268aacff  verify/census-run2.log
+d71f7d9cd961d1ee1924722c581cb95b0d15c4d9b0d4ca398af0b8b3d5a2662f  verify/obligations-run1.log
+d71f7d9cd961d1ee1924722c581cb95b0d15c4d9b0d4ca398af0b8b3d5a2662f  verify/obligations-run2.log
+----- TREE FILES
+MANIFEST-sha256
+README.md
+input/lane-output-gather-11779.txt
+input/obligations-prereg-11779.csv
+input/queue-drain-expectations.corrected.csv
+input/stage4-11779-census-expectations.txt
+output/raw-gate-passes.txt
+output/raw-k18cal.txt
+output/raw-third.txt
+output/results-gate-11779.csv
+output/verify-report-11779.txt
+scripts/build_gathers_11779.py
+scripts/final_11779_census_owner.py
+scripts/obligations_lane_side.py
+session-log.md
+verify/census-run1.log
+verify/census-run2.log
+verify/obligations-run1.log
+verify/obligations-run2.log
+
+##### KIT n11-20423-lane-completion-1000z-20261213
+----- MANIFEST-sha256
+ca89a08516e2fd684ca47c49c4031d983cb6e82a1d7be0fb373a433fdfe4d056  README.md
+b53ea2aaf9740cb3854321d97d4d178960a768566dd9cbd5a5d0ad5a2d4342f3  session-log.md
+ab9c1d9dc49d841b05de0e8a78e3882a028a203fcc3c1f536b8a9849e6f00bd5  input/lane-output-gather-20423.txt
+6c5845d05a07a0928135aef39285eb87898a3b771964ace83e9ba08633db8d2c  input/gap-rows-r6910-r6912/r6910.15000000.pp1.out
+6c5845d05a07a0928135aef39285eb87898a3b771964ace83e9ba08633db8d2c  input/gap-rows-r6910-r6912/r6910.15000000.pp2.out
+6c5845d05a07a0928135aef39285eb87898a3b771964ace83e9ba08633db8d2c  input/gap-rows-r6910-r6912/r6910.15000000.pp3.out
+0c324e3944c733a69dab2d717a42e1143ce915d09285dceb2bd883dec3044c54  input/gap-rows-r6910-r6912/r6910.15000000.pp4.out
+65d65de3e84a95c398838cd6889d9f6af0ee8513ed8d5d10cbd8e3deee59f53c  input/gap-rows-r6910-r6912/r6910.done
+6f8123fc77a246ed02fa12eff12c14e45c8ca21176a93f580e8103dfe52fd76a  input/gap-rows-r6910-r6912/r6910.third.A.15000000
+1c5b1f8d5615876435428079eaa04669582acf9762cf75e21a560ff06d0d094c  input/gap-rows-r6910-r6912/r6910.third.B.15000000
+d08232eed2df9b9598ce68cf009d4a54bff9dae79a6fad978b41e6806a0d19d1  input/gap-rows-r6910-r6912/r6910.third.done
+91c46372ea84c4c2910358ef3526b519e81d567a3806ecf0278f9c318435d9f6  input/gap-rows-r6910-r6912/r6911.15000000.pp1.out
+5203979e780242970e3625fdb42f13af63c5a7e3b9d45389131da7eeb244f284  input/gap-rows-r6910-r6912/r6911.15000000.pp2.out
+59dfedf4b5d7dc14f38699eefda9ec3e80ec541b8f6664a41034aba5dee3d8b2  input/gap-rows-r6910-r6912/r6911.15000000.pp3.out
+5203979e780242970e3625fdb42f13af63c5a7e3b9d45389131da7eeb244f284  input/gap-rows-r6910-r6912/r6911.15000000.pp4.out
+3fa1cafe283d159072eacc9ff027c5a596a966bb972d05b76394ed05c8bff381  input/gap-rows-r6910-r6912/r6911.done
+4430a23c51bc42d842ca28165ac9fed1d11c382b7d941bf3c675a82ffc40addb  input/gap-rows-r6910-r6912/r6911.third.A.15000000
+61d248d15ae590e320e98584e02ac9e6420999381086b7f1c9f40cbc15a7bbcc  input/gap-rows-r6910-r6912/r6911.third.B.15000000
+772304dbc3930bcfd5c53ead17143572f37f310dd68890abcf843defbd66fb3e  input/gap-rows-r6910-r6912/r6911.third.done
+07910325327a9676256c3bdb4e02e15a3efd0dfdb6699389cd6bdfbe4fb22618  input/gap-rows-r6910-r6912/r6912.15000000.pp1.out
+c81f98bdca2af5d1401a06674b2f835f09b230cb99e6133e33259fefde64437e  input/gap-rows-r6910-r6912/r6912.15000000.pp2.out
+24a9438799aedc12bb1ce2cf0e607d67a6ca4d931572a6571697a5f0372e636c  input/gap-rows-r6910-r6912/r6912.15000000.pp3.out
+eae06db60e5007ec52fb0f0ab25fa651442de0b2c8c32fbec5b100a4e5b7bdce  input/gap-rows-r6910-r6912/r6912.15000000.pp4.out
+124e3ad7d0d18ae4c8738357d0a52c4347a53465cc491f8cb457f6ab3863f75a  input/gap-rows-r6910-r6912/r6912.30000000.pp1.out
+901b39cc0167271b9f0a13c60ebc80ba8af77a7833402f4cbae71c279dcf68c6  input/gap-rows-r6910-r6912/r6912.30000000.pp2.out
+d4318968eb36ffadff12b1a339426bb9321b97a10e08c61a208420e9fa99e157  input/gap-rows-r6910-r6912/r6912.30000000.pp3.out
+84d7431456fa35763c0715004552460e7c41291508a29a8e5315d0f317b1c074  input/gap-rows-r6910-r6912/r6912.30000000.pp4.out
+eb04d4f1c35d19cff1168a4a093495d004d79a7504cc1be1661f6378b3498c4b  input/gap-rows-r6910-r6912/r6912.done
+0323ab7158b941b36fd558f133b8868fdc07e487a5fc27a84535e77e50548e1d  input/gap-rows-r6910-r6912/r6912.third.A.15000000
+d9447440ec8a15a2e1802151061c86e2ee724d0cfbf0aad8698fef72ff06558d  input/gap-rows-r6910-r6912/r6912.third.A.30000000
+09b75537b26ee2b74d97e3726d8a8dfa5708d219407d10cabe4f9621f8ee41dd  input/gap-rows-r6910-r6912/r6912.third.B.30000000
+7b3b77d3cf06ced62bce034a4030064069eedfd876dae593c2c2da0754b88ee0  input/gap-rows-r6910-r6912/r6912.third.done
+e64da26e9ff594899f4966882ff729817115cfeb8e38337964795cb2d8a3f090  output/build.log
+bbc6243d68854c01b8f14d33a82fe3a0f15957d4cc0f66fba846615ce61954a3  output/raw-gate-passes.txt
+e339f03dc505a82b6cc82cb510a87e93a0a72fdf08aba1f136db0212a69af778  output/raw-k18cal.txt
+3eb431071409cad96058844a91ff49fec51dd2e09ad6719b72061727bb2fbe9d  output/raw-third.txt
+2643582e75e081f3a4f20e0a9d219aa992846a745a6ad102c9d11c29aaa5393a  output/results-gate-20423.csv
+ce4c489834dca6bce2158c96af6b21673930816e6ae046c65b5c360b9641acd6  output/verify-report-20423.txt
+d77e1d04cc739eaac28e702c18dbc7d4518258592c060800943a74552edcb638  scripts/assemble_lane20423.py
+8bb3303d5431a57d26b04c8dd953f53fb7c22b12d158bc043b109b0a6cbd6e90  scripts/build_gather.sh
+b7ad8dcbc0717c0d1f9175d6161dc12ec4cd104f3eabcb5f2605d14d3bb1bf68  scripts/consolidate_lane20423.py
+0b321235479462aca55f7b8c37783ce72e337c725830e3b29074274b24d3dfb6  scripts/gen_manifest.py
+c445e65f581a678662c2bdb98dd1d50eae910bc008df5031f6929505bcd1f867  scripts/lane20423.sh
+0b801a38c61d13c42538a5967c8d34f087ffa8266b520d7df25bc55eafd99015  scripts/pincheck_20423.py
+----- TREE FILES
+MANIFEST-sha256
+README.md
+input/gap-rows-r6910-r6912/r6910.15000000.pp1.out
+input/gap-rows-r6910-r6912/r6910.15000000.pp2.out
+input/gap-rows-r6910-r6912/r6910.15000000.pp3.out
+input/gap-rows-r6910-r6912/r6910.15000000.pp4.out
+input/gap-rows-r6910-r6912/r6910.done
+input/gap-rows-r6910-r6912/r6910.third.A.15000000
+input/gap-rows-r6910-r6912/r6910.third.B.15000000
+input/gap-rows-r6910-r6912/r6910.third.done
+input/gap-rows-r6910-r6912/r6911.15000000.pp1.out
+input/gap-rows-r6910-r6912/r6911.15000000.pp2.out
+input/gap-rows-r6910-r6912/r6911.15000000.pp3.out
+input/gap-rows-r6910-r6912/r6911.15000000.pp4.out
+input/gap-rows-r6910-r6912/r6911.done
+input/gap-rows-r6910-r6912/r6911.third.A.15000000
+input/gap-rows-r6910-r6912/r6911.third.B.15000000
+input/gap-rows-r6910-r6912/r6911.third.done
+input/gap-rows-r6910-r6912/r6912.15000000.pp1.out
+input/gap-rows-r6910-r6912/r6912.15000000.pp2.out
+input/gap-rows-r6910-r6912/r6912.15000000.pp3.out
+input/gap-rows-r6910-r6912/r6912.15000000.pp4.out
+input/gap-rows-r6910-r6912/r6912.30000000.pp1.out
+input/gap-rows-r6910-r6912/r6912.30000000.pp2.out
+input/gap-rows-r6910-r6912/r6912.30000000.pp3.out
+input/gap-rows-r6910-r6912/r6912.30000000.pp4.out
+input/gap-rows-r6910-r6912/r6912.done
+input/gap-rows-r6910-r6912/r6912.third.A.15000000
+input/gap-rows-r6910-r6912/r6912.third.A.30000000
+input/gap-rows-r6910-r6912/r6912.third.B.30000000
+input/gap-rows-r6910-r6912/r6912.third.done
+output/build.log
+output/crosscheck-0800z-xcheck-closure.md
+output/raw-k18cal.txt
+output/raw-third.txt
+output/results-gate-20423.csv
+output/verify-report-20423.txt
+scripts/assemble_lane20423.py
+scripts/build_gather.sh
+scripts/consolidate_lane20423.py
+scripts/gen_manifest.py
+scripts/lane20423.sh
+scripts/pincheck_20423.py
+session-log.md
+
+##### FINDING-3 MITIGATION (mount copy, hashed by sha256sum this session)
+mount-file: /home/user/knowledge/kyouen-research/_n11-16513-completion-kit-1000z-20261213/session-log-addendum.md
+mount-sha256: bd9cd1331400015f15ce3ca18f9965699082ca69715c94aceab5c5d236ad9148
+manifest-pin:  bd9cd1331400015f15ce3ca18f9965699082ca69715c94aceab5c5d236ad9148
+mount-size: 2618 bytes
