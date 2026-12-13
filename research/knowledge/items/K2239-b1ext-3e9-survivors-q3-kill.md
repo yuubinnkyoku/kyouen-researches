@@ -4,6 +4,7 @@ title: "b1 (10⁹,3×10⁹] 延伸で新規 moment-survivor 2盤を発見（20�
 kind: proposition
 status: proved
 date: 2026-12-13
+updated: 2026-12-13 (sweep completion + chain extension appended)
 experiment: research/experiments/parabola-b1ext-3e9-0600z-20261213/
 topics: [geometry, maximal-safe, counting-bounds, number-theory, parabola]
 aliases:
@@ -11,6 +12,8 @@ aliases:
 - q=3 verdicts by the K2237 b-resultant elimination pipeline through the published third-party xcheck_k2237.py (sha256 c08bc2b6.., S1-S4 ALL_OK): for both boards and both S-candidates, R_B has NO integer roots in [0,k] (complete mod-scan, primes 1000003 and 1000033 agree), no degenerate p2=0 point (k mod 3 = 1, 0), hence q3-feasible = 0
 - complete independent moment-candidate scan by CRT over small prime factors of D: board1 D=2^2*43*977*788621*20888863 gives M=33130756831 > 2*Smax (<=8 exact checks), board2 D=2^2*193*7398107338506347 steps by 193; both boards have exactly 2 candidates (+-S, same Q), confirming the recorded candidate lists complete
 - driver calibrated: fast closed-form qmin/qmax vs published O(k) loop (119 cases), and full reproduction of the k=115965452 calibration board (scan match, KILLED, degenerate a0=38655150 handled)
+- SWEEP COMPLETION (post-reset re-run of the published pin, both chunks): (1e9,2e9] and (2e9,3e9] each scanned 750,000,000 budget-1 boards (250,000,000 budget-0 skipped), kills 749,999,999 each with identical histograms {no_inrange_root: 642,857,142, g_not_div_N: 107,142,857}, exactly 1 survivor each (both records byte-identical to the published discovery); Theorem D (K2238) EXACT at full window: g_not_div_N = #{k=6 mod 7, k not=1 mod 4} = 107,142,857 on BOTH chunks (verify_chunks_3e9.py total failures 0, V1 board accounting / V2 hist sums / V4 survivor three-way match / V5 completion+continuity)
+- CHAIN EXTENSION (chain_assembly_3e9.py total failures 0): with the completed kill ledger, "n >= n_b(s-1) => s(n) >= s" is gapless for every s = 13..3e9+1; final anchor n >= 2,249,999,997,750,000,001,999,999,999 => s >= 3,000,000,001; n_b monotonicity analytic (numerator step >= C(k,2) >= 6, floor absorbs <= 1) + full loop 4..1e5 + 10,042 sampled/boundary points
 - Theorem B+ (K2238) cross-check: both k = 0 mod 4, k mod 7 in {4,3} => g=4, machine gcd(2A,D)=4
 relations:
 - type: extends
@@ -41,4 +44,4 @@ artifacts:
 - path: research/experiments/parabola-b1ext-3e9-0600z-20261213/output/q2_k2389840764.log
   role: evidence
   note: "出版 pin 再実行: KILLED at q=2 (0 feasible)"
-epistemics: "counting-feasible は存在主張ではない。11×11 空盤は UNKNOWN。K 番号は仮番号。(10⁹,3×10⁹] 掃引の完走（全盤 kill の確定）は本項目のスコープ外で進行中（チャンク1・2 実行中・完了時に追加出版）。"
+epistemics: "counting-feasible は存在主張ではない。11×11 空盤は UNKNOWN。K 番号は仮番号。(3×10⁹,10¹⁰] の7チャンクは未掃引（次回以降）。"
