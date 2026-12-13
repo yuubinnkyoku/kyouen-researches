@@ -1,6 +1,10 @@
-mu_family_check.py — witness family theory (K2263) + region-III prediction (K2264) verification
-Run: 2026-12-13 0845z fastlane session, 6th push candidate (K2263/K2264).
-Single process, d=2..50 (F1-F3/F5 constructions all d,m; F4 prediction on
+mu_family_check.py — witness family theory (K2264) + region-III prediction (K2265) verification
+Run: 2026-12-13 0845z fastlane session, 6th push candidate (K2264/K2265).
+Amendment (same session): m=4 sporadic family (window [-d-1,d+1] holes
+{-d+1,-d+3,d}, increment 4d+8, sum constraint forces m=4) identified from the
+(8,4) mu7=40 witness; with both sporadic families (m=4/m=6) in the candidate set
+the F4 prediction is EXACT on all 1350 region-III residues (no catalog needed).
+Single process, d=2..50 (F1-F3/F5/F5b constructions all d,m; F4 prediction on
 region-III general branch compared against layered exact values depth 6;
 F6 spectrum cross-check d=2..5 with margin 250).
 
@@ -10,7 +14,8 @@ F6 spectrum cross-check d=2..5 with margin 250).
 [F3(I)] constructions checked: 8924 ALL PASS
 [F4p(4d+2)] constructions checked: 1081 ALL PASS
 [F5(m=6)] constructions checked: 44 ALL PASS
-[F4] region-III general-branch prediction d=2..50: exact=1272 m=6-catalog=76 (8,4)-catalog=2 other=0 ALL PASS
+[F5b(m=4)] constructions checked: 47 ALL PASS
+[F4] region-III general-branch prediction d=2..50 (complete candidate set incl. sporadic m=4/m=6 families): exact=1350 other=0 ALL PASS
 [F6] spectrum mu6/mu7 d=2..5 (32 residues): ALL PASS
 mu_family_check: ALL PASS (0 errors)
-SUMMARY: F1(J)=20825 F2(H)=9500 F3(I)=8924 F4p(4d+2)=1081 F5(m=6)=44 constructions; F4 exact=1272 m=6-catalog=76 (8,4)-catalog=2 other=0; F6 32 residues; ALL PASS (0 errors)
+SUMMARY: F1(J)=20825 F2(H)=9500 F3(I)=8924 F4p(4d+2)=1081 F5(m=6)=44 F5b(m=4)=47 constructions (40421 total); F4 complete-candidate-set prediction exact=1350 other=0 (ALL 1350 region-III residues, no exceptions); F6 32 residues; ALL PASS (0 errors)

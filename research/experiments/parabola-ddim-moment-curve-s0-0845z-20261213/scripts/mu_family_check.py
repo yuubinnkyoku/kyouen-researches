@@ -17,6 +17,9 @@
   window [−d−1, d+1] ホール {−d, m−d, d} の明示構成）。
 m=6 固有族（sporadic・和制約が m=6 を強制）: window [−d−3, d] から
   ホール {−d−2, −d−1, −d+1, −d+2} を除去。増分 40（d≥7）。
+m=4 固有族（sporadic・和制約が m=4 を強制）: window [−d−1, d+1] から
+  ホール {−d+1, −d+3, d} を除去。増分 4d+8（d≥4）。d=8 でだけ候補集合の
+  第6値に入る（4d−2m = 24 = J3(m=4) の重複で候補が縮むため）。
 
 族の値の並び（m 十分大きい場合・一般分支）:
   2m (J1) < 4m−4 (H1) < 4m (J2) < 6m−12 (H2) < 6m−6 (I1) < 6m (J3)
@@ -28,10 +31,10 @@ K2251/K2257/K2258/K2259/K2262 の値と完全整合。
   F1: 補題J 構成の妥当性（2d 相異・和=s₀）と増分 2jm（d=2..50・全 m・全 j）。
   F2: 補題H（増分 2(a+1)(m−a)）。F3: 補題I（増分 2(b+2)(m−b)）。
   F4: 予測: 一般分支 4≤m≤d−1・region III（3m≤2d−1）で
-      μ₂..μ₇ = 候補集合 {J,H,I,4d−2m,4d+2} の最小6個（d=2..50・層別厳密値と
-      比較）。例外カタログ: m=6（μ₆=40・m=6 固有族）・(d=8,m=4)（μ₇=40・
-      sporadic）のみであることを検証。
+      μ₂..μ₇ = 完全候補集合 {J,H,I,4d−2m,4d+2,sporadic(m)} の最小6個が
+      層別厳密値と全レジッド一致することを検証（d=2..50・1350 レジッド）。
   F5: m=6 固有族の妥当性と増分 40（d=7..50）。
+  F5b: m=4 固有族の妥当性と増分 4d+8（d=4..50）。
   F6: スペクトル窓全列挙（独立）で μ₆/μ₇ が層別値と一致（d=2..5・margin 250）。
 
 使用法: python3 mu_family_check.py [dmax]  （既定 50・約3分）
@@ -72,6 +75,13 @@ def fam_m6(d):
     return tuple(sorted(t for t in win if t not in holes))
 
 
+def fam_m4(d):
+    """m=4 固有族: window [-d-1, d+1] holes {-d+1, -d+3, d}. inc 4d+8."""
+    win = list(range(-d - 1, d + 2))
+    holes = {-d + 1, -d + 3, d}
+    return tuple(sorted(t for t in win if t not in holes))
+
+
 def fam_4d2(d, m):
     """4d+2 族: window [-d-1, d+1] holes {-d, m-d, d}."""
     win = list(range(-d - 1, d + 2))
@@ -103,6 +113,10 @@ def candidates(d, m):
         C.add(2 * (b + 2) * (m - b)); b += 1
     C.add(4 * d - 2 * m)
     C.add(4 * d + 2)
+    if m == 4:
+        C.add(4 * d + 8)   # m=4 固有族（和制約が m=4 を強制）
+    if m == 6:
+        C.add(40)         # m=6 固有族（和制約が m=6 を強制）
     return C
 
 
@@ -111,7 +125,7 @@ def main():
     errs = []
 
     # F1-F3, F5: family constructions
-    nJ = nH = nI = n6 = n4d2 = 0
+    nJ = nH = nI = n6 = n4d2 = n4 = 0
     for d in range(2, dmax + 1):
         for m in range(1, d + 1):
             k = m
@@ -135,11 +149,14 @@ def main():
             if m == 6 and d >= 7:
                 check_construction(d, 6, fam_m6(d), (d - 6) % (2 * d), W1, mu1, 40, "F5", errs)
                 n6 += 1
-    for tag, n in [("F1(J)", nJ), ("F2(H)", nH), ("F3(I)", nI), ("F4p(4d+2)", n4d2), ("F5(m=6)", n6)]:
+            if m == 4 and d >= 4:
+                check_construction(d, 4, fam_m4(d), (d - 4) % (2 * d), W1, mu1, 4 * d + 8, "F5b", errs)
+                n4 += 1
+    for tag, n in [("F1(J)", nJ), ("F2(H)", nH), ("F3(I)", nI), ("F4p(4d+2)", n4d2), ("F5(m=6)", n6), ("F5b(m=4)", n4)]:
         print(f"[{tag}] constructions checked: {n} {'ALL PASS' if not any(e.startswith(tag.split('(')[0]) and tag.split('(')[0] in e for e in errs) else 'FAIL'}")
 
     # F4: prediction on region III general branch
-    nOK = nExc6 = nExc84 = nOther = 0
+    nOK = nOther = 0
     for d in range(2, dmax + 1):
         for k in range(0, 2 * d + 1):
             if k in (0, 2 * d) or k == d:
@@ -153,26 +170,11 @@ def main():
             pred = sorted(candidates(d, m))[:6]
             if pred == mus:
                 nOK += 1
-            elif m == 6:
-                # cataloged: mu6 = 40 via m=6 family (insert 40, drop the 6th pred)
-                exp = sorted(set(candidates(d, m)) | {40})[:6]
-                if exp == mus:
-                    nExc6 += 1
-                else:
-                    nOther += 1
-                    errs.append(f"F4 d={d} k={k} m=6: actual={mus} exp={exp}")
-            elif (d, m) == (8, 4):
-                exp = sorted(set(candidates(d, m)) | {40})[:6]
-                if exp == mus:
-                    nExc84 += 1
-                else:
-                    nOther += 1
-                    errs.append(f"F4 d={d} k={k} m=4: actual={mus} exp={exp}")
             else:
                 nOther += 1
                 errs.append(f"F4 d={d} k={k} m={m}: actual={mus} pred={pred}")
-    print(f"[F4] region-III general-branch prediction d=2..{dmax}: exact={nOK} "
-          f"m=6-catalog={nExc6} (8,4)-catalog={nExc84} other={nOther} "
+    print(f"[F4] region-III general-branch prediction d=2..{dmax} (complete candidate set"
+          f" incl. sporadic m=4/m=6 families): exact={nOK} other={nOther} "
           f"{'ALL PASS' if nOther == 0 else 'FAIL'}")
 
     # F6: spectrum cross-check mu6/mu7 (independent), d=2..5
