@@ -159,6 +159,7 @@ Python 3 標準ライブラリのみ（外部依存なし）。各スクリプ�
 - K2242 (proposition/proved): 不変量階梯（第2push 追記）。
 - K2243 (computation/computed): G₄ 完全解34ゲーム + 最小ノルム公式 d=3,4,5（第2push 追記）。
 - K2244 (proposition/proved): 最小ノルム定理の一般d完全証明（第3push・ブロック分解+両端交換+2ブロックgap-1の整数性強制・機械検証 V1-V4 ALL PASS）。
+- K2245 (proposition/proved): 第2最小ノルム定理（第4push・min と min+2d の間のギャップ・witness は鏡像対 A/B の2組・正準交換チェーン+逆列挙 {A,B,C}・機械検証 V5a-d ALL PASS）。
 
 ## 10. 追記（第2push・同日 0735z継続）: 不変量階梯・d=4 完全解・d=3 偶数c全走査完了（エラッタ訂正つき）
 
@@ -264,6 +265,32 @@ d=1..20 の全 (ℓ₁,ℓ₂) 組で確認。V4 は交換の厳密減少量 2(u
   fixednorm_skeleton.py と全ゲーム一致（較正済み）。
 - 第1push の scripts/・output/ はすべてそのまま（crosscheck_skeleton_census.py のみ更新）。
 
+### 10.6 第2最小ノルム定理（第4push・一般 d ≥ 2・全称証明+機械検証）
+
+2d 個の相異なる零和整数の Σt² は min = d(d+1)(2d+1)/3（K2244）の次に
+**min + 2d** が来て、その間の値は取れない。witness は鏡像対のちょうど2組:
+A = {−(d+1), −(d−1),…,−2, 0, 1,…,d}・B = {−d,…,−1, 0, 2,…,d−1, d+1}。
+
+証明: 正準交換（最初のブロック top u・最後のブロック bottom v・
+(u,v)→(u+1,v−1)・v−u≥3 で Σt² を 2(v−u−1)≥4 だけ厳密減少）のチェーンは
+K2244 の終端分析により任意の零和集合から minset で終わる。
+minset へ1手で入る集合の完全逆列挙は x∈{−d,1}・y∈{−1,d}（x−1,y+1∉minset）
+・衝突 (1,−1) を除きちょうど {A, B, C}（C = minset∖{±d}∪{±(d+1)}・
+ノルム min+4d+2）。ノルム ≤ min+2d の非 minset 集合は、チェーン長 ≥ 2 なら
+最終前配置のノルム ≥ min+2d と単調性で矛盾、チェーン長 1 なら {A,B,C} で
+ノルム制限により {A,B}。d=1 は退化（第2最小は 8 = {±2} ≠ 4・x=y=−1 衝突）。
+
+機械検証（scripts/secondnorm_theorem.py・output/secondnorm_theorem_check.log・
+ALL PASS）: V5a 逆列挙={A,B,C} の完全性 d=2..9・V5b ギャップ内 0 組・
+min+2d はちょうど {A,B} を d=2..7 枝刈り完全列挙・V5c チェーンの minset
+到達 d=2..8 ランダム・V5d d=1 退化確認。
+
+ゲームへの帰結: **G_d(0, min+2d) の禁止集合はちょうど A・B の2組**。
+d=3 の G₃(0,34)（K2241・禁止2組 [-4,-2,0,1,2,3]/[-3,-2,-1,0,2,4]）と
+d=4 の G₄(0,68)（K2243・禁止2組 [-5,-3,-2,0,1,2,3,4]/[-4,-3,-2,-1,0,2,3,5]）
+が witness 単位で完全一致。min < c < min+2d の剛性（d=3: c=30,32・
+d=4: c=62,64,66）は全走査と定理の双方から確定。
+
 ## 11. エピステミクス（追記分）
 
 - 不変量階梯は全称命題（紙証明=上の係数計算+機械検証 d=2..5）。
@@ -271,6 +298,7 @@ d=1..20 の全 (ℓ₁,ℓ₂) 組で確認。V4 は交換の厳密減少量 2(u
   c > 118（d=3）・c > 150（d=4）への外挿ではない。
 - 最小ノルム定理は一般 d で完全証明（第3push・K2244）。d=3..7 は枝刈り完全列挙でも機械確定。
   証明の各ステップ（単一ブロック不可能・両端交換・2ブロックgap-1の整数性）は V2-V4 で機械検証。
+- 第2最小ノルム定理は一般 d ≥ 2 で完全証明（第4push・K2245）。d=2..7 は枝刈り完全列挙でも機械確定。
 - 11×11 空盤は UNKNOWN のまま・verdicts 不消費・check.py/build.py 未実行（慣例開示）。
 
 ## 12. 再現（追記分）
@@ -282,6 +310,7 @@ python3 scripts/fixednorm_skeleton_general.py 4 150          # d=4 全走査 -> 
 python3 scripts/crosscheck_skeleton_census.py output/skeleton_d3_evenfull_results.json 3  # 70点交差
 python3 scripts/crosscheck_skeleton_census.py output/skeleton_d4_results.json 4         # 68点交差
 python3 scripts/minnorm_general_proof.py                     # 最小ノルム定理の機械検証 (ALL PASS)
+python3 scripts/secondnorm_theorem.py                  # 第2最小ノルム定理の機械検証 (ALL PASS)
 ```
 
 （crosscheck は scripts/ に skeleton 結果 JSON を指定、またはパスを調整。fixednorm_census.py と同一ディレクトリで実行。）
