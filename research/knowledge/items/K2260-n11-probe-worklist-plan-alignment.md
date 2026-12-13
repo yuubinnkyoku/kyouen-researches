@@ -1,6 +1,6 @@
 ---
 id: K2260
-title: n11プローブworklistは凍結update8計画の要求S5の16.0%のみをカバー（26,757件は構造的に未到達、計画選択352 class中290がworklist未充足）
+title: n11ãã­ã¼ãworklistã¯åçµupdate8è¨ç»ã®è¦æ±S5ã®16.0%ã®ã¿ãã«ãã¼ï¼26,757ä»¶ã¯æ§é çã«æªå°éãè¨ç»é¸æ352 classä¸­290ãworklistæªåè¶³ï¼
 kind: computation
 status: computed
 topics: [square-outcomes, search-methods, certificates, verification, provenance]
@@ -8,76 +8,76 @@ aliases: [n11-plan-alignment-0830z]
 relations:
 - type: depends_on
   target: K0417
-  note: 凍結update8共同計画（要求S5和集合31,859・19 root・2,261 third手・選択S4 class 352）
+  note: åçµupdate8å±åè¨ç»ï¼è¦æ±S5åéå31,859ã»19 rootã»2,261 thirdæã»é¸æS4 class 352ï¼
 - type: depends_on
   target: K0424
-  note: 層別計画とS5終局verdict（WIN子は選択破壊として扱う規則の由来）
+  note: å±¤å¥è¨ç»ã¨S5çµå±verdictï¼WINå­ã¯é¸æç ´å£ã¨ãã¦æ±ãè¦åã®ç±æ¥ï¼
 artifacts:
 - path: research/experiments/n11-coverage-census-planalign-0830z-20261213/README.md
   role: source
-  note: 第11回coverage census + 新規plan-alignment測定の方法・結果・再現手順
+  note: ç¬¬11åcoverage census + æ°è¦plan-alignmentæ¸¬å®ã®æ¹æ³ã»çµæã»åç¾æé 
 - path: research/experiments/n11-coverage-census-planalign-0830z-20261213/scripts/plan_align.py
   role: verifier
-  note: worklist×計画×依存グラフ×実測setの機械検証join（index空間検証込み、決定論的）
+  note: worklistÃè¨ç»Ãä¾å­ã°ã©ãÃå®æ¸¬setã®æ©æ¢°æ¤è¨¼joinï¼indexç©ºéæ¤è¨¼è¾¼ã¿ãæ±ºå®è«çï¼
 - path: research/experiments/n11-coverage-census-planalign-0830z-20261213/output/plan-align-summary.txt
   role: data
-  note: 到達可能性5,102/31,859・進捗L516/W288/I2・注意書き
+  note: å°éå¯è½æ§5,102/31,859ã»é²æL516/W288/I2ã»æ³¨ææ¸ã
 - path: research/experiments/n11-coverage-census-planalign-0830z-20261213/output/plan-align-per-root.csv
   role: data
-  note: 19 root別の要求・到達可能・実測（和集合==Rの厳密帰属）
+  note: 19 rootå¥ã®è¦æ±ã»å°éå¯è½ã»å®æ¸¬ï¼åéå==Rã®å³å¯å¸°å±ï¼
 - path: research/experiments/n11-coverage-census-planalign-0830z-20261213/output/plan-align-queue.csv
   role: data
-  note: plan-required未測定行によるclass順位（679 class、上位はactive window外）
+  note: plan-requiredæªæ¸¬å®è¡ã«ããclassé ä½ï¼679 classãä¸ä½ã¯active windowå¤ï¼
 - path: research/experiments/n11-coverage-census-planalign-0830z-20261213/output/plan-align-classes.csv
   role: data
-  note: 789 serving class別のplan-required行・実測・secured
+  note: 789 serving classå¥ã®plan-requiredè¡ã»å®æ¸¬ã»secured
 ---
 
-2026-12-13 0830Z plan-align census（第11回）で初めて機械検証された、
-凍結update8共同計画（K0417、要求S5和集合31,859）とプローブworklist
-（789 serving class・63,758行・59,962 key）の整合性測定。
+2026-12-13 0830Z plan-align censusï¼ç¬¬11åï¼ã§åãã¦æ©æ¢°æ¤è¨¼ãããã
+åçµupdate8å±åè¨ç»ï¼K0417ãè¦æ±S5åéå31,859ï¼ã¨ãã­ã¼ãworklist
+ï¼789 serving classã»63,758è¡ã»59,962 keyï¼ã®æ´åæ§æ¸¬å®ã
 
-## 主要結果
+## ä¸»è¦çµæ
 
-- **index空間**: worklistのs5_index列と計画のrequired_new_s5は
-  どちらも依存グラフのs5_masks表（962,525）へのindexである。
-  63,758行すべてで s5_index -> s5_masks -> "lo:hi" が行自身のkeyと
-  一致（不一致0）。計画側31,859 indexはすべてs4_cost親を持つ（孤立0）。
-- **到達可能性**: 計画要求S5のうちworklist行を持つのは
-  **5,102/31,859（16.0%）**。残る**26,757（84.0%）はworklist行を持たず、
-  現行census lane programでは測定不能**。計画が選択した352個のS4 classの
-  うちworklistのserving classは62のみ、**290 classが未充足**。
-  worklist全体を完走しても凍結計画は閉じない。計画laneを進めるには
-  (a) 未充足290 classの子を含むplan-serving worklist拡張、または
-  (b) 要求集合そのものを変える再選択refresh が構造的に必要。
-- **到達可能部分の進捗**（0830Z census実測set、adoption-pending生実測を
-  含む。verdict不消費）: LOSS 516 / WIN 288（選択破壊） / INDET 2 /
-  未測定 4,296。正準（採用済みのみ）の参照点は2026-11-29 refreshの
-  remaining_now 31,321（resolved 310）。
-- **root別**（厳密帰属: 19 root別要求和集合のunion == R）: 要求は
-  first=38の3,024からfirst=1の6,146まで。実測が進んでいるのは
-  first=48（278: L169/W109）・first=5（228）・first=12（167）。
-  未進展はfirst=3（0）・first=1（13）・first=26（19）。
-  WIN集中（新規実測なしでも再選択が必要）: first=36/48/12/25/24/49。
-- **plan-aligned queue**: plan-required未測定行の多いclass順位は
-  327（107）・33260（103）・11009（102）・25956（102）…（679 class）。
-  上位はすべて計画選択classかつ93-100% plan-requiredだが、
-  probe_order 45k-60k に位置しcensus active window（1..2165）の外。
-- **census queueとの整合**: 現行closeout queue頭のうち
-  4137（56/56）・8816（56/56）・7948（57/57）・7791（56/56）は
-  完全plan-required（同一コストで計画も進む）。20423・4725・8247・6239
-  は1-2/56のみ（class closure・free class確保が価値）。
+- **indexç©ºé**: worklistã®s5_indexåã¨è¨ç»ã®required_new_s5ã¯
+  ã©ã¡ããä¾å­ã°ã©ãã®s5_masksè¡¨ï¼962,525ï¼ã¸ã®indexã§ããã
+  63,758è¡ãã¹ã¦ã§ s5_index -> s5_masks -> "lo:hi" ãè¡èªèº«ã®keyã¨
+  ä¸è´ï¼ä¸ä¸è´0ï¼ãè¨ç»å´31,859 indexã¯ãã¹ã¦s4_costè¦ªãæã¤ï¼å­¤ç«0ï¼ã
+- **å°éå¯è½æ§**: è¨ç»è¦æ±S5ã®ãã¡worklistè¡ãæã¤ã®ã¯
+  **5,102/31,859ï¼16.0%ï¼**ãæ®ã**26,757ï¼84.0%ï¼ã¯worklistè¡ãæããã
+  ç¾è¡census lane programã§ã¯æ¸¬å®ä¸è½**ãè¨ç»ãé¸æãã352åã®S4 classã®
+  ãã¡worklistã®serving classã¯62ã®ã¿ã**290 classãæªåè¶³**ã
+  worklistå¨ä½ãå®èµ°ãã¦ãåçµè¨ç»ã¯éããªããè¨ç»laneãé²ããã«ã¯
+  (a) æªåè¶³290 classã®å­ãå«ãplan-serving worklistæ¡å¼µãã¾ãã¯
+  (b) è¦æ±éåãã®ãã®ãå¤ããåé¸ærefresh ãæ§é çã«å¿è¦ã
+- **å°éå¯è½é¨åã®é²æ**ï¼0830Z censuså®æ¸¬setãadoption-pendingçå®æ¸¬ã
+  å«ããverdictä¸æ¶è²»ï¼: LOSS 516 / WIN 288ï¼é¸æç ´å£ï¼ / INDET 2 /
+  æªæ¸¬å® 4,296ãæ­£æºï¼æ¡ç¨æ¸ã¿ã®ã¿ï¼ã®åç§ç¹ã¯2026-11-29 refreshã®
+  remaining_now 31,321ï¼resolved 310ï¼ã
+- **rootå¥**ï¼å³å¯å¸°å±: 19 rootå¥è¦æ±åéåã®union == Rï¼: è¦æ±ã¯
+  first=38ã®3,024ããfirst=1ã®6,146ã¾ã§ãå®æ¸¬ãé²ãã§ããã®ã¯
+  first=48ï¼278: L169/W109ï¼ã»first=5ï¼228ï¼ã»first=12ï¼167ï¼ã
+  æªé²å±ã¯first=3ï¼0ï¼ã»first=1ï¼13ï¼ã»first=26ï¼19ï¼ã
+  WINéä¸­ï¼æ°è¦å®æ¸¬ãªãã§ãåé¸æãå¿è¦ï¼: first=36/48/12/25/24/49ã
+- **plan-aligned queue**: plan-requiredæªæ¸¬å®è¡ã®å¤ãclassé ä½ã¯
+  327ï¼107ï¼ã»33260ï¼103ï¼ã»11009ï¼102ï¼ã»25956ï¼102ï¼â¦ï¼679 classï¼ã
+  ä¸ä½ã¯ãã¹ã¦è¨ç»é¸æclassãã¤93-100% plan-requiredã ãã
+  probe_order 45k-60k ã«ä½ç½®ãcensus active windowï¼1..2165ï¼ã®å¤ã
+- **census queueã¨ã®æ´å**: ç¾è¡closeout queueé ­ã®ãã¡
+  4137ï¼56/56ï¼ã»8816ï¼56/56ï¼ã»7948ï¼57/57ï¼ã»7791ï¼56/56ï¼ã¯
+  å®å¨plan-requiredï¼åä¸ã³ã¹ãã§è¨ç»ãé²ãï¼ã20423ã»4725ã»8247ã»6239
+  ã¯1-2/56ã®ã¿ï¼class closureã»free classç¢ºä¿ãä¾¡å¤ï¼ã
 
-## 解釈上の注意
+## è§£éä¸ã®æ³¨æ
 
-- 「実測」はbattery/ledger coverageであり正準chain採用ではない
-  （楽観上界）。WINは選択破壊だが計画は再選択で回避可能（plan-fatal
-  ではない）。closeout queue（free class確保・再選択通貨）と
-  plan-aligned queue（凍結計画の要求測定）は別目的の順位であり、
-  2026-11-29時点のjoint greedy再選択は43,163 > 31,859で現状は
-  凍結計画の方が安い。
-- 測定時点: 2026-12-13 0830Z census（measured keys 3,078/59,962、
-  row-secured 58 class、競合0）。worklistが再構築された場合は
-  本項の数値は過去の測定値となる（statusはcomputedのまま残す）。
+- ãå®æ¸¬ãã¯battery/ledger coverageã§ããæ­£æºchainæ¡ç¨ã§ã¯ãªã
+  ï¼æ¥½è¦³ä¸çï¼ãWINã¯é¸æç ´å£ã ãè¨ç»ã¯åé¸æã§åé¿å¯è½ï¼plan-fatal
+  ã§ã¯ãªãï¼ãcloseout queueï¼free classç¢ºä¿ã»åé¸æéè²¨ï¼ã¨
+  plan-aligned queueï¼åçµè¨ç»ã®è¦æ±æ¸¬å®ï¼ã¯å¥ç®çã®é ä½ã§ããã
+  2026-11-29æç¹ã®joint greedyåé¸æã¯43,163 > 31,859ã§ç¾ç¶ã¯
+  åçµè¨ç»ã®æ¹ãå®ãã
+- æ¸¬å®æç¹: 2026-12-13 0830Z censusï¼measured keys 3,078/59,962ã
+  row-secured 58 classãç«¶å0ï¼ãworklistãåæ§ç¯ãããå ´åã¯
+  æ¬é ã®æ°å¤ã¯éå»ã®æ¸¬å®å¤ã¨ãªãï¼statusã¯computedã®ã¾ã¾æ®ãï¼ã
 
-標準11x11空盤と19個の中央応手rootはすべてUNKNOWNのまま。
+æ¨æº11x11ç©ºç¤ã¨19åã®ä¸­å¤®å¿ærootã¯ãã¹ã¦UNKNOWNã®ã¾ã¾ã
