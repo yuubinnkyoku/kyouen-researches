@@ -1,0 +1,115 @@
+# Third-party xcheck transcript: n11-4137-r2288-r2289-60m-esc-watcher-1002z-20261213
+# Verifier: 1024z long-term-lane session (independent container; no shared state with the
+# 0845z owner session). Method: every kit file fetched via GitHub contents API; byte
+# identity proven by recomputing the git blob sha1 of the fetched text (local SHA-1
+# implementation validated against git known values: empty blob e69de29bb2d1d6434b8b29ae775ad8c2e48c5391,
+# "hello\n" ce013625030ba8dba906f756967f9e9ca394464a) and comparing with the repo tree
+# listing sha; MANIFEST sha256 entries recomputed with a local SHA-256 (validated against
+# e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 and
+# ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad).
+# Date: 2026-12-13 ~10:45Z. All timestamps UTC.
+
+## 1. Byte-identity: git blob sha1, kit file vs repo tree listing (40/40 MATCH)
+MATCH  README.md                          3b107c8bf3188786bdbcb01fe652b2c2d09de53f
+MATCH  MANIFEST-sha256                    2d9bf0433b6266d890938db8e88e5300adbe7525
+MATCH  watcher.log                        030bdf4553e23094c2af458da31761adf118d1a8
+MATCH  scripts/esc_one.sh                 a3e70325a9da92558f28642fe89523a0b9f00510
+MATCH  scripts/watcher4137.sh             3c89133d0a11e9da3e895631186732c3b06b4af4
+MATCH  r2288/esc/esc.log                  bec3220066a22d2b285e2341cd4b0ff9223c01a3
+MATCH  r2288/esc/r2288.60000000.pp1.out   32dce1896d3bb7ce4a0b4914d088432406314c62
+MATCH  r2288/esc/r2288.60000000.pp2.out   6fe1b4c1009557452d91e267b35abfe29d527ae3
+MATCH  r2288/esc/r2288.60000000.pp3.out   03e21d981cc926e19b36431d08c0748ba7b79412
+MATCH  r2288/esc/r2288.60000000.pp4.out   d4d96e04a0aea37e78a66fddd2ad97c062cef277
+MATCH  r2288/esc/r2288.esc.done           d66e15241f2d1c924a63da4c29fd4e89ac8450e1
+MATCH  r2288/esc/r2288.esc.gate           759de950518fe8a21617c01b6ad2c98dce014ef4
+MATCH  r2288/esc/r2288.third.A.60000000   7aedb8db94f8839d2ee552ea133e77b9006b5f26
+MATCH  r2288/esc/r2288.third.B.60000000   81345de372b3f8deaf1726e8826906c313b27fe0
+MATCH  r2288/input/r2288.input.csv        5c064167f10eef66f2a39876d01e6acc4a8f5b62
+MATCH  r2288/lane30m/r2288.15000000.pp1.out d418015106f14636dd3cfc4976c7715bfd476fdc
+MATCH  r2288/lane30m/r2288.15000000.pp2.out d418015106f14636dd3cfc4976c7715bfd476fdc
+MATCH  r2288/lane30m/r2288.15000000.pp3.out d418015106f14636dd3cfc4976c7715bfd476fdc
+MATCH  r2288/lane30m/r2288.15000000.pp4.out d418015106f14636dd3cfc4976c7715bfd476fdc
+MATCH  r2288/lane30m/r2288.30000000.pp1.out 275b43ff11b01936f60cf22fb16534fd9f25ee29
+MATCH  r2288/lane30m/r2288.30000000.pp2.out 275b43ff11b01936f60cf22fb16534fd9f25ee29
+MATCH  r2288/lane30m/r2288.30000000.pp3.out 0902e19f40a5ce98ed9dbae4887a73351ab23461
+MATCH  r2288/lane30m/r2288.30000000.pp4.out 2cb7230a7779d1393b416de52586269d5582653c
+MATCH  r2288/lane30m/r2288.third.A.15000000  93500ead121f480fed107a6fcddbbde47e6eafba
+MATCH  r2288/lane30m/r2288.third.A.30000000  79a2037c3bf848c98da50b9d8482a76381577d95
+MATCH  r2289/esc/esc.log                  b870921cc034280492347e37b209327d8c561a79
+MATCH  r2289/esc/r2289.esc.done           a65050bbf4ef69b0cd5cda7803c85b21322d8a41
+MATCH  r2289/esc/r2289.third.A.60000000   b050ec84181147c20c7a657855783c5ef27557e2
+MATCH  r2289/esc/r2289.third.B.60000000   41ff9ed0f6889408b4dc1e10bfb5ecab555de2cd
+MATCH  r2289/input/r2289.input.csv        29eaa3933b9ae61d52f7605eacea534bd7e3f312
+MATCH  r2289/lane30m/r2289.15000000.pp1.out 8132860f45546206a100d04482a049128397ea87
+MATCH  r2289/lane30m/r2289.15000000.pp2.out 8132860f45546206a100d04482a049128397ea87
+MATCH  r2289/lane30m/r2289.15000000.pp3.out 0e91f15febce96551b68aa7b8bb7ad5c972f52af
+MATCH  r2289/lane30m/r2289.15000000.pp4.out 8b39fc2ab2262b36ca2e98b08f9cbf4af95cf785
+MATCH  r2289/lane30m/r2289.30000000.pp1.out 5e43f6642adab8ab4e46c564350ea5f647fb5e81
+MATCH  r2289/lane30m/r2289.30000000.pp2.out c54ea865cecd31331b50d8f7f7233a954dbf438e
+MATCH  r2289/lane30m/r2289.30000000.pp3.out 95295b0717514d05b9239b639d9627288fc0ea82
+MATCH  r2289/lane30m/r2289.30000000.pp4.out 421ce9003ddf087017f03a608900ca7b2ad30323
+MATCH  r2289/lane30m/r2289.third.A.15000000  9b8ff7e9313799586bc780ee96e1770aaa851cef
+MATCH  r2289/lane30m/r2289.third.A.30000000  30355df2331251ad68ad108cf8cc42a42901d612
+BLOB_SHA1_BAD=0 (40/40)
+
+## 2. MANIFEST-sha256 recomputation (39 entries checked)
+sha256(README.md) actual   = 8abf7195894608d899cab5a13f0f47e9cebefe55bb8063ca0257ea17f8fe1dcd
+sha256(README.md) manifest  = b9b5c7edbac3522dd89555c54c6c8e5d22db57231f4605177827875a23bed83f
+  -> MISMATCH (FINDING B: README edited after MANIFEST generation; see README section 5)
+All other 38 entries: MATCH (r2288 subtree 19/19 incl. 4x identical 15M sha
+ea3394a51aa79bc555d529c00d691c02341ca2993e73de6817987dc2a86cf3c5, r2289 subtree 15,
+scripts 2, watcher.log 1, plus r2288.third.A.30000000 ab25bbf5e67796711fc41d2a117cfbd30abb0ade03ee47a7ce37d2d589c5b101).
+MANIFEST_BAD=1 (README.md only)
+
+## 3. Claim re-derivation from raws (kit README claims vs raw text)
+r2288 (key 1729945206865793024:0, legal 98):
+  lane30m 15M gate: 4/4 passes replay fields 4-8 = "98,0,15000000,0,15000000" (INDET, nodes=budget)
+    CONFIRMED (pp1..pp4 byte-identical incl. wall_s=28)
+  lane30m 30M gate: 4/4 passes "98,0,30000000,0,30000000" (INDET, node-exact)
+    CONFIRMED 4/4 agreement; FINDING A: kit README quotes this signature as
+    "98,0,30000000,0,30000001" (off by one in nodes; see README section 5)
+  lane30m third A: 15M "third,2288,5,98,98,0,15000001,...,runlimit:cap" and
+    30M "third,2288,5,98,98,0,30000001,...,runlimit:cap" (field6=0, nodes=cap+1) CONFIRMED
+  esc gate 60M: 4/4 passes "98,0,60000000,1,43554336" -> result=1 (WIN-form) @ 43,554,336
+    CONFIRMED (wall_s 209/182/183/194; esc.log pass times 09:41:34/09:44:37/09:47:40/09:50:54)
+  esc third 60M A/B pair: fields 1-8,10- identical
+    "third,2288,5,98,98,1,51729203,26195728,<wallS>,1729945206865793024,0,clean,quads=95670,ttOverwrites=47534899,memoPower=22"
+    -> result=1 @ 51,729,203 (wallS 315.92 / 307.32) CONFIRMED pair-identical
+  two-impl agreement gate=1 third=1 CONFIRMED
+  node ratio 51729203/43554336 = 1.187576... CONFIRMED (within historical band, upper 1.206)
+r2289 (key 1729945206863712256:0, legal 98):
+  lane30m 15M gate: 4/4 "98,0,15000000,0,15000000" INDET CONFIRMED (wall_s 28/28/71/72)
+  lane30m 30M gate: 4/4 "98,0,30000000,2,26342630" -> result=2 (LOSS-form) @ 26,342,630
+    CONFIRMED node-exact (wall_s 114/120/115/119)
+  lane30m third A: 15M nodes=15000001, 30M nodes=30000001, both field6=0 runlimit:cap CONFIRMED
+  esc third 60M A/B pair: fields 1-8,10- identical
+    "third,2289,5,98,98,2,31412128,16229941,<wallS>,1729945206863712256,0,clean,quads=95670,ttOverwrites=27217824,memoPower=22"
+    -> result=2 @ 31,412,128 (wallS 189.11 / 192.63) CONFIRMED pair-identical
+  agrees with lane gate result=2 CONFIRMED
+  node ratio 31412128/26342630 = 1.192449... CONFIRMED
+inputs:
+  r2288.input.csv = "target,0,5,1729945206865793024,0,98,0,0,0,0,0" = byte-identical to the
+    knowledge-mount lane input copy; worklist line 2289 (row 2288): key 1729945206865793024,
+    legal 98, class 4137 CONFIRMED
+  r2289.input.csv = "target,0,5,1729945206863712256,0,98,0,0,0,0,0" = byte-identical to the
+    lane input copy; worklist line 2290 (row 2289): key 1729945206863712256, legal 98 CONFIRMED
+  probe-worklist.csv sha256 202992f5434aeeaa8f35e145b5842d7cf8499413c090c5a9d0b0cd9811fdb0aa CONFIRMED
+kit lane30m copies vs knowledge-mount lane output raws: 20/20 git blob sha1 identical
+  (kit copies are byte-exact copies of the lane's own raws) CONFIRMED
+watcher.log vs esc.log timing consistency:
+  r2288 dispatch 09:38:04 = R2288ESC_START 09:38:04; finish 10:01:19 = R2288ESC_DONE 10:01:19
+  r2289 dispatch 10:02:19; R2289ESC_START 10:02:40 (facts read + 14.5MB bin copy delta);
+    finish 10:09:03 = R2289ESC_DONE 10:09:03 CONFIRMED
+  watcher deadline 1797165900 = 12:45:00Z CONFIRMED
+scripts review (logic, not execution):
+  esc_one.sh: full mode = 60M 4-pass gate battery with 4/4 node-exact check -> third A/B
+    pair with identity on fields 1-8,10- (wallS excluded); conflict and INDET markers;
+    auto-extend 60M->90M on third INDET; thirdonly mode takes the gate verdict from the
+    lane log; never writes the lane dir. Matches the published protocol description.
+  watcher4137.sh: full-cat polling loop, row range guard 2276..2331, marker-gated dispatch
+    (.esc.done/.esc.indef60/.esc.CONFLICT/.esc.busy), never writes the lane dir. Matches.
+
+## 4. Verdict
+ALL SUBSTANTIVE CLAIMS CONFIRMED. Two non-blocking findings recorded in section 5 of the
+README (prose off-by-one in the r2288 30M signature quote; stale MANIFEST README.md entry).
+Standard 11x11 empty board remains UNKNOWN.
