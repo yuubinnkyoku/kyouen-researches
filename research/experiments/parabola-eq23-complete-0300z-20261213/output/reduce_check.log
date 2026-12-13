@@ -1,0 +1,7 @@
+coefficient identities Q_d==q_d, T_d==t_d: OK for d<= 598
+Lucas identities: q_d=3U_d+2U_{d+1}, t_d=-(3U_d+4U_{d-1}): OK
+direct scan c<=600: (4,0) (-4,0) (19,4) (-19,4) (27,5) (-27,5)
+family hits (family,d,value): q,2,1 | t,3,-1
+  family q d=2 => x=-19 c=4 : verified x^2+7=23*2^4
+  family t d=3 => x=-27 c=5 : verified x^2+7=23*2^5
+BIJECTION CHECK: PASS (both directions, c<=600)

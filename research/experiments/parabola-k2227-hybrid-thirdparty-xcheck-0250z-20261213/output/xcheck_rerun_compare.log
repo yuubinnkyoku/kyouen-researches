@@ -1,0 +1,15 @@
+# X4: engine rerun vs published modpigeon_b1.log sections (byte-exact)
+# rerun env: Node v22.23.5, Python 3.12.14, this container, 2026-12-13 ~02:5xZ
+# command: node pin/modpigeon_b1.mjs <k> <qmax>  (published script, sha256 445b1ab4...)
+k=4: byte-exact=True rerun_sha256[:16]=b33905f7dd071993 published_sha256[:16]=b33905f7dd071993
+k=8: byte-exact=True rerun_sha256[:16]=4b153b5c4f617c25 published_sha256[:16]=4b153b5c4f617c25
+k=11: byte-exact=True rerun_sha256[:16]=be9024c267d35f13 published_sha256[:16]=be9024c267d35f13
+k=12: byte-exact=True rerun_sha256[:16]=2d0eb70f91e1c5fd published_sha256[:16]=2d0eb70f91e1c5fd
+k=16: byte-exact=True rerun_sha256[:16]=aa7a8fe3e0cf8c50 published_sha256[:16]=aa7a8fe3e0cf8c50
+k=19: byte-exact=True rerun_sha256[:16]=c622e37c72bc721b published_sha256[:16]=c622e37c72bc721b
+k=28: byte-exact=True rerun_sha256[:16]=b2ab061e53279ad8 published_sha256[:16]=b2ab061e53279ad8
+X4 engine rerun: PASS 7/7
+
+# X4b: published Python verifier rerun vs published verify_modpigeon_b1.log
+byte-exact=True rerun_sha256[:16]=7f79b7ad5d5eae06 published_sha256[:16]=7f79b7ad5d5eae06
+X4b python verifier rerun: PASS

@@ -1,0 +1,423 @@
+{
+ "checker": "verify_geometric_s3439.py \u2014 independent geometric axis (integer determinant on P_t=(t,t^2)); no sum-zero reduction used",
+ "results": [
+  {
+   "t": [
+    -17,
+    -12,
+    -8,
+    -6,
+    -4,
+    0,
+    1,
+    6,
+    30,
+    32
+   ],
+   "source": "seed_n33 (published s(33)<=10 witness)",
+   "claimed_maxSat": 33,
+   "distinct": true,
+   "in_board": true,
+   "G1_safe_geometric": true,
+   "G2_geometric_maxSat": 33,
+   "G3_agree": true,
+   "first_uncovered_at": {
+    "34": [
+     34
+    ]
+   },
+   "verdict": "GEOMETRIC-PASS"
+  },
+  {
+   "t": [
+    -23,
+    -14,
+    -11,
+    -6,
+    -4,
+    0,
+    1,
+    6,
+    30,
+    32
+   ],
+   "source": "chain step 1 (target_n=34)",
+   "claimed_maxSat": 34,
+   "distinct": true,
+   "in_board": true,
+   "G1_safe_geometric": true,
+   "G2_geometric_maxSat": 34,
+   "G3_agree": true,
+   "first_uncovered_at": {
+    "35": [
+     -35,
+     35
+    ]
+   },
+   "verdict": "GEOMETRIC-PASS"
+  },
+  {
+   "t": [
+    -22,
+    -12,
+    -8,
+    -4,
+    -1,
+    0,
+    1,
+    6,
+    18,
+    32
+   ],
+   "source": "chain step 1 (target_n=34)",
+   "claimed_maxSat": 34,
+   "distinct": true,
+   "in_board": true,
+   "G1_safe_geometric": true,
+   "G2_geometric_maxSat": 34,
+   "G3_agree": true,
+   "first_uncovered_at": {
+    "35": [
+     -35
+    ]
+   },
+   "verdict": "GEOMETRIC-PASS"
+  },
+  {
+   "t": [
+    -18,
+    -12,
+    -11,
+    -8,
+    -4,
+    -1,
+    0,
+    1,
+    6,
+    32
+   ],
+   "source": "chain step 1 (target_n=34)",
+   "claimed_maxSat": 34,
+   "distinct": true,
+   "in_board": true,
+   "G1_safe_geometric": true,
+   "G2_geometric_maxSat": 34,
+   "G3_agree": true,
+   "first_uncovered_at": {
+    "35": [
+     -35,
+     35
+    ]
+   },
+   "verdict": "GEOMETRIC-PASS"
+  },
+  {
+   "t": [
+    -20,
+    -12,
+    -8,
+    -4,
+    -1,
+    0,
+    1,
+    6,
+    30,
+    34
+   ],
+   "source": "chain step 1 (target_n=34)",
+   "claimed_maxSat": 34,
+   "distinct": true,
+   "in_board": true,
+   "G1_safe_geometric": true,
+   "G2_geometric_maxSat": 34,
+   "G3_agree": true,
+   "first_uncovered_at": {
+    "35": [
+     35
+    ]
+   },
+   "verdict": "GEOMETRIC-PASS"
+  },
+  {
+   "t": [
+    -20,
+    -17,
+    -14,
+    -6,
+    -4,
+    0,
+    1,
+    6,
+    29,
+    32
+   ],
+   "source": "chain step 1 (target_n=34)",
+   "claimed_maxSat": 36,
+   "distinct": true,
+   "in_board": true,
+   "G1_safe_geometric": true,
+   "G2_geometric_maxSat": 36,
+   "G3_agree": true,
+   "first_uncovered_at": {
+    "37": [
+     -37
+    ]
+   },
+   "verdict": "GEOMETRIC-PASS"
+  },
+  {
+   "t": [
+    -30,
+    -17,
+    -8,
+    -6,
+    -4,
+    -1,
+    0,
+    1,
+    19,
+    32
+   ],
+   "source": "chain step 1 (target_n=34)",
+   "claimed_maxSat": 34,
+   "distinct": true,
+   "in_board": true,
+   "G1_safe_geometric": true,
+   "G2_geometric_maxSat": 34,
+   "G3_agree": true,
+   "first_uncovered_at": {
+    "35": [
+     -35
+    ]
+   },
+   "verdict": "GEOMETRIC-PASS"
+  },
+  {
+   "t": [
+    -25,
+    -17,
+    -8,
+    -6,
+    -4,
+    0,
+    1,
+    6,
+    26,
+    34
+   ],
+   "source": "chain step 1 (target_n=34)",
+   "claimed_maxSat": 36,
+   "distinct": true,
+   "in_board": true,
+   "G1_safe_geometric": true,
+   "G2_geometric_maxSat": 36,
+   "G3_agree": true,
+   "first_uncovered_at": {
+    "37": [
+     -37
+    ]
+   },
+   "verdict": "GEOMETRIC-PASS"
+  },
+  {
+   "t": [
+    -27,
+    -17,
+    -12,
+    -8,
+    -4,
+    1,
+    4,
+    6,
+    26,
+    32
+   ],
+   "source": "chain step 1 (target_n=34)",
+   "claimed_maxSat": 34,
+   "distinct": true,
+   "in_board": true,
+   "G1_safe_geometric": true,
+   "G2_geometric_maxSat": 34,
+   "G3_agree": true,
+   "first_uncovered_at": {
+    "35": [
+     -35
+    ]
+   },
+   "verdict": "GEOMETRIC-PASS"
+  },
+  {
+   "t": [
+    -20,
+    -17,
+    -12,
+    -8,
+    -6,
+    0,
+    1,
+    8,
+    30,
+    33
+   ],
+   "source": "chain step 1 (target_n=34)",
+   "claimed_maxSat": 35,
+   "distinct": true,
+   "in_board": true,
+   "G1_safe_geometric": true,
+   "G2_geometric_maxSat": 35,
+   "G3_agree": true,
+   "first_uncovered_at": {
+    "36": [
+     -36
+    ]
+   },
+   "verdict": "GEOMETRIC-PASS"
+  },
+  {
+   "t": [
+    -17,
+    -12,
+    -8,
+    -7,
+    -6,
+    -4,
+    0,
+    3,
+    6,
+    34
+   ],
+   "source": "chain step 1 (target_n=34)",
+   "claimed_maxSat": 34,
+   "distinct": true,
+   "in_board": true,
+   "G1_safe_geometric": true,
+   "G2_geometric_maxSat": 34,
+   "G3_agree": true,
+   "first_uncovered_at": {
+    "35": [
+     -35
+    ]
+   },
+   "verdict": "GEOMETRIC-PASS"
+  },
+  {
+   "t": [
+    -23,
+    -20,
+    -11,
+    -4,
+    0,
+    1,
+    6,
+    7,
+    29,
+    32
+   ],
+   "source": "chain step 2 (target_n=37)",
+   "claimed_maxSat": 38,
+   "distinct": true,
+   "in_board": true,
+   "G1_safe_geometric": true,
+   "G2_geometric_maxSat": 38,
+   "G3_agree": true,
+   "first_uncovered_at": {
+    "39": [
+     39
+    ]
+   },
+   "verdict": "GEOMETRIC-PASS"
+  },
+  {
+   "t": [
+    -20,
+    -17,
+    -16,
+    -6,
+    -2,
+    -1,
+    0,
+    6,
+    29,
+    32
+   ],
+   "source": "chain step 2 (target_n=37)",
+   "claimed_maxSat": 38,
+   "distinct": true,
+   "in_board": true,
+   "G1_safe_geometric": true,
+   "G2_geometric_maxSat": 38,
+   "G3_agree": true,
+   "first_uncovered_at": {
+    "39": [
+     -39
+    ]
+   },
+   "verdict": "GEOMETRIC-PASS"
+  },
+  {
+   "t": [
+    -20,
+    -17,
+    -8,
+    -6,
+    -4,
+    0,
+    1,
+    6,
+    33,
+    35
+   ],
+   "source": "chain step 2 (target_n=37)",
+   "claimed_maxSat": 37,
+   "distinct": true,
+   "in_board": true,
+   "G1_safe_geometric": true,
+   "G2_geometric_maxSat": 37,
+   "G3_agree": true,
+   "first_uncovered_at": {
+    "38": [
+     -38,
+     38
+    ]
+   },
+   "verdict": "GEOMETRIC-PASS"
+  },
+  {
+   "t": [
+    -22,
+    -17,
+    -8,
+    -6,
+    -4,
+    0,
+    1,
+    6,
+    35,
+    37
+   ],
+   "source": "chain step 3 (target_n=39)",
+   "claimed_maxSat": 39,
+   "distinct": true,
+   "in_board": true,
+   "G1_safe_geometric": true,
+   "G2_geometric_maxSat": 39,
+   "G3_agree": true,
+   "first_uncovered_at": {
+    "40": [
+     -40,
+     40
+    ]
+   },
+   "verdict": "GEOMETRIC-PASS"
+  }
+ ],
+ "G4_coverage_counts_s34_39": {
+  "34": 14,
+  "35": 7,
+  "36": 6,
+  "37": 4,
+  "38": 3,
+  "39": 1
+ },
+ "overall": "ALL GEOMETRIC CHECKS PASS"
+}

@@ -1,0 +1,30 @@
+== X1 transport pins (fetched copies vs published MANIFEST-sha256) ==
+X1 OK extdiag_fast.js 1d593d7c8207
+X1 OK ablib.js 04d82a1072a8
+X1 OK verify_witness.py 9c1346e3ee4e
+X1 OK run_chainext78.sh 9992eea14359
+X1 SKIP seed_extdiag_73x73_80.json (not in kit input/)
+X1 OK extdiag_77x77_84.json c1dc59f48066
+X1 OK extdiag_78x78_85.json f9f5310aec5e
+X1 OK extdiag_79x79_86.json 731a47794333
+X1 OK extdiag_80x80_87.json c7900d615cb2
+X1 OK step_78.log 0e60f46bdca9
+X1 OK step_79.log e9817df33f9a
+X1 OK step_80.log 26fee32940b3
+X1 OK verify_witness_74to78.txt 559b3bc16057
+X1 OK verify_witness_74to79.txt 5a084ef95efa
+X1_SUMMARY ok=13 bad=0
+== X2/X3/X4 independent geometry (exact-integer Bareiss, no shared code) ==
+{"a": 77, "b": 77, "T": 84, "points": 84, "quads_checked": 1929501, "forbidden": 0, "safe": true, "tight_box": [41, 76], "x_range": [0, 40], "y_range": [0, 75]}
+{"a": 78, "b": 78, "T": 85, "points": 85, "quads_checked": 2024785, "forbidden": 0, "safe": true, "tight_box": [42, 76], "x_range": [0, 41], "y_range": [0, 75], "nesting_seed_subset_coords": true, "added_coords": [[41, 36]]}
+{"a": 79, "b": 79, "T": 86, "points": 86, "quads_checked": 2123555, "forbidden": 0, "safe": true, "tight_box": [42, 79], "x_range": [0, 41], "y_range": [0, 78], "nesting_seed_subset_coords": true, "added_coords": [[41, 78]]}
+{"a": 80, "b": 80, "T": 87, "points": 87, "quads_checked": 2225895, "forbidden": 0, "safe": true, "tight_box": [44, 79], "x_range": [0, 43], "y_range": [0, 78], "nesting_seed_subset_coords": true, "added_coords": [[43, 72]]}
+== X5 publisher verifier rerun (kit-pinned verify_witness.py) ==
+{"a": 77, "b": 77, "T": 84, "nPoints": 84, "forbiddenQuads": 0, "verdict": "WITNESS-OK"}
+{"a": 78, "b": 78, "T": 85, "nPoints": 85, "forbiddenQuads": 0, "verdict": "WITNESS-OK"}
+{"a": 79, "b": 79, "T": 86, "nPoints": 86, "forbiddenQuads": 0, "verdict": "WITNESS-OK"}
+{"a": 80, "b": 80, "T": 87, "nPoints": 87, "forbiddenQuads": 0, "verdict": "WITNESS-OK"}
+== X6 engine rerun artifacts vs published blobs ==
+X6 OK a=78 rerun extracted JSON byte-identical
+X6 OK a=79 rerun extracted JSON byte-identical
+XCHECK0100Z DONE

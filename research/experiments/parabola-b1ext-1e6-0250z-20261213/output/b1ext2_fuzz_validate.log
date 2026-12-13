@@ -1,0 +1,9 @@
+tonelli unit: 5000 QR trials OK
+fuzz moment_cands roots-vs-direct: 400 trials, mismatches=0 [0.0s]
+OPEN: k=8 n=31 cands=[(0, 1302), (4, 1696)]
+OPEN: k=11 n=87 cands=[(3, 12539)]
+OPEN: k=16 n=287 cands=[(0, 172200)]
+OPEN: k=19 n=493 cands=[(3, 586373)]
+# validation scan 5..10000 in 0.2s: {'gkill': 1071, 'pkil': 0, 'mkill': 6415, 'q2kill': 5, 'q3kill': 2}
+# moment survivors: [8, 11, 12, 16, 19, 28, 56, 143, 1362, 2679, 7887]
+# OPEN after q2+q3: [(8, 31), (11, 87), (16, 287), (19, 493)]

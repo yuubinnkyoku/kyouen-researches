@@ -1,0 +1,23 @@
+b2 ledger: 60 published (k<=1000) + 1753 NEW (1000<k<=3*10^4) = 1813 kills
+all b2 kills: k = 1 mod 4, 5 <= k <= 10^4: OK
+budget(k, n_b(k)-1) == 2 for all ledger entries: OK
+tau(k) = n_b(k) - [b2killed] strictly increasing for k=5..3*10^4: OK
+improved anchor rows (n >= n_b(k)-1 => s(n) >= k+1): 1753 NEW
+  s >=  1006 at n >= 84,337,756 (k=1005)
+  s >=  1022 at n >= 88,434,424 (k=1021)
+  s >=  1038 at n >= 92,661,652 (k=1037)
+  s >=  1054 at n >= 97,021,488 (k=1053)
+  s >=  1066 at n >= 100,379,621 (k=1065)
+  s >= 29934 at n >= 2,234,734,666,268 (k=29933)
+  s >= 29966 at n >= 2,241,909,728,596 (k=29965)
+  s >= 29974 at n >= 2,243,705,890,658 (k=29973)
+  s >= 29982 at n >= 2,245,503,011,824 (k=29981)
+  s >= 29998 at n >= 2,249,100,132,492 (k=29997)
+coverage: every s = 13..30001 has ledger k = s-1 in 5..3*10^4: OK
+  anchor: n >= 115 => s(n) >= 13   (k=12, b2-refined: False)
+  anchor: n >= 83,333,750 => s(n) >= 1002   (k=1001, b2-refined: False)
+  anchor: n >= 10,410,419,999 => s(n) >= 5001   (k=5000, b2-refined: False)
+  anchor: n >= 83,308,339,999 => s(n) >= 10001   (k=10000, b2-refined: False)
+  anchor: n >= 666,566,679,999 => s(n) >= 20001   (k=20000, b2-refined: False)
+  anchor: n >= 2,249,775,019,999 => s(n) >= 30001   (k=30000, b2-refined: False)
+# chain_b2_ext: fails=0 ALL PASS

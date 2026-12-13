@@ -1,0 +1,17 @@
+# q3exact.mjs k=22576 n=958742622687 S=10694 sq=2305934877611682169995410286
+(node:2023) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+# q3exact: k=22576 n=958742622687 S=10694 sq=2305934877611682169995410286 B=[639161748459,639161748458,639161748458] Smod=2 sqMod=0 suMod=1
+# c1 = 1 (mod 3), c2 = 2 (mod 3)
+RESULT: k=22576 q=3 exact-accounting feasible distributions = 0 -> KILLED at q=3 [0.3s]
+# q3crt.py
+# mod-3 pinned (c1,c2)=(1,2) su=1 (moment classes only)
+# p=101: 1 solutions mod p
+# p=103: 1 solutions mod p
+# p=107: 0 solutions mod p
+# CRT modulus M=3339363 combos=0
+RESULT: k=22576 q=3 exact-accounting feasible distributions = 0 -> KILLED at q=3
+# q3crt2.py
+# q3crt2: k=22576 n=958742622687 S=10694 su=1 pinned (c1,c2)=(1,2) mod 3
+# p=7: 0 (E0,E1) solutions mod p
+RESULT: k=22576: KILLED at q=3 (E0,E1 system empty mod 7)

@@ -484,73 +484,75 @@
    }
   },
   "n32": {
+   "erratum": "2026-12-12 2236z: uint64 mask bug at m=65 (idx64 bit lost) invalidated k<=9 exhaustions in satsearch.go; s(32)=9 per erratum kit parabola-zerosum-go-mask-erratum-2236z-20261212 (9-point witness verified)",
    "forbidden": 7116,
    "n": 32,
    "points": 65,
-   "s": 10,
+   "s": 9,
    "s_exact": true,
    "searches": {
-    "10": {
-     "exhausted": false,
-     "found": true,
-     "nodes": null,
-     "source": "randomized greedy (minmax_parabola.py), verified",
-     "witness_t": [
-      -27,
-      -12,
-      -8,
-      -7,
-      -6,
-      -4,
-      0,
-      6,
-      30,
-      32
-     ]
-    },
     "3": {
      "exhausted": true,
      "found": false,
-     "nodes": 28215
+     "nodes": null,
+     "note": "exhaustion per erratum kit sound engine; Go nodes in earlier record were mask-bug artifacts and are discarded"
     },
     "4": {
      "exhausted": true,
      "found": false,
-     "nodes": 377485
+     "nodes": null,
+     "note": "exhaustion per erratum kit sound engine; Go nodes in earlier record were mask-bug artifacts and are discarded"
     },
     "5": {
      "exhausted": true,
      "found": false,
-     "nodes": 3908314
+     "nodes": null,
+     "note": "exhaustion per erratum kit sound engine; Go nodes in earlier record were mask-bug artifacts and are discarded"
     },
     "6": {
      "exhausted": true,
      "found": false,
-     "nodes": 30868942
+     "nodes": null,
+     "note": "exhaustion per erratum kit sound engine; Go nodes in earlier record were mask-bug artifacts and are discarded"
     },
     "7": {
      "exhausted": true,
      "found": false,
-     "nodes": 178273620
+     "nodes": null,
+     "note": "exhaustion per erratum kit sound engine; Go nodes in earlier record were mask-bug artifacts and are discarded"
     },
     "8": {
      "exhausted": true,
      "found": false,
-     "nodes": 722632851
+     "nodes": null,
+     "note": "exhaustion per erratum kit sound engine; Go nodes in earlier record were mask-bug artifacts and are discarded"
     },
     "9": {
-     "exhausted": true,
-     "found": false,
-     "nodes": 2005598649
+     "exhausted": false,
+     "found": true,
+     "nodes": null,
+     "source": "erratum kit (third-system verified)",
+     "witness_t": [
+      -20,
+      -10,
+      -7,
+      -4,
+      -3,
+      -1,
+      1,
+      19,
+      32
+     ]
     }
    }
   },
   "n33": {
+   "erratum": "Go k<=9 exhaustions invalid (uint64 mask bug, m=67); only the greedy size-10 witness (upper bound s(33)<=10) is sound. Exact s(33) pending fixed-mask solver.",
    "forbidden": 7810,
    "n": 33,
    "points": 67,
-   "s": 10,
-   "s_exact": true,
+   "s": null,
+   "s_exact": false,
    "searches": {
     "10": {
      "exhausted": false,
@@ -571,39 +573,46 @@
      ]
     },
     "3": {
-     "exhausted": true,
+     "exhausted": false,
      "found": false,
-     "nodes": 29894
+     "nodes": null,
+     "note": "invalidated by uint64 mask bug (m=67); redo with fixed solver"
     },
     "4": {
-     "exhausted": true,
+     "exhausted": false,
      "found": false,
-     "nodes": 381877
+     "nodes": null,
+     "note": "invalidated by uint64 mask bug (m=67); redo with fixed solver"
     },
     "5": {
-     "exhausted": true,
+     "exhausted": false,
      "found": false,
-     "nodes": 3527033
+     "nodes": null,
+     "note": "invalidated by uint64 mask bug (m=67); redo with fixed solver"
     },
     "6": {
-     "exhausted": true,
+     "exhausted": false,
      "found": false,
-     "nodes": 23009900
+     "nodes": null,
+     "note": "invalidated by uint64 mask bug (m=67); redo with fixed solver"
     },
     "7": {
-     "exhausted": true,
+     "exhausted": false,
      "found": false,
-     "nodes": 102134860
+     "nodes": null,
+     "note": "invalidated by uint64 mask bug (m=67); redo with fixed solver"
     },
     "8": {
-     "exhausted": true,
+     "exhausted": false,
      "found": false,
-     "nodes": 304073914
+     "nodes": null,
+     "note": "invalidated by uint64 mask bug (m=67); redo with fixed solver"
     },
     "9": {
-     "exhausted": true,
+     "exhausted": false,
      "found": false,
-     "nodes": 621494203
+     "nodes": null,
+     "note": "invalidated by uint64 mask bug (m=67); redo with fixed solver"
     }
    }
   }
