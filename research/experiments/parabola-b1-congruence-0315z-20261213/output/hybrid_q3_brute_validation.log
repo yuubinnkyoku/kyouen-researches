@@ -1,0 +1,68 @@
+=== k=4 brute ===
+(node:2053) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+# hybrid_q3: k=4 n=3 (budget-1)
+# moment S-candidates (S>=0): S=±0 sumsq=14, S=±1 sumsq=15, S=±2 sumsq=18, S=±3 sumsq=23, S=±4 sumsq=30
+S=±0: q=3 feasible distributions = 1 e.g. c=2,1,1
+S=±1: q=3 feasible distributions = 1 e.g. c=1,2,1
+S=±2: q=3 feasible distributions = 1 e.g. c=1,1,2
+S=±3: q=3 feasible distributions = 1 e.g. c=2,1,1
+S=±4: q=3 feasible distributions = 1 e.g. c=1,2,1
+RESULT: k=4 n=3: survives q=3 (5 feasible) — counting-feasible, NOT an existence claim
+=== k=8 brute ===
+(node:2061) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+# hybrid_q3: k=8 n=31 (budget-1)
+# moment S-candidates (S>=0): S=±0 sumsq=1302, S=±4 sumsq=1696
+S=±0: q=3 feasible distributions = 1 e.g. c=2,3,3
+S=±4: q=3 feasible distributions = 1 e.g. c=4,1,3
+RESULT: k=8 n=31: survives q=3 (2 feasible) — counting-feasible, NOT an existence claim
+=== k=11 brute ===
+(node:2069) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+# hybrid_q3: k=11 n=87 (budget-1)
+# moment S-candidates (S>=0): S=±3 sumsq=12539
+S=±3: q=3 feasible distributions = 1 e.g. c=3,4,4
+RESULT: k=11 n=87: survives q=3 (1 feasible) — counting-feasible, NOT an existence claim
+=== k=12 brute ===
+(node:2077) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+# hybrid_q3: k=12 n=115 (budget-1)
+# moment S-candidates (S>=0): S=±0 sumsq=22330
+S=±0: q=3 feasible distributions = 0
+RESULT: k=12 n=115: KILLED at q=3 (moment-constrained exact accounting, exact quadratic solve)
+=== k=16 brute ===
+(node:2085) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+# hybrid_q3: k=16 n=287 (budget-1)
+# moment S-candidates (S>=0): S=±0 sumsq=172200
+S=±0: q=3 feasible distributions = 1 e.g. c=4,6,6
+RESULT: k=16 n=287: survives q=3 (1 feasible) — counting-feasible, NOT an existence claim
+=== k=19 brute ===
+(node:2093) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+# hybrid_q3: k=19 n=493 (budget-1)
+# moment S-candidates (S>=0): S=±3 sumsq=586373
+S=±3: q=3 feasible distributions = 1 e.g. c=5,7,7
+RESULT: k=19 n=493: survives q=3 (1 feasible) — counting-feasible, NOT an existence claim
+=== k=28 brute ===
+(node:2101) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+# hybrid_q3: k=28 n=1651 (budget-1)
+# moment S-candidates (S>=0): S=±1 sumsq=9211801
+S=±1: q=3 feasible distributions = 0
+RESULT: k=28 n=1651: KILLED at q=3 (moment-constrained exact accounting, exact quadratic solve)
+=== k=56 brute ===
+(node:2109) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+# hybrid_q3: k=56 n=13887 (budget-1)
+# moment S-candidates (S>=0): S=±16 sumsq=1247311816
+S=±16: q=3 feasible distributions = 0
+RESULT: k=56 n=13887: KILLED at q=3 (moment-constrained exact accounting, exact quadratic solve)
+=== k=143 brute ===
+(node:2117) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+# hybrid_q3: k=143 n=238666 (budget-1)
+# moment S-candidates (S>=0): S=±20 sumsq=918171699502
+S=±20: q=3 feasible distributions = 0
+RESULT: k=143 n=238666: KILLED at q=3 (moment-constrained exact accounting, exact quadratic solve)

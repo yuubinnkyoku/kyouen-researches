@@ -1,0 +1,16 @@
+(node:2482) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+# hybrid_q2: k=56 n=13887 (budget-1)
+# moment S-candidates (S>=0): S=±16 sumsq=1247311816
+S=±16: q=2 feasible distributions = 1 e.g. c=28,28
+RESULT: k=56 n=13887: survives q=2 (1 feasible) — counting-feasible, NOT an existence claim
+(node:2491) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+# hybrid_q2: k=4 n=3 (budget-1)
+# moment S-candidates (S>=0): S=±0 sumsq=14, S=±1 sumsq=15, S=±2 sumsq=18, S=±3 sumsq=23, S=±4 sumsq=30
+S=±0: q=2 feasible distributions = 1 e.g. c=2,2
+S=±1: q=2 feasible distributions = 2 e.g. c=1,3
+S=±2: q=2 feasible distributions = 1 e.g. c=2,2
+S=±3: q=2 feasible distributions = 2 e.g. c=1,3
+S=±4: q=2 feasible distributions = 1 e.g. c=2,2
+RESULT: k=4 n=3: survives q=2 (7 feasible) — counting-feasible, NOT an existence claim
