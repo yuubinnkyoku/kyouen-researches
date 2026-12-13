@@ -1,6 +1,6 @@
 ---
 id: K2237
-title: "q=3 正確勘定の b-終結式消去: moment 拘束系 (E1: b 二次式・E2: b 三次式) を c0 の一変数多項式に帰着させ、その整数根を厳密発見する O(1) 代数的手法。機械検証恒等式 R_A = p2²·R_B（R_A 次数11・R_B 次数9・spurious な p2 根の二重因子）。19番目 survivor k=115,965,452 に適用し S=±10,614,118 の両方で R_B の [0,k] 整数根は空 → KILL（K2236 の2実装に加え本キット3系統・repo 全体で5実装系統が一致）。アンカー9盤は出版判定と完全一致・k≤60 は brute 全分布列挙とも一致"
+title: "q=3 正確勘定の b-終結式消去: moment 拘束系 (E1: b 二次式・E2: b 三次式) を c0 の一変数多項式に帰着させ、その整数根を厳密発見する O(1) 代数的手法。機械検証恒等式 R_A = p2²·R_B（R_A 次数11・R_B 次数9・spurious な p2 根の二重因子）。19番目 survivor k=115,965,452 に適用し S=±10,614,118 の両方で R_B の [0,k] 整数根は空 → KILL（K2236 の2実装に加え本キット3系統・repo 全体で6実装系統が一致・0547z 第三者独立実装が全主張再現）。アンカー9盤は出版判定と完全一致・k≤60 は brute 全分布列挙とも一致"
 kind: computation
 status: computed
 date: 2026-12-13
@@ -14,7 +14,7 @@ aliases:
 relations:
 - type: extends
   target: K2236
-  note: "survivor k=115,965,452 の q=3 kill 自体は K2236 が2実装（hybrid_q3_big.mjs・q3_check.py）で先に確定済み（発見・kill の優先は K2236）。本項の独自価値は (1) 盤あたり O(k) の出版走査を c0 一変数多項式の整数根発見に帰着させる O(1) 代数的新手法（b-終結式消去・還元恒等式による候補生成の完全性）、(2) 同一盤の kill 判定が本キット3系統（System A/B・System C）で独立に一致し repo 全体で5実装系統になったこと、(3) 将来の巨大生存盤（k ≫ 10⁹）の高速 kill レパートリー。判定は K2236 と完全一致"
+  note: "survivor k=115,965,452 の q=3 kill 自体は K2236 が2実装（hybrid_q3_big.mjs・q3_check.py）で先に確定済み（発見・kill の優先は K2236）。本項の独自価値は (1) 盤あたり O(k) の出版走査を c0 一変数多項式の整数根発見に帰着させる O(1) 代数的新手法（b-終結式消去・還元恒等式による候補生成の完全性）、(2) 同一盤の kill 判定が本キット3系統（System A/B・System C）で独立に一致し repo 全体で6実装系統になったこと（0547z 第三者独立実装が追加）、(3) 将来の巨大生存盤（k ≫ 10⁹）の高速 kill レパートリー。判定は K2236 と完全一致"
 - type: related
   target: K2227
   note: "正確勘定補題（E1: tri[0](a,b) = B[0]−a+[su=0]・E2: tri[1](a,b) = B[2]−c2+[su=1]・budget-1 では s=2 の式が従属）を多項式系として使用。su = S·k·(k−3)/2 mod 3・(a,b) = (c0,c1)・c2 = k−a−b"
@@ -55,6 +55,27 @@ artifacts:
 - path: research/experiments/parabola-q3-resultant-0410z-20261213/MANIFEST-sha256
   role: data
   note: "全ファイルの SHA-256"
+- path: research/experiments/parabola-q3-resultant-0410z-thirdparty-xcheck-0547z-20261213/README.md
+  role: proof
+  note: "0547z 長期レーン第三者検証キット（出版キットのコード一切不使用・出版テキストのみから書下ろした独立実装）。系統差分表（moment 候補=全域増分走査・終結式=Bareiss+Lagrange 補間・根発見=modular ウォーク）・検証結果5項・自前バグ4件開示・エピステミクス・再現手順"
+- path: research/experiments/parabola-q3-resultant-0410z-thirdparty-xcheck-0547z-20261213/scripts/q3_sieve_xcheck.py
+  role: verifier
+  note: "独立検証器（sha256 ecae540d）。三重一致 selftest・恒等式係数単位検証・アンカー9盤・本命盤 kill・spurious 根検証をすべて実行可能"
+- path: research/experiments/parabola-q3-resultant-0410z-thirdparty-xcheck-0547z-20261213/output/selftest.log
+  role: data
+  note: "三重一致（8盤×3su×30点）・R_A=p2²·R_B 係数単位一致（3盤）・Bareiss 較正 ALL PASS"
+- path: research/experiments/parabola-q3-resultant-0410z-thirdparty-xcheck-0547z-20261213/output/anchors_run.log
+  role: data
+  note: "9盤アンカー（出版判定と完全一致・k=4 は brute 一致つき正の対照）"
+- path: research/experiments/parabola-q3-resultant-0410z-thirdparty-xcheck-0547z-20261213/output/survivor_run.log
+  role: data
+  note: "本命盤 k=115,965,452（両 S で R_B mod 101 根なし→KILL・25.6秒・moment S-候補リスト全桁一致）"
+- path: research/experiments/parabola-q3-resultant-0410z-thirdparty-xcheck-0547z-20261213/output/spurious_root_check.log
+  role: data
+  note: "退化点 a₀=38,655,150 の検証（p2=0・R_A=0・R_B≠0・E1_6 非零定数→b について解なし）"
+- path: research/experiments/parabola-q3-resultant-0410z-thirdparty-xcheck-0547z-20261213/MANIFEST-sha256
+  role: data
+  note: "第三者検証キット全ファイルの SHA-256"
 scope: "放物線零和盤 board(n)=[−n,n] の budget-1 境界盤における q=3 moment 拘束下の正確勘定を、c0 の一変数多項式（終結式消去）への帰着で O(1) 代数的に実行する手法の確立と、19番目 survivor k=115,965,452 への適用（kill・K2236 とは独立系統）。kill は必要条件の不成立による無条件結果"
 evidence: "多項式形 E1_6 = 6·E1 = p2(a)·b²+p1(a)·b+p0(a)（p2 = 3(k−3a−2)）と E2m = −2·E2 = b³+q2·b²+q1(a)·b+q0(a)（monic・q2 = −(k+1)）を、それぞれ直接組合せ勘定と300乱数点で一致 assert。還元恒等式 p2²·E2m − (L(a)·b+M(a)) = E1_6·(p2(a)·b+p2(a)·q2−p1(a))（L = p1²−p0·p2−q2·p1·p2+q1·p2²・M = p1·p0−q2·p0·p2+q0·p2²）を係数ごとに証明し数値 assert。帰結: すべての整数解 (a,b) は R_A(a) = Res_b(E1_6, Lb+M) = p0·L²−p1·L·M+p2·M² = 0 を満たす（p2(a)=0 の退化ケースも L = p1²・M = p1·p0 が強制され同様）。系 B として還元に依存しない R_B(a) = det(Sylvester_5(E1_6, E2m))（次数9）を独立計算し、機械検証恒等式 R_A = p2²·R_B を毎 run assert（R_A は spurious な p2 根の二重因子を運ぶ・次数11）。整数根は Sturm 分離（正確分数算術・負スカラー倍規則）と modular-CRT（素数積 > k・CRT 合成・正確整数判定）の2独立アルゴリズムで発見し交叉 assert。根候補は完全必要条件チェーン（容量 c_r ≤ B[r]・第一モーメント b+2c2 ≡ S (mod 3)・第二モーメント b+c2 ≡ Q (mod 3)・直接組合せ勘定 tri[s] = ext[−s]+[s=su]）で検証。k=115,965,452（n_b=129,958,478,442,598,773,954,675・S=±10,614,118・Q%3=2・c0class=0）: S=−10,614,118 (su=1) と S=+10,614,118 (su=2) の両方で R_B の [0,k] 整数根は空（実解候補なし）→ KILLED。R_A の唯一の整数根 a=38,655,150=(k−2)/3 は p2=0 の spurious 点（退化ケース・b について解なし）。System C（出版 O(k) 走査の移植）も全走査で feasible=0。アンカー9盤は出版判定と完全一致（k=4 は7 feasible の正の対照・k=16 は c=(4,6,6)・k=19 は c=(5,7,7) 生存）・k≤60 は brute 全 (c0,c1) 分布列挙と完全一致"
 solution:
@@ -65,8 +86,8 @@ solution:
   coverage: "q=3 moment 拘束チェックの手法一般（budget-1・k 任意）+ 適用実績: k=115,965,452（K2236 が先に2実装で kill 済み・本項は独立系統による一致）+ アンカー9盤 + k≤60 brute 回帰。O(1)/盤（多項式整数根発見・係数は k の多項式）で精度上限なし（Python bigint）"
   conditions: 標準の飽和・安全定義（K2200 と同一）・budget-1（外点数 = C(k,3)−1）・moment 拘束下の正確勘定（K2227 補題）
   verification: [machine-check, independent-implementation]
-  certificate: 多項式形・還元恒等式・R_A = p2²·R_B を毎 run 数値 assert（各300乱数点・直接組合せ勘定との一致含む）+ 整数根2独立アルゴリズム交叉 + System C（出版アルゴリズムの独立移植）との判定一致 + アンカー9盤の出版判定一致 + brute 回帰 + K2236 の2実装との一致（repo 全体で5実装系統）
-  independent_check: "System C は出版 hybrid_q3.mjs（K2231 系統）の O(k) 走査を入力多項式の共有なしに補題文から移植した独立実行で feasible=0 を再現（両 S・全走査）。K2236 の hybrid_q3_big.mjs・q3_check.py も同一盤で kill 済み。System A と System B は入力多項式形式を共有するが、終結式の計算経路（還元恒等式 vs Sylvester 行列式）と根発見器（Sturm vs modular-CRT）は独立で、全 run で交叉 assert"
+  certificate: 多項式形・還元恒等式・R_A = p2²·R_B を毎 run 数値 assert（各300乱数点・直接組合せ勘定との一致含む）+ 整数根2独立アルゴリズム交叉 + System C（出版アルゴリズムの独立移植）との判定一致 + アンカー9盤の出版判定一致 + brute 回帰 + K2236 の2実装との一致 + 0547z 第三者独立実装（出版コード不使用・Bareiss+補間+modular ウォーク）の全主張再現（repo 全体で6実装系統）
+  independent_check: "System C は出版 hybrid_q3.mjs（K2231 系統）の O(k) 走査を入力多項式の共有なしに補題文から移植した独立実行で feasible=0 を再現（両 S・全走査）。K2236 の hybrid_q3_big.mjs・q3_check.py も同一盤で kill 済み。System A と System B は入力多項式形式を共有するが、終結式の計算経路（還元恒等式 vs Sylvester 行列式）と根発見器（Sturm vs modular-CRT）は独立で、全 run で交叉 assert。0547z 長期レーンの第三者検証（q3_sieve_xcheck.py・出版キットのコード一切不使用・出版テキストのみから書下ろし）も全主張を再現: moment 候補は全域増分走査（因数分解不使用・|S|k(k−3)/2≤3n−3 境界・パリティ Q≡S mod 2）・R_B は Bareiss 5×5 終結式+整数点評価→Lagrange 補間・整数根は modular レジデュア集合の [0,k] ウォーク（Sturm 不使用）で、多項式形の三重一致（自前導出 vs 出版形 vs 直接組合せ勘定）・R_A=p2²·R_B の係数単位一致（3盤）・アンカー9盤の出版判定完全一致・本命盤 kill（R_B が mod 101 で根なし→整数根なし・25.6秒・出版の Sturm+CRT より強い単一素数証拠）・spurious 根 a₀=38,655,150 の非解性（E1_6 は非零定数）まで完全再現。survivor kill は repo 全体で6実装系統目。検証過程で自前バグ4件（Lagrange 項順序・Sylvester 係数順序・アンパック順序誤り・disc=0 二重カウント=出版キット開示バグ#2 の独立再発）を検出・修正・開示"
   note: "kill 判定の優先は K2236（2実装・05:20Z 出版）。本項は O(1) 代数的手法の確立と独立一致が主張。恒等式類の「証明」は係数ごとの手計算ベースで機械 assert で補強（形式的証明器による検証は今後の課題）。バグ3件（Sturm 連鎖の負スカラー倍規則・System C の c0class 初期化と disc=0 二重カウント・R_A/R_B 比の p2⁵→p2² 誤推定）は発見・修正・回帰確認済みで実験 README §3 に開示。counting-feasible は存在主張ではない。11×11 空盤は UNKNOWN のまま（放物線盤の計数下界のみに影響）。K番号は仮番号"
 ---
 
@@ -151,6 +172,14 @@ brute モード（小 k）は全 (c0,c1) 分布の列挙による第三チェッ
   同一盤で S 毎に全走査完了（約82〜83秒）・feasible = 0・KILLED。
   本キット内で3系統（A/B/C）、K2236 の2実装と合わせ repo 全体で
   5実装系統が同一盤の q=3 kill で一致。
+- 0547z 長期レーンの第三者検証（出版キットのコード一切不使用・出版
+  テキストのみから書下ろし）: moment 候補は全域増分走査（因数分解
+  不使用）・R_B は Bareiss 5×5 + Lagrange 補間・整数根は modular
+  レジデュア集合の [0,k] ウォーク（Sturm 不使用）という別系統で、
+  多項式形の三重一致・恒等式の係数単位一致・アンカー9盤完全一致・
+  本命盤 kill（mod 101 で根なし・25.6秒）・spurious 根の非解性まで
+  全主張を再現。6実装系統目。自前バグ4件を開示（うち disc=0 二重
+  カウントは出版キット開示バグ #2 の独立再発・検証側からも裏付け）。
 
 ## 3. バグ開示（本セッションで発見・修正）
 
@@ -179,8 +208,9 @@ brute モード（小 k）は全 (c0,c1) 分布の列挙による第三チェッ
   System C の全走査が独立に裏付ける。
 - 環境リセットにより旧セッションの b1 (10⁸,10⁹] 掃引状態と
   b2 (1001,10⁴] 掃引状態（スクリプト含む）は喪失。
-  b1 側は K2236 が独立に完走したため影響なし。b2 側は K2234 の
-  次回課題として残る。
+  b1 側は K2236 が独立に完走したため影響なし。b2 側は
+  0535z fastlane（parabola-b2ext-3e4-0535z-20261213）が
+  k≤3×10⁴ に拡張完了し解決済み（0547z 時点）。
 - 11×11 空盤は UNKNOWN のまま（放物線盤の計数下界のみに影響）。
   K番号は仮番号。
 
