@@ -1,1 +1,261 @@
-IiIiY29uZ19zb2x2ZXIucHkgLS0gZXhhY3QgcXVhZHJhdGljIGNvbmdydWVuY2Ugc29sdmVyIFNeMiA9IGMgKG1vZCBtKS4KClB1cmUgUHl0aG9uIDMsIG5vIGRlcGVuZGVuY2llcy4gVXNlZCBieSB0aGUgYnVkZ2V0LTEgbW9tZW50LWNhbmRpZGF0ZQpzZWFyY2ggKEsyMjMxIGNvbmdydWVuY2UgZGlyZWN0LXNvbHZlIG1ldGhvZCk6IG1vbWVudCBjYW5kaWRhdGVzIFMgc2F0aXNmeQpTXjIgPSBjIChtb2QgRCcpIHdoZXJlIEQnID0gRC9nY2QoMkEsIEQpLCBEID0ga14yLTVrKzguCgpmYWN0b3JpemUobikgLT4gZGljdCB7cDogZX0gKE1pbGxlci1SYWJpbiArIFBvbGxhcmQtQnJlbnQgcmhvKQpzb2x2ZV94MihjLCBtLCBmYWM9Tm9uZSkgLT4gbGlzdCBvZiByZXNpZHVlIGNsYXNzZXMgKHIsIE0pIG1lYW5pbmcKICAgIHggPSByIChtb2QgTSkgIGNvdmVycyBBTEwgaW50ZWdlciBzb2x1dGlvbnMgb2YgeF4yID0gYyAobW9kIG0pCih0aGUgdW5pb24gb2YgdGhlIHJldHVybmVkIGNsYXNzZXMgaXMgZXhhY3RseSB0aGUgc29sdXRpb24gc2V0KS4KClZhbGlkYXRpb246IGs9MTE1OTY1NDUyIHJlcHJvZHVjZXMgdGhlIHB1Ymxpc2hlZCBtb21lbnQgY2FuZGlkYXRlcwpTID0gKy0xMCw2MTQsMTE4OyBrPTE5IHJlcHJvZHVjZXMgUyA9ICstMyAoc2VlIHEzX3Jlc3VsdGFudCBhbmNob3JzKS4KIiIiCmltcG9ydCByYW5kb20KZnJvbSBtYXRoIGltcG9ydCBnY2QKCmRlZiBfbXJfd2l0bmVzcyhuLCBhKToKICAgIGQgPSBuIC0gMQogICAgciA9IDAKICAgIHdoaWxlIGQgJSAyID09IDA6CiAgICAgICAgZCAvLz0gMgogICAgICAgIHIgKz0gMQogICAgeCA9IHBvdyhhLCBkLCBuKQogICAgaWYgeCA9PSAxIG9yIHggPT0gbiAtIDE6CiAgICAgICAgcmV0dXJuIEZhbHNlCiAgICBmb3IgXyBpbiByYW5nZShyIC0gMSk6CiAgICAgICAgeCA9IHggKiB4ICUgbgogICAgICAgIGlmIHggPT0gbiAtIDE6CiAgICAgICAgICAgIHJldHVybiBGYWxzZQogICAgcmV0dXJuIFRydWUKCl9NUl9CQVNFUyA9IFsyLCAzLCA1LCA3LCAxMSwgMTMsIDE3LCAxOSwgMjMsIDI5LCAzMSwgMzddCgpkZWYgaXNfcHJpbWUobik6CiAgICBpZiBuIDwgMjoKICAgICAgICByZXR1cm4gRmFsc2UKICAgIGZvciBwIGluIF9NUl9CQVNFUzoKICAgICAgICBpZiBuICUgcCA9PSAwOgogICAgICAgICAgICByZXR1cm4gbiA9PSBwCiAgICBmb3IgYSBpbiBfTVJfQkFTRVM6CiAgICAgICAgaWYgX21yX3dpdG5lc3MobiwgYSk6CiAgICAgICAgICAgIHJldHVybiBGYWxzZQogICAgcmV0dXJuIFRydWUKCmRlZiBfcG9sbGFyZF9icmVudChuKToKICAgIGlmIG4gJSAyID09IDA6CiAgICAgICAgcmV0dXJuIDIKICAgIHJuZyA9IHJhbmRvbS5SYW5kb20obikKICAgIHdoaWxlIFRydWU6CiAgICAgICAgeSA9IHJuZy5yYW5kcmFuZ2UoMSwgbikKICAgICAgICBjID0gcm5nLnJhbmRyYW5nZSgxLCBuKQogICAgICAgIG0gPSAxMjgKICAgICAgICBnID0gciA9IHEgPSAxCiAgICAgICAgeCA9IHlzID0geQogICAgICAgIHdoaWxlIGcgPT0gMToKICAgICAgICAgICAgeCA9IHkKICAgICAgICAgICAgZm9yIF8gaW4gcmFuZ2Uocik6CiAgICAgICAgICAgICAgICB5ID0gKHkgKiB5ICsgYykgJSBuCiAgICAgICAgICAgIGsgPSAwCiAgICAgICAgICAgIHdoaWxlIGsgPCByIGFuZCBnID09IDE6CiAgICAgICAgICAgICAgICB5cyA9IHkKICAgICAgICAgICAgICAgIGZvciBfIGluIHJhbmdlKG1pbihtLCByIC0gaykpOgogICAgICAgICAgICAgICAgICAgIHkgPSAoeSAqIHkgKyBjKSAlIG4KICAgICAgICAgICAgICAgICAgICBxID0gcSAqIGFicyh4IC0geSkgJSBuCiAgICAgICAgICAgICAgICBnID0gZ2NkKHEsIG4pCiAgICAgICAgICAgICAgICBrICs9IG0KICAgICAgICAgICAgciAqPSAyCiAgICAgICAgaWYgZyA9PSBuOgogICAgICAgICAgICBnID0gMQogICAgICAgICAgICB3aGlsZSBnID09IDE6CiAgICAgICAgICAgICAgICB5cyA9ICh5cyAqIHlzICsgYykgJSBuCiAgICAgICAgICAgICAgICBnID0gZ2NkKGFicyh4IC0geXMpLCBuKQogICAgICAgIGlmIGcgIT0gbjoKICAgICAgICAgICAgcmV0dXJuIGcKCmRlZiBmYWN0b3JpemUobik6CiAgICAiIiJSZXR1cm4ge3A6IGV9IGZvciBuID49IDEuIiIiCiAgICBvdXQgPSB7fQogICAgaWYgbiA8PSAxOgogICAgICAgIHJldHVybiBvdXQKICAgIHNtYWxsID0gWzIsIDMsIDUsIDcsIDExLCAxMywgMTcsIDE5LCAyMywgMjksIDMxLCAzNywgNDEsIDQzLCA0NywgNTMsIDU5LAogICAgICAgICAgICAgNjEsIDY3LCA3MSwgNzMsIDc5LCA4MywgODksIDk3XQogICAgZm9yIHAgaW4gc21hbGw6CiAgICAgICAgd2hpbGUgbiAlIHAgPT0gMDoKICAgICAgICAgICAgb3V0W3BdID0gb3V0LmdldChwLCAwKSArIDEKICAgICAgICAgICAgbiAvLz0gcAogICAgc3RhY2sgPSBbbl0gaWYgbiA+IDEgZWxzZSBbXQogICAgd2hpbGUgc3RhY2s6CiAgICAgICAgdiA9IHN0YWNrLnBvcCgpCiAgICAgICAgaWYgdiA9PSAxOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGlmIGlzX3ByaW1lKHYpOgogICAgICAgICAgICBvdXRbdl0gPSBvdXQuZ2V0KHYsIDApICsgMQogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGQgPSBfcG9sbGFyZF9icmVudCh2KQogICAgICAgIHN0YWNrLmFwcGVuZChkKQogICAgICAgIHN0YWNrLmFwcGVuZCh2IC8vIGQpCiAgICByZXR1cm4gb3V0CgpkZWYgX3RvbmVsbGkobiwgcCk6CiAgICAiIiJTcXVhcmUgcm9vdCBvZiBuIG1vZHVsbyBvZGQgcHJpbWUgcCAobiBtdXN0IGJlIGEgUVIgbW9kIHApLiIiIgogICAgbiAlPSBwCiAgICBpZiBuID09IDA6CiAgICAgICAgcmV0dXJuIDAKICAgIGlmIHBvdyhuLCAocCAtIDEpIC8vIDIsIHApICE9IDE6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIGlmIHAgJSA0ID09IDM6CiAgICAgICAgcmV0dXJuIHBvdyhuLCAocCArIDEpIC8vIDQsIHApCiAgICBxID0gcCAtIDEKICAgIHMgPSAwCiAgICB3aGlsZSBxICUgMiA9PSAwOgogICAgICAgIHEgLy89IDIKICAgICAgICBzICs9IDEKICAgIHogPSAyCiAgICB3aGlsZSBwb3coeiwgKHAgLSAxKSAvLyAyLCBwKSAhPSBwIC0gMToKICAgICAgICB6ICs9IDEKICAgIG0sIGMsIHQsIHIgPSBzLCBwb3coeiwgcSwgcCksIHBvdyhuLCBxLCBwKSwgcG93KG4sIChxICsgMSkgLy8gMiwgcCkKICAgIHdoaWxlIHQgIT0gMToKICAgICAgICBpID0gMAogICAgICAgIHQyID0gdAogICAgICAgIHdoaWxlIHQyICE9IDE6CiAgICAgICAgICAgIHQyID0gdDIgKiB0MiAlIHAKICAgICAgICAgICAgaSArPSAxCiAgICAgICAgYiA9IHBvdyhjLCAxIDw8IChtIC0gaSAtIDEpLCBwKQogICAgICAgIG0sIGMgPSBpLCBiICogYiAlIHAKICAgICAgICB0LCByID0gdCAqIGMgJSBwLCByICogYiAlIHAKICAgIHJldHVybiByCgpkZWYgX2xpZnRfc3FydF9vZGQodCwgYywgcCwgZSk6CiAgICAiIiJMaWZ0IHReMiA9IGMgKG1vZCBwKSB0byB0XjIgPSBjIChtb2QgcF5lKSwgcCBvZGQgcHJpbWUsIHAgZG9lcyBub3QKICAgIGRpdmlkZSAydC4gU3RhbmRhcmQgSGVuc2VsIGxpZnQuIiIiCiAgICBmID0gcAogICAgcGUgPSBwICoqIGUKICAgIHdoaWxlIGYgPCBwZToKICAgICAgICB3ID0gKHQgKiB0IC0gYykgLy8gZgogICAgICAgIHUgPSAoLXcpICogcG93KDIgKiB0LCAtMSwgcCkgJSBwCiAgICAgICAgdCA9IHQgKyBmICogdQogICAgICAgIGYgKj0gcAogICAgcmV0dXJuIHQgJSBwZQoKZGVmIF9zb2x2ZV9wMihjLCBwLCBlKToKICAgICIiIkNsYXNzZXMgKHIsIE0pIGZvciB4XjIgPSBjIChtb2QgcF5lKSwgcCA9IDIuIiIiCiAgICBwZSA9IDIgKiogZQogICAgYyAlPSBwZQogICAgaWYgYyA9PSAwOgogICAgICAgIHJldHVybiBbKDAsIDIgKiogKChlICsgMSkgLy8gMikpXQogICAgdiA9IDAKICAgIGNjID0gYwogICAgd2hpbGUgY2MgJSAyID09IDA6CiAgICAgICAgY2MgLy89IDIKICAgICAgICB2ICs9IDEKICAgIGlmIHYgPj0gZToKICAgICAgICByZXR1cm4gWygwLCAyICoqICgoZSArIDEpIC8vIDIpKV0KICAgIGlmIHYgJSAyID09IDE6CiAgICAgICAgcmV0dXJuIFtdCiAgICBoID0gdiAvLyAyCiAgICBmID0gZSAtIHYgICMgbmVlZCB5XjIgPSBjYyAobW9kIDJeZiksIGNjIG9kZAogICAgaWYgZiA9PSAxOgogICAgICAgIHljbGFzc2VzID0gWygxLCAyKV0KICAgIGVsaWYgZiA9PSAyOgogICAgICAgIGlmIGNjICUgNCAhPSAxOgogICAgICAgICAgICByZXR1cm4gW10KICAgICAgICB5Y2xhc3NlcyA9IFsoMSwgNCksICgzLCA0KV0KICAgIGVsc2U6CiAgICAgICAgaWYgY2MgJSA4ICE9IDE6CiAgICAgICAgICAgIHJldHVybiBbXQogICAgICAgIHQgPSAxCiAgICAgICAgaiA9IDMKICAgICAgICB3aGlsZSBqIDwgZjoKICAgICAgICAgICAgaWYgKHQgKiB0IC0gY2MpICUgKDIgKiogKGogKyAxKSkgIT0gMDoKICAgICAgICAgICAgICAgIHQgKz0gMiAqKiAoaiAtIDEpCiAgICAgICAgICAgIGogKz0gMQogICAgICAgIG1vZCA9IDIgKiogZgogICAgICAgIHljbGFzc2VzID0gWyh0ICUgbW9kLCBtb2QpLCAoLXQgJSBtb2QsIG1vZCksCiAgICAgICAgICAgICAgICAgICAgKCh0ICsgbW9kIC8vIDIpICUgbW9kLCBtb2QpLCAoKC10ICsgbW9kIC8vIDIpICUgbW9kLCBtb2QpXQogICAgb3V0ID0gW10KICAgIGZvciAociwgTSkgaW4geWNsYXNzZXM6CiAgICAgICAgb3V0LmFwcGVuZCgoKHIgPDwgaCkgJSAoTSA8PCBoKSwgTSA8PCBoKSkKICAgIHJldHVybiBvdXQKCmRlZiBfc29sdmVfcHAoYywgcCwgZSk6CiAgICAiIiJDbGFzc2VzIChyLCBNKSBmb3IgeF4yID0gYyAobW9kIHBeZSksIHAgb2RkIHByaW1lLiIiIgogICAgcGUgPSBwICoqIGUKICAgIGMgJT0gcGUKICAgIGlmIGMgPT0gMDoKICAgICAgICByZXR1cm4gWygwLCBwICoqICgoZSArIDEpIC8vIDIpKV0KICAgIHYgPSAwCiAgICBjYyA9IGMKICAgIHdoaWxlIGNjICUgcCA9PSAwOgogICAgICAgIGNjIC8vPSBwCiAgICAgICAgdiArPSAxCiAgICBpZiB2ID49IGU6CiAgICAgICAgcmV0dXJuIFsoMCwgcCAqKiAoKGUgKyAxKSAvLyAyKSldCiAgICBpZiB2ICUgMiA9PSAxOgogICAgICAgIHJldHVybiBbXQogICAgaCA9IHYgLy8gMgogICAgZiA9IGUgLSB2CiAgICB0ID0gX3RvbmVsbGkoY2MsIHApCiAgICBpZiB0IGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIFtdCiAgICB0ID0gX2xpZnRfc3FydF9vZGQodCwgY2MsIHAsIGYpCiAgICBtb2QgPSBwICoqIGYKICAgIG91dCA9IFtdCiAgICBmb3IgciBpbiAodCAlIG1vZCwgKC10KSAlIG1vZCk6CiAgICAgICAgb3V0LmFwcGVuZCgoKHIgKiBwICoqIGgpICUgKG1vZCAqIHAgKiogaCksIG1vZCAqIHAgKiogaCkpCiAgICByZXR1cm4gb3V0CgpkZWYgc29sdmVfeDIoYywgbSwgZmFjPU5vbmUpOgogICAgIiIiQWxsIGNsYXNzZXMgKHIsIE0pOiB4XjIgPSBjIChtb2QgbSkgaWZmIHggPSByIChtb2QgTSkgZm9yIHNvbWUgY2xhc3MuIiIiCiAgICBpZiBtIDw9IDE6CiAgICAgICAgcmV0dXJuIFsoMCwgMSldCiAgICBjICU9IG0KICAgIGlmIGMgPT0gMDoKICAgICAgICByZXR1cm4gWygwLCBtKV0KICAgIGlmIGZhYyBpcyBOb25lOgogICAgICAgIGZhYyA9IGZhY3Rvcml6ZShtKQogICAgY2xhc3NlcyA9IFsoMCwgMSldCiAgICBmb3IgKHAsIGUpIGluIHNvcnRlZChmYWMuaXRlbXMoKSk6CiAgICAgICAgcGVfY2xhc3NlcyA9IF9zb2x2ZV9wMihjLCBwLCBlKSBpZiBwID09IDIgZWxzZSBfc29sdmVfcHAoYywgcCwgZSkKICAgICAgICBpZiBub3QgcGVfY2xhc3NlczoKICAgICAgICAgICAgcmV0dXJuIFtdCiAgICAgICAgbmV3ID0gW10KICAgICAgICBmb3IgKHIxLCBNMSkgaW4gY2xhc3NlczoKICAgICAgICAgICAgZm9yIChyMiwgTTIpIGluIHBlX2NsYXNzZXM6CiAgICAgICAgICAgICAgICAjIENSVDogeCA9IHIxIG1vZCBNMSwgeCA9IHIyIG1vZCBNMiAoY29wcmltZSkKICAgICAgICAgICAgICAgIGludiA9IHBvdyhNMSAlIE0yLCAtMSwgTTIpCiAgICAgICAgICAgICAgICB0ID0gKHIyIC0gcjEpICogaW52ICUgTTIKICAgICAgICAgICAgICAgIG5ldy5hcHBlbmQoKHIxICsgTTEgKiB0LCBNMSAqIE0yKSkKICAgICAgICBjbGFzc2VzID0gbmV3CiAgICByZXR1cm4gc29ydGVkKGNsYXNzZXMpCgpkZWYgX3NlbGZ0ZXN0KCk6CiAgICBpbXBvcnQgcmFuZG9tIGFzIF9yCiAgICBybmcgPSBfci5SYW5kb20oNDIpCiAgICBmb3IgXyBpbiByYW5nZSgzMDApOgogICAgICAgIG0gPSBybmcucmFuZHJhbmdlKDIsIDUwMDApCiAgICAgICAgYyA9IHJuZy5yYW5kcmFuZ2UoMCwgbSkKICAgICAgICBjbHMgPSBzb2x2ZV94MihjLCBtKQogICAgICAgIHNvbHMgPSBzZXQoKQogICAgICAgIGZvciAociwgTSkgaW4gY2xzOgogICAgICAgICAgICBqID0gMAogICAgICAgICAgICB3aGlsZSBUcnVlOgogICAgICAgICAgICAgICAgZm91bmQgPSBGYWxzZQogICAgICAgICAgICAgICAgZm9yIHggaW4gKHtyICsgaiAqIE19IGlmIGogPT0gMCBlbHNlIHtyICsgaiAqIE0sIHIgLSBqICogTX0pOgogICAgICAgICAgICAgICAgICAgIGlmIDAgPD0geCA8IG06CiAgICAgICAgICAgICAgICAgICAgICAgIHNvbHMuYWRkKHgpCiAgICAgICAgICAgICAgICAgICAgICAgIGZvdW5kID0gVHJ1ZQogICAgICAgICAgICAgICAgaWYgciArIGogKiBNID49IG0gYW5kIHIgLSBqICogTSA8IDA6CiAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgICAgIGogKz0gMQogICAgICAgICAgICAgICAgaWYgaiA+IG06CiAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICBkaXJlY3QgPSB7eCBmb3IgeCBpbiByYW5nZShtKSBpZiB4ICogeCAlIG0gPT0gY30KICAgICAgICBhc3NlcnQgc29scyA9PSBkaXJlY3QsIGYic29sdmVfeDIgbWlzbWF0Y2ggbT17bX0gYz17Y306IHtzb2xzfSB2cyB7ZGlyZWN0fSIKICAgICMgYmlnLW51bWJlciBzcG90IGNoZWNrcwogICAgYXNzZXJ0IGZhY3Rvcml6ZSgyICoqIDQgKiAxMSAqIDcwMDEgKiA0MzY1NjA1MzkzMykgPT0gezI6IDQsIDExOiAxLCA3MDAxOiAxLCA0MzY1NjA1MzkzMzogMX0KICAgIHByaW50KCJjb25nX3NvbHZlciBzZWxmdGVzdCBQQVNTICgzMDAgcmFuZG9tIG1vZHVsaSArIGJpZyBmYWN0b3JpemF0aW9uKSIpCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgX3NlbGZ0ZXN0KCkK
+"""cong_solver.py -- exact quadratic congruence solver S^2 = c (mod m).
+
+Pure Python 3, no dependencies. Used by the budget-1 moment-candidate
+search (K2231 congruence direct-solve method): moment candidates S satisfy
+S^2 = c (mod D') where D' = D/gcd(2A, D), D = k^2-5k+8.
+
+factorize(n) -> dict {p: e} (Miller-Rabin + Pollard-Brent rho)
+solve_x2(c, m, fac=None) -> list of residue classes (r, M) meaning
+    x = r (mod M)  covers ALL integer solutions of x^2 = c (mod m)
+(the union of the returned classes is exactly the solution set).
+
+Validation: k=115965452 reproduces the published moment candidates
+S = +-10,614,118; k=19 reproduces S = +-3 (see q3_resultant anchors).
+"""
+import random
+from math import gcd
+
+def _mr_witness(n, a):
+    d = n - 1
+    r = 0
+    while d % 2 == 0:
+        d //= 2
+        r += 1
+    x = pow(a, d, n)
+    if x == 1 or x == n - 1:
+        return False
+    for _ in range(r - 1):
+        x = x * x % n
+        if x == n - 1:
+            return False
+    return True
+
+_MR_BASES = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37]
+
+def is_prime(n):
+    if n < 2:
+        return False
+    for p in _MR_BASES:
+        if n % p == 0:
+            return n == p
+    for a in _MR_BASES:
+        if _mr_witness(n, a):
+            return False
+    return True
+
+def _pollard_brent(n):
+    if n % 2 == 0:
+        return 2
+    rng = random.Random(n)
+    while True:
+        y = rng.randrange(1, n)
+        c = rng.randrange(1, n)
+        m = 128
+        g = r = q = 1
+        x = ys = y
+        while g == 1:
+            x = y
+            for _ in range(r):
+                y = (y * y + c) % n
+            k = 0
+            while k < r and g == 1:
+                ys = y
+                for _ in range(min(m, r - k)):
+                    y = (y * y + c) % n
+                    q = q * abs(x - y) % n
+                g = gcd(q, n)
+                k += m
+            r *= 2
+        if g == n:
+            g = 1
+            while g == 1:
+                ys = (ys * ys + c) % n
+                g = gcd(abs(x - ys), n)
+        if g != n:
+            return g
+
+def factorize(n):
+    """Return {p: e} for n >= 1."""
+    out = {}
+    if n <= 1:
+        return out
+    small = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59,
+             61, 67, 71, 73, 79, 83, 89, 97]
+    for p in small:
+        while n % p == 0:
+            out[p] = out.get(p, 0) + 1
+            n //= p
+    stack = [n] if n > 1 else []
+    while stack:
+        v = stack.pop()
+        if v == 1:
+            continue
+        if is_prime(v):
+            out[v] = out.get(v, 0) + 1
+            continue
+        d = _pollard_brent(v)
+        stack.append(d)
+        stack.append(v // d)
+    return out
+
+def _tonelli(n, p):
+    """Square root of n modulo odd prime p (n must be a QR mod p)."""
+    n %= p
+    if n == 0:
+        return 0
+    if pow(n, (p - 1) // 2, p) != 1:
+        return None
+    if p % 4 == 3:
+        return pow(n, (p + 1) // 4, p)
+    q = p - 1
+    s = 0
+    while q % 2 == 0:
+        q //= 2
+        s += 1
+    z = 2
+    while pow(z, (p - 1) // 2, p) != p - 1:
+        z += 1
+    m, c, t, r = s, pow(z, q, p), pow(n, q, p), pow(n, (q + 1) // 2, p)
+    while t != 1:
+        i = 0
+        t2 = t
+        while t2 != 1:
+            t2 = t2 * t2 % p
+            i += 1
+        b = pow(c, 1 << (m - i - 1), p)
+        m, c = i, b * b % p
+        t, r = t * c % p, r * b % p
+    return r
+
+def _lift_sqrt_odd(t, c, p, e):
+    """Lift t^2 = c (mod p) to t^2 = c (mod p^e), p odd prime, p does not
+    divide 2t. Standard Hensel lift."""
+    f = p
+    pe = p ** e
+    while f < pe:
+        w = (t * t - c) // f
+        u = (-w) * pow(2 * t, -1, p) % p
+        t = t + f * u
+        f *= p
+    return t % pe
+
+def _solve_p2(c, p, e):
+    """Classes (r, M) for x^2 = c (mod p^e), p = 2."""
+    pe = 2 ** e
+    c %= pe
+    if c == 0:
+        return [(0, 2 ** ((e + 1) // 2))]
+    v = 0
+    cc = c
+    while cc % 2 == 0:
+        cc //= 2
+        v += 1
+    if v >= e:
+        return [(0, 2 ** ((e + 1) // 2))]
+    if v % 2 == 1:
+        return []
+    h = v // 2
+    f = e - v  # need y^2 = cc (mod 2^f), cc odd
+    if f == 1:
+        yclasses = [(1, 2)]
+    elif f == 2:
+        if cc % 4 != 1:
+            return []
+        yclasses = [(1, 4), (3, 4)]
+    else:
+        if cc % 8 != 1:
+            return []
+        t = 1
+        j = 3
+        while j < f:
+            if (t * t - cc) % (2 ** (j + 1)) != 0:
+                t += 2 ** (j - 1)
+            j += 1
+        mod = 2 ** f
+        yclasses = [(t % mod, mod), (-t % mod, mod),
+                    ((t + mod // 2) % mod, mod), ((-t + mod // 2) % mod, mod)]
+    out = []
+    for (r, M) in yclasses:
+        out.append(((r << h) % (M << h), M << h))
+    return out
+
+def _solve_pp(c, p, e):
+    """Classes (r, M) for x^2 = c (mod p^e), p odd prime."""
+    pe = p ** e
+    c %= pe
+    if c == 0:
+        return [(0, p ** ((e + 1) // 2))]
+    v = 0
+    cc = c
+    while cc % p == 0:
+        cc //= p
+        v += 1
+    if v >= e:
+        return [(0, p ** ((e + 1) // 2))]
+    if v % 2 == 1:
+        return []
+    h = v // 2
+    f = e - v
+    t = _tonelli(cc, p)
+    if t is None:
+        return []
+    t = _lift_sqrt_odd(t, cc, p, f)
+    mod = p ** f
+    out = []
+    for r in (t % mod, (-t) % mod):
+        out.append(((r * p ** h) % (mod * p ** h), mod * p ** h))
+    return out
+
+def solve_x2(c, m, fac=None):
+    """All classes (r, M): x^2 = c (mod m) iff x = r (mod M) for some class."""
+    if m <= 1:
+        return [(0, 1)]
+    c %= m
+    if c == 0:
+        return [(0, m)]
+    if fac is None:
+        fac = factorize(m)
+    classes = [(0, 1)]
+    for (p, e) in sorted(fac.items()):
+        pe_classes = _solve_p2(c, p, e) if p == 2 else _solve_pp(c, p, e)
+        if not pe_classes:
+            return []
+        new = []
+        for (r1, M1) in classes:
+            for (r2, M2) in pe_classes:
+                # CRT: x = r1 mod M1, x = r2 mod M2 (coprime)
+                inv = pow(M1 % M2, -1, M2)
+                t = (r2 - r1) * inv % M2
+                new.append((r1 + M1 * t, M1 * M2))
+        classes = new
+    return sorted(classes)
+
+def _selftest():
+    import random as _r
+    rng = _r.Random(42)
+    for _ in range(300):
+        m = rng.randrange(2, 5000)
+        c = rng.randrange(0, m)
+        cls = solve_x2(c, m)
+        sols = set()
+        for (r, M) in cls:
+            j = 0
+            while True:
+                found = False
+                for x in ({r + j * M} if j == 0 else {r + j * M, r - j * M}):
+                    if 0 <= x < m:
+                        sols.add(x)
+                        found = True
+                if r + j * M >= m and r - j * M < 0:
+                    break
+                j += 1
+                if j > m:
+                    break
+        direct = {x for x in range(m) if x * x % m == c}
+        assert sols == direct, f"solve_x2 mismatch m={m} c={c}: {sols} vs {direct}"
+    # big-number spot checks
+    assert factorize(2 ** 4 * 11 * 7001 * 43656053933) == {2: 4, 11: 1, 7001: 1, 43656053933: 1}
+    print("cong_solver selftest PASS (300 random moduli + big factorization)")
+
+if __name__ == "__main__":
+    _selftest()
