@@ -1,8 +1,7 @@
-"""Hunt for a size-10 maximal zero-sum-free set on the n=32 parabola board
+"""Hunt for a minimum-size maximal zero-sum-free set on the parabola board
 via randomized greedy (random-order maximal sets), tracking the minimum
-size found.  Go exhaustive search proved no saturated set of size <=9
-exists at n=32 (s(32) >= 10); a size-10 witness would prove s(32) = 10.
-Writes output/minimal32.json.
+size found.  Usage: python minmax_parabola.py <n> <timebox_seconds>
+Writes output/minimal<n>.json.
 """
 
 import itertools
@@ -16,8 +15,8 @@ import geom
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
-N = 32
-TIMEBOX = 900.0
+N = int(sys.argv[1]) if len(sys.argv) > 1 else 32
+TIMEBOX = float(sys.argv[2]) if len(sys.argv) > 2 else 900.0
 SEED = 20261212
 
 
@@ -72,7 +71,7 @@ def main():
         verify(N, best)
         result["verified"] = True
     os.makedirs(OUT, exist_ok=True)
-    path = os.path.join(OUT, "minimal32.json")
+    path = os.path.join(OUT, f"minimal{N}.json")
     with open(path, "w", encoding="utf-8", newline="\n") as fh:
         json.dump(result, fh, indent=1, sort_keys=True)
         fh.write("\n")
