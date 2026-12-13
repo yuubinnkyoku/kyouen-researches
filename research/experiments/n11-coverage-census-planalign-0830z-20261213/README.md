@@ -1,4 +1,4 @@
-# n11 coverage census 0830Z plan-align edition: 58 row-secured classes (18683/19299/20417 secured), 0 WIN/LOSS conflicts â and the NEW plan-alignment measurement: the probe worklist addresses only 5,102 of the 31,859 frozen-update8-required S5s (16.0%)
+# n11 coverage census 0830Z plan-align edition: 58 row-secured classes (18683/19299/20417 secured), 0 WIN/LOSS conflicts — and the NEW plan-alignment measurement: the probe worklist addresses only 5,102 of the 31,859 frozen-update8-required S5s (16.0%)
 
 Eleventh census edition (0415Z / 2100Z(12-09) / ... / 0415Z(12-12)
 lineage), run by the 2026-12-13 ~08:06Z long-term-lane session (which
@@ -9,13 +9,13 @@ does not touch the lane).
 Two outputs in one kit:
 
 1. the regular fresh census (gather v3 + pinned v4 parsers) over the
-   post-19299/20417 measured set â 68 marker-carrying sections,
+   post-19299/20417 measured set — 68 marker-carrying sections,
    15,543 snapshot lines;
 2. the NEW plan-alignment measurement (scripts/plan_align.py): the
    first machine-checked join of the frozen update8 joint plan's
    required-S5 union with the probe worklist, the dependency graph,
    and the census measured set. This answers a question the 0415Z
-   census README explicitly left to "a future census session" â
+   census README explicitly left to "a future census session" —
    whether the closeout-queue lane program advances the 19-root
    plan, and how much of the plan it can even reach.
 
@@ -30,7 +30,7 @@ empty board and all 19 central-reply roots remain UNKNOWN.
   lanes + r6687 twoimpl60m battery). Snapshot integrity vs live dirs:
   65/68 byte-exact; the 3 exceptions are the in-flight lanes
   (20423 @0755z session, 4137 @this session, 16513 @its owner) which
-  appended new r*.done markers after gather time â the snapshot is the
+  appended new r*.done markers after gather time — the snapshot is the
   pinned point-in-time record (verify/integrity-run.log).
 - raw gate rows 2,629 / ledger-only 667 / measured rows (union) 3,296 /
   measured keys 3,078 of 59,962.
@@ -61,7 +61,7 @@ s5_masks table (962,525 entries). All 63,758 worklist rows verified
 (s5_index -> s5_masks -> "lo:hi" == the row's own key); all 31,859
 plan indices have s4_cost parents (0 orphans).
 
-HEADLINE FINDING â addressability:
+HEADLINE FINDING — addressability:
 
 - plan-required S5s with a worklist row: **5,102 of 31,859 (16.0%)**
 - plan-required S5s with NO worklist row: **26,757 (84.0%)**
@@ -98,29 +98,29 @@ L169/W109), first=5 (228: L199/W29), first=12 (167: L90/W75).
 Least-advanced: first=3 (0 measured), first=1 (13), first=26 (19).
 WIN-heavy (selections already broken): first=36 (W88), first=48
 (W109), first=12 (W75), first=25 (W48), first=24 (W47), first=49
-(W50) â these roots will need re-selection regardless of new
+(W50) — these roots will need re-selection regardless of new
 measurements.
 
 PLAN-ALIGNED QUEUE (output/plan-align-queue.csv, 679 classes with
 plan-unmeasured rows; ranked by plan-required unmeasured rows):
 top classes 327 (107), 33260 (103), 11009 (102), 25956 (102),
 21934 (100), 22095 (100), 25218 (100), 34117 (100), 28978 (99),
-16881 (96) â all plan-selected, 93-100% plan-required, and all far
+16881 (96) — all plan-selected, 93-100% plan-required, and all far
 outside the census active window (probe_order 45k-60k; the closeout
 program's active window is 1..2165).
 
 CENSUS-QUEUE vs PLAN alignment (output/plan-align-summary.txt): the
-current closeout-queue head is mostly NOT plan-required â 20423:
+current closeout-queue head is mostly NOT plan-required — 20423:
 1/58 plan-required rows (its value is class closure / free-class
 banking), 4725: 1/56, 8247: 1/56, 6239: 2/56. Exceptions: **4137:
-56/56 (100%, plan-selected â the in-flight lane of this session is
+56/56 (100%, plan-selected — the in-flight lane of this session is
 fully plan-aligned)**, 8816: 56/56, 7948: 57/57, 7791: 56/56. After
 the in-flight 20423/4137, the queue's next fully-plan-aligned classes
 are 8816 (rank 7) and 7791 (rank 19).
 
 STRATEGIC READING (measurement, not a verdict): the census lane
 program and the frozen plan are two different optimisations. The
-closeout queue banks secured/free classes â the re-selection currency
+closeout queue banks secured/free classes — the re-selection currency
 (the 2026-11-29 joint greedy re-selection needed 43,163 > 31,859, so
 re-selection is not currently cheaper than the frozen plan). The
 plan-aligned queue measures the frozen plan's own requirement, 84% of

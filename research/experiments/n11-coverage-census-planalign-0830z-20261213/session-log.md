@@ -31,7 +31,7 @@ the lane outputs and does not interfere with the takeover.
   stdout logs byte-identical (verify/determinism-check.txt).
   Integrity: 65/68 sections byte-exact vs live dirs; 3 in-flight
   lanes (20423, 4137, 16513) appended markers after gather
-  (verify/integrity-run.log) â snapshot is the pinned point-in-time
+  (verify/integrity-run.log) — snapshot is the pinned point-in-time
   record.
 - No verdicts consumed; no lane started by this kit; the 4137 lane
   (this session) and 20423 lane (0755Z session) keep running
