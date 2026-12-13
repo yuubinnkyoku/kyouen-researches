@@ -12,6 +12,7 @@ aliases:
 - small-m branches: m=1: 8d-4 (d>=3), m=2: 4d+8 (d>=5), m=3 and k=d: 4d+2 (d>=5 / d>=4), k=0: 8d+4 (all d>=2) — these involve deep-window families (the m<=3 and k=0/k=d witnesses sit in layers 1-4 with 4d-scale increments); small-d exceptions: (d=2,m=1): 14, (d=3,m=2): 14, (d=4,m=2): 20, (d=4,m=3): 16, (d=3,k=d): 18, (d=2,k=d): 20
 - verification: C1 closed form vs layered BFS d=2..50 (2597 residues, run in 3 chunks 2..20 / 21..40 / 41..50) ALL MATCH; C2 closed form vs independent full-window spectrum enumeration d=2..6 (45 residues, margin 200) ALL MATCH; C3 fam-family and right-extension explicit constructions valid with claimed increments (1127 checks) ALL PASS; note the layered BFS is EXACT for mu5 by theorem G (K2258): mu5 witnesses lie in P_1 u ... u P_4, so C1 is a full determination computation, not a heuristic
 - promotion gap (to universal): the closed form is machine-established for d<=50; universal promotion requires (a) the P_4-never-strictly-below analysis analogous to the P_3 gap in K2258, and (b) proofs that the fam/b/A families exhaust all layer values above mu4; the witness statistics and family constructions here are the raw material for that proof
+- independent_check (0915z fastlane session, second independent derivation): this session derived an equivalent mu5 closed form independently (delta-piecewise in delta = 3m-2d, from its own depth-4 capped BFS data d=2..30 with per-residue self-verification at cap=mu5) BEFORE reading K2259; the delta-piecewise form needs no mu4 input and no candidate filtering: 4<=m<=d-1 with V(m)=24 (m in {4,5}) / 30 (m in {6,7}) / 6m-12 (m>=8): delta>=+3: 4m; delta=+2: V(m) (20 if m=4); delta=+1: 4m; delta=0: V(m); delta<=-1: min(4d-2m, V(m)); equivalence with the K2259 form machine-verified for d=2..200 (40198 residues) fails=0 (not a universal proof); cross-system check: 0845z's own layered implementation (mu4_hierarchy_check.py fetched verbatim and run unmodified) reproduces the closed form for d=2..16 (270 residues) fails=0, extending their published structural range d=2..12; this session's depth-4 capped BFS (exact by K2258) independently confirms d=2..40 (1638 residues, fails=0) within K2259's d<=50; artifacts: research/experiments/parabola-ddim-moment-curve-s0-mu5-xcheck-0915z-20261213/
 relations:
 - type: extends
   target: K2258
@@ -27,3 +28,6 @@ artifacts:
   description: "μ₅ 閉形式検証器（C1 層別 vs 閉形式 d=2..50・C2 スペクトル d=2..6・C3 fam 系明示構成）"
 - path: research/experiments/parabola-ddim-moment-curve-s0-0845z-20261213/output/mu5_closed_check.log
   description: "C1/C2/C3 ALL PASS（2597+45+1127 チェック）"
+- path: research/experiments/parabola-ddim-moment-curve-s0-mu5-xcheck-0915z-20261213/
+  role: verifier
+  note: "独立第2系統: δ分段閉形式（μ₄入力不要）との同値性 d=2..200・0845z層別実装との交叉 d=2..16・深さ4 capつきBFS d=2..40、すべて ALL PASS"
