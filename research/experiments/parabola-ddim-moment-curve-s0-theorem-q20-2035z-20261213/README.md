@@ -102,6 +102,34 @@ last unexplained VO5b observation (K2287: value 422 at m = 22).
 - Run twice, byte-identical (cmp); JSON output q20-boundary-small.json
   identical across runs (sha256 43591ee5...).
 
+## Addendum 2 (same session, 21:05Z): Parity Lemma (proved, cap-free)
+
+`q20_parity.py` machine-verifies the one-line parity lemma recorded as
+K2289:
+
+- **Lemma (proved, universal)**: one unit exchange moves a stone
+  x -> x-1 and a stone y -> y+1, changing the norm (sum of squares) by
+  (x-1)^2 - x^2 + (y+1)^2 - y^2 = 2(y-x)+2, which is even. inc
+  telescopes along any exchange path, so inc(X) is even for EVERY
+  state reachable at ANY cap (14m-70, 14m-14, 16m, 20m, 24m, ...).
+- **Corollary**: every affine family form c*m+d fitted from a pair of
+  consecutive m has c and d both even. This upgrades the recorded
+  observations "c in {22..36} all even" (boundary families) and the
+  all-even value spectra of K2284/K2287/K2288 from observed to proved.
+- Machine verification (all PASS, run twice byte-identical):
+  - C3 telescope: BFS cumulative inc == norm_of(X) - norm_of(W)
+    (ground truth, recomputed from the stone multiset) on every
+    reachable state at m in {13, 22, 33, 58, 100} (0 mismatches);
+  - C2 edge parity: all 22,389 edges from reachable states have even
+    ground-truth Delta inc (0 odd);
+  - C1: 0 odd incs across 10 (m, cap) samples incl. cap 24m
+    (m=58 cap 14m-70: 41 states, cap 14m-14: 54 states, matching
+    S41/S54 of Theorem Q/Q');
+  - C4: the published census (d2m_deep_census.census_states) returns
+    only even values (m=100: 159 values = the 159 stable forms);
+  - C5: all 207 stable patterns, 160 distinct forms, 419 boundary
+    families have (c, d) even; all 671 one-off residuals have even inc.
+
 ## Value corollary (proved for m >= 111)
 
 The reachable value spectrum at cap 20m is exactly the 159 affine forms
@@ -128,6 +156,7 @@ m in {60, 100} (cap monotonicity), consistent with K2284.
                               concrete checks, mu table
 - scripts/q20_boundary.py   - boundary family fitting + full verification
 - scripts/q20_smallm.py     - addendum: [13, 111) decomposition, VO5b 422
+- scripts/q20_parity.py     - addendum 2: parity lemma verification
 - scripts/q20_verify.py     - V1 re-extraction independence, V2 residual
                               listing, V3 attribution
 - scripts/{s0_minnorm_theorem,d2m_deep_census,d2m_deep_model,
@@ -136,18 +165,19 @@ m in {60, 100} (cap monotonicity), consistent with K2284.
   of the 1915z / 1950z kits, see MANIFEST-sha256)
 - output/q20-extract-run{1,2}.log, q20-theorem-run{1,2}.log,
   q20-boundary-run{1,2}.log, q20-verify-run{1,2}.log,
-  q20-smallm-run{1,2}.log - all five scripts run twice,
-  byte-identical (cmp)
+  q20-smallm-run{1,2}.log, q20-parity-run{1,2}.log - all six scripts
+  run twice, byte-identical (cmp)
 - output/q20-patterns.json  - the 207 patterns (tag, schema, inc, canon)
 - output/q20-boundary.json  - the 127 boundary families + intervals
 - output/q20-boundary-small.json - addendum: the 419 families
   (tag, inc, schema, interval, obs_pairs) + 671 one-offs on [13, 111)
 
 Run order: q20_extract.py 5000 && q20_theorem.py && q20_boundary.py &&
-q20_verify.py && q20_smallm.py (from the scripts directory; q20_patterns.json /
-q20_boundary.json / q20_boundary_small.json are written to the CWD and
-published here renamed with dashes as output/q20-patterns.json /
-output/q20-boundary.json / output/q20-boundary-small.json).
+q20_verify.py && q20_smallm.py && q20_parity.py (from the scripts
+directory; q20_patterns.json / q20_boundary.json / q20_boundary_small.json
+are written to the CWD and published here renamed with dashes as
+output/q20-patterns.json / output/q20-boundary.json /
+output/q20-boundary-small.json).
 
 ## Epistemic status
 
@@ -161,6 +191,8 @@ output/q20-boundary.json / output/q20-boundary-small.json).
   complete enumeration; 419 families incl. all 127 above, machine-
   verified per m with 0 phantoms; 671 one-off states listed; VO5b
   unexplained value 422 at m=22 attributed to two families).
+- Parity Lemma (addendum 2, K2289): **proved** (universal, cap-free;
+  all reachable incs even, all family forms have even c and d).
 - Value corollary (159 forms, mu table): **proved for m >= 111**.
 - 11x11 empty board remains UNKNOWN; this kit does not touch verdicts,
   the n11 lane, or generated regions; check.py/build.py not run
