@@ -1,0 +1,83 @@
+worklist rows: 63758 (sha256 202992f5434aeeaa...)
+plan required_new_s5: 31859 (union_size 31859, roots 19, groups 2261)
+dependency graph: s5_masks 962525, s4_cost 34949 (sha256 54f9c3643eeba139...)
+s5_masks key uniqueness: 962525 indices, duplicated keys: 0
+plan-required s5 addressed: 5102; NOT addressed: 26757
+MINIMUM plan-serving extension size (one row per unaddressed required key): 26757
+  vs recorded 2026-11-29 re-selection reference: 43163 (extension is 16406 rows smaller; re-selection also changes the requirement itself)
+plan-selected classes: 352; served: 62; unserved: 290
+extension attribution: 26742 keys from 258 unserved classes + 15 keys from 10 SERVED classes (worklist rows do not cover all plan-required children); overlap 0, total 26757
+  (32 of the 290 unserved classes need 0 new rows: their plan-required children are all addressed via other serving classes' rows)
+  served classes needing extension rows:
+    class 22095: +4 rows (required 109, worklist rows 105, roots 1;26)
+    class 21934: +3 rows (required 109, worklist rows 106, roots 1;26)
+    class 5160: +1 rows (required 56, worklist rows 55, roots 36;49)
+    class 7791: +1 rows (required 57, worklist rows 56, roots 24;38)
+    class 11490: +1 rows (required 56, worklist rows 55, roots 16;48)
+    class 12857: +1 rows (required 55, worklist rows 54, roots 5;12)
+    class 13392: +1 rows (required 95, worklist rows 94, roots 0;5;24)
+    class 14338: +1 rows (required 56, worklist rows 55, roots 5;37)
+    class 16903: +1 rows (required 97, worklist rows 96, roots 15;26;48)
+    class 22925: +1 rows (required 98, worklist rows 97, roots 24;25;26)
+per-class extension costs: sum 26770, unique 26757 (duplication factor 1.000x over 268 classes)
+  per-class rows: min 1, median 107, max 115
+  top classes by extension rows:
+    class 18390: +115 rows (required 117/117 children, roots 15;26;37, unserved)
+    class 24454: +115 rows (required 117/117 children, roots 1;13;26, unserved)
+    class 10957: +114 rows (required 117/117 children, roots 3;13;16, unserved)
+    class 11076: +114 rows (required 117/117 children, roots 4;16;25, unserved)
+    class 14213: +114 rows (required 117/117 children, roots 2;4;5, unserved)
+    class 14393: +114 rows (required 117/117 children, roots 5;25;48, unserved)
+    class 15921: +114 rows (required 115/115 children, roots 15;25;48, unserved)
+    class 18833: +114 rows (required 117/117 children, roots 2;4;37, unserved)
+    class 20168: +114 rows (required 117/117 children, roots 3;26;37, unserved)
+    class 21042: +114 rows (required 117/117 children, roots 2;14;37, unserved)
+measured set rebuilt: keys with verdict info 3078, conflicts 0
+per-root extension cost (rows to make the root requirement fully addressable):
+  root first=0: req 3199, addressable 456, +2743 rows; classes 34 (served 4 / unserved 30); WIN-broken 1, LOSS-complete 0
+  root first=1: req 6146, addressable 708, +5438 rows; classes 59 (served 7 / unserved 52); WIN-broken 0, LOSS-complete 0
+  root first=2: req 5976, addressable 727, +5249 rows; classes 59 (served 7 / unserved 52); WIN-broken 1, LOSS-complete 0
+  root first=3: req 6022, addressable 490, +5532 rows; classes 59 (served 5 / unserved 54); WIN-broken 0, LOSS-complete 0
+  root first=4: req 6145, addressable 531, +5614 rows; classes 60 (served 5 / unserved 55); WIN-broken 1, LOSS-complete 0
+  root first=5: req 3371, addressable 851, +2520 rows; classes 40 (served 12 / unserved 28); WIN-broken 5, LOSS-complete 0
+  root first=12: req 3313, addressable 572, +2741 rows; classes 38 (served 8 / unserved 30); WIN-broken 5, LOSS-complete 0
+  root first=13: req 5958, addressable 556, +5402 rows; classes 59 (served 6 / unserved 53); WIN-broken 2, LOSS-complete 0
+  root first=14: req 5955, addressable 544, +5411 rows; classes 59 (served 5 / unserved 54); WIN-broken 2, LOSS-complete 0
+  root first=15: req 6089, addressable 699, +5390 rows; classes 59 (served 7 / unserved 52); WIN-broken 1, LOSS-complete 0
+  root first=16: req 3143, addressable 394, +2749 rows; classes 34 (served 4 / unserved 30); WIN-broken 2, LOSS-complete 0
+  root first=24: req 3252, addressable 709, +2543 rows; classes 35 (served 8 / unserved 27); WIN-broken 2, LOSS-complete 0
+  root first=25: req 6032, addressable 557, +5475 rows; classes 60 (served 6 / unserved 54); WIN-broken 2, LOSS-complete 0
+  root first=26: req 5850, addressable 1116, +4734 rows; classes 59 (served 11 / unserved 48); WIN-broken 1, LOSS-complete 0
+  root first=36: req 3343, addressable 439, +2904 rows; classes 36 (served 6 / unserved 30); WIN-broken 2, LOSS-complete 0
+  root first=37: req 5836, addressable 671, +5165 rows; classes 58 (served 7 / unserved 51); WIN-broken 2, LOSS-complete 0
+  root first=38: req 3024, addressable 480, +2544 rows; classes 35 (served 7 / unserved 28); WIN-broken 3, LOSS-complete 0
+  root first=48: req 3168, addressable 777, +2391 rows; classes 36 (served 10 / unserved 26); WIN-broken 6, LOSS-complete 0
+  root first=49: req 3221, addressable 424, +2797 rows; classes 37 (served 5 / unserved 32); WIN-broken 4, LOSS-complete 0
+cumulative cover curve (cheapest-first root order):
+  +root first=48: +2391 new rows, cumulative 2391 (8.9% of the full extension)
+  +root first=5: +2303 new rows, cumulative 4694 (17.5% of the full extension)
+  +root first=24: +2336 new rows, cumulative 7030 (26.3% of the full extension)
+  +root first=38: +2038 new rows, cumulative 9068 (33.9% of the full extension)
+  +root first=12: +2085 new rows, cumulative 11153 (41.7% of the full extension)
+  +root first=0: +2033 new rows, cumulative 13186 (49.3% of the full extension)
+  +root first=16: +1670 new rows, cumulative 14856 (55.5% of the full extension)
+  +root first=49: +1173 new rows, cumulative 16029 (59.9% of the full extension)
+  +root first=36: +1498 new rows, cumulative 17527 (65.5% of the full extension)
+  +root first=26: +2503 new rows, cumulative 20030 (74.9% of the full extension)
+  +root first=37: +2489 new rows, cumulative 22519 (84.2% of the full extension)
+  +root first=2: +1528 new rows, cumulative 24047 (89.9% of the full extension)
+  +root first=15: +1194 new rows, cumulative 25241 (94.3% of the full extension)
+  +root first=13: +649 new rows, cumulative 25890 (96.8% of the full extension)
+  +root first=14: +333 new rows, cumulative 26223 (98.0% of the full extension)
+  +root first=1: +434 new rows, cumulative 26657 (99.6% of the full extension)
+  +root first=25: +100 new rows, cumulative 26757 (100.0% of the full extension)
+  +root first=3: +0 new rows, cumulative 26757 (100.0% of the full extension)
+  +root first=4: +0 new rows, cumulative 26757 (100.0% of the full extension)
+
+SUMMARY
+  s5_masks index->key injective: yes (0 duplicated keys)
+  minimum plan-serving extension: 26757 rows (one per unaddressed required key)
+  attribution: 26742 keys / 258 unserved classes + 15 keys / 10 served classes (incl. 7791: 57 required, 56 rows -> +1 row before its selection can close)
+  per-class summed cost: 26770 rows over 268 classes (duplication 1.000x)
+  recorded re-selection reference: 43163 rows (and a different requirement); the extension is smaller and keeps the frozen plan
+  verdicts NOT consumed; 11x11 empty board and all 19 roots: UNKNOWN
