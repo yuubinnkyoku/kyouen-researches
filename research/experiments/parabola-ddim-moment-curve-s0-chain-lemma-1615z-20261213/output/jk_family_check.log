@@ -1,0 +1,23 @@
+== VJ1: inc identities (A-free, Fraction)
+  VJ1 PASS
+== VJ2: witness validity (box params x m)
+  VJ2 PASS  bad=[]
+== VJ3: chain simulation box (p,q,c <= 8, m in 13..120)
+  VJ3 chains: 29865  errors: 0
+== VJ4: coverage at cap 16m
+  m=33: nstates=116 extras=1 unexplained_after_JK=[] jk_new=[466] missing=[]
+  m=40: nstates=104 extras=2 unexplained_after_JK=[] jk_new=[626, 634] missing=[]
+  m=50: nstates=95 extras=3 unexplained_after_JK=[] jk_new=[696, 786, 794] missing=[]
+  m=58: nstates=92 extras=3 unexplained_after_JK=[] jk_new=[808, 914, 922] missing=[]
+  m=64: nstates=91 extras=4 unexplained_after_JK=[] jk_new=[892, 900, 1010, 1018] missing=[]
+  m=100: nstates=90 extras=4 unexplained_after_JK=[] jk_new=[1396, 1404, 1586, 1594] missing=[]
+== VJ5: deeper probe cap 20m
+  m=50: nstates=248 nvalues=155 residual_unexplained=[906, 908]
+  m=64: nstates=226 nvalues=157 residual_unexplained=[1158, 1250]
+== VJ6: BFS chain agreement (m=64, cap 16m)
+  J_1(2,1): MATCH
+  J_2(2,1): DIFFERS
+  J_1(3,1): MATCH
+  K(1,1): MATCH
+
+JK FAMILY CHECK: ALL PASS
