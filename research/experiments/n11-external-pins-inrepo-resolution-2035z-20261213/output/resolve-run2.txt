@@ -1,0 +1,47 @@
+resolve_external_pins.py v1 (cohort B F-B1/B2/B3/B5 + planalign external pins)
+repo_root=tree
+
+S1 source-manifest external pin lines
+  n11-11779-final-census-0330z-20261212                   12/12
+  n11-11426-final-census-0030z-20261212                   12/12
+  n11-coverage-census-post-drain-0415z-20261212           5/5
+  n11-11779-obligations-prereg-0050z-20261212             1/1
+  n11-coverage-census-planalign-0830z-20261213            5/5
+  S1 ok=35 bad=0
+
+S2 in-repo byte-exact resolutions (unique files)
+  OK 5af294aee9afb3d2 input/census1445z/raw-done-snapshot.txt.part1of5 -> n11-coverage-census-1445z-50-row-secured-20261209/input/raw-done-snapshot.txt.part1of5
+  OK 88d264198449c17d input/census1445z/raw-done-snapshot.txt.part2of5 -> n11-coverage-census-1445z-50-row-secured-20261209/input/raw-done-snapshot.txt.part2of5
+  OK a5e19aab604ec70f input/census1445z/raw-done-snapshot.txt.part3of5 -> n11-coverage-census-1445z-50-row-secured-20261209/input/raw-done-snapshot.txt.part3of5
+  OK 1872ababeebe4c22 input/census1445z/raw-done-snapshot.txt.part4of5 -> n11-coverage-census-1445z-50-row-secured-20261209/input/raw-done-snapshot.txt.part4of5
+  OK 335a42602f13fecb input/census1445z/raw-done-snapshot.txt.part5of5 -> n11-coverage-census-1445z-50-row-secured-20261209/input/raw-done-snapshot.txt.part5of5
+  OK 6c7af2a863ab0119 input/census1445z/class-planner.csv -> n11-coverage-census-1445z-50-row-secured-20261209/output/class-planner.csv
+  OK 37d6af258c709539 input/census1445z/closed-groups.csv -> n11-coverage-census-1445z-50-row-secured-20261209/output/closed-groups.csv
+  OK c37916f9cdfc3ff6 input/census1445z/key-secured-gain.txt -> n11-coverage-census-1445z-50-row-secured-20261209/output/key-secured-gain.txt
+  OK 7e920e3aaf3d4acd input/census1445z/ledger-v2-report.txt -> n11-coverage-census-1445z-50-row-secured-20261209/output/ledger-v2-report.txt
+  OK d0d611de2b1730e4 input/ledger-measured-rows.csv.part1of2 -> n11-dupkey-ledger-v2-class-planner-20261207/input/ledger-measured-rows.csv.part1of2
+  OK 26ea737bdef5ab67 input/ledger-measured-rows.csv.part2of2 -> n11-dupkey-ledger-v2-class-planner-20261207/input/ledger-measured-rows.csv.part2of2
+  OK 868320c39a2f0f00 input/results-170th-kit.md -> n11-dupkey-ledger-v2-class-planner-20261207/input/results-170th-kit.md
+  OK 1776dd8781b671af input/results-180th-shv.md -> n11-dupkey-ledger-v2-class-planner-20261207/input/results-180th-shv.md
+  OK 8bcee31558d56fcb input/lane-output-gather-11426.txt -> n11-11426-final-census-0030z-20261212/input/lane-output-gather-11426.txt
+  S2 ok=14 bad=0
+
+S3 documented twin check
+  OK n11-11779-final-census-0330z-20261212/verify/run1.log sha256 == run2.log pin 28b093ed0564af39 (twin claim byte-verified)
+
+S4 probe-worklist.csv 202992f5434aeeaa (mount-resident)
+  OK absent at n11-coverage-census-0545z-42-row-secured-20261209/input/probe-worklist.csv
+  OK absent at n11-coverage-census-0800z-45-row-secured-20261209/input/probe-worklist.csv
+  OK absent at n11-coverage-census-planalign-0830z-20261213/probe-worklist.csv
+  OK pinned as external in 5 source manifests (S1); 4 knowledge-mount copies byte-identical (see output/mount-verification.txt)
+  S4 absent_ok=3
+
+DOC documented non-republication (no in-repo byte check)
+  DOC n11-11779-final-census-0330z-20261212/output/constructed-post11779-planner.csv pin=0fd0e9e803031078 (regenerable by scripts/final_11779_census.py S6 (manifest: not republished))
+  DOC n11-11779-final-census-0330z-20261212/verify/run2.log pin=28b093ed0564af39 (byte-identical twin of verify/run1.log (manifest: not separately republished))
+
+OPEN unresolved by this kit
+  OPEN n11-coverage-census-planalign-0830z-20261213/repaired-joint-plan-update8.json pin=b658290aa941c105 (not found in-repo (filename search total=0); mount/owner-side only)
+  OPEN n11-coverage-census-planalign-0830z-20261213/dependency-graph.json.gz pin=54f9c3643eeba139 (not found in-repo (filename search total=0); mount/owner-side only)
+
+RESOLVE_OK s1=35 s2=14 s3=1 s4=3 bad=0
