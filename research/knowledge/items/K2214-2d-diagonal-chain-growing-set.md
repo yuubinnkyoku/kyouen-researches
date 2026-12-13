@@ -100,6 +100,9 @@ artifacts:
 - path: research/experiments/2d-diagonal-chain-ext-2312z-20261212/README.md
   role: proof
   note: 2312z拡張キット（高速レーン）。対角連鎖 a=78..80 新規延長（phase1 (+1点)・WITNESS-OK 7/7・入れ子77→80・幅の階梯 41→42→44・高さの階梯 76→79・cap(42,76)≥85・cap(42,79)≥86・cap(44,79)≥87）+ クロスレーン決定性 a=74..77（2254z出版証人との sha256/JSON 一致の機械記録）
+- path: research/experiments/2d-diagonal-chain-ext-2312z-thirdparty-xcheck-0100z-20261213/README.md
+  role: verification
+  note: 0100z長期レーン。2312zキット a=78..80 の第三者検証（XCHECK0100Z OK・BAD=0）。独立Bareiss完全整数幾何で a=77..80 の4証人すべて安全（quads総数が出版quadsScannedと全件一致・forbidden 0）・座標レベル入れ子 77⊂78⊂79⊂80（追加点 (41,36)/(41,78)/(43,72)=idx 3234/3317/3512 が出版method記録と一致）・タイトボックス 41×76/42×76/42×79/44×79 と階梯 41→42・76→79・42→44 一致・出版pin済みエンジン再実行（a=78/79）が出版と byte-identical・driver 3回実行 byte-identical
 - path: research/experiments/2d-window-tables-secondsystem-xcheck-2130z-20261212/README.md
   role: verification
   note: 2130z。窓表 sw64..sw69 第三者完全再計算（13,475エントリ 0ミスマッチ・sw67/sw68は初の第三者全件再計算）+ 第二系統（Python完全整数）完走 sw64 334/334・sw67 312/312・sw68 3/3・sw69 3/3 WITNESS-OK
@@ -569,6 +572,10 @@ S₆₅/S₆₆ のスライディングウィンドウ制限（sw65_table 2145�
    a=80: 追加点 (43,72) は phase1 (+1)・内部行新列 x=43 の初出で**幅の階梯 42→44**（2列ジャンプ）。
    タイトボックス 44×79・対角線列最大 T=87・cap(44,79) ≥ 87（baseline 86 + 1・w=44 バンド初出）。
    入れ子 witness(77) ⊂ witness(78) ⊂ witness(79) ⊂ witness(80)（機械検証は a=28..80 の53ステップに拡大）。
+   **a=78..80 の3リンク（と種子 a=77）は第三者検証済み**（2026-12-13 0100z
+   長期レーン・独立Bareiss幾何・座標入れ子・タイトボックス階梯・
+   エンジン再実行 byte-identical・キット
+   `2d-diagonal-chain-ext-2312z-thirdparty-xcheck-0100z-20261213`）。
    **cap(a,a) ≥ a+7 は a=8..80 の73連続値**。
    次は a=81..（seed は出版 a=80 証人 kit/output/extdiag_80x80_87.json・
    回収手順はキット README・chainext_progress.txt に記録）。

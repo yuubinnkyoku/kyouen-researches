@@ -85,6 +85,9 @@ artifacts:
 - path: research/experiments/2d-diagonal-chain-ext-2312z-20261212/README.md
   role: proof
   note: 2312z拡張キット（高速レーン）。対角連鎖 a=78..80（phase1・WITNESS-OK 7/7・入れ子77→80・幅の階梯 41→42→44・高さの階梯 76→79・ボックス面 cap(42,76)≥85・cap(42,79)≥86・cap(44,79)≥87）+ クロスレーン決定性 a=74..77（2254z出版証人と同一・バイト/JSON一致の機械記録）
+- path: research/experiments/2d-diagonal-chain-ext-2312z-thirdparty-xcheck-0100z-20261213/README.md
+  role: verification
+  note: 2312zキット a=78..80 の第三者検証（長期レーン0100z・XCHECK0100Z OK・BAD=0）。独立Bareiss完全整数幾何で a=77..80 4証人安全（quads総数が出版quadsScannedと全件一致）・座標入れ子 77⊂78⊂79⊂80（追加点 (41,36)/(41,78)/(43,72) が出版method記録と一致）・タイトボックス 42×76/42×79/44×79 階梯一致・出版pin済みエンジンでの a=78/79 再実行が出版と byte-identical
 - path: research/experiments/2d-diagonal-chain-ext-1958z-20261212/README.md
   role: proof
   note: 1958z拡張キット（高速レーン）。対角連鎖 a=65..69（5ステップ全部 phase1・出版独立述語 WITNESS-OK 5/5・幅の階梯 34→36 新出・入れ子64→69 5/5・S₆₉窓制限318面下限更新は cap(59,59)≥69=a+10・cap(65,65)≥73=a+8 等・両系統 318/318 WITNESS-OK・2015zレーン証人とのa=65..66完全一致）
@@ -325,6 +328,8 @@ colprof4（プロファイル+和刈り・bitOf修正）で:
   UNSAT 完走・健全エンジン）。
 - cap(8,8) ≥ 15: 構成的証人（有限全検査）。上限 ≤18 は K2159（紙）。
 - 対角線連鎖 cap(a,a) ≥ a+7（a=8..80・73連続値）: 構成的証人。全称化は未証明。
+  a=78..80 リンク（および種子 a=77）は第三者検証済み（2026-12-13 0100z
+  長期レーン・独立Bareiss幾何・エンジン再実行 byte-identical）。
 - cap(7,7)=14: 三重独立確認。
 - 11×11 空盤は UNKNOWN のまま。verdicts 不消費。WIN/LOSS 裁定は
   chain owner 専限。check.py/build.py 未実行（repo checkout なし・慣例開示）。
