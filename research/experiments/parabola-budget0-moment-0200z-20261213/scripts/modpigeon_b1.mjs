@@ -51,8 +51,15 @@ function momentCandidates(k, n) {
 }
 
 function boardResidueCounts(n, q) {
+  // closed form: #p in [-n, n] with p === r (mod q), computed O(q) not O(n)
+  // (the naive loop was the bottleneck for k=7887, n ~ 4.1e10)
   const B = new Array(q).fill(0);
-  for (let p = -n; p <= n; p++) B[((p % q) + q) % q]++;
+  for (let r = 0; r < q; r++) {
+    const nonneg = Math.floor((n - r) / q) + 1; // p = r, r+q, ... <= n
+    const rr = (q - r) % q; // x with -x === r (mod q)
+    const neg = rr === 0 ? Math.floor(n / q) : Math.floor((n - rr) / q) + 1;
+    B[r] = nonneg + neg;
+  }
   return B;
 }
 function C(a, b) { if (b < 0 || b > a) return 0; let r = 1; for (let i = 0; i < b; i++) r = r * (a - i) / (i + 1); return Math.round(r); }

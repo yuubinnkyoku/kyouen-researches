@@ -55,7 +55,38 @@ def tri_counts_expansion(c, q):
         t[(els[a]+els[b]+els[d]) % q] += 1
     return t
 
-def dist_ok(c, q, B, S, sq):
+def board_counts_fast(n, q):
+    """Closed-form board residue counts (independent derivation via the
+    j-range of p = r + q*j in [-n, n]): count = (n-r)//q + (n+r)//q + 1.
+    Cross-checked against the naive loop below."""
+    return [(n - r)//q + (n + r)//q + 1 for r in range(q)]
+
+def tri_counts_conv(c, q):
+    """3-subset sum-residue counts via the symmetric-function identity
+    e3 = (p1^3 - 3 p1 p2 + 2 p3)/6 evaluated in Z[z]/(z^q - 1), where
+    p_m = sum over ELEMENTS of z^(m*a_i).  Different algorithm from both
+    the JS closed form (case analysis) and the element expansion."""
+    def conv(a, b):
+        res = [0]*q
+        for i in range(q):
+            if a[i]:
+                for j in range(q):
+                    if b[j]:
+                        res[(i+j) % q] += a[i]*b[j]
+        return res
+    p1 = list(c)
+    p2 = [0]*q
+    p3 = [0]*q
+    for r in range(q):
+        if c[r]:
+            p2[(2*r) % q] += c[r]
+            p3[(3*r) % q] += c[r]
+    p1c = conv(p1, p1)
+    p1c = conv(p1c, p1)
+    p12 = conv(p1, p2)
+    return [(p1c[s] - 3*p12[s] + 2*p3[s]) // 6 for s in range(q)]
+
+def dist_ok(c, q, B, S, sq, tri_fn=None):
     Smod = S % q
     sqmod = sq % q
     sumod = sum(c[r]*r for r in range(q)) % q
@@ -63,7 +94,7 @@ def dist_ok(c, q, B, S, sq):
     sqm = sum(c[r]*(r*r) for r in range(q)) % q
     if sqm != sqmod: return False
     su = (S * k_user * (k_user-3) // 2) % q
-    tri = tri_counts_expansion(c, q)
+    tri = (tri_fn or tri_counts_expansion)(c, q)
     for s in range(q):
         ext = B[(q-s) % q] - c[(q-s) % q]
         if tri[s] != ext + (1 if s == su else 0):
@@ -137,8 +168,27 @@ fails = 0
 k_user = None  # set per case for dist_ok's sum(u)
 
 # --- sanity 1: REAL saturated 4-sets on board(3), integer level ------------
+# (all 6, enumerated here; the first 3 were the original sanity set, the
+# 0150z xcheck erratum noted the full set has 6 — this covers all of them)
 board3 = list(range(-3, 4))
-real_T = [(-3,-2,-1,3), (-3,-2,1,2), (-3,-1,1,2)]
+def _saturated_4sets(board):
+    out = []
+    for T in combinations(board, 4):
+        ext = [p for p in board if p not in T]
+        triples = list(combinations(T, 3))
+        blocks = {p: [t for t in triples if sum(t) == -p] for p in ext}
+        def inject(items, used=()):
+            if not items:
+                yield used; return
+            p, rest = items[0], items[1:]
+            for t in blocks[p]:
+                if t not in used:
+                    yield from inject(rest, used + (t,))
+        if any(True for _ in inject(sorted(ext))):
+            out.append(T)
+    return out
+real_T = _saturated_4sets(board3)
+assert len(real_T) == 6, f"expected 6 saturated 4-sets on board(3), got {len(real_T)}"
 for T in real_T:
     k, n = len(T), 3
     k_user = k
@@ -202,6 +252,74 @@ cnt = count_feasible_pruned(16, 287, 10, moment_cands(16, 287))
 ok = cnt >= 1
 if not ok: fails += 1
 print(f"consistency k=16 n=287 q=10: python feasible={cnt} (>=1: {ok})")
+
+# --- regressions for the fast helpers (used for large-k claims) ------------
+bad = 0
+for n in [0, 1, 2, 3, 5, 7, 10, 17, 31, 100, 255, 13887]:
+    for q in range(2, 19):
+        if board_counts(n, q) != board_counts_fast(n, q):
+            bad += 1
+if bad: fails += 1
+print(f"regression board_counts_fast vs naive: {'PASS' if not bad else str(bad) + ' MISMATCHES'}")
+
+import random
+bad = 0
+random.seed(20261213)
+for trial in range(300):
+    q = random.randint(2, 12)
+    c = [0]*q
+    total = random.randint(3, 22)
+    for _ in range(total):
+        c[random.randrange(q)] += 1
+    if tri_counts_conv(c, q) != tri_counts_expansion(c, q):
+        bad += 1
+if bad: fails += 1
+print(f"regression tri_counts_conv vs expansion (300 random): {'PASS' if not bad else str(bad) + ' MISMATCHES'}")
+
+# --- large-k kill claims (2026-12-13 addendum 4) ----------------------------
+# JS scanner (modpigeon_b1.mjs, closed-form board counts after the O(n) loop
+# fix) kills these at the stated q.  Here: full distribution enumeration at
+# the killing q (and the JS-reported feasible count one q below, where
+# applicable) using board_counts_fast + tri_counts_conv.
+def count_feasible_conv(k, n, q, cands):
+    B = board_counts_fast(n, q)
+    assert sum(B) - k == comb(k, 3) - 1, "not budget-1"
+    cnt = 0
+    c = [0]*q
+    def rec(idx, rem):
+        nonlocal cnt
+        if idx == q-1:
+            if rem <= B[idx]:
+                c[idx] = rem
+                for (S, sq) in cands:
+                    if dist_ok(c, q, B, S, sq, tri_fn=tri_counts_conv):
+                        cnt += 1
+                c[idx] = 0
+            return
+        for v in range(0, min(rem, B[idx])+1):
+            c[idx] = v
+            rec(idx+1, rem-v)
+        c[idx] = 0
+    rec(0, k)
+    return cnt
+
+large_cases = [
+    (56, 13887, 3, 0),        # killed at q=3
+    (56, 13887, 2, 1),        # JS: q=2 has exactly 1 feasible (consistency)
+    (143, 238666, 2, 0),      # killed at q=2
+    (1362, 210084640, 2, 0),  # killed at q=2
+    (2679, 1600481928, 2, 0), # killed at q=2
+    (7887, 40868538490, 2, 0),# killed at q=2
+]
+for k, n, q, expect in large_cases:
+    k_user = k
+    assert n == n_max_b1(k), f"k={k}: n mismatch"
+    cands = moment_cands(k, n)
+    cnt = count_feasible_conv(k, n, q, cands)
+    ok = (cnt == expect)
+    if not ok: fails += 1
+    print(f"k={k} n={n} q={q}: python feasible={cnt} (expected {expect}) -> "
+          f"{'OK' if ok else '*** MISMATCH ***'} (S-cands={cands})")
 
 print(f"# verify_modpigeon_b1: total failures: {fails}")
 sys.exit(0 if fails == 0 else 1)

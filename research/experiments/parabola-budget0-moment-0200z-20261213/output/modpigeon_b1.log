@@ -66,3 +66,49 @@ q=6: moment+exact feasible distributions = 7 e.g. S=±1:0,1,0,1,1,1
 q=7: moment+exact feasible distributions = 4 e.g. S=±1:0,1,0,1,0,1,1
 q=8: moment+exact feasible distributions = 3 e.g. S=±1:0,1,0,1,0,0,1,1
 RESULT: k=4 n=3: survives moment+exact accounting for all q=2..8 (counting-feasible, NOT an existence claim)
+
+# --- addendum 4 (2026-12-13): large-k hybrid kills, moment-sweep survivors ---
+# boardResidueCounts fixed to closed form (the naive O(n) loop was the
+# k=7887 bottleneck: n ~ 4.1e10). Regression-tested against the naive loop.
+
+# modpigeon_b1: k=56 n=13887 (budget-1) q=2..4
+# moment S-candidates (S>=0): S=±16 sumsq=1247311816
+q=2: moment+exact feasible distributions = 1 e.g. S=±16:28,28
+q=3: moment+exact feasible distributions = 0
+RESULT: k=56 n=13887: KILLED at q=3 (moment-constrained exact accounting)
+
+# modpigeon_b1: k=143 n=238666 (budget-1) q=2..4
+# moment S-candidates (S>=0): S=±20 sumsq=918171699502
+q=2: moment+exact feasible distributions = 0
+RESULT: k=143 n=238666: KILLED at q=2 (moment-constrained exact accounting)
+
+# modpigeon_b1: k=1362 n=210084640 (budget-1) q=2..4
+# moment S-candidates (S>=0): S=±174 sumsq=6689024843415486916
+q=2: moment+exact feasible distributions = 0
+RESULT: k=1362 n=210084640: KILLED at q=2 (moment-constrained exact accounting)
+
+# modpigeon_b1: k=2679 n=1600481928 (budget-1) q=2..4
+# moment S-candidates (S>=0): S=±558 sumsq=763056085030948881628
+q=2: moment+exact feasible distributions = 0
+RESULT: k=2679 n=1600481928: KILLED at q=2 (moment-constrained exact accounting)
+
+# modpigeon_b1: k=7887 n=40868538490 (budget-1) q=2..4
+# moment S-candidates (S>=0): S=±631 sumsq=1464056141079105932925751
+q=2: moment+exact feasible distributions = 0
+RESULT: k=7887 n=40868538490: KILLED at q=2 (moment-constrained exact accounting)
+
+# positive control extended: k=4 n=3 q=2..12 (real saturated 4-sets exist)
+# modpigeon_b1: k=4 n=3 (budget-1) q=2..12
+# moment S-candidates (S>=0): S=±0 sumsq=14, S=±1 sumsq=15, S=±2 sumsq=18, S=±3 sumsq=23, S=±4 sumsq=30
+q=2: moment+exact feasible distributions = 7 e.g. S=0:2,2
+q=3: moment+exact feasible distributions = 5 e.g. S=0:2,1,1
+q=4: moment+exact feasible distributions = 5 e.g. S=±1:0,1,1,2
+q=5: moment+exact feasible distributions = 4 e.g. S=±1:0,1,0,2,1
+q=6: moment+exact feasible distributions = 7 e.g. S=±1:0,1,0,1,1,1
+q=7: moment+exact feasible distributions = 4 e.g. S=±1:0,1,0,1,0,1,1
+q=8: moment+exact feasible distributions = 3 e.g. S=±1:0,1,0,1,0,0,1,1
+q=9: moment+exact feasible distributions = 3 e.g. S=±1:0,1,0,1,0,0,0,1,1
+q=10: moment+exact feasible distributions = 3 e.g. S=±1:0,1,0,1,0,0,0,0,1,1
+q=11: moment+exact feasible distributions = 3 e.g. S=±1:0,1,0,1,0,0,0,0,0,1,1
+q=12: moment+exact feasible distributions = 3 e.g. S=±1:0,1,0,1,0,0,0,0,0,0,1,1
+RESULT: k=4 n=3: survives moment+exact accounting for all q=2..12 (counting-feasible, NOT an existence claim)
