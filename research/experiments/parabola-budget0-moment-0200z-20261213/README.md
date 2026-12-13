@@ -254,6 +254,11 @@ node scripts/b1moment.mjs 4 10000          # budget-1 boards, moment integrality
 node scripts/sanity_b1.mjs 4 3             # positive control: 3 saturated 4-sets
 node scripts/sanity_b1.mjs 7 20            # moment-kill confirmed: 0 in 22,481,940
 python3 scripts/verify_b1moment.py         # independent Python cross-check
+# hybrid moment + exact accounting (addendum 3)
+node scripts/modpigeon_b1.mjs 16 18        # (16,287): killed at q=11
+node scripts/modpigeon_b1.mjs 19 18        # (19,493): killed at q=4
+node scripts/modpigeon_b1.mjs 4 8          # positive control: survives
+python3 scripts/verify_modpigeon_b1.py     # independent Python cross-check
 ```
 
 環境: Node v22.23.5・Python 3.12.14・単一コンテナ（cgroup 実質1コア）。
@@ -306,3 +311,44 @@ Python）で kill/生存全件一致（`verify_b1moment.py`・失敗 0）。
 k=7887（Σt² ≈ 1.5·10²⁴ > 2⁵³）で偽のパリティkillを出した。BigInt完全化で
 修正し k=7887 は生存と確定（Python と一致）。教訓: 巨大整数の偶奇判定に
 Number 変換を使わないこと。
+
+## 8. アドエンダム3: moment + 正確勘定 residue のハイブリッド（同日 0200z・追加分）
+
+**正確勘定補題（紙証明）**: budget-1 盤では使用3点組の和は {−p : p 外点} と
+整数レベルで正確に全単射するため、任意の法 q・剰余 s で
+
+  **tri[s] = ext[(q−s) mod q] + [s ≡ sum(u) (mod q)]**
+
+という**等式**が成り立つ（tri = T の3点組の和の剰余計数・ext = 外点の
+剰余計数・u = K2226 の未使用3点組）。§3 の不等式（ext ≤ tri）はこの等式の
+弱い形。等式は budget-1 でのみ成り立つ（一般には tri[s] − ext[−s] =
+未使用3点組のうち和 ≡ s の個数）。
+
+**ハイブリッド**: K2226 の moment強制（S候補・Σt²）から分布 c の合同条件
+Σc_r·r ≡ S・Σc_r·r² ≡ Σt² (mod q) を引き、正確勘定等式と合わせて
+ある q で1つも分布がなければkill。moment合同条件は joint DP で ~1/q²
+に枝刈りされ、q ≈ 18 まで列挙が現実的になる（`modpigeon_b1.mjs`）。
+
+**kill 6盤**（2実装交叉・`verify_modpigeon_b1.py`・失敗 0）:
+
+| k | n | kill q | 意義 |
+|---|---|---|---|
+| 8 | 31 | 8 | 0100z residue kill[未出版] と独立一致 |
+| 11 | 87 | 4 | 0100z residue kill[未出版・q=4] と独立一致 |
+| 12 | 115 | **3** | residue 単独では q=14 が必要 |
+| **16** | **287** | **11** | **二重頑健盤が崩壊（k=16 計数可能域 n ≤ 286）** |
+| **19** | **493** | **4** | **二重頑健盤が崩壊（k=19 計数可能域 n ≤ 492）** |
+| 28 | 1651 | **2** | residue 単独では q=3 が必要 |
+
+正の対照: (4,3) は全 q=2..8 で生存。実在する飽和4点集合3件は Python で
+整数レベルの等式検証を全 q=2..12 で PASS（全割付け列挙で unused-sum =
+S·k(k−3)/2 も直接確認）。
+
+**k ≤ 40 の素朴鳩の巣境界の完全閉鎖**: k ≡ 1 (mod 4) は K2223 紙証明・
+k ≢ 1 (mod 4) は residue / moment / hybrid の組み合わせで、**k=4（実在）
+を除く全ての n_max(k)、5 ≤ k ≤ 40 に飽和 k 点集合は存在しない**
+（すべて紙証明補題 + 有限完全列挙の無条件結果）。
+
+**先験的下界（無段差化）**: n ≥ 287 で s ≥ 17・n ≥ 493 で s ≥ 20 が埋まり、
+n ≥ 115 で s ≥ 13 から n ≥ 4959 で s ≥ 41 まで連鎖に段差なし
+（詳細な表は K2227 §4）。
