@@ -94,3 +94,48 @@ convention). Lane container unreachable (scheduled task).
    FINDING C1 (1016 kit 3 mispins, correct pins recomputed at 2145z),
    FINDING C2 (api-* publish-or-annotate), probe-worklist.csv one-shot
    publication proposal.
+
+## Addendum 1 (23:5xZ): r2347 addendum third-party xcheck + FINDING C5
+
+After the first publication, the 4725 watcher kit r2347 addendum
+(commit 8a48735c, 23:06Z) was third-party verified on this host:
+
+- **r2347 content: ALL CHECKS PASS** (gate 60M 4/4 node-exact
+  result=1 @24,922,518; third A/B pair node-identical result=1
+  @29,721,211 clean; two-impl 1/1; esc.done/esc.gate markers; key/legal
+  1729945206880485376:0 legal=96 on every line; esc.log resume
+  `cached:` lines consistent with the lane's recorded env-reset
+  incident; lane 15M INDET partial consistent; node ratio 1.1925 in
+  band). Row is two-impl row-closed WIN-form as published.
+- **Transport pins: 16 OK + 1 MISMATCH = FINDING C5 (new)**: the
+  re-pinned MANIFEST-sha256 (61 lines) pins README.md as 9d02fe9a...,
+  but the README published in the same commit hashes to ed5163f3...
+  (10,979 B). The pinned value is the sha256 of the PREVIOUS README
+  (r2341-addendum state at 860aecbb, 8,769 B): the MANIFEST re-pin used
+  a stale README hash. Wrong-at-publish, same class as FINDING C1; the
+  r2347 data itself is unaffected. Owner action: re-pin the README.md
+  line to ed5163f3...
+- All 11 r2347 addendum pins OK; spot-checks of 5 pre-existing lines
+  (watcher.log, watcher4725.sh, esc_one4725.sh, r2341.third.A.90000000,
+  r2340.esc.done) OK; remaining r2340/r2341 lines were byte-verified at
+  their own publication addenda and the 1435z/2135z checks.
+
+Published as kit
+`research/experiments/n11-4725-r2347-addendum-xcheck-thirdparty-2253z-20261213/`.
+
+## Addendum 1 (cont.): cohort C v2 further progress
+
+After the first publication the audit advanced further before the
+gateway rate limit slowed fetching: idx 56 closed (11 rows = 8
+OK-RELOCATED + 2 OK + 1 PIN-ANNOTATED — the k10 reaudit kit's
+logical-path relocation pattern, FINDING C3 mechanism working), idx 57
+auto-deferred heavy (16 heavy total), idx 58 partial 4/11 rows
+(k11-415099 reaudit). Cumulative v2: 42/309 done, still 0 MISMATCH.
+The published addendum-2 kit state file predates this progress; the
+sandbox state at /home/user/n11audit3/ is ahead (idx 58 partial) and
+the next session should reconcile from the sandbox if alive, else
+resume from the published state (idx 56 done is implied by this
+addendum; idx 58 rows 1-4 are re-fetchable at zero risk).
+
+Epistemic state unchanged: 11x11 empty board UNKNOWN, no verdict
+consumed, all rows adoption-pending scratch.
