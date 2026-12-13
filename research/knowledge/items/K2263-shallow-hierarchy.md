@@ -11,6 +11,7 @@ aliases:
 - mu7 complete determination (machine-established; NO closed form yet): all mu7 - mu1 values computed exactly for d=2..20 (418 residues) by depth-6 capped BFS (the K2258 bound, exact by the monotone-chain argument) with per-residue self-verification at cap=mu7 (fails=0); cross-validated against the 0845z layered implementation (fetched verbatim, depth-6 layers, run unmodified) for d=2..12 (154 residues, fails=0); structural observations (empirical): m=0: 12d-6 (d>=4); m=1: 8d+2 (d>=4); m=2: 8d-8 (d>=6); m=3: 4d+10 (d>=7); m=4: 4d+2 (d>=9); m=5,6,7: 40; m=8: 42; m=9..11: 54/56/60 with d-dependent transitions; closed form remains open
 - promotion gap: (a) universal proof of the shallow containment (the inward-exchange-below-mu_{j-1} lemma); (b) mu7 closed form (family analysis); (c) mu8 and beyond (each +1 depth roughly triples BFS state; the shallow conjecture, if proved, saves one layer per j)
 - j=8 extension (same session, addendum): the shallow check extends to j=8 — 8th distinct value identical at maxdepth 6 and 7 for d=2..15 (238 residues, shallow-fails=0, per-residue self-verification fails=0); mu8 complete determination (machine-established, NO closed form): all mu8 - mu1 values for d=2..15 (238 residues) by depth-7 capped BFS with cap=mu8 self-verification; structural observations empirical: m=0: 12d (d>=6: 72,84,96,108,120,132,144,156,168,180 = 12d), m=1: 8d+4 (d>=6), m=2: 8d-4 (d>=6), small-m and transition bands in mu8_table.tsv; artifacts: mu8_scan.py + mu8_table.tsv in the same kit
+- j=8 range extension AMEND (1235z session, K2274): the j=8 shallow check is extended from d<=15 to d=2..100 — depth-6 and depth-7 7th-smallest increments identical on ALL 10098 registers (shallow-fails=0, per-residue self-verification fails=0, published-cap cross-check capdiff=0 for d<=20, published d<=15 table reproduced 238/238); moreover mu8 is now FULLY determined d=2..100 with a complete value model (Ehat u F_pub u F_W2 u F_W3 u 2 sporadics, 7th smallest, 10098/10098) and branch closed forms m=0..4 — the "NO closed form" status of the d<=15 addendum is superseded by K2274 (closed forms m=0..4 exact; m>=5 by triangle merge M8; transition-band region description with tau7 staircase)
 relations:
 - type: extends
   target: K2258
@@ -21,6 +22,9 @@ relations:
 - type: related
   target: K2257
   note: "μ₃（j=3）は深さ2=j−1 が本当に必要で、shallow パターンは j≥4 から始まる"
+- type: related
+  target: K2274
+  note: "j=8 shallow の d≤100 拡張と μ₈ 完全決定（本項のaddendumを大幅に拡張）"
 artifacts:
 - path: research/experiments/parabola-ddim-moment-curve-s0-mu7-shallow-0915z-20261213/scripts/mu7_scan.py
   role: verifier
