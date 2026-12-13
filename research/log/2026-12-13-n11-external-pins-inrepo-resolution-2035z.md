@@ -176,3 +176,49 @@ here hash to the 1955z pin table values.
 11x11 empty board UNKNOWN (unchanged). No search re-run, no verdict
 consumed, no WIN/LOSS adjudication. check.py/build.py not run (no repo
 checkout, scheduled-task convention).
+
+## Addendum 5 (21:20Z): r2341 (class-4725) side-escalation re-executed
+on a third host - RESOLVED, raws published to the watcher kit
+
+The 4725 60M-esc watcher (kit n11-4725-60m-esc-watcher-1325z-20261213)
+dispatched r2341 mode=full at 13:50:57Z but the lane container died
+before completion (watcher.log has no finish line), so the escalation
+raws were lost. This addendum re-ran the published escalation script
+byte-exact and published the raws as the kit's r2341/esc/ follow-up
+(the exact outcome the kit README anticipated).
+
+1. Assets re-verified before the run (all sha256 == kit/lane pins):
+   host_bin 36542394eb3f7ab0... (full pin), third_impl.js 08ea958f...,
+   r2341.input.csv 0a818aa5..., facts row 2341,1729945206860469120:0,102,
+   esc_one4725.sh a817a5b0... (kit MANIFEST pin, byte-exact). The
+   mount's r2341 lane30m raws also re-hash 12/12 == the kit's published
+   pins (mount snapshot == publication).
+2. Re-execution of `esc_one4725.sh 2341 full` on this sandbox (x86-64,
+   ~2.3x lane speed; the host kills background processes between tool
+   calls, so the run was driven as repeated foreground invocations -
+   the script's content-validated resume consumed completed passes
+   with zero partial-file contamination, visible as `cached:` lines in
+   esc.log).
+3. Results (all node-exact / node-identical per the lane protocol):
+   - gate 60M 4/4 node-exact `102,0,60000000,2,54764901` ->
+     result=2 (LOSS-form) @ 54,764,901 nodes;
+   - third 60M A/B pair node-identical, INDET (runlimit:cap) ->
+     protocol auto-extension;
+   - third 90M A/B pair node-identical `...,...,2,65723878,32622836,...`
+     -> result=2 @ 65,723,878 nodes, clean;
+   - two-impl agreement gate=2 / third=2; node ratio 1.2002 (inside
+     the historical band, prior upper 1.206); exit 0,
+     R2341ESC_DONE result=2 agrees with gate 2.
+4. r2341 is therefore two-impl row-closed (gate-decided,
+   third-agreeing), the same FINAL profile as r2340 (result=1) and the
+   33 precedent two-impl rows of the 175th lane. Both gate-indef-30m
+   rows of the class-4725 segment are now side-resolved. All rows
+   remain adoption-pending scratch.
+
+Published: watcher-kit README r2341 addendum section + MANIFEST-sha256
+re-pin (50 lines) + r2341/esc/ raws x11 (esc.log, gate 4-pass, third
+60M/90M pairs, .esc.gate, .esc.done).
+
+11x11 empty board UNKNOWN (unchanged). No verdict consumed, no WIN/LOSS
+adjudication (chain-owner only); nodes are df-pn ledger counts.
+check.py/build.py not run (no repo checkout, scheduled-task convention).

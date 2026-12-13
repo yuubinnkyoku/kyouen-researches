@@ -81,13 +81,58 @@ Watcher full escalation (`r2340/esc/`, dispatched 13:24:50Z, finished
   upper bound 1.206 from the 4137 r2288 kit); recorded as observed, no
   band adjudication here.
 
-## r2341 (key 1729945206860469120:0, legal 102) - PENDING (in progress)
+## r2341 (key 1729945206860469120:0, legal 102) - RESOLVED side-60M/90M (re-execution addendum below)
 
 Lane protocol evidence (in `r2341/lane30m/`): 15M 4/4 INDET; 30M 4/4
 node-exact INDET, all four passes `102,0,30000000,0,30000000`; third
 A 15M and 30M both `runlimit:cap` (`third,2341,5,102,102,0,30000001,...`).
 Lane line 13:11:54Z. Dispatched mode=full 13:50:57Z (sequential after
-r2340); raws to be added in a follow-up commit on completion.
+r2340); the watcher/container died after dispatch (watcher.log has no
+finish line for r2341), so the original escalation raws were lost with
+the container. Completed by the third-host re-execution below.
+
+## r2341 addendum (21:20Z, 2026-12-13): third-host re-execution - RESOLVED
+
+The published `scripts/esc_one4725.sh` (sha256
+`a817a5b04bc4d4b5540c2961093bea14943ee0d5c538691fd5d903ba0cb0db62`,
+byte-exact) was re-run as `esc_one4725.sh 2341 full` on a third host
+(this lane's verification sandbox; no lane-container state), from the
+same pinned assets re-verified before the run: `host_bin` sha256
+`36542394eb3f7ab0...` (full pin in Pins below), `third_impl.js`
+`08ea958ff59c3234...`, input csv `0a818aa5f092c0b8...`, facts row
+`2341,1729945206860469120:0,102` from the lane mount. The host imposes
+a per-call time limit, so the run was executed as several foreground
+invocations of the same resume-safe script; the published `esc.log`
+shows the interrupted invocations and the `cached:` lines that prove
+content-validated resume with zero partial-file contamination.
+
+Results (`r2341/esc/`):
+
+- gate 60M 4/4 node-exact, all four passes identical on fields 4-8:
+  `102,0,60000000,2,54764901` -> **result=2 (LOSS-form) @ 54,764,901
+  nodes** (pass walls ~114 s each on this host, ~2.3x lane speed;
+  pp1/pp2 byte-identical by equal integer wall_s, pp3/pp4 differ only
+  in wall_s).
+- third A/B 60M pair node-identical (fields 1-8,10-; wallS excluded):
+  `third,2341,5,102,102,0,60000001,29830835,...,runlimit:cap` ->
+  **INDET at 60M** -> protocol auto-extension to 90M.
+- third A/B 90M pair node-identical:
+  `third,2341,5,102,102,2,65723878,32622836,...,clean` ->
+  **result=2 @ 65,723,878 nodes** (wallS 187.86 / 186.87).
+- two-impl agreement (gate=2, third=2); node ratio
+  65,723,878/54,764,901 = 1.2002, inside the historical band
+  (~1.185, prior upper bound 1.206 from the 4137 r2288 kit / r2340's
+  1.2069); recorded as observed, no band adjudication here.
+- markers: `r2341.esc.gate` = `2 54764901 60000000 esc`;
+  `r2341.esc.done` = `2 65723878 90000000 esc (gate 2/54764901)`;
+  exit 0, `R2341ESC_DONE result=2 agrees with gate 2`.
+
+With this addendum both gate-indef-30m rows of the class-4725 segment
+are side-resolved (r2340 WIN-form @60M, r2341 LOSS-form @60M gate /
+90M third). r2341's FINAL profile is two-impl row-closed
+(gate-decided, third-agreeing), consistent with the 33 precedent
+two-impl rows of the 175th lane. All rows remain adoption-pending
+scratch; no verdict is consumed.
 
 ## Files
 
@@ -99,6 +144,9 @@ r2340); raws to be added in a follow-up commit on completion.
 - `r2340/` - per-row: `input/` (lane input csv, sha-pinned worklist
   derivative), `lane30m/` (the lane's own 15M/30M raws proving the INDET
   state), `esc/` (60M escalation raws + esc.log + markers).
+- `r2341/` - same structure; `esc/` holds the third-host re-execution
+  raws of the 21:20Z addendum (gate 60M 4-pass, third 60M + 90M pairs,
+  esc.log, `.esc.gate` / `.esc.done` markers).
 
 ## Pins
 
