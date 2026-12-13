@@ -1,0 +1,51 @@
+# n11 manifest-repo byte-exact audit results (1705z session, 2026-12-13)
+# audited tree: main f605e3cc (2026-12-13T16:41:34Z); GitHub contents API text fetch; pure-JS sha256
+# columns: kit total ok missing mismatch   (comments = classification)
+n11-11566-staging-xcheck-thirdparty-1040z-20261213 3 3 0 0
+n11-20418-7pins-partner-verify-thirdparty-1100z-20261213 2 2 0 0
+n11-20418-completion-xcheck-thirdparty-1435z-20261213 5 5 0 0
+n11-19299-lane-completion-0758z-20261213 12 12 0 0
+n11-19299-lane-completion-0758z-thirdparty-xcheck-0806z-20261213 6 6 0 0
+n11-20417-lane-completion-0815z-20261213 12 12 0 0
+n11-20417-lane-completion-0815z-thirdparty-xcheck-0835z-20261213 6 6 0 0
+n11-20423-r6921-winform-livecheck-thirdparty-0808z-20261213 3 3 0 0
+n11-20418-lane-completion-1410z-20261213 16 16 0 0
+n11-20418-remaining4pins-inrepo-closure-1535z-20261213 3 3 0 0
+n11-8522-staging-xcheck-thirdparty-1035z-20261213 3 3 0 0
+# FINDING-1: 2 missing = documented mount-local (gather, raw-gate-passes); closed by dd35e2d3 (1700z session)
+n11-20423-lane-completion-1000z-20261213 44 42 2 0
+n11-7791-lane-completion-1200z-20261213 16 16 0 0
+n11-block-dupkey-raws-sweep-1615z-20261213 4 4 0 0
+# FINDING-3: session-log-addendum.md pinned (bd9cd133...) but absent, unreferenced
+n11-16513-lane-completion-1000z-20261213 18 17 1 0
+# FINDING-4: README.md pin 931fb745 vs published 60afb758
+n11-16513-lane-completion-1050z-20261213 20 19 0 1
+n11-7791-completion-xcheck-thirdparty-1325z-20261213 5 5 0 0
+n11-4725-r2340-esc-xcheck-thirdparty-1435z-20261213 3 3 0 0
+n11-16513-dup-pins-inrepo-closure-1630z-20261213 4 4 0 0
+n11-4137-60m-esc-xcheck-thirdparty-1050z-20261213 2 2 0 0
+# FINDING-5: scripts/verify-third60m-6203.py pin 4f89c0a4 vs published 2f9f98ae
+n11-6203-r2263-r2267-r2268-third60m-battery-1000z-20261213 12 11 0 1
+n11-6203-third60m-thirdparty-xcheck-1000z-20261213 18 18 0 0
+n11-4137-r2280-winform-60m-third-battery-0840z-20261213 4 4 0 0
+n11-4137-r2281-winform-60m-escalation-0900z-20261213 11 11 0 0
+n11-4137-completion-toolchain-prestage-1230z-20261213 10 10 0 0
+n11-fleetwipe-zeroloss-xcheck-1230z-20261213 3 3 0 0
+n11-takeover-resume-xcheck-1000z-20261213 5 5 0 0
+n11-takeover-resume-xcheck3-1200z-20261213 5 5 0 0
+n11-staged-lanes-dupkey-reaudit-1050z-20261213 3 3 0 0
+n11-plan-ext-scope-0910z-20261213 6 6 0 0
+n11-fleet-verdict-conflict-scan-1110z-20261213 7 7 0 0
+# FINDING-6: README.md pin 57cca8d0 vs published adc0eecc
+n11-noderatio-v3-gap-reconciliation-0950z-20261213 7 6 0 1
+# FINDING-7: README.md pin b9b5c7ed vs published 8abf7195
+n11-4137-r2288-r2289-60m-esc-watcher-1002z-20261213 39 38 0 1
+n11-4725-60m-esc-watcher-1325z-20261213 39 39 0 0
+# 7 missing = documented-external (kit README: "EXTERNAL, not republished here"; sha-pinned inputs staged from canonical copies)
+n11-coverage-census-planalign-0830z-20261213 37 30 7 0
+# sampled audit: README + every 20th manifest entry, all OK; full 226-entry audit pending
+n11-20417-completion-xcheck-20423-newrows-thirdparty-0800z-20261213 226 13-of-226-sampled 13 0 0
+# FINDING-2 recheck (README.md only): pin aae38db4 vs published 2851bcf8 MISMATCH
+n11-20423-completion-xcheck-thirdparty-0800z-20261213 readme-recheck 1 0 0 1
+# TOTAL full kits: 35 kits, 393 entries: 379 OK, 10 missing (9 documented + F3), 4 mismatch
+# plus sample 13/13 OK; plus F2 recheck MISMATCH confirmed
