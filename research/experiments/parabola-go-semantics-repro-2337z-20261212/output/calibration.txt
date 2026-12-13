@@ -1,0 +1,19 @@
+# parabola-go-semantics-repro-2337z calibration transcript (all runs this session)
+# engines: faithful_go_satcheck.js (v2, addLists-based) / fast_go_satcheck.js (v4, complement-sum incremental)
+# published reference: research/experiments/parabola-zerosum-20261212/output/go_search2.json
+# [1] v4 n=32 k=3 (published 28215)
+{"k":3,"found":false,"exhausted":true,"nodes":"28215","witness_idx":[],"witness_popcount_check":0,"resumed":false,"impl":"fast-go-satcheck-4"}
+# [2] v4 n=32 k=4 (published 377485)
+{"k":4,"found":false,"exhausted":true,"nodes":"377485","witness_idx":[],"witness_popcount_check":0,"resumed":false,"impl":"fast-go-satcheck-4"}
+# [3] v4 n=32 k=5 (published 3908314)
+{"k":5,"found":false,"exhausted":true,"nodes":"3908314","witness_idx":[],"witness_popcount_check":0,"resumed":false,"impl":"fast-go-satcheck-4"}
+# [4] v4 n=32 k=6 (published 30868942)
+{"k":6,"found":false,"exhausted":true,"nodes":"30868942","witness_idx":[],"witness_popcount_check":0,"resumed":false,"impl":"fast-go-satcheck-4"}
+# [5] v4 n=25 k=9 (published 13953590, witness [0,1,5,18,20,34,36,42,50])
+{"k":9,"found":true,"exhausted":true,"nodes":"13953590","witness_idx":[0,1,5,18,20,34,36,42,50],"witness_popcount_check":9,"resumed":false,"impl":"fast-go-satcheck-4"}
+# [6] v4 n=29 k=9 (published 79667371, witness t={-29,-28,-9,0,2,4,8,9,14})
+{"k":9,"found":true,"exhausted":true,"nodes":"79667371","witness_idx":[0,1,20,29,31,33,37,38,43],"witness_popcount_check":9,"resumed":false,"impl":"fast-go-satcheck-4"}
+# [7] v2 faithful n=25 k=9 (published 13953590)
+{"k":9,"found":true,"exhausted":true,"nodes":"13953590","witness_idx":[0,1,5,18,20,34,36,42,50],"witness_popcount_check":9,"resumed":false}
+# [8] v2 faithful n=29 k=9 background run wall ~14min (published 79667371)
+{"k":9,"found":true,"exhausted":true,"nodes":"79667371","witness_idx":[0,1,20,29,31,33,37,38,43],"witness_popcount_check":9,"resumed":false}
