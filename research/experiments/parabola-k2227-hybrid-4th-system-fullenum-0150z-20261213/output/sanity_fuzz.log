@@ -1,0 +1,13 @@
+# sanity_fuzz.log — internal sanity of indep_hybrid_0150z.py (0150z lane)
+# 1) closed-form tri_counts totals == C(k,3), 200 random distributions
+tri total == C(k,3) 200 trials: True
+# 2) budget-1 assertion (ext == C(k,3)-1) for all 7 boards
+(8,31): ext=55 C(k,3)-1=55 budget-1: True
+(11,87): ext=164 C(k,3)-1=164 budget-1: True
+(12,115): ext=219 C(k,3)-1=219 budget-1: True
+(16,287): ext=559 C(k,3)-1=559 budget-1: True
+(19,493): ext=968 C(k,3)-1=968 budget-1: True
+(28,1651): ext=3275 C(k,3)-1=3275 budget-1: True
+(4,3): ext=3 C(k,3)-1=3 budget-1: True
+# 3) fuzz closed-form vs element-expansion tri counts, 300 trials
+fuzz 300 trials mismatches: 0
