@@ -38,27 +38,35 @@ sys.path.insert(0, os.path.join(BASE, "scripts"))
 from s0_minnorm_theorem import candidate, norm_of, all_sets_norm_le
 from model_check import type_A_values, type_BC_values, F_values
 
+
 def T(x):
     return {2 * s * r for s in range(1, x + 1) for r in range(s + 1, x + 1)
             if s + r > x}
 
+
 def window_minus(L, R, holes):
     return tuple(t for t in range(L, R + 1) if t not in set(holes))
 
+
 # ---------------- 新族: GA / GC / GB ----------------
+
 def ga_X(d, k):
     return window_minus(-d - 1, d + 1, [-d + 1, -d + k - 1, d])
+
 
 def gc_X(d, k):
     return window_minus(-d - 2, d + 1, [-d - 1, -d, -d + k - 1, d])
 
+
 def gb_X(d, k):
     return window_minus(-d - 2, d, [-d, -d + 1, -d + k - 4])
+
 
 def family_inc(d, k, X):
     s0 = (d - k) % (2 * d)
     assert len(set(X)) == 2 * d and sum(X) == s0, (d, k)
     return norm_of(X) - norm_of(tuple(candidate(d, s0)))
+
 
 ga_valid = lambda d, k: 3 <= k <= d
 gc_valid = lambda d, k: 2 <= k <= d
@@ -66,6 +74,7 @@ gb_valid = lambda d, k: 6 <= k <= d
 ga_val = lambda d, k: 4 * d + 2 * k
 gc_val = lambda d, k: 4 * d + 2 * k + 4
 gb_val = lambda d, k: 8 * k - 12
+
 
 # ---------------- μ₉ sporadics（明示的集合・正準 k） ----------------
 MU9_SPORADICS = [
@@ -76,6 +85,7 @@ MU9_SPORADICS = [
     (4, 7, (-4, -3, -2, 0, 1, 3, 4, 6), 38),
     (6, 6, window_minus(-7, 7, [-4, -2, 6]), 42),
 ]
+
 
 def mu9_sporadic_vals(d, k):
     s0 = (d - k) % (2 * d)
@@ -93,7 +103,9 @@ def mu9_sporadic_vals(d, k):
             vals.add(inc)
     return vals
 
+
 # ---------------- F_pub ∪ F_W2 ∪ F_W3（μ₈キットと同一構成） ----------------
+
 def f_known_vals(d, m):
     """正準レジッド m で有効な F_pub/F_W2/F_W3 値（exact-sum 検証つき）。"""
     s0 = (d - m) % (2 * d)
@@ -123,8 +135,10 @@ def f_known_vals(d, m):
                 vals.add(claimed)
     return vals
 
+
 # ---------------- F1s: 多項式恒等式（厳密・全称） ----------------
 # 4-タプル (d^3, d^2, d^1, d^0)・Fraction 係数。
+
 def _S(a, b):
     """Σ_{t=1}^{ad+b} t^2 = (2n^3+3n^2+n)/6, n = ad+b。"""
     n3 = (Fraction(2 * a ** 3), Fraction(6 * a * a * b),
@@ -135,16 +149,20 @@ def _S(a, b):
     num = tuple(n3[i] + n2[i] + n1[i] for i in range(4))
     return tuple(c / 6 for c in num)
 
+
 def _sq(a, b):
     """(ad+b)^2 → 4-タプル。"""
     return (Fraction(0), Fraction(a * a), Fraction(2 * a * b),
             Fraction(b * b))
 
+
 def _sub(p, q):
     return tuple(p[i] - q[i] for i in range(4))
 
+
 def _add(p, q):
     return tuple(p[i] + q[i] for i in range(4))
+
 
 def f1s_symbolic():
     errs = []
@@ -181,7 +199,9 @@ def f1s_symbolic():
                 errs.append(f"GB k={k}: {inc} != {want}")
     return errs
 
+
 # ---------------- F2: モデル値の集合 ----------------
+
 def model_pool(d, k, m, g9):
     if m <= 4 or (d, k) == (5, 5):
         ehat = type_A_values(d, k, g9) | type_BC_values(d, k, g9)
@@ -196,6 +216,7 @@ def model_pool(d, k, m, g9):
         pool.add(gb_val(d, m))
     pool |= mu9_sporadic_vals(d, k)
     return pool
+
 
 def main():
     log = []
@@ -361,9 +382,9 @@ def main():
             continue
         cond = ((T(2 * d - m) & set(range(1, t8))) <= T(m)
                 and (4 * d + 2 >= t8 or 4 * d + 2 in T(m)))
-        famvals = ([ga_val(d, m)] if ga_valid(d, m) else []) + \\
-                  ([gc_val(d, m)] if gc_valid(d, m) else []) + \\
-                  ([gb_val(d, m)] if gb_valid(d, m) else []) + \\
+        famvals = ([ga_val(d, m)] if ga_valid(d, m) else []) + \
+                  ([gc_val(d, m)] if gc_valid(d, m) else []) + \
+                  ([gb_val(d, m)] if gb_valid(d, m) else []) + \
                   ([40] if m == 6 else [])
         fam_ok = all(v >= t8 or v in T(m) for v in famvals)
         if cond and fam_ok:
@@ -457,6 +478,7 @@ def main():
 
     _logf.close()
     print("\n".join(log))
+
 
 if __name__ == "__main__":
     main()
