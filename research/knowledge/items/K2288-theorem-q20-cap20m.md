@@ -28,6 +28,9 @@ relations:
   - type: related
     target: K2286
     note: "V族=Ω族の m=100 残余4値（R/S/T/U = 18m−4/20m−12/20m−8/20m−4）は μ₁₁₀/μ₁₅₅/μ₁₅₇/μ₁₅₉ として S20 に包含"
+  - type: related
+    target: K2290
+    note: "§3e 全クラスcensusの箱の完全性（列挙の取りこぼしなし）を4補題（和保存関係・incのm²消滅・c≤20箱境界・妥当性のm非依存）で全称証明"
 artifacts:
   - path: research/experiments/parabola-ddim-moment-curve-s0-theorem-q20-2035z-20261213
     role: experiment-kit
@@ -235,6 +238,10 @@ beyond-J/N 状態は存在するか）を閉鎖:
   アドエンダム4（S20 ⊆ 証人空間）と合わせて
   **S20 = {inc形式 ≤ 20m の有効3列証人の全体}**——安定集合
   はK2287 Ω代数の小パラメータ証人空間そのもの。
+- **箱の完全性は K2290（proved・全称4補題）で証明済み**
+  （和保存関係・inc の m² 消滅・c≤20 箱境界・妥当性の m ≥ 26
+  非依存）。残る computed 成分は §3c ラベリング（パターンごとの
+  全割当列挙+5点アフィン照合）と有限列挙照合そのもの。
 - 3回実行 byte-identical・JSON 同一 sha256。
 
 ## 4. 値系帰結（m ≥ 111 で proved）
