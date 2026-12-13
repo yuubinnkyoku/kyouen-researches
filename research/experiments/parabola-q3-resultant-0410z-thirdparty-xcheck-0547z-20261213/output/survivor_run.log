@@ -1,0 +1,6 @@
+# q3_sieve_xcheck: k=115965452 n_b=129958478442598773954675 (budget-1)
+# board residue counts mod 3: [86638985628399182636451, 86638985628399182636450, 86638985628399182636450]
+# moment S-candidates (scan |S|<=57982726, parity Q==S mod 2): [(-10614118, 217618272811422009401577228183261292196169365559805574), (10614118, 217618272811422009401577228183261292196169365559805574)]
+  -- S=-10614118 Q%3=2 su=1: R_B deg=9 integer roots=EMPTY(mod 101) (walk ('EMPTY', 101)) feasible distributions: 0
+  -- S=+10614118 Q%3=2 su=2: R_B deg=9 integer roots=EMPTY(mod 101) (walk ('EMPTY', 101)) feasible distributions: 0
+RESULT: k=115965452 n=129958478442598773954675: KILLED at q=3 (moment-constrained exact accounting; independent sieve xcheck) [0 feasible]
