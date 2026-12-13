@@ -34,3 +34,13 @@
 2. 侵入マップの一般 k への拡張（T(k) 側 slice 分析）。
 3. F(p,q)（p,q ≥ 2）のチェーン構成（open）。
 4. μ₉₊ の階段構造（K2276 残課題）への F 側データの接続: 補題S(iii) のブロック順序と F(u) の位置法則の統一。
+
+## アドエンダム（同日・定理W′: 課題3を解決）
+
+- **定理W′**: F(p,q) 全般（p ≠ q ≥ 1）の構成的チェーンを発見し、「次回の課題3」を解決。
+  - 左分支（q ≥ 2, k ≥ p+q+3）: phase1 q ステップ (A−i+1, H−i) inc=2k、phase2 p+1 ステップ (A+2−j, H−q−j) inc=2k−2q−2、合計 2k(p+q+1)−2(p+1)(q+1)。q=1 は定理Wの F(u) チェーン。
+  - 右分支（j = 2d−k ≥ p+q+3）: (H+1,B),(H+2,B−1),(H+3,B+1),(H+4,B) + (H+i, B+i−3)（i=5..p+q+1）、合計 2j(p+q+1)−4(p+q)。
+  - 機械検証 fpq_chain_check.py: box 1≤p<q≤6 全有効レジッド両分支 14485 チェーン ALL PASS。
+  - 発見経路: F(2,3) の手構成 6 ステップチェーン（528 レジッド box PASS）→ path-BFS で F(3,4)/F(2,5)/(3,5)/(2,4)/(1,3) と右分支パターンを抽出 → 一般形の box 検証。F(2,3) は増分列 [2k,2k,2k−6,2k−6,2k−4,2k−8] と [2k×3, (2k−8)×3] の2独立チェーンを持つ。
+- キットへ scripts 3（fpq_chain_check.py・fpq_chain_probe.py・fpq_right_probe.py）+ output 2（fpq_chain_output.txt・fpq_probe_output.txt）を追加、README と MANIFEST-sha256 を更新、K2277 を amend（定理W′・エピステミック状態・artifacts）。
+- F(p,q) の左右増分閉形式は (p−1)(q−1)=0 のときのみ一致（窓反射は witness を写すがノルム不変でない）。
