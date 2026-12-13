@@ -40,6 +40,9 @@ artifacts:
 - path: research/experiments/parabola-eq23-complete-0300z-20261213/scripts/reduce_check.mjs
   role: verifier
   note: "還元全単射（c ≤ 600 双方向）・Lucas 恒等式（q_d=3U_d+2U_{d+1}・t_d=−(3U_d+4U_{d−1})）・ヒットからの x 復元の直接検証"
+- path: research/experiments/parabola-eq23-complete-0300z-thirdparty-xcheck-0434z-20261213/README.md
+  role: verifier
+  note: "第4系統第三者検証（0434z・出版テキストのみから独立実装・キットコード不使用）: 全37 check PASS（XCHECK-0434Z-EQ23）。偽アラーム2件（naive純周期性・検証側ノルム形式バグ）の解消経緯も開示。preperiod構成（det=2でd=0からの純周期は偽・state(K)基準が正しい）を独立確認"
 scope: "指数ディオファントス方程式 x²+7 = 23·2^c（c ≥ 0・x 整数）の完全解（全称・証明）。帰結として放物線零和盤の budget-0 盤（k ≡ 1 mod 4）の survivor 候補 D = 2^a·23 が全 k で不存在となり、K2223 の budget-0 kill の量化範囲から k ≲ 2^200 の上限が撤廃される"
 evidence: "紙証明: (1) x 偶 ⟹ c=0 ⟹ x=±4（mod 4）。(2) c ≥ 3 ⟹ x 奇 ⟹ y=(x+√−7)/2 ∈ O_K=Z[ω]（ω-係数 1・N(y)=23·2^{c−2}）。UFD（h(−7)=1）と付値追跡（π₇ 不在・v_ρ+v_ρ̄=1・v_ω+v_ω̄=c−2）で y=±ω^{a'}ω̄^{b'}ρ^{ε}ρ̄^{1−ε}、パリティ補題（m=min(a',b')≥1 なら ω-係数が偶数になり矛盾）で m=0 ⟹ 2の部分は純冪。共役対称性（x↔−x・ρ↔ρ̄・ω↔ω̄）で F1: q_d=±1（ρω^d=p_d+q_dω・x=±(2p_d+q_d)）か F2: t_d=±1（ρω̄^d・x=±(2s_d+t_d)）に帰着（d=c−2）。(3) 機械（有限完全・2実装）: mod 2^K（K=26・28）で q_d≡±1 ⟹ d∈{2}∪{δ mod 2^{K−2}}（δ=530211 奇）・t_d≡±1 ⟹ d∈{3}∪{η mod 2^{K−2}}（η=12664569≡1 mod 4）。mod 11（周期10・pass {2,8} 全て偶数）で q_d=±1 ⟹ d 偶 → δ類（奇）矛盾 → d=2 → x=±19・c=4。mod 29（周期28・pass {3}≡3 mod 4）で t_d=±1 ⟹ d≡3 mod 4 → η類（1 mod 4）矛盾 → d=3 → x=±27・c=5。c=1,2 は直接非解。機械部分の全称還元は前方決定性で厳密"
 solution:
@@ -51,7 +54,7 @@ solution:
   conditions: 標準の整数解定義。UFD 還元は古典的 h(−7)=1（Heegner 数 7）に依存
   verification: [mathematical-proof, machine-check]
   certificate: §2 UFD還元+パリティ補題（紙）・§3 2^K 構造+奇素数kill（有限完全走査・前方決定性）・3実装（JS前方走査・JS行列累乗・Python 行列累乗）交叉・K=26/28 二重確認（δ₂₈=530211・η₂₈=62996217≡η₂₆ mod 2^24）
-  independent_check: "Python indep_certificate.py（行列累乗・記号 Z[ω]・native int）が JS certificate.mjs と全数値一致。q_d/t_d の exact scan（d≤20000）でも |値|=1 は d=2/3 のみ。0200z survivor_scan（k≤10⁸・0件）・eq23_scan（c≤400）と整合"
+  independent_check: "Python indep_certificate.py（行列累乗・記号 Z[ω]・native int）が JS certificate.mjs と全数値一致。q_d/t_d の exact scan（d≤20000）でも |値|=1 は d=2/3 のみ。0200z survivor_scan（k≤10⁸・0件）・eq23_scan（c≤400）と整合。第4系統（0434z xcheck_eq23.py・出版キットコード不使用の独立再実装: 行列累乗+2^24+26直接走査+Z[ω]ペア演算）全37 check PASS（XCHECK-0434Z-EQ23）: preperiod [0,K)={2}/{3}・state(K)=state(K+2^{K−2})（K=26/28両族）・cycle窓ヒット1個（δ=530211/η=12664569・η₂₈=62996217≡η₂₆ mod 2^24）・mod 11 pass {2,8}全偶数(周期10)・mod 29 pass {3}≡3 mod 4(周期28)・パリティ補題中核（ω^aω̄^bρ^ερ̄^{1−ε}のω係数偶数・ノルム2^{a+b}·23）・c≤200総当たり6解・exact d≤2000・state(28)=[6469,268360583]アンカー一致。naive純周期性（d=0から）はdet=2で偽・出版のpreperiod構成を第4系統からも確認"
   note: "K2223 budget-0 kill の k 上限（≲2^200）が撤廃され全 k ≥ 9（k ≡ 1 mod 4）で無条件に。k=5 n=7 は K2223 の完全列挙で既に処理済み。2進構造（preperiod=k・周期 2^{k−2}）の一般則は有限kの観察として記録（証明は任意固定 K で完結するため非依存）"
 ---
 
@@ -100,6 +103,11 @@ k ≡ 1 (mod 4)、k ≥ 9 について上限なしで無条件**。
 - §3 の mod 2^K / 奇素数走査は有限完全機械走査（前方決定性により全称 d
   への還元は厳密）。2実装（JS前方走査+正規化・Python 行列累乗+native int）
   交叉・K=26/28 二重確認・δ の K 非依存性（2進一貫性）確認済み。
+- 第4系統（0434z xcheck_eq23.py・行列累乗+直接走査+Z[ω]ペア演算・出版キット
+  コード不使用）: 全37 check PASS（XCHECK-0434Z-EQ23）。state(28)=[6469,
+  268360583] アンカー一致。naive な「d=0からの純周期 2^{K−2}」は det=2 ゆえ
+  偽であり、preperiod [0,K) + state(K) 基準の周期性が正しい構成であることを
+  独立実装からも確認（初回パスの偽アラーム2件は検証側の誤りと特定・開示）。
 - twoadic.mjs の一般則（σ = k・周期 2^{k−2}）は k ≤ 22 の観察として記録。
   証明は任意の固定 K で閉じるため非依存。
 - 開示: certificate.mjs v1 の JS `%` 負符号表現バグ（偽 FAIL 3件・
