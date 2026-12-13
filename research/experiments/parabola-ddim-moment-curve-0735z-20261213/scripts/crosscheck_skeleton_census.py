@@ -14,7 +14,6 @@ import sys
 import time
 
 import fixednorm_census as fc
-import fixednorm_skeleton as fs
 
 
 def theoremB_ok(n, s, d=3):
@@ -26,6 +25,7 @@ def theoremB_ok(n, s, d=3):
 
 def main():
     skeleton_file = sys.argv[1] if len(sys.argv) > 1 else 'skeleton_results.json'
+    d = int(sys.argv[2]) if len(sys.argv) > 2 else 3
     with open(skeleton_file) as f:
         games = json.load(f)
     lines = []
@@ -34,27 +34,26 @@ def main():
     for g in games:
         s0, c, dinf, n0 = g['s0'], g['c'], g['D_infty'], g['n0']
         if dinf == 0:
-            # rigid: 禁止集合なし => s(n)=2n+1 は自明 (census 不要)
-            lines.append(f"G3({s0},{c}): D_inf=0 rigid, s(n)=2n+1 (trivial, skipped)")
+            lines.append(f"G{d}({s0},{c}): D_inf=0 rigid, s(n)=2n+1 (trivial, skipped)")
             continue
         for n in (n0, n0 + 1):
             t0 = time.time()
-            s, wm, _ = fc.census_s(n, 3, s0, c)
+            s, wm, _ = fc.census_s(n, d, s0, c)
             dt = time.time() - t0
             pred = 2 * n + 1 - dinf
             ok = (s == pred)
-            b_ok = theoremB_ok(n, s)
+            b_ok = theoremB_ok(n, s, d)
             fails += 0 if (ok and b_ok) else 1
             nchecked += 1
             lines.append(
-                f"G3({s0},{c}) n={n}: census s={s} skeleton-predict={pred} "
+                f"G{d}({s0},{c}) n={n}: census s={s} skeleton-predict={pred} "
                 f"theoremB={'OK' if b_ok else 'VIOLATION'} ({dt:.1f}s) "
                 f"{'OK' if ok and b_ok else 'MISMATCH'}")
     print('\n'.join(lines))
-    print(f"# crosscheck: games={len(games)} census_points={nchecked} "
+    print(f"# crosscheck d={d}: games={len(games)} census_points={nchecked} "
           f"fails={fails} " + ("ALL PASS" if fails == 0 else "FAIL"))
-    with open('crosscheck_results.json', 'w') as f:
-        json.dump({'lines': lines, 'fails': fails, 'census_points': nchecked}, f, indent=1)
+    with open(f'crosscheck_d{d}_results.json', 'w') as f:
+        json.dump({'lines': lines, 'fails': fails, 'census_points': nchecked, 'd': d}, f, indent=1)
 
 
 if __name__ == '__main__':
