@@ -1,0 +1,28 @@
+C1 PASS: t0 safe, covers 33, missing -34 at 34
+C2 PASS: unsafe set correctly rejected
+C3 PASS: random safe set [-31, -25, -16, -12, -6, -3, -2, 9, 12, 27] not saturated at 34
+V PASS: [-23, -14, -11, -6, -4, 0, 1, 6, 30, 32] maxSat=34
+V PASS: [-22, -12, -8, -4, -1, 0, 1, 6, 18, 32] maxSat=34
+V PASS: [-18, -12, -11, -8, -4, -1, 0, 1, 6, 32] maxSat=34
+V PASS: [-20, -12, -8, -4, -1, 0, 1, 6, 30, 34] maxSat=34
+V PASS: [-20, -17, -14, -6, -4, 0, 1, 6, 29, 32] maxSat=36
+V PASS: [-30, -17, -8, -6, -4, -1, 0, 1, 19, 32] maxSat=34
+V PASS: [-25, -17, -8, -6, -4, 0, 1, 6, 26, 34] maxSat=36
+V PASS: [-27, -17, -12, -8, -4, 1, 4, 6, 26, 32] maxSat=34
+V PASS: [-20, -17, -12, -8, -6, 0, 1, 8, 30, 33] maxSat=35
+V PASS: [-17, -12, -8, -7, -6, -4, 0, 3, 6, 34] maxSat=34
+V PASS: [-23, -20, -11, -4, 0, 1, 6, 7, 29, 32] maxSat=38
+V PASS: [-20, -17, -16, -6, -2, -1, 0, 6, 29, 32] maxSat=38
+V PASS: [-20, -17, -8, -6, -4, 0, 1, 6, 33, 35] maxSat=37
+V PASS: [-22, -17, -8, -6, -4, 0, 1, 6, 35, 37] maxSat=39
+CLAIM n=34: s(34) <= 10 (best witness maxSat=39)
+CLAIM n=35: s(35) <= 10 (best witness maxSat=39)
+CLAIM n=36: s(36) <= 10 (best witness maxSat=39)
+CLAIM n=37: s(37) <= 10 (best witness maxSat=39)
+CLAIM n=38: s(38) <= 10 (best witness maxSat=39)
+CLAIM n=39: s(39) <= 10 (best witness maxSat=39)
+pigeonhole n=34: m=69, k=8 possible=False, k=9 possible=True
+pigeonhole n=39: m=79, k=8 possible=False, k=9 possible=True
+pigeonhole n=46: m=93, k=8 possible=False, k=9 possible=True
+pigeonhole n=47: m=95, k=8 possible=False, k=9 possible=False
+ALL CHECKS PASS
