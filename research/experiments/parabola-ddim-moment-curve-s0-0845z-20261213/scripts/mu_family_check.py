@@ -30,11 +30,15 @@ K2251/K2257/K2258/K2259/K2262 の値と完全整合。
 検証:
   F1: 補題J 構成の妥当性（2d 相異・和=s₀）と増分 2jm（d=2..50・全 m・全 j）。
   F2: 補題H（増分 2(a+1)(m−a)）。F3: 補題I（増分 2(b+2)(m−b)）。
-  F4: 予測: 一般分支 4≤m≤d−1・region III（3m≤2d−1）で
-      μ₂..μ₇ = 完全候補集合 {J,H,I,4d−2m,4d+2,sporadic(m)} の最小6個が
-      層別厳密値と全レジッド一致することを検証（d=2..50・1350 レジッド）。
+  補題R（右拡張族）: window [−d, d+1] からホール {2−u, d−1}（u=d−m）を
+    除去。増分 8d−4m−4（=4d+4u−4）・有効 u≥1（m≤d−1）。u=1 は K2259 の
+    右拡張系（4d）と同一構成。
+  F4: 予測: 一般分支 4≤m≤d−1 全域（region III + 遷移帯 + 右端 m=d−u）で
+      μ₂..μ₇ = 完全候補集合 {J,H,I,4d−2m,4d+2,R,sporadic(m)} の最小6個が
+      層別厳密値と全レジッド一致することを検証（d=2..50・2162 レジッド）。
   F5: m=6 固有族の妥当性と増分 40（d=7..50）。
   F5b: m=4 固有族の妥当性と増分 4d+8（d=4..50）。
+  F7: 補題R の妥当性と増分 8d−4m−4（全 4≤m≤d−1）。
   F6: スペクトル窓全列挙（独立）で μ₆/μ₇ が層別値と一致（d=2..5・margin 250）。
 
 使用法: python3 mu_family_check.py [dmax]  （既定 50・約3分）
@@ -82,6 +86,14 @@ def fam_m4(d):
     return tuple(sorted(t for t in win if t not in holes))
 
 
+def fam_R(d, m):
+    """補題R（右拡張族）: window [-d, d+1] holes {2-u, d-1}（u=d-m）。inc 8d-4m-4."""
+    u = d - m
+    win = list(range(-d, d + 2))
+    holes = {2 - u, d - 1}
+    return tuple(sorted(t for t in win if t not in holes))
+
+
 def fam_4d2(d, m):
     """4d+2 族: window [-d-1, d+1] holes {-d, m-d, d}."""
     win = list(range(-d - 1, d + 2))
@@ -113,6 +125,7 @@ def candidates(d, m):
         C.add(2 * (b + 2) * (m - b)); b += 1
     C.add(4 * d - 2 * m)
     C.add(4 * d + 2)
+    C.add(8 * d - 4 * m - 4)   # 補題R（右拡張族・u=d-m≥1）
     if m == 4:
         C.add(4 * d + 8)   # m=4 固有族（和制約が m=4 を強制）
     if m == 6:
@@ -125,7 +138,7 @@ def main():
     errs = []
 
     # F1-F3, F5: family constructions
-    nJ = nH = nI = n6 = n4d2 = n4 = 0
+    nJ = nH = nI = n6 = n4d2 = n4 = nR = 0
     for d in range(2, dmax + 1):
         for m in range(1, d + 1):
             k = m
@@ -152,7 +165,10 @@ def main():
             if m == 4 and d >= 4:
                 check_construction(d, 4, fam_m4(d), (d - 4) % (2 * d), W1, mu1, 4 * d + 8, "F5b", errs)
                 n4 += 1
-    for tag, n in [("F1(J)", nJ), ("F2(H)", nH), ("F3(I)", nI), ("F4p(4d+2)", n4d2), ("F5(m=6)", n6), ("F5b(m=4)", n4)]:
+            if 4 <= m <= d - 1:
+                check_construction(d, m, fam_R(d, m), s0, W1, mu1, 8 * d - 4 * m - 4, "F7", errs)
+                nR += 1
+    for tag, n in [("F1(J)", nJ), ("F2(H)", nH), ("F3(I)", nI), ("F4p(4d+2)", n4d2), ("F5(m=6)", n6), ("F5b(m=4)", n4), ("F7(R)", nR)]:
         print(f"[{tag}] constructions checked: {n} {'ALL PASS' if not any(e.startswith(tag.split('(')[0]) and tag.split('(')[0] in e for e in errs) else 'FAIL'}")
 
     # F4: prediction on region III general branch
@@ -162,7 +178,7 @@ def main():
             if k in (0, 2 * d) or k == d:
                 continue
             m = min(k, 2 * d - k)
-            if m < 4 or m > d - 1 or 3 * m > 2 * d - 1:
+            if m < 4 or m > d - 1:
                 continue
             s0 = (d - k) % (2 * d)
             W, Ps = layers(d, s0, depth=6)
@@ -173,9 +189,9 @@ def main():
             else:
                 nOther += 1
                 errs.append(f"F4 d={d} k={k} m={m}: actual={mus} pred={pred}")
-    print(f"[F4] region-III general-branch prediction d=2..{dmax} (complete candidate set"
-          f" incl. sporadic m=4/m=6 families): exact={nOK} other={nOther} "
-          f"{'ALL PASS' if nOther == 0 else 'FAIL'}")
+    print(f"[F4] WHOLE-general-branch prediction d=2..{dmax} (complete candidate set"
+          f" incl. Lemma R and sporadic m=4/m=6 families, region III + transition band): "
+          f"exact={nOK} other={nOther} {'ALL PASS' if nOther == 0 else 'FAIL'}")
 
     # F6: spectrum cross-check mu6/mu7 (independent), d=2..5
     n6c = 0
