@@ -28,6 +28,21 @@ after the SHA-engine hardening sessions.
    preceded by a fresh latest-main check (hourly parallel sessions);
    on conflict the session records and defers instead of forcing.
 
+4. Fetch-back verification of the pushed kit caught that the first
+   published MANIFEST-sha256 pinned the two >64 KB output files
+   (audit-rows-cohortc.jsonl, manifest-paths-all.txt) with hashes
+   computed over tool-truncated local reads (the sandbox read tool
+   caps single reads near 64 KB; the pin computation did not
+   reassemble). The pushed file contents themselves were byte-correct
+   (payload assembled by jq directly from disk; remote lengths
+   96215/106967 match exactly). Corrected pins were derived by two
+   independent routes — hashing the fetched-back remote text, and
+   hashing a line-chunked local reassembly — which agree:
+   audit-rows 41fc2786..., manifest-paths 6928b033...; a follow-up
+   commit republishes the corrected MANIFEST-sha256 and this log.
+   This is the same wrong-at-publish pin class as FINDING C1,
+   self-caught by the audit line's own fetch-back discipline.
+
 ## FINDING C1 (complete, restated for the record)
 
 `n11-1016-closeout-kit-1850z-20261209` has 3 wrong-at-publish sha256
