@@ -484,7 +484,7 @@
    }
   },
   "n32": {
-   "erratum": "2026-12-12 2236z: uint64 mask bug at m=65 (idx64 bit lost) invalidated k<=9 exhaustions in satsearch.go; s(32)=9 per erratum kit parabola-zerosum-go-mask-erratum-2236z-20261212 (9-point witness verified)",
+   "erratum": "2026-12-12 2236z: uint64 mask bug invalidated original exhaustions; s(32)=9 reconfirmed with fixed 128-bit solver (solver2): k<=8 exhausted-none (k=8: 1,385,909,384 nodes), k=9 witness found (1,022,676,845 nodes, verified)",
    "forbidden": 7116,
    "n": 32,
    "points": 65,
@@ -494,54 +494,48 @@
     "3": {
      "exhausted": true,
      "found": false,
-     "nodes": null,
-     "note": "exhaustion per erratum kit sound engine; Go nodes in earlier record were mask-bug artifacts and are discarded"
+     "nodes": 28556
     },
     "4": {
      "exhausted": true,
      "found": false,
-     "nodes": null,
-     "note": "exhaustion per erratum kit sound engine; Go nodes in earlier record were mask-bug artifacts and are discarded"
+     "nodes": 395711
     },
     "5": {
      "exhausted": true,
      "found": false,
-     "nodes": null,
-     "note": "exhaustion per erratum kit sound engine; Go nodes in earlier record were mask-bug artifacts and are discarded"
+     "nodes": 4400693
     },
     "6": {
      "exhausted": true,
      "found": false,
-     "nodes": null,
-     "note": "exhaustion per erratum kit sound engine; Go nodes in earlier record were mask-bug artifacts and are discarded"
+     "nodes": 39134824
     },
     "7": {
      "exhausted": true,
      "found": false,
-     "nodes": null,
-     "note": "exhaustion per erratum kit sound engine; Go nodes in earlier record were mask-bug artifacts and are discarded"
+     "nodes": 269372589
     },
     "8": {
      "exhausted": true,
      "found": false,
-     "nodes": null,
-     "note": "exhaustion per erratum kit sound engine; Go nodes in earlier record were mask-bug artifacts and are discarded"
+     "nodes": 1385909384
     },
     "9": {
-     "exhausted": false,
+     "exhausted": true,
      "found": true,
-     "nodes": null,
-     "source": "erratum kit (third-system verified)",
+     "nodes": 1022676845,
+     "source": "solver2 (128-bit masks), verified both predicates",
      "witness_t": [
-      -20,
-      -10,
-      -7,
-      -4,
-      -3,
+      -32,
+      -19,
       -1,
       1,
-      19,
-      32
+      3,
+      4,
+      7,
+      10,
+      20
      ]
     }
    }
