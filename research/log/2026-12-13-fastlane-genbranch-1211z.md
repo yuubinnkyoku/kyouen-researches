@@ -55,3 +55,17 @@ K2270の非単調性を一般化し、安定集合 S(m) = {d ≥ m+1 : 6最小�
 - **m=5..12（有限帯の機械完全列挙+候補基準）**: T(m) = {10}; {}; {11}; {}; {15}; {14,15,17}; {19}; {18,21}。候補基準（P候補 + 型A条件 4d+2 > c6[5] or ∈ C(m)）で完全説明（T4 violations=0）。m=4 は T(4)={7}。
 - 検証 transition_check.py: T1（m=13..30 ALL MATCH）・T2/T3（補題 violations=0）・T4（violations=0）、ALL PASS。
 - 出版: K2271 + キットへ scripts/transition_check.py・output/transition_check.log・README定理T節を追記。
+
+---
+
+## 第3成果（12:50Z追記）: 系P per-value 安定化閾値 D_i(m)（K2272）
+
+K2270の全6値一斉安定化を値ごとに分解し、各 μ_i (i=2..7) の eventual 閾値 D_i(m) を決定:
+
+- **m ≥ 13（全称・紙証明・すべてsharp）**: D₂=m+1（自明・μ₂=2m 統一則の系）・D₃=⌈(3m−2)/2⌉・D₄=(3m−2)/2（m偶数）/(3m+1)/2（m奇数）・D₅=2m−3（K2271の孤立安定点と一致）・D₆=2m−1・D₇=2m（=D(m)、K2270定理S）。
+- 鍵: 侵入値の分類。6m 未満のプール値は C(m) の6値+侵入者のみで、侵入者は (a) 型B q=1 の 4d−2m、(b) 型B q∈[2,Q−1] の ≥4(Q−1)、(c) corner t≥2 の ≥4Q、(d) 型A 4d+2。C(m)∩(2m,4m−4)=∅、C(m)∩(4m−4,4m)=∅（j=2 は m′≥m−1、j=3 は m′≥m−2、j≥4 は ≥8m−24>4m）。sharpness は厳密方程式 jm′=2m−4（(2,m−2) は j+m′=m で無効）・jm′=2m−3（解不存在）・jm′=2m−1（解不存在）・jm′=3m−8（判別式 m²−10m+33）・jm′=3m−4 で各 d=D_i−1 での侵入を紙で確認。
+- **K2262の経験的 μ₆ 閾値を定理化（K2262の明示的昇格課題をクローズ）**: K2262が観測した m=5: 30@d≥10・m=6: 36@d≥12・m=7: 36@d≥13・m=8: 40@d≥11・m=9: 48@d≥17・m≥10: 6m−6@d≥2m−1 が機械抽出 D₆(m) と m=5..20 全域で完全一致（P2 ALL MATCH）。m≥13 は紙公式 D₆=2m−1 により定理となる。
+- **m=5..12（有限帯・機械完全列挙）**: D_i 表を決定。m=8 は全閾値が D(8)=11 に一致（同時安定化）。m=4 は d-依存形 5,5,5,8,9,9。
+- 検証 pervalue_check.py: P1（m=13..20 機械D_i==紙公式 ALL MATCH）・P2（K2262経験則 ALL MATCH）・P3（sharp性 violations=0）、ALL PASS。
+- 出版: K2272 + キットへ scripts/pervalue_check.py・output/pervalue_check.log・README系P節・MANIFEST 更新。
+

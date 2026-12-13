@@ -1,0 +1,24 @@
+P1: per-value thresholds D_i(m), machine vs paper formula (m>=13)
+m	D2	D3	D4	D5	D6	D7	paper-match
+4	5	5	5	8	9	9	-
+5	6	7	8	9	10	13	-
+6	7	8	8	11	12	12	-
+7	8	10	11	11	13	14	-
+8	9	11	11	11	11	11	-
+9	10	13	14	15	17	18	-
+10	11	14	14	17	19	19	-
+11	12	16	17	19	21	22	-
+12	13	17	17	21	23	24	-
+13	14	19	20	23	25	26	OK
+14	15	20	20	25	27	28	OK
+15	16	22	23	27	29	30	OK
+16	17	23	23	29	31	32	OK
+17	18	25	26	31	33	34	OK
+18	19	26	26	33	35	36	OK
+19	20	28	29	35	37	38	OK
+20	21	29	29	37	39	40	OK
+[P1] m=13..20 machine D_i == paper formulas: ALL MATCH
+[P2] K2262 empirical mu6 thresholds (m=5..9 individual, m>=10: d>=2m-1): ALL MATCH
+[P3] sharpness (unstable at D_i - 1), m=5..20: violations=0
+
+pervalue_check: ALL PASS
