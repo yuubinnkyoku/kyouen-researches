@@ -103,6 +103,11 @@ transcript in the gather (r695-thirdx.log, r695.thirdx.100000000.A/B).
   (from `scripts/consolidate_lane16513.py`), pincheck transcript.
 - `scripts/pincheck_lane16513.py`: the two pin obligations (205th
   SHV r668/r703; 131st premeasure third pins, 54/54 lines).
+- `scripts/gather_fidelity.py` + `output/gather-fidelity.txt`:
+  machine verification that the gather is a byte-exact snapshot of
+  the lane output dir (794 sections, parse-exact walk, 0 mismatches,
+  per the 20418 gather-corruption lesson: gathers are always
+  machine-verified).
 - MANIFEST-sha256 over all kit files.
 
 ## 6. Epistemic state
