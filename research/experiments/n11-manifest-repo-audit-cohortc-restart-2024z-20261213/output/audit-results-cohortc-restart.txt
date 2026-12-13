@@ -1,0 +1,25 @@
+# cohort C v2 manifest-repo audit rows (regenerated after environment reset)
+# generated: 2026-12-13T20:24:33Z
+### 0 research/experiments/n11-11426-crossread-instrument-postrestart-revalidation-0455z-20261210/MANIFEST-sha256.txt status=OK manifest_sha256=e4246c38859506b456c1d55711400643a68cb2a73326e282aef716f7f9e457b1 rows=6 counts={"OK":6}
+  OK output/verifier-run1.txt pin=8ac79588764ce7d78bbefc414adfbcbf66bba91123a5c6669d57bebf4cbee9f0
+  OK output/verifier-run2.txt pin=8ac79588764ce7d78bbefc414adfbcbf66bba91123a5c6669d57bebf4cbee9f0
+  OK README.md pin=a3560f54e999b2c397340ca74d8bb64ce97f61825fb23bc1df6c60778f7ff6be
+  OK session-log.md pin=687c203e651291b682d89c48ffef669cf4dd4f5a99f05b3eb80ff8fdaebaa3e9
+  OK verify/determinism-check.txt pin=281566009cebeb652d65c78f7a8912ab0ffbb73145fe490993d78f9a20e4642f
+  OK verify/instrument-pins.txt pin=8adfae762d38a1656a51e2e248ab8e5b0fc9a46af56b210e3744758982b2c95b
+### 1 research/experiments/n11-11426-reclaim-claim-0500z-20261210/MANIFEST-sha256.txt status=OK manifest_sha256=ddf38d6cc1d4083900c1bacd2a7fe87958bbf28823ca706154d1d89e276e484b rows=1 counts={"OK":1}
+  OK README.md pin=a0fa0e8dab1633d124a94fbe6261a394f0d5a4b3817dbccd857da0c9cf50336e
+### 2 research/experiments/n11-11426-reclaim-claim-2310z-20261211/MANIFEST-sha256.txt status=OK manifest_sha256=a0683fb7d4f977156cce0bb2c61207074e2e50a854e931aade4b7bc5472c128f rows=1 counts={"OK":1}
+  OK README.md pin=db4ed052ff49dad318d5b70a31e9fc7f8dffb5f727ef15f633e4f5977dc62da6
+### 3 research/experiments/n11-14161-closeout-kit-reparse-0650z-20261209/MANIFEST-sha256.txt status=OK manifest_sha256=977d1425e2efabc2c7346ff8390af8cd3a966f07189ad3b66907d7a027c77fff rows=11 counts={"MISSING":7,"OK":4}
+  MISSING api-kit-hashes-manifest.txt pin=8448e8875f048eebd0ed8edc3c6d4cbaa02f94d79a724a9e8588e7d28bf818b1
+  MISSING api-kit-preverify-output.txt pin=1693c67874eb3d034bf3592c034581a9e6bfbf0bc15196beb60c79d6f28e5bd2
+  MISSING api-kit-snapshot.txt pin=ea4243ff13faa6fa786051117dc26ce81c29a2b68a62981edd7e361c9297c901
+  MISSING api-preverify_14161.py pin=11019cfab1735b8d556d9ed740cada37087d81f29916d16650e712a5fd666f24
+  MISSING api-README-b1535833.md pin=60560c660e92501e28d0300168fbf8ae71bd7bdea6faf6bce2862158034130d2
+  MISSING api-README.md pin=606093e1bd35419d2f93b5340159b25944ae7f551d6c2fbbf05b63df313ffaf0
+  MISSING kit-pins.txt pin=08b64c59879480bd023aca113c0383bddb4c21bf3bdcbfbd3013f04f9f032f09
+  OK output/reparse-output-run2.txt pin=e49291d87109765b730483edaafb82ba1f13d19db9a2f314ddf96fc074d1a189
+  OK output/reparse-output.txt pin=e49291d87109765b730483edaafb82ba1f13d19db9a2f314ddf96fc074d1a189
+  OK README.md pin=c6687228d538f7f849e7d443595f44b0619fad222c92e99d72d976c9db22ef58
+  OK reparse_14161_closeout.py pin=992d1b70a8dcc0b7336978c108b8c7b630f2a03f9d0856a5ecb5ab804ac83304
