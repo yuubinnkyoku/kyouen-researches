@@ -1,0 +1,8 @@
+[V0] T(x) closed-form == parametric (x=1..100): ALL PASS
+[V1] typeBC == T(k)∪T(2d-k) (d=2..50, 2499 interior regs): ALL PASS
+[V2] typeA ∩ [1,8d) == {4d+2} (d=2..50, 2499 regs): ALL PASS; 8d∈A always: False
+[V3] 6smallest(T(m)∪T(2d-m)∪{4d+2}) == mu2..mu7 (5<=m<=d, d=2..70, 4356 regs): ALL PASS
+[V3x] m=1..4: 6smallest(T(m)∪T(2d-m)∪A∪F_values) == mu2..mu7 (543 regs): ALL PASS
+[V4] brute Ê ∩ [1,8d) == triangle∪{4d+2} ∩ [1,8d) (d=2..8, 63 regs): ALL PASS
+[V5] published corollaries T-m1/m2/m3/kd reproduced from decomposition (d=10,20,30): ALL PASS
+ehat_triangle_check: ALL PASS (0)

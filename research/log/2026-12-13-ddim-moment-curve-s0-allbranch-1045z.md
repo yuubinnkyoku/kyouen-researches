@@ -173,6 +173,39 @@ race merge を含む）。branch/PR なし・main 直接反映。
   （title・alias bullet・promotion gap (b) NARROWED/(c) RESOLVED・artifacts 2件）、
   MANIFEST 更新（19→23エントリ）。
 
+## 第6成果: 定理M・系M（鏡映三角形分解）— 全分支の μ₂..μ₇ 決定
+
+- **発見の経路**: 系T-m1〜kd の型B・型C閉形式を並べると、型C
+  inc=2kt+2j(k−t−j) と型B inc=t(4d−2k)+2c(2d−k−t−c) が同じ関数
+  2sr（s<r・s+r>endpoint）の座標変換であることに気づいた。
+- **定理M（全称・紙証明+機械交叉）**: 内点 1≤k≤2d−1 で
+  Ê(k,d) = T(k) ∪ T(2d−k) ∪ A(d,k)、T(x)={2sr : s<r≤x, s+r>x}（d-自由・
+  2倍積三角形集合）、A∩[1,8d)={4d+2}。型C→T(k) は (s,r)=(t+j,k−j)、
+  型B→T(2d−k) は (s,r)=(t+c,q−c)（q=2d−k）の全単射。t=q の角は
+  c=0 で x=y となり存在しない（B=T(q) がちょうど成立）。
+  kd 分支の「型B/C 値一致」は q=d=k の対角線。μ₂=2m（K2268）は
+  min T(x)=2x として即時系。
+- **系M（5≤m≤d の μ₂..μ₇ 全称決定・Ê側）**: μ₂..μ₇ =
+  T(m)∪T(2d−m)∪{4d+2} の6最小distinct。証明: T(m)∪{4d+2} は 8d 未満に
+  必ず6個のdistinct値（m≥7: {2m,4m−4,4m,6m−12,6m−6,6m}⊆T(m)・
+  m=6: T(6)の6値・m=5: d≥6 は T(5) の6値、d=5 は 4d+2=22 込み）。
+  multi側は d≤70 機械（F必要性マップ: m≥5 純単一交換）。
+- **系M-14**: m=1..4 は T∪T∪A(parametric)+F_values で 543レジッド再現
+  （小 d では候補が6個に満たず型Aの 8d 超の値が入る）。
+- **機械交叉 ehat_triangle_check.py**: V0（T閉形式==パラメトリック x=1..100）・
+  V1（型BC==T(k)∪T(2d−k)・d=2..50 全2499内点レジッド・全値一致）・
+  V2（型A∩[1,8d)=={4d+2}・2499レジッド）・V3（系M==μ表・4356レジッド）・
+  V3x（m=1..4・543レジッド）・V4（brute-force交叉 d=2..8・[1,8d)帯）・
+  V5（既出版系T-m1/m2/m3/kd の値集合が分解から正確に再現）ALL PASS。
+  教訓: F_values は正準レジッド km で評価する必要がある（鏡映不変）。
+- **到達点**: 全分支の μ₂..μ₇ が決定（m=0: 系T-k0 普遍・m≥5: 系M 全称・
+  m=1..4: 系M-14+全称F構成）。μスペクトル全体で残る非全称部分は
+  「multi-exchange 被覆の d>70 への一般化」のみ。
+- 出版: kit scripts/output に ehat_triangle_check.py/.log 追加、README に
+  定理M・系M・系M-14 の節+位置づけ5+ファイル欄+再現手順+残課題更新、
+  K2269 新規、K2267 amendment 3（title・promotion gap (c) 中間分支も
+  RESOLVED・alias bullet・artifacts 2件）、MANIFEST 23→25。
+
 ## 失敗・教訓
 
 - get_file_contents の戻りは result.content 内 type:"resource" 要素の
@@ -190,10 +223,10 @@ race merge を含む）。branch/PR なし・main 直接反映。
 
 ## 次回候補（優先順）
 
-1. **中間分支（5≤m≤d−1）の μ₃..μ₇ の全称決定**: F必要性マップで中間分支が
-   純単一交換と機械確定済み（第5成果）。μ₂=2m は全称化済み（K2268）。
-   型C d-自由族 2(j+1)(k−j)・型B t(4d−2k)+2c(2d−k−t−c)・型Aスライスの
-   min の (m,d) 平面場合分けで全称決定できる見込み。
+1. ~~中間分支の μ₃..μ₇ の全称決定~~ **定理M・系Mで解決**（第6成果）。次は
+   (m,d) 平面の領域分割の明示公式化（純 T(m) 領域の境界: m=5,6 は d≥13
+   （機械確認済み）・一般 m の T(m) 6最小の階段構造（s=4 スライス
+   8m−24 が 6m 未満に入る m では階段が変わる）と T(q)・4d+2 の侵入境界）。
 2. **μ₈+ への拡張**: depth 8 の表と K2263 (j=8) データとの接続・
    F 族の μ₈ 版（multi-exchange が増えるか）。
 3. **被覆の全称化（d > 70）**: multi-exchange の体系的一般下界
