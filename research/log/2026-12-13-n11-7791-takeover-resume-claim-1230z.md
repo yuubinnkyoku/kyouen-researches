@@ -59,7 +59,7 @@ the re-dispatch remains repeatable).
 - r2504 = r3550 (class 6372): ARMED pin recorded by the 1000z
   session -- r3550 must reproduce gate 2 @2,589,016 (15M) + third 2
   @2,964,101 (30M) node-exact when the class-6372 lane runs.
-- r2549 = r7149 (class 6372, partner unmeasured): when r2549 is
+- r2549 = r7149 (class 9330, partner unmeasured): when r2549 is
   measured this lane creates the node-exact reproduction obligation
   for r7149 (r1717 precedent).
 - Completion path: complete_7791.sh one-shot (assembler ->
@@ -72,3 +72,13 @@ NOT consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
 chain-owner only; nodes are df-pn ledger counts, not distances.
 check.py/build.py not run (no repo checkout; n11-lane convention).
 Scheduled task; user's computer not reachable.
+
+## ERRATUM (2026-12-13 12:33Z, same session)
+
+The obligations section originally said "r2549 = r7149 (class 6372)";
+the correct partner class is 9330 (r2504 = r3550 is the class-6372
+pair). Fixed in place above; machine-verified against the pinned
+probe-worklist.csv (row 7149: s5_index 281367, key
+1152921780575272960:262144, legal 88, serving_class 9330; identical
+to row 2549's key/legal). The pincheck_7791_completion.sh prose was
+correct all along.
