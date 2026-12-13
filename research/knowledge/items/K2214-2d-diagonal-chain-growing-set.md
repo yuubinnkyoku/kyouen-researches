@@ -574,7 +574,9 @@ S₆₅/S₆₆ のスライディングウィンドウ制限（sw65_table 2145�
    入れ子 witness(77) ⊂ witness(78) ⊂ witness(79) ⊂ witness(80)（機械検証は a=28..80 の53ステップに拡大）。
    **a=78..80 の3リンク（と種子 a=77）は第三者検証済み**（2026-12-13 0100z
    長期レーン・独立Bareiss幾何・座標入れ子・タイトボックス階梯・
-   エンジン再実行 byte-identical・キット
+   エンジン再実行 3/3 byte-identical（a=78/79 はキット出版時・a=80 は
+   同セッション追跡再実行 output/rerun80/・抽出JSON本体821B一致・
+   出版pin側末尾LFのみ差）・キット
    `2d-diagonal-chain-ext-2312z-thirdparty-xcheck-0100z-20261213`）。
    **cap(a,a) ≥ a+7 は a=8..80 の73連続値**。
    次は a=81..（seed は出版 a=80 証人 kit/output/extdiag_80x80_87.json・
