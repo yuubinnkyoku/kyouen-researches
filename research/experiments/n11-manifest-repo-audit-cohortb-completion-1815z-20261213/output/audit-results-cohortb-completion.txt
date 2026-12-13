@@ -1,0 +1,61 @@
+# n11 cohort B manifest-repo audit -- completion pass (1815z, 2026-12-13)
+# Third-party completion of the 1749z cohort B audit (kit n11-manifest-repo-audit-cohortb-1749z-20261213).
+# Scope: ALL 50 Dec-12 manifest kits. 48 kits FULL (every in-scope pin); 2 giant livecheck kits SAMPLED.
+# Method: GitHub contents-API listing (git blob SHA-1 dedup) + text fetch + pure-JS sha256, byte-exact vs pin.
+# Status classes: ok (hash==pin), miss (path absent in kit), mism (hash differs), unver (fetch-layer fail), ext (documented external/regenerable pin, manifest comment).
+# Totals: 48 full kits, 1824 pins = 1790 ok + 2 miss + 0 mism + 0 unver + 32 ext.
+# Sampling: 1215z kit 34/34 ok (14 non-input all + every-50th input), 1105z kit 26/26 ok (6 non-input all + every-24th input).
+# columns: kit  manifest  pins  ok  miss  mism  unver  ext
+
+n11-20417-20423-laneside-xcheck-0900z-20261212  MANIFEST-sha256.txt  pins=81  ok=81  miss=0  mism=0  unver=0  ext=0
+n11-20417-20423-laneside-xcheck-0920z-20261212  MANIFEST-sha256.txt  pins=4  ok=4  miss=0  mism=0  unver=0  ext=0
+n11-20417-20423-prereg-groundwork-0535z-20261212  MANIFEST-sha256  pins=3  ok=3  miss=0  mism=0  unver=0  ext=0
+n11-20417-20423-groundwork-thirdparty-xcheck-0545z-20261212  MANIFEST-sha256  pins=60  ok=59  miss=1  mism=0  unver=0  ext=0
+n11-20417-20423-groundwork-r6717-r6723-valuepins-0700z-20261212  MANIFEST-sha256  pins=33  ok=33  miss=0  mism=0  unver=0  ext=0
+n11-20417-20423-groundwork-valuepins-thirdparty-xcheck-0730z-20261212  MANIFEST-sha256  pins=33  ok=33  miss=0  mism=0  unver=0  ext=0
+n11-20417-20423-laneside-thirdparty-xcheck-1015z-20261212  MANIFEST-sha256.txt  pins=16  ok=15  miss=1  mism=0  unver=0  ext=0
+n11-20417-20423-laneside-xcheck-rawrecord-addendum-1015z-20261212  MANIFEST-sha256  pins=133  ok=133  miss=0  mism=0  unver=0  ext=0
+n11-20417-20423-laneside-xcheck-rawrecord-addendum-1050z-20261212  MANIFEST-sha256  pins=145  ok=145  miss=0  mism=0  unver=0  ext=0
+n11-20417-20423-laneside-xcheck-rawrecord-addendum-1155z-20261212  MANIFEST-sha256  pins=188  ok=188  miss=0  mism=0  unver=0  ext=0
+n11-1015z-laneside-kits-thirdparty-xcheck-1045z-20261212  MANIFEST-sha256  pins=154  ok=154  miss=0  mism=0  unver=0  ext=0
+n11-19299-prereg-groundwork-0530z-20261212  MANIFEST-sha256  pins=3  ok=3  miss=0  mism=0  unver=0  ext=0
+n11-19299-groundwork-r6701-valuepin-0630z-20261212  MANIFEST-sha256  pins=15  ok=15  miss=0  mism=0  unver=0  ext=0
+n11-19299-groundwork-thirdparty-xcheck-0545z-20261212  MANIFEST-sha256  pins=35  ok=35  miss=0  mism=0  unver=0  ext=0
+n11-19299-laneside-xcheck-0810z-20261212  MANIFEST-sha256  pins=40  ok=40  miss=0  mism=0  unver=0  ext=0
+n11-19299-laneside-xcheck-thirdparty-rerun-1020z-20261212  MANIFEST-sha256  pins=49  ok=49  miss=0  mism=0  unver=0  ext=0
+n11-19299-forward-valuepins-0835z-20261212  MANIFEST-sha256.txt  pins=29  ok=29  miss=0  mism=0  unver=0  ext=0
+n11-19299-forward-valuepins-thirdparty-xcheck-0840z-20261212  MANIFEST-sha256.txt  pins=32  ok=32  miss=0  mism=0  unver=0  ext=0
+n11-block-pin-registry-xcheck-0920z-20261212  MANIFEST-sha256  pins=51  ok=51  miss=0  mism=0  unver=0  ext=0
+n11-block-pin-registry-thirdparty-xcheck-0950z-20261212  MANIFEST-sha256  pins=57  ok=57  miss=0  mism=0  unver=0  ext=0
+n11-11779-laneside-thirdparty-xcheck-0300z-20261212  MANIFEST-sha256  pins=7  ok=7  miss=0  mism=0  unver=0  ext=0
+n11-11779-prereg-thirdparty-rerun-0210z-20261212  MANIFEST-sha256  pins=6  ok=6  miss=0  mism=0  unver=0  ext=0
+n11-11779-obligations-prereg-0050z-20261212  MANIFEST-sha256  pins=17  ok=16  miss=0  mism=0  unver=0  ext=1
+n11-11779-lane-completion-0330z-20261212  MANIFEST-sha256  pins=18  ok=18  miss=0  mism=0  unver=0  ext=0
+n11-11779-final-census-0330z-20261212  MANIFEST-sha256  pins=26  ok=12  miss=0  mism=0  unver=0  ext=14
+n11-11779-completion-repo-rerun-0350z-20261212  MANIFEST-sha256  pins=19  ok=19  miss=0  mism=0  unver=0  ext=0
+n11-11426-final-census-0030z-20261212  MANIFEST-sha256  pins=32  ok=20  miss=0  mism=0  unver=0  ext=12
+n11-18683-prereg-obligations-0450z-20261212  MANIFEST-sha256  pins=12  ok=12  miss=0  mism=0  unver=0  ext=0
+n11-18683-prereg-thirdparty-rerun-0500z-20261212  MANIFEST-sha256  pins=5  ok=5  miss=0  mism=0  unver=0  ext=0
+n11-18683-laneside-xcheck-0530z-20261212  MANIFEST-sha256  pins=22  ok=22  miss=0  mism=0  unver=0  ext=0
+n11-18683-laneside-xcheck-addendum-0640z-20261212  MANIFEST-sha256  pins=30  ok=30  miss=0  mism=0  unver=0  ext=0
+n11-r6687-twoimpl60m-battery-0830z-20261212  MANIFEST-sha256  pins=35  ok=35  miss=0  mism=0  unver=0  ext=0
+n11-r6687-twoimpl60m-thirdparty-freshrerun-0900z-20261212  MANIFEST-sha256  pins=29  ok=29  miss=0  mism=0  unver=0  ext=0
+n11-r6687-twoimpl60m-freshrerun-thirdparty-xcheck-0910z-20261212  MANIFEST-sha256  pins=51  ok=51  miss=0  mism=0  unver=0  ext=0
+n11-lane-noderatio-analysis-1115z-20261212  MANIFEST-sha256  pins=7  ok=7  miss=0  mism=0  unver=0  ext=0
+n11-lane-noderatio-18683-extension-1155z-20261212  MANIFEST-sha256  pins=7  ok=7  miss=0  mism=0  unver=0  ext=0
+n11-noderatio-census-1155z-thirdparty-xcheck-1215z-20261212  MANIFEST-sha256  pins=18  ok=18  miss=0  mism=0  unver=0  ext=0
+n11-noderatio-gate-operational-1245z-20261212  MANIFEST-sha256  pins=8  ok=8  miss=0  mism=0  unver=0  ext=0
+n11-noderatio-gate-1245z-thirdparty-xcheck-1215z-20261212  MANIFEST-sha256  pins=17  ok=17  miss=0  mism=0  unver=0  ext=0
+n11-1110z-xcheck-thirdparty-rerun-1115z-20261212  MANIFEST-sha256  pins=157  ok=157  miss=0  mism=0  unver=0  ext=0
+n11-1210z-xcheck-thirdparty-rerun-1240z-20261212  MANIFEST-sha256  pins=38  ok=38  miss=0  mism=0  unver=0  ext=0
+n11-1155z-addenda-thirdparty-xcheck-1210z-20261212  MANIFEST-sha256  pins=31  ok=31  miss=0  mism=0  unver=0  ext=0
+n11-1050z-laneside-addendum-thirdparty-xcheck-1110z-20261212  MANIFEST-sha256  pins=6  ok=6  miss=0  mism=0  unver=0  ext=0
+n11-coverage-census-post-drain-0415z-20261212  MANIFEST-sha256  pins=35  ok=30  miss=0  mism=0  unver=0  ext=5
+n11-coverage-census-post-drain-thirdparty-rerun-0500z-20261212  MANIFEST-sha256  pins=5  ok=5  miss=0  mism=0  unver=0  ext=0
+n11-lane-noderatio-all-lanes-census-1155z-20261212  MANIFEST-sha256  pins=7  ok=7  miss=0  mism=0  unver=0  ext=0
+n11-noderatio-gate-1245z-xcheck-1215z-thirdparty-rerun-1300z-20261212  MANIFEST-sha256  pins=14  ok=14  miss=0  mism=0  unver=0  ext=0
+n11-r6687-twoimpl60m-thirdparty-xcheck-0850z-20261212  MANIFEST-sha256.txt  pins=4  ok=4  miss=0  mism=0  unver=0  ext=0
+
+# -- sampling audit (giant kits) --
+# n11-18683-full-livecheck-20423-early-rows-thirdparty-1215z-20261212  pinCount=1000  nonInput=14(all ok)  inputSample=every50th(20)  verified=34  ok=34  miss=0  mism=0
+# n11-19299-lane-full-livecheck-thirdparty-1105z-20261212  pinCount=470  nonInput=6(all ok)  inputSample=every24th(20)  verified=26  ok=26  miss=0  mism=0
