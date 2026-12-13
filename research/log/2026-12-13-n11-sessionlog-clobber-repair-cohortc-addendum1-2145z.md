@@ -123,3 +123,16 @@ repo checkout, scheduled-task convention). Computer unreachable
 4. The s0 lane published K2293/K2294 (hl-threshold label-universal,
    22:00Z) mid-session; not audited here (fresh kits, audit
    cohort covers through 20261211).
+
+## Addendum (same session, ~2228Z): audit continued to idx 25
+
+After the first push, the cohort C v2 audit continued with runner v4:
+idx 14-25 finalized (9 scopes, 103 rows, all OK, 0 MISMATCH; adoption
+kits idx 16/19/24 deferred heavy). Session audit totals: 17 scopes,
+188 rows, 165 OK + 23 MISSING + 0 MISMATCH. Kit updated in place
+(commit f90c11a9): output/audit-rows-idx14-25.jsonl +
+output/state-cohortc-v2.txt added, README addendum, manifest re-pinned
+(fetch-back verified). Next: idx 26 (0/19, manifest not yet cached).
+
+11x11 empty board UNKNOWN (unchanged). No verdict consumed, no
+WIN/LOSS adjudication, no lane writes.
