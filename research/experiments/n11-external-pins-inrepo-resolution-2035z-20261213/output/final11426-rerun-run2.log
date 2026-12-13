@@ -1,0 +1,127 @@
+OK  D0.planner_classes=789 (expect 789)
+OK  D0.expectation_stages=4 (expect 4)
+OK  D1.class_1016_rows=55 (expect 55)
+OK  D1.class_1016_DRAIN_STAGE_COMPLETE (55/55 measured, remaining_keys 0, secured)
+OK  D2.class_9001_rows=59 (expect 59)
+OK  D2.class_9001_DRAIN_STAGE_COMPLETE (59/59 measured, remaining_keys 0, secured)
+OK  D3.class_11426_rows=59 (expect 59)
+OK  D3.class_11426_DRAIN_STAGE_COMPLETE (59/59 measured, remaining_keys 0, secured)
+OK  D4.class_11779_rows=59 (expect 59)
+PARTIAL  class_11779 not started (0/59 rows measured; planner edition predates the drain)
+OK  D5.baseline_row_present
+OK  D5.stage_1_raw_deltas==new_raw_rows (39/39)
+OK  D5.stage_1_keys_delta==new_measured_keys (39)
+OK  D5.stage_1_union_delta==gate_delta (39)
+OK  D5.stage_2_raw_deltas==new_raw_rows (59/59)
+OK  D5.stage_2_keys_delta==new_measured_keys (55)
+OK  D5.stage_2_union_delta==gate_delta (59)
+OK  D5.stage_3_raw_deltas==new_raw_rows (59/59)
+OK  D5.stage_3_keys_delta==new_measured_keys (54)
+OK  D5.stage_3_union_delta==gate_delta (59)
+OK  D5.stage_4_raw_deltas==new_raw_rows (59/59)
+OK  D5.stage_4_keys_delta==new_measured_keys (53)
+OK  D5.stage_4_union_delta==gate_delta (59)
+== TOTAL OK=22 BAD=0 PARTIAL=1
+== S0 pins ==
+OK   S0.pin census1445z/class-planner.csv | MATCH
+OK   S0.pin census1445z/closed-groups.csv | MATCH
+OK   S0.pin census1445z/key-secured-gain.txt | MATCH
+OK   S0.pin census1445z/ledger-v2-report.txt | MATCH
+OK   S0.pin census1445z/raw-done-snapshot.txt.part1of5 | MATCH
+OK   S0.pin census1445z/raw-done-snapshot.txt.part2of5 | MATCH
+OK   S0.pin census1445z/raw-done-snapshot.txt.part3of5 | MATCH
+OK   S0.pin census1445z/raw-done-snapshot.txt.part4of5 | MATCH
+OK   S0.pin census1445z/raw-done-snapshot.txt.part5of5 | MATCH
+OK   S0.pin drain_check.py | MATCH
+OK   S0.pin dup-partner-predictions-11426.txt | MATCH
+OK   S0.pin engine-pins.txt | MATCH
+OK   S0.pin freeze-manifest-11426.csv | MATCH
+OK   S0.pin ledger-measured-rows.csv.part1of2 | MATCH
+OK   S0.pin ledger-measured-rows.csv.part2of2 | MATCH
+OK   S0.pin probe-worklist.csv | MATCH
+OK   S0.pin queue-drain-expectations.corrected.csv | MATCH
+OK   S0.pin queue.txt | MATCH
+OK   S0.pin ranks3-5-backward-dup-pins.txt | MATCH
+OK   S0.pin raw-done-9001.txt | MATCH
+OK   S0.pin lane-output-gather-11426.txt | MATCH
+OK   S0.pin partners-gather-11426.txt | MATCH
+OK   S0.lane gather files=760 | got 760
+OK   S0.partner gather files=40 | got 40
+OK   S0.live engine pin host_bin | sha256=36542394eb3f7ab0...
+OK   S0.live engine pin lane11426_sh | sha256=230a86c3aea2227e...
+OK   S0.live engine pin probe_worklist | sha256=202992f5434aeeaa...
+OK   S0.live engine pin third_impl | sha256=08ea958ff59c3234...
+OK   S0.log LANE11426_START lines == 6 (known restarts) | got 6
+OK   S0.all START lines pin bin/third hashes (36542394eb3f7ab0/08ea958ff59c3234)
+OK   S0.prediction==preanalysis pin r7783 | gate '2 15410484 30000000' third '2 17725822 30000000 pair-identical' partner r1682
+OK   S0.prediction==preanalysis pin r7785 | gate '2 5507293 15000000' third '2 6252973 15000000 pair-identical' partner r1779
+OK   S0.prediction==preanalysis pin r7786 | gate '2 4003276 15000000' third '2 4657487 15000000 pair-identical' partner r6389
+OK   S0.prediction==preanalysis pin r7819 | gate '1 4103300 15000000' third '1 4729846 15000000 pair-identical' partner r1901
+OK   S0.cross-pairs registered (r7788=r7721 pair B, r7822=r7931 pair C) | got [(7788, 7721), (7822, 7931)]
+== S1 frozen scope vs 2335z freeze manifest (final state) ==
+OK   S1 frozen-scope immutability across the whole lane life | 312/312 byte-identical to the 2335z freeze manifest (0500z advance + 2310z reclaim + final rows)
+== S2 full-lane raw audit (59/59 final state) ==
+OK   S2.queue r7781-r7839 (59 rows) | rows=59
+OK   S2.all 59 rows internally consistent (gate 4/4 node-exact, third A/B pair-identical, done==raws, log==raws) | 59/59 clean
+OK   S2.LANE11426_DONE terminal log line (00:17:46Z, queue complete) | line 358 of 358
+OK   S2.no anomaly lines in the lane log | 0
+OK   S2.k18cal_gate_ok
+OK   S2.k18cal gate 2-pass node-exact (88,0,15000000,2,2794769)
+OK   S2.k18cal third prefix pinned
+OK   S2.facts rows=59
+OK   S2.facts keys == raw keys 59/59
+OK   S2.facts legal == raw legal 59/59
+S2 ledger verdict distribution (NOT consumed): result=1 x4, result=2 x55
+OK   S2.all 59 gate rows decisive (ledger 1/2 only) | distribution [(1, 4), (2, 55)]
+OK   S2.third INDET rows == [r7784] (r2182/r7695 canonical form) | got [7784]
+== S3 dup obligations (primary raws, both sides) ==
+OK   S3.backward r7783==r1682 node-exact MATCH | gate 2 15410484 @30000000, third 2 17725822 @30000000, key 1155876991862374400:0
+OK   S3.backward r7785==r1779 node-exact MATCH | gate 2 5507293 @15000000, third 2 6252973 @15000000, key 1155314041908953088:128
+OK   S3.backward r7786==r6389 node-exact MATCH | gate 2 4003276 @15000000, third 2 4657487 @15000000, key 1155314316786860032:0
+OK   S3.backward r7819==r1901 node-exact MATCH | gate 1 4103300 @15000000, third 1 4729846 @15000000, key 1224979236083728384:131074
+OK   S3.pairB r7788==r7721 node-exact MATCH | gate 2 4990242 @15000000, third 2 5835523 @15000000, key 5836665254511116288:131072
+OK   S3.cross-pair C r7822 first side measured (pins r7931's expectation) | gate 2 5089195 @15M + third 2 5940971 @15M pair-identical, key 1224979236083728384:131073
+OK   S3.r7822=r7931 pair C registered in pinned predictions (NOT consumed)
+== S4 census arithmetic (pre-registered stage-3 row, corrected CSV) ==
+OK   S4.snapshot_unique_gate_rows=2163 | got 2163
+OK   S4.snapshot_unique_third_rows=2028 | got 2028
+OK   S4.9001 gate markers=59/59
+OK   S4.9001 third markers=59/59
+OK   S4.stage2_baseline=gate 2300 third 2167 (pinned post-9001 state)
+OK   S4.stage2 baseline == pre-registered stage-2 row (gate/third)
+OK   S4.ledger_rows=1259 | got 1259
+OK   S4.ledger_distinct_keys=1089 | got 1089
+OK   S4.stage2_baseline_measured_keys=2775 (re-derived; pre-registered) | got 2775
+OK   S4.lane distinct keys=59 (intra-class dup 0) | got 59
+OK   S4.new_measured_keys=54 (59 - 5 dup rows) | got 54
+OK   S4.new 54 keys disjoint from stage-2 baseline measured keys
+OK   S4.5 dup keys all in stage-2 baseline measured keys (4 pre-drain partners + pair B r7721 @stage-2)
+OK   S4.lane keys disjoint from ledger keys -> ledger-only stays 674
+OK   S4.baseline closed-group rows=98 | got 98
+OK   S4.baseline_closed_groups=49 | got 49
+OK   S4.stage2_closed_groups=53 (49+4)
+OK   S4.5 dup keys not already closed at stage-2
+OK   S4.snapshot third rows subset of gate rows (union==gate on raws)
+OK   S4.stage2_union=2974 (gate 2300 + ledger-only 674) | got 2974
+OK   S4.prereg_stage3_row_12of12 | pre-registered 1810Z commit b1818757 + 2100Z erratum (keys 54/2829), BEFORE any drain lane ran
+OK   S4.prereg_notes wording (backward4 + cross-pair B closes)
+OK   S4.row_secured_53+1(11426)=54
+NOTE S4.post11426_state=gate 2359 third 2226 ledger-only 674 union 3033 keys 2829 row-sec 54 key-sec 54 closed 58
+== S5 r7784 profile (external battery disclosed, not consumed) ==
+OK   S5.r7784 gate=1 26104448 30000000 (decisive WIN @30M, escalated)
+OK   S5.r7784 third INDET @30M (canonical form, counts as raw third row)
+OK   S5.r7784 third.done form '0 30000001 30000000 indef'
+NOTE S5 r7784 gate 1 26104448 @30M decisive; third INDET @30M in-lane. The external third-60M battery (third-party verification 98d0e19b) resolved the third at 60M matching the gate verdict (WIN @31,079,135). That resolution is ADOPTION-PENDING and is NOT consumed by this census: the in-lane INDET form marker counts as the raw third row here, exactly as r2182 (1016) and r7695 (9001) were counted.
+== S6 drain stage judgment (published drain_check.py) ==
+OK   S6.planner_classes=789 | got 789
+OK   S6.1445z planner 11426 row pre-drain (59 rows, 0 measured)
+NOTE S6 constructed planner = pinned 1445Z planner + the three completed drain stages (1016 / 9001 / 11426, each fully measured and secured). 11779 left at its pre-drain values (not launched, queue order).
+OK   S6.drain_check_exit_0 (BAD=0)
+OK   S6.drain_1016_COMPLETE
+OK   S6.drain_9001_COMPLETE
+OK   S6.drain_11426_COMPLETE
+OK   S6.drain_11779_not_started
+OK   S6.drain_check_TOTAL_BAD=0
+== S7 summary ==
+FINAL11426CENSUS_OK=89 BAD=0 NOTES=3
+epistemic: 11x11 empty board UNKNOWN; verdicts not consumed; WIN/LOSS adjudication chain-owner only; nodes are df-pn bookkeeping not distances; this is a third-party final-state audit, NOT the closeout (completion kit belongs to the owning session); check.py/build.py not run (no repo checkout)

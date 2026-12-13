@@ -110,3 +110,36 @@ output/final11779-planner-regen-verification.txt added.
 11x11 empty board UNKNOWN (unchanged). No search re-run, no verdict
 consumed, no WIN/LOSS adjudication. check.py/build.py not run (no repo
 checkout, scheduled-task convention).
+
+## Addendum 3 (same session, ~2025Z): 11426 final-census independently re-run end to end
+
+The 11426 final-census kit (unlike 11779) publishes its constructed
+planner and both verify logs, and transports the full 760-file lane
+snapshot as byte-exact gather blobs. This addendum re-runs the whole kit
+from independently staged inputs:
+
+1. All 23 input pins staged and re-hashed MATCH: 13 published kit inputs
+   re-fetched from repo main via the contents API (incl. the 129,784-byte
+   lane-output-gather and 8,110-byte partners-gather blobs, sha256 == pin
+   after text transport), plus the 10 external pins from the mount
+   staging copy and byte-verified mirrors.
+2. Full S0-S7 script executed twice: both runs byte-identical, exit 0,
+   FINAL11426CENSUS_OK=89 BAD=0 NOTES=3. The 4 optional live engine pin
+   re-hashes ran OK against the knowledge-mount lane tree
+   (36542394eb3f7ab0/230a86c3/202992f5/08ea958f), matching engine-pins.txt.
+3. The re-run log hashes to e477cf05... == the kit's published
+   verify/run1.log AND run2.log twin pin: the published verification is
+   independently reproduced.
+4. The S6-regenerated planner hashes to 7e30e0aa... == the kit's
+   published output/constructed-post11426-planner.csv pin, byte-exact,
+   identical across runs.
+
+F-B2 final status: the 11426 kit's evidence chain is now independently
+reproduced end to end from published inputs alone (gather blobs make the
+kit mount-free). Kit updated in place: README addendum 3, MANIFEST-sha256
+regenerated, output/final11426-rerun-run1.log, run2.log,
+output/final11426-rerun-verification.txt added.
+
+11x11 empty board UNKNOWN (unchanged). No search re-run, no verdict
+consumed, no WIN/LOSS adjudication. check.py/build.py not run (no repo
+checkout, scheduled-task convention).

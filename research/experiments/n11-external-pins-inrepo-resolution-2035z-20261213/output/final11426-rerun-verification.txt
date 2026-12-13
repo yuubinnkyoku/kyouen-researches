@@ -1,0 +1,66 @@
+F-B2 FULL KIT: 11426 FINAL-CENSUS INDEPENDENTLY RE-RUN END TO END
+Session: 2035Z lane, 2026-12-13 (addendum 3, same session as addenda 1-2)
+Script: research/experiments/n11-11426-final-census-0030z-20261212/scripts/final_11426_census.py
+  (fetched from repo main via GitHub contents API, 37215 bytes)
+
+== Method ==
+
+Unlike the 11779 kit (addendum 2), the 11426 final-census kit publishes
+its constructed planner and both verify logs, and transports the full lane
+snapshot as byte-exact gather blobs. This addendum re-runs the whole kit
+from independently staged inputs:
+
+1. All 23 input pins staged and re-hashed: 13 published kit inputs
+   re-fetched from repo main via the contents API (incl. the 129,784-byte
+   lane-output-gather-11426.txt and the 8,110-byte
+   partners-gather-11426.txt gather blobs, both sha256 == pin after text
+   transport), plus the 10 external pins (probe-worklist from the
+   knowledge-mount staging copy, ledger parts + census1445z 9 files from
+   the byte-verified mirrors). 23/23 MATCH, 0 BAD.
+2. Full S0-S7 script executed twice against the staged inputs. The
+   knowledge-mount lane tree was present, so the 4 optional live engine
+   pin re-hashes ran as OK (host_bin 36542394eb3f7ab0..., lane11426.sh
+   230a86c3..., probe-worklist 202992f5..., third_impl 08ea958f...),
+   matching the published engine-pins.txt.
+
+== Results ==
+
+Run 1: exit 0, FINAL11426CENSUS_OK=89 BAD=0 NOTES=3
+  (output/final11426-rerun-run1.log, 8513 bytes)
+Run 2: exit 0, byte-identical to run 1 (cmp: identical)
+  sha256 both = e477cf054b457fc1ff8a9068147d647c2281bf34b4870ee7ce9b3c98699b96aa
+  == the kit's published verify/run1.log AND verify/run2.log twin pin
+  (e477cf05...): the published verification is independently reproduced.
+
+S6 regenerated planner:
+  output/constructed-post11426-planner.csv (36516 bytes)
+  sha256 = 7e30e0aab960c5d39cf38a4602f5f7179b4c0128f5595f9ce1709cbd43ac17da
+  == the kit's published output/constructed-post11426-planner.csv pin,
+  byte-exact, identical across both runs.
+
+Coverage of the re-derivation (all OK in the re-run): 59/59 lane rows
+internally consistent from the gather blob (gate 4/4 node-exact at the
+resolving cap, third A/B pair-identical, done==raws, log==raws, k18cal,
+facts keys == raw keys, LANE11426_DONE terminal), 312-entry freeze
+manifest immutability, 5 dup obligations node-exact from primary raws
+both sides (r7783==r1682, r7785==r1779, r7786==r6389, r7819==r1901,
+r7788==r7721 pair B) + cross-pair C registration, census arithmetic
+12/12 vs the pre-registered stage-3 row, r7784 profile, and the
+drain_check.py subprocess (1016/9001/11426 COMPLETE, 11779 not started,
+BAD=0).
+
+== F-B2 final status ==
+
+With addendum 1's in-repo resolutions and this end-to-end re-run, the
+11426 final-census kit's evidence chain is now independently reproduced:
+all published files hash to their manifest pins, and the verification
+itself regenerates byte-identically from the published inputs alone
+(gather blobs make the kit mount-free; the mount only supplied optional
+live engine re-hashes, which also matched).
+
+== Epistemic state ==
+
+11x11 empty board UNKNOWN. No search re-run, no verdicts consumed, no
+WIN/LOSS adjudication (chain-owner only). Nodes are df-pn ledger counts.
+check.py/build.py not run (no repo checkout, per convention). The user's
+computer was not reachable (scheduled task run).
