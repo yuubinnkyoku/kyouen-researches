@@ -14,6 +14,7 @@ aliases:
 - mu5 confirmation: depth-4 layered BFS reproduces mu2..mu5 for d=2..12 structurally (154 residues) and matches full spectrum enumeration for d=2..6 (40 residues, margin 200) — the layered BFS is a complete low-spectrum algorithm for the fixed-sum family
 - boundary structure of the general branch (4<=m<=d-1): mu3 = min(4d-2m, 4m-4) switches at 3m = 2d+2; mu4 = 4m while E1-route (4m-4) is the mu3 witness (3m <= 2d), then b = 4d-2m takes over in the sliver 3m in {2d, 2d+1} (at 3m=2d it ties 4m), then 4m-4 once b becomes the mu3 witness (3m > 2d+2); at 3m = 2d+2 exactly, 4m-4 = b = mu3 so mu4 = 4m
 - verification: H1+H2 layered mu2/mu3 vs K2251/K2257 closed forms (d=2..15, 238) ALL PASS; H3 spectrum mu2..mu4 vs layers (d=2..8, 70, margin 170) ALL PASS; C1 mu4 closed form vs layered BFS (d=2..30, 928) ALL PASS; C2 P3-never-strictly-below (d=2..30) 0 counterexamples; C3 spectrum mu2..mu4 (d=2..8, 70) ALL PASS; mu5 structural (d=2..12, 154) + spectrum (d=2..6, 40) ALL PASS; mu4_table closed-form integration d=2..15 ALL PASS
+- independent_check (0915z fastlane session, second independent derivation system): this session derived the same mu4 closed form independently (explicit P1 member-shape block formulas + two-step value lists, A/B/C/D comparison) BEFORE reading K2258; post-publication cross-check: K2258 formula (transcribed verbatim) == independent generator == simplified piecewise for d=2..200 (40198 residues) fails=0; P_3-never-strictly-below containment extended from d=2..30 to d=2..100 (10098 residues, 0 counterexamples) — mu4 now machine-established for d<=100; closed form vs complete outward-closure BFS extended to d=2..30 (d=21..30, 510 residues, plus d=2..20 in-kit); mu3 masking theorem independently confirmed: independent value-list mu3 == pre-erratum published formula min(P1_2, R_old) for d=2..60 (3658 residues) fails=0, so the erratum masked regions never affected R/mu3; artifacts: research/experiments/parabola-ddim-moment-curve-s0-mu4-xcheck-0915z-20261213/
 relations:
 - type: extends
   target: K2255
@@ -43,3 +44,6 @@ artifacts:
 - path: research/experiments/parabola-ddim-moment-curve-s0-0845z-20261213/output/mu4_table.tsv
   role: output
   note: "全レジッド μ₄ 表（238 行・層帰属・witness 数つき）"
+- path: research/experiments/parabola-ddim-moment-curve-s0-mu4-xcheck-0915z-20261213/
+  role: verifier
+  note: "独立第2系統クロスチェックキット: X-A/B 閉形式一致 d=2..200・包含拡張 d=2..100・フルBFS d<=30・μ₃マスキング確認 d=2..60、すべて ALL PASS（mu4_xcheck_k2258.py・mu4_final_check.py・mu4_table.py・mu4_scan.py）"

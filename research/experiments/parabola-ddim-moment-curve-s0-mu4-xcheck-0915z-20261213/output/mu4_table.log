@@ -1,0 +1,20 @@
+X1 d=21 done (0s)
+X1 d=22 done (0s)
+X1 d=23 done (1s)
+X1 d=24 done (1s)
+X1 d=25 done (2s)
+X1 d=26 done (2s)
+X1 d=27 done (2s)
+X1 d=28 done (3s)
+X1 d=29 done (3s)
+X1 d=30 done (4s)
+X1 closed-form vs full BFS d=21..30 (510 cases): fails=0
+X2 mu3 containment d=2..40 (1638 cases): fails=0
+X3 mu3 list-vs-K2256 d=2..60 (3658 cases): fails=0
+X4 simplified vs generator d=2..200 (40198 cases): fails=0
+X5 d=60 done (5s)
+X5 d=80 done (6s)
+X5 d=100 done (8s)
+X5 mu4 containment d=41..100 (8460 cases): fails=0
+table written: 1638 rows (d=2..40)
+TOTAL fails=0 ALL PASS (wall 8s)
