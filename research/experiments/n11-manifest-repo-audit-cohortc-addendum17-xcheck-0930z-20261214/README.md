@@ -29,14 +29,17 @@ and compared against both the manifest pins and the addendum 17 record.
   unexplained findings. Owner actions (repins) remain pending as recorded
   by the 0730z session log.
 
-## New manifest format variant: VARIANT-F (idx 258)
+## New manifest format variant: VARIANT-F (idx 257 and 258)
 
-`k1928-kcirc-witness-curve-audit-20261209/MANIFEST-sha256.txt` uses
+`k1928-kcirc-witness-curve-audit-20261209/MANIFEST-sha256.txt` and
+`k1927-box-2210-237-335-20261209/MANIFEST-sha256.txt` use
 `<sha256>  <byte-size>  <path>` (three columns; byte size between pin and
 path). The standard two-column parser mis-captures the size token into the
-path. The addendum 17 runner parsed it correctly (record paths/pins are
+path. The addendum 17 runner parsed both correctly (record paths/pins are
 right); this kit's parser strips a leading all-digit token after the pin.
-All 3 rows verify OK. Not a defect; recorded as VARIANT-F to extend the
+All 3 rows of each scope verify OK (correction to the first push of this
+README, which credited only idx 258; the parallel 0845z session correctly
+noted idx 257). Not a defect; recorded as VARIANT-F to extend the
 A/B/C/D/D2/E variant family (path-first, repo-root, literal-prefix,
 `*./` prefix, annotation-first, size-column).
 
