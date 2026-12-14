@@ -1,0 +1,3 @@
+DOC-NOTE verify_r2558_duppin.py carries stale template labels from the r2464 kit ('S4 row id 2464', 'S4b witness row id 1430', variable g2464); the checked values are correct (ta[1]=='2558', w[1]=='1415'), doc-only
+DOC-NOTE measure_r2558.sh uses stale WORK=/home/user/kwork/n2464 from the r2464 template (harmless scratch dir name, doc-only)
+XCHECK_R2558DUPPIN_OK checks=209 BAD=0
