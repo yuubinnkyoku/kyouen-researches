@@ -410,3 +410,35 @@ kit-transport integrity only; check.py/build.py not run
 
 Resume: idx 190 fresh (e12-lmm second-host reexec) from
 state-cohortc-v2-0505z.txt.
+
+## Addendum 8 (third lane session, continued): idx 190-193 closed
+(e12/e13/e14 kit family)
+
+Kit:
+`n11-manifest-repo-audit-cohortc-restart-addendum13-0505z-20261214/`
+(commit 84078478, fetch-back verified: 7/7 files sha-match their
+MANIFEST pins).
+
+- **idx 190 (e12-lmm second-host reexec) closed**: runner 6/6 OK.
+- **idx 191 (e13-constructive-points) closed, manual variant-A +
+  transfer**: same manifest family as idx 187/189. 6 kit rows
+  fetched directly (6/6 OK); scripts/e11_corelock.js transfers
+  from idx 187; the 9 input rows transfer (8 from the idx 187
+  inputs audit, e12.log from idx 189). Result: **16 OK + 3
+  BENIGN-UNPARSED**. No defects.
+- **idx 192 (e13 second-host reexec) closed**: runner 6/6 OK.
+- **idx 193 (e14-primitive-criterion) closed, mixed standard +
+  inputs section**: 8 kit rows standard-format, runner 8/8 OK; the
+  9 external input rows recorded MISSING-by-referent at runner
+  level and resolved by transfer (identical pins, all previously
+  verified). Result: **17 OK + 4 BENIGN-UNPARSED**. No defects.
+- Gateway rate-limit episodes absorbed with zero row loss
+  (per-row persistence, 6th+ consecutive session).
+
+done 161/309, heavy 33, no partial. Epistemic state: **11x11 empty
+board UNKNOWN (unchanged)**; no verdict consumed; audit is
+kit-transport integrity only; check.py/build.py not run
+(scheduled-task convention).
+
+Resume: idx 194 fresh (e14 cross-session reexec) from
+state-cohortc-v2-0520z.txt.
