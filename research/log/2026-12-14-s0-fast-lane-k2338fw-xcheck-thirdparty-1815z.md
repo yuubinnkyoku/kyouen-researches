@@ -195,3 +195,63 @@ Epistemic state (unchanged): 11x11 empty board UNKNOWN; verdicts
 not consumed; check.py/build.py not run (no repo checkout,
 fast-lane convention); user's computer unreachable (scheduled
 task).
+
+## Result 4 (1815z continued): K2344 on-lattice Gfun ellipsoid (new K item K2349)
+
+Claim (continued): the third application of the ellipsoid method,
+now to the 2-D on-lattice window quadratic of K2344 (D3b), which
+also settles K2348's next task (a) trend question with a third
+lambda_min data point. Zero import: the verifier re-derives
+everything from the K2344 cap algebra (Q, m0, D); the published
+b4t4_output.json (sha256-pinned) provides the tie-in records.
+
+**K2344GFUN_OK checks=33 failures=0**, three runs byte-identical
+(stdout / stderr empty / output JSON), < 0.5 s per run.
+
+- **Theorem G (proved)**: the 2-D completing-the-square identity
+  100*Gfun(b,e) = 6890 - w^T M w with w = (10b+7, 10e-13) and
+  M = [[3,2],[2,3]], i.e. Gfun(v) = 689/10 - (v-c)^T M (v-c)
+  with the non-lattice center c = (-7/10, 13/10).  M positive
+  definite (Sylvester 3/5, char poly (x-1)(x-5), eigenvalues
+  {1, 5}), lambda_min(M) = 1 EXACTLY -- the THIRD consecutive
+  corner-gap form with lambda_min = 1 (after K2338/K2347 and
+  K2344-OL/K2348), now across 2-D and 3-D and integer and
+  non-integer centers; observed, not claimed.
+- **Lattice maximum 68 at exactly 3 points** (-1,1), (-1,2),
+  (0,1), all OFF-wedge; the WEDGE maximum is 50 at the IMMORTAL
+  pair (2,1) (D = 0) -- the unique pair whose cap gap never dies.
+- **Complete superlevel set (computed, completeness proved)**:
+  |S| = 95 points, the lattice points of w^T M w <= 6890,
+  contained in b in [-9,7], e in [-7,9] (lambda_min = 1 gives
+  |w_i| <= 83, then the parity w = (7,7) mod 10); two independent
+  membership paths agree on the whole box; larger boxes add zero
+  points.
+- **EMPTY g = 0 shell**: no lattice point attains Gfun = 0 (a new
+  phenomenon vs the 3-D instances' 144/108-point shells); every
+  member of S satisfies w^T M w < 6890 strictly.
+- **Wedge tie-in**: S intersect W is EXACTLY the four visible
+  pairs of K2344: the immortal (2,1) and the three windowed
+  (3,1) len 17, (3,2) len 5, (4,1) len 3 -- byte-consistent with
+  the published b4t4_output.json D3b claim string and
+  r2 visible_pairs = 4: the window classification is decidable by
+  direct enumeration, no monotonicity kill needed.
+- **General lemma instantiation (K2347)**: d = (1,5),
+  ||d||^2 = 26, e+ = 66, lambda = 1, R^2 = 79 + sqrt(7540)/2
+  ~ 122.43, so Gfun >= 0 implies b^2+e^2 <= 122 unconditionally;
+  the exact ellipse gives the sharper ||v||^2 <= 95.
+
+Published: kit
+`research/experiments/parabola-ddim-moment-curve-s0-l3-k2344-gfun-ellipsoid-1815z-20261214/`
+(verifier + output JSON + 2 run logs + 2 empty stderr + README +
+MANIFEST-sha256, 8 files), K item
+`research/knowledge/items/K2349-k2344-gfun-ellipsoid-superlevel.md`
+(status proved, computed parts labeled), cross-walk Addendum 58.
+
+FINDINGS: none.  K2338-OL untouched (owner session target).  The
+empty cap-tight shell in 2-D (vs 144/108-point shells in 3-D) is a
+new dimension-dependent arithmetic phenomenon, observed.
+
+Epistemic state (unchanged): 11x11 empty board UNKNOWN; verdicts
+not consumed; check.py/build.py not run (no repo checkout,
+fast-lane convention); user's computer unreachable (scheduled
+task).
