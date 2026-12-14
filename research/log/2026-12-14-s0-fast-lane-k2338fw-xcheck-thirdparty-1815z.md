@@ -392,3 +392,84 @@ Epistemic state (unchanged): 11x11 empty board UNKNOWN;
 verdicts not consumed; check.py/build.py not run (no repo
 checkout, fast-lane convention); user's computer unreachable
 (scheduled task).
+
+## Result 7 (1815z continued): the K2340 (B4T7) Gfun ellipsoid, the SECOND consecutive lambda_min = 1 streak break, and the series' first HALF-INTEGER form matrix (new K item K2352)
+
+Claim (continued): the K2340 on-lattice window quadratic
+G(b,d) = Q - m0*D = -b^2-3bd-6d^2+6d+66 (Q = 3(d+1)(b+d+4),
+m0 = b+3d+9, D = b+3d-6, window nonempty iff G >= 0) admits the
+2-D completing-the-square identity 25*G = 1710 - w^T M w with
+w = (5b+6, 5d-4) and M = [[1,3/2],[3/2,6]] -- the series'
+FIRST HALF-INTEGER form matrix (the w-form coefficients 1, 3,
+6 stay integer; Sylvester runs on the integer matrix 2M =
+[[2,3],[3,12]], minors 2, det 15, so det M = 15/4, trace 7,
+char poly x^2-7x+15/4, eigenvalues {(7-sqrt34)/2,
+(7+sqrt34)/2}).  The center c = (-6/5, 4/5) is the FIFTH
+center type of the series (integer, half, tenth, quarter,
+fifth).  lambda_min = (7-sqrt34)/2 is NOT 1 (4p(1) = -9 != 0;
+1/2 < lambda_min < 1 < 2 < lambda_max < 7 exactly, all integer
+arithmetic on 4p(x) = 4x^2-28x+15): the SECOND consecutive
+break of the lambda_min = 1 streak, settling the K2340 row of
+K2351 next-task (a) negatively; the K2351 parametric law
+N = alpha^2 gains its fifth row (alpha = 5, N = 25) with
+alpha^2*e+ = 25*342/5 = 1710 in Z, as the law predicts.
+
+**K2340GFUN_OK checks=62 failures=0**, three runs
+byte-identical (stdout / stderr empty / output JSON), < 0.5 s
+per run, zero import, the two published B4T7 dependency files
+(b4t7_output.json, l3_b4t7_stdout.txt) sha256-pinned.
+
+- **Lattice maximum (proved)**: 68 at the TWO points
+  (-2,1), (-1,1), both OFF-wedge -- the series' first
+  TWO-POINT maximizer set (K2349 also had max 68 at 3 points:
+  the coincidence 68 = 68 across templates is recorded, not
+  explained); real max 342/5 = 68.4, gap 2/5 (K2347: 0, K2348:
+  3/2, K2349: 9/10, K2350: 1/8); wedge max 56 at the immortal
+  (2,1) (D = -1).
+- **Complete superlevel set (computed, completeness by a
+  PROVED containment)**: |S| = 114 points in the box
+  b in [-12,10], d in [-10,12] (lambda_min > 1/2 gives
+  |w|^2 < 3420, |w_i| <= 58, parity w = (1,1) mod 5); two
+  membership paths agree; a +-20 box contains no further
+  G >= 0 point.
+- **g = 0 shell: EXACTLY 4 points** (-9,5), (-6,-1), (-6,5),
+  (9,-1), all OFF-wedge, each cross-checked through
+  w^T M w = 1710 -- the SECOND consecutive 4-point shell
+  (after K2350), versus the 3-D instances' 144/108 and
+  K2349's empty shell.
+- **Wedge tie-in (computed, published-consistent)**: S
+  intersected with the K2340 census wedge W = {b >= d+1,
+  d >= 1} is EXACTLY the seven visible pairs: the immortals
+  (2,1) (G = 56, D = -1) and (3,1) (G = 48, D = 0) and the
+  five windowed (4,1) (G = 38, len 39), (5,1) (G = 26,
+  len 14), (6,1) (G = 12, len 5), (3,2) (G = 27, len 10),
+  (4,2) (G = 14 = 3.5*D, len 4, the closest one-point-window
+  candidate) -- byte-consistent with the published
+  b4t7_output.json theorem string, r2 visible_pairs = 7,
+  r3 windowed = 5 / immortal = 2, immortal_pairs = 2, and the
+  published stdout D3b claim string; the window classification
+  is decidable by DIRECT enumeration, no monotonicity kill
+  needed (the kills re-derived: Delta_b = -2b-3d-1 < 0,
+  Delta_d = -3b-12d < 0, G(7,d) = -6d^2-15d+17 < 0, corner
+  G(d+1,d) = -10d^2+d+65 < 0).
+- **General lemma instantiation (fourth 2-D)**: d = (0,6),
+  ||d||^2 = 36, e+ = 342/5, lambda = (7-sqrt34)/2,
+  R^2 ~= 292.60 -> b^2+d^2 <= 292 unconditionally; the exact
+  ellipse gives ||v||^2 <= 150 (attained max on S: 137).
+
+Published: kit
+`research/experiments/parabola-ddim-moment-curve-s0-l3-k2340-gfun-ellipsoid-1815z-20261214/`
+(verifier + output JSON + 3 run logs + 3 empty stderr + README
++ MANIFEST-sha256, 10 files), K item
+`research/knowledge/items/K2352-k2340-gfun-ellipsoid-superlevel.md`
+(status proved, computed parts labeled), cross-walk Addendum 61.
+
+FINDINGS: none.  Both pinned B4T7 records reproduced exactly;
+all hand-computed values (identity, spectrum, lattice max,
+|S|, shell, wedge, window lengths, balls) confirmed by the
+verifier on the first run.
+
+Epistemic state (unchanged): 11x11 empty board UNKNOWN;
+verdicts not consumed; check.py/build.py not run (no repo
+checkout, fast-lane convention); user's computer unreachable
+(scheduled task).
