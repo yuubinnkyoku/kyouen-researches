@@ -442,3 +442,29 @@ kit-transport integrity only; check.py/build.py not run
 
 Resume: idx 194 fresh (e14 cross-session reexec) from
 state-cohortc-v2-0520z.txt.
+
+## Addendum 9 (third lane session, continued): idx 194-195 closed
+(e14 reexec kits)
+
+Kit:
+`n11-manifest-repo-audit-cohortc-restart-addendum14-0510z-20261214/`
+(commit f2fb9abd, fetch-back verified: 5/5 files sha-match their
+MANIFEST pins).
+
+- **idx 194 (e14 cross-session reexec) closed, full verification
+  transfer**: 26 rows = 6 standard kit rows (runner, 6/6 OK) + 7
+  "Re-executed kit" rows pinning the original e14 kit files with
+  pins identical to idx 193's verified rows (transfer) + 9 external
+  input rows (transfer, same pins as idx 187/185/189) + 4
+  header/annotation rows (benign). Result: **22 OK + 4
+  BENIGN-UNPARSED**. No defects; zero additional fetches.
+- **idx 195 (e14 second-host reexec) closed, clean**: runner 9
+  rows = 6 OK + 3 UNPARSED (title + two annotation lines, no
+  pins, benign).
+
+done 163/309, heavy 33, no partial. Epistemic state: **11x11 empty
+board UNKNOWN (unchanged)**; no verdict consumed; audit is
+kit-transport integrity only; check.py/build.py not run
+(scheduled-task convention).
+
+Resume: idx 196 fresh from state-cohortc-v2-0510z.txt.
