@@ -344,3 +344,69 @@ Epistemic state (unchanged): 11x11 empty board UNKNOWN;
 verdicts not consumed; check.py/build.py not run (no repo
 checkout, fast-lane convention); user's computer unreachable
 (scheduled task).
+
+## Outcome 6 (K2360): Theorem W2 / Propositions H, H3 -- the general census-wedge argmax criterion, unifying G (K2357), G-2D (K2358) and the FM classification (K2359)
+
+Kit: `research/experiments/parabola-ddim-moment-curve-s0-l3-w2-argmax-criterion-1915z-20261214/`
+verifier `scripts/w2_argmax_criterion.py`
+(W2ARGMAXCRITERION_OK checks=151 failures=0, three runs
+byte-identical, < 1 s, zero import, three published output
+JSONs sha256-pinned: w2sn-log, pgfm-log, wsn-log).
+
+- **Theorem W2 (proved, hand proof; A symmetric PD with
+  ANY entry signs)**: with s := -A(m-c), every v in the 2-D
+  census wedge is m + t with t in the cone C =
+  {t1 >= t2 >= 0}, and g(m+t) - g(m) = 2 t^T s - t^T A t.
+  (W2a) exact equivalence: g* - g(m) = max(0, max over
+  nonzero t in C of the gain); argmax = {m} iff that max
+  is < 0.  (W2b) finite reduction: only |t|^2 <= Rw2 =
+  4|s|^2 tr^2/det^2 need be checked (lambda_min >= det/tr).
+- **Proposition H (sufficient; needs NEITHER (G1) NOR
+  (G2))**: s1 <= 0 and s1+s2 <= 0 imply argmax = {m}.
+  H is incomparable with (G1)+(G2): FM4 has (G1) but not
+  H; FM2 has H but not (G1); ALL THREE published 2-D
+  instances satisfy BOTH (s = (-15/2,-9/2), (-9/2,-1),
+  (-7/2,-6)), so their wedge argmaxes are re-pinned by H
+  alone.
+- **Witness hierarchy**: t = (1,0) recovers K2359's Lemma
+  R; t = (1,1) is the diagonal step (FM3, FM5).  FM4 has
+  NO integer witness: the continuous diagonal-ray max
+  225/32 > 0 sits at the non-integer m + (15/32)(1,1)
+  while every integer k(1,1) has gain 30k - 32k^2 < 0 --
+  an exact INTEGRALITY GAP (recorded as FM4_gap).  FM1's
+  three-point tie is explained: t = (3,3), (4,4), (4,3)
+  all attain the maximal gain 72.
+- **Proposition H3 (3-D extension, hand proof)**: for W3,
+  m = (3,2,1), cone C3 = {t1 >= t2 >= t3 >= 0} with the
+  three-ray decomposition; s1 <= 0, s1+s2 <= 0,
+  s1+s2+s3 <= 0 imply argmax = {m}.  BOTH published 3-D
+  instances satisfy H3 (K2338: s = (-6,-4,-2), g(m) = 90;
+  K2344-OL: s = (-21,-8,-6), g(m) = 54), all byte-equal
+  to the pinned wsn-log records -- their wedge argmaxes
+  are re-pinned WITHOUT Proposition G's premises.
+- **Machine verification on 8 2-D + 2 3-D instances**:
+  for each 2-D instance the criterion verdict (finite
+  W2b region) equals the complete-enumeration verdict,
+  and g* - g(m) == max(0, region max gain) exactly; all
+  pinned records (wedge maxima 50/52/56 and 90/54,
+  vertex shifts, FM argmax sets) are byte-equal.
+- Next tasks opened: (a) practical region-size assessment
+  of W2b for large-|s| template rows; (b) closed form of
+  the cone max gain and the tie multiplicity (FM1's
+  3-point tie generalized); (c) a practical 3-D finite
+  reduction (det/tr^2 is coarse).
+
+Self-disclosure (Outcome 6): one hand-computation error
+was caught by the verifier -- K2340win's s2 is -6 (the
+hand note said -18/5, a slip in the off-diagonal term);
+the kit re-derives s from (M, l, const) and the published
+record confirms -6.  Proposition H's verdict is unchanged
+(the error did not propagate: H holds either way).  Two
+trivial code bugs (str/jz concatenation) were caught by
+the first run's traceback and fixed before any record was
+produced.
+
+Epistemic state (unchanged): 11x11 empty board UNKNOWN;
+verdicts not consumed; check.py/build.py not run (no repo
+checkout, fast-lane convention); user's computer unreachable
+(scheduled task).
