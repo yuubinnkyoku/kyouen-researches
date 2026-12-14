@@ -13,3 +13,12 @@
 - **教訓**: ①**xcheckのpublish直前には必ず並走の最新コミットを再取得**——本セッションはまさに出版直前にaddendum 17（FINDING C13）が出ており、新規findingsの主張をcross-confirmationに格下げして重複出版を回避した（2レーン独立一致は交叉検証として価値が残る）②driver初版のgit blob SHA-1計算でNUL区切りをスペースにtypo（xlibは正しく\0）——blobOKが一斉にfalseになり即発覚・FIPSベクトルだけでは検出できない系統なので「正しい実装との差分比較」で検出 ③60秒program budgetに対するchunk設計: 1セッションあたり12-15 fetch/chunkが安全圏（run2で3回budget超過したが冪等再実行で損失ゼロ）④**wrapper banner混入には2系統ある**: fetch時偶発（再fetchで消える）と出版ファイル本体への焼き込み（再fetchでも残る）——nested manifest README行は後者だった。判定は再fetchで区別できる。
 - エピステミック状態: **11×11空盤はUNKNOWNのまま**・verdicts不消費・監査はkit輸送整合の検証で探索の再実行ではない・WIN/LOSS裁定はchain-owner専限・nodesはdf-pn ledger counts・check.py/build.py未実行（repo checkoutなし・慣例開示）・パソコン到達不可（scheduled task実行）。
 - **次回レジューム**: ①cohort C監査は並走がaddendum 17まで（done 235/309・heavy 34・idx 267 heavy再分類）——並走がさらに前進していれば引き続きxcheckポジション（addendum 17のFINDING C13-C16・修復・idx 220-268のサンプル再検証が次の対象）②owner action蓄積の確認: C12（e15両manifest repin）・C13（g-reconfig 2行repin）・C15/C16（addendum 17分）・sidon回転5行両manifest・nested README行（repin+banner除去）・C9 #13（e2-master README repin）③4137/4725残り行: 実行環境が回復すれば第三ホストesc（r2313..r2331・r2348..r2387）が本レーンの最優先・host_binのfull pin検証（36542394...）もその時に④heavy 34件はlight完走後。
+
+## Addendum 1 (0800z): addendum 17のFINDING C14/C15/C16第三者検証（全確認・キットaddendum 1出版）
+
+- キット出版後（07:54Z）、同一セッション内で並走addendum 17の残り3 findingsを同一手法（fetch+FIPS自己テスト済sha256・全fetchでgit blob SHA-1照合）で独立再検証。**3 findings全て確認**:
+- **C14確認（hesse-embedding-q-mod3-theorem-20261128）**: MANIFEST 10行はroot-level path表記だが、非README 9ファイルはscripts/（6）・out/（3）へ再配置済み。全10ファイルとも現行pathでroot-level pinと完全一致（10/10 OK・READMEも原pathで一致）→ content intact・path表記のみstaleのOK-RELOCATED確認。owner action: 9行のpath書き換え（pin不変）。
+- **C15確認（k1922-box-2-2-9-20261209）**: scripts/verify_grundy_mask_py.pyのmanifest pin `6e9410c9cc1105270da8b0496741e664fb...`に対し実hash `6e9410c9cc1105270da8b0496741e662fb...`、hex index 31（0-based）のみ不一致（pin '4' vs 実 '2'）・他63桁一致の1文字typoを機械確認。owner action: repin。
+- **C16確認（同キット）**: 4ログ行（quad_classify_22m.log・sbound_22m.log・verify_cross3_237_335_2210.log・verify_tau_2_2_10.log）が7種改行変換（raw・CRLF→LF・LF→CRLF・末尾改行strip/add・CRLF正規化strip/add）全てでpin不一致——push済み内容とは別内容（未pushローカル版からpin生成）を確認。2パス実行で全hash同一。owner action: push済みファイルから4行repin（または本来のログをrepush+repin）。
+- **出版**: キットaddendum 1として scripts/xcheck_addendum1.js + output/addendum1-addendum17-findings-xcheck.json + README addendum + MANIFEST再生成をpush、本ログに本addendum追記。
+- エピステミック状態: **11×11空盤はUNKNOWNのまま**・verdicts不消費・輸送整合検証のみ。
