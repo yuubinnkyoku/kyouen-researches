@@ -1770,7 +1770,7 @@
   "n58": {
    "forbidden": 42807,
    "n": 58,
-   "note": "k<=4 exhausted-none (sound 128-bit solver); k=5..11 pending; greedy min size 13 gives s(58)<=13 (minimal58.json, verified); no size-12 in 394,420 greedy trials; exhaustion chain running (para58_sound.out)",
+   "note": "k<=5 exhausted-none (sound 128-bit solver); k=6..11 pending; greedy min size 13 gives s(58)<=13 (minimal58.json, verified); no size-12 in 394,420 greedy trials; exhaustion chain running (para58_sound.out)",
    "points": 117,
    "s": null,
    "s_exact": false,
@@ -1784,6 +1784,11 @@
      "exhausted": true,
      "found": false,
      "nodes": 4173901
+    },
+    "5": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 86285423
     }
    },
    "witness_t_upper_bound": [
@@ -1876,11 +1881,22 @@
   "n61": {
    "forbidden": 49830,
    "n": 61,
-   "note": "greedy min size 14 gives s(61)<=14 (minimal61.json, verified); no size-13 in 357,668 greedy trials; exhaustion chain running (para61_sound.out)",
+   "note": "k<=4 exhausted-none (sound 128-bit solver); k=5..11 pending; greedy min size 14 gives s(61)<=14 (minimal61.json, verified); no size-13 in 357,668 greedy trials; exhaustion chain running (para61_sound.out)",
    "points": 123,
    "s": null,
    "s_exact": false,
-   "searches": {},
+   "searches": {
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 191644
+    },
+    "4": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 5099700
+    }
+   },
    "witness_t_upper_bound": [
     -59,
     -42,
@@ -1896,6 +1912,31 @@
     27,
     45,
     57
+   ]
+  },
+  "n62": {
+   "forbidden": 52331,
+   "n": 62,
+   "note": "greedy min size 14 gives s(62)<=14 (minimal62.json, verified); no size-13 in 337,893 greedy trials; exhaustion chain running (para62_sound.out)",
+   "points": 125,
+   "s": null,
+   "s_exact": false,
+   "searches": {},
+   "witness_t_upper_bound": [
+    -55,
+    -37,
+    -33,
+    -27,
+    -20,
+    -9,
+    -4,
+    5,
+    23,
+    28,
+    35,
+    43,
+    44,
+    58
    ]
   }
  }
