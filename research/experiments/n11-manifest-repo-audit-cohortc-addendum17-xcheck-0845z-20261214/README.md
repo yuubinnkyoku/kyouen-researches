@@ -73,3 +73,17 @@ Per-scope verdicts: output/xcheck-verdicts-0845z.jsonl (48 lines).
   pushed from read_file-extracted content and fetch-back verified.
 - Manifest format variants seen: standard 2-column, VARIANT-F 3-column
   "pin size path" (idx 257, k1927/k1928 family).
+
+## ERRATUM (2026-12-14 ~1000z): C17/C18 retracted
+
+FINDING C17 and FINDING C18 are RETRACTED as false positives. The 0930z
+third-party cross-check
+(n11-manifest-repo-audit-cohortc-addendum17-xcheck-0930z-20261214)
+byte-verified both published addendum 17 JSONL blobs against their
+MANIFEST pins (94d423c3... and 9511778d...), showed the alleged corrupt
+strings occur nowhere in the blobs, and confirmed byte-identity at every
+historical commit in this session's window. The false hex digits were
+produced by this session's own chunked fetch/reassembly path. Owner
+action candidate 1 (correct the JSONL pins) is CANCELLED and must not be
+executed. Owner action candidate 2 (idx 255 MISMATCH repairs) stands.
+See output/ERRATUM-C17-C18.md for the full retraction.
