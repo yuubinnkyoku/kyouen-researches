@@ -88,14 +88,17 @@ COROLLARY V2: G~_s = V(2s-2,1,1,0) -- K2299 is a slice of a slice
 COROLLARY V3 (census, computed): all 40 chains of the dominant
   cluster are V-instances (14 with (k,l)=(1,0), 26 with k>=2 or
   l>=1); the full V-scan of [1,111) is biconditional w.r.t. the
-  cap-20 region against the published pool (part E).  NEW (E2b):
-  the sorted-signature filter actually yields 45 published
-  chains; the 5 beyond the 40 differ in the POSITIONAL c_m
-  pattern, hence are not V under ANY parameters; they are len-3
-  unfitted chains whose 4 heads are W-slice V-states (W(3,2) at
-  m=15,17,19 and W(4,2) at m=16) and whose 11 tail states lie in
-  the published 592 remainder -- chains that EMANATE from the V
-  family but immediately leave it.
+  cap-20 region against the published pool (part E).  ERRATUM
+  (E2b, supersedes the 0158z claim): the sorted-signature filter
+  yields 45 published chains; the 5 beyond the 40 are DIAGONAL
+  V-chains (every one of their 15 member states solves uniquely
+  to V-parameters): 4 are a=2 anti-diagonals (k=1, l+h_d const;
+  heads are the l=0 corners W(3,2)/W(4,2)), 1 is the a=1
+  k-diagonal (p=3, h_d=0, k+l=3).  Census chains share states
+  (13 of the 15 diagonal members also lie in the 40 fixed-line
+  chains): the chain decomposition is a schema grouping, not a
+  partition.  inc along a diagonal is not quadratic in m, hence
+  the census inc fit is unfitted.
 COROLLARY V4 (cap regions, proved): V(p,k,a,l)(m) is present under
   cap c*m iff m^2 + 2(B-c)m + 2C <= 0 within the parity domain.
 
@@ -904,8 +907,9 @@ def part_e():
     # dominant ones are separated by V's POSITIONAL c_m pattern
     # [0,0,0,0,0,1/2,1/2,4] (B1,B2 endpoints constant in m, B3 hi and
     # cap lo growing as m/2, cap hi 4m). A chain with a different
-    # positional pattern cannot equal V(p,k,a,l) for ANY parameter
-    # values, since each V endpoint's m-coefficient is parameter-free.
+    # positional pattern cannot be a FIXED-(p,k,a,l) V line (each V
+    # endpoint's m-coefficient is parameter-free), but it can still
+    # be a DIAGONAL grouping of V-states (see the E2b erratum).
     dch = json.load(open("oneoff-structure.json"))["chains"]
     sig = [Fraction(0)] * 5 + [Fraction(1, 2), Fraction(1, 2),
                                Fraction(4)]
@@ -918,17 +922,67 @@ def part_e():
     extras = [c for c in sig4 if c not in vch]
     assert len(vch) == 40 and len(extras) == 5, \
         (len(vch), len(extras))
-    # the 5 extras: short (len 3) chains with unfitted inc forms.
-    # Every member state is a present cap-20 census state: each lies
-    # in the published 592 remainder, or (the 4 chain heads) is a
-    # W-slice V-state of the regenerated E0b census. So these chains
-    # EMANATE from the V family (their heads are W states) but their
-    # tails immediately leave it.
+    # the 5 extras: ERRATUM of the 0158z publish. These len-3 chains
+    # with unfitted inc forms are DIAGONAL chains of the V parameter
+    # lattice, not non-V chains: every member state solves uniquely
+    # to V-parameters. The earlier positional-pattern argument only
+    # rules out a chain being a FIXED-(p,k,a,l) line (l constant
+    # along the chain); a census chain can also run diagonally, with
+    # consecutive members at different (l,h_d) (resp. (k,l)) while
+    # the endpoint schema stays constant along the chain. 4 chains
+    # are a=2 anti-diagonals (k=1, p fixed, l+h_d constant, l
+    # increasing by 1 per step); 1 chain is the a=1 k-diagonal
+    # (p=3, h_d=0, k+l constant, k increasing by 1 per step).
+    def solve_V(st, m):
+        # unique V-template assignment of a 4-block state: the
+        # endpoint values force (p,k,a,l,h_d); all other relations
+        # are consistency checks.
+        (b1lo, b1hi), (b2lo, b2hi), (b3lo, b3hi), (c1, c2) = st
+        if c2 != 4 * m:
+            return None
+        p = -b1lo - 1
+        if p < 2:
+            return None
+        k = b1hi + p + 2
+        if k < 1:
+            return None
+        a = k - 1 - b2lo
+        if not 1 <= a <= p - 1:
+            return None
+        l = b2hi - k + 1 + a
+        if l < 0:
+            return None
+        if b3lo != k + l:
+            return None
+        h_d = b3hi - k - l
+        if h_d < 0:
+            return None
+        S = (k - 1) * (p + 1) + a
+        if c1 != m - 2 - p - S - l * (a + 1) - h_d:
+            return None
+        if m != 2 * h_d + m0_of(p, k, a, l):
+            return None
+        return (p, k, a, l, h_d)
+    # fixed-parameter lines of the 40 dominant chains
+    line_ms = {}
+    for cline in vch:
+        epl = [(Fraction(x[0]), Fraction(x[1])) for x in
+               cline["endpoint_forms"]]
+        pl = int(-epl[0][1] - 1)
+        kl = int(epl[1][1] + pl + 2)
+        al = int(kl - 1 - epl[2][1])
+        ll = int(epl[3][1] - kl + 1 + al)
+        line_ms[(pl, kl, al, ll)] = cline["ms"]
     n_extra_states = 0
     n_extra_w_heads = 0
-    w_heads = []
+    n_diag_states = 0
+    n_in_lines = 0
+    n_short_lines = 0
+    diag_desc = []
     for c in extras:
         assert c["inc_kind"] == "unfitted" and len(c["ms"]) == 3, c
+        params = []
+        states = []
         for m in c["ms"]:
             ep = [(Fraction(x[0]), Fraction(x[1])) for x in
                   c["endpoint_forms"]]
@@ -936,38 +990,68 @@ def part_e():
                              ep[2 * bidx:2 * bidx + 2])
                        for bidx in range(4))
             n_extra_states += 1
-            if st in pool592.get(m, set()):
-                continue
-            assert st in wset.get(m, set()), (m, st)
-            head = None
-            for p in range(2, 105):
-                if p + 7 > m:
-                    break
-                for aa in range(1, p):
-                    M0 = m0_of(p, 1, aa, 0)
-                    if M0 > m:
-                        break
-                    if (m - M0) % 2:
-                        continue
-                    h = (m - M0) // 2
-                    if V_state_int(p, 1, aa, 0, h)[0] == st:
-                        head = (p, aa)
-                        break
-                if head:
-                    break
-            assert head is not None, (m, st)
-            w_heads.append((head[0], head[1], m))
+            n_diag_states += 1
+            assert st in pool592.get(m, set()) \
+                or st in wset.get(m, set()), (m, st)
+            states.append(st)
+            v = solve_V(st, m)
+            assert v is not None, (c["ms"], m, st)
+            p, k, a, l, h_d = v
+            # each diagonal member also lies on its fixed-parameter
+            # line: either that line is one of the 40 chains (with m
+            # among its ms), or its cap-20 presence region is too
+            # short for the census (len < 3)
+            if (p, k, a, l) in line_ms:
+                assert m in line_ms[(p, k, a, l)], (p, k, a, l, m)
+                n_in_lines += 1
+            else:
+                assert len(region_ms(p, k, a, l, CAP_C, M20)) < 3, \
+                    (p, k, a, l)
+                n_short_lines += 1
+            params.append((p, k, a, l, h_d))
+        (p1, k1, a1, l1, h1), (p2, k2, a2, l2, h2), \
+            (p3, k3, a3, l3, h3) = params
+        assert p1 == p2 == p3, params
+        incs = [inc_frac(*params[i][:4], c["ms"][i])
+                for i in range(3)]
+        d1 = incs[1] - incs[0]
+        d2 = incs[2] - incs[1]
+        assert d1 != d2, (params, incs)
+        if a1 == 2 and k1 == 1:
+            # a=2 anti-diagonal: l+h_d constant, l walks up
+            assert k1 == k2 == k3 == 1 and a1 == a2 == a3 == 2, \
+                params
+            assert l1 + 1 == l2 and l2 + 1 == l3, params
+            assert h1 == h2 + 1 and h2 == h3 + 1, params
+            assert l1 + h1 == l2 + h2 == l3 + h3, params
+            assert (k1, l1) == (1, 0), params
+            assert states[0] in wset.get(c["ms"][0], set()), params
             n_extra_w_heads += 1
-    assert n_extra_states == 15 and n_extra_w_heads == 4, \
-        (n_extra_states, n_extra_w_heads)
-    log.append(f"E2b: the 5 remaining signature chains are NOT V for "
-               f"any parameters (different positional c_m pattern); "
-               f"all {n_extra_states} member states are present "
-               f"cap-20 census states: the {n_extra_w_heads} chain "
-               f"heads are W-slice V-states {w_heads} and the other "
-               f"{n_extra_states - n_extra_w_heads} lie in the "
-               f"published 592 remainder; these chains emanate from "
-               f"the V family but immediately leave it")
+            diag_desc.append(f"anti a=2 k=1 p={p1} l+h_d={l1+h1}")
+        else:
+            # a=1 k-diagonal: k+l constant at h_d=0, k walks up
+            assert a1 == a2 == a3 == 1 and h1 == h2 == h3 == 0, \
+                params
+            assert k1 + 1 == k2 and k2 + 1 == k3, params
+            assert l1 == l2 + 1 and l2 == l3 + 1, params
+            assert k1 + l1 == k2 + l2 == k3 + l3, params
+            diag_desc.append(f"kdiag a=1 p={p1} h_d=0 k+l={k1+l1}")
+    assert n_extra_states == 15 and n_extra_w_heads == 4 \
+        and n_in_lines == 13 and n_short_lines == 2, \
+        (n_extra_states, n_extra_w_heads, n_in_lines, n_short_lines)
+    log.append(f"E2b (erratum of the 0158z publish): the 5 remaining "
+               f"signature chains are DIAGONAL V-chains, and the "
+               f"earlier claim that they are NOT V for any parameters "
+               f"is RETRACTED; all {n_diag_states} member states "
+               f"solve uniquely to V-parameters ({diag_desc}); the "
+               f"{n_extra_w_heads} anti-diagonal heads are the l=0 "
+               f"corners W(p,2); {n_in_lines} members also lie in the "
+               f"40 fixed-line chains (census chains share states: "
+               f"the decomposition is a schema grouping, not a "
+               f"partition), {n_short_lines} lie on len<3 lines; "
+               f"inc along a diagonal is not quadratic in m "
+               f"(consecutive first differences differ), which is "
+               f"why the census inc fit is unfitted")
     n_w_chain = 0
     n_v_chain = 0
     chain_members = 0
@@ -1030,9 +1114,10 @@ def part_e():
     log.append(f"E3: coverage recount of the 797: L 72 + G 40 + "
                f"V {cov_v} (93 W-slice + {n_present_nonW} new) + "
                f"uncovered {cov_none} (was 592 before Theorem V; "
-               f"includes the {n_extra_states - n_extra_w_heads} "
-               f"non-V tail states of the E2b chains); the 26 "
-               f"non-W chains are exactly the new V members")
+               f"the 15 E2b diagonal-chain members are V-states "
+               f"counted in the V term, 11 via the remainder, 4 in "
+               f"the W-slice); the 26 non-W chains are exactly the "
+               f"new V members")
     # E4: sub-chain-length accounting for the non-W slice.
     ms_in_chains = set()
     for c in vch:

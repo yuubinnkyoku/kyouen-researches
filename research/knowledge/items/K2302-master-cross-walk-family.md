@@ -1,11 +1,11 @@
 ---
 id: K2302
-title: "s0マスタークロスウォーク族V(p,k,a,l)の到達可能性全称証明（Theorem V: 明示チェーンC(p,k,a,l,h)=(0,0),(0,1)×p,(1,1),[(1,2)×p,(1,1)]^(k−1),(1,2)×a,(2,2),[(2,3)×a,(2,2)]^l,(3,3)×hがW(m)→V(p,k,a,l)(m)=[−1−p,−p+k−2]∪[k−1−a,k+l−1−a]∪[k+l,k+l+h]∪[m−2−p−S−l(a+1)−h,4m]（S=(k−1)(p+1)+a・M0=p+5+(k−1)(p+1)+a+k+l(a+2)・m=2h+M0）の合法パスで、全merge/非merge/空性判定が6つのh×l部分定義域上無条件（合成座標S,T,rで全状態形式をaffine化・ボックス決定は真の曲線を含みsound・1002決定）・inc(V)=m²/2+(pk+al+a+1)m+(p+2)k(p−a−pk/2−al)+(a(a+2)/2)(1−l²)がFaulhaber恒等式とステップ和テレスコープの2独立導出で一致→r(V)=inc(V)が全q≥1,a≥1,k≥1,l≥0,h≥0で成立し任意cap Cでreachable⟺C≥inc公式）+ Corollary V1: W(p,a)=V(p,1,a,0)（K2301は(k,l)=(1,0)スライス・多項式恒等式）+ Corollary V2: G~_s=V(2s−2,1,1,0)（スライスのスライス・推移で証明）+ Corollary V3: 支配クラスタ40チェーン213状態すべてがV族（14 W+26 non-W・出版byte-exact再現・cap-20存在域双条件・244 present=93W+151新・797中356状態構造化で残441）+ E2b新観測: sorted signatureは実は45チェーンで残り5つは位置パターンが異なり任意パラメータでVでない（len-3 unfitted・頭部4状態はW(3,2)@{15,17,19}とW(4,2)@16のWスライスV状態・残り11状態は592 remainder内・V族から湧き出て即離脱するW-emanatingチェーン）"
+title: "s0マスタークロスウォーク族V(p,k,a,l)の到達可能性全称証明（Theorem V: 明示チェーンC(p,k,a,l,h)=(0,0),(0,1)×p,(1,1),[(1,2)×p,(1,1)]^(k−1),(1,2)×a,(2,2),[(2,3)×a,(2,2)]^l,(3,3)×hがW(m)→V(p,k,a,l)(m)=[−1−p,−p+k−2]∪[k−1−a,k+l−1−a]∪[k+l,k+l+h]∪[m−2−p−S−l(a+1)−h,4m]（S=(k−1)(p+1)+a・M0=p+5+(k−1)(p+1)+a+k+l(a+2)・m=2h+M0）の合法パスで、全merge/非merge/空性判定が6つのh×l部分定義域上無条件（合成座標S,T,rで全状態形式をaffine化・ボックス決定は真の曲線を含みsound・1002決定）・inc(V)=m²/2+(pk+al+a+1)m+(p+2)k(p−a−pk/2−al)+(a(a+2)/2)(1−l²)がFaulhaber恒等式とステップ和テレスコープの2独立導出で一致→r(V)=inc(V)が全q≥1,a≥1,k≥1,l≥0,h≥0で成立し任意cap Cでreachable⟺C≥inc公式）+ Corollary V1: W(p,a)=V(p,1,a,0)（K2301は(k,l)=(1,0)スライス・多項式恒等式）+ Corollary V2: G~_s=V(2s−2,1,1,0)（スライスのスライス・推移で証明）+ Corollary V3: 支配クラスタ40チェーン213状態すべてがV族（14 W+26 non-W・出版byte-exact再現・cap-20存在域双条件・244 present=93W+151新・797中356状態構造化で残441）+ E2b（0158z+e erratum訂正）: sorted signatureは45チェーンで残り5つはV族パラメータ格子の対角線チェーン——15メンバー全状態が一意にVパラメータに解ける（4本はa=2反対角線k=1・l+h_d一定で頭部はl=0コーナーW(p,2)、1本はa=1のk対角線p=3・h_d=0・k+l=3、incは対角線方向に非二次でcensusのunfitted分類を説明、censusチェーンは状態を共有するschema groupingで分割ではない）"
 kind: proposition
 status: proved
 date: 2026-12-14
 topics: [s0-parabola-moment-curve, boundary-families, master-cross-walk, exchange-graph, reachability, census-reconciliation, five-parameter-family, composite-coordinates]
-aliases: [theorem-V, master-cross-walk-family, corollary-V1-W-slice, corollary-V2-Gt-slice-of-slice, corollary-V4-cap-region, forty-chains-unified, w-emanating-chains]
+aliases: [theorem-V, master-cross-walk-family, corollary-V1-W-slice, corollary-V2-Gt-slice-of-slice, corollary-V4-cap-region, forty-chains-unified, diagonal-v-chains, e2b-erratum]
 relations:
   - type: extends
     target: K2301
@@ -18,11 +18,11 @@ relations:
     note: "K2297残課題②「ラダー外m²/2級二次族の完全分類」の最大塊（支配クラスタ40チェーン）を完全クローズ。census照合（Part E）: 全(p,k,a,l)（M0<111）・全有効m∈[1,111)で**V状態∈プール⟺inc≤20mが双条件的に一致**（244 present=93 Wスライス+151新・通過はV状態がQ/Q~/L/Gでないことの証明も含む: それらは2・3ブロックでV状態は4ブロック）。40チェーンはすべてVパラメータに解け（14が(k,l)=(1,0)=W・26がk≥2 or l≥1）・全端点形式・全フィットinc形式・全213メンバーmがbyte-exact再現・各チェーンのms==cap-20存在域。**797中356状態（L_k 72+G_s 40+V 244）が構造化済み**・残441（右分割4m+1族・左ドリフトslope−1/2族・負傾き族・multi-pass close族）。E4: 出版チェーンcensus（len≥3のみ報告）に構造上映らない26の非W Vメンバー（iso状態）を明示リスト"
   - type: related
     target: K2288
-    note: "**E2b新観測（computed）**: sorted signature [0,0,0,0,0,1/2,1/2,4]は実は**45チェーン**にマッチし、40以外の**5チェーンは位置c_mパターンが異なり任意パラメータでVでない**（Vの各端点のm係数はパラメータ非依存なので位置パターン差はV形式の全域否定）。いずれもlen-3 unfittedで、**15メンバー状態はすべてpresent cap-20 census状態**: 頭部4状態はWスライスV状態**W(3,2)@{15,17,19}・W(4,2)@16**（E0b再生93状態に所属）・残り11状態は出版592 remainder内。すなわちこれらは**V族から湧き出て即離脱するW-emanatingチェーン**: 頭部の後、ブロック2の頂点がslope-1/2で成長しブロック3の底がslope-1/2で上昇、capは固定底[t+3,4m]を保つ（新文法・次回の族化候補）+ 偶数パリティ変種（ブロック1頂点slope-1/2）1本。境界分解のone-offプール（833→797）の会計に変更なし・K2288のm≥111定理には影響しない"
+    note: "**E2b（computed・0158z+e erratum）**: sorted signature [0,0,0,0,0,1/2,1/2,4]は実は**45チェーン**にマッチし、40以外の**5チェーンはV族パラメータ格子の対角線チェーン**——**15メンバー全状態が一意にVパラメータに解ける**（0158z出版の「位置パターンが異なり任意パラメータでVでない」は**撤回**: 位置パターン引数は固定(p,k,a,l)ラインの否定でしかなく、censusチェーンは対角線方向にも走り得る）。構造: **4本はa=2反対角線**（k=1・p固定・l+h_d一定・lが1歩ずつ増加: p=3でl+h_d=2,3,4・p=4でl+h_d=2。頭部はl=0コーナー=**W(3,2)@{15,17,19}・W(4,2)@16**）、**1本はa=1のk対角線**（p=3・h_d=0・k+l=3: V(3,1,1,2)(16)→V(3,2,1,1)(18)→V(3,3,1,0)(20)）。**15状態のうち13は40固定ラインチェーンのメンバーとも共有**（censusチェーン分解はschema groupingで状態の分割ではない）・残り2状態（V(4,1,2,2)(20)・V(3,3,1,0)(20)）はlen<3ライン上。**incは対角線方向にmの二次式でない**（連続一次差分が異なる）のでcensusのincフィットはunfitted——分類の説明。E1/E2/E3/E4の数値は一切不変（状態レベル検証）・境界分解のone-offプール（833→797）の会計に変更なし・K2288のm≥111定理には影響しない"
 artifacts:
   - path: research/experiments/parabola-ddim-moment-curve-s0-master-walk-0158z-20261214/scripts/master_walk.py
     role: verifier
-    note: "Part X（inc閉形式をFaulhaberノルム恒等式X1とステップ和テレスコープX3の2独立導出でassert+W2スライス恒等式X2）・Part S（合成座標Poly環・6つのh×l部分定義域実行・SV0..SV7をラウンド指数iで帰納ステッチ・1002決定すべて無条件・合法性y−x≥1・空性/mergeはprep特化後のconst判定か厳密affineコーナー最小値）・Part B（出版byte-exact sym_applyで12,672チェーン+50 far-spot m≤4001）・Part E（出版592 remainderロード・E0b W93再生・E1全(p,k,a,l)双条件・E2b 5非Vチェーンの位置パターン否定とW頭部特定・E2 40チェーン213メンバー再現・E3被覆再会計797=72+40+244+441・E4 iso状態26リスト）。2回実行byte-identical・MASTER_WALK_OK"
+    note: "Part X（inc閉形式をFaulhaberノルム恒等式X1とステップ和テレスコープX3の2独立導出でassert+W2スライス恒等式X2）・Part S（合成座標Poly環・6つのh×l部分定義域実行・SV0..SV7をラウンド指数iで帰納ステッチ・1002決定すべて無条件・合法性y−x≥1・空性/mergeはprep特化後のconst判定か厳密affineコーナー最小値）・Part B（出版byte-exact sym_applyで12,672チェーン+50 far-spot m≤4001）・Part E（出版592 remainderロード・E0b W93再生・E1全(p,k,a,l)双条件・E2b 5対角線チェーンのV解・対角線構造・状態共有・inc非二次の全assert（0158z+e erratum版）・E2 40チェーン213メンバー再現・E3被覆再会計797=72+40+244+441・E4 iso状態26リスト）。2回実行byte-identical・MASTER_WALK_OK"
   - path: research/experiments/parabola-ddim-moment-curve-s0-master-walk-0158z-20261214/output/master-walk-log.json
     role: data
     note: "全1015機械チェック行（X:3, S:1003, B:2, E:7）の逐次記録"
@@ -31,7 +31,7 @@ artifacts:
     note: "名前ベース単項式の多変数多項式環（Fraction係数・subst・expand・affine_min）"
 ---
 
-# マスタークロスウォーク族V(p,k,a,l)の全称証明（Theorem V）、40チェーン統一、E2bのW-emanatingチェーン
+# マスタークロスウォーク族V(p,k,a,l)の全称証明（Theorem V）、40チェーン統一、E2b対角線Vチェーン（0158z+e erratum）
 
 ## 1. 対象と主張
 
@@ -41,7 +41,7 @@ d=2m・W=((0,m−1),(m+1,4m))・cap=20m。K2301（Theorem W）は支配クラス
 - **inc閉形式（2独立導出）**: **inc(V)=m²/2+(pk+al+a+1)m+(p+2)k(p−a−pk/2−al)+(a(a+2)/2)(1−l²)**（X1: Faulhaber恒等式、X3: ステップincの記号総和——両者が多項式として一致）。全ステップinc=2(y−x)+2≥4>0→**r(V(p,k,a,l)(m))=inc(V(p,k,a,l)(m))**→**任意cap CでV∈reachable(m,C)⟺C≥inc公式**（Corollary V4: 存在域m²+2(B−c)m+2C≤0）。
 - **Corollary V1/V2（proved）**: **W(p,a)=V(p,1,a,0)**（K2301はスライス・X2多項式恒等式）、**G~_s=V(2s−2,1,1,0)**（K2299はスライスのスライス・推移で証明）。V族の全称証明はTheorem W/Hの独立再検証を含む。
 - **Corollary V3（census・computed・[1,111)完備）**: 全(p,k,a,l)（M0<111）・全有効mで**V状態∈プール⟺inc≤20mが双条件**（244 present=93W+151新）。**40チェーンすべてがVパラメータに解ける**（14 W+26 non-W・213メンバーがbyte-exact再現・ms==cap-20存在域）。**797中356状態（L72+G40+V244）が構造化**され残441。E4: 出版censusに映らない26 iso状態を明示リスト。
-- **E2b新観測（computed）**: sorted signatureは**45チェーン**にマッチし、**5チェーンは位置パターンが異なり任意パラメータでVでない**。len-3 unfittedで、**頭部4状態はWスライスV状態（W(3,2)@{15,17,19}・W(4,2)@16）**・残り11状態は592 remainder内——**V族から湧き出て即離脱するW-emanatingチェーン**。頭部の後、ブロック2頂点がslope-1/2成長しブロック3底がslope-1/2上昇しcapは固定底[t+3,4m]を保つ（新文法・次回の族化候補）+偶数変種1本。
+- **E2b（computed・0158z+e erratum訂正）**: sorted signatureは**45チェーン**にマッチし、残り**5チェーンはV族パラメータ格子の対角線チェーン**——**15メンバー全状態が一意にVパラメータに解ける**。0158z出版の「位置パターンが異なり任意パラメータでVでない」は**撤回**（位置パターン引数は固定(p,k,a,l)ラインの否定でしかない）。**4本はa=2反対角線**（k=1・p固定・l+h_d一定・頭部はl=0コーナーW(3,2)@{15,17,19}・W(4,2)@16）、**1本はa=1のk対角線**（p=3・h_d=0・k+l=3）。**13状態は40固定ラインチェーンと共有**（census分解はschema groupingで分割ではない）・2状態はlen<3ライン上。**incは対角線方向に非二次**（連続一次差分が異なる）→censusのunfitted分類の説明。E1〜E4の数値は不変。
 
 ## 2. 証明方法
 
@@ -49,7 +49,7 @@ d=2m・W=((0,m−1),(m+1,4m))・cap=20m。K2301（Theorem W）は支配クラス
 
 ## 3. 未解決・次課題
 
-- **E2bの5チェーンの族化**（次の最有力標的）: 頭部W(p,2)・ブロック2頂点/ブロック3底のslope-1/2成長・固定底cap [t+3,4m]の文法。W(3,2)・W(4,2)頭部の4实例+偶数変種1本。到達可能性チェーン構成が本体。
-- 残441状態の族分解（右分割4m+1族・左ドリフトslope−1/2族・負傾き族・multi-pass close族）。K2297残課題②の完結条件は「797全状態の族化」で、E2bチェーンの11 tail状態もここに含まれる。
+- **対角線構造の一般化**（E2b erratumが開いた次課題）: censusの446チェーン中に他のsignatureの対角線チェーンがあるか。a=2反対角線はmがlあたり+2で歩むためcap-20 censusにlen≥3で現れる（p=5以上・l+h_d≥5の長い反対角線がcensus範囲外でどこまで伸びるか）。a=1のl対角線はmが+1でパリティを跨ぐためcensusに現れない予想（262はk対角線）。対角線方向のinc一般式（lをmの関数として代入した非二次形）の導出。
+- 残441状態の族分解（右分割4m+1族・左ドリフトslope−1/2族・負傾き族・multi-pass close族）。K2297残課題②の完結条件は「797全状態の族化」。
 - V族とL_k/G_sのinc階層の代数関係（iso-inc補題のV版）、swap対称性W(p,a)=W(a−1,p+1)のV版。
 - 2259z2 kitのoneoff_structure.py fit_quadratic符号バグ修正は依然未実施（K2299 part Fでerratum記録済み・出版JSONはデータ正確）。

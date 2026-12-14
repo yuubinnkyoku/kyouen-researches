@@ -1,6 +1,6 @@
 # Theorem V: the master cross-walk family V(p,k,a,l) (s0, 0158z);
 # all 40 dominant-cluster chains unified; universal reachability;
-# 5 W-emanating signature chains identified beyond the family
+# ERRATUM 0158z+e: the 5 extra signature chains are DIAGONAL V-chains
 
 Kit date: 2026-12-14 (fast lane, s0 parabola moment curve),
 continuation of the 0110z session (K2301 Theorem W; its Addendum 2
@@ -107,19 +107,28 @@ proved universally.
    listed explicitly.  (E3) Coverage recount of the 797: L 72 +
    G 40 + V 244 (93 W-slice + 151 new) + uncovered 441 (was 592
    before Theorem V).
-5. **NEW observation (E2b)**.  The 5 remaining sorted-signature
-   chains are NOT V under ANY parameters (their positional c_m
-   pattern differs; each V endpoint's m-coefficient is
-   parameter-free).  They are len-3 unfitted chains whose 15
-   member states are all present cap-20 census states: the 4
-   chain heads are W-slice V-states -- W(3,2) at m=15,17,19 and
-   W(4,2) at m=16 -- and the other 11 tail states lie in the
-   published 592 remainder.  These chains EMANATE from the V
-   family (their heads are W states) but immediately leave it:
-   after the head, block 2 grows a slope-1/2 top and block 3 a
-   slope-1/2 bottom while the cap keeps a FIXED bottom [t+3,4m]
-   -- a new grammar (candidate family for the next run), plus
-   one even-parity variant with a slope-1/2 FIRST block top.
+5. **ERRATUM of the 0158z E2b observation (corrected result)**.
+   The 5 remaining sorted-signature chains are DIAGONAL chains of
+   the V parameter lattice: every one of their 15 member states
+   solves uniquely to V-parameters.  The 0158z claim that they are
+   NOT V under any parameters is RETRACTED -- the positional-
+   pattern argument only rules out a chain being a FIXED-(p,k,a,l)
+   line; a census chain can also run diagonally through the
+   lattice with consecutive members at different (l,h_d) (resp.
+   (k,l)) while the endpoint schema stays constant along the
+   chain.  Structure: 4 chains are a=2 anti-diagonals (k=1, p
+   fixed, l+h_d constant, l up by 1 per step: p=3 with l+h_d=2,3,4
+   and p=4 with l+h_d=2); their heads are the l=0 corners
+   W(3,2)@{15,17,19} and W(4,2)@16.  1 chain is the a=1
+   k-diagonal (p=3, h_d=0, k+l=3): V(3,1,1,2)(16) ->
+   V(3,2,1,1)(18) -> V(3,3,1,0)(20).  13 of the 15 members also
+   lie in the 40 fixed-line chains (census chains share states:
+   the decomposition is a schema grouping, not a partition); the
+   other 2 (V(4,1,2,2)(20), V(3,3,1,0)(20)) lie on len<3 lines.
+   inc along a diagonal is not quadratic in m (consecutive first
+   differences differ), which is exactly why the census inc fit
+   is unfitted.  The E1/E2/E3/E4 numbers are unchanged (they are
+   state-level); only the E2b interpretation was wrong.
 
 ## Concrete cross-check (part B)
 
@@ -139,7 +148,8 @@ cross_walk.py (4260a184...), q20_extract.py (de8329e2...),
 oneoff-structure.json (12f135d8...), crosswalk-partE.json
 (f9025475...).  No drift; no repo checkout was made (connector
 access only); the verifier was executed twice with byte-identical
-output logs (md5 7d0b5a3f...).
+output logs (md5 68492015... after the E2b erratum fix; the
+pre-erratum 0158z log was 7d0b5a3f...).
 
 ## Epistemic status
 
@@ -147,9 +157,12 @@ Theorem V parts (a),(b),(c) and Corollaries V1/V2/V4: PROVED
 (symbolic polynomial verification over the exact step domains in
 the composite-coordinate ring; induction stitching; all decisions
 unconditional on each run domain; the inc closed form derived
-twice independently).  Corollary V3 and observation E2b:
-computed (finite complete enumeration on [1,111),
-machine-verified per m, biconditional both directions).  The
+twice independently).  Corollary V3: computed (finite complete
+enumeration on [1,111), machine-verified per m, biconditional
+both directions).  E2b: computed, and CORRECTED by this erratum
+(the 5 extra chains are diagonal V-chains; all 15 member states
+solve uniquely to V-parameters; the 0158z "not V under any
+parameters" claim is retracted).  The
 off-family remainder (441 states: right-split 4m+1, left-drift
 slope-1/2, negative-slope, multi-pass close families) is NOT
 covered and stays one-off.  11x11 empty board: UNKNOWN,
