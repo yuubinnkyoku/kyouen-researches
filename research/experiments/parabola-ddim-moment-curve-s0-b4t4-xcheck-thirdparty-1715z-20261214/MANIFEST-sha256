@@ -1,0 +1,23 @@
+# Kit: parabola-ddim-moment-curve-s0-b4t4-xcheck-thirdparty-1715z-20261214
+# Verifier: scripts/xcheck_b4t4.py  (XCHECKB4T4_OK checks=3052
+# failures=0 findings=2, two runs byte-identical on stdout/stderr,
+# ~2 s; stderr empty)
+00d15996d1912b0e1f0f2bcfb7a664288aed5fbf56d540bd5860d8638294a34c  scripts/xcheck_b4t4.py
+b4cbf5cc6131ce5f1691a522bc3d52e0e392e1ff0dc5c4c0b25bfa0ad695bacc  output/xcheck_b4t4_output.json
+bc1cbd6c4d5f5ab10d7f0dd575faed8bca1f7823e80891e0ae106350add79f0a  output/xcheck_b4t4_stdout.txt
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/xcheck_b4t4_stderr.txt
+
+#
+# README (this kit):
+17eaf959779613fdc384553dc8bcfb963c1433db7720b7f15361d4098e30c425  README.md
+# Dependencies (published, pinned; all transport-verified at X0):
+#   the target b4t4 kit (K2344) and its own pinned dependencies:
+5f07de6ed4bb626d163b5cb38a41cf49fc99463f8e9b768e95abc022ad9c863b  ../parabola-ddim-moment-curve-s0-l3-b4t4-universal-1700z-20261214/scripts/l3_b4t4.py
+cb4f43e3bddf2785ab590e7faf36190515f0b859f10674499a64e29b9c391f42  ../parabola-ddim-moment-curve-s0-l3-b4t4-universal-1700z-20261214/output/b4t4_output.json
+d4255d4b59281a23aa9aa41241efe94bebee51e527262b238bafbb3995bb32b5  ../parabola-ddim-moment-curve-s0-l3-b4t4-universal-1700z-20261214/output/l3_b4t4_stdout.txt
+4b076a25aacd66d53a8a6778b4e459f62753cabacc5c7afe5648770584af4f9f  ../parabola-ddim-moment-curve-s0-l3-b4t4-universal-1700z-20261214/README.md
+de8329e27bb7becc823d7fd6c0371df656feb7468cf808069fee5fb20104e191  ../parabola-ddim-moment-curve-s0-l3-dx-ds-universal-0930z-20261214/scripts/q20_extract.py
+f2cee9c7ade81b1953c75563a947c9b96eceee1cb9ae47d6c2588e1a0a73ea65  ../parabola-ddim-moment-curve-s0-l3-dx-ds-universal-0930z-20261214/scripts/pair_push_family.py
+7dd6ffac4f3652a7b904537efdb371e2fd794d7523e8132371101da697704055  ../parabola-ddim-moment-curve-s0-l3-dx-ds-universal-0930z-20261214/scripts/family_visibility.py
+1ade95ab65e626726428efc9b4a42f2c0374099dcc416a8e6cbc1d5577b3c152  ../parabola-ddim-moment-curve-s0-l3-dx-ds-universal-0930z-20261214/scripts/anchor_ladders.py
+c32c178b9cb983110f2c1660a1c3637158d13d8b00aa6074069b35fd7aacb01d  ../parabola-ddim-moment-curve-s0-b4-residual-1145z-20261214/output/b4-log.json
