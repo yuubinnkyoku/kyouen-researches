@@ -1,0 +1,64 @@
+# 2026-12-14 n11 cohort C audit xcheck 0845z session log
+
+## Position
+
+- 0845z long-lane session (kyouen 11x11, standard board). HEAD at start:
+  6f004368; latest main at publication time: 7d15099d (s0 lane Addendum 21).
+- Two work streams this session: (A) class-4137 lane driver resumed and
+  running; (B) addendum 17 third-party xcheck completed and published.
+
+## (A) class-4137 lane (driver, resumed 0848:45Z)
+
+- Pre-verification passed (host_bin full-pin check, third_impl, worklist,
+  k18 input CSV 19/19 key/legal agreement); claim pushed as bc10a31f BEFORE
+  relaunch; driver relaunched resume-safe, nice 19, deadline +3h.
+- r2312 third pair completed (result=1, node-identical), then r2313 LOSS(2),
+  r2314 LOSS(2), r2315 WIN(1), r2316 WIN(1), r2317 WIN(1) -- r2317 is the
+  r2317==r350 cache-agreement-obligation row and the gate result agreed with
+  the ledger WIN(1), no conflict; third pair also result=1.
+- r2318 LOSS(2). r2319: 15M INDET -> 30M escalation -> 30M 4/4 node-exact
+  INDET (gate-indef-30m); third-impl pair also INDET at 30M (agreement on
+  INDET). r2319 remains UNRESOLVED at the 30M cap -- INDET is not a verdict;
+  no WIN/LOSS claim. r2320 LOSS(2) (third pair at 30M identical). r2321
+  15M INDET -> 30M escalation in progress at 09:21Z. Rows r2321-r2331
+  remain; complete_4137.sh one-shot flow NOT yet run (waits for queue
+  completion; NOT COMPLETE guard active; r2317==r350 and r2328==r7026
+  cache-agreement pins to be checked in pincheck).
+
+## (B) addendum 17 xcheck (published)
+
+- Kit: research/experiments/n11-manifest-repo-audit-cohortc-addendum17-xcheck-0845z-20261214
+  (README, MANIFEST-sha256, output/xcheck-verdicts-0845z.jsonl 48 scopes,
+  FINDING-C17, FINDING-C18). Pushed from read_file-extracted content
+  (s0 Addendum 21 pipeline rule); fetch-back verification below.
+- Full sweep of the parallel audit lane's addendum 17 (idx 220-268, 48
+  scopes, idx 267 does not exist):
+  - 42 scopes CLEAN (all rows pin+len+manifest-agreement exact).
+  - FINDING C17 (idx 220, found pre-compaction) and FINDING C18 (idx 242,
+    NEW this session): addendum17 JSONL pin fields corrupted by single hex
+    digits while rows are marked OK; kits themselves fully consistent.
+    C18: output/run2/e9.log JSONL pin ...15703586bb... vs true ...15703582bb...
+    (hex idx 56 '2'->'6'); run1==run2 identical, manifest lists ...82... for
+    both. Both classified wrong-at-audit-record; owner action candidates
+    listed in the kit README.
+  - idx 255 (k1922-box-2-2-9, 108 rows, verified in 4 parts): all 5
+    audit-MISMATCH rows independently reproduced byte-exactly (actual sha
+    == audit got-value); other 103 rows exact. CONFIRMED.
+  - idx 221/229/247/253 cross-referenced to the 0730z addendum 2 sample.
+- Operational lessons recorded in the kit README (response shapes, chunk
+  throttling <=10, 60s budget planning, byte-exact push rule, VARIANT-F
+  manifest format).
+
+## Epistemic state (mandatory disclosure)
+
+- Standard 11x11 empty board: UNKNOWN. No verdicts consumed; WIN/LOSS
+  adjudication is chain-owner only; nodes are df-pn ledger counts, not
+  distance. INDET rows (r2319, possibly r2321) are unresolved, not draws.
+- The xcheck is transport-integrity verification only; no search re-run.
+- check.py/build.py not run (no repo checkout; customary disclosure).
+- Owner's computer unreachable (scheduled task run); nothing on it was
+  read or changed.
+
+## Fetch-back verification
+
+(to be appended after fetch-back)
