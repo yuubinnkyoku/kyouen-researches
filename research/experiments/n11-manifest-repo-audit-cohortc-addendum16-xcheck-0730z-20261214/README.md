@@ -191,3 +191,26 @@ Machine record: output/addendum1-addendum17-findings-xcheck.json
 (full per-file hashes, pins, transform tables, fetch banner blob
 SHA-1s); driver: scripts/xcheck_addendum1.js (same sha256 lib;
 C14/C15 single deterministic pass, C16 double-run identical).
+
+## Addendum 2 (0800z): addendum 17 kit self-verification + idx 221/229 sample xcheck
+
+- addendum 17 kit (n11-manifest-repo-audit-cohortc-restart-
+  addendum17-0800z-20261214) self-verification: all 6 pinned files hash
+  exactly to their MANIFEST pins (6/6 OK; manifest sha256 d199c67e...).
+- idx 221 (e2-span111-branch-orbits-20261209, audit status OK): full
+  independent re-verification — manifest sha256 and length match the audit
+  record (068d024b..., 820 bytes), all 9 rows hash-match their manifest
+  pins with byte counts identical to the audit's gotLen (9/9 OK).
+- idx 229 (e3-neither-patterns-20261209, audit status OK): full
+  independent re-verification — manifest sha256/length match (3ecffc95...,
+  1566), all 15 rows hash-match (15/15 OK). Cross-finding consistency:
+  the manifest's search-4.log pin afe250a6... is exactly the true pin
+  that the malformed 65-hex row in the e15 kit (FINDING C12) should have
+  carried.
+- idx 247/253 (the C13/C14 scopes): the addendum 17 audit records agree
+  with this kit's own C13 cross-confirmation and addendum 1 C14
+  verification, including identical effective pins (4073056e/c4447ca7)
+  and identical byte counts — no re-fetch needed.
+
+Machine record: output/addendum2-addendum17-sample-xcheck.json; driver:
+scripts/xcheck_addendum2.js (same sha256 lib; single deterministic pass).
