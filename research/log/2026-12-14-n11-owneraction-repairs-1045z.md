@@ -48,3 +48,11 @@
 - **方法・結果**: Addendum 2/3と同一手順。**XCHECK PASS**: X1 対象5/5・dep-0930z 9/9・dep-1000z 1/1 全pin一致。X2: l3_tb1s_proof.py exit 0、再生成 tb1sproof-log.json（eedd7cdc...）は出版blobとbyte-identical。X3: stdoutは出版run1.logと最終"wrote"行含めbyte-identical、run1==run2確認。X4: headline 2/2（TB1SPROOF_OK checks=61・T8 census biconditional行）。driver xcheck_tb1s.py 2回実行byte-identical（6d7ea25b...）。TB1*証明はcensus(m)（BFSその場計算）を使うがload_dump()非依存（データファイル不要）。
 - **出版**: `research/experiments/s0-l3-tb1s-1130z-thirdparty-xcheck-1135z-20261214/`（README + scripts/xcheck_tb1s.py + output 3ファイル + MANIFEST-sha256）。READMEに読み取り経路incidentの詳細を記載。fetch-back pin検証実施。
 - **エピステミック状態**: 11×11空盤はUNKNOWNのまま。verdicts不消費。
+
+## Addendum 5 (~11:55Z): K2323（1040z MASTER全称証明キット）の第三者xcheck — XCHECK PASS・キット出版
+
+- **対象**: `parabola-ddim-moment-curve-s0-l3-master-universal-1040z-20261214/`（K2323: MASTER族全称記号証明。K2320 computed→proved。10 lemma+20 seam+14 domain check+replay/census/DX identity、57 checks）。
+- **方法・結果**: Addendum 2-4と同一手順。**XCHECK PASS**: X1 対象5/5・dep-0930z 9/9・dep-1000z 1/1 全pin一致。X2: l3_master_proof.py exit 0（約7.2秒）、再生成 masterproof-log.json（d5172c18...）は出版blobとbyte-identical。X3: stdoutは出版run1.logと最終"wrote"行含めbyte-identical、run1==run2確認。X4: headline 2/2（MASTERPROOF_OK checks=57・T8 census biconditional: 23220 members m<=110, visible=79, failures=0）。driver xcheck_masterproof.py 2回実行byte-identical（103773d8...）。MASTER証明もload_dump()非依存。
+- **出版**: `research/experiments/s0-l3-masterproof-1040z-thirdparty-xcheck-1150z-20261214/`（README + scripts/xcheck_masterproof.py + output 3ファイル + MANIFEST-sha256）。fetch-back pin検証実施。
+- **セッション累計（第三者検証の網羅状況）**: 本セッションで K2323（MASTER）・K2324（J+N）・K2325（TB2）・K2326（TB1*）の全称証明キット4本と、1045z xcheckキットのメタ検証を完了。residue-67のgrammar側の証明キットのうち第三者再実行検証がまだなのは **K2322（1040z sporadic 7族証明）と K2327（1230z DZ q=1）** の2本（いずれも次回セッション候補）。1045z xcheckはK2320/K2321のcomputed結果を検証済み。
+- **エピステミック状態**: 11×11空盤はUNKNOWNのまま。verdicts不消費・WIN/LOSS裁定はchain-owner専限。
