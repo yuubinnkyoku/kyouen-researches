@@ -329,3 +329,66 @@ Epistemic state (unchanged): 11x11 empty board UNKNOWN; verdicts
 not consumed; check.py/build.py not run (no repo checkout,
 fast-lane convention); user's computer unreachable (scheduled
 task).
+
+## Result 6 (1815z continued): the PARAMETRIC unification of the four ellipsoid instances (new K item K2351)
+
+Claim (continued): the four published ellipsoid instances
+(K2347, K2348, K2349, K2350) are re-derived through ONE
+parametric code path, establishing the canonical-scaling law
+N = alpha^2 and the integrality law alpha^2*e+ in Z, and
+recording the spectral table with the K2350 streak break as a
+row.  Settles K2350 next-tasks (b) and (c) simultaneously.
+Zero import; the four published kit output JSONs are
+sha256-pinned and provide the expected records.
+
+**ELLIPSOIDPARAM4_OK checks=99 failures=0**, three runs
+byte-identical (stdout / stderr empty / output JSON), < 2 s
+per run, exact integer/Fraction arithmetic throughout (no
+floats).
+
+- **Parametric pipeline (proved)**: every instance has the
+  shape g(v) = const + l^T v - v^T A v with A symmetric integer
+  positive definite (k = 3 or 2); the SAME code path derives
+  c = (1/2)A^{-1}l, alpha = the MINIMAL center-denominator lcm
+  (minimality machine-checked per prime), e+ = const + c^T A c,
+  the identity N*g = alpha^2*e+ - w^T A w with w = alpha(v-c),
+  the parity w = -alpha*c (mod alpha), the rigorous box via
+  lambda_lower = det(A)/trace(A)^(k-1) <= lambda_min(A), and
+  the COMPLETE enumeration of S with two membership paths.
+- **L1 (canonical scaling law N = alpha^2, M = A)**: the
+  published identity scales are exactly alpha^2 (1, 2, 10, 4
+  -> 1, 4, 100, 16), and the w-coordinate matrix is A itself:
+  the four published identities are ONE parametric theorem
+  with four instantiations.
+- **L2 (integrality law)**: alpha^2*e+ is an integer in every
+  instance (110, 518, 6890, 946).
+- **L3 (spectral table)**: lambda_min = 1, 1, 1, 2-sqrt2 -- the
+  K2350 streak break is now a machine-checked table row.
+- **L4 (parity law)**: w = -alpha*c (mod alpha) on ALL of S in
+  every instance (the structural reason the sweep is a
+  sublattice sweep).
+- **L5 (gap table)**: e+ - max_S g = 0, 3/2, 9/10, 1/8.
+- **Re-derivations equal to the published records**: |S| =
+  2491/1990/95/133; g=0 shells 144/108/EMPTY/4 with the shell
+  POINT SETS byte-equal to the pinned per-kit JSON records;
+  lattice maxima 110@UNIQUE/128@6/68@3/59@UNIQUE with the
+  maximizer sets byte-equal; the two 2-D wedge intersections
+  re-derived (exactly 4 and exactly 6 pairs); the two 3-D
+  wedge counts (14, 2) are pinned tie-ins (their wedge
+  definitions are stated in their own kits, not re-derived
+  here -- disclosed).
+
+Published: kit
+`research/experiments/parabola-ddim-moment-curve-s0-l3-ellipsoid-parametric-unify-1815z-20261214/`
+(verifier + output JSON + 2 run logs + 2 empty stderr + README
++ MANIFEST-sha256, 8 files), K item
+`research/knowledge/items/K2351-ellipsoid-parametric-unify.md`
+(status proved, computed parts labeled), cross-walk Addendum 60.
+
+FINDINGS: none.  All four pinned per-kit records reproduced
+exactly.
+
+Epistemic state (unchanged): 11x11 empty board UNKNOWN;
+verdicts not consumed; check.py/build.py not run (no repo
+checkout, fast-lane convention); user's computer unreachable
+(scheduled task).
