@@ -1,0 +1,108 @@
+{
+ "results": {
+  "x1": [
+   {
+    "kit": "parabola-ddim-moment-curve-s0-l3-tb1s-universal-1130z-20261214",
+    "mismatch": 0,
+    "missing": 0,
+    "ok": 5,
+    "rows": [
+     {
+      "path": "README.md",
+      "status": "OK"
+     },
+     {
+      "path": "scripts/l3_tb1s_proof.py",
+      "status": "OK"
+     },
+     {
+      "path": "output/tb1sproof-log.json",
+      "status": "OK"
+     },
+     {
+      "path": "output/run1.log",
+      "status": "OK"
+     },
+     {
+      "path": "output/run2.log",
+      "status": "OK"
+     }
+    ]
+   },
+   {
+    "kit": "parabola-ddim-moment-curve-s0-l3-dx-ds-universal-0930z-20261214",
+    "kit_role": "dep-0930z",
+    "mismatch": 0,
+    "missing": 0,
+    "ok": 9,
+    "rows": [
+     {
+      "path": "scripts/q20_extract.py",
+      "status": "OK"
+     },
+     {
+      "path": "scripts/pair_push_family.py",
+      "status": "OK"
+     },
+     {
+      "path": "scripts/anchor_ladders.py",
+      "status": "OK"
+     },
+     {
+      "path": "scripts/family_visibility.py",
+      "status": "OK"
+     },
+     {
+      "path": "scripts/l3_cover.py",
+      "status": "OK"
+     },
+     {
+      "path": "scripts/l3_stk.py",
+      "status": "OK"
+     },
+     {
+      "path": "scripts/l3_resid.py",
+      "status": "OK"
+     },
+     {
+      "path": "scripts/l3_dx.py",
+      "status": "OK"
+     },
+     {
+      "path": "scripts/l3_dxe_core.py",
+      "status": "OK"
+     }
+    ]
+   },
+   {
+    "kit": "parabola-ddim-moment-curve-s0-l3-master-family-1000z-20261214",
+    "kit_role": "dep-1000z",
+    "mismatch": 0,
+    "missing": 0,
+    "ok": 1,
+    "rows": [
+     {
+      "path": "scripts/l3_master.py",
+      "status": "OK"
+     }
+    ]
+   }
+  ],
+  "x2": {
+   "TB1S": {
+    "exit_code": 0,
+    "headlines_expected": 2,
+    "headlines_missing": [],
+    "machine_log_byte_identical": true,
+    "machine_log_published_sha256": "eedd7cdcfcc768a919f957b9f0e507fb1731cfd64bb3fc91843c9c1030b92ed0",
+    "machine_log_rerun_sha256": "eedd7cdcfcc768a919f957b9f0e507fb1731cfd64bb3fc91843c9c1030b92ed0",
+    "published_run1_eq_run2": true,
+    "script": "scripts/l3_tb1s_proof.py",
+    "stderr_tail": "",
+    "stdout_full_identical_same_layout": true,
+    "stdout_identical_ex_wrote_line": true
+   }
+  }
+ },
+ "verdict": "PASS"
+}

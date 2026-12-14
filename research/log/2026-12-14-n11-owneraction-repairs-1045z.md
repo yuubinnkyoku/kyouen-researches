@@ -40,3 +40,11 @@
 - **出版時の並走競合**: 初回push（~11:24Z）は4137 laneの完了キット出版（022af50c/bdbb69bc、11:08Z）と競合しnon-fast-forwardで失敗。セッションログを再取得して再push（競合はlog行の追加のみで内容衝突なし）。4137 laneはLANE4137_DONE 10:39:07Zで完走・完了キット出版済み（収穫はlane所有インスタンスが実施、本レーンの再開①は解消）。
 - **出版**: `research/experiments/s0-l3-tb2-1130z-thirdparty-xcheck-1120z-20261214/`（README + scripts/xcheck_tb2.py + output 3ファイル + MANIFEST-sha256）。fetch-back pin検証実施。
 - **エピステミック状態**: 11×11空盤はUNKNOWNのまま。verdicts不消費。
+
+## Addendum 4 (~11:45Z): K2326（1130z TB1*証明キット）の第三者xcheck — XCHECK PASS・キット出版 + 読み取り経路腐敗の3例目（repo欠陥なし・手順の有効性実証）
+
+- **対象**: `parabola-ddim-moment-curve-s0-l3-tb1s-universal-1130z-20261214/`（K2326: TB1*族の全称記号証明・computed→proved昇格。T8 census biconditional: 376 TB1* members m<=110, visible=12, failures=0）。
+- **読み取り経路腐敗の3例目（重要・repo欠陥なし）**: 対象キットMANIFESTの初期fetchで `output/tb1sproof-log.json` 行のpinが63文字（先頭'e'脱落・eedd7cdc...→edd7cdc...）として返り、一時「malformed pin FINDING（C12-class）」を疑った。しかしAddendum 1で定めた手順（FINDING記録前のmanifest再fetch）に従いmanifestを5回再fetchしたところ、5回とも同一（git blob 4c3f8fa1・安定）で真のpinは64文字 `eedd7cdcfcc768a919f957b9f0e507fb1731cfd64bb3fc91843c9c1030b92ed0` であり、実際のblob hash（bash sha256sumで独立確認）と完全一致。**63文字pinはこちらの読み取り経路の腐敗**（chunked-fetch reassembly defect・C17/C18-class・本セッション3例目: sha256-inc.js → xcheck-log.json pin → 本件）。**Addendum 1手順が偽FINDINGの出版を実際に防止した実証例**。なお2例目と3例目はいずれも「先頭付近の1文字脱落」型で、chunk境界での文字脱落が示唆される。
+- **方法・結果**: Addendum 2/3と同一手順。**XCHECK PASS**: X1 対象5/5・dep-0930z 9/9・dep-1000z 1/1 全pin一致。X2: l3_tb1s_proof.py exit 0、再生成 tb1sproof-log.json（eedd7cdc...）は出版blobとbyte-identical。X3: stdoutは出版run1.logと最終"wrote"行含めbyte-identical、run1==run2確認。X4: headline 2/2（TB1SPROOF_OK checks=61・T8 census biconditional行）。driver xcheck_tb1s.py 2回実行byte-identical（6d7ea25b...）。TB1*証明はcensus(m)（BFSその場計算）を使うがload_dump()非依存（データファイル不要）。
+- **出版**: `research/experiments/s0-l3-tb1s-1130z-thirdparty-xcheck-1135z-20261214/`（README + scripts/xcheck_tb1s.py + output 3ファイル + MANIFEST-sha256）。READMEに読み取り経路incidentの詳細を記載。fetch-back pin検証実施。
+- **エピステミック状態**: 11×11空盤はUNKNOWNのまま。verdicts不消費。
