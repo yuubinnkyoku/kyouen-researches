@@ -169,6 +169,56 @@ type mismatch in the fw-log comparison was also caught by
 the kit's own byte-equality check and fixed before
 publication.
 
+## Outcome 3 (1915z): Proposition G -- the general shift-negativity argument, K2356 next-tasks (b)(c) settled (K2357)
+
+**WEDGESHIFTNEG_OK checks=53 failures=0**, three runs
+byte-identical (stdout / stderr empty / output JSON), < 1 s
+per run, zero import, exact integer/Fraction arithmetic.
+Kit published at
+`research/experiments/parabola-ddim-moment-curve-s0-l3-wedge-shift-negativity-1915z-20261214/`,
+K item `research/knowledge/items/K2357-wedge-shift-negativity.md`,
+cross-walk Addendum 66.
+
+- **Proposition G (proved, hand proof)**: with g(v) = e+ -
+  (v-c)^T A (v-c), the common wedge W and its W-minimum
+  m = (3,2,1), if (G1) all entries of A are nonnegative
+  and (G2) the three vertex shifts
+  shift_i(m) = -2(A(m-c))_i - A_ii are strictly negative,
+  then argmax over the INFINITE wedge is exactly {m}.  Proof:
+  every v in W is >= m coordinatewise; walking from m to v
+  one increment at a time, (G1) gives
+  (A(u-c))_i >= (A(m-c))_i at every intermediate u, so every
+  step shift is <= shift_i(m) < 0 by (G2).  K2346's W1 (the
+  K2338 monotonicity kill, closed forms db/dd/df, vertex
+  values -14/-10/-6 pinned in fw-log W1) is the instance of
+  this argument; Proposition G extracts the general form.
+- **K2338 premises and conclusions (computed)**: (G1), (G2)
+  byte-equal to the pinned at_wedge_min, closed forms
+  matched on a grid, g(b,2,1) = 108-2b^2 on the five wedge
+  points, all 13 non-vertex wedge points have g < 90.
+- **K2344-OL premises and conclusions (computed, NEW)**:
+  vertex shifts -48/-18/-14 (K2346's W1 was never run on
+  this instance), closed forms shift_b = -12b-4e-4f,
+  shift_e = -4b-4e-2f+4, shift_f = -4b-2e-4f+6, both wedge
+  points confirmed below the vertex value 54.
+- **Composite-move decomposition (computed, K2356
+  next-task (b) settled)**: the three upward transitions of
+  the K2338 lexicographic wedge profile decompose step by
+  step into one negative b-ascent plus positive reversed
+  descent shifts, summing exactly to the observed g
+  differences: (4,3,2)->(5,2,1): -22+16+10 = +4;
+  (5,4,2)->(6,2,1): -28+22+18+12 = +24;
+  (6,4,1)->(7,2,1): -30+22+18 = +10.  The upward transitions
+  are NOT violations of shift negativity: the descent gains
+  outweigh the ascent loss.
+
+Self-disclosure (Outcome 3): the first verifier draft
+evaluated the reversed descent shifts at the pre-descent
+point instead of the descended point and FAILED its own
+composite-sum checks (+12/+36/+18 instead of +4/+24/+10);
+the checks caught the error and the evaluation point was
+corrected before publication.
+
 FINDINGS: none.  All hand-computed values (the eight-row
 table, the theorem identities, the battery denominators)
 were confirmed by the verifier on the first run; the two pin

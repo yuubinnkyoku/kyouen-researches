@@ -1,0 +1,17 @@
+# Kit: parabola-ddim-moment-curve-s0-l3-wedge-shift-negativity-1915z-20261214
+# Verifier: scripts/wedge_shift_negativity.py  (WEDGESHIFTNEG_OK checks=53 failures=0,
+# three runs byte-identical on stdout, stderr and output JSON, < 1 s per run)
+7ae6f6044ed99927737c2f7ef086d9c14f532f1bc859d84862b2a68d3213f31e  scripts/wedge_shift_negativity.py
+37837173c7074baf7131a4f76c3c9f86dfbd48135997aa736c39987ea928641c  output/wsn-log.json
+075ee8e10d2f1f732d24669c9c2bf576dc2a5e85d400e39bd83f9c30436eb008  output/wsn-run1.log
+075ee8e10d2f1f732d24669c9c2bf576dc2a5e85d400e39bd83f9c30436eb008  output/wsn-run2.log
+075ee8e10d2f1f732d24669c9c2bf576dc2a5e85d400e39bd83f9c30436eb008  output/wsn-run3.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/wsn-run1.err
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/wsn-run2.err
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/wsn-run3.err
+a5edc6c61ef968e715e2315f164b58e01cab9fefde788c65c157bf2e9fa3b0a6  README.md
+# Dependencies (published, pinned -- the K2338FW and b4t4 outputs + the two gap-ellipsoid kit outputs):
+06f582f3f3775cf5ad3ca9baf2af918bfa8da416505ae0ed7463a8ae27c2e4b0  ../parabola-ddim-moment-curve-s0-l3-k2338-corner-fullwedge-1745z-20261214/output/fw-log.json
+cb4f43e3bddf2785ab590e7faf36190515f0b859f10674499a64e29b9c391f42  ../parabola-ddim-moment-curve-s0-l3-b4t4-universal-1700z-20261214/output/b4t4_output.json
+41ef4a0903c31b408333da21ad9859295fde0dc3d83882ccca6b718d9c993cad  ../parabola-ddim-moment-curve-s0-l3-k2338-gap-ellipsoid-1815z-20261214/output/gap-log.json
+2022f1e901d2e404cca1c85c14e0acc9701dd14b15d12010f5de1e7e3d8391e9  ../parabola-ddim-moment-curve-s0-l3-k2344ol-gap-ellipsoid-1815z-20261214/output/olg-log.json
