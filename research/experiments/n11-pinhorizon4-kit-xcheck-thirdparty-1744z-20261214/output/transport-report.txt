@@ -1,0 +1,6 @@
+transport report (1744z xcheck of pin-horizon batch-4 kit 0b1639c87)
+method: every published kit file fetched from main via github_app get_file_contents, written to staging, sha256-pinned vs kit MANIFEST-sha256; output raws additionally byte-compared (cmp) vs the durable bank _n11-pinhorizon-side-1615z-20261214-bank
+manifest_lines=85 hash_fail=0
+staged_files=86 (85 pinned + MANIFEST-sha256 itself; 20 zero-byte .err created locally, empty-file sha256 matches pin, published listing size=0)
+bank_files=66 bank_ok=66 bank_diff=0 kit_missing=0
+published verifier rerun: PINHZ4_OK checks=330 BAD=0 x2 byte-identical, matches published verify-run1/2.txt byte-exactly, stderr empty
