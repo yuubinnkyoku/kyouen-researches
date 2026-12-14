@@ -70,3 +70,20 @@ Kit: `research/experiments/n11-dupaudit-reaudit-xcheck-1650z-20261214/`.
   disclosure convention).
 - Fleet observed healthy at 16:49Z: lane4725 r2361+, lane6239 r2464+,
   lane8247 r2583+, lane5596 r2434+.
+
+## Publication provenance (self-FINDINGs, repaired in-session)
+
+- The part-1 commit (549563c9) accidentally dropped `scripts/reaudit_1650z.py`
+  and `scripts/xcheck_esc_reconfirm.py` (push-side omission); added byte-identical
+  in 9ebddcdd, same class as the 1620z batch-5 dd6f50d1 omission.
+- The part-1 commit embedded the pre-edit staging MANIFEST: README.md pin
+  972f6c74 (stale, published bytes are the post-edit f9bf707b... text with the
+  output-format note) and ledger-dump-facts.txt pin 2e3fe78f (stale, published
+  bytes carry the "not republished; pinned" annotation). Repinned in 987e0a73.
+- Fetch-back diff then found a 4-byte push-side transcription drift in README.md
+  ("the duplicate kit was dropped" vs local "the duplicate was dropped"); the
+  published bytes are canonical, the local copy was synced to them and the
+  README row repinned f9bf707b->2b814d8a in 9bc49fd8.
+- Final fetch-back: 11/11 blob shas match the local verified copies
+  (FETCHBACK1650Z_FINAL kit=11/11 BAD=0). All MANIFEST rows now pin the
+  published bytes. Doc-level findings only; verifiers read raws, not pins.
