@@ -1,0 +1,27 @@
+LADDERS preamble: residual ladder atlas -- six two-parameter families + the complete two-step stratum
+note: T1/T2 X_K: grammar (0,1),(0,3)^(K-1) proved symbolically (entry/loop/exit lemmas, monotone, inc telescope == norm diff == closed form) on domain K>=1, m>=2
+note: T1/T2 A_k: grammar (0,0),(0,1)^k,(0,2) proved symbolically (entry/loop/exit lemmas, monotone, inc telescope == norm diff == closed form) on domain k>=0, m>=k+3
+note: T1/T2 B_k: grammar (0,0),(1,1)^k,(1,2) proved symbolically (entry/loop/exit lemmas, monotone, inc telescope == norm diff == closed form) on domain k>=0, m>=2k+4
+note: T1/T2 C_k: grammar (0,1),(2,2)^k proved symbolically (entry/loop/exit lemmas, monotone, inc telescope == norm diff == closed form) on domain k>=0, m>=2, 3m>=2k+2
+note: T1/T2 D_k: grammar (0,0),(0,1)^k,(1,1) proved symbolically (entry/loop/exit lemmas, monotone, inc telescope == norm diff == closed form) on domain k>=1, m>=k+5
+note: T1/T2 E_j: grammar (1,1)^j,(1,2) proved symbolically (entry/loop/exit lemmas, monotone, inc telescope == norm diff == closed form) on domain j>=2, m>=2, 3m>=2j+2
+note: loaded published K2310 residual dump: 12978 states
+note: T3 X_K: 218 window members, biconditional holds on all (218 in-census checks); canon agreement 218/218
+note: T4 X_K: 218/218 window members in the published residual dump
+note: T3 A_k: 530 window members, biconditional holds on all (530 in-census checks); canon agreement 530/530
+note: T4 A_k: 530/530 window members in the published residual dump
+note: T3 B_k: 670 window members, biconditional holds on all (670 in-census checks); canon agreement 670/670
+note: T4 B_k: 670/670 window members in the published residual dump
+note: T3 C_k: 327 window members, biconditional holds on all (327 in-census checks); canon agreement 327/327
+note: T4 C_k: 327/327 window members in the published residual dump
+note: T3 D_k: 812 window members, biconditional holds on all (812 in-census checks); canon agreement 812/812
+note: T4 D_k: 812/812 window members in the published residual dump
+note: T3 E_j: 111 window members, biconditional holds on all (111 in-census checks); canon agreement 111/111
+note: T4 E_j: 111/111 window members in the published residual dump
+note: T5 L2: 38 sequences enumerated symbolically (12 always-skipped); concrete replay on [2,110] gives 1740 distinct in-census states, all verified against the published BFS (2828 checks)
+note: T5 L2: symbolic forms reproduce the concrete replays on all m >= m0 (2817 checks)
+note: T5 L2: 976/976 four-block L2 census states are in the published residual dump (the rest match published family templates or are W-adjacent structured states; recorded, not re-proved)
+note: T7 L2: on all 109 window m, the distinct <=2-step replay states equal the 16 published K2313 shell lines set-for-set for m >= 5 (strict); at m in [2,4] every valid shell line is reached and the 7 replay extras are below-m0 merge degenerates of the shell grammars, recorded -- independent reproduction of the K2313 H1 classification
+note: T6 coverage: the six ladder families contribute 2559 distinct window census states, of which 2559 are in the 12,978-state residual dump (19.7%)
+note: T6 leftover survey: 10419 residual states not yet family-ized, in 255 canon groups; top groups: ([0, 1], [0, 2]) n=109; ([0, 1], [1, 2]) n=109; ([0, 1], [2, 3]) n=109; ([0, 1], [1, 3]) n=108; ([0, 0], [0, 2], [0, 2]) n=107; ([0, 0], [1, 2], [1, 3]) n=106; ([0, 0], [0, 1], [1, 2], [1, 3]) n=106; ([0, 0], [1, 2], [1, 2]) n=106
+LADDERS_OK checks=20620
