@@ -199,3 +199,69 @@ grammar-replay proof (future pass).
 Output: output/b4fam3-log.json (16,369 bytes; class histogram,
 hull dimensions, per-template coefficient tables, the anomalous
 member).
+
+## Step 4 (1445z): box verification of the closed forms by
+direct grammar replay (b4_boxverify.py, 4,021,737 checks, run
+twice byte-identical, ~35 s; inputs: the step-1 b4-log.json and
+the step-3 b4fam3-log.json, sha256-pinned below)
+
+The step-3 closed forms were fitted and verified on the
+CENSUS-REACHABLE members only.  This step replays the grammars
+(pair sequences applied to W(m) through the pinned sym_apply
+semantics) far outside that domain and compares with the
+closed-form predictions, in the same integer hull coordinates
+as step 3.
+
+  BV1  Full independent re-derivation of the C6 schemas: all
+      226 clean rays replayed at every member m -- 10,087
+      member states, every one reproducing its stored affine
+      schema (state AND cumulative inc) exactly.  The C6
+      schemas (fitted from the last two members) are re-proved
+      from scratch, member by member.
+  BV2  Box verification: each of the 22 fitted templates, every
+      count vector of a box around the census points (each
+      varying count in [1, max(12, census_max+4)], cap 20),
+      every m in [1,150].  TOTAL: state-exact 144,986 replays,
+      of which full (state+inc) 97,884 and inc-only 47,102;
+      state mismatches 76,761 -- ALL against DEGENERATE
+      predictions (a block lo > hi or blocks not
+      sorted-disjoint: the affine forms undershoot their own
+      domain at small m); HARD state mismatches (valid
+      prediction, different state): 0.  Wherever the grammar
+      replays onto the census block structure, the step-3
+      STATE closed forms are exact -- counts far outside the
+      reachable staircase, m far past the death points, inc
+      past the cap.  Example: the 67-member template is
+      state-exact on its whole box (26,028 replays, incl.
+      inc), from m=8 up.
+  BV2-INC  CORRECTION to the step-3 reading: the fitted INC
+      polynomials are LATTICE-RESTRICTED certificates.  In
+      47,102 box replays the state form is exact but the
+      fitted inc is off (e.g. by 2 for the 9-member
+      deg2-loo template at counts outside its reachable
+      lattice): the reachable count vectors satisfy affine
+      relations, and the degree-<=2 inc fit is only pinned
+      on that lattice.  The TRUE universal inc is the state
+      function inc = norm(state) - norm(W(m)) (each step's
+      2(y-x)+2 telescopes), which the STATE forms give
+      exactly wherever they apply.  The step-3 inc forms
+      remain exact ON the census-reachable members (BV1
+      re-proves this) and on every box point that lies on
+      the reachable lattice.  Templates whose reachable
+      lattice is full-dimensional in their varying counts
+      (e.g. the 67-member deg2 template) extrapolate
+      exactly on the whole box.
+  BV3  New territory: 3,320 box replays are census-visible
+      (inc <= 20m) at m in [111,150] -- beyond every
+      published census window (K2333 reached [111,130] for
+      the immortal rays); 2,880 are state-exact (2,800
+      full), the remaining 440 are merge-degenerate
+      structures at the domain edges, 0 hard mismatches.
+
+NOT a universal claim: a finite box, not all counts; the
+symbolic grammar-replay proof remains future work.  But the
+box evidence sharpens its target: prove the STATE forms
+symbolically and DERIVE the inc from them.
+
+Output: output/b4fam4-log.json (20,206 bytes; per-template
+statistics, inc-only and hard-mismatch examples).
