@@ -1,0 +1,16 @@
+# Kit: parabola-ddim-moment-curve-s0-l3-b4t12-universal-1430z-20261214
+# Verifier: scripts/l3_b4t12.py  (B4T12PROOF_OK checks=7175,
+# two runs byte-identical on stdout and stderr, ~20 s)
+7ba9bf132161c3b05863f7e29d11747d61292d2b9b0e7e9cb11fd367d53e388e  scripts/l3_b4t12.py
+aadce7866a6d4f00197b62c3425ae2b2c28cb11ef32820250a24c1ec2f304730  output/b4t12_output.json
+426836b00126cf23a5aa179186244b61f5562331f1d3a53f3361857fd7c3e72a  output/l3_b4t12_stdout.txt
+7a16955c4cee99025a6cf4bdfd06a241501b23e877457d6832b93152f41bf6e6  README.md
+# Dependencies (published, pinned):
+#   0930z scripts (q20_extract.py, pair_push_family.py,
+#   family_visibility.py, anchor_ladders.py):
+de8329e27bb7becc823d7fd6c0371df656feb7468cf808069fee5fb20104e191  ../parabola-ddim-moment-curve-s0-l3-dx-ds-universal-0930z-20261214/scripts/q20_extract.py
+f2cee9c7ade81b1953c75563a947c9b96eceee1cb9ae47d6c2588e1a0a73ea65  ../parabola-ddim-moment-curve-s0-l3-dx-ds-universal-0930z-20261214/scripts/pair_push_family.py
+7dd6ffac4f3652a7b904537efdb371e2fd794d7523e8132371101da697704055  ../parabola-ddim-moment-curve-s0-l3-dx-ds-universal-0930z-20261214/scripts/family_visibility.py
+1ade95ab65e626726428efc9b4a42f2c0374099dcc416a8e6cbc1d5577b3c152  ../parabola-ddim-moment-curve-s0-l3-dx-ds-universal-0930z-20261214/scripts/anchor_ladders.py
+#   1145z published census log:
+c32c178b9cb983110f2c1660a1c3637158d13d8b00aa6074069b35fd7aacb01d  ../parabola-ddim-moment-curve-s0-b4-residual-1145z-20261214/output/b4-log.json

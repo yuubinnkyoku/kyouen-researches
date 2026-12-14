@@ -1,0 +1,108 @@
+{
+ "checks": 7175,
+ "epistemic": "Universal: L1-L7/W1/W2/E1/E1b/E2 single-step lemmas (MP ring, corner oracle; the (1,2)-loop no-merge via the Dom r_minus_s link, the (2,3)-loop no-merge via the NEW d_minus_s link (DomWD) -- the first loop-relative no-merge link; the final merge is a tight identity), D1-D4 exact polynomial identities, D3b integer algebra, per-pair oracle immortality proofs (5 pairs, each universal in m) plus the one-line universal positive-monomial intercept argument, composition argument in README.  Finite (disclosed): death sweep over all wedge (b,d) with m0 <= 110, R1 replay grid, R1b edge/exit points, R2 census biconditional m in [1,110] (the '<=' direction uses the bfs budget-completeness semantics), R3 tie-in with the published census (12 on-lattice rays; the 4 off-lattice singletons disclosed), R4 off-lattice probe.  Scope: the c = f wedge family (the census lattice relation as the family definition, K2335 precedent); off-lattice grammars degenerate (R4 finite probe, disclosed, out of scope).  11x11 empty board: UNKNOWN; verdicts not consumed; check.py/build.py not run (no repo checkout, fast-lane convention).",
+ "immortal_pairs": 5,
+ "lemmas": {
+  "E1": {
+   "domain": "m = b+2d+6, b >= d+1, d >= 1",
+   "inc": "2d+4",
+   "maps": "Q(d-1) -> ((-1-b,-1-b),(-d,1-d),(4,4m))",
+   "note": "completes (no skip); block3 vanishes (the singleton (3,3)); the schema state F is NOT reached at m0-1",
+   "step": "(2,3)"
+  },
+  "E1b": {
+   "domain": "m = b+2d+5, b >= d+1, d >= 1",
+   "inc": "8m+2d-2",
+   "maps": "Y(b,d,m) -> X(b,d,m) (regime exit, NO stall)",
+   "note": "two cases converge to Y (d=1: the (2,2) push degenerates; d>=2: the t=d-2 push degenerates); the final merge is tight; margins: L4 tight at d=1, L5 tight at d=2, L6 tight at t=d-3",
+   "step": "(2,3) (final)"
+  },
+  "E2": {
+   "claim": "block2 hi-lo == m-b-2d-7, so F is a valid state iff m >= b+2d+7 = m0; F valid on the whole global domain (oracle, W1)",
+   "domain": "b >= d+1, d >= 1 (symbolic in m)"
+  },
+  "L1": {
+   "domain": "m >= 4",
+   "inc": "2m",
+   "maps": "W -> B(0)",
+   "step": "(0,0)"
+  },
+  "L2": {
+   "domain": "m >= t+4, t >= 0",
+   "inc": "2m",
+   "maps": "B(t) -> B(t+1)",
+   "step": "(0,1)"
+  },
+  "L3": {
+   "domain": "m >= b+5, b >= 1",
+   "inc": "2m-2b-4",
+   "maps": "B(b) -> E(0)",
+   "step": "(1,1)"
+  },
+  "L4": {
+   "domain": "m >= b+t+6, b >= 1, 0 <= t <= b-2",
+   "inc": "2m-2b-4",
+   "maps": "E(t) -> E(t+1)",
+   "note": "no merge (needs t = b-1, excluded by b >= t+2); the wedge d <= b-1 puts the worst corner t = d-1 inside the link",
+   "step": "(1,2)"
+  },
+  "L5": {
+   "domain": "m >= b+d+7, b >= d+1, d >= 1 (wedge)",
+   "inc": "2m-2b-2d-8",
+   "maps": "E(d) -> Q(0)",
+   "note": "first (2,2) push of the template; the 5-block state Q(0) needs the wedge (block0/block1 gap b+1-d >= 2)",
+   "step": "(2,2)"
+  },
+  "L6": {
+   "domain": "m >= b+d+t+8, b >= d+1, d >= t+2, t >= 0",
+   "inc": "2m-2b-2d-8",
+   "maps": "Q(t) -> Q(t+1)",
+   "note": "no merge (needs t >= d-1, excluded by the NEW d_minus_s link d >= t+2 -- first loop-relative no-merge link)",
+   "step": "(2,3)"
+  },
+  "L7": {
+   "domain": "m >= b+2d+7 = m0 (tight), b >= d+1, d >= 1",
+   "inc": "2m-2b-2d-8",
+   "maps": "Q(d-1) -> F",
+   "note": "the singleton (1-d,1-d) merges into block 1 (-d,-d) with the TIGHT identity 1-d <= -d+1; the domain corner is exactly the global m0",
+   "step": "(2,3)"
+  },
+  "W1": {
+   "claim": "F(b,d,m) is a valid block state on the whole wedge domain (oracle via the DomW plan, as in B4T18)",
+   "domain": "b >= d+1, d >= 1, m >= b+2d+7"
+  },
+  "W2": {
+   "claim": "gap b+1-d <= 1 < 2, so F is not a valid block state for ANY m when d >= b; the census lattice wedge d <= b-1 is structural",
+   "domain": "d >= 1, b <= d (off-wedge probe, m-free)"
+  }
+ },
+ "r1": {
+  "bad": 0,
+  "edge_points": 66,
+  "exit_points": 66,
+  "points": 2244
+ },
+ "r2": {
+  "bad": 0,
+  "points": 58939,
+  "visible": 579,
+  "visible_pairs": 12
+ },
+ "r3": {
+  "groups": 16,
+  "immortal": 5,
+  "kinds": {
+   "ray": 12,
+   "singleton": 4
+  },
+  "offlattice_singletons": 4,
+  "windowed": 7
+ },
+ "r4": {
+  "family": 0,
+  "other_regime": 58,
+  "probed": 58,
+  "stalled": 0
+ },
+ "theorem": "B4T12 universal: T(b,d)=(0,0),(0,1)^b,(1,1),(1,2)^d,(2,2),(2,3)^d completes on m>=b+2d+7 (wedge b>=d+1) reaching F(b,d,m); inc closed form; immortal iff b+2d<=7 (5 pairs); windowed death floor(Q/D)+1; exactly 7 windowed pairs and NO one-point window (closest (5,3): G=4=D, length 2); on-lattice footprint = the 12 published rays, 0 singletons (the template's 4 singletons are OFF-LATTICE c!=f, out of scope)"
+}
