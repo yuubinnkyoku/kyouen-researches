@@ -327,3 +327,46 @@ audit is kit-transport integrity only; check.py/build.py not run
 Resume: idx 184 runner continuation from cc-rows/0184.json /
 state-cohortc-v2-0435z.txt, then idx 185+; heavy 33 after light
 scopes complete.
+
+## Addendum 6 (third lane session, continued): idx 184 closed (manual
+bulk variant-D + verification transfer)
+
+Kit:
+`n11-manifest-repo-audit-cohortc-restart-addendum11-0445z-20261214/`
+(commit 44929b60, fetch-back verified: all 5 files sha-match their
+MANIFEST pins).
+
+- **idx 184 (dimensional-circle-kyouen-20261206/output — nested
+  manifest) closed** without a full re-fetch: 270/275 line rows make
+  path+pin claims identical to rows already verified against
+  current main in the idx 183 re-audit (addendum 10); no commit has
+  touched the kit since round13 (61cd7464, 2026-12-08T03:01:25Z),
+  which predates that re-audit, so the verification transfers. The
+  5 remaining rows (output/hunt/calib_T/*) were fetched directly:
+  5/5 OK. Result: **269 OK + 6 MISMATCH + 1 TOOLARGE-UNVERIFIED**
+  (276 rows; ~13 gateway fetches instead of ~1,380).
+- **FINDING C9 #7-#11 propagated**: the nested manifest repeats the
+  same one-step-rotated sidon pins as the root manifest. Owner
+  action: repin the 5 sidon rows in BOTH manifests.
+- **FINDING C9-class #12 (new; wrong-at-publish, origin
+  unidentified)**: the README.md row pins 7e9f6572..., matching no
+  known referent (current README 49321126..., README@8ed2c429 =
+  61455864..., README@f8b891cb = c8abf72d..., output/README.md
+  nonexistent, neither manifest self-hash). Owner action: repin or
+  delete.
+- **RUNNER-EDGE-2 (new)**: the connector wrapper text was
+  concatenated onto manifest line 1 during the manifest fetch,
+  making the README row UNPARSED and polluting manifestSha256.
+  Recovered manually; future runners should strip a leading wrapper
+  prefix.
+- TOOLARGE-UNVERIFIED: cat_2_6_9.json (1,186,304 B), inherited
+  from idx 183; cat_2_7_8/9/10 are not listed in this nested
+  manifest.
+
+done 152/309, heavy 33, no partial. Epistemic state: **11x11 empty
+board UNKNOWN (unchanged)**; no verdict consumed; audit is
+kit-transport integrity only; check.py/build.py not run
+(scheduled-task convention).
+
+Resume: idx 185 fresh from state-cohortc-v2-0445z.txt; heavy 33
+after light scopes complete.
