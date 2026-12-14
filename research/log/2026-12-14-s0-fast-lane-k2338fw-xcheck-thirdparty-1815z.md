@@ -132,3 +132,66 @@ Epistemic state (unchanged): 11x11 empty board UNKNOWN; verdicts
 not consumed; check.py/build.py not run (no repo checkout,
 fast-lane convention); user's computer unreachable (scheduled
 task).
+
+## Result 3 (1815z continued): K2344-OL gap ellipsoid superlevel (new K item K2348)
+
+Claim (continued): execute K2347's declared next task (b) -- apply
+the completing-the-square/ellipsoid method to a second B4T corner
+gap, the K2344 off-lattice corner (OL1-OL3). Zero import: the
+verifier re-derives everything from the OL2 inc closed form and
+the OL3 visibility function; the published b4t4_output.json
+(sha256-pinned) provides the byte-equal tie-in records.
+
+**K2344OLGAP_OK checks=31 failures=0**, three runs byte-identical
+(stdout / stderr empty / output JSON), < 0.5 s per run.
+
+- **Theorem F (proved)**: the HALF-INTEGER completing-the-square
+  identity 4*V(b,e,f) = 518 - w^T M w with w = (2b+1, 2e-2, 2f-4)
+  and M = [[6,2,2],[2,2,1],[2,1,2]], i.e. V(v) = 259/2 -
+  (v-c)^T M (v-c) with the NON-LATTICE center c = (-1/2, 1, 2)
+  (first half-integer center of the series).  M positive definite
+  (Sylvester 6/8/10, char poly (x-1)(x^2-9x+10), eigenvalues
+  {1, (9-sqrt(41))/2, (9+sqrt(41))/2}), lambda_min(M) = 1 EXACTLY
+  (second consecutive corner gap with lambda_min = 1, observed).
+- **Lattice maximum 128 at exactly 6 points** (-1,1,2), (-1,1,3),
+  (-1,2,2), (0,0,2), (0,1,1), (0,1,2), all OFF-wedge: the
+  half-integer center splits the maximizer into the 6 nearest
+  lattice points of the correct w-parity (odd, even, even); the
+  parity forbids the would-be 129 at the even-w1 point.
+- **Complete superlevel set (computed, completeness proved)**:
+  |S| = 1,990 points, the integer points of w^T M w <= 518,
+  contained in b in [-11,10], e in [-10,12], f in [-9,13]
+  (lambda_min = 1 gives ||w||^2 <= 518, |w_i| <= 22, then parity);
+  three-path membership agreement (ellipsoid / 20m-inc / OL3
+  polynomial, 0 flips); larger boxes add zero points.
+- **V = 0 shell**: 108 points (w^T M w = 518 exactly), NONE on
+  the wedge.
+- **Wedge tie-in**: S intersect W (K2344 corner wedge) is EXACTLY
+  the two visible corners of K2344 OL3: (3,2,1) (V=54, m=17,
+  inc=286) and (4,2,1) (V=6, m=19, inc=374), byte-equal to the
+  published b4t4_output.json r2c visible_4block records and
+  consistent with the OL2/OL3 claim strings: the classification is
+  decidable by direct enumeration, no monotonicity kill needed.
+- **General lemma instantiation (K2347)**: d = (6,6,8),
+  ||d||^2 = 136, e+ = 120, lambda = 1, R^2 = 188 + 4*sqrt(1309)
+  ~ 332.72, so V >= 0 implies b^2+e^2+f^2 <= 332 unconditionally;
+  the exact ellipsoid gives the sharper ||v||^2 <= 186.  Both
+  machine-confirmed on all of S.
+
+Published: kit
+`research/experiments/parabola-ddim-moment-curve-s0-l3-k2344ol-gap-ellipsoid-1815z-20261214/`
+(verifier + output JSON + 2 run logs + 2 empty stderr + README +
+MANIFEST-sha256, 8 files), K item
+`research/knowledge/items/K2348-k2344ol-gap-ellipsoid-superlevel.md`
+(status proved, computed parts labeled), cross-walk Addendum 57.
+
+FINDINGS: none.  K2338-OL untouched (owner session target).  The
+half-integer center is a new structural feature (maximizer splits
+into 6 points; parity pushes the lattice max from 129.5 to 128);
+lambda_min = 1 in two consecutive corner gaps is observed, not
+claimed as a family invariant.
+
+Epistemic state (unchanged): 11x11 empty board UNKNOWN; verdicts
+not consumed; check.py/build.py not run (no repo checkout,
+fast-lane convention); user's computer unreachable (scheduled
+task).
