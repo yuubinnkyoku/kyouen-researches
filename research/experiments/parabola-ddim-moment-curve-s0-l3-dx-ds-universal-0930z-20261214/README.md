@@ -139,6 +139,47 @@ family_visibility.py (7dd6ffac...), l3_cover.py (b007d23e...),
 l3_stk.py (b963b526...), l3_resid.py (c09e250a...) -- all
 byte-exact against the published 0846z kit MANIFEST.
 
+## Residue schemas for the 17 unclassified (COMPUTED, l3_dxe.py)
+
+All 17 previously unclassified residue states (11 Type A + 6
+Type B) fit FOUR parametric schemas, each verified by the census
+biconditional over COMPLETE parameter domains (m in [1,110],
+cap 20m; l3_dxe.py, 10 checks, two runs byte-identical):
+
+    DZ(w,p,q), q in {0,1}:
+        [-(p+1), w-p-2] u {w-1} u [w+q+1, 4m],
+        m = 3q + w(p+2) - 1
+        (DX's shape with b2 one to the right, gap E=3)
+        366 valid, 23 visible, 0 failures; residue: 4
+    TB1(w,p), w >= 4:
+        [-(p+1), w-p-3] u [w, 4m-1] u {4m+1},
+        m = 3(w+p+1) - 10
+        630 valid, 4 visible, 0 failures; residue: 4
+    TB2(B), B >= 0:
+        [-1, B] u [B+3, 4m-1] u {4m+2},
+        m = 2B + 2
+        55 valid, 4 visible, 0 failures; residue: 2
+    G4(A,w,t,E), E in {5,6}, w >= 2 or A >= -4:
+        [A, A+w-1] u [w+2-E, t] u [t+E, 4m],
+        m = 4t - 2A + w + 5E - 17
+        4301 valid, 9 visible, 0 failures; residue: 7
+
+Falsification record (the domain restrictions are FORCED, same
+failure mode as the F1b erratum): DXE without q <= 1 has 62
+biconditional failures, all with q >= 2 (q=2:20, 3:16, 4:12,
+5:8, 6:4, 7:2); TB1 without w >= 4 has 3 failures, all w <= 3;
+G4 outside its domain (w=1 with A <= -5) has 10 failures, all
+in that degenerate column; G4 with E in {3,4} has 62 failures
+(those columns belong to the DX/DX3 diagonals), E in {7,8} has
+1.  Each of the 17 states has a UNIQUE fit (R7).
+
+STATUS: computed observation.  NO universal claim.  Grammars +
+symbolic proofs (the K2318 template) are the posed next task;
+the zero-failure biconditional over complete domains is the
+evidence that the four schemas are real constructions.  With
+this, the 67-state residue is fully accounted for: 34 DX/Ds
+(proved), 17 schema-fitted (computed), 16 sporadic (m <= 4).
+
 ## Epistemic status
 
 THEOREM DX and THEOREM Ds (forms, grammars, reachability,
@@ -146,8 +187,11 @@ intermediate forms, inc identities, VIS consumption): PROVED
 universal (symbolic, exact arithmetic; Fractions throughout).
 The R6 "computed observation" status of DX/Ds is thereby
 upgraded to theorem.  Coverage 140/173 and the residue structure:
-COMPUTED on [1,110] (cap 20m).  The 17 unclassified residue
-states and 16 sporadics: OPEN.  The 11x11 empty board: UNKNOWN,
+COMPUTED on [1,110] (cap 20m).  The DZ/TB1/TB2/G4 residue
+schemas: COMPUTED (census biconditional over complete domains,
+zero failures; no universal claim); the 17 unclassified residue
+states are thereby schema-fitted.  16 sporadics (m <= 4): OPEN.
+The 11x11 empty board: UNKNOWN,
 untouched.  Verdicts: not consumed.  check.py/build.py not run
 (no repo checkout, fast-lane convention, disclosed); user's
 computer unreachable (scheduled task).
