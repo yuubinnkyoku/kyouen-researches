@@ -241,3 +241,44 @@ Resume: idx 182 row 3/33 from
 after the light pass; owner actions: C7-class self-pins
 (idx 100/150/152/153/161/162/168), C9 (idx 157/168), C10 (idx 166),
 idx 170 README2.md, C2 (23 MISSING), C1/C5, FINDING-1/3.
+
+## Addendum 4 (0405Z long-lane session, 2026-12-14): idx 182 closed (VARIANT-D2, C9 #5/#6), idx 183 opened
+
+Same session as Addendum 3, continued after the addendum-8
+publication. Kit:
+`n11-manifest-repo-audit-cohortc-restart-addendum9-0405z-20261214/`
+(commits 9ad72722 / 73d51aa7).
+
+- **idx 182 (design-parity-census-20261129) closed**: runner 33
+  rows = 26 MISSING + 7 OK-EMPTY; all MISSING false — the manifest
+  uses a literal `*` path prefix (**VARIANT-D2**, sibling of
+  addendum-8's `*./`). D2 re-audit: **24 OK + 2 MISMATCH** =
+  **FINDING C9 #5/#6** (output/census_w24_s6_raw.json,
+  output/verify_structures.json; single commit a782ba4e,
+  wrong-at-publish, not the C8 newline class).
+- **idx 183 (dimensional-circle-kyouen-20261206) opened**: 305
+  rows, all `*./`-prefixed (VARIANT-D), ~14MB payload, 12 files
+  >300KB. Runner parked at 2/305 (a full runner closure would cost
+  ~1,525 fetches for zero verification content; manual bulk-closure
+  decision deferred to when the variant re-audit completes).
+  Variant-D re-audit: **48/305 rows verified, all OK** (per-row
+  persisted, resumable).
+- **New tool**: `scripts/variant-verify-d2.js` — generalized
+  `*` / `*./` prefix stripper (addendum-8's `*./`-only file
+  left untouched).
+- **Lessons**: (4) write_file normalizes CRLF->LF on new files —
+  disk copies of CRLF files are NOT byte-exact (k1381_maxcaps:
+  650,771 B fetched vs 589,105 B on disk); verify large CRLF rows
+  by hashing the in-memory fetched text. (5) The pure-JS sha256
+  builds a full byte array, so in-sandbox hashing of >~600KB
+  strings risks the 16MiB program limit — dedicated minimal
+  programs or external native hashing for big rows.
+
+done 150/309, heavy 33, idx 183 partial. Epistemic state:
+**11x11 empty board UNKNOWN (unchanged)**; no verdict consumed;
+audit is kit-transport integrity only; check.py/build.py not run
+(scheduled-task convention).
+
+Resume: idx 183 variant-D re-audit at row 49/305
+(variant-rows/0183-vd.json), then manual bulk-closure decision,
+then idx 184+.
