@@ -70,3 +70,47 @@ per-row df-pn gate results, not board verdicts; verdicts are NOT
 consumed; all rows remain adoption-pending scratch; WIN/LOSS
 adjudication is chain-owner-only. check.py/build.py not run (no
 repo checkout; standing disclosure).
+
+
+## Kit publication (this session, 17:12-17:13Z)
+
+Published `research/experiments/n11-pinhorizon6-side-1620z-20261214/`
+in two commits:
+
+- `3bcbf3b7` (99 files): README.md, scripts/measure_pinhz6.sh,
+  input/ (18: 6 input.csv, 6 worklist-lines, 6 partner third
+  witnesses re-read from the bank mount), output/ (bank 79 incl.
+  measure.log with the measurement + two resume re-runs).
+- `34e10bc6` (4 files): MANIFEST-sha256 (102 rows, sha256sum -c
+  all-OK locally), scripts/verify_pinhz6.py, output/verify-run1.txt,
+  output/verify-run2.txt. 103 files total.
+
+Self-verification before push: verify_pinhz6.py PINHZ6_OK checks=434
+BAD=0, two consecutive runs byte-identical (both transcripts
+published). Post-push fetch-back (git blob SHA + byte size for every
+file, including the 24 zero-byte .err files): 103/103 match, 0
+mismatch, 0 missing, 0 extra.
+
+Push-side process notes (disclosed):
+
+- The first push attempt from a hand-retyped base64 payload was
+  rejected by an in-code FNV-1a chunk guard before any API call
+  (transcription error caught pre-flight; nothing pushed). The
+  successful pushes extracted the payload directly from the staging
+  file via the sandbox shell, eliminating hand transcription. No
+  push-side file drop this time (get_commit perPage=100: 99/99 files
+  present in 3bcbf3b7).
+- Environment anomaly (also disclosed in kit README): resume re-run 1
+  lost the r54009 SKIP line to a knowledge-mount append failure
+  (10-second stall; no bank file touched, no re-measurement ran);
+  re-run 2 showed all six SKIP lines. The published measure.log tail
+  contains both re-runs as they happened.
+- Parallel-session fact (their claim, not re-derived here): 1645z
+  claimed a third-party xcheck of the batch-6 bank at 17:08:43Z
+  (3342f450, XCHECKPINHZ6BANK_OK 239 checks BAD=0 per that commit's
+  message) before kit publication. The kit transcripts themselves
+  (output/*.out, third raws) have not yet had a third-party xcheck.
+
+Obligation ledger effect: 6 more rows fully cross-checked with the
+partner lane (counting rows, 187 after batch 5 -> 181). All six
+groups are exactly-2-member; no 3-member group in this batch.
