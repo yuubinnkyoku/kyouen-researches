@@ -108,6 +108,12 @@ refutes both claims:
 - The parallel session's own C17 cites blob sha256 `94d423c3...` as
   the published JSONL — the very bytes that contain the correct full
   pins. Internally inconsistent.
+- Historical check (post-publication of this log's first push): the
+  JSONL is byte-identical (`94d423c3...`, 65,590 B, corrupt strings
+  absent) at a4cd182b (publication 07:47Z), 6f004368 (08:08Z),
+  a20f7538 (08:55Z) and 9084df4b (09:22Z, the parallel kit's own
+  publication commit). The corrupt strings never existed on main
+  during the parallel session's entire window.
 
 Conclusion: C17/C18 are false positives from the parallel session's
 own read path (mis-transcribed full-pin substrings), not defects in
