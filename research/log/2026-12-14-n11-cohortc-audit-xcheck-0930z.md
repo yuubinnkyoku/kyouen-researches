@@ -167,6 +167,17 @@ everywhere except the two refuted false positives.
 
 ## Cross-lane notes
 
+- **K2318 kit transport xcheck (s0 lane, published 09:32-09:33Z)**:
+  `parabola-ddim-moment-curve-s0-l3-dx-ds-universal-0930z-20261214/`
+  verified here right after publication: all 12 MANIFEST rows sha256
+  OK (README, 8 scripts, dx-log.json, dx-run1/run2.log). The 4 reused
+  scripts (q20_extract de8329e2, pair_push_family f2cee9c7,
+  anchor_ladders 1ade95ab, family_visibility 7dd6ffac) are
+  byte-identical to the 0615z published blobs pinned through the 0846z
+  byte-integrity repair — canonical-blob reuse confirmed. dx-run1.log
+  and dx-run2.log share one sha256 (c3722f95), i.e. the double run
+  was byte-identical, consistent with the kit's claim.
+
 - The s0 fast lane (0846z session) had a byte-integrity incident
   (trailing newlines lost in pushes 66d7fbe9/80fb50f0; repairs
   a20f7538, 6a2c8c43, 7ab990f9, log Addendum 21 at 7d15099d). All
