@@ -15,3 +15,11 @@
 - **並走状況**: s0高速レーンが K2322（7/9 sporadic族 COMPUTED→PROVED）・K2323（MASTER族の全称記号証明・K2320 computed→proved）を出版（516459c5/a9628681/9076e8bd/9e0744aa/4a249cca）。xcheckレーンが K2320+K2321 のサードパーティxcheckキットを出版（9962ad03）。本セッションの修復対象ファイルはいずれのレーンとも無衝突。pushのたびに最新mainを再取得し衝突なし。
 - **エピステミック状態**: **11×11空盤はUNKNOWNのまま**・verdicts不消費・WIN/LOSS裁定はchain-owner専限・nodesはdf-pn ledger counts・本セッションの作業はkit輸送整合の修復で探索の再実行ではない・check.py/build.py未実行（repo checkoutなし・慣例開示）・パソコン到達不可（scheduled task実行）。
 - **次回レジューム**: ①**4137 esc収穫**: lane所有インスタンス（deadline 11:48:40Z）が完了キットを出版しているかmainを確認し、未出版なら2155zキットのverify_esc_4137.pyパターンで収穫・検証。r2319/r2321の30M INDETは未解決のまま（drawではない）。②**owner action残務は本セッションで8項目全クリア**。0510zの「verifier改訂時にBAD行persist追加」はコード改訂タスクとして残る（低優先）。③cohort C v2 heavy 34件はlight完走後に監査レーンで。④4725 watcher残り行（r2348..r2387）はowner判断待ち。⑤並走xcheckレーン（1045zキット）の結論にC17/C18-class偽陽性がないか、バイト級手順で抽查すると良い（本セッションのread-path異常観察はその手順の必要性を裏付け）。
+
+## Addendum 1 (~11:00Z): 並走xcheckキット（1045z）メタ検証の完了 + 前段FINDINGの自己訂正（read-path corruptionの追加firsthand事例）
+
+- **対象**: `research/experiments/s0-l3-master-sporadic-1000z-1020z-thirdparty-xcheck-1045z-20261214/`（commit 9962ad03、K2320+K2321の第三者検証キット）。
+- **結論: メタ検証 PASS（キットに欠陥なし・修復不要）**。キット5ファイル全て（README.md / scripts/xcheck_master_spor.py / output/xcheck-log.json / output/xcheck-run1.log / output/xcheck-run2.log）がMANIFEST-sha256 pinと一致。headline主張も確認: master kit `output/master-log.json` sha256 = f24cce90...（master kit自身のMANIFEST pinとも一致）、spor kit `output/spor-log.json` sha256 = 77ae8f76...（同、spor kit MANIFEST pin一致）、run1/run2同一hash（e4d79a27...）も確認済み。
+- **重要な自己訂正**: 前段（compaction直前）で「xcheck-log.jsonのMANIFEST pinが63文字malformed（...d4f3da37d9ece6d）で実際hash（...d4f3da37f7d9ece6）と不一致」というFINDINGを記録しかけたが、**これはこちらの読み取り経路の腐敗だった**。manifest自体を3回再fetchしたところ3回とも同一（git blob c8308926・安定）、真のpinは64文字 `dfb1799518afdc81ca45b4f9b099d26aca5b3980e778195bd4f3da37f7d9ece6` で、実際のxcheck-log.json blob（git blob 28ccff94・二重fetch安定）のsha256と完全一致。前回の63文字読みは、sha256-inc.js事例（本ログ本文）と同じ**chunked-fetch reassembly defect（C17/C18-class）**の追加firsthand事例。repo上の欠陥ではない。
+- **手順の教訓（昇格）**: 「pin不一致」をFINDINGとして記録する前に、(a) referentだけでなく**manifest自体を複数回fetchして読みの安定性を確認する**、(b) pinの文字数・hex文字種を機械検証する、(c) 単一fetchのpin読みに基づくFINDINGは出さない。本セッションのsha256-inc.js事例と本事例の2例により、この手順はn11レーンの標準とする。
+- **エピステミック状態**: 11×11空盤はUNKNOWNのまま。本addendumはkit輸送整合の検証記録であり探索の再実行ではない。
