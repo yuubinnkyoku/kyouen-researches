@@ -219,6 +219,43 @@ composite-sum checks (+12/+36/+18 instead of +4/+24/+10);
 the checks caught the error and the evaluation point was
 corrected before publication.
 
+## Outcome 4 (1915z): Proposition G-2D -- the two-dimensional form, all three 2-D Gfun instances pinned (K2358)
+
+**WEDGE2DSHIFTNEG_OK checks=52 failures=0**, three runs
+byte-identical (stdout / stderr empty / output JSON), < 1 s
+per run, zero import, exact integer/Fraction arithmetic.
+Kit published at
+`research/experiments/parabola-ddim-moment-curve-s0-l3-wedge2d-shift-negativity-1915z-20261214/`,
+K item `research/knowledge/items/K2358-wedge2d-shift-negativity.md`,
+cross-walk Addendum 67.
+
+- **Proposition G-2D (proved, hand proof)**: with the 2-D
+  census wedge W = {x1 >= x2+1, x2 >= 1} and its W-minimum
+  m = (2,1), (G1) nonnegative entries + (G2) negative
+  vertex shifts force argmax over the INFINITE wedge to be
+  exactly {m}.  Same three-line proof as Proposition G
+  (K2357) with k=2.
+- **All three published 2-D instances re-derived and
+  pinned**: K2344 window (M=[[3,2],[2,3]], vertex shifts
+  -18/-12, wedge max 50 -- NEW, not in the published
+  record, 4-point list (2,1)50/(3,1)32/(3,2)16/(4,1)8);
+  K2341 window (M=[[3,1],[1,1]], vertex shifts -12/-3,
+  wedge max 52 == the pinned k41ge S3 wedge_max, 6-point
+  list); K2340 window (M=[[1,3/2],[3/2,6]], the half-
+  integer form, vertex shifts -8/-18, wedge max 56 == the
+  pinned k40ge S3 wedge_max, 7-point list byte-equal to
+  the K2352 session log).
+- With K2357 (3-D, two instances) and K2358 (2-D, three
+  instances), the wedge argmax of ALL FIVE published
+  ellipsoid instances is pinned by the single Proposition
+  G/G-2D premise check; the half-integer form matrix is
+  covered (the proof uses only nonnegativity, not
+  integrality).
+
+Self-disclosure (Outcome 4): none -- all hand-computed
+predictions (vertex shifts, wedge maxima, point lists)
+were confirmed by the verifier on the first run.
+
 FINDINGS: none.  All hand-computed values (the eight-row
 table, the theorem identities, the battery denominators)
 were confirmed by the verifier on the first run; the two pin
