@@ -1,0 +1,15 @@
+{
+ "claim": "sha256-inc.js (incremental, O(1) memory beyond a 64-byte buffer) reproduces the published sha256str (2024z restart kit lib) exactly",
+ "method": "20 paired vectors computed with both implementations in the same program; inputs cover FIPS constants, CRLF, CJK + emoji surrogate pairs, and every block/padding edge (55B/56B/57B, 63B/64B/65B, 111B/119B/120B, 128B, 1000B, 4096B, 65536B, surrogate pair at buffer position 16383/16384, pair crossing the 64B boundary, pair ending exactly at a boundary)",
+ "fipsVectors": {
+  "empty": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "abc": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+ },
+ "result": "20/20 match",
+ "bugsFoundDuringDevelopment": [
+  "K[24] constant typo 0x98e5152 (7 hex digits) instead of 0x983e5152: NOT caught by the abc/empty FIPS vectors (round 0..23 unaffected), caught only by diffing against the published lib on a long input",
+  "padding advanced the byte counter, corrupting the length field (caught by the 3B vs 64B asymmetry)",
+  "chunked processing double-processed surrogate pairs at chunk boundaries (removed chunking; the O(1) 64-byte buffer makes it unnecessary)"
+ ],
+ "lesson": "FIPS vectors alone do not validate a SHA-256 implementation: the K[24] typo survives both standard vectors. Cross-validation against an already-published, field-tested implementation on long and edge inputs is required."
+}
