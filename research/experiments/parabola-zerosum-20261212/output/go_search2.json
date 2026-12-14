@@ -2153,11 +2153,17 @@
   "n68": {
    "forbidden": 69114,
    "n": 68,
-   "note": "greedy min size 14 gives s(68)<=14 (minimal68.json, verified); no size-13 in 275,193 greedy trials; exhaustion chain running with parasat3 256-bit solver (para68_sound.out)",
+   "note": "k<=3 exhausted-none (sound 128-bit solver); k=4..11 pending; greedy min size 14 gives s(68)<=14 (minimal68.json, verified); no size-13 in 275,193 greedy trials; exhaustion chain running with parasat3 256-bit solver (para68_sound.out)",
    "points": 137,
    "s": null,
    "s_exact": false,
-   "searches": {},
+   "searches": {
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 264500
+    }
+   },
    "witness_t_upper_bound": [
     -35,
     -22,
@@ -2173,6 +2179,32 @@
     60,
     62,
     63
+   ]
+  },
+  "n69": {
+   "forbidden": 72220,
+   "n": 69,
+   "note": "greedy min size 15 gives s(69)<=15 (minimal69.json, verified); no size-14 in 267,152 greedy trials; exhaustion chain running with parasat3 256-bit solver (para69_sound.out)",
+   "points": 139,
+   "s": null,
+   "s_exact": false,
+   "searches": {},
+   "witness_t_upper_bound": [
+    -58,
+    -57,
+    -34,
+    -32,
+    -18,
+    -16,
+    13,
+    19,
+    23,
+    24,
+    34,
+    36,
+    44,
+    59,
+    64
    ]
   }
  }
