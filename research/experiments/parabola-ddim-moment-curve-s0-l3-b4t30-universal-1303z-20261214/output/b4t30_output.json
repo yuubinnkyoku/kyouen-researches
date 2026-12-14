@@ -1,0 +1,83 @@
+{
+ "checks": 5570,
+ "epistemic": "Universal: L1-L6/E1/E2 single-step lemmas (MP ring, corner oracle, incl. the first conditional-merge loop resolved by the Dom r_minus_s link), D1-D3 exact polynomial identities, D3b integer algebra, per-pair oracle immortality proofs (9 pairs, each universal in m), composition argument in README. Finite (disclosed): death sweep over all (b,d) with m0 <= 110, R1 replay grid, R1b edge/stall points, R2 census biconditional m in [1,110] (the '<=' direction uses the bfs budget-completeness semantics), R3 tie-in with the published census. Scope: the c == b family (the census lattice); c != b grammars degenerate (disclosed, out of scope). 11x11 empty board: UNKNOWN; verdicts not consumed; check.py/build.py not run (no repo checkout, fast-lane convention).",
+ "immortal_pairs": 9,
+ "lemmas": {
+  "E1": {
+   "domain": "m = 2b+2d+6, b >= 1, d >= 1",
+   "inc": "4",
+   "maps": "N(d-1) -> ((-1-b,-b),(1,d+1),(d+4,4m))",
+   "note": "completes (no skip); block2 vanishes; the schema state F is NOT reached at m0-1",
+   "step": "(2,2)"
+  },
+  "E2": {
+   "claim": "block2 length == m-2b-2d-7, so F is a valid state iff m >= 2b+2d+7 = m0; F valid on the whole global domain (oracle)",
+   "domain": "b >= 1, d >= 1 (symbolic in m)"
+  },
+  "L1": {
+   "domain": "m >= 4",
+   "inc": "2m",
+   "maps": "W -> B(0)",
+   "step": "(0,0)"
+  },
+  "L2": {
+   "domain": "m >= t+4, t >= 0",
+   "inc": "2m",
+   "maps": "B(t) -> B(t+1)",
+   "step": "(0,1)"
+  },
+  "L3": {
+   "domain": "m >= b+5, b >= 1",
+   "inc": "2m-2b-4",
+   "maps": "B(b) -> E(0)",
+   "step": "(1,1)"
+  },
+  "L4a": {
+   "domain": "m >= b+t+6, b >= 1, 0 <= t <= b-2",
+   "inc": "2m-4-2b",
+   "maps": "E(t) -> E(t+1)",
+   "note": "no merge (needs t = b-1, excluded by the domain link b >= t+2; first use of Dom r_minus_s)",
+   "step": "(1,2)"
+  },
+  "L4b": {
+   "domain": "m >= 2b+5, b >= 1",
+   "inc": "2m-4-2b",
+   "maps": "E(b-1) -> M(b)",
+   "note": "the singleton -b merges into block 0 (3-block state M(b))",
+   "step": "(1,2)"
+  },
+  "L5": {
+   "domain": "m >= 2b+7, b >= 1",
+   "inc": "2m-4b-8",
+   "maps": "M(b) -> N(0)",
+   "step": "(1,1)"
+  },
+  "L6": {
+   "domain": "m >= 2b+2t+9, b >= 1, t >= 0",
+   "inc": "2m-12-4b-4t",
+   "maps": "N(t) -> N(t+1)",
+   "step": "(2,2)"
+  }
+ },
+ "r1": {
+  "bad": 0,
+  "edge_points": 140,
+  "points": 4760,
+  "stall_points": 140
+ },
+ "r2": {
+  "bad": 0,
+  "points": 44200,
+  "visible": 1219,
+  "visible_pairs": 30
+ },
+ "r3": {
+  "groups": 30,
+  "immortal": 9,
+  "kinds": {
+   "ray": 30
+  },
+  "windowed": 21
+ },
+ "theorem": "B4T30 universal: T(b,d)=(0,0),(0,1)^b,(1,1),(1,2)^b,(1,1),(2,2)^d completes on m>=2b+2d+7 reaching F(b,d,m); inc closed form; immortal iff 2b+d<=7 (9 pairs); windowed death floor((b+d+2)(b+d+3)/(2b+d-7))+1; NO one-point windows (no singletons)"
+}
