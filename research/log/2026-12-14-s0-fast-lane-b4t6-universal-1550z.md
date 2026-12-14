@@ -228,3 +228,119 @@ E2 + composition; G1 hand argument machine-verified on the R1
 grid; finite grids disclosed; 11x11 empty board UNKNOWN;
 verdicts not consumed; check.py/build.py not run (no repo
 checkout, fast-lane convention).
+
+## Result 4 (1700z): F3 = the 4-ray template UPGRADED computed -> PROVED (K2344), with the FIRST off-lattice singleton theorem
+
+Kit: parabola-ddim-moment-curve-s0-l3-b4t4-universal-1700z-20261214
+(l3_b4t4.py, B4T4PROOF_OK checks=228, two runs byte-identical,
+< 1 s; K item K2344, status proved; K2331 step 16 appended).
+
+The 9th-ranked template of the K2331 decomposition (6 groups =
+3 clean rays + 1 quasi ray + 2 off-lattice singletons; the
+K2342 quasi #3 family): for every wedge pair b >= e+1 >= 2
+(lattice relations c = b, g = e taken as the family definition)
+and every m >= m0 = 2b+2e+9, the grammar
+T(b,e) = (0,0),(0,1)^b,(1,1),(1,2)^b,(1,1),(1,2)^e,(2,2),
+(2,3)^e completes on W(m) and reaches
+G'(b,e,m) = ((-1-b,-b),(1-e,2-e),(4,m-5-2b-2e),
+(m-3-2b-2e,4m)).
+
+1. inc closed form (4b+4e+8)m - (2b^2+8be+2e^2+14b+22e+24),
+   D1 telescope + D2 norm identity.  The prefix is the K2341
+   6-ray prefix re-proved self-contained (L1-L7); the tail is
+   new: L8/L9 inc 2m-12-4b-2e (t-independent) + the L10 merge
+   (TIGHT on m0, margin 0).
+2. Cap algebra NON-FACTORED (the third of the series, after
+   K2337/K2339): 20m-inc = 2[(6-2b-2e)m + Q], Q =
+   b^2+4be+e^2+7b+11e+12 (discriminant 12e^2+12e+1, not a
+   square), BUT the e=1 slice factors as (b+3)(b+8) --
+   SLICE-DEPENDENT factorization (first of the series),
+   upgrading K2342's computed slice to universal.  Immortal
+   iff 2b+2e <= 6: the unique pair (2,1), CONSTANT gap 100
+   (slope 0).  Death law death_m = floor(Q/(2b+2e-6))+1.
+3. Window classification (D3b): Gfun = -3b^2-4be-3e^2+b+5e+66
+   strictly decreasing in b and e on the wedge; Gfun(5,1) =
+   -22 kills b >= 5; exactly 3 windowed pairs ((3,1) len 17,
+   (3,2) len 5, (4,1) len 3) and NO one-point window (closest
+   (4,1): Gfun = 2D).
+4. HEADLINE 1 -- the THIRD quasi ray fully theorematized; the
+   quasi-ray problem of the K2331 decomposition is COMPLETE
+   (F1 = K2343, F2 = K2341, F3 = this kit).  The quasi group
+   (2,1) (= K2342 quasi #3, groups[55], mlo=13, mhi=110,
+   holes=[14], inc=[20,-100], n_ray=96):
+   - the anomalous prefix at m = m0-2 = 13 is EXACTLY the E1b
+     regime-exit state P(2,1,13) = ((-3,-2),(0,1),(3,51),
+     (53,53)), byte-equal to the published record, inc 258 by
+     the E1c2 identity (P-total == INC'+6m+4b+4e+8);
+   - the prefix is UNIQUELY (2,1), universally: f(b,e) =
+     -6b^2-8be-6e^2-6b+2e+58 strictly decreasing, f(2,1)=2,
+     f(3,1)=-42 (D3b(vii); R2b: 1 of 66 pairs);
+   - the hole at m0-1 = 14 is the E1 edge (the final push
+     annihilates the 4-block singleton [4,4]; 3-block state),
+     inc-on-law via E1c (180 = 20*14-100); in the census for
+     exactly the 4 ray-visible pairs;
+   - NEW: the m0-3 layer classified universally (E3a-E3e):
+     e=1 STALLS (the identity m0(b,1)-3 = 2b+8 = K2341's
+     m0(b,1)), e>=2 completes through 2 exit pushes but the
+     cap difference 6b^2+8be+6e^2+18b+10e-12 is strictly
+     increasing (increments 12b+8e+24 / 8b+12e+16) with
+     corner (3,2) = 188: universally invisible (R2b: 0/55).
+5. HEADLINE 2 -- the FIRST OFF-LATTICE SINGLETON THEOREM of
+   the series (OL1-OL3; K2338 disclosed 4 as out-of-scope).
+   For every wedge (b,e), e >= 2, 1 <= f <= e-1 the
+   off-lattice grammar completes at the corner
+   m = 2b+e+f+8 to the 4-block state
+   ((-1-b,-b),(1-e,1-e),(2-f,2-f),(5,4m)) with total
+   6b^2+4be+4bf+2e^2+2ef+2f^2+34b+14e+12f+40 (OL2); the
+   visibility function V(b,e,f) = -6b^2-4be-4bf-2e^2-2ef-
+   2f^2+6b+6e+8f+120 is strictly decreasing in b, e AND f;
+   V(5,2,1) = -54 and V(4,3,1) = -16 kill everything except
+   EXACTLY (3,2,1)@17 inc 286 and (4,2,1)@19 inc 374 -- the
+   two published off-lattice singletons, byte-equal (R2c:
+   2690 completed replays, 220 corner states byte-equal, the
+   only visible 4-block completions in the box).  The
+   off-lattice corner and the on-lattice L10 share ONE merge
+   identity split by the lattice relation f = e vs f <= e-1.
+6. New link type e_minus_t (dual of K2338's d_minus_s: the
+   wandering singleton merges into a block HI, not LO); the
+   wedge is QUADRUPLY structural (W2 gap + L7 no-merge at
+   e=b + L9 range link margin b-e+2 >= 3 + L10 block-0
+   no-merge at b=e-1).
+7. Finite tie-ins (disclosed): R1 2,244 replay points (0
+   mismatches), R1b 66+66+55+11 edge/exit/layer points, R2
+   census biconditional 20,200 points (121 visible states,
+   exactly 4 visible pairs, matching D3b), R2b edge census
+   biconditional (prefix 1/66 at (2,1); hole 4/66 inc-on-law;
+   E3 layer 0/55), R2c off-lattice sweep (2690 completed, 210
+   stalls, 0 bad; 220 byte-equal corners; visible 4-block
+   completions exactly the 2 singletons; disclosed
+   observation: the (3,2,1) grammar's 5-block states at
+   m in [18,25] are census-visible (8 points) but carry
+   other canons in the published extraction), R3 b4-log
+   tie-in (6 groups: 3 rays mlo==m0 3/3 + the quasi with the
+   prefix byte-equal + 2 singletons byte-equal to OL2; 0
+   first-relation violations), R4 off-lattice probe 348
+   grammars (264 stalls, 84 non-family finals).
+
+Cumulative: 166/226 clean rays (9 of the 45 family templates;
+36 remain), 62/83 immortal rays, and ALL 3 quasi rays fully
+theorematized (F1 = K2343, F2 = K2341, F3 = K2344) -- the
+quasi-ray problem of the K2331 decomposition is COMPLETE,
+and the K2342 uniformity thesis is proved in all 3 families.
+
+## Provenance notes (Result 4)
+
+All dependencies are byte-exact copies of the published kits
+(0930z scripts + 1145z b4-log.json, pins re-verified against
+the b4t6 MANIFEST before use).  Three verifier bugs were
+caught and fixed before publication, disclosed here: (1) the
+DomOL plan lacked the f := 1+S' substitution, so the oracle
+could not decide le(4-f,3) (the f >= 1 domain constraint);
+(2) the D4 L7 margin was first written 2e+2 (a K2341
+leftover; the correct value for this template's prefix
+domain m0P = 2b+e+7 is e+2); (3) the E3-layer increments were
+corrected (sign and direction) to 12b+8e+24 / 8b+12e+16
+during development.  Composition argument is the
+human-readable README step (each stage machine-checked).
+11x11 empty board: UNKNOWN; verdicts not consumed; check.py
+/build.py not run (no repo checkout, fast-lane convention).
