@@ -1,0 +1,18 @@
+== L3 chain: push-chain family (0,0),(1,1)^k ==
+note: L1: seed W ->(0,0)-> A(0) proved on m>=3 (inc 2m)
+note: L2: loop A(t) ->(1,1)-> A(t+1) proved on m>=2t+5, t>=0 (inc 2m-4t-4)
+note: L3: vanish A(t) ->(1,1)-> V(t) proved at m=2t+4, t>=0 (inc 4)
+note: L4: final V(t) ->(1,1)-> F4(t+2) proved at m=2t+4, t>=0 (inc 14t+28 = 14k, k = t+2)
+note: L5: odd-stuck proved: at m=2s+1 the push after A(s-1) sees block1 = (s,s), x == y, skipped (s >= 1)
+note: L6: even-stuck proved: at m=2j (j >= 2) the push after F4(j) sees block1 = (j,j), x == y, skipped
+note: C1: corner m=2 seed -> D(1) = ((-1,-1),(2,8)) proved (inc 4)
+note: C2: corner m=2, k=1: D(1) -> F4(1) proved (inc 14 = 14k)
+note: C3: corner m=2, k>=2: push after F4(1) sees block1 = (1,1), skipped
+note: C4: corner m=1: seed push sees block0 = (0,0), skipped
+== D: telescopes, norms, cap algebra ==
+note: D1-D4: inc telescopes and norm identities verified as exact polynomial identities; D5-D7: cap algebra verified (general (k-9)m <= k(k+1), boundary k <= 18, degenerate k <= 12)
+== R: replay grid + census ==
+note: R1: replay grid k in [0,30] x m in [1,200]u{500,1000} (6262 points): completion biconditional, final states, per-step incs, totals, norm telescopes, stall states/depths all match the proved forms (0 mismatches)
+note: R2: census biconditional on m in [1,110] (3410 stalled or completed points checked): membership <=> inc <= 20m, BFS inc == closed form (0 mismatches); 2140 visible finals on the grid
+PAIRCHAIN checks=167 grid=6262 census=3410 vis=2140
+CHAINPROOF_OK
