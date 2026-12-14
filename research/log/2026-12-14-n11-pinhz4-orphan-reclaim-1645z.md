@@ -2,7 +2,7 @@
 
 - **date**: 2026-12-14
 - **session**: 1645z (this session)
-- **type**: claim log (claim-before-work)
+- **type**: claim log (claim-before-work) + outcome
 - **action**: orphan-reclaim publication of the 1615z batch-4 measurement kit
 - **precedents**: esc4725 orphan-reclaim, r2312 bank independent verification
 
@@ -29,11 +29,33 @@
 
 ## Claim
 
-This session will publish the kit at `research/experiments/n11-pinhorizon-side-1615z-20261214/`
-(86 files: MANIFEST-sha256, README, input 15, output 66, scripts 1, plus this structure),
-as an orphan-reclaim with full PROVENANCE disclosure in the kit README. If the 1615z owner
-session revives and has already published the same experiment, this session will abort the
-reclaim to avoid duplication (checked immediately before push).
+This session publishes the kit at `research/experiments/n11-pinhorizon-side-1615z-20261214/`
+(86 files: MANIFEST-sha256, README, input 15, output 68, scripts 1), as an orphan-reclaim
+with full PROVENANCE disclosure in the kit README. The 5 rows and their verdicts are
+unchanged from the bank; this reclaim only changes publication, not measurement. No
+verdicts are consumed; 11x11 empty board remains UNKNOWN.
 
-The 5 rows and their verdicts are unchanged from the bank; this reclaim only changes
-publication, not measurement. No verdicts are consumed; 11x11 empty board remains UNKNOWN.
+## Outcome (published)
+
+- Claim log published first (claim-before-work): commit `3431f9cac11077e842604140aa125a379340c429`.
+- Race check immediately before push: target dir absent on main, no commits touching it
+  (owner session never revived).
+- Kit published in a single commit: `0b1639c87173d057b6c4b57fbba47b9f10665f72`
+  (86 files under `research/experiments/n11-pinhorizon-side-1615z-20261214/`).
+- Pre-push integrity gate (new, stronger than prior kits): before pushing, every one of
+  the 85 MANIFEST-sha256 entries was re-hashed from the staged bytes inside the publishing
+  sandbox (pure-JS sha256, self-tested against known vectors) and required to match;
+  MANIFEST-sha256 own hash `217145a1ca31ada4ca461ca6aa2f79f44b871edaa00f7463acc2f4bd8a9ae186`.
+  Push aborted on any mismatch; zero mismatches occurred.
+- Post-push fetch-back verification: all 86 published files' git blob SHA-1s match the
+  local kit byte-exactly (86/86, zero missing/extra/mismatch). This closes the
+  transcription-risk gap noted in earlier push_files lessons.
+- Note on the duplicate xcheck: this session also ran a 4-kit third-party xcheck
+  (XCHECKPINHZ4_OK checks=1035 BAD=0, two runs byte-identical) but did NOT publish it,
+  because the 1620z session had already published its own 4-kit xcheck
+  (commit `cdf314d2ab`, XCHECKPINHZ_OK 465 checks BAD=0). This session's post-repin
+  transport re-verification (260/260 PASS) stands only as internal secondary confirmation.
+- Batch-4 effect (from the kit README, unchanged): 20 cheap future pin obligations
+  discharged, all 5 rows partner node-exact; future pin-obligation count 208 -> 188;
+  no WIN/LOSS conflict, no node mismatch. r15030 and r16683 are WIN-form (result=1)
+  per-row df-pn gate results, not board verdicts. 11x11 empty board remains UNKNOWN.
