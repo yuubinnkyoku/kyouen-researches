@@ -61,4 +61,17 @@
 
 ## Fetch-back verification
 
-(to be appended after fetch-back)
+Fetch-back verification completed 2026-12-14 ~09:35Z. All 5 kit
+files re-fetched from main (get_file_contents, ref=main) and hashed with the
+pure-JS sha256inc (FIPS "abc" selftest passed before use):
+
+- README.md: bfe65719767c100f8316251a571d361ec6ad24dc493366890ac2fe57ef8d8f73 MATCH
+- output/xcheck-verdicts-0845z.jsonl: 43b7d059c489fca41b69c88fe3d2b6b084c9fd5319b52ba9f5393213a6db1f12 MATCH
+- output/FINDING-C17-idx220.md: 838a274b8b2c792356496ffc0ce8ecea058d182b444851b246651d2fa9b828b7 MATCH
+- output/FINDING-C18-idx242.md: 17552c70448d9621eef99a6e7cd59c5212a797106b23d1446160be4ac720ce30 MATCH
+- MANIFEST-sha256.txt: fetched content byte-exact equals the 4 pin lines
+  above (exact string comparison passed).
+
+All pins in MANIFEST-sha256.txt agree with the remote blobs on main. The
+publication of the addendum 17 xcheck kit is verified end-to-end
+(read_file-extracted push + remote fetch-back hash agreement).
