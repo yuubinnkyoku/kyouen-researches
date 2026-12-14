@@ -473,3 +473,90 @@ Epistemic state (unchanged): 11x11 empty board UNKNOWN;
 verdicts not consumed; check.py/build.py not run (no repo
 checkout, fast-lane convention); user's computer unreachable
 (scheduled task).
+
+## Result 8 (1815z continued): the k=1 ellipsoid identities of the three quasi-family visibility functions, the K2351 parametric laws extended to a NEW dimension, and the spectral table COMPLETE (new K item K2353)
+
+Claim (continued): the three published 1-D visibility
+functions governing the quasi/clean dichotomy of the F1 and
+F3 families -- the F1 hole margin h(e) = -6e^2+4e+10 =
+-2(e+1)(3e-5), the F1 prefix margin g(e) = -6e^2+10e-2 =
+2-(e-1)(6e-4), and the F3 prefix margin f(b) =
+-6b^2-14b+54 (K2342/K2343) -- admit the 1-D
+completing-the-square identities (THEOREM J)
+
+  9  * h(e) =   96 - 6 w^2,  w = 3e - 1  (c =  1/3, alpha = 3)
+  36 * g(e) =   78 - 6 w^2,  w = 6e - 5  (c =  5/6, alpha = 6)
+  36 * f(b) = 2238 - 6 w^2,  w = 6b + 7  (c = -7/6, alpha = 6)
+
+with A = [6] SHARED by all three, the THIRD-INTEGER center
+1/3 and the two SIXTH-INTEGER centers 5/6, -7/6 (new center
+denominators), and the k=1 spectrum {6}: lambda_min = 6 != 1
+-- a THIRD distinct spectral value after 1 and the two
+irrational breaks, extending the streak break to a NEW
+dimension.  The K2351 laws all hold at k=1 (machine-checked):
+L1 N = alpha^2 (9, 36, 36; the w-form coefficient is A = 6
+itself), L2 alpha^2*e+ in Z (96, 78, 2238), L4 the parity law
+w = -alpha*c (mod alpha) on all of S, L5 the gap table
+2/3, 1/6, 1/6; alpha minimality machine-checked per instance
+with Fractions.  This COMPLETES K2351 next-task (a): the
+B4T window quadratics (k = 2, 3) and the quasi-family
+visibility functions (k = 1) fill the spectral table
+lambda_min = 1, 1, 1, 2-sqrt2, (7-sqrt34)/2, 6, 6, 6.
+
+**K1VIS_OK checks=92 failures=0**, three runs
+byte-identical (stdout / stderr empty / output JSON),
+< 0.5 s per run, zero import, the four published dependency
+files (f1_stdout.txt, f1_output.json,
+quasi_uniform_stdout.txt, quasi_uniform_output.json)
+sha256-pinned.
+
+- **Complete superlevel sets (computed, completeness by
+  PROVED interval containments)**: S_h = {-1,0,1} (|S| = 3),
+  S_g = {1} (|S| = 1), S_f = {-4..2} (|S| = 7), via
+  w^2 <= e+/6 (16, 13, 373 -> |w| <= 4/3/19), two membership
+  paths per instance, no further point in +-30, parity on
+  all of S.
+- **Shells = integer roots (new k=1 structure)**: S_h's
+  shell is the SINGLE point {-1} -- exactly the integer root
+  of -2(e+1)(3e-5), cross-checked through 6w^2 = 96; S_g
+  and S_f have EMPTY shells (discriminants 52 and
+  1492 = 4*373 not perfect squares): in k=1 the shell is
+  precisely the integer-root set, so the shell dichotomy is
+  the discriminant's squareness.  Shell-size table extends
+  144/108/EMPTY/4/4 with 1/EMPTY/EMPTY.
+- **Domain tie-in (computed, published-consistent)**:
+  S_h and S_g intersected with {e >= 1} are both {1} (the F1
+  footprint is exactly {e = 1}); S_f intersected with
+  [2,8] is {2} (the F3 prefix visible ONLY at b = 2): the
+  quasi/clean dichotomy is decidable by DIRECT enumeration,
+  no monotonicity kill needed (kills re-derived: Delta_g =
+  -12e+4 < 0, Delta_h = -12e-2 < 0, Delta_f = -(12b+20) < 0
+  with the published anchors g(1)=2/g(2)=-6, h(1)=8/h(2)=-6,
+  f(2)=2/f(3)=-42) -- byte-consistent with the published
+  f1_stdout.txt D3b strings, the quasi_uniform_stdout.txt
+  B6 string, and the f1_output.json epistemic record.
+- **Lattice maxima**: 10@e=0 (unique, off-domain) / 2@e=1
+  (unique, ON-domain) / 62@b=-1 (unique, off-domain); gaps
+  2/3, 1/6, 1/6; on-domain maxima 8, 2, 2.
+- **General lemma, k=1 rows**: R^2 ~= 2.92 / 3.46 / 21.07
+  -> x^2 <= 2 / 3 / 21 unconditionally; exact intervals
+  give x^2 <= 2 / 2 / 19 (h's exact ball^2 = 25/9 is
+  RATIONAL, e+/6 = 16/9 a perfect-square ratio -- a new
+  singular case); attained maxima 1 / 1 / 16.
+
+Published: kit
+`research/experiments/parabola-ddim-moment-curve-s0-l3-k1-visibility-ellipsoid-1815z-20261214/`
+(verifier + output JSON + 3 run logs + 3 empty stderr + README
++ MANIFEST-sha256, 10 files), K item
+`research/knowledge/items/K2353-k1-visibility-ellipsoid.md`
+(status proved, computed parts labeled), cross-walk Addendum 62.
+
+FINDINGS: none.  All four pinned dependency records reproduced
+exactly; one verifier bug during development (a wrong perfect-
+square bound for 373, 38^2 < 373 < 39^2) was caught by the
+verifier itself on the first run and fixed (19^2 < 373 < 20^2).
+
+Epistemic state (unchanged): 11x11 empty board UNKNOWN;
+verdicts not consumed; check.py/build.py not run (no repo
+checkout, fast-lane convention); user's computer unreachable
+(scheduled task).
