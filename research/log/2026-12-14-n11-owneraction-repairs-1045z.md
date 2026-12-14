@@ -23,3 +23,12 @@
 - **重要な自己訂正**: 前段（compaction直前）で「xcheck-log.jsonのMANIFEST pinが63文字malformed（...d4f3da37d9ece6d）で実際hash（...d4f3da37f7d9ece6）と不一致」というFINDINGを記録しかけたが、**これはこちらの読み取り経路の腐敗だった**。manifest自体を3回再fetchしたところ3回とも同一（git blob c8308926・安定）、真のpinは64文字 `dfb1799518afdc81ca45b4f9b099d26aca5b3980e778195bd4f3da37f7d9ece6` で、実際のxcheck-log.json blob（git blob 28ccff94・二重fetch安定）のsha256と完全一致。前回の63文字読みは、sha256-inc.js事例（本ログ本文）と同じ**chunked-fetch reassembly defect（C17/C18-class）**の追加firsthand事例。repo上の欠陥ではない。
 - **手順の教訓（昇格）**: 「pin不一致」をFINDINGとして記録する前に、(a) referentだけでなく**manifest自体を複数回fetchして読みの安定性を確認する**、(b) pinの文字数・hex文字種を機械検証する、(c) 単一fetchのpin読みに基づくFINDINGは出さない。本セッションのsha256-inc.js事例と本事例の2例により、この手順はn11レーンの標準とする。
 - **エピステミック状態**: 11×11空盤はUNKNOWNのまま。本addendumはkit輸送整合の検証記録であり探索の再実行ではない。
+
+## Addendum 2 (~11:15Z): K2324（1100z J+N証明キット）の第三者xcheck — XCHECK PASS・キット出版
+
+- **対象**: `parabola-ddim-moment-curve-s0-l3-sporadic-jn-proofs-1100z-20261214/`（K2324: J相分解+Nパリティペアの全称記号証明。K2322と合わせ「K2321の9 sporadic族すべてPROVED」のheadlineを閉じる最新成果。K2323→K2324 collision fixup 1c68afd7 後の状態を検証）。
+- **方法**: 第三者サンドボックス（Python 3.12.14）で対象キット9ファイル+依存チェーン（0930zキット9スクリプト・1020zキット l3_spor.py・1000zキット l3_master.py）をmainからfetchし、各home kitのMANIFEST pinと照合（二重fetch+pin照合のn11レーン標準手順に従う）。fast laneと同一の /home/user/kwork/<kit> 配列でローカル木を構築し、両スクリプトを再実行。
+- **結果: XCHECK PASS**。X1: 対象9/9・dep 9/9+1/1+1/1、全pin一致（輸送欠陥ゼロ）。X2: l3_spor_j.py / l3_spor_n.py ともexit 0、再生成 j-log.json（a5f4c7f1...）・n-log.json（9ddb5018...）は出版blobとbyte-identical（各kit MANIFEST pinと一致）。X3: stdoutは出版run1.logと最終"wrote"行を含めbyte-identical（同一レイアウト再現のため）。出版run1==run2も確認。X4: headline 4/4（SPOR_J_OK checks=24・J: grid=320 bad=0・SPOR_N_OK checks=22・N: grid=39 bad=0）。driver xcheck_jn.py は2回実行でbyte-identical（fd5dc63c...）。
+- **副産物（構造知見）**: J/N証明のimport閉包は anchor_ladders.load_dump() を含まない（実行前にgrepで確認）。0430z family-visibilityデータ（502,227B）は今回の再実行には不要（1045z xcheckがfull l3_spor.py census実行のために必要としたのと対照的）。census非依存の証明キットはデータファイルなしで第三者再現可能。
+- **出版**: `research/experiments/s0-l3-sporadic-jn-1100z-thirdparty-xcheck-1110z-20261214/`（README + scripts/xcheck_jn.py + output 3ファイル + MANIFEST-sha256）。push後fetch-back pin検証実施。
+- **エピステミック状態**: 11×11空盤はUNKNOWNのまま。本xcheckは出版済み証明の独立再現であり新規数学的主張を作らない。verdicts不消費・WIN/LOSS裁定はchain-owner専限。
