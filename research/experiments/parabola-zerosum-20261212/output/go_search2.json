@@ -1851,7 +1851,7 @@
   "n60": {
    "forbidden": 47410,
    "n": 60,
-   "note": "k<=4 exhausted-none (sound 128-bit solver); k=5..11 pending; greedy min size 13 gives s(60)<=13 (minimal60.json, verified); no size-12 in 343,959 greedy trials; exhaustion chain running (para60_sound.out)",
+   "note": "k<=5 exhausted-none (sound 128-bit solver); k=6..11 pending; greedy min size 13 gives s(60)<=13 (minimal60.json, verified); no size-12 in 343,959 greedy trials; exhaustion chain running (para60_sound.out)",
    "points": 121,
    "s": null,
    "s_exact": false,
@@ -1865,6 +1865,11 @@
      "exhausted": true,
      "found": false,
      "nodes": 4775576
+    },
+    "5": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 102239324
     }
    },
    "witness_t_upper_bound": [
@@ -1994,11 +1999,22 @@
   "n64": {
    "forbidden": 57582,
    "n": 64,
-   "note": "greedy min size 14 gives s(64)<=14 (minimal64.json, verified); no size-13 in 315,764 greedy trials; exhaustion chain running (para64_sound.out)",
+   "note": "greedy min size 14 gives s(64)<=14 (minimal64.json, verified); no size-13 in 315,764 greedy trials; k<=4 exhausted-none with 256-bit solver; k=5..11 running (para64_sound.out); parasat2(128-bit) panics m>128 at n>=64 (m=129); relaunched with parasat3(256-bit solver2, control n40k5 reproduces 13,441,833 nodes)",
    "points": 129,
    "s": null,
    "s_exact": false,
-   "searches": {},
+   "searches": {
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 220966
+    },
+    "4": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 6171662
+    }
+   },
    "witness_t_upper_bound": [
     -61,
     -53,
@@ -2014,6 +2030,31 @@
     28,
     46,
     54
+   ]
+  },
+  "n65": {
+   "forbidden": 60334,
+   "n": 65,
+   "note": "greedy min size 14 gives s(65)<=14 (minimal65.json, verified); no size-13 in 334,584 greedy trials; exhaustion chain running (para65_sound.out); parasat2(128-bit) panics m>128 at n>=64 (m=129); relaunched with parasat3(256-bit solver2, control n40k5 reproduces 13,441,833 nodes)",
+   "points": 131,
+   "s": null,
+   "s_exact": false,
+   "searches": {},
+   "witness_t_upper_bound": [
+    -42,
+    -29,
+    -27,
+    -25,
+    -24,
+    -14,
+    -11,
+    -7,
+    18,
+    19,
+    27,
+    28,
+    55,
+    57
    ]
   }
  }
