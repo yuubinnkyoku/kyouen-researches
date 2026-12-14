@@ -123,6 +123,33 @@ conclusions of the two sessions agree (42 scopes clean, idx 255
 confirmed, idx 263 benign, VARIANT-F at idx 257/258 — independently
 found by both).
 
+## Forensic addendum: the parallel 0845z kit and the C17/C18 failure mode
+
+The parallel session's own kit
+(`.../addendum17-xcheck-0845z-20261214/`, 4 pinned files) was
+transport-verified here: all 4 files (README, xcheck-verdicts JSONL,
+FINDING-C17-idx220.md, FINDING-C18-idx242.md) match their MANIFEST
+pins exactly. Their kit is internally consistent; only the C17/C18
+conclusions are wrong.
+
+Their FINDING files quote the "corrupt JSONL pin" as a **full 64-hex
+string** differing from the true pin at exactly one hex position:
+
+- C17: claimed `72d005a18912fd21f09c62ca6df2a8a...` vs true
+  `72d005a18912fd21f09c62ca6df1a8a...` (position 26: '1'->'2').
+- C18: claimed `4c7c6722...e37dc15703586bb...` vs true
+  `4c7c6722...e37dc15703582bb...` (position 57: '2'->'6').
+
+Since the published addendum 17 blob (byte-identical across
+a4cd182b/6f004368/a20f7538/9084df4b) contains only the true pins, the
+"corrupt" full-length strings never existed on main: they were
+introduced inside the parallel session's own read path between
+fetching the JSONL and writing the FINDING files (single-hex-digit
+transcription artifacts). This closes the failure-mode
+characterization: not a GitHub-side corruption, not a manifest
+defect, and not a later repair — an in-pipeline transcription error,
+same class their own README warns about for push-content extraction.
+
 ## Cross-lane notes
 
 - The s0 fast lane (0846z session) had a byte-integrity incident
