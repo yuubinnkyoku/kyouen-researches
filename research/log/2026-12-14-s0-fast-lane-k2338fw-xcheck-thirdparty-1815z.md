@@ -255,3 +255,77 @@ Epistemic state (unchanged): 11x11 empty board UNKNOWN; verdicts
 not consumed; check.py/build.py not run (no repo checkout,
 fast-lane convention); user's computer unreachable (scheduled
 task).
+
+## Result 5 (1815z continued): K2341 (B4T6) on-lattice Gfun ellipsoid (new K item K2350) -- the FIRST BREAK of the lambda_min = 1 streak
+
+Claim (continued): the FOURTH application of the ellipsoid
+method, to the 2-D on-lattice window quadratic of K2341 (B4T6),
+which settles K2349 next-task (a) NEGATIVELY for the trend: the
+three-instance lambda_min = 1 streak is NOT a family invariant.
+Zero import: the verifier re-derives everything from the K2341
+cap algebra (Q, m0, D); the published b4t6 kit output files
+(sha256-pinned x2) provide the tie-in records.
+
+**K2341GFUN_OK checks=54 failures=0**, three runs byte-identical
+(stdout / stderr empty / output JSON), < 0.5 s per run.
+
+- **Theorem H (proved)**: the 2-D completing-the-square identity
+  16*Gfun(b,e) = 946 - w^T M w with w = (4b-1, 4e-7) and
+  M = [[3,1],[1,1]], i.e. Gfun(v) = 473/8 - (v-c)^T M (v-c)
+  with the QUARTER-INTEGER center c = (1/4, 7/4) (the FOURTH
+  center type: integer, half-integer, tenth, quarter) and the
+  FIRST IRRATIONAL spectrum of the series {2-sqrt2, 2+sqrt2}.
+- **TREND BREAK (exact)**: lambda_min(M) = 2-sqrt2 is NOT 1
+  (p(1) = -1 != 0; 1/2 < lambda_min < 1 < 2 < lambda_max < 4 all
+  by integer arithmetic).  The streak lambda_min = 1
+  (K2347/K2348/K2349, observed and never claimed) is falsified
+  as a family invariant by this fourth instance; recorded as a
+  counterexample, and the search shifts from binary
+  lambda_min-in-1-or-not to recording the spectral distribution.
+- **Lattice maximum 59 at the UNIQUE point (0,2)**, off-wedge;
+  real max 473/8 = 59.125, so the real-vs-lattice gap is 1/8 --
+  the TIGHTEST of the series (K2347: 0, K2348: 3/2, K2349: 9/10).
+  Wedge max 52 at the immortal pair (2,1) (D = -2).
+- **Complete superlevel set (computed, completeness proved)**:
+  |S| = 133 points, contained in b in [-10,11], e in [-9,12]
+  (lambda_min > 1/2 gives |w|^2 < 1892, |w_i| <= 43, then the
+  parity w = (3,1) mod 4); two independent membership paths
+  agree; larger boxes add zero points.
+- **g = 0 shell has EXACTLY 4 points** (-5,5), (-5,9), (-2,-3),
+  (-2,11), all off-wedge, each cross-checked through the
+  representation 946 = 2w1^2 + (w1+w2)^2 -- a THIRD shell
+  behaviour after the 3-D instances' 144/108-point shells and
+  K2349's empty shell (observed).
+- **Wedge tie-in**: S intersect W is EXACTLY the six visible
+  pairs of K2341: immortals (2,1) (Gfun = 52, D = -2), (3,1)
+  (Gfun = 40, D = 0, window algebra N/A) and windowed (3,2)
+  (35 = 35D, len 36), (4,1) (22 = 11D, len 12), (4,2) (15 = 5D,
+  len 6), (4,3) (6 = 1.5D, len 2 -- the series' shortest window)
+  -- byte-consistent with the published b4t6_output.json theorem
+  string, r2 visible_pairs = 6, r3 windowed = 4 / immortal = 2,
+  immortal_pairs = 2, and the published stdout D3b claim string:
+  the window classification is decidable by direct enumeration,
+  no monotonicity kill needed (the kill re-derived as a
+  cross-check: integer difference identities Delta_b = -6b-2e+2
+  < 0, Delta_e = -2b-2e+3 < 0 on the wedge, Gfun(5,1) = -2).
+- **General lemma instantiation (K2347)**: d = (5,4),
+  ||d||^2 = 41, e+ = 473/8, lambda = 2-sqrt2, R^2 ~ 285.69, so
+  Gfun >= 0 implies b^2+e^2 <= 285 unconditionally; the exact
+  ellipse gives the sharper ||v||^2 <= 139 (attained max 130).
+
+Published: kit
+`research/experiments/parabola-ddim-moment-curve-s0-l3-k2341-gfun-ellipsoid-1815z-20261214/`
+(verifier + output JSON + 2 run logs + 2 empty stderr + README +
+MANIFEST-sha256, 8 files), K item
+`research/knowledge/items/K2350-k2341-gfun-ellipsoid-superlevel.md`
+(status proved, computed parts labeled), cross-walk Addendum 59.
+
+FINDINGS: none against the published K2341/b4t6 records (all
+tie-ins byte-equal).  The lambda_min trend break is a finding
+about OUR OWN earlier observation streak, not about any
+published claim (the streak was never claimed).
+
+Epistemic state (unchanged): 11x11 empty board UNKNOWN; verdicts
+not consumed; check.py/build.py not run (no repo checkout,
+fast-lane convention); user's computer unreachable (scheduled
+task).
