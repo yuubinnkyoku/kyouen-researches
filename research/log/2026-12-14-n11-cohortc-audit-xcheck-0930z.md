@@ -66,12 +66,15 @@ verified the remaining 43:
 - All UNPARSED rows re-examined directly: header/comment lines
   (idx 225/226/227/257/261/263) or regenerable non-published mask file
   annotations (idx 264). Benign.
-- **VARIANT-F (new manifest format variant, idx 258)**:
-  `k1928-kcirc-witness-curve-audit-20261209` uses
+- **VARIANT-F (new manifest format variant, idx 257 and 258)**:
+  `k1928-kcirc-witness-curve-audit-20261209` and
+  `k1927-box-2210-237-335-20261209` use
   `<sha256>  <byte-size>  <path>` (size column between pin and path).
   The standard parser mis-captures the size into the path; the addendum
-  17 runner parsed it correctly (record is right), and all 3 rows verify
-  OK with the corrected parser. Not a defect; recorded as VARIANT-F
+  17 runner parsed both correctly (record is right), and all 3 rows of
+  each scope verify OK with the corrected parser. Correction to this
+  log's first push, which credited only idx 258; the parallel 0845z
+  session correctly noted idx 257. Not a defect; recorded as VARIANT-F
   alongside A/B/C/D/D2/E.
 
 Kit published:
@@ -149,6 +152,18 @@ transcription artifacts). This closes the failure-mode
 characterization: not a GitHub-side corruption, not a manifest
 defect, and not a later repair — an in-pipeline transcription error,
 same class their own README warns about for push-content extraction.
+
+## Full per-scope agreement map (closing check)
+
+The parallel session's `output/xcheck-verdicts-0845z.jsonl` (48 scopes)
+was diffed against this session's 43-scope machine record: **41/43
+agree on OK-status; the only 2 disagreements are idx 220 and idx 242,
+i.e. exactly C17 and C18** (refuted above). The 5 scopes in their
+record not re-verified here (idx 221, 229, 247, 253) were verified by
+the 0730z session's addendum 2, and idx 255 (CONFIRMED, 5 audit
+MISMATCH rows reproduced byte-exactly) is their own independent work.
+The two xchecks of addendum 17 are therefore in complete agreement
+everywhere except the two refuted false positives.
 
 ## Cross-lane notes
 
