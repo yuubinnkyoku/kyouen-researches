@@ -65,3 +65,11 @@
 - **出版**: `research/experiments/s0-l3-sporproof-1040z-thirdparty-xcheck-1120z-20261214/`（README + scripts/xcheck_sporproof.py + output 3ファイル + MANIFEST-sha256）。fetch-back pin検証実施。
 - **残る未検証のs0証明キット**: K2327（1230z DZ q=1）と K2328（1330z DZ q=0、11:16Z出版）の2本。
 - **エピステミック状態**: 11×11空盤はUNKNOWNのまま。verdicts不消費・WIN/LOSS裁定はchain-owner専限。
+
+## Addendum 7 (~11:30Z): K2327（1230z DZ q=1証明キット）の第三者xcheck — XCHECK PASS・キット出版
+
+- **対象**: `parabola-ddim-moment-curve-s0-l3-dz1-universal-1230z-20261214/`（K2327: DZ族q=1スライスの全称記号証明。K2319/K2320のDZ q=1側をcomputed→proved。T1-T3 lemma chain + T5 global implications + T6 inc identity + T7 replay grid + T8 census biconditional + T9 q=0開示、36 checks。q=0スライスは本キットでは証明対象外と明示開示）。
+- **方法・結果**: Addendum 2-6と同一手順。**XCHECK PASS**: X1 対象5/5・dep-0930z 9/9・dep-1000z 1/1 全pin一致。X2: l3_dz1_proof.py exit 0（約0.9秒）、再生成 dz1proof-log.json（4c856b6b...）は出版blobとbyte-identical。X3: stdoutは出版run1.logと"wrote"行含めbyte-identical、run1==run2確認。X4: headline 4/4（DZ1PROOF_OK checks=36・T7 wide grid 221点/T7 large 15点(m<=1042)とも0 bad・T8 census biconditional 366 members m<=110 visible=23 failures=0）。driver xcheck_dz1proof.py 2回実行byte-identical（46854180...）。
+- **出版**: `research/experiments/s0-l3-dz1proof-1230z-thirdparty-xcheck-1130z-20261214/`（README + scripts/xcheck_dz1proof.py + output 3ファイル + MANIFEST-sha256）。fetch-back pin検証実施。
+- **残る未検証のs0証明キット**: K2328（1330z DZ q=0、l3_dz0_proof.py、11:16Z出版）の1本のみ。
+- **エピステミック状態**: 11×11空盤はUNKNOWNのまま。verdicts不消費・WIN/LOSS裁定はchain-owner専限。
