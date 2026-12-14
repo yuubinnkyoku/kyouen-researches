@@ -1,0 +1,72 @@
+{
+ "checks": 79,
+ "epistemic": "Universal: L1/L2/E1/E1b/W1 single-step lemmas (MP ring, corner oracle; L2 is the series' first MERGE-EVERY-STEP loop -- both singleton merges are TIGHT identities, so NO no-merge domain link is needed, the dual of the K2334-K2341 no-merge loops; E1 annihilates block 1, E1b is a no-merge 5-block exit), D1/D2/D3/D3b exact polynomial and integer algebra (Faulhaber telescopes, fully factored cap, the visibility margins g/h strictly decreasing with single nonneg point e=1), E2 sub-prefix never kept (3 universal cases), composition argument in README.  G1 (replay hygiene) is a hand argument machine-verified on the whole R1 grid.  Finite (disclosed): R1 replay grid, R1b edge points, R2 footprint grid (e in [1,12], m in [1,110]), R3 tie-in with the published census (groups[1] byte-equal; T''(e) absent for e in [2,12]), E2 grid.  Scope: the T''(e) family only (the other 2 quasi rays: F2 proved in K2341, F3 computed in K2342 with the e=f=1 slice derived; F3's universal proof is the natural next step).  11x11 empty board: UNKNOWN; verdicts not consumed; check.py/build.py not run (no repo checkout, fast-lane convention).",
+ "lemmas": {
+  "D4": {
+   "hole": "m = e+1 (L2 worst t=m-2 margin 0 TIGHT; E1 margin e-1 >= 1)",
+   "prefix": "m = e >= 2 (L2/E1 TIGHT; E1b margin 0 TIGHT at e=2)",
+   "ray": "m >= e+2 (L2 worst corner t=e, margin m-e-2, TIGHT at m=m0)"
+  },
+  "E1": {
+   "domain": "m >= 2",
+   "inc": "4m+6",
+   "maps": "S(m-2) -> D(m)",
+   "note": "block 1 (m-1,m-1) annihilates; both singletons merge TIGHTLY",
+   "step": "(1,2)"
+  },
+  "E1b": {
+   "domain": "m >= 2",
+   "inc": "6m+2",
+   "maps": "D(m) -> P(m)",
+   "note": "NO merge (singleton (m,m) misses block 0 by 1); 5-block exit state",
+   "step": "(1,2)"
+  },
+  "E2": {
+   "cases": [
+    "m >= 3: cumulative 6m^2+4m > 20m at the E1 push (2m(3m-8) > 0); later steps add >= 6",
+    "m = 2 (e >= 3): cumulative 46 > 40 at the E1b push",
+    "m = 1 (e >= 2): cumulative 24 > 20 (the seed degenerates, block 0 annihilates)"
+   ],
+   "claim": "for e >= 2 and m <= e-1 the replay is never kept (total > 20m or skip/OOB)",
+   "grid": "e in [2,12], m in [1,e-1]: 66 points, 0 kept"
+  },
+  "G1": {
+   "claim": "replay states valid; (i<j) pushes inc >= 6",
+   "note": "hand argument (sym_apply drops empty blocks and merges adjacencies; validity gives y-x >= 2); machine-verified on the whole R1 grid"
+  },
+  "L1": {
+   "domain": "m >= 2",
+   "inc": "8m+2",
+   "maps": "W -> S(0)",
+   "step": "(0,1)"
+  },
+  "L2": {
+   "domain": "m >= t+2, t >= 1 (STEP-LOCAL)",
+   "inc": "8m-4t+2 (t-DEPENDENT)",
+   "maps": "S(t-1) -> S(t)",
+   "note": "MERGE-EVERY-STEP: singleton (t-1,t-1) merges into block 0 TIGHTLY, singleton (4m-t+1,4m-t+1) merges into block 3 TIGHTLY; no no-merge link needed (the K2334-K2341 no-merge loops are the dual); no-skip t != 2m, 2m+1 on the domain",
+   "step": "(1,2)"
+  },
+  "W1": {
+   "claim": "G''(e,m) valid iff m >= e+2",
+   "domain": "m >= 1, e >= 1",
+   "note": "block 1 nonemptiness m-e-2 >= 0; other blocks and adjacences are tight identities valid on m >= e+2; with G1 (replay states always valid) the edge law mlo == m0-2 / hole m0-1 is structural"
+  }
+ },
+ "r1": {
+  "mismatches": 0,
+  "points": 272
+ },
+ "r2": {
+  "e1_kept_all": true,
+  "e_ge2_kept": 0
+ },
+ "r3": {
+  "absent_e": [
+   2,
+   12
+  ],
+  "groups1_tied": true
+ },
+ "theorem": "F1 universal: T''(e)=(0,1),(1,2)^e completes on m>=e+2 reaching G''(e,m)=((-1,e-1),(e+1,m-1),(m+1,4m-1-e),(4m-e+1,4m+1)); inc=(e+1)(8m+2-2e) with per-step 8m+2 and 8m-4t+2 (t-dependent, merge-every-step with both merges TIGHT); hole m0-1=e+1: 3-block D(m), total ON the ray law; prefix m0-2=e: e=1 the 4-block 18 / e>=2 the 5-block P(m), total law+2e; cap 20m-inc = 2[(6-4e)m+(e-1)(e+1)] fully factored; footprint EXACTLY {e=1: prefix margin 2 + hole margin 8 + IMMORTAL ray gap 4m} and EMPTY for every e>=2 (ray empty by slope+quadratic, hole/prefix by the strictly decreasing margins h/g with h(1)=8, g(1)=2, h(2)=g(2)=-6, sub-prefix by E2); the quasi/clean dichotomy = prefix visibility, ONLY at e=1 -- quasi ray groups[1] is FULLY PROVED"
+}

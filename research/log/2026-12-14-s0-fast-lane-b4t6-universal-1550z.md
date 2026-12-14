@@ -169,3 +169,62 @@ are the natural next step, with F1 the smallest candidate.
 Epistemic: computed grade, disclosed in the kit README and K2342;
 11x11 empty board UNKNOWN; verdicts not consumed; check.py /
 build.py not run (no repo checkout, fast-lane convention).
+
+## Result 3 (1611z): F1 = T''(e) UPGRADED computed -> PROVED (K2343)
+
+Kit: parabola-ddim-moment-curve-s0-l3-f1-tpp-universal-1611z-20261214
+(l3_f1.py, F1PROOF_OK checks=79, two runs byte-identical, <2 s).
+
+The smallest universal-proof candidate of the series is done, with
+the published MP-ring single-step machinery (K2318/K2341 pattern,
+slots (m,e,-,t)):
+
+* L1 seed W ->(0,1)-> S(0) on m>=2 (inc 8m+2).
+* L2 loop S(t-1) ->(1,2)-> S(t) on m>=t+2, t>=1 (STEP-LOCAL
+  domain; inc 8m-4t+2, the series' first t-DEPENDENT loop inc).
+  MERGE-EVERY-STEP: singleton (t-1,t-1) merges into block 0
+  TIGHTLY (t-1=(t-2)+1) and singleton (4m-t+1,4m-t+1) into block
+  3 TIGHTLY (4m-t+2=(4m-t+1)+1) on EVERY step -- NO no-merge
+  domain link needed, the structural dual of the K2334-K2341
+  no-merge loops.
+* E1 hole S(m-2) ->(1,2)-> D(m)=((-1,m-2),(m+1,3m),(3m+2,4m+1))
+  on m>=2 (block 1 (m-1,m-1) annihilates; inc 4m+6).
+* E1b prefix D(m) ->(1,2)-> P(m)=((-1,m-2),(m,m),(m+2,3m),
+  (3m+2,4m),(4m+2,4m+2)) on m>=2 (NO merge -- the singleton
+  (m,m) misses block 0 by exactly 1; inc 6m+2; the 5-block
+  regime-exit state).
+* W1 G''(e,m) valid iff m>=e+2 (block 1 length identity m-e-2);
+  with G1 (replay states always valid) the census edge law
+  mlo==m0-2 / hole==m0-1 is structural.
+* D1 telescopes: ray (8m+2)+SUM(8m-4t+2) == (e+1)(8m+2-2e);
+  hole cumulative 6m^2+4m; prefix cumulative 6m^2+10m+2.
+* D2 norm identity; D3 cap 20m-inc = 2[(6-4e)m+(e-1)(e+1)]
+  (FULLY FACTORED, 3rd consecutive); e=1 IMMORTAL (gap 4m,
+  oracle), e>=2 ray window EMPTY (slope + gap(m0) algebra).
+* D3b family footprint (universal): prefix margin
+  g(e)=-6e^2+10e-2=2-(e-1)(6e-4) strictly decreasing
+  (increment -12e+4<0 on e>=1), g(1)=2, g(2)=-6; hole margin
+  h(e)=-6e^2+4e+10, h(1)=8, h(2)=-6; prefix total == law+2e and
+  hole total == ray law (inc-ON-law) as exact identities.
+* E2 sub-prefix m<=e-1 NEVER kept (m>=3: cumulative 6m^2+4m >
+  20m at the E1 push since 2m(3m-8)>0, later steps add >= 6;
+  m=2: 46>40; m=1: 24>20 -- the seed degenerates, block 0 (0,0)
+  annihilates and the e=1 prefix state appears mid-path).
+* R1 272 replay points (all intermediate states valid, all
+  incs >= 6 -- G1 machine-verified); R1b edge points; R2
+  footprint grid e in [1,12] x m in [1,110] (e=1 kept at EVERY
+  m, e>=2 NEVER kept); R3 published groups[1] byte-equal +
+  T''(e) canon ABSENT for e in [2,12] (prediction confirmed).
+
+So the family footprint is EXACTLY {e=1} and the quasi/clean
+dichotomy is EXACTLY the prefix visibility, ONLY at e=1: quasi
+ray groups[1] is FULLY PROVED (the 2nd quasi-ray theorem after
+K2341's F2).  K2342's uniformity thesis now has proved members
+F1+F2; F3 (the 4-ray template (b,e,f), e=f=1 slice derived in
+K2342) is the natural next step.
+
+Epistemic: universal grade for L1/L2/E1/E1b/W1 + D1/D2/D3/D3b +
+E2 + composition; G1 hand argument machine-verified on the R1
+grid; finite grids disclosed; 11x11 empty board UNKNOWN;
+verdicts not consumed; check.py/build.py not run (no repo
+checkout, fast-lane convention).
