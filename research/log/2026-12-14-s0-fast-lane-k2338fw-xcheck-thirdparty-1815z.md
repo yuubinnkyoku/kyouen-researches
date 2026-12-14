@@ -560,3 +560,81 @@ Epistemic state (unchanged): 11x11 empty board UNKNOWN;
 verdicts not consumed; check.py/build.py not run (no repo
 checkout, fast-lane convention); user's computer unreachable
 (scheduled task).
+
+## Result 9 (1815z continued): the integrality law is a THEOREM, not an observation: the universal constructive proof, machine-verified on all eight instances (new K item K2354).  K2351 next-task (c) settled AFFIRMATIVELY
+
+Claim (continued): the K2351 L2 integrality law
+(alpha^2*e+ in Z, observed on 4 instances and extended to
+7 by K2352/K2353) is NOT an independent arithmetic
+condition -- it is a COROLLARY of the canonical scaling.
+
+THEOREM K (PROVED, hand proof): let
+g(v) = const + l^T v - v^T A v (k >= 1) with (P1) const in
+Z, l in Z^k; (P2) the form Q(v) = v^T A v integer-valued on
+Z^k (equivalently A_ii in Z and 2*A_ij in Z -- this covers
+K2352's HALF-INTEGER form matrix); (P3) A symmetric positive
+definite, c := (1/2)A^{-1}l, alpha the MINIMAL positive
+integer with alpha*c in Z^k.  Then for EVERY integer point
+v0, with w0 = alpha*(v0-c) in Z^k:
+
+    alpha^2 * e+ = alpha^2 * g(v0) + Q(w0)  in Z,
+    e+ := g(c),
+
+so alpha^2*e+ in Z.  PROOF: completing the square gives
+g(v) = e+ - (v-c)^T A (v-c) as an identity in v; multiply
+by alpha^2 and evaluate at v0: alpha*c in Z^k gives
+w0 in Z^k, (P1) gives alpha^2*g(v0) in Z, (P2) gives
+Q(w0) in Z.  QED.  Corollary: e+ is rational with
+denominator dividing alpha^2; the proof is CONSTRUCTIVE
+(evaluate at v0 = 0).
+
+**INTEGRITYLAW_OK checks=278 failures=0**, three runs
+byte-identical (stdout / stderr empty / output JSON),
+< 1 s per run, zero import, NO FLOATS AT ALL (exact
+integer/Fraction arithmetic), the three published kit
+output JSONs (ep4-log.json, k40ge-log.json,
+k1ve-log.json) sha256-pinned.
+
+- **All EIGHT instances verified**: K2338-corner-gap
+  (alpha = 1, e+ = 110), K2344-OL (2, 259/2),
+  K2344-window (10, 689/10), K2341-window (4, 473/8),
+  K2340-window (5, 342/5 -- the half-integer form),
+  F1-hole (3, 32/3), F1-prefix (6, 13/6), F3-prefix
+  (6, 373/6): alpha^2*e+ = 110, 518, 6890, 946, 1710,
+  96, 78, 2238 -- all integral, all matching the pinned
+  published records (alpha, e+, alpha^2*e+, center,
+  N = alpha^2).
+- **Per instance the verifier checks**: the published
+  form (path 1) equals const + l^T v - v^T A v (path 2)
+  on a grid; the premises P1/P2 (Q(v) in Z on a grid);
+  c = (1/2)A^{-1}l by exact Gaussian elimination;
+  alpha*c in Z^k and alpha's MINIMALITY; e+ by BOTH
+  formulas (const + c^T A c and const + l^T c / 2); the
+  constructive identity at FIVE lattice points with all
+  three terms integral; the denominator corollary.
+- **Structural conclusion**: of the three K2351 laws,
+  L2 is now a proved theorem; L1 (N = alpha^2) is the
+  canonical minimal scale by construction; L4 (parity
+  w = -alpha*c mod alpha) follows immediately from
+  alpha*c in Z^k (w = alpha*v - alpha*c) -- the laws of
+  the ellipsoid series are largely FORCED by the
+  canonical scaling, a structural recognition recorded
+  for the next session (L4's formal statement is the
+  remaining next-task (a) of K2354).
+
+Published: kit
+`research/experiments/parabola-ddim-moment-curve-s0-l3-integrality-law-theorem-1815z-20261214/`
+(verifier + output JSON + 3 run logs + 3 empty stderr + README
++ MANIFEST-sha256, 10 files), K item
+`research/knowledge/items/K2354-integrality-law-theorem.md`
+(status proved, computed parts labeled), cross-walk Addendum 63.
+
+FINDINGS: none.  All three pinned records reproduced exactly.
+Two verifier bugs during development (a wrong c-derivation
+scale and a k=1 list-vs-scalar comparison) were caught by
+the verifier itself on early runs and fixed.
+
+Epistemic state (unchanged): 11x11 empty board UNKNOWN;
+verdicts not consumed; check.py/build.py not run (no repo
+checkout, fast-lane convention); user's computer unreachable
+(scheduled task).

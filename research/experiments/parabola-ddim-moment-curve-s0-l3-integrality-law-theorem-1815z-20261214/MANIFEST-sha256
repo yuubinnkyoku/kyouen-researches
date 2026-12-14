@@ -1,0 +1,19 @@
+# Kit: parabola-ddim-moment-curve-s0-l3-integrality-law-theorem-1815z-20261214
+# Verifier: scripts/integrality_law.py  (INTEGRALITYLAW_OK checks=278 failures=0,
+# three runs byte-identical on stdout, stderr and output JSON, < 1 s per run)
+05704c6327a6136ca091e1f5141b5ea6e3a74cd167abb109cac8c22794295099  scripts/integrality_law.py
+11a1da074140e7ae9c34ae146a8661e6b6daf1ac1e9ba156204ba1c402da4a3b  output/ilaw-log.json
+3d803cf8413c720b68b32a68162fe0769113ae17f525a921655303900960ec96  output/ilaw-run1.log
+3d803cf8413c720b68b32a68162fe0769113ae17f525a921655303900960ec96  output/ilaw-run2.log
+3d803cf8413c720b68b32a68162fe0769113ae17f525a921655303900960ec96  output/ilaw-run3.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/ilaw-run1.err
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/ilaw-run2.err
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/ilaw-run3.err
+50da15606bd9706ca468a78249b001e2e3228d9b7c2056db332bf020c2640752  README.md
+# Dependencies (published, pinned):
+#   ellipsoid parametric unify kit output (1815z, K2351):
+280cef8184e5a857a3ce47c8efff8db22f305f9add39b1d30974185de3703106  ../parabola-ddim-moment-curve-s0-l3-ellipsoid-parametric-unify-1815z-20261214/output/ep4-log.json
+#   K2340 Gfun ellipsoid kit output (1815z, K2352):
+d19ab0ed1b3c88bedc01d23f7df792377b0ef1cca9ba646d141c8cf3152a6d1e  ../parabola-ddim-moment-curve-s0-l3-k2340-gfun-ellipsoid-1815z-20261214/output/k40ge-log.json
+#   k=1 visibility ellipsoid kit output (1815z, K2353):
+c7ed509af5eba5e34d87c5a3659b5d13cae7b4f70d566068b8ccab067aeb439f  ../parabola-ddim-moment-curve-s0-l3-k1-visibility-ellipsoid-1815z-20261214/output/k1ve-log.json
