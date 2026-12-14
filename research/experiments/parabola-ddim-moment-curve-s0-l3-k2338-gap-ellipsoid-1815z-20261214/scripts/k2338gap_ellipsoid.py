@@ -65,11 +65,13 @@ PIN_FWLOG = ("06f582f3f3775cf5ad3ca9baf2af918bfa8da416505ae0ed7463"
 CHECKS = [0]
 FAILS = [0]
 
+
 def ok(cond, msg):
     CHECKS[0] += 1
     if not cond:
         FAILS[0] += 1
         print("FAIL: " + msg)
+
 
 def sha256file(p):
     h = hashlib.sha256()
@@ -77,21 +79,26 @@ def sha256file(p):
         h.update(f.read())
     return h.hexdigest()
 
+
 def qf(b, d, f):
     return (2 * (b * b + d * d + f * f + b * d + b * f + d * f) +
             14 * b + 12 * d + 10 * f + 24)
+
 
 def gap(b, d, f):
     """the gap, via the published definition (independent path)."""
     return 20 * (b + d + f + 6) - qf(b, d, f)
 
+
 def ell(b, d, f):
     """the ellipsoid quadratic (v-c)^T M (v-c), c = (0,1,2)."""
     return b * b + (d - 1) ** 2 + (f - 2) ** 2 + (b + d + f - 3) ** 2
 
+
 def gap2(b, d, f):
     """the gap via the claimed ellipsoid identity."""
     return 110 - ell(b, d, f)
+
 
 # the K2346 README 14-point table (claimed values)
 README14 = [(3, 2, 1, 90), (4, 2, 1, 76), (4, 3, 1, 64), (4, 3, 2, 54),
@@ -100,6 +107,7 @@ README14 = [(3, 2, 1, 90), (4, 2, 1, 76), (4, 3, 1, 64), (4, 3, 2, 54),
             (6, 4, 1, 0), (7, 2, 1, 10)]
 
 WEDGE = lambda b, d, f: (b >= d + 1 and d >= 2 and 1 <= f <= d - 1)
+
 
 def main():
     out = {"kit": "parabola-ddim-moment-curve-s0-l3-k2338-gap-"
