@@ -1,0 +1,20 @@
+checks=29 BAD=0
+r2348: lane gate INDET@30000000 vs esc gate 1@34048432 (@60000000) -> CONSISTENT-PENDING (esc nodes exceed lane cap; not node-comparable)
+r2348: lane third INDET@30000000 vs esc third 1@40628988 -> CONSISTENT-PENDING
+r2349: lane gate 1@17645335 == esc gate 1@17645335 -> NODE-EXACT MATCH
+r2349: lane third 1@21298718 (pair-identical) == esc third 1@21298718 -> NODE-EXACT MATCH
+r2349: verdict 1 agrees across lane gate, lane third, esc gate, esc third
+r2350: lane gate INDET@30000000 vs esc gate 1@45536595 (@60000000) -> CONSISTENT-PENDING (esc nodes exceed lane cap; not node-comparable)
+r2350: lane third INDET@30000000 vs esc third 1@53482469 -> CONSISTENT-PENDING
+r2351: lane gate 2@2905006 == esc gate 2@2905006 -> NODE-EXACT MATCH
+r2351: lane third 2@3279600 (pair-identical) == esc third 2@3279600 -> NODE-EXACT MATCH
+r2351: verdict 2 agrees across lane gate, lane third, esc gate, esc third
+r2352: lane gate 1@11205156 == esc gate 1@11205156 -> NODE-EXACT MATCH
+r2352: lane third 1@13118150 (pair-identical) == esc third 1@13118150 -> NODE-EXACT MATCH
+r2352: verdict 1 agrees across lane gate, lane third, esc gate, esc third
+r2353: lane gate 1@13439694 == esc gate 1@13439694 -> NODE-EXACT MATCH
+r2353: lane third 1@15791476 (pair-identical) == esc third 1@15791476 -> NODE-EXACT MATCH
+r2353: verdict 1 agrees across lane gate, lane third, esc gate, esc third
+r2354: lane gate 2@2682463 == esc gate 2@2682463 -> NODE-EXACT MATCH
+r2354: lane third 2@3019966 (pair-identical) == esc third 2@3019966 -> NODE-EXACT MATCH
+r2354: verdict 2 agrees across lane gate, lane third, esc gate, esc third
