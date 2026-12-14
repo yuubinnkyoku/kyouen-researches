@@ -813,6 +813,44 @@
     23,
     33
    ]
+  },
+  "n37": {
+   "forbidden": 11034,
+   "n": 37,
+   "note": "k<=5 exhausted-none (sound 128-bit solver); k=6..10 pending; greedy min size 11 gives s(37)<=11 (minimal37.json, verified); no size-10 in 1,329,366 greedy trials",
+   "points": 75,
+   "s": null,
+   "s_exact": false,
+   "searches": {
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 43756
+    },
+    "4": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 702558
+    },
+    "5": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 9100130
+    }
+   },
+   "witness_t_upper_bound": [
+    -35,
+    -26,
+    -20,
+    -14,
+    -7,
+    6,
+    17,
+    19,
+    24,
+    33,
+    35
+   ]
   }
  }
 }
