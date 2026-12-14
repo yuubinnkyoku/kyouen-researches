@@ -113,3 +113,35 @@ No verdict on the 11x11 empty board is claimed or implied.  The
 4-block leftover (10,419 states) remains UNSOLVED; this kit gives
 its complete affine-ray skeleton as the substrate for the next
 family-ization pass, not a coverage claim.
+
+## Step 2 (1215z): family-template census + the death law
+(b4_families.py, 12 checks, run twice byte-identical; input: the
+step-1 b4-log.json, sha256-pinned below)
+
+  D1  The 229 rays (226 clean + 3 quasi) collapse, by the pair
+      sequence of their run-collapsed grammars, into 45 distinct
+      FAMILY TEMPLATES (counts kept as parameters): 23 templates
+      of 1 ray, and large ones -- ([0,0],[0,1],[1,1],[2,2]) with
+      67 rays (inc slopes 8..34, even), ([0,0],[0,1],[1,1],
+      [1,2],[1,1],[2,2]) with 30, ([0,0],[0,1],[1,1],[1,2]) with
+      18, then 15, 12, 9, 7, 6...  The family-ization workload is
+      therefore ~45 universal-template proofs, not 226 per-ray
+      ones; the top 8 templates carry 164 of the 229 rays.
+  D2  THE DEATH LAW HOLDS EXACTLY ON THE 4-BLOCK SIDE: of the
+      229 rays, 83 are immortal (inc slope <= 20) and 146 are
+      windowed (slope > 20); every one of the 146 windowed rays
+      died at EXACTLY the K2330 R5 predicted point
+      death_m = floor(-b/(a-20)) + 1 (146/146, 0 violations).
+      Independent cross-validation of the B5 law from the
+      4-block leftover side.
+  D3  The dichotomy is total: alive at m=110 <=> immortal.  All
+      83 rays alive at 110 have slope <= 20; 0 windowed rays
+      survive to 110.  This explains C8 (the probe survivors are
+      exactly the immortal rays) and matches the B5 census
+      stabilization (K2330 R4, last death m=111).
+  D4  The 26 singleton grammars form 16 templates; the 29
+      sporadics reuse a ray template in 21 cases (quasi anomalous
+      prefixes and in-window degenerates), non-template in 8.
+
+Output: output/b4fam-log.json (31,395 bytes; template table with
+member rays, slopes, count sets).
