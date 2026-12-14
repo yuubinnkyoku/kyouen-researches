@@ -103,8 +103,10 @@ residual is a web member, a T_t member, or Y.
       in the published K2310 four-block residual dump (1,500 of
       the 12,978 dump states covered); every visible 3-block
       ladder point is in the recomputed 3-block residual census
-      (1,582 of 2,529 R3; one-way membership, the remaining 947
-      R3 states are not visible ladder points).
+      (1,582 ladder-point memberships = 1,473 unique states, the
+      BJ_0 = BJp_0 line counted under both names; one-way
+      membership, the remaining 1,056 unique R3 states are not
+      visible ladder points).
   H1  the complete <=2-step shell census above (16 lines fully
       classified).
   H2  depth census of the published 12,978-state dump (depth
@@ -158,9 +160,9 @@ convention).
   finite complete enumeration, not a sample.
 - P4/P5/P6/P7, H2 depth census, H3 remarks: COMPUTED (finite, on
   the stated grids; P7 is one-way membership -- every visible
-  ladder point lies in the residual dump/census; the 947 uncovered
-  R3 states are 3-block residuals that are not visible ladder
-  points, not classified here).
+  ladder point lies in the residual dump/census; the 1,056
+  uncovered unique R3 states are 3-block residuals that are not
+  visible ladder points, not classified here).
 - 11x11 empty board: UNKNOWN, untouched.  Verdicts: not consumed.
 - check.py/build.py: not run (no repo checkout; fast-lane
   convention, disclosed).
