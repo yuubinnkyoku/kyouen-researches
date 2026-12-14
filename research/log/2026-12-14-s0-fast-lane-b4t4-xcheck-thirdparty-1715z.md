@@ -140,3 +140,12 @@ orbit verified on u <= 20001; classical orbit completeness
 disclosed, not re-proved). No new universal game-theoretic claim.
 K2339 (b4t9-universal-1445z) remains the only B4T family without
 a full third-party xcheck (next fast-lane candidate).
+
+
+## Outcome 3 (1730z): CLAIM - K2339 (b4t9-universal-1445z) third-party xcheck in progress
+
+Claiming the full third-party xcheck of K2339 (the only B4T family
+without one; flagged in Outcome 2 / Addendum 53). Same X0-X9 layer
+structure and independent zero-import protocol core as the
+1455z/1645z/1715z xchecks. Kit will be published as
+parabola-ddim-moment-curve-s0-b4t9-xcheck-thirdparty-{HHMM}z-20261214.
