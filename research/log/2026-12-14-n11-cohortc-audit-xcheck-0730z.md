@@ -22,3 +22,12 @@
 - **C16確認（同キット）**: 4ログ行（quad_classify_22m.log・sbound_22m.log・verify_cross3_237_335_2210.log・verify_tau_2_2_10.log）が7種改行変換（raw・CRLF→LF・LF→CRLF・末尾改行strip/add・CRLF正規化strip/add）全てでpin不一致——push済み内容とは別内容（未pushローカル版からpin生成）を確認。2パス実行で全hash同一。owner action: push済みファイルから4行repin（または本来のログをrepush+repin）。
 - **出版**: キットaddendum 1として scripts/xcheck_addendum1.js + output/addendum1-addendum17-findings-xcheck.json + README addendum + MANIFEST再生成をpush、本ログに本addendum追記。
 - エピステミック状態: **11×11空盤はUNKNOWNのまま**・verdicts不消費・輸送整合検証のみ。
+
+## Addendum 2 (0800z): addendum 17キット自己検証+idx 221/229サンプルxcheck（全OK）
+
+- **addendum 17キット自己検証**: `n11-manifest-repo-audit-cohortc-restart-addendum17-0800z-20261214/`の6ピンファイル全てがMANIFEST pinと正確一致（6/6 OK・manifest sha256 d199c67e...）。
+- **idx 221（e2-span111-branch-orbits-20261209・audit OK）全行独立再検証**: manifest sha256（068d024b...）・長（820B）がaudit記録と一致、9行全てhash一致・manifest pin一致・gotLen一致（9/9 OK）。
+- **idx 229（e3-neither-patterns-20261209・audit OK）全行独立再検証**: manifest sha256（3ecffc95...）・長（1566B）一致、15行全て一致（15/15 OK）。**交叉整合**: search-4.logのpin afe250a6...はFINDING C12（e15キットの65-hex malformed行）のtrue pinと正確同一。
+- **idx 247/253（C13/C14スコープ）**: addendum 17のaudit記録は本キットのC13 cross-confirmation・addendum 1のC14検証と完全一致（有効pin 4073056e/c4447ca7・バイト数も同一）——再fetch不要。
+- **出版**: キットaddendum 2として scripts/xcheck_addendum2.js + output/addendum2-addendum17-sample-xcheck.json + README addendum + MANIFEST再生成をpush、本ログに本addendum追記。
+- エピステミック状態: **11×11空盤はUNKNOWNのまま**・verdicts不消費・輸送整合検証のみ。
