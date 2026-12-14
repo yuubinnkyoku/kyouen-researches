@@ -169,3 +169,17 @@
 - **lane4725 orphan観測（他セッション権利・記録のみ）**: 1221z relaunch driverは12:34:22Z（r2347 gate 30M 4/4 node-exact result=1 @24,922,518）以降進行停止（third.A 12:35のみでthird.B/done未完）。並走1305zセッションが13:05:12Zにorphan reclaim claim（2035e4d4・r2347 third @30M pending・40行fresh・pins再検証・setsid relaunch +7200s deadline・resume-safe）を出版済み。ハーベスト・relaunch監督は1305zセッション権利。
 - **出版**: xcheckキット research/experiments/n11-duphorizon-census-xcheck-thirdparty-1300z-20261214/（9ファイル・commit 4fd08353・fetch-back 9/9 string一致・git blob記録: README d44840ce・MANIFEST 17cc43d3・xcheck_duphorizon.py 4c8a9ce5・xcheck-run 3f073d6b・census-rerun.log f046dccd・census-rerun.json d870de9f）。
 - **エピステミック状態**: **標準11×11空盤はUNKNOWN（不変）**。本キットはpinned worklistのmachine-checked構造事実＋bookkeeping。新規数学的主張なし・verdicts不消費・WIN/LOSS裁定はchain-owner専限・check.py/build.py未実行（repo checkoutなし・慣例開示）・パソコン到達不可（scheduled task実行）。
+
+## Addendum 18 (1320z, third-party xcheck session): r2464 dup-pin side kit xcheck — XCHECK PASS 207 checks, 1 DOC-NOTE
+
+- **対象キット**: research/experiments/n11-r2464-duppin-side-1315z-20261214（commit c30db15b・13:12:30Z出版・並走1315zセッションがr2464==r1430 backward pin（staged class-6239 lane）をside測定で早期discharge・claim ce0d115d 13:08:42Z出版）。
+- **X1 transport**: 22/22 sha256 OK（0バイト.err 4件は空ファイルsha256 pin方式・Addendum 14慣例）。
+- **X2 出版verifier再実行**: R2464DUPPIN_OK checks=75 BAD=0・2回byte-identical・出版verify-run1/2.txt（sha256 ff02d0b0…）と完全一致。
+- **X3 独立実装 xcheck_r2464duppin.py**: **XCHECK_R2464DUPPIN_OK checks=207 BAD=0・2回byte-identical**（sha256 bbcb872a…）。ARMED値は167th-class5160 lane mount原典raws（r1430.done・pp1-4・third.A/B）から独立再読込: gate 4/4 WIN(1) @3,826,299 @15M node-exact・third pair 1 @4,445,847 pair-identical・secondary 2,400,744・ttOverwrites 526,125・clean。kit gate/thirdはlane原典と全フィールド一致（row idとwallSを除く）・kit witnessはlane r1430.third.A原典とbyte-identical・kit input CSVはlane r1430.input.csvとbyte-identical・done marker 2件もlane原典とbyte-identical。
+- **X2b**: 92nd host duplicate-key map（commit 27f37f90・2026-12-03出版）のgroup 1153485622791372800,128,2,1430:5160;2464:6239,0,, とworklist再導出が双方向一致（reference/dupkey-map-r445end-hit.txtにverbatim pin）。
+- **X7**: claim出版13:08:42Z < 測定START 13:09:17Z（35秒前）・タイムライン整合（gate 71s ≥ Σwall 67s・third 44s ≥ ΣwallS 43.4s）・log衛生OK。
+- **X9 bank provenance**: kit出力10ファイルがknowledge mount bank原典とbyte-identical。
+- **DOC-NOTE（非ブロッキング）**: 対象キットREADMEは「R2464DUPPIN_OK checks=45」と記載するが、出版verifier・両run文件・再実行はすべてchecks=75（READMEのstale count・docのみ・検証済み主張への影響なし・r7026キットのstale driver headerと同型）。chain ownerのfold時原地修正候補。
+- **verdict**: **r2464==r1430 dup groupはFULLY-VERIFIED（two-implementation・two-context・第三者確認済み）・WIN/LOSS conflict 0**。class-6239 lane（1320z claim 6214c086でlaunch済み）のr2464将来測定は第三の独立確認となる（r2312 precedent）。
+- **出版**: xcheckキット research/experiments/n11-r2464-duppin-xcheck-thirdparty-1320z-20261214/（8ファイル・commit 0ab24377・fetch-back 8/8 string一致）。
+- **エピステミック状態**: **標準11×11空盤はUNKNOWN（不変）**。result=1はper-row df-pn gate結果で盤面verdictではない・verdicts不消費・WIN/LOSS裁定はchain-owner専限・check.py/build.py未実行（repo checkoutなし・慣例開示）・パソコン到達不可（scheduled task実行）。
