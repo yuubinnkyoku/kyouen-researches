@@ -32,3 +32,11 @@
 - **副産物（構造知見）**: J/N証明のimport閉包は anchor_ladders.load_dump() を含まない（実行前にgrepで確認）。0430z family-visibilityデータ（502,227B）は今回の再実行には不要（1045z xcheckがfull l3_spor.py census実行のために必要としたのと対照的）。census非依存の証明キットはデータファイルなしで第三者再現可能。
 - **出版**: `research/experiments/s0-l3-sporadic-jn-1100z-thirdparty-xcheck-1110z-20261214/`（README + scripts/xcheck_jn.py + output 3ファイル + MANIFEST-sha256）。push後fetch-back pin検証実施。
 - **エピステミック状態**: 11×11空盤はUNKNOWNのまま。本xcheckは出版済み証明の独立再現であり新規数学的主張を作らない。verdicts不消費・WIN/LOSS裁定はchain-owner専限。
+
+## Addendum 3 (~11:25Z): K2325（1130z TB2証明キット）の第三者xcheck — XCHECK PASS・キット出版
+
+- **対象**: `parabola-ddim-moment-curve-s0-l3-tb2-universal-1130z-20261214/`（K2325: TB2族の全称記号証明・computed→proved昇格。inc閉形式 m^2/2+15m+4、リプレイgrid B=0..60）。
+- **方法・結果**: Addendum 2と同一手順（第三者サンドボックス Python 3.12.14・二重fetch+pin照合・fast lane同一レイアウトで再実行）。**XCHECK PASS**: X1 対象5/5・dep-0930z 9/9・dep-1000z(l3_master.py) 1/1 全pin一致。X2: l3_tb2.py exit 0、再生成 tb2-log.json（54bafed0...）は出版blobとbyte-identical。X3: stdoutは出版tb2-run1.txtと最終"wrote"行含めbyte-identical、run1==run2確認。X4: headline 3/3（TB2_OK checks=16・replay grid=61 bad=0・inc grid=61 bad=0）。driver xcheck_tb2.py 2回実行byte-identical（221e401a...）。TB2証明もload_dump()非依存（データファイル不要）。
+- **出版時の並走競合**: 初回push（~11:24Z）は4137 laneの完了キット出版（022af50c/bdbb69bc、11:08Z）と競合しnon-fast-forwardで失敗。セッションログを再取得して再push（競合はlog行の追加のみで内容衝突なし）。4137 laneはLANE4137_DONE 10:39:07Zで完走・完了キット出版済み（収穫はlane所有インスタンスが実施、本レーンの再開①は解消）。
+- **出版**: `research/experiments/s0-l3-tb2-1130z-thirdparty-xcheck-1120z-20261214/`（README + scripts/xcheck_tb2.py + output 3ファイル + MANIFEST-sha256）。fetch-back pin検証実施。
+- **エピステミック状態**: 11×11空盤はUNKNOWNのまま。verdicts不消費。
