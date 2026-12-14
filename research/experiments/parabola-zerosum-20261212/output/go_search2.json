@@ -544,10 +544,10 @@
    "erratum": "Go k<=9 exhaustions invalid (uint64 mask bug, m=67); only the greedy size-10 witness (upper bound s(33)<=10) is sound. Exact s(33) pending fixed-mask solver.",
    "forbidden": 7810,
    "n": 33,
-   "note": "k<=8 exhausted-none (sound 128-bit solver; k=8: 1,815,149,600 nodes); k=9 pending; greedy size-10 witness gives s(33)<=10 (minimal33.json, verified)",
+   "note": "k<=8 exhausted-none (sound solver); k=9 witness found by same solver. Earlier greedy size-10 witness was not minimal.",
    "points": 67,
-   "s": null,
-   "s_exact": false,
+   "s": 9,
+   "s_exact": true,
    "searches": {
     "10": {
      "exhausted": false,
@@ -603,17 +603,28 @@
      "nodes": 1815149600
     },
     "9": {
-     "exhausted": false,
-     "found": false,
-     "nodes": null,
-     "note": "invalidated by uint64 mask bug (m=67); redo with fixed solver"
+     "exhausted": true,
+     "found": true,
+     "nodes": 5319311885,
+     "source": "solver2 (128-bit masks), verified both predicates and saturation",
+     "witness_t": [
+      -28,
+      -24,
+      -3,
+      -2,
+      0,
+      3,
+      9,
+      13,
+      20
+     ]
     }
    }
   },
   "n34": {
    "forbidden": 8547,
    "n": 34,
-   "note": "k<=7 exhausted-none (sound 128-bit solver); k=8,9 pending; greedy size-10 witness gives s(34)<=10 (minimal34.json, verified)",
+   "note": "k<=8 exhausted-none (sound 128-bit solver); k=9 hit 8e9 node limit; greedy size-10 witness gives s(34)<=10 (minimal34.json, verified). s(34) in {9,10}.",
    "points": 69,
    "s": null,
    "s_exact": false,
@@ -642,6 +653,17 @@
      "exhausted": true,
      "found": false,
      "nodes": 421161810
+    },
+    "8": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 2356843229
+    },
+    "9": {
+     "exhausted": false,
+     "found": false,
+     "nodes": 8000000001,
+     "note": "node limit 8e9 hit (sound solver); rerun with larger limit pending"
     }
    },
    "witness_t_upper_bound": [
@@ -660,7 +682,7 @@
   "n35": {
    "forbidden": 9329,
    "n": 35,
-   "note": "k<=7 exhausted-none (sound 128-bit solver); k=8,9 pending; greedy size-10 witness gives s(35)<=10 (minimal35.json, verified)",
+   "note": "k<=8 exhausted-none (sound 128-bit solver); k=9 hit 8e9 node limit; greedy size-10 witness gives s(35)<=10 (minimal35.json, verified). s(35) in {9,10}.",
    "points": 71,
    "s": null,
    "s_exact": false,
@@ -689,6 +711,17 @@
      "exhausted": true,
      "found": false,
      "nodes": 521251814
+    },
+    "8": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 3035487156
+    },
+    "9": {
+     "exhausted": false,
+     "found": false,
+     "nodes": 8000000001,
+     "note": "node limit 8e9 hit (sound solver); rerun with larger limit pending"
     }
    },
    "witness_t_upper_bound": [
@@ -707,11 +740,29 @@
   "n36": {
    "forbidden": 10158,
    "n": 36,
-   "note": "k<=7 exhausted-none (sound 128-bit solver); k=8..10 pending; greedy min size 11 gives s(36)<=11 (minimal36.json, verified)",
+   "note": "k<=8 exhausted-none (sound 128-bit solver); k=9 hit 8e9 node limit; k=10 witness found by same solver. s(36) in {9,10}.",
    "points": 73,
    "s": null,
    "s_exact": false,
    "searches": {
+    "10": {
+     "exhausted": true,
+     "found": true,
+     "nodes": 2177252597,
+     "source": "solver2 (128-bit masks), verified both predicates and saturation",
+     "witness_t": [
+      -36,
+      -35,
+      -15,
+      -1,
+      1,
+      2,
+      6,
+      13,
+      19,
+      25
+     ]
+    },
     "3": {
      "exhausted": true,
      "found": false,
@@ -736,6 +787,17 @@
      "exhausted": true,
      "found": false,
      "nodes": 641172961
+    },
+    "8": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 3880095725
+    },
+    "9": {
+     "exhausted": false,
+     "found": false,
+     "nodes": 8000000001,
+     "note": "node limit 8e9 hit (sound solver); rerun with larger limit pending"
     }
    },
    "witness_t_upper_bound": [

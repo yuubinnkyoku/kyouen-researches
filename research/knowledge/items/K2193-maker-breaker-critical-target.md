@@ -1,6 +1,6 @@
 ---
 id: K2193
-title: "Maker–Breaker ゲームの臨界目標値 — Maker に1手・Breaker に b 手の主張ゲーム（Maker の石は共円4点を含んではならない）で、3×3 は k* = 5,3,3（b=1,2,3)、4×4 は k* = 6,5,4、5×5 は b=1 で k* = 7（k=8・9 は Breaker勝ち）、b=2 で k* = 6、b=3 で k*∈[5,6]。3×3・b=1 では Maker が容量いっぱい（K₃=5）まで到達し、勝ち初手は中心のみ"
+title: "Maker–Breaker ゲームの臨界目標値 — Maker に1手・Breaker に b 手の主張ゲーム（Maker の石は共円4点を含んではならない）で、3×3 は k* = 5,3,3（b=1,2,3)、4×4 は k* = 6,5,4、5×5 は k* = 7,6,5（b=1,2,3 で完全確定）。3×3・b=1 では Maker が容量いっぱい（K₃=5）まで到達し、勝ち初手は中心のみ"
 kind: computation
 status: computed
 topics: [geometry, maximal-safe, strategy-length, verification, search-methods]
@@ -49,6 +49,9 @@ artifacts:
 - path: research/experiments/maker-breaker-20261212/output/n5_b23_results.json
   role: data
   note: "n=5 試行4（b=2,3列）の結果（k*(5,2)=6確定、k*(5,3)∈[5,6]）。sha256 は experiment README に記載"
+- path: research/experiments/maker-breaker-20261212/output/mb640_record.json
+  role: data
+  note: "640M転置表での W(5,6,3) 決着記録（flex／center 両順序とも Breaker勝ち、完走）。k*(5,3)=5確定の根拠"
 - path: research/experiments/maker-breaker-20261212-thirdparty-xcheck-1500z-20261212/README.md
   role: verifier
   note: "1500z 第三者検証キット（別セッション・Go ツールチェーンなし）。出版5ファイルの git blob SHA がすべて byte-exact、出版 brute.py の再実行で n<=4 の36セル中33セルが勝敗・状態数・辺数まで一致、残り3セルは fill bound（k+b(k-1)>n^2）の証明で breaker、独立第三実装（Bareiss+frozenset・brute.py と無共有）で21セル一致、quads のソート済みリストは SHA-256 まで一致、K_3=5/K_4=7 の安全集合 census 再現、(5,4,1) は D4 6軌道の初手固定 subgame が全て maker で first_moves_winning=全25点も確認、README vs results.json 57項目一致（XCHECK1500Z OK=10 BAD=0）"
@@ -78,7 +81,7 @@ evidence: "結果（k*）: n=3 は b=1→5、b=2→3、b=3→3。n=4 は b=1→6
 |---|---:|---:|---:|
 | n=3 | **5** | 3 | 3 |
 | n=4 | **6** | 5 | 4 |
-| n=5 | 7 | 6 | 5..6 |
+| n=5 | 7 | 6 | 5 |
 
 - **n=3, b=1 では k*(3,1) = 5 = K₃**：Maker は1手ずつの交換でも最大安全サイズちょうどまで到達できる。ただし k=5 の勝ち手は中心からの初手のみである。
 - **n=4, b=1 では k*(4,1) = 6 < K₄=7**：容量いっぱいには到達できない。
@@ -107,8 +110,9 @@ evidence: "結果（k*）: n=3 は b=1→5、b=2→3、b=3→3。n=4 は b=1→6
 
 - n=5, b=1 の列は完全に決着した（k*(5,1)=7）。b=2 の列も決着した
   （k*(5,2)=6。k=7 は D4正規化DFS＋160M転置表で Breaker勝ち）。
-  残るのは n=5,b=3 の k=6 のみ（k*(5,3) ∈ [5,6]、80M〜640M転置表の8予算すべて limit。
-  残る手段は対称性を超えた圧縮であり本項では未達）と n≥6 の全面である。
+  n=5,b=3 の k=6 も 640M転置表の flex／center 両順序で Breaker勝ちと証明され
+  （各々2.55B／2.97Bノード、転置表上限未満で完走）、k*(5,3)=5 が確定した。
+  残るのは n≥6 の全面である。
 - Maker の安全制約を「完成させた側が負ける」形に変える亜種
   （Breaker の石も禁止判定に参加する版）は未調査であり、
   ブロッカーの二重の役割が臨界値をどう変えるかが次の比較点になる。
