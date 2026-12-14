@@ -1080,7 +1080,7 @@
   "n43": {
    "forbidden": 17367,
    "n": 43,
-   "note": "k<=5 exhausted-none (sound 128-bit solver); k=6..10 pending; greedy min size 11 gives s(43)<=11 (minimal43.json, verified); no size-10 in 797,015 greedy trials",
+   "note": "k<=6 exhausted-none (sound 128-bit solver); k=7..10 pending; greedy min size 11 gives s(43)<=11 (minimal43.json, verified); no size-10 in 797,015 greedy trials",
    "points": 87,
    "s": null,
    "s_exact": false,
@@ -1099,6 +1099,11 @@
      "exhausted": true,
      "found": false,
      "nodes": 19302375
+    },
+    "6": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 238597655
     }
    },
    "witness_t_upper_bound": [
@@ -1157,7 +1162,7 @@
   "n45": {
    "forbidden": 19920,
    "n": 45,
-   "note": "k<=4 exhausted-none (sound 128-bit solver); k=5..11 pending; greedy min size 12 gives s(45)<=12 (minimal45.json, verified); no size-11 in 671,168 greedy trials",
+   "note": "k<=5 exhausted-none (sound 128-bit solver); k=6..11 pending; greedy min size 12 gives s(45)<=12 (minimal45.json, verified); no size-11 in 671,168 greedy trials",
    "points": 91,
    "s": null,
    "s_exact": false,
@@ -1171,6 +1176,11 @@
      "exhausted": true,
      "found": false,
      "nodes": 1524892
+    },
+    "5": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 24233526
     }
    },
    "witness_t_upper_bound": [
@@ -1191,11 +1201,22 @@
   "n46": {
    "forbidden": 21285,
    "n": 46,
-   "note": "greedy min size 12 gives s(46)<=12 (minimal46.json, verified); no size-11 in 616,078 greedy trials; exhaustion chain running (para46_sound.out)",
+   "note": "k<=4 exhausted-none (sound 128-bit solver); k=5..11 pending; greedy min size 12 gives s(46)<=12 (minimal46.json, verified); no size-11 in 616,078 greedy trials",
    "points": 93,
    "s": null,
    "s_exact": false,
-   "searches": {},
+   "searches": {
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 83134
+    },
+    "4": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 1663711
+    }
+   },
    "witness_t_upper_bound": [
     -46,
     -36,
