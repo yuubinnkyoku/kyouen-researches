@@ -1,0 +1,35 @@
+2026-12-14 18:13:20 PINHZ7R_START pid=6066 bin=36542394eb3f7ab0 third=08ea958ff59c3234 deadline=0
+18:13:20 START r36064 key=1152921521853825024:66560 legal=103
+18:13:27 START r36064 key=1152921521853825024:66560 legal=103
+18:14:20 INCIDENT (session-appended): double-driver race - first nohup launch (pid 6066) survived the bash boundary after all and started 18:13:20 while a setsid relaunch (pid 6132) started 18:13:27; both wrote r36064 pp1-4 concurrently; both killed -9 at ~18:14:1xZ; mixed partials quarantined to quarantine-doublestart/; single clean driver relaunch follows
+18:14:30 START r36064 key=1152921521853825024:66560 legal=103
+18:14:52 r36064 15M 4/4 node-exact result=2 nodes=2636256
+18:14:52 r36064 GATE_PARTNER_MATCH [103,0,15000000,2,2636256]
+18:15:12 r36064 third pair node-identical cap=15000000 result=2 nodes=3000839
+18:15:12 r36064 THIRD_PARTNER_MATCH (fields3-8,10- node-exact vs partner)
+18:15:12 START r10559 key=1154047404513755136:67108865 legal=96
+18:15:34 r10559 15M 4/4 node-exact result=2 nodes=2642909
+18:15:34 r10559 GATE_PARTNER_MATCH [96,0,15000000,2,2642909]
+18:15:54 r10559 third pair node-identical cap=15000000 result=2 nodes=3017063
+18:15:54 r10559 THIRD_PARTNER_MATCH (fields3-8,10- node-exact vs partner)
+18:15:54 START r30048 key=1152921504673972224:66560 legal=90
+18:16:15 r30048 15M 4/4 node-exact result=2 nodes=2654298
+18:16:15 r30048 GATE_PARTNER_MATCH [90,0,15000000,2,2654298]
+18:16:36 r30048 third pair node-identical cap=15000000 result=2 nodes=2989764
+18:16:36 r30048 THIRD_PARTNER_MATCH (fields3-8,10- node-exact vs partner)
+18:16:36 START r54025 key=1152956689046044672:66560 legal=102
+18:16:58 r54025 15M 4/4 node-exact result=2 nodes=2667932
+18:16:58 r54025 GATE_PARTNER_MATCH [102,0,15000000,2,2667932]
+18:17:18 r54025 third pair node-identical cap=15000000 result=2 nodes=3031034
+18:17:18 r54025 THIRD_PARTNER_MATCH (fields3-8,10- node-exact vs partner)
+18:17:18 START r27537 key=1153064475478196224:128 legal=86
+18:17:40 r27537 15M 4/4 node-exact result=2 nodes=2688370
+18:17:40 r27537 GATE_PARTNER_MATCH [86,0,15000000,2,2688370]
+18:18:00 r27537 third pair node-identical cap=15000000 result=2 nodes=3040151
+18:18:00 r27537 THIRD_PARTNER_MATCH (fields3-8,10- node-exact vs partner)
+18:18:00 START r39956 key=1153064475478196224:128 legal=86
+18:18:34 r39956 15M 4/4 node-exact result=2 nodes=2688370
+18:18:34 r39956 GATE_PARTNER_MATCH [86,0,15000000,2,2688370]
+18:18:55 r39956 third pair node-identical cap=15000000 result=2 nodes=3040151
+18:18:55 r39956 THIRD_PARTNER_MATCH (fields3-8,10- node-exact vs partner)
+18:18:55 PINHZ7R_DONE (6 rows)
