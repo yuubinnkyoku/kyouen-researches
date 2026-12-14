@@ -370,3 +370,43 @@ kit-transport integrity only; check.py/build.py not run
 
 Resume: idx 185 fresh from state-cohortc-v2-0445z.txt; heavy 33
 after light scopes complete.
+
+## Addendum 7 (third lane session, continued): idx 185-189 closed
+(five scopes; e10/e11/e12 kit family)
+
+Kit:
+`n11-manifest-repo-audit-cohortc-restart-addendum12-0505z-20261214/`
+(commit de3a59c2, fetch-back verified: 8/8 files sha-match their
+MANIFEST pins).
+
+- **idx 185 (e10-census-closedform) closed**: runner 6/6 OK.
+- **idx 186 (e10 second-host reexec) closed**: runner 6/6 OK
+  (includes verify/input-pins-verified.txt).
+- **idx 187 (e11-corelock-realization) closed, manual variant-A +
+  inputs**: manifest is path-first (VARIANT-A) with a title header
+  (runner: 13/13 UNPARSED). Variant-A re-audit: 3 kit rows OK.
+  The 8 "inputs (pinned in script S0)" rows are external-referent
+  pins: e10.log transfers from idx 185 (identical pin), and the 7
+  e3 inputs (branches_110.txt, e3_analysis.log, e3_search-1..5.log)
+  were located via the second-host kit's published
+  verify/input-pins-verified.txt in the e3-neither-patterns kit
+  and fetched directly: 7/7 OK. Result: **11 OK + 2
+  BENIGN-UNPARSED**. No defects.
+- **idx 188 (e11 second-host reexec) closed**: runner 6/6 OK.
+- **idx 189 (e12-lmm-realization) closed, manual variant-A +
+  transfer**: same manifest family as idx 187; 5 kit rows fetched
+  directly (5/5 OK), scripts/e11_corelock.js and the 8 input rows
+  transfer from idx 187/185 (identical pins). Result: **14 OK + 3
+  BENIGN-UNPARSED**. No defects.
+- New manifest sub-form recorded: VARIANT-A with an external
+  "inputs (pinned in script S0)" section (reproducibility pins
+  referring to files in other kits), verified against their
+  referents.
+
+done 157/309, heavy 33, no partial. Epistemic state: **11x11 empty
+board UNKNOWN (unchanged)**; no verdict consumed; audit is
+kit-transport integrity only; check.py/build.py not run
+(scheduled-task convention).
+
+Resume: idx 190 fresh (e12-lmm second-host reexec) from
+state-cohortc-v2-0505z.txt.
