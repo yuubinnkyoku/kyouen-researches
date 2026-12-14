@@ -1,0 +1,15 @@
+X1 transport integrity (MANIFEST-sha256 pins vs fetched blobs)
+  master: ok=5 mismatch=0 missing=0
+  spor: ok=5 mismatch=0 missing=0
+  dep-0930z (9 imported scripts): ok=9 mismatch=0 missing=0
+  fv-0430z (family_visibility.py + data log): ok=2 mismatch=0 missing=0
+X2 master: independent re-run of scripts/l3_master.py
+  exit=0 machine_log=IDENTICAL (sha256 f24cce90ac0a...)
+  stdout_vs_published=IDENTICAL (final 'wrote <path>' line excluded) published_run1==run2=OK
+  headlines: 5/5 present
+X2 spor: independent re-run of scripts/l3_spor.py
+  exit=0 machine_log=IDENTICAL (sha256 77ae8f76f9cc...)
+  stdout_vs_published=IDENTICAL (final 'wrote <path>' line excluded) published_run1==run2=OK
+  headlines: 21/21 present
+XCHECK PASS
+wrote /home/user/kwork/research/experiments/s0-l3-master-sporadic-1000z-1020z-thirdparty-xcheck-1045z-20261214/output/xcheck-log.json
