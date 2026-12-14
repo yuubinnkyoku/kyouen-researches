@@ -1,0 +1,248 @@
+{
+ "t1": {
+  "G1": {
+   "grid": 298,
+   "ok": 298,
+   "bad": 0
+  },
+  "G2": {
+   "grid": 300,
+   "ok": 300,
+   "bad": 0
+  },
+  "H": {
+   "grid": 12675,
+   "ok": 12675,
+   "bad": 0
+  },
+  "J": {
+   "grid": 18800,
+   "ok": 18800,
+   "bad": 0
+  },
+  "JP": {
+   "grid": 100,
+   "ok": 100,
+   "bad": 0
+  },
+  "KT": {
+   "grid": 100,
+   "ok": 100,
+   "bad": 0
+  },
+  "L": {
+   "grid": 74,
+   "ok": 74,
+   "bad": 0
+  },
+  "M": {
+   "grid": 7200,
+   "ok": 7200,
+   "bad": 0
+  },
+  "N": {
+   "grid": 149,
+   "ok": 149,
+   "bad": 0
+  }
+ },
+ "t2": {
+  "G1": {
+   "members": 108,
+   "visible": 2,
+   "failures": 0
+  },
+  "G2": {
+   "members": 110,
+   "visible": 2,
+   "failures": 0
+  },
+  "H": {
+   "members": 9075,
+   "visible": 332,
+   "failures": 0
+  },
+  "J": {
+   "members": 18800,
+   "visible": 219,
+   "failures": 0
+  },
+  "JP": {
+   "members": 54,
+   "visible": 1,
+   "failures": 0
+  },
+  "KT": {
+   "members": 55,
+   "visible": 1,
+   "failures": 0
+  },
+  "L": {
+   "members": 54,
+   "visible": 11,
+   "failures": 0
+  },
+  "M": {
+   "members": 24200,
+   "visible": 7,
+   "failures": 0
+  },
+  "N": {
+   "members": 54,
+   "visible": 1,
+   "failures": 0
+  }
+ },
+ "t3": {
+  "G1": {
+   "hist": {
+    "residue67": 2
+   },
+   "residue67": 2
+  },
+  "G2": {
+   "hist": {
+    "residue67": 2
+   },
+   "residue67": 2
+  },
+  "H": {
+   "hist": {
+    "residue67": 4,
+    "ladder": 328
+   },
+   "residue67": 4
+  },
+  "J": {
+   "hist": {
+    "ladder": 218,
+    "residue67": 1
+   },
+   "residue67": 1
+  },
+  "JP": {
+   "hist": {
+    "residue67": 1
+   },
+   "residue67": 1
+  },
+  "KT": {
+   "hist": {
+    "residue67": 1
+   },
+   "residue67": 1
+  },
+  "L": {
+   "hist": {
+    "residue67": 1,
+    "covered106": 10
+   },
+   "residue67": 1
+  },
+  "M": {
+   "hist": {
+    "residue67": 2,
+    "covered106": 5
+   },
+   "residue67": 2
+  },
+  "N": {
+   "hist": {
+    "residue67": 1
+   },
+   "residue67": 1
+  }
+ },
+ "t4": {
+  "sporadic": 16,
+  "uncovered": 0
+ },
+ "t5": {
+  "r17": 17,
+  "tb2small": 2,
+  "dxds": 34,
+  "genuine": 14,
+  "cover17": {
+   "DZ1": 4,
+   "TB1*": 4,
+   "TB2": 2,
+   "MASTER": 7
+  }
+ },
+ "t6": {
+  "G1": {
+   "n3": 31,
+   "visible": 0,
+   "in_census": 0,
+   "hist": {},
+   "residue67_hits": []
+  },
+  "G2": {
+   "n3": 40,
+   "visible": 0,
+   "in_census": 0,
+   "hist": {},
+   "residue67_hits": []
+  },
+  "L": {
+   "n3": 1,
+   "visible": 1,
+   "in_census": 1,
+   "hist": {
+    "residue67": 1
+   },
+   "residue67_hits": [
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "N": {
+   "n3": 47,
+   "visible": 1,
+   "in_census": 1,
+   "hist": {
+    "covered106": 1
+   },
+   "residue67_hits": []
+  },
+  "JP": {
+   "n3": 61,
+   "visible": 49,
+   "in_census": 49,
+   "hist": {
+    "ladder": 49
+   },
+   "residue67_hits": []
+  },
+  "KT": {
+   "n3": 0,
+   "visible": 0,
+   "in_census": 0,
+   "hist": {},
+   "residue67_hits": []
+  },
+  "H-offdomain": {
+   "n3": 0,
+   "visible": 0,
+   "in_census": null,
+   "hist": {},
+   "residue67_hits": []
+  },
+  "J-offdomain": {
+   "n3": 26,
+   "visible": 0,
+   "in_census": null,
+   "hist": {},
+   "residue67_hits": []
+  },
+  "M-offdomain": {
+   "n3": 319,
+   "visible": 0,
+   "in_census": null,
+   "hist": {},
+   "residue67_hits": []
+  }
+ }
+}
