@@ -159,7 +159,7 @@ def fit_quadratic(pts):
         return None
     A = Fraction(y1 * (x2 - x3) + y2 * (x3 - x1) + y3 * (x1 - x2), d)
     B = Fraction(y1 * (x3 * x3 - x2 * x2) + y2 * (x1 * x1 - x3 * x3)
-                 + y3 * (x2 * x2 - x1 * x1), -d)
+                 + y3 * (x2 * x2 - x1 * x1), d)
     C = Fraction(y1 * x2 * x3 * (x2 - x3) + y2 * x1 * x3 * (x3 - x1)
                  + y3 * x1 * x2 * (x1 - x2), d)
     for (mm, vv) in pts:
