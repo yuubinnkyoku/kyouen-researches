@@ -344,3 +344,73 @@ during development.  Composition argument is the
 human-readable README step (each stage machine-checked).
 11x11 empty board: UNKNOWN; verdicts not consumed; check.py
 /build.py not run (no repo checkout, fast-lane convention).
+
+## Result 5 (2026-12-14 ~1730Z): the 26-singleton census fully accounted + the K2338 off-lattice CORNER LAW (computed) -- K2345
+
+Scope: continue from Result 4 (K2344 published at af4d3b52).
+Next-highest-value task per the handoff: the 26-singleton
+census + the K2338 off-lattice corner law, as a computed kit.
+Kit published:
+`research/experiments/parabola-ddim-moment-curve-s0-l3-singcensus-1715z-20261214/`
+(verifier `scripts/singleton_census.py`, **SINGCENSUS_OK
+checks=4,946**, two runs byte-identical on stdout/stderr/JSON,
+< 1 s; deps re-pinned: 0930z q20_extract.py de8329e2,
+1145z b4-log.json c32c178b).  K item: K2345 (status:
+computed).  K2331 step 17 appended.
+
+Findings, all machine-checked:
+
+1. **The 26 singleton groups are fully accounted (26 = 9 +
+   4 + 13).**  9 are proved-theorem members (K2334 x2,
+   K2336 x2, K2337 x3, K2344-OL x2): family-grammar replay
+   at the singleton's m is byte-equal, in state AND inc, to
+   the published closed forms and to the b4-log records,
+   and in all 9 cases the published canon IS the grammar
+   path.  4 are the K2338 off-lattice corners (below).  The
+   remaining 13 get a descriptive shape taxonomy only
+   (sporadic-small 3, tail-(3,4) 2, loop-(2,3) 4,
+   alt-chain 3, mixed 1) -- no family membership claimed;
+   they are the natural next proof targets.
+2. **The K2338 off-lattice CORNER LAW (computed, 220
+   points).**  For every wedge b >= d+1 >= 2 and 1 <= f <=
+   d-1 with m_corner = b+d+f+6 <= 110, the K2338 grammar
+   with independent f completes at the corner with state
+   ((-1-b,-1-b),(-d,-d),(1-f,1-f),(4,4m)) and total inc the
+   exact m-independent quadratic form
+   QF = 2(b^2+d^2+f^2+bd+bf+df)+14b+12d+10f+24
+   (normal-equations fit over all 220 points, rank-saturated,
+   0 mismatches).  The grammar with f=d reproduces K2338's
+   own E1/E1b edge claims byte-equal, so the corner law is
+   the off-lattice extension of the same walk.
+3. **Visibility is a clean f-split (14 visible corners).**
+   The 4 with f=2 are EXACTLY the published K2338
+   singletons (state, inc, canon == grammar path, all
+   byte-equal).  The 10 with f=1 are NOT singletons: their
+   canon is the grammar path itself, and that canon lies
+   OUTSIDE the 255 leftover canon set, i.e. on the PROVEN
+   side of the published b4 decomposition (K2310 template
+   coverage or the six ladder families).  (6,4,1)@17 has
+   gap = 0 (inc == cap exactly).
+4. **Edge regime (computed, 220 points).**  At m_corner-1
+   the walk completes to the pre-corner state
+   ((-1-b,-1-b),(-d,-d),(1-f,1-f),(4,4m-5),(4m-3,4m-3))
+   with total QF + 6(m_corner-1); at m_corner+k (k=1..5)
+   it completes to the open state
+   ((-1-b,-1-b),(-d,-d),(1-f,1-f),(3,2+k),(4+k,4m)) with
+   total QF + 2(m_corner-3)k: the grammar continues past
+   the corner as a ray of slope 2(m_corner-3).  Below
+   m_corner-1 the behavior is erratic (no claim).
+
+Next task (set in K2345): the UNIVERSAL promotion of the
+corner law (K2338-OL) with the K2344 OL1-OL3 machinery --
+completion + corner state + QF polynomial identity +
+visibility-function monotonicity kills (visible corners
+exactly 14, the f-split) + the X'/open-ray regime.  The
+220-point grid is the finite evidence base.
+
+Provenance: all replay semantics are the pinned published
+q20_extract.py (W_blocks/sym_apply/bfs/canon_of); the b4-log
+invariants (26/255/10,419/26,954/checks 273) re-verified at
+S0.  11x11 empty board: UNKNOWN; verdicts not consumed;
+check.py/build.py not run (no repo checkout, fast-lane
+convention).
