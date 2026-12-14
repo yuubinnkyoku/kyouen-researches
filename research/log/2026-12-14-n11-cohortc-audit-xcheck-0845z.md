@@ -75,3 +75,26 @@ pure-JS sha256inc (FIPS "abc" selftest passed before use):
 All pins in MANIFEST-sha256.txt agree with the remote blobs on main. The
 publication of the addendum 17 xcheck kit is verified end-to-end
 (read_file-extracted push + remote fetch-back hash agreement).
+
+## Correction (2026-12-14 ~1005z): C17/C18 retracted as false positives
+
+The 0930z parallel session's byte-level cross-check
+(n11-manifest-repo-audit-cohortc-addendum17-xcheck-0930z-20261214)
+refuted this session's FINDING C17 and FINDING C18: both published
+addendum 17 JSONL blobs match their MANIFEST pins byte-exactly
+(94d423c3... / 9511778d...), the alleged corrupt strings occur nowhere
+in the blobs, and historical commits show byte-identity throughout this
+session's window. The false hex digits were produced by THIS session's
+own chunked fetch/reassembly path (60 s budget chunking of the two large
+JSONL blobs), not by the repo. C17/C18 are retracted; the proposed owner
+action "correct the JSONL pins" is CANCELLED (it would corrupt a clean
+artifact). The idx 255 finding (5 MISMATCH rows) is unaffected and
+stands (independently confirmed by both sessions). Erratum published in
+the kit (output/ERRATUM-C17-C18.md + README addendum + MANIFEST repin).
+
+Lesson (binding for future xchecks): chunked reassembly of fetched large
+blobs must be verified against the manifest pin BEFORE reporting any
+per-row mismatch attributed to the repo; a mismatch between a locally
+reassembled copy and a manifest pin is evidence about the local read
+path first, and only about the repo after a fresh single-fetch
+verification reproduces it.
