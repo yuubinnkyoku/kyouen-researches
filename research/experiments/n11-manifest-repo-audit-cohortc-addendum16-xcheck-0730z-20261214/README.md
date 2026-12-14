@@ -156,3 +156,38 @@ runner6.js, runner7.js, supervisor.js, supervisor2.js).
 - output/xcheck-owner.json — owner-action status + g-reconfiguration
   compound-finding record (incl. fba93b70 old-blob plus-newline proofs)
 - output/run2-verify.txt — run1 vs run2 sha256 comparison
+
+## Addendum 1 (0800z): addendum 17 FINDING C14/C15/C16 third-party xcheck
+
+The three remaining addendum 17 findings were rechecked independently
+after this kit's publication, same method as above (fetch + FIPS
+self-tested sha256, git blob SHA-1 cross-checked on every fetch). All
+three confirmed:
+
+- FINDING C14 (hesse-embedding-q-mod3-theorem-20261128): all 10
+  MANIFEST rows use root-level paths, but the 9 non-README files now
+  live under scripts/ (6) and out/ (3). Every one of the 10 files
+  hashes exactly to its root-level pin at its current path (10/10 OK;
+  README.md itself is at its original path and also matches). Content
+  intact, manifest path entries stale — OK-RELOCATED confirmed. Owner
+  action: rewrite the 9 path entries (pins unchanged).
+- FINDING C15 (k1922-box-2-2-9-20261209): scripts/verify_grundy_mask_py.py
+  — manifest pin 6e9410c9...e664fb... vs actual file hash
+  6e9410c9...e662fb...: exactly one differing hex position (index 31,
+  0-based; pin '4', actual '2'), the other 63 positions equal. 1-char
+  typo confirmed. Owner action: repin that row.
+- FINDING C16 (k1922-box-2-2-9-20261209): the four log rows
+  (output/quad_classify_22m.log, output/sbound_22m.log,
+  output/verify_cross3_237_335_2210.log, output/verify_tau_2_2_10.log)
+  match their manifest pins under none of the 7 newline transforms
+  tried (raw, CRLF-to-LF, LF-to-CRLF, strip/add trailing newline, and
+  the CRLF-normalized strip/add combos) — the pushed files differ in
+  content from what was pinned (pins generated from unpushed local
+  versions). Confirmed; the C16 sweep ran twice with identical hashes.
+  Owner action: repin the four rows from the pushed files (or repush
+  the intended logs, then repin).
+
+Machine record: output/addendum1-addendum17-findings-xcheck.json
+(full per-file hashes, pins, transform tables, fetch banner blob
+SHA-1s); driver: scripts/xcheck_addendum1.js (same sha256 lib;
+C14/C15 single deterministic pass, C16 double-run identical).
