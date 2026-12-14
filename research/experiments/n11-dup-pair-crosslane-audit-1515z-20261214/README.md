@@ -61,3 +61,30 @@ completion-kit gap battery vs lane).
   byte-identical on re-run (repro/ diff clean).
 - The analyze step is fully deterministic and self-contained; the
   report and groups JSON committed here are the byte-exact outputs.
+
+## DOC-NOTE addendum (same session, ~15:25Z): the 226 "partial" groups decomposed
+
+Post-publication decomposition of the 226 partial groups
+(output/pin-horizon.json, machine-derived from the same ledger +
+worklist):
+
+- 18 groups: partner rows all in 1..544 (host-era range; ledgers
+  published on main in host-era kits, not banked on the mount).
+  These are NOT new pin obligations — a subset was historically
+  cross-verified (e.g. r2317==r350 CORROBORATED 1105z, r7027==r351
+  side kit 2384c995). "Pin pending" in the report is
+  mount-ledger-relative phrasing, not an absolute claim.
+- 208 groups / 220 partner rows in 154 distinct classes beyond row
+  544: genuine future pin obligations under the mount ledger (each
+  partner row, when its class lane eventually measures it, must
+  reproduce the already-measured side's verdict AND node counts
+  exactly; WIN/LOSS conflict must be flagged at assembly).
+
+**New enumeration finding**: class 9211 (the class holding the two
+known forward pins r3627==r2468 and r2580==r3646) has a THIRD
+backward pin, r3625==r1416 (key 6341068344057135104:65536, legal 84;
+r1416 measured by the 167th-class5160 lane: WIN(1) gate
+@4,005,442 15M + third pair 1 @4,619,627). No lane README or
+pincheck script records it (machine-checked: this audit is the first
+enumeration). The future class-9211 lane's pincheck must include
+all three: r3625, r3627, r3646.
