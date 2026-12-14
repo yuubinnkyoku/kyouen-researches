@@ -6,7 +6,7 @@ Status: PROVED (universal, symbolic, oracle-complete; no sampling
 inside the proofs).  With K2322 (G1/G2/H/JP/KT/L/M) this closes
 ALL NINE sporadic residue grammar families of K2321: the residue-67
 accounting now rests entirely on PROVED grammar witnesses.
-K item: K2323.  Extends: K2322 (7-family proofs, machinery reused),
+K item: K2324 (renumbered from K2323: the parallel MASTER-universal session took K2323 first, commit 4a249cca; this item was renumbered in the same session).  Extends: K2322 (7-family proofs, machinery reused),
 K2321 (the 9 families), K2318/K2315 (pair-push MP/Oracle).
 
 ## Result
