@@ -1372,7 +1372,7 @@
   "n50": {
    "forbidden": 27369,
    "n": 50,
-   "note": "k<=4 exhausted-none (sound 128-bit solver); k=5..11 pending; greedy min size 12 gives s(50)<=12 (minimal50.json, verified); no size-11 in 511,341 greedy trials",
+   "note": "k<=5 exhausted-none (sound 128-bit solver); k=6..11 pending; greedy min size 12 gives s(50)<=12 (minimal50.json, verified); no size-11 in 511,341 greedy trials",
    "points": 101,
    "s": null,
    "s_exact": false,
@@ -1386,6 +1386,11 @@
      "exhausted": true,
      "found": false,
      "nodes": 2315238
+    },
+    "5": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 41052508
     }
    },
    "witness_t_upper_bound": [
