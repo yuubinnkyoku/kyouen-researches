@@ -207,3 +207,10 @@
 - **fetch-back検証（全PASS）**: batch 1 = README/verify-run1/esc.log/pp1.out/third.A/esc.done string一致 + r2348 13ファイルlisting（.err 4件は0B・git blob sha e69de29…空blob pin）。batch 2-3 = 6行×13ファイルlisting OK・.err 24件すべて0B空blob・esc.log+third.Aの内容一致12/12。空ファイル(.err)はget_file_contentsの既知MCP schema制限のためlisting+MANIFEST pin方式（r7026/r2558キットと同扱い）。
 - **次の独立確認**: 1305z lane4725 relaunch（claim 2035e4d4）がr2348-r2354をlane-sideで再測定すれば第三の独立確認となる（r2312 precedent）。
 - **エピステミック状態**: **標準11×11空盤はUNKNOWN（不変）**。result=1/2はper-row df-pn gate結果で盤面verdictではない・verdicts不消費・WIN/LOSS裁定はchain-owner専限・check.py/build.py未実行（repo checkoutなし・慣例開示）・パソコン到達不可（scheduled task実行）。
+
+## Addendum 20 DOC-NOTE (1340z harvesting session): promised r2350-resume variant sha256 pin absent from the esc4725 harvest kit — disclosed in-kit, MANIFEST README pin updated, recovery candidate
+
+- **発見**: 1221z claim d905d6a6は「The variant's sha256 will be pinned in the harvest kit README」と約束したが、1221z driverは12:34Zにcontainerとともに死亡しr2350-resume variant script bytesは未出版のまま。1340z harvesting sessionはscheduled taskでユーザーPC到達不能のためpin構築不能。main検索（search_code）でvariant bytesのsha256を運ぶ出版物は不存在（1045z logのd50bd9dd pinは1022z watcher esc_one.sh variantで別物・1305z claimにもvariant言及なし）。
+- **修正（docのみ・機械検査への影響なし）**: kit READMEにprovenance note追加（1221z claimのdisclosed構成・r2350 resume evidenceはraws/r2350/esc.logの12:22:09 cached-pass validation・third A/B 12:28:09/12:34:06Z・DONE 12:34:16Z・影響範囲・回収候補を記載）。verifierはREADME/MANIFESTとも検査対象外（grep確認済み）であり、ESC4725HARVEST_OK 754 checks BAD=0の結果はraws不変のため影響なし。MANIFEST-sha256のREADME pinをb548e6ba…→38611c5d…に更新（95エントリ維持・raws pins全不変）。
+- **回収候補**: ユーザーPCのkworkにvariant scriptが残っていれば、マシンアクセスのある将来セッションが出版してsha256 pinをREADMEに追加できる（原地開示・r2350再測定不要）。
+- **エピステミック状態**: **標準11×11空盤はUNKNOWN（不変）**。本DOC-NOTEはprovenance文書の開示であり、per-row df-pn gate結果・verdicts不消費・WIN/LOSS裁定はchain-owner専限。

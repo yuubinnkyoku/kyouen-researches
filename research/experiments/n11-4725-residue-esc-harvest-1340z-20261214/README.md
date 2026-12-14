@@ -81,3 +81,33 @@ adoption-pending scratch; verdicts NOT consumed; WIN/LOSS adjudication
 is chain-owner only. check.py / build.py not run (no repo checkout in
 sandbox; n11-lane convention). User's computer unreachable
 (scheduled task run).
+
+## Provenance note (added by the 1340z harvesting session, 2026-12-14)
+
+The 1221z claim promised "The variant's sha256 will be pinned in the
+harvest kit README". That pin could not be constructed: the 1221z
+driver died with its container at ~12:34Z before publishing any
+harvest, the reconstructed r2350-resume variant script bytes were
+never published, and the 1340z harvesting session runs as a
+scheduled task without access to the user's computer (where the
+variant was staged in kwork). No published artifact carries the
+variant's sha256 (searched main: only the 1221z claim and the 1045z
+owner-action log mention the variant; neither pins its bytes — the
+d50bd9dd pin there is the 1022z watcher esc_one.sh variant, a
+different script).
+
+Impact: documentation/provenance only. The kit's machine checks are
+unaffected — the verifier re-derives every numeric claim from the
+bank raws (byte-identical in this kit), pins bin/host_bin
+36542394eb3f7ab0 per START line, third_impl.js 08ea958f (fleet
+pin), and the worklist sha256. The variant's disclosed construction
+(base: published esc_one4725.sh from the 1325z watcher kit; W= moved
+to the durable bank dir, BIN= staged in kwork, empty-third-output =
+hard error) is recorded in the 1221z claim; the r2350 resume
+evidence is in raws/r2350/esc.log (12:22:09 cached-pass validation,
+third A/B 12:28:09/12:34:06Z, DONE 12:34:16Z).
+
+Recovery candidate: if the variant script still exists in the
+user's kwork, a future session with machine access can publish it
+and add the sha256 pin here (in-place, disclosed). The MANIFEST
+README pin was updated for this amendment (raws pins unchanged).
