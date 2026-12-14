@@ -1,0 +1,117 @@
+Session start: main at 7ebb2a3e (the parabola n=37 random
+greedy commit, after a race merge).  Scope: s0 fast lane,
+6-ray template universal proof; no branch/PR, direct main;
+11x11 lane untouched; user's computer unreachable (scheduled
+task).
+
+## Main result (machine-verified, 2 runs byte-identical)
+
+Kit: research/experiments/parabola-ddim-moment-curve-s0-l3-b4t6-
+universal-1550z-20261214/ (verifier scripts/l3_b4t6.py,
+B4T6PROOF_OK checks=3,668, < 1 s; K item K2341, status proved;
+K2331 step 13 appended).
+
+Theorem B4T6 (8th-largest template of the K2331 4-block
+leftover decomposition, 6 groups = 5 clean rays + 1 quasi ray;
+5 of the 226 clean affine m-rays and 1 of the 3 quasi rays):
+for every wedge pair b >= e+1 >= 2 (census lattice relation
+c = b taken as the family definition, K2335 precedent) and
+every m >= m0 = 2b+e+7, the grammar
+T(b,e) = (0,0),(0,1)^b,(1,1),(1,2)^b,(1,1),(1,2)^e completes
+on W(m) and reaches
+G(b,e,m) = ((-1-b,-b),(1-e,1-e),(3,m-4-2b-e),(m-2-2b-e,4m)).
+
+1. inc closed form (4b+2e+6)m - 2(b+2)(b+2e+3), verified by
+   the D1 telescope AND the D2 norm identity (per-step incs
+   t-independent in BOTH (1,2) loops; every step inc >= 4).
+2. Cap algebra FULLY FACTORED, the SECOND consecutive
+   fully-factored template after K2340:
+   20m-inc = 2[(7-2b-e)m + (b+2)(b+2e+3)].
+   Immortal iff 2b+e <= 7: exactly 2 wedge pairs (2,1),(3,1)
+   (one-line positive-monomial algebra + per-pair oracles).
+   Death law death_m = floor(Q/D)+1, Q = (b+2)(b+2e+3),
+   D = 2b+e-7; exact death points verified for all 848
+   windowed wedge pairs with m0 <= 110 (844 empty windows).
+3. Window classification (D3b, universal integer algebra):
+   Gfun = -3b^2-2be-e^2+5b+4e+55 strictly decreasing in b
+   and in e on the wedge; Gfun(5,1) = -2 kills b >= 5;
+   exactly 4 windowed pairs ((3,2) len 36, (4,1) len 12,
+   (4,2) len 6, (4,3) len 2 -- the 2-point window of (4,3)
+   is the SHORTEST of the series) and NO one-point window
+   (closest (4,3): Gfun = 6 = 1.5*D).  Census footprint:
+   exactly the 6 published groups, 0 further singletons,
+   0 off-lattice groups.
+4. HEADLINE -- the FIRST quasi ray of the K2331 decomposition
+   fully explained by a universal proof.  The quasi group
+   (2,1) (kind quasi, mlo=10, mhi=110, holes=[11],
+   inc=[16,-56], n_ray=99):
+   - the anomalous prefix at m = m0-2 = 10 is EXACTLY the E1b
+     regime-exit state X(2,1,10) = ((-3,-2),(0,0),(4,39),
+     (41,41)), byte-equal to the published anomalous_prefix
+     record, replay-verified; its inc 180 is predicted by the
+     E1c2 identity (X-total == INC + 6m+4b+2e+6; all
+     pre-final pushes follow the regime per-step formulas at
+     m0-2, only the final push deviates with inc 8m+2e-2);
+   - the prefix is UNIQUELY (2,1), universally: the
+     anomalous-prefix visibility function
+     f(b,e) = cap(m0-2) - X-inc = -6b^2-4be-2e^2+2b+4e+46 is
+     strictly decreasing in b (increment -12b-4e-4) and in e
+     (increment -4b-4e+2), f(2,1) = 20 >= 0, f(3,1) = -12
+     (D3b(vii); R2b: visible for exactly 1 of 66 pairs);
+   - the hole at m = m0-1 = 11 is the E1 edge: the grammar
+     completes but the final (1,2) push annihilates BOTH
+     block 1 and block 2 (singletons at the corner), reaching
+     the 3-block ((-1-b,-b),(1-e,1-e),(4,4m)) OUTSIDE the
+     4-block universe; the identity 2e+4 == 2m-4b-8 at m0-1
+     (E1c) puts the total inc ON the ray law (at (2,1):
+     120 = 16*11-56) -- the hole state is inc-on-law (in the
+     census for 7 of 66 pairs, BFS inc == closed form);
+   - the ray body is [m0,110] (n_ray = 99 = 110-m0+1): the
+     census edge law mlo(ray) == m0 extends to the quasi
+     group's ray body (structural via E2/W2, 6/6 groups).
+5. New structure: the two (1,2) loops are guarded by the
+   IDENTICAL published r_minus_s link (b >= t+2, Dom plan) --
+   the first identical-link pair in the series (K2339: the
+   same link 3 times over three same-kind loops; K2340: a new
+   link kind d_minus_s over two loops).  The wedge is DOUBLY
+   structural (W2 + D4b): the L7 merge fires exactly at e = b
+   and the L6 loop range t <= e-2 sits inside the link with
+   margin b-e-1 >= 0; the L4a corner t = b-2 is link-tight
+   (the L4b merge).  Both merges are TIGHT adjacency
+   identities.
+6. Edges: m0-1 completes to the 3-block state (E1, last inc
+   2e+4, inc-on-law via E1c); m0-2 NO stall, two cases
+   (e=1: the second (1,1) push empties block 1; e>=2: the
+   t=e-2 push empties the block-2 singleton (3,3)) converge
+   to Y and the final push exits the regime to X with last
+   inc 8m+2e-2 (E1b, the same exit shape as K2338/K2340's X).
+   E2: G valid iff m >= 2b+e+7 (the m-2b-e-7 block-2 length
+   identity) AND b >= e+1 (W2 structural wedge).
+7. Finite tie-ins (disclosed): R1 replay grid 2,244 points
+   (0 mismatches), R1b 66 edge + 66 exit points, R2 census
+   biconditional 29,036 points (252 visible states over
+   exactly 6 visible pairs, matching D3b), R2b edge census
+   biconditional (X prefix visible 1/66 only at (2,1); E1
+   hole state visible 7/66, inc-on-law), R3 b4-log tie-in
+   (6 groups: 5 rays with mlo==m0 5/5, mhi == predicted,
+   PLUS the quasi group with the anomalous prefix byte-equal
+   to the E1b X and its E1c2 inc 180; 0 off-lattice), R4
+   off-lattice probe 24 grammars (15 stalled, 9 completed
+   outside the regime, 0 reached G).
+
+Cumulative: 163/226 clean rays and 62/83 immortal rays now
+proved (8 of the 45 family templates; 37 templates remain),
+and 1 of the 3 quasi rays fully theorematized.
+
+## Provenance notes
+
+All dependencies are byte-exact copies of the published kits
+(0930z scripts + 1145z b4-log.json, pins re-verified against
+the b4t7 MANIFEST before use).  One verifier bug was caught
+and fixed by the oracle before publication (the D3b(vii) f
+increments were first written +2/+4, corrected to
+-12b-4e-4 and -4b-4e+2 by the run), disclosed here.
+Composition argument is the human-readable README step (each
+stage machine-checked).  11x11 empty board: UNKNOWN; verdicts
+not consumed; check.py/build.py not run (no repo checkout,
+fast-lane convention).
