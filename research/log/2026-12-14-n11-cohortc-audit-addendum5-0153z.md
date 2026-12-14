@@ -282,3 +282,48 @@ audit is kit-transport integrity only; check.py/build.py not run
 Resume: idx 183 variant-D re-audit at row 49/305
 (variant-rows/0183-vd.json), then manual bulk-closure decision,
 then idx 184+.
+
+## Addendum 5 (third lane session, 2026-12-14): idx 183 closed (manual
+bulk variant-D), idx 184 opened
+
+Continued from addendum 9 (commits 9ad72722 / 73d51aa7 / b0a08dbd)
+after another sandbox reset (n11audit5 gone; rebuilt as n11audit6
+from published state only). Kit:
+`n11-manifest-repo-audit-cohortc-restart-addendum10-0435z-20261214/`
+(commit bdca6936, fetch-back verified: all 5 files sha-match their
+MANIFEST pins).
+
+- **idx 183 (dimensional-circle-kyouen-20261206) closed** as a
+  manual bulk variant-D closure. Variant-D re-audit complete
+  305/305: **296 OK + 5 MISMATCH + 4 TOOLARGE-UNVERIFIED**.
+- **FINDING C9 #7-#11 (wrong-at-publish, one-step rotation)**: the
+  five output/sidon/sidon_dN_witness.json rows (N=6..10) each carry
+  the real sha256 of another family member (d6's content hashes to
+  d10's listed pin, d7's to d6's, d8's to d7's, d9's to d8's, d10's
+  to d9's). The pins already had these values at the first manifest
+  commit that included them (a2e0c325, 2026-12-06T19:45:40Z, one
+  minute after the files' single commit 7ed1c262 at 19:44:26Z).
+  Owner action: repin the 5 sidon rows.
+- **4 TOOLARGE-UNVERIFIED** (cat_2_6_9 1.19MB / cat_2_7_10 2.59MB /
+  cat_2_7_8 1.39MB / cat_2_7_9 1.93MB): no fetch route in this
+  environment can retrieve >1MB blobs (get_file_contents refuses,
+  open_url truncates ~32KB); provenance recorded per-row, owner can
+  verify locally against the pins.
+- **idx 184 opened**: nested-manifest scope
+  (dimensional-circle-kyouen-20261206/output/MANIFEST-sha256.txt),
+  276 rows, parked at 2/276 (per-row state in cc-rows/0184.json,
+  local only, not yet published).
+- **Lesson (6)**: sandbox read_file silently truncates ~64KB (JSON
+  parse error at position 63,998 on the 86KB final jsonl) — rebuild
+  large outputs in memory from small sources, and gate every push
+  with sha256 (the in-sandbox pure-JS sha256str was validated
+  against native sha256sum on disk before pushing).
+
+done 151/309, heavy 33, idx 184 partial 2/276. Epistemic state:
+**11x11 empty board UNKNOWN (unchanged)**; no verdict consumed;
+audit is kit-transport integrity only; check.py/build.py not run
+(scheduled-task convention).
+
+Resume: idx 184 runner continuation from cc-rows/0184.json /
+state-cohortc-v2-0435z.txt, then idx 185+; heavy 33 after light
+scopes complete.
