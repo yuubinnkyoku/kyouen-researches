@@ -1,0 +1,90 @@
+11:39:16 R2325ESC_START mode=full bin=36542394eb3f7ab0 key=3459327463775010816:16384 legal=102
+11:45:00 pass1 done: 102,0,60000000,2,32636727
+11:50:35 pass2 done: 102,0,60000000,2,32636727
+11:54:55 pass3 done: 102,0,60000000,2,32636727
+11:57:35 pass4 done: 102,0,60000000,2,32636727
+11:57:55 sigs [102,0,60000000,2,32636727][102,0,60000000,2,32636727][102,0,60000000,2,32636727][102,0,60000000,2,32636727]
+11:57:55 R2325ESC gate result=2 nodes=32636727
+(node:9182) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+12:00:08 third A@60000000: third,2325,5,102,102,2,38927061,19877779,132.58,3459327463775010816,16384,clean,quads=95670,ttOverwrites=34732757,memoPower=22
+12:08:59 restart after silent death #2 during third B (bash+node gone, no stderr)
+12:09:10 R2325ESC_START mode=full bin= key=3459327463775010816:16384 legal=102
+12:09:10 pass1 cached: 102,0,60000000,2,32636727
+12:09:10 pass2 cached: 102,0,60000000,2,32636727
+12:09:10 pass3 cached: 102,0,60000000,2,32636727
+12:09:11 pass4 cached: 102,0,60000000,2,32636727
+12:09:11 sigs [102,0,60000000,2,32636727][102,0,60000000,2,32636727][102,0,60000000,2,32636727][102,0,60000000,2,32636727]
+12:09:11 R2325ESC gate result=2 nodes=32636727
+12:09:11 third A@60000000 cached: third,2325,5,102,102,2,38927061,19877779,132.58,3459327463775010816,16384,clean,quads=95670,ttOverwrites=34732757,memoPower=22
+node:internal/modules/cjs/loader:1433
+  throw err;
+  ^
+
+Error: Cannot find module '/home/user/kwork/esc4137-bin/third_impl.js'
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1430:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1040:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1045:22)
+    at Function._load (node:internal/modules/cjs/loader:1216:25)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v22.23.5
+12:09:12 third B@60000000: 
+12:09:12 third@60000000 empty output
+node:internal/modules/cjs/loader:1433
+  throw err;
+  ^
+
+Error: Cannot find module '/home/user/kwork/esc4137-bin/third_impl.js'
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1430:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1040:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1045:22)
+    at Function._load (node:internal/modules/cjs/loader:1216:25)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v22.23.5
+12:09:12 third A@90000000: 
+node:internal/modules/cjs/loader:1433
+  throw err;
+  ^
+
+Error: Cannot find module '/home/user/kwork/esc4137-bin/third_impl.js'
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1430:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1040:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1045:22)
+    at Function._load (node:internal/modules/cjs/loader:1216:25)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v22.23.5
+12:09:12 third B@90000000: 
+12:09:12 third@90000000 empty output
+12:09:13 R2325ESC third INDET even at 90M — esc.thirdindef90 recorded
+12:10:04 quarantine: bogus esc.done/third90m/empty-thirdB from 12:09 restart (kwork wiped by env reset -> MODULE_NOT_FOUND misread as INDET by esc_one.sh); bin restored, rerunning
+12:10:05 R2325ESC_START mode=full bin=36542394eb3f7ab0 key=3459327463775010816:16384 legal=102
+12:10:05 pass1 cached: 102,0,60000000,2,32636727
+12:10:05 pass2 cached: 102,0,60000000,2,32636727
+12:10:05 pass3 cached: 102,0,60000000,2,32636727
+12:10:06 pass4 cached: 102,0,60000000,2,32636727
+12:10:06 sigs [102,0,60000000,2,32636727][102,0,60000000,2,32636727][102,0,60000000,2,32636727][102,0,60000000,2,32636727]
+12:10:06 R2325ESC gate result=2 nodes=32636727
+12:10:06 third A@60000000 cached: third,2325,5,102,102,2,38927061,19877779,132.58,3459327463775010816,16384,clean,quads=95670,ttOverwrites=34732757,memoPower=22
+(node:667) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+12:12:15 third B@60000000: third,2325,5,102,102,2,38927061,19877779,128.83,3459327463775010816,16384,clean,quads=95670,ttOverwrites=34732757,memoPower=22
+12:12:16 R2325ESC third@60000000 pair node-identical result=2
+12:12:16 R2325ESC_DONE result=2 agrees with gate 2
