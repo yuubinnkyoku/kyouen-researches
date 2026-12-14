@@ -25,7 +25,7 @@ artifacts:
     note: "Part X（inc閉形式をFaulhaberノルム恒等式X1とステップ和テレスコープX3の2独立導出でassert+W2スライス恒等式X2）・Part S（合成座標Poly環・6つのh×l部分定義域実行・SV0..SV7をラウンド指数iで帰納ステッチ・1002決定すべて無条件・合法性y−x≥1・空性/mergeはprep特化後のconst判定か厳密affineコーナー最小値）・Part B（出版byte-exact sym_applyで12,672チェーン+50 far-spot m≤4001）・Part E（出版592 remainderロード・E0b W93再生・E1全(p,k,a,l)双条件・E2b 5対角線チェーンのV解・対角線構造・状態共有・inc非二次の全assert（0158z+e erratum版）・E2 40チェーン213メンバー再現・E3被覆再会計797=72+40+244+441・E4 iso状態26リスト）。2回実行byte-identical・MASTER_WALK_OK"
   - path: research/experiments/parabola-ddim-moment-curve-s0-master-walk-0158z-20261214/output/master-walk-log.json
     role: data
-    note: "全1015機械チェック行（X:3, S:1003, B:2, E:7）の逐次記録"
+    note: "全1018機械チェック行（X:3, S:1003, B:2, E:10——0158z+e版。E2b erratumでE行更新・part F追加でF1/F2/F3行・E4行は40ライン外の意味に訂正）の逐次記録"
   - path: research/experiments/parabola-ddim-moment-curve-s0-master-walk-0158z-20261214/scripts/poly_core.py
     role: library
     note: "名前ベース単項式の多変数多項式環（Fraction係数・subst・expand・affine_min）"
@@ -49,7 +49,7 @@ d=2m・W=((0,m−1),(m+1,4m))・cap=20m。K2301（Theorem W）は支配クラス
 
 ## 3. 未解決・次課題
 
-- **対角線構造の一般化**（E2b erratumが開いた次課題）: censusの446チェーン中に他のsignatureの対角線チェーンがあるか。a=2反対角線はmがlあたり+2で歩むためcap-20 censusにlen≥3で現れる（p=5以上・l+h_d≥5の長い反対角線がcensus範囲外でどこまで伸びるか）。a=1のl対角線はmが+1でパリティを跨ぐためcensusに現れない予想（262はk対角線）。対角線方向のinc一般式（lをmの関数として代入した非二次形）の導出。
+- **対角線構造の一般化**（E2b erratumが開いた次課題）: **K2303（part F）で大規模展開済み**——出版446チェーン中238がV格子の直線（全メンバーV状態・方向単一性機械検証・244 present中238被覆・6不可視・9交差・25非V 4ブロック新文法）。残りは25非Vチェーンの族化と格子方向の代数分類（a=1のl対角線のパリティ予想の検証を含む）。元の課題文: censusの446チェーン中に他のsignatureの対角線チェーンがあるか。a=2反対角線はmがlあたり+2で歩むためcap-20 censusにlen≥3で現れる（p=5以上・l+h_d≥5の長い反対角線がcensus範囲外でどこまで伸びるか）。a=1のl対角線はmが+1でパリティを跨ぐためcensusに現れない予想（262はk対角線）。対角線方向のinc一般式（lをmの関数として代入した非二次形）の導出。
 - 残441状態の族分解（右分割4m+1族・左ドリフトslope−1/2族・負傾き族・multi-pass close族）。K2297残課題②の完結条件は「797全状態の族化」。
 - V族とL_k/G_sのinc階層の代数関係（iso-inc補題のV版）、swap対称性W(p,a)=W(a−1,p+1)のV版。
 - 2259z2 kitのoneoff_structure.py fit_quadratic符号バグ修正は依然未実施（K2299 part Fでerratum記録済み・出版JSONはデータ正確）。

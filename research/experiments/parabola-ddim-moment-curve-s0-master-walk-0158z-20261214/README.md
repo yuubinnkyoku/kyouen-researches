@@ -1,6 +1,7 @@
 # Theorem V: the master cross-walk family V(p,k,a,l) (s0, 0158z);
 # all 40 dominant-cluster chains unified; universal reachability;
-# ERRATUM 0158z+e: the 5 extra signature chains are DIAGONAL V-chains
+# ERRATUM 0158z+e: the 5 extra signature chains are DIAGONAL V-chains;
+# NEW (part F): 238 of 446 census chains are straight V-lattice lines
 
 Kit date: 2026-12-14 (fast lane, s0 parabola moment curve),
 continuation of the 0110z session (K2301 Theorem W; its Addendum 2
@@ -129,6 +130,20 @@ proved universally.
    differences differ), which is exactly why the census inc fit
    is unfitted.  The E1/E2/E3/E4 numbers are unchanged (they are
    state-level); only the E2b interpretation was wrong.
+6. **NEW observation (part F: full-census V-scan)**.  Solving
+   EVERY member of EVERY 4-block census chain against the V
+   template: 238 of the 446 published chains consist ENTIRELY of
+   V-states, and each is a STRAIGHT line of the V parameter
+   lattice (a single constant direction vector in (p,k,a,l,h_d)):
+   the 40 fixed lines, plus l-walks, k-walks, p-walks, anti- and
+   k-diagonals and mixed directions -- the E2b diagonals were the
+   tip of this iceberg.  They cover 238 of the 244 present
+   V-states; the 6 remaining lie in NO census chain (each on
+   lines with < 3 present members).  9 chains share exactly one
+   state with V (crossing points).  25 4-block chains have no V
+   member at all: the genuinely new 4-block grammar (the largest
+   signature group has THREE endpoints with m-coefficient 4) --
+   the next family candidate.
 
 ## Concrete cross-check (part B)
 
@@ -148,8 +163,9 @@ cross_walk.py (4260a184...), q20_extract.py (de8329e2...),
 oneoff-structure.json (12f135d8...), crosswalk-partE.json
 (f9025475...).  No drift; no repo checkout was made (connector
 access only); the verifier was executed twice with byte-identical
-output logs (md5 68492015... after the E2b erratum fix; the
-pre-erratum 0158z log was 7d0b5a3f...).
+output logs (md5 013cc9db... after the E2b erratum fix and the
+part F full-census V-scan; the pre-erratum 0158z log was
+7d0b5a3f...).
 
 ## Epistemic status
 
@@ -162,7 +178,10 @@ enumeration on [1,111), machine-verified per m, biconditional
 both directions).  E2b: computed, and CORRECTED by this erratum
 (the 5 extra chains are diagonal V-chains; all 15 member states
 solve uniquely to V-parameters; the 0158z "not V under any
-parameters" claim is retracted).  The
+parameters" claim is retracted).  Part F: computed (every member
+of every 4-block census chain solved against the V template;
+straight-line directions verified per chain; coverage and
+invisibility accounting exact on [1,111)).  The
 off-family remainder (441 states: right-split 4m+1, left-drift
 slope-1/2, negative-slope, multi-pass close families) is NOT
 covered and stays one-off.  11x11 empty board: UNKNOWN,
@@ -183,8 +202,8 @@ unreachable (scheduled task).
   structure (pin, from the 2259z2 kit).
 - scripts/crosswalk-partE.json -- published K2301 part-E
   remainder (592 states) + coverage counts (pin).
-- output/master-walk-log.json -- all 1015 machine-check lines
-  (X:3, S:1003 incl. the six run headers/footers, B:2, E:7).
+- output/master-walk-log.json -- all 1018 machine-check lines
+  (X:3, S:1003 incl. the six run headers/footers, B:2, E:10).
 - output/master-walk-run1.log, output/master-walk-run2.log --
   twin run logs (byte-identical).
 

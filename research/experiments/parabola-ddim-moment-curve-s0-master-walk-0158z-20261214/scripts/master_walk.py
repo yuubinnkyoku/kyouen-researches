@@ -114,6 +114,12 @@ Parts:
      artifacts (crosswalk-partE.json remainder + oneoff-structure
      json chains): the 40 chains, the full V-scan of [1,111) with
      the cap-20 biconditional, coverage recount.
+  F  full-census V-scan: every member of every 4-block census
+     chain solved against the V template; 238 of 446 chains are
+     entirely V-states, each a straight line of the V lattice
+     (single constant direction in (p,k,a,l,h_d)); 238 of the
+     244 present V-states covered, 6 in no chain; 9 crossing
+     chains; 25 no-V 4-block chains (new grammar).
 
 Epistemic status: Theorem V parts (a),(b),(c) PROVED (symbolic
 polynomial verification over the exact domains; induction stitching;
@@ -1143,10 +1149,111 @@ def part_e():
                         if (k, l) != (1, 0) and \
                                 (p, k, a, l, m) not in ms_in_chains:
                             iso.append((p, k, a, l, m))
-    log.append(f"E4: non-W V-members outside the published chain "
-               f"census (which reports only len >= 3 chains): {iso} "
-               "(structurally invisible there, like the 5 W states "
-               "of K2301 E1b)")
+    log.append(f"E4: non-W V-members outside the 40 dominant line "
+               f"chains: {iso} (like the 5 W states of K2301 E1b, "
+               "these are sub-chain-length on their fixed lines; "
+               "part F below shows 20 of them still lie in other "
+               "census chains and only 6 are in no chain at all)")
+    # F: full-census V-scan. Solve EVERY member of EVERY 4-block
+    # census chain against the V template (unique assignment).
+    # The E2b diagonals were the tip of an iceberg: V lattice
+    # lines run in many directions (h_d-walks = the fixed lines,
+    # l-walks, k-walks, p-walks with compensating moves, mixed
+    # diagonals), each keeping every endpoint form affine in m
+    # with chain-constant coefficients, and the census picks up
+    # whichever direction has >= 3 present members.
+    present_set = set()
+    for p in range(2, 105):
+        if m0_of(p, 1, 1, 0) >= M20:
+            break
+        for a in range(1, p):
+            if m0_of(p, 1, a, 0) >= M20:
+                break
+            for k in range(1, 40):
+                if m0_of(p, k, a, 0) >= M20:
+                    break
+                for l in range(0, 40):
+                    M0 = m0_of(p, k, a, l)
+                    if M0 >= M20:
+                        break
+                    for m in range(M0, M20):
+                        if (m - M0) % 2:
+                            continue
+                        if inc_frac(p, k, a, l, m) <= CAP_C * m:
+                            present_set.add((p, k, a, l, m))
+    assert len(present_set) == 244, len(present_set)
+    n_fullv = 0
+    n_partial = 0
+    n_nonv4 = 0
+    vseen = set()
+    partial_desc = []
+    nonv_sigs = {}
+    for c in dch:
+        if c["blocks"] != 4:
+            continue
+        solved = []
+        n_fail = 0
+        for m in c["ms"]:
+            ep = [(Fraction(x[0]), Fraction(x[1])) for x in
+                  c["endpoint_forms"]]
+            st = tuple(tuple(int(e[0] * m + e[1]) for e in
+                             ep[2 * bidx:2 * bidx + 2])
+                       for bidx in range(4))
+            v = solve_V(st, m)
+            if v is None:
+                n_fail += 1
+            else:
+                solved.append(v + (m,))
+        if not n_fail:
+            dirs = set(tuple(solved[i + 1][j] - solved[i][j]
+                             for j in range(5))
+                       for i in range(len(solved) - 1))
+            assert len(dirs) == 1, (c["ms"], dirs)
+            n_fullv += 1
+            for t in solved:
+                vseen.add((t[0], t[1], t[2], t[3], t[5]))
+        elif solved:
+            n_partial += 1
+            partial_desc.append((c["ms"], solved[0][:5],
+                                 solved[0][5], n_fail))
+        else:
+            n_nonv4 += 1
+            s = tuple(str(x) for x in sorted(
+                Fraction(x[0]) for x in c["endpoint_forms"]))
+            nonv_sigs[s] = nonv_sigs.get(s, 0) + 1
+    assert n_fullv == 238 and n_partial == 9 and n_nonv4 == 25, \
+        (n_fullv, n_partial, n_nonv4)
+    assert len(vseen) == 238 and vseen <= present_set, len(vseen)
+    invisible = sorted(present_set - vseen)
+    assert invisible == [(3, 2, 1, 2, 21), (3, 2, 2, 1, 20),
+                         (4, 2, 2, 0, 18), (4, 2, 2, 0, 20),
+                         (4, 2, 3, 0, 19), (6, 1, 2, 1, 18)], \
+        invisible
+    for (p, k, a, l, m) in invisible:
+        assert len(region_ms(p, k, a, l, CAP_C, M20)) < 3, \
+            (p, k, a, l)
+    iso_set = set(iso)
+    assert len(iso_set) == 26
+    assert invisible == sorted(x for x in iso_set
+                               if x not in vseen)
+    log.append(f"F1: full-census V-scan: solving every member of "
+               f"every 4-block chain against the V template, "
+               f"{n_fullv} of 446 chains are ENTIRELY V-states and "
+               f"each is a STRAIGHT line of the V lattice (a single "
+               f"constant direction vector in (p,k,a,l,h_d)); "
+               f"{n_partial} chains share exactly one state with V "
+               f"(crossing points {partial_desc}) and {n_nonv4} "
+               f"have no V member; the {n_fullv} chains cover "
+               f"{len(vseen)} of the 244 present V-states")
+    log.append(f"F2: the 6 present V-states in NO census chain: "
+               f"{invisible} (each on lines with < 3 present "
+               f"members; of E4's 26 line-iso states, 20 lie in "
+               f"other census chains, 6 in none)")
+    log.append(f"F3: the {n_nonv4} no-V 4-block chains by sorted "
+               f"signature: {nonv_sigs} -- the genuinely new "
+               f"4-block grammar (the largest group has THREE "
+               f"endpoints with m-coefficient 4), next family "
+               f"candidate")
     return log
 
 
