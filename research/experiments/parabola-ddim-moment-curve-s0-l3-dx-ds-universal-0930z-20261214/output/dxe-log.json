@@ -1,0 +1,187 @@
+{
+ "checks": 10,
+ "falsification": {
+  "DXE_by_q": {
+   "2": 20,
+   "3": 16,
+   "4": 12,
+   "5": 8,
+   "6": 4,
+   "7": 2
+  },
+  "G4_outside_domain": 10,
+  "TB1_by_w": {
+   "2": 2,
+   "3": 1
+  }
+ },
+ "fits": {
+  "DZ": [
+   [
+    14,
+    [
+     "3",
+     "2",
+     "1"
+    ]
+   ],
+   [
+    17,
+    [
+     "3",
+     "3",
+     "1"
+    ]
+   ],
+   [
+    18,
+    [
+     "4",
+     "2",
+     "1"
+    ]
+   ],
+   [
+    22,
+    [
+     "5",
+     "2",
+     "1"
+    ]
+   ]
+  ],
+  "G4": [
+   [
+    14,
+    [
+     "-4",
+     "2",
+     "-1",
+     "5"
+    ]
+   ],
+   [
+    16,
+    [
+     "-5",
+     "2",
+     "-1",
+     "5"
+    ]
+   ],
+   [
+    17,
+    [
+     "-5",
+     "2",
+     "-2",
+     "6"
+    ]
+   ],
+   [
+    17,
+    [
+     "-4",
+     "1",
+     "0",
+     "5"
+    ]
+   ],
+   [
+    18,
+    [
+     "-4",
+     "2",
+     "0",
+     "5"
+    ]
+   ],
+   [
+    19,
+    [
+     "-4",
+     "3",
+     "0",
+     "5"
+    ]
+   ],
+   [
+    21,
+    [
+     "-4",
+     "1",
+     "1",
+     "5"
+    ]
+   ]
+  ],
+  "TB1": [
+   [
+    8,
+    [
+     "4",
+     "1"
+    ]
+   ],
+   [
+    11,
+    [
+     "4",
+     "2"
+    ]
+   ],
+   [
+    11,
+    [
+     "5",
+     "1"
+    ]
+   ],
+   [
+    14,
+    [
+     "6",
+     "1"
+    ]
+   ]
+  ],
+  "TB2": [
+   [
+    6,
+    [
+     "2"
+    ]
+   ],
+   [
+    8,
+    [
+     "3"
+    ]
+   ]
+  ]
+ },
+ "log": [
+  "ok: T0: 17 unclassified residue states (m >= 5, not DX/Ds): 17",
+  "ok: R7: unique fits DZ 4 + TB1 4 + TB2 2 + G4 7 = 17/17, unfitted 0",
+  "ok: DZ(q<=1): 366 valid members (complete domain, m in [1,110]), 23 visible, 0 biconditional failures",
+  "ok: TB1(w>=4): 630 valid members (complete domain, m in [1,110]), 4 visible, 0 biconditional failures",
+  "ok: TB2: 55 valid members (complete domain, m in [1,110]), 4 visible, 0 biconditional failures",
+  "ok: G4(E in 5,6; w>=2 or A>=-4): 4301 valid members (complete domain, m in [1,110]), 9 visible, 0 biconditional failures",
+  "ok: R8a: DXE unrestricted failures by q: {2: 20, 3: 16, 4: 12, 5: 8, 6: 4, 7: 2} (all q >= 2; the q <= 1 restriction is forced)",
+  "ok: R8b: TB1 unrestricted failures by w: {2: 2, 3: 1} (all w <= 3; the w >= 4 restriction is forced)",
+  "ok: R8c: G4 outside-domain (E in {5,6}, w=1, A<=-5): 10 biconditional failures, all with w=1 and A in [-7, -6, -5] (the domain restriction is forced)",
+  "ok: T9: residue coverage 17/17 by the four schemas {'DZ': 4, 'TB1': 4, 'TB2': 2, 'G4': 7}; visible members outside the residue: 23 (family-covered states, no contradiction)"
+ ],
+ "residue_covered": {
+  "DZ": 4,
+  "G4": 7,
+  "TB1": 4,
+  "TB2": 2
+ },
+ "visible": {
+  "DZ": 23,
+  "G4": 9,
+  "TB1": 4,
+  "TB2": 4
+ }
+}
