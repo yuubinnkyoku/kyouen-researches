@@ -131,3 +131,39 @@ Cumulative MISMATCH now: FINDING C7 (idx 100) + idx 150 self-pin
 (both owner-action) — FINDING C8 repaired in-session. Cumulative
 MISSING unchanged (23, FINDING C2). 11x11 empty board UNKNOWN
 (unchanged); no verdict consumed.
+
+## Addendum 2 (same session, ~0255Z): idx 152 -> 154 + RUNNER-EDGE-1
+
+Third stretch: **3 scopes closed (idx 152-154), 55 rows = 52 OK + 1
+OK-EMPTY + 2 MISMATCH (both manifest self-pins) + 0 MISSING**. Kit:
+research/experiments/n11-manifest-repo-audit-cohortc-restart-
+addendum7-0255z-20261214/ (commit 003d9f84, fetch-back 4/4 git blob
+SHA-1 match).
+
+- **FINDING C7-class #3 (idx 152)**: ag2q-evenchar-direction-
+  coverage-20261129 manifest self-pin (51fa64fc vs 5c8e37e1;
+  commits 412c81a1/a6289e25, wrong-at-publish). 21 other rows OK.
+- **FINDING C7-class #4 (idx 153)**: ag2q-evenchar-hyperoval-
+  section-20261129 lists MANIFEST-sha256.txt **twice** — row 1 with
+  the empty-string sha256 (OK-EMPTY), row 19 with a real self-pin
+  8119d988 (MISMATCH by self-referential impossibility). 17 content
+  rows OK.
+- **RUNNER-EDGE-1 (documented for runner v5)**: the runner keys
+  per-row state by path; duplicate manifest rows with the same path
+  and distinct pins (idx 153) collide on the key, making the scope
+  impossible to finalize automatically. idx 153 was closed manually
+  (row 19 verified by direct fetch + sha256; closure marked manual
+  in the rows JSON). Future v5 should key by (path, pin).
+- idx 154: 14 OK.
+
+Final session state: **done 122/309, heavy 33, idx 155 partial 2/21**
+(ag2q-evenchar-u3-complete-caps-q64-20261129). Cumulative MISMATCH:
+C7 (idx 100) + idx 150 + idx 152 + idx 153 self-pins (all
+owner-action); FINDING C8 repaired. Cumulative MISSING unchanged
+(23, FINDING C2). Session totals across all three stretches: **39
+scopes closed (idx 114-136, 137-151, 152-154), 596 rows = 3 + 0
+MISSING-content defects (all MISMATCH rows are self-pins) — every
+content row of every audited kit transport-clean except the
+repaired FINDING C8 kit.**
+
+11x11 empty board UNKNOWN (unchanged); no verdict consumed.
