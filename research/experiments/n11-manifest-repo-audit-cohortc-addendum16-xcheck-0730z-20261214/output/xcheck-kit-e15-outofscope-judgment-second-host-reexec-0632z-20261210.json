@@ -1,0 +1,63 @@
+{
+ "manifest": "research/experiments/e15-outofscope-judgment-second-host-reexec-0632z-20261210/MANIFEST-sha256.txt",
+ "nRows": 6,
+ "ok": 6,
+ "nonOk": [],
+ "allBlobOK": true,
+ "rows": [
+  {
+   "path": "README.md",
+   "pin": "e676c64aac3642774bb69f86446bc3af68a43c8071fea0588da44dcc14363a11",
+   "status": "OK",
+   "variant": "std",
+   "sha256": "e676c64aac3642774bb69f86446bc3af68a43c8071fea0588da44dcc14363a11",
+   "bytes": 3311,
+   "blobOK": true
+  },
+  {
+   "path": "output/run1/e15.log",
+   "pin": "9a014fd6924a67611437f75beafc213b1efacc39fd1555b92b3771fcf93766e5",
+   "status": "OK",
+   "variant": "std",
+   "sha256": "9a014fd6924a67611437f75beafc213b1efacc39fd1555b92b3771fcf93766e5",
+   "bytes": 34242,
+   "blobOK": true
+  },
+  {
+   "path": "output/run2/e15.log",
+   "pin": "9a014fd6924a67611437f75beafc213b1efacc39fd1555b92b3771fcf93766e5",
+   "status": "OK",
+   "variant": "std",
+   "sha256": "9a014fd6924a67611437f75beafc213b1efacc39fd1555b92b3771fcf93766e5",
+   "bytes": 34242,
+   "blobOK": true
+  },
+  {
+   "path": "session-log.md",
+   "pin": "651be2f104b64039e557abdae98d42ae795e0aa5a6d680211e7464e29130b419",
+   "status": "OK",
+   "variant": "std",
+   "sha256": "651be2f104b64039e557abdae98d42ae795e0aa5a6d680211e7464e29130b419",
+   "bytes": 3043,
+   "blobOK": true
+  },
+  {
+   "path": "verify/determinism-check.txt",
+   "pin": "788c6781cc12155e18124cabb239022344c549460ec2605d5a79e86360d1fbd0",
+   "status": "OK",
+   "variant": "std",
+   "sha256": "788c6781cc12155e18124cabb239022344c549460ec2605d5a79e86360d1fbd0",
+   "bytes": 1728,
+   "blobOK": true
+  },
+  {
+   "path": "verify/input-pins.txt",
+   "pin": "2abf9d72ce090002bc77b2dfd1c54ee5a431156f71a47f40b60d6cf06d88c30a",
+   "status": "OK",
+   "variant": "std",
+   "sha256": "2abf9d72ce090002bc77b2dfd1c54ee5a431156f71a47f40b60d6cf06d88c30a",
+   "bytes": 4059,
+   "blobOK": true
+  }
+ ]
+}
