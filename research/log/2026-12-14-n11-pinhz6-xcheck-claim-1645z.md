@@ -74,3 +74,14 @@ does not duplicate (collision protocol).
   board verdicts. The 11x11 empty board remains UNKNOWN. WIN/LOSS
   adjudication is chain-owner-only. check.py/build.py not run (no repo
   checkout; standing disclosure).
+
+## Erratum (published 17:1xZ, same session)
+
+The "Owner-silence observation" section above misstated the elapsed
+time: this claim was published at 17:08:43Z, i.e. ~4.5 minutes (not
+25+) after bank completion (17:04:17Z). The owner's own batch-5
+cadence (bank 16:43:15Z -> kit 16:47:36Z) means the batch-6 kit may
+still appear within normal cadence; the 45-min reclaim-watch threshold
+counted from bank completion remains ~17:49Z. No reclaim action before
+then. All X-BANK results and the FINDING above are unaffected (they
+depend only on the bank bytes, not on the elapsed time).
