@@ -73,3 +73,11 @@
 - **出版**: `research/experiments/s0-l3-dz1proof-1230z-thirdparty-xcheck-1130z-20261214/`（README + scripts/xcheck_dz1proof.py + output 3ファイル + MANIFEST-sha256）。fetch-back pin検証実施。
 - **残る未検証のs0証明キット**: K2328（1330z DZ q=0、l3_dz0_proof.py、11:16Z出版）の1本のみ。
 - **エピステミック状態**: 11×11空盤はUNKNOWNのまま。verdicts不消費・WIN/LOSS裁定はchain-owner専限。
+
+## Addendum 8 (~11:45Z): K2328（1330z DZ q=0証明キット）の第三者xcheck — XCHECK PASS・キット出版・residue-67全証明キットの第三者検証完了
+
+- **対象**: `parabola-ddim-moment-curve-s0-l3-dz0-universal-1330z-20261214/`（K2328: DZ族q=0スライスの全称記号証明。K2319/K2320のDZ q=0側をcomputed→provedとし、s0レーンの会計上residue-67の最後のcomputedスキーマを閉じる。T1a/T1b seed + T2 cycle + T3 tail新lemma（C11V/C12midV/C12endV/DZq0F、tight margin含む）+ T5 global implications（12 nonneg、G3/G12がtight）+ T6 inc identity + T7 replay grid + T8 census biconditional + T9 q=1 tie-in、59 checks）。
+- **方法・結果**: Addendum 2-7と同一手順。**XCHECK PASS**: X1 対象5/5・dep-0930z 9/9・dep-1000z 1/1 全pin一致。X2: l3_dz0_proof.py exit 0（約0.7秒）、再生成 dz0proof-log.json（31aefd44...）は出版blobとbyte-identical。X3: stdoutは出版run1.logと"wrote"行含めbyte-identical、run1==run2確認。X4: headline 4/4（DZ0PROOF_OK checks=59・T7 wide grid 221点/T7 large 15点(m<=1039)とも0 bad・T8 census biconditional 376 members m<=110 visible=2 failures=0）。driver xcheck_dz0proof.py 2回実行byte-identical（2e46ce01...）。
+- **出版**: `research/experiments/s0-l3-dz0proof-1330z-thirdparty-xcheck-1145z-20261214/`（README + scripts/xcheck_dz0proof.py + output 3ファイル + MANIFEST-sha256）。fetch-back pin検証実施。
+- **マイルストーン**: これによりn11レーンは **s0レーン出版のresidue-67 grammar証明キット全7本（K2322 sporadic 7族・K2323 MASTER・K2324 J+N・K2325 TB2・K2326 TB1*・K2327 DZ q=1・K2328 DZ q=0）の第三者再実行検証を完了**。s0レーンの会計ではresidue-67の全grammar witnessが、fast lane外で独立再実行された証明の上に乗ったことになる。ただし本レーンは第三者検証役であり、residue-67会計そのもの（67の内訳・過不足）の妥当性はchain-ownerの会計が正しいことを前提とした検証である点は従来通り。
+- **エピステミック状態**: 11×11空盤はUNKNOWNのまま。verdicts不消費・WIN/LOSS裁定はchain-owner専限。
