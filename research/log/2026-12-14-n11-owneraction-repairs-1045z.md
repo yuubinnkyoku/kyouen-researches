@@ -183,3 +183,16 @@
 - **verdict**: **r2464==r1430 dup groupはFULLY-VERIFIED（two-implementation・two-context・第三者確認済み）・WIN/LOSS conflict 0**。class-6239 lane（1320z claim 6214c086でlaunch済み）のr2464将来測定は第三の独立確認となる（r2312 precedent）。
 - **出版**: xcheckキット research/experiments/n11-r2464-duppin-xcheck-thirdparty-1320z-20261214/（8ファイル・commit 0ab24377・fetch-back 8/8 string一致）。
 - **エピステミック状態**: **標準11×11空盤はUNKNOWN（不変）**。result=1はper-row df-pn gate結果で盤面verdictではない・verdicts不消費・WIN/LOSS裁定はchain-owner専限・check.py/build.py未実行（repo checkoutなし・慣例開示）・パソコン到達不可（scheduled task実行）。
+
+## Addendum 19 (1320z, third-party xcheck session): r2558 dup-pin side kit xcheck — XCHECK PASS 209 checks, 2 DOC-NOTEs
+
+- **対象キット**: research/experiments/n11-r2558-duppin-side-1330z-20261214（commit 7840099d・13:27:19Z出版・並走1330zセッションがr2558==r1415 backward pin（staged class-8247 lane）をside測定で早期discharge・claim c9ca912e 13:16:53Z出版）。キットREADMEは初回ラン（13:17-13:21Z）がテンプレート由来のstale R2464 bannerをlogに残したため、driver label修正後にfresh-cold再実行（13:21:54-13:25:49Z）で出版したことを開示（初回ランの値は同一・cleanランのみ出版）。
+- **X1 transport**: 22/22 sha256 OK（0バイト.err 4件は空ファイルsha256 pin方式）。
+- **X2 出版verifier再実行**: R2558DUPPIN_OK checks=75 BAD=0・2回byte-identical・出版verify-run1/2.txt（sha256 57dc0810…）と完全一致。
+- **X3 独立実装 xcheck_r2558duppin.py**: **XCHECK_R2558DUPPIN_OK checks=209 BAD=0・2回byte-identical**（sha256 954212f9…）。ARMED値は167th-class5160 lane mount原典raws（r1415.done・pp1-4・third.A/B）から独立再読込: gate 4/4 WIN(1) @4,318,696 @15M node-exact・third pair 1 @5,010,375 pair-identical・secondary 2,788,918・ttOverwrites 938,372・clean。kit gate/thirdはlane原典と全フィールド一致（row idとwallSを除く）・kit witnessはlane r1415.third.A原典とbyte-identical・kit input CSVはlane r1415.input.csvとbyte-identical・done marker 2件もlane原典とbyte-identical・bank provenance 10/10。
+- **X2b**: 92nd host duplicate-key map（commit 27f37f90）のgroup 1153485897669279744,0,2,1415:5160;2558:8247,0,, とworklist再導出が双方向一致（reference/dupkey-map-r445end-hit.txtにverbatim pin）。
+- **X7**: claim出版13:16:53Z < 初回ラン13:17Z < 出版ランSTART 13:21:54Z（claim-before-measure順序は両ランで成立）・タイムライン整合（gate 110s ≥ Σwall 107s・third 125s ≥ ΣwallS 113.03s）・log衛生OK。
+- **DOC-NOTE 2件（非ブロッキング・いずれもdocのみ）**: ①verify_r2558_duppin.pyがr2464テンプレート由来のstaleラベルを保持（"S4 row id 2464"・"S4b witness row id 1430"・変数g2464——検査値自体は正しい: ta[1]=='2558'・w[1]=='1415'）②measure_r2558.shのWORK=/home/user/kwork/n2464もstale（無害なscratch dir名）。README開示の初回stale bannerと同型のテンプレートコピー痕跡。chain ownerのfold時原地修正候補。
+- **verdict**: **r2558==r1415 dup groupはFULLY-VERIFIED（two-implementation・two-context・第三者確認済み）・WIN/LOSS conflict 0**。class-8247 lane（1335z claim b30c025aでlaunch済み）のr2558将来測定は第三の独立確認となる（r2312 precedent）。
+- **出版**: xcheckキット research/experiments/n11-r2558-duppin-xcheck-thirdparty-1320z-20261214/（8ファイル・commit b4f19ee8・fetch-back 8/8 string一致）。
+- **エピステミック状態**: **標準11×11空盤はUNKNOWN（不変）**。result=1はper-row df-pn gate結果で盤面verdictではない・verdicts不消費・WIN/LOSS裁定はchain-owner専限・check.py/build.py未実行（repo checkoutなし・慣例開示）・パソコン到達不可（scheduled task実行）。
