@@ -1810,7 +1810,7 @@
   "n59": {
    "forbidden": 45069,
    "n": 59,
-   "note": "k<=4 exhausted-none (sound 128-bit solver); k=5..11 pending; greedy min size 14 gives s(59)<=14 (minimal59.json, verified); no size-13 in 375,245 greedy trials; exhaustion chain running (para59_sound.out)",
+   "note": "k<=5 exhausted-none (sound 128-bit solver); k=6..11 pending; greedy min size 14 gives s(59)<=14 (minimal59.json, verified); no size-13 in 375,245 greedy trials; exhaustion chain running (para59_sound.out)",
    "points": 119,
    "s": null,
    "s_exact": false,
@@ -1824,6 +1824,11 @@
      "exhausted": true,
      "found": false,
      "nodes": 4466523
+    },
+    "5": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 93984604
     }
    },
    "witness_t_upper_bound": [
@@ -1917,11 +1922,22 @@
   "n62": {
    "forbidden": 52331,
    "n": 62,
-   "note": "greedy min size 14 gives s(62)<=14 (minimal62.json, verified); no size-13 in 337,893 greedy trials; exhaustion chain running (para62_sound.out)",
+   "note": "k<=4 exhausted-none (sound 128-bit solver); k=5..11 pending; greedy min size 14 gives s(62)<=14 (minimal62.json, verified); no size-13 in 337,893 greedy trials; exhaustion chain running (para62_sound.out)",
    "points": 125,
    "s": null,
    "s_exact": false,
-   "searches": {},
+   "searches": {
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 201096
+    },
+    "4": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 5439462
+    }
+   },
    "witness_t_upper_bound": [
     -55,
     -37,
@@ -1937,6 +1953,31 @@
     43,
     44,
     58
+   ]
+  },
+  "n63": {
+   "forbidden": 54915,
+   "n": 63,
+   "note": "greedy min size 14 gives s(63)<=14 (minimal63.json, verified); no size-13 in 317,723 greedy trials; exhaustion chain running (para63_sound.out)",
+   "points": 127,
+   "s": null,
+   "s_exact": false,
+   "searches": {},
+   "witness_t_upper_bound": [
+    -63,
+    -50,
+    -46,
+    -33,
+    -11,
+    -6,
+    13,
+    28,
+    32,
+    34,
+    38,
+    53,
+    54,
+    57
    ]
   }
  }
