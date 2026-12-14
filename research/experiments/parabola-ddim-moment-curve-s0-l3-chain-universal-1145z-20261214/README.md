@@ -118,6 +118,23 @@ The B5 census-window boundary m=110 is thus the PROVED life end of
 the last finite-life general-slice chain.  K2330's other parts (ray
 structure, stabilization profile) are untouched and not re-claimed.
 
+K2315 (Theorem PP, 0615z): the general slice (m >= 2k+3) coincides
+exactly with PP's d=1 column.  PP's grammar for P(k,1) -- entry
+(0,0),(1,1) then r-loop (1,1)^(k-1), k+1 pushes -- IS G_k, and
+P(k,1) = A(k), inc (k+1)(2m-2k) = 2(k+1)(m-k), window
+m <= k(k+1)/(k-9) (the K2315+K2310 VIS value at d=1).  Those
+general-slice claims were already proved universal there; this
+kit re-proves them on an independent machine and its R1 replay
+grid cross-checks them finitely.  NEW here, all outside PP's
+domain (PP proves only positive reachability for m >= 2k+3): the
+completion biconditional C with the full stuck-state
+classification S, the boundary slice m = 2k+2 (F2, window
+k <= 18), and the degenerate slice m = 2k (F4, inc 2k^2+16k,
+window k <= 12).  The degenerate F4(k) is census-visible for
+k <= 12 (inc 2k^2+16k <= 40k), connecting to the 4-block census
+leftover decompositions K2331/K2333 (finite census side); the
+universal grammar-side reachability is proved here.
+
 ## Reproduction
 
     cd research/experiments/parabola-ddim-moment-curve-s0-l3-chain-\

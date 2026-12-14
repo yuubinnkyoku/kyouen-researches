@@ -16,6 +16,9 @@ relations:
   - type: depends_on
     target: K2310
     note: "Theorem VIS の census意味論（census=inc の sublevel set、可視性⟺inc≤cap 20m、incは状態量）の上に可視性主張を置く。ステップinc≥4が全段階で機械検証されているため累積incは単調増加で終状態が最大。"
+  - type: related
+    target: K2315
+    note: "一般スライス（m≥2k+3）の終状態・ステップinc・総inc・可視窓は Theorem PP の d=1 列（T列）と厳密に一致する: P(k,1) に至る PP の文法（entry (0,0),(1,1) + r-loop (1,1) を k-1 回、計 k+1 push）は G_k と同一で、P(k+1)=A(k)、inc (k+1)·1·(2m-2k)=2(k+1)(m-k)、可視窓 m≤k(k+1)/(k-9) は K2315+K2310 (VIS) の d=1 値。この部分は K2315 で既に全称証明済み（本項は独立機械での再証明、R1 replay が有限側で整合）。K2332 の新規部分は K2315 の領域（m≥2k+3 の正方向到達のみ）の外側: 完走双条件 C と停滞状態分類 S、境界スライス m=2k+2（F2・窓 k≤18）、縮退スライス m=2k（F4・inc 2k²+16k・窓 k≤12）。"
 artifacts:
   - path: research/experiments/parabola-ddim-moment-curve-s0-l3-chain-universal-1145z-20261214/scripts/l3_chain.py
     role: verifier
@@ -37,6 +40,10 @@ artifacts:
 ## 命題
 
 冒頭titleのとおり。文法は push-chain 形式 (i≤j≤i+2, i広義単調) の最も基本的な形で、K2330/K2331 がcensus残差の文法構造の基本要素として観測した族のうち、単一パラメータkのもの。
+
+## 先行結果との関係
+
+一般スライス（m≥2k+3）の終状態 A(k)・ステップinc・総inc・可視窓は Theorem PP（K2315）の d=1 列（T列）と厳密に一致する: P(k,1) に至る PP の文法（entry (0,0),(1,1)、r-loop (1,1) を k-1 回、計 k+1 push）は G_k と同一で、P(k,1)=A(k)、inc=(k+1)·1·(2m-2k)=2(k+1)(m-k)、可視窓 m≤k(k+1)/(k-9) は K2315 と K2310 (VIS) の d=1 値である。よって一般スライスの主張は K2315 で既に全称証明済みであり、本項はそれを独立の機械で再証明し、R1/R2 の有限replayが整合を確認した。本項の新規寄与は K2315 の領域（m≥2k+3 の正方向到達）の外側にある: 完走双条件 C（m≤2k+1・m≠2k での非完走）と停滞状態の完全分類 S、境界スライス m=2k+2（F2・窓 k≤18）、縮退スライス m=2k（F4・inc 2k²+16k・窓 k≤12）。縮退 F4(k) は k≤12 で inc 2k²+16k≤40k より census 可視であり、4ブロック残差の有限census分解（K2331/K2333）と接続する（文法側からの全称到達証明は本項が提供）。
 
 ## 対象範囲
 
