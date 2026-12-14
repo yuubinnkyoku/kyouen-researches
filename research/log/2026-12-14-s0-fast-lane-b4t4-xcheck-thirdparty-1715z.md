@@ -94,3 +94,49 @@ Epistemic note: independent finite-oracle verification, not a new
 proof; K2344 remains universal by its own proof machine, now
 cross-checked end-to-end (the 4th xcheck of the series, after
 1455z/1645z and the pin-horizon batches).
+
+
+## Outcome 2 (1730z): cap-slice Pell audit of the B4T series published
+
+Follow-up to Outcome 1 / Finding 1: classified every published cap
+intercept of the eight-family B4T template series by INTEGER-SLICE
+factorization type.
+Kit: research/experiments/parabola-ddim-moment-curve-s0-cap-slice-pell-audit-1730z-20261214/
+Verifier: scripts/cap_pell_audit.py -- PELLAUDIT_OK checks=9744
+failures=0; two runs byte-identical (stderr empty); < 0.1 s; zero
+import (same independent protocol core as the 1455z/1645z/1715z
+xchecks); 8 dependency READMEs hash-pinned in MANIFEST-sha256.
+
+Results (all machine-checked):
+- Type A (factored, re-verified): K2340/K2341/K2342-F3/K2343-F1;
+  Type A' (semi-factored bracket): K2338.
+- Type B (slice-irreducible, NEGATIVE-discriminant certificates):
+  K2337 (disc_b = -3e(e+4) < 0, disc_e = -3b^2-6b+1 < 0) and
+  K2339 (disc_b = -8f^2-40f+4 < 0, disc_e = -8b^2-16b+1 < 0). A
+  negative discriminant forbids rational-root factorization on
+  EVERY integer slice: no Pell phenomenon is possible, and the
+  published "non-factored" prose of both kits is slice-tight.
+- Type C (Pell-slice-factored, unique in the series): K2344. Both
+  discriminants reduce to k^2-3u^2 = -2 (u = 2e+1 resp. u = 2b+5);
+  the positive solution orbit (1,1)(2+sqrt3)^n gives factored
+  slices in BOTH directions:
+  - e-slices e = 0,1,5,20,76,285,1065,3976,...:
+    Q4(b,5) = (b+4)(b+23), Q4(b,20) = (b+8)(b+79);
+  - b-slices b = 3,18,74,283,1063,3974,14838,...:
+    Q4(3,e) = (e+2)(e+21), Q4(18,e) = (e+6)(e+77),
+    Q4(74,e) = (e+21)(e+286).
+  The b-direction is NEW (the 1715z finding covered only e).
+- Census relevance is total: all 4 census-visible K2344 pairs sit
+  on factored slices ((2,1),(3,1),(4,1) on e=1; (3,1),(3,2) on
+  b=3); every other Pell slice is universally dead (Gfun < 0).
+  Census impact: none.
+- Guard rule for future kits: "non-factored over Q[params]" does
+  NOT imply non-factored integer slices; slice-tight certificates
+  need negative discriminants (or an explicit Pell-orbit exclusion).
+
+Epistemic note: algebraic audit of published cap claims
+(machine-checked finite grids + discriminant identities + Pell
+orbit verified on u <= 20001; classical orbit completeness
+disclosed, not re-proved). No new universal game-theoretic claim.
+K2339 (b4t9-universal-1445z) remains the only B4T family without
+a full third-party xcheck (next fast-lane candidate).
