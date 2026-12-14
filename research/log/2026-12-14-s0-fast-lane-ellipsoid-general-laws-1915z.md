@@ -110,6 +110,65 @@ caught by the pin checks themselves on the first run and
 fixed before publication (the C15 / e47c6c lesson: pins are
 copied from machine output, and the pin check is the guard).
 
+## Outcome 2 (1915z): the 3-D wedge parametrized, both wedge intersections re-derived (K2356)
+
+**WEDGEPARAM_OK checks=88 failures=0**, three runs
+byte-identical (stdout / stderr empty / output JSON), < 1 s
+per run, zero import, exact integer/Fraction arithmetic.
+Kit published at
+`research/experiments/parabola-ddim-moment-curve-s0-l3-wedge-parametric-1915z-20261214/`,
+K item `research/knowledge/items/K2356-wedge-parametric.md`,
+cross-walk Addendum 65.  This settles K2351 next-task (b),
+the last open structural task of the ellipsoid series.
+
+- **W0 (the parametrization)**: the K2338 kit's wedge
+  {b >= d+1, d >= 2, 1 <= f <= d-1} and the K2344-OL kit's
+  wedge {b >= e+1, e >= 2, 1 <= f <= e-1} are THE SAME
+  half-space system in different coordinate names:
+  W = {x in Z^3 : x1 >= x2+1, x2 >= 2, 1 <= x3 <= x2-1}.
+  The wedge is the common encoding of the B4T visible-corner
+  geometry, NOT instance-specific; its unique vertex (all
+  four inequalities tight) is the W-minimum (3,2,1); the
+  four one-step violations are outside W; the small-box
+  census matches the closed count (56 in [1,8]^3).
+- **W1 (K2338, re-derived end to end)**: c=(0,1,2), alpha=1,
+  e+ = 110, identity on a 15^3 grid (both paths), |S| = 2491,
+  unique maximizer (0,1,2).  NEW: S intersect W = EXACTLY
+  the 14 visible corner points, byte-equal to the published
+  fw-log.json W2 list (coordinates, m_corner, g, order);
+  wedge max 90 at the W-minimum (3,2,1); exactly one g=0
+  point on the wedge, (6,4,1).
+- **W2 (K2344-OL, re-derived end to end)**: c=(-1/2,1,2),
+  alpha=2, e+ = 259/2, published identity 4g = 518 - w^T M w
+  on a grid, |S| = 1990 (parity sublattice of the proved
+  ball), lattice max 128 at the six published points.  NEW:
+  S intersect W = EXACTLY (3,2,1) (g=54, m=17, inc=286) and
+  (4,2,1) (g=6, m=19, inc=374), coordinates-and-m byte-equal
+  to the b4t4_output.json r2c visible_4block; wedge max 54
+  at the W-minimum; the 108-point g=0 shell is disjoint
+  from W.
+- **W3 (structure, finite observations, NOT claimed as
+  theorems)**: both wedge argmaxes are the W-minimum
+  (3,2,1); wedge cost 20 (K2338) and 74 (K2344-OL); the
+  K2338 wedge g-profile in the published lexicographic
+  order has exactly three upward transitions, all of the
+  shape "from a larger-d point to the next-b point with
+  d=2" (54->58, 12->36, 0->10), the 14 g values pairwise
+  distinct; the b-monotone column g(b,2,1) = 108-2b^2
+  (K2346 W1) holds on the five d=2,f=1 wedge points; the
+  K2344-OL second point is at L1 distance 1 from the
+  vertex with a g drop of 48.
+
+Self-disclosure (Outcome 2): the first verifier draft
+predicted a g-monotone lexicographic profile and FAILED its
+own check on the first run; the data showed exactly three
+upward transitions, and the check was corrected to assert
+that pattern instead (the check caught the wrong
+prediction, not a published-record mismatch).  A tuple/list
+type mismatch in the fw-log comparison was also caught by
+the kit's own byte-equality check and fixed before
+publication.
+
 FINDINGS: none.  All hand-computed values (the eight-row
 table, the theorem identities, the battery denominators)
 were confirmed by the verifier on the first run; the two pin
