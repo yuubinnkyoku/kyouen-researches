@@ -34,6 +34,14 @@ S  (stuck states)
                           block1 = (s,s) is a single point (x == y);
      m = 2j   (k >= j+1): stalls at F4(j), block1 = (j,j);
      m = 1:             stalls at the seed, block0 = (0,0).
+S2 (stuck census visibility; 1220z in-place extension)
+     stuck total incs:  odd 2s(s+2);  even 2j^2+16j (= the degenerate
+     completion inc, already proved);  m=1: 0.
+     census(20m) membership:  odd iff s <= 18 (m <= 37);
+     even iff j <= 12 (m <= 24);  m=1 always visible.
+     Corollary: for every m >= 38 the push-chain family contributes
+     NO stuck state to census(20m) -- all its census-visible states
+     at m >= 38 are completed finals within their V windows.
 
 Machine checks in this file:
   L1  seed step  W -> A(0)                     universal, m >= 3
@@ -48,12 +56,18 @@ Machine checks in this file:
   D4     norm identities norm(final) - norm(W) == closed forms
          (independent of D1-D3)
   D5-D7  cap identities + per-k window checks (k <= 60, disclosed)
+  D8-D10 (S2) stuck inc telescope 2s(s+2) + norm identity + cap gap
+         2(s(18-s)+10) and monotonicity g(s+1)-g(s) = 17-2s with
+         g(18)=10, g(19)=-9 (per-s sign sweep s <= 60, disclosed)
   R1     concrete replay on the grid k in [0,30] x m in [1,200] u
          {500,1000} with the PUBLISHED q20_extract.sym_apply:
          completion biconditional, final states, per-step and total
-         incs, norm telescope, stall states and stall depths
+         incs, norm telescope, stall states, stall depths and stall
+         totals (S2 closed forms)
   R2     census biconditional for m in [1,110]: membership <=> inc
-         <= 20m and BFS inc == closed form (published q20 bfs)
+         <= 20m and BFS inc == closed form (published q20 bfs);
+         stalled points additionally checked against the PROVED
+         stuck windows (S2)
 
 Output: prints notes, writes output/chain_output.json, final line
 CHAINPROOF_OK.  Deterministic; run twice, byte-identical.
@@ -370,6 +384,74 @@ def part_D():
     return windows
 
 
+def part_S2():
+    """S2: stuck-state total incs and census visibility windows.
+
+    D8   odd stuck inc telescope: 2m + sum_{t=0}^{s-2}(2m-4t-4)
+         at m = 2s+1  ==  2s(s+2)                        (s >= 1)
+    S2a  the odd stuck state IS A(s-1) at m = 2s+1 (consistency with L5)
+    D9   norm identity: norm(stuck) - norm(W) == 2s(s+2) at m = 2s+1
+         (independent of D8)
+    D10  cap algebra: 20(2s+1) - 2s(s+2) == 2(s(18-s)+10);
+         monotonicity identity g(s+1)-g(s) = 17-2s with g(18) = 10 > 0
+         and g(19) = -9 < 0, g concave (parabola opening downward),
+         => odd stuck census-visible iff s <= 18 (universal; the
+         per-s sign sweep s in [1,60] is a disclosed finite check of
+         the proved identity, mirroring D5b)
+    Even stuck (m = 2j, k >= j+1): the stuck state IS F4(j); its inc
+    2j^2+16j and window j <= 12 are D3/D4c/D7, already proved.
+    m = 1: the seed is skipped, total inc 0 <= 20, always visible.
+    """
+    # D8 odd stuck inc telescope
+    tot = Mv() * C(2) + sum_shift(Sv() - C(1), Mv() * C(2) - C(4),
+                                  C(-4), 3)
+    tot2 = subst(tot, 0, C(2) * Sv() + C(1))
+    ok(tot2 == Sv() * (Sv() + C(2)) * C(2),
+       "D8: odd stuck telescope at m=2s+1 != 2s(s+2)")
+    CHECKS[0] += 1
+    # S2a the odd stuck state is A(s-1) at m = 2s+1
+    stuck = ((C(-1), Sv() - C(2)), (Sv(), Sv()),
+             (Sv() + C(2), Mv() * C(4)))
+    stuck_m = subst_state(stuck, 0, C(2) * Sv() + C(1))
+    a_sm1 = subst_state(subst_state(A_FORM, 3, Sv() - C(1)),
+                        0, C(2) * Sv() + C(1))
+    ok(stuck_m == a_sm1,
+       "S2a: odd stuck state != A(s-1) at m=2s+1")
+    CHECKS[0] += 1
+    # D9 norm identity (independent of D8)
+    nw = subst(NORM_W, 0, C(2) * Sv() + C(1))
+    ok(norm_state(stuck_m) - nw == Sv() * (Sv() + C(2)) * C(2),
+       "D9: norm(stuck) - norm(W) at m=2s+1 != 2s(s+2)")
+    CHECKS[0] += 1
+    # D10 cap algebra + monotonicity
+    gap = subst(Mv() * C(20), 0, C(2) * Sv() + C(1)) - (
+        Sv() * (Sv() + C(2)) * C(2))
+    ok(gap == (Sv() * (C(18) - Sv()) + C(10)) * C(2),
+       "D10: odd stuck cap gap != 2(s(18-s)+10)")
+    CHECKS[0] += 1
+    g = Sv() * (C(18) - Sv()) + C(10)
+    ok(subst(g, 3, Sv() + C(1)) - g == C(17) - Sv() * C(2),
+       "D10: monotonicity identity g(s+1)-g(s) != 17-2s")
+    CHECKS[0] += 1
+    ok(subst(g, 3, C(18)) == C(10) and subst(g, 3, C(19)) == C(-9),
+       "D10: g(18) != 10 or g(19) != -9")
+    CHECKS[0] += 1
+    # disclosed finite sign sweep s in [1,60] (mirrors D5b)
+    for s in range(1, 61):
+        gs = subst(g, 3, C(s))
+        pos = all(v >= 0 for v in gs.c.values())
+        ok(pos == (s <= 18),
+           "S2 sweep: s=%d sign/window mismatch" % s)
+        CHECKS[0] += 1
+    note("S2: stuck incs proved (odd 2s(s+2) by the D8 telescope and "
+         "independently the D9 norm identity; even 2j^2+16j and m=1 "
+         "zero already proved); odd stuck census-visible iff s <= 18 "
+         "(cap gap 2(s(18-s)+10), monotonicity 17-2s, g(18)=10, "
+         "g(19)=-9), even iff j <= 12 (D7), m=1 always; corollary: no "
+         "push-chain stuck state in census(20m) for m >= 38")
+    return {"odd_window_s": 18, "even_window_j": 12}
+
+
 def _norm_conc(st):
     return sum(x * x for lo, hi in st for x in range(lo, hi + 1))
 
@@ -437,6 +519,15 @@ def replay(k, m):
     return True, steps, total, st, None
 
 
+def _pred_stuck_vis(m):
+    """Proved census visibility of the stuck state (S2: D10/D7)."""
+    if m == 1:
+        return True
+    if m % 2 == 1:
+        return (m - 1) // 2 <= 18
+    return m // 2 <= 12
+
+
 def part_R(windows):
     """R1 concrete replay grid; R2 census biconditional (m <= 110)."""
     n_pts = 0
@@ -473,20 +564,24 @@ def part_R(windows):
                     elif vis and cen[st] != total:
                         bad += 1
             else:
-                # stalled: check the predicted stall state and depth
+                # stalled: check the predicted stall state, depth and
+                # total inc (S2 closed forms)
                 if m == 1:
-                    if st != W_blocks(1) or where != "seed":
+                    if (st != W_blocks(1) or where != "seed"
+                            or total != 0):
                         bad += 1
                 elif m % 2 == 1:
                     s = (m - 1) // 2
                     exp = ((-1, s - 2), (s, s), (s + 2, 4 * m))
-                    if k < s or st != exp or len(steps) != s:
+                    if (k < s or st != exp or len(steps) != s
+                            or total != 2 * s * (s + 2)):
                         bad += 1
                 else:
                     j = m // 2
                     exp = ((-1, j - 2), (j, j), (j + 2, 8 * j - 1),
                            (8 * j + 1, 8 * j + 1))
-                    if k < j + 1 or st != exp or len(steps) != j + 1:
+                    if (k < j + 1 or st != exp or len(steps) != j + 1
+                            or total != 2 * j * j + 16 * j):
                         bad += 1
                 if m <= MHI:
                     n_census += 1
@@ -495,14 +590,17 @@ def part_R(windows):
                         bad += 1
                     elif total <= 20 * m and cen[st] != total:
                         bad += 1
+                    if (st in cen) != _pred_stuck_vis(m):
+                        bad += 1
     ok(bad == 0, "R: %d mismatches of %d grid points" % (bad, n_pts))
     note("R1: replay grid k in [0,%d] x m in [1,200]u{500,1000} "
          "(%d points): completion biconditional, final states, per-step "
-         "incs, totals, norm telescopes, stall states/depths all match "
-         "the proved forms (0 mismatches)" % (KHI, n_pts))
+         "incs, totals, norm telescopes, stall states/depths/totals "
+         "all match the proved forms (0 mismatches)" % (KHI, n_pts))
     note("R2: census biconditional on m in [1,110] (%d stalled or "
          "completed points checked): membership <=> inc <= 20m, BFS inc "
-         "== closed form (0 mismatches); %d visible finals on the grid"
+         "== closed form, stalled points also match the PROVED stuck "
+         "windows (0 mismatches); %d visible finals on the grid"
          % (n_census, n_vis))
     return {"grid_points": n_pts, "census_points": n_census,
             "visible_finals": n_vis, "mismatches": bad}
@@ -522,6 +620,8 @@ def main():
     lemma_C4()
     print("== D: telescopes, norms, cap algebra ==")
     windows = part_D()
+    print("== S2: stuck incs + census visibility ==")
+    part_S2()
     print("== R: replay grid + census ==")
     rrep = part_R(windows)
     # window table (k <= 30) derived from the proved cap identities
@@ -565,19 +665,35 @@ def main():
                 "m=2j,k>=j+1": "F4(j), block1=(j,j)",
                 "m=1": "W(1), block0=(0,0)",
             },
+            "stuck_visibility": {
+                "odd_m=2s+1": {"inc": "2s(s+2)",
+                                "cap_gap": "2(s(18-s)+10)",
+                                "visible_iff": "s <= 18 (m <= 37)"},
+                "even_m=2j": {"inc": "2j^2+16j",
+                              "cap_gap": "2j(12-j)",
+                              "visible_iff": "j <= 12 (m <= 24)"},
+                "m=1": {"inc": "0", "visible": True},
+                "corollary": ("for every m >= 38 no stuck state of "
+                              "any G_k is in census(20m); the "
+                              "family's census-visible states at "
+                              "m >= 38 are exactly its completed "
+                              "finals within their V windows"),
+            },
         },
         "lemmas": LEMMA_LOG,
         "replay": rrep,
         "windows_k_le_30": wtab,
         "epistemic": {
-            "universal": "L1-L6/C1-C4 step lemmas + D1-D7 identities "
+            "universal": "L1-L6/C1-C4 step lemmas + D1-D10 identities "
                          "are machine-checked polynomial proofs; the "
-                         "composition/induction argument is given in "
-                         "README.md",
+                         "composition/induction argument and the "
+                         "bfs budget-completeness reading are given "
+                         "in README.md",
             "finite": "R1 grid (k<=30, m<=200 u {500,1000}) and R2 "
                       "census (m<=110) are finite computations",
-            "window_sweep": "D5b per-k sweep k<=60 is a finite check of "
-                            "the proved identity",
+            "window_sweep": "D5b per-k sweep k<=60 and the S2 per-s "
+                            "sign sweep s<=60 are finite checks of "
+                            "the proved identities",
         },
     }
     with open(os.path.join(ROOT, "output", "chain_output.json"), "w",

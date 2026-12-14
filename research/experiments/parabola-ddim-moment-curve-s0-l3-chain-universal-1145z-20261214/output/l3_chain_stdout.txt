@@ -11,8 +11,10 @@ note: C3: corner m=2, k>=2: push after F4(1) sees block1 = (1,1), skipped
 note: C4: corner m=1: seed push sees block0 = (0,0), skipped
 == D: telescopes, norms, cap algebra ==
 note: D1-D4: inc telescopes and norm identities verified as exact polynomial identities; D5-D7: cap algebra verified (general (k-9)m <= k(k+1), boundary k <= 18, degenerate k <= 12)
+== S2: stuck incs + census visibility ==
+note: S2: stuck incs proved (odd 2s(s+2) by the D8 telescope and independently the D9 norm identity; even 2j^2+16j and m=1 zero already proved); odd stuck census-visible iff s <= 18 (cap gap 2(s(18-s)+10), monotonicity 17-2s, g(18)=10, g(19)=-9), even iff j <= 12 (D7), m=1 always; corollary: no push-chain stuck state in census(20m) for m >= 38
 == R: replay grid + census ==
-note: R1: replay grid k in [0,30] x m in [1,200]u{500,1000} (6262 points): completion biconditional, final states, per-step incs, totals, norm telescopes, stall states/depths all match the proved forms (0 mismatches)
-note: R2: census biconditional on m in [1,110] (3410 stalled or completed points checked): membership <=> inc <= 20m, BFS inc == closed form (0 mismatches); 2140 visible finals on the grid
-PAIRCHAIN checks=167 grid=6262 census=3410 vis=2140
+note: R1: replay grid k in [0,30] x m in [1,200]u{500,1000} (6262 points): completion biconditional, final states, per-step incs, totals, norm telescopes, stall states/depths/totals all match the proved forms (0 mismatches)
+note: R2: census biconditional on m in [1,110] (3410 stalled or completed points checked): membership <=> inc <= 20m, BFS inc == closed form, stalled points also match the PROVED stuck windows (0 mismatches); 2140 visible finals on the grid
+PAIRCHAIN checks=299 grid=6262 census=3410 vis=2140
 CHAINPROOF_OK

@@ -55,7 +55,21 @@ S  (stuck states, when not completing)
      m = 2j (k >= j+1):   stalls at F4(j), block1 = (j,j);
      m = 1 (all k):        stalls at the seed, block0 = (0,0).
 
-## Proof architecture (l3_chain.py, 167 checks, two runs
+S2 (stuck census visibility; 1220z in-place extension)
+     stuck total incs:  odd 2s(s+2) (D8 telescope + D9 norm
+     identity, doubly verified);  even 2j^2+16j (= the degenerate
+     completion inc, D3/D4c);  m=1: 0.
+     census(20m) membership:  odd stuck visible iff s <= 18
+     (m <= 37) -- cap gap 20(2s+1) - 2s(s+2) == 2(s(18-s)+10),
+     monotonicity g(s+1)-g(s) = 17-2s, g(18) = 10 > 0, g(19) =
+     -9 < 0;  even stuck visible iff j <= 12 (m <= 24) (D7: the
+     stuck state IS F4(j));  m=1 always visible.
+     Corollary: for every m >= 38 the push-chain family contributes
+     NO stuck state to census(20m); its census-visible states at
+     m >= 38 are exactly its completed finals within their V
+     windows.
+
+## Proof architecture (l3_chain.py, 299 checks, two runs
 ## byte-identical, ~1.1 s)
 
   L1  seed step    W ->(0,0)-> A(0)              universal, m >= 3
@@ -79,14 +93,21 @@ S  (stuck states, when not completing)
          2(k(k+1)-(k-9)m), 2(18-k)(k+1), 2k(12-k); per-k window edges
          verified for k <= 60 (finite sweep of the proved identity,
          disclosed as such)
+  D8-D10 (S2) stuck inc telescope 2s(s+2) at m=2s+1, S2a stuck
+         state == A(s-1) there, D9 norm identity (independent of
+         D8), D10 cap gap 2(s(18-s)+10) + monotonicity identity
+         g(s+1)-g(s) = 17-2s with g(18)=10, g(19)=-9; per-s sign
+         sweep s <= 60 (finite, disclosed, mirrors D5b)
   R1     concrete replay, grid k in [0,30] x m in [1,200] u {500,1000}
          (6,262 points) with the PUBLISHED q20_extract.sym_apply:
          completion biconditional, final states, per-step and total
-         incs, norm telescopes, stall states and stall depths all
-         match the proved forms (0 mismatches)
+         incs, norm telescopes, stall states, stall depths and stall
+         totals (S2 closed forms) all match the proved forms
+         (0 mismatches)
   R2     census biconditional, m in [1,110] (3,410 points, published
          q20_extract.bfs): membership <=> inc <= 20m and BFS inc ==
-         closed form (0 mismatches); 2,140 visible finals on the grid
+         closed form (0 mismatches); stalled points additionally
+         match the PROVED stuck windows (S2); 2,140 visible finals
 
 ## Composition argument (the induction; machine-checked steps)
 
@@ -103,9 +124,50 @@ Hence, by induction on the push index:
   m = 2 (j = 1) and m = 1: C1-C4 give the same partition.
 Collecting the cases yields C; F follows from the step targets; I
 from D1-D3 (independently D4); V from D5-D7 + K2310 semantics; S
-from L5/L6/C3/C4.  Every step lemma is a machine-checked polynomial
+from L5/L6/C3/C4; S2 from D8-D10 (odd) + D7 (even) + the bfs
+budget reading below.  Every step lemma is a machine-checked polynomial
 proof; the induction above is the only meta-level argument and uses
 only the explicitly verified domain inequalities.
+
+## S2: stuck-state census visibility (1220z in-place extension)
+
+The stuck states are reached by legal trajectories whose per-step
+incs are all >= 4 (L1-L6, machine-checked), so the cumulative inc
+is strictly increasing along the trajectory; the stuck state's
+total inc is the closed form 2s(s+2) (odd, D8 telescope + D9 norm
+identity, doubly verified), 2j^2+16j (even, D3/D4c: the stuck state
+IS the degenerate completion F4(j)), 0 (m=1).
+
+Census membership reading (meta-level, from the published bfs code):
+census(m) = bfs(m, 20m) explores every pool state with all legal
+pushes and keeps results with cumulative inc <= cap, so a state is
+in the pool IFF some legal trajectory reaches it with total inc
+<= 20m (=> direction: by construction; <= direction: induction on
+the trajectory length, using monotone cumulative incs along our
+trajectories).  inc is a state function (the norm telescope D4/D9:
+norm(st) - norm(W) == total trajectory inc), so membership is
+decidable from the closed forms alone:
+
+  odd m = 2s+1:  20m - 2s(s+2) = 2(s(18-s)+10) =: 2g(s);
+    g(s+1) - g(s) = 17 - 2s (machine-checked identity), so g is
+    strictly decreasing for s >= 9; g(18) = 10 > 0, g(19) = -9 < 0
+    (machine-checked), and g is a downward parabola, so g > 0 on
+    [1,18] and g < 0 on [19,inf):  visible iff s <= 18 (m <= 37).
+  even m = 2j:  the stuck state is F4(j), D7 gives 2j(12-j):
+    visible iff j <= 12 (m <= 24).
+  m = 1:  inc 0 <= 20:  always visible.
+
+Corollary (structural input for the large-m census canon): for
+every m >= 38, no stuck state of any G_k is in census(20m); the
+push-chain family's census-visible states at m >= 38 are exactly
+its completed finals within their V windows (general m <=
+k(k+1)/(k-9) for k >= 10, immortal k <= 9; boundary k <= 18;
+degenerate k <= 12).  This is a concrete no-new-grammar input for
+the census stabilization arguments (K2330/K2333) on this family.
+
+The per-s sign sweep (s <= 60) and the R2 stalled-point window
+checks are finite tie-ins over the proved identities, disclosed
+as such.
 
 ## Consistency with published results (no duplication)
 
@@ -158,7 +220,12 @@ checkout, fast-lane convention, disclosed).
 The theorem CHAIN is PROVED (universal): every push step, corner,
 telescope, and cap factorization is a machine-checked exact
 polynomial proof; the composition is the explicit induction above.
-R1/R2 and the D5b sweep are finite computations and are labeled as
-tie-ins, not part of the universal proof.  11x11 empty board:
-UNKNOWN, untouched; verdicts not consumed; user's computer
-unreachable (scheduled task run).
+S2 (1220z in-place extension) is PROVED: D8-D10 are machine-checked
+exact polynomial identities; the only meta-level ingredients are the
+bfs budget-completeness reading of the published census code (S2
+section) and the elementary parabola/monotonicity deduction from the
+machine-checked identities g(s+1)-g(s) = 17-2s, g(18) = 10, g(19) =
+-9.  R1/R2, the D5b sweep and the S2 per-s sign sweep are finite
+computations and are labeled as tie-ins, not part of the universal
+proof.  11x11 empty board: UNKNOWN, untouched; verdicts not consumed;
+user's computer unreachable (scheduled task run).
