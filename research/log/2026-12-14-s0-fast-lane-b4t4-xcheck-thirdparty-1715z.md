@@ -142,10 +142,57 @@ K2339 (b4t9-universal-1445z) remains the only B4T family without
 a full third-party xcheck (next fast-lane candidate).
 
 
-## Outcome 3 (1730z): CLAIM - K2339 (b4t9-universal-1445z) third-party xcheck in progress
+## Outcome 3 (1735z): K2339 (b4t9) third-party xcheck published - XCHECKB4T9_OK, FINDINGS none
 
-Claiming the full third-party xcheck of K2339 (the only B4T family
-without one; flagged in Outcome 2 / Addendum 53). Same X0-X9 layer
-structure and independent zero-import protocol core as the
-1455z/1645z/1715z xchecks. Kit will be published as
-parabola-ddim-moment-curve-s0-b4t9-xcheck-thirdparty-{HHMM}z-20261214.
+The Outcome-2 next candidate is done. Full third-party xcheck of
+K2339 (b4t9-universal-1445z, B4T9PROOF_OK checks=2603): every
+published B4T template family (K2334-K2344) now carries a
+third-party verification layer.
+Kit: research/experiments/parabola-ddim-moment-curve-s0-b4t9-xcheck-thirdparty-1735z-20261214/
+Verifier: scripts/xcheck_b4t9.py -- XCHECKB4T9_OK checks=3814
+failures=0 findings=0; two runs byte-identical (stderr empty);
+~1.7 s; zero import (the same independent protocol core as the
+1455z/1645z/1715z xchecks).
+
+Verified (all published counts reproduce exactly):
+- X0 transport 9/9 pins + kit MANIFEST internal consistency.
+- X1 R1 replay 1,666 pts: F state, per-step incs incl. the first
+  t-dependent loop inc 2m-8b-4t-20 (t = 0..f-1, the 0-indexed
+  loop variable of Q(t)->Q(t+1)), total, norm telescope, every
+  step inc >= 4.
+- X2 edges: m0-1 completes to the 3-block state, last inc 4,
+  total ON the closed form; m0-2 STALL exactly at the final
+  (2,2) push (x==y==f+4, completed 4b+f+4); E2 hi-lo identity
+  m-4b-2f-11, F valid iff m >= m0.
+- X3 cap algebra + Type-B irreducibility (both discriminants
+  negative on [1,100]; slope non-divisor Q(b,5-4b)=6b^2-34b+90>0;
+  the 1730z Pell-audit convention applied).
+- X4: immortal == {(1,1)} (constant gap 124), death law
+  floor(Q/D) 575/575 windowed pairs with m0<=110, 567 empty
+  windows, window classification G: exactly 8 windowed pairs,
+  lengths 60/28/16/10/6/3 + 6/3, NO one-point window, G(3,f)
+  kill, D<=0 only at the immortal (1,1).
+- X5: census 26,954 == published; R2 biconditional 19,000 pts
+  (576 pairs, b<=24, f<=47), 226 visible states over exactly the
+  9 pairs (1 immortal + 8 windowed).
+- X6 R3: exactly 9 T9 canon groups in b4-log (sweep [1,12]^2 --
+  0 singletons, 0 extras), all kind ray, mlo==m0 9/9, mhi==
+  predicted, inc==closed form, schema==affine F, first-relation
+  contiguous; the deg2-loo anomaly member (1,1) covered by the
+  same universal formula (a plain ray at mlo=17).
+- X7 R4 off-lattice: 234 grammars at m=100 AND m=87: 213
+  stalled / 21 completed outside / 0 reached F (robust in m).
+- X8 output/lemma-table/stdout comparison: all fields
+  reproduce (16 lemma keys, every inc string, L10 corner
+  4b+2(f-1)+13 == m0 TIGHT).
+
+FINDINGS: none (contrast: the 1715z B4T4 xcheck carried 2
+DOC-NOTEs; the K2339 README's per-step description, window
+tables, the 19,000-point R2 extent and the 575/567 death-sweep
+split are all exactly right).
+
+Epistemic note: independent finite-oracle verification, not a new
+proof; K2339 remains universal by its own proof machine, now
+cross-checked end-to-end. 11x11 empty board UNKNOWN; verdicts
+not consumed; check.py/build.py not run (no repo checkout,
+fast-lane convention).
