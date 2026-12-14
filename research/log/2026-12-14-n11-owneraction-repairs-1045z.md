@@ -89,3 +89,11 @@
 - **意義**: Addendum 8で「会計そのものはchain-owner前提」と留保していた点を解消。residue-67閉包は(a)各familyの全称記号証明（K2322〜K2328、全て本レーンがxcheck済み）と(b)閉包会計そのもの（K2329、今回xcheck）の両方について、fast lane外での独立再実行が完了。
 - **出版**: `research/experiments/s0-closure-audit-1400z-thirdparty-xcheck-1155z-20261214/`（README + scripts/xcheck_closure.py + output 3ファイル + MANIFEST-sha256）。fetch-back pin検証実施。
 - **エピステミック状態**: 11×11空盤はUNKNOWNのまま（residue-67閉包はcensus scope m<=110の被覆証明であり、11×11の勝敗とは無関係）。verdicts不消費・WIN/LOSS裁定はchain-owner専限。
+
+## Addendum 10 (~11:35Z): DZ mscan sharpnessキット（1120z、COMPUTED）の第三者xcheck — XCHECK PASS・キット出版
+
+- **対象**: `s0-l3-dz-mscan-sharpness-1120z-20261214/`（DZ grammarの対角外厳密性m-scan + census shape完全性。K2327/K2328の全称証明が「対角上の到達可能性」しか言わない残していたsharpnessエビデンスのgapを埋めるCOMPUTED証拠。S1: w,p∈[1,15]・m<220でq1 shapeはm*=w(p+2)+2、q0 shapeはm*=w(p+2)-1でちょうどヒット・他では0違反（217 tuples）。S2: m∈[2,110]の全censusでdz-shapeは25状態すべてon-diagonal member・visible memberのcensus漏れ0）。
+- **方法・結果**: 同一手順。**XCHECK PASS**: X1 対象5/5（manifest散文ヘッダ4行はskip）・dep-0930z 9/9・dep-1000z 1/1。X2: dz_mscan.py exit 0（約5.7秒）、再生成 dzmscan-log.json（13d71bea...）は出版blobとbyte-identical。X3: stdout byte-identical（本キットのrun logに"wrote"行なし）・run1==run2。X4: headline 3/3。driver 2回実行byte-identical（c2fa83e1...）。
+- **driver側バグの開示**: 初版driverは対象manifestの'#'なし散文ヘッダ4行をpin行と誤解析し4件のphantom MISSINGで一時FAIL。pin行を64-hex厳密判定するようdriverを修正（repo欠陥ではなくdriver側解析バグ）。修正版を出版。以後のxcheck driverはこの判定を標準とする。
+- **出版**: `research/experiments/s0-dzmscan-1120z-thirdparty-xcheck-1130z-20261214/`（README + scripts/xcheck_dzmscan.py + output 3ファイル + MANIFEST-sha256）。fetch-back pin検証実施。
+- **エピステミック状態**: 対象はCOMPUTED有限スキャン証拠のまま（証明への格上げなし）。11×11空盤はUNKNOWNのまま。verdicts不消費・WIN/LOSS裁定はchain-owner専限。

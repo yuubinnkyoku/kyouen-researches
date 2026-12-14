@@ -1,0 +1,10 @@
+X1 transport integrity (MANIFEST-sha256 pins vs local blobs)
+  dzmscan-1120z target kit: ok=5 mismatch=0 missing=0 (prose header rows skipped: 4)
+  dep-0930z (9 files): ok=9 mismatch=0 missing=0
+  dep-1000z (1 files): ok=1 mismatch=0 missing=0
+X2 DZMSCAN: independent re-run of scripts/dz_mscan.py
+  exit=0 machine_log=IDENTICAL (sha256 13d71bea4882...)
+  stdout_vs_published=IDENTICAL published_run1==run2=OK
+  headlines: 3/3 present
+XCHECK PASS
+wrote /home/user/kwork/s0-dzmscan-1120z-thirdparty-xcheck-1130z-20261214/output/xcheck-log.json
