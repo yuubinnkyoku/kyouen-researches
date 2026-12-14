@@ -817,7 +817,7 @@
   "n37": {
    "forbidden": 11034,
    "n": 37,
-   "note": "k<=5 exhausted-none (sound 128-bit solver); k=6..10 pending; greedy min size 11 gives s(37)<=11 (minimal37.json, verified); no size-10 in 1,329,366 greedy trials",
+   "note": "k<=6 exhausted-none (sound 128-bit solver); k=7..10 pending; greedy min size 11 gives s(37)<=11 (minimal37.json, verified); no size-10 in 1,329,366 greedy trials",
    "points": 75,
    "s": null,
    "s_exact": false,
@@ -836,6 +836,11 @@
      "exhausted": true,
      "found": false,
      "nodes": 9100130
+    },
+    "6": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 95243197
     }
    },
    "witness_t_upper_bound": [
@@ -850,6 +855,44 @@
     24,
     33,
     35
+   ]
+  },
+  "n38": {
+   "forbidden": 11959,
+   "n": 38,
+   "note": "k<=5 exhausted-none (sound 128-bit solver); k=6..10 pending; greedy min size 11 gives s(38)<=11 (minimal38.json, verified); no size-10 in 1,145,607 greedy trials",
+   "points": 77,
+   "s": null,
+   "s_exact": false,
+   "searches": {
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 47320
+    },
+    "4": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 780468
+    },
+    "5": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 10397350
+    }
+   },
+   "witness_t_upper_bound": [
+    -30,
+    -26,
+    -21,
+    -16,
+    0,
+    10,
+    12,
+    13,
+    15,
+    19,
+    21
    ]
   }
  }
