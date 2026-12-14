@@ -1,0 +1,69 @@
+T1-T3: lemmas + seams
+ok: S0: valid, apply exact, inc=(2)*m >= 4
+ok: Smid: valid, apply exact, inc=(2)*m >= 4
+ok: seam S0post == Smidpre(b=0) (polynomial equality)
+ok: seam Smidpost(b) == Smidpre(b+1) (polynomial equality)
+ok: seam Smidpost(p-1) == Seed(p) (polynomial equality)
+ok: seam Seed(p) == B_1 == C11pre(c=1) (polynomial equality)
+ok: T1a seed (w >= 2): S0 + Smid(s in [0,p-1]) + 3 seams
+ok: S0deg: valid, apply exact, inc=(4)*1 >= 4
+ok: Smidlast: valid, apply exact, inc=(2)*1 + (2)*p >= 4
+ok: Slast: valid, apply exact, inc=(10)*1 + (10)*p >= 4
+ok: seam S0post(m:=p+1) == Smidpre(b=0, m:=p+1) (polynomial equality)
+ok: seam Smidpre(b:=p-2, m:=p+1) == Smidlastpre (polynomial equality)
+ok: seam Smidpost(b:=p-3, m:=p+1) == Smidlastpre (polynomial equality)
+ok: seam S0post(m:=3, p:=2) == Smidlastpre(p:=2) (polynomial equality)
+ok: seam Smidlastpost == Slastpre (polynomial equality)
+ok: seam S0degpost == Slastpre(p:=1) (polynomial equality)
+ok: T1b w=1 seed slice: S0deg + Smidlast + Slast + 6 seams (same slice as TB1* w=2, K2326)
+ok: C11: valid, apply exact, inc=(-4)*rho + (-2)*p*rho + (2)*m >= 4
+ok: C12mid: valid, apply exact, inc=(-4)*rho + (-2)*p*rho + (2)*m >= 4
+ok: C12end: valid, apply exact, inc=(-4)*rho + (-2)*p*rho + (2)*m >= 4
+ok: seam C11post == C12midpre(b=1) (polynomial equality)
+ok: seam C12midpost(b) == C12midpre(b+1) (polynomial equality)
+ok: seam C12midpost(p-1) == C12Endpre (polynomial equality)
+ok: seam C12endpost == B_{c+1} == C11pre(c+1) (polynomial equality)
+ok: T2 cycle: C11 + C12mid(b in [1,p-1]) + C12end + 4 seams; c in [1, w-2]
+ok: seam C12endpost(c=w-2) == C11pre(c=w-1) (polynomial equality)
+ok: C11V: valid, apply exact, inc=(4)*1 >= 4
+ok: seam C11Vpost == C12EndVpre (p:=1) (polynomial equality)
+ok: seam C11post(c=w-1) == C12midpre(c=w-1, b=1) (polynomial equality)
+ok: seam C12midpost(c=w-1, b) == C12midpre(c=w-1, b+1) (polynomial equality)
+ok: seam C12midpost(c=w-1, b=p-2, m:=m*) == C12midVpre (polynomial equality)
+ok: C12midV: valid, apply exact, inc=(2)*1 + (2)*p >= 4
+ok: seam C12midVpost == C12EndVpre (polynomial equality)
+ok: C12endV: valid, apply exact, inc=(-4)*1 + (14)*w + (2)*p + (8)*p*w >= 4
+ok: seam C12EndVpost == DZq0Fpre (polynomial equality)
+ok: DZq0F: valid, apply exact, inc=(-10)*1 + (14)*w + (8)*p*w >= 4
+ok: seam DZq0Fpost == DZ q=0 state on the diagonal (polynomial equality)
+ok: seam Slastpost(m:=p+1) == DZq0Fpre(w:=1, m:=m*) (polynomial equality)
+ok: T3 tail: C11V(p=1) + C12midV(p>=2) + C12endV + DZq0F + 8 seams
+T5: global implications
+ok: G0 (S0 domain, w >= 2): nonnegative on the shifted orthant
+ok: G1 (Smid domain, worst s=p-1): nonnegative on the shifted orthant
+ok: G1m (Smid bound monotone in s): nonnegative on the shifted orthant
+ok: G2 (C11 domain, worst c=w-2): nonnegative on the shifted orthant
+ok: G2m (C11 bound monotone in c): nonnegative on the shifted orthant
+ok: G3 (C12mid domain, worst (c,b)=(w-2,p-1): tight): nonnegative on the shifted orthant
+ok: G3m (C12mid bound monotone in c): nonnegative on the shifted orthant
+ok: G3n (C12mid bound monotone in b): nonnegative on the shifted orthant
+ok: G4 (C12end domain, worst c=w-2): nonnegative on the shifted orthant
+ok: G4m (C12end bound monotone in c): nonnegative on the shifted orthant
+ok: G11 (C11 domain at c=w-1, p >= 2): nonnegative on the shifted orthant
+ok: G12 (C12mid domain at c=w-1, b in [1,p-2]: tight): nonnegative on the shifted orthant
+ok: Gw1-0 (S0 domain at m=p+1: p >= 2): nonnegative on the shifted orthant
+ok: Gw1-1 (Smid domain at m=p+1, worst s=p-3: tight): nonnegative on the shifted orthant
+ok: T5 global implications: diagonal m* implies every per-step domain over every loop range (12 nonneg checks; margins G2=2p, G3=0 tight, G4=p, G11=p-2, G12=p-b-2)
+T6: inc identity
+ok: T6 inc: norm(DZ q=0) - norm(W) == G3(w-p-2) - G3(-p-2) + w^2 - G3(w+1) + 16m + m^2
+ok: T6 inc: diagonal inc >= 4 on w>=1, p>=1 (corner oracle)
+T7: concrete replay
+ok: T7 replay wide grid (w in [1,17], p in [1,13]): 221 points, 0 bad
+ok: T7 large replay: 15 points (m up to 1039), 0 bad
+T8: census biconditional
+ok: T8 census biconditional: 376 DZ q=0 members (m<=110), visible=2, failures=0
+T9: q=1 tie-in
+note: T9 q=1 tie-in: grid replay w in [1,17], p in [1,13] matches the published q=1 state on 221 points, 0 bad (q=1 is PROVED in K2327; this is a tie-in check only)
+
+DZ0PROOF_OK checks=59
+wrote /home/user/kwork/parabola-ddim-moment-curve-s0-l3-dz0-universal-1330z-20261214/scripts/../output/dz0proof-log.json
