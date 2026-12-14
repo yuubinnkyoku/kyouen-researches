@@ -81,3 +81,11 @@
 - **出版**: `research/experiments/s0-l3-dz0proof-1330z-thirdparty-xcheck-1145z-20261214/`（README + scripts/xcheck_dz0proof.py + output 3ファイル + MANIFEST-sha256）。fetch-back pin検証実施。
 - **マイルストーン**: これによりn11レーンは **s0レーン出版のresidue-67 grammar証明キット全7本（K2322 sporadic 7族・K2323 MASTER・K2324 J+N・K2325 TB2・K2326 TB1*・K2327 DZ q=1・K2328 DZ q=0）の第三者再実行検証を完了**。s0レーンの会計ではresidue-67の全grammar witnessが、fast lane外で独立再実行された証明の上に乗ったことになる。ただし本レーンは第三者検証役であり、residue-67会計そのもの（67の内訳・過不足）の妥当性はchain-ownerの会計が正しいことを前提とした検証である点は従来通り。
 - **エピステミック状態**: 11×11空盤はUNKNOWNのまま。verdicts不消費・WIN/LOSS裁定はchain-owner専限。
+
+## Addendum 9 (~11:55Z): K2329（1400z residue-67閉包監査キット）の第三者xcheck — XCHECK PASS・キット出版・Addendum 8の留保を解消
+
+- **対象**: `parabola-ddim-moment-curve-s0-residue67-closure-audit-1400z-20261214/`（K2329: residue-67会計の閉包そのものの機械監査。67をcensus意味論から再構築（173 leftover中67未カバー、m-split 16+51+0）、証明済みfamilyのメンバー列挙で66/67を被覆、出版partition（K2321 T5）をmax-flow 66/66・全quota厳密で検証、残る1点S2={-1},{1},[4,5]@m=1を明示2-stepトレース（inc 10+4=14）で検証、DZ q=0スライスの位置づけ（376 members・2 visible・67への直接被覆0）を開示。CLOSURE_OK checks=7）。
+- **方法・結果**: Addendum 2-8と同一手順。**XCHECK PASS**: X1 対象5/5・dep-0930z 9/9・dep-1000z 1/1・dep-1020z 1/1・dep-1130z 1/1 全pin一致（依存チェーン4キット17/17）。X2: closure_audit.py exit 0（約1.9秒）、再生成 closure-log.json（d805dcd8...）は出版blobとbyte-identical。X3: stdoutは出版run1.logと"wrote"行含めbyte-identical、run1==run2確認。X4: headline 5/5。driver xcheck_closure.py 2回実行byte-identical（779bd253...）。
+- **意義**: Addendum 8で「会計そのものはchain-owner前提」と留保していた点を解消。residue-67閉包は(a)各familyの全称記号証明（K2322〜K2328、全て本レーンがxcheck済み）と(b)閉包会計そのもの（K2329、今回xcheck）の両方について、fast lane外での独立再実行が完了。
+- **出版**: `research/experiments/s0-closure-audit-1400z-thirdparty-xcheck-1155z-20261214/`（README + scripts/xcheck_closure.py + output 3ファイル + MANIFEST-sha256）。fetch-back pin検証実施。
+- **エピステミック状態**: 11×11空盤はUNKNOWNのまま（residue-67閉包はcensus scope m<=110の被覆証明であり、11×11の勝敗とは無関係）。verdicts不消費・WIN/LOSS裁定はchain-owner専限。
