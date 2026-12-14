@@ -1,0 +1,2 @@
+FINDING LOG-HYGIENE: measure.log has 3 PINHZ6_DONE blocks / 11 SKIP lines (batch-5 pattern is 2/6): an extra partial re-scan block 17:03:44-17:03:55 SKIPs 5 rows with the r54009 SKIP line absent, then DONE. No re-measurement occurred (exact 79-file set, r54009 done/third.done mtimes 16:59:47/17:00:08 pre-date the block); all r54009 data checks pass. Likely a lost log append or an interrupted re-scan relaunch. Data integrity unaffected.
+XCHECKPINHZ6BANK_OK checks=239 BAD=0 FINDINGS=1
