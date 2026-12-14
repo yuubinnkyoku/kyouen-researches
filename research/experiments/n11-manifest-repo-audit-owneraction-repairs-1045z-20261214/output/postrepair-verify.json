@@ -1,0 +1,49 @@
+{
+ "session": "2026-12-14T10:45Z owner-action repairs: post-repair fetch-back verification",
+ "when": "2026-12-14T10:55Z (approx, after commit 016ef6f6)",
+ "checks": {
+  "A_e15": {
+   "m1_truePin_occurrences": 1,
+   "m1_malformed_gone": true,
+   "m2_truePin_occurrences": 1,
+   "m2_malformed_gone": true,
+   "m1_lines": 393,
+   "m2_lines": 107
+  },
+  "B_greconfig": {
+   "readme_sha256": "4073056e875c350843ff11e298374c3279e3657efa41b622a5cabb1c289226d8",
+   "readme_matches_manifest_pin": true,
+   "g10_sha256": "c4447ca7841a7c41e99bb12e1ee9a25b13015b777e00de06ac6d34ea6b347b63",
+   "g10_matches_manifest_pin": true,
+   "trailing_newlines_present": true
+  },
+  "C_hesse": {
+   "rows": 11,
+   "relocated_paths_present": true,
+   "stale_root_paths_gone": true
+  },
+  "D_k1922": {
+   "new_pins_each_exactly_once": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "old_pins_gone": true
+  },
+  "E_dimcircle": {
+   "root_sidon_rows_ok": true,
+   "nested_sidon_rows_ok": true,
+   "witness_files_rehash_match_new_pins": true,
+   "nested_banner_gone": true,
+   "nested_readme_row_ok": true,
+   "nested_line_count_preserved": 277
+  },
+  "F_e2master": {
+   "readme_row_ok": true,
+   "old_pin_gone": true
+  }
+ },
+ "result": "ALL PASS (8/8 repairs verified live on main after push)"
+}
