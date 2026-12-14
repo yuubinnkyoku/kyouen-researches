@@ -116,3 +116,63 @@ complete wedge domain. K2338-OL (universal promotion) remains the
 owner session's posed next task. 11x11 empty board: UNKNOWN; verdicts
 not consumed; check.py / build.py not run (no repo checkout,
 fast-lane convention); user's computer unreachable (scheduled task).
+
+## Result 2 (2026-12-14T17:45Z session, appended): K2338 corner visibility PROVED on the infinite wedge + corner law computed to m_corner<=150 and sparse to 1000
+
+Kit published:
+`research/experiments/parabola-ddim-moment-curve-s0-l3-k2338-corner-fullwedge-1745z-20261214/`
+(verifier `scripts/k2338corner_fullwedge.py`, **K2338FW_OK checks=451
+failures=0**, two runs byte-identical on stdout/stderr/output JSON,
+~77 s per run). Continuation of the FINDING 1 positive residue of the
+1740z xcheck above.
+
+### THEOREM (PROVED): the 14-point visibility classification on the INFINITE wedge
+
+The gap g(b,d,f) = 20*m_corner - QF is strictly decreasing in each
+coordinate on the wedge W = {b >= d+1 >= 2, 1 <= f <= d-1}:
+
+- W1 (symbolic): the coordinate shifts are the exact identities
+  4-4b-2d-2f / 6-4d-2b-2f / 8-4f-2b-2d (monomial-dict polynomial
+  engine, all-variable-negative coefficients; max on W at the
+  W-minimum (3,2,1): -14 / -10 / -6).
+- W2 (finite box): g(b,d,f) <= g(b,2,1) = 108-2b^2, so visible
+  implies b <= 7; the complete candidate box (35 points) enumerates
+  g >= 0 on exactly 14 points: (3,2,1)g90 (4,2,1)g76 (4,3,1)g64
+  (4,3,2)g54 (5,2,1)g58 (5,3,1)g44 (5,3,2)g32 (5,4,1)g26 (5,4,2)g12
+  (6,2,1)g36 (6,3,1)g20 (6,3,2)g6 (6,4,1)g0 (7,2,1)g10; f=2: the 4
+  published K2338 singletons, f=1: the 10 published proven-side
+  points, both byte-equal to the published S5 sets (W6). On the
+  INFINITE wedge there are no others.
+
+This supplies the visibility kill for the K2338-OL universal
+promotion (the direct analog of K2344's OL3 V-monotonicity); the
+completion/QF/edge-regime halves remain the owner session's target.
+
+### COMPUTED: corner law + edge regime beyond the census window
+
+- W3: corner law on the COMPLETE wedge domain m_corner <= 150:
+  78,684 points, 0 failures (49,648 beyond the census window m<=110;
+  includes and extends the 29,036-point complete domain of the
+  1740z xcheck).
+- W4: edge regime (X' pre-corner + open ray k=1..5) on the same
+  domain: 0 failures.
+- W5: sparse far slices to m_corner = 1000 (1,324 points: the
+  (d,f)=(2,1) slice b<=991, the diagonal (k,k-1,k-2) k<=332, five
+  extreme points): 0 failures.
+
+K item: K2346 (proved for the visibility classification; computed
+for the extension). Epistemic precision recorded in the item: the
+theorem is a pure arithmetic statement; the "visible corner" reading
+needs VIS (K2310) plus grammar completion at m_corner, which is
+computed here and pending universal proof (K2338-OL).
+
+### Self-disclosure
+
+One verifier bug caught by its own machine check before publication:
+the g(b,2,1) substitution first passed the POLYNOMIALS 2d / f
+instead of the CONSTANTS 2 / 1 (a no-op substitution); the W1
+identity check failed, the bug was fixed, no wrong result printed.
+
+11x11 empty board: UNKNOWN; verdicts not consumed; check.py /
+build.py not run (no repo checkout, fast-lane convention); user's
+computer unreachable (scheduled task).

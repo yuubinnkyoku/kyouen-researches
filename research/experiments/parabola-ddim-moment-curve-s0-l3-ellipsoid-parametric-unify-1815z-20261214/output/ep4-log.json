@@ -1,0 +1,89 @@
+{
+ "checks": 99,
+ "failures": 0,
+ "instances": [
+  {
+   "B": 31,
+   "N": 1,
+   "a2e": 110,
+   "alpha": 1,
+   "center": [
+    "0",
+    "1",
+    "2"
+   ],
+   "eplus": "110",
+   "gap_real_lattice": "0",
+   "k": 3,
+   "lambda_lower": "1/9",
+   "lattice_max": 110,
+   "lmin_is_1": true,
+   "maxpts_count": 1,
+   "name": "K2338-corner-gap",
+   "shell": 144,
+   "size": 2491
+  },
+  {
+   "B": 71,
+   "N": 4,
+   "a2e": 518,
+   "alpha": 2,
+   "center": [
+    "-1/2",
+    "1",
+    "2"
+   ],
+   "eplus": "259/2",
+   "gap_real_lattice": "3/2",
+   "k": 3,
+   "lambda_lower": "1/10",
+   "lattice_max": 128,
+   "lmin_is_1": true,
+   "maxpts_count": 6,
+   "name": "K2344-OL-visibility",
+   "shell": 108,
+   "size": 1990
+  },
+  {
+   "B": 90,
+   "N": 100,
+   "a2e": 6890,
+   "alpha": 10,
+   "center": [
+    "-7/10",
+    "13/10"
+   ],
+   "eplus": "689/10",
+   "gap_real_lattice": "9/10",
+   "k": 2,
+   "lambda_lower": "5/6",
+   "lattice_max": 68,
+   "lmin_is_1": true,
+   "maxpts_count": 3,
+   "name": "K2344-window-Gfun",
+   "shell": 0,
+   "size": 95
+  },
+  {
+   "B": 43,
+   "N": 16,
+   "a2e": 946,
+   "alpha": 4,
+   "center": [
+    "1/4",
+    "7/4"
+   ],
+   "eplus": "473/8",
+   "gap_real_lattice": "1/8",
+   "k": 2,
+   "lambda_lower": "1/2",
+   "lattice_max": 59,
+   "lmin_is_1": false,
+   "maxpts_count": 1,
+   "name": "K2341-window-Gfun",
+   "shell": 4,
+   "size": 133
+  }
+ ],
+ "kit": "parabola-ddim-moment-curve-s0-l3-ellipsoid-parametric-unify-1815z-20261214"
+}

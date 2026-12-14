@@ -1,0 +1,113 @@
+{
+ "S0": {
+  "pins": 4
+ },
+ "S1": {
+  "centers": [
+   "1/3",
+   "5/6",
+   "-7/6"
+  ],
+  "e_plus": [
+   "32/3",
+   "13/6",
+   "373/6"
+  ],
+  "identities": [
+   "9h=96-6w^2 w=3e-1",
+   "36g=78-6w^2 w=6e-5",
+   "36f=2238-6w^2 w=6b+7"
+  ]
+ },
+ "S2": {
+  "N": [
+   9,
+   36,
+   36
+  ],
+  "alpha": [
+   3,
+   6,
+   6
+  ],
+  "alpha2_e_plus": [
+   96,
+   78,
+   2238
+  ],
+  "lambda_min": 6
+ },
+ "S3": {
+  "gaps": [
+   "2/3",
+   "1/6",
+   "1/6"
+  ],
+  "lattice_max": [
+   10,
+   2,
+   62
+  ],
+  "max_points": [
+   0,
+   1,
+   -1
+  ],
+  "on_domain_max": [
+   8,
+   2,
+   2
+  ]
+ },
+ "S4": {
+  "sizes": [
+   3,
+   1,
+   7
+  ]
+ },
+ "S5": {
+  "f1_footprint": [
+   1
+  ],
+  "f3_prefix_visible": [
+   2
+  ]
+ },
+ "S6": {
+  "exact_balls": [
+   2,
+   2,
+   19
+  ],
+  "general_balls": [
+   2,
+   3,
+   21
+  ],
+  "max_sq": [
+   1,
+   1,
+   16
+  ]
+ },
+ "S7": {
+  "g0_points": [
+   [
+    -1
+   ]
+  ],
+  "shells": [
+   1,
+   0,
+   0
+  ]
+ },
+ "S8": {
+  "f1_checks": 79,
+  "quasi_checks": 79
+ },
+ "checks": 92,
+ "failures": 0,
+ "kit": "parabola-ddim-moment-curve-s0-l3-k1-visibility-ellipsoid-1815z-20261214"
+}

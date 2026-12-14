@@ -1,0 +1,965 @@
+{
+ "checks": 241,
+ "failures": 0,
+ "fm": {
+  "FM1": {
+   "argmax": [
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ]
+   ],
+   "argmax_size": 3,
+   "cone": {
+    "ball_max_gain": "72",
+    "cand_gain": "18",
+    "s": [
+     "10",
+     "11"
+    ],
+    "tstar": [
+     "3",
+     "4"
+    ],
+    "w2b_R2": "14144/9",
+    "w2b_count": 651,
+    "w2c_count": 42,
+    "w2c_max_gain": "72"
+   },
+   "g_at_m": "76",
+   "reversals": [
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   "runner_up_gap": "4",
+   "s": [
+    "10",
+    "11"
+   ],
+   "sw_size": 70,
+   "vertex_shifts": [
+    "18",
+    "20"
+   ],
+   "wedge_max": "148"
+  },
+  "FM2": {
+   "argmax": [
+    [
+     2,
+     1
+    ]
+   ],
+   "argmax_size": 1,
+   "cone": {
+    "ball_max_gain": "-13",
+    "cand_gain": "-13",
+    "s": [
+     "-5",
+     "-1"
+    ],
+    "tstar": [
+     "-2",
+     "-1"
+    ],
+    "w2b_R2": "117/2",
+    "w2b_count": 29,
+    "w2c_count": 1,
+    "w2c_max_gain": "-13"
+   },
+   "g_at_m": "89",
+   "reversals": [
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "runner_up_gap": "13",
+   "s": [
+    "-5",
+    "-1"
+   ],
+   "sw_size": 13,
+   "vertex_shifts": [
+    "-13",
+    "-5"
+   ],
+   "wedge_max": "89"
+  },
+  "FM3": {
+   "argmax": [
+    [
+     3,
+     2
+    ]
+   ],
+   "argmax_size": 1,
+   "cone": {
+    "ball_max_gain": "8/5",
+    "cand_gain": "-1/5",
+    "s": [
+     "7/5",
+     "7/5"
+    ],
+    "tstar": [
+     "7/10",
+     "7/10"
+    ],
+    "w2b_R2": "441/50",
+    "w2b_count": 5,
+    "w2c_count": 2,
+    "w2c_max_gain": "8/5"
+   },
+   "g_at_m": "2451/25",
+   "reversals": [
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ]
+   ],
+   "runner_up_gap": "8/5",
+   "s": [
+    "7/5",
+    "7/5"
+   ],
+   "sw_size": 27,
+   "vertex_shifts": [
+    "-1/5",
+    "-1/5"
+   ],
+   "wedge_max": "2491/25"
+  },
+  "FM4": {
+   "argmax": [
+    [
+     2,
+     1
+    ]
+   ],
+   "argmax_size": 1,
+   "cone": {
+    "ball_max_gain": "-2",
+    "cand_gain": "-2",
+    "s": [
+     "0",
+     "15"
+    ],
+    "tstar": [
+     "-5",
+     "2"
+    ],
+    "w2b_R2": "1936",
+    "w2b_count": 797,
+    "w2c_count": 2,
+    "w2c_max_gain": "-2"
+   },
+   "g_at_m": "278",
+   "reversals": [
+    [
+     2,
+     1
+    ]
+   ],
+   "runner_up_gap": "2",
+   "s": [
+    "0",
+    "15"
+   ],
+   "sw_size": 29,
+   "vertex_shifts": [
+    "-2",
+    "10"
+   ],
+   "wedge_max": "278"
+  },
+  "FM5": {
+   "argmax": [
+    [
+     3,
+     2
+    ]
+   ],
+   "argmax_size": 1,
+   "cone": {
+    "ball_max_gain": "3/5",
+    "cand_gain": "-4/5",
+    "s": [
+     "3/5",
+     "27/10"
+    ],
+    "tstar": [
+     "-1/2",
+     "8/5"
+    ],
+    "w2b_R2": "272/5",
+    "w2b_count": 28,
+    "w2c_count": 2,
+    "w2c_max_gain": "3/5"
+   },
+   "g_at_m": "159/5",
+   "reversals": [
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "runner_up_gap": "3/5",
+   "s": [
+    "3/5",
+    "27/10"
+   ],
+   "sw_size": 11,
+   "vertex_shifts": [
+    "-4/5",
+    "17/5"
+   ],
+   "wedge_max": "162/5"
+  }
+ },
+ "fm1_closed_form": {
+  "class_maxima": {
+   "(0, 0)": [
+    "72",
+    [
+     [
+      4,
+      4
+     ]
+    ]
+   ],
+   "(0, 1)": [
+    "72",
+    [
+     [
+      4,
+      3
+     ]
+    ]
+   ],
+   "(1, 0)": [
+    "66",
+    [
+     [
+      3,
+      2
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      5,
+      4
+     ]
+    ]
+   ],
+   "(1, 1)": [
+    "72",
+    [
+     [
+      3,
+      3
+     ]
+    ]
+   ]
+  },
+  "continuous_argmax": [
+   "7/2",
+   "7/2"
+  ],
+  "continuous_cone_max": "147/2",
+  "cprime": [
+   3,
+   4
+  ],
+  "maximizer_dist2": 2,
+  "missing_class_dist2": 8,
+  "s": [
+   10,
+   11
+  ],
+  "sAinv": 74,
+  "w2b_count": 651,
+  "w2c_count": 42
+ },
+ "kit": "parabola-ddim-moment-curve-s0-l3-argmax-tie-structure-2015z-20261214",
+ "lemmaP": {
+  "multi_argmax_instances": [
+   "FM1",
+   "TIE4cone",
+   "TIE4wedge",
+   "TIE8cone",
+   "TIE8wedge",
+   "LATT4",
+   "TIE2"
+  ]
+ },
+ "negative": {
+  "continuous_max": "5427/50",
+  "s": [
+   "15",
+   "-54/5"
+  ],
+  "w2b_R2": "189618741/15625",
+  "w2b_count": 9643,
+  "w2c_count": 3,
+  "xstar": [
+   "729/50",
+   "51/5"
+  ]
+ },
+ "published2d": {
+  "K2340win": {
+   "argmax": [
+    [
+     2,
+     1
+    ]
+   ],
+   "argmax_size": 1,
+   "cone": {
+    "ball_max_gain": "-8",
+    "cand_gain": "-8",
+    "s": [
+     "-7/2",
+     "-6"
+    ],
+    "tstar": [
+     "-16/5",
+     "-1/5"
+    ],
+    "w2b_R2": "151312/225",
+    "w2b_count": 283,
+    "w2c_count": 1,
+    "w2c_max_gain": "-8"
+   },
+   "g_at_m": "56",
+   "reversals": [],
+   "runner_up_gap": "8",
+   "s": [
+    "-7/2",
+    "-6"
+   ],
+   "sw_size": 7,
+   "vertex_shifts": [
+    "-8",
+    "-18"
+   ],
+   "wedge_max": "56"
+  },
+  "K2341win": {
+   "argmax": [
+    [
+     2,
+     1
+    ]
+   ],
+   "argmax_size": 1,
+   "cone": {
+    "ball_max_gain": "-12",
+    "cand_gain": "-12",
+    "s": [
+     "-9/2",
+     "-1"
+    ],
+    "tstar": [
+     "-7/4",
+     "3/4"
+    ],
+    "w2b_R2": "340",
+    "w2b_count": 151,
+    "w2c_count": 1,
+    "w2c_max_gain": "-12"
+   },
+   "g_at_m": "52",
+   "reversals": [],
+   "runner_up_gap": "12",
+   "s": [
+    "-9/2",
+    "-1"
+   ],
+   "sw_size": 6,
+   "vertex_shifts": [
+    "-12",
+    "-3"
+   ],
+   "wedge_max": "52"
+  },
+  "K2344win": {
+   "argmax": [
+    [
+     2,
+     1
+    ]
+   ],
+   "argmax_size": 1,
+   "cone": {
+    "ball_max_gain": "-18",
+    "cand_gain": "-18",
+    "s": [
+     "-15/2",
+     "-9/2"
+    ],
+    "tstar": [
+     "-27/10",
+     "3/10"
+    ],
+    "w2b_R2": "11016/25",
+    "w2b_count": 188,
+    "w2c_count": 1,
+    "w2c_max_gain": "-18"
+   },
+   "g_at_m": "50",
+   "reversals": [],
+   "runner_up_gap": "18",
+   "s": [
+    "-15/2",
+    "-9/2"
+   ],
+   "sw_size": 4,
+   "vertex_shifts": [
+    "-18",
+    "-12"
+   ],
+   "wedge_max": "50"
+  }
+ },
+ "published3d": {
+  "K2338": {
+   "argmax": [
+    [
+     3,
+     2,
+     1
+    ]
+   ],
+   "cone": {
+    "cand_gain": "-14",
+    "tstar": [
+     "-3",
+     "-1",
+     "1"
+    ],
+    "w2b_R2": "18144",
+    "w2b_count": 221963,
+    "w2c_count": 1,
+    "w2c_max_gain": "-14"
+   },
+   "g_at_m": "90",
+   "s": [
+    "-6",
+    "-4",
+    "-2"
+   ],
+   "vertex_shifts": [
+    "-14",
+    "-10",
+    "-6"
+   ],
+   "wedge_max": "90"
+  },
+  "K2344OL": {
+   "argmax": [
+    [
+     3,
+     2,
+     1
+    ]
+   ],
+   "cone": {
+    "cand_gain": "-48",
+    "tstar": [
+     "-7/2",
+     "-1",
+     "1"
+    ],
+    "w2b_R2": "216400",
+    "w2b_count": 8887646,
+    "w2c_count": 1,
+    "w2c_max_gain": "-48"
+   },
+   "g_at_m": "54",
+   "s": [
+    "-21",
+    "-8",
+    "-6"
+   ],
+   "vertex_shifts": [
+    "-48",
+    "-18",
+    "-14"
+   ],
+   "wedge_max": "54"
+  }
+ },
+ "region_size_table": [
+  {
+   "instance": "K2344win",
+   "k": 2,
+   "w2b_count": 188,
+   "w2c_count": 1
+  },
+  {
+   "instance": "K2341win",
+   "k": 2,
+   "w2b_count": 151,
+   "w2c_count": 1
+  },
+  {
+   "instance": "K2340win",
+   "k": 2,
+   "w2b_count": 283,
+   "w2c_count": 1
+  },
+  {
+   "instance": "FM1",
+   "k": 2,
+   "w2b_count": 651,
+   "w2c_count": 42
+  },
+  {
+   "instance": "FM2",
+   "k": 2,
+   "w2b_count": 29,
+   "w2c_count": 1
+  },
+  {
+   "instance": "FM3",
+   "k": 2,
+   "w2b_count": 5,
+   "w2c_count": 2
+  },
+  {
+   "instance": "FM4",
+   "k": 2,
+   "w2b_count": 797,
+   "w2c_count": 2
+  },
+  {
+   "instance": "FM5",
+   "k": 2,
+   "w2b_count": 28,
+   "w2c_count": 2
+  },
+  {
+   "instance": "K2338",
+   "k": 3,
+   "w2b_count": 221963,
+   "w2c_count": 1
+  },
+  {
+   "instance": "K2344OL",
+   "k": 3,
+   "w2b_count": 8887646,
+   "w2c_count": 1
+  },
+  {
+   "instance": "NEG",
+   "k": 2,
+   "w2b_count": 9643,
+   "w2c_count": 3
+  }
+ ],
+ "tie_cap_table": [
+  {
+   "argmax_size": 1,
+   "cap": 4,
+   "instance": "K2344win",
+   "k": 2
+  },
+  {
+   "argmax_size": 1,
+   "cap": 4,
+   "instance": "K2341win",
+   "k": 2
+  },
+  {
+   "argmax_size": 1,
+   "cap": 4,
+   "instance": "K2340win",
+   "k": 2
+  },
+  {
+   "argmax_size": 3,
+   "cap": 4,
+   "instance": "FM1",
+   "k": 2
+  },
+  {
+   "argmax_size": 1,
+   "cap": 4,
+   "instance": "FM2",
+   "k": 2
+  },
+  {
+   "argmax_size": 1,
+   "cap": 4,
+   "instance": "FM3",
+   "k": 2
+  },
+  {
+   "argmax_size": 1,
+   "cap": 4,
+   "instance": "FM4",
+   "k": 2
+  },
+  {
+   "argmax_size": 1,
+   "cap": 4,
+   "instance": "FM5",
+   "k": 2
+  },
+  {
+   "argmax_size": 1,
+   "cap": 8,
+   "instance": "K2338",
+   "k": 3
+  },
+  {
+   "argmax_size": 1,
+   "cap": 8,
+   "instance": "K2344OL",
+   "k": 3
+  },
+  {
+   "argmax_size": 2,
+   "cap": 2,
+   "instance": "TIE2",
+   "k": 1
+  },
+  {
+   "argmax_size": 4,
+   "cap": 4,
+   "instance": "LATT4",
+   "k": 2
+  },
+  {
+   "argmax_size": 4,
+   "cap": 4,
+   "instance": "TIE4cone",
+   "k": 2
+  },
+  {
+   "argmax_size": 4,
+   "cap": 4,
+   "instance": "TIE4wedge",
+   "k": 2
+  },
+  {
+   "argmax_size": 8,
+   "cap": 8,
+   "instance": "TIE8cone",
+   "k": 3
+  },
+  {
+   "argmax_size": 8,
+   "cap": 8,
+   "instance": "TIE8wedge",
+   "k": 3
+  }
+ ],
+ "tightness": {
+  "LATT4": {
+   "argmax": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "domain": "Z^2",
+   "max": "0"
+  },
+  "TIE2": {
+   "argmax": [
+    0,
+    1
+   ],
+   "domain": "Z",
+   "max": "0"
+  },
+  "TIE4cone": {
+   "argmax": [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "domain": "C\\{0}",
+   "max": "8"
+  },
+  "TIE4wedge": {
+   "argmax": [
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "domain": "W",
+   "g_at_m": "-17/2",
+   "max": "-1/2"
+  },
+  "TIE8cone": {
+   "argmax": [
+    [
+     2,
+     1,
+     0
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     2,
+     2,
+     0
+    ],
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     3,
+     1,
+     0
+    ],
+    [
+     3,
+     1,
+     1
+    ],
+    [
+     3,
+     2,
+     0
+    ],
+    [
+     3,
+     2,
+     1
+    ]
+   ],
+   "domain": "C3\\{0}",
+   "max": "8"
+  },
+  "TIE8wedge": {
+   "argmax": [
+    [
+     5,
+     3,
+     1
+    ],
+    [
+     5,
+     3,
+     2
+    ],
+    [
+     5,
+     4,
+     1
+    ],
+    [
+     5,
+     4,
+     2
+    ],
+    [
+     6,
+     3,
+     1
+    ],
+    [
+     6,
+     3,
+     2
+    ],
+    [
+     6,
+     4,
+     1
+    ],
+    [
+     6,
+     4,
+     2
+    ]
+   ],
+   "domain": "W3",
+   "g_at_m": "-35/4",
+   "max": "-3/4"
+  }
+ }
+}

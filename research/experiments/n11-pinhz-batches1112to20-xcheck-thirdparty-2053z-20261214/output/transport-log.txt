@@ -1,0 +1,22 @@
+X0 transport verification (2053z third-party xcheck, regenerated at publication)
+protocol: repo listing git blob SHAs (get_file_contents banners) vs local staged kit bytes;
+kit output/ raws vs knowledge-mount bank originals by git blob SHA; MANIFEST-sha256 pins vs bytes.
+
+b11 non-output (README/scripts/input/MANIFEST): 22 listed, 22 blob-exact, 0 mismatch
+b11 output/ raws vs _n11-pinhorizon11-side-1808z-20261214-bank: 81 listed, 79 blob-exact, 2 bank-absent ['verify-run1.txt', 'verify-run2.txt']
+b12 non-output (README/scripts/input/MANIFEST): 22 listed, 22 blob-exact, 0 mismatch
+b12 output/ raws vs _n11-pinhorizon12-side-1808z-20261214-bank: 81 listed, 79 blob-exact, 2 bank-absent ['verify-run1.txt', 'verify-run2.txt']
+b18 non-output (README/scripts/input/MANIFEST): 22 listed, 22 blob-exact, 0 mismatch
+b18 output/ raws vs _n11-pinhorizon18-side-1930z-20261214-bank: 79 listed, 79 blob-exact, 0 bank-absent 
+b19 non-output (README/scripts/input/MANIFEST): 23 listed, 23 blob-exact, 0 mismatch
+b19 output/ raws vs _n11-pinhorizon19-side-2010z-20261214-bank: 92 listed, 92 blob-exact, 0 bank-absent 
+b20 non-output (README/scripts/input/MANIFEST): 22 listed, 22 blob-exact, 0 mismatch
+b20 output/ raws vs _n11-pinhorizon20-side-1930z-20261214-bank: 79 listed, 79 blob-exact, 0 bank-absent 
+
+TOTAL: 523 repo files, 519 blob-exact/byte-exact, 0 mismatches; 4 kit-only files (verifier run logs, expected absent from banks): [(11, 'verify-run1.txt'), (11, 'verify-run2.txt'), (12, 'verify-run1.txt'), (12, 'verify-run2.txt')]
+b11 MANIFEST-sha256: 102 pins, 102 verified, 0 BAD
+b12 MANIFEST-sha256: 102 pins, 102 verified, 0 BAD
+b18 MANIFEST-sha256: 100 pins, 100 verified, 0 BAD
+b19 MANIFEST-sha256: 114 pins, 114 verified, 0 BAD
+b20 MANIFEST-sha256: 100 pins, 100 verified, 0 BAD
+MANIFEST pins TOTAL: 518 verified, 0 BAD
