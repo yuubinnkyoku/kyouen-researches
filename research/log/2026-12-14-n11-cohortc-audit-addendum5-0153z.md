@@ -468,3 +468,30 @@ kit-transport integrity only; check.py/build.py not run
 (scheduled-task convention).
 
 Resume: idx 196 fresh from state-cohortc-v2-0510z.txt.
+
+## Addendum 10 (0520Z) — idx 196 closed (addendum-15 kit, commit 634d3e2c)
+
+- **idx 196 (e15-bigint-oos-branches-20261210) closed, clean**:
+  variant-A (path-first) manifest, 21 rows = title header + 10 kit
+  rows + "inputs (pinned in script S0)" header + 9 external input
+  rows. Kit rows fetched directly with pins read programmatically
+  from the mcache: **10/10 OK**. Input rows are the same pins
+  verified in the idx 187 inputs audit / idx 185 / idx 189
+  (transfer). Result: **19 OK + 2 BENIGN-UNPARSED**. No defects.
+- **Process note**: a first pass produced false MISMATCHes by
+  comparing fetches against pins hand-copied from a 100-char display
+  slice (truncated 60-63-char pins). Redone programmatically from
+  the mcache; all OK. Lesson: never hand-copy pins from truncated
+  displays. Recorded in the kit README and the direct-fetch record.
+- Kit: `research/experiments/n11-manifest-repo-audit-cohortc-restart-addendum15-0520z-20261214/`
+  (README, MANIFEST-sha256.txt, audit-rows-idx196.jsonl,
+  variant-rows-idx196-va.json, variant-rows-idx196-direct.json,
+  state-cohortc-v2-0520z.txt). Push 6 files, fetch-back 6/6 sha
+  match.
+
+done 164/309, heavy 33, no partial. Epistemic state: **11x11 empty
+board UNKNOWN (unchanged)**; no verdict consumed; audit is
+kit-transport integrity only; check.py/build.py not run
+(scheduled-task convention).
+
+Resume: idx 197 fresh from state-cohortc-v2-0520z.txt.
