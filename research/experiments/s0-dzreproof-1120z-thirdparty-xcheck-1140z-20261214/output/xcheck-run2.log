@@ -1,0 +1,10 @@
+X1 transport integrity (MANIFEST-sha256 pins vs local blobs)
+  dzreproof-1120z target kit: ok=5 mismatch=0 missing=0 (prose header rows skipped: 4)
+  dep-0930z (9 files): ok=9 mismatch=0 missing=0
+  dep-1000z (1 files): ok=1 mismatch=0 missing=0
+X2 DZREPROOF: independent re-run of scripts/l3_dz_proof.py
+  exit=0 machine_log=IDENTICAL (sha256 127f033cf238...)
+  stdout_vs_published=IDENTICAL published_run1==run2=OK
+  headlines: 5/5 present
+XCHECK PASS
+wrote /home/user/kwork/s0-dzreproof-1120z-thirdparty-xcheck-1140z-20261214/output/xcheck-log.json

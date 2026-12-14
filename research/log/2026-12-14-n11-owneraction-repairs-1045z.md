@@ -97,3 +97,11 @@
 - **driver側バグの開示**: 初版driverは対象manifestの'#'なし散文ヘッダ4行をpin行と誤解析し4件のphantom MISSINGで一時FAIL。pin行を64-hex厳密判定するようdriverを修正（repo欠陥ではなくdriver側解析バグ）。修正版を出版。以後のxcheck driverはこの判定を標準とする。
 - **出版**: `research/experiments/s0-dzmscan-1120z-thirdparty-xcheck-1130z-20261214/`（README + scripts/xcheck_dzmscan.py + output 3ファイル + MANIFEST-sha256）。fetch-back pin検証実施。
 - **エピステミック状態**: 対象はCOMPUTED有限スキャン証拠のまま（証明への格上げなし）。11×11空盤はUNKNOWNのまま。verdicts不消費・WIN/LOSS裁定はchain-owner専限。
+
+## Addendum 11 (~11:45Z): DZ universal independent reproofキット（1120z、K2327+K2328再証明）の第三者xcheck — XCHECK PASS・キット出版
+
+- **対象**: `s0-l3-dz-universal-independent-reproof-1120z-20261214/`（s0レーン自身によるK2327+K2328のfrom-scratch再証明。4変数環(m,r,d,s)・異なる変数マップ・異なるtail分解（TB1*の最終cycle対角関係の再利用）でMP7証明と独立に同一命題を導き、T10で出版closed formと多項式恒等式一致、T8 replay 599点0 bad、T9 census 742 members。DZREPROOF_OK checks=65）。
+- **意義**: 対象の2命題は本レーンがAddendum 7・8で直接xcheck済みだが、本xcheckで「独立第2実装の側」も第三者再現が通り、2026-12-14にs0レーンが出版したキットの第三者検証が全て完了した。DZ命題は「独立な2実装+独立な2再現」を持つ。
+- **方法・結果**: 同一手順。**XCHECK PASS**: X1 対象5/5（manifest散文ヘッダ4行はskip・64-hex pin行判定）・dep-0930z 9/9・dep-1000z 1/1。X2: l3_dz_proof.py exit 0、再生成 dzproof-log.json（127f033c...）は出版blobとbyte-identical。X3: stdout byte-identical（run logに"wrote"行なし）・run1==run2。X4: headline 5/5（DZREPROOF_OK checks=65、T10 q1/q0 closed form一致、T8 599点0 bad、T9 742 members visible 25）。driver 2回実行byte-identical（66c721e9...）。
+- **出版**: `research/experiments/s0-dzreproof-1120z-thirdparty-xcheck-1140z-20261214/`（README + scripts/xcheck_dzreproof.py + output 3ファイル + MANIFEST-sha256）。fetch-back pin検証実施。
+- **エピステミック状態**: 新規数学的主張なし。11×11空盤はUNKNOWNのまま。verdicts不消費・WIN/LOSS裁定はchain-owner専限。
