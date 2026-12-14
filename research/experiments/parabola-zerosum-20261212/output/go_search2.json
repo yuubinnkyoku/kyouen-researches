@@ -941,11 +941,27 @@
   "n40": {
    "forbidden": 13962,
    "n": 40,
-   "note": "greedy min size 11 gives s(40)<=11 (minimal40.json, verified); no size-10 in 984,316 greedy trials; exhaustion chain running (para40_sound.out)",
+   "note": "k<=5 exhausted-none (sound 128-bit solver); k=6..10 pending; greedy min size 11 gives s(40)<=11 (minimal40.json, verified); no size-10 in 984,316 greedy trials",
    "points": 81,
    "s": null,
    "s_exact": false,
-   "searches": {},
+   "searches": {
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 55046
+    },
+    "4": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 956404
+    },
+    "5": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 13441833
+    }
+   },
    "witness_t_upper_bound": [
     -24,
     -16,
