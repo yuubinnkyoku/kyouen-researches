@@ -1,5 +1,5 @@
 {
- "checks": 27430,
+ "checks": 27489,
  "log": [
   "u-bounds must be u-free",
   "prove_nonneg FAILED S W entry nonempty: Aff(1p+3r+0u+3) -> 5",
@@ -603,9 +603,13 @@
   "E: reachable set [(2, 0, 6), (2, 1, 9), (2, 2, 12), (3, 0, 7), (3, 1, 10), (4, 0, 8)]",
   "E: budget set [(2, 3, 15), (2, 4, 18), (2, 5, 21), (3, 2, 13), (3, 3, 16), (3, 4, 19), (3, 5, 22), (4, 1, 11), (4, 2, 14), (4, 3, 17), (4, 4, 20), (5, 0, 9), (5, 1, 12), (5, 2, 15), (5, 3, 18), (5, 4, 21), (6, 0, 10), (6, 1, 13), (6, 2, 16), (6, 3, 19), (6, 4, 22), (7, 0, 11), (7, 1, 14), (7, 2, 17), (7, 3, 20), (8, 0, 12), (8, 1, 15), (8, 2, 18), (8, 3, 21), (9, 0, 13), (9, 1, 16), (9, 2, 19), (9, 3, 22), (10, 0, 14), (10, 1, 17), (10, 2, 20), (11, 0, 15), (11, 1, 18), (11, 2, 21), (12, 0, 16), (12, 1, 19), (12, 2, 22), (13, 0, 17), (13, 1, 20), (14, 0, 18), (14, 1, 21), (15, 0, 19), (15, 1, 22), (16, 0, 20), (17, 0, 21), (18, 0, 22)]",
   "E: reachable within cap-20m: [(2, 0, 6), (2, 1, 9), (2, 2, 12), (3, 0, 7), (3, 1, 10), (4, 0, 8)] (exactly p+r <= 4)",
-  "E: beyond cap-20m budget: 51 predicted states (all p+r >= 5; sufficiency unconditional by Part S)",
+  "E: beyond the cap-20m inc budget: 51 predicted states (all p+r >= 5; sufficiency unconditional by Part S)",
   "E: no reachable XR-shape state violates the relation; none outside the prediction list",
+  "E2: inc - 20m ellipse identity FAILED",
+  "E2: inc - 20m = 2*(p^2+3pr+3r^2-p-9r-17) (coefficient-exact); census visibility = the ellipse p^2+3pr+3r^2-p-9r <= 17",
+  "E2: prediction count 57 != 57",
+  "E2: ellipse membership == BFS cap-20m membership on all 57 window predictions",
   "C: box p in [2,40] x r in [0,15] + 4 far spots: 628 replays byte-exact, inc == closed",
-  "XR_FAMILY_OK checks=27430"
+  "XR_FAMILY_OK checks=27489"
  ]
 }

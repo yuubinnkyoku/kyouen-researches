@@ -2,9 +2,10 @@
 (s0, 0402z); the census chain idx 14 -- the only one of the 25
 no-V 4-block chains with zero RS states and zero LD states --
 generalized to a two-parameter family with a UNIVERSAL symbolic
-sufficiency proof and an exact inc closed form; 6 cap-20 window
-states reachable (exactly p+r <= 4), 51 beyond the BFS budget;
-628-point box replay
+sufficiency proof and an exact inc closed form; census
+visibility = the inc sublevel set, EXACTLY the ellipse
+p^2+3pr+3r^2-p-9r <= 17 (6 cap-20 window states reachable, 51
+beyond the inc cap); 628-point box replay
 
 Kit date: 2026-12-14 (fast lane, s0 parabola moment curve),
 continuation of the 0337z/0410z session (K2305 Theorem LD).
@@ -84,13 +85,33 @@ them (idx 14).  Main at session start: 9399bd47 (K2305 publish).
    relation) is among the predictions AND satisfies the relation
    (no necessity counterexample in the window), and every
    predicted state that is reachable has inc == closed form.
-   Reachability within the cap-20m budget: EXACTLY the budget
-   triangle p + r <= 4 -- 6 states: XR(2,0)@6, XR(3,0)@7,
-   XR(4,0)@8, XR(2,1)@9, XR(3,1)@10, XR(2,2)@12; the other 51
-   (all p + r >= 5) are beyond the BFS node budget, NOT
-   unreachable (sufficiency is unconditional by Part S).  This
-   cap-visibility threshold p + r <= 4 is a property of the
-   budget, not of the family.
+   Reachability within the cap: EXACTLY the triangle
+   p + r <= 4 -- 6 states: XR(2,0)@6, XR(3,0)@7, XR(4,0)@8,
+   XR(2,1)@9, XR(3,1)@10, XR(2,2)@12; the other 51 (all
+   p + r >= 5) are beyond the cap, NOT unreachable (sufficiency
+   is unconditional by Part S).
+
+4b. **Census visibility = the inc sublevel set, EXACTLY (Part
+   E2, PROVED)**.  The published bfs caps the CUMULATIVE PATH
+   INC (a neighbor is admitted iff its discovery-path inc <=
+   cap; NOT a node count -- correcting the first publication of
+   this kit, which said "BFS node budget").  inc is
+   path-independent (the Part X norm identity: every path to a
+   state has inc = sum(state) - sum(W(m))), so a reachable XR
+   state is in the cap-20m census IFF inc(XR(p,r)) <= 20m.  By
+   the closed form,
+
+     inc - 20m = 2 * (p^2 + 3pr + 3r^2 - p - 9r - 17)
+
+   (coefficient-exact bivariate identity), so the visible
+   region is the ELLIPSE p^2 + 3pr + 3r^2 - p - 9r <= 17
+   (positive definite, discriminant 9 - 12 < 0).  Pointwise
+   equivalence ellipse-membership == BFS cap-20m membership is
+   machine-verified on all 57 window predictions.  The
+   small-window shadow of the ellipse is the triangle p+r <= 4.
+   This closes the "why does the cut sit exactly at p+r = 4"
+   question of the first publication: it is the inc cap, in
+   closed form.
 
 5. **Census reconciliation (Part B, byte-exact)**.  Chain idx
    14: all 3 members byte-exact against xr_state with
@@ -139,11 +160,13 @@ EVERY p >= 2, r >= 0, with r(XR) = inc(XR)): PROVED (symbolic,
 exact affine decisions, xr_family.py Part S; the 628-point box
 replay is corroboration, not the proof).  Window accounting:
 computed (finite complete enumeration on [3,22], cap 20m,
-machine-verified).  NOT proved: the NECESSITY direction -- that
+machine-verified); census visibility region: PROVED (the
+ellipse p^2+3pr+3r^2-p-9r <= 17, by path-independent inc +
+the inc cap + the closed form; Part E2).  NOT proved: the NECESSITY direction -- that
 every reachable XR-shape state satisfies the relation -- remains
-window-computed only (Part E); BFS non-reachability of the 51
-budget states is a cap artifact, explicitly NOT an
-unreachability claim.  11x11 empty board: UNKNOWN, untouched;
+window-computed only (Part E); the 51 states beyond the cap are
+explicitly NOT claimed unreachable (sufficiency is
+unconditional).  11x11 empty board: UNKNOWN, untouched;
 verdicts not consumed; n11 lane not touched; generated regions
 not touched; check.py/build.py not run (no repo checkout,
 fast-lane convention, disclosed); user's computer unreachable
@@ -152,18 +175,18 @@ fast-lane convention, disclosed); user's computer unreachable
 ## Files
 
 - scripts/xr_family.py -- the family kit verifier (parts
-  S/X/B/E/C), XR_FAMILY_OK on success; 27,430 checks.
+  S/X/B/E/E2/C), XR_FAMILY_OK on success; 27,489 checks.
 - scripts/q20_extract.py -- published pin (BFS, sym_apply,
   W_blocks).
 - scripts/nov-chains.json -- published pin (25 no-V chains).
-- output/xr-family-log.json -- all 606 logged check lines
+- output/xr-family-log.json -- all 610 logged check lines
   (every Part S proof decision; routine replay/window checks
-  counted and summarized; checks: 27430).
+  counted and summarized; checks: 27489).
 
 ## Reproduce
 
     cd scripts && python3 xr_family.py
-    # expect: XR_FAMILY_OK checks=27430 (about 30 seconds),
+    # expect: XR_FAMILY_OK checks=27489 (about 35 seconds),
     # twice, byte-identical output/xr-family-log.json
 
 ## Next steps (declared)
@@ -173,6 +196,9 @@ fast-lane convention, disclosed); user's computer unreachable
 - The remaining 10 individual-grammar chains of the 25 no-V
   chains (idx 14 closed by this kit; K2303/K2304/K2305
   residual).
-- The cap-visibility threshold p + r <= 4: why the budget
-  triangle cuts exactly there (budget model of the BFS frontier
-  depth at each m).
+- The visibility ellipse generalizes: for ANY cap C*m the
+  census-visible XR region is {inc <= C*m}, a growing family of
+  ellipses; the same argument (path-independent inc + inc cap)
+  applies verbatim to the W/V/RS/LD families -- their census
+  visibility regions are their inc sublevel sets in closed
+  form.

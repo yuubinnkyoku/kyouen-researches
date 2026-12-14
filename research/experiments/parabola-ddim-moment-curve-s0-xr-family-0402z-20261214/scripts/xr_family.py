@@ -45,10 +45,19 @@ Parts:
   E  Window accounting m in [3, 22], BFS cap 20m (census
      convention): every predicted XR state with p + r <= 4 is
      reachable with inc = closed form; every predicted state with
-     p + r >= 5 is beyond the cap-20m budget (NOT unreachable:
-     sufficiency is unconditional by Part S); no reachable state
-     solves the XR form with a violated relation; no reachable
-     XR-form state outside the prediction list.
+     p + r >= 5 is beyond the cap (NOT unreachable: sufficiency
+     is unconditional by Part S); no reachable state solves the
+     XR form with a violated relation; no reachable XR-form
+     state outside the prediction list.
+  E2 Census visibility = the inc sublevel set, EXACTLY.  The
+     published bfs caps the cumulative PATH INC (not a node
+     count); inc is path-independent; hence a reachable XR state
+     is in the cap-20m census iff inc <= 20m, which by the
+     closed form is the ELLIPSE p^2+3pr+3r^2-p-9r <= 17
+     (inc - 20m = 2*(p^2+3pr+3r^2-p-9r-17), coefficient-exact).
+     Symbolic identity + pointwise equivalence against the BFS
+     on all 57 window predictions.  The small-window shadow of
+     the ellipse is the triangle p + r <= 4.
   C  Concrete box replay p in [2, 40] x r in [0, 15] plus far
      spots, byte-exact against the final form, path inc == norm
      identity == closed form.
@@ -483,19 +492,23 @@ def F2(n):
         + n * Fraction(1, 6)
 
 
+def inc_poly():
+    """inc as an exact bivariate polynomial in (p, r) (Part X)."""
+    p = Poly.var("p")
+    r = Poly.var("r")
+    m = affine(1, 3, 4)
+    return ((p + 1) ** 2
+            + (F2(affine(0, 1, -1)) - F2(affine(0, 0, -2)))
+            + (F2(4 * m - 1) - F2(affine(0, 1, 2)))
+            + (4 * m + 1) ** 2
+            - (F2(4 * m) - m ** 2))
+
+
 def run_inc():
     p = Poly.var("p")
     r = Poly.var("r")
     m = affine(1, 3, 4)
-    # inc = sum(XR) - sum(W(m))
-    # sum(W(m)) = F2(4m) - m^2
-    # sum(XR) = (p+1)^2 + [F2(r-1) - F2(-2)]
-    #           + [F2(4m-1) - F2(r+2)] + (4m+1)^2
-    got = ((p + 1) ** 2
-           + (F2(affine(0, 1, -1)) - F2(affine(0, 0, -2)))
-           + (F2(4 * m - 1) - F2(affine(0, 1, 2)))
-           + (4 * m + 1) ** 2
-           - (F2(4 * m) - m ** 2))
+    got = inc_poly()
     # claimed: m^2 + 8m + (p+1)^2 - 3r^2 - 6r - 3
     want = m ** 2 + 8 * m + (p + 1) ** 2 - 3 * r ** 2 - 6 * r - 3
     ok(got == want, "X: inc polynomial identity FAILED")
@@ -657,13 +670,61 @@ def run_window():
        f"E: budget set {sorted(budget)}")
     LOG.append(f"E: reachable within cap-20m: "
                f"{sorted(reachable)} (exactly p+r <= 4)")
-    LOG.append(f"E: beyond cap-20m budget: {len(budget)} "
+    LOG.append(f"E: beyond the cap-20m inc budget: {len(budget)} "
                "predicted states (all p+r >= 5; sufficiency "
                "unconditional by Part S)")
     LOG.append("E: no reachable XR-shape state violates the "
                "relation; none outside the prediction list")
     print(f"XR_WINDOW accounting OK "
           f"(reachable={len(reachable)}, budget={len(budget)})")
+
+
+def run_visibility():
+    """E2: census visibility = the inc sublevel set, EXACTLY.
+
+    The published bfs caps the CUMULATIVE PATH INC (not a node
+    count): a neighbor is admitted iff its discovery-path inc
+    <= cap.  inc is path-independent (the Part X norm identity:
+    every path to a state has inc = sum(state) - sum(W(m))), so
+    a reachable state is in the cap-20m census iff
+    inc(XR(p,r)) <= 20m.  By the closed form,
+
+      inc - 20m = 2*(p^2 + 3pr + 3r^2 - p - 9r - 17),
+
+    so the visible region is the ELLIPSE
+    p^2 + 3pr + 3r^2 - p - 9r <= 17 (positive definite form,
+    discriminant 9 - 12 < 0).  Symbolic identity + pointwise
+    equivalence against the BFS on every window prediction.
+    """
+    from q20_extract import bfs
+    pp, rr = Poly.var("p"), Poly.var("r")
+    mm = affine(1, 3, 4)
+    lhs = inc_poly() - 20 * mm
+    rhs = 2 * (pp ** 2 + 3 * pp * rr + 3 * rr ** 2 - pp
+               - 9 * rr - 17)
+    ok(lhs == rhs, "E2: inc - 20m ellipse identity FAILED")
+    LOG.append("E2: inc - 20m = 2*(p^2+3pr+3r^2-p-9r-17) "
+               "(coefficient-exact); census visibility = the "
+               "ellipse p^2+3pr+3r^2-p-9r <= 17")
+    LO, HI = 3, 22
+    n = 0
+    for m in range(LO, HI + 1):
+        seen, _ = bfs(m, 20 * m)
+        for p in range(2, 40):
+            for r in range(0, 12):
+                if p + 3 * r + 4 != m:
+                    continue
+                st = xr_state(p, r, m)
+                ell = (p * p + 3 * p * r + 3 * r * r - p
+                       - 9 * r - 17 <= 0)
+                ok(ell == (st in seen),
+                   f"E2: m={m} ({p},{r}) ellipse {ell} vs "
+                   f"BFS {st in seen}", log=False)
+                n += 1
+    ok(n == 57, f"E2: prediction count {n} != 57")
+    LOG.append("E2: ellipse membership == BFS cap-20m "
+               "membership on all 57 window predictions")
+    print("XR_VISIBILITY ellipse OK (57 predictions)")
 
 
 # ----------------------------------------------------------------------
@@ -694,6 +755,7 @@ def main():
     run_inc()
     run_census()
     run_window()
+    run_visibility()
     run_box()
     print(f"XR_FAMILY_OK checks={CHECKS[0]}")
     LOG.append(f"XR_FAMILY_OK checks={CHECKS[0]}")
