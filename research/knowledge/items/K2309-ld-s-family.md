@@ -1,8 +1,8 @@
 ---
 id: K2309
-title: "LD-s(a,c,s,t)族（s≥0一般化・groundwork）: 25非Vチェーンcensus全99メンバースロットで出版4族（RS/LD/XR/HD）に唯一解けなかった状態=chain idx 20のm=20メンバーがs=2で閉じcensus完全分類完了——inc閉形式は4変数多項式恒等式として厳密代数証明（2つの表示・s=0/1特殊化はK2305出版形式と係数正確に一致・−F(s−1)項がnaive拡張の7ずれの正体）、文法は1,966点ボックス+遠点でbyte-exact有限検証（sブロックのs回反復・BFS経路抽出で構造確定・chains 15/17/18/20全12メンバーのBFS経路がテンプレートに一致）、cap-20窓[3,22]で88予測=85出版+3新規(s=2)のうち31到達（m=21状態はinc 420=20·21でキャップちょうど上）、個別文法residual 8→7、**sufficiencyの記号証明は次課題（設計をキットREADMEに文書化）**"
+title: "LD-s(a,c,s,t)族（s≥0一般化・groundwork）: 25非Vチェーンcensus全99メンバースロットで出版4族（RS/LD/XR/HD）に唯一解けなかった状態=chain idx 20のm=20メンバーがs=2で閉じcensus完全分類完了——inc閉形式は4変数多項式恒等式として厳密代数証明（2つの表示・s=0/1特殊化はK2305出版形式と係数正確に一致・−F(s−1)項がnaive拡張の7ずれの正体）、文法は1,966点ボックス+遠点でbyte-exact有限検証（sブロックのs回反復・BFS経路抽出で構造確定・chains 15/17/18/20全12メンバーのBFS経路がテンプレートに一致）、cap-20窓[3,22]で88予測=85出版+3新規(s=2)のうち31到達（m=21状態はinc 420=20·21でキャップちょうど上）、個別文法residual 8→7、**sufficiencyはPart Sで全称記号証明済み（複合変数P:=s·c＋RS矩形パターン・4ラン・2回実行byte-identical）——K2309はprovedへ昇格**"
 kind: theorem
-status: partial
+status: proved
 date: 2026-12-14
 topics: [s0-parabola-moment-curve, boundary-families, ld-left-drift-family, ld-s-family, exchange-graph, census-reconciliation, reachability-grammar, inc-closed-form, budget-visibility, inc-sublevel-visibility]
 aliases: [ld-s-family, ld-s-generalization, chain-20-closure, census-complete-classification, s-ge-2-extension, ldss-groundwork]
@@ -28,10 +28,16 @@ artifacts:
     note: "54機械ログ行（checks: 90,031、到達LD-s形状状態の全列挙を含む）"
   - path: research/experiments/parabola-ddim-moment-curve-s0-ldss-groundwork-0427z-20261214/README.md
     role: documentation
-    note: "キットREADME（Part S設計: (σ,H)ブロック不変量 E(σ,H)→E(σ+1,H−c−1) のボックス{σ≥0, H≥σ+c+5}上の遷移証明、複合変数Y=(s+1)cの場合依存アフィン下界、積下界補題 X≥x0>0∧Y≥0→XY≥x0Y、場合分割(i)s=t=0 (ii)s=0,t≥1 (iii)s≥1,t=0 (iv)s≥1,t≥1、walkループgeneric w∈[1,c−2]（c=2でvacuous）+最終w=c−1、t-roundsオンカーブ M(q)=s+3t+4−2q）"
+    note: "キットREADME（Part S設計の初版: (σ,H)ブロック不変量、複合変数、積下界補題、4場合分割。実装時に設計は修正された——複合変数はY=(s+1)cでなくP:=s·c、積下界補題は不要（RS矩形パターンが両積を吸収）、ボックス仮定は単独では帰納的でなく矩形が正しい不変量、census skipはy−x∈{0,−2}でy−x=2は合法。修正の全記録はAddendum 14）"
+  - path: research/experiments/parabola-ddim-moment-curve-s0-ldss-symbolic-0446z-20261214/scripts/ldss_symbolic.py
+    role: verifier
+    note: "Part S本体: LD-s文法の全称sufficiency記号証明（8変数アフィンプローバ A,C,S,T,P,U,V,W、逐次正確最小化、RS set_run/矩形パターン流用）。4ラン: (1)s=0 (2)s=1（出版LD証明をこのプローバで再現、P:=0/P:=C） (3)s≥2,t=0（矩形v∈[0,S−1],w∈[0,(S−1)(C+1)]上の汎用ブロック遷移＋オンカーブコーナー(S,S(C+1))での境界ブロックJ=−1正確——close がブロック3をシングルトンにし、最終(2,3)はy−x=2合法で両ブロック落下、4ブロック最終形に直結） (4)s≥2,t≥1（全S+1ブロック汎用、最終ブロック出口==ラウンド入口E(S+1,S+3T+6)は複合座標でP,S項が相殺、ラウンドgeneric q∈[0,T−1]+最終q=T）。ループ足場（オンカーブ連鎖・extras/rounds反復）は宣言済み標準算術、他は全機械検証。486 concrete spot リプレイbyte-exact、2回実行byte-identical"
+  - path: research/experiments/parabola-ddim-moment-curve-s0-ldss-symbolic-0446z-20261214/output/ldss-symbolic-log.json
+    role: data
+    note: "Part S機械ログ（4ラン・7エントリ・0失敗）"
 ---
 
-# LD-s族: LDのs≥0一般化（groundwork: incは証明済み・sufficiencyは有限検証）
+# LD-s族: LDのs≥0一般化（inc・sufficiencyとも証明済み、census完全分類）
 
 ## 1. 対象と主張
 
@@ -39,7 +45,7 @@ K2305の出版LD族のドメイン壁 s∈{0,1} が人為的かどうかの問�
 
 - **主張1（PROVED・inc）**: LD-s(a,c,s,t)のinc閉形式は上記2つの表示で厳密代数証明された（4変数多項式恒等式、フィッティングなし、s=0/1特殊化は出版形式と係数正確に一致）。
 - **主張2（PROVED・census）**: 25チェーンcensus全99メンバースロットのうち出版4族に解けない唯一の状態はchain 20 m=20であり、LD-s(3,2,2,0)として解ける。LD-s追加後censusは完全分類される（1→0）。
-- **主張3（有限検証のみ・sufficiency）**: 文法テンプレート（s=1ブロックのs回反復）は1,966点でbyte-exact。**全称sufficiencyは未証明・次課題**（設計はキットREADME、LDのld_symbolic.pyパターンの複合変数拡張）。
+- **主張3（PROVED・sufficiency、Part S）**: 文法テンプレート（s=1ブロックのs回反復）は全ドメインa>c≥2, s≥0, t≥0でW(m)からLD-s(a,c,s,t)(m)へ到達する全称sufficiencyが記号証明された（ldss-symbolicキット、Addendum 14。1,966点byte-exact有限検証から全称へ昇格）
 - **主張4（窓内のみ・necessity）**: 窓[3,22] cap 20mで到達LD-s形状状態は全て関係式を満たし予測一覧内。窓外は未証明。
 
 ## 2. 方法
@@ -48,7 +54,7 @@ classify25.pyによるcensus全分類がoutlierを特定（chain 20 m=20、s=2�
 
 ## 3. 未解決・次課題
 
-- **Part S（最優先）**: LD-s文法の全称sufficiency記号証明。キットREADMEの設計（(σ,H)不変量、複合変数Y=(s+1)c、積下界補題、4場合分割）に従いld_symbolic.pyを複合変数対応に拡張。成功ならK2309のstatusをpartial→provedに更新しLD-sをTheoremに昇格。
+- **Part Sは完了（Addendum 14）**: 全称sufficiency記号証明、K2309はprovedへ昇格済み。設計からの修正3点（複合変数P:=s·c、矩形が正しい不変量、census skipはy−x∈{0,−2}）はAddendum 14に記録。
 - **必要性方向**: 窓外での「到達可能LD-s形状状態⇒関係式」の全称証明（LD/XR/HDと共通の残課題）。
 - 個別文法**残り7本**（RS線{10,13,16,23}+LD線{15,17,18}）の族化。K2307の「オーバーラップ構造の示唆」予想（残るone-offチェーンも既知族とのオーバーラップラインを低端に持つ2パラメータ族の対角線として組にできるか）の最初の検証候補はRS線4本。
 - chains 15/17/18のresidual扱い（帳簿慣例の質問）: メンバー解決可能+BFS経路が族テンプレートに一致しており、「線として閉じた」と数えるかは所有者の判断。
