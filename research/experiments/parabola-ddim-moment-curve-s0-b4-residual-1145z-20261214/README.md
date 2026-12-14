@@ -265,3 +265,39 @@ symbolically and DERIVE the inc from them.
 
 Output: output/b4fam4-log.json (20,206 bytes; per-template
 statistics, inc-only and hard-mismatch examples).
+
+## Step 5 (1530z): the natural-domain law (b4_domain.py,
+399,952 checks, run twice byte-identical; inputs: the step-1
+b4-log.json and the step-3 b4fam3-log.json, sha256-pinned)
+
+BV2 (step 4) showed the STATE closed forms are exact wherever
+they predict a non-degenerate sorted-disjoint configuration.
+This step pins down that domain exactly:
+
+  D1  per fitted template, per count vector of a box (varying
+      counts in [1,6]), the minimal m in [1,121] with a non-
+      degenerate prediction AND an exact replay match.
+  D2  THE NATURAL-DOMAIN LAW: the boundary m0 is an EXACT
+      LINEAR form in the varying counts for ALL 22 fitted
+      templates, fitted by exact rational solve on all
+      sampled vectors, 0 violations.  Examples: the 67-member
+      template m >= b + 2d + 5; the 30-member template
+      m >= 7 + 2b + 2d; the 18-member template m >= 5 + b + d.
+  D3  THE CENSUS EDGE LAW: for every one of the 204 census
+      member rays of the fitted templates, the ray's first
+      member m (mlo) EQUALS the fitted m0 at the member's
+      counts -- 204/204, 0 exceptions.  The census ray spans
+      begin exactly at the natural domain boundary: the
+      schema's validity domain [m0, inf) and the census
+      visibility domain share their lower edge; the upper
+      edge is the visibility death (step 2 D2).  The domain
+      coefficients are small non-negative integers (0..4),
+      suggesting a per-pair contribution rule -- the first
+      lemma target for the symbolic grammar-replay proof.
+
+NOT a universal claim: sampled boxes, m in [1,121]; the
+symbolic proof of the domain law (and of the state forms on
+m >= m0) is future work.
+
+Output: output/b4fam5-log.json (8,951 bytes; per-template
+domain forms, mlo cross-check table).
