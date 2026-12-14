@@ -266,3 +266,81 @@ Epistemic state (unchanged): 11x11 empty board UNKNOWN;
 verdicts not consumed; check.py/build.py not run (no repo
 checkout, fast-lane convention); user's computer unreachable
 (scheduled task).
+
+## Outcome 5 (K2359): Proposition G premise failure-mode classification (K2357 next-task (b) settled)
+
+Kit: `research/experiments/parabola-ddim-moment-curve-s0-l3-propg-failure-modes-1915z-20261214/`
+verifier `scripts/propg_failure_modes.py`
+(PROPGFAILUREMODES_OK checks=75 failures=0, three runs
+byte-identical, < 1 s, zero import, no dependency pins --
+five self-defined instances, disclosed as outside the
+published template family).
+
+- **Lemma R (proved, hand proof; membership machine-checked
+  for both wedge families)**: for W2 = {x1 >= x2+1,
+  x2 >= 1} with m = (2,1) and W3 = {x1 >= x2+1, x2 >= 2,
+  1 <= x3 <= x2-1} with m = (3,2,1), m+e_1 is in W but
+  m+e_2 is not (and m+e_3 is not in W3).  Hence
+  shift_1(m) > 0 forces g(m+e_1) > g(m) with m+e_1 in W:
+  the Proposition-G conclusion ALWAYS fails.  Direction 1
+  (the free direction) negativity of (G2) is necessary for
+  both published wedge families; directions 2/3 admit no
+  immediate witness.
+- **Five constructed instances, complete S^W enumerations**
+  (rigorous: lambda_min >= det/tr ball bound, exact
+  isqrt box, +2 pad stability; infinite-wedge argmax =
+  S^W argmax since g(m) >= 0 and W \ S has g < 0):
+  - FM1 (M=[[2,1],[1,2]], c=(5,5), e+ = 150, shifts
+    +18/+20): FAILS via the Lemma-R witness (3,1) with
+    g = 94 > 76; argmax = THREE-point tie {(5,4),(6,4),
+    (6,5)} at g = 148, each at A-distance^2 exactly 2
+    from c.  |S^W| = 70.
+  - FM4 (M=[[2,5],[5,20]], c=(-3,3), e+ = 308, shifts
+    -2/+10, direction 2 only): HOLDS -- the reversal is
+    absorbed: m+e_2 = (2,2) not in W; the two-step gain
+    shift_2(m+e_1) + shift_1(m) = 0 + (-2) = -2 < 0, and
+    shift_2(m+e_1) = 0 EXACTLY (g(3,2) = g(3,1) =
+    g(m) - 2).  Argmax = {(2,1)}, g* = 278.  |S^W| = 29.
+  - FM5 (M=[[2,1],[1,2]], c=(3/2,13/5), e+ = 1791/50,
+    shifts -4/5 and +17/5, direction 2 only): FAILS via
+    the DIAGONAL step: gain 7/5 - 4/5 = 3/5 > 0, argmax =
+    {(3,2)} = m+(1,1), g* = 162/5.  |S^W| = 11.
+  - FM2 (M=[[3,-1],[-1,3]], c=(0,0), e+ = 100, (G1)
+    fails, shifts -13/-5): HOLDS, argmax = {(2,1)},
+    g* = 89 -- (G1) is NOT necessary, even though S^W
+    contains local reversals (5,1) shift_2 = +1 and
+    (6,1) shift_2 = +3 (no direction-1 reversal can exist
+    on W: shift_1 = -6b+2d-3 <= -4d-9 < 0).  |S^W| = 13.
+  - FM3 (M=[[3,-1],[-1,3]], c=(27/10,17/10), e+ = 100,
+    (G1) fails, both shifts -1/5): FAILS -- the negative
+    cross-term tilts the A-metric; c lies exactly on the
+    wedge edge b = d+1 and the interior point (3,2) =
+    c+(0.3,0.3) beats m = c-(0.7,0.7) by 8/5; argmax =
+    {(3,2)}, g* = 2491/25, with 9 reversal points in
+    S^W yet a single-point argmax.  |S^W| = 27.
+- **Classification**: (i) (G2) direction-1 negativity is
+  necessary (Lemma R, general); (ii) direction-2
+  negativity is sufficient but neither necessary (FM4)
+  nor harmless (FM5); (iii) (G1) is sufficient but not
+  necessary (FM2) and cannot be dropped (FM3).  This
+  settles K2357 next-task (b) and K2358 next-task (b).
+- Next tasks opened: (a) quantify the FM3 mechanism
+  (negative cross-term + c near the wedge edge) as a
+  sufficient condition in 2-D; (b) sweep A_n =
+  [[2,n],[n,20]] to decide whether FM4's exact absorption
+  (shift_2(m+e_1) = 0) is accidental or structural;
+  (c) construct 3-D W3 analogues of FM4/FM5 for
+  directions 2/3.
+
+Self-disclosure (Outcome 5): none -- all hand-computed
+predictions (vertex shifts, argmax sets, tie structure,
+reversal points, absorption identity shift_2(m+e_1) = 0)
+were confirmed by the verifier on the first run; one
+argument-order bug (shift(i, v) called as shift(v, i))
+was caught by the first run's traceback and fixed before
+any record was produced.
+
+Epistemic state (unchanged): 11x11 empty board UNKNOWN;
+verdicts not consumed; check.py/build.py not run (no repo
+checkout, fast-lane convention); user's computer unreachable
+(scheduled task).
