@@ -145,3 +145,57 @@ step-1 b4-log.json, sha256-pinned below)
 
 Output: output/b4fam-log.json (31,395 bytes; template table with
 member rays, slopes, count sets).
+
+## Step 3 (1330z): parametric closed forms per template
+(b4_paramfam.py, 297 checks, run twice byte-identical; input: the
+step-1 b4-log.json, sha256-pinned below)
+
+Model: within a family template (fixed collapsed pair sequence),
+let the run-count positions that actually VARY among the
+census-reachable members be the parameters.  Hypothesis (verified,
+not assumed): every schema coefficient (state endpoint slopes and
+intercepts) and the inc slope/intercept of every member ray is an
+exact multilinear polynomial of degree <= 2 in the varying counts
+-- the same shape as the published family closed forms (K2313 web
+inc = (2a+6b+8)m + 2ab + 2a + 2b + 2; B_k inc = (2k+10)m - 2k^2
+- 4k).
+
+  F1  Per template: the varying-count positions, the fixed-count
+      affine relations, and the AFFINE HULL of the reachable
+      count vectors (the counts are usually affinely dependent,
+      e.g. positions 1,3,5 always equal; fits are done in exact
+      integer hull coordinates).
+  F2  Per template: exact rational fit (Fraction arithmetic,
+      overdetermined solve on ALL members, full verification on
+      all members) of every coefficient on the degree-<=2
+      multilinear basis, with fallback cascade deg2 -> deg2ns ->
+      bilin -> lin.  RESULT: of the 44 clean-ray templates, 22
+      admit an EXACT closed form (deg2: 11, deg2-loo: 1, deg2ns:
+      8, lin: 2), covering 204 of the 226 clean-ray members; 22
+      single-member templates; 0 with no exact form.  Example:
+      the 67-member template ([0,0],[0,1],[1,1],[2,2]) with
+      varying counts (b,d) at positions (1,3) has
+      inc = (4+2b+2d)m + (-4-2b-6d-2bd-2d^2), verified on all 67
+      members.
+  F2-loo  The single template that resisted the plain cascade
+      ([0,0],[0,1],[1,1],[1,2],[1,1],[1,2],[1,1],[1,2],[1,1],
+      [2,2], 9 members) is resolved by LEAVE-ONE-OUT: exactly one
+      member (all varying counts = 1) is a merge-degenerate
+      anomaly at the domain edge (its block-2 hi endpoint is 1
+      where the pattern gives f+3); the remaining 8 members fit
+      an exact deg2 form (rank-deficient but consistent -- the
+      kept members do not span all basis functions; the recorded
+      coefficient vector is a valid non-unique certificate
+      verified pointwise on all 8).
+  F3  The closed-form coefficient tables for all 22 fitted
+      templates are recorded in the machine log -- the direct
+      targets for the symbolic grammar-replay proof pass.
+
+NOT a universal claim: the closed forms are verified on the
+census-reachable members only (m in [1,110] plus the C8 probe
+range); universality in m and in the counts needs the symbolic
+grammar-replay proof (future pass).
+
+Output: output/b4fam3-log.json (16,369 bytes; class histogram,
+hull dimensions, per-template coefficient tables, the anomalous
+member).
