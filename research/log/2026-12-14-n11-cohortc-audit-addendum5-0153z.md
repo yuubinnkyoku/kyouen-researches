@@ -92,3 +92,42 @@ checkout, scheduled-task convention). Computer unreachable
 4. 4137 remaining r2313..r2331 and 4725 remaining r2348..r2387 lane
    restarts remain owner decisions.
 5. 2035z log clobber monitoring: continue.
+
+## Addendum 1 (same session, ~0230Z): idx 137 -> 151 + FINDING C8
+
+After the first publication the runner continued: **15 more scopes
+closed (idx 137-151), 225 rows = 216 OK + 13 UNPARSED (all unpinned
+informational header lines) + 1 MISMATCH (manifest self-pin) + 0
+MISSING**. Kit: research/experiments/n11-manifest-repo-audit-
+cohortc-restart-addendum6-0230z-20261214/ (commit 55b1251a,
+fetch-back 5/5 git blob SHA-1 match).
+
+- **FINDING C8 (new; detected, repaired, re-audited clean)**:
+  24m-forbidden-quad-classification-20261209 (K1943, single commit
+  871c402f) — all 13 files mismatched their MANIFEST pins because
+  every file was pushed with the final trailing newline stripped
+  (bash stdout round-trip defect class, cf. 68c0f739). Pre-repair
+  proof: sha256(fetched + "\n") == pin for 13/13 rows. Repair
+  commit 96359ac1 restored the newlines (pre-push sha256(fixed) ==
+  pin for 13/13); post-repair re-audit of idx 142: 13/13 OK.
+  CLOSED. No data/verdict content affected.
+- **FINDING C7-class instance #2 (idx 150)**:
+  ag2q-complete-cap-minima-20261129 manifest pins itself (pin
+  adfc60a5... vs actual 1ef440b7...; commits c998ea33/ed0a4ee5 both
+  2026-11-29T03:19Z, wrong-at-publish). Self-referential
+  impossibility, same structural class as FINDING C7 (idx 100).
+  Other 27 rows OK. Owner action: remove/annotate the self-row.
+- **VARIANT-C (new manifest format variant, idx 149)**:
+  ag23-hesse-independent-verification-20261128 uses literal-prefix
+  rows `sha256  <pin>  <path>` — 3/3 UNPARSED by the standard parser,
+  re-verified by literal-prefix parse: **3/3 OK**. Extends the
+  FINDING C6 family (A path-first, B repo-rooted, C literal-prefix).
+- idx 144-147 UNPARSED rows: unpinned header lines (title / paths
+  note / generated note), no pins to verify, benign.
+- State: done 119/309, heavy 33, idx 152 partial 2/22
+  (ag2q-evenchar-direction-coverage). Resume at idx 152 row 3/22.
+
+Cumulative MISMATCH now: FINDING C7 (idx 100) + idx 150 self-pin
+(both owner-action) — FINDING C8 repaired in-session. Cumulative
+MISSING unchanged (23, FINDING C2). 11x11 empty board UNKNOWN
+(unchanged); no verdict consumed.
