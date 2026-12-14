@@ -1,0 +1,20 @@
+# Kit: parabola-ddim-moment-curve-s0-l3-ellipsoid-general-laws-1915z-20261214
+# Verifier: scripts/ellipsoid_general_laws.py  (ELLIPSOIDGENERAL_OK checks=6289 failures=0,
+# three runs byte-identical on stdout, stderr and output JSON, ~7 s per run)
+f1f6895b17682c2980062652c0e7e8f7e7d650a0ab676f9b857429f91e781206  scripts/ellipsoid_general_laws.py
+ccc1b74df865fb3fb541866664f5714d6171430a31860e542ceb5168c4fa3b68  output/egl-log.json
+8c7b06ba7fed15a0aa1d951911528c6a33836b99f39cd2457c5662d73fcd040f  output/egl-run1.log
+8c7b06ba7fed15a0aa1d951911528c6a33836b99f39cd2457c5662d73fcd040f  output/egl-run2.log
+8c7b06ba7fed15a0aa1d951911528c6a33836b99f39cd2457c5662d73fcd040f  output/egl-run3.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/egl-run1.err
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/egl-run2.err
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/egl-run3.err
+1a3b201578703d1b1bd1b7f23be4ca989874cdc3c72cc2bec81a7910614a3484  README.md
+# Dependencies (published, pinned -- the six ellipsoid kit outputs + the K2351 unify output):
+41ef4a0903c31b408333da21ad9859295fde0dc3d83882ccca6b718d9c993cad  ../parabola-ddim-moment-curve-s0-l3-k2338-gap-ellipsoid-1815z-20261214/output/gap-log.json
+2022f1e901d2e404cca1c85c14e0acc9701dd14b15d12010f5de1e7e3d8391e9  ../parabola-ddim-moment-curve-s0-l3-k2344ol-gap-ellipsoid-1815z-20261214/output/olg-log.json
+296f3206fb915cc7c6c1c4b5a1efae429472617baf9d94b14ad68a357debf1a8  ../parabola-ddim-moment-curve-s0-l3-k2344-gfun-ellipsoid-1815z-20261214/output/gfe-log.json
+a3c2be2446e951124aed9db550e8b282b58ea113a7e5e40775c9fbff4164b5e0  ../parabola-ddim-moment-curve-s0-l3-k2341-gfun-ellipsoid-1815z-20261214/output/k41ge-log.json
+d19ab0ed1b3c88bedc01d23f7df792377b0ef1cca9ba646d141c8cf3152a6d1e  ../parabola-ddim-moment-curve-s0-l3-k2340-gfun-ellipsoid-1815z-20261214/output/k40ge-log.json
+c7ed509af5eba5e34d87c5a3659b5d13cae7b4f70d566068b8ccab067aeb439f  ../parabola-ddim-moment-curve-s0-l3-k1-visibility-ellipsoid-1815z-20261214/output/k1ve-log.json
+280cef8184e5a857a3ce47c8efff8db22f305f9add39b1d30974185de3703106  ../parabola-ddim-moment-curve-s0-l3-ellipsoid-parametric-unify-1815z-20261214/output/ep4-log.json
