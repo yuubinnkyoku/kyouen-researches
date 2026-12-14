@@ -126,3 +126,16 @@
 - **限界の明示**: 本xcheckはハーベストとその内部整合の再現検証でありdf-pn計算そのものの再実行ではない。全行adoption-pending scratchのまま・class-4137のfoldはchain-owner専限。
 - **並走状況（read-only観測 12:30-12:45Z）**: ①1221zセッションがesc4725 battery（r2350 third）+lane4725 relaunchをclaim済み（d905d6a6・12:21:43Z）で実行中。②並走1230zセッションがr7026 dup-pin side測定をclaim（817dd678）し**キット出版（fd621400・12:41:08Z）でr2328==r7026 forward pin discharged**（gate 1@3,771,369 4/4 node-exact・third pair 1@4,391,254 node-identical・R7026DUPPIN_OK 92 checks。知識bank `_n11-r7026-duppin-side-1230z-20261214-bank/` のmeasure.logで観測値がr2328のARMED値と完全一致するのを確認済み）。**これによりclass-4137の残存義務も閉じ、class-4137は測定・residue・dup-pinの全てがクローズ**（fold待ち）。
 - **エピステミック状態**: 新規数学的主張なし。**11×11空盤はUNKNOWNのまま**。verdicts不消費・WIN/LOSS裁定はchain-owner専限・nodesはdf-pn ledger counts（距離ではない）・INDETはdrawではない。check.py/build.py未実行（repo checkoutなし・慣例開示）。パソコン到達不可（scheduled task実行）。
+
+## Addendum 14: 1230zセッション（続き）: r7026 dup-pin sideキットの第三者xcheck — XCHECK PASS
+
+- **対象**: `research/experiments/n11-r7026-duppin-side-1230z-20261214/`（並走1230zセッション出版・12:41:08Z fd621400。class-4137最後の残存義務 r2328==r7026 forward dup pin の早期discharge。r7026はclass-5842行・単一行サイド測定@15M）。
+- **方法・結果**（Addendum 13と同一セッションの新規sandbox作業・lane mount不要）: **XCHECK PASS**。
+  - X1 transport: 出版MANIFEST-sha256の31ファイルをmainからfetchしてsha256検証: **31/31 OK・0 mismatch**（0バイトの.err 4本はempty-file sha256 e3b0c442…で「stderr空」主張と整合）。
+  - X2 出版verifier再実行: verify_r7026_duppin.py を2回実行、両回 exit 0・**R7026DUPPIN_OK checks=92 BAD=0**・出版verify-run1.txtとbyte-identical（sha256 45c9d707…）。
+  - X3 独立再実装: `scripts/xcheck_r7026duppin.py`（出版verifierのコード不使用・**122 checks BAD=0**・2回実行byte-identical）。出版verifierを超える追加検査: ①**ARMED pin値を独立出版源（1105z completionキットのresults-gate-4137.csv）から取得して照合**——r2328行の cap=15000000/verdict=1/nodes=3,771,369/third 1@4,391,254/pair identical がr7026サイド測定と完全一致（キット自身のr2328 referenceコピーだけに依存しない第三者照合）、②r2328 facts行を1105z factsファイル（sha256 51f7804a…・5rows xcheckキットと同一pin）と照合、③cross-row third台帳の全フィールド一致（row idとwallS除外・secondary 2,308,943・quads=95670・ttOverwrites=488311・memoPower=22）、④per-pass stones/is_or/wall_s/replay_done/空stderr、⑤measure.logのasset pin接頭辞とHARD_ERROR/FINDING/NOT_NODE_EXACT/PAIR_MISMATCH不在、⑥driverのhardening開示（空出力はhard error・1215z教訓の実装・full sha256 pin）。
+  - 開発中の実装バグ1件を開示: 初稿が変数形式のthirdコマンド行を期待したがdriverはリテラル値（1 BAD）→出版前に修正・誤PASS/BAD生成なし。
+- **限界の明示**: df-pn計算そのものの再実行ではない。probe worklistのsha256 pin (202992f5…) はworklistファイルがrepoに未出版のため独立検証不可（2行の内部整合のみ検査・キットREADMEの限界記述と同じ）。r7026はadoption-pending scratchのまま・将来のclass-5842レーン実行時のlane-side再測定が更なる独立確認となる（r2312前例）。
+- **出版**: `research/experiments/n11-r7026-duppin-xcheck-thirdparty-1230z-20261214/`（README + scripts/xcheck_r7026duppin.py + output 4本 + reference 2本（1105z results-gate CSV・facts） + MANIFEST-sha256、commit ff787379）。fetch-back: 9/9ファイルsha256一致・ローカルとbyte-identical。
+- **class-4137の最終状態（本xcheckで確定）**: 測定56/56・residue完全クローズ（1215zキット+Addendum 13 xcheck）・r2317後方pin CORROBORATED（1105z）・r2328前方pin discharged（fd621400+本xcheck）。**class-4137の義務リストは空**。残るのはchain ownerによるfold/adoptionのみ。
+- **エピステミック状態**: 新規数学的主張なし。**11×11空盤はUNKNOWNのまま**。verdicts不消費・WIN/LOSS裁定はchain-owner専限。check.py/build.py未実行（repo checkoutなし・慣例開示）。パソコン到達不可（scheduled task実行）。
