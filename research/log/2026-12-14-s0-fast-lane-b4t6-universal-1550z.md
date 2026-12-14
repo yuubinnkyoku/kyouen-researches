@@ -115,3 +115,57 @@ Composition argument is the human-readable README step (each
 stage machine-checked).  11x11 empty board: UNKNOWN; verdicts
 not consumed; check.py/build.py not run (no repo checkout,
 fast-lane convention).
+
+## Second result (same session): the 3 quasi rays are structurally
+uniform (computed)
+
+Kit: research/experiments/parabola-ddim-moment-curve-s0-l3-quasi-
+uniform-1605z-20261214/ (verifier scripts/quasi_uniform.py,
+QUASIUNIFORM_OK checks=79, < 1 s; K item K2342, status computed;
+K2331 step 14 appended).
+
+After publishing the B4T6 kit, the remaining 2 quasi rays of the
+K2331 decomposition were derived by exact replay:
+
+* quasi #1 (groups[1], canon [[0,1],[1,2]], m[1,110] holes[2],
+  inc law 16m) is the e=1 member of the SEED-LESS family
+  T''(e) = (0,1),(1,2)^e:
+  G''(e,m) = ((-1,e-1),(e+1,m-1),(m+1,4m-1-e),(4m-e+1,4m+1)),
+  inc = (e+1)(8m+2-2e), m0 = e+2 (block1 length identity).
+  The (1,2)^e loop is a MERGE-EVERY-STEP loop (each push's
+  singleton merges into block 0) -- the structural opposite of
+  the K2334-K2341 no-merge loops, and the smallest
+  universal-proof candidate of the series.  Census footprint:
+  e=1 ONLY (immortal, cap diff 4m).  Prefix@1 inc 18 (dev +2e,
+  margin 2), hole@2 3-block inc-on-law (32 = 16*2), ray [3,110].
+* quasi #3 (groups[55], canon T(2,1)+(2,2),(2,3), m[13,110]
+  holes[14], inc law 20m-100) is the (2,1,1) member of the
+  PUBLISHED 4-ray template (b,e,f) (one of the 45; census clean
+  rays (4,1,1),(3,2,2),(3,1,1),(2,2,1)).  Its e=f=1 slice:
+  G'(b,m) = ((-1-b,-b),(0,1),(4,m-7-2b),(m-5-2b,4m)),
+  inc = (4b+12)m-2(b+3)(b+8) (FULLY FACTORED), m0 = 2b+11.
+  Census footprint: b=2 quasi (IMMORTAL, cap diff the CONSTANT
+  100 -- slope exactly 0) + b=3 clean ray [17,33] (=
+  groups[124]) + b=4 clean ray [19,21] (= groups[200]) + b>=5
+  empty (canon absent, as predicted).  Prefix@13 inc 258 (dev
+  16b+66, margin 2), hole@14 3-block inc-on-law (180 =
+  20*14-100), ray [15,110].  Prefix visible ONLY at b=2:
+  f(b) = -6b^2-14b+54 strictly decreasing, f(2)=2, f(3)=-42
+  (the K2341 D3b(vii) pattern; f == the direct cap margin at
+  every b in [2,8]).  NEW EDGE TYPE: at m0-3 the (2,2) tail
+  push SKIPS (x==y==3) -- absent in the F1/F2 quasi members.
+
+UNIFORMITY (machine-checked, 3/3): mlo == m0-2, holes == [m0-1],
+n_ray == 110-m0+1, prefix byte-equal the published
+anomalous_prefix (state AND inc), hole 3-block with total
+EXACTLY the ray law (inc-on-law in all 3 families), m0 the
+structural threshold.  The quasi/clean dichotomy inside each
+family is EXACTLY the prefix visibility (a strictly decreasing
+function with a single nonneg root).  F2 (the 6-ray family) is
+PROVED (K2341); F1/F3 are computed (exact replay at m up to
+1000, all published records byte-equal) -- their universal proofs
+are the natural next step, with F1 the smallest candidate.
+
+Epistemic: computed grade, disclosed in the kit README and K2342;
+11x11 empty board UNKNOWN; verdicts not consumed; check.py /
+build.py not run (no repo checkout, fast-lane convention).

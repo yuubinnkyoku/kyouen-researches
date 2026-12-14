@@ -1,0 +1,30 @@
+{
+ "checks": 79,
+ "families": {
+  "F1_Tpp": {
+   "grammar": "(0,1),(1,2)^e",
+   "state": "((-1,e-1),(e+1,m-1),(m+1,4m-1-e),(4m-e+1,4m+1))",
+   "inc": "(e+1)(8m+2-2e)",
+   "m0": "e+2",
+   "census": "e=1 only (immortal, cap diff 4m)",
+   "quasi_member": "e=1 = groups[1]"
+  },
+  "F2_T6ray": {
+   "grammar": "(0,0),(0,1)^b,(1,1),(1,2)^b,(1,1),(1,2)^e",
+   "m0": "2b+e+7",
+   "status": "PROVED universal (K2341)",
+   "quasi_member": "(2,1) = groups[27]"
+  },
+  "F3_Tprime": {
+   "grammar": "(0,0),(0,1)^b,(1,1),(1,2)^b,(1,1),(1,2),(2,2),(2,3)",
+   "state": "((-1-b,-b),(0,1),(4,m-7-2b),(m-5-2b,4m))",
+   "inc": "(4b+12)m-2(b+3)(b+8) [FULLY FACTORED]",
+   "m0": "2b+11",
+   "census": "b=2 quasi (immortal, cap diff 100 constant); b=3 ray [17,33]; b=4 ray [19,21]; b>=5 empty",
+   "quasi_member": "b=2 = groups[55]",
+   "prefix_visibility": "f(b)=-6b^2-14b+54, strictly decreasing, f(2)=2, f(3)=-42",
+   "skip_point": "m0-3: (2,2) push x==y==3"
+  }
+ },
+ "epistemic": "COMPUTED (not a universal proof): F1/F3 closed forms are DERIVED and verified by exact replay (published sym_apply) at m in [m0..m0+20] u {200,500,1000} for every family member in range, m0 laws verified by smallest-match search and explained by block-length validity identities, edge/prefix/skip structure verified at every member, census footprints tied byte-exactly to the published b4-log (groups[1]/[27]/[55]/[124]/[200]); the prefix-visibility monotonicity is exact polynomial algebra. F2 is PROVED universal (K2341); F1/F3 universality (all e/b, all m) is NOT proved here -- the single-step lemma machinery (K2318/K2341 pattern) is the natural next step, and F1 (a 2-loop merge-every-step family) is the smallest candidate. 11x11 empty board: UNKNOWN; verdicts not consumed; check.py/build.py not run (no repo checkout, fast-lane convention)."
+}
