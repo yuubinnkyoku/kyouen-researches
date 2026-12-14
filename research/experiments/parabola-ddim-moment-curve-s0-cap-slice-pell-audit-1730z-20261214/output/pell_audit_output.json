@@ -1,0 +1,60 @@
+{
+ "census_relevance": {
+  "dead_pell_slices": true,
+  "on_factored_slices": true,
+  "visible_pairs": [
+   "(2,1)",
+   "(3,1)",
+   "(3,2)",
+   "(4,1)"
+  ]
+ },
+ "checks": 9744,
+ "failures": [],
+ "families": [
+  "K2337-T15",
+  "K2338-T12",
+  "K2339-T9",
+  "K2340-T7",
+  "K2341-T6",
+  "K2342-F3",
+  "K2343-F1",
+  "K2344-T4"
+ ],
+ "kit": "parabola-ddim-moment-curve-s0-cap-slice-pell-audit-1730z-20261214",
+ "replay_points": 906,
+ "typeB": {
+  "K2337-T15": "disc_b=-3e(e+4)<0, disc_e=-3b^2-6b+1<0: slice-irreducible",
+  "K2339-T9": "disc_b=-8f^2-40f+4<0, disc_f=-8b^2-16b+1<0: slice-irreducible"
+ },
+ "typeC": {
+  "b_slices": [
+   3,
+   18,
+   74,
+   283,
+   1063,
+   3974,
+   14838
+  ],
+  "e_slices": [
+   0,
+   1,
+   5,
+   20,
+   76,
+   285,
+   1065,
+   3976
+  ],
+  "factorizations": [
+   "Q4(b,1)=(b+3)(b+8)",
+   "Q4(b,5)=(b+4)(b+23)",
+   "Q4(b,20)=(b+8)(b+79)",
+   "Q4(3,e)=(e+2)(e+21)",
+   "Q4(18,e)=(e+6)(e+77)",
+   "Q4(74,e)=(e+21)(e+286)"
+  ],
+  "family": "K2344-T4"
+ }
+}
