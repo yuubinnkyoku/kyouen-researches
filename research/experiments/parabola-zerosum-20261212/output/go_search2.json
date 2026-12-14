@@ -1958,11 +1958,22 @@
   "n63": {
    "forbidden": 54915,
    "n": 63,
-   "note": "greedy min size 14 gives s(63)<=14 (minimal63.json, verified); no size-13 in 317,723 greedy trials; exhaustion chain running (para63_sound.out)",
+   "note": "k<=4 exhausted-none (sound 128-bit solver); k=5..11 pending; greedy min size 14 gives s(63)<=14 (minimal63.json, verified); no size-13 in 317,723 greedy trials; exhaustion chain running (para63_sound.out)",
    "points": 127,
    "s": null,
    "s_exact": false,
-   "searches": {},
+   "searches": {
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 210882
+    },
+    "4": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 5797225
+    }
+   },
    "witness_t_upper_bound": [
     -63,
     -50,
@@ -1978,6 +1989,31 @@
     53,
     54,
     57
+   ]
+  },
+  "n64": {
+   "forbidden": 57582,
+   "n": 64,
+   "note": "greedy min size 14 gives s(64)<=14 (minimal64.json, verified); no size-13 in 315,764 greedy trials; exhaustion chain running (para64_sound.out)",
+   "points": 129,
+   "s": null,
+   "s_exact": false,
+   "searches": {},
+   "witness_t_upper_bound": [
+    -61,
+    -53,
+    -50,
+    -22,
+    -10,
+    -5,
+    0,
+    2,
+    10,
+    11,
+    24,
+    28,
+    46,
+    54
    ]
   }
  }
