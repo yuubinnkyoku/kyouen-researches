@@ -1,0 +1,22 @@
+11:15:06 R2321ESC_START mode=full bin=36542394eb3f7ab0 key=3459327463775010816:34359738368 legal=97
+11:15:07 pass1 done: 
+11:15:07 pass2 done: 
+11:15:07 pass3 done: 
+11:15:07 pass4 done: 
+11:15:07 sigs [][][][]
+11:15:07 R2321ESC gate NOT_NODE_EXACT or empty at 60M
+11:15:41 R2321ESC_START mode=full bin=36542394eb3f7ab0 key=3459327463775010816:34359738368 legal=97
+11:20:11 pass1 done: 97,0,60000000,1,30290031
+11:25:38 pass2 done: 97,0,60000000,1,30290031
+11:31:03 pass3 done: 97,0,60000000,1,30290031
+11:35:19 pass4 done: 97,0,60000000,1,30290031
+11:35:20 sigs [97,0,60000000,1,30290031][97,0,60000000,1,30290031][97,0,60000000,1,30290031][97,0,60000000,1,30290031]
+11:35:20 R2321ESC gate result=1 nodes=30290031
+(node:8714) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+11:43:33 third A@60000000: third,2321,5,97,97,1,36529729,18628358,482.31,3459327463775010816,34359738368,clean,quads=95670,ttOverwrites=32335425,memoPower=22
+(node:8945) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+11:52:47 third B@60000000: third,2321,5,97,97,1,36529729,18628358,541.29,3459327463775010816,34359738368,clean,quads=95670,ttOverwrites=32335425,memoPower=22
+11:52:47 R2321ESC third@60000000 pair node-identical result=1
+11:52:47 R2321ESC_DONE result=1 agrees with gate 1
