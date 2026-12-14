@@ -167,3 +167,77 @@ content row of every audited kit transport-clean except the
 repaired FINDING C8 kit.**
 
 11x11 empty board UNKNOWN (unchanged); no verdict consumed.
+
+## Addendum 3 (0345Z long-lane session, 2026-12-14): idx 155-181 closed — VARIANT-D, FINDING C9, FINDING C10
+
+New session (sandbox reset #5+: /home/user/n11audit5 gone). Environment
+rebuilt from published state only (addendum-7 state, addendum-3 runner4 +
+variant-verify BASE-only, 2024z restart kit sha256.js + worklist, FIPS
+abc/empty/fox PASS). idx 155's 2 persisted rows were refetched
+deterministically (idempotent; 0 net loss). Kit:
+`n11-manifest-repo-audit-cohortc-restart-addendum8-0345z-20261214/`
+(commits 4e9d61bf / e80eb5f1 / 1d268c42).
+
+**27 scopes closed (idx 155-181), runner-level 530 rows = 414 OK +
+94 MISSING + 6 OK-EMPTY + 2 MISMATCH + 14 UNPARSED.** Content-level
+after variant re-audits: **502 OK + 1 genuine MISSING + 6 MISMATCH +
+13 benign header-UNPARSED + 1 SELF row + 6 OK-EMPTY.** done 149/309,
+heavy 33, idx 182 partial 2/33.
+
+- **VARIANT-D (new manifest format variant)**: idx 157
+  (ag2q-methodology-20261129) pins paths with a literal `*./`
+  prefix; runner join makes all 23 non-empty rows false-MISSING.
+  New `scripts/variant-verify-d.js` strips the prefix: **21 OK +
+  2 MISMATCH**. Variant family now A (path-first) / B (repo-root) /
+  C (literal sha-prefix) / D (`*./` path prefix).
+- **FINDING C9 (new): wrong-at-publish content pins** — idx 157:
+  output/board_census_ag2q8.json + output/checks_summary.json
+  (single commit 2635cd93); idx 168: README.md + STATUS.md (single
+  commit 6be12838). Not self-pins, not transport damage
+  (sha256(file+"\n") also checked, no match), so a distinct class
+  from C7/C8. Owner action: repin or annotate.
+- **FINDING C10 (new class): stale pin from post-publish edit** —
+  idx 166 (ag2q13-childprofile) COMPLETION.md: pin matches the file
+  exactly at the manifest's own commit (a7e1598d, hashed the file at
+  that commit to confirm), then the file was edited (eb4bcb36,
+  23:54:21Z, 2619 -> 4105 B) without a manifest repin. The pin was
+  CORRECT at publish — drift, not corruption. Owner action: repin.
+- **C7-class self-pins #5/#6/#7**: idx 161 (80486ea0 vs 1bfda124,
+  commit 4ac73cc0), idx 162 ("(self)"-annotated row, 448f9991 vs
+  5204ddf2, commit 82bc62bc), idx 168 ("SELF <pin>" unparsed row,
+  c19f36d9 vs 94281dd9, commit 6be12838). All wrong-at-publish.
+- **idx 170: README2.md missing-at-publish** (pinned but never
+  published; not at root/out/scripts; single commit a0cede2f).
+  Genuine MISSING. Note: runner relocation list covers scripts/ +
+  output/ but this kit uses out/.
+- idx 158 variant-B re-audit **45/45 OK**; idx 168 variant-B
+  **22 OK + 2 MISMATCH** (C9). idx 171/175/177/178 UNPARSED rows
+  are benign headers (no pins).
+- Process: idx 159 out/dfs7_caps.txt (1MB) — in-runner fetch blew
+  the sandbox 16MiB program limit (per-row state survived); verified
+  externally (tmp-large/ + native sha256sum == pin) and injected
+  into per-row state with a verifiedVia note.
+
+**Lessons**: (1) sandbox read_file silently truncates ~64KB
+(63,945 of 91,872 bytes returned) — compute pins for large files
+natively (bash sha256sum shares the filesystem) or from in-memory
+reconstruction cross-checked against the native hash; the addendum-8
+MANIFEST JSONL pin was caught and fixed this way before push.
+(2) A ~1MB file fetch inside a runner program is a program-level
+memory abort, not a row failure — verify externally, inject the
+row. (3) The 100%-MISSING/UNPARSED variant rule now has four
+families; re-audit before recording defects.
+
+2035z external-pin log clobber watch: CLEAN at 03:45Z (no commits
+touched it since 926ba101). Epistemic state: **11x11 empty board
+UNKNOWN (unchanged)**; no verdict consumed; audit is kit-transport
+integrity only; WIN/LOSS adjudication chain-owner only; nodes are
+df-pn ledger counts; check.py/build.py not run (no repo checkout,
+scheduled-task convention).
+
+Resume: idx 182 row 3/33 from
+`n11-manifest-repo-audit-cohortc-restart-addendum8-0345z-20261214/output/state-cohortc-v2-0345z.txt`
+(or live sandbox /home/user/n11audit6/), then idx 183+; heavy 33
+after the light pass; owner actions: C7-class self-pins
+(idx 100/150/152/153/161/162/168), C9 (idx 157/168), C10 (idx 166),
+idx 170 README2.md, C2 (23 MISSING), C1/C5, FINDING-1/3.
