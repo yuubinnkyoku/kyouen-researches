@@ -113,3 +113,16 @@
 - **限界の明示**: このxcheckはハーベストとその内部整合の再現を検証するもので、df-pnレーン計算そのものの再実行ではない（生の出力は出版gatherファイルであり、そのparse-exact性とbattery整合性はここで再検査済み）。5つのopen residue rowsはchain-owner判断待ちのまま。
 - **出版**: `research/experiments/n11-4137-completion-1105z-thirdparty-xcheck-1150z-20261214/`（README + scripts/xcheck_4137completion.py + output 3ファイル + MANIFEST-sha256）。fetch-back pin検証実施。
 - **エピステミック状態**: 新規数学的主張なし。11×11空盤はUNKNOWNのまま。verdicts不消費・WIN/LOSS裁定はchain-owner専限。各行のwin/lossはprobe位置のdf-pn gate結果で盤面verdictではない。
+
+## Addendum 13: 1230zセッション: 4137 residue 5rows escキット（1215z）の第三者xcheck — XCHECK PASS
+
+- **対象**: `research/experiments/n11-4137-residue-5rows-60m-esc-1215z-20261214/`（1215z長期レーンセッション出版・12:16-12:18Z。1105z completionキットが残した5つのOPEN行 r2319/r2321/r2324/r2325/r2331 を60M escで全行two-impl row-closedしclass-4137 residueを完全クローズしたキット）。
+- **方法・結果**（新規サンドボックス・lane mount不要・bank work dir不使用・全入力はmainからfetch後にローカル再hash）: **XCHECK PASS**。
+  - X1 transport: 出版MANIFEST-sha256の110ファイルをmainからfetchしてsha256sum -c: **110/110 OK・0 mismatch・0 missing**（キットverifierのV系とは独立実装。同一検査をxcheck_5rows.py T0でも再導出）。
+  - X2 出版verifier再実行: verify_esc_5rows.py を2回実行、両回 exit 0・**ESC5ROWS_OK=193 BAD=0**・2回byte-identical・**出版 output/verify-run1.txt とbyte-identical**（sha256 502fa1da123bbcfec0e1130ee28e3439ae073e5d28a98bee1ff32145ebd86fb1）。再実行コピーをキットにpin。
+  - X3 独立再実装: `scripts/xcheck_5rows.py`（verify_esc_5rows.pyのコード不使用・**541 checks BAD=0**・2回実行byte-identical）で全プロトコル条件を再導出。出版verifierを超える追加検査: ①1002z watcher esc_one.sh原典のgit blob sha1をPython自前計算（sha1("blob <len>\0"+bytes)）で検証し**a3e70325a9da92558f28642fe89523a0b9f00510に一致**、②出版variant d50bd9dd… の機械的派生検証（コメント行除去+BIN=行削除+$BIN→$W・bank W path→kwork pathの正規化で原典とbyte-identical＝差分はW=/BIN=配管のみ・gate/third決定ロジック不変）、③factsはverifier埋め込み定数ではなく1105zキットのrows2276-2331-facts.txtから取得し全input CSVと照合、④全pass rawでstones=5/is_or=0/wall_s>0/replay_done/row-id、⑤全行last STARTのbin pin 36542394eb3f7ab0、⑥thirdonly行r2331のlane gate verdict行（esc側gate result行は存在しない）。
+  - 開発中の実装バグ1件を開示: 初稿がr2331にesc側gate result行を要求したがthirdonly行はlane gate verdict行で代替（1 BAD）→出版前に修正・誤PASS/BADの生成なし。
+- **出版**: `research/experiments/n11-4137-residue-5rows-esc-xcheck-thirdparty-1230z-20261214/`（README + scripts/xcheck_5rows.py + output 4本（xcheck-run1/2・verify-rerun1/2） + reference 2本（1002z原典esc_one.sh・1105z facts） + MANIFEST-sha256、commit a9c2e742）。fetch-back: 9/9ファイルsha256一致・ローカルとbyte-identical。
+- **限界の明示**: 本xcheckはハーベストとその内部整合の再現検証でありdf-pn計算そのものの再実行ではない。全行adoption-pending scratchのまま・class-4137のfoldはchain-owner専限。
+- **並走状況（read-only観測 12:30-12:45Z）**: ①1221zセッションがesc4725 battery（r2350 third）+lane4725 relaunchをclaim済み（d905d6a6・12:21:43Z）で実行中。②並走1230zセッションがr7026 dup-pin side測定をclaim（817dd678）し**キット出版（fd621400・12:41:08Z）でr2328==r7026 forward pin discharged**（gate 1@3,771,369 4/4 node-exact・third pair 1@4,391,254 node-identical・R7026DUPPIN_OK 92 checks。知識bank `_n11-r7026-duppin-side-1230z-20261214-bank/` のmeasure.logで観測値がr2328のARMED値と完全一致するのを確認済み）。**これによりclass-4137の残存義務も閉じ、class-4137は測定・residue・dup-pinの全てがクローズ**（fold待ち）。
+- **エピステミック状態**: 新規数学的主張なし。**11×11空盤はUNKNOWNのまま**。verdicts不消費・WIN/LOSS裁定はchain-owner専限・nodesはdf-pn ledger counts（距離ではない）・INDETはdrawではない。check.py/build.py未実行（repo checkoutなし・慣例開示）。パソコン到達不可（scheduled task実行）。
