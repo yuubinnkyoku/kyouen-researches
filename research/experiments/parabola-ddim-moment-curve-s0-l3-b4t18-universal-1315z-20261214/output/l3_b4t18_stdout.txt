@@ -1,0 +1,19 @@
+=== L3 B4T18: 18-ray template universal proof ===
+note: L1: seed W ->(0,0)-> B(0) proved on m>=4 (inc 2m)
+note: L2: b-loop B(t) ->(0,1)-> B(t+1) proved on m>=t+4, t>=0 (inc 2m, independent of t)
+note: L3: mid1 B(b) ->(1,1)-> E(0) proved on m>=b+5, b>=1 (inc 2m-2b-4)
+note: L4: (1,2)-loop E(t) ->(1,2)-> E(t+1) proved on m>=b+t+6, 0<=t<=b-2 (inc 2m-2b-4, independent of t; no merge: b >= t+2; composition corner t=d-1 gives exactly the global domain and the wedge)
+note: W1: F(b,d,m) valid on the wedge b>=d+1, d>=1, m>=b+d+5 (DomW r_minus_s-style wedge plan, first use)
+note: W2: off-wedge d>=b = > gap b+1-d <= 1 < 2 = > F invalid for all m (universal; the census lattice wedge is a theorem here, not a finite disclosure)
+note: E1: edge m=b+d+4 proved: the grammar completes but block2 annihilates; reached state is the 3-block ((-1-b,-1-b),(-d,-d),(3,4m)), last inc 2d+4
+note: E1b: edge m=b+d+3 proved: the grammar completes but exits the family regime (last inc 8m+2d, final state ((-1-b,-1-b),(-d,-d),(3,4m-1),(4m+1,4m+1))); no stall
+note: E2: F(b,d,m) valid iff m >= b+d+5 (block2 length identity m-b-d-5; the census edge law mlo == m0 is structural)
+note: D1: inc telescope 2m + 2m*b + (2m-2b-4) + sum_{t=0}^{d-1}(2m-2b-4) == (2b+2d+4)m - 2bd-4d-2b-4 verified as an exact polynomial identity
+note: D2: norm identity norm(F(b,d,m)) - norm(W(m)) == inc closed form verified (independent of D1; inc is the state function, so census membership reduces to inc <= 20m)
+note: D3: cap algebra proved: 20m-inc == 2[(8-b-d)m + (b+2)(d+1)] (factorized); immortality of all 12 wedge pairs b+d <= 8 proved BOTH by the one-line universal algebra (slope 2(8-b-d) >= 0, intercept 2(b+2)(d+1) > 0) and by per-pair oracles (each universal in m); exact death points m* = floor((b+2)(d+1)/(b+d-8)) verified for all 2692 windowed wedge pairs with m0 <= 110, of which 2684 have an EMPTY window (m* < m0, invisible; finite sweep of the proved identity, disclosed)
+note: D3b: window classification PROVED universal: G concave quadratic in b, strictly decreasing on the wedge (increment <= -3); corners -3k^2+9k+40 (s even) and -3k^2+6k+45 (s odd) are negative for k >= 6 with negative k-increments, so all s >= 12 windows are empty; the exact s in {9,10,11} tables give exactly 8 windowed pairs of which exactly TWO one-point windows (8,2)@m=15 and (6,5)@m=16, both with G = 0, i.e. the single visible point is the domain edge m0 and inc(m0) == 20*m0 EXACTLY -- the template's 2 census singletons are structural consequences of the factorized cap algebra
+note: R1: replay grid 2244 points (wedge b in [2,12], d in [1,min(b-1,14)], m in [m0,m0+30] u {200,500,1000}): 0 mismatches (completion, state, per-step incs, total, norm telescope); R1b: 66 edge points (m0-1 completes to the 3-block state, last inc 2d+4) and 66 exit points (m0-2 completes to the regime-exit state, last inc 8m+2d, F not reached)
+note: R2: census biconditional verified on 95082 points (every wedge (b,d) with m0 <= 110, m in [m0,110]): membership <=> inc <= 20m, BFS inc == closed form, 1272 visible states over exactly 20 visible (b,d) pairs of which exactly 2 are one-state singletons ((8,2) and (6,5), matching D3b), 0 mismatches
+note: R3: tie-in with the published b4-log verified: the template's census footprint at m <= 110 is exactly its 20 canon groups ({'ray': 18, 'singleton': 2}: immortal 12 + windowed 6 + singleton 2); every group's mlo == b+d+5 (census edge law, structural), counts on the wedge d <= b-1 (structural via W2), inc == closed form, mhi == predicted (immortal 110 / windowed death-1 / singleton m0), groups contiguous, singleton inc == cap exactly
+checks: 11162
+B4T18PROOF_OK

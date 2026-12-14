@@ -1,0 +1,131 @@
+{
+ "checks": 11162,
+ "epistemic": "Universal: L1-L4/W1/W2/E1/E1b/E2 single-step and edge lemmas (MP ring, corner oracle; the wedge via the NEW DomW r_minus_d plan, first use -- a Dom subclass, published blob untouched), D1-D3 exact polynomial identities, D3b window classification integer algebra (concavity + corner negativity, universal), per-pair oracle immortality proofs (12 pairs, each universal in m) PLUS the one-line universal slope/intercept algebra, composition argument in README.  Finite (disclosed): death sweep over all wedge (b,d) with m0 <= 110, R1 replay grid, R1b edge/exit points, R2 census biconditional m in [1,110] (the '<=' direction uses the bfs budget-completeness semantics), R3 tie-in with the published census.  Scope: the wedge d <= b-1 family (the census lattice, now a THEOREM via W2, unlike the 30-ray template's c==b which is finite-disclosed); d >= b grammars continue past the merge into other templates' regimes (disclosed, out of scope).  11x11 empty board: UNKNOWN; verdicts not consumed; check.py/build.py not run (no repo checkout, fast-lane convention).",
+ "immortal_pairs": 12,
+ "lemmas": {
+  "D3b": {
+   "empty_beyond": "s >= 12 (all wedge windows empty)",
+   "one_point_G": 0,
+   "one_point_windows": [
+    [
+     6,
+     5
+    ],
+    [
+     8,
+     2
+    ]
+   ],
+   "windowed_pairs": [
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ]
+   ]
+  },
+  "E1": {
+   "domain": "m = b+d+4, b >= d+1, d >= 1",
+   "inc": "2d+4 (last push)",
+   "maps": "E(d-1) -> ((-1-b,-1-b),(-d,-d),(3,4m))",
+   "note": "completes (no skip); block2 annihilates; the schema state F is NOT reached at m0-1",
+   "step": "(1,2)"
+  },
+  "E1b": {
+   "domain": "m = b+d+3, b >= d+1, d >= 1",
+   "inc": "8m+2d (last push)",
+   "maps": "((-1-b,-1-b),(1-d,1-d),(3,4m)) -> ((-1-b,-1-b),(-d,-d),(3,4m-1),(4m+1,4m+1))",
+   "note": "completes, no stall; regime exit (the schema state F does not exist below m0 by E2)",
+   "step": "(1,2)"
+  },
+  "E2": {
+   "claim": "block2 length == m-b-d-5, so F is a valid state iff m >= b+d+5 = m0 (with W1 for the other blocks/gaps); the census edge law mlo == m0 is structural",
+   "domain": "b >= d+1, d >= 1 (symbolic in m)"
+  },
+  "L1": {
+   "domain": "m >= 4",
+   "inc": "2m",
+   "maps": "W -> B(0)",
+   "step": "(0,0)"
+  },
+  "L2": {
+   "domain": "m >= t+4, t >= 0",
+   "inc": "2m",
+   "maps": "B(t) -> B(t+1)",
+   "step": "(0,1)"
+  },
+  "L3": {
+   "domain": "m >= b+5, b >= 1",
+   "inc": "2m-2b-4",
+   "maps": "B(b) -> E(0)",
+   "step": "(1,1)"
+  },
+  "L4": {
+   "domain": "m >= b+t+6, b >= 1, 0 <= t <= b-2",
+   "inc": "2m-2b-4",
+   "maps": "E(t) -> E(t+1)",
+   "note": "no merge (needs t = b-1, excluded by the domain link b >= t+2); composition t = 0..d-1 with d <= b-1: worst corner t = d-1 is exactly the global domain m >= b+d+5, and b >= t+2 at t = d-1 is exactly the wedge b >= d+1 (tight)",
+   "step": "(1,2)"
+  },
+  "W1": {
+   "claim": "F(b,d,m) is a valid block state on the whole wedge domain (oracle via the DomW r_minus_d plan, first use)",
+   "domain": "b >= d+1, d >= 1, m >= b+d+5"
+  },
+  "W2": {
+   "claim": "gap b+1-d <= 1 < 2, so F is not a valid block state for ANY m when d >= b; the census lattice wedge d <= b-1 is structural",
+   "domain": "d >= 1, b <= d (off-wedge probe, m-free)"
+  }
+ },
+ "r1": {
+  "bad": 0,
+  "edge_points": 66,
+  "exit_points": 66,
+  "points": 2244
+ },
+ "r2": {
+  "bad": 0,
+  "points": 95082,
+  "visible": 1272,
+  "visible_pairs": 20
+ },
+ "r3": {
+  "groups": 20,
+  "immortal": 12,
+  "kinds": {
+   "ray": 18,
+   "singleton": 2
+  },
+  "singleton": 2,
+  "windowed": 6
+ },
+ "singleton_pairs": 2,
+ "theorem": "B4T18 universal: T(b,d)=(0,0),(0,1)^b,(1,1),(1,2)^d (wedge 2<=b, 1<=d<=b-1) completes on m>=b+d+5 reaching F(b,d,m); inc closed form (2b+2d+4)m-2bd-4d-2b-4; cap algebra 20m-inc=2[(8-b-d)m+(b+2)(d+1)] (factorized); immortal iff b+d<=8 (12 pairs, one-line universal algebra + per-pair oracles); windowed death floor((b+2)(d+1)/(b+d-8))+1; window classification: 8 windowed pairs, exactly 2 one-point windows (8,2)@m=15 and (6,5)@m=16 with inc(m0)==cap; census footprint 18 rays + 2 singletons = 20 groups; the wedge d<=b-1 is structural (W2 theorem)",
+ "windowed_pairs": 8
+}
