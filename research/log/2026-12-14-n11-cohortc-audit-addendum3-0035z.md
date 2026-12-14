@@ -74,3 +74,16 @@ repo checkout, scheduled-task convention).
 3. FINDING C7 owner action (self-pin repin); FINDING C2 (23 api-*
    MISSING), FINDING C1/C5, FINDING-1/3 owner actions all still open.
 4. Heavy 29 adoption kits after the light pass completes.
+
+## Addendum 1 (same session, ~0050Z): idx 103 -> 113 (addendum-4 kit)
+
+Continued after the addendum-3 push. **9 more scopes closed** (idx
+104, 105, 107, 108, 109, 110, 111, 112, 113): 143 rows = 141 OK + 2
+PIN-ANNOTATED-NOT-REPUBLISHED (idx 109/110 twentyfifth-remainder
+k09/k10 reescalation kits) + 0 MISMATCH + 0 MISSING. 2 new heavy
+deferrals (idx 103, 106 adoption kits; cc-heavy 31). done 83/309, idx
+114 partial 5/17 (per-row state persisted).
+
+Kit: `research/experiments/n11-manifest-repo-audit-cohortc-restart-addendum4-0048z-20261214`
+(commit 13025736, fetch-back 4/4 git blob SHA-1 byte-exact). Runner
+unchanged from addendum 3. Resume: `output/state-cohortc-v2-0105z.txt`, idx 114 row 6/17.
