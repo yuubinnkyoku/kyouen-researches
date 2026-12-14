@@ -105,3 +105,11 @@
 - **方法・結果**: 同一手順。**XCHECK PASS**: X1 対象5/5（manifest散文ヘッダ4行はskip・64-hex pin行判定）・dep-0930z 9/9・dep-1000z 1/1。X2: l3_dz_proof.py exit 0、再生成 dzproof-log.json（127f033c...）は出版blobとbyte-identical。X3: stdout byte-identical（run logに"wrote"行なし）・run1==run2。X4: headline 5/5（DZREPROOF_OK checks=65、T10 q1/q0 closed form一致、T8 599点0 bad、T9 742 members visible 25）。driver 2回実行byte-identical（66c721e9...）。
 - **出版**: `research/experiments/s0-dzreproof-1120z-thirdparty-xcheck-1140z-20261214/`（README + scripts/xcheck_dzreproof.py + output 3ファイル + MANIFEST-sha256）。fetch-back pin検証実施。
 - **エピステミック状態**: 新規数学的主張なし。11×11空盤はUNKNOWNのまま。verdicts不消費・WIN/LOSS裁定はchain-owner専限。
+
+## Addendum 12 (~11:55Z): class-4137レーン完了キット（1105z、COMPLETION4137_OK 636 checks）の第三者xcheck — XCHECK PASS・キット出版
+
+- **対象**: `n11-4137-lane-completion-1105z-20261214/`（174番目のclass-4137レーン（probe worklist rows 2276-2331・56行）の完了ハーベスト。56/56測定済み、gate決着 win=16 loss=32・30M capでindef 8、two-impl 44/44一致・WIN/LOSS conflict 0、r2317後方cache pin CORROBORATED、r2328前方dup pin ARMED、residue 12 = 7 side-resolved + r2312 lane-closed（2155z side kitとnode-exact一致）+ 5 open rows（r2319/r2321/r2324/r2325/r2331、chain-owner判断待ち）。自己完結verifier verify_completion_4137.py がキット自身の出版ファイルのみから全部を再導出）。
+- **方法・結果**: 同一手順（新規サンドボックス、レーンマウント不要）。**XCHECK PASS**: X1 出版18ファイル全てpin一致（0 mismatch・0 missing。キット自身のV11とは独立な実装）。X2: verify_completion_4137.py を2回実行、両回とも exit 0・stdout は出版 verify-run1.txt/verify-run2.txt とbyte-identical（d7c32203...、verifierは最終行のみ出力）。840ファイルgather parse-exact、per-row gate battery node-exact、third pair同一性、two-impl一致、CSV 10フィールド一致、集計（56測定・win16/loss32/indef8・44/44）、r2317/r2328 pincheck、node-ratio帯、side-kit相互参照、residue会計（12行）、lane log DONE、manifest pinの全636 checkが第三者環境で再現。X3: 出版twins一致・再実行2回一致。X4: COMPLETION4137_OK checks=636 BAD=0。driver 2回実行byte-identical（3f465600...）。
+- **限界の明示**: このxcheckはハーベストとその内部整合の再現を検証するもので、df-pnレーン計算そのものの再実行ではない（生の出力は出版gatherファイルであり、そのparse-exact性とbattery整合性はここで再検査済み）。5つのopen residue rowsはchain-owner判断待ちのまま。
+- **出版**: `research/experiments/n11-4137-completion-1105z-thirdparty-xcheck-1150z-20261214/`（README + scripts/xcheck_4137completion.py + output 3ファイル + MANIFEST-sha256）。fetch-back pin検証実施。
+- **エピステミック状態**: 新規数学的主張なし。11×11空盤はUNKNOWNのまま。verdicts不消費・WIN/LOSS裁定はchain-owner専限。各行のwin/lossはprobe位置のdf-pn gate結果で盤面verdictではない。
