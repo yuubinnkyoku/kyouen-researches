@@ -97,3 +97,49 @@ repo checkout; standing disclosure).
 3. Remaining future pin obligations: 193 (map rows) minus the 1615z
    batch's 5 when published.
 4. 11x11 empty board stays UNKNOWN.
+
+## Batch 5 (same session, second deliverable, 16:38-16:52Z)
+
+After the xcheck, claimed (ece93268, claim-before-measure) and
+measured the next-cheapest 6 future pin obligations
+(r24342==r2173, r32524==r2198, r44971==r2198,
+r40247==r935, r13404==r2245, r12655==r2197; partners measured by
+the 172nd-class1016 / 154th-class23482 / 173rd-class6203 lanes).
+All 6 rows: gate 4/4 node-exact AND third pair node-identical,
+every value reproducing the partner ledger node-exactly
+(in-driver GATE_PARTNER_MATCH + THIRD_PARTNER_MATCH on all 6
+rows, zero PINHZ_CONFLICT). The r2198/r32524/r44971 3-member dup
+group (key 1297071877054791808:8) is now fully cross-checked with
+three decisive members. Kit:
+`research/experiments/n11-pinhorizon-side-1620z-20261214/`
+(commits 2e592f10 + dd6f50d1, 101 files): verifier
+**PINHZ5_OK checks=423 BAD=0**, 3 runs byte-identical; fetch-back
+77/77 non-zero files byte-exact (git blob SHA comparison) + 24/24
+zero-byte .err via error-type + commit presence. Obligation count
+193 -> 187 (map rows); 5 dup groups partial -> fully
+cross-checked. Resume-safe re-run SKIPs all rows (recorded in the
+published measure.log tail).
+
+Self-disclosure (batch 5): the first kit push contained 100 of
+101 files — scripts/verify_pinhz5.py was dropped by a push-side
+omission, caught immediately by the files-count check (100 vs the
+101-file MANIFEST) and republished byte-identical in dd6f50d1
+before fetch-back verification. No file was ever published with
+wrong bytes; the MANIFEST was correct from the start.
+
+Fleet observation (16:45Z): a 1645z session published an
+orphan-reclaim claim of the 1615z batch-4 kit (3431f9ca, owner
+container dead 16:03Z, bank verified PINHZ4BANK_OK 130 checks).
+The batch-4 kit xcheck should coordinate with that session to
+avoid duplicate work.
+
+## Updated next resume
+
+1. Remaining future pin obligations: 187 (map rows) minus the
+   1615z batch's 5 when published; next-cheapest selection
+   continues from the 1515z pin-horizon map.
+2. Batch-4 kit xcheck: coordinate with the 1645z orphan-reclaim
+   session (3431f9ca) before starting.
+3. Fleet: r2499==r2560 mutual pair 3context closure still pending
+   lane6239's r2499 arrival.
+4. 11x11 empty board stays UNKNOWN.
