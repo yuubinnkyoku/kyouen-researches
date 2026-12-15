@@ -1,4 +1,4 @@
-# 2026-12-15 long-lane: TSMI-MENU + TSMI-CV + TSMI-XCERT (1700z)
+# 2026-12-15 long-lane: TSMI-MENU + TSMI-CV + TSMI-XCERT + TSMI-XMENU (1700z)
 
 ## 経緯
 
@@ -18,6 +18,17 @@ K2404 kit（tsmi_menu.py・sha256 731914c8…）を verbatim
 再利用し、census ループへの fold 蓄積（fold =
 position_index % 5・229 位置）と新規 part P（5-fold CV・
 8 family × 5 キー = 40 設定）のみを追加。
+
+続けて同セッションで K2408 次課題(a)「phase-2 fin 待ち
+設計」を決着した（K2409・tsmixc.py）。出版 K2408 kit
+（tsmi_cv.py・sha256 5fcc589f…）を verbatim 再利用し、
+never-cross cert bound（xcert）の tsmixc/tsmxm walk と
+新規 part Q（13 変種・ペア毎機械検証・集計 pin）のみを
+追加。さらに K2409 次課題(a)「xcert 13 変種の menu/
+floor/CV 組み込み」を決着した（K2410・xc_menu.py）。
+出版 K2409 kit（tsmixc.py・sha256 c96fc533…）を verbatim
+再利用し、新規 part R（47 ベクトル・5 family × 5 キー
+の menu/floor/argmin/CV）のみを追加。
 
 ## 本回の成果（K2404）
 
@@ -135,6 +146,47 @@ position_index % 5・229 位置）と新規 part P（5-fold CV・
    byte-identical（run log sha256 673ff261…・JSON
    bcbd22bc…・stderr 空・~25.5s/run）。
 
+## 本回の成果（K2410・同セッション追加分）
+
+1. **xcert 13 変種の menu/floor/CV 組み込み（part R・
+   47 ベクトル）**: 出版 K2409 kit verbatim + part R。
+   family: xc13（13 xcert）・xci12（12 interleave-xcert）・
+   xcore3（tsmixc_neg_1・tsmixc_pos_1・tsmxm_merged——
+   出版 core4 の xcert 版・merged/tsm_merged は tsmxm
+   が per-pair 優越するため除外）・sound43（sound30 +
+   xc13）・all47。K2409 出版 13 total は hard pin。
+2. **xc13 floor 440,234** = tsmxm_merged 523,462 比
+   **−83,228（−15.9%）**（xcert 族の walk 順序適応の
+   残る理論上限）。sound43 floor 440,029 = 同 run
+   sound30 floor 810,646 比 −370,617（−45.7%）・
+   all47 floor 405,205。
+3. **xc13 メニューは全 5 キーで単一を下回る**: dm2
+   510,695（−12,767）・dm2_bucket 503,499（−19,963）・
+   g 515,942（−7,520）・wk 511,420（−12,042）・g_wk
+   508,060（−15,402）。floor 83,228 の 9.0〜24.0% を
+   per-group 表で回収。
+4. **CV: xcert メニューは粗キー含む全キーで OOS 有効
+   （K2408 粗キー指針の逆転）**: xc13 cv_menu dm2
+   510,805（inflation +110・OOS 利得 +12,657）・
+   dm2_bucket 505,621（+2,122・+17,841）・g 516,253
+   （+311・+7,209）・wk 511,435（+15・+12,027）・g_wk
+   508,828（+768・+14,634）——全キーで cv_single
+   523,462 を下回る。**xci12（tsmxm なし）は全キーで
+   選択楽観**（OOS 利得 −30〜−804）で、安定化の主因
+   は tsmxm_merged の支配的勝率（argmin13 13,664 =
+   47.6%）と単離。K2408 の粗キー選択楽観は「粗キー
+   では統計量不足」という一般則でなく「安定した支配
+   変種の不在」に起因する。
+5. **xcore3（3 変種）が xc13 のほぼ全価値を回収**:
+   in-sample xc13 比 +0（dm2）〜+699（g_wk）・CV でも
+   dm2 510,780（OOS 利得 +12,682 は xc13 を上回る）・
+   dm2_bucket 505,611（+17,851）・g 516,143（+7,319）・
+   wk 511,536（+11,926）・g_wk 509,340（+14,122）。
+   **coordinator の deployable 表は xcore3 per-group
+   メニュー（全キー）に更新**。argmin13: tsmxm 13,664・
+   tsmixc_neg_1 7,006・tsmixc_pos_1 2,300・exhausted
+   739 では tsmxm 152・neg_1 556・pos_1 23。
+
 ## 検証
 
 - kit: TSMIMENU_OK checks=3,385,780・failures=0・4 回
@@ -156,21 +208,28 @@ position_index % 5・229 位置）と新規 part P（5-fold CV・
   3 回 byte-identical（run log sha256 673ff261…・JSON
   sha256 bcbd22bc…・stderr 空・~25.5s/run）。K2408 全 pin
   を同 run で再現 + part Q ペア毎機械検証・集計 pin。
+- K2410 kit: XCMENU_OK checks=5,273,654・failures=0・
+  3 回 byte-identical（run log sha256 fc99746b…・JSON
+  sha256 a7b2831a…・stderr 空・~27s/run）。K2409 全 pin
+  を同 run で再現（出版 13 total hard pin）+ part R
+  固有検証（47 group sum・fold sum・argmin 総和・
+  menu<=単一・menu/floor の family 単調性・CV oracle
+  不等式 25 設定）。
 - 11×11 空盤は UNKNOWN 維持・verdicts 不消費・check.py/
   build.py は repo checkout なし（慣例開示）・mount 不可。
 
 ## 引き継ぎ
 
-- 次課題は K2409 item 参照: (a) xcert 13 変種を menu/
-  floor/CV 機構へ組み込み（xcert 族 floor・per-group
-  メニュー・CV——coordinator 表の xcert 版再構築・
-  tsmxm_merged の per-group 優越の検証・census 内で
-  測定可能）(b) 発火しない残りペアの解剖（tsmixc 42
-  certified 同点・tsmxm 5 exhausted——bound slack の
-  定性・census 内で測定可能）(c) 実 df-pn 探索局面での
-  xcert 再フィット（mount 必須・K2401(a)/K2403(a)/
-  K2404(c)/K2408(b) と統合）(d) with_fin/before_fin の
-  merged tt 別分解と発火 r4 分布（census 内で測定可能）。
+- 次課題は K2410 item 参照: (a) xci12 選択楽観の機構
+  解剖（tsmxm が安定化する理由の定性——グループ別
+  pick の fold 間揺れの測定・census 内で測定可能）
+  (b) xc13 floor 440,234 とメニューの間の per-pair 残差
+  63,261〜75,708 の特徴ベース選択（K2396 EXC-RULE 機構
+  の xcert 版・census 内で測定可能）(c) 実 df-pn 探索
+  局面での xcore3 表再フィット（mount 必須・
+  K2401(a)/K2403(a)/K2404(c)/K2408(b)/K2409(c) と統合）
+  (d) 非発火ペア解剖（K2409(b) 継承・census 内で測定
+  可能）。
 - 並走が活発（本日別レーンが K2400/K2405/K2406/K2407
   LAT4 系・K2401 INVARIANT・K2402/K2403 LOCALISATION を
   出版・16:46Z に K2420/K2421 再採番）。push 前の最新 main
@@ -179,7 +238,7 @@ position_index % 5・229 位置）と新規 part P（5-fold CV・
   取られたのを検出し K2408 へ再採番した（kit docstring
   の「K2407 kit (provisional number)」は暫定番号のまま
   出版・3 回 byte-identical 検証チェーン保持のため本文
-  は不変・sha256 5fcc589f…）。K2404・K2408・K2409 は本
-  セッションで使用済み・次は K2410 以降（K2405 は
+  は不変・sha256 5fcc589f…）。K2404・K2408・K2409・K2410
+  は本セッションで使用済み・次は K2411 以降（K2405 は
   LAT4-DIAG-ALLM・K2406 は DIAG-ACH-PARITY・K2407 は
   DIAG-VERTEX-PRODUCT が使用）。

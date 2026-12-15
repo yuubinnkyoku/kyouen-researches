@@ -131,7 +131,16 @@ cert bound として定式化し、census 内で完全測定する。
 - 次課題: (a) xcert 13 変種を menu/floor/CV 機構へ組み
   込み（xcert 族 floor・per-group メニュー・CV——
   coordinator 表の xcert 版再構築・tsmxm_merged の
-  per-group 优越の検証・census 内で測定可能）。(b) 発火
+  per-group 優越の検証・census 内で測定可能）【→ K2410
+  で決着: xc13 floor 440,234 = tsmxm_merged 単一比
+  −83,228（−15.9%）。xc13 メニューは全 5 キーで単一を
+  下回り（dm2 510,695・dm2_bucket 503,499・g_wk
+  508,060）、CV でも粗キー含む全キーで OOS 有効
+  （K2408 の粗キー選択楽観の逆転）。xcore3
+  （tsmixc_neg_1+tsmixc_pos_1+tsmxm_merged）がほぼ全
+  価値を回収し coordinator 表は xcore3 per-group メ
+  ニュー（全キー）へ更新。xci12 は全キーで選択楽観で、
+  メニュー安定化の主因は tsmxm_merged の支配的勝率】。(b) 発火
   しない残りペアの解剖（tsmixc 42 certified 同点・
   tsmxm 5 exhausted——bound の残り slack の定性・census
   内で測定可能）。(c) 実 df-pn 探索局面での xcert 再
