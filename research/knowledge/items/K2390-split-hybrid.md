@@ -141,6 +141,16 @@ bcheck 1 単位（merged/split walk が bound 評価に払うのと
       second 側走査を per-side r4 順で先読みする設計。
       ただし cap 掃引の単調性から中間点の存在は疑わしく、
       優先度は (c) 以降を下回る。
+      【→ K2398 で決着: interleave-k walk（k r4 クラス毎の
+      neg/pos 交互走査）は k=1 で単一順序として最良
+      1,328,980（merged 比 −212,627 = −13.79%）で予想を
+      上回ったが、per-group adaptive menu は全グループで
+      全 interleave 変種を支配し ext5 = ext4 = 2,554,209
+      不変（構成価値ゼロ）。closed 過走査の正体は phase-1
+      depth（片側 closed 費の 84.2%/84.5%・closed ペアの
+      79% で phase-1 単独が merged 閉鎖費を超過）で
+      final 側再走査は約 16% に過ぎない。walk-family
+      floor は 1,122,179（merged 比 −27.2%）】
   (c) K2389(c) から継続: 残りギャップ（per-pair oracle
       2,406,646 まで 147,563・early-brute 2,320,054 まで
       234,155）の d² 以外の a-priori ペア特徴。【→ K2392 で決着: a-priori pair特徴（g=gcd・wk=T_hi^lat bucket・nbd・d2精確・dcls=符号正規化変位クラス）の回収上限は44,761=30.3%で残り102,802=69.7%はD-content heterogeneity（ランタイム観測の領分）。dcls 2,509,448=4.86%が新最良sound構成（2,143グループ・median 26の過適合域は開示）・gが支配的特徴（32,025回収）・wkは微弱（9,957）。published early-brute oracle 2,320,054のBOTHペア無課金慣行も明確化（BOTH-inclusive下界2,389,748）】

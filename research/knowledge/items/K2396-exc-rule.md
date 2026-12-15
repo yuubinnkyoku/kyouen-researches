@@ -143,3 +143,6 @@ test-fold re-fit dcls が per-fold の下界（機械検査）。
       痕跡なので、実運用では re-fit base が唯一の比較対象
       （本測定で L4B が主・L4A は参考）。
   (d) K2390(b) closed 過走査の構造（低優先・持ち越し）。
+      【→ K2398 で決着: interleave-k walk 掃引・closed 過走査
+      の phase-1 depth 分解・ext5 メニュー（flip 0 件で
+      ext4 不変）・walk-family floor 1,122,179 を定量測定】
