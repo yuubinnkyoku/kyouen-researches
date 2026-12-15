@@ -249,3 +249,44 @@ K2372/K2373の閉形式を合成し、**非制限格子（Z²全体・定義域�
   （Z²=下端とRAT-HS有限性=上端の間）、(c) Z^nへの拡張。
   エピステミック状態は不変（11×11 UNKNOWN・verdicts 不消費・
   check.py/build.py 未実行・開示どおり）。
+
+## 成果6（同一セッション追記）: K2375 ZN-2TIE + LAT-BAND-CRITERION
+
+K2374次課題(c)の次元側を決着。非制限格子の2-tie分類を**任意次元
+n≥1**へ拡張し、過程で一般ランク2格子の帯判定閉形式を得た。
+
+- **ROW-IDENTITY**: 一般ランク2格子 L = Zd + Zu（d原始）で
+  A(tu+kd) = d²(k+tρ−½)² + t²h² − d²/4（ρ=(u·d)/d²・
+  h²=|u|²−(u·d)²/d²）。k平方完成はu代表取り替え不変・
+  ambient次元非依存（Z²・Z³で機械検証）。
+- **F-SYMMETRY**: dist(x±½, Z) = ½ − dist(x, Z) ⟹ M(−t)=M(t)・
+  帯は対称 T₋=−T₊。
+- **LAT-BAND-CRITERION**: L上の帯は**非空 ⟺ ∀t≥1（t²h²≤d²/4）:
+  d²(½−dist(tρ,Z))² + t²h² > d²/4**（有限判定）。T₊は独立brute
+  （行列式整除で格子所属判定・row機構不使用）と完全一致。
+- **COR-THALES-ONLY**: ランク2格子ではwitnessが存在すれば
+  Thales円が常にwitness（帯の0対称性から）。非Thales witnessは
+  決して必要ない。
+- **ZN-2TIE（主定理・任意n≥1）**: **exact 2-tie ⟺ d²=1**。
+  (⟸) Thales・マージン½。(⟹) 明示O(1)証明書: g≥2はmidrow
+  killer（φ_w=A<0 for all w）。g=1・d²≥2は任意のd_i≠0に対し
+  L=Zd+Ze_i（e_i∦d）の行±1最小点 p±=q1±e_i+k*±d が
+  A=1−|d_i|≤0・ペア外で、**和恒等式 φ_w(p₊)+φ_w(p₋)=2(1−a)≤0
+  が全w⊥dを一括処理**（p₊+p₋−2q1−d ∥ d）。a=1（符号ベクトル）
+  は両方追加タイ・a≥2は厳格violator。**TIEDIR(Z^n)=2n軸方向**。
+- **SHORTEST-CONVERSE-FALSE**: 「d最短⟹帯非空」の逆は偽。
+  反例 L=Z(2,0)+Z(0,1)・対{0,(2,0)}: 帯(−¼,¼)非空なのに
+  (0,1)の方が短い。直交族 Z(D,0)+Z(0,h) は常に非空
+  （T₊=h/(2D)）。同じ対はZ²ではmidrow (1,0)に殺される:
+  **部分格子への移行が2-tieを創出**（K2374定義域現象の格子版）。
+- **crosswalk**: 原始d∈Z²でcriterion T₊=K2372閉形式と完全一致・
+  n=2 censusesがK2374 TRICHOTOMYを第三経路で再現・
+  Z² box-bruteで帯非空⟺d²=1。
+- kit: research/experiments/zn2tie-lattice-general-0330z-20261215/
+  （ZN2TIE_OK checks=612448 failures=0・3回byte-identical・
+  ~6.2s/run・float不使用）。開発中バグ2件を開示（①extgcd負入力
+  でg=−1→符号正規化、②並進スポットチェックの座標フレーム混在。
+  ともにkit自身のassertが検出・誤PASSなし）。
+- 残務: (a) 定義域D⊂Z^nの帯端点O(1)計算へのp±証明書統合、
+  (b) r人対戦版の格子レベル分類、(c) 部分格子の同着方向論
+  （TIEDIR(L)一般則）。エピステミック状態は不変。
