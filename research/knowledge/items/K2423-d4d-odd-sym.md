@@ -173,4 +173,9 @@ BigInt Frac・float不使用・自己sha256。
   【→ 決着: K2469（U2 tie補題でper-m tight集合==always-tight集合・
   面格子・f-vector・胞型がm非依存。K2466(a)も同時に決着）】
 - (d) 直交既約性（0 splits）の一般奇数m拡張（K2415から継承のopen）。
+  【→ 決着: K2427（D4D-PARITY・Part O）。676 ordered pairsのS/Rest所属と交叉積が
+  整数データでm非依存（[rb|c]のrank・A=rb·rb'∈Z・B=c·c'∈Z・u=1/m²∈(0,1/9]）。
+  各ペアの共通零集合をnone/all/単一点u*に剛体分類（Frac厳密演算）し、
+  ident_all=0件・u*が1/m²（奇数m²の逆数）となるペア0件。
+  ⟹ 0 orth splits for ALL odd m≥3（12値census→全称格上げ）】
 - (e) (b,t)座標の偶数m側・D4dH変種（D4D-ALLMのcensusにあり）への適用。

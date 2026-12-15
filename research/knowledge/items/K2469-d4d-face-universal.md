@@ -156,6 +156,12 @@ cmp検証）。stderrは環境由来node [UNDICI-EHPA]警告のみ（PIDはrun�
   {1d:1/4, 2d:2/3, 3d:2}の一般m証明（現在は12値census+構造説明）。
 - (b) 偶数m側（K2415定理E: f=(16,32,24,8)・4-box×16）との面構造の
   対比・統一記述（Delaunay胞・relintスペクトラムの偶数m版）。
+  【→ 決着: K2427（D4D-PARITY・Part E）。偶数m≥2でrel=8パターン
+  {±b_i}∪{±(2/m)u}（S1E/S3E・格子特徴づけはj偶・m非依存）・
+  f=(16,32,24,8)（tight mask m非依存・14値同一）・頂点on-set=16 cell corners
+  （dist²=rho²=3/4+1/m²）・relint on-set 2^(4−d)・spectrum {1,2,4,8,16}・
+  64 splits全て交叉積恒等零・Delaunay胞=4-box×16。14値censusはK2466出版
+  pinと全項目一致。パリティ定理（rho²=3/4+1/lcm(2,m)²・直交積⟺m偶数）も全称化】
 - (c) Delaunay胞のf-vector (5,10,10,5)/(8,24,32,16) の明示的組合せ
   証明のkit内実装（現在は標準帰結として文書化のみ）。
 - (d) 11×11接続は長期レーン（不変）。
