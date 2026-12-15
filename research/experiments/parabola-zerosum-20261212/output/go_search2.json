@@ -3014,11 +3014,17 @@
   "n92": {
    "forbidden": 171646,
    "n": 92,
-   "note": "greedy min size 16 gives s(92)<=16 (minimal92.json, verified); no size-15 in 120,374 greedy trials; exhaustion chain running with parasat3 256-bit solver (para92_sound.out)",
+   "note": "k<=3 exhausted-none (sound 128-bit solver); k=4..11 pending; greedy min size 16 gives s(92)<=16 (minimal92.json, verified); no size-15 in 120,374 greedy trials; exhaustion chain running with parasat3 256-bit solver (para92_sound.out)",
    "points": 185,
    "s": null,
    "s_exact": false,
-   "searches": {},
+   "searches": {
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 649636
+    }
+   },
    "witness_t_upper_bound": [
     -81,
     -73,
@@ -3041,11 +3047,17 @@
   "n93": {
    "forbidden": 177320,
    "n": 93,
-   "note": "greedy min size 17 gives s(93)<=17 (minimal93.json, verified); no size-16 in 119,660 greedy trials; exhaustion chain running with parasat3 256-bit solver (para93_sound.out)",
+   "note": "k<=3 exhausted-none (sound 128-bit solver); k=4..11 pending; greedy min size 17 gives s(93)<=17 (minimal93.json, verified); no size-16 in 119,660 greedy trials; exhaustion chain running with parasat3 256-bit solver (para93_sound.out)",
    "points": 187,
    "s": null,
    "s_exact": false,
-   "searches": {},
+   "searches": {
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 670902
+    }
+   },
    "witness_t_upper_bound": [
     -92,
     -74,
@@ -3064,6 +3076,34 @@
     79,
     84,
     85
+   ]
+  },
+  "n94": {
+   "forbidden": 183117,
+   "n": 94,
+   "note": "greedy min size 17 gives s(94)<=17 (minimal94.json, verified); no size-16 in 114,939 greedy trials; exhaustion chain running with parasat3 256-bit solver (para94_sound.out)",
+   "points": 189,
+   "s": null,
+   "s_exact": false,
+   "searches": {},
+   "witness_t_upper_bound": [
+    -93,
+    -84,
+    -56,
+    -53,
+    -50,
+    -40,
+    -24,
+    -19,
+    9,
+    19,
+    26,
+    29,
+    31,
+    37,
+    52,
+    76,
+    92
    ]
   }
  }
