@@ -138,7 +138,20 @@ K2414 次課題 (a)・(b) の決着と (d) の部分回答。
   め K2416 へ再採番した（K2412 と同じ手順）。
 - 次課題: (a) winner mask 56 通りの幾何学的特徴付け
   ——mask と (dm2,d2,wk,g) の関係・same-sign/cross-
-  sign の分離条件（census 内で測定可能）。(b) 2 変種表
+  sign の分離条件（census 内で測定可能）。【→ K2422 で決着: mask 幾何は
+   (d2, wk) 平面の単調構造——単一小 k mask は遠距離
+   狭バンド（(neg_1) 単独 2,663 ペア d2 57.11・wk
+   1.49・(pos_1) 単独 2,096 ペア d2 61.17・wk 1.45）・
+   大 k 複数 mask は近距離広バンド（pos 全部 1,025
+   ペア d2 20.54・wk 2.71・(pos_2..32) 871 ペア d2
+   20.99・wk 2.51）。cross-sign（符号混合 3,538 ペア）
+   は近距離広バンドに集中（d2 30.88 vs same-sign
+   19,695 ペア 51.09・wk 2.83 vs 1.74・med d2=40・
+   med wk=2 の quadrant で lo_d2_hi_wk 54.1% vs
+   same 22.8%・same の 51.3% は hi_d2_lo_wk）。
+   K2416 V2 の tsmxm 両極化と同一の (d2, wk) 平面
+   で interleave 族内の符号混合も特徴付けられる】
+  (b) 2 変種表
   {tsmxm, tsmixc_pos_2} の CV 測定——K2414 U1 枠組
   みで (dm2,d2,wk) 2 変種表の OOS 転移（census 内）。
   【→ K2417 で決着: 2 変種表 CV
