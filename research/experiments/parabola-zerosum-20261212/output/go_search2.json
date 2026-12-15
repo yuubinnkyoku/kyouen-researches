@@ -2611,7 +2611,7 @@
   "n80": {
    "forbidden": 112724,
    "n": 80,
-   "note": "k<=3 exhausted-none (sound 128-bit solver); k=4..11 pending; greedy min size 15 gives s(80)<=15 (minimal80.json, verified); no size-14 in 185,535 greedy trials; exhaustion chain running with parasat3 256-bit solver (para80_sound.out)",
+   "note": "k<=4 exhausted-none (sound 128-bit solver); k=5..11 pending; greedy min size 15 gives s(80)<=15 (minimal80.json, verified); no size-14 in 185,535 greedy trials; exhaustion chain running with parasat3 256-bit solver (para80_sound.out)",
    "points": 161,
    "s": null,
    "s_exact": false,
@@ -2620,6 +2620,11 @@
      "exhausted": true,
      "found": false,
      "nodes": 428652
+    },
+    "4": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 14990335
     }
    },
    "witness_t_upper_bound": [
@@ -3159,11 +3164,17 @@
   "n96": {
    "forbidden": 195088,
    "n": 96,
-   "note": "greedy min size 17 gives s(96)<=17 (minimal96.json, verified); no size-16 in 110,278 greedy trials; exhaustion chain running with parasat3 256-bit solver (para96_sound.out)",
+   "note": "k<=3 exhausted-none (sound 128-bit solver); k=4..11 pending; greedy min size 17 gives s(96)<=17 (minimal96.json, verified); no size-16 in 110,278 greedy trials; exhaustion chain running with parasat3 256-bit solver (para96_sound.out)",
    "points": 193,
    "s": null,
    "s_exact": false,
-   "searches": {},
+   "searches": {
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 737408
+    }
+   },
    "witness_t_upper_bound": [
     -86,
     -80,
@@ -3182,6 +3193,34 @@
     69,
     77,
     92
+   ]
+  },
+  "n97": {
+   "forbidden": 201264,
+   "n": 97,
+   "note": "greedy min size 17 gives s(97)<=17 (minimal97.json, verified); no size-16 in 100,492 greedy trials; exhaustion chain running with parasat3 256-bit solver (para97_sound.out)",
+   "points": 195,
+   "s": null,
+   "s_exact": false,
+   "searches": {},
+   "witness_t_upper_bound": [
+    -93,
+    -75,
+    -50,
+    -48,
+    -38,
+    -35,
+    -31,
+    1,
+    10,
+    18,
+    38,
+    49,
+    52,
+    53,
+    77,
+    81,
+    83
    ]
   }
  }
