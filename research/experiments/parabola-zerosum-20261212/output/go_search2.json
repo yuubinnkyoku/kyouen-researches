@@ -2410,7 +2410,7 @@
   "n75": {
    "forbidden": 92825,
    "n": 75,
-   "note": "k<=3 exhausted-none (sound 128-bit solver); k=4..11 pending; greedy min size 15 gives s(75)<=15 (minimal75.json, verified); no size-14 in 221,432 greedy trials; exhaustion chain running with parasat3 256-bit solver (para75_sound.out)",
+   "note": "k<=4 exhausted-none (sound 128-bit solver); k=5..11 pending; greedy min size 15 gives s(75)<=15 (minimal75.json, verified); no size-14 in 221,432 greedy trials; exhaustion chain running with parasat3 256-bit solver (para75_sound.out)",
    "points": 151,
    "s": null,
    "s_exact": false,
@@ -2419,6 +2419,11 @@
      "exhausted": true,
      "found": false,
      "nodes": 353850
+    },
+    "4": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 11596070
     }
    },
    "witness_t_upper_bound": [
@@ -2571,11 +2576,17 @@
   "n80": {
    "forbidden": 112724,
    "n": 80,
-   "note": "greedy min size 15 gives s(80)<=15 (minimal80.json, verified); no size-14 in 185,535 greedy trials; exhaustion chain running with parasat3 256-bit solver (para80_sound.out)",
+   "note": "k<=3 exhausted-none (sound 128-bit solver); k=4..11 pending; greedy min size 15 gives s(80)<=15 (minimal80.json, verified); no size-14 in 185,535 greedy trials; exhaustion chain running with parasat3 256-bit solver (para80_sound.out)",
    "points": 161,
    "s": null,
    "s_exact": false,
-   "searches": {},
+   "searches": {
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 428652
+    }
+   },
    "witness_t_upper_bound": [
     -69,
     -62,
@@ -2592,6 +2603,32 @@
     50,
     60,
     69
+   ]
+  },
+  "n81": {
+   "forbidden": 117018,
+   "n": 81,
+   "note": "greedy min size 15 gives s(81)<=15 (minimal81.json, verified); no size-14 in 177,120 greedy trials; exhaustion chain running with parasat3 256-bit solver (para81_sound.out)",
+   "points": 163,
+   "s": null,
+   "s_exact": false,
+   "searches": {},
+   "witness_t_upper_bound": [
+    -68,
+    -57,
+    -48,
+    -30,
+    -21,
+    -19,
+    -14,
+    -6,
+    4,
+    11,
+    19,
+    20,
+    61,
+    66,
+    80
    ]
   }
  }
