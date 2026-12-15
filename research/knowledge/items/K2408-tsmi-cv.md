@@ -131,7 +131,13 @@ a-priori）、K2397 のような nested 選択層は不要である。
   不変のまま出版する。
 - 次課題: (a) K2401(d)/K2403(b)/K2404(b) phase-2 fin 待ち
   設計（exhausted 739 ペアの cert bound による早期認証・
-  census 内測定可能）。(b) 実 df-pn 探索局面での core4 表
+  census 内測定可能）【→ K2409 で決着: never-cross cert
+  bound（xcert・hp > lp で crossing 不可能を確定）を追加
+  すると 739 ペアは tsmixc_pos_1 228,108 → 29,017
+  （−87.3%）・tsmxm_merged 402,224 → 45,264（−88.7%）。
+  tsmxm_merged 523,462 が新最良単一 sound 順序（tsmi_pos_1
+  比 −43.0%）。発火の 79.2% は both-fin 前で fin 待ちは
+  迂回される】。(b) 実 df-pn 探索局面での core4 表
   （fine キー）+ 単一 tsmi_pos_1（粗キー）の再フィット
   （mount 必須・K2401(a)/K2403(a)/K2404(c) と統合）。(c)
   fold 分割の感度解析（seed 分割・fill 分割・leave-one-

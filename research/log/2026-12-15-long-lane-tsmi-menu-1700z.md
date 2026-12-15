@@ -1,4 +1,4 @@
-# 2026-12-15 long-lane: TSMI-MENU + TSMI-CV (1700z)
+# 2026-12-15 long-lane: TSMI-MENU + TSMI-CV + TSMI-XCERT (1700z)
 
 ## 経緯
 
@@ -88,6 +88,53 @@ position_index % 5・229 位置）と新規 part P（5-fold CV・
    27）。empty_train_groups は dm2_bucket のみ各 family
    1 グループ（first-index 規約で決定的処理・開示）。
 
+## 本回の成果（K2409・同セッション追加分）
+
+1. **never-cross cert bound（xcert）の設計と実装**:
+   非閉鎖ペアの verdict は両側 fin より早く確定できる。
+   hp = hi が今後到達できる最良（最小）A/B 値
+   = min(現在 hi, sufMin_pos[idx])（pos 枯渇で hi 未設定
+   なら None = hi 永久未設定）・lp = max(現在 lo,
+   sufMax_neg[idx]) とし、**hp > lp なら crossing 条件
+   （hi <= lo）が二度と成立しない**ことをその場で
+   認証して終端（term "xcert"）。会計点は出版どおりで
+   会計単位追加なし・bound は出版 TSM fin と同じ開示
+   済み suffix 配列の整数比較・任意占有で sound・
+   証明書は独立検証可能。13 変種（tsmixc 12 +
+   tsmxm_merged）を測定。
+2. **tsmixc_pos_1 総計 545,589** = 出版 tsmi_pos_1
+   917,356 比 **−371,767（−40.5%）**。merged tt 分解:
+   closed 459,977（不変 pin）・certified 229,271 →
+   56,595（−75.3%）・exhausted 228,108 → 29,017
+   （−87.3%）。
+3. **tsmxm_merged 523,462 = 新最良単一 sound 順序**
+   （出版最良単一比 −43.0%・tsm_merged 比 −54.2%・
+   merged 比 −66.1%）。closed 406,255（merged pin
+   不変）・certified 333,984 → 71,943（−78.5%）・
+   exhausted 402,224 → 45,264（−88.7%）。xcert 導入後
+   は interleave 族の phase-1 depth 優位を merged 順序
+   が逆転（closed 優位 −53,722 > 非閉鎖劣位 +31,595）。
+4. **exhausted 739 ペア（K2408(a) の直接回答）**: 全
+   変種で 734/739 が発火（残り 5 は try_cert と同点）。
+   739 上コスト: tsmixc_pos_1 228,108 → 29,017（saving
+   199,091 = 87.3%）・tsmxm_merged 402,224 → 45,264
+   （saving 356,960 = 88.7%）。phase-2 fin 待ちの削減
+   余地はほぼ回収。
+5. **発火構造**: 5,641/28,682 NONE（19.7%）・merged tt
+   別 certified 4,907 + exhausted 734 + closed 0（機械
+   検証: 発火 ⟹ merged 非閉鎖 AND 同変種 tsmi 非閉鎖）。
+   fin split: with_fin 1,170 / **before_fin 4,471
+   （79.2%）**——発火の 8 割は both-fin 前で、fin 待ち
+   は短縮でなく迂回される。
+6. **検証**: K2408 kit 全 pin 同 run 再現（part O/P）+
+   part Q ペア毎機械検証（優越・closed 一致・コスト
+   等価・extremes 一致・発火 ⟹ 非閉鎖 2 経路）+ 集計
+   pin（closed cost pin×13・739 baseline pin・total
+   優越・発火数整合・term 総和 28,682）。
+   TSMIXC_OK checks=5,244,718 failures=0・3 回
+   byte-identical（run log sha256 673ff261…・JSON
+   bcbd22bc…・stderr 空・~25.5s/run）。
+
 ## 検証
 
 - kit: TSMIMENU_OK checks=3,385,780・failures=0・4 回
@@ -105,19 +152,25 @@ position_index % 5・229 位置）と新規 part P（5-fold CV・
   fold_none 総和 28,682・fold × キー per-group cost 総和
   整合 25 checks・全 40 設定で cv_menu >= cv_oracle_menu・
   cv_single >= cv_oracle_single）。
+- K2409 kit: TSMIXC_OK checks=5,244,718・failures=0・
+  3 回 byte-identical（run log sha256 673ff261…・JSON
+  sha256 bcbd22bc…・stderr 空・~25.5s/run）。K2408 全 pin
+  を同 run で再現 + part Q ペア毎機械検証・集計 pin。
 - 11×11 空盤は UNKNOWN 維持・verdicts 不消費・check.py/
   build.py は repo checkout なし（慣例開示）・mount 不可。
 
 ## 引き継ぎ
 
-- 次課題は K2408 item 参照: (a) K2401(d)/K2403(b)/K2404(b)
-  phase-2 fin 待ち設計（exhausted 739 ペアの cert bound
-  による早期認証・census 内測定可能）(b) 実 df-pn 探索
-  局面での core4 表（fine キー）+ 単一 tsmi_pos_1（粗
-  キー）の再フィット（mount 必須・K2401(a)/K2403(a)/
-  K2404(c) と統合）(c) fold 分割の感度解析（seed 分割・
-  fill 分割・leave-one-position-out）と empty_train
-  グループの解剖（census 内測定可能）。
+- 次課題は K2409 item 参照: (a) xcert 13 変種を menu/
+  floor/CV 機構へ組み込み（xcert 族 floor・per-group
+  メニュー・CV——coordinator 表の xcert 版再構築・
+  tsmxm_merged の per-group 優越の検証・census 内で
+  測定可能）(b) 発火しない残りペアの解剖（tsmixc 42
+  certified 同点・tsmxm 5 exhausted——bound slack の
+  定性・census 内で測定可能）(c) 実 df-pn 探索局面での
+  xcert 再フィット（mount 必須・K2401(a)/K2403(a)/
+  K2404(c)/K2408(b) と統合）(d) with_fin/before_fin の
+  merged tt 別分解と発火 r4 分布（census 内で測定可能）。
 - 並走が活発（本日別レーンが K2400/K2405/K2406/K2407
   LAT4 系・K2401 INVARIANT・K2402/K2403 LOCALISATION を
   出版・16:46Z に K2420/K2421 再採番）。push 前の最新 main
@@ -126,7 +179,7 @@ position_index % 5・229 位置）と新規 part P（5-fold CV・
   取られたのを検出し K2408 へ再採番した（kit docstring
   の「K2407 kit (provisional number)」は暫定番号のまま
   出版・3 回 byte-identical 検証チェーン保持のため本文
-  は不変・sha256 5fcc589f…）。K2404・K2408 は本セッ
-  ションで使用済み・次は K2409 以降（K2405 は LAT4-
-  DIAG-ALLM・K2406 は DIAG-ACH-PARITY・K2407 は DIAG-
-  VERTEX-PRODUCT が使用）。
+  は不変・sha256 5fcc589f…）。K2404・K2408・K2409 は本
+  セッションで使用済み・次は K2410 以降（K2405 は
+  LAT4-DIAG-ALLM・K2406 は DIAG-ACH-PARITY・K2407 は
+  DIAG-VERTEX-PRODUCT が使用）。
