@@ -1,0 +1,85 @@
+DEFS 26
+STRUCT m=2 class=2mod4 craig=4375
+STRUCT m=3 class=odd craig=5000 quarter=16807
+STRUCT m=4 class=4m craig=5625 align=33614
+STRUCT m=5 class=odd craig=6250 quarter=16807
+STRUCT m=6 class=2mod4 craig=6875 twist=16807
+STRUCT m=7 class=odd craig=7500 quarter=16807
+STRUCT m=8 class=4m craig=8125 align=33614
+STRUCT m=9 class=odd craig=8750 quarter=16807
+STRUCT m=10 class=2mod4 craig=9375 twist=16807
+STRUCT m=11 class=odd craig=10000 quarter=16807
+STRUCT m=12 class=4m craig=10625 align=33614
+STRUCT m=13 class=odd craig=11250 quarter=16807
+STRUCT m=14 class=2mod4 craig=11875 twist=16807
+STRUCT m=15 class=odd craig=12500 quarter=16807
+STRUCT m=16 class=4m craig=13125 align=33614
+STRUCT m=17 class=odd craig=13750 quarter=16807
+STRUCT m=18 class=2mod4 craig=14375 twist=16807
+STRUCT m=19 class=odd craig=15000 quarter=16807
+STRUCT m=20 class=4m craig=15625 align=33614
+STRUCT m=21 class=odd craig=16250 quarter=16807
+STRUCT m=22 class=2mod4 craig=16875 twist=16807
+STRUCT m=23 class=odd craig=17500 quarter=16807
+STRUCT m=24 class=4m craig=18125 align=33614
+STRUCT m=28 class=4m craig=20625 align=33614
+STRUCT m=32 class=4m craig=23125 align=33614
+STRUCT S-D4ROOT ok (beta basis of D4, L_2 = D4/sqrt2)
+STRUCT S-BCC ok (A3* = BCC window identity, 189 points)
+LAT D4 class=D4 f=[24,96,96,24] rel=24 rho2=1 ach=[2,3,4,8] cells={8,24,32,16x24} src=pin-published
+LAT Z4d2 class=2mod4 f=[24,96,96,24] rel=24 rho2=1/2 ach=[2,3,4,8] cells={8,24,32,16x24} src=pin-published
+LAT Z4d3 class=odd f=[120,240,150,30] rel=30 rho2=29/81 ach=[2,3,4,5] cells={5,10,10,5x120} src=pin-published
+LAT Z4d4 class=4m f=[48,96,64,16] rel=16 rho2=3/8 ach=[2,3,4,6,8] cells={8,16,14,6x48} src=pin-published
+LAT Z4d5 class=odd f=[120,240,150,30] rel=30 rho2=41/125 ach=[2,3,4,5] cells={5,10,10,5x120} src=pin-published
+LAT Z4d6 class=2mod4 f=[72,156,108,24] rel=24 rho2=53/162 ach=[2,3,4,5,6] cells={6,13,13,6x72} src=pin-published
+LAT Z4d7 class=odd f=[120,240,150,30] rel=30 rho2=769/2401 ach=[2,3,4,5] cells={5,10,10,5x120} src=pin-published
+LAT Z4d8 class=4m f=[48,96,64,16] rel=16 rho2=21/64 ach=[2,3,4,6,8] cells={8,16,14,6x48} src=pin-published
+LAT Z4d9 class=odd f=[120,240,150,30] rel=30 rho2=2081/6561 ach=[2,3,4,5] cells={5,10,10,5x120} src=pin-published
+LAT Z4d10 class=2mod4 f=[72,156,108,24] rel=24 rho2=397/1250 ach=[2,3,4,5,6] cells={6,13,13,6x72} src=pin-published
+LAT Z4d11 class=odd f=[120,240,150,30] rel=30 rho2=4621/14641 ach=[2,3,4,5] cells={5,10,10,5x120} src=conjecture
+LAT Z4d12 class=4m f=[48,96,64,16] rel=16 rho2=23/72 ach=[2,3,4,6,8] cells={8,16,14,6x48} src=pin-published
+LAT Z4d13 class=odd f=[120,240,150,30] rel=30 rho2=8989/28561 ach=[2,3,4,5] cells={5,10,10,5x120} src=conjecture
+LAT Z4d14 class=2mod4 f=[72,156,108,24] rel=24 rho2=1513/4802 ach=[2,3,4,5,6] cells={6,13,13,6x72} src=conjecture
+LAT Z4d15 class=odd f=[120,240,150,30] rel=30 rho2=3181/10125 ach=[2,3,4,5] cells={5,10,10,5x120} src=conjecture
+LAT Z4d16 class=4m f=[48,96,64,16] rel=16 rho2=81/256 ach=[2,3,4,6,8] cells={8,16,14,6x48} src=pin-published
+LAT Z4d17 class=odd f=[120,240,150,30] rel=30 rho2=26209/83521 ach=[2,3,4,5] cells={5,10,10,5x120} src=conjecture
+LAT Z4d18 class=2mod4 f=[72,156,108,24] rel=24 rho2=4121/13122 ach=[2,3,4,5,6] cells={6,13,13,6x72} src=conjecture
+LAT Z4d19 SKIPPED: ASSERT: xm overflow a=4347792138496 b=1444
+LAT Z4d20 class=4m f=[48,96,64,16] rel=16 rho2=63/200 ach=[2,3,4,6,8] cells={8,16,14,6x48} src=theorem
+LAT Z4d21 SKIPPED: ASSERT: xm overflow a=107499924 b=85766121
+LAT Z4d22 class=2mod4 f=[72,156,108,24] rel=24 rho2=9181/29282 ach=[2,3,4,5,6] cells={6,13,13,6x72} src=conjecture
+LAT Z4d23 SKIPPED: ASSERT: xm overflow a=185465284 b=148035889
+LAT Z4d24 class=4m f=[48,96,64,16] rel=16 rho2=181/576 ach=[2,3,4,6,8] cells={8,16,14,6x48} src=theorem
+LAT Z4d28 class=4m f=[48,96,64,16] rel=16 rho2=123/392 ach=[2,3,4,6,8] cells={8,16,14,6x48} src=theorem
+LAT Z4d32 class=4m f=[48,96,64,16] rel=16 rho2=321/1024 ach=[2,3,4,6,8] cells={8,16,14,6x48} src=theorem
+STRUCT S-UNIQ ok: ach(A3*) = {2,3,4} unique given census(L_4)=[2,3,4,6,8] and PRODUCT-ACH
+STRUCT S-RHO ok: rho2 = 5/16 + 1/m^2 for 4|m in {4,8,12,16,20,24,28,32}
+PARITY-TABLE
+  m=2 2mod4 ach=[2,3,4,8] src=pin-published
+  m=3 odd ach=[2,3,4,5] src=pin-published
+  m=4 4m ach=[2,3,4,6,8] src=pin-published
+  m=5 odd ach=[2,3,4,5] src=pin-published
+  m=6 2mod4 ach=[2,3,4,5,6] src=pin-published
+  m=7 odd ach=[2,3,4,5] src=pin-published
+  m=8 4m ach=[2,3,4,6,8] src=pin-published
+  m=9 odd ach=[2,3,4,5] src=pin-published
+  m=10 2mod4 ach=[2,3,4,5,6] src=pin-published
+  m=11 odd ach=[2,3,4,5] src=conjecture
+  m=12 4m ach=[2,3,4,6,8] src=pin-published
+  m=13 odd ach=[2,3,4,5] src=conjecture
+  m=14 2mod4 ach=[2,3,4,5,6] src=conjecture
+  m=15 odd ach=[2,3,4,5] src=conjecture
+  m=16 4m ach=[2,3,4,6,8] src=pin-published
+  m=17 odd ach=[2,3,4,5] src=conjecture
+  m=18 2mod4 ach=[2,3,4,5,6] src=conjecture
+  m=20 4m ach=[2,3,4,6,8] src=theorem
+  m=22 2mod4 ach=[2,3,4,5,6] src=conjecture
+  m=24 4m ach=[2,3,4,6,8] src=theorem
+  m=28 4m ach=[2,3,4,6,8] src=theorem
+  m=32 4m ach=[2,3,4,6,8] src=theorem
+RAN 23 SKIPPED 3
+OPEN13 none
+checks=170212 failures=0
+DIAGPARITY_OK checks=170212 failures=0
+JSON_SHA256 11541307f56deeb0af0bd689781859c02d5eba01310ac0a3d14d6ef022ada523
+JSON_BYTES 27441
