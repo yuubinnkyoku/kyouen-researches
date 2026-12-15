@@ -121,10 +121,14 @@ T₊ = min{f_p : B_p>0}）。正規化座標 ξ = (p−m)·d/d²、
   定義域でも blocker 検査は「blocker ∈ D → 帯空」の正確な
   sufficient-condition 枝刈りとして働く。
 - 次課題:
-  (a) K2366 次課題 (a) との接続: metallic 半平面 H 上の帯端点
-      T₊ に対する本 blocker 視点の再解釈（(5,2) で blocker
-      (18,4) が T₊ ≤ −175/26 の補完上界を与えるなど、K2366 の
-      下界 φ₊(2) と帯を両側から挟めるか）。
+  (a) 【→ K2369 で mirror 側決着】K2366 次課題 (a) との接続:
+      metallic 半平面 H 上の帯端点 T₊ に対する本 blocker 視点の
+      再解釈（(5,2) で blocker (18,4) が T₊ ≤ −175/26 の補完
+      上界を与えるなど、K2366 の下界 φ₊(2) と帯を両側から挟める
+      か）。mirror 側の T₊ は K2369 で閉形式化: binder は bbox
+      blocker ではなく q1 + conv_{n−2}（H が bbox を切る現象の
+      別実例——fwd 側の (2,0) = 2·t1 と同じ「定義域内の構造点」
+      が束ねる）。前向き側の blocker 視点との両側挟みは残課題。
   (b) in-game 定義域（部分集合）での blocker 枝刈りの実効測定
       （df-pn/coordinator への組込み・K2367 (b) の残り）。
   (c) λ₀-MARGIN 則の成立条件の理論化の残り（K2367 (c)・
