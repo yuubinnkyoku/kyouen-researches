@@ -159,9 +159,18 @@ BigInt Frac・float不使用・自己sha256。
 
 - (a) 奇数m ach の全決定（witnesses {1,2,4,5,8} が全部か。S5の同伴点
   構造・face-center scanの全称化が寄与する見込み。K2415(c)継承）。
+  【→ 決着: K2469（D4D-FACE・U4）。重心relint規約でスペクトラム
+  {1,2,3,4,5,8}が全称確定しサイズは次元だけで決まる（dim0 5/8・dim1 4・
+  dim2 3・dim3 2・内部1）。K2415規約witnesses {1,2,4,5,8}は
+  affineHullCenterのGram特異フォールバックを含む混合統計と確定】
 - (b) 頂点集合の完全性（==方向）の全称化: V₂₆の頂点がちょうど56点
   （C(26,4)の厳密解のu区間での挙動分類）。
+  【→ 決着: K2469（U1 sweep・(β,w)未知数化でviolationsがuアフィン。
+  ∞-feasible 232候補は全て56閉形式に恒等・bounded 7,208はmmax≤1。
+  falsification 0件・M*=1）】
 - (c) f-vector (56,144,114,26)・Delaunay胞 {40単体+16交叉多面体} の全称化
   （S5のon-set構造から導出可能か。K2466(a)と共同）。
+  【→ 決着: K2469（U2 tie補題でper-m tight集合==always-tight集合・
+  面格子・f-vector・胞型がm非依存。K2466(a)も同時に決着）】
 - (d) 直交既約性（0 splits）の一般奇数m拡張（K2415から継承のopen）。
 - (e) (b,t)座標の偶数m側・D4dH変種（D4D-ALLMのcensusにあり）への適用。
