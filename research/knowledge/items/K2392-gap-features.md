@@ -131,7 +131,7 @@ g = gcd・wk = T_hi^lat の符号+大きさ bucket（W_THRESH
       写像の圧縮（g/wk/d2bucket への fold-back・デフォルト
       戦略への fallback）と、実装時の表サイズ vs 効果の
       トレードオフ測定（db との差 44,761 のうち fold-back
-      で何を残せるか）。
+      で何を残せるか）。【→ K2394 で決着】
   (c) 残留 102,802（tight）のランタイム側: budget-B の
       per-pair 最適 B は hindsight であり事前には決まらない
       （B=0 で brute・B=∞ で walk の間の放棄点選択がまさに
