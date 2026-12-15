@@ -75,3 +75,10 @@ K2475 D4DH-ISO kitの実装を引き継ぎ、完成・実行・出版した。
   および11×11本体（二石root→一石root→空盤）。
 - 次の価値順位は11×11本体側（既存cache・certificate再利用による
   二石root閉包）に戻る。D4d族の構造解析は一段落。
+
+## 出版後再現検証（23:31Z追記）
+
+mainから出版済みscripts/d4dh_iso.jsを取得し（fetch-back sha256 d58192ae…一致・36,889B）、
+別環境で実行したところ stdout（sha256 7c064a16…）・log.json（sha256 bc27c53b…）
+ともに出版版とbyte-identical（exit=0・checks=3,866 failures=0）。
+出版成果物はrepoからの新規取得だけで完全再現可能。
