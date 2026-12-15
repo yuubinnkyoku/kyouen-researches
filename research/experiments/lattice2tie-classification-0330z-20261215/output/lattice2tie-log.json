@@ -1,0 +1,34 @@
+{
+ "deterministic": "fully static instances",
+ "float_used": false,
+ "part_a_trichotomy_census": {
+  "checks": 747,
+  "counts": {
+   "NEG": 276,
+   "POS": 4,
+   "ZERO": 8
+  },
+  "failures": 0
+ },
+ "part_b_admissibility_brute": {
+  "checks": 1760,
+  "failures": 0,
+  "lams": 13,
+  "pairs": 32
+ },
+ "part_c_board_crosswalk": {
+  "board_counts": {
+   "NEG": 6642,
+   "POS": 220,
+   "ZERO": 398
+  },
+  "checks": 6,
+  "failures": 0,
+  "g2_pairs": 2768
+ },
+ "theorem": "LATTICE-2TIE-CLASSIFICATION",
+ "totals": {
+  "checks": 2513,
+  "failures": 0
+ }
+}
