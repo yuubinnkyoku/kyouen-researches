@@ -105,11 +105,14 @@ probe）+ O(|D|) brute fallback」を、**full-board walk 1本で端点
 - 次課題:
   (a) 実 df-pn 探索局面での測定（mount 必須・K2378(a) と統合）:
       大領域での dm2 > 181 交叉点の実効検証・s5 verdict cache
-      との相互作用。
+      との相互作用。【→ K2384 で crossover は dm2 ≈ 139 に前進
+      （実局面測定は K2384(a) として継続）】
   (b) coordinator 候補選別への帯構造統計（width < 1・円盤内
       達成点・λ=0 帯内）の組込みと、53.4% の O(1) 端点
-      （binder ∈ D）の優先ルート化。
+      （binder ∈ D）の優先ルート化。【→ K2384 で決着】
   (c) BAND-FINAL の bcheck コスト削減（確定シェル分布の
       裾野 5-6 を刈る接尾辞側ボックス制限）と、両側 binder
-      テストによる窓内早期確定の前倒し。
+      テストによる窓内早期確定の前倒し。【→ K2384 で決着:
+      BOTH-BINDER-EMPTY の定理化（O(1) 空証明書）と符号分割
+      sublist 片側 walk で残渣 139.4/ペア・crossover dm2 ≈ 139】
 
