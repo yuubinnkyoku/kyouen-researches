@@ -83,6 +83,11 @@ test-fold re-fit dcls が per-fold の下界（機械検査）。
    census での最良 out-of-sample 構成は dbg re-fit 表
    （1,549,476/1,542,444）のまま**で、dcls 粒度の例外
    価値は re-fit 粗表の上には転移しない。
+   【→ K2397 で限定: 「常に悪化」は例外個数 K を制御
+   しない単一動作点の測定だった。db 族 re-fit には
+   中間最小値があり nested K 選択で 1,533,190/1,541,720
+   （dbg re-fit base を下回る新最良）。dbg 族は全 K で
+   単調し本結論は dbg 族に限って確定。】
 6. **FOLD-BACK PENALTY（computed・副次測定）**: db
    fold-back の re-fit に対するペナルティは in-sample
    +126,597・out-of-sample +132,337 で安定（fold-back
@@ -118,6 +123,9 @@ test-fold re-fit dcls が per-fold の下界（機械検査）。
   のまま——**coordinator は a-priori 表を dbg/db 粒度で
   re-fit して例外を付けない**のがこの census での
   実測最適（K2394 の指針を out-of-sample 側から強化）。
+  【→ K2397 で更新: 実測最適は「db 粒度 re-fit +
+  nested K 選択による個数制限例外」（同-split 比
+  −0.60%）。ただし dbg 粒度では例外なしのまま。】
 - 開示: **11×11 空盤は UNKNOWN（不変）**・verdicts 不消費・
   check.py/build.py 未実行（repo checkout なし・慣例開示）・
   mount（bank/ledger/df-pn 環境）は scheduled task のため
