@@ -174,3 +174,78 @@ B = v·u は q1 非依存）と正規直交解 u₁（v·u₁ = 1・0 ≤ u₁·
   IGPRUNE pruner への O(1) binder 証明書組み込み。
   エピステミック状態は不変（11×11 UNKNOWN・verdicts 不消費・
   check.py/build.py 未実行・開示どおり）。
+
+## 成果4（同一セッション追記）: K2373 GEN-THIGH 任意g統一閉形式
+
+K2372 次課題 (a)（g ≥ 2 の格子閉形式）を同一セッション内で決着。
+行分解を d' = d/g（原始）基準でやり直すと、K2372(a) が懸念した
+Kronecker 型ディオファントス構造は不要で、**単一の統一閉形式が
+全 g ≥ 1 で成立**。
+
+- **定理 GEN-THIGH**: 任意ペア {q1, q1+d}（d ≠ 0・g = gcd(d)）
+  で **T₊^lat = [1/d'² − d²/4 + d'²·dist(ρ'−g/2, Z)²]/(2g)**
+  （d' = d/g・w は v'·w = 1 の解・σ₁ = w·d' mod d'²・ρ' = σ₁/d'²）、
+  binder = q1 + w + s₁·d'・T₋^lat = −T₊^lat・定義域非依存 O(1)
+  証明書・値は d のみで決まる。g = 1 で K2372 の公式に逐語一致。
+- **行 t' ≥ 2 の厳密敗北（g ≥ 2）**: A_min(t') − t'·A_min(1) ≥
+  d'²(3t'−4)/4 > 0。δ(t')² ≥ 0 と t'δ₁² ≤ t'/4 だけで
+  (t'−1)d²/4 項が支配し、ディオファントス揺らぎは効かない。
+  「s = 1 は常に勝つ」。
+- **系 TIE-CLASS-ALLG**: 2点タイ ⟺ (g 奇数 ∧ d'² = 1) ∨
+  (g 偶数 ∧ d'² = 2)。g 偶数側は直交分解 2w = d' + (2/d'²)v' が
+  d'² | 2 を強制。g = 1 で TIE-ONLY-UNIT を回収。
+- **系 BAND-EMPTY-G2**: g ≥ 2 では T₊^lat ≤ 0（等号は
+  d ∈ {±(2,0),±(0,2)} のみ）で格子帯は空。定義域帯は上位集合
+  なので K2368 midrow killer は定義域レベルの正しい道具のまま。
+- kit: research/experiments/gen-thigh-allg-0330z-20261215/
+  （308ペア = rnd 150 + edge 26 + unitg 16 + diag 16 + g1 100・
+  census 168 d・brute box 208ペア 73601点 skip 0）。
+  GENTHIGH_OK checks=148416 failures=0・3回 byte-identical・
+  ~0.35s/run・float 不使用。開発中バグ1件を開示（ラベル交換
+  binder 検証の座標フレーム混在——全ペアで fail し検出・修正。
+  誤 PASS なし）。throwaway 大窓独立検査（R ≤ 40・9实例・
+  タイ全族含む）も全一致。
+- **これで全ペア（g 任意）の格子帯端点・binder・タイ分類が
+  d だけの O(1) 計算で閉じた**。K2371/K2372/K2369/K2366/
+  K2368 単位部はすべて統一公式の特殊ケース。
+  残務: (a) 定義域ブックキーピング全 g 実装、(b) IGPRUNE
+  pruner 統合と reject 率測定、(c) r 人・d 次元版への移植。
+  エピステミック状態は不変（11×11 UNKNOWN・verdicts 不消費・
+  check.py/build.py 未実行・開示どおり）。
+
+## 成果5（同一セッション追記）: K2374 LATTICE-2TIE-CLASSIFICATION
+
+K2372/K2373の閉形式を合成し、**非制限格子（Z²全体・定義域制限
+なし）でのexact 2-tieの完全分類**を導出。THIGH系列の格子レベル
+での完結。
+
+- **TRICHOTOMY**: T₊^lat > 0 ⟺ d ∈ {±(1,0),(0,±1)}（値½）・
+  T₊^lat = 0 ⟺ d ∈ {(±1,±1)} ∪ {±(2,0),(0,±2)}・
+  T₊^lat < 0（その他全部）。g=1側は T₊ = (1−σ₁(d²−σ₁))/(2d²) の
+  因数分解（σ₁=0⟺d²=1 は K2372 TIE-ONLY-UNIT・積=1⟺σ₁=1∧d²=2・
+  それ以外積≥2）。g≥2側は K2373 BAND-EMPTY-G2。
+- **LATTICE-2TIE-CLASS**: exact 2-tie が存在 ⟺ d が軸単位ベクトル
+  （許容帯 (−½,½)）。T₊ < 0 なら全λで円の内部に格子点（binder/
+  反射binderがO(1) violator・witness円は1つも存在しない）。
+  T₊ = 0 の対角は λ=0 で4点タイ・軸2倍は midrow killer が
+  全λで内部（K2368 洞察の境界ケース）。
+- **TIEDIR(Z²) = TIEDIR2(Z²) = 4軸方向**。H1の対角・H2の(1,2)・
+  metallic族の同着はすべて本質的に定義域現象（定義域が
+  binder/midrow/反射の違反点を除外してはじめて成立）。
+  K2362のRAT-HS系列と接続し Z² は最小元。
+- **COR-BOARD-220**: 11×11盤面のPOSクラス220が盤面グラフの軸
+  隣接ペアと集合完全一致（K2367 B1の盤面非空帯220の正体・
+  盤面カウント POS 220/ZERO 398/NEG 6642・g≥2 2768・g=1 4492 は
+  K2367 B1出版値と一致）。
+- kit: research/experiments/lattice2tie-classification-0330z-20261215/
+  （census 288 d・admissibility brute 32ペア×13λ・盤面7260ペア）。
+  LATTICE2TIE_OK checks=2513 failures=0・3回 byte-identical・
+  ~1.4s/run・float 不使用。開発中の期待バグ2件を開示
+  （①g=2軸2倍のλ=0は4点タイと期待したが midrow killer が全λで
+  円の内部——kit自身のbruteが検出・midrow事実を明示assertへ修正、
+  ②盤面カウントのd非正規化796→398。誤 PASS なし）。
+- 残務: (a) 定義域側の一般理論（binder/midrow/反射除外時の帯端点
+  O(1)計算・K2373(a)と統合）、(b) TIEDIR(D)の一般則
+  （Z²=下端とRAT-HS有限性=上端の間）、(c) Z^nへの拡張。
+  エピステミック状態は不変（11×11 UNKNOWN・verdicts 不消費・
+  check.py/build.py 未実行・開示どおり）。
