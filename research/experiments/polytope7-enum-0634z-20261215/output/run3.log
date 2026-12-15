@@ -1,0 +1,166 @@
+=== polytope7.py ===
+n=5: 3-connected types by splitting: 3 
+n=6: 3-connected types by splitting: 17 
+n=7: 3-connected types by splitting: 136 
+n=5: brute-force 3-connected types: 3 match=True
+n=6: brute-force 3-connected types: 17 match=True
+n=5: planar (polytope) types: 2 
+n=6: planar (polytope) types: 7 
+n=7: planar (polytope) types: 34 
+n=5: face lattices done
+n=6: face lattices done
+n=7: face lattices done
+n=5: simplicial=1 tri/rect=2 
+n=6: simplicial=2 tri/rect=6 
+n=7: simplicial=5 tri/rect=28 
+
+7-vertex tri/rect types:
+  (F3,F4)=(10,0) deg=[3, 3, 3, 5, 5, 5, 6]
+  (F3,F4)=(10,0) deg=[3, 3, 4, 4, 4, 6, 6]
+  (F3,F4)=(10,0) deg=[3, 3, 4, 4, 5, 5, 6]
+  (F3,F4)=(10,0) deg=[3, 4, 4, 4, 5, 5, 5]
+  (F3,F4)=(10,0) deg=[4, 4, 4, 4, 4, 5, 5]
+  (F3,F4)=(8,1) deg=[3, 3, 3, 4, 4, 5, 6]
+  (F3,F4)=(8,1) deg=[3, 3, 3, 4, 4, 5, 6]
+  (F3,F4)=(8,1) deg=[3, 3, 3, 4, 5, 5, 5]
+  (F3,F4)=(8,1) deg=[3, 3, 3, 4, 5, 5, 5]
+  (F3,F4)=(8,1) deg=[3, 3, 4, 4, 4, 4, 6]
+  (F3,F4)=(8,1) deg=[3, 3, 4, 4, 4, 5, 5]
+  (F3,F4)=(8,1) deg=[3, 3, 4, 4, 4, 5, 5]
+  (F3,F4)=(8,1) deg=[3, 4, 4, 4, 4, 4, 5]
+  (F3,F4)=(6,2) deg=[3, 3, 3, 3, 4, 4, 6]
+  (F3,F4)=(6,2) deg=[3, 3, 3, 3, 4, 5, 5]
+  (F3,F4)=(6,2) deg=[3, 3, 3, 3, 4, 5, 5]
+  (F3,F4)=(6,2) deg=[3, 3, 3, 4, 4, 4, 5]
+  (F3,F4)=(6,2) deg=[3, 3, 3, 4, 4, 4, 5]
+  (F3,F4)=(6,2) deg=[3, 3, 3, 4, 4, 4, 5]
+  (F3,F4)=(6,2) deg=[3, 3, 3, 4, 4, 4, 5]
+  (F3,F4)=(6,2) deg=[3, 3, 4, 4, 4, 4, 4]
+  (F3,F4)=(6,2) deg=[3, 3, 4, 4, 4, 4, 4]
+  (F3,F4)=(4,3) deg=[3, 3, 3, 3, 3, 4, 5]
+  (F3,F4)=(4,3) deg=[3, 3, 3, 3, 4, 4, 4]
+  (F3,F4)=(4,3) deg=[3, 3, 3, 3, 4, 4, 4]
+  (F3,F4)=(4,3) deg=[3, 3, 3, 3, 4, 4, 4]
+  (F3,F4)=(4,3) deg=[3, 3, 3, 3, 4, 4, 4]
+  (F3,F4)=(2,4) deg=[3, 3, 3, 3, 3, 3, 4]
+
+checks=222 failures=0 
+=== rectlin.py ===
+n5-t0: (F3,F4)=(4,1) deg=[3, 3, 3, 3, 4] rank=1 kerdim=4 -> OPEN-LIN
+n5-t1: (F3,F4)=(6,0) deg=[3, 3, 4, 4, 4] rank=0 kerdim=5 -> OPEN-NORECT
+n6-t0: (F3,F4)=(2,3) deg=[3, 3, 3, 3, 3, 3] rank=2 kerdim=4 -> OPEN-LIN
+n6-t1: (F3,F4)=(4,2) deg=[3, 3, 3, 3, 4, 4] rank=2 kerdim=4 -> OPEN-LIN
+n6-t2: (F3,F4)=(6,1) deg=[3, 3, 3, 4, 4, 5] rank=1 kerdim=5 -> OPEN-LIN
+n6-t3: (F3,F4)=(6,1) deg=[3, 3, 4, 4, 4, 4] rank=1 kerdim=5 -> OPEN-LIN
+n6-t4: (F3,F4)=(8,0) deg=[3, 3, 4, 4, 5, 5] rank=0 kerdim=6 -> OPEN-NORECT
+n6-t5: (F3,F4)=(8,0) deg=[4, 4, 4, 4, 4, 4] rank=0 kerdim=6 -> OPEN-NORECT
+n7-t0: (F3,F4)=(10,0) deg=[3, 3, 3, 5, 5, 5, 6] rank=0 kerdim=7 -> OPEN-NORECT
+n7-t1: (F3,F4)=(10,0) deg=[3, 3, 4, 4, 4, 6, 6] rank=0 kerdim=7 -> OPEN-NORECT
+n7-t2: (F3,F4)=(10,0) deg=[3, 3, 4, 4, 5, 5, 6] rank=0 kerdim=7 -> OPEN-NORECT
+n7-t3: (F3,F4)=(10,0) deg=[3, 4, 4, 4, 5, 5, 5] rank=0 kerdim=7 -> OPEN-NORECT
+n7-t4: (F3,F4)=(10,0) deg=[4, 4, 4, 4, 4, 5, 5] rank=0 kerdim=7 -> OPEN-NORECT
+n7-t5: (F3,F4)=(8,1) deg=[3, 3, 3, 4, 4, 5, 6] rank=1 kerdim=6 -> OPEN-LIN
+n7-t6: (F3,F4)=(8,1) deg=[3, 3, 3, 4, 4, 5, 6] rank=1 kerdim=6 -> OPEN-LIN
+n7-t7: (F3,F4)=(8,1) deg=[3, 3, 3, 4, 5, 5, 5] rank=1 kerdim=6 -> OPEN-LIN
+n7-t8: (F3,F4)=(8,1) deg=[3, 3, 3, 4, 5, 5, 5] rank=1 kerdim=6 -> OPEN-LIN
+n7-t9: (F3,F4)=(8,1) deg=[3, 3, 4, 4, 4, 4, 6] rank=1 kerdim=6 -> OPEN-LIN
+n7-t10: (F3,F4)=(8,1) deg=[3, 3, 4, 4, 4, 5, 5] rank=1 kerdim=6 -> OPEN-LIN
+n7-t11: (F3,F4)=(8,1) deg=[3, 3, 4, 4, 4, 5, 5] rank=1 kerdim=6 -> OPEN-LIN
+n7-t12: (F3,F4)=(8,1) deg=[3, 4, 4, 4, 4, 4, 5] rank=1 kerdim=6 -> OPEN-LIN
+n7-t13: (F3,F4)=(6,2) deg=[3, 3, 3, 3, 4, 4, 6] rank=2 kerdim=5 -> OPEN-LIN
+n7-t14: (F3,F4)=(6,2) deg=[3, 3, 3, 3, 4, 5, 5] rank=2 kerdim=5 -> OPEN-LIN
+n7-t15: (F3,F4)=(6,2) deg=[3, 3, 3, 3, 4, 5, 5] rank=2 kerdim=5 -> OPEN-LIN
+n7-t16: (F3,F4)=(6,2) deg=[3, 3, 3, 4, 4, 4, 5] rank=2 kerdim=5 -> OPEN-LIN
+n7-t17: (F3,F4)=(6,2) deg=[3, 3, 3, 4, 4, 4, 5] rank=2 kerdim=5 -> OPEN-LIN
+n7-t18: (F3,F4)=(6,2) deg=[3, 3, 3, 4, 4, 4, 5] rank=2 kerdim=5 -> OPEN-LIN
+n7-t19: (F3,F4)=(6,2) deg=[3, 3, 3, 4, 4, 4, 5] rank=2 kerdim=5 -> OPEN-LIN
+n7-t20: (F3,F4)=(6,2) deg=[3, 3, 4, 4, 4, 4, 4] rank=2 kerdim=5 -> OPEN-LIN
+n7-t21: (F3,F4)=(6,2) deg=[3, 3, 4, 4, 4, 4, 4] rank=2 kerdim=5 -> OPEN-LIN
+n7-t22: (F3,F4)=(4,3) deg=[3, 3, 3, 3, 3, 4, 5] rank=3 kerdim=4 -> OPEN-LIN
+n7-t23: (F3,F4)=(4,3) deg=[3, 3, 3, 3, 4, 4, 4] rank=3 kerdim=4 -> EXCLUDED-LIN-COINCIDE pair=(2, 6)
+n7-t24: (F3,F4)=(4,3) deg=[3, 3, 3, 3, 4, 4, 4] rank=3 kerdim=4 -> EXCLUDED-LIN-COLLINEAR trip=(2, 3, 4)
+n7-t25: (F3,F4)=(4,3) deg=[3, 3, 3, 3, 4, 4, 4] rank=3 kerdim=4 -> OPEN-LIN
+n7-t26: (F3,F4)=(4,3) deg=[3, 3, 3, 3, 4, 4, 4] rank=2 kerdim=5 -> OPEN-LIN
+n7-t27: (F3,F4)=(2,4) deg=[3, 3, 3, 3, 3, 3, 4] rank=4 kerdim=3 -> EXCLUDED-LIN-COINCIDE pair=(0, 4)
+
+=== n=7 summary ===
+EXCLUDED-LIN-COINCIDE: 2
+    n7-t27 (F3,F4)=(2, 4)
+    n7-t23 (F3,F4)=(4, 3)
+EXCLUDED-LIN-COLLINEAR: 1
+    n7-t24 (F3,F4)=(4, 3)
+OPEN-LIN: 20
+    n7-t22 (F3,F4)=(4, 3)
+    n7-t25 (F3,F4)=(4, 3)
+    n7-t26 (F3,F4)=(4, 3)
+    n7-t13 (F3,F4)=(6, 2)
+    n7-t14 (F3,F4)=(6, 2)
+    n7-t15 (F3,F4)=(6, 2)
+    n7-t16 (F3,F4)=(6, 2)
+    n7-t17 (F3,F4)=(6, 2)
+    n7-t18 (F3,F4)=(6, 2)
+    n7-t19 (F3,F4)=(6, 2)
+    n7-t20 (F3,F4)=(6, 2)
+    n7-t21 (F3,F4)=(6, 2)
+    n7-t10 (F3,F4)=(8, 1)
+    n7-t11 (F3,F4)=(8, 1)
+    n7-t12 (F3,F4)=(8, 1)
+    n7-t5 (F3,F4)=(8, 1)
+    n7-t6 (F3,F4)=(8, 1)
+    n7-t7 (F3,F4)=(8, 1)
+    n7-t8 (F3,F4)=(8, 1)
+    n7-t9 (F3,F4)=(8, 1)
+OPEN-NORECT: 5
+    n7-t0 (F3,F4)=(10, 0)
+    n7-t1 (F3,F4)=(10, 0)
+    n7-t2 (F3,F4)=(10, 0)
+    n7-t3 (F3,F4)=(10, 0)
+    n7-t4 (F3,F4)=(10, 0)
+
+checks=26909 failures=0
+=== mod2csp.py ===
+n5-t0: dimK=4 nW=15 -> MOD2-SAT  (lin: OPEN-LIN)
+n5-t1: dimK=5 nW=155 -> MOD2-SAT  (lin: OPEN-NORECT)
+n6-t0: dimK=4 nW=15 -> MOD2-SAT  (lin: OPEN-LIN)
+n6-t1: dimK=4 nW=15 -> MOD2-SAT  (lin: OPEN-LIN)
+n6-t2: dimK=5 nW=155 -> MOD2-SAT  (lin: OPEN-LIN)
+n6-t3: dimK=5 nW=155 -> MOD2-SAT  (lin: OPEN-LIN)
+n6-t4: dimK=6 nW=1395 -> MOD2-SAT  (lin: OPEN-NORECT)
+n6-t5: dimK=6 nW=1395 -> MOD2-SAT  (lin: OPEN-NORECT)
+n7-t0: dimK=7 nW=11811 -> MOD2-SAT  (lin: OPEN-NORECT)
+n7-t1: dimK=7 nW=11811 -> MOD2-SAT  (lin: OPEN-NORECT)
+n7-t2: dimK=7 nW=11811 -> MOD2-SAT  (lin: OPEN-NORECT)
+n7-t3: dimK=7 nW=11811 -> MOD2-SAT  (lin: OPEN-NORECT)
+n7-t4: dimK=7 nW=11811 -> MOD2-SAT  (lin: OPEN-NORECT)
+n7-t5: dimK=6 nW=1395 -> MOD2-SAT  (lin: OPEN-LIN)
+n7-t6: dimK=6 nW=1395 -> MOD2-SAT  (lin: OPEN-LIN)
+n7-t7: dimK=6 nW=1395 -> MOD2-SAT  (lin: OPEN-LIN)
+n7-t8: dimK=6 nW=1395 -> MOD2-SAT  (lin: OPEN-LIN)
+n7-t9: dimK=6 nW=1395 -> MOD2-SAT  (lin: OPEN-LIN)
+n7-t10: dimK=6 nW=1395 -> MOD2-SAT  (lin: OPEN-LIN)
+n7-t11: dimK=6 nW=1395 -> MOD2-SAT  (lin: OPEN-LIN)
+n7-t12: dimK=6 nW=1395 -> MOD2-SAT  (lin: OPEN-LIN)
+n7-t13: dimK=5 nW=155 -> MOD2-SAT  (lin: OPEN-LIN)
+n7-t14: dimK=5 nW=155 -> MOD2-SAT  (lin: OPEN-LIN)
+n7-t15: dimK=5 nW=155 -> EXCLUDED-MOD2-CSP  (lin: OPEN-LIN)
+n7-t16: dimK=5 nW=155 -> EXCLUDED-MOD2-CSP  (lin: OPEN-LIN)
+n7-t17: dimK=5 nW=155 -> MOD2-SAT  (lin: OPEN-LIN)
+n7-t18: dimK=5 nW=155 -> MOD2-SAT  (lin: OPEN-LIN)
+n7-t19: dimK=5 nW=155 -> MOD2-SAT  (lin: OPEN-LIN)
+n7-t20: dimK=5 nW=155 -> EXCLUDED-MOD2-CSP  (lin: OPEN-LIN)
+n7-t21: dimK=5 nW=155 -> MOD2-SAT  (lin: OPEN-LIN)
+n7-t22: dimK=4 nW=15 -> MOD2-SAT  (lin: OPEN-LIN)
+n7-t23: dimK=4 nW=15 -> EXCLUDED-MOD2-CSP  (lin: EXCLUDED-LIN-COINCIDE)
+n7-t24: dimK=4 nW=15 -> EXCLUDED-MOD2-CSP  (lin: EXCLUDED-LIN-COLLINEAR)
+n7-t25: dimK=4 nW=15 -> MOD2-SAT  (lin: OPEN-LIN)
+n7-t26: dimK=5 nW=155 -> MOD2-SAT  (lin: OPEN-LIN)
+n7-t27: dimK=3 nW=1 -> EXCLUDED-MOD2-CSP  (lin: EXCLUDED-LIN-COINCIDE)
+
+=== n=7 MOD2 summary ===
+lin=EXCLUDED-LIN-COINCIDE mod2=EXCLUDED-MOD2-CSP: 2
+lin=EXCLUDED-LIN-COLLINEAR mod2=EXCLUDED-MOD2-CSP: 1
+lin=OPEN-LIN mod2=EXCLUDED-MOD2-CSP: 3
+lin=OPEN-LIN mod2=MOD2-SAT: 17
+lin=OPEN-NORECT mod2=MOD2-SAT: 5
+
+checks=5 failures=0
