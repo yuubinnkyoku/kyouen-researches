@@ -1,0 +1,34 @@
+X5-lite extension (0105z, repo-only): post-b31 next-cheapest derivation
+from the published 2225z obligation recount ranking
+(research/log/2026-12-14-n11-pinhorizon-obligation-recount-2225z.md,
+59 ranked open rows at the post-b28 snapshot).
+
+Machine-derived in this session (exact-string row/partner parsing):
+  recount rows  1- 6 == batch 29 rows (r37537 r49758 r46165 r46243 r20928 r3508)
+  recount rows  7-12 == batch 30 rows (r20802 r22801 r35229 r9445 r40592 r48460)
+  recount rows 13-18 == batch 31 rows (r39372 r47880 r28963 r39868 r23550 r7249)
+  -> converges with the 0021z X5-lite (top-12 == b29 u b30, next-6 == b31)
+
+Next six after batch 31 under the recount ranking (rows 19-24), i.e. the
+candidate set a future session would derive for a batch 32 (ANALYSIS NOTE,
+NOT A CLAIM; the claiming session must re-derive from primary sources -
+the open set is dynamic - and re-check the claim fence per protocol):
+
+  p_nodes   row      partner  key (lo:hi)                      cls     legal lane
+  9159106   r44417   r2135    1157425106381705216:268435456    22239   105   _n11-215th-class23966-lane
+  9755835   r7110    r1345    1152921779485806592:68719476736 7212    97    _n11-166th-class34912-lane
+  9830968   r13013   r1512    1441151880766947328:33554434    7305    88    _n11-169th-class14743-lane
+  10292080  r54424   r952     1152930369687781376:16          23283   94    _n11-154th-class23482-lane
+  10347665  r10896   r1785    1153484454560333824:4100        5897    90    _n11-174th-class11641-lane
+  10439018  r15792   r1000    1152921504623759360:8           26226   90    _n11-156th-class25835-lane
+
+Checks on these six (machine, this session):
+  - none of the six far rows nor their partners appears in any published
+    claim message (claim index, 33 claims / 181 far rows)
+  - all six are exactly-2-member groups under the recount (none of the
+    recount's seven 2-open-row keys)
+  - none is in the strict same-cap exclusion list (partners r634/r740/
+    r1020/r1033/r1632/r1749/r1768/r2037/r2055/r2026)
+  - r13013==r1512 @9,830,968 matches the candidate the 2245z batch-29
+    session log projected ("p=r1512 nodes=9,830,968 un=r13013"):
+    independent convergence
