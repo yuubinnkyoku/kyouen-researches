@@ -1,4 +1,4 @@
-# K2370 kit: UNIMOD-THIGH, the lattice-wide band upper edge for ALL oriented-basis pairs (fast lane 0330z, 2026-12-15)
+# K2371 kit: UNIMOD-THIGH, the lattice-wide band upper edge for ALL oriented-basis pairs (fast lane 0330z, 2026-12-15; renumbered K2370->K2371 after a parallel-lane number collision, see below)
 
 Settles K2369 next-task (a): the MIR-THIGH proof used only the two-term
 recurrence and det = +-1, so it generalises verbatim from metallic
@@ -124,6 +124,16 @@ before first successful run (part E originally excluded only one of
 the two reflected binders in the rho = 0 tie case; the strict
 inequality would have been checked against the wrong point set).
 The theorem itself never failed a check.
+
+Renumbering disclosure: published first as K2370 (commit a446f227);
+a parallel long-lane session had simultaneously published K2370
+(ingame-blocker-pruning, commit 9aead402), so this kit's item was
+renumbered K2371. Only the number references changed (item id/title,
+this README, the script docstring); the computation, all outputs and
+the run logs are byte-identical (re-verified after the rename).
+Lesson: a path-filtered commit probe only checks the exact filename;
+number availability must be checked against recent commits touching
+knowledge/items (filenames differ across lanes).
 
 Epistemic status: 11x11 empty board remains UNKNOWN (unchanged); no
 verdicts consumed. check.py/build.py not run (no repo checkout, fast

@@ -96,7 +96,7 @@ S := |conv_{n−2}|²、P := conv_{n−2}·conv_{n−1}（conv_{−1} := (0,1)
   不消費。check.py/build.py 未実行（repo checkout なし・開示）。
   パソコン到達不可（scheduled task 実行）。
 
-## 成果2（同一セッション追記）: K2370 UNIMOD-THIGH 一般化定理
+## 成果2（同一セッション追記）: K2371 UNIMOD-THIGH 一般化定理
 
 K2369 次課題 (a) を同一セッション内で決着。K2369 の証明が
 連続性と det = ±1 しか使わないことに着目し、**任意の向き付き
@@ -128,8 +128,16 @@ K2369 次課題 (a) を同一セッション内で決着。K2369 の証明が
   UNIMODTHIGH_OK checks=563418 failures=0、3回 byte-identical、
   ~1.4s/run、float 不使用。開発中バグ1件（part E の ρ = 0 タイ時
   の反射 binder 除外漏れ）を初回成功実行前に発見・修正。
-- K2366・K2369 item に K2370 マーカー追記。
-- 残務: K2370 次課題 (a) 非 basis 部分格子問題（K2366 (b) 本体）、
+- K2366・K2369 item に K2371 マーカー追記。
+- 残務: K2371 次課題 (a) 非 basis 部分格子問題（K2366 (b) 本体）、
   (b) 単位ペア一般で T₊ = ½ が成り立つ機構、(c) K2368 (b) への
   O(1) 証明書併用。エピステミック状態は不変（11×11 UNKNOWN・
   verdicts 不消費・check.py/build.py 未実行・開示どおり）。
+- **番号衝突と訂正（開示）**: 本成果は最初 K2370 として出版
+  （a446f227）したが、並走の長期レーン 0238z セッションが同名
+  番号 K2370（ingame-blocker-pruning・9aead402）を先に出版して
+  いたため K2371 に改名・旧 item ファイルを削除して訂正コミット。
+  変更は番号参照のみ（計算・出力・run log は byte-identical・
+  改名後に3回再実行で確認）。教訓: path 指定 list_commits は
+  完全一致しか見ないため、K 番号の空き確認は knowledge/items に
+  touch した最近のコミットのファイル一覧で行う必要がある。

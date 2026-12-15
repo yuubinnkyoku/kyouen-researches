@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""K2370 kit: UNIMOD-THIGH -- lattice-wide band upper edge for oriented-basis pairs.
+"""K2371 kit: UNIMOD-THIGH -- lattice-wide band upper edge for oriented-basis pairs.
 
 Theorem (hand proof; every identity and finite instance here is machine-checked):
 
