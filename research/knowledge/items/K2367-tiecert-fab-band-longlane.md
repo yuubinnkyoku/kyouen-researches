@@ -106,7 +106,7 @@ box の両方で動作・定義域非依存）、算術は float 不使用
       ORIGIN-EDGE は原点自身が隣接点/Thales blocker の 3 ペア。
       BBOX-EMPTY + UNIT-BAND による閉形式（本項目 B1/B2 全数値の
       導出を含む）。
-  (b) 【→ K2368 で O(1) blocker 枝刈りを確立・実効測定は残り】
+  (b) 【→ K2368 で O(1) blocker 枝刈りを確立・→ K2370 で実効測定を決着】
       engine を df-pn / coordinator の枝刈りに組み込む際の
       interface 設計（candidate pair → band → λ 選択 →
       証明書出力）。どの探索局面で 2-tie 枝刈りが実効的に
@@ -114,7 +114,10 @@ box の両方で動作・定義域非依存）、算術は float 不使用
       g = 1・d² ≥ 2 は ≤4 bbox blocker の所属検査のみで reject
       （全盤面 7040/7260 ペアを各 ≤5 検査で）、d² = 1 は帯
       (−½,½) で λ = 0 witness。in-game 部分集合定義域での
-      実効測定が残り。
+      実効測定は K2370 で決着: 229 合成局面・568,836 ペアで
+      reject 74.7%・false reject/avail 0・pipeline/naive 19.6%
+      （交叉 ≈ 90% fill）・連続空領域では 0.022 でほぼ完全。
+      実 df-pn 探索局面での測定は残り。
   (c) 【→ K2368 で bbox閉側を決着・一般条件は残り】λ₀-MARGIN
       則の成立条件の理論化: 原点 E-論法が成立する domain の
       特徴づけ（K2366 次課題 (c) の一般化と接続）。→ bbox閉

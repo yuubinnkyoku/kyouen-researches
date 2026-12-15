@@ -1,0 +1,41 @@
+{
+ "local_script_sha256": "d1364d21ce6afa7124ee4f9c451bac19fee5b25cd6dfbe6dfabff7730bf44c8c",
+ "published_manifest_pins": {
+  "output/binder-log.json": "18471dbd6390f3987695ef53ba1bbbf60faaa3a5a0de1dc85a93f77305a3ad99",
+  "output/run1.log": "bbb938190f5a7c7a56f94dae51e12a160709946f3eddd42078a9cdc428755f78",
+  "scripts/binder_closedform.py": "d1364d21ce6afa7124ee4f9c451bac19fee5b25cd6dfbe6dfabff7730bf44c8c"
+ },
+ "regenerated_binder_log_matches_published": true,
+ "regenerated_binder_log_sha256": "18471dbd6390f3987695ef53ba1bbbf60faaa3a5a0de1dc85a93f77305a3ad99",
+ "reruns": [
+  {
+   "final_line": "BINDERCF_OK checks=884177 failures=0",
+   "rc": 0,
+   "run": 1,
+   "stderr_empty": true,
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stdout_matches_published_run_log": true,
+   "stdout_sha256": "bbb938190f5a7c7a56f94dae51e12a160709946f3eddd42078a9cdc428755f78"
+  },
+  {
+   "final_line": "BINDERCF_OK checks=884177 failures=0",
+   "rc": 0,
+   "run": 2,
+   "stderr_empty": true,
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stdout_matches_published_run_log": true,
+   "stdout_sha256": "bbb938190f5a7c7a56f94dae51e12a160709946f3eddd42078a9cdc428755f78"
+  }
+ ],
+ "script": {
+  "git_blob_sha1": "898ab070f004e34843f81e853425c70ae6e17c0d",
+  "git_blob_sha1_local": "898ab070f004e34843f81e853425c70ae6e17c0d",
+  "local_size_bytes": 30491,
+  "path": "research/experiments/n11-band-binder-closedform-0245z-20261215/scripts/binder_closedform.py",
+  "repo_listing_size_bytes": 30491,
+  "transport": "github_app get_file_contents (resource.text), extracted via saved tool-result JSON + jq -r (jq appends one trailing newline; stripped; byte-exact confirmed by git blob SHA-1)"
+ },
+ "target_item": "K2368",
+ "target_kit": "research/experiments/n11-band-binder-closedform-0245z-20261215/",
+ "verdict": "K2368 kit replicated by third party: byte-exact script (git blob SHA-1 equal), 2 reruns byte-identical to the published run log and regenerated binder-log.json, stderr empty, BINDERCF_OK checks=884177 failures=0 in both runs. No findings."
+}
