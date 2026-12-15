@@ -2942,11 +2942,17 @@
   "n90": {
    "forbidden": 160665,
    "n": 90,
-   "note": "greedy min size 16 gives s(90)<=16 (minimal90.json, verified); no size-15 in 132,266 greedy trials; exhaustion chain running with parasat3 256-bit solver (para90_sound.out)",
+   "note": "k<=3 exhausted-none (sound 128-bit solver); k=4..11 pending; greedy min size 16 gives s(90)<=16 (minimal90.json, verified); no size-15 in 132,266 greedy trials; exhaustion chain running with parasat3 256-bit solver (para90_sound.out)",
    "points": 181,
    "s": null,
    "s_exact": false,
-   "searches": {},
+   "searches": {
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 608520
+    }
+   },
    "witness_t_upper_bound": [
     -86,
     -84,
@@ -2969,11 +2975,17 @@
   "n91": {
    "forbidden": 166095,
    "n": 91,
-   "note": "greedy min size 17 gives s(91)<=17 (minimal91.json, verified); no size-16 in 138,196 greedy trials; exhaustion chain running with parasat3 256-bit solver (para91_sound.out)",
+   "note": "k<=3 exhausted-none (sound 128-bit solver); k=4..11 pending; greedy min size 17 gives s(91)<=17 (minimal91.json, verified); no size-16 in 138,196 greedy trials; exhaustion chain running with parasat3 256-bit solver (para91_sound.out)",
    "points": 183,
    "s": null,
    "s_exact": false,
-   "searches": {},
+   "searches": {
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 628864
+    }
+   },
    "witness_t_upper_bound": [
     -71,
     -70,
@@ -2992,6 +3004,33 @@
     82,
     84,
     86
+   ]
+  },
+  "n92": {
+   "forbidden": 171646,
+   "n": 92,
+   "note": "greedy min size 16 gives s(92)<=16 (minimal92.json, verified); no size-15 in 120,374 greedy trials; exhaustion chain running with parasat3 256-bit solver (para92_sound.out)",
+   "points": 185,
+   "s": null,
+   "s_exact": false,
+   "searches": {},
+   "witness_t_upper_bound": [
+    -81,
+    -73,
+    -55,
+    -49,
+    -29,
+    -26,
+    -10,
+    -4,
+    -3,
+    30,
+    32,
+    41,
+    60,
+    64,
+    71,
+    73
    ]
   }
  }
