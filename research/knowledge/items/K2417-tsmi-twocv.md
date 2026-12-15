@@ -115,7 +115,24 @@ verbatim 再利用し、part T/U の per-pair record から part W
 - 次課題: (a) W4 曲線の fold 安定性——size 5 prefix の
   CV 499,111 の per-fold 分解と、fold 数（5→10）変更
   下での 499,111 / 499,734 / 499,847 の順位保存
-  （census 内で測定可能）。(b) 実 df-pn 探索局面での
+  （census 内で測定可能）。
+  【→ K2418 で決着: size 5 の
+   優位は全 5 fold に分散
+   （per-fold 差 −192/−21/
+   −360/−31/−132）・K=3/5/10
+   で size 5 が OOS 最小かつ
+   all13 を下回るが K=7 では
+   size 9（500,342）が最小で
+   all13（500,437）が size 5
+   （500,481）を上回り逆転—
+   —「13 変種全実装は非最適」
+   は全 K で頑健・最適 size
+   の特定値は分割依存・L2O
+   （train 3 fold）では
+   argmin size が 3〜13 に
+   不安定化（size 5 < all13
+   は 8/10 分割）】
+  (b) 実 df-pn 探索局面での
   5 変種 prefix 表の再フィット（mount 必須・
   K2416(c)/K2413(c)/K2414(c) と統合）。(c) closed 残差
   45,917 の per-pair 試行シミュレーション（K2416(d)
