@@ -147,6 +147,6 @@ K2387 kit の parts A/A5/B/C/D/E を verbatim で再利用し
   (c) NONE 側閉鎖の event 構造（event 1 不可能・87% ≤ 4）を
       使った両側符号分割 sublist walk（ONE 側の符号分割の
       NONE 版・probe 約半減の可能性・閉鎖検査は両側の
-      極値更新時に実行）の設計と測定。
+      極値更新時に実行）の設計と測定。【→ K2389 で決着: blanket置換は否定（SS-NF 2,253,473 vs merged 1,541,607・certified +123.7%が支配的）だがメニュー追加として per-(dm2,bucket) 2,618,054→2,561,658=4.96%（新最良sound構成）・per-pair oracle 2,458,193→2,406,976】
   (d) early-brute per-pair oracle 2,369,779 との残り
       248,275 のギャップ構造（btest 省略可能ペアの特徴）。
