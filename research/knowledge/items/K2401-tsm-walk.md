@@ -168,7 +168,9 @@ part N を追加した。
   (c) TSM を interleave-k walk の fin チェックへ適用
       （k=1 は closed で merged 的・certified/exhausted で
       hybrid 的な単一順序だったが、TSM-HYB が既に両方で
-      上回るため優先度は下がる・census 内で測定可能）。
+      上回るため優先度は下がる・census 内で測定可能）
+      【→ K2403 で決着: TSMI pos/1 917,356 = TSM-HYB 比
+      −15.2% の新最良単一 sound 順序・exhausted ゼロ維持】。
   (d) TSM-HYB の phase-2 も fin を待たない設計の再検討
       （exhausted 228,328/228,247 の残り・phase-2 の
       早期認証は per-side bound の更なる活用余地）。
