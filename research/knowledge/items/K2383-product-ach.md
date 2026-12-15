@@ -10,6 +10,7 @@ relations:
   - {type: verifies, target: K2380, note: "出版census（PYR(1,1,1)⊕Z={2,3,4,5,6,8,10}・hex2×Z={2,3,4,6}）が定理の集合算術予測と厳密一致（過不足なし）・逆にcensus+定理からach(PYR(1,1,1))={2,3,4,5}を再確認"}
   - {type: depends_on, target: K2379, note: "A2類（非矩形rank-2）ach={2,3}・矩形ach={2,4}の既知値を因子入力として使用"}
   - {type: depends_on, target: K2377, note: "Z^nのach={2^j}（RECT-POWERS素のZ^n版）を因子入力として使用"}
+  - {type: related, target: K2391, note: "ASCENT (r→r+1) はPRODUCT (r→r1·r2)・MONOTONEと独立の成長機構: 9=3·3（積）と9=8+1（ascent）の二重導出が一致・rank-4 open {11,13,14,15}は積/ascent/monotoneいずれでも到達不能（11,13は非分解・14=2·7は7∉ach(3)・15=3·5はrank 5必須）でrank-4直接胞構成のみが残る"}
 artifacts:
   - {path: research/experiments/product-ach-0455z-20261215/scripts/product_ach.py, role: verifier, note: "認証済み係数箱による完全空性+on集合検証・27 witness・6直和対×129〜136中心の積分解検証・census整合assert・stdlibのみ・float不使用・決定論的"}
   - {path: research/experiments/product-ach-0455z-20261215/output/product-ach-log.json, role: data, note: "PRODUCTACH_OK checks=334081 failures=0・3回byte-identical・stderr空"}

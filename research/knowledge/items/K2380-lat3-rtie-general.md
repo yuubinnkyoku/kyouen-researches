@@ -12,6 +12,7 @@ relations:
   - {type: generalizes, target: K2377, note: "RECT-POWERS: R-TIE-ZN-ALLNの{2^k}分類がZ^nでなく直交基底格子全般で成立（Voronoi箱面のon集合=部分箱頂点）"}
   - {type: verifies, target: K2379, note: "RANK2-DICHOTOMYの値を独立実装（Voronoi面完全列挙ルート vs 丸め積・円辞書ルート）で再現: 矩形{2,4}・非矩形{2,3}・4-tie矩形構造・3-tie非鈍角構造"}
   - {type: verifies, target: K2377, note: "Z^nの値を独立実装で再現: Z²{2,4}・Z³{2,4,8}・Z⁴{2,4,8,16}（Voronoi面ルート・別実装）"}
+  - {type: related, target: K2391, note: "ASCENT (SHIFT-APEX): MONOTONE・PRODUCTと独立の第3の成長機構 r∈ach(n−1)⟹r+1∈ach(n) が発見され、7∈ach(4)（rank-4 open {7,11,13,14,15}の初決着）・11,13,17∈ach(5)・14,19,21,33∈ach(6) が新規決着・rank-4 openは{11,13,14,15}へ"}
 artifacts:
   - {path: research/experiments/lat3-rtie-general-0412z-20261215/scripts/lat3_rtie.py, role: verifier, note: "認証済み候補箱+Voronoi胞反復成長+面完全列挙のcensus検証器・stdlibのみ・float不使用・決定論的"}
   - {path: research/experiments/lat3-rtie-general-0412z-20261215/output/lat3-rtie-log.json, role: data, note: "LAT3RTIE_OK checks=16241 failures=0・21格子のach・codim別r・3回byte-identical"}
