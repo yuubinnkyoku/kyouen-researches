@@ -1,4 +1,4 @@
-# 2026-12-15 long-lane: TSMI-MENU + TSMI-CV + TSMI-XCERT + TSMI-XMENU (1700z)
+# 2026-12-15 long-lane: TSMI-MENU + TSMI-CV + TSMI-XCERT + TSMI-XMENU + TSMI-XRES (1700z)
 
 ## 経緯
 
@@ -29,6 +29,13 @@ floor/CV 組み込み」を決着した（K2410・xc_menu.py）。
 出版 K2409 kit（tsmixc.py・sha256 c96fc533…）を verbatim
 再利用し、新規 part R（47 ベクトル・5 family × 5 キー
 の menu/floor/argmin/CV）のみを追加。
+
+続けて同セッションで K2410 次課題(b) 前半「xcert メ
+ニューと xc13 floor の間の per-pair 残差の解剖」を決着
+した（K2411・xc_res.py）。出版 K2410 kit（xc_menu.py・
+sha256 d6a3257a…）を verbatim 再利用し、新規 part S
+（att13 ヒストグラム・tt 別 floor・per-group 残差表）
+のみを追加。
 
 ## 本回の成果（K2404）
 
@@ -187,6 +194,43 @@ floor/CV 組み込み」を決着した（K2410・xc_menu.py）。
    tsmixc_neg_1 7,006・tsmixc_pos_1 2,300・exhausted
    739 では tsmxm 152・neg_1 556・pos_1 23。
 
+## 本回の成果（K2411・同セッション追加分）
+
+1. **headroom 83,228 の merged tt 別分解**: closed
+   48,178（57.9%）・certified 18,365（22.1%）・
+   exhausted 16,685（20.1%）。per-pair 選択の過半の価値
+   は closed ペア（閉鎖までの最安 walk の選択）にあ
+   り、xcert が削減した certified/exhausted には 22%/
+   20% が残る。tt 別 floor: closed 358,077・certified
+   53,578・exhausted 28,579。
+2. **勝者曖昧性 att13**: per-pair 最小値を 1 変種のみ
+   が達成するペアは 15,798（55.0%）・複数変種同点は
+   12,884（44.9%）・うち 12 変種同点 3,088・13 変種
+   同点 312。tt 別同点: closed 7,790・certified
+   4,515・exhausted 579。同点ペアはどの変種を選んで
+   も floor に到達するため、**メニューの残差は非同点
+   ペアの選択失敗に由来する**。
+3. **残差のグループ集中**: dm2_bucket（76 グループ）
+   総残差 63,265 のうち top5 で 25,969（41.0%）・top
+   は (46,5) の 7,107（1,441 ペア・pick tsmxm_merged）。
+   粗キーでは増幅: dm2 top5 が 83.6%（dm2=46 単独
+   16,583）・g は g=1 単独で 57,821/75,708（76.4%）・
+   wk は wk=2 が 26,379/71,186・g_wk は (1,2) が
+   20,789/67,826。細分化の価値はグループサイズに比例。
+4. **残差の正体**: top 残差グループの pick は全て
+   tsmxm_merged で、残差は「グループでは tsmxm_merged
+   が最安だがペア単位では interleave-xcert（k=1 主）
+   がより安い」サブ構造に集中。dm2=46/71/34 と g=1
+   （22,396 ペア）が主戦場で、EXC-RULE xcert 版の直接
+   の標的。
+5. **検証**: K2410 kit 全 pin 同 run 再現 + part S 固有
+   検証（per-group floor 総和 == xc13 floor（5 キー）・
+   none 総和 == 28,682・att13 総和 == 28,682・残差総和
+   == menu − floor（5 キー））。XCRES_OK
+   checks=5,273,672 failures=0・3 回 byte-identical
+   （run log sha256 422b9c4e…・JSON sha256 6c6de01f…・
+   stderr 空・~27.5s/run）。
+
 ## 検証
 
 - kit: TSMIMENU_OK checks=3,385,780・failures=0・4 回
@@ -215,30 +259,37 @@ floor/CV 組み込み」を決着した（K2410・xc_menu.py）。
   固有検証（47 group sum・fold sum・argmin 総和・
   menu<=単一・menu/floor の family 単調性・CV oracle
   不等式 25 設定）。
+- K2411 kit: XCRES_OK checks=5,273,672・failures=0・
+  3 回 byte-identical（run log sha256 422b9c4e…・JSON
+  sha256 6c6de01f…・stderr 空・~27.5s/run）。K2410 全 pin
+  を同 run で再現 + part S 固有検証（per-group floor/none
+  総和・att13 総和・残差総和 == menu − floor）。
 - 11×11 空盤は UNKNOWN 維持・verdicts 不消費・check.py/
   build.py は repo checkout なし（慣例開示）・mount 不可。
 
 ## 引き継ぎ
 
-- 次課題は K2410 item 参照: (a) xci12 選択楽観の機構
-  解剖（tsmxm が安定化する理由の定性——グループ別
-  pick の fold 間揺れの測定・census 内で測定可能）
-  (b) xc13 floor 440,234 とメニューの間の per-pair 残差
-  63,261〜75,708 の特徴ベース選択（K2396 EXC-RULE 機構
-  の xcert 版・census 内で測定可能）(c) 実 df-pn 探索
-  局面での xcore3 表再フィット（mount 必須・
-  K2401(a)/K2403(a)/K2404(c)/K2408(b)/K2409(c) と統合）
-  (d) 非発火ペア解剖（K2409(b) 継承・census 内で測定
+- 次課題は K2411 item 参照: (a) EXC-RULE xcert 版の実装
+  と測定（d2 exact・cnt・wk・bk 特徴で per-pair 選択規則
+  を構成し、残差 63,265〜75,708 のうち a-priori 特徴で
+  回収できる分の定量・census 内で測定可能）(b) closed
+  ペアの headroom 48,178 の構造（閉鎖までの walk 順序が
+  per-pair で最適化できる条件・census 内で測定可能）
+  (c) 実 df-pn 探索局面での xcore3 表 + 残差規則の再
+  フィット（mount 必須・K2401(a)/K2403(a)/K2404(c)/
+  K2408(b)/K2409(c)/K2410(c) と統合）(d) att13 同点
+  3,088 ペア（12 変種同点）の構造解剖（census 内で測定
   可能）。
 - 並走が活発（本日別レーンが K2400/K2405/K2406/K2407
   LAT4 系・K2401 INVARIANT・K2402/K2403 LOCALISATION を
-  出版・16:46Z に K2420/K2421 再採番）。push 前の最新 main
-  再取得と K 番号スキャンは必須——本回も push 直前の
-  スキャンで K2407 が DIAG-VERTEX-PRODUCT（17:21Z）に
-  取られたのを検出し K2408 へ再採番した（kit docstring
-  の「K2407 kit (provisional number)」は暫定番号のまま
-  出版・3 回 byte-identical 検証チェーン保持のため本文
-  は不変・sha256 5fcc589f…）。K2404・K2408・K2409・K2410
-  は本セッションで使用済み・次は K2411 以降（K2405 は
+  出版・16:46Z に K2420/K2421 再採番・17:4xZ に K2460
+  撤回 + K2461 修正を確認）。push 前の最新 main 再取得と
+  K 番号スキャンは必須——本回も push 直前のスキャンで
+  K2407 が DIAG-VERTEX-PRODUCT（17:21Z）に取られたのを
+  検出し K2408 へ再採番した（kit docstring の「K2407
+  kit (provisional number)」は暫定番号のまま出版・3 回
+  byte-identical 検証チェーン保持のため本文は不変・
+  sha256 5fcc589f…）。K2404・K2408・K2409・K2410・K2411
+  は本セッションで使用済み・次は K2412 以降（K2405 は
   LAT4-DIAG-ALLM・K2406 は DIAG-ACH-PARITY・K2407 は
   DIAG-VERTEX-PRODUCT が使用）。
