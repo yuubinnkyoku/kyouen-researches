@@ -10,6 +10,7 @@ relations:
   - {type: extends, target: K2386, note: "次課題(a) rank-4正方向テストの第一歩: 6+1 ascentで7∈ach(4)が決着・rank-4 openは{11,13,14,15}へ・残り4値は積/ascent/monotone不可でrank-4直接構成が必要"}
   - {type: related, target: K2383, note: "PRODUCT (r→r1·r2) とASCENT (r→r+1) は独立の成長機構: 9=3·3（積）と9=8+1（ascent）の二重導出が一致・PRODUCT-ACHのrank-4 open {7,11,13,14,15}のうち7を閉じた"}
   - {type: related, target: K2385, note: "7∉ach(3)（K2386条件付き）のためrank-4の14=2·7は積経由もascent経由（13+1は13∉ach(4)）も閉鎖で直接胞のみopen・K2385の28型はrank-3では不実現だがrank-4の7頂点胞はascが実現（八面体錐）"}
+  - {type: related, target: K2393, note: "次課題(a)(b)を実施: 高次元整数座標（Gram実装）でA4/A4*を含む12格子のach(L)を完全決定・{11,13,14,15}のうち11,14,15を新格子D4G=D4+Z(¼⁴)のDelaunay胞で決着しrank-4 openは{13}のみ・7∈ach(4)はD4G edge on-set・RND2の7頂点胞で独立に再確認（計3ルート）"}
 artifacts:
   - {path: research/experiments/ach-ascent-0755z-20261215/scripts/ascent_ach.py, role: verifier, note: "ASCENT定理の29 witness（rank-3基底6・rank-4 ascent 6・rank-4直接5・rank-5 ascent 5・rank-5積基底3・rank-6 ascent 4）の完全検証: membership・equidistance・認証済み箱sweep（空性+完全性）・PARITY mod 2L・NONNEG-PAIRS・affdim・ascent構造検査・パラメータ恒等式・h∉L0・stdlibのみ・float不使用・Fraction厳密・決定論的"}
   - {path: research/experiments/ach-ascent-0755z-20261215/output/ascent-log.json, role: data, note: "ASCENTACH_OK checks=109070 failures=0・全witnessの格子・中心・R²・on-set・box・affdim・新規値フラグ・3回byte-identical・stderr空・~2秒/run"}
@@ -134,12 +135,16 @@ PYR4族・Z⁴は有理座標のまま）。
       （h∈{1,3/2,2}・立方錐9の直接 witnessは本itemで確定済み）
       は有理座標、A4・A4*はGram行列ベースでcensus。
       ach(A4)（超単体胞Δ(2,5)の10点=10の直接非積ルートになる
-      可能性）・ach(A4*)の決定が最初の目標。
+      可能性）・ach(A4*)の決定が最初の目標。【→ K2393: 実施済み・
+      ach(A4)={2,3,4,5,6,10}（Δ(2,5)×20+単体×10で10の直接非積
+      witness確定）・ach(A4*)={2,3,4,5}】
   (b) **{11,13,14,15}のrank-4直接構成 or 不可能性**: 3機構で
       到達不能なことが確定したので、直接胞構成の探索
       （K2385型の組合せ論＋FACE-REDUCTIONのrank-4版制約:
       胞の2面は三角形/矩形・胞のfacetはrank-3 Delaunay胞型
       {四面体,四角錐,八面体,立方体,三角柱,不等四面体}のみ）。
+      【→ K2393: 11,14,15は新格子D4G=D4+Z(¼⁴)のDelaunay胞で
+      決着・残るは13のみ】
   (c) **3機構の閉包の構造**: {2}からMONOTONE・PRODUCT・ASCENTで
       生成される集合族のrank別の記述（semiring的閉包・
       生成されない最小の値の特定）。

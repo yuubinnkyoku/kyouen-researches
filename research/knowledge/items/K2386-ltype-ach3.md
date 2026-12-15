@@ -12,6 +12,7 @@ relations:
   - {type: verifies, target: K2380, note: "5代表（Z³・HEXR・FCC・PYR・BCC）のachを独立実装で再現: {2,4,8}/{2,3,4,6}/{2,3,4,6}/{2,3,4,5}/{2,3,4}・PYRAMID-5のr=5 witnessも独立再現"}
   - {type: related, target: K2382, note: "EULER-CASES-7Vの枠組み（7頂点胞→(F3,F4)場合分け）と整合: rank-3で実現する胞はそもそも7頂点を持たない"}
   - {type: related, target: K2391, note: "次課題(a) rank-4正方向テストの第一歩: ASCENT 6+1（FCC八面体基底）で7∈ach(4)が決着しrank-4 openは{11,13,14,15}へ縮小・残り4値は積/ascent/monotone不可でrank-4直接構成が必要・A4/A4*代表censusはGram行列実装が必要（det class 5が平方でないため有理座標実現不可能・K2391観察）"}
+  - {type: related, target: K2393, note: "次課題(a) rank-4代表censusを実施: 12格子でach(L)を完全決定（A4={2,3,4,5,6,10}・A4*={2,3,4,5}・D4*=D4={2,3,4,8}・新格子D4G={2,3,4,7,8,11,14,15,16}）・rank-4 openは{13}のみに縮小・C*=relevant全12格子一致"}
 artifacts:
   - {path: research/experiments/lat3-ltype-ach3-0644z-20261215/scripts/lat3_ltype_ach.py, role: verifier, note: "5代表+追加3+ランダム8=16格子のVoronoiセル完全成長・面完全列挙・on-set census・証明書類検証（Euler・中心対称・relint不変性・PARITY・NONNEG・mod 2L・7頂点胞なし・双対性）・stdlibのみ・float不使用・Fraction厳密・決定論的LCG"}
   - {path: research/experiments/lat3-ltype-ach3-0644z-20261215/output/ltype-ach3-log.json, role: data, note: "LATTYPEACH_OK checks=18695 failures=0・16格子のach・f-vector・facet sizes・cell types (F3,F4,F5)と胞数・face毎on-set・witness r∈{2,3,4,5,6,8}・3回byte-identical・stderr空"}
@@ -152,7 +153,9 @@ K2385のopen 21型への組合せ的フィルタ（(a)(b)(c)(e)）は、
       ach(4)の{7,9,11,13,14,15}の正方向テスト（K2380次課題(c)の
       続き・14は本決着でPRODUCT経由が閉じたので直接胞のみ）。
       rank-4のL-type分類（2226型・arXiv:1507.00238）は重いので
-      代表censusから。
+      代表censusから。【→ K2393: 実施済み（12格子・A4/A4*の
+      高次元整数座標実装込み）・11,14,15∈ach(4)が決着し
+      rank-4 openは{13}のみ】
   (b) **(P1)の軽い独立検証**: 5型の代表間の遷移（二次形式の
       還元論法）をrank-3パラメータ空間の分解として再実装する
       長期レーン候補。K2385 open 21型の組合せ的排除（自己完結
