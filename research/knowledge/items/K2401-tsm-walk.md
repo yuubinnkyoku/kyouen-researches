@@ -45,7 +45,10 @@ part N を追加した。
    improving-at-skip 0・improving-final 0**。occupied
    probe のスキップは日常的に起きているが、この census
    では一度も極値を変えない。その構造的理由（幾何 bound
-   とクラス境界の暗黙の相互作用の可能性）は open question。
+   とクラス境界の暗黙の相互作用の可能性）は open question
+   【→ K2402 で決着: CHAIN/THALES-SKIP/UNREACHABLE の
+   3 場合で全 skip-capable 境界を被覆、occupied skip
+   23,929 は全て構造的に dominated で D 非依存に sound】。
 2. **HYB-S（computed・sound 修正の単離）**: 同じ geometric
    bound を fetched probe の index で評価すると、スキップ
    された probe は bound 内に入る（sound）。blanket
@@ -160,7 +163,8 @@ part N を追加した。
       容易な構造改善。
   (b) occupied skip 23,929 件が一度も improving にならない
       構造的理由の解明（幾何 bound と r4 クラス境界の関係・
-      定理なら出版 SS/HYB の証明ギャップは閉じる）。
+      定理なら出版 SS/HYB の証明ギャップは閉じる）
+      【→ K2402 で決着】。
   (c) TSM を interleave-k walk の fin チェックへ適用
       （k=1 は closed で merged 的・certified/exhausted で
       hybrid 的な単一順序だったが、TSM-HYB が既に両方で

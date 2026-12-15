@@ -1,0 +1,24 @@
+O0 boundary-chain census start
+O0 done: {"bdom_fail": 3248, "bdom_fail_reachable": 0, "boundaries": 87712, "chain_ok": 73880, "displacements": 440, "fire_capable": 77496, "last_entry": 848, "last_entry_reachable": 0, "nofire": 9368, "thales_a4j_neg": 0, "thales_a4j_neg_examples": [], "thales_a4j_neg_reachable": 0, "thales_a4j_zero": 368, "thales_enter": 368, "thales_sites": 0}
+O1 census audit start
+O1 fill 6 done
+O1 fill 12 done
+O1 fill 24 done
+O1 fill 36 done
+O1 fill 48 done
+O1 fill 61 done
+O1 fill 73 done
+O1 fill 85 done
+O1 fill 97 done
+O1 fill 109 done
+O1 fill 115 done
+O1 family cluster done
+O1 family rows done
+O1 family checker done
+O0 displacements 440 boundaries 87712 fire_capable 77496 chain_ok 73880 thales_enter 368 bdom_fail 3248 last_entry 848 nofire 9368
+O1 walks 57364 skips 65230 onboard 50739 occupied 23929 improving_at_skip 0 improving_final 0 (pairs with skips 55224)
+O1 decomposition (all/onb/occ/imp): {"bdom_fail": {"all": 24, "imp": 0, "impfinal": 0, "occ": 0, "onb": 0}, "chain_ok": {"all": 42445, "imp": 0, "impfinal": 0, "occ": 13435, "onb": 29711}, "last_entry": {"all": 1692, "imp": 0, "impfinal": 0, "occ": 0, "onb": 0}, "nofire": {"all": 0, "imp": 0, "impfinal": 0, "occ": 0, "onb": 0}, "thales_enter": {"all": 21069, "imp": 0, "impfinal": 0, "occ": 10494, "onb": 21028}}
+O1 by_phase {"1": 53927, "2": 11303, "3": 0} by_reason {"cert": 11303, "fin": 53927}
+O1 thales structure: {"all": 21069, "ext_none": 0, "ext_nonpos": 21069, "occ": 10494, "x_pos": {"all": 0, "at_risk": 0, "bext_gt_bj": 0, "bext_le_bj": 0, "cross4_max": null, "occ": 0}, "x_zero": {"all": 21069, "occ": 10494}}
+O1 occupied margins (imp_cross, >0 = improving): chain_ok {"count": 13435, "cross_max": -2, "cross_min": -3320, "cross_zero": 0} | thales x_pos cross4_max None | residual {"bdom_fail": {"occ": 0, "onb": 0}, "last_entry": {"occ": 0, "onb": 0}}
+SKIPWHY_OK checks=184285 failures=0
