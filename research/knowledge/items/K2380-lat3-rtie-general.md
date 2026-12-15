@@ -12,6 +12,8 @@ relations:
   - {type: generalizes, target: K2377, note: "RECT-POWERS: R-TIE-ZN-ALLNの{2^k}分類がZ^nでなく直交基底格子全般で成立（Voronoi箱面のon集合=部分箱頂点）"}
   - {type: verifies, target: K2379, note: "RANK2-DICHOTOMYの値を独立実装（Voronoi面完全列挙ルート vs 丸め積・円辞書ルート）で再現: 矩形{2,4}・非矩形{2,3}・4-tie矩形構造・3-tie非鈍角構造"}
   - {type: verifies, target: K2377, note: "Z^nの値を独立実装で再現: Z²{2,4}・Z³{2,4,8}・Z⁴{2,4,8,16}（Voronoi面ルート・別実装）"}
+  - {type: related, target: K2391, note: "ASCENT (SHIFT-APEX): MONOTONE・PRODUCTと独立の第3の成長機構 r∈ach(n−1)⟹r+1∈ach(n) が発見され、7∈ach(4)（rank-4 open {7,11,13,14,15}の初決着）・11,13,17∈ach(5)・14,19,21,33∈ach(6) が新規決着・rank-4 openは{11,13,14,15}へ"}
+  - {type: related, target: K2393, note: "rank-4代表12格子census LAT4-ACH-CENSUS: D4={2,3,4,8}を再現しD4*も同値（Voronoi 24-cell）・新格子D4G=D4+Z(¼⁴)で11,14,15∈ach(4)が決着しrank-4 openは{13}のみ・ach(4)⊇{2,…,12,14,15,16}【K2395訂正: D4Gのachとwitness 3,7,11,14,15はon-set窓バグのtruncation artifactで撤回・真のach(D4G)={2,4,8,16}・rank-4 openは{11,13,14,15}に戻る】"}
 artifacts:
   - {path: research/experiments/lat3-rtie-general-0412z-20261215/scripts/lat3_rtie.py, role: verifier, note: "認証済み候補箱+Voronoi胞反復成長+面完全列挙のcensus検証器・stdlibのみ・float不使用・決定論的"}
   - {path: research/experiments/lat3-rtie-general-0412z-20261215/output/lat3-rtie-log.json, role: data, note: "LAT3RTIE_OK checks=16241 failures=0・21格子のach・codim別r・3回byte-identical"}
@@ -70,6 +72,9 @@ K2376/K2377/K2379と同じ: exact r-tie = 境界にちょうどr個の格子点�
    **censusによる完全一致**: PYR(1,1,1)⊕Zで
    ach = {2,3,4,5}∪{4,6,8,10} = {2,3,4,5,6,8,10}が予測通り厳密に
    再現（MONOTONE+PRODUCT-DOUBLINGで過不足なし）。
+   【→ K2383: 任意因子の直和で等号が成立（PRODUCT-ACH
+   ach(L1⊕L2)={r1·r2}完全決定）・MONOTONE(r·1)と
+   PRODUCT-DOUBLING(r·2^m)はその特殊例】
 6. **RECT-POWERS（手証明）**: 直交基底のrank-n格子（矩形格子）の
    ach = **{2^j: 1 ≤ j ≤ n}**。証明: Voronoi胞は箱で、codim-j面の
    on集合=対応するj次元箱の頂点（2^j個）。K2377のDECOMPと同論法。
@@ -112,7 +117,9 @@ K2376/K2377/K2379と同じ: exact r-tie = 境界にちょうどr個の格子点�
    D4のcodim-2面は3-tieのみ（24-cellの2面が三角形）・codim-3面は4・
    頂点（Delaunay胞）は両ホール型とも16-cell（8点）。
    rank-4のopen値: 7,9,12,14,15（12=6·2はFCC⊕Z系censusで判定可・
-   14=7·2はr=7依存）。
+   14=7·2はr=7依存）。【→ K2383: 9=3·3・12=6·2で決着】【→ K2391:
+   7決着（ascent）】【→ K2393: 11,14,15決着（D4G）→rank-4 openは
+   {13}のみ【K2395訂正: 撤回・rank-4 openは{11,13,14,15}に戻る】】
 10. **PYR-OFFCENTER（census観察）**: generic有理格子
     L = Z(1,0,0)+Z(0,1,0)+Z(1/3,1/5,1)（apexが単位正方形の中心から
     外れている）でもach ∋ 5（on集合: 底面単位正方形4点+apex
@@ -181,6 +188,12 @@ census結果（ach・全て完全決定）:
       Delaunay胞頂点数は古典的に既知）×CODIM2-CLASSIFY制約
       （Delaunay胞の面は三角形/矩形のみ）で7頂点胞を各typeで
       厳密に排除または発見。7点が実在すればach(4) ∋ 14も開く。
+      【→ K2382: Euler場合分け(F3,F4)∈{(10,0),(8,1),(6,2),(4,3),
+      (2,4)}に整理し、(2,4)縮退立方体型と(4,3)box-minus-corner型を
+      厳密排除（残り型はopen・予想は不変）】
+      【→ K2386: 条件付き決着。Voronoi第二分類（5 L-type）の外部前提で
+      5代表censusによりach(3)={2,3,4,5,6,8}が完全決定（r=7∉ach(3)・
+      文献依存・kit lat3-ltype-ach3-0644z）】
   (b) **PYR-OFFCENTERの一般条件**: apexが底面矩形の中心から
       外れていてもr=5が達成される一般十分条件（censusのgen1例の
       特徴付け。底面格子・apex高さ・水平オフセットの不等式系）。
@@ -188,6 +201,10 @@ census結果（ach・全て完全決定）:
   (c) **rank-4の残り値**: 12=6·2（FCC⊕Z等のcensus）・9,15の
       可能性。ach(4)の完全決定にはD4・A4・A4*等の代表格子censusを
       L-type理論で束ねる必要がある。
+      【→ K2383: PRODUCT-ACHで9=3·3（A2⊕A2）・12=6·2（FCC⊕Z）=
+      3·4（A2⊕L_e）を決着。15=3·5は因子rank和2+3=5でrank-4では
+      分解経由不達成（rank-5で達成）。rank-4残りopenは
+      {7,11,13,14,15}で全て非分解経由】
   (d) r人対戦側（K2376(c)/K2377(c)/K2379(c)）: witness構造が
       「矩形/非鈍角三角形（codim-2）・四面体/ピラミッド/八面体/
       立方体（rank-3）」に確定したので、r人同着witnessの十分条件を
