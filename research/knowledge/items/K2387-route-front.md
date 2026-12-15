@@ -121,9 +121,9 @@ K2384 次課題 (b)(c) の決着と、K2384 が「新最良測定構成」とし
   (b) (G, B) を位置ごと（dm2分布事前計算）に適応させる
       構成の実装と会計: per-position (G, B) は本censusでも
       per-pair oracle（2,458,193）とのギャップ
-      （2,851,166−2,458,193=392,973）の一部を回収できるか。
+      （2,851,166−2,458,193=392,973）の一部を回収できるか。【→ K2388 で決着: per-dm2 2,761,819・per-(dm2,d²bucket) 2,618,054 で 230,699 を回収・残り 159,861 は per-pair oracle まで】
   (c) ONE 側 sublist walk の予算Bの内部構造: シェル0閉鎖
       93.6%を利用した「1本目の未知側D点まで走査して閉鎖
-      しなければ即brute」という段階的予算の測定。
+      しなければ即brute」という段階的予算の測定。【→ K2388 で決着: 否定結果（ONE staged-k は単調減少で full walk に届かず・NONE staged-4 も単位予算 (G=24,B=24) に敗れる）・閉鎖 event census（ONE 閉鎖の 99.6% が event 1・平均 5.02 単位）を確定】
   (d) early-brute G0 と s5 verdict cache の相互作用
       （mount 必須）: 小dm2ペアのbrute結果のcache共有。
