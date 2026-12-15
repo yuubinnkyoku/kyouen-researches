@@ -111,7 +111,14 @@ xcert 族の per-pair 選択 headroom 83,228（tsmxm_merged
 - 次課題: (a) EXC-RULE xcert 版の実装と測定（d2
   exact・cnt・wk・bk 特徴で per-pair 選択規則を構成
   し、残差 63,265〜75,708 のうち a-priori 特徴で回収
-  できる分の定量・census 内で測定可能）。(b) closed
+  できる分の定量・census 内で測定可能）。【→ K2413
+  で決着: k=1 条件付き切替は 4,204（残差の 6.6%）で
+  hindsight restricted frontier にちょうど飽和・
+  (dm2,d2) キーは 12,167（19.2%）を回収し CV 下でも
+  新最良 OOS 表 501,304・残差は単一 a-priori 特徴では
+  5.1% しか説明せず（d2 SS 比 0.0508）・77.4% は
+  closed ペアで特徴構造化が最弱（(b) 前半も測定）】。
+  (b) closed
   ペアの headroom 48,178 の構造（閉鎖までの walk 順序
   が per-pair で最適化できる条件・census 内で測定
   可能）。(c) 実 df-pn 探索局面での xcore3 表 + 残差
