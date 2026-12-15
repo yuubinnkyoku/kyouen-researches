@@ -1,0 +1,129 @@
+PASS listing b16 files=79
+PASS listing z1530 files=42
+PASS exists b16/r19133.done
+PASS listed b16/r19133.done
+PASS blobsha b16/r19133.done 5f1f63fb205f
+PASS nonempty b16/r19133.done
+PASS exists b16/r19133.gate.fields4-8
+PASS listed b16/r19133.gate.fields4-8
+PASS blobsha b16/r19133.gate.fields4-8 2cefcc0e7f82
+PASS nonempty b16/r19133.gate.fields4-8
+PASS exists b16/r19133.third.A.15000000
+PASS listed b16/r19133.third.A.15000000
+PASS blobsha b16/r19133.third.A.15000000 e57570a45b24
+PASS nonempty b16/r19133.third.A.15000000
+PASS exists b16/r19133.third.B.15000000
+PASS listed b16/r19133.third.B.15000000
+PASS blobsha b16/r19133.third.B.15000000 05d722c1e506
+PASS nonempty b16/r19133.third.B.15000000
+PASS exists b16/r19133.third.done
+PASS listed b16/r19133.third.done
+PASS blobsha b16/r19133.third.done a8cbb8ab81a3
+PASS nonempty b16/r19133.third.done
+PASS exists b16/r52025.done
+PASS listed b16/r52025.done
+PASS blobsha b16/r52025.done d0678bda540b
+PASS nonempty b16/r52025.done
+PASS exists b16/r52025.gate.fields4-8
+PASS listed b16/r52025.gate.fields4-8
+PASS blobsha b16/r52025.gate.fields4-8 7817aaaa7b85
+PASS nonempty b16/r52025.gate.fields4-8
+PASS exists b16/r52025.third.A.15000000
+PASS listed b16/r52025.third.A.15000000
+PASS blobsha b16/r52025.third.A.15000000 63f0285ee254
+PASS nonempty b16/r52025.third.A.15000000
+PASS exists b16/r52025.third.B.15000000
+PASS listed b16/r52025.third.B.15000000
+PASS blobsha b16/r52025.third.B.15000000 63f0285ee254
+PASS nonempty b16/r52025.third.B.15000000
+PASS exists b16/r52025.third.done
+PASS listed b16/r52025.third.done
+PASS blobsha b16/r52025.third.done 8f402bdc6bd5
+PASS nonempty b16/r52025.third.done
+PASS exists z1530/r19133.done
+PASS listed z1530/r19133.done
+PASS blobsha z1530/r19133.done 5f1f63fb205f
+PASS nonempty z1530/r19133.done
+PASS exists z1530/r19133.gate.fields4-8
+PASS listed z1530/r19133.gate.fields4-8
+PASS blobsha z1530/r19133.gate.fields4-8 2cefcc0e7f82
+PASS nonempty z1530/r19133.gate.fields4-8
+PASS exists z1530/r19133.third.A.15000000
+PASS listed z1530/r19133.third.A.15000000
+PASS blobsha z1530/r19133.third.A.15000000 1c19cb51be90
+PASS nonempty z1530/r19133.third.A.15000000
+PASS exists z1530/r19133.third.B.15000000
+PASS listed z1530/r19133.third.B.15000000
+PASS blobsha z1530/r19133.third.B.15000000 62fa50d77710
+PASS nonempty z1530/r19133.third.B.15000000
+PASS exists z1530/r19133.third.done
+PASS listed z1530/r19133.third.done
+PASS blobsha z1530/r19133.third.done a8cbb8ab81a3
+PASS nonempty z1530/r19133.third.done
+PASS exists z1530/r52025.done
+PASS listed z1530/r52025.done
+PASS blobsha z1530/r52025.done d0678bda540b
+PASS nonempty z1530/r52025.done
+PASS exists z1530/r52025.gate.fields4-8
+PASS listed z1530/r52025.gate.fields4-8
+PASS blobsha z1530/r52025.gate.fields4-8 7817aaaa7b85
+PASS nonempty z1530/r52025.gate.fields4-8
+PASS exists z1530/r52025.third.A.15000000
+PASS listed z1530/r52025.third.A.15000000
+PASS blobsha z1530/r52025.third.A.15000000 1f33cf246543
+PASS nonempty z1530/r52025.third.A.15000000
+PASS exists z1530/r52025.third.B.15000000
+PASS listed z1530/r52025.third.B.15000000
+PASS blobsha z1530/r52025.third.B.15000000 acdc839b9970
+PASS nonempty z1530/r52025.third.B.15000000
+PASS exists z1530/r52025.third.done
+PASS listed z1530/r52025.third.done
+PASS blobsha z1530/r52025.third.done 8f402bdc6bd5
+PASS nonempty z1530/r52025.third.done
+PASS crosskit byte-identical r19133.done
+PASS crosskit byte-identical r19133.gate.fields4-8
+PASS crosskit byte-identical r19133.third.done
+PASS pin r19133.done == 2 546705 15000000
+PASS pin r19133.gate.fields4-8 == 82,0,15000000,2,546705
+PASS pin r19133.third.done == 2 630003 15000000 pair-identical
+PASS crosskit node-exact third.A r19133 (wallS excl)
+PASS wallS differs r19133 third.A (independent runs)
+PASS claimpin third.A r19133 b16 raw == claim pin
+PASS claimpin third.A r19133 z1530 raw == claim pin
+PASS crosskit node-exact third.B r19133 (wallS excl)
+PASS wallS differs r19133 third.B (independent runs)
+PASS claimpin third.B r19133 b16 raw == claim pin
+PASS claimpin third.B r19133 z1530 raw == claim pin
+PASS pair-identical r19133
+PASS crosskit byte-identical r52025.done
+PASS crosskit byte-identical r52025.gate.fields4-8
+PASS crosskit byte-identical r52025.third.done
+PASS pin r52025.done == 2 791879 15000000
+PASS pin r52025.gate.fields4-8 == 81,0,15000000,2,791879
+PASS pin r52025.third.done == 2 915860 15000000 pair-identical
+PASS crosskit node-exact third.A r52025 (wallS excl)
+PASS wallS differs r52025 third.A (independent runs)
+PASS claimpin third.A r52025 b16 raw == claim pin
+PASS claimpin third.A r52025 z1530 raw == claim pin
+PASS crosskit node-exact third.B r52025 (wallS excl)
+PASS wallS differs r52025 third.B (independent runs)
+PASS claimpin third.B r52025 b16 raw == claim pin
+PASS claimpin third.B r52025 z1530 raw == claim pin
+PASS pair-identical r52025
+PASS claim b16 contains 'r19133==r1029'
+PASS claim b16 contains 'r52025==r1065'
+PASS claim b16 contains '82,0,15000000,2,546705'
+PASS claim b16 contains '81,0,15000000,2,791879'
+PASS claim b16 pins third ledger r19133
+PASS claim b16 pins third ledger r52025
+PASS claim b16 states claim-before-measure
+PASS claim z1530 contains 'r19133 == r1029'
+PASS claim z1530 contains 'r52025 == r1065'
+PASS claim z1530 contains '82,0,15000000,2,546705'
+PASS claim z1530 contains '81,0,15000000,2,791879'
+PASS claim z1530 contains 'nodes=630003 secondary=342125'
+PASS claim z1530 contains 'nodes=915860 secondary=486031'
+PASS claim z1530 states claim-before-measure
+
+F1REP_OK checks=126 BAD=0
+F1 REPLICATED: r19133 and r52025 were measured twice (1530z batch and b16 batch), node-exact agreement, no verdict conflict: double-measurement accounting miss confirmed from repo data.
