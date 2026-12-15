@@ -1,0 +1,2241 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+r"""K2407 kit (provisional number): TSMI-CV - position-level
+5-fold cross-validation of the per-group blanket walk-order
+menus (K2404 part P).
+
+Long lane 1700z, 2026-12-15.  Closes K2404 next-task (a).
+
+The K2404 kit (tsmi_menu.py) measured the in-sample per-group
+hindsight-best menus: sound30 at (dm2, d2bucket) is 880,656
+against the published sound18 891,317, and the curated core4
+family recovers 99.9% of the coarse-key improvement.  All of
+those numbers are in-sample selections on the full census:
+the per-group argmin is chosen and evaluated on the same
+28,682 NONE pairs.  This kit quantifies the selection
+optimism (overfitting) of those tables with a deterministic
+position-level 5-fold cross-validation, and measures the
+honest out-of-sample value of per-group adaptation against
+single-order adaptation:
+
+  * the K2404 kit is reused verbatim (census generation,
+    all 34 walk variants, per-pair soundness machine checks,
+    every published pin, the part O menus) with one addition
+    inside the census loop: each of the 229 positions is
+    assigned fold = position_index % 5 (enumeration order,
+    disclosed), and per-(fold, group key, variant) cost sums
+    plus per-fold per-variant totals are accumulated;
+  * part P then computes, for every family (pub17 / sound18
+    / all22 / sound15 / sound30 / core4 / core6 / all34) and
+    every a-priori key (dm2 / dm2_bucket / g / wk / g_wk):
+      - cv_menu: per fold, the per-group argmin selected on
+        the four train folds, applied to the held-out fold's
+        pairs (every NONE pair is test exactly once, so
+        cv_menu covers all 28,682 pairs);
+      - cv_single: the same protocol with one global variant
+        per family (train argmin applied to test) - the
+        deployable single-order baseline under CV;
+      - cv_oracle_menu / cv_oracle_single: the per-fold test
+        hindsight (guaranteed lower bounds of the CV
+        estimators, machine-checked);
+      - the in-sample references (menu total and best single
+        total on the full census) and the per-fold argmin
+        pick histograms.
+    Unlike K2397's nested protocol no inner selection layer
+    is needed: the menu has no hyperparameter (the family
+    and the group key are a-priori), so a plain 5-fold CV
+    is the correct estimator.
+
+Epistemic note: all measurements are proof-accounting on the
+same disclosed synthetic census (229 positions, 568,836
+pairs, 126,518 level-1-UNRESOLVED, 28,682 NONE pairs);
+nothing here consumes verdicts or decides any position's
+outcome.  The 11x11 empty board remains UNKNOWN; this kit
+measures certificate machinery on synthetic positions only.
+Exact integer arithmetic only; no floats, no timestamps, no
+randomness beyond the disclosed fixed-seed LCG position
+generators (verbatim from the published kits).
+"""
+
+from fractions import Fraction as F
+from itertools import combinations
+from math import gcd, isqrt
+import json
+import os
+import sys
+
+CHECKS = 0
+FAILS = []
+
+
+def check(cond, label):
+    global CHECKS
+    CHECKS += 1
+    if not cond:
+        FAILS.append(label)
+        print("FAIL: " + label)
+
+
+# ---------------------------------------------------------------- board
+N = 10
+BOARD = [(x, y) for x in range(N + 1) for y in range(N + 1)]
+
+REJ_MIDROW, REJ_BLOCKER, AVAIL_UNIT, UNRESOLVED = 0, 1, 2, 3
+
+H_MAX = 4
+
+
+# ---------------------------------------------------------------- geometry
+def pair_geom(q1, q2):
+    dx = q2[0] - q1[0]
+    dy = q2[1] - q1[1]
+    return dx, dy, (-dy, dx), dx * dx + dy * dy, gcd(abs(dx), abs(dy))
+
+
+def B_of(q1, v, p):
+    return v[0] * (p[0] - q1[0]) + v[1] * (p[1] - q1[1])
+
+
+def ceil_sqrt(d2):
+    s = isqrt(d2)
+    if s * s < d2:
+        s += 1
+    return s
+
+
+def blocker_points(q1, q2):
+    """Closed-form bbox blockers for g = 1, d2 >= 2 (K2368 BBOX-EMPTY)."""
+    dx, dy, v, d2, g = pair_geom(q1, q2)
+    assert g == 1 and d2 >= 2
+    if (dx % 2) != (dy % 2):
+        if dx % 2 != 0:
+            my = q1[1] + dy // 2
+            x0 = q1[0] + (dx - 1) // 2
+            return "near2", [(x0, my), (x0 + 1, my)]
+        mx = q1[0] + dx // 2
+        y0 = q1[1] + (dy - 1) // 2
+        return "near2", [(mx, y0), (mx, y0 + 1)]
+    x0 = q1[0] + (dx - 1) // 2
+    y0 = q1[1] + (dy - 1) // 2
+    pts = [(x0 + i, y0 + j) for i in (0, 1) for j in (0, 1)]
+    return "near4", [p for p in pts if p != q1 and p != q2]
+
+
+def prune1(D, q1, q2):
+    """Level-1 O(1) pruning (K2370, verbatim interface)."""
+    dx, dy, v, d2, g = pair_geom(q1, q2)
+    if d2 == 1:
+        return AVAIL_UNIT, ("unit",), 0
+    if g >= 2:
+        sx = dx // g
+        sy = dy // g
+        tests = 0
+        for k in range(1, g):
+            p = (q1[0] + k * sx, q1[1] + k * sy)
+            tests += 1
+            if p in D:
+                return REJ_MIDROW, ("killer", p), tests
+        return UNRESOLVED, None, tests
+    kind, pts = blocker_points(q1, q2)
+    tests = 0
+    ppos = None
+    pneg = None
+    for p in pts:
+        tests += 1
+        if p in D:
+            b = B_of(q1, v, p)
+            if b > 0:
+                if ppos is None:
+                    ppos = p
+            elif b < 0:
+                if pneg is None:
+                    pneg = p
+            if ppos is not None and pneg is not None:
+                return REJ_BLOCKER, ("blocker", ppos, pneg), tests
+    return UNRESOLVED, None, tests
+
+
+# ------------------------------------------------- full-board probe lists
+PROBE_MEMO = {}
+
+
+def probe_list_full(dx, dy):
+    """Full-board ordered probe list + suffix arrays (K2378/K2398
+    verbatim construction: published H = 4 window list including
+    offsets off-board for every q1, then every board-reachable
+    beyond-window offset; sorted by (r4, ux, uy))."""
+    key = (dx, dy)
+    cached = PROBE_MEMO.get(key)
+    if cached is not None:
+        return cached
+    d2 = dx * dx + dy * dy
+    vx, vy = -dy, dx
+    s = ceil_sqrt(d2)
+    r = s + 2 * H_MAX
+    lim = r * r
+    ux0 = (dx - r + 1) // 2
+    ux1 = (dx + r) // 2
+    uy0 = (dy - r + 1) // 2
+    uy1 = (dy + r) // 2
+    lst = []
+    for ux in range(ux0, ux1 + 1):
+        for uy in range(uy0, uy1 + 1):
+            if (ux == 0 and uy == 0) or (ux == dx and uy == dy):
+                continue
+            B = vx * ux + vy * uy
+            if B == 0:
+                continue
+            r4 = (2 * ux - dx) ** 2 + (2 * uy - dy) ** 2
+            if r4 > lim:
+                continue
+            A = ux * (ux - dx) + uy * (uy - dy)
+            lst.append((r4, ux, uy, A, B))
+    for ux in range(-N, N + 1):
+        for uy in range(-N, N + 1):
+            if (ux == 0 and uy == 0) or (ux == dx and uy == dy):
+                continue
+            B = vx * ux + vy * uy
+            if B == 0:
+                continue
+            r4 = (2 * ux - dx) ** 2 + (2 * uy - dy) ** 2
+            if r4 <= lim:
+                continue
+            A = ux * (ux - dx) + uy * (uy - dy)
+            lst.append((r4, ux, uy, A, B))
+    lst.sort()
+    n = len(lst)
+    suf_absB = [0] * (n + 1)
+    suf_pos = [0] * (n + 1)
+    suf_neg = [0] * (n + 1)
+    suf_arg = [n] * (n + 1)
+    for i in range(n - 1, -1, -1):
+        B = lst[i][4]
+        suf_absB[i] = max(suf_absB[i + 1], abs(B))
+        suf_pos[i] = 1 if (B > 0 or suf_pos[i + 1]) else 0
+        suf_neg[i] = 1 if (B < 0 or suf_neg[i + 1]) else 0
+        if abs(B) >= suf_absB[i + 1]:
+            suf_arg[i] = i
+        else:
+            suf_arg[i] = suf_arg[i + 1]
+    cached = (lst, suf_absB, suf_pos, suf_neg, suf_arg)
+    PROBE_MEMO[key] = cached
+    return cached
+
+
+SPLIT_MEMO = {}
+
+
+def split_lists(dx, dy):
+    """Memoized per-side sublists + suffix max|B| arrays (verbatim)."""
+    key = (dx, dy)
+    cached = SPLIT_MEMO.get(key)
+    if cached is not None:
+        return cached
+    lst = probe_list_full(dx, dy)[0]
+    pos = [e for e in lst if e[4] > 0]
+    neg = [e for e in lst if e[4] < 0]
+    npos, nneg = len(pos), len(neg)
+    sufB_pos = [0] * (npos + 1)
+    for i in range(npos - 1, -1, -1):
+        sufB_pos[i] = max(sufB_pos[i + 1], abs(pos[i][4]))
+    sufB_neg = [0] * (nneg + 1)
+    for i in range(nneg - 1, -1, -1):
+        sufB_neg[i] = max(sufB_neg[i + 1], abs(neg[i][4]))
+    cached = (pos, neg, sufB_pos, sufB_neg)
+    SPLIT_MEMO[key] = cached
+    return cached
+
+
+# ------------------------------------------------------- GEN-THIGH binders
+LAT_MEMO = {}
+
+
+def ext_gcd_solve(a, b):
+    old_r, r = a, b
+    old_x, x = 1, 0
+    old_y, y = 0, 1
+    while r != 0:
+        q = old_r // r
+        old_r, r = r, old_r - q * r
+        old_x, x = x, old_x - q * x
+        old_y, y = y, old_y - q * y
+    if old_r < 0:
+        old_x, old_y = -old_x, -old_y
+        old_r = -old_r
+    assert old_r == 1
+    return old_x, old_y
+
+def dist_to_int(x):
+    """dist(x, Z) for a Fraction x, exact."""
+    fl = x.numerator // x.denominator
+    frac = x - fl
+    if frac > F(1, 2):
+        return 1 - frac
+    return frac
+
+
+def lat_band(dx, dy):
+    """GEN-THIGH closed form (K2373), memoized per d-class.
+
+    Row-1 lattice {w + s*d' : s in Z} (B = g exactly); with
+    s* = g/2 - w.d'/d'^2 the exact quadratic minimizer,
+      A(w + s*d') = d'^2 (s - s*)^2 + 1/d'^2 - d^2/4
+    (Lagrange: |w|^2 d'^2 - (w.d')^2 = (v'.w)^2 = 1), so
+      T_hi^lat = [1/d'^2 - d^2/4 + d'^2 delta1^2] / (2g),
+      delta1 = dist(s*, Z),
+    achieved at the binder(s) w + s1*d', s1 = nearest integer to s*
+    (two binders iff s* is a half-integer).  The published reduced
+    form (sigma1 = w.d' mod d'^2, rho' = sigma1/d'^2,
+    delta1 = dist(rho' - g/2, Z)) is cross-checked equal.
+
+    Returns dict with g, dp2, s_star (Fraction), delta1, t_hi,
+    t_lo = -t_hi, binders (offset list), w, dp.
+    """
+    key = (dx, dy)
+    cached = LAT_MEMO.get(key)
+    if cached is not None:
+        return cached
+    g = gcd(abs(dx), abs(dy))
+    dpx, dpy = dx // g, dy // g
+    d2 = dx * dx + dy * dy
+    dp2 = dpx * dpx + dpy * dpy
+    vpx, vpy = -dpy, dpx
+    wx, wy = ext_gcd_solve(vpx, vpy)
+    check(vpx * wx + vpy * wy == 1, "A lat extgcd identity")
+    s1p = wx * dpx + wy * dpy
+    s_star = F(g, 2) - F(s1p, dp2)
+    delta1 = dist_to_int(s_star)
+    t_hi = (F(1, dp2) - F(d2, 4) + dp2 * delta1 * delta1) / (2 * g)
+    # published reduced-form cross-check (K2373)
+    sigma1 = s1p % dp2
+    rho = F(sigma1, dp2)
+    delta1_pub = dist_to_int(rho - F(g, 2))
+    t_hi_pub = (F(1, dp2) - F(d2, 4)
+                + dp2 * delta1_pub * delta1_pub) / (2 * g)
+    check(t_hi == t_hi_pub, "A lat t_hi reduced == unreduced")
+    # binder s1 = nearest integer(s*), tie -> both
+    fl = s_star.numerator // s_star.denominator
+    frac = s_star - fl
+    if frac == F(1, 2):
+        s_list = [fl, fl + 1]
+    elif frac > F(1, 2):
+        s_list = [fl + 1]
+    else:
+        s_list = [fl]
+    binders = [(wx + s * dpx, wy + s * dpy) for s in s_list]
+    check(min(abs(F(s) - s_star) for s in s_list) == delta1,
+          "A lat binder nearest")
+    for (bx, by) in binders:
+        A = bx * (bx - dx) + by * (by - dy)
+        B = (-dy) * bx + dx * by
+        check(B == g, "A lat binder B=g")
+        check(F(A, 2 * g) == t_hi, "A lat binder achieves t_hi")
+    cached = {"g": g, "dp2": dp2, "s_star": s_star, "delta1": delta1,
+              "t_hi": t_hi, "t_lo": -t_hi, "binders": binders,
+              "w": (wx, wy), "dp": (dpx, dpy)}
+    LAT_MEMO[key] = cached
+    return cached
+
+# ---------------------------------------------------------------- positions
+class LCG:
+    """Deterministic 64-bit LCG (verbatim from the published kits)."""
+    M = 1 << 64
+    A = 6364136223846793005
+    C = 1442695040888963407
+
+    def __init__(self, seed):
+        self.x = (seed * 0x9E3779B97F4A7C15 + 0x1234) % self.M
+
+    def next(self):
+        self.x = (self.A * self.x + self.C) % self.M
+        return self.x
+
+
+def uniform_position(board, n_occ, seed):
+    occ = set()
+    rng = LCG(seed)
+    while len(occ) < n_occ:
+        occ.add(board[rng.next() % len(board)])
+    return sorted(p for p in board if p not in occ)
+
+
+CLUSTER_ORDER = sorted(BOARD,
+                       key=lambda p: ((p[0] - 5) ** 2 + (p[1] - 5) ** 2, p))
+ROW_ORDER = sorted(BOARD, key=lambda p: (p[1], p[0]))
+CHECKER_ORDER = sorted(BOARD, key=lambda p: ((p[0] + p[1]) % 2, p[1], p[0]))
+
+
+def ordered_position(order, n_occ):
+    occ = set(order[:n_occ])
+    return sorted(p for p in BOARD if p not in occ)
+
+
+def occ_grid(D):
+    grid = [[0] * (N + 1) for _ in range(N + 1)]
+    for (x, y) in D:
+        grid[x][y] = 1
+    return grid
+
+
+FILLS = [6, 12, 24, 36, 48, 61, 73, 85, 97, 109, 115]
+
+
+def A_of(q1, q2, p):
+    return ((p[0] - q1[0]) * (p[0] - q2[0])
+            + (p[1] - q1[1]) * (p[1] - q2[1]))
+
+def shell_of(r4, d2, s):
+    """Shell index: 0 = Thales disk (r4 <= d2); k >= 1 smallest with
+    r4 <= (s+2k)^2.  Monotone in r4."""
+    if r4 <= d2:
+        return 0
+    k = 1
+    while r4 > (s + 2 * k) ** 2:
+        k += 1
+    return k
+
+
+def verify_cert(D, q1, q2, cert):
+    """Independent O(1) verification of a killer/blocker certificate."""
+    dx, dy, v, d2, g = pair_geom(q1, q2)
+    kind = cert[0]
+    if kind == "killer":
+        p = cert[1]
+        if p not in D or p == q1 or p == q2:
+            return False
+        return B_of(q1, v, p) == 0 and A_of(q1, q2, p) <= 0
+    if kind == "blocker":
+        ppos, pneg = cert[1], cert[2]
+        if ppos not in D or pneg not in D:
+            return False
+        Ap = A_of(q1, q2, ppos)
+        Bp = B_of(q1, v, ppos)
+        An = A_of(q1, q2, pneg)
+        Bn = B_of(q1, v, pneg)
+        return Bp > 0 > Bn and Ap * Bn >= An * Bp
+    if kind == "unit":
+        return d2 == 1
+    return False
+
+
+
+def band_walk_trace(occ, q1, q2):
+    """Identical walk to band_walk(occ, q1, q2, use_final=True), plus
+    a per-eval cumulative-cost trace (same keys as
+    routed_walk_trace)."""
+    q1x, q1y = q1
+    dx = q2[0] - q1x
+    dy = q2[1] - q1y
+    d2 = dx * dx + dy * dy
+    s = ceil_sqrt(d2)
+    win_lim = (s + 2 * H_MAX) ** 2
+    lst, suf_absB, suf_pos, suf_neg, suf_arg = probe_list_full(dx, dy)
+    hi = None
+    lo = None
+    probes = 0
+    evals = 0
+    bchecks = 0
+    closed = False
+    cert = None
+    certified = False
+    certified_r4 = None
+    certified_in_window = False
+    prev_r4 = None
+    n = len(lst)
+    r4 = None
+    events = []
+    closed_at = None
+    term_type = None
+    term_cost = None
+    term_after = None
+    for i in range(n):
+        (r4, ux, uy, A, B) = lst[i]
+        if prev_r4 is not None and r4 != prev_r4:
+            bchecks += 1
+            a4min = r4 - d2
+            if a4min > 0:
+                bmax = suf_absB[i]
+                if hi is None:
+                    hi_fin = not suf_pos[i]
+                else:
+                    hi_fin = 4 * hi[0] * bmax <= a4min * hi[1]
+                if lo is None:
+                    lo_fin = not suf_neg[i]
+                else:
+                    lo_fin = 4 * lo[0] * bmax <= -a4min * lo[1]
+                if hi_fin and lo_fin:
+                    certified = True
+                    certified_r4 = r4
+                    certified_in_window = r4 <= win_lim
+                    term_type = "certified"
+                    term_cost = probes + evals + bchecks
+                    term_after = len(events)
+                    break
+        prev_r4 = r4
+        probes += 1
+        px = q1x + ux
+        py = q1y + uy
+        if px < 0 or px > N or py < 0 or py > N:
+            continue
+        if not occ[px][py]:
+            continue
+        evals += 1
+        if B > 0:
+            if hi is None or A * hi[1] < hi[0] * B:
+                hi = (A, B, (px, py))
+        else:
+            if lo is None or A * lo[1] > lo[0] * B:
+                lo = (A, B, (px, py))
+        events.append(probes + evals + bchecks)
+        if hi is not None and lo is not None and hi[0] * lo[1] >= lo[0] * hi[1]:
+            closed = True
+            cert = (hi[2], lo[2])
+            closed_at = len(events)
+            term_type = "closed"
+            term_cost = probes + evals + bchecks
+            term_after = len(events)
+            break
+    if term_type is None:
+        term_type = "exhausted"
+        term_cost = probes + evals + bchecks
+        term_after = len(events)
+    walk = {"probes": probes, "evals": evals, "bchecks": bchecks}
+    if closed:
+        walk["closed"] = True
+        walk["cert"] = cert
+        walk["shell_found"] = 0 if r4 <= d2 else shell_of(r4, d2, s)
+        walk["probes_close"] = probes
+        walk["evals_close"] = evals
+        walk["closed_in_window"] = r4 <= win_lim
+    else:
+        walk["closed"] = False
+        walk["cert"] = None
+        walk["hi"] = hi
+        walk["lo"] = lo
+        walk["certified"] = certified
+        walk["certified_r4"] = certified_r4
+        walk["certified_in_window"] = certified_in_window
+    trace = {"events": events, "closed_at": closed_at,
+             "term_type": term_type, "term_cost": term_cost,
+             "term_after": term_after}
+    return trace, walk
+
+
+K_GRID_M = [1, 2, 4, 8, 16, 32]
+
+
+
+def inter_walk_trace(occ, q1, q2, first, k):
+    """Interleave-k sign-split walk; returns (trace, walk) like
+    hybrid_walk_trace.  first in {"neg", "pos"} selects the side
+    of the first turn; k (>= 1) is the per-turn budget of entered
+    r4 classes."""
+    q1x, q1y = q1
+    dx = q2[0] - q1x
+    dy = q2[1] - q1y
+    d2 = dx * dx + dy * dy
+    s = ceil_sqrt(d2)
+    win_lim = (s + 2 * H_MAX) ** 2
+    pos, neg, sufB_pos, sufB_neg = split_lists(dx, dy)
+    npos, nneg = len(pos), len(neg)
+    state = {"hi": None, "lo": None, "probes": 0, "evals": 0,
+             "bchecks": 0, "idx": {"pos": 0, "neg": 0},
+             "prevr4": {"pos": None, "neg": None}}
+    closed = {"v": False}
+    cert_pair = [None]
+    certified = {"v": False, "r4": None, "in_win": False}
+    term_type = [None]
+    L = {"pos": pos, "neg": neg}
+    NS = {"pos": npos, "neg": nneg}
+    OTHER = {"neg": "pos", "pos": "neg"}
+
+    def hi_fin():
+        ip = state["idx"]["pos"]
+        if ip >= npos:
+            return True
+        hi = state["hi"]
+        if hi is None:
+            return False
+        a4min = pos[ip][0] - d2
+        if a4min <= 0:
+            return False
+        return 4 * hi[0] * sufB_pos[ip] <= a4min * hi[1]
+
+    def lo_fin():
+        in_ = state["idx"]["neg"]
+        if in_ >= nneg:
+            return True
+        lo = state["lo"]
+        if lo is None:
+            return False
+        a4min = neg[in_][0] - d2
+        if a4min <= 0:
+            return False
+        return 4 * lo[0] * sufB_neg[in_] <= -a4min * lo[1]
+
+    def fin(side):
+        return hi_fin() if side == "pos" else lo_fin()
+
+    def try_cert(r4):
+        if hi_fin() and lo_fin():
+            certified["v"] = True
+            certified["r4"] = r4
+            certified["in_win"] = r4 <= win_lim
+            term_type[0] = "certified"
+            return True
+        return False
+
+    def crossed():
+        hi = state["hi"]
+        lo = state["lo"]
+        return (hi is not None and lo is not None
+                and hi[0] * lo[1] >= lo[0] * hi[1])
+
+    def walk_turn(side):
+        """Walk side until k new r4 classes are entered, or the
+        side exhausts, or closure / certification / finality
+        fires.  Returns "term" | "fin" | "switch" | "done"."""
+        classes = 0
+        nS = NS[side]
+        while state["idx"][side] < nS:
+            (r4, ux, uy, A, B) = L[side][state["idx"][side]]
+            if (state["prevr4"][side] is not None
+                    and r4 != state["prevr4"][side]):
+                state["bchecks"] += 1
+                classes += 1
+                if try_cert(r4):
+                    return "term"
+                if fin(side):
+                    return "fin"
+                if classes >= k:
+                    # register the boundary without probing
+                    state["prevr4"][side] = r4
+                    return "switch"
+            state["idx"][side] += 1
+            state["prevr4"][side] = r4
+            state["probes"] += 1
+            px = q1x + ux
+            py = q1y + uy
+            if 0 <= px <= N and 0 <= py <= N and occ[px][py]:
+                state["evals"] += 1
+                if side == "pos":
+                    hi = state["hi"]
+                    if hi is None or A * hi[1] < hi[0] * B:
+                        state["hi"] = (A, B, (px, py))
+                        if crossed():
+                            closed["v"] = True
+                            cert_pair[0] = (state["hi"][2],
+                                            state["lo"][2])
+                            term_type[0] = "closed"
+                            return "term"
+                        state["bchecks"] += 1
+                        if try_cert(r4):
+                            return "term"
+                        if hi_fin():
+                            return "fin"
+                else:
+                    lo = state["lo"]
+                    if lo is None or A * lo[1] > lo[0] * B:
+                        state["lo"] = (A, B, (px, py))
+                        if crossed():
+                            closed["v"] = True
+                            cert_pair[0] = (state["hi"][2],
+                                            state["lo"][2])
+                            term_type[0] = "closed"
+                            return "term"
+                        state["bchecks"] += 1
+                        if try_cert(r4):
+                            return "term"
+                        if lo_fin():
+                            return "fin"
+        last_r4 = L[side][-1][0] if L[side] else d2
+        if try_cert(last_r4):
+            return "term"
+        return "done"
+
+    fin_flag = {"pos": False, "neg": False}
+    cur = first
+    while True:
+        r = walk_turn(cur)
+        if r == "term":
+            break
+        if r == "fin":
+            # try_cert was checked at the same accounting point,
+            # so the other side is not final; walk it next and
+            # never walk this side again.
+            fin_flag[cur] = True
+            cur = OTHER[cur]
+            continue
+        if r == "switch":
+            nxt = OTHER[cur]
+            if not fin_flag[nxt]:
+                cur = nxt
+            continue
+        # r == "done": side exhausted without term; try_cert at
+        # its exhaustion did not fire, so the other side is not
+        # final; switch to it (an exhausted side is final).
+        fin_flag[cur] = True
+        cur = OTHER[cur]
+    u = state["probes"] + state["evals"] + state["bchecks"]
+    walk = {"probes": state["probes"], "evals": state["evals"],
+            "bchecks": state["bchecks"], "closed": closed["v"],
+            "cert": cert_pair[0], "hi": state["hi"], "lo": state["lo"],
+            "certified": certified["v"], "certified_r4": certified["r4"],
+            "certified_in_window": certified["in_win"]}
+    trace = {"term_type": term_type[0], "term_cost": u}
+    return trace, walk
+
+
+TSM_MEMO = {}
+
+
+def tsm_lists(dx, dy):
+    """Memoized per-side EXACT suffix min/max of A/B values.
+    sufMin_pos[i] = (A, B) attaining min A/B over pos[j:], j >= i
+    (None past the end; B > 0); sufMax_neg[i] likewise max A/B
+    (B < 0).  Exact: the suffix min of the listed A/B values is
+    >= the geometric minA/sufB bound at the same index, so a TSM
+    fin check fires no later than the published geometric one over
+    the same suffix, and it is sound because the occupied probes
+    are a subset of the listed probes."""
+    key = (dx, dy)
+    cached = TSM_MEMO.get(key)
+    if cached is not None:
+        return cached
+    pos, neg, sufB_pos, sufB_neg = split_lists(dx, dy)
+    npos, nneg = len(pos), len(neg)
+    sufMin_pos = [None] * (npos + 1)
+    for i in range(npos - 1, -1, -1):
+        A, B = pos[i][3], pos[i][4]
+        cur = sufMin_pos[i + 1]
+        if cur is None or A * cur[1] < cur[0] * B:
+            sufMin_pos[i] = (A, B)
+        else:
+            sufMin_pos[i] = cur
+    sufMax_neg = [None] * (nneg + 1)
+    for i in range(nneg - 1, -1, -1):
+        A, B = neg[i][3], neg[i][4]
+        cur = sufMax_neg[i + 1]
+        if cur is None or A * cur[1] > cur[0] * B:
+            sufMax_neg[i] = (A, B)
+        else:
+            sufMax_neg[i] = cur
+    cached = (sufMin_pos, sufMax_neg)
+    TSM_MEMO[key] = cached
+    return cached
+
+
+def sound_hybrid_walk_trace(occ, q1, q2, first, bound):
+    """Sound-boundary phase-1-extended sign-split walk; returns
+    (trace, walk) like hybrid_walk_trace.  bound in {"geo", "tsm"}
+    selects the per-side suffix fin bound (the published geometric
+    bound, or the exact TSM suffix min/max).  Identical to
+    hybrid_walk_trace except that the boundary try_cert / fin
+    checks evaluate their suffix bounds AT THE FETCHED PROBE'S
+    index (base = idx - 1 after the consume), so a probe consumed
+    unprobed at a firing boundary is inside the bound (sound
+    skip); the other side's fin check uses its own unchanged
+    index.  Post-update fin checks use the current index (the
+    update's probe was probed).  Soundness otherwise identical to
+    the published hybrid walk; the resolution and final extremes
+    equal the merged walk's (machine-checked per pair in part N).
+    With bound="tsm" the walk is constructively <= the bound="geo"
+    walk per pair (same structure, tighter bound at the same
+    index; machine-checked)."""
+    q1x, q1y = q1
+    dx = q2[0] - q1x
+    dy = q2[1] - q1y
+    d2 = dx * dx + dy * dy
+    s = ceil_sqrt(d2)
+    win_lim = (s + 2 * H_MAX) ** 2
+    pos, neg, sufB_pos, sufB_neg = split_lists(dx, dy)
+    sufMin_pos, sufMax_neg = tsm_lists(dx, dy)
+    npos, nneg = len(pos), len(neg)
+    state = {"hi": None, "lo": None, "probes": 0, "evals": 0,
+             "bchecks": 0, "idx": {"pos": 0, "neg": 0},
+             "prevr4": {"pos": None, "neg": None}}
+    events = []
+    closed = {"v": False}
+    cert_pair = [None]
+    certified = {"v": False, "r4": None, "in_win": False}
+    term_type = [None]
+    L = {"pos": pos, "neg": neg}
+
+    def hi_fin_at(ip):
+        if ip >= npos:
+            return True
+        hi = state["hi"]
+        if hi is None:
+            return False
+        if bound == "geo":
+            a4min = pos[ip][0] - d2
+            if a4min <= 0:
+                return False
+            return 4 * hi[0] * sufB_pos[ip] <= a4min * hi[1]
+        sm = sufMin_pos[ip]
+        return sm[0] * hi[1] >= hi[0] * sm[1]
+
+    def lo_fin_at(in_):
+        if in_ >= nneg:
+            return True
+        lo = state["lo"]
+        if lo is None:
+            return False
+        if bound == "geo":
+            a4min = neg[in_][0] - d2
+            if a4min <= 0:
+                return False
+            return 4 * lo[0] * sufB_neg[in_] <= -a4min * lo[1]
+        sm = sufMax_neg[in_]
+        return sm[0] * lo[1] <= lo[0] * sm[1]
+
+    def try_cert_at(r4, side, base):
+        ip = base if side == "pos" else state["idx"]["pos"]
+        in_ = base if side == "neg" else state["idx"]["neg"]
+        if hi_fin_at(ip) and lo_fin_at(in_):
+            certified["v"] = True
+            certified["r4"] = r4
+            certified["in_win"] = r4 <= win_lim
+            term_type[0] = "certified"
+            return True
+        return False
+
+    def fin_at(side, base):
+        if side == "pos":
+            return hi_fin_at(base)
+        return lo_fin_at(base)
+
+    def crossed():
+        hi = state["hi"]
+        lo = state["lo"]
+        return (hi is not None and lo is not None
+                and hi[0] * lo[1] >= lo[0] * hi[1])
+
+    def walk_side_fin(side):
+        lstS = L[side]
+        nS = len(lstS)
+        while state["idx"][side] < nS:
+            (r4, ux, uy, A, B) = lstS[state["idx"][side]]
+            state["idx"][side] += 1
+            if (state["prevr4"][side] is not None
+                    and r4 != state["prevr4"][side]):
+                state["bchecks"] += 1
+                base = state["idx"][side] - 1
+                if try_cert_at(r4, side, base):
+                    return "term"
+                if fin_at(side, base):
+                    return "fin"
+            state["prevr4"][side] = r4
+            state["probes"] += 1
+            px = q1x + ux
+            py = q1y + uy
+            if 0 <= px <= N and 0 <= py <= N and occ[px][py]:
+                state["evals"] += 1
+                if side == "pos":
+                    hi = state["hi"]
+                    if hi is None or A * hi[1] < hi[0] * B:
+                        state["hi"] = (A, B, (px, py))
+                        events.append(state["probes"]
+                                      + state["evals"]
+                                      + state["bchecks"])
+                        if crossed():
+                            closed["v"] = True
+                            cert_pair[0] = (state["hi"][2],
+                                            state["lo"][2])
+                            term_type[0] = "closed"
+                            return "term"
+                        state["bchecks"] += 1
+                        if fin_at(side, state["idx"][side]):
+                            return "fin"
+                else:
+                    lo = state["lo"]
+                    if lo is None or A * lo[1] > lo[0] * B:
+                        state["lo"] = (A, B, (px, py))
+                        events.append(state["probes"]
+                                      + state["evals"]
+                                      + state["bchecks"])
+                        if crossed():
+                            closed["v"] = True
+                            cert_pair[0] = (state["hi"][2],
+                                            state["lo"][2])
+                            term_type[0] = "closed"
+                            return "term"
+                        state["bchecks"] += 1
+                        if fin_at(side, state["idx"][side]):
+                            return "fin"
+        last_r4 = lstS[-1][0] if lstS else d2
+        if try_cert_at(last_r4, side, state["idx"][side]):
+            return "term"
+        return "fin"
+
+    def walk_side(side):
+        lstS = L[side]
+        nS = len(lstS)
+        while state["idx"][side] < nS:
+            (r4, ux, uy, A, B) = lstS[state["idx"][side]]
+            state["idx"][side] += 1
+            if (state["prevr4"][side] is not None
+                    and r4 != state["prevr4"][side]):
+                state["bchecks"] += 1
+                base = state["idx"][side] - 1
+                if try_cert_at(r4, side, base):
+                    return "term"
+            state["prevr4"][side] = r4
+            state["probes"] += 1
+            px = q1x + ux
+            py = q1y + uy
+            if 0 <= px <= N and 0 <= py <= N and occ[px][py]:
+                state["evals"] += 1
+                if side == "pos":
+                    hi = state["hi"]
+                    if hi is None or A * hi[1] < hi[0] * B:
+                        state["hi"] = (A, B, (px, py))
+                        events.append(state["probes"]
+                                      + state["evals"]
+                                      + state["bchecks"])
+                        if crossed():
+                            closed["v"] = True
+                            cert_pair[0] = (state["hi"][2],
+                                            state["lo"][2])
+                            term_type[0] = "closed"
+                            return "term"
+                else:
+                    lo = state["lo"]
+                    if lo is None or A * lo[1] > lo[0] * B:
+                        state["lo"] = (A, B, (px, py))
+                        events.append(state["probes"]
+                                      + state["evals"]
+                                      + state["bchecks"])
+                        if crossed():
+                            closed["v"] = True
+                            cert_pair[0] = (state["hi"][2],
+                                            state["lo"][2])
+                            term_type[0] = "closed"
+                            return "term"
+        last_r4 = lstS[-1][0] if lstS else d2
+        if try_cert_at(last_r4, side, state["idx"][side]):
+            return "term"
+        return None
+
+    second = {"neg": "pos", "pos": "neg"}[first]
+    r = walk_side_fin(first)
+    if r != "term":
+        r = walk_side(second)
+    if r != "term":
+        r = walk_side(first)
+    if term_type[0] is None:
+        term_type[0] = "exhausted"
+    u = state["probes"] + state["evals"] + state["bchecks"]
+    walk = {"probes": state["probes"], "evals": state["evals"],
+            "bchecks": state["bchecks"], "closed": closed["v"],
+            "cert": cert_pair[0], "hi": state["hi"], "lo": state["lo"],
+            "certified": certified["v"], "certified_r4": certified["r4"],
+            "certified_in_window": certified["in_win"]}
+    trace = {"events": events, "term_type": term_type[0],
+             "term_cost": u}
+    return trace, walk
+
+
+def hybs_walk_trace(occ, q1, q2, first):
+    """Sound-boundary hybrid walk, geometric fin bound."""
+
+def tsmhyb_walk_trace(occ, q1, q2, first):
+    """Sound-boundary hybrid walk, exact TSM fin bound."""
+    return sound_hybrid_walk_trace(occ, q1, q2, first, "tsm")
+
+
+
+def tsm_inter_walk_trace(occ, q1, q2, first, k):
+    """Interleave-k sign-split walk with the EXACT TSM fin bound
+    (K2403).  Identical to the published inter_walk_trace except
+    that hi_fin/lo_fin evaluate the exact per-side suffix
+    min/max of A/B (tsm_lists) at the peeked index instead of the
+    geometric a4min/(4*sufB) bound.  The interleave walk peeks
+    before consuming (published structure, sound), and the exact
+    suffix bound covers every listed (hence every occupied)
+    remaining entry, so fin and try_cert are sound for every
+    occupancy; being exact it needs no Thales guard.  first in
+    {"neg", "pos"} selects the side of the first turn; k (>= 1)
+    is the per-turn budget of entered r4 classes."""
+    q1x, q1y = q1
+    dx = q2[0] - q1x
+    dy = q2[1] - q1y
+    d2 = dx * dx + dy * dy
+    s = ceil_sqrt(d2)
+    win_lim = (s + 2 * H_MAX) ** 2
+    pos, neg, sufB_pos, sufB_neg = split_lists(dx, dy)
+    sufMin_pos, sufMax_neg = tsm_lists(dx, dy)
+    npos, nneg = len(pos), len(neg)
+    state = {"hi": None, "lo": None, "probes": 0, "evals": 0,
+             "bchecks": 0, "idx": {"pos": 0, "neg": 0},
+             "prevr4": {"pos": None, "neg": None}}
+    closed = {"v": False}
+    cert_pair = [None]
+    certified = {"v": False, "r4": None, "in_win": False}
+    term_type = [None]
+    L = {"pos": pos, "neg": neg}
+    NS = {"pos": npos, "neg": nneg}
+    OTHER = {"neg": "pos", "pos": "neg"}
+
+    def hi_fin():
+        ip = state["idx"]["pos"]
+        if ip >= npos:
+            return True
+        hi = state["hi"]
+        if hi is None:
+            return False
+        sm = sufMin_pos[ip]
+        return sm[0] * hi[1] >= hi[0] * sm[1]
+
+    def lo_fin():
+        in_ = state["idx"]["neg"]
+        if in_ >= nneg:
+            return True
+        lo = state["lo"]
+        if lo is None:
+            return False
+        sm = sufMax_neg[in_]
+        return sm[0] * lo[1] <= lo[0] * sm[1]
+
+    def fin(side):
+        return hi_fin() if side == "pos" else lo_fin()
+
+    def try_cert(r4):
+        if hi_fin() and lo_fin():
+            certified["v"] = True
+            certified["r4"] = r4
+            certified["in_win"] = r4 <= win_lim
+            term_type[0] = "certified"
+            return True
+        return False
+
+    def crossed():
+        hi = state["hi"]
+        lo = state["lo"]
+        return (hi is not None and lo is not None
+                and hi[0] * lo[1] >= lo[0] * hi[1])
+
+    def walk_turn(side):
+        """Walk side until k new r4 classes are entered, or the
+        side exhausts, or closure / certification / finality
+        fires.  Returns "term" | "fin" | "switch" | "done"."""
+        classes = 0
+        nS = NS[side]
+        while state["idx"][side] < nS:
+            (r4, ux, uy, A, B) = L[side][state["idx"][side]]
+            if (state["prevr4"][side] is not None
+                    and r4 != state["prevr4"][side]):
+                state["bchecks"] += 1
+                classes += 1
+                if try_cert(r4):
+                    return "term"
+                if fin(side):
+                    return "fin"
+                if classes >= k:
+                    # register the boundary without probing
+                    state["prevr4"][side] = r4
+                    return "switch"
+            state["idx"][side] += 1
+            state["prevr4"][side] = r4
+            state["probes"] += 1
+            px = q1x + ux
+            py = q1y + uy
+            if 0 <= px <= N and 0 <= py <= N and occ[px][py]:
+                state["evals"] += 1
+                if side == "pos":
+                    hi = state["hi"]
+                    if hi is None or A * hi[1] < hi[0] * B:
+                        state["hi"] = (A, B, (px, py))
+                        if crossed():
+                            closed["v"] = True
+                            cert_pair[0] = (state["hi"][2],
+                                            state["lo"][2])
+                            term_type[0] = "closed"
+                            return "term"
+                        state["bchecks"] += 1
+                        if try_cert(r4):
+                            return "term"
+                        if hi_fin():
+                            return "fin"
+                else:
+                    lo = state["lo"]
+                    if lo is None or A * lo[1] > lo[0] * B:
+                        state["lo"] = (A, B, (px, py))
+                        if crossed():
+                            closed["v"] = True
+                            cert_pair[0] = (state["hi"][2],
+                                            state["lo"][2])
+                            term_type[0] = "closed"
+                            return "term"
+                        state["bchecks"] += 1
+                        if try_cert(r4):
+                            return "term"
+                        if lo_fin():
+                            return "fin"
+        last_r4 = L[side][-1][0] if L[side] else d2
+        if try_cert(last_r4):
+            return "term"
+        return "done"
+
+    fin_flag = {"pos": False, "neg": False}
+    cur = first
+    while True:
+        r = walk_turn(cur)
+        if r == "term":
+            break
+        if r == "fin":
+            # try_cert was checked at the same accounting point,
+            # so the other side is not final; walk it next and
+            # never walk this side again.
+            fin_flag[cur] = True
+            cur = OTHER[cur]
+            continue
+        if r == "switch":
+            nxt = OTHER[cur]
+            if not fin_flag[nxt]:
+                cur = nxt
+            continue
+        # r == "done": side exhausted without term; try_cert at
+        # its exhaustion did not fire, so the other side is not
+        # final; switch to it (an exhausted side is final).
+        fin_flag[cur] = True
+        cur = OTHER[cur]
+    u = state["probes"] + state["evals"] + state["bchecks"]
+    walk = {"probes": state["probes"], "evals": state["evals"],
+            "bchecks": state["bchecks"], "closed": closed["v"],
+            "cert": cert_pair[0], "hi": state["hi"], "lo": state["lo"],
+            "certified": certified["v"], "certified_r4": certified["r4"],
+            "certified_in_window": certified["in_win"]}
+    trace = {"term_type": term_type[0], "term_cost": u}
+    return trace, walk
+
+D2_BUCKETS = [4, 8, 16, 32, 64, 128, 10 ** 9]
+
+
+def d2_bucket(d2):
+    for bi in range(len(D2_BUCKETS)):
+        if d2 <= D2_BUCKETS[bi]:
+            return bi
+    return len(D2_BUCKETS) - 1
+
+W_THRESH = [F(-8), F(-4), F(-2), F(-1), F(-1, 2), F(-1, 4),
+            F(0), F(1, 4), F(1, 2), F(1), F(2), F(4), F(8)]
+
+
+def w_bucket(t_hi):
+    """Sign+magnitude bucket of the lattice band half-width T_hi."""
+    for wi in range(len(W_THRESH)):
+        if t_hi <= W_THRESH[wi]:
+            return wi
+    return len(W_THRESH)
+
+def split_walk_trace(occ, q1, q2, first):
+    """Sign-split walk; returns (trace, walk) like band_walk_trace.
+
+    first in {"neg", "pos"} selects the side walked first (until
+    its first extreme update, or side exhaustion)."""
+    q1x, q1y = q1
+    dx = q2[0] - q1x
+    dy = q2[1] - q1y
+    d2 = dx * dx + dy * dy
+    s = ceil_sqrt(d2)
+    win_lim = (s + 2 * H_MAX) ** 2
+    pos, neg, sufB_pos, sufB_neg = split_lists(dx, dy)
+    npos, nneg = len(pos), len(neg)
+    state = {"hi": None, "lo": None, "probes": 0, "evals": 0,
+             "bchecks": 0, "idx": {"pos": 0, "neg": 0},
+             "prevr4": {"pos": None, "neg": None}}
+    events = []
+    closed = {"v": False}
+    cert_pair = [None]
+    certified = {"v": False, "r4": None, "in_win": False}
+    term_type = [None]
+    L = {"pos": pos, "neg": neg}
+
+    def hi_fin():
+        ip = state["idx"]["pos"]
+        if ip >= npos:
+            return True
+        hi = state["hi"]
+        if hi is None:
+            return False
+        a4min = pos[ip][0] - d2
+        if a4min <= 0:
+            return False
+        return 4 * hi[0] * sufB_pos[ip] <= a4min * hi[1]
+
+    def lo_fin():
+        in_ = state["idx"]["neg"]
+        if in_ >= nneg:
+            return True
+        lo = state["lo"]
+        if lo is None:
+            return False
+        a4min = neg[in_][0] - d2
+        if a4min <= 0:
+            return False
+        return 4 * lo[0] * sufB_neg[in_] <= -a4min * lo[1]
+
+    def try_cert(r4):
+        if hi_fin() and lo_fin():
+            certified["v"] = True
+            certified["r4"] = r4
+            certified["in_win"] = r4 <= win_lim
+            term_type[0] = "certified"
+            return True
+        return False
+
+    def crossed():
+        hi = state["hi"]
+        lo = state["lo"]
+        return (hi is not None and lo is not None
+                and hi[0] * lo[1] >= lo[0] * hi[1])
+
+    def walk_side(side, until_first):
+        lstS = L[side]
+        nS = len(lstS)
+        while state["idx"][side] < nS:
+            (r4, ux, uy, A, B) = lstS[state["idx"][side]]
+            state["idx"][side] += 1
+            if (state["prevr4"][side] is not None
+                    and r4 != state["prevr4"][side]):
+                state["bchecks"] += 1
+                if try_cert(r4):
+                    return "term"
+            state["prevr4"][side] = r4
+            state["probes"] += 1
+            px = q1x + ux
+            py = q1y + uy
+            if 0 <= px <= N and 0 <= py <= N and occ[px][py]:
+                state["evals"] += 1
+                if side == "pos":
+                    hi = state["hi"]
+                    if hi is None or A * hi[1] < hi[0] * B:
+                        state["hi"] = (A, B, (px, py))
+                        events.append(state["probes"] + state["evals"]
+                                      + state["bchecks"])
+                        if crossed():
+                            closed["v"] = True
+                            cert_pair[0] = (state["hi"][2],
+                                            state["lo"][2])
+                            term_type[0] = "closed"
+                            return "term"
+                        if until_first:
+                            return "first"
+                else:
+                    lo = state["lo"]
+                    if lo is None or A * lo[1] > lo[0] * B:
+                        state["lo"] = (A, B, (px, py))
+                        events.append(state["probes"] + state["evals"]
+                                      + state["bchecks"])
+                        if crossed():
+                            closed["v"] = True
+                            cert_pair[0] = (state["hi"][2],
+                                            state["lo"][2])
+                            term_type[0] = "closed"
+                            return "term"
+                        if until_first:
+                            return "first"
+        last_r4 = lstS[-1][0] if lstS else d2
+        if try_cert(last_r4):
+            return "term"
+        return None
+
+    second = {"neg": "pos", "pos": "neg"}[first]
+    r = walk_side(first, True)
+    if r != "term":
+        fr = L[first]
+        fi = state["idx"][first]
+        if try_cert(fr[fi][0] if fi < len(fr) else d2):
+            r = "term"
+    if r != "term":
+        r = walk_side(second, False)
+    if r != "term":
+        r = walk_side(first, False)
+    if term_type[0] is None:
+        term_type[0] = "exhausted"
+    u = state["probes"] + state["evals"] + state["bchecks"]
+    walk = {"probes": state["probes"], "evals": state["evals"],
+            "bchecks": state["bchecks"], "closed": closed["v"],
+            "cert": cert_pair[0], "hi": state["hi"], "lo": state["lo"],
+            "certified": certified["v"], "certified_r4": certified["r4"],
+            "certified_in_window": certified["in_win"]}
+    trace = {"events": events, "term_type": term_type[0],
+             "term_cost": u}
+    return trace, walk
+
+def hybrid_walk_trace(occ, q1, q2, first, cap=None):
+    """Phase-1-extended sign-split walk; returns (trace, walk)
+    like split_walk_trace.  first in {"neg", "pos"} selects the
+    side walked first (until its per-side suffix bound fires,
+    or the side exhausts).  cap (cost units) optionally stops
+    phase 1 early once the accumulated cost reaches the cap;
+    the cap only moves the switch point, so soundness and the
+    final resolution are unchanged."""
+    q1x, q1y = q1
+    dx = q2[0] - q1x
+    dy = q2[1] - q1y
+    d2 = dx * dx + dy * dy
+    s = ceil_sqrt(d2)
+    win_lim = (s + 2 * H_MAX) ** 2
+    pos, neg, sufB_pos, sufB_neg = split_lists(dx, dy)
+    npos, nneg = len(pos), len(neg)
+    state = {"hi": None, "lo": None, "probes": 0, "evals": 0,
+             "bchecks": 0, "idx": {"pos": 0, "neg": 0},
+             "prevr4": {"pos": None, "neg": None}}
+    events = []
+    closed = {"v": False}
+    cert_pair = [None]
+    certified = {"v": False, "r4": None, "in_win": False}
+    term_type = [None]
+    L = {"pos": pos, "neg": neg}
+
+    def hi_fin():
+        ip = state["idx"]["pos"]
+        if ip >= npos:
+            return True
+        hi = state["hi"]
+        if hi is None:
+            return False
+        a4min = pos[ip][0] - d2
+        if a4min <= 0:
+            return False
+        return 4 * hi[0] * sufB_pos[ip] <= a4min * hi[1]
+
+    def lo_fin():
+        in_ = state["idx"]["neg"]
+        if in_ >= nneg:
+            return True
+        lo = state["lo"]
+        if lo is None:
+            return False
+        a4min = neg[in_][0] - d2
+        if a4min <= 0:
+            return False
+        return 4 * lo[0] * sufB_neg[in_] <= -a4min * lo[1]
+
+    def fin(side):
+        return hi_fin() if side == "pos" else lo_fin()
+
+    def try_cert(r4):
+        if hi_fin() and lo_fin():
+            certified["v"] = True
+            certified["r4"] = r4
+            certified["in_win"] = r4 <= win_lim
+            term_type[0] = "certified"
+            return True
+        return False
+
+    def crossed():
+        hi = state["hi"]
+        lo = state["lo"]
+        return (hi is not None and lo is not None
+                and hi[0] * lo[1] >= lo[0] * hi[1])
+
+    def walk_side_fin(side):
+        """Phase 1: walk the side until fin(side) fires (class
+        boundary: free inside the bcheck; extreme update: one
+        bcheck unit), or closure / certification, or exhaustion
+        (which finalizes the extreme)."""
+        lstS = L[side]
+        nS = len(lstS)
+        while state["idx"][side] < nS:
+            (r4, ux, uy, A, B) = lstS[state["idx"][side]]
+            state["idx"][side] += 1
+            if (state["prevr4"][side] is not None
+                    and r4 != state["prevr4"][side]):
+                state["bchecks"] += 1
+                if try_cert(r4):
+                    return "term"
+                if fin(side):
+                    return "fin"
+            state["prevr4"][side] = r4
+            state["probes"] += 1
+            px = q1x + ux
+            py = q1y + uy
+            if 0 <= px <= N and 0 <= py <= N and occ[px][py]:
+                state["evals"] += 1
+                if side == "pos":
+                    hi = state["hi"]
+                    if hi is None or A * hi[1] < hi[0] * B:
+                        state["hi"] = (A, B, (px, py))
+                        events.append(state["probes"] + state["evals"]
+                                      + state["bchecks"])
+                        if crossed():
+                            closed["v"] = True
+                            cert_pair[0] = (state["hi"][2],
+                                            state["lo"][2])
+                            term_type[0] = "closed"
+                            return "term"
+                        state["bchecks"] += 1
+                        if hi_fin():
+                            return "fin"
+                else:
+                    lo = state["lo"]
+                    if lo is None or A * lo[1] > lo[0] * B:
+                        state["lo"] = (A, B, (px, py))
+                        events.append(state["probes"] + state["evals"]
+                                      + state["bchecks"])
+                        if crossed():
+                            closed["v"] = True
+                            cert_pair[0] = (state["hi"][2],
+                                            state["lo"][2])
+                            term_type[0] = "closed"
+                            return "term"
+                        state["bchecks"] += 1
+                        if lo_fin():
+                            return "fin"
+            if cap is not None and (state["probes"]
+                                    + state["evals"]
+                                    + state["bchecks"]) >= cap:
+                return "cap"
+        last_r4 = lstS[-1][0] if lstS else d2
+        if try_cert(last_r4):
+            return "term"
+        return "fin"
+
+    def walk_side(side):
+        """Phase 2/3: identical to the split walk's full-side walk
+        (closure / certification only; no fin checks)."""
+        lstS = L[side]
+        nS = len(lstS)
+        while state["idx"][side] < nS:
+            (r4, ux, uy, A, B) = lstS[state["idx"][side]]
+            state["idx"][side] += 1
+            if (state["prevr4"][side] is not None
+                    and r4 != state["prevr4"][side]):
+                state["bchecks"] += 1
+                if try_cert(r4):
+                    return "term"
+            state["prevr4"][side] = r4
+            state["probes"] += 1
+            px = q1x + ux
+            py = q1y + uy
+            if 0 <= px <= N and 0 <= py <= N and occ[px][py]:
+                state["evals"] += 1
+                if side == "pos":
+                    hi = state["hi"]
+                    if hi is None or A * hi[1] < hi[0] * B:
+                        state["hi"] = (A, B, (px, py))
+                        events.append(state["probes"] + state["evals"]
+                                      + state["bchecks"])
+                        if crossed():
+                            closed["v"] = True
+                            cert_pair[0] = (state["hi"][2],
+                                            state["lo"][2])
+                            term_type[0] = "closed"
+                            return "term"
+                else:
+                    lo = state["lo"]
+                    if lo is None or A * lo[1] > lo[0] * B:
+                        state["lo"] = (A, B, (px, py))
+                        events.append(state["probes"] + state["evals"]
+                                      + state["bchecks"])
+                        if crossed():
+                            closed["v"] = True
+                            cert_pair[0] = (state["hi"][2],
+                                            state["lo"][2])
+                            term_type[0] = "closed"
+                            return "term"
+        last_r4 = lstS[-1][0] if lstS else d2
+        if try_cert(last_r4):
+            return "term"
+        return None
+
+    second = {"neg": "pos", "pos": "neg"}[first]
+    r = walk_side_fin(first)
+    if r != "term":
+        r = walk_side(second)
+    if r != "term":
+        r = walk_side(first)
+    if term_type[0] is None:
+        term_type[0] = "exhausted"
+    u = state["probes"] + state["evals"] + state["bchecks"]
+    walk = {"probes": state["probes"], "evals": state["evals"],
+            "bchecks": state["bchecks"], "closed": closed["v"],
+            "cert": cert_pair[0], "hi": state["hi"], "lo": state["lo"],
+            "certified": certified["v"], "certified_r4": certified["r4"],
+            "certified_in_window": certified["in_win"]}
+    trace = {"events": events, "term_type": term_type[0],
+             "term_cost": u}
+    return trace, walk
+
+TSMM_MEMO = {}
+
+
+def tsm_merged_lists(dx, dy):
+    """Memoized per-side EXACT suffix min/max of A/B over the
+    merged (r4, ux, uy) list: sufMinP[i] = (A, B) attaining min A/B
+    over pos entries at merged index >= i (None if none);
+    sufMaxN[i] likewise max A/B over neg entries."""
+    key = (dx, dy)
+    cached = TSMM_MEMO.get(key)
+    if cached is not None:
+        return cached
+    lst, suf_absB, suf_pos, suf_neg, suf_arg = probe_list_full(dx, dy)
+    n = len(lst)
+    sufMinP = [None] * (n + 1)
+    sufMaxN = [None] * (n + 1)
+    for i in range(n - 1, -1, -1):
+        A, B = lst[i][3], lst[i][4]
+        cp = sufMinP[i + 1]
+        cn = sufMaxN[i + 1]
+        if B > 0:
+            if cp is None or A * cp[1] < cp[0] * B:
+                sufMinP[i] = (A, B)
+            else:
+                sufMinP[i] = cp
+            sufMaxN[i] = cn
+        else:
+            if cn is None or A * cn[1] > cn[0] * B:
+                sufMaxN[i] = (A, B)
+            else:
+                sufMaxN[i] = cn
+            sufMinP[i] = cp
+    cached = (sufMinP, sufMaxN)
+    TSMM_MEMO[key] = cached
+    return cached
+
+
+def tsm_merged_walk_trace(occ, q1, q2):
+    """Merged-order walk with the certification check
+    strengthened from the published global BAND-FINAL bound to
+    the per-side EXACT suffix bounds (TSM).  Identical probe
+    order; the boundary check runs before probing entry i with a
+    suffix INCLUDING entry i (the published merged walk's sound
+    structure), so closed pairs close at identical points
+    (machine-checked per pair) and certification fires no later
+    than the published merged walk (the global bound implies the
+    exact per-side bound at the same index), so the walk's cost is
+    constructively <= the published merged walk's per pair."""
+    q1x, q1y = q1
+    dx = q2[0] - q1x
+    dy = q2[1] - q1y
+    d2 = dx * dx + dy * dy
+    s = ceil_sqrt(d2)
+    win_lim = (s + 2 * H_MAX) ** 2
+    lst, suf_absB, suf_pos, suf_neg, suf_arg = probe_list_full(dx, dy)
+    sufMinP, sufMaxN = tsm_merged_lists(dx, dy)
+    hi = None
+    lo = None
+    probes = 0
+    evals = 0
+    bchecks = 0
+    closed = False
+    cert = None
+    certified = False
+    certified_r4 = None
+    certified_in_window = False
+    prev_r4 = None
+    n = len(lst)
+    r4 = None
+    term_type = None
+    term_cost = None
+    for i in range(n):
+        (r4, ux, uy, A, B) = lst[i]
+        if prev_r4 is not None and r4 != prev_r4:
+            bchecks += 1
+            if hi is None:
+                hi_fin = not suf_pos[i]
+            else:
+                sm = sufMinP[i]
+                hi_fin = (sm is None
+                          or sm[0] * hi[1] >= hi[0] * sm[1])
+            if lo is None:
+                lo_fin = not suf_neg[i]
+            else:
+                sm = sufMaxN[i]
+                lo_fin = (sm is None
+                          or sm[0] * lo[1] <= lo[0] * sm[1])
+            if hi_fin and lo_fin:
+                certified = True
+                certified_r4 = r4
+                certified_in_window = r4 <= win_lim
+                term_type = "certified"
+                term_cost = probes + evals + bchecks
+                break
+        prev_r4 = r4
+        probes += 1
+        px = q1x + ux
+        py = q1y + uy
+        if px < 0 or px > N or py < 0 or py > N:
+            continue
+        if not occ[px][py]:
+            continue
+        evals += 1
+        if B > 0:
+            if hi is None or A * hi[1] < hi[0] * B:
+                hi = (A, B, (px, py))
+        else:
+            if lo is None or A * lo[1] > lo[0] * B:
+                lo = (A, B, (px, py))
+        if (hi is not None and lo is not None
+                and hi[0] * lo[1] >= lo[0] * hi[1]):
+            closed = True
+            cert = (hi[2], lo[2])
+            term_type = "closed"
+            term_cost = probes + evals + bchecks
+            break
+    if term_type is None:
+        term_type = "exhausted"
+        term_cost = probes + evals + bchecks
+    walk = {"probes": probes, "evals": evals, "bchecks": bchecks,
+            "closed": closed, "cert": cert, "hi": hi, "lo": lo,
+            "certified": certified, "certified_r4": certified_r4,
+            "certified_in_window": certified_in_window}
+    trace = {"term_type": term_type, "term_cost": term_cost}
+    return trace, walk
+
+# =============================================== measurement (K2404)
+# Pins: all 34 published blanket totals, the published
+# term-type cost splits where published (merged / TSM-HYB /
+# interleave / TSMI / TSM-MERGED), the published floors
+# (pub17 / sound18 / all22 / sound15), the published TSMI-12
+# hindsight and argmin15 first-winner histogram (K2403), the
+# published all22 per-group menus at all five a-priori keys
+# and the published sound18 menu at (dm2, d2bucket) (K2401
+# part N).
+PIN_PAIRS = 568836
+PIN_UNRES = 126518
+PIN_NONE = 28682
+PIN_TT_CNT = {"closed": 22999, "certified": 4944, "exhausted": 739}
+PIN_TOT = {
+    "merged": 1541607,
+    "ss_nf": 2253473, "ss_pf": 2281690,
+    "hyb_nf": 1869703, "hyb_pf": 1872787,
+    "inter_neg_1": 1329521, "inter_neg_2": 1344642,
+    "inter_neg_4": 1445568, "inter_neg_8": 1660938,
+    "inter_neg_16": 1845193, "inter_neg_32": 1899035,
+    "inter_pos_1": 1328980, "inter_pos_2": 1342450,
+    "inter_pos_4": 1442251, "inter_pos_8": 1658212,
+    "inter_pos_16": 1844895, "inter_pos_32": 1900656,
+    "hybs_neg": 1898727, "hybs_pos": 1901726,
+    "tsmhyb_neg": 1093220, "tsmhyb_pos": 1081818,
+    "tsm_merged": 1142463,
+    "tsmi_neg_1": 919565, "tsmi_neg_2": 929666,
+    "tsmi_neg_4": 988976, "tsmi_neg_8": 1062003,
+    "tsmi_neg_16": 1085313, "tsmi_neg_32": 1089706,
+    "tsmi_pos_1": 917356, "tsmi_pos_2": 924777,
+    "tsmi_pos_4": 980403, "tsmi_pos_8": 1050011,
+    "tsmi_pos_16": 1072348, "tsmi_pos_32": 1076442,
+}
+PIN_TT_COST = {
+    "merged": {"closed": 406255, "certified": 733096,
+               "exhausted": 402256},
+    "tsmhyb_neg": {"closed": 633698, "certified": 231194,
+                   "exhausted": 228328},
+    "tsmhyb_pos": {"closed": 620602, "certified": 232969,
+                   "exhausted": 228247},
+    "tsm_merged": {"closed": 406255, "certified": 333984},
+    "inter_neg_1": {"closed": 502019, "certified": 579449,
+                    "exhausted": 248053},
+    "inter_neg_2": {"closed": 517140, "certified": 579449,
+                    "exhausted": 248053},
+    "inter_neg_4": {"closed": 618066, "certified": 579449,
+                    "exhausted": 248053},
+    "inter_neg_8": {"closed": 833436, "certified": 579449,
+                    "exhausted": 248053},
+    "inter_neg_16": {"closed": 1017691, "certified": 579449,
+                     "exhausted": 248053},
+    "inter_neg_32": {"closed": 1071533, "certified": 579449,
+                     "exhausted": 248053},
+    "inter_pos_1": {"closed": 501478, "certified": 579449,
+                    "exhausted": 248053},
+    "inter_pos_2": {"closed": 514948, "certified": 579449,
+                    "exhausted": 248053},
+    "inter_pos_4": {"closed": 614749, "certified": 579449,
+                    "exhausted": 248053},
+    "inter_pos_8": {"closed": 830710, "certified": 579449,
+                    "exhausted": 248053},
+    "inter_pos_16": {"closed": 1017393, "certified": 579449,
+                     "exhausted": 248053},
+    "inter_pos_32": {"closed": 1073154, "certified": 579449,
+                     "exhausted": 248053},
+    "tsmi_neg_1": {"closed": 462186, "certified": 229271,
+                   "exhausted": 228108},
+    "tsmi_neg_2": {"closed": 472287, "certified": 229271,
+                   "exhausted": 228108},
+    "tsmi_neg_4": {"closed": 531597, "certified": 229271,
+                   "exhausted": 228108},
+    "tsmi_neg_8": {"closed": 604624, "certified": 229271,
+                   "exhausted": 228108},
+    "tsmi_neg_16": {"closed": 627934, "certified": 229271,
+                    "exhausted": 228108},
+    "tsmi_neg_32": {"closed": 632327, "certified": 229271,
+                    "exhausted": 228108},
+    "tsmi_pos_1": {"closed": 459977, "certified": 229271,
+                   "exhausted": 228108},
+    "tsmi_pos_2": {"closed": 467398, "certified": 229271,
+                   "exhausted": 228108},
+    "tsmi_pos_4": {"closed": 523024, "certified": 229271,
+                   "exhausted": 228108},
+    "tsmi_pos_8": {"closed": 592632, "certified": 229271,
+                   "exhausted": 228108},
+    "tsmi_pos_16": {"closed": 614969, "certified": 229271,
+                    "exhausted": 228108},
+    "tsmi_pos_32": {"closed": 619063, "certified": 229271,
+                    "exhausted": 228108},
+}
+PIN_FLOORS = {"pub17": 1122179, "sound18": 812448,
+              "all22": 777516, "sound15": 812573}
+PIN_TSMI12_HINDSIGHT = 847223
+PIN_MENU_ALL22 = {"dm2": 1033852, "dm2_bucket": 830909,
+                  "g": 1049394, "wk": 862385, "g_wk": 858825}
+PIN_MENU_SOUND18_DB = 891317
+PIN_GROUPS = {"dm2": 11, "dm2_bucket": 76, "g": 10, "wk": 7,
+              "g_wk": 31}
+PIN_ARGMIN15 = {
+    "merged": 15374, "tsmhyb_neg": 5766, "tsmhyb_pos": 3914,
+    "tsmi_neg_1": 1695, "tsmi_neg_2": 173, "tsmi_neg_4": 261,
+    "tsmi_neg_8": 92, "tsmi_neg_16": 31, "tsmi_neg_32": 0,
+    "tsmi_pos_1": 666, "tsmi_pos_2": 232, "tsmi_pos_4": 341,
+    "tsmi_pos_8": 106, "tsmi_pos_16": 30, "tsmi_pos_32": 1,
+}
+PIN_ARGMIN15_TT = {
+    "certified": {"merged": 3, "tsmhyb_neg": 2836,
+                   "tsmhyb_pos": 1048, "tsmi_neg_1": 1057},
+    "closed": {"merged": 15371, "tsmhyb_neg": 2465,
+               "tsmhyb_pos": 2592, "tsmi_neg_1": 638,
+               "tsmi_neg_16": 31, "tsmi_neg_2": 173,
+               "tsmi_neg_4": 261, "tsmi_neg_8": 92,
+               "tsmi_pos_1": 666, "tsmi_pos_16": 30,
+               "tsmi_pos_2": 232, "tsmi_pos_32": 1,
+               "tsmi_pos_4": 341, "tsmi_pos_8": 106},
+    "exhausted": {"tsmhyb_neg": 465, "tsmhyb_pos": 274},
+}
+
+TSMI_VARIANTS = [(f, k) for f in ("neg", "pos") for k in K_GRID_M]
+
+VARS34 = (["merged", "ss_nf", "ss_pf", "hyb_nf", "hyb_pf"]
+          + ["inter_%s_%d" % (f, k)
+             for f in ("neg", "pos") for k in K_GRID_M]
+          + ["hybs_neg", "hybs_pos", "tsmhyb_neg", "tsmhyb_pos",
+             "tsm_merged"]
+          + ["tsmi_%s_%d" % (f, k)
+             for f in ("neg", "pos") for k in K_GRID_M])
+
+
+def measure_menu():
+    """Part O census driver: the same 229 published positions,
+    NONE pairs only, all 34 walk variants measured per pair with
+    per-pair soundness machine checks, per-group hindsight-best
+    menus at the five a-priori keys for eight variant families,
+    and the published aggregates pinned."""
+    nv = len(VARS34)
+    vidx = {v: i for i, v in enumerate(VARS34)}
+    INTER_IDX = [vidx["inter_%s_%d" % fk] for fk in TSMI_VARIANTS]
+    TSMI_IDX = [vidx["tsmi_%s_%d" % fk] for fk in TSMI_VARIANTS]
+    PUB17_IDX = ([vidx["merged"], vidx["ss_nf"], vidx["ss_pf"],
+                  vidx["hyb_nf"], vidx["hyb_pf"]] + INTER_IDX)
+    SOUND18_IDX = ([vidx["merged"]] + INTER_IDX
+                   + [vidx[v] for v in ("hybs_neg", "hybs_pos",
+                                        "tsmhyb_neg", "tsmhyb_pos",
+                                        "tsm_merged")])
+    ALL22_IDX = list(range(22))
+    SOUND15_IDX = ([vidx["merged"], vidx["tsmhyb_neg"],
+                    vidx["tsmhyb_pos"]] + TSMI_IDX)
+    SOUND30_IDX = SOUND18_IDX + TSMI_IDX
+    ALL34_IDX = list(range(nv))
+    CORE4_IDX = [vidx[v] for v in ("merged", "tsm_merged",
+                                   "tsmi_neg_1", "tsmi_pos_1")]
+    CORE6_IDX = (CORE4_IDX + [vidx["tsmhyb_neg"],
+                              vidx["tsmhyb_pos"]])
+    check(len(PUB17_IDX) == 17, "O pub17 size")
+    check(len(SOUND18_IDX) == 18, "O sound18 size")
+    check(len(ALL22_IDX) == 22, "O all22 size")
+    check(len(SOUND15_IDX) == 15, "O sound15 size")
+    check(len(SOUND30_IDX) == 30, "O sound30 size")
+    check(len(CORE4_IDX) == 4, "O core4 size")
+    check(len(CORE6_IDX) == 6, "O core6 size")
+    check(len(ALL34_IDX) == 34, "O all34 size")
+    FAMILIES = (("pub17", PUB17_IDX), ("sound18", SOUND18_IDX),
+                ("all22", ALL22_IDX), ("sound15", SOUND15_IDX),
+                ("sound30", SOUND30_IDX), ("core4", CORE4_IDX),
+                ("core6", CORE6_IDX), ("all34", ALL34_IDX))
+    tot = [0] * nv
+    tt_cost = {t: [0] * nv
+               for t in ("closed", "certified", "exhausted")}
+    tt_cnt = {"closed": 0, "certified": 0, "exhausted": 0}
+    floors = {fam: 0 for fam, _ in FAMILIES}
+    hind_tsmi12 = 0
+    argmin15 = {}
+    argmin15_tt = {t: {} for t in tt_cnt}
+    argmin30 = {}
+    argmin30_tt = {t: {} for t in tt_cnt}
+    groups = {k: {} for k in
+              ("dm2", "dm2_bucket", "g", "wk", "g_wk")}
+    # part P fold accumulators (position-level 5-fold CV)
+    N_FOLDS = 5
+    fold_groups = {f: {k: {} for k in
+                       ("dm2", "dm2_bucket", "g", "wk", "g_wk")}
+                   for f in range(N_FOLDS)}
+    fold_tot = [[0] * nv for _ in range(N_FOLDS)]
+    fold_none = [0] * N_FOLDS
+    pos_idx = 0
+    none_cnt = 0
+    pair_count = 0
+    unres_cnt = 0
+    exh_pairs = 0
+    exh_all_cert = 0
+    tsmi_exh_occ = 0
+
+    def validate(vname, w, walk_m, Dset, q1, q2):
+        check(w["closed"] == walk_m["closed"],
+              "O %s closed agreement" % vname)
+        if walk_m["closed"]:
+            check(w["cert"] is not None
+                  and verify_cert(Dset, q1, q2,
+                                  ("blocker", w["cert"][0],
+                                   w["cert"][1])),
+                  "O %s cert verify" % vname)
+        else:
+            check(w["hi"] == walk_m["hi"]
+                  and w["lo"] == walk_m["lo"],
+                  "O %s extremes agreement" % vname)
+
+    def process(D):
+        nonlocal none_cnt, pair_count, unres_cnt, hind_tsmi12
+        nonlocal exh_pairs, exh_all_cert, tsmi_exh_occ
+        nonlocal pos_idx
+        fold = pos_idx % N_FOLDS
+        pos_idx += 1
+        Dset = set(D)
+        occ = occ_grid(D)
+        dm2 = max(0, len(D) - 2)
+        for q1, q2 in combinations(D, 2):
+            pair_count += 1
+            if prune1(Dset, q1, q2)[0] != UNRESOLVED:
+                continue
+            unres_cnt += 1
+            dx, dy, v, d2, g = pair_geom(q1, q2)
+            info = lat_band(dx, dy)
+            hi_pts = [(q1[0] + bx, q1[1] + by)
+                      for (bx, by) in info["binders"]]
+            lo_pts = [(q1[0] + dx - bx, q1[1] + dy - by)
+                      for (bx, by) in info["binders"]]
+            if any(p in Dset for p in hi_pts):
+                continue
+            if any(p in Dset for p in lo_pts):
+                continue
+            none_cnt += 1
+            bk = d2_bucket(d2)
+            wk = w_bucket(info["t_hi"])
+            trace_m, walk_m = band_walk_trace(occ, q1, q2)
+            u_m = trace_m["term_cost"]
+            tt_m = trace_m["term_type"]
+            check(tt_m in ("closed", "certified", "exhausted"),
+                  "O merged term type valid")
+            tt_cnt[tt_m] += 1
+            costs = [0] * nv
+            costs[vidx["merged"]] = u_m
+            validate("merged", walk_m, walk_m, Dset, q1, q2)
+            # published SS walks (unsound boundary gap, pinned
+            # by totals; closed/extremes agreement checked)
+            for f, vn in (("neg", "ss_nf"), ("pos", "ss_pf")):
+                tr, w = split_walk_trace(occ, q1, q2, f)
+                check(tr["term_type"]
+                      in ("closed", "certified", "exhausted"),
+                      "O %s term type valid" % vn)
+                costs[vidx[vn]] = tr["term_cost"]
+                validate(vn, w, walk_m, Dset, q1, q2)
+            # published HYB walks
+            for f, vn in (("neg", "hyb_nf"), ("pos", "hyb_pf")):
+                tr, w = hybrid_walk_trace(occ, q1, q2, f)
+                check(tr["term_type"]
+                      in ("closed", "certified", "exhausted"),
+                      "O %s term type valid" % vn)
+                costs[vidx[vn]] = tr["term_cost"]
+                validate(vn, w, walk_m, Dset, q1, q2)
+            # published interleave walks
+            u_inter = {}
+            for f, k in TSMI_VARIANTS:
+                vn = "inter_%s_%d" % (f, k)
+                tr, w = inter_walk_trace(occ, q1, q2, f, k)
+                check(tr["term_type"] in ("closed", "certified"),
+                      "O %s term type valid" % vn)
+                u = tr["term_cost"]
+                u_inter[(f, k)] = u
+                costs[vidx[vn]] = u
+                validate(vn, w, walk_m, Dset, q1, q2)
+            # HYB-S (sound geometric) and TSM-HYB walks
+            u_hybs = {}
+            u_hyb = {}
+            for f in ("neg", "pos"):
+                tr, w = sound_hybrid_walk_trace(occ, q1, q2,
+                                                f, "geo")
+                check(tr["term_type"] in ("closed", "certified"),
+                      "O hybs_%s term type valid" % f)
+                u_g = tr["term_cost"]
+                u_hybs[f] = u_g
+                costs[vidx["hybs_%s" % f]] = u_g
+                validate("hybs_%s" % f, w, walk_m, Dset, q1, q2)
+                tr, w = sound_hybrid_walk_trace(occ, q1, q2,
+                                                f, "tsm")
+                check(tr["term_type"] in ("closed", "certified"),
+                      "O tsmhyb_%s term type valid" % f)
+                u_t = tr["term_cost"]
+                u_hyb[f] = u_t
+                costs[vidx["tsmhyb_%s" % f]] = u_t
+                validate("tsmhyb_%s" % f, w, walk_m, Dset, q1,
+                         q2)
+                check(u_t <= u_g, "O tsmhyb<=hybs %s" % f)
+            # TSM-MERGED walk
+            tr, w = tsm_merged_walk_trace(occ, q1, q2)
+            check(tr["term_type"]
+                  in ("closed", "certified", "exhausted"),
+                  "O tsm_merged term type valid")
+            u_tm = tr["term_cost"]
+            costs[vidx["tsm_merged"]] = u_tm
+            validate("tsm_merged", w, walk_m, Dset, q1, q2)
+            if walk_m["closed"]:
+                check(u_tm == u_m, "O tsm_merged closed cost")
+            else:
+                check(u_tm <= u_m, "O tsm_merged dominance")
+            # TSMI walks
+            u_ti = {}
+            tt_ti = {}
+            for f, k in TSMI_VARIANTS:
+                vn = "tsmi_%s_%d" % (f, k)
+                tr, w = tsm_inter_walk_trace(occ, q1, q2, f, k)
+                check(tr["term_type"] in ("closed", "certified"),
+                      "O %s term type valid" % vn)
+                if tr["term_type"] == "exhausted":
+                    tsmi_exh_occ += 1
+                u = tr["term_cost"]
+                u_ti[(f, k)] = u
+                tt_ti[(f, k)] = tr["term_type"]
+                costs[vidx[vn]] = u
+                validate(vn, w, walk_m, Dset, q1, q2)
+                check(u <= u_inter[(f, k)],
+                      "O tsmi <= inter same variant")
+            if tt_m == "exhausted":
+                exh_pairs += 1
+                if all(tt_ti[fk] == "certified"
+                       for fk in TSMI_VARIANTS):
+                    exh_all_cert += 1
+            # aggregation
+            check(sum(costs) > 0, "O cost vector nonzero")
+            for i, c in enumerate(costs):
+                tot[i] += c
+                tt_cost[tt_m][i] += c
+            for fam, idxs in FAMILIES:
+                floors[fam] += min(costs[i] for i in idxs)
+            hind_tsmi12 += min(costs[i] for i in TSMI_IDX)
+            # argmin15 (published first-winner order: merged,
+            # tsmhyb_neg, tsmhyb_pos, tsmi in TSMI_VARIANTS
+            # order)
+            cands15 = ([("merged", u_m),
+                        ("tsmhyb_neg", u_hyb["neg"]),
+                        ("tsmhyb_pos", u_hyb["pos"])]
+                       + [("tsmi_%s_%d" % fk, u_ti[fk])
+                          for fk in TSMI_VARIANTS])
+            best15 = min(u for _, u in cands15)
+            for vn, u in cands15:
+                if u == best15:
+                    argmin15[vn] = argmin15.get(vn, 0) + 1
+                    d = argmin15_tt[tt_m]
+                    d[vn] = d.get(vn, 0) + 1
+                    break
+            # argmin30 (first-winner over SOUND30_IDX order)
+            am30 = min(SOUND30_IDX, key=lambda i: costs[i])
+            vn30 = VARS34[am30]
+            argmin30[vn30] = argmin30.get(vn30, 0) + 1
+            d = argmin30_tt[tt_m]
+            d[vn30] = d.get(vn30, 0) + 1
+            # groups
+            for gname, keyv in (("dm2", dm2),
+                               ("dm2_bucket", (dm2, bk)),
+                               ("g", g), ("wk", wk),
+                               ("g_wk", (g, wk))):
+                e = groups[gname].get(keyv)
+                if e is None:
+                    e = [0] * nv
+                    groups[gname][keyv] = e
+                for i, c in enumerate(costs):
+                    e[i] += c
+            # part P fold accumulation
+            fold_none[fold] += 1
+            ft = fold_tot[fold]
+            for i, c in enumerate(costs):
+                ft[i] += c
+            for gname, keyv in (("dm2", dm2),
+                               ("dm2_bucket", (dm2, bk)),
+                               ("g", g), ("wk", wk),
+                               ("g_wk", (g, wk))):
+                e = fold_groups[fold][gname].get(keyv)
+                if e is None:
+                    e = [0] * nv
+                    fold_groups[fold][gname][keyv] = e
+                for i, c in enumerate(costs):
+                    e[i] += c
+
+    for n_occ in FILLS:
+        for seed in range(1, 21):
+            process(uniform_position(BOARD, n_occ, seed))
+        print("fill %d done" % n_occ, flush=True)
+    for name, order in (("cluster", CLUSTER_ORDER),
+                       ("rows", ROW_ORDER),
+                       ("checker", CHECKER_ORDER)):
+        for n_occ in (24, 48, 73):
+            process(ordered_position(order, n_occ))
+        print("family %s done" % name, flush=True)
+
+    # ---- pins (published aggregates) ----
+    check(pair_count == PIN_PAIRS, "O pairs pin")
+    check(unres_cnt == PIN_UNRES, "O unresolved pin")
+    check(none_cnt == PIN_NONE, "O none pin")
+    for t, val in PIN_TT_CNT.items():
+        check(tt_cnt[t] == val, "O tt cnt pin %s" % t)
+    for name, val in PIN_TOT.items():
+        check(tot[vidx[name]] == val,
+              "O %s total pin" % name)
+    for name, splits in PIN_TT_COST.items():
+        for t, val in splits.items():
+            check(tt_cost[t][vidx[name]] == val,
+                  "O %s tt cost pin %s" % (name, t))
+    for fam, val in PIN_FLOORS.items():
+        check(floors[fam] == val, "O floor %s pin" % fam)
+    check(hind_tsmi12 == PIN_TSMI12_HINDSIGHT,
+          "O tsmi12 hindsight pin")
+    for vn, val in PIN_ARGMIN15.items():
+        check(argmin15.get(vn, 0) == val,
+              "O argmin15 pin %s" % vn)
+    check(sum(argmin15.values()) == PIN_NONE,
+          "O argmin15 total pin")
+    for t, hist in PIN_ARGMIN15_TT.items():
+        for vn, val in hist.items():
+            check(argmin15_tt[t].get(vn, 0) == val,
+                  "O argmin15 tt pin %s/%s" % (t, vn))
+    check(tsmi_exh_occ == 0, "O tsmi exhausted zero")
+    check(exh_pairs == PIN_TT_CNT["exhausted"],
+          "O exhausted pair count pin")
+    check(exh_all_cert == PIN_TT_CNT["exhausted"],
+          "O exhausted all certified by tsmi pin")
+
+    # ---- menus (per-group hindsight-best single variant) ----
+    def menu(gdict, idxs):
+        total = 0
+        hist = {}
+        for keyv, sums in gdict.items():
+            best = min(idxs, key=lambda i: sums[i])
+            total += sums[best]
+            name = VARS34[best]
+            hist[name] = hist.get(name, 0) + 1
+        return total, hist
+
+    menus = {}
+    for gname in ("dm2", "dm2_bucket", "g", "wk", "g_wk"):
+        check(len(groups[gname]) == PIN_GROUPS[gname],
+              "O groups pin %s" % gname)
+        menus[gname] = {}
+        for fam, idxs in FAMILIES:
+            m, hist = menu(groups[gname], idxs)
+            menus[gname][fam] = {"total": m,
+                                 "argmin_hist": hist}
+    for gname, val in PIN_MENU_ALL22.items():
+        check(menus[gname]["all22"]["total"] == val,
+              "O menu all22 pin %s" % gname)
+    check(menus["dm2_bucket"]["sound18"]["total"]
+          == PIN_MENU_SOUND18_DB, "O menu sound18 db pin")
+    for gname in menus:
+        for fam in ("sound30", "all22", "sound18"):
+            check(menus[gname][fam]["total"]
+                  <= menus[gname]["pub17"]["total"],
+                  "O menu monotonic %s/%s" % (gname, fam))
+    check(menus["dm2_bucket"]["sound30"]["total"]
+          <= PIN_MENU_SOUND18_DB,
+          "O sound30 <= sound18 db")
+    merged_total = tot[vidx["merged"]]
+    floor30 = floors["sound30"]
+
+    def menu_out(m):
+        return {"menu_total": m,
+                "recoverable": merged_total - m,
+                "per_pair_residual": m - floor30}
+
+    res = {
+        "pairs": pair_count, "unresolved": unres_cnt,
+        "none": none_cnt,
+        "variants": VARS34,
+        "families": {fam: [VARS34[i] for i in idxs]
+                     for fam, idxs in FAMILIES},
+        "totals": {name: tot[vidx[name]] for name in VARS34},
+        "merged_tt_cnt": tt_cnt,
+        "tt_cost": {name: {t: tt_cost[t][vidx[name]]
+                           for t in tt_cnt}
+                    for name in VARS34},
+        "floors": {fam: floors[fam] for fam, _ in FAMILIES},
+        "tsmi12_hindsight": hind_tsmi12,
+        "argmin15": argmin15,
+        "argmin15_by_merged_tt": argmin15_tt,
+        "argmin30": argmin30,
+        "argmin30_by_merged_tt": argmin30_tt,
+        "menus": menus,
+        "menu_decomposition_sound30": {
+            gname: menu_out(menus[gname]["sound30"]["total"])
+            for gname in menus},
+        "menu_deltas": {
+            gname: {
+                "sound30_minus_sound18":
+                    menus[gname]["sound30"]["total"]
+                    - menus[gname]["sound18"]["total"],
+                "sound18_minus_all22":
+                    menus[gname]["sound18"]["total"]
+                    - menus[gname]["all22"]["total"],
+                "core6_minus_sound30":
+                    menus[gname]["core6"]["total"]
+                    - menus[gname]["sound30"]["total"],
+                "core4_minus_sound30":
+                    menus[gname]["core4"]["total"]
+                    - menus[gname]["sound30"]["total"]}
+            for gname in menus},
+        "floor_deltas": {
+            "sound30_minus_sound18":
+                floors["sound30"] - floors["sound18"],
+            "sound30_minus_all22":
+                floors["sound30"] - floors["all22"],
+            "sound30_minus_sound15":
+                floors["sound30"] - floors["sound15"]},
+        "exhausted_pairs": exh_pairs,
+        "exhausted_all_certified": exh_all_cert,
+        "tsmi_exhausted_occurrences": tsmi_exh_occ,
+    }
+
+    # ---- part P: position-level 5-fold cross-validation ----
+    check(pos_idx == 229, "P position count")
+    check(sum(fold_none) == PIN_NONE, "P fold none sum pin")
+    for f in range(N_FOLDS):
+        for gname in ("dm2", "dm2_bucket", "g", "wk", "g_wk"):
+            gsum = 0
+            for sums in fold_groups[f][gname].values():
+                for i in range(nv):
+                    gsum += sums[i]
+            check(gsum == sum(fold_tot[f]),
+                  "P fold %d %s sum consistency" % (f, gname))
+    cv = {}
+    for gname in ("dm2", "dm2_bucket", "g", "wk", "g_wk"):
+        cv[gname] = {}
+        all_keys = sorted(groups[gname].keys(), key=repr)
+        for fam, idxs in FAMILIES:
+            cv_menu = 0
+            cv_oracle_menu = 0
+            empty_train = 0
+            pick_hist = {f: {} for f in range(N_FOLDS)}
+            for f in range(N_FOLDS):
+                train = [g for g in range(N_FOLDS) if g != f]
+                test_g = fold_groups[f][gname]
+                for keyv in all_keys:
+                    te = test_g.get(keyv)
+                    if te is None:
+                        continue
+                    tr = [0] * nv
+                    for g in train:
+                        e = fold_groups[g][gname].get(keyv)
+                        if e is not None:
+                            for i in idxs:
+                                tr[i] += e[i]
+                    if not any(tr[i] for i in idxs):
+                        empty_train += 1
+                    pick = min(idxs, key=lambda i: tr[i])
+                    cv_menu += te[pick]
+                    name = VARS34[pick]
+                    pick_hist[f][name] = \
+                        pick_hist[f].get(name, 0) + 1
+                    oracle = min(idxs, key=lambda i: te[i])
+                    cv_oracle_menu += te[oracle]
+            cv_single = 0
+            cv_oracle_single = 0
+            for f in range(N_FOLDS):
+                train = [g for g in range(N_FOLDS) if g != f]
+                tr = [0] * nv
+                for g in train:
+                    for i in idxs:
+                        tr[i] += fold_tot[g][i]
+                pick = min(idxs, key=lambda i: tr[i])
+                cv_single += fold_tot[f][pick]
+                oracle = min(idxs, key=lambda i: fold_tot[f][i])
+                cv_oracle_single += fold_tot[f][oracle]
+            check(cv_menu >= cv_oracle_menu,
+                  "P cv_menu >= oracle %s/%s" % (gname, fam))
+            check(cv_single >= cv_oracle_single,
+                  "P cv_single >= oracle %s/%s" % (gname, fam))
+            cv[gname][fam] = {
+                "cv_menu": cv_menu,
+                "cv_single": cv_single,
+                "cv_oracle_menu": cv_oracle_menu,
+                "cv_oracle_single": cv_oracle_single,
+                "in_sample_menu": menus[gname][fam]["total"],
+                "in_sample_single": min(tot[i] for i in idxs),
+                "menu_inflation": cv_menu
+                    - menus[gname][fam]["total"],
+                "single_inflation": cv_single
+                    - min(tot[i] for i in idxs),
+                "menu_oos_advantage": cv_single - cv_menu,
+                "empty_train_groups": empty_train,
+                "fold_pick_hist": pick_hist,
+            }
+    part_p = {
+        "folds": N_FOLDS,
+        "fold_none": fold_none,
+        "positions": pos_idx,
+        "cv": cv,
+    }
+    return {"part_o": res, "part_p": part_p}
+
+
+def main():
+    os.makedirs("output", exist_ok=True)
+    print("TSMI-CV measure start", flush=True)
+    out = measure_menu()
+    res = out["part_o"]
+    log = {"part_o": res, "part_p": out["part_p"],
+           "checks": CHECKS, "failures": len(FAILS)}
+    with open("output/tsmicv-log.json", "w",
+              encoding="utf-8") as fh:
+        json.dump(log, fh, sort_keys=True, indent=1)
+        fh.write("\n")
+    print("pairs %d unresolved %d none %d"
+          % (res["pairs"], res["unresolved"], res["none"]),
+          flush=True)
+    print("floors: %s" % json.dumps(res["floors"],
+                                    sort_keys=True), flush=True)
+    print("floor deltas: %s"
+          % json.dumps(res["floor_deltas"], sort_keys=True),
+          flush=True)
+    print("tsmi12 hindsight %d" % res["tsmi12_hindsight"],
+          flush=True)
+    for gname in ("dm2_bucket", "dm2", "g", "wk", "g_wk"):
+        print("menus %s: %s"
+              % (gname,
+                 json.dumps({fam:
+                             res["menus"][gname][fam]["total"]
+                             for fam in res["menus"][gname]},
+                            sort_keys=True)), flush=True)
+    pp = out["part_p"]
+    print("fold none: %s" % json.dumps(pp["fold_none"],
+                                       sort_keys=True),
+          flush=True)
+    for gname in ("dm2_bucket", "dm2", "g", "wk", "g_wk"):
+        print("cv %s: %s"
+              % (gname,
+                 json.dumps({fam: {
+                     "cv_menu": pp["cv"][gname][fam]["cv_menu"],
+                     "cv_single":
+                         pp["cv"][gname][fam]["cv_single"],
+                     "in_menu":
+                         pp["cv"][gname][fam]["in_sample_menu"],
+                     "in_single":
+                         pp["cv"][gname][fam]["in_sample_single"]}
+                     for fam in pp["cv"][gname]},
+                    sort_keys=True)), flush=True)
+    if FAILS:
+        print("TSMICV_FAIL checks=%d failures=%d"
+              % (CHECKS, len(FAILS)), flush=True)
+        for lab in FAILS[:20]:
+            print("  " + lab, flush=True)
+        sys.exit(1)
+    print("TSMICV_OK checks=%d failures=0" % CHECKS)
+
+
+if __name__ == "__main__":
+    main()

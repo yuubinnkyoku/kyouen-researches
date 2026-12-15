@@ -124,8 +124,13 @@ tsmhyb×2 + tsm_merged の 18 変種）891,317 をどれだけ
   到達不可。
 - 次課題: (a) core4/sound30 メニューの CV 検証（K2394 の
   nested CV 手法を core4 表へ適用・in-sample 選択の
-  過適応を定量・census 内で測定可能）。(b) K2401(d)/
-  K2403(b) phase-2 fin 待ち設計（exhausted 739 ペアの
-  cert bound による早期認証・census 内測定可能）。(c) 実
-  df-pn 探索局面での core4 表再フィット（mount 必須・
-  K2401(a)/K2403(a) と統合）。
+  過適応を定量・census 内で測定可能）【→ K2408 で決着:
+  fineキー(dm2,d2bucket)は+0.5%の楽観のみで汎化（sound30
+  cv_menu 885,600・OOS利得はin-sample利得の86.5%を保持）。
+  粗キー(dm2)の単一順序へのin-sample優位（sound30 −106）は
+  CV下で反転（+316）し粗キーのdeployable選択は単一
+  tsmi_pos_1。メニュー間優位（TSMI系 vs sound18）はCV後も
+  不変】。(b) K2401(d)/K2403(b) phase-2 fin 待ち設計
+  （exhausted 739 ペアの cert bound による早期認証・
+  census 内測定可能）。(c) 実 df-pn 探索局面での core4 表
+  再フィット（mount 必須・K2401(a)/K2403(a) と統合）。
