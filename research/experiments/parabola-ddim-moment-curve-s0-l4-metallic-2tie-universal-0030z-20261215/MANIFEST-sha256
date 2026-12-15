@@ -1,0 +1,14 @@
+# MANIFEST-sha256: metallic-2tie-universal kit (s0 0030z, 2026-12-15)
+# Verifier: stdlib-only, deterministic, no timestamps. 3 runs byte-identical
+# (run1/2/3.log and tm2-log.json sha256-identical across runs; .err empty).
+# Verdict: TIE2METAL_OK checks=81216 failures=0
+
+f3f3f499c50d28961a161b0c102b64b2b76e1633c45849ca31dff66f48d8674b  scripts/metallic_2tie_universal.py
+e49e4ce4294d753b34191baaf574b79c603c894f516b8a41005d190535558e90  README.md
+8e396538a03cf821b6b0523bf28634975ed547084cd9108435a43411e3fe621c  output/run1.log
+8e396538a03cf821b6b0523bf28634975ed547084cd9108435a43411e3fe621c  output/run2.log
+8e396538a03cf821b6b0523bf28634975ed547084cd9108435a43411e3fe621c  output/run3.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/run1.err
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/run2.err
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/run3.err
+a2741c58f6de0a90d440f52efb7a2805134e7247a89ddc772c75c8ca0df62be3  output/tm2-log.json
