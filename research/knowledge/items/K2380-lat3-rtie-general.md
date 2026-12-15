@@ -70,7 +70,7 @@ K2376/K2377/K2379と同じ: exact r-tie = 境界にちょうどr個の格子点�
    **censusによる完全一致**: PYR(1,1,1)⊕Zで
    ach = {2,3,4,5}∪{4,6,8,10} = {2,3,4,5,6,8,10}が予測通り厳密に
    再現（MONOTONE+PRODUCT-DOUBLINGで過不足なし）。
-   【→ K2381: 任意因子の直和で等号が成立（PRODUCT-ACH
+   【→ K2383: 任意因子の直和で等号が成立（PRODUCT-ACH
    ach(L1⊕L2)={r1·r2}完全決定）・MONOTONE(r·1)と
    PRODUCT-DOUBLING(r·2^m)はその特殊例】
 6. **RECT-POWERS（手証明）**: 直交基底のrank-n格子（矩形格子）の
@@ -194,7 +194,7 @@ census結果（ach・全て完全決定）:
   (c) **rank-4の残り値**: 12=6·2（FCC⊕Z等のcensus）・9,15の
       可能性。ach(4)の完全決定にはD4・A4・A4*等の代表格子censusを
       L-type理論で束ねる必要がある。
-      【→ K2381: PRODUCT-ACHで9=3·3（A2⊕A2）・12=6·2（FCC⊕Z）=
+      【→ K2383: PRODUCT-ACHで9=3·3（A2⊕A2）・12=6·2（FCC⊕Z）=
       3·4（A2⊕L_e）を決着。15=3·5は因子rank和2+3=5でrank-4では
       分解経由不達成（rank-5で達成）。rank-4残りopenは
       {7,11,13,14,15}で全て非分解経由】

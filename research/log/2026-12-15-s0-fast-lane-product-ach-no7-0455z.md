@@ -1,4 +1,4 @@
-# 2026-12-15 s0 fast lane: product-ach + lat3-no7-partial (K2381, K2382)
+# 2026-12-15 s0 fast lane: product-ach + lat3-no7-partial (K2383, K2382)
 
 04:55Z開始。前回0412zセッション（K2380出版）に続き、K2380次課題
 (a) rank-3のr=7・(c) rank-4残り値に着手した。
@@ -6,14 +6,14 @@
 ## 判断
 
 - 最新main確認: HEAD 6521a2d1（放物線レーンのrace-merge・04:20Z）。
-  K2380が最新item・K2381/K2382はパス直撃で空きを確認。
+  K2380が最新item・K2381/K2382はパス直撃で空き確認（パス検査のみで番号検査を怠った。K2381番号は長期レーンbandwalkと衝突し後述の追記でK2383へ改名）。
 - 次課題(c)の9・12は「直交直和のach」の一般定理（PRODUCT-ACH）で
   即決着できると判断。r=7側は7頂点Delaunay胞の型排除が
   最も情報価値が高いと判断（11×11巨大探索は別レーン）。
 
 ## 実施内容
 
-1. **K2381 PRODUCT-ACH（手証明）**: L=L1⊕L2 ⟹
+1. **K2383 PRODUCT-ACH（手証明）**: L=L1⊕L2 ⟹
    ach(L)={r1·r2: ri∈ach(Li)∪{1}}−{1} の完全決定。(⊇) 積witness・
    (⊆) min-of-sum分解（on集合は常に積構造）。K2380のMONOTONE・
    PRODUCT-DOUBLINGを統一し等号に強化。系: **9,12 ∈ ach(4)**
@@ -41,7 +41,7 @@
    byte-identical・stderr空・~0.1秒/run）。両kit stdlibのみ・
    Fraction・float不使用・決定論的LCG・MANIFEST-sha256付き。
 4. **出版**: kit 2式（experiments/{product-ach,lat3-no7-partial}-
-   0455z-20261215/）+ K2381/K2382 item + K2380のPRODUCT-DOUBLING
+   0455z-20261215/）+ K2383/K2382 item + K2380のPRODUCT-DOUBLING
    節・次課題(a)(c)へマーカー3件。
 
 ## 開発中バグ（開示・誤PASSなし）
@@ -72,3 +72,30 @@
   L-type（A4・A4*等）代表格子censusが必要。
 - 並走レーン活発（放物線レーンが毎分push）。push直前にHEAD・
   K番号再確認（今回はpush直前に再取得してraceを確認する）。
+
+## 追記（出版後・番号衝突の解決）
+
+出版後のfetch-backで**番号衝突**を発見: 長期レーン0445zセッションが
+本セッション開始（04:55Z・当時HEAD 6521a2d1）直後に
+`K2381-band-endpoint-walk.md`（BANDWALK・commit d50381c3）を出版済み
+だった。本セッションの空き確認は「K2381-product-ach.mdというパスが
+存在しない」ことしか検査しておらず、**K番号そのものの使用を最近
+コミットのファイル一覧で確認していなかった**（K2378セッションの
+教訓の再発）。0330zセッションの先例（後出版側が改名）に従い、
+本セッションのitemを**K2381 → K2383に改名**した:
+
+- `research/knowledge/items/K2381-product-ach.md` を削除し
+  `K2383-product-ach.md` を追加（idのみ変更・内容は不変）。
+- K2380の接続マーカー2件（PRODUCT-ACH節・次課題(c)）を
+  【→ K2383】に更新（次課題(a)のK2382マーカーは不変）。
+- session log（本文）のK2381参照をK2383に更新。
+- product-ach kit READMEのitem参照を（K2383）に更新し
+  MANIFEST-sha256のREADME行を再計算。
+- K2382（LAT3-NO7-PARTIAL）は衝突なし（他レーンのK2382出版なし・
+  最近コミットで確認）。
+
+**教訓（K2378/0330z教訓の再確認・強化）**: K番号の空き確認は
+「自分が使う予定のファイル名のパス直撃」でなく、**push直前の最近
+コミット一覧でK23xx番号の使用全体をスキャン**すること。並走
+レーンは毎分pushするため、セッション開始時点の確認だけでは
+不十分（本セッションは開発~30分+検証中に長期レーンが出版）。
