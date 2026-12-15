@@ -30,6 +30,9 @@ relations:
 - type: verifies
   target: K2126
   note: "8複体の H_*(C) の捻れ無しを使う。本項の行では H_*(C^H) は捻れを持つので、条件つき定理の仮定が corpus で破れることを示す実例になる"
+- type: related
+  target: K2467
+  note: "本項が残した問い（仮定を弱められるか）への回答。exp(tor H_k(C_H)) | |H| は格子複体一般では偽（H=C_2 の反例2件）。移送が無条件に与えるのは t s = |H| の側だけで、盤の上の |H| 上界は 1728 倍緩い。Z/9 対 Z/6 は round 106 でゲージ因子 2/3 として同定された"
 artifacts:
 - path: research/experiments/w3q-invariant-complex-20261216/inv.py
   role: solver

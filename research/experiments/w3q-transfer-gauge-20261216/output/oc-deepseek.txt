@@ -1,0 +1,19 @@
+[0m
+> orchestrator · deepseek-v4.1-flash-free
+PASS
+Convention: matrices act on column vectors; rows=target basis, columns=source basis. Checked Claim 1 by \(t_{k-1}A=d^Ht_k\) and dead columns \(=0\); Claim 2 by \(|O|A[W][O]=|W|d^H[W][O]\).
+
+Ex1 (non-free, orbit sizes \(2\to1\)): \(H=C_2\), \(v_2\) fixed, \(v_0\leftrightarrow v_1\), edges \(e_0=[v_2,v_0]\), \(e_1=[v_2,v_1]\).
+Coinv bases \(C_0:([v_2],[v_0])\), \(C_1:([e_0])\); inv bases \(C^H_0:(v_2,x_V)\), \(C^H_1:(x_E)\).
+A=[[-1],[1]]; dH=[[-2],[1]]; t0=[[2,0],[0,1]]; t1=[[1]].
+Claim1: t0*A=[[-2],[1]]=dH*t1. Claim2: 2A=[[-2],[2]], diag(1,2)dH=[[-2],[2]].
+
+Ex2 (non-free; source/target sizes \(2\to1,2\); dead edge): \(H=C_2\), \(c\) fixed, \(p\leftrightarrow q\), \(a=[c,p]\), \(b=[c,q]\), \(d=[p,q]\) dead.
+Coinv bases \(C_0:([c],[p])\), \(C_1:([a],[d])\) with \(2[d]=0\); inv bases \(C^H_0:(c,x_P)\), \(C^H_1:(x_A)\) only.
+A=[[-1,0],[1,0]]; dH=[[-2],[1]]; t0=[[2,0],[0,1]]; t1=[[1,0]].
+Claim1: t0*A=[[-2,0],[1,0]]=dH*t1; dead column \(t_1[d]=0\). Claim2 on live column: 2[-1,1]^T=[-2,2]^T=diag(1,2)[-2,1]^T.
+
+Ex3 (non-free, orbit sizes \(3\to1\)): \(H=C_3\), \(c\) fixed, \(p,q,r\) cyclic, edges \(a=[c,p],b=[c,q],e=[c,r]\).
+Coinv bases \(C_0:([c],[p])\), \(C_1:([a])\); inv bases \(C^H_0:(c,x_P)\), \(C^H_1:(x_E)\).
+A=[[-1],[1]]; dH=[[-3],[1]]; t0=[[3,0],[0,1]]; t1=[[1]].
+Claim1: t0*A=[[-3],[1]]=dH*t1. Claim2: 3A=[[-3],[3]], diag(1,3)dH=[[-3],[3]].

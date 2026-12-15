@@ -1,0 +1,11 @@
+[0m
+> orchestrator · muse-ember-1.1-free
+- Smallest counterexample: $H=1$, $|H|=1$; $C_1=C_0=\mathbb Z$, $d_1=\times2$, $C_k=0$ else.
+- $\mathbb ZH=\mathbb Z$, action trivial, $C_H=C^H=C$; $H_0(C_H)=\mathbb Z/2$.
+- $\exp(\mathrm{tor}\,H_0(C_H))=2\nmid1=|H|$, so Claim C is false.
+- For $x=1\bmod2$: $\mathrm{ord}(x)=2$; $t=\mathrm{id}$, $t_*x=x$, $\mathrm{ord}(t_*x)=2$.
+- Claim B survives: $2\mid1\cdot2$ (in general $|H|x=s_*t_*x$ gives B).
+- Nontrivial/free variant: $H=C_2=\langle\tau\rangle$, $C_1=C_0=\mathbb Z[H]$, $d(a)=a(2+\tau)$.
+- Coinvariants: $\mathbb Z\xrightarrow{\times3}\mathbb Z$, $H_0=\mathbb Z/3$, $\exp=3\nmid2=|H|$.
+- Fixed chains $\mathbb Z N$, $N=1+\tau$, $d(N)=3N$; $t_*$ sends generator to generator.
+- There $\mathrm{ord}(x)=3$, $\mathrm{ord}(t_*x)=3$, $|H|=2$, and $3\mid2\cdot3$: B survives.

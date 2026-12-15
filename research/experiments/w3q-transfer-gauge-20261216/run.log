@@ -1,0 +1,49 @@
+doily   M     G       |H|=720    live=1  checked=0      unequal=0     B_nonzero=0  fail=0 skipped=4
+doily   M     Sylow2  |H|=16     live=4  checked=11     unequal=8     B_nonzero=0  fail=0 skipped=2
+doily   M     Sylow3  |H|=9      live=8  checked=38     unequal=14    B_nonzero=0  fail=0 skipped=0
+doily   M     Sylow5  |H|=5      live=12 checked=76     unequal=1     B_nonzero=0  fail=0 skipped=0
+doily   delta G       |H|=720    live=1  checked=0      unequal=0     B_nonzero=0  fail=0 skipped=4
+doily   delta Sylow2  |H|=16     live=4  checked=11     unequal=8     B_nonzero=0  fail=0 skipped=2
+doily   delta Sylow3  |H|=9      live=12 checked=46     unequal=16    B_nonzero=0  fail=0 skipped=0
+doily   delta Sylow5  |H|=5      live=16 checked=88     unequal=1     B_nonzero=0  fail=0 skipped=0
+GQ(2,4) M     G       |H|=51840  live=1  checked=0      unequal=0     B_nonzero=0  fail=0 skipped=5
+GQ(2,4) M     Sylow2  |H|=128    live=4  checked=15     unequal=12    B_nonzero=2  fail=0 skipped=0
+GQ(2,4) M     Sylow3  |H|=81     live=16 checked=86     unequal=34    B_nonzero=0  fail=0 skipped=0
+GQ(2,4) M     Sylow5  |H|=5      live=216 checked=1838   unequal=12    B_nonzero=0  fail=0 skipped=0
+GQ(2,4) delta G       |H|=51840  live=1  checked=0      unequal=0     B_nonzero=0  fail=0 skipped=5
+GQ(2,4) delta Sylow2  |H|=128    live=4  checked=15     unequal=12    B_nonzero=2  fail=0 skipped=0
+GQ(2,4) delta Sylow3  |H|=81     live=16 checked=102    unequal=36    B_nonzero=0  fail=0 skipped=0
+GQ(2,4) delta Sylow5  |H|=5      live=216 checked=2054   unequal=13    B_nonzero=0  fail=0 skipped=0
+W(3,3)  M     G       |H|=25920  live=2  checked=4      unequal=2     B_nonzero=2  fail=0 skipped=2
+W(3,3)  M     Sylow2  |H|=64     live=216 checked=2935   unequal=101   B_nonzero=3  fail=0 skipped=0
+W(3,3)  M     Sylow3  |H|=81     live=192 checked=2382   unequal=283   B_nonzero=0  fail=0 skipped=0
+W(3,3)  M     Sylow5  |H|=5      live=2768 checked=39544  unequal=8     B_nonzero=0  fail=0 skipped=0
+W(3,3)  delta G       |H|=25920  live=2  checked=5      unequal=3     B_nonzero=2  fail=0 skipped=2
+W(3,3)  delta Sylow2  |H|=64     live=216 checked=2942   unequal=104   B_nonzero=3  fail=0 skipped=0
+W(3,3)  delta Sylow3  |H|=81     live=192 checked=2394   unequal=289   B_nonzero=0  fail=0 skipped=0
+W(3,3)  delta Sylow5  |H|=5      live=2768 checked=39616  unequal=8     B_nonzero=0  fail=0 skipped=0
+H(3,4)  M     G       |H|=51840  live=2  checked=3      unequal=2     B_nonzero=1  fail=0 skipped=7
+H(3,4)  M     Sylow2  |H|=128    live=192 checked=2286   unequal=400   B_nonzero=6  fail=0 skipped=1
+H(3,4)  M     Sylow3  |H|=81     live=312 checked=4484   unequal=501   B_nonzero=0  fail=0 skipped=0
+H(3,4)  M     Sylow5  |H|=5      live=4464 checked=73030  unequal=0     B_nonzero=0  fail=0 skipped=0
+H(3,4)  delta G       |H|=51840  live=3  checked=5      unequal=3     B_nonzero=1  fail=0 skipped=7
+H(3,4)  delta Sylow2  |H|=128    live=282 checked=3508   unequal=577   B_nonzero=6  fail=0 skipped=1
+H(3,4)  delta Sylow3  |H|=81     live=462 checked=6560   unequal=556   B_nonzero=0  fail=0 skipped=0
+H(3,4)  delta Sylow5  |H|=5      live=6844 checked=107362 unequal=9     B_nonzero=0  fail=0 skipped=0
+{
+ "b_block_failures": 28,
+ "c_block_failures": 0,
+ "degrees": 142,
+ "det_failures": 0,
+ "det_skipped_rows": 0,
+ "divisibility_failures": 0,
+ "entries": 291440,
+ "gauge_failures": 0,
+ "homology_rows": 18,
+ "pairs": 152289157,
+ "rows": 32,
+ "skipped_degrees": 42,
+ "transfer_failures": 0,
+ "unequal_sizes": 3013
+}
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w3q-transfer-gauge-20261216\output\gauge.json in 325.1s
