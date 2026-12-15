@@ -141,3 +141,36 @@ K2369 次課題 (a) を同一セッション内で決着。K2369 の証明が
   改名後に3回再実行で確認）。教訓: path 指定 list_commits は
   完全一致しか見ないため、K 番号の空き確認は knowledge/items に
   touch した最近のコミットのファイル一覧で行う必要がある。
+
+## 成果3（同一セッション追記）: K2372 PRIM-THIGH 原始ペア一般化
+
+K2371 次課題 (a)(b) を同一セッション内で決着。K2371 出版直後の
+再検討で、格子問題の並進不変性（p ↦ u = p−q1 で A = u·(u−d)・
+B = v·u は q1 非依存）と正規直交解 u₁（v·u₁ = 1・0 ≤ u₁·d < d²）
+に気づき、**(u₁, d) は原始 d に対して常に向き付き基底**である
+ことから、K2371 の basis 条件が格子値には不要だと判明。
+
+- **定理 PRIM-THIGH**: g = 1 の任意ペアで
+  **T₊^lat = (1/d² − d²ρ(1−ρ))/2**（ρ = σ₁/d²・σ₁ = u₁·d）、
+  binder = q1 + u₁（一意・ρ = 0 は2点タイ）、T₋^lat = −T₊^lat、
+  定義域非依存 O(1) 証明書、**値は d のみで決まる**（ペアの det
+  は格子値に無関係・335グループで確認）。
+- **系 TIE-ONLY-UNIT**: 2点タイ ⟺ d² = 1（ρ = 0 ⟺ u₁ ∥ v
+  ⟺ t·d² = 1）。**系 UNIT-RECOVER**: 全単位ペアで T₊ = ½
+  （K2368 UNIT-BAND の機構: d² = 1 がモジュラー参数を消す）。
+- **K2371 の「スコープ境界」主張は格子レベルで撤回**（非 basis
+  でも (u₁,d) 基底で同じ閉形式。残るのは D の行分解のみ）。
+  出版 mirror 44 行・fwd 68 行を d だけからの新経路で全行再現
+  （mirror で u₁ = conv_{n−2}・fwd で u₁ = t1）。
+- kit: research/experiments/prim-thigh-general-0330z-20261215/
+  （507ペア = rnd 300 + basis 100 + 単位 22 + 非basis 31 +
+  metallic 54。brute box 272实例が min/max・第二最小/最大まで
+  完全独立検証）。PRIMTHIGH_OK checks=330354 failures=0・
+  3回 byte-identical・~1.2s/run・float 不使用。開発中バグ2件を
+  開示（反射 binder の座標混起で kit 自身の brute が検出・
+  u₁ 探索の brute force を拡張ユークリッド互除法へ修正）。
+- 残務: g ≥ 2 の格子閉形式（行 t ∈ gZ・間隔 d/g・Z/g 間隔の
+  ディオファントス構造）、非 basis 定義域ブックキーピング、
+  IGPRUNE pruner への O(1) binder 証明書組み込み。
+  エピステミック状態は不変（11×11 UNKNOWN・verdicts 不消費・
+  check.py/build.py 未実行・開示どおり）。
