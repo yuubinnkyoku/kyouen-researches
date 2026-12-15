@@ -95,3 +95,41 @@ S := |conv_{n−2}|²、P := conv_{n−2}·conv_{n−1}（conv_{−1} := (0,1)
 - エピステミック状態: 11×11 空盤は UNKNOWN（不変）。verdicts
   不消費。check.py/build.py 未実行（repo checkout なし・開示）。
   パソコン到達不可（scheduled task 実行）。
+
+## 成果2（同一セッション追記）: K2370 UNIMOD-THIGH 一般化定理
+
+K2369 次課題 (a) を同一セッション内で決着。K2369 の証明が
+連続性と det = ±1 しか使わないことに着目し、**任意の向き付き
+基底ペア {q1, q2}（det(q1, q2) = −1）**への一般化を手証明。
+
+- **定理 UNIMOD-THIGH**: (q1, d) 基底で c = ⌊τ/d²⌋・ρ = τ/d² − c・
+  w = q1 − c·d・S = |w|²・P = w·d とおくと、**f の B > 0 側
+  格子全体最小値は (S−P)/2、binder は 2q1 − c·d（座標 (2, −c)、
+  ρ > 0 で一意・ρ = 0 で2点タイ）**。任意の定義域 D で
+  T₊(D) = (S−P)/2 ⟺ binder ∈ D——定義域非依存の O(1) 証明書。
+  m-反射より B < 0 側格子最大値は (P−S)/2。
+- **核となる新発見（K2369 L4 の撤廃）**: Diff 恒等式
+  Diff = x(xρ(1−ρ) − f(1−f)) = (x−1)(f − m/(x−1))² +
+  m·x·(x−1−m)/(x−1) ≥ 0（u = xρ = m+f）が**全 ρ ∈ [0,1) で
+  場合分けなしに非負**。行 x ≥ 2 の行最小値は精確な恒等式
+  rowmin − xA* = x(x−1)/d2 + d2·Diff/x を満たし、すべての
+  x ≥ 2 で厳密に正。K2369 の場合A/B二分と ρ ≤ ½ 補題は不要。
+- **統一包含**: K2366 BAND-FWD 上端（c = 0特殊情况・binder (2,0)）、
+  K2369 MIR-THIGH（c = C−1・w = conv_{n−2}・golden c = 1 は
+  relabel なし直接）、K2368 UNIT-BAND の det = −1 部分
+  （T₊ = ½・垂直 binder 2点タイ）がすべて一般定理の特殊情况。
+  出版 mirror 44 行・fwd 68 行を一般定理経由で完全再現。
+- **スコープ境界**: 非 basis ペア（det ∉ {±1}）では (A, B) が
+  index |det| 部分格子上のみを動き本手法が破綻——K2366 次課題
+  (b)（連続でない収束分数ペア）が難しい理由の機構解明。
+- kit: research/experiments/unimod-thigh-general-0330z-20261215/
+  （618 実例 = metallic 3族 156 + 単位基底 11 + 傾斜 11 +
+  高ρ 40 + seeded ランダム 400）。
+  UNIMODTHIGH_OK checks=563418 failures=0、3回 byte-identical、
+  ~1.4s/run、float 不使用。開発中バグ1件（part E の ρ = 0 タイ時
+  の反射 binder 除外漏れ）を初回成功実行前に発見・修正。
+- K2366・K2369 item に K2370 マーカー追記。
+- 残務: K2370 次課題 (a) 非 basis 部分格子問題（K2366 (b) 本体）、
+  (b) 単位ペア一般で T₊ = ½ が成り立つ機構、(c) K2368 (b) への
+  O(1) 証明書併用。エピステミック状態は不変（11×11 UNKNOWN・
+  verdicts 不消費・check.py/build.py 未実行・開示どおり）。
