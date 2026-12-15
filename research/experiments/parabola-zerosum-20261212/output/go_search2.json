@@ -2199,7 +2199,7 @@
   "n69": {
    "forbidden": 72220,
    "n": 69,
-   "note": "k<=3 exhausted-none (sound 128-bit solver); k=4..11 pending; greedy min size 15 gives s(69)<=15 (minimal69.json, verified); no size-14 in 267,152 greedy trials; exhaustion chain running with parasat3 256-bit solver (para69_sound.out)",
+   "note": "k<=4 exhausted-none (sound 128-bit solver); k=5..11 pending; greedy min size 15 gives s(69)<=15 (minimal69.json, verified); no size-14 in 267,152 greedy trials; exhaustion chain running with parasat3 256-bit solver (para69_sound.out)",
    "points": 139,
    "s": null,
    "s_exact": false,
@@ -2208,6 +2208,11 @@
      "exhausted": true,
      "found": false,
      "nodes": 276230
+    },
+    "4": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 8322964
     }
    },
    "witness_t_upper_bound": [
@@ -2231,7 +2236,7 @@
   "n70": {
    "forbidden": 75417,
    "n": 70,
-   "note": "k<=3 exhausted-none (sound 128-bit solver); k=4..11 pending; greedy min size 14 gives s(70)<=14 (minimal70.json, verified); no size-13 in 270,807 greedy trials; exhaustion chain running with parasat3 256-bit solver (para70_sound.out)",
+   "note": "k<=4 exhausted-none (sound 128-bit solver); k=5..11 pending; greedy min size 14 gives s(70)<=14 (minimal70.json, verified); no size-13 in 270,807 greedy trials; exhaustion chain running with parasat3 256-bit solver (para70_sound.out)",
    "points": 141,
    "s": null,
    "s_exact": false,
@@ -2240,6 +2245,11 @@
      "exhausted": true,
      "found": false,
      "nodes": 288286
+    },
+    "4": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 8813103
     }
    },
    "witness_t_upper_bound": [
@@ -2358,11 +2368,17 @@
   "n74": {
    "forbidden": 89149,
    "n": 74,
-   "note": "greedy min size 15 gives s(74)<=15 (minimal74.json, verified); no size-14 in 241,303 greedy trials; exhaustion chain running with parasat3 256-bit solver (para74_sound.out)",
+   "note": "k<=3 exhausted-none (sound 128-bit solver); k=4..11 pending; greedy min size 15 gives s(74)<=15 (minimal74.json, verified); no size-14 in 241,303 greedy trials; exhaustion chain running with parasat3 256-bit solver (para74_sound.out)",
    "points": 149,
    "s": null,
    "s_exact": false,
-   "searches": {},
+   "searches": {
+    "3": {
+     "exhausted": true,
+     "found": false,
+     "nodes": 340000
+    }
+   },
    "witness_t_upper_bound": [
     -73,
     -55,
@@ -2379,6 +2395,32 @@
     57,
     58,
     60
+   ]
+  },
+  "n75": {
+   "forbidden": 92825,
+   "n": 75,
+   "note": "greedy min size 15 gives s(75)<=15 (minimal75.json, verified); no size-14 in 221,432 greedy trials; exhaustion chain running with parasat3 256-bit solver (para75_sound.out)",
+   "points": 151,
+   "s": null,
+   "s_exact": false,
+   "searches": {},
+   "witness_t_upper_bound": [
+    -67,
+    -59,
+    -36,
+    -29,
+    -22,
+    -18,
+    15,
+    18,
+    28,
+    31,
+    35,
+    38,
+    44,
+    48,
+    56
    ]
   }
  }
