@@ -141,6 +141,19 @@ K2414 次課題 (a)・(b) の決着と (d) の部分回答。
   sign の分離条件（census 内で測定可能）。(b) 2 変種表
   {tsmxm, tsmixc_pos_2} の CV 測定——K2414 U1 枠組
   みで (dm2,d2,wk) 2 変種表の OOS 転移（census 内）。
+  【→ K2417 で決着: 2 変種表 CV
+   502,455 で OOS 利得の 89.0%
+   （21,007/23,615）を回収し
+   deployable。OOS 下では変種
+   追加が過適合で 4 変種表 CV
+   499,734 と出版順序 5 変種
+   prefix CV 499,111 が 13 変種
+   表 CV 499,847 を上回り OOS
+   最良は 5 変種 prefix。per-
+   fold train-greedy は fold 4
+   で neg_32 を誤選択して劣化
+   し実装順序は全 census から
+   事前固定が正しい】
   (c) 実 df-pn 探索局面での (dm2,d2,wk) 表の再フィッ
   ト（mount 必須・K2413(c)/K2414(c) と統合）。(d)
   closed 残差 45,917 の per-pair 試行シミュレーショ
