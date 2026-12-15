@@ -137,5 +137,26 @@ verbatim 再利用し、part T/U の per-pair record から part W
   K2416(c)/K2413(c)/K2414(c) と統合）。(c) closed 残差
   45,917 の per-pair 試行シミュレーション（K2416(d)
   と同課題・W2 floor は hindsight のみで per-pair 試
-  行の費用対効果は未測定）。(d) winner mask 56 通りの
+  行の費用対効果は未測定）。
+  【→ K2424 で決着: pair/cell 順の回収
+   曲線は集中が強い（90% が 5,257
+   ペア・94.1% が 200 cells）が、train
+   fold fitting による OOS cell
+   targeting は失敗（K=5 saving 203 vs
+   oracle 7,578・top-200 13,032 vs
+   45,515・train-fitted 残差 46,406）
+   =対象選定は hindsight 専攻で、表側
+   の key 細分化（wk 3-key で残差
+   41,571）のみが OOS safe】(d) winner mask 56 通りの
   幾何学的特徴付け（K2416(a) と同課題）。
+  【→ K2424 で決着: 56 mask 全ての tt
+   構成・k-span・特徴平均を K2422 と
+   独立に測定（first-winner 集中 neg_1
+   9,674・pos_1 6,641・(tsmxm) 単独
+   2,663 は全 closed）。cross-sign
+   3,538 は特徴分離不能（best 1D
+   dp2≥2: 3,230・best 2D d2≥8∧wk≤3:
+   3,249）。within-key 特徴 (g,nbd,dp2)
+   の per-pair 矩形 rule は per-group 表
+   に in-sample/OOS 両方で全面敗北
+   （m2 CV 513,510 vs 502,455）】

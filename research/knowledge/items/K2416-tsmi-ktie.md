@@ -151,6 +151,13 @@ K2414 次課題 (a)・(b) の決着と (d) の部分回答。
    same 22.8%・same の 51.3% は hi_d2_lo_wk）。
    K2416 V2 の tsmxm 両極化と同一の (d2, wk) 平面
    で interleave 族内の符号混合も特徴付けられる】
+  【→ K2424 で補完: cross-sign 3,538
+   ペアは特徴からの閾値 rule では分離不能
+   （best 1D dp2≥2 で誤分類 3,230・best 2D
+   d2≥8∧wk≤3 で 3,249・bk/cnt/d2 はゼロ
+   改善）=deployable な same/cross 事前判定
+   は census 内特徴からは存在しない（within-
+   key 矩形 rule も per-group 表に敗北）】
   (b) 2 変種表
   {tsmxm, tsmixc_pos_2} の CV 測定——K2414 U1 枠組
   みで (dm2,d2,wk) 2 変種表の OOS 転移（census 内）。
@@ -172,3 +179,14 @@ K2414 次課題 (a)・(b) の決着と (d) の部分回答。
   closed 残差 45,917 の per-pair 試行シミュレーショ
   ン——3 変種表 {tsmxm, pos_2, pos_16} 等での回収曲
   線（census 内で測定可能・K2414(d) の残り）。
+  【→ K2424 で決着: closed (dm2,d2) 残差
+   45,917 は pair 順で 90% が 5,257
+   ペア・cell 順で 94.1% が 200 cells
+   に集中（h>0 は 8,509 ペア・max 60）
+   するが、train fold から対象 cell は
+   特定不可（OOS top-200 saving 13,032
+   vs oracle 45,515・K=5 で 203 vs
+   7,578）=per-pair 試行の価値は
+   hindsight 専攻。表側は wk 3-key 化
+   で残差 41,571・m2 表 closed 残差
+   14,766】
