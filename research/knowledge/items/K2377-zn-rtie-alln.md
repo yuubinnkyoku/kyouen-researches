@@ -106,6 +106,13 @@ r-side分類（K2376）が単一の分解に統一される。
       の完全二分法・4-tie⟺直交基底の矩形・3-tie⟺六角Voronoi・
       2-tie=relevant vector・達成rは矩形{2,4}/六角{2,3}）。
       rank≥3は残る。】
+      【→ K2380 でrank≥3側の主要部を決着: FACE-REDUCTION（codim-k面
+      のon集合はランク≤k部分格子cosetの空内接配置・備考7の厳密化）・
+      PARITY-BOUND-ALL-LAT（任意ランクn格子でr≤2^n）・
+      RECT-POWERS（矩形格子rank-nのach={2^j}・本項目のZ^n版の
+      一般化）・PYRAMID-5（r=5）・PRODUCT-DOUBLING（ach(L⊕Z^m)⊇
+      2^m·ach(L)）・ach(3)⊇{2,3,4,5,6,8}（r=7のみopen）・
+      ach(4)∋10・D4={2,3,4,8}で16不達成。r=7の決着が残る。】
   (c) r人対戦のゲーム理論側（K2376(c)）: witness構造が
       k超立方体に確定したので、exact r-tieの「r人同着」
       witnessとしての十分条件を定義域幾何の条件として

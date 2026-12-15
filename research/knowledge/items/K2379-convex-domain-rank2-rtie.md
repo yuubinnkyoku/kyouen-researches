@@ -167,6 +167,12 @@ K2376(b)/K2377(a)の凸定義域側とK2377(b)のrank-2一般格子側を決着�
   (b) rank ≥ 3の一般格子: Delaunay胞の頂点数としてのr分類
       （K2377備考7のrank-3+側・直交基底格子は2^kのみ・
       それ以外の格子での達成rの集合は何か）。
+      【→ K2380 で主要部を決着: NONNEG-PAIRS・FACE-REDUCTION・
+      PARITY-BOUND-ALL-LAT（任意ランクn格子でr≤2^n）・
+      PYRAMID-5（r=5達成）・MONOTONE/PRODUCT-DOUBLING（r·2^m達成）・
+      RECT-POWERS（矩形格子一般へ拡張）・ach(3)⊇{2,3,4,5,6,8}で
+      r=7のみopen・ach(4)∋10・D4={2,3,4,8}で16不達成・
+      2D/3D/4D完全census（21格子）。r=7の決着が残る。】
   (c) r人対戦のゲーム理論側（K2376(c)/K2377(c)）: witness構造
       が単位正方形（凸D）・矩形/三角形（ランク2格子）に確定
       したので、「r人同着」witnessとしての十分条件を定義域
