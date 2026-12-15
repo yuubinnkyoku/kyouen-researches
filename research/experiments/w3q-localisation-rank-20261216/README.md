@@ -19,7 +19,7 @@ of both agrees for `q ∤ |H|`; and when `H_*(C)` is torsion-free all their tors
 supported on the primes of `|H|`.
 
 That makes two earlier measurements into corollaries: round 99's `rank` agreement 108/108
-(`K2402`) and round 86's `p`-primary Sylow rows (`K2115`).
+(`K2420`) and round 86's `p`-primary Sylow rows (`K2115`).
 
 ## What is false
 

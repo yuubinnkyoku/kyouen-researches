@@ -1,6 +1,6 @@
 ---
-id: K2403
-title: "局所化分裂定理: q ∤ |H| なら C^H⊗Z[1/q] ≅ C_H⊗Z[1/q]（平均化冪等元 e=N/|H|）— よって自由階数は任意の有限群 H で一致し、torsion の q 成分も一致する。K2402 の108/108とK2115のp-primaryはどちらも系。Sylow3/Sylow5 余不変行のうち12行76次数を初めて exact 計算（169ゲート違反0）し、階数加法性 rank H(C)=rank H(C^H)+rank H(C_H) が偽であることも doily 次数0 で確定"
+id: K2421
+title: "局所化分裂定理: q ∤ |H| なら C^H⊗Z[1/q] ≅ C_H⊗Z[1/q]（平均化冪等元 e=N/|H|）— よって自由階数は任意の有限群 H で一致し、torsion の q 成分も一致する。K2420 の108/108とK2115のp-primaryはどちらも系。Sylow3/Sylow5 余不変行のうち12行76次数を初めて exact 計算（全ゲート違反0）し、階数加法性 rank H(C)=rank H(C^H)+rank H(C_H) が偽であることも doily 次数0 で確定"
 kind: proposition
 status: proved
 topics: [geometry, verification]
@@ -23,7 +23,7 @@ relations:
   target: K2115
   note: "round 86 は Sylow 行の torsion が p のみであることを24行で観測した。本項の系(iii)はそれを定理にする: H_*(C) が torsion-free（round 84 が8複体で証明済み）なら、q ∤ |H| のとき C^H⊗Z[1/q] ≅ C_H⊗Z[1/q] かつ C⊗Z[1/q] ≅ C^H⊗Z[1/q] ⊕ ker N⊗Z[1/q] なので q-torsion は消える。数値は書き換えない"
 - type: extends
-  target: K2402
+  target: K2420
   note: "round 99 は2つの表の自由階数が108/108一致することを測定した。本項の系(i)はその測定を定理にする（任意の有限群 H で rank H_*(C^H) = rank H_*(C_H)）。同時に、素数を |H| の外に取れない場合に torsion が食い違いうる理由も与える"
 - type: related
   target: K2118
@@ -101,7 +101,7 @@ rank H_k(C^H)  =  rank H_k(C_H) .
 ```
 
 `rank` は `(x) Z[1/q]` で動かず、`q` は `|H|` の外から選べるので、これは `Z` 上の
-等式である。**K2402 が2つの独立なエンジンで測った108/108一致はこの系**であり、
+等式である。**K2420 が2つの独立なエンジンで測った108/108一致はこの系**であり、
 測定ではなく定理になる。
 
 **(ii) q 成分の一致.** `q ∤ |H|` なら `H_*(C^H)` と `H_*(C_H)` の `q` 準素成分は一致する。
