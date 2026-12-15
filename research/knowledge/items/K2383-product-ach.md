@@ -11,7 +11,7 @@ relations:
   - {type: depends_on, target: K2379, note: "A2類（非矩形rank-2）ach={2,3}・矩形ach={2,4}の既知値を因子入力として使用"}
   - {type: depends_on, target: K2377, note: "Z^nのach={2^j}（RECT-POWERS素のZ^n版）を因子入力として使用"}
   - {type: related, target: K2391, note: "ASCENT (r→r+1) はPRODUCT (r→r1·r2)・MONOTONEと独立の成長機構: 9=3·3（積）と9=8+1（ascent）の二重導出が一致・rank-4 open {11,13,14,15}は積/ascent/monotoneいずれでも到達不能（11,13は非分解・14=2·7は7∉ach(3)・15=3·5はrank 5必須）でrank-4直接胞構成のみが残る"}
-  - {type: related, target: K2393, note: "独立機械検証: rank-4分解可能格子5種（Z4・A2A2・Z2A2・ZA3・ZPYR）のVoronoi面censusが本定理の積予測と過不足なく一致（kit内ハードチェック）・11,14,15∈ach(4)は新格子D4Gの直接胞で決着しrank-4 openは{13}のみ"}
+  - {type: related, target: K2393, note: "独立機械検証: rank-4分解可能格子5種（Z4・A2A2・Z2A2・ZA3・ZPYR）のVoronoi面censusが本定理の積予測と過不足なく一致（kit内ハードチェック）・11,14,15∈ach(4)は新格子D4Gの直接胞で決着しrank-4 openは{13}のみ【K2395訂正: 撤回・真のach(D4G)={2,4,8,16}・rank-4 openは{11,13,14,15}】"}
 artifacts:
   - {path: research/experiments/product-ach-0455z-20261215/scripts/product_ach.py, role: verifier, note: "認証済み係数箱による完全空性+on集合検証・27 witness・6直和対×129〜136中心の積分解検証・census整合assert・stdlibのみ・float不使用・決定論的"}
   - {path: research/experiments/product-ach-0455z-20261215/output/product-ach-log.json, role: data, note: "PRODUCTACH_OK checks=334081 failures=0・3回byte-identical・stderr空"}

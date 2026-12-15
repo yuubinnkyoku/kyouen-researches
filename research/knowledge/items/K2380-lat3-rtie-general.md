@@ -13,7 +13,7 @@ relations:
   - {type: verifies, target: K2379, note: "RANK2-DICHOTOMYの値を独立実装（Voronoi面完全列挙ルート vs 丸め積・円辞書ルート）で再現: 矩形{2,4}・非矩形{2,3}・4-tie矩形構造・3-tie非鈍角構造"}
   - {type: verifies, target: K2377, note: "Z^nの値を独立実装で再現: Z²{2,4}・Z³{2,4,8}・Z⁴{2,4,8,16}（Voronoi面ルート・別実装）"}
   - {type: related, target: K2391, note: "ASCENT (SHIFT-APEX): MONOTONE・PRODUCTと独立の第3の成長機構 r∈ach(n−1)⟹r+1∈ach(n) が発見され、7∈ach(4)（rank-4 open {7,11,13,14,15}の初決着）・11,13,17∈ach(5)・14,19,21,33∈ach(6) が新規決着・rank-4 openは{11,13,14,15}へ"}
-  - {type: related, target: K2393, note: "rank-4代表12格子census LAT4-ACH-CENSUS: D4={2,3,4,8}を再現しD4*も同値（Voronoi 24-cell）・新格子D4G=D4+Z(¼⁴)で11,14,15∈ach(4)が決着しrank-4 openは{13}のみ・ach(4)⊇{2,…,12,14,15,16}"}
+  - {type: related, target: K2393, note: "rank-4代表12格子census LAT4-ACH-CENSUS: D4={2,3,4,8}を再現しD4*も同値（Voronoi 24-cell）・新格子D4G=D4+Z(¼⁴)で11,14,15∈ach(4)が決着しrank-4 openは{13}のみ・ach(4)⊇{2,…,12,14,15,16}【K2395訂正: D4Gのachとwitness 3,7,11,14,15はon-set窓バグのtruncation artifactで撤回・真のach(D4G)={2,4,8,16}・rank-4 openは{11,13,14,15}に戻る】"}
 artifacts:
   - {path: research/experiments/lat3-rtie-general-0412z-20261215/scripts/lat3_rtie.py, role: verifier, note: "認証済み候補箱+Voronoi胞反復成長+面完全列挙のcensus検証器・stdlibのみ・float不使用・決定論的"}
   - {path: research/experiments/lat3-rtie-general-0412z-20261215/output/lat3-rtie-log.json, role: data, note: "LAT3RTIE_OK checks=16241 failures=0・21格子のach・codim別r・3回byte-identical"}
@@ -119,7 +119,7 @@ K2376/K2377/K2379と同じ: exact r-tie = 境界にちょうどr個の格子点�
    rank-4のopen値: 7,9,12,14,15（12=6·2はFCC⊕Z系censusで判定可・
    14=7·2はr=7依存）。【→ K2383: 9=3·3・12=6·2で決着】【→ K2391:
    7決着（ascent）】【→ K2393: 11,14,15決着（D4G）→rank-4 openは
-   {13}のみ】
+   {13}のみ【K2395訂正: 撤回・rank-4 openは{11,13,14,15}に戻る】】
 10. **PYR-OFFCENTER（census観察）**: generic有理格子
     L = Z(1,0,0)+Z(0,1,0)+Z(1/3,1/5,1)（apexが単位正方形の中心から
     外れている）でもach ∋ 5（on集合: 底面単位正方形4点+apex
