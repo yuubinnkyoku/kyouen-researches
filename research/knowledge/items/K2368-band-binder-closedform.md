@@ -129,8 +129,14 @@ T₊ = min{f_p : B_p>0}）。正規化座標 ξ = (p−m)·d/d²、
       blocker ではなく q1 + conv_{n−2}（H が bbox を切る現象の
       別実例——fwd 側の (2,0) = 2·t1 と同じ「定義域内の構造点」
       が束ねる）。前向き側の blocker 視点との両側挟みは残課題。
-  (b) in-game 定義域（部分集合）での blocker 枝刈りの実効測定
-      （df-pn/coordinator への組込み・K2367 (b) の残り）。
+  (b) 【→ K2370 で決着】in-game 定義域（部分集合）での blocker
+      枝刈りの実効測定（df-pn/coordinator への組込み・
+      K2367 (b) の残り）。→ 229 合成局面（uniform fill
+      11水準×20 seed + 構造化3族）・568,836 ペア: reject
+      74.7%・false reject/avail 0・pipeline/naive 19.6%・
+      連続空領域（rows）では 0.022 でほぼ完全（BBOX-EMPTY
+      予測どおり）・交叉は ~90% fill。実 df-pn 探索局面での
+      測定は mount 有効セッションの残課題。
   (c) λ₀-MARGIN 則の成立条件の理論化の残り（K2367 (c)・
       K2366 (c)）: 原点 E-論法が成り立つ定義域の特徴づけ。
       bbox閉定義域では「原点がbinder ⟺ 原点が幾何的に隣接点/
