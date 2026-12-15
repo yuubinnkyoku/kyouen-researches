@@ -179,3 +179,4 @@ BigInt Frac・float不使用・自己sha256。
   ident_all=0件・u*が1/m²（奇数m²の逆数）となるペア0件。
   ⟹ 0 orth splits for ALL odd m≥3（12値census→全称格上げ）】
 - (e) (b,t)座標の偶数m側・D4dH変種（D4D-ALLMのcensusにあり）への適用。
+  【→ 決着: 偶数m側はK2427 Part E＋K2474（真射影on-set）。D4dH側はK2475（D4DH-ISOM）: T=H/2が直交involutionでT(D4dH_m)=D4d_mが全m≥2で格子同値（移送係数はm非依存の整数・m依存は係数1の対𝟙/m↔(2/m)e₁のみ）ゆえ全D4d定理がD4dHに移送され、D4D-ALLM kitの5値HERMITE_XCHECK census一致が全称的に説明された】

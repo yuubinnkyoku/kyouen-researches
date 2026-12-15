@@ -125,4 +125,5 @@ stderrは環境由来node [UNDICI-EHPA]警告のみ（PIDはrunごとに異な�
 - (a) K2469(a) 真射影統計の全称化（奇数側・本kitでは扱わず）。
 - (b) K2469(c) 胞f-vectorの明示的組合せ証明のkit内実装。
 - (c) D4dH変種（K2466のcensusにあり）への(b,t)座標適用（K2423(e)継承）。
+  【→ 決着: K2475（D4DH-ISOM）: T=H/2でT(D4dH_m)=D4d_m（全m・格子同値）。本itemの全偶数m構造（rel=8・f・頂点on-set・relint spectrum・64 splits・パリティ定理）とPart Oの奇数m構造がD4dH_mに移送】
 - (d) 11×11接続は長期レーン（不変）。

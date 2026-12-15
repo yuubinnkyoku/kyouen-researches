@@ -1,0 +1,11 @@
+# diag-d4d-proj-2218z-20261215 sha256 manifest
+# node v22.23.5; stdout of run1==run2==run3 (byte-identical, sha256 a5c764c3...)
+# err files contain only the environment node [UNDICI-EHPA] warning; the PID inside differs per run
+6f8cbd68c986c9d0ac47db1adecef72326b16c21cb0cdd9c420a28d384a08cf3  scripts/d4d_proj.js
+31a8adbd0478236a1f2b630d3a16f87e35e8db887eccdf460d8dfcbf37db6a9d  output/log.json
+a5c764c370862df3a9514da2cc2fd6363849e0c8081e7a5cffa2a5f3e2b201d2  output/run1.log
+a5c764c370862df3a9514da2cc2fd6363849e0c8081e7a5cffa2a5f3e2b201d2  output/run2.log
+a5c764c370862df3a9514da2cc2fd6363849e0c8081e7a5cffa2a5f3e2b201d2  output/run3.log
+e293dc0d43209f2dd3405757f78b2cc7a168ec7f4554ab8c8fa98865efec17bd  output/run1.err
+3431cbf5a0076d52f60742a6e344f327a1914caa3a7cd8407deba8e1c09a64ff  output/run2.err
+4c9aa06a52ca497ee5e04e00195a21e94406806b8ecf2896c9aa167c19634e0a  output/run3.err

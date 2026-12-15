@@ -1,0 +1,61 @@
+{
+ "kit": "d4d_evenproj",
+ "method": "even-m D4d in orthonormal (beta,tau): L_m={(beta,j/m): beta in Z^3, j even}, V=box [-1/2,1/2]^3 x [-1/m,1/m] (K2427 E2); per box face the foot of 0 on aff(F) has the closed form (fixed coords at bounds, free coords 0) == barycenter ∈ relint(F); on-set == relint on-set == product set {0,s_i e_i} x ... x {0, 2 s_3/m e_tau} of size 2^(4-dim) (K2427 E5); tie identity |w|^2-2 foot.w=0 is an algebraic identity in m; window |w|^2<=4 covers all on-set members (|w|<=2|foot|<=2)",
+ "checks": 24,
+ "failures": 0,
+ "faces": {
+  "count": 81,
+  "proper": 80,
+  "dims": {
+   "0": 16,
+   "1": 32,
+   "2": 24,
+   "3": 8,
+   "4": 1
+  },
+  "hist_true_projection": {
+   "3d:2": 8,
+   "2d:4": 24,
+   "1d:8": 32
+  },
+  "hist_dim0": {
+   "16": 16
+  },
+  "interior_size": 1,
+  "spectrum": [
+   1,
+   2,
+   4,
+   8,
+   16
+  ]
+ },
+ "m_values": [
+  2,
+  4,
+  6,
+  8,
+  10,
+  12,
+  14,
+  16,
+  18,
+  20,
+  22,
+  24,
+  26,
+  28
+ ],
+ "set_checks": {
+  "match": 1134,
+  "total": 1134
+ },
+ "tie_checks": {
+  "ok": 8750,
+  "total": 8750
+ },
+ "foot_checks": {
+  "ok": 1134,
+  "total": 1134
+ }
+}
