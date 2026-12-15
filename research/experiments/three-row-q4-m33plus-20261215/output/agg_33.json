@@ -1,0 +1,174 @@
+{
+ "m": 33,
+ "family": {
+  "rows": [
+   {
+    "m": 33,
+    "Y": 0,
+    "chunks": 8,
+    "ia_ranges": [
+     [
+      0,
+      682
+     ],
+     [
+      682,
+      1364
+     ],
+     [
+      1364,
+      2046
+     ],
+     [
+      2046,
+      2728
+     ],
+     [
+      2728,
+      3410
+     ],
+     [
+      3410,
+      4092
+     ],
+     [
+      4092,
+      4774
+     ],
+     [
+      4774,
+      5456
+     ]
+    ],
+    "configs": 29767936,
+    "safe": 24515130,
+    "deep": 11113288,
+    "a0": 0,
+    "a1": 0,
+    "a2": 0,
+    "ms": 704771,
+    "nSub": 5456
+   },
+   {
+    "m": 33,
+    "Y": 1,
+    "chunks": 8,
+    "ia_ranges": [
+     [
+      0,
+      682
+     ],
+     [
+      682,
+      1364
+     ],
+     [
+      1364,
+      2046
+     ],
+     [
+      2046,
+      2728
+     ],
+     [
+      2728,
+      3410
+     ],
+     [
+      3410,
+      4092
+     ],
+     [
+      4092,
+      4774
+     ],
+     [
+      4774,
+      5456
+     ]
+    ],
+    "configs": 29767936,
+    "safe": 24515130,
+    "deep": 10655798,
+    "a0": 0,
+    "a1": 0,
+    "a2": 0,
+    "ms": 698213,
+    "nSub": 5456
+   },
+   {
+    "m": 33,
+    "Y": 2,
+    "chunks": 8,
+    "ia_ranges": [
+     [
+      0,
+      682
+     ],
+     [
+      682,
+      1364
+     ],
+     [
+      1364,
+      2046
+     ],
+     [
+      2046,
+      2728
+     ],
+     [
+      2728,
+      3410
+     ],
+     [
+      3410,
+      4092
+     ],
+     [
+      4092,
+      4774
+     ],
+     [
+      4774,
+      5456
+     ]
+    ],
+    "configs": 29767936,
+    "safe": 24515130,
+    "deep": 11113288,
+    "a0": 0,
+    "a1": 0,
+    "a2": 0,
+    "ms": 715707,
+    "nSub": 5456
+   }
+  ],
+  "partition_completeness": true,
+  "all_zero": true,
+  "per_row": {
+   "Y0": [
+    0,
+    0,
+    0
+   ],
+   "Y1": [
+    0,
+    0,
+    0
+   ],
+   "Y2": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "fast": {
+  "cross_engine_identical": true,
+  "all_zero": true,
+  "engine": "two-word-only (pinned impossible at m>=33; equivalence secured by m<=32 calibration lineage)"
+ },
+ "closure_closed": true,
+ "verdict": "WITNESS-FREE (P(33) established: family 9/9 zero, fast 13/13 zero via two-word engine, lemma 41/41 killed)"
+}
