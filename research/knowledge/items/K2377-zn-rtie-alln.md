@@ -95,10 +95,17 @@ r-side分類（K2376）が単一の分解に統一される。
       定義域タイ（on∩D・interior∩Dの条件）の候補構造は
       「D∩単位立方体」に帰着。K2374(a)/K2376(b)の定義域側
       一般理論への直接の入力を供給。
+      【→ K2379 で凸定義域側を決着: 格子凸D⊆Z²では4-tie=4隅∈Dの
+      単位正方形・r≥5不可能・3-tie必要条件（異パリティ+原始三角形）。
+      11×11盤面の完全census（r=3:0・r=4:100・r≥5:0）。非凸Dは残る。】
   (b) 一般格子L（rank n）: Delaunay胞の頂点数としてのr分類
       （備考7の厳密化・K2375 LAT-BAND-CRITERION・
       COR-THALES-ONLYとの統合・Voronoi理論の既知結果との
       接続）。
+      【→ K2379 でrank-2側を決着: RANK2-DICHOTOMY（3-tie XOR 4-tie
+      の完全二分法・4-tie⟺直交基底の矩形・3-tie⟺六角Voronoi・
+      2-tie=relevant vector・達成rは矩形{2,4}/六角{2,3}）。
+      rank≥3は残る。】
   (c) r人対戦のゲーム理論側（K2376(c)）: witness構造が
       k超立方体に確定したので、exact r-tieの「r人同着」
       witnessとしての十分条件を定義域幾何の条件として
