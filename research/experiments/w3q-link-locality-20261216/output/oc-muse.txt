@@ -1,0 +1,525 @@
+[0m
+> orchestrator · muse-ember-1.1-free
+Attacking each claim separately — checking the flag/link arguments and brute-forcing the doily control.
+[0m→ [0mRead . 
+> orchestrator · muse-ember-1.1-free
+[0m✱ [0mGrep "doily|GQ\(2,4\)|GQ\(2, 4\)" [90m100 matches[0m
+[0m✱ [0mGlob "research/knowledge/items/K*.md" [90m100 matches[0m
+[0m✱ [0mGrep "cap.*link|homology.*cap|maximum cap" [90m100 matches[0m
+> orchestrator · muse-ember-1.1-free
+[0m→ [0mRead research/experiments/cap-complex-homology-20261209/capcomplex.py 
+> orchestrator · muse-ember-1.1-free
+[0m→ [0mRead research/experiments/cap-layer-extension-20261209/extension.py 
+> orchestrator · muse-ember-1.1-free
+[0m→ [0mRead research/knowledge/items/K2033-w33-maxcap-complex-mod2-homology-cp3.md 
+[0m→ [0mRead research/knowledge/items/K2034-delta-w33-manifold-failure-trapped-four-caps.md 
+[0m→ [0mRead research/knowledge/items/K2100-fixed-simplex-homology-characters.md 
+> orchestrator · muse-ember-1.1-free
+[0m◈ [0mWeb Search via Tinyfish "flag complex vertex links homology spheres implies homology manifold face links" 
+[0m◈ [0mWeb Search via Tinyfish ""homology manifold" "vertex links" homology spheres definition face links theorem" 
+[0m◈ [0mWeb Search via Tinyfish "clique complex strongly regular graph homology manifold criterion flag homology sphere" 
+> orchestrator · muse-ember-1.1-free
+[0m◈ [0mWeb Search via Tinyfish "homology of independence complex complement generalized quadrangle point graph clique complex" 
+[0m◈ [0mWeb Search via Tinyfish ""Buchsbaum complex" "all of whose vertex links are homology spheres" homology manifold proof" 
+[0m◈ [0mWeb Search via Tinyfish ""vertex links are homology spheres" "links of all faces" homology manifold induction" 
+> orchestrator · muse-ember-1.1-free
+[0m% [0mWebFetch https://mathoverflow.net/questions/395742/an-acyclic-simplicial-complex-where-all-links-are-generalised-homology-spheres 
+> orchestrator · muse-ember-1.1-free
+[0m◈ [0mWeb Search via Tinyfish "pure complex vertex links homology spheres all face links homology spheres proof Cohen-Macaulay" 
+[0m◈ [0mWeb Search via Tinyfish ""flag" "homology manifold" "vertex links" spheres Buchsbaum" 
+> orchestrator · muse-ember-1.1-free
+[0m✱ [0mGrep ""doily"" [90min research/experiments/cap-complex-homology-20261209/output · 1 match[0m
+> orchestrator · muse-ember-1.1-free
+[0m→ [0mRead research/experiments/cap-complex-homology-20261209/output/complexes.json [90m[offset=400, limit=120][0m
+> orchestrator · muse-ember-1.1-free
+[0m✱ [0mGrep "def doily" [90min research/experiments/cap-exchange-rigidity-20261209 · 1 match[0m
+> orchestrator · muse-ember-1.1-free
+[0m→ [0mRead research/experiments/cap-exchange-rigidity-20261209/exchange.py [90m[offset=1, limit=130][0m
+> orchestrator · muse-ember-1.1-free
+[0m✱ [0mGrep "def is_cap|def is_maximal" [90min research/experiments/cap-exchange-rigidity-20261209/exchange.py · 2 matches[0m
+> orchestrator · muse-ember-1.1-free
+[0m→ [0mRead research/experiments/cap-exchange-rigidity-20261209/exchange.py [90m[offset=200, limit=50][0m
+> orchestrator · muse-ember-1.1-free
+Note the doily in the prompt is mislabelled — 15 points is GQ(2,2), not GQ(2,4) (27 points). Computing its vertex link from scratch now.
+[0m$ [0mpython -c "import sympy, sys; print(sympy.__version__)"
+1.14.0
+> orchestrator · muse-ember-1.1-free
+[0m← [0mWrite C:/Users/yuubi/AppData/Local/Temp/opencode/doily_link.py
+Created file successfully: C:/Users/yuubi/AppData/Local/Temp/opencode/doily_link.py
+> orchestrator · muse-ember-1.1-free
+[0m$ [0mpython C:\Users\yuubi\AppData\Local\Temp\opencode\doily_link.py
+Traceback (most recent call last):
+  File "C:\Users\yuubi\AppData\Local\Temp\opencode\doily_link.py", line 2, in <module>
+    from sympy import Matrix, ZZ
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\sympy\__init__.py", line 31, in <module>
+    from sympy.core.cache import lazy_function
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\sympy\core\__init__.py", line 4, in <module>
+    from .sympify import sympify, SympifyError
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\sympy\core\sympify.py", line 9, in <module>
+    from inspect import getmro
+  File "C:\Users\yuubi\AppData\Local\Temp\opencode\inspect.py", line 1, in <module>
+    import itertools, collections, numpy as np
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\numpy\_core\multiarray.py", line 115, in <module>
+    @array_function_from_c_func_and_dispatcher(_multiarray_umath.empty_like)
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\numpy\_core\overrides.py", line 185, in decorator
+    return array_function_dispatch(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\numpy\_core\overrides.py", line 161, in decorator
+    doc = inspect.cleandoc(dispatcher.__doc__)
+          ^^^^^^^^^^^^^^^^
+AttributeError: partially initialized module 'inspect' has no attribute 'cleandoc' (most likely due to a circular import)
+> orchestrator · muse-ember-1.1-free
+[0m$ [0mNew-Item -ItemType Directory -Force -Path C:\Users\yuubi\AppData\Local\Temp\opencode\round110 | Out-Null; Move-Item -Force C:\Users\yuubi\AppData\Local\Temp\opencode\doily_link.py C:\Users\yuubi\AppData\Local\Temp\opencode\round110\doily_link.py; python C:\Users\yuubi\AppData\Local\Temp\opencode\round110\doily_link.py
+v = (0, 1)
+link vertices 8 [(0, 2), (0, 3), (0, 4), (0, 5), (1, 2), (1, 3), (1, 4), (1, 5)]
+size 1: 8 [((0, 2),), ((0, 3),), ((0, 4),), ((0, 5),), ((1, 2),), ((1, 3),), ((1, 4),), ((1, 5),)]
+size 2: 16 [((0, 2), (0, 3)), ((0, 2), (0, 4)), ((0, 2), (0, 5)), ((0, 2), (1, 2)), ((0, 3), (0, 4)), ((0, 3), (0, 5)), ((0, 3), (1, 3)), ((0, 4), (0, 5)), ((0, 4), (1, 4)), ((0, 5), (1, 5)), ((1, 2), (1, 3)), ((1, 2), (1, 4)), ((1, 2), (1, 5)), ((1, 3), (1, 4)), ((1, 3), (1, 5)), ((1, 4), (1, 5))]
+size 3: 8 
+size 4: 2 
+size 5: 0 
+total nonempty faces 34
+total incl empty 35
+
+d_1: 8x16 rank=7
+ SNF diag: [1, 1, 1, 1, 1, 1, 1, 0]
+
+d_2: 16x8 rank=6
+ SNF diag: [1, 1, 1, 1, 1, 1, 0, 0]
+
+d_3: 8x2 rank=2
+ SNF diag: [1, 1]
+d 1 d 2 zero: True
+d 2 d 3 zero: True
+
+chain dims C_k (k=dim, size k+1): {0: 8, 1: 16, 2: 8, 3: 2, 4: 0}
+Traceback (most recent call last):
+  File "C:\Users\yuubi\AppData\Local\Temp\opencode\round110\doily_link.py", line 90, in <module>
+    ranks[k]= mats[k].rank() if p is None else rank_mod(mats[k],p)
+              ~~~~^^^
+KeyError: 4
+> orchestrator · muse-ember-1.1-free
+[0m← [0mEdit C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_link.py
+Index: C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_link.py
+===================================================================
+--- C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_link.py
++++ C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_link.py
+@@ -85,9 +85,9 @@
+ sizes={k:len(faces_by_size[k]) for k in faces_by_size}
+ print("\nchain dims C_k (k=dim, size k+1):", {k-1:sizes[k] for k in range(1,6)})
+ for p in [None,2,3,5,7]:
+     ranks={}
+-    for k in range(1,5):
++    for k in range(1,4):
+         ranks[k]= mats[k].rank() if p is None else rank_mod(mats[k],p)
+     betti={}
+     # H_k dim: dim C_k - rank d_k - rank d_{k+1}; d_0=0,d_4 is mats[4]? Wait mats keys: d_k for k=1..4? faces size5? none size5 in link (max size4) so mats up to 3
+     print("p=",p,"ranks d1..",ranks)
+
+> orchestrator · muse-ember-1.1-free
+[0m← [0mEdit C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_link.py
+Index: C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_link.py
+===================================================================
+--- C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_link.py
++++ C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_link.py
+@@ -96,4 +96,29 @@
+         rd = ranks.get(dim,0) if dim>=1 else 0
+         rd1 = ranks.get(dim+1,0)
+         betti[dim]=Cdim-rd-rd1
+     print(" betti over",p,betti)
++
++print("\nsize3 faces:", [[pts[i] for i in f] for f in faces_by_size[3]])
++print("size4 faces:", [[pts[i] for i in f] for f in faces_by_size[4]])
++
++# Integral H1: basis for ker d1 (columns), express im d2 in it, SNF of inclusion
++from sympy.matrices.normalforms import smith_normal_normal_form if False else smith_normal_form
++# ker basis via rational nullspace then saturate (columns are integral and primitive here)
++ns = mats[1].nullspace()
++K = Matrix.hstack(*ns)
++print("ker d1 basis (16x9):")
++print(K)
++# solve K * X = d2  (columns of d2 in ker basis) over QQ
++X = K.gauss_jordan_solve(mats[2])[0] if False else None
++# use linear Diophantine by rational solve via augmented least squares exact: K.pinv? Use Matrix.solve with redundancy via (K.T*K)^-1 K.T
++Xr = (K.T*K).inv() * K.T * mats[2]
++print("inclusion coefficients integral:", all(v.is_integer for v in Xr), Xr)
++S = smith_normal_form(Matrix(Xr), domain=ZZ)
++print("SNF inclusion ker/im diag:", [S[i,i] for i in range(min(S.rows,S.cols))])
++# same for H2: ker d2 basis, im d3
++ns2 = mats[2].nullspace()
++K2 = Matrix.hstack(*ns2)
++Yr = (K2.T*K2).inv() * K2.T * mats[3]
++print("H2 inclusion integral:", all(v.is_integer for v in Yr), Yr)
++S2 = smith_normal_form(Matrix(Yr), domain=ZZ)
++print("SNF H2 inclusion diag:", [S2[i,i] for i in range(min(S2.rows,S2.cols))])
+
+> orchestrator · muse-ember-1.1-free
+Link structure is already visible: two tetrahedra joined by 4 matching edges. Fixing the script syntax to get the integral Smith forms.
+[0m← [0mEdit C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_link.py
+Index: C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_link.py
+===================================================================
+--- C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_link.py
++++ C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_link.py
+@@ -101,9 +101,9 @@
+ print("\nsize3 faces:", [[pts[i] for i in f] for f in faces_by_size[3]])
+ print("size4 faces:", [[pts[i] for i in f] for f in faces_by_size[4]])
+ 
+ # Integral H1: basis for ker d1 (columns), express im d2 in it, SNF of inclusion
+-from sympy.matrices.normalforms import smith_normal_normal_form if False else smith_normal_form
++from sympy.matrices.normalforms import smith_normal_form as _snf2
+ # ker basis via rational nullspace then saturate (columns are integral and primitive here)
+ ns = mats[1].nullspace()
+ K = Matrix.hstack(*ns)
+ print("ker d1 basis (16x9):")
+
+> orchestrator · muse-ember-1.1-free
+[0m$ [0mpython C:\Users\yuubi\AppData\Local\Temp\opencode\round110\doily_link.py
+v = (0, 1)
+link vertices 8 [(0, 2), (0, 3), (0, 4), (0, 5), (1, 2), (1, 3), (1, 4), (1, 5)]
+size 1: 8 [((0, 2),), ((0, 3),), ((0, 4),), ((0, 5),), ((1, 2),), ((1, 3),), ((1, 4),), ((1, 5),)]
+size 2: 16 [((0, 2), (0, 3)), ((0, 2), (0, 4)), ((0, 2), (0, 5)), ((0, 2), (1, 2)), ((0, 3), (0, 4)), ((0, 3), (0, 5)), ((0, 3), (1, 3)), ((0, 4), (0, 5)), ((0, 4), (1, 4)), ((0, 5), (1, 5)), ((1, 2), (1, 3)), ((1, 2), (1, 4)), ((1, 2), (1, 5)), ((1, 3), (1, 4)), ((1, 3), (1, 5)), ((1, 4), (1, 5))]
+size 3: 8 
+size 4: 2 
+size 5: 0 
+total nonempty faces 34
+total incl empty 35
+
+d_1: 8x16 rank=7
+ SNF diag: [1, 1, 1, 1, 1, 1, 1, 0]
+
+d_2: 16x8 rank=6
+ SNF diag: [1, 1, 1, 1, 1, 1, 0, 0]
+
+d_3: 8x2 rank=2
+ SNF diag: [1, 1]
+d 1 d 2 zero: True
+d 2 d 3 zero: True
+
+chain dims C_k (k=dim, size k+1): {0: 8, 1: 16, 2: 8, 3: 2, 4: 0}
+p= None ranks d1.. {1: 7, 2: 6, 3: 2}
+ betti over None {0: 1, 1: 3, 2: 0, 3: 0}
+p= 2 ranks d1.. {1: 7, 2: 6, 3: 2}
+ betti over 2 {0: 1, 1: 3, 2: 0, 3: 0}
+p= 3 ranks d1.. {1: 7, 2: 6, 3: 2}
+ betti over 3 {0: 1, 1: 3, 2: 0, 3: 0}
+p= 5 ranks d1.. {1: 7, 2: 6, 3: 2}
+ betti over 5 {0: 1, 1: 3, 2: 0, 3: 0}
+p= 7 ranks d1.. {1: 7, 2: 6, 3: 2}
+ betti over 7 {0: 1, 1: 3, 2: 0, 3: 0}
+
+size3 faces: [[(0, 2), (0, 3), (0, 4)], [(0, 2), (0, 3), (0, 5)], [(0, 2), (0, 4), (0, 5)], [(0, 3), (0, 4), (0, 5)], [(1, 2), (1, 3), (1, 4)], [(1, 2), (1, 3), (1, 5)], [(1, 2), (1, 4), (1, 5)], [(1, 3), (1, 4), (1, 5)]]
+size4 faces: [[(0, 2), (0, 3), (0, 4), (0, 5)], [(1, 2), (1, 3), (1, 4), (1, 5)]]
+ker d1 basis (16x9):
+Matrix([[1, 1, 0, -1, 0, 0, 1, 1, 0], [-1, 0, 1, 0, -1, 0, -1, 0, 1], [0, -1, -1, 0, 0, -1, 0, -1, -1], [0, 0, 0, 1, 1, 1, 0, 0, 0], [1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, -1, 0, 0, 1, 1, 0], [0, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, -1, 0, -1, 0, 1], [0, 0, 0, 0, 0, -1, 0, -1, -1], [0, 0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 0, 0, 0, 1]])
+inclusion coefficients integral: True Matrix([[1, 0, 0, 1, 0, 0, 0, 0], [0, 1, 0, -1, 0, 0, 0, 0], [0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 0, 0, 1, 1, 0, 0], [0, 0, 0, 0, -1, 0, 1, 0], [0, 0, 0, 0, 0, -1, -1, 0], [0, 0, 0, 0, 1, 0, 0, 1], [0, 0, 0, 0, 0, 1, 0, -1], [0, 0, 0, 0, 0, 0, 1, 1]])
+SNF inclusion ker/im diag: [1, 1, 1, 1, 1, 1, 0, 0]
+H2 inclusion integral: True Matrix([[1, 0], [0, 1]])
+SNF H2 inclusion diag: [1, 1]
+> orchestrator · muse-ember-1.1-free
+[0m% [0mWebFetch https://arxiv.org/abs/2606.27328 
+> orchestrator · muse-ember-1.1-free
+[0m◈ [0mWeb Search via Tinyfish "flag complex homology manifold criterion links induced subgraphs Cohen-Macaulay" 
+[0m◈ [0mWeb Search via Tinyfish ""cap complex" generalized quadrangle homology ovoid" 
+[0m◈ [0mWeb Search via Tinyfish "clique complex generalized quadrangle complement point graph homology" 
+[0m◈ [0mWeb Search via Tinyfish ""independence complex" "generalized quadrangle" homology" 
+> orchestrator · muse-ember-1.1-free
+Found a directly relevant paper on clique complexes of SRGs. Fetching its GQ statements.
+[0m% [0mWebFetch https://arxiv.org/abs/2508.05871 
+> orchestrator · muse-ember-1.1-free
+[0m$ [0mpython -c "
+import urllib.request, re
+u='https://arxiv.org/html/2508.05871v1'
+s=urllib.request.urlopen(u,timeout=30).read().decode('utf-8','ignore')
+print(len(s))
+for m in re.finditer(r'generalized quadrangle|Generalized Quadrangle|GQ\(|quadrangle', s):
+    print(s[max(0,m.start()-300):m.start()+600].replace(chr(10),' ')[:900]); print('---')
+" 
+1608989
+nitions</span></a></li> <li class="ltx_tocentry ltx_tocentry_section"><a href="#S3" title="In Clique complexes of strongly regular graphs, their eigenvalues, and cohomology groups" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">3 </span>Partial geometries and generalized quadrangles</span></a></li> <li class="ltx_tocentry ltx_tocentry_section"><a href="#S4" title="In Clique complexes of strongly regular graphs, their eigenvalues, and cohomology groups" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">4 </span>The spectra of the up-Laplacian <math class="ltx_Math" alttext="L_{1}^{\uparrow}" display="inline" intent=":literal"><semantics><msubsup><mi>L</mi><mn>1</mn><mo stretchy="false">↑</mo></msubsup><annotation encoding="application/x-tex">L_{1}^{\uparrow}</annotation></semantics></math> of some families of gra
+---
+ection <a href="#S2" title="2 Definitions ‣ Clique complexes of strongly regular graphs, their eigenvalues, and cohomology groups" class="ltx_ref"><span class="ltx_text ltx_ref_tag">2</span></a>, we present the main definitions and notations. In Section <a href="#S3" title="3 Partial geometries and generalized quadrangles ‣ Clique complexes of strongly regular graphs, their eigenvalues, and cohomology groups" class="ltx_ref"><span class="ltx_text ltx_ref_tag">3</span></a>, we determine the spectra of the up-Laplacian <math id="S1.p5.m1" class="ltx_Math" alttext="L_{1}^{\uparrow}" display="inline" intent=":literal"><semantics><msubsup><mi>L</mi><mn>1</mn><mo stretchy="false">↑</mo></msubsup><annotation encoding="application/x-tex">L_{1}^{\uparrow}</annotation></semantics></math> of partial geometries and generalized quadrangles. In Section <a href="#S4" title="4 The spectra of the up-Lapl
+---
+placian <math id="S1.p5.m1" class="ltx_Math" alttext="L_{1}^{\uparrow}" display="inline" intent=":literal"><semantics><msubsup><mi>L</mi><mn>1</mn><mo stretchy="false">↑</mo></msubsup><annotation encoding="application/x-tex">L_{1}^{\uparrow}</annotation></semantics></math> of partial geometries and generalized quadrangles. In Section <a href="#S4" title="4 The spectra of the up-Laplacian 𝐿_1^↑ of some families of graphs ‣ Clique complexes of strongly regular graphs, their eigenvalues, and cohomology groups" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4</span></a>, we determine the spectra of the up-Laplacian <math id="S1.p5.m2" class="ltx_Math" alttext="L_{1}^{\uparrow}" display="inline" intent=":literal"><semantics><msubsup><mi>L</mi><mn>1</mn><mo stretchy="false">↑</mo></msubsup><annotation encoding="application/x-tex">L_{1}^{\uparrow}</annotation></semantics></math> of Hamming 
+---
+nd{pmatrix}.</annotation></semantics></math></td> <td class="ltx_eqn_cell ltx_eqn_center_padright"></td></tr></tbody> </table> </div> </div> </section> <section id="S3" class="ltx_section"> <h2 class="ltx_title ltx_title_section"><span class="ltx_tag ltx_tag_section">3 </span>Partial geometries and generalized quadrangles</h2>  <div id="S3.Thmtheorem1" class="ltx_theorem ltx_theorem_lemma"> <h6 class="ltx_title ltx_runin ltx_title_theorem"><span class="ltx_tag ltx_tag_theorem"><span id="S3.Thmtheorem1.2" class="ltx_text ltx_font_bold">Lemma 3.1</span></span><span id="S3.Thmtheorem1.3" class="ltx_text ltx_font_bold">.</span></h6> <div id="S3.Thmtheorem1.p1" class="ltx_para"> <p id="S3.Thmtheorem1.p1.1" class="ltx_p"><span id="S3.Thmtheorem1.p1.1.1" class="ltx_text ltx_font_italic">If <math id="S3.Thmtheorem1.p1.m1" class="ltx_Math" alttext="S" display="inline" intent=":literal"><semantics
+---
+al geometries and strongly regular graphs). When <math id="S3.p2.m2" class="ltx_Math" alttext="T=1" display="inline" intent=":literal"><semantics><mrow><mi>T</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">T=1</annotation></semantics></math>, the partial geometry is called a generalized quadrangle and <math id="S3.p2.m3" class="ltx_Math" alttext="GQ(K-1,R-1)" display="inline" intent=":literal"><semantics><mrow><mi>G</mi><mo lspace="0em" rspace="0em">​</mo><mi>Q</mi><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mrow><mi>K</mi><mo>−</mo><mn>1</mn></mrow><mo>,</mo><mrow><mi>R</mi><mo>−</mo><mn>1</mn></mrow><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">GQ(K-1,R-1)</annotation></semantics></math> is commonly used to denote <math id="S3.p2.m4" class="ltx_Math" alttext="pg(K,R,1)" display="inline" intent=":liter
+---
+s="ltx_Math" alttext="T=1" display="inline" intent=":literal"><semantics><mrow><mi>T</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">T=1</annotation></semantics></math>, the partial geometry is called a generalized quadrangle and <math id="S3.p2.m3" class="ltx_Math" alttext="GQ(K-1,R-1)" display="inline" intent=":literal"><semantics><mrow><mi>G</mi><mo lspace="0em" rspace="0em">​</mo><mi>Q</mi><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mrow><mi>K</mi><mo>−</mo><mn>1</mn></mrow><mo>,</mo><mrow><mi>R</mi><mo>−</mo><mn>1</mn></mrow><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">GQ(K-1,R-1)</annotation></semantics></math> is commonly used to denote <math id="S3.p2.m4" class="ltx_Math" alttext="pg(K,R,1)" display="inline" intent=":literal"><semantics><mrow><mi>p</mi><mo lspace="0em" rspace="0em">​</mo><mi>g<
+---
+>G</mi><mo lspace="0em" rspace="0em">​</mo><mi>Q</mi><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mrow><mi>K</mi><mo>−</mo><mn>1</mn></mrow><mo>,</mo><mrow><mi>R</mi><mo>−</mo><mn>1</mn></mrow><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">GQ(K-1,R-1)</annotation></semantics></math> is commonly used to denote <math id="S3.p2.m4" class="ltx_Math" alttext="pg(K,R,1)" display="inline" intent=":literal"><semantics><mrow><mi>p</mi><mo lspace="0em" rspace="0em">​</mo><mi>g</mi><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>K</mi><mo>,</mo><mi>R</mi><mo>,</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">pg(K,R,1)</annotation></semantics></math>.</p> </div> <div id="S3.p3" class="ltx_para"> <p id="S3.p3.1" class="ltx_p">In the point graph of <math id="S3.p3.m1" cla
+---
+><mi>R</mi><mo>,</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">pg(K,R,1)</annotation></semantics></math>.</p> </div> <div id="S3.p3" class="ltx_para"> <p id="S3.p3.1" class="ltx_p">In the point graph of <math id="S3.p3.m1" class="ltx_Math" alttext="\GQ(s,t)" display="inline" intent=":literal"><semantics><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">GQ</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\GQ(s,t)</annotation></semantics></math>, the maximum cliques come from lines and are of order <math id="S3.p3.m2" class="ltx_Math" alttext="s+1" display="inline" intent=":literal"><semantics><mrow><mi>s</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">s+1</annotation></semantics></math>. If adjac
+---
+ltx_Math" alttext="\GQ(s,t)" display="inline" intent=":literal"><semantics><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">GQ</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\GQ(s,t)</annotation></semantics></math>, the maximum cliques come from lines and are of order <math id="S3.p3.m2" class="ltx_Math" alttext="s+1" display="inline" intent=":literal"><semantics><mrow><mi>s</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">s+1</annotation></semantics></math>. If adjacent vertices <math id="S3.p3.m3" class="ltx_Math" alttext="u,v" display="inline" intent=":literal"><semantics><mrow><mi>u</mi><mo>,</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">u,v</annotation></semantics></math> have a common neighbour <math id="S3.p3.m4" class=
+---
+ze. Using Proposition <a href="#S2.Thmtheorem7" title="Proposition 2.7 ([]). ‣ 2 Definitions ‣ Clique complexes of strongly regular graphs, their eigenvalues, and cohomology groups" class="ltx_ref"><span class="ltx_text ltx_ref_tag">2.7</span></a>, we determine the spectrum of many up-Laplacians of generalized quadrangles, as follows.</p> </div> <div id="S3.Thmtheorem2" class="ltx_theorem ltx_theorem_lemma"> <h6 class="ltx_title ltx_runin ltx_title_theorem"><span class="ltx_tag ltx_tag_theorem"><span id="S3.Thmtheorem2.2" class="ltx_text ltx_font_bold">Lemma 3.2</span></span><span id="S3.Thmtheorem2.3" class="ltx_text ltx_font_bold">.</span></h6> <div id="S3.Thmtheorem2.p1" class="ltx_para"> <p id="S3.Thmtheorem2.p1.1" class="ltx_p"><span id="S3.Thmtheorem2.p1.1.1" class="ltx_text ltx_font_italic">For the point graph of generalized quadrangle <math id="S3.Thmtheorem2.p1.m1" class="ltx_Ma
+---
+s="ltx_text ltx_font_bold">Lemma 3.2</span></span><span id="S3.Thmtheorem2.3" class="ltx_text ltx_font_bold">.</span></h6> <div id="S3.Thmtheorem2.p1" class="ltx_para"> <p id="S3.Thmtheorem2.p1.1" class="ltx_p"><span id="S3.Thmtheorem2.p1.1.1" class="ltx_text ltx_font_italic">For the point graph of generalized quadrangle <math id="S3.Thmtheorem2.p1.m1" class="ltx_Math" alttext="\GQ(s,t)" display="inline" intent=":literal"><semantics><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">GQ</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\GQ(s,t)</annotation></semantics></math>, <math id="S3.Thmtheorem2.p1.m2" class="ltx_Math" alttext="s\geq 3" display="inline" intent=":literal"><semantics><mrow><mi>s</mi><mo>≥</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">
+---
+s="ltx_text ltx_font_bold">.</span></h6> <div id="S3.Thmtheorem2.p1" class="ltx_para"> <p id="S3.Thmtheorem2.p1.1" class="ltx_p"><span id="S3.Thmtheorem2.p1.1.1" class="ltx_text ltx_font_italic">For the point graph of generalized quadrangle <math id="S3.Thmtheorem2.p1.m1" class="ltx_Math" alttext="\GQ(s,t)" display="inline" intent=":literal"><semantics><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">GQ</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\GQ(s,t)</annotation></semantics></math>, <math id="S3.Thmtheorem2.p1.m2" class="ltx_Math" alttext="s\geq 3" display="inline" intent=":literal"><semantics><mrow><mi>s</mi><mo>≥</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">s\geq 3</annotation></semantics></math> and <math id="S3.Thmtheorem2.p1.m3" class=
+---
+ltx_Math" alttext="\GQ(s,t)" display="inline" intent=":literal"><semantics><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">GQ</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\GQ(s,t)</annotation></semantics></math>, <math id="S3.Thmtheorem2.p1.m2" class="ltx_Math" alttext="s\geq 3" display="inline" intent=":literal"><semantics><mrow><mi>s</mi><mo>≥</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">s\geq 3</annotation></semantics></math> and <math id="S3.Thmtheorem2.p1.m3" class="ltx_Math" alttext="1\leq i&lt;s" display="inline" intent=":literal"><semantics><mrow><mn>1</mn><mo>≤</mo><mi>i</mi><mo>&lt;</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">1\leq i&lt;s</annotation></semantics></math> the spectrum of <math id="S3.Thmtheorem2.p1.m4" 
+---
+ion/x-tex">X</annotation></semantics></math> of the point line graph <math id="S3.p4.m2" class="ltx_Math" alttext="G" display="inline" intent=":literal"><semantics><mi>G</mi><annotation encoding="application/x-tex">G</annotation></semantics></math> of a <math id="S3.p4.m3" class="ltx_Math" alttext="GQ(s,t)" display="inline" intent=":literal"><semantics><mrow><mi>G</mi><mo lspace="0em" rspace="0em">​</mo><mi>Q</mi><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">GQ(s,t)</annotation></semantics></math>. Then, no edge of <math id="S3.p4.m4" class="ltx_Math" alttext="G" display="inline" intent=":literal"><semantics><mi>G</mi><annotation encoding="application/x-tex">G</annotation></semantics></math> (and thus, no <math id="S3.p4.m5" class="ltx_Math" alttext="i" d
+---
+="GQ(s,t)" display="inline" intent=":literal"><semantics><mrow><mi>G</mi><mo lspace="0em" rspace="0em">​</mo><mi>Q</mi><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">GQ(s,t)</annotation></semantics></math>. Then, no edge of <math id="S3.p4.m4" class="ltx_Math" alttext="G" display="inline" intent=":literal"><semantics><mi>G</mi><annotation encoding="application/x-tex">G</annotation></semantics></math> (and thus, no <math id="S3.p4.m5" class="ltx_Math" alttext="i" display="inline" intent=":literal"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> simplex for <math id="S3.p4.m6" class="ltx_Math" alttext="i&gt;0" display="inline" intent=":literal"><semantics><mrow><mi>i</mi><mo>&gt;</mo><mn>0</mn></mrow><annotatio
+---
+ltx_Math" alttext="40" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">40</mn><annotation encoding="application/x-tex">40</annotation></semantics></math><span id="S6.SS1.p3.1.6" class="ltx_text" style="--ltx-fg-color:#000000;"> vertices are both generalized quadrangles </span><math id="S6.SS1.p3.m6" class="ltx_Math" alttext="\GQ(3,3)" display="inline" intent=":literal"><semantics><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">GQ</mi><mo>⁡</mo><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">(</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">3</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">3</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow></mrow><annotation encoding
+---
+ltx-fg-color:#000000;" mathcolor="#000000">40</mn><annotation encoding="application/x-tex">40</annotation></semantics></math><span id="S6.SS1.p3.1.6" class="ltx_text" style="--ltx-fg-color:#000000;"> vertices are both generalized quadrangles </span><math id="S6.SS1.p3.m6" class="ltx_Math" alttext="\GQ(3,3)" display="inline" intent=":literal"><semantics><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">GQ</mi><mo>⁡</mo><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">(</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">3</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">3</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\GQ(3,3)</annotation></semantics></math><span id="S6.SS1.p3.1
+---
+olor:#000000;" mathcolor="#000000">3</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">3</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\GQ(3,3)</annotation></semantics></math><span id="S6.SS1.p3.1.7" class="ltx_text" style="--ltx-fg-color:#000000;"> and their characteristic polynomial with respect to </span><math id="S6.SS1.p3.m7" class="ltx_Math" alttext="L_{1}^{\uparrow}" display="inline" intent=":literal"><semantics><msubsup><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">L</mi><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">↑</mo></msubsup><annotation encoding="application/x-tex">L_{1}^{\uparrow}</annotation></semantics></math><s
+---
+></td> <td class="ltx_eqn_cell ltx_eqn_center_padright"></td></tr></tbody> </table> <p id="S6.SS1.p3.2" class="ltx_p"><span id="S6.SS1.p3.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">which also follows from Lemma </span><a href="#S3.Thmtheorem2" title="Lemma 3.2. ‣ 3 Partial geometries and generalized quadrangles ‣ Clique complexes of strongly regular graphs, their eigenvalues, and cohomology groups" class="ltx_ref" style="--ltx-fg-color:#000000;"><span class="ltx_text ltx_ref_tag">3.2</span></a><span id="S6.SS1.p3.2.2" class="ltx_text" style="--ltx-fg-color:#000000;">. The two pairs on </span><math id="S6.SS1.p3.m8" class="ltx_Math" alttext="64" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">64</mn><annotation encoding="application/x-tex">64</annotation></semantics></math><span id="S6.SS1.p3.2.3" class="ltx_text" style="--l
+---
+x_tag_bibitem">[12]</span> <span class="ltx_bibblock"><span id="bib.bib12.2" class="ltx_text" style="--ltx-fg-color:#000000;"> C. Godsil, K. Guo, and T.G.J. Myklebust. </span> </span> <span class="ltx_bibblock"><span id="bib.bib12.3" class="ltx_text" style="--ltx-fg-color:#000000;">Quantum walks on generalized quadrangles. </span> </span> <span class="ltx_bibblock"><span id="bib.bib12.4" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">The Electronic Journal of Combinatorics</span><span id="bib.bib12.5" class="ltx_text" style="--ltx-fg-color:#000000;">, 24(4):Paper No. 4.16, 6, 2017. </span> </span></li>        <li id="bib.bib13" class="ltx_bibitem"><span class="ltx_tag ltx_tag_bibitem">[13]</span> <span class="ltx_bibblock"><span id="bib.bib13.2" class="ltx_text" style="--ltx-fg-color:#000000;"> C. Godsil and G. Royle. </span> </span> <span class="ltx_bibblock"><span id=
+---
+> orchestrator · muse-ember-1.1-free
+[0m◈ [0mWeb Search via Tinyfish ""independence complex" "strongly regular graph" homology vanishes" 
+[0m◈ [0mWeb Search via Tinyfish "Dao Schweig independence complex homology strongly regular generalized quadrangle" 
+[0m◈ [0mWeb Search via Tinyfish ""independence complexes of strongly regular graphs"" 
+> orchestrator · muse-ember-1.1-free
+[0m◈ [0mWeb Search via Tinyfish "independence complex generalized quadrangle point graph ovoid homology wedge spheres" 
+[0m◈ [0mWeb Search via Tinyfish ""flag homology manifold" criterion vertex link sphere induced subcomplex common neighbors" 
+[0m◈ [0mWeb Search via Tinyfish ""clique complex" "homology manifold" strongly regular graph" 
+> orchestrator · muse-ember-1.1-free
+For item 7, checking whether SRG parameters alone can determine the complex — testing Shrikhande vs rook graph.
+[0m$ [0mpython - << 'PY'
+import itertools
+# rook 4x4: vertices (i,j), adjacent if share row/col
+V=[(i,j) for i in range(4) for j in range(4)]
+def rook_adj(a,b): return a!=b and (a[0]==b[0] or a[1]==b[1])
+# Shrikhande: Z4xZ4, adjacent if diff in {(1,0),(3,0),(0,1),(0,3),(1,1),(3,3)}
+S={(1,0),(3,0),(0,1),(0,3),(1,1),(3,3)}
+def shr_adj(a,b): return a!=b and ((a[0]-b[0])%4,(a[1]-b[1])%4) in S
+def max_clique(adj):
+    best=[]
+    # brute subsets descending size via combinations for k=6..1
+    for k in range(16,0,-1):
+        for c in itertools.combinations(V,k):
+            if all(adj(a,b) for a,b in itertools.combinations(c,2)):
+                return k,c
+    return 0,()
+def comp(adj):
+    return lambda a,b: a!=b and not adj(a,b)
+for name,adj in [('rook',rook_adj),('shrikhande',shr_adj)]:
+    print(name,'omega',max_clique(adj)[0],'omega(complement)=alpha',max_clique(comp(adj))[0])
+    # SRG check degrees
+    degs=[sum(adj(a,b) for b in V if b!=a) for a in V]
+    print(' degs',set(degs))
+PY
+[31;1mParserError: [0m
+[31;1m[36;1mLine |[0m
+[31;1m[36;1m[36;1m   1 | [0m python - <[36;1m<[0m 'PY'[0m
+[31;1m[36;1m[36;1m[0m[36;1m[0m[36;1m     | [31;1m           ~[0m
+[31;1m[36;1m[36;1m[0m[36;1m[0m[36;1m[31;1m[31;1m[36;1m     | [31;1mリダイレクト演算子の後にファイル指定がありません。[0m
+> orchestrator · muse-ember-1.1-free
+[0m← [0mWrite C:/Users/yuubi/AppData/Local/Temp/opencode/round110/srg_check.py
+Created file successfully: C:/Users/yuubi/AppData/Local/Temp/opencode/round110/srg_check.py
+> orchestrator · muse-ember-1.1-free
+[0m$ [0mpython C:\Users\yuubi\AppData\Local\Temp\opencode\round110\srg_check.py
+rook omega 4 omega(complement)=alpha 4
+ degs {6}
+ (adjacent,common): [(False, 2), (True, 2)]
+shrikhande omega 3 omega(complement)=alpha 4
+ degs {6}
+ (adjacent,common): [(False, 2), (True, 2)]
+> orchestrator · muse-ember-1.1-free
+[0m← [0mWrite C:/Users/yuubi/AppData/Local/Temp/opencode/round110/srg_homology.py
+Created file successfully: C:/Users/yuubi/AppData/Local/Temp/opencode/round110/srg_homology.py
+> orchestrator · muse-ember-1.1-free
+[0m$ [0mpython C:\Users\yuubi\AppData\Local\Temp\opencode\round110\srg_homology.py
+rook
+ f= [16, 72, 96, 24]
+ ranks [0, 15, 57, 24, 0] betti Q [1, 0, 15, 0] euler 16
+shrikhande
+ f= [16, 72, 96, 16]
+ ranks [0, 15, 57, 16, 0] betti Q [1, 0, 23, 0] euler 24
+> orchestrator · muse-ember-1.1-free
+[0m% [0mWebFetch https://en.wikipedia.org/wiki/Clique_complex 
+> orchestrator · muse-ember-1.1-free
+Also computing the doily manifold locus face-by-face to pin down item 5.
+[0m← [0mWrite C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_locus.py
+Created file successfully: C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_locus.py
+> orchestrator · muse-ember-1.1-free
+[0m$ [0mpython C:\Users\yuubi\AppData\Local\Temp\opencode\round110\doily_locus.py
+(1, True, False, (1, 3, 2)) 15 ex [(0, 1)]
+(2, True, False, (2, 0, 0)) 60 ex [(0, 1), (0, 2)]
+(3, False, False, ()) 20 ex [(0, 1), (0, 2), (1, 2)]
+(3, True, False, (1, 0)) 60 ex [(0, 1), (0, 2), (0, 3)]
+(4, True, True, (1,)) 30 ex [(0, 1), (0, 2), (0, 3), (0, 4)]
+(5, True, True, ()) 6 ex [(0, 1), (0, 2), (0, 3), (0, 4), (0, 5)]
+> orchestrator · muse-ember-1.1-free
+[0m← [0mEdit C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_locus.py
+Index: C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_locus.py
+===================================================================
+--- C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_locus.py
++++ C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_locus.py
+@@ -12,9 +12,9 @@
+     ss=set(s); return any(ss<=set(m) for m in maxcaps)
+ def link_faces(sigma):
+     ss=set(sigma); out=[]
+     rest=[i for i in range(15) if i not in ss]
+-    for k in range(0,4):
++    for k in range(0,6):
+         for tau in itertools.combinations(rest,k):
+             if is_cap(tuple(sorted(ss|set(tau)))): out.append(tau)
+     return out
+ def betti_Q(faces):
+
+> orchestrator · muse-ember-1.1-free
+[0m← [0mEdit C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_locus.py
+Index: C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_locus.py
+===================================================================
+--- C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_locus.py
++++ C:/Users/yuubi/AppData/Local/Temp/opencode/round110/doily_locus.py
+@@ -47,8 +47,9 @@
+     if e==-1:
+         sphere = (lf==[()])
+     else:
+         exp=[0]*(e+1); exp[0]=1; exp[e]=1
++        if e==0: exp[0]=2
+         # pad b
+         bb=b+[0]*(e+1-len(b))
+         sphere = (bb[:e+1]==exp and all(x==0 for x in bb[e+1:]))
+     key=(len(s), inM(s), sphere, tuple(b))
+
+> orchestrator · muse-ember-1.1-free
+[0m$ [0mpython C:\Users\yuubi\AppData\Local\Temp\opencode\round110\doily_locus.py
+(1, True, False, (1, 3, 0, 0)) 15 ex [(0, 1)]
+(2, True, False, (2, 0, 0)) 60 ex [(0, 1), (0, 2)]
+(3, False, False, ()) 20 ex [(0, 1), (0, 2), (1, 2)]
+(3, True, False, (1, 0)) 60 ex [(0, 1), (0, 2), (0, 3)]
+(4, True, False, (1,)) 30 ex [(0, 1), (0, 2), (0, 3), (0, 4)]
+(5, True, True, ()) 6 ex [(0, 1), (0, 2), (0, 3), (0, 4), (0, 5)]
+> orchestrator · muse-ember-1.1-free
+### 1. TRUE
+
+For distinct points, being joined in \(G\) is exactly being non-collinear. Hence a set is a cap iff every two distinct members are joined in \(G\), i.e. iff it is a clique. Singletons and \(\varnothing\) cause no problem. Thus \(\Delta=\mathrm{Cl}(G)\), and \(\Delta\) is recovered from its \(1\)-skeleton.
+
+### 2. (a) TRUE after correcting the name; (b) TRUE for every complex
+
+(a) The relevant vertex set is
+\[
+\{w\notin\sigma:\text{\(w\) is non-collinear with every member of \(\sigma\)}\}
+=\Bigl(\bigcap_{v\in\sigma}N_G(v)\Bigr)\setminus\sigma ,
+\]
+the common **neighbours in \(G\)** — equivalently common non-neighbours in the collinearity graph. Literally taking common non-neighbours in \(G\) would be wrong. With the set above,
+\[
+\tau\in lk_\Delta(\sigma)
+\iff \sigma\cup\tau\text{ is a cap}
+\iff \tau\text{ is a clique in }G[N(\sigma)],
+\]
+so \(lk_\Delta(\sigma)\) is that induced clique complex.
+
+(b) This uses no flag hypothesis. Indeed,
+\[
+\tau\in lk_{lk_\Delta(\sigma)}(v)
+\iff \sigma\cup\{v\}\cup\tau\in\Delta,\ \text{disjointly}
+\iff \tau\in lk_\Delta(\sigma\cup\{v\}).
+\]
+
+### 3. FALSE as stated
+
+Use the standard local definition: a homology \(d\)-manifold is pure of dimension \(d\) and every **nonempty** face has an expected-dimensional homology-sphere link.
+
+Your induction does prove the assertion for \(|\sigma|\ge2\): if \(v\in\sigma\), then 2(b) identifies \(lk(\sigma)\) with a link inside the homology manifold \(lk(v)\). It says nothing for \(|\sigma|=1\), where \(lk(v)\) need only be a manifold, not a sphere.
+
+Counterexample in dimension \(2\), with purity, connectedness, expected dimensions and flagness all satisfied: let
+\[
+X=S^{0}*(C_4\sqcup C_4),
+\]
+the join of two isolated apices with two disjoint \(4\)-cycles. It is flag and pure \(2\)-dimensional. The link of an apex is \(C_4\sqcup C_4\), a \(1\)-manifold but not \(S^1\) homology. The link of a cycle vertex is \(C_4\), hence \(S^1\) homology. Thus every vertex link is a homology \(1\)-manifold, but \(X\) is not a homology \(2\)-manifold.
+
+The correct hypothesis is:
+> every \(lk_\Delta(v)\) is a homology \((d-1)\)-**sphere**, in the strong all-face-links sense.
+
+Then, for nonempty \(\sigma\) and \(v\in\sigma\), 2(b) gives \(lk_\Delta(\sigma)\) as a link in the sphere \(lk_\Delta(v)\), hence a sphere of the expected dimension. Flagness is irrelevant. Connectivity is irrelevant for the local conclusion; add it only if “manifold” is intended to mean connected. The case \(d=0\) is purely a convention about \(\{\varnothing\}=S^{-1}\).
+
+The converse is TRUE without flagness or connectivity, under the local definition: links of faces of \(lk(v)\) correspond to links of faces \(v\cup\tau\) in \(\Delta\). In fact \(lk(v)\) is then automatically a strong homology sphere.
+
+### 4. TRUE in general; flag examples exist for trivial reasons
+
+The displayed formula for \(lk_M\) is correct. But \(M\) need not be flag.
+
+On the doily, maximum caps are the six stars of \(2\)-subsets of a \(6\)-set containing a fixed symbol. The cap
+\[
+\{01,02,12\}
+\]
+lies in no star, but its three pairs lie respectively in the stars at \(0,1,2\). Hence its three vertices form a clique in the \(1\)-skeleton of \(M\) but not a face of \(M\). So \(M\) is not flag.
+
+In general, \(M\) is flag iff every pairwise-maximum-covered cap is itself contained in a maximum cap. This holds trivially if \(M=\Delta\), or if \(\alpha\le2\). For example, the degenerate grid \(GQ(1,t)\) has maximum caps given by permutation matrices, and every partial permutation extends to one, so \(M=\Delta\) is flag. On the four boards doily, \(GQ(2,4)\), \(W(3,3)\), \(H(3,4)\), there are trapped caps of sizes \(3,5,4,4\); since all pairs are covered, the same clique obstruction shows that none of those four \(M\)’s is flag.
+
+### 5. FALSE as an iff; the inclusion one way is true
+
+With “homology-sphere link” meaning an expected-dimensional sphere \(S^{\alpha-|\sigma|-1}\):
+
+- If \(lk_\Delta(\sigma)\) has \(\mathbb Z\) in degree \(\alpha-|\sigma|-1\), then \(\sigma\) lies in a maximum cap. Otherwise every cap through \(\sigma\) has size \(<\alpha\), so that chain group is zero.
+
+- The converse is false. A doily vertex lies in a maximum cap, but by item 6 its \(\Delta\)-link is a wedge of three circles, not \(S^3\).
+
+The mechanism is that \(\Delta\)-links can be polluted by trapped caps, whereas \(lk_M(\sigma)\) ignores them. A correct sufficient statement is:
+\[
+\sigma\in M,\quad lk_M(\sigma)\text{ is an expected sphere, and}\quad
+lk_\Delta(\sigma)=lk_M(\sigma)
+\ \Longrightarrow\ 
+lk_\Delta(\sigma)\text{ is an expected sphere}.
+\]
+Here \(lk_\Delta(\sigma)=lk_M(\sigma)\) means that every cap through \(\sigma\) extends to a maximum cap; this is sufficient, not necessary.
+
+Also, if “sphere” is allowed to have its own dimension rather than the expected one, even the inclusion fails: a maximal trapped cap \(F\) has \(lk_\Delta(F)=\{\varnothing\}=S^{-1}\). The empty face should be excluded from the locus question unless one really wants \(\Delta\) itself to have sphere homology.
+
+### 6. CONFIRMED — but the board is \(GQ(2,2)\), not \(GQ(2,4)\)
+
+The counts \(15\) points and link with \(8\) vertices are the doily \(GQ(2,2)\). A literal \(GQ(2,4)\) has \(27\) points and a vertex link with \(16\) vertices.
+
+Model the doily by \(2\)-subsets of \(\{0,\dots,5\}\), collinear iff disjoint, and take \(v=01\). The link vertices are
+\[
+A=\{02,03,04,05\},\qquad B=\{12,13,14,15\}.
+\]
+Edges are all pairs inside \(A\), all pairs inside \(B\), and the four matched pairs \(0x\!-\!1x\). The only \(2\)-faces are the four triangles inside \(A\) and four inside \(B\); the two \(3\)-faces are \(A\) and \(B\) themselves. Hence
+\[
+(C_0,C_1,C_2,C_3)=(\mathbb Z^8,\mathbb Z^{16},\mathbb Z^8,\mathbb Z^2),
+\qquad f=(8,16,8,2),
+\]
+\(34\) nonempty faces.
+
+The boundary maps have ranks and Smith diagonal entries
+\[
+d_1:(7;\ 1,1,1,1,1,1,1,0),\qquad
+d_2:(6;\ 1,1,1,1,1,1,0,0),\qquad
+d_3:(2;\ 1,1).
+\]
+Moreover the inclusion \(\operatorname{im}d_2\hookrightarrow\ker d_1\) has Smith diagonal \(1,1,1,1,1,1\), and \(\operatorname{im}d_3\hookrightarrow\ker d_2\) is an isomorphism. Therefore
+\[
+\boxed{\widetilde H_0=0,\qquad \widetilde H_1=\mathbb Z^3,\qquad
+\widetilde H_2=\widetilde H_3=0.}
+\]
+So the link has the homology of a wedge of three circles; structurally, it is two solid tetrahedra joined by four disjoint edges after collapsing each tetrahedron.
+
+### 7. No criterion/formula from SRG parameters alone
+
+The standard criterion is not SRG-specific. In graph terms, one must check that for **every clique** \(\sigma\) in \(G\), the induced clique complex on the common neighbourhood of \(\sigma\) is a pure expected-dimensional homology sphere. Over a field this is packaged as: \(\Delta\) is Buchsbaum/Cohen–Macaulay in the Reisner sense and every vertex link has sphere homology. Integral homology requires the stated integral sphere condition to exclude torsion ambiguities.
+
+SRG parameters only determine first common-neighbourhood counts, not the higher cap-intersection patterns. Counterexample: the rook graph and the Shrikhande graph are both SRG\((16,6,2,2)\); their complements are also cospectral SRGs. But their independence complexes have
+\[
+\begin{array}{c|c|c}
+ & f & \text{rational Betti}\\ \hline
+\text{rook} &(16,72,96,24)&(1,0,15,0)\\
+\text{Shrikhande} &(16,72,96,16)&(1,0,23,0)
+\end{array}
+\]
+so no formula from SRG parameters can determine \(\Delta\)’s homology. Recent work on clique complexes of SRGs, e.g. Mim’s papers on spectra and \(H_1\), mostly concerns \(\mathrm{Cl}(\Gamma)\) for the SRG itself and low-degree homology, not a manifold criterion for \(\mathrm{Cl}(\overline{\Gamma})=\operatorname{Ind}(\Gamma)=\Delta\).
+
+Useful general tools are the deletion–link decomposition
+\[
+\Delta=\operatorname{del}(v)\cup\bigl(v*lk_\Delta(v)\bigr),
+\]
+Alexander duality/Hochster’s formula relating global homology to induced subcomplexes, and, for \(M\), the nerve lemma. There is no standard closed formula for the homology of the independence complex of a general \(GQ(s,t)\) point graph.
