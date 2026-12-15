@@ -121,5 +121,6 @@ route total = total − tests。全候補が全ペアで sound なので
       K2392(c) と同一課題）。
   (c) 例外リストの非-hindsight 選択規則（正 saving 予測の
       a-priori 特徴: g/wk/d2bucket/dm2 で saving を回帰し
-      どの特徴が例外を予測するか・mount 不要）。
+      どの特徴が例外を予測するか・mount 不要）
+      【→ K2396 で決着】。
   (d) K2390(b) closed 過走査の構造（低優先・持ち越し）。
