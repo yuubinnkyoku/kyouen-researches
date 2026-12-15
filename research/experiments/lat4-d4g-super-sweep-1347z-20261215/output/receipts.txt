@@ -1,0 +1,7 @@
+receipts: 3 full runs (run1/run2/run3), each: node superlat_census.js <idx> "" fullruns/run<idx>
+determinism: no timestamps, fixed LCG seeds; byte-identical JSON expected
+run1: JSON_SHA256=3321da172181bef3e4cae64bcccb8a7a3dcac5506260a49adfde61ef2e8b3402 JSON_BYTES=633253 SUPERLAT_OK_LINES=1
+run2: JSON_SHA256=3321da172181bef3e4cae64bcccb8a7a3dcac5506260a49adfde61ef2e8b3402 JSON_BYTES=633253 SUPERLAT_OK_LINES=1
+run3: JSON_SHA256=3321da172181bef3e4cae64bcccb8a7a3dcac5506260a49adfde61ef2e8b3402 JSON_BYTES=633253 SUPERLAT_OK_LINES=1
+BYTE-IDENTICAL: run1=run2=run3 sha256=3321da172181bef3e4cae64bcccb8a7a3dcac5506260a49adfde61ef2e8b3402
+crosscheck-k2395: mine(Z4/D4 towers): 576  matched: 576  diffs: 0
