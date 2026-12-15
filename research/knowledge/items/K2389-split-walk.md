@@ -120,7 +120,7 @@ certified = 帯端点の早期確定・両側枯渇時は必ず certified が
       停止点を「最初の極値」から per-side bound の発火点
       まで伸ばす（または両側を r4 同調で進めつつ閉鎖だけ
       符号分割する）hybrid 設計で certified 損失を回収できる
-      か。閉鎖検査のタイミングは維持。
+      か。閉鎖検査のタイミングは維持。【→ K2390 で決着: certified は回収（733,096→571,475=merged比−22.0%）だが closed 406,255→1,051,558=+158.8% の構造的代償で blanket は merged 未達（HYB-NF 1,869,703）・cap 掃引（C∈{8..96}）は全 C で uncapped に敗れ fin 伸ばし切りが Pareto 優越・第2設計 tight-merged（merged 順序維持 + per-side 認証）は −595=−0.04% に留まる。メニュー追加として per-(dm2,bucket) 2,561,658→2,554,209=4.95%（新最良 sound 構成）・per-pair oracle 2,406,976→2,406,646・early-brute 2,320,339→2,320,054】
   (c) K2388(b) から継続: 残りギャップ（per-pair oracle
       2,406,976 まで 154,682・early-brute 2,320,339 まで
       241,319）の d² 以外の a-priori ペア特徴。
