@@ -4,60 +4,68 @@ Round 103.  Round 102 left one conjecture open: for `P` of prime order and `H_*(
 torsion-free, the coinvariant torsion looked elementary (`(Z/p)^t`, never `Z/p^2`), on
 the strength of 1770 filtered cases and no mechanism.
 
-This round does **not** prove that bound.  It proves a reduction that isolates exactly
-what is missing, shows the bound is attained, and refutes the first proof attempt.
+This round does **not** prove that bound.  It proves the *lattice* case in three lines,
+retracts a reduction it first published (permutation lattices are not projective), and
+measures the complex case on 2435 complexes and 64 published rows.
 
 ## What is proved
 
-**Reduction.**  Let `H` be a finite group and `C` a bounded-below complex of
-*projective* ZH-modules, finitely generated in each degree, with `H_k(C)` torsion-free
-for every `k`.  Then
+**Theorem A (lattice).**  Let `M` be a finitely generated torsion-free ZH-lattice.
+With `I = ker(aug)` and `M_H = M/IM`,
 
 ```
-exp(tor H_k(C_H))   divides   |H| * exp(tor (H_k(C))_H) .
+exp(tor M_H)   divides   |H| .
 ```
 
-Proof.  `C` is degreewise projective, so `C_H = C (x)_{ZH} Z` computes the
-hyperhomology of `H` with coefficients in the complex `C`, and there is a spectral
-sequence `E^2_{p,q} = H_p(H; H_q(C)) => H_{p+q}(C_H)`.  Every row `p >= 1` is
-`|H|`-torsion, because `|H|` annihilates `H_p(H; M)` for `p >= 1` and any module `M`
-(the transfer).  The `p = 0` row is `H_0(H; H_q(C)) = (H_q(C))_H`.  The abutment's
-torsion is assembled from the graded pieces of that filtration, so its exponent divides
-the product.  QED
-
-**Why the hypothesis is available.**  The corpus's chain groups are permutation
-lattices `Z[X_k]`, and a transitive permutation lattice `Z[H/H_sigma]` is a direct
-summand of `ZH`, hence projective.  So the spectral sequence applies to every published
-row, and the entire geometric complexity of the cap complexes drops out:
-
-> the exponent question for a complex is a question about one lattice, `H_k(C)`.
-
-**Sharpness.**  The norm complex `C = (ZH --N--> ZH)` with `N = sum_g g` has free
-homology (`H_0 = ZH/N ZH` of rank `|H| - 1`, `H_1 = ker N`), trivial action on `H_0`,
-and `C_H = (Z --|H|--> Z)`, so `H_0(C_H) = Z/|H|`.  The bound is attained *inside the
-hypothesis*, on 10 of 10 catalogue groups, for `Q8` (order 8, exponent 4) as well as
-for cyclic groups -- so the bound is not the group exponent and cannot be lowered.
-
-## What is not proved
-
-For a ZH-lattice `M` (f.g. torsion-free), is `exp(tor M_H)` dividing `|H|`?  That single
-statement, plugged into the reduction, would give the bound for every complex.  It is
-open here.  `bound.py` gate B measures it on free lattices; gate D measures it on the
-64 published rows.  Both are conjecture-supporting, not proof.
-
-## The refuted proof, kept
-
-The first attempt argued `|H| H_k(C_H) <= im(H_k(C) -> H_k(C_H))` and then called that
-image torsion-free "because it is a quotient of a free abelian group".  A quotient of
-`Z` can be `Z/2`; the norm complex over `C_3` shows the image is `Z/3`.  The containment
+Proof.  `N = sum_g g` kills `IM`, because `N(gm) = (Ng)m = Nm`; so `[m] |-> Nm` is a
+well defined map `M_H -> M^H`.  If `x = [m]` has finite order `n`, then `nm in IM`, so
+`n Nm = 0`, and `M^H <= M` is torsion-free, so `Nm = 0`.  Then
 
 ```
-|H| * H_k(C_H)  <=  im( H_k(C) -> H_k(C_H) )
+|H| m = Nm + sum_g (m - gm) = 0 + (an element of IM),
 ```
 
-is true (`N - |H|` lies in the augmentation ideal and `N I = 0`), but it bounds nothing.
-The lesson is the same shape as round 102's: a containment into an object that *looks*
-free is not a bound, because the map is not injective.
+so `|H|x = 0`.  QED -- three lines, no spectral sequence.
+
+Sharp: `M = I` gives `M_H = I/I^2 = H_1(H;Z) = H^ab`, which is `Z/n` for `H = C_n`.
+
+**Conditional complex theorem.**  If `H_*(C)` *and* `H_*(C^H)` are both torsion-free,
+then `exp(tor H_k(C_H))` divides `|H|`.  Proof: `N` kills `IC` degreewise, so
+`[c] |-> Nc` is a chain map `C_H -> C^H`; a torsion class of order `n` maps to `0`
+(torsion-freeness of the target), so `Nc = d(y)` with `y` fixed, and
+`|H|c = d(y) + sum_g(c - gc)` is a boundary mod `IC`.
+
+## What is retracted, and why
+
+The first version of this round claimed a *reduction*: that permutation lattices are
+projective, so `C_H` computes hyperhomology and
+
+```
+exp(tor H_k(C_H)) | |H| * exp(tor (H_k(C))_H).
+```
+
+Both steps are wrong.
+
+1. **Permutation lattices are not projective.**  A projective ZH-lattice has `Q`-rank a
+   multiple of `|H|`; a transitive permutation lattice `Z[H/K]` has `Q`-rank `[H:K]`.
+   For `H = C2` the trivial module `Z` is not a summand of `ZH`: a section would need
+   `x` with `(t+1)x = 0` and `aug(x) = 1`, and `(t+1)(a+bt) = (a+b)(1+t)` forces `a = -b`,
+   giving `aug = 2a`.
+2. **The spectral sequence therefore does not converge to `H_*(C_H)`.**  Counterexample:
+   `H = C2`, `C` = `Z` in degree 0 with trivial action.  Every chain group is a
+   permutation lattice, `H_*(C) = Z`, `C_H = Z`; but `H_1(C2;Z) = Z/2 != H_1(C_H) = 0`.
+   Even with projectivity, `C` free would give `C = ZH (x) C_H` and the abutment is
+   `H_*(C_H)` itself -- the argument is circular.
+
+So the corpus's exponent bound is **not proved**.  The corpus's chain groups are
+permutation lattices (`K2126`), not free ones, and the conditional theorem needs
+`H_*(C^H)` torsion-free, which `K2115` denies for all eight Sylow-2 fixed complexes
+(degree-0 torsion).  `K2461`'s exponent conjecture stays a conjecture; its status and
+numbers are unchanged.
+
+The norm complex also does not witness sharpness of any `|H| * E` bound: its `H_0`
+carries a nontrivial action with `(H_0 C)_H = Z/|H|`, so `E = |H|` there and the bound
+reads `|H|^2` against an attained `|H|`.  Sharpness of Theorem A is shown by `I/I^2`.
 
 ## Gates
 
@@ -100,7 +108,9 @@ python bound.py
 
 ## Open
 
-1. the lattice lemma `exp(tor M_H) | |H|`, which would close the bound for every complex;
+1. the complex statement `exp(tor H_k(C_H)) | |H|` when only `H_*(C)` is torsion-free.
+   Theorem A is about a lattice, the conditional theorem needs the invariant side too,
+   and the corpus satisfies neither;
 2. whether the bound can be lowered for a specific group (the norm complex says no in
    general, but a board might never realise the extremal lattice);
 3. the `Z/9` rows of `Sylow3` (`|H| = 81`): inside the bound, but no mechanism yet.
