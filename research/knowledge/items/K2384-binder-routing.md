@@ -1,9 +1,21 @@
 ---
 id: K2384
-title: "O(1) binder routing BINDROUTE: LEMMA LAT-NONPOS（d²≥2でT_hi^lat≤0・g=1はd'²=2のσ₁奇数→δ₁=0とd'²≥3の1/d'²+δ₁²≤7/12<d'²/4）とTHEOREM BOTH-BINDER-EMPTY（両binder∈D⟹空・K2381の経験的34,847/34,847をO(1)空証明書に格上げ・手証明）で未解決126,518ペアをBOTH/ONE/NONEにルーティング——ONE側は符号分割sublist片側walk（per-side BAND-FINAL・閉鎖93.6%がシェル0・平均5.08単位）・残渣walk 181.2→139.4/ペア（crossover dm2≈181→139）・binder-diverted pipeline2p K16 hybrid 3,169,680=naiveの6.15%で出版最良 guarded K16（3,441,683・6.67%）を7.9%下回る新最良構成・COR-LAM0-NOBINDER（binder∈Dの非空帯にλ=0は入らない・0/6,526全例）。K2381 次課題 (b)(c) 決着"
+title: "O(1) binder routing BINDROUTE: LEMMA LAT-NONPOS（d²≥2でT_hi^lat≤0・g=1はd'²=2のσ₁奇数→δ₁=0とd'²≥3の1/d'²+δ₁²≤7/12<d'²/4）とTHEOREM BOTH-BINDER-EMPTY（両binder∈D⟹空・K2381の経験的34,847/34,847をO(1)空証明書に格上げ・手証明）で未解決126,518ペアをBOTH/ONE/NONEにルーティング——ONE側は符号分割sublist片側walk（per-side BAND-FINAL・閉鎖93.6%がシェル0・平均5.08単位）・残渣walk 181.2→139.4/ペア（crossover dm2≈181→139）・binder-diverted pipeline2p K16 hybrid 3,169,680=naiveの6.15%で出版最良 guarded K16（3,441,683・6.67%）を7.9%下回る新最良構成・COR-LAM0-NOBINDER（binder∈Dの非空帯にλ=0は入らない・0/6,526全例）。K2381 次課題 (b)(c) 決着【→ K2387 で hybrid「新最良」主張は訂正・撤回】"
 ---
 
 # O(1) binder routing と BOTH-BINDER-EMPTY (BINDROUTE)
+
+> **訂正（K2387・2026-12-15）**: 命題7の binder-diverted
+> pipeline2p K16 hybrid 3,169,680 = naive の6.15%「新最良
+> 測定構成」の主張は**撤回**。残渣項（unres_nonempty×dm2）
+> は K16 窓 scan が閉鎖しない空帯非 divert ペア 5,659 件の
+> brute（277,160 単位）を数えておらず不全。sound 値
+> 3,446,840 は guarded K16 3,441,683 を下回らない
+> （【→ K2387】 per-pair 監査・hybrid_sound 曲線は全 K で
+> guarded16 不成立）。本項の定理（LAT-NONPOS・
+> BOTH-BINDER-EMPTY・COR-LAM0-NOBINDER）・ルーティング
+> census・routed pipeline 3,669,653・残渣 walk 139.4/ペア・
+> crossover dm2 ≈ 139・その他全 pin は影響を受けない。
 
 K2381 次課題 (b)(c) の決着。K2381 が確立した GEN-THIGH
 equity law（T_hi(D) ≥ T_hi^lat・equality ⟺ binder ∈ D・反射側
@@ -78,6 +90,10 @@ equity law（T_hi(D) ≥ T_hi^lat・equality ⟺ binder ∈ D・反射側
      （3,441,683・6.67%）を7.9%下回る新最良測定構成**。
      BOTH ルートは K16 scan 241,144 単位（平均6.92/ペア）
      を2 btest で置換。
+     **【→ K2387 で訂正・撤回】**: この会計は不全（残渣項が
+     非空帯12,209ペアのみで、K16 scan 未閉鎖の空帯非
+     divert ペア5,659件の brute 277,160 単位が欠落）。
+     sound 値は 3,446,840 で guarded K16 を下回らない。
    - 残渣 walk は |D| 非依存のまま 139.4/ペアに下がるので
      **walk-vs-brute crossover は dm2 ≈ 181 → 139 に前進**。
      本 census（|D| ≤ 115・平均 dm2 62.3）では残渣は依然
@@ -119,9 +135,16 @@ equity law（T_hi(D) ≥ T_hi^lat・equality ⟺ binder ∈ D・反射側
       を prune1 に組み込み REJECT_BOTH を返す interface
       （midrow/blocker と同じ O(1) 判定列に並べる）・
       reject 率の再測定。
+      【→ K2387 で決着: REJECT_BOTH verdict 列は btest 段階
+      がそのまま統合で追加コストゼロ・binder 前倒し
+      （blocker 前 1,744,266 / midrow 前 1,653,850 vs 現行
+      1,274,198）は逆効果と測定】
   (c) ONE 側閉鎖のシェル0集中（93.6%）を利用した窓内
       前倒し: binder テスト陽性ペアは窓 scan をスキップ
       して直接 sublist walk を起動する構成の実装と会計。
+      【→ K2387 で決着: front(16) = 3,026,101 = naive の
+      5.86%・guarded K16 を12.1%下回る。さらに (G, B)
+      適応sweep・early-brute G0=24 で 2,848,753 = 5.52%】
   (d) COR-LAM0-NOBINDER の coordinator 側活用: λ=0 帯内
       （Thales witness・3,144 ペア）は NONE ルートに全て
       集中するので、Thales 候補の優先順位付けは binder
