@@ -1,84 +1,96 @@
 ---
 id: K2460
-title: "素数位数巡回群の余不変複体: 長完全列 0→C^P→C→C→C_P→0 が与える2項分解 — H_*(C) が torsion-free でも H_*(C_P) は torsion を持ちうる（自由加群の商は自由とは限らない）。最小証人は R --N--> R（H_* は自由、C_P は Z/p）、幾何証人は doily/Sylow5 の Z/5"
+title: "素数位数の巡回群: H_*(C) が torsion-free でも H_*(C_P) は torsion を持ちうる（最小証人 R--N-->R、幾何証人 doily/Sylow5 の Z/5）。自然な2項長完全列 0→coker(t−1)_*→H_k(C_P)→ker α→0 は偽 — 4項の次数完全列は H_*(B') で完全にならず、最小証人で次数1は予測 3·3 対 実測 1"
 kind: proposition
-status: proved
+status: refuted
 topics: [geometry, verification]
 aliases:
-- "for a cyclic group P = <t> the sequence 0 -> C^P -> C --(t-1)--> C -> C_P -> 0 is exact, so H_k(C_P) sits in 0 -> coker((t-1)_*) -> H_k(C_P) -> ker(H_(k-1)(C^P) -> H_(k-1)(C)) -> 0"
-- "H_*(C) torsion-free does not imply H_*(C_P) torsion-free; the naive argument fails because a quotient of a free abelian group need not be free, only a subgroup is"
-- "minimal witness: C = (ZP --N--> ZP) with N = sum t^i has H_* = Z^(p-1) in degrees 1 and 0 (free) while C_P = (Z --p--> Z) has H_0 = Z/p"
-- "geometric witness: the doily delta with P = Sylow5 has H_* = (Z, 0, Z^10, 0, 0), torsion-free, while its coinvariant row has Z/5 in degrees 1 and 3"
-- "|tor H_k(C_P)| = |tor coker((t-1)_* on H_k(C))| * |tor ker(H_(k-1)(C^P) -> H_(k-1)(C))|, and when H_*(C) is torsion-free every torsion prime of H_k(C_P) divides p"
-- 素数位数の巡回群でも余不変複体は torsion を持ちうる
+- "H_*(C) torsion-free does not imply H_*(C_P) torsion-free, for cyclic P of prime order: the minimal witness C = (ZP --N--> ZP) has H_* = Z^(p-1) in degrees 1 and 0 (free) while C_P = (Z --p--> Z) has H_0 = Z/p"
+- "the geometric witness is the doily delta with P = Sylow5: H_* = (Z, 0, Z^10, 0, 0) torsion-free, while the coinvariant type has Z/5 in degrees 1 and 3"
+- "the naive two-term decomposition 0 -> coker((t-1)_* on H_k(C)) -> H_k(C_P) -> ker(H_(k-1)(C^P) -> H_(k-1)(C)) -> 0 is FALSE: on the minimal witness in degree 1 the product of the two pieces is p*p while |tor H_1(C_P)| = 1"
+- "why it is false: 0 -> C^P -> C --(t-1)--> C -> C_P -> 0 is exact in every degree, but a four-term exact sequence of complexes does not give a long exact sequence that is exact at the third group; the image of H_*(C) -> H_*(C) need not be the kernel of H_*(C) -> H_*(C_P)"
+- "the correct object is the periodic resolution of Z over ZP (the differentials (t-1) and N alternate); truncating it at two terms is exactly what fails"
+- "what survives: if H_*(C) is torsion-free then every torsion prime of H_k(C_P) divides |P|, which is K2421 for |H| = p"
 - 自由加群の商は自由とは限らない
 - doily/Sylow5 の Z/5 は本物
+- 2項長完全列は使えない
 relations:
-- type: extends
+- type: related
   target: K2421
-  note: "round 101 は rank H_*(C^H) = rank H_*(C_H) を証明した。本項はその相棒で、階数だけでなく torsion がどこから来るかを言う: H_*(C_H) は coker((t-1)_*) と ker(alpha) の拡大である。K2421 の系(iii)（H_*(C) が torsion-free なら torsion の素数支持は |H| の素数）は本項の分解と両立し、|P| が素数のとき支持は {p} に落ちる"
+  note: "K2421（局所化分裂定理）は q ∤ |H| で C^H⊗Z[1/q] ≅ C_H⊗Z[1/q] を証明し、H_*(C) が torsion-free なら C_H の torsion の素数支持は |H| の素数に収まると述べる。本項の「生き残るもの」は |H| = p の場合に他ならない。本項はその説明として2項長完全列を使ってはならないことを記録する"
 - type: related
   target: K2115
-  note: "round 86 の Sylow 行の p-primary 観測を、位数素数に限れば長完全列の2項から読む。数値は書き換えない"
+  note: "round 86 の Sylow 行の p-primary 観測と両立する。数値は書き換えない"
 - type: depends_on
   target: K2114
-  note: "C^P が部分複体であること、作用が符号付きであることを使う。本項の証明は (t-1) が次数写像であること（t d = d t）と、0 -> C^P -> C -> C -> C_P -> 0 の次数ごとの完全性だけによる"
+  note: "C^P が部分複体であること、作用が符号付きであることを使う。本項の反例は (t-1) が次数写像であること（t d = d t）だけによる"
 - type: related
-  target: K2118
-  note: "K2118 は L の階数と C^H の階数を比べた。本項は C_H 側の torsion の出所を与える。L を経由しない"
+  target: K2461
+  note: "K2461 は本項の反例の上に立つのではなく、普遍係数（自由複体に対する標準的な等式）の上に立つ。本項の2項分解は K2461 の根拠ではない"
 artifacts:
-- role: source
-  path: research/experiments/w3q-prime-order-coinvariants-20261216/census.py
-  note: "recursion と型の数え上げ"
 - role: verifier
   path: research/experiments/w3q-prime-order-coinvariants-20261216/test_census.py
-  note: "13 テスト。2つの証人（R --N--> R と doily/Sylow5 の保存値）を固定し、自由加群の商が自由でない例 coker(Z --3--> Z) も持つ"
+  note: "FixtureTest が最小証人を固定し、test_two_term_decomposition_fails が「2項分解の予測 9 対 実測 1」を回帰として固定する"
+- role: source
+  path: research/experiments/w3q-prime-order-coinvariants-20261216/census.py
+  note: "coker と ker の計算に使う型の道具。2項分解は使わない"
 - role: data
   path: research/experiments/w3q-prime-order-coinvariants-20261216/output/census.json
-  note: "digest bacbed60。failures 0"
+  note: "digest bacbed60。doily/Sylow5 の保存型と本項の反例の数値"
 ---
 
-# K2460 素数位数巡回群の余不変複体
+# K2460 2項長完全列は使えない
 
-## 命題
+## 成り立つこと
 
-`P = <t>` を位数 `p` の巡回群、`C` を `P` が作用する自由アーベル群の複体、
-`C^P` を固定部分複体、`C_P = C ⊗_{ZP} Z` を余不変複体（round 88 の `C_H`）とする。
+`P = <t>` を位数 `p`（素数）の巡回群、`C` を `P` が作用する自由アーベル群の複体、
+`C^P` を固定部分複体、`C_P = C ⊗_{ZP} Z` を余不変複体とする。
 
-1. 複体の短完全列 `0 → C^P → C --(t−1)--> C → C_P → 0` は各次数で完全である。
-   よって長完全列があり、`β_k = (t−1)_* : H_k(C) → H_k(C)`、
-   `α_k : H_k(C^P) → H_k(C)` として
-   `0 → coker β_k → H_k(C_P) → ker α_{k−1} → 0` が完全。
-2. したがって `|tor H_k(C_P)| = |tor coker β_k| · |tor ker α_{k−1}|`。
-3. `H_*(C)` が torsion-free なら、`H_k(C_P)` の torsion の素数はすべて `p` を割る。
+- **`H_*(C)` の torsion-free 性は `H_*(C_P)` に継承されない。**
+  最小証人 `C = (ZP --N--> ZP)`、`N = Σ t^i`:
+  `H_0(C) = H_1(C) = Z^{p−1}`（どちらも自由）だが `C_P = (Z --p--> Z)` なので
+  `H_0(C_P) = Z/p`。`p = 3` で `(Z^2, Z^2)` 対 `(Z/3, 0)`。
+- 幾何証人: doily の `delta` と `P = Sylow5`。`H_*(C) = (Z, 0, Z^10, 0, 0)` で
+  torsion-free、余不変行は次数 1 と 3 に `Z/5`。
+- **torsion の素数支持**: `H_*(C)` が torsion-free なら `H_k(C_P)` の torsion の素数は
+  `|P|` を割る。これは K2421（`q ∤ |H|` の局所化分裂）で `|H| = p` とした場合。
 
-## 何が偽か
+## 偽であること: 2項分解
 
-「`H_*(C)` が torsion-free なら `H_*(C_P)` も torsion-free」は**偽**。
-自然な議論は (1) の両端が自由アーベル群の部分商だから自由、と言うが、
-**自由アーベル群の商は自由とは限らない**（部分群だけが自由）。`coker(Z --p--> Z) = Z/p`。
+次の主張は**偽**:
 
-最小証人: `C = (ZP --N--> ZP)`、`N = Σ t^i`。
-`H_0(C) = coker N = Z^{p−1}`、`H_1(C) = ker N = Z^{p−1}` でどちらも自由。
-一方 `C_P = (Z --p--> Z)`（余不変上で `N` は `p` 倍）なので `H_0(C_P) = Z/p`。
-`test_census.FixtureTest` が固定している。
+```
+0 -> coker((t-1)_* on H_k(C)) -> H_k(C_P) -> ker(H_(k-1)(C^P) -> H_(k-1)(C)) -> 0
+```
 
-幾何証人: doily の `delta` と `P = Sylow5`。複体 `C` の整係数ホモロジーは
-`(Z, 0, Z^10, 0, 0)`（torsion-free）だが、余不変行は次数 1 と 3 に `Z/5` を持つ
-（round 101 の保存値と `probe.py` の独立計算が一致）。
+最小証人（`p = 3`）の次数1で: 左の項は `coker((t-1)_* on H_1(C)) = Z/3`、
+右の項は `ker α_0 = H_0(C^P) = Z/3`。積は位数 9 を予測するが、
+実測は `H_1(C_P) = 0`（位数 1）。次数0では 3·1 = 3 で一致するので、
+1点だけ見ると通ってしまう。
 
-## 含意
+幾何証人でも独立に壊れる: `doily/delta/Sylow5` の次数3は `Z/5` だが、
+`H_3(C) = 0` から `coker β_3 = 0`、`H_2(C^P) = Z^2`（torsion-free）から
+`ker α_2 = 0` で、2項分解は 0 を予測する。
 
-- `Sylow5` の `Z/5` は計算機の産物ではない。round 101 が「予算外」とした4行にも
-  本物の torsion がある。
-- 逆向きに、`|P|` が素数で `H_*(C)` が torsion-free なら、`H_k(C_P)` の torsion は
-  `{p}` のみ。round 101 の支持ゲート 184/184 はこれを裏づける。
-- `coker β_k = H_k(C)/(t−1)H_k(C)` は**格子**（`H_k(C) ≅ Z^{r_k}`）の商なので
-  有限部分は `p`-冪。その指数的な細部は K2461 の予想の側にある。
+## なぜ偽か
 
-## 注意
+`0 → C^P → C --(t−1)--> C → C_P → 0` は**各次数で完全**で、各写像は次数写像である。
+しかし4項の次数完全列から出るのは「2本の短完全列
+`0 → C^P → C → K → 0` と `0 → K → C → C_P → 0`（`K = im(C → C)`）」であり、
+長完全列は `H_*(K)` を経由する。`H_*(C) → H_*(C)` の像が
+`H_*(C) → H_*(C_P)` の核に等しいとは限らない。最小証人の次数1がその反例。
 
-(3) は `H_*(C)` の torsion-free 性を使う。一般の複体では `q ≠ p` の torsion が
-そのまま `C_P` に流れる（例: 自明作用の `Z/q`）。
-`p` が素数でない場合（`Sylow3` の位数 81、`Sylow2` の位数 64/128）は
-2項分解が使えず、本項は何も言わない — `Z/9` と `Z/4` はその領域で実際に出ている。
+正しい対象は `Z` の `ZP` 上の**周期的分解**（微分が `t−1` と `N` の交互）。
+2項で打ち切ることが、まさに失敗の中身である。
+
+## 教訓
+
+「自由アーベル群の部分商は自由」は誤り（部分群だけが自由）。この repo の lessons に
+既にあったが、長完全列を1本挟んだ時点で効かなくなった。反例は
+`test_census.FixtureTest` と `test_two_term_decomposition_fails` に固定してある。
+
+## 謝辞と経緯
+
+本項は当初「2項分解が成り立つ」として `status: proved` で push された。
+独立レビュー（subagent）が最小証人と幾何証人の両方で反例を示し、`main` 上で撤回した。
+数値（`Z/p` の存在、支持、`(Z,0,Z^10,0,0)`）は変わらない。変わったのは**機構の説明**である。

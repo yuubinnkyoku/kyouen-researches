@@ -5,23 +5,32 @@ The setup is the one left open by round 101: the ``Sylow5`` rows of ``W(3,3)`` a
 orbit has five cells (widest 2768 and 6844, against 813 for the same board's
 ``Sylow2``).
 
-Two statements do the work here, and one tempting statement is false.
+Three statements do the work here.  The first two are false, or were before review;
+the third is the one the round rests on.
 
 1.  (False.)  ``H_*(C)`` torsion-free does *not* force ``H_*(C_P)`` torsion-free.
-    The argument that suggests it is the long exact sequence of
+    That much survives review, and both witnesses below are real.  What does not
+    survive is the explanation once offered for it: the four-term sequence
 
         0 -> C^P -> C --(t-1)--> C -> C_P -> 0
 
-    which for a cyclic ``P = <t>`` puts ``H_k(C_P)`` in
+    is exact in every degree, but it does *not* put ``H_k(C_P)`` in
 
-        0 -> coker(beta_k) -> H_k(C_P) -> ker(alpha_(k-1)) -> 0,
+        0 -> coker((t-1)_*) -> H_k(C_P) -> ker(alpha_(k-1)) -> 0.
 
-    with ``beta = (t-1)_*`` on ``H_k(C)``.  Both ends look like subquotients of a free
-    abelian group -- but a *quotient* of a free abelian group need not be free.  Only
-    subgroups are.  ``coker(beta_k)`` is a quotient, and a quotient of ``Z^r`` can be
-    ``Z/p``.  The minimal witness is ``C = (ZP --N--> ZP)`` with ``N = sum t^i``:
-    ``H_*(C) = (Z^(p-1), 0)`` is torsion-free, while ``C_P = (Z --p--> Z)`` has
-    ``H_0 = Z/p``.  The doily at ``p = 5`` is the geometric instance of the same thing.
+    On the minimal witness ``C = (ZP --N--> ZP)``, ``N = sum t^i``, ``p = 3``:
+    ``H_*(C) = (Z^2, Z^2)`` is free, ``coker((t-1)_* on H_1) = Z/3`` and
+    ``ker(alpha_0) = H_0(C^P) = Z/3``, so the formula predicts ``|tor H_1(C_P)| = 9``,
+    while ``H_1(C_P) = 0``.  Degree 0 fits by accident (``3*1 = 3``), which is why
+    a fixture that only looked there passed.  A four-term degreewise exact sequence of
+    complexes gives two short exact sequences through their common quotient, not one
+    long exact sequence through the middle group; the correct object is the periodic
+    resolution, whose differentials alternate between ``t-1`` and ``N``.
+    ``K2460`` records the retraction.
+
+    The witnesses stand: ``C = (ZP --N--> ZP)`` with ``H_* = Z^(p-1)`` in degrees 1
+    and 0 and ``H_0(C_P) = Z/p``, and the doily at ``P = Sylow5``, whose
+    coinvariant type carries ``Z/5`` in degrees 1 and 3 over free ``H_*(C)``.
 
 2.  (True.)  Every torsion prime of ``H_k(C_P)`` divides ``|P|``.  Since
     ``dim H_k(C_P ; F_q) = rank_k + t_k + t_(k-1)`` for a prime ``q``, where ``t_k``

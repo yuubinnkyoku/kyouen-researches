@@ -9,9 +9,12 @@ is exact in every degree, so its long exact sequence forces
 
     0 -> coker(beta_k) -> H_k(C_P) -> ker(alpha_{k-1}) -> 0,
 
-with ``beta = (t-1)_*`` on ``H_k(C)`` and ``alpha: H_*(C^P) -> H_*(C)``.  Both ends are
-subquotients of ``H_*(C)``, hence torsion-free whenever ``H_*(C)`` is.  So either
-``H_*(C)`` for the doily already has 5-torsion, or something in the pipeline is wrong.
+with ``beta = (t-1)_*`` on ``H_k(C)`` and ``alpha: H_*(C^P) -> H_*(C)``.  The round took that
+decomposition for granted and concluded that ``H_*(C)`` torsion-free forces ``H_*(C_P)`` torsion-free,
+so that a ``Z/5`` in the coinvariant type could only mean a defect.  **The decomposition is false**
+(see K2460): a four-term degreewise exact sequence of complexes does not give a long
+exact sequence through the middle group.  The probe's numbers are what they are, and
+the ``Z/5`` is genuine; only the inference was wrong.
 
 This probe prints both sides and nothing else.
 """

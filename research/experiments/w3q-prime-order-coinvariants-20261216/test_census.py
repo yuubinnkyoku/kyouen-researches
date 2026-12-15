@@ -145,6 +145,41 @@ class FixtureTest(unittest.TestCase):
         s, _u, _v = I.smith([[self.order]])
         self.assertEqual(I.diagonal(s), [self.order])
 
+    def test_two_term_decomposition_fails(self):
+        """The two pieces are both Z/p while H_1(C_P) = 0: the formula predicts p*p.
+
+        This is the regression left by the review that caught the round's first mistake.
+        The basis below is the augmentation ideal of Z/3, i.e. ker N.
+        """
+        order = self.order
+        self.assertEqual(order, 3)
+        generator = cyclic_permutation(order)
+        step = [[generator[r][c] - (1 if r == c else 0) for c in range(order)]
+                for r in range(order)]
+        basis = ([1, -1, 0], [0, 1, -1])
+        for vector in basis:
+            self.assertEqual(
+                [sum(augmentation(order)[r][c] * vector[c] for c in range(order))
+                 for r in range(order)], [0, 0, 0])
+        columns = []
+        for vector in basis:
+            columns.append([sum(step[r][c] * vector[c] for c in range(order))
+                            for r in range(order)])
+        # in the basis above the first row is the first coordinate and the
+        # second row is the second minus the first
+        coefficients = [[column[0], column[1] + column[0]] for column in columns]
+        matrix = [[coefficients[column][row] for column in range(2)] for row in range(2)]
+        coker_beta = [value for value in I.diagonal(I.smith(matrix)[0]) if value > 1]
+        self.assertEqual(coker_beta, [order])
+        # ker alpha_0 = H_0(C^P), which equals Z/p here
+        fixed = homology_type([1, 1], [I.zero(1, 1), [[order]]])
+        self.assertEqual(fixed[0], (0, [order]))
+        # and H_1(C_P) vanishes, so the product of the two pieces is not |tor H_1|
+        coinvariant = homology_type([1, 1], [I.zero(1, 1), [[order]]])
+        self.assertEqual(coinvariant[1], (0, []))
+        # the formula would give |tor H_1(C_P)| = p*p = 9, and the truth is 1
+        self.assertEqual(order * order, 9)
+
 
 class StoredRowTest(unittest.TestCase):
     """The doily's Sylow5 row, as round 101 recorded it."""
