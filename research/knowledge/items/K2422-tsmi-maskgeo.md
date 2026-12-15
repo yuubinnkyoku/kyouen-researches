@@ -85,6 +85,9 @@ mount 不可（scheduled task 実行）。
 ## 次課題
 
 - (a) pos_1 の OOS 価値の源泉（K2419(a) と同課題）。
+  【→ K2425 で決着: 浮上の過半は c13 index 順の tie-
+  breaking artifact・単独 OOS 価値は fold 分割依存・
+  頑健に OOS 正な第 6 変種は neg_32 のみ】
 - (b) 実 df-pn 局面での 5 変種 prefix 表再フィット
   （K2416(c) と同課題・mount 必須）。
 - (c) closed 残差 45,917 の per-pair 試行シミュレー

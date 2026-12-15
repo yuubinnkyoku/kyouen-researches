@@ -83,7 +83,12 @@ Y は本 item が独自に決着する。
    493,333・rule_cv 513,510 vs menu CV 502,455・
    all13: 512,944/512,972 vs 490,182/499,847）。
    per-pair 選択の価値は within-key 特徴にはなく
-   key の選択（group 分割）にある。
+   key の選択（group 分割）にある。【K2426 訂正:
+   「(g,nbd,dp2) は (dm2,d2,wk) group 内で変動」の
+   前提は偽——K2426 の per-record 機械検証（28,682×7・
+   forward violation 0）でこれらは出版 key の関数と
+   確定。(g,nbd) 平面は key の粗化であり、X3 の負の
+   結果は測定として有効のまま構造的必然。】
 4. **closed 残差は強く集中するが OOS からは狙えない
    （K2416(d)/K2417(c) 決着）**: (dm2,d2) 残差 45,917
    は pair 順で 25% が 458 ペア・90% が 5,257 ペア
@@ -101,7 +106,13 @@ Y は本 item が独自に決着する。
    4,346 回収・選択不要の全key適用）。m2 表 closed
    menu 401,443・floor 386,677・残差 14,766、m3 は
    25,385。残差を下げる deployable なルートは
-   per-pair 対象選定でなく key 細分化。
+   per-pair 対象選定でなく key 細分化。【K2426 規約
+   note: 「4,346 回収」は allfit dd 45,917 と
+   closedfit ddw 41,571 の規約横断比較（各値は
+   Y1/Y4 の定義どおり正しい）。deployable allfit
+   規約では dd 45,917 → ddw 45,878（回収 39）・
+   hindsight closedfit 規約では dd 41,900 → ddw
+   41,571（回収 329）。】
 6. **Z1: 5 nested subsets の per-fold 分解**: m5prefix
    は全 5 fold で all13 以下（per_fold 差 [−192, −21,
    −360, −31, −132]、出版 W4 曲線の K2418 X1 と一致）。
@@ -180,6 +191,15 @@ Y は本 item が独自に決着する。
   (b) key 細分化の系統的掃引——(dm2,d2,wk) に 4 特徴
   目を加えた key の OOS 測定（wk 3-key 4,346 回収の
   延長・empty group の増加と引き換えになるか）。
+  【→ K2426 で決着: 候補 4 特徴目（bk,g,cnt,dp2,
+  delta1,nbd）はすべて出版 (dm2,d2,wk) key の関数
+  （forward violation 0・per-record 機械検証
+  28,682×7）で、全 4-comp key が出版 key と同一
+  partition（groups 563・menu13 490,182・CV13
+  499,847・m5p_cv 499,111・empty 59 全行同一）。
+  測定済み a-priori 特徴集合内での key 細分化は
+  飽和（delta1 ≡ wk・refinement lattice の最大元
+  は wk と delta1）。】
   (c) K2418(a) K=7 逆転の機序は本 kit 構築中に並走の
   K2419（TSMI-K7MECH）が決着（構造変化でなく粗収支
   の僅差シフト）——本レーンでの再測定は不要。

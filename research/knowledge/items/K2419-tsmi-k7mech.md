@@ -97,7 +97,12 @@ verbatim 再利用し part Y を組んだ。本 kit は一度構築・
   run 後不変）。
 - 次課題: (a) pos_1 の OOS 価値の源泉——pos_1 が
   train-argmin に浮上する key の特徴（dm2/d2/wk 分布
-  ・census 内で測定可能）。(b) 実 df-pn 探索局面での
+  ・census 内で測定可能）。【→ K2425 で決着: 浮上の
+  過半（54〜57%）は c13 index 順の tie-breaking
+  artifact（zero train margin・displaced pos_2 63〜
+  73%）で、単独 OOS 価値は fold 分割依存（−85/−440/
+  +200/+76）・頑健に OOS 正な第 6 変種は neg_32 の
+ み】(b) 実 df-pn 探索局面での
   5 変種 prefix 表の再フィット（mount 必須・
   K2416(c)/K2417(b)/K2418(b) と統合）。(c) closed 残差
   45,917 の per-pair 試行シミュレーション（K2416(d)
@@ -105,3 +110,5 @@ verbatim 再利用し part Y を組んだ。本 kit は一度構築・
   （K2416(a) 残置）。【→ K2422 で決着: K2416(a) 参照
   ——mask 幾何は (d2, wk) 平面の単調構造で cross-
   sign は近距離広バンドに集中】
+
+
