@@ -1,0 +1,11 @@
+control    integral=[[0, 2, [3]], [1, 2, []]] coinvariant=[[0, 0, [9]], [1, 0, []]] fires=True
+exhaustive p=3 ranks=[1, 1] trials=27 free=15 square(any)=0 free&square=0
+exhaustive p=3 ranks=[1, 2] trials=729 free=513 square(any)=0 free&square=0
+exhaustive p=3 ranks=[2, 1] trials=729 free=513 square(any)=0 free&square=0
+exhaustive p=5 ranks=[1, 1] trials=243 free=73 square(any)=0 free&square=0
+random     p=3 ranks=[1, 1, 1] trials=600 free=179 square(any)=0 free&square=0
+random     p=3 ranks=[2, 2] trials=600 free=100 square(any)=3 free&square=0
+random     p=3 ranks=[1, 2, 1] trials=600 free=324 square(any)=0 free&square=0
+random     p=5 ranks=[1, 1, 1] trials=400 free=43 square(any)=0 free&square=0
+random     p=5 ranks=[2, 2] trials=400 free=10 square(any)=0 free&square=0
+TOTAL trials=4328 free=1770 square(any)=3 free_and_square=0

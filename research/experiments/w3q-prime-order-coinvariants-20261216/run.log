@@ -1,0 +1,49 @@
+[GQ(2,4)/M/G] order=51840 primes=[2, 3, 5] free=False typed=True
+[GQ(2,4)/M/Sylow2] order=128 primes=[2] free=False typed=True
+[GQ(2,4)/M/Sylow3] order=81 primes=[3] free=True typed=True
+[GQ(2,4)/M/Sylow5] order=5 primes=[5] free=True typed=True
+[GQ(2,4)/delta/G] order=51840 primes=[2, 3, 5] free=False typed=True
+[GQ(2,4)/delta/Sylow2] order=128 primes=[2] free=False typed=True
+[GQ(2,4)/delta/Sylow3] order=81 primes=[3] free=True typed=True
+[GQ(2,4)/delta/Sylow5] order=5 primes=[5] free=True typed=True
+[H(3,4)/M/G] order=51840 primes=[2, 3, 5] free=False typed=True
+[H(3,4)/M/Sylow2] order=128 primes=[2] free=False typed=True
+[H(3,4)/M/Sylow3] order=81 primes=[3] free=True typed=True
+[H(3,4)/M/Sylow5] order=5 primes=[5] free=True typed=False  completion: (Z/5)^1
+[H(3,4)/delta/G] order=51840 primes=[2, 3, 5] free=False typed=True
+[H(3,4)/delta/Sylow2] order=128 primes=[2] free=False typed=True
+[H(3,4)/delta/Sylow3] order=81 primes=[3] free=True typed=True
+[H(3,4)/delta/Sylow5] order=5 primes=[5] free=True typed=False  completion: (Z/5)^2
+[W(3,3)/M/G] order=25920 primes=[2, 3, 5] free=False typed=True
+[W(3,3)/M/Sylow2] order=64 primes=[2] free=False typed=True
+[W(3,3)/M/Sylow3] order=81 primes=[3] free=True typed=True
+[W(3,3)/M/Sylow5] order=5 primes=[5] free=True typed=False  completion: (Z/5)^3
+[W(3,3)/delta/G] order=25920 primes=[2, 3, 5] free=False typed=True
+[W(3,3)/delta/Sylow2] order=64 primes=[2] free=False typed=True
+[W(3,3)/delta/Sylow3] order=81 primes=[3] free=True typed=True
+[W(3,3)/delta/Sylow5] order=5 primes=[5] free=True typed=False  completion: (Z/5)^3
+[doily/M/G] order=720 primes=[2, 3, 5] free=False typed=True
+[doily/M/Sylow2] order=16 primes=[2] free=False typed=True
+[doily/M/Sylow3] order=9 primes=[3] free=True typed=True
+[doily/M/Sylow5] order=5 primes=[5] free=True typed=True
+[doily/delta/G] order=720 primes=[2, 3, 5] free=False typed=True
+[doily/delta/Sylow2] order=16 primes=[2] free=False typed=True
+[doily/delta/Sylow3] order=9 primes=[3] free=True typed=True
+[doily/delta/Sylow5] order=5 primes=[5] free=True typed=True
+  control_mismatch       42
+  control_tests          76
+  free_rows              16
+  inside_ok              76
+  inside_tests           76
+  negatives              0
+  nonfree_disagreements  55
+  nonfree_rows           16
+  nonfree_tests          540
+  outside_ok             304
+  outside_tests          304
+  rank101_ok             216
+  rank101_tests          216
+  skipped_degrees        0
+  uct_ok                 76
+  uct_tests              76
+failures 0  digest bacbed60  elapsed 0.0s
