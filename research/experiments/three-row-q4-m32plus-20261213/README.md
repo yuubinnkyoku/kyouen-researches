@@ -69,6 +69,15 @@ three-row-q4-m33plus-20261215 キットに出版した（チャンク粒度は�
 m33plus 出版版と byte-identical・exactly-once 分割は agg_m33plus.py が機械検査・
 fast は 2語エンジン単独）。不確定幅は **35..68**（34幅）。
 
+### m=35（完了・three-row-q4-m35plus-20261215 として出版）
+
+2026-12-15 に 8 チャンク分割（7チャンク各818+末尾819・C(35,3)=6545）で掃引し、
+**P(35) established (witness-free)** として three-row-q4-m35plus-20261215 キットに
+出版した（治具は m34plus 出版版と byte-identical・exactly-once 分割は
+agg_m33plus.py が機械検査・fast は 2語エンジン単独・m=34 出版と同一セッション）。
+観察: family チャンクは約 37-40s と m=34 の4割程度に短縮・deep 計数も4割に低下。
+不確定幅は **36..68**（33幅）。
+
 ## 範囲と限界
 
 - 各幅の witness-free 判定は列挙閉包（family 構造完全探索 + fast circle-class 列挙 + lemma 算術キル）
