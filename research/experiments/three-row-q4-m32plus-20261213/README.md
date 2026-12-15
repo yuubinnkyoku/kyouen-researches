@@ -78,6 +78,16 @@ agg_m33plus.py が機械検査・fast は 2語エンジン単独・m=34 出版�
 観察: family チャンクは約 37-40s と m=34 の4割程度に短縮・deep 計数も4割に低下。
 不確定幅は **36..68**（33幅）。
 
+### m=36（完了・three-row-q4-m36plus-20261215 として出版）
+
+2026-12-15 に 8 チャンク分割（7チャンク各892+末尾896・C(36,3)=7140）で掃引し、
+**P(36) established (witness-free)** として three-row-q4-m36plus-20261215 キットに
+出版した（治具は m35plus 出版版と byte-identical・exactly-once 分割は
+agg_m33plus.py が機械検査・fast は 2語エンジン単独）。m=36 の掃引中に環境リセットが
+1回発生し family 出力を喪失したため、スクリプト再構築（sha256 全一致）から較正を
+やり直して再掃引した（再掃引 run が正本）。
+不確定幅は **37..68**（32幅）。
+
 ## 範囲と限界
 
 - 各幅の witness-free 判定は列挙閉包（family 構造完全探索 + fast circle-class 列挙 + lemma 算術キル）
