@@ -1,0 +1,66 @@
+groups ['C2', 'C3', 'C4', 'C5', 'V4', 'C6', 'S3', 'D4', 'Q8', 'C9']
+  census 50 rows (C2 [1, 1])
+  census 100 rows (C2 [2, 1])
+  census 150 rows (C2 [1, 2])
+  census 200 rows (C2 [1, 1, 1])
+  census 250 rows (C2 [2, 2])
+  census 300 rows (C3 [1, 1])
+  census 350 rows (C3 [2, 1])
+  census 400 rows (C3 [1, 2])
+  census 450 rows (C3 [2, 2])
+  census 500 rows (C3 [2, 2])
+  census 550 rows (C4 [1, 1])
+  census 600 rows (C4 [2, 1])
+  census 650 rows (C4 [1, 2])
+  census 700 rows (C4 [2, 2])
+  census 750 rows (C4 [2, 2])
+  census 800 rows (C5 [1, 1])
+  census 850 rows (C5 [2, 1])
+  census 900 rows (C5 [1, 2])
+  census 950 rows (C5 [2, 2])
+  census 1000 rows (V4 [1, 1])
+  census 1050 rows (V4 [1, 1])
+  census 1100 rows (V4 [2, 1])
+  census 1150 rows (V4 [1, 2])
+  census 1200 rows (V4 [2, 2])
+  census 1250 rows (C6 [1, 1])
+  census 1300 rows (C6 [2, 1])
+  census 1350 rows (C6 [2, 1])
+  census 1400 rows (C6 [1, 2])
+  census 1450 rows (C6 [2, 2])
+  census 1500 rows (S3 [1, 1])
+  census 1550 rows (S3 [2, 1])
+  census 1600 rows (S3 [1, 2])
+  census 1650 rows (S3 [1, 2])
+  census 1700 rows (S3 [2, 2])
+  census 1750 rows (D4 [1, 1])
+  census 1800 rows (D4 [2, 1])
+  census 1850 rows (D4 [1, 2])
+  census 1900 rows (D4 [2, 2])
+  census 1950 rows (D4 [2, 2])
+  census 2000 rows (Q8 [1, 1])
+  census 2050 rows (Q8 [2, 1])
+  census 2100 rows (Q8 [1, 2])
+  census 2150 rows (Q8 [2, 2])
+  census 2200 rows (C9 [1, 1])
+  census 2250 rows (C9 [1, 1])
+  census 2300 rows (C9 [2, 1])
+  census 2350 rows (C9 [1, 2])
+  census 2400 rows (C9 [2, 2])
+census rows=2435 skipped_not_complex=565
+  C2   order 2  rows 260  free_rows 228  free_violations 0 bound_violations 0 beyond_plain 6
+  C3   order 3  rows 248  free_rows 112  free_violations 0 bound_violations 0 beyond_plain 69
+  C4   order 4  rows 244  free_rows 114  free_violations 0 bound_violations 0 beyond_plain 31
+  C5   order 5  rows 242  free_rows 97   free_violations 0 bound_violations 0 beyond_plain 107
+  V4   order 4  rows 241  free_rows 109  free_violations 0 bound_violations 0 beyond_plain 32
+  C6   order 6  rows 240  free_rows 73   free_violations 0 bound_violations 0 beyond_plain 38
+  S3   order 6  rows 240  free_rows 91   free_violations 0 bound_violations 0 beyond_plain 39
+  D4   order 8  rows 240  free_rows 60   free_violations 0 bound_violations 0 beyond_plain 48
+  Q8   order 8  rows 240  free_rows 60   free_violations 0 bound_violations 0 beyond_plain 53
+  C9   order 9  rows 240  free_rows 67   free_violations 0 bound_violations 0 beyond_plain 97
+sharpness 10/10 groups attain |G| with free H_*(C)
+retro invariant rows=32 factors=122 violations=0 attaining=6
+retro coinvariant rows=32 factors=197 violations=0 attaining=2
+control integral=[[0, 2, [3]], [1, 2, []]] coinvariant=[[0, 0, [9]], [1, 0, []]] exceeds=True
+shift control differs=True
+failures=0 digest=16b8b210 elapsed=4.47s
