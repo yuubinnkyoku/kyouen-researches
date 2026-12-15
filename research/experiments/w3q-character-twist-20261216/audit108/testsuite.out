@@ -1,0 +1,33 @@
+test_every_table_is_multiplicative (test_twist.TestCharacters.test_every_table_is_multiplicative) ... ok
+test_first_character_is_trivial (test_twist.TestCharacters.test_first_character_is_trivial) ... ok
+test_restriction_is_a_character (test_twist.TestCharacters.test_restriction_is_a_character) ... ok
+test_s6_has_exactly_two (test_twist.TestCharacters.test_s6_has_exactly_two) ... ok
+test_simple_group_has_only_the_trivial_character (test_twist.TestCharacters.test_simple_group_has_only_the_trivial_character) ... ok
+test_corrupted_column_is_refused (test_twist.TestGatesFire.test_corrupted_column_is_refused)
+A non-boundary column must surface as BoundaryOutsideCycles, not pass. ... ok
+test_dead_flag_is_per_orbit_not_per_face (test_twist.TestGatesFire.test_dead_flag_is_per_orbit_not_per_face)
+Liveness is decided per orbit, so the flags index the orbit list. ... ok
+test_wrong_character_is_caught (test_twist.TestGatesFire.test_wrong_character_is_caught)
+A record built for one character, gated against the other. ... ok
+test_wrong_order_is_caught (test_twist.TestGatesFire.test_wrong_order_is_caught) ... ok
+test_doily_matches_all_five_complexes (test_twist.TestRegressionAgainstRound107.test_doily_matches_all_five_complexes) ... ok
+test_doily_sylow2_matches (test_twist.TestRegressionAgainstRound107.test_doily_sylow2_matches) ... ok
+test_no_gate_failures (test_twist.TestTwistedRow.test_no_gate_failures) ... ok
+test_q_orders_are_stabiliser_orders (test_twist.TestTwistedRow.test_q_orders_are_stabiliser_orders) ... ok
+test_the_sign_twist_makes_the_doily_invariant_complex_acyclic (test_twist.TestTwistedRow.test_the_sign_twist_makes_the_doily_invariant_complex_acyclic)
+Recorded consequence, so a silent regression is caught. ... ok
+test_twisted_row_differs_from_trivial (test_twist.TestTwistedRow.test_twisted_row_differs_from_trivial) ... ok
+test_collected_coefficient_sets (test_twist.TestWitness.test_collected_coefficient_sets)
+The invariant chain of the stripped orbit has +-1 coefficients. ... ok
+test_hand_computation (test_twist.TestWitness.test_hand_computation)
+The four complexes of the two-vertex witness, computed by hand. ... ok
+test_liveness_flips_on_the_edge_orbit (test_twist.TestWitness.test_liveness_flips_on_the_edge_orbit)
+The edge orbit is dead for eps = 1 and live for eps = sgn. ... ok
+test_torsion_euler_on_the_witness (test_twist.TestWitness.test_torsion_euler_on_the_witness) ... ok
+test_twist_is_not_vacuous (test_twist.TestWitness.test_twist_is_not_vacuous)
+A bug that ignored eps would make these equal. ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 52.224s
+
+OK
