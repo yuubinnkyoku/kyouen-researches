@@ -143,7 +143,7 @@ bcheck 1 単位（merged/split walk が bound 評価に払うのと
       優先度は (c) 以降を下回る。
   (c) K2389(c) から継続: 残りギャップ（per-pair oracle
       2,406,646 まで 147,563・early-brute 2,320,054 まで
-      234,155）の d² 以外の a-priori ペア特徴。
+      234,155）の d² 以外の a-priori ペア特徴。【→ K2392 で決着: a-priori pair特徴（g=gcd・wk=T_hi^lat bucket・nbd・d2精確・dcls=符号正規化変位クラス）の回収上限は44,761=30.3%で残り102,802=69.7%はD-content heterogeneity（ランタイム観測の領分）。dcls 2,509,448=4.86%が新最良sound構成（2,143グループ・median 26の過適合域は開示）・gが支配的特徴（32,025回収）・wkは微弱（9,957）。published early-brute oracle 2,320,054のBOTHペア無課金慣行も明確化（BOTH-inclusive下界2,389,748）】
   (d) K2389(d) から継続: split/hybrid walk の ONE 側への
       逆輸入（ONE 側 budget-B cap の per-(dm2,bucket)
-      再フィット）。
+      再フィット）。【→ K2392 で決着: ONE側budget-B capはK2387 part F以降per-groupメニュー候補として既に含まれており追加測定不要（subsumed）と確定】
