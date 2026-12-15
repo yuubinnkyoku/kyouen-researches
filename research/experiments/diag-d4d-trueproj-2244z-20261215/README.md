@@ -1,4 +1,4 @@
-# diag-d4d-trueproj-2244z-20261215 (K2470): D4d族奇数mの真射影on-setの独立全称機械証明 (D4D-TRUEPROJ) — u=1/m²領域のSturm符号チャート・case A/B二分法・全340面+内部
+# diag-d4d-trueproj-2244z-20261215 (K2472): D4d族奇数mの真射影on-setの独立全称機械証明 (D4D-TRUEPROJ) — u=1/m²領域のSturm符号チャート・case A/B二分法・全340面+内部
 
 ## スコープ
 
