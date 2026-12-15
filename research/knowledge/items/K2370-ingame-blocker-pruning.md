@@ -98,6 +98,11 @@ K2368 次課題 (b)（in-game 定義域での blocker 枝刈りの実効測定�
       114,309 unresolved-empty ペア）に対し、線分近傍の
       一般化 blocker pair（任意 p± ∈ D で f(p₊) ≤ f(p₋)）を
       探す fallback の実装と定量化。
+      【→ K2378 で決着】114,309/114,309（100%）を O(1) 証明書で
+      閉鎖（95.8% は Thales 円盤内対・全例シェル4以内・
+      false reject 0）・probe list 実装で pipeline 19.6%→6.67%
+      （guarded K=16・naive 比）・定理 DISK-PAIR/BINDER-IN-DISK/
+      L2-GUARANTEE は K2378 item 参照。
   (b) 実 df-pn 探索局面での測定（mount 必須）: 候補ペア
       stream・ノードごとの枝刈り率・s5 verdict cache との
       相互作用。
