@@ -174,3 +174,41 @@ B = v·u は q1 非依存）と正規直交解 u₁（v·u₁ = 1・0 ≤ u₁·
   IGPRUNE pruner への O(1) binder 証明書組み込み。
   エピステミック状態は不変（11×11 UNKNOWN・verdicts 不消費・
   check.py/build.py 未実行・開示どおり）。
+
+## 成果4（同一セッション追記）: K2373 GEN-THIGH 任意g統一閉形式
+
+K2372 次課題 (a)（g ≥ 2 の格子閉形式）を同一セッション内で決着。
+行分解を d' = d/g（原始）基準でやり直すと、K2372(a) が懸念した
+Kronecker 型ディオファントス構造は不要で、**単一の統一閉形式が
+全 g ≥ 1 で成立**。
+
+- **定理 GEN-THIGH**: 任意ペア {q1, q1+d}（d ≠ 0・g = gcd(d)）
+  で **T₊^lat = [1/d'² − d²/4 + d'²·dist(ρ'−g/2, Z)²]/(2g)**
+  （d' = d/g・w は v'·w = 1 の解・σ₁ = w·d' mod d'²・ρ' = σ₁/d'²）、
+  binder = q1 + w + s₁·d'・T₋^lat = −T₊^lat・定義域非依存 O(1)
+  証明書・値は d のみで決まる。g = 1 で K2372 の公式に逐語一致。
+- **行 t' ≥ 2 の厳密敗北（g ≥ 2）**: A_min(t') − t'·A_min(1) ≥
+  d'²(3t'−4)/4 > 0。δ(t')² ≥ 0 と t'δ₁² ≤ t'/4 だけで
+  (t'−1)d²/4 項が支配し、ディオファントス揺らぎは効かない。
+  「s = 1 は常に勝つ」。
+- **系 TIE-CLASS-ALLG**: 2点タイ ⟺ (g 奇数 ∧ d'² = 1) ∨
+  (g 偶数 ∧ d'² = 2)。g 偶数側は直交分解 2w = d' + (2/d'²)v' が
+  d'² | 2 を強制。g = 1 で TIE-ONLY-UNIT を回収。
+- **系 BAND-EMPTY-G2**: g ≥ 2 では T₊^lat ≤ 0（等号は
+  d ∈ {±(2,0),±(0,2)} のみ）で格子帯は空。定義域帯は上位集合
+  なので K2368 midrow killer は定義域レベルの正しい道具のまま。
+- kit: research/experiments/gen-thigh-allg-0330z-20261215/
+  （308ペア = rnd 150 + edge 26 + unitg 16 + diag 16 + g1 100・
+  census 168 d・brute box 208ペア 73601点 skip 0）。
+  GENTHIGH_OK checks=148416 failures=0・3回 byte-identical・
+  ~0.35s/run・float 不使用。開発中バグ1件を開示（ラベル交換
+  binder 検証の座標フレーム混在——全ペアで fail し検出・修正。
+  誤 PASS なし）。throwaway 大窓独立検査（R ≤ 40・9实例・
+  タイ全族含む）も全一致。
+- **これで全ペア（g 任意）の格子帯端点・binder・タイ分類が
+  d だけの O(1) 計算で閉じた**。K2371/K2372/K2369/K2366/
+  K2368 単位部はすべて統一公式の特殊ケース。
+  残務: (a) 定義域ブックキーピング全 g 実装、(b) IGPRUNE
+  pruner 統合と reject 率測定、(c) r 人・d 次元版への移植。
+  エピステミック状態は不変（11×11 UNKNOWN・verdicts 不消費・
+  check.py/build.py 未実行・開示どおり）。
