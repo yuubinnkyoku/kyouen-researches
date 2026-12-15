@@ -149,6 +149,11 @@ verify_cert・非 closed ペアは極値一致・term 型は
       情報伝播）。floor までの残り 419,428 のうち
       walk 順序側で回収可能な分の見極め（census 内で
       測定可能・mount 不要だが今回未実施）。
+      【→ K2401 で決着: TSM fin bound（per-side suffix
+      A/B min/max）で phase-1 depth は 885,876→468,016
+      （-47.2%）・walk 順序側は (dm2,d2bucket) per-group
+      選択で gap の 93.0% が回収可能（per-pair 残差
+      53,393）】。
   (c) 残留 102,802（tight）のランタイム側: 早期放棄規則
       （coordinator 証明書候補選択）の実装検証
       （mount 必須・K2392(c)/K2394(b)/K2396(b) と同一課題）。
