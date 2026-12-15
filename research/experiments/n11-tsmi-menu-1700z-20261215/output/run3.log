@@ -1,0 +1,29 @@
+TSMI-MENU measure start
+fill 6 done
+fill 12 done
+fill 24 done
+fill 36 done
+fill 48 done
+fill 61 done
+fill 73 done
+fill 85 done
+fill 97 done
+fill 109 done
+fill 115 done
+family cluster done
+family rows done
+family checker done
+pairs 568836 unresolved 126518 none 28682
+floors: {"all22": 777516, "all34": 775714, "core4": 841387, "core6": 815053, "pub17": 1122179, "sound15": 812573, "sound18": 812448, "sound30": 810646}
+floor deltas: {"sound30_minus_all22": 33130, "sound30_minus_sound15": -1927, "sound30_minus_sound18": -1802}
+tsmi12 hindsight 847223
+menus dm2_bucket: {"all22": 830909, "all34": 826019, "core4": 882057, "core6": 881446, "pub17": 1203935, "sound15": 881467, "sound18": 891317, "sound30": 880656}
+menus dm2: {"all22": 1033852, "all34": 917250, "core4": 917346, "core6": 917346, "pub17": 1328787, "sound15": 917250, "sound18": 1033852, "sound30": 917250}
+menus g: {"all22": 1049394, "all34": 916987, "core4": 917254, "core6": 917124, "pub17": 1327826, "sound15": 917030, "sound18": 1049443, "sound30": 917030}
+menus wk: {"all22": 862385, "all34": 853440, "core4": 892149, "core6": 892149, "pub17": 1229322, "sound15": 892499, "sound18": 906149, "sound30": 891284}
+menus g_wk: {"all22": 858825, "all34": 845895, "core4": 890474, "core6": 889603, "pub17": 1223462, "sound15": 890374, "sound18": 904377, "sound30": 888560}
+menu deltas: {"dm2": {"core4_minus_sound30": 96, "core6_minus_sound30": 96, "sound18_minus_all22": 0, "sound30_minus_sound18": -116602}, "dm2_bucket": {"core4_minus_sound30": 1401, "core6_minus_sound30": 790, "sound18_minus_all22": 60408, "sound30_minus_sound18": -10661}, "g": {"core4_minus_sound30": 224, "core6_minus_sound30": 94, "sound18_minus_all22": 49, "sound30_minus_sound18": -132413}, "g_wk": {"core4_minus_sound30": 1914, "core6_minus_sound30": 1043, "sound18_minus_all22": 45552, "sound30_minus_sound18": -15817}, "wk": {"core4_minus_sound30": 865, "core6_minus_sound30": 865, "sound18_minus_all22": 43764, "sound30_minus_sound18": -14865}}
+menu decomposition sound30: {"dm2": {"menu_total": 917250, "per_pair_residual": 106604, "recoverable": 624357}, "dm2_bucket": {"menu_total": 880656, "per_pair_residual": 70010, "recoverable": 660951}, "g": {"menu_total": 917030, "per_pair_residual": 106384, "recoverable": 624577}, "g_wk": {"menu_total": 888560, "per_pair_residual": 77914, "recoverable": 653047}, "wk": {"menu_total": 891284, "per_pair_residual": 80638, "recoverable": 650323}}
+argmin30: {"hybs_neg": 2, "hybs_pos": 3, "inter_neg_1": 700, "inter_neg_16": 48, "inter_neg_2": 223, "inter_neg_32": 10, "inter_neg_4": 342, "inter_neg_8": 186, "inter_pos_1": 678, "inter_pos_16": 41, "inter_pos_2": 293, "inter_pos_32": 7, "inter_pos_4": 441, "inter_pos_8": 178, "merged": 15374, "tsm_merged": 905, "tsmhyb_neg": 4710, "tsmhyb_pos": 3576, "tsmi_neg_1": 965}
+argmin30 by merged tt: {"certified": {"hybs_neg": 2, "inter_neg_1": 17, "merged": 3, "tsm_merged": 905, "tsmhyb_neg": 2127, "tsmhyb_pos": 925, "tsmi_neg_1": 965}, "closed": {"inter_neg_1": 661, "inter_neg_16": 48, "inter_neg_2": 223, "inter_neg_32": 10, "inter_neg_4": 342, "inter_neg_8": 186, "inter_pos_1": 678, "inter_pos_16": 41, "inter_pos_2": 293, "inter_pos_32": 7, "inter_pos_4": 441, "inter_pos_8": 178, "merged": 15371, "tsmhyb_neg": 2140, "tsmhyb_pos": 2380}, "exhausted": {"hybs_pos": 3, "inter_neg_1": 22, "tsmhyb_neg": 443, "tsmhyb_pos": 271}}
+TSMIMENU_OK checks=3385780 failures=0

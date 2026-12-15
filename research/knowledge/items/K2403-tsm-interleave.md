@@ -121,4 +121,8 @@ suffix であり、K2401 の TSM exact per-side suffix bound
   ——cert bound による早期認証が残る削減余地）。
   (c) TSMI の per-group メニューへの組み込み
   （(dm2,d2bucket) 表への TSMI 系追加で sound18 メニュー
-  891,317 をどれだけ下回るか・census 内で測定可能）。
+  891,317 をどれだけ下回るか・census 内で測定可能）
+  【→ K2404 で決着: sound30 メニュー 880,656（−1.2%）・
+  粗キー dm2 −11.3%/g −12.6%・core4（4 変種）で粗キー
+  改善の 99.9% を回収・sound30 floor 810,646 が sound 族
+  新最良】。

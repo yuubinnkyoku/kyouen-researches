@@ -1,0 +1,2479 @@
+{
+ "kit": "DIAG-ACH-PARITY",
+ "family": "L_m = Z^4 + Z(1/m)(1,1,1,1)",
+ "ms": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  28,
+  32
+ ],
+ "structure_checks": {
+  "craig": {
+   "2": 4375,
+   "3": 5000,
+   "4": 5625,
+   "5": 6250,
+   "6": 6875,
+   "7": 7500,
+   "8": 8125,
+   "9": 8750,
+   "10": 9375,
+   "11": 10000,
+   "12": 10625,
+   "13": 11250,
+   "14": 11875,
+   "15": 12500,
+   "16": 13125,
+   "17": 13750,
+   "18": 14375,
+   "19": 15000,
+   "20": 15625,
+   "21": 16250,
+   "22": 16875,
+   "23": 17500,
+   "24": 18125,
+   "28": 20625,
+   "32": 23125
+  },
+  "align": {
+   "4": 33614,
+   "8": 33614,
+   "12": 33614,
+   "16": 33614,
+   "20": 33614,
+   "24": 33614,
+   "28": 33614,
+   "32": 33614
+  },
+  "twist": {
+   "6": 16807,
+   "10": 16807,
+   "14": 16807,
+   "18": 16807,
+   "22": 16807
+  },
+  "quarter": {
+   "3": 16807,
+   "5": 16807,
+   "7": 16807,
+   "9": 16807,
+   "11": 16807,
+   "13": 16807,
+   "15": 16807,
+   "17": 16807,
+   "19": 16807,
+   "21": 16807,
+   "23": 16807
+  }
+ },
+ "rho_product_ms": [
+  4,
+  8,
+  12,
+  16,
+  20,
+  24,
+  28,
+  32
+ ],
+ "d4root": {
+  "beta": [
+   [
+    1,
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    -1,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    1
+   ],
+   [
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "gramBeta": [
+   [
+    2,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    2,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    2,
+    1
+   ],
+   [
+    1,
+    1,
+    1,
+    2
+   ]
+  ]
+ },
+ "bcc_window_points": 189,
+ "uniq_solutions": [
+  [
+   2,
+   3,
+   4
+  ]
+ ],
+ "lattices": [
+  {
+   "name": "D4",
+   "basis": [
+    [
+     1,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     -1,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     -1
+    ],
+    [
+     0,
+     0,
+     1,
+     1
+    ]
+   ],
+   "D": 1,
+   "detGram": "4",
+   "minNorm2": "2",
+   "f_vector": [
+    24,
+    96,
+    96,
+    24
+   ],
+   "facet_sizes": {
+    "6": 24
+   },
+   "relevant_count": 24,
+   "cstar_count": 24,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "1",
+   "ach": [
+    2,
+    3,
+    4,
+    8
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 24
+    },
+    "face2": {
+     "3": 96
+    },
+    "edge": {
+     "4": 96
+    },
+    "vertex": {
+     "8": 24
+    }
+   },
+   "cell_types": {
+    "8,24,32,16": 24
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    8
+   ],
+   "source": "pin-published",
+   "m": null,
+   "klass": "D4"
+  },
+  {
+   "name": "Z4d2",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2
+    ]
+   ],
+   "D": 2,
+   "detGram": "1/4",
+   "minNorm2": "1",
+   "f_vector": [
+    24,
+    96,
+    96,
+    24
+   ],
+   "facet_sizes": {
+    "6": 24
+   },
+   "relevant_count": 24,
+   "cstar_count": 24,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "1/2",
+   "ach": [
+    2,
+    3,
+    4,
+    8
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 24
+    },
+    "face2": {
+     "3": 96
+    },
+    "edge": {
+     "4": 96
+    },
+    "vertex": {
+     "8": 24
+    }
+   },
+   "cell_types": {
+    "8,24,32,16": 24
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    8
+   ],
+   "source": "pin-published",
+   "m": 2,
+   "klass": "2mod4"
+  },
+  {
+   "name": "Z4d3",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     3
+    ]
+   ],
+   "D": 3,
+   "detGram": "1/9",
+   "minNorm2": "4/9",
+   "f_vector": [
+    120,
+    240,
+    150,
+    30
+   ],
+   "facet_sizes": {
+    "12": 20,
+    "24": 10
+   },
+   "relevant_count": 30,
+   "cstar_count": 30,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "29/81",
+   "ach": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 30
+    },
+    "face2": {
+     "3": 150
+    },
+    "edge": {
+     "4": 240
+    },
+    "vertex": {
+     "5": 120
+    }
+   },
+   "cell_types": {
+    "5,10,10,5": 120
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "pin-published",
+   "m": 3,
+   "klass": "odd"
+  },
+  {
+   "name": "Z4d4",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     4,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     4,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "D": 4,
+   "detGram": "1/16",
+   "minNorm2": "1/4",
+   "f_vector": [
+    48,
+    96,
+    64,
+    16
+   ],
+   "facet_sizes": {
+    "8": 6,
+    "12": 8,
+    "24": 2
+   },
+   "relevant_count": 16,
+   "cstar_count": 16,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "3/8",
+   "ach": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 16
+    },
+    "face2": {
+     "3": 36,
+     "4": 28
+    },
+    "edge": {
+     "4": 24,
+     "6": 72
+    },
+    "vertex": {
+     "8": 48
+    }
+   },
+   "cell_types": {
+    "8,16,14,6": 48
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "source": "pin-published",
+   "m": 4,
+   "klass": "4m"
+  },
+  {
+   "name": "Z4d5",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     5,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     5,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     5
+    ]
+   ],
+   "D": 5,
+   "detGram": "1/25",
+   "minNorm2": "4/25",
+   "f_vector": [
+    120,
+    240,
+    150,
+    30
+   ],
+   "facet_sizes": {
+    "12": 20,
+    "24": 10
+   },
+   "relevant_count": 30,
+   "cstar_count": 30,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "41/125",
+   "ach": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 30
+    },
+    "face2": {
+     "3": 150
+    },
+    "edge": {
+     "4": 240
+    },
+    "vertex": {
+     "5": 120
+    }
+   },
+   "cell_types": {
+    "5,10,10,5": 120
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "pin-published",
+   "m": 5,
+   "klass": "odd"
+  },
+  {
+   "name": "Z4d6",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     6,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     6,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     6
+    ]
+   ],
+   "D": 6,
+   "detGram": "1/36",
+   "minNorm2": "1/9",
+   "f_vector": [
+    72,
+    156,
+    108,
+    24
+   ],
+   "facet_sizes": {
+    "12": 22,
+    "24": 2
+   },
+   "relevant_count": 24,
+   "cstar_count": 24,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "53/162",
+   "ach": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 24
+    },
+    "face2": {
+     "3": 96,
+     "4": 12
+    },
+    "edge": {
+     "4": 96,
+     "5": 60
+    },
+    "vertex": {
+     "6": 72
+    }
+   },
+   "cell_types": {
+    "6,13,13,6": 72
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "source": "pin-published",
+   "m": 6,
+   "klass": "2mod4"
+  },
+  {
+   "name": "Z4d7",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     7,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     7,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     7
+    ]
+   ],
+   "D": 7,
+   "detGram": "1/49",
+   "minNorm2": "4/49",
+   "f_vector": [
+    120,
+    240,
+    150,
+    30
+   ],
+   "facet_sizes": {
+    "12": 20,
+    "24": 10
+   },
+   "relevant_count": 30,
+   "cstar_count": 30,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "769/2401",
+   "ach": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 30
+    },
+    "face2": {
+     "3": 150
+    },
+    "edge": {
+     "4": 240
+    },
+    "vertex": {
+     "5": 120
+    }
+   },
+   "cell_types": {
+    "5,10,10,5": 120
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "pin-published",
+   "m": 7,
+   "klass": "odd"
+  },
+  {
+   "name": "Z4d8",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     8,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     8,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     8
+    ]
+   ],
+   "D": 8,
+   "detGram": "1/64",
+   "minNorm2": "1/16",
+   "f_vector": [
+    48,
+    96,
+    64,
+    16
+   ],
+   "facet_sizes": {
+    "8": 6,
+    "12": 8,
+    "24": 2
+   },
+   "relevant_count": 16,
+   "cstar_count": 16,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "21/64",
+   "ach": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 16
+    },
+    "face2": {
+     "3": 36,
+     "4": 28
+    },
+    "edge": {
+     "4": 24,
+     "6": 72
+    },
+    "vertex": {
+     "8": 48
+    }
+   },
+   "cell_types": {
+    "8,16,14,6": 48
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "source": "pin-published",
+   "m": 8,
+   "klass": "4m"
+  },
+  {
+   "name": "Z4d9",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     9,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     9,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     9
+    ]
+   ],
+   "D": 9,
+   "detGram": "1/81",
+   "minNorm2": "4/81",
+   "f_vector": [
+    120,
+    240,
+    150,
+    30
+   ],
+   "facet_sizes": {
+    "12": 20,
+    "24": 10
+   },
+   "relevant_count": 30,
+   "cstar_count": 30,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "2081/6561",
+   "ach": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 30
+    },
+    "face2": {
+     "3": 150
+    },
+    "edge": {
+     "4": 240
+    },
+    "vertex": {
+     "5": 120
+    }
+   },
+   "cell_types": {
+    "5,10,10,5": 120
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "pin-published",
+   "m": 9,
+   "klass": "odd"
+  },
+  {
+   "name": "Z4d10",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     10,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     10,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     10
+    ]
+   ],
+   "D": 10,
+   "detGram": "1/100",
+   "minNorm2": "1/25",
+   "f_vector": [
+    72,
+    156,
+    108,
+    24
+   ],
+   "facet_sizes": {
+    "12": 22,
+    "24": 2
+   },
+   "relevant_count": 24,
+   "cstar_count": 24,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "397/1250",
+   "ach": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 24
+    },
+    "face2": {
+     "3": 96,
+     "4": 12
+    },
+    "edge": {
+     "4": 96,
+     "5": 60
+    },
+    "vertex": {
+     "6": 72
+    }
+   },
+   "cell_types": {
+    "6,13,13,6": 72
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "source": "pin-published",
+   "m": 10,
+   "klass": "2mod4"
+  },
+  {
+   "name": "Z4d11",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     11,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     11,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     11
+    ]
+   ],
+   "D": 11,
+   "detGram": "1/121",
+   "minNorm2": "4/121",
+   "f_vector": [
+    120,
+    240,
+    150,
+    30
+   ],
+   "facet_sizes": {
+    "12": 20,
+    "24": 10
+   },
+   "relevant_count": 30,
+   "cstar_count": 30,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "4621/14641",
+   "ach": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 30
+    },
+    "face2": {
+     "3": 150
+    },
+    "edge": {
+     "4": 240
+    },
+    "vertex": {
+     "5": 120
+    }
+   },
+   "cell_types": {
+    "5,10,10,5": 120
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "conjecture",
+   "m": 11,
+   "klass": "odd"
+  },
+  {
+   "name": "Z4d12",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     12,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     12,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     12
+    ]
+   ],
+   "D": 12,
+   "detGram": "1/144",
+   "minNorm2": "1/36",
+   "f_vector": [
+    48,
+    96,
+    64,
+    16
+   ],
+   "facet_sizes": {
+    "8": 6,
+    "12": 8,
+    "24": 2
+   },
+   "relevant_count": 16,
+   "cstar_count": 16,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "23/72",
+   "ach": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 16
+    },
+    "face2": {
+     "3": 36,
+     "4": 28
+    },
+    "edge": {
+     "4": 24,
+     "6": 72
+    },
+    "vertex": {
+     "8": 48
+    }
+   },
+   "cell_types": {
+    "8,16,14,6": 48
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "source": "pin-published",
+   "m": 12,
+   "klass": "4m"
+  },
+  {
+   "name": "Z4d13",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     13,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     13,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     13
+    ]
+   ],
+   "D": 13,
+   "detGram": "1/169",
+   "minNorm2": "4/169",
+   "f_vector": [
+    120,
+    240,
+    150,
+    30
+   ],
+   "facet_sizes": {
+    "12": 20,
+    "24": 10
+   },
+   "relevant_count": 30,
+   "cstar_count": 30,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "8989/28561",
+   "ach": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 30
+    },
+    "face2": {
+     "3": 150
+    },
+    "edge": {
+     "4": 240
+    },
+    "vertex": {
+     "5": 120
+    }
+   },
+   "cell_types": {
+    "5,10,10,5": 120
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "conjecture",
+   "m": 13,
+   "klass": "odd"
+  },
+  {
+   "name": "Z4d14",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     14,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     14,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     14
+    ]
+   ],
+   "D": 14,
+   "detGram": "1/196",
+   "minNorm2": "1/49",
+   "f_vector": [
+    72,
+    156,
+    108,
+    24
+   ],
+   "facet_sizes": {
+    "12": 22,
+    "24": 2
+   },
+   "relevant_count": 24,
+   "cstar_count": 24,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "1513/4802",
+   "ach": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 24
+    },
+    "face2": {
+     "3": 96,
+     "4": 12
+    },
+    "edge": {
+     "4": 96,
+     "5": 60
+    },
+    "vertex": {
+     "6": 72
+    }
+   },
+   "cell_types": {
+    "6,13,13,6": 72
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "source": "conjecture",
+   "m": 14,
+   "klass": "2mod4"
+  },
+  {
+   "name": "Z4d15",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     15,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     15,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     15
+    ]
+   ],
+   "D": 15,
+   "detGram": "1/225",
+   "minNorm2": "4/225",
+   "f_vector": [
+    120,
+    240,
+    150,
+    30
+   ],
+   "facet_sizes": {
+    "12": 20,
+    "24": 10
+   },
+   "relevant_count": 30,
+   "cstar_count": 30,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "3181/10125",
+   "ach": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 30
+    },
+    "face2": {
+     "3": 150
+    },
+    "edge": {
+     "4": 240
+    },
+    "vertex": {
+     "5": 120
+    }
+   },
+   "cell_types": {
+    "5,10,10,5": 120
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "conjecture",
+   "m": 15,
+   "klass": "odd"
+  },
+  {
+   "name": "Z4d16",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     16,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     16,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     16
+    ]
+   ],
+   "D": 16,
+   "detGram": "1/256",
+   "minNorm2": "1/64",
+   "f_vector": [
+    48,
+    96,
+    64,
+    16
+   ],
+   "facet_sizes": {
+    "8": 6,
+    "12": 8,
+    "24": 2
+   },
+   "relevant_count": 16,
+   "cstar_count": 16,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "81/256",
+   "ach": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 16
+    },
+    "face2": {
+     "3": 36,
+     "4": 28
+    },
+    "edge": {
+     "4": 24,
+     "6": 72
+    },
+    "vertex": {
+     "8": 48
+    }
+   },
+   "cell_types": {
+    "8,16,14,6": 48
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "source": "pin-published",
+   "m": 16,
+   "klass": "4m"
+  },
+  {
+   "name": "Z4d17",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     17,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     17,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     17
+    ]
+   ],
+   "D": 17,
+   "detGram": "1/289",
+   "minNorm2": "4/289",
+   "f_vector": [
+    120,
+    240,
+    150,
+    30
+   ],
+   "facet_sizes": {
+    "12": 20,
+    "24": 10
+   },
+   "relevant_count": 30,
+   "cstar_count": 30,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "26209/83521",
+   "ach": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 30
+    },
+    "face2": {
+     "3": 150
+    },
+    "edge": {
+     "4": 240
+    },
+    "vertex": {
+     "5": 120
+    }
+   },
+   "cell_types": {
+    "5,10,10,5": 120
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "conjecture",
+   "m": 17,
+   "klass": "odd"
+  },
+  {
+   "name": "Z4d18",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     18,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     18,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     18
+    ]
+   ],
+   "D": 18,
+   "detGram": "1/324",
+   "minNorm2": "1/81",
+   "f_vector": [
+    72,
+    156,
+    108,
+    24
+   ],
+   "facet_sizes": {
+    "12": 22,
+    "24": 2
+   },
+   "relevant_count": 24,
+   "cstar_count": 24,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "4121/13122",
+   "ach": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 24
+    },
+    "face2": {
+     "3": 96,
+     "4": 12
+    },
+    "edge": {
+     "4": 96,
+     "5": 60
+    },
+    "vertex": {
+     "6": 72
+    }
+   },
+   "cell_types": {
+    "6,13,13,6": 72
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "source": "conjecture",
+   "m": 18,
+   "klass": "2mod4"
+  },
+  {
+   "name": "Z4d20",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     20,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     20,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     20
+    ]
+   ],
+   "D": 20,
+   "detGram": "1/400",
+   "minNorm2": "1/100",
+   "f_vector": [
+    48,
+    96,
+    64,
+    16
+   ],
+   "facet_sizes": {
+    "8": 6,
+    "12": 8,
+    "24": 2
+   },
+   "relevant_count": 16,
+   "cstar_count": 16,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "63/200",
+   "ach": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 16
+    },
+    "face2": {
+     "3": 36,
+     "4": 28
+    },
+    "edge": {
+     "4": 24,
+     "6": 72
+    },
+    "vertex": {
+     "8": 48
+    }
+   },
+   "cell_types": {
+    "8,16,14,6": 48
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "source": "theorem",
+   "m": 20,
+   "klass": "4m"
+  },
+  {
+   "name": "Z4d22",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     22,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     22,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     22
+    ]
+   ],
+   "D": 22,
+   "detGram": "1/484",
+   "minNorm2": "1/121",
+   "f_vector": [
+    72,
+    156,
+    108,
+    24
+   ],
+   "facet_sizes": {
+    "12": 22,
+    "24": 2
+   },
+   "relevant_count": 24,
+   "cstar_count": 24,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "9181/29282",
+   "ach": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 24
+    },
+    "face2": {
+     "3": 96,
+     "4": 12
+    },
+    "edge": {
+     "4": 96,
+     "5": 60
+    },
+    "vertex": {
+     "6": 72
+    }
+   },
+   "cell_types": {
+    "6,13,13,6": 72
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "source": "conjecture",
+   "m": 22,
+   "klass": "2mod4"
+  },
+  {
+   "name": "Z4d24",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     24,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     24,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     24
+    ]
+   ],
+   "D": 24,
+   "detGram": "1/576",
+   "minNorm2": "1/144",
+   "f_vector": [
+    48,
+    96,
+    64,
+    16
+   ],
+   "facet_sizes": {
+    "8": 6,
+    "12": 8,
+    "24": 2
+   },
+   "relevant_count": 16,
+   "cstar_count": 16,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "181/576",
+   "ach": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 16
+    },
+    "face2": {
+     "3": 36,
+     "4": 28
+    },
+    "edge": {
+     "4": 24,
+     "6": 72
+    },
+    "vertex": {
+     "8": 48
+    }
+   },
+   "cell_types": {
+    "8,16,14,6": 48
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "source": "theorem",
+   "m": 24,
+   "klass": "4m"
+  },
+  {
+   "name": "Z4d28",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     28,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     28,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     28
+    ]
+   ],
+   "D": 28,
+   "detGram": "1/784",
+   "minNorm2": "1/196",
+   "f_vector": [
+    48,
+    96,
+    64,
+    16
+   ],
+   "facet_sizes": {
+    "8": 6,
+    "12": 8,
+    "24": 2
+   },
+   "relevant_count": 16,
+   "cstar_count": 16,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "123/392",
+   "ach": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 16
+    },
+    "face2": {
+     "3": 36,
+     "4": 28
+    },
+    "edge": {
+     "4": 24,
+     "6": 72
+    },
+    "vertex": {
+     "8": 48
+    }
+   },
+   "cell_types": {
+    "8,16,14,6": 48
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "source": "theorem",
+   "m": 28,
+   "klass": "4m"
+  },
+  {
+   "name": "Z4d32",
+   "basis": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     32,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     32,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     32
+    ]
+   ],
+   "D": 32,
+   "detGram": "1/1024",
+   "minNorm2": "1/256",
+   "f_vector": [
+    48,
+    96,
+    64,
+    16
+   ],
+   "facet_sizes": {
+    "8": 6,
+    "12": 8,
+    "24": 2
+   },
+   "relevant_count": 16,
+   "cstar_count": 16,
+   "cstar_equals_relevant": true,
+   "box_added_non_cstar": 0,
+   "rho2": "321/1024",
+   "ach": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "onset_hist": {
+    "facet": {
+     "2": 16
+    },
+    "face2": {
+     "3": 36,
+     "4": 28
+    },
+    "edge": {
+     "4": 24,
+     "6": 72
+    },
+    "vertex": {
+     "8": 48
+    }
+   },
+   "cell_types": {
+    "8,16,14,6": 48
+   },
+   "witnesses": {},
+   "expect": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "source": "theorem",
+   "m": 32,
+   "klass": "4m"
+  }
+ ],
+ "parity_table": [
+  {
+   "m": 2,
+   "class": "2mod4",
+   "ach": [
+    2,
+    3,
+    4,
+    8
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    8
+   ],
+   "source": "pin-published"
+  },
+  {
+   "m": 3,
+   "class": "odd",
+   "ach": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "pin-published"
+  },
+  {
+   "m": 4,
+   "class": "4m",
+   "ach": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "source": "pin-published"
+  },
+  {
+   "m": 5,
+   "class": "odd",
+   "ach": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "pin-published"
+  },
+  {
+   "m": 6,
+   "class": "2mod4",
+   "ach": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "source": "pin-published"
+  },
+  {
+   "m": 7,
+   "class": "odd",
+   "ach": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "pin-published"
+  },
+  {
+   "m": 8,
+   "class": "4m",
+   "ach": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "source": "pin-published"
+  },
+  {
+   "m": 9,
+   "class": "odd",
+   "ach": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "pin-published"
+  },
+  {
+   "m": 10,
+   "class": "2mod4",
+   "ach": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "source": "pin-published"
+  },
+  {
+   "m": 11,
+   "class": "odd",
+   "ach": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "conjecture"
+  },
+  {
+   "m": 12,
+   "class": "4m",
+   "ach": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "source": "pin-published"
+  },
+  {
+   "m": 13,
+   "class": "odd",
+   "ach": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "conjecture"
+  },
+  {
+   "m": 14,
+   "class": "2mod4",
+   "ach": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "source": "conjecture"
+  },
+  {
+   "m": 15,
+   "class": "odd",
+   "ach": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "conjecture"
+  },
+  {
+   "m": 16,
+   "class": "4m",
+   "ach": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "source": "pin-published"
+  },
+  {
+   "m": 17,
+   "class": "odd",
+   "ach": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "conjecture"
+  },
+  {
+   "m": 18,
+   "class": "2mod4",
+   "ach": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "source": "conjecture"
+  },
+  {
+   "m": 20,
+   "class": "4m",
+   "ach": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "source": "theorem"
+  },
+  {
+   "m": 22,
+   "class": "2mod4",
+   "ach": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "source": "conjecture"
+  },
+  {
+   "m": 24,
+   "class": "4m",
+   "ach": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "source": "theorem"
+  },
+  {
+   "m": 28,
+   "class": "4m",
+   "ach": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "source": "theorem"
+  },
+  {
+   "m": 32,
+   "class": "4m",
+   "ach": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "expected": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "source": "theorem"
+  }
+ ],
+ "open13_hits": [],
+ "skipped": [
+  "Z4d19",
+  "Z4d21",
+  "Z4d23"
+ ],
+ "notes": [
+  "Family: L_m = Z^4 + Z(1/m)(1,1,1,1), m in {2..24} u {28,32}. Per-lattice ach is a complete determination (L1-L4). The 4|m class values are THEOREM predictions (A3* (+) (2/m)Z u, PRODUCT-ACH K2383, ach(A3*)={2,3,4} K2386); odd and m=2(4) class values for uncensused m are CONJECTURE tests; censused m are reproduction pins (K2395/K2400/K2393).",
+  "Z4d19 SKIPPED: ASSERT: xm overflow a=4347792138496 b=1444",
+  "Z4d21 SKIPPED: ASSERT: xm overflow a=107499924 b=85766121",
+  "Z4d23 SKIPPED: ASSERT: xm overflow a=185465284 b=148035889"
+ ],
+ "checks": 170212,
+ "failures": 0,
+ "failure_labels": []
+}

@@ -10,6 +10,7 @@ relations:
   - {type: verifies, target: K2395, note: "K2395出版CSV（lattices-m234.csv・lattices-m5.csv）のうち本kitのスコープと重なる576行（Z4 m∈{2,3,4,5}の366+D4 m∈{2,3,4}の210）を独立実装（machinery抽出再実装・窓修正済み・join keyは(親,m,(Z/m)^4部分群の元集合)で正準生成子規約に非依存）でper-lattice照合: ach・f_vector・rho2・detGram・relevant_count・cell_typesが576/576一致（K2399の732/732に次ぐ第3の独立確認）"}
   - {type: extends, target: K2399, note: "K2399次課題(a)『D4Gのような小indexのG族』候補を実施。K2399のA4/A4*族掃引と併せ、4古典親（Z4/D4/A4/A4*）+D4G親のsuperlattice negative censusは1528格子になる"}
   - {type: related, target: K2393, note: "K2393 repro12（修正窓c*=2D·num/den）を再現: 11/12行がK2393出版表と一致し、D4G行はK2395訂正マーカー後の真値ach={2,4,8,16}（16頂点4-cube×16のみ）と一致。本kitの窓中心はK2395訂正と同一修正（旧中心y/(2D)の被覆保証欠落がK2393 D4G行のtruncation artifactの原因）"}
+  - {type: extended-by, target: K2405, note: "次課題(b)『diagonal族 m-parity 3分類の一般 m 定理化』を K2405 が決着: Z4d を guard 上限26値・D4d 4値に拡大し3分類を signature（ach・f・rel・胞型）単位で確定。4|m は Theorem B（ach={2,3,4,6,8}・rho2=5/16+1/m²・手証明）・odd/≡2(4) の rho2 閉形式も確定（2独立計算）"}
 artifacts:
   - {path: research/experiments/lat4-d4g-super-sweep-1347z-20261215/scripts/superlat_census.js, role: verifier, note: "純JS・依存なし・全積2^52ガード・決定論的LCG・sha256自己検査・L1-L4認証（K2393と同一枠組）+superlattice掃引driver（repro12・Z4/D4タワー・D4Gタワー・diagonal族・pin照合）"}
   - {path: research/experiments/lat4-d4g-super-sweep-1347z-20261215/output/superlat-log.json, role: data, note: "run1正本（652格子・checks=2,978,225・failures=0・3回byte-identical・per-latticeにbasis・ach・onset_hist・cell_types等）"}
