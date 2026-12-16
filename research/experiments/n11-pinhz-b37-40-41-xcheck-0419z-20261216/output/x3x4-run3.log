@@ -1,0 +1,41 @@
+PASS X3.claim-before-measure.b37 | 2026-12-16 03:21:39
+PASS X3.claim-before-measure.b37r | 2026-12-16 03:44:12
+PASS X3.claim-before-measure.b40 | 2026-12-16 03:37:52
+PASS X3.claim-before-measure.b41 | 2026-12-16 03:52:13
+PASS X3.order.b37-original | 2026-12-16T03:21:13Z < 2026-12-16 03:21:39
+PASS X3.order.b37-reclaim | 2026-12-16T03:43:59Z < 2026-12-16 03:44:12
+PASS X3.order.b40 | 2026-12-16T03:37:23Z < 2026-12-16 03:37:52
+PASS X3.order.b41 | 2026-12-16T03:51:47Z < 2026-12-16 03:52:13
+PASS X3.order.b37-reclaim-after-original
+PASS X3.claim-doc-identical.claim-b37-original | 3404 bytes
+PASS X3.claim-doc-identical.claim-b37-reclaim | 4382 bytes
+PASS X3.claim-doc-identical.claim-b40 | 3531 bytes
+PASS X3.claim-doc-identical.claim-b41 | 4045 bytes
+PASS X4.driver-sha256.b37 | measure_pinhz37r.sh
+PASS X4.driver-sha256.b40 | measure_pinhz40.sh
+PASS X4.driver-sha256.b41 | measure_pinhz41.sh
+PASS X4.fleet.host_bin
+PASS X4.fleet.third_impl
+PASS X4.measurelog.fleet-pins.b37
+PASS X4.measurelog.fleet-pins.b40
+PASS X4.measurelog.fleet-pins.b41
+PASS X4.worklist-copy._n11-230th-class5596-lane
+PASS X4.worklist-copy._n11-154th-class23482-lane
+PASS X4.group.b37.r1632.exactly-2 | [1632, 8793]
+PASS X4.group.b37.r1033.exactly-2 | [1033, 43784]
+PASS X4.group.r1749.is-3member | [1749, 39243, 56312]
+PASS X4.group.r1768.is-3member | [1768, 27534, 39955]
+PASS X4.group.r2026.exactly-2 | [2026, 30015]
+PASS X4.group.r740.is-3member | [740, 30418, 49628]
+PASS X4.b37.selection.only-exactly-2-groups | [1033, 1632]
+PASS X4.b37.selection.cheapest-first-order | r1632 14248170 then r1033 14413212
+PASS X4.b40.claim-ordering | 2026-12-16T03:21:13Z -> 2026-12-16T03:21:49Z -> 2026-12-16T03:33:10Z -> 2026-12-16T03:37:23Z
+PASS X4.b40.last-remaining-group | [1768]
+PASS X4.b41.discloses-40m-outside-protocol
+PASS X4.b41.discloses-60m-ladder
+PASS X4.b41.r634-deferral-documented
+PASS X4.b41.driver-40m-cap
+PASS X4.b41.driver-60m-ladder-step
+PASS X4.b41.r3338-in-185th-queue | queue rows 3284..3339 n=56
+PASS X4.b41.r3338-key-matches-r634-group | key 1190357676509364256:0 legal 94
+X3X4CLAIM374041_OK checks=40 BAD=0

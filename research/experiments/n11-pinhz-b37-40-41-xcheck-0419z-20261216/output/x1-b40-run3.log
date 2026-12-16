@@ -1,0 +1,79 @@
+PASS A: output inventory exact (27 files) | extra=[] missing=[]
+PASS A: no conflict/mismatch marker files
+PASS A: pinned worklist sha256
+PASS A: far rows in worklist with pinned key/legal
+PASS B r27534: partner lane raws found (13 files)
+PASS B r27534 pp1: replay_done + single replay line
+PASS B r27534 pp1: stderr empty
+PASS B r27534 pp2: replay_done + single replay line
+PASS B r27534 pp2: stderr empty
+PASS B r27534 pp3: replay_done + single replay line
+PASS B r27534 pp3: stderr empty
+PASS B r27534 pp4: replay_done + single replay line
+PASS B r27534 pp4: stderr empty
+PASS B r27534: gate 4/4 node-exact (fields 4-8) | got ['83', '0', '15000000', '1', '14993767']
+PASS B r27534: .gate.fields4-8 == gate value
+PASS B r27534: .done == "res nodes 15000000"
+PASS C r27534: partner gate 4 passes present + identical
+PASS C r27534: far gate == partner gate ledger (node-exact) | far=83,0,15000000,1,14993767 partner=83,0,15000000,1,14993767
+PASS C r27534: partner gate .done res/nodes agree
+PASS B r27534: third A/B prefix + result field
+PASS B r27534: third pair node-identical (fields 1-8,10-)
+PASS B r27534: third.done == "res nodes 30000000 pair-identical"
+PASS C r27534: partner third A/B @30M present
+PASS C r27534: partner third pair identical
+PASS C r27534: far third == partner third ledger (fields 3-8,10-) | far=5,83,83,1,17828670,9942182,1155314076268625920,128,clean,qua
+PASS C r27534: partner third.done res/nodes agree
+PASS B r27534: input.csv == printf form
+PASS B r27534: worklist line lo/hi/legal agree
+PASS B r39955: partner lane raws found (13 files)
+PASS B r39955 pp1: replay_done + single replay line
+PASS B r39955 pp1: stderr empty
+PASS B r39955 pp2: replay_done + single replay line
+PASS B r39955 pp2: stderr empty
+PASS B r39955 pp3: replay_done + single replay line
+PASS B r39955 pp3: stderr empty
+PASS B r39955 pp4: replay_done + single replay line
+PASS B r39955 pp4: stderr empty
+PASS B r39955: gate 4/4 node-exact (fields 4-8) | got ['83', '0', '15000000', '1', '14993767']
+PASS B r39955: .gate.fields4-8 == gate value
+PASS B r39955: .done == "res nodes 15000000"
+PASS C r39955: partner gate 4 passes present + identical
+PASS C r39955: far gate == partner gate ledger (node-exact) | far=83,0,15000000,1,14993767 partner=83,0,15000000,1,14993767
+PASS C r39955: partner gate .done res/nodes agree
+PASS B r39955: third A/B prefix + result field
+PASS B r39955: third pair node-identical (fields 1-8,10-)
+PASS B r39955: third.done == "res nodes 30000000 pair-identical"
+PASS C r39955: partner third A/B @30M present
+PASS C r39955: partner third pair identical
+PASS C r39955: far third == partner third ledger (fields 3-8,10-) | far=5,83,83,1,17828670,9942182,1155314076268625920,128,clean,qua
+PASS C r39955: partner third.done res/nodes agree
+PASS B r39955: input.csv == printf form
+PASS B r39955: worklist line lo/hi/legal agree
+PASS D: driver sha256 == pinned | 38b8579d2eb9d89eff4475215fccadbf678b550cadf4fb2c94ba1a52b8aa6670
+PASS D: driver BANK/WORK constants
+PASS D: driver gate cap 15M / third cap 30M
+PASS D r27534: driver pinned egate == lane raws | 83,0,15000000,1,14993767
+PASS D r27534: driver pinned ethird == lane raws
+PASS D r39955: driver pinned egate == lane raws | 83,0,15000000,1,14993767
+PASS D r39955: driver pinned ethird == lane raws
+PASS E: START line exactly 1 + pins + claim ref
+PASS E: claim-before-measure (claim 03:37:23Z < START 03:37:52)
+PASS E r27534: START count 1
+PASS E r27534: SKIP count 0
+PASS E r27534: gate 4/4 count 1
+PASS E r27534: GATE_PARTNER_MATCH count 1
+PASS E r27534: third pair identical line
+PASS E r27534: THIRD_PARTNER_MATCH line
+PASS E r39955: START count 1
+PASS E r39955: SKIP count 0
+PASS E r39955: gate 4/4 count 1
+PASS E r39955: GATE_PARTNER_MATCH count 1
+PASS E r39955: third pair identical line
+PASS E r39955: THIRD_PARTNER_MATCH line
+PASS E: PINHZ40_DONE (2 rows) exactly 1 and last
+PASS E: no findings (CONFLICT/NOT_NODE_EXACT/PAIR_MISMATCH/HARD_ERROR/PARSE_FAIL/CORRUPT/DEADLINE_STOP)
+PASS F: SRC host_bin pin
+PASS F: SRC third_impl.js pin
+
+PINHZ40_OK checks=77 BAD=0
