@@ -115,3 +115,53 @@ SHA verified 21/21 non-empty + 4 empty .err MANIFEST-covered).
   UNKNOWN (unchanged).** check.py/build.py not run (no repo
   checkout; n11-lane convention). PC unreachable (scheduled task);
   mount used read-only.
+
+## Harvest-kit third-party xcheck (same 0840z session, ~09:38-09:55Z)
+
+The 0910z session published the harvest kit
+(research/experiments/n11-185th-lane-harvest-0910z-20261216, 25 files,
+09:24-09:25Z). This session performed an independent third-party xcheck
+from a different vantage and published it as
+research/experiments/n11-185th-lane-harvest-xcheck-0840z-20261216
+(24 files, commits 45244f72 / 6daf0fa3 / ae7a15a0; fetch-back 24/24
+git blob SHA match):
+
+- X0: all 15 fetchable kit files sha256-verified against the kit's own
+  MANIFEST (15/15 MATCH; git blob SHAs recorded in evidence).
+- X1: all 4 script families re-run 3x on an independent stage (fresh
+  copy of the mount lane input/+output/ at /tmp/h14102, 863 files,
+  one-line LANE path diff for the two stage scripts; pincheck and
+  x5harvest byte-unmodified): assemble stdout f560d9f9 BAD=0 (56/56,
+  win=14 loss=40 indef=2 [r3310,r3326], two_impl 52/52) with
+  re-derived CSV abbe78df / report 68bcaf27 byte-identical to the kit
+  AND to the driver's own final assemble on the mount; pincheck
+  d9fe01fc PASS=7 BAD=0; consolidate ea421346; x5harvest 84b95ef9
+  X5HARVEST_OK checks=36 BAD=0. All byte-identical to the kit's
+  published run1 logs.
+- X2: raw transcripts re-derived from scratch on the stage: raw-gate-
+  passes 1,104 lines a0d7ae53, raw-third 128 lines 04123ddd, raw-k18cal
+  9 lines 8ae5daf9 — all sha256 MATCH vs the kit MANIFEST.
+- X3: claim ordering verified via API: lane DONE 09:09:52Z < harvest
+  claim af0d248f 09:13:52Z < kit publication 09:24Z
+  (claim-before-measure holds).
+- X5: the kit's walk-index-0913z.txt is sha256-equal (eac37001) to
+  this session's own walk (git blob 818d8b0c), so their 36-check
+  closeout re-run against it is equivalent; their results agree
+  line-by-line with this session's own 28-check addendum on every
+  shared fact (open set == r26286 vs partner r3293 only, qualifying 1
+  @15M, exclusions 0, r634/r2026 groups closed).
+
+Parallel-run note: the r26286 duppin-side obligation born with this
+lane was claimed by the 0910z session (f1d02e9e 09:27:51Z) and its
+battery kit published (n11-r26286-duppin-side-0910z-20261216, 23
+files, complete 09:35:35Z); this session did not touch it. The 0855z
+session also published corroborations (X5CURRENT0920 kit 09:32:30Z,
+provenance + transcript cross-check addenda 09:33-09:35Z) — different
+vantage, consistent results.
+
+Epistemic status unchanged: 11x11 empty board UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+chain-owner-only; r3294/r3333 gate-decisive/third-INDEF escalation
+(40M, b41 precedent) and r3310/r3326 complete-INDEF remain chain-owner
+calls. check.py/build.py not run (no repo checkout; n11-lane
+convention). PC unreachable (scheduled task); mount used read-only.
