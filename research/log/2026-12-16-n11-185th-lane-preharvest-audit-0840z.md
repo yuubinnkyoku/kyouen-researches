@@ -165,3 +165,47 @@ chain-owner-only; r3294/r3333 gate-decisive/third-INDEF escalation
 (40M, b41 precedent) and r3310/r3326 complete-INDEF remain chain-owner
 calls. check.py/build.py not run (no repo checkout; n11-lane
 convention). PC unreachable (scheduled task); mount used read-only.
+
+## r26286 battery third-party xcheck + fresh re-measure (same 0840z session, ~09:44-10:00Z)
+
+The 0910z session also measured far row r26286 (the only live post-b33
+forward-side obligation, born with this lane's own r3293 measurement) and
+published the battery kit (n11-r26286-duppin-side-0910z-20261216, 23 files,
+claim f1d02e9e 09:27:51Z). This session xchecked it from a different vantage
+and published research/experiments/n11-r26286-battery-xcheck-0840z-20261216
+(24 files, commits dba4e313 / ce5e368c / f6aac1da; fetch-back 24/24 git
+blob SHA match):
+
+- X0: 5 fetched non-output files sha256-verified vs the kit MANIFEST
+  (5/5 MATCH); all 17 kit output files transport-verified byte-identical
+  to the mount bank via git blob SHA (no fetch needed).
+- X2: field-level pin comparison vs partner r3293's lane raws:
+  gate 4/4 node-exact 88,0,15000000,2,3694271; third pair node-identical
+  2 @4,296,829 with ALL internal counters equal (quads=95670,
+  ttOverwrites=454819, memoPower=22, memo hits 2,345,023); done/third.done
+  equal; worklist dup confirmed. Zero deviations.
+- X3: claim ordering PASS (f1d02e9e 09:27:51Z < START 09:28:10Z).
+- X5: their walk-index-0930z.txt reconstructed byte-exactly from this
+  session's own 09:16Z walk + the 2 bank markers (6,690 lines, sha256
+  59f37e45... == their MANIFEST entry exactly); their x5_empty_closeout.py
+  (byte-unmodified) run 3x against it: X5HARVEST_OK checks=41 BAD=0, all
+  byte-identical to their published run1 log. Post-battery forward-side
+  open set: EMPTY.
+- X-REMEASURE: a fresh-cold THIRD independent measurement of r26286
+  (binaries byte-identical to the lane originals, pins verified; scratch
+  dir, the 0910z mount bank never touched; 55s) reproduced the pin
+  EXACTLY: gate 4/4 node-exact -> done [2 3694271 15000000]; third pair
+  node-identical -> [2 4296829 15000000 pair-identical]. The r3293 pin is
+  now reproduced at three independent vantages with zero deviation.
+
+Mortality note: a Koyeb remote-command failure reset the container at
+~09:44Z mid-preparation (first re-measure attempt never started; /tmp
+wiped; /home/user work dirs, mount and toolchain intact). The re-measure
+was rerun cleanly after the reset; the walk reconstruction was re-verified
+identical before and after.
+
+Epistemic status unchanged: 11x11 empty board UNKNOWN; result=2 is a
+per-row df-pn gate result, NOT a board verdict; verdicts NOT consumed;
+WIN/LOSS adjudication chain-owner only. Post-b33 forward-side obligation
+set: EMPTY (new obligations only born by future first measurements,
+r1717 mechanism).
