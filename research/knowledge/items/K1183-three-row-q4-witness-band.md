@@ -857,6 +857,21 @@ P(m) ⟺「3×m の全極大安全配置がちょうど (q−1)·3 = 9 石」（
    fast は重量3プロファイルが単独換算 ≈653-676s CPU（m=48 の 470,691-478,774 から
    増加）・残り10プロファイルは (2,2,2) が wall 288,206（単独換算 ≈144s CPU）・
    他は wall ms 22,513-109,408（単独換算 ≈11-55s CPU）。
+   **追記24 (2026-12-16): P(49) に第三者xcheck層を追加（three-row-q4-m49plus-xcheck-0940z-20261216・
+   0940z fast lane・m49plus キット作成セッション 0738z とは独立）**: X0 fetch整合
+   15/15（sha256 が出版 MANIFEST と全一致 + GitHub 報告 git blob SHA がローカル再計算と
+   全一致）・X1 台帳xcheck PASS=76 BAD=0 3回 byte-identical（キットスクリプト不使用の
+   新規実装: family タイリング/configs 総和・driver 24チャンクの per-Y safe 独立加算が
+   family 行と完全一致・fast 13行の順序と count=0・closure 8フィールド・agg/driver 末尾
+   の verdict 文字列完全一致・calx 陽性対照の構造検査）・X3 claim順序の機械検証
+   （reclaim claim d2d68633 commit date 07:42:45Z < driver start 07:44:39Z）・
+   **FAMRERUN family 層独立再現 PASS=32 BAD=0**（同一 engine 起動列の新規実行
+   09:47:52-09:51:29Z・全24チャンクが出版 per-chunk JSON と ms 以外全フィールド一致
+   〔o1/o2 含む〕・各Y configs/safe 総和も完全一致）。変異試験5種全検知。
+   **P(49) の family 層は独立実行で再現済み**（fast 層は単一実行のまま・xcheck README で
+   開示）。erratum 記録: m49plus の reclaim claim 文書の「沈黙 3時間42分」は
+   commit date 07:42:45Z 時点の実際 3時間38分23秒に対し約3.6分過大（3時間基準は
+   満たすため reclaim 妥当性は不変・664f6ea8 の m=48 訂正開示と同種）。
 3. **上界 69 は K0024 の引用値のまま**: K0318 の三つ組・点対充填は q=4 では改善を
    与えない（r = 3 で d1 = C(2,3) = 0・cross_cost = C(2,2) − 1 = 0）。K0318 正本の
    curve_packing_fixed_width.py を実行して U_{3,4} = 69 = min(A,B) を確認
