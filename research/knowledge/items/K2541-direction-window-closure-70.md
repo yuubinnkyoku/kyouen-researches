@@ -168,3 +168,21 @@ K2540 の障壁は一様（m 非依存）chop 予算が 4(2−√2) を超えら
   **70（本項・列挙側拡張）**。
 - 11×11 空盤 UNKNOWN・verdicts 不消費・check.py/build.py 未実施
   （repo checkout なし・慣例開示）。
+
+## 追記 1（1905z セッション後半・self-check・第 2 vantage）
+
+同一セッション内で独立アルゴリズムによる再検証 kit を出版した:
+`research/experiments/circle-70-closure-selfcheck-1910z-20261216/`
+（5 ファイル・commit 0ec293be・fetch-back 5/5 git blob SHA 一致）。
+
+- k=4 を itertools.combinations で再列挙: 28 / 4 / 0 一致。
+- k=3・k=2・t=2 を drop/add swap 空間 DFS（pool 72 = classes ≤ √34・
+  beyond 24・閉条件 sum_vec(R) = sum_vec(A)・t=2 は sum_vec(W) = −ud）
+  で再列挙: 4740/28/0・122288/184/0・476/0/0 全一致。
+- 円循環判定を Fraction 外接円検査（det4 と独立）で再実装:
+  全閉集合 216 個（4+28+184）が非円循環で一致 → kill ステップ二重確認。
+
+n=69 への拡張の実行可能性探査（参考データ・検証ではない）:
+必要要素 152 個（長さ² ≤ 80）・k=4 窓幅 1.956 の all-t=1 列挙だけで
+CPython 280 秒で完了せず。n=69 は窓幅 ≥ 1 のため全 k に t サブケースが
+存在（n=70 では k=3,4 は全 t=1 だった）。長期レーン向き。
