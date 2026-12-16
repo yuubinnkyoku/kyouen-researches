@@ -147,3 +147,23 @@ maxCircle(n) ≤ π(D*+√2/2)² + b·n/D*（D* = 507/64・b = 122901/23956・n 
 research/experiments/circle-chordbudget-cap-1535z-20261216/
 （scripts 1 点・output 1 点・README・MANIFEST-sha256・計 5 ファイル）。
 実行 `node scripts/circle_chordbudget_cap.js`（依存なし・決定論的・約 2.3 秒）。
+
+## 追記（2026-12-16・1540z 実行・K2532 による閾値の更なる低下と本項キットの第三者 xcheck）
+
+K2532（短ベクトル和）が本項の万有弦予算（補題B・b = 122901/23956）を継承し、
+弦ベクトルの本数側を短ベクトル和下界（相異なる m 本の非零格子ベクトルの
+長さ総和 ≥ S(m)）で支配することで、**maxCircle(n) < n の閾値を本項の 664 から
+182 に改善**した（3.65 分の 1）。三分法（caseA/fits/wrap）と arcsin の凸性は
+新しい証明には不要になり、解析的入力は π・√2・√3 の 3 定数に減った。
+奇数 open は [137,663]（264 個）から [137,181]（23 個）へ、s_n ≥ LB'(n) の
+有効域は [664,∞) から [182,∞) へ。本項の s_n レンジ表の N_12..N_16 = 664 は
+domain-clip（n ≥ 664 の範囲で評価したことによるクリップ）で、真値は
+N_12=182・N_13=218・N_14=284・N_15=362・N_16=453・N_17=558（K2532 が決定）。
+
+また本項の検証キットに対する第三者 xcheck を
+research/experiments/circle-chordbudget-xcheck-1540z-20261216/ に実施・出版した:
+X0 fetch 正本の再 hash 3/3 PASS・git blob SHA 4 件のローカル再計算一致・
+X1 出版スクリプト 3 回再実行が出版 output/log.json と byte-identical・
+X2 外部変異 3 種（π 証明書定数・予算分子・予算分母）すべて CHK で kill・
+X3 出版主張（n₀=664・D*=507/64・checkCount=4565・奇数 open 264 個）と整合。
+SUMMARY PASS=7 BAD=0・3 回実行 byte-identical。
