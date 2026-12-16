@@ -1,6 +1,6 @@
 ---
 id: K1183
-title: "3×m・q=4: witness band m=4..23・m=24..51 は witness-free（P(24..51)・P(47)/P(48)/P(49) は第三者xcheck済み） — M_{3,4} ∈ [24, 69]（不確定幅 52..68・52..58 は並走claim済み出版待ち）"
+title: "3×m・q=4: witness band m=4..23・m=24..51 は witness-free（P(24..51)・P(46)..P(51) は第三者xcheck済み） — M_{3,4} ∈ [24, 69]（不確定幅 52..68・52..59 は並走claim済み出版待ち）"
 kind: proposition
 status: computed
 topics: [rectangles, maximal-safe, variants]
@@ -926,6 +926,7 @@ P(m) ⟺「3×m の全極大安全配置がちょうど (q−1)·3 = 9 石」（
    超過）。fetch-back 48/48 git blob SHA 一致。**P(47) の family 層は独立実行で再現済み**
    （fast 層は単一実行のまま・開示）。今後の mXXplus xcheck は修正版 bounds（末境=NSUB）を
    使うこと（m=57 掃引中の 1405z セッションへの前方注意として記録）。
+   **追記28 (2026-12-16): P(46)/P(50)/P(51) に第三者xcheck層を追加（three-row-q4-m46-50-51-xcheck-1415z-20261216・1415z fast lane・各キット作成セッション〔m46=0615z・m50=0455z・m51=0521z〕とは独立・単一実行のまま交叉検証未実施だった3キットの統合検証）**: X0 fetch整合 3キット×14エントリ sha256 ALL-OK + git blob SHA 45/45 一致（15ファイル/キット・ローカル再計算 sha1("blob <len>\0"+bytes)・m46/m50 の共有スクリプト7点と m51 の共有6点は blob SHA 完全一致で同一世代エンジン）。X1-adapted 修正チェッカー（追記27 の xcheck_mkit47.py・bounds 末境=NSUB）で m=46 PASS=74 BAD=0（md5 c737b2ae…・NSUB=15,180 は旧 bounds bug AFFECTED・heavy-ms-min 300000・重量3は341-349s）・m=50 PASS=74 BAD=0（md5 39f875be…・NSUB=19,600=8·2,450 で旧バグ潜伏・heavy-ms-min 600000・重量3は640-651s）・m=51 PASS=76 BAD=0（md5 bf43277c…・NSUB=20,825 は AFFECTED・pool型 sweep51.sh・D2 payload 13行検査含む・重量3は1,250-1,549s）・各3回 byte-identical・キット側欠陥 0件。変異試験 5種×3キット=15/15 検知。FAMRERUN family 層独立再現 3キット×24チャンク=72チャンク全フィールド一致（compare PASS=32 BAD=0 3回 byte-identical・m46 md5 a19dd931…/m50 6c6bfb19…/m51 3f4b59aa…・m=46 Y1 deep per-chunk {2,3,5,5,10,12,17,26} 総和80=出版値を新規実行で再現・m50/m51 は全チャンク deep=0）。claim順序機械検証（m46 f07db183 02:32:44Z→141255d9 reclaim 06:17:30Z→出版 26f08065 06:43:39Z・m50 989fce41 04:57:23Z→出版 21b9a858 05:49:07Z・m51 b3a1e2f9 05:25:37Z→出版 81d86a89 06:18:57Z・すべて claim-before-measure 成立）。fetch-back 45/45 git blob SHA 一致（出版 d49c4320〔output 36点〕+ 2babc4f1〔scripts+evidence+README+MANIFEST〕+ 7f6ea510〔fix: batch末尾catのtrailing newline欠落で ===END=== が混入した4ファイルを再push・rerun51_outer.log を完走版に差し替え〕）。**P(46)/P(50)/P(51) の family 層は独立実行で再現済み**（fast 層は単一実行のまま・m=58 掃引が同一1コア cgroup 占有中のため再実行不採用・開示）。これにより第三者xcheck済み幅は m=46..51 の6幅（m=47 は追記27・m=48/49 は m48plus/m49plus xcheck）。
 3. **上界 69 は K0024 の引用値のまま**: K0318 の三つ組・点対充填は q=4 では改善を
    与えない（r = 3 で d1 = C(2,3) = 0・cross_cost = C(2,2) − 1 = 0）。K0318 正本の
    curve_packing_fixed_width.py を実行して U_{3,4} = 69 = min(A,B) を確認
