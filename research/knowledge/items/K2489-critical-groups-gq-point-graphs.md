@@ -46,10 +46,10 @@ artifacts:
   role: proof
   note: "定理・9 行の表・等スペクトル対・公表値の再現・分離・ゲート・性能測定・限界・監査・参考文献"
 - path: research/experiments/w3q-sandpile-20261216/output/oc-deepseek.txt
-  role: prose
+  role: log
   note: "deepseek-v4.1-flash-free の監査。8 盤で exponent = θ1θ2 が成立すること、4 盤をまとめた文献は見当たらないこと、Lorenzini/Brouwer–van Maldeghem 等の参照"
 - path: research/experiments/w3q-sandpile-20261216/output/oc-muse.txt
-  role: prose
+  role: log
   note: "muse-ember-1.1-free の監査。証明の 2 つの誤り、定義の誤り、C_4 の型不一致、Ducey らの Example 3.6 と KG(6,2) の同定、Q(4,3) を次に測るべきという提案（本項で実施）"
 ---
 

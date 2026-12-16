@@ -26,7 +26,7 @@ artifacts:
   role: verifier
   note: "35 テスト。等式の一般形（正則でない道 P5 でも nullity_p(L) で成立）と、正則形が非正則グラフで壊れることの両方を固定する"
 - path: research/experiments/w3q-sandpile-20261216/output/oc-muse.txt
-  role: prose
+  role: log
   note: "証明の 2 つの誤り（分解と L' の同定）と K_2 の反例、Z^n/im L の定義誤り、C_4 の型不一致、先行研究の指摘を含む監査"
 ---
 
