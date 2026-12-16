@@ -194,3 +194,36 @@ kit: research/experiments/circle-square-width-xcheck-1720z-20261216/
   （n > 3000）が厳密に閉じた。数値の変更なし。
 - census の prefixEq/tightEq 分類は XR では正確なマルチセット比較で実施し
   出版の float 分類と完全一致（区間窓ケース 0・平方因子偶然一致なし）。
+
+## 第三者検証（1815z xcheck・第二 vantage）— XCHECK1815Z_OK
+
+- キット: `research/experiments/circle-square-width-xcheck-1815z-20261216/`
+  （第三者・第二 vantage・1720z とは独立の環境・2026-12-16 1815Z セッション）。
+- **X0（ハッシュ照合）**: MANIFEST sha256 3/3 一致・git blob SHA 4/4
+  （script 308f4c05 / log.json ef36691e / README e3c3ae19 / MANIFEST 6fc2a661）。
+  1720z 第一 vantage キットの X0 記録と完全一致。
+- **X1（出版スクリプト再実行）**: 3 回 rc=0・allPass=true・checks=11・
+  出版 log.json と content-identical。
+- **X2（外部変異）**: 3/3 kill（予算 4→6 で n₀ 72→158・KP4 予算 4.1 でピン破壊・
+  census 予算 3(n−1) で budgetViol=4301〔第二 vantage 独自の変異体〕）。
+- **XR（独立 Python 実装）**: 9/9 PASS・3 回 byte-identical（sha256 9930df1a…）。
+  全出版数値を再現（閾値 72/74・最小性 71・KP4 spot 15 点・up-set 新旧 37+37 行・
+  census 633,708 円・tightEq 790・budgetTight 10・漸近 3 点等）。
+- **erratum 2 件目（新規・系 1 の cap 方向・n=2 反例）**: 「maxCircle(n) ≤
+  K_P^{(4)}(n)（全 n ≥ 2）」は n=2 で反例。K_P^{(4)}(2) = 3 < 4 = maxCircle(2)
+  （2×2 盤の 4 隅点は同一円上）。認証済み cap 方向は P_lo 側:
+  maxCircle(n) ≤ max{k : P_lo(k) ≤ 4(n−1)}（n=2 では P_lo 側 = 4 で正しい）。
+  P_hi convention と P_lo convention の不一致は [2,10000] で n=2 のみ（両 budget とも）。
+  [3,10000] は 0 不一致・最小境界 gap ≈ 0.166（n=6203, k=1385）。下游影響なし
+  （up-set 表は全行 ≥ 133・chain は n ≥ 17 制限済み・系 2 の [69,∞) は P_lo cap でも
+  [69,5000] 全数成立）。修正案: 域を n ≥ 3 に制限するか cap 定義を P_lo に変更
+  （値は [3,10000] で不変・判断は chain-owner 待ち）。後続 K2539（18:22Z 出版）は
+  cap を m ≥ 5 円に限定しており n=2 反例には当たらない（P_hi 方向の論点は共通・未検証）。
+- **erratum 1 の第二 vantage 独立確認**: π 下界誤り（違反 ≈ 1.54e-18）を
+  Decimal Machin 級数（誤差 < 4e-39）で再確認。1720z の分析と全共有事実で一致。
+- **方法論注記（LB3 非単調性）**: max(LB'(n), LB'''(n)) は [17,5000] に 3 下降点
+  （1414→1415: 30→29・1531→1532: 31→30・4127→4128: 47→46）。up-set 表 N_k の
+  計算に n についての二分探索は使えない（出版 JS の線形走査は正しい）。
+  own-bug 開示: 初回 XR ドラフトは二分探索で k=47 を 4129 と誤算
+  （線形走査で 4127 = 出版値に修正済み・最終成果への影響なし）。
+- 本 xcheck は 11×11 空盤の勝敗を扱わない（UNKNOWN 不変・verdicts 不消費）。
