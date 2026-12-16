@@ -61,17 +61,23 @@ TAIL = """
 | `fermat.py` | lines of PG(3,q) and the Fermat cubic |
 | `srg40.py` | W(3,3) and Q(4,3), both srg(40,12,2,4) |
 | `caps.py` | cap counts, Sturm, log-concavity, rational roots |
-| `run.py` | the gate suite, writes `output/model.json` |
+| `run.py` | the gate suite, writes `output/model.json` and `output/timing.json` |
 | `test_cubic.py` | 27 tests |
 | `mutate.py` | mutation harness |
 
 ## Reproduce
 
 ```sh
-python run.py                 # gates + output/model.json
-python -m unittest test_cubic # 27 tests
-python mutate.py              # mutation harness
-python make_readme.py         # regenerate this file from the artifact
+python -B run.py                 # gates + output/model.json
+python -B -m unittest test_cubic # 31 tests
+python -B mutate.py              # mutation harness
+python -B make_readme.py         # regenerate this file from the artifact
+
+`model.json` is byte-identical across runs; the wall clock lives in
+`timing.json`, so `git diff --exit-code output/model.json` is a real gate. Use
+`-B` (or `PYTHONDONTWRITEBYTECODE=1`) after running the mutation harness: a
+mutant in the bytecode cache outlives the restore, and because the restore gives
+the file a fresh mtime the cache check does not notice.
 ```
 """
 

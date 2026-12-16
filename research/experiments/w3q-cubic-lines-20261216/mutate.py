@@ -42,9 +42,14 @@ MUTANTS = [
 
 
 def run_test(name, budget=200):
+    # PYTHONDONTWRITEBYTECODE: a byte-cached module compiled from the mutant
+    # survives the restore and poisons later runs, because copyfile/move give
+    # the restored file a fresh mtime but the cache check is mtime+size.
+    env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
     try:
-        r = subprocess.run([sys.executable, "-m", "unittest", name],
-                           cwd=HERE, capture_output=True, text=True, timeout=budget)
+        r = subprocess.run([sys.executable, "-B", "-m", "unittest", name],
+                           cwd=HERE, capture_output=True, text=True, timeout=budget,
+                           env=env)
         return r.returncode == 0
     except subprocess.TimeoutExpired:
         return False

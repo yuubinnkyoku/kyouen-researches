@@ -282,20 +282,24 @@ def main():
     gate("separation-at-6", sep == 6, "index=%s values=%s" % (sep, sep_vals))
     gate("agree-through-5", cw[1:6] == cq[1:6], str(cw[1:6]))
 
-    model["elapsed_seconds"] = round(time.time() - t0, 2)
+    elapsed = round(time.time() - t0, 2)
     model["gates_failed"] = sum(1 for g in gates if not g["ok"])
     model["gate_count"] = len(gates)
-    blob = json.dumps({k: v for k, v in model.items()
-                       if k not in ("elapsed_seconds",)}, sort_keys=True,
-                      ensure_ascii=False)
+    # The digest covers exactly what goes into model.json, and the wall clock
+    # stays out of that file: a runtime field inside the artifact makes
+    # `git diff --exit-code` useless as a reproducibility gate.
+    blob = json.dumps(model, sort_keys=True, ensure_ascii=False)
     model["digest"] = hashlib.sha256(blob.encode("utf-8")).hexdigest()
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, "model.json"), "w", encoding="utf-8", newline="\n") as fh:
         json.dump(model, fh, indent=2, sort_keys=True, ensure_ascii=False)
         fh.write("\n")
+    with open(os.path.join(OUT, "timing.json"), "w", encoding="utf-8", newline="\n") as fh:
+        json.dump({"elapsed_seconds": elapsed, "digest": model["digest"]},
+                  fh, indent=2, sort_keys=True)
+        fh.write("\n")
     print("gates %d failed %d digest %s (%.2fs)"
-          % (len(gates), model["gates_failed"], model["digest"][:16],
-             model["elapsed_seconds"]))
+          % (len(gates), model["gates_failed"], model["digest"][:16], elapsed))
     for g in gates:
         if not g["ok"]:
             print("  FAILED", g["name"], g["detail"])
