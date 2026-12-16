@@ -128,3 +128,16 @@ corruption: pin_run1.txt "PIN_CHECK PASS=10 BAD=0" -> "PASS=10 BAD=1" (scratch c
 X5XCHECK-style detection via rederive_10237.py L1:
 BAD  L1 pin_run1: PIN_CHECK PASS=10 BAD=0; r3087 gate/third values match raws
 rc=1
+
+--- MUT-M (addendum 2: log-census layer) ---
+corruption: lane10237.log r3085 resume-2 third line deleted (scratch copy)
+detection via rederive_10237.py (rc=1, BAD=4):
+BAD  R8c driver log: every row either SKIP or has gate+third log lines  missing=[3085]
+BAD  R8f log census  total=161 {'banner': 2, 'skip': 42, 'start': 40, 'gate': 38, 'third': 38, 'done': 1, 'other': 0}
+BAD  R8j r3085 has exactly 4 log lines (resume-1 START, gate, resume-2 START, third)  n=3
+BAD  R8k r3085 restart wall arithmetic (requires 4 log lines)  n/a
+
+--- MUT-N (addendum 2: r3077 forensics) ---
+corruption: lane10237.log r3077 third timestamp 13:21:03 -> 13:22:03 (scratch copy)
+detection via rederive_10237.py (rc=1, BAD=1):
+BAD  R8i r3077 gate predates the log  window=81s gate_sum=73.0s third_sum=19.63s

@@ -224,6 +224,71 @@ chk("R8d driver log values match raw transcripts (gate/third/START key+legal)",
 chk("R8e r3099 driver-log third line is the 30M resolving pass",
     thirds_log.get(3099) == (30000000, "2", "15200811"), str(thirds_log.get(3099)))
 
+# ---------- addendum 2: driver-log census + r3077/r3085 restart forensics ----------
+def hms(s):
+    h, m, sec = s.split(":")
+    return int(h) * 3600 + int(m) * 60 + int(sec)
+
+cls = {"banner": 0, "skip": 0, "start": 0, "gate": 0, "third": 0, "done": 0, "other": 0}
+for l in log:
+    if "LANE10237_START" in l:
+        cls["banner"] += 1
+    elif re.match(r"\d\d:\d\d:\d\d START r\d+ key=", l):
+        cls["start"] += 1
+    elif re.match(r"\d\d:\d\d:\d\d r\d+ \d+M 4/4 node-exact ", l):
+        cls["gate"] += 1
+    elif re.match(r"\d\d:\d\d:\d\d r\d+ third pair ", l):
+        cls["third"] += 1
+    elif re.match(r"\d\d:\d\d:\d\d r\d+ SKIP ", l):
+        cls["skip"] += 1
+    elif "LANE10237_DONE" in l:
+        cls["done"] += 1
+    else:
+        cls["other"] += 1
+chk("R8f log census: 162 lines = 2 banner + 42 skip + 40 start + 38 gate + 39 third + 1 done, 0 unclassified",
+    len(log) == 162 and cls == {"banner": 2, "skip": 42, "start": 40, "gate": 38,
+                                "third": 39, "done": 1, "other": 0},
+    f"total={len(log)} {cls}")
+
+start_rows = [int(m.group(1)) for l in log
+              for m in [re.match(r"\d\d:\d\d:\d\d START r(\d+) key=", l)] if m]
+chk("R8g 40 START lines = 39 unique rows r3077..r3115, r3085 started twice (resume-1 + resume-2 restart)",
+    len(start_rows) == 40 and sorted(set(start_rows)) == list(range(3077, 3116))
+    and start_rows.count(3085) == 2,
+    f"n={len(start_rows)} dupes={sorted(r for r in set(start_rows) if start_rows.count(r) > 1)}")
+
+chk("R8h gate lines on exactly 38 rows; the sole gate-line gap is r3077",
+    len(gates_log) == 38 and set(range(3077, 3116)) - set(gates_log) == {3077},
+    f"gap={sorted(set(range(3077, 3116)) - set(gates_log))}")
+
+# r3077: its gate 4-pass cannot fit inside its in-log window -> gate predates the log
+m1 = re.search(r"(\d\d:\d\d:\d\d) START r3077 key=", "\n".join(log))
+m2 = re.search(r"(\d\d:\d\d:\d\d) r3077 third pair ", "\n".join(log))
+win3077 = hms(m2.group(1)) - hms(m1.group(1))
+gate_wall_3077 = sum(float(p["wall"]) for p in gate[3077])
+third_wall_3077 = sum(float(t["wall"]) for t in third[3077] if t["cap"] == 15000000)
+chk("R8i r3077 gate predates the log: in-log window 21s < gate 4-pass wall sum 73s; third A+B 19.63s fits the window",
+    win3077 < gate_wall_3077 and third_wall_3077 <= win3077 + 2,
+    f"window={win3077}s gate_sum={gate_wall_3077}s third_sum={third_wall_3077}s")
+
+# r3085: 4 log lines in order (resume-1 START, gate, resume-2 START, third)
+l3085 = [l for l in log if re.search(r"(START r3085 key=| r3085 \d+M 4/4| r3085 third pair)", l)]
+if len(l3085) == 4:
+    st1, gt, st2, th = (hms(re.match(r"(\d\d:\d\d:\d\d)", l).group(1)) for l in l3085)
+    a3085 = [float(t["wall"]) for t in third[3085] if t["cap"] == 15000000 and t["side"] == "A"][0]
+    b3085 = [float(t["wall"]) for t in third[3085] if t["cap"] == 15000000 and t["side"] == "B"][0]
+    gate_wall_3085 = sum(float(p["wall"]) for p in gate[3085])
+    chk("R8j r3085 resume-1: gate window 109s fits gate 4-pass wall sum 96s; gate line + third.A wall = 13:32:49.9Z ~= disclosed death ~13:32:50Z",
+        (gt - st1) >= gate_wall_3085 and abs((gt + a3085) - hms("13:32:50")) <= 2,
+        f"gate_window={gt - st1}s gate_sum={gate_wall_3085}s death_est={gt + a3085}s vs {hms('13:32:50')}s")
+    chk("R8k r3085 resume-2 restart re-ran third.B only (window 41s ~= B wall 41.24s; A+B 82.1s excluded)",
+        abs((th - st2) - b3085) <= 2 and (th - st2) < a3085 + b3085,
+        f"restart_window={th - st2}s A={a3085}s B={b3085}s")
+else:
+    chk("R8j r3085 has exactly 4 log lines (resume-1 START, gate, resume-2 START, third)",
+        False, f"n={len(l3085)}")
+    chk("R8k r3085 restart wall arithmetic (requires 4 log lines)", False, "n/a")
+
 # ---------- verify-report cross-check ----------
 vr = open(f"{BASE1420}/output/verify-report-10237.txt").read()
 chk("R9 verify-report tallies match re-derivation",
