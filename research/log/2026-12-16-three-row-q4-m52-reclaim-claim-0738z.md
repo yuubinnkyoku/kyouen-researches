@@ -6,8 +6,10 @@ orphan reclaim として着手する（m=49 出版〔fb81c50e/a1d43423〕に続�
 
 ## orphan 判定の開示（claim時刻と沈黙時間）
 
-- m=52 の先行claim: research/log/2026-12-16-three-row-q4-m52-claim-0455zcont.md
+- m=52 の先行claim: research/log/2026-12-16-three-row-q4-m52-claim-0455z.md
   （commit a6a7f26f・2026-12-16T05:51:46Z・0455z cont. セッション・claim-before-measure）。
+  ※訂正: 初版で当該ファイル名を 0455zcont.md と誤記したため本文書で修正した
+  （正: -0455z.md・commit a6a7f26f の実ファイル名・m=48 reclaim claim の訂正開示 precedent と同一形式）。
 - 本 claim 時点（2026-12-16T08:55Z 前後）で **沈黙 3時間05分**・main 上に m=52 の出版なし
   （最新 main a1d43423・08:31:31Z〔本セッションの m=49 出版〕時点で m52plus キットなし・
   K1183 追記23 まで。08:31:31Z 以降の新規コミットなしを push 直前に再取得して確認）。
