@@ -1,0 +1,15 @@
+# cross-kit byte identity (verified with cmp/sha256 on fetched copies, 1520z session)
+#
+# n11-10237-lane-harvest-1420z/output  vs  n11-223rd-lane-harvest-1330z/evidence
+#   raw-gate-passes.txt   IDENTICAL  sha256 2d2e59fc611bab63e52e7c8e372ca63cf8519d6489394a0a60074c38d2912c4a (896 lines)
+#   raw-third.txt        IDENTICAL  sha256 b95de8a5d65c4054a632d0411f72b0af1335f9ac05fee4b49397e745d8d5cea0 (113 lines)
+#   raw-k18cal.txt       IDENTICAL  sha256 da1d127c756a43394c7fdf4b5ec94f769f3bda5a529b160612007e07caa44cb1 (9 lines)
+#   results-gate-10237.csv IDENTICAL sha256 2e88abe67a5980c40b19389ea06dbbe93e5acb07b66d5b41198b3c838c1104f3
+# => independently confirms the 1420z kit addendum's cross-kit claim
+#    ("all three consolidate transcripts byte-identical across the two kits").
+#
+# verify-report-10237.txt DIFFERS only in the dupkey prose line (framing difference
+# already disclosed in both kits' READMEs; all numeric lines identical).
+#
+# 1330z kit asm-run{1,2,3}.txt: all three sha256 cd74f18a20867b1703e5ee6322f3ade43d8997497bd3879a8eb34e248ac5c9de (3x byte-identical)
+# 1330z kit con-run{1,2,3}.txt: all three sha256 d35e2993fd7902b9ea9f93e05bc5d8223c4790b399a68910a79d454de1f42d1b (3x byte-identical)

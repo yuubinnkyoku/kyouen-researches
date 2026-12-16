@@ -116,3 +116,11 @@ experience (direct k3 hardening ~2x while the x2 split hardest bucket ran at
 merely 1.1x its m21 twin, finishing an order of magnitude under cap) suggests
 per-bucket splitting will decide width 23 as well, but the multi-class direct
 instances may thicken (c01-class UNSAT was 451s at m22).
+
+## 追記 (2026-12-16)
+
+本項目が次前線として挙げた 4x23 は決着した。全 138 決定インスタンス
+（直接 78 + x2 サブバケット 60）が UNSAT となり、witness-free 幅集合は
+{21,22,23}、**M_{4,5} = 21 または ≥ 25** が確定した（K2528・第三者 xcheck
+`research/experiments/four-row-q5-m23-class-split-20261121/output/xcheck-20261216.json` 付き）。
+次前線は 4x24。
