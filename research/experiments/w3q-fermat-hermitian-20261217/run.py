@@ -167,6 +167,20 @@ def main():
     gate("d-polar-plane-carries-those-lines", ok_d)
     gate("d-incidence-135", 45 * 3 == 27 * 5)
 
+    # Section sizes settle a corpus dispute: K2523 retracted the K1867
+    # attribution on the grounds that K1867's 45 planes meet H(3,4) in 13 points
+    # and so are not tritangent.  In characteristic 2 a tritangent plane is
+    # concurrent, so its three lines meet in 3(q+1) - 2 = 3q + 1 = 13 points.
+    section = {}
+    tri_set = set(u for u, _ in tri)
+    for u in hypers:
+        n = sum(1 for p in onX if gf4.dot(u, p) == 0)
+        section[n] = section.get(n, 0) + 1
+    gate("d-section-histogram-9-13", section == {9: 40, 13: 45}, section)
+    gate("d-13-point-planes-are-exactly-tritangent",
+         all((sum(1 for p in onX if gf4.dot(u, p) == 0) == 13) == (u in tri_set)
+             for u in hypers))
+
     # ---------------- SRG dictionary and polarity as isomorphism -------------
     pidx = {p: i for i, p in enumerate(onX)}
     point_adj = [[False] * 45 for _ in range(45)]
