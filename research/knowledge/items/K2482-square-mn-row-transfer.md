@@ -1,6 +1,6 @@
 ---
 id: K2482
-title: "行上界 P(w) の正方盤 M(n) への転送: M(n)=n の全称確定（17≤n≤132・偶数 n≥16・行剥ぎ取り拡張で奇数 85..132 を含む）・M(n)≤n+1（奇数 n≥133）・s_n 全称下界 s_n≥9 (n≥53)・s_n≥10 (n≥82)・s_n≥11 (n≥118)・s_n≥12 (n≥164)・s_n≥13 (n≥218)・s_n≥14 (n≥284)"
+title: "行上界 P(w) の正方盤 M(n) への転送: M(n)=n の全称確定（17≤n≤134・偶数 n≥16・行剥ぎ取り拡張で奇数 85..134 を含む）・M(n)≤n+1（奇数 n≥135）・s_n 全称下界 s_n≥9 (n≥53)・s_n≥10 (n≥82)・s_n≥11 (n≥118)・s_n≥12 (n≥164)・s_n≥13 (n≥218)・s_n≥14 (n≥284)"
 kind: theorem
 status: proved
 topics:
@@ -43,6 +43,9 @@ relations:
 - type: depends_on
   target: K0817
   note: P(83)=34。行剥ぎ取り補題 P(w)≤P(w−1)+2 の帰納の出発点（P(n)≤2n−132・84≤n≤132 の M(n)=n の証明に使用）
+- type: depends_on
+  target: K2497
+  note: P(84)=34。行剥ぎ帰納の出発点を w₀=84 に前進（P(n) ≤ 2n−134 → M(133)=133・M(n)=n 全称範囲 [17,134]・奇数 open [135,4911]）
 - type: extends
   target: K2478
   note: M(n)=n を n≤33 の有限センサスから全称（17≤n≤83・偶数 n≥16）へ拡張。s_n 下界 ≥7 (n≥17)・≥8 (n≥32) の n≥34 側を全称化し ≥9 (n≥53)・≥10 (n≥82) を追加
@@ -68,7 +71,10 @@ artifacts:
 - path: research/experiments/square-mn-row-transfer-0200z-20261216/output/census-summary.json
   role: data
   note: K2478 ext26-33 キット log.json（blob a8c29f92…・commit 398a5569）から抽出した M(n)・maxCircle(n)（n=3..33）。交叉検証の入力
-scope: 標準 n×n 整数格子盤（任意 n）。M(n) := max(n, maxCircle(n))。定理は P(w) 表（w=2..83・全幅 proved-exact）と K0776 のみに依存する全称命題で、有限センサスに依存しない
+- path: research/experiments/width84-p34-level18-20261216/output/state_w84_L18.json
+  role: data
+  note: K2497 の w=84 L=18 全滅掃引完走状態（M(133)=133 の P(84)=34 供給源）
+scope: 標準 n×n 整数格子盤（任意 n）。M(n) := max(n, maxCircle(n))。定理は P(w) 表（w=2..84・全幅 proved-exact）と K0776 のみに依存する全称命題で、有限センサスに依存しない
 evidence: universal_proof_by_transfer_of_proved_exact_row_bounds_with_machine_cross_verification
 ---
 
@@ -77,8 +83,8 @@ evidence: universal_proof_by_transfer_of_proved_exact_row_bounds_with_machine_cr
 ## 定義
 
 - **P(w)** := 幅 w 固定・長さ m 可変（全 m ≥ 1）の標準整数格子盤内の単一円の格子点数の最大。
-  出典: results/fixed-width/pw_circle_point_max.csv（w=2..83・全幅 proved-exact・
-  source 列 K0813/K0763-K0765/K0767/K0778/K0789/K0784/K0788/K0790-K0804系/K0817）。
+  出典: results/fixed-width/pw_circle_point_max.csv（w=2..84・全幅 proved-exact・
+  source 列 K0813/K0763-K0765/K0767/K0778/K0789/K0784/K0788/K0790-K0804系/K0817/K2497）。
 - **M(n)** := n×n 正方盤内の単一の直線または円が載せる格子点数の最大（K2478 と同一の定義）。
   M(n) = max(n, maxCircle(n))（直線の最大は横行の n 点）。
 
@@ -121,8 +127,8 @@ P(83) = 34）に適用すると **P(n) ≤ 2n − 132（n ≥ 84）**。
 - n = 85 は奇数 n ≥ 85 の最初の確定例（M(85) = 85）。
 - n = 133 では行剥ぎ上界 2·133−132 = 134 = n+1 で K0776 と同値。
   n ≥ 134 では 2n−132 > n+1 となり K0776 が上回る（奇数 n ≥ 133 は M ≤ n+1 のまま）。
-- P 表の実際の差分 P(w) − P(w−1) は w=3..83 の全行で ≤ 2（CHK-ROW-STRIP が表整合
-  と witness 円の最大行点数 = 2 を機械確認）。
+- P 表の実際の差分 P(w) − P(w−1) は w=3..84 の全行で ≤ 2（CHK-ROW-STRIP が表整合
+  と witness 円の最大行点数 = 2 を機械確認・w=84 行は K2497 追加分）。
 
 ## 定理 3（奇数 n ≥ 133・上界）
 
@@ -195,7 +201,7 @@ n ≥ 134 で劣る）。
   各 K 項目が担う。
 - 奇数 n ≥ 133 の M(n) ∈ {n, n+1} の決定は open（P(84) の確定があれば
   P(n) ≤ P(84) + 2(n−84) 系の評価で前進できる可能性）。
-- P(w) の w ≥ 84 は未確定（K0817 の w=83 まで）。11050 円系の次の witness 探索は
+- P(w) の w ≥ 85 は未確定（K2497 の w=84 まで）。11050 円系の次の witness 探索は
   固定幅レーンの課題。
 - s_n の上界には一切触れない。11×11 空盤 UNKNOWN 不変・verdicts 不消費。
 - check.py / build.py 未実施（repo checkout なし・慣例開示）。
@@ -210,3 +216,16 @@ s_n 下界の universal 表（k=8..73）は K2486 が本項のレジーム構成
 n ≥ 4913 は exact、奇数 133..4911 は safe）で拡張し、本項の k=7..14 閾値
 （17/32/53/82/118/164/218/284）を完全再現した。奇数 open を潰す残ルートは
 P(84) の確定（行剥ぎ帰納の出発点前進）か N₀ の構造的改良。
+
+## 追記（2026-12-16・0625z 実行・K2497 による奇数 open の更なる縮小）
+
+K2497 が **P(84) = 34** を確定した（level 18 全滅掃引・下界は K0791 の 11050 円と
+同一 witness・3 独立実行）。行剥ぎ帰納の出発点を w₀ = 84 に前進させると
+**P(n) ≤ P(84) + 2(n−84) = 2n−134（n ≥ 84）**。
+2n−134 ≤ n ⟺ n ≤ 134 より **M(n) = n は 84 ≤ n ≤ 134 の全 n（奇数を含む）で
+全称確定**。特に **M(133) = 133**（前項までの奇数 open の最初の値が確定）。
+K2486 と合わせた奇数 open は **[133, 4911] → [135, 4911]（2389 個）** に縮小。
+n = 135 では行剥ぎ上界 136 = n+1 で K0776 と同値（次の前進は P(85) の確定）。
+s_n への影響はない（k=10 排除＝s_n ≥ 11 は奇数 n ≥ 119 で M(n) ≤ n+1 の安全上界から
+既に成立しており、M(133)=133 は新規の閾値を加えない・k=11 排除は n=133 で
+17678 ≤ 165·130 = 21450 で不成立のまま）。

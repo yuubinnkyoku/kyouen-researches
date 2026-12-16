@@ -1,0 +1,36 @@
+{
+ "controlA": {
+  "what": "w=26 L=12 誤殺なし制御（K0784/K0802/K0804 の確立済み・650円 S*）",
+  "command": "node width_sweep_L.mjs 26 20000000 100 12",
+  "result": { "done": true, "survivors": 1, "leaves": 1, "totalNodes": 1270, "uniqueMasks": 90, "totalMaximal": 86 },
+  "survivorRows": [0, 1, 3, 4, 7, 10, 15, 18, 21, 22, 24, 25],
+  "expected": "S*={0,1,3,4,7,10,15,18,21,22,24,25} ちょうど1件",
+  "pass": true
+ },
+ "controlB": {
+  "what": "w=69 L=17 出版値再現制御（K0802 state_w69.json との完全一致）",
+  "command": "node width_sweep_L.mjs 69 1000000000 200 17",
+  "result": { "done": true, "survivors": 0, "leaves": 0, "totalNodes": 122980751, "chunks": 52, "capEscalations": 0 },
+  "published": { "done": true, "survivors": 0, "leaves": 0, "totalNodes": 122980751, "chunks": 52, "capEscalations": 0, "elapsedMs": 35693 },
+  "pass": true,
+  "note": "totalNodes・チャンク数・escalation 数まで完全一致（elapsedMs 35517 vs 出版 35693・実行環境差）。claim 時点では w=68 と誤記していた（出版値 122,980,751 は state_w69.json の値）→ 本ファイルが訂正版"
+ },
+ "controlL17sameWidth": {
+  "what": "w=84 L=17 正制御（同一幅・出版 state_w84.json の生残4/leaves4 再現）",
+  "command": "node width_sweep_L.mjs 84 1000000000 240 17（3呼び出し・冪等再開）",
+  "result": { "done": true, "survivors": 4, "leaves": 4, "totalNodes": 2881902072, "chunks": 600, "capEscalations": 81, "uniqueMasks": 3465, "totalMaximal": 3300 },
+  "published": { "done": true, "survivors": 4, "leaves": 4, "totalNodes": 2876302072, "chunks": 597, "capEscalations": 78, "uniqueMasks": 3465, "totalMaximal": 3300 },
+  "survivorChunkMaskRanges": [ [453, 464], [1905, 1915], [2607, 2614], [3114, 3120] ],
+  "publishedSurvivorChunkMaskRanges": [ [453, 464], [1905, 1915], [2607, 2614], [3114, 3120] ],
+  "pass": true,
+  "note": "生残4・leaves4・uniqueMasks・生検出mask範囲4箇所が完全一致。totalNodes 差 +5,600,000 と escalation 差 +3 はチャンクプロトコル依存（呼び出し境界で停滞maskの部分再探索が再計上される・K0804 evidence 記載と同一の既知 artifact）"
+ },
+ "mainRun": {
+  "what": "w=84 L=18 主実行（level 18 全滅掃引）",
+  "command": "node width_sweep_L.mjs 84 1000000000 240 18（2呼び出し・冪等再開）",
+  "result": { "done": true, "survivors": 0, "leaves": 0, "totalNodes": 1730853361, "chunks": 358, "capEscalations": 52, "uniqueMasks": 3417, "totalMaximal": 3300, "elapsedMs": 386046 },
+  "verdict": "level 18 全滅 → P(84) ≤ 34（11050円下界34と合わせ P(84)=34）",
+  "independentRuns": 3,
+  "runDetail": "run1/run2 は同一環境で state byte-identical（elapsedMs 除く）・run3 は環境リセット後の再構築ツール（sha256 88e198c7... 一致確認）による完全再実行で totalNodes/chunks/capEscalations/leaves/survivors 全一致"
+ }
+}
