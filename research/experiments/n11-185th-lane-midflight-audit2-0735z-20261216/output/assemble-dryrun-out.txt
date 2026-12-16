@@ -1,0 +1,9 @@
+rows_total=56 measured=43 pending=13
+win=11 loss=30 indef=2
+win_rows=[3285, 3286, 3287, 3289, 3308, 3309, 3311, 3312, 3316, 3321, 3324]
+indef_rows=[3310, 3326]
+pending_rows=[3327, 3328, 3329, 3330, 3331, 3332, 3333, 3334, 3335, 3336, 3337, 3338, 3339]
+two_impl_measured=40 agree=40
+dupkey cross-check: intra 0; backward: r3338=r634 (PIN: gate 15M result=2 @7230832, 143rd class-14103 gate lane, gate-only, no third pin; key hi=0; ledger verdict-inherited LOSS(2) via 143rd-asm-14103); forward: r3293=r26286 (class 12301, unmeasured); NOTE 26 of 56 rows have hi=0 keys (mask 0); machine-checked at prep 2026-12-08 by awk and python independent derivations
+BAD=0
+
