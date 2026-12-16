@@ -1,0 +1,2227 @@
+{
+ "meta": {
+  "kit": "circle-69-direction-window-closure-2000z-20261216",
+  "generated": "2026-12-16T20:20:14.157109Z",
+  "allPass": true,
+  "checks": 8
+ },
+ "allPass": true,
+ "conclusion": "maxCircle(69) < 69",
+ "checks": [
+  {
+   "name": "CHK-CONSTS",
+   "pass": true,
+   "data": {
+    "P69_12": 267.701108599501,
+    "P69_18": 267.70110859953576,
+    "budgets": {
+     "2": 270.828431372549,
+     "3": 270.242647058823,
+     "4": 269.656862745098
+    },
+    "windows": {
+     "2": 3.127322773048,
+     "3": 2.541538459322,
+     "4": 1.955754145597
+    },
+    "windows18": {
+     "2": 3.127322773013275,
+     "3": 2.541538459287785,
+     "4": 1.9557541455622949
+    },
+    "m70_margin": 2.703629121797,
+    "forcing_margin": 0.041725332107,
+    "domain": 152,
+    "forcing_boundary": "len>=9 <=> len^2>=81 (perfect square, no gap)"
+   }
+  },
+  {
+   "name": "CHK-TSTRUCT",
+   "pass": true,
+   "data": {
+    "subcases": {
+     "4": 2,
+     "3": 6,
+     "2": 11
+    },
+    "cases": {
+     "4": 9,
+     "3": 43,
+     "2": 73
+    },
+    "L18_subset_L12": true
+   }
+  },
+  {
+   "name": "CHK-ENUM69-CYCLIC-ALLZERO",
+   "pass": true,
+   "data": {
+    "per_k": {
+     "4": {
+      "cases": 9,
+      "enumerated": 2042456,
+      "closed": 3744,
+      "cyclic": 0
+     },
+     "3": {
+      "cases": 43,
+      "enumerated": 20830280,
+      "closed": 28088,
+      "cyclic": 0
+     },
+     "2": {
+      "cases": 73,
+      "enumerated": 150465248,
+      "closed": 186904,
+      "cyclic": 0
+     }
+    },
+    "grand": {
+     "cases": 125,
+     "enumerated": 173337984,
+     "closed": 218736,
+     "cyclic": 0
+    },
+    "cases": [
+     {
+      "k": 4,
+      "extras": [],
+      "effBound": 269656862745098,
+      "enumerated": 1920600,
+      "closed": 3496,
+      "cyclic": 0
+     },
+     {
+      "k": 4,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ]
+      ],
+      "effBound": 267656862745098,
+      "enumerated": 28056,
+      "closed": 60,
+      "cyclic": 0
+     },
+     {
+      "k": 4,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ]
+      ],
+      "effBound": 267656862745098,
+      "enumerated": 28056,
+      "closed": 60,
+      "cyclic": 0
+     },
+     {
+      "k": 4,
+      "extras": [
+       [
+        1,
+        0,
+        1
+       ]
+      ],
+      "effBound": 267656862745098,
+      "enumerated": 28056,
+      "closed": 60,
+      "cyclic": 0
+     },
+     {
+      "k": 4,
+      "extras": [
+       [
+        1,
+        1,
+        0
+       ]
+      ],
+      "effBound": 267656862745098,
+      "enumerated": 28056,
+      "closed": 60,
+      "cyclic": 0
+     },
+     {
+      "k": 4,
+      "extras": [
+       [
+        1,
+        -1,
+        -1
+       ]
+      ],
+      "effBound": 266828435620352,
+      "enumerated": 2408,
+      "closed": 2,
+      "cyclic": 0
+     },
+     {
+      "k": 4,
+      "extras": [
+       [
+        1,
+        -1,
+        1
+       ]
+      ],
+      "effBound": 266828435620352,
+      "enumerated": 2408,
+      "closed": 2,
+      "cyclic": 0
+     },
+     {
+      "k": 4,
+      "extras": [
+       [
+        1,
+        1,
+        -1
+       ]
+      ],
+      "effBound": 266828435620352,
+      "enumerated": 2408,
+      "closed": 2,
+      "cyclic": 0
+     },
+     {
+      "k": 4,
+      "extras": [
+       [
+        1,
+        1,
+        1
+       ]
+      ],
+      "effBound": 266828435620352,
+      "enumerated": 2408,
+      "closed": 2,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [],
+      "effBound": 270242647058823,
+      "enumerated": 19062520,
+      "closed": 25488,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ]
+      ],
+      "effBound": 268242647058823,
+      "enumerated": 388824,
+      "closed": 562,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ]
+      ],
+      "effBound": 268242647058823,
+      "enumerated": 388824,
+      "closed": 562,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        0,
+        1
+       ]
+      ],
+      "effBound": 268242647058823,
+      "enumerated": 388824,
+      "closed": 562,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        1,
+        0
+       ]
+      ],
+      "effBound": 268242647058823,
+      "enumerated": 388824,
+      "closed": 562,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        -1,
+        -1
+       ]
+      ],
+      "effBound": 267414219934077,
+      "enumerated": 45640,
+      "closed": 66,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        -1,
+        1
+       ]
+      ],
+      "effBound": 267414219934077,
+      "enumerated": 45640,
+      "closed": 66,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        1,
+        -1
+       ]
+      ],
+      "effBound": 267414219934077,
+      "enumerated": 45640,
+      "closed": 66,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        1,
+        1
+       ]
+      ],
+      "effBound": 267414219934077,
+      "enumerated": 45640,
+      "closed": 66,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        1,
+        0,
+        -1
+       ]
+      ],
+      "effBound": 266242647058823,
+      "enumerated": 2408,
+      "closed": 2,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        1,
+        0,
+        1
+       ]
+      ],
+      "effBound": 266242647058823,
+      "enumerated": 2408,
+      "closed": 2,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        1,
+        1,
+        0
+       ]
+      ],
+      "effBound": 266242647058823,
+      "enumerated": 2408,
+      "closed": 8,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ],
+       [
+        1,
+        0,
+        1
+       ]
+      ],
+      "effBound": 266242647058823,
+      "enumerated": 2408,
+      "closed": 8,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ],
+       [
+        1,
+        1,
+        0
+       ]
+      ],
+      "effBound": 266242647058823,
+      "enumerated": 2408,
+      "closed": 2,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        0
+       ]
+      ],
+      "effBound": 266242647058823,
+      "enumerated": 2408,
+      "closed": 2,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        2,
+        -1,
+        0
+       ]
+      ],
+      "effBound": 267242647058823,
+      "enumerated": 2408,
+      "closed": 10,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        2,
+        0,
+        -1
+       ]
+      ],
+      "effBound": 267242647058823,
+      "enumerated": 2408,
+      "closed": 10,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        2,
+        0,
+        1
+       ]
+      ],
+      "effBound": 267242647058823,
+      "enumerated": 2408,
+      "closed": 10,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        2,
+        1,
+        0
+       ]
+      ],
+      "effBound": 267242647058823,
+      "enumerated": 2408,
+      "closed": 10,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        -2,
+        -1
+       ]
+      ],
+      "effBound": 265770511103825,
+      "enumerated": 616,
+      "closed": 3,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        -2,
+        1
+       ]
+      ],
+      "effBound": 265770511103825,
+      "enumerated": 616,
+      "closed": 3,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        -1,
+        -2
+       ]
+      ],
+      "effBound": 265770511103825,
+      "enumerated": 616,
+      "closed": 3,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        -1,
+        2
+       ]
+      ],
+      "effBound": 265770511103825,
+      "enumerated": 616,
+      "closed": 3,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        1,
+        -2
+       ]
+      ],
+      "effBound": 265770511103825,
+      "enumerated": 616,
+      "closed": 3,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        1,
+        2
+       ]
+      ],
+      "effBound": 265770511103825,
+      "enumerated": 616,
+      "closed": 3,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        2,
+        -1
+       ]
+      ],
+      "effBound": 265770511103825,
+      "enumerated": 616,
+      "closed": 3,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        2,
+        1
+       ]
+      ],
+      "effBound": 265770511103825,
+      "enumerated": 616,
+      "closed": 3,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        1,
+        -1,
+        -1
+       ]
+      ],
+      "effBound": 265414219934077,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        1,
+        -1,
+        1
+       ]
+      ],
+      "effBound": 265414219934077,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        1,
+        1,
+        -1
+       ]
+      ],
+      "effBound": 265414219934077,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        1,
+        1,
+        1
+       ]
+      ],
+      "effBound": 265414219934077,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ],
+       [
+        1,
+        -1,
+        -1
+       ]
+      ],
+      "effBound": 265414219934077,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ],
+       [
+        1,
+        -1,
+        1
+       ]
+      ],
+      "effBound": 265414219934077,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ],
+       [
+        1,
+        1,
+        -1
+       ]
+      ],
+      "effBound": 265414219934077,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ],
+       [
+        1,
+        1,
+        1
+       ]
+      ],
+      "effBound": 265414219934077,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        -1,
+        -1
+       ]
+      ],
+      "effBound": 265414219934077,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        -1,
+        1
+       ]
+      ],
+      "effBound": 265414219934077,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        -1
+       ]
+      ],
+      "effBound": 265414219934077,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        1
+       ]
+      ],
+      "effBound": 265414219934077,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        -1,
+        -1
+       ]
+      ],
+      "effBound": 265414219934077,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        -1,
+        1
+       ]
+      ],
+      "effBound": 265414219934077,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        -1
+       ]
+      ],
+      "effBound": 265414219934077,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 3,
+      "extras": [
+       [
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        1
+       ]
+      ],
+      "effBound": 265414219934077,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [],
+      "effBound": 270828431372549,
+      "enumerated": 130842848,
+      "closed": 159424,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ]
+      ],
+      "effBound": 268828431372549,
+      "enumerated": 4005432,
+      "closed": 5690,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ]
+      ],
+      "effBound": 268828431372549,
+      "enumerated": 4005432,
+      "closed": 5690,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        1
+       ]
+      ],
+      "effBound": 268828431372549,
+      "enumerated": 4005432,
+      "closed": 5690,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        1,
+        0
+       ]
+      ],
+      "effBound": 268828431372549,
+      "enumerated": 4005432,
+      "closed": 5690,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        -1
+       ]
+      ],
+      "effBound": 268000004247803,
+      "enumerated": 733736,
+      "closed": 970,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        1
+       ]
+      ],
+      "effBound": 268000004247803,
+      "enumerated": 733736,
+      "closed": 970,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        1,
+        -1
+       ]
+      ],
+      "effBound": 268000004247803,
+      "enumerated": 733736,
+      "closed": 970,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        1,
+        1
+       ]
+      ],
+      "effBound": 268000004247803,
+      "enumerated": 733736,
+      "closed": 970,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        1,
+        0,
+        -1
+       ]
+      ],
+      "effBound": 266828431372549,
+      "enumerated": 45640,
+      "closed": 66,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        1,
+        0,
+        1
+       ]
+      ],
+      "effBound": 266828431372549,
+      "enumerated": 45640,
+      "closed": 66,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        1,
+        1,
+        0
+       ]
+      ],
+      "effBound": 266828431372549,
+      "enumerated": 45640,
+      "closed": 72,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ],
+       [
+        1,
+        0,
+        1
+       ]
+      ],
+      "effBound": 266828431372549,
+      "enumerated": 45640,
+      "closed": 72,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ],
+       [
+        1,
+        1,
+        0
+       ]
+      ],
+      "effBound": 266828431372549,
+      "enumerated": 45640,
+      "closed": 66,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        0
+       ]
+      ],
+      "effBound": 266828431372549,
+      "enumerated": 45640,
+      "closed": 66,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        2,
+        -1,
+        0
+       ]
+      ],
+      "effBound": 267828431372549,
+      "enumerated": 45640,
+      "closed": 64,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        2,
+        0,
+        -1
+       ]
+      ],
+      "effBound": 267828431372549,
+      "enumerated": 45640,
+      "closed": 64,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        2,
+        0,
+        1
+       ]
+      ],
+      "effBound": 267828431372549,
+      "enumerated": 45640,
+      "closed": 64,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        2,
+        1,
+        0
+       ]
+      ],
+      "effBound": 267828431372549,
+      "enumerated": 45640,
+      "closed": 64,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -2,
+        -1
+       ]
+      ],
+      "effBound": 266356295417551,
+      "enumerated": 12152,
+      "closed": 13,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -2,
+        1
+       ]
+      ],
+      "effBound": 266356295417551,
+      "enumerated": 12152,
+      "closed": 13,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        -2
+       ]
+      ],
+      "effBound": 266356295417551,
+      "enumerated": 12152,
+      "closed": 13,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        2
+       ]
+      ],
+      "effBound": 266356295417551,
+      "enumerated": 12152,
+      "closed": 13,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        1,
+        -2
+       ]
+      ],
+      "effBound": 266356295417551,
+      "enumerated": 12152,
+      "closed": 13,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        1,
+        2
+       ]
+      ],
+      "effBound": 266356295417551,
+      "enumerated": 12152,
+      "closed": 13,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        2,
+        -1
+       ]
+      ],
+      "effBound": 266356295417551,
+      "enumerated": 12152,
+      "closed": 13,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        2,
+        1
+       ]
+      ],
+      "effBound": 266356295417551,
+      "enumerated": 12152,
+      "closed": 13,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        1,
+        -1,
+        -1
+       ]
+      ],
+      "effBound": 266000004247803,
+      "enumerated": 6552,
+      "closed": 5,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        1,
+        -1,
+        1
+       ]
+      ],
+      "effBound": 266000004247803,
+      "enumerated": 6552,
+      "closed": 5,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        1,
+        1,
+        -1
+       ]
+      ],
+      "effBound": 266000004247803,
+      "enumerated": 6552,
+      "closed": 4,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        1,
+        1,
+        1
+       ]
+      ],
+      "effBound": 266000004247803,
+      "enumerated": 6552,
+      "closed": 4,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ],
+       [
+        1,
+        -1,
+        -1
+       ]
+      ],
+      "effBound": 266000004247803,
+      "enumerated": 6552,
+      "closed": 5,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ],
+       [
+        1,
+        -1,
+        1
+       ]
+      ],
+      "effBound": 266000004247803,
+      "enumerated": 6552,
+      "closed": 4,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ],
+       [
+        1,
+        1,
+        -1
+       ]
+      ],
+      "effBound": 266000004247803,
+      "enumerated": 6552,
+      "closed": 5,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ],
+       [
+        1,
+        1,
+        1
+       ]
+      ],
+      "effBound": 266000004247803,
+      "enumerated": 6552,
+      "closed": 4,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        -1,
+        -1
+       ]
+      ],
+      "effBound": 266000004247803,
+      "enumerated": 6552,
+      "closed": 4,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        -1,
+        1
+       ]
+      ],
+      "effBound": 266000004247803,
+      "enumerated": 6552,
+      "closed": 5,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        -1
+       ]
+      ],
+      "effBound": 266000004247803,
+      "enumerated": 6552,
+      "closed": 4,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        1
+       ]
+      ],
+      "effBound": 266000004247803,
+      "enumerated": 6552,
+      "closed": 5,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        -1,
+        -1
+       ]
+      ],
+      "effBound": 266000004247803,
+      "enumerated": 6552,
+      "closed": 4,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        -1,
+        1
+       ]
+      ],
+      "effBound": 266000004247803,
+      "enumerated": 6552,
+      "closed": 4,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        -1
+       ]
+      ],
+      "effBound": 266000004247803,
+      "enumerated": 6552,
+      "closed": 5,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        1
+       ]
+      ],
+      "effBound": 266000004247803,
+      "enumerated": 6552,
+      "closed": 5,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        -1
+       ],
+       [
+        1,
+        -1,
+        1
+       ]
+      ],
+      "effBound": 265171577123057,
+      "enumerated": 616,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        -1
+       ],
+       [
+        1,
+        1,
+        -1
+       ]
+      ],
+      "effBound": 265171577123057,
+      "enumerated": 616,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        -1
+       ],
+       [
+        1,
+        1,
+        1
+       ]
+      ],
+      "effBound": 265171577123057,
+      "enumerated": 616,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        1
+       ],
+       [
+        1,
+        1,
+        -1
+       ]
+      ],
+      "effBound": 265171577123057,
+      "enumerated": 616,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        1
+       ],
+       [
+        1,
+        1,
+        1
+       ]
+      ],
+      "effBound": 265171577123057,
+      "enumerated": 616,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        1,
+        -1
+       ],
+       [
+        1,
+        1,
+        1
+       ]
+      ],
+      "effBound": 265171577123057,
+      "enumerated": 616,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        2,
+        -1,
+        -1
+       ]
+      ],
+      "effBound": 266585790685430,
+      "enumerated": 616,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        2,
+        -1,
+        1
+       ]
+      ],
+      "effBound": 266585790685430,
+      "enumerated": 616,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        2,
+        1,
+        -1
+       ]
+      ],
+      "effBound": 266585790685430,
+      "enumerated": 616,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        2,
+        1,
+        1
+       ]
+      ],
+      "effBound": 266585790685430,
+      "enumerated": 616,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        1,
+        0,
+        -1
+       ],
+       [
+        1,
+        0,
+        1
+       ]
+      ],
+      "effBound": 264828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        1,
+        0,
+        -1
+       ],
+       [
+        1,
+        1,
+        0
+       ]
+      ],
+      "effBound": 264828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        0
+       ]
+      ],
+      "effBound": 264828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ],
+       [
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        0
+       ]
+      ],
+      "effBound": 264828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        2,
+        0,
+        -1
+       ]
+      ],
+      "effBound": 265828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        2,
+        0,
+        1
+       ]
+      ],
+      "effBound": 265828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        -1,
+        0
+       ],
+       [
+        2,
+        1,
+        0
+       ]
+      ],
+      "effBound": 265828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ],
+       [
+        2,
+        -1,
+        0
+       ]
+      ],
+      "effBound": 265828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ],
+       [
+        2,
+        0,
+        1
+       ]
+      ],
+      "effBound": 265828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        -1
+       ],
+       [
+        2,
+        1,
+        0
+       ]
+      ],
+      "effBound": 265828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        1
+       ],
+       [
+        2,
+        -1,
+        0
+       ]
+      ],
+      "effBound": 265828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        1
+       ],
+       [
+        2,
+        0,
+        -1
+       ]
+      ],
+      "effBound": 265828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        0,
+        1
+       ],
+       [
+        2,
+        1,
+        0
+       ]
+      ],
+      "effBound": 265828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        1,
+        0
+       ],
+       [
+        2,
+        -1,
+        0
+       ]
+      ],
+      "effBound": 265828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        1,
+        0
+       ],
+       [
+        2,
+        0,
+        -1
+       ]
+      ],
+      "effBound": 265828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        1,
+        1,
+        0
+       ],
+       [
+        2,
+        0,
+        1
+       ]
+      ],
+      "effBound": 265828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        3,
+        -1,
+        0
+       ]
+      ],
+      "effBound": 266828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        3,
+        0,
+        -1
+       ]
+      ],
+      "effBound": 266828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        3,
+        0,
+        1
+       ]
+      ],
+      "effBound": 266828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     },
+     {
+      "k": 2,
+      "extras": [
+       [
+        3,
+        1,
+        0
+       ]
+      ],
+      "effBound": 266828431372549,
+      "enumerated": 56,
+      "closed": 0,
+      "cyclic": 0
+     }
+    ]
+   }
+  },
+  {
+   "name": "CHK-N70-REPRO",
+   "pass": true,
+   "data": {
+    "k4": "28/4/0",
+    "k3": "4740/28/0",
+    "k2": "122288/184/0",
+    "t2": "476/0/0 x4 units"
+   }
+  },
+  {
+   "name": "CHK-CONTROL-POS-N4M8",
+   "pass": true,
+   "data": {
+    "window": 8.495606e-06,
+    "detected": "8-point circle (s=3 chopped square)"
+   }
+  },
+  {
+   "name": "CHK-CONTROL-T-REAL",
+   "pass": true,
+   "data": {
+    "circle": "(2x-1)^2+(2y-3)^2=50 on n=7 board",
+    "m": 5,
+    "k": 4,
+    "t_chord": "4*(1,-1)",
+    "pipeline": "accepted, vertices match",
+    "perturbed": "rejected"
+   }
+  },
+  {
+   "name": "CHK-CONTROL-NEG",
+   "pass": true,
+   "data": {
+    "det4": "ok",
+    "perturbed_rejected": true,
+    "pipeline_real_circle": true
+   }
+  },
+  {
+   "name": "CHK-MUT",
+   "pass": true,
+   "data": {
+    "budget_widen": {
+     "base": 1920600,
+     "widened": 2682152
+    },
+    "broken_cyclic_detected": true,
+    "closure_counts_pinned": {
+     "k4_t2unit_closed": 60,
+     "k4_t2diag_closed": 2
+    },
+    "t_subcase_drop_changes_case_list": true
+   }
+  }
+ ]
+}
