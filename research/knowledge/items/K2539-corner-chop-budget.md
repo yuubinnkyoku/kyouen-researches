@@ -199,3 +199,15 @@ research/experiments/circle-square-corner-chop-1815z-20261216/
 （scripts 1 点・output 1 点・README・MANIFEST-sha256・計 4 ファイル）。
 実行 `node scripts/circle_square_corner_chop.js`（依存なし・決定論的・約 3 秒）。
 11 チェック allPass・4+2 回実行で内容一致（差分は meta.generated と各チェック ms のみ）。
+
+## 追記 1（2026-12-16 1826Z）
+
+- **表示 erratum（表示専用・厳密性への影響なし）**: kit script・log.json・README の
+  切り取り欠損窓の表示文字列「[1.171568627…, 1.171568638…]」の上端は転写誤りで、
+  正しくは 6726/5741 = **1.171572897…**。厳密検査（239·5741 < 6726·204・
+  8119² = 2·5741²−1）は常に正しく、全定理・全数値計算は不変。
+  修正済み（小数は実行時動的計算に変更・MANIFEST 更新・4 回再実行 allPass）。
+- **K2540 で本項の未解決が解決**: 「切り取り欠損 2(2−√2) の一様タイト化」は
+  8 点円（m = 8・欠損ちょうど 4(2−√2)・全 n ≥ 4）により **4(2−√2) で頭打ち**
+  と確定し、本項の閾値 71 は P×CHOP 手法の厳密最適値と確定した
+  （K2540-eight-point-circle-obstruction を参照）。

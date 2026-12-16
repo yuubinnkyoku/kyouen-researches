@@ -245,7 +245,8 @@ check('CHK-CONSTS', () => {
   if (239n * 5741n >= 6726n * 204n) fail('deficit window ordering failed'); // 239/204 < 6726/5741
   return {
     pi_lo: dec(pi.lo, 18), pi_hi: dec(pi.hi, 18),
-    chopDeficit: '2(2-sqrt2) in [239/204, 6726/5741] = [1.171568627..., 1.171568638...]',
+    chopDeficit: '2(2-sqrt2) in [239/204, 6726/5741] = [' + (239 / 204).toFixed(12) + '..., ' + (6726 / 5741).toFixed(12) + '...]' +
+      ' (ERRATUM 2026-12-16 1826z: the previous hard-coded display "[1.171568627..., 1.171568638...]" mis-stated the upper end; the exact window checks 239*5741 < 6726*204 and 8119^2 = 2*5741^2-1 were always correct — display-only fix, decimals now computed)',
     dominance: '4 < pi*sqrt2 <= 204835/46104 (K2534 budget, dominated by both SQUARE and CHOP)'
   };
 });
