@@ -1,0 +1,106 @@
+# 3×m・q=4 m=46 掃引（列挙閉包・2語エンジン単独）— 2026-12-16 fast lane
+
+単一オーナー宣言: research/log/2026-12-13-three-row-q4-m32plus-takeover-0625z.md（commit 61e64f14・
+0625z fast lane・m≥32 掃引レーンの継続実行）。本キットは不確定幅のうち m=46 を完了する。
+意味論は K1183 と同一: P(m) ⟺ 3×m の全極大安全配置がちょうど 9 石（= 満容量 (3,3,3)）。
+
+## orphan reclaim の開示（b13 precedent）
+
+- m=46 の先行claim: research/log/2026-12-16-three-row-q4-m46-claim-0055z.md
+  （commit f07db183・2026-12-16T02:32:44Z・0055z 継続セッション・claim-before-measure）。
+- reclaim claim 時点（2026-12-16T06:16Z）で沈黙 3時間43分・main 上に m=46 の出版なし。
+  同一レーンの claim→出版の実績はすべて 1時間未満（m=41 約43分・m=43 約50分・m=45 約55分・
+  m=50 約52分・m=51 約54分）であり、3時間43分の沈黙は典型的完了時間の3倍超。
+- reclaim claim: research/log/2026-12-16-three-row-q4-m46-reclaim-claim-0615z.md
+  （commit 141255d9・06:17:30Z・claim時刻と沈黙時間を開示・claim-before-measure・
+  測定開始 06:18:17Z より先行）。元claimセッションが出版した場合は独立再現
+  （2実行一致・m=40 precedent）として位置づける規約を claim 文書に明記済み。
+- 掃引中の並走: 0521z が m=51 を出版（3864344f・追記20）・0621z が m=47 を
+  orphan reclaim claim（ac94178d）・0521z cont. が m=53 を claim（72fce1b5）・
+  0621z が m=54 を claim（a9239364）。いずれも本キット（m=46 のみ）と重複なし。
+
+## 主張
+
+**P(46) established (witness-free)**: 3×46・q=4 に行欠損かつ極大な安全配置は存在しない。
+P(24..45)+P(50)+P(51) に P(46) を加え、P(24..46)+P(50)+P(51) 確定。
+不確定幅は 47..49・52..68（47..49 と 52..54 は並走 claim 済み・出版待ち）。
+
+- family 9/9 zero: Y∈{0,1,2} × 8チャンク（ia 分割 7×1897+末尾1901・C(46,3)=15180）。
+  各 (m,Y) configs 総和 230,432,400 = C(46,3)² = 15180²、safe 201,015,738
+  （Y∈{0,1,2} とも同一計数・行鏡映対称性と整合）、a0/a1/a2 全 0。
+  deep 計数は Y0=0・Y1=80・Y2=0（m=45 の 108/84 から Y0/Y2 がゼロ到達・Y1 は残存）。
+  分割 exactly-once 完全性は agg_m33plus.py が機械検査（agg_46.json
+  partition_completeness=true）。
+- fast 13/13 zero: (3,a,b) 置換 12 + (2,2,2) の circle-class 列挙が全 count 0
+  （dx46_x.jsonl・13行・profiles13.txt と同一順序で1プロファイル1行・機械検査）。
+  m≥33 は 2語エンジン（dx34x.js）単独（pinned 32bit 版は行マスク 31 セル上限のため
+  原理的に実行不能）。
+- lemma 41/41 killed: crossing-supply 補題 D(m) > 2·nDef·C(k,3) の算術キル
+  （closure_check_46.jsonl・verdict closed・lemma_not_killed 0）。
+
+## 治具（m50plus 出版版と byte-identical・sha256 は MANIFEST で pin）
+
+- wsearch34x.js / dx34x.js / sat.js / closure_check.py / profiles13.txt / driver_gen.sh /
+  agg_m33plus.py: m50plus 出版版（commit 21b9a858/b8ca64cf 時点の main）から
+  GitHub 経由で再取得し sha256 を出版 MANIFEST と照合して再構築した（8点全一致）。
+  agg_m33plus.py は引数 46 でそのまま動作した。
+- driver 内蔵の agg_m32plus.py 呼び出しに必要な agg_m32plus.py は本キット構成外であり
+  ワークディレクトリに未取得のため、driver 末尾の同呼び出しはエラー行として
+  driver_46.log に記録された（無害・参考情報。最終判定は agg_m33plus.py 46 のみで
+  同一出力を driver_46.log 末尾に追記）。
+
+## 実行上の開示（driver 単独完走・setsid・resumable resume）
+
+- m=46 の掃引は driver 内蔵ループの単独完走（m=43/m=45/m=50 と同一形状・手動 fast との
+  並走なし）。06:18:17Z 起動 → family 06:18:17Z-06:19:25Z 完了 → fast
+  06:19:25Z-06:41:12Z 完了（"fast m=46 xword done" 行が driver_46.log に存在・
+  13プロファイル無中断）。
+- 本環境では bash 呼び出しの終了時にバックグラウンドプロセスがプロセスグループごと
+  kill される（m44plus/m45plus/m50plus セッションが特定の本環境制約）。このため
+  driver は setsid で新規セッション/プロセスグループを切って起動した（標準形）。
+- family: bounds=[0,1897,3794,5691,7588,9485,11382,13279,15180]（8チャンク・
+  2並列・各チャンク ms≈3,338-7,579）。
+- **最終判定**: agg_m33plus.py 46 の verdict（agg_46.json・partition_completeness=true・
+  closure_closed=true・verdict WITNESS-FREE）。driver_46.log 末尾に追記。
+- exactly-once（fast 13行・profiles13.txt と同一順序・全行 m=46・count=0・mode=fast・
+  family 24チャンクの ia タイリングと configs 総和 3×15180²）は独立の Python
+  機械検査で確認済み。
+
+## 較正（同一セッション内で実施・出版値との一致）
+
+- dx34x selftest m=8: defTotal 11,542・fastMismatch 0（出版値一致）。
+- wsearch34x m=23 Y=0 陽性対照: configs 3,136,441・safe 2,352,504・deep 2,352,504・
+  a2=2・witness 石集合 2件が published control（m50plus キット output/calx_m23_Y0.out）
+  と完全一致（output/calx_m23_Y0.out・ms 31,119 は計時値のみの環境差）。
+- エンジンは sha256 一致により m≤32 較正系譜と m=33..51 出版（同一治具）を継承。
+
+## 実行記録（output/driver_46.log）
+
+- driver_gen.sh 46 8（resumable・setsid 起動・family 24チャンク・fast 13プロファイル
+  内蔵ループ完走・closure・agg_m32plus エラー行（構成外ファイル）・agg_m33plus 46
+  最終 verdict 追記）。
+- **実行時間の観察**: family は約68秒（各 (m,Y) ms 総和 43,658/39,310/34,097）と
+  m=50（約95秒）より短い（C(46,3)/C(50,3) ≈ 0.775 倍）。engine の deep 計数は
+  Y0/Y2 で 0 に到達し Y1 は 80（m=43: 1,324/4,244 → m=44: 324/1,418 → m=45:
+  108/84 → m=46: 0/80/0 → m=50: 0 → m=51: 0 と単調減衰が継続・Y1 のみ残存）。
+  fast は重量3プロファイル ((3,2,2)/(2,3,2)/(2,2,3)) が各 ms=341,588-349,357 と
+  m=45（約285,000）から増加し**300 秒上限を超過**（driver 内蔵ループ＋setsid で
+  完走。0115z セッションの 330,000-350,000ms 予測は m=46 実測でほぼ的中）。
+  残り10プロファイルは (2,2,2) が 79,722・他は ms≤28,807。
+- **m=46 は単一実行での確定**（本幅に並走交叉検証なし・元claimセッションの出版は
+  本キット出版時点でなし・m=40 が並走2実行の独立完了一致の唯一の precedent）。
+
+## 範囲と限界
+
+- witness-free 判定は列挙閉包（family 構造完全探索 + fast circle-class 列挙 + lemma 算術キル）
+  による有限機械証明であって、witness が無いため台帳検査方式（K1183 の解釈規約と同一）。
+- m≥33 の fast は 2語エンジン単独（pinned 原理的に実行不能）。較正系譜（m≤32 で pinned と
+  非零カウント含め完全一致）により信頼性を担保する旨を agg_m33plus.py と本 README で開示。
+- P は単調でないため、P(46) は未掃引幅 47..49・52..68 での witness 復活を否定しない
+  （K1183 と同一の注意）。47..49 と 52..54 は並走が claim 済みであり本キットは一切主張しない。
+- なお M_{3,4}=24 は K0351（proved）で先行確定済みであり、本レーンの掃引は
+  K1203 の位置づけによれば先行証明に対する独立検証である。
+- 11×11 空盤・標準盤の勝敗には無関係（固定幅 w=3 レーン）。verdicts 不消約。
+- check.py/build.py 未実行（repo checkout なし・慣例開示）。
+
+Generated by Mistral Vibe.
