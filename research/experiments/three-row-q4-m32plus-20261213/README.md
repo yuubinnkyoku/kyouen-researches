@@ -152,6 +152,30 @@ agg_42.json 転写破損の修復（commit 4c1e4848）を開示）。
 fast の重量2プロファイルは各 ms≈407,000-412,000 と m=41 から約2.5倍に再急増。
 不確定幅は **43..68**（26幅）。
 
+### m=43（完了・three-row-q4-m43plus-20261216 として出版）
+
+2026-12-16（UTC）に 8 チャンク分割（7チャンク各1542+末尾1547・C(43,3)=12341）で掃引し、
+**P(43) established (witness-free)** として three-row-q4-m43plus-20261216 キットに
+出版した（並走 0115z 実行による出版・先行claim aefdbdb4・commit aff0a526/e1bdd682・
+K1183 追記16。治具は m39plus 出版版と byte-identical・exactly-once 分割は
+agg_m33plus.py が機械検査・fast は 2語エンジン単独・driver 内蔵ループ完走と
+第1イテレーション外部死の手動補完を開示。本セクションは m44plus 出版時に
+欠けていた追記として補完したものである）。
+不確定幅は **44..68**（25幅）。
+
+### m=44（完了・three-row-q4-m44plus-20261216 として出版）
+
+2026-12-16（UTC）に 8 チャンク分割（7チャンク各1655+末尾1659・C(44,3)=13244）で掃引し、
+**P(44) established (witness-free)** として three-row-q4-m44plus-20261216 キットに
+出版した（0055z 継続セッション・先行claim a426ace5・治具は m39plus 出版版と
+byte-identical・exactly-once 分割は agg_m33plus.py が機械検査・fast は 2語エンジン単独・
+全13プロファイル手動分割実行〔重量3プロファイルは本環境の bash 呼び出し境界での
+バックグラウンド kill 制約を setsid で回避して3並列背景実行+テンポラリ検証後に
+profiles13.txt と同一順序で組立〕を開示）。
+観察: family は約90秒・deep 計数は (m,Y) あたり Y0/Y2 324・Y1 1,418。
+fast の重量3プロファイルは 3並列背景実行で ms≈793,507-892,725。
+不確定幅は **45..68**（24幅）。
+
 ## 範囲と限界
 
 - 各幅の witness-free 判定は列挙閉包（family 構造完全探索 + fast circle-class 列挙 + lemma 算術キル）

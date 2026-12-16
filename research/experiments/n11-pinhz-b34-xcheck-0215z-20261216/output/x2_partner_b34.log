@@ -1,0 +1,43 @@
+PASS X2: r44301 partner r1037 gate 4/4 node-exact
+PASS X2: r44301 gate.fields4-8 == partner lane gate f4-8 | got 82,0,15000000,1,11138285 vs 82,0,15000000,1,11138285
+PASS X2: r44301 partner third A/B pair-identical (f1-8,10-)
+PASS X2: r44301 third.A fields3-8,10- == partner lane third | got 5,82,82,1,12961987,7061828,1152921505143717888,1082368,clean,quads=95670,ttOverwrites=8767683,memoPower=22
+PASS X2: witness file r1037 == lane third.A byte-exact
+PASS X2: r44301 done == result/nodes from gate
+PASS X2: r44301 third.done == result/nodes from third.A
+PASS X2: r15854 partner r1011 gate 4/4 node-exact
+PASS X2: r15854 gate.fields4-8 == partner lane gate f4-8 | got 82,0,15000000,2,11337927 vs 82,0,15000000,2,11337927
+PASS X2: r15854 partner third A/B pair-identical (f1-8,10-)
+PASS X2: r15854 third.A fields3-8,10- == partner lane third | got 5,82,82,2,13377002,7346112,1152921504607928320,67584,clean,quads=95670,ttOverwrites=9182698,memoPower=22
+PASS X2: witness file r1011 == lane third.A byte-exact
+PASS X2: r15854 done == result/nodes from gate
+PASS X2: r15854 third.done == result/nodes from third.A
+PASS X2: r48688 partner r1600 gate 4/4 node-exact
+PASS X2: r48688 gate.fields4-8 == partner lane gate f4-8 | got 88,0,15000000,1,11526355 vs 88,0,15000000,1,11526355
+PASS X2: r48688 partner third A/B pair-identical (f1-8,10-)
+PASS X2: r48688 third.A fields3-8,10- == partner lane third | got 5,88,88,1,13552513,7182206,1155454779397243136,16777216,clean,quads=95670,ttOverwrites=9358209,memoPower=22
+PASS X2: witness file r1600 == lane third.A byte-exact
+PASS X2: r48688 done == result/nodes from gate
+PASS X2: r48688 third.done == result/nodes from third.A
+PASS X2: r61005 partner r742 gate 4/4 node-exact
+PASS X2: r61005 gate.fields4-8 == partner lane gate f4-8 | got 85,0,15000000,1,11566423 vs 85,0,15000000,1,11566423
+PASS X2: r61005 partner third A/B pair-identical (f1-8,10-)
+PASS X2: r61005 third.A fields3-8,10- == partner lane third | got 5,85,85,1,13639124,7266481,1152921509455462400,32768,clean,quads=95670,ttOverwrites=9444820,memoPower=22
+PASS X2: witness file r742 == lane third.A byte-exact
+PASS X2: r61005 done == result/nodes from gate
+PASS X2: r61005 third.done == result/nodes from third.A
+PASS X2: r9147 partner r1568 gate 4/4 node-exact
+PASS X2: r9147 gate.fields4-8 == partner lane gate f4-8 | got 88,0,15000000,1,11579026 vs 88,0,15000000,1,11579026
+PASS X2: r9147 partner third A/B pair-identical (f1-8,10-)
+PASS X2: r9147 third.A fields3-8,10- == partner lane third | got 5,88,88,1,13702161,7560615,1153202979583557889,16777216,clean,quads=95670,ttOverwrites=9507857,memoPower=22
+PASS X2: witness file r1568 == lane third.A byte-exact
+PASS X2: r9147 done == result/nodes from gate
+PASS X2: r9147 third.done == result/nodes from third.A
+PASS X2: r11142 partner r1787 gate 4/4 node-exact
+PASS X2: r11142 gate.fields4-8 == partner lane gate f4-8 | got 90,0,15000000,1,11598999 vs 90,0,15000000,1,11598999
+PASS X2: r11142 partner third A/B pair-identical (f1-8,10-)
+PASS X2: r11142 third.A fields3-8,10- == partner lane third | got 5,90,90,1,13796540,7124186,1152921779484819456,4100,clean,quads=95670,ttOverwrites=9602236,memoPower=22
+PASS X2: witness file r1787 == lane third.A byte-exact
+PASS X2: r11142 done == result/nodes from gate
+PASS X2: r11142 third.done == result/nodes from third.A
+X2B34_OK checks=42 BAD=0
