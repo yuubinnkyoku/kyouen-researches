@@ -107,3 +107,23 @@ task run).
 3. The 4 current qualifying far rows (r4772/r11063/r12981/r17433)
    carry same-cap 15M pin obligations for their future first
    measurements.
+
+## Addendum 1 (~13:05Z): cross-session rerun xcheck of the 1200z triple-lane frozen audit
+
+The 1200z session's frozen-audit script
+(`n11-triple-lane-frozen-audit-1200z-20261216/scripts/audit_frozen_lanes.py`,
+sha256 de7d4715..., verified against its published MANIFEST) was
+rerun UNMODIFIED against the live knowledge mount from this
+container: **FROZEN_AUDIT_OK PASS=3091 BAD=0, rc=0, stderr empty,
+3 runs byte-identical with each other AND with the published
+audit_run{1,2,3}.log (sha256 1941faef...)**. Kit
+`research/experiments/n11-triple-lane-frozen-audit-xcheck-1230z-20261216/`
+(commit f9f486bb; 3 empty .err covered by MANIFEST). This confirms
+from an independent vantage that the three stalled lanes (8816/10237/
+8247) remain exactly in their captured frozen state (no drift, no
+resume between ~12:19:57Z and ~13:05Z), that the 0 WIN/LOSS-conflict
+two-impl agreement and the cross-lane pin checks reproduce
+cross-session, and that the auditor is container-independent.
+Mutation tests not rerun here (published kit covers them 3/3; the
+staged-symlink mutation stage is not reconstructible from this
+container without re-staging, disclosed).
