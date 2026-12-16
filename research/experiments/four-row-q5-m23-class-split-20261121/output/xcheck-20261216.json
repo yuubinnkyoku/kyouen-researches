@@ -1,0 +1,77 @@
+{
+  "xcheck": "third-party verification of the (4,23,5) class-split sweep before K-item promotion",
+  "date": "2026-12-16T15:20Z",
+  "verifier": "fast-lane session independent of the 2026-11-21/23 sweep sessions; verification only, no new sweep decisions",
+  "kit": "research/experiments/four-row-q5-m23-class-split-20261121",
+
+  "X0_fetch_integrity": {
+    "method": "all kit files fetched from main via the GitHub connector and md5-pinned locally before any check",
+    "pins": {
+      "scripts/sat.js": "0cc6021a4e523a0d7f4d5ea0f5f5d40c",
+      "scripts/sat2.js": "282ae832efa0080127c6c153e65e1c3c",
+      "scripts/sat3.js": "d03f908ea99ba819caee2a6fbb471c1b",
+      "scripts/sat4.js": "df472efc76685963b2f36c3651e75aaf",
+      "scripts/verify_witness.py": "0530d166572987988a01ec40dee12d4c",
+      "scripts/coverage_check.py": "414fcc1b21cb271d0a73af2713000b9c",
+      "output/records.jsonl": "fab0748cd1be3d5bfbad1fc925f9596e (6849 bytes)",
+      "output/records23.jsonl": "fe1b9e75e8007d795dca8ef6c5d3cefa (26159 bytes)"
+    },
+    "verdict": "byte-exact"
+  },
+
+  "X1_coverage_rerun": {
+    "method": "the published coverage_check.py re-executed verbatim on records.jsonl + records23.jsonl",
+    "result": {"records": 141, "keys_seen": 139, "undecided": [], "sat_keys": [], "claim_complete": true},
+    "claim_string": "witness-free width set {21,22,23}; M_{4,5} = 21 or >= 25 (M=22,23,24 impossible; upper bound 140 unchanged)"
+  },
+
+  "X2_independent_audit": {
+    "method": "audit_independent.py: expected instance set re-derived from scratch (9 V-canonical classes; k in 0..3 x minpos 0..11; k=3 class {0} p0/p1/p2 by exhaustive disjoint second-stone split B in p+1..21), then records checked against it; no reuse of coverage_check.py logic",
+    "result": {
+      "expected_instances": 139, "keys_in_records": 139,
+      "m23_deciding_unsat": 138, "sat": 1, "indet_after_supersession": 0,
+      "x2_bucket_sets": {"c0k3p0": "B in 1..21 (21 buckets) exact", "c0k3p1": "B in 2..21 (20) exact", "c0k3p2": "B in 3..21 (19) exact"},
+      "duplicate_key_consistency": "c01 and c0k2p0 duplicate rows agree on cnf_md5",
+      "problems": []
+    }
+  },
+
+  "X3_cnf_regeneration": {
+    "method": "regen_all.py: every unique ledger cnf_md5 regenerated from the pinned encoders (sat3.js for direct/multi, sat4.js for --x2) and compared byte-exact",
+    "result": {"unique_cnfs_regenerated": 138, "mismatch": 0}
+  },
+
+  "X4_census_rederivation": {
+    "method": "census_check.py: pure-Python exact-arithmetic re-derivation of the (4,23,5) census, independent of sat.js",
+    "result": {"lines_ge5": 4, "circles_ge5": 656, "circle_size_hist": {"5": 212, "6": 424, "8": 20}, "total_curves": 660, "matches_sat_js_buildCensus": true}
+  },
+
+  "control_calibration": {
+    "instance": "ctrl_4x20_c0k3p1 (positive control, m=20 witness V-image)",
+    "cnf_md5": "362034b210d89ed3a25d34072995f3a6",
+    "kissat": "SAT 375415 conflicts / 19.9s (3-lane cross-calibration value, m21/m22/takeover bit-exact)"
+  },
+
+  "tallies": {
+    "deciding_unsat_instances": 138,
+    "total_deciding_conflicts": 119387678,
+    "by_family": {
+      "class1_singles_c1k0_k1x12_k2x12_k3x12": 36202274,
+      "class0_k3_direct_p3_p11": 26979836,
+      "x2_subbuckets_60": 33970046,
+      "multi_7": 16321687,
+      "class0_k0_k1x12_k2x12": 5913835
+    },
+    "hardest_instance": "c0k3p3 6227772 conflicts / 486.1s (cap 900)",
+    "x2_bucket_conflict_sums": {"c0k3p0": 12970532, "c0k3p1": 11175243, "c0k3p2": 9824271},
+    "c01_supersession": "deciding UNSAT 5321676 conflicts / 444.4s at cap 900 (2026-11-21T11:01Z); the later 220s-cap INDET 2848602 (19:48Z) is an honest negative, superseded, same cnf_md5 d0a54362",
+    "cross_session_bit_exact": "c0k2p0 UNSAT 739879 conflicts reproduced bit-exact in two sessions (11:23Z and 19:36Z, same cnf_md5 302ebace)"
+  },
+
+  "disclosure": {
+    "kissat_rerun": "NOT re-run in this verification environment (solver binary unavailable here); the decision layer rests on the published deterministic records, the per-instance CNF md5 ledger, byte-exact CNF regeneration (X3), the positive-control calibration, and the cross-environment kissat determinism precedent established in the m21/m22 lanes",
+    "scope": "finite machine verification up to the K0810 census and the sat3/sat4 encodings and kissat 4.0.4; not a number-theoretic proof; no claim about m>=24"
+  },
+
+  "verdict": "all 138 deciding instances UNSAT; witness-free width set of (4,5) is {21,22,23}; M_{4,5} = 21 or >= 25; promoted as K2528"
+}
