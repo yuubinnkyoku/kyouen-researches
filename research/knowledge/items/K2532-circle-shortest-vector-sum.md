@@ -183,3 +183,29 @@ b·n 規約では 118 対 本項 184）。K2482 と合わせて **M(n) = n は�
 閾値 182・S_lo(182) = 930.5090602332745（本項公刊 ≈ 930.50906023319 と
 1.4×10⁻¹⁰ 一致）・b·181 = 928.5807730839873（桁まで一致）・最小性
 S_up(181) ≤ b·180 を独立実装で完全再現（CHK-THRESH-S-NM1）。
+## K2532 キットの第三者 xcheck（1605z 長期レーン・第二 vantage）
+
+長期レーン 1605z セッション（2026-12-16・公開データのみ・mount 不使用）による
+circle-svsum-cap-1540z-20261216 キットの第三者検証を
+research/experiments/circle-svsum-xcheck-1605z-20261216/ に記録。
+上記 1615z 追記（K2533 kit 内での閾値値再現）とは独立の第二 vantage:
+
+- **X0** 3/3: 出版 3 ファイルの fetch 再 hash が MANIFEST-sha256 と全件一致
+  （README e2836ed1…・log.json 90d28305…・script 0de730dc…）。
+- **X1** 3 回 byte-identical: 出版 verifier を 3 回再実行し、いずれも出版
+  output/log.json と cmp で一致（checkCount=2301・allPass・rc=0×3）。
+- **X2** 外部変異 5 種すべて kill（π 355→354 は CHK-PI・予算分子 +10000 は
+  CHK-CONST-budget・殻 s=25 ドロップは CHK-SVEC-total (2808≠2820)・isqrt +1n は
+  CHK-SELF-1・交叉値 N_13 218→217 は CHK-SN-cross-13）。
+- **XR** 独立実装 29/29 PASS: kit script とコードを共有しない実装で
+  殻 299・総ベクトル 2820（独立 r2 数え上げ）・b 既約性と K2529 BUD 等値・
+  π<355/113（独立 Leibniz 境界）・**閾値 n₀=182・n₁=184 を P=10^12 と P=10^18 の
+  二精度で確認**・[182,2000] 全数・最小性 S_hi(181)<b·180・尾部・
+  N_k（k=12..40）全 29 値・LB'(664)=17・LB'(4913)=32・K(664)=433・K(181)=181・
+  K(4913)=1648・平均単調補強 kmin=4/cert=2597・奇数 open 23 個・
+  スポット n=2001..10⁶ を再導出し全一致。3 回実行 byte-identical。
+- **ERRATUM（prose only）**: kit README の「関連」末尾が本結果の knowledge 項目を
+  「K2530」と記載しているが、正しくは K2532（K2530 は並走丸130レーンの sixer 項目）。
+  データへの影響なし・kit 本体の修正は出版者判断。
+
+XCHECK1605Z_OK PASS=11 BAD=0 + XR 29/0。主張の内容は不変（第二 vantage の確立）。
