@@ -1,11 +1,11 @@
 'use strict';
-// dx34x.js â two-word (64-bit) mask port of the pinned dx34.js (md5 b02235a9)
+// dx34x.js — two-word (64-bit) mask port of the pinned dx34.js (md5 b02235a9)
 // for 3 x m, q=4 deficient-maximal-safe enumeration at widths 33 <= m <= 63.
 //
 // Faithful port of direct / fastFull / fast222 with every row mask split into
 // (lo, hi) int32 words. One deliberate structural change vs the pinned engine:
 // fast222 computes the t7 tables on the fly per (A,B) pair (after the u[]
-// safety checks) instead of precomputing n^2*m entries â the pinned
+// safety checks) instead of precomputing n^2*m entries — the pinned
 // precomputation needs ~600MB of Int32Array at m=40 which exceeds the sandbox
 // memory budget. Values are identical (same circles, same rowRoots); the
 // on-the-fly computation only runs for pairs that survive the u-checks, so it

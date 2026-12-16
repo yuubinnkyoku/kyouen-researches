@@ -1,4 +1,4 @@
-// wsearch34x.js â two-word (64-bit) mask port of the pinned wsearch34.js (md5 526cf1c3)
+// wsearch34x.js — two-word (64-bit) mask port of the pinned wsearch34.js (md5 526cf1c3)
 // for w=3, q=4 family (3,a,3) structural witness search at widths 33 <= m <= 63.
 //
 // Faithful port: every mask over row cells is represented as a pair of int32

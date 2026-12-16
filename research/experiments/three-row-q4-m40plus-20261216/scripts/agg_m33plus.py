@@ -16,7 +16,7 @@ Guarantees checked here (all machine):
   A. Partition completeness: for each (m, Y) the chunk ia ranges exactly tile
      [0, C(m,3)) without overlap, and the sum of per-chunk "configs" equals
      C(m,3)^2.
-  B. Family witness counts (a0/a1/a2 sums) reported per (m, Y) â if nonzero,
+  B. Family witness counts (a0/a1/a2 sums) reported per (m, Y) — if nonzero,
      witnesses are extracted and the verdict is WITNESS FOUND (not swept-clean).
   C. Fast 13 profiles: counts all present and all-zero (two-word engine).
   D. closure ledger row for m: verdict "closed" (41 lemma kills).
