@@ -1,0 +1,111 @@
+# n11 185th class-14102 lane: launch-5 resume + audit3 + harvest verification (0855z long-lane, 2026-12-16)
+
+Session record of the 0855z long-term-lane session. Three parts:
+(1) launch-5 resume of the 185th class-14102 lane after probable
+death #5 (claim 203dead0, claim-before-launch), which carried the
+lane to LANE14102_DONE; (2) the third mid-flight integrity audit
+kit (published, 3 commits 87b22952 / 5c14f216 / ff27d204, fetch-back
+27/27 git blob SHA match); (3) harvest verification performed on the
+mount immediately after completion, with the harvest KIT PUBLICATION
+explicitly yielded to the parallel 0910z session (claim af0d248f,
+09:13:52Z, claim-before-measure) to avoid duplicate publication.
+
+## 1. Launch-5 resume (claim 203dead0, 08:55:18Z)
+
+- Stall evidence: last log 08:38:48Z (START r3335 by the 0735z
+  launch-4 driver), 16+ min silence, ZERO r3335 partial files
+  (normal pp1 latency ~1-2 min; longest row ~10 min with
+  continuous partial writes). Claim discloses probable-not-certain
+  (single vantage).
+- Retroactive confirmation of death #5: the launch-5 driver re-ran
+  r3335 from scratch and its 15M gate battery completed in ~90 s
+  (08:55:39 START -> 08:57:09 4/4 node-exact). Row weight does not
+  explain the 16-min zero-partial silence.
+- All five sha256 pins re-verified before launch (host_bin
+  36542394eb3f7ab0..., third_impl.js 08ea958ff59c3234...,
+  k18.input.csv 40a6aa78aa4eb76..., probe-worklist.csv
+  202992f5434aeea8..., lane14102.sh f7c15532cad5991...). Driver
+  UNMODIFIED. Launch per lane README (setsid nohup nice -n 19,
+  fresh 3h deadline). 51 SKIPs (r3284..r3334) confirmed by guards.
+
+## 2. audit3 kit (research/experiments/n11-185th-lane-midflight-audit3-0855z-20261216)
+
+- Scripts reused UNMODIFIED from the 0735z audit2 kit (sha256 match
+  against its published MANIFEST).
+- Live-progression runs 1-3: run1 captured r3335 gate-done +
+  third-in-flight (PASS=111 BAD=0, done=52); run2==run3
+  byte-identical captured r3335 complete (PASS=112 BAD=0; third
+  pair result=2 @13,443,592, ratio 1.188). The run1->run2 diff is
+  exactly the r3335 third completion.
+- Canonical triple runs 4-6 byte-identical: PASS=113 BAD=0,
+  contiguous done=53 (r3284..r3336), hi0=25, indefthird=4,
+  win=14 loss=37, inflight=1.
+- logvout: PASS=102 BAD=0, launches=6, skips=133.
+- r3338 pin pre-check: PASS=2 BAD=0, PENDING (143rd ref row 634
+  re-read exact [634,1190357676509364256:0,94,15000000,2,7230832,4,C];
+  r3338 facts key/legal match pin).
+- assemble dry-run mid-flight snapshot: measured=54 pending=2,
+  two_impl 49/49 agree, BAD=1 disclosed as the r3337 mid-write
+  artifact (script assembles mid-progress by design).
+- Parallel-session note: the 0840z session independently published
+  a preharvest audit kit at the frozen 51-row state (944cef0a /
+  1b38b963 / 790da106, logvout launches=5 at 08:41Z mount snapshot).
+  Complementary layers, no overlap: 0840z froze the pre-launch-5
+  state; this kit covers launch-5 + the 53-row state.
+
+## 3. Harvest verification (on-mount, this session; publication yielded)
+
+Lane completed 09:09:52Z (LANE14102_DONE, queue complete). This
+session then performed the staged harvest steps on the mount:
+
+- check_r3338_pin.sh (the 0610z MUST obligation, run BEFORE any
+  discharge claim): **PIN_CHECK PASS=7 BAD=0** — r3338 gate 15M 4/4
+  node-exact result=2 @7,230,832 == 143rd-lane r634 pin EXACT;
+  third pair node-identical result=2 @8,343,021 (first third
+  measurement of this key), two-impl verdict agrees. **r634 group
+  closed; backward pin obligation discharged.**
+- Final full-lane audit (audit_midflight_0735z.sh x3
+  byte-identical): **PASS=120 BAD=0**, contiguous done=56
+  (r3284..r3339), hi0=26, indefthird=4, win=14, loss=40,
+  inflight=0. logvout final: PASS=110 BAD=0, launches=6, skips=133.
+- assemble (scripts/assemble_lane14102.py): measured=56 pending=0,
+  win=14 loss=40 indef=2 (r3310, r3326), two_impl_measured=52
+  agree=52, **BAD=0**. Wrote output/results-gate-14102.csv (r3338
+  row: verdict=2 @7,230,832, third=2 @8,343,021 identical) and
+  output/verify-report-14102.txt.
+- consolidate: raw-gate-passes.txt (1104 lines / 276 replay lines),
+  raw-third.txt (128), raw-k18cal.txt (9).
+- r3294 indef-third flag (0610z obligation, explicit handling):
+  gate LOSS(2) 4/4 node-exact @30M (26,587,382); third both caps
+  INDET (A@15M/A@30M runlimit:cap, third.done
+  "0 30000001 30000000 indef", no B) — protocol-conformant INDEF
+  row, carried as indef-third in assembly; 40M escalation (b41
+  precedent) is chain-owner's call, NOT adjudicated here. Same
+  shape: r3310, r3326 (gate-indef-30m), r3333 (third-indef).
+- r3293=r26286 forward dup: no r26286 measurement found on the
+  mount at harvest (top-level lane-dir check 09:14Z); forward pin
+  obligation NOT triggered.
+- Lane README updated with the completion record (title: COMPLETE
+  2026-12-16 09:09:52Z); MANIFEST-sha256 regenerated post-README
+  (872 files pinned).
+
+**Yield**: while these verification steps ran, the parallel 0910z
+session pushed a harvest claim (af0d248f, 09:13:52Z,
+claim-before-measure, "lane COMPLETE 09:09:52Z"). Per the
+parallel-run protocol (no duplicate publication; re-fetch main
+before reflecting), the harvest KIT publication (and any
+whole-mount X5 open-set re-derivation walk) is yielded to the 0910z
+session. The on-mount artifacts this session produced
+(results-gate-14102.csv, verify-report-14102.txt, raw-* transcripts,
+README completion record, MANIFEST) are deterministic functions of
+the lane raws; a re-run by 0910z reproduces them byte-identically.
+This session's numbers above serve as an independent verification
+layer for the 0910z harvest kit.
+
+## Epistemic state
+
+Standard 11x11 empty board UNKNOWN. All 56 rows adoption-pending
+scratch; verdicts NOT consumed; WIN/LOSS adjudication is
+chain-owner only; result=1/2 are per-row df-pn gate results, not
+board verdicts. check.py/build.py not run (no repo checkout in
+sandbox; n11-lane convention). PC unreachable (scheduled task).
