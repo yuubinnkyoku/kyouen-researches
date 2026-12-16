@@ -1,0 +1,1012 @@
+{
+ "boards": {
+  "H(3,4)": {
+   "points": 45,
+   "s": 4,
+   "t": 2
+  },
+  "H(3,9)": {
+   "points": 280,
+   "s": 9,
+   "t": 3
+  },
+  "Q(4,3)": {
+   "points": 40,
+   "s": 3,
+   "t": 3
+  },
+  "W(3,11)": {
+   "points": 1464,
+   "s": 11,
+   "t": 11
+  },
+  "W(3,2)": {
+   "points": 15,
+   "s": 2,
+   "t": 2
+  },
+  "W(3,3)": {
+   "points": 40,
+   "s": 3,
+   "t": 3
+  },
+  "W(3,4)": {
+   "points": 85,
+   "s": 4,
+   "t": 4
+  },
+  "W(3,5)": {
+   "points": 156,
+   "s": 5,
+   "t": 5
+  },
+  "W(3,7)": {
+   "points": 400,
+   "s": 7,
+   "t": 7
+  },
+  "W(3,8)": {
+   "points": 585,
+   "s": 8,
+   "t": 8
+  },
+  "W(3,9)": {
+   "points": 820,
+   "s": 9,
+   "t": 9
+  }
+ },
+ "closed_form": [
+  {
+   "blocks": {
+    "2x2": 60,
+    "3x2": 0
+   },
+   "enumerated": 60,
+   "formula": 60,
+   "k": 2,
+   "q": 2
+  },
+  {
+   "blocks": {
+    "2x2": 20,
+    "3x2": 60
+   },
+   "enumerated": 80,
+   "formula": 80,
+   "k": 3,
+   "q": 2
+  },
+  {
+   "blocks": {
+    "2x2": 540,
+    "3x2": 0
+   },
+   "enumerated": 540,
+   "formula": 540,
+   "k": 2,
+   "q": 3
+  },
+  {
+   "blocks": {
+    "2x2": 360,
+    "3x2": 2880
+   },
+   "enumerated": 3240,
+   "formula": 3240,
+   "k": 3,
+   "q": 3
+  },
+  {
+   "blocks": {
+    "2x2": 2720,
+    "3x2": 0
+   },
+   "enumerated": 2720,
+   "formula": 2720,
+   "k": 2,
+   "q": 4
+  },
+  {
+   "blocks": {
+    "2x2": 2720,
+    "3x2": 40800
+   },
+   "enumerated": 43520,
+   "formula": 43520,
+   "k": 3,
+   "q": 4
+  },
+  {
+   "blocks": {
+    "2x2": 9750,
+    "3x2": 0
+   },
+   "enumerated": 9750,
+   "formula": 9750,
+   "k": 2,
+   "q": 5
+  },
+  {
+   "blocks": {
+    "2x2": 13000,
+    "3x2": 312000
+   },
+   "enumerated": 325000,
+   "formula": 325000,
+   "k": 3,
+   "q": 5
+  },
+  {
+   "blocks": {
+    "2x2": 68600,
+    "3x2": 0
+   },
+   "enumerated": 68600,
+   "formula": 68600,
+   "k": 2,
+   "q": 7
+  },
+  {
+   "blocks": {
+    "2x2": 137200,
+    "3x2": 6585600
+   },
+   "enumerated": 6722800,
+   "formula": 6722800,
+   "k": 3,
+   "q": 7
+  }
+ ],
+ "digest": "42be033714466e64931b6c4f3bc33a740c144dfbcc67ddac7be7394565dc0fca",
+ "elapsed_seconds": 64.14,
+ "euler": {
+  "H(3,4)": {
+   "chi": 365,
+   "published": 365,
+   "z_at_minus_one": -364
+  },
+  "Q(4,3)": {
+   "chi": 283,
+   "published": 283,
+   "z_at_minus_one": -282
+  },
+  "W(3,2)": {
+   "chi": 11,
+   "published": 11,
+   "z_at_minus_one": -10
+  },
+  "W(3,3)": {
+   "chi": -86,
+   "published": -86,
+   "z_at_minus_one": 87
+  },
+  "dual(H(3,4))": {
+   "chi": 27,
+   "published": 27,
+   "z_at_minus_one": -26
+  }
+ },
+ "gate_count": 126,
+ "gates": [
+  {
+   "detail": "",
+   "gate": "field GF(2) is a field",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "field GF(3) is a field",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "field GF(4) is a field",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "field GF(5) is a field",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "field GF(7) is a field",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "field GF(8) is a field",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "field GF(9) is a field",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "field GF(11) is a field",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "field GF(4) is a field",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "field GF(9) is a field",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "field GF(16) is a field",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "field GF(25) is a field",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "W(3,2) has the GQ(2,2) point graph",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "W(3,3) has the GQ(3,3) point graph",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "W(3,4) has the GQ(4,4) point graph",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "W(3,5) has the GQ(5,5) point graph",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "W(3,7) has the GQ(7,7) point graph",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "W(3,8) has the GQ(8,8) point graph",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "W(3,9) has the GQ(9,9) point graph",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "W(3,11) has the GQ(11,11) point graph",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "H(3,4) has the GQ(4,2) point graph",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "H(3,9) has the GQ(9,3) point graph",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "Q(4,3) has the GQ(3,3) point graph",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "dual(H(3,4)) is GQ(2,4) on 27 lines",
+   "ok": true
+  },
+  {
+   "detail": "N_6 = 0",
+   "gate": "W(3,2): the layer after the published spectrum is empty",
+   "ok": true
+  },
+  {
+   "detail": "[15, 60, 80, 30, 6, 0]",
+   "gate": "W(3,2) cap spectrum reproduces the published list",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "W(3,2): pair counter agrees with the recursion",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "W(3,2): triple counter agrees on N_4",
+   "ok": true
+  },
+  {
+   "detail": "N_8 = 0",
+   "gate": "W(3,3): the layer after the published spectrum is empty",
+   "ok": true
+  },
+  {
+   "detail": "[40, 540, 3240, 9450, 13824, 10080, 2880, 0]",
+   "gate": "W(3,3) cap spectrum reproduces the published list",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "W(3,3): pair counter agrees with the recursion",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "W(3,3): triple counter agrees on N_4",
+   "ok": true
+  },
+  {
+   "detail": "N_10 = 0",
+   "gate": "H(3,4): the layer after the published spectrum is empty",
+   "ok": true
+  },
+  {
+   "detail": "[45, 720, 5280, 19080, 34200, 29280, 11520, 1800, 200, 0]",
+   "gate": "H(3,4) cap spectrum reproduces the published list",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "H(3,4): pair counter agrees with the recursion",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "H(3,4): triple counter agrees on N_4",
+   "ok": true
+  },
+  {
+   "detail": "N_11 = 0",
+   "gate": "Q(4,3): the layer after the published spectrum is empty",
+   "ok": true
+  },
+  {
+   "detail": "[40, 540, 3240, 9450, 13824, 10800, 5400, 1755, 360, 36, 0]",
+   "gate": "Q(4,3) cap spectrum reproduces the published list",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "Q(4,3): pair counter agrees with the recursion",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "Q(4,3): triple counter agrees on N_4",
+   "ok": true
+  },
+  {
+   "detail": "N_7 = 0",
+   "gate": "dual(H(3,4)): the layer after the published spectrum is empty",
+   "ok": true
+  },
+  {
+   "detail": "[27, 216, 720, 1080, 648, 72, 0]",
+   "gate": "dual(H(3,4)) cap spectrum reproduces the published list",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "dual(H(3,4)): pair counter agrees with the recursion",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "dual(H(3,4)): triple counter agrees on N_4",
+   "ok": true
+  },
+  {
+   "detail": "[85, 2720, 43520, 388960, 2052512]",
+   "gate": "W(3,4) layers 3,4,5 reproduce K1890",
+   "ok": true
+  },
+  {
+   "detail": "80 vs 80",
+   "gate": "q=2: the srg identity forces N_3 from N_2",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "q=2: v - 2k + mu - 2 is q^3 - q^2",
+   "ok": true
+  },
+  {
+   "detail": "3240 vs 3240",
+   "gate": "q=3: the srg identity forces N_3 from N_2",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "q=3: v - 2k + mu - 2 is q^3 - q^2",
+   "ok": true
+  },
+  {
+   "detail": "43520 vs 43520",
+   "gate": "q=4: the srg identity forces N_3 from N_2",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "q=4: v - 2k + mu - 2 is q^3 - q^2",
+   "ok": true
+  },
+  {
+   "detail": "325000 vs 325000",
+   "gate": "q=5: the srg identity forces N_3 from N_2",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "q=5: v - 2k + mu - 2 is q^3 - q^2",
+   "ok": true
+  },
+  {
+   "detail": "6722800 vs 6722800",
+   "gate": "q=7: the srg identity forces N_3 from N_2",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "q=7: v - 2k + mu - 2 is q^3 - q^2",
+   "ok": true
+  },
+  {
+   "detail": "60 vs 60",
+   "gate": "closed form for N_2(W(3,2))",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "two blocks reproduce N_2(W(3,2))",
+   "ok": true
+  },
+  {
+   "detail": "80 vs 80",
+   "gate": "closed form for N_3(W(3,2))",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "two blocks reproduce N_3(W(3,2))",
+   "ok": true
+  },
+  {
+   "detail": "540 vs 540",
+   "gate": "closed form for N_2(W(3,3))",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "two blocks reproduce N_2(W(3,3))",
+   "ok": true
+  },
+  {
+   "detail": "3240 vs 3240",
+   "gate": "closed form for N_3(W(3,3))",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "two blocks reproduce N_3(W(3,3))",
+   "ok": true
+  },
+  {
+   "detail": "2720 vs 2720",
+   "gate": "closed form for N_2(W(3,4))",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "two blocks reproduce N_2(W(3,4))",
+   "ok": true
+  },
+  {
+   "detail": "43520 vs 43520",
+   "gate": "closed form for N_3(W(3,4))",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "two blocks reproduce N_3(W(3,4))",
+   "ok": true
+  },
+  {
+   "detail": "9750 vs 9750",
+   "gate": "closed form for N_2(W(3,5))",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "two blocks reproduce N_2(W(3,5))",
+   "ok": true
+  },
+  {
+   "detail": "325000 vs 325000",
+   "gate": "closed form for N_3(W(3,5))",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "two blocks reproduce N_3(W(3,5))",
+   "ok": true
+  },
+  {
+   "detail": "68600 vs 68600",
+   "gate": "closed form for N_2(W(3,7))",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "two blocks reproduce N_2(W(3,7))",
+   "ok": true
+  },
+  {
+   "detail": "6722800 vs 6722800",
+   "gate": "closed form for N_3(W(3,7))",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "two blocks reproduce N_3(W(3,7))",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "W(3,5) recursion agrees with the pair counter",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "W(3,7) recursion agrees with the pair counter",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "closed form N_2(W(3,8)) agrees with the pair counter",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "closed form N_2(W(3,9)) agrees with the pair counter",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "closed form N_2(W(3,11)) agrees with the pair counter",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "H(3,9) recursion agrees with the pair counter",
+   "ok": true
+  },
+  {
+   "detail": "15",
+   "gate": "W(3,2) size 1: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "60",
+   "gate": "W(3,2) size 2: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "80",
+   "gate": "W(3,2) size 3: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "30",
+   "gate": "W(3,2) size 4: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "6",
+   "gate": "W(3,2) size 5: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "40",
+   "gate": "W(3,3) size 1: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "540",
+   "gate": "W(3,3) size 2: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "3240",
+   "gate": "W(3,3) size 3: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "9450",
+   "gate": "W(3,3) size 4: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "13824",
+   "gate": "W(3,3) size 5: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "10080",
+   "gate": "W(3,3) size 6: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "2880",
+   "gate": "W(3,3) size 7: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "85",
+   "gate": "W(3,4) size 1: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "2720",
+   "gate": "W(3,4) size 2: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "43520",
+   "gate": "W(3,4) size 3: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "388960",
+   "gate": "W(3,4) size 4: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "45",
+   "gate": "H(3,4) size 1: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "720",
+   "gate": "H(3,4) size 2: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "5280",
+   "gate": "H(3,4) size 3: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "19080",
+   "gate": "H(3,4) size 4: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "34200",
+   "gate": "H(3,4) size 5: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "29280",
+   "gate": "H(3,4) size 6: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "11520",
+   "gate": "H(3,4) size 7: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "1800",
+   "gate": "H(3,4) size 8: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "200",
+   "gate": "H(3,4) size 9: blocks sum to the spectrum",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "H(3,4) 3x3 census reproduces K2513's 18160",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "symplectic boards have no 3x3 block",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "the 4x4 block is empty at k=3 for W(3,3)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "the 4x4 block is non-empty at k=4 for W(3,3)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "the 3x3 block is non-empty at k=3 for H(3,4)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "W(3,3): the k=3 blocks sum to N_3",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "H(3,4): the k=3 blocks sum to N_3",
+   "ok": true
+  },
+  {
+   "detail": "2880 / 40",
+   "gate": "H(3,4): the 3x3 block divides by the non-degenerate hyperplanes",
+   "ok": true
+  },
+  {
+   "detail": "72 vs 72",
+   "gate": "H(3,4): per-hyperplane count matches the unital formula at k=3",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "W(3,2) cap polynomial is log-concave",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "W(3,3) cap polynomial is log-concave",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "H(3,4) cap polynomial is log-concave",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "Q(4,3) cap polynomial is log-concave",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "dual(H(3,4)) cap polynomial is log-concave",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "some board's cap polynomial is NOT real-rooted",
+   "ok": true
+  },
+  {
+   "detail": "11 vs 11",
+   "gate": "W(3,2): chi = 1 - Z(-1) reproduces the published Euler characteristic",
+   "ok": true
+  },
+  {
+   "detail": "-86 vs -86",
+   "gate": "W(3,3): chi = 1 - Z(-1) reproduces the published Euler characteristic",
+   "ok": true
+  },
+  {
+   "detail": "365 vs 365",
+   "gate": "H(3,4): chi = 1 - Z(-1) reproduces the published Euler characteristic",
+   "ok": true
+  },
+  {
+   "detail": "283 vs 283",
+   "gate": "Q(4,3): chi = 1 - Z(-1) reproduces the published Euler characteristic",
+   "ok": true
+  },
+  {
+   "detail": "27 vs 27",
+   "gate": "dual(H(3,4)): chi = 1 - Z(-1) reproduces the published Euler characteristic",
+   "ok": true
+  }
+ ],
+ "gates_failed": 0,
+ "hyperplane_split": {
+  "H(3,4)": {
+   "block": 2880,
+   "nondegenerate": 40,
+   "per_hyperplane": 72,
+   "per_hyperplane_formula": 72,
+   "total_3spaces": 85
+  },
+  "H(3,9)": {
+   "block": null,
+   "nondegenerate": 540,
+   "per_hyperplane": null,
+   "total_3spaces": 820
+  }
+ },
+ "new_data": {
+  "H(3,9)": [
+   280,
+   34020,
+   2381400
+  ],
+  "W(3,11)": [
+   974292,
+   392964440
+  ],
+  "W(3,5)": [
+   156,
+   9750,
+   325000,
+   6483750
+  ],
+  "W(3,7)": [
+   400,
+   68600,
+   6722800
+  ],
+  "W(3,8)": [
+   149760,
+   22364160
+  ],
+  "W(3,9)": [
+   298890,
+   64560240
+  ]
+ },
+ "positivity": {
+  "H(3,4)": {
+   "degree": 9,
+   "log_concave": true,
+   "min_ratio": "45/32",
+   "real_rooted": false,
+   "real_roots": 5
+  },
+  "Q(4,3)": {
+   "degree": 10,
+   "log_concave": true,
+   "min_ratio": "20/13",
+   "real_rooted": false,
+   "real_roots": 6
+  },
+  "W(3,2)": {
+   "degree": 5,
+   "log_concave": true,
+   "min_ratio": "15/8",
+   "real_rooted": false,
+   "real_roots": 3
+  },
+  "W(3,3)": {
+   "degree": 7,
+   "log_concave": true,
+   "min_ratio": "6125/3072",
+   "real_rooted": false,
+   "real_roots": 5
+  },
+  "dual(H(3,4))": {
+   "degree": 6,
+   "log_concave": true,
+   "min_ratio": "20/9",
+   "real_rooted": true,
+   "real_roots": 6
+  }
+ },
+ "spectra": {
+  "H(3,4)": [
+   45,
+   720,
+   5280,
+   19080,
+   34200,
+   29280,
+   11520,
+   1800,
+   200
+  ],
+  "Q(4,3)": [
+   40,
+   540,
+   3240,
+   9450,
+   13824,
+   10800,
+   5400,
+   1755,
+   360,
+   36
+  ],
+  "W(3,2)": [
+   15,
+   60,
+   80,
+   30,
+   6
+  ],
+  "W(3,3)": [
+   40,
+   540,
+   3240,
+   9450,
+   13824,
+   10080,
+   2880
+  ],
+  "W(3,4)": [
+   85,
+   2720,
+   43520,
+   388960,
+   2052512
+  ],
+  "dual(H(3,4))": [
+   27,
+   216,
+   720,
+   1080,
+   648,
+   72
+  ]
+ },
+ "strata": {
+  "H(3,4)": {
+   "1x0|1": 45,
+   "2x2|2": 720,
+   "2x2|3": 240,
+   "3x2|3": 2160,
+   "3x3|3": 2880,
+   "3x3|4": 5040,
+   "3x3|5": 5040,
+   "3x3|6": 3360,
+   "3x3|7": 1440,
+   "3x3|8": 360,
+   "3x3|9": 40,
+   "4x4|4": 14040,
+   "4x4|5": 29160,
+   "4x4|6": 25920,
+   "4x4|7": 10080,
+   "4x4|8": 1440,
+   "4x4|9": 160
+  },
+  "W(3,2)": {
+   "1x0|1": 15,
+   "2x2|2": 60,
+   "2x2|3": 20,
+   "3x2|3": 60,
+   "4x4|4": 30,
+   "4x4|5": 6
+  },
+  "W(3,3)": {
+   "1x0|1": 40,
+   "2x2|2": 540,
+   "2x2|3": 360,
+   "2x2|4": 90,
+   "3x2|3": 2880,
+   "3x2|4": 2880,
+   "4x4|4": 6480,
+   "4x4|5": 13824,
+   "4x4|6": 10080,
+   "4x4|7": 2880
+  },
+  "W(3,4)": {
+   "1x0|1": 85,
+   "2x2|2": 2720,
+   "2x2|3": 2720,
+   "2x2|4": 1360,
+   "3x2|3": 40800,
+   "3x2|4": 102000,
+   "4x4|4": 285600
+  }
+ }
+}
