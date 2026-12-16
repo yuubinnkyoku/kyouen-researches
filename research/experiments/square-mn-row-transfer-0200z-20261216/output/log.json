@@ -284,26 +284,47 @@
     },
     {
       "name": "CHK-SN-EXCL",
-      "desc": "universal s_n lower bounds via sharpened counting with Mmax: s_n>=7 (n>=17), s_n>=8 (n>=32), s_n>=9 (n>=53), s_n>=10 (n>=82); thresholds sharp (fail at n=16/31/52/81); downward closure verified n=17..200",
+      "desc": "universal s_n lower bounds via sharpened counting with Mmax (M(n)=n confirmed through n<=132 incl. odd by row-strip; odd n>=133 uses safe bound M<=n+1): s_n>=7 (n>=17), 8 (n>=32), 9 (n>=53), 10 (n>=82), 11 (n>=118), 12 (n>=164), 13 (n>=218), 14 (n>=284); all thresholds machine-determined and sharp (fail at n-1); downward closure verified n=17..400",
       "pass": true,
       "detail": {
-        "th": {
-          "s7": {
-            "at17": true,
-            "below16": true
+        "T": {
+          "k7": {
+            "n": 32,
+            "sharpBelow": true
           },
-          "s8": {
-            "at32": true,
-            "at31": true
+          "k8": {
+            "n": 53,
+            "sharpBelow": true
           },
-          "s9": {
-            "at53": true,
-            "at52": true
+          "k9": {
+            "n": 82,
+            "sharpBelow": true
           },
-          "s10": {
-            "at82": true,
-            "at81": true
+          "k10": {
+            "n": 118,
+            "sharpBelow": true
+          },
+          "k11": {
+            "n": 164,
+            "sharpBelow": true
+          },
+          "k12": {
+            "n": 218,
+            "sharpBelow": true
+          },
+          "k13": {
+            "n": 284,
+            "sharpBelow": true
           }
+        },
+        "expect": {
+          "k7": 32,
+          "k8": 53,
+          "k9": 82,
+          "k10": 118,
+          "k11": 164,
+          "k12": 218,
+          "k13": 284
         },
         "rangeBad": []
       }

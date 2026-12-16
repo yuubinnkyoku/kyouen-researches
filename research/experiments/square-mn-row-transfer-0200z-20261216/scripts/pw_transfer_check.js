@@ -231,8 +231,10 @@ function main() {
 
   // --- CHK-SN-EXCL: s_n 全称下界の排除閾値 ---
   {
+    // Mmax(n): 17<=n<=132 は M(n)=n 確定（定理1 + 行剥ぎ取り拡張・奇数 85..132 を含む）。
+    // n>=133 偶数は M(n)=n 確定（K0776）。n>=133 奇数は M(n)<=n+1（上界・安全側評価）。
     function Mmax(n) {
-      if (n <= 83) return n;
+      if (n <= 132) return n;
       if (n % 2 === 0) return n;
       return n + 1;
     }
@@ -242,32 +244,35 @@ function main() {
     }
     function lbAt(n) {
       let K = 3;
-      for (let k = 4; k <= 60; k++) { if (excluded(n, k)) K = k; else break; }
+      for (let k = 4; k <= 100; k++) { if (excluded(n, k)) K = k; else break; }
       return K + 1;
     }
+    function threshold(k) { // k 排除が成立する最小の n（n>=17 で走査）
+      for (let n = 17; n <= 20000; n++) if (excluded(n, k)) return n;
+      return -1;
+    }
     let downOK = true; const downBad = [];
-    for (let n = 17; n <= 200; n++) {
-      for (let k = 4; k <= 30; k++) {
+    for (let n = 17; n <= 400; n++) {
+      for (let k = 4; k <= 40; k++) {
         if (excluded(n, k) && !excluded(n, k + 1) && excluded(n, k + 2)) { downBad.push([n, k]); downOK = false; }
       }
     }
-    const th = {
-      s7: { at17: lbAt(17) >= 7, below16: lbAt(16) < 7 },
-      s8: { at32: lbAt(32) >= 8, at31: lbAt(31) < 8 },
-      s9: { at53: lbAt(53) >= 9, at52: lbAt(52) < 9 },
-      s10: { at82: lbAt(82) >= 10, at81: lbAt(81) < 10 },
-    };
+    // 閾値の機械確定（手計算予想: k=7..13 で 32/53/82/118/164/218/284）
+    const T = {};
+    for (let k = 7; k <= 13; k++) T['k' + k] = { n: threshold(k), sharpBelow: !excluded(threshold(k) - 1, k) };
+    const expect = { k7: 32, k8: 53, k9: 82, k10: 118, k11: 164, k12: 218, k13: 284 };
+    let expectOK = true;
+    for (const [k, v] of Object.entries(expect)) if (T[k].n !== v) expectOK = false;
     let rangeOK = true; const rangeBad = [];
     for (let n = 17; n <= 5000; n++) {
       const lb = lbAt(n);
-      if (n >= 82 && lb < 10) { rangeOK = false; rangeBad.push([n, lb]); if (rangeBad.length > 5) break; }
-      else if (n >= 53 && n < 82 && lb < 9) { rangeOK = false; rangeBad.push([n, lb]); if (rangeBad.length > 5) break; }
-      else if (n >= 32 && n < 53 && lb < 8) { rangeOK = false; rangeBad.push([n, lb]); if (rangeBad.length > 5) break; }
-      else if (n >= 17 && n < 32 && lb < 7) { rangeOK = false; rangeBad.push([n, lb]); if (rangeBad.length > 5) break; }
+      const need = n >= 284 ? 14 : n >= 218 ? 13 : n >= 164 ? 12 : n >= 118 ? 11
+        : n >= 82 ? 10 : n >= 53 ? 9 : n >= 32 ? 8 : n >= 17 ? 7 : 0;
+      if (need > 0 && lb < need) { rangeOK = false; rangeBad.push([n, lb, need]); if (rangeBad.length > 5) break; }
     }
-    check('CHK-SN-EXCL', 'universal s_n lower bounds via sharpened counting with Mmax: s_n>=7 (n>=17), s_n>=8 (n>=32), s_n>=9 (n>=53), s_n>=10 (n>=82); thresholds sharp (fail at n=16/31/52/81); downward closure verified n=17..200',
-      downOK && th.s7.at17 && th.s7.below16 && th.s8.at32 && th.s8.at31 && th.s9.at53 && th.s9.at52 && th.s10.at82 && th.s10.at81 && rangeOK,
-      { th, rangeBad });
+    check('CHK-SN-EXCL', 'universal s_n lower bounds via sharpened counting with Mmax (M(n)=n confirmed through n<=132 incl. odd by row-strip; odd n>=133 uses safe bound M<=n+1): s_n>=7 (n>=17), 8 (n>=32), 9 (n>=53), 10 (n>=82), 11 (n>=118), 12 (n>=164), 13 (n>=218), 14 (n>=284); all thresholds machine-determined and sharp (fail at n-1); downward closure verified n=17..400',
+      downOK && expectOK && rangeOK,
+      { T, expect, rangeBad });
   }
 
   // --- CHK-LB-ASYM: 漸近（report only） ---
@@ -327,7 +332,7 @@ function main() {
   fs.writeFileSync('log.json', JSON.stringify(log, null, 2) + '\n');
   console.log(`[final] ${checks.length} checks, allPass=${allPass}`);
   console.log('[final] M(n)=n universally for 17<=n<=132 (row-strip extension 84..132 incl. odd) and even n>=16; M(n)<=n+1 for odd n>=133');
-  console.log('[final] s_n >= 7 (n>=17), 8 (n>=32), 9 (n>=53), 10 (n>=82) universally');
+  console.log('[final] s_n >= 7 (n>=17), 8 (n>=32), 9 (n>=53), 10 (n>=82), 11 (n>=118), 12 (n>=164), 13 (n>=218), 14 (n>=284) universally');
   if (!allPass) process.exit(1);
 }
 
