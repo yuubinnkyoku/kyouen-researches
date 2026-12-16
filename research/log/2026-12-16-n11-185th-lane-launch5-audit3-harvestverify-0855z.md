@@ -109,3 +109,42 @@ scratch; verdicts NOT consumed; WIN/LOSS adjudication is
 chain-owner only; result=1/2 are per-row df-pn gate results, not
 board verdicts. check.py/build.py not run (no repo checkout in
 sandbox; n11-lane convention). PC unreachable (scheduled task).
+
+
+## Addendum (same session, ~09:35Z): X5 open-set re-derivation corroboration kit
+
+After yielding the harvest publication, this session independently
+re-derived the post-b33 pin-horizon forward-side open set from
+primary sources (fresh unrestricted whole-mount walk 09:17:20-09:20:49Z,
+7,277 raw lines; pinned worklist; mount raws) with a fresh third
+implementation (no published checker read beforehand):
+
+- Kit: research/experiments/n11-185th-lane-x5corroboration-0855z-20261216/
+  (2 commits 41ff33fe / 23078cdf, fetch-back 9/9 git blob SHA match).
+- **X5CURRENT0920Z_OK checks=23 BAD=0, 3x byte-identical.**
+- Results (independently agreeing with the 0840z x5harvest addendum
+  kit and the 0910z harvest kit's x5 layer, published concurrently):
+  r634 group CLOSED (r3338 done == 143rd pin exact + third pair
+  first-measurement agree), r2026 group CLOSED (since b41), open set
+  == 1 group / 1 far row — the NEW r3293 group, far r26286 (class
+  12301), qualifying same-cap @15M; exclusions == 0; cross-cap 8
+  partners + 11 far rows all marked. **Post-b33 pre-existing
+  forward-side obligations: ALL DISCHARGED.**
+- This kit's own layer: marker-diff attribution vs the published
+  0505z baseline walk — gone == 0; new r-markers == 100 (89 lane
+  completions + 11 pre-existing 0419z xcheck stage copies, listed
+  explicitly); 552 new non-r .done files (fastlane q5/q6, dimcirc,
+  thin-excl3c, s11* runs — excluded by the derivation patterns,
+  per-dir counts published).
+- Cross-session determinism check: the 0910z harvest kit's published
+  verify-report-14102.txt is byte-identical to the one this session
+  generated on the mount before their claim (sha256
+  68bcaf2712f969fd4e00b095736040b4e64b26ada5e66549f5697d8960bfc55d).
+
+Parallel landscape at addendum time: 0910z published the harvest kit
+(336b9f74..c1ef26a1, 5 commits) + session log (1e781e95) and claimed
+the r26286 duppin-side battery (f1d02e9e, 09:27:51Z) — the only live
+forward-side obligation; 0840z published the X5-harvest addendum kit
+(c099edab/88adb388) and corrected its own handoff expectations
+(ff33be7a); fast-lane sessions are reclaiming m=47/53/54 and sweeping
+m=56. No conflicts with this session's publications.
