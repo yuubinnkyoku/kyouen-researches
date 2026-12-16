@@ -15,6 +15,8 @@ PASS A: fixed-line distribution == published  mine=[(0, 23744), (1, 16740), (2, 
 PASS A: dual 27* fixed distribution identical  dual=[(0, 23744), (1, 16740), (2, 5184), (3, 4005), (5, 1620), (7, 270), (9, 240), (15, 36), (27, 1)]
 PASS A: (order, fixes, tr_NS) class counts == published 25-class aggregate  diff mine-pub=[] pub-mine=[]
 PASS A: class aggregate key count == published aggregate (cycle type refines it to 25)  mine=23 pub=23
+PASS A: exact 25-class table (order, cycle_type, trace) == published row for row  mine=25 rows pub=25 rows
+PASS A: dual 27* coset space gives the identical 25-class table
 PASS A: <chi27,chi27> == 3  3
 PASS A: <chiNS,chiNS> == 2  2
 PASS A: <chi27,chiNS> == 2  2
@@ -60,4 +62,4 @@ PASS B: q=13 fully split q^2+6q+1 absent
 PASS B: spectrum q=16 == published
 PASS B: q=16 fully split q^2+6q+1 absent
 
-61 checks, 0 failed
+63 checks, 0 failed

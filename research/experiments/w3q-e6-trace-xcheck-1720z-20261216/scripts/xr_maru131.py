@@ -260,6 +260,42 @@ chk("A: (order, fixes, tr_NS) class counts == published 25-class aggregate",
 chk("A: class aggregate key count == published aggregate (cycle type refines it to 25)",
     len(cls) == len(pub_cls), "mine=%d pub=%d" % (len(cls), len(pub_cls)))
 
+# exact 25-class table: (order, cycle_type, trace) -> size, row for row
+from math import gcd as _gcd
+
+
+def _cycle_type(p):
+    seen = set()
+    out = []
+    for i in range(len(p)):
+        if i in seen:
+            continue
+        j, length = i, 0
+        while j not in seen:
+            seen.add(j)
+            j = p[j]
+            length += 1
+        out.append(length)
+    return tuple(sorted(out, reverse=True))
+
+
+cls_exact = Counter()
+cls_exact_dual = Counter()
+for M, (P, P2) in group.items():
+    for (perm, acc) in ((P, cls_exact), (P2, cls_exact_dual)):
+        ct = _cycle_type(perm)
+        o = 1
+        for x in ct:
+            o = o * x // _gcd(o, x)
+        acc[(o, ct, sum(M[i][i] for i in range(6)) + 1)] += 1
+pub_exact = {(r["order"], tuple(r["cycle_type"]), r["trace"]): r["size"]
+              for r in PUB["classes"]}
+chk("A: exact 25-class table (order, cycle_type, trace) == published row for row",
+    dict(cls_exact) == pub_exact,
+    "mine=%d rows pub=%d rows" % (len(cls_exact), len(pub_exact)))
+chk("A: dual 27* coset space gives the identical 25-class table",
+    dict(cls_exact_dual) == pub_exact)
+
 # character inner products from our own data
 n = len(group)
 

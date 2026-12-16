@@ -52,3 +52,12 @@ unittest は "Ran 26 tests"。make_readme.py 102 行目の固定文字列で mod
 - check.py / build.py 未実施（repo checkout なし・慣例開示）。
 - mount 不使用（scheduled task・PC 到達不可）。
 - push 直前に最新 main を再取得し、fetch-back git blob SHA 照合を実施。
+
+## 追記（同セッション・XR-2）: 25 類表の行単位厳密比較
+
+XR を拡張し、Cartan 構成の 51840 元から (位数, 周期型, 跡) → 類サイズ の表を
+独立に作成して出版 25 類表と比較: **25 行すべて行単位で完全一致**
+（双対 D5 = 27* 側の coset 作用でも同一の表）。当初の XR は
+(位数, 固定直線数, 跡) の集計比較までだったが、周期型込みの全行比較に強化した。
+キットの scripts/xr_maru131.py と output/xr-log.txt を差し替え
+（63 チェック・0 fail・MANIFEST 更新）。
