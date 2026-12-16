@@ -1,0 +1,28 @@
+{
+ "method": "run1/run2 both launched as 3 idempotent invocations (node width_sweep_L.mjs 85 1000000000 240 18); states compared with elapsedMs excluded and keys sorted (python json.dumps sort_keys)",
+ "run1_elapsedMs": 40725,
+ "run2_elapsedMs": 40425,
+ "run1": {
+  "from": 3300,
+  "totalNodes": 2151446559,
+  "chunks": 442,
+  "leaves": 0,
+  "survivors": 0,
+  "done": true,
+  "w": 85,
+  "L": 18
+ },
+ "run2": {
+  "from": 3300,
+  "totalNodes": 2151446559,
+  "chunks": 442,
+  "leaves": 0,
+  "survivors": 0,
+  "done": true,
+  "w": 85,
+  "L": 18
+ },
+ "state_byte_identical_modulo_elapsedMs": true,
+ "invocation_budget_pattern": "inv1 exhausts nodeBudget 1,000,000,000 at from=941 (157 chunks), inv2 at from=2640 (378 chunks), inv3 completes (442 chunks)",
+ "note": "an earlier interrupted attempt (outer bash timeout cut invocation 2 mid-chunk) gave totalNodes +800,000 (partial-mask re-exploration at a chunk boundary, the known chunk-protocol artifact) with identical verdict; discarded and rerun cleanly as run2"
+}
