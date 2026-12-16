@@ -1,6 +1,6 @@
 ---
 id: K1183
-title: "3×m・q=4: witness band m=4..23・m=24..45・m=50 は witness-free（P(24..45)+P(50)） — M_{3,4} ∈ [24, 69]（不確定幅 46..49・51..68・46..49 と 51 は並走claim済み出版待ち）"
+title: "3×m・q=4: witness band m=4..23・m=24..45・m=50・m=51 は witness-free（P(24..45)+P(50)+P(51)） — M_{3,4} ∈ [24, 69]（不確定幅 46..49・52..68・46..49 と 52 は並走claim済み出版待ち）"
 kind: proposition
 status: computed
 topics: [rectangles, maximal-safe, variants]
@@ -704,6 +704,38 @@ P(m) ⟺「3×m の全極大安全配置がちょうど (q−1)·3 = 9 石」（
    超過**（driver 内蔵ループでしか完走不能・残り10プロファイルは (2,2,2) が
    130,930・他は ms≤48,127）。m=46/47 の重量プロファイルも超過見込み（0115z
    セッションの 330,000-350,000ms 予測は m=50 実測から見て過小の可能性）。
+   **追記20 (2026-12-16): P(51) を列挙閉包で確定（three-row-q4-m51plus-20261216・
+   0521z fast lane・先行claim commit b3a1e2f9・claim-before-measure・m=46..50 は
+   並走が先行claim済み〔f07db183/17483c42/2d3c2a1e/843d615b/989fce41〕のため
+   重複回避し m=51 のみを対象。掃引中に m=50 は並走 0455z が出版〔21b9a858/
+   b8ca64cf・追記19〕・m=46 は 0615z が orphan reclaim〔141255d9〕・m=52 は
+   0455z cont. が先行claim〔a6a7f26f〕）**:
+   治具 7点は m45plus 出版版と byte-identical・sha256 pin（agg_m33plus.py は引数 51
+   でそのまま動作）。GitHub 出版版からの再取得後に sha256 全一致を検証し、較正
+   （selftest m=8 defTotal 11,542・fastMismatch 0・m=23 陽性対照 witness 石集合の
+   published 完全一致）の後に掃引した。
+   family 9/9 zero（Y∈{0,1,2}×8チャンク〔7×2603+末尾2604・C(51,3)=20825〕・
+   各 (m,Y) configs 433,680,625 = 20825²・safe 383,641,416（3Y 同一・行鏡映対称性と
+   整合）・分割 exactly-once 完全性 OK・deep 計数は全24チャンクで 0）・
+   fast 13/13 zero（2語エンジン単独）・lemma 41/41 算術キル（closure verdict closed）。
+   **P(51) は列挙閉包単独で確定**（単一実行・本幅に並走交叉検証なし）。
+   m=46..49・52..68 の新幅主張なし（46..49 と 52 は並走 claim 済み・出版待ち
+   〔46 は 0615z reclaim〕）。
+   **M_{3,4} ∈ [24, 69]（不変）**: 残る不確定幅は 46..49・52..68 の 21 幅である。
+   開示: 掃引は 2ワーカープール編成で完走（setsid 起動・05:26:29Z-06:14:45Z・
+   m44plus 手動並列プロトコルの 2 コア適応: 重量3プロファイル先行配置・テンポラリ
+   検証後に profiles13.txt 同一順序で dx51_x.jsonl に組立・オーケストレータ
+   sweep51.sh をキットに同梱。fast の engine コマンド列は driver と同一で逐次
+   ループのみ並列編成に置き換え）。driver 内蔵の agg_m32plus.py 呼び出しは実行
+   せず（キット構成外・m45plus/m50plus では無害なエラー行として記録された参考
+   呼び出し・最終判定は agg_m33plus.py 51 のみ・同一出力を driver_51.log 末尾に
+   追記）。
+   観察: family は約95秒（各 (m,Y) ms 総和 56,554/57,668/57,275）。deep 計数は
+   m=50 に続き全24チャンクで 0（m=43: 1,324/4,244 → m=44: 324/1,418 → m=45:
+   108/84 → m=50: 0 → m=51: 0）。fast は重量3プロファイルが 2並列実行で
+   wall ms 1,250,463-1,549,282（プロセス CPU 時間 ≈745-760s から単独換算
+   ≈755,000ms と推定・m=50 の 640,274-651,205 から増加・残り10プロファイルは
+   (2,2,2) が 313,779・他は ms≤108,698）。
 3. **上界 69 は K0024 の引用値のまま**: K0318 の三つ組・点対充填は q=4 では改善を
    与えない（r = 3 で d1 = C(2,3) = 0・cross_cost = C(2,2) − 1 = 0）。K0318 正本の
    curve_packing_fixed_width.py を実行して U_{3,4} = 69 = min(A,B) を確認
@@ -741,12 +773,12 @@ P(m) ⟺「3×m の全極大安全配置がちょうど (q−1)·3 = 9 石」（
   陽性対照・全数列挙交差・m=30/31 では chunk 分割完全性の機械検査による）。
    P(25) の SAT 行和分割による独立再確認（2026-11-28）も同じく台帳検査方式
    （全 UNSAT・exactly-once・closure 機械検査）であり、witness が無いことに変わりはない。
-  m = 46..49・51..68 にはいかなる存在/非存在主張もしない（未掃引・46..49 と 51 は
+  m = 46..49・52..68 にはいかなる存在/非存在主張もしない（未掃引・46..49 と 52 は
   並走 claim 済み。m=32 は m32plus kit の
   列挙閉包で witness-free 確定済み・検証は pinned/xword 交叉一致と較正チェーンに
   よる。m=33 は m33plus kit の・m=34 は m34plus kit の・m=35 は m35plus kit の・
   m=36 は m36plus kit の・m=37 は m37plus kit の・m=38 は m38plus kit の・
-  m=39 は m39plus kit の・m=40 は m40plus kit の・m=41 は m41plus kit の・m=42 は m42plus kit の・m=43 は m43plus kit の・m=44 は m44plus kit の・m=45 は m45plus kit の・m=50 は m50plus kit の列挙閉包で
+  m=39 は m39plus kit の・m=40 は m40plus kit の・m=41 は m41plus kit の・m=42 は m42plus kit の・m=43 は m43plus kit の・m=44 は m44plus kit の・m=45 は m45plus kit の・m=50 は m50plus kit の・m=51 は m51plus kit の列挙閉包で
   witness-free 確定済み・検証は 2語エンジン単独の台帳検査と較正チェーンによる）。
   M_{3,4} ∈ [24,69] は
   K0024 上界の引用と witness band + P(24..45) による区間であって、M の確定値の
