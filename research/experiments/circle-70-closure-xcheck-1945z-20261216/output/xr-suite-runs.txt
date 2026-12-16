@@ -1,0 +1,6 @@
+XR suite (13 checks) run 3 times; all xr-*.json byte-identical across runs.
+sha256(cat xr-*.json):
+run1 9d2d12af4345a036a60f46044cc5352fea711608e1445a5db2c1ed30bb82f2f4
+run2 9d2d12af4345a036a60f46044cc5352fea711608e1445a5db2c1ed30bb82f2f4
+run3 9d2d12af4345a036a60f46044cc5352fea711608e1445a5db2c1ed30bb82f2f4
+xr-*.json contain no timestamps (deterministic); xr-log.json adds only meta.generated.
