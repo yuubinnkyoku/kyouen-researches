@@ -137,6 +137,34 @@ manifest 値の出力を再現した（= manifest が正・main 側が 1 バイ�
 意味論的影響ゼロ・K2496/K2497 の結論は不変。詳細は
 width85 キット output/width84_lf_erratum.json。
 
+## 第三者xcheck（1430z セッション・2026-12-16・全PASS）
+
+claim（1045z）とは別セッション（1430z 高速レーン）による独立検証。キット:
+research/experiments/width85-p34-xcheck-1430z-20261216/（28 ファイル・全点
+git blob SHA fetch-back 検証済み）。
+
+- **X0 fetch整合**: 出版キット 14 ファイルの sha256 が MANIFEST と完全一致
+  （治具 width_sweep_L.mjs sha256 88e198c7 を含む）。
+- **X1 主掃引完全再実行**: 1 コア CPU クォータ環境で出版プロトコル
+  （node width_sweep_L.mjs 85 1000000000 3600 18・budget 支配）を 3 呼び出しで
+  再実行。出版カット点 from=941/2640 を完全再現し、最終 state が出版
+  state_w85_L18.json と elapsedMs を除き byte-identical（compare_state.py 11/11・
+  chunks 配列は要素単位で完全一致・totalNodes 2,151,446,559・442 chunks・
+  capEsc 66・leaves=0・生残0）。比較 3 回は log ごと byte-identical。
+- **X2 制御群 12/12**: CTRL-A（w=26 L=12・生残1・totalNodes 1270）・CTRL-B
+  （w=69 L=17・totalNodes 122,980,751・52 chunks）・ACCT-L18・AUDIT・SURV の
+  各 3 回実行が byte-identical かつ出版出力と完全一致。
+- **X3 claim 順序**: claim 551470cd（10:43:35Z）が出版 7da42006（11:16:36Z）に
+  先行（get_commit committer date の機械比較・33m01s 差）。
+- **MUT 変異試験 5/5**: totalNodes 桁・survivors・chunk nodes・chunk lastDone・
+  done フラグの 5 変異を compare_state.py がすべて検知。
+- **開示**: x1_state の初回 push はツールチェーンの 64KB 読み取り上限で
+  63,995 バイトに切断された。出版 state（X1 で elapsedMs 以外の完全一致が
+  確定済み）の elapsedMs 40725→160195（再実行最終呼び出し値・x1_call3.log）
+  置換でバイト再構成し、git blob SHA 47d02572 が sandbox 喪失前のローカル
+  実測値と一致することで原本性を機械検証して修復した（erratum コミット
+  8c763750）。他 27 ファイルは初回から byte-exact。
+
 ## 限界
 
 - 標準整数格子限定。任意間隔平行行には主張しない。
