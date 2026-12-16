@@ -1,0 +1,1024 @@
+{
+ "digest": "59dee51f67ecdc696c43e05a732817e634d4806bd8c197c8dcbcd4691cdc25b7",
+ "fields": {
+  "GF(13)": {
+   "characteristic": 13,
+   "concurrent_triples": 18,
+   "correlation_dimension": 0,
+   "d_plus_3t": 135,
+   "degree_histogram": {
+    "10": 27
+   },
+   "double_points": 81,
+   "edge_identity": 135,
+   "edges": 135,
+   "every_line_meets_ten": true,
+   "incidences": 378,
+   "isomorphism_to_GF4": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    18,
+    20,
+    19,
+    21,
+    23,
+    22,
+    24,
+    26,
+    25,
+    9,
+    11,
+    10,
+    12,
+    14,
+    13,
+    15,
+    17,
+    16
+   ],
+   "lambda_histogram": {
+    "1": 135
+   },
+   "lines": 31110,
+   "lines_enumerated": false,
+   "lines_on_surface": 27,
+   "m_histogram": {
+    "1": 81,
+    "2": 18
+   },
+   "max_m": 2,
+   "per_line_profiles": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2
+    ]
+   ],
+   "plane_sizes": [
+    3
+   ],
+   "plane_triples": 45,
+   "planes_equal_points": false,
+   "planes_with_two_lines": 45,
+   "points": 2380,
+   "points_inside_planes": true,
+   "q": 13,
+   "quadruple_points": 0,
+   "single_line_points": 162,
+   "smooth_as_fermat": true,
+   "spectrum": [
+    1,
+    27,
+    216,
+    720,
+    1080,
+    648,
+    72
+   ],
+   "star_pairs": 18,
+   "star_planes": 18,
+   "surface_points": 261,
+   "surface_points_formula": 261,
+   "surface_points_off_lines": 0,
+   "surface_points_on_a_line": 261,
+   "triangle_planes": 27,
+   "triangles": 45,
+   "triple_points": 18
+  },
+  "GF(16)": {
+   "characteristic": 2,
+   "concurrent_triples": 45,
+   "correlation_dimension": 0,
+   "d_plus_3t": 135,
+   "degree_histogram": {
+    "10": 27
+   },
+   "double_points": 0,
+   "edge_identity": 135,
+   "edges": 135,
+   "every_line_meets_ten": true,
+   "incidences": 459,
+   "isomorphism_to_GF4": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    18,
+    20,
+    19,
+    21,
+    23,
+    22,
+    24,
+    26,
+    25,
+    9,
+    11,
+    10,
+    12,
+    14,
+    13,
+    15,
+    17,
+    16
+   ],
+   "lambda_histogram": {
+    "1": 135
+   },
+   "lines": 70161,
+   "lines_enumerated": false,
+   "lines_on_surface": 27,
+   "m_histogram": {
+    "2": 45
+   },
+   "max_m": 2,
+   "per_line_profiles": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   ],
+   "plane_sizes": [
+    3
+   ],
+   "plane_triples": 45,
+   "planes_equal_points": true,
+   "planes_with_two_lines": 45,
+   "points": 4369,
+   "points_inside_planes": true,
+   "q": 16,
+   "quadruple_points": 0,
+   "single_line_points": 324,
+   "smooth_as_fermat": true,
+   "spectrum": [
+    1,
+    27,
+    216,
+    720,
+    1080,
+    648,
+    72
+   ],
+   "star_pairs": 45,
+   "star_planes": 45,
+   "surface_points": 369,
+   "surface_points_formula": 369,
+   "surface_points_off_lines": 0,
+   "surface_points_on_a_line": 369,
+   "triangle_planes": 0,
+   "triangles": 45,
+   "triple_points": 45
+  },
+  "GF(2)": {
+   "characteristic": 2,
+   "lines": 35,
+   "lines_enumerated": true,
+   "lines_on_surface": 7,
+   "plane_sizes": [
+    7
+   ],
+   "plane_triples": 0,
+   "planes_with_two_lines": 1,
+   "points": 15,
+   "q": 2,
+   "single_line_points": 0,
+   "smooth_as_fermat": true,
+   "star_planes": 0,
+   "surface_points": 7,
+   "surface_points_formula": 19,
+   "surface_points_off_lines": 0,
+   "surface_points_on_a_line": 7
+  },
+  "GF(3)": {
+   "characteristic": 3,
+   "lines": 130,
+   "lines_enumerated": true,
+   "lines_on_surface": 13,
+   "plane_sizes": [
+    13
+   ],
+   "plane_triples": 0,
+   "planes_with_two_lines": 1,
+   "points": 40,
+   "q": 3,
+   "single_line_points": 0,
+   "smooth_as_fermat": false,
+   "star_planes": 0,
+   "surface_points": 13,
+   "surface_points_formula": 31,
+   "surface_points_off_lines": 0,
+   "surface_points_on_a_line": 13
+  },
+  "GF(4)": {
+   "characteristic": 2,
+   "concurrent_triples": 45,
+   "correlation_dimension": 0,
+   "d_plus_3t": 135,
+   "degree_histogram": {
+    "10": 27
+   },
+   "double_points": 0,
+   "edge_identity": 135,
+   "edges": 135,
+   "every_line_meets_ten": true,
+   "incidences": 135,
+   "lambda_histogram": {
+    "1": 135
+   },
+   "lines": 357,
+   "lines_enumerated": true,
+   "lines_on_surface": 27,
+   "m_histogram": {
+    "2": 45
+   },
+   "max_m": 2,
+   "per_line_profiles": [
+    [
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   ],
+   "plane_sizes": [
+    3
+   ],
+   "plane_triples": 45,
+   "planes_equal_points": true,
+   "planes_with_two_lines": 45,
+   "points": 85,
+   "points_inside_planes": true,
+   "q": 4,
+   "quadruple_points": 0,
+   "single_line_points": 0,
+   "smooth_as_fermat": true,
+   "spectrum": [
+    1,
+    27,
+    216,
+    720,
+    1080,
+    648,
+    72
+   ],
+   "star_pairs": 45,
+   "star_planes": 45,
+   "surface_points": 45,
+   "surface_points_formula": 45,
+   "surface_points_off_lines": 0,
+   "surface_points_on_a_line": 45,
+   "triangle_planes": 0,
+   "triangles": 45,
+   "triple_points": 45
+  },
+  "GF(5)": {
+   "characteristic": 5,
+   "lines": 806,
+   "lines_enumerated": true,
+   "lines_on_surface": 3,
+   "plane_sizes": [
+    3
+   ],
+   "plane_triples": 1,
+   "planes_with_two_lines": 1,
+   "points": 156,
+   "q": 5,
+   "single_line_points": 12,
+   "smooth_as_fermat": true,
+   "star_planes": 0,
+   "surface_points": 31,
+   "surface_points_formula": 61,
+   "surface_points_off_lines": 16,
+   "surface_points_on_a_line": 15
+  },
+  "GF(7)": {
+   "characteristic": 7,
+   "concurrent_triples": 18,
+   "correlation_dimension": 0,
+   "d_plus_3t": 135,
+   "degree_histogram": {
+    "10": 27
+   },
+   "double_points": 81,
+   "edge_identity": 135,
+   "edges": 135,
+   "every_line_meets_ten": true,
+   "incidences": 216,
+   "isomorphism_to_GF4": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    26,
+    24,
+    25,
+    20,
+    18,
+    19,
+    23,
+    21,
+    22
+   ],
+   "lambda_histogram": {
+    "1": 135
+   },
+   "lines": 2850,
+   "lines_enumerated": true,
+   "lines_on_surface": 27,
+   "m_histogram": {
+    "1": 81,
+    "2": 18
+   },
+   "max_m": 2,
+   "per_line_profiles": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2
+    ]
+   ],
+   "plane_sizes": [
+    3
+   ],
+   "plane_triples": 45,
+   "planes_equal_points": false,
+   "planes_with_two_lines": 45,
+   "points": 400,
+   "points_inside_planes": true,
+   "q": 7,
+   "quadruple_points": 0,
+   "single_line_points": 0,
+   "smooth_as_fermat": true,
+   "spectrum": [
+    1,
+    27,
+    216,
+    720,
+    1080,
+    648,
+    72
+   ],
+   "star_pairs": 18,
+   "star_planes": 18,
+   "surface_points": 99,
+   "surface_points_formula": 99,
+   "surface_points_off_lines": 0,
+   "surface_points_on_a_line": 99,
+   "triangle_planes": 27,
+   "triangles": 45,
+   "triple_points": 18
+  },
+  "GF(8)": {
+   "characteristic": 2,
+   "lines": 4745,
+   "lines_enumerated": true,
+   "lines_on_surface": 3,
+   "plane_sizes": [
+    3
+   ],
+   "plane_triples": 1,
+   "planes_with_two_lines": 1,
+   "points": 585,
+   "q": 8,
+   "single_line_points": 24,
+   "smooth_as_fermat": true,
+   "star_planes": 1,
+   "surface_points": 73,
+   "surface_points_formula": 121,
+   "surface_points_off_lines": 48,
+   "surface_points_on_a_line": 25
+  },
+  "GF(9)": {
+   "characteristic": 3,
+   "lines": 7462,
+   "lines_enumerated": true,
+   "lines_on_surface": 91,
+   "plane_sizes": [
+    91
+   ],
+   "plane_triples": 0,
+   "planes_with_two_lines": 1,
+   "points": 820,
+   "q": 9,
+   "single_line_points": 0,
+   "smooth_as_fermat": false,
+   "star_planes": 0,
+   "surface_points": 91,
+   "surface_points_formula": 145,
+   "surface_points_off_lines": 0,
+   "surface_points_on_a_line": 91
+  }
+ },
+ "gate_count": 110,
+ "gates": [
+  {
+   "detail": "3",
+   "name": "GF4-two-times-two-is-three",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "GF4-frobenius-fixes-everything",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "GF4-inverses",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "GF16-inverses",
+   "ok": true
+  },
+  {
+   "detail": "15",
+   "name": "points-of-PG3-GF(2)",
+   "ok": true
+  },
+  {
+   "detail": "35",
+   "name": "lines-of-PG3-GF(2)",
+   "ok": true
+  },
+  {
+   "detail": "40",
+   "name": "points-of-PG3-GF(3)",
+   "ok": true
+  },
+  {
+   "detail": "130",
+   "name": "lines-of-PG3-GF(3)",
+   "ok": true
+  },
+  {
+   "detail": "85",
+   "name": "points-of-PG3-GF(4)",
+   "ok": true
+  },
+  {
+   "detail": "357",
+   "name": "lines-of-PG3-GF(4)",
+   "ok": true
+  },
+  {
+   "detail": "156",
+   "name": "points-of-PG3-GF(5)",
+   "ok": true
+  },
+  {
+   "detail": "806",
+   "name": "lines-of-PG3-GF(5)",
+   "ok": true
+  },
+  {
+   "detail": "400",
+   "name": "points-of-PG3-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "2850",
+   "name": "lines-of-PG3-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "585",
+   "name": "points-of-PG3-GF(8)",
+   "ok": true
+  },
+  {
+   "detail": "4745",
+   "name": "lines-of-PG3-GF(8)",
+   "ok": true
+  },
+  {
+   "detail": "820",
+   "name": "points-of-PG3-GF(9)",
+   "ok": true
+  },
+  {
+   "detail": "7462",
+   "name": "lines-of-PG3-GF(9)",
+   "ok": true
+  },
+  {
+   "detail": "2380",
+   "name": "points-of-PG3-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "31110",
+   "name": "lines-of-PG3-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "4369",
+   "name": "points-of-PG3-GF(16)",
+   "ok": true
+  },
+  {
+   "detail": "70161",
+   "name": "lines-of-PG3-GF(16)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "each-line-has-q+1-points",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "fermat-smooth-outside-characteristic-3",
+   "ok": true
+  },
+  {
+   "detail": "(13, 91)",
+   "name": "in-characteristic-3-the-fermat-cubic-is-a-triple-plane",
+   "ok": true
+  },
+  {
+   "detail": "(27, 27)",
+   "name": "closed-form-matches-the-exhaustive-enumeration-GF(4)",
+   "ok": true
+  },
+  {
+   "detail": "(27, 27)",
+   "name": "closed-form-matches-the-exhaustive-enumeration-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "[27, 27, 27]",
+   "name": "three-line-enumerations-agree-at-q-4",
+   "ok": true
+  },
+  {
+   "detail": "27",
+   "name": "27-lines-on-fermat-GF(4)",
+   "ok": true
+  },
+  {
+   "detail": "27",
+   "name": "27-lines-on-fermat-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "27",
+   "name": "27-lines-on-fermat-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "27",
+   "name": "27-lines-on-fermat-GF(16)",
+   "ok": true
+  },
+  {
+   "detail": "3",
+   "name": "three-lines-without-cube-roots-GF(5)",
+   "ok": true
+  },
+  {
+   "detail": "3",
+   "name": "three-lines-without-cube-roots-GF(8)",
+   "ok": true
+  },
+  {
+   "detail": "91",
+   "name": "char-3-lines-are-all-lines-of-the-plane",
+   "ok": true
+  },
+  {
+   "detail": "45 vs 45",
+   "name": "surface-points-q2-plus-7q-plus-1-GF(4)",
+   "ok": true
+  },
+  {
+   "detail": "99 vs 99",
+   "name": "surface-points-q2-plus-7q-plus-1-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "261 vs 261",
+   "name": "surface-points-q2-plus-7q-plus-1-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "369 vs 369",
+   "name": "surface-points-q2-plus-7q-plus-1-GF(16)",
+   "ok": true
+  },
+  {
+   "detail": "[(2, 2, 2, 2, 2)]",
+   "name": "every-line-meets-ten-GF(4)",
+   "ok": true
+  },
+  {
+   "detail": "135",
+   "name": "edge-identity-135-GF(4)",
+   "ok": true
+  },
+  {
+   "detail": "135",
+   "name": "d-plus-3t-is-135-GF(4)",
+   "ok": true
+  },
+  {
+   "detail": "2",
+   "name": "at-most-three-lines-per-point-GF(4)",
+   "ok": true
+  },
+  {
+   "detail": "{'1': 135}",
+   "name": "lambda-is-one-GF(4)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "srg-27-10-1-5-GF(4)",
+   "ok": true
+  },
+  {
+   "detail": "45",
+   "name": "triangle-count-is-forty-five-GF(4)",
+   "ok": true
+  },
+  {
+   "detail": "[1, 27, 216, 720, 1080, 648, 72]",
+   "name": "cap-spectrum-reproduces-K2520-GF(4)",
+   "ok": true
+  },
+  {
+   "detail": "135",
+   "name": "incidences-are-27(q+1)-GF(4)",
+   "ok": true
+  },
+  {
+   "detail": "[(1, 1, 1, 1, 1, 1, 2, 2)]",
+   "name": "every-line-meets-ten-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "135",
+   "name": "edge-identity-135-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "135",
+   "name": "d-plus-3t-is-135-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "2",
+   "name": "at-most-three-lines-per-point-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "{'1': 135}",
+   "name": "lambda-is-one-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "srg-27-10-1-5-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "45",
+   "name": "triangle-count-is-forty-five-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "[1, 27, 216, 720, 1080, 648, 72]",
+   "name": "cap-spectrum-reproduces-K2520-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "216",
+   "name": "incidences-are-27(q+1)-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "[(0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 2, 2)]",
+   "name": "every-line-meets-ten-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "135",
+   "name": "edge-identity-135-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "135",
+   "name": "d-plus-3t-is-135-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "2",
+   "name": "at-most-three-lines-per-point-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "{'1': 135}",
+   "name": "lambda-is-one-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "srg-27-10-1-5-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "45",
+   "name": "triangle-count-is-forty-five-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "[1, 27, 216, 720, 1080, 648, 72]",
+   "name": "cap-spectrum-reproduces-K2520-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "378",
+   "name": "incidences-are-27(q+1)-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "[(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2)]",
+   "name": "every-line-meets-ten-GF(16)",
+   "ok": true
+  },
+  {
+   "detail": "135",
+   "name": "edge-identity-135-GF(16)",
+   "ok": true
+  },
+  {
+   "detail": "135",
+   "name": "d-plus-3t-is-135-GF(16)",
+   "ok": true
+  },
+  {
+   "detail": "2",
+   "name": "at-most-three-lines-per-point-GF(16)",
+   "ok": true
+  },
+  {
+   "detail": "{'1': 135}",
+   "name": "lambda-is-one-GF(16)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "srg-27-10-1-5-GF(16)",
+   "ok": true
+  },
+  {
+   "detail": "45",
+   "name": "triangle-count-is-forty-five-GF(16)",
+   "ok": true
+  },
+  {
+   "detail": "[1, 27, 216, 720, 1080, 648, 72]",
+   "name": "cap-spectrum-reproduces-K2520-GF(16)",
+   "ok": true
+  },
+  {
+   "detail": "459",
+   "name": "incidences-are-27(q+1)-GF(16)",
+   "ok": true
+  },
+  {
+   "detail": "[(2, 2, 2, 2, 2)]",
+   "name": "GF4-all-five-points-of-a-line-are-triple",
+   "ok": true
+  },
+  {
+   "detail": "45",
+   "name": "GF4-forty-five-eckardt-points",
+   "ok": true
+  },
+  {
+   "detail": "45 vs 45",
+   "name": "GF4-every-surface-point-is-an-eckardt-point",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "GF4-the-45-planes-are-the-45-points",
+   "ok": true
+  },
+  {
+   "detail": "45",
+   "name": "GF4-forty-five-plane-triples",
+   "ok": true
+  },
+  {
+   "detail": "18",
+   "name": "eighteen-eckardt-points-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "81",
+   "name": "eighty-one-double-points-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "[(1, 1, 1, 1, 1, 1, 2, 2)]",
+   "name": "two-triple-six-double-per-line-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "points-sit-inside-planes-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "but-planes-are-not-points-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "45",
+   "name": "forty-five-planes-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "27",
+   "name": "twenty-seven-plane-triangles-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "18",
+   "name": "eighteen-eckardt-points-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "81",
+   "name": "eighty-one-double-points-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "[(0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 2, 2)]",
+   "name": "two-triple-six-double-per-line-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "points-sit-inside-planes-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "but-planes-are-not-points-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "45",
+   "name": "forty-five-planes-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "27",
+   "name": "twenty-seven-plane-triangles-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "45",
+   "name": "sixteen-forty-five-eckardt-points",
+   "ok": true
+  },
+  {
+   "detail": "0",
+   "name": "sixteen-no-double-points",
+   "ok": true
+  },
+  {
+   "detail": "[(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2)]",
+   "name": "sixteen-five-triple-points-per-line",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "sixteen-the-45-planes-are-the-45-points",
+   "ok": true
+  },
+  {
+   "detail": "0",
+   "name": "sixteen-no-plane-triangles",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "characteristic-2-gives-45-and-odd-gives-18",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "characteristic-2-is-not-a-q-effect",
+   "ok": true
+  },
+  {
+   "detail": "7",
+   "name": "q-equals-2-cannot-carry-27-lines",
+   "ok": true
+  },
+  {
+   "detail": "13",
+   "name": "q-equals-3-cannot-carry-27-lines",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "pigeonhole-bound-fails-for-q-le-3",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "pigeonhole-bound-tight-only-at-q-4",
+   "ok": true
+  },
+  {
+   "detail": "0",
+   "name": "no-correlation-carries-planes-to-points-GF(4)",
+   "ok": true
+  },
+  {
+   "detail": "0",
+   "name": "no-correlation-carries-planes-to-points-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 26, 24, 25, 20, 18, 19, 23, 21, 22]",
+   "name": "board-isomorphic-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "[0, 1, 2, 3, 4, 5, 6, 7, 8, 18, 20, 19, 21, 23, 22, 24, 26, 25, 9, 11, 10, 12, 14, 13, 15, 17, 16]",
+   "name": "board-isomorphic-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "[0, 1, 2, 3, 4, 5, 6, 7, 8, 18, 20, 19, 21, 23, 22, 24, 26, 25, 9, 11, 10, 12, 14, 13, 15, 17, 16]",
+   "name": "board-isomorphic-GF(16)",
+   "ok": true
+  }
+ ],
+ "gates_failed": []
+}

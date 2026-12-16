@@ -1,0 +1,296 @@
+
+==============================================================================
+FIELD GF(7)   (p=7, k=1, modulus=None)
+==============================================================================
+points of PG(3,q)      : 400   (formula (q^4-1)/(q-1) = 400)
+lines  of PG(3,q)      : 2850   (formula (q^2+1)(q^2+q+1) = 2850)
+planes of PG(3,q)      : 400
+third roots of unity   : ['1', '2', '4']
+char 2? False   char 3? False   smooth Fermat? True
+surface points S(F_q)  : 99  (of 400)
+LINES ON THE SURFACE   : 27   [coefficient test]
+                         27   [point test, valid only q>=3]
+                         27   [closed form by hand, 0 if no primitive cube root]
+coeff-test set == point-test set : True
+coeff-test set == hand-written set: True
+
+==============================================================================
+A. DEGREES OF THE MEETING GRAPH ON THE 27 LINES
+==============================================================================
+multiset of degrees (# other lines met) : {10: 27}
+per-line degrees  (line -> degree):
+   L0  ((1, 0, 0, 3) / (0, 1, 3, 0))  -> 10
+   L1  ((1, 0, 0, 3) / (0, 1, 5, 0))  -> 10
+   L2  ((1, 0, 0, 3) / (0, 1, 6, 0))  -> 10
+   L3  ((1, 0, 0, 5) / (0, 1, 3, 0))  -> 10
+   L4  ((1, 0, 0, 5) / (0, 1, 5, 0))  -> 10
+   L5  ((1, 0, 0, 5) / (0, 1, 6, 0))  -> 10
+   L6  ((1, 0, 0, 6) / (0, 1, 3, 0))  -> 10
+   L7  ((1, 0, 0, 6) / (0, 1, 5, 0))  -> 10
+   L8  ((1, 0, 0, 6) / (0, 1, 6, 0))  -> 10
+   L9  ((1, 0, 3, 0) / (0, 1, 0, 3))  -> 10
+   L10 ((1, 0, 3, 0) / (0, 1, 0, 5))  -> 10
+   L11 ((1, 0, 3, 0) / (0, 1, 0, 6))  -> 10
+   L12 ((1, 0, 5, 0) / (0, 1, 0, 3))  -> 10
+   L13 ((1, 0, 5, 0) / (0, 1, 0, 5))  -> 10
+   L14 ((1, 0, 5, 0) / (0, 1, 0, 6))  -> 10
+   L15 ((1, 0, 6, 0) / (0, 1, 0, 3))  -> 10
+   L16 ((1, 0, 6, 0) / (0, 1, 0, 5))  -> 10
+   L17 ((1, 0, 6, 0) / (0, 1, 0, 6))  -> 10
+   L18 ((1, 3, 0, 0) / (0, 0, 1, 3))  -> 10
+   L19 ((1, 3, 0, 0) / (0, 0, 1, 5))  -> 10
+   L20 ((1, 3, 0, 0) / (0, 0, 1, 6))  -> 10
+   L21 ((1, 5, 0, 0) / (0, 0, 1, 3))  -> 10
+   L22 ((1, 5, 0, 0) / (0, 0, 1, 5))  -> 10
+   L23 ((1, 5, 0, 0) / (0, 0, 1, 6))  -> 10
+   L24 ((1, 6, 0, 0) / (0, 0, 1, 3))  -> 10
+   L25 ((1, 6, 0, 0) / (0, 0, 1, 5))  -> 10
+   L26 ((1, 6, 0, 0) / (0, 0, 1, 6))  -> 10
+
+meeting pairs (edges)  : 135
+distinct meeting points: 99
+
+==============================================================================
+B. THE MEETING PAIRS GROUPED BY THEIR COMMON POINT
+==============================================================================
+m_P = (# lines of the 27 through P) - 1
+   P=(0, 0, 1, 3)       m_P=2  lines=['L18', 'L21', 'L24']  (P lies on 3 of the 27)
+   P=(0, 0, 1, 5)       m_P=2  lines=['L19', 'L22', 'L25']  (P lies on 3 of the 27)
+   P=(0, 0, 1, 6)       m_P=2  lines=['L20', 'L23', 'L26']  (P lies on 3 of the 27)
+   P=(0, 1, 0, 3)       m_P=2  lines=['L9', 'L12', 'L15']  (P lies on 3 of the 27)
+   P=(0, 1, 0, 5)       m_P=2  lines=['L10', 'L13', 'L16']  (P lies on 3 of the 27)
+   P=(0, 1, 0, 6)       m_P=2  lines=['L11', 'L14', 'L17']  (P lies on 3 of the 27)
+   P=(0, 1, 3, 0)       m_P=2  lines=['L0', 'L3', 'L6']  (P lies on 3 of the 27)
+   P=(0, 1, 5, 0)       m_P=2  lines=['L1', 'L4', 'L7']  (P lies on 3 of the 27)
+   P=(0, 1, 6, 0)       m_P=2  lines=['L2', 'L5', 'L8']  (P lies on 3 of the 27)
+   P=(1, 0, 0, 3)       m_P=2  lines=['L0', 'L1', 'L2']  (P lies on 3 of the 27)
+   P=(1, 0, 0, 5)       m_P=2  lines=['L3', 'L4', 'L5']  (P lies on 3 of the 27)
+   P=(1, 0, 0, 6)       m_P=2  lines=['L6', 'L7', 'L8']  (P lies on 3 of the 27)
+   P=(1, 0, 3, 0)       m_P=2  lines=['L9', 'L10', 'L11']  (P lies on 3 of the 27)
+   P=(1, 0, 5, 0)       m_P=2  lines=['L12', 'L13', 'L14']  (P lies on 3 of the 27)
+   P=(1, 0, 6, 0)       m_P=2  lines=['L15', 'L16', 'L17']  (P lies on 3 of the 27)
+   P=(1, 3, 0, 0)       m_P=2  lines=['L18', 'L19', 'L20']  (P lies on 3 of the 27)
+   P=(1, 5, 0, 0)       m_P=2  lines=['L21', 'L22', 'L23']  (P lies on 3 of the 27)
+   P=(1, 6, 0, 0)       m_P=2  lines=['L24', 'L25', 'L26']  (P lies on 3 of the 27)
+   P=(1, 1, 3, 3)       m_P=1  lines=['L0', 'L9']  (P lies on 2 of the 27)
+   P=(1, 1, 3, 5)       m_P=1  lines=['L3', 'L10']  (P lies on 2 of the 27)
+   P=(1, 1, 3, 6)       m_P=1  lines=['L6', 'L11']  (P lies on 2 of the 27)
+   P=(1, 1, 5, 3)       m_P=1  lines=['L1', 'L12']  (P lies on 2 of the 27)
+   P=(1, 1, 5, 5)       m_P=1  lines=['L4', 'L13']  (P lies on 2 of the 27)
+   P=(1, 1, 5, 6)       m_P=1  lines=['L7', 'L14']  (P lies on 2 of the 27)
+   P=(1, 1, 6, 3)       m_P=1  lines=['L2', 'L15']  (P lies on 2 of the 27)
+   P=(1, 1, 6, 5)       m_P=1  lines=['L5', 'L16']  (P lies on 2 of the 27)
+   P=(1, 1, 6, 6)       m_P=1  lines=['L8', 'L17']  (P lies on 2 of the 27)
+   P=(1, 2, 3, 3)       m_P=1  lines=['L1', 'L10']  (P lies on 2 of the 27)
+   P=(1, 2, 3, 5)       m_P=1  lines=['L4', 'L11']  (P lies on 2 of the 27)
+   P=(1, 2, 3, 6)       m_P=1  lines=['L7', 'L9']  (P lies on 2 of the 27)
+   P=(1, 2, 5, 3)       m_P=1  lines=['L2', 'L13']  (P lies on 2 of the 27)
+   P=(1, 2, 5, 5)       m_P=1  lines=['L5', 'L14']  (P lies on 2 of the 27)
+   P=(1, 2, 5, 6)       m_P=1  lines=['L8', 'L12']  (P lies on 2 of the 27)
+   P=(1, 2, 6, 3)       m_P=1  lines=['L0', 'L16']  (P lies on 2 of the 27)
+   P=(1, 2, 6, 5)       m_P=1  lines=['L3', 'L17']  (P lies on 2 of the 27)
+   P=(1, 2, 6, 6)       m_P=1  lines=['L6', 'L15']  (P lies on 2 of the 27)
+   P=(1, 3, 1, 3)       m_P=1  lines=['L1', 'L18']  (P lies on 2 of the 27)
+   P=(1, 3, 1, 5)       m_P=1  lines=['L4', 'L19']  (P lies on 2 of the 27)
+   P=(1, 3, 1, 6)       m_P=1  lines=['L7', 'L20']  (P lies on 2 of the 27)
+   P=(1, 3, 2, 3)       m_P=1  lines=['L0', 'L19']  (P lies on 2 of the 27)
+   P=(1, 3, 2, 5)       m_P=1  lines=['L3', 'L20']  (P lies on 2 of the 27)
+   P=(1, 3, 2, 6)       m_P=1  lines=['L6', 'L18']  (P lies on 2 of the 27)
+   P=(1, 3, 3, 1)       m_P=1  lines=['L10', 'L19']  (P lies on 2 of the 27)
+   P=(1, 3, 3, 2)       m_P=1  lines=['L9', 'L18']  (P lies on 2 of the 27)
+   P=(1, 3, 3, 4)       m_P=1  lines=['L11', 'L20']  (P lies on 2 of the 27)
+   P=(1, 3, 4, 3)       m_P=1  lines=['L2', 'L20']  (P lies on 2 of the 27)
+   P=(1, 3, 4, 5)       m_P=1  lines=['L5', 'L18']  (P lies on 2 of the 27)
+   P=(1, 3, 4, 6)       m_P=1  lines=['L8', 'L19']  (P lies on 2 of the 27)
+   P=(1, 3, 5, 1)       m_P=1  lines=['L13', 'L18']  (P lies on 2 of the 27)
+   P=(1, 3, 5, 2)       m_P=1  lines=['L12', 'L20']  (P lies on 2 of the 27)
+   P=(1, 3, 5, 4)       m_P=1  lines=['L14', 'L19']  (P lies on 2 of the 27)
+   P=(1, 3, 6, 1)       m_P=1  lines=['L16', 'L20']  (P lies on 2 of the 27)
+   P=(1, 3, 6, 2)       m_P=1  lines=['L15', 'L19']  (P lies on 2 of the 27)
+   P=(1, 3, 6, 4)       m_P=1  lines=['L17', 'L18']  (P lies on 2 of the 27)
+   P=(1, 4, 3, 3)       m_P=1  lines=['L2', 'L11']  (P lies on 2 of the 27)
+   P=(1, 4, 3, 5)       m_P=1  lines=['L5', 'L9']  (P lies on 2 of the 27)
+   P=(1, 4, 3, 6)       m_P=1  lines=['L8', 'L10']  (P lies on 2 of the 27)
+   P=(1, 4, 5, 3)       m_P=1  lines=['L0', 'L14']  (P lies on 2 of the 27)
+   P=(1, 4, 5, 5)       m_P=1  lines=['L3', 'L12']  (P lies on 2 of the 27)
+   P=(1, 4, 5, 6)       m_P=1  lines=['L6', 'L13']  (P lies on 2 of the 27)
+   P=(1, 4, 6, 3)       m_P=1  lines=['L1', 'L17']  (P lies on 2 of the 27)
+   P=(1, 4, 6, 5)       m_P=1  lines=['L4', 'L15']  (P lies on 2 of the 27)
+   P=(1, 4, 6, 6)       m_P=1  lines=['L7', 'L16']  (P lies on 2 of the 27)
+   P=(1, 5, 1, 3)       m_P=1  lines=['L0', 'L21']  (P lies on 2 of the 27)
+   P=(1, 5, 1, 5)       m_P=1  lines=['L3', 'L22']  (P lies on 2 of the 27)
+   P=(1, 5, 1, 6)       m_P=1  lines=['L6', 'L23']  (P lies on 2 of the 27)
+   P=(1, 5, 2, 3)       m_P=1  lines=['L2', 'L22']  (P lies on 2 of the 27)
+   P=(1, 5, 2, 5)       m_P=1  lines=['L5', 'L23']  (P lies on 2 of the 27)
+   P=(1, 5, 2, 6)       m_P=1  lines=['L8', 'L21']  (P lies on 2 of the 27)
+   P=(1, 5, 3, 1)       m_P=1  lines=['L9', 'L22']  (P lies on 2 of the 27)
+   P=(1, 5, 3, 2)       m_P=1  lines=['L11', 'L21']  (P lies on 2 of the 27)
+   P=(1, 5, 3, 4)       m_P=1  lines=['L10', 'L23']  (P lies on 2 of the 27)
+   P=(1, 5, 4, 3)       m_P=1  lines=['L1', 'L23']  (P lies on 2 of the 27)
+   P=(1, 5, 4, 5)       m_P=1  lines=['L4', 'L21']  (P lies on 2 of the 27)
+   P=(1, 5, 4, 6)       m_P=1  lines=['L7', 'L22']  (P lies on 2 of the 27)
+   P=(1, 5, 5, 1)       m_P=1  lines=['L12', 'L21']  (P lies on 2 of the 27)
+   P=(1, 5, 5, 2)       m_P=1  lines=['L14', 'L23']  (P lies on 2 of the 27)
+   P=(1, 5, 5, 4)       m_P=1  lines=['L13', 'L22']  (P lies on 2 of the 27)
+   P=(1, 5, 6, 1)       m_P=1  lines=['L15', 'L23']  (P lies on 2 of the 27)
+   P=(1, 5, 6, 2)       m_P=1  lines=['L17', 'L22']  (P lies on 2 of the 27)
+   P=(1, 5, 6, 4)       m_P=1  lines=['L16', 'L21']  (P lies on 2 of the 27)
+   P=(1, 6, 1, 3)       m_P=1  lines=['L2', 'L24']  (P lies on 2 of the 27)
+   P=(1, 6, 1, 5)       m_P=1  lines=['L5', 'L25']  (P lies on 2 of the 27)
+   P=(1, 6, 1, 6)       m_P=1  lines=['L8', 'L26']  (P lies on 2 of the 27)
+   P=(1, 6, 2, 3)       m_P=1  lines=['L1', 'L25']  (P lies on 2 of the 27)
+   P=(1, 6, 2, 5)       m_P=1  lines=['L4', 'L26']  (P lies on 2 of the 27)
+   P=(1, 6, 2, 6)       m_P=1  lines=['L7', 'L24']  (P lies on 2 of the 27)
+   P=(1, 6, 3, 1)       m_P=1  lines=['L11', 'L25']  (P lies on 2 of the 27)
+   P=(1, 6, 3, 2)       m_P=1  lines=['L10', 'L24']  (P lies on 2 of the 27)
+   P=(1, 6, 3, 4)       m_P=1  lines=['L9', 'L26']  (P lies on 2 of the 27)
+   P=(1, 6, 4, 3)       m_P=1  lines=['L0', 'L26']  (P lies on 2 of the 27)
+   P=(1, 6, 4, 5)       m_P=1  lines=['L3', 'L24']  (P lies on 2 of the 27)
+   P=(1, 6, 4, 6)       m_P=1  lines=['L6', 'L25']  (P lies on 2 of the 27)
+   P=(1, 6, 5, 1)       m_P=1  lines=['L14', 'L24']  (P lies on 2 of the 27)
+   P=(1, 6, 5, 2)       m_P=1  lines=['L13', 'L26']  (P lies on 2 of the 27)
+   P=(1, 6, 5, 4)       m_P=1  lines=['L12', 'L25']  (P lies on 2 of the 27)
+   P=(1, 6, 6, 1)       m_P=1  lines=['L17', 'L26']  (P lies on 2 of the 27)
+   P=(1, 6, 6, 2)       m_P=1  lines=['L16', 'L25']  (P lies on 2 of the 27)
+   P=(1, 6, 6, 4)       m_P=1  lines=['L15', 'L24']  (P lies on 2 of the 27)
+
+check: sum over P of C(m_P+1,2) = 135  (must equal #edges 135)
+
+==============================================================================
+C. HISTOGRAM OF m_P OVER ALL MEETING POINTS
+==============================================================================
+histogram {m_P : #points} : {1: 81, 2: 18}
+number of meeting points  : 99
+T = #points with m_P >= 2 (Eckardt points / triple points) : 18
+    = #points with at least 3 of the 27 lines through them
+
+==============================================================================
+D. FOR EACH LINE: sorted m_P over its q+1 = 8 points
+==============================================================================
+   L0  ((1, 0, 0, 3) / (0, 1, 3, 0)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L1  ((1, 0, 0, 3) / (0, 1, 5, 0)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L2  ((1, 0, 0, 3) / (0, 1, 6, 0)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L3  ((1, 0, 0, 5) / (0, 1, 3, 0)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L4  ((1, 0, 0, 5) / (0, 1, 5, 0)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L5  ((1, 0, 0, 5) / (0, 1, 6, 0)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L6  ((1, 0, 0, 6) / (0, 1, 3, 0)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L7  ((1, 0, 0, 6) / (0, 1, 5, 0)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L8  ((1, 0, 0, 6) / (0, 1, 6, 0)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L9  ((1, 0, 3, 0) / (0, 1, 0, 3)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L10 ((1, 0, 3, 0) / (0, 1, 0, 5)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L11 ((1, 0, 3, 0) / (0, 1, 0, 6)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L12 ((1, 0, 5, 0) / (0, 1, 0, 3)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L13 ((1, 0, 5, 0) / (0, 1, 0, 5)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L14 ((1, 0, 5, 0) / (0, 1, 0, 6)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L15 ((1, 0, 6, 0) / (0, 1, 0, 3)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L16 ((1, 0, 6, 0) / (0, 1, 0, 5)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L17 ((1, 0, 6, 0) / (0, 1, 0, 6)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L18 ((1, 3, 0, 0) / (0, 0, 1, 3)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L19 ((1, 3, 0, 0) / (0, 0, 1, 5)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L20 ((1, 3, 0, 0) / (0, 0, 1, 6)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L21 ((1, 5, 0, 0) / (0, 0, 1, 3)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L22 ((1, 5, 0, 0) / (0, 0, 1, 5)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L23 ((1, 5, 0, 0) / (0, 0, 1, 6)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L24 ((1, 6, 0, 0) / (0, 0, 1, 3)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L25 ((1, 6, 0, 0) / (0, 0, 1, 5)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+   L26 ((1, 6, 0, 0) / (0, 0, 1, 6)) : [1, 1, 1, 1, 1, 1, 2, 2]   sum=10 OK
+every line has sum(m_P) == 10 : True
+distinct per-line profiles    : [(1, 1, 1, 1, 1, 1, 2, 2)]
+
+==============================================================================
+E. TRIANGLES OF THE MEETING GRAPH
+==============================================================================
+edges     : 135
+triangles : 45   (3-cliques of the meeting graph, brute force over C(27,3)=2925 triples)
+of which concurrent (one common point): 18
+of which genuine triangles (3 distinct pairwise points): 27
+rank-3 triples: 45, rank-4 triples: 0
+
+==============================================================================
+F. PLANES CONTAINING AT LEAST 3 OF THE 27 LINES
+==============================================================================
+number of such planes : 45
+(all planes of PG(3,q) enumerated: 400)
+lines per such plane  : {3: 45}
+
+plane -> 3 lines, and the kind of the triple:
+   plane (0, 0, 1, 1)     : ['L20', 'L23', 'L26']   concurrent (rank 3), pairwise points ['(0, 0, 1, 6)']
+   plane (0, 0, 1, 2)     : ['L18', 'L21', 'L24']   concurrent (rank 3), pairwise points ['(0, 0, 1, 3)']
+   plane (0, 0, 1, 4)     : ['L19', 'L22', 'L25']   concurrent (rank 3), pairwise points ['(0, 0, 1, 5)']
+   plane (0, 1, 0, 1)     : ['L11', 'L14', 'L17']   concurrent (rank 3), pairwise points ['(0, 1, 0, 6)']
+   plane (0, 1, 0, 2)     : ['L9', 'L12', 'L15']   concurrent (rank 3), pairwise points ['(0, 1, 0, 3)']
+   plane (0, 1, 0, 4)     : ['L10', 'L13', 'L16']   concurrent (rank 3), pairwise points ['(0, 1, 0, 5)']
+   plane (0, 1, 1, 0)     : ['L2', 'L5', 'L8']   concurrent (rank 3), pairwise points ['(0, 1, 6, 0)']
+   plane (0, 1, 2, 0)     : ['L0', 'L3', 'L6']   concurrent (rank 3), pairwise points ['(0, 1, 3, 0)']
+   plane (0, 1, 4, 0)     : ['L1', 'L4', 'L7']   concurrent (rank 3), pairwise points ['(0, 1, 5, 0)']
+   plane (1, 0, 0, 1)     : ['L6', 'L7', 'L8']   concurrent (rank 3), pairwise points ['(1, 0, 0, 6)']
+   plane (1, 0, 0, 2)     : ['L0', 'L1', 'L2']   concurrent (rank 3), pairwise points ['(1, 0, 0, 3)']
+   plane (1, 0, 0, 4)     : ['L3', 'L4', 'L5']   concurrent (rank 3), pairwise points ['(1, 0, 0, 5)']
+   plane (1, 0, 1, 0)     : ['L15', 'L16', 'L17']   concurrent (rank 3), pairwise points ['(1, 0, 6, 0)']
+   plane (1, 0, 2, 0)     : ['L9', 'L10', 'L11']   concurrent (rank 3), pairwise points ['(1, 0, 3, 0)']
+   plane (1, 0, 4, 0)     : ['L12', 'L13', 'L14']   concurrent (rank 3), pairwise points ['(1, 0, 5, 0)']
+   plane (1, 1, 0, 0)     : ['L24', 'L25', 'L26']   concurrent (rank 3), pairwise points ['(1, 6, 0, 0)']
+   plane (1, 1, 1, 1)     : ['L8', 'L17', 'L26']   triangle (rank 3), pairwise points ['(1, 1, 6, 6)', '(1, 6, 1, 6)', '(1, 6, 6, 1)']
+   plane (1, 1, 1, 2)     : ['L2', 'L15', 'L24']   triangle (rank 3), pairwise points ['(1, 1, 6, 3)', '(1, 6, 1, 3)', '(1, 6, 6, 4)']
+   plane (1, 1, 1, 4)     : ['L5', 'L16', 'L25']   triangle (rank 3), pairwise points ['(1, 1, 6, 5)', '(1, 6, 1, 5)', '(1, 6, 6, 2)']
+   plane (1, 1, 2, 1)     : ['L6', 'L11', 'L25']   triangle (rank 3), pairwise points ['(1, 1, 3, 6)', '(1, 6, 3, 1)', '(1, 6, 4, 6)']
+   plane (1, 1, 2, 2)     : ['L0', 'L9', 'L26']   triangle (rank 3), pairwise points ['(1, 1, 3, 3)', '(1, 6, 3, 4)', '(1, 6, 4, 3)']
+   plane (1, 1, 2, 4)     : ['L3', 'L10', 'L24']   triangle (rank 3), pairwise points ['(1, 1, 3, 5)', '(1, 6, 3, 2)', '(1, 6, 4, 5)']
+   plane (1, 1, 4, 1)     : ['L7', 'L14', 'L24']   triangle (rank 3), pairwise points ['(1, 1, 5, 6)', '(1, 6, 2, 6)', '(1, 6, 5, 1)']
+   plane (1, 1, 4, 2)     : ['L1', 'L12', 'L25']   triangle (rank 3), pairwise points ['(1, 1, 5, 3)', '(1, 6, 2, 3)', '(1, 6, 5, 4)']
+   plane (1, 1, 4, 4)     : ['L4', 'L13', 'L26']   triangle (rank 3), pairwise points ['(1, 1, 5, 5)', '(1, 6, 2, 5)', '(1, 6, 5, 2)']
+   plane (1, 2, 0, 0)     : ['L18', 'L19', 'L20']   concurrent (rank 3), pairwise points ['(1, 3, 0, 0)']
+   plane (1, 2, 1, 1)     : ['L7', 'L16', 'L20']   triangle (rank 3), pairwise points ['(1, 3, 1, 6)', '(1, 3, 6, 1)', '(1, 4, 6, 6)']
+   plane (1, 2, 1, 2)     : ['L1', 'L17', 'L18']   triangle (rank 3), pairwise points ['(1, 3, 1, 3)', '(1, 3, 6, 4)', '(1, 4, 6, 3)']
+   plane (1, 2, 1, 4)     : ['L4', 'L15', 'L19']   triangle (rank 3), pairwise points ['(1, 3, 1, 5)', '(1, 3, 6, 2)', '(1, 4, 6, 5)']
+   plane (1, 2, 2, 1)     : ['L8', 'L10', 'L19']   triangle (rank 3), pairwise points ['(1, 3, 3, 1)', '(1, 3, 4, 6)', '(1, 4, 3, 6)']
+   plane (1, 2, 2, 2)     : ['L2', 'L11', 'L20']   triangle (rank 3), pairwise points ['(1, 3, 3, 4)', '(1, 3, 4, 3)', '(1, 4, 3, 3)']
+   plane (1, 2, 2, 4)     : ['L5', 'L9', 'L18']   triangle (rank 3), pairwise points ['(1, 3, 3, 2)', '(1, 3, 4, 5)', '(1, 4, 3, 5)']
+   plane (1, 2, 4, 1)     : ['L6', 'L13', 'L18']   triangle (rank 3), pairwise points ['(1, 3, 2, 6)', '(1, 3, 5, 1)', '(1, 4, 5, 6)']
+   plane (1, 2, 4, 2)     : ['L0', 'L14', 'L19']   triangle (rank 3), pairwise points ['(1, 3, 2, 3)', '(1, 3, 5, 4)', '(1, 4, 5, 3)']
+   plane (1, 2, 4, 4)     : ['L3', 'L12', 'L20']   triangle (rank 3), pairwise points ['(1, 3, 2, 5)', '(1, 3, 5, 2)', '(1, 4, 5, 5)']
+   plane (1, 4, 0, 0)     : ['L21', 'L22', 'L23']   concurrent (rank 3), pairwise points ['(1, 5, 0, 0)']
+   plane (1, 4, 1, 1)     : ['L6', 'L15', 'L23']   triangle (rank 3), pairwise points ['(1, 2, 6, 6)', '(1, 5, 1, 6)', '(1, 5, 6, 1)']
+   plane (1, 4, 1, 2)     : ['L0', 'L16', 'L21']   triangle (rank 3), pairwise points ['(1, 2, 6, 3)', '(1, 5, 1, 3)', '(1, 5, 6, 4)']
+   plane (1, 4, 1, 4)     : ['L3', 'L17', 'L22']   triangle (rank 3), pairwise points ['(1, 2, 6, 5)', '(1, 5, 1, 5)', '(1, 5, 6, 2)']
+   plane (1, 4, 2, 1)     : ['L7', 'L9', 'L22']   triangle (rank 3), pairwise points ['(1, 2, 3, 6)', '(1, 5, 3, 1)', '(1, 5, 4, 6)']
+   plane (1, 4, 2, 2)     : ['L1', 'L10', 'L23']   triangle (rank 3), pairwise points ['(1, 2, 3, 3)', '(1, 5, 3, 4)', '(1, 5, 4, 3)']
+   plane (1, 4, 2, 4)     : ['L4', 'L11', 'L21']   triangle (rank 3), pairwise points ['(1, 2, 3, 5)', '(1, 5, 3, 2)', '(1, 5, 4, 5)']
+   plane (1, 4, 4, 1)     : ['L8', 'L12', 'L21']   triangle (rank 3), pairwise points ['(1, 2, 5, 6)', '(1, 5, 2, 6)', '(1, 5, 5, 1)']
+   plane (1, 4, 4, 2)     : ['L2', 'L13', 'L22']   triangle (rank 3), pairwise points ['(1, 2, 5, 3)', '(1, 5, 2, 3)', '(1, 5, 5, 4)']
+   plane (1, 4, 4, 4)     : ['L5', 'L14', 'L23']   triangle (rank 3), pairwise points ['(1, 2, 5, 5)', '(1, 5, 2, 5)', '(1, 5, 5, 2)']
+
+number of plane-triples (planes with exactly 3 lines give 1 each) : 45
+number of concurrent triples (3 lines through one point)          : 18
+intersection of the two families                                  : 18
+plane-triples that are NOT concurrent                             : 27
+concurrent triples that are NOT plane-triples                     : 0
+
+EQUAL? plane-triples == concurrent triples : False
+
+WITNESS (plane-triple, not concurrent):
+   lines L[0, 9, 26]
+      L0 = (1, 0, 0, 3) / (0, 1, 3, 0)
+      L9 = (1, 0, 3, 0) / (0, 1, 0, 3)
+      L26 = (1, 6, 0, 0) / (0, 0, 1, 6)
+   pairwise points: (1, 1, 3, 3) , (1, 6, 4, 3) , (1, 6, 3, 4)
+   the plane is {x : (1, 0, 0, 0) . x = 0}
+
+WITNESS (a concurrent triple that IS also a plane-triple):
+   point (1, 0, 0, 3) , lines L[0, 1, 2]
+      L0 = (1, 0, 0, 3) / (0, 1, 3, 0)
+      L1 = (1, 0, 0, 3) / (0, 1, 5, 0)
+      L2 = (1, 0, 0, 3) / (0, 1, 6, 0)
+
+==============================================================================
+G. STRONGLY REGULAR GRAPH CHECK
+==============================================================================
+order n = 27
+degree set : [10]
+lambda (# common neighbours of adjacent vertices) multiset : {1: 135}
+mu     (# common neighbours of non-adjacent vertices)      : {5: 216}
+lambda == 1 constantly : True
+is srg(27,10,1,5)      : True
+
+all rational surface points: 99 ; points lying on >=1 of the lines: 99
+histogram of m over ALL surface points : {1: 81, 2: 18}

@@ -1,0 +1,1656 @@
+{
+ "2": {
+  "A_degrees": [
+   2,
+   2,
+   2
+  ],
+  "A_multiset": {
+   "2": 3
+  },
+  "B_detail": [
+   {
+    "coords": "(1, 1, 1, 1)",
+    "lines": [
+     0,
+     1,
+     2
+    ],
+    "m": 2
+   }
+  ],
+  "B_nmeetpoints": 1,
+  "B_npairs": 3,
+  "C_T": 1,
+  "C_histogram": {
+   "2": 1
+  },
+  "C_pair_check": 3,
+  "D_all_sum_10": false,
+  "D_profiles": [
+   [
+    0,
+    0,
+    2
+   ]
+  ],
+  "E_concurrent": 1,
+  "E_edges": 3,
+  "E_triangle": 0,
+  "E_triangles": 1,
+  "F_equal": true,
+  "F_intersection": 1,
+  "F_nconcurrent": 1,
+  "F_nplane_triples": 1,
+  "F_nplanes": 1,
+  "F_only_concurrent": 0,
+  "F_only_plane": 0,
+  "G_degrees": [
+   2
+  ],
+  "G_lambda": {
+   "1": 3
+  },
+  "G_mu": {},
+  "G_srg": false,
+  "all_surface_m_hist": {
+   "0": 6,
+   "2": 1
+  },
+  "char": 2,
+  "field": "GF(2)",
+  "nlines": 3,
+  "nlines_closed": 0,
+  "nlines_pg": 35,
+  "nlines_pointwise": 7,
+  "nplanes_pg": 15,
+  "npoints_pg": 15,
+  "npoints_surface": 7,
+  "q": 2,
+  "smooth": true,
+  "third_roots": [
+   "1"
+  ],
+  "two_is_zero": true
+ },
+ "4": {
+  "A_degrees": [
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10
+  ],
+  "A_multiset": {
+   "10": 27
+  },
+  "B_detail": [
+   {
+    "coords": "(0, 0, 1, 1)",
+    "lines": [
+     18,
+     21,
+     24
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(0, 0, 1, w)",
+    "lines": [
+     19,
+     22,
+     25
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(0, 0, 1, w+1)",
+    "lines": [
+     20,
+     23,
+     26
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(0, 1, 0, 1)",
+    "lines": [
+     9,
+     12,
+     15
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(0, 1, 0, w)",
+    "lines": [
+     10,
+     13,
+     16
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(0, 1, 0, w+1)",
+    "lines": [
+     11,
+     14,
+     17
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(0, 1, 1, 0)",
+    "lines": [
+     0,
+     3,
+     6
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(0, 1, w, 0)",
+    "lines": [
+     1,
+     4,
+     7
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(0, 1, w+1, 0)",
+    "lines": [
+     2,
+     5,
+     8
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 0, 0, 1)",
+    "lines": [
+     0,
+     1,
+     2
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 0, 0, w)",
+    "lines": [
+     3,
+     4,
+     5
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 0, 0, w+1)",
+    "lines": [
+     6,
+     7,
+     8
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 0, 1, 0)",
+    "lines": [
+     9,
+     10,
+     11
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 0, w, 0)",
+    "lines": [
+     12,
+     13,
+     14
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 0, w+1, 0)",
+    "lines": [
+     15,
+     16,
+     17
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 1, 0, 0)",
+    "lines": [
+     18,
+     19,
+     20
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 1, 1, 1)",
+    "lines": [
+     0,
+     9,
+     18
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 1, 1, w)",
+    "lines": [
+     3,
+     10,
+     19
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 1, 1, w+1)",
+    "lines": [
+     6,
+     11,
+     20
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 1, w, 1)",
+    "lines": [
+     1,
+     12,
+     20
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 1, w, w)",
+    "lines": [
+     4,
+     13,
+     18
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 1, w, w+1)",
+    "lines": [
+     7,
+     14,
+     19
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 1, w+1, 1)",
+    "lines": [
+     2,
+     15,
+     19
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 1, w+1, w)",
+    "lines": [
+     5,
+     16,
+     20
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 1, w+1, w+1)",
+    "lines": [
+     8,
+     17,
+     18
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w, 0, 0)",
+    "lines": [
+     21,
+     22,
+     23
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w, 1, 1)",
+    "lines": [
+     2,
+     11,
+     21
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w, 1, w)",
+    "lines": [
+     5,
+     9,
+     22
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w, 1, w+1)",
+    "lines": [
+     8,
+     10,
+     23
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w, w, 1)",
+    "lines": [
+     0,
+     14,
+     23
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w, w, w)",
+    "lines": [
+     3,
+     12,
+     21
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w, w, w+1)",
+    "lines": [
+     6,
+     13,
+     22
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w, w+1, 1)",
+    "lines": [
+     1,
+     17,
+     22
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w, w+1, w)",
+    "lines": [
+     4,
+     15,
+     23
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w, w+1, w+1)",
+    "lines": [
+     7,
+     16,
+     21
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w+1, 0, 0)",
+    "lines": [
+     24,
+     25,
+     26
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w+1, 1, 1)",
+    "lines": [
+     1,
+     10,
+     24
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w+1, 1, w)",
+    "lines": [
+     4,
+     11,
+     25
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w+1, 1, w+1)",
+    "lines": [
+     7,
+     9,
+     26
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w+1, w, 1)",
+    "lines": [
+     2,
+     13,
+     26
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w+1, w, w)",
+    "lines": [
+     5,
+     14,
+     24
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w+1, w, w+1)",
+    "lines": [
+     8,
+     12,
+     25
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w+1, w+1, 1)",
+    "lines": [
+     0,
+     16,
+     25
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w+1, w+1, w)",
+    "lines": [
+     3,
+     17,
+     26
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, w+1, w+1, w+1)",
+    "lines": [
+     6,
+     15,
+     24
+    ],
+    "m": 2
+   }
+  ],
+  "B_nmeetpoints": 45,
+  "B_npairs": 135,
+  "C_T": 45,
+  "C_histogram": {
+   "2": 45
+  },
+  "C_pair_check": 135,
+  "D_all_sum_10": true,
+  "D_profiles": [
+   [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  "E_concurrent": 45,
+  "E_edges": 135,
+  "E_triangle": 0,
+  "E_triangles": 45,
+  "F_equal": true,
+  "F_intersection": 45,
+  "F_nconcurrent": 45,
+  "F_nplane_triples": 45,
+  "F_nplanes": 45,
+  "F_only_concurrent": 0,
+  "F_only_plane": 0,
+  "G_degrees": [
+   10
+  ],
+  "G_lambda": {
+   "1": 135
+  },
+  "G_mu": {
+   "5": 216
+  },
+  "G_srg": true,
+  "all_surface_m_hist": {
+   "2": 45
+  },
+  "char": 2,
+  "field": "GF(4)",
+  "nlines": 27,
+  "nlines_closed": 27,
+  "nlines_pg": 357,
+  "nlines_pointwise": 27,
+  "nplanes_pg": 85,
+  "npoints_pg": 85,
+  "npoints_surface": 45,
+  "q": 4,
+  "smooth": true,
+  "third_roots": [
+   "1",
+   "w",
+   "w+1"
+  ],
+  "two_is_zero": true
+ },
+ "5": {
+  "A_degrees": [
+   2,
+   2,
+   2
+  ],
+  "A_multiset": {
+   "2": 3
+  },
+  "B_detail": [
+   {
+    "coords": "(1, 1, 4, 4)",
+    "lines": [
+     0,
+     1
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 4, 1, 4)",
+    "lines": [
+     0,
+     2
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 4, 4, 1)",
+    "lines": [
+     1,
+     2
+    ],
+    "m": 1
+   }
+  ],
+  "B_nmeetpoints": 3,
+  "B_npairs": 3,
+  "C_T": 0,
+  "C_histogram": {
+   "1": 3
+  },
+  "C_pair_check": 3,
+  "D_all_sum_10": false,
+  "D_profiles": [
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  ],
+  "E_concurrent": 0,
+  "E_edges": 3,
+  "E_triangle": 1,
+  "E_triangles": 1,
+  "F_equal": false,
+  "F_intersection": 0,
+  "F_nconcurrent": 0,
+  "F_nplane_triples": 1,
+  "F_nplanes": 1,
+  "F_only_concurrent": 0,
+  "F_only_plane": 1,
+  "G_degrees": [
+   2
+  ],
+  "G_lambda": {
+   "1": 3
+  },
+  "G_mu": {},
+  "G_srg": false,
+  "all_surface_m_hist": {
+   "0": 28,
+   "1": 3
+  },
+  "char": 5,
+  "field": "GF(5)",
+  "nlines": 3,
+  "nlines_closed": 0,
+  "nlines_pg": 806,
+  "nlines_pointwise": 3,
+  "nplanes_pg": 156,
+  "npoints_pg": 156,
+  "npoints_surface": 31,
+  "q": 5,
+  "smooth": true,
+  "third_roots": [
+   "1"
+  ],
+  "two_is_zero": false
+ },
+ "7": {
+  "A_degrees": [
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10
+  ],
+  "A_multiset": {
+   "10": 27
+  },
+  "B_detail": [
+   {
+    "coords": "(0, 0, 1, 3)",
+    "lines": [
+     18,
+     21,
+     24
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(0, 0, 1, 5)",
+    "lines": [
+     19,
+     22,
+     25
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(0, 0, 1, 6)",
+    "lines": [
+     20,
+     23,
+     26
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(0, 1, 0, 3)",
+    "lines": [
+     9,
+     12,
+     15
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(0, 1, 0, 5)",
+    "lines": [
+     10,
+     13,
+     16
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(0, 1, 0, 6)",
+    "lines": [
+     11,
+     14,
+     17
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(0, 1, 3, 0)",
+    "lines": [
+     0,
+     3,
+     6
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(0, 1, 5, 0)",
+    "lines": [
+     1,
+     4,
+     7
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(0, 1, 6, 0)",
+    "lines": [
+     2,
+     5,
+     8
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 0, 0, 3)",
+    "lines": [
+     0,
+     1,
+     2
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 0, 0, 5)",
+    "lines": [
+     3,
+     4,
+     5
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 0, 0, 6)",
+    "lines": [
+     6,
+     7,
+     8
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 0, 3, 0)",
+    "lines": [
+     9,
+     10,
+     11
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 0, 5, 0)",
+    "lines": [
+     12,
+     13,
+     14
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 0, 6, 0)",
+    "lines": [
+     15,
+     16,
+     17
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 3, 0, 0)",
+    "lines": [
+     18,
+     19,
+     20
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 5, 0, 0)",
+    "lines": [
+     21,
+     22,
+     23
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 6, 0, 0)",
+    "lines": [
+     24,
+     25,
+     26
+    ],
+    "m": 2
+   },
+   {
+    "coords": "(1, 1, 3, 3)",
+    "lines": [
+     0,
+     9
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 1, 3, 5)",
+    "lines": [
+     3,
+     10
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 1, 3, 6)",
+    "lines": [
+     6,
+     11
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 1, 5, 3)",
+    "lines": [
+     1,
+     12
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 1, 5, 5)",
+    "lines": [
+     4,
+     13
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 1, 5, 6)",
+    "lines": [
+     7,
+     14
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 1, 6, 3)",
+    "lines": [
+     2,
+     15
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 1, 6, 5)",
+    "lines": [
+     5,
+     16
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 1, 6, 6)",
+    "lines": [
+     8,
+     17
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 2, 3, 3)",
+    "lines": [
+     1,
+     10
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 2, 3, 5)",
+    "lines": [
+     4,
+     11
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 2, 3, 6)",
+    "lines": [
+     7,
+     9
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 2, 5, 3)",
+    "lines": [
+     2,
+     13
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 2, 5, 5)",
+    "lines": [
+     5,
+     14
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 2, 5, 6)",
+    "lines": [
+     8,
+     12
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 2, 6, 3)",
+    "lines": [
+     0,
+     16
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 2, 6, 5)",
+    "lines": [
+     3,
+     17
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 2, 6, 6)",
+    "lines": [
+     6,
+     15
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 3, 1, 3)",
+    "lines": [
+     1,
+     18
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 3, 1, 5)",
+    "lines": [
+     4,
+     19
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 3, 1, 6)",
+    "lines": [
+     7,
+     20
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 3, 2, 3)",
+    "lines": [
+     0,
+     19
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 3, 2, 5)",
+    "lines": [
+     3,
+     20
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 3, 2, 6)",
+    "lines": [
+     6,
+     18
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 3, 3, 1)",
+    "lines": [
+     10,
+     19
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 3, 3, 2)",
+    "lines": [
+     9,
+     18
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 3, 3, 4)",
+    "lines": [
+     11,
+     20
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 3, 4, 3)",
+    "lines": [
+     2,
+     20
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 3, 4, 5)",
+    "lines": [
+     5,
+     18
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 3, 4, 6)",
+    "lines": [
+     8,
+     19
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 3, 5, 1)",
+    "lines": [
+     13,
+     18
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 3, 5, 2)",
+    "lines": [
+     12,
+     20
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 3, 5, 4)",
+    "lines": [
+     14,
+     19
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 3, 6, 1)",
+    "lines": [
+     16,
+     20
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 3, 6, 2)",
+    "lines": [
+     15,
+     19
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 3, 6, 4)",
+    "lines": [
+     17,
+     18
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 4, 3, 3)",
+    "lines": [
+     2,
+     11
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 4, 3, 5)",
+    "lines": [
+     5,
+     9
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 4, 3, 6)",
+    "lines": [
+     8,
+     10
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 4, 5, 3)",
+    "lines": [
+     0,
+     14
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 4, 5, 5)",
+    "lines": [
+     3,
+     12
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 4, 5, 6)",
+    "lines": [
+     6,
+     13
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 4, 6, 3)",
+    "lines": [
+     1,
+     17
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 4, 6, 5)",
+    "lines": [
+     4,
+     15
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 4, 6, 6)",
+    "lines": [
+     7,
+     16
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 5, 1, 3)",
+    "lines": [
+     0,
+     21
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 5, 1, 5)",
+    "lines": [
+     3,
+     22
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 5, 1, 6)",
+    "lines": [
+     6,
+     23
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 5, 2, 3)",
+    "lines": [
+     2,
+     22
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 5, 2, 5)",
+    "lines": [
+     5,
+     23
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 5, 2, 6)",
+    "lines": [
+     8,
+     21
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 5, 3, 1)",
+    "lines": [
+     9,
+     22
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 5, 3, 2)",
+    "lines": [
+     11,
+     21
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 5, 3, 4)",
+    "lines": [
+     10,
+     23
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 5, 4, 3)",
+    "lines": [
+     1,
+     23
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 5, 4, 5)",
+    "lines": [
+     4,
+     21
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 5, 4, 6)",
+    "lines": [
+     7,
+     22
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 5, 5, 1)",
+    "lines": [
+     12,
+     21
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 5, 5, 2)",
+    "lines": [
+     14,
+     23
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 5, 5, 4)",
+    "lines": [
+     13,
+     22
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 5, 6, 1)",
+    "lines": [
+     15,
+     23
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 5, 6, 2)",
+    "lines": [
+     17,
+     22
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 5, 6, 4)",
+    "lines": [
+     16,
+     21
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 6, 1, 3)",
+    "lines": [
+     2,
+     24
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 6, 1, 5)",
+    "lines": [
+     5,
+     25
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 6, 1, 6)",
+    "lines": [
+     8,
+     26
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 6, 2, 3)",
+    "lines": [
+     1,
+     25
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 6, 2, 5)",
+    "lines": [
+     4,
+     26
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 6, 2, 6)",
+    "lines": [
+     7,
+     24
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 6, 3, 1)",
+    "lines": [
+     11,
+     25
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 6, 3, 2)",
+    "lines": [
+     10,
+     24
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 6, 3, 4)",
+    "lines": [
+     9,
+     26
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 6, 4, 3)",
+    "lines": [
+     0,
+     26
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 6, 4, 5)",
+    "lines": [
+     3,
+     24
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 6, 4, 6)",
+    "lines": [
+     6,
+     25
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 6, 5, 1)",
+    "lines": [
+     14,
+     24
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 6, 5, 2)",
+    "lines": [
+     13,
+     26
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 6, 5, 4)",
+    "lines": [
+     12,
+     25
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 6, 6, 1)",
+    "lines": [
+     17,
+     26
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 6, 6, 2)",
+    "lines": [
+     16,
+     25
+    ],
+    "m": 1
+   },
+   {
+    "coords": "(1, 6, 6, 4)",
+    "lines": [
+     15,
+     24
+    ],
+    "m": 1
+   }
+  ],
+  "B_nmeetpoints": 99,
+  "B_npairs": 135,
+  "C_T": 18,
+  "C_histogram": {
+   "1": 81,
+   "2": 18
+  },
+  "C_pair_check": 135,
+  "D_all_sum_10": true,
+  "D_profiles": [
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2
+   ]
+  ],
+  "E_concurrent": 18,
+  "E_edges": 135,
+  "E_triangle": 27,
+  "E_triangles": 45,
+  "F_equal": false,
+  "F_intersection": 18,
+  "F_nconcurrent": 18,
+  "F_nplane_triples": 45,
+  "F_nplanes": 45,
+  "F_only_concurrent": 0,
+  "F_only_plane": 27,
+  "G_degrees": [
+   10
+  ],
+  "G_lambda": {
+   "1": 135
+  },
+  "G_mu": {
+   "5": 216
+  },
+  "G_srg": true,
+  "all_surface_m_hist": {
+   "1": 81,
+   "2": 18
+  },
+  "char": 7,
+  "field": "GF(7)",
+  "nlines": 27,
+  "nlines_closed": 27,
+  "nlines_pg": 2850,
+  "nlines_pointwise": 27,
+  "nplanes_pg": 400,
+  "npoints_pg": 400,
+  "npoints_surface": 99,
+  "q": 7,
+  "smooth": true,
+  "third_roots": [
+   "1",
+   "2",
+   "4"
+  ],
+  "two_is_zero": false
+ },
+ "8": {
+  "A_degrees": [
+   2,
+   2,
+   2
+  ],
+  "A_multiset": {
+   "2": 3
+  },
+  "B_detail": [
+   {
+    "coords": "(1, 1, 1, 1)",
+    "lines": [
+     0,
+     1,
+     2
+    ],
+    "m": 2
+   }
+  ],
+  "B_nmeetpoints": 1,
+  "B_npairs": 3,
+  "C_T": 1,
+  "C_histogram": {
+   "2": 1
+  },
+  "C_pair_check": 3,
+  "D_all_sum_10": false,
+  "D_profiles": [
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  ],
+  "E_concurrent": 1,
+  "E_edges": 3,
+  "E_triangle": 0,
+  "E_triangles": 1,
+  "F_equal": true,
+  "F_intersection": 1,
+  "F_nconcurrent": 1,
+  "F_nplane_triples": 1,
+  "F_nplanes": 1,
+  "F_only_concurrent": 0,
+  "F_only_plane": 0,
+  "G_degrees": [
+   2
+  ],
+  "G_lambda": {
+   "1": 3
+  },
+  "G_mu": {},
+  "G_srg": false,
+  "all_surface_m_hist": {
+   "0": 72,
+   "2": 1
+  },
+  "char": 2,
+  "field": "GF(8)",
+  "nlines": 3,
+  "nlines_closed": 0,
+  "nlines_pg": 4745,
+  "nlines_pointwise": 3,
+  "nplanes_pg": 585,
+  "npoints_pg": 585,
+  "npoints_surface": 73,
+  "q": 8,
+  "smooth": true,
+  "third_roots": [
+   "1"
+  ],
+  "two_is_zero": true
+ }
+}
