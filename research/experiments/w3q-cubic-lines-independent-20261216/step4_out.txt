@@ -1,0 +1,61 @@
+------------------------------------------------------------------------------
+STEP 4 : W(3,3) and Q(4,3) -- both srg(40,12,2,4) point graphs of GQ(3,3)
+------------------------------------------------------------------------------
+-- self-tests of the independent-set counters on tiny known graphs
+   C5  : DFS [1, 5, 5, 0]  brute [1, 5, 5, 0]  (true [1,5,5,0])
+   K4  : DFS [1, 4, 0]  brute [1, 4, 0]  (true [1,4,0])
+   K33 : DFS [1, 6, 6, 2, 0]  brute [1, 6, 6, 2, 0]  (true [1,6,6,2,0])
+   Petersen: DFS [1, 10, 30, 30, 5, 0]  brute [1, 10, 30, 30, 5, 0]  (true [1,10,30,30,5,0])
+   all counter self-tests passed
+
+W(3,3): 40 points of PG(3,3); symplectic form alternating, nondegenerate (13 pts in each perp)
+Q(4,3): 40 points of the parabolic quadric x1^2+...+x5^2 = 0 in PG(4,3)
+
+-- W(3,3)
+   n=40  regular=True  k=12  lambda=2  mu=4  srg=True  A^2-identity=True  spectrum={12: 1, 2: 24, -4: 15}
+   4-cliques (= lines of the GQ(3,3)): 40 (expect 40);  5-cliques: 0 (expect 0)
+   lines through each point: [4] (expect [4])
+   edges: 240 ; every edge in exactly one line: True
+
+-- Q(4,3)
+   n=40  regular=True  k=12  lambda=2  mu=4  srg=True  A^2-identity=True  spectrum={12: 1, 2: 24, -4: 15}
+   4-cliques (= lines of the GQ(3,3)): 40 (expect 40);  5-cliques: 0 (expect 0)
+   lines through each point: [4] (expect [4])
+   edges: 240 ; every edge in exactly one line: True
+
+-- exhaustive cap counts c_k, k = 0..12  (plain enumeration, no pruning)
+   W(3,3) : [1, 40, 540, 3240, 9450, 13824, 10080, 2880, 0, 0, 0, 0, 0]
+   W(3,3) : alpha = 7   (Hoffman bound 40*4/16 = 10)
+   Q(4,3) : [1, 40, 540, 3240, 9450, 13824, 10800, 5400, 1755, 360, 36, 0, 0]
+   Q(4,3) : alpha = 10   (Hoffman bound 40*4/16 = 10)
+
+-- independent corroboration by brute force over all k-subsets, k <= 6
+   W(3,3) : brute force c_0..c_6 = [1, 40, 540, 3240, 9450, 13824, 10080]   agrees with enumeration: True
+   Q(4,3) : brute force c_0..c_6 = [1, 40, 540, 3240, 9450, 13824, 10800]   agrees with enumeration: True
+   (also spot-checked by the c_3 inclusion-exclusion formula below)
+   W(3,3) : c_1 = n ? True   c_2 = #non-edges ? True   c_3 = formula ? True  (m = 240)
+   Q(4,3) : c_1 = n ? True   c_2 = #non-edges ? True   c_3 = formula ? True  (m = 240)
+
+-- comparison: k, c_k(W(3,3)), c_k(Q(4,3))
+    0 : 1              1              same
+    1 : 40             40             same
+    2 : 540            540            same
+    3 : 3240           3240           same
+    4 : 9450           9450           same
+    5 : 13824          13824          same
+    6 : 10080          10800          DIFFER
+    7 : 2880           5400           DIFFER
+    8 : 0              1755           DIFFER
+    9 : 0              360            DIFFER
+   10 : 0              36             DIFFER
+   11 : 0              0              same
+   12 : 0              0              same
+
+   LEAST k in the required range 1..6 with different counts: k = 6
+      W(3,3): c_6 = 10080     Q(4,3): c_6 = 10800
+   LEAST k over the whole range 0..12: k = 6  (W: 10080, Q: 10800)
+   => the two graphs are NOT isomorphic (a differing cap count is an isomorphism invariant)
+   degrees 1..6 of W(3,3): [40, 540, 3240, 9450, 13824, 10080]
+   degrees 1..6 of Q(4,3): [40, 540, 3240, 9450, 13824, 10800]
+
+elapsed 7.3s ; wrote srg40_independence_polys.txt

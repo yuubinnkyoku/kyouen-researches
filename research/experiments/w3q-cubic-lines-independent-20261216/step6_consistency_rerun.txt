@@ -1,0 +1,34 @@
+------------------------------------------------------------------------------
+STEP 6 : third counting route via (k-1)-cap extensions
+------------------------------------------------------------------------------
+
+GQ(2,4) point graph (Route A) (n = 27)
+   counts from cap lists : [1, 27, 216, 720, 1080, 648, 72]
+   extend (k-1)-caps: k=2  sum of extensions = 432          k*c_k = 432         OK
+   extend (k-1)-caps: k=3  sum of extensions = 2160         k*c_k = 2160        OK
+   extend (k-1)-caps: k=4  sum of extensions = 4320         k*c_k = 4320        OK
+   extend (k-1)-caps: k=5  sum of extensions = 3240         k*c_k = 3240        OK
+   extend (k-1)-caps: k=6  sum of extensions = 432          k*c_k = 432         OK
+   => c_1..c_6 = [27, 216, 720, 1080, 648, 72]  (step 2 gave [27, 216, 720, 1080, 648, 72])
+
+W(3,3) (n = 40)
+   counts from cap lists : [1, 40, 540, 3240, 9450, 13824, 10080, 2880]
+   extend (k-1)-caps: k=2  sum of extensions = 1080         k*c_k = 1080        OK
+   extend (k-1)-caps: k=3  sum of extensions = 9720         k*c_k = 9720        OK
+   extend (k-1)-caps: k=4  sum of extensions = 37800        k*c_k = 37800       OK
+   extend (k-1)-caps: k=5  sum of extensions = 69120        k*c_k = 69120       OK
+   extend (k-1)-caps: k=6  sum of extensions = 60480        k*c_k = 60480       OK
+   extend (k-1)-caps: k=7  sum of extensions = 20160        k*c_k = 20160       OK
+   => c_1..c_7 = [40, 540, 3240, 9450, 13824, 10080, 2880]
+
+Q(4,3) (n = 40)
+   counts from cap lists : [1, 40, 540, 3240, 9450, 13824, 10800, 5400]
+   extend (k-1)-caps: k=2  sum of extensions = 1080         k*c_k = 1080        OK
+   extend (k-1)-caps: k=3  sum of extensions = 9720         k*c_k = 9720        OK
+   extend (k-1)-caps: k=4  sum of extensions = 37800        k*c_k = 37800       OK
+   extend (k-1)-caps: k=5  sum of extensions = 69120        k*c_k = 69120       OK
+   extend (k-1)-caps: k=6  sum of extensions = 64800        k*c_k = 64800       OK
+   extend (k-1)-caps: k=7  sum of extensions = 37800        k*c_k = 37800       OK
+   => c_1..c_7 = [40, 540, 3240, 9450, 13824, 10800, 5400]
+
+all extension identities hold; c_6(W(3,3)) = 10080, c_6(Q(4,3)) = 10800
