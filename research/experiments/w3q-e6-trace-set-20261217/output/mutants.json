@@ -1,0 +1,39 @@
+{
+ "control_passed": true,
+ "count": 6,
+ "killed": 5,
+ "mutants": [
+  {
+   "detail": "FAIL: test_25_classes_and_sizes_match_committed_artifact (test_trace.CharacterTests.test_2",
+   "name": "trace uses the diagonal class instead of the permuted one",
+   "verdict": "killed"
+  },
+  {
+   "detail": "ERROR: test_near_miss_generating_set_gives_1440 (test_trace.GroupTests.test_near_miss_gene",
+   "name": "root search drops the l-coefficient 2 roots",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_25_classes_and_sizes_match_committed_artifact (test_trace.CharacterTests.test_2",
+   "name": "generating set takes the root with l-coefficient 2",
+   "verdict": "killed"
+  },
+  {
+   "detail": "no test failed",
+   "name": "embedding evaluates the modulus polynomial backwards",
+   "verdict": "SURVIVED"
+  },
+  {
+   "detail": "FAIL: test_naive_integer_coefficients_are_not_base_change (test_trace.EmbeddingTests.test_",
+   "name": "embed_coeffs returns the coefficients unchanged",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_minus_two_forces_order_three (test_trace.StructuralTests.test_minus_two_forces_",
+   "name": "element order is always 1",
+   "verdict": "killed"
+  }
+ ],
+ "note": "mutate.py copies the tree beside this directory (so the sibling import resolves), applies one textual mutation and runs the test suite; a no-mutation control is run first, because a copy in the system temp dir cannot import the sibling and every mutant would die without a test running",
+ "survived": 1
+}
