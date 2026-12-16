@@ -1,13 +1,14 @@
 MANIFEST-sha256 — census-deficit-n13-16-1815z-20261216
 kit: research/experiments/census-deficit-n13-16-1815z-20261216/
-README.md: 67b8f8331125660e08353d3e788f8108831d58b49b1c6d03cbab83865fed9bec
-scripts/census_deficit_ext_1815z.py: e29eb4d165ae633f7dcb5a8b8fae3964221108da5fb20ef580f895bfb58740fa
+version: v2 (certified-exact upgrade; v1 chop check was 1e-18 floor-based and its README wording "exact rational (no window)" was an overclaim, disclosed and replaced; statistics unchanged)
+README.md: 71f6be73cd49689f34fbd815eee6b57563ad28c66deb5e6b44f0f3ec04274ed8
+scripts/census_deficit_ext_1815z.py: df1cce48d961c1e3e748b6d3c6f95799cf7d02f33f70bf3faea4b24366d17377
 scripts/census_witness_ext_1815z.py: 92a65378de41615352a47ab2c6e8804e6a3e747d9cf9e9c8d5a18dbbec1d550d
-output/ext-log.json: 8b91b981c26e230422c892387cc1db1cfd8ee1ec6c4895c2bc1cd460367f977f
-output/ext-rerun1.json: 8b91b981c26e230422c892387cc1db1cfd8ee1ec6c4895c2bc1cd460367f977f
-output/ext-rerun2.json: 8b91b981c26e230422c892387cc1db1cfd8ee1ec6c4895c2bc1cd460367f977f
-output/ext-rerun3.json: 8b91b981c26e230422c892387cc1db1cfd8ee1ec6c4895c2bc1cd460367f977f
+output/ext-log.json: fed329cea8ad2049ab4b446accaa27b227f29271e834838eba52a6b4b74a0a6c
+output/ext-rerun1.json: fed329cea8ad2049ab4b446accaa27b227f29271e834838eba52a6b4b74a0a6c
+output/ext-rerun2.json: fed329cea8ad2049ab4b446accaa27b227f29271e834838eba52a6b4b74a0a6c
+output/ext-rerun3.json: fed329cea8ad2049ab4b446accaa27b227f29271e834838eba52a6b4b74a0a6c
 output/witness-log.json: b4035655dd9b54840813d55d765e54fc1354f82cbccaaa9897a471512b2bffd1
 output/witness-rerun1.json: b4035655dd9b54840813d55d765e54fc1354f82cbccaaa9897a471512b2bffd1
-repro: census 4 runs byte-identical (ext-log + ext-rerun1..3 same sha256); witness 4 runs byte-identical (witness-rerun1 sample included; wrerun2/3 same sha256, omitted)
-note: finite corroboration n=13..16 of K2540 open question 1 (2-corner min >= 2(3-sqrt5)); NOT a proof for all n; new universal witness family H_n gives 2-corner min <= 6-2sqrt2 for all n>=4; 11x11 empty board remains UNKNOWN
+repro: census v2 4 runs byte-identical (fed329ce…); witness 4 runs byte-identical (b4035655…)
+note: finite corroboration n=13..16 of K2540 open question 1 (2-corner min >= 2(3-sqrt5) for all n), now CERTIFIED EXACT per board (surd-form attainment + 1e-30 rational intervals, 0 straddles): 2-corner min = 6-2sqrt2, 1-corner min = per-n closed form, 0-corner = global = 4(2-sqrt2), chop budget 0 certified violations; universal witness family H_n: 2-corner min <= 6-2sqrt2 for all n>=4; NOT a proof for all n; 11x11 empty board remains UNKNOWN
