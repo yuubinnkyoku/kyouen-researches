@@ -93,3 +93,14 @@ publishing any claim that cites an upper bound.
 - five-row q=7 lane m=38 (heavy, parallel)
 - K0568 binary 6-dimension cube upper bound; stale open-3 entries in the
   K0795 cross-table status list
+
+## Addendum (same session, later): K0795 open-list staleness audit done
+
+The K0795 cross-table's open-3 list was audited against current items;
+all three entries were stale and the addendum was extended (second erratum
+push) to the current forms: M_{5,6} ∈ [23,249] (K0852), M_{5,7} ∈
+{19,20,21} ∪ [23,158] (K0821 + K0332), M_{6,7} ∈ [23,402] (6x22 witness
+2026-11-27 + K0806; 6x23 takeover in flight 2026-12-08). K0568 was found
+already closed (K_6=9), so dropped as a candidate. A separate hardening
+profile for the m24 lane was published as
+`research/log/2026-12-16-m22-m23-hardening-profile-1545z.md`.
