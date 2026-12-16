@@ -256,3 +256,27 @@ K2533 の原始方向接頭和 P(m) を、新しい万予算 Σ|v_i| ≤ π√2�
 b·n 規約では 91）。閾値の歩み: 4913（本項）→ 664（K2529）→ 182（K2532）→
 116（K2533）→ 89（K2534）。M(n) = n（全 n ≥ 17）は K2533 で確定済みで不変。
 円側は [89,∞) を直接覆う（K2482 の行転送の必要域は [17,88] に縮小）。
+
+## 第三者検証（1720z xcheck・2026-12-16）— XCHECK1720Z_OK
+
+kit: research/experiments/circle-jarnik-universal-xcheck-1720z-20261216/
+（X0 blob SHA 5/5・X1 再実行 3 回 stdout・log.json とも出版と byte-identical・
+X2 README↔log.json 46 照合 0 fail・XR 独立 Python 実装 41 PASS・MUT 外部変異
+4/4 kill）。
+
+- 全数値主張（定数チェーン・A/B/C 係数導出・P(17) = 14840828861/385875000 > 0・
+  P'(17)・3·17−A・スポット 195 点（tightest n=4913 slack ≈ 33.9）・universal 表
+  66 行・exact 表 44 行・safe odd 表 23 行・K2482 交叉 8 点・LB'(4913)=32・
+  LB''(133)=11・open set 2390 個・漸近 4 点）は独立実装で再現・確定。
+- **erratum 1 件（README・s_n 表の範囲表記）**: 「k=32..73 は
+  sn_exact_thresholds_nge_k_nge4913」は実際には k=30..73 の 44 行
+  （k=30,31,32 は閾値 4913・log detail の "thresholds k=30..73" が正しい）。
+  表の値自体は XR が全 44 行を独立再現しすべて正しい。修正案:
+  「k=32..73」→「k=30..73」。
+- π ≤ 22/7 は XR で自前の厳密 Machin 級数（Fraction・交互級数部分和の
+  保証つき区間）で機械証明（出版は古典として引用）。整数立方根は独立二分法実装。
+- 再現性注記: 出版 JS は `__dirname + '/../output/log.json'` 固定パスに書くため
+  scripts の隣に output/ が必須（無いと全 check PASS 後に ENOENT で rc=1）。
+- 補題 1〜6 の幾何的内容（弦の方向区別・flip 計数・成分長予算・ラン統合）と
+  Jordan 不等式は証明レベルのまま（出版と同一の信任水準・開示済み）。
+- 11×11 空盤は UNKNOWN（不変）・verdicts 不消費。
