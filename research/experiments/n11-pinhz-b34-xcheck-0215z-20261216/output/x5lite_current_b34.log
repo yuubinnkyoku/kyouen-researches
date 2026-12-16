@@ -1,0 +1,9 @@
+PASS X5: walk files: 6455 lines = counted 6452 (done 3292, third 3147, esc 13) + 3 uncounted r6687 variant lines | got 3292/3147/13 lines=6455
+PASS X5: distinct marked rows==3204 | got 3204
+PASS X5: all 17 qualifying far rows now done (full discharge) | missing=[]
+PASS X5: open groups==9 far rows==12 (10 exclusions minus the r16166 group closed by the sibling 0250z cross-cap session) | got 9/12
+PASS X5: open-group partners == exclusion set minus r16166 partner r1020 | got [634, 740, 1033, 1632, 1749, 1768, 2026, 2037, 2055]
+PASS X5: sibling b36 bank: r16166 done, r36032 in flight (not touched) | done=[16166]
+PASS X5: r16166 group closed (far row done + third.done)
+PASS X5: r36032 still open (in-flight claim by sibling b36)
+X5B34_OK checks=8 BAD=0
