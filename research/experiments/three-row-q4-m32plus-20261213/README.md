@@ -105,6 +105,31 @@ agg_m33plus.py が機械検査・fast は 2語エンジン単独・300秒上限�
 agg_m33plus.py が機械検査・fast は 2語エンジン単独・全13プロファイル手動分割実行を開示）。
 不確定幅は **39..68**（30幅）。
 
+### m=39（完了・three-row-q4-m39plus-20261216 として出版）
+
+2026-12-16（UTC）に 8 チャンク分割（7チャンク各1142+末尾1145・C(39,3)=9139）で掃引し、
+**P(39) established (witness-free)** として three-row-q4-m39plus-20261216 キットに
+出版した（治具は m38plus 出版版と byte-identical・exactly-once 分割は
+agg_m33plus.py が機械検査・fast は 2語エンジン単独・全13プロファイル手動分割実行と
+driver 内蔵 agg_m32plus 呼び出しエラーの手動補完を開示・ワークディレクトリは
+GitHub 出版版から再構築し較正を再実施）。
+観察: family は約55秒と大幅短縮・deep 計数は (m,Y) あたり約0.16-0.19M に低下。
+不確定幅は **40..68**（29幅）。
+
+### m=40（完了・three-row-q4-m40plus-20261216 として出版）
+
+2026-12-16（UTC）に 8 チャンク分割（7チャンク各1235+末尾1235・C(40,3)=9880）で掃引し、
+**P(40) established (witness-free)** として three-row-q4-m40plus-20261216 キットに
+出版した（治具は m39plus 出版版と byte-identical・exactly-once 分割は
+agg_m33plus.py が機械検査・fast は 2語エンジン単独・全13プロファイル手動分割実行
+〔重量プロファイルが単一bash呼び出しの300秒上限を超えたため nohup バックグラウンド
+2並列実行+テンポラリ検証後の追記に拡張〕と driver 内蔵 agg_m32plus 呼び出しの
+正常実行を開示・ワークディレクトリは GitHub 出版版から再構築し較正を再実施・
+先行claim commit ffc7b655・claim-before-measure）。
+観察: family は約45秒・deep 計数は (m,Y) あたり約0.09-0.11M に低下。
+fast の重量2プロファイルは各 ms≈315,000 と約3倍に急増。
+不確定幅は **41..68**（28幅）。
+
 ## 範囲と限界
 
 - 各幅の witness-free 判定は列挙閉包（family 構造完全探索 + fast circle-class 列挙 + lemma 算術キル）

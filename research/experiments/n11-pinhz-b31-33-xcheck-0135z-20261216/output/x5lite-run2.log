@@ -1,0 +1,88 @@
+PASS X5: walk done files==3268 | got 3268
+PASS X5: walk third files==3123 esc==13 | got 3123/13
+PASS X5: distinct marked rows==3180 | got 3180
+PASS X5: worklist rows==63758
+PASS X5: dup groups==3597 | got 3597
+PASS X5: open groups==32 | got 32
+PASS X5: open far rows==36 | got 36
+PASS X5: qualifying groups==22 | got 22
+PASS X5: qualifying far rows==23 | got 23
+PASS X5: 15M qualifying groups==15 | got 15
+PASS X5: 15M qualifying rows==15
+PASS X5: 30M qualifying groups==7 | got 7
+PASS X5: 30M qualifying rows==8
+PASS X5: exclusions==10 | got 10
+PASS X5: cross-cap partners=={740,1020,1033,1632,1749,1768,2037,2055} | got [740, 1020, 1033, 1632, 1749, 1768, 2037, 2055]
+PASS X5: gate-only partner==r634
+PASS X5: indef-third partner==r2026
+PASS X5: every 30M row more expensive than every 15M row | min30=16292851 max15=12486325
+PASS X5: top-6 cheapest 15M rows == b33 selection (rows+nodes) | got ['r15727@10493380', 'r22737@10603748', 'r40233@10645635', 'r20217@10679198', 'r60914@10738527', 'r20697@10890331']
+PASS X5: r15727 worklist key/legal/s5 | key=1152921504606982145:8 legal=88 s5=795081
+PASS X5: r15727 group partner==r991 size==2 cap==15M
+PASS X5: r15727 partner gate fields4-8 verbatim | got 88,0,15000000,1,10493380
+PASS X5: r15727 partner third A/B pair-identical, fields3-8,10- verbatim | got 5,88,88,1,12677765,6461258,1152921504606982145,8,clean,quads=95670,ttOverwrites=8483461,memoPower=22
+PASS X5: r15727 serving class 25359 UNSTAGED | dirs=[]
+PASS X5: r22737 worklist key/legal/s5 | key=1154047404513689604:85899345920 legal=86 s5=521085
+PASS X5: r22737 group partner==r1611 size==2 cap==15M
+PASS X5: r22737 partner gate fields4-8 verbatim | got 86,0,15000000,2,10603748
+PASS X5: r22737 partner third A/B pair-identical, fields3-8,10- verbatim | got 5,86,86,2,12458404,6766758,1154047404513689604,85899345920,clean,quads=95670,ttOverwrites=8264100,memoPower=22
+PASS X5: r22737 serving class 34848 UNSTAGED | dirs=[]
+PASS X5: r40233 worklist key/legal/s5 | key=1152921504875286532:16 legal=96 s5=704585
+PASS X5: r40233 group partner==r2020 size==2 cap==15M
+PASS X5: r40233 partner gate fields4-8 verbatim | got 96,0,15000000,2,10645635
+PASS X5: r40233 partner third A/B pair-identical, fields3-8,10- verbatim | got 5,96,96,2,12634108,6678877,1152921504875286532,16,clean,quads=95670,ttOverwrites=8439804,memoPower=22
+PASS X5: r40233 serving class 21857 UNSTAGED | dirs=[]
+PASS X5: r20217 worklist key/legal/s5 | key=1153202979583557888:17825792 legal=78 s5=521270
+PASS X5: r20217 group partner==r1614 size==2 cap==15M
+PASS X5: r20217 partner gate fields4-8 verbatim | got 78,0,15000000,2,10679198
+PASS X5: r20217 partner third A/B pair-identical, fields3-8,10- verbatim | got 5,78,78,2,12636200,7209186,1153202979583557888,17825792,clean,quads=95670,ttOverwrites=8441896,memoPower=22
+PASS X5: r20217 serving class 30541 UNSTAGED | dirs=[]
+PASS X5: r60914 worklist key/legal/s5 | key=1152921505143980032:1081344 legal=85 s5=903065
+PASS X5: r60914 group partner==r1066 size==2 cap==15M
+PASS X5: r60914 partner gate fields4-8 verbatim | got 85,0,15000000,1,10738527
+PASS X5: r60914 partner third A/B pair-identical, fields3-8,10- verbatim | got 5,85,85,1,12628072,6909762,1152921505143980032,1081344,clean,quads=95670,ttOverwrites=8433768,memoPower=22
+PASS X5: r60914 serving class 30564 UNSTAGED | dirs=[]
+PASS X5: r20697 worklist key/legal/s5 | key=1152921505160495105:32768 legal=88 s5=914090
+PASS X5: r20697 group partner==r734 size==2 cap==15M
+PASS X5: r20697 partner gate fields4-8 verbatim | got 88,0,15000000,2,10890331
+PASS X5: r20697 partner third A/B pair-identical, fields3-8,10- verbatim | got 5,88,88,2,12230220,6508297,1152921505160495105,32768,clean,quads=95670,ttOverwrites=8035916,memoPower=22
+PASS X5: r20697 serving class 31065 UNSTAGED | dirs=[]
+
+== qualifying 15M (ranked by partner gate nodes) ==
+r15727  partner r991   nodes=10493380  key=1152921504606982145:8 grp_size=2
+r22737  partner r1611  nodes=10603748  key=1154047404513689604:85899345920 grp_size=2
+r40233  partner r2020  nodes=10645635  key=1152921504875286532:16 grp_size=2
+r20217  partner r1614  nodes=10679198  key=1153202979583557888:17825792 grp_size=2
+r60914  partner r1066  nodes=10738527  key=1152921505143980032:1081344 grp_size=2
+r20697  partner r734   nodes=10890331  key=1152921505160495105:32768 grp_size=2
+r44301  partner r1037  nodes=11138285  key=1152921505143717888:1082368 grp_size=2
+r15854  partner r1011  nodes=11337927  key=1152921504607928320:67584 grp_size=2
+r48688  partner r1600  nodes=11526355  key=1155454779397243136:16777216 grp_size=2
+r61005  partner r742   nodes=11566423  key=1152921509455462400:32768 grp_size=2
+r9147   partner r1568  nodes=11579026  key=1153202979583557889:16777216 grp_size=2
+r11142  partner r1787  nodes=11598999  key=1152921779484819456:4100 grp_size=2
+r11371  partner r2234  nodes=11920289  key=1153484454560333824:2129920 grp_size=2
+r37658  partner r1047  nodes=12465228  key=1152921504640401408:2170880 grp_size=2
+r17382  partner r1511  nodes=12486325  key=5764607523042623488:33554434 grp_size=2
+== qualifying 30M ==
+r41097  partner r1654  nodes=16292851  key=1162210178838560768:16384 grp_size=3
+r57155  partner r1654  nodes=16292851  key=1162210178838560768:16384 grp_size=3
+r48689  partner r824   nodes=16470187  key=1152922058657628160:288 grp_size=2
+r57244  partner r992   nodes=16698884  key=1152921504609079296:8 grp_size=2
+r31481  partner r2067  nodes=17754847  key=1152921504673955840:66592 grp_size=2
+r37333  partner r732   nodes=20070635  key=1152921505160495108:32768 grp_size=2
+r44392  partner r2025  nodes=22643388  key=1152921504875810816:16 grp_size=2
+r59388  partner r1008  nodes=24702947  key=1170935903116464128:8 grp_size=2
+== excluded ==
+partner r634   cls=gate-only   key=1190357676509364256:0 far=r3338
+partner r740   cls=cross-cap   key=1152921505160503296:32768 far=r30418,r49628
+partner r1020  cls=cross-cap   key=1152956688978936832:2267742732288 far=r16166
+partner r1033  cls=cross-cap   key=1155173304957403136:1081344 far=r43784
+partner r1632  cls=cross-cap   key=1153202979583823872:16384 far=r8793
+partner r1749  cls=cross-cap   key=1155314041908887552:132 far=r39243,r56312
+partner r1768  cls=cross-cap   key=1155314076268625920:128 far=r27534,r39955
+partner r2026  cls=indef-third key=1152921504875548672:16 far=r30015
+partner r2037  cls=cross-cap   key=1152925902921797632:16 far=r36032
+partner r2055  cls=cross-cap   key=1152921504675004416:34359739392 far=r54199
+
+X5LITE3132_OK checks=49 BAD=0
