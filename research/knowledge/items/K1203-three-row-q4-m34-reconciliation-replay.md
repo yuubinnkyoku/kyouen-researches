@@ -95,3 +95,23 @@ K0351エンジン`q34_support_exclusion.cpp`（sha256 `6960331d…`）をNode.js
 - K1183/K1202/K0351/K0068/K0302の本文・statusは一切不変（relationsは本項側にのみ記述・逆リンクは生成器負担）。
 - 計算結果を全称定理として読み替えない。checked数・seconds数を勝敗として読まない。
 - Pの幅単調性は未証明のまま。**標準11×11空盤・二石root {49,60}/{59,60}・S2 {59,60}・class 1/2/4は本レーンと無関係でUNKNOWNのまま。**
+## 4. 追記 (2026-12-16): input-pins.md の sha256 転写誤記（erratum・アーティファクト無傷）
+
+K0351 mathcoreキットの第三者xcheck（1340z）の過程で、本項のartifactsの一つ
+`three-row-q4-k0351-replay-20261121/input-pins.md` の「全文 sha256」欄2件が
+12-hex prefixのあと崩れていることが発見された:
+
+- `q34_support_exclusion.cpp`: 記載 `6960331d30e5cfa2…75e141`
+  （正: `6960331d30e57c7d…ecb89e4a`・全文はxcheckキットのerratum参照）
+- `q34_exact_threshold.json`: 記載 `e08c4abaee256b2f…58959e4`
+  （正: `e08c4abaee25d0ed…49b1a71`）
+
+**本項の検証結論（45/45 bit-exact再生ほか）への影響はない**。指定HEAD
+`e9e3bea5` のthreshold JSONが現main実体とbyte-identical（sha256
+`e08c4aba…49b1a71`）であることをxcheckが確認しており、bit-exact照合が
+正しい実体に対して成立していたことは成果物自体が裏付ける。誤りはpin表の
+転写のみで、4つの切断prefix（3c5c9596cb16・2571cf0614d7・e970005b9f65・
+4259d15192c1）は正しく、本項本文の引用（8-hex prefix）は無傷。壊れた全文
+ハッシュがrepo内に存在するのは当該input-pins.mdの1箇所のみ（GitHub code
+search確認）。repo方針により歴史experimentディレクトリは書き換えず、本追記と
+xcheckキット `evidence/replay_pin_erratum.md` で記録する。status: verifiedは不変。

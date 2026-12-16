@@ -1,0 +1,14 @@
+# quotient 決定論証明書 — 3回実行の ms 除外本文比較 (2026-12-16, Node v22.23.5)
+
+quotient モード（k0351_quotient_check.js・出版監査キットのスクラッチコピーに
+quotient モードを追加した追試ツール）を m=24..31 で3回実行し、
+`,"ms":<数>` フィールドを除いた本文が3回とも byte-identical であることを確認した。
+
+```
+af42b85db8dd5f973cd2182db021cb8e  quotient_run1.stripped
+af42b85db8dd5f973cd2182db021cb8e  quotient_run2.stripped
+af42b85db8dd5f973cd2182db021cb8e  quotient_run3.stripped
+```
+
+生ファイル quotient_run{1,2,3}.jsonl は ms フィールドのみが異なる。
+比較方法は出版キットの決定論記録と同じ `re.sub(r',\"ms\":[0-9]+','',text)`。
