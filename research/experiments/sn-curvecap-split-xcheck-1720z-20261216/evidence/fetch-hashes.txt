@@ -1,0 +1,14 @@
+# X0 — fetch integrity (2026-12-16 17:2xZ, GitHub API get_file_contents)
+# git blob SHA: local sha1("blob <len>\0" + content) vs API-reported blob SHA
+scripts/sn_curvecap_split.js  local ef5e001f3abc3d8305a1b4e63fc98407fb20e6be  MATCH
+output/log.json               local 8f03be48ad09ee93fd55ef908e360dafb81a7b87  MATCH
+README.md                     local 134ddf398c5b021ee9715d86653ef984aecb1d55  MATCH
+MANIFEST-sha256               local ea5e1bbd9cba7a39006d6d44c352be1463e3ef49  MATCH
+K item (research/knowledge/items/K2535-curve-type-split-counting-bound.md)
+                              local 12e13604a6f7e7baf07a7051792f6bfd8fb5c182  MATCH
+# MANIFEST re-hash (sha256):
+#   scripts/sn_curvecap_split.js  0f7db2eb9e96a8165df7b17f4980890f85999d70dfc1ed6dc0f1375d87ff5772  MATCH
+#   output/log.json               396656f2bf7038ddeb5690c2d7ce6a78935d1051bd7b678adc69fc1772efcd4d  MATCH
+#   README.md                     ae8bfebe6ef0af4f6af18a27ad26af877e592d5e7af3f9dd412ed86d2d73ddfb  MATCH
+# Trailing-LF loss: none (all files end with \n; sha256 match against MANIFEST confirms byte-exactness).
+# X0 result: 4/4 blob SHA + 3/3 MANIFEST re-hash. No erratum at this layer.

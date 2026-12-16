@@ -1,0 +1,65 @@
+{
+ "checks": [
+  {
+   "name": "README-upset-table-29rows",
+   "pass": true,
+   "detail": "29 rows parsed"
+  },
+  {
+   "name": "README-k41-48-extension",
+   "pass": true,
+   "detail": "[3140, 3325, 3516, 3711, 3915, 4123, 4337, 4557]"
+  },
+  {
+   "name": "README-asymptotic-prose",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "README-B-constants",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "README-prim-2344",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "README-KP-spots",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "README-example-row-140-arith",
+   "pass": false,
+   "detail": "k=11: {'displayed': '18*137+147*116=19077', 'evaluates_to': 19518, 'lhs': 19589, 'displayed_total_correct': False}, k=12: {'displayed': '22*137+198*116=25718', 'evaluates_to': 25982, 'lhs': 19588, 'displayed_total_correct': False}, K_P(140)=119 claim: True (log MUT-1 K_P_n12=119)"
+  },
+  {
+   "name": "README-order-sync",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "README-k2478-cross-26",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "README-allpass-11checks",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "K-item-example-row-arith",
+   "pass": false,
+   "detail": "{'evaluates_to': 19518, 'displayed': 19077, 'correct': False}"
+  },
+  {
+   "name": "K-item-upset-table",
+   "pass": true,
+   "detail": "k=12..40 bold form, k=41..48 plain form; all 37 match log"
+  }
+ ],
+ "allPass": false
+}

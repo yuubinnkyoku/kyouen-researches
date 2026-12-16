@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "xr": "xr_k2535.py",
+  "session": "1720z long-lane xcheck of K2535",
+  "generated": "2026-12-16T17:30:14.678168Z"
+ },
+ "checks": {
+  "XR-CONST": {
+   "pi_le_355_113": true,
+   "pi_lo_ok": true,
+   "B_eq_product": true,
+   "sqrt2_bound": true,
+   "B_ge_pi_sqrt2": true,
+   "pi_hi": 3.141592653589793,
+   "B": 4.442889987853548,
+   "pass": true
+  },
+  "XR-PRIM": {
+   "n_prim": 2344,
+   "mobius_cross": 2344,
+   "expected_2344": true,
+   "pass": true
+  },
+  "XR-KP": {
+   "kp_script_eq_kp_true_all_n_17_10000": true,
+   "discrepancies": [],
+   "K_P_90": 89,
+   "K_P_140": 119,
+   "K_P_664": 335,
+   "K_P_2000": 698,
+   "spot_ok": true,
+   "kp_le_n_minus_1_for_n_ge_89_up_to_10000": true,
+   "min_boundary_gap": [
+    0.001959599885787484,
+    299,
+    198
+   ],
+   "pass": true
+  },
+  "XR-PP": {
+   "upset_k12_48_all_match": true,
+   "Nk_star": {
+    "12": 140,
+    "13": 175,
+    "14": 215,
+    "15": 258,
+    "16": 307,
+    "17": 359,
+    "18": 416,
+    "19": 478,
+    "20": 545,
+    "21": 615,
+    "22": 692,
+    "23": 774,
+    "24": 860,
+    "25": 952,
+    "26": 1049,
+    "27": 1151,
+    "28": 1257,
+    "29": 1369,
+    "30": 1486,
+    "31": 1609,
+    "32": 1737,
+    "33": 1870,
+    "34": 2009,
+    "35": 2153,
+    "36": 2304,
+    "37": 2459,
+    "38": 2621,
+    "39": 2788,
+    "40": 2962,
+    "41": 3140,
+    "42": 3325,
+    "43": 3516,
+    "44": 3711,
+    "45": 3915,
+    "46": 4123,
+    "47": 4337,
+    "48": 4557
+   },
+   "reduction_identity": true,
+   "k2533_cross_26rows": true,
+   "cross_mism": [],
+   "lbpp_ge_lbp_n_ge_89": true,
+   "lbpp_le_lbp_17_88": true,
+   "pass": true
+  },
+  "XR-EX": {
+   "K_P_140": 119,
+   "Rpp_140_11": 19518,
+   "displayed_products_140_11": "18*137 + 147*116",
+   "readme_total_140_11": 19077,
+   "readme_arithmetic_erratum": true,
+   "exclusion_11_holds": true,
+   "Rpp_140_12": 25982,
+   "readme_total_140_12": 25718,
+   "readme_arithmetic_erratum_12": true,
+   "non_exclusion_12_holds": true,
+   "LBpp_140": 12,
+   "LBp_140": 11,
+   "max_139": 11,
+   "decision_unchanged": true,
+   "pass": true
+  },
+  "XR-ASYMP": {
+   "rows": [
+    {
+     "n": 500,
+     "LBpp": 19,
+     "LBp": 16,
+     "ratio": 1.1875,
+     "n49": 1.1875
+    },
+    {
+     "n": 1000,
+     "LBpp": 25,
+     "LBp": 20,
+     "ratio": 1.25,
+     "n49": 1.1364
+    },
+    {
+     "n": 2000,
+     "LBpp": 33,
+     "LBp": 24,
+     "ratio": 1.375,
+     "n49": 1.1379
+    },
+    {
+     "n": 5000,
+     "LBpp": 49,
+     "LBp": 33,
+     "ratio": 1.4848,
+     "n49": 1.1136
+    },
+    {
+     "n": 10000,
+     "LBpp": 67,
+     "LBp": 41,
+     "ratio": 1.6341,
+     "n49": 1.1167
+    }
+   ],
+   "match_published": true,
+   "pass": true
+  },
+  "XR-CHAIN": {
+   "identity_holds": true,
+   "condition": "Sum <= R'' for all admissible (L,m) iff n >= m; with m <= maxCircle(n) the chain needs maxCircle(n) <= n",
+   "n4_K_P": 9,
+   "n4_Rpp_4": 14,
+   "n4_Sum_L0_m8": 20,
+   "n4_chain_fails": true,
+   "pass": true
+  }
+ },
+ "allPass": true
+}
