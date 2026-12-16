@@ -23,6 +23,9 @@ relations:
 - type: related
   target: K2520
   note: "K2520 の 27 直線 = GQ(2,4) の点という辞典に対し、本項は『27 直線が曲面全体を見るのはいつか』を答える。q=7 と 13 では見え、q=19 と 25 では 72・216 点を見落とす"
+- type: related
+  target: K2530
+  note: "K2530 は本項の q=5,8,11 の 31, 73, 133 が破綻ではなく q²+q+1 という族の最小値（m=0, t=1）であることを示した。本項の『式が成り立たない』は最小値の場合であって、公式の崩壊ではない。K2530 はまた t=6（q²+6q+1）が sixer を持つ曲面で起こらないこと、m が sixer の選び方によらないことを示す"
 artifacts:
 - path: research/experiments/w3q-fermat-eckardt-char-20261216/skeleton.py
   role: solver

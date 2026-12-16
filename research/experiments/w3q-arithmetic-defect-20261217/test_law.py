@@ -139,12 +139,27 @@ class Regressions(unittest.TestCase):
     def test_collinear_base_points_are_rejected(self):
         # Dropping the general-position filter made every six-rational-point
         # construction singular, because three collinear base points give a
-        # surface with a line of singularities.
+        # surface with a line of singularities.  Distinct-but-collinear is the
+        # case that matters: six *identical* points are already caught by the
+        # distinctness test, so a mutation that only drops the rank check would
+        # survive against identical points alone.
         F = gf(5)
         E = C.Ext(F, 1)
         p = pick(E, random.Random(1))
-        reps = [(E, p), (E, p), (E, p), (E, p), (E, p), (E, p)]
+        reps = [(E, p) for _ in range(6)]
         self.assertFalse(C.general_position(F, reps))
+
+        def pt(a, b, c):
+            return (E, (tuple([a]), tuple([b]), tuple([c])))
+
+        line = [pt(1, 0, 0), pt(0, 1, 0), pt(1, 1, 0)]
+        off = [pt(0, 0, 1), pt(1, 1, 1), pt(1, 2, 1)]
+        self.assertFalse(C.general_position(F, line + off),
+                         "three distinct collinear points must be rejected")
+        # found independently: this six-set has no collinear triple in PG(2,5)
+        general = [(1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 1), (1, 2, 3), (1, 3, 4)]
+        self.assertTrue(C.general_position(F, [pt(*v) for v in general]),
+                        "a general six-set must be accepted")
 
     def test_law_is_not_universal(self):
         # A surface with no Galois-stable sixer can fall below q^2+q+1; the
