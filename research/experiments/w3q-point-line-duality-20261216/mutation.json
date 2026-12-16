@@ -1,0 +1,90 @@
+{
+ "caught": 14,
+ "mutations": 15,
+ "rows": [
+  {
+   "detail": "",
+   "mutation": "critical-group-drops-one-factor",
+   "status": "caught"
+  },
+  {
+   "detail": "",
+   "mutation": "spanning-trees-not-the-product",
+   "status": "caught"
+  },
+  {
+   "detail": "",
+   "mutation": "group-key-keeps-the-units",
+   "status": "caught"
+  },
+  {
+   "detail": "",
+   "mutation": "laplacian-sign-flipped",
+   "status": "caught"
+  },
+  {
+   "detail": "",
+   "mutation": "reduced-keeps-the-vertex",
+   "status": "caught"
+  },
+  {
+   "detail": ".......................\n----------------------------------------------------------------------\nRan 23 tests in 1.156s\n\nOK\n",
+   "mutation": "connectivity-check-removed",
+   "status": "SURVIVED"
+  },
+  {
+   "detail": "",
+   "mutation": "line-graph-uses-the-point-graph",
+   "status": "caught"
+  },
+  {
+   "detail": "",
+   "mutation": "isospectral-always-true",
+   "status": "caught"
+  },
+  {
+   "detail": "",
+   "mutation": "charpoly-sign-flipped",
+   "status": "caught"
+  },
+  {
+   "detail": "",
+   "mutation": "charpoly-traces-dropped",
+   "status": "caught"
+  },
+  {
+   "detail": "",
+   "mutation": "orders-equal-always-true",
+   "status": "caught"
+  },
+  {
+   "detail": "",
+   "mutation": "groups-equal-always-true",
+   "status": "caught"
+  },
+  {
+   "detail": "",
+   "mutation": "primary-parts-ignore-multiplicity",
+   "status": "caught"
+  },
+  {
+   "detail": "",
+   "mutation": "parameters-skip-mu",
+   "status": "caught"
+  },
+  {
+   "detail": "",
+   "mutation": "incidence-graph-not-transposed",
+   "status": "caught"
+  }
+ ],
+ "subset": [
+  "test_duality.CriticalGroupBasics",
+  "test_duality.BoardFacts",
+  "test_duality.CharacteristicPolynomial",
+  "test_duality.TheTheorem"
+ ],
+ "survived": [
+  "connectivity-check-removed"
+ ]
+}

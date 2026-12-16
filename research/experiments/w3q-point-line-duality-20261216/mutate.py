@@ -18,14 +18,12 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 EXP = os.path.dirname(HERE)
-SIBLING = os.path.join(EXP, "_mut118_tmp")
+SIBLING = os.path.join(EXP, "_mut118_tmp_%d" % os.getpid())
 
 SUBSET = [
     "test_duality.CriticalGroupBasics",
+    "test_duality.BoardFacts",
     "test_duality.CharacteristicPolynomial",
-    "test_duality.BoardFacts.test_doily_reproduces_the_published_group",
-    "test_duality.BoardFacts.test_line_graph_is_the_dual_point_graph",
-    "test_duality.BoardFacts.test_incidence_graph_is_bipartite_and_connected",
     "test_duality.TheTheorem",
 ]
 
@@ -45,6 +43,9 @@ MUTATIONS = [
     ("reduced-keeps-the-vertex",
      "    return [[matrix[i][j] for j in range(n) if j != vertex] for i in range(n) if i != vertex]",
      "    return [[matrix[i][j] for j in range(n)] for i in range(n) if i != vertex]"),
+    # Equivalent: the length check below it also fires on a disconnected graph, so removing
+    # this guard changes nothing observable.  Kept to show the harness distinguishes an
+    # equivalent mutant from a gap.
     ("connectivity-check-removed",
      "    if not SP.is_connected([[j for j in range(n) if (i != j and adj[i] >> j & 1)]\n                            for i in range(n)], n):\n        raise ValueError(\"disconnected graph: the reduced Laplacian is singular\")",
      "    pass"),
@@ -104,9 +105,10 @@ def main():
             rows.append({"mutation": name, "status": "pattern-not-found"})
             print("%-38s pattern-not-found" % name)
             continue
-        if os.path.isdir(SIBLING):
-            shutil.rmtree(SIBLING)
-        os.makedirs(SIBLING)
+        # A previous run's directory can still be held open by the OS, so the working
+        # directory is unique per process and cleanup never fails a run.
+        shutil.rmtree(SIBLING, ignore_errors=True)
+        os.makedirs(SIBLING, exist_ok=True)
         with open(os.path.join(SIBLING, "duality.py"), "w", encoding="utf-8", newline="\n") as handle:
             handle.write(source.replace(old, new, 1))
         with open(os.path.join(SIBLING, "test_duality.py"), "w", encoding="utf-8", newline="\n") as handle:
@@ -116,8 +118,7 @@ def main():
         rows.append({"mutation": name, "status": "caught" if caught else "SURVIVED",
                      "detail": "" if caught else detail[-700:]})
         print("%-38s %s" % (name, "caught" if caught else "SURVIVED"), flush=True)
-    if os.path.isdir(SIBLING):
-        shutil.rmtree(SIBLING)
+    shutil.rmtree(SIBLING, ignore_errors=True)
     caught = sum(1 for row in rows if row["status"] == "caught")
     surviving = [row["mutation"] for row in rows if row["status"] == "SURVIVED"]
     summary = {"mutations": len(rows), "caught": caught, "survived": surviving,

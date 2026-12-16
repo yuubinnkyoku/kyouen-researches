@@ -22,7 +22,7 @@ def main():
     record = {"round": 118, "boards": {}, "gates": []}
     rows = []
     for name in DUA.BOARDS:
-        row = DUA.analyse(DUA.INC.board(name))
+        row = DUA.analyse(DUA.INC.board(name), with_bipartite=True)
         record["boards"][name] = row
         rows.append(row)
         print("%-9s v=%2d b=%2d  |K_p|=%s  |K_l|=%s  isospectral=%s  groups_equal=%s" %

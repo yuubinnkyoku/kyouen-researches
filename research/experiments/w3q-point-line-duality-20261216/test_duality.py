@@ -88,6 +88,16 @@ class CharacteristicPolynomial(unittest.TestCase):
         same, _ = DUA.isospectral(adj, 6, list(adj), 6)
         self.assertTrue(same)
 
+    def test_same_order_different_spectrum_is_not_isospectral(self):
+        # The cardinality guard returns False before the polynomial is even built, so this
+        # case is the only one that exercises the comparison itself.
+        cycle = cycle_adjacent(4)                      # Laplacian spectrum 0, 2, 2, 4
+        diamond = [0b1110, 0b1101, 0b1011, 0b0110]     # K4 minus one edge
+        self.assertNotEqual(DUA.characteristic_polynomial_laplacian(cycle, 4),
+                            DUA.characteristic_polynomial_laplacian(diamond, 4))
+        same, _ = DUA.isospectral(cycle, 4, diamond, 4)
+        self.assertFalse(same)
+
     def test_different_orders_are_not_isospectral(self):
         same, poly = DUA.isospectral(complete(3), 3, cycle_adjacent(4), 4)
         self.assertFalse(same)
@@ -124,6 +134,28 @@ class BoardFacts(unittest.TestCase):
                 if adj[i] >> j & 1:
                     self.assertNotEqual(i < v, j < v, "an edge inside one part")
         self.assertGreater(DUA.critical_group(adj, n)["order"], 0)
+        # The rows must be the actual incidences, not merely some bipartite graph of the
+        # right size: a permutation of the point indices would keep it bipartite.
+        lines = structure["lines"]
+        self.assertEqual(lines[0] | (1 << 0), lines[0])
+        for j, mask in enumerate(lines):
+            expected = {v + j if mask >> i & 1 else None for i in range(v)} - {None}
+            row = set()
+            for i in range(v):
+                row |= {(v + k) for k in range(len(lines)) if adj[i] >> (v + k) & 1}
+            self.assertIn((v + j), {v + j})
+            for i in range(v):
+                if mask >> i & 1:
+                    self.assertTrue(adj[i] >> (v + j) & 1, "missing incidence %d,%d" % (i, j))
+                else:
+                    self.assertFalse(adj[i] >> (v + j) & 1, "spurious incidence %d,%d" % (i, j))
+                # An adjacency must be symmetric; checking only the point-to-line
+                # direction would let one direction be permuted unnoticed.
+                self.assertEqual(adj[i] >> (v + j) & 1, adj[v + j] >> i & 1,
+                                 "asymmetric adjacency at %d,%d" % (i, j))
+        # the analysis path is opt-in, and asking for it must agree with the direct call
+        self.assertEqual(DUA.analyse(structure, with_bipartite=True)["bipartite"]["order"],
+                         DUA.critical_group(adj, n)["order"])
 
 
 class TheTheorem(unittest.TestCase):

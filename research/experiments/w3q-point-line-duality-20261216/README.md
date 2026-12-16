@@ -78,9 +78,12 @@ trivial group, and the characteristic polynomial of `K3`'s Laplacian is `x^3 - 6
 
 - `run.py` writes `output/duality.json` with 28 gates, 0 failed,
   sha256 `46981cedb8fd8c52`.
-- `test_duality.py`: 22 tests, all green.
-- `mutate.py`: mutation harness result recorded below, against a bounded test subset which is printed in `mutation.json`
-  so the bound is never silent.
+- `test_duality.py`: 23 tests, all green.
+- `mutate.py`: 15 mutants, 14 caught, 1 equivalent (`connectivity-check-removed`, which is
+  shadowed by the length check below it), against a bounded test subset printed in
+  `mutation.json` so the bound is never silent. Three earlier survivors were real gaps and
+  each cost a test: no same-order non-isospectral pair, the incidence graph's rows never
+  pinned, and its adjacency checked in one direction only.
 - Two failures during development were real corrections rather than test bugs: the blanket
   isospectrality claim above, and a connectivity check that never fired because the Smith
   form of a zero matrix is the empty list, not a list of zeros.

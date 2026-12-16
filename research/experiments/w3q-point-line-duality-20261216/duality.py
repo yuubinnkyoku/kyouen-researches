@@ -166,8 +166,12 @@ def isospectral(left_adj, left_n, right_adj, right_n):
 
 
 # ---------------------------------------------------------------------------- analyse
-def analyse(structure):
-    """Both sides of one quadrangle."""
+def analyse(structure, with_bipartite=False):
+    """Both sides of one quadrangle.
+
+    The incidence graph's critical group is opt-in: its reduced Laplacian is ``v + b - 1``
+    wide, which dominates the cost of everything else here, and almost no question needs it.
+    """
     s, t = structure["s"], structure["t"]
     v, b = structure["n"], len(structure["lines"])
     point_adj = adjacency(structure)
@@ -175,12 +179,14 @@ def analyse(structure):
     point = critical_group(point_adj, v)
     line = critical_group(line_adj, b)
     same_spectrum, poly = isospectral(point_adj, v, line_adj, b) if v == b else (False, None)
-    bip_adj, bip_n = incidence_graph(structure)
-    bipartite = critical_group(bip_adj, bip_n)
+    if with_bipartite:
+        bip_adj, bip_n = incidence_graph(structure)
+        bipartite = {"n": bip_n, **critical_group(bip_adj, bip_n)}
+    else:
+        bipartite = None
     return {
         "name": structure["name"], "s": s, "t": t, "v": v, "b": b,
-        "point": point, "line": line, "bipartite": {
-            "n": bip_n, **bipartite},
+        "point": point, "line": line, "bipartite": bipartite,
         "point_parameters": parameters(point_adj, v),
         "line_parameters": parameters(line_adj, b),
         "predicted_point_parameters": (v, s * (t + 1), s - 1, t + 1),
@@ -229,8 +235,9 @@ def gates(rows, published):
         add("%s: |K| agrees exactly when s = t" % tag,
             row["orders_equal"] == (row["s"] == row["t"]),
             row["orders_equal"], row["s"] == row["t"])
-        add("%s: incidence graph is connected (no zero invariant factor)" % tag,
-            row["bipartite"]["order"] > 0, row["bipartite"]["order"], ">0")
+        if row["bipartite"] is not None:
+            add("%s: incidence graph is connected (no zero invariant factor)" % tag,
+                row["bipartite"]["order"] > 0, row["bipartite"]["order"], ">0")
 
     for name, expected in published.items():
         if expected is None:
