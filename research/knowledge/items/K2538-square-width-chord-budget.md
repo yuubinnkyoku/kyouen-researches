@@ -171,3 +171,26 @@ research/experiments/circle-square-width-1745z-20261216/
 （scripts 1 点・output 1 点・README・MANIFEST-sha256・計 4 ファイル）。
 実行 `node scripts/circle_square_width_cap.js`（依存なし・決定論的・約 3.2 秒）。
 11 チェック allPass・3 回実行で内容一致（差分は meta.generated と各チェック ms のみ）。
+
+## 第三者検証（1720z xcheck・2026-12-16）— XCHECK1720Z_OK
+
+kit: research/experiments/circle-square-width-xcheck-1720z-20261216/
+（X0 blob SHA 4/4・X1 再実行 3 回 allPass=true・X2 README↔log.json 75 照合
+0 fail・XR 独立 Python 実装 97 PASS・MUT 外部変異 4/4 kill）。
+
+- 全数値主張（閾値 72・最小性 71・n₁=74・K_P^{(4)} spot 15 点・K_P^{(Barbier)}
+  spot 10 点・S×SQUARE 109・up-set 旧表/新表 37 行・決定行 3 本・census n=3..12
+  633,708 円・tightEq 790・prefixEq 9298・budgetTight 10・漸近 3 点）は独立実装で
+  再現・確定。
+- **erratum 1 件（CHK-CONSTS・π 下界定数）**: 「3.141592653589793240 ≤ π」は誤り
+  （真の π = 3.14159265358979323846…・違反約 1.54e-18）。出版 JS の atanBounds が
+  級数項を床取りし "lo" 部分和を保証下界として出力したことが原因。上界
+  3.141592653589793300 は正当。影響なし: 定理本体は π なし・Barbier 予算は正当上界
+  のみ使用・支配 4 < π√2 は正当下界で成立（マージン ≈ 0.44）。修正案: 下界を
+  3.141592653589793238 等に。
+- **XR 強化（補題A の全称化）**: P(k)/k は最小 k 個の原始ベクトル長の平均で
+  (k+1) 番目の要素 ≥ 既存の最大値 ≥ 平均 なので広義単調は全 k で証明できる。
+  これにより尾部論証（n > 2000）の機械検証域上限 k ≤ 3000 を超える範囲
+  （n > 3000）が厳密に閉じた。数値の変更なし。
+- census の prefixEq/tightEq 分類は XR では正確なマルチセット比較で実施し
+  出版の float 分類と完全一致（区間窓ケース 0・平方因子偶然一致なし）。

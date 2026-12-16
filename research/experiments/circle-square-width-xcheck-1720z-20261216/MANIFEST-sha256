@@ -1,0 +1,8 @@
+MANIFEST-sha256 — circle-square-width-xcheck-1720z-20261216
+kit: research/experiments/circle-square-width-xcheck-1720z-20261216/
+README.md: 56af4dd181cd449d165e5e960b126c5fe36b5bdad0a311d23e0ac20963357ca9
+evidence/fetch-hashes.md: 3ceee78061ad200d077ce2947a50b02b52b49a5ca9fb02af137ab9b8b677c959
+evidence/mutations.md: 86278903003c6a32de0ce9a200c47cf95df8d0bb0fb413f1ad7d88740ed51c3d
+output/xr-log.txt: 8f07e312a10e4f75ea428a9c22ade2258583e999f03daaa8506a2cf81a2ad273
+scripts/xr_k2538.py: 9cd24e35f40a883592749bee18094c4ecc2a756e80d87f6780051cb9c6969a29
+repro: X1 = node scripts/circle_square_width_cap.js (target kit) x3; XR = python3 scripts/xr_k2538.py fast|geo|census (97 PASS + 1 FAIL = erratum 1)
