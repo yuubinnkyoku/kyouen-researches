@@ -1,0 +1,7 @@
+PASS X5: walk 6471 lines = done 3300 + third 3155 + esc 13 + 3 r6687 variants | got 3300/3155/13 var=3 lines=6471
+PASS X5: distinct marked rows==3206 | got 3206
+PASS X5: walk byte-identical to the 0253z walk (no marker churn)
+PASS X5: b36 rows r16166/r36032/r54199 done, bank done+third.done | missing done=[]
+PASS X5: no regression - all 17 qualifying far rows still done | missing=[]
+PASS X5: open groups==7 far rows==10, partners == exclusions minus b36-closed {1020,2037,2055} | got 7/10 partners=[634, 740, 1033, 1632, 1749, 1768, 2026]
+X5B36_OK checks=6 BAD=0
