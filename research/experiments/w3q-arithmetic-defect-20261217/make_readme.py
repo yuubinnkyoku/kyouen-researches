@@ -71,6 +71,14 @@ def main():
         % (min(r["points"] for r in m["random_below_lower_bound"]),
            min(r["trace"] for r in m["random_below_lower_bound"])))
     add("曲面一般の下界ではなく、sixer 仮定の下でのみ成り立つ。")
+    w = m["t_minus_2_witness"]
+    add("")
+    add("下側の端は `q²+q+1` ではなく `(q−1)²` である。`F_%d` の 16 項の三次形式"
+        % w["q"])
+    add("（16 項、`run.py` の `TMINUS2`）が滑らかで `#X = %d = (q−1)²`、`t = %d` を"
+        % (w["points"], w["trace"]))
+    add("与える。これは `t = −2` の明示的な証人であり、`q²+q+1` が下界でないことの")
+    add("直接の反例でもある。")
     add("")
     add("## ゲート")
     add("")

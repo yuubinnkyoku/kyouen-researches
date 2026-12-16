@@ -111,6 +111,17 @@ class Constructions(unittest.TestCase):
         self.assertEqual(C.count_points(F, coeffs), C.lower_bound(5))
 
 
+class Bounds(unittest.TestCase):
+    def test_t_minus_2_witness(self):
+        # the sharp lower bound is (q-1)^2, attained by this explicit surface
+        from run import TMINUS2
+        F = gf(5)
+        coeffs = {e: F.mul(F.one, c) for e, c in TMINUS2.items()}
+        self.assertEqual(len(coeffs), 16)
+        self.assertEqual(C.count_points(F, coeffs), (5 - 1) ** 2)
+        self.assertTrue(C.is_smooth(F, coeffs, 1))
+
+
 class Regressions(unittest.TestCase):
     def test_zero_vector_must_not_be_divided(self):
         # The diagonal fast path counts vectors, including the zero vector; the

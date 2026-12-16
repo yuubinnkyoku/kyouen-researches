@@ -456,7 +456,7 @@
    "ok": true
   },
   {
-   "detail": "96 smooth surfaces",
+   "detail": "287 smooth surfaces",
    "gate": "random/count_is_1_mod_q",
    "ok": true
   },
@@ -472,7 +472,22 @@
   },
   {
    "detail": "t in [-1, 0, 1, 2, 3]",
-   "gate": "random/observed_traces",
+   "gate": "random/traces_inside_weyl_set",
+   "ok": true
+  },
+  {
+   "detail": "t=6 absent",
+   "gate": "random/never_t6",
+   "ok": true
+  },
+  {
+   "detail": "min t = -1 observed",
+   "gate": "random/traces_recorded",
+   "ok": true
+  },
+  {
+   "detail": "#X=16, (q-1)^2=16, smooth=True, t=-2",
+   "gate": "witness/t_minus_2_attains_q_minus_1_squared",
    "ok": true
   }
  ],
@@ -646,6 +661,101 @@
    "trace": 0
   },
   {
+   "points": 17,
+   "q": 4,
+   "trace": 0
+  },
+  {
+   "points": 17,
+   "q": 4,
+   "trace": 0
+  },
+  {
+   "points": 13,
+   "q": 4,
+   "trace": -1
+  },
+  {
+   "points": 17,
+   "q": 4,
+   "trace": 0
+  },
+  {
+   "points": 17,
+   "q": 4,
+   "trace": 0
+  },
+  {
+   "points": 17,
+   "q": 4,
+   "trace": 0
+  },
+  {
+   "points": 17,
+   "q": 4,
+   "trace": 0
+  },
+  {
+   "points": 17,
+   "q": 4,
+   "trace": 0
+  },
+  {
+   "points": 17,
+   "q": 4,
+   "trace": 0
+  },
+  {
+   "points": 13,
+   "q": 4,
+   "trace": -1
+  },
+  {
+   "points": 17,
+   "q": 4,
+   "trace": 0
+  },
+  {
+   "points": 13,
+   "q": 4,
+   "trace": -1
+  },
+  {
+   "points": 17,
+   "q": 4,
+   "trace": 0
+  },
+  {
+   "points": 17,
+   "q": 4,
+   "trace": 0
+  },
+  {
+   "points": 13,
+   "q": 4,
+   "trace": -1
+  },
+  {
+   "points": 17,
+   "q": 4,
+   "trace": 0
+  },
+  {
+   "points": 17,
+   "q": 4,
+   "trace": 0
+  },
+  {
+   "points": 26,
+   "q": 5,
+   "trace": 0
+  },
+  {
+   "points": 26,
+   "q": 5,
+   "trace": 0
+  },
+  {
    "points": 26,
    "q": 5,
    "trace": 0
@@ -666,6 +776,21 @@
    "trace": 0
   },
   {
+   "points": 26,
+   "q": 5,
+   "trace": 0
+  },
+  {
+   "points": 26,
+   "q": 5,
+   "trace": 0
+  },
+  {
+   "points": 21,
+   "q": 5,
+   "trace": -1
+  },
+  {
    "points": 21,
    "q": 5,
    "trace": -1
@@ -681,6 +806,71 @@
    "trace": 0
   },
   {
+   "points": 26,
+   "q": 5,
+   "trace": 0
+  },
+  {
+   "points": 21,
+   "q": 5,
+   "trace": -1
+  },
+  {
+   "points": 26,
+   "q": 5,
+   "trace": 0
+  },
+  {
+   "points": 21,
+   "q": 5,
+   "trace": -1
+  },
+  {
+   "points": 26,
+   "q": 5,
+   "trace": 0
+  },
+  {
+   "points": 26,
+   "q": 5,
+   "trace": 0
+  },
+  {
+   "points": 26,
+   "q": 5,
+   "trace": 0
+  },
+  {
+   "points": 26,
+   "q": 5,
+   "trace": 0
+  },
+  {
+   "points": 26,
+   "q": 5,
+   "trace": 0
+  },
+  {
+   "points": 26,
+   "q": 5,
+   "trace": 0
+  },
+  {
+   "points": 26,
+   "q": 5,
+   "trace": 0
+  },
+  {
+   "points": 26,
+   "q": 5,
+   "trace": 0
+  },
+  {
+   "points": 26,
+   "q": 5,
+   "trace": 0
+  },
+  {
    "points": 43,
    "q": 7,
    "trace": -1
@@ -716,9 +906,119 @@
    "trace": 0
   },
   {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
    "points": 43,
    "q": 7,
    "trace": -1
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
+   "points": 43,
+   "q": 7,
+   "trace": -1
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
+   "points": 43,
+   "q": 7,
+   "trace": -1
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
+  },
+  {
+   "points": 50,
+   "q": 7,
+   "trace": 0
   },
   {
    "points": 50,
@@ -755,5 +1055,12 @@
   1,
   2,
   3
- ]
+ ],
+ "t_minus_2_witness": {
+  "points": 16,
+  "q": 5,
+  "smooth": true,
+  "terms": 16,
+  "trace": -2
+ }
 }

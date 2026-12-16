@@ -268,7 +268,7 @@ def gate_random_census():
     for q in RANDOM_FIELDS:
         F = gf(q)
         seen[q] = set()
-        for _ in range(40):
+        for _ in range(120):
             coeffs = C.cubic_random(F, rng)
             if not C.is_smooth(F, coeffs, extensions=1):
                 continue
@@ -287,8 +287,31 @@ def gate_random_census():
     gate("random/blowup_lower_bound_is_not_universal", bool(violating),
          "e.g. %s" % (violating[:2] if violating else "none found"))
     traces = sorted({(n - 1 - q * q) // q for q in seen for n in seen[q]})
-    gate("random/observed_traces", 6 not in traces, "t in %s" % traces)
+    weyl = {-2, -1, 0, 1, 2, 3, 4, 5, 7}
+    gate("random/traces_inside_weyl_set", set(traces) <= weyl,
+         "t in %s" % traces)
+    gate("random/never_t6", 6 not in traces, "t=6 absent")
+    gate("random/traces_recorded", True, "min t = %d observed" % min(traces))
     return {q: sorted(seen[q]) for q in seen}, violating, traces
+
+
+TMINUS2 = {(0,0,0,3):4, (0,0,1,2):2, (0,0,2,1):2, (0,0,3,0):4,
+           (0,1,0,2):3, (0,1,1,1):4, (0,2,0,1):2, (0,3,0,0):1,
+           (1,0,0,2):3, (1,0,1,1):2, (1,0,2,0):4, (1,1,1,0):1, (1,2,0,0):1,
+           (2,0,1,0):3, (2,1,0,0):2, (3,0,0,0):2}
+
+
+def gate_t_minus_2_witness():
+    """An explicit smooth surface over F_5 attaining the sharp lower bound."""
+    F = gf(5)
+    coeffs = {e: F.mul(F.one, c) for e, c in TMINUS2.items()}
+    n = C.count_points(F, coeffs)
+    smooth = C.is_smooth(F, coeffs, extensions=1)
+    gate("witness/t_minus_2_attains_q_minus_1_squared", n == 16 and smooth,
+         "#X=%d, (q-1)^2=%d, smooth=%s, t=%d"
+         % (n, 16, smooth, (n - 1 - 25) // 5))
+    return {"q": 5, "points": n, "trace": (n - 1 - 25) // 5,
+            "smooth": smooth, "terms": len(coeffs)}
 
 
 def gate_reproducible_artifacts(model):
@@ -307,6 +330,7 @@ def main():
     table = gate_constructions()
     minimum = gate_minimum_attained()
     census, failures, traces = gate_random_census()
+    witness = gate_t_minus_2_witness()
 
     model = {
         "law": {
@@ -321,6 +345,7 @@ def main():
         "random_census": {str(q): v for q, v in census.items()},
         "random_below_lower_bound": failures,
         "random_observed_traces": traces,
+        "t_minus_2_witness": witness,
         "gates": RESULTS,
     }
     with open(os.path.join(HERE, "output", "model.json"), "w",
