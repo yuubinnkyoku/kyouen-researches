@@ -238,3 +238,51 @@ research/experiments/circle-square-corner-chop-1815z-20261216/
   （実効タイトの初例）。K2538 の n=2 反例クラスは「m ≥ 5 円」限定で構造的に
   到達不能（n=2 の盤に m ≥ 5 円は存在しない）。
 - 11×11 空盤は UNKNOWN（不変）・verdicts 不消費。
+
+
+## 追記 3（2026-12-16 1815Z・第三者検証・第三 vantage・XCHECK1815Z_K2539_OK・erratum 1 件〔新規〕）
+
+本 kit の第三者 xcheck を**独立実装の第三 vantage** として実施した
+（`research/experiments/circle-corner-chop-xcheck-1815z-20261216/`・10 ファイル）。
+1830z セッションによる第二 vantage
+（`circle-corner-chop-xcheck-1830z-20261216/`・XCHECK1830Z_OK）との重複は開示。
+重複層（X0/X1/XR・cap 方向）はすべて一致。本 vantage 独自の新規成果は
+erratum 1 件と読み解き注記 1 件。
+
+- **X0（現行版）**: git blob SHA 4/4・sha256 3/3 vs 現行 MANIFEST
+  （e8128744 修正後の script ea8bb711・log e0766c25・README ac6e0a6f）。
+- **X1**: 現行 script 3 回再実行 rc=0 ×3・allPass=true checks=11・現行出版 log.json
+  （generated 18:29:21Z）と 3 回とも内容一致（差分は generated/totalMs/ms のみ）。
+- **XR**: 独立 Python 6/6 PASS・3 回 byte-identical（sha256 b4639830…）。
+  閾値 71（マージン 0.534581016642・ホネスティ 1.296370878133）・n₁=73・
+  [71,2000] 二精度・尾部比 21.552372418・**感度帯端点を厳密確定
+  (0.636987610809, 2.467939505654]**（端点 ±1 unit 切替確認・K2540 item の
+  d_hi と一致）・KP5 spot 11/11・KP5 ≤ KP4 [17,10000]・chain [68,5000]・
+  S×CHOP 108（1.054308796907/0.776643097831）・LB'''' up-set 37 行
+  （改善 4 行 22→658/24→817/27→1095/28→1197 + 33 行一致・線形走査）・
+  決定行全整数（17628/23452/17610）・census 構造（4 隅円 10・3 隅以上はそれのみ・
+  4 隅円以外 633,698 円すべて切り取り予算内・m ≥ 5 円 7,966 すべて隅 ≤ 2）・
+  切り取り周長恒等式 464 ケース（独自 Sutherland–Hodgman・最大差 1.421e-14）。
+- **cap 方向（K2538 xcheck が残した論点の独立閉鎖・1830z 独自層2 と同一結論）**:
+  KP5 の P_hi/P_lo convention 不一致は [3,10000] で 0 件・n=2 は 4 隅円で
+  m ≥ 5 限定の系 1 の外・[3,16] census 両 convention 整合。
+  **K2538 erratum 2（n=2 反例）は K2539 に影響しない**。
+- **erratum（新規・表示のみ・1830z xcheck も未指摘）**: 本 item・README の
+  「最小性 P_hi(72) = 285.193964284036」は **P_lo(72) の文字列**。
+  正しい kit convention 値は **P_hi(72) = 285.193964284108**（= P_lo(72) + 72 units）。
+  kit 自身のホネスティ 1.634467088441 は正しい P_hi と整合（内部演算は正しく
+  表示のみの転写誤り・最小性主張は両値で成立・影響なし）。
+  修正判断は chain-owner（追記 1 の chopDeficit 表示 erratum と同クラス）。
+- **読み解き注記**: KP4(72) = 71（系 1 の「KP4(n) < 72」は 71 を意味する・
+  KP5(72) = 71 と同値）。
+- **own-bug 4 件（発見・修正・開示）**: ①SH 交点二分法の入り端 t=1 誤収束
+  （恒等式が自然検出）→厳密線交点に修正 ②ケース数 435 vs 464（空 mask 数え漏れ）
+  ③感度帯上端初回値 2.467939505584 は kit 表示 P_hi(70) を P_lo(70) と誤用
+  （正しく 2.467939505654）——erratum 発見のきっかけ ④KP4(72) 初回期待値 72 は
+  系 1「< 72」の誤読（正しく 71）。
+- **fetch タイミング教訓**: 検証中に e8128744（in-place 表示修正）が push され
+  修正前 MANIFEST と修正後 script をまたいで fetch。一見不整合に見えたが
+  コミット済み状態は一貫・再 fetch で解消。並走活発時間帯は結論前に全ファイル再 fetch。
+- X2（外部変異）は本 vantage では未実施（1830z が 6 kill + 1 benign 出版済み・開示）。
+- check.py / build.py 未実施（repo checkout なし・慣例開示）。
+- **11×11 空盤は UNKNOWN（不変）**・verdicts 不消費。
