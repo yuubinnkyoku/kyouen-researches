@@ -156,3 +156,55 @@ checks, REDErive10237_OK, 3x byte-identical):
 
 Mutation: corrupting pin_run1's PASS line on a scratch copy is detected
 (MUT-L, rc=1).
+
+## Addendum 2 (same session): lane10237.log census + restart forensics; 1330z-kit README provenance erratum
+
+Six checks appended to `scripts/rederive_10237.py` (92 -> 98 checks,
+REDErive10237_OK, 3x byte-identical), resolving the line-count residual
+the parent xcheck left open (38 gate lines vs 40 START lines):
+
+- R8f census: the published lane10237.log is exactly 162 lines =
+  2 LANE10237_START banners + 42 SKIP + 40 START + 38 gate + 39 third
+  + 1 LANE10237_DONE; 0 unclassified lines.
+- R8g the 40 START lines cover exactly the 39 unique rows r3077..r3115,
+  with r3085 started twice (resume-1 + resume-2 restart).
+- R8h gate lines exist for exactly 38 of those 39 rows; the sole gap is
+  r3077.
+- R8i **r3077's gate 4-pass predates the log**: its in-log window
+  (START 13:20:42 -> third 13:21:03 = 21 s) fits the third A+B walls
+  (9.62 + 10.01 s) but cannot fit the gate wall sum (18+22+20+13 =
+  73 s). The gate was computed by the 1105z original launch (died
+  ~11:50Z), whose log segment is not in the published file; resume-1
+  silently skipped the existing gate raws (hence no gate log line) and
+  ran only the third pair. The 38-vs-39 residual is fully resolved
+  with no contradiction to any raw.
+- R8j r3085 resume-1: gate window 109 s fits the gate wall sum 96 s;
+  gate line 13:32:09 + third.A wall 40.86 s = 13:32:49.9Z, matching
+  the 1330z README's disclosed resume-1 stall onset ~13:32:50Z to the
+  second (third.A completed exactly at the stall; resume-2's relaunch
+  13:56:51Z then matches the "23+ min zero-write" disclosure).
+- R8k r3085 resume-2 restart re-ran third.B only (window 41 s ~= B wall
+  41.24 s; A kept from resume-1, A+B 82.1 s excluded) - the same
+  silent gate-skip behavior, and B is the "~41 s pass" of the
+  zero-write disclosure.
+- Mutations: MUT-M (delete r3085's resume-2 third log line) detected
+  rc=1 BAD=4 (R8c/R8f/R8j/R8k); MUT-N (r3077 third timestamp +60 s)
+  detected rc=1 BAD=1 (R8i).
+
+**Erratum (1330z kit README, Files section)**: "lane10237.log (full,
+incl. all 3 launches and LANE10237_DONE)" - the published file contains
+only 2 of the 3 launches (1250z resume-1 13:20:40Z, 1330z resume-2
+13:56:51Z); the 1105z original launch's segment is absent (the file
+begins at resume-1's banner). The "42 SKIP (done) guard lines across
+the 3 launches" count remains correct as written (17 resume-1 + 25
+resume-2; the original, starting at r3060, wrote no SKIP lines).
+Impact: provenance description only - every raw (incl. r3060..r3077,
+whose only in-log trace is the SKIP guard lines) was re-derived
+byte-exact in the parent xcheck; verdicts untouched; 11x11 UNKNOWN.
+Recorded here as a third-party erratum; the 1330z kit's own files are
+left untouched (chain-owner judgment).
+
+Cosmetic disclosure (own kit): `output/mutation-log.txt` as published
+in the parent push contains the X5 mutation section twice (first
+XMUT1 block empty, then the full XMUT1-3 set; an assembly artifact of
+the parent session). Detections unchanged; left as published.
