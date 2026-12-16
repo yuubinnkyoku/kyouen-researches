@@ -99,11 +99,43 @@ read-only stage (LANE path diff only; the lane itself untouched):
 ## 3. Row shape notes
 
 - **win=0 loss=56**: every row resolved LOSS(2) at the gate; zero
-  30M escalations, zero INDET@15M rows, zero INDEF rows (indef=0).
-  Uniform-loss lane shape (contrast: 8247 had win=4 incl. two 30M
-  escalation rows).
+  gate-side 30M escalations, zero gate INDET@15M rows, zero INDEF rows
+  (indef=0). Uniform-loss lane shape (contrast: 8247 had win=4 incl.
+  two 30M escalation rows).
+- **r3099 is the one third-side cross-cap row** (ERRATUM vs the first
+  push of this README, whose "zero 30M escalations" prose covered the
+  gate side only): gate decisive 2 @13,006,842 @15M; third 15M INDET
+  (runlimit:cap @15,000,001) -> third pair node-identical at 30M
+  result=2 @15,200,811 (cross-cap two-impl agree). The data layer was
+  always correct (`output/results-gate-10237.csv` row 3099:
+  cap=15000000 verdict=2 nodes=13006842 third_cap=30000000
+  third_nodes=15200811 pair=identical); only this prose note was
+  incomplete. Independently documented in the parallel 1330z harvest
+  kit README (same values).
 - Heaviest row: r3087 (the backward-pin row: gate 2 @6,064,545 +
   third 2 @6,931,559).
+
+## 3a. Cross-kit validation vs the parallel 1330z harvest (disclosed)
+
+A parallel session (1330z, the lane's resume-2 owner) also harvested
+this lane (claim 4011f44e 14:41:19Z, 27s after this session's claim
+3b4e2515 14:40:52Z; kit `n11-223rd-lane-harvest-1330z-20261216`).
+Both kits derive from the same lane raws with the same template
+lineage, fully independently. **All three consolidate transcripts are
+byte-identical across the two kits** (this kit's sha256 = the 1330z
+kit's recorded sha256): raw-gate-passes 2d2e59fc... (896 lines),
+raw-third b95de8a5... (113), raw-k18cal da1d127c... (9). Assemble
+tallies agree exactly (56/56, win=0 loss=56 indef=0, two_impl 56/56
+agree, BAD=0; k18cal pins 2 @2,794,769 gate / 2 @3,206,199 third).
+Two independent harvest sessions producing byte-identical published
+artifacts is a strong cross-validation of the harvest pipeline and
+the lane raws. Dup-structure prose differs in framing (this kit: 6
+forward qualifying incl. r18018, machine-checked in the X5 layer;
+the 1330z kit: 5 forward + r3087/r3101 as "backward leftovers" for
+chain-owner judgment) — the underlying dup groups are identical
+(7 cross dups total: r3087=r1515 discharged, 6 forward), and the
+1330z session's own farrow6 claim (289a1083) covers all 6 far rows
+incl. r18018, consistent with this kit's classification.
 
 ## 4. Environment notes (disclosed)
 
