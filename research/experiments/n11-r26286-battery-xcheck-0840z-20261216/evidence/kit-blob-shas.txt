@@ -1,0 +1,30 @@
+# X0 + transport: r26286 battery kit verification (0840z xcheck session, 2026-12-16)
+#
+# Kit under check: research/experiments/n11-r26286-duppin-side-0910z-20261216
+# (23 files, claim f1d02e9e 09:27:51Z, kit complete 09:35:35Z incl. 4 empty .err).
+#
+# X0 (fetched files, sha256 vs the kit's own MANIFEST-sha256):
+#   README.md                    git blob ff1a5ff0763e..  sha256 5d0c7a53.. MATCH
+#   evidence/pin-comparison.txt   git blob f2abfb958e63..  sha256 6e829e67.. MATCH
+#   scripts/r26286_battery.sh    git blob a9e00c658322..  sha256 367a04ba.. MATCH
+#   scripts/x5_empty_closeout.py git blob a6de6f724139..  sha256 0f903671.. MATCH
+#   output/x5empty_run1.log      git blob 6cacbce7e3c5..  sha256 f96f7e58.. MATCH
+#   (x5empty_run2/3.log: kit MANIFEST pins same sha256 as run1; this session's
+#    own 3x runs reproduce run1's sha256 exactly)
+#
+# X-TRANSPORT (kit output/ vs the mount bank, git blob SHA, no fetch needed):
+#   input.csv   a5a17c441669 == bank   measure.log ac37bf9b9389 == bank
+#   pp1..4.out  0a9f50ab3890 == bank (all four identical)
+#   r26286.done 43e409fc206d == bank  third.A 9a5e7222020a == bank
+#   third.B 7a9a59a62126 == bank      third.done 076a51dad026 == bank
+#   pp1..4.err  e69de29bb2d1 (git empty blob) == bank 0B files
+#   -> all 17 kit output files byte-identical to the mount bank (14 files,
+#      4 err are 0B). MANIFEST sha256 entries for these files also re-hashed
+#      from the bank copies: input 69a69bdc.. measure 3e028eaa.. pp1 4b563163..
+#      done c2065d9b.. thirdA 7d49ddd9.. thirdB 570098aa.. thirddone cf46add3..
+#      ALL MATCH.
+#
+# X0 RESULT: 5/5 fetched files MATCH, 17/17 output files transport-verified,
+# 0 mismatches. The only kit file not covered file-by-file is
+# evidence/walk-index-0930z.txt (336,889B) — covered by exact reconstruction,
+# see evidence/walk-index-reconstruction.txt.

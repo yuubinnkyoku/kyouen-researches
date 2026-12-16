@@ -1,0 +1,33 @@
+# X5: walk-index-0930z.txt exact reconstruction (0840z xcheck session)
+#
+# The kit's scripts/x5_empty_closeout.py reads <script dir>/walk-index-0930z.txt
+# (their whole-mount marker walk at 09:30Z, 6,690 lines). Instead of fetching
+# the 336,889-byte file, it was reconstructed byte-exactly from primary
+# sources:
+#
+#   base:  this session's own independently taken walk at 09:16Z
+#          (published as evidence/walk-index-harvest.txt in
+#          n11-185th-lane-x5harvest-addendum-0840z-20261216; 6,688 lines;
+#          sha256 eac37001d6cf65ba08d02faefb92308602f996af8967346062e98fbf4b09df93,
+#          git blob 818d8b0cfe525e025fe82df5784d6cb4ba4ed8fa)
+#   plus:  the 2 markers created between the two walks
+#          ./_n11-r26286-duppin-side-0910z-20261216-bank/r26286.done
+#          ./_n11-r26286-duppin-side-0910z-20261216-bank/r26286.third.done
+#   merge: sort
+#
+#   result: 6,690 lines,
+#   sha256  59f37e45fa3ffbe2b0e5f2c409b90fb428ce1dc9d46b7142d7eac4f1c994d647
+#   == the kit MANIFEST-sha256 entry for evidence/walk-index-0930z.txt EXACTLY.
+#
+# Conclusion: their walk index is byte-identical to the reconstruction, i.e.
+# the mount marker set at 09:30Z was exactly the 09:16Z set plus the r26286
+# bank's 2 markers (no other lane added markers in between). Running their
+# x5_empty_closeout.py against the reconstruction is therefore equivalent to
+# a run against their own file; done 3x, all byte-identical to their published
+# x5empty_run1.log (sha256 f96f7e58...):
+#   X5HARVEST_OK checks=41 BAD=0
+#   PRE-HARVEST OPEN SET {r634 far r3338, r2026 far r30015}: FULLY DISCHARGED
+#   POST-BATTERY FORWARD-SIDE OPEN SET: EMPTY (r26286 measured, pin reproduced)
+#
+# Reconstruction re-verified twice (before and after a container reset at
+# ~09:44Z; identical sha256 both times).

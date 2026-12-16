@@ -115,3 +115,135 @@ SHA verified 21/21 non-empty + 4 empty .err MANIFEST-covered).
   UNKNOWN (unchanged).** check.py/build.py not run (no repo
   checkout; n11-lane convention). PC unreachable (scheduled task);
   mount used read-only.
+
+## Harvest-kit third-party xcheck (same 0840z session, ~09:38-09:55Z)
+
+The 0910z session published the harvest kit
+(research/experiments/n11-185th-lane-harvest-0910z-20261216, 25 files,
+09:24-09:25Z). This session performed an independent third-party xcheck
+from a different vantage and published it as
+research/experiments/n11-185th-lane-harvest-xcheck-0840z-20261216
+(24 files, commits 45244f72 / 6daf0fa3 / ae7a15a0; fetch-back 24/24
+git blob SHA match):
+
+- X0: all 15 fetchable kit files sha256-verified against the kit's own
+  MANIFEST (15/15 MATCH; git blob SHAs recorded in evidence).
+- X1: all 4 script families re-run 3x on an independent stage (fresh
+  copy of the mount lane input/+output/ at /tmp/h14102, 863 files,
+  one-line LANE path diff for the two stage scripts; pincheck and
+  x5harvest byte-unmodified): assemble stdout f560d9f9 BAD=0 (56/56,
+  win=14 loss=40 indef=2 [r3310,r3326], two_impl 52/52) with
+  re-derived CSV abbe78df / report 68bcaf27 byte-identical to the kit
+  AND to the driver's own final assemble on the mount; pincheck
+  d9fe01fc PASS=7 BAD=0; consolidate ea421346; x5harvest 84b95ef9
+  X5HARVEST_OK checks=36 BAD=0. All byte-identical to the kit's
+  published run1 logs.
+- X2: raw transcripts re-derived from scratch on the stage: raw-gate-
+  passes 1,104 lines a0d7ae53, raw-third 128 lines 04123ddd, raw-k18cal
+  9 lines 8ae5daf9 — all sha256 MATCH vs the kit MANIFEST.
+- X3: claim ordering verified via API: lane DONE 09:09:52Z < harvest
+  claim af0d248f 09:13:52Z < kit publication 09:24Z
+  (claim-before-measure holds).
+- X5: the kit's walk-index-0913z.txt is sha256-equal (eac37001) to
+  this session's own walk (git blob 818d8b0c), so their 36-check
+  closeout re-run against it is equivalent; their results agree
+  line-by-line with this session's own 28-check addendum on every
+  shared fact (open set == r26286 vs partner r3293 only, qualifying 1
+  @15M, exclusions 0, r634/r2026 groups closed).
+
+Parallel-run note: the r26286 duppin-side obligation born with this
+lane was claimed by the 0910z session (f1d02e9e 09:27:51Z) and its
+battery kit published (n11-r26286-duppin-side-0910z-20261216, 23
+files, complete 09:35:35Z); this session did not touch it. The 0855z
+session also published corroborations (X5CURRENT0920 kit 09:32:30Z,
+provenance + transcript cross-check addenda 09:33-09:35Z) — different
+vantage, consistent results.
+
+Epistemic status unchanged: 11x11 empty board UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+chain-owner-only; r3294/r3333 gate-decisive/third-INDEF escalation
+(40M, b41 precedent) and r3310/r3326 complete-INDEF remain chain-owner
+calls. check.py/build.py not run (no repo checkout; n11-lane
+convention). PC unreachable (scheduled task); mount used read-only.
+
+## r26286 battery third-party xcheck + fresh re-measure (same 0840z session, ~09:44-10:00Z)
+
+The 0910z session also measured far row r26286 (the only live post-b33
+forward-side obligation, born with this lane's own r3293 measurement) and
+published the battery kit (n11-r26286-duppin-side-0910z-20261216, 23 files,
+claim f1d02e9e 09:27:51Z). This session xchecked it from a different vantage
+and published research/experiments/n11-r26286-battery-xcheck-0840z-20261216
+(24 files, commits dba4e313 / ce5e368c / f6aac1da; fetch-back 24/24 git
+blob SHA match):
+
+- X0: 5 fetched non-output files sha256-verified vs the kit MANIFEST
+  (5/5 MATCH); all 17 kit output files transport-verified byte-identical
+  to the mount bank via git blob SHA (no fetch needed).
+- X2: field-level pin comparison vs partner r3293's lane raws:
+  gate 4/4 node-exact 88,0,15000000,2,3694271; third pair node-identical
+  2 @4,296,829 with ALL internal counters equal (quads=95670,
+  ttOverwrites=454819, memoPower=22, memo hits 2,345,023); done/third.done
+  equal; worklist dup confirmed. Zero deviations.
+- X3: claim ordering PASS (f1d02e9e 09:27:51Z < START 09:28:10Z).
+- X5: their walk-index-0930z.txt reconstructed byte-exactly from this
+  session's own 09:16Z walk + the 2 bank markers (6,690 lines, sha256
+  59f37e45... == their MANIFEST entry exactly); their x5_empty_closeout.py
+  (byte-unmodified) run 3x against it: X5HARVEST_OK checks=41 BAD=0, all
+  byte-identical to their published run1 log. Post-battery forward-side
+  open set: EMPTY.
+- X-REMEASURE: a fresh-cold THIRD independent measurement of r26286
+  (binaries byte-identical to the lane originals, pins verified; scratch
+  dir, the 0910z mount bank never touched; 55s) reproduced the pin
+  EXACTLY: gate 4/4 node-exact -> done [2 3694271 15000000]; third pair
+  node-identical -> [2 4296829 15000000 pair-identical]. The r3293 pin is
+  now reproduced at three independent vantages with zero deviation.
+
+Mortality note: a Koyeb remote-command failure reset the container at
+~09:44Z mid-preparation (first re-measure attempt never started; /tmp
+wiped; /home/user work dirs, mount and toolchain intact). The re-measure
+was rerun cleanly after the reset; the walk reconstruction was re-verified
+identical before and after.
+
+Epistemic status unchanged: 11x11 empty board UNKNOWN; result=2 is a
+per-row df-pn gate result, NOT a board verdict; verdicts NOT consumed;
+WIN/LOSS adjudication chain-owner only. Post-b33 forward-side obligation
+set: EMPTY (new obligations only born by future first measurements,
+r1717 mechanism).
+
+## Backward-side dup inventory (same 0840z session, ~09:51-10:05Z)
+
+With the forward side EMPTY, the remaining structural leftovers are the
+backward-side dup groups observed (not enumerated) by the 0910z session.
+This session derived the complete machine-verified inventory from
+primary sources (pinned worklist + walk index + .done/.third.done raws)
+and published it as
+research/experiments/n11-backward-dup-inventory-0840z-20261216/
+(8 files, commit e874bc4b, fetch-back 8/8 git blob SHA match):
+
+- BACKWARD_INVENTORY_OK checks=25 BAD=0, 3 runs byte-identical
+  (sha256 2cbd9327...).
+- Partition of the 3,597 dup groups: forward leftovers 0/0 (consistent
+  with x5 EMPTY), closed (all measured) 309, no-measured-member 3,270,
+  backward leftovers exactly 18 groups / 18 unmeasured early rows.
+- Every backward group has exactly 1 measured partner (gate AND third,
+  all thirds pair-identical) and exactly 1 unmeasured early row; a
+  hypothetical backward reproduction pin is fully specified for all 18.
+- The 18 early rows: r6/r24/r26 (cls 16930), r55/r66/r73/r77 (23964),
+  r140/r178 (2634), r299 (8106), r350/r351/r360/r384 (5830),
+  r408/r409 (16131), r487/r491 (5687). The 0910z partial observation
+  (10 named rows) is confirmed and completed with 8 more.
+- Fresh walk at 09:51:08Z confirmed the mount marker state byte-stable
+  since 09:30Z (0 new / 0 removed vs the published walk-index-0930z.txt,
+  which the script consumes as its pinned input, sha256 59f37e45...).
+
+Factual inventory only: whether the 18 early rows carry reproduction
+obligations is the chain-owner's call; nothing is adjudicated here.
+
+Session totals (0840z, this run): pre-harvest audit kit (25 files,
+earlier), X5-harvest addendum kit (earlier), harvest-kit xcheck (24
+files, 45244f72/6daf0fa3/ae7a15a0), r26286 battery xcheck + third
+independent re-measure (24 files, dba4e313/ce5e368c/f6aac1da),
+backward inventory (8 files, e874bc4b); session log addenda 12858a55 /
+4bc035bc / this one. All fetch-back verified. 11x11 empty board UNKNOWN
+(unchanged); verdicts NOT consumed; WIN/LOSS adjudication chain-owner
+only.
