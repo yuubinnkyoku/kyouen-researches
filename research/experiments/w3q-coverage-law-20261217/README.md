@@ -99,6 +99,20 @@ contribution to the diagonal term was never subtracted), which made it look
 singular; and the multiplicity histogram used to drop `m = 0`, which made
 `m_0` unmeasurable exactly where coverage fails.
 
+## Mutation test
+
+The gates were checked for vacuity by applying 8 mutations to the
+modules in a throwaway copy; 8 were killed:
+
+- `law.py` (killed): the meeting-pair count, which fixes m_2 and the coverage count
+- `law.py` (killed): the line count, which fixes the first moment
+- `law.py` (killed): the sign of e in the uncovered count
+- `law.py` (killed): the constant 9, i.e. where the covering fields sit
+- `law.py` (killed): the lower bound on the Eckardt number
+- `cubic.py` (killed): counting points of X on no line (the defect this round hit)
+- `pg3.py` (killed): one pivot pattern of the line enumeration
+- `cubic.py` (killed): the sign of the Clebsch cross term
+
 ## What is not established here
 
 - The attainable set of Eckardt numbers

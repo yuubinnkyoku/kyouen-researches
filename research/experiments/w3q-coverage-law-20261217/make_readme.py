@@ -129,6 +129,19 @@ def main():
     add("singular; and the multiplicity histogram used to drop `m = 0`, which made")
     add("`m_0` unmeasurable exactly where coverage fails.")
     add("")
+    mut = os.path.join(HERE, "output", "mutants.json")
+    if os.path.exists(mut):
+        with open(mut, encoding="utf-8") as fh:
+            mj = json.load(fh)
+        add("## Mutation test")
+        add("")
+        add("The gates were checked for vacuity by applying %d mutations to the"
+            % mj["total"])
+        add("modules in a throwaway copy; %d were killed:" % mj["killed"])
+        add("")
+        for row in mj["mutants"]:
+            add("- `%s` (%s): %s" % (row["file"], row["verdict"], row["what"]))
+        add("")
     add("## What is not established here")
     add("")
     add("- The attainable set of Eckardt numbers")
