@@ -40,7 +40,7 @@ artifacts:
   note: "盤ごとの点・直線・スペクトル・span 国勢・ファイバー比較・交わりヒストグラム・全ゲート"
 - path: research/experiments/w3q-cap-span-20261216/test_capspan.py
   role: verifier
-  note: "17 tests。GF(4) の共役と積、エルミート形式の共役対称性、斜交形式の交代性、4 盤の点数と直線数、公表スペクトル、直線が 1 点で交わること、双対の直線が star である回帰、Rank Lemma の全数一致、5-cap の階数 4、系、斜交で階数が偶数・エルミートで奇数が出ること、素朴公式の 2 倍過大、非等方 2-空間の個数、エルミート 3-空間の非退化性、極大 cap と最大 cap の区別"
+  note: "18 tests。GF(4) の共役と積、エルミート形式の共役対称性、斜交形式の交代性、4 盤の点数と直線数、公表スペクトル、直線が 1 点で交わること、双対の直線が star である回帰、Rank Lemma の全数一致、5-cap の階数 4、系、斜交で階数が偶数・エルミートで奇数が出ること、素朴公式の 2 倍過大、非等方 2-空間の個数、エルミート 3-空間の非退化性、極大 cap と最大 cap の区別"
 - path: research/experiments/w3q-cap-span-20261216/README.md
   role: data
   note: "artifact から生成。表はすべて output/capspan.json から作る"
@@ -103,7 +103,7 @@ scope: 位数 (2,2)・(2,4)・(3,3)・(4,2) の 4 盤の cap 複体。斜交型 
 
 `run.py` の 44 ゲートが 0 失敗。内訳は 4 盤の公表スペクトルと直線数（外部）、`K2502` の
 欠損数値（外部）、`K1643` の接平面の構造（外部）、Rank Lemma の全数一致、系の全数一致、
-素朴公式との比較。`test_capspan.py` は 17 tests。`mutate.py` は 6 変異体を全て kill し、
+素朴公式との比較。`test_capspan.py` は 18 tests。`mutate.py` は 6 変異体を全て kill し、
 無変異の対照が通ることを確認する。artifact の sha256 は README に載る。
 
 ## 限界

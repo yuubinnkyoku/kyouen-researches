@@ -38,7 +38,7 @@ artifacts:
   note: "span 次元・根基次元・Gram 階数の算出と cap 全数え"
 - path: research/experiments/w3q-cap-span-20261216/test_capspan.py
   role: verifier
-  note: "17 tests。斜交盤の階数が常に偶数であること、エルミート盤に階数 3 の層が存在すること、非等方 2-空間の個数を独立に検査する"
+  note: "18 tests。斜交盤の階数が常に偶数であること、エルミート盤に階数 3 の層が存在すること、非等方 2-空間の個数を独立に検査する"
 scope: doily・GQ(2,4)・W(3,3)・H(3,4) の 4 盤の全 cap。GQ(2,4) は H(3,4) の双対なので形式を持たず、層別の対象外（スペクトルと面の交わりだけ測る）。
 ---
 
@@ -86,7 +86,7 @@ scope: doily・GQ(2,4)・W(3,3)・H(3,4) の 4 盤の全 cap。GQ(2,4) は H(3,4
 
 ## 検証
 
-`run.py` の 44 ゲートが 0 失敗、`test_capspan.py` は 17 tests。`mutate.py` は 6 変異体を
+`run.py` の 44 ゲートが 0 失敗、`test_capspan.py` は 18 tests。`mutate.py` は 6 変異体を
 すべて kill する。層の和の一致はゲートに入れてある。
 
 ## 限界

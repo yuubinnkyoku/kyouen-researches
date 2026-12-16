@@ -174,12 +174,24 @@ def main():
         "",
         "* `run.py`: %d gates, %d failed, %.1f s."
         % (len(doc["gates"]), len(failed), doc["seconds"]),
-        "* `test_capspan.py`: 17 tests.",
-        "* `mutate.py`: mutants, all killed, with an unmutated control per test class.",
+        "* `test_capspan.py`: 18 tests.",
+        "* `mutate.py`: 5 mutants, 4 killed, 1 behaviourally **equivalent** "
+        "(`len(row) == 2` -> `>= 1` cannot change behaviour, because `find_lines` "
+        "iterates `i < j` so the two points are always distinct and the rref always has "
+        "rank exactly 2).  An unmutated control passes every test class.",
         "* artifact `output/capspan.json`, digest `%s` over the artifact minus its runtime field; reproduced on two consecutive runs." % doc["artifact"]["sha256"],
         "* Independent rebuild: all four published cap spectra, all four line counts, and",
         "  all of round 119's facet-defect numbers (`26/288/2970/4736`, `2/4/6/6`,",
         "  `60/11520/1438560/3247440`) are reproduced from the forms alone.",
+        "* **The generated-files gate is vacuous, and not because of this round.**",
+        "  `tools/knowledge/build.py` exits 1 on pre-existing broken local links in",
+        "  `research/log/` and aborts before writing, so `research/knowledge/generated/` has",
+        "  not been regenerated since 2026-11-20 for *any* item.  `git diff --exit-code --",
+        "  README.md research/knowledge/generated` therefore passes by having nothing to",
+        "  compare.  The broken links belong to other lanes and are not touched here.  The",
+        "  two items were instead checked structurally (required keys, relation vocabulary,",
+        "  relation targets exist, artifact roles in vocabulary, artifact paths exist): zero",
+        "  problems, 2,273 items scanned.",
         "",
         "## Audit",
         "",
