@@ -1,0 +1,13 @@
+MANIFEST-sha256 — eight-point-obstruction-xcheck-1815z-20261216
+kit: research/experiments/eight-point-obstruction-xcheck-1815z-20261216/
+README.md: a9d1f29d1ffda8fb54d8c5e88e3484cc46a14541a06e67f7be27467e7be1dfbd
+scripts/xr_k2540_1815z.py: 67585642e6d976f6f0edb44bbb8186ed7a7c227e76187f431f810a9906837fb4
+output/xr-log.json: a8f6babe3b5297b417c5796e56c71c79b173da228df52dc16eb4b502774d6709
+output/xr-run2.json: a8f6babe3b5297b417c5796e56c71c79b173da228df52dc16eb4b502774d6709
+output/xr-run3.json: a8f6babe3b5297b417c5796e56c71c79b173da228df52dc16eb4b502774d6709
+output/x1-rerun1.json: 00d7b4edcc52e6e09bccdcb073a5521116dcdb9dba2581a76ad81f3264a45191
+output/x1-rerun2.json: 57f6f30239e7555f133b9fd3a903f0403f1ecdbe8ccc2b802acdfcf8d120f57e
+output/x1-rerun3.json: c833a7fed7005914cf4141c44c798682dacbf3e95405acd6abdfdd4e66d89b78
+evidence/fetch-hashes.md: 6512e136ba54ac17ff0d61f1e83cd375a09de388c437ff5f4a893cdd5c664c3b
+repro: XR 3 runs byte-identical sha256 a8f6babe…; X1 3 runs content-identical with current published log.json (mod generated/totalMs/ms)
+note: second vantage (1845z xcheck was first, XCHECK1845Z_OK); new result of this vantage = erratum on the sensitivity-band upper endpoint (operative P_lo-scan switching point is 2.467939505654 = K2539's endpoint; the kit's 2.467939505584 = 276-P_hi(70) is the certified-at-1e-12 band, and the "iff" claim is falsified at d=2.4679395056)
