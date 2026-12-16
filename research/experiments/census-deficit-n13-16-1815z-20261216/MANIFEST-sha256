@@ -1,14 +1,19 @@
 MANIFEST-sha256 — census-deficit-n13-16-1815z-20261216
 kit: research/experiments/census-deficit-n13-16-1815z-20261216/
-version: v2 (certified-exact upgrade; v1 chop check was 1e-18 floor-based and its README wording "exact rational (no window)" was an overclaim, disclosed and replaced; statistics unchanged)
-README.md: 71f6be73cd49689f34fbd815eee6b57563ad28c66deb5e6b44f0f3ec04274ed8
+version: v3 (v2 certified-exact upgrade + n=17..19 extension via memory-lean packed-int-key script; v1 chop wording overclaim disclosed and replaced in v2; statistics unchanged)
+README.md: 17723cf04b6f6f2183ccf5525a9232b1a2b0dbb265c691a3e6221ad15c7eda13
 scripts/census_deficit_ext_1815z.py: df1cce48d961c1e3e748b6d3c6f95799cf7d02f33f70bf3faea4b24366d17377
 scripts/census_witness_ext_1815z.py: 92a65378de41615352a47ab2c6e8804e6a3e747d9cf9e9c8d5a18dbbec1d550d
+scripts/census_deficit_ext2_1815z.py: 0980e19c512d5e067ef62da792c71559dc859f6d122e8a0e4737a431dda153dd
 output/ext-log.json: fed329cea8ad2049ab4b446accaa27b227f29271e834838eba52a6b4b74a0a6c
 output/ext-rerun1.json: fed329cea8ad2049ab4b446accaa27b227f29271e834838eba52a6b4b74a0a6c
 output/ext-rerun2.json: fed329cea8ad2049ab4b446accaa27b227f29271e834838eba52a6b4b74a0a6c
 output/ext-rerun3.json: fed329cea8ad2049ab4b446accaa27b227f29271e834838eba52a6b4b74a0a6c
+output/ext2-log.json: 149503582a61456040dc6be7948aa36c89a281835cac35b06f21a7c991b6fd70
+output/ext2-rerun1.json: 149503582a61456040dc6be7948aa36c89a281835cac35b06f21a7c991b6fd70
+output/ext2-rerun2.json: 149503582a61456040dc6be7948aa36c89a281835cac35b06f21a7c991b6fd70
+output/ext2-rerun3.json: 149503582a61456040dc6be7948aa36c89a281835cac35b06f21a7c991b6fd70
 output/witness-log.json: b4035655dd9b54840813d55d765e54fc1354f82cbccaaa9897a471512b2bffd1
 output/witness-rerun1.json: b4035655dd9b54840813d55d765e54fc1354f82cbccaaa9897a471512b2bffd1
-repro: census v2 4 runs byte-identical (fed329ce…); witness 4 runs byte-identical (b4035655…)
-note: finite corroboration n=13..16 of K2540 open question 1 (2-corner min >= 2(3-sqrt5) for all n), now CERTIFIED EXACT per board (surd-form attainment + 1e-30 rational intervals, 0 straddles): 2-corner min = 6-2sqrt2, 1-corner min = per-n closed form, 0-corner = global = 4(2-sqrt2), chop budget 0 certified violations; universal witness family H_n: 2-corner min <= 6-2sqrt2 for all n>=4; NOT a proof for all n; 11x11 empty board remains UNKNOWN
+repro: census v2 4 runs byte-identical (fed329ce…); ext2 (n=17..19) 4 runs byte-identical (14950358…); witness 4 runs byte-identical (b4035655…)
+note: finite corroboration n=13..19 of K2540 open question 1 (2-corner min >= 2(3-sqrt5) for all n), CERTIFIED EXACT per board (surd-form attainment + 1e-30 rational intervals, 0 straddles): 2-corner min = 6-2sqrt2 (H_n), 1-corner min = per-n closed form (n=17..19: 10-2sqrt2, H_{n-1} inheritance), 0-corner = global = 4(2-sqrt2) (8-pt circle), chop budget 0 certified violations; n>=13 binding circle is the 8-pt circle in all 7 boards; n=20 hits this environment's memory wall (recorded); universal witness H_n: 2-corner min <= 6-2sqrt2 for all n>=4; NOT a proof for all n; 11x11 empty board remains UNKNOWN
