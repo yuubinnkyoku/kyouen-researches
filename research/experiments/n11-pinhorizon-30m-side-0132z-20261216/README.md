@@ -7,7 +7,7 @@ independently re-derived the open obligation set from primary
 sources, cross-checked the batch-34 claim, claimed the entire
 remaining 30M side (claim-before-measure,
 research/log/2026-12-16-n11-pinhorizon-30m-side-claim-0132z.md,
-commit 696fdf1d061d27d7ae5a183f9944a60c18b318b9, published 01:47Z,
+commit 696fdf1d061d27d7ae5a183f9944a60c18b318b9, published 01:38:44Z (commit timestamp),
 strictly before the first measurement invocation), and measured
 all 8 far rows / 7 duplicate-key groups at partner cap 30M.
 

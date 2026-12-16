@@ -9,7 +9,7 @@ duplicate-key groups (six exactly-2-member, one exactly-3-member)
 selected by the primary-source re-derivation protocol of this
 session (X5-style, post-batch-33 point-in-time; claim:
 research/log/2026-12-16-n11-pinhorizon-30m-side-claim-0132z.md,
-commit 696fdf1d061d27d7ae5a183f9944a60c18b318b9, published 01:47Z
+commit 696fdf1d061d27d7ae5a183f9944a60c18b318b9, published 01:38:44Z
 2026-12-16, strictly before the first measurement invocation was
 launched (claim-before-measure holds; the START banner records the
 driver's first log write time):
