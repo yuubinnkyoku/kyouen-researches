@@ -90,14 +90,25 @@ SHA verified 21/21 non-empty + 4 empty .err MANIFEST-covered).
   measurement, r1717 mechanism), consolidate, README, MANIFEST,
   session log, fetch-back verification.
 - Post-harvest X5-style open-set re-derivation (X5 closeout kit
-  4449cb42 baseline): after r3338.done exists, the expected state
-  is open groups == 1 (r2026 group, far r30015, indef-third
-  exclusion), qualifying == 0, exclusions == 1, cross-cap 8
-  partners + 11 far rows all marked — i.e. the post-b33 pin-horizon
-  forward-side obligation set fully discharged. Walk totals must be
-  re-derived at run time (parallel stage copies absorbed; 0419z
-  lesson). A whole-mount walk at 08:54Z took <5 min and yielded
-  6,678 marker lines (feasible in-session).
+  4449cb42 baseline): **CORRECTION (pushed after this log's first
+  publication, see the X5-harvest addendum kit
+  `research/experiments/n11-185th-lane-x5harvest-addendum-0840z-20261216/`,
+  commits c099edab/88adb388)**: the expectation stated in the first
+  version of this bullet was wrong on both counts. The r2026 group
+  was already CLOSED (b41 measured far r30015; the 0419z X5CURRENT
+  already showed open == r634 only), and the lane's own completion
+  of r3293 BIRTHS a new forward obligation (r1717 mechanism,
+  documented at lane staging): far r26286 (class 12301, unmeasured,
+  same key as r3293) now carries a same-cap 15M qualifying
+  node-exact reproduction obligation (r3293 gate 2 @3,694,271 /
+  third pair-identical 2 @4,296,829). The machine-verified
+  post-harvest state (X5HARVEST_OK 28/28 BAD=0, 3x byte-identical,
+  walk 09:17-09:19Z, 6,688 marker lines): open groups == 1
+  (r3293 group, far r26286), qualifying == 1 (r26286, partner
+  r3293, cap 15M), exclusions == 0, r634 and r2026 groups both
+  closed, cross-cap 8 partners + 11 far rows all marked. Pre-existing
+  post-b33 forward-side obligations are all discharged; the only
+  live forward obligation is the one born with this lane.
 - Verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is chain-owner-only; result=1/2 are per-row
   df-pn gate results, NOT board verdicts. **11x11 empty board:
