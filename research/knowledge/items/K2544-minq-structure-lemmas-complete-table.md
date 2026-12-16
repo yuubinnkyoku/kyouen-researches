@@ -25,6 +25,9 @@ relations:
 - type: corroborates
   target: K2543
   note: 出版 34 値は独立実装・独立再走査で完全再現。LIFT 等号則は K2543 出版後の新観察（反例 1 件）
+- type: related
+  target: K2547
+  note: 完全表の n_full 列が witness 1 類の bbox だったことの erratum（62 値中 13 値を類不変量 nfull* に訂正）と、それに基づく初出検証（first(26)=26・first(38)=28）は K2547。minM・classes・witness 点の出版データ自体は 62/62 で再検証一致
 artifacts:
 - path: research/experiments/minq-structure-extension-2145z-20261216/scripts/xr_minq_ext.py
   role: verifier
@@ -139,3 +142,34 @@ good class u が存在すれば (1+i)u は mod 2m で原始（両座標奇・
 3. 素因数支持の理論化（5・13・17・29 優位の理由・q0 と素因数選択
    の関係・q0=63 の粗さ 45,351,085 ≈ 2.6×q0=61）。
 4. m∈{5,6} の理論的説明（witness で m≥7 が現れない理由）。
+
+## 2250z 追記（n_full 列 erratum・K2547）
+
+**erratum（本項の完全表 n_full 列・13 値・in-place 検証済み）**:
+出版 n_full は各 q0 の witness 1 類（center/points フィールドの類）
+のフル bbox だった。類不変量
+
+> nfull*(q0) := minM(q0) の原始類（≥5 表現）全部のうちの
+> フル類 bbox の最小値
+
+をガウス整数因数分解による全表現列挙で計算し直すと、**62 値中
+13 値**（q0=9:37→35・11:31→30・19:43→38・23:55→53・26:28→26・
+28:61→60・29:70→64・32:56→49・43:95→89・46:38→37・51:152→146・
+59:127→125・61:139→135）が訂正される。13 値はすべて未出現 q0 で、
+出現済み分母（q0∈{3,4,5,6,7,8,10,14,22,18,34}）は出版=nfull* で
+不変（K2543/K2546 の盤フィット則検証は影響なし）。minM・classes
+集合・witness bbox（=出版 n_full）は 62/62 で再検証一致しており、
+出版データ自体の誤りではない（allPass・kit
+`census-first-appearance-n23-27-2250z-20261216/output/nfull-audit.json`）。
+
+決定的だったのは q0=26: n=26 センサスで cd=26 の m≥5 円 24 個
+（すべて M=123250）が実際に出現し first(26)=26 が確定したが、
+出版 n_full(26)=28 のままでは盤フィット則（first∈{n_full,n_full−1}）
+に違反する。nfull*(26)=26（8 つの size-5 類・bbox 24×26/26×24・
+witness (7,13) 型の size-6 類 bbox 27×28 ではない）の訂正で
+first(26)=26=nfull*(26) となり則は存続する。13 ケースの argmin は
+すべて 5 点類（witness は 6 点類）。逆に q0=18 では 6 点類が最小
+bbox をとる: 類サイズと bbox の順序は M 依存。
+
+上記構造観察 6 の「n_full 側データが全揃い」は nfull* に読み替えて
+使用すること（予測リストの更新版は K2547）。

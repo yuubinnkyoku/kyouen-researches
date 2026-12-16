@@ -25,6 +25,9 @@ relations:
 - type: corroborates
   target: K2544
   note: n=23..25 の出現全分母で census_minM = minq（新分母 18: 55250・34: 211250 を含む 13/13）。M ≥ minq 側は FIRSTHIT で定理保証済みなので、新情報は minq 円が実際に盤に収まることの有限確認
+- type: related
+  target: K2547
+  note: 次課題 1（first(26), first(38) の検証）は K2547 が完了（first(26)=26・first(38)=28）。first(26)=26 は本項掲載の予測窓 {27,28} の外だが、根拠の n_full(26)=28 が witness 依存だったため（nfull* 訂正で 26）。非半整数計数 n=23..25 は K2547 の独立実装と完全一致
 artifacts:
 - path: research/experiments/first-appearance-n23-25-2305z-20261216/scripts/census.js
   role: verifier
@@ -142,3 +145,14 @@ first(12)∈{40,41} は掲載済み。minq 表からの予測生成時の取り�
    なので split-sort 検討）。
 2. K2544 次課題（q0=65..128 minq 拡張・LIFT 等号条件・素因数支持理論）。
 3. m=18/20 を含む m5_by_m の理論化（M=650 族の盤フィット条件）。
+
+## 2250z 追記（次課題 1 の完了・K2547）
+
+次課題 1 は K2547（2250z・kit
+`census-first-appearance-n23-27-2250z-20261216`）が完了した:
+first(26)=26（n=26 で 24 円・すべて M=123250）・first(38)=28
+（n=23..27 不在+witness 構成）。**first(26)=26 は本項掲載の予測窓
+{27,28} の外**だが、これは K2544 n_full 列の erratum（witness 依存・
+13 値訂正・nfull*(26)=26）によるもので、類不変量 nfull* では
+盤フィット則は存続（15/15）。出現済み分母の本項 13/13 は影響なし
+（出現済み分母は出版 n_full=nfull*）。
