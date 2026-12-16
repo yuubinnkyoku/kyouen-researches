@@ -1,0 +1,32 @@
+PASS X3: claim commit 01:47:20Z < PINHZ35_START | start=01:47:58 claim=01:47:20Z
+PASS X3: bank done rows == claim rows {11371,37658,17382} | [11371, 17382, 37658]
+PASS X3: b35 rows disjoint from b34 claim set
+PASS X3: b35 rows disjoint from 30M claim set
+PASS X3: b34 and 30M claim sets disjoint
+PASS X3: r11371 worklist key/legal/s5/class verbatim vs claim | key=1153484454560333824:2129920 legal=96 s5=168401 class=11941
+PASS X3: r11371 class 11941 UNSTAGED
+PASS X3: r37658 worklist key/legal/s5/class verbatim vs claim | key=1152921504640401408:2170880 legal=81 s5=891783 class=29911
+PASS X3: r37658 class 29911 UNSTAGED
+PASS X3: r17382 worklist key/legal/s5/class verbatim vs claim | key=5764607523042623488:33554434 legal=96 s5=251935 class=9435
+PASS X3: r17382 class 9435 UNSTAGED
+PASS X3: fleet pin host_bin | 36542394eb3f7ab0
+PASS X3: fleet pin third_impl.js | 08ea958ff59c3234
+PASS X5: walk files==6419 (done 3274 incl r6687 variants, third 3129, esc 13) | got 3274/3129/13
+PASS X5: distinct marked rows==3186 | got 3186
+PASS X5: worklist 63758 rows / 3597 dup groups
+PASS X5: open groups==26 far rows==30 | got 26/30
+PASS X5: partner-files evidence covers exactly the 26 open-group partners | listed=26 partners=26
+PASS X5: qualifying 16 groups / 17 rows (15M 9g/9r + 30M 7g/8r) | got 16g/17r 15M=9g/9r 30M=7g/8r
+PASS X5: exclusions==10 (8 cross-cap + r634 gate-only + r2026 indef)
+PASS X5: cross-cap partners=={740,1020,1033,1632,1749,1768,2037,2055} | [740, 1020, 1033, 1632, 1749, 1768, 2037, 2055]
+PASS X5: gate-only==r634 indef-third==r2026
+PASS X5: b34 claim set subset of qualifying far rows
+PASS X5: 30M claim set subset of qualifying far rows
+PASS X5: qualifying minus in-flight claims == b35 rows exactly | [11371, 17382, 37658]
+PASS X5: b35 rows are cheapest 3 unclaimed 15M (11,920,289/12,465,228/12,486,325) | [11920289, 12465228, 12486325]
+PASS X5: b34 max (11,598,999) < b35 min (11,920,289)
+PASS X5: every 30M row more expensive than every 15M row | min30=16292851 max15=12486325
+PASS X5: r11371 group exactly-2-member cap 15M
+PASS X5: r17382 group exactly-2-member cap 15M
+PASS X5: r37658 group exactly-2-member cap 15M
+X3X5B35_OK checks=31 BAD=0
