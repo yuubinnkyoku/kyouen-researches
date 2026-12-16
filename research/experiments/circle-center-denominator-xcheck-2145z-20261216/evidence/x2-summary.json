@@ -1,0 +1,72 @@
+{
+ "meta": {
+  "script": "x2 mutation testing (2145z)",
+  "method": "each mutation applied to a scratch copy of the published kit script; detection = nonzero exit / internal chk FAIL / output byte-diff vs published output"
+ },
+ "mutations": [
+  {
+   "id": "X2-A",
+   "target": "minq_search.py",
+   "change": "search-loop primitivity condition dropped: 'if c >= 5 and gcd(gcd(u[0],u[1]),q0)==1:' -> 'if c >= 5:'",
+   "exit": 1,
+   "detected_by": [
+    "MIN-3-CIRCLES denom failures (imprimitive centers accepted)",
+    "output byte-diff"
+   ],
+   "log": "minq-A.log"
+  },
+  {
+   "id": "X2-B",
+   "target": "minq_search.py",
+   "change": "threshold 'c >= 5' -> 'c >= 4' in the search loop",
+   "exit": 1,
+   "detected_by": [
+    "AssertionError in MIN-3 (m>=5 violated)",
+    "output byte-diff"
+   ],
+   "log": "minq-B.log"
+  },
+  {
+   "id": "X2-C",
+   "target": "census_denom.py",
+   "change": "PUB_UNIQUE[13] 487082 -> 487083",
+   "exit": 1,
+   "detected_by": [
+    "CHK-PERN-13 FAIL (allPass=False)"
+   ],
+   "log": "census-C.log"
+  },
+  {
+   "id": "X2-D",
+   "target": "rc_theory.py",
+   "change": "congruence census '(M - (cu*cu+cv*cv)) % cd != 0' -> '% cd != 1'",
+   "exit": 1,
+   "detected_by": [
+    "CONGRUENCE-CENSUS FAIL (cong_bad=136707)"
+   ],
+   "log": "rc-D.log"
+  },
+  {
+   "id": "X2-E",
+   "target": "probe_nonhalf_ext.py",
+   "change": "probe loop 'if cd <= 2: continue' -> 'if cd <= 3: continue'",
+   "exit": 0,
+   "detected_by": [
+    "output byte-diff only (nonhalf_m5 9476 vs published 10596; internal checks pass) — demonstrates the necessity of byte-level xcheck"
+   ],
+   "log": "probe-E.log"
+  },
+  {
+   "id": "X2-F",
+   "target": "minq_search.py",
+   "change": "orbit_size D4 group truncated to rotations: 'for g in D4:' -> 'for g in D4[:4]'",
+   "exit": 0,
+   "detected_by": [
+    "output byte-diff only (orbit values change; internal checks pass)"
+   ],
+   "log": "minq-F.log"
+  }
+ ],
+ "all_detected": true,
+ "note": "X2-E and X2-F pass all internal checks and are caught ONLY by the X1 byte-identity comparison against published outputs."
+}
