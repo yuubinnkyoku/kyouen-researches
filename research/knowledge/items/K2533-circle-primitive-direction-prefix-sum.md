@@ -194,3 +194,38 @@ commit 3587e90f・全層 PASS・erratum 0）。上記 K2534 セッションの�
 11×11 空盤は UNKNOWN（不変）・verdicts 不消費・check.py/build.py 未実施
 （repo checkout なし・慣例開示）。K2534 による閾値低下（116 → 89）は本項の
 計数側 P(m) を不変で使用しており、本追記の検証内容には影響しない。
+
+## 追記3（2026-12-16・1605z 長期レーン・本キットの第三独立 vantage xcheck・XCHECK1605Z_OK）
+
+1605z 長期レーンセッションが本キットの第三者 xcheck を出版
+（`research/experiments/circle-primitive-xcheck-1605z-20261216/`・
+commit 39073930・全層 PASS・erratum 0）。1625z（K2534 kit 内再現）・
+1620z（第二 vantage）に続く**第三独立 vantage**（both kept 慣例・0840z/0855z precedent）。
+実装は JS・10 進 2 精度（10⁻¹²/10⁻¹⁸）で、先行 2 vantage の 2⁻⁶⁰ 固定小数点・
+Python exact Fraction と精度規約が異なる。非重複層:
+
+- **X0/X1**: MANIFEST 再hash 3/3・3 回再実行 byte-identical
+  （stdout 00328510…×3・log.json 再生成 f0c9a16e… 出版値一致）。
+  本セッションでも fetch が d1ecf96a 前の stale 内容を返す経路障害に遭遇し
+  MANIFEST hash・git blob SHA 双方照合で解消（追記2 の末尾 LF 教訓と同型・独立に経験）。
+- **X2 外部変異 5/5 kill**（両先行 vantage の MUT 3 種とは別 locus）:
+  π 上界 354/113・閾値ピン 115・原始条件へ gcd=2 混入・K2482 旧表 12:165・
+  b 分子 356 が CHK-CONST-PI・CHK-THRESH-P-NM1-PIN・CHK-VEC-PRIMCOUNT 連鎖・
+  CHK-SN-K2482-OLDCOMPOSITE・CHK-CONST-B でそれぞれ検出。
+- **XR 独立実装 38/38**: per-vector gcd 列挙（原始 129,232/全体 212,520・
+  最初の 120 長さ列一致）・閾値 116/118 と最小性・ワイド [116,2000]・
+  普遍 [118,10⁵]（両精度）・単調性認証形 k·P_lo(k+1) ≥ (k+1)·P_up(k) で
+  **k ≥ 118 は失敗 0**（kmin=4・cert 99,997/100,000）・**N_k 7..40 全表**
+  （12→163・16→453・33..40 は K2532 tail）・up-set 穴なし・奇数窓 [163,181]
+  10 個すべて LB' ≥ 12・旧複合表との差が k=12/16 のみ・r₂ 約数公式・
+  Möbius 原始公式の列挙交叉（s ≤ 2000・不一致 0）・K2532 交叉
+  （S_lo(182) = 930.5090602332745 が公刊 float と全桁一致・b·181 厳密一致）・
+  K2529 交叉（min F_664 有理数完全一致・D* = 507/64・n=600..663 正直性）。
+- **円列挙スポット n=3..8**（三組外接円・分母正規化有理キーの独自実装）:
+  per-n 34/223/997/3402/9141/21665・maxM 4/8/8/8/8/12 が出版 per-n 表と
+  完全一致（35,462 円）。全円で補題V（弦ベクトル相異・有向方向相異）・
+  予算 Σ|v| ≤ b·n・P(m) ≤ Σ の侵犯 0。Σ|v| = P(m) の真の等号 194 例が
+  float 窓 10⁻⁶〜10⁻¹² の全幅で安定（n ≤ 8 部分集合・全域 790 と矛盾なし）。
+
+11×11 空盤は UNKNOWN（不変）・verdicts 不消費・check.py/build.py 未実施
+（repo checkout なし・慣例開示）。
