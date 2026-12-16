@@ -1,5 +1,5 @@
 ---
-id: K2477
+id: K2479
 title: "最大 cap 複体 M の flag 閉包は Δ そのもの。M が flag ⟺ 共線グラフが well-covered（すべての極大 cap が最大）で、4 盤すべてで skel₁(M)=skel₁(Δ)・F=Δ・M は非 flag。欠陥はちょうど「最大でない極大 cap」（doily 20 個の 3-cap、GQ(2,4) 216 個の 5-cap、W(3,3) 90 個の 4-cap、H(3,4) 216 個の 5-cap + 4,320 個の 7-cap）"
 kind: proposition
 status: computed
