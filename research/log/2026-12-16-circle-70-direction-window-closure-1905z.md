@@ -76,3 +76,21 @@ K2540 の「残された道 (i)(ii)」に (iii) を追加した形。
 2. K2541 kit の第三者 xcheck（他 vantage から）。
 3. k=2 クラスの 2 隅最小欠損の全 n 版（K2540 未解決・長期レーンが
    n=13..16 センサス延長 kit を 19:05Z に出版済み・corroboration 待ち）。
+
+## 追記（1910z・同一セッション）: K2541 self-check + n=69 実行可能性探査
+
+**K2541 self-check kit を出版**（`research/experiments/circle-70-closure-selfcheck-1910z-20261216/`・
+5 ファイル・commit 0ec293be・fetch-back 5/5 一致）。出版検証器とアルゴリズムが
+異なる 3 方法で全数一致:
+
+1. k=4 を itertools.combinations で再列挙: 28 / 4 / 0 一致。
+2. k=3・k=2・t=2 を drop/add swap 空間 DFS（pool 72 = classes ≤ √34・
+   beyond 24・閉条件 sum_vec(R) = sum_vec(A)・t=2 は sum_vec(W) = −ud）で
+   再列挙: 4740/28/0・122288/184/0・476/0/0 全一致。
+3. 円循環判定を Fraction 外接円検査（det4 と独立）で再実装:
+   全閉集合 216 個（4+28+184）が非円循環で一致 → kill ステップ二重確認。
+
+**n=69 実行可能性探査**（`scripts/probe69_feasibility.py`・参考データ）:
+必要要素 152 個（長さ² ≤ 80）・k=4 窓幅 1.956 の all-t=1 列挙だけで
+CPython 280 秒で完了せず。n=69 は窓幅 ≥ 1 のため**全 k に t サブケース**
+が存在（n=70 では k=3,4 は全 t=1 だった）。長期レーン向き確定。
