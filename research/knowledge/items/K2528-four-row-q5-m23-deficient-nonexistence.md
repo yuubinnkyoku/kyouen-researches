@@ -14,7 +14,10 @@ relations:
   note: "the (4,5) witness band m=5..20 (all SAT, dual/triple-verified); last witness width 20, so the free set {21,22,23} yields M = 21 or >= 25 under the K0821 convention; the m=20 witness is the positive-control board here (CNF md5 362034b2, SAT 375,415 conflicts bit-exact). K1501's SA-based remark 'm>=20 open' is superseded on the m=20 point by K0833's machine-verified m=20 witness"
 - type: depends_on
   target: K0318
-  note: "the upper bound U_{4,5}=140 (substitution), cited unchanged"
+  note: "the curve-packing upper bound for (4,5) (substitution); the sweep-era value 140 was sharpened to 138 by K1789 before this promotion, so the current combined form is M_{4,5} = 21 or M_{4,5} ∈ [25,138]"
+- type: depends_on
+  target: K1789
+  note: "U_{4,5}=138 (per-stone 2-(N,3,2) packing parity, proved 2026-12-07); the sweep's own 2026-11-21/23 claim string cites the then-current 140 and is retained as historical"
 - type: depends_on
   target: K0821
   note: "the witness-free width-set audit convention: M = last-witness+1; a reappearing witness must sit at m >= 24, forcing M >= 25, so M=22,23,24 impossible"
@@ -83,9 +86,11 @@ evidence: "'complete-enumeration-by-class-split with exhaustive disjoint second-
 2. Therefore the witness-free width set of (4,5) is **{21, 22, 23}** and, by the
    K0821 audit convention with last witness width 20 (band m=5..20, K0833):
    **M_{4,5} = 21 or M_{4,5} ≥ 25** (M = 22, 23, 24 impossible; a reappearing
-   witness must sit at m ≥ 24). The upper bound U_{4,5} = 140 (K0318) is
-   unchanged. K1501's SA-based interval [20,140] is sharpened to this
-   two-branched form.
+   witness must sit at m ≥ 24). The upper bound is U_{4,5} = 138 (K0318's
+   curve-packing bound as sharpened by K1789's per-stone packing parity; the
+   sweep's own claim string cites the then-current 140, historical). Combined:
+   **M_{4,5} = 21 or M_{4,5} ∈ [25, 138]**. K1501's SA-based interval
+   [20,140] is sharpened to this form.
 
 ## Verification
 
@@ -120,7 +125,7 @@ evidence: "'complete-enumeration-by-class-split with exhaustive disjoint second-
 Finite machine verification up to the correctness of the K0810 census, the
 sat3/sat4 encodings and kissat 4.0.4; not a number-theoretic proof.
 Persistence at m ≥ 24 remains open: the exact value of M_{4,5} needs witness-free
-verification for all widths up to U=140 or a universal tail argument. The 11x11
+verification for all widths up to U=138 or a universal tail argument. The 11x11
 empty board and the two-stone roots are unaffected (UNKNOWN as recorded).
 Next frontier 4x24: the m22→m23 hardening of the direct k3 instances (~1.2x on
 c0k3p3: 5.16M→6.23M conflicts) suggests m=24 direct k3 may still fit under a

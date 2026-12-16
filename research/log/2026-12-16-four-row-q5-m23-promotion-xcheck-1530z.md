@@ -8,8 +8,19 @@ This session ran an independent third-party verification of the decided
 sweep and promoted it.
 
 **Outcome: witness-free width set of (4,5) is {21,22,23};
-M_{4,5} = 21 or >= 25 (M=22,23,24 impossible; upper bound 140 unchanged).
+M_{4,5} = 21 or >= 25 (M=22,23,24 impossible).
 Promoted as K2528.**
+
+## Erratum (same session, post-push)
+
+The first push cited "upper bound 140 unchanged", following the K1197-era
+convention; K1789 (proved 2026-12-07) had already sharpened U_{4,5} to 138
+(per-stone 2-(N,3,2) packing parity). Corrected in the second push:
+K2528 relations/claim/scope, kit README result line, xcheck json note,
+K0795 addendum. Current combined form: **M_{4,5} = 21 or M_{4,5} ∈ [25,138]**.
+The sweep's own claim string (140) is historical and retained verbatim.
+Lesson recorded: re-check bound-citing items (search U_{4,5}) before
+publishing any claim that cites an upper bound.
 
 ## What was verified (no sweep decisions re-made)
 
