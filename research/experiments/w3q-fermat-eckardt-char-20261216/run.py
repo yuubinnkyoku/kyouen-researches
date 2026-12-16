@@ -153,6 +153,10 @@ def run_field(name, p, m, mod, gates):
             "a constructed line left the surface"
 
     skel = skeleton.skeleton(F, lines)
+    total_points = skeleton.surface_points(F)
+    out["points_on_surface"] = total_points
+    out["formula_q2_plus_7q_plus_1"] = q * q + 7 * q + 1
+    out["off_line_points"] = total_points - skel["points_on_lines"]
     out.update({
         "tritangent_planes": skel["tritangent_planes"],
         "planes_by_zero_coefficients": skel["planes_by_zero_coefficients"],
@@ -287,6 +291,18 @@ def run_field(name, p, m, mod, gates):
                       skel["per_line_is_uniform"] and skel["per_line_first"] == want_profile,
                       "%s vs %s" % (skel["per_line_first"], want_profile)))
 
+        # The 27 lines being rational forces the Frobenius to act on the Picard
+        # lattice as q times the identity, so #X(F_q) = q^2 + 7q + 1.  The
+        # lines then fail to cover the surface by exactly (q-7)(q-13) in odd
+        # characteristic and (q-4)(q-16) in characteristic 2.
+        gates.append(("surface-points-formula-%s" % name,
+                      total_points == q * q + 7 * q + 1,
+                      "%d vs %d" % (total_points, q * q + 7 * q + 1)))
+        want_off = (q - 4) * (q - 16) if p == 2 else (q - 7) * (q - 13)
+        gates.append(("off-line-points-%s" % name,
+                      out["off_line_points"] == want_off,
+                      "%d vs %d" % (out["off_line_points"], want_off)))
+
         # in characteristic 2 the 27 diagonal Eckardt points are the orbit of
         # [1:1:1:1] under the diagonal maps, and the 18 edge ones sit on the
         # six coordinate lines, three per line.
@@ -330,6 +346,11 @@ def run_field(name, p, m, mod, gates):
                       skel["points_on_lines"] == (3 * q + 1 if p == 2 else 3 * q),
                       "%d points, want %d" % (skel["points_on_lines"],
                                               3 * q + 1 if p == 2 else 3 * q)))
+        # the point formula is not an accident of counting: it fails exactly
+        # when the 27 lines are not all rational, which makes this two-sided.
+        gates.append(("surface-points-not-formula-%s" % name,
+                      total_points != q * q + 7 * q + 1,
+                      "%d vs %d" % (total_points, q * q + 7 * q + 1)))
     return out
 
 
@@ -382,6 +403,14 @@ def main():
     gates.append(("skeleton-not-blind", len(signatures) == 2,
                   "%d distinct (multiplicity, count) signatures" % len(signatures)))
     data["theory"]["profile_signatures"] = sorted(list(x) for x in signatures)
+
+    covered = sorted((k for k, v in twenty_seven.items() if v["off_line_points"] == 0),
+                     key=lambda k: data["fields"][k]["q"])
+    gates.append(("coverage-special-fields",
+                  [data["fields"][k]["q"] for k in covered] == [4, 7, 13, 16],
+                  "the 27 lines cover the surface exactly at %s"
+                  % [data["fields"][k]["q"] for k in covered]))
+    data["theory"]["coverage_exact_fields"] = [data["fields"][k]["q"] for k in covered]
 
     names = [g[0] for g in gates]
     assert len(names) == len(set(names)), "duplicate gate name"

@@ -90,3 +90,7 @@ Fermat 三次の Eckardt 点は古典的に 18 個で、18 は滑らかな三次
 - `q=7/13/16` の値は Fermat 三次に限る。一般の滑らかな三次曲面で標数が個数を決めるかは分からない。
 - 標数 2 で 45 になる機構は未解明。極性（相関）による説明は `K2523` で否定された。
 - `q=11` など 27 直線を持たない体は対象外（`q ≡ 1 mod 3` でないと Fermat は 3 本しか持たない）。
+
+## 先行研究（丸 126 の監査で判明）
+
+本書の「標数 2 で 45、奇標数で 18、古典的な上限 18 は標数 0 の現象」は**再発見**であって新規ではない。Hirschfeld, *Finite Projective Spaces of Three Dimensions* (1985) と Huybrechts, *The Geometry of Cubic Hypersurfaces* (CUP 2023) §3.8 が「標数 2 では 45 が到達され、他の標数では上限は 18」と述べており、Dolgachev–Duncan arXiv:1712.01167 の Table 5 は行 C₁₈（p≠3）と行 C₄₅（p=2）を持ち、「p≠2 なら各直線は ℰ の点をちょうど 2 個、p=2 なら 5 個」という profile まで一致する。同論文 Lemma 5.3 は F₄ で 45 Eckardt 点が X の全点であることを述べる。標数 2 で全 45 平面が星になることは Kadyrsizova–Kenkel–Page–Singh–Smith–Vraciu–Witt arXiv:2007.12018 Cor. 5.2（triangle-free ⟺ 非 Frobenius 分裂、Fermat のみ）と同値である。本項の計算は 4 体での再現と、q ≤ 3 の不可能性・q=4 の強制という初等的な補題に価値があるが、45/18/81 を新しい数として引用してはいけない。理由の特定は K2524 が担う。

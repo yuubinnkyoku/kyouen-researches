@@ -2,9 +2,11 @@
 
 Lines are enumerated as reduced row echelon 2x4 matrices of rank 2.  Each
 line of PG(3,q) has exactly one such matrix, so the enumeration produces
-every line once and never repeats one.  That costs 6 q^4 lines instead of
-the C(#points, 2) of the naive "join every pair of points" method, which is
-what makes q = 13 and q = 16 reachable.
+every line once and never repeats one.  There are (q^2+1)(q^2+q+1) of them,
+against the C(#points, 2) of the naive "join every pair of points" method,
+which is what makes q = 13 reachable.  (Round 125's copy of this file said
+"6 q^4", which is not the number of lines of PG(3,q); the enumeration was
+right and the comment wrong, corrected here.)
 
 Nothing here is specific to the Eckardt computation: it is the smallest
 geometry layer the round needs.

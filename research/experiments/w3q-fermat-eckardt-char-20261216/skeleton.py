@@ -110,7 +110,7 @@ def skeleton(F, lines_on):
         "incidences": sum(len(L) for L in lines_on),
         "per_line_profile": sorted(profiles),
         "per_line_is_uniform": len(profiles) == 1,
-        "per_line_first": list(per_line[0]),
+        "per_line_first": list(per_line[0]) if per_line else [],
         "m_values": m_P,
     }
 
@@ -143,3 +143,27 @@ def meeting_graph(lines_on):
             adj[a].add(b)
             adj[b].add(a)
     return adj
+
+
+def surface_points(F):
+    """The number of F_q-rational points of x0^3+x1^3+x2^3+x3^3 = 0.
+
+    A cube table turns the naive q^4 search into q^3: for each triple the
+    required cube of the last coordinate is known, and the table gives every
+    element that has it.
+    """
+    q = F.q
+    cube = [F.cube(a) for a in range(q)]
+    pre = {}
+    for a, c in enumerate(cube):
+        pre.setdefault(c, []).append(a)
+    total = 0
+    for x0 in range(q):
+        c0 = cube[x0]
+        for x1 in range(q):
+            c01 = F.add(c0, cube[x1])
+            for x2 in range(q):
+                s = F.neg(F.add(c01, cube[x2]))
+                total += len(pre.get(s, ()))
+    assert total >= 1
+    return (total - 1) // (q - 1)
