@@ -185,3 +185,26 @@ copies, 0 removed) agrees with this session's independent
 .done files and splits the lane delta by baseline state), and
 new_outside_lane.txt's 11 stage copies match this session's list
 exactly.
+
+## Addendum 3 (same session, ~09:37Z): 0910z harvest kit transcript cross-check (all byte-identical)
+
+The 0910z harvest kit's five published lane artifacts were fetched
+from main and compared byte-for-byte against the lane's own output
+files on the mount (which this session's deterministic
+assemble/consolidate produced):
+
+- output/raw-gate-passes.txt (96,345 B) — IDENTICAL
+- output/raw-third.txt (17,608 B) — IDENTICAL
+- output/raw-k18cal.txt (862 B) — IDENTICAL
+- output/results-gate-14102.csv (4,509 B, sha256 abbe78df...) — IDENTICAL
+- output/verify-report-14102.txt (602 B, sha256 68bcaf27...) — IDENTICAL
+
+Together with addendum 2 (evidence review + provenance flag), the
+corroboration kit (X5 layer), and the twice-independent pin
+discharge check, this session's review of the 0910z harvest kit
+covers: transcripts (byte), assemble outputs (byte), X5 open set
+(independent implementation), pin discharge (independent run), walk
+diff attribution (independent baseline), and evidence prose
+(provenance flag, values unaffected). Remaining for a future formal
+third-party xcheck: X0 blob listing vs MANIFEST, X1 published-script
+reruns, X3/X4 claim-commit re-verification.
