@@ -1,0 +1,153 @@
+{
+ "verifier": "xr_independent_1605z",
+ "checks": 29,
+ "bad": 0,
+ "results": [
+  {
+   "name": "XR1-totalVectors",
+   "ok": true,
+   "detail": "totalVec=2820"
+  },
+  {
+   "name": "XR1-shells",
+   "ok": true,
+   "detail": "shells=299"
+  },
+  {
+   "name": "XR1-brute",
+   "ok": true,
+   "detail": "brute=2820"
+  },
+  {
+   "name": "XR1-even-mult",
+   "ok": true,
+   "detail": "odd multiplicity"
+  },
+  {
+   "name": "XR2-b-reduced",
+   "ok": true,
+   "detail": "gcd(122901,23956)=1"
+  },
+  {
+   "name": "XR2-b-from-product",
+   "ok": true,
+   "detail": "2·355·577·153/(113·408·265) != 122901/23956"
+  },
+  {
+   "name": "XR2-bud2529",
+   "ok": true,
+   "detail": "b != K2529 BUD"
+  },
+  {
+   "name": "XR2-sqrt2",
+   "ok": true,
+   "detail": "577/408 <= sqrt2"
+  },
+  {
+   "name": "XR2-sqrt3",
+   "ok": true,
+   "detail": "265/153 >= sqrt3"
+  },
+  {
+   "name": "XR2-pi-ub",
+   "ok": true,
+   "detail": "piUB > 355/113"
+  },
+  {
+   "name": "XR2-pi-sanity",
+   "ok": true,
+   "detail": "pi not in (3.14,3.142)"
+  },
+  {
+   "name": "XR3-n0",
+   "ok": true,
+   "detail": "n0: P12=182 P18=182"
+  },
+  {
+   "name": "XR3-range",
+   "ok": true,
+   "detail": "breaks 0/0"
+  },
+  {
+   "name": "XR3-minimal",
+   "ok": true,
+   "detail": "S_hi(181) >= b·180 (minimality fails)"
+  },
+  {
+   "name": "XR3-n1",
+   "ok": true,
+   "detail": "n1 184/184"
+  },
+  {
+   "name": "XR3-tail",
+   "ok": true,
+   "detail": "S_lo(2000) <= b·2000"
+  },
+  {
+   "name": "XR3-margin",
+   "ok": true,
+   "detail": "margin at 182 = 46194046946299640 (units 1/P·den) — must dwarf per-term 10^-12 rounding"
+  },
+  {
+   "name": "XR4-Nk",
+   "ok": true,
+   "detail": "all N_12..N_40 match"
+  },
+  {
+   "name": "XR4-LB664",
+   "ok": true,
+   "detail": "LB'(664)=17"
+  },
+  {
+   "name": "XR4-LB4913",
+   "ok": true,
+   "detail": "LB'(4913)=32"
+  },
+  {
+   "name": "XR4-upset",
+   "ok": true,
+   "detail": "holes=0"
+  },
+  {
+   "name": "XR5-K664",
+   "ok": true,
+   "detail": "K(664)=433"
+  },
+  {
+   "name": "XR5-K181",
+   "ok": true,
+   "detail": "K(181)=181"
+  },
+  {
+   "name": "XR5-K4913",
+   "ok": true,
+   "detail": "K(4913)=1648"
+  },
+  {
+   "name": "XR5-K664lt664",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "XR5-known",
+   "ok": true,
+   "detail": "K(n) < known maxCircle somewhere"
+  },
+  {
+   "name": "XR6-avg",
+   "ok": true,
+   "detail": "kmin=4 cert=2597 (published 4/2597)"
+  },
+  {
+   "name": "XR7-odd",
+   "ok": true,
+   "detail": "odd [137,181] count=23"
+  },
+  {
+   "name": "XR8-spots",
+   "ok": true,
+   "detail": "some spot fails"
+  }
+ ],
+ "allPass": true
+}

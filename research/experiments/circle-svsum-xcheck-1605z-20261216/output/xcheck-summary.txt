@@ -1,0 +1,16 @@
+=== X0: fetch integrity / MANIFEST rehash ===
+PASS X0-hash README.md
+PASS X0-hash scripts/circle_svsum_cap.js
+PASS X0-hash output/log.json
+=== X1: published verifier rerun 3x vs published log.json ===
+PASS X1-byte-identical run1
+PASS X1-byte-identical run2
+PASS X1-byte-identical run3
+=== X2: external mutations (all must be killed) ===
+PASS X2-mut-A (pi-354-113) killed:   if (!ok) throw new Error(`CHECK FAILED: ${name} ${detail || ""}`);
+PASS X2-mut-B (budget+10000) killed:   if (!ok) throw new Error(`CHECK FAILED: ${name} ${detail || ""}`);
+PASS X2-mut-C (shell-s25-drop) killed:   if (!ok) throw new Error(`CHECK FAILED: ${name} ${detail || ""}`);
+PASS X2-mut-D (isqrt+1) killed:   if (!ok) throw new Error(`CHECK FAILED: ${name} ${detail || ""}`);
+PASS X2-mut-E (N13-cross-217) killed:   if (!ok) throw new Error(`CHECK FAILED: ${name} ${detail || ""}`);
+=== SUM ===
+XCHECK1605Z_OK PASS=11 BAD=0
