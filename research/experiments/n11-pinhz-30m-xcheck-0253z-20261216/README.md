@@ -15,7 +15,7 @@ rc=0), no orphan reclaim, no bank file-loss incident. The kit's own
 verifier (PINHZ30M_OK checks=609) was published with the kit; this
 xcheck independently re-derives every layer from primary sources.
 
-## Layers (713 checks total, BAD=0)
+## Layers (818 checks total, BAD=0: X0 105 file comparisons + X1 609 verifier checks (one canonical run of 3 byte-identical reruns) + X2 56 + X3/X4 42 + X5 6)
 
 - **X0** `scripts/x0_blob_30m.py` ->
   `X0BLOB30M_OK files=105 BAD=0 nonbank=2`: every one of the 105
