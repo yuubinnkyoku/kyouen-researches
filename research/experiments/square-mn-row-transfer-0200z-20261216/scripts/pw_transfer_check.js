@@ -20,6 +20,10 @@
 //   9. 漸近: LB_even(n) / (6(n−3))^{1/3} → 1（report only）
 //  10. CSV スナップショット（repo results/fixed-width/pw_circle_point_max.csv の同一内容）
 //      との完全一致: P 値・source・status が全 w=2..83 でハードコード表と一致
+//  11. 行剥ぎ取り単調性 P(w) ≤ P(w−1) + 2（円と水平線の交点は高々 2 点・手証明つき）の
+//      表整合（w=3..83）と、K0817 の P(83)=34 への帰納適用 P(n) ≤ 2n−132 による
+//      M(n)=n の全称確定 84 ≤ n ≤ 132（奇数を含む・n=85 が奇数 n ≥ 85 の最初の確定）
+//      および n=133 で K0776 と同値・n ≥ 134 で劣ることの確認
 //
 // 使い方: node pw_transfer_check.js census-summary.json [csv_snapshot.txt]
 
@@ -282,6 +286,35 @@ function main() {
       true, report);
   }
 
+  // --- CHK-ROW-STRIP: 行剥ぎ取り単調性 P(w) <= P(w-1)+2 と 84..132 全称確定 ---
+  {
+    // 補題（手証明）: 円と水平線 y=c の交点は高々 2 点（2次方程式）。
+    // P(w) を達成する (w,m) 盤・円 C の最上行 y=w-1 の点（<=2 個）を除くと
+    // 残りは同一円上で幅 w-1 の盤内 → P(w-1) >= P(w) - 2。
+    let tableOK = true; const tableBad = [];
+    for (let w = 3; w <= 83; w++) {
+      if (P_VALUE[w] - P_VALUE[w - 1] > 2) { tableOK = false; tableBad.push([w, P_VALUE[w] - P_VALUE[w - 1]]); }
+    }
+    // witness 円の各行点数 <= 2 の直接確認（補題の幾何機構）
+    const c650 = circlePoints(650, 25, 25, 26);
+    const rows650 = {};
+    for (const [, y] of c650) rows650[y] = (rows650[y] || 0) + 1;
+    const maxPerRow = Math.max(...Object.values(rows650));
+    // 帰納: P(n) <= P(83) + 2(n-83) = 2n-132 (n >= 84)
+    let stripOK = true; const stripBad = [];
+    let mOK = true;
+    for (let n = 84; n <= 132; n++) {
+      if (2 * n - 132 > n) { stripOK = false; stripBad.push(n); }
+      if (!(P_VALUE[83] + 2 * (n - 83) <= n)) mOK = false;
+    }
+    // n=133: 2*133-132 = 134 = n+1（K0776 と同値）・n=134: 136 > n+1=135（劣る）
+    const parity = { n133: 2 * 133 - 132, nPlus1_133: 134, n134: 2 * 134 - 132, nPlus1_134: 135 };
+    const ok = tableOK && maxPerRow <= 2 && stripOK && mOK
+      && parity.n133 === parity.nPlus1_133 && parity.n134 > parity.nPlus1_134;
+    check('CHK-ROW-STRIP', 'row-strip monotonicity P(w)<=P(w-1)+2 (table w=3..83; circle-horizontal line intersection <=2, 650-witness max per row=2) => inductive P(n)<=2n-132 from P(83)=34 (K0817) => M(n)=n universally for 84<=n<=132 incl. odd (n=85 first odd-n>=85 determination); at n=133 equals K0776 bound n+1, weaker for n>=134',
+      ok, { tableBad, maxPerRow, stripBad, parity });
+  }
+
   // ---------- log ----------
   const allPass = checks.every(c => c.pass);
   const log = {
@@ -293,7 +326,7 @@ function main() {
   };
   fs.writeFileSync('log.json', JSON.stringify(log, null, 2) + '\n');
   console.log(`[final] ${checks.length} checks, allPass=${allPass}`);
-  console.log('[final] M(n)=n universally for 17<=n<=83 and even n>=16; M(n)<=n+1 for odd n>=85');
+  console.log('[final] M(n)=n universally for 17<=n<=132 (row-strip extension 84..132 incl. odd) and even n>=16; M(n)<=n+1 for odd n>=133');
   console.log('[final] s_n >= 7 (n>=17), 8 (n>=32), 9 (n>=53), 10 (n>=82) universally');
   if (!allPass) process.exit(1);
 }

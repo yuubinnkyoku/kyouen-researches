@@ -8,6 +8,7 @@
 [pass] CHK-M-SMALL: universal M values: M(4)=M(5)=M(6)=8, M(8)=M(9)=M(10)=12, M(12..16)=16 (P upper = witness lower); M(15)=16=n+1 is the only odd-n case where the circle beats the line; census agrees
 [pass] CHK-SN-EXCL: universal s_n lower bounds via sharpened counting with Mmax: s_n>=7 (n>=17), s_n>=8 (n>=32), s_n>=9 (n>=53), s_n>=10 (n>=82); thresholds sharp (fail at n=16/31/52/81); downward closure verified n=17..200
 [pass] CHK-LB-ASYM: LB_even(n) / (6(n-3))^{1/3} -> 1 (report only; even-n universal bound ~ 1.817 n^{1/3} vs K1920 crude ~ 1.442 n^{1/3})
-[final] 10 checks, allPass=true
-[final] M(n)=n universally for 17<=n<=83 and even n>=16; M(n)<=n+1 for odd n>=85
+[pass] CHK-ROW-STRIP: row-strip monotonicity P(w)<=P(w-1)+2 (table w=3..83; circle-horizontal line intersection <=2, 650-witness max per row=2) => inductive P(n)<=2n-132 from P(83)=34 (K0817) => M(n)=n universally for 84<=n<=132 incl. odd (n=85 first odd-n>=85 determination); at n=133 equals K0776 bound n+1, weaker for n>=134
+[final] 11 checks, allPass=true
+[final] M(n)=n universally for 17<=n<=132 (row-strip extension 84..132 incl. odd) and even n>=16; M(n)<=n+1 for odd n>=133
 [final] s_n >= 7 (n>=17), 8 (n>=32), 9 (n>=53), 10 (n>=82) universally

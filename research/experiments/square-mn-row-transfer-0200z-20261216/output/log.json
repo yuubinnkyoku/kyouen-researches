@@ -334,6 +334,22 @@
           "ratio": 1.0070888180026865
         }
       ]
+    },
+    {
+      "name": "CHK-ROW-STRIP",
+      "desc": "row-strip monotonicity P(w)<=P(w-1)+2 (table w=3..83; circle-horizontal line intersection <=2, 650-witness max per row=2) => inductive P(n)<=2n-132 from P(83)=34 (K0817) => M(n)=n universally for 84<=n<=132 incl. odd (n=85 first odd-n>=85 determination); at n=133 equals K0776 bound n+1, weaker for n>=134",
+      "pass": true,
+      "detail": {
+        "tableBad": [],
+        "maxPerRow": 2,
+        "stripBad": [],
+        "parity": {
+          "n133": 134,
+          "nPlus1_133": 134,
+          "n134": 136,
+          "nPlus1_134": 135
+        }
+      }
     }
   ],
   "allPass": true
