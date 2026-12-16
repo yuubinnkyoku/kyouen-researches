@@ -157,3 +157,40 @@ b·114 − P_hi(115) = 0.604564717（公刊 −0.60456・符号規約差のみ�
 小盤全列挙 n=3..12 が 633,708 円で公刊数と完全一致（per-n 34/223/997/3402/9141/
 21665/46390/90874/167539/293443）・**P(m) = Σ|v| の真の等号 790 例が本項の tightEq
 記録と完全一致**・弦ベクトル相異・原始方向相異・予算侵犯 0（厳密有理数比較）。
+
+## 追記2（2026-12-16・1620z 長期レーン・本キットの第二独立 vantage xcheck・XCHECK1620Z_OK）
+
+1620z 長期レーンセッションが本キットの第三者 xcheck を出版
+（`research/experiments/circle-primitive-direction-cap-xcheck-1620z-20261216/`・
+commit 3587e90f・全層 PASS・erratum 0）。上記 K2534 セッションの再現（1625z・
+独立実装・scale 1e-12）に続く**第二独立 vantage**（0840z/0855z precedent で両方保持）。
+重複層（閾値 116・n₁=118・マージン・honesty・小盤全列挙 633,708・tightEq 790）は
+両 vantage で一致。本 xcheck の非重複層:
+
+- **X0**: fetch 正本の git blob SHA 照合 + MANIFEST 再hash 3/3（検証対象は
+  出版側 d1ecf96a の末尾改行修正後の状態: script 2154dba2・log 106fd150・
+  README 8f4a045c）。**教訓: GitHub API fetch はテキスト末尾 LF 1 バイトを
+  落とすことがある**（log.json のみ終端改行なしで最初から byte-exact）。
+  blob SHA 照合が fetch 経路の喪失と repo 側の欠落を区別した。
+- **X1**: 出版 verifier 3 回再実行（Node v22.23.5・rc=0×3）・生成 log.json が
+  出版 log.json と byte-identical（md5 ee9c63e9）。
+- **X2-外部**: K2532/K2529 公刊キットとの provenance 照合（K2532 の
+  sWindowAtN0 [930.50906023319, 930.509060233372] が本項 Slo182float を内包・
+  budgetAtN0 = 928.5807730839873 桁一致・N_k 13..32 一致・K2529 の
+  minF0 有理数・633,708 一致）。
+- **XR 独立実装**（README 数学記述のみから・Python/Fraction・平方根和は
+  整数スケール区間 + squarefree 正規化等号判定・π は自前 Machin 型証明書）:
+  閾値 8 本（118/116/184/182）と honesty 4 点を厳密再現・r₂/Möbius 交叉・
+  box [−230,230]² で原始 129,232/全体 212,520・`primitiveLengthsUpTo61` 120
+  エントリ一致・補題A 全列挙域確認・全称傍証 [118,10⁵]（b·n・b·(n−1) 両規約）・
+  NM1-WIDE [116,2000]・LB' 全表（N_k 7..32・lbCross 8 点・
+  **snWindows 40 行の独立導出で完全一致**）・K2529 グリッド最小値の
+  Fraction 厳密一致・小盤全列挙（整数外接円キー）で per-n 円数・maxM・
+  **tightEq 790** すべて一致・予算は **b·(n−1) 側でも侵犯 0**・
+  **S 側の等号も 790 件（新規観測）**。
+- **MUT 外部 3/3**: pin 118→117・B_NUM 122901→122900・totalCircles −1 を
+  それぞれ検出。
+
+11×11 空盤は UNKNOWN（不変）・verdicts 不消費・check.py/build.py 未実施
+（repo checkout なし・慣例開示）。K2534 による閾値低下（116 → 89）は本項の
+計数側 P(m) を不変で使用しており、本追記の検証内容には影響しない。
