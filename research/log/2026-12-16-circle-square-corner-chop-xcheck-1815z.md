@@ -75,3 +75,54 @@
   センサス閉形式 2(3−√5)/4(3−√5)/4(2−√2) の独立検証が主軸）。
 - ③K2538 erratum 2 件（n=2 反例・π 下界）の in-place 修正の有無。
 - ④farrow6 harvest kit・r2378 battery kit は引き続き未出版→出版されたら第三者 xcheck。
+
+---
+
+# 続き（同セッション後半 2）: K2540 kit 第三者 xcheck 第二 vantage（XCHECK1815Z_K2540_OK・erratum 1 件〔感度帯上端〕・1845z M10 分類の精緻化）
+
+K2539 xcheck 出版（89b9ae2c + 2792015b・fetch-back 12/12）の直後に、次回レジューム
+最有力候補だった K2540 kit（`eight-point-obstruction-1826z-20261216/`・18:35Z 出版・
+補題 EIGHT・一様 chop 予算 cap 4(2−√2)・閾値 71 の手法最適性・センサス閉形式）の
+第三者 xcheck を同じセッション内で実施した。
+
+## 成果 7: K2540 xcheck 第二 vantage — XCHECK1815Z_K2540_OK・erratum 1 件（新規）
+
+- **vantage 重複の開示**: 1845z セッション（別の長期レーン）が先行で
+  `eight-point-obstruction-xcheck-1845z-20261216/`（XCHECK1845Z_OK・X2 10 件・
+  XR 1,173 検査）を出版済み（K2540 item 追記 1）。本セッションは独立実装の
+  **第二 vantage**（`eight-point-obstruction-xcheck-1815z-20261216/`・10 ファイル）。
+  重複層はすべて一致。本 vantage 独自の新規成果は erratum 1 件。
+- **X0**: git blob SHA 4/4・sha256 3/3 vs MANIFEST（現行版・出版後の更新なし）。
+- **X1**: 現行 script 3 回再実行 rc=0 ×3・allPass=true checks=7・出版 log.json
+  （18:30:31.902Z）と 3 回とも内容一致。
+- **XR**: 独立 Python 6/6 PASS・3 回 byte-identical（sha256 a8f6babe…・約 1.5 秒）。
+  補題 EIGHT を isqrt 全列挙（形状非仮定）で s=3..1000 全数・周長恒等式 1e-18 厳密・
+  cap 窓 tight Pell 再導出・障壁二精度・cap/239-204 両方で最初の通過 71・
+  センサス 7,966 m≥5 円・隅クラス argmin 閉形式 1e-18 厳密一致（弦² 多重集合一致・
+  8 点円 9 盤同定は −Dd = s·det 整数恒等式）・交叉 3 点文字列一致。
+- **erratum（新規・感度帯上端の規約混同）**: kit の
+  「閾値 71 ⟺ d ∈ (280 − P_lo(71), 276 − P_hi(70)] = (0.636987610809, 2.467939505584]」
+  （K2539 と同じ規約ラベル）について、**操作閾値（P_lo 走査）の真の切替点は
+  276 − P_lo(70) = 2.467939505654**（K2539 公刊端点）。反証: d = 2.467939505600
+  （表示上端の外）でも閾値は 71（P_lo(70) ≤ 276−d で 70 未決着）→「⟺」は偽。
+  擁護可能な読みとして 584 = 276 − P_hi(70) は「1e-12 認証可能帯の上端」
+  （真の P(70) < P_hi(70) ≤ 276−d なら 70 未決着が確定）という別規約の正しい値
+  だが、「K2539 と同じ規約」表記と ⟺ 主張は誤り。**1845z M10 ノート
+  （「erratum ではない」）の数値導出の正当性には同意しつつ、帯主張・規約ラベルは
+  反証で偽と判断**（修正判断は chain-owner・本体結論〔障壁・最適性・頑健性〕は
+  両端点で不変・kit allPass 不変）。
+- X2 は未実施（1845z が 10 件出版済み・重複のため開示）。
+
+## エピステミック状態（K2540 分）
+
+- **11×11 空盤は UNKNOWN（不変）**・verdicts 不消費。K2540 は手法限界確定で
+  11×11 勝敗そのものではない。check.py / build.py 未実施（慣例開示）。
+
+## 次回レジューム（更新）
+
+- ①K2540 erratum（感度帯上端）と K2539 erratum（P_hi(72) 表示）の chain-owner
+  による修正の有無を確認。
+- ②K2538 erratum 2 件（π 下界・n=2 反例）の in-place 修正の有無。
+- ③farrow6 harvest kit・r2378 battery kit は引き続き未出版→出版されたら第三者 xcheck
+  （farrow6 は 1605z postnote 事前コミット期待値表との node-exact 比較が主軸）。
+- ④8816/4725/6239 lane は 1505z reclaim で in flight（公開データから進行不可視）。
