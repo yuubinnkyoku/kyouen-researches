@@ -190,8 +190,10 @@ Readings:
   subquadrangle `W(3,2) = GQ(2,2)` in `H(3,4)`, the fixed structure of a Baer involution: the
   involution class has size **36** here, which is the number of symplectic subquadrangles the
   literature gives for `H(3,4)`. So this row is a *gate* on the machinery, not a new result, and
-  an external audit of this round is what pinned the name (`PGammaU(4,2)` has order
-  51,840 = 2·|PGU(4,2)|, and the 15-point subquadrangles are the `W(3,q)`-type ones).
+  an external audit of this round is what pinned the name (the group here is `PGammaU(4,2)` of
+  order 51,840 = 2·|PSU(4,2)| = 25,920·2, and the 15-point subquadrangles are the `W(3,q)`-type
+  ones; note `|PGU(4,2)| = 8,640` because `GU(4,2) = SU(4,2)` has a kernel of order 3 on the
+  projective points, so read the order from `PSU`).
 * **`H(3,4)`, order 3 with 9 fixed points — a maximum cap.** The 9 fixed points are pairwise
   non-collinear (`is_cap` true, induced degree 0) and `α = 9`, so the fixed points are a
   maximum cap and the fixed complex contains a **9-simplex**; `dim = 8 = α − 1` attains the
