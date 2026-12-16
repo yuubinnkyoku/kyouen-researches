@@ -210,6 +210,11 @@ were asked to break the theorem and to find prior art.  Between them they found:
 * the prior art of section 5 and the `Q(4,3)` comparison of section 3, which is now the round's
   increment.
 
+The audits refer to this round's two items by their provisional numbers `K2486`/`K2487`.  Another
+lane published its own `K2486` before this one merged, so the items are `K2488` (the dictionary
+theorem) and `K2489` (the computation) on `main`; the audit transcripts are left as raw primary
+sources and not rewritten.
+
 ## References
 
 Prior art, as reported by the audit and spot-checked here (title/venue confirmed by search; the

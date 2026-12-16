@@ -1,5 +1,5 @@
 ---
-id: K2486
+id: K2488
 title: "連結グラフの臨界群で p が割る不変因子の本数は Laplacian の mod p 退化次数から決まる: #{i : p | d_i} = nullity_{F_p}(L) - 1。証明は行和・列和が 0 だから行と列を 1 本ずつ落としても rank_p が変わらない、の 2 行で、Z^n = Z·1 + Λ の分解も「L' が L|_Λ を表す」も使わない（どちらも偽。K_2 で L'=[1]、L|_Λ=[2]）。代数としては標準的な elementary-divisor/rank 関係の mod p の場合で新規ではない"
 kind: proposition
 status: proved
@@ -13,8 +13,8 @@ aliases:
 - サンドパイル群の support prime は (k-r)(k-s)n の素因子
 relations:
 - type: related
-  target: K2487
-  note: "本項の等式を 9 グラフ × 25 素数で検査し、対応すべてで成立したのが K2487。本項は等式と証明、K2487 は値・等スペクトル対・先行研究の再現"
+  target: K2489
+  note: "本項の等式を 9 グラフ × 25 素数で検査し、対応すべてで成立したのが K2489。本項は等式と証明、K2489 は値・等スペクトル対・先行研究の再現"
 - type: related
   target: K2480
   note: "対照のための参照。K2480 は『純粋でない複体はホモロジー多様体でない』を定義から落とす。本項も代数だけで落とす種類の命題だが、対象はホモロジーではなく Laplacian の Smith 標準形で、依存関係はない"
