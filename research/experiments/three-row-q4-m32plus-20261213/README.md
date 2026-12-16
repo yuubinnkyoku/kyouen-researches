@@ -88,6 +88,15 @@ agg_m33plus.py が機械検査・fast は 2語エンジン単独）。m=36 の�
 やり直して再掃引した（再掃引 run が正本）。
 不確定幅は **37..68**（32幅）。
 
+### m=37（完了・three-row-q4-m37plus-20261216 として出版）
+
+2026-12-16（UTC）に 8 チャンク分割（7チャンク各971+末尾973・C(37,3)=7770）で掃引し、
+**P(37) established (witness-free)** として three-row-q4-m37plus-20261216 キットに
+出版した（治具は m36plus 出版版と byte-identical・exactly-once 分割は
+agg_m33plus.py が機械検査・fast は 2語エンジン単独・300秒上限による12/13完了後の
+第13プロファイル単独補完を開示）。
+不確定幅は **38..68**（31幅）。
+
 ## 範囲と限界
 
 - 各幅の witness-free 判定は列挙閉包（family 構造完全探索 + fast circle-class 列挙 + lemma 算術キル）
