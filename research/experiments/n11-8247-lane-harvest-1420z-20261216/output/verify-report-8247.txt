@@ -1,0 +1,8 @@
+rows_total=56 measured=56 pending=0
+win=4 loss=52 indef=0
+win_rows=[2558, 2559, 2560, 2587]
+indef_rows=[]
+pending_rows=[]
+two_impl_measured=56 agree=56
+dupkey cross-check: intra 0; backward cross: r2558=r1415 (class 5160, MEASURED WIN gate 1 @4,318,696 15M / third 1 @5,010,375 15M, 167th lane — fresh lane measurement must agree, WIN/LOSS conflict must be flagged at assembly), r2560=r2499 (class 6239, unmeasured MUTUAL pair — whichever side measures first creates the pin obligation); forward cross: r2580=r3646 (class 9211, unmeasured, no pin obligation yet); machine-checked at prep 2026-12-13 by awk and python independent derivations
+BAD=0
