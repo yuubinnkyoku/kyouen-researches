@@ -211,3 +211,30 @@ research/experiments/circle-square-corner-chop-1815z-20261216/
   8 点円（m = 8・欠損ちょうど 4(2−√2)・全 n ≥ 4）により **4(2−√2) で頭打ち**
   と確定し、本項の閾値 71 は P×CHOP 手法の厳密最適値と確定した
   （K2540-eight-point-circle-obstruction を参照）。
+
+## 追記 2（2026-12-16 1830Z・第三者検証）
+
+- **XCHECK1830Z_OK — 全層 PASS**。kit:
+  `research/experiments/circle-corner-chop-xcheck-1830z-20261216/`（12 ファイル）。
+- X0: 原本出版（18:22Z）の git blob SHA 4/4・sha256 3/3 vs MANIFEST。
+  検証実行中の 18:35:06Z 表示 erratum in-place 修正（e8128744）後の
+  **再出版版も X0'/X1' で再検証**（git blob 4/4・3 回再実行が新 log.json と
+  内容一致・新旧 diff は chopDeficit 表示文字列のみ）。
+- X1: 出版 script 3 回再実行が出版 log.json と内容一致（新旧とも・
+  stripped sha256 8467f6c5… / 40099b5b…）。
+- X2: 外部変異 6 kill + 1 benign（CHOP_NUM 239→238 は公表感度帯
+  d ∈ (0.637, 2.468) 内で正しく非検出・550 で kill。他 5 変異 kill）。
+- XR: 独立 Python 実装（出版 JS とコード共有なし）**641,798 検査 BAD=0**・
+  3 回 byte-identical。閾値 71/73・最小性・KP5 表・S×CHOP 108・定数
+  （独立 π が出版方向付き丸め区間の内部）・補題CORNER/CHOP（CHOP は
+  厳密有理数クリップで 1e-25 精度）・センサス全再現・LB'''' 表・決定行。
+- **独自層1（方法論ノート・値は無傷）**: CHK-CENSUS-STRUCT の切り取り予算判定は
+  floor 下界（侵犯検出のみ可能）。XR は **ceil 上界**で
+  「上界 ≤ 予算 ⟹ Σ|v| ≤ 予算」を 4隅円以外 633,698 円すべてで健全確認
+  （侵犯 0・inconclusive band 0）。系 5 のセンサス主張は上界側からも成立。
+- **独自層2（cap 方向・1815z K2538-xcheck が本項に残した未検証論点を閉鎖）**:
+  系 1 の P_hi 規約について **KP5 の P_hi/P_lo 規約不一致は n=3..10000 で 0 件**・
+  census 4隅円以外全円 m ≤ KP5(n)・**n=4 では m=8 = KP5(4) で cap が厳密に達成**
+  （実効タイトの初例）。K2538 の n=2 反例クラスは「m ≥ 5 円」限定で構造的に
+  到達不能（n=2 の盤に m ≥ 5 円は存在しない）。
+- 11×11 空盤は UNKNOWN（不変）・verdicts 不消費。
