@@ -52,6 +52,28 @@ class LawArithmetic(unittest.TestCase):
         self.assertEqual(law.combinatorial_bound(), 45)
 
 
+class FieldSizes(unittest.TestCase):
+    def test_prime_power_filter(self):
+        # Regression: the first version compared the power p^e with 1 instead of
+        # checking that q had been fully divided out, so every q failed.
+        self.assertEqual([q for q in range(2, 21) if law.is_prime_power(q)],
+                         [2, 3, 4, 5, 7, 8, 9, 11, 13, 16, 17, 19])
+        self.assertFalse(law.is_prime_power(6))
+        self.assertFalse(law.is_prime_power(10))
+        self.assertFalse(law.is_prime_power(12))
+        self.assertTrue(law.is_prime_power(16))
+
+    def test_covering_fields_are_fields(self):
+        # q = 10 is not a field order, so it must never appear in the table.
+        for q, _ in law.covering_fields_attainable(law.ATTAINABLE_E_CHAR2):
+            self.assertTrue(law.is_prime_power(q))
+        self.assertEqual([q for q, _ in law.covering_fields_attainable()],
+                         [7, 9, 11, 13])
+        self.assertEqual([q for q, _ in law.covering_fields_attainable(
+            law.ATTAINABLE_E_CHAR2)], [4, 7, 9, 11, 13, 16])
+        self.assertEqual(law.covering_window(), [4, 5, 7, 8, 9, 11, 13, 16])
+
+
 class Fields(unittest.TestCase):
     def test_gf4_cube_roots_of_minus_one(self):
         F = fields.binary(*fields.GF4)

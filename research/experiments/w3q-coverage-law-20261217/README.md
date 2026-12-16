@@ -84,7 +84,7 @@ different surface.
 
 ## Gates and tests
 
-123 gates, 0 failed; 15 unit tests.  The artifact is byte-reproducible
+124 gates, 0 failed; 15 unit tests.  The artifact is byte-reproducible
 (`output/model.json`, timing kept apart in `output/timing.json`).  The
 gates check, per surface: that the union of the line point sets equals its
 inclusion-exclusion count, that the first moment is `27(q+1)`, that the

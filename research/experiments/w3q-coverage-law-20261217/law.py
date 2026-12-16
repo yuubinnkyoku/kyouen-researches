@@ -88,7 +88,7 @@ def existence_window(limit=60):
     out = []
     for q in range(2, limit + 1):
         lo, hi = sandwich(q)
-        if lo <= hi:
+        if lo <= hi and is_prime_power(q):
             out.append(q)
     return out
 
@@ -98,7 +98,7 @@ def finite_covering_fields():
     out = []
     for q in range(2, 60):
         lo, hi = sandwich(q)
-        if lo <= hi and required_e(q) <= combinatorial_bound():
+        if lo <= hi and required_e(q) <= combinatorial_bound() and is_prime_power(q):
             out.append(q)
     return out
 
@@ -117,6 +117,35 @@ def char_zero_bound():
     return 18
 
 
+def is_prime_power(q):
+    """Whether a field of order q exists.
+
+    Every conclusion about which fields can be covered has to be filtered through
+    this: q = 10 and q = 12 are not field sizes, so "coverage over F_10" is not a
+    statement about anything.
+    """
+    if q < 2:
+        return False
+    for p in range(2, q + 1):
+        if q % p:
+            continue
+        while q % p == 0:
+            q //= p
+        return q == 1 and _prime(p)
+    return False
+
+
+def _prime(p):
+    if p < 2:
+        return False
+    d = 2
+    while d * d <= p:
+        if p % d == 0:
+            return False
+        d += 1
+    return True
+
+
 def covering_window(bound=None):
     """The fields where coverage is arithmetically possible at all.
 
@@ -124,11 +153,12 @@ def covering_window(bound=None):
     """
     if bound is None:
         bound = combinatorial_bound()
-    return [q for q in range(2, 40) if required_e(q) <= bound]
+    return [q for q in range(2, 40)
+            if required_e(q) <= bound and is_prime_power(q)]
 
 
 def attainable_required_e(bound=None):
-    """q -> the Eckardt count that coverage over F_q would force."""
+    """q -> the Eckardt count that coverage over F_q would force (fields only)."""
     return {q: required_e(q) for q in covering_window(bound)}
 
 

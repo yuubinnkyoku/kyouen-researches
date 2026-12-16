@@ -260,14 +260,17 @@ def main():
 
     # The predictions the law makes about fields, not about surfaces.
     tbl = law.attainable_required_e()
-    g("window-from-bound", law.covering_window() == list(range(4, 17)),
+    g("window-from-bound",
+      law.covering_window() == [4, 5, 7, 8, 9, 11, 13, 16],
       {"window": law.covering_window()})
-    g("window-char0", law.covering_window(law.char_zero_bound()) == [7, 8, 9, 10,
-                                                                    11, 12, 13],
+    g("window-char0",
+      law.covering_window(law.char_zero_bound()) == [7, 8, 9, 11, 13],
       {"window": law.covering_window(law.char_zero_bound())})
+    # Symmetry about 10 is a property of the quadratic itself, not of field sizes,
+    # so this one is checked on all integers rather than on prime powers.
     g("required-e-symmetric-about-ten",
-      all(tbl[q] == tbl[20 - q] for q in (4, 5, 6, 7, 8, 9, 10)),
-      {"table": tbl})
+      all(law.required_e(q) == law.required_e(20 - q) for q in range(4, 17)),
+      {"table": {str(q): law.required_e(q) for q in range(4, 17)}})
     g("fermat-covering-fields",
       sorted(q for q, e in tbl.items() if e in (18, 45)) == [4, 7, 13, 16],
       {"fields": sorted(q for q, e in tbl.items() if e in (18, 45))})
@@ -275,21 +278,23 @@ def main():
       [q for q, e in tbl.items() if e == 10] == [9, 11],
       {"fields": [q for q, e in tbl.items() if e == 10]})
     outside = list(range(2, 4)) + list(range(17, 40))
+    g("prime-power-filter", [q for q in range(4, 17) if law.is_prime_power(q)]
+      == [4, 5, 7, 8, 9, 11, 13, 16],
+      {"q": [q for q in range(4, 17) if law.is_prime_power(q)]})
     g("char0-covering-fields",
-      [q for q, _ in law.covering_fields_attainable()] == [7, 9, 10, 11, 13],
+      [q for q, _ in law.covering_fields_attainable()] == [7, 9, 11, 13],
       {"fields": law.covering_fields_attainable()})
     g("char2-covering-fields-adds-four-and-sixteen",
       [q for q, _ in law.covering_fields_attainable(law.ATTAINABLE_E_CHAR2)]
-      == [4, 7, 9, 10, 11, 13, 16],
+      == [4, 7, 9, 11, 13, 16],
       {"fields": law.covering_fields_attainable(law.ATTAINABLE_E_CHAR2)})
     # Without characteristic 2, e = 45 is unreachable, so q = 4 and 16 drop out
     # of the covering list as well.
     g("window-not-sufficient-char0",
-      law.non_covering_fields_in_window() == [4, 5, 6, 8, 12, 14, 15, 16],
+      law.non_covering_fields_in_window() == [4, 5, 8, 16],
       {"fields": law.non_covering_fields_in_window()})
     g("window-not-sufficient-char2",
-      law.non_covering_fields_in_window(law.ATTAINABLE_E_CHAR2)
-      == [5, 6, 8, 12, 14, 15],
+      law.non_covering_fields_in_window(law.ATTAINABLE_E_CHAR2) == [5, 8],
       {"fields": law.non_covering_fields_in_window(law.ATTAINABLE_E_CHAR2)})
     # The per-field criterion only speaks where its hypothesis holds: the
     # censuses with fewer than 27 rational lines are excluded, not excused.
