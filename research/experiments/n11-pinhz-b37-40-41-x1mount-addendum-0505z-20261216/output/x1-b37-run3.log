@@ -1,0 +1,81 @@
+PASS A: output inventory exact (27 files) | extra=[] missing=[]
+PASS A: no conflict/mismatch marker files
+PASS A: pinned worklist sha256
+PASS A: far rows in worklist with pinned key/legal
+PASS B r8793: partner lane raws found (13 files)
+PASS B r8793 pp1: replay_done + single replay line
+PASS B r8793 pp1: stderr empty
+PASS B r8793 pp2: replay_done + single replay line
+PASS B r8793 pp2: stderr empty
+PASS B r8793 pp3: replay_done + single replay line
+PASS B r8793 pp3: stderr empty
+PASS B r8793 pp4: replay_done + single replay line
+PASS B r8793 pp4: stderr empty
+PASS B r8793: gate 4/4 node-exact (fields 4-8) | got ['88', '0', '15000000', '1', '14248170']
+PASS B r8793: .gate.fields4-8 == gate value
+PASS B r8793: .done == "res nodes 15000000"
+PASS C r8793: partner gate 4 passes present + identical
+PASS C r8793: far gate == partner gate ledger (node-exact) | far=88,0,15000000,1,14248170 partner=88,0,15000000,1,14248170
+PASS C r8793: partner gate .done res/nodes agree
+PASS B r8793: third A/B prefix + result field
+PASS B r8793: third pair node-identical (fields 1-8,10-)
+PASS B r8793: third.done == "res nodes 30000000 pair-identical"
+PASS C r8793: partner third A/B @30M present
+PASS C r8793: partner third pair identical
+PASS C r8793: far third == partner third ledger (fields 3-8,10-) | far=5,88,88,1,16791979,9277993,1153202979583823872,16384,clean,q
+PASS C r8793: partner third.done res/nodes agree
+PASS B r8793: input.csv == printf form
+PASS B r8793: worklist line lo/hi/legal agree
+PASS B r43784: partner lane raws found (13 files)
+PASS B r43784 pp1: replay_done + single replay line
+PASS B r43784 pp1: stderr empty
+PASS B r43784 pp2: replay_done + single replay line
+PASS B r43784 pp2: stderr empty
+PASS B r43784 pp3: replay_done + single replay line
+PASS B r43784 pp3: stderr empty
+PASS B r43784 pp4: replay_done + single replay line
+PASS B r43784 pp4: stderr empty
+PASS B r43784: gate 4/4 node-exact (fields 4-8) | got ['80', '0', '15000000', '1', '14413212']
+PASS B r43784: .gate.fields4-8 == gate value
+PASS B r43784: .done == "res nodes 15000000"
+PASS C r43784: partner gate 4 passes present + identical
+PASS C r43784: far gate == partner gate ledger (node-exact) | far=80,0,15000000,1,14413212 partner=80,0,15000000,1,14413212
+PASS C r43784: partner gate .done res/nodes agree
+PASS B r43784: third A/B prefix + result field
+PASS B r43784: third pair node-identical (fields 1-8,10-)
+PASS B r43784: third.done == "res nodes 30000000 pair-identical"
+PASS C r43784: partner third A/B @30M present
+PASS C r43784: partner third pair identical
+PASS C r43784: far third == partner third ledger (fields 3-8,10-) | far=5,80,80,1,17100117,9628484,1155173304957403136,1081344,clean
+PASS C r43784: partner third.done res/nodes agree
+PASS B r43784: input.csv == printf form
+PASS B r43784: worklist line lo/hi/legal agree
+PASS D: driver sha256 == pinned | 29b6155aee96fec710d87621dacda43aba1f63a28af4afcd805d209db1991a14
+PASS D: driver BANK/WORK constants
+PASS D: driver gate cap 15M / third cap 30M
+PASS D r8793: driver pinned egate == lane raws | 88,0,15000000,1,14248170
+PASS D r8793: driver pinned ethird == lane raws
+PASS D r43784: driver pinned egate == lane raws | 80,0,15000000,1,14413212
+PASS D r43784: driver pinned ethird == lane raws
+PASS E: PINHZ37_START exactly 1 + pins + original claim ref
+PASS E: PINHZ37R_START exactly 1 + reclaim claim ref
+PASS E: original claim-before-measure (claim 03:21:13Z < START 03:21:39)
+PASS E: reclaim claim-before-measure (claim 03:43:59Z < RECLAIM_START 03:44:12)
+PASS E r8793: START count 1
+PASS E r8793: SKIP count 1
+PASS E r8793: gate 4/4 count 1
+PASS E r8793: GATE_PARTNER_MATCH count 1
+PASS E r8793: third pair identical line
+PASS E r8793: THIRD_PARTNER_MATCH line
+PASS E r43784: START count 2
+PASS E r43784: SKIP count 0
+PASS E r43784: gate 4/4 count 1
+PASS E r43784: GATE_PARTNER_MATCH count 1
+PASS E r43784: third pair identical line
+PASS E r43784: THIRD_PARTNER_MATCH line
+PASS E: PINHZ37R_DONE exactly 1 and last
+PASS E: no findings (CONFLICT/NOT_NODE_EXACT/PAIR_MISMATCH/HARD_ERROR/PARSE_FAIL/CORRUPT/DEADLINE_STOP)
+PASS F: SRC host_bin pin
+PASS F: SRC third_impl.js pin
+
+PINHZ37_OK checks=79 BAD=0

@@ -1,0 +1,22 @@
+# mutation tests (negative controls) — each tampered copy must FAIL
+# run: cp -r <root> /tmp/mutX; <tamper>; python3 /tmp/mutX/xcheck/scripts/mainonly_xcheck.py /tmp/mutX
+
+mutA: b37 kit r8793 gate pp2.out nodes 14248170->14248171 (single digit)
+  CHECK M0.b37       MANIFEST-sha256 full kit=n11-pinhorizon37-crosscap-0321z-20261216 FAIL | entries=34 bad=1 missing=0 extra=0
+  CHECK B3.b37.r8793.15000000 gate 4/4 node-exact fields4-8 + key pin                    FAIL | distinct=2/4 got=88,0,15000000,1,14248170 expect=88,0,15000000,1,14248170
+  RESULT FAILURES_PRESENT
+
+mutB: partner r1632 host raw-third nodes 16791979->16791978 (single digit)
+  CHECK M0.r1632     MANIFEST-sha256 subset host=n11-class16008-segment-1616-1670-battery-two-hundred-thirty-eighth-host FAIL | present=4 bad=1 unmatched=0 manifest=70
+  CHECK C2.b37.r8793 partner r1632 third A/B == kit third fields3-8,10- (main-only path) FAIL | DIFFER
+  RESULT FAILURES_PRESENT
+
+mutC: evidence claim-commit copy b37-orig 'second'->'secondX' (one byte)
+  CHECK X1.b37-orig  claim doc byte-identical main==evidence==claimcommit       FAIL | len=3404
+  RESULT FAILURES_PRESENT
+
+mutD: b40 measure.log GATE_PARTNER_MATCH->GATE_PARTNER_MISMATCH (marker tamper)
+  CHECK M0.b40       MANIFEST-sha256 full kit=n11-pinhorizon40-crosscap-0338z-20261216 FAIL | entries=34 bad=1 missing=0 extra=0
+  CHECK B8.b40.GATE_PARTNER_MATCH measure.log count 'GATE_PARTNER_MATCH'                     FAIL | got=0 expect=2
+  CHECK B9.b40       no findings markers in measure.log                         FAIL | hits=2
+  RESULT FAILURES_PRESENT
