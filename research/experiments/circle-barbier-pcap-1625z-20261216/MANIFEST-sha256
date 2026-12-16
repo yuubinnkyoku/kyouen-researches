@@ -2,5 +2,6 @@ MANIFEST-sha256 — circle-barbier-pcap-1625z-20261216
 kit: research/experiments/circle-barbier-pcap-1625z-20261216/
 scripts/circle_barbier_cap.js: e279598c70a936354075553f6682b4ac41e9245fa55201adc1fee597fce7798d
 output/log.json: 0ed51cf5da4044eea0ae301143e1e6f84c3372d76a89c67ba13914fbdedde1d7
-README.md: 896b39145b480ab525ae9bad5f1b6f95b1047dfb7fe8cbfdcb0487f523bce263
+README.md: b74848d9fd709bdcc014c5fadcc9c35eaf2da5146e028a7cf6f25bb9eaaca2d4
 repro: 3 runs allPass=true checks=29, content-identical (diff = meta.generated timestamp + per-check ms only)
+erratum 2026-12-16 1700z: README 小数誤記訂正（4.4429066 → 4.4428898・prose only・分数は全箇所で正確）に伴う README sha 更新

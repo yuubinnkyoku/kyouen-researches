@@ -1,0 +1,31 @@
+X0 fetch rehash (1620z session, fetched via GitHub API get_file_contents at ~16:22Z, HEAD c0e86a63+)
+target kit commit: de966135d681d69f4a2f781fc3d2b28e8bc964ba (16:17:45Z)
+
+repo-side git blob SHAs (from API):
+  scripts/circle_primitive_direction_cap.js  2154dba27940a0bbb5c76dd847aff28831f39396 (37219 B)
+  output/log.json                           106fd150b08522e9b49e7ee199839e7746925501 (11822 B)
+  README.md                                 8f4a045cbf2e437ee09b4532a34b3e38ec6fd6a1 (11813 B)
+  MANIFEST-sha256                           c5ffe901f646c3bb761b7da384d30414a4a21232 (266 B)
+
+local git blob SHA after trailing-newline restore (sha1("blob <len>") + content):
+  2154dba27940a0bbb5c76dd847aff28831f39396  circle_primitive_direction_cap.js  MATCH
+  106fd150b08522e9b49e7ee199839e7746925501  log.json                           MATCH
+  8f4a045cbf2e437ee09b4532a34b3e38ec6fd6a1  README.md                         MATCH
+
+sha256 rehash vs kit MANIFEST-sha256:
+  838302c9f00c87b30cf8b7d3b6682e025640aaaad1b6d653c31170f23b39384a  circle_primitive_direction_cap.js  MATCH
+  f0c9a16e91d1e555cab015611d3095c1bcaad00a878bd34d49cef2d22364f231  log.json                           MATCH
+  668b0271a188a9d4c30321f9f30900e4bbd0e9a79ca5b247d28d87c423cd3115  README.md                         MATCH
+
+INCIDENT (fetch pipeline): raw fetch lost exactly 1 trailing LF byte on 3 of 4 files
+(script 37218 vs 37219, README 11812 vs 11813, MANIFEST 265 vs 266); log.json has no
+trailing newline in the repo and was byte-exact on first fetch. Detected by git blob SHA
+mismatch, restored, re-verified. MANIFEST was correct all along; the loss was in the
+fetch/write pipeline, not in the published kit.
+
+TIMELINE DISCLOSURE: the 1615z publisher pushed a trailing-newline fix of their own kit
+(commit d1ecf96a, 16:23:34Z: "MANIFEST-sha256 and actual files consistency restored")
+while this xcheck's fetches were in flight (16:22-16:25Z). All blob SHAs and MANIFEST
+hashes recorded above were taken from the post-fix state (fetched ~16:25Z), and the
+X1 rerun used the post-fix script (byte-identical log.json). The verification target of
+this xcheck is therefore the current (post-d1ecf96a) published kit.

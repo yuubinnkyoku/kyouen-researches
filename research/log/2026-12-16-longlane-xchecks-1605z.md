@@ -67,3 +67,37 @@ kit `research/experiments/width85-erratum-xcheck-1605z-20261216/`:
 - 8816/4725/6239 lane は 1505z reclaim で in flight（公開データからは進行不可視）。
 - 並走活発（本セッション中に fff08aa2/ecf6a4b1 を観測・push 直前に HEAD 再取得・
   fetch-back git blob SHA 照合を実施）。
+
+## 成果 4（追記・16:35Z 以降）: K2533 kit 第三者 xcheck — 全層 PASS（第 3 vantage）
+
+compaction を挟んで継続し、K2533 kit（circle-primitive-direction-cap-1615z・
+de966135 + d1ecf96a 末尾改行修正）を公開データのみで第三者検証した。
+kit: `research/experiments/circle-primitive-xcheck-1605z-20261216/`（commit 39073930）。
+
+- X0 3/3（初期 fetch が d1ecf96a 前の stale 内容を返した経路障害を MANIFEST hash・
+  blob SHA 双方照合で検出・復元し現行内容で検証。README に開示）。
+- X1: 3 回再実行 byte-identical（stdout 00328510…×3・出版 log.json 再生成
+  f0c9a16e… 一致）。
+- X2: 外部変異 5 種 5/5 kill（CHK-CONST-PI・CHK-THRESH-P-NM1-PIN・
+  CHK-VEC-PRIMCOUNT 連鎖・CHK-SN-K2482-OLDCOMPOSITE・CHK-CONST-B）。
+  変異実行が script 仕様でローカル log.json を上書きしたが無変異再実行で
+  byte-identical 復元（evidence に記録）。
+- XR: 独立 JS 実装 38/38 PASS（10 進 2 精度・per-vector gcd 列挙・N_k 7..40・
+  up-set・奇数窓・単調性認証計数・独自円列挙 n=3..8 で補題V 侵犯 0・等号 194 例
+  は float 窓全幅で安定）。開発中に XR 自身のバグ 3 件（upLE の b 掛け忘れ・
+  BigInt float 変換切り詰め・円キー分母符号）を発見修正。3 回 byte-identical
+  d641cd16…。
+- 重複開示: 1620z セッションの Python xcheck（3587e90f・16:33Z・item 追記2）と
+  K2534 kit 内再現（1625z・item 追記）が先行。both kept 慣例で第 3 vantage として
+  出版（item 追記3）。K2534（a5e53184）が予算側改良で閾値 116→89 に低下させたが
+  K2533 の主張は不変。
+
+## 状態と次回レジューム（成果 4 反映・追記）
+
+- **11×11 空盤は UNKNOWN（不変）**・verdicts 不消費・check.py/build.py 未実施
+  （repo checkout なし・慣例開示）。
+- farrow6 harvest kit・r2378 battery kit は引き続き未出版 → 出版されたら
+  第三者 xcheck（farrow6 は成果 2 の表との node-exact 比較が主軸）。
+- K2533 xcheck は 3 vantage で飽和（1625z・1620z・1605z）。次の xcheck 候補は
+  K2534 kit（Barbier/Cauchy・閾値 89・まだ第三者検証なし）。
+- 8816/4725/6239 lane は 1505z reclaim で in flight（公開データからは進行不可視）。
