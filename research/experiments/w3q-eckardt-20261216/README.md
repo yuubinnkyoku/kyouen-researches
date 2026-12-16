@@ -85,9 +85,25 @@ a hand-written closed form), and reproduces every number here for
 `261 = 81 + 18 + 162` of the `F_13` surface points into points on one,
 two and three of the lines.
 
+## Mutation harness
+
+`10` mutants, `8` killed, `2` survived; the tree was re-checked
+clean afterwards: `True`.
+
+- `m-off-by-one` (census.py): killed-gate
+- `triple-if-four` (census.py): killed-gate
+- `rref-pivot-shifted` (pg3.py): SURVIVED
+- `dot-by-integer-sum` (pg3.py): killed-gate
+- `no-spectrum-trim` (caps.py): killed-gate
+- `cap-is-clique` (caps.py): killed-gate
+- `correlation-sign-flipped` (polarity.py): killed-gate
+- `star-count-wrong` (run.py): killed-gate
+- `d-plus-2t` (run.py): killed-gate
+- `ten-meetings-becomes-eleven` (census.py): SURVIVED
+
 ## Gates
 
-`110` gates, `0` failed.  Digest `59dee51f67ecdc69`.
+`113` gates, `0` failed.  Digest `6e57e9db229aaf2f`.
 
 ## Files
 
@@ -103,3 +119,4 @@ two and three of the lines.
 | `make_readme.py` | regenerates this file from the artifact |
 | `output/model.json` | the artifact |
 | `output/timing.json` | wall clock, kept out of the artifact so it reproduces |
+| `output/mutants.json` | the mutation harness record |

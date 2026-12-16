@@ -281,10 +281,20 @@ def run():
     gate("pigeonhole-bound-tight-only-at-q-4", 2 * (4 + 1) == 10)
 
     # ---- the correspondence is not a polarity ----------------------------
-    for name in ["GF(4)", "GF(7)"]:
+    for name in ["GF(4)", "GF(7)", "GF(13)", "GF(16)"]:
         f = data["fields"][name]
         gate("no-correlation-carries-planes-to-points-" + name,
              f["correlation_dimension"] == 0, f["correlation_dimension"])
+    # A solver that never finds anything would make the negative result above
+    # vacuous, so it has to recover a correlation that exists.  This lives in
+    # the artifact and not only in the tests for exactly that reason.
+    Fc = pg3.GF(7)
+    units = [pg3.canonical(Fc, v) for v in
+             [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (1, 1, 1, 1)]]
+    basis = polarity.correlations(Fc, [(u, u) for u in units])
+    gate("correlation-solver-recovers-the-identity",
+         any(polarity.determinant(Fc, [list(b[i * 4:(i + 1) * 4]) for i in range(4)]) != 0
+             for b in basis), len(basis))
 
     # ---- the graph is the same board in every field ----------------------
     base = graphs["GF(4)"]

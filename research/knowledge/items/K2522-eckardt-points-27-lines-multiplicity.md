@@ -40,7 +40,7 @@ artifacts:
   note: "交点ごとの m_P = (その点を通る直線数) − 1、三角形、平面に載る 3 直線。平面は全列挙せず 135 の交差対の張る平面だけを候補にする"
 - path: research/experiments/w3q-eckardt-20261216/run.py
   role: solver
-  note: "109 ゲート。補題・恒等式・強制・標数二分・盤の同型を検査し output/model.json を書く"
+  note: "113 ゲート。補題・恒等式・強制・標数二分・盤の同型を検査し output/model.json を書く"
 - path: research/experiments/w3q-eckardt-20261216/output/model.json
   role: data
   note: "digest は README の Gates 節に記録。elapsed は output/timing.json に分離して artifact を byte 再現可能にした"

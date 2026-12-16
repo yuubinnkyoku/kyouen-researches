@@ -109,6 +109,19 @@ def main():
     lines.append("`261 = 81 + 18 + 162` of the `F_13` surface points into points on one,")
     lines.append("two and three of the lines.")
     lines.append("")
+    mut = os.path.join(HERE, "output", "mutants.json")
+    if os.path.isfile(mut):
+        with open(mut, encoding="utf-8") as fh:
+            m = json.load(fh)
+        lines.append("## Mutation harness")
+        lines.append("")
+        lines.append("`%d` mutants, `%d` killed, `%d` survived; the tree was re-checked"
+                     % (m["total"], m["total"] - m["survived"], m["survived"]))
+        lines.append("clean afterwards: `%s`." % m["tree_clean_afterwards"])
+        lines.append("")
+        for rec in m["records"]:
+            lines.append("- `%s` (%s): %s" % (rec["mutant"], rec["file"], rec["status"]))
+        lines.append("")
     lines.append("## Gates")
     lines.append("")
     lines.append("`%d` gates, `%d` failed.  Digest `%s`."
@@ -133,6 +146,7 @@ def main():
     lines.append("| `make_readme.py` | regenerates this file from the artifact |")
     lines.append("| `output/model.json` | the artifact |")
     lines.append("| `output/timing.json` | wall clock, kept out of the artifact so it reproduces |")
+    lines.append("| `output/mutants.json` | the mutation harness record |")
     with open(os.path.join(HERE, "README.md"), "w", encoding="utf-8", newline="\n") as fh:
         fh.write("\n".join(lines) + "\n")
     print("README.md written, %d gates, %d failed" % (data["gate_count"], len(failed)))

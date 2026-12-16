@@ -1,5 +1,5 @@
 {
- "digest": "59dee51f67ecdc696c43e05a732817e634d4806bd8c197c8dcbcd4691cdc25b7",
+ "digest": "6e57e9db229aaf2ffa327b9cacda25c24bc32f8240982fbae139c2ef85721bcc",
  "fields": {
   "GF(13)": {
    "characteristic": 13,
@@ -467,7 +467,7 @@
    "surface_points_on_a_line": 91
   }
  },
- "gate_count": 110,
+ "gate_count": 113,
  "gates": [
   {
    "detail": "3",
@@ -1002,6 +1002,21 @@
   {
    "detail": "0",
    "name": "no-correlation-carries-planes-to-points-GF(7)",
+   "ok": true
+  },
+  {
+   "detail": "0",
+   "name": "no-correlation-carries-planes-to-points-GF(13)",
+   "ok": true
+  },
+  {
+   "detail": "0",
+   "name": "no-correlation-carries-planes-to-points-GF(16)",
+   "ok": true
+  },
+  {
+   "detail": "4",
+   "name": "correlation-solver-recovers-the-identity",
    "ok": true
   },
   {
