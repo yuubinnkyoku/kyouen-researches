@@ -148,3 +148,40 @@ forward-side obligation; 0840z published the X5-harvest addendum kit
 (c099edab/88adb388) and corrected its own handoff expectations
 (ff33be7a); fast-lane sessions are reclaiming m=47/53/54 and sweeping
 m=56. No conflicts with this session's publications.
+
+## Addendum 2 (same session, ~09:35Z): provenance observation on the 0910z harvest kit evidence
+
+Read-only cross-check of the published 0910z harvest kit
+(n11-185th-lane-harvest-0910z-20261216) against this session's
+independently captured state found one provenance mis-attribution
+(values unaffected, flagged per the open-correction convention):
+
+- evidence/driver-final-comparison.txt (and the README sentence "the
+  driver's own final assemble synced on the mount") attributes the
+  mount's final assemble to "the driver ... at LANE14102_DONE".
+  scripts/lane14102.sh has NO assemble step (it ends at the
+  LANE14102_DONE log line). The mount's results-gate-14102.csv and
+  verify-report-14102.txt (mtime 09:13:09Z) were produced by THIS
+  session's harvest verification (assemble run 09:13:09Z, before the
+  0910z claim 203dead0-relative af0d248f at 09:13:52Z; recorded in the
+  session log above and in the 0855z audit3 kit's dry-run lineage).
+- The comparison's substance is unaffected and in fact strengthens to
+  a three-way identity: 0855z on-mount assemble == 0910z stage
+  assemble (both sha256 abbe78df... / 68bcaf27... as independently
+  computed by this session) == deterministic function of the lane
+  raws. The sha256 values in their evidence file are correct.
+- Launch-numbering harmonization (label-only): the 08:55:38Z
+  LANE14102_START is the 6th START line (logvout launches=6). This
+  session's claim/kit prose used "launch-5" (death-#5-recovery
+  convention); the 0910z kit uses "launch-6" (START ordinal). Same
+  launch; the ordinal (#6) is authoritative, and the lane README's
+  completion record has been harmonized to "launch-6 (START ordinal;
+  death #5 recovery)" on the mount by this session.
+
+No other discrepancies found in the 0910z harvest kit evidence
+reviewed: walk-diff-vs-0419z.txt (112 new = 101 lane + 11 stage
+copies, 0 removed) agrees with this session's independent
+0505z-baseline diff (which additionally attributes 552 non-r
+.done files and splits the lane delta by baseline state), and
+new_outside_lane.txt's 11 stage copies match this session's list
+exactly.
