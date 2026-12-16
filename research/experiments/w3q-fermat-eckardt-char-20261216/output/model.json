@@ -3995,12 +3995,12 @@
   ],
   [
    "representative-vertices-GF(7)",
-   false,
-   "s = 6, 1 distinct vertices"
+   true,
+   "s = 6, 3 distinct vertices"
   ],
   [
    "representative-in-census-GF(7)",
-   false,
+   true,
    "kind triangle, vertices [(1, 1, 6, 6), (1, 6, 1, 6), (1, 6, 6, 1)]"
   ],
   [
@@ -4140,12 +4140,12 @@
   ],
   [
    "representative-vertices-GF(13)",
-   false,
-   "s = 12, 1 distinct vertices"
+   true,
+   "s = 12, 3 distinct vertices"
   ],
   [
    "representative-in-census-GF(13)",
-   false,
+   true,
    "kind triangle, vertices [(1, 1, 12, 12), (1, 12, 1, 12), (1, 12, 12, 1)]"
   ],
   [
@@ -4330,12 +4330,12 @@
   ],
   [
    "representative-vertices-GF(19)",
-   false,
-   "s = 18, 1 distinct vertices"
+   true,
+   "s = 18, 3 distinct vertices"
   ],
   [
    "representative-in-census-GF(19)",
-   false,
+   true,
    "kind triangle, vertices [(1, 1, 18, 18), (1, 18, 1, 18), (1, 18, 18, 1)]"
   ],
   [
@@ -4420,12 +4420,12 @@
   ],
   [
    "representative-vertices-GF(25)",
-   false,
-   "s = 4, 1 distinct vertices"
+   true,
+   "s = 4, 3 distinct vertices"
   ],
   [
    "representative-in-census-GF(25)",
-   false,
+   true,
    "kind triangle, vertices [(1, 1, 4, 4), (1, 4, 1, 4), (1, 4, 4, 1)]"
   ],
   [
@@ -4609,7 +4609,7 @@
    "the 27 lines cover the surface exactly at [4, 7, 13, 16]"
   ]
  ],
- "gates_failed": 8,
+ "gates_failed": 0,
  "gates_total": 159,
  "theory": {
   "char2_double_values": [

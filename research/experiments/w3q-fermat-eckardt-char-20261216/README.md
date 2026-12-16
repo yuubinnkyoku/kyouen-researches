@@ -115,7 +115,7 @@ is invisible to it.
 
 ## Verification
 
-- 159 gates, 8 failed. The driver asserts that the gate count is
+- 159 gates, 0 failed. The driver asserts that the gate count is
   what it expects, so a gate that silently stops running fails the run.
 - 18 tests (`python -B -m unittest test_skeleton`).
 - 8 mutants, 7 killed, 1 survived (surface-points-normalisation is equivalent by construction: the affine solution count is 1 mod q-1, so total // (q-1) equals (total - 1) // (q-1) for q >= 4).
