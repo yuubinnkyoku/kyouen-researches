@@ -1,0 +1,66 @@
+doily    M      G       orbits=1     units=0      equal=0     match=0     bound=1     collapse=0
+doily    M      Sylow2  orbits=9     units=11     equal=3     match=2     bound=5     collapse=4
+doily    M      Sylow3  orbits=27    units=30     equal=24    match=11    bound=5     collapse=12
+doily    M      Sylow5  orbits=35    units=73     equal=73    match=21    bound=1     collapse=14
+doily    delta  G       orbits=1     units=0      equal=0     match=0     bound=1     collapse=0
+doily    delta  Sylow2  orbits=9     units=11     equal=3     match=2     bound=5     collapse=4
+doily    delta  Sylow3  orbits=31    units=36     equal=30    match=13    bound=5     collapse=14
+doily    delta  Sylow5  orbits=39    units=85     equal=85    match=21    bound=1     collapse=16
+GQ(2,4)  M      G       orbits=1     units=0      equal=0     match=0     bound=1     collapse=0
+GQ(2,4)  M      Sylow2  orbits=13    units=11     equal=3     match=2     bound=9     collapse=4
+GQ(2,4)  M      Sylow3  orbits=45    units=64     equal=50    match=14    bound=17    collapse=13
+GQ(2,4)  M      Sylow5  orbits=515   units=1824   equal=1816  match=295   bound=1     collapse=238
+GQ(2,4)  delta  G       orbits=1     units=0      equal=0     match=0     bound=1     collapse=0
+GQ(2,4)  delta  Sylow2  orbits=13    units=11     equal=3     match=2     bound=9     collapse=4
+GQ(2,4)  delta  Sylow3  orbits=49    units=78     equal=64    match=18    bound=13    collapse=17
+GQ(2,4)  delta  Sylow5  orbits=559   units=2039   equal=2031  match=338   bound=1     collapse=276
+W(3,3)   M      G       orbits=8     units=2      equal=1     match=1     bound=6     collapse=2
+W(3,3)   M      Sylow2  orbits=626   units=2896   equal=2825  match=388   bound=0     collapse=300
+W(3,3)   M      Sylow3  orbits=612   units=2224   equal=2093  match=365   bound=0     collapse=296
+W(3,3)   M      Sylow5  orbits=7996  units=39532  equal=39528 match=5228  bound=0     collapse=3993
+W(3,3)   delta  G       orbits=9     units=2      equal=1     match=1     bound=7     collapse=2
+W(3,3)   delta  Sylow2  orbits=630   units=2900   equal=2829  match=388   bound=0     collapse=300
+W(3,3)   delta  Sylow3  orbits=618   units=2230   equal=2099  match=365   bound=0     collapse=296
+W(3,3)   delta  Sylow5  orbits=8014  units=39604  equal=39600 match=5228  bound=0     collapse=None
+H(3,4)   M      G       orbits=5     units=1      equal=0     match=0     bound=5     collapse=1
+H(3,4)   M      Sylow2  orbits=560   units=2058   equal=1873  match=353   bound=0     collapse=266
+H(3,4)   M      Sylow3  orbits=1079  units=4228   equal=3979  match=645   bound=1     collapse=493
+H(3,4)   M      Sylow5  orbits=14377 units=73020  equal=73020 match=9913  bound=1     collapse=None
+H(3,4)   delta  G       orbits=7     units=1      equal=0     match=0     bound=7     collapse=1
+H(3,4)   delta  Sylow2  orbits=813   units=3138   equal=2908  match=490   bound=1     collapse=390
+H(3,4)   delta  Sylow3  orbits=1469  units=6267   equal=5998  match=895   bound=1     collapse=697
+H(3,4)   delta  Sylow5  orbits=20429 units=107347 equal=107343 match=13585 bound=1     collapse=None
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w3q-morse-gauge-20261216\output\census.json rows 32 sha256 c18f15382eb874c50f24f2eff8dc0850ab1d1f3b27fa05c94b9bc36b2ee8f862
+{"collapse_disagrees": 0, "collapse_rows": 29, "collapse_steps": 7653, "collapse_verified": 17, "d2_bad": 0, "equal_block_mismatches": 0, "equal_units": 288282, "inv_units_measured": 547, "matching_pairs": 38584, "orbits": 58600, "rows": 32, "rows_inv_units_differ_from_equal": 9, "rows_with_any_unit": 28, "rows_with_equal_size_unit": 26, "units": 289723}
+doily    M      G       |H|=720    orbits=1     units=0      equal=0     match=0     bound=1     d2=None inv=0/0
+doily    M      Sylow2  |H|=16     orbits=9     units=11     equal=3     match=2     bound=5     d2=None inv=3/0
+doily    M      Sylow3  |H|=9      orbits=27    units=30     equal=24    match=11    bound=5     d2=None inv=32/0
+doily    M      Sylow5  |H|=5      orbits=35    units=73     equal=73    match=21    bound=1     d2=None inv=74/0
+doily    delta  G       |H|=720    orbits=1     units=0      equal=0     match=0     bound=1     d2=None inv=0/0
+doily    delta  Sylow2  |H|=16     orbits=9     units=11     equal=3     match=2     bound=5     d2=None inv=3/0
+doily    delta  Sylow3  |H|=9      orbits=31    units=36     equal=30    match=13    bound=5     d2=None inv=40/0
+doily    delta  Sylow5  |H|=5      orbits=39    units=85     equal=85    match=21    bound=1     d2=None inv=86/0
+GQ(2,4)  M      G       |H|=51840  orbits=1     units=0      equal=0     match=0     bound=1     d2=None inv=0/0
+GQ(2,4)  M      Sylow2  |H|=128    orbits=13    units=11     equal=3     match=2     bound=9     d2=None inv=7/0
+GQ(2,4)  M      Sylow3  |H|=81     orbits=45    units=64     equal=50    match=14    bound=17    d2=None inv=70/0
+GQ(2,4)  M      Sylow5  |H|=5      orbits=515   units=1824   equal=1816  match=295   bound=1     d2=None inv=0/5
+GQ(2,4)  delta  G       |H|=51840  orbits=1     units=0      equal=0     match=0     bound=1     d2=None inv=0/0
+GQ(2,4)  delta  Sylow2  |H|=128    orbits=13    units=11     equal=3     match=2     bound=9     d2=None inv=7/0
+GQ(2,4)  delta  Sylow3  |H|=81     orbits=49    units=78     equal=64    match=18    bound=13    d2=None inv=86/0
+GQ(2,4)  delta  Sylow5  |H|=5      orbits=559   units=2039   equal=2031  match=338   bound=1     d2=None inv=0/5
+W(3,3)   M      G       |H|=25920  orbits=8     units=2      equal=1     match=1     bound=6     d2=None inv=1/0
+W(3,3)   M      Sylow2  |H|=64     orbits=626   units=2896   equal=2825  match=388   bound=0     d2=None inv=0/5
+W(3,3)   M      Sylow3  |H|=81     orbits=612   units=2224   equal=2093  match=365   bound=0     d2=None inv=3/5
+W(3,3)   M      Sylow5  |H|=5      orbits=7996  units=39532  equal=39528 match=5228  bound=0     d2=None inv=0/6
+W(3,3)   delta  G       |H|=25920  orbits=9     units=2      equal=1     match=1     bound=7     d2=None inv=2/0
+W(3,3)   delta  Sylow2  |H|=64     orbits=630   units=2900   equal=2829  match=388   bound=0     d2=None inv=0/5
+W(3,3)   delta  Sylow3  |H|=81     orbits=618   units=2230   equal=2099  match=365   bound=0     d2=None inv=3/5
+W(3,3)   delta  Sylow5  |H|=5      orbits=8014  units=39604  equal=39600 match=5228  bound=0     d2=None inv=0/6
+H(3,4)   M      G       |H|=51840  orbits=5     units=1      equal=0     match=0     bound=5     d2=None inv=0/0
+H(3,4)   M      Sylow2  |H|=128    orbits=560   units=2058   equal=1873  match=353   bound=0     d2=None inv=25/5
+H(3,4)   M      Sylow3  |H|=81     orbits=1079  units=4228   equal=3979  match=645   bound=1     d2=None inv=40/6
+H(3,4)   M      Sylow5  |H|=5      orbits=14377 units=73020  equal=73020 match=9913  bound=1     d2=None inv=0/8
+H(3,4)   delta  G       |H|=51840  orbits=7     units=1      equal=0     match=0     bound=7     d2=None inv=0/0
+H(3,4)   delta  Sylow2  |H|=128    orbits=813   units=3138   equal=2908  match=490   bound=1     d2=None inv=25/5
+H(3,4)   delta  Sylow3  |H|=81     orbits=1469  units=6267   equal=5998  match=895   bound=1     d2=None inv=40/6
+H(3,4)   delta  Sylow5  |H|=5      orbits=20429 units=107347 equal=107343 match=13585 bound=1     d2=None inv=0/8

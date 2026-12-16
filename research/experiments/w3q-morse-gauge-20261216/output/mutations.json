@@ -1,0 +1,59 @@
+{
+ "caught": 9,
+ "equivalent": 1,
+ "mutants": [
+  {
+   "name": "unit_scan_accepts_every_nonzero",
+   "status": "caught",
+   "target": "test_morse.CensusArtifact.test_unit_scan_and_equal_blocks_match_the_census"
+  },
+  {
+   "name": "unit_scan_equal_becomes_at_least",
+   "reason": "no unit position of A has a strictly larger lower-degree orbit size; checked on 8 rows covering all four boards and both sides, greater = 0 everywhere, so == and >= differ nowhere reachable",
+   "status": "equivalent",
+   "target": "test_morse.CensusArtifact.test_unit_scan_and_equal_blocks_match_the_census"
+  },
+  {
+   "name": "matching_ignores_the_graph",
+   "status": "caught",
+   "target": "test_morse.RealRows.test_matching_never_exceeds_the_smaller_side"
+  },
+  {
+   "name": "cancel_skips_the_pivot_clearing",
+   "status": "caught",
+   "target": "test_morse.CollapseEngine.test_filled_triangle"
+  },
+  {
+   "name": "cancel_leaves_the_row_above",
+   "status": "caught",
+   "target": "test_morse.CollapseEngine.test_pivot_row_is_dropped_from_the_matrix_above"
+  },
+  {
+   "name": "collapse_tracks_the_wrong_degree",
+   "status": "caught",
+   "target": "test_morse.CollapseEngine.test_filled_triangle"
+  },
+  {
+   "name": "d2_gate_never_fires",
+   "status": "caught",
+   "target": "test_morse.CollapseEngine.test_d2_gate_actually_fires"
+  },
+  {
+   "name": "strata_lose_the_multiplicity",
+   "status": "caught",
+   "target": "test_morse.CensusArtifact.test_strata_keys_are_the_orbit_sizes"
+  },
+  {
+   "name": "bound_forgets_the_cap",
+   "status": "caught",
+   "target": "test_morse.CensusArtifact.test_bounds_function"
+  },
+  {
+   "name": "equal_block_check_uses_the_wrong_side",
+   "status": "caught",
+   "target": "test_morse.CensusArtifact.test_equal_size_blocks_agree_without_a_limit"
+  }
+ ],
+ "round": 113,
+ "total": 10
+}

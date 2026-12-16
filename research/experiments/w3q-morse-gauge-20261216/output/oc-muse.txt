@@ -1,0 +1,714 @@
+[0m
+> orchestrator · muse-ember-1.1-free
+Refereeing your six equivariant Morse claims — checking the local context before verdicts.
+[0m→ [0mRead . 
+> orchestrator · muse-ember-1.1-free
+[0m→ [0mRead engine.py 
+[0m→ [0mRead test_morse.py 
+[0m→ [0mRead probe.py 
+> orchestrator · muse-ember-1.1-free
+[0m→ [0mRead run.py 
+[0m→ [0mRead output 
+> orchestrator · muse-ember-1.1-free
+[0m✱ [0mGrep "collapse|naive_cancel" [90min . · 16 matches[0m
+> orchestrator · muse-ember-1.1-free
+The local engine changed under me — re-reading its cancellation routine to pin down C4.
+[0m→ [0mRead test_morse.py [90m[offset=70, limit=50][0m
+[0m→ [0mRead engine.py [90m[offset=155][0m
+> orchestrator · muse-ember-1.1-free
+[0m→ [0mRead output/oc-deepseek.txt 
+[0m→ [0mRead output/oc-muse.txt 
+> orchestrator · muse-ember-1.1-free
+[0m◈ [0mWeb Search via Parallel "Jollenbeck Welker Minimal resolutions algebraic discrete Morse theory equivariant" 
+[0m◈ [0mWeb Search via Parallel "Freij Equivariant discrete Morse theory stabilizer orbit matching theorem PDF" 
+[0m◈ [0mWeb Search via Parallel "Skoldberg Algebraic discrete Morse theory equivariant matching stabilizer" 
+[0m◈ [0mWeb Search via Parallel "Kozlov Combinatorial Algebraic Topology chapter 11 equivariant discrete Morse theory G-invariant" 
+> orchestrator · muse-ember-1.1-free
+[0m◈ [0mWeb Search via Parallel ""stabiliser" "critical orbits" equivariant Morse theory discrete" 
+[0m◈ [0mWeb Search via Parallel ""Equivariant discrete Morse theory" Freij pdf stabilizer critical cells orbits" 
+[0m◈ [0mWeb Search via Parallel ""stabilizer is constant" "descending manifold" Morse equivariant" 
+[0m◈ [0mWeb Search via Parallel ""G-fixed" "discrete Morse" critical cells stabilizer orbit Freij Lemma" 
+> orchestrator · muse-ember-1.1-free
+[0m◈ [0mWeb Search via Parallel ""3821" "Freij" "Morse matching" orbit stabilizer subgroup" 
+[0m◈ [0mWeb Search via Parallel ""10.1016/j.disc.2008.10.029" pdf" 
+[0m◈ [0mWeb Search via Parallel ""Freij" "equivariant acyclic matching" definition critical orbit" 
+> orchestrator · muse-ember-1.1-free
+C1–C4 are settling mathematically; now verifying the literature attribution for C5.
+[0m% [0mWebFetch https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kozlov.pdf 
+> orchestrator · muse-ember-1.1-free
+[0m◈ [0mWeb Search via Parallel "site:gu.se Freij Morse equivariant" 
+[0m◈ [0mWeb Search via Parallel "Freij 2009 equivariant discrete Morse theory filetype:pdf" 
+[0m◈ [0mWeb Search via Parallel "site:chalmers.se Freij "Morse" pdf" 
+[0m◈ [0mWeb Search via Parallel ""Ragnar Freij" "Equivariant discrete Morse" pdf download" 
+> orchestrator · muse-ember-1.1-free
+[0m% [0mWebFetch https://publications.lib.chalmers.se/records/fulltext/118230.pdf 
+> orchestrator · muse-ember-1.1-free
+[0m% [0mWebFetch https://publications.lib.chalmers.se/records/fulltext/156428.pdf 
+> orchestrator · muse-ember-1.1-free
+[0m$ [0mInvoke-WebRequest -Uri 'https://publications.lib.chalmers.se/records/fulltext/156428.pdf' -OutFile "$env:TEMP\freij-thesis.pdf"; Get-Command pdftotext -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source
+C:\texlive\2025\bin\windows\pdftotext.exe
+> orchestrator · muse-ember-1.1-free
+[0m$ [0mpdftotext -layout "$env:TEMP\freij-thesis.pdf" "$env:TEMP\freij-thesis.txt"; Select-String -Path "$env:TEMP\freij-thesis.txt" -Pattern 'stabil|orbit|equivariant.*matching|Morse matching' -CaseSensitive:$false | Select-Object -First 120 | ForEach-Object { "$($_.LineNumber):$($_.Line.Trim())" }
+277:1 is called a Morse matching on Σ.
+351:Morse matching are the cells for which all d + 1 questions are needed
+356:simplicial complex has a Morse matching with no unmatched cells, and
+> orchestrator · muse-ember-1.1-free
+Freij's thesis summary doesn't state C1 verbatim — checking the algebraic sources next.
+[0m$ [0mGet-Content "$env:TEMP\freij-thesis.txt" | Select-Object -Skip 230 -First 160
+clidean space, denoting by |σ| the simplex spanned by the points in σ, and
+defining |Σ| = ∪σ∈Σ |σ|.
+
+    Any two geometric realizations of Σ are clearly homeomorphic. This
+allows us to talk about the topology of an abstract simplicial complex, by
+which we simply mean the topology of any of its geometric realizations.
+   Just like a simplicial complex, a CW complex is constructed by glu-
+ing (homeomorphic images of) discs of different dimensions together. The
+main difference is that in a CW complex the boundary of cells may be
+decomposed into lower-dimensional cells in many ways, and in particular
+1.1. DISCRETE MORSE THEORY AND GRAPH COMPLEXES                               5
+
+the same cell may appear many times along the boundary of a higher-
+dimensional cell. Hence, the notion of CW complexes is much more flex-
+ible than that of simplicial complexes, but also much less combinatorial
+in nature. For a proper definition and fundamental properties of CW
+complexes, consult any book on algebraic topology, eg. [31].
+   Discrete Morse theory describes how certain matchings on a (typi-
+cally large) simplicial complex Σ induce simplicial collapses of Σ onto a
+(typically much smaller) CW complex, whose homology can hopefully be
+calculated more easily. More precisely, let P (Σ) be the partially ordered
+set (poset) of the cells in Σ, ordered by inclusion. A matching on a poset
+P is a set M of pairs (σ,τ ) ∈ P × P such that:
+
+   • Every element in P is in exactly one pair in M .
+
+   • σ ≤ τ for every (σ,τ ) ∈ M .
+
+   • There is no ρ such that σ < ρ < τ for any (σ,τ ) ∈ M .
+
+In other words, M is a collection of intervals of height 1 or 2. If (σ,σ) ∈ M ,
+then σ is said to be unmatched. For technical reasons, we will also say
+that σ is unmatched if (∅,σ) ∈ M
+   If M is a matching on a poset P , let P/M be the digraph whose
+objects are the pairs in M , with an arrow (σ,τ ) → (σ 0 ,τ 0 ) if τ > σ 0 . It
+is possible that the digraph P/M has directed cycles, but if it does not,
+then we can think of it as a poset. With this notation, the following is
+the main theorem of discrete Morse theory.
+
+Theorem 1. Let M be a matching on P (Σ) such that P (Σ)/M has no
+directed cycles. Then, there is a CW complex M that is homotopy equiv-
+alent to Σ, and whose cells are in one-to-one correspondence (with di-
+mension preserved) with the unmatched cells in Σ.
+
+    In particular, if there is a complete matching on P (Σ), then Σ has
+trivial homotopy type. A matching satisfying the conditions in Theorem
+1 is called a Morse matching on Σ.
+6                                      CHAPTER 1. INTRODUCTION
+
+1.1.1    Graph complexes
+A graph property is a property defined on graphs on a fixed set of nodes,
+which is invariant under permutations of the nodes. Properties such as
+“the nodes labelled one and two being connected” are hence not graph
+properties. Examples of graph properties are being connected, being
+planar, being cycle-free, and so on.
+   Let Q be a graph property, which we identify with the set of graphs
+having this property. Assume that, whenever G ∈ Q and H ⊆ G is
+obtained by deleting some edges from G (but keeping all the nodes), then
+H ∈ Q. Then we say that the property Q is monotone. For example, the
+property of being non-connected is monotone.
+   A (non-trivial) monotone graph property Q, defined on graphs with n
+nodes, can be viewed as an abstract simplicial complex ΣQ . Indeed, the
+vertices of ΣQ are indexed by the edge set E(Kn ) of the complete graph
+Kn . A set σ ⊆ E(Kn ) is in ΣQ if the graph with the corresponding edge
+set has the property Q. A simplicial complex ΣQ that is constructed
+in this way will be called a graph complex, and clearly contains all in-
+formation about Q. An excellent general reference on graph complexes
+is [33].
+    A very interesting open problem about graph properties is the eva-
+siveness conjecture, normally attributed to Aanderaa, Karp and Rosen-
+berg [50]. To state the conjecture, we must first introduce some termi-
+nology on decision trees for properties (or equivalently, for set systems or
+Boolean functions).
+   Let S be a finite set, and suppose we are interested in whether an
+unknown set A ⊆ S has the property Q ⊆ 2S . The (deterministic)
+complexity of Q is the maximum number of questions of the form “is
+x ∈ A?” that you can be forced to ask, in order to determine whether
+A ∈ Q. In other words, it is the smallest depth of a decision tree for the
+property Q. It is clear that any property on subsets of S has complexity at
+most |S|, and a property is called evasive if its complexity equals |S|. We
+are now ready to state the evasiveness conjecture for graph properties [50].
+1.1. DISCRETE MORSE THEORY AND GRAPH COMPLEXES                          7
+
+Conjecture 1. Any non-trivial monotone graph property is evasive.
+
+   The trivial graph properties Q ⊆ 2S are just ∅ and 2S . Partial results
+on Conjecture 1 for special classes of properties are known. For example,
+Bollobás [6] proved that the property of containing a k-clique is evasive
+for every k and n, and Chakrabarti, Khot and Shi [9] proved that any
+non-trivial property that is closed under taking graph minors is evasive
+for large enough n.
+    As we have seen, monotone graph properties are special cases of sim-
+plicial complexes on n2 vertices, with an Sn -action inherited from the
+                       
+
+natural Sn -action on the edge set of the complete graph Kn . It is re-
+markable that while there is no proof of Conjecture 1 for general graph
+properties, there is also (to our present knowledge) no counterexample
+known to the following stronger conjecture.
+
+Conjecture 2. Any non-trivial monotone property Q ⊆ 2S , which is
+invariant under some transitive group action on S, is evasive.
+
+   Observe that Sn acts transitively on the edges of Kn , so Conjecture 2
+generalizes Conjecture 1. Conjectures 1 and 2 are both proven in the
+special cases where the number of nodes of the graph, respectively the
+cardinality of S, are prime powers [35, 49]. Note that the special case of
+Conjecture 2 where |S| is a prime power has no relevance for Conjecture
+1, since the number of vertices of a graph complex is n2 , which is never
+                                                        
+
+a prime power except in the trivial cases n ≤ 3.
+   Interestingly, although the paper [35], which proved Conjecture 1 in
+the prime power case, preceded the introduction of discrete Morse theory
+in [17] by more than a decade, its methods can be described very well in
+the language of discrete Morse theory. Indeed, assume Σ is a subcomplex
+of a d-dimensional simplex (or equivalently a monotone Boolean function
+of d + 1 variables). Let T be a decision tree to decide whether an un-
+known set s of vertices span a cell in Σ. Then T induces a matching on
+Σ, as is explained and proven in [18]. The unmatched elements in this
+Morse matching are the cells for which all d + 1 questions are needed
+8                                       CHAPTER 1. INTRODUCTION
+
+by T . Any other cell σ is matched to a cell τ from which it cannot be
+distinguished when T terminates. So by construction, any non-evasive
+simplicial complex has a Morse matching with no unmatched cells, and
+thus collapses to a point, and in particular has the homotopy type of a
+point.
+    To prove Conjecture 1, it would thus suffice to prove that any non-
+trivial graph complex never collapses to a point. This is exactly what
+Kahn, Saks and Sturtevant proved in [35] in the case of properties of
+graphs with n nodes, where n is a prime power. They applied results
+from [45] on fixed points of acyclic complexes, together with the trivial
+observation that if a vertex transitive action on a simplicial complex Σ
+has a fixed point, then Σ is a simplex.
+   Similarly, to prove Conjecture 2 it would suffice to prove that any
+non-trivial simplicial complex whose symmetry group acts transitively
+on the vertices, never collapses to a point. However, this appears to be a
+much harder task, since there exist non-trivial complexes with transitive
+group actions that have the homotopy type of a point (though they may
+not collapse simplicially). The first such example was provided by Oliver,
+cf. [35], and a collection of examples is presented in Lutz’s thesis [41].
+
+
+1.1.2     Equivariant discrete Morse theory
+In Paper I we develop a method suitable for studying simplicial complexes
+of particular graph properties, although most of the theory is developed
+in a more general context. The general setting is a simplicial complex,
+with a group G acting on it. This action induces an G-module structure
+on the homology groups H∗ (Σ). In the graph complex case, Σ = ΣQ
+will have n2 nodes, and there will be a group action by the symmetric
+            
+
+group Sn , induced by the natural Sn -action on the complete graph Kn .
+   When we study this G-module structure, all the operations we per-
+form on ΣQ must respect the group action, and unfortunately discrete
+Morse theory is ill suited for this. The main theorem of Paper I general-
+izes and strengthens Theorem 1. The generalization is that we consider
+1.1. DISCRETE MORSE THEORY AND GRAPH COMPLEXES                                 9
+> orchestrator · muse-ember-1.1-free
+[0m$ [0mGet-Content "$env:TEMP\freij-thesis.txt" | Select-Object -Skip 380 -First 120
+will have n2 nodes, and there will be a group action by the symmetric
+            
+
+group Sn , induced by the natural Sn -action on the complete graph Kn .
+   When we study this G-module structure, all the operations we per-
+form on ΣQ must respect the group action, and unfortunately discrete
+Morse theory is ill suited for this. The main theorem of Paper I general-
+izes and strengthens Theorem 1. The generalization is that we consider
+1.1. DISCRETE MORSE THEORY AND GRAPH COMPLEXES                                 9
+
+more general “matchings”, and the strengthening is that if such a match-
+ing is invariant under G, then the homotopy equivalence M ≃ Σ between
+the corresponding Morse complex M and the underlying complex Σ is
+G-equivariant. The theory relies on the notion of GCW complexes, which
+is described more carefully in Paper I. For here, it suffices to know that
+a GCW complex is a CW complex with an intrinsic G-action on it.
+   An interval of a poset is
+
+        [σ, τ ] = {ρ : σ ≤ ρ ≤ τ }.
+
+Just as we constructed P/M when M was a matching, we can also con-
+struct P/I where I is a partition of P into intervals, with an arrow
+[σ, τ ] → [σ 0 , τ 0 ] if τ > σ 0 . As before, we will say that σ is unmatched by
+I if [σ, σ] ∈ I or if |σ| = 1 and [∅, σ] ∈ I.
+
+Theorem 2. Let Σ be a simplicial complex with an action by G. Let I
+be a partition of P (Σ) into intervals such that P (Σ)/I has no directed
+loops. Assume that I is G-equivariant, i.e. if [σ, τ ] is in I, then so is
+[gσ, gτ ] for g ∈ G.
+   Then, there is a GCW complex M ≃ Σ, whose cells are in one-to-
+one correspondence (with dimension preserved) with the unmatched cells
+in Σ.
+
+   Assume that Q is a graph property on graphs with n nodes. For
+practical purposes, one can often not consider the full Sn action on ΣQ ,
+but must restrict attention to some subgroup. Indeed, one often wants to
+collapse ΣQ to a wedge of spheres, and to do this G-equivariantly G ⊆ Sn
+must fix some vertex of Σ, i.e. some edge of Kn . So the largest subgroup
+G ⊆ Sn that we can use is in such cases Γ := S2 × Sn−2 ⊆ Sn .
+   Paper I is essentially a rewritten version of [19], and contains a cal-
+culation of H∗ (ΣQ ), where Q is the collection of non-connected graphs
+on n nodes. The homology groups are considered as Γ–modules, where
+Γ = S2 × Sn−2 ⊆ Sn acts by permuting the nodes {1, 2} and the nodes
+10                                          CHAPTER 1. INTRODUCTION
+
+{3, . . . , n} independently. The homology groups, without the group ac-
+tion by Γ, are well known, and were calculated in [55].
+
+
+1.2       Centrally symmetric polytopes with few
+          faces
+In Paper II, we consider face numbers of certain centrally symmetric
+polytopes, motivated by the still unresolved 3d -conjecture (Conjecture 3)
+by Kalai [36]. The following few definitions are intended to fix notation.
+For general questions about polytopes, we refer to [56].
+
+Definition 2 (Polytopes). A polytope is the convex hull of finitely many
+points in Euclidean space.
+   Equivalently, a polytope is the bounded intersection of finitely many
+half-spaces in Euclidean space.
+    The dimension of a polytope is the dimension of the smallest affine
+space containing it.
+
+Definition 3 (Faces). A face of a polytope P is
+
+       {x ∈ P | hf , xi = c},
+
+where hf , xi ≤ c is an inequality that holds for every x ∈ P .
+
+     In particular, ∅ and P are faces of P , as are all the vertices of P . It is
+easy to prove (see [56]) that every polytope has finitely many faces, that
+every face is a polytope itself, and that the faces, ordered by inclusion,
+form a lattice. If dim(P ) = d, a maximal face F ( P has dimension d − 1
+and is called a facet. We denote the number of i-dimensional faces of P
+by fi (P ), and call the vector (f−1 (P ), f0 (P ), . . . , fd (P )) the f -vector of
+P . The empty set is considered to be a (−1)-dimensional face.
+    Two polytopes are said to be combinatorially equivalent if their face
+lattices are isomorphic as posets. They are said to be affinely (respec-
+tively projectively) equivalent if there is an invertible affine (projective)
+1.2. CENTRALLY SYMMETRIC POLYTOPES WITH FEW FACES11
+
+map between them. Combinatorial equivalence is thus a weaker equiva-
+lence relation than projective equivalence, which is in turn weaker than
+affine equivalence.
+
+Definition 4 (Full flags). A sequence of d faces F0 , F1 , . . . , Fd−1 of a
+d-dimensional polytope P is called a full flag of P if dim(Fi ) = i and
+Fi ⊆ Fi+1 for every i.
+
+   Finally, the following notion of duality will be crucial in Paper II.
+
+Definition 5 (Polar polytope). Let P ⊆ Rd be a polytope with the origin
+in its interior (so in particular P has dimension d). Define the polar of
+P to be the polytope
+
+      P ∗ = {x ∈ Rd | ∀v ∈ P : hv, xi ≤ 1}.
+
+    We will use the words “polar” and “dual” interchangeably. The face
+lattice of P ∗ is isomorphic to the reversal of the face lattice of P , so in
+particular we have fi (P ∗ ) = fd−i−1 (P ) for i = −1, . . . ,d. The polar of
+the cube is called a cross-polytope, and is exactly the unit ball in the L1
+metric.
+
+
+1.2.1     Combinatorially extremal polytopes
+Questions about which polytopes have extremal f -vectors are very nat-
+ural, and still not completely understood. It is trivial to prove by in-
+                              P
+duction that when d is fixed, i fi is minimized by the simplex. Much
+more profound are the upper bound theorem by McMullen [43] and the
+lower bound theorem by Barnette [2, 3], giving optimal bounds on fk (P ),
+when the dimension d and number of vertices n = f0 are fixed. Interest-
+ingly, the upper bound is obtained by the so-called cyclic polytope Cd (n)
+for every k simultanously. The lower bound is reached by the so-called
+stacked polytopes—constructed by stacking (n − d) simplices on top of
+each other—also simultanously for every k. It should be said, however,
+that while the statements of these two theorems sound quite similar, their
+12                                      CHAPTER 1. INTRODUCTION
+
+results are very different in spirit. More examples of extremal results on
+> orchestrator · muse-ember-1.1-free
+[0m$ [0m(Get-Content "$env:TEMP\freij-thesis.txt").Count; Select-String -Path "$env:TEMP\freij-thesis.txt" -Pattern '3821|Theorem 3|G-CW|interval' | Select-Object -First 80 | ForEach-Object { "$($_.LineNumber):$($_.Line.Trim())" }
+1316
+101:in Discrete Mathematics 309 (2009), 3821–3829.
+261:In other words, M is a collection of intervals of height 1 or 2. If (σ,σ) ∈ M ,
+397:An interval of a poset is
+402:struct P/I where I is a partition of P into intervals, with an arrow
+407:be a partition of P (Σ) into intervals such that P (Σ)/I has no directed
+> orchestrator · muse-ember-1.1-free
+[0m$ [0mInvoke-WebRequest -Uri 'https://doi.org/10.1016/j.disc.2008.10.029' -OutFile "$env:TEMP\freij-paper.pdf" -MaximumRedirection 5; Get-Item "$env:TEMP\freij-paper.pdf" | Select-Object Length, FullName
+[32;1mLength[0m[32;1m FullName[0m
+[32;1m------[0m [32;1m--------[0m
+  2648 C:\Users\yuubi\AppData\Local\Temp\rdsh-tmp-27552-c66e0540bc451f11\freij-paper.pdf
+> orchestrator · muse-ember-1.1-free
+[0m$ [0mInvoke-WebRequest -Uri 'https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kozlov.pdf' -OutFile "$env:TEMP\kozlov.pdf"; pdftotext -layout "$env:TEMP\kozlov.pdf" "$env:TEMP\kozlov.txt"; Select-String -Path "$env:TEMP\kozlov.txt" -Pattern 'equivariant|group action|stabilizer|stabiliser' -CaseSensitive:$false | Select-Object -First 100 | ForEach-Object { "$($_.LineNumber):$($_.Line.Trim())" }
+122:sized. We look at regular colimits and their relation with group actions in
+257:4.3.3 Group Actions as Functors . . . . . . . . . . . . . . . . . . . . . . . . . 70
+261:4.4.3 Quotients of Group Actions as Colimits . . . . . . . . . . . . . . 73
+302:Group Action . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 114
+423:14.2 Formalization of Group Actions and the Main Question . . . . . . 248
+427:14.3 Conditions on Group Actions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 250
+3670:4.3.3 Group Actions as Functors
+3672:Let G be a group, and X an object of the category C. The group action of
+3684:composing F with the functor encoding the group action, we get a functor
+3816:4.4.3 Quotients of Group Actions as Colimits
+3818:Our next goal is to interpret the quotients of group actions as colimits. As-
+3824:elements whenever one is mapped to the other by the group action. In other
+3837:structure is preserved by the group action, hence in which category we want
+5683:8.2.1 Principal Bundles and Spaces with a Free Group Action
+5957:In other words, the characteristic classes associated to a finite group action
+5960:existence of Γ -equivariant maps by computing the appropriate characteristic
+6029:Finally, the standard inclusion map ι : Sna ֒→ S∞  a is Z2 -equivariant, and in-
+6113:We note that for an arbitrary Z2 -space X, the existence of a Z2 -equivariant
+6115:equivariant map X → Sm                         m
+6175:Take the standard Z2 -equivariant cell decomposition of S∞   a with two an-
+6222:details on equivariant maps and associated bundles. We also recommend the
+7045:from the symmetric group action on the partition lattice; the action is in-
+7185:complexes equipped with group actions in Chapter 14.
+11502:as an acyclic category and to view the group action of G as a functor from
+11509:the group action. We shall give conditions for each of the following properties
+11515:Since the quotient of the group action on a poset is in general an acyclic
+11516:category, whereas the quotient of the group action on an acyclic category, as
+11602:simplex are identified by the group action. This follows from Condition (S2),
+11605:Proposition 14.3 can now be applied in the case of a group action on a finite
+11643:14.2 Formalization of Group Actions and the Main
+11658:example, when considering the group actions on posets, one could ask to
+11668:14.2 Formalization of Group Actions and the Main Question             249
+11741:14.3 Conditions on Group Actions
+11749:If AC : G → AC is a group action on a category C, then ∆ ◦ AC : G → RTS
+11750:is the associated group action on the nerve of C. It is clear that ∆(C/G) is
+11762:14.3 Conditions on Group Actions              251
+11775:subgroup actions.
+11856:14.3 Conditions on Group Actions          253
+11907:Example 14.15. We give an example of a group action that satisfies Condi-
+11937:Example 14.17. Here is an example of a group action satisfying Condition (St)
+11951:(1) The sets of group actions that satisfy Condition (C) or Condition (St) are
+11952:closed under taking the restriction of the group action to a subcategory.
+11953:14.3 Conditions on Group Actions       255
+12012:poset by a group action is a finite acyclic category.
+12022:(1) The group action satisfies Condition (SR);
+12062:That is, for any a, b ∈ P such that a ≥ b, we require that the stabilizer of
+12297:cohomology of this space is by definition equal to the equivariant cohomology
+13569:set of its edges. If convenient, we think of E(G) as a Z2 -equivariant subset of
+14015:Proof. It is a general fact that a finite simplicial group action on a simplicial
+14042:theorem. Since then, topological equivariant methods have gained ground and
+14979:a Z2 -equivariant map of Z2 -spaces).
+14986:graph T ′ , and we have a Γ -equivariant map ϕ : T → T ′ , then the map
+14987:ϕG : Hom (T ′ , G) → Hom (T, G) is Γ -equivariant as well; and the same is true
+15011:Example 18.15. A Z2 -equivariant inclusion i : K2 ֒→ C2r+1 induces a Z2 -map
+15408:there exist Z2 -equivariant graph homomorphisms ϕ : A → T and ψ : T → B.
+15425:Indeed, we have Z2 -equivariant graph homomorphisms K2 ֒→ T → K2 ,
+15506:that ρ is equivariant with respect to the described Z2 -actions on both sides.
+17410:     homomorphism described above induces a Z2 -equivariant map
+17745:[BK05]    E. Babson, D.N. Kozlov, Group actions on posets, J. Algebra 285 (2005),
+17960:[Kr92]    I. Křı́ž, Equivariant cohomology and lower bounds for chromatic numbers,
+17962:[Kr00]    I. Křı́ž, A correction to Equivariant cohomology and lower bounds for
+18009:[Ol75]   R. Oliver, Fixed-point sets of group actions on finite acyclic complexes,
+18280:regular group action, 251
+> orchestrator · muse-ember-1.1-free
+Kozlov ch. 11 has no equivariant matching; checking his regular-action conditions for relevance.
+[0m$ [0mGet-Content "$env:TEMP\kozlov.txt" | Select-Object -Skip 12040 -First 70
+and there exist g1 , g2 ∈ G such that g1 (∂ • x) = ∂ • y and g2 (∂• x) = ∂• y, then
+we can replace x by g1 (x) and reduce the situation to the one described in
+Condition (SR), namely that ∂ • x = ∂ • y. Applying Condition (SR) and acting
+with g1−1 yields the result. ⊓⊔
+      When P is a poset, Condition (SR) can be stated in simpler terms.
+                                                    14.4 Bibliographic Notes       257
+
+Condition (SRP). If a, b, c ∈ P such that a ≥ b, a ≥ c, and there exists
+g ∈ G such that g(b) = c, then there exists g̃ ∈ G such that g̃(a) = a and
+g̃(b) = c.
+
+                                           a
+
+
+
+
+                                b                     c
+
+                            Fig. 14.6. Condition (SRP).
+
+
+   That is, for any a, b ∈ P such that a ≥ b, we require that the stabilizer of
+a act transitively on Gb; see Figure 14.6.
+
+Proposition 14.22. Let P be a finite poset and assume that G is a finite
+group acting on P . The action of G on P induces an action of G on the
+barycentric subdivision Bd P . Then (Bd P )/G is a poset and the simplicial
+complexes ∆(Bd P )/G and ∆((Bd P )/G) are isomorphic.
+
+Proof. Let a = (a1 > · · · > at ), a ∈ Bd P , and assume b ∈ Bd P and a > b.
+Clearly, if g ∈ G fixes a, then it fixes each ai , for i = 1, . . . , t; hence it fixes
+b as well. In other words, Stab (a) ⊆ Stab (b). It follows that the G-action
+on (Bd P )op satisfies the strong Condition (St); hence by Proposition 14.11,
+Theorem 14.14, and Proposition 14.16, the simplicial complexes ∆(Bd P )/G
+and ∆((Bd P )/G) are isomorphic.
+    Furthermore, if also c ∈ Bd P such that a > c, then it is clear that if
+g(b) = c, then b = c, since the action preserves the order of the ai ’s. Hence
+Condition (SRP) is satisfied as well, and so by Proposition 14.21, (Bd P )/G
+is a poset. ⊓ ⊔
+
+
+14.4 Bibliographic Notes
+The material of this chapter is partially based on the paper of Babson and
+the author, [BK05]. The reader is encouraged to consult the original text for
+a more general discussion, including the generalization to the infinite cate-
+gories.
+15
+Homotopy Colimits
+
+
+
+
+15.1 Diagrams over Trisps
+15.1.1 Diagrams and Colimits
+
+We start directly by defining the main character of this chapter.
+Definition 15.1. The following data constitute what is called a diagram of
+topological spaces D over a trisp ∆:
+•   for each vertex v of ∆ we have a topological space D(v);
+•   for each edge (v → w) we have a continuous map D(v → w) : D(v) →
+    D(w).
+Additionally, we require that these maps commute over each triangle in ∆.
+    We remark that if the maps commute over each triangle, then they com-
+mute over each simplex in the trisp ∆. Definition 15.1 describes the notion
+of a diagram of topological spaces, though clearly any other category can be
+substituted instead of the category of topological spaces and continuous maps.
+This construction is also functorial, meaning that any functor F : A → B will
+turn diagrams of objects from A into diagrams of objects from B.
+Example 15.2.
+(1) To any continuous map f from a topological space X to itself there is
+> orchestrator · muse-ember-1.1-free
+[0m$ [0mSelect-String -Path "$env:TEMP\kozlov.txt" -Pattern '11\.4 Bibliographic|Freij' | ForEach-Object { "$($_.LineNumber):$($_.Line.Trim())" }; Get-Content "$env:TEMP\kozlov.txt" | Select-Object -Skip 9650 -First 80
+387:11.4 Bibliographic Notes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 208
+9980:11.4 Bibliographic Notes
+9991:11.4 Bibliographic Notes    209
+      w(p) := (−1)n                                                        .   (11.7)
+                      w(b1 ≻ d(b1 )) · w(b2 ≻ d(b2 )) · · · w(bn ≻ d(bn ))
+
+The reader is invited to compare (11.7) with formula (11.5). Additionally, we
+shall use the notation p• = s and p• = t.
+
+Definition 11.23. Let (C∗ , Ω) be a free chain complex with a basis, and let
+M be an acyclic matching. The Morse complex
+                        M           M                      M
+                       ∂n+2  M     ∂n+1        ∂M         ∂n−1
+                   · · · −→ Cn+1 −→ CnM −→
+                                         n  M
+                                           Cn−1 −→ · · · ,
+
+is defined as follows. The R-module CnM is freely generated by the elements
+of Cn (Ω). The boundary operator is defined by
+                                     
+                           ∂nM (s) =     w(p) · p• ,
+                                           p
+
+for all s ∈ Cn (Ω), where the sum is taken over all alternating paths p satisfying
+p• = s. Again, if the indexing is clear, we simply write ∂ M instead of ∂nM .
+
+    Given a free chain complex with a basis (C∗ , Ω), we can choose a different
+       by replacing each a ∈ Dn (Ω) by ã = w(u(a) ≻ a)·a, because w(u(a) ≻ a)
+basis Ω
+is required to be invertible. Since
+
+                          (x, ã) = kΩ (x, a)/w(u(a) ≻ a),
+                        kΩ                                                     (11.8)
+
+for any x ∈ Ωn , we see that the weights of those alternating paths that do
+not begin with or end in an element from Dn (Ω) remain unaltered, since the
+quotient w(x ≻ z)/w(y ≻ z) stays constant as long as x, y = a. In particular,
+the Morse complex will not change. On the other hand, by (11.8), wΩ  (u(a) ≻
+                                                       11.3 Algebraic Morse Theory            203
+
+                       so the total weight of the alternating path in (11.6)
+a) = 1, for all a ∈ D(Ω),
+will simply become
+                       n
+          wΩ              (s ≻ d(b1 )) · wΩ
+            (p) = (−1) wΩ                  (b1 ≻ d(b2 )) · · · wΩ
+                                                                   (bn ≻ t).
+Because of these observations, we may always replace any given basis of C∗
+                                                            
+                satisfying w (u(a) ≻ a) = 1, for all a ∈ D(Ω).
+with the basis Ω             
+                             Ω
+
+
+11.3.2 The Main Theorem of Algebraic Morse Theory
+                                                  id
+The chain complex · · · −→ 0 −→ R −→ R −→ 0 −→ · · · , where the only
+nontrivial modules are in the dimensions d and d − 1, is called an atom chain
+complex, and is denoted by Atom (d).
+    The main theorem of algebraic Morse theory brings to light a certain
+structure in C∗ . Namely, by choosing a different basis, one can represent C∗
+as a direct sum of two chain complexes, of which one is a direct sum of atom
+chain complexes, in particular acyclic, and the other one is isomorphic to C∗M .
+For convenience, the choice of basis can be performed in several steps, one step
+for each matched pair of the basis elements.
+Theorem 11.24.
+(Main theorem of discrete Morse theory for free chain complexes)
+Assume that we have a free chain complex with a basis (C∗ , Ω), and an acyclic
+                                                                         M
+               / C∗ decomposes as a direct sum of chain complexes C∗ ⊕
+matching M. Then
+T∗ , where T∗ ≃ (a,b)∈M Atom (dim b).
+    It can be advisable to use the example in Subsection 11.3.3 as an illustra-
+tion for the following proof.
+Proof. To start with, let us choose a linear extension L of the partially ordered
+set P (C∗ , Ω) satisfying the conditions of Theorem 11.2, and let <L denote the
+corresponding total order.
+     Assume first that C∗ is bounded; without loss of generality, we can assume
+that Ci = 0 for i < 0, and i > N . Let m = |M | denote the size of the matching,
+and let l = |Ω| − 2m denote the number of critical cells.
+     We shall now inductively construct a sequence of bases Ω 0 , Ω 1 , . . . , Ω m
+of C∗ . More specifically, each basis will be divided into three parts: C(Ω k ) =
+{ck1 , . . . , ckl }, D(Ω k ) = {ak1 , . . . , akm }, and U(Ω k ) = {bk1 , . . . , bkm }, such that
+> orchestrator · muse-ember-1.1-free
+[0m$ [0mGet-Content "$env:TEMP\kozlov.txt" | Select-Object -Skip 9975 -First 90
+different if we had worked with integer coefficients. The interested reader is
+invited to contemplate the latter case.
+
+
+11.4 Bibliographic Notes
+Discrete Morse theory is a tool that was discovered by Forman, whose original
+article [For98], as well as a later survey [For03], are warmly recommended as
+excellent sources of background information, as well as some topics that we
+did not cover in this chapter.
+    Our main innovation in Section 11.1 is the equivalent reformulation of
+acyclic matchings in terms of poset maps with small fibers, as well as the
+introduction of the universal object connected to each acyclic matching. The
+patchwork theorem 11.10 is a standard tool, used previously by several au-
+thors. We think that the terminology of poset fibrations together with the
+decomposition theorem 11.9 give the patchworking particular clarity.
+                                               11.4 Bibliographic Notes    209
+
+    The material of Sections 11.2.1 and 11.2.2 is quite standard, though our
+proof of Theorem 11.13(c) is a new ad hoc argument.
+    We have taken our examples from various sources. Proposition 11.16 and
+Proposition 11.17 were both originally proved in [Ko99], though in a different
+way. Theorem 11.18 has been proved in [Bj80], whereas Theorem 11.19 can
+be found in [Ko00]. Finally, Theorem 11.21 is taken from [Ko06c].
+    Algebraic Morse theory was discovered independently by several sets of
+authors. We invite the reader to consult the original sources [JW05, Ko05c,
+Sk06], providing excellent insight into various aspects of the subject, as well
+as supplying further applications. Our treatment here follows the algorithmic
+presentation in [Ko05c].
+12
+Lexicographic Shellability
+
+
+
+
+Lexicographic shellability is an important tool for studying the topological
+properties of the order complexes of partially ordered sets. Although, as we
+shall see in Remark 12.4, discrete Morse theory is more powerful as a method,
+shellability may still be useful in concrete applications. We take a detailed
+look at this concept in this section.
+   Our presentation centers on the lexshellable posets, as the most general
+form of lexicographic shellability. We start with the classical situation of order
+complexes of posets, and then proceed to describe how this generalizes to
+nerves of acyclic categories.
+
+
+12.1 Shellability
+
+12.1.1 The Basics
+
+The topological fact that gets the whole theory going is that for an
+n-dimensional simplex σ, any union of (n−1)-dimensional simplices τ1 ∪· · ·∪τk
+from the boundary of σ is either homeomorphic to an (n − 1)-dimensional
+sphere, if we take the entire boundary, or is contractible. In the latter case,
+it is in fact a cone, in which any vertex from τ1 ∩ · · · ∩ τk can be taken as
+an apex.
+
+Definition 12.1. A generalized simplicial complex ∆ is called shellable if its
+maximal simplices canbe arranged in linear order F1 , F2 , . . . , Ft in such a way
+                      k−1
+that the subcomplex ( i=1 Fi ) ∩ Fk is pure and (dim Fk − 1)-dimensional for
+all k = 2, . . . , t.
+
+    Note that in Definition 12.1 we use the notion of a generalized simplicial
+complex. In particular, multiple simplices on the same set of vertices are
+explicitly allowed. Also, we shall call a generalized simplicial complex pure
+if all of its maximal simplices have the same dimension.
+212     12 Lexicographic Shellability
+
+    An ordering of maximal simplices satisfying the conditions of Defini-
+tion 12.1 is called a shelling order. For the right intuition here, one should
+think of the whole complex as being decomposed (shelled) by removing the
+maximal simplices (along with all those subsimplices that do not belong to
+the remaining maximal simplices) in order of decreasing index. The condition
+in Definition 12.1 then says that the intersection of the simplex that is being
+removed with the remainder of the complex is pure, having dimension one
+less than this simplex. Alternatively, one could also think that our general-
+ized simplicial complex is being glued together from the maximal simplices, in
+order of increasing index. In this light, the term gluing order would probably
+be more precise in describing what happens.
+    A maximal simplex σ is called spanning with respect to the given shelling
+order if it is glued along its entire boundary. We denote the set of the spanning
+simplices by Σ. As a matter of fact, this set depends on the shelling order.
+However, for reasons of brevity, we shall omit its mention from our notation.
+    We remark for future use that the conditions of Definition 12.1 can equiv-
+alently be formulated as follows.
+
+Proposition 12.2. Assume that ∆ is a generalized simplicial complex and
+F1 , . . . , Ft are its maximal simplices. The complex ∆ is shellable if and only if
+the following holds: whenever σ is a simplex in Fi ∩Fj , for some 1 ≤ i < j ≤ t,
+such that dim σ ≤ dim Fj − 2, there must exist 1 ≤ k < j and a simplex τ in
+> orchestrator · muse-ember-1.1-free
+[0m% [0mWebFetch https://arxiv.org/abs/math/0607779 
+> orchestrator · muse-ember-1.1-free
+[0m◈ [0mWeb Search via Parallel "Emil Skoldberg Algebraic discrete Morse theory 2006 pdf based complex theorem" 
+> orchestrator · muse-ember-1.1-free
+Sköldberg and Jöllenbeck–Welker are non-equivariant; Donau's equivariant version may contain the key remark.
+[0m% [0mWebFetch https://arxiv.org/html/1803.09098v2 
+> orchestrator · muse-ember-1.1-free
+[0m◈ [0mWeb Search via Parallel ""Equivariant discrete Morse theory" "unmatched" "orbit"" 
+[0m◈ [0mWeb Search via Parallel ""no directed loops" Freij Morse G-CW unmatched cells proof interval stabilizer" 
+[0m◈ [0mWeb Search via Parallel ""P(Σ)/I" Freij interval equivariant discrete Morse theorem proof" 
+> orchestrator · muse-ember-1.1-free
+[0m◈ [0mWeb Search via Parallel "Yerolemou Nanda Morse theory complexes of groups stabilizer matching compatible definition" 
+[0m◈ [0mWeb Search via Parallel ""Morse theory for complexes of groups" "stabilizer" matching" 
+> orchestrator · muse-ember-1.1-free
+[0m$ [0mpython -c "import engine as E; mats={1:{0:{0:-1,1:1},1:{1:-1,2:1},2:{0:-1,2:1}},2:{0:{0:1,1:1,2:-1}}}; out=E.naive_cancel(mats,1,0,0); print(out); print('d2bad',E.d2_zero(out,[2,2,1]))"
+{1: {1: {1: -1, 2: 1}, 2: {2: 1, 1: -1}}, 2: {0: {1: 1, 2: -1}}}
+d2bad None
+> orchestrator · muse-ember-1.1-free
+[0m◈ [0mWeb Search via Parallel ""Equivariant discrete Morse theory" "Lemma" Freij interval" 
+[0m◈ [0mWeb Search via Parallel ""3821-3829" Freij "G-CW"" 
+[0m◈ [0mWeb Search via Parallel ""S0012365X08006201" pdf Freij" 
+> orchestrator · muse-ember-1.1-free
+ScienceDirect snippet shows Freij uses generalized interval matchings — fetching the section text to confirm.
+[0m% [0mWebFetch https://www.sciencedirect.com/science/article/pii/S0012365X08006201 
+> orchestrator · muse-ember-1.1-free
+[0m◈ [0mWeb Search via Parallel "site:sciencedirect.com/science/article/pii/S0012365X08006201 stabilizer OR invariant OR subgroup" 
+[0m◈ [0mWeb Search via Parallel ""generalized Morse matching" Freij Lemma 3.1 cluster lemma equivariant" 
+[0m◈ [0mWeb Search via Parallel ""A simplicial G-complex can be regarded" Freij "subgroup" invariant simplex" 
+> orchestrator · muse-ember-1.1-free
+**C1 — Correct.** If $h\sigma=\sigma$, then $(\sigma,h\tau)$ is an H-translate of the matched pair, so uniqueness of the partner of $\sigma$ gives $h\tau=\tau$; symmetrically $h\tau=\tau$ implies $h\sigma=\sigma$, hence the setwise stabilisers are equal. The pointwise stabilisers are also equal: if $h$ fixes $\sigma$ pointwise and preserves $\tau$, it fixes the one remaining vertex of $\tau$, and conversely. Thus $g\sigma\mapsto g\tau$ is well defined and bijective between the two orbits, so the orbit sizes are equal; acyclicity is not needed for this statement.
+
+**C2 — Incorrect as stated.** The survivor multiset is indeed unchanged, and a cancelled pair must have the same stabiliser subgroup, hence the same conjugacy class, order and orientation character. But an equivariant matching removes whole equal-type orbit pairs, so it can simplify a complex $Q$ by deleting pairs of equal summands—for $H=1$, or more generally for a free action, $Q_k=\mathbf Z^{m_k}$ is reduced in exactly the usual Morse way. Nor are stabiliser orders “exactly” the obstruction: the relevant type is the stabiliser conjugacy class/orientation module, and one still needs an acyclic invariant cell matching, equivalently an orbit matching with unit aggregated pivots and no gradient cycles; integral invariants/coinvariants and the gauge factors are additional matrix-level obstructions.
+
+**C3 — Needs qualification; the gauge arithmetic is correct.** From $|O|A[W][O]=|W|dH[W][O]$, if $|O|=|W|$ then $A[W][O]=dH[W][O]$ entrywise, and if both entries are units then $|O|=|W|$. Hence an $A$-unit with $|O|\ne |W|$ gives $dH[W][O]=(|O|/|W|)A[W][O]\notin\{\pm1\}$, so it is not a pivot for cancellation in the invariant complex and cannot come from an H-invariant matched cell pair. Two qualifications are essential: outside equal-size blocks $dH$ can still be a unit with $A$ a non-unit, e.g. $|O|=1$, $|W|=2$, $A=2$, $dH=1$; and an $A$-unit does license ordinary Schur cancellation in the coinvariant complex itself, just not an H-equivariant/invariant cancellation. Also this is under the stated free orbit bases; with orientation-reversing cell stabilisers one must use signed induced modules instead of plain $\mathbf Z$ summands.
+
+**C4 — Incorrect as stated.** The recipe quoted in the claim is, for $\varepsilon=\pm1$, the correct one-pair Schur step: for $\tau\in C_k$, $\sigma\in C_{k-1}$, $\varepsilon=\langle\sigma,d\tau\rangle$, put $d'x=\pi_{\ne\sigma}(dx-\varepsilon^{-1}\langle\sigma,dx\rangle d\tau)$ for $x\in C_k$, $x\ne\tau$; for $y\in C_{k+1}$ let $d'y$ be $dy$ with the $\tau$-coordinate deleted; for $C_{k-1}$ delete the $\sigma$-column and leave the other differentials unchanged. In the triangle, cancelling $(0,a)$ gives $d'c=\pi(dc-da)=(2)-(1)$ and $d't=b-c$, so $d'^2t=0$; the displayed $dc=(2)$ is pure deletion without the Schur correction, not the stated recipe. Pure deletion does give $d^2t=-(1)$, but then the output is not a chain complex and “$H_1=\mathbf Z$” is not defined—formally $\ker d'_1=0$ there. The diagnosis is also misdirected for this pair: $\operatorname{span}\{0,a\}$ fails because $da=(1)-(0)$ leaves $\operatorname{span}\{0\}$ in degree $0$, while $d0=0$; in general both $d\tau\notin\operatorname{span}\{\sigma\}$ and possibly $d\sigma\ne0$ obstruct naive quotienting, and the correct splitting is by the contractible span $\{\tau,d\tau\}$ after the above basis change.
+
+**C5 — Incorrect as an attribution in exact form.** The statement is elementary and standard in substance, but I do not find it as a named lemma in the listed sources: Freij, “Equivariant discrete Morse theory,” *Discrete Math.* 309 (2009), 3821–3829, develops generalised interval matchings and $G$-CW main theorems in §§3–4, from which the pair statement follows immediately, but does not present it as the displayed stabiliser lemma; Kozlov, *Combinatorial Algebraic Topology*, Ch. 11, Thm. 11.24 is non-equivariant algebraic Morse theory, while his group-action material is Ch. 14, e.g. Condition (SRP)/Prop. 14.21 for quotients of posets; Sköldberg, *Trans. Amer. Math. Soc.* 358 (2006), 115–129, and Jöllenbeck–Welker, *Mem. Amer. Math. Soc.* 197 (923) (2009), Thm. 2.2, are based-complex versions with no group action. The closest explicit algebraic source is Donau, “Equivariant Algebraic Morse Theory,” arXiv:1803.09098, Remark 3.2 and Lemma 3.3, proving that $a\prec gb$ forces $gb=b$ and that $\partial:\operatorname{span}(Gb)\to\operatorname{span}(G\partial b)$ is an isomorphism; with matching uniqueness this gives the simplicial stabiliser equality. For (e), the smooth analogue is false for an arbitrary invariant Morse function: Bao–Lawson, arXiv:2409.04694, Thm. 1.7/Lemma 7.4, obtain pointwise stabiliser-fixed descending manifolds only after stabilising perturbation, not for every invariant $f$.
+
+**C6 — The naive orbit-count inequality is incorrect; stabiliser types are essential.** Counting critical orbits alone cannot bound ordinary Betti numbers: if $H$ freely and transitively permutes $|H|$ isolated vertices, then $m_0=1$ but $b_0=|H|$. For a regular action, let $m_{k,(S)}$ be the number of critical $k$-orbits with stabiliser conjugate to $S\le H$; the correct replacements are $b_k\le \sum_{(S)}m_{k,(S)}[H:S]$ and, sharper, for every $K\le H$, $\dim_{\mathbf Q}H_k(X^K;\mathbf Q)\le\sum_{(S)}m_{k,(S)}\#\{gS:g^{-1}Kg\le S\}$, equivalently the Burnside-ring Euler characteristic $\sum_k(-1)^k\sum_{(S)}m_{k,(S)}[H/S]$ has $K$-mark $\chi(X^K)$ (Brown, “Euler characteristics of discrete groups and $G$-spaces,” *Invent. Math.* 27 (1974)). In representation-ring form, $\sum_k(-1)^k[H_k(X;\mathbf Q)]=\sum_k(-1)^k\sum_O[\operatorname{Ind}_{\operatorname{Stab}_O}^H\mathbf Q_{\varepsilon_O}]$, and for each $\mathbf Q[H]$-module $V$, $\dim\operatorname{Hom}_H(V,H_k)\le\sum_O\dim\operatorname{Hom}_{\operatorname{Stab}_O}(\operatorname{Res}V,\varepsilon_O)$; for $V=\mathbf Q$ this bounds invariants $\dim H_k(X;\mathbf Q)^H$, not $b_k$ by $m_k$.
+
+**False as stated**
+- C2: “no equivariant matching can simplify $Q$” and “the obstruction is exactly the torsion orders recorded by $Q$.”
+- C3, unqualified: that outside equal-size blocks an invariant entry is never a unit, and that an $A$-unit licenses no cancellation at all; it licenses coinvariant Schur cancellation, just not invariant/equivariant cancellation.
+- C4: that the stated Schur recipe is not homology preserving; the computations $dc=(2)$ and $H_1=\mathbf Z$ for that recipe; and the diagnosis blaming $d\sigma$ for the pair $(\sigma,\tau)=(0,a)$.
+- C5: that Kozlov Ch. 11, Sköldberg, or Jöllenbeck–Welker state the equivariant stabiliser lemma, and that arbitrary smooth $G$-invariant Morse functions have stabiliser-constant descending manifolds without stabilisation.
+- C6, naive form: $m_k\ge b_k$ when $m_k$ counts critical orbits rather than cells.

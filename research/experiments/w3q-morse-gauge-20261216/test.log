@@ -1,0 +1,14 @@
+C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w3q-morse-gauge-20261216\test_morse.py:239: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w3q-morse-gauge-20261216\\output\\census.json' mode='r' encoding='utf-8'>
+  cls.data = json.load(open(cls.path, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.......C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w3q-morse-gauge-20261216\test_morse.py:263: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w3q-transfer-gauge-20261216\\output\\gauge.json' mode='r' encoding='utf-8'>
+  rows = json.load(open(GAUGE, encoding="utf-8"))["rows"]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...........C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w3q-morse-gauge-20261216\test_morse.py:167: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w3q-transfer-gauge-20261216\\output\\gauge.json' mode='r' encoding='utf-8'>
+  cls.reference = json.load(open(GAUGE, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+......
+----------------------------------------------------------------------
+Ran 24 tests in 152.880s
+
+OK

@@ -1,0 +1,253 @@
+[0m
+> orchestrator · deepseek-v4.1-flash-free
+> orchestrator · deepseek-v4.1-flash-free
+I hit the length limit mid-derivation. Let me restate the C4 algebra cleanly and then finish C5–C6.
+
+**C4 — the algebra (continuation).**
+
+Naive reduction as described is self-inconsistent: "clear σ from other columns by `col ← col − value·eps·pivot`" is itself the correcting operation. Applied honestly, it gives `dc = (2)−(1)`, not `(2)`. The failure it exhibits comes from *not* clearing — just deleting row `a` and row `(0)`, which drops `−(0)` from `dc`.
+
+Correct step (Forman/Skoldberg cancellation). With `∂τ = εσ + Σ`, `ε` a unit, and `p` the projection onto `C' = C ∖ {σ,τ}`:
+
+  `∂'(x) = p( ∂x − ⟨σ,∂x⟩·ε^{-1}·∂τ )`  for `x ∉ {σ,τ}`,  `∂'σ = ∂'τ = 0`.
+
+Equivalently, do column operations `col_x ← col_x − d_{σ,x}·ε^{-1}·col_τ` to clear σ, *then* delete rows/columns σ,τ. Two formulas, one operation.
+
+**C4 verdict.** The counterexample's defect (absent correction, `d²t = d(b−c) = db − dc = (2)−(1) − (2) = −(1) ≠ 0`) is real. The specific numbers `dc=(2)` and `H₁=Z` are not: with `db=(2)−(1)`, `dc=(2)`, `dt=b−c`, the kernel of `d₁` is `{pb+qc : p(2)−p(1)+q(2)=0} = {p=0,q=0} = 0`, so `H₁ = 0/<b−c> = 0`, and `H₀ = 0` (wrongly), not `H₁=Z`. The `H₁=Z` figure only appears if one also drops `db` (sets `∂b=0`), which is a different (also naive) complex. So: counterexample *mechanism* correct, *arithmetic* off. The diagnosis "⟨σ,τ⟩ is not a subcomplex, so the quotient isn't a complex" is right in substance, but note `∂σ = 0` here; it is `∂τ = ∂a = (1)−(0)` that leaves `span{(0),a}` (the brief slips and writes `d σ`). Precisely: `⟨σ,τ⟩` is not `∂`-closed, so `C/⟨σ,τ⟩` has no induced differential; one must quotient by the *contractible* subcomplex `⟨σ, τ, ∂τ ∖ εσ⟩` or apply the correction formula above.
+
+Now the literature claims. I should verify C5 references rather than rely on memory.
+[0m⚙ [0mexecute {"code":"const qs = [\n  'Freij \"Equivariant discrete Morse theory\"',\n  'Skoldberg \"Algebraic discrete Morse theory\" paper',\n  'Jollenbeck Welker \"Minimal resolutions via algebraic discrete Morse theory\"',\n  'Kozlov \"Combinatorial Algebraic Topology\" chapter 11 discrete Morse theory',\n];\nconst out = await Promise.allSettled(qs.map(q => tools.websearch({ query: q })));\nout.forEach((r,i)=>{\n  console.log('### '+qs[i]);\n  if(r.status==='fulfilled'){ console.log(JSON.stringify(r.value).slice(0,2500)); }\n  else console.log('ERR '+r.reason);\n});\n"} 
+> orchestrator · deepseek-v4.1-flash-free
+[0m◈ [0mWeb Search via Tinyfish "Skoldberg "Algebraic discrete Morse theory"" 
+[0m◈ [0mWeb Search via Tinyfish "Jollenbeck Welker "Minimal resolutions via algebraic discrete Morse theory" Memoirs" 
+[0m◈ [0mWeb Search via Tinyfish "Freij "Equivariant discrete Morse theory"" 
+[0m◈ [0mWeb Search via Tinyfish "Kozlov Combinatorial Algebraic Topology chapter 11 discrete Morse theory contents" 
+> orchestrator · deepseek-v4.1-flash-free
+Confirmed the references exist. Let me pin the exact statements and titles.
+[0m% [0mWebFetch https://publications.lib.chalmers.se/records/fulltext/156428.pdf 
+[0m◈ [0mWeb Search via Tinyfish "Sköldberg "Discrete Morse theory from an algebraic viewpoint" Transactions AMS 2006" 
+> orchestrator · deepseek-v4.1-flash-free
+[0m% [0mWebFetch https://publications.lib.chalmers.se/records/fulltext/156428.pdf 
+> orchestrator · deepseek-v4.1-flash-free
+[0m$ [0mcd "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches" ; python -c "import pypdf; print('pypdf ok')" 2>&1 | head -5; where pdftotext 2>&1 | head -3
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'pypdf'
+> orchestrator · deepseek-v4.1-flash-free
+[0m$ [0mcd "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches" ; python -m pip install --quiet pypdf 2>&1 | tail -3 ; python -c "import pypdf; print('ok', pypdf.__version__)"
+[notice] A new release of pip is available: 26.0.1 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+ok 7.4.0
+> orchestrator · deepseek-v4.1-flash-free
+[0m$ [0mcd "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches" ; python -c "
+import pypdf
+r=pypdf.PdfReader(r'C:\Users\yuubi\AppData\Local\Temp\opencode-smartfetch\156428.pdf')
+txt='\n'.join(p.extract_text() or '' for p in r.pages)
+open(r'C:\Users\yuubi\AppData\Local\Temp\opencode-smartfetch\freij.txt','w',encoding='utf-8').write(txt)
+print('pages',len(r.pages),'chars',len(txt))
+"
+pages 44 chars 63356
+> orchestrator · deepseek-v4.1-flash-free
+[0m$ [0mcd "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches" ; python -c "
+import re
+t=open(r'C:\Users\yuubi\AppData\Local\Temp\opencode-smartfetch\freij.txt',encoding='utf-8').read()
+for kw in ['stabilis','stabiliz','orbit','matching','critical','Theorem','Proposition','Lemma','discr']:
+    pass
+# print table-of-contents-ish and any lines around 'stabil'
+lines=t.split(chr(10))
+for i,l in enumerate(lines):
+    if re.search(r'stabil|Stabil|orbit|critical orbit|matched pair|matching', l):
+        print(i, l.strip()[:160])
+" | head -80
+33 matching, and obtain a theory that can be used to simplify the description of
+191 Discrete Morse theory describes how certain matchings on a (typi-
+195 set (poset) of the cells in Σ, ordered by inclusion. A matching on a poset
+203 If M is a matching on a poset P , let P/M be the digraph whose
+208 Theorem 1. Let M be a matching on P (Σ) such that P (Σ)/M has no
+212 In particular, if there is a complete matching on P (Σ), then Σ has
+213 trivial homotopy type. A matching satisfying the conditions in Theorem
+214 1 is called a Morse matching on Σ.
+285 known set s of vertices span a cell in Σ. Then T induces a matching on
+287 Morse matching are the cells for which all d + 1 questions are needed
+291 simplicial complex has a Morse matching with no unmatched cells, and
+325 more general “matchings”, and the strengthening is that if such a match-
+333 Just as we constructed P/M when M was a matching, we can also con-
+> orchestrator · deepseek-v4.1-flash-free
+[0m$ [0mcd "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches" ; python -c "
+import re
+t=open(r'C:\Users\yuubi\AppData\Local\Temp\opencode-smartfetch\freij.txt',encoding='utf-8').read()
+lines=t.split(chr(10))
+for i,l in enumerate(lines):
+    if re.search(r'equivariant|G-invariant|invariant|group action|Theorem 2|Theorem 3|Corollary|Definition', l):
+        print(i, l.strip()[:170])
+" | head -100
+170 Definition 1 (Simplicial complexes). An abstract simplicial complex is
+218 which is invariant under permutations of the nodes. Properties such as
+267 invariant under some transitive group action on S, is evasive.
+305 group actions that have the homotopy type of a point (though they may
+318 nodes, and there will be a group action by the symmetric
+321 form on ΣQ must respect the group action, and unfortunately discrete
+326 ing is invariant under G, then the homotopy equivalence M ≃ Σ between
+328 G-equivariant. The theory relies on the notion of GCW complexes, which
+337 Theorem 2. Let Σ be a simplicial complex with an action by G. Let I
+339 loops. Assume that I is G-equivariant, i.e. if [σ, τ] is in I, then so is
+347 collapse ΣQ to a wedge of spheres, and to do this G-equivariantly G ⊆ Sn
+363 Definition 2 (Polytopes). A polytope is the convex hull of ﬁnitely many
+369 Definition 3 (Faces). A face of a polytope P is
+386 Definition 4 (Full ﬂags). A sequence of d faces F0, F1, . . . , Fd−1 of a
+390 Definition 5 (Polar polytope). Let P ⊆ Rd be a polytope with the origin
+434 Definition 6 (Hanner polytopes). A line segment is a Hanner polytope.
+455 Notice that the product vol(P ) · vol(P ∗) is an aﬃne invariant for cen-
+525 Definition 7 (Perfect graphs). A graph G is perfect if, for every induced
+544 Definition 8 (Weakly Hanner polytopes). A polytope is weakly Hanner
+590 invariant under this construction.
+837 combinatorial explanation of why the numbers Da are invariant under
+1134 group actions, Dissertation, Technische Universit¨at Berlin, 1999.
+1141 [45] R. Oliver, Fixed-point sets of group actions on ﬁnite cyclic complexes,
+> orchestrator · deepseek-v4.1-flash-free
+[0m$ [0mcd "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches" ; python -c "
+t=open(r'C:\Users\yuubi\AppData\Local\Temp\opencode-smartfetch\freij.txt',encoding='utf-8').read()
+lines=t.split(chr(10))
+print(chr(10).join(lines[300:362]))
+"
+has a ﬁxed point, then Σ is a simplex.
+Similarly, to prove Conjecture 2 it would suﬃce to prove that any
+non-trivial simplicial complex whose symmetry group acts transitively
+on the vertices, never collapses to a point. However, this appears to be a
+much harder task, since there exist non-trivial complexes with transitive
+group actions that have the homotopy type of a point (though they may
+not collapse simplicially). The ﬁrst such example was provided by Oliver,
+cf. [35], and a collection of examples is presented in Lutz’s thesis [41].
+1.1.2 Equivariant discrete Morse theory
+In Paper I we develop a method suitable for studying simplicial complexes
+of particular graph properties, although most of the theory is developed
+in a more general context. The general setting is a simplicial complex,
+with a group G acting on it. This action induces an G-module structure
+on the homology groups H∗(Σ). In the graph complex case, Σ = ΣQ
+will have
+(n
+2
+)
+nodes, and there will be a group action by the symmetric
+group Sn, induced by the natural Sn-action on the complete graph Kn.
+When we study this G-module structure, all the operations we per-
+form on ΣQ must respect the group action, and unfortunately discrete
+Morse theory is ill suited for this. The main theorem of Paper I general-
+izes and strengthens Theorem 1. The generalization is that we consider
+1.1. DISCRETE MORSE THEORY AND GRAPH COMPLEXES 9
+more general “matchings”, and the strengthening is that if such a match-
+ing is invariant under G, then the homotopy equivalence M ≃ Σ between
+the corresponding Morse complex M and the underlying complex Σ is
+G-equivariant. The theory relies on the notion of GCW complexes, which
+is described more carefully in Paper I. For here, it suﬃces to know that
+a GCW complex is a CW complex with an intrinsic G-action on it.
+An interval of a poset is
+[σ, τ] = {ρ : σ ≤ ρ ≤ τ}.
+Just as we constructed P/M when M was a matching, we can also con-
+struct P/I where I is a partition of P into intervals, with an arrow
+[σ, τ] → [σ′, τ ′] if τ > σ′. As before, we will say that σ is unmatched by
+I if [σ, σ] ∈ I or if |σ| = 1 and [∅, σ] ∈ I.
+Theorem 2. Let Σ be a simplicial complex with an action by G. Let I
+be a partition of P (Σ) into intervals such that P (Σ)/I has no directed
+loops. Assume that I is G-equivariant, i.e. if [σ, τ] is in I, then so is
+[gσ, gτ] for g ∈ G.
+Then, there is a GCW complex M ≃ Σ, whose cells are in one-to-
+one correspondence (with dimension preserved) with the unmatched cells
+in Σ.
+Assume that Q is a graph property on graphs with n nodes. For
+practical purposes, one can often not consider the full Sn action on ΣQ,
+but must restrict attention to some subgroup. Indeed, one often wants to
+collapse ΣQ to a wedge of spheres, and to do this G-equivariantly G ⊆ Sn
+must ﬁx some vertex of Σ, i.e. some edge of Kn. So the largest subgroup
+G ⊆ Sn that we can use is in such cases Γ := S2 × Sn−2 ⊆ Sn.
+Paper I is essentially a rewritten version of [19], and contains a cal-
+culation of H∗(ΣQ), where Q is the collection of non-connected graphs
+on n nodes. The homology groups are considered as Γ–modules, where
+Γ = S2 × Sn−2 ⊆ Sn acts by permuting the nodes {1, 2} and the nodes
+10 CHAPTER 1. INTRODUCTION
+{3, . . . , n} independently. The homology groups, without the group ac-
+tion by Γ, are well known, and were calculated in [55].
+1.2 Centrally symmetric polytopes with few
+faces
+In Paper II, we consider face numbers of certain centrally symmetric
+polytopes, motivated by the still unresolved 3d-conjecture (Conjecture 3)
+by Kalai [36]. The following few deﬁnitions are intended to ﬁx notation.
+> orchestrator · deepseek-v4.1-flash-free
+[0m$ [0mcd "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches" ; python -c "
+import re
+t=open(r'C:\Users\yuubi\AppData\Local\Temp\opencode-smartfetch\freij.txt',encoding='utf-8').read()
+for kw in ['Stab','isotropy','stabilizer','stabiliser','Gx','G_x','Gσ','free action','isomorphic','one-to-one','bijection']:
+    for m in re.finditer(re.escape(kw), t):
+        s=max(0,m.start()-80); e=min(len(t),m.end()+80)
+        print('['+kw+']', t[s:e].replace(chr(10),' '))
+        break
+"
+[isomorphic]  polytopes are said to be combinatorially equivalent if their face lattices are isomorphic as posets. They are said to be aﬃnely (respec- tively projectively) equivalent 
+[one-to-one] re is a CW complex M that is homotopy equiv- alent to Σ, and whose cells are in one-to-one correspondence (with di- mension preserved) with the unmatched cells in Σ. In p
+[bijection] of λ in (1.4) is proven in two ways in Paper IV, by diﬀerentiation and by using bijections. The most interesting application of this independence is writing |Da| = 1∏ i
+> orchestrator · deepseek-v4.1-flash-free
+# Referee report
+
+**Preliminary remark on the gauge identity.** The identity `|O|·A[W][O] = |W|·dH[W][O]` is the standard transfer relation: the inclusion `C^H ↪ C` followed by projection `C ↠ C_H` sends the invariant orbit-sum `Φ_O` to `|O|·[x_O]`, and being a chain map gives `|O|·A = |W|·dH` (so `dH = (|O|/|W|)·A`). It is correct **provided each orbit has free rank-one invariant and coinvariant part**, i.e. no stabiliser reverses the orientation of its cell; otherwise the invariant/coinvariant modules acquire `Z/2`-torsion, `Φ_O` may vanish, and the integer identity must be read in `Z[1/|H|]`. Keep this hypothesis in mind for C3.
+
+---
+
+## C1 — **Correct.**
+
+For a matched pair `σ ⊂ τ` (codim 1), `H`-invariance means `h·(σ,τ) = (hσ,hτ)` is again a matched pair. If `h ∈ Stab(τ)` then `hτ = τ`, so `(hσ,τ)` is the pair of `τ`; uniqueness of the partner forces `hσ = σ`, i.e. `Stab(τ) ⊆ Stab(σ)`. If `h ∈ Stab(σ)` then `(σ,hτ)` is matched, so `hτ = τ`, i.e. `Stab(σ) ⊆ Stab(τ)`. Hence `Stab(σ) = Stab(τ)` as **subgroups**. Then `gσ ↦ gτ` is well defined (`gσ = g'σ ⇒ g'^{-1}g ∈ Stab(σ) = Stab(τ) ⇒ gτ = g'τ`) and bijective, an isomorphism of `H`-sets `H/Stab(σ) ≅ H/Stab(τ)`; so `|O_σ| = |O_τ|`. Acyclicity is not used. This is the combinatorial shadow of the smooth fact that the Morse index is constant on each critical orbit (Bott, *Lectures on Morse theory, old and new*, Bull. AMS 7 (1982)); the equivariant version is Freij's theorem (see C5a).
+
+## C2 — **Incorrect.**
+
+A matched pair removes one orbit of type `[Stab]` in degree `dim τ` and one in degree `dim σ = dim τ − 1`. So the plain **multiset** of orbit sizes/stabiliser orders is *not* preserved (two entries are deleted per cancellation); what is preserved is the *signed* sum, i.e. the Burnside-ring Euler characteristic `χ_H(X) = Σ_{cells}(−1)^{dim}[H/Stab] ∈ A(H)`, since `(−1)^{dim τ}[H/Stab] + (−1)^{dim σ}[H/Stab] = 0`. That is the real invariant (tom Dieck, *Transformation Groups*, Ch. IV). The object `Q_k = ⊕_{live O} Z/|Stab_O|` is not natural: an orbit contributes the permutation module `Z[H/Stab_O]` (rank `|O|`) to the chains, or the trivial module `Z` to the coinvariants when the stabiliser acts trivially; its only possible torsion is `Z/2` (orientation-reversing stabiliser), never `Z/|Stab|`. Equivariant matchings **do** simplify: they cancel every same-type pair available, and the residual obstruction is the per-orbit-type homology (Bredon homology / fixed-point Betti numbers), not "torsion in `Q`." The true limitation is only C1's: *no cancellation across orbit types*.
+
+## C3 — **Needs qualification** (main conclusion correct; one clause false).
+
+The ratio `dH[W][O] = (|O|/|W|)·A[W][O]` is right, and on the equal-size blocks `|O|=|W|` one has `dH = A`, so unit positions there agree. Also correct: **a unit of `A` is not by itself a licence to cancel equivariantly** — because `A[W][O]=±1` gives `dH = ±|O|/|W|`, which is a unit only when `|O|=|W|`; equivalently, equivariant cancellation needs `|O|=|W|` (C1), regardless of units.
+
+But the clause *"outside the equal-size blocks the invariant entry is `(|O|/|W|)·A`, **never a unit unless `|O|=|W|`**"* is **false**. Take the 2-simplex `[012]`, `H = Z/3` acting by the 3-cycle `(012)` (orientation-preserving). The face has `|O|=1`; the three edges form one orbit `|W|=3`. Then `d(face) = [01]+[12]−[02] = Φ_W`, so `dH[W][O] = 1` — a **unit** — while `A[W][O] = 3` (each edge maps to the coinvariant generator with `+1,+1,−1`, total `3`). Check: `|O|·A = 1·3 = 3 = 3·1 = |W|·dH`. So `dH` is a unit with `|O| < |W|`, and `A` is *not* a unit. (This also shows the converse gap: a unit of `dH` is likewise no licence to cancel, again because `|O| ≠ |W|`.) The valid restricted statement is: `A[W][O]` unit ⟹ (`dH[W][O]` unit ⟺ `|O|=|W|`).
+
+## C4 — Counterexample **mechanism correct, arithmetic wrong**; diagnosis essentially right.
+
+The essential defect is real: deleting `σ=(0)`, `τ=a` and dropping the `a`-row from `dt` without the correcting term leaves `d²t = d(b−c) = db − dc`. With `db=(2)−(1)` and the *un-corrected* `dc=(2)`, this is `(2)−(1)−(2) = −(1) ≠ 0`. But the specific numbers/claims are off: properly `dc` is either `(2)` (row just deleted — inconsistent) or `(2)−(1)` (after genuine column clearing — consistent); and with `db=(2)−(1), dc=(2), dt=b−c` one gets `ker d₁ = {pb+qc : p(2)−p(1)+q(2)=0} = 0`, so the naive object has `H₁ = 0` (and wrongly `H₀ = 0`), **not** `H₁ = Z`. The `H₁ = Z` figure only appears if `∂b` is also dropped, which is a different reduction.
+
+Diagnosis: right in substance but mislabelled. It is `∂τ = ∂a = (1)−(0)` that leaves `span{(0),a}` (the brief writes `dσ`; but `∂σ = 0`). The crisp reason is that `(0)` is **not a free face**: it also occurs in `∂c = (2)−(0)`, so `{σ,τ}` is not a free pair and `C/⟨σ,τ⟩` carries no induced differential.
+
+Correct algebraic Morse step (Forman cancellation). If `∂τ = εσ + (rest)`, `ε` a unit, `p` the projection killing `σ,τ`, then for `x ∉ {σ,τ}`:
+\[
+\partial'(x) \;=\; p\!\left(\partial x \;-\; \langle\sigma,\partial x\rangle\,\varepsilon^{-1}\,\partial\tau\right),\qquad \partial'\sigma=\partial'\tau=0,
+\]
+equivalently: do `col_x ← col_x − \langle\sigma,\partial x\rangle\,\varepsilon^{-1}\,col_\tau` for all `x ≠ τ` to clear row `σ`, *then* delete rows/columns `σ,τ`. Here `ε = A[a][(0)] = −1`, which yields `∂'c = (2) − (1)`, `∂'b = (2) − (1)`, `∂'t = b − c`, whence `∂'² = 0` and `H₁ = 0`. The naive "just delete" omits exactly the `−⟨σ,∂x⟩ε^{-1}∂τ` term that restores `∂²=0`. (Reference: Forman, *Morse theory for cell complexes*, Adv. Math. 134 (1998); Sköldberg 2006; Jöllenbeck–Welker 2009, Lem. on acyclic matchings.)
+
+## C5 — Only (a) is equivariant; the lemma is folklore.
+
+- **(a) Freij** — *yes, this is the right source.* R. Freij, "Equivariant discrete Morse theory," **Discrete Math. 309 (2009), no. 12, 3821–3829** (MR2537376). Theorem: a `G`-invariant interval partition/acyclic matching gives a `G`-CW complex `M ≃_G Σ` with cells in dimension-preserving bijection with the unmatched cells. C1 (`Stab(σ)=Stab(τ)`, orbit bijection) is the elementary lemma that makes those `G`-cells well defined; I would not claim it is printed as a numbered proposition, but its content is exactly Freij's mechanism and is standard folklore.
+- **(b) Kozlov**, *Combinatorial Algebraic Topology*, Springer 2008, **Ch. 11 "Discrete Morse Theory"** (DOI 10.1007/978-3-540-71962-5_11) — the chapter is non-equivariant (combinatorial/topological/algebraic branches, **no group action**). It does **not** contain C1.
+- **(c) Sköldberg** — actual title is **"Morse theory from an algebraic viewpoint," Trans. AMS 358 (2006), no. 1, 115–129** (not "Algebraic discrete Morse theory"). It concerns chain complexes over a commutative ring with unit entries — **no group action**, so it does not state C1.
+- **(d) Jöllenbeck–Welker**, *Minimal resolutions via algebraic discrete Morse theory*, **Mem. AMS 197 (2009), no. 923** — algebraic, over rings, resolutions; independent of Sköldberg; **non-equivariant**, no C1.
+- **(e) "Stabiliser constant along the descending manifold"** — this is **not** a standard true statement in the form given. The correct smooth facts are: the critical set is a union of orbits, the index is constant on each critical orbit, stable/unstable manifolds are `G`-invariant, and for a flow line `γ(t)` into a critical point `p`, `Stab(γ(t)) ⊆ Stab(p)` — stabilisers can only **shrink** along the flow, not stay constant. Example: `Z/2` rotating `S²` with `f =` height; the poles are fixed, generic points on the descending manifold of the north pole have trivial stabiliser. The literature to cite for the setting is Bott (op. cit.) and A. Wasserman, "Equivariant differential topology," *Topology* 8 (1969), 127–150; the *constant-stabiliser* statement lives correctly only in the **combinatorial/free-pair** form C1, not for smooth descending manifolds.
+
+## C6 — The naive orbit inequality is **false**; the sharp refinement is the fixed-point family.
+
+Take `H = Z/2`, `X = H/1` (two `0`-simplices `{p,q}` swapped). Then `β₀(X;Q)=2`, but `X` has no `1`-cells, so the only acyclic matching is empty and the number of critical **orbits** in degree `0` is `1 < 2`. So **`m_k` counting critical orbits does not satisfy `m_k ≥ β_k`** — an orbit of size `|O|` can support up to `|O|` dimensions of homology, and the orbit count is the wrong weight.
+
+The correct, stabiliser-sensitive refinement. For each subgroup `K ≤ H`, let `X^K` denote the subcomplex of simplices fixed **pointwise** by `K`. A `H`-invariant acyclic matching restricts to an (ordinary) acyclic matching of `X^K`: if `σ` is pointwise `K`-fixed and matched to `τ = σ ∪ {v}`, then `K ⊆ Stab(σ)=Stab(τ)` fixes `V(σ)` and hence `v`, so `τ` is pointwise `K`-fixed; no cycle can appear in a sub-poset. Its critical cells are the critical cells of `X` that are pointwise `K`-fixed. Ordinary discrete Morse theory therefore gives, for all `k` and all `K`:
+\[
+m_k(X^K) \;=\; \#\{\text{critical }k\text{-cells pointwise fixed by }K\}\;\ge\;\beta_k(X^K;\mathbb Q),
+\]
+and at the Euler level
+\[
+\chi(X^K) = \sum_k (-1)^k m_k(X^K) = \sum_k (-1)^k \beta_k(X^K).
+\]
+Packaged in the Burnside ring, the alternating sum `Σ_{critical cells}(−1)^{dim}[H/Stab]` is invariant and equals `Σ_{all cells}(−1)^{dim}[H/Stab]`; its image under the mark homomorphism `[H/L] ↦ (K ↦ |(H/L)^K|)` is exactly `K ↦ χ(X^K)`. In "orbit-type" form the multiplicities `a_{[L]}` in `χ_H(X) = Σ_{[L]} a_{[L]}[H/L]` are constrained by all the fixed-point Euler characteristics `χ(X^K) = Σ_{[L]≥_K} a_{[L]}·|(H/L)^K|`; geometrically, `\beta_k(|X|^K) ≤ Σ_{\text{critical orbits }O,\ \dim k} \#\{\text{cosets } g\,Stab_O \text{ fixed by }K\}`. So **yes**, the correct bound is filtered by stabilisers — but through fixed-point/coset counts, not through a bare orbit count and not through `Z/|Stab_O|`. Use pointwise-fixed `X^K`, not setwise: they differ (the `Z/3`-triangle of C3 has a setwise-fixed face but empty pointwise `X^G`). The general framework is Bredon (Mackey-functor) homology; the above is its most elementary correct shadow.
+
+---
+
+## Things I believe are **false as stated**
+
+1. **C2 in its entirety** — no preserved "multiset of orbit sizes/stabiliser orders" (only the *signed* Burnside-ring Euler characteristic is invariant); `Q_k = ⊕ Z/|Stab_O|` is not a natural object; equivariant matchings *do* simplify same-type structure.
+2. **C3, the clause** "outside the equal-size blocks the invariant entry is `(|O|/|W|)·A`, never a unit unless `|O|=|W|`" — counterexample: `Z/3` on the 2-simplex, `dH = 1` (unit) with `|O|=1, |W|=3, A=3`. (The main thesis of C3 — an `A`-unit is not an equivariant cancellation licence — is correct.)
+3. **C4's numerical conclusions** `dc=(2)` and `H₁=Z` — inconsistent; the real defect is `d²t=−(1)≠0`, and the stated `H₁` is a slip. (The counterexample's *point* and the *diagnosis* are correct.)
+4. **C5(e)** "critical orbits whose stabiliser is constant along the descending manifold" — false; stabilisers only shrink along the flow, `Stab(γ(t)) ⊆ Stab(p)`.
+5. **C6's premise** `m_k` (critical **orbits**) `≥ β_k` — false (two points, `Z/2`): `1 < 2`.
+
+Additionally, the **gauge identity** and C3 require the hypothesis "no orientation-reversing stabiliser" (else `Z/2`-torsion and a careful signed statement); and C1/C3 concern stabilisers as subgroups, whereas the unit/`±1` bookkeeping needed for actual algebraic cancellation is a separate sign condition (C4).
