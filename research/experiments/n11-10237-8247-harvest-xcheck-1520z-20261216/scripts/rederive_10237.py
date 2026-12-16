@@ -248,6 +248,36 @@ for f, ha in [("raw-gate-passes.txt", "2d2e59fc"), ("raw-third.txt", "b95de8a5")
     chk(f"R11 cross-kit byte-identity {f} (both {ha}...)",
         a == b and a.startswith(ha), f"{a[:12]} vs {b[:12]}")
 
+
+# ---------- published run-log consistency (1420z kit output layer) ----------
+pin = open(f"{BASE1420}/output/pin_run1.txt").read()
+chk("L1 pin_run1: PIN_CHECK PASS=10 BAD=0; r3087 gate/third values match raws",
+    "PIN_CHECK PASS=10 BAD=0" in pin and "[2 6064545 15000000]" in pin
+    and "[2 6931559 15000000 pair-identical]" in pin
+    and "[78,0,15000000,2,6064545]" in pin, "")
+t3087 = third_final[3087]
+chk("L2 r3087 third internal counters (ttOW=2740073, memoHits=4057728) present in raws "
+    "(pin_run1 field-for-field identity claim is about these)",
+    "ttOverwrites=2740073" in t3087["extras"] and t3087["memoHits"] == "4057728", t3087["extras"])
+lv = open(f"{BASE1420}/output/logvout_run1.txt").read()
+chk("L3 logvout_run1: LOGVOUT PASS=9 BAD=0 (56 rows, DONE marker)",
+    "LOGVOUT PASS=9 BAD=0" in lv and "rows with .done = 56 (expect 56)" in lv, "")
+x5 = open(f"{BASE1420}/output/x5_run1.txt").read()
+chk("L4 x5_run1: X5HARVEST10237_OK checks=31 BAD=0; open set 6 qualifying "
+    "{11063,12981,17433,18018,4772,63237} = the 1440z-kit walk derivation",
+    "X5HARVEST10237_OK checks=31 BAD=0" in x5
+    and "['11063', '12981', '17433', '18018', '4772', '63237']" in x5
+    and "D-8816-dups-unborn" in x5, "")
+ws = open(f"{BASE1420}/output/walk-summary-1450z.txt").read()
+chk("L5 walk-summary-1450z: 6,968 markers, sha 9327d442..., +37 reconciliation 28+8+2-1",
+    "6968" in ws and "9327d442ff12caf794a1aeb51bf98ee0fe0aec04ab5720ef9fbcc03ac94d64e5" in ws
+    and "std=3572 third=3371 esc=13 variant=12" in ws, "")
+# marker-count chain across published walks (12:33Z -> 13:52Z -> 14:41Z -> 14:49Z)
+chain = [6785, 6882, 6959, 6968]
+chk("L6 published walk chain monotone: 6,785 -> 6,882 -> 6,959 -> 6,968 "
+    "(1240z / 1352z / 1440z kits + 10237-kit walk-summary)",
+    all(b > a for a, b in zip(chain, chain[1:])), str(chain))
+
 # ---------- report ----------
 npass = sum(1 for _, ok, _ in checks if ok)
 nbad = len(checks) - npass

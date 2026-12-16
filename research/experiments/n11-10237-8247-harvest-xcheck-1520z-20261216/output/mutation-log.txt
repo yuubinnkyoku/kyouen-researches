@@ -122,3 +122,9 @@ BAD  XD5 1352z->1440z diff: +77 new / 0 gone (10237 lane tail r3094..r3101 + 824
 BAD  XD6 +77 attribution: 10237 lane +61 (resume-2 tail r3085..r3115), 8247 +4 (r2610/r2611), 8816 +12 (r2641..r2646)  {'_n11-184th-class8816-lane': 12, '_n11-222nd-class8247-lane': 4, '_n11-223rd-class10237-lane': 62}
 BAD  XD7 10237-lane new markers cover exactly r3085..r3115 (resume-2 progress incl. r3093/r3101 births)  [3085, 3086, 3087, 3088, 3089, 3090, 3091, 3092, 3093, 3094, 3095, 3096, 3097, 3098, 3099, 3100, 3101, 3102, 3103, 3104, 3105, 3106, 3107, 3108, 3109, 3110, 3111, 3112, 3113, 3114, 3115, 3164]
 SUMMARY: X5XCHECK1440Z_BAD
+
+--- MUT-L (addendum: output-layer) ---
+corruption: pin_run1.txt "PIN_CHECK PASS=10 BAD=0" -> "PASS=10 BAD=1" (scratch copy)
+X5XCHECK-style detection via rederive_10237.py L1:
+BAD  L1 pin_run1: PIN_CHECK PASS=10 BAD=0; r3087 gate/third values match raws
+rc=1

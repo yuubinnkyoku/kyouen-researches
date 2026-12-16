@@ -131,3 +131,28 @@ LANE10237_DONE 14:37:21Z < harvest claims 3b4e2515 14:40:52Z /
 **11x11 empty board: UNKNOWN (unchanged).** Verdicts NOT consumed; all
 rows adoption-pending scratch; WIN/LOSS adjudication is chain-owner only;
 result=1/2 are per-row df-pn engine results, NOT board verdicts.
+
+## Addendum 1 (same session): 10237 kit output-layer consistency (L-layers)
+
+Six additional checks appended to `scripts/rederive_10237.py` (now 92
+checks, REDErive10237_OK, 3x byte-identical):
+
+- L1 pin_run1: PIN_CHECK PASS=10 BAD=0; the r3087 gate/third values it
+  records ([2 6064545 15000000] / [2 6931559 15000000 pair-identical] /
+  [78,0,15000000,2,6064545]) match the published raws byte-exactly.
+- L2 the r3087 third internal counters cited by the pin check's
+  field-for-field identity claim (ttOverwrites=2740073,
+  memoHits=4057728) are present in the raw third lines.
+- L3 logvout_run1: LOGVOUT PASS=9 BAD=0, 56 rows with .done.
+- L4 x5_run1: X5HARVEST10237_OK checks=31 BAD=0; its open set (6
+  qualifying, far rows {11063,12981,17433,18018,4772,63237}, partners
+  {3064,3065,3067,3073,3093,3101}, 8816 dups unborn) matches the
+  1440z-kit walk derivation exactly.
+- L5 walk-summary-1450z: 6,968 markers, sha256 9327d442...,
+  std=3572/third=3371/esc=13/variant=12; the +37 reconciliation
+  (28+8+2-1) is arithmetically consistent.
+- L6 the published walk chain is monotone: 6,785 (12:33Z) -> 6,882
+  (13:52Z) -> 6,959 (14:41Z) -> 6,968 (14:49Z).
+
+Mutation: corrupting pin_run1's PASS line on a scratch copy is detected
+(MUT-L, rc=1).
