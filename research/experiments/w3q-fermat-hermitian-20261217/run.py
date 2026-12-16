@@ -244,6 +244,50 @@ def main():
     orb_all, n_all = herm.orbits(gens, 45)
     gate("e-group-transitive-on-45", n_all == 1, n_all)
 
+    # ---------------- (f) the characteristic-2 sweep ----------------
+    # J-I has entries in F_2, so it is a matrix over every F_{2^m}: the extra
+    # automorphism is a characteristic-2 phenomenon, not a q=4 one.
+    import sweep
+    sweep_rows = []
+    for label, g in sweep.CHAR2_FIELDS:
+        sweep_rows.append(sweep.sweep(g, label, test_identity_points=(g.size <= 16)))
+    for label, g in sweep.ODD_FIELDS:
+        sweep_rows.append(sweep.sweep(g, label, test_identity_points=(g.size <= 13)))
+    by_label = {r["label"]: r for r in sweep_rows}
+    char2 = [r for r in sweep_rows if r["char"] == 2]
+    odd = [r for r in sweep_rows if r["char"] != 2]
+    gate("f-char2-row-count", len(char2) == 3, [r["label"] for r in char2])
+    gate("f-char2-45-planes", all(r["tritangent_planes"] == 45 for r in char2),
+         [r["tritangent_planes"] for r in char2])
+    gate("f-char2-weight-split",
+         all(r["weight_split"] == {"2": 18, "4": 27} for r in char2),
+         [r["weight_split"] for r in char2])
+    gate("f-char2-all-concurrent",
+         all(r["section_all_concurrent"] and r["triangles"] == 0 for r in char2))
+    gate("f-char2-identity-holds",
+         all(r["jmi_identity_holds"] for r in char2),
+         [(r["label"], r["identity_violations"]) for r in char2])
+    gate("f-char2-jmi-is-a-symmetry",
+         all(r["jmi_stays_in_planes"] for r in char2))
+    gate("f-char2-crossings-24-everywhere",
+         all(r["crossings"] == 24 for r in char2),
+         [(r["label"], r["moved"]) for r in char2])
+    gate("f-odd-45-planes", all(r["tritangent_planes"] == 45 for r in odd),
+         [r["tritangent_planes"] for r in odd])
+    gate("f-odd-18-stars-27-triangles",
+         all((not r["section_all_concurrent"]) and r["triangles"] == 27 for r in odd),
+         [(r["label"], r["triangles"]) for r in odd])
+    gate("f-odd-identity-fails",
+         all(r["jmi_identity_holds"] is False for r in odd),
+         [(r["label"], r["identity_violations"]) for r in odd])
+    gate("f-odd-jmi-is-not-a-symmetry",
+         all(not r["jmi_stays_in_planes"] for r in odd))
+    gate("f-weight-split-is-field-independent",
+         all(r["weight_split"] == {"2": 18, "4": 27} for r in sweep_rows))
+    gate("f-split-classes-agree-18-27",
+         all(r["same_pairing"] == 18 for r in sweep_rows),
+         [r["same_pairing"] for r in sweep_rows])
+
     # ---------------- assemble ----------------
     model = {
         "round": 128,
@@ -282,6 +326,7 @@ def main():
         },
         "gates_total": len(GATES),
         "gates_failed": sum(1 for g in GATES if not g["ok"]),
+        "sweep": sweep_rows,
     }
     model["digest"] = canonical_digest(model)
     timing = {"elapsed_seconds": round(time.time() - t0, 2)}

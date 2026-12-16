@@ -291,5 +291,159 @@
   "detail": 1,
   "name": "e-group-transitive-on-45",
   "ok": true
+ },
+ {
+  "detail": [
+   "GF(4)",
+   "GF(16)",
+   "GF(64)"
+  ],
+  "name": "f-char2-row-count",
+  "ok": true
+ },
+ {
+  "detail": [
+   45,
+   45,
+   45
+  ],
+  "name": "f-char2-45-planes",
+  "ok": true
+ },
+ {
+  "detail": [
+   {
+    "2": 18,
+    "4": 27
+   },
+   {
+    "2": 18,
+    "4": 27
+   },
+   {
+    "2": 18,
+    "4": 27
+   }
+  ],
+  "name": "f-char2-weight-split",
+  "ok": true
+ },
+ {
+  "detail": null,
+  "name": "f-char2-all-concurrent",
+  "ok": true
+ },
+ {
+  "detail": [
+   [
+    "GF(4)",
+    0
+   ],
+   [
+    "GF(16)",
+    0
+   ],
+   [
+    "GF(64)",
+    0
+   ]
+  ],
+  "name": "f-char2-identity-holds",
+  "ok": true
+ },
+ {
+  "detail": null,
+  "name": "f-char2-jmi-is-a-symmetry",
+  "ok": true
+ },
+ {
+  "detail": [
+   [
+    "GF(4)",
+    {
+     "same->same": 6,
+     "same->three": 12,
+     "three->same": 12,
+     "three->three": 15
+    }
+   ],
+   [
+    "GF(16)",
+    {
+     "same->same": 6,
+     "same->three": 12,
+     "three->same": 12,
+     "three->three": 15
+    }
+   ],
+   [
+    "GF(64)",
+    {
+     "same->same": 6,
+     "same->three": 12,
+     "three->same": 12,
+     "three->three": 15
+    }
+   ]
+  ],
+  "name": "f-char2-crossings-24-everywhere",
+  "ok": true
+ },
+ {
+  "detail": [
+   45,
+   45
+  ],
+  "name": "f-odd-45-planes",
+  "ok": true
+ },
+ {
+  "detail": [
+   [
+    "GF(7)",
+    27
+   ],
+   [
+    "GF(13)",
+    27
+   ]
+  ],
+  "name": "f-odd-18-stars-27-triangles",
+  "ok": true
+ },
+ {
+  "detail": [
+   [
+    "GF(7)",
+    1722
+   ],
+   [
+    "GF(13)",
+    24492
+   ]
+  ],
+  "name": "f-odd-identity-fails",
+  "ok": true
+ },
+ {
+  "detail": null,
+  "name": "f-odd-jmi-is-not-a-symmetry",
+  "ok": true
+ },
+ {
+  "detail": null,
+  "name": "f-weight-split-is-field-independent",
+  "ok": true
+ },
+ {
+  "detail": [
+   18,
+   18,
+   18,
+   18,
+   18
+  ],
+  "name": "f-split-classes-agree-18-27",
+  "ok": true
  }
 ]
