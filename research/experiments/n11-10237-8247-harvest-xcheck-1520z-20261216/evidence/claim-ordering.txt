@@ -1,0 +1,29 @@
+# claim ordering record (1520z xcheck session, from GitHub commit metadata + published driver log)
+# All timestamps UTC 2026-12-16.
+#
+# 10237 lane (223rd):
+#   LANE10237_DONE 14:37:21Z   (driver log line, verified independently in rederive_10237.py R8a;
+#                               log published in n11-223rd-lane-harvest-1330z evidence/lane10237.log)
+#   claim 3b4e2515 14:40:52Z   (1420z harvest claim, claim-before-harvest)
+#   claim 4011f44e 14:41:19Z   (1330z harvest claim, 27s later; parallel double-harvest, disclosed in both kits)
+#   kit commits 22445c7f..d0c84c93 14:44:42Z-14:45:02Z (1330z kit)
+#   kit commits d9f7fee7..3eba3bf2 14:57:35Z-14:57:54Z + a8577b13 15:00:53Z (1420z kit)
+#   => both claims precede both kit publications; both postdate lane DONE. Consistent.
+#
+# 8247 lane (222nd):
+#   LANE8247_DONE 14:01:59Z   (per both the 1420z session log and kit README)
+#   claim 74c2c749 14:20:26Z   (1420z harvest claim, claim-before-harvest)
+#   kit commits 7bcb69ce..fad43fa6 14:36:16Z-14:36:36Z
+#   => claim precedes publication, postdates DONE. Consistent.
+#
+# farrow6 lane (all 6 X5 forward-side open far rows):
+#   claim 289a1083 14:54:39Z   (predictions published: exact same-key dup reproduction of the 223rd
+#                              partner pins; all 6+1 pin values verified byte-exact against the
+#                              published 223rd raws in rederive_10237.py R7)
+#   lane launch 14:54:53Z      (per the farrow6 harvest claim)
+#   FARROW6_DONE 15:00:38Z
+#   harvest claim 0b8c0bc7 15:01:28Z
+#   => claim-before-measure holds; predictions were on main before any farrow6 measurement existed.
+#
+# Ordering verdict: ORDERING_OK (no claim postdates the measurement it authorizes,
+# no kit publication predates its claim).
