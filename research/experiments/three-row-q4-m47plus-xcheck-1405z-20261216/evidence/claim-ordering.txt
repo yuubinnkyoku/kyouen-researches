@@ -1,0 +1,18 @@
+X3 claim ordering for the m47plus kit (machine-verified via GitHub get_commit, 1405z session, 2026-12-16T14:18Z):
+
+17483c42  2026-12-16T02:59:50Z  claim (0115z cont.): three-row q=4 m=47 sweep (original claim)
+ac94178d  2026-12-16T06:24:55Z  claim (0621z): m=47 orphan reclaim 1  (silence since original: 3h25m05s)
+b3fac542  2026-12-16T09:25:40Z  claim (0915z): m=47 orphan reclaim 2  (silence since reclaim1: 3h00m45s)
+717659bc  2026-12-16T13:05:38Z  claim (1300z): m=47 orphan reclaim 3  (silence since reclaim2: 3h39m58s)
+
+driver_47.log: "driver start m=47 2026-12-16T13:05:56Z"  (claim-before-measure holds: 18s after reclaim3 commit)
+
+6c8739bf  2026-12-16T13:42:12Z  m47plus kit (1/2): output publication
+47cf6aa2  2026-12-16T13:42:22Z  m47plus kit (2/2): scripts+README+MANIFEST
+
+All three reclaim silences exceed the 3h b13 threshold at the respective reclaim
+times; each reclaim claim discloses the prior claim time and silence duration.
+The kit README's claim chain (17483c42 -> ac94178d -> b3fac54 -> 717659bc,
+13:05Z, silence 3h39m+) is consistent with the machine-verified commit
+timestamps (3h39m58s). The 7367bd9 correction (C(47,3) 16,279 -> 16,215)
+concerns the 0621z claim document only and does not affect ordering.
