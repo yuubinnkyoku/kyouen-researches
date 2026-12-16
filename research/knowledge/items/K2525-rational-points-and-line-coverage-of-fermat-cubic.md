@@ -1,7 +1,7 @@
 ---
 id: K2525
 title: "27 直線が有理な Fermat 三次の有理点は q²+7q+1 個で、27 直線が曲面を覆うのは q=4,16（標数 2）と q=7,13（奇標数）の 4 体だけ — 覆えない分は両標数で (q−4)(q−16) と (q−7)(q−13) に因数分解する。3∤q−1 で 27 直線が 3 本に減るとこの式は成り立たず、式自体が『全直線が有理であること』の判定になる"
-kind: observation
+kind: proposition
 status: computed
 topics: [geometry, verification]
 aliases:
