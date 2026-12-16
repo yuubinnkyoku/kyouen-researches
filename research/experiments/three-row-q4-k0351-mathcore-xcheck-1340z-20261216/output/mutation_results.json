@@ -1,0 +1,38 @@
+{
+ "mutation_suite": "K0351MATHCORE_MUT",
+ "verdict": "MUTOK",
+ "detected": 6,
+ "total": 6,
+ "results": [
+  {
+   "mutation": "M1_sweep_pass2_digit",
+   "detected": true,
+   "detail": "mutated published body differs from rerun body (expected)"
+  },
+  {
+   "mutation": "M2_completion_extended",
+   "detected": true,
+   "detail": "detected via rerun-vs-published byte compare"
+  },
+  {
+   "mutation": "M3_witness_safe_flag",
+   "detected": true,
+   "detail": "detected via rerun-vs-published byte compare"
+  },
+  {
+   "mutation": "M4_engine_det_sign_flip",
+   "detected": true,
+   "detail": "mutated selftest differs from published and contains FAIL (rc=1)"
+  },
+  {
+   "mutation": "M5_manifest_hash_digit",
+   "detected": true,
+   "detail": "actual d450f5f8a9c7aa62\u2026 vs tampered d450f5f8a9c7aa62\u2026"
+  },
+  {
+   "mutation": "M6_canonical_cand1_m24",
+   "detected": true,
+   "detail": "mutated canonical no longer satisfies cand1*2==kitL1pass2 / ==orbits"
+  }
+ ]
+}

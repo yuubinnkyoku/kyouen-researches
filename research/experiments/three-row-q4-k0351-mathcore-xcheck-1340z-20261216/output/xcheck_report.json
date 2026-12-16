@@ -1,0 +1,543 @@
+{
+ "xcheck": "K0351MATHCORE_XCHECK",
+ "verdict": "XCHECKOK",
+ "pass": 107,
+ "bad": 0,
+ "checks": [
+  {
+   "check": "X0.manifest.README.md",
+   "pass": true,
+   "detail": "1162464f7031a737fc2fce66363bd3eb4ab2f860b328ad88f5d843381e0d4aed"
+  },
+  {
+   "check": "X0.manifest.input-pins.md",
+   "pass": true,
+   "detail": "05a47be7fce02aac5636f118e745327bfa30a99d4cef2750a07884a67cbccdd9"
+  },
+  {
+   "check": "X0.manifest.input/witnesses.txt",
+   "pass": true,
+   "detail": "f85d9b3d98300857a66bc1b5746b9d2a2be8d41d7a3a2bf1f59805fc8f400eb6"
+  },
+  {
+   "check": "X0.manifest.output/completion_9_15.jsonl",
+   "pass": true,
+   "detail": "74860845e4c9891fdfe6fdf387051526b31c25930ab4853cbcd6436df96143c5"
+  },
+  {
+   "check": "X0.manifest.output/cross_9_23_300.log",
+   "pass": true,
+   "detail": "937b36455945a57673af78c5cbb12e0c49eeec1c2306ce395c651d5ba37962bf"
+  },
+  {
+   "check": "X0.manifest.output/determinism.md5s",
+   "pass": true,
+   "detail": "e47ae2bf2bc74c010e623e1ba97efac05d65b2e6e94a854ede5747f0f30721c7"
+  },
+  {
+   "check": "X0.manifest.output/py_witness_independent.jsonl",
+   "pass": true,
+   "detail": "496c5635a758b0becbb649f0b5afc11a54b50a73f9c0a90c8a768340752a888e"
+  },
+  {
+   "check": "X0.manifest.output/selftest.txt",
+   "pass": true,
+   "detail": "daccf65be82e215957eb7bd1e6f73f752507770c326675810bce9d1d53218d6a"
+  },
+  {
+   "check": "X0.manifest.output/sweep_4_8.jsonl",
+   "pass": true,
+   "detail": "16f3a354dd88bebaa7c9ae73ddbf24af13e83bbc9d2baf2387e7305ed343b2b1"
+  },
+  {
+   "check": "X0.manifest.output/sweep_9_31.jsonl",
+   "pass": true,
+   "detail": "c7ef209735c73aa35a0e2a0c826a7d67f6df14e379ad338edc7c7f90aa182f1e"
+  },
+  {
+   "check": "X0.manifest.output/witnesses.jsonl",
+   "pass": true,
+   "detail": "d450f5f8a9c7aa62c126f7320c0fef803a5ab3e8a672603cdd46b66f66c98c89"
+  },
+  {
+   "check": "X0.manifest.scripts/k0351_mathcore_audit.js",
+   "pass": true,
+   "detail": "5ad938e05f0c4cc4fc99d057a3e3af8f643c8eba365a3d6ba59eebf7f75ca3ec"
+  },
+  {
+   "check": "X0.manifest.scripts/witness_check_independent.py",
+   "pass": true,
+   "detail": "b55e462d01d8c81c8a349877e5658d0cf7a1bbfb57066fb57801928e4481be3f"
+  },
+  {
+   "check": "X1.selftest.run1_vs_published",
+   "pass": true,
+   "detail": "run md5=eee3517e42e8544fa5ddc214b497dfc6 pub md5=eee3517e42e8544fa5ddc214b497dfc6"
+  },
+  {
+   "check": "X1.selftest.run2_vs_published",
+   "pass": true,
+   "detail": "run md5=eee3517e42e8544fa5ddc214b497dfc6 pub md5=eee3517e42e8544fa5ddc214b497dfc6"
+  },
+  {
+   "check": "X1.selftest.run3_vs_published",
+   "pass": true,
+   "detail": "run md5=eee3517e42e8544fa5ddc214b497dfc6 pub md5=eee3517e42e8544fa5ddc214b497dfc6"
+  },
+  {
+   "check": "X1.selftest.run1_determinism_md5",
+   "pass": true,
+   "detail": "eee3517e42e8544fa5ddc214b497dfc6"
+  },
+  {
+   "check": "X1.selftest.run2_determinism_md5",
+   "pass": true,
+   "detail": "eee3517e42e8544fa5ddc214b497dfc6"
+  },
+  {
+   "check": "X1.selftest.run3_determinism_md5",
+   "pass": true,
+   "detail": "eee3517e42e8544fa5ddc214b497dfc6"
+  },
+  {
+   "check": "X1.selftest.runs_mutually_identical",
+   "pass": true,
+   "detail": "eee3517e42e8544fa5ddc214b497dfc6"
+  },
+  {
+   "check": "X1.witnesses.run1_vs_published",
+   "pass": true,
+   "detail": "run md5=bfb45725264d32f1ff0a46776dd2a3cd pub md5=bfb45725264d32f1ff0a46776dd2a3cd"
+  },
+  {
+   "check": "X1.witnesses.run2_vs_published",
+   "pass": true,
+   "detail": "run md5=bfb45725264d32f1ff0a46776dd2a3cd pub md5=bfb45725264d32f1ff0a46776dd2a3cd"
+  },
+  {
+   "check": "X1.witnesses.run3_vs_published",
+   "pass": true,
+   "detail": "run md5=bfb45725264d32f1ff0a46776dd2a3cd pub md5=bfb45725264d32f1ff0a46776dd2a3cd"
+  },
+  {
+   "check": "X1.witnesses.run1_determinism_md5",
+   "pass": true,
+   "detail": "bfb45725264d32f1ff0a46776dd2a3cd"
+  },
+  {
+   "check": "X1.witnesses.run2_determinism_md5",
+   "pass": true,
+   "detail": "bfb45725264d32f1ff0a46776dd2a3cd"
+  },
+  {
+   "check": "X1.witnesses.run3_determinism_md5",
+   "pass": true,
+   "detail": "bfb45725264d32f1ff0a46776dd2a3cd"
+  },
+  {
+   "check": "X1.witnesses.runs_mutually_identical",
+   "pass": true,
+   "detail": "bfb45725264d32f1ff0a46776dd2a3cd"
+  },
+  {
+   "check": "X1.completion.run1_vs_published",
+   "pass": true,
+   "detail": "run md5=a5d47e1bb68f598895468f2804e0196d pub md5=a5d47e1bb68f598895468f2804e0196d"
+  },
+  {
+   "check": "X1.completion.run2_vs_published",
+   "pass": true,
+   "detail": "run md5=a5d47e1bb68f598895468f2804e0196d pub md5=a5d47e1bb68f598895468f2804e0196d"
+  },
+  {
+   "check": "X1.completion.run3_vs_published",
+   "pass": true,
+   "detail": "run md5=a5d47e1bb68f598895468f2804e0196d pub md5=a5d47e1bb68f598895468f2804e0196d"
+  },
+  {
+   "check": "X1.completion.run1_determinism_md5",
+   "pass": true,
+   "detail": "a5d47e1bb68f598895468f2804e0196d"
+  },
+  {
+   "check": "X1.completion.run2_determinism_md5",
+   "pass": true,
+   "detail": "a5d47e1bb68f598895468f2804e0196d"
+  },
+  {
+   "check": "X1.completion.run3_determinism_md5",
+   "pass": true,
+   "detail": "a5d47e1bb68f598895468f2804e0196d"
+  },
+  {
+   "check": "X1.completion.runs_mutually_identical",
+   "pass": true,
+   "detail": "a5d47e1bb68f598895468f2804e0196d"
+  },
+  {
+   "check": "X1.cross.run1_vs_published",
+   "pass": true,
+   "detail": "run md5=48dc9d8ba886d710f8eb42863c71aab9 pub md5=48dc9d8ba886d710f8eb42863c71aab9"
+  },
+  {
+   "check": "X1.cross.run2_vs_published",
+   "pass": true,
+   "detail": "run md5=48dc9d8ba886d710f8eb42863c71aab9 pub md5=48dc9d8ba886d710f8eb42863c71aab9"
+  },
+  {
+   "check": "X1.cross.run3_vs_published",
+   "pass": true,
+   "detail": "run md5=48dc9d8ba886d710f8eb42863c71aab9 pub md5=48dc9d8ba886d710f8eb42863c71aab9"
+  },
+  {
+   "check": "X1.cross.run1_determinism_md5",
+   "pass": true,
+   "detail": "48dc9d8ba886d710f8eb42863c71aab9"
+  },
+  {
+   "check": "X1.cross.run2_determinism_md5",
+   "pass": true,
+   "detail": "48dc9d8ba886d710f8eb42863c71aab9"
+  },
+  {
+   "check": "X1.cross.run3_determinism_md5",
+   "pass": true,
+   "detail": "48dc9d8ba886d710f8eb42863c71aab9"
+  },
+  {
+   "check": "X1.cross.runs_mutually_identical",
+   "pass": true,
+   "detail": "48dc9d8ba886d710f8eb42863c71aab9"
+  },
+  {
+   "check": "X1.py_witness.run1_vs_published",
+   "pass": true,
+   "detail": "run md5=133f4db24b81d7c445391a58c8309d58 pub md5=133f4db24b81d7c445391a58c8309d58"
+  },
+  {
+   "check": "X1.py_witness.run2_vs_published",
+   "pass": true,
+   "detail": "run md5=133f4db24b81d7c445391a58c8309d58 pub md5=133f4db24b81d7c445391a58c8309d58"
+  },
+  {
+   "check": "X1.py_witness.run3_vs_published",
+   "pass": true,
+   "detail": "run md5=133f4db24b81d7c445391a58c8309d58 pub md5=133f4db24b81d7c445391a58c8309d58"
+  },
+  {
+   "check": "X1.py_witness.run1_determinism_md5",
+   "pass": true,
+   "detail": "133f4db24b81d7c445391a58c8309d58"
+  },
+  {
+   "check": "X1.py_witness.run2_determinism_md5",
+   "pass": true,
+   "detail": "133f4db24b81d7c445391a58c8309d58"
+  },
+  {
+   "check": "X1.py_witness.run3_determinism_md5",
+   "pass": true,
+   "detail": "133f4db24b81d7c445391a58c8309d58"
+  },
+  {
+   "check": "X1.py_witness.runs_mutually_identical",
+   "pass": true,
+   "detail": "133f4db24b81d7c445391a58c8309d58"
+  },
+  {
+   "check": "X1.sweep_4_8.run1_vs_published",
+   "pass": true,
+   "detail": "run md5=1b46839110c8dbc245850ce7b3c295ee pub md5=1b46839110c8dbc245850ce7b3c295ee"
+  },
+  {
+   "check": "X1.sweep_4_8.run2_vs_published",
+   "pass": true,
+   "detail": "run md5=1b46839110c8dbc245850ce7b3c295ee pub md5=1b46839110c8dbc245850ce7b3c295ee"
+  },
+  {
+   "check": "X1.sweep_4_8.run3_vs_published",
+   "pass": true,
+   "detail": "run md5=1b46839110c8dbc245850ce7b3c295ee pub md5=1b46839110c8dbc245850ce7b3c295ee"
+  },
+  {
+   "check": "X1.sweep_4_8.runs_mutually_identical",
+   "pass": true,
+   "detail": "1b46839110c8dbc245850ce7b3c295ee"
+  },
+  {
+   "check": "X1.sweep_9_31.run1_vs_published",
+   "pass": true,
+   "detail": "run md5=df1326f295e0f4e72d52ac42cfa81d37 pub md5=df1326f295e0f4e72d52ac42cfa81d37"
+  },
+  {
+   "check": "X1.sweep_9_31.run2_vs_published",
+   "pass": true,
+   "detail": "run md5=df1326f295e0f4e72d52ac42cfa81d37 pub md5=df1326f295e0f4e72d52ac42cfa81d37"
+  },
+  {
+   "check": "X1.sweep_9_31.run3_vs_published",
+   "pass": true,
+   "detail": "run md5=df1326f295e0f4e72d52ac42cfa81d37 pub md5=df1326f295e0f4e72d52ac42cfa81d37"
+  },
+  {
+   "check": "X1.sweep_9_31.runs_mutually_identical",
+   "pass": true,
+   "detail": "df1326f295e0f4e72d52ac42cfa81d37"
+  },
+  {
+   "check": "X1.sweep_9_31.published_msstripped_md5_reproduces_determinism_record",
+   "pass": true,
+   "detail": "df1326f295e0f4e72d52ac42cfa81d37"
+  },
+  {
+   "check": "X2.m24.three_sets",
+   "pass": true,
+   "detail": "2024"
+  },
+  {
+   "check": "X2.m24.cover_exists_00",
+   "pass": true,
+   "detail": "[0, 0]"
+  },
+  {
+   "check": "X2.m24.cand0_eq_kitL0pass2",
+   "pass": true,
+   "detail": "canon 2385880 kit 2385880"
+  },
+  {
+   "check": "X2.m24.cand1_times2_eq_kitL1pass2",
+   "pass": true,
+   "detail": "canon*2 2643942 kit 2643942"
+  },
+  {
+   "check": "X2.m24.cand1_eq_quotient_orbits",
+   "pass": true,
+   "detail": "canon 1321971 orbits 1321971"
+  },
+  {
+   "check": "X2.m24.quotient_pointwise_invariant",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "check": "X2.m25.three_sets",
+   "pass": true,
+   "detail": "2300"
+  },
+  {
+   "check": "X2.m25.cover_exists_00",
+   "pass": true,
+   "detail": "[0, 0]"
+  },
+  {
+   "check": "X2.m25.cand0_eq_kitL0pass2",
+   "pass": true,
+   "detail": "canon 2800730 kit 2800730"
+  },
+  {
+   "check": "X2.m25.cand1_times2_eq_kitL1pass2",
+   "pass": true,
+   "detail": "canon*2 3126240 kit 3126240"
+  },
+  {
+   "check": "X2.m25.cand1_eq_quotient_orbits",
+   "pass": true,
+   "detail": "canon 1563120 orbits 1563120"
+  },
+  {
+   "check": "X2.m25.quotient_pointwise_invariant",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "check": "X2.m26.three_sets",
+   "pass": true,
+   "detail": "2600"
+  },
+  {
+   "check": "X2.m26.cover_exists_00",
+   "pass": true,
+   "detail": "[0, 0]"
+  },
+  {
+   "check": "X2.m26.cand0_eq_kitL0pass2",
+   "pass": true,
+   "detail": "canon 3173310 kit 3173310"
+  },
+  {
+   "check": "X2.m26.cand1_times2_eq_kitL1pass2",
+   "pass": true,
+   "detail": "canon*2 3496430 kit 3496430"
+  },
+  {
+   "check": "X2.m26.cand1_eq_quotient_orbits",
+   "pass": true,
+   "detail": "canon 1748215 orbits 1748215"
+  },
+  {
+   "check": "X2.m26.quotient_pointwise_invariant",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "check": "X2.m27.three_sets",
+   "pass": true,
+   "detail": "2925"
+  },
+  {
+   "check": "X2.m27.cover_exists_00",
+   "pass": true,
+   "detail": "[0, 0]"
+  },
+  {
+   "check": "X2.m27.cand0_eq_kitL0pass2",
+   "pass": true,
+   "detail": "canon 3471100 kit 3471100"
+  },
+  {
+   "check": "X2.m27.cand1_times2_eq_kitL1pass2",
+   "pass": true,
+   "detail": "canon*2 3685722 kit 3685722"
+  },
+  {
+   "check": "X2.m27.cand1_eq_quotient_orbits",
+   "pass": true,
+   "detail": "canon 1842861 orbits 1842861"
+  },
+  {
+   "check": "X2.m27.quotient_pointwise_invariant",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "check": "X2.m28.three_sets",
+   "pass": true,
+   "detail": "3276"
+  },
+  {
+   "check": "X2.m28.cover_exists_00",
+   "pass": true,
+   "detail": "[0, 0]"
+  },
+  {
+   "check": "X2.m28.cand0_eq_kitL0pass2",
+   "pass": true,
+   "detail": "canon 3644992 kit 3644992"
+  },
+  {
+   "check": "X2.m28.cand1_times2_eq_kitL1pass2",
+   "pass": true,
+   "detail": "canon*2 3679702 kit 3679702"
+  },
+  {
+   "check": "X2.m28.cand1_eq_quotient_orbits",
+   "pass": true,
+   "detail": "canon 1839851 orbits 1839851"
+  },
+  {
+   "check": "X2.m28.quotient_pointwise_invariant",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "check": "X2.m29.three_sets",
+   "pass": true,
+   "detail": "3654"
+  },
+  {
+   "check": "X2.m29.cover_exists_00",
+   "pass": true,
+   "detail": "[0, 0]"
+  },
+  {
+   "check": "X2.m29.cand0_eq_kitL0pass2",
+   "pass": true,
+   "detail": "canon 3652120 kit 3652120"
+  },
+  {
+   "check": "X2.m29.cand1_times2_eq_kitL1pass2",
+   "pass": true,
+   "detail": "canon*2 3442962 kit 3442962"
+  },
+  {
+   "check": "X2.m29.cand1_eq_quotient_orbits",
+   "pass": true,
+   "detail": "canon 1721481 orbits 1721481"
+  },
+  {
+   "check": "X2.m29.quotient_pointwise_invariant",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "check": "X2.m30.three_sets",
+   "pass": true,
+   "detail": "4060"
+  },
+  {
+   "check": "X2.m30.cover_exists_00",
+   "pass": true,
+   "detail": "[0, 0]"
+  },
+  {
+   "check": "X2.m30.cand0_eq_kitL0pass2",
+   "pass": true,
+   "detail": "canon 3516882 kit 3516882"
+  },
+  {
+   "check": "X2.m30.cand1_times2_eq_kitL1pass2",
+   "pass": true,
+   "detail": "canon*2 3020428 kit 3020428"
+  },
+  {
+   "check": "X2.m30.cand1_eq_quotient_orbits",
+   "pass": true,
+   "detail": "canon 1510214 orbits 1510214"
+  },
+  {
+   "check": "X2.m30.quotient_pointwise_invariant",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "check": "X2.m31.three_sets",
+   "pass": true,
+   "detail": "4495"
+  },
+  {
+   "check": "X2.m31.cover_exists_00",
+   "pass": true,
+   "detail": "[0, 0]"
+  },
+  {
+   "check": "X2.m31.cand0_eq_kitL0pass2",
+   "pass": true,
+   "detail": "canon 3234768 kit 3234768"
+  },
+  {
+   "check": "X2.m31.cand1_times2_eq_kitL1pass2",
+   "pass": true,
+   "detail": "canon*2 2536300 kit 2536300"
+  },
+  {
+   "check": "X2.m31.cand1_eq_quotient_orbits",
+   "pass": true,
+   "detail": "canon 1268150 orbits 1268150"
+  },
+  {
+   "check": "X2.m31.quotient_pointwise_invariant",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "check": "X2.witnesses_summary_21_0",
+   "pass": true,
+   "detail": "{\"pass\": 21, \"bad\": 0}"
+  },
+  {
+   "check": "X2.py_witness_summary_pass",
+   "pass": true,
+   "detail": "{\"pass\": 21, \"bad\": 0}"
+  }
+ ]
+}
