@@ -1,0 +1,15 @@
+OK X0-manifest-rehash 41/41
+OK X1-verifier-rerun1 byte-identical rc=0
+OK X1-verifier-rerun2 byte-identical rc=0
+OK X1-verifier-rerun3 byte-identical rc=0
+OK X2-evidence-vs-mount 25/25
+OK X3-claim-before-measure claim=2b3068f3 12:57:59Z < launch 12:58:48Z
+OK XM-m1-detected rc=1 bads=2
+OK XM-m2-detected rc=1 bads=2
+OK XM-m3-detected rc=1 bads=1
+OK XM-mutation-tests 3/3
+OK XR-remeasure-node-exact 10/10 (fields 1-8,10-11; wall excluded)
+OK XR-k18cal-pin 2/2
+OK XR-r3310 result=1 nodes=35015097
+OK XR-r3326 result=2 nodes=30494320
+SUMMARY XCHECKGATEESC1330Z_OK PASS=14 BAD=0
