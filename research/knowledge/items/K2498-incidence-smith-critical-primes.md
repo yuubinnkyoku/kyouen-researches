@@ -1,5 +1,5 @@
 ---
-id: K2496
+id: K2498
 title: "一般四元数の点-線接続行列 A の Smith 不変量に現れうる素因子は (s+1)(t+1)(s+t)(st+1) の素因子に限る（A A^T が 3 固有値しか持たないことからの証明）。6 盤では実際に全不変量が 1 で coker(A) は自由"
 kind: proposition
 status: proved

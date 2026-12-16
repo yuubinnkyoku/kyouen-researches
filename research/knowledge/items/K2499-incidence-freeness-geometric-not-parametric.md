@@ -1,5 +1,5 @@
 ---
-id: K2497
+id: K2499
 title: "四元数の接続行列の torsion-free 性はパラメータの産物ではなく幾何の産物: 同じ v,b,k,r,λ≤1 を持つ 40 個の非四元数部分線形空間のうち doily のパラメータでは 32 個が torsion を持つ（GQ(2,4) では 40/40）。AG(2,q) は full row rank で torsion を持つので対照として妥当、PG(2,q) は可逆性で失敗が強制されるため不当"
 kind: proposition
 status: computed
@@ -14,7 +14,7 @@ aliases:
 - 接続行列の torsion は幾何由来
 relations:
 - type: depends_on
-  target: K2496
+  target: K2498
   note: "本項が「幾何の産物」と呼ぶ性質は K2496 の判定法が 6 盤で閉じた事実。本項はその事実がパラメータだけでは出ないことを示す"
 - type: related
   target: K2476
