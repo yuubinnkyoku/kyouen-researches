@@ -1,0 +1,4545 @@
+{
+ "fields": {
+  "GF(11)": {
+   "cap_polynomial": [
+    1,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "char": 11,
+   "cube_roots_of_minus_one": 1,
+   "double_points": 3,
+   "eckardt_points": 0,
+   "exhaustive_lines": 3,
+   "incidences": 36,
+   "lines": 3,
+   "lines_route": "single-twist",
+   "m": 1,
+   "meeting_graph": {
+    "degree": [
+     2
+    ],
+    "lambda": [
+     1
+    ],
+    "mu": []
+   },
+   "multiple_points": 3,
+   "p": 11,
+   "per_line_first": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "per_line_is_uniform": true,
+   "per_line_profile": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1
+    ]
+   ],
+   "plane_rows": [
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     0,
+     "triangle"
+    ]
+   ],
+   "planes_by_zero_coefficients": {
+    "0": 1
+   },
+   "planes_by_zero_coefficients_and_kind": {
+    "0/triangle": 1
+   },
+   "points_on_lines": 33,
+   "q": 11,
+   "smooth": true,
+   "tritangent_planes": 1
+  },
+  "GF(13)": {
+   "cap_polynomial": [
+    1,
+    27,
+    216,
+    720,
+    1080,
+    648,
+    72
+   ],
+   "char": 13,
+   "cube_roots_of_minus_one": 3,
+   "double_points": 81,
+   "eckardt_points": 18,
+   "incidences": 378,
+   "lines": 27,
+   "lines_route": "closed-form",
+   "m": 1,
+   "meeting_graph": {
+    "degree": [
+     10
+    ],
+    "lambda": [
+     1
+    ],
+    "mu": [
+     5
+    ]
+   },
+   "multiple_points": 99,
+   "p": 13,
+   "per_line_first": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "per_line_is_uniform": true,
+   "per_line_profile": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2
+    ]
+   ],
+   "plane_rows": [
+    [
+     [
+      0,
+      3,
+      6
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      1,
+      4,
+      7
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      2,
+      5,
+      8
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      9,
+      12,
+      15
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      10,
+      13,
+      16
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      11,
+      14,
+      17
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      18,
+      21,
+      24
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      19,
+      22,
+      25
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      20,
+      23,
+      26
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      18,
+      19,
+      20
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      21,
+      22,
+      23
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      24,
+      25,
+      26
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      9,
+      10,
+      11
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      12,
+      13,
+      14
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      15,
+      16,
+      17
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      9,
+      18
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      1,
+      10,
+      21
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      2,
+      11,
+      24
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      2,
+      12,
+      19
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      0,
+      13,
+      22
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      1,
+      14,
+      25
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      1,
+      15,
+      20
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      2,
+      16,
+      23
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      0,
+      17,
+      26
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      3,
+      4,
+      5
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      3,
+      11,
+      20
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      4,
+      9,
+      23
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      5,
+      10,
+      26
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      5,
+      14,
+      18
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      3,
+      12,
+      21
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      4,
+      13,
+      24
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      4,
+      17,
+      19
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      5,
+      15,
+      22
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      3,
+      16,
+      25
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      6,
+      7,
+      8
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      6,
+      10,
+      19
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      7,
+      11,
+      22
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      8,
+      9,
+      25
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      8,
+      13,
+      20
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      6,
+      14,
+      23
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      7,
+      12,
+      26
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      7,
+      16,
+      18
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      8,
+      17,
+      21
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      6,
+      15,
+      24
+     ],
+     0,
+     "triangle"
+    ]
+   ],
+   "planes_by_zero_coefficients": {
+    "0": 27,
+    "2": 18
+   },
+   "planes_by_zero_coefficients_and_kind": {
+    "0/triangle": 27,
+    "2/concurrent": 18
+   },
+   "points_on_lines": 261,
+   "q": 13,
+   "smooth": true,
+   "tritangent_planes": 45
+  },
+  "GF(16)": {
+   "cap_polynomial": [
+    1,
+    27,
+    216,
+    720,
+    1080,
+    648,
+    72
+   ],
+   "char": 2,
+   "cube_roots_of_minus_one": 3,
+   "double_points": 0,
+   "eckardt_points": 45,
+   "incidences": 459,
+   "lines": 27,
+   "lines_route": "closed-form",
+   "m": 4,
+   "meeting_graph": {
+    "degree": [
+     10
+    ],
+    "lambda": [
+     1
+    ],
+    "mu": [
+     5
+    ]
+   },
+   "multiple_points": 45,
+   "p": 2,
+   "per_line_first": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "per_line_is_uniform": true,
+   "per_line_profile": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   ],
+   "plane_rows": [
+    [
+     [
+      0,
+      3,
+      6
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      1,
+      4,
+      7
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      2,
+      5,
+      8
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      9,
+      12,
+      15
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      10,
+      13,
+      16
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      11,
+      14,
+      17
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      18,
+      21,
+      24
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      19,
+      22,
+      25
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      20,
+      23,
+      26
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      18,
+      19,
+      20
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      21,
+      22,
+      23
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      24,
+      25,
+      26
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      9,
+      10,
+      11
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      12,
+      13,
+      14
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      15,
+      16,
+      17
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      9,
+      18
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      1,
+      10,
+      21
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      2,
+      11,
+      24
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      2,
+      12,
+      19
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      13,
+      22
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      1,
+      14,
+      25
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      1,
+      15,
+      20
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      2,
+      16,
+      23
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      17,
+      26
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      3,
+      4,
+      5
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      3,
+      11,
+      20
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      4,
+      9,
+      23
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      5,
+      10,
+      26
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      5,
+      14,
+      18
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      3,
+      12,
+      21
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      4,
+      13,
+      24
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      4,
+      17,
+      19
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      5,
+      15,
+      22
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      3,
+      16,
+      25
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      6,
+      7,
+      8
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      6,
+      10,
+      19
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      7,
+      11,
+      22
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      8,
+      9,
+      25
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      8,
+      13,
+      20
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      6,
+      14,
+      23
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      7,
+      12,
+      26
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      7,
+      16,
+      18
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      8,
+      17,
+      21
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      6,
+      15,
+      24
+     ],
+     0,
+     "concurrent"
+    ]
+   ],
+   "planes_by_zero_coefficients": {
+    "0": 27,
+    "2": 18
+   },
+   "planes_by_zero_coefficients_and_kind": {
+    "0/concurrent": 27,
+    "2/concurrent": 18
+   },
+   "points_on_lines": 369,
+   "q": 16,
+   "smooth": true,
+   "tritangent_planes": 45
+  },
+  "GF(19)": {
+   "cap_polynomial": [
+    1,
+    27,
+    216,
+    720,
+    1080,
+    648,
+    72
+   ],
+   "char": 19,
+   "cube_roots_of_minus_one": 3,
+   "double_points": 81,
+   "eckardt_points": 18,
+   "incidences": 540,
+   "lines": 27,
+   "lines_route": "closed-form",
+   "m": 1,
+   "meeting_graph": {
+    "degree": [
+     10
+    ],
+    "lambda": [
+     1
+    ],
+    "mu": [
+     5
+    ]
+   },
+   "multiple_points": 99,
+   "p": 19,
+   "per_line_first": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "per_line_is_uniform": true,
+   "per_line_profile": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2
+    ]
+   ],
+   "plane_rows": [
+    [
+     [
+      0,
+      3,
+      6
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      1,
+      4,
+      7
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      2,
+      5,
+      8
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      9,
+      12,
+      15
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      10,
+      13,
+      16
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      11,
+      14,
+      17
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      18,
+      21,
+      24
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      19,
+      22,
+      25
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      20,
+      23,
+      26
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      18,
+      19,
+      20
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      21,
+      22,
+      23
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      24,
+      25,
+      26
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      9,
+      10,
+      11
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      12,
+      13,
+      14
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      15,
+      16,
+      17
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      9,
+      18
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      1,
+      10,
+      21
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      2,
+      11,
+      24
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      2,
+      12,
+      19
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      0,
+      13,
+      22
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      1,
+      14,
+      25
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      1,
+      15,
+      20
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      2,
+      16,
+      23
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      0,
+      17,
+      26
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      3,
+      4,
+      5
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      3,
+      11,
+      20
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      4,
+      9,
+      23
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      5,
+      10,
+      26
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      5,
+      14,
+      18
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      3,
+      12,
+      21
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      4,
+      13,
+      24
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      4,
+      17,
+      19
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      5,
+      15,
+      22
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      3,
+      16,
+      25
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      6,
+      7,
+      8
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      6,
+      10,
+      19
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      7,
+      11,
+      22
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      8,
+      9,
+      25
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      8,
+      13,
+      20
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      6,
+      14,
+      23
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      7,
+      12,
+      26
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      7,
+      16,
+      18
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      8,
+      17,
+      21
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      6,
+      15,
+      24
+     ],
+     0,
+     "triangle"
+    ]
+   ],
+   "planes_by_zero_coefficients": {
+    "0": 27,
+    "2": 18
+   },
+   "planes_by_zero_coefficients_and_kind": {
+    "0/triangle": 27,
+    "2/concurrent": 18
+   },
+   "points_on_lines": 423,
+   "q": 19,
+   "smooth": true,
+   "tritangent_planes": 45
+  },
+  "GF(2)": {
+   "char": 2,
+   "cube_roots_of_minus_one": 1,
+   "lines": 7,
+   "m": 1,
+   "note": "characteristic 2 and q = 2: x^3 = x, the zero set is a plane",
+   "p": 2,
+   "q": 2,
+   "smooth": true
+  },
+  "GF(25)": {
+   "cap_polynomial": [
+    1,
+    27,
+    216,
+    720,
+    1080,
+    648,
+    72
+   ],
+   "char": 5,
+   "cube_roots_of_minus_one": 3,
+   "double_points": 81,
+   "eckardt_points": 18,
+   "incidences": 702,
+   "lines": 27,
+   "lines_route": "closed-form",
+   "m": 2,
+   "meeting_graph": {
+    "degree": [
+     10
+    ],
+    "lambda": [
+     1
+    ],
+    "mu": [
+     5
+    ]
+   },
+   "multiple_points": 99,
+   "p": 5,
+   "per_line_first": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "per_line_is_uniform": true,
+   "per_line_profile": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2
+    ]
+   ],
+   "plane_rows": [
+    [
+     [
+      0,
+      3,
+      6
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      1,
+      4,
+      7
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      2,
+      5,
+      8
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      9,
+      12,
+      15
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      10,
+      13,
+      16
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      11,
+      14,
+      17
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      18,
+      21,
+      24
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      19,
+      22,
+      25
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      20,
+      23,
+      26
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      18,
+      19,
+      20
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      21,
+      22,
+      23
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      24,
+      25,
+      26
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      9,
+      10,
+      11
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      12,
+      13,
+      14
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      15,
+      16,
+      17
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      9,
+      18
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      1,
+      10,
+      21
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      2,
+      11,
+      24
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      2,
+      12,
+      19
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      0,
+      13,
+      22
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      1,
+      14,
+      25
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      1,
+      15,
+      20
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      2,
+      16,
+      23
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      0,
+      17,
+      26
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      3,
+      4,
+      5
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      3,
+      11,
+      20
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      4,
+      9,
+      23
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      5,
+      10,
+      26
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      5,
+      14,
+      18
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      3,
+      12,
+      21
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      4,
+      13,
+      24
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      4,
+      17,
+      19
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      5,
+      15,
+      22
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      3,
+      16,
+      25
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      6,
+      7,
+      8
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      6,
+      10,
+      19
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      7,
+      11,
+      22
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      8,
+      9,
+      25
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      8,
+      13,
+      20
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      6,
+      14,
+      23
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      7,
+      12,
+      26
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      7,
+      16,
+      18
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      8,
+      17,
+      21
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      6,
+      15,
+      24
+     ],
+     0,
+     "triangle"
+    ]
+   ],
+   "planes_by_zero_coefficients": {
+    "0": 27,
+    "2": 18
+   },
+   "planes_by_zero_coefficients_and_kind": {
+    "0/triangle": 27,
+    "2/concurrent": 18
+   },
+   "points_on_lines": 585,
+   "q": 25,
+   "smooth": true,
+   "tritangent_planes": 45
+  },
+  "GF(3)": {
+   "char": 3,
+   "cube_roots_of_minus_one": 1,
+   "exhaustive_lines": 13,
+   "lines": 13,
+   "m": 1,
+   "note": "characteristic 3: the form is a cube, the set is a triple plane",
+   "p": 3,
+   "q": 3,
+   "smooth": false
+  },
+  "GF(4)": {
+   "cap_polynomial": [
+    1,
+    27,
+    216,
+    720,
+    1080,
+    648,
+    72
+   ],
+   "char": 2,
+   "cube_roots_of_minus_one": 3,
+   "double_points": 0,
+   "eckardt_points": 45,
+   "exhaustive_lines": 27,
+   "incidences": 135,
+   "lines": 27,
+   "lines_route": "closed-form",
+   "m": 2,
+   "meeting_graph": {
+    "degree": [
+     10
+    ],
+    "lambda": [
+     1
+    ],
+    "mu": [
+     5
+    ]
+   },
+   "multiple_points": 45,
+   "p": 2,
+   "per_line_first": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "per_line_is_uniform": true,
+   "per_line_profile": [
+    [
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   ],
+   "plane_rows": [
+    [
+     [
+      0,
+      3,
+      6
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      1,
+      4,
+      7
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      2,
+      5,
+      8
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      9,
+      12,
+      15
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      10,
+      13,
+      16
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      11,
+      14,
+      17
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      18,
+      21,
+      24
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      19,
+      22,
+      25
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      20,
+      23,
+      26
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      18,
+      19,
+      20
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      21,
+      22,
+      23
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      24,
+      25,
+      26
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      9,
+      10,
+      11
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      12,
+      13,
+      14
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      15,
+      16,
+      17
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      9,
+      18
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      1,
+      10,
+      21
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      2,
+      11,
+      24
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      2,
+      12,
+      19
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      13,
+      22
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      1,
+      14,
+      25
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      1,
+      15,
+      20
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      2,
+      16,
+      23
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      17,
+      26
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      3,
+      4,
+      5
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      3,
+      11,
+      20
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      4,
+      9,
+      23
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      5,
+      10,
+      26
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      5,
+      14,
+      18
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      3,
+      12,
+      21
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      4,
+      13,
+      24
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      4,
+      17,
+      19
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      5,
+      15,
+      22
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      3,
+      16,
+      25
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      6,
+      7,
+      8
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      6,
+      10,
+      19
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      7,
+      11,
+      22
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      8,
+      9,
+      25
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      8,
+      13,
+      20
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      6,
+      14,
+      23
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      7,
+      12,
+      26
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      7,
+      16,
+      18
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      8,
+      17,
+      21
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      6,
+      15,
+      24
+     ],
+     0,
+     "concurrent"
+    ]
+   ],
+   "planes_by_zero_coefficients": {
+    "0": 27,
+    "2": 18
+   },
+   "planes_by_zero_coefficients_and_kind": {
+    "0/concurrent": 27,
+    "2/concurrent": 18
+   },
+   "points_on_lines": 45,
+   "q": 4,
+   "smooth": true,
+   "tritangent_planes": 45
+  },
+  "GF(5)": {
+   "cap_polynomial": [
+    1,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "char": 5,
+   "cube_roots_of_minus_one": 1,
+   "double_points": 3,
+   "eckardt_points": 0,
+   "exhaustive_lines": 3,
+   "incidences": 18,
+   "lines": 3,
+   "lines_route": "single-twist",
+   "m": 1,
+   "meeting_graph": {
+    "degree": [
+     2
+    ],
+    "lambda": [
+     1
+    ],
+    "mu": []
+   },
+   "multiple_points": 3,
+   "p": 5,
+   "per_line_first": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "per_line_is_uniform": true,
+   "per_line_profile": [
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     1
+    ]
+   ],
+   "plane_rows": [
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     0,
+     "triangle"
+    ]
+   ],
+   "planes_by_zero_coefficients": {
+    "0": 1
+   },
+   "planes_by_zero_coefficients_and_kind": {
+    "0/triangle": 1
+   },
+   "points_on_lines": 15,
+   "q": 5,
+   "smooth": true,
+   "tritangent_planes": 1
+  },
+  "GF(64)": {
+   "cap_polynomial": [
+    1,
+    27,
+    216,
+    720,
+    1080,
+    648,
+    72
+   ],
+   "char": 2,
+   "cube_roots_of_minus_one": 3,
+   "double_points": 0,
+   "eckardt_points": 45,
+   "incidences": 1755,
+   "lines": 27,
+   "lines_route": "closed-form",
+   "m": 6,
+   "meeting_graph": {
+    "degree": [
+     10
+    ],
+    "lambda": [
+     1
+    ],
+    "mu": [
+     5
+    ]
+   },
+   "multiple_points": 45,
+   "p": 2,
+   "per_line_first": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "per_line_is_uniform": true,
+   "per_line_profile": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   ],
+   "plane_rows": [
+    [
+     [
+      0,
+      3,
+      6
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      1,
+      4,
+      7
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      2,
+      5,
+      8
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      9,
+      12,
+      15
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      10,
+      13,
+      16
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      11,
+      14,
+      17
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      18,
+      21,
+      24
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      19,
+      22,
+      25
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      20,
+      23,
+      26
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      18,
+      19,
+      20
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      21,
+      22,
+      23
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      24,
+      25,
+      26
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      9,
+      10,
+      11
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      12,
+      13,
+      14
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      15,
+      16,
+      17
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      9,
+      18
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      1,
+      10,
+      21
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      2,
+      11,
+      24
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      2,
+      12,
+      19
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      13,
+      22
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      1,
+      14,
+      25
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      1,
+      15,
+      20
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      2,
+      16,
+      23
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      17,
+      26
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      3,
+      4,
+      5
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      3,
+      11,
+      20
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      4,
+      9,
+      23
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      5,
+      10,
+      26
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      5,
+      14,
+      18
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      3,
+      12,
+      21
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      4,
+      13,
+      24
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      4,
+      17,
+      19
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      5,
+      15,
+      22
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      3,
+      16,
+      25
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      6,
+      7,
+      8
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      6,
+      10,
+      19
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      7,
+      11,
+      22
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      8,
+      9,
+      25
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      8,
+      13,
+      20
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      6,
+      14,
+      23
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      7,
+      12,
+      26
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      7,
+      16,
+      18
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      8,
+      17,
+      21
+     ],
+     0,
+     "concurrent"
+    ],
+    [
+     [
+      6,
+      15,
+      24
+     ],
+     0,
+     "concurrent"
+    ]
+   ],
+   "planes_by_zero_coefficients": {
+    "0": 27,
+    "2": 18
+   },
+   "planes_by_zero_coefficients_and_kind": {
+    "0/concurrent": 27,
+    "2/concurrent": 18
+   },
+   "points_on_lines": 1665,
+   "q": 64,
+   "smooth": true,
+   "tritangent_planes": 45
+  },
+  "GF(7)": {
+   "cap_polynomial": [
+    1,
+    27,
+    216,
+    720,
+    1080,
+    648,
+    72
+   ],
+   "char": 7,
+   "cube_roots_of_minus_one": 3,
+   "double_points": 81,
+   "eckardt_points": 18,
+   "exhaustive_lines": 27,
+   "incidences": 216,
+   "lines": 27,
+   "lines_route": "closed-form",
+   "m": 1,
+   "meeting_graph": {
+    "degree": [
+     10
+    ],
+    "lambda": [
+     1
+    ],
+    "mu": [
+     5
+    ]
+   },
+   "multiple_points": 99,
+   "p": 7,
+   "per_line_first": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "per_line_is_uniform": true,
+   "per_line_profile": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2
+    ]
+   ],
+   "plane_rows": [
+    [
+     [
+      0,
+      3,
+      6
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      1,
+      4,
+      7
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      2,
+      5,
+      8
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      9,
+      12,
+      15
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      10,
+      13,
+      16
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      11,
+      14,
+      17
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      18,
+      21,
+      24
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      19,
+      22,
+      25
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      20,
+      23,
+      26
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      18,
+      19,
+      20
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      21,
+      22,
+      23
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      24,
+      25,
+      26
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      9,
+      10,
+      11
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      12,
+      13,
+      14
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      15,
+      16,
+      17
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      0,
+      9,
+      18
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      1,
+      10,
+      21
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      2,
+      11,
+      24
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      2,
+      12,
+      19
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      0,
+      13,
+      22
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      1,
+      14,
+      25
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      1,
+      15,
+      20
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      2,
+      16,
+      23
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      0,
+      17,
+      26
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      3,
+      4,
+      5
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      3,
+      11,
+      20
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      4,
+      9,
+      23
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      5,
+      10,
+      26
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      5,
+      14,
+      18
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      3,
+      12,
+      21
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      4,
+      13,
+      24
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      4,
+      17,
+      19
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      5,
+      15,
+      22
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      3,
+      16,
+      25
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      6,
+      7,
+      8
+     ],
+     2,
+     "concurrent"
+    ],
+    [
+     [
+      6,
+      10,
+      19
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      7,
+      11,
+      22
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      8,
+      9,
+      25
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      8,
+      13,
+      20
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      6,
+      14,
+      23
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      7,
+      12,
+      26
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      7,
+      16,
+      18
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      8,
+      17,
+      21
+     ],
+     0,
+     "triangle"
+    ],
+    [
+     [
+      6,
+      15,
+      24
+     ],
+     0,
+     "triangle"
+    ]
+   ],
+   "planes_by_zero_coefficients": {
+    "0": 27,
+    "2": 18
+   },
+   "planes_by_zero_coefficients_and_kind": {
+    "0/triangle": 27,
+    "2/concurrent": 18
+   },
+   "points_on_lines": 99,
+   "q": 7,
+   "smooth": true,
+   "tritangent_planes": 45
+  },
+  "GF(8)": {
+   "cap_polynomial": [
+    1,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "char": 2,
+   "cube_roots_of_minus_one": 1,
+   "double_points": 0,
+   "eckardt_points": 1,
+   "exhaustive_lines": 3,
+   "incidences": 27,
+   "lines": 3,
+   "lines_route": "single-twist",
+   "m": 3,
+   "meeting_graph": {
+    "degree": [
+     2
+    ],
+    "lambda": [
+     1
+    ],
+    "mu": []
+   },
+   "multiple_points": 1,
+   "p": 2,
+   "per_line_first": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "per_line_is_uniform": true,
+   "per_line_profile": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   ],
+   "plane_rows": [
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     0,
+     "concurrent"
+    ]
+   ],
+   "planes_by_zero_coefficients": {
+    "0": 1
+   },
+   "planes_by_zero_coefficients_and_kind": {
+    "0/concurrent": 1
+   },
+   "points_on_lines": 25,
+   "q": 8,
+   "smooth": true,
+   "tritangent_planes": 1
+  },
+  "GF(9)": {
+   "char": 3,
+   "cube_roots_of_minus_one": 1,
+   "exhaustive_lines": 91,
+   "lines": 91,
+   "m": 2,
+   "note": "characteristic 3: the form is a cube, the set is a triple plane",
+   "p": 3,
+   "q": 9,
+   "smooth": false
+  }
+ },
+ "gates": [
+  [
+   "degenerate-q2-GF(2)",
+   true,
+   "7 lines, the plane has 7"
+  ],
+  [
+   "exhaustive-plane-GF(3)",
+   true,
+   "13 lines exhaustively, plane has 13"
+  ],
+  [
+   "exhaustive-lines-GF(4)",
+   true,
+   "27 exhaustive vs 27 constructed"
+  ],
+  [
+   "tritangent-45-GF(4)",
+   true,
+   "45"
+  ],
+  [
+   "split-18-27-GF(4)",
+   true,
+   "{'0': 27, '2': 18}"
+  ],
+  [
+   "edge-planes-are-the-18-GF(4)",
+   true,
+   "18 edge covectors"
+  ],
+  [
+   "diagonal-planes-are-the-27-GF(4)",
+   true,
+   "27 orbit covectors"
+  ],
+  [
+   "edge-planes-concurrent-GF(4)",
+   true,
+   "18 of 18 concurrent"
+  ],
+  [
+   "diagonal-kind-GF(4)",
+   true,
+   "27 diagonal, want concurrent, got ['concurrent']"
+  ],
+  [
+   "twist-criterion-GF(4)",
+   true,
+   "0 of 27 diagonal planes disagree"
+  ],
+  [
+   "representative-vertices-GF(4)",
+   true,
+   "s = 1, 1 distinct vertices"
+  ],
+  [
+   "representative-in-census-GF(4)",
+   true,
+   "kind concurrent, vertices [(1, 1, 1, 1)]"
+  ],
+  [
+   "diagonal-maps-preserve-lines-GF(4)",
+   true,
+   "the 81 diagonal maps permute the 27 lines"
+  ],
+  [
+   "eckardt-count-GF(4)",
+   true,
+   "45 vs 45"
+  ],
+  [
+   "double-count-GF(4)",
+   true,
+   "0 vs 0"
+  ],
+  [
+   "total-points-GF(4)",
+   true,
+   "45 vs 45"
+  ],
+  [
+   "per-line-profile-GF(4)",
+   true,
+   "[2, 2, 2, 2, 2] vs [2, 2, 2, 2, 2]"
+  ],
+  [
+   "diagonal-points-are-an-orbit-GF(4)",
+   true,
+   "27 diagonal points, 27 orbit"
+  ],
+  [
+   "edge-points-on-coordinate-lines-GF(4)",
+   true,
+   "18 of the 18 sit on the six coordinate lines"
+  ],
+  [
+   "srg-GF(4)",
+   true,
+   "{\"degree\": [10], \"lambda\": [1], \"mu\": [5]}"
+  ],
+  [
+   "cap-polynomial-GF(4)",
+   true,
+   "[1, 27, 216, 720, 1080, 648, 72]"
+  ],
+  [
+   "exhaustive-lines-GF(5)",
+   true,
+   "3 exhaustive vs 3 constructed"
+  ],
+  [
+   "three-lines-GF(5)",
+   true,
+   "3"
+  ],
+  [
+   "three-lines-kind-GF(5)",
+   true,
+   "{\"0/triangle\": 1}"
+  ],
+  [
+   "three-lines-total-GF(5)",
+   true,
+   "15 points, want 15"
+  ],
+  [
+   "exhaustive-lines-GF(7)",
+   true,
+   "27 exhaustive vs 27 constructed"
+  ],
+  [
+   "tritangent-45-GF(7)",
+   true,
+   "45"
+  ],
+  [
+   "split-18-27-GF(7)",
+   true,
+   "{'0': 27, '2': 18}"
+  ],
+  [
+   "edge-planes-are-the-18-GF(7)",
+   true,
+   "18 edge covectors"
+  ],
+  [
+   "diagonal-planes-are-the-27-GF(7)",
+   true,
+   "27 orbit covectors"
+  ],
+  [
+   "edge-planes-concurrent-GF(7)",
+   true,
+   "18 of 18 concurrent"
+  ],
+  [
+   "diagonal-kind-GF(7)",
+   true,
+   "27 diagonal, want triangle, got ['triangle']"
+  ],
+  [
+   "twist-criterion-GF(7)",
+   true,
+   "0 of 27 diagonal planes disagree"
+  ],
+  [
+   "representative-vertices-GF(7)",
+   true,
+   "s = 6, 3 distinct vertices"
+  ],
+  [
+   "representative-in-census-GF(7)",
+   true,
+   "kind triangle, vertices [(1, 1, 6, 6), (1, 6, 1, 6), (1, 6, 6, 1)]"
+  ],
+  [
+   "diagonal-maps-preserve-lines-GF(7)",
+   true,
+   "the 81 diagonal maps permute the 27 lines"
+  ],
+  [
+   "eckardt-count-GF(7)",
+   true,
+   "18 vs 18"
+  ],
+  [
+   "double-count-GF(7)",
+   true,
+   "81 vs 81"
+  ],
+  [
+   "total-points-GF(7)",
+   true,
+   "99 vs 99"
+  ],
+  [
+   "per-line-profile-GF(7)",
+   true,
+   "[1, 1, 1, 1, 1, 1, 2, 2] vs [1, 1, 1, 1, 1, 1, 2, 2]"
+  ],
+  [
+   "srg-GF(7)",
+   true,
+   "{\"degree\": [10], \"lambda\": [1], \"mu\": [5]}"
+  ],
+  [
+   "cap-polynomial-GF(7)",
+   true,
+   "[1, 27, 216, 720, 1080, 648, 72]"
+  ],
+  [
+   "exhaustive-lines-GF(8)",
+   true,
+   "3 exhaustive vs 3 constructed"
+  ],
+  [
+   "three-lines-GF(8)",
+   true,
+   "3"
+  ],
+  [
+   "three-lines-kind-GF(8)",
+   true,
+   "{\"0/concurrent\": 1}"
+  ],
+  [
+   "three-lines-total-GF(8)",
+   true,
+   "25 points, want 25"
+  ],
+  [
+   "exhaustive-plane-GF(9)",
+   true,
+   "91 lines exhaustively, plane has 91"
+  ],
+  [
+   "exhaustive-lines-GF(11)",
+   true,
+   "3 exhaustive vs 3 constructed"
+  ],
+  [
+   "three-lines-GF(11)",
+   true,
+   "3"
+  ],
+  [
+   "three-lines-kind-GF(11)",
+   true,
+   "{\"0/triangle\": 1}"
+  ],
+  [
+   "three-lines-total-GF(11)",
+   true,
+   "33 points, want 33"
+  ],
+  [
+   "tritangent-45-GF(13)",
+   true,
+   "45"
+  ],
+  [
+   "split-18-27-GF(13)",
+   true,
+   "{'0': 27, '2': 18}"
+  ],
+  [
+   "edge-planes-are-the-18-GF(13)",
+   true,
+   "18 edge covectors"
+  ],
+  [
+   "diagonal-planes-are-the-27-GF(13)",
+   true,
+   "27 orbit covectors"
+  ],
+  [
+   "edge-planes-concurrent-GF(13)",
+   true,
+   "18 of 18 concurrent"
+  ],
+  [
+   "diagonal-kind-GF(13)",
+   true,
+   "27 diagonal, want triangle, got ['triangle']"
+  ],
+  [
+   "twist-criterion-GF(13)",
+   true,
+   "0 of 27 diagonal planes disagree"
+  ],
+  [
+   "representative-vertices-GF(13)",
+   true,
+   "s = 12, 3 distinct vertices"
+  ],
+  [
+   "representative-in-census-GF(13)",
+   true,
+   "kind triangle, vertices [(1, 1, 12, 12), (1, 12, 1, 12), (1, 12, 12, 1)]"
+  ],
+  [
+   "diagonal-maps-preserve-lines-GF(13)",
+   true,
+   "the 81 diagonal maps permute the 27 lines"
+  ],
+  [
+   "eckardt-count-GF(13)",
+   true,
+   "18 vs 18"
+  ],
+  [
+   "double-count-GF(13)",
+   true,
+   "81 vs 81"
+  ],
+  [
+   "total-points-GF(13)",
+   true,
+   "261 vs 261"
+  ],
+  [
+   "per-line-profile-GF(13)",
+   true,
+   "[0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 2, 2] vs [0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 2, 2]"
+  ],
+  [
+   "srg-GF(13)",
+   true,
+   "{\"degree\": [10], \"lambda\": [1], \"mu\": [5]}"
+  ],
+  [
+   "cap-polynomial-GF(13)",
+   true,
+   "[1, 27, 216, 720, 1080, 648, 72]"
+  ],
+  [
+   "tritangent-45-GF(16)",
+   true,
+   "45"
+  ],
+  [
+   "split-18-27-GF(16)",
+   true,
+   "{'0': 27, '2': 18}"
+  ],
+  [
+   "edge-planes-are-the-18-GF(16)",
+   true,
+   "18 edge covectors"
+  ],
+  [
+   "diagonal-planes-are-the-27-GF(16)",
+   true,
+   "27 orbit covectors"
+  ],
+  [
+   "edge-planes-concurrent-GF(16)",
+   true,
+   "18 of 18 concurrent"
+  ],
+  [
+   "diagonal-kind-GF(16)",
+   true,
+   "27 diagonal, want concurrent, got ['concurrent']"
+  ],
+  [
+   "twist-criterion-GF(16)",
+   true,
+   "0 of 27 diagonal planes disagree"
+  ],
+  [
+   "representative-vertices-GF(16)",
+   true,
+   "s = 1, 1 distinct vertices"
+  ],
+  [
+   "representative-in-census-GF(16)",
+   true,
+   "kind concurrent, vertices [(1, 1, 1, 1)]"
+  ],
+  [
+   "diagonal-maps-preserve-lines-GF(16)",
+   true,
+   "the 81 diagonal maps permute the 27 lines"
+  ],
+  [
+   "eckardt-count-GF(16)",
+   true,
+   "45 vs 45"
+  ],
+  [
+   "double-count-GF(16)",
+   true,
+   "0 vs 0"
+  ],
+  [
+   "total-points-GF(16)",
+   true,
+   "369 vs 369"
+  ],
+  [
+   "per-line-profile-GF(16)",
+   true,
+   "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2] vs [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2]"
+  ],
+  [
+   "diagonal-points-are-an-orbit-GF(16)",
+   true,
+   "27 diagonal points, 27 orbit"
+  ],
+  [
+   "edge-points-on-coordinate-lines-GF(16)",
+   true,
+   "18 of the 18 sit on the six coordinate lines"
+  ],
+  [
+   "srg-GF(16)",
+   true,
+   "{\"degree\": [10], \"lambda\": [1], \"mu\": [5]}"
+  ],
+  [
+   "cap-polynomial-GF(16)",
+   true,
+   "[1, 27, 216, 720, 1080, 648, 72]"
+  ],
+  [
+   "tritangent-45-GF(19)",
+   true,
+   "45"
+  ],
+  [
+   "split-18-27-GF(19)",
+   true,
+   "{'0': 27, '2': 18}"
+  ],
+  [
+   "edge-planes-are-the-18-GF(19)",
+   true,
+   "18 edge covectors"
+  ],
+  [
+   "diagonal-planes-are-the-27-GF(19)",
+   true,
+   "27 orbit covectors"
+  ],
+  [
+   "edge-planes-concurrent-GF(19)",
+   true,
+   "18 of 18 concurrent"
+  ],
+  [
+   "diagonal-kind-GF(19)",
+   true,
+   "27 diagonal, want triangle, got ['triangle']"
+  ],
+  [
+   "twist-criterion-GF(19)",
+   true,
+   "0 of 27 diagonal planes disagree"
+  ],
+  [
+   "representative-vertices-GF(19)",
+   true,
+   "s = 18, 3 distinct vertices"
+  ],
+  [
+   "representative-in-census-GF(19)",
+   true,
+   "kind triangle, vertices [(1, 1, 18, 18), (1, 18, 1, 18), (1, 18, 18, 1)]"
+  ],
+  [
+   "diagonal-maps-preserve-lines-GF(19)",
+   true,
+   "the 81 diagonal maps permute the 27 lines"
+  ],
+  [
+   "eckardt-count-GF(19)",
+   true,
+   "18 vs 18"
+  ],
+  [
+   "double-count-GF(19)",
+   true,
+   "81 vs 81"
+  ],
+  [
+   "total-points-GF(19)",
+   true,
+   "423 vs 423"
+  ],
+  [
+   "per-line-profile-GF(19)",
+   true,
+   "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 2, 2] vs [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 2, 2]"
+  ],
+  [
+   "srg-GF(19)",
+   true,
+   "{\"degree\": [10], \"lambda\": [1], \"mu\": [5]}"
+  ],
+  [
+   "cap-polynomial-GF(19)",
+   true,
+   "[1, 27, 216, 720, 1080, 648, 72]"
+  ],
+  [
+   "tritangent-45-GF(25)",
+   true,
+   "45"
+  ],
+  [
+   "split-18-27-GF(25)",
+   true,
+   "{'0': 27, '2': 18}"
+  ],
+  [
+   "edge-planes-are-the-18-GF(25)",
+   true,
+   "18 edge covectors"
+  ],
+  [
+   "diagonal-planes-are-the-27-GF(25)",
+   true,
+   "27 orbit covectors"
+  ],
+  [
+   "edge-planes-concurrent-GF(25)",
+   true,
+   "18 of 18 concurrent"
+  ],
+  [
+   "diagonal-kind-GF(25)",
+   true,
+   "27 diagonal, want triangle, got ['triangle']"
+  ],
+  [
+   "twist-criterion-GF(25)",
+   true,
+   "0 of 27 diagonal planes disagree"
+  ],
+  [
+   "representative-vertices-GF(25)",
+   true,
+   "s = 4, 3 distinct vertices"
+  ],
+  [
+   "representative-in-census-GF(25)",
+   true,
+   "kind triangle, vertices [(1, 1, 4, 4), (1, 4, 1, 4), (1, 4, 4, 1)]"
+  ],
+  [
+   "diagonal-maps-preserve-lines-GF(25)",
+   true,
+   "the 81 diagonal maps permute the 27 lines"
+  ],
+  [
+   "eckardt-count-GF(25)",
+   true,
+   "18 vs 18"
+  ],
+  [
+   "double-count-GF(25)",
+   true,
+   "81 vs 81"
+  ],
+  [
+   "total-points-GF(25)",
+   true,
+   "585 vs 585"
+  ],
+  [
+   "per-line-profile-GF(25)",
+   true,
+   "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 2, 2] vs [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 2, 2]"
+  ],
+  [
+   "srg-GF(25)",
+   true,
+   "{\"degree\": [10], \"lambda\": [1], \"mu\": [5]}"
+  ],
+  [
+   "cap-polynomial-GF(25)",
+   true,
+   "[1, 27, 216, 720, 1080, 648, 72]"
+  ],
+  [
+   "tritangent-45-GF(64)",
+   true,
+   "45"
+  ],
+  [
+   "split-18-27-GF(64)",
+   true,
+   "{'0': 27, '2': 18}"
+  ],
+  [
+   "edge-planes-are-the-18-GF(64)",
+   true,
+   "18 edge covectors"
+  ],
+  [
+   "diagonal-planes-are-the-27-GF(64)",
+   true,
+   "27 orbit covectors"
+  ],
+  [
+   "edge-planes-concurrent-GF(64)",
+   true,
+   "18 of 18 concurrent"
+  ],
+  [
+   "diagonal-kind-GF(64)",
+   true,
+   "27 diagonal, want concurrent, got ['concurrent']"
+  ],
+  [
+   "twist-criterion-GF(64)",
+   true,
+   "0 of 27 diagonal planes disagree"
+  ],
+  [
+   "representative-vertices-GF(64)",
+   true,
+   "s = 1, 1 distinct vertices"
+  ],
+  [
+   "representative-in-census-GF(64)",
+   true,
+   "kind concurrent, vertices [(1, 1, 1, 1)]"
+  ],
+  [
+   "diagonal-maps-preserve-lines-GF(64)",
+   true,
+   "the 81 diagonal maps permute the 27 lines"
+  ],
+  [
+   "eckardt-count-GF(64)",
+   true,
+   "45 vs 45"
+  ],
+  [
+   "double-count-GF(64)",
+   true,
+   "0 vs 0"
+  ],
+  [
+   "total-points-GF(64)",
+   true,
+   "1665 vs 1665"
+  ],
+  [
+   "per-line-profile-GF(64)",
+   true,
+   "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2] vs [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2]"
+  ],
+  [
+   "diagonal-points-are-an-orbit-GF(64)",
+   true,
+   "27 diagonal points, 27 orbit"
+  ],
+  [
+   "edge-points-on-coordinate-lines-GF(64)",
+   true,
+   "18 of the 18 sit on the six coordinate lines"
+  ],
+  [
+   "srg-GF(64)",
+   true,
+   "{\"degree\": [10], \"lambda\": [1], \"mu\": [5]}"
+  ],
+  [
+   "cap-polynomial-GF(64)",
+   true,
+   "[1, 27, 216, 720, 1080, 648, 72]"
+  ],
+  [
+   "constant-char2-eckardt",
+   true,
+   "[45] over ['GF(16)', 'GF(4)', 'GF(64)']"
+  ],
+  [
+   "constant-char2-double",
+   true,
+   "[0] over ['GF(16)', 'GF(4)', 'GF(64)']"
+  ],
+  [
+   "constant-odd-eckardt",
+   true,
+   "[18] over ['GF(13)', 'GF(19)', 'GF(25)', 'GF(7)']"
+  ],
+  [
+   "constant-odd-double",
+   true,
+   "[81] over ['GF(13)', 'GF(19)', 'GF(25)', 'GF(7)']"
+  ],
+  [
+   "cap-polynomial-blind",
+   true,
+   "1 distinct cap polynomials over the 27-line fields"
+  ],
+  [
+   "skeleton-not-blind",
+   true,
+   "2 distinct (multiplicity, count) signatures"
+  ]
+ ],
+ "gates_failed": 0,
+ "gates_total": 141,
+ "theory": {
+  "char2_double_values": [
+   0
+  ],
+  "char2_eckardt_values": [
+   45
+  ],
+  "char3_cube": true,
+  "characteristic_2_fields": [
+   "GF(16)",
+   "GF(4)",
+   "GF(64)"
+  ],
+  "criterion": {
+   "concurrent_iff": "t = z e' and t' z' = e'",
+   "intersection_ab": "[z e' : e' : z' : 1]",
+   "intersection_ac": "[t : t' z' : z' : 1]",
+   "representative_twists": "z = z' = e = e' = t = t' = -1",
+   "substituted": "(-1) = (-1)^2, that is -1 = 1"
+  },
+  "odd_double_values": [
+   81
+  ],
+  "odd_eckardt_values": [
+   18
+  ],
+  "odd_fields": [
+   "GF(13)",
+   "GF(19)",
+   "GF(25)",
+   "GF(7)"
+  ],
+  "profile_signatures": [
+   [
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   [
+    [
+     2,
+     5
+    ]
+   ]
+  ]
+ }
+}
