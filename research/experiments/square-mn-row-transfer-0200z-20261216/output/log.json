@@ -1,0 +1,340 @@
+{
+  "kit": "square-mn-row-transfer",
+  "description": "row-bound P(w) transfer to square-board M(n): universal M(n)=n for 17<=n<=83 and even n>=16, M(n)<=n+1 for odd n>=85, universal s_n lower bounds",
+  "P_table": {
+    "value": {
+      "2": 4,
+      "3": 6,
+      "4": 8,
+      "5": 8,
+      "6": 8,
+      "7": 10,
+      "8": 12,
+      "9": 12,
+      "10": 12,
+      "11": 14,
+      "12": 16,
+      "13": 16,
+      "14": 16,
+      "15": 16,
+      "16": 16,
+      "17": 16,
+      "18": 16,
+      "19": 16,
+      "20": 16,
+      "21": 16,
+      "22": 18,
+      "23": 20,
+      "24": 20,
+      "25": 22,
+      "26": 24,
+      "27": 24,
+      "28": 24,
+      "29": 24,
+      "30": 24,
+      "31": 24,
+      "32": 24,
+      "33": 24,
+      "34": 24,
+      "35": 24,
+      "36": 24,
+      "37": 24,
+      "38": 24,
+      "39": 24,
+      "40": 24,
+      "41": 24,
+      "42": 24,
+      "43": 26,
+      "44": 28,
+      "45": 28,
+      "46": 30,
+      "47": 30,
+      "48": 32,
+      "49": 32,
+      "50": 32,
+      "51": 32,
+      "52": 32,
+      "53": 32,
+      "54": 32,
+      "55": 32,
+      "56": 32,
+      "57": 32,
+      "58": 32,
+      "59": 32,
+      "60": 32,
+      "61": 32,
+      "62": 32,
+      "63": 32,
+      "64": 32,
+      "65": 32,
+      "66": 32,
+      "67": 32,
+      "68": 32,
+      "69": 32,
+      "70": 32,
+      "71": 32,
+      "72": 32,
+      "73": 32,
+      "74": 32,
+      "75": 32,
+      "76": 32,
+      "77": 32,
+      "78": 32,
+      "79": 32,
+      "80": 32,
+      "81": 32,
+      "82": 32,
+      "83": 34
+    },
+    "source": {
+      "2": "K0813",
+      "3": "K0813",
+      "4": "K0813",
+      "5": "K0813",
+      "6": "K0763",
+      "7": "K0764",
+      "8": "K0765",
+      "9": "K0767",
+      "10": "K0767",
+      "11": "K0767",
+      "12": "K0767",
+      "13": "K0767",
+      "14": "K0767",
+      "15": "K0767",
+      "16": "K0767",
+      "17": "K0778",
+      "18": "K0778",
+      "19": "K0789",
+      "20": "K0789",
+      "21": "K0789",
+      "22": "K0784",
+      "23": "K0784",
+      "24": "K0784",
+      "25": "K0784",
+      "26": "K0784",
+      "27": "K0784",
+      "28": "K0784",
+      "29": "K0784",
+      "30": "K0784",
+      "31": "K0784",
+      "32": "K0784",
+      "33": "K0784",
+      "34": "K0784",
+      "35": "K0784",
+      "36": "K0788",
+      "37": "K0788",
+      "38": "K0788",
+      "39": "K0788",
+      "40": "K0788",
+      "41": "K0788",
+      "42": "K0788",
+      "43": "K0788",
+      "44": "K0788",
+      "45": "K0788",
+      "46": "K0788",
+      "47": "K0788",
+      "48": "K0788",
+      "49": "K0790",
+      "50": "K0790",
+      "51": "K0790",
+      "52": "K0790",
+      "53": "K0790",
+      "54": "K0790",
+      "55": "K0790",
+      "56": "K0792",
+      "57": "K0792",
+      "58": "K0792",
+      "59": "K0792",
+      "60": "K0793",
+      "61": "K0793",
+      "62": "K0793",
+      "63": "K0793",
+      "64": "K0794",
+      "65": "K0798",
+      "66": "K0799",
+      "67": "K0801",
+      "68": "K0802",
+      "69": "K0804",
+      "70": "K0804",
+      "71": "K0804",
+      "72": "K0804",
+      "73": "K0804",
+      "74": "K0804",
+      "75": "K0804",
+      "76": "K0804",
+      "77": "K0804",
+      "78": "K0804",
+      "79": "K0804",
+      "80": "K0804",
+      "81": "K0804",
+      "82": "K0804",
+      "83": "K0817"
+    },
+    "csv": "results/fixed-width/pw_circle_point_max.csv"
+  },
+  "checks": [
+    {
+      "name": "CHK-CSV-MATCH",
+      "desc": "hardcoded P(w)/source table equals repo CSV snapshot (results/fixed-width/pw_circle_point_max.csv, 82 rows w=2..83) exactly; all rows proved-exact",
+      "pass": true,
+      "detail": {
+        "nRows": 82,
+        "valueBad": [],
+        "sourceBad": [],
+        "extra": [],
+        "allProved": true
+      }
+    },
+    {
+      "name": "CHK-P-TABLE",
+      "desc": "P(w) table (w=2..83, CSV-cited) is monotone, <= 2w, and <= 2*ceil(w/2) for w>=15 (K0776 consistency)",
+      "pass": true,
+      "detail": {
+        "monoBad": [],
+        "k0776bad": []
+      }
+    },
+    {
+      "name": "CHK-P-WITNESSES",
+      "desc": "witness circles 10/50/130/650/2210: exact integer point counts (8/12/16/24/32), 130-circle rows {0,1,2,4,7,9,10,11} all-2, window w=11 gives 14 (= P(11))",
+      "pass": true,
+      "detail": {
+        "c10": {
+          "pts": 8,
+          "in4x4": true
+        },
+        "c50": {
+          "pts": 12,
+          "in8x8": true
+        },
+        "c130": {
+          "pts": 16,
+          "in12x12": true,
+          "rows": [
+            0,
+            1,
+            2,
+            4,
+            7,
+            9,
+            10,
+            11
+          ],
+          "allRows2": true,
+          "window11": 14
+        },
+        "c650": {
+          "pts": 24,
+          "in26x26": true
+        },
+        "c2210": {
+          "pts": 32,
+          "in48x48": true
+        }
+      }
+    },
+    {
+      "name": "CHK-CENSUS-CONSISTENT",
+      "desc": "census maxCircle(n) <= P(n) for n=3..33; M(n)=n for 17..33; maxCircle(26..33)=24=P(26..33) (row-bound equality, same 650-witness)",
+      "pass": true,
+      "detail": {
+        "leBad": [],
+        "mBad": []
+      }
+    },
+    {
+      "name": "CHK-M-UNIVERSAL-17-83",
+      "desc": "P(n) < n for every 17<=n<=83, hence M(n)=n universally on this range (M=max(n,maxCircle)<=max(n,P(n))=n, row gives >=n)",
+      "pass": true,
+      "detail": {
+        "bad": []
+      }
+    },
+    {
+      "name": "CHK-M-EVEN-GE84",
+      "desc": "for even n>=84: P(n) <= 2*ceil(n/2) = n (K0776) => maxCircle(n) <= n => M(n) = n (universal)",
+      "pass": true,
+      "detail": {
+        "boundCheck": "n=84..1000",
+        "tail": [
+          83,
+          34,
+          84
+        ]
+      }
+    },
+    {
+      "name": "CHK-M-ODD-GE85",
+      "desc": "for odd n>=85: P(n) <= 2*ceil(n/2) = n+1 (K0776) => M(n) <= n+1; both values occur somewhere (M(15)=16=n+1, M(17)=17=n)",
+      "pass": true,
+      "detail": {
+        "boundCheck": "n=84..1000"
+      }
+    },
+    {
+      "name": "CHK-M-SMALL",
+      "desc": "universal M values: M(4)=M(5)=M(6)=8, M(8)=M(9)=M(10)=12, M(12..16)=16 (P upper = witness lower); M(15)=16=n+1 is the only odd-n case where the circle beats the line; census agrees",
+      "pass": true,
+      "detail": {
+        "M4_6": true,
+        "M8_10": true,
+        "M12_16": true,
+        "M15_is_nplus1": true
+      }
+    },
+    {
+      "name": "CHK-SN-EXCL",
+      "desc": "universal s_n lower bounds via sharpened counting with Mmax: s_n>=7 (n>=17), s_n>=8 (n>=32), s_n>=9 (n>=53), s_n>=10 (n>=82); thresholds sharp (fail at n=16/31/52/81); downward closure verified n=17..200",
+      "pass": true,
+      "detail": {
+        "th": {
+          "s7": {
+            "at17": true,
+            "below16": true
+          },
+          "s8": {
+            "at32": true,
+            "at31": true
+          },
+          "s9": {
+            "at53": true,
+            "at52": true
+          },
+          "s10": {
+            "at82": true,
+            "at81": true
+          }
+        },
+        "rangeBad": []
+      }
+    },
+    {
+      "name": "CHK-LB-ASYM",
+      "desc": "LB_even(n) / (6(n-3))^{1/3} -> 1 (report only; even-n universal bound ~ 1.817 n^{1/3} vs K1920 crude ~ 1.442 n^{1/3})",
+      "pass": true,
+      "detail": [
+        {
+          "n": 1000,
+          "lbEven": 20,
+          "ratio": 1.1017452651485455
+        },
+        {
+          "n": 10000,
+          "lbEven": 41,
+          "ratio": 1.047394307510963
+        },
+        {
+          "n": 100000,
+          "lbEven": 86,
+          "ratio": 1.0196529439185578
+        },
+        {
+          "n": 1000000,
+          "lbEven": 183,
+          "ratio": 1.0070888180026865
+        }
+      ]
+    }
+  ],
+  "allPass": true
+}
