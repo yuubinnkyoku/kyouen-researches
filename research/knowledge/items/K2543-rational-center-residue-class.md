@@ -1,7 +1,7 @@
 ---
 id: K2543
 title: "有理中心格子円の剰余類理論（RC・OB'・EX）と中心分母の完全分類: 分母別最小 M・初出表 n≤22・盤フィット則・2010z evidence erratum 1 件"
-kind: theorem
+kind: proposition
 status: proved
 topics:
 - circle-lattice-points
@@ -33,6 +33,9 @@ relations:
 - type: relates
   target: K2542
   note: 盤フィット則は弦多角形・方向窓系（K2539-K2542）とは独立な円側の構造。n≥23 の初出予測（first(18),first(34)∈{24,25} 等）は将来のセンサス拡張で検証可能
+- type: relates
+  target: K2544
+  note: 2145z 構造補題（INERT・TWO・REDUCE・EX'・LIFT'）による minq の完全拡張。q0=1..64 全 62 値の大域最小確定・28 新値・LIFT 反例 m=15 は K2544 に移管
 artifacts:
 - path: research/experiments/circle-center-denominator-2035z-20261216/scripts/rc_theory.py
   role: verifier
@@ -61,6 +64,12 @@ artifacts:
 - path: research/experiments/circle-center-denominator-2035z-20261216/README.md
   role: documentation
   note: 定理証明全文・初出表・盤フィット則・erratum 開示・再現手順・エピステミック状態
+- path: research/experiments/circle-center-denominator-xcheck-2145z-20261216/README.md
+  role: verification
+  note: 2145z 第三者 xcheck（X0 完全性・X1 3回 byte-identical・X2 変異 6/6・XR-1..6 独立 minq・XR-C 独立センサス n=3..19 要素一致・XR-W 235 witness・XR-EX/EX'）
+- path: research/experiments/minq-structure-extension-2145z-20261216/README.md
+  role: data
+  note: minq 構造補題と完全表（INERT・TWO・REDUCE・EX'・LIFT'・FIRSTHIT・q0=1..64 全 62 値・3回 byte-identical・独立再検証 28/28）
 scope: 標準 n×n 整数格子盤の盤円（盤内 3 点を通る円）と、分母 q0 の有理中心をもつ格子円（盤に依存しない）。定理 RC・OB'・EX は全称（手証明つき）。センサス・minq・盤フィット則は有限範囲の完全列挙による事実で、全称主張とは明確に区別する
 evidence: hand_proofs_with_exact_integer_machine_verification_plus_complete_enumeration_census_n3_22_and_minq_exhaustive_search
 ---
@@ -122,7 +131,11 @@ q0=1..64 で機械検証済み。
 
 RC パラメトリーで各 q0 の最小 M を完全探索（候補は r₂(M)≥20 の
 スーパーセット・64,043 個）。q0∈{1,2,3,4}: 5/10/325/325 は下界と
-一致し**大域最小が証明済み**。q0≥5 は「M≤2×10⁶ での最小」: 5:2873・
+一致し**大域最小が証明済み**。q0≥5 の値も大域最小（2145z erratum:
+当初「M≤2×10⁶ での最小」と過小主張していたが、OB' により works
+する M は r₂≥20 を満たし、候補列挙は r₂≥20 の M≤2×10⁶ の完全
+集合で昇順 first-hit なので、見つかった値はすべて大域最小）:
+5:2873・
 6:650・7:4225・8:4225・9:27625・10:5746・11:27625・12:71825・
 13:61625・14:8450・15:571909・16:69745・17:105625・18:55250・
 19:160225・20:433381・21:929305・22:55250・23:386425・24:416585・
@@ -177,7 +190,9 @@ n9_nonhalf_all36（例: 中心 (17/6,23/6)・M=650・R²=325/18・盤内
 ## エピステミック状態
 
 - RC・OB'・EX: 全称・手証明つき（OB' の M≥325 は m≥5・q0≥3 で全称）。
-- minq: M≤2×10⁶ 完全。大域最小証明は q0∈{1,2,3,4} のみ。
+- minq: M≤2×10⁶ 完全。**2145z erratum・拡張**: 出版 34 値はすべて
+  大域最小（当初の「q0∈{1,2,3,4} のみ」は過小主張・本文修正済み）。
+  K2544 の構造補題により q0=1..64 全 62 値が大域最小として確定。
 - センサス n=3..19: 出版値完全一致・完全列挙。n=20..22: 非半整数
   に限定した完全列挙（n=19 で census と円行一致で交差検証）。
   半整数中心の n=20..22 個別データは未取得（unique・m5 総数含む）。
@@ -190,12 +205,34 @@ n9_nonhalf_all36（例: 中心 (17/6,23/6)・M=650・R²=325/18・盤内
 
 1. n≥23 へのパックレイアウト拡張（cu<2¹⁷・cd<2¹²・base<2²³ の
    拡張）と初出予測の検証（first(18)∈{24,25} が最初の判定点）。
-2. minq の M 上界を 2×10⁶ 超に拡張し q0=33..64 の最小 M を確定
-   （EX 定理の M=N(g)⁴ は上界として大きすぎる: q0=33 で ~10¹⁹）。
-   q0=5 の 2873=13²·17・q0=9,11 の 27625=5³·13·17・q0=22 の
-   55250=2·5³·13·17 という 13·17 族の構造（5 のべき乗との積で
-   分母を実現する機構）の理論化。
+2. **完了（2145z・K2544）**: minq を 10⁸ まで拡張し q0=33..64 の
+   最小 M をすべて確定（28 新値・上界も EX' で (1+q0²)⁴ に改良）。
+   13·17 族の理論化は K2544 の次課題へ移管。
 3. 分母 3/6 円の幾何学的特徴づけ（2010z 残課題の継承）:
    n=9 の分母 6 円はすべて M=650（=minq(6)）で D₄ の鏡像配置。
 4. 半整数中心を含む n=20..22 のフルセンサス（メモリ ~1.5GB・
    list+sort で n=22 は可能な見込み）と unique n=20..22 の確定。
+
+## 2145z 追記（xcheck・erratum・完全拡張）
+
+第三者 xcheck kit `research/experiments/circle-center-denominator-xcheck-2145z-20261216/`
+（X0: 23 ファイル sha256/git blob 一致・X1: 5 スクリプト 3 回
+byte-identical・X2: 変異 6/6 検出（2 件はバイト比較のみで検出）・
+XR-1: 独立実装で minq 表 64/64 完全一致・XR-2: 大域最小 34/34・
+XR-C: 第三の方法でセンサス n=3..19 を再列挙し m≥5 円 136,707 個が
+要素単位で完全一致・XR-W: witness 235 行・XR-FA・XR-EX/EX'）で本項の
+全成果を検証した。**出版計数・表値に誤りは 1 件もなかった**。
+
+**erratum（本項自身・過小主張・本文修正済み）**: minq 節と
+エピステミック状態の「q0≥5 は大域最小性を主張しない」は過小主張
+だった。minq_search.py 自身の論理（OB' ⟹ works する M は r₂≥20・
+候補は r₂≥20 の M≤2×10⁶ の完全列挙・昇順 first-hit）により出版
+34 値はすべて大域最小。あわせて frontmatter の kind: theorem を
+VOCABULARY 準拠の proposition に修正した（schema 違反の訂正）。
+
+**完全拡張（K2544 へ移管）**: 構造補題 INERT・TWO・REDUCE・EX'・
+LIFT' により minq(q0) は制限族（2^s·1mod4 素因数のみ・s≤1）に
+帰着し、FIRSTHIT 走査で **q0=1..64 全 62 値が大域最小として確定**
+（28 新値・最大 q0=63: 45,351,085・kit `minq-structure-extension-2145z-20261216/`）。
+LIFT 等号則 minq(2m)=2·minq(m)（m 奇数）は 16 対中 15 の成立で
+全称予想は反例 m=15（minq(30)=811801 < 2·571909）で否定。
