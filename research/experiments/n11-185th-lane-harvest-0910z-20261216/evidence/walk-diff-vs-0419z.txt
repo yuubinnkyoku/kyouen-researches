@@ -1,0 +1,20 @@
+# fresh walk diff: 0910z walk-index-0913z.txt (09:16Z, 6,688 lines) vs published 0419z walk-index (04:34Z, 6,576 lines)
+# normalization: 0419z absolute paths -> ./ relative
+# comm -13 (new only): 112 lines = 101 185th-lane markers + 11 0419z-xcheck stage copies
+# comm -23 (removed): 0 lines
+# lane markers at 04:34Z: r3284..r3289 .done (6) + r3284..r3288 .third.done (5) = 11
+# lane markers at 09:16Z: 56 .done + 56 .third.done = 112 (delta +101)
+# stage copies: 0419z X1 stage bank replicas created after that session's walk snapshot
+11
+# the 11 new-outside-lane lines:
+./_n11-pinhz-b37-40-41-xcheck-0419z-20261216/stage/b37/output/r43784.done
+./_n11-pinhz-b37-40-41-xcheck-0419z-20261216/stage/b37/output/r43784.third.done
+./_n11-pinhz-b37-40-41-xcheck-0419z-20261216/stage/b37/output/r8793.done
+./_n11-pinhz-b37-40-41-xcheck-0419z-20261216/stage/b37/output/r8793.third.done
+./_n11-pinhz-b37-40-41-xcheck-0419z-20261216/stage/b40/output/r27534.done
+./_n11-pinhz-b37-40-41-xcheck-0419z-20261216/stage/b40/output/r27534.third.done
+./_n11-pinhz-b37-40-41-xcheck-0419z-20261216/stage/b40/output/r39955.done
+./_n11-pinhz-b37-40-41-xcheck-0419z-20261216/stage/b40/output/r39955.third.done
+./_n11-pinhz-b37-40-41-xcheck-0419z-20261216/stage/b41/output/r2026.third.esc.done
+./_n11-pinhz-b37-40-41-xcheck-0419z-20261216/stage/b41/output/r30015.done
+./_n11-pinhz-b37-40-41-xcheck-0419z-20261216/stage/b41/output/r30015.third.done
