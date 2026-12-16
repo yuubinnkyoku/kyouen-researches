@@ -52,6 +52,12 @@ artifacts:
 - path: research/log/2026-12-16-three-row-q4-k0351-mathcore-audit-1030z.md
   role: log
   note: "1030z fast laneセッション記録（作業選定根拠・実行順序・出版コミット・エピステミック状態）"
+- path: research/experiments/three-row-q4-k0351-mathcore-xcheck-1340z-20261216/README.md
+  role: verification
+  note: "第三者xcheckキット（X0/X1/X2 107/0・変異6/6・quotient機構の自由対合証明と軌道再現・erratum・限界開示・再現手順）"
+- path: research/log/2026-12-16-k0351-mathcore-xcheck-1340z.md
+  role: log
+  note: "1340z fast laneセッション記録（作業選定・実行順序・転写near-miss開示・次課題）"
 ---
 
 # K0351数学的核心の第4実装による独立監査（原典cpp未読）
@@ -102,3 +108,29 @@ M_{3,4}=24はK0351がprovedで確定済みであり、本項はその計算背�
 「witness band m=4..23（K1183）+ 有限排除m=24..68（K0351 cpp・K1203再生）+
 解析尾部m≥69（§2）」。本項は有限排除のm=24..31部分に第2の意味論的支柱を与え、
 witness bandに3系統目の検証を与える。
+## 5. 追記 (2026-12-16 1340z): 第三者xcheck PASS・L=1の2倍関係の機構確定・replay pin erratum
+
+別セッション（1340z fast lane）による第三者xcheck（キット
+`research/experiments/three-row-q4-k0351-mathcore-xcheck-1340z-20261216/`）:
+
+1. **XCHECKOK 107/0**: フェッチ整合（MANIFEST sha256 13/13・witness git blob
+   21/21・正本pin 3/3・witnesses.txt coord 21/21）のあと、全7モードを独立コンテナで
+   3回再実行し出版出力とbyte-identical（sweep系はms除外・決定論記録の
+   df1326f295e0f4e72d52ac42cfa81d37を再生）。正典m=24..31との意味論照合
+   （three_sets==C(m,3)・cover_exists [0,0]・候補計数両系）もPASS。
+2. **変異試験 6/6（MUTOK）**: 出版成果物への6種の腐敗（sweep桁・completion計数・
+   witnessフラグ・engine det符号・manifestハッシュ・正典candidates[1]）がすべて
+   検出層で検知。
+3. **§2.4のL=1「正確に2倍」が機構確定**: (B,C)↔(C,B) の鏡映対合（y→2−y）が
+   survivor集合上自由（不動点B==Cはpairsum一致→cross-safetyで排除・矩形=禁止
+   共円4点）。quotient追試（m=24..31全8幅）でpointwise不変 nonInvariant=0・
+   pass2==2×below・**below==出版candidates[1]が8/8完全一致**
+   （m=24: 1,321,971）。bi==ci棄却対数==C(m,3)で不動点全滅も確認。
+   さらにxcheck完了後に原典cpp `q34_support_exclusion.cpp` の
+   `if(found[k]||(k&&j<i))continue;` を確認し、k=1（中央行）のみj<iの順序対
+   カット＝軌道代表列挙であることが確定。**本項の「推定」は確定に昇格**。
+   m≥32は32bitマスク上限で未検証（j<iカットは全mで同一コードパス）。
+4. **K1203 replayキットのpin誤記を発見**（erratum。K1203追記・xcheckキット
+   `evidence/replay_pin_erratum.md` 参照）。出版正本アーティファクトは無傷。
+
+本追記でstatus・閾値に変更なし（M_{3,4}=24はK0351 provedのまま）。
