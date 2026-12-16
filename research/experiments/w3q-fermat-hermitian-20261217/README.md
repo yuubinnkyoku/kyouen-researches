@@ -1,8 +1,8 @@
 # 標数 2 の Fermat 三次の余分な自己同型 — 45 三接平面の 18+27 分裂は標数 2 では内在的でない
 
 丸 128。Fermat 三次 `x0^3+x1^3+x2^3+x3^3 = 0` を `PG(3,q)` で扱う。
-生成は `python run.py`（63 ゲート、失敗 0）、
-`model.json` の digest は `e5bedd8674479892`、テストは `python -m unittest test_herm`（38 件）。
+生成は `python run.py`（67 ゲート、失敗 0）、
+`model.json` の digest は `cfeef7aece4b5d73`、テストは `python -m unittest test_herm`（38 件）。
 
 ## 主結果
 

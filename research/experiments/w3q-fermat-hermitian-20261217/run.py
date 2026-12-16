@@ -258,6 +258,31 @@ def main():
     orb_all, n_all = herm.orbits(gens, 45)
     gate("e-group-transitive-on-45", n_all == 1, n_all)
 
+    # without Frobenius the group is the projective unitary group PU(4,4),
+    # which has index 2 in the full PGammaU(4,2).  plane_perms appends
+    # Frobenius and then the dense witness, so keep everything but Frobenius.
+    group_no_frob = herm.closure(gens[:-2] + [gens[-1]], 45)
+    gate("e-group-without-frobenius-25920", len(group_no_frob) == 25920,
+         len(group_no_frob))
+
+    # the 18-set is carried to exactly 40 distinct images, i.e. its setwise
+    # stabilizer inside the group has order 25920/40 = 648 = the monomial image
+    eighteen = frozenset(i for i, u in enumerate(plane_list) if cls[u] == "same")
+    images = set()
+    for p in group_no_frob:
+        images.add(frozenset(p[i] for i in eighteen))
+    gate("e-eighteen-set-has-40-images", len(images) == 40, len(images))
+    gate("e-stabiliser-order-648", len(group_no_frob) // len(images) == 648)
+
+    # the polar point of a tritangent plane is the concurrency point of its lines
+    ok_conc = True
+    for u, idx in tri:
+        common = set(lines[idx[0]]) & set(lines[idx[1]]) & set(lines[idx[2]])
+        if len(common) != 1 or herm.polarity(u) != next(iter(common)):
+            ok_conc = False
+            break
+    gate("d-polar-point-is-the-concurrency-point", ok_conc)
+
     # ---------------- (f) the characteristic-2 sweep ----------------
     # J-I has entries in F_2, so it is a matrix over every F_{2^m}: the extra
     # automorphism is a characteristic-2 phenomenon, not a q=4 one.
