@@ -1,0 +1,23 @@
+[0m
+> orchestrator · deepseek-v4.1-flash-free
+> orchestrator · deepseek-v4.1-flash-free
+## Verdicts
+
+**(C1) Correct.** Homology manifolds are *pure*. If τ is a facet, lk_X(τ)=∅; the axiom at σ=τ (with |σ|=dim σ) demands H̃_{d−1−dim τ}(∅)=Z, which is nonzero only in degree −1, so dim τ = d. Thus every facet has size d+1, and two facets of different sizes are impossible. (Same conclusion under the cardinality reading, where no complex satisfies the axiom at all.)
+
+**(C2) Correct.** On every board a facet of size α (a maximum cap) coexists with a defect facet of size < α, so Δ has two facet sizes ⇒ impure ⇒ not a Z-homology manifold by (C1). Only the *existence* of one defect cap is used; the link-by-link census is indeed redundant for the verdict.
+
+**(C3) Correct.** Facets of Δ = maximal caps, which partition into {size α}=MAX and {maximal, size<α}=defects. Every simplex lies in some facet, hence in M or in Y; and M,Y ⊆ Δ. So Δ = M ∪ Y.
+
+**(C4)** Bound **correct**, but it is the elementary domination bound, **not sharp**, and attainment is only up to the integer ceiling.
+- Point graph is Δ-reg with Δ=s(t+1), v=(s+1)(st+1). A maximal cap is a dominating independent set: V = C ⊔ N(C), so v−|C| ≤ |N(C)| ≤ |C|·s(t+1), giving |C| ≥ v/(Δ+1) = (s+1)(st+1)/(1+s(t+1)). This is the standard bound for maximal independent sets in a regular graph.
+- It is **never tight**: any two cap points are non-collinear, hence share μ=t+1≥2 common neighbours, so |N(C)|<|C|Δ strictly; exact equality (perfect code / efficient dominating set) is impossible for |C|≥2. Only the ceiling is operative.
+- Not the best-known: on these boards the *minimal* maximal cap is s+1 (doily 3, W(3,3) 4, H(3,4) 5), which exceeds v/(Δ+1); GQ(2,4) has minimum 5 > s+1=3. So if "standard" means sharpest, no.
+- Ceiling attained: doily ⌈15/7⌉=3 and W(3,3) ⌈40/13⌉=4 by defect caps; **not** by GQ(2,4) (⌈27/11⌉=3, defects 5) or H(3,4) (⌈45/13⌉=4, defects 5,7). I know of no general theorem characterizing when a defect cap hits the ceiling; exact equality is impossible as shown.
+
+**(C5) Incorrect** (the count is right, the geometric conclusion is backwards). With U=span(C), C^⊥ = P(U^⊥)∖C, so |C^⊥|=4 forces dim U^⊥=2, i.e. dim U=2: C spans a projective **line**, and 4=q+1 points fill it, so C is exactly the point set of a non-isotropic line. (If C spanned a plane, dim U=3, U^⊥ a single radical point, |C^⊥|=1; spanning PG(3), C^⊥=∅.) Confirmation: W(3,3) has (q²+1)(q²+q+1)−(q+1)(q²+1) = 130−40 = 90 non-isotropic lines, exactly the 90 defect 4-caps; C^⊥ is the perpendicular line ℓ^⊥. So span(C) is a line, not a plane, and four collinear points are **not** a 4-arc. Correct statement: "C is a non-isotropic line, C^⊥ the opposite line." The name "4-arc in a plane" is wrong.
+
+**(C6) Correct.** In the S₆ model, collinear = disjoint. Maximal pairwise-intersecting families of duads are exactly stars {ab : b≠a} (size 5 = α) and triangles {ab,ac,bc} (size 3); so the 20 defect caps are the 20 triangles, one per 3-subset {a,b,c}. For C={ab,ac,bc}, a duad is disjoint from all three iff it avoids {a,b,c}, i.e. lies on the complementary set {d,e,f}: precisely {de,df,ef}. Both parts verified.
+
+**(Extra)** I believe the statement — *the point graph of a thick GQ(s,t), s,t≥2, is never well-covered* — is **true**, and the given censuses are consistent with it (every board has a defect cap). However, I **cannot cite a verified general proof or reference** and will not guess one. The mechanism is the existence of small maximal partial ovoids, but I was unable to reduce it to a clean uniform argument for all s,t≥2 (e.g. a bound like "minimal maximal cap ≤ t+1" holds for the doily, GQ(2,4), W(3,3) but fails for H(3,4), where the minimum is 5 > t+1=3, though still < α=9). So: likely known/true, reference unconfirmed.
+EXIT 0
