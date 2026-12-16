@@ -209,3 +209,41 @@ per-row df-pn gate result, NOT a board verdict; verdicts NOT consumed;
 WIN/LOSS adjudication chain-owner only. Post-b33 forward-side obligation
 set: EMPTY (new obligations only born by future first measurements,
 r1717 mechanism).
+
+## Backward-side dup inventory (same 0840z session, ~09:51-10:05Z)
+
+With the forward side EMPTY, the remaining structural leftovers are the
+backward-side dup groups observed (not enumerated) by the 0910z session.
+This session derived the complete machine-verified inventory from
+primary sources (pinned worklist + walk index + .done/.third.done raws)
+and published it as
+research/experiments/n11-backward-dup-inventory-0840z-20261216/
+(8 files, commit e874bc4b, fetch-back 8/8 git blob SHA match):
+
+- BACKWARD_INVENTORY_OK checks=25 BAD=0, 3 runs byte-identical
+  (sha256 2cbd9327...).
+- Partition of the 3,597 dup groups: forward leftovers 0/0 (consistent
+  with x5 EMPTY), closed (all measured) 309, no-measured-member 3,270,
+  backward leftovers exactly 18 groups / 18 unmeasured early rows.
+- Every backward group has exactly 1 measured partner (gate AND third,
+  all thirds pair-identical) and exactly 1 unmeasured early row; a
+  hypothetical backward reproduction pin is fully specified for all 18.
+- The 18 early rows: r6/r24/r26 (cls 16930), r55/r66/r73/r77 (23964),
+  r140/r178 (2634), r299 (8106), r350/r351/r360/r384 (5830),
+  r408/r409 (16131), r487/r491 (5687). The 0910z partial observation
+  (10 named rows) is confirmed and completed with 8 more.
+- Fresh walk at 09:51:08Z confirmed the mount marker state byte-stable
+  since 09:30Z (0 new / 0 removed vs the published walk-index-0930z.txt,
+  which the script consumes as its pinned input, sha256 59f37e45...).
+
+Factual inventory only: whether the 18 early rows carry reproduction
+obligations is the chain-owner's call; nothing is adjudicated here.
+
+Session totals (0840z, this run): pre-harvest audit kit (25 files,
+earlier), X5-harvest addendum kit (earlier), harvest-kit xcheck (24
+files, 45244f72/6daf0fa3/ae7a15a0), r26286 battery xcheck + third
+independent re-measure (24 files, dba4e313/ce5e368c/f6aac1da),
+backward inventory (8 files, e874bc4b); session log addenda 12858a55 /
+4bc035bc / this one. All fetch-back verified. 11x11 empty board UNKNOWN
+(unchanged); verdicts NOT consumed; WIN/LOSS adjudication chain-owner
+only.
