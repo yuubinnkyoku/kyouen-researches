@@ -1,6 +1,6 @@
 ---
 id: K1183
-title: "3×m・q=4: witness band m=4..23・m=24..38 は witness-free（P(24..38)） — M_{3,4} ∈ [24, 69]（不確定幅 39..68・m≥39 未掃引）"
+title: "3×m・q=4: witness band m=4..23・m=24..39 は witness-free（P(24..39)） — M_{3,4} ∈ [24, 69]（不確定幅 40..68・m≥40 未掃引）"
 kind: proposition
 status: computed
 topics: [rectangles, maximal-safe, variants]
@@ -199,8 +199,17 @@ artifacts:
 - path: research/log/2026-12-16-three-row-q4-m38plus-session-log.md
   role: log
   note: "m=38 セッション log（m=34..37 出版に引き続き同一セッション・fast 分割実行の定型化・出版記録・残課題 m=39..68）"
-scope: "'有限機械検証: (SAT 側・kissat 4.0.4 linux-amd64 md5 3a5eba830aa6008a604fcc9bbe99a325) 3×m q=4 幅 4..23 の def-mode SAT 判定と witness、幅 4..8 の全数分類、9幅の census 2実装一致、m=24 の行和63分割全滅による witness-free 判定（較正1件含む35分割ピースは第二環境 bit-exact 再検証）。(列挙閉包側・SAT 非依存) 63プロファイル完全分割（family 9: wsearch34.js 構造完全探索 / fast 13: dx34.js circle-class 列挙 / lemma 41: crossing-supply 算術キル）で m=24..27 を掃引し全て witness-free: P(25), P(26), P(27) はこちらの方法のみで確定・P(24) は両方法で一致。ext28plus 拡張（同一 pin scripts・m=30/31 は A-side chunk 分割・集計器 agg_chunks.py が区間の exactly-once 分割〔configs 和 = C(m,3)²〕を機械検査）で m=28..31 も掃引し全て witness-free: P(28), P(29), P(30), P(31) は列挙閉包のみで確定。m=32 は 2026-12-13 に列挙閉包（three-row-q4-m32plus-20261213・pinned 最小パッチ版 wsearch34p と 2語マスク移植版 wsearch34x の交叉一致・family 9/9・fast 13/13・lemma 41/41 全 zero/killed・分割完全性機械検査）で掃引され witness-free（P(32)）。m=33 は 2026-12-15 に列挙閉包（three-row-q4-m33plus-20261215・2語エンジン単独〔pinned は m≥33 で原理的に実行不能〕・family 9/9・fast 13/13・lemma 41/41 全 zero/killed・分割完全性機械検査）で掃引され witness-free（P(33)）。m=34 は 2026-12-15 に列挙閉包（three-row-q4-m34plus-20261215・2語エンジン単独〔pinned は m≥33 で原理的に実行不能〕・family 9/9・fast 13/13・lemma 41/41 全 zero/killed・分割完全性機械検査）で掃引され witness-free（P(34)）。m=35 は 2026-12-15 に列挙閉包（three-row-q4-m35plus-20261215・2語エンジン単独・family 9/9・fast 13/13・lemma 41/41 全 zero/killed・分割完全性機械検査）で掃引され witness-free（P(35)）。m=36 は 2026-12-15 に列挙閉包（three-row-q4-m36plus-20261215・2語エンジン単独・family 9/9・fast 13/13・lemma 41/41 全 zero/killed・分割完全性機械検査）で掃引され witness-free（P(36)）。m=37 は 2026-12-16 に列挙閉包（three-row-q4-m37plus-20261216・2語エンジン単独・family 9/9・fast 13/13・lemma 41/41 全 zero/killed・分割完全性機械検査）で掃引され witness-free（P(37)）。m=38 は 2026-12-16 に列挙閉包（three-row-q4-m38plus-20261216・2語エンジン単独・family 9/9・fast 13/13・lemma 41/41 全 zero/killed・分割完全性機械検査）で掃引され witness-free（P(38)）。m≥39 は未掃引であり一切主張しない。上界 69 は K0024 引用。標準 11×11 空盤等には無関係。P(25) は 2026-11-28 に SAT 行和分割（m25-partition kit・row-k 4 + row-sum 12〔うち (3,2,3)/(2,3,3) は leftmost-column 25分割〕で全63 triple UNSAT・closure pending/uncovered 0・較正 bit-exact）で独立再確認され 2方法一致。P(26) も 2026-11-28 に同一の SAT 行和分割（m26-partition kit・(3,2,3)/(2,3,3) は leftmost-column 26分割・全63 triple UNSAT・closure pending/uncovered 0）で独立再確認され 2方法一致。P(28) も 2026-11-28 に同一の SAT 行和分割（m28-partition kit・(3,2,3)/(2,3,3) は leftmost-column 28分割・全63 triple UNSAT・closure pending/uncovered 0・決定性代表2件 bit-exact）で独立再確認され 2方法一致。P(27) も 2026-11-28 に同一の SAT 行和分割（m27-partition kit・(3,2,3)/(2,3,3) は leftmost-column 27分割・全63 triple UNSAT・closure pending/uncovered 0）で独立再確認され 2方法一致。P(24..28) の5幅はすべて両方法一致。'"
-evidence: "'SAT 側: 各幅の判定は決定論的 kissat run・witness は 2系統独立検証 (sat.js verifyConfig + verify34.py・21/21 PASS〔中央行系20+外側行系1・witness 794円の独立交差検査は parity_lemmas.py で機械確認〕)・m=4..8 では独立全数列挙 (brute34.py) が欠損極大の存在件数まで一致。m=23 は中央行系 row-split と外側行系行和分割の両面で判定。census は JS/Python 2実装で 9幅 byte-identical。UNSAT 側: m=24 の行和63分割 ({0..3}^3 ∖ (3,3,3)) は row-k piece (sat3) 4件 + row-sum piece (sat4) 12件の計16件で exactly-once 被覆 (partition_closure.py 機械検査・pending/uncovered 0) し全 UNSAT・決定打は (2,3,3) rs=2,671,271 conflicts。全35分割ピース+較正1件は第二環境で CNF 再生成・kissat 再実行され conflicts が出版台帳と bit-exact 一致・交差符号化 (m=24 lexH-only 再判定 x2 UNSAT・m=23 V鏡像 rspec (3,3,2) 交差で同一 witness 型再現) で verdict 一致。S/X/Y パリティ補題は有限剰余列挙で機械完証明・被覆円家族 identity は exact-rational 2,124 checks 0 mismatch。列挙閉包側: m=24..27 で fast 52/52 count 0・family 12掃引 0 witness・lemma 41/41 算術キル(m≥22)。検証チェーン (crossval_summary.json overall PASS): dx34 direct ≡ brute34.py m=4..8 全プロファイル一致（def totals 182/674/1724/4607/11542）・fast ≡ direct m=4..12（selftest・mismatch 0）・wsearch34 ≡ brute family 15実行一致・m=23 陽性対照 witness は sat.js verifyConfig + witness_check.py (整数行列式) の2系統 PASS かつ先行出版 wit_3x23_outer_4 と石集合 byte-exact 再発見・補題キル台帳は m=4..12 全数列挙と矛盾 0。ext28plus: family 12掃引（m=28/29 は全域1実行・m=30 は2chunk・m=31 は3chunk・a 計数 0・分割完全性は crossval_summary_ext28_31.json が全検査 PASS）・fast 52/52 count 0・閉包台帳 m=28..31 は41/41 closed・m=23 陽性対照は拡張環境でも同一 witness 2件（configs 3136441）を再発見して較正。m32plus: family 9/9 zero（3Y×3チャンク・configs 総和 221,414,400 = 9·C(32,3)²・agg_m32plus.py が exactly-once と pinned==xword fast 交叉を機械検査）・fast 13/13 zero・closure 41/41 closed・較正は m=23 対照・m=28 published 一致・selftest m=8/12・fast m=11/12 非零カウント一致。m33plus: family 9/9 zero（3Y×8チャンク・configs 総和 89,303,808 = 3·C(33,3)²・agg_m33plus.py が exactly-once を機械検査）・fast 13/13 zero（2語エンジン単独）・closure 41/41 closed・較正は m=23 陽性対照（witness 石集合含め published と一致）・selftest m=8。m34plus: family 9/9 zero（3Y×8チャンク・configs 総和 107,424,768 = 3·C(34,3)²・agg_m33plus.py が exactly-once を機械検査）・fast 13/13 zero（2語エンジン単独）・closure 41/41 closed・較正は m=23 陽性対照（witness 石集合含め published と一致）・selftest m=8。m35plus: family 9/9 zero（3Y×8チャンク・configs 総和 128,511,075 = 3·C(35,3)²・agg_m33plus.py が exactly-once を機械検査）・fast 13/13 zero（2語エンジン単独）・closure 41/41 closed・較正は同一セッションの m=23 陽性対照・selftest m=8。m36plus: family 9/9 zero（3Y×8チャンク・configs 総和 152,938,800 = 3·C(36,3)²・agg_m33plus.py が exactly-once を機械検査）・fast 13/13 zero（2語エンジン単独）・closure 41/41 closed・較正は環境リセット後再実施の m=23 陽性対照・selftest m=8。m37plus: family 9/9 zero（3Y×8チャンク・configs 総和 181,118,700 = 3·C(37,3)²・agg_m33plus.py が exactly-once を機械検査）・fast 13/13 zero（2語エンジン単独・第13プロファイル(2,2,2)は300秒上限による12/13完了後に単独補完・exactly-once は jq 確認）・closure 41/41 closed・較正は同一セッション（リセット後再実施）の m=23 陽性対照・selftest m=8。m38plus: family 9/9 zero（3Y×8チャンク・configs 総和 213,498,288 = 3·C(38,3)²・agg_m33plus.py が exactly-once を機械検査）・fast 13/13 zero（2語エンジン単独・全13プロファイル手動分割実行〔driver 内蔵ループと同一コマンド〕・exactly-once は行数13と profiles13.txt 対応で確認）・closure 41/41 closed・較正は同一セッション（リセット後再実施）の m=23 陽性対照・selftest m=8。'"
+- path: research/experiments/three-row-q4-m39plus-20261216/README.md
+  role: proof
+  note: "P(39) 列挙閉包の主張・治具（m38plus 出版版と byte-identical・agg_m33plus.py は引数39でそのまま動作）・fast 全13プロファイル手動分割実行と driver 内蔵 agg_m32plus 呼び出しエラーの手動補完の開示・較正・実行記録（2026-12-16・0625z fast lane 継続実行）"
+- path: research/experiments/three-row-q4-m39plus-20261216/output/agg_39.json
+  role: data
+  note: "m=39 集計: family 9/9 zero（各(m,Y) configs 83,521,321 = 9139²・safe 70,993,626・分割 exactly-once OK）・fast 13/13 zero（2語エンジン単独）・closure 41/41 killed・MANIFEST-sha256 で全ファイル pin"
+- path: research/log/2026-12-16-three-row-q4-m39plus-session-log.md
+  role: log
+  note: "m=39 セッション log（m=38 出版後の新セッションでワークディレクトリを GitHub 出版版から再構築・fast 分割実行の定型継続・出版記録・残課題 m=40..68）"
+scope: "'有限機械検証: (SAT 側・kissat 4.0.4 linux-amd64 md5 3a5eba830aa6008a604fcc9bbe99a325) 3×m q=4 幅 4..23 の def-mode SAT 判定と witness、幅 4..8 の全数分類、9幅の census 2実装一致、m=24 の行和63分割全滅による witness-free 判定（較正1件含む35分割ピースは第二環境 bit-exact 再検証）。(列挙閉包側・SAT 非依存) 63プロファイル完全分割（family 9: wsearch34.js 構造完全探索 / fast 13: dx34.js circle-class 列挙 / lemma 41: crossing-supply 算術キル）で m=24..27 を掃引し全て witness-free: P(25), P(26), P(27) はこちらの方法のみで確定・P(24) は両方法で一致。ext28plus 拡張（同一 pin scripts・m=30/31 は A-side chunk 分割・集計器 agg_chunks.py が区間の exactly-once 分割〔configs 和 = C(m,3)²〕を機械検査）で m=28..31 も掃引し全て witness-free: P(28), P(29), P(30), P(31) は列挙閉包のみで確定。m=32 は 2026-12-13 に列挙閉包（three-row-q4-m32plus-20261213・pinned 最小パッチ版 wsearch34p と 2語マスク移植版 wsearch34x の交叉一致・family 9/9・fast 13/13・lemma 41/41 全 zero/killed・分割完全性機械検査）で掃引され witness-free（P(32)）。m=33 は 2026-12-15 に列挙閉包（three-row-q4-m33plus-20261215・2語エンジン単独〔pinned は m≥33 で原理的に実行不能〕・family 9/9・fast 13/13・lemma 41/41 全 zero/killed・分割完全性機械検査）で掃引され witness-free（P(33)）。m=34 は 2026-12-15 に列挙閉包（three-row-q4-m34plus-20261215・2語エンジン単独〔pinned は m≥33 で原理的に実行不能〕・family 9/9・fast 13/13・lemma 41/41 全 zero/killed・分割完全性機械検査）で掃引され witness-free（P(34)）。m=35 は 2026-12-15 に列挙閉包（three-row-q4-m35plus-20261215・2語エンジン単独・family 9/9・fast 13/13・lemma 41/41 全 zero/killed・分割完全性機械検査）で掃引され witness-free（P(35)）。m=36 は 2026-12-15 に列挙閉包（three-row-q4-m36plus-20261215・2語エンジン単独・family 9/9・fast 13/13・lemma 41/41 全 zero/killed・分割完全性機械検査）で掃引され witness-free（P(36)）。m=37 は 2026-12-16 に列挙閉包（three-row-q4-m37plus-20261216・2語エンジン単独・family 9/9・fast 13/13・lemma 41/41 全 zero/killed・分割完全性機械検査）で掃引され witness-free（P(37)）。m=38 は 2026-12-16 に列挙閉包（three-row-q4-m38plus-20261216・2語エンジン単独・family 9/9・fast 13/13・lemma 41/41 全 zero/killed・分割完全性機械検査）で掃引され witness-free（P(38)）。m=39 は 2026-12-16 に列挙閉包（three-row-q4-m39plus-20261216・2語エンジン単独・family 9/9・fast 13/13・lemma 41/41 全 zero/killed・分割完全性機械検査）で掃引され witness-free（P(39)）。m≥40 は未掃引であり一切主張しない。上界 69 は K0024 引用。標準 11×11 空盤等には無関係。P(25) は 2026-11-28 に SAT 行和分割（m25-partition kit・row-k 4 + row-sum 12〔うち (3,2,3)/(2,3,3) は leftmost-column 25分割〕で全63 triple UNSAT・closure pending/uncovered 0・較正 bit-exact）で独立再確認され 2方法一致。P(26) も 2026-11-28 に同一の SAT 行和分割（m26-partition kit・(3,2,3)/(2,3,3) は leftmost-column 26分割・全63 triple UNSAT・closure pending/uncovered 0）で独立再確認され 2方法一致。P(28) も 2026-11-28 に同一の SAT 行和分割（m28-partition kit・(3,2,3)/(2,3,3) は leftmost-column 28分割・全63 triple UNSAT・closure pending/uncovered 0・決定性代表2件 bit-exact）で独立再確認され 2方法一致。P(27) も 2026-11-28 に同一の SAT 行和分割（m27-partition kit・(3,2,3)/(2,3,3) は leftmost-column 27分割・全63 triple UNSAT・closure pending/uncovered 0）で独立再確認され 2方法一致。P(24..28) の5幅はすべて両方法一致。'"
+evidence: "'SAT 側: 各幅の判定は決定論的 kissat run・witness は 2系統独立検証 (sat.js verifyConfig + verify34.py・21/21 PASS〔中央行系20+外側行系1・witness 794円の独立交差検査は parity_lemmas.py で機械確認〕)・m=4..8 では独立全数列挙 (brute34.py) が欠損極大の存在件数まで一致。m=23 は中央行系 row-split と外側行系行和分割の両面で判定。census は JS/Python 2実装で 9幅 byte-identical。UNSAT 側: m=24 の行和63分割 ({0..3}^3 ∖ (3,3,3)) は row-k piece (sat3) 4件 + row-sum piece (sat4) 12件の計16件で exactly-once 被覆 (partition_closure.py 機械検査・pending/uncovered 0) し全 UNSAT・決定打は (2,3,3) rs=2,671,271 conflicts。全35分割ピース+較正1件は第二環境で CNF 再生成・kissat 再実行され conflicts が出版台帳と bit-exact 一致・交差符号化 (m=24 lexH-only 再判定 x2 UNSAT・m=23 V鏡像 rspec (3,3,2) 交差で同一 witness 型再現) で verdict 一致。S/X/Y パリティ補題は有限剰余列挙で機械完証明・被覆円家族 identity は exact-rational 2,124 checks 0 mismatch。列挙閉包側: m=24..27 で fast 52/52 count 0・family 12掃引 0 witness・lemma 41/41 算術キル(m≥22)。検証チェーン (crossval_summary.json overall PASS): dx34 direct ≡ brute34.py m=4..8 全プロファイル一致（def totals 182/674/1724/4607/11542）・fast ≡ direct m=4..12（selftest・mismatch 0）・wsearch34 ≡ brute family 15実行一致・m=23 陽性対照 witness は sat.js verifyConfig + witness_check.py (整数行列式) の2系統 PASS かつ先行出版 wit_3x23_outer_4 と石集合 byte-exact 再発見・補題キル台帳は m=4..12 全数列挙と矛盾 0。ext28plus: family 12掃引（m=28/29 は全域1実行・m=30 は2chunk・m=31 は3chunk・a 計数 0・分割完全性は crossval_summary_ext28_31.json が全検査 PASS）・fast 52/52 count 0・閉包台帳 m=28..31 は41/41 closed・m=23 陽性対照は拡張環境でも同一 witness 2件（configs 3136441）を再発見して較正。m32plus: family 9/9 zero（3Y×3チャンク・configs 総和 221,414,400 = 9·C(32,3)²・agg_m32plus.py が exactly-once と pinned==xword fast 交叉を機械検査）・fast 13/13 zero・closure 41/41 closed・較正は m=23 対照・m=28 published 一致・selftest m=8/12・fast m=11/12 非零カウント一致。m33plus: family 9/9 zero（3Y×8チャンク・configs 総和 89,303,808 = 3·C(33,3)²・agg_m33plus.py が exactly-once を機械検査）・fast 13/13 zero（2語エンジン単独）・closure 41/41 closed・較正は m=23 陽性対照（witness 石集合含め published と一致）・selftest m=8。m34plus: family 9/9 zero（3Y×8チャンク・configs 総和 107,424,768 = 3·C(34,3)²・agg_m33plus.py が exactly-once を機械検査）・fast 13/13 zero（2語エンジン単独）・closure 41/41 closed・較正は m=23 陽性対照（witness 石集合含め published と一致）・selftest m=8。m35plus: family 9/9 zero（3Y×8チャンク・configs 総和 128,511,075 = 3·C(35,3)²・agg_m33plus.py が exactly-once を機械検査）・fast 13/13 zero（2語エンジン単独）・closure 41/41 closed・較正は同一セッションの m=23 陽性対照・selftest m=8。m36plus: family 9/9 zero（3Y×8チャンク・configs 総和 152,938,800 = 3·C(36,3)²・agg_m33plus.py が exactly-once を機械検査）・fast 13/13 zero（2語エンジン単独）・closure 41/41 closed・較正は環境リセット後再実施の m=23 陽性対照・selftest m=8。m37plus: family 9/9 zero（3Y×8チャンク・configs 総和 181,118,700 = 3·C(37,3)²・agg_m33plus.py が exactly-once を機械検査）・fast 13/13 zero（2語エンジン単独・第13プロファイル(2,2,2)は300秒上限による12/13完了後に単独補完・exactly-once は jq 確認）・closure 41/41 closed・較正は同一セッション（リセット後再実施）の m=23 陽性対照・selftest m=8。m38plus: family 9/9 zero（3Y×8チャンク・configs 総和 213,498,288 = 3·C(38,3)²・agg_m33plus.py が exactly-once を機械検査）・fast 13/13 zero（2語エンジン単独・全13プロファイル手動分割実行〔driver 内蔵ループと同一コマンド〕・exactly-once は行数13と profiles13.txt 対応で確認）・closure 41/41 closed・較正は同一セッション（リセット後再実施）の m=23 陽性対照・selftest m=8。m39plus: family 9/9 zero（3Y×8チャンク・configs 総和 250,563,963 = 3·C(39,3)²・agg_m33plus.py が exactly-once を機械検査）・fast 13/13 zero（2語エンジン単独・全13プロファイル手動分割実行〔driver 内蔵ループと同一コマンド〕・exactly-once は行数13と profiles13.txt 対応で確認）・closure 41/41 closed・較正は同一セッション（ワークディレクトリ再構築後再実施）の m=23 陽性対照・selftest m=8。'"
 ---
 
 # 3×m・q=4 行欠損極大 witness band — M_{3,4} ∈ [24, 69]
@@ -221,7 +230,7 @@ P(m) ⟺「3×m の全極大安全配置がちょうど (q−1)·3 = 9 石」（
    m=23 の外側行系（行0欠損・(2,3,3)型 8石 rows [2,3,3]・wit_3x23_outer_4）も
    行和分割 sat4 (2,3,3) piece SAT（1,004,683 conflicts）で判定し、witness は
    両系統検証 PASS。**両行系とも m=23 まで witness が存在する。**
-2. **m=24..38 は witness-free（P(24), …, P(38)）**: m=24 は行和分割（3行の石数 (a,b,c) ∈ {0..3}^3 ∖
+2. **m=24..39 は witness-free（P(24), …, P(39)）**: m=24 は行和分割（3行の石数 (a,b,c) ∈ {0..3}^3 ∖
    (3,3,3) の 63 triple を exactly-once に被覆）で掃引した。row-k piece（sat3・
    不足行の石数 k ∈ {0,1} を共有する 4 グループ ×(H,V鏡像)=4件〔rowY=1系2件+隣接
    行约束なしの対角鏡像2件〕…実際の構成は「いずれかの行が石数 ≤ 1」を殺す 4 piece
@@ -399,6 +408,28 @@ P(m) ⟺「3×m の全極大安全配置がちょうど (q−1)·3 = 9 石」（
    driver_38.log に "fast m=38 xword done" 行は無い）。観察: family は約5分
    （m=37 と同程度）・deep 計数は (m,Y) あたり約 0.59-0.69M とさらに低下。
    fast は (3,2,2) が ms=90,800 と軽量化に転じた（計約5分）。
+   **追記12 (2026-12-16): P(39) を列挙閉包で確定（three-row-q4-m39plus-20261216・
+   0625z fast lane 継続実行・m=38 出版後の新セッションでワークディレクトリを
+   GitHub 出版版から再構築）**: 治具 7点は m38plus 出版版と byte-identical・
+   sha256 pin（agg_m33plus.py は引数 39 でそのまま動作）。
+   family 9/9 zero（Y∈{0,1,2}×8チャンク〔7チャンク各1142+末尾1145〕・
+   各 (m,Y) configs 83,521,321 = 9139²・safe 70,993,626・分割 exactly-once 完全性 OK）・
+   fast 13/13 zero（2語エンジン単独）・lemma 41/41 算術キル（closure verdict closed）。
+   較正は m=23 陽性対照・selftest m=8（ワークディレクトリ再構築後に再実施）。
+   **P(39) は列挙閉包単独で確定**（P(30..39) は列挙閉包単独）。m≥40 の新幅主張なし。
+   **M_{3,4} ∈ [24, 69]（不変）**: 残る不確定幅は 40..68 の 29 幅の掃引である。
+   開示: fast は driver 内蔵ループでなく全 13 プロファイルをプロファイル単位で
+   手動分割実行した（m=38 と同一の定型・exactly-once は行数 13 と
+   profiles13.txt 対応で確認・fast 13/13 zero は agg_39.json が機械検査。このため
+   driver_39.log に "fast m=39 xword done" 行は無い）。driver 内蔵の agg_m32plus.py
+   呼び出しはワークディレクトリ再構築時に同ファイルが未取得だったため
+   file-not-found エラーとなり、m32plus キットから取得（sha256 pin 値一致）して
+   手動実行した INCOMPLETE OR WITNESS 判定と agg_m33plus.py 39 の最終 verdict を
+   driver_39.log に追記した（最終判定は agg_m33plus.py 39 のみ）。
+   観察: family は約55秒と m=38（約5分）から大幅短縮・deep 計数は (m,Y) あたり
+   約 0.16-0.19M と m=38（約0.59-0.69M）から約4分の1に低下。
+   fast は重量3プロファイルが各 ms≈109,000-110,000 と m=38 (3,2,2) ms=90,800 から
+   増加に転じた（計約7分）。
 3. **上界 69 は K0024 の引用値のまま**: K0318 の三つ組・点対充填は q=4 では改善を
    与えない（r = 3 で d1 = C(2,3) = 0・cross_cost = C(2,2) − 1 = 0）。K0318 正本の
    curve_packing_fixed_width.py を実行して U_{3,4} = 69 = min(A,B) を確認
@@ -419,7 +450,7 @@ P(m) ⟺「3×m の全極大安全配置がちょうど (q−1)·3 = 9 石」（
   バンド終端は中央行系より外側行系で先に来る: 中央行欠損系の m=24 掃引は
   rowY=1+lexH piece（1.16M conflicts cap下）が未決で、外側行系が先に尽きた形。
   幅 25..38 は列挙閉包で witness-free・39 以降での witness 復活の有無は open
-  （m≥39 は wsearch34x.js 2語マスク版で掃引可能）。
+  （m≥40 は wsearch34x.js 2語マスク版で掃引可能）。
 - 証明候補は K0077 型の「円の局所形分類 + 一般計数」（3行板上の 4 点以上円は
   3行への切り方で有限分類可能）あるいは K1177 観察と同型のブロッキング計数。
   q=4 は r=3 の境界形状で K0318 型の被覆計数の項が全て退化するため、
@@ -436,13 +467,14 @@ P(m) ⟺「3×m の全極大安全配置がちょうど (q−1)·3 = 9 石」（
   陽性対照・全数列挙交差・m=30/31 では chunk 分割完全性の機械検査による）。
    P(25) の SAT 行和分割による独立再確認（2026-11-28）も同じく台帳検査方式
    （全 UNSAT・exactly-once・closure 機械検査）であり、witness が無いことに変わりはない。
-  m ≥ 39 にはいかなる存在/非存在主張もしない（未掃引。m=32 は m32plus kit の
+  m ≥ 40 にはいかなる存在/非存在主張もしない（未掃引。m=32 は m32plus kit の
   列挙閉包で witness-free 確定済み・検証は pinned/xword 交叉一致と較正チェーンに
   よる。m=33 は m33plus kit の・m=34 は m34plus kit の・m=35 は m35plus kit の・
-  m=36 は m36plus kit の・m=37 は m37plus kit の・m=38 は m38plus kit の列挙閉包で
+  m=36 は m36plus kit の・m=37 は m37plus kit の・m=38 は m38plus kit の・
+  m=39 は m39plus kit の列挙閉包で
   witness-free 確定済み・検証は 2語エンジン単独の台帳検査と較正チェーンによる）。
   M_{3,4} ∈ [24,69] は
-  K0024 上界の引用と witness band + P(24..33) による区間であって、M の確定値の
+  K0024 上界の引用と witness band + P(24..39) による区間であって、M の確定値の
   主張ではない。
 - 決定インスタンスの conflicts は pinned kissat の決定論的再現対象。
   INDET の cap 下 conflicts は環境依存の参考値。
