@@ -1,0 +1,1166 @@
+{
+ "doubling": {
+  "130": {
+   "doublingMinimalityHolds": true,
+   "half": 65,
+   "minM_2k": 77102386,
+   "minM_half": 38551193,
+   "twoTimesHalf": 77102386,
+   "witnessIsDoublingImageOfHalfWitness": false
+  },
+  "138": {
+   "doublingMinimalityHolds": true,
+   "half": 69,
+   "minM_2k": 60726250,
+   "minM_half": 30363125,
+   "twoTimesHalf": 60726250,
+   "witnessIsDoublingImageOfHalfWitness": true
+  },
+  "142": {
+   "doublingMinimalityHolds": true,
+   "half": 71,
+   "minM_2k": 53768450,
+   "minM_half": 26884225,
+   "twoTimesHalf": 53768450,
+   "witnessIsDoublingImageOfHalfWitness": false
+  },
+  "146": {
+   "doublingMinimalityHolds": true,
+   "half": 73,
+   "minM_2k": 59990450,
+   "minM_half": 29995225,
+   "twoTimesHalf": 59990450,
+   "witnessIsDoublingImageOfHalfWitness": true
+  },
+  "154": {
+   "doublingMinimalityHolds": true,
+   "half": 77,
+   "minM_2k": 102646370,
+   "minM_half": 51323185,
+   "twoTimesHalf": 102646370,
+   "witnessIsDoublingImageOfHalfWitness": true
+  },
+  "158": {
+   "doublingMinimalityHolds": true,
+   "half": 79,
+   "minM_2k": 56993690,
+   "minM_half": 28496845,
+   "twoTimesHalf": 56993690,
+   "witnessIsDoublingImageOfHalfWitness": true
+  },
+  "166": {
+   "doublingMinimalityHolds": true,
+   "half": 83,
+   "minM_2k": 104291090,
+   "minM_half": 52145545,
+   "twoTimesHalf": 104291090,
+   "witnessIsDoublingImageOfHalfWitness": false
+  }
+ },
+ "firstAdmissible": {
+  "130": 77102386,
+  "138": 60726250,
+  "142": 53768450,
+  "146": 59990450,
+  "154": 102646370,
+  "158": 56993690,
+  "166": 104291090,
+  "65": 38551193,
+  "69": 30363125,
+  "71": 26884225,
+  "73": 29995225,
+  "77": 51323185,
+  "79": 28496845,
+  "83": 52145545
+ },
+ "range": [
+  63000001,
+  104291090
+ ],
+ "targets": {
+  "130": {
+   "admissibleClasses": [
+    {
+     "ncut5": 131,
+     "rho": [
+      59,
+      65
+     ],
+     "size": 6,
+     "types": [
+      "H"
+     ]
+    },
+    {
+     "ncut5": 131,
+     "rho": [
+      65,
+      59
+     ],
+     "size": 6,
+     "types": [
+      "V"
+     ]
+    },
+    {
+     "ncut5": 131,
+     "rho": [
+      65,
+      71
+     ],
+     "size": 6,
+     "types": [
+      "V"
+     ]
+    },
+    {
+     "ncut5": 131,
+     "rho": [
+      71,
+      65
+     ],
+     "size": 6,
+     "types": [
+      "H"
+     ]
+    }
+   ],
+   "cap": 87991402,
+   "firstAdmissible": 77102386,
+   "kind": "band",
+   "loophole": true,
+   "ncut5min": 131,
+   "ncut5minEqualsFirst": false,
+   "publishedFirst": 124,
+   "publishedWitness": 87991402,
+   "v2": 1,
+   "winMhalf": 43995701,
+   "witnessEqualsMinM": false
+  },
+  "138": {
+   "admissibleClasses": [
+    {
+     "ncut5": 113,
+     "rho": [
+      25,
+      63
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 113,
+     "rho": [
+      25,
+      75
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 113,
+     "rho": [
+      63,
+      25
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 113,
+     "rho": [
+      63,
+      113
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 113,
+     "rho": [
+      75,
+      25
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 113,
+     "rho": [
+      75,
+      113
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 113,
+     "rho": [
+      113,
+      63
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 113,
+     "rho": [
+      113,
+      75
+     ],
+     "size": 5,
+     "types": []
+    }
+   ],
+   "cap": 60726250,
+   "firstAdmissible": 60726250,
+   "kind": "band",
+   "loophole": false,
+   "ncut5min": 113,
+   "ncut5minEqualsFirst": true,
+   "publishedFirst": 113,
+   "publishedWitness": 60726250,
+   "v2": 1,
+   "winMhalf": 30363125,
+   "witnessEqualsMinM": true
+  },
+  "142": {
+   "admissibleClasses": [
+    {
+     "ncut5": 85,
+     "rho": [
+      69,
+      69
+     ],
+     "size": 5,
+     "types": [
+      "D"
+     ]
+    },
+    {
+     "ncut5": 85,
+     "rho": [
+      69,
+      73
+     ],
+     "size": 5,
+     "types": [
+      "A"
+     ]
+    },
+    {
+     "ncut5": 85,
+     "rho": [
+      73,
+      69
+     ],
+     "size": 5,
+     "types": [
+      "A"
+     ]
+    },
+    {
+     "ncut5": 85,
+     "rho": [
+      73,
+      73
+     ],
+     "size": 5,
+     "types": [
+      "D"
+     ]
+    }
+   ],
+   "cap": 53768450,
+   "firstAdmissible": 53768450,
+   "kind": "band",
+   "loophole": false,
+   "ncut5min": 85,
+   "ncut5minEqualsFirst": true,
+   "publishedFirst": 85,
+   "publishedWitness": 53768450,
+   "v2": 1,
+   "winMhalf": 26884225,
+   "witnessEqualsMinM": true
+  },
+  "146": {
+   "admissibleClasses": [
+    {
+     "ncut5": 88,
+     "rho": [
+      67,
+      67
+     ],
+     "size": 6,
+     "types": [
+      "D"
+     ]
+    },
+    {
+     "ncut5": 88,
+     "rho": [
+      67,
+      79
+     ],
+     "size": 6,
+     "types": [
+      "A"
+     ]
+    },
+    {
+     "ncut5": 88,
+     "rho": [
+      79,
+      67
+     ],
+     "size": 6,
+     "types": [
+      "A"
+     ]
+    },
+    {
+     "ncut5": 88,
+     "rho": [
+      79,
+      79
+     ],
+     "size": 6,
+     "types": [
+      "D"
+     ]
+    }
+   ],
+   "cap": 59990450,
+   "firstAdmissible": 59990450,
+   "kind": "band",
+   "loophole": false,
+   "ncut5min": 88,
+   "ncut5minEqualsFirst": true,
+   "publishedFirst": 88,
+   "publishedWitness": 59990450,
+   "v2": 1,
+   "winMhalf": 29995225,
+   "witnessEqualsMinM": true
+  },
+  "154": {
+   "admissibleClasses": [
+    {
+     "ncut5": 130,
+     "rho": [
+      23,
+      23
+     ],
+     "size": 6,
+     "types": [
+      "D"
+     ]
+    },
+    {
+     "ncut5": 130,
+     "rho": [
+      23,
+      131
+     ],
+     "size": 6,
+     "types": [
+      "A"
+     ]
+    },
+    {
+     "ncut5": 130,
+     "rho": [
+      131,
+      23
+     ],
+     "size": 6,
+     "types": [
+      "A"
+     ]
+    },
+    {
+     "ncut5": 130,
+     "rho": [
+      131,
+      131
+     ],
+     "size": 6,
+     "types": [
+      "D"
+     ]
+    }
+   ],
+   "cap": 102646370,
+   "firstAdmissible": 102646370,
+   "kind": "band",
+   "loophole": false,
+   "ncut5min": 130,
+   "ncut5minEqualsFirst": true,
+   "publishedFirst": 130,
+   "publishedWitness": 102646370,
+   "v2": 1,
+   "winMhalf": 51323185,
+   "witnessEqualsMinM": true
+  },
+  "158": {
+   "admissibleClasses": [
+    {
+     "ncut5": 91,
+     "rho": [
+      59,
+      77
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 91,
+     "rho": [
+      59,
+      81
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 91,
+     "rho": [
+      77,
+      59
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 91,
+     "rho": [
+      77,
+      99
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 91,
+     "rho": [
+      81,
+      59
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 91,
+     "rho": [
+      81,
+      99
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 91,
+     "rho": [
+      99,
+      77
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 91,
+     "rho": [
+      99,
+      81
+     ],
+     "size": 5,
+     "types": []
+    }
+   ],
+   "cap": 56993690,
+   "firstAdmissible": 56993690,
+   "kind": "band",
+   "loophole": false,
+   "ncut5min": 91,
+   "ncut5minEqualsFirst": true,
+   "publishedFirst": 91,
+   "publishedWitness": 56993690,
+   "v2": 1,
+   "winMhalf": 28496845,
+   "witnessEqualsMinM": true
+  },
+  "166": {
+   "admissibleClasses": [
+    {
+     "ncut5": 110,
+     "rho": [
+      31,
+      31
+     ],
+     "size": 6,
+     "types": [
+      "D"
+     ]
+    },
+    {
+     "ncut5": 110,
+     "rho": [
+      31,
+      135
+     ],
+     "size": 6,
+     "types": [
+      "A"
+     ]
+    },
+    {
+     "ncut5": 106,
+     "rho": [
+      51,
+      63
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 106,
+     "rho": [
+      51,
+      103
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 106,
+     "rho": [
+      63,
+      51
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 106,
+     "rho": [
+      63,
+      115
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 106,
+     "rho": [
+      103,
+      51
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 106,
+     "rho": [
+      103,
+      115
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 106,
+     "rho": [
+      115,
+      63
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 106,
+     "rho": [
+      115,
+      103
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 110,
+     "rho": [
+      135,
+      31
+     ],
+     "size": 6,
+     "types": [
+      "A"
+     ]
+    },
+    {
+     "ncut5": 110,
+     "rho": [
+      135,
+      135
+     ],
+     "size": 6,
+     "types": [
+      "D"
+     ]
+    }
+   ],
+   "cap": 104291090,
+   "firstAdmissible": 104291090,
+   "kind": "band",
+   "loophole": false,
+   "ncut5min": 106,
+   "ncut5minEqualsFirst": true,
+   "publishedFirst": 106,
+   "publishedWitness": 104291090,
+   "v2": 1,
+   "winMhalf": 52145545,
+   "witnessEqualsMinM": true
+  },
+  "65": {
+   "admissibleClasses": [
+    {
+     "ncut5": 160,
+     "rho": [
+      3,
+      3
+     ],
+     "size": 6,
+     "types": [
+      "D"
+     ]
+    },
+    {
+     "ncut5": 160,
+     "rho": [
+      3,
+      62
+     ],
+     "size": 6,
+     "types": [
+      "A"
+     ]
+    },
+    {
+     "ncut5": 160,
+     "rho": [
+      62,
+      3
+     ],
+     "size": 6,
+     "types": [
+      "A"
+     ]
+    },
+    {
+     "ncut5": 160,
+     "rho": [
+      62,
+      62
+     ],
+     "size": 6,
+     "types": [
+      "D"
+     ]
+    }
+   ],
+   "cap": 38551193,
+   "firstAdmissible": 38551193,
+   "kind": "half",
+   "loophole": false,
+   "ncut5min": 160,
+   "ncut5minEqualsFirst": true,
+   "publishedFirst": 160,
+   "publishedWitness": 38551193,
+   "v2": 0,
+   "winMhalf": null,
+   "witnessEqualsMinM": true
+  },
+  "69": {
+   "admissibleClasses": [
+    {
+     "ncut5": 156,
+     "rho": [
+      19,
+      25
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 156,
+     "rho": [
+      19,
+      44
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 156,
+     "rho": [
+      25,
+      19
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 156,
+     "rho": [
+      25,
+      50
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 156,
+     "rho": [
+      44,
+      19
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 156,
+     "rho": [
+      44,
+      50
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 156,
+     "rho": [
+      50,
+      25
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 156,
+     "rho": [
+      50,
+      44
+     ],
+     "size": 5,
+     "types": []
+    }
+   ],
+   "cap": 30363125,
+   "firstAdmissible": 30363125,
+   "kind": "half",
+   "loophole": false,
+   "ncut5min": 156,
+   "ncut5minEqualsFirst": true,
+   "publishedFirst": 156,
+   "publishedWitness": 30363125,
+   "v2": 0,
+   "winMhalf": null,
+   "witnessEqualsMinM": true
+  },
+  "71": {
+   "admissibleClasses": [
+    {
+     "ncut5": 147,
+     "rho": [
+      0,
+      2
+     ],
+     "size": 5,
+     "types": [
+      "V"
+     ]
+    },
+    {
+     "ncut5": 147,
+     "rho": [
+      0,
+      69
+     ],
+     "size": 5,
+     "types": [
+      "V"
+     ]
+    },
+    {
+     "ncut5": 147,
+     "rho": [
+      2,
+      0
+     ],
+     "size": 5,
+     "types": [
+      "H"
+     ]
+    },
+    {
+     "ncut5": 147,
+     "rho": [
+      69,
+      0
+     ],
+     "size": 5,
+     "types": [
+      "H"
+     ]
+    }
+   ],
+   "cap": 28404025,
+   "firstAdmissible": 26884225,
+   "kind": "half",
+   "loophole": true,
+   "ncut5min": 147,
+   "ncut5minEqualsFirst": false,
+   "publishedFirst": 143,
+   "publishedWitness": 28404025,
+   "v2": 0,
+   "winMhalf": null,
+   "witnessEqualsMinM": false
+  },
+  "73": {
+   "admissibleClasses": [
+    {
+     "ncut5": 147,
+     "rho": [
+      0,
+      6
+     ],
+     "size": 6,
+     "types": [
+      "V"
+     ]
+    },
+    {
+     "ncut5": 147,
+     "rho": [
+      0,
+      67
+     ],
+     "size": 6,
+     "types": [
+      "V"
+     ]
+    },
+    {
+     "ncut5": 147,
+     "rho": [
+      6,
+      0
+     ],
+     "size": 6,
+     "types": [
+      "H"
+     ]
+    },
+    {
+     "ncut5": 147,
+     "rho": [
+      67,
+      0
+     ],
+     "size": 6,
+     "types": [
+      "H"
+     ]
+    }
+   ],
+   "cap": 29995225,
+   "firstAdmissible": 29995225,
+   "kind": "half",
+   "loophole": false,
+   "ncut5min": 147,
+   "ncut5minEqualsFirst": true,
+   "publishedFirst": 147,
+   "publishedWitness": 29995225,
+   "v2": 0,
+   "winMhalf": null,
+   "witnessEqualsMinM": true
+  },
+  "77": {
+   "admissibleClasses": [
+    {
+     "ncut5": 155,
+     "rho": [
+      0,
+      23
+     ],
+     "size": 6,
+     "types": [
+      "V"
+     ]
+    },
+    {
+     "ncut5": 155,
+     "rho": [
+      0,
+      54
+     ],
+     "size": 6,
+     "types": [
+      "V"
+     ]
+    },
+    {
+     "ncut5": 155,
+     "rho": [
+      23,
+      0
+     ],
+     "size": 6,
+     "types": [
+      "H"
+     ]
+    },
+    {
+     "ncut5": 155,
+     "rho": [
+      54,
+      0
+     ],
+     "size": 6,
+     "types": [
+      "H"
+     ]
+    }
+   ],
+   "cap": 51323185,
+   "firstAdmissible": 51323185,
+   "kind": "half",
+   "loophole": false,
+   "ncut5min": 155,
+   "ncut5minEqualsFirst": true,
+   "publishedFirst": 155,
+   "publishedWitness": 51323185,
+   "v2": 0,
+   "winMhalf": null,
+   "witnessEqualsMinM": true
+  },
+  "79": {
+   "admissibleClasses": [
+    {
+     "ncut5": 126,
+     "rho": [
+      9,
+      11
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 126,
+     "rho": [
+      9,
+      68
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 126,
+     "rho": [
+      11,
+      9
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 126,
+     "rho": [
+      11,
+      70
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 126,
+     "rho": [
+      68,
+      9
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 126,
+     "rho": [
+      68,
+      70
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 126,
+     "rho": [
+      70,
+      11
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 126,
+     "rho": [
+      70,
+      68
+     ],
+     "size": 5,
+     "types": []
+    }
+   ],
+   "cap": 28496845,
+   "firstAdmissible": 28496845,
+   "kind": "half",
+   "loophole": false,
+   "ncut5min": 126,
+   "ncut5minEqualsFirst": true,
+   "publishedFirst": 126,
+   "publishedWitness": 28496845,
+   "v2": 0,
+   "winMhalf": null,
+   "witnessEqualsMinM": true
+  },
+  "83": {
+   "admissibleClasses": [
+    {
+     "ncut5": 167,
+     "rho": [
+      0,
+      31
+     ],
+     "size": 6,
+     "types": [
+      "V"
+     ]
+    },
+    {
+     "ncut5": 167,
+     "rho": [
+      0,
+      52
+     ],
+     "size": 6,
+     "types": [
+      "V"
+     ]
+    },
+    {
+     "ncut5": 173,
+     "rho": [
+      6,
+      26
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 173,
+     "rho": [
+      6,
+      57
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 173,
+     "rho": [
+      26,
+      6
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 173,
+     "rho": [
+      26,
+      77
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 167,
+     "rho": [
+      31,
+      0
+     ],
+     "size": 6,
+     "types": [
+      "H"
+     ]
+    },
+    {
+     "ncut5": 167,
+     "rho": [
+      52,
+      0
+     ],
+     "size": 6,
+     "types": [
+      "H"
+     ]
+    },
+    {
+     "ncut5": 173,
+     "rho": [
+      57,
+      6
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 173,
+     "rho": [
+      57,
+      77
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 173,
+     "rho": [
+      77,
+      26
+     ],
+     "size": 5,
+     "types": []
+    },
+    {
+     "ncut5": 173,
+     "rho": [
+      77,
+      57
+     ],
+     "size": 5,
+     "types": []
+    }
+   ],
+   "cap": 62538325,
+   "firstAdmissible": 52145545,
+   "kind": "half",
+   "loophole": true,
+   "ncut5min": 167,
+   "ncut5minEqualsFirst": false,
+   "publishedFirst": 166,
+   "publishedWitness": 62538325,
+   "v2": 0,
+   "winMhalf": null,
+   "witnessEqualsMinM": false
+  }
+ },
+ "unsolved": [],
+ "walkedM_this_run": 7436264
+}
