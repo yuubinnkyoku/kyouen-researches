@@ -147,3 +147,38 @@ tier-4+（e>2e9・784軌道・sumE 2.1085e15）は未着手。e分布は
 推定1軌道あたり20-40秒で約2時間）。高域・whaleはcanon-slice65
 （DP計数駆動適応スライス）または構造的改善が先決。
 **11×11空盤は UNKNOWN 不変**。maxCircle(65)≤64 は open。
+
+
+## 第三者交叉検証（1200zセッション・並走・環境リセット越えの再現）
+
+1200z長期レーンセッションが1130z公刊resume証書から独立にtier-3 lowを完走
+（第一実行・12:47Z）した後、13:03Zの実行環境リセットでローカル全状態を喪失した。
+公刊blobのみから全再構築して再実行（13:40Z完走）した結果と本item（1215z）の
+出版値が完全一致したため、0315z/1100z慣例に従い第三者交叉検証として記録する
+（kit: research/experiments/circle-65-canon-grind-tier3low-xcheck-1200z-20261217/
+・README・MANIFEST-sha256・scripts 1・output 6）。
+
+1. **run65-out.jsonl byte-identical**: 1200z再実行ファイル（70,787行）のsha256
+   `7a261ffa972c300630485e0e928a3abd122884013414114272c871b0d211665b` が
+   本itemのREGENERABLE-sha256記載値と完全一致。246軌道の新規record
+   （leaves・nodes含む全フィールド）が両実行で同一。
+2. **compact3表全行同一**: 36,986/36,986行で {i,c,m,l} 完全一致
+   （valueDiffs 0・missing 0・extraClosedNotInPub 0）。
+3. **集計三方一致**: tier-3 lowの全集計値（sumClosed=386,683,887・
+   sumClosedMultSum=400,762,310・cyclic=0・sumLeaves=33,902,015,291・
+   sumNodes=114,131,338,230・byK・byH・zeroClosed=0）が
+   (a)リセット前第一実行（集計は喪失前に記録） (b)リセット後再実行
+   (c)本item公刊値 の3者で完全一致。2実行は窓境界が異なるため
+   （33/27/27/26/… vs 38/32/32/31/…）、窓分割に依存しない決定的再現性の実証。
+4. **独立選択スポット10/10**: canon-spot65t3x（本itemのcanon-spot65t3と選択基準が
+   独立: band両端 + h>1 strata + k4両端 + LCG4件）でリプレイ全フィールド一致10/10・
+   直接runCasePruned一致5/5（e≤1.3e9）。
+5. **決定性スポット3/3**: rep 1000/98822（h8軌道）/272591 ×2回がbyte-identical
+   （本itemのdet選択 1000/98300/272591 と別repを含む）。
+6. **resume証書の第三者実働検証**: 公刊compact3 + donerows=70,787 → 再構築
+   70,787行 → `--emax 2e9` attempted=0・budgetStop=false・集計完全一致。
+   回帰ゲート canon-validate66on65 1009/1009・allMatch true。
+
+なお本itemの出版後、1200zセッションは2e9-5e9バンド（tier-3 mid）のgrindを
+本addendum出版時点で継続中（次frontier rep 98118・e=2,091,459,040から）。
+11×11空盤は UNKNOWN 不変。maxCircle(65)≤64 は open。verdicts 不消費。
