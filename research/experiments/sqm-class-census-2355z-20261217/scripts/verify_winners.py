@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# verify_winners.py â INDEPENDENT verification of the square-M class census
+# verify_winners.py — INDEPENDENT verification of the square-M class census
 # (sqm_census.js). Oracle independence: no shared code with the JS census.
 #   reps of m^2 ......... brute x-scan with math.isqrt (no Gaussian factorization)
 #   class point sets ... direct circle scan over the circle's full x-range

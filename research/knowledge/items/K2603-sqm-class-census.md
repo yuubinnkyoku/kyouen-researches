@@ -1,6 +1,6 @@
 ---
 id: K2603
-title: "å¹³æ¹Mé¡ã»ã³ãµã¹ï¼å¨æ®å·®é¡ã»q0â[1,200]ã»Mâ¤2.5e9ã»ãªã¼ãã³4|Q 7åæ¯ã¯Mâ¤4e10ï¼: sqMin(q0) å®å¨è¡¨ã»å¹³ç­éå {7,8,17,30,31,40,49,120}ã»ãªã¼ãã³7åæ¯ã¸ã®åèªè¨¼ä¸çï¼168â¤337â¦200â¤1816ï¼ã»loophole å®éï¼164 gap 220ã»184 ã¯å¹³æ¹Mé¡ã¼ã­ï¼ã»K2573 è»¸ã»ã³ãµã¹ã®å®å¨åç¾ï¼3,608/140/21ï¼"
+title: "平方M類センサス（全残差類・q0∈[1,200]・M≤2.5e9・オープン4|Q 7分母はM≤4e10）: sqMin(q0) 完全表・平等集合 {7,8,17,30,31,40,49,120}・オープン7分母への初認証上界（168≤337…200≤1816）・loophole 定量（164 gap 220・184 は平方M類ゼロ）・K2573 軸センサスの完全再現（3,608/140/21）"
 kind: computation
 status: computed
 topics:
@@ -22,118 +22,118 @@ aliases:
 relations:
 - type: extends
   target: K2573
-  note: å¹³æ¹Mè»¸é¡ã»ã³ãµã¹ãå¨æ®å·®é¡ã»q0â[1,200]ã¸æ¡å¼µãè»¸ã»å¥æ°åã®å¶éã§åºçã»ã³ãµã¹ï¼3,608é¡/140å¤±æ/21ã«ã¼ãï¼ãç¬ç«å®è£ã§å®å¨åç¾
+  note: 平方M軸類センサスを全残差類・q0∈[1,200]へ拡張。軸・奇数域の制限で出版センサス（3,608類/140失敗/21ルート）を独立実装で完全再現
 - type: related
   target: K2597
-  note: 120 loophole ã®å¹³æ¹Mæé©æ§ï¼gap 0ï¼ã¨ 164 ã® gap å®éï¼220ï¼ãloophole 3 æ¬ã®å¹³æ¹Må´ã®å®å¨ãªå®é
+  note: 120 loophole の平方M最適性（gap 0）と 164 の gap 定量（220）。loophole 3 本の平方M側の完全な定量
 - type: related
   target: K2599
-  note: ãªã¼ãã³ã¿ã¼ã²ãã 168/176 ã¸ã®åèªè¨¼ä¸çï¼minM(168)â¤1,005,207,025ã»minM(176)â¤1,318,053,025ã»(4e8,1e9] ã«å¹³æ¹Mé¡ã¼ã­ï¼ã1945z ã¹ã©ãèµ°æ»ã®æ¬¡ãããåè£
+  note: オープンターゲット 168/176 への初認証上界（minM(168)≤1,005,207,025・minM(176)≤1,318,053,025・(4e8,1e9] に平方M類ゼロ）。1945z スラブ走査の次ヒット候補
 - type: related
   target: K2600
-  note: 4|q0 ã»ã³ãµã¹ [20,164] å®äºé ç®ã¸ã®è£å®: æ®ããªã¼ãã³ 7 åæ¯ {168,176,180,188,192,196,200} ã® first ä¸çãä¾çµ¦
+  note: 4|q0 センサス [20,164] 完了項目への補完: 残るオープン 7 分母 {168,176,180,188,192,196,200} の first 上界を供給
 - type: related
   target: K2572
-  note: strict-two off-by-one åä¾æ§é ã®å¹³æ¹Må¨æ®å·®é¡ã§ã®å®é
+  note: strict-two off-by-one 反例構造の平方M全残差類での定量
 - type: related
   target: K2575
-  note: q0â¡2 mod 4 å¸¯ [102,198] ã® sqMin æ¯è¼ãã¼ã¿ï¼å¨ 25 åæ¯ï¼
+  note: q0≡2 mod 4 帯 [102,198] の sqMin 比較データ（全 25 分母）
 artifacts:
 - path: research/experiments/sqm-class-census-2355z-20261217/README.md
   role: proof
-  note: ä¸»çµæ 7 ä»¶ã»type-c é¡æ è£é¡ã»ææ³ã»æ¤è¨¼é»æ± ã»own-bug 4 ä»¶éç¤ºã»ã¨ãã¹ãããã¯ç¶æ
+  note: 主結果 7 件・type-c 鏡映補題・手法・検証電池・own-bug 4 件開示・エピステミック状態
 - path: research/experiments/sqm-class-census-2355z-20261217/scripts/sqm_census.js
   role: verifier
-  note: ã¡ã¤ã³ã»ã³ãµã¹ï¼ã¬ã¦ã¹å æ°åè§£ repsã»r2 assertã»åºç minWindow5ã»K2573 ã¯ã­ã¹ãã§ãã¯åèµï¼
+  note: メインセンサス（ガウス因数分解 reps・r2 assert・出版 minWindow5・K2573 クロスチェック内蔵）
 - path: research/experiments/sqm-class-census-2355z-20261217/scripts/verify_winners.py
   role: verifier
-  note: ç¬ç« Python ãªã©ã¯ã«ï¼åç´æ¥æå¼ã»brute C(k,5) spanã»x-scan repsã»JS ã¨ã³ã¼ãå±æã¼ã­ã»failedChecks=0ï¼
+  note: 独立 Python オラクル（円直接掃引・brute C(k,5) span・x-scan reps・JS とコード共有ゼロ・failedChecks=0）
 - path: research/experiments/sqm-class-census-2355z-20261217/scripts/dump_classes.js
   role: verifier
-  note: æ¨æ¬ (q0,m) å¯¾ã®é¡è¡¨ãã³ãï¼Python æ¤è¨¼å¨ã®å¥åï¼
+  note: 標本 (q0,m) 対の類表ダンプ（Python 検証器の入力）
 - path: research/experiments/sqm-class-census-2355z-20261217/scripts/gen_pairs.py
   role: verifier
-  note: æ¨æ¬å¯¾çæï¼seed 20261217ã»æ±ºå®çã»åå© 153+ã©ã³ãã  300+ã¼ã­ããã 39,998ï¼
+  note: 標本対生成（seed 20261217・決定的・勝利 153+ランダム 300+ゼロヒット 39,998）
 - path: research/experiments/sqm-class-census-2355z-20261217/scripts/mutation_battery.sh
   role: verifier
-  note: å¤ç°é»æ±  4 ç¨®ï¼åå§æ§ãã£ã«ã¿é¤å»ã»span+1 ãªããã¤ã¯ã³ã»JS è² å°ä½ã»reps åçæï¼4/4 KILL
+  note: 変異電池 4 種（原始性フィルタ除去・span+1 オフバイワン・JS 負剰余・reps 半生成）4/4 KILL
 - path: research/experiments/sqm-class-census-2355z-20261217/outputs/census.json
   role: data
-  note: ä¸»åºåï¼200 åæ¯ã®åå©é¡å¨ç¹åã»K2573 ã¯ã­ã¹ãã§ãã¯ã»æ´åæ§æ¤æ»ã»M å¸¯å¥ãããæ°ï¼
+  note: 主出力（200 分母の勝利類全点列・K2573 クロスチェック・整合性検査・M 帯別ヒット数）
 - path: research/experiments/sqm-class-census-2355z-20261217/outputs/sqmin-table.json
   role: data
-  note: 200 åæ¯ã® sqMin/first/equality è¡¨ï¼èªè¨¼ M ç¯å²ä»ãï¼
+  note: 200 分母の sqMin/first/equality 表（認証 M 範囲付き）
 - path: research/experiments/sqm-class-census-2355z-20261217/outputs/analysis.json
   role: data
-  note: å¹³ç­ 8ã»ä¸ç 25ã»loophole å®éã»è»¸åè j æ§é ã»ä¸¦èµ°ã¬ã¼ã³æ¥ç¶
+  note: 平等 8・上界 25・loophole 定量・軸勝者 j 構造・並走レーン接続
 - path: research/experiments/sqm-class-census-2355z-20261217/outputs/class-dump.jsonl.0.part
   role: data
-  note: æ¨æ¬ 40,449 å¯¾ã®é¡è¡¨ï¼3 åå² 0/3ã»cat ã§å¾©åã»sha256 e5ff46dcâ¦ï¼
+  note: 標本 40,449 対の類表（3 分割 0/3・cat で復元・sha256 e5ff46dc…）
 - path: research/experiments/sqm-class-census-2355z-20261217/outputs/class-dump.jsonl.1.part
   role: data
-  note: 3 åå² 1/3
+  note: 3 分割 1/3
 - path: research/experiments/sqm-class-census-2355z-20261217/outputs/class-dump.jsonl.2.part
   role: data
-  note: 3 åå² 2/3
+  note: 3 分割 2/3
 - path: research/experiments/sqm-class-census-2355z-20261217/outputs/pairs.json
   role: data
-  note: æ¨æ¬å¯¾ãªã¹ãï¼543,663Bï¼
+  note: 標本対リスト（543,663B）
 - path: research/experiments/sqm-class-census-2355z-20261217/outputs/verify-output.txt
   role: verification
-  note: ç¬ç« Python æ¤è¨¼ã­ã°ï¼A1 707 åå©ã»A2 906 é¡ã»A3 ã¼ã­ãããç¬ç«ç¢ºèªã»B ã¢ã³ã«ã¼ã»C 21 ã«ã¼ãã»failedChecks=0ï¼
+  note: 独立 Python 検証ログ（A1 707 勝利・A2 906 類・A3 ゼロヒット独立確認・B アンカー・C 21 ルート・failedChecks=0）
 - path: research/experiments/sqm-class-census-2355z-20261217/outputs/determinism.txt
   role: verification
-  note: 2 åå®è¡ã® census.json ã elapsedMs ä»¥å¤ byte-identicalï¼sha256 ä¸è´ï¼
+  note: 2 回実行の census.json が elapsedMs 以外 byte-identical（sha256 一致）
 - path: research/experiments/sqm-class-census-2355z-20261217/outputs/mut-battery-output.txt
   role: verification
-  note: å¤ç°é»æ±  4/4 KILLã»ç¡å¤ç°å¯¾ç§åæ ¼
+  note: 変異電池 4/4 KILL・無変異対照合格
 - path: research/experiments/sqm-class-census-2355z-20261217/outputs/run-summary.txt
   role: data
-  note: æ¬çªå®è¡ãµããªã¼ï¼3 åç®å®è¡ã»åå®¹ã¯ 1ã»2 åç®ã¨åä¸ï¼
+  note: 本番実行サマリー（3 回目実行・内容は 1・2 回目と同一）
 - path: research/experiments/sqm-class-census-2355z-20261217/MANIFEST-sha256
   role: manifest
-  note: å¨ 18 ãã¡ã¤ã«ã® SHA-256 + å¾©åæç¤º
-scope: sqMin(q0) ã®åå¤ã¯æç¤º M ç¯å²ï¼2.5e9ã»ãªã¼ãã³ 7 åæ¯ã®ã¿ 4e10ï¼ã§ã®å®å¨æéåæã«ããç¢ºå®å¤ãfirst(q0) ã®ä¸çã¯æ¬é ç®ã§ã¯ä¸»å¼µããªãï¼ä¸çã®ã¿ï¼ãå¹³ç­éåã»loophole å®éã»ã¼ã­å¹³æ¹Mé¡ã®è¨æã¯ãã¹ã¦ä¸è¨ M ç¯å²åãj æ§é ã»D4 è»éã¯æéè¦³å¯ãtype-c é¡æ è£é¡ã¯è¨¼ææ¸ã¿ï¼3 è¡ï¼ã11Ã11 ç©ºç¤ã¯ UNKNOWN ä¸å¤ã»verdicts ä¸æ¶è²»
+  note: 全 18 ファイルの SHA-256 + 復元指示
+scope: sqMin(q0) の各値は明示 M 篃囲（2.5e9・オープン 7 分母のみ 4e10）での完全有限列挙による確定値。first(q0) の下界は本項目では主張しない（上界のみ）。平等集合・loophole 定量・ゼロ平方M類の言明はすべて上記 M 範囲内。j 構造・D4 軌道は有限観察。type-c 鏡映補題は証明済み（3 行）。11×11 空盤は UNKNOWN 不変・verdicts 不消費
 evidence: square_M_class_census_all_residue_classes_q0_1_200_m_le_50000_deep_200000_open_targets_447632_primitive_classes_sqMin_table_200_denominators_sqMin_ge_first_zero_violations_equality_set_7_8_17_30_31_40_49_120_six_new_first_certified_upper_bounds_168_337_176_353_180_811_188_1223_192_917_196_1391_200_1816_minM_168_le_1005207025_minM_176_le_1318053025_no_square_M_class_in_4e8_1e9_for_168_176_25_first_published_upper_bounds_18_odd_101_199_loophole_quantified_120_gap_0_164_gap_220_184_zero_square_M_classes_below_2p5e9_21_denominators_known_first_zero_square_M_K2573_cross_check_3608_classes_140_failures_21_roots_field_identical_independent_implementation_2i_orbit_failure_preservation_confirmed_anchors_q120_19729_pts_match_q30_901_pts_match_q3_205_root_match_independent_python_oracle_circle_direct_scan_brute_C_k_5_span_707_winners_906_sample_classes_1956_zerohit_classes_all_match_zerohit_independently_confirmed_q0_168_176_m_le_20000_determinism_two_runs_sha256_identical_mutation_battery_4_over_4_KILL_primfilter_offbyone_jsnegmod_halfreps
 ---
 
-# å¹³æ¹Mé¡ã»ã³ãµã¹ â sqMin(q0) è¡¨ã»å¹³ç­éåã»ãªã¼ãã³ã¿ã¼ã²ããä¸çï¼2355zï¼
+# 平方M類センサス — sqMin(q0) 表・平等集合・オープンターゲット上界（2355z）
 
-## ä¸»çµæ
+## 主結果
 
-1. **sqMin(q0) å®å¨è¡¨ï¼200 åæ¯ï¼**: å¹³æ¹Mé¡ï¼M=mÂ²ï¼ã®å¨æ®å·®é¡ w0 â [0,q0)Â²
-   ã q0 â [1,200]ã»m â¤ 50000ï¼M â¤ 2.5e9ï¼ã§å®å¨åæï¼447,632 åå§ â¥5 é¡ï¼ã
-   ãªã¼ãã³ 4|Q 7 åæ¯ {168,176,180,188,192,196,200} ã¯ m â¤ 200000
-   ï¼M â¤ 4e10ï¼ã¾ã§å»¶é·ãå¨æ¢ç¥ first ã«å¯¾ã **sqMin â¥ firstï¼éåã¼ã­ï¼**ã
-2. **å¹³ç­éå {7,8,17,30,31,40,49,120}**: first ãå¹³æ¹Mé¨åæã ãã§éæå¯è½ãª
-   åæ¯ã30ã»120 ã¯æ¢ç¥ã**7,8,17,31,40,49 ãæ°è¦**ï¼m=65,65,325,1025,1769,2501ã»
-   ãã¹ã¦ size-5 è»¸é¡ã»D4 è»é 1 æ¬ï¼ã
-3. **ãªã¼ãã³ 7 åæ¯ã¸ã®åã®èªè¨¼æ¸ã¿ first ä¸ç**: 168â¤337ã»176â¤353ã»180â¤811ã»
-   188â¤1223ã»192â¤917ã»196â¤1391ã»200â¤1816ï¼witness ä»ãã»ç¬ç«æ¤è¨¼æ¸ã¿ï¼ã
-   **minM(168) â¤ 1,005,207,025ã»minM(176) â¤ 1,318,053,025**ï¼1945z ã¹ã©ã
-   (4e8,2e9] åã»(4e8,1e9] ã«å¹³æ¹Mé¡ã¼ã­ â ã¹ã©ãèµ°æ»ã®æ¬¡ãããåè£ï¼ã
-   q0=200 ã®åè w0=(185,32) ã¯**éè»¸**ï¼åè¦³å¯ï¼ã
-4. **25 åæ¯ã¸ã®åã® first ä¸ç**ï¼å¥æ° 101..199 ã® 18 åæ¯ãå«ãï¼ã
-5. **loophole å®é**: 120 gap 0ã»164 gap 220ï¼å¹³æ¹Mæå° 411 @ m=34465ï¼ã»
-   184 ã¯ M â¤ 2.5e9 ã§å¹³æ¹Mé¡ã¼ã­ãããã« 21 åæ¯ã§ãfirst æ¢ç¥ã»
-   M â¤ 2.5e9 ã«å¹³æ¹Mé¡ã¼ã­ããèªè¨¼ã
-6. **K2573 å®å¨åç¾**: è»¸é¡ã»å¥æ° q0â[3,99]ã»mâ¤3162 å¶éã§åºçã»ã³ãµã¹ã¨
-   3,608 é¡ã»140 å¤±æã»21 ã«ã¼ãå®å¨ä¸è´ï¼ç¬ç«å®è£ï¼ã2i è»éæ©æ§
-   ï¼(q0,m,w0)â(q0,2m,2iÂ·w0) ã n=d+1 ãä¿å­ã»å¨å¤±æã¯å¥æ° m ã«ã¼ãã¸å¸°çï¼
-   ãå¨å¤±æã«ã¤ãã¦ç¢ºèªã
+1. **sqMin(q0) 完全表（200 分母）**: 平方M類（M=m²）の全残差類 w0 ∈ [0,q0)²
+   を q0 ∈ [1,200]・m ≤ 50000（M ≤ 2.5e9）で完全列挙（447,632 原始 ≥5 類）。
+   オープン 4|Q 7 分母 {168,176,180,188,192,196,200} は m ≤ 200000
+   （M ≤ 4e10）まで延長。全既知 first に対し **sqMin ≥ first（違反ゼロ）**。
+2. **平等集合 {7,8,17,30,31,40,49,120}**: first が平方M部分族だけで達成可能な
+   分母。30・120 は既知、**7,8,17,31,40,49 が新規**（m=65,65,325,1025,1769,2501・
+   すべて size-5 軸類・D4 軌道 1 本）。
+3. **オープン 7 分母への初の認証済み first 上界**: 168≤337・176≤353・180≤811・
+   188≤1223・192≤917・196≤1391・200≤1816（witness 付き・独立検証済み）。
+   **minM(168) ≤ 1,005,207,025・minM(176) ≤ 1,318,053,025**（1945z スラブ
+   (4e8,2e9] 内・(4e8,1e9] に平方M類ゼロ → スラブ走査の次ヒット候補）。
+   q0=200 の勝者 w0=(185,32) は**非軸**（初観察）。
+4. **25 分母への初の first 上界**（奇数 101..199 の 18 分母を含む）。
+5. **loophole 定量**: 120 gap 0・164 gap 220（平方M最小 411 @ m=34465）・
+   184 は M ≤ 2.5e9 で平方M類ゼロ。さらに 21 分母で「first 既知・
+   M ≤ 2.5e9 に平方M類ゼロ」を認証。
+6. **K2573 完全再現**: 軸類・奇数 q0∈[3,99]・m≤3162 制限で出版センサスと
+   3,608 類・140 失敗・21 ルート完全一致（独立実装）。2i 軌道機構
+   （(q0,m,w0)→(q0,2m,2i·w0) が n=d+1 を保存・全失敗は奇数 m ルートへ帰着）
+   を全失敗について確認。
 
-## æ¤è¨¼
+## 検証
 
-ã¢ã³ã«ã¼ 3 ç¨®ï¼q120: åºç witness ç¹å+shift(0,â164) éåä¸è´ã»q30: åºç
-q30-s60 config+shift(0,â30) ä¸è´ã»q3: K2573 ã«ã¼ãè¡¨ä¸è´ï¼ã»K2573 ã¯ã­ã¹ãã§ãã¯
-å®å¨ä¸è´ã»ç¬ç« Python ãªã©ã¯ã«ï¼åç´æ¥æå¼+brute spanã»JS ã¨ã³ã¼ãå±æã¼ã­ï¼:
-707 åå©é¡å¨æ¤è¨¼ã»æ¨æ¬ 906 é¡å¨ä¸è´ã»ã¼ã­ãããï¼168/176ã»Mâ¤4e8ï¼ç¬ç«ç¢ºèªã»
-21 ã«ã¼ãåå°åºã»failedChecks=0ãæ±ºå®æ§ï¼2 åå®è¡ sha256 ä¸è´ï¼ã»å¤ç°é»æ± 
-4/4 KILLï¼åå§æ§ãã£ã«ã¿é¤å»ã»span+1ã»JS è² å°ä½ã»reps åçæï¼ã
+アンカー 3 種（q120: 出版 witness 点列+shift(0,−164) 集合一致・q30: 出版
+q30-s60 config+shift(0,−30) 一致・q3: K2573 ルート表一致）・K2573 クロスチェック
+完全一致・独立 Python オラクル（円直接掃引+brute span・JS とコード共有ゼロ）:
+707 勝利類全検証・標本 906 類全一致・ゼロヒット（168/176・M≤4e8）独立確認・
+21 ルート再導出・failedChecks=0。決定性（2 回実行 sha256 一致）・変異電池
+4/4 KILL（原始性フィルタ除去・span+1・JS 負剰余・reps 半生成）。
 
-## ã¨ãã¹ãããã¯ç¶æ
+## エピステミック状態
 
-sqMin å¤ã¯æç¤º M ç¯å²ã®å®å¨æéåæ«ã«ããç¢ºå®ãfirst ä¸çã¯ä¸»å¼µå¤ã
-type-c é¡æ è£é¡ï¼w0=(0,b) é¡ã®ç¹éåã¯ x é¡æ å¯¾ç§°ï¼ã¯è¨¼ææ¸ã¿ãj æ§é ã»
-D4 è»éã¯æéè¦³å¯ã11Ã11 ç©ºç¤ã¯ UNKNOWN ä¸å¤ã»verdicts ä¸æ¶è²»ã»
-check.py/build.py æªå®æ½ï¼repo checkout ãªãã»æ£ä¾éç¤ºï¼ã
+sqMin 値は明示 M 範囲の完全有限列挫による確定。first 下界は主張外。
+type-c 鏡映補題（w0=(0,b) 類の点集合は x 鏡映対称）は証明済み。j 構造・
+D4 軌道は有限観察。11×11 空盤は UNKNOWN 不変・verdicts 不消費・
+check.py/build.py 未実施（repo checkout なし・慣例開示）。

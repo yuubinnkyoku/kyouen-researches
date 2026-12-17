@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# mutation_battery.sh â inject 4 single-line mutations into sqm_census.js, run each
+# mutation_battery.sh — inject 4 single-line mutations into sqm_census.js, run each
 # on a reduced domain, and require EVERY mutation to be KILLED (anchor failure,
 # cross-check failure, consistency violation, or crash). A surviving mutation
 # means the battery is too weak.
@@ -24,14 +24,14 @@ run_mut () {
   elif ! grep -q '"elapsedMs"' "$dir.out"; then
     echo "KILLED (crash / assert fired)"; pass=$((pass+1))
   else
-    echo "SURVIVED â BATTERY TOO WEAK"; fail=$((fail+1))
+    echo "SURVIVED — BATTERY TOO WEAK"; fail=$((fail+1))
   fi
 }
 
 # baseline (unmutated) must PASS on the same domain
 env $DOM OUTDIR=outputs-mut-base node $SRC > outputs-mut-base.out 2>&1
 if grep -q "ptsMatch\": false\|bestEqualsFirst\": false\|winnerFound\": false" outputs-mut-base.out; then
-  echo "BASELINE FAILED â abort"; exit 2
+  echo "BASELINE FAILED — abort"; exit 2
 fi
 echo "--- baseline: anchors pass on reduced domain ---"
 

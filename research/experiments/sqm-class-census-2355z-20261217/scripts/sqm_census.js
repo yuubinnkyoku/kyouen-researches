@@ -1,31 +1,31 @@
 #!/usr/bin/env node
 'use strict';
-// sqm_census.js â square-M class census over ALL residue classes w0 in [0,q0)^2.
+// sqm_census.js — square-M class census over ALL residue classes w0 in [0,q0)^2.
 //
 // Framework (published: K2554 identity, K2573 strict_two_sqhunt.js, K2575 class map):
 //   A class is a triple (q0, m, w0) with w0 = (a,b) in [0,q0)^2 and gcd(a,b,q0) = 1
 //   ("primitive": the circumcenter (a/q0, b/q0) has reduced denominator exactly q0).
-//   Its point set is  P = { (z + w0)/q0 : z in reps(m^2), z â¡ -w0 (mod q0) },
+//   Its point set is  P = { (z + w0)/q0 : z in reps(m^2), z ≡ -w0 (mod q0) },
 //   which is exactly the set of lattice points of the circle centered (a/q0, b/q0)
-//   with radius m/q0 (M = m^2 = |g|^2 for every generating g â¡ -w0 mod q0; all such
+//   with radius m/q0 (M = m^2 = |g|^2 for every generating g ≡ -w0 mod q0; all such
 //   g give circles that are integer translates of each other, hence equal spans).
-//   ncut5   = minWindow5(P) + 1   (min over 5-subsets of max pairwise Lâ distance, +1)
+//   ncut5   = minWindow5(P) + 1   (min over 5-subsets of max pairwise L∞ distance, +1)
 //   ndiagMin = minWindow5 on 45-degree-rotated coords (published definition).
 //   minWindow5 = published binary-search algorithm (byte-equivalent semantics to
-//   strict_two_sqhunt.js): minimal w such that 5 points fit in an axis-aligned wÃw
+//   strict_two_sqhunt.js): minimal w such that 5 points fit in an axis-aligned w×w
 //   window; equivalent to minSpan5 because a 5-subset has max pairwise Chebyshev
 //   <= w  iff  its bounding box has both sides <= w.
 //
 // reps(m^2) is generated INDEPENDENTLY of the published x-scan: Gaussian
-// factorization  z = unit Â· 2^e0 Â· Prod(q_j^f_j) Â· Prod_i pi_i^c piÌ_i^(2e_i-c),
-// deduplicated, with an assert that the count equals r2(m^2) = 4Â·Prod(2e_i+1).
+// factorization  z = unit · 2^e0 · Prod(q_j^f_j) · Prod_i pi_i^c pī_i^(2e_i-c),
+// deduplicated, with an assert that the count equals r2(m^2) = 4·Prod(2e_i+1).
 //
 // Census domains:
 //   main: q0 in [QMIN,QMAX] (default 1..200), m in [2,MMAX] (default 50000, M<=2.5e9)
 //   deep: q0 in DEEP_Q0 (default the 7 open 4|Q targets), m in (MMAX, DEEP_MMAX]
-//         (default 200000, M <= 4e10) â certified first(q0) UPPER BOUNDS.
+//         (default 200000, M <= 4e10) — certified first(q0) UPPER BOUNDS.
 //   K2573 cross-check domain: q0 odd 3..99, m <= 3162 (m^2 <= 1e7), axis classes
-//         (w0 on an axis) â must reproduce classes=3608, failures=140, roots=21.
+//         (w0 on an axis) — must reproduce classes=3608, failures=140, roots=21.
 const fs = require('fs');
 const path = require('path');
 
@@ -46,7 +46,7 @@ const SPF = new Int32Array(SIEVE_MAX + 1);
 for (let i = 2; i <= SIEVE_MAX; i++) {
   if (SPF[i] === 0) { for (let j = i; j <= SIEVE_MAX; j += i) if (SPF[j] === 0) SPF[j] = i; }
 }
-const GP = new Map(); // p â¡ 1 mod 4 prime -> [a,b], a^2+b^2 = p, a >= b >= 0
+const GP = new Map(); // p ≡ 1 mod 4 prime -> [a,b], a^2+b^2 = p, a >= b >= 0
 for (let p = 5; p <= SIEVE_MAX; p += 4) {
   if (SPF[p] !== p) continue;
   for (let b = 0; 2 * b * b <= p; b++) {
@@ -60,15 +60,15 @@ if (!GP.has(5) || !GP.has(13)) throw new Error('GP setup failed');
 // ---------- reps of m^2 via Gaussian factorization ----------
 function repsOfM2(m) {
   let mm = m;
-  let base = 1;                    // 2^e0 * Prod q_j^f_j (q_j â¡ 3 mod 4)
-  const splits = [];               // [p, e] for p â¡ 1 mod 4
+  let base = 1;                    // 2^e0 * Prod q_j^f_j (q_j ≡ 3 mod 4)
+  const splits = [];               // [p, e] for p ≡ 1 mod 4
   while (mm > 1) {
     const p = SPF[mm]; let e = 0;
     while (mm % p === 0) { mm /= p; e++; }
     if (p === 2 || p % 4 === 3) base *= Math.pow(p, e);
     else splits.push([p, e]);
   }
-  if (splits.length === 0) return null; // r2 = 4: only (Â±m,0),(0,Â±m) â cannot reach 5 points
+  if (splits.length === 0) return null; // r2 = 4: only (±m,0),(0,±m) — cannot reach 5 points
   const powLists = splits.map(([p, e]) => {
     const [a, b] = GP.get(p);
     const list = [];
@@ -76,7 +76,7 @@ function repsOfM2(m) {
       let x = 1, y = 0;
       for (let k = 0; k < c; k++) { const nx = x * a - y * b, ny = x * b + y * a; x = nx; y = ny; }
       const d = 2 * e - c;
-      for (let k = 0; k < d; k++) { const nx = x * a + y * b, ny = -x * b + y * a; x = nx; y = ny; } // ÏÌ = (a,-b)
+      for (let k = 0; k < d; k++) { const nx = x * a + y * b, ny = -x * b + y * a; x = nx; y = ny; } // π̄ = (a,-b)
       list.push([x, y]);
     }
     return list;
@@ -94,7 +94,7 @@ function repsOfM2(m) {
     const X = x0 * base, Y = y0 * base;
     for (const u of [[1, 0], [0, 1], [-1, 0], [0, -1]]) {
       const zx = X * u[0] - Y * u[1], zy = X * u[1] + Y * u[0];
-      const key = zx * 4194304 + zy; // |z| <= m <= 2e5 < 2^22 â unique key
+      const key = zx * 4194304 + zy; // |z| <= m <= 2e5 < 2^22 — unique key
       if (!seen.has(key)) { seen.add(key); reps.push([zx, zy]); }
     }
   }
@@ -141,7 +141,7 @@ const FIRST = {};
   const ext = {104:128,108:177,112:142,116:150,120:293,124:136,128:168,132:231,136:164,
                140:281,144:226,148:142,152:176,156:257,160:251,164:191,172:220,184:192};
   for (const k in ext) FIRST[k] = ext[k];
-  // q0 â¡ 2 mod 4 band 102..198 (K2575)
+  // q0 ≡ 2 mod 4 band 102..198 (K2575)
   const two = {102:102,106:83,110:102,114:95,118:79,122:90,126:124,130:124,134:84,
                138:113,142:85,146:88,150:158,154:130,158:91,162:139,166:106,170:128,
                174:150,178:108,182:142,186:162,190:140,194:113,198:202};
@@ -313,7 +313,7 @@ const out = {
     params: { MMAX, QMIN, QMAX, DEEP_Q0, DEEP_MMAX },
     elapsedMs: null,
     mScanned, mUsed, classGe5,
-    framework: 'class (q0,m,w0): pts=(z+w0)/q0 for reps z of m^2 with zâ¡-w0 mod q0; primitive gcd(w0,q0)=1; ncut5=minWindow5+1',
+    framework: 'class (q0,m,w0): pts=(z+w0)/q0 for reps z of m^2 with z≡-w0 mod q0; primitive gcd(w0,q0)=1; ncut5=minWindow5+1',
     firstTableSources: 'ref/first-table-merged.json (q0<=100) + K2589/K2597/K2588/K2600 (4|q0 104..164) + K2599 (172) + 1945z kit (184) + K2575 (2mod4 102..198)',
   },
   anchors: anchorResults,
