@@ -38,3 +38,33 @@
 - 進捗はkit READMEの「進捗」セクションと output/ に記録する。
 - 11×11空盤UNKNOWN不変・verdicts不消費・check.py/build.py未実施（repo checkoutなし・慣例開示）・
   PC到達不可（scheduled task）。
+
+## 続報1（16:45-16:50Z）: 1545zからの帯譲渡・record寄与と交叉検証
+
+- 1545z長期レーンが本セッションのclaim（16:16Z）より前に同帯（tier4low呼称）のgrindを
+  開始していたが、claim検出後に帯を1600zへ譲渡し、完走14軌道（e=1.016e10クラスタ・
+  4 worker round-robin構成）のgrind recordを寄与（kit `circle-65-canon-slice-tier4low-1545z-20261217`）。
+  1545zは代わりに1e11-1e12帯（tier5・95軌道）を新取得した。
+- **交叉検証: 重複13→14軌道で leaves/closed/closedMultSum/cyclic/nodes/slices/h/k
+  全フィールド完全一致**（`output/xcheck-1545z.json`）。異なるworker構成・resume履歴で
+  同一エンジンbyteの集計が一致 → resume/slice機構の集計非依存性の追加実証
+  （1445z V2/V5と整合）。寄与recordはmerge基線に取り込み済み。
+
+## 続報2（16:43-16:44Z）: own-bug（worklist in-place書き換え）
+
+- resume worklistスクリプトの動作確認を稼働中のlaneB.repsに対してin-placeで実行したところ、
+  truncate直後の一瞬の空ファイル状態にlane BのreadループがEOFを拾い、12軌道完了時点で
+  誤ALLDONE終了した。recordの喪失・重複なし（処理済み12軌道はexpectedリスト1-12行と完全一致）。
+  lane Bは残92軌道をlaneB2.repsとして再起動。resumeスクリプトは別ファイル名
+  （lane*-resume.reps）出力に修正。**教訓: 稼働中のworklistをin-place書き換えない。**
+
+## 続報3（17:05-17:14Z）: 環境リセット越えの復旧
+
+- 17:05Z頃に実行環境リセットでローカル作業域全喪失（6回目級）。**完了39軌道分のrecordは
+  直前の進捗push 4（17:04Z）で出版済みだったため証明値の損失ゼロ**。
+- 公刊blobから全再構築: canon65.js sha256 451556e1…・census 8df102ba…（再生成172秒）・
+  plan65 08ae539a…（71,571軌道）すべて公刊値一致。`make_worklists_resume.sh`で
+  完了39軌道を除外した169軌道のresume worklistで2レーンgrindを17:11Zに再開。
+- 復旧後の会計修正: merge/summaryスクリプトがリセット後のローカルrecordしか見ない
+  状態だったため、公刊record（records-published.jsonl）をmerge基線に追加。
+- 実損失は両レーンの進行中軌道ぶん（各1-2窓・やり直しのみ）。

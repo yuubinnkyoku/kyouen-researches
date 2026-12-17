@@ -72,3 +72,11 @@
   証明値・resumeには影響しないが、1500zレーンのrecord再出版を推奨する。
   1430z kitの1MB級ファイル（whale-96597.jsonl 1,096,424B等）は完全出版されており、
   push_files自体は~1MBまで受け付けることを示す（read側の制限のみ）。
+
+## 第4回push（17:44Z）: 進捗3.40%/2.54%・クラスタ構造の出版
+
+- 269412 doneCfrac 3.40%（11 done slices・closed=73,220,171・cyclic 0・不変式OK・約9.6e7 c/s）。
+- 269414 doneCfrac 2.54%（9 done slices・closed=56,339,961・cyclic 0・不変式OK・約7.5e7 c/s）。
+- whale帯46軌道のsame-eクラスタ分解（31クラスタ）を output/whale-clusters.tsv として出版。
+  cluster 5（269410/12/14/16）で3軌道のDP分割木一致（431/431）を確認済み。
+  READMEに次回セッションへのresume手順と269416（cluster 5残り・未主張）を明記。
