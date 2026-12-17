@@ -1,7 +1,7 @@
-// band_summary.js : aggregate completed band records (lanes + 1545z contribution) + invariants
+// band_summary.js : aggregate completed band records (published + lanes + 1545z contribution) + invariants
 const fs = require('fs');
 let recs = [];
-for (const f of ['records-laneA.jsonl','records-laneB.jsonl','tier4low-1545z-records.jsonl']) {
+for (const f of ['records-published.jsonl','records-laneA.jsonl','records-laneB.jsonl','tier4low-1545z-records.jsonl']) {
   if (!fs.existsSync(f)) continue;
   for (const line of fs.readFileSync(f,'utf8').split('\n')) {
     const t = line.trim(); if (!t) continue;
