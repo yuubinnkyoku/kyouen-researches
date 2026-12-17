@@ -45,6 +45,9 @@ MUTANTS = [
     ("singular test uses any of the partials instead of all", "census.py",
      "        if all(eval_terms(F, p, pt) == F.zero for p in ps):",
      "        if any(eval_terms(F, p, pt) == F.zero for p in ps):"),
+    ("the F_2 general-position test drops the conic condition", "census.py",
+     "            if shapes.conic_det(F, ps) != 0:\n                gp += 1",
+     "            gp += 1"),
 ]
 
 

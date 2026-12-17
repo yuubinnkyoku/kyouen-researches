@@ -1,7 +1,7 @@
 {
  "control_passed": true,
- "count": 12,
- "killed": 12,
+ "count": 13,
+ "killed": 13,
  "mutants": [
   {
    "detail": "ERROR: test_t_equals_fixed_plus_one (test_sixer.CharacterTests.test_t_equals_fixed_plus_one)",
@@ -34,7 +34,7 @@
    "verdict": "killed"
   },
   {
-   "detail": "ERROR: test_certified_traces_are_the_six_traces (test_sixer.OrbitCertificateTests.test_certified_traces_are_the_six_traces)",
+   "detail": "ERROR: setUpClass (test_sixer.F2SixerTableTests)",
    "name": "Frobenius exponent uses the extension field order",
    "verdict": "killed"
   },
@@ -61,6 +61,11 @@
   {
    "detail": "FAIL: test_no_singular_point_of_the_witness_up_to_F16 (test_sixer.CensusTests.test_no_singular_point_of_the_witness_up_to_F16)",
    "name": "singular test uses any of the partials instead of all",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_the_4_2_type_has_no_general_position (test_sixer.F2SixerTableTests.test_the_4_2_type_has_no_general_position)",
+   "name": "the F_2 general-position test drops the conic condition",
    "verdict": "killed"
   }
  ],
