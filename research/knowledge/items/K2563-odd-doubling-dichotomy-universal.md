@@ -13,7 +13,7 @@ aliases:
 - universal theorem: for every odd q0 >= 3, first(2q0) <= first(q0) - 1 < first(q0); with the published values first(2)=4 < 5=first(1) this closes the odd-side doubling dichotomy for all odd q0 >= 1, resolving the conjecture left in K2557 (finite 25/25 observation, "universal form is a conjecture")
 - proof chain: TWO (optimal witness M can be taken odd, self-contained: even-M classes are strictly improved by the (1+i)/2-reduction, using ncut5(C) = ndiagMin(C1)+1 >= ncut5(C1)) + L1 (uniform parity of class points, E/O decided by par(x(w0)+y(w0))) + L2 (doubling map: the image is ALWAYS a single primitive class of 2M mod 2q0, D = S(C) or S(C)-(1/2,1/2), |D|=|C| — no "choice of sub-class" is needed, correcting K2561 next-task-3) + L3 (ncut5(D) = ndiagMin(C)/2+1) + L4 (ndiagMin(C) <= 2*ncut5(C)-4) + K2554 identity at 2q0
 - L4 proof core: the only tight case (span-optimal 5-subset with square bbox and a diagonal corner pair) forces m even, the reflection rho(x,y)=(c-y,c-x) to preserve the class, at most one fixed point (q0>=3), |INT|=3 by window counting, hence a fixed point p* exists on the axis, the circle equation at p* gives tau in Q, and tau=A/B ends in contradiction either way: A odd => center denominator 2B even (q0 must be odd), A even => M = 2A'^2 - 2mA'B + m^2B^2 is even (M must be odd)
-- machine verification: L4 statement verified on 125,888 wide-scan classes (odd q0=3..33, odd M<=1e6) plus all 444 classes of the 49 published witnesses (q0=3..99) with zero violations (minimum slack 4, i.e. ndiagMin <= 2n-8 on all data); the tight case realized 0 times among 86,880 square span-optimal subsets; direct circle-geometry enumeration (1,916 circles through (0,0),(m,m), m even 4..40, any rational center with denominator <=48) finds 22 L4 violations and 234 tight-case realizations, ALL with center denominator <= 2 and even M — exactly the range excluded by the hypotheses and by the proof's kill
+- machine verification: L4 statement verified on 125,888 wide-scan classes (odd q0=3..33, odd M<=1e6) plus all 444 classes of the 49 published witnesses (q0=3..99) with zero violations of ndiagMin <= 2ncut5-4 (0730z erratum: the wide-scan minimum slack is 0, realized at M=883745 — L4 is tight; the "minimum slack 4" of the original text held only on the small scan M<=20000 and the witness set, see erratum section and K2567); the tight case realized 0 times among 86,880 square span-optimal subsets; direct circle-geometry enumeration (1,916 circles through (0,0),(m,m), m even 4..40, any rational center with denominator <=48) finds 22 L4 violations and 234 tight-case realizations, ALL with center denominator <= 2 and even M — exactly the range excluded by the hypotheses and by the proof's kill
 relations:
 - type: depends_on
   target: K2554
@@ -30,6 +30,12 @@ relations:
 - type: verifies
   target: K2543
   note: 類=円∩Z² という同一視（剰余類対応）を 126,332 類（広域走査 125,888 + witness 444）の機械検証で再確認
+- type: related
+  target: K2567
+  note: 0730z erratum・次課題2の確定判定は同項に移管（類レベル −8/−6 は反例で偽・L4 はタイト・最適類版は全データで成立）
+- type: related
+  target: K2568
+  note: L3 を代入した倍化スラック恒等式 slack = 2(ncut5(C)−ncut5(S(C))−1) が同項で全 M に拡張・機械検証済み
 artifacts:
 - path: research/experiments/doubling-dichotomy-proof-0530z-20261217/README.md
   role: proof
@@ -120,9 +126,11 @@ K2557 が q0 ≤ 50 の認証値 25/25 で観測し「全称形は予想」と�
   交代した別アルゴリズムで 18 witness を交叉照合（数値完全一致）+ 
   340 類全合格。非最適類も含めた ncut5D の全類最小も記録
   （q0 = 9, 13, 19 では非最適類が first(2q0) をちょうど達成）。
-- **L4 広域**: 125,888 類で ndiagMin ≤ 2n−4 を直接検証・違反 0
-  （最小 slack 4）。困難ケース（正方形 span 最適 + 対角コーナー対）は
+- **L4 広域**: 125,888 類で ndiagMin ≤ 2n−4 を直接検証・違反 0。
+  困難ケース（正方形 span 最適 + 対角コーナー対）は
   86,880 個の正方形 span 最適部分集合中 0 件。
+  （0730z erratum: 当時の「最小 slack 4」は小走査の値の取り違え。
+  広域走査の最小 slack は 0（M=883745 で L4 等号）。下記 erratum 参照。）
 - **円幾何直接全列挙**: (0,0),(m,m) を通る 1,916 円
   （m 偶 4..40・中心分母 ≤ 48）で L4 違反 22 件・困難ケース 234 件が
   **すべて中心分母 ≤ 2（q0 ∈ {1,2}）かつ M 偶数**。
@@ -130,6 +138,27 @@ K2557 が q0 ≤ 50 の認証値 25/25 で観測し「全称形は予想」と�
 - **変異テスト**: パリティ分岐反転・(1/2,1/2) シフト除去・
   L3 の +1 除去・w0'' 成分交換の 4 変異がすべて KILL。
 - **決定性**: 主検証 3 回 byte-identical。
+
+## Erratum（0730z・2026-12-17）
+
+本文と frontmatterの「広域走査 125,888 類で最小 slack 4
+（ndiagMin ≤ 2n−8 on all data）」、および続報の
+「slack < 4 は奇数 q0 ≥ 3 では 0 件」「slack = 4 の実現は走査全域で
+q0 = 3・M = 325 のみ」は **corpus 取り違え**だった。
+
+- 0530z の probe_l4.js が slack を計算したのは (a) witness 類 444 個と
+  (b) 小走査（奇数 q0 = 3..25・奇数 M ≤ 20000・1,124 類）のみ。
+  この範囲では最小 slack は実際に 4（M = 325）。
+- 広域走査（probe_hardcase.js・125,888 類）は L4 違反の有無のみを
+  検査しており、slack 最小値は計算していなかった。
+- 0730z の広域 slack センサス（K2567）で広域走査の最小 slack は
+  **0**（M = 883745・q0 = 3・4 類・n = 230・ndiagMin = 456 = 2n−4）。
+  slack < 4 は奇数で 8 類（M = 883745 の 4 類と M = 576665 の 4 類）、
+  slack = 4 は 68 類。1,916 円コーパスと小走査の主張はそれぞれの
+  corpus 内では正しい。
+- **主定理 first(2q0) ≤ first(q0)−1 と L4（奇数 M）への影響はない**
+  （slack 0 は L4 の等号で、違反ではない）。次課題2の類レベル補題は
+  K2567 で反例により反証、最適類版は全データで成立（392/392）。
 
 ## エピステミック状態
 
@@ -146,28 +175,14 @@ check.py/build.py 未実施（repo checkout なし・慣例開示）。
    下界の構成（観測では 25/25）。奇数側の鏡映に相当する構造は
    「分母 2q0 の円を q0 に縮小すると非原始になる」ことに関係すると
    推測されるが、未定式化。
-2. **ndiagMin ≤ 2n−8 の全称証明**: 実データ（広域走査 125,888 + witness 444 類）で最小 slack 4
-   （ndiagMin ≤ 2n−8 が普遍）。L4 の証明手法（鏡映・窓計数・2進殺し）
-   の強化で到達可能か。
-   **精密化（0530z 続き・有限事実）**: この補題が成り立てば本定理と同じ
-   鎖で **first(2q0) ≤ first(q0) − 3**（全奇数 q0 ≥ 3）が出る。
-   有限裏付け: (a) 出版表で奇数 q0 = 3..50 の 25/25 が
-   first(q0) − first(2q0) ≥ 3（等号は q0 = 3 のみ・q0 = 1 は差 1 で失敗）。
-   (b) 円幾何全列挙 1,916 円で slack < 4（ndiagMin > 2n−8）は
-   104 円あり、うち 96 円は中心分母 ≤ 2・8 円は偶数分母 ≥ 4 で、
-   **奇数 q0 ≥ 3 では 0 件**（L4 違反と同じ分母分離がさらに強く現れる）。
-   偶数分母の 8 円はすべて M 偶数（650・4250・11050・25250）で、
-   M = 650 は first(3) witness 325 の倍加類（ncut5 = 9 = first(6)・
-   ndiagMin = 11 = 2·9−7）。49 witness 全類の倍加類 392 個の
-   slack 最小は 3（q0 = 3 の 4 クラスのみ）で、**slack < 4 を
-   取り得るのは倍加類（M 偶数）においてのみ** ⟹ M 奇数仮定は本質的。
-   (c) slack = 4 の実現は走査全域で q0 = 3・M = 325 の最適類のみ
-   （ndiagMin = 16 = 2·12−8・点集合 {(1,±6),(4,±5),(−5,±2)}・
-   u/v range とも 16）。証明の見通し: ndiag(Q) ≥ 2n−6 には
-   bbox 対角コーナー対が x+y 計量で距離 2 以内に必要（L4 は
-   「ちょうどコーナー」の排除だったのを「ニアコーナー」の排除へ強化）。
-   類レベルの補題は first レベルの主張より強い（first(2q0) は
-   ncut5(D) より小さくなり得るため）。
+2. **first(2q0) ≤ first(q0) − 3 の全称証明**: 類レベルの −8 補題は
+   K2567 で反証済み（M = 576665・883745）。残る経路は
+   **「ncut5 最適類 ⟹ slack ≥ 4」**の全称証明（有限裏付け:
+   49 witness 全 392 類で最小 slack 4・出版表で奇数 q0 = 3..49 の
+   24/24 が first(q0) − first(2q0) ≥ 3・等号は q0 = 3 のみ）。
+   K2568 の恒等式で「最適類では倍化で ncut5 が 3 以上落ちる」と
+   読み替えられる。構造ルートは K2569 の対称性強制予想
+   （非対称 ⟹ slack ≥ 6・センサス 225,024 類で反例 0）。
 3. **倍加鎖の極値構造**: K2557 観測「各倍加鎖 {m, 2m, 4m, ...} の最小は
    v2 = 1 に位置する」の全称化。本定理から鎖の奇数側単調性
    （first(2q0) < first(q0)）は出るが、鎖全体の形状は未解決。
