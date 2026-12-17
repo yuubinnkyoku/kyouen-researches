@@ -36,6 +36,18 @@ e>1e12 whale=1430z/1500z/1530z・1e10-4e10=1600z、(0,5e9]は完走済み）。
   進捗は本キットの `output/tier5-records.jsonl` に継承する。次セッションは
   最新mainの本キットrecordsに含まれない rep を e 昇順に処理すればよい。
 
+## 進捗（2026-12-17 17:2xZ・grind継続中）
+
+- 完走 **3/95軌道**（rep 269817・269818・269821・いずれも k=2・h=2・e=123,101,947,752）。
+  `output/tier5-records.jsonl` に統合して出版。summarize_tier5.js が plan65 との
+  フィールド照合・重複rep検査・帯内rep検査を自動実行し全PASS。
+- 3軌道計: leaves 14,439,240,318・closed 174,990,824・closedMultSum 349,981,621
+  （h=2 で closedMultSum ≈ 2×closed・全軌道 cyclic=0）・nodes 51,518,371,592・
+  sumE 369,305,843,256（帯 sumE に対し doneE 1.1552%）。
+- 実測 ~9e6 nodes/s/worker、h=2軌道は8窓・wall 33-36分/軌道。
+  h=1軌道（rep 269819）は nodes 概算2倍でgrind継続中。以後のセッションは
+  完走軌道を数軌道ごとに本ファイルへ追記して証明値をrepoへ退避する。
+
 ## 開示
 
 - 11×11 空盤は **UNKNOWN のまま**。maxCircle(65)<=64 は open。本キットは
