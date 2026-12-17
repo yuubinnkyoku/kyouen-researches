@@ -69,6 +69,14 @@ nodes は slice record 総和 434,850,343 vs 公刊 canon-run65 値 434,851,087
   実測レート（開始17:30:21Zから平均・1プロセスずつ）: 269412約9.6e7 c/s・269414約7.5e7 c/s。
   完走見積り各約5.7〜7.3時間（1プロセス）→ 複数セッション継続型。
   269412 vs 269414の分割木も共通431 splitでc0/c1完全一致（cluster 5内3軌道で確認）。
+- 第4回push（18:05Z）: **269412 doneCfrac 10.59%**（34 done slices・leaves=11,953,312,418・
+  closed=184,934,650・closedMultSum=184,934,650・**cyclic 0**・不変式OK）・
+  **269414 doneCfrac 8.27%**（26 done slices・leaves=10,331,892,451・closed=159,893,229・
+  closedMultSum=159,893,229・**cyclic 0**・不変式OK）。
+  累計レート: 269412約1.02e8 c/s・269414約8.0e7 c/s（1プロセスずつ・2コア）。
+  **cluster 1（269443〔1430z公刊〕vs 269442〔本セッション構造probe〕・混成プロファイル）でも
+  共通464 split全节点でc0/c1完全一致**（`output/xcheck-269442-269443-split-tree.json`）。
+  same-eクラスタのDP分割木一致は(size,h)プロファイルに依存しない（2クラスタ・4軌道の有限観察）。
 
 ## whale帯のsame-eクラスタ構造（output/whale-clusters.tsv・本セッションの構造観察）
 
@@ -81,9 +89,12 @@ DP分割木を比較し、共通431 split全节点でc0/c1完全一致（不一�
 leaves（正準DFS葉）は軌道固有（0/6一致）。含意: (a) クラスタ内で1軌道の分割木が得られれば
 他軌道の正確な残作業会計（c値表）が手に入る（269410完走時、269416の見積りに直結）、
 (b) 分割木の一致はエンジンDPのクラスタ内決定的再現の交叉確認として機能する。
-same-e ⟹ 同一t-structure は他クラスタでは未検証（cluster 1はs4h2/s8h1の混成プロファイルで
-size/hはeと独立に変動する観察例。c値の一致はt-structure依存なのでsize/h混成でも成立すると
-予想されるが、有限観察として扱う）。
+same-e ⟹ 同一t-structure は他クラスタでも検証した: **cluster 1（269443〔1430z公刊・s8h1〕vs
+269442〔本セッション構造probe 90秒・s4h2〕・混成プロファイル）でも共通464 split全节点で
+c0/c1完全一致**（`output/xcheck-269442-269443-split-tree.json`・threshは両方1e9）。
+size/hはeと独立に変動するため、この一致はsame-e ⟹ 同一t-structure（同一domF・同一DP）が
+プロファイルに依存しないことを示す有限観察（2クラスタ・4軌道）。
+269442のgrind主張は1500zが維持（本probeは構造解析のみ・recordは出版しない）。
 
 ## 次回セッションへのresume手順
 

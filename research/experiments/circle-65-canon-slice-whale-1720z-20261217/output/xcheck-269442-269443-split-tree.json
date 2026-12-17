@@ -1,0 +1,17 @@
+{
+ "mode": "xcheck-split-tree",
+ "cluster": 1,
+ "repA": 269443,
+ "profileA": "k2-s8h1",
+ "laneA": "1430z-published(thresh1e9,1窓park)",
+ "repB": 269442,
+ "profileB": "k2-s4h2",
+ "laneB": "1720z-structural-probe(thresh1e9,budget90s・grind主張なし・1500zレーン尊重)",
+ "e": "1343020270392",
+ "splitSlicesA": 468,
+ "splitSlicesB": 464,
+ "commonSplits": 464,
+ "splitCMatch": 464,
+ "splitCMismatch": 0,
+ "note": "混成プロファイル（s8h1 vs s4h2）のsame-eクラスタでもDP分割木c0/c1が全共通splitで完全一致。same-e ⟹ 同一t-structure（同一domF・同一DP）はsize/hと独立。cluster 5（同一プロファイル4軌道・3軌道確認）に続き2クラスタ目の有限観察"
+}
