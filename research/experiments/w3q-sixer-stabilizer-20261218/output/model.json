@@ -1044,6 +1044,20 @@
   },
   "smooth": true
  },
+ "f3_witness_6_4_3": {
+  "class": {
+   "cycle_type": "6^4 3",
+   "order": 6,
+   "size": 1440,
+   "trace": -1
+  },
+  "counts": {
+   "27": 703,
+   "3": 7,
+   "9": 91
+  },
+  "smooth": true
+ },
  "gates": [
   {
    "detail": 51840,
@@ -2356,10 +2370,24 @@
    "detail": false,
    "gate": "K2602/the_old_judge_misclassified_this_witness",
    "ok": true
+  },
+  {
+   "detail": true,
+   "gate": "K2602/the_second_f3_witness_is_smooth",
+   "ok": true
+  },
+  {
+   "detail": {
+    "27": 703,
+    "3": 7,
+    "9": 91
+   },
+   "gate": "K2602/the_second_f3_witness_has_the_target_counts",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 146,
+ "gates_total": 148,
  "incidence": {
   "collision": [
    {

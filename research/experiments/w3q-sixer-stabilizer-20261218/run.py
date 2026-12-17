@@ -416,6 +416,25 @@ def gate_f3_witness():
     return {"class": w["class"], "counts": counts, "smooth": smooth}
 
 
+def gate_f3_witness2():
+    """The second previously missing class, (6, 6^4 3, t=-1), realised over F_3."""
+    import json
+    import cubic
+    import smooth_on_surface
+    path = os.path.join(OUT, "f3_witness_6_4_3.json")
+    with open(path, encoding="utf-8") as fh:
+        w = json.load(fh)
+    f = {tuple(e): c for e, c in zip(census.MONO, w["coefficients"]) if c}
+    smooth = smooth_on_surface.is_smooth_on_surface(f, 3)
+    counts = {}
+    for q in (3, 9, 27):
+        F = census.field(q)
+        counts[str(q)] = cubic.count_points(F, {e: F.mul(F.one, c % 3) for e, c in f.items()})
+    gate("K2602/the_second_f3_witness_is_smooth", smooth is True, smooth)
+    gate("K2602/the_second_f3_witness_has_the_target_counts", counts == w["counts"], counts)
+    return {"class": w["class"], "counts": counts, "smooth": smooth}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -914,6 +933,7 @@ def main():
     exact_out = gate_exact_smooth()
     char3_out = gate_char3()
     f3wit_out = gate_f3_witness()
+    f3wit2_out = gate_f3_witness2()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -959,6 +979,7 @@ def main():
         "exact_smooth": exact_out,
         "char3": char3_out,
         "f3_witness": f3wit_out,
+        "f3_witness_6_4_3": f3wit2_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
