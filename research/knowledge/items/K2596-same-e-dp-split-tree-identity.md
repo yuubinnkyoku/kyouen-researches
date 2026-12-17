@@ -1,6 +1,6 @@
 ---
 id: K2596
-title: "同一e軌道のDP分割木共有: canon-slice65（runCaseCanon forcePrefix）のslice→(c0,c1)写像は同一eクラスタ内の軌道間で完全一致する。機械検証: cluster 3（269466 vs 269468・e=1,343,022,689,364・461/461 slice・c0/c1 byte-identical）+ cluster 5全4軌道（269410・269412・269414・269416・e=1,961,960,668,680・thresh 1e10で1,203/1,203・269410は1645zレーン公刊recordから・269416は空recordからのfresh-start）。leaves/closed会計は軌道固有のまま（分割木のみ共有）。含意: (1) same-eクラスタのpending葉分割基盤は軌道間で再利用可能 (2) phase A（純split展開・DPのみ）は同一e軌道で1回計算すればよい (3) 未着手軌道は空recordからfresh-start phase Aで数秒で分割木を用意できる（269416で実証・即grind可能）。機構は未証明（eとc0/c1がともに(k, t-structure)の関数というK2564アドエンダムの構造と整合するが、同一e⟹同一t-structureの形式的証明は未実施）"
+title: "同一e軌道のDP分割木共有: canon-slice65（runCaseCanon forcePrefix）のslice→(c0,c1)写像は同一eクラスタ内の軌道間で完全一致する。機械検証: whale帯マルチメンバクラスタ11/11すべて（26軌道・21 pairwise・38,758 split node比較・不一致0・片側のみ0）— cluster 0（96597 vs 96599・e=1,343,013,188,128・3,872/3,872・混成s4h2/s2h4・k3）+ cluster 3（461/461）+ cluster 5全4軌道（1,203/1,203×6 pair）+ 8クラスタ掃引（cluster 1=890×6 pair・6=1,251・9=1,970・11=1,970・13=2,220・17=2,795・19=4,236・23=7,425・thresh 1e10 fresh-start）。leaves/closed会計は軌道固有のまま（分割木のみ共有）。含意: (1) same-eクラスタのpending葉分割基盤は軌道間で再利用可能 (2) phase A（純split展開・DPのみ）は同一e軌道で1回計算すればよい (3) 未着手軌道は空recordからfresh-start phase Aで数秒で分割木を用意できる（269416・269442で実証・即grind可能）。機構は未証明（eとc0/c1がともに(k, t-structure)の関数というK2564アドエンダムの構造と整合するが、同一e⟹同一t-structureの形式的証明は未実施）"
 kind: observation
 status: machine-verified
 topics:
@@ -10,13 +10,14 @@ topics:
 - dp-split-tree
 - whale-grind
 aliases:
-- same-e orbits share the canon-slice65 DP split tree (slice prefix -> (c0,c1) map), machine-verified on 2 clusters / 6 orbits / 3 independent record sources (incl. one fresh-start from an empty record)
+- same-e orbits share the canon-slice65 DP split tree (slice prefix -> (c0,c1) map); machine-verified on ALL 11 multi-member whale-band clusters / 26 orbits / 21 pairwise comparisons / 38,758 split-node comparisons, 0 mismatch
+- cluster 0: 96597 vs 96599 (e=1,343,013,188,128, mixed profile s4h2/s2h4, k=3), 3,872/3,872 splits byte-identical at thresh 1e9; 96597 fresh-start vs 96599 resume-seed (34.65% done) phase A (kit circle-65-canon-slice-whale-1920z-20261217)
 - cluster 3: 269466 vs 269468 (e=1,343,022,689,364), 461/461 slices byte-identical (kit circle-65-whale-record-audit-1840z-20261217)
-- cluster 5: 269412 vs 269414 (e=1,961,960,668,680), full expansion at thresh 1e10 gives 1,203 splits each, 1,203/1,203 c0/c1 byte-identical, 0 one-sided (kit circle-65-slice-parallel-1840z-20261217 addendum)
-- cluster 5 cross-lane: 269410 (1645z lane published record, 51 done / 475 partial splits) phase-A-expanded independently, 1,203/1,203 vs 269412, 0 mismatch / 0 missing / 0 extra
-- cluster 5 fresh-start: 269416 (no prior record) phase-A from an EMPTY record, 1,203/1,203 vs 269412, 0 mismatch / 0 missing / 0 extra; all four cluster-5 orbits verified (2026-12-17 1840z part 7)
-- orbit-specific despite shared tree: leaves / closed / closedMultSum / nodes differ per orbit (kit B cluster-3 finding, reconfirmed on cluster 5: 269410 closed=254,080,725 vs 269412 closed=319,555,963 at comparable expansion); done coverage is NOT transferable, each orbit still needs its own grind
-- method: phase A pure split expansion (canon65par.js canon-slice65 --thresh T --only <empty file>, DP only, seconds) on each record, then per-slice map comparison; fully regenerable from published records
+- cluster 5: 269410/269412/269414/269416 (e=1,961,960,668,680) all 6 pairs 1,203/1,203 byte-identical at thresh 1e10, incl. cross-lane (269410) and fresh-start from an EMPTY record (269416) (kits circle-65-slice-parallel-1840z-20261217, 1645z record)
+- 8-cluster sweep (fresh-start phase A, thresh 1e10, budget-uncapped): cluster 1 (269442/269443/269445/269450) 6 pairs x 890/890; cluster 6 (9/11) 1,251; cluster 9 (96581/96583) 1,970; cluster 11 (269386/269388) 1,970; cluster 13 (269372/269374) 2,220; cluster 17 (96563/96565) 2,795; cluster 19 (269356/269358) 4,236; cluster 23 (269338/269340) 7,425 — all identical, 0 mismatch, 0 one-sided (kit circle-65-canon-slice-whale-1920z-20261217 sweep)
+- caveat resolved: a 60s phase-A budget under CPU contention produced truncated (prefix) trees for clusters 13/17/19/23 with one-sided diffs but STILL 0 mismatch on common splits; full-budget re-run (900s) closed them completely
+- orbit-specific despite shared tree: leaves / closed / closedMultSum / nodes differ per orbit (cluster 3, reconfirmed on cluster 5); done coverage is NOT transferable, each orbit still needs its own grind
+- method: phase A pure split expansion (canon65par.js canon-slice65 --thresh T --only <empty file>, DP only, seconds-to-minutes) on each record, then per-slice map comparison (xcheck-tree.js); fully regenerable from published records + plan65
 relations:
 - type: extends
   target: K2564
@@ -28,12 +29,18 @@ relations:
   target: K2595
   note: 並列化（slice-parallel kit）の分割基盤生成に直接活用。critical path rep 269329のN分割も同一e軌道があれば分割木を共有できる
 artifacts:
+- path: research/experiments/circle-65-canon-slice-whale-1920z-20261217/output/whale-band-split-tree-sweep.json
+  role: data
+  note: 8クラスタ18軌道掃引の全pair比較結果（cluster 1/6/9/11/13/17/19/23・全pair完全一致・status=final）。cluster 0の3,872/3,872は同kit output/xcheck-96597-96599-split-tree.json
+- path: research/experiments/circle-65-canon-slice-whale-1920z-20261217/scripts/sweep-phaseA.sh
+  role: verifier-note
+  note: 掃引recipe（fresh phase A・thresh 1e10）。60s budgetはCPU競合下で大規模クラスタに不足→sweep-retry.sh（900s）で解決した点も参照
+- path: research/experiments/circle-65-canon-slice-whale-1920z-20261217/scripts/sweep-compare.py
+  role: verifier-note
+  note: pairwise写像比較とwhale-band-split-tree-sweep.json生成
 - path: research/experiments/circle-65-slice-parallel-1840z-20261217/output/phaseA-whale-summary.json
   role: data
-  note: cluster 5の全4軌道検証まとめ（verifiedOrbits・method・result・priorEvidence・269416 fresh-start含む）。2026-12-17 1840zパート5以降の追記も反映
-- path: research/experiments/circle-65-slice-parallel-1840z-20261217/README.md
-  role: verifier-note
-  note: phase Aのrecipeと269410レーン横断検証の再現手順（公刊record→phase A→写像比較）
+  note: cluster 5の全4軌道検証まとめ（verifiedOrbits・method・result・269416 fresh-start含む）。2026-12-17 1840zパート5以降の追記も反映
 - path: research/experiments/circle-65-whale-record-audit-1840z-20261217/README.md
   role: verifier-note
   note: cluster 3（269466 vs 269468・461/461）の交叉検証・leaves/closed軌道固有性の元証拠
@@ -47,20 +54,38 @@ canon-slice65（runCaseCanon forcePrefix）のDP分割木は、slice prefix（�
 列）から子スライスのDP計数 (c0, c1) への写像としてrecordに残る。同一eの軌道
 クラスタ内では、この写像が軌道間で完全に一致する。
 
-## 機械検証（2026-12-17 1840z長期レーン）
+## 機械検証（whale帯マルチメンバクラスタ11/11確定・2026-12-17）
 
 1. **cluster 3**: 269466 vs 269468（e=1,343,022,689,364）— 461/461 sliceで
    c0/c1がbyte-identical（kit circle-65-whale-record-audit-1840z-20261217）。
-2. **cluster 5**: 269412 vs 269414（e=1,961,960,668,680・thresh 1e10全展開）—
-   1,203/1,203でbyte-identical・不一致0・片側のみ0。
-3. **cluster 5・レーン横断**: 269410（1645zレーン公刊record・51 done・475部分split
-   から独立にphase A全展開）vs 269412 — 1,203/1,203・不一致0・missing 0・extra 0。
-4. **cluster 5・fresh-start**: 269416（未主張・recordなし）を空recordから
-   phase A全展開 vs 269412 — 1,203/1,203・不一致0・missing 0・extra 0。
-   これでcluster 5の全4軌道（269410・269412・269414・269416）が確定。
+2. **cluster 5**: 269410/269412/269414/269416（e=1,961,960,668,680・thresh 1e10
+   全展開）— 6 pairすべて1,203/1,203でbyte-identical・不一致0・片側のみ0。
+   269410は1645zレーン公刊recordから・269416は空recordからのfresh-start。
+3. **cluster 0**: 96597 vs 96599（e=1,343,013,188,128・混成プロファイル
+   s4h2/s2h4・k3）— 96597 fresh-start phase A（0 done）と96599 resume-seed
+   phase A（34.65% done）の分割木が3,872/3,872 sliceで一致（thresh 1e9・
+   kit circle-65-canon-slice-whale-1920z-20261217）。resumeの進捗状態に依存
+   せず分割木が同一（slice展開はprefixの純関数）。
+4. **8クラスタ掃引（1920zレーン）**: cluster 1（269442/269443/269445/269450・
+   6 pair×890/890）・6（9/11・1,251）・9（96581/96583・1,970）・11
+   （269386/269388・1,970）・13（269372/269374・2,220）・17（96563/96565・
+   2,795）・19（269356/269358・4,236）・23（269338/269340・7,425）—
+   すべてfresh-start phase A（thresh 1e10）で全pair完全一致・不一致0・片側のみ0
+   （`whale-band-split-tree-sweep.json`）。
+5. **計**: 11/11マルチメンバクラスタ・26軌道・21 pairwise比較・38,758 split node
+   比較で不一致0。単独クラスタ（20個）は比較相手がおらず、e不変性
+   （canon-plan65構築時assert）のみが担保。
 
-3例目は別レーン・4例目は事前grindなしの空record出発で、偶然やローカル状態の混入では
-説明しにくい。
+系統性の補強: 3例（別レーン・別record源）→ 6例（空record出発を含む）→ 21 pair
+（全マルチメンバクラスタ）。同一性は thresh・resume状態・計算起点に依存しない。
+
+## 予備的な陰性観察（budget cap）
+
+phase Aを60秒budgetで実行すると大規模クラスタ（13/17/19/23）では展開が途中で
+止まり、pairwise比較は「片側prefix差のみ・共通部不一致0」となる。つまり
+**不完全展開は不一致を生まない（共通部分は正しい）が、one-sided差として
+検出できる**。完全性判定には budgetStop フラグ（engine summary）を使う。
+900秒budgetで再実行し全クラスタを閉じた（sweep-retry.sh）。
 
 ## 軌道固有のままの量
 
@@ -72,13 +97,14 @@ leaves・closed・closedMultSum・nodesは軌道ごとに異なる（cluster 3�
 ## 含意
 
 - same-eクラスタのpending葉分割基盤（phase A出力）は軌道間で再利用できる。
-- 269416（cluster 5最後の未主張whale・同一e）は検証済み（1203/1203一致）で
-  即grind可能（partition基盤は数秒で再生）。
+  whale帯の各クラスタは代表1回のphase Aで分割木を全軌道に流用可能
+  （K2565の軌道圧縮と直交する削減）。
+- 269416・269442（いずれも未着手または主張放棄）は分割木確定済みで即grind可能。
 - critical path（rep 269329・~91日/N並列）にも、同一e軌道が見つかれば分割木の
   計算と検証を共有できる。
 
 ## 未解決
 
 - 同一e ⟹ 同一(k, t-structure) の形式的証明（K2564アドエンダムとの演繹関係）。
-- （解消済み・追記）269416での同一性検証: 空 record からの fresh-start phase A で 1,203/1,203 完全一致を確認（2026-12-17 1840z パート7）。
+  21 pair・38,758 nodeの有限観察だが演繹には不十分。
 - maxCircle(65)<=64 は open・11×11空盤は **UNKNOWN 不変**・verdicts不消費。
