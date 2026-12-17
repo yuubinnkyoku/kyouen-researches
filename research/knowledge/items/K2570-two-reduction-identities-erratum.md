@@ -131,6 +131,28 @@ own-bug 3 件を開示・修正済み（Python 半整数スケールの range �
 Node の JS 負剰余バグ（877 → 1,436 ペアに復帰）・census の L2 剰余を
 移動後 pts から計算する初期バグ）。詳細は kit README。
 
+
+## Erratum（0945z・2026-12-17）— 修正TWO行のオフバイワン
+
+本項の「修正TWO」行 ncut5(C₁) ≤ ndiagMin(C₁) = ncut5(C)−1 < ncut5(C) は
+オフバイワンだった。点ごと不等式 max(range_x, range_y) ≤ ndiag（正しい）の
+最小化で出るのは ncut5(X) ≤ ndiagMin(X) + 1 であり、ncut5 = minSpan + 1 の
++1 は消えない。強形は偽で、本項が走査したのと同一コーパス内に反例が存在する。
+
+- クラス形式: failure（ncut5 = ndiagMin + 1）は 20 類
+  （M = 42025・319225・900601・168100・672400 の w0 軌道 × 4・最小は
+  q0 = 3・M = 42025 = 205²・size 9・n = 105・d = 104）。
+- ペア形式: 8/56,044 v2=1 ペアが違反（C₁ = M 42025/319225 の類・
+  すべて tie: ncut5(C₁) = ncut5(C)）。tie ⟺ failure(C₁) は全ペアで同値。
+- 影響: 本項の恒等式群（I2-A/B・正確な恒等式・I1）・同値系・witness センサス・
+  −3 系は無傷。TWO の結論は非増大 ncut5(C₁) ≤ ncut5(C)（I2-A から全称・
+  56,044/56,044 機械検証）で復旧するため K2563 主定理も無傷。
+- 撤回: 本項が修正TWOから導いた「奇数 q0 では ncut5 最小類はすべて奇数 M」は
+  未証明に戻る（open・反例なし: 既知の全 failure 180 類は minimal-tied でない）。
+
+詳細は K2572（erratum item）・K2573（failure 構造定理）とキット
+strict-two-offbyone-0945z-20261217。
+
 ## エピステミック状態
 
 恒等式・修正 TWO・点ごと不等式は全称・初等証明。出版 TWO 行の反証は

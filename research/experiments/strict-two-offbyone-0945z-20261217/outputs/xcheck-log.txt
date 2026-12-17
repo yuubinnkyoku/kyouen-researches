@@ -1,0 +1,15 @@
+X1: cross-checking 180 recorded failures by brute force
+PASS X1 failures recomputed (n==d+1, M square, type c/d, d even, size odd) [180 classes]
+X2: box criterion on size-5 failures
+PASS X2 box criterion holds on all 48 size-5 failures
+X3: anchors
+PASS X3 anchors recomputed [156 classes]
+X4: first(q0) minimal classes
+  note: scan-range min > published first(q0) for [(21, 89, 82)]
+PASS X4 minimal classes recompute (range note above) [11 q0 values]
+X5: Lemma 1 ndiag(Q) >= span(Q)
+PASS X5 Lemma 1 (200k random 5-sets) + tightness example ndiag==span==4
+X6: I2-A on failure partners (independent)
+PASS X6 I2-A on partners of all failure orbits [35 orbits]
+TOTAL FAILURES: 0
+xcheck exit=0

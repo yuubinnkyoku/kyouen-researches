@@ -196,6 +196,20 @@ max(range x₁, range y₁) ≤ ndiag/2」と、そこから出る不等式
   同値系）は K2570 と同キット
   （two-erratum-similarity-identities-0715z-20261217）参照。
 
+
+## Erratum 3（0945z・2026-12-17）— Erratum 2 修正TWO行の +1
+
+Erratum 2 が採用した修正行 ncut5(C₁) ≤ ndiagMin(C₁) = ncut5(C)−1 < ncut5(C)
+にもオフバイワンがある（ncut5 = minSpan + 1 の +1 が最小化で消えない）。
+正しい全称束縛は ncut5(X) ≤ ndiagMin(X) + 1 で、強形は同一コーパス内の
+20 類（最小 q0 = 3・M = 42025・n = 105 = d+1）・ペア形式 8/56,044 で反例。
+
+- 主定理 first(2q0) ≤ first(q0)−1 は無傷: TWO の結論は非増大
+  ncut5(C₁) ≤ ncut5(C)（I2-A から全称・56,044/56,044 機械検証）で復旧し、
+  証明鎖の他ステップ（L1-L4・K2554 同一性）への影響はない。
+- 詳細は K2572（erratum）・K2573（failure 構造）・キット
+  strict-two-offbyone-0945z-20261217。
+
 ## エピステミック状態
 
 定理は全称・初等証明（K2554 同一性定理に依存）。機械検証は有限の
