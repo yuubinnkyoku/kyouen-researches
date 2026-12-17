@@ -1,0 +1,48 @@
+{
+ "anchors": {
+  "Q100": {
+   "first": 169,
+   "match": true,
+   "minSpan5": 168,
+   "publishedFirst": 169,
+   "s": 168
+  },
+  "Q98": {
+   "first": 61,
+   "match": true,
+   "minSpan5": 60,
+   "publishedFirst": 61,
+   "s": 60
+  }
+ },
+ "crossRunPairsMatch": "all 25 main runs re-executed after the output-overwrite incident; pairs/survivors/minSpan5 identical to the first execution (see main-summary.jsonl vs session log)",
+ "determinism": {
+  "Q118": {
+   "byteIdentical": true,
+   "rounds": 3,
+   "sha256": [
+    "32b0f2bc1ed4e6df8fadd80bfe94625b1a45814944fc4d11d43403bf07909a76",
+    "32b0f2bc1ed4e6df8fadd80bfe94625b1a45814944fc4d11d43403bf07909a76",
+    "32b0f2bc1ed4e6df8fadd80bfe94625b1a45814944fc4d11d43403bf07909a76"
+   ]
+  },
+  "Q162": {
+   "byteIdentical": true,
+   "rounds": 3,
+   "sha256": [
+    "26203d1b226113c9a3c1021b992dd0e15bdae774054a5a51ce364309910ba18b",
+    "26203d1b226113c9a3c1021b992dd0e15bdae774054a5a51ce364309910ba18b",
+    "26203d1b226113c9a3c1021b992dd0e15bdae774054a5a51ce364309910ba18b"
+   ]
+  },
+  "Q198": {
+   "byteIdentical": true,
+   "rounds": 3,
+   "sha256": [
+    "a8dc988c77f5c2710e350500551b2ba9a598e28462dfeac0e23ac0d7748f1700",
+    "a8dc988c77f5c2710e350500551b2ba9a598e28462dfeac0e23ac0d7748f1700",
+    "a8dc988c77f5c2710e350500551b2ba9a598e28462dfeac0e23ac0d7748f1700"
+   ]
+  }
+ }
+}
