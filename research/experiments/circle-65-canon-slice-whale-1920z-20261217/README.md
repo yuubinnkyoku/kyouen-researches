@@ -67,16 +67,23 @@ resume手順の標準化: 「公刊record取得 → 末尾LF確認 → なけれ
   (c) 着手前ゲート rep 273223 が公刊recordとbyte-identical（リセット前後2回）。
   (d) 全3,872 splitで c0+c1==c のengine内assert違反0。
   (e) 51.46%再構成がpush 2出版snapshotと全桁一致（fetch可能部品からの再構成手順の実証）。
-- 出版: `output/whale-96599-complete.jsonl`（フルrecord・3,772,027B・
-  sha256 5a939da17f49211a0f302eb0d62d4f11a8ecbe080ccba771caa799d43b815293）+
+- 出版: フルrecordは**4分割part**（`output/whale-96599-complete.part1of4.jsonl`〜`part4of4.jsonl`・
+  行境界分割・各~943KB〔1MB表示上限内でsandboxレーンもfetch可能〕・
+  `cat part1of4 part2of4 part3of4 part4of4 > whale-96599-complete.jsonl` で
+  3,772,027B・sha256 5a939da17f49211a0f302eb0d62d4f11a8ecbe080ccba771caa799d43b815293 の
+  完全recordを再現〔REASSEMBLE-IDENTICAL検証済み〕）。パートのgit blob SHAは
+  `output/MANIFEST-sha256.md`（fetch-back 5/5一致）。加えて
   `output/whale-96599-increment2.jsonl`（48.53%分のincrement・1,472 done・782,452B・
-  sha256 adf33cab4cd95bb4b0131cdfbcf135d054163b2ce430faf95780d796374be899・
-  `output/completion-verification.json`のfiles節に全sha256）。
-  **フルrecordは~1MB表示上限を超えるためsandboxレーンはfetchできない**。
+  git blob 64968f8a…）と `output/completion-verification.json`（検証battery）を出版。
   再構成はfetch可能部品（1430z seed 957,251B〔+LF〕+ increment 741,125B + increment2 782,452B）から
   done集合を復元し、phase A（数秒・決定的）でsplit木を再生成すればprogress65の証明値再現で
   検証できる（completion-verification.jsonのrebuildProcedure）。
-- 1500z kitのtruncate分（whale-96599.jsonl 64KB prefix）は本完走で完全supersede。
+  **単一ファイルでのフルrecord出版は試みたがread_fileの64KB truncateでtruncate版となり
+  同セッション内で削除した（own-bug③・log参照）**。
+- 1500z kitのtruncate分（whale-96599.jsonl 63,935B prefix）は本完走で完全supersede。
+  追検証: 1500zファイルの先頭63,935Bは本完走recordと**cmp完全一致**（byte-prefix確定）。
+  1500zのtruncateは本セッションown-bug③と同一のread_file ~64KB行境界上限と診断
+  （63,935Bという同じサイズで切れている）。
 - **whaleキャンペーン: 1/46完走**（開始時点0/46・1840z監査whale-campaign-status.tsvの
   96599行は本完走で更新対象）。
 
@@ -121,7 +128,7 @@ resume手順の標準化: 「公刊record取得 → 末尾LF確認 → なけれ
 - 教訓（1645z〜1840zの「完成次第ただちにpush」教訓の再確認）:
   完走はworker完了直後に優先でpushする（検証・整文はその後でよい）。
 
-## own-bug 2件（開示）
+## own-bug 3件（開示）
 
 1. **公刊record末尾LF欠損でのappend連結**（phase A初回）:
    1430z seed（末尾LFなし）をそのまま --out に指定したところ、engineの追記が末尾done record
@@ -133,6 +140,14 @@ resume手順の標準化: 「公刊record取得 → 末尾LF確認 → なけれ
    `slice_partition.js merge` はseedにdoneがない新規開始を仮定しており、resume-seed並列では
    worker recordがseedのdoneを含むため必然的にduplicate throwする。byte一致検証つき
    集合和merge（`scripts/merge-dedup.js`）として拡張し、conflict 0・不変式OKで使用。
+3. **read_fileの64KB行境界truncateによるtruncate出版**（完走push内・2件）:
+   run_typescriptの `tools.file_system.read_file` は1呼び出しあたり~64KBで行境界truncateする。
+   increment2（782,452B）とフルrecord（3,772,027B）を1回のreadで読んでpushした結果、
+   63,526B/63,935Bのtruncate blobが出版された（コミットメッセージはフルrecordを主張）。
+   **MANIFEST記載サイズとの不一致で即検出**し、同セッションでincrement2はフル再出版
+   （git blob 64968f8a… fetch-back一致）、フルrecordは4分割part出版に切り替え、
+   truncate単一ファイルは削除した。教訓: 64KB超の内容はoffset/limitでページ分割連結し、
+   出版後に必ずサイズとblob SHAをfetch-backで検証する（パート4件+increment2の5/5一致済み）。
 
 ## 開示
 

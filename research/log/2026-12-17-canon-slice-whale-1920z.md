@@ -40,10 +40,14 @@ sandbox時計ドリフトあり。時刻はGitHub commit時刻基準（sandbox�
   (c) gate byte-identical（リセット前後2回） (d) 全3,872 splitでc0+c1==c違反0
   (e) 51.46%再構成の全桁一致 (f) rebuildProcedure記載。
 - 出版: increment2（extract-inc2.js・48.53%分・1,472 done・782,452B）+ completion-verification.json
-  + フルrecord（3,772,027B・sha256 5a939da1…。3層出版: フルrecordは~1MB超のため
-  sandboxレーンfetch不能・fetch可能部品からseed+increment+increment2+phase Aで再構成し
-  progress65で検証）。
-- 1500z truncate分は本完走でsupersede。whaleキャンペーン1/46完走。
+  + フルrecordは**4分割part**として出版（part1of4〜part4of4・行境界分割・各~943KB・
+  cat連結で3,772,027B・sha256 5a939da1…を完全再現〔REASSEMBLE-IDENTICAL検証済み〕・
+  パートは1MB表示上限内でsandboxレーンもfetch可能）。単一ファイル出版はread_fileの
+  64KB truncateでtruncate版となり同セッションで削除（own-bug③・後述）。
+  fetch-back検証: パート4件+increment2の**git blob SHA 5/5一致**。
+- 1500z truncate分は本完走でsupersede。追検証: 1500zファイル先頭63,935Bは本完走recordと
+  **cmp完全一致**（byte-prefix確定）・1500zのtruncateはown-bug③と同一のread_file 64KB上限と診断。
+  whaleキャンペーン1/46完走。
 
 ## 成果②: K2596 whale帯全域機械検証（same-e ⟹ 同一DP分割木）
 
@@ -71,12 +75,23 @@ sandbox時計ドリフトあり。時刻はGitHub commit時刻基準（sandbox�
 - ~1MB超recordの3層出版設計（フルrecord+fetch可能部品+rebuildProcedure）。
 - 1840zパート6crash安全性検証の残余リスク（連結1行化）の別経路実例（own-bug①）。
 
-## own-bug 2件
+## own-bug 3件
 
 1. 1430z seed末尾LF欠損でappend連結（phase A初回）。progress65不変式で即検出・LF付与で復旧。
    教訓: 公刊recordをseedにする前に末尾LFを機械確認する（od -c | tail）。
 2. kit C `slice_partition.js merge` のresume-seed非対応（done重複でthrow）。
    byte一致検証つき集合和merge（merge-dedup.js）で解決。
+3. **read_fileの64KB行境界truncateによるtruncate出版2件**（完走push内）:
+   increment2（782,452B）とフルrecord（3,772,027B）を1回の `tools.file_system.read_file` で
+   読んでpushした結果、63,526B/63,935Bのtruncate blobを出版してしまった（メッセージは
+   フル版を主張）。MANIFEST記載サイズとの不一致で検出し、increment2はページ分割連結で
+   フル再出版（blob 64968f8a…）、フルrecordは4分割part出版（各~943KB）に切り替え、
+   truncate単一ファイルはdelete_fileで削除。fetch-backは5/5 blob SHA一致。
+   教訓: ①64KB超はoffset/limitページ分割連結（境界は行単位・末尾LF保持を確認済み）
+   ②出版後は必ずサイズ+blob SHAをfetch-back ③run_typescriptの16MiB記録上限で
+   ブロックがMemoryLimitErrorになっても最終tool呼び出しは実行済みの場合がある
+   （part1〜4はこの形で出版され、サイズ検証で成立を確認）— ただし成立はサイズ検証で
+   確認するまで信用しない。
 
 ## 開示・エピステミック状態
 
@@ -91,3 +106,7 @@ sandbox時計ドリフトあり。時刻はGitHub commit時刻基準（sandbox�
   269416/269442（分割木検証済み・即grind可）、96597（record 1.1MB・所有者PC）、
   96599方式（phase A→partition→N worker→merge-dedup）はk3軌道なら1セッション完走可能。
 - 公刊recordの末尾LFは必ず機械確認（1430z系3件はLFなし・1840z/1645z系4件はLFあり）。
+- 96599のresume checkpointは完走済み（increment2まで出版）。96597（same-e・cluster 0）は
+  96599の完走recordが正確な残作業c値表として機能するため、96597のgrindは
+  96599のrecordを--only分割の参考にできる（done被覆は転移しない）。
+- 64KB超ファイルのpushはread_fileページ分割連結が必須（own-bug③参照）。
