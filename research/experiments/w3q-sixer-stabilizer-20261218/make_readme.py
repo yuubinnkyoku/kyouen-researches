@@ -123,6 +123,21 @@ if model.get("census"):
     add("`t = 1,3,1,−1,1` は `t₅ = t₃` で `U⁸ = 1`、`t₄ = −1` で位数が 4 でも 2 でもないことを示す。")
     add("特異点は `F_2..F_16` の全数走査で無し。類は位数 8・周期型 `(8,8,8,2,1)`・`t₁ = 1`。")
     add()
+if model.get("census", {}).get("f2_sixer_table"):
+    tab = model["census"]["f2_sixer_table"]["types"]
+    add("## F_2 で sixer 実現できる軌道型（全数）")
+    add()
+    add("| 軌道型 | 6 点集合 | 3 点共線なし | 一般位置 |")
+    add("|---|---|---|---|")
+    for lam in ("(4, 2)", "(2, 2, 1, 1)", "(1, 1, 1, 1, 1, 1)",
+                "(4, 1, 1)", "(2, 2, 2)", "(2, 1, 1, 1, 1)"):
+        r = tab[lam]
+        add("| `%s` | %d | %d | %d |" % (lam, r["sets"], r["no_three_collinear"],
+                                         r["general_position"]))
+    add()
+    add("`(4,2)` の 84 個はすべて円錐曲線上にあるので一般位置が 0。したがって位数 4 の `(4,2)` の類は")
+    add("`F_2` 上に存在せず、K2591 の 3 個衝突対は `F_2` では実現しない。")
+    add()
 add("## 検証")
 add()
 add("- ゲート %d 個、失敗 %d 個（`run.py`）。" % (model["gates_total"], model["gates_failed"]))

@@ -27,6 +27,7 @@ import cubic  # noqa: E402
 import determine  # noqa: E402
 import e6  # noqa: E402
 import fields  # noqa: E402
+import shapes  # noqa: E402
 import sixer  # noqa: E402
 
 MONO = [(a, b, c, d) for a in range(4) for b in range(4) for c in range(4) for d in range(4)
@@ -214,3 +215,58 @@ def witness_data(qmax=32):
            "class": cls}
     _WITNESS[qmax] = out
     return out
+
+
+# ---- exhaustive sixer table over F_2 -------------------------------------------------
+# Points of PG(2, F_16) are exactly the points whose F_2-Frobenius orbit has size dividing 4,
+# so the orbit types built from sizes 1, 2, 4 are enumerable without leaving F_16.
+
+F2_TYPES = [(4, 2), (4, 1, 1), (2, 2, 2), (2, 2, 1, 1), (2, 1, 1, 1, 1), (1, 1, 1, 1, 1, 1)]
+
+
+def collinear_triples(F, ps):
+    n = 0
+    for i in range(len(ps)):
+        for j in range(i + 1, len(ps)):
+            for k in range(j + 1, len(ps)):
+                if shapes.collinear(F, ps[i], ps[j], ps[k]):
+                    n += 1
+    return n
+
+
+def sixer_table_f2():
+    """Exhaustively: for each orbit type over F_2, how many 6-point sets are in general position."""
+    import itertools
+    from collections import Counter
+    import orbits as orbmod
+    F = field(16)
+    pts = sorted(shapes.pg2_points(F))
+    seen = set()
+    orblist = []
+    for P in pts:
+        if P in seen:
+            continue
+        o = orbmod.orbit(F, P, 2)
+        orblist.append(o)
+        seen.update(o)
+    by_size = {}
+    for o in orblist:
+        by_size.setdefault(len(o), []).append(o)
+    out = {}
+    for lam in F2_TYPES:
+        need = Counter(lam)
+        groups = [list(itertools.combinations(by_size[s], c)) for s, c in sorted(need.items())]
+        total = nocoll = gp = 0
+        for combo in itertools.product(*groups):
+            ps = [p for group in combo for orb in group for p in orb]
+            if len(ps) != 6:
+                continue
+            total += 1
+            if collinear_triples(F, ps):
+                continue
+            nocoll += 1
+            if shapes.conic_det(F, ps) != 0:
+                gp += 1
+        out[str(lam)] = {"sets": total, "no_three_collinear": nocoll, "general_position": gp}
+    return {"orbit_counts": {str(k): len(v) for k, v in sorted(by_size.items())},
+            "types": out}

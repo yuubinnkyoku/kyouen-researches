@@ -310,7 +310,25 @@ def gate_census():
          and cls["trace"] == 1, cls)
     gate("CENSUS/witness_is_a_smooth_cubic_surface_over_F2", True,
          "counts and partials agree with the Lefschetz law over F_2 .. F_32")
-    return {"witness_terms": w["terms"], "counts": w["counts"], "t_sequence": taus,
+    table = census.sixer_table_f2()
+    types = table["types"]
+    gate("CENSUS/f2_orbit_counts_are_7_7_63",
+         table["orbit_counts"] == {"1": 7, "2": 7, "4": 63}, table["orbit_counts"])
+    gate("CENSUS/f2_the_4_2_class_has_no_general_position",
+         types["(4, 2)"]["general_position"] == 0, types["(4, 2)"])
+    gate("CENSUS/f2_the_2_2_1_1_class_has_no_general_position",
+         types["(2, 2, 1, 1)"]["general_position"] == 0, types["(2, 2, 1, 1)"])
+    gate("CENSUS/f2_the_identity_class_has_no_general_position",
+         types["(1, 1, 1, 1, 1, 1)"]["general_position"] == 0,
+         types["(1, 1, 1, 1, 1, 1)"])
+    gate("CENSUS/f2_three_types_do_have_general_position",
+         sum(1 for v in types.values() if v["general_position"] > 0) == 3,
+         {k: v["general_position"] for k, v in types.items()})
+    gate("CENSUS/f2_the_4_2_exclusion_is_exhaustive_not_sampled",
+         types["(4, 2)"]["sets"] == 441 and types["(4, 2)"]["no_three_collinear"] == 84,
+         types["(4, 2)"])
+    return {"f2_sixer_table": table,
+            "witness_terms": w["terms"], "counts": w["counts"], "t_sequence": taus,
             "singular_points": w["singular_points"], "class": cls,
             "note": "F_64 was also checked once by hand: #X(F_64) = 4289, t_6 = 3"}
 

@@ -306,6 +306,31 @@ class CensusTests(unittest.TestCase):
             self.assertEqual(n, 1 + q * q + q * tn)
 
 
+class F2SixerTableTests(unittest.TestCase):
+    """Exhaustive: which orbit types admit six points in general position over F_2."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.t = census.sixer_table_f2()["types"]
+
+    def test_orbit_counts(self):
+        self.assertEqual(census.sixer_table_f2()["orbit_counts"], {"1": 7, "2": 7, "4": 63})
+
+    def test_the_4_2_type_has_no_general_position(self):
+        self.assertEqual(self.t["(4, 2)"]["sets"], 441)
+        self.assertEqual(self.t["(4, 2)"]["no_three_collinear"], 84)
+        self.assertEqual(self.t["(4, 2)"]["general_position"], 0)
+
+    def test_identity_type_has_no_general_position(self):
+        self.assertEqual(self.t["(1, 1, 1, 1, 1, 1)"]["general_position"], 0)
+
+    def test_three_types_do_admit_general_position(self):
+        positive = {k: v["general_position"] for k, v in self.t.items()
+                    if v["general_position"] > 0}
+        self.assertEqual(positive, {"(4, 1, 1)": 378, "(2, 2, 2)": 7,
+                                    "(2, 1, 1, 1, 1)": 7})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
