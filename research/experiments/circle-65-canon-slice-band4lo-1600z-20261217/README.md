@@ -1,0 +1,57 @@
+# circle-65-canon-slice-band4lo-1600z-20261217 — 未主張帯 1e10<e<=4e10（208軌道）の攻略取得・進捗push
+
+1600z長期レーンセッション。1530z進捗push 2時点（15:59Z・commit 652c500f）の
+帯別台帳で**未主張**だった 1e10<e<=4e10 帯（208軌道・sumRepE 4.056e12）を本セッションが取得する。
+1445z READMEの明記（「1e10-4e10の208軌道は通常窓レーンに残す」）に従い、
+tier-4x（4e10-1e11・1445z）・t3hi残り（5e9-1e10・1230z）・whale帯（e>1e12・1430z/1500z/1530z）
+のいずれの並走レーンとも重ならない。
+
+## 着手時点の再構築（1530z/1445zと同一手順・すべて公刊blobから・検証済み）
+
+- エンジン: `grind65_precompute.js`（0635z kit・72,487B）1-1421行
+  + `canon_section.js`（0830z kit・42,378B）→ `canon65.js`
+  sha256 `451556e152272cab4927d44b26fcf7960b75f7e49780d7b17018cd4eddd0f48c`
+  （1430z/1500z/1530z/1445z公刊値と完全一致）。
+- census65on65再生成: 565,278行・sha256
+  `8df102ba26768a86a231d6d7689e4bc0cb3ee7421c4e43b37a01ebaccd9d4a44`（K2564公刊値一致・172秒）。
+- canon-plan65再生成: 71,571軌道・sumRepE 2,109,423,046,364,023・
+  sizeHist {1:14, 2:52, 4:1720, 8:69785}（K2565公刊値完全一致）。
+- 帯抽出: 1e10<e<=4e10 は**208軌道・sumRepE 4,056,176,715,569**（1530z台帳 4.06e12 と一致）。
+  プロファイル: h1k2=104・h1k3=44・h1k4=22・h2k2=13・h2k3=14・h2k4=9・h4k4=1・h8k4=1。
+  e昇順（plan65.jsonlの順序）でインデックス奇偶2分割→laneA.reps/laneB.reps（各104軌道）。
+
+## 検証ゲート（grind起動前に実施・PASS）
+
+**rep 273223（k=2・h=1・e=1,221,596,464）**: `canon-slice65 --thresh 1e8` 完走
+（121 slices・complete=true・10.6秒）→ 1215z kit spot65t3.json 公刊recordと
+**leaves/closed/closedMultSum/cyclic/slices 全フィールド完全一致**
+（leaves=129,174,020・closed=1,492,808・closedMultSum=1,492,808・cyclic=0）。
+nodes は slice record 総和 434,850,343 vs 公刊 canon-run65 値 434,851,087
+（差744・0.00017%・1445z記載のとおり slice-mode と run-mode のノード会計差。
+証明値 leaves/closed/closedMultSum/cyclic への影響なし）。
+本ゲートは k=2・h=1 プロファイル（本帯104軌道と同一）で 1530zゲートと同一rep・同一結果。
+
+## 実行構成
+
+- 2コア環境で2レーン並列（控えめな並列度）。`drive_lane.sh` が各レーンのworklistを
+  e昇順に処理し、`canon-slice65 --thresh 1e9 --budget-ms 300000` を
+  complete=true まで自動resume（slice recordは `slice-lane{A,B}.jsonl` に追記）。
+  完了軌道ごとに `collect_lane.js` がgrind record形式（1445z tier4x-recordsと同一フィールド+slices）
+  を `records-lane{A,B}.jsonl` に追記。
+- 進捗pushごとに完了recordを `output/band4lo-records.jsonl` に統合して出版する。
+  未完了軌道の生スライスrecordはkit外（1445z規約に同じ。最大損失=1軌道ぶんのやり直し）。
+- `progress65.js`（1500z kit・verbatim）で未完了軌道の正確な残作業・不変式
+  （doneC+pendC==e）を検査する。
+
+## 進捗（このセクションはprogress pushごとに更新）
+
+- 第1回push（claim）: grind起動直後。完了軌道なし。
+
+## 開示
+
+- 11×11 空盤は **UNKNOWN のまま**。maxCircle(65)<=64 は open。本キットは
+  証明基盤の grind 進捗記録であり勝敗の断定要素を含まない。verdicts 不消費。
+- 未完のスライスレコードは証明値でない。完了時のみ集計（closed・closedMultSum・cyclic）を
+  証明値として扱う。
+- 環境リセットでローカルの slice-lane*.jsonl を喪失した場合は公刊recordから再構築し、
+  未完了軌道はやり直す（1430z/1445zと同一手順）。
