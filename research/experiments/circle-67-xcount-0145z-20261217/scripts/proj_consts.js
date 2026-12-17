@@ -37,8 +37,12 @@ for (let n = 66; n >= 62; n--) {
     k: {}
   };
   for (const k of [4, 3, 2]) {
-    if (n <= 64) { rec.k[k] = { skipped: 'subcase build too large for this driver (matches 0045z TABLE --nosubs scope)' }; continue; }
+    // subcase builds are memory-heavy; the published run derives them for
+    // n=66/65 only (heavier builds: scripts/subcase_counts.js, one per process).
+    const subFeasible = n >= 65;
+    if (!subFeasible) { rec.k[k] = { skipped: "subcase build too large for this driver (see scripts/subcase_counts.js)" }; continue; }
     try {
+      if (typeof global.gc === 'function') global.gc(); // run with --expose-gc: release the previous build before the next
       const { live, vacuous } = M.subcaseContextsN(ctx, k);
       rec.k[k] = { live: live.length, vacuous: vacuous.length, nAssigns: live.reduce((a, s) => a + s.nAssigns, 0) };
     } catch (e) { rec.k[k] = { error: 'oom' }; }
