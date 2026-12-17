@@ -110,6 +110,33 @@
 - 11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
   （repo checkout なし・慣例開示）・PC 到達不可（scheduled task）。
 
+## アドエンダム（同セッション後半）: minM(156) = 518341325 確定・156 は非 loophole
+
+出版直後のスラブ走査で minM(156) を確定した。
+
+- **スラブ走査**: `scan4q.js --b 520000000 --mlo 400000001 --mhi 518341325
+  --targets 156`（corn キャッシュ 5.2e8 拡張版 corn-b520m.bin 164MB・
+  構築 123.3s・走査 23.4s・visitedProc=3,106,133・決定性: 再実行で
+  secs フィールド以外 byte-identical）。
+- **結果**: スラブ (4e8, 518341325] の原始 ≥5 点類は 8 個
+  （nPrimGe5=8）で、すべて M=518341325。最小は 518341325。
+  [1,4e8] の nPrimGe5=0 と合わせて **minM(156) = 518341325**
+  （F 網羅・隙間なし）。
+- **156 は非 loophole**: minM(156)=518341325 の ncut5min = 257
+  （span 256・classSize 5）= first(156)。minM 類が first を直接達成
+  （= witness と一致）。走査の類解析と構成列挙の witness が span 256
+  で独立に一致（交叉検証）。
+- **「像なし」遮断は loophole 判定を決定しない**（新規構造観察）:
+  倍加像が退化する 3 ケースのうち 46→92 は非 loophole・78→156 は
+  非 loophole・82→164 は loophole。K2577 の遺承則（有限観察）は
+  像の存在を仮定する場合に限るべきで、「像なし」は判定不能型。
+- witness 因数分解（すべて 1mod4 素因数のみ・奇数・F 族）:
+  518341325 = 5²·37·53·97·109・461563345 = 5·17²·37·89·97・
+  267990125 = 5³·13·17·89·109。
+- minM(156)=518341325 は minM witness = first witness（非 loophole 型）。
+  164 は minM witness (267990125) ≠ first witness (461563345)
+  （loophole 型）。4|Q 帯で両型が隣接して観測された初例。
+
 ## 並走ノート
 
 1430z レーンの band8 kit（`band8-minm-1430z-20261217`, scripts 公開済み）
