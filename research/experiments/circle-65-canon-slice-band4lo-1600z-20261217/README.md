@@ -63,6 +63,17 @@ nodes は slice record 総和 434,850,343 vs 公刊 canon-run65 値 434,851,087
   追加実証（1445z V2/V5と整合）。merge後 **15/208軌道完了・全cyclic 0**
   （sumClosed=138,127,208・sumClosedMultSum=159,304,043・sumLeaves=1.179e10・sumNodes=4.046e10）。
   以後の同帯grindは本セッション（1600z）が行う。
+- 第4回push（16:50Z）: **29/208軌道完了・全cyclic 0**（sumClosed=262,128,327・
+  sumClosedMultSum=329,378,803・sumLeaves=2.219e10・sumNodes=7.616e10・
+  byK k2=20/k3=8/k4=1・byH h1=18/h2=11）。交叉検証は重複14/14全フィールド一致のまま。
+- **own-bug開示（運用・1600z）**: resume worklistスクリプトの動作確認を稼働中の
+  `laneB.reps` に対してin-placeで実行したところ、truncate直後の一瞬の空ファイル状態に
+  lane BのreadループがEOFを拾い、12軌道完了時点で誤ALLDONE終了した
+  （recordの喪失・重複なし・処理済み12軌道はexpectedリスト1-12行と完全一致）。
+  lane Bは残92軌道を `laneB2.reps` として16:44Zに再起動（lane Aは無影響・
+  expectedリスト1-13行と完全一致）。**教訓: 稼働中のworklistファイルをin-placeに
+  書き換えない。resumeスクリプトは別ファイル名（lane*-resume.reps）に書き出すよう修正済み**
+  （`scripts/make_worklists_resume.sh`）。
 
 ## 開示
 
