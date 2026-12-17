@@ -36,6 +36,9 @@ relations:
 - type: related
   target: K2568
   note: L3 を代入した倍化スラック恒等式 slack = 2(ncut5(C)−ncut5(S(C))−1) が同項で全 M に拡張・機械検証済み
+- type: related
+  target: K2570
+  note: 本文証明鎖ステップ1と 0530z キット README の TWO 行 ncut5(C₁) ≤ ndiagMin(C₁)/2+1 への erratum（反例 M=650・修正議論で結論は無傷）。下記 Erratum 2 参照
 artifacts:
 - path: research/experiments/doubling-dichotomy-proof-0530z-20261217/README.md
   role: proof
@@ -96,6 +99,9 @@ K2557 が q0 ≤ 50 の認証値 25/25 で観測し「全称形は予想」と�
      x = x₁−y₁+t_x, y = x₁+y₁+t_y の下で ncut5(C) = ndiagMin(C₁)+1 かつ
      ncut5(C₁) ≤ ndiagMin(C₁)/2+1 = (ncut5(C)+1)/2 ≤ ncut5(C)。
      K2554 同一性から ncut5(C₁) = first(q0)。奇数 witness が存在。
+     （0715z erratum: 「ncut5(C₁) ≤ ndiagMin(C₁)/2+1」の行は偽。
+     修正版 ncut5(C₁) ≤ ndiagMin(C₁) = ncut5(C)−1 で結論は不変。
+     下記 Erratum 2 参照。）
 2. **L1（一様パリティ）**: M 奇 ⟹ 表現は逆偶奇 ⟹ 類の点はすべて
    x ≡ y (mod 2)（E）またはすべて x ≢ y（O）。
    E ⟺ x(w0)+y(w0) が奇。系として range_u・range_v は常に偶数。
@@ -160,6 +166,36 @@ q0 = 3・M = 325 のみ」は **corpus 取り違え**だった。
   （slack 0 は L4 の等号で、違反ではない）。次課題2の類レベル補題は
   K2567 で反例により反証、最適類版は全データで成立（392/392）。
 
+## Erratum 2（0715z・2026-12-17）— TWO 証明行
+
+本文「証明の鎖」ステップ 1（s = 2k+1 ケース）と 0530z キット README
+の行
+
+> ncut5(C₁) ≤ ndiagMin(C₁)/2 + 1 = (ncut5(C)+1)/2 ≤ ncut5(C)
+
+のうち、点ごとの主張「任意の 5 点部分集合で
+max(range x₁, range y₁) ≤ ndiag/2」と、そこから出る不等式
+**ncut5(C₁) ≤ ndiagMin(C₁)/2+1** は偽。
+
+- **反例**: q0 = 3・M = 650 = 2·5²·13・w0 = (1,1) で
+  ncut5(C) = 17・ndiagMin(C₁) = 16・**ncut5(C₁) = 12 > 9**。
+  フル走査 56,044 ペア（q0 = 3..33 奇数・M ≡ 2 mod 4・M ≤ 1e6）と
+  witness 1,716 ペアで出版行に適合するペアは 0（K2570）。
+- **修正（初等）**: x = (u+v)/2・y = (v−u)/2（u = x−y・v = x+y）から
+  range(x) ≤ (range_u+range_v)/2 ≤ ndiag（y も同様）。よって任意の
+  5 点部分集合で max(range x, range y) ≤ ndiag（/2 なし）。最小化して
+  **ncut5(C₁) ≤ ndiagMin(C₁) = ncut5(C) − 1 < ncut5(C)**。
+- **影響**: TWO の結論（最適 witness は奇数 M）は修正議論で成り立ち
+  （L4 不要）。修正版は「偶数 M 類が first(q0) を達成する」仮定と直接
+  矛盾するため結論は強まる。**主定理・L1-L4・本項 aliases 行
+  「ncut5(C) = ndiagMin(C1)+1 >= ncut5(C1)」への影響はない**。
+- **副次**: 「M = 2M'（M' 奇数）」は v2 = 1（k = 0）のみを直接扱う。
+  v2 ≥ 3 は先の 2^k スケーリング（s = 2k ケースと同じ全単射）で
+  v2 = 1 に帰着させる必要がある（結論不変）。
+- 詳細・恒等式群（I1・I2-A/B・正確な恒等式 ncut5(C₁) = ndiagMin(C)/2+1・
+  同値系）は K2570 と同キット
+  （two-erratum-similarity-identities-0715z-20261217）参照。
+
 ## エピステミック状態
 
 定理は全称・初等証明（K2554 同一性定理に依存）。機械検証は有限の
@@ -179,7 +215,9 @@ check.py/build.py 未実施（repo checkout なし・慣例開示）。
    K2567 で反証済み（M = 576665・883745）。残る経路は
    **「ncut5 最適類 ⟹ slack ≥ 4」**の全称証明（有限裏付け:
    49 witness 全 392 類で最小 slack 4・出版表で奇数 q0 = 3..49 の
-   24/24 が first(q0) − first(2q0) ≥ 3・等号は q0 = 3 のみ）。
+   24/24 が first(q0) − first(2q0) ≥ 3・等号は q0 = 3 のみ。
+   0715z（K2570）で first(2q0) ≤ first(q0)−3 は奇数 q0 = 3..99
+   全部で有限確定済み・2q0 = 106..198 は新規上界）。
    K2568 の恒等式で「最適類では倍化で ncut5 が 3 以上落ちる」と
    読み替えられる。構造ルートは K2569 の対称性強制予想
    （非対称 ⟹ slack ≥ 6・センサス 225,024 類で反例 0）。
