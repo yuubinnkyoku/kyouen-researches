@@ -46,6 +46,9 @@ artifacts:
 - path: research/experiments/circle-66-m67-closure-0200z-20261217/output/census66on66-compact.jsonl.part-0
   role: data
   note: PART B m=66 ワークロード・センサス compact 表の前半（part-0..3 の4分割で公刊。結合 sha256 d706cfec5dfcebab7e0522c76c72d7145dc6dc0ce400602105666f78453078af・cat part-0 part-1 part-2 part-3 で復元）。全 89,797 行（k4 14,645/k3 27,032/k2 48,120・0045z TABLE と一致・総列挙 146,093,494,473,324 ≈ m=67-on-67 の約45倍・最大スライス k2 all-t=1 47.0T・ゼロ割当 504・1e6 未満 78,551）。各行 {"i":idx,"e":enumeration} で idx 順 = エンジン census66on66 順、extras 再現可能。4 回 byte-identical
+- path: research/experiments/circle-66-m67-closure-xcheck-0250z-20261217/scripts/xr66_third.py
+  role: independent-verifier
+  note: 0250z 第三者検証（xcheck）。Node（第1）・同梱 vantage（第2）とコード非共有の独立第 3 実装。直接 F 列挙（保持集合側）・min 基準 budget 枝刈り・整数交叉乗算円循環検査 (d·rx−a)²+(d·ry−b)²==a²+b²・Fraction(cot) 角度ソート・クラス別部分多重集合 t 構造列挙。ハイブリッド実行（65 ケース非枝刈りで leaves==xr2 厳密恒等式 919,712・6 ケース x/y 帯枝刈りで closed/cyclic 厳密・leaves≤xr2 許容）。22 checks 全 PASS（割当構造 71/71・XR2 総列挙 37,332,936・closed 49,656/cyclic 0・T0 自己テスト 17 項込み）。3 回 byte-identical（7977a7d9…）。同 kit に外部変異 4 種（3 KILL / 1 BENIGN 機序特定済み・kit 内蔵 7 変異と重複なし）と公刊 verifier 再実行記録（run67on66 3×・vantage 1× byte-identical）を同梱
 - path: research/experiments/circle-66-m67-closure-0200z-20261217/README.md
   role: documentation
   note: 成果・再現コマンド・検証電池・エピステミック状態（11×11 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施慣例の開示）・決定性記録（determinism-3x.md）・MANIFEST-sha256 同梱
@@ -109,6 +112,34 @@ K2541/K2542/K2545/K2551 と同一の設定（M(n)・maxCircle(n)・P(m)・弦多
   leaves==enumeration 恒等式（37,332,936）
 - 決定性: run67on66 3×・vantage 3×・census66on66 4×・mut66 3×・census66 3×
   すべて byte-identical（determinism-3x.md）
+
+## 第三者検証（0250z xcheck・独立第 3 実装）
+
+- 0250z セッション（K2555 著者セッションと独立）が xcheck kit
+  `research/experiments/circle-66-m67-closure-xcheck-0250z-20261217/` で
+  検証。kit 取得時の git blob SHA 26/26・MANIFEST 25/25・compact 結合
+  sha256 一致（X0）。
+- 公刊 verifier 再実行: run67on66 3 回が公刊 jsonl と byte-identical
+  （sha256 508ea777… ×3）・同梱 Python vantage 1 回が公刊 vantage.json と
+  byte-identical（83b66d71…）（X1）。
+- 独立第 3 実装 `xr66_third.py`（Python・第 2 実装ともコード非共有・
+  補集合でなく保持集合 F の直接列挙・整数交叉乗算の円循環検査・
+  Fraction(cot) 角度ソート等の独立軸）が 22 checks 全 PASS:
+  割当構造 71/71・XR2 37,332,936（byK 一致）・per-case closed/cyclic
+  全一致（49,656/0）・非枝刈り 65 ケースで leaves==enumeration 厳密
+  （919,712）（XR）。3 回 byte-identical。
+- 外部変異 4 種（kit 内蔵 7 変異と重複なし）: boundK 分母 407（KILL・
+  closed 451,392）・閉包 TY 除去（KILL・"closed set does not close"）・
+  M30 符号反転（KILL・陽性対照 FAIL）・窓+1（BENIGN・cost が窓+1
+  ちょうどの t 構造なし）（X2）。
+- 構造観察: 第 3 実装の枝刈り 6 ケースすべてで pruned leaves == closed
+  （計 47,728）。主張ではなく観察として記録。
+- erratum 候補（chain-owner 判断待ち）: 0200z セッションログ実装知見の
+  「m=67 キャンペーンでは逆像閉性により leaves==列挙だった」は Node
+  エンジンの run67on66 については誤り（公刊 leaves 総和 5,485,513 =
+  列挙の 14.7%・per-case node-leaves ≤ xr2 は 71/71 成立）。
+  leaves==enumeration は枝刈りなしの vantage 側のみで成立。
+  closed/cyclic・本項の閉包主張への影響なし。
 
 ## PART B（m=66 ワークロード・センサス・閉包主張なし）
 
