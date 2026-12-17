@@ -1,14 +1,18 @@
 # MANIFEST-sha256 — circle-65-canon-slice-whale-1840z-20261217
 
+第2回進捗push時点（19:20Z snapshot）:
+
 | file | bytes | sha256 |
 |---|---|---|
-| README.md | 4,820 | 8c96cd7cba37f6caddf0e19d97b393245a2465b3f01a1006399f5cd961e624f8 |
+| README.md | 5,479 | 790ded72fa9c64f5fb4528c97fb2898a040895b19719c117f75fb86ff9a6495e |
 | scripts/grind_driver.sh | 488 | da1162237fc3762de9c61a9139fc84f39a316bf806463268cad3adb5b1f2a417 |
 | scripts/progress65.js | 2,153 | 91eb7dd7964eee4826e23fe67965e299bf50af533b096a725b88bcd2a7d1dda5 |
-| output/whale-269412.jsonl | 178,215 | 9c6a3c0e45fbb306b36d18aaa24635410d3a76f6dc514cdb9ebec628d463b87b |
-| output/whale-269414.jsonl | 174,365 | b7e9f9bf510daf5e5879fcef4f34ad27ca0e0843fd2a2da151934a8adf59f082 |
-| output/progress-269412.json | 309 | 016b80e36d1608a7abfdb8abaa0deaed37e5410966217cd6f2425e9bb0e449aa |
-| output/progress-269414.json | 308 | 76284198d62ec0f0b448a2219e29e852f9e2de2abd6f32e24f9562cbca37c942 |
+| output/whale-269412.jsonl | 187,847 | 08f83e4316bae093a881cb40c6a6b9952a7b045def73f87f9faf8c80875ea356 |
+| output/whale-269414.jsonl | 179,799 | 7734fde355e56e2557bf79f72526979adfa621ac4d30c8eafe03424ba6576fab |
+| output/progress-269412.json | 310 | 2e7e2d69bf64c7873596a857a8eaff361e3b2efcb20e726988198d90f41f1fd7 |
+| output/progress-269414.json | 310 | 82227b97008f5b9327cc1e542db467aefb1701d95df419a0e9df96edeeb1fe14 |
 
 備考: scripts 2件は1720z kitの公刊blobとverbatim（byte-exact）。output/whale-*.jsonl は
-18:46Z resume起動から19:05Z snapshot時点の生record（1720z出版分を含む累積・resume証書）。
+18:46Z resume起動から19:20Z snapshot時点の生record（1720z出版分を含む累積・resume証書）。
+progress-*.json は第2回snapshot時点のprogress65出力（第1回分はcommit eff21129の
+MANIFEST参照）。

@@ -43,6 +43,13 @@ e=1,961,960,668,680）を本セッションが引き継いでgrind継続する**
   実測レート: 269412約1.03e8 c/s・269414約8.9e7 c/s（1720z実績と整合・1プロセスずつ）。
   snapshot: whale-269412.jsonl 178,215B sha256 `9c6a3c0e45fbb306b36d18aaa24635410d3a76f6dc514cdb9ebec628d463b87b`・
   whale-269414.jsonl 174,365B sha256 `b7e9f9bf510daf5e5879fcef4f34ad27ca0e0843fd2a2da151934a8adf59f082`。
+- 第2回push（19:20Z）: **269412 doneCfrac 18.48%**（63 done slices・leaves=20,827,217,998・
+  closed=311,087,193・closedMultSum=311,087,193・**cyclic 0**・不変式OK）・
+  **269414 doneCfrac 16.62%**（55 done slices・leaves=19,962,221,313・closed=296,944,321・
+  closedMultSum=296,944,321・**cyclic 0**・不変式OK）。
+  snapshot: whale-269412.jsonl 187,847B sha256 `08f83e4316bae093a881cb40c6a6b9952a7b045def73f87f9faf8c80875ea356`・
+  whale-269414.jsonl 179,799B sha256 `7734fde355e56e2557bf79f72526979adfa621ac4d30c8eafe03424ba6576fab`。
+  resume起点から+4.56pp/+4.55pp（34分・2プロセス・実測約1.06e8/9.0e7 c/s）。
 
 ## 次回セッションへのresume手順
 
