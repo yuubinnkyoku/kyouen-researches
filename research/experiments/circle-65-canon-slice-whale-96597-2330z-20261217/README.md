@@ -1,0 +1,74 @@
+# circle-65-canon-slice-whale-96597-2330z-20261217 — whale攻略第十二レーン（96597 resume・cluster 0）
+
+2330z長期レーンセッション。claim時点の最新main HEAD e4202598（23:46:10Z）で主張状況を確認し、
+**whale rep 96597（k=3・size=4・h=2・e=1,343,013,188,128・cluster 0・members [96597,96598,96601,96602]）のresume grindを本セッションが取得**した。
+
+## claim（着手主張）
+
+- 他レーンと重ならない: 269412（2130zレーン・23:23Z push 6時点69.41%・完走見積~00:23Z）・
+  269414（2230zレーン・23:38Z reset復旧後にworker再開）・269416（1920zレーン・21:17Z claim・fresh）・
+  96599・96603（完走済み）。96597は2140zレーンが「record取得不能のため見送り」、
+  2230zレーンがseed取得問題を解決した（push 3版が35.98%起点で取得可能）が着手には至っておらず、
+  本レーンがその解決を引き継いで取得する。
+- seed: 1430z kit `output/whale-96597.jsonl` の **push 3版（commit bc93bd0b・995,174B・
+  sha256 d0e65ae3…・827 done・doneCfrac 35.98%・pendC 859,787,276,635・cyclic 0・不変式OK）**。
+  現main版（1,096,424B・40.27%）はGitHub contents APIの1MB上限超えで取得不能（2230zと同一結論）。
+  2230zレーンの処方どおり「push 3版 + 末尾LF付与」をseedとする。
+- thresh 1e9（cluster 0の1920zレーン（96599完走）・1430z seedと同一。2130z/2230zのcluster 5とは異なる）。
+
+## 着手時点の再構築（全SHA一致・検証済み・2026-12-17 23:36-23:47Z）
+
+- エンジン: `canon65par.js`（sha256 `df9bf4617f09fd7c86c4b03bde0944fa8d5297217080b3515838c59e58ef6efc`
+  一致・113,910B・1840z parallel kit公刊blob）。
+- census65on65再生成: 565,278行・sha256 `8df102ba26768a86a231d6d7689e4bc0cb3ee7421c4e43b37a01ebaccd9d4a44`
+  （K2564公刊値一致・単一プロセス・188s）。
+- canon-plan65再生成: 71,571軌道・sha256 `08ae539ac507d76317e77e52f31edf83def361a594157b9e529cddae24f4b6c3`
+  （K2565公刊値一致）。rep 96597行: k=3・size=4・h=2・e=1343013188128・
+  extras [[1,-1,-1],[1,-1,1]]・members [96597,96598,96601,96602]。
+- 検証ゲート: rep 273223（k2h1・e=1,221,596,464）`canon-slice65 --thresh 1e8` 完走・
+  出力sha256 `8f2ca366fbbcd95e723207c529953cdaa928892df556c2b5f7ec3183960ef42b` が1720z公刊recordと
+  **byte-identical（第12レーン再現）**。553 record（121 done・432 splits）。
+- seed取得: push 3版をget_file_contentsのsha指定で完全取得（995,174B・sha256 `d0e65ae3…` 一致・
+  2,078行）+末尾LF付与。`progress65` で 827 done・doneCfrac 35.98%・doneC=483,225,911,493・
+  pendC=859,787,276,635・cyclic 0・不変式OK（2230z公刊値と全フィールド一致）。
+
+## phase A・cluster 0分割木の独立再検証（本セッション成果）
+
+- phase A（純split展開・thresh 1e9・--only 空ファイル・seedから）: 新規split 2,621件追加で
+  **完全分割木3,872 split**（1920z phaseA-cluster0-summaryのcluster 0木と同数）。
+  pending葉（c>0）2,846枚（c==0葉200枚はDFS対象外）・pendC 859,787,276,635・不変式OK。
+- **分割木同一性のレーン横断独立再検証**: 1920z kit出版の `whale-96599-complete.jsonl`
+  （4分割part再構成・3,772,027B・sha256 `5a939da1…` 公刊値一致・3,872 split+3,673 done）との
+  slice単位比較で **3,872/3,872 splitのc0/c1がbyte-identical（mismatch 0・片側のみ0）**。
+  K2596のcluster 0同一性を、1920z（fresh/34.65%起点）とは独立な
+  「1430z push 3版（35.98%起点）」からの再現として確認（output/xcheck-96597-96599-tree.json）。
+- 含意（1720z構造発見の再確認）: 分割木共有により、96599の完走recordが96597の
+  残作業2,846葉の正確なc値表として機能する。
+
+## 実行構成（2130z/2230zレーンproduction recipeの踏襲・threshのみcluster 0用に適応）
+
+- partition: 2,846葉 → 2 worker × 1,423葉（round-robin・disjoint）。
+- worker: `worker-driver99.sh`（2130z kit worker-driver.shをthresh 1e9・作業dir適応・それ以外verbatim）で
+  `canon-slice65 --thresh 1e9 --budget-ms 270000 --only` をcomplete=trueまで自動resume。
+  1呼び出し1起動・setsid nohup。23:46Zに2 worker起動。
+- **完走判定はpendC==0**（workerのcomplete=trueは自分のリストの完了のみ・maxNodes abort反復に注意・歴代知見継承）。
+- 進捗は環境リセットに備えてincrementを随時出版（increment-extract2.js・2130z方式）。
+
+## 進捗（progress pushごとに更新）
+
+- 第1回push（claim）: 再構築・ゲート・phase A・分割木照合完了・worker 2本起動直後（23:46Z）。
+
+## 出版形式
+
+1430z push 3版seed + 本kitの `output/inc1-96597.jsonl`・`inc2-…`（seed・直前incのすべてに
+含まれないrecord）から `merge-dedup.js`（slice_partition.js merge）でフルrecordを再構成する
+（多層出版・歴代規約）。抽出は `scripts/increment-extract2.js`（2130z kitとverbatim）。
+
+## 開示
+
+- **11×11空盤はUNKNOWNのまま**。maxCircle(65)≤64 open。本キットは証明基盤のgrind進捗記録であり
+  勝敗の断定要素を含まない。verdicts不消費。
+- 未完のwhaleレコードは証明値でない。完了時のみ集計（closed・closedMultSum・cyclic）を証明値として扱う。
+- 未完了軌道の生スライスrecord（worker別ファイル）はkit外（歴代規約に同じ）。
+- 他レーンが存命中だった場合の重複grindについては、決定的エンジンによるbyte-identical recordである
+  ためmerge-dedupで安全に統合できる（dedupIdenticalで吸収）。
