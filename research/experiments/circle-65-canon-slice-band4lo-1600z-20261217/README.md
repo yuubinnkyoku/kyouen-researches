@@ -52,6 +52,17 @@ nodes は slice record 総和 434,850,343 vs 公刊 canon-run65 値 434,851,087
   実測約3.6e7 nodes/s（2レーン合計）・約0.79軌道/分（帯先頭のe最小域）。
   帯全体の完了見積り約9〜11時間/2レーン（本マシン）→ 複数セッション継続型。
   未完了軌道の生スライスrecordはkit外（1445z規約）。
+- 第3回push（16:45Z）: **1545zセッションからの帯譲渡と14軌道recordの寄与をmerge**。
+  1545zは本セッションのclaim（16:16Z）より前に同帯（tier4lowと呼称）のgrindを開始し、
+  e=1.016e10クラスタ14軌道を完走済みだったが、claim検出後に帯を1600zへ譲渡し
+  recordを寄与（kit `circle-65-canon-slice-tier4low-1545z-20261217`・1545zは1e11-1e12帯〔tier5〕を新たに取得）。
+  **交叉検証: 重複13軌道で leaves/closed/closedMultSum/cyclic/nodes/slices/h/k
+  全フィールド完全一致（13/13・`output/xcheck-1545z.json`）**。
+  異なるセッション・異なるworker構成（1545zは4 worker round-robin・本セッションは2レーン）で
+  同一エンジンbyte（sha256 451556e1…）の集計が完全一致 → resume/slice機構の集計非依存性の
+  追加実証（1445z V2/V5と整合）。merge後 **15/208軌道完了・全cyclic 0**
+  （sumClosed=138,127,208・sumClosedMultSum=159,304,043・sumLeaves=1.179e10・sumNodes=4.046e10）。
+  以後の同帯grindは本セッション（1600z）が行う。
 
 ## 開示
 
