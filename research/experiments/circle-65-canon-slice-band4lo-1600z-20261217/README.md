@@ -96,6 +96,10 @@ nodes は slice record 総和 434,850,343 vs 公刊 canon-run65 値 434,851,087
   `merge_records.sh`/`band_summary.js` はリセット越えで公刊record（39軌道）を
   入力に含めるよう修正（`records-published.jsonl` をmerge基線に追加・dedupはrep単位）。
   交叉検証14/14一致維持。
+- 第8回push（17:44Z）: **60/208軌道完了・全cyclic 0**（sumClosed=612,667,866・
+  sumClosedMultSum=731,990,245・sumLeaves=5.085e10・sumNodes=1.746e11・
+  byK k2=39/k3=17/k4=4・byH h1=41/h2=19）。session logに続報1-3
+  （1545z譲渡・own-bug・リセット復旧）を追記。
 
 ## 開示
 
