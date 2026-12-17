@@ -74,6 +74,13 @@ nodes は slice record 総和 434,850,343 vs 公刊 canon-run65 値 434,851,087
   expectedリスト1-13行と完全一致）。**教訓: 稼働中のworklistファイルをin-placeに
   書き換えない。resumeスクリプトは別ファイル名（lane*-resume.reps）に書き出すよう修正済み**
   （`scripts/make_worklists_resume.sh`）。
+- 第5回push（17:04Z）: **39/208軌道完了・全cyclic 0**（sumClosed=373,864,879・
+  sumClosedMultSum=461,049,335・sumLeaves=3.134e10・sumNodes=1.076e11・
+  byK k2=25/k3=11/k4=3・byH h1=25/h2=14）。交叉検証14/14一致維持。
+  実測レート約0.8軌道/分・3.7e7 nodes/s（2レーン）。
+  次回セッションへの引き継ぎ: 公刊 `output/band4lo-records.jsonl` の完了repを
+  `scripts/make_worklists_resume.sh` で除外して `lane*-resume.reps` から
+  `drive_lane.sh` を再起動すればよい（エンジン・census・planの再構築手順は上記のとおり）。
 
 ## 開示
 
