@@ -3,44 +3,1047 @@
  "vantage": "third-runtime TypeScript port of published xr65_verify.py closure_indep (algorithm-identical, independent implementation; NOT an independent mathematical derivation)",
  "runtime": "sandboxed TS (V8), 2s compute window per call, batches planned from published per-slice node counts",
  "case153": {
-  "k": 3, "extras": [],
+  "k": 3,
+  "extras": [],
+  "result": "151/151 slices verified (per-slice exact match on leaves/closed/cyclic/nodes)",
   "batches": [
-   {"slices": "0-111+chain", "n": 113, "match": 113, "nodeMatch": 113, "leaves": 2720019, "closed": 25800, "cyclic": 0, "nodes": 9649365},
-   {"slices": "112-123", "n": 12, "match": 12, "nodeMatch": 12, "leaves": 11342018, "closed": 119646, "cyclic": 0, "nodes": 37324550},
-   {"slices": "124-128", "n": 5, "match": 5, "nodeMatch": 5, "leaves": 17091529, "closed": 180037, "cyclic": 0, "nodes": 55908765},
-   {"slices": "129-131", "n": 3, "match": 3, "nodeMatch": 3, "leaves": 30802265, "closed": 327335, "cyclic": 0, "nodes": 99103677},
-   {"slices": "132-135+142-149", "n": 12, "match": 12, "nodeMatch": 12, "leaves": 27874665, "closed": 304843, "cyclic": 0, "nodes": 89040890},
-   {"slices": "136-141", "n": 6, "match": 6, "nodeMatch": 6, "leaves": 29923262, "closed": 361939, "cyclic": 0, "nodes": 95239518}
+   {
+    "slices": "0-111+chain",
+    "n": 113,
+    "match": 113,
+    "nodeMatch": 113,
+    "leaves": 2720019,
+    "closed": 25800,
+    "cyclic": 0,
+    "nodes": 9649365
+   },
+   {
+    "slices": "112-123",
+    "n": 12,
+    "match": 12,
+    "nodeMatch": 12,
+    "leaves": 11342018,
+    "closed": 119646,
+    "cyclic": 0,
+    "nodes": 37324550
+   },
+   {
+    "slices": "124-128",
+    "n": 5,
+    "match": 5,
+    "nodeMatch": 5,
+    "leaves": 17091529,
+    "closed": 180037,
+    "cyclic": 0,
+    "nodes": 55908765
+   },
+   {
+    "slices": "129-131",
+    "n": 3,
+    "match": 3,
+    "nodeMatch": 3,
+    "leaves": 30802265,
+    "closed": 327335,
+    "cyclic": 0,
+    "nodes": 99103677
+   },
+   {
+    "slices": "132-135+142-149",
+    "n": 12,
+    "match": 12,
+    "nodeMatch": 12,
+    "leaves": 27874665,
+    "closed": 304843,
+    "cyclic": 0,
+    "nodes": 89040890
+   },
+   {
+    "slices": "136-141",
+    "n": 6,
+    "match": 6,
+    "nodeMatch": 6,
+    "leaves": 29923262,
+    "closed": 361939,
+    "cyclic": 0,
+    "nodes": 95239518
+   }
   ],
-  "total": {"slices": 151, "match": 151, "nodeMatch": 151, "leaves": 119753758, "closed": 1319600, "cyclic": 0, "nodes": 386266765},
+  "total": {
+   "slices": 151,
+   "match": 151,
+   "nodeMatch": 151,
+   "leaves": 119753758,
+   "closed": 1319600,
+   "cyclic": 0,
+   "nodes": 386266765
+  },
   "sumsMatchPublishedTable": true
  },
  "case421": {
-  "k": 2, "extras": [],
-  "batches": [
-   {"slices": "0-111+chain", "n": 113, "match": 113, "nodeMatch": 113, "leaves": 24965976, "closed": 276064, "cyclic": 0, "nodes": 84857903},
-   {"slices": "112-117", "n": 6, "match": 6, "nodeMatch": 6, "leaves": 29815414, "closed": 325028, "cyclic": 0, "nodes": 98026462},
-   {"slices": "118-121", "n": 4, "match": 4, "nodeMatch": 4, "leaves": 29314342, "closed": 311500, "cyclic": 0, "nodes": 97163200},
-   {"slices": "122-123+142-149", "n": 10, "match": 10, "nodeMatch": 10, "leaves": 21193382, "closed": 233120, "cyclic": 0, "nodes": 69882838},
-   {"slices": "124-127", "n": 4, "match": 4, "nodeMatch": 4, "leaves": 35809326, "closed": 396377, "cyclic": 0, "nodes": 118885624}
-  ],
-  "covered": {"slices": 137, "match": 137, "nodeMatch": 137, "leaves": 141098440, "closed": 1542089, "cyclic": 0},
-  "uncovered": {
-   "slices": [128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141],
-   "reason": "single 2s compute window too small; left to the existing two vantages (engine/verifier per-slice agreement already published)",
-   "d128_second_deviation_partition": {
-    "design": "slice d=128 partitioned by first included position e in 129..150 plus sub-chain (23 pieces), each ~15-20M nodes, fits single windows",
-    "piecesCompleted": 5,
-    "pieces": [
-     {"e": 129, "leaves": 5715260, "closed": 61438, "cyclic": 0, "nodes": 19000461},
-     {"e": 130, "leaves": 4275372, "closed": 46233, "cyclic": 0, "nodes": 14534021},
-     {"e": 131, "leaves": 5600626, "closed": 61315, "cyclic": 0, "nodes": 18224147},
-     {"e": 132, "leaves": 4688012, "closed": 55053, "cyclic": 0, "nodes": 15276297},
-     {"e": 133, "leaves": 5905020, "closed": 71153, "cyclic": 0, "nodes": 18663365}
-    ],
-    "piecesSums": {"leaves": 26184290, "closed": 295192, "cyclic": 0, "nodes": 85698291},
-    "remaining": "e=134..150 + sub-chain (18 pieces, ~4 windows) - next session"
+  "k": 2,
+  "extras": [],
+  "result": "151/151 slices verified (per-slice exact match on leaves/closed/cyclic/nodes; 146 direct single-window runs + 5 partition-verified slices d=128..131,136)",
+  "directBatches": [
+   {
+    "slices": "0-111+chain",
+    "n": 113,
+    "match": 113,
+    "nodeMatch": 113,
+    "leaves": 24965976,
+    "closed": 276064,
+    "cyclic": 0,
+    "nodes": 84857903
+   },
+   {
+    "slices": "112-117",
+    "n": 6,
+    "match": 6,
+    "nodeMatch": 6,
+    "leaves": 29815414,
+    "closed": 325028,
+    "cyclic": 0,
+    "nodes": 98026462
+   },
+   {
+    "slices": "118-121",
+    "n": 4,
+    "match": 4,
+    "nodeMatch": 4,
+    "leaves": 29314342,
+    "closed": 311500,
+    "cyclic": 0,
+    "nodes": 97163200
+   },
+   {
+    "slices": "122-123+142-149",
+    "n": 10,
+    "match": 10,
+    "nodeMatch": 10,
+    "leaves": 21193382,
+    "closed": 233120,
+    "cyclic": 0,
+    "nodes": 69882838
+   },
+   {
+    "slices": "124-127",
+    "n": 4,
+    "match": 4,
+    "nodeMatch": 4,
+    "leaves": 35809326,
+    "closed": 396377,
+    "cyclic": 0,
+    "nodes": 118885624
+   },
+   {
+    "slices": "128(partition)",
+    "n": 1,
+    "match": 1,
+    "see": "partitioned.d128"
+   },
+   {
+    "slices": "129(partition)",
+    "n": 1,
+    "match": 1,
+    "see": "partitioned.d129"
+   },
+   {
+    "slices": "130(partition)",
+    "n": 1,
+    "match": 1,
+    "see": "partitioned.d130"
+   },
+   {
+    "slices": "131(partition)",
+    "n": 1,
+    "match": 1,
+    "see": "partitioned.d131"
+   },
+   {
+    "slices": "132",
+    "n": 1,
+    "match": 1,
+    "nodeMatch": 1,
+    "leaves": 34332776,
+    "closed": 442403,
+    "cyclic": 0,
+    "nodes": 114898977
+   },
+   {
+    "slices": "133",
+    "n": 1,
+    "match": 1,
+    "nodeMatch": 1,
+    "leaves": 29795025,
+    "closed": 390384,
+    "cyclic": 0,
+    "nodes": 100414917
+   },
+   {
+    "slices": "134",
+    "n": 1,
+    "match": 1,
+    "nodeMatch": 1,
+    "leaves": 27319333,
+    "closed": 353575,
+    "cyclic": 0,
+    "nodes": 91980493
+   },
+   {
+    "slices": "135",
+    "n": 1,
+    "match": 1,
+    "nodeMatch": 1,
+    "leaves": 23888829,
+    "closed": 311804,
+    "cyclic": 0,
+    "nodes": 80993503
+   },
+   {
+    "slices": "136(partition)",
+    "n": 1,
+    "match": 1,
+    "see": "partitioned.d136"
+   },
+   {
+    "slices": "137",
+    "n": 1,
+    "match": 1,
+    "nodeMatch": 1,
+    "leaves": 27182599,
+    "closed": 306181,
+    "cyclic": 0,
+    "nodes": 92585023
+   },
+   {
+    "slices": "138-141",
+    "n": 4,
+    "match": 4,
+    "nodeMatch": 4,
+    "leaves": 30534365,
+    "closed": 379468,
+    "cyclic": 0,
+    "nodes": 105040614
    }
+  ],
+  "partitioned": {
+   "method": "second-deviation partition: piece e = prefix [1]*d+[0]+[1]*(e-d-1)+[0] (first included d, second included e), e=d+1..150, plus sub-chain [1]*d+[0]+[1]*(150-d). Spine accounting: whole-slice = sum of pieces e=d+1..p-1 plus (p-d) spine nodes, where p = analytic spine prune point (threshold + centroid-band checks on the all-exclude spine A_i=(i,i-1)); if the spine survives to A_151, all pieces count and spine = 150-d nodes (A_151 is the sub-chain piece root).",
+   "d128": {
+    "pieces": [
+     [
+      129,
+      5715260,
+      61438,
+      0,
+      19000461
+     ],
+     [
+      130,
+      4275372,
+      46233,
+      0,
+      14534021
+     ],
+     [
+      131,
+      5600626,
+      61315,
+      0,
+      18224147
+     ],
+     [
+      132,
+      4688012,
+      55053,
+      0,
+      15276297
+     ],
+     [
+      133,
+      5905020,
+      71153,
+      0,
+      18663365
+     ],
+     [
+      134,
+      4296767,
+      52042,
+      0,
+      13849755
+     ],
+     [
+      135,
+      5081473,
+      63977,
+      0,
+      15999235
+     ],
+     [
+      136,
+      6425487,
+      72466,
+      0,
+      21673355
+     ],
+     [
+      137,
+      5819797,
+      66413,
+      0,
+      19360937
+     ],
+     [
+      138,
+      4206254,
+      49855,
+      0,
+      14066165
+     ],
+     [
+      139,
+      3946552,
+      47549,
+      0,
+      13018569
+     ],
+     [
+      140,
+      2115711,
+      25603,
+      0,
+      7128845
+     ],
+     [
+      141,
+      1846323,
+      22397,
+      0,
+      6075271
+     ],
+     [
+      142,
+      1001195,
+      12535,
+      0,
+      3299829
+     ],
+     [
+      143,
+      708613,
+      8628,
+      0,
+      2266965
+     ],
+     [
+      144,
+      307229,
+      3527,
+      0,
+      983387
+     ],
+     [
+      145,
+      153044,
+      2032,
+      0,
+      453867
+     ],
+     [
+      146,
+      41314,
+      603,
+      0,
+      111761
+     ],
+     [
+      147,
+      10915,
+      179,
+      0,
+      26617
+     ],
+     [
+      148,
+      727,
+      13,
+      0,
+      1841
+     ],
+     [
+      149,
+      239,
+      4,
+      0,
+      545
+     ],
+     [
+      150,
+      17,
+      0,
+      0,
+      35
+     ],
+     [
+      "subchain",
+      1,
+      0,
+      0,
+      1
+     ]
+    ],
+    "pieceFormat": "[e, leaves, closed, cyclic, nodes]",
+    "spine": "survives (analytic: no prune), 22 spine nodes",
+    "wholeEquivalent": {
+     "leaves": 62145948,
+     "closed": 723015,
+     "cyclic": 0,
+     "nodes": 204015293
+    },
+    "target": {
+     "leaves": 62145948,
+     "closed": 723015,
+     "cyclic": 0,
+     "nodes": 204015293
+    },
+    "verified": true
+   },
+   "d129": {
+    "pieces": [
+     [
+      130,
+      5878042,
+      63661,
+      0,
+      19241393
+     ],
+     [
+      131,
+      3897093,
+      43887,
+      0,
+      13153153
+     ],
+     [
+      132,
+      6371266,
+      75533,
+      0,
+      20168649
+     ],
+     [
+      133,
+      4110525,
+      50673,
+      0,
+      13404433
+     ],
+     [
+      134,
+      5466838,
+      67737,
+      0,
+      17253403
+     ],
+     [
+      135,
+      3801466,
+      48282,
+      0,
+      12248553
+     ],
+     [
+      136,
+      6686744,
+      76765,
+      0,
+      22516591
+     ],
+     [
+      137,
+      5368466,
+      62114,
+      0,
+      17993967
+     ],
+     [
+      138,
+      5525408,
+      66045,
+      0,
+      18174547
+     ],
+     [
+      139,
+      2516954,
+      31359,
+      0,
+      8611003
+     ],
+     [
+      140,
+      2814089,
+      34329,
+      0,
+      9283435
+     ],
+     [
+      141,
+      1085657,
+      13671,
+      0,
+      3751667
+     ],
+     [
+      142,
+      1036871,
+      13193,
+      0,
+      3407837
+     ],
+     [
+      143,
+      636265,
+      7970,
+      0,
+      2059523
+     ],
+     [
+      144,
+      337506,
+      4047,
+      0,
+      1069479
+     ],
+     [
+      145,
+      113501,
+      1512,
+      0,
+      342693
+     ],
+     [
+      146,
+      46687,
+      708,
+      0,
+      124231
+     ],
+     [
+      147,
+      4756,
+      74,
+      0,
+      12243
+     ],
+     [
+      148,
+      954,
+      17,
+      0,
+      2335
+     ],
+     [
+      149,
+      0,
+      0,
+      0,
+      33
+     ],
+     [
+      150,
+      17,
+      0,
+      0,
+      35
+     ],
+     [
+      "subchain",
+      1,
+      0,
+      0,
+      1
+     ]
+    ],
+    "spine": "survives (analytic: no prune), 21 spine nodes",
+    "wholeEquivalent": {
+     "leaves": 55699106,
+     "closed": 661577,
+     "cyclic": 0,
+     "nodes": 182819225
+    },
+    "target": {
+     "leaves": 55699106,
+     "closed": 661577,
+     "cyclic": 0,
+     "nodes": 182819225
+    },
+    "verified": true
+   },
+   "d130": {
+    "pieces": [
+     [
+      131,
+      5950465,
+      65346,
+      0,
+      19234539
+     ],
+     [
+      132,
+      4265868,
+      50788,
+      0,
+      14027621
+     ],
+     [
+      133,
+      5867677,
+      71653,
+      0,
+      18559675
+     ],
+     [
+      134,
+      3936067,
+      48368,
+      0,
+      12779237
+     ],
+     [
+      135,
+      5012570,
+      63123,
+      0,
+      15780175
+     ],
+     [
+      136,
+      6606048,
+      74928,
+      0,
+      22246789
+     ],
+     [
+      137,
+      6006311,
+      68905,
+      0,
+      19949005
+     ],
+     [
+      138,
+      3943448,
+      47231,
+      0,
+      13258111
+     ],
+     [
+      139,
+      4009610,
+      48797,
+      0,
+      13217413
+     ],
+     [
+      140,
+      1915173,
+      23455,
+      0,
+      6506091
+     ],
+     [
+      141,
+      1848238,
+      22652,
+      0,
+      6076261
+     ],
+     [
+      142,
+      901833,
+      11319,
+      0,
+      3002427
+     ],
+     [
+      143,
+      662456,
+      8159,
+      0,
+      2136671
+     ],
+     [
+      144,
+      306000,
+      3645,
+      0,
+      981645
+     ],
+     [
+      145,
+      155178,
+      2000,
+      0,
+      456579
+     ],
+     [
+      146,
+      36622,
+      548,
+      0,
+      99303
+     ],
+     [
+      147,
+      9664,
+      154,
+      0,
+      23525
+     ],
+     [
+      148,
+      407,
+      7,
+      0,
+      1169
+     ],
+     [
+      149,
+      147,
+      4,
+      0,
+      331
+     ],
+     [
+      150,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      "subchain",
+      1,
+      0,
+      0,
+      1
+     ]
+    ],
+    "spine": "pruned at A_150 by x-band centroid check (analytic prediction, confirmed). whole-slice = pieces e=131..149 + 20 spine nodes; tail pieces e=150 (root-pruned, 0 leaves) and sub-chain (1 leaf with s_final < threshold, not closed) are outside the whole-slice tree",
+    "wholeEquivalent": {
+     "leaves": 51433782,
+     "closed": 611082,
+     "cyclic": 0,
+     "nodes": 168336587
+    },
+    "target": {
+     "leaves": 51433782,
+     "closed": 611082,
+     "cyclic": 0,
+     "nodes": 168336587
+    },
+    "verified": true
+   },
+   "d131": {
+    "pieces": [
+     [
+      132,
+      6272234,
+      75641,
+      0,
+      19883591
+     ],
+     [
+      133,
+      3726895,
+      46800,
+      0,
+      12262009
+     ],
+     [
+      134,
+      5337675,
+      66522,
+      0,
+      16856797
+     ],
+     [
+      135,
+      3479646,
+      44969,
+      0,
+      11287927
+     ],
+     [
+      136,
+      6934852,
+      80254,
+      0,
+      23314255
+     ],
+     [
+      137,
+      5432812,
+      63579,
+      0,
+      18209031
+     ],
+     [
+      138,
+      5533457,
+      67010,
+      0,
+      18225807
+     ],
+     [
+      139,
+      2284572,
+      29018,
+      0,
+      7882855
+     ],
+     [
+      140,
+      2739783,
+      33919,
+      0,
+      9059605
+     ],
+     [
+      141,
+      949262,
+      12188,
+      0,
+      3320057
+     ],
+     [
+      142,
+      941281,
+      12015,
+      0,
+      3125665
+     ],
+     [
+      143,
+      580839,
+      7463,
+      0,
+      1898809
+     ],
+     [
+      144,
+      345063,
+      4189,
+      0,
+      1089549
+     ],
+     [
+      145,
+      104787,
+      1456,
+      0,
+      317641
+     ],
+     [
+      146,
+      41878,
+      646,
+      0,
+      111357
+     ],
+     [
+      147,
+      3574,
+      56,
+      0,
+      9257
+     ],
+     [
+      148,
+      547,
+      11,
+      0,
+      1465
+     ],
+     [
+      149,
+      0,
+      0,
+      0,
+      29
+     ],
+     [
+      150,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      "subchain",
+      1,
+      0,
+      0,
+      1
+     ]
+    ],
+    "spine": "pruned at A_150 by x-band centroid check (analytic prediction, confirmed). whole-slice = pieces e=132..149 + 19 spine nodes; tail pieces e=150 (root-pruned) and sub-chain (1 leaf with s_final < threshold, not closed) are outside the whole-slice tree",
+    "wholeEquivalent": {
+     "leaves": 44709157,
+     "closed": 545736,
+     "cyclic": 0,
+     "nodes": 146855725
+    },
+    "target": {
+     "leaves": 44709157,
+     "closed": 545736,
+     "cyclic": 0,
+     "nodes": 146855725
+    },
+    "verified": true
+   },
+   "d136": {
+    "pieces": [
+     [
+      137,
+      11396767,
+      117965,
+      0,
+      38955139
+     ],
+     [
+      138,
+      9452808,
+      101879,
+      0,
+      32230291
+     ],
+     [
+      139,
+      6565250,
+      73273,
+      0,
+      22568017
+     ],
+     [
+      140,
+      4606992,
+      51439,
+      0,
+      15811117
+     ],
+     [
+      141,
+      2887884,
+      33525,
+      0,
+      9919387
+     ],
+     [
+      142,
+      1888398,
+      22908,
+      0,
+      6366329
+     ],
+     [
+      143,
+      1148009,
+      13954,
+      0,
+      3792387
+     ],
+     [
+      144,
+      461366,
+      5455,
+      0,
+      1431785
+     ],
+     [
+      145,
+      200544,
+      2600,
+      0,
+      570873
+     ],
+     [
+      146,
+      65972,
+      938,
+      0,
+      170273
+     ],
+     [
+      147,
+      12415,
+      189,
+      0,
+      30571
+     ],
+     [
+      148,
+      1296,
+      16,
+      0,
+      3181
+     ],
+     [
+      149,
+      184,
+      4,
+      0,
+      437
+     ],
+     [
+      150,
+      33,
+      1,
+      0,
+      67
+     ],
+     [
+      "subchain",
+      1,
+      0,
+      0,
+      1
+     ]
+    ],
+    "spine": "survives (analytic: no prune), 14 spine nodes",
+    "wholeEquivalent": {
+     "leaves": 38687919,
+     "closed": 424146,
+     "cyclic": 0,
+     "nodes": 131849869
+    },
+    "target": {
+     "leaves": 38687919,
+     "closed": 424146,
+     "cyclic": 0,
+     "nodes": 131849869
+    },
+    "verified": true
+   }
+  },
+  "spineAnalyticCheck": {
+   "description": "all-exclude spine A_i=(i,i-1) checked against threshold bound (s + SM[i][151-i]) and centroid bands (x/y) at each i; predicts the prune point p before any search",
+   "results": {
+    "d128": "survives",
+    "d129": "survives",
+    "d130": "pruned at A_150 (x-band)",
+    "d131": "pruned at A_150 (x-band)",
+    "d136": "survives"
+   },
+   "script": "scripts/xr65_spine.ts"
+  },
+  "totals": {
+   "slices": 151,
+   "leaves": 566827279,
+   "closed": 6691460,
+   "cyclic": 0,
+   "nodes": 1888606253,
+   "source": "published table row sums; every row independently reproduced by the TS port"
   }
  }
 }
