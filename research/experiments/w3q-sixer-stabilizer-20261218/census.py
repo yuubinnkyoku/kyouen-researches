@@ -270,3 +270,75 @@ def sixer_table_f2():
         out[str(lam)] = {"sets": total, "no_three_collinear": nocoll, "general_position": gp}
     return {"orbit_counts": {str(k): len(v) for k, v in sorted(by_size.items())},
             "types": out}
+
+
+# ---- the full table: every orbit type of S6 over F_2 --------------------------------
+# A Galois-stable 6-point set of type lambda has its points in the subfields F_{2^k} with
+# k | lambda_i, so the candidates are the points of PG(2, F_{2^k}) for k in lambda -- not all
+# of PG(2, F_{2^m}).  Arithmetic for the collinearity and conic tests happens in F_{2^m}.
+
+S6_TYPES = [(6,), (5, 1), (4, 2), (4, 1, 1), (3, 3), (3, 2, 1),
+            (3, 1, 1, 1), (2, 2, 2), (2, 2, 1, 1), (2, 1, 1, 1, 1), (1, 1, 1, 1, 1, 1)]
+
+
+def _points_by_orbit_size(parts, m):
+    """For each k in parts: the F_{2^m}-orbits of size exactly k, as tuples of points."""
+    import orbits as orbmod
+    Fb = field(2 ** m)
+    out = {}
+    for k in sorted(set(parts)):
+        Fs = field(2 ** k)
+        table = orbmod.subfield_table(Fs, Fb)
+        small = shapes.pg2_points(Fs)
+        orbits_k = []
+        seen = set()
+        for P in small:
+            emb = shapes.normalise(Fb, tuple(table[x] for x in P))
+            if emb in seen:
+                continue
+            orb = orbmod.orbit(Fb, emb, 2)
+            if len(orb) != k:
+                continue
+            seen.update(orb)
+            orbits_k.append(orb)
+        out[k] = orbits_k
+    return out
+
+
+_FULL_TABLE = {}
+
+
+def sixer_table_f2_full():
+    """Exhaustive over F_2 for all eleven orbit types of S6 (cached)."""
+    if _FULL_TABLE:
+        return _FULL_TABLE
+    import itertools
+    from collections import Counter
+    out = {}
+    for lam in S6_TYPES:
+        from math import gcd
+        m = 1
+        for p_ in lam:
+            m = m * p_ // gcd(m, p_)
+        Fb = field(2 ** m)
+        orb = _points_by_orbit_size(lam, m)
+        need = Counter(lam)
+        if any(len(orb.get(s, [])) < c for s, c in need.items()):
+            out[str(lam)] = {"sets": 0, "no_three_collinear": 0, "general_position": 0,
+                             "note": "not enough orbits"}
+            continue
+        groups = [list(itertools.combinations(orb[s], c)) for s, c in sorted(need.items())]
+        total = nocoll = gp = 0
+        for combo in itertools.product(*groups):
+            ps = [p for group in combo for o in group for p in o]
+            if len(ps) != 6:
+                continue
+            total += 1
+            if collinear_triples(Fb, ps):
+                continue
+            nocoll += 1
+            if shapes.conic_det(Fb, ps) != 0:
+                gp += 1
+        out[str(lam)] = {"sets": total, "no_three_collinear": nocoll, "general_position": gp}
+    _FULL_TABLE.update(out)
+    return out

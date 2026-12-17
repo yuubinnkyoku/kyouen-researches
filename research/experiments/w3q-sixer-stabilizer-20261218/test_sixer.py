@@ -324,6 +324,24 @@ class F2SixerTableTests(unittest.TestCase):
     def test_identity_type_has_no_general_position(self):
         self.assertEqual(self.t["(1, 1, 1, 1, 1, 1)"]["general_position"], 0)
 
+    def test_the_full_table_over_all_eleven_types(self):
+        full = census.sixer_table_f2_full()
+        positive = {k: v["general_position"] for k, v in full.items()
+                    if v["general_position"] > 0}
+        self.assertEqual(len(positive), 7)
+        failing = sorted(k for k, v in full.items() if v["general_position"] == 0)
+        self.assertEqual(failing, ["(1, 1, 1, 1, 1, 1)", "(2, 2, 1, 1)", "(3, 3)", "(4, 2)"])
+
+    def test_six_cycle_and_five_one_are_realisable(self):
+        full = census.sixer_table_f2_full()
+        self.assertEqual(full["(6,)"]["general_position"], 224)
+        self.assertEqual(full["(5, 1)"]["general_position"], 672)
+
+    def test_three_three_is_killed_by_the_conic_condition(self):
+        full = census.sixer_table_f2_full()
+        self.assertEqual(full["(3, 3)"]["no_three_collinear"], 28)
+        self.assertEqual(full["(3, 3)"]["general_position"], 0)
+
     def test_three_types_do_admit_general_position(self):
         positive = {k: v["general_position"] for k, v in self.t.items()
                     if v["general_position"] > 0}

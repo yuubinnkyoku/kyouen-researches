@@ -324,10 +324,24 @@ def gate_census():
     gate("CENSUS/f2_three_types_do_have_general_position",
          sum(1 for v in types.values() if v["general_position"] > 0) == 3,
          {k: v["general_position"] for k, v in types.items()})
+    full = census.sixer_table_f2_full()
+    n_ok = sum(1 for v in full.values() if v["general_position"] > 0)
+    gate("CENSUS/f2_full_table_seven_of_eleven_types_have_general_position", n_ok == 7, n_ok)
+    failing = sorted(k for k, v in full.items() if v["general_position"] == 0)
+    gate("CENSUS/f2_failing_types_are_42_33_2211_and_identity",
+         failing == ["(1, 1, 1, 1, 1, 1)", "(2, 2, 1, 1)", "(3, 3)", "(4, 2)"], failing)
+    gate("CENSUS/f2_six_cycle_and_five_one_are_realisable",
+         full["(6,)"]["general_position"] == 224 and
+         full["(5, 1)"]["general_position"] == 672,
+         {"(6,)": full["(6,)"]["general_position"],
+          "(5, 1)": full["(5, 1)"]["general_position"]})
+    gate("CENSUS/f2_three_three_is_excluded_by_the_conic_condition",
+         full["(3, 3)"]["no_three_collinear"] == 28 and
+         full["(3, 3)"]["general_position"] == 0, full["(3, 3)"])
     gate("CENSUS/f2_the_4_2_exclusion_is_exhaustive_not_sampled",
          types["(4, 2)"]["sets"] == 441 and types["(4, 2)"]["no_three_collinear"] == 84,
          types["(4, 2)"])
-    return {"f2_sixer_table": table,
+    return {"f2_sixer_table_full": full, "f2_sixer_table": table,
             "witness_terms": w["terms"], "counts": w["counts"], "t_sequence": taus,
             "singular_points": w["singular_points"], "class": cls,
             "note": "F_64 was also checked once by hand: #X(F_64) = 4289, t_6 = 3"}
