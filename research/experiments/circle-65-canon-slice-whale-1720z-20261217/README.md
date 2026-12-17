@@ -46,7 +46,22 @@ nodes は slice record 総和 434,850,343 vs 公刊 canon-run65 値 434,851,087
 
 ## 進捗（このセクションはprogress pushごとに更新）
 
-- 第1回push（claim・17:3xZ）: grind起動直後。初回窓のDP計数とDFS進行中。
+- 第1回push（claim・17:31Z）: grind起動直後。初回窓のDP計数とDFS進行中。
+- 第2回push（17:39Z）: **269412 doneCfrac 1.57%**（6 done slices・leaves=1,777,292,444・
+  closed=30,862,308・closedMultSum=30,862,308・**cyclic 0**・不変式OK）・
+  **269414 doneCfrac 0.23%**（1 done slice・leaves=259,995,139・closed=4,847,461・
+  closedMultSum=4,847,461・**cyclic 0**・不変式OK）。
+  実測レート: 269412約7.4e7 c/s（開始から平均・1プロセス）。
+- **構造交叉検証（第2回pushで出版）**: 269410（1645z公刊record・同一e・同一プロファイルの
+  quartet隣接軌道）と269412（本セッション）のDP分割木を比較したところ、
+  **共通431 split sliceすべてで c0/c1 が完全一致（不一致0）**
+  （`output/xcheck-269410-269412-split-tree.json`）。一方、共通6 done sliceのleaves
+  （正準DFS葉）は0/6で不一致（軌道固有）。これはK2564のe構造決定性
+  （eは(k, t-structure)のみで決まる）の**分割木全体への拡張観察**である:
+  同一(k, t-structure)軌道ではslice境界とDP計数cが全节点で軌道非依存であり、
+  正準列挙の葉・閉包・cyclicのみが軌道固有。
+  1645zの269410 resume recordは完了時の269412/269414/269416の正確な残作業会計
+  （split木のc値表）としてそのまま使える。
 
 ## 開示
 

@@ -1,0 +1,18 @@
+{
+ "mode": "xcheck-split-tree",
+ "repA": 269410,
+ "laneA": "1645z-published",
+ "repB": 269412,
+ "laneB": "1720z-this-session",
+ "e": "1961960668680",
+ "profile": "k2-size8-h1",
+ "splitSlicesA": 439,
+ "splitSlicesB": 431,
+ "commonSplits": 431,
+ "splitCMatch": 431,
+ "splitCMismatch": 0,
+ "commonDoneSlices": 6,
+ "leavesMatch": 0,
+ "leavesMismatch": 6,
+ "note": "同一(k,t-structure)軌道（269410/269412・同一e）のDP分割木は共通split全节点でc0/c1完全一致。leaves（正準DFS葉）は軌道固有で不一致（構造決定性のe（K2564）の分割木全体への拡張観察）"
+}

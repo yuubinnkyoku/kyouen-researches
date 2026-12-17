@@ -43,3 +43,16 @@
 
 - 完了軌道のみ証明値として集計。途中結果から勝敗は断定しない。
 - 11×11 空盤 UNKNOWN・verdicts 不消費・check.py/build.py 未実施（repo checkoutなし・慣例開示）。
+
+## 第2回push（17:39Z）: 進捗と構造交叉検証
+
+- 269412 doneCfrac 1.57%（6 done slices・closed=30,862,308・cyclic 0・不変式OK）。
+- 269414 doneCfrac 0.23%（1 done slice・closed=4,847,461・cyclic 0・不変式OK）。
+- 構造交叉検証: 1645z公刊の269410 record（同一e・同一プロファイルquartet隣接軌道）と
+  本セッションの269412 recordのDP分割木比較で**共通431 split全节点でc0/c1完全一致・不一致0**。
+  共通6 done sliceのleavesは0/6で不一致（正準DFS葉は軌道固有）。
+  K2564のe構造決定性の分割木全体への拡張観察として記録
+  （kit output/xcheck-269410-269412-split-tree.json）。
+- own-bug（運用・開示）: 1回のbash呼び出しで2つのバックグラウンドdriverを起動すると
+  2つ目が生存しない（census分割実行・driver起動の両方で再確認・1645zの
+  「バックグラウンド起動は1コマンドずつ」教訓の再実証）。1コマンド1呼び出しで解決。
