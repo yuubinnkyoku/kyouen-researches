@@ -128,6 +128,26 @@
    "(5, 1)": true,
    "(6,)": true
   },
+  "minimal_field": {
+   "counts": {
+    "2": 7,
+    "3": 2,
+    "4": 2
+   },
+   "minimal_q": {
+    "(1, 1, 1, 1, 1, 1)": 4,
+    "(2, 1, 1, 1, 1)": 2,
+    "(2, 2, 1, 1)": 4,
+    "(2, 2, 2)": 2,
+    "(3, 1, 1, 1)": 2,
+    "(3, 2, 1)": 2,
+    "(3, 3)": 3,
+    "(4, 1, 1)": 2,
+    "(4, 2)": 3,
+    "(5, 1)": 2,
+    "(6,)": 2
+   }
+  },
   "note": "F_64 was also checked once by hand: #X(F_64) = 4289, t_6 = 3",
   "singular_points": {
    "16": null,
@@ -1581,6 +1601,36 @@
    "ok": true
   },
   {
+   "detail": {
+    "2": 7,
+    "3": 2,
+    "4": 2
+   },
+   "gate": "CENSUS/minimal_field_counts_are_7_2_2",
+   "ok": true
+  },
+  {
+   "detail": {
+    "(3, 3)": 3,
+    "(4, 2)": 3
+   },
+   "gate": "CENSUS/minimal_field_three_for_4_2_and_3_3",
+   "ok": true
+  },
+  {
+   "detail": {
+    "(1, 1, 1, 1, 1, 1)": 4,
+    "(2, 2, 1, 1)": 4
+   },
+   "gate": "CENSUS/minimal_field_four_for_2211_and_identity",
+   "ok": true
+  },
+  {
+   "detail": {},
+   "gate": "CENSUS/no_orbit_type_needs_more_than_q4",
+   "ok": true
+  },
+  {
    "detail": "all 11",
    "gate": "CENSUS/f4_all_eleven_types_have_a_witness",
    "ok": true
@@ -1604,7 +1654,7 @@
   }
  ],
  "gates_failed": 0,
- "gates_total": 95,
+ "gates_total": 99,
  "incidence": {
   "collision": [
    {

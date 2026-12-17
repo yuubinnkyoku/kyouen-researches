@@ -338,6 +338,19 @@ def gate_census():
     gate("CENSUS/f2_three_three_is_excluded_by_the_conic_condition",
          full["(3, 3)"]["no_three_collinear"] == 28 and
          full["(3, 3)"]["general_position"] == 0, full["(3, 3)"])
+    mf = census.minimal_field_table()
+    gate("CENSUS/minimal_field_counts_are_7_2_2",
+         mf["counts"] == {"2": 7, "3": 2, "4": 2}, mf["counts"])
+    gate("CENSUS/minimal_field_three_for_4_2_and_3_3",
+         mf["minimal_q"]["(4, 2)"] == 3 and mf["minimal_q"]["(3, 3)"] == 3,
+         {k: mf["minimal_q"][k] for k in ("(4, 2)", "(3, 3)")})
+    gate("CENSUS/minimal_field_four_for_2211_and_identity",
+         mf["minimal_q"]["(2, 2, 1, 1)"] == 4 and
+         mf["minimal_q"]["(1, 1, 1, 1, 1, 1)"] == 4,
+         {k: mf["minimal_q"][k] for k in ("(2, 2, 1, 1)", "(1, 1, 1, 1, 1, 1)")})
+    gate("CENSUS/no_orbit_type_needs_more_than_q4",
+         all(v is not None and v <= 4 for v in mf["minimal_q"].values()),
+         {k: v for k, v in mf["minimal_q"].items() if v is None or v > 4})
     f4 = census.f4_witnesses()
     gate("CENSUS/f4_all_eleven_types_have_a_witness",
          all(f4.values()) and len(f4) == 11,
@@ -350,6 +363,7 @@ def gate_census():
          types["(4, 2)"])
     return {"f2_sixer_table_full": full, "f2_sixer_table": table,
             "f4_witnesses_all_eleven": f4,
+            "minimal_field": mf,
             "witness_terms": w["terms"], "counts": w["counts"], "t_sequence": taus,
             "singular_points": w["singular_points"], "class": cls,
             "note": "F_64 was also checked once by hand: #X(F_64) = 4289, t_6 = 3"}

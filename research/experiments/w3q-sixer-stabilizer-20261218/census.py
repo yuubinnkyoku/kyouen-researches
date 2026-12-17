@@ -281,13 +281,13 @@ S6_TYPES = [(6,), (5, 1), (4, 2), (4, 1, 1), (3, 3), (3, 2, 1),
             (3, 1, 1, 1), (2, 2, 2), (2, 2, 1, 1), (2, 1, 1, 1, 1), (1, 1, 1, 1, 1, 1)]
 
 
-def _points_by_orbit_size(parts, m):
-    """For each k in parts: the F_{2^m}-orbits of size exactly k, as tuples of points."""
+def _points_by_orbit_size(parts, m, q=2):
+    """For each k in parts: the F_{q^m}-orbits of size exactly k, as tuples of points."""
     import orbits as orbmod
-    Fb = field(2 ** m)
+    Fb = field(q ** m)
     out = {}
     for k in sorted(set(parts)):
-        Fs = field(2 ** k)
+        Fs = field(q ** k)
         table = orbmod.subfield_table(Fs, Fb)
         small = shapes.pg2_points(Fs)
         orbits_k = []
@@ -296,7 +296,7 @@ def _points_by_orbit_size(parts, m):
             emb = shapes.normalise(Fb, tuple(table[x] for x in P))
             if emb in seen:
                 continue
-            orb = orbmod.orbit(Fb, emb, 2)
+            orb = orbmod.orbit(Fb, emb, q)
             if len(orb) != k:
                 continue
             seen.update(orb)
@@ -308,10 +308,13 @@ def _points_by_orbit_size(parts, m):
 _FULL_TABLE = {}
 
 
-def sixer_table_f2_full():
-    """Exhaustive over F_2 for all eleven orbit types of S6 (cached)."""
-    if _FULL_TABLE:
-        return _FULL_TABLE
+_GENERAL_TABLE = {}
+
+
+def sixer_table_general(q=2):
+    """Exhaustive over F_q for all eleven orbit types of S6 (cached per q)."""
+    if q in _GENERAL_TABLE:
+        return _GENERAL_TABLE[q]
     import itertools
     from collections import Counter
     out = {}
@@ -320,8 +323,8 @@ def sixer_table_f2_full():
         m = 1
         for p_ in lam:
             m = m * p_ // gcd(m, p_)
-        Fb = field(2 ** m)
-        orb = _points_by_orbit_size(lam, m)
+        Fb = field(q ** m)
+        orb = _points_by_orbit_size(lam, m, q)
         need = Counter(lam)
         if any(len(orb.get(s, [])) < c for s, c in need.items()):
             out[str(lam)] = {"sets": 0, "no_three_collinear": 0, "general_position": 0,
@@ -340,6 +343,50 @@ def sixer_table_f2_full():
             if shapes.conic_det(Fb, ps) != 0:
                 gp += 1
         out[str(lam)] = {"sets": total, "no_three_collinear": nocoll, "general_position": gp}
+    _GENERAL_TABLE[q] = out
+    return out
+
+
+SMALL_TYPES = [(4, 2), (4, 1, 1), (3, 3), (3, 2, 1), (3, 1, 1, 1),
+               (2, 2, 2), (2, 2, 1, 1), (2, 1, 1, 1, 1), (1, 1, 1, 1, 1, 1)]
+
+
+def sixer_table_small(q):
+    """The orbit types whose parts are at most 4, i.e. those needing only F_{q^4}."""
+    import itertools
+    from collections import Counter
+    from math import gcd
+    out = {}
+    for lam in SMALL_TYPES:
+        m = 1
+        for p_ in lam:
+            m = m * p_ // gcd(m, p_)
+        Fb = field(q ** m)
+        orb = _points_by_orbit_size(lam, m, q)
+        need = Counter(lam)
+        if any(len(orb.get(s, [])) < c for s, c in need.items()):
+            out[str(lam)] = {"sets": 0, "no_three_collinear": 0, "general_position": 0,
+                             "note": "not enough orbits"}
+            continue
+        groups = [list(itertools.combinations(orb[s], c)) for s, c in sorted(need.items())]
+        total = nocoll = gp = 0
+        for combo in itertools.product(*groups):
+            ps = [p for group in combo for o in group for p in o]
+            if len(ps) != 6:
+                continue
+            total += 1
+            if collinear_triples(Fb, ps):
+                continue
+            nocoll += 1
+            if shapes.conic_det(Fb, ps) != 0:
+                gp += 1
+        out[str(lam)] = {"sets": total, "no_three_collinear": nocoll, "general_position": gp}
+    return out
+
+
+def sixer_table_f2_full():
+    """Backwards-compatible name for q = 2."""
+    out = sixer_table_general(2)
     _FULL_TABLE.update(out)
     return out
 
@@ -352,3 +399,32 @@ def f4_witnesses(q=4):
         rec = orbmod.realise(lam, q=q, seed=9)
         out[str(lam)] = bool(rec)
     return out
+
+
+def minimal_field_table():
+    """The smallest q for which each S6 orbit type has a general-position configuration.
+
+    q = 2 is exhaustive (recomputed, cheap).  q = 3 is read from output/table_q3_small.json
+    because that enumeration costs about twelve minutes.  q = 4 is existence by witness.
+    """
+    import json
+    q2 = sixer_table_general(2)
+    q3 = {}
+    path = os.path.join(HERE, "output", "table_q3_small.json")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as fh:
+            q3 = json.load(fh)
+    q4 = f4_witnesses()
+    out = {}
+    for lam in S6_TYPES:
+        key = str(lam)
+        if q2.get(key, {}).get("general_position", 0) > 0:
+            out[key] = 2
+        elif q3.get(key, {}).get("general_position", 0) > 0:
+            out[key] = 3
+        elif q4.get(key):
+            out[key] = 4
+        else:
+            out[key] = None
+    return {"minimal_q": out,
+            "counts": {str(k): sum(1 for v in out.values() if v == k) for k in (2, 3, 4)}}

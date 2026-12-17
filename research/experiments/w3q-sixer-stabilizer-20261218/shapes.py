@@ -49,15 +49,22 @@ def normalise(F, P):
     raise ValueError("zero vector")
 
 
+_PG2_CACHE = {}
+
+
 def pg2_points(F):
-    """All points of PG(2,q) in normalised form."""
+    """All points of PG(2,q) in normalised form (cached by q)."""
+    if F.q in _PG2_CACHE:
+        return _PG2_CACHE[F.q]
     pts = []
     for x in range(F.q):
         for y in range(F.q):
             for z in range(F.q):
                 if x or y or z:
                     pts.append(normalise(F, (x, y, z)))
-    return sorted(set(pts))
+    out = sorted(set(pts))
+    _PG2_CACHE[F.q] = out
+    return out
 
 
 def det3(F, A, B, C):

@@ -123,6 +123,18 @@ if model.get("census"):
     add("`t = 1,3,1,−1,1` は `t₅ = t₃` で `U⁸ = 1`、`t₄ = −1` で位数が 4 でも 2 でもないことを示す。")
     add("特異点は `F_2..F_16` の全数走査で無し。類は位数 8・周期型 `(8,8,8,2,1)`・`t₁ = 1`。")
     add()
+if model.get("census", {}).get("minimal_field"):
+    mf = model["census"]["minimal_field"]
+    add("## 最小の体（S₆ の 11 型）")
+    add()
+    add("| 最小 q | 型 | 型数 |")
+    add("|---|---|---|")
+    for q in (2, 3, 4):
+        types = [k for k, v in mf["minimal_q"].items() if v == q]
+        add("| %d | %s | %d |" % (q, ", ".join("`%s`" % x for x in types), len(types)))
+    add()
+    add("F_2 は全数、F_4 は witness、F_3 は全数（`(2,2,1,1)` と `(1^6)` が 0 個）に支えられている。")
+    add()
 if model.get("census", {}).get("f2_sixer_table_full"):
     ft = model["census"]["f2_sixer_table_full"]
     add("## F_2 上の sixer 実現（S₆ の 11 型すべて全数）")
