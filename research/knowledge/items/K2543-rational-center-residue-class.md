@@ -254,3 +254,15 @@ kit `research/experiments/first-appearance-n23-25-2305z-20261216/`。
 first(62)∈{40,41}）を落としていた（first(17)∈{38,39}・
 first(12)∈{40,41} は掲載済み）。minq 表からの予測生成時の
 取りこぼし。数値・定理・既掲載予測への影響なし。
+
+## 0045z 追記（盤フィット則の窓形反例・ncut* 形への拡張）
+
+本項の盤フィット則（K2547 で類不変量 nfull* に訂正した窓形
+first(q0)∈{nfull*(q0), nfull*(q0)−1}）の全称形は **q0=11 で反例**:
+first(11)=28（n=28 完全 3 点組列挙・48 円すべて M=27,625）に対し
+nfull*(11)=30（K2547 監査値）で窓 {29,30} の外（nfull*−2）。
+弱形 first(q0)≤nfull*(q0) は存続（出現 22 値で 22/22）。
+正しい不変量は ncut*(q0)（全 admissible M 上の min ncut5・5 点部分
+集合の最小スパン）で、first(q0)=ncut*(q0) が出現 22 値で 22/22 の
+予想として提示。詳細・検証層は K2549 と kit
+`research/experiments/first-appearance-n28-41-0045z-20261217/`。
