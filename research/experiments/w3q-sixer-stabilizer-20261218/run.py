@@ -361,6 +361,14 @@ def gate_char3():
         data = json.load(fh)
     gate("CHAR3/two_thousand_random_F3_cubics_are_all_singular",
          data["tried"] == 2000 and data["smooth_over_F3"] == 0, data)
+    import json as _json
+    rpath = os.path.join(OUT, "char3_reduction.json")
+    if os.path.exists(rpath):
+        with open(rpath, encoding="utf-8") as fh:
+            red = _json.load(fh)
+        gate("CHAR3/smooth_char0_cubics_all_degenerate_mod_3",
+             red["smooth_over_proxy"] >= 20 and red["smooth_mod_3"] == 0,
+             {"smooth_at_101": red["smooth_over_proxy"], "smooth_mod_3": red["smooth_mod_3"]})
     gate("CHAR3/the_test_can_still_say_smooth_elsewhere",
          data["fermat_smooth_F2"] and data["fermat_smooth_F5"],
          {"F2": data["fermat_smooth_F2"], "F5": data["fermat_smooth_F5"]})
