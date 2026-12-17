@@ -2033,10 +2033,29 @@
    },
    "gate": "SWEEP/pruning_is_sharp_enough_to_be_meaningful",
    "ok": true
+  },
+  {
+   "detail": {
+    "reached_f27": 19,
+    "reached_f9": 53,
+    "samples": 400
+   },
+   "gate": "SEARCH3/the_count_prefix_is_common_at_F3",
+   "ok": true
+  },
+  {
+   "detail": 0,
+   "gate": "SEARCH3/no_smooth_candidate_found",
+   "ok": true
+  },
+  {
+   "detail": 19,
+   "gate": "SEARCH3/the_negative_is_not_vacuous",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 120,
+ "gates_total": 123,
  "incidence": {
   "collision": [
    {
@@ -3909,6 +3928,14 @@
    "trace": 7
   }
  ],
+ "search_f3": {
+  "note": "at F_3 about 5% of random forms match the target count prefix, so counts cannot discriminate there; smoothness is the decisive test.",
+  "reached_f27": 19,
+  "reached_f9": 53,
+  "samples": 400,
+  "seconds": 58.6,
+  "smooth_hits": 0
+ },
  "setting": {
   "excluded": "characteristic 3",
   "lattice": "NS = Z^7, form diag(1,-1^6), h = 3H - sum e_i (h.h = 3)",

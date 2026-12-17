@@ -475,6 +475,22 @@ class SweepTests(unittest.TestCase):
         self.assertGreater(self.data["reached_f8"], 1000)
 
 
+class SearchF3Tests(unittest.TestCase):
+    """The counts admit many pseudo-witnesses at F_3, so the search is not vacuous."""
+
+    @classmethod
+    def setUpClass(cls):
+        path = os.path.join(HERE, "output", "search_f3.json")
+        with open(path, encoding="utf-8") as fh:
+            cls.data = json.load(fh)
+
+    def test_the_prefix_is_common(self):
+        self.assertGreater(self.data["reached_f27"], 0)
+
+    def test_no_smooth_hit(self):
+        self.assertEqual(self.data["smooth_hits"], 0)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

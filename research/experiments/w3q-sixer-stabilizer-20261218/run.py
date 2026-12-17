@@ -204,6 +204,25 @@ def gate_sweep():
                         "(11,13,89)": "order 4, 4^6 1^3, t=3"}}
 
 
+def gate_search_f3():
+    """At F_3 the point counts are NOT selective: many forms match, but all are singular."""
+    import json
+    path = os.path.join(OUT, "search_f3.json")
+    with open(path, encoding="utf-8") as fh:
+        data = json.load(fh)
+    gate("SEARCH3/the_count_prefix_is_common_at_F3", data["reached_f27"] > 0,
+         {"samples": data["samples"], "reached_f9": data["reached_f9"],
+          "reached_f27": data["reached_f27"]})
+    gate("SEARCH3/no_smooth_candidate_found", data["smooth_hits"] == 0, data["smooth_hits"])
+    gate("SEARCH3/the_negative_is_not_vacuous",
+         data["reached_f27"] >= 4, data["reached_f27"])
+    return {"samples": data["samples"], "reached_f9": data["reached_f9"],
+            "reached_f27": data["reached_f27"], "smooth_hits": data["smooth_hits"],
+            "seconds": data.get("seconds"),
+            "note": "at F_3 about 5% of random forms match the target count prefix, so counts "
+                    "cannot discriminate there; smoothness is the decisive test."}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -694,6 +713,7 @@ def main():
     construct_out = gate_construct()
     ledger_out = gate_ledger()
     sweep_out = gate_sweep()
+    search3_out = gate_search_f3()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -731,6 +751,7 @@ def main():
         "constructed": construct_out,
         "ledger": ledger_out,
         "sweep": sweep_out,
+        "search_f3": search3_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
