@@ -1,0 +1,54 @@
+{
+ "control_passed": true,
+ "count": 9,
+ "killed": 9,
+ "mutants": [
+  {
+   "detail": "ERROR: setUpClass (test_zeta.ClassTests)",
+   "name": "reflection uses the wrong sign convention",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_h_and_its_72_roots (test_zeta.LatticeTests.test_h_and_its_72_roots)",
+   "name": "root search drops the l-coefficient 2 roots",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_isometry_is_integral_and_fixes_h (test_zeta.IsometryTests.test_isometry_is_inte",
+   "name": "isometry matrix is left un-transposed",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_char_poly_is_reciprocal_up_to_det (test_zeta.IsometryTests.test_char_poly_is_re",
+   "name": "Faddeev-LeVerrier loses the sign of the trace term",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_divisibility_direction_and_multiplicity_trap (test_zeta.IsometryTests.test_divi",
+   "name": "divisibility test reduces the wrong way round",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_newton_recovers_the_char_poly (test_zeta.IsometryTests.test_newton_recovers_the",
+   "name": "Newton recovery forgets to divide by k",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_6_is_not_a_trace (test_zeta.ClassTests.test_6_is_not_a_trace)",
+   "name": "trace skips the last basis vector",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_diagonal_cubics_over_F5_are_all_the_same_type (test_zeta.FieldTests.test_diagon",
+   "name": "cubic evaluation uses x instead of x^3",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_singular_detector_is_not_vacuous (test_zeta.FieldTests.test_singular_detector_i",
+   "name": "singularity detector never finds anything",
+   "verdict": "killed"
+  }
+ ],
+ "note": "mutate.py copies this directory beside itself, applies one textual mutation and runs the test suite with cwd set to the copy; a no-mutation control runs first, because a copy that cannot import the modules kills every mutant without running a single test",
+ "survived": 0
+}
