@@ -79,7 +79,7 @@ def main():
 
     if not os.path.isdir(OUT):
         os.makedirs(OUT)
-    with open(os.path.join(OUT, "lines25.json"), "w") as fh:
+    with open(os.path.join(OUT, "lines25.json"), "w", encoding="utf-8", newline="\n") as fh:
         json.dump(results, fh, indent=1, sort_keys=True)
         fh.write("\n")
 
