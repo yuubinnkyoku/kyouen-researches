@@ -279,6 +279,25 @@ def gate_smooth4():
     return out
 
 
+def gate_inconsistent_levels():
+    """Five count-inconsistent surfaces, all singular at exactly the fourth level."""
+    import json
+    path = os.path.join(OUT, "inconsistent_levels.json")
+    with open(path, encoding="utf-8") as fh:
+        data = json.load(fh)
+    gate("K2596/five_inconsistent_surfaces_found", data["total"] == 5, data["total"])
+    gate("K2596/all_of_them_are_singular_at_level_four",
+         data["first_level"] == {"16": 5}, data["first_level"])
+    gate("K2596/the_five_share_one_count_vector",
+         len({tuple(r["power_sums"]) for r in data["rows"]}) == 1,
+         [r["power_sums"] for r in data["rows"]])
+    gate("K2596/their_singular_points_are_distinct",
+         len({tuple(r["first"]["point"]) for r in data["rows"]}) == 5,
+         [r["first"]["point"] for r in data["rows"]])
+    return {"total": data["total"], "first_level": data["first_level"],
+            "points": [r["first"]["point"] for r in data["rows"]]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -772,6 +791,7 @@ def main():
     search3_out = gate_search_f3()
     singularity_out = gate_singularity_levels()
     smooth4_out = gate_smooth4()
+    inconsistent_out = gate_inconsistent_levels()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -812,6 +832,7 @@ def main():
         "search_f3": search3_out,
         "singularity": singularity_out,
         "smooth_through_F16": smooth4_out,
+        "inconsistent_levels": inconsistent_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

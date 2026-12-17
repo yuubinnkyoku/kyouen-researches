@@ -477,7 +477,14 @@ def census_f2(samples=1000, seed=101, want=()):
         key = ((cls["order"], tuple(cls["cycle_type"]), cls["trace"]) if cls
                else ("inconsistent", tuple(seq)))
         dist[key] = dist.get(key, 0) + 1
-        if key not in witnesses:
+        if cls is None:
+            # keep EVERY inconsistent surface (they all share one key, so one slot loses them)
+            idx = sum(1 for k in witnesses if str(k).startswith("('inconsistent'"))
+            witnesses[("inconsistent", tuple(seq), idx)] = {"coefficients": cs,
+                                                            "counts": counts,
+                                                            "power_sums": seq,
+                                                            "class": None}
+        elif key not in witnesses:
             witnesses[key] = {"coefficients": cs, "counts": counts,
                               "power_sums": seq,
                               "class": cls}

@@ -526,6 +526,23 @@ class SmoothFourLevelTests(unittest.TestCase):
                                   "%s singular over F_%d" % (lam, q))
 
 
+class InconsistentLevelTests(unittest.TestCase):
+    """The K2596 bound is attained at level four, five times over."""
+
+    @classmethod
+    def setUpClass(cls):
+        path = os.path.join(HERE, "output", "inconsistent_levels.json")
+        with open(path, encoding="utf-8") as fh:
+            cls.data = json.load(fh)
+
+    def test_all_at_level_four(self):
+        self.assertEqual(self.data["first_level"], {"16": 5})
+
+    def test_distinct_singular_points(self):
+        pts = {tuple(r["first"]["point"]) for r in self.data["rows"]}
+        self.assertEqual(len(pts), 5)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
