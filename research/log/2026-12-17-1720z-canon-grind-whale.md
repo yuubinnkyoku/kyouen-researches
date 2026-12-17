@@ -56,3 +56,19 @@
 - own-bug（運用・開示）: 1回のbash呼び出しで2つのバックグラウンドdriverを起動すると
   2つ目が生存しない（census分割実行・driver起動の両方で再確認・1645zの
   「バックグラウンド起動は1コマンドずつ」教訓の再実証）。1コマンド1呼び出しで解決。
+
+## 第3回push（17:4xZ）: 出版record truncate問題の発見と修正
+
+- **own-bug（出版・重要）**: `file_system.read_file` は約64KB超のファイルで行境界truncateされる
+  （was_truncated/next_offsetで継続読みが必要）。第1回claim pushのgate-273223.jsonl
+  （183,523B→63,788 chars）と進捗push 1のwhale-269412/269414.jsonl（~128KB→~64KB）が
+  短縮版として出版されていた。truncateは行境界（JSONLとして有効なprefix）のため
+  resume安全性は保たれるが、recordの後半が失われMANIFEST sha256とも不一致になる。
+  本pushでページ分割読み（offset/limit）による完全内容で再出版し、MANIFESTを更新した。
+- **観察（他レーンへの注意喚起）**: 1500z kitのwhale-96597.jsonl・whale-96599.jsonl
+  （63,935B）・slice-val-*.jsonl（63,921/63,855B）は同一のtruncate署名（~63.9KB揃い）。
+  1500zの出版recordもread_file truncateによる短縮prefixの可能性が高い
+  （96599は完走主張だが63,935Bでは全done sliceを含み得ない）。行境界truncateのため
+  証明値・resumeには影響しないが、1500zレーンのrecord再出版を推奨する。
+  1430z kitの1MB級ファイル（whale-96597.jsonl 1,096,424B等）は完全出版されており、
+  push_files自体は~1MBまで受け付けることを示す（read側の制限のみ）。
