@@ -56,13 +56,23 @@
 
 ## 進捗（progress pushごとに更新）
 
-- 第1回push（claim）: 再構築・ゲート・phase A・分割木照合完了・worker 2本起動直後（23:46Z）。
+- 第1回push（claim・3ec8b551）: 再構築・ゲート・phase A・分割木照合完了・worker 2本起動直後（23:46Z）。
+- 第2回push（23:55Z・進捗push 1）: **96597 doneCfrac 43.47%**（1,828 done slices・doneC=583,905,926,003・
+  pendC=759,107,262,125・**cyclic 0**・不変式OK・leaves=17,305,250,755・closed=235,309,231・
+  closedMultSum=470,618,462・nodes=63,612,211,008）。seed起点から+7.49pp（約6分）・
+  実測合計~2.7e8 c/s（2 worker・2コア環境・2130zレーンの1.66e8を上回る）。
+  完走見積り: 残り56.52%に対し約47分（~00:40Z）。
+  出版: `output/inc1-96597.part1of2.jsonl`+`part2of2`（seedに含まれないrecord 3,621件
+  〔split 2,620・done 1,001〕・1,805,567B・sha256 `ec6a198d…`・行境界2分割・
+  cat part1 part2 > inc1-96597.jsonl で再現・REASSEMBLE-IDENTICAL検証済み）。
 
 ## 出版形式
 
-1430z push 3版seed + 本kitの `output/inc1-96597.jsonl`・`inc2-…`（seed・直前incのすべてに
-含まれないrecord）から `merge-dedup.js`（slice_partition.js merge）でフルrecordを再構成する
+1430z push 3版seed + 本kitの `output/inc1-96597.part{1,2}of2.jsonl`（catで連結）・`inc2-…`（seed・
+直前incのすべてに含まれないrecord）から `scripts/merge-dedup.js`（本kit・2130zレーンmerge-dedupと
+同機能: identical重複吸収・splitMismatch/doneConflict検出）でフルrecordを再構成する
 （多層出版・歴代規約）。抽出は `scripts/increment-extract2.js`（2130z kitとverbatim）。
+inc1はphase Aの新規split 2,620件を含む（seed 1,252 split + inc1 2,620 split = 完全木3,872 split）。
 
 ## 開示
 
