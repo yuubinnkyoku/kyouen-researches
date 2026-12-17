@@ -8,7 +8,7 @@ import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
-FILES = ("run.py", "sixer.py", "shapes.py", "test_sixer.py")
+FILES = ("run.py", "sixer.py", "shapes.py", "orbits.py", "determine.py", "test_sixer.py")
 
 MUTANTS = [
     ("skewness test inverted", "sixer.py",
@@ -26,6 +26,12 @@ MUTANTS = [
     ("class key forgets the trace", "sixer.py",
      "        key = (element_order(g), cycle_type(g), oracle.trace(g))",
      "        key = (element_order(g), cycle_type(g))"),
+    # the bug that actually happened: the Frobenius exponent must be the BASE field order
+    ("Frobenius exponent uses the extension field order", "orbits.py",
+     "    return shapes.normalise(F, tuple(F.pow(c, q) for c in P))",
+     "    return shapes.normalise(F, tuple(F.pow(c, F.q) for c in P))"),
+    ("power sums stop after three terms", "determine.py",
+     "        ps = power_sums(rep, 7, oracle)", "        ps = power_sums(rep, 3, oracle)"),
 ]
 
 

@@ -99,12 +99,12 @@ tr(σ|E₆) = (#Fix(σ) − 1) + 1 = #Fix(σ),    tr(σ|NS) = 1 + #Fix(σ) = m(�
 
 ## 検証
 
-- ゲート 45 個、失敗 0 個（`run.py`。うち本項の主張は 34 個、残りは 6 点の一般位置の閾値）。とくに `SIXER/count_is_72`、`SIXER/double_six_count_is_36`、
+- ゲート 60 個、失敗 0 個（`run.py`。うち本項の主張は 34 個）。とくに `SIXER/count_is_72`、`SIXER/double_six_count_is_36`、
   `SIXER/stabiliser_is_S6_faithful_on_the_sixer`、`DOUBLE/stabiliser_order_is_1440`、
   `DOUBLE/round131_accidental_group_is_the_double_six_stabiliser`（集合一致）、
   `CHARACTER/t_equals_fixed_plus_one_on_all_720`、`LATTICE/A5_plus_A1_has_index_2_in_E6`、
   `CLASSES/exactly_11_classes_meet_the_sixer_stabiliser`。
-- テスト 20 個（`python -m unittest test_sixer`）。
+- テスト 28 個（`python -m unittest test_sixer`）。
 - 変異テストは無変異の対照を通した上で実行（`output/mutants.json`）。とくに
   「double six の規則を『5 本と交わる』から『1 本と交わる』に変える」変異は、構築中に実際に
   踏んだ誤りで、double six が 0 個になって落ちる。
@@ -112,9 +112,8 @@ tr(σ|E₆) = (#Fix(σ) − 1) + 1 = #Fix(σ),    tr(σ|NS) = 1 + #Fix(σ) = m(�
 
 ## 限界
 
-- `S₆` の 11 類のうち、明示的な曲面で類まで同定できているのは 3 類（単位元、`(2^12,1^3)` の
-  `t = 1`、`(6,6,6,6,3)` の `t = 1`）だけ。残り 8 類は「対応する点の軌道型を持つ 6 点配置を
-  blow up すれば実現する」という構成の存在でしか押さえていない（`K2586`）。
+- `S₆` の 11 類はすべて `K2586` で証明書化された（`F_7` 上の軌道型指定の 6 点配置）。明示的な
+  *三次方程式* まで書けたのは 3 類（単位元、`(2^12,1^3)` の `t = 1`、`(6,6,6,6,3)` の `t = 1`）。
 - 安定化群の型（`S₆`、位数 1440）は `e6.py` の群列挙に依拠する。丸 131 の 1440 群との一致は
   集合比較で確認したが、`S₆ ⊂ W(E₆)` の古典的同定そのものは前提。
 - 標数 3 は除く。

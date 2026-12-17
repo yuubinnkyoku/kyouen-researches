@@ -1,7 +1,7 @@
 {
  "control_passed": true,
- "count": 6,
- "killed": 6,
+ "count": 8,
+ "killed": 8,
  "mutants": [
   {
    "detail": "ERROR: test_t_equals_fixed_plus_one (test_sixer.CharacterTests.test_t_equals_fixed_plus_one)",
@@ -31,6 +31,16 @@
   {
    "detail": "ERROR: test_cycle_type_does_not_determine_the_trace (test_sixer.ClassTests.test_cycle_type_does_not_determine_the_trace)",
    "name": "class key forgets the trace",
+   "verdict": "killed"
+  },
+  {
+   "detail": "ERROR: test_certified_traces_are_the_six_traces (test_sixer.OrbitCertificateTests.test_certified_traces_are_the_six_traces)",
+   "name": "Frobenius exponent uses the extension field order",
+   "verdict": "killed"
+  },
+  {
+   "detail": "ERROR: setUpClass (test_sixer.DetermineTests)",
+   "name": "power sums stop after three terms",
    "verdict": "killed"
   }
  ],

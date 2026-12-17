@@ -72,6 +72,26 @@ if "shapes" in model:
     add("すべて円錐曲線（個数 5⁵−5² と一致）で一般位置にならない。偶 q は最大 arc が q+2 点なので")
     add("q=4 で 6 点が取れる。よって一般位置の 6 点は q=4 か q≧7 のときに限る。")
     add()
+if model.get("orbits"):
+    add("## 11 類の証明書（F_7 上の 6 点配置）")
+    add()
+    add("| S₆ の周期型 | 27 直線上の周期型 | 位数 | t |")
+    add("|---|---|---|---|")
+    for r in model["orbits"]:
+        add("| `%s` | `%s` | %d | %d |" % (r["s6_cycle_type"], r["cycle_type_on_27_lines"],
+                                            r["order"], r["trace"]))
+    add()
+if model.get("determine"):
+    d = model["determine"]
+    add("## 何個の点数で類が決まるか")
+    add()
+    add("| k | 1 | 2 | 3 | 4 |")
+    add("|---|---|---|---|---|")
+    add("| 分離される類の数 | %s | %s | %s | %s |" % tuple(
+        d["distinct_prefixes"][str(k)] for k in (1, 2, 3, 4)))
+    add()
+    add("4 個で 25 類が全部分かれる（3 個では 1 組残る）。有理直線の本数 `m` は 2 個で決まる。")
+    add()
 add("## 検証")
 add()
 add("- ゲート %d 個、失敗 %d 個（`run.py`）。" % (model["gates_total"], model["gates_failed"]))

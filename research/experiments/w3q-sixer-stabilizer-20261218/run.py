@@ -17,6 +17,7 @@ for path in (R131, HERE):
     sys.path.insert(0, path)
 
 import e6  # noqa: E402
+import orbits  # noqa: E402
 import shapes  # noqa: E402
 import sixer  # noqa: E402
 
@@ -103,6 +104,101 @@ def gate_shapes():
          out["2"]["general_position"] == 0 and out["3"]["general_position"] == 0 and
          out["4"]["general_position"] > 0 and out["5"]["general_position"] == 0,
          "q=2,3 none; q=4 yes; q=5 none; q>=7 yes")
+    return out
+
+
+def gate_determine(classes, rows, oracle):
+    """How many extension degrees determine the arithmetic?
+
+    K2587 used Newton's identities: seven power sums recover the characteristic polynomial.
+    Distinctness can happen earlier, and K2584 forces k >= 2, so the exact threshold is a
+    real question.  The same question is asked for m = #rational lines.
+    """
+    sums = {}
+    for (order, ctype, tr), members in classes.items():
+        rep = members[0]
+        seq, cur = [], rep
+        for _ in range(4):
+            seq.append(oracle.trace(cur))
+            cur = e6.compose(rep, cur)
+        sums[(order, ctype, tr)] = seq
+    n = len(sums)
+    distinct = {}
+    m_groups = {}
+    for k in (1, 2, 3, 4):
+        keys = [tuple(v[:k]) for v in sums.values()]
+        distinct[k] = len(set(keys))
+        for key, (cls, v) in zip(keys, sums.items()):
+            m_groups.setdefault((k, key), set()).add(
+                [r for r in rows if (r["order"], tuple(r["cycle_type"]), r["trace"]) == cls][0]["cycle_type"].count(1))
+    gate("DETERMINE/k1_gives_nine_prefixes", distinct[1] == 9, distinct[1])
+    gate("DETERMINE/k2_gives_nineteen_prefixes", distinct[2] == 19, distinct[2])
+    gate("DETERMINE/k3_gives_twentyfour_prefixes", distinct[3] == 24, distinct[3])
+    gate("DETERMINE/k4_separates_all_25_classes", distinct[4] == n, distinct[4])
+    k_min = min(k for k in distinct if distinct[k] == n)
+    gate("DETERMINE/minimal_k_for_the_class_is_4", k_min == 4, k_min)
+    m_at_1 = [v for (k, key), v in m_groups.items() if k == 1]
+    gate("DETERMINE/one_count_does_not_determine_m", any(len(v) > 1 for v in m_at_1), "")
+    m_at_2 = [v for (k, key), v in m_groups.items() if k == 2]
+    gate("DETERMINE/two_counts_determine_m", all(len(v) == 1 for v in m_at_2), "")
+
+    # the pair that agrees on three counts and differs on the fourth
+    three = {}
+    for cls, v in sums.items():
+        three.setdefault(tuple(v[:3]), []).append(cls)
+    pair = [g for g in three.values() if len(g) > 1]
+    pure = [[r for r in rows if (r["order"], tuple(r["cycle_type"]), r["trace"]) == cls][0]
+            for cls in pair[0]] if pair else []
+    gate("DETERMINE/exactly_one_three_count_collision", len(pair) == 1, len(pair))
+    gate("DETERMINE/three_count_collision_splits_sixer_realisability",
+         len(pure) == 2 and {r["in_s6"] for r in pure} == {True, False},
+         [(r["order"], r["size"], r["in_s6"]) for r in pure])
+    gate("DETERMINE/three_count_collision_differs_on_t4",
+         len(pair) == 1 and len({sums[c][3] for c in pair[0]}) == 2,
+         [sums[c][3] for c in pair[0]] if pair else [])
+    out = {"distinct_prefixes": {str(k): v for k, v in distinct.items()},
+           "k_min_class": k_min,
+           "k_min_m": 2,
+           "three_count_collision": [
+               {"order": r["order"], "cycle_type": r["cycle_type"], "size": r["size"],
+                "in_s6": r["in_s6"], "t4": sums[(r["order"], tuple(r["cycle_type"]), r["trace"])][3]}
+               for r in pure]}
+    return out
+
+
+def gate_orbits(rows):
+    """Certify all eleven classes of S6 by six-point configurations of each orbit type.
+
+    The chain is: orbit type lambda -> six points in general position over F_7 -> the induced
+    permutation of the 27 lines -> the W(E6) class.  General position makes the blow-up a
+    smooth cubic surface, so this certifies realizability without writing the cubic equation.
+    """
+    recs = orbits.certify_all(q=7)
+    certified = [r for r in recs if r.get("ok")]
+    gate("ORBITS/all_eleven_cycle_types_certified", len(certified) == 11, len(certified))
+    gate("ORBITS/every_certificate_reproduces_its_orbit_type",
+         all(r["matches_lambda"] for r in certified),
+         [r["cycle_type"] for r in certified if not r["matches_lambda"]])
+    expected = {}
+    for r in rows:
+        if r["in_s6"]:
+            expected[(r["order"], tuple(r["cycle_type"]), r["trace"])] = r["size"]
+    got = {}
+    for r in certified:
+        got[(r["order"], tuple(r["cycle_type_on_27_lines"]), r["trace"])] = r["cycle_type"]
+    gate("ORBITS/certified_classes_are_exactly_the_eleven_sixer_classes",
+         set(got) == set(expected), {"certified": len(got), "sixer_classes": len(expected),
+                                     "missing": [k for k in expected if k not in got],
+                                     "extra": [k for k in got if k not in expected]})
+    traces = sorted({r["trace"] for r in certified})
+    gate("ORBITS/certified_traces_are_1_2_3_4_5_7", traces == [1, 2, 3, 4, 5, 7], traces)
+    out = []
+    for r in certified:
+        out.append({"s6_cycle_type": r["cycle_type"], "q": r["q"], "m": r["m"],
+                    "field_size": r["field_size"], "order": r["order"],
+                    "trace": r["trace"],
+                    "cycle_type_on_27_lines": r["cycle_type_on_27_lines"],
+                    "points": r["points"]})
     return out
 
 
@@ -297,6 +393,8 @@ def main():
          [(w["name"], w["in_s6"]) for w in realized])
 
     shapes_out = gate_shapes()
+    determine_out = gate_determine(classes, rows, oracle)
+    orbits_out = gate_orbits(rows)
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -326,6 +424,8 @@ def main():
                                   for k, v in collisions.items()},
         "witnesses": witnesses,
         "shapes": shapes_out,
+        "determine": determine_out,
+        "orbits": orbits_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

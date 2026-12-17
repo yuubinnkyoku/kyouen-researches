@@ -7,6 +7,8 @@ from collections import Counter
 HERE = os.path.dirname(os.path.abspath(__file__))
 import run as harness  # noqa: E402
 import e6  # noqa: E402
+import determine  # noqa: E402
+import orbits  # noqa: E402
 import shapes  # noqa: E402
 import sixer  # noqa: E402
 
@@ -162,6 +164,56 @@ class ShapeTests(unittest.TestCase):
     def test_general_position_exists_from_q7(self):
         for q in (7, 8, 9):
             self.assertIsNotNone(shapes.random_general_position(q, seed=q))
+
+
+class OrbitCertificateTests(unittest.TestCase):
+    """All eleven classes of S6 certified by six-point configurations over F_7."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.recs = orbits.certify_all(q=7)
+
+    def test_all_eleven_certified(self):
+        ok = [r for r in self.recs if r.get("ok")]
+        self.assertEqual(len(ok), 11)
+
+    def test_each_certificate_reproduces_its_orbit_type(self):
+        for r in self.recs:
+            self.assertTrue(r["ok"], r["cycle_type"])
+            self.assertEqual(tuple(r["induced_s6_cycle_type"]),
+                             tuple(sorted(r["cycle_type"], reverse=True)))
+
+    def test_certified_traces_are_the_six_traces(self):
+        self.assertEqual(sorted({r["trace"] for r in self.recs}), [1, 2, 3, 4, 5, 7])
+
+    def test_a_six_cycle_acts_on_the_27_lines_as_6_6_6_6_3(self):
+        p = orbits.act_on_27([2, 3, 4, 5, 6, 1])
+        self.assertEqual(orbits.cycle_type(p), (6, 6, 6, 6, 3))
+        self.assertEqual(orbits.order_of(p), 6)
+
+
+class DetermineTests(unittest.TestCase):
+    """Four point counts determine the class; two determine the number of rational lines."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.out = determine.analyse()
+
+    def test_distinct_prefix_counts(self):
+        self.assertEqual([self.out["distinct_prefixes"][str(k)] for k in (1, 2, 3, 4)],
+                         [9, 19, 24, 25])
+
+    def test_minimal_k_is_four_and_three_fails(self):
+        self.assertEqual(self.out["k_min_class"], 4)
+
+    def test_m_needs_two_counts(self):
+        self.assertEqual(self.out["k_min_m"], 2)
+        self.assertFalse(self.out["table"][0]["determines_m"])
+
+    def test_three_count_collision_pair(self):
+        pair = self.out["three_term_collision"]["classes"]
+        self.assertEqual(len(pair), 2)
+        self.assertEqual(sorted(c["t4"] for c in pair), [-1, 7])
 
 
 class ArtifactTests(unittest.TestCase):
