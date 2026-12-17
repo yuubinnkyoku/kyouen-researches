@@ -4,7 +4,7 @@
 
 | file | bytes | sha256 |
 |---|---|---|
-| README.md | 6,688 | 886e068515f93bb77335d7e100fdbbd28d941ff696b0b49c3f30f480b68604f2 |
+| README.md | 8,143 | 85d5e7f1e422b694644c26437b364d12b197e18273ae8c12db2e191bdc671bb5 |
 | scripts/grind_driver.sh | 488 | da1162237fc3762de9c61a9139fc84f39a316bf806463268cad3adb5b1f2a417 |
 | scripts/progress65.js | 2,153 | 91eb7dd7964eee4826e23fe67965e299bf50af533b096a725b88bcd2a7d1dda5 |
 | output/whale-269412.jsonl | 194,704 | 648c6cdeab9494875b239315dec8c908007317cd1319d45bdc316b8337fe74b9 |
