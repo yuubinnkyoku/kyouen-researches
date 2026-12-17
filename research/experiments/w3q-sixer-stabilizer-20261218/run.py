@@ -182,6 +182,28 @@ def gate_ledger():
                                     for r in out["unrealised_anywhere"]]}
 
 
+def gate_sweep():
+    """Exhaustive: no cubic form over F_2 has the point counts of the three missing classes."""
+    import json
+    path = os.path.join(OUT, "sweep_f2.json")
+    with open(path, encoding="utf-8") as fh:
+        data = json.load(fh)
+    gate("SWEEP/all_cubic_forms_over_F2_scanned", data["total"] == 2 ** 20,
+         {"loop_bound": data["total"], "nonzero_forms": data["total"] - 1})
+    gate("SWEEP/pruning_reached_F4_and_F8", data["reached_f4"] > 0 and data["reached_f8"] > 0,
+         {"reached_f4": data["reached_f4"], "reached_f8": data["reached_f8"]})
+    gate("SWEEP/no_form_matches_any_of_the_three_targets", data["hits"] == [], data["hits"])
+    gate("SWEEP/pruning_is_sharp_enough_to_be_meaningful",
+         data["reached_f8"] < data["reached_f4"] < data["total"],
+         {"total": data["total"], "f4": data["reached_f4"], "f8": data["reached_f8"]})
+    return {"total_forms": data["total"] - 1, "reached_f4": data["reached_f4"],
+            "reached_f8": data["reached_f8"], "hits": data["hits"],
+            "seconds": data["seconds"],
+            "targets": {"(3,45,57)": "order 2, 2^12 1^3, t=-1",
+                        "(3,21,57)": "order 6, 6^4 3, t=-1",
+                        "(11,13,89)": "order 4, 4^6 1^3, t=3"}}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -671,6 +693,7 @@ def main():
     class_census_out = gate_class_census(rows)
     construct_out = gate_construct()
     ledger_out = gate_ledger()
+    sweep_out = gate_sweep()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -707,6 +730,7 @@ def main():
         "class_census": class_census_out,
         "constructed": construct_out,
         "ledger": ledger_out,
+        "sweep": sweep_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

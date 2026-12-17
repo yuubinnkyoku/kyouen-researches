@@ -455,6 +455,26 @@ class LedgerTests(unittest.TestCase):
         self.assertEqual(sorted(r["min_q"] for r in s6), [3, 3, 4, 4])
 
 
+class SweepTests(unittest.TestCase):
+    """The exhaustive F_2 sweep (stored result: about half an hour to recompute)."""
+
+    @classmethod
+    def setUpClass(cls):
+        path = os.path.join(HERE, "output", "sweep_f2.json")
+        with open(path, encoding="utf-8") as fh:
+            cls.data = json.load(fh)
+
+    def test_every_cubic_form_was_scanned(self):
+        self.assertEqual(self.data["total"], 2 ** 20)
+
+    def test_no_hits(self):
+        self.assertEqual(self.data["hits"], [])
+
+    def test_pruning_reached_the_third_stage(self):
+        self.assertGreater(self.data["reached_f4"], 100000)
+        self.assertGreater(self.data["reached_f8"], 1000)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

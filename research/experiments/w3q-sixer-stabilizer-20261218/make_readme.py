@@ -123,6 +123,22 @@ if model.get("census"):
     add("`t = 1,3,1,−1,1` は `t₅ = t₃` で `U⁸ = 1`、`t₄ = −1` で位数が 4 でも 2 でもないことを示す。")
     add("特異点は `F_2..F_16` の全数走査で無し。類は位数 8・周期型 `(8,8,8,2,1)`・`t₁ = 1`。")
     add()
+if model.get("sweep"):
+    sw = model["sweep"]
+    add("## 全数掃査: 残る 3 類は F_2 に不在")
+    add()
+    add("F_2 上の三次形式は 2^20 − 1 = %d 個。点数の安い順に枝刈りして全数を走査した:"
+        % sw["total_forms"])
+    add()
+    add("| 段 | 通過 |")
+    add("|---|---|")
+    add("| `#X(F_2)` が目標値 | %d |" % sw["reached_f4"])
+    add("| `#X(F_4)` も一致 | %d |" % sw["reached_f8"])
+    add("| `#X(F_8)` も一致 | %d |" % len(sw["hits"]))
+    add()
+    add("三つ組が一致する形式が無いので、3 類は `F_2` 上の滑らかな三次曲面の Frobenius 類として")
+    add("**存在しない**（所要 %d 秒）。" % sw["seconds"])
+    add()
 if model.get("ledger"):
     lg = model["ledger"]
     add("## 25 類の台帳")

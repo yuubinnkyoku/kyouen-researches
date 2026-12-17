@@ -2003,10 +2003,40 @@
    ],
    "gate": "LEDGER/the_four_other_missing_ones_are_S6_with_min_q_3_or_4",
    "ok": true
+  },
+  {
+   "detail": {
+    "loop_bound": 1048576,
+    "nonzero_forms": 1048575
+   },
+   "gate": "SWEEP/all_cubic_forms_over_F2_scanned",
+   "ok": true
+  },
+  {
+   "detail": {
+    "reached_f4": 116480,
+    "reached_f8": 18550
+   },
+   "gate": "SWEEP/pruning_reached_F4_and_F8",
+   "ok": true
+  },
+  {
+   "detail": [],
+   "gate": "SWEEP/no_form_matches_any_of_the_three_targets",
+   "ok": true
+  },
+  {
+   "detail": {
+    "f4": 116480,
+    "f8": 18550,
+    "total": 1048576
+   },
+   "gate": "SWEEP/pruning_is_sharp_enough_to_be_meaningful",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 116,
+ "gates_total": 120,
  "incidence": {
   "collision": [
    {
@@ -3944,6 +3974,18 @@
   "orbit": 72,
   "stabiliser_kind": "S6 acting faithfully on the 6 lines",
   "stabiliser_order": 720
+ },
+ "sweep": {
+  "hits": [],
+  "reached_f4": 116480,
+  "reached_f8": 18550,
+  "seconds": 1758.5,
+  "targets": {
+   "(11,13,89)": "order 4, 4^6 1^3, t=3",
+   "(3,21,57)": "order 6, 6^4 3, t=-1",
+   "(3,45,57)": "order 2, 2^12 1^3, t=-1"
+  },
+  "total_forms": 1048575
  },
  "witnesses": [
   {
