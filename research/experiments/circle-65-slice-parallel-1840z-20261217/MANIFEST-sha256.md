@@ -13,3 +13,14 @@
 参照（読み取り専用）: 逐次参照record gate-273223.jsonl（sha256 8f2ca366…・1720z kit公刊値・
 本セッションで第7レーン再現済み）。worker中間ファイル（par-w0/w1.jsonl・only-w0/w1.txt）は
 par-merged.jsonlとparallel-verification.jsonで完全に記述されるためkit外。
+
+## アドエンダム（whale phase A適用・進捗push 3と同一commit）
+
+| file | bytes | sha256 |
+|---|---|---|
+| README.md | 7,493 | 1dfaf3e9d90419c2a0228e8b31e8ff9040a00e973603014ad3e97cb54d7874af |
+| output/phaseA-whale-summary.json | 1,573 | 171b43d3cdb3fcb287f5b2012cdc3fa90118f7ec6d1c3e9460622009e42b6d0a |
+
+phase A record（pa-269412/269414.jsonl）は出版whale recordからrecipeで再生可能なため
+出版外（検証手順: 両recordに `canon65par.js canon-slice65 --thresh 1e10 --only 空ファイル`
+を適用し、split行のslice→c0/c1写像を比較・1,203/1,203一致を確認）。
