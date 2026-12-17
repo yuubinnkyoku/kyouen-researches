@@ -1,0 +1,57 @@
+{
+ "mode": "canon-run65-tier1",
+ "emax": "100000000",
+ "orbits": 69329,
+ "closedPositive": 35528,
+ "byH": {
+  "1": 67828,
+  "2": 1461,
+  "4": 35,
+  "8": 5
+ },
+ "sumClosed": 134555728,
+ "sumClosedMultSum": 139130599,
+ "sumCyclic": 0,
+ "sumLeaves": "12671757980",
+ "sumNodes": "41636325430",
+ "windows": [
+  {
+   "window": 1,
+   "attempted": 25857,
+   "completed": 25857,
+   "budgetStop": true
+  },
+  {
+   "window": 2,
+   "attempted": 39878,
+   "completed": 39878,
+   "budgetStop": true
+  },
+  {
+   "window": 3,
+   "attempted": 2048,
+   "completed": 2048,
+   "budgetStop": true
+  },
+  {
+   "window": 4,
+   "attempted": 843,
+   "completed": 843,
+   "budgetStop": true
+  },
+  {
+   "window": 5,
+   "attempted": 451,
+   "completed": 451,
+   "budgetStop": true
+  },
+  {
+   "window": 6,
+   "attempted": 252,
+   "completed": 252,
+   "budgetStop": false
+  }
+ ],
+ "engineSha256": "451556e152272cab4927d44b26fcf7960b75f7e49780d7b17018cd4eddd0f48c",
+ "censusSha256": "8df102ba26768a86a231d6d7689e4bc0cb3ee7421c4e43b37a01ebaccd9d4a44"
+}
