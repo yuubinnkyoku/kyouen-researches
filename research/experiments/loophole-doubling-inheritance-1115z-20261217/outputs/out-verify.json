@@ -1,0 +1,199 @@
+{
+ "allPass": true,
+ "v1_brute_span": {
+  "15": {
+   "M": 571909,
+   "admissibleClasses": 4,
+   "spanMismatches": []
+  },
+  "23": {
+   "M": 386425,
+   "admissibleClasses": 12,
+   "spanMismatches": []
+  },
+  "35": {
+   "M": 5138981,
+   "admissibleClasses": 4,
+   "spanMismatches": []
+  },
+  "43": {
+   "M": 4096105,
+   "admissibleClasses": 12,
+   "spanMismatches": []
+  },
+  "45": {
+   "M": 15597517,
+   "admissibleClasses": 8,
+   "spanMismatches": []
+  },
+  "49": {
+   "M": 6255001,
+   "admissibleClasses": 4,
+   "spanMismatches": []
+  },
+  "70": {
+   "M": 10277962,
+   "admissibleClasses": 4,
+   "spanMismatches": []
+  },
+  "86": {
+   "M": 8192210,
+   "admissibleClasses": 12,
+   "spanMismatches": []
+  },
+  "90": {
+   "M": 31195034,
+   "admissibleClasses": 8,
+   "spanMismatches": []
+  },
+  "98": {
+   "M": 12510002,
+   "admissibleClasses": 4,
+   "spanMismatches": []
+  }
+ },
+ "v2_doubling_image": {
+  "70": {
+   "constructed": true,
+   "imageClassPrimitive": [
+    true
+   ],
+   "imageClassSize": 6,
+   "imageClasses": [
+    [
+     41,
+     41
+    ]
+   ],
+   "imageIs2xSource": true,
+   "imageM": 10277962,
+   "imageRepsAreRepsOf2M": true,
+   "sizePreserved": true,
+   "sourceM": 5138981
+  },
+  "86": {
+   "constructed": true,
+   "imageClassPrimitive": [
+    true
+   ],
+   "imageClassSize": 6,
+   "imageClasses": [
+    [
+     65,
+     21
+    ]
+   ],
+   "imageIs2xSource": true,
+   "imageM": 8192210,
+   "imageRepsAreRepsOf2M": true,
+   "sizePreserved": true,
+   "sourceM": 4096105
+  },
+  "90": {
+   "constructed": true,
+   "imageClassPrimitive": [
+    true
+   ],
+   "imageClassSize": 5,
+   "imageClasses": [
+    [
+     37,
+     5
+    ]
+   ],
+   "imageIs2xSource": true,
+   "imageM": 31195034,
+   "imageRepsAreRepsOf2M": true,
+   "sizePreserved": true,
+   "sourceM": 15597517
+  },
+  "98": {
+   "constructed": true,
+   "imageClassPrimitive": [
+    true
+   ],
+   "imageClassSize": 5,
+   "imageClasses": [
+    [
+     47,
+     47
+    ]
+   ],
+   "imageIs2xSource": true,
+   "imageM": 12510002,
+   "imageRepsAreRepsOf2M": true,
+   "sizePreserved": true,
+   "sourceM": 6255001
+  }
+ },
+ "v3_mutations": {
+  "base": {
+   "15": 571909,
+   "43": 4096105
+  },
+  "kills": {
+   "MUT-MODQ0": true,
+   "MUT-PRIM": true,
+   "MUT-PRIM-43": true,
+   "MUT-SIZE4": true
+  },
+  "mutated": {
+   "MUT-MODQ0": 8450,
+   "MUT-PRIM": 1125,
+   "MUT-PRIM-43": 9245,
+   "MUT-SIZE4": 15481
+  }
+ },
+ "v4_first_table": {
+  "15": {
+   "match": true,
+   "ncut5min": 88,
+   "publishedFirst": 88
+  },
+  "23": {
+   "match": true,
+   "ncut5min": 47,
+   "publishedFirst": 47
+  },
+  "35": {
+   "match": true,
+   "ncut5min": 109,
+   "publishedFirst": 109
+  },
+  "43": {
+   "match": true,
+   "ncut5min": 87,
+   "publishedFirst": 87
+  },
+  "45": {
+   "match": true,
+   "ncut5min": 170,
+   "publishedFirst": 170
+  },
+  "49": {
+   "match": true,
+   "ncut5min": 103,
+   "publishedFirst": 103
+  },
+  "70": {
+   "match": true,
+   "ncut5min": 90,
+   "publishedFirst": 90
+  },
+  "86": {
+   "match": true,
+   "ncut5min": 62,
+   "publishedFirst": 62
+  },
+  "90": {
+   "match": true,
+   "ncut5min": 122,
+   "publishedFirst": 122
+  },
+  "98": {
+   "match": true,
+   "ncut5min": 61,
+   "publishedFirst": 61
+  }
+ }
+}
