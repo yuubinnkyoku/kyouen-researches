@@ -30,7 +30,14 @@
 
 ## 進捗
 
-- 18:1xZ: claim push（grind起動直前）。
+- 18:16Z: claim push（commit 0ea4a386）。
+- 18:26Z: 進捗push 2（commit 3d4387b3・band3 77/125・新規10・same-e検証3クラスタ7,241 split一致）。
+- 18:46Z: 進捗push 3（commit 4d3b4424・band3 100/125・新規33・same-e検証9クラスタ23,003 split一致）。
+- **~19:10Z: 環境リセット（本日7回目）**でローカル全喪失。push 3後の22軌道ぶんの
+  完了record（未push）と進行中3軌道ぶんの窓を喪失。証明値の損失ゼロ
+  （100軌道分は出版済み）。公刊blobから全再構築（engine/census/plan全SHA一致）し
+  19:14Zに2レーンgrind再開（band3残り25+tier4x残り67）。
+- 19:15Z: 復旧記録push。
 
 ## エピステミック状態
 

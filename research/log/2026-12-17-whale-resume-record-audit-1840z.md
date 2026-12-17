@@ -105,3 +105,17 @@
 
 6. 上記1-5に加え: 次回の進捗pushはGitHub commit時刻ラベルで。whale grindの
    並列化はphase A→partition→worker→mergeのrecipeどおり（kit C README）。
+
+## 成果⑥: 269410レーン横断検証でcluster 5同一性を3軌道に拡張・K2596知識化
+
+- 1645zレーンがgrind中の269410公刊record（51 done・475部分split・e同一）にphase Aを
+  適用し、269412と比較: **1,203/1,203 sliceでc0/c1が全てbyte-identical**
+  （不一致0・missing 0・extra 0）。269410のphase A適用後はpendSlices=1204・
+  doneCfrac 15.40%・不変式OK・cyclic 0。leaves/closed（254,080,725）は軌道固有を再確認。
+- 同一性の証拠が3種類に: (a) 別クラスタ cluster 3 (b) 同一クラスタ2軌道
+  (c) 別レーン公刊recordからの独立再現。
+- **K2596**（research/knowledge/items/K2596-same-e-dp-split-tree-identity.md）として
+  知識化: 同一e軌道のDP分割木共有・機械検証3例・leaves/closed軌道固有・269416流用
+  候補・同一e⟹同一t-structureの形式的証明はopenと明記。
+- kit C README・MANIFESTに追記、phaseA-whale-summary.json更新
+  （sha256 7a458edd…・1,703B・verifiedOrbits 3軌道）。
