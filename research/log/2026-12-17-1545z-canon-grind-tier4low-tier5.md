@@ -72,3 +72,15 @@
 - get_file_contents の本文は `result.content[1].resource.text`（content[0].text はSHAラッパーのみ）。
 - 長時間grindは環境リセットで消える。完走recordは agg に落とし、数軌道ごとに push して
   証明値をrepoへ退避する。
+
+## セッション第3幕（17:0x-17:2xZ）: tier5完走recordの出版開始
+
+- 17:15-17:18Z 最初の3軌道完走（rep 269817・269818・269821・いずれも k=2・h=2・
+  e=123,101,947,752・8窓・wall 33-36分/軌道・実測 ~9e6 nodes/s/worker）。
+  3軌道とも cyclic=0・closedMultSum ≈ 2×closed（h=2）。
+- summarize_tier5.js で統合（plan65照合・重複rep検査・帯内rep検査 全PASS）し、
+  tier5 kit `output/tier5-records.jsonl` として出版（3/95軌道・doneE 1.1552%）。
+  MANIFEST-sha256 に records を追加。
+- w2 は h=1 軌道 rep 269819 をgrind継続中（nodes概算2倍）。w0/w1/w3 は
+  次軌道（269822・269823・96747）へ移行済み。以後、完走recordは数軌道ごとにpush。
+- 11×11空盤はUNKNOWNのまま。
