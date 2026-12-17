@@ -1,0 +1,83 @@
+# circle-65-canon-slice-band3-tier4x-1800z-20261217 — band3残り58軌道 + tier4x残り67軌道の攻略取得・進捗push
+
+1800z長期レーンセッション。18:06Z時点の最新main（HEAD cb716798）で主張状況を確認し、
+**だれも継続していない2つの未完帯の残り**を本セッションが取得する。
+
+- **band3（5e9<e<=1e10・125軌道・sumE 855,724,846,263）の残り58軌道**
+  （remE 438,341,638,399）。1230zセッションが67軌道を完走・出版
+  （`circle-65-canon-grind-tier3hi-1230z-20261217/output/band3-records.jsonl`）した後、
+  15:38Z以降のどのセッションも継続していない（1530z台帳でも「1230z進行中」のまま）。
+- **tier4x（4e10<e<=1e11・79軌道・sumE 5,515,833,968,106）の残り67軌道**
+  （remE 4,902,586,791,030）。1445zセッションが12軌道を完走・出版
+  （`circle-65-canon-slice-tier4x-1445z-20261217/output/tier4x-records.jsonl`）した後
+  （最終push 15:38Z・commit 0fe738b7）、継続セッションなし。
+
+稼働中レーン（18:06Z時点の進捗pushで確認）: 1600z=band4lo（1e10-4e10・74/208）・
+1645z=whale rep 19+269410・1720z=whale 269412+269414・1545z=tier5（1e11-1e12・3/95・
+最終push 17:22Z）。**いずれの稼働レーンとも帯が重ならない**。whale 269416は
+1720z READMEの「次の未主張whale候補」のまま本セッションでは着手しない。
+
+## 着手時点の再構築（他レーンと同一手順・すべて公刊blobから・検証済み）
+
+- エンジン: `grind65_precompute.js`（0635z kit・72,487B）1-1421行
+  + `canon_section.js`（0830z kit・42,378B）→ `canon65.js` 113,635B
+  sha256 `451556e152272cab4927d44b26fcf7960b75f7e49780d7b17018cd4eddd0f48c`
+  （1430z/1500z/1530z/1445z/1600z/1645z/1720z公刊値と完全一致）。
+- census65on65再生成: 565,278行・sha256
+  `8df102ba26768a86a231d6d7689e4bc0cb3ee7421c4e43b37a01ebaccd9d4a44`（K2564公刊値一致）。
+- canon-plan65再生成: 71,571軌道・sha256
+  `08ae539ac507d76317e77e52f31edf83def361a594157b9e529cddae24f4b6c3`・
+  sumRepE 2,109,423,046,364,023・sizeHist {1:14, 2:52, 4:1720, 8:69785}
+  （K2565公刊値完全一致）。
+- 公刊record取得: band3 67件（13,440B）・tier4x 12件（2,672B）。
+  全record complete=true・帯内rep・重複なしを機械確認済み。
+
+## 検証ゲート（grind起動前に実施・PASS）
+
+**rep 273223（k=2・h=1・e=1,221,596,464）**: `canon-slice65 --thresh 1e8` 完走
+（121 done slices・553 records・10.6秒）→ 1215z kit spot65t3.json 公刊recordと
+**leaves/closed/closedMultSum/cyclic 全フィールド完全一致**
+（leaves=129,174,020・closed=1,492,808・closedMultSum=1,492,808・cyclic=0）。
+nodes は slice record 総和 434,850,343 vs 公刊 canon-run65 値 434,851,087
+（差744=0.00017%・slice-mode と run-mode のノード会計差・1445z/1600z記載どおり。
+証明値への影響なし）。2回実行がbyte-identical
+（sha256 `8f2ca366fbbcd95e723207c529953cdaa928892df556c2b5f7ec3183960ef42b`・
+1720z公刊gate-273223.jsonlと同一SHA）。要約は `output/gate-273223-summary.json`。
+本ゲートは k=2・h=1 プロファイル（band3残り58軌道中h1k2=31・tier4x残り67軌道中h1k2=28と
+最多プロファイルが一致）。
+
+## ワークロード（plan65から機械抽出・`scripts/make_worklists.sh`）
+
+- band3残り58軌道: h1k2=31・h1k3=8・h1k4=11・h2k3=6・h2k4=2・
+  eは6,570,190,632〜8,701,351,295・remE 4.383e11。
+- tier4x残り67軌道: h1k2=28・h1k3=18・h1k4=9・h2k3=6・h2k2=2・h2k4=2・h4k3=1・h8k3=1・
+  eは51,103,938,232〜94,830,384,284・remE 4.903e12。
+- 2レーン分割: band3残り（e昇順）→tier4x残り（e昇順）を連結しインデックス奇偶で
+  laneA.reps（63軌道）/ laneB.reps（62軌道）に分割。各レーンはband3分を先に消化する。
+
+## 実行構成
+
+- 2コア環境で2レーン並列（控えめな並列度）。`drive_lane.sh`（1600z band4lo kitと
+  同一構造）が各レーンのworklistを処理し、`canon-slice65 --thresh 1e9 --budget-ms 300000` を
+  complete=true まで自動resume（slice recordは `slice-lane{A,B}.jsonl` に追記）。
+  完了軌道ごとに `collect_lane.js` がgrind record形式を `records-lane{A,B}.jsonl` に追記。
+- 進捗pushごとに `merge_records.sh` で公刊基線（1230z 67件・1445z 12件）とレーンrecordを
+  統合し `output/band3-records.jsonl`（125軌道完走時）・
+  `output/tier4x-records.jsonl`（79軌道完走時）を出版する。
+  `band_summary.js` が帯内rep検査・重複rep検査・集計を自動実行する。
+- 未完了軌道の生スライスrecordはkit外（1445z/1600z規約に同じ。最大損失=1軌道ぶんのやり直し）。
+- `progress65.js`（1500z/1600z kit・verbatim）で未完了軌道の正確な残作業・不変式
+  （doneC+pendC==e）を検査する。
+
+## 進捗（このセクションはprogress pushごとに更新）
+
+- 第1回push（claim・18:1xZ）: grind起動直後。完了軌道なし。
+
+## 開示
+
+- 11×11 空盤は **UNKNOWN のまま**。maxCircle(65)<=64 は open。本キットは
+  証明基盤の grind 進捗記録であり勝敗の断定要素を含まない。verdicts 不消費。
+- 未完のスライスレコードは証明値でない。完了時のみ集計（closed・closedMultSum・cyclic）を
+  証明値として扱う。
+- 環境リセットでローカルの slice-lane*.jsonl を喪失した場合は公刊recordから再構築し、
+  未完了軌道はやり直す（1430z/1445z/1600zと同一手順）。

@@ -77,6 +77,14 @@ nodes は slice record 総和 434,850,343 vs 公刊 canon-run65 値 434,851,087
   **cluster 1（269443〔1430z公刊〕vs 269442〔本セッション構造probe〕・混成プロファイル）でも
   共通464 split全节点でc0/c1完全一致**（`output/xcheck-269442-269443-split-tree.json`）。
   same-eクラスタのDP分割木一致は(size,h)プロファイルに依存しない（2クラスタ・4軌道の有限観察）。
+- 第5回push（18:15Z・セッション終了時点）: **269412 doneCfrac 13.92%**（45 done slices・
+  leaves=15,474,425,647・closed=236,484,843・closedMultSum=236,484,843・**cyclic 0**・不変式OK）・
+  **269414 doneCfrac 12.07%**（38 done slices・leaves=14,784,835,124・closed=224,916,988・
+  closedMultSum=224,916,988・**cyclic 0**・不変式OK）。
+  累計レート（17:30:21Z開始から2,660秒・1プロセスずつ）: 269412約1.03e8 c/s・269414約8.9e7 c/s。
+  両軌道とも未完（86%/88%残）→ 次回セッションは「次回セッションへのresume手順」で継続。
+  進捗push 4は1645zのpush（18:04:45Z）とのfast-forward競合で1回失敗・再試行で解決
+  （push_filesは呼び出しごとに最新headを取るため再呼び出しで解決する）。
 
 ## whale帯のsame-eクラスタ構造（output/whale-clusters.tsv・本セッションの構造観察）
 
