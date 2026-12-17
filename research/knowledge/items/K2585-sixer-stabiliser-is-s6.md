@@ -20,7 +20,7 @@ relations:
   target: K2537
   note: "t の 9 値と 27 直線の置換の辞書。本項は t の値ではなく類の実現性を扱う"
 - type: related
-  target: K2582
+  target: K2587
   note: "25 類の表。本項は『どの類が sixer で実現できるか』を 11 類と確定する（残り 14 類は sixer では出ない）"
 artifacts:
 - path: research/experiments/w3q-sixer-stabilizer-20261218/sixer.py

@@ -11,7 +11,7 @@ aliases:
 - Fermat 三次曲面の Frobenius は 3∤q−1 のとき対合で点数列の周期は 2
 relations:
 - type: depends_on
-  target: K2582
+  target: K2587
   note: "点数列から類を復元する枠組み（t_1..t_7 で χ が決まり χ が類を決める）を使う。対合類は t_1=1・t_2=7 で他と分離する"
 - type: depends_on
   target: K2537

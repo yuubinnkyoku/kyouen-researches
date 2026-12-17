@@ -11,7 +11,7 @@ aliases:
 - 点数が同じでも F_25 の点数は違う・対角三次曲面では証人が作れない
 relations:
 - type: depends_on
-  target: K2582
+  target: K2587
   note: "ゼータ関数が類と全単射で、t だけでは潰れるという枠組み。本項はその潰れを幾何で実現する"
 - type: depends_on
   target: K2583
