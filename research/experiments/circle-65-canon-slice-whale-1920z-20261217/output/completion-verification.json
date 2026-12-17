@@ -99,7 +99,7 @@
   "5. node progress65.js record.jsonl 1343013188128  -> must print doneC==e, pendC==0, cyclic 0, and the proof values above",
   "6. optional byte cross-check of any done slice: re-execute with --only <slice> and compare records"
  ],
- "supersedes": "research/experiments/circle-65-canon-slice-whale-1500z-20261217/output/whale-96599.jsonl (64KB truncated prefix, unverifiable 1500z completion claim of the same orbit); the 1500z file remains a byte-prefix of this completion's record content for the covered range",
+ "supersedes": "research/experiments/circle-65-canon-slice-whale-1500z-20261217/output/whale-96599.jsonl: verified a byte-prefix of this completion (first 63,935B cmp-identical, this session). The 1500z truncation is diagnosed as the same read_file ~64KB line-boundary cap that caused this session's own-bug #3, so the 1500z 'unverifiable truncated claim' is now explained; this completion supersedes it.",
  "files": {
   "whale-96599-complete.jsonl": {
    "sha256": "5a939da17f49211a0f302eb0d62d4f11a8ecbe080ccba771caa799d43b815293",

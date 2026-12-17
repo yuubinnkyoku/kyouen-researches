@@ -1,0 +1,61 @@
+{
+ "purpose": "enumeration-pipeline anchor: q0=112 s=141 rerun (4-chunk) vs published 1830z anchor-main-q112-s141.json (12-chunk)",
+ "published": "research/experiments/first-4q-120-172-1830z-20261217/outputs/anchor-main-q112-s141.json (sha256 2a31de77...)",
+ "checks": {
+  "pairs": true,
+  "survivors": true,
+  "circlesWith5Plus": true,
+  "configsFound": true,
+  "minSpan5OverCircles": true,
+  "verdict": true,
+  "minSpan5Circle": true,
+  "configsArrayIdentical": true
+ },
+ "all_substantive_ok": true,
+ "chunking_diagnostics_differ_expected": {
+  "uniqueGLocalSum": {
+   "mine4chunk": 11890045,
+   "pub12chunk": 11910109,
+   "note": "not additive across chunk granularities: cross-chunk duplicate g counted per chunk"
+  },
+  "dupKeys": {
+   "mine4chunk": 7,
+   "pub12chunk": 8
+  },
+  "ranges": {
+   "mine": [
+    [
+     1,
+     36
+    ],
+    [
+     37,
+     72
+    ],
+    [
+     73,
+     108
+    ],
+    [
+     109,
+     141
+    ]
+   ],
+   "pub_count": 12
+  }
+ },
+ "config_g_first3": [
+  [
+   -593,
+   7906
+  ],
+  [
+   -382,
+   7919
+  ],
+  [
+   593,
+   7906
+  ]
+ ]
+}
