@@ -28,11 +28,30 @@ rep 269466・269468（ともに k=2・size=8・h=1・e=1,343,022,689,364）を�
 
 ## 進捗（このセクションはprogress pushごとに更新）
 
-- whale-269466.jsonl: 進行中。第1回push時点 doneCfrac=5.38%（10 slices・leaves=4,540,183,002・
-  closed=72,822,799・closedMultSum=72,822,799・cyclic=0・不変式OK）。
-- whale-269468.jsonl: 進行中。第1回push時点 doneCfrac=1.23%（2 slices・leaves=975,811,872・
-  closed=16,832,029・closedMultSum=16,832,029・cyclic=0・不変式OK）。
+- whale-269466.jsonl: 進行中。第2回push時点 doneCfrac=16.91%（33 slices・leaves=12,772,345,190・
+  closed=193,379,922・closedMultSum=193,379,922・cyclic=0・不変式OK）。
+- whale-269468.jsonl: 進行中。第2回push時点 doneCfrac=12.89%（25 slices・leaves=10,902,858,535・
+  closed=164,585,578・closedMultSum=164,585,578・cyclic=0・不変式OK）。
 - thresh=1e10・budget-ms 235,000・grind_driver.shによる自動resumeループ（2プロセス並列）。
+- 実測レート（k=2 h=1）: ~1.2e8 c/s/プロセス・スライスあたりc=4e9〜9.4e9・40〜75秒。
+  完走見込み約3.5〜4.5時間/体（2体並列）。
+
+## m=65-on-65 grind帯別台帳（plan65.jsonl全71,571軌道・2026-12-17 15:58Z時点の主張状況）
+
+| 帯 | 軌道数 | sumRepE | 状況 |
+|---|---|---|---|
+| e=0 | 1,007 | 0 | 自明（tier-1に含む） |
+| ≤1e8 | 68,322 | 1.04e11 | done（tier-1） |
+| 1e8-1e9 | 1,212 | 4.31e11 | done（tier-2・K2578） |
+| 1e9-2e9 | 246 | 3.56e11 | done（tier-3 low・K2581） |
+| 2e9-5e9 | 231 | 7.40e11 | done（1200z tier-3 mid） |
+| 5e9-1e10 | 125 | 8.56e11 | 1230z進行中（14:25Z時点67/125） |
+| 1e10-4e10 | 208 | 4.06e12 | **未主張** |
+| 4e10-1e11 | 79 | 5.52e12 | 1445z主張（tier-4x・5/79） |
+| 1e11-1e12 | 95 | 3.20e13 | **未主張** |
+| >1e12 | 46 | 2.065e15 | whale帯（1430z: 96597→269445以降・1500z: 96599+269442・1530z本セッション: 269466+269468） |
+
+whale帯が残作業の約98%。残り約2%は中間帯（1e10-1e12・303軌道・4.12e13）とt3hi残り58軌道。
 
 ## 実行コマンド（再現・resume）
 
