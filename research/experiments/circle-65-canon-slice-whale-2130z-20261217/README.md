@@ -47,6 +47,13 @@
   sha256 `452b236f261561d4e7b2a3421f710b187e82764512adb5a803d3732175c9ec8e`）。
   269414はphase A済み（seed 73 done + 708 split・pendC 1,546,735,524,693・78.83%・partition 955葉→478/477で
   起動準備完了・269412完走後に着手）。
+- 第3回push（22:06Z）: **269412 doneCfrac 37.54%**（347 done slices・doneC=736,630,577,193・
+  pendC=1,225,330,091,487・**cyclic 0**・不変式OK・leaves=47,054,431,134・closed=656,874,595・
+  nodes=175,808,944,617）。inc2起点から+7.55pp（972s）・実測合計~1.52e8 c/s。
+  完走見積り: 残り62.45%に対し約2.2時間（~00:20Z）。
+  出版: `output/inc3-269412.jsonl`（inc2時点snapshot以降の新規record 33件・18,797B・
+  sha256 `83fea819f08d30e16b5479f2e12fbf88a4d52b969494544a92b03511517b509d`）。
+  ※inc3はinc2と互いに素（抽出のprevMergedにinc2時点snapshotを使用・再構成時の重複なし）。
 
 ## 出版形式
 
