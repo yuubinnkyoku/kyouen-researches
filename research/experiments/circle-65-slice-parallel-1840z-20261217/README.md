@@ -108,3 +108,20 @@ production recipeのphase A（純split展開・DPのみ）を、1840z第六レ�
   上記recipeで再生可能なため出版外。
 
 開示（アドエンダム時点）: 11×11空盤は**UNKNOWNのまま**・verdicts不消費。
+
+### 追記: 269410（1645zレーン・レーン横断）でも同一性確認
+
+1645zレーンがgrind中のcluster 5軌道269410の公刊record（175,994B・51 done・475 split・
+e=1,961,960,668,680・不変式OK・cyclic 0）に同じphase Aを適用（seed=公刊record・
+thresh 1e10・`--only` 空ファイル）した結果、**269412の分割木と1203/1203 sliceで
+c0/c1が全てbyte-identical（不一致0・片側のみ0・追加sliceも0）**。
+
+- 3軌道（269410・269412・269414）の分割木がpairwise完全一致。同一性の証拠が
+  (a) 別クラスタ（cluster 3・461/461）(b) 同一クラスタ2軌道 (c) **別レーンの
+  公刊recordからの独立再現** の3種類になった。
+- 269410のphase A適用後: pendSlices=1204・pendC=1,659,739,839,625・doneCfrac 15.40%・
+  不変式OK・cyclic 0。leaves/closed（254,080,725）は269412/269414と異なり
+  **軌道固有**（kit B cluster 3と整合・分割木のみ共有）。
+- `output/phaseA-whale-summary.json` はこの追記を反映済み（sha256
+  `7a458edd2d71f5ab95e5df0f555c79c74a1bf3c75c478cf2832130792860ef3c`・1,703B）。
+  知識化は K2596（research/knowledge/items/）。

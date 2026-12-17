@@ -24,3 +24,14 @@ par-merged.jsonlとparallel-verification.jsonで完全に記述されるためki
 phase A record（pa-269412/269414.jsonl）は出版whale recordからrecipeで再生可能なため
 出版外（検証手順: 両recordに `canon65par.js canon-slice65 --thresh 1e10 --only 空ファイル`
 を適用し、split行のslice→c0/c1写像を比較・1,203/1,203一致を確認）。
+
+## 追記（269410レーン横断検証・同一commit）
+
+| file | bytes | sha256 |
+|---|---|---|
+| README.md | 8,685 | e3c5560350ddd713dbffdc3f2cd1553ad144e69583e3e4f640aa9b3452414a58 |
+| output/phaseA-whale-summary.json | 1,703 | 7a458edd2d71f5ab95e5df0f555c79c74a1bf3c75c478cf2832130792860ef3c |
+
+269410検証の再現手順: 1645z kitの公刊 `output/whale-269410.jsonl` を取得→
+phase A（thresh 1e10・`--only` 空ファイル）→ pa-269412.jsonl（本kitのrecipeで
+whale-269412.jsonlから再生）とslice→c0/c1写像を比較。
