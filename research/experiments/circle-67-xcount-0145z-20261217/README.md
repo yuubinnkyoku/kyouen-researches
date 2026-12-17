@@ -73,7 +73,9 @@ delta が l² 依存で小さい構造（L41x2〜L25x2）は、ピン自身の f
 - `output/structure-table.json`: 361 構造表（k, label, nAssigns, perAssign, sum）。センサス側から独立に再生成可能。
 - `output/census-crosscheck.json`: 361/361 交叉検証結果サマリ。
 - `scripts/proj_consts.js`: 0045z TABLE 交叉検証ドライバ（後述）。
+- `scripts/subcase_counts.js`: 重い投影コンテキスト（N64 全 k・N63 k4）のサブケース計数（1 プロセス 1 ビルド）。
 - `output/proj-consts.json` / `output/proj-consts-crosscheck.json`: 同ドライバの成果物。
+- `output/subcase-counts.json`: N64 全 k・N63 k4 のサブケース計数。
 
 ## 検証（cross67.js、全 16 項目 PASS）
 
@@ -97,7 +99,7 @@ delta が l² 依存で小さい構造（L41x2〜L25x2）は、ピン自身の f
 - cutoff len²: 205/265/305/362/410。全 n で flo12(next existing) > Lmax が PASS（ドメイン境界 exact）。
 - P(m)・BUD_k・窓幅・Lmax・csize・TOT・firstExcluded とマージン: 全一致。
 - N66 サブケース数（vacuous 込み）: k4/k3/k2 = 279/394/569（0045z README の値と一致）。
-- 新規導出値（0045z 表には存在しない）: N65 サブケース数 k4/k3/k2 = 865/1205/1721（live+vacuous、nAssigns = 96,554/172,775/295,949）。N64 以下はサブケース構築がドライバのメモリ上限を超えるため未導出（0045z TABLE も --nosubs でサブケース計数なし）。
+- 新規導出値（0045z 表には存在しない）: N65 サブケース数 k4/k3/k2 = 865/1205/1721（live+vacuous、nAssigns = 96,554/172,775/295,949）。さらに `scripts/subcase_counts.js`（1 プロセス 1 ビルド・`--max-old-space-size=2560`）で N64 全 k と N63 k4 を導出した（`output/subcase-counts.json`）: N64 サブケース数 k4/k3/k2 = 2514/3507/4856（nAssigns = 563,491/965,836/1,638,559）、N63 k4 = 5526（nAssigns = 2,029,683）。N63 k4 は本環境のメモリ上限近傍（孤立実行で 3/4 成功・成功時は値が完全一致）。N63 k3/k2 と N62 は本環境の上限を超えるため未導出。
 
 `scripts/proj_consts.js` はエンジンをモジュールとしてロードして定数のみを再導出する。決定的（タイムスタンプ除き byte-identical・kit レイアウトで再現確認済み）。この結果は依存チェーン 67→66→{65,64}→{63,62} の定数基盤についての独立実装による交叉検証であり、n=66 へ降りる段の定数の信頼性を両レーンの独立実装で裏付ける。
 
