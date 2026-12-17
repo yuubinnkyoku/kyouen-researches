@@ -23,6 +23,37 @@ verdicts 不消費・閉包主張の変更なし（すべての既存 verdict �
   `output/vantage.json` と byte-identical
   （sha256 83b66d71adc1ac241318c47d36d12143b2d2bf73134d74e7217bc0c6c32ba5fe・36 秒）。
 
+## X1b: census66on66 全行再照合 — PASS（89,797/89,797）
+
+- `node scripts/n66_closure.js census66on66` を再実行（約 12 秒・20MB・
+  全 89,797 割当の extras 込み full 出力）し、公刊 compact 表
+  （part-0..3・89,797 行）と全行照合 → **不一致 0**。
+- 総列挙 146,093,494,473,324・byK {k2: 106,556,895,736,892 /
+  k3: 30,960,274,986,684 / k4: 8,576,323,749,748}・ゼロ割当 504・
+  1e12 以上の巨大割当 15・列挙 1e6 未満 79,055（K2556 バッチ1の
+  対象層と一致）を再確認。
+
+## XS: census66on66 独立スポットチェック — 10/10 PASS（第 3 実装流用）
+
+`scripts/xr66_census66_spotty.py`（xr66_third.py の原始方向・PLO・B66・
+t 構造・割当生成・XR2 計数を流用。Node エンジンは idx→割当対応と
+照合先の参照値のみに使用）。結果 `output/census66-spotty.json`
+（3 回実行 byte-identical・sha256 9f5a1746daabb30a3dc9e7d43884f1f7d3eeb071a3c7ab5dd778363b1c325d17・約 4 秒）:
+
+- S1 ドメイン: 416 要素・l2≤205・境界 clean（next 218）・逆元閉
+- S2 窓幅 W66[k] = B66[k] − PLO[66] = 8,620,178,457,583 /
+  8,034,394,143,857 / 7,448,609,830,132（k2/3/4）
+- S3 t 構造 556/385/274（derive66 の groundwork 値と一致）
+- S4 割当集合がエンジンの 89,797 割当と集合として完全一致
+  （byK 48,120/27,032/14,645）
+- S5 計数再計算 623 件すべて一致: all-t=1 3件・巨大割当（≥1e12）15件・
+  ゼロ割当 504件・最小非ゼロ 1件・シード固定無作為 100件
+- S6 総計 146,093,494,473,324・byK 一致
+
+再現: `node scripts/n66_closure.js census66on66 --out census66on66-full.json`
+（K2555 kit）で参照 full 表を生成し、
+`python3 scripts/xr66_census66_spotty.py census66on66-full.json`。
+
 ## XR: 独立第 3 実装 vantage（xr66_third.py）— 22/22 PASS
 
 `scripts/xr66_third.py`（Python・コード非共有・約 18KB）。K2555 の

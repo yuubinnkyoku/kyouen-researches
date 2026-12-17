@@ -60,6 +60,21 @@
   mut66 EXTRACOST と同型機序）。
 - kit 内蔵 mut/mut66 7 変異と重複なし。スクラッチコピーで kit 本体無接触。
 
+### X1b + XS: census66on66 全行再照合と独立スポットチェック — 10/10 PASS
+
+- エンジン census66on66 再実行（12 秒・20MB full）が公刊 compact 表と
+  全 89,797 行で不一致 0。総列挙 146,093,494,473,324・byK
+  {106,556,895,736,892 / 30,960,274,986,684 / 8,576,323,749,748}・
+  ゼロ 504・巨大 15・1e6 未満 79,055（K2556 バッチ1層と一致）。
+- 第 3 実装流用の xr66_census66_spotty.py が 10/10 PASS:
+  S1 ドメイン 416（l2≤205・境界 clean・逆元閉）・S2 窓幅
+  8,620,178,457,583/8,034,394,143,857/7,448,609,830,132・
+  S3 t 構造 556/385/274・S4 割当集合 89,797 完全一致（byK
+  48,120/27,032/14,645）・S5 計数再計算 623 件全一致・S6 総計一致。
+  3 回 byte-identical（9f5a1746…・約 4 秒）。
+- K2556 バッチ1（m=66 grind・閉包主張なし）の入力ワークロード表の
+  正確性が第三者検証で裏付けられた。
+
 ### ERRATUM 候補 1 件（chain-owner 判断待ち）
 
 - 0200z ログ実装知見「m=67 キャンペーンでは逆像閉性により
@@ -73,8 +88,10 @@
 ## 出版
 
 - xcheck kit: `research/experiments/circle-66-m67-closure-xcheck-0250z-20261217/`
-  （README・MANIFEST-sha256・scripts/xr66_third.py・output/ 3 点・
-  mut/mutation-xcheck.md・x1/rerun-determinism.md・計 8 ファイル）。
+  （README・MANIFEST-sha256・scripts 2〔xr66_third.py・xr66_census66_spotty.py〕・
+  output 4〔third-vantage.json・third-case-detail.log・third-determinism.md・
+  census66-spotty.json〕・mut/mutation-xcheck.md・x1/rerun-determinism.md・
+  計 10 ファイル）。
 - K2555 item に第三者検証節を追記。
 - 11×11 空盤は **UNKNOWN（不変）**・verdicts 不消費。
 
@@ -85,6 +102,6 @@
    環境リセットで部分レコード喪失→公刊 compact 表から resume 再構築
    の手順を 0200z ログ追記2に記載）。本セッションは手を出していない。
    次回はまず最新 main でバッチ2の進捗を確認。
-2. census66on66 独立スポットチェック（未実施・第 3 実装の xr2_count 流用可）。
+2. （census66on66 独立スポットチェックは本セッションで完了・10/10 PASS）
 3. n=65 展開（derive65・P(64) 要導出）・K2555 部分盤論法対比は 0200z 引き継ぎ継続。
 4. erratum 候補の chain-owner 判断（0200z ログの文言修正の可否）。
