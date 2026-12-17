@@ -47,6 +47,15 @@ artifacts:
 - path: research/experiments/circle-65-d4-orbit-0635z-20261217/output/run66on65-orbit-check.json
   role: data
   note: 公刊実運転データでの独立検証結果（163軌道・closed/cyclic/complete不変・leaves変動146軌道・PASS）
+- path: research/experiments/circle-65-xcheck-0640z-20261217/scripts/xcheck65.js
+  role: independent-verifier
+  note: 第三実装（orbit65.js とコード非共有・自前 D4 軌道正準化）の orbit65/orbit66on65 モード。軌道 71,571・sizeHist・eMismatch 0・repE・whale 46 軌道・163 軌道 closed/cyclic 不変をすべて再現・決定性 byte-identical
+- path: research/experiments/circle-65-xcheck-0640z-20261217/output/xcheck65-orbit65.json
+  role: data
+  note: m=65-on-65 軌道分解の第三者照合（全チェック ok）
+- path: research/experiments/circle-65-xcheck-0640z-20261217/output/xcheck65-orbit66on65.json
+  role: data
+  note: run66on65 軌道検査の第三者再現（163 軌道・closed/cyclic/complete 不変・leaves/nodes 146 軌道で変動・extras 1,009 件全一致）
 scope: 標準65×65（m=65-on-65）および66×66（m=66-on-66）整数格子盤の direction-pinned 閉包ワークロードの対称性構造。軌道分解と不変性検証は有限計算。grind 本体は未着手（m=65-on-65 は1割当も未処理・maxCircle(65)≤64 は open）
 evidence: full_orbit_decomposition_with_machine_verified_e_constancy_on_all_assignments_both_datasets_plus_independent_python_validation_of_closed_cyclic_invariance_on_published_production_run
 ---
@@ -117,3 +126,19 @@ t構造・k はすべて D4 不変なので、XR2 計数 e は軌道上一定で
   open のまま。次の一手は size1 whale（k=2 extras=[]・|H|=8）への
   部分集合正準化実装と、46 軌道代表からの着手。
 - 11×11 空盤は UNKNOWN（不変）。verdicts 不消費。
+
+## アドエンダム（0640z 第三者交叉検証）
+
+独立第三実装 `xcheck65.js`（orbit65.js とコード非共有・自前 D4 軌道正準化）が
+本項の軌道結果をすべて再現した。
+
+- **m=65-on-65**: 軌道 71,571・sizeHist {1:14, 2:52, 4:1720, 8:69785}・
+  eMismatch 0・repE 2,109,423,046,364,023・whale 軌道 46・whaleE
+  3,919,891,503,150,712・whaleRepE 2,065,395,675,857,104 すべて一致。
+- **run66on65 軌道検査**: 1,009 レコード・163 軌道・closed/cyclic/complete の
+  軌道内不変（変動 0）・leaves/nodes は 146 軌道で変動（公刊観察と同一）・
+  sumClosed 10,994,600 一致・extras は自前割当列挙と全件一致。
+- 決定性: orbit65・orbit66on65 とも 2 回実行 byte-identical。
+- 本第三実装の割当列挙は e の構造決定性（e は (k, t-structure) のみの関数・
+  K2564 アドエンダム）を用いた展開に基づくが、軌道検査の独立性は毎 500 番目
+  割当の domF 再構築検証（1,131 件・不一致 0）で担保される。
