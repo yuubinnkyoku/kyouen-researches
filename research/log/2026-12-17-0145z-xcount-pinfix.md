@@ -35,10 +35,10 @@
 - `research/experiments/circle-67-xcount-0145z-20261217/`: README.md・scripts/cross67.js・output/structure-table.json（361 構造表・27.8KB compact）・output/census-crosscheck.json（426B）・MANIFEST-sha256。
 - `research/knowledge/items/K2553-xcount-pin-removal-census-reconcile.md`
 - 本ログ。
+- （セッション内追加）XCOUNT エンジン本体 `scripts/n67_precompute.js`（56.6KB）とその成果物 `output/proj67.json` を追加公開。push 前に全モード再実行で回帰確認（XCHECK68 94/94・XCHECK69 26/26・RUNX68 9/9・PROJ67 再生成が proj67_fixed とタイムスタンプ除き一致・加重総計 3,213,690,216,312）。README・MANIFEST・K item もこれに合わせて更新。file_system.read_file 経由の直接 push により転写リスクゼロで全ファイル厳密一致検証済み。
 
 ## 未実施・次回への引き継ぎ
 
-- XCOUNT エンジン本体（n67_precompute.js、56.6KB）の公開。kit README に記載済み。転写は 1000 文字窓 charCode 総和 + git blob SHA 検証で行うこと（38KB で 1 エラー検出の実績あり）。
 - check.py / build.py 未実施（repo checkout なし、慣例開示済み）。
 - 0045z の whale-d150-segs.json / SEGX 系モード（xcountFix 実装）は今回未着手。0045z が 64250259 で whale-spine を進めているため、次回は先に最新 main の該当 kit を確認してから重複しない形で着手すること。
 - 11×11 空盤は UNKNOWN のまま。verdicts 不消費。本セッションの成果は m=67 列挙の計数整合性（証明基盤の信頼性向上）であって勝敗の進展ではない。
