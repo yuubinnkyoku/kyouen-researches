@@ -30,9 +30,13 @@
 - エンジン側ラベル規約: u/d/q クラスは接尾辞直結（`q2`・`d4`・`u5`）、L{N} クラスは `L{N}x` 形式（`L10x2`）、ラベル部品順は (l2, c) 昇順。この規約で 361 ラベルが一意（衝突 0）。
 - t1（extras 空）はキー `k|` の空 item として扱う。
 
+### 4. 0045z TABLE (n=66..62) 定数の独立交叉検証 — 115/115（セッション後半の追加成果）
+
+0045z の新 commit 64250259（TABLE モード・n≤65 ドメイン不完全性の拡張表修正）を受けて、自エンジンの PROJ コンテキスト（PRIM2: rmax=26・len²≤676 完全、n<66 で最初から完全ドメイン）から n=66..62 の定数を再導出し、出版 table-n67-n62.log の値と 115 項目交叉検証。全一致（NP 416/504/592/680/800・cutoff 205/265/305/362/410・P/BUD/窓/Lmax/csize/TOT/margin・flo12(next)>Lmax・N66 サブケース 279/394/569）。N65 サブケース数 865/1205/1721・nAssigns 96,554/172,775/295,949 は新規導出値。N64 以下はドライバのメモリ上限でサブケース構築を skip（0045z TABLE も --nosubs）。`scripts/proj_consts.js` + `output/proj-consts.json` + `output/proj-consts-crosscheck.json` として kit に追記。決定性・kit レイアウト再現確認済み。
+
 ## 出版 (K2553)
 
-- `research/experiments/circle-67-xcount-0145z-20261217/`: README.md・scripts/cross67.js・output/structure-table.json（361 構造表・27.8KB compact）・output/census-crosscheck.json（426B）・MANIFEST-sha256。
+- `research/experiments/circle-67-xcount-0145z-20261217/`: README.md・scripts/cross67.js・scripts/proj_consts.js・scripts/n67_precompute.js・output/structure-table.json・output/census-crosscheck.json・output/proj-consts.json・output/proj-consts-crosscheck.json・output/proj67.json・MANIFEST-sha256。
 - `research/knowledge/items/K2553-xcount-pin-removal-census-reconcile.md`
 - 本ログ。
 - （セッション内追加）XCOUNT エンジン本体 `scripts/n67_precompute.js`（56.6KB）とその成果物 `output/proj67.json` を追加公開。push 前に全モード再実行で回帰確認（XCHECK68 94/94・XCHECK69 26/26・RUNX68 9/9・PROJ67 再生成が proj67_fixed とタイムスタンプ除き一致・加重総計 3,213,690,216,312）。README・MANIFEST・K item もこれに合わせて更新。file_system.read_file 経由の直接 push により転写リスクゼロで全ファイル厳密一致検証済み。
