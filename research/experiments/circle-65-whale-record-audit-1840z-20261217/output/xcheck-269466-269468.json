@@ -1,0 +1,33 @@
+{
+ "mode": "xcheck-split-tree",
+ "pair": [
+  "269466",
+  "269468"
+ ],
+ "kit": "1530z",
+ "e": "1343022689364",
+ "profile": {
+  "A": {
+   "k": 2,
+   "size": 8,
+   "h": 1
+  },
+  "B": {
+   "k": 2,
+   "size": 8,
+   "h": 1
+  }
+ },
+ "splitsA": 470,
+ "splitsB": 461,
+ "commonSplitSlices": 461,
+ "c0c1Mismatches": 0,
+ "mismatchSample": [],
+ "doneA": 49,
+ "doneB": 40,
+ "commonDoneSlices": 40,
+ "doneLeavesEqual": 0,
+ "doneClosedEqual": 0,
+ "doneCyclicEqual": 40,
+ "verdict": "DP split-tree identity CONFIRMED on cluster e=1,343,022,689,364 (461/461 common splits c0/c1 exact match, 0 mismatches). Per-slice leaves/closed are orbit-specific (0/40 equal), cyclic 0 in all 40 common done slices. Done-slice IDs coincide on the common progress prefix (same DP tree => same slice schedule). 4th cluster observation (after 1720z cluster-5 x3, cluster-1 mixed-profile, 1800z 3-cluster 17-pair)."
+}
