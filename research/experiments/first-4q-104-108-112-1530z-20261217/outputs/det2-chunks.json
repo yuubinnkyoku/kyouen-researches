@@ -1,0 +1,20 @@
+{
+ "check": "re-run 3 chunks (one per target), byte-identical",
+ "pairs": [
+  [
+   "chunks/q104/c_10.json (q0=104 s=127 ux 121-127)",
+   "chunks/det2/r104_10.json",
+   "IDENTICAL"
+  ],
+  [
+   "chunks/q108/c_12.json (q0=108 s=176 ux 145-156)",
+   "chunks/det2/r108_12.json",
+   "IDENTICAL"
+  ],
+  [
+   "chunks/q112/c_11.json (q0=112 s=141 ux 133-141)",
+   "chunks/det2/r112_11.json",
+   "IDENTICAL"
+  ]
+ ]
+}
