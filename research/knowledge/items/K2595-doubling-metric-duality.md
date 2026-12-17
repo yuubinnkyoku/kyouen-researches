@@ -38,10 +38,16 @@ artifacts:
 - path: research/experiments/band8-duality-1800z-20261217/outputs/out-duality.json
   role: data
   note: 全 140 類の (ncut5Src, ncut5Img, s*, ρ*, 比率) と帯不等式 17 組
+- path: research/experiments/band8-duality-1800z-20261217/scripts/odd_hit_search.py
+  role: verifier
+  note: oddHit 非普遍性の反例探索（Q=4・Q≡2 mod 4 の最初の反例と Q=4 センサス）
+- path: research/experiments/band8-duality-1800z-20261217/outputs/out-oddhit.json
+  role: data
+  note: 反例 2 件（ncut5 つき）と Q=4 センサス 230 件
 - path: research/experiments/band8-duality-1800z-20261217/MANIFEST-sha256
   role: manifest
-  note: 全 4 ファイルの SHA-256
-scope: 補題（s* ≤ ρ* ≤ 2s*）・サンドイッチ・収縮系・等号条件・M′≡0 mod 4 非原始は手証明済み全称命題（任意の奇数 M・奇数 k の原始類に適用可）。帯不等式の first(2k) への適用は oddHit={}（17 ターゲットで Node 全パリティ計数により機械確認）が前提の条件付き全称。ウィナー被覆 17/17・比率分布 [1.131, 1.675]・「2L loophole ⟺ ρ*-argmin が minM 超え」は有限観察
+  note: 全 6 ファイルの SHA-256
+scope: 補題（s* ≤ ρ* ≤ 2s*）・サンドイッチ・収縮系・等号条件・M′≡0 mod 4 非原始は手証明済み全称命題（任意の奇数 M・奇数 k の原始類に適用可）。帯不等式の first(2k) への適用は oddHit={}（17 ターゲットで Node 全パリティ計数により機械確認）が前提の条件付き全称。ウィナー被覆 17/17・比率分布 [1.131, 1.675]・「2L loophole ⟺ ρ*-argmin が minM 超え」は有限観察。oddHit={} は定理ではない（反例: M′=325@Q=4・ncut5=9・M′=4225@Q=6・ncut5=19・いずれも原始サイズ6類・Q=4 では奇数 M′<20000 の230件が admissible 類を持つ）
 ---
 # 本文
 
@@ -93,6 +99,14 @@ s* が大きくても軸整列型（比率小）の類の像が勝つ。83→166
 - C: 帯不等式 17/17（first 値は K2575/K2594 出版値）。
 - D: ウィナー被覆 17/17（first(2k) = 走査源類の像の ncut5 最小）。
 - 比率分布: 140 類で [1.131, 1.675]、端点 1・2 の実現なし。
+
+## 反例（oddHit の非普遍性・有限確定）
+
+奇数 M′ の admissible 類は偶分母に存在しうる: M′=325・Q=4・rho=(2,3)・
+サイズ6・原始・ncut5=9。Q≡2 mod 4 では M′=4225・Q=6・rho=(3,2)・サイズ6・
+原始・ncut5=19。Q=4 では奇数 M′<20000 の 230 件が admissible 類を持つ。
+よって帯不等式の first(2k) への適用条件 oddHit(2k)={} は外せない
+（17 ターゲットでは cap 内で Node 全パリティ計数により機械保証済み）。
 
 ## エピステミック状態
 

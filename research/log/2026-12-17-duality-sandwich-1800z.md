@@ -37,3 +37,10 @@
 - 帯不等式下側の鋭化・等号近傍の探索。
 - 奇数 M′ の admissible 類の偶分母非存在の理論化（現状 17 ターゲット
   の機械確認のみ）。
+
+## アドエンダム（18:45Z）
+
+- oddHit={} の非普遍性を確認: 反例 M′=325@Q=4（ncut5=9）・
+  M′=4225@Q=6（ncut5=19）。Q=4 では奇数 M′<20000 の 230 件が admissible。
+  帯不等式の適用条件が外せないことを確定し、K2595 と kit に反映
+  （scripts/odd_hit_search.py・outputs/out-oddhit.json）。
