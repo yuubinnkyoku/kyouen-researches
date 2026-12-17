@@ -20,6 +20,12 @@ relations:
   target: K2552
   note: K2552 は第 4 実装（クラス状態プロファイル計数）による検証。本項は第 5 の vantage として E 側全定義域計数（XCOUNT）をセンサスと構造粒度で和解させ、K2551 検査の vantage を 5 に拡大
 artifacts:
+- path: research/experiments/circle-67-xcount-0145z-20261217/scripts/n67_precompute.js
+  role: verifier
+  note: XCOUNT エンジン本体（ピン除去修正済み・56.6KB）。XCHECK68/XCHECK69/RUNX68 回帰バッテリーと PROJ67 モードを含み、output/proj67.json を決定的に再生成する
+- path: research/experiments/circle-67-xcount-0145z-20261217/output/proj67.json
+  role: data
+  note: 修正済み XCOUNT per-structure 表（361 サブケース・加重総計 3,213,690,216,312）
 - path: research/experiments/circle-67-xcount-0145z-20261217/scripts/cross67.js
   role: verifier
   note: 依存なし集計・検証スクリプト。K2551 workload67.jsonl（JSON 配列 pretty / JSONL 両対応）を 361 t-structure に集計し正規ラベル（u/d/q は接尾辞直結、L{N} は L{N}x 形式、suffix=c+1）を導出、16 項目を検証して structure-table.json を出力。--proj67 で XCOUNT 表との 361 構造交叉検証（census-crosscheck.json）
@@ -39,4 +45,4 @@ artifacts:
 
 **検証**: 修正後 XCOUNT は XCHECK68 94/94・XCHECK69 26/26（出版値完全再現）・RUNX68 9/9 を維持（ピン除去は n ≤ 68 では値を変えない）。修正表 vs センサス集計で 361/361 完全一致・総計一致・決定的（タイムスタンプ除き 3 回 byte-identical）。前回のグラインド 15/15 交叉検証は有効だが完了 13 サブケースが k4/多ピン領域で弁別力がなかった。
 
-11×11 空盤の勝敗は UNKNOWN のまま（本項は計数整合性のみ、verdicts 不消費）。XCOUNT エンジン本体（n67_precompute.js）は次回セッションで公開予定。
+11×11 空盤の勝敗は UNKNOWN のまま（本項は計数整合性のみ、verdicts 不消費）。XCOUNT エンジン本体は `scripts/n67_precompute.js` として本 kit に含む（`output/proj67.json` がその成果物）。
