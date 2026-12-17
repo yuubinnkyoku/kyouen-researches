@@ -1,0 +1,893 @@
+{
+ "witnesses": 49,
+ "classes": 392,
+ "minSlack": 4,
+ "minInfo": {
+  "q0": 3,
+  "M": 325,
+  "w0": [
+   2,
+   0
+  ],
+  "size": 6,
+  "n": 12,
+  "d": 16,
+  "s": 4
+ },
+ "hist": {
+  "4": 4,
+  "10": 12,
+  "12": 8,
+  "14": 16,
+  "16": 4,
+  "20": 4,
+  "22": 8,
+  "24": 12,
+  "26": 4,
+  "28": 12,
+  "30": 16,
+  "36": 8,
+  "38": 12,
+  "40": 12,
+  "42": 8,
+  "44": 12,
+  "46": 8,
+  "48": 24,
+  "50": 4,
+  "56": 16,
+  "62": 12,
+  "66": 8,
+  "68": 16,
+  "70": 8,
+  "72": 12,
+  "76": 8,
+  "82": 12,
+  "84": 12,
+  "86": 16,
+  "90": 12,
+  "94": 8,
+  "96": 4,
+  "98": 16,
+  "100": 8,
+  "116": 4,
+  "122": 8,
+  "134": 12,
+  "140": 4,
+  "204": 8
+ },
+ "perQ": [
+  {
+   "q0": 3,
+   "first": 12,
+   "witnessM": 325,
+   "classes": 4,
+   "minSlack": 4,
+   "minSlackClass": {
+    "M": 325,
+    "w0": [
+     2,
+     0
+    ],
+    "n": 12,
+    "d": 16,
+    "s": 4
+   }
+  },
+  {
+   "q0": 5,
+   "first": 22,
+   "witnessM": 2873,
+   "classes": 4,
+   "minSlack": 12,
+   "minSlackClass": {
+    "M": 2873,
+    "w0": [
+     2,
+     2
+    ],
+    "n": 22,
+    "d": 28,
+    "s": 12
+   }
+  },
+  {
+   "q0": 7,
+   "first": 19,
+   "witnessM": 4225,
+   "classes": 4,
+   "minSlack": 10,
+   "minSlackClass": {
+    "M": 4225,
+    "w0": [
+     0,
+     5
+    ],
+    "n": 19,
+    "d": 24,
+    "s": 10
+   }
+  },
+  {
+   "q0": 9,
+   "first": 34,
+   "witnessM": 32045,
+   "classes": 12,
+   "minSlack": 10,
+   "minSlackClass": {
+    "M": 32045,
+    "w0": [
+     5,
+     5
+    ],
+    "n": 34,
+    "d": 54,
+    "s": 10
+   }
+  },
+  {
+   "q0": 11,
+   "first": 28,
+   "witnessM": 27625,
+   "classes": 12,
+   "minSlack": 10,
+   "minSlackClass": {
+    "M": 27625,
+    "w0": [
+     2,
+     0
+    ],
+    "n": 28,
+    "d": 42,
+    "s": 10
+   }
+  },
+  {
+   "q0": 13,
+   "first": 34,
+   "witnessM": 61625,
+   "classes": 12,
+   "minSlack": 12,
+   "minSlackClass": {
+    "M": 61625,
+    "w0": [
+     10,
+     10
+    ],
+    "n": 34,
+    "d": 52,
+    "s": 12
+   }
+  },
+  {
+   "q0": 15,
+   "first": 88,
+   "witnessM": 571909,
+   "classes": 4,
+   "minSlack": 40,
+   "minSlackClass": {
+    "M": 571909,
+    "w0": [
+     2,
+     0
+    ],
+    "n": 88,
+    "d": 132,
+    "s": 40
+   }
+  },
+  {
+   "q0": 17,
+   "first": 39,
+   "witnessM": 105625,
+   "classes": 4,
+   "minSlack": 26,
+   "minSlackClass": {
+    "M": 105625,
+    "w0": [
+     0,
+     15
+    ],
+    "n": 39,
+    "d": 48,
+    "s": 26
+   }
+  },
+  {
+   "q0": 19,
+   "first": 38,
+   "witnessM": 160225,
+   "classes": 12,
+   "minSlack": 14,
+   "minSlackClass": {
+    "M": 160225,
+    "w0": [
+     14,
+     7
+    ],
+    "n": 38,
+    "d": 58,
+    "s": 14
+   }
+  },
+  {
+   "q0": 21,
+   "first": 82,
+   "witnessM": 1022125,
+   "classes": 16,
+   "minSlack": 24,
+   "minSlackClass": {
+    "M": 1022125,
+    "w0": [
+     19,
+     18
+    ],
+    "n": 82,
+    "d": 136,
+    "s": 24
+   }
+  },
+  {
+   "q0": 23,
+   "first": 47,
+   "witnessM": 386425,
+   "classes": 12,
+   "minSlack": 16,
+   "minSlackClass": {
+    "M": 386425,
+    "w0": [
+     18,
+     0
+    ],
+    "n": 47,
+    "d": 74,
+    "s": 16
+   }
+  },
+  {
+   "q0": 25,
+   "first": 89,
+   "witnessM": 1769377,
+   "classes": 4,
+   "minSlack": 24,
+   "minSlackClass": {
+    "M": 1769377,
+    "w0": [
+     24,
+     1
+    ],
+    "n": 89,
+    "d": 150,
+    "s": 24
+   }
+  },
+  {
+   "q0": 27,
+   "first": 78,
+   "witnessM": 1147925,
+   "classes": 8,
+   "minSlack": 48,
+   "minSlackClass": {
+    "M": 1147925,
+    "w0": [
+     25,
+     4
+    ],
+    "n": 78,
+    "d": 104,
+    "s": 48
+   }
+  },
+  {
+   "q0": 29,
+   "first": 64,
+   "witnessM": 1022125,
+   "classes": 16,
+   "minSlack": 30,
+   "minSlackClass": {
+    "M": 1022125,
+    "w0": [
+     6,
+     10
+    ],
+    "n": 64,
+    "d": 94,
+    "s": 30
+   }
+  },
+  {
+   "q0": 31,
+   "first": 67,
+   "witnessM": 1050625,
+   "classes": 4,
+   "minSlack": 50,
+   "minSlackClass": {
+    "M": 1050625,
+    "w0": [
+     0,
+     29
+    ],
+    "n": 67,
+    "d": 80,
+    "s": 50
+   }
+  },
+  {
+   "q0": 33,
+   "first": 85,
+   "witnessM": 2166905,
+   "classes": 8,
+   "minSlack": 48,
+   "minSlackClass": {
+    "M": 2166905,
+    "w0": [
+     23,
+     28
+    ],
+    "n": 85,
+    "d": 118,
+    "s": 48
+   }
+  },
+  {
+   "q0": 35,
+   "first": 109,
+   "witnessM": 5138981,
+   "classes": 4,
+   "minSlack": 36,
+   "minSlackClass": {
+    "M": 5138981,
+    "w0": [
+     0,
+     6
+    ],
+    "n": 109,
+    "d": 178,
+    "s": 36
+   }
+  },
+  {
+   "q0": 37,
+   "first": 80,
+   "witnessM": 2401165,
+   "classes": 8,
+   "minSlack": 40,
+   "minSlackClass": {
+    "M": 2401165,
+    "w0": [
+     26,
+     15
+    ],
+    "n": 80,
+    "d": 116,
+    "s": 40
+   }
+  },
+  {
+   "q0": 39,
+   "first": 125,
+   "witnessM": 8246005,
+   "classes": 12,
+   "minSlack": 44,
+   "minSlackClass": {
+    "M": 8246005,
+    "w0": [
+     0,
+     14
+    ],
+    "n": 125,
+    "d": 202,
+    "s": 44
+   }
+  },
+  {
+   "q0": 41,
+   "first": 86,
+   "witnessM": 4119025,
+   "classes": 12,
+   "minSlack": 38,
+   "minSlackClass": {
+    "M": 4119025,
+    "w0": [
+     40,
+     0
+    ],
+    "n": 86,
+    "d": 130,
+    "s": 38
+   }
+  },
+  {
+   "q0": 43,
+   "first": 87,
+   "witnessM": 4096105,
+   "classes": 12,
+   "minSlack": 44,
+   "minSlackClass": {
+    "M": 4096105,
+    "w0": [
+     30,
+     10
+    ],
+    "n": 89,
+    "d": 130,
+    "s": 44
+   }
+  },
+  {
+   "q0": 45,
+   "first": 170,
+   "witnessM": 15597517,
+   "classes": 8,
+   "minSlack": 94,
+   "minSlackClass": {
+    "M": 15597517,
+    "w0": [
+     29,
+     21
+    ],
+    "n": 170,
+    "d": 242,
+    "s": 94
+   }
+  },
+  {
+   "q0": 47,
+   "first": 95,
+   "witnessM": 7193425,
+   "classes": 4,
+   "minSlack": 28,
+   "minSlackClass": {
+    "M": 7193425,
+    "w0": [
+     13,
+     0
+    ],
+    "n": 95,
+    "d": 158,
+    "s": 28
+   }
+  },
+  {
+   "q0": 49,
+   "first": 103,
+   "witnessM": 6255001,
+   "classes": 4,
+   "minSlack": 82,
+   "minSlackClass": {
+    "M": 6255001,
+    "w0": [
+     0,
+     47
+    ],
+    "n": 103,
+    "d": 120,
+    "s": 82
+   }
+  },
+  {
+   "q0": 51,
+   "first": 146,
+   "witnessM": 16419065,
+   "classes": 16,
+   "minSlack": 66,
+   "minSlackClass": {
+    "M": 16419065,
+    "w0": [
+     40,
+     19
+    ],
+    "n": 146,
+    "d": 222,
+    "s": 66
+   }
+  },
+  {
+   "q0": 53,
+   "first": 107,
+   "witnessM": 11153545,
+   "classes": 4,
+   "minSlack": 36,
+   "minSlackClass": {
+    "M": 11153545,
+    "w0": [
+     38,
+     0
+    ],
+    "n": 107,
+    "d": 174,
+    "s": 36
+   }
+  },
+  {
+   "q0": 55,
+   "first": 148,
+   "witnessM": 18684889,
+   "classes": 4,
+   "minSlack": 90,
+   "minSlackClass": {
+    "M": 18684889,
+    "w0": [
+     0,
+     28
+    ],
+    "n": 148,
+    "d": 202,
+    "s": 90
+   }
+  },
+  {
+   "q0": 57,
+   "first": 132,
+   "witnessM": 14585405,
+   "classes": 8,
+   "minSlack": 72,
+   "minSlackClass": {
+    "M": 14585405,
+    "w0": [
+     31,
+     5
+    ],
+    "n": 132,
+    "d": 188,
+    "s": 72
+   }
+  },
+  {
+   "q0": 59,
+   "first": 119,
+   "witnessM": 13818025,
+   "classes": 12,
+   "minSlack": 72,
+   "minSlackClass": {
+    "M": 13818025,
+    "w0": [
+     15,
+     0
+    ],
+    "n": 119,
+    "d": 162,
+    "s": 72
+   }
+  },
+  {
+   "q0": 61,
+   "first": 123,
+   "witnessM": 17732065,
+   "classes": 12,
+   "minSlack": 56,
+   "minSlackClass": {
+    "M": 17732065,
+    "w0": [
+     55,
+     0
+    ],
+    "n": 123,
+    "d": 186,
+    "s": 56
+   }
+  },
+  {
+   "q0": 63,
+   "first": 190,
+   "witnessM": 51642565,
+   "classes": 4,
+   "minSlack": 62,
+   "minSlackClass": {
+    "M": 51642565,
+    "w0": [
+     0,
+     59
+    ],
+    "n": 190,
+    "d": 314,
+    "s": 62
+   }
+  },
+  {
+   "q0": 65,
+   "first": 160,
+   "witnessM": 38551193,
+   "classes": 4,
+   "minSlack": 56,
+   "minSlackClass": {
+    "M": 38551193,
+    "w0": [
+     62,
+     62
+    ],
+    "n": 160,
+    "d": 260,
+    "s": 56
+   }
+  },
+  {
+   "q0": 67,
+   "first": 129,
+   "witnessM": 21376225,
+   "classes": 12,
+   "minSlack": 68,
+   "minSlackClass": {
+    "M": 21376225,
+    "w0": [
+     24,
+     6
+    ],
+    "n": 129,
+    "d": 186,
+    "s": 68
+   }
+  },
+  {
+   "q0": 69,
+   "first": 156,
+   "witnessM": 30363125,
+   "classes": 8,
+   "minSlack": 84,
+   "minSlackClass": {
+    "M": 30363125,
+    "w0": [
+     25,
+     50
+    ],
+    "n": 156,
+    "d": 224,
+    "s": 84
+   }
+  },
+  {
+   "q0": 71,
+   "first": 143,
+   "witnessM": 28404025,
+   "classes": 4,
+   "minSlack": 96,
+   "minSlackClass": {
+    "M": 28404025,
+    "w0": [
+     64,
+     0
+    ],
+    "n": 143,
+    "d": 186,
+    "s": 96
+   }
+  },
+  {
+   "q0": 73,
+   "first": 147,
+   "witnessM": 29995225,
+   "classes": 4,
+   "minSlack": 116,
+   "minSlackClass": {
+    "M": 29995225,
+    "w0": [
+     6,
+     0
+    ],
+    "n": 147,
+    "d": 174,
+    "s": 116
+   }
+  },
+  {
+   "q0": 75,
+   "first": 226,
+   "witnessM": 82108501,
+   "classes": 4,
+   "minSlack": 134,
+   "minSlackClass": {
+    "M": 82108501,
+    "w0": [
+     0,
+     74
+    ],
+    "n": 226,
+    "d": 314,
+    "s": 134
+   }
+  },
+  {
+   "q0": 77,
+   "first": 155,
+   "witnessM": 51323185,
+   "classes": 4,
+   "minSlack": 48,
+   "minSlackClass": {
+    "M": 51323185,
+    "w0": [
+     23,
+     0
+    ],
+    "n": 155,
+    "d": 258,
+    "s": 48
+   }
+  },
+  {
+   "q0": 79,
+   "first": 126,
+   "witnessM": 28496845,
+   "classes": 8,
+   "minSlack": 68,
+   "minSlackClass": {
+    "M": 28496845,
+    "w0": [
+     11,
+     70
+    ],
+    "n": 126,
+    "d": 180,
+    "s": 68
+   }
+  },
+  {
+   "q0": 81,
+   "first": 204,
+   "witnessM": 102253385,
+   "classes": 8,
+   "minSlack": 56,
+   "minSlackClass": {
+    "M": 102253385,
+    "w0": [
+     40,
+     56
+    ],
+    "n": 204,
+    "d": 348,
+    "s": 56
+   }
+  },
+  {
+   "q0": 83,
+   "first": 166,
+   "witnessM": 62538325,
+   "classes": 16,
+   "minSlack": 62,
+   "minSlackClass": {
+    "M": 62538325,
+    "w0": [
+     10,
+     76
+    ],
+    "n": 166,
+    "d": 266,
+    "s": 62
+   }
+  },
+  {
+   "q0": 85,
+   "first": 171,
+   "witnessM": 65269129,
+   "classes": 4,
+   "minSlack": 84,
+   "minSlackClass": {
+    "M": 65269129,
+    "w0": [
+     3,
+     0
+    ],
+    "n": 171,
+    "d": 254,
+    "s": 84
+   }
+  },
+  {
+   "q0": 87,
+   "first": 212,
+   "witnessM": 86452805,
+   "classes": 8,
+   "minSlack": 122,
+   "minSlackClass": {
+    "M": 86452805,
+    "w0": [
+     64,
+     46
+    ],
+    "n": 212,
+    "d": 298,
+    "s": 122
+   }
+  },
+  {
+   "q0": 89,
+   "first": 172,
+   "witnessM": 65605465,
+   "classes": 12,
+   "minSlack": 86,
+   "minSlackClass": {
+    "M": 65605465,
+    "w0": [
+     32,
+     82
+    ],
+    "n": 172,
+    "d": 254,
+    "s": 86
+   }
+  },
+  {
+   "q0": 91,
+   "first": 192,
+   "witnessM": 86567605,
+   "classes": 8,
+   "minSlack": 98,
+   "minSlackClass": {
+    "M": 86567605,
+    "w0": [
+     50,
+     9
+    ],
+    "n": 192,
+    "d": 282,
+    "s": 98
+   }
+  },
+  {
+   "q0": 93,
+   "first": 230,
+   "witnessM": 124532525,
+   "classes": 8,
+   "minSlack": 134,
+   "minSlackClass": {
+    "M": 124532525,
+    "w0": [
+     74,
+     38
+    ],
+    "n": 230,
+    "d": 322,
+    "s": 134
+   }
+  },
+  {
+   "q0": 95,
+   "first": 191,
+   "witnessM": 99624529,
+   "classes": 4,
+   "minSlack": 100,
+   "minSlackClass": {
+    "M": 99624529,
+    "w0": [
+     28,
+     0
+    ],
+    "n": 191,
+    "d": 278,
+    "s": 100
+   }
+  },
+  {
+   "q0": 97,
+   "first": 162,
+   "witnessM": 77068225,
+   "classes": 8,
+   "minSlack": 70,
+   "minSlackClass": {
+    "M": 77068225,
+    "w0": [
+     13,
+     95
+    ],
+    "n": 162,
+    "d": 250,
+    "s": 70
+   }
+  },
+  {
+   "q0": 99,
+   "first": 305,
+   "witnessM": 245074505,
+   "classes": 8,
+   "minSlack": 204,
+   "minSlackClass": {
+    "M": 245074505,
+    "w0": [
+     1,
+     2
+    ],
+    "n": 305,
+    "d": 402,
+    "s": 204
+   }
+  }
+ ]
+}

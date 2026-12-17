@@ -1,0 +1,588 @@
+{
+ "classesGE5": 392,
+ "optClasses": 276,
+ "l2UniformPrimitiveClasses": 392,
+ "slackHistogram": {
+  "4": 4,
+  "10": 12,
+  "12": 8,
+  "14": 16,
+  "16": 4,
+  "20": 4,
+  "22": 8,
+  "24": 12,
+  "26": 4,
+  "28": 12,
+  "30": 16,
+  "36": 8,
+  "38": 12,
+  "40": 12,
+  "42": 8,
+  "44": 12,
+  "46": 8,
+  "48": 24,
+  "50": 4,
+  "56": 16,
+  "62": 12,
+  "66": 8,
+  "68": 16,
+  "70": 8,
+  "72": 12,
+  "76": 8,
+  "82": 12,
+  "84": 12,
+  "86": 16,
+  "90": 12,
+  "94": 8,
+  "96": 4,
+  "98": 16,
+  "100": 8,
+  "116": 4,
+  "122": 8,
+  "134": 12,
+  "140": 4,
+  "204": 8
+ },
+ "minSlack": 4,
+ "slack4Cases": [
+  {
+   "q0": 3,
+   "M": 325,
+   "w0": [
+    0,
+    2
+   ],
+   "ncut5": 12,
+   "ndiagMin": 16
+  },
+  {
+   "q0": 3,
+   "M": 325,
+   "w0": [
+    0,
+    1
+   ],
+   "ncut5": 12,
+   "ndiagMin": 16
+  },
+  {
+   "q0": 3,
+   "M": 325,
+   "w0": [
+    2,
+    0
+   ],
+   "ncut5": 12,
+   "ndiagMin": 16
+  },
+  {
+   "q0": 3,
+   "M": 325,
+   "w0": [
+    1,
+    0
+   ],
+   "ncut5": 12,
+   "ndiagMin": 16
+  }
+ ],
+ "slackDHistogram": {
+  "3": 4,
+  "4": 4,
+  "5": 4,
+  "7": 8,
+  "8": 4,
+  "11": 16,
+  "12": 4,
+  "13": 4,
+  "14": 4,
+  "16": 4,
+  "17": 4,
+  "18": 8,
+  "19": 12,
+  "25": 8,
+  "26": 8,
+  "27": 8,
+  "29": 8,
+  "30": 12,
+  "32": 8,
+  "34": 8,
+  "35": 8,
+  "40": 8,
+  "41": 16,
+  "42": 8,
+  "43": 8,
+  "44": 8,
+  "53": 20,
+  "55": 8,
+  "56": 8,
+  "60": 4,
+  "62": 16,
+  "65": 8,
+  "66": 4,
+  "67": 8,
+  "68": 4,
+  "71": 8,
+  "75": 8,
+  "76": 4,
+  "81": 16,
+  "82": 4,
+  "85": 8,
+  "86": 4,
+  "87": 12,
+  "89": 8,
+  "91": 8,
+  "96": 8,
+  "99": 12,
+  "102": 4,
+  "123": 4,
+  "143": 8
+ },
+ "minSlackD": 3,
+ "strengthenedLemmaOptimal": true,
+ "minus3EstablishedFor": "all odd q0 in 3..99 (upper bound first(2q0) <= first(q0)-3)",
+ "witnesses": [
+  {
+   "q0": 3,
+   "first": 12,
+   "witnessM": 325,
+   "optClasses": 4,
+   "minSlackOpt": 4,
+   "maxNcut5D": 9,
+   "minNcut5D": 9
+  },
+  {
+   "q0": 5,
+   "first": 22,
+   "witnessM": 2873,
+   "optClasses": 4,
+   "minSlackOpt": 12,
+   "maxNcut5D": 15,
+   "minNcut5D": 15
+  },
+  {
+   "q0": 7,
+   "first": 19,
+   "witnessM": 4225,
+   "optClasses": 4,
+   "minSlackOpt": 10,
+   "maxNcut5D": 13,
+   "minNcut5D": 13
+  },
+  {
+   "q0": 9,
+   "first": 34,
+   "witnessM": 32045,
+   "optClasses": 4,
+   "minSlackOpt": 10,
+   "maxNcut5D": 28,
+   "minNcut5D": 28
+  },
+  {
+   "q0": 11,
+   "first": 28,
+   "witnessM": 27625,
+   "optClasses": 4,
+   "minSlackOpt": 10,
+   "maxNcut5D": 22,
+   "minNcut5D": 22
+  },
+  {
+   "q0": 13,
+   "first": 34,
+   "witnessM": 61625,
+   "optClasses": 4,
+   "minSlackOpt": 12,
+   "maxNcut5D": 27,
+   "minNcut5D": 27
+  },
+  {
+   "q0": 15,
+   "first": 88,
+   "witnessM": 571909,
+   "optClasses": 4,
+   "minSlackOpt": 40,
+   "maxNcut5D": 67,
+   "minNcut5D": 67
+  },
+  {
+   "q0": 17,
+   "first": 39,
+   "witnessM": 105625,
+   "optClasses": 4,
+   "minSlackOpt": 26,
+   "maxNcut5D": 25,
+   "minNcut5D": 25
+  },
+  {
+   "q0": 19,
+   "first": 38,
+   "witnessM": 160225,
+   "optClasses": 8,
+   "minSlackOpt": 14,
+   "maxNcut5D": 30,
+   "minNcut5D": 30
+  },
+  {
+   "q0": 21,
+   "first": 82,
+   "witnessM": 1022125,
+   "optClasses": 8,
+   "minSlackOpt": 24,
+   "maxNcut5D": 69,
+   "minNcut5D": 69
+  },
+  {
+   "q0": 23,
+   "first": 47,
+   "witnessM": 386425,
+   "optClasses": 4,
+   "minSlackOpt": 16,
+   "maxNcut5D": 38,
+   "minNcut5D": 38
+  },
+  {
+   "q0": 25,
+   "first": 89,
+   "witnessM": 1769377,
+   "optClasses": 4,
+   "minSlackOpt": 24,
+   "maxNcut5D": 76,
+   "minNcut5D": 76
+  },
+  {
+   "q0": 27,
+   "first": 78,
+   "witnessM": 1147925,
+   "optClasses": 8,
+   "minSlackOpt": 48,
+   "maxNcut5D": 53,
+   "minNcut5D": 53
+  },
+  {
+   "q0": 29,
+   "first": 64,
+   "witnessM": 1022125,
+   "optClasses": 8,
+   "minSlackOpt": 30,
+   "maxNcut5D": 48,
+   "minNcut5D": 48
+  },
+  {
+   "q0": 31,
+   "first": 67,
+   "witnessM": 1050625,
+   "optClasses": 4,
+   "minSlackOpt": 50,
+   "maxNcut5D": 41,
+   "minNcut5D": 41
+  },
+  {
+   "q0": 33,
+   "first": 85,
+   "witnessM": 2166905,
+   "optClasses": 8,
+   "minSlackOpt": 48,
+   "maxNcut5D": 60,
+   "minNcut5D": 60
+  },
+  {
+   "q0": 35,
+   "first": 109,
+   "witnessM": 5138981,
+   "optClasses": 4,
+   "minSlackOpt": 36,
+   "maxNcut5D": 90,
+   "minNcut5D": 90
+  },
+  {
+   "q0": 37,
+   "first": 80,
+   "witnessM": 2401165,
+   "optClasses": 8,
+   "minSlackOpt": 40,
+   "maxNcut5D": 59,
+   "minNcut5D": 59
+  },
+  {
+   "q0": 39,
+   "first": 125,
+   "witnessM": 8246005,
+   "optClasses": 4,
+   "minSlackOpt": 44,
+   "maxNcut5D": 102,
+   "minNcut5D": 102
+  },
+  {
+   "q0": 41,
+   "first": 86,
+   "witnessM": 4119025,
+   "optClasses": 4,
+   "minSlackOpt": 38,
+   "maxNcut5D": 66,
+   "minNcut5D": 66
+  },
+  {
+   "q0": 43,
+   "first": 87,
+   "witnessM": 4096105,
+   "optClasses": 4,
+   "minSlackOpt": 48,
+   "maxNcut5D": 62,
+   "minNcut5D": 62
+  },
+  {
+   "q0": 45,
+   "first": 170,
+   "witnessM": 15597517,
+   "optClasses": 8,
+   "minSlackOpt": 94,
+   "maxNcut5D": 122,
+   "minNcut5D": 122
+  },
+  {
+   "q0": 47,
+   "first": 95,
+   "witnessM": 7193425,
+   "optClasses": 4,
+   "minSlackOpt": 28,
+   "maxNcut5D": 80,
+   "minNcut5D": 80
+  },
+  {
+   "q0": 49,
+   "first": 103,
+   "witnessM": 6255001,
+   "optClasses": 4,
+   "minSlackOpt": 82,
+   "maxNcut5D": 61,
+   "minNcut5D": 61
+  },
+  {
+   "q0": 51,
+   "first": 146,
+   "witnessM": 16419065,
+   "optClasses": 8,
+   "minSlackOpt": 66,
+   "maxNcut5D": 112,
+   "minNcut5D": 112
+  },
+  {
+   "q0": 53,
+   "first": 107,
+   "witnessM": 11153545,
+   "optClasses": 4,
+   "minSlackOpt": 36,
+   "maxNcut5D": 88,
+   "minNcut5D": 88
+  },
+  {
+   "q0": 55,
+   "first": 148,
+   "witnessM": 18684889,
+   "optClasses": 4,
+   "minSlackOpt": 90,
+   "maxNcut5D": 102,
+   "minNcut5D": 102
+  },
+  {
+   "q0": 57,
+   "first": 132,
+   "witnessM": 14585405,
+   "optClasses": 8,
+   "minSlackOpt": 72,
+   "maxNcut5D": 95,
+   "minNcut5D": 95
+  },
+  {
+   "q0": 59,
+   "first": 119,
+   "witnessM": 13818025,
+   "optClasses": 4,
+   "minSlackOpt": 72,
+   "maxNcut5D": 82,
+   "minNcut5D": 82
+  },
+  {
+   "q0": 61,
+   "first": 123,
+   "witnessM": 17732065,
+   "optClasses": 4,
+   "minSlackOpt": 56,
+   "maxNcut5D": 94,
+   "minNcut5D": 94
+  },
+  {
+   "q0": 63,
+   "first": 190,
+   "witnessM": 51642565,
+   "optClasses": 4,
+   "minSlackOpt": 62,
+   "maxNcut5D": 158,
+   "minNcut5D": 158
+  },
+  {
+   "q0": 65,
+   "first": 160,
+   "witnessM": 38551193,
+   "optClasses": 4,
+   "minSlackOpt": 56,
+   "maxNcut5D": 131,
+   "minNcut5D": 131
+  },
+  {
+   "q0": 67,
+   "first": 129,
+   "witnessM": 21376225,
+   "optClasses": 8,
+   "minSlackOpt": 68,
+   "maxNcut5D": 94,
+   "minNcut5D": 94
+  },
+  {
+   "q0": 69,
+   "first": 156,
+   "witnessM": 30363125,
+   "optClasses": 8,
+   "minSlackOpt": 84,
+   "maxNcut5D": 113,
+   "minNcut5D": 113
+  },
+  {
+   "q0": 71,
+   "first": 143,
+   "witnessM": 28404025,
+   "optClasses": 4,
+   "minSlackOpt": 96,
+   "maxNcut5D": 94,
+   "minNcut5D": 94
+  },
+  {
+   "q0": 73,
+   "first": 147,
+   "witnessM": 29995225,
+   "optClasses": 4,
+   "minSlackOpt": 116,
+   "maxNcut5D": 88,
+   "minNcut5D": 88
+  },
+  {
+   "q0": 75,
+   "first": 226,
+   "witnessM": 82108501,
+   "optClasses": 4,
+   "minSlackOpt": 134,
+   "maxNcut5D": 158,
+   "minNcut5D": 158
+  },
+  {
+   "q0": 77,
+   "first": 155,
+   "witnessM": 51323185,
+   "optClasses": 4,
+   "minSlackOpt": 48,
+   "maxNcut5D": 130,
+   "minNcut5D": 130
+  },
+  {
+   "q0": 79,
+   "first": 126,
+   "witnessM": 28496845,
+   "optClasses": 8,
+   "minSlackOpt": 68,
+   "maxNcut5D": 91,
+   "minNcut5D": 91
+  },
+  {
+   "q0": 81,
+   "first": 204,
+   "witnessM": 102253385,
+   "optClasses": 8,
+   "minSlackOpt": 56,
+   "maxNcut5D": 175,
+   "minNcut5D": 175
+  },
+  {
+   "q0": 83,
+   "first": 166,
+   "witnessM": 62538325,
+   "optClasses": 8,
+   "minSlackOpt": 62,
+   "maxNcut5D": 134,
+   "minNcut5D": 134
+  },
+  {
+   "q0": 85,
+   "first": 171,
+   "witnessM": 65269129,
+   "optClasses": 4,
+   "minSlackOpt": 84,
+   "maxNcut5D": 128,
+   "minNcut5D": 128
+  },
+  {
+   "q0": 87,
+   "first": 212,
+   "witnessM": 86452805,
+   "optClasses": 8,
+   "minSlackOpt": 122,
+   "maxNcut5D": 150,
+   "minNcut5D": 150
+  },
+  {
+   "q0": 89,
+   "first": 172,
+   "witnessM": 65605465,
+   "optClasses": 8,
+   "minSlackOpt": 86,
+   "maxNcut5D": 128,
+   "minNcut5D": 128
+  },
+  {
+   "q0": 91,
+   "first": 192,
+   "witnessM": 86567605,
+   "optClasses": 8,
+   "minSlackOpt": 98,
+   "maxNcut5D": 142,
+   "minNcut5D": 142
+  },
+  {
+   "q0": 93,
+   "first": 230,
+   "witnessM": 124532525,
+   "optClasses": 8,
+   "minSlackOpt": 134,
+   "maxNcut5D": 162,
+   "minNcut5D": 162
+  },
+  {
+   "q0": 95,
+   "first": 191,
+   "witnessM": 99624529,
+   "optClasses": 4,
+   "minSlackOpt": 100,
+   "maxNcut5D": 140,
+   "minNcut5D": 140
+  },
+  {
+   "q0": 97,
+   "first": 162,
+   "witnessM": 77068225,
+   "optClasses": 8,
+   "minSlackOpt": 70,
+   "maxNcut5D": 126,
+   "minNcut5D": 126
+  },
+  {
+   "q0": 99,
+   "first": 305,
+   "witnessM": 245074505,
+   "optClasses": 8,
+   "minSlackOpt": 204,
+   "maxNcut5D": 202,
+   "minNcut5D": 202
+  }
+ ],
+ "allPass": true
+}

@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "kit": "eight-point-obstruction-1826z-20261216",
+  "generated": "2026-12-16T18:40:50.541Z",
+  "allPass": true,
+  "checks": 7,
+  "totalMs": 2630,
+  "node": "v22.23.5"
+ },
+ "allPass": true,
+ "checks": [
+  {
+   "name": "CHK-EIGHT-ALGEBRA",
+   "pass": true,
+   "data": {
+    "sChecked": 198,
+    "solutionsPerS": 8,
+    "total": 1584,
+    "domain": "s >= 3 (n >= 4); s=2 collapses to 4 points"
+   },
+   "ms": 19
+  },
+  {
+   "name": "CHK-EIGHT-PERIM",
+   "pass": true,
+   "data": {
+    "identity": "perim(octagon) = 4(s-2) + 4*sqrt2 = 4s - 4(2-sqrt2)",
+    "capWindow": "4(2-sqrt2) in [239/102, 13452/5741] = [2.343137254902..., 2.343145793416...]",
+    "capFloat": "2.343145750507619"
+   },
+   "ms": 1
+  },
+  {
+   "name": "CHK-OBSTRUCT-70",
+   "pass": true,
+   "data": {
+    "P_lo_70": "273.532060494346",
+    "budget70_at_cap": "276 - 13452/5741 = 273.6568542...",
+    "margin": "0.124793712238",
+    "requirement_d70": "2.467939505654",
+    "cap": "13452/5741 = 2.343145793416...",
+    "gap": "0.124793712238",
+    "control": "d=3 passes arithmetic at 70 (P_lo(70)=273.532 > 273) but cap 2.3431 < 3 falsifies it"
+   },
+   "ms": 0
+  },
+  {
+   "name": "CHK-THRESH-ROBUST",
+   "pass": true,
+   "data": {
+    "band": "threshold 71 iff d in (280 - P_lo(71), 276 - P_hi(70)] = (0.636987610809, 2.467939505584]",
+    "d_lo": "0.636987610809",
+    "d_hi": "2.467939505584",
+    "capInside": true,
+    "thresholdAtCap": 71,
+    "thresholdAtK2539": 71,
+    "conclusion": "71 is optimal and robust: no chop budget in the admissible range reaches 70"
+   },
+   "ms": 0
+  },
+  {
+   "name": "CHK-CENSUS-DEFICIT",
+   "pass": true,
+   "data": {
+    "m5total": 7966,
+    "chopSanityAll": true,
+    "eightPointCirclesFound": 9,
+    "minDeficit": {
+     "corners2": {
+      "value": "2(3-sqrt5) = 1.527864045002000",
+      "n": 5,
+      "m": 5
+     },
+     "corners1": {
+      "value": "4(3-sqrt5) = 3.055728090003999",
+      "n": 7,
+      "m": 8
+     },
+     "corners0": {
+      "value": "4(2-sqrt2) = 2.343145750508000",
+      "n": 4,
+      "m": 8
+     }
+    },
+    "claim": "0-corner min = 4(2-sqrt2) is the 8-point circle (universal); 2(3-sqrt5) > 2(2-sqrt2) by 9 < 10"
+   },
+   "ms": 2599
+  },
+  {
+   "name": "CHK-CROSS-K2539",
+   "pass": true,
+   "data": {
+    "P_lo_71": "279.363012389191",
+    "P_lo_70": "273.532060494346",
+    "P_hi_70": "273.532060494416",
+    "capIsDoubledK2539Window": true
+   },
+   "ms": 0
+  },
+  {
+   "name": "CHK-MUT",
+   "pass": true,
+   "data": {
+    "mut1": "0-corner min changes without the 8-pt circle",
+    "mut2": "d=3 passes arithmetic, falsified by cap",
+    "mut3": "+0.2 P_lo(70) flips obstruction",
+    "mut4": "s=2 collapse (domain s>=3)",
+    "mut5": "2-corner min changes without argmin circle"
+   },
+   "ms": 3
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "mode": "mut66",
+ "pass": 3,
+ "fail": 0,
+ "checks": [
+  {
+   "name": "MUT-C66-BUDGET",
+   "pass": true,
+   "data": {
+    "kind": "KILL",
+    "xr2": "765861744",
+    "closed": 885936
+   }
+  },
+  {
+   "name": "MUT-C66-DOMAIN",
+   "pass": true,
+   "data": {
+    "kind": "BENIGN-closure/KILL-enum",
+    "domSize": 144,
+    "xr2": "29891648",
+    "closed": 37696,
+    "reason": "no closed set uses the len^2=74 boundary class; enumeration completeness requires it"
+   }
+  },
+  {
+   "name": "MUT-C66-EXTRACOST",
+   "pass": true,
+   "data": {
+    "kind": "BENIGN(+1)/KILL(+1e12)",
+    "plus1": "727800",
+    "plus1e12": "29891872",
+    "reason": "subset-sum gaps near the boundary exceed 1 unit (1e-12)"
+   }
+  }
+ ]
+}

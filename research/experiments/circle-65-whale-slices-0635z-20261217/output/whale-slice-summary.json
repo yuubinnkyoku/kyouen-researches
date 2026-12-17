@@ -1,0 +1,65 @@
+{
+ "cases": {
+  "153": {
+   "chainSlice": {
+    "closed": 0,
+    "leaves": 1,
+    "note": "chain leaf is centroid-pruned in the unsliced run (chain x-sum != TX); slice-mode prefix application bypasses pruning, hence leaves=1 not part of the published total"
+   },
+   "engineSliceTableSumsToPublished": true,
+   "extras": [],
+   "fracAudit": [
+    284,
+    284
+   ],
+   "k": 3,
+   "maxSliceNodes": 38850573,
+   "published": {
+    "closed": 1319600,
+    "cyclic": 0,
+    "leaves": 119753757,
+    "nodes": 386266911
+   },
+   "slices": 151,
+   "slicesMatch": 151,
+   "sumDeviate": {
+    "closed": 1319600,
+    "cyclic": 0,
+    "leaves": 119753757
+   },
+   "sumMatchesPublished": true,
+   "verifierSecondsTotal": 219.0
+  },
+  "421": {
+   "chainSlice": {
+    "closed": 0,
+    "leaves": 1,
+    "note": "chain leaf is centroid-pruned in the unsliced run (chain x-sum != TX); slice-mode prefix application bypasses pruning, hence leaves=1 not part of the published total"
+   },
+   "engineSliceTableSumsToPublished": true,
+   "extras": [],
+   "fracAudit": [
+    348,
+    348
+   ],
+   "k": 2,
+   "maxSliceNodes": 204015293,
+   "published": {
+    "closed": 6691460,
+    "cyclic": 0,
+    "leaves": 566827278,
+    "nodes": 1888606399
+   },
+   "slices": 151,
+   "slicesMatch": 151,
+   "sumDeviate": {
+    "closed": 6691460,
+    "cyclic": 0,
+    "leaves": 566827278
+   },
+   "sumMatchesPublished": true,
+   "verifierSecondsTotal": 1022.5
+  }
+ },
+ "mode": "whale-slice-verification"
+}

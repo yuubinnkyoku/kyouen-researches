@@ -1,0 +1,475 @@
+{
+ "s": 17,
+ "pairs": 206316,
+ "uniqueCenters": 152392,
+ "circlesWith5Plus": 2685,
+ "configs": 1247,
+ "denomSet": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  8,
+  10,
+  14
+ ],
+ "perDenom": [
+  {
+   "q0": 1,
+   "count": 236,
+   "minSpan5": 4,
+   "examples": [
+    {
+     "centerTriple": [
+      -8,
+      9,
+      1
+     ],
+     "M": 145,
+     "nPoints": 10,
+     "minSpan5": 13
+    },
+    {
+     "centerTriple": [
+      -7,
+      8,
+      1
+     ],
+     "M": 113,
+     "nPoints": 8,
+     "minSpan5": 16
+    },
+    {
+     "centerTriple": [
+      -6,
+      7,
+      1
+     ],
+     "M": 85,
+     "nPoints": 16,
+     "minSpan5": 11
+    },
+    {
+     "centerTriple": [
+      -5,
+      6,
+      1
+     ],
+     "M": 61,
+     "nPoints": 8,
+     "minSpan5": 12
+    },
+    {
+     "centerTriple": [
+      -4,
+      5,
+      1
+     ],
+     "M": 41,
+     "nPoints": 8,
+     "minSpan5": 10
+    }
+   ]
+  },
+  {
+   "q0": 2,
+   "count": 527,
+   "minSpan5": 3,
+   "examples": [
+    {
+     "centerTriple": [
+      1,
+      -33,
+      2
+     ],
+     "M": 1090,
+     "nPoints": 10,
+     "minSpan5": 17
+    },
+    {
+     "centerTriple": [
+      1,
+      33,
+      2
+     ],
+     "M": 1090,
+     "nPoints": 10,
+     "minSpan5": 17
+    },
+    {
+     "centerTriple": [
+      1,
+      -31,
+      2
+     ],
+     "M": 962,
+     "nPoints": 10,
+     "minSpan5": 16
+    },
+    {
+     "centerTriple": [
+      1,
+      31,
+      2
+     ],
+     "M": 962,
+     "nPoints": 10,
+     "minSpan5": 16
+    },
+    {
+     "centerTriple": [
+      1,
+      -47,
+      2
+     ],
+     "M": 2210,
+     "nPoints": 8,
+     "minSpan5": 15
+    }
+   ]
+  },
+  {
+   "q0": 3,
+   "count": 69,
+   "minSpan5": 11,
+   "examples": [
+    {
+     "centerTriple": [
+      -19,
+      22,
+      3
+     ],
+     "M": 845,
+     "nPoints": 6,
+     "minSpan5": 17
+    },
+    {
+     "centerTriple": [
+      -13,
+      16,
+      3
+     ],
+     "M": 425,
+     "nPoints": 6,
+     "minSpan5": 13
+    },
+    {
+     "centerTriple": [
+      16,
+      -13,
+      3
+     ],
+     "M": 425,
+     "nPoints": 6,
+     "minSpan5": 13
+    },
+    {
+     "centerTriple": [
+      22,
+      -19,
+      3
+     ],
+     "M": 845,
+     "nPoints": 6,
+     "minSpan5": 17
+    },
+    {
+     "centerTriple": [
+      -1,
+      18,
+      3
+     ],
+     "M": 325,
+     "nPoints": 6,
+     "minSpan5": 11
+    }
+   ]
+  },
+  {
+   "q0": 4,
+   "count": 183,
+   "minSpan5": 8,
+   "examples": [
+    {
+     "centerTriple": [
+      2,
+      -39,
+      4
+     ],
+     "M": 1525,
+     "nPoints": 6,
+     "minSpan5": 17
+    },
+    {
+     "centerTriple": [
+      2,
+      39,
+      4
+     ],
+     "M": 1525,
+     "nPoints": 6,
+     "minSpan5": 17
+    },
+    {
+     "centerTriple": [
+      2,
+      -29,
+      4
+     ],
+     "M": 845,
+     "nPoints": 6,
+     "minSpan5": 12
+    },
+    {
+     "centerTriple": [
+      2,
+      29,
+      4
+     ],
+     "M": 845,
+     "nPoints": 6,
+     "minSpan5": 12
+    },
+    {
+     "centerTriple": [
+      4,
+      -33,
+      4
+     ],
+     "M": 1105,
+     "nPoints": 8,
+     "minSpan5": 14
+    }
+   ]
+  },
+  {
+   "q0": 6,
+   "count": 159,
+   "minSpan5": 8,
+   "examples": [
+    {
+     "centerTriple": [
+      3,
+      -41,
+      6
+     ],
+     "M": 1690,
+     "nPoints": 6,
+     "minSpan5": 12
+    },
+    {
+     "centerTriple": [
+      3,
+      41,
+      6
+     ],
+     "M": 1690,
+     "nPoints": 6,
+     "minSpan5": 12
+    },
+    {
+     "centerTriple": [
+      3,
+      -29,
+      6
+     ],
+     "M": 850,
+     "nPoints": 6,
+     "minSpan5": 9
+    },
+    {
+     "centerTriple": [
+      3,
+      29,
+      6
+     ],
+     "M": 850,
+     "nPoints": 6,
+     "minSpan5": 9
+    },
+    {
+     "centerTriple": [
+      -43,
+      49,
+      6
+     ],
+     "M": 4250,
+     "nPoints": 6,
+     "minSpan5": 16
+    }
+   ]
+  },
+  {
+   "q0": 8,
+   "count": 9,
+   "minSpan5": 16,
+   "examples": [
+    {
+     "centerTriple": [
+      16,
+      -63,
+      8
+     ],
+     "M": 4225,
+     "nPoints": 5,
+     "minSpan5": 16
+    },
+    {
+     "centerTriple": [
+      16,
+      63,
+      8
+     ],
+     "M": 4225,
+     "nPoints": 5,
+     "minSpan5": 16
+    },
+    {
+     "centerTriple": [
+      0,
+      65,
+      8
+     ],
+     "M": 4225,
+     "nPoints": 5,
+     "minSpan5": 16
+    },
+    {
+     "centerTriple": [
+      56,
+      -33,
+      8
+     ],
+     "M": 4225,
+     "nPoints": 5,
+     "minSpan5": 16
+    },
+    {
+     "centerTriple": [
+      33,
+      56,
+      8
+     ],
+     "M": 4225,
+     "nPoints": 5,
+     "minSpan5": 16
+    }
+   ]
+  },
+  {
+   "q0": 10,
+   "count": 23,
+   "minSpan5": 14,
+   "examples": [
+    {
+     "centerTriple": [
+      25,
+      -83,
+      10
+     ],
+     "M": 7514,
+     "nPoints": 6,
+     "minSpan5": 15
+    },
+    {
+     "centerTriple": [
+      25,
+      83,
+      10
+     ],
+     "M": 7514,
+     "nPoints": 6,
+     "minSpan5": 15
+    },
+    {
+     "centerTriple": [
+      11,
+      75,
+      10
+     ],
+     "M": 5746,
+     "nPoints": 6,
+     "minSpan5": 14
+    },
+    {
+     "centerTriple": [
+      39,
+      -65,
+      10
+     ],
+     "M": 5746,
+     "nPoints": 6,
+     "minSpan5": 14
+    },
+    {
+     "centerTriple": [
+      -17,
+      85,
+      10
+     ],
+     "M": 7514,
+     "nPoints": 6,
+     "minSpan5": 15
+    }
+   ]
+  },
+  {
+   "q0": 14,
+   "count": 41,
+   "minSpan5": 12,
+   "examples": [
+    {
+     "centerTriple": [
+      -67,
+      81,
+      14
+     ],
+     "M": 11050,
+     "nPoints": 6,
+     "minSpan5": 13
+    },
+    {
+     "centerTriple": [
+      81,
+      -67,
+      14
+     ],
+     "M": 11050,
+     "nPoints": 6,
+     "minSpan5": 13
+    },
+    {
+     "centerTriple": [
+      -59,
+      87,
+      14
+     ],
+     "M": 11050,
+     "nPoints": 6,
+     "minSpan5": 13
+    },
+    {
+     "centerTriple": [
+      87,
+      -59,
+      14
+     ],
+     "M": 11050,
+     "nPoints": 6,
+     "minSpan5": 13
+    },
+    {
+     "centerTriple": [
+      21,
+      -103,
+      14
+     ],
+     "M": 11050,
+     "nPoints": 6,
+     "minSpan5": 14
+    }
+   ]
+  }
+ ]
+}

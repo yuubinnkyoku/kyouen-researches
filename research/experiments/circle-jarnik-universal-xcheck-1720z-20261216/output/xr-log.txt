@@ -1,0 +1,50 @@
+# xr_k2486.py — XR independent reimplementation run log (2026-12-16, 1720z lane xcheck)
+# target: research/experiments/circle-jarnik-universal-0245z-20261216/ (K2486 kit)
+# environment: Python 3.12 (fractions.Fraction), no code shared with published JS
+# log.json source: kit output/log.json = byte-verified copy of target output/log.json (git blob 56214fc5)
+
+PASS 17^3 = 4913
+PASS sqrt2 <= 17/12 (289 >= 288)
+PASS sqrt2/2 <= 17/24 (578 >= 576)
+PASS pi <= 22/7 (own Machin, rigorous)
+PASS pi/2 <= 11/7 iff pi <= 22/7
+PASS uppers tight: 17/12 < 1.42, 22/7 < 3.143
+PASS (11/7)(17/12) = 187/84
+PASS case A: (22/7)(17/12) = 187/42 <= 187/21
+PASS 4*(187/84) = 187/21
+PASS 4*(17/12) = 17/3
+PASS 187/21 + 17/3 = 102/7
+PASS A = 25490845979/1543500000
+PASS B = 11781/2000
+PASS C = 3179/2016
+PASS A ~ 16.5150
+PASS B = 5.8905 exact
+PASS C ~ 1.5769
+PASS C8 identity (22/7)(dt+17/24)^2+(102/7)t^2/d == At^2+Bt+C at t=17,18,20,25,40
+PASS P(17) = 14840828861/385875000 > 0
+PASS P'(17) = 115608437491/385875000 > 0
+PASS 3*17 - A = 53227654021/1543500000 > 0
+PASS P(t) > 0 for all integer t in [17,500)
+PASS spot n=4913: integer-D bound < n, slack ~ 33.9
+PASS SPOT 195 values ([4913,5100] + 7 samples): bound < n all; tightest n=4913 slack~33.9
+PASS SPOT tightest is n=4913 slack~33.9
+PASS mcap regime (n<=132 | even | n>=4913 -> n; odd 133..4911 -> n+1)
+PASS universal table k=8..73 (66 rows) matches published log
+PASS universal thresholds non-decreasing in k
+PASS K2482 cross: k=7..14 -> 17/32/53/82/118/164/218/284
+PASS exact table k=30..73 (44 rows) matches published log
+PASS safe odd table k=10..32 (23 rows) matches published log
+PASS LB'(4913) = 32 and LB'(n) non-decreasing on [4913,60000]
+PASS LB''(133) = 11
+PASS lbExact = lbUniv for all n in [4913,6000] (regime identity)
+PASS up-set direct verification for k in {10,20,32,50,70} (universal)
+PASS LB''(4911) = LB'(4913) = 32 (regime continuity)
+PASS open set = odd [133,4911], count 2390
+PASS ASYM LB'(n)/(6n)^(1/3) at 4913
+PASS ASYM LB'(n)/(6n)^(1/3) at 10000
+PASS ASYM LB'(n)/(6n)^(1/3) at 20000
+PASS ASYM LB'(n)/(6n)^(1/3) at 60000
+
+XR: 41 PASS, 0 FAIL
+
+rc=0

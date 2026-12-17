@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "mode": "subcase-counts",
+  "generated": "2026-12-17T02:22:49.691Z",
+  "producer": "scripts/subcase_counts.js (one process per build, node --max-old-space-size=2560)",
+  "note": "N64 all-k and N63 k4 are near this environment memory limit; N63 k4 completed in 3/4 isolated attempts (values identical in all successful runs). N63 k3/k2 and N62 exceed the limit (silent OOM-kill).",
+  "commands": [
+   "node --max-old-space-size=2560 subcase_counts.js 64 4",
+   "node --max-old-space-size=2560 subcase_counts.js 64 3",
+   "node --max-old-space-size=2560 subcase_counts.js 64 2",
+   "node --max-old-space-size=2560 subcase_counts.js 63 4"
+  ]
+ },
+ "results": [
+  {
+   "n": 64,
+   "k": 4,
+   "live": 2407,
+   "vacuous": 107,
+   "nAssigns": 563491
+  },
+  {
+   "n": 64,
+   "k": 3,
+   "live": 3340,
+   "vacuous": 167,
+   "nAssigns": 965836
+  },
+  {
+   "n": 64,
+   "k": 2,
+   "live": 4590,
+   "vacuous": 266,
+   "nAssigns": 1638559
+  },
+  {
+   "n": 63,
+   "k": 4,
+   "live": 5212,
+   "vacuous": 314,
+   "nAssigns": 2029683
+  }
+ ]
+}

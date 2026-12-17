@@ -1,0 +1,131 @@
+{
+ "mode": "xcheck65-census65",
+ "ok": true,
+ "checks": [
+  {
+   "name": "rows",
+   "mine": 565278,
+   "pub": 565278,
+   "ok": true
+  },
+  {
+   "name": "totalEnumerated",
+   "mine": "4218855878118032",
+   "pub": "4218855878118032",
+   "ok": true
+  },
+  {
+   "name": "byK.2.total",
+   "mine": "2964113912874128",
+   "pub": "2964113912874128",
+   "ok": true
+  },
+  {
+   "name": "byK.2.assignments",
+   "mine": 295949,
+   "pub": 295949,
+   "ok": true
+  },
+  {
+   "name": "byK.3.total",
+   "mine": "956188073431392",
+   "pub": "956188073431392",
+   "ok": true
+  },
+  {
+   "name": "byK.3.assignments",
+   "mine": 172775,
+   "pub": 172775,
+   "ok": true
+  },
+  {
+   "name": "byK.4.total",
+   "mine": "298553891812512",
+   "pub": "298553891812512",
+   "ok": true
+  },
+  {
+   "name": "byK.4.assignments",
+   "mine": 96554,
+   "pub": 96554,
+   "ok": true
+  },
+  {
+   "name": "strata.zero",
+   "mine": 8056,
+   "pub": 8056,
+   "ok": true
+  },
+  {
+   "name": "strata.1_1e6",
+   "mine": 493106,
+   "pub": 493106,
+   "ok": true
+  },
+  {
+   "name": "strata.1e6_1e9",
+   "mine": 56674,
+   "pub": 56674,
+   "ok": true
+  },
+  {
+   "name": "strata.1e9_1e12",
+   "mine": 7209,
+   "pub": 7209,
+   "ok": true
+  },
+  {
+   "name": "strata.ge1e12",
+   "mine": 233,
+   "pub": 233,
+   "ok": true
+  },
+  {
+   "name": "whalesGe1e12",
+   "mine": 233,
+   "pub": 233,
+   "ok": true
+  },
+  {
+   "name": "whaleTotal",
+   "mine": "3919891503150712",
+   "pub": "3919891503150712",
+   "ok": true
+  },
+  {
+   "name": "max.idx",
+   "mine": 269329,
+   "pub": 269329,
+   "ok": true
+  },
+  {
+   "name": "max.k",
+   "mine": 2,
+   "pub": 2,
+   "ok": true
+  },
+  {
+   "name": "max.e",
+   "mine": "1029816560841112",
+   "pub": "1029816560841112",
+   "ok": true
+  },
+  {
+   "name": "whaleRowsMatch",
+   "mine": 1,
+   "pub": 1,
+   "ok": true
+  },
+  {
+   "name": "myFileSha256",
+   "mine": "8df102ba26768a86a231d6d7689e4bc0cb3ee7421c4e43b37a01ebaccd9d4a44",
+   "pub": "8df102ba26768a86a231d6d7689e4bc0cb3ee7421c4e43b37a01ebaccd9d4a44",
+   "ok": true
+  }
+ ],
+ "guard": {
+  "checked": 1131,
+  "bad": 0
+ },
+ "whaleRowMismatches": 0
+}

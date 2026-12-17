@@ -1,0 +1,139 @@
+{
+ "n": 5,
+ "board_points": 25,
+ "total_triples": 2300,
+ "collinear_triples": 152,
+ "visits": 2148,
+ "unique_k1": 997,
+ "unique_k1_cd_ge3": 464,
+ "anomalous_runs": 0,
+ "run_length_hist": {
+  "1": 780,
+  "4": 192,
+  "10": 8,
+  "20": 12,
+  "56": 5
+ },
+ "candidates": 25,
+ "matched_triples_pass2": 600,
+ "circles_pass2": 25,
+ "m5_total": 25,
+ "m5_by_m": {
+  "5": 8,
+  "6": 12,
+  "8": 5
+ },
+ "denom_hist": {
+  "1": 5,
+  "2": 20
+ },
+ "nonhalf_m5": 0,
+ "nonhalf_denom_hist": {},
+ "census_minM": {
+  "1": 5,
+  "2": 10
+ },
+ "census_maxM": {
+  "1": 5,
+  "2": 50
+ },
+ "max_observed": {
+  "abs_cu": 65,
+  "abs_cv": 65,
+  "cd": 26,
+  "abs_base": 200
+ },
+ "new_denom_circles": [],
+ "sample_circles": [
+  {
+   "cd": 1,
+   "cu": 1,
+   "cv": 2,
+   "base": 0,
+   "M": 5,
+   "m": 6
+  }
+ ],
+ "topM_circles": [
+  {
+   "cd": 2,
+   "cu": 1,
+   "cv": 1,
+   "base": 24,
+   "M": 50,
+   "m": 5
+  },
+  {
+   "cd": 2,
+   "cu": 1,
+   "cv": 7,
+   "base": 0,
+   "M": 50,
+   "m": 5
+  },
+  {
+   "cd": 2,
+   "cu": 7,
+   "cv": 1,
+   "base": 0,
+   "M": 50,
+   "m": 5
+  },
+  {
+   "cd": 2,
+   "cu": 7,
+   "cv": 7,
+   "base": -24,
+   "M": 50,
+   "m": 5
+  },
+  {
+   "cd": 2,
+   "cu": 3,
+   "cv": 4,
+   "base": 0,
+   "M": 25,
+   "m": 5
+  },
+  {
+   "cd": 2,
+   "cu": 4,
+   "cv": 3,
+   "base": 0,
+   "M": 25,
+   "m": 5
+  },
+  {
+   "cd": 2,
+   "cu": 4,
+   "cv": 5,
+   "base": -8,
+   "M": 25,
+   "m": 5
+  },
+  {
+   "cd": 2,
+   "cu": 5,
+   "cv": 4,
+   "base": -8,
+   "M": 25,
+   "m": 5
+  },
+  {
+   "cd": 2,
+   "cu": 1,
+   "cv": 3,
+   "base": 0,
+   "M": 10,
+   "m": 6
+  },
+  {
+   "cd": 2,
+   "cu": 1,
+   "cv": 5,
+   "base": -8,
+   "M": 10,
+   "m": 6
+  }
+ ]
+}

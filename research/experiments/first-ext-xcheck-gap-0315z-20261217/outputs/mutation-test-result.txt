@@ -1,0 +1,25 @@
+# mutation-test-result — 0315z chunk/merge pipeline (4/4 KILL)
+# The published 0130z verifiers were mutation-tested 6/6 KILL in that kit;
+# they are reused byte-identical here (no code change -> battery carries over).
+# New scripts config_enum_chunk.js / merge_chunks.js get their own battery.
+# Baselines: published-script full runs (q0=93 s=229 close, q0=99 s=250 probe,
+# q0=82 s=65 and q0=98 s=60 big runs).
+#
+# MUT-1 chunk: circumcenter divisibility filter removed
+#   ((q0*nx)%d2!==0 -> false), q0=98 s=60 chunks
+#   KILL: survivors 1606564 -> 2307365 (baseline mismatch) AND
+#         uvOnCircleFails self-check = 14213 (must be 0)
+# MUT-2 chunk: denomExact always true, q0=98 s=60 chunks
+#   KILL: circles5 9 -> 50317, minSpan5 60 -> 3, configs 9 -> 24427
+# MUT-3 chunk: minSpan5 best-update min -> max (sp < best.span -> sp >)
+#   q0=98 s=60 / q0=82 s=65: NOT killed - every config circle there is
+#     doubly critical (all 5-subsets share the same span; e.g. q0=82 witness
+#     6 points (0,0),(-39,2),(12,12),(-53,29),(10,51),(-17,65): x-range and
+#     y-range both 65, so min=max). Documented benign-on-these-cases.
+#   q0=86 s=150 (7851 circles): KILL - configs 4952 -> 4854 and config
+#     records deviate (mutated minSpan5 inflated to max-span values).
+# MUT-4 merge: global minSpan5 min -> max (c.minSpan5 < -> >)
+#   q0=93 s=229 chunks: KILL - minSpan5 229 -> 288 vs published baseline.
+#
+# Summary: 4/4 KILL (MUT-3 requires a case with non-doubly-critical config
+# circles; q0=86 s=150 provides it).

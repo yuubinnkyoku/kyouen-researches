@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "kit": "circle-67-profile-window-0030z-20261217",
+  "note": "単一実行の測定値（決定性対象外・rate は環境依存）",
+  "environment": "Node 22 単プロセス・2 コア sandbox・0030z セッションで 2 回測定し同規模で再現"
+ },
+ "m67_k4_t1_counting": {
+  "script": "scripts/prof3.js",
+  "budget_seconds": 120,
+  "outcome": "TIMEUP",
+  "run1": { "closed_so_far": 20100000, "visited": 9600000000, "rate_m_nodes_per_s": 80 },
+  "run2": { "closed_so_far": 20247203, "visited": 9486467072, "rate_m_nodes_per_s": 79.1 },
+  "comparison": "n=68 k4 t1（出版閉 1,041,328・列挙 926,267,228）に対し閉数は 20 倍以上でまだ未完。m=67 k4 t1 は n=68 の約 30 倍以上の閉数規模"
+ },
+ "m67_k4_t1_oracle": {
+  "script": "scripts/prof4.js",
+  "budget_seconds": 150,
+  "outcome": "TIMEUP",
+  "run1": { "closed_so_far": 34870000, "visited": 10570000000, "pruned": 415000000, "prune_share": 0.039 },
+  "run2": { "closed_so_far": 35036642, "visited": 10618929152, "pruned": 417384189, "prune_share": 0.0393, "rate_m_nodes_per_s": 70.8 },
+  "conclusion": "per-axis 到達可能 oracle（クラスレベル）の剪定効果は ~4% で実用性なし"
+ },
+ "n68_whale_materialize": {
+  "script": "scripts/prof5b.js",
+  "target": "n=68 k2 t1（出版閉 22,579,526・円循環 0）",
+  "measurement_143s": { "closed": 6008790, "visited": 5771362304 },
+  "measurement_284s": { "closed": 10948110, "visited": 11089739776, "cyclic_so_far": 0 },
+  "derived": { "visited_per_closed": 1013, "nodes_per_s": 39000000, "closed_per_s": 38600 },
+  "projection_seconds_full_materialization": 590,
+  "comparison": "出版 E-side（K2545・1,056 秒）と同程度。計数モード（129.8 秒・10.26B 訪問）の約 4.5 倍",
+  "status": "未完（rate 測定と部分円循環 0 のみ。完走はマルチセッション）"
+ },
+ "n68_whale_counting": {
+  "note": "K2550 本文参照。10,259,793,305 訪問・129.8 秒・閉 22,579,526 完全一致（~79M nodes/s）"
+ }
+}

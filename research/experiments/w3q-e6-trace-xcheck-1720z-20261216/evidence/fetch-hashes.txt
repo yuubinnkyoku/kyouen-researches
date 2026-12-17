@@ -1,0 +1,42 @@
+X0 fetch provenance — target kit research/experiments/w3q-e6-trace-set-20261217/
+at publication commit 69220fd87f454529059355cd8fbb80e71e6311a4 (2026-12-16T17:19:17Z,
+"丸 131").  All 12 files fetched via GitHub API; local git blob SHA
+(sha1("blob <len>\0" + bytes)) recomputed and compared with the API tree values.
+
+file                     local git blob SHA                          API blob SHA                          verdict
+README.md                36761a322440dc2803996c3259f052a3e82e7678    36761a322440dc2803996c3259f052a3e82e7678    MATCH
+e6.py                    6a41f5d2ae868223c10ae672667be245f1b338c9    6a41f5d2ae868223c10ae672667be245f1b338c9    MATCH
+extend.py                fc52f37dd05ee80a90e122506ea3c33c99e06f2a    fc52f37dd05ee80a90e122506ea3c33c99e06f2a    MATCH
+find_min4.py             9c4a9c8eeeae8c010571542f28faca802d222546    9c4a9c8eeeae8c010571542f28faca802d222546    MATCH
+lines3.py                5827c6404c760d0e98de34cb460a33540ef0b737    5827c6404c760d0e98de34cb460a33540ef0b737    MATCH
+make_readme.py           d97c0d86ea22269a84cf4c65f0e2dd2779c39013    d97c0d86ea22269a84cf4c65f0e2dd2779c39013    MATCH
+mutate.py                6bd385270141958d6860084ed146586ca5b981d6    6bd385270141958d6860084ed146586ca5b981d6    MATCH
+output/model.json        1a6b4999339c69897fb4f5b0b40899358011fe8b    1a6b4999339c69897fb4f5b0b40899358011fe8b    MATCH
+output/mutants.json      d4530576cba7afcd57d6748128430a764dab4edd    d4530576cba7afcd57d6748128430a764dab4edd    MATCH
+output/timing.json       55af76fd0daff63d3d977f92b3b870d2e718e7ec    55af76fd0daff63d3d977f92b3b870d2e718e7ec    MATCH
+run.py                   cdad8b2243bfc9692d681bb6694cf52b3485b566    cdad8b2243bfc9692d681bb6694cf52b3485b566    MATCH
+test_trace.py            9f82201714a44a50561b2d7b890c656b08a98cff    9f82201714a44a50561b2d7b890c656b08a98cff    MATCH
+
+12/12 MATCH.  No trailing-LF loss (d1ecf96a/162692e8 class of failure absent).
+
+Sibling dependencies (imported by run.py / test_trace.py / cubic.py through
+sys.path insertion of ../w3q-arithmetic-defect-20261217), fetched at the same
+session from main 6f499cfa48fdb2decb0b318a99b9e4768be77a1f:
+
+file (sibling)          local git blob SHA                          API blob SHA                          verdict
+fields.py               6b32d7ada773ad055db4097629d819aadd57d156    6b32d7ada773ad055db4097629d819aadd57d156    MATCH
+cubic.py                00882ab72c919941bb7070848652b7e9a5a1d742    00882ab72c919941bb7070848652b7e9a5a1d742    MATCH
+toolkit.py              67f462ba37ff23b3d559a0ffac96fe9d3e7e090b    67f462ba37ff23b3d559a0ffac96fe9d3e7e090b    MATCH
+
+External cross-reference used by gate CLASSES/sizes_match_committed_characters_json
+and test_25_classes_and_sizes_match_committed_artifact, fetched from main
+6f499cfa48fdb2decb0b318a99b9e4768be77a1f:
+
+file                    local git blob SHA (not committed here)     API blob SHA
+cap-complex-equivariant-20261209/output/characters.json   (fetched to run the gate; 32238 bytes, trailing LF present)
+
+Note: the target kit is NOT self-contained — run.py, test_trace.py and cubic.py
+import fields/cubic/toolkit from the sibling round-130 directory, and the class-size
+gate reads characters.json from a second sibling.  Reproducing the pipeline requires
+the repo checkout with research/experiments/ intact (the kit's own mutate.py
+documents the sibling import; the characters.json dependency is additional).
