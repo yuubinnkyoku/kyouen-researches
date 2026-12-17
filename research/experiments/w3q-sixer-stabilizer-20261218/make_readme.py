@@ -123,6 +123,21 @@ if model.get("census"):
     add("`t = 1,3,1,−1,1` は `t₅ = t₃` で `U⁸ = 1`、`t₄ = −1` で位数が 4 でも 2 でもないことを示す。")
     add("特異点は `F_2..F_16` の全数走査で無し。類は位数 8・周期型 `(8,8,8,2,1)`・`t₁ = 1`。")
     add()
+if model.get("constructed"):
+    add("## sixer から三次方程式へ（F_2 の 2 類）")
+    add()
+    add("| 型 | 項数 | #X(F_2), #X(F_4), #X(F_8), #X(F_16) | 類 |")
+    add("|---|---|---|---|")
+    for key, rec in model["constructed"].items():
+        if not rec.get("ok"):
+            continue
+        add("| `%s` | %d | %s | %s |" % (key, len(rec["terms"]),
+                                         ", ".join(str(x) for x in rec["counts"]),
+                                         "`t` 列から"))
+    add()
+    add("国勢調査に出なかった 2 類を、6 点配置から反標準写像で構成した。関係式は PG(2,F_16) の全点で")
+    add("課す（配置の体 F_4 の 21 点では足りず核が 6 次元になる）。")
+    add()
 if model.get("class_census"):
     cc = model["class_census"]
     add("## F_2 の Frobenius 類の国勢調査")

@@ -118,6 +118,46 @@ def gate_class_census(rows):
             "distribution": {k: v for k, v in sorted(dist.items(), key=lambda kv: -kv[1])}}
 
 
+def gate_construct():
+    """Two S6 classes that the F_2 census never sampled, now with explicit cubic equations.
+
+    The six-point configuration is turned into a cubic surface by the anticanonical map: the
+    cubics through the six points span a 4-space over F_2, and the cubic relation among them
+    is found by imposing G(C(P)) = 0 on PG(2, F_16) -- enough points that a nonzero degree-9
+    form cannot vanish there.
+    """
+    import construct
+    F2 = census.field(2)
+    expected = {"(2, 2, 2)": (7, 45, 73, 369), "(2, 1, 1, 1, 1)": (15, 45, 105, 369)}
+    out = {}
+    for lam in ((2, 2, 2), (2, 1, 1, 1, 1)):
+        rec = construct.construct(lam, seed=3)
+        key = str(lam)
+        if rec is None or "cubic" not in rec:
+            out[key] = {"ok": False, "detail": rec}
+            gate("CONSTRUCT/%s_cubic_constructed" % key, False, rec)
+            continue
+        terms = [(tuple(e), c) for e, c in rec["cubic"]]
+        counts = []
+        for q in (2, 4, 8, 16):
+            F = census.field(q)
+            cc = {e: F.mul(F.one, c) for e, c in terms}
+            counts.append(census.cubic.count_points(F, cc))
+        smooth = census.cubic.is_smooth(F2, {e: F2.mul(F2.one, c) for e, c in terms}, extensions=3)
+        out[key] = {"ok": True, "terms": [[list(e), c] for e, c in terms],
+                    "counts": counts, "smooth": smooth}
+        gate("CONSTRUCT/%s_cubic_constructed" % key, True, len(terms))
+        gate("CONSTRUCT/%s_counts_match_the_class" % key,
+             tuple(counts) == expected[key], {"got": counts, "want": list(expected[key])})
+        gate("CONSTRUCT/%s_is_smooth" % key, smooth, smooth)
+    a = out.get("(2, 2, 2)", {}).get("counts")
+    b = out.get("(2, 1, 1, 1, 1)", {}).get("counts")
+    gate("CONSTRUCT/the_two_cubics_agree_at_F4_and_F16_only",
+         bool(a and b) and a[1] == b[1] and a[3] == b[3] and a[0] != b[0] and a[2] != b[2],
+         {"(2,2,2)": a, "(2,1,1,1,1)": b})
+    return out
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -605,6 +645,7 @@ def main():
     incidence_out = gate_incidence(meet)
     census_out = gate_census()
     class_census_out = gate_class_census(rows)
+    construct_out = gate_construct()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -639,6 +680,7 @@ def main():
         "incidence": incidence_out,
         "census": census_out,
         "class_census": class_census_out,
+        "constructed": construct_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

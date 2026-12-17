@@ -794,6 +794,167 @@
    "trace": -2
   }
  ],
+ "constructed": {
+  "(2, 1, 1, 1, 1)": {
+   "counts": [
+    15,
+    45,
+    105,
+    369
+   ],
+   "ok": true,
+   "smooth": true,
+   "terms": [
+    [
+     [
+      0,
+      1,
+      2,
+      0
+     ],
+     1
+    ],
+    [
+     [
+      0,
+      2,
+      1,
+      0
+     ],
+     1
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      2
+     ],
+     1
+    ],
+    [
+     [
+      1,
+      0,
+      2,
+      0
+     ],
+     1
+    ],
+    [
+     [
+      2,
+      0,
+      0,
+      1
+     ],
+     1
+    ],
+    [
+     [
+      2,
+      0,
+      1,
+      0
+     ],
+     1
+    ]
+   ]
+  },
+  "(2, 2, 2)": {
+   "counts": [
+    7,
+    45,
+    73,
+    369
+   ],
+   "ok": true,
+   "smooth": true,
+   "terms": [
+    [
+     [
+      0,
+      1,
+      2,
+      0
+     ],
+     1
+    ],
+    [
+     [
+      0,
+      2,
+      1,
+      0
+     ],
+     1
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      2
+     ],
+     1
+    ],
+    [
+     [
+      1,
+      0,
+      2,
+      0
+     ],
+     1
+    ],
+    [
+     [
+      1,
+      2,
+      0,
+      0
+     ],
+     1
+    ],
+    [
+     [
+      2,
+      0,
+      0,
+      1
+     ],
+     1
+    ],
+    [
+     [
+      2,
+      0,
+      1,
+      0
+     ],
+     1
+    ],
+    [
+     [
+      2,
+      1,
+      0,
+      0
+     ],
+     1
+    ],
+    [
+     [
+      3,
+      0,
+      0,
+      0
+     ],
+     1
+    ]
+   ]
+  }
+ },
  "cycle_type_collisions": {
   "(2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1)": [
    1,
@@ -1706,10 +1867,84 @@
    "detail": "5 of the 7 exhaustive S6 classes appear in the sample",
    "gate": "CENSUS/class_census_two_known_s6_classes_are_not_sampled",
    "ok": true
+  },
+  {
+   "detail": 9,
+   "gate": "CONSTRUCT/(2, 2, 2)_cubic_constructed",
+   "ok": true
+  },
+  {
+   "detail": {
+    "got": [
+     7,
+     45,
+     73,
+     369
+    ],
+    "want": [
+     7,
+     45,
+     73,
+     369
+    ]
+   },
+   "gate": "CONSTRUCT/(2, 2, 2)_counts_match_the_class",
+   "ok": true
+  },
+  {
+   "detail": true,
+   "gate": "CONSTRUCT/(2, 2, 2)_is_smooth",
+   "ok": true
+  },
+  {
+   "detail": 6,
+   "gate": "CONSTRUCT/(2, 1, 1, 1, 1)_cubic_constructed",
+   "ok": true
+  },
+  {
+   "detail": {
+    "got": [
+     15,
+     45,
+     105,
+     369
+    ],
+    "want": [
+     15,
+     45,
+     105,
+     369
+    ]
+   },
+   "gate": "CONSTRUCT/(2, 1, 1, 1, 1)_counts_match_the_class",
+   "ok": true
+  },
+  {
+   "detail": true,
+   "gate": "CONSTRUCT/(2, 1, 1, 1, 1)_is_smooth",
+   "ok": true
+  },
+  {
+   "detail": {
+    "(2,1,1,1,1)": [
+     15,
+     45,
+     105,
+     369
+    ],
+    "(2,2,2)": [
+     7,
+     45,
+     73,
+     369
+    ]
+   },
+   "gate": "CONSTRUCT/the_two_cubics_agree_at_F4_and_F16_only",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 104,
+ "gates_total": 111,
  "incidence": {
   "collision": [
    {

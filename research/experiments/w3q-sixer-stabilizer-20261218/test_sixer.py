@@ -8,6 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 import run as harness  # noqa: E402
 import e6  # noqa: E402
 import census  # noqa: E402
+import construct  # noqa: E402
 import determine  # noqa: E402
 import incidence  # noqa: E402
 import orbits  # noqa: E402
@@ -388,6 +389,47 @@ class ClassCensusTests(unittest.TestCase):
                 continue
             for q, tt in zip((2, 4, 8, 16), w["power_sums"]):
                 self.assertEqual(w["counts"][str(q)], 1 + q * q + q * tt)
+
+
+class ConstructTests(unittest.TestCase):
+    """From a six-point configuration to an explicit cubic equation over F_2."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.a = construct.construct((2, 2, 2), seed=3)
+        cls.b = construct.construct((2, 1, 1, 1, 1), seed=3)
+
+    def test_both_cubics_are_constructed(self):
+        for rec in (self.a, self.b):
+            self.assertIsNotNone(rec)
+            self.assertIn("cubic", rec)
+            self.assertGreaterEqual(len(rec["cubic"]), 6)
+
+    def test_counts_match_the_predicted_classes(self):
+        import cubic
+        import fields
+        for rec, expected in ((self.a, (7, 45, 73, 369)), (self.b, (15, 45, 105, 369))):
+            terms = [(tuple(e), c) for e, c in rec["cubic"]]
+            counts = []
+            for q in (2, 4, 8, 16):
+                F = fields.gf(q)
+                counts.append(cubic.count_points(F, {e: F.mul(F.one, c) for e, c in terms}))
+            self.assertEqual(tuple(counts), expected)
+
+    def test_the_two_cubics_agree_at_F4_and_F16_only(self):
+        import cubic
+        import fields
+        def counts(rec):
+            terms = [(tuple(e), c) for e, c in rec["cubic"]]
+            out = []
+            for q in (2, 4, 8, 16):
+                F = fields.gf(q)
+                out.append(cubic.count_points(F, {e: F.mul(F.one, c) for e, c in terms}))
+            return out
+        a, b = counts(self.a), counts(self.b)
+        self.assertEqual((a[1], a[3]), (b[1], b[3]))
+        self.assertNotEqual(a[0], b[0])
+        self.assertNotEqual(a[2], b[2])
 
 
 class ArtifactTests(unittest.TestCase):
