@@ -37,7 +37,16 @@
 
 ## 進捗（progress pushごとに更新）
 
-- 第1回push（claim・本commit）: 再構築・ゲート完了・worker 2本起動直後（21:42Z）。
+- 第1回push（claim・573d454e）: 再構築・ゲート完了・worker 2本起動直後（21:42Z）。
+- 第2回push（21:50Z）: **269412 doneCfrac 29.99%**（merge snapshot・314 done slices・doneC=588,558,823,846・
+  pendC=1,373,401,844,834・**cyclic 0**・不変式OK・leaves=36,808,304,488・closed=521,009,624・
+  closedMultSum同値・nodes=136,377,946,952）。resume起点から+3.98pp（約8分）。
+  実測: **合計~1.63e8 c/s**（2100zレーン実測1.26e8の1.3倍・cgroup CPU quota 1コア飽和をcpu.statで確認:
+  240s壁時計で240.3s CPU）。完走見積り: 残り70.01%に対し約2.3時間（~00:10Z）。
+  出版: `output/inc2-269412.jsonl`（seed・inc1の両方に含まれないrecord 17件・9,688B・
+  sha256 `452b236f261561d4e7b2a3421f710b187e82764512adb5a803d3732175c9ec8e`）。
+  269414はphase A済み（seed 73 done + 708 split・pendC 1,546,735,524,693・78.83%・partition 955葉→478/477で
+  起動準備完了・269412完走後に着手）。
 
 ## 出版形式
 
