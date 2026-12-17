@@ -282,6 +282,14 @@
    ]
   ]
  },
+ "char3": {
+  "fermat_smooth_F2": true,
+  "fermat_smooth_F5": true,
+  "seconds": 55.2,
+  "smooth_over_F3": 0,
+  "structured_all_singular": null,
+  "tried": 2000
+ },
  "character_identity": {
   "statement": "for every sigma in Stab(sixer) = S6: tr(sigma|NS) = #Fix(sigma|sixer) + 1",
   "trace_multiplicities_on_S6": {
@@ -2129,14 +2137,14 @@
   },
   {
    "detail": 5,
-   "gate": "K2596/five_inconsistent_surfaces_found",
+   "gate": "K2601/five_inconsistent_surfaces_found",
    "ok": true
   },
   {
    "detail": {
     "16": 5
    },
-   "gate": "K2596/all_of_them_are_singular_at_level_four",
+   "gate": "K2601/all_of_them_are_singular_at_level_four",
    "ok": true
   },
   {
@@ -2172,7 +2180,7 @@
      3
     ]
    ],
-   "gate": "K2596/the_five_share_one_count_vector",
+   "gate": "K2601/the_five_share_one_count_vector",
    "ok": true
   },
   {
@@ -2208,7 +2216,7 @@
      11
     ]
    ],
-   "gate": "K2596/their_singular_points_are_distinct",
+   "gate": "K2601/their_singular_points_are_distinct",
    "ok": true
   },
   {
@@ -2277,12 +2285,32 @@
   },
   {
    "detail": 2,
-   "gate": "K2596/degree_five_witnesses_are_recorded",
+   "gate": "K2601/degree_five_witnesses_are_recorded",
+   "ok": true
+  },
+  {
+   "detail": {
+    "fermat_smooth_F2": true,
+    "fermat_smooth_F5": true,
+    "seconds": 55.2,
+    "smooth_over_F3": 0,
+    "structured_all_singular": null,
+    "tried": 2000
+   },
+   "gate": "CHAR3/two_thousand_random_F3_cubics_are_all_singular",
+   "ok": true
+  },
+  {
+   "detail": {
+    "F2": true,
+    "F5": true
+   },
+   "gate": "CHAR3/the_test_can_still_say_smooth_elsewhere",
    "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 138,
+ "gates_total": 140,
  "incidence": {
   "collision": [
    {

@@ -508,7 +508,7 @@ class SingularityTests(unittest.TestCase):
 
 
 class SmoothFourLevelTests(unittest.TestCase):
-    """The explicit surfaces are smooth through F_16, the bound proved in K2596."""
+    """The explicit surfaces are smooth through F_16, the bound proved in K2601."""
 
     @classmethod
     def setUpClass(cls):
@@ -527,7 +527,7 @@ class SmoothFourLevelTests(unittest.TestCase):
 
 
 class InconsistentLevelTests(unittest.TestCase):
-    """The K2596 bound is attained at level four, five times over."""
+    """The K2601 bound is attained at level four, five times over."""
 
     @classmethod
     def setUpClass(cls):
@@ -564,6 +564,24 @@ class StatsTests(unittest.TestCase):
     def test_three_classes_share_order_6_trace_2(self):
         same = [r for r in self.out["rows"] if r["order"] == 6 and r["trace"] == 2]
         self.assertEqual(len(same), 3)
+
+
+class Char3Tests(unittest.TestCase):
+    """K2602: no smooth cubic surface over F_3 in our sample."""
+
+    @classmethod
+    def setUpClass(cls):
+        path = os.path.join(HERE, "output", "char3_observation.json")
+        with open(path, encoding="utf-8") as fh:
+            cls.data = json.load(fh)
+
+    def test_no_smooth_f3_cubic(self):
+        self.assertEqual(self.data["smooth_over_F3"], 0)
+        self.assertEqual(self.data["tried"], 2000)
+
+    def test_the_test_finds_the_fermat_smooth_elsewhere(self):
+        self.assertTrue(self.data["fermat_smooth_F2"])
+        self.assertTrue(self.data["fermat_smooth_F5"])
 
 
 class ArtifactTests(unittest.TestCase):

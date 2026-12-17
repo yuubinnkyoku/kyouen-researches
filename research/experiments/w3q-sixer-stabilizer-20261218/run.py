@@ -243,9 +243,9 @@ def gate_singularity_levels():
 
 
 def gate_smooth4():
-    """Rigorous smoothness (all four levels of K2596) for the explicit surfaces.
+    """Rigorous smoothness (all four levels of K2601) for the explicit surfaces.
 
-    K2596 proves that scanning F_q, F_{q^2}, F_{q^3}, F_{q^4} finds every singular point of a
+    K2601 proves that scanning F_q, F_{q^2}, F_{q^3}, F_{q^4} finds every singular point of a
     cubic surface.  At q=2 the fourth level is F_16 with 4,369 points, so the check is cheap and
     upgrades the earlier `extensions=3` claims to the proven bound.
     """
@@ -285,13 +285,13 @@ def gate_inconsistent_levels():
     path = os.path.join(OUT, "inconsistent_levels.json")
     with open(path, encoding="utf-8") as fh:
         data = json.load(fh)
-    gate("K2596/five_inconsistent_surfaces_found", data["total"] == 5, data["total"])
-    gate("K2596/all_of_them_are_singular_at_level_four",
+    gate("K2601/five_inconsistent_surfaces_found", data["total"] == 5, data["total"])
+    gate("K2601/all_of_them_are_singular_at_level_four",
          data["first_level"] == {"16": 5}, data["first_level"])
-    gate("K2596/the_five_share_one_count_vector",
+    gate("K2601/the_five_share_one_count_vector",
          len({tuple(r["power_sums"]) for r in data["rows"]}) == 1,
          [r["power_sums"] for r in data["rows"]])
-    gate("K2596/their_singular_points_are_distinct",
+    gate("K2601/their_singular_points_are_distinct",
          len({tuple(r["first"]["point"]) for r in data["rows"]}) == 5,
          [r["first"]["point"] for r in data["rows"]])
     return {"total": data["total"], "first_level": data["first_level"],
@@ -322,7 +322,7 @@ def gate_stats():
 def gate_exact_smooth():
     """Exact smoothness (algebraic, not a point scan) for the three explicit surfaces.
 
-    K2596 is corrected: singular points of degree five exist over F_3, so a four-level point
+    K2601 is corrected: singular points of degree five exist over F_3, so a four-level point
     scan is only a necessary condition.  These checks use the validated per-chart unit-ideal
     test from exact_smooth.py.
     """
@@ -349,8 +349,22 @@ def gate_exact_smooth():
     gate("EXACT_SMOOTH/three_explicit_surfaces_are_smooth", all(out.values()), out)
     witness = exact_smooth.DEGREE5_WITNESSES
     # two point-witnesses are embedded (the third example, #19, is the symbolic quintic one)
-    gate("K2596/degree_five_witnesses_are_recorded", len(witness) >= 2, len(witness))
+    gate("K2601/degree_five_witnesses_are_recorded", len(witness) >= 2, len(witness))
     return {"surfaces": out, "degree5_witnesses": len(witness)}
+
+
+def gate_char3():
+    """Every cubic surface over F_3 in our sample is singular (K2602)."""
+    import json
+    path = os.path.join(OUT, "char3_observation.json")
+    with open(path, encoding="utf-8") as fh:
+        data = json.load(fh)
+    gate("CHAR3/two_thousand_random_F3_cubics_are_all_singular",
+         data["tried"] == 2000 and data["smooth_over_F3"] == 0, data)
+    gate("CHAR3/the_test_can_still_say_smooth_elsewhere",
+         data["fermat_smooth_F2"] and data["fermat_smooth_F5"],
+         {"F2": data["fermat_smooth_F2"], "F5": data["fermat_smooth_F5"]})
+    return dict(data)
 
 
 def gate_shapes():
@@ -849,6 +863,7 @@ def main():
     inconsistent_out = gate_inconsistent_levels()
     stats_out = gate_stats()
     exact_out = gate_exact_smooth()
+    char3_out = gate_char3()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -892,6 +907,7 @@ def main():
         "inconsistent_levels": inconsistent_out,
         "stats": stats_out,
         "exact_smooth": exact_out,
+        "char3": char3_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
