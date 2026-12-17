@@ -1,0 +1,25 @@
+{
+ "check": "re-run 4 chunks, byte-identical",
+ "pairs": [
+  [
+   "chunks/q164/c_15.json (q0=164 s=193 ux 181-192)",
+   "chunks/det/r164_15.json",
+   "IDENTICAL"
+  ],
+  [
+   "chunks/q164/c_6.json (q0=164 s=193 ux 73-84)",
+   "chunks/det/r164_6.json",
+   "IDENTICAL"
+  ],
+  [
+   "chunks/q156b/c_18.json (q0=156 s=256 ux 217-228)",
+   "chunks/det/r156_18.json",
+   "IDENTICAL"
+  ],
+  [
+   "chunks/q156b/c_0.json (q0=156 s=256 ux 1-12)",
+   "chunks/det/r156_0.json",
+   "IDENTICAL"
+  ]
+ ]
+}
