@@ -64,7 +64,13 @@
   完走見積り: 残り56.52%に対し約47分（~00:40Z）。
   出版: `output/inc1-96597.part1of2.jsonl`+`part2of2`（seedに含まれないrecord 3,621件
   〔split 2,620・done 1,001〕・1,805,567B・sha256 `ec6a198d…`・行境界2分割・
-  cat part1 part2 > inc1-96597.jsonl で再現・REASSEMBLE-IDENTICAL検証済み）。
+  cat part1 part2 > inc1-96597.jsonl で再現・REASSEMBLE-IDENTICAL検証済み・fetch-back blob SHA一致）。
+- 第3回push（00:01Z・進捗push 2）: **96597 doneCfrac 52.46%**（2,217 done slices・doneC=704,633,443,017・
+  pendC=638,379,745,111・**cyclic 0**・不変式OK・leaves=21,704,355,683・closed=288,380,457・
+  closedMultSum=576,760,914・nodes=79,473,300,027）。inc1起点から+8.99pp（約7.5分）・
+  実測合計~2.24e8 c/s。完走見積り: 残り47.53%に対し約48分（~00:47Z）。
+  出版: `output/inc2-96597.jsonl`（inc1時点以降の新規record 389件〔done 389・split 0〕・210,125B・
+  sha256 `dd1fdd54…`・inc1と素）。
 
 ## 出版形式
 
