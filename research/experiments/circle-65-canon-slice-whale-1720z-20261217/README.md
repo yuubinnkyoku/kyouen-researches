@@ -62,6 +62,39 @@ nodes は slice record 総和 434,850,343 vs 公刊 canon-run65 値 434,851,087
   正準列挙の葉・閉包・cyclicのみが軌道固有。
   1645zの269410 resume recordは完了時の269412/269414/269416の正確な残作業会計
   （split木のc値表）としてそのまま使える。
+- 第3回push（17:44Z）: **269412 doneCfrac 3.40%**（11 done slices・leaves=4,447,097,766・
+  closed=73,220,171・closedMultSum=73,220,171・**cyclic 0**・不変式OK）・
+  **269414 doneCfrac 2.54%**（9 done slices・leaves=3,376,176,740・closed=56,339,961・
+  closedMultSum=56,339,961・**cyclic 0**・不変式OK）。
+  実測レート（開始17:30:21Zから平均・1プロセスずつ）: 269412約9.6e7 c/s・269414約7.5e7 c/s。
+  完走見積り各約5.7〜7.3時間（1プロセス）→ 複数セッション継続型。
+  269412 vs 269414の分割木も共通431 splitでc0/c1完全一致（cluster 5内3軌道で確認）。
+
+## whale帯のsame-eクラスタ構造（output/whale-clusters.tsv・本セッションの構造観察）
+
+whale帯46軌道はsame-eクラスタ31個に分解される（`output/whale-clusters.tsv`・plan65から機械生成）。
+最大はcluster 5（269410/269412/269414/269416・すべてk2・size8・h1・e=1,961,960,668,680・sumE 7.85e12）。
+K2564のe構造決定性（eは(k, t-structure)のみで決まる）から、同一クラスタは同一t-structureの
+候補群である。**cluster 5で3軌道（269410〔1645z公刊record〕・269412・269414〔本セッション〕）の
+DP分割木を比較し、共通431 split全节点でc0/c1完全一致（不一致0）を確認**
+（`output/xcheck-269410-269412-split-tree.json`・269412 vs 269414でも431/431一致）。
+leaves（正準DFS葉）は軌道固有（0/6一致）。含意: (a) クラスタ内で1軌道の分割木が得られれば
+他軌道の正確な残作業会計（c値表）が手に入る（269410完走時、269416の見積りに直結）、
+(b) 分割木の一致はエンジンDPのクラスタ内決定的再現の交叉確認として機能する。
+same-e ⟹ 同一t-structure は他クラスタでは未検証（cluster 1はs4h2/s8h1の混成プロファイルで
+size/hはeと独立に変動する観察例。c値の一致はt-structure依存なのでsize/h混成でも成立すると
+予想されるが、有限観察として扱う）。
+
+## 次回セッションへのresume手順
+
+1. 公刊blobからエンジン・census・plan65を再構築（本README「着手時点の再構築」の手順・
+   sha256はすべて上記記載値で検証する）。
+2. 本kitの `output/whale-269412.jsonl`・`output/whale-269414.jsonl` をwork dirに
+   `whale-269412.jsonl`・`whale-269414.jsonl` として置く（done/split recordから自動resume）。
+3. `sh scripts/grind_driver.sh 269412 10000000000 270000` を実行
+   （269414も同様・1呼び出し1起動）。`node progress65.js whale-269412.jsonl 1961960668680` で
+   不変式（doneC+pendC==e）を検査してからgrind再開とすること。
+4. 269416（cluster 5の未主張残り1軌道・同一e）が次の未主張whale候補。
 
 ## 開示
 
