@@ -1,0 +1,292 @@
+{
+ "mode": "whale-band-split-tree-sweep",
+ "thresh": 10000000000,
+ "method": "fresh-start phase A (canon65par.js canon-slice65 --thresh 1e10 --only empty, DP only) per orbit, then pairwise c0/c1 map comparison within each same-e cluster (xcheck-tree.js)",
+ "clustersSweptThisSession": [
+  1,
+  6,
+  9,
+  11,
+  13,
+  17,
+  19,
+  23
+ ],
+ "priorEvidence": {
+  "cluster 0": "96597 vs 96599, 3872/3872 at thresh 1e9, this session (xcheck-96597-96599-split-tree.json)",
+  "cluster 2": "269466 vs 269468, 461/461 (kit circle-65-whale-record-audit-1840z)",
+  "cluster 5": "269410/269412/269414/269416 all pairwise 1203/1203 at thresh 1e10 (kit circle-65-slice-parallel-1840z)"
+ },
+ "result": [
+  {
+   "cluster": 1,
+   "members": [
+    269442,
+    269443,
+    269445,
+    269450
+   ],
+   "pairs": [
+    {
+     "pair": "269442 vs 269443",
+     "splits": 890,
+     "mismatch": 0,
+     "onlyA": 0,
+     "onlyB": 0,
+     "identical": true
+    },
+    {
+     "pair": "269442 vs 269445",
+     "splits": 890,
+     "mismatch": 0,
+     "onlyA": 0,
+     "onlyB": 0,
+     "identical": true
+    },
+    {
+     "pair": "269442 vs 269450",
+     "splits": 890,
+     "mismatch": 0,
+     "onlyA": 0,
+     "onlyB": 0,
+     "identical": true
+    },
+    {
+     "pair": "269443 vs 269445",
+     "splits": 890,
+     "mismatch": 0,
+     "onlyA": 0,
+     "onlyB": 0,
+     "identical": true
+    },
+    {
+     "pair": "269443 vs 269450",
+     "splits": 890,
+     "mismatch": 0,
+     "onlyA": 0,
+     "onlyB": 0,
+     "identical": true
+    },
+    {
+     "pair": "269445 vs 269450",
+     "splits": 890,
+     "mismatch": 0,
+     "onlyA": 0,
+     "onlyB": 0,
+     "identical": true
+    }
+   ],
+   "phaseARecords": {
+    "269442": {
+     "bytes": 349500,
+     "sha256": "53cd9b16931f0c939eb5a8a55d4ce2d1342714cbed4660c9b2a339001aaf27fd"
+    },
+    "269443": {
+     "bytes": 349500,
+     "sha256": "9953bfc2b37a94f2ab5370341883a6fa8f50ac7b723993473524ef79016537f8"
+    },
+    "269445": {
+     "bytes": 349500,
+     "sha256": "538ac595824252c4155ee4723a4b2a6e5aa3766ded389805d67b0ff886dd507b"
+    },
+    "269450": {
+     "bytes": 349500,
+     "sha256": "30e975f766acd766711e0bbca40f13b6ad1b5aae493a361beabf2b318ef03b25"
+    }
+   }
+  },
+  {
+   "cluster": 6,
+   "members": [
+    9,
+    11
+   ],
+   "pairs": [
+    {
+     "pair": "9 vs 11",
+     "splits": 1251,
+     "mismatch": 0,
+     "onlyA": 0,
+     "onlyB": 0,
+     "identical": true
+    }
+   ],
+   "phaseARecords": {
+    "9": {
+     "bytes": 519165,
+     "sha256": "35453fe064dc6f1a6338bf61325fb167432c2a925a715c35bb027981b49e78f7"
+    },
+    "11": {
+     "bytes": 520416,
+     "sha256": "41d7e3989dc29a4f706960edcce30920a390c327a44f10b01d674badc9bfcc69"
+    }
+   }
+  },
+  {
+   "cluster": 9,
+   "members": [
+    96581,
+    96583
+   ],
+   "pairs": [
+    {
+     "pair": "96581 vs 96583",
+     "splits": 1970,
+     "mismatch": 0,
+     "onlyA": 0,
+     "onlyB": 0,
+     "identical": true
+    }
+   ],
+   "phaseARecords": {
+    "96581": {
+     "bytes": 865522,
+     "sha256": "33a7610ce715a5d85a8615efef276929359767a36d7d49f99c590eba497debb9"
+    },
+    "96583": {
+     "bytes": 865522,
+     "sha256": "454630c414ff3285b90a5a3fe14cc4edd1993cae6660a05b7bb9a49f992b2cbd"
+    }
+   }
+  },
+  {
+   "cluster": 11,
+   "members": [
+    269386,
+    269388
+   ],
+   "pairs": [
+    {
+     "pair": "269386 vs 269388",
+     "splits": 1970,
+     "mismatch": 0,
+     "onlyA": 0,
+     "onlyB": 0,
+     "identical": true
+    }
+   ],
+   "phaseARecords": {
+    "269386": {
+     "bytes": 867492,
+     "sha256": "15ad756ec91736f2916f7e5fcfa1b60edd7b0402f9263a2ad5a7643de8012eba"
+    },
+    "269388": {
+     "bytes": 867492,
+     "sha256": "de256863992b8ff90c450c1d9b61924b8d8433626ca00331aa3d9be81b31ab7f"
+    }
+   }
+  },
+  {
+   "cluster": 13,
+   "members": [
+    269372,
+    269374
+   ],
+   "pairs": [
+    {
+     "pair": "269372 vs 269374",
+     "splits": 1902,
+     "mismatch": 0,
+     "onlyA": 318,
+     "onlyB": 0,
+     "identical": false
+    }
+   ],
+   "phaseARecords": {
+    "269372": {
+     "bytes": 992012,
+     "sha256": "3bb6c123bf0727bede912d4c653cd84fe9991f641474d10e282b5f8b7e8b2c14"
+    },
+    "269374": {
+     "bytes": 841936,
+     "sha256": "009b3f0b863eacc633a7788579d821a2fd90416e6d5c69d86bd48a3c5275fe6b"
+    }
+   }
+  },
+  {
+   "cluster": 17,
+   "members": [
+    96563,
+    96565
+   ],
+   "pairs": [
+    {
+     "pair": "96563 vs 96565",
+     "splits": 2234,
+     "mismatch": 0,
+     "onlyA": 132,
+     "onlyB": 0,
+     "identical": false
+    }
+   ],
+   "phaseARecords": {
+    "96563": {
+     "bytes": 1074681,
+     "sha256": "ed65fe116b4cae20fa7099ad003f42248591d760a74c7fb1a0d48fc806f3da2c"
+    },
+    "96565": {
+     "bytes": 1011943,
+     "sha256": "966372de8340e23c1365dd00ca7aa5d30604db5d20b71ede621d131c5622eb4b"
+    }
+   }
+  },
+  {
+   "cluster": 19,
+   "members": [
+    269356,
+    269358
+   ],
+   "pairs": [
+    {
+     "pair": "269356 vs 269358",
+     "splits": 2895,
+     "mismatch": 0,
+     "onlyA": 0,
+     "onlyB": 284,
+     "identical": false
+    }
+   ],
+   "phaseARecords": {
+    "269356": {
+     "bytes": 1341828,
+     "sha256": "ec0ec70bafb3c1fb0755b57ac1ceb28fb5a6af8be084ac8f6d660093bc14e12c"
+    },
+    "269358": {
+     "bytes": 1476793,
+     "sha256": "acb2ec326c64c0cabf8eaae6d1e943e54bca8b62138490bf46146d84a73a221a"
+    }
+   }
+  },
+  {
+   "cluster": 23,
+   "members": [
+    269338,
+    269340
+   ],
+   "pairs": [
+    {
+     "pair": "269338 vs 269340",
+     "splits": 393,
+     "mismatch": 0,
+     "onlyA": 0,
+     "onlyB": 18,
+     "identical": false
+    }
+   ],
+   "phaseARecords": {
+    "269338": {
+     "bytes": 106983,
+     "sha256": "8c75eeca623063d9d3ca8bdf88fd59b2b7b7c604b7f4ee7d3d70d7452fb074c2"
+    },
+    "269340": {
+     "bytes": 115703,
+     "sha256": "ebfcaf7d7cf893f8968d2a449ca1c17860bf372ac267d1010071956c826c7a1e"
+    }
+   }
+  }
+ ],
+ "allClustersIdentical": false,
+ "note": "single-member clusters (3,4,7,8,10,12,14,15,16,18,20,21,22,24,25,26,27,28,29,30) have no same-e comparison partner; nothing to verify beyond e invariance (enforced by canon-plan65 orbit construction)",
+ "regenerable": "all pa-*.jsonl are deterministic pure-DP products regenerable in seconds from plan65; sweep/pa-*.jsonl not published individually (summary + sha256s here; recipe = scripts/sweep-phaseA.sh + xcheck-tree.js)",
+ "status": "interim: clusters 1,6,9,11 fully expanded and identical (890/1251/1970/1970). Clusters 13,17,19,23: some orbits hit the 60s phase-A budget cap (sweep-phaseA.sh budget-ms 60000) under CPU contention with the 96599 re-grind workers, giving one-sided (prefix) trees: mismatch 0 on all common splits but incomplete expansion (13: 269374 1902<2220; 17: 96563 2366/96565 2234 <2795; 19: 269356 2895/269358 3179 <4236; 23: 269338 393/269340 411 <7425). Full-budget (900s) re-run in progress; this file will be superseded."
+}
