@@ -493,8 +493,7 @@ function modeCanonValidate66on65(args) {
   const pi = args.indexOf('--published');
   if (pi < 0) throw new Error('--published <run66on65.jsonl> required');
   const rows = [];
-  for (const line of fs.readFileSync(args[pi + 1], 'utf8').split('
-')) {
+  for (const line of fs.readFileSync(args[pi + 1], 'utf8').split('\n')) {
     const t = line.trim(); if (!t) continue;
     rows.push(JSON.parse(t));
   }
@@ -530,8 +529,7 @@ function modeCanonPlan65(args) {
   const oi = args.indexOf('--out'); const outf = oi >= 0 ? args[oi + 1] : null;
   const census = new Map();
   let censusN = 0;
-  for (const line of fs.readFileSync(args[ci + 1], 'utf8').split('
-')) {
+  for (const line of fs.readFileSync(args[ci + 1], 'utf8').split('\n')) {
     const t = line.trim(); if (!t) continue;
     const r = JSON.parse(t); census.set(r.i, r); censusN++;
   }
@@ -573,8 +571,7 @@ function modeCanonPlan65(args) {
   }
   const reps = [...orbits.values()].sort((a, b) => (a.e < b.e ? -1 : a.e > b.e ? 1 : a.rep - b.rep));
   if (outf) {
-    for (const o of reps) fs.appendFileSync(outf, JSON.stringify({ rep: o.rep, k: o.k, size: o.size, h: o.h, e: o.e.toString(), extras: o.extras, members: o.members }) + '
-');
+    for (const o of reps) fs.appendFileSync(outf, JSON.stringify({ rep: o.rep, k: o.k, size: o.size, h: o.h, e: o.e.toString(), extras: o.extras, members: o.members }) + '\n');
   }
   console.log(JSON.stringify({ mode: 'canon-plan65', assignments: idx, orbits: reps.length,
     sizeHist, hHist, totalE: sumAll.toString(), sumRepE: sumRepE.toString(),
@@ -594,15 +591,13 @@ function modeCanonRun65(args) {
   const mi = args.indexOf('--maxnodes'); const maxNodes = mi >= 0 ? +args[mi + 1] : 2.5e9;
   const bgi = args.indexOf('--budget-ms'); const budgetMs = bgi >= 0 ? +args[bgi + 1] : 240000;
   const plan = [];
-  for (const line of fs.readFileSync(args[pi + 1], 'utf8').split('
-')) {
+  for (const line of fs.readFileSync(args[pi + 1], 'utf8').split('\n')) {
     const t = line.trim(); if (!t) continue;
     plan.push(JSON.parse(t));
   }
   const done = new Map();
   if (fs.existsSync(outf)) {
-    for (const line of fs.readFileSync(outf, 'utf8').split('
-')) {
+    for (const line of fs.readFileSync(outf, 'utf8').split('\n')) {
       const t = line.trim(); if (!t) continue;
       let r; try { r = JSON.parse(t); } catch (e) { continue; }
       if (r.complete) done.set(r.rep + '|' + (r.prefix || ''), r);
@@ -625,8 +620,7 @@ function modeCanonRun65(args) {
       const rec = { rep: row.rep, k: row.k, extras: row.extras, h: row.h, e: row.e, prefix: pstr,
         leaves: r.leaves, closed: r.closed, closedMultSum: r.closedMultSum, cyclic: r.cyclic,
         nodes: r.nodes, complete: true };
-      fs.appendFileSync(outf, JSON.stringify(rec) + '
-');
+      fs.appendFileSync(outf, JSON.stringify(rec) + '\n');
       completed++;
       done.set(key, rec);
       console.error('  [run65 rep ' + row.rep + ' h=' + row.h + ' e=' + row.e + ' prefix=' + (pstr === '' ? '-' : pstr) + ' leaves=' + r.leaves + ' closed=' + r.closed + ' multSum=' + r.closedMultSum + ' cyclic=' + r.cyclic + ']');
@@ -638,8 +632,7 @@ function modeCanonRun65(args) {
   let reps = 0, totClosed = 0, totMult = 0, totCyc = 0, totLeaves = 0;
   const seenReps = new Set();
   if (fs.existsSync(outf)) {
-    for (const line of fs.readFileSync(outf, 'utf8').split('
-')) {
+    for (const line of fs.readFileSync(outf, 'utf8').split('\n')) {
       const t = line.trim(); if (!t) continue;
       let r; try { r = JSON.parse(t); } catch (e) { continue; }
       if (r.complete && r.prefix === '') {
@@ -697,8 +690,7 @@ function modeCanonSlice65(args) {
   const mi = args.indexOf('--maxnodes'); const maxNodes = mi >= 0 ? +args[mi + 1] : 2.5e9;
   const bgi = args.indexOf('--budget-ms'); const budgetMs = bgi >= 0 ? +args[bgi + 1] : 240000;
   let row = null;
-  for (const line of fs.readFileSync(args[pi + 1], 'utf8').split('
-')) {
+  for (const line of fs.readFileSync(args[pi + 1], 'utf8').split('\n')) {
     const t = line.trim(); if (!t) continue;
     const r = JSON.parse(t);
     if (r.rep === repId) { row = r; break; }
@@ -719,8 +711,7 @@ function modeCanonSlice65(args) {
   const doneSet = new Set(), splitMap = new Map();
   let nDoneRec = 0;
   if (fs.existsSync(outf)) {
-    for (const line of fs.readFileSync(outf, 'utf8').split('
-')) {
+    for (const line of fs.readFileSync(outf, 'utf8').split('\n')) {
       const t = line.trim(); if (!t) continue;
       let r; try { r = JSON.parse(t); } catch (e) { continue; }
       if (r.rep !== repId) continue;
@@ -752,8 +743,7 @@ function modeCanonSlice65(args) {
       if (r.complete) {
         fs.appendFileSync(outf, JSON.stringify({ type: 'done', rep: repId, slice: w.s,
           leaves: r.leaves, closed: r.closed, closedMultSum: r.closedMultSum, cyclic: r.cyclic,
-          nodes: r.nodes, complete: true }) + '
-');
+          nodes: r.nodes, complete: true }) + '\n');
         doneSet.add(w.s); nDone++;
         console.error('  [slice65 done rep=' + repId + ' slice=' + (w.s === '' ? '-' : w.s) + ' c=' + w.c + ' leaves=' + r.leaves + ' closed=' + r.closed + ' multSum=' + r.closedMultSum + ' cyclic=' + r.cyclic + ' elapsed=' + (Date.now() - t0) + 'ms]');
         continue;
@@ -764,8 +754,7 @@ function modeCanonSlice65(args) {
     const p0 = w.s + '0', p1 = w.s + '1';
     const c0 = dpCount(p0), c1 = dpCount(p1);
     if (c0 + c1 !== w.c) throw new Error('SPLIT INVARIANT VIOLATION rep=' + repId + ' slice=' + w.s + ' c=' + w.c + ' c0=' + c0 + ' c1=' + c1);
-    fs.appendFileSync(outf, JSON.stringify({ type: 'split', rep: repId, slice: w.s, c0: c0.toString(), c1: c1.toString() }) + '
-');
+    fs.appendFileSync(outf, JSON.stringify({ type: 'split', rep: repId, slice: w.s, c0: c0.toString(), c1: c1.toString() }) + '\n');
     splitMap.set(w.s, { c0, c1 });
     nSplit++;
     if (c0 > 0n) worklist.push({ s: p0, c: c0 });
@@ -776,8 +765,7 @@ function modeCanonSlice65(args) {
   let complete = worklist.length === 0;
   let totLeaves = 0, totClosed = 0, totMult = 0, totCyc = 0, slices = 0;
   if (fs.existsSync(outf)) {
-    for (const line of fs.readFileSync(outf, 'utf8').split('
-')) {
+    for (const line of fs.readFileSync(outf, 'utf8').split('\n')) {
       const t = line.trim(); if (!t) continue;
       let r; try { r = JSON.parse(t); } catch (e) { continue; }
       if (r.rep !== repId || r.type !== 'done' || !r.complete) continue;
