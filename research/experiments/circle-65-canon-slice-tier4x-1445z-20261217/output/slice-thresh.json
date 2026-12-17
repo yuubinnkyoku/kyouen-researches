@@ -1,0 +1,36 @@
+{
+ "mode": "canon-slice65 V5 thresh independence",
+ "rep": 271602,
+ "cases": [
+  {
+   "thresh": 50000000,
+   "slicesDone": 385,
+   "leaves": 292557445,
+   "closed": 3304059,
+   "closedMultSum": 6608118,
+   "cyclic": 0
+  },
+  {
+   "thresh": 200000000,
+   "slicesDone": 192,
+   "leaves": 292557445,
+   "closed": 3304059,
+   "closedMultSum": 6608118,
+   "cyclic": 0,
+   "note": "V1/V3 runs"
+  },
+  {
+   "thresh": 1000000000,
+   "slicesDone": 138,
+   "leaves": 292557445,
+   "closed": 3304059,
+   "closedMultSum": 6608118,
+   "cyclic": 0
+  }
+ ],
+ "gtLeaves": 292557445,
+ "gtClosed": 3304059,
+ "gtMult": 6608118,
+ "gtCyclic": 0,
+ "allIdentical": true
+}
