@@ -1,6 +1,6 @@
 """Census of Frobenius classes of smooth cubic surfaces over F_2.
 
-K2588 showed that four point counts determine the class, so a class can be read off from
+K2591 showed that four point counts determine the class, so a class can be read off from
 #X(F_2), #X(F_4), #X(F_8), #X(F_16) without touching the 27 lines.  This makes a census over
 the smallest field feasible.  The motivation is the open class (8,8,8,2,1), the unique class
 of order 8: it is the only way to obtain an order-8 Frobenius (base change and powers of
@@ -9,7 +9,7 @@ produces a Galois-stable sixer, which that class provably lacks.
 
 Strategy: compute t_1, t_2, t_3 for each sampled surface (cheap: 15 + 85 + 585 points) and
 only compute t_4 (4369 points) when the prefix is (1, 3, 1), the prefix shared by the two
-classes of the K2588 collision, which t_4 separates (7 versus -1).
+classes of the K2591 collision, which t_4 separates (7 versus -1).
 """
 import os
 import random

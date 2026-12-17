@@ -293,7 +293,7 @@ def gate_census():
     base change and powers of the other realised classes give orders 1,2,3,4,6,12 only, and
     every construction in this experiment produces a Galois-stable sixer, which this class
     provably lacks.  The witness was found by a census over F_2 that reads the class off four
-    point counts (K2588) and then verified directly.
+    point counts (K2591) and then verified directly.
     """
     w = census.witness_data()
     taus = w["t_sequence"]

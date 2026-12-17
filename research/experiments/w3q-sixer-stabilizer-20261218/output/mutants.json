@@ -1,7 +1,7 @@
 {
  "control_passed": true,
- "count": 10,
- "killed": 10,
+ "count": 12,
+ "killed": 12,
  "mutants": [
   {
    "detail": "ERROR: test_t_equals_fixed_plus_one (test_sixer.CharacterTests.test_t_equals_fixed_plus_one)",
@@ -9,7 +9,7 @@
    "verdict": "killed"
   },
   {
-   "detail": "ERROR: test_double_six_stabiliser_is_round131_group (test_sixer.StabiliserTests.test_double_six_stabiliser_is_round131_group)",
+   "detail": "FAIL: test_all_four_counts_leave_exactly_one_pair (test_sixer.IncidenceTests.test_all_four_counts_leave_exactly_one_pair)",
    "name": "double six matching rule uses 'exactly one' instead of 'all but one'",
    "verdict": "killed"
   },
@@ -24,12 +24,12 @@
    "verdict": "killed"
   },
   {
-   "detail": "FAIL: test_four_witnesses_three_inside_s6 (test_sixer.ClassTests.test_four_witnesses_three_inside_s6)",
+   "detail": "FAIL: test_the_class_is_order_8_type_88821 (test_sixer.CensusTests.test_the_class_is_order_8_type_88821)",
    "name": "element order forced to one",
    "verdict": "killed"
   },
   {
-   "detail": "ERROR: test_cycle_type_does_not_determine_the_trace (test_sixer.ClassTests.test_cycle_type_does_not_determine_the_trace)",
+   "detail": "ERROR: setUpClass (test_sixer.CensusTests)",
    "name": "class key forgets the trace",
    "verdict": "killed"
   },
@@ -51,6 +51,16 @@
   {
    "detail": "FAIL: test_all_four_counts_leave_exactly_one_pair (test_sixer.IncidenceTests.test_all_four_counts_leave_exactly_one_pair)",
    "name": "fixed object test uses any instead of all",
+   "verdict": "killed"
+  },
+  {
+   "detail": "ERROR: test_the_class_is_order_8_type_88821 (test_sixer.CensusTests.test_the_class_is_order_8_type_88821)",
+   "name": "the order-8 witness drops its z^3 term",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_no_singular_point_of_the_witness_up_to_F16 (test_sixer.CensusTests.test_no_singular_point_of_the_witness_up_to_F16)",
+   "name": "singular test uses any of the partials instead of all",
    "verdict": "killed"
   }
  ],
