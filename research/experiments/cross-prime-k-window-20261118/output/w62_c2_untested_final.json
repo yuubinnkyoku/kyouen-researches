@@ -1,0 +1,197 @@
+{
+ "_meta": {
+  "date": "2026-12-17",
+  "work": "W62: C2 K1 measurement for the previously untested primes p=2371, 3001, 4001, plus a p=2003 procedure reproduction",
+  "definitions": {
+   "K1_max": "max k with status UNSAT inside the enforced 10-conflict budget (W57 section 4.1 literal max; UNKNOWN never counts)",
+   "K1_contig": "last k of the contiguous UNSAT run starting at k=4 under the same budget; the first non-UNSAT (UNKNOWN or SAT) ends the run",
+   "K1_templ": "one less than the first k>=20 where the actual top window differs from the p-free template F(k, floor((k+4)/3)) (W57 section 1)",
+   "C2_test": "0.80*sqrt(p) <= K1_contig <= 0.90*sqrt(p) (W57/W47 C2)",
+   "note": "W47 C2(c) refutation band is [0.78,0.92]; two or more primes outside it refute C2 as stated. UNKNOWN is not UNSAT evidence."
+  },
+  "generator": {
+   "source": "w62-untested-primes-omp-20261206/forbidden_edges.cpp",
+   "binary_md5": "853ce6fce956ece17ca52e383d930e93",
+   "procedure": "exact integer det4==0 with the sum(t)==0 filter; prints one forbidden quadruple per line",
+   "compile": "g++ -O2 -std=c++17 forbidden_edges.cpp -o forbidden_edges",
+   "run": "./forbidden_edges <p> > edges/edges_<p>.txt"
+  },
+  "cnf": "W57 lib.base_clauses + lib.cnf_for_d, d=h-k, h=(p-1)/2 (clause-set equivalence with parabola_half_bound.clauses_for_pair checked in w62_clause_equivalence.json and w62_fast_clause_equivalence.json)",
+  "solver": "pysat 1.9.dev27 Cadical195, solve_limited, s.conf_budget(10)",
+  "budget_conflicts": 10,
+  "k_range": [0, 120],
+  "scan_command": ".venv/bin/python research/experiments/w62-untested-primes-omp-20261206/w62_measure_w57.py 2003,2371,3001,4001",
+  "scan_receipts": [
+   "w62_k1_scan_2003_w57.json",
+   "w62_k1_scan_2371_w57.json",
+   "w62_k1_scan_3001_w57.json",
+   "w62_k1_scan_4001_w57.json"
+  ],
+  "python": "3.12.3"
+ },
+ "edges": {
+  "2371": {
+   "file": "w62-untested-primes-omp-20261206/edges/edges_2371.txt",
+   "lines": 730286,
+   "sha256": "215afc045fcd08d5b4d2405b878512aa302339f252665f43ee7eac205422c915",
+   "md5": "b5cc7fc4031ac79b68c21df21bf5ba7e",
+   "fresh_regeneration_wall_seconds": 175.0,
+   "fresh_regeneration_receipt": "w62-untested-primes-omp-20261206/edges/verify/fresh_2371_omp.log",
+   "fresh_regen2_file_same_md5": true
+  },
+  "3001": {
+   "file": "w62-untested-primes-omp-20261206/edges/edges_3001.txt",
+   "lines": 1153354,
+   "sha256": "2f7a4ef91ed029ad7bb02ce5ea9c49b08f3f1a5b4cc2754cc60596eb866b2559",
+   "md5": "43bb3852789c73c4b06e458256b14559",
+   "fresh_regeneration_wall_seconds": 234.0,
+   "fresh_regeneration_receipt": "w62-untested-primes-omp-20261206/edges/verify/fresh_3001_omp.log",
+   "fresh_regen2_file_same_md5": true
+  },
+  "4001": {
+   "file": "w62-untested-primes-omp-20261206/edges/edges_4001.txt",
+   "lines": 2043430,
+   "sha256": "e2b83167d430e0a9a7ae7869b0139c3cd2e62a28adf8f2091806da83142523be",
+   "md5": "375d4654c67a4153f8feb62311506509",
+   "fresh_regeneration_wall_seconds": 555.0,
+   "fresh_regeneration_receipt": "w62-untested-primes-omp-20261206/edges/verify/fresh_4001_omp.log",
+   "fresh_regen2_file_same_md5": true
+  },
+  "2003": {
+   "file": "w62-untested-primes-omp-20261206/edges/edges_2003.txt",
+   "lines": 522564,
+   "sha256": "bd86e03f795fdc42af65706b04ec5ca6fb9160efa1a2279585251178c37cb69d",
+   "same_file_as_W57_input": "w47-conjectures-omp-20261119/edges_2003.txt (byte-identical sha256)"
+  },
+  "consistency": "fresh regeneration of p=2003/2207 reproduces the exact W57 input files; fresh regeneration of p=2371/3001/4001 reproduces the canonical files byte-identically (md5/sha256)"
+ },
+ "results": {
+  "2003": {
+   "note": "procedure reproduction; W57 table gives K1_contig=38, ratio 0.849; this run reproduces it",
+   "K1_max": 40,
+   "K1_contig": 38,
+   "K1_templ": 38,
+   "K1_contig_over_sqrt": 0.849069,
+   "contig_break_k": 39,
+   "contig_break_status": "UNKNOWN",
+   "contig_break_conflicts": 11,
+   "first_SAT_k_in_budget_scan": null,
+   "status_counts": {"UNSAT": 36, "SAT": 0, "UNKNOWN": 85},
+   "template_first_mismatch_k": 39,
+   "scan_wall_seconds": 20.61,
+   "total_wall_seconds": 38.39,
+   "start_utc": "2026-12-17T00:07:47.375181+00:00",
+   "end_utc": "2026-12-17T00:08:26.087782+00:00",
+   "budget_caveat": "k=40 is UNSAT in the scan with 11 recorded conflicts (>10); W57 counted it as not cheap, so the raw scan K1_max=40 differs from W57's table value 38 while K1_contig=38 is identical"
+  },
+  "2371": {
+   "p_mod_4": 3,
+   "sqrt_p": 48.692915,
+   "K1_max": 41,
+   "K1_contig": 41,
+   "K1_templ": 41,
+   "K1_contig_over_sqrt": 0.842012,
+   "C2_band": [38.954332, 43.823623],
+   "in_C2_band": true,
+   "K1_max_over_sqrt": 0.842012,
+   "contig_break_k": 42,
+   "contig_break_status": "UNKNOWN",
+   "contig_break_conflicts": 10,
+   "first_SAT_k_in_budget_scan": null,
+   "status_counts": {"UNSAT": 38, "SAT": 0, "UNKNOWN": 83},
+   "template_first_mismatch_k": 42,
+   "template_first_mismatch": {"W": 15, "n_actual": 670, "n_model": 672, "only_actual": 0, "only_model": 2},
+   "scan_wall_seconds": 57.82,
+   "edges_load_seconds": 5.7,
+   "base_build_seconds": 7.58,
+   "template_seconds": 10.19,
+   "total_wall_seconds": 81.29,
+   "start_utc": "2026-12-17T00:08:26.097213+00:00",
+   "end_utc": "2026-12-17T00:09:47.507319+00:00",
+   "unbudgeted_full_window_top": 43,
+   "unbudgeted_full_window_top_over_sqrt": 0.8831,
+   "boundary_complete_solves": [
+    {"k": 42, "status": "UNSAT", "conflicts": 13, "proof_lines": 65, "solve_seconds": 0.182, "receipt": "w62_boundary_2371_k42_fresh.json"},
+    {"k": 43, "status": "UNSAT", "conflicts": 12, "proof_lines": 63, "solve_seconds": 0.135, "receipt": "w62_boundary_2371_k43_fresh.json"},
+    {"k": 44, "status": "SAT", "conflicts": 4931, "witness_ok": true, "solve_seconds": 0.62, "receipt": "w62_boundary_2371_k44_fresh.json"}
+   ],
+   "boundary_note": "k=42/43 are full-CNF UNSAT but outside the 10-conflict budget and outside the template (first mismatch k=42); the W57-consistent cheap/template top is 41. Unbudgeted contiguous full-UNSAT top is 43, first SAT 44 with a validated witness."
+  },
+  "3001": {
+   "p_mod_4": 1,
+   "sqrt_p": 54.781384,
+   "K1_max": 26,
+   "K1_contig": 26,
+   "K1_templ": 26,
+   "K1_contig_over_sqrt": 0.474614,
+   "C2_band": [43.825107, 49.303246],
+   "in_C2_band": false,
+   "K1_max_over_sqrt": 0.474614,
+   "contig_break_k": 27,
+   "contig_break_status": "UNKNOWN",
+   "contig_break_conflicts": 16,
+   "first_SAT_k_in_budget_scan": null,
+   "status_counts": {"UNSAT": 23, "SAT": 0, "UNKNOWN": 98},
+   "template_first_mismatch_k": 27,
+   "template_first_mismatch": {"W": 10, "n_actual": 186, "n_model": 188, "only_actual": 0, "only_model": 2},
+   "scan_wall_seconds": 43.02,
+   "edges_load_seconds": 10.31,
+   "base_build_seconds": 11.68,
+   "template_seconds": 2.21,
+   "total_wall_seconds": 67.22,
+   "start_utc": "2026-12-17T00:09:47.579873+00:00",
+   "end_utc": "2026-12-17T00:10:55.075201+00:00",
+   "unbudgeted_full_window_top": 26,
+   "boundary_complete_solves": [
+    {"k": 27, "status": "SAT", "solver": "Cadical195 complete solve", "conflicts": 406048, "solve_seconds": 189.71, "witness_ok": true, "clauses_equal_clauses_for_pair": true, "receipt": "w62-untested-primes-omp-20261206/runs/w62_3001_k27_complete_validation.json"},
+    {"k": 27, "status": "SAT", "solver": "Kissat404 complete solve", "solve_seconds": 192.7, "total_wall_seconds": 201.37, "witness_ok": true, "receipt": "w62_boundary_3001_k27_kissat_omp.json"}
+   ],
+   "boundary_note": "k=4..26 UNSAT (4-6 conflicts), k=27 SAT with a validated witness in two independent solvers. K1_contig=26 is a measured window top, not an UNKNOWN."
+  },
+  "4001": {
+   "p_mod_4": 1,
+   "sqrt_p": 63.253460,
+   "K1_max": 31,
+   "K1_contig": 31,
+   "K1_templ": 31,
+   "K1_contig_over_sqrt": 0.490092,
+   "C2_band": [50.602768, 56.928132],
+   "in_C2_band": false,
+   "K1_max_over_sqrt": 0.490092,
+   "contig_break_k": 32,
+   "contig_break_status": "UNKNOWN",
+   "contig_break_conflicts": 11,
+   "first_SAT_k_in_budget_scan": null,
+   "status_counts": {"UNSAT": 28, "SAT": 0, "UNKNOWN": 93},
+   "template_first_mismatch_k": 32,
+   "template_first_mismatch": {"W": 12, "n_actual": 332, "n_model": 336, "only_actual": 0, "only_model": 4},
+   "scan_wall_seconds": 101.11,
+   "edges_load_seconds": 18.59,
+   "base_build_seconds": 25.49,
+   "template_seconds": 5.7,
+   "total_wall_seconds": 150.89,
+   "start_utc": "2026-12-17T00:12:58.207831+00:00",
+   "end_utc": "2026-12-17T00:15:30.505768+00:00",
+   "unbudgeted_full_window_top": null,
+   "boundary_complete_solves": [
+    {"k": 32, "status": "UNKNOWN", "reason": "wall timeout", "timeout_seconds": 240.0, "receipt": "w62_boundary_timeouts_omp.json"}
+   ],
+   "boundary_note": "Under the enforced 10-conflict budget the contiguous cheap run ends at k=31 (k=32 is UNKNOWN with 11 conflicts and is the first template mismatch), so K1_contig=31 is definite for the specified procedure. The complete solve at k=32 did not finish within 240 s, so the unbudgeted full-CNF window top is UNKNOWN and is not filled in by estimation."
+  }
+ },
+ "existing_six_from_W57": {
+  "_source": "research/log/2026-12-06-c1-c2-window-conjectures-omp.md section 4.2 (W57); all are p=3 mod 4",
+  "2011": {"K1_contig": 38, "K1_contig_over_sqrt": 0.8474},
+  "2207": {"K1_contig": 40, "K1_contig_over_sqrt": 0.8514},
+  "2531": {"K1_contig": 43, "K1_contig_over_sqrt": 0.8547},
+  "2647": {"K1_contig": 44, "K1_contig_over_sqrt": 0.8552},
+  "3251": {"K1_contig": 48, "K1_contig_over_sqrt": 0.8418}
+ },
+ "verdict": {
+  "p2371": "C2 band satisfied: K1_contig=41, K1_contig/sqrt(p)=0.8420 in [0.80,0.90]",
+  "p3001": "C2 band NOT satisfied: K1_contig=26, K1_contig/sqrt(p)=0.4746 < 0.80 (k=27 is SAT with a validated witness)",
+  "p4001": "C2 band NOT satisfied: K1_contig=31, K1_contig/sqrt(p)=0.4901 < 0.80 (budgeted/template top; full CNF at k=32 is UNKNOWN)",
+  "C2_literal": "refuted for p>=2000 as stated: two new primes (p=3001, p=4001) have K1_contig/sqrt(p) outside the W47 refutation band [0.78,0.92]",
+  "scope_caveat": "Both out-of-band primes satisfy p=1 mod 4; p=2371 is p=3 mod 4 and is inside the band. If C2 is implicitly restricted to p=3 mod 4 (the scope used by all six W57 primes and by C1), then the new p=3 mod 4 datum supports C2; the p=1 mod 4 counterexamples are outside that restricted scope. This is an empirical distinction, not a proof that the restriction is necessary."
+ }
+}
