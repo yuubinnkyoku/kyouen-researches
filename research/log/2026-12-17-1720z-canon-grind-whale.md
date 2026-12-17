@@ -99,3 +99,17 @@
   closedMultSum=159,893,229・cyclic 0・不変式OK・累計レート約8.0e7 c/s）。
 - 両レーンともcyclic 0維持。完了 slice はすべて正準列挙による証明値候補
   （軌道完走時に全スライス集計が証明値となる）。
+
+## 第6回push（18:15Z・セッション終了時点）
+
+- 269412 doneCfrac 13.92%（45 done slices・leaves=15,474,425,647・closed=236,484,843・
+  closedMultSum=236,484,843・cyclic 0・不変式OK・累計約1.03e8 c/s）。
+- 269414 doneCfrac 12.07%（38 done slices・leaves=14,784,835,124・closed=224,916,988・
+  closedMultSum=224,916,988・cyclic 0・不変式OK・累計約8.9e7 c/s）。
+- 両軌道とも未完・cyclic 0維持。次回セッションはkit READMEのresume手順で継続
+  （公刊recordをwork dirに置いてdriver再起動・269416が次の未主張whale候補）。
+- 進捗push 4は1645z pushとのfast-forward競合で1回失敗・即時再試行で解決（記録）。
+- セッション総括: claim（269412+269414取得・再構築全SHA一致・ゲートPASS）→
+  2プロセスgrind（cyclic 0維持）→ 構造交叉検証2件（cluster 5・cluster 1のDP分割木一致）→
+  whaleクラスタ分解（46→31）の出版 → 出版record truncate問題の発見と修正
+  （read_file 64KB行境界truncate・1500z kitへの注意喚起）。
