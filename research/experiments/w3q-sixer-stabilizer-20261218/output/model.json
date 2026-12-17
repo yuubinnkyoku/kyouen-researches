@@ -614,6 +614,16 @@
    "ok": true
   },
   {
+   "detail": {
+    "even_H_coeff": true,
+    "h.w": 0,
+    "twice_w_in_L": true,
+    "w_H_coeff": 1
+   },
+   "gate": "LATTICE/index_2_explicit_witness",
+   "ok": true
+  },
+  {
    "detail": "2l - sum e_i",
    "gate": "LATTICE/A1_vector_is_symmetric_in_the_e_i",
    "ok": true
@@ -730,10 +740,85 @@
    ],
    "gate": "WITNESS/three_are_sixer_realisable_and_one_is_not",
    "ok": true
+  },
+  {
+   "detail": {
+    "general_position": 0,
+    "points": 7,
+    "q": 2,
+    "six_arcs": 0
+   },
+   "gate": "SHAPES/q2_has_no_six_arc",
+   "ok": true
+  },
+  {
+   "detail": {
+    "general_position": 0,
+    "points": 13,
+    "q": 3,
+    "six_arcs": 0
+   },
+   "gate": "SHAPES/q3_has_no_six_arc",
+   "ok": true
+  },
+  {
+   "detail": {
+    "general_position": 168,
+    "points": 21,
+    "q": 4,
+    "six_arcs": 168
+   },
+   "gate": "SHAPES/q4_every_six_arc_is_general",
+   "ok": true
+  },
+  {
+   "detail": 168,
+   "gate": "SHAPES/q4_count_is_168_hyperovals",
+   "ok": true
+  },
+  {
+   "detail": {
+    "general_position": 0,
+    "points": 31,
+    "q": 5,
+    "six_arcs": 3100
+   },
+   "gate": "SHAPES/q5_six_arcs_are_all_conics",
+   "ok": true
+  },
+  {
+   "detail": 7,
+   "gate": "SHAPES/q7_has_six_points_in_general_position",
+   "ok": true
+  },
+  {
+   "detail": 8,
+   "gate": "SHAPES/q8_has_six_points_in_general_position",
+   "ok": true
+  },
+  {
+   "detail": 9,
+   "gate": "SHAPES/q9_has_six_points_in_general_position",
+   "ok": true
+  },
+  {
+   "detail": 11,
+   "gate": "SHAPES/q11_has_six_points_in_general_position",
+   "ok": true
+  },
+  {
+   "detail": 13,
+   "gate": "SHAPES/q13_has_six_points_in_general_position",
+   "ok": true
+  },
+  {
+   "detail": "q=2,3 none; q=4 yes; q=5 none; q>=7 yes",
+   "gate": "SHAPES/threshold_is_q4_or_q_at_least_7",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 34,
+ "gates_total": 46,
  "lattice": {
   "A1_disc": -2,
   "A5_disc": -6,
@@ -746,6 +831,57 @@
   "lattice": "NS = Z^7, form diag(1,-1^6), h = 3H - sum e_i (h.h = 3)",
   "reuse": "e6.py from research/experiments/w3q-e6-trace-set-20261217 (round 131)",
   "what": "stabilisers of sixers and double sixes in W(E6), and the character identity behind the K2530 sixer law t = m + 1"
+ },
+ "shapes": {
+  "11": {
+   "found": true,
+   "method": "random search",
+   "q": 11
+  },
+  "13": {
+   "found": true,
+   "method": "random search",
+   "q": 13
+  },
+  "2": {
+   "general_position": 0,
+   "points": 7,
+   "q": 2,
+   "six_arcs": 0
+  },
+  "3": {
+   "general_position": 0,
+   "points": 13,
+   "q": 3,
+   "six_arcs": 0
+  },
+  "4": {
+   "general_position": 168,
+   "points": 21,
+   "q": 4,
+   "six_arcs": 168
+  },
+  "5": {
+   "general_position": 0,
+   "points": 31,
+   "q": 5,
+   "six_arcs": 3100
+  },
+  "7": {
+   "found": true,
+   "method": "random search",
+   "q": 7
+  },
+  "8": {
+   "found": true,
+   "method": "random search",
+   "q": 8
+  },
+  "9": {
+   "found": true,
+   "method": "random search",
+   "q": 9
+  }
  },
  "sixers": {
   "count": 72,

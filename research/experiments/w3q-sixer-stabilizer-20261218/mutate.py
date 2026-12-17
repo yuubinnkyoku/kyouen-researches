@@ -8,7 +8,7 @@ import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
-FILES = ("run.py", "sixer.py", "test_sixer.py")
+FILES = ("run.py", "sixer.py", "shapes.py", "test_sixer.py")
 
 MUTANTS = [
     ("skewness test inverted", "sixer.py",
@@ -52,7 +52,10 @@ def main():
         control_passed = ok
         print("control passed:", control_passed)
         if not control_passed:
-            print(out[-2000:])
+            # A failing control means the copies are broken (for example a missing import),
+            # so every later "kill" would be vacuous.  Refuse to report any verdicts.
+            print(out[-3000:])
+            raise SystemExit("CONTROL FAILED: no mutation verdicts are meaningful")
     finally:
         shutil.rmtree(control_dir, ignore_errors=True)
 

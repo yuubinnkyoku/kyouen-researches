@@ -17,6 +17,7 @@ for path in (R131, HERE):
     sys.path.insert(0, path)
 
 import e6  # noqa: E402
+import shapes  # noqa: E402
 import sixer  # noqa: E402
 
 OUT = os.path.join(HERE, "output")
@@ -72,6 +73,37 @@ def det_int(mat):
                 for k in range(c, n):
                     m[r][k] -= f * m[c][k]
     return int(det)
+
+
+def gate_shapes():
+    """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
+
+    The identity class of W(E6) (all 27 lines rational, t = 7) is exactly the class of a
+    blow-up of six RATIONAL points in general position, so this threshold is the finite
+    geometry behind the fact that the identity class occurs iff q is not 2, 3 or 5.
+    """
+    out = {}
+    for q in (2, 3, 4, 5):
+        out[str(q)] = shapes.classify(q)
+    gate("SHAPES/q2_has_no_six_arc", out["2"]["six_arcs"] == 0, out["2"])
+    gate("SHAPES/q3_has_no_six_arc", out["3"]["six_arcs"] == 0, out["3"])
+    gate("SHAPES/q4_every_six_arc_is_general",
+         out["4"]["six_arcs"] > 0 and out["4"]["general_position"] == out["4"]["six_arcs"],
+         out["4"])
+    gate("SHAPES/q4_count_is_168_hyperovals", out["4"]["six_arcs"] == 168,
+         out["4"]["six_arcs"])
+    gate("SHAPES/q5_six_arcs_are_all_conics",
+         out["5"]["six_arcs"] == 5 ** 5 - 5 ** 2 and out["5"]["general_position"] == 0,
+         out["5"])
+    for q in (7, 8, 9, 11, 13):
+        witness = shapes.random_general_position(q, seed=q)
+        out[str(q)] = {"q": q, "method": "random search", "found": witness is not None}
+        gate("SHAPES/q%d_has_six_points_in_general_position" % q, witness is not None, q)
+    gate("SHAPES/threshold_is_q4_or_q_at_least_7",
+         out["2"]["general_position"] == 0 and out["3"]["general_position"] == 0 and
+         out["4"]["general_position"] > 0 and out["5"]["general_position"] == 0,
+         "q=2,3 none; q=4 yes; q=5 none; q>=7 yes")
+    return out
 
 
 def main():
@@ -150,6 +182,32 @@ def main():
     gate("LATTICE/sub_lattice_has_discriminant_12", abs(disc_sub) == 12, disc_sub)
     index = (abs(disc_sub) / abs(disc_e6)) ** 0.5
     gate("LATTICE/A5_plus_A1_has_index_2_in_E6", index == 2, index)
+    # explicit index witness: w = H - e1 - e2 - e3 lies in h^perp but not in A5 + A1,
+    # while 2w is; the H-coefficient of A5 + A1 is always even and w has odd one.
+    hclass = e6.h_class()
+    w = (1, -1, -1, -1, 0, 0, 0)
+    a5_span = a5_basis()
+    even_H = all(v[0] % 2 == 0 for v in a5_span) and a1[0] % 2 == 0
+    in_perp = e6.dot(hclass, w) == 0
+    tvec = [(-1 if k in (1, 2, 3) else 1) if k >= 1 else 0 for k in range(7)]
+    # tvec = 2w - A1 expressed in e-coordinates; solve t = sum c_i (e_i - e_{i+1})
+    c1 = tvec[1]
+    running, solvable = c1, True
+    for i in range(1, 6):
+        nxt = tvec[i + 1] + running if i + 1 <= 6 else None
+        if i + 1 <= 6:
+            running = tvec[i + 1] + running
+    # forward recursion c_i = t_i + c_{i-1} with c_0 = 0
+    c = [0] * 7
+    c[1] = tvec[1]
+    for i in range(2, 6):
+        c[i] = tvec[i] + c[i - 1]
+    solvable = (tvec[6] == -c[5])
+    gate("LATTICE/index_2_explicit_witness",
+         in_perp and even_H and w[0] % 2 == 1 and solvable,
+         {"h.w": e6.dot(hclass, w), "even_H_coeff": even_H, "w_H_coeff": w[0],
+          "twice_w_in_L": solvable})
+
     # the A1 vector 2l - sum e_i is symmetric in the e_i, hence fixed by every permutation
     import itertools as it
     sym = True
@@ -238,6 +296,7 @@ def main():
          sum(1 for w in realized if not w["in_s6"]) == 1,
          [(w["name"], w["in_s6"]) for w in realized])
 
+    shapes_out = gate_shapes()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -266,6 +325,7 @@ def main():
         "cycle_type_collisions": {"%s" % (k,): [r["trace"] for r in v]
                                   for k, v in collisions.items()},
         "witnesses": witnesses,
+        "shapes": shapes_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

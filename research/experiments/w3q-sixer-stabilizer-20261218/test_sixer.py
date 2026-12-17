@@ -7,6 +7,7 @@ from collections import Counter
 HERE = os.path.dirname(os.path.abspath(__file__))
 import run as harness  # noqa: E402
 import e6  # noqa: E402
+import shapes  # noqa: E402
 import sixer  # noqa: E402
 
 
@@ -139,6 +140,28 @@ class ClassTests(Base):
             rep = classes[key][0]
             inside.append(any(sixer.fixes(rep, s) for s in self.sixes))
         self.assertEqual(inside, [True, True, True, False])
+
+
+class ShapeTests(unittest.TestCase):
+    """Six points in general position: exhaustive for q = 2,3,4,5."""
+
+    def test_no_six_arc_for_q2_q3(self):
+        self.assertEqual(shapes.classify(2)["six_arcs"], 0)
+        self.assertEqual(shapes.classify(3)["six_arcs"], 0)
+
+    def test_q4_all_six_arcs_are_in_general_position(self):
+        rec = shapes.classify(4)
+        self.assertEqual(rec["six_arcs"], 168)
+        self.assertEqual(rec["general_position"], 168)
+
+    def test_q5_six_arcs_are_exactly_the_conics(self):
+        rec = shapes.classify(5)
+        self.assertEqual(rec["six_arcs"], 5 ** 5 - 5 ** 2)
+        self.assertEqual(rec["general_position"], 0)
+
+    def test_general_position_exists_from_q7(self):
+        for q in (7, 8, 9):
+            self.assertIsNotNone(shapes.random_general_position(q, seed=q))
 
 
 class ArtifactTests(unittest.TestCase):

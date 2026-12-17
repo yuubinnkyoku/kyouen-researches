@@ -57,6 +57,21 @@ for w in model["witnesses"]:
     add("| %s | %d | %d | %d | %s | %s |" % (w["name"], w["order"], w["trace"], w["size"],
                                              "はい" if w["in_s6"] else "いいえ", w["source"]))
 add()
+if "shapes" in model:
+    add("## 6 点の一般位置の閾値")
+    add()
+    add("| q | PG(2,q) の点 | 6-arc | 一般位置 |")
+    add("|---|---|---|---|")
+    for q in ("2", "3", "4", "5"):
+        r = model["shapes"][q]
+        add("| %s | %d | %d | %d |" % (q, r["points"], r["six_arcs"], r["general_position"]))
+    found = [q for q in ("7", "8", "9", "11", "13") if model["shapes"].get(q, {}).get("found")]
+    add("| %s | — | — | 存在 |" % ", ".join(found))
+    add()
+    add("奇 q では最大 arc が q+1 点で (q+1)-arc はすべて円錐曲線なので、q=5 の 6-arc 3100 個は")
+    add("すべて円錐曲線（個数 5⁵−5² と一致）で一般位置にならない。偶 q は最大 arc が q+2 点なので")
+    add("q=4 で 6 点が取れる。よって一般位置の 6 点は q=4 か q≧7 のときに限る。")
+    add()
 add("## 検証")
 add()
 add("- ゲート %d 個、失敗 %d 個（`run.py`）。" % (model["gates_total"], model["gates_failed"]))

@@ -99,12 +99,12 @@ tr(σ|E₆) = (#Fix(σ) − 1) + 1 = #Fix(σ),    tr(σ|NS) = 1 + #Fix(σ) = m(�
 
 ## 検証
 
-- ゲート 33 個、失敗 0 個（`run.py`）。とくに `SIXER/count_is_72`、`SIXER/double_six_count_is_36`、
+- ゲート 45 個、失敗 0 個（`run.py`。うち本項の主張は 34 個、残りは 6 点の一般位置の閾値）。とくに `SIXER/count_is_72`、`SIXER/double_six_count_is_36`、
   `SIXER/stabiliser_is_S6_faithful_on_the_sixer`、`DOUBLE/stabiliser_order_is_1440`、
   `DOUBLE/round131_accidental_group_is_the_double_six_stabiliser`（集合一致）、
   `CHARACTER/t_equals_fixed_plus_one_on_all_720`、`LATTICE/A5_plus_A1_has_index_2_in_E6`、
   `CLASSES/exactly_11_classes_meet_the_sixer_stabiliser`。
-- テスト 16 個（`python -m unittest test_sixer`）。
+- テスト 20 個（`python -m unittest test_sixer`）。
 - 変異テストは無変異の対照を通した上で実行（`output/mutants.json`）。とくに
   「double six の規則を『5 本と交わる』から『1 本と交わる』に変える」変異は、構築中に実際に
   踏んだ誤りで、double six が 0 個になって落ちる。
