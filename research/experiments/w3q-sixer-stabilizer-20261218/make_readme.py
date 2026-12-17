@@ -123,6 +123,23 @@ if model.get("census"):
     add("`t = 1,3,1,−1,1` は `t₅ = t₃` で `U⁸ = 1`、`t₄ = −1` で位数が 4 でも 2 でもないことを示す。")
     add("特異点は `F_2..F_16` の全数走査で無し。類は位数 8・周期型 `(8,8,8,2,1)`・`t₁ = 1`。")
     add()
+if model.get("ledger"):
+    lg = model["ledger"]
+    add("## 25 類の台帳")
+    add()
+    add("`F_2` で明示的に実現: **%d 類**。欠けている %d 類のうち 4 類は `S_6` で `q=3` か `q=4` に"
+        "存在し（明示式はない）、残る **%d 類はどこにも実現がない**。"
+        % (lg["realised_over_f2"], lg["missing_over_f2"], len(lg["unrealised_anywhere"])))
+    add()
+    add("| 位数 | t | 類のサイズ | 一様分布なら 654 標本で期待される数 |")
+    add("|---|---|---|---|")
+    for r in lg["unrealised_anywhere"]:
+        add("| %d | %d | %d | %.1f |" % (r["order"], r["trace"], r["size"],
+                                         r["size"] / 51840.0 * 654))
+    add()
+    add("いずれも `S_6` の外（sixer 構成で絶対に出ない）。サイズ比例の期待に対して 0 個なので、")
+    add("`F_2` の分布はサイズ比例からも大きくずれている。")
+    add()
 if model.get("constructed"):
     add("## sixer から三次方程式へ（F_2 の 2 類）")
     add()

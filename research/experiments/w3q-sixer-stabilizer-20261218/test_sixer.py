@@ -11,6 +11,7 @@ import census  # noqa: E402
 import construct  # noqa: E402
 import determine  # noqa: E402
 import incidence  # noqa: E402
+import ledger  # noqa: E402
 import orbits  # noqa: E402
 import shapes  # noqa: E402
 import sixer  # noqa: E402
@@ -430,6 +431,28 @@ class ConstructTests(unittest.TestCase):
         self.assertEqual((a[1], a[3]), (b[1], b[3]))
         self.assertNotEqual(a[0], b[0])
         self.assertNotEqual(a[2], b[2])
+
+
+class LedgerTests(unittest.TestCase):
+    """18 of 25 classes are realised over F_2; exactly three have no realisation at all."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.out = ledger.compute()
+
+    def test_eighteen_over_f2(self):
+        self.assertEqual(self.out["realised_over_f2"], 18)
+
+    def test_three_unrealised_anywhere(self):
+        un = self.out["unrealised_anywhere"]
+        self.assertEqual(len(un), 3)
+        self.assertEqual(sorted((r["order"], r["trace"], r["size"]) for r in un),
+                         [(2, -1, 45), (4, 3, 540), (6, -1, 1440)])
+
+    def test_the_four_other_missing_are_S6_with_min_q_3_or_4(self):
+        s6 = [r for r in self.out["rows"] if r["s6_type"] is not None]
+        self.assertEqual(len(s6), 4)
+        self.assertEqual(sorted(r["min_q"] for r in s6), [3, 3, 4, 4])
 
 
 class ArtifactTests(unittest.TestCase):

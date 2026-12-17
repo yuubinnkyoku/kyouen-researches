@@ -158,6 +158,30 @@ def gate_construct():
     return out
 
 
+def gate_ledger():
+    """How many of the 25 classes are realised over F_2, and which are realised at all?"""
+    import ledger
+    out = ledger.compute()
+    gate("LEDGER/eighteen_classes_realised_over_F2", out["realised_over_f2"] == 18,
+         out["realised_over_f2"])
+    gate("LEDGER/seven_missing_over_F2", out["missing_over_f2"] == 7, out["missing_over_f2"])
+    gate("LEDGER/three_classes_have_no_realisation_at_all",
+         len(out["unrealised_anywhere"]) == 3,
+         [(r["order"], r["trace"], r["size"]) for r in out["unrealised_anywhere"]])
+    gate("LEDGER/the_unrealised_three_are_all_outside_S6",
+         all(r["s6_type"] is None for r in out["unrealised_anywhere"]), "")
+    gate("LEDGER/the_four_other_missing_ones_are_S6_with_min_q_3_or_4",
+         sorted(r["min_q"] for r in out["rows"] if r["s6_type"] is not None) == [3, 3, 4, 4],
+         [(r["order"], r["trace"], r["min_q"]) for r in out["rows"] if r["s6_type"]])
+    return {"realised_over_f2": out["realised_over_f2"],
+            "missing_over_f2": out["missing_over_f2"],
+            "rows": [{"order": r["order"], "trace": r["trace"], "size": r["size"],
+                      "s6_type": r["s6_type"], "min_q": r["min_q"]} for r in out["rows"]],
+            "unrealised_anywhere": [{"order": r["order"], "trace": r["trace"],
+                                     "size": r["size"]}
+                                    for r in out["unrealised_anywhere"]]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -646,6 +670,7 @@ def main():
     census_out = gate_census()
     class_census_out = gate_class_census(rows)
     construct_out = gate_construct()
+    ledger_out = gate_ledger()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -681,6 +706,7 @@ def main():
         "census": census_out,
         "class_census": class_census_out,
         "constructed": construct_out,
+        "ledger": ledger_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
