@@ -81,3 +81,27 @@
 5. whale grindの並列化はkit circle-65-slice-parallel-1840z-20261217のrecipeで
    N core化できる（269329の~91日→≈91/N日）。単一レーンの2コア枠を超える
    本格並列は所有者PC等のリソースで。
+
+## 成果⑤: whaleスケールphase A適用とcluster 5 DP分割木同一性の機械確定（進捗push 3と同一commit）
+
+- kit C（circle-65-slice-parallel-1840z-20261217）のproduction recipe phase Aを、
+  grind中の両whale live recordに適用: 269412は1,203 split・pending葉962（4分割
+  241/241/240/240）・269414は1,203 split・pending葉972（4分割243×4）・不変式OK・
+  数秒で完了。両whaleとも「今すぐN分割して並列grind可能」な状態を出版
+  （output/phaseA-whale-summary.json）。
+- **cluster 5 DP分割木同一性（269412 vs 269414・同一e）を機械確定**:
+  1,203/1,203 split sliceのc0/c1が全てbyte-identical（不一致0・片側のみ0）。
+  kit Bのcluster 3（461/461）に続く2例目。「同一e軌道はDP分割木を共有する」
+  観察がさらに強化された。269416（次の未主張whale・同一cluster 5）は分割木
+  流用の有力候補（要検証）。
+- 進捗push 3: 269412 doneCfrac **19.42%**（68 slices・closed=330,047,355・cyclic 0・
+  不変式OK）・269414 **17.97%**（61 slices・closed=318,628,099・cyclic 0・不変式OK）。
+  snapshot sha256: 269412 `648c6cde…`・269414 `665236d0…`（MANIFEST参照）。
+- **時計訂正**: 第2回pushのREADMEラベル19:20Zはsandbox時計（約16分進み）。
+  GitHub commit時刻は19:04:05Z（562f0e39）。sandbox時計は環境再起動でリセットされ、
+  以後はGitHub commit時刻とほぼ一致。以後のpushラベルはGitHub基準。
+
+## 引き継ぎ（更新）
+
+6. 上記1-5に加え: 次回の進捗pushはGitHub commit時刻ラベルで。whale grindの
+   並列化はphase A→partition→worker→mergeのrecipeどおり（kit C README）。

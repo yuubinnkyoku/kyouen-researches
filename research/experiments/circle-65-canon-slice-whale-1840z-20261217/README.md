@@ -50,6 +50,18 @@ e=1,961,960,668,680）を本セッションが引き継いでgrind継続する**
   snapshot: whale-269412.jsonl 187,847B sha256 `08f83e4316bae093a881cb40c6a6b9952a7b045def73f87f9faf8c80875ea356`・
   whale-269414.jsonl 179,799B sha256 `7734fde355e56e2557bf79f72526979adfa621ac4d30c8eafe03424ba6576fab`。
   resume起点から+4.56pp/+4.55pp（34分・2プロセス・実測約1.06e8/9.0e7 c/s）。
+  **時刻訂正: このラベルの19:20Zはsandbox壁時計で約16分進んでいた。GitHub commit時刻は
+  19:04:05Z（commit 562f0e39）。以後のpushラベルはGitHub commit時刻基準。**
+- 第3回push（sandbox時計リセット後・GitHub commit時刻はcommit参照）: **269412 doneCfrac 19.42%**（68 done slices・
+  leaves=22,150,681,758・closed=330,047,355・closedMultSum=330,047,355・**cyclic 0**・不変式OK）・
+  **269414 doneCfrac 17.97%**（61 done slices・leaves=21,589,914,163・closed=318,628,099・
+  closedMultSum=318,628,099・**cyclic 0**・不変式OK）。
+  snapshot: whale-269412.jsonl 194,704B sha256 `648c6cdeab9494875b239315dec8c908007317cd1319d45bdc316b8337fe74b9`・
+  whale-269414.jsonl 184,719B sha256 `665236d0dffde3806d4881ed02195820b67a78d276095ea2800dd9b3006334d8`。
+  resume起点から+5.50pp/+5.90pp。なお本snapshotの直前に両recordへphase A（純split展開・
+  thresh 1e10）を適用し、**cluster 5 DP分割木同一性（269412 vs 269414・1203/1203 slice・
+  c0/c1 byte一致・不一致0）を機械確定**した（詳細はkit C addendum・
+  `circle-65-slice-parallel-1840z-20261217/output/phaseA-whale-summary.json`）。
 
 ## 次回セッションへのresume手順
 

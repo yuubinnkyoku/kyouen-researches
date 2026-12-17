@@ -1,0 +1,45 @@
+{
+ "mode": "phaseA-whale-application",
+ "note": "production recipe applied to the two live whale records (seeded with in-progress records, thresh 1e10, --only empty => pure split expansion, DP only). Full split tree at c<=1e10 obtained in seconds under CPU contention with the running grinds. Pending leaf lists regenerate with: node slice_partition.js partition <phaseA-record> N <prefix>.",
+ "whales": [
+  {
+   "rep": "269412",
+   "e": "1961960668680",
+   "seedDones": 66,
+   "seedDoneCfrac": 18.92,
+   "phaseA_splits": 1203,
+   "pendingLeavesCpos": 962,
+   "fourWayPartition": [
+    241,
+    241,
+    240,
+    240
+   ],
+   "invariant": "OK"
+  },
+  {
+   "rep": "269414",
+   "e": "1961960668680",
+   "seedDones": 56,
+   "seedDoneCfrac": 17,
+   "phaseA_splits": 1203,
+   "pendingLeavesCpos": 972,
+   "fourWayPartition": [
+    243,
+    243,
+    243,
+    243
+   ],
+   "invariant": "OK"
+  }
+ ],
+ "implication": "each whale orbit is divisible across N cores right now; e.g. 4 workers x ~240 slices each.",
+ "cluster5Identity": {
+  "claim": "same-e orbits share the DP split tree",
+  "verifiedPair": "269412 vs 269414",
+  "method": "per-slice comparison of the two phase A records (same thresh 1e10, --only empty)",
+  "result": "1203/1203 split slices present in both, c0/c1 byte-identical, 0 mismatches, 0 one-sided slices",
+  "priorEvidence": "cluster 3 (269466 vs 269468) 461/461, kit B",
+  "note": "269416 and the 269410 continuation are same-e cluster-5 orbits; identity for them follows the same pattern but was not re-verified here (no phase A record for them yet)."
+ }
+}

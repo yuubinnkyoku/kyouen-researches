@@ -82,3 +82,29 @@ node progress65.js merged.jsonl <e>
   「sliceがprefixの純関数」という構造性（全称）であり、worker数・repに依存しない。
 - canon65par.js は公刊エンジンの派生（patch 2 hunk・diff公開）。公刊canon65.jsの
   sha256は不変。
+
+## アドエンダム: whaleスケールへのphase A適用とcluster 5 DP分割木同一性（機械確定）
+
+production recipeのphase A（純split展開・DPのみ）を、1840z第六レーンがgrind中の
+両whaleのlive recordに適用した（seed=進行中record・thresh 1e10・`--only` 空ファイル）。
+
+- **269412**: seed 66 done slices（doneCfrac 18.92%時点）→ full split木1,203 split・
+  pending葉（c>0）962・4分割 241/241/240/240・不変式OK。
+- **269414**: seed 56 done slices（17.00%時点）→ 1,203 split・pending葉972・
+  4分割 243×4・不変式OK。
+- 展開はgrindとCPUを共有しながら数秒で完了。pending葉は `slice_partition.js
+  partition` で即座にN分割できる（partitionリストはrecordから再生可能なので出版外）。
+- **cluster 5 DP分割木同一性（269412 vs 269414）**: 同一e（1,961,960,668,680）の
+  両軌道のphase A recordをslice単位で比較した結果、**1,203/1,203 split sliceが
+  両方に存在し、c0/c1がすべてbyte-identical（不一致0・片側のみ0）**。
+  kit Bのcluster 3（269466 vs 269468・461/461）に続く2例目の同一性機械確定で、
+  「同一e軌道はDP分割木を共有する」観察の裏付けが強化された。269416・269410継続分は
+  同一cluster 5だが本アドエンダムでは未検証（phase A recordがないため）。
+- 含意: cluster 5の分割木は軌道間で共有されるため、同一eの未着手軌道（269416等）は
+  分割木を再計算せず流用できる可能性がある（検証してから）。
+- 出力: `output/phaseA-whale-summary.json`（sha256
+  `171b43d3cdb3fcb287f5b2012cdc3fa90118f7ec6d1c3e9460622009e42b6d0a`）。
+  元のphase A record（pa-269412/269414.jsonl・各~535KB）は出版recordから
+  上記recipeで再生可能なため出版外。
+
+開示（アドエンダム時点）: 11×11空盤は**UNKNOWNのまま**・verdicts不消費。
