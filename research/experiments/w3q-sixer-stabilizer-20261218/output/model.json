@@ -2299,10 +2299,32 @@
    "detail": true,
    "gate": "K2602/the_two_criteria_agree_in_characteristic_not_3",
    "ok": true
+  },
+  {
+   "detail": {
+    "random_F3_smooth": 140,
+    "random_F3_tried": 250,
+    "reductions_smooth_corrected": 32,
+    "reductions_smooth_old_judge": 0,
+    "reductions_total": 58
+   },
+   "gate": "K2602/smooth_F3_cubics_are_common_not_absent",
+   "ok": true
+  },
+  {
+   "detail": {
+    "random_F3_smooth": 140,
+    "random_F3_tried": 250,
+    "reductions_smooth_corrected": 32,
+    "reductions_smooth_old_judge": 0,
+    "reductions_total": 58
+   },
+   "gate": "K2602/most_char0_reductions_stay_smooth_mod_3",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 141,
+ "gates_total": 143,
  "incidence": {
   "collision": [
    {

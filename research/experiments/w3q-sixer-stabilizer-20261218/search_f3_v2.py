@@ -20,7 +20,7 @@ for path in (R130, HERE):
 
 import census  # noqa: E402
 import cubic  # noqa: E402
-import exact_smooth  # noqa: E402
+import smooth_on_surface  # noqa: E402
 
 TARGETS = {
     (7, 145): (703, 7129, "order 2, 2^12 1^3, t=-1"),
@@ -49,7 +49,7 @@ def main(samples=15000, seed=99, max_f81=2):
             continue
         tried += 1
         form = form_of(cs)
-        if not exact_smooth.is_smooth(form, 3):
+        if not smooth_on_surface.is_smooth_on_surface(form, 3):
             continue
         smooth_n += 1
         n3 = count(3, form)

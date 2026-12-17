@@ -382,6 +382,15 @@ def gate_char3():
             if exact_smooth.is_smooth(f, q) != smooth_on_surface.is_smooth_on_surface(f, q):
                 same = False
     gate("K2602/the_two_criteria_agree_in_characteristic_not_3", same, same)
+    import json as _json
+    cpath = os.path.join(OUT, "char3_corrected.json")
+    if os.path.exists(cpath):
+        with open(cpath, encoding="utf-8") as fh:
+            corr = _json.load(fh)
+        gate("K2602/smooth_F3_cubics_are_common_not_absent",
+             corr["random_F3_smooth"] * 2 > corr["random_F3_tried"], corr)
+        gate("K2602/most_char0_reductions_stay_smooth_mod_3",
+             corr["reductions_smooth_corrected"] > 20, corr)
     return {"counterexample_partials_only": old, "counterexample_corrected": new,
             "agree_in_char_not_3": same}
 
