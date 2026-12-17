@@ -100,6 +100,10 @@ nodes は slice record 総和 434,850,343 vs 公刊 canon-run65 値 434,851,087
   sumClosedMultSum=731,990,245・sumLeaves=5.085e10・sumNodes=1.746e11・
   byK k2=39/k3=17/k4=4・byH h1=41/h2=19）。session logに続報1-3
   （1545z譲渡・own-bug・リセット復旧）を追記。
+- 第9回push（18:04Z）: **74/208軌道完了・全cyclic 0**（sumClosed=785,362,164・
+  sumClosedMultSum=904,684,543・sumLeaves=6.552e10・sumNodes=2.250e11・
+  byK k2=43/k3=17/k4=14・byH h1=55/h2=19）。k=4帯域に到達
+  （h4/h8特殊軌道 rep 260/233 は e=2.18e10 域で近傍）。
 
 ## 開示
 
