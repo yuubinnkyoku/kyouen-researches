@@ -81,6 +81,15 @@ nodes は slice record 総和 434,850,343 vs 公刊 canon-run65 値 434,851,087
   次回セッションへの引き継ぎ: 公刊 `output/band4lo-records.jsonl` の完了repを
   `scripts/make_worklists_resume.sh` で除外して `lane*-resume.reps` から
   `drive_lane.sh` を再起動すればよい（エンジン・census・planの再構築手順は上記のとおり）。
+- 第6回push（17:14Z・環境リセット越え復旧）: 17:05Z頃に実行環境リセットで
+  ローカル作業域全喪失（エンジン・スライスrecord・作業ファイル）。**完了39軌道分のrecordは
+  直前の進捗push 4（commit b65ea773・17:04Z）で出版済みだったため証明値の損失ゼロ**
+  （「完成次第ただちにpush」教訓の再有効性の再実証）。公刊blobから全再構築
+  （canon65.js sha256 451556e1…・census 8df102ba…・plan65 08ae539a…すべて公刊値一致・
+  census再生成172秒）し、`scripts/make_worklists_resume.sh`で完了39軌道を除外した
+  lane{A,B}-resume.reps（85+84=169軌道）から2レーンgrindを再起動（17:11Z・
+  リセット時進行中だった270773/270774から再開）。実損失=両レーンの進行中軌道ぶん
+  （各1-2窓・やり直しのみ）。
 
 ## 開示
 
